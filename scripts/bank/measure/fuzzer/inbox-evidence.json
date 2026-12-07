@@ -1,0 +1,972 @@
+{
+ "ACTOR": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "ACTOR",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "AFL": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "afl_qemu",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 4",
+   "text": "afl_qemu",
+   "under": "google/fuzzbench/fuzzers (dir names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "afl_random_favored",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AFL++": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflplusplus_frida",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflplusplus_qemu",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflplusplus_um_parallel",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflplusplus_um_prioritize",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflplusplus_um_prioritize_75",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflplusplus_um_random",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflplusplus_um_random_75",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflpp_random_default",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflpp_random_no_favs",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflpp_random_wrs",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflpp_random_wrs_rf",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflpp_random_wrs_rf_rp",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "aflpp_random_wrs_rp",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AFL-DynamoRIO": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "afl-dynamorio",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AFL-Dyninst": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "afl-dyninst",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AFL-Pin": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "afl-pin",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AFL-Unicorn": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "afl-unicorn",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AFL-abiondo": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "AFL-abiondo",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "AHA-Fuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "AHA-Fuzz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "BFF (Basic Fuzzing Framework)": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "BFF from CERT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BFuzz": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "BFuzz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "CATS": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ChatAFL": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "ChatAFL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Choronzon": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Choronzon",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CodeAlchemist": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "CodeAlchemist",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CollAFL": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "CollAFL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DARWIN": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "DARWIN",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "darwin",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 28",
+   "text": "darwin",
+   "under": "google/fuzzbench/fuzzers (dir names)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "DIFUZE": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "DIFUZE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DR.FUZZ": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "DR.FUZZ",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "DeepGo": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "DeepGo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DifuzzRTL": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "DIFUZZRTL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Drifuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Drifuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Driller": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Driller",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "Driller",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EL3XIR": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "EL3XIR",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Eclipser (with AFL++)": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "eclipser_aflplusplus",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EnFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "EnFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FANS": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FANS",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "FExM": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "FExM",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "FOE": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Fuzzing with FOE",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FREEDOM": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FREEDOM",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "FUZZUER": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FUZZUER",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Failure Observation Engine": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Failure Observation Engine",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fluffy": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Fluffy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FoRTE-Research": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "FoRTE-Research",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "FuzzFactory": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "FuzzFactory",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FuzzGen": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FuzzGen",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FuzzJIT": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FuzzJIT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FuzzNG": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FuzzNG",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "FuzzOrigin": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FuzzOrigin",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "FuzzUSB": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "FuzzUSB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fuzzinator": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Fuzzinator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fuzzle": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Fuzzle",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fuzzolic (AFL++, Z3)": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "fuzzolic_aflplusplus_z3",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fuzzolic (AFL++, fuzzy)": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "fuzzolic_aflplusplus_fuzzy",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fuzzotron": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Fuzzotron",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "G2FUZZ": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "G2FUZZ",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gramfuzz": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "gramfuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GreyOne": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "GREYONE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Grizzly": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Grizzly",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hawkeye": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Hawkeye",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hoedur": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Hoedur",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HyperPill": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "HyperPill",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IJON": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "IJON",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IMF": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "IMF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "InsTrim": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "InsTrim",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IvySyn": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "IvySyn",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Jackalope": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Jackalope",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Janus": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Janus",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "KRACE": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Krace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kelinci": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "AFL-based Fuzzing for Java with Kelinci",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KernelFuzzer": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "KernelFuzzer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KextFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "KextFuzz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "LOKI": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "LOKI",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Learn&Fuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Learn&Fuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MALintent": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "MALintent",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "MC²": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "MC^2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MEUZZ": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "MEUZZ",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MINER": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "MINER",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "MTF-Storm": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "MTF-Storm:a high performance fuzzer for Modbus/TCP",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ManuFuzzer": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "ManuFuzzer",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Matryoshka": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Matryoshka",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MiniFuzz": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "MiniFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mutiny": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Mutiny",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PGFUZZ": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "PGFUZZ",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ParmeSan": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "ParmeSan",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "Parmesan",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QSYM": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "QSYM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "QSym",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QuickFuzz": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "QuickFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RESTler": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "REST-ler",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RGFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "RGFuzz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "RVISmith": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "RVISmith",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Razzer": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Razzer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rehepapp": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Rehepapp",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "ResolverFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "ResolverFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SAVIOR": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "Savior",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SDFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "SDFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SGFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "SGFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SQLRight": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "SQLRight",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SharpFuzz": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "SharpFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Shellphish Fuzzer": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "Shellphish Fuzzer",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Skyfire": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Skyfire",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SpecFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "SpecFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SyzDirect": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "SyzDirect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SyzGen": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "SyzGen",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SyzTrust": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "SyzTrust",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "T-Fuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "T-Fuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "T-Fuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Transynther": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "Transynther",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Unicorefuzz": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "Unicorefuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WINNIE": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "WINNIE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WebGL Fuzzer": [
+  {
+   "source": "https://github.com/secfigo/Awesome-Fuzzing",
+   "text": "WebGL Fuzzer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Weizz-Fuzzer": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "Weizz-Fuzzer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WineAFL++": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "WineAFLplusplusDEMO",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WuppieFuzz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "WuppieFuzz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "afl-compiler-fuzzer": [
+  {
+   "source": "https://github.com/s4n7h0/Awesome-AFL",
+   "text": "afl-compiler-fuzzer",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "autofz": [
+  {
+   "source": "https://github.com/cpuu/awesome-fuzzing",
+   "text": "autofz",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "libafl_libfuzzer": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "libafl_libfuzzer",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "pythia_effect_bb": [
+  {
+   "source": "https://github.com/google/fuzzbench/tree/master/fuzzers",
+   "text": "pythia_effect_bb",
+   "via": "authority-finds.py (fuzzer.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

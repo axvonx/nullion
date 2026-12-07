@@ -1,0 +1,596 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## tcp-congestion-control-algorithm · Name a TCP congestion control algorithm
+- / net · ×1
+- 1. Introduction · ×1
+- 1.0e-02 · ×1
+- 1.0e-03 · ×1
+- 1.0e-04 · ×1
+- 1.0e-05 · ×1
+- 1.0e-06 · ×1
+- 1.0e-07 · ×1
+- 1.0e-08 · ×1
+- 10.1109/SURV.2010.042710.00114 · ×1
+- 10.17487/RFC2581 · ×1
+- 10.3390/s21134510 · ×1
+- 2. Definitions · ×1
+- 3. Congestion Control Algorithms · ×1
+- 3.1. Slow Start and Congestion Avoidance · ×1
+- 3.2. Fast Retransmit/Fast Recovery · ×1
+- 4. Additional Considerations · ×1
+- 4.1. Restarting Idle Connections · ×1
+- 4.2. Generating Acknowledgments · ×1
+- 4.3. Loss Recovery Mechanisms · ×1
+- 5. Security Considerations · ×1
+- 6. Changes between RFC 2001 and RFC 2581 · ×1
+- 7. Changes Relative to RFC 2581 · ×1
+- 8. Acknowledgments · ×1
+- 9. References · ×1
+- 9. References 9.1. Normative References · ×1
+- 9.1. Normative References · ×1
+- 9.2. Informative References · ×1
+- AIMD- friendliness · ×1
+- About · ×1
+- About RFC Editor · ×1
+- About Us About RFC Editor · ×1
+- Abstract · ×1
+- Acknowledgments · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Add to Set Added to 1 Set · ×1
+- Add to Set Added to 2 Sets · ×1
+- Add to search · ×1
+- All Features · ×1
+- Appendix A · ×1
+- Appendix A Evolution of CUBIC since the Original Paper · ×1
+- Appendix B · ×1
+- Appendix B Proof of the Average CUBIC Window Size · ×1
+- August 2023 · ×1
+- Author Resources · ×1
+- Authors' Addresses · ×1
+- BBRv1 [ 44 ] · ×1
+- BBRv2 [ 45 ] · ×1
+- BCP 14 · ×1
+- BCP 78 · ×1
+- BIC [ 34 ] · ×1
+- Behavior for Application- Limited Flows · ×1
+- BibTeX · ×1
+- Blog · ×1
+- Bob Briscoe ¶ · ×1
+- Browse all RFCs · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C2TCP [ 12 ] [ 13 ] · ×1
+- C2TCP [ 13 ] [ 12 ] · ×1
+- CC Algorithm · ×1
+- CJ89 · ×1
+- CUBIC Congestion Control · ×1
+- CUBIC [ 35 ] · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Christian Huitema ¶ · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Compact HTML · ×1
+- Compact HTML , · ×1
+- Company About · ×1
+- Compound [ 42 ] · ×1
+- Concave Region · ×1
+- Constants of Interest · ×1
+- Contact · ×1
+- Conventions · ×1
+- Convex Region · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Copyright Notice · ×1
+- Copyright and License information · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Datatracker · ×1
+- Definitions · ×1
+- Design Principles of CUBIC · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Difficult Environments · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Document Queue · ×1
+- Documentation · ×1
+- Download RFCs · ×1
+- E. Blanton · ×1
+- Enterprises · ×1
+- Errata in RFCs · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Evolution of CUBIC since the Original Paper · ×1
+- Expand sidebar · ×1
+- Explore Trending repos · ×1
+- FAST [ 41 ] · ×1
+- FF96 · ×1
+- Fairness to Reno · ×1
+- Fairness within the Alternative Congestion Control Algorithm · ×1
+- Fast Convergence · ×1
+- Figure 1 · ×1
+- Figure 10 · ×1
+- Figure 11 · ×1
+- Figure 12 · ×1
+- Figure 2 · ×1
+- Figure 3 · ×1
+- Figure 4 · ×1
+- Figure 5 · ×1
+- Figure 6 · ×1
+- Figure 7 · ×1
+- Figure 8 · ×1
+- Figure 9 · ×1
+- Financial services · ×1
+- Find IPR Disclosures from the IETF · ×1
+- For Authors How RFCs are created · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Gorry Fairhurst ¶ · ×1
+- Government · ×1
+- HTH98 · ×1
+- HTML · ×1
+- HTML , · ×1
+- Healthcare · ×1
+- HighSpeed [ 32 ] · ×1
+- Hoe96 · ×1
+- Home · ×1
+- How RFCs are created · ×1
+- How can I use RFCs? · ×1
+- I. Rhee · ×1
+- I. Rhee , · ×1
+- IAB.org · ×1
+- IANA Considerations · ×1
+- IETF · ×1
+- IETF.org · ×1
+- IRTF.org · ×1
+- Incremental Deployment · ×1
+- Independent Submissions · ×1
+- Informative References · ×1
+- Insights · ×1
+- Integrations · ×1
+- Internet Engineering Task Force · ×1
+- Introduction · ×1
+- Investigating a Range of Environments · ×1
+- Jac88 · ×1
+- Jac90 · ×1
+- Jonathan Morton ¶ · ×1
+- Juhamatti Kuusisaari ¶ · ×1
+- Junho Choi ¶ · ×1
+- Kconfig · ×1
+- L. Eggert · ×1
+- L. Xu · ×1
+- L. Xu , · ×1
+- Loss Rate P · ×1
+- M. Allman · ×1
+- M. Allman , · ×1
+- MM96a · ×1
+- MM96b · ×1
+- Makefile · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Markku Kojo ¶ · ×1
+- Martin Duke ¶ · ×1
+- Martin Thomson ¶ · ×1
+- Matt Mathis ¶ · ×1
+- Matt Olson ¶ · ×1
+- Meetings · ×1
+- Michael Welzl ¶ · ×1
+- Mirja Kühlewind ¶ · ×1
+- Mohit P. Tahiliani ¶ · ×1
+- Multiplicative Decrease · ×1
+- Name · ×1
+- Neal Cardwell ¶ · ×1
+- New Vegas [ 38 ] · ×1
+- NewReno [ 29 ] · ×1
+- Nonprofits · ×1
+- Normative References · ×1
+- PMC Copyright notice · ×1
+- Partners · ×1
+- Pax97 · ×1
+- Performance with Misbehaving Nodes and Outside Attackers · ×1
+- Plain Text · ×1
+- Plain Text , · ×1
+- Praveen Balasubramanian ¶ · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Principle 1 for the CUBIC Increase Function · ×1
+- Principle 2 for Reno- Friendliness · ×1
+- Principle 3 for RTT-Fairness · ×1
+- Principle 4 for the CUBIC Decrease Factor · ×1
+- Privacy · ×1
+- Privacy Statement · ×1
+- Projects · ×1
+- Proof of the Average CUBIC Window Size · ×1
+- Protection against Congestion Collapse · ×1
+- RFC · ×1
+- RFC 1122 · ×1
+- RFC 1191 · ×1
+- RFC 2001 · ×1
+- RFC 2018 · ×1
+- RFC 2119 · ×1
+- RFC 2414 · ×1
+- RFC 2525 · ×1
+- RFC 2581 · ×1
+- RFC 2883 · ×1
+- RFC 2988 · ×1
+- RFC 3042 · ×1
+- RFC 3168 · ×1
+- RFC 3390 · ×1
+- RFC 3465 · ×1
+- RFC 3517 · ×1
+- RFC 3782 · ×1
+- RFC 4821 · ×1
+- RFC 5681 · ×1
+- RFC 5681 Errata · ×1
+- RFC 813 · ×1
+- RFC 8312 · ×1
+- RFC 9438 · ×1
+- RFC 9438 Errata · ×1
+- RFC Editor · ×1
+- RFC Publication Process · ×1
+- RFC1122 · ×1
+- RFC1191 · ×1
+- RFC2001 · ×1
+- RFC2018 · ×1
+- RFC2119 · ×1
+- RFC2414 · ×1
+- RFC2525 · ×1
+- RFC2581 · ×1
+- RFC2883 · ×1
+- RFC2988 · ×1
+- RFC3042 · ×1
+- RFC3168 · ×1
+- RFC3390 · ×1
+- RFC3465 · ×1
+- RFC3517 · ×1
+- RFC3782 · ×1
+- RFC4821 · ×1
+- RFC793 · ×1
+- RFC813 · ×1
+- RFCs by Subject · ×1
+- Randall Stewart ¶ · ×1
+- Read aloud · ×1
+- Read work in progress · ×1
+- Reload · ×1
+- Reno TCP · ×1
+- Reno [ 27 ] · ×1
+- Reno-Friendly Region · ×1
+- Report a Bug · ×1
+- Reports · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Responses to Sudden or Transient Events · ×1
+- Richard Scheffenegger ¶ · ×1
+- Rod Grimes ¶ · ×1
+- S. Ha · ×1
+- S. Ha , · ×1
+- SACK [ 30 ] · ×1
+- SCWA99 · ×1
+- Scalable TCP [ 33 ] · ×1
+- Search · ×1
+- Search in PMC · ×1
+- Search in PubMed · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Section · ×1
+- Section 2 · ×1
+- Section 3 · ×1
+- Section 3.1 · ×1
+- Section 3.4 · ×1
+- Section 4 · ×1
+- Section 4.2 · ×1
+- Section 4.3 · ×1
+- Section 4.6 · ×1
+- Section 5 · ×1
+- Section 5.8 · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security Considerations · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- September 2009 · ×1
+- Sign up · ×1
+- Skip to TOC · ×1
+- Skip to content · ×1
+- Skip to main content · ×1
+- Slow Start · ×1
+- Small and medium teams · ×1
+- Spencer Dawkins ¶ · ×1
+- Spurious Congestion Events · ×1
+- Spurious Fast Retransmits · ×1
+- Spurious Timeouts · ×1
+- Startups · ×1
+- Status · ×1
+- Status of This Memo · ×1
+- Ste94 · ×1
+- Style Guide · ×1
+- Subscribe 4 subscribed · ×1
+- Subscribe 5 subscribed · ×1
+- Support Customer support · ×1
+- System Status · ×1
+- TCP · ×1
+- TCP Maintenance and Minor Extensions · ×1
+- TXT · ×1
+- TXT , · ×1
+- Table 1 · ×1
+- Table 2 · ×1
+- Table 3 · ×1
+- Tahoe [ 22 ] · ×1
+- Terms · ×1
+- The RFC Series What is an RFC? · ×1
+- Throughput · ×1
+- Timeout · ×1
+- Tom Henderson ¶ · ×1
+- Tom Petch ¶ · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- User menu Theme · ×1
+- Using Spare Capacity · ×1
+- V. Goel · ×1
+- V. Goel , · ×1
+- V. Paxson · ×1
+- V. Paxson , · ×1
+- Variables of Interest · ×1
+- Vegas [ 36 ] · ×1
+- Vegas+ [ 37 ] · ×1
+- Vegas-A [ 39 ] · ×1
+- Vegas-V [ 40 ] · ×1
+- View all files · ×1
+- View full-text article in PMC · ×1
+- View history of RFC 5681 · ×1
+- View history of RFC 9438 · ×1
+- View in NLM Catalog · ×1
+- WS95 · ×1
+- Web and Internet Transport · ×1
+- Web and Internet Transport Area · ×1
+- Wesley Rosenblum ¶ · ×1
+- Westwood [ 31 ] · ×1
+- What is an RFC? · ×1
+- Why GitHub · ×1
+- Window Increase Function · ×1
+- XML · ×1
+- XML , · ×1
+- YeAH [ 43 ] · ×1
+- Yoav Nir ¶ · ×1
+- Yoshifumi Nishida ¶ · ×1
+- Yuchung Cheng ¶ · ×1
+- according to whom? · ×1
+- acknowledgment · ×1
+- add-on · ×1
+- af_inet.c · ×1
+- ah4.c · ×1
+- algorithms · ×1
+- arp.c · ×1
+- bandwidth · ×1
+- bandwidth-delay product · ×1
+- bpf_tcp_ca.c · ×1
+- bpf_tcp_ops.c · ×1
+- briefly explain the design principles of CUBIC · ×1
+- cellular networks · ×1
+- cipso_ipv4.c · ×1
+- citation needed · ×1
+- cite · ×1
+- cloud computing · ×1
+- congestion control · ×1
+- congestion window · ×1
+- congestive collapse · ×1
+- cwnd · ×1
+- data link layer · ×1
+- datagram.c · ×1
+- devinet.c · ×1
+- doi · ×1
+- end-to-end principle · ×1
+- esp4.c · ×1
+- esp4_offload.c · ×1
+- failed verification · ×1
+- fairness · ×1
+- fast retransmit · ×1
+- fib_frontend.c · ×1
+- fib_lookup.h · ×1
+- fib_notifier.c · ×1
+- fib_rules.c · ×1
+- fib_semantics.c · ×1
+- fib_trie.c · ×1
+- flow control · ×1
+- fou_bpf.c · ×1
+- fou_core.c · ×1
+- fou_nl.c · ×1
+- fou_nl.h · ×1
+- ftp://ftp.ee.lbl.gov/papers/congavoid.ps.Z · ×1
+- ftp://ftp.ee.lbl.gov/papers/sacks.ps.Z · ×1
+- ftp://ftp.isi.edu/end2end/end2end-interest-1990.mail · ×1
+- goodput · ×1
+- gre_demux.c · ×1
+- gre_offload.c · ×1
+- http://trustee.ietf.org/license-info · ×1
+- http://www.cs.purdue.edu/homes/eblanton/ · ×1
+- http://www.icir.org/mallman/ · ×1
+- http://www.icir.org/vern/ · ×1
+- http://www.psc.edu/networking/papers/FACKnotes/current · ×1
+- http://www.psc.edu/networking/papers/papers.html · ×1
+- https:// arxiv .org /abs /2305 .10581 · ×1
+- https:// cse .unl .edu /~xu/ · ×1
+- https:// doi .org /10 .1016/j .comnet .2006 .11 .005 · ×1
+- https:// doi .org /10 .1016/j .comnet .2008 .10 .012 · ×1
+- https:// doi .org /10 .1016/j .comnet .2011 .01 .014 · ×1
+- https:// doi .org /10 .1109 /cloudnet .2013 .6710576 · ×1
+- https:// doi .org /10 .1109 /infcom .2004 .1354672 · ×1
+- https:// doi .org /10 .1109 /lcn .2016 .121 · ×1
+- https:// doi .org /10 .1109 /tmc .2015 .2500227 · ×1
+- https:// doi .org /10 .1109 /tnet .2021 .3078161 · ×1
+- https:// doi .org /10 .1145 /1400097 .1400105 · ×1
+- https:// doi .org /10 .1145 /956981 .956989 · ×1
+- https:// eggert .org/ · ×1
+- https:// netstech .org /sangtaeha/ · ×1
+- https:// trustee .ietf .org /license- info · ×1
+- https:// www .icir .org /tfrc /aimd .pdf · ×1
+- https:// www .rfc- editor .org /info /rfc2119 · ×1
+- https:// www .rfc- editor .org /info /rfc2883 · ×1
+- https:// www .rfc- editor .org /info /rfc2914 · ×1
+- https:// www .rfc- editor .org /info /rfc3168 · ×1
+- https:// www .rfc- editor .org /info /rfc3522 · ×1
+- https:// www .rfc- editor .org /info /rfc3649 · ×1
+- https:// www .rfc- editor .org /info /rfc3708 · ×1
+- https:// www .rfc- editor .org /info /rfc3742 · ×1
+- https:// www .rfc- editor .org /info /rfc4015 · ×1
+- https:// www .rfc- editor .org /info /rfc5033 · ×1
+- https:// www .rfc- editor .org /info /rfc5348 · ×1
+- https:// www .rfc- editor .org /info /rfc5681 · ×1
+- https:// www .rfc- editor .org /info /rfc5682 · ×1
+- https:// www .rfc- editor .org /info /rfc6298 · ×1
+- https:// www .rfc- editor .org /info /rfc6582 · ×1
+- https:// www .rfc- editor .org /info /rfc6675 · ×1
+- https:// www .rfc- editor .org /info /rfc6937 · ×1
+- https:// www .rfc- editor .org /info /rfc7567 · ×1
+- https:// www .rfc- editor .org /info /rfc7661 · ×1
+- https:// www .rfc- editor .org /info /rfc8174 · ×1
+- https:// www .rfc- editor .org /info /rfc8312 · ×1
+- https:// www .rfc- editor .org /info /rfc8511 · ×1
+- https:// www .rfc- editor .org /info /rfc8985 · ×1
+- https:// www .rfc- editor .org /info /rfc9000 · ×1
+- https:// www .rfc- editor .org /info /rfc9002 · ×1
+- https:// www .rfc- editor .org /info /rfc9260 · ×1
+- https:// www .rfc- editor .org /info /rfc9406 · ×1
+- https:// www .rfc- editor .org /info /rfc9438 · ×1
+- https://creativecommons.org/licenses/by/4.0/ · ×1
+- https://doi.org/10.17487/RFC5681 · ×1
+- https://doi.org/10.17487/RFC9438 · ×1
+- icmp.c · ×1
+- igmp.c · ×1
+- igmp_internal.h · ×1
+- improve this section · ×1
+- inet_connection_sock.c · ×1
+- inet_diag.c · ×1
+- inet_fragment.c · ×1
+- inet_hashtables.c · ×1
+- inet_timewait_sock.c · ×1
+- inetpeer.c · ×1
+- injongrhee @gmail .com · ×1
+- internet hosts · ×1
+- ip_forward.c · ×1
+- ip_fragment.c · ×1
+- ip_gre.c · ×1
+- ip_input.c · ×1
+- ip_options.c · ×1
+- ip_output.c · ×1
+- ip_sockglue.c · ×1
+- ip_tunnel.c · ×1
+- ip_tunnel_core.c · ×1
+- ip_vti.c · ×1
+- ipcomp.c · ×1
+- ipconfig.c · ×1
+- ipip.c · ×1
+- ipmr.c · ×1
+- ipmr_base.c · ×1
+- lars @eggert .org · ×1
+- latency · ×1
+- linux · ×1
+- long fat networks · ×1
+- max-min fairness · ×1
+- maximum segment size · ×1
+- metrics.c · ×1
+- net · ×1
+- netfilter · ×1
+- netfilter.c · ×1
+- netlink.c · ×1
+- networks with a small bandwidth- delay product · ×1
+- networks with short RTTs · ×1
+- nexthop.c · ×1
+- online gaming · ×1
+- operating systems · ×1
+- packet loss · ×1
+- parent directory · ×1
+- ping.c · ×1
+- proc.c · ×1
+- proportional control · ×1
+- protocol stacks · ×1
+- protocol.c · ×1
+- provide the exact specification of CUBIC · ×1
+- raw.c · ×1
+- raw_diag.c · ×1
+- receive window · ×1
+- removed · ×1
+- reuse one connection · ×1
+- rfc-dist Info Page · ×1
+- rfc-interest Info Page · ×1
+- round-trip delay time · ×1
+- route.c · ×1
+- sangtae .ha @colorado .edu · ×1
+- section · ×1
+- section 2 · ×1
+- section 4.1 · ×1
+- section 4.3 · ×1
+- section 5 · ×1
+- sharing features · ×1
+- sliding window · ×1
+- slow start · ×1
+- sources · ×1
+- speed of convergence · ×1
+- ssthresh · ×1
+- syncookies.c · ×1
+- sysctl_net_ipv4.c · ×1
+- system administrator · ×1
+- t current · ×1
+- tcp.c · ×1
+- tcp_ao.c · ×1
+- tcp_bbr.c · ×1
+- tcp_bic.c · ×1
+- tcp_bpf.c · ×1
+- tcp_cdg.c · ×1
+- tcp_cong.c · ×1
+- tcp_cubic.c · ×1
+- tcp_dctcp.c · ×1
+- tcp_dctcp.h · ×1
+- tcp_diag.c · ×1
+- tcp_fastopen.c · ×1
+- tcp_highspeed.c · ×1
+- tcp_htcp.c · ×1
+- tcp_hybla.c · ×1
+- tcp_illinois.c · ×1
+- tcp_input.c · ×1
+- tcp_ipv4.c · ×1
+- tcp_lp.c · ×1
+- tcp_metrics.c · ×1
+- tcp_minisocks.c · ×1
+- tcp_nv.c · ×1
+- tcp_offload.c · ×1
+- tcp_output.c · ×1
+- tcp_plb.c · ×1
+- tcp_recovery.c · ×1
+- tcp_roccet.c · ×1
+- tcp_scalable.c · ×1
+- tcp_timer.c · ×1
+- tcp_ulp.c · ×1
+- tcp_vegas.c · ×1
+- tcp_vegas.h · ×1
+- tcp_veno.c · ×1
+- tcp_westwood.c · ×1
+- tcp_yeah.c · ×1
+- torvalds · ×1
+- tunnel4.c · ×1
+- udp.c · ×1
+- udp_bpf.c · ×1
+- udp_diag.c · ×1
+- video conferencing · ×1
+- vidhi_ goel @apple .com · ×1
+- virtual reality · ×1
+- web advertising · ×1
+- web browsers · ×1
+- web server · ×1
+- wireless networks · ×1
+- xu@unl .edu · ×1
+- · Report a Bug · ×1
+- · Version 1.187.0 · ×1
+

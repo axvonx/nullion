@@ -1,0 +1,696 @@
+# Missed-guess triage: lock.md (2026-12-07)
+
+## lock · Name a type of lock
+
+- A description of what robust futexes are (×1): not an answer: Page text describing futexes, not a lock type name.
+- About Manpages (×1): not an answer: Documentation heading, not a lock.
+- About Stacks (×1): not an answer: Documentation heading, not a lock.
+- About the Thread Pool Example (×1): not an answer: Documentation heading, not a lock.
+- Access the Signal Mask of the Calling Thread (×1): not an answer: Page text about signal masks, not a lock.
+- Access to Oracle Support (×1): not an answer: Support page text, not a lock.
+- Accessing the Signal Mask of the Calling Thread (×1): not an answer: Page text about signal masks, not a lock.
+- Acquiring a Non-Blocking Read Lock on a Read-Write Lock (×1): not an answer: Page text describing an operation, not a named lock type.
+- Acquiring a Non-Blocking Spin Lock (×1): not an answer: Page text describing an operation; the underlying spin lock is not named as a standalone answer.
+- Acquiring a Non-blocking Write Lock on a Read-Write Lock (×1): not an answer: Page text describing an operation, not a named lock type.
+- Acquiring the Read Lock on Read-Write Lock (×1): not an answer: Page text describing an operation, not a named lock type.
+- Acquiring the Thread Identifier (×1): not an answer: Page text about thread IDs, not a lock.
+- Acquiring the Write Lock on a Read-Write Lock (×1): not an answer: Page text describing an operation, not a named lock type.
+- Administration (×1): not an answer: Generic heading, not a lock.
+- Alabaster 0.7.16 (×1): not an answer: Sphinx documentation theme, not a lock.
+- Alarms (×1): not an answer: Refers to alarm signals, not a lock.
+- All development-process docs (×1): not an answer: Documentation text, not a lock.
+- Allocating Stack Space for Threads (×1): not an answer: Page text about thread stacks, not a lock.
+- Alternate Threads Library (×1): not an answer: Names a threading library, not a lock.
+- Alternatives to getc and putc (×1): not an answer: Page text about I/O functions, not a lock.
+- Appendix A Extended Example (×1): not an answer: Documentation heading, not a lock.
+- Async-Signal-Safe Functions in Oracle Solaris Threads (×1): not an answer: Documentation heading, not a lock.
+- Asynchronous I/O Operations (×1): not an answer: Refers to I/O operations, not a lock.
+- BUF_LOCK (×1): **to the Inbox** (judge unsure) as BUF_LOCK (heisenbug): Looks like a code identifier for a buffer lock, but I cannot confirm it names a specific lock type from a known codebase or reference.
+- BUGS (×1): not an answer: Man page section heading, not a lock.
+- BUS_SETUP_INTR (×1): not an answer: An interrupt or bus-setup identifier, not a locking primitive.
+- Back to top (×1): not an answer: Page navigation text, not a lock.
+- Benefiting From Multithreading (×1): not an answer: A section heading from documentation, not a lock.
+- Block on a Semaphore Count (×1): not an answer: A description of a semaphore operation, not a named lock type.
+- Blocking For a Specified Interval (×1): not an answer: Descriptive page text about timed waits, not a lock.
+- Blocking Until a Specified Time (×1): not an answer: Descriptive page text about timed waits, not a lock.
+- Blocking on a Condition Variable (×1): not an answer: A description of waiting, not a named lock type.
+- Blocking on a Semaphore Count (×1): not an answer: A description of a semaphore operation, not a named lock type.
+- Build system (×1): not an answer: A software build tool, not a lock.
+- CPU Local Locks (×1): the model's name 'local_lock' is already in the bank: The Linux kernel's local_lock API provides per-CPU locking for data protection.
+- CPU Local Locks local_lock_t (×1): the model's name 'local_lock_t' is already in the bank: The Linux kernel's local_lock_t type is the per-CPU lock primitive behind the local_lock API.
+- CPU affinity (×1): not an answer: Pins threads to CPUs for scheduling, not a locking mechanism.
+- CPU architectures (×1): not an answer: A hardware design category, not a lock.
+- CPU local locks (×1): the model's name 'local_lock' is already in the bank: The Linux kernel's local_lock API provides per-CPU locking for data protection.
+- Cache Allocation Technology (×1): not an answer: A CPU cache partitioning feature, not a lock.
+- Calling an Initialization Routine for a Thread (×1): not an answer: A documentation heading about thread setup, not a lock.
+- Cancel a Thread (×1): not an answer: A thread operation, not a lock.
+- Chapter 1 Covering Multithreading Basics (×1): not an answer: A book chapter title, not a lock.
+- Chapter 2 Basic Threads Programming (×1): not an answer: A book chapter title, not a lock.
+- Chapter 3 Thread Attributes (×1): not an answer: A book chapter title, not a lock.
+- Chapter 4 Programming with Synchronization Objects (×1): not an answer: A book chapter title, not a specific lock type.
+- Chapter 5 Programming With the Oracle Solaris Software (×1): not an answer: A book chapter title, not a lock.
+- Chapter 6 Programming With Oracle Solaris Threads (×1): not an answer: A book chapter title, not a lock.
+- Chapter 7 Safe and Unsafe Interfaces (×1): not an answer: A book chapter title, not a lock.
+- Chapter 8 Compiling and Debugging (×1): not an answer: A book chapter title, not a lock.
+- Chapter 9 Programming Guidelines (×1): not an answer: Page heading from documentation, not a lock.
+- Chinese (×1): not an answer: A language, not a locking primitive.
+- Choosing Oracle Solaris or POSIX Threads (×1): not an answer: Documentation page text, not a lock.
+- Code Examples of Mutex Locking (×1): not an answer: Documentation page text; the mutex itself is already a valid answer.
+- Code Locking (×1): **to the Inbox** as Code locking (race): A locking granularity scheme in multithreaded kernel design where one lock guards all of the code.
+- Code of conduct (×1): not an answer: Community policy document, not a lock.
+- Combining Threads and RPC (×1): not an answer: Documentation page text, not a lock.
+- Common Oversights in Multithreaded Programs (×1): not an answer: Documentation page text, not a lock.
+- Comparing APIs for Oracle Solaris Threads and POSIX Threads (×1): not an answer: Documentation page text, not a lock.
+- Compiling a Multithreaded Application (×1): not an answer: Documentation page text, not a lock.
+- Compiling and Linking a Multithreaded Program (×1): not an answer: Documentation page text, not a lock.
+- Compiling and Linking in a Mixed Threads Environment (×1): not an answer: Documentation page text, not a lock.
+- Compiling and Linking in the POSIX Threads Environment (×1): not an answer: Documentation page text, not a lock.
+- Conclusion (×1): not an answer: Documentation section heading, not a lock.
+- Concurrency and Parallelism (×1): not an answer: A general concept, not a locking primitive.
+- Condition Variable Attributes (×1): not an answer: Configuration attributes of a condition variable, not a lock type.
+- Condition Variables With Interprocess Scope (×1): not an answer: Documentation page text, not a lock.
+- Condition Variables With Intraprocess Scope (×1): not an answer: Documentation page text, not a lock.
+- Configure CPUs for real-time processing (×1): not an answer: System configuration instruction, not a lock.
+- Context: (×1): not an answer: Page label fragment, not a lock.
+- Continuing a Suspended Thread (×1): not an answer: Documentation page text, not a lock.
+- Contribute to this page (×1): not an answer: Website UI text, not a lock.
+- Converted to HTML: (×1): not an answer: Page metadata text, not a lock.
+- Core API (×1): not an answer: A generic API label, not a lock.
+- Counting Semaphores Overview (×1): the model's name 'Counting semaphore' is already in the bank: A counting semaphore is a synchronization primitive that guards access to a limited pool of resources.
+- Create a Real-time Ubuntu Core image (×1): not an answer: Page heading from Ubuntu documentation, not a lock.
+- Create a Real-time Ubuntu VM using KVM (×1): not an answer: Page heading about virtualization, not a lock.
+- Creating a Cancellation Point (×1): not an answer: Thread cancellation documentation heading, not a lock.
+- Creating a Default Thread (×1): not an answer: Thread documentation heading, not a lock.
+- Creating a Key for Thread-Specific Data (×1): not an answer: Thread-specific data documentation heading, not a lock.
+- Creating a Thread With a Specified Priority (×1): not an answer: Thread documentation heading, not a lock.
+- Creating a Thread-Specific Data Key (×1): not an answer: Thread-specific data documentation heading, not a lock.
+- Creating and Using Threads (×1): not an answer: Thread documentation heading, not a lock.
+- DESCRIPTION (×1): not an answer: Man-page section heading, not a lock.
+- Data Locking (×1): **to the Inbox** (judge unsure) as Data Locking (race): Generic phrase for locking data; unclear whether it names a specific scheme.
+- Deadlocks Related to Scheduling (×1): not an answer: Documentation heading about deadlocks, not a lock.
+- Debugging a Multithreaded Program (×1): not an answer: Documentation heading, not a lock.
+- Decrement a Semaphore Count (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Decrementing a Semaphore Count (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Deleting the Thread-Specific Data Key (×1): not an answer: Documentation heading, not a lock.
+- Destroy a Mutex (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroy the Semaphore State (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying a Barrier Attributes Object (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying a Condition Variable (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying a Mutex Attribute Object (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying a Read-Write Lock (×1): not an answer: Documentation heading describing an operation; the lock type itself is valid but this is not one.
+- Destroying a Read-Write Lock Attribute (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying a Synchronization Barrier (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying the Condition Variable State (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying the Read-Write Lock State (×1): not an answer: Documentation heading describing an operation, not a lock type.
+- Destroying the Semaphore State (×1): not an answer: Page heading, not a lock type.
+- Detecting Data Races and Deadlocks Using Thread Analyzer (×1): not an answer: Page heading about a tool, not a lock type.
+- Development process (×1): not an answer: Generic page text, not a lock type.
+- Development tools (×1): not an answer: Generic page text, not a lock type.
+- Download Real-time Ubuntu kernel source code (×1): not an answer: Page text, not a lock type.
+- Driver APIs (×1): not an answer: Page text, not a lock type.
+- Enable Real-time Ubuntu (×1): not an answer: Page text, not a lock type.
+- Enabling or Disabling Cancellation (×1): not an answer: Thread cancellation page heading, not a lock type.
+- Example of Creating a Prioritized Thread (×1): not an answer: Example heading, not a lock type.
+- Example of Nested Locking With a Circularly-Linked List (×1): not an answer: Example heading, not a lock type.
+- Example of Producer and Consumer Problem (×1): not an answer: Example heading for a classic problem, not a lock type.
+- Examples of Threads Programs (×1): not an answer: Page text, not a lock type.
+- Examples of Using Lock Hierarchies (×1): not an answer: Example heading, not a lock type.
+- Examples of Using Nested Locking With a Singly-Linked List (×1): not an answer: Example heading, not a lock type.
+- Exit Print View (×1): not an answer: Web UI text, not a lock type.
+- Explanation (×1): not an answer: Generic page text, not a lock type.
+- Explanation Linux kernel schedulers (×1): not an answer: Page text about schedulers, not a lock type.
+- Extending Traditional Signals (×1): not an answer: Page heading about signals, not a lock type.
+- Fault injection (×1): not an answer: A testing technique, not a lock type.
+- Feedback (×1): not an answer: Generic page text, not a lock type.
+- Finishing Up (×1): not an answer: Generic page text, not a lock type.
+- Firmware (×1): not an answer: A software layer, not a lock type.
+- Firmware and Devicetree (×1): not an answer: Page heading, not a lock type.
+- Fixed Priority Scheduling (×1): not an answer: A CPU scheduling policy, not a lock type.
+- Fork-All Model (×1): not an answer: A process-forking model, not a lock type.
+- Fork-One Model (×1): not an answer: Describes POSIX fork behaviour in multithreaded programs, not a lock.
+- Fork-One Safety Problem and Solution (×1): not an answer: A section of POSIX rationale about fork safety, not a locking primitive.
+- Forking Issues in Process Creation (×1): not an answer: A discussion of process creation hazards, not a lock.
+- Forking Safely (×1): not an answer: A how-to topic about fork, not a lock.
+- FreeBSD (×1): not an answer: An operating system, not a lock.
+- Function Comparison Table (×1): not an answer: A reference table heading, not a lock.
+- Further Reading (×1): not an answer: Page text, not a lock.
+- Futex Requeue PI (×1): **to the Inbox** as Futex Requeue PI (race): A Linux futex operation (FUTEX_CMP_REQUEUE_PI) that implements priority-inheritance-aware requeueing for locks.
+- Generic Mutex Subsystem (×1): **to the Inbox** as Generic Mutex Subsystem (race): The Linux kernel's generic mutex implementation, documented under that title in mutex-design.txt.
+- Getting Thread-Specific Data (×1): not an answer: Concerns pthread_getspecific, not a lock.
+- Getting a Barrier Process-Shared Attribute (×1): not an answer: Concerns reading a barrier attribute, not a lock type.
+- Getting a Read-Write Lock Attribute (×1): not an answer: Concerns reading a rwlock attribute, not a lock type.
+- Getting the Clock Selection Condition Variable (×1): not an answer: Concerns reading a condvar attribute, not a lock type.
+- Getting the Detach State (×1): not an answer: Concerns a thread attribute, not a lock.
+- Getting the Inherited Scheduling Policy (×1): not an answer: Concerns a thread scheduling attribute, not a lock.
+- Getting the Minimal Stack Size (×1): not an answer: Concerns a thread stack attribute, not a lock.
+- Getting the Mutex Attribute's Priority Ceiling (×1): not an answer: Concerns reading a mutex attribute, not a lock type.
+- Getting the Mutex Attribute's Protocol (×1): not an answer: Concerns reading a mutex attribute, not a lock type.
+- Getting the Mutex Type Attribute (×1): not an answer: Concerns reading a mutex attribute, not a lock type.
+- Getting the Mutex's Priority Ceiling (×1): not an answer: Concerns reading a mutex property, not a lock type.
+- Getting the Mutex's Robust Attribute (×1): not an answer: Concerns reading a mutex attribute, not a lock type.
+- Getting the Scheduling Parameters (×1): not an answer: Concerns thread scheduling, not a lock.
+- Getting the Scheduling Policy (×1): not an answer: Concerns thread scheduling, not a lock.
+- Getting the Scope of a Condition Variable (×1): not an answer: Concerns reading a condvar attribute, not a lock type.
+- Getting the Scope of a Mutex (×1): not an answer: Concerns reading a mutex attribute, not a lock type.
+- Getting the Stack Address and Size (×1): not an answer: Page heading for pthread stack attributes, not a lock.
+- Getting the Stack Guard Size (×1): not an answer: Page heading for a pthread attribute, not a lock.
+- Getting the Thread Concurrency Level (×1): not an answer: Page heading for pthread_getconcurrency, not a lock.
+- Getting the Thread Identifier (×1): not an answer: Page heading about thread IDs, not a lock.
+- Getting the Thread Policy and Scheduling Parameters (×1): not an answer: Page heading about thread scheduling, not a lock.
+- Getting the Thread-Specific Data Value (×1): not an answer: Page heading for thread-local storage access, not a lock.
+- Giant must be locked before other non-sleepable locks (×1): not an answer: A lock-ordering rule sentence, not a named lock type.
+- Global and Private Thread-Specific Data Example (×1): not an answer: Page heading for a code example, not a lock.
+- Hacking guide (×1): not an answer: Generic documentation heading, not a lock.
+- Hardware Spinlock Framework (×1): **to the Inbox** as Hardware Spinlock Framework (heisenbug): The Linux kernel's hwspinlock framework, a hardware-assisted spinlock mechanism for cross-processor mutual exclusion.
+- How-to guides (×1): not an answer: Generic documentation heading, not a lock.
+- How-to guides Enable Real-time Ubuntu (×1): not an answer: Documentation page title, not a lock.
+- I/O Issues (×1): not an answer: Generic documentation heading, not a lock.
+- I/O as a Remote Procedure Call (×1): not an answer: Documentation heading about an I/O design pattern, not a lock.
+- INTERACTIONS (×1): not an answer: Generic section heading, not a lock.
+- Improving Application Responsiveness (×1): not an answer: Documentation heading, not a lock.
+- Improving Program Structure (×1): not an answer: Documentation heading, not a lock.
+- Including <thread.h> or <pthread.h> (×1): not an answer: Page heading about header files, not a lock.
+- Incrementing a Semaphore (×1): not an answer: A section heading describing an operation, not a named lock type.
+- Index A (×1): not an answer: Index section label, not a lock.
+- Index B (×1): not an answer: Index section label, not a lock.
+- Index C (×1): not an answer: Index section label, not a lock.
+- Index D (×1): not an answer: Index section label, not a lock.
+- Index E (×1): not an answer: Index section label, not a lock.
+- Index F (×1): not an answer: Index section label, not a lock.
+- Index G (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index I (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index J (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index K (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index L (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index M (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index N (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index Numbers and Symbols (×1): not an answer: An index section heading from a book, not a lock or synchronization scheme.
+- Index P (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index R (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index S (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index T (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index U (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index V (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index W (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Index X (×1): not an answer: An alphabetical index heading from a book, not a lock or synchronization scheme.
+- Initialize a Condition Variable (×1): not an answer: Documentation page heading for an init call; condition variables are signalling primitives, not a lock type.
+- Initialize a Read-Write Lock (×1): not an answer: Documentation page heading for an init procedure, not the name of a lock type.
+- Initializing Read-Write Locks With Interprocess Scope (×1): not an answer: Documentation page heading describing how to set up a lock's scope, not a lock type.
+- Initializing Read-Write Locks With Intraprocess Scope (×1): not an answer: Documentation page heading describing how to set up a lock's scope, not a lock type.
+- Initializing Semaphores With Interprocess Scope (×1): not an answer: Documentation page heading describing semaphore setup, not a named lock type.
+- Initializing Semaphores With Intraprocess Scope (×1): not an answer: Documentation page heading describing semaphore setup, not a named lock type.
+- Initializing a Barrier Attributes Object (×1): not an answer: Documentation page heading for an initialization procedure, not a lock or mutual-exclusion scheme.
+- Initializing a Condition Variable (×1): not an answer: Documentation page heading for an init procedure; condition variables are not a lock type.
+- Initializing a Condition Variable Attribute (×1): not an answer: Documentation page heading for an attribute setup procedure, not a lock type.
+- Initializing a Mutex Attribute Object (×1): not an answer: A documentation heading describing an action, not a named lock or locking scheme.
+- Initializing a Read-Write Lock (×1): not an answer: A documentation heading describing an action, not a named lock.
+- Initializing a Read-Write Lock Attribute (×1): not an answer: A documentation heading describing an action, not a named lock.
+- Initializing a Semaphore (×1): not an answer: A documentation heading describing an action, not a named lock.
+- Initializing a Spin Lock (×1): not an answer: A documentation heading describing an action, not a named lock.
+- Initializing a Synchronization Barrier (×1): not an answer: A documentation heading describing an action, not a named primitive.
+- Install real-time kernel on Ubuntu Core (×1): not an answer: An installation instruction, not a lock.
+- Interrupted Waits on Condition Variables (×1): not an answer: A documentation section heading about condition variable behaviour, not a named lock.
+- Isolate CPUs from general execution with cpusets (×1): not an answer: A how-to heading about CPU isolation, not a lock.
+- It is recursive (×1): not an answer: A phrase or joke, not a lock name.
+- Italian (×1): not an answer: A language, not a lock.
+- July 5 (×1): not an answer: A date, not a lock.
+- Kernel Lock Torture Test Operation (×1): not an answer: A section heading about the locktorture test, which tests locks but is not itself a lock.
+- Kernel boot parameters (×1): not an answer: A generic documentation topic, not a lock.
+- Kernel command-line parameters (×1): not an answer: A generic documentation topic, not a lock.
+- Kernel configuration options (×1): not an answer: A generic documentation topic, not a lock.
+- LOCKING (×1): not an answer: A generic word or heading, not a specific named lock.
+- LOCK_PROFILING (×1): not an answer: A kernel option for profiling locks, which is a diagnostic tool rather than a lock.
+- LWPs and Scheduling Classes (×1): not an answer: A documentation heading about scheduling, not a lock.
+- Legal Notices (×1): not an answer: Page text, not a lock.
+- Licensing rules (×1): not an answer: Not a lock.
+- Lightweight PI-futexes (×1): **to the Inbox** as Lightweight PI-futex (race): A priority-inheritance futex is a real Linux kernel locking primitive, documented in the kernel's locking docs.
+- Linking With -lrt for POSIX Semaphores (×1): not an answer: A build instruction heading, not a lock.
+- Linux kernel locks (×1): not an answer: A general topic, not a specific named lock.
+- Linux kernel locks Spinlocks rwlock_t (×1): **to the Inbox** (judge unsure) as Linux kernel locks Spinlocks rwlock_t (race): Contains real kernel locks (spinlock_t, rwlock_t) but reads as a multi-item heading, so it is unclear which single lock is meant.
+- Linux kernel schedulers (×1): not an answer: Schedulers decide which task runs next; they are not locks.
+- Livepatching (×1): not an answer: Livepatching is a kernel patching technique, not a lock.
+- Lock Statistics (×1): not an answer: Lock statistics is a kernel debugging feature that measures locks; it is not a lock type.
+- Lock types and their rules (×1): not an answer: This is the title of a documentation page, not a lock type.
+- Locking (×1): not an answer: Locking is a generic concept, not a named type of lock.
+- Locking Lock types and their rules (×1): not an answer: This is documentation page text, not a lock type.
+- Locking a Mutex (×1): not an answer: This is a heading describing an action, not a named lock type.
+- Locking a Mutex Before a Specified Absolute Time (×1): not an answer: This is a description of pthread_mutex_timedlock behaviour, not a lock type.
+- Locking a Mutex Within a Specified Time Interval (×1): not an answer: This is a description of a timed lock operation, not a lock type.
+- Locking a Mutex Without Blocking (×1): not an answer: This describes the trylock operation, not a lock type.
+- Locking lessons (×1): not an answer: This is a documentation page title, not a lock.
+- Locks (×1): not an answer: This is a generic plural, not a named instance of a lock.
+- MANPAGES (×1): not an answer: This is website navigation text, not a lock.
+- MANPAGES Skip Quicknav Index (×1): not an answer: This is website navigation text, not a lock.
+- MT Interface Safety Levels (×1): not an answer: This is a documentation heading about thread-safety levels, not a lock.
+- MT Safety Levels for Libraries (×1): not an answer: This is a documentation heading about thread-safety levels, not a lock.
+- Maintainer handbook (×1): not an answer: This is a documentation title, not a lock.
+- Making a Mutex Consistent (×1): not an answer: This describes the pthread_mutex_consistent operation, not a lock type.
+- Manage your tracker settings (×1): not an answer: This is interface text, not a lock.
+- Measure maximum latency (×1): not an answer: This is a task description about latency measurement, not a lock.
+- Modify kernel boot parameters (×1): not an answer: This is an instruction, not a lock.
+- More resources (×1): not an answer: This is website navigation text, not a lock.
+- Multithreaded Programming Guide (×1): not an answer: This is a document title, not a lock.
+- Multithreading Structure (×1): not an answer: This is a generic phrase, not a lock.
+- Mutexes With Interprocess Scope (×1): not an answer: This is a heading about mutex scope, not a distinct named lock type.
+- Mutexes With Interprocess Scope-Robust (×1): not an answer: Documentation section heading, not a named lock.
+- Mutexes With Intraprocess Scope (×1): not an answer: Documentation section heading, not a named lock.
+- Mutual Exclusion Lock Attributes (×1): not an answer: Documentation section heading about attributes, not a lock.
+- NAME (×1): not an answer: Man-page section label, not a lock.
+- Named and Unnamed Semaphores (×1): not an answer: Documentation section heading, not a single named primitive.
+- New System Calls For Reliable Multithreaded Programming (×1): not an answer: Documentation section title, not a lock.
+- Next (×1): not an answer: Navigation text from a web page.
+- Next Priority inversion and inheritance (×1): not an answer: Navigation text merged with a page heading.
+- Nonlocal Goto (×1): not an answer: Refers to setjmp/longjmp control flow, not a lock.
+- Optimizing real-time performance on Intel CPUs (×1): not an answer: Documentation title, not a lock.
+- Optimizing real-time performance on Intel CPUs Preparation (×1): not an answer: Documentation title fragment, not a lock.
+- Oracle Solaris 11.2 Information Library (×1): not an answer: Documentation library name, not a lock.
+- Oracle Solaris Multithreading Libraries and Standards (×1): not an answer: Documentation section title, not a lock.
+- Page source (×1): not an answer: Web page UI text.
+- Parallelizing a Loop on a Shared-Memory Parallel Computer (×1): not an answer: Documentation title about loop parallelization, not a lock.
+- Percpu rw semaphores (×1): **to the Inbox** as Per-CPU read-write semaphores (race): Linux kernel per-CPU read-write semaphore (percpu_rw_semaphore) is a real locking primitive.
+- Placing Cancellation Points (×1): not an answer: Documentation heading about thread cancellation, not a lock.
+- Preparation (×1): not an answer: Generic documentation heading.
+- Preparing for Compilation (×1): not an answer: Documentation heading, not a lock.
+- Previous (×1): not an answer: Navigation text from a web page.
+- Previous Linux kernel schedulers (×1): not an answer: Navigation text merged with a page heading.
+- Priority inversion and inheritance (×1): not an answer: Documentation heading; the priority inheritance protocol is a real scheme, but this entry is page text.
+- Producer and Consumer Problem (×1): not an answer: A synchronization problem, not a lock or mutual-exclusion scheme.
+- Producer and Consumer Problem Example (×1): not an answer: Documentation example heading, not a lock.
+- Producer and Consumer Problem Using Semaphores (×1): not an answer: Documentation heading for a synchronization problem, not a lock.
+- Product Documentation Library (×1): not an answer: A documentation section title, not a lock.
+- Profiling a Multithreaded Program (×1): not an answer: A documentation topic about profiling, not a lock.
+- Profiling with Performance Analyzer (×1): not an answer: A profiling tool topic, not a lock.
+- Programming with Synchronization Objects (×1): not an answer: A documentation page title; it names no specific lock type.
+- Providing for Static Local Variables (×1): not an answer: A documentation section title about variables, not a lock.
+- Pulling a Handler Off the Stack (×1): not an answer: A documentation section title about signal or exception handlers, not a lock.
+- Pushing a Handler Onto the Stack (×1): not an answer: A documentation section title about handlers, not a lock.
+- RT-mutex implementation design (×1): the model's name 'RT-mutex' is already in the bank: The Linux kernel's priority-inheritance mutex, documented in its rt-mutex design notes.
+- RT-mutex subsystem with PI support (×1): the model's name 'RT-mutex' is already in the bank: The Linux kernel's priority-inheritance mutex subsystem, documented in its rt-mutex notes.
+- Read-Write Lock Attributes (×1): not an answer: A section title about attributes of read-write locks, not a named lock type.
+- Read-mostly (×1): not an answer: A workload descriptor, not a named lock or locking scheme.
+- Real-time Ubuntu (×1): not an answer: An operating system distribution, not a lock.
+- Real-time Ubuntu documentation (×1): not an answer: An operating system documentation page, not a lock.
+- Real-time Ubuntu releases (×1): not an answer: An operating system release page, not a lock.
+- Reduce latency on Real-time Ubuntu (×1): not an answer: An operating system tuning topic, not a lock.
+- Reentrant Functions for Unsafe Interfaces (×1): not an answer: A documentation section title about reentrancy, not a lock.
+- Reference (×1): not an answer: A generic word, not a lock.
+- Reference Tools for measuring real-time metrics (×1): not an answer: A measurement tools topic, not a lock.
+- Removing a Condition Variable Attribute (×1): not an answer: A documentation section title about condition variables, which are not locks.
+- Reporting issues (×1): not an answer: A support page title, not a lock.
+- Resource Limits (×1): not an answer: A generic system concept, not a lock.
+- Rethinking Global Variables (×1): not an answer: A documentation section title, not a lock.
+- Runtime locking correctness validator (×1): not an answer: This describes lockdep, a debugging validator for locks, not a locking primitive itself.
+- Rust (×1): not an answer: A programming language, not a lock.
+- SMP systems (×1): not an answer: A system architecture category, not a lock.
+- Scroll to navigation (×1): not an answer: Not a locking or mutual-exclusion primitive, algorithm, or scheme.
+- Semaphores With Interprocess Scope (×1): the model's name 'Semaphore' is already in the bank: A process-shared semaphore is a real synchronization primitive used for mutual exclusion.
+- Semaphores With Intraprocess Scope (×1): the model's name 'Semaphore' is already in the bank: A thread-shared (intraprocess) semaphore is a real synchronization primitive used for mutual exclusion.
+- Send a Signal to a Thread (×1): not an answer: Signal delivery is not a locking primitive.
+- Sending a Signal to a Specific Thread (×1): not an answer: Signal delivery is not a locking primitive.
+- Sending a Signal to a Thread (×1): not an answer: Signal delivery is not a locking primitive.
+- Sequence counters and sequential locks (×1): the model's name 'Seqlock' is already in the bank: Seqlocks (sequence locks) are a real Linux kernel locking scheme with exclusive writers and retrying readers.
+- Service Information (×1): not an answer: Not a locking or mutual-exclusion primitive, algorithm, or scheme.
+- Setting Cancellation Type (×1): not an answer: Thread cancellation configuration is not a locking primitive.
+- Setting Thread-Specific Data (×1): not an answer: Thread-specific data is not a locking primitive.
+- Setting a Barrier Process-Shared Attribute (×1): not an answer: Barriers are synchronization points, not locks or mutual-exclusion primitives.
+- Setting a Read-Write Lock Attribute (×1): the model's name 'Read-Write Lock' is already in the bank: The guess names a read-write lock, a real locking primitive, through one of its attributes.
+- Setting the Clock Selection Condition Variable (×1): not an answer: Condition variable clock selection is not a locking primitive.
+- Setting the Inherited Scheduling Policy (×1): not an answer: Thread scheduling configuration is not a locking primitive.
+- Setting the Mutex Attribute's Priority Ceiling (×1): **to the Inbox** as Priority Ceiling Protocol (race): Mutex priority ceiling is a real named locking protocol, the Priority Ceiling Protocol.
+- Setting the Mutex Attribute's Protocol (×1): **to the Inbox** as Priority Inheritance Protocol (race): Mutex protocol attributes select real locking protocols such as priority inheritance.
+- Setting the Mutex Type Attribute (×1): the model's name 'Mutex' is already in the bank: The guess names a mutex, a real locking primitive, through its type attribute.
+- Setting the Mutex's Priority Ceiling (×1): the model's name 'Priority Ceiling Protocol' is **in the Inbox only: still rejected in play**: Mutex priority ceiling is a real named locking protocol, the Priority Ceiling Protocol.
+- Setting the Mutex's Robust Attribute (×1): **to the Inbox** as Robust Mutex (heisenbug): Robust mutexes are a real named POSIX locking variant that recovers when an owner dies.
+- Setting the Scheduling Parameters (×1): not an answer: Thread scheduling configuration is not a locking primitive.
+- Setting the Scheduling Policy (×1): not an answer: Thread scheduling configuration is not a locking primitive.
+- Setting the Scope of a Condition Variable (×1): not an answer: Condition variables are signalling primitives, not locks, and this guess names no lock.
+- Setting the Scope of a Mutex (×1): the model's name 'Mutex' is already in the bank: The guess names a mutex, a real locking primitive, through its process-shared scope attribute.
+- Setting the Stack Address and Size (×1): not an answer: Thread stack configuration is not a locking primitive.
+- Setting the Stack Guard Size (×1): not an answer: Thread stack configuration is not a locking primitive.
+- Setting the Thread Concurrency Level (×1): not an answer: A thread-library API call for setting concurrency, not a locking primitive.
+- Setting the Thread Policy and Scheduling Parameters (×1): not an answer: Thread scheduling configuration, not a locking primitive.
+- Setting the Thread Priority (×1): not an answer: Thread scheduling setting, not a locking primitive.
+- Setting the Thread's Signal Mask (×1): not an answer: Controls signal delivery to a thread, not mutual exclusion.
+- Setting the Thread-Specific Data Value (×1): not an answer: Thread-local storage API, not a locking primitive.
+- Shared I/O and New I/O System Calls (×1): not an answer: A documentation heading about I/O system calls, not a lock.
+- Shared-Memory Multiprocessors (×1): not an answer: A hardware architecture, not a locking scheme.
+- Show Source (×1): not an answer: Page UI text, not a lock.
+- Signal Handlers and Async-Signal Safety (×1): not an answer: A topic on signal handling, not a locking primitive.
+- Similar Oracle Solaris Threads Functions (×1): not an answer: Page navigation text, not a lock.
+- Similar Synchronization Functions (×1): not an answer: Page navigation text, not a specific lock.
+- Single-Threaded Strategy (×1): not an answer: A design approach that avoids concurrency rather than a locking scheme.
+- Skip Quicknav (×1): not an answer: Page navigation text, not a lock.
+- Skip to content (×1): not an answer: Page navigation text, not a lock.
+- Sleeping locks (×1): **to the Inbox** as Sleeping lock (race): A lock that blocks and sleeps the waiting thread instead of spinning, as in kernel and Solaris locking docs.
+- Snap your real-time app (×1): not an answer: Marketing or page text, not a lock.
+- Solution (×1): not an answer: A generic word, not a lock.
+- Some Basic Guidelines for Threaded Code (×1): not an answer: A documentation heading, not a locking scheme.
+- Source file: (×1): not an answer: Page label text, not a lock.
+- Source last updated: (×1): not an answer: Page label text, not a lock.
+- Special Issues for fork and Oracle Solaris Threads (×1): not an answer: A documentation heading, not a lock.
+- Speed Shift for edge computing (×1): not an answer: Refers to a CPU power-management feature, not a lock.
+- Sphinx 5.3.0 (×1): not an answer: A documentation tool version string, not a lock.
+- Spinlocks (×1): the model's name 'Spinlock' is already in the bank: A lock that busy-waits in a loop until it is acquired, a standard locking primitive.
+- Spinning locks (×1): the model's name 'Spinlock' is already in the bank: Another name for the spinlock, a busy-waiting lock primitive.
+- Submitting patches (×1): not an answer: Kernel development process, not a lock.
+- Subsystems (×1): not an answer: General architecture term, not a lock.
+- Suspending Thread Execution (×1): not an answer: Thread control action, not a locking primitive.
+- Switch from real-time to generic kernel (×1): not an answer: Describes a kernel change, not a lock.
+- Synchronization Across Process Boundaries (×1): not an answer: Documentation heading, not a named lock.
+- Synchronization With Semaphores (×1): not an answer: Documentation heading; the named primitive would be a semaphore.
+- Synchronizing Across Process Boundaries (×1): not an answer: Documentation heading, not a named lock.
+- Task schedulers (×1): not an answer: Scheduling component, not a lock.
+- Testing guide (×1): not an answer: Documentation title, not a lock.
+- The Linux Kernel (×1): not an answer: Operating system kernel, not a lock.
+- The Linux Kernel Driver Interface (×1): not an answer: Documentation title, not a lock.
+- The robust futex ABI (×1): not an answer: Kernel documentation heading; the ABI is not itself a lock.
+- The test application (×1): not an answer: Generic phrase, not a lock.
+- Thread Pool Code Examples (×1): not an answer: Documentation heading, not a lock.
+- Thread Safety (×1): not an answer: Concept, not a specific lock.
+- Time Coordinated Computing mode (×1): not an answer: Operating mode, not a lock.
+- Timers (×1): not an answer: Timing facility, not a lock.
+- Tools for measuring real-time metrics (×1): not an answer: Documentation heading, not a lock.
+- Tracing (×1): not an answer: Debugging technique, not a lock.
+- Tracing and Debugging With the TNF Utilities (×1): not an answer: Documentation heading, not a lock.
+- Tracing and Debugging with DTrace (×1): not an answer: Documentation heading, not a lock.
+- Translations (×1): not an answer: Unrelated to locks.
+- Trying to Acquire a Mutex (×1): not an answer: Documentation heading, not a named lock.
+- Trying to Acquire a Read Lock (×1): not an answer: Documentation heading, not a named lock.
+- Trying to Acquire a Write Lock (×1): not an answer: Documentation heading, not a named lock.
+- Tune IRQ affinity (×1): not an answer: A system-tuning task, not a lock type.
+- Tutorials (×1): not an answer: A generic documentation term, not a lock.
+- Unique Oracle Solaris Threads Functions (×1): not an answer: A documentation section heading, not a lock.
+- Unlock a Read-Write Lock (×1): not an answer: An action phrase from documentation, not a named lock type.
+- Unlocking a Read-Write Lock (×1): not an answer: An action phrase from documentation, not a named lock type.
+- Unreliable Guide To Locking (×1): not an answer: A Linux kernel document title, not a lock type.
+- Unsorted documentation (×1): not an answer: A documentation category, not a lock.
+- User-Level Threads State (×1): not an answer: A documentation heading about thread state, not a lock.
+- Userspace API (×1): not an answer: A general interface term, not a lock.
+- Userspace tools (×1): not an answer: A general category, not a lock.
+- Using Barrier Synchronization (×1): not an answer: A documentation heading; barriers are not locks and this is not a type name.
+- Using Condition Variables (×1): not an answer: A documentation heading; condition variables are not locks.
+- Using Fewer System Resources (×1): not an answer: A documentation heading, not a lock.
+- Using Multiprocessors Efficiently (×1): not an answer: A documentation heading, not a lock.
+- Using Mutual Exclusion Locks (×1): not an answer: A documentation section title describing usage, not a named lock type.
+- Using This Documentation (×1): not an answer: A documentation heading, not a lock.
+- Using dbx (×1): not an answer: A debugger usage heading, not a lock.
+- Using mdb (×1): not an answer: A debugger usage heading, not a lock.
+- Using the 64-bit Architecture (×1): not an answer: A documentation heading, not a lock.
+- Using truss (×1): not an answer: A tracing tool usage heading, not a lock.
+- VFS (×1): not an answer: Virtual File System, not a locking primitive.
+- Wait for Thread Termination (×1): not an answer: An action phrase from documentation, not a lock type.
+- Wait for an Absolute Time (×1): not an answer: A timing action phrase, not a lock type.
+- Waiting for I/O Operation to Complete (×1): not an answer: An I/O wait phrase, not a lock type.
+- Waiting for Specified Signal Within a Given Time (×1): not an answer: A signal-wait phrase from documentation, not a lock type.
+- Waiting for Thread Termination (×1): not an answer: Page text about thread joining, not a lock.
+- Waiting for Threads to Synchronize at a Barrier (×1): not an answer: Page text about barriers, which synchronize threads but are not locks.
+- Waiting for a Specified Signal (×1): not an answer: Page text about signal waiting, not a lock.
+- Waiting for a Time Interval (×1): not an answer: Page text about timed waits, not a lock.
+- What the Thread Pool Example Shows (×1): not an answer: Page heading, not a lock.
+- Working With Multiprocessors (×1): not an answer: Page heading, not a lock.
+- Wound/Wait Deadlock-Proof Mutex Design (×1): **to the Inbox** as Wound-Wait (race): Wound-Wait is a named deadlock-prevention locking scheme from Rosenkrantz et al. (1978).
+- Writing documentation (×1): not an answer: Unrelated activity, not a lock.
+- Yielding Thread Execution (×1): not an answer: Page text about yielding, not a lock.
+- You have: (×1): not an answer: Stray prompt text, not a lock.
+- You want: (×1): not an answer: Stray prompt text, not a lock.
+- Your first Real-time Ubuntu application (×1): not an answer: Tutorial title, not a lock.
+- bus_setup_intr (×1): not an answer: FreeBSD kernel interrupt-setup function, not a lock.
+- callout: (×1): not an answer: Stray label text, not a lock.
+- cond_broadcast Return Values (×1): not an answer: Man-page section heading for a condition variable call, not a lock type.
+- cond_destroy Return Values (×1): not an answer: Man-page section heading, not a lock type.
+- cond_reltimedwait Return Values (×1): not an answer: Man-page section heading, not a lock type.
+- cond_reltimedwait Syntax (×1): not an answer: Man-page section heading, not a lock type.
+- cond_signal Return Values (×1): not an answer: Man-page section heading, not a lock type.
+- cond_timedwait Return Values (×1): not an answer: Man-page section heading, not a lock type.
+- context switching (×1): not an answer: Scheduler operation, not a lock.
+- direct callout: (×1): not an answer: Stray label text, not a lock.
+- freebsd-manpages (×1): not an answer: Package name, not a lock.
+- freebsd-manpages 12.2-2 (×1): not an answer: Package name with version, not a lock.
+- include/linux/local_lock_internal.h (×1): not an answer: Kernel header file path, not a lock name.
+- include/linux/mutex_types.h (×1): the model's name 'mutex' is already in the bank: Linux kernel header defining struct mutex, the sleeping mutual-exclusion lock.
+- include/linux/percpu-rwsem.h (×1): the model's name 'percpu rw semaphore' is already in the bank: Linux kernel per-CPU read-write semaphore defined in this header.
+- include/linux/rwlock_types.h (×1): the model's name 'rwlock' is already in the bank: Linux kernel header defining the read-write spinlock type rwlock_t.
+- include/linux/semaphore.h (×1): the model's name 'semaphore' is already in the bank: Linux kernel header defining the counting semaphore primitive.
+- include/linux/spinlock.h (×1): the model's name 'spinlock' is already in the bank: Linux kernel header providing the spinlock API.
+- include/linux/spinlock_types.h (×1): the model's name 'spinlock' is already in the bank: Linux kernel header defining the spinlock_t type.
+- include/linux/spinlock_types_raw.h (×1): the model's name 'raw spinlock' is already in the bank: Linux kernel header defining raw_spinlock_t, the non-preemptible spinlock variant.
+- include/linux/ww_mutex.h (×1): the model's name 'wound-wait mutex' is already in the bank: Linux kernel header for ww_mutex, a mutex supporting deadlock-avoiding multi-lock acquisition.
+- interrupt filter: (×1): not an answer: An interrupt-handling concept, not a locking primitive, and it looks like a page label.
+- interrupt thread: (×1): not an answer: An interrupt-handling concept, not a locking primitive, and it looks like a page label.
+- kernel space (×1): not an answer: A memory privilege domain, not a lock.
+- language-indep link (×1): not an answer: Looks like navigation text from a documentation page, not a lock.
+- msleep_spin (×1): not an answer: A FreeBSD sleep function that waits while holding a spin mutex; it is an operation, not a lock type.
+- mtx_pool (×1): **to the Inbox** as mtx_pool (leak): FreeBSD mtx_pool(9) is a pool of shared mutexes used as a locking scheme.
+- mtx_sleep (×1): not an answer: A FreeBSD sleep/wait function that releases a mutex, not a lock type.
+- mutex/rw (×1): **to the Inbox** (judge unsure) as mutex/rw (race): Possibly a Solaris-style kernel lock pairing (kmutex/krwlock) or a page label, but I cannot tell which.
+- mutex_destroy Return Values (×1): not an answer: Documentation section heading, not a lock.
+- mutex_init (×1): not an answer: A function that initializes a mutex, not a lock type.
+- mutex_init Return Values (×1): not an answer: Documentation section heading, not a lock.
+- mutex_lock Return Values (×1): not an answer: Documentation section heading, not a lock.
+- mutex_trylock Return Values (×1): not an answer: Documentation section heading, not a lock.
+- mutex_unlock Return Values (×1): not an answer: Documentation section heading, not a lock.
+- oracle home (×1): not an answer: An Oracle installation directory, not a lock.
+- package tracker (×1): not an answer: A software package-tracking system, not a lock.
+- priority inversion (×1): not an answer: A scheduling problem that locks can cause, not a locking primitive.
+- pthread_atfork Return Values (×1): not an answer: This is a documentation section heading for the pthread_atfork fork-handler function, not a lock.
+- pthread_attr_destroy Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute function, not a lock.
+- pthread_attr_destroy Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute function, not a lock.
+- pthread_attr_getdetachstate Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getdetachstate Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getguardsize Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getguardsize Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getinheritsched Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getinheritsched Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getschedparam Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getschedparam Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getschedpolicy Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getschedpolicy Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getscope Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getscope Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getstack Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getstack Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getstacksize Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_getstacksize Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute getter, not a lock.
+- pthread_attr_init Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute initializer, not a lock.
+- pthread_attr_init Syntax (×1): not an answer: This is a documentation section heading for a thread-attribute initializer, not a lock.
+- pthread_attr_setdetachstate (×1): not an answer: This is a thread-attribute setter for detach state, not a lock.
+- pthread_attr_setdetachstate Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute setter, not a lock.
+- pthread_attr_setguardsize (×1): not an answer: This is a thread-attribute setter for guard size, not a lock.
+- pthread_attr_setguardsize Return Values (×1): not an answer: This is a documentation section heading for a thread-attribute setter, not a lock.
+- pthread_attr_setinheritsched Return Values (×1): not an answer: Man-page section heading on a thread-attribute setter, not a lock.
+- pthread_attr_setinheritsched Syntax (×1): not an answer: Man-page section heading on a thread-attribute setter, not a lock.
+- pthread_attr_setschedparam Return Values (×1): not an answer: Man-page section heading on a thread-scheduling setter, not a lock.
+- pthread_attr_setschedparam Syntax (×1): not an answer: Man-page section heading on a thread-scheduling setter, not a lock.
+- pthread_attr_setschedpolicy (×1): not an answer: POSIX thread-attribute function for scheduling policy, not a lock.
+- pthread_attr_setschedpolicy Return Values (×1): not an answer: Man-page section heading on a thread-scheduling setter, not a lock.
+- pthread_attr_setscope Return Values (×1): not an answer: Man-page section heading on a thread-attribute setter, not a lock.
+- pthread_attr_setscope Syntax (×1): not an answer: Man-page section heading on a thread-attribute setter, not a lock.
+- pthread_attr_setstack (×1): not an answer: POSIX thread-attribute function for stack configuration, not a lock.
+- pthread_attr_setstacksize Return Values (×1): not an answer: Man-page section heading on a thread-attribute setter, not a lock.
+- pthread_attr_setstacksize Syntax (×1): not an answer: Man-page section heading on a thread-attribute setter, not a lock.
+- pthread_barrier_destroy Return Values (×1): not an answer: Man-page section heading; barriers synchronise threads but are not locks.
+- pthread_barrier_destroy Syntax (×1): not an answer: Man-page section heading; barriers synchronise threads but are not locks.
+- pthread_barrier_init Return Values (×1): not an answer: Man-page section heading; barriers synchronise threads but are not locks.
+- pthread_barrier_init Syntax (×1): not an answer: Man-page section heading; barriers synchronise threads but are not locks.
+- pthread_barrier_wait Return Values (×1): not an answer: Man-page section heading; barriers synchronise threads but are not locks.
+- pthread_barrier_wait Syntax (×1): not an answer: Man-page section heading; barriers synchronise threads but are not locks.
+- pthread_barrierattr_destroy Return Values (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_barrierattr_destroy Syntax (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_barrierattr_getpshared Return Values (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_barrierattr_getpshared Syntax (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_barrierattr_init Return Values (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_barrierattr_init Syntax (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_barrierattr_setpshared Return Values (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_barrierattr_setpshared Syntax (×1): not an answer: Man-page section heading on a barrier-attribute function, not a lock.
+- pthread_cancel Return Values (×1): not an answer: Man-page section heading for a thread-cancellation function, not a lock type.
+- pthread_cleanup_pop Return Values (×1): not an answer: Man-page section heading for a cleanup-handler function, not a lock type.
+- pthread_cleanup_pop Syntax (×1): not an answer: Man-page section heading for a cleanup-handler function, not a lock type.
+- pthread_cleanup_push Return Values (×1): not an answer: Man-page section heading for a cleanup-handler function, not a lock type.
+- pthread_cleanup_push Syntax (×1): not an answer: Man-page section heading for a cleanup-handler function, not a lock type.
+- pthread_cond_broadcast Return Values (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_broadcast Syntax (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_destroy Return Values (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_destroy Syntax (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_init Return Values (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_init Syntax (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_reltimedwait_np Return Values (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_reltimedwait_np Syntax (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_signal Return Values (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_signal Syntax (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_timedwait Return Values (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_timedwait Syntax (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_wait Return Values (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_cond_wait Syntax (×1): not an answer: Man-page section heading for a condition-variable function, not a lock type.
+- pthread_condattr_destroy Return Values (×1): not an answer: Man-page section heading for a condition-attribute function, not a lock type.
+- pthread_condattr_destroy Syntax (×1): not an answer: Man-page section heading for a condition-attribute function, not a lock type.
+- pthread_condattr_getclock Returns (×1): not an answer: Man-page section heading for a condition-attribute function, not a lock type.
+- pthread_condattr_getclock Syntax (×1): not an answer: Man-page section heading for a condition-attribute function, not a lock type.
+- pthread_condattr_getpshared Return Values (×1): not an answer: Man-page section heading for a condition-attribute function, not a lock type.
+- pthread_condattr_getpshared Syntax (×1): not an answer: Man-page section heading for a condition-attribute function, not a lock type.
+- pthread_condattr_init Return Values (×1): not an answer: Man-page section heading for a condition-variable attribute function, not a lock.
+- pthread_condattr_init Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_condattr_setclock Returns (×1): not an answer: Man-page section heading, not a lock.
+- pthread_condattr_setclock Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_condattr_setpshared Return Values (×1): not an answer: Man-page section heading, not a lock.
+- pthread_condattr_setpshared Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_create Return Values (×1): not an answer: Man-page section heading for a thread-creation function, not a lock.
+- pthread_detach Return Values (×1): not an answer: Man-page section heading for a thread function, not a lock.
+- pthread_equal Return Values (×1): not an answer: Man-page section heading for a thread comparison function, not a lock.
+- pthread_exit Return Values (×1): not an answer: Man-page section heading for a thread function, not a lock.
+- pthread_getconcurrency Return Values (×1): not an answer: Man-page section heading, not a lock.
+- pthread_getconcurrency Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_getschedparam Return Values (×1): not an answer: Man-page section heading for a scheduling function, not a lock.
+- pthread_getschedparam Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_getspecific Return Values (×1): not an answer: Man-page section heading for thread-specific data, not a lock.
+- pthread_getspecific Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_join Return Values (×1): not an answer: Man-page section heading for a thread function, not a lock.
+- pthread_key_create Return Values (×1): not an answer: Man-page section heading for thread-specific data, not a lock.
+- pthread_key_create Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_key_delete Return Values (×1): not an answer: Man-page section heading for thread-specific data, not a lock.
+- pthread_key_delete Syntax (×1): not an answer: Man-page section heading, not a lock.
+- pthread_kill Return Values (×1): not an answer: Man-page section heading for a signal-to-thread function, not a lock.
+- pthread_mutex_consistent_np Return Values (×1): not an answer: Man-page section heading; the underlying function manages a mutex but this text is not a lock.
+- pthread_mutex_consistent_np Syntax (×1): not an answer: Man-page section heading; the underlying function is a mutex helper but this text is not a lock.
+- pthread_mutex_destroy Return Values (×1): not an answer: Man-page section heading; the underlying function destroys a mutex but this text is not a lock.
+- pthread_mutex_destroy Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_getprioceiling Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_getprioceiling Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_init Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_init Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_lock Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_lock Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_reltimedlock_np Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_reltimedlock_np Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_setprioceiling Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_setprioceiling Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_timedlock Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_timedlock Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_trylock Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_trylock Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_unlock Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutex_unlock Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_destroy Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_destroy Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_getprioceiling Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_getprioceiling Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_getprotocol Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_getprotocol Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_getpshared Return Values (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_getpshared Syntax (×1): not an answer: Ends in a man-page section heading, so it is page text rather than a lock type.
+- pthread_mutexattr_getrobust_np Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_getrobust_np Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_gettype Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_gettype Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_init Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_init Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setprioceiling Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setprioceiling Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setprotocol Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setprotocol Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setpshared Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setpshared Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setrobust_np Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_setrobust_np Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_settype Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_mutexattr_settype Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_once Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_destroy Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_destroy Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_init Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_init Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_rdlock Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_rdlock Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_timedrdlock Return Values (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_timedrdlock Syntax (×1): not an answer: A man-page section heading, not a lock.
+- pthread_rwlock_timedwrlock Returns (×1): not an answer: This is manual-page section text for a function, not a type of lock.
+- pthread_rwlock_timedwrlock Syntax (×1): not an answer: This is manual-page section text for a function, not a type of lock.
+- pthread_rwlock_tryrdlock Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlock_tryrdlock Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlock_trywrlock Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlock_trywrlock Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlock_unlock Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlock_unlock Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlock_wrlock Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlock_wrlock Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_destroy Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_destroy Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_getpshared Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_getpshared Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_init Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_init Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_setpshared Return Values (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_rwlockattr_setpshared Syntax (×1): not an answer: This is manual-page section text, not a type of lock.
+- pthread_self Return Values (×1): not an answer: This is manual-page section text; pthread_self is not a lock.
+- pthread_setcancelstate Return Values (×1): not an answer: This is manual-page section text; the function concerns thread cancellation, not locking.
+- pthread_setcancelstate Syntax (×1): not an answer: This is manual-page section text; the function concerns thread cancellation, not locking.
+- pthread_setcanceltype Return Values (×1): not an answer: This is manual-page section text; the function concerns thread cancellation, not locking.
+- pthread_setcanceltype Syntax (×1): not an answer: This is manual-page section text; the function concerns thread cancellation, not locking.
+- pthread_setconcurrency Return Values (×1): not an answer: This is manual-page section text; the function concerns thread concurrency hints, not locking.
+- pthread_setconcurrency Syntax (×1): not an answer: This is manual-page section text; the function concerns thread concurrency hints, not locking.
+- pthread_setschedparam Return Values (×1): not an answer: This is man-page section text for a thread scheduling call, not a lock.
+- pthread_setschedparam Syntax (×1): not an answer: This is man-page section text for a thread scheduling call, not a lock.
+- pthread_setschedprio Return Values (×1): not an answer: This is man-page section text for a thread priority call, not a lock.
+- pthread_setschedprio Syntax (×1): not an answer: This is man-page section text for a thread priority call, not a lock.
+- pthread_setspecific Return Values (×1): not an answer: This is man-page section text for thread-specific data, not a lock.
+- pthread_setspecific Syntax (×1): not an answer: This is man-page section text for thread-specific data, not a lock.
+- pthread_sigmask Return Values (×1): not an answer: This is man-page section text for a signal-mask call, not a lock.
+- pthread_spin_destroy Return Values (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_destroy Syntax (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_init Return Values (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_init Syntax (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_lock Return Values (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_lock Syntax (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_trylock Return Values (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_trylock Syntax (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_unlock Return Values (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_spin_unlock Syntax (×1): not an answer: This is man-page section text; the spinlock itself is a lock but this is page text.
+- pthread_testcancel Return Values (×1): not an answer: This is man-page section text for a thread-cancellation call, not a lock.
+- pthread_testcancel Syntax (×1): not an answer: This is man-page section text for a thread-cancellation call, not a lock.
+- race conditions (×1): not an answer: A race condition is a bug that locks are meant to prevent, not a type of lock.
+- raw man page (×1): not an answer: This is a phrase about documentation, not a lock.
+- reader/writer (×1): the model's name 'Reader-writer lock' is already in the bank: A reader-writer lock is a standard lock type that allows many readers or one writer, as in POSIX pthread_rwlock.
+- rw_sleep (×1): **to the Inbox** (judge unsure) as rw_sleep (heisenbug): This appears to be a FreeBSD kernel function that sleeps while releasing an rwlock, not a named lock type, and I'm not certain it counts.
+- rw_tryrdlock Return Values (×1): not an answer: This is man-page section text; the rwlock call itself is a lock but this is page text.
+- rw_trywrlock Return Values (×1): not an answer: This is man-page section text; the rwlock call itself is a lock but this is page text.
+- rwlock_destroy Return Values (×1): not an answer: This is a man-page section heading for a function that destroys a read-write lock, not a lock type.
+- rwlock_init Return Values (×1): not an answer: This is a man-page section heading for a function that initializes a read-write lock, not a lock type.
+- sched_yield Return Values (×1): not an answer: This is a man-page section heading for the sched_yield call, which is not a lock.
+- sem_destroy Return Values (×1): not an answer: This is a man-page section heading for a function that destroys a semaphore, not a lock type.
+- sem_init Syntax (×1): not an answer: This is a man-page section heading for a semaphore initialization function, not a lock type.
+- sem_post Syntax (×1): not an answer: This is a man-page section heading for a semaphore post function, not a lock type.
+- sem_trywait Return Values (×1): not an answer: This is a man-page section heading for a semaphore trywait function, not a lock type.
+- sem_wait Syntax (×1): not an answer: This is a man-page section heading for a semaphore wait function, not a lock type.
+- sema_destroy (×1): not an answer: This is a function that destroys a Solaris semaphore, not a named type of lock.
+- sema_timedwait (×1): not an answer: This is a function that waits on a semaphore with a timeout, not a named type of lock.
+- sema_trywait Return Values (×1): not an answer: This is a man-page section heading for a semaphore trywait function, not a lock type.
+- sema_wait (×1): not an answer: This is a function that waits on a semaphore, not a named type of lock.
+- sleep rm (×1): not an answer: This is a shell command fragment, not a lock type.
+- spin mtx (×1): the model's name 'spin mutex' is already in the bank: A spin mutex is a named FreeBSD kernel lock type (mutex(9), MTX_SPIN), and this guess abbreviates it.
+- sx_sleep (×1): not an answer: This is a FreeBSD function that sleeps on an sx lock, not a named type of lock.
+- system call: (×1): not an answer: This is a page-text fragment, not a lock type.
+- testing 12.2-2 (×1): not an answer: This is test text, not a lock type.
+- thr_continue Return Values (×1): not an answer: This is a man-page section heading for a thread-continue function, not a lock type.
+- thr_create Return Values (×1): not an answer: This is a man-page section heading for a thread-creation function, not a lock type.
+- thr_exit Syntax (×1): not an answer: This is a man-page section heading for a thread-exit function, not a lock type.
+- thr_getprio Return Values (×1): not an answer: This is a man-page section heading for a thread-priority function, not a lock type.
+- thr_getspecific Return Values (×1): not an answer: This is a man-page section heading for a thread-specific data function, not a lock type.
+- thr_join (×1): not an answer: This is a Solaris function that waits for a thread to finish, not a lock type.
+- thr_join Syntax (×1): not an answer: This is a man-page section heading for a thread-join function, not a lock type.
+- thr_keycreate Return Values (×1): not an answer: This is a man-page section heading for a thread-key creation function, not a lock type.
+- thr_kill Syntax (×1): not an answer: A Solaris man-page section heading for thr_kill(3C), not a lock or mutual-exclusion scheme.
+- thr_min_stack Return Values (×1): not an answer: A man-page section heading for a thread stack-size call, not a lock.
+- thr_pool.c File (×1): not an answer: A source-file reference for a thread pool implementation, not a lock.
+- thr_pool.h File (×1): not an answer: A header-file reference for a thread pool implementation, not a lock.
+- thr_pool_create (×1): not an answer: A thread pool creation function, not a locking primitive.
+- thr_pool_destroy (×1): not an answer: A thread pool teardown function, not a locking primitive.
+- thr_pool_queue (×1): not an answer: A thread pool job-queuing function, not a locking primitive.
+- thr_pool_wait (×1): not an answer: A thread pool wait function, not a locking primitive.
+- thr_self Syntax (×1): not an answer: A man-page section heading for thr_self(3C), not a lock.
+- thr_setprio Return Values (×1): not an answer: A man-page section heading for a thread priority call, not a lock.
+- thr_setspecific Return Values (×1): not an answer: A man-page section heading for thread-specific data, not a lock.
+- thr_sigsetmask Return Values (×1): not an answer: A man-page section heading for a thread signal-mask call, not a lock.
+- thr_suspend Return Values (×1): not an answer: A man-page section heading for a thread suspend call, not a lock.
+- trixie 12.2-2 (×1): not an answer: A Debian release/version string, not a lock.
+- unstable (×1): not an answer: A Debian suite name, not a lock.
+- unstable 12.2-2 (×1): not an answer: A Debian suite and version string, not a lock.
+- wakeup_one (×1): not an answer: A wakeup operation name, not a lock or mutual-exclusion scheme.

@@ -1,0 +1,169 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## physics-engine · Name a physics engine
+- AGX Multiphysics · ×1
+- AGX Multiphysics by Algoryx Simulation AB · ×1
+- About · ×1
+- Actions · ×1
+- Advanced Simulation Library · ×1
+- Ageia · ×1
+- Algodoo · ×1
+- Algodoo by Algoryx Simulation AB · ×1
+- Algoryx Simulation AB · ×1
+- BeamZ · ×1
+- Blog · ×1
+- Box2D [ 7 ] · ×1
+- Box3D [ 8 ] · ×1
+- Brownian motion · ×1
+- Bullet [ 9 ] · ×1
+- Cell microprocessor · ×1
+- Chaos by Epic Games · ×1
+- Chipmunk physics engine · ×1
+- Chipmunk physics engine [ 10 ] · ×1
+- Close to Metal · ×1
+- Code · ×1
+- Collision detection · ×1
+- Compute Unified Device Architecture · ×1
+- Contact · ×1
+- Criterion Software · ×1
+- CryPhysics by CryTek · ×1
+- CryTek · ×1
+- Docs · ×1
+- Dynamical simulation · ×1
+- Dynamical system simulation · ×1
+- EMpy · ×1
+- Epic Games · ×1
+- Featherstone's algorithm · ×1
+- Finite Element Analysis · ×1
+- Free / open source · ×1
+- Game engine · ×1
+- Game physics · ×1
+- GeForce 8 series · ×1
+- General-purpose computing on graphics processing units · ×1
+- Gravity · ×1
+- Gravity and collision detection · ×1
+- Ipion Virtual Physics · ×1
+- Jolt Physics [ 11 ] · ×1
+- Learn how and when to remove this message · ×1
+- Linear complementarity problem · ×1
+- MathEngine · ×1
+- MathEngine Karma · ×1
+- Name · ×1
+- NaturalMotion · ×1
+- Newton Game Dynamics [ 12 ] · ×1
+- Next Limit Technologies · ×1
+- NovodeX Physics · ×1
+- NovodeX physics · ×1
+- Optics · ×1
+- Particle system · ×1
+- Phun · ×1
+- Physically based animation · ×1
+- Physics Engines List · ×1
+- Physics engine · ×1
+- Physics engines · ×1
+- Physics for Game Developers · ×1
+- Physics processing unit · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Procedural animation · ×1
+- Proprietary · ×1
+- Psi4 · ×1
+- QMsolve · ×1
+- Qubi · ×1
+- RFactor 2 · ×1
+- RMG-Py · ×1
+- Ragdoll physics · ×1
+- Reactor · ×1
+- Readme · ×1
+- Related topics · ×1
+- Reload · ×1
+- Rigid body dynamics · ×1
+- Rockstar Advanced Game Engine · ×1
+- Rubikon by Valve Corporation · ×1
+- Rust · ×1
+- Scivra · ×1
+- Second Life · ×1
+- Siconos · ×1
+- Soft body dynamics · ×1
+- Soft-body dynamics · ×1
+- Sound · ×1
+- Source · ×1
+- Source Engine · ×1
+- Star Wars · ×1
+- Status · ×1
+- Sweep and prune · ×1
+- Tags · ×1
+- Terms · ×1
+- This list may not reflect recent changes · ×1
+- Tire model · ×1
+- Tokamak Physics · ×1
+- Tokamak Physics [ 19 ] · ×1
+- Unigine · ×1
+- Unreal Engine 2 · ×1
+- Unreal Engine 3 · ×1
+- Valve Corporation · ×1
+- VisSim · ×1
+- artiq · ×1
+- astrophysics · ×1
+- astropy · ×1
+- awesome-list · ×1
+- awesome-physics · ×1
+- burnman · ×1
+- cantera · ×1
+- em · ×1
+- euclider · ×1
+- flavio · ×1
+- fluids · ×1
+- gala · ×1
+- galpy · ×1
+- geophysics · ×1
+- gprMax · ×1
+- hepdata · ×1
+- id Software · ×1
+- id Tech 4 · ×1
+- lfm-physics · ×1
+- lightpipes · ×1
+- mechanics · ×1
+- meep · ×1
+- mujoco-py · ×1
+- myphysicslab · ×1
+- ncollide · ×1
+- newton-dynamics · ×1
+- nphysics · ×1
+- odak · ×1
+- openEMS · ×1
+- openmeeg · ×1
+- optics · ×1
+- opticspy · ×1
+- physics · ×1
+- poppy · ×1
+- pyRT · ×1
+- pycbc · ×1
+- pydy · ×1
+- pymunk · ×1
+- pynbody · ×1
+- pypdt · ×1
+- pyrocko · ×1
+- pysph · ×1
+- quantum-physics · ×1
+- qutip · ×1
+- radis · ×1
+- rayopt · ×1
+- raysect · ×1
+- relativity · ×1
+- scattpy · ×1
+- scikit-beam · ×1
+- scikit-hep · ×1
+- scikit-rf · ×1
+- scikit-spectra · ×1
+- scuff-em · ×1
+- simpeg · ×1
+- space-atlas · ×1
+- spirit · ×1
+- sunpy · ×1
+- sw4 · ×1
+- thermo · ×1
+- thermodynamics · ×1
+- thermopy · ×1
+- wbierbower · ×1
+- webgl-ripples · ×1

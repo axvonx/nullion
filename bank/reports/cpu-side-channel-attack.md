@@ -52,3 +52,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:15 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): SLAM.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 12:11 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Spectre-LAM, Software Grand Exposure, SpectreRSB (CVE-2018-15572), Speculative Store Bypass (CVE-2018-3639), LazyFP (CVE-2018-3665), Bounds Check Bypass Store (CVE-2018-3693), MDSUM (CVE-2019-11091), TSX Asynchronous Abort (TAA), Kocher timing attack, Native BHI.
+- Folded into an existing answer as an alias (10): Spectre (CVE-2017-5753, variant 1) -> Spectre, Meltdown (CVE-2017-5754) -> Meltdown, Fallout (CVE-2018-12126) -> Fallout, RIDL (CVE-2018-12127) -> RIDL, ZombieLoad (CVE-2018-12130) -> ZombieLoad, L1 Terminal Fault (CVE-2018-3620) -> L1 Terminal Fault, L1 Terminal Fault VMM (CVE-2018-3646) -> L1 Terminal Fault, PortSmash (CVE-2018-5407) -> PortSmash, CVE-2018-9056 -> BranchScope, Spectre variant 1 -> Spectre.
+- Rejected to design/inbox-rejected/cpu-side-channel-attack.md: 141.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).

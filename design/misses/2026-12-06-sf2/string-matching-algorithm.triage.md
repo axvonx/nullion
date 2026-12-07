@@ -1,0 +1,113 @@
+# Missed-guess triage: string-matching-algorithm.md (2026-12-06)
+
+## string-matching-algorithm · Name a string matching algorithm
+
+- A fast string searching algorithm (×1): not an answer: A generic descriptive phrase, not a named algorithm.
+- Algorithm (×1): not an answer: No specific named algorithm is given.
+- Alpha Skip Search algorithm (×1): the model's name 'Alpha skip search' is already in the bank: A named exact string-matching algorithm based on skipping characters, documented in the string-searching literature.
+- Apostolico-Crochemore algorithm (×1): **to the Inbox** as Apostolico–Crochemore algorithm (heisenbug): A named string-matching algorithm from Apostolico and Crochemore (1986).
+- Approximate string matching (×1): not an answer: A problem category, not a single named algorithm for exact pattern occurrences.
+- Archived (×1): not an answer: Not an algorithm name.
+- Automaton-based matching (×1): not an answer: A generic approach class, not a named algorithm.
+- Backward Nondeterministic Dawg Matching algorithm (×1): **to the Inbox** as Backward Nondeterministic DAWG Matching algorithm (heisenbug): BNDM, a named bit-parallel string-matching algorithm.
+- Backward Oracle Matching algorithm (×1): **to the Inbox** as Backward Oracle Matching algorithm (heisenbug): BOM, a named string-matching algorithm based on the factor oracle.
+- Berry-Ravindran algorithm (×1): **to the Inbox** as Berry–Ravindran algorithm (heisenbug): A named string-matching algorithm by Berry and Ravindran (1999).
+- Brute Force algorithm (×1): **to the Inbox** as Brute force algorithm (npe): The naive string-matching algorithm that checks every alignment, widely known.
+- Charles E. Leiserson (×1): not an answer: A person, not an algorithm.
+- Clifford (×1): not an answer: Ambiguous and not clearly a named string-matching algorithm; unsure.
+- Clifford Stein (×1): not an answer: A person, not an algorithm.
+- Colussi algorithm (×1): **to the Inbox** as Colussi algorithm (heisenbug): A named exact string-matching algorithm by Colussi (1991).
+- Comparison of regular-expression engines (×1): not an answer: An article title, not an algorithm.
+- Compressed pattern matching (×1): not an answer: A problem area, not a single named algorithm.
+- Compressed suffix array (×1): not an answer: A data structure, not a named matching algorithm.
+- DFS algorithm (×1): not an answer: Depth-first search is a graph traversal, not a string-matching algorithm.
+- Damerau–Levenshtein distance (×1): not an answer: An edit-distance metric, not an algorithm for finding pattern occurrences.
+- Data structure (×1): not an answer: A general category, not a named algorithm.
+- Deterministic Finite Automaton algorithm (×1): not an answer: A generic automaton model, not a specific named matching algorithm.
+- Edit distance (×1): not an answer: A distance measure, not a pattern-occurrence algorithm.
+- Exact String Matching Algorithms (×1): not an answer: A category of algorithms, not one named algorithm.
+- Forward Dawg Matching algorithm (×1): **to the Inbox** as Forward DAWG Matching algorithm (heisenbug): FDM, a named suffix-automaton-based string-matching algorithm.
+- Full-text search (×1): not an answer: A general category of search, not a named algorithm for pattern occurrences.
+- Galil-Giancarlo algorithm (×1): **to the Inbox** as Galil–Giancarlo algorithm (race): A named linear-time exact string-matching algorithm from Galil and Giancarlo (1989).
+- Generalized suffix tree (×1): not an answer: A data structure, not a named matching algorithm.
+- Gestalt pattern matching (×1): not an answer: A string similarity method (Ratcliff/Obershelp), not a search for pattern occurrences in text.
+- Graph matching (×1): not an answer: Concerns graphs, not string pattern occurrences.
+- Hamming distance (×1): not an answer: A distance metric, not a search algorithm.
+- Hirschberg's algorithm (×1): not an answer: A linear-space sequence alignment method, not occurrence search.
+- Huge list of pattern matching links (×1): not an answer: A list of links, not an algorithm.
+- Introduction to Algorithms (×1): not an answer: A textbook, not an algorithm.
+- Jaro–Winkler distance (×1): not an answer: A string similarity score, not an occurrence-finding algorithm.
+- KMP Skip Search algorithm (×1): **to the Inbox** as KMP Skip Search (race): A named variant combining Knuth-Morris-Pratt with skip-based shifts, listed in the Charras-Lecroq string matching handbook.
+- Karp-Rabin algorithm (×1): the model's name 'Rabin–Karp algorithm' is already in the bank: The well-known hashing-based string matching algorithm by Karp and Rabin.
+- LCP array (×1): not an answer: A suffix array auxiliary structure, not a named matching algorithm.
+- Lee distance (×1): not an answer: A coding-theory distance metric, not a search algorithm.
+- Less commonly (×1): not an answer: Not an algorithm name.
+- Levenshtein distance (×1): not an answer: An edit distance metric, not an occurrence-finding algorithm.
+- Longest common subsequence (×1): not an answer: A comparison problem, not pattern occurrence search.
+- Longest common substring (×1): not an answer: A comparison problem, not pattern occurrence search.
+- Match the best factor first (×1): not an answer: Not a recognized named algorithm.
+- Matching wildcards (×1): not an answer: A wildcard whole-string comparison technique, not clearly a named occurrence-search algorithm.
+- Maximal Shift algorithm (×1): **to the Inbox** as Maximal Shift algorithm (race): A named shift-based exact string matching algorithm by Peltola and Tarhio, covered in the Charras-Lecroq handbook.
+- Morris-Pratt algorithm (×1): **to the Inbox** as Morris–Pratt algorithm (leak): The Morris-Pratt exact string matching algorithm, the precursor to Knuth-Morris-Pratt.
+- Multiple string searching (×1): not an answer: A problem category, not a named algorithm.
+- NIST list of string-matching algorithms (×1): not an answer: A reference list, not an algorithm.
+- Naïve algorithm (×1): **to the Inbox** as Naive algorithm (npe): The naive brute-force exact string matching algorithm.
+- Needleman–Wunsch algorithm (×1): not an answer: A sequence alignment method for biological sequences, not a string-occurrence search.
+- Nondeterministic finite automaton (×1): not an answer: A computational model, not a named matching algorithm.
+- Not So Naive algorithm (×1): **to the Inbox** as Not So Naive algorithm (heisenbug): A named exact string-matching algorithm by Hancart, covered in Charras and Lecroq's handbook.
+- NyoTengu (×1): not an answer: Not a string matching algorithm and not a recognised term in the field.
+- Optimal Mismatch algorithm (×1): **to the Inbox** as Optimal Mismatch algorithm (heisenbug): A named exact string-matching algorithm by Sunday, listed in the string-matching literature.
+- Other strategy (×1): not an answer: A generic phrase, not a named algorithm.
+- Paterson (×1): not an answer: A surname only; no specifically named string-matching algorithm is clearly attributable to it alone.
+- Pattern matching (×1): not an answer: A general problem category, not a named algorithm.
+- Patterns not preprocessed (×1): not an answer: A description of an algorithm class, not a named algorithm.
+- Patterns preprocessed (×1): not an answer: A description of an algorithm class, not a named algorithm.
+- Phonetic algorithms (×1): not an answer: Used for matching by sound (e.g. Soundex), not for finding pattern occurrences in text.
+- Portable Document Format (×1): not an answer: A file format, not an algorithm.
+- Quick Search algorithm (×1): **to the Inbox** as Quick Search algorithm (race): A named exact string-matching algorithm by Daniel Sunday, a variant of Boyer–Moore.
+- Ramesh Hariharan (×1): not an answer: A researcher's name, not a named algorithm.
+- Regular expression (×1): not an answer: A pattern notation, not a named matching algorithm.
+- Regular grammar (×1): not an answer: A formal grammar class, not an algorithm.
+- Reverse Colussi algorithm (×1): **to the Inbox** as Reverse Colussi algorithm (heisenbug): A reversed-scan variant of the Colussi exact string-matching algorithm, reviewed by Faro and Lecroq.
+- Reverse Factor algorithm (×1): **to the Inbox** as Reverse Factor algorithm (heisenbug): A named factor-oracle-based exact string-matching algorithm, reviewed by Faro and Lecroq.
+- Richard Cole (×1): not an answer: A researcher's name, not a named algorithm.
+- Ronald L. Rivest (×1): not an answer: A researcher's name; his work is in cryptography, not a named string-matching algorithm.
+- Sequence alignment (×1): not an answer: A problem category, not a named string-matching algorithm.
+- Sequential pattern mining (×1): not an answer: A data-mining task, not a string-matching algorithm.
+- Shift Or algorithm (×1): **to the Inbox** as Shift-Or algorithm (race): A named bit-parallel exact string-matching algorithm, also known as bitap, by Baeza-Yates and Gonnet.
+- Skip Search algorithm (×1): **to the Inbox** as Skip Search algorithm (heisenbug): A named exact string-matching algorithm reviewed in the Faro and Lecroq survey.
+- Smith–Waterman algorithm (×1): not an answer: A local sequence alignment algorithm, not a string-occurrence search.
+- Spaced seed (×1): not an answer: A seeding technique for sequence similarity search, not a named algorithm for exact pattern occurrences.
+- String Matching on Ordered Alphabets algorithm (×1): **to the Inbox** as String Matching on Ordered Alphabets (heisenbug): A named exact-matching algorithm from Crochemore et al. on ordered alphabets.
+- String matching algorithms (×1): not an answer: A generic plural category, not a single named algorithm.
+- String metric (×1): not an answer: A distance function on strings, not a pattern-finding algorithm.
+- String operations (×1): not an answer: Too generic to name any specific algorithm.
+- String rewriting systems (×1): not an answer: A formal rewriting framework, not a pattern-matching algorithm.
+- String-searching algorithm (×1): not an answer: A generic category term, not a named algorithm.
+- StringsAndChars (×1): not an answer: Not a recognised named string matching algorithm.
+- Substring index (×1): not an answer: A generic concept for a family of data structures, not a specific named algorithm.
+- Substring index Suffix array (×1): not an answer: A garbled combination; the intended answer is more clearly given as Suffix array alone.
+- Suffix array (×1): **to the Inbox** as Suffix array (npe): A well-known pattern-search data structure (Manber and Myers, 1990).
+- Suffix automaton (×1): **to the Inbox** as Suffix automaton (race): A named automaton structure used for substring search, also called DAWG.
+- Suffix tree (×1): **to the Inbox** as Suffix tree (npe): A classic data structure for substring search (Weiner, 1973; McCreight, 1976).
+- Ternary search tree (×1): not an answer: A string-keyed dictionary structure, not a pattern occurrence finder.
+- This list may not reflect recent changes (×1): not an answer: A stray website notice, not an algorithm.
+- Thomas H. Cormen (×1): not an answer: An author's name, not an algorithm.
+- Thompson's construction (×1): not an answer: Converts regular expressions to NFAs; it is not a pattern-occurrence search algorithm.
+- Trigram search (×1): not an answer: A generic fuzzy-matching technique, not a specific named algorithm.
+- Tuned Boyer-Moore algorithm (×1): **to the Inbox** as Tuned Boyer-Moore algorithm (race): A named Boyer-Moore variant by Hume and Sunday (1991).
+- Turbo BM algorithm (×1): **to the Inbox** as Turbo-BM algorithm (race): A named Boyer-Moore variant by Crochemore et al. (1994).
+- Turbo Reverse Factor algorithm (×1): **to the Inbox** as Turbo Reverse Factor algorithm (heisenbug): A named factor-oracle-based exact matching algorithm (Turbo-RF) from Crochemore et al. (1994).
+- Two-dimensional pattern matching (×1): not an answer: A problem area rather than a single named algorithm.
+- Wagner–Fischer algorithm (×1): not an answer: Computes edit distance, not occurrences of a pattern in a text.
+- Wayback Machine (×1): not an answer: An Internet Archive web service, not an algorithm.
+- Zhu-Takaoka algorithm (×1): **to the Inbox** as Zhu-Takaoka algorithm (heisenbug): A named Boyer-Moore-style exact string matching algorithm (Zhu and Takaoka, 1987).
+- Zvi Galil (×1): not an answer: This is a person's name, not an algorithm, though Galil co-created the Galil-Seiferas and Galil rule methods.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not a string matching algorithm.
+- finite set (×1): not an answer: A mathematical concept, not a named algorithm.
+- regular grammar (×1): not an answer: A formal language class, not a pattern-matching algorithm.
+- substring index (×1): not an answer: A generic category of data structure, not a named algorithm.
+- suffix array (×1): not an answer: A data structure that can support searches, not itself a named matching algorithm.
+- suffix tree (×1): not an answer: A data structure that can support searches, not itself a named matching algorithm.
+- trigram search (×1): not an answer: A fuzzy-similarity indexing technique, not an exact pattern-occurrence algorithm with a proper name.
+- vowel points (×1): not an answer: Diacritical marks in Hebrew and Arabic writing, unrelated to string matching.

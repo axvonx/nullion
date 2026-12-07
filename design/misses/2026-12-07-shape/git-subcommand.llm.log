@@ -1,0 +1,39 @@
+--- gemini call, 16s, exit 0, prompt 1486 chars, stdout 4224 chars
+"guess": "FILE FORMATS", "member": false, "name": "FILE FORMATS", "tier": "heisenbug", "why": "This is a man page section heading, not a git subcommand."},
+  {"guess": "FILE/DIRECTORY STRUCTURE", "member": false, "name": "FILE/DIRECTORY STRUCTURE", "tier": "heisenbug", "why": "This is a man page section heading, not a git subcommand."},
+  {"guess": "FURTHER DOCUMENTATION", "member": false, "name": "FURTHER DOCUMENTATION", "tier": "heisenbug", "why": "This is a man page section heading, not a git subcommand."},
+  {"guess": "Frequently Asked Questions", "member": false, "name": "Frequently Asked Questions", "tier": "heisenbug", "why": "This is a documentation page title, not a git subcommand."},
+  {"guess": "GIT COMMANDS", "member": false, "name": "GIT COMMANDS", "tier": "heisenbug", "why": "This is a man page section heading, not a git subcommand."},
+  {"guess": "GUIs", "member": false, "name": "GUIs", "tier": "heisenbug", "why": "This is a category of external tools, not a git subcommand."},
+  {"guess": "Gitiles", "member": false, "name": "Gitiles", "tier": "heisenbug", "why": "Gitiles is a web-based Git repository browser, not a git subcommand."},
+  {"guess": "Glossary", "member": false, "name": "Glossary", "tier": "heisenbug", "why": "This is a documentation reference page, not a git subcommand."},
+  {"guess": "HIGH-LEVEL COMMANDS", "member": false, "name": "HIGH-LEVEL COMMANDS", "tier": "heisenbug", "why": "This is a man page section heading, not a git subcommand."}
+]
+```
+
+
+--- gemini call, 3s, exit 3, prompt 1420 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"0e2cf2aa-fa15-4883-9c9c-d126bf110b7a-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"0e2cf2aa-fa15-4883-9c9c-d126bf110b7a-1-2008"}
+--- haiku call, 10s, exit 0, prompt 1833 chars, stdout 4214 chars
+uess": "FILE FORMATS", "member": false, "unsure": false, "name": "FILE FORMATS", "tier": null, "why": "A man page section heading, not a command."},
+{"guess": "FILE/DIRECTORY STRUCTURE", "member": false, "unsure": false, "name": "FILE/DIRECTORY STRUCTURE", "tier": null, "why": "A man page section heading, not a command."},
+{"guess": "FURTHER DOCUMENTATION", "member": false, "unsure": false, "name": "FURTHER DOCUMENTATION", "tier": null, "why": "A man page section heading, not a command."},
+{"guess": "Frequently Asked Questions", "member": false, "unsure": false, "name": "Frequently Asked Questions", "tier": null, "why": "A documentation page title, not a command."},
+{"guess": "GIT COMMANDS", "member": false, "unsure": false, "name": "GIT COMMANDS", "tier": null, "why": "A man page section heading, not a single command."},
+{"guess": "GUIs", "member": false, "unsure": false, "name": "GUIs", "tier": null, "why": "A plural category term; git gui is a command, but GUIs is not one."},
+{"guess": "Gitiles", "member": false, "unsure": false, "name": "Gitiles", "tier": null, "why": "Google's git web viewer, a separate project and not a git subcommand."},
+{"guess": "Glossary", "member": false, "unsure": false, "name": "Glossary", "tier": null, "why": "The title of the gitglossary man page, not a command."},
+{"guess": "HIGH-LEVEL COMMANDS", "member": false, "unsure": false, "name": "HIGH-LEVEL COMMANDS", "tier": null, "why": "A category heading in git documentation, not a command."}]
+```
+stderr: usage: 2492 in, 2568 out
+--- haiku call, 12s, exit 0, prompt 1767 chars, stdout 3762 chars
+n heading, not a command."},{"guess": "SYMBOLIC IDENTIFIERS", "member": false, "unsure": false, "name": "SYMBOLIC IDENTIFIERS", "tier": "", "why": "A man-page section heading, not a command."},{"guess": "SYNOPSIS", "member": false, "unsure": false, "name": "SYNOPSIS", "tier": "", "why": "A man-page section heading, not a command."},{"guess": "Software Freedom Conservancy", "member": false, "unsure": false, "name": "Software Freedom Conservancy", "tier": "", "why": "An organization, not a git command."},{"guess": "Submodules", "member": true, "unsure": false, "name": "submodule", "tier": "off-by-one", "why": "Plural form of the git submodule command, which manages submodules."},{"guess": "TERMINOLOGY", "member": false, "unsure": false, "name": "TERMINOLOGY", "tier": "", "why": "A man-page section heading, not a command."},{"guess": "Terms", "member": false, "unsure": false, "name": "Terms", "tier": "", "why": "Not a git subcommand."},{"guess": "The Linux Programming Interface", "member": false, "unsure": false, "name": "The Linux Programming Interface", "tier": "", "why": "A book title, not a git command."},{"guess": "Tools", "member": false, "unsure": false, "name": "Tools", "tier": "", "why": "Not a git subcommand."},{"guess": "Tools Command Line", "member": false, "unsure": false, "name": "Tools Command Line", "tier": "", "why": "Not a git subcommand."},{"guess": "Trademark", "member": false, "unsure": false, "name": "Trademark", "tier": "", "why": "Not a git subcommand."}]
+stderr: usage: 2463 in, 2803 out
+--- haiku call, 8s, exit 0, prompt 1622 chars, stdout 2395 chars
+aemon", "member": true, "unsure": false, "name": "git-credential-cache--daemon", "tier": "heisenbug", "why": "A real git helper command documented in git's docs, used internally by git-credential-cache."}, {"guess": "gitprotocol-capabilities", "member": false, "unsure": false, "name": "gitprotocol-capabilities", "tier": null, "why": "A protocol reference page (section 5), not a command."}, {"guess": "http://git-scm.com/community", "member": false, "unsure": false, "name": "http://git-scm.com/community", "tier": null, "why": "A URL, not a git subcommand."}, {"guess": "https://git-scm.com/docs", "member": false, "unsure": false, "name": "https://git-scm.com/docs", "tier": null, "why": "A URL, not a git subcommand."}, {"guess": "https://github.com/git/git.git", "member": false, "unsure": false, "name": "https://github.com/git/git.git", "tier": null, "why": "A repository URL, not a git subcommand."}, {"guess": "jambit GmbH", "member": false, "unsure": false, "name": "jambit GmbH", "tier": null, "why": "A company name, not a git subcommand."}, {"guess": "json", "member": false, "unsure": false, "name": "json", "tier": null, "why": "A data format, not a git subcommand."}, {"guess": "man7.org > Linux > man-pages", "member": false, "unsure": false, "name": "man7.org > Linux > man-pages", "tier": null, "why": "Breadcrumb page text, not a git subcommand."}, {"guess": "txt", "member": false, "unsure": false, "name": "txt", "tier": null, "why": "A file extension, not a git subcommand."}]
+stderr: usage: 2356 in, 1907 out

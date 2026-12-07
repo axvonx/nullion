@@ -1,0 +1,228 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## profiler · Name a profiler
+- 1. System Overview · ×1
+- 2. Runntime Platfom · ×1
+- 6. Examples and Sandbox's · ×1
+- AMD CodeXL · ×1
+- AMD CodeXL by AMD · ×1
+- AMD uProf by AMD · ×1
+- AQtime Pro · ×1
+- ASM Assembly · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Apache License · ×1
+- Apache-2.0 license · ×1
+- AppDynamics by Cisco · ×1
+- Applications Manager · ×1
+- BPF Performance tools · ×1
+- Bistoury · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Bytehound · ×1
+- C++ performance tools · ×1
+- CLR Profiler · ×1
+- CPU time · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- CodeAnalyst by AMD · ×1
+- Codespaces Cloud development environments · ×1
+- Common performance anti-patterns · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Cpuusage · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Data Parallel C++ · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Disclaimer · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Fork 14 · ×1
+- Fork 2 · ×1
+- Fork 4 · ×1
+- GNU Binutils · ×1
+- GNU Project · ×1
+- Generate.ipynb · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google Cloud · ×1
+- Government · ×1
+- Healthcare · ×1
+- How to read icicle and flame graphs · ×1
+- IBM Rational Purify · ×1
+- Insecticide · ×1
+- Insights · ×1
+- Instruments with Xcode · ×1
+- Integrations · ×1
+- Intel Advisor · ×1
+- Intel Corporation · ×1
+- Intel Parallel Studio · ×1
+- IntelliJ UML Class diagrams · ×1
+- Issues 21 · ×1
+- JRockit Mission Control · ×1
+- JS-Profiler · ×1
+- Java Development Kit · ×1
+- Java-debug-tool · ×1
+- LICENSE · ×1
+- Linux Trace Toolkit · ×1
+- Mac OS instruments · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Memory debugger · ×1
+- Micro Focus · ×1
+- Microarchitecture · ×1
+- Microsoft Research · ×1
+- Microsoft Visual Studio · ×1
+- NVIDIA NCU · ×1
+- NVIDIA visual profiler · ×1
+- Name · ×1
+- Name/manufacturer · ×1
+- Netbeans Profiler · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Oracle Solaris Studio · ×1
+- Partners · ×1
+- Performance Analyzer · ×1
+- Performance analysis · ×1
+- Pin by Intel · ×1
+- PolarSignals · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Profilerpedia spreadsheet · ×1
+- Projects · ×1
+- Pull requests · ×1
+- PyLiveUpdate · ×1
+- PyTorch memory profiler · ×1
+- Pycharm profiler · ×1
+- Pyroscope · ×1
+- Pytorch profiler · ×1
+- README · ×1
+- README.md · ×1
+- Rational PurifyPlus · ×1
+- Readme · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- RotateRight Zoom · ×1
+- Sampling vs Tracing · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Shark by Apple · ×1
+- Sign up · ×1
+- Silverlight 4.0 · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- SmartBear Software · ×1
+- Star 13 · ×1
+- Star 41 · ×1
+- Startups · ×1
+- Status · ×1
+- Sun Microsystems · ×1
+- Support Customer support · ×1
+- System Performance Enterprise and the Cloud · ×1
+- Tags · ×1
+- Terms · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- VTune Amplifier · ×1
+- View all files · ×1
+- Visual Studio · ×1
+- Why GitHub · ×1
+- Why performance matters · ×1
+- Windows Perf Analyzer · ×1
+- Xbox One · ×1
+- adding citations to reliable sources · ×1
+- announcement blog post · ×1
+- application performance management · ×1
+- assets/ scss · ×1
+- awesome · ×1
+- awesome-profiling · ×1
+- call-graph · ×1
+- category · ×1
+- code-of-conduct.md · ×1
+- command-line · ×1
+- config.toml · ×1
+- conprof · ×1
+- content/ en · ×1
+- context switches · ×1
+- contribution guidelines · ×1
+- ctop · ×1
+- debugging · ×1
+- dot graph · ×1
+- dynamic program analysis · ×1
+- dynamoRIO by RIO · ×1
+- fgprof · ×1
+- fragmentation · ×1
+- github · ×1
+- gitignore · ×1
+- gitmodules · ×1
+- google perf tools · ×1
+- htop · ×1
+- https://ebpf.io/ · ×1
+- https://github.com/iovisor/bcc · ×1
+- https://github.com/thegreystone/jmc-tutorial · ×1
+- improve this article · ×1
+- instrumentation · ×1
+- interrupt handlers · ×1
+- layouts · ×1
+- libraries · ×1
+- memory management · ×1
+- mhansen · ×1
+- multi-process · ×1
+- multi-threaded · ×1
+- netlify.toml · ×1
+- newspapers · ×1
+- package-lock.json · ×1
+- package.json · ×1
+- parallelism · ×1
+- parca · ×1
+- performance analysis · ×1
+- profilerpedia · ×1
+- profilerpedia.markhansen.co.nz/ · ×1
+- profilers · ×1
+- pthreads · ×1
+- pyinstrument :python call stack visualizer · ×1
+- requirements.txt · ×1
+- resident set size · ×1
+- roofline · ×1
+- runtime.txt · ×1
+- software development · ×1
+- static · ×1
+- the Profilerpedia website · ×1
+- themes · ×1
+- vectorization · ×1
+- visualization · ×1
+

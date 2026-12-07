@@ -1,0 +1,160 @@
+# Head-recall probe: dos-game (Name an MS-DOS game)
+
+Head (72 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 81% playable, bar 80%. All depths: 116 of 138 real probe answers are playable (84%); 0 only in the Inbox; 22 new ones added to the Inbox; 4 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- action and platformers: Jetpack
+- adventure and interactive fiction: The 7th Guest, Loom
+- bundled and hobbyist games: NetHack, MegaZeux, Liero, Angband, Moria, Sopwith, Tank Wars, Larn
+- educational and family: Gizmos & Gadgets, Operation Neptune, Odell Down Under
+- first-person shooters: Spear of Destiny
+- puzzle and arcade ports: Space Invaders, Q*bert, Dig Dug, Frogger
+- strategy and simulation: Warcraft II, Railroad Tycoon, Transport Tycoon, Dungeon Keeper, The Settlers, Sensible Soccer, Stunts
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Jetpack (×1): **to the Inbox** as Jetpack (race): 1993 Adrian Carmack DOS shareware platformer.
+- Spear of Destiny (×1): **to the Inbox** as Spear of Destiny (leak): id Software's 1992 DOS Wolfenstein 3D prequel.
+- Warcraft II (×1): **to the Inbox** as Warcraft II: Tides of Darkness (leak): Original 1995 release ran on MS-DOS.
+- Railroad Tycoon (×1): **to the Inbox** as Railroad Tycoon (leak): Sid Meier's 1990 game began on DOS.
+- Transport Tycoon (×1): **to the Inbox** as Transport Tycoon (leak): 1994 MicroProse game released for DOS.
+- Dungeon Keeper (×1): **to the Inbox** as Dungeon Keeper (leak): 1997 Bullfrog game had an MS-DOS release.
+- The Settlers (×1): **to the Inbox** as The Settlers (race): 1993 Amiga game ported to DOS in 1994.
+- Sensible Soccer (×1): **to the Inbox** as Sensible Soccer (leak): Had an official MS-DOS release.
+- Stunts (×1): **to the Inbox** as Stunts (leak): 1990 Brøderbund DOS racing game (4D Sports Driving).
+- The 7th Guest (×1): **to the Inbox** as The 7th Guest (leak): 1993 Trilobyte DOS adventure puzzle game.
+- Loom (×1): **to the Inbox** as Loom (leak): 1990 LucasArts adventure with a DOS release.
+- Gizmos & Gadgets (×1): **to the Inbox** as Gizmos & Gadgets! (race): Learning Company educational DOS game.
+- Operation Neptune (×1): **to the Inbox** as Operation Neptune (race): Learning Company educational DOS game.
+- Odell Down Under (×1): **to the Inbox** as Odell Down Under (race): Learning Company educational DOS game.
+- Space Invaders (×1): not an answer: Not sure of an official MS-DOS release.
+- Q*bert (×1): not an answer: Not sure of an official MS-DOS release.
+- Dig Dug (×1): not an answer: Not sure of an official MS-DOS release.
+- Frogger (×1): **to the Inbox** as Frogger (heisenbug): Sierra's PC release of the arcade game ran on DOS.
+- NetHack (×1): **to the Inbox** as NetHack (leak): Roguelike with an official DOS port.
+- MegaZeux (×1): not an answer: A game creation system, which is a tool rather than a game.
+- Liero (×1): **to the Inbox** as Liero (leak): 1998 DOS freeware worms-style game.
+- Angband (×1): **to the Inbox** as Angband (race): Roguelike with a DOS port.
+- Moria (×1): **to the Inbox** as Moria (race): Roguelike with a DOS port.
+- Sopwith (×1): **to the Inbox** as Sopwith (race): 1984 DOS biplane game.
+- Tank Wars (×1): **to the Inbox** as Tank Wars (race): 1990 DOS shareware artillery game.
+- Larn (×1): **to the Inbox** as Larn (heisenbug): Larn is a roguelike by Noah Morgan that had an MS-DOS port, though it is obscure and few players would name it.
+
+## Covered
+- Prince of Persia
+- Commander Keen
+- Alley Cat
+- Duke Nukem
+- Jill of the Jungle
+- Jazz Jackrabbit
+- Dangerous Dave
+- Crystal Caves
+- Mortal Kombat
+- SkyRoads
+- Digger
+- Lode Runner
+- Secret Agent
+- Bio Menace
+- Cosmo's Cosmic Adventure
+- Monster Bash
+- Xargon
+- Captain Comic
+- Prehistorik
+- Doom
+- Wolfenstein 3D
+- Duke Nukem 3D
+- Quake
+- Doom II
+- Heretic
+- Hexen
+- Blood
+- Shadow Warrior
+- Descent
+- Rise of the Triad
+- Star Wars: Dark Forces
+- Blake Stone
+- Catacomb 3-D
+- Corridor 7
+- Ken's Labyrinth
+- Strife
+- Chex Quest
+- Redneck Rampage
+- SimCity
+- Civilization
+- X-COM: UFO Defense
+- Dune II
+- Command & Conquer
+- Wing Commander
+- Master of Orion
+- SimCity 2000
+- Populous
+- Microsoft Flight Simulator
+- TIE Fighter
+- Sid Meier's Pirates!
+- Theme Park
+- Falcon 3.0
+- Zork
+- King's Quest
+- The Secret of Monkey Island
+- Leisure Suit Larry
+- Space Quest
+- Day of the Tentacle
+- Maniac Mansion
+- Sam & Max Hit the Road
+- The Hitchhiker's Guide to the Galaxy
+- Police Quest
+- Indiana Jones and the Fate of Atlantis
+- Full Throttle
+- Quest for Glory
+- Gabriel Knight
+- Beneath a Steel Sky
+- Planetfall
+- Leather Goddesses of Phobos
+- Trinity
+- Lure of the Temptress
+- Ultima
+- Wizardry
+- Might and Magic
+- Eye of the Beholder
+- Ultima Underworld
+- The Bard's Tale
+- Pool of Radiance
+- Dungeon Master
+- The Elder Scrolls: Arena
+- The Elder Scrolls II: Daggerfall
+- Fallout
+- Betrayal at Krondor
+- Wasteland
+- Lands of Lore
+- Darklands
+- Realms of Arkania
+- Albion
+- Stonekeep
+- The Oregon Trail
+- Where in the World Is Carmen Sandiego?
+- Number Munchers
+- Word Munchers
+- Math Blaster
+- Reader Rabbit
+- Mavis Beacon Teaches Typing
+- Where in Time Is Carmen Sandiego?
+- Rocky's Boots
+- Tetris
+- Lemmings
+- Pac-Man
+- Arkanoid
+- Pinball Fantasies
+- Boulder Dash
+- Epic Pinball
+- Klax
+- Welltris
+- Pipe Dream
+- Gorillas
+- Nibbles
+- ZZT
+- Rogue
+- Scorched Earth
+- Kroz
+- Donkey
+- Snipes

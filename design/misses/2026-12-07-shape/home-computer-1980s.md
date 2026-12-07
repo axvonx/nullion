@@ -1,0 +1,271 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## home-computer-1980s · Name a home computer from the 1980s
+- 6502-based home computers · ×1
+- 6809-based home computers · ×1
+- 68k-based home computers · ×1
+- 8-track · ×1
+- 8086-based home computers · ×1
+- 99/4 brochure · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ARM-based home computers · ×1
+- About this site · ×1
+- Acorn Archimedes [ 222 ] · ×1
+- Acorn Eurocard systems [ 274 ] · ×1
+- Advanced Graphics Architecture · ×1
+- Alphatronic Review of Alphatronic PC · ×1
+- Amstrad CPC 464 Sinclair PC200 · ×1
+- Apple Computer Apple ][ Lisa Macintosh · ×1
+- Apple I and also Replica 1 · ×1
+- Apple Lisa / Macintosh XL · ×1
+- Apple Macintosh 128K and other compact models · ×1
+- Applied Computer Techniques · ×1
+- Applied Computer Techniques Apricot Review of Portable · ×1
+- Apricot Computers/Applied Computer Technology · ×1
+- Apricot Review of Portable · ×1
+- Aquarius · ×1
+- Aquarius Review of Aquarius · ×1
+- Archimedes Review of Archimedes · ×1
+- CARDboard Illustrative Aid to Computation · ×1
+- CCE MC-1000 · ×1
+- COSMAC VIP · ×1
+- Camputers Lynx Review of Lynx 1 Review of Lynx 2 · ×1
+- Casio FX-785P and FX-790P · ×1
+- Colour Computer 1 Review of CoCo 1 · ×1
+- Colour Genie Review of Genie · ×1
+- Commodore 64 Review of '64 · ×1
+- Commodore 8-bit computers · ×1
+- Commodore PET 4000 and 8000 series · ×1
+- Commodore SuperPET/SP9000 · ×1
+- CompuMate · ×1
+- Compucolor · ×1
+- Computer Games Ltd Sord M5 · ×1
+- Comércio de Componentes Eletrônicos · ×1
+- DISCiPLE · ×1
+- Data Applications International · ×1
+- Data Applications International DAI · ×1
+- Desktop page · ×1
+- Dick Smith Super-80 Computer · ×1
+- Didaktik · ×1
+- Dragon 32 Review of Dragon · ×1
+- Dragon Data Dragon 32 Review of Dragon · ×1
+- EACA Genie Mk1 Colour Genie Review of Genie · ×1
+- ECHO IV · ×1
+- Educ-8 non-microprocessor kit computer · ×1
+- Einstein Electron Enterprise » Review · ×1
+- Electronika BK -0010/-0011 [ 118 ] · ×1
+- Elektor TV Games Computer · ×1
+- Elektronska Industrija Niš · ×1
+- Enterprise · ×1
+- Enterprise Computers Enterprise Review of Enterprise · ×1
+- Enterprise Review of Enterprise · ×1
+- Exidy Incorporated Sorcerer · ×1
+- Explorer/85 · ×1
+- Ferguson Big Board [ 52 ] · ×1
+- Franklin Computer Corporation · ×1
+- GEM 1000 · ×1
+- GEM 1000 / Charlemagne 999 · ×1
+- Gakken Compact Vision TV Boy · ×1
+- Galaksija · ×1
+- Graphics Processing Unit · ×1
+- Grundy Business Systems Newbrain · ×1
+- HH Microcomputers Tiger Review of Tiger · ×1
+- HP Integral PC Review of Integral PC · ×1
+- HP-71B HP-75 HX 20 · ×1
+- Heath ET-100 8088 trainer · ×1
+- Heathkit H8 and relations · ×1
+- Hewlett Packard Integral PC · ×1
+- History of computer hardware in Eastern Bloc countries · ×1
+- Home computer hardware companies · ×1
+- Home computer peripherals · ×1
+- Home computers by instruction set architecture · ×1
+- Honeywell 316#Kitchen Computer · ×1
+- IBM PC XT · ×1
+- IBM PS/1 · ×1
+- IMS Associates Inc. IMSAI 8080 · ×1
+- IMSAI 8080 Integral PC » Review · ×1
+- IQ 151 · ×1
+- ITT 2020 · ×1
+- Intelligent Systems Corporation · ×1
+- International Business Machines · ×1
+- International Business Machines IBM 5150 IBM PC Junior · ×1
+- International Computers One Per Desk · ×1
+- Intertec Data Systems Superbrain II · ×1
+- Jupiter Ace Review of Ace 1 · ×1
+- Jupiter Cantab Jupiter Ace Review of Ace 1 Review of Ace 2 · ×1
+- Kenbak Corporation Kenbak-1 · ×1
+- LINK 480Z · ×1
+- LINK 480Z and Research Machines 380Z · ×1
+- Laser 200 Lisa Lynx » Review 1 » Review 2 · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- List of Compact Cassette tape data storage formats · ×1
+- List of Sinclair QL clones · ×1
+- List of Soviet computer systems · ×1
+- List of ZX Spectrum clones · ×1
+- List of computer hardware palettes · ×1
+- List of computers running CP/M · ×1
+- List of early microcomputers · ×1
+- List of home computers by video hardware · ×1
+- Lucas Logic Systems NASCOM 3 · ×1
+- MSX2+/TurboR · ×1
+- MTX 500 Review of MTX-500 · ×1
+- Market share of personal computer vendors · ×1
+- Matra Alice 32/90 and clones and Philips VG5000 · ×1
+- Mattel Aquarius Review of Aquarius · ×1
+- Memotech MTX 500 Review of MTX-500 · ×1
+- Micro Instrumentation and Telemetry Systems · ×1
+- Micro Instrumentation and Telemetry Systems Altair 8800 · ×1
+- Micro-Professor II Review of MPF-II · ×1
+- MicroBee · ×1
+- Microbee Systems MicroBee · ×1
+- Microprocessor development board · ×1
+- Microtan 65 Review of Microtan · ×1
+- MikroMikko · ×1
+- Miles Gordon Technology Sam Coupe · ×1
+- NASCOM 1 NASCOM 2 · ×1
+- NASCOM 1 NASCOM 3 » Review Newbrain · ×1
+- NASCOM NASCOM-1 Review of NASCOMs · ×1
+- NASCOM-1 · ×1
+- NASCOM-1 Review of NASCOMs · ×1
+- NEC PC-100 · ×1
+- NEC PC-6001 MKII · ×1
+- OPD Oric 1 Organiser Osborne 1 Osborne Executive · ×1
+- Obsolete technology website · ×1
+- Oric Products Oric 1 Atmos Review of Atmos · ×1
+- Osborne Computer Corporation Ltd · ×1
+- Osborne Computer Corporation Ltd Osborne 1 Osborne Executive · ×1
+- PMD 85 · ×1
+- Paperboy · ×1
+- Pied Piper Communicator 1 · ×1
+- Processor Technology SOL 20 · ×1
+- Processor Technology Sol-20 · ×1
+- RCA 1802 · ×1
+- Radio Electronics Titus Mark-8 · ×1
+- Radio-86RK · ×1
+- Research Machines 380Z Industrial and school systems · ×1
+- Research Machines Ltd RML 380Z RML 480Z · ×1
+- Review of Alphatronic PC · ×1
+- Schneider Computer Division · ×1
+- Science of Cambridge MK14 · ×1
+- Semi-Tech Micros Pied Piper · ×1
+- Semigraphical characters · ×1
+- Semigraphics · ×1
+- Sharp MZ 80K PC 1500 MZ 700 Review of MZ 700 · ×1
+- Sinclair Spectrum +2 and +3 · ×1
+- Sinclair computers and derivatives · ×1
+- Sord Computer Corporation · ×1
+- Southwestern Technical Products SWTPC 6800 · ×1
+- Spectravideo SV 318 & SV 328 · ×1
+- Spectrum 16K/48K Review of Spectrum · ×1
+- Super-Agnus · ×1
+- TI CC-40 Review of CC 40 · ×1
+- TMS 7020 · ×1
+- TRS-80 Color Computer 1 & 2 and clones [ 202 ] · ×1
+- TRS-80 Color Computer Model 3 · ×1
+- TRS-80 MC-10 · ×1
+- TRS-80 Models I and III [ 73 ] · ×1
+- Tandy Colour Computer Model 1 · ×1
+- Tandy Colour Computer Model 3 · ×1
+- Tangerine Computer Systems · ×1
+- Tangerine Computer Systems Microtan 65 Review of Microtan · ×1
+- Teletext · ×1
+- Television Interface Adaptor · ×1
+- Texas Compact Computer 40 · ×1
+- Texas Instruments TI 99/4 and 99/4A · ×1
+- Texet TX8000 Review of TX8000 · ×1
+- This list may not reflect recent changes · ×1
+- Timex Sinclair 1000 and 1500 · ×1
+- Triumph Adler Alphatronic PC · ×1
+- Triumph Adler Alphatronic Review of Alphatronic PC · ×1
+- VTech Laser 200/ Texet TX8000 · ×1
+- Vector-06C · ×1
+- Video Display Controller · ×1
+- VideoBrain · ×1
+- VideoBrain Family Computer · ×1
+- Videotext · ×1
+- Z-buffer · ×1
+- Z80-based home computers · ×1
+- Z88 ZX80 » Review ZX81 » Review · ×1
+- a matrix of blocky pixels instead of a letter · ×1
+- address space · ×1
+- all points addressable · ×1
+- alphanumerically · ×1
+- attribute clash · ×1
+- big iron · ×1
+- bit blitting · ×1
+- bitmap · ×1
+- blanking periods · ×1
+- blinking lights and toggle switches · ×1
+- blitter · ×1
+- box-drawing characters · ×1
+- card symbols · ×1
+- cassette tape · ×1
+- category · ×1
+- citation needed · ×1
+- clarification needed · ×1
+- cleanup · ×1
+- composite video · ×1
+- composite video monitor · ×1
+- consumer product · ×1
+- desktop computers · ×1
+- discrete logic · ×1
+- encyclopedic style · ×1
+- epocalc · ×1
+- factory-assembled · ×1
+- floppy disk · ×1
+- font · ×1
+- games · ×1
+- genlock · ×1
+- geometric shapes · ×1
+- hardware acceleration · ×1
+- hardware scrolling · ×1
+- help improve it · ×1
+- high resolution · ×1
+- home · ×1
+- improve it · ×1
+- improve this article · ×1
+- interleaving time slots · ×1
+- kit · ×1
+- laptop computers · ×1
+- light pen · ×1
+- line drawing · ×1
+- list · ×1
+- machine language · ×1
+- mass-marketed · ×1
+- microprocessor · ×1
+- monochrome · ×1
+- mouse cursor · ×1
+- old-computers.com · ×1
+- oldcomputer.info · ×1
+- palette mechanism · ×1
+- personal computers · ×1
+- personal digital assistants · ×1
+- personal reflection · ×1
+- phase-locked loop · ×1
+- pocket computers · ×1
+- printed circuit board · ×1
+- programmable calculators · ×1
+- pseudo graphic characters · ×1
+- quality standards · ×1
+- scan line · ×1
+- scrolling · ×1
+- second-sourced · ×1
+- semi graphical characters · ×1
+- smartphones · ×1
+- sprite · ×1
+- status register · ×1
+- sync · ×1
+- talk page · ×1
+- television color subcarrier signal · ×1
+- text mode · ×1
+- text modes · ×1
+- tile engine · ×1
+- translate to · ×1
+- upper case · ×1
+- vertical · ×1
+- video display controller · ×1
+- video game · ×1
+- video signal · ×1
+- x86 · ×1
+

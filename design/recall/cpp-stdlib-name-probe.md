@@ -1,0 +1,155 @@
+# Head-recall probe: cpp-stdlib-name (Name a C++ standard library component)
+
+Head (24 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 83% playable, bar 80%. All depths: 86 of 129 real probe answers are playable (67%); 43 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- algorithms: numeric: iota, reduce, partial_sum, adjacent_difference
+- concurrency: async and atomics: promise, packaged_task, atomic_flag, once_flag
+- concurrency: threads and locks: unique_lock, scoped_lock, jthread
+- containers: associative and adaptors: multiset
+- containers: sequence: inplace_vector
+- exceptions: logic_error, invalid_argument, bad_weak_ptr, bad_optional_access, bad_variant_access, bad_function_call, nested_exception
+- iterators and functors: greater, equal_to
+- memory and allocators: polymorphic_allocator, scoped_allocator_adaptor, monotonic_buffer_resource
+- smart pointers: enable_shared_from_this, owner_less
+- streams and I/O objects: file and string streams: ostringstream, istringstream, osyncstream
+- streams and I/O objects: standard streams: clog, ios_base
+- strings and views: wstring, basic_string, char_traits, u8string
+- utilities and vocabulary types: monostate
+- utilities: move and functional: move_only_function
+- utilities: time, filesystem, random and numerics: chrono::duration, filesystem::path, mt19937, numeric_limits, type_index
+
+## Inbox only (rejected in play until promoted)
+- inplace_vector
+- multiset
+- wstring
+- basic_string
+- char_traits
+- u8string
+- enable_shared_from_this
+- owner_less
+- polymorphic_allocator
+- scoped_allocator_adaptor
+- monotonic_buffer_resource
+- clog
+- ios_base
+- ostringstream
+- istringstream
+- osyncstream
+- iota
+- reduce
+- partial_sum
+- adjacent_difference
+- unique_lock
+- scoped_lock
+- jthread
+- promise
+- packaged_task
+- atomic_flag
+- once_flag
+- monostate
+- move_only_function
+- greater
+- equal_to
+- logic_error
+- invalid_argument
+- bad_weak_ptr
+- bad_optional_access
+- bad_variant_access
+- bad_function_call
+- nested_exception
+- chrono::duration
+- filesystem::path
+- mt19937
+- numeric_limits
+- type_index
+
+## Judged
+
+## Covered
+- vector
+- list
+- array
+- deque
+- forward_list
+- bitset
+- map
+- set
+- unordered_map
+- stack
+- queue
+- unordered_set
+- priority_queue
+- multimap
+- flat_map
+- string
+- string_view
+- span
+- mdspan
+- unique_ptr
+- shared_ptr
+- weak_ptr
+- make_unique
+- make_shared
+- auto_ptr
+- allocator
+- allocator_traits
+- cout
+- cin
+- cerr
+- ostream
+- istream
+- iostream
+- streambuf
+- ifstream
+- ofstream
+- fstream
+- stringstream
+- sort
+- find
+- transform
+- copy
+- for_each
+- count_if
+- stable_sort
+- nth_element
+- inplace_merge
+- accumulate
+- thread
+- mutex
+- lock_guard
+- condition_variable
+- barrier
+- latch
+- atomic
+- future
+- async
+- counting_semaphore
+- pair
+- tuple
+- optional
+- variant
+- function
+- any
+- expected
+- source_location
+- move
+- swap
+- forward
+- bind
+- reference_wrapper
+- declval
+- less
+- iterator
+- back_inserter
+- reverse_iterator
+- plus
+- hash
+- front_inserter
+- move_iterator
+- exception
+- runtime_error
+- out_of_range
+- bad_alloc
+- regex
+- ratio

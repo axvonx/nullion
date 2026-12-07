@@ -1,0 +1,70 @@
+--- gemini call, 14s, exit 0, prompt 1894 chars, stdout 4821 chars
+ther than a specific CAD program."},
+  {"guess": "Design Automation Conference", "member": false, "name": "Design Automation Conference", "tier": "", "why": "This is an industry conference, not a CAD program."},
+  {"guess": "Design Automation and Test in Europe", "member": false, "name": "Design Automation and Test in Europe", "tier": "", "why": "This is an academic and industry conference, not a CAD program."},
+  {"guess": "DesignSpark PCB by RS Components", "member": true, "name": "DesignSpark PCB", "tier": "race", "why": "DesignSpark PCB by RS Components is an electronic CAD program for schematic capture and PCB layout."},
+  {"guess": "EAGLE by Autodesk / CadSoft Computer", "member": true, "name": "EAGLE", "tier": "npe", "why": "EAGLE is a widely used electronic CAD program for PCB design, originally by CadSoft Computer and later Autodesk."},
+  {"guess": "Electrical Transient Analyzer Program", "member": true, "name": "ETAP", "tier": "heisenbug", "why": "ETAP (Electrical Transient Analyzer Program) is an electrical power system design and analysis CAD program."},
+  {"guess": "Electromagnetic simulation software", "member": false, "name": "Electromagnetic simulation software", "tier": "", "why": "This is a general software category rather than a specific CAD program."},
+  {"guess": "Electronic design automation", "member": false, "name": "Electronic design automation", "tier": "", "why": "Electronic design automation is a broad field rather than a specific CAD program."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1943 chars, stdout 4819 chars
+article maintenance boilerplate, not a CAD program."},
+  {"guess": "List of computer-aided engineering software", "member": false, "name": "List of computer-aided engineering software", "tier": "off-by-one", "why": "It is a list title rather than a CAD program."},
+  {"guess": "List of electrical engineering software [ 8 ] [ 9 ]", "member": false, "name": "List of electrical engineering software [ 8 ] [ 9 ]", "tier": "off-by-one", "why": "It is a list title rather than a CAD program."},
+  {"guess": "List of finite element software packages", "member": false, "name": "List of finite element software packages", "tier": "off-by-one", "why": "It is a list title rather than a CAD program."},
+  {"guess": "List of free and open-source EDA software", "member": false, "name": "List of free and open-source EDA software", "tier": "off-by-one", "why": "It is a list title rather than a CAD program."},
+  {"guess": "List of free electronics circuit simulators", "member": false, "name": "List of free electronics circuit simulators", "tier": "off-by-one", "why": "It is a list title rather than a CAD program."},
+  {"guess": "List of numerical analysis software", "member": false, "name": "List of numerical analysis software", "tier": "off-by-one", "why": "It is a list title rather than a CAD program."},
+  {"guess": "List of semiconductor occupations", "member": false, "name": "List of semiconductor occupations", "tier": "off-by-one", "why": "It is a list title rather than a CAD program."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1798 chars, stdout 4358 chars
+P/STEP", "tier": "heisenbug", "why": "A 3D CAD file format, not a CAD program."},
+  {"guess": "TIF/TIFF", "member": false, "name": "TIF/TIFF", "tier": "heisenbug", "why": "A raster image file format, not a CAD program."},
+  {"guess": "VDA 6.1", "member": false, "name": "VDA 6.1", "tier": "heisenbug", "why": "An automotive quality management standard, not a CAD program."},
+  {"guess": "VRML/VRL", "member": false, "name": "VRML/VRL", "tier": "heisenbug", "why": "A 3D scene description file format, not a CAD program."},
+  {"guess": "Verilog-to-Routing", "member": true, "name": "Verilog-to-Routing", "tier": "heisenbug", "why": "An open-source academic FPGA CAD flow project."},
+  {"guess": "analog circuit", "member": false, "name": "analog circuit", "tier": "heisenbug", "why": "A type of electronic circuit, not a CAD program."},
+  {"guess": "building information modelling", "member": false, "name": "building information modelling", "tier": "heisenbug", "why": "A design methodology, not a specific CAD program."},
+  {"guess": "catproduct", "member": false, "name": "catproduct", "tier": "heisenbug", "why": "A CATIA assembly file format, not a CAD program."},
+  {"guess": "citation needed", "member": false, "name": "citation needed", "tier": "heisenbug", "why": "A Wikipedia editorial tag, not a CAD program."},
+  {"guess": "computer-aided design", "member": false, "name": "computer-aided design", "tier": "heisenbug", "why": "The general field itself, not a specific CAD program."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1664 chars, stdout 3923 chars
+ogram."},
+  {"guess": "open-source", "member": false, "name": "open-source", "tier": "", "why": "A software licensing and development model, not a CAD program."},
+  {"guess": "original research", "member": false, "name": "original research", "tier": "", "why": "An academic or editorial concept, not a CAD program."},
+  {"guess": "physical design", "member": false, "name": "physical design", "tier": "", "why": "A stage in electronic design, not a CAD program."},
+  {"guess": "polygonal", "member": false, "name": "polygonal", "tier": "", "why": "A geometric adjective, not a CAD program."},
+  {"guess": "prerequisite", "member": false, "name": "prerequisite", "tier": "", "why": "A generic word, not a CAD program."},
+  {"guess": "printed circuit board", "member": false, "name": "printed circuit board", "tier": "", "why": "A physical hardware component, not a CAD program."},
+  {"guess": "printed circuit boards", "member": false, "name": "printed circuit boards", "tier": "", "why": "Physical hardware components, not a CAD program."},
+  {"guess": "process design kit", "member": false, "name": "process design kit", "tier": "", "why": "A foundry-specific library and rule set, not a CAD program."},
+  {"guess": "simulation", "member": false, "name": "simulation", "tier": "", "why": "A general engineering process, not a named CAD program."},
+  {"guess": "simulator", "member": false, "name": "simulator", "tier": "", "why": "A generic category of software rather than a named CAD program."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1387 chars, stdout 2492 chars
+", "member": false, "name": "timing violation", "tier": "off-by-one", "why": "A digital circuit timing issue, not a CAD program."},
+  {"guess": "transcluded", "member": false, "name": "transcluded", "tier": "off-by-one", "why": "A document-inclusion term, not a CAD program."},
+  {"guess": "transistors", "member": false, "name": "transistors", "tier": "off-by-one", "why": "Electronic components, not a CAD program."},
+  {"guess": "trial and error", "member": false, "name": "trial and error", "tier": "off-by-one", "why": "A general problem-solving method, not a CAD program."},
+  {"guess": "tscircuit", "member": true, "name": "tscircuit", "tier": "heisenbug", "why": "An open-source TypeScript/React framework for designing schematics and PCBs."},
+  {"guess": "verifiably mention", "member": false, "name": "verifiably mention", "tier": "off-by-one", "why": "A phrase, not a CAD program."},
+  {"guess": "verifying", "member": false, "name": "verifying", "tier": "off-by-one", "why": "A general action/process, not a CAD program."},
+  {"guess": "very-large-scale integration", "member": false, "name": "very-large-scale integration", "tier": "off-by-one", "why": "A semiconductor integration technology, not a CAD program."},
+  {"guess": "x b", "member": false, "name": "x b", "tier": "off-by-one", "why": "Not a recognized CAD program."},
+  {"guess": "x t", "member": false, "name": "x t", "tier": "off-by-one", "why": "Refers to the Parasolid .x_t file format rather than a CAD program."}
+]
+```
+
+

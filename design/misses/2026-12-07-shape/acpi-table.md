@@ -1,0 +1,959 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## acpi-table · Name an ACPI table
+- - Checksum · ×1
+- - Creator ID · ×1
+- - Creator Revision · ×1
+- - Flags · ×1
+- - Length · ×1
+- - OEM ID · ×1
+- - OEM Revision · ×1
+- - OEM Table ID · ×1
+- - OEMID · ×1
+- - Parameter Blocks · ×1
+- - RAS Features · ×1
+- - Reserved · ×1
+- - Revision · ×1
+- - Set RAS Capabilities · ×1
+- - Signature · ×1
+- - Type · ×1
+- - Version · ×1
+- 0-System Memory · ×1
+- 00h · ×1
+- 07h · ×1
+- 0x00 · ×1
+- 0x00-0x02 · ×1
+- 0x0000 · ×1
+- 0x0001 · ×1
+- 0x0002 · ×1
+- 0x0003 · ×1
+- 0x01 · ×1
+- 0x01-0x7F · ×1
+- 0x01-0xFF · ×1
+- 0x02-0xFF · ×1
+- 0x03 · ×1
+- 0x04-0xFF · ×1
+- 0x07F · ×1
+- 0x0A · ×1
+- 0x0A-PCC · ×1
+- 0x0B · ×1
+- 0x0C · ×1
+- 0x0C-0x7E · ×1
+- 0x0D · ×1
+- 0x0E · ×1
+- 0x0F · ×1
+- 0x10 · ×1
+- 0x10-0xFF · ×1
+- 0x1000 · ×1
+- 0x11 · ×1
+- 0x12 · ×1
+- 0x13 · ×1
+- 0x14 · ×1
+- 0x15 · ×1
+- 0x16 · ×1
+- 0x17 · ×1
+- 0x18-0x7F · ×1
+- 0x2000 · ×1
+- 0x3000 · ×1
+- 0x4000 · ×1
+- 0x80 · ×1
+- 0x80 to 0xFF · ×1
+- 0x80-0xFF · ×1
+- 0x81 · ×1
+- 0x81-0xBF · ×1
+- 0x82 · ×1
+- 0x82-0xBF · ×1
+- 0x83 · ×1
+- 0x83-0xBF · ×1
+- 0x84 · ×1
+- 0x84-0xBF · ×1
+- 0x85 · ×1
+- 0x85-0xBF · ×1
+- 0x86-0xBF · ×1
+- 0xA · ×1
+- 0xB · ×1
+- 0xC · ×1
+- 0xD · ×1
+- 0xE · ×1
+- 0xF · ×1
+- 1-System I/O · ×1
+- 1. Introduction · ×1
+- 10h · ×1
+- 11. Thermal Management · ×1
+- 16. Waking and Sleeping · ×1
+- 2,3…n · ×1
+- 2. Definition of Terms · ×1
+- 3-0xFFFF · ×1
+- 3. ACPI Concepts · ×1
+- 3.0 Thermal Model · ×1
+- 3.0 _SCP Extensions · ×1
+- 5-0xFF · ×1
+- 5.2.10.1. Global Lock · ×1
+- 5.2.2. Compatibility · ×1
+- 5.2.23.1. Version · ×1
+- 5.2.23.2. Status · ×1
+- 5.2.23.3. Image Type · ×1
+- 5.2.23.4. Image Address · ×1
+- 5.2.23.5. Image Offset · ×1
+- 5.2.26.1. Overview · ×1
+- 5.2.27. Secure Devices · ×1
+- 5.2.28.1. HMAT Overview · ×1
+- 5.2.29.3. Example · ×1
+- 5.2.3. Address Format · ×1
+- 5.3. ACPI Namespace · ×1
+- 5.3.2. Objects · ×1
+- 5.4.1. AML Encoding · ×1
+- 5.5.1. ASL Statements · ×1
+- 5.5.2.1. Arguments · ×1
+- 5.6.4.1. _Exx · ×1
+- 5.7. Predefined Objects · ×1
+- 5.7.1. \_GL · ×1
+- 5.7.2. \_OSI · ×1
+- 5.7.2.1. _OSI Examples · ×1
+- 5.7.3. \_OS · ×1
+- 5.7.4. \_REV · ×1
+- 5.7.5. \_DLM · ×1
+- 5.8.1. \_PIC Method · ×1
+- 6-PCI BAR Target · ×1
+- 6. Device Configuration · ×1
+- 64BIT_WAKE_F · ×1
+- 64BIT_WAKE_SUPPORTED_F · ×1
+- 8-0xFFFF · ×1
+- 8868e871-e4f1-11d3-bc22-0080c73c8881 · ×1
+- A. Appendix A · ×1
+- AArch64 TAGGED ADDRESS ABI · ×1
+- ACPI Concepts · ×1
+- ACPI Processor ID · ×1
+- ACPI Processor ID valid · ×1
+- ACPI Processor UID · ×1
+- ACPI RAS Feature Table · ×1
+- ACPI RAS2 Feature Table · ×1
+- ACPI Register Model · ×1
+- ACPI Source Language · ×1
+- ACPI Specification · ×1
+- ACPI Tables · ×1
+- ACPI _HID · ×1
+- ACPI _UID · ×1
+- ACPI on Arm systems · ×1
+- ACPI0001 · ×1
+- ACPI0002 · ×1
+- ACPI0003 · ×1
+- ACPI0004 · ×1
+- ACPI0005 · ×1
+- ACPI0006 · ×1
+- ACPI0007 · ×1
+- ACPI0008 · ×1
+- ACPI0009 · ×1
+- ACPI000A · ×1
+- ACPI000B · ×1
+- ACPI000C · ×1
+- ACPI000D · ×1
+- ACPI000E · ×1
+- ACPI000F · ×1
+- ACPI0010 · ×1
+- ACPI0011 · ×1
+- ACPI0012 · ×1
+- ACPI0013 · ×1
+- ACPI0014 · ×1
+- ACPI0015 · ×1
+- ACPI0016 · ×1
+- ACPI0017 · ×1
+- ACPI0018 · ×1
+- ACPI_DISABLE · ×1
+- ACPI_ENABLE · ×1
+- APIC ID · ×1
+- ARC architecture · ×1
+- ARM Architecture · ×1
+- ARM64 Architecture · ×1
+- ARM64 Architecture ACPI Tables · ×1
+- ARM64 CPU Feature Registers · ×1
+- ARM64 ELF hwcaps · ×1
+- ARM_BOOT_ARCH · ×1
+- ASL Operator Reference · ×1
+- Access Size · ×1
+- Accessor Type · ×1
+- Activity Monitors Unit · ×1
+- Actual Address Range · ×1
+- Address · ×1
+- Address Range Type GUID · ×1
+- Address Space · ×1
+- Address Space ID · ×1
+- Administration · ×1
+- Alabaster 0.7.16 · ×1
+- All Other Values · ×1
+- All development-process docs · ×1
+- All other combinations · ×1
+- All other values · ×1
+- Allocation type valid · ×1
+- Always-on Capability · ×1
+- AmHealthy · ×1
+- ApicId · ×1
+- Arm Confidential Compute Architecture · ×1
+- Arm Generic Watchdog · ×1
+- Associativity · ×1
+- Associativity valid · ×1
+- Asymmetric 32-bit SoCs · ×1
+- AttribBlock · ×1
+- AttribBlockProcessCall · ×1
+- AttribByte · ×1
+- AttribBytes · ×1
+- AttribProcessCall · ×1
+- AttribQuick · ×1
+- AttribRawBytes · ×1
+- AttribRawProcessBytes · ×1
+- AttribSendReceive · ×1
+- AttribWord · ×1
+- Attributes · ×1
+- AverageResume · ×1
+- B. Appendix B · ×1
+- Base Address · ×1
+- Base Address High · ×1
+- Base Address Low · ×1
+- Bit · ×1
+- Bit Field · ×1
+- Bits 15:8 Bus Number · ×1
+- Bits 7:3 Device Number · ×1
+- Blog · ×1
+- Bluesky · ×1
+- Body · ×1
+- Booting AArch64 Linux · ×1
+- Build system · ×1
+- Bus · ×1
+- C. Appendix C · ×1
+- CC Subtype · ×1
+- CC Type · ×1
+- CMOS RTC Not Present · ×1
+- CPEI Processor Override · ×1
+- CPU Hotplug and ACPI · ×1
+- CPU Interface Number · ×1
+- CPU architectures · ×1
+- CPU architectures ARC architecture · ×1
+- CPU_SW_SLP · ×1
+- Cache Attributes · ×1
+- Cache ID · ×1
+- Cache ID Valid · ×1
+- Cache type valid · ×1
+- Capabilities · ×1
+- Cascade vector · ×1
+- Cascade vector mapping · ×1
+- Checksum · ×1
+- Class Code Present · ×1
+- Clock Domain · ×1
+- Code of conduct · ×1
+- Command · ×1
+- Command Complete · ×1
+- Common Memory Device · ×1
+- Communication Space · ×1
+- Communication Space: · ×1
+- Communication Subspace · ×1
+- Component · ×1
+- Component ID · ×1
+- Connection · ×1
+- Core API · ×1
+- Count · ×1
+- Creator ID · ×1
+- Creator Revision · ×1
+- Critical Energy Level · ×1
+- DAY_ALRM · ×1
+- DCE 1.1 · ×1
+- DUTY_OFFSET · ×1
+- DUTY_WIDTH · ×1
+- Data · ×1
+- Data Type · ×1
+- Declaring IPMI Fields · ×1
+- Definition Block · ×1
+- Definition Blocks · ×1
+- Development process · ×1
+- Development tools · ×1
+- Device Handle · ×1
+- Device Handle Type · ×1
+- Device ID · ×1
+- Device Path · ×1
+- Device-specific Data · ×1
+- DeviceLockMutex · ×1
+- DeviceSignature · ×1
+- Discord · ×1
+- Discovery Range Length · ×1
+- Docs · ×1
+- Docs » · ×1
+- Download · ×1
+- Driver APIs · ×1
+- EC_CONTROL · ×1
+- EL2 Timer Flags · ×1
+- EL2 Timer GSIV · ×1
+- EL2 timer · ×1
+- EXPECTED_AVERAGE_-POWER_CONSUMED · ×1
+- Element · ×1
+- Enabled · ×1
+- Endpoint ID · ×1
+- Endpoint Start · ×1
+- Entry · ×1
+- Entry Base Unit · ×1
+- Entry GUID ID · ×1
+- Entry Length · ×1
+- Entry[0][0] · ×1
+- Entry[0][1] · ×1
+- Entry[1][0] · ×1
+- Entry[1][1] · ×1
+- Error · ×1
+- Event · ×1
+- Exit Latency · ×1
+- ExitBootServices Entry · ×1
+- ExitBootServices Exit · ×1
+- Extended Checksum* · ×1
+- Extended PCC subspaces · ×1
+- Eye filled Watch Watching Watch · ×1
+- FADT Major Version · ×1
+- FADT Minor Version · ×1
+- FBPT Pointer · ×1
+- FIRMWARE_CTRL · ×1
+- FLUSH_SIZE · ×1
+- FLUSH_STRIDE · ×1
+- FORCE_APIC_CLUSTER_MODEL · ×1
+- FORCE_APIC_PHYSICAL_-DESTINATION_MODE · ×1
+- Fault injection · ×1
+- Feature Group String · ×1
+- Feature Type · ×1
+- Feature status on arm64 architecture · ×1
+- Field · ×1
+- Fig. 5.11 · ×1
+- Fig. 5.13 · ×1
+- Fig. 5.6 · ×1
+- Firmware · ×1
+- Firmware Waking Vector · ×1
+- Firmware and Devicetree · ×1
+- Fixed ACPI events · ×1
+- Flag · ×1
+- Flags · ×1
+- Flush Hint Address 1 · ×1
+- Flush Hint Address m · ×1
+- Fork · ×1
+- FullResume · ×1
+- GIC CPU Interface · ×1
+- GIC Flags · ×1
+- GIC ID · ×1
+- GIC ITS ID · ×1
+- GIC MSI Frame Flags · ×1
+- GIC MSI Frame ID · ×1
+- GIC version · ×1
+- GICR Base Address · ×1
+- GPE0_BLK · ×1
+- GPE0_BLK_LEN · ×1
+- GPE1_BASE · ×1
+- GPE1_BLK · ×1
+- GPE1_BLK_LEN · ×1
+- GSI base · ×1
+- GT Block · ×1
+- GT Block Timer Count · ×1
+- GT Block Timer Offset · ×1
+- GT Frame Number · ×1
+- GTx Common Flags · ×1
+- GTx Physical Address · ×1
+- GTx Physical Timer GSIV · ×1
+- GTx Virtual Timer Flags · ×1
+- GTx Virtual Timer GSIV · ×1
+- GUIDed Entries · ×1
+- General-purpose events · ×1
+- Gitiles · ×1
+- Global Lock · ×1
+- Global Release Status · ×1
+- Global System Interrupt · ×1
+- Guarded Control Stack support for AArch64 Linux · ×1
+- HEADLESS · ×1
+- HW_REDUCED_ACPI * · ×1
+- Hacking guide · ×1
+- Handoff to OS Loader · ×1
+- Hardware ID · ×1
+- Hardware Revision · ×1
+- Hardware Signature · ×1
+- Hardware-Reduced ACPI · ×1
+- Header · ×1
+- Hex value · ×1
+- Hot Pluggable · ×1
+- HugeTLBpage on ARM64 · ×1
+- I/O APIC Address · ×1
+- I/O APIC ID · ×1
+- I/O SAPIC Address · ×1
+- I/O SAPIC Vector · ×1
+- IAPC_BOOT_ARCH · ×1
+- IPMI Status Code · ×1
+- IRC · ×1
+- ITS ID · ×1
+- If XYZ does not exist · ×1
+- Image Address · ×1
+- Image Offset X · ×1
+- Image Offset Y · ×1
+- Image Type · ×1
+- Instance · ×1
+- Interleave Structure · ×1
+- Interleave Ways · ×1
+- Interrupt Type · ×1
+- Issues Issues · ×1
+- Join now · ×1
+- Kernel page table dump · ×1
+- Key Address · ×1
+- Key Count · ×1
+- Key Format · ×1
+- Key Size · ×1
+- Key Structure · ×1
+- Key Type · ×1
+- LEGACY_DEVICES · ×1
+- LOW_POWER_S0_IDLE_CAPABLE · ×1
+- Legacy instructions · ×1
+- Length · ×1
+- Length High · ×1
+- Length Low · ×1
+- Length* · ×1
+- Licensing rules · ×1
+- Line 1 Offset · ×1
+- Line Size · ×1
+- Line m Offset · ×1
+- Line size · ×1
+- Line size valid · ×1
+- Linus Torvalds · ×1
+- List of Figures · ×1
+- List of Tables · ×1
+- Livepatching · ×1
+- Local APIC · ×1
+- Local APIC Address · ×1
+- Local APIC Flags · ×1
+- Local APIC LINT# · ×1
+- Local SAPIC EID · ×1
+- Local SAPIC ID · ×1
+- Local x2APIC LINT# · ×1
+- Locking · ×1
+- Log Area Minimum Length · ×1
+- Log Area Start Address · ×1
+- Logical Address · ×1
+- LoongArch Architecture · ×1
+- Low Energy Level · ×1
+- MEMORY_ENERGY_CONSUMED · ×1
+- MEMORY_POWER_-COMMAND_REGISTER · ×1
+- MEMORY_POWER_-STATUS_REGISTER · ×1
+- MEMORY_POWER_NODE_ID · ×1
+- MIPS-specific Documentation · ×1
+- MON_ALRM · ×1
+- MSI Not Supported · ×1
+- MailBoxAddress · ×1
+- MailBoxVersion · ×1
+- Maintainer handbook · ×1
+- Manufacturing Date · ×1
+- Manufacturing Location · ×1
+- Maximum Memory Capacity · ×1
+- Memory Address Base · ×1
+- Memory Layout on AArch64 Linux · ×1
+- Memory Length · ×1
+- Memory PCC · ×1
+- Memory Power Node · ×1
+- Memory Power Node Id · ×1
+- Memory Side Cache Size · ×1
+- Memory Tagging Extension · ×1
+- Memory copy/set instructions · ×1
+- Message Address · ×1
+- MinTransferSize · ×1
+- Module Device · ×1
+- Multiple APIC Flags · ×1
+- NFIT Device Handle · ×1
+- NVDIMM Physical ID · ×1
+- NVDIMM Region ID · ×1
+- NVDIMM Region Size · ×1
+- NVDIMM State Flags · ×1
+- Name · ×1
+- Next · ×1
+- Next Level of Cache · ×1
+- Nios II Specific Documentation · ×1
+- Node · ×1
+- Node Count · ×1
+- Node Map · ×1
+- Node Offset · ×1
+- Node Stucture[n] · ×1
+- Node is a Leaf · ×1
+- Non-Secure EL1 timer · ×1
+- NonVolatile · ×1
+- Number of Power States · ×1
+- Number of sets · ×1
+- Number of sets valid · ×1
+- OEM ID · ×1
+- OEM Revision · ×1
+- OEM Table ID · ×1
+- OEMx · ×1
+- OSPM Flags · ×1
+- Online Capable · ×1
+- Open raw file · ×1
+- OpenRISC Architecture · ×1
+- OperationRegion · ×1
+- Output Node · ×1
+- Overview · ×1
+- Overview Overview · ×1
+- Owned · ×1
+- PA-RISC Architecture · ×1
+- PC/AT RTC/CMOS Devices · ×1
+- PCAT_COMPAT · ×1
+- PCC Identifier · ×1
+- PCI BDF End · ×1
+- PCI BDF Number · ×1
+- PCI BDF Start · ×1
+- PCI Device · ×1
+- PCI Function · ×1
+- PCI Path · ×1
+- PCI Path Length · ×1
+- PCI Path Offset · ×1
+- PCI Segment · ×1
+- PCI Segment End · ×1
+- PCI Segment Number · ×1
+- PCI Segment Start · ×1
+- PCI_EXP_WAK · ×1
+- PCIe ASPM Controls · ×1
+- PERSISTENT_CPU_CACHES · ×1
+- PHAT Version Element · ×1
+- PM1 Event Grouping · ×1
+- PM1_CNT_LEN · ×1
+- PM1_EVT_LEN · ×1
+- PM1a_CNT_BLK · ×1
+- PM1a_EVT_BLK · ×1
+- PM1b_CNT_BLK · ×1
+- PM1b_EVT_BLK · ×1
+- PM2_CNT_BLK · ×1
+- PM2_CNT_LEN · ×1
+- PM_TMR_BLK · ×1
+- PM_TMR_LEN · ×1
+- POWER_STATE_ID · ×1
+- PSCI_COMPLIANT · ×1
+- PSCI_USE_HVC · ×1
+- PSTATE_CNT · ×1
+- PWR_BUTTON · ×1
+- P_LVL2_LAT · ×1
+- P_LVL2_UP · ×1
+- P_LVL3_LAT · ×1
+- Page source · ×1
+- Parameter Blocks · ×1
+- Parent · ×1
+- Parked Address · ×1
+- Patrol Scrub Command · ×1
+- Pending · ×1
+- Perf · ×1
+- Performance Record Type · ×1
+- Performance Records · ×1
+- Physical Address · ×1
+- Physical Base Address · ×1
+- Physical Processor ID · ×1
+- Physical package · ×1
+- Pipelines Pipelines · ×1
+- Platform Notification · ×1
+- Platform Record Type · ×1
+- Platform Timer Count · ×1
+- Platform Timer Offset · ×1
+- Plug and Play ID · ×1
+- Pointer authentication in AArch64 Linux · ×1
+- Polarity · ×1
+- Polling Interval · ×1
+- Power Meters · ×1
+- Power State Value · ×1
+- Power button signal · ×1
+- Preferred_PM_Profile · ×1
+- Previous · ×1
+- Privacy · ×1
+- Private resources[N] · ×1
+- Processor Device · ×1
+- Processor EID · ×1
+- Processor ID · ×1
+- Processor is a Thread · ×1
+- Producer ID · ×1
+- Proximity Domain · ×1
+- Proximity Domain Range · ×1
+- Proximity Domain [31:8] · ×1
+- Proximity Domain [7:0] · ×1
+- Proximity domain · ×1
+- Pulls Pulls · ×1
+- RAS Capabilities · ×1
+- RAS Feature Type · ×1
+- RAS2 Specific Entries · ×1
+- RASF Specific Entries · ×1
+- REMOTE_POWER_ON_CAPABLE · ×1
+- RESET_REG · ×1
+- RESET_REG_SUP · ×1
+- RESET_VALUE · ×1
+- RISC-V architecture · ×1
+- RSDP Structure · ×1
+- RTC alarm · ×1
+- Read the Docs · ×1
+- Reason · ×1
+- Recommended · ×1
+- Record Count · ×1
+- Record Length · ×1
+- Record Type Value · ×1
+- Region Offset · ×1
+- Register Bit Offset · ×1
+- Register Bit Width · ×1
+- Reporting issues · ×1
+- Requested Address Range · ×1
+- Requested Speed · ×1
+- Required · ×1
+- Reserved · ×1
+- Reserved* · ×1
+- ReservedForFirmware · ×1
+- ReservedForOs · ×1
+- Reset End · ×1
+- Resources · ×1
+- Resume Count · ×1
+- Revision · ×1
+- Revision History · ×1
+- Revision ID · ×1
+- RsdtAddress · ×1
+- Run-time · ×1
+- Rust · ×1
+- S3PT Pointer · ×1
+- S4BIOS_F · ×1
+- S4BIOS_REQ · ×1
+- S4_RTC_STS_VALID · ×1
+- SCI Doorbell · ×1
+- SCI interrupt · ×1
+- SEALED_CASE · ×1
+- SLEEP_CONTROL_REG · ×1
+- SLEEP_STATUS_REG · ×1
+- SLP_BUTTON · ×1
+- SMBIOS Handle · ×1
+- SMBIOS Handles · ×1
+- SPE overflow Interrupt · ×1
+- SPI Base · ×1
+- SPI Count · ×1
+- SPI Count/Base Select · ×1
+- Scalable Matrix Extension support for AArch64 Linux · ×1
+- Scalable Vector Extension support for AArch64 Linux · ×1
+- Scrub Parameters · ×1
+- Section 1 · ×1
+- Section 10 · ×1
+- Section 10.4 · ×1
+- Section 11 · ×1
+- Section 12 · ×1
+- Section 12.9 · ×1
+- Section 13 · ×1
+- Section 14 · ×1
+- Section 14.1 · ×1
+- Section 14.1.2 · ×1
+- Section 14.2 · ×1
+- Section 15 · ×1
+- Section 18.3.1 · ×1
+- Section 18.3.2 · ×1
+- Section 18.5 · ×1
+- Section 18.6.1 · ×1
+- Section 19.3.5 · ×1
+- Section 19.6.29 · ×1
+- Section 19.6.47 · ×1
+- Section 19.6.94 · ×1
+- Section 3.9.3 · ×1
+- Section 4.8.2.4 · ×1
+- Section 4.8.3.1 · ×1
+- Section 4.8.3.2 · ×1
+- Section 4.8.3.3 · ×1
+- Section 4.8.3.6 · ×1
+- Section 4.8.3.7 · ×1
+- Section 4.8.4.1 · ×1
+- Section 5.2.10 · ×1
+- Section 5.2.10.1 · ×1
+- Section 5.2.11 · ×1
+- Section 5.2.11.1 · ×1
+- Section 5.2.11.2 · ×1
+- Section 5.2.11.3 · ×1
+- Section 5.2.12 · ×1
+- Section 5.2.12.10 · ×1
+- Section 5.2.12.11 · ×1
+- Section 5.2.12.12 · ×1
+- Section 5.2.12.13 · ×1
+- Section 5.2.12.14 · ×1
+- Section 5.2.12.15 · ×1
+- Section 5.2.12.16 · ×1
+- Section 5.2.12.17 · ×1
+- Section 5.2.12.18 · ×1
+- Section 5.2.12.19 · ×1
+- Section 5.2.12.2 · ×1
+- Section 5.2.12.20 · ×1
+- Section 5.2.12.21 · ×1
+- Section 5.2.12.22 · ×1
+- Section 5.2.12.23 · ×1
+- Section 5.2.12.24 · ×1
+- Section 5.2.12.25 · ×1
+- Section 5.2.12.26 · ×1
+- Section 5.2.12.3 · ×1
+- Section 5.2.12.5 · ×1
+- Section 5.2.12.6 · ×1
+- Section 5.2.12.7 · ×1
+- Section 5.2.12.8 · ×1
+- Section 5.2.12.9 · ×1
+- Section 5.2.13 · ×1
+- Section 5.2.14 · ×1
+- Section 5.2.15 · ×1
+- Section 5.2.16 · ×1
+- Section 5.2.16.3 · ×1
+- Section 5.2.16.4 · ×1
+- Section 5.2.16.6 · ×1
+- Section 5.2.16.7 · ×1
+- Section 5.2.17 · ×1
+- Section 5.2.18 · ×1
+- Section 5.2.19 · ×1
+- Section 5.2.20 · ×1
+- Section 5.2.20.4 · ×1
+- Section 5.2.21 · ×1
+- Section 5.2.21.1.4 · ×1
+- Section 5.2.22 · ×1
+- Section 5.2.22.12 · ×1
+- Section 5.2.23 · ×1
+- Section 5.2.24 · ×1
+- Section 5.2.25 · ×1
+- Section 5.2.26 · ×1
+- Section 5.2.26.2 · ×1
+- Section 5.2.26.3 · ×1
+- Section 5.2.26.4 · ×1
+- Section 5.2.26.5 · ×1
+- Section 5.2.26.6 · ×1
+- Section 5.2.26.7 · ×1
+- Section 5.2.26.8 · ×1
+- Section 5.2.26.9 · ×1
+- Section 5.2.27 · ×1
+- Section 5.2.28.4 · ×1
+- Section 5.2.29.1 · ×1
+- Section 5.2.29.2 · ×1
+- Section 5.2.30 · ×1
+- Section 5.2.31 · ×1
+- Section 5.2.33 · ×1
+- Section 5.2.7 · ×1
+- Section 5.2.8 · ×1
+- Section 5.2.9 · ×1
+- Section 5.2.9.3 · ×1
+- Section 5.4 · ×1
+- Section 5.5.2.4.2 · ×1
+- Section 5.5.2.4.8.4 · ×1
+- Section 5.6.4 · ×1
+- Section 5.6.5 · ×1
+- Section 5.6.9 · ×1
+- Section 6 · ×1
+- Section 6.2.1 · ×1
+- Section 6.2.10 · ×1
+- Section 6.2.11.2 · ×1
+- Section 6.2.13 · ×1
+- Section 6.2.14 · ×1
+- Section 6.3.5 · ×1
+- Section 6.5.9 · ×1
+- Section 8.4 · ×1
+- Section 8.4.1.1 · ×1
+- Section 8.4.2 · ×1
+- Section 8.4.2.1 · ×1
+- Section 8.4.4.3 · ×1
+- Section 8.4.5.3 · ×1
+- Section 8.5 · ×1
+- Section 9.10 · ×1
+- Section 9.11 · ×1
+- Section 9.15 · ×1
+- Section 9.16 · ×1
+- Section 9.17 · ×1
+- Section 9.18 · ×1
+- Section 9.19 · ×1
+- Section 9.19.2 · ×1
+- Section 9.19.3 · ×1
+- Section 9.19.7.5 · ×1
+- Section 9.19.8.1 · ×1
+- Section 9.2 · ×1
+- Section 9.3 · ×1
+- Section 9.4 · ×1
+- Section 9.8.2 · ×1
+- Section 9.9 · ×1
+- Secure EL1 Timer Flags · ×1
+- Secure EL1 Timer GSIV · ×1
+- Secure EL1 timer · ×1
+- Secure Timer · ×1
+- Serial Number · ×1
+- Serial Number byte 0 · ×1
+- Serial Number byte 1 · ×1
+- Serial Number byte 2 · ×1
+- Serial Number byte 3 · ×1
+- Set RAS Capabilities · ×1
+- Show Source · ×1
+- Signature · ×1
+- Silicon Errata and Software Workarounds · ×1
+- Size · ×1
+- Size property valid · ×1
+- Sleep button signal · ×1
+- Smart Battery Table · ×1
+- Socket Identifier · ×1
+- Source · ×1
+- SpaLocationCookie · ×1
+- Sparc Architecture · ×1
+- Sphinx · ×1
+- Sphinx 5.3.0 · ×1
+- Star Starred Star · ×1
+- Start · ×1
+- Start Bus Number · ×1
+- Status · ×1
+- Status Code · ×1
+- Status [n] · ×1
+- Sub Source · ×1
+- Sub-instance Identifier · ×1
+- Submitting patches · ×1
+- Subsystem Device ID · ×1
+- Subsystem Revision ID · ×1
+- Subsystem Vendor ID · ×1
+- Subsystems · ×1
+- SuperH Interfaces Guide · ×1
+- Supported Sources · ×1
+- SuspendEnd · ×1
+- SuspendStart · ×1
+- System Vector Base · ×1
+- TMR_VAL_EXT · ×1
+- TRBE Interrupt · ×1
+- Table · ×1
+- Table 14.4 · ×1
+- Table 14.5 · ×1
+- Table 14.6 · ×1
+- Table 4.11 · ×1
+- Table 4.4 · ×1
+- Table 5.10 · ×1
+- Table 5.100 · ×1
+- Table 5.101 · ×1
+- Table 5.102 · ×1
+- Table 5.103 · ×1
+- Table 5.104 · ×1
+- Table 5.105 · ×1
+- Table 5.112 · ×1
+- Table 5.115 · ×1
+- Table 5.12 · ×1
+- Table 5.126 · ×1
+- Table 5.127 · ×1
+- Table 5.130 · ×1
+- Table 5.14 · ×1
+- Table 5.140 · ×1
+- Table 5.141 · ×1
+- Table 5.142 · ×1
+- Table 5.147 · ×1
+- Table 5.149 · ×1
+- Table 5.15 · ×1
+- Table 5.151 · ×1
+- Table 5.153 · ×1
+- Table 5.155 · ×1
+- Table 5.156 · ×1
+- Table 5.157 · ×1
+- Table 5.159 · ×1
+- Table 5.23 · ×1
+- Table 5.26 · ×1
+- Table 5.38 · ×1
+- Table 5.41 · ×1
+- Table 5.42 · ×1
+- Table 5.44 · ×1
+- Table 5.5 · ×1
+- Table 5.6 · ×1
+- Table 5.65 · ×1
+- Table 5.66 · ×1
+- Table 5.68 · ×1
+- Table 5.74 · ×1
+- Table 5.76 · ×1
+- Table 5.77 · ×1
+- Table 5.81 · ×1
+- Table 5.82 · ×1
+- Table 5.83 · ×1
+- Table 5.84 · ×1
+- Table 5.86 · ×1
+- Table 5.89 · ×1
+- Table 5.91 · ×1
+- Table 5.94 · ×1
+- Table 5.95 · ×1
+- Table 5.98 · ×1
+- Tagged virtual addresses in AArch64 Linux · ×1
+- Term Objects Encoding · ×1
+- Terms · ×1
+- Terms of Service · ×1
+- Testing guide · ×1
+- The Linux Kernel · ×1
+- Timer interrupt Mode · ×1
+- Tracing · ×1
+- Translations · ×1
+- Trigger Count · ×1
+- Trigger Mode · ×1
+- Trigger Order · ×1
+- Type · ×1
+- Type Specific Data · ×1
+- Type UUID · ×1
+- UEFI Specifications · ×1
+- USE_PLATFORM_CLOCK · ×1
+- Unsorted documentation · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- VGA Not Present · ×1
+- Valid Fields · ×1
+- Value · ×1
+- Vendor Count · ×1
+- Vendor Data ID · ×1
+- Vendor ID · ×1
+- Vendor ID byte 1 · ×1
+- Vendor Specific Data · ×1
+- Vendor specific data · ×1
+- Vendor specific space · ×1
+- Vendor-specific · ×1
+- Version · ×1
+- Version Value · ×1
+- Virtual EL1 Timer Flags · ×1
+- Virtual EL1 Timer GSIV · ×1
+- Virtual EL1 timer · ×1
+- Virtual EL2 Timer Flags · ×1
+- Virtual EL2 Timer GSIV · ×1
+- Virtual EL2 timer · ×1
+- WBINVD_FLUSH · ×1
+- Wait for Completion · ×1
+- Wake status · ×1
+- WakeupVector · ×1
+- Warning Energy Level · ×1
+- Watchdog Timer Flags · ×1
+- Watchdog Timer GSIV · ×1
+- Write policy valid · ×1
+- Writing documentation · ×1
+- X/Twitter · ×1
+- X2APIC ID · ×1
+- X_FIRMWARE_CTRL · ×1
+- X_GPE0_BLK · ×1
+- X_GPE1_BLK · ×1
+- X_PM1a_CNT_BLK · ×1
+- X_PM1a_EVT_BLK · ×1
+- X_PM1b_CNT_BLK · ×1
+- X_PM1b_EVT_BLK · ×1
+- X_PM2_CNT_BLK · ×1
+- X_PM_TMR_BLK · ×1
+- XsdtAddress* · ×1
+- Xtensa Architecture · ×1
+- _ACx · ×1
+- _ALx · ×1
+- _EJx · ×1
+- _Exx · ×1
+- _Lxx · ×1
+- _PRx · ×1
+- _PSx · ×1
+- _Qxx · ×1
+- _T_x · ×1
+- _Wxx · ×1
+- acpi · ×1
+- crashkernel memory reservation on arm64 · ×1
+- d104e3d1 · ×1
+- eb9d2d30-2d88-11d3-9a16-0090273fc14d · ×1
+- file · ×1
+- gbmc · ×1
+- git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git · ×1
+- http://uefi.org/acpi · ×1
+- http://www.dmtf.org/standards/smbios · ×1
+- https://uefi.org/acpi · ×1
+- https://uefi.org/specifications · ×1
+- include · ×1
+- info @ acpi . info · ×1
+- json · ×1
+- kernel · ×1
+- linux · ×1
+- m68k Architecture · ×1
+- os · ×1
+- powerpc · ×1
+- processors, · ×1
+- refs/heads/linux-6.19.y · ×1
+- s390 Architecture · ×1
+- security@tangled.org · ×1
+- team@tangled.org · ×1
+- theme · ×1
+- tjh.dev · ×1
+- txt · ×1
+- v6.19 · ×1
+- x86-specific Documentation · ×1
+

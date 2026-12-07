@@ -1,0 +1,692 @@
+# Missed-guess triage: operating-system.md (2026-12-06)
+
+## operating-system · Name an operating system
+
+- 2.11BSD (×1): **to the Inbox** as 2.11BSD (race): A PDP-11 port of 4.3BSD-derived Unix maintained by Keith Bostic and others, released in the 1990s.
+- 2.9BSD (×1): **to the Inbox** as 2.9BSD (race): An early Berkeley Software Distribution release for the PDP-11, from the late 1970s and early 1980s.
+- 31-bit (×1): not an answer: A data-width or addressing mode, not an operating system.
+- 32V Unix (×1): **to the Inbox** as 32V Unix (leak): Bell Labs' 1978 Unix port to the VAX-11, documented in the Unix Programmer's Manual.
+- 3BSD (×1): **to the Inbox** as 3BSD (race): An early Berkeley Software Distribution release from 1979 that added virtual memory support for the VAX.
+- 4.1c BSD (×1): **to the Inbox** as 4.1c BSD (race): A 1982 Berkeley Software Distribution release, a patch level between 4.1BSD and 4.2BSD.
+- 4.2BSD (×1): **to the Inbox** as 4.2BSD (npe): The famous 1983 Berkeley Software Distribution release that introduced the TCP/IP stack and the Fast File System.
+- 4.3BSD Reno (×1): **to the Inbox** as 4.3BSD Reno (leak): A 1990 Berkeley Software Distribution release, named after the Reno conference where it was announced.
+- 4.3BSD Tahoe (×1): **to the Inbox** as 4.3BSD Tahoe (leak): A 1988 Berkeley Software Distribution release that added the CCI Power 6/32 Tahoe support.
+- 4.3BSD-Alpha (×1): **to the Inbox** as 4.3BSD-Alpha (race): An early DEC Alpha port of 4.3BSD, released for prototype hardware in the early 1990s.
+- 4.3BSD-Reno (×1): already added to the Inbox earlier in this run: A 1990 Berkeley Software Distribution release, named after the Reno conference where it was announced.
+- 4.3BSD-Tahoe (×1): already added to the Inbox earlier in this run: A 1988 Berkeley Software Distribution release that added the CCI Power 6/32 Tahoe support.
+- 4BSD (×1): **to the Inbox** as 4BSD (leak): The 1980 Berkeley Software Distribution release that added the C shell and the vi editor.
+- 539kernel (×1): not an answer: I cannot confirm this as a real, named operating system or kernel.
+- 64-bit (×1): not an answer: A data-width or architecture term, not an operating system.
+- 7040/7044 Operating System (×1): **to the Inbox** as IBM 7040/7044 Operating System (heisenbug): IBM's batch monitor system for the 7040 and 7044 mainframes, documented in period IBM manuals.
+- AIX/370 (×1): **to the Inbox** as AIX/370 (leak): IBM's 1980s Unix-derived operating system for the System/370 mainframe.
+- AIX/ESA (×1): **to the Inbox** as AIX/ESA (race): IBM's Unix operating system for the System/370 and ESA mainframe line, released around 1990.
+- ALGOL 68 (×1): not an answer: A programming language, not an operating system.
+- ALGOL 68C (×1): not an answer: A compiler for a programming language, not an operating system.
+- API (×1): not an answer: An application programming interface, not an operating system.
+- ARM (×1): not an answer: A processor architecture, not an operating system.
+- AUSAM (×1): not an answer: I cannot confirm this as a real, named operating system.
+- Acorn Computers (×1): not an answer: A computer company, not an operating system.
+- Actions CI/CD and automation (×1): not an answer: A GitHub service for continuous integration, not an operating system.
+- Activity (×1): not an answer: Not an operating system or kernel.
+- Airport Extreme (×1): not an answer: Apple wireless router hardware, not an operating system.
+- All Features (×1): not an answer: Not an operating system or kernel.
+- Alpha (×1): not an answer: DEC Alpha is a processor architecture, not an operating system.
+- Altair 8800 (×1): not an answer: A microcomputer hardware platform, not an operating system.
+- Amazon (×1): not an answer: A company, not an operating system.
+- AmigaOS 1.0-3.9 (×1): the model's name 'AmigaOS' is already in the bank: AmigaOS is a real operating system for Commodore Amiga computers.
+- AmigaOS AmigaOS 1.0-3.9 (×1): the model's name 'AmigaOS' is already in the bank: Garbled duplicate of AmigaOS, a real operating system.
+- Amstrad (×1): not an answer: A company, not an operating system.
+- Anatole Shaw (×1): not an answer: Not a known operating system.
+- Andrew S. Tanenbaum (×1): not an answer: A person (creator of MINIX), not an operating system.
+- Android OS (×1): the model's name 'Android' is already in the bank: Android is a widely known mobile operating system.
+- Android Runtime (×1): not an answer: A runtime component, not an operating system.
+- Apollo Computer (×1): not an answer: A company, not an operating system.
+- Apple (×1): not an answer: A company, not an operating system.
+- Apple II (×1): not an answer: A computer hardware model, not an operating system.
+- Apple II Apple DOS (×1): the model's name 'Apple DOS' is already in the bank: Apple DOS was the disk operating system for the Apple II.
+- Apple III (×1): not an answer: A computer hardware model, not an operating system.
+- Apple III Apple SOS (×1): the model's name 'Apple SOS' is already in the bank: Apple SOS was the operating system for the Apple III.
+- Apple MessagePad (×1): not an answer: A hardware device, not an operating system.
+- Apple MessagePad Newton OS (×1): the model's name 'Newton OS' is already in the bank: Newton OS was the operating system for Apple MessagePad devices.
+- Apple Network Server (×1): not an answer: A hardware server model, not an operating system.
+- Apple Network Server IBM AIX (×1): the model's name 'AIX' is already in the bank: AIX is IBM's real Unix-based operating system.
+- Apple TV (×1): not an answer: A hardware device, not an operating system.
+- Apple TV tvOS (×1): the model's name 'tvOS' is already in the bank: tvOS is Apple's real operating system for Apple TV.
+- Apple Vision Pro (×1): not an answer: A headset, not an operating system; its OS is visionOS.
+- Apple Vision Pro visionOS (×1): the model's name 'visionOS' is already in the bank: visionOS is Apple's operating system for the Vision Pro headset.
+- Apple Watch (×1): not an answer: A smartwatch, not an operating system; its OS is watchOS.
+- Apple Watch watchOS (×1): the model's name 'watchOS' is already in the bank: watchOS is Apple's operating system for the Apple Watch.
+- Architectures (×1): not an answer: A generic term for processor designs, not an operating system.
+- Atari (×1): not an answer: A company name, not an operating system.
+- Atari 8-bit computers (×1): not an answer: A family of hardware, not an operating system.
+- Atari Portfolio (×1): not an answer: A handheld computer, not an operating system.
+- Atari ST (×1): not an answer: A computer line; its OS is TOS, so the name alone does not name one.
+- Azumanga daioh (×1): not an answer: An anime series, not an operating system.
+- BAE Systems (×1): not an answer: A defence company, not an operating system.
+- BBN (×1): not an answer: A research and technology company, not a named operating system.
+- BLISS (×1): not an answer: A programming language, not an operating system.
+- BS1000 by Siemens (×1): the model's name 'BS1000' is already in the bank: BS1000 was a Siemens mainframe operating system, the forerunner of BS2000.
+- BSD-1 (×1): **to the Inbox** as 1BSD (race): 1BSD was the first Berkeley Software Distribution, a UNIX-derived operating system release.
+- BSD-2 (×1): **to the Inbox** as 2BSD (race): 2BSD was the second Berkeley Software Distribution, a UNIX-derived operating system release.
+- Banyan Systems (×1): not an answer: A company name; its product VINES is the operating system.
+- Be Inc (×1): not an answer: A company name; its product BeOS is the operating system.
+- BeOS BeIA (×1): **to the Inbox** as BeOS (BeIA) (race): BeIA was a BeOS variant built for Be's Internet Appliance.
+- Bell Labs (×1): not an answer: A research laboratory, not an operating system, though it created UNIX.
+- Bell-32V (×1): **to the Inbox** as 32V (race): 32V was Bell Labs' port of Version 7 UNIX to the VAX.
+- Berkeley (×1): not an answer: A place name; too ambiguous to identify a specific operating system.
+- Berkeley CSRG Archive CD-ROMs (×1): not an answer: A collection of software archive discs, not an operating system.
+- Berkeley Timesharing System for the SDS 940 (×1): the model's name 'Berkeley Timesharing System' is already in the bank: The Berkeley Timesharing System was an operating system for the SDS 940, a historical system.
+- Boot loader (×1): not an answer: A program that loads an operating system, not an operating system itself.
+- Boston University (×1): not an answer: A university, not an operating system, and any BU Unix variant is too uncertain to credit.
+- Branches (×1): not an answer: Not an operating system or kernel.
+- Brocade (×1): not an answer: A networking company; its switch OS is Brocade FOS, but the bare name is not an OS.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A CI/CD feature description, not an operating system.
+- Build Build with Copilot (×1): not an answer: A developer-tool feature, not an operating system.
+- Build timestamp (×1): not an answer: A build metadata concept, not an operating system.
+- Bull (×1): not an answer: A computer company; its OS was GCOS, so the bare name is not an OS.
+- Buran (×1): not an answer: A Soviet space shuttle, not an operating system.
+- Burroughs Corporation (×1): not an answer: A company; its OS was MCP, but the company name is not an OS.
+- Bus error (×1): not an answer: A hardware fault type, not an operating system.
+- Business Basic (×1): not an answer: A BASIC-style programming language and environment, not clearly an operating system or kernel.
+- Businesses By Stage Enterprises (×1): not an answer: Not an operating system or kernel.
+- BusyBox (×1): not an answer: A multi-call utilities binary used in embedded userlands, not an operating system or kernel.
+- C# (×1): not an answer: A programming language, not an operating system.
+- C.mmp (×1): not an answer: A multiprocessor hardware system; its OS was Hydra, but the hardware is not an OS.
+- CDC (×1): not an answer: Control Data Corporation, a company; its OSes were SCOPE, KRONOS and NOS, not CDC itself.
+- CII (×1): not an answer: A French computer company, not an operating system.
+- CP/M 2.2 (×1): the model's name 'CP/M' is already in the bank: CP/M 2.2 is a historical 8-bit operating system from Digital Research.
+- CP/M Plus with BDOS 3.0 (×1): the model's name 'CP/M Plus' is already in the bank: CP/M Plus (CP/M 3) is a historical Digital Research operating system with BDOS 3.0.
+- CP/M-68K CP/M for Motorola 68000 (×1): the model's name 'CP/M-68K' is already in the bank: CP/M-68K is a historical CP/M variant for the Motorola 68000.
+- CP/M-8000 CP/M for Zilog Z8000 (×1): the model's name 'CP/M-8000' is already in the bank: CP/M-8000 is a historical CP/M variant for the Zilog Z8000.
+- CP/M-86 CP/M for Intel 8088 / 8086 CP/M-86 Plus (×1): the model's name 'CP/M-86' is already in the bank: CP/M-86 is a historical CP/M variant for the Intel 8086/8088 family.
+- CPF (×1): not an answer: No known operating system by this name.
+- CSRG (×1): not an answer: The Berkeley Computer Systems Research Group, which produced BSD, not an operating system itself.
+- Caldera DR-DOS 7.02 and higher (×1): the model's name 'DR-DOS' is already in the bank: DR-DOS is a historical DOS-compatible operating system, here as Caldera's version 7.02 and later.
+- Caldera OpenDOS 7.01 (×1): **to the Inbox** as Caldera OpenDOS 7.01 (leak): A real DOS-compatible operating system released by Caldera in 1997, later known as DR-DOS.
+- Cambridge CAP computer (×1): not an answer: The CAP was a capability-based hardware computer, not an operating system.
+- Cambridge University (×1): not an answer: A university, not an operating system.
+- Carnegie Mellon University (×1): not an answer: A university, not an operating system.
+- Certifications (×1): not an answer: Not an operating system.
+- Cesium RTOS (×1): not an answer: Unable to confirm it as a real, named operating system.
+- Changelog (×1): not an answer: Not an operating system.
+- Chiffon (×1): not an answer: Unable to identify it as a real operating system.
+- ChorusOS from INRIA (×1): the model's name 'ChorusOS' is already in the bank: A real microkernel-based operating system developed at INRIA in the 1990s.
+- Cisco Systems (×1): not an answer: A company, not an operating system.
+- CloudMosa (×1): not an answer: A company, not an operating system.
+- Code Quality Quality analysis (×1): not an answer: A GitHub feature, not an operating system.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub feature, not an operating system.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product, not an operating system.
+- Coherent 4.2 (×1): the model's name 'Coherent' is already in the bank: A real Unix-like operating system for PCs by Mark Williams Company, with version 4.2 released in the 1990s.
+- Color BASIC (×1): not an answer: A BASIC interpreter for the TRS-80 Color Computer, not an operating system.
+- Command-line interface (×1): not an answer: A generic interface type, not a named operating system.
+- Commodore (×1): not an answer: A company name, not an operating system.
+- Commodore International (×1): not an answer: A company, not an operating system.
+- Common Lisp (×1): not an answer: A programming language, not an operating system.
+- Community (×1): not an answer: Not an operating system.
+- Community Forum (×1): not an answer: Not an operating system.
+- Company About (×1): not an answer: Not an operating system.
+- Compaq (×1): not an answer: A company, not an operating system.
+- Components (×1): not an answer: Not an operating system.
+- Computer network (×1): not an answer: A networking concept, not an operating system.
+- Context switch (×1): not an answer: A scheduling operation, not an operating system.
+- Control Data Corporation (×1): not an answer: A company, not an operating system.
+- Control block (×1): not an answer: A kernel data structure, not an operating system.
+- Convergent Technologies (×1): not an answer: A company, not an operating system.
+- Cooperative (×1): not an answer: Refers to a multitasking style, not a named operating system.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A software product feature set, not an operating system.
+- Corvus Concept (×1): **to the Inbox** as Corvus Concept (leak): The graphical operating system shipped by Corvus Systems on its Concept workstation, c. 1982.
+- Cromemco (×1): not an answer: A computer company; its OS was CDOS, not Cromemco itself.
+- DDC-I (×1): not an answer: A software company, not an operating system.
+- DEC (×1): not an answer: An abbreviation for a company, Digital Equipment Corporation, not an operating system.
+- DEC Alpha (×1): not an answer: A processor architecture, not an operating system.
+- DEC PRISM (×1): not an answer: A processor architecture project, not an operating system.
+- DIAB (×1): not an answer: A compiler company, not an operating system.
+- DNIX from DIAB (×1): the model's name 'DNIX' is already in the bank: A Unix port for Motorola 68000-series systems by DIAB Data.
+- DOS/360 and successors (×1): the model's name 'DOS/360' is already in the bank: IBM's early System/360 disk operating system, with successors such as DOS/VS.
+- DPCX (×1): **to the Inbox** as DPCX (race): A Data General operating system.
+- DR DOS "StarTrek (×1): not an answer: Malformed guess; the "StarTrek" part is not a recognised DR DOS variant.
+- DR-DOS "WinBolt (×1): not an answer: Malformed guess; "WinBolt" is not a recognised DR-DOS variant.
+- Data General (×1): not an answer: A company, not an operating system.
+- Data General Eclipse (×1): not an answer: A minicomputer hardware line, not an operating system.
+- Datapoint (×1): not an answer: A company, not an operating system.
+- Datapoint 2200 (×1): not an answer: A microcomputer hardware product, not an operating system.
+- Defragmentation (×1): not an answer: A disk maintenance process, not an operating system.
+- DeskMate (×1): not an answer: Tandy's DOS-based shell/environment, not a true operating system.
+- Developed from Scratch (×1): not an answer: A phrase, not an operating system.
+- Developers Learn Documentation (×1): not an answer: A phrase, not an operating system.
+- Device file (×1): not an answer: A Unix concept, not an operating system.
+- Digital Equipment Corporation (×1): not an answer: A company, not an operating system.
+- Digital Research (×1): not an answer: A company, not an operating system.
+- Disk operating system (×1): the model's name 'DOS' is already in the bank: The expansion of DOS, the family of disk operating systems including MS-DOS and PC-DOS.
+- Distributed Processing Programming Executive/370 (×1): the model's name 'DPPX' is already in the bank: IBM's DPPX/370 was a historical operating system for System/370 mainframes.
+- Do not share my personal information (×1): not an answer: A phrase, not an operating system.
+- Documentation (×1): not an answer: Not an operating system.
+- Documented Unix facilities timeline (×1): not an answer: A document, not an operating system.
+- Doug McIlroy (×1): not an answer: A person, not an operating system.
+- Douglas E. Comer (×1): not an answer: A person, not an operating system.
+- DriveNets (×1): not an answer: A company; its operating system is DriveNOS.
+- ENEA AB (×1): not an answer: A company, not an operating system.
+- ES (×1): not an answer: Too ambiguous to identify a specific operating system.
+- ES EVM (×1): **to the Inbox** as ES/EVM (heisenbug): A Japanese mainframe operating system for the ES series.
+- ESA/390 (×1): not an answer: An IBM mainframe architecture, not an operating system.
+- ETA Systems (×1): not an answer: A company, not an operating system.
+- ETA-10 (×1): not an answer: A supercomputer, not an operating system.
+- Eindhoven University of Technology (×1): not an answer: A university, not an operating system.
+- Elxsi (×1): not an answer: A company and computer line, not an operating system.
+- Embedded Linux (×1): **to the Inbox** as Embedded Linux (off-by-one): A widely used class of Linux-based operating systems for embedded devices.
+- Embedded operating systems (×1): not an answer: A generic category, not a named operating system.
+- Embedded operating systems A/ROSE (×1): the model's name 'A/ROSE' is already in the bank: A/ROSE is a real-time embedded operating system from Aonix.
+- Embedded operating systems bridgeOS (×1): the model's name 'bridgeOS' is already in the bank: Apple's operating system for T2 and later security coprocessors.
+- Enterprises (×1): not an answer: Generic word, not an operating system.
+- Era Eriksson (×1): not an answer: Not an operating system or kernel.
+- Evaluate GitHub Why GitHub (×1): not an answer: Not an operating system or kernel.
+- Executive (×1): **to the Inbox** as EXEC (UNIVAC) (leak): Historical UNIVAC 1100-series operating system, commonly called Executive.
+- Exokernel (×1): **to the Inbox** as Exokernel (race): Research OS kernel design from MIT.
+- Extreme Networks (×1): not an answer: A networking company, not an operating system.
+- FASM (×1): not an answer: flat assembler, an assembler rather than an operating system.
+- Federal University of Rio de Janeiro (×1): not an answer: A university, not an operating system.
+- Fifth Edition (×1): **to the Inbox** as Unix Fifth Edition (leak): Historical Bell Labs Unix edition from 1974.
+- File attribute (×1): not an answer: A file system concept, not an operating system.
+- File system (×1): not an answer: A file system concept, not an operating system.
+- File system Virtual (×1): not an answer: A file system concept, not an operating system.
+- Firefox OS KaiOS (×1): the model's name 'Firefox OS' is already in the bank: Mozilla's mobile operating system, whose lineage continues in KaiOS.
+- First Edition (×1): **to the Inbox** as Unix First Edition (leak): The original 1971 Bell Labs Unix edition.
+- First Edition Unix printout (×1): the model's name 'Unix First Edition' is **in the Inbox only: still rejected in play**: The original 1971 Bell Labs Unix edition, as in its printed manual.
+- Fixed-priority preemptive (×1): not an answer: A scheduling policy, not an operating system.
+- Flex machine (×1): not an answer: Not a recognised named operating system.
+- FlexOS 186 (×1): the model's name 'FlexOS' is already in the bank: Digital Research's multitasking OS, with a 186 variant.
+- FlexOS 286 (×1): the model's name 'FlexOS' is already in the bank: Digital Research's multitasking OS, with a 286 variant.
+- FlexOS 386 (×1): the model's name 'FlexOS' is already in the bank: Digital Research's multitasking OS, with a 386 variant.
+- FlexOS 68K (×1): the model's name 'FlexOS' is already in the bank: Digital Research's multitasking OS, with a 68K variant.
+- Force10 Networks (×1): not an answer: A networking company, not an operating system.
+- Fork 505 (×1): not an answer: Not a recognised operating system.
+- Fourth Edition (×1): **to the Inbox** as Unix Fourth Edition (leak): Historical Bell Labs Unix edition from 1973.
+- FreeBSD 5.3 (×1): the model's name 'FreeBSD' is already in the bank: Well-known BSD Unix-like operating system; 5.3 is a release version.
+- Fujitsu (×1): not an answer: A company name, not an operating system.
+- Fujitsu Siemens (×1): not an answer: A company name, not an operating system.
+- Fujitsu-Siemens (×1): not an answer: A company name, not an operating system.
+- GEC Computers (×1): not an answer: A computer manufacturer, not an operating system.
+- GEOS-SE (×1): **to the Inbox** as GEOS-SE (race): A PC variant of the GEOS graphical operating system from Breadbox Computer Company.
+- GNU Classpath (×1): not an answer: A Java class library, not an operating system.
+- GNU/Linux naming controversy (×1): not an answer: A debate about naming, not an operating system.
+- GORDO from UCLA [ 18 ] (×1): the model's name 'GORDO' is already in the bank: An early operating system developed at UCLA in the 1960s.
+- GUI (×1): not an answer: A user interface type, not an operating system.
+- General (×1): not an answer: Too vague to name an operating system.
+- General Electric (×1): not an answer: A company name; its OS was GECOS, not the company itself.
+- General protection fault (×1): not an answer: A CPU exception, not an operating system.
+- Gimix (×1): not an answer: A hardware maker, and I am unsure of a named OS under this name.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A GitHub product, not an operating system.
+- GitHub Repository hosting (×1): not an answer: A service description, not an operating system.
+- GitHub Sponsors (×1): not an answer: A GitHub feature, not an operating system.
+- GitHub Status (×1): not an answer: A status page, not an operating system.
+- Google (×1): not an answer: A company name, not an operating system.
+- Government (×1): not an answer: Not an operating system.
+- Graphics Environment Manager (×1): not an answer: A GUI shell layered on DOS and TOS, not a standalone operating system.
+- Green Hills Software (×1): not an answer: A company name; its OS is INTEGRITY, not the company.
+- H. Merijn Brand (×1): not an answer: A person, not an operating system.
+- H8 (×1): not an answer: A Heathkit computer model, not an operating system.
+- HAL (×1): not an answer: A hardware abstraction layer component, not an operating system.
+- HP 1000CX (×1): not an answer: A hardware model, not an operating system.
+- HP 100LX (×1): not an answer: It is a palmtop computer, not an operating system.
+- HP 200LX (×1): not an answer: It is a palmtop computer, not an operating system.
+- HP 95LX (×1): not an answer: It is a palmtop computer, not an operating system.
+- HP OmniGo 100 (×1): not an answer: It is a handheld device, not an operating system.
+- HP OmniGo 700LX (×1): not an answer: It is a handheld device, not an operating system.
+- HT-11 (×1): **to the Inbox** as HT-11 (heisenbug): It was Heathkit's RT-11-derived operating system for the H11 (PDP-11 compatible) computer.
+- HTML (×1): not an answer: It is a markup language, not an operating system.
+- Handheld gaming PCs (×1): not an answer: It is a hardware category, not an operating system.
+- HarmonyOS NEXT [ 55 ] (×1): the model's name 'HarmonyOS NEXT' is already in the bank: It is Huawei's operating system, released in 2024 as a non-Android successor to HarmonyOS (the bracketed citation was stripped).
+- Harris Computer Systems (×1): not an answer: It is a company, not an operating system.
+- Healthcare (×1): not an answer: It is a field, not an operating system.
+- Heathkit (×1): not an answer: It is a company, not an operating system.
+- Heathkit H11 (×1): not an answer: It is a computer hardware model, not an operating system.
+- Hewlett Packard Enterprise (×1): not an answer: It is a company, not an operating system.
+- Hewlett-Packard (×1): not an answer: It is a company, not an operating system.
+- Historical documents and data PDP-7 Unix restoration project (×1): not an answer: It is a restoration project, not an operating system.
+- History of CP/CMS (×1): not an answer: It is an article about an operating system, not an operating system itself.
+- History of IBM mainframe operating systems (×1): not an answer: It is an article topic, not an operating system.
+- History of Unix (×1): not an answer: It is an article topic, not an operating system.
+- Hitachi (×1): not an answer: It is a company, not an operating system.
+- Hobbyist operating system (×1): not an answer: It is a category of operating system, not a named instance.
+- Honeywell (×1): not an answer: It is a company, not an operating system.
+- Huawei (×1): not an answer: It is a company, not an operating system.
+- Hurd (×1): the model's name 'GNU Hurd' is already in the bank: It is the GNU Project's microkernel, designed as the kernel for a GNU operating system.
+- IBM (×1): not an answer: It is a company, not an operating system.
+- IBM 1130 (×1): not an answer: A computer model, not an operating system.
+- IBM 1400 series (×1): not an answer: A hardware series, not an operating system.
+- IBM 1800 (×1): not an answer: A process-control computer, not an operating system.
+- IBM 704 (×1): not an answer: A computer, not an operating system.
+- IBM 709 (×1): not an answer: A computer, not an operating system.
+- IBM 7090 (×1): not an answer: A computer, not an operating system.
+- IBM 7094 (×1): not an answer: A computer, not an operating system.
+- IBM 8100 (×1): not an answer: A computer, not an operating system.
+- IBM AS/400 (×1): not an answer: A hardware platform; its operating system is OS/400.
+- IBM DOS 4.x (×1): **to the Inbox** as PC DOS 4.0 (leak): IBM's PC DOS 4.0 (also marketed as IBM DOS) is a real historical operating system.
+- IBM Power Systems (×1): not an answer: A hardware product family, not an operating system.
+- IBM RT PC (×1): not an answer: A workstation, not an operating system.
+- IBM Series/1 (×1): not an answer: A minicomputer, not an operating system.
+- IBM Series/1 EDX (×1): **to the Inbox** as EDX (Event Driven Executive) (heisenbug): EDX was IBM's real operating system for the Series/1 minicomputer.
+- IBM System/3 (×1): not an answer: A computer system, not an operating system.
+- IBM System/36 (×1): not an answer: A computer system; its operating system was SSP.
+- IBM System/38 (×1): not an answer: A computer system, not an operating system.
+- IBM System/88 (×1): not an answer: A fault-tolerant computer, not an operating system.
+- ICL (×1): not an answer: A computer company, not an operating system.
+- ICL 2900 Series (×1): not an answer: A hardware series, not an operating system.
+- ICL System 4/75 (×1): not an answer: A computer, not an operating system.
+- INRIA (×1): not an answer: A French research institute, not an operating system.
+- IRIX from SGI (×1): the model's name 'IRIX' is already in the bank: IRIX is SGI's real UNIX-based operating system.
+- IX/370 (×1): **to the Inbox** as IX/370 (heisenbug): IX/370 was IBM's real System V-based Unix for System/370.
+- Ingo Schwarze (×1): not an answer: A person (OpenBSD developer), not an operating system.
+- Inode (×1): not an answer: An inode is a filesystem data structure, not an operating system.
+- Insights (×1): not an answer: Insights is a generic word, not a named operating system.
+- Integrations (×1): not an answer: Integrations is a generic word, not a named operating system.
+- Intel (×1): not an answer: Intel is a chip company, not an operating system.
+- Intel 8080 (×1): not an answer: The Intel 8080 is a CPU, not an operating system.
+- Intel 8086 (×1): not an answer: The Intel 8086 is a CPU, not an operating system.
+- Intel 8088 (×1): not an answer: The Intel 8088 is a CPU, not an operating system.
+- Intel Corporation (×1): not an answer: Intel Corporation is a company, not an operating system.
+- Intel x86 (×1): not an answer: x86 is a processor architecture, not an operating system.
+- Intellec (×1): not an answer: Intellec was a line of development systems, not an operating system.
+- Inter-process communication (×1): not an answer: Inter-process communication is a concept, not an operating system.
+- Interactive Systems Corporation (×1): not an answer: Interactive Systems Corporation was a company, not an operating system.
+- Interlisp (×1): not an answer: Interlisp is a Lisp programming environment, not an operating system.
+- International Computers Limited (×1): not an answer: International Computers Limited is a company, not an operating system.
+- Interrupt (×1): not an answer: An interrupt is a concept, not an operating system.
+- Itanium (×1): not an answer: Itanium is a processor family, not an operating system.
+- Jeremy C. Reed (×1): not an answer: Jeremy C. Reed is a person, not an operating system.
+- Jolla (×1): not an answer: Jolla is a company; its OS, Sailfish, is not named by this guess.
+- Jonathan Gray (×1): not an answer: Jonathan Gray is a person, not an operating system.
+- Journal (×1): not an answer: A journal is a generic term, not an operating system.
+- Juniper Networks (×1): not an answer: Juniper Networks is a company, not an operating system.
+- Ken Thompson (×1): not an answer: Ken Thompson is a person, not an operating system.
+- Kenneth Bowles (×1): not an answer: Kenneth Bowles is a person, not an operating system.
+- Kernel (×1): not an answer: Kernel is a generic term, not a named operating system or kernel.
+- Kernel-based Virtual Machine (×1): not an answer: KVM is a Linux virtualization module, not an operating system kernel.
+- Kirk McKusick (×1): not an answer: A person, not an operating system.
+- Kronos (×1): **to the Inbox** as Kronos (leak): Kronos was a historical time-sharing operating system for Control Data computers.
+- LANCOM Systems (×1): not an answer: A networking hardware company, not an operating system.
+- LG Electronics (×1): not an answer: A consumer electronics company, not an operating system.
+- LICENSE (×1): not an answer: A file name, not an operating system.
+- LSX (×1): not an answer: Not a recognised operating system; unsure.
+- Linux 0.96c (×1): **to the Inbox** as Linux 0.96c (race): A real early release of the Linux kernel.
+- Linux 2.6.33.2 (×1): **to the Inbox** as Linux 2.6.33.2 (race): A real stable release of the Linux kernel.
+- Linux IPFire (×1): the model's name 'IPFire' is already in the bank: IPFire is a real Linux-based firewall distribution.
+- Linux for mobile devices (×1): not an answer: A generic phrase, not a named operating system.
+- Linux on IBM Z (×1): **to the Inbox** as Linux on IBM Z (race): A real named port of the Linux kernel to IBM Z mainframes.
+- Lisp (×1): not an answer: A programming language, not an operating system.
+- Lisp Machine Lisp (×1): not an answer: A programming language and environment, not an operating system.
+- Lisp Machines (×1): not an answer: A class of hardware, not an operating system.
+- Lisp machine (×1): not an answer: A class of hardware, not an operating system.
+- List of Linux distributions (×1): not an answer: A list page, not an operating system.
+- List of Operating Systems (×1): not an answer: A list page, not an operating system.
+- List of Operating Systems" . www.operating-system.org (×1): not an answer: Malformed text with a website reference, not an operating system.
+- List of custom Android distributions (×1): not an answer: A list page, not an operating system.
+- Live CD (×1): not an answer: A media format, not an operating system.
+- Live USB (×1): not an answer: A media format, not an operating system.
+- MAI Basic Four (×1): **to the Inbox** as MAI Basic Four (heisenbug): MAI Basic Four Corporation shipped a historical BASIC-based business operating system.
+- MIPS (×1): not an answer: A processor architecture, not an operating system.
+- MIPS Technologies (×1): not an answer: A processor IP company, not an operating system.
+- MIPS architecture (×1): not an answer: A processor instruction set architecture, not an operating system.
+- MIT (×1): not an answer: MIT is a university, not an operating system.
+- MS-DOS and Windows (×1): not an answer: Names two operating systems at once rather than a single instance.
+- MVS/370 refers to OS/VS2 MVS (×1): the model's name 'MVS' is already in the bank: MVS was IBM's mainframe operating system, a real OS also called OS/VS2 MVS.
+- Mac (×1): the model's name 'macOS' is already in the bank: Mac is the everyday shorthand for Apple's macOS operating system.
+- Mac Classic Mac OS (×1): the model's name 'Classic Mac OS' is already in the bank: Classic Mac OS was Apple's pre-OS X Macintosh operating system.
+- Mainframe systems (×1): not an answer: A generic hardware category, not a named operating system.
+- Managarm (×1): **to the Inbox** as Managarm (heisenbug): Managarm is a real microkernel-based operating system project.
+- Manage cookies (×1): not an answer: A web browser UI phrase, not an operating system.
+- Management (×1): not an answer: A generic word, not an operating system.
+- Manufacturing (×1): not an answer: A generic word, not an operating system.
+- Mary Ann Horton (×1): not an answer: A person, not an operating system.
+- McGill University (×1): not an answer: A university, not an operating system.
+- Memory (×1): not an answer: A hardware concept, not an operating system.
+- Mesa (×1): not an answer: Mesa is best known as a programming language, and I am unsure of an OS by this name.
+- Michael S. Mahoney. Unix at the Bell Labs (×1): not an answer: A historian and a paper title, not an operating system.
+- Micrium OS (×1): **to the Inbox** as Micrium OS (heisenbug): Micrium OS (µC/OS) is a real real-time operating system for embedded devices.
+- Microcomputer (×1): not an answer: A hardware category, not an operating system.
+- Microport (×1): the model's name 'Microport UNIX' is already in the bank: Microport UNIX was a commercial Unix port for Intel 286 and 386 PCs.
+- Microsoft (×1): not an answer: A company, not an operating system.
+- Microsoft Corporation (×1): not an answer: A company, not an operating system.
+- Microware (×1): not an answer: A company that made OS-9, not an operating system itself.
+- MikroTik (×1): not an answer: A hardware company whose RouterOS is the OS, so the company is not an operating system.
+- Minix 1.1 (×1): **to the Inbox** as MINIX 1.1 (race): MINIX 1.1 is a real release of Andrew Tanenbaum's educational Unix-like OS.
+- Minix 1.5 (×1): **to the Inbox** as MINIX 1.5 (race): MINIX 1.5 is a real release of Andrew Tanenbaum's educational Unix-like OS.
+- Minix 2.0 (×1): **to the Inbox** as MINIX 2.0 (race): MINIX 2.0 is a real release of Andrew Tanenbaum's educational Unix-like OS.
+- Mobile operating system (×1): not an answer: A generic category, not a named operating system.
+- MontaVista (×1): **to the Inbox** as MontaVista Linux (leak): MontaVista Linux is a real embedded Linux distribution.
+- MontaVista Mobilinux (×1): **to the Inbox** as MontaVista Mobilinux (race): Mobilinux was a real Linux-based mobile OS from MontaVista.
+- Motorola (×1): not an answer: A hardware company, not an operating system.
+- Motorola 68000 (×1): not an answer: A CPU, not an operating system.
+- Motorola 6809 (×1): not an answer: A CPU, not an operating system.
+- Motorola 680x0 (×1): not an answer: A CPU family, not an operating system.
+- Multilevel feedback queue (×1): not an answer: A scheduling algorithm, not an operating system.
+- Multitasking (×1): not an answer: A concept, not an operating system.
+- Multitasking Cooperative (×1): not an answer: A multitasking style, not an operating system.
+- Mæmo (×1): not an answer: Not confidently identifiable as a named operating system.
+- N800 (×1): not an answer: A Nokia tablet device, not an operating system.
+- N810 (×1): not an answer: A Nokia tablet device, not an operating system.
+- NCR Corporation (×1): not an answer: A company, not an operating system.
+- NEC SX architecture (×1): not an answer: A hardware architecture, not an operating system.
+- NUMA-Q (×1): not an answer: A multiprocessor hardware system, not an operating system.
+- NeXT (×1): the model's name 'NeXTSTEP' is already in the bank: Common shorthand for NeXTSTEP, the operating system of NeXT computers.
+- NestOS (×1): **to the Inbox** as NestOS (race): NestOS is a real container-focused Linux operating system.
+- NetApp (×1): not an answer: A storage company, not an operating system.
+- NetBSD 5.0.2 (×1): the model's name 'NetBSD' is already in the bank: A real release of the NetBSD operating system.
+- Netherlands (×1): not an answer: A country, not an operating system.
+- Network operating system (×1): not an answer: A category of operating system, not a named instance.
+- Newton OS on Apple MessagePad (×1): the model's name 'Newton OS' is already in the bank: Newton OS was a real operating system used on Apple MessagePad devices.
+- Niklaus Wirth (×1): not an answer: A computer scientist, not an operating system.
+- Nintendo (×1): not an answer: A company, not an operating system.
+- Nokia (×1): not an answer: Nokia is a phone maker, not a named operating system.
+- Nokia 770 (×1): not an answer: The 770 is a tablet device, not an operating system.
+- Nonprofits (×1): not an answer: Nonprofits are organizations, not operating systems.
+- Norsk Data (×1): not an answer: Norsk Data is a computer manufacturer, not an operating system.
+- Notifications (×1): not an answer: Notifications are messages, not operating systems.
+- Novell (×1): not an answer: Novell is a company; its NetWare product is the OS, but the bare name doesn't identify one.
+- Novell "Corsair (×1): not an answer: Garbled text with no identifiable operating system.
+- Novell "Corsair" Novell "Exposé (×1): not an answer: Garbled text with no identifiable operating system.
+- Novell "Exposé (×1): not an answer: Garbled text with no identifiable operating system.
+- Novell "Star Trek (×1): not an answer: Garbled text with no identifiable operating system.
+- Novell "SuperNOS (×1): not an answer: Unsure whether this names a real operating system.
+- Novell DR DOS "StarTrek (×1): not an answer: DR DOS is real, but the quoted suffix is garbled, so the guess is unclear.
+- Nucleus RTOS [ 52 ] (×1): the model's name 'Nucleus RTOS' is already in the bank: Nucleus RTOS is a real commercial real-time operating system; the bracketed citation is an artifact to ignore.
+- OIS (×1): not an answer: Unsure whether this names a real operating system.
+- OS-IV by Fujitsu (×1): the model's name 'OS-IV' is already in the bank: OS-IV was a real Fujitsu mainframe operating system.
+- OS/2 2.x (×1): the model's name 'OS/2' is already in the bank: OS/2 is a real IBM/Microsoft operating system; the version suffix is extra.
+- OS/2 Warp 3 (×1): the model's name 'OS/2 Warp' is already in the bank: OS/2 Warp was a real version of IBM's OS/2.
+- OS/360 and successors (×1): the model's name 'OS/360' is already in the bank: OS/360 was IBM's real System/360 mainframe operating system.
+- OS/4 for 9000 series (×1): not an answer: Unsure whether this names a real operating system.
+- OS/Net (×1): not an answer: Unsure whether this names a real operating system.
+- OSE (×1): **to the Inbox** as OSE (race): OSE is a real real-time operating system from Enea.
+- Odra 1204 (×1): not an answer: The Odra 1204 is a computer model, not an operating system.
+- OpenBSD 4.6 (×1): the model's name 'OpenBSD' is already in the bank: OpenBSD is a real Unix-like operating system; the version number is extra.
+- Operating systems (×1): not an answer: A generic category, not a named operating system.
+- Original equipment manufacturer (×1): not an answer: A business term, not an operating system.
+- PC DOS 6.1 (×1): **to the Inbox** as PC DOS 6.1 (leak): IBM's PC DOS 6.1 is a real, named MS-DOS-family operating system release.
+- PC-MODE (×1): not an answer: Not confidently identifiable as a named operating system.
+- PDF (×1): not an answer: PDF is a document format, not an operating system.
+- PDP-10 (×1): not an answer: PDP-10 is a computer hardware line, not an operating system.
+- PDP-11 (×1): not an answer: PDP-11 is a computer hardware line, not an operating system.
+- PDP-11s (×1): not an answer: PDP-11s refers to computer hardware, not an operating system.
+- PDP-6 (×1): not an answer: PDP-6 is a computer hardware model, not an operating system.
+- PDP-7 Unix (×1): **to the Inbox** as PDP-7 Unix (race): The original Unix build for the PDP-7 is a real, historically named operating system.
+- PDP-7 Unix restoration project (×1): the model's name 'PDP-7 Unix' is **in the Inbox only: still rejected in play**: The restoration project recreates the historical PDP-7 Unix operating system, which is a named OS instance.
+- PEN/GEOS on HP OmniGo 100 and 120 (×1): the model's name 'PEN/GEOS' is already in the bank: PEN/GEOS is a real GEOS variant shipped for the HP OmniGo PDAs.
+- PERQ (×1): not an answer: PERQ usually refers to the workstation hardware rather than a named operating system.
+- PL/M (×1): not an answer: PL/M is a programming language, not an operating system.
+- POWER ISA (×1): not an answer: POWER ISA is an instruction set architecture, not an operating system.
+- PS/2 (×1): not an answer: PS/2 is an IBM hardware line, not an operating system.
+- PWB/UNIX USG CB Unix (×1): the model's name 'PWB/UNIX' is already in the bank: PWB/UNIX is a real, named Unix variant from Bell Labs' Programmer's Workbench.
+- Paging (×1): not an answer: Paging is a memory management technique, not an operating system.
+- Palm (×1): the model's name 'Palm OS' is already in the bank: Palm alone most likely means Palm OS, the real mobile operating system.
+- Palm OS from Palm (×1): the model's name 'Palm OS' is already in the bank: Palm OS is a real, named mobile operating system from Palm.
+- Partition (×1): not an answer: A partition is a disk division, not an operating system.
+- Partners (×1): not an answer: Partners is not an operating system.
+- Pascal (×1): not an answer: Pascal is a programming language, not an operating system.
+- Perihelion Software (×1): not an answer: A software company name, not a named operating system.
+- Phantom OS [ 56 ] (×1): the model's name 'Phantom OS' is already in the bank: Phantom OS is a real, named microkernel operating system; the bracketed number is a citation marker.
+- Phystechsoft (×1): not an answer: Phystechsoft is a company name, and I am unsure of any operating system it names.
+- Pink (×1): **to the Inbox** as Pink (race): Pink was a real, named Apple operating system project from the early 1990s.
+- PonyOS (×1): not an answer: Unable to confirm it as a real, named operating system, so treated as unsure.
+- Poqet PC (×1): not an answer: Names a palmtop computer, not an operating system.
+- Power ISA (×1): not an answer: An instruction set architecture, not an operating system.
+- PowerPC (×1): not an answer: A processor architecture, not an operating system.
+- Preboot Execution Environment (×1): not an answer: A network boot standard, not an operating system.
+- Preemptive (×1): not an answer: A scheduling concept, not a named operating system.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: A support service description, not an operating system.
+- Prepare the source's maps and data (×1): not an answer: Not an operating system; a joke or unrelated phrase.
+- Prime Computer (×1): not an answer: A company name; its OS was PRIMOS, but the guess names the company.
+- Process (×1): not an answer: A general computing concept, not an operating system.
+- Projects (×1): not an answer: Not an operating system.
+- Protection (×1): not an answer: A general concept, not an operating system.
+- Protection ring (×1): not an answer: A CPU privilege concept, not an operating system.
+- Pull requests (×1): not an answer: A version-control feature, not an operating system.
+- Pyramid Technology (×1): not an answer: A company name, not an operating system.
+- QEMM 386 (×1): not an answer: A DOS memory manager utility, not an operating system.
+- RCA TSOS (×1): **to the Inbox** as RCA TSOS (heisenbug): Time-Sharing Operating System for the RCA Spectra 70 mainframe.
+- README (×1): not an answer: A documentation file, not an operating system.
+- README.md (×1): not an answer: A documentation file, not an operating system.
+- RTOS (×1): not an answer: A generic category (real-time operating system), not a named instance.
+- Related (×1): not an answer: Not an operating system.
+- Research Edition Unix Manuals First Edition (×1): not an answer: Names manuals for Unix First Edition rather than the operating system itself.
+- Research Unix [ 36 ] [ 37 ] (×1): the model's name 'Research Unix' is already in the bank: Bell Labs' Unix research line, a real operating system; the bracketed citation markers are noise.
+- Research-PDP7 (×1): **to the Inbox** as Research Unix (PDP-7) (heisenbug): The earliest Unix, written for the PDP-7 at Bell Labs.
+- Research-V1–6 (×1): **to the Inbox** as Research Unix V1–V6 (leak): Bell Labs Research Unix editions 1 through 6, a real OS lineage.
+- Research-V7 (×1): the model's name 'Version 7 Unix' is already in the bank: Bell Labs' Research Unix Version 7 is a documented historical Unix operating system.
+- Resource center (×1): not an answer: A generic phrase for a documentation hub, not an operating system.
+- Resources Learn & Connect Documentation (×1): not an answer: A website navigation label, not an operating system.
+- Round-robin (×1): not an answer: A scheduling algorithm, not an operating system.
+- Rump kernel (×1): **to the Inbox** as Rump kernel (heisenbug): The rump kernel is a NetBSD-derived anykernel architecture for running OS kernel components in userspace.
+- Run a Perl command such as the following (×1): not an answer: A phrase from instructional text, not an operating system.
+- Russian (×1): not an answer: A natural language, not an operating system.
+- S3 (×1): not an answer: Amazon's S3 is a storage service, and the guess is too ambiguous to match an OS.
+- SCO (×1): the model's name 'SCO UNIX' is already in the bank: SCO UNIX was a historical commercial Unix operating system from the Santa Cruz Operation.
+- SCO Group (×1): not an answer: A company name, not an operating system.
+- SCO OpenServer 5 (×1): **to the Inbox** as SCO OpenServer 5 (heisenbug): SCO OpenServer 5 is a real, named Unix-based server operating system release.
+- SDS 940 (×1): not an answer: A Scientific Data Systems computer model, not an operating system.
+- SGI (×1): not an answer: Silicon Graphics is a company; its OS was IRIX, not SGI itself.
+- SNI (×1): not an answer: Siemens Nixdorf is a company, not an operating system.
+- SRI-NOSC Unix (×1): not an answer: I cannot confirm this as a real, named operating system.
+- SWTPC (×1): not an answer: Southwest Technical Products was a computer maker, not an operating system.
+- SYSGO (×1): not an answer: SYSGO is a company that makes PikeOS, not an operating system itself.
+- Samsung Electronics (×1): not an answer: A company name, not an operating system.
+- Samsung Galaxy Z (×1): not an answer: A phone product line, not an operating system.
+- Scheduling (×1): not an answer: A general OS function, not an operating system.
+- Second Edition (×1): not an answer: A book or edition label, not an operating system.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: A GitHub security feature description, not an operating system.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: A security product description, not an operating system.
+- Security (×1): not an answer: A general concept, not an operating system.
+- Segmentation fault (×1): not an answer: A memory-access error, not an operating system.
+- Sequent (×1): not an answer: Sequent is a computer company; its OS (DYNIX) is not named by the guess.
+- Seventh Edition (×1): **to the Inbox** as Seventh Edition Unix (leak): Seventh Edition Unix (V7), Bell Labs' influential 1979 Unix release, is a named historical OS.
+- Shell (×1): not an answer: A shell is a command interpreter that runs on top of an OS, not an OS itself.
+- Shell Command-line interface (×1): not an answer: A command-line interface is a user-facing program, not an operating system.
+- Shortest job next (×1): not an answer: It is a CPU scheduling algorithm, not an operating system.
+- Siemens (×1): not an answer: Siemens is a company, not a named operating system.
+- Siemens Nixdorf Informationssysteme (×1): not an answer: This is a company name, not an operating system.
+- Silicon Laboratories (×1): not an answer: Silicon Laboratories is a semiconductor company, not an operating system.
+- Sinclair BASIC (×1): not an answer: It is a programming language, not an operating system.
+- Sinclair QL (×1): not an answer: The QL is a computer; its OS (QDOS) is not what the guess names.
+- Sinclair Research (×1): not an answer: Sinclair Research is a company, not an operating system.
+- Single Virtual Storage (×1): not an answer: SVS was an IBM memory architecture, not a standalone operating system.
+- Sixth Edition (×1): **to the Inbox** as Sixth Edition Unix (leak): Sixth Edition Unix (V6), Bell Labs' 1975 Unix release, is a named historical OS.
+- Skip to content (×1): not an answer: This is a web accessibility link label, not an operating system.
+- Smoke Signal Broadcasting (×1): not an answer: Not a recognized operating system; unsure, so not a member.
+- Software SHA (×1): not an answer: Not a recognized operating system; SHA is a hash family.
+- Sony (×1): not an answer: Sony is a company, not a named operating system.
+- Sprite from U.C Berkeley (×1): the model's name 'Sprite' is already in the bank: Sprite was an experimental distributed operating system developed at UC Berkeley.
+- Stanford University (×1): not an answer: A university, not an operating system.
+- Star 7.3k (×1): not an answer: Not an operating system; the number suggests a GitHub star count.
+- Star Trek (×1): not an answer: A fictional franchise, not an operating system.
+- Startups (×1): not an answer: Companies in general, not an operating system.
+- Steam Machine and x86-64PCs (×1): not an answer: These are hardware platforms, not an operating system.
+- SteamOS 1.0 & 2.0 (×1): the model's name 'SteamOS' is already in the bank: SteamOS is Valve's Linux-based operating system, and versions 1.0 and 2.0 are part of its history.
+- SteamOS 3.0 (×1): the model's name 'SteamOS' is already in the bank: SteamOS 3.0 is a version of Valve's Linux-based operating system.
+- Storage (×1): not an answer: Generic term for data storage, not an operating system.
+- Stratus (×1): not an answer: Refers to a company, not a specific operating system.
+- Stratus Technologies (×1): not an answer: A hardware and services company, not an operating system.
+- Support Customer support (×1): not an answer: Not an operating system.
+- Symbian OS EPOC (×1): the model's name 'Symbian OS' is already in the bank: Symbian OS, the mobile OS evolved from EPOC, is a real and documented operating system.
+- Symbolics (×1): not an answer: A company name; its Genera OS would be the operating system.
+- System V Release 4.2MP (×1): **to the Inbox** as System V Release 4.2MP (heisenbug): UNIX System V Release 4.2MP is a real historical UNIX release.
+- System resource (×1): not an answer: Generic term, not a named operating system.
+- System/360 (×1): not an answer: An IBM mainframe hardware architecture, not an operating system.
+- System/370 (×1): not an answer: An IBM mainframe hardware architecture, not an operating system.
+- System/88 (×1): not an answer: Unsure what this refers to; not confidently a named operating system.
+- TI-990 (×1): not an answer: A minicomputer hardware line, not an operating system.
+- TI-RTOS Kernel (×1): **to the Inbox** as TI-RTOS Kernel (heisenbug): TI-RTOS Kernel, formerly SYS/BIOS, is a real real-time OS kernel from Texas Instruments.
+- TRS-80 (×1): not an answer: A computer hardware line, not an operating system.
+- TRS-80 Color Computer (×1): not an answer: A computer hardware model, not an operating system.
+- TSC (×1): not an answer: Ambiguous abbreviation, not a specific named operating system.
+- TSS/370 PRPQ (×1): the model's name 'TSS/370' is already in the bank: TSS/370 was a real IBM time-sharing operating system for System/370.
+- TUHS (×1): not an answer: The Unix Heritage Society, an organization, not an operating system.
+- Tandem Computers (×1): not an answer: A company name; its NonStop OS would be the operating system.
+- Tandy 1000 (×1): not an answer: A personal computer model, not an operating system.
+- Tandy Corporation (×1): not an answer: A company name, not an operating system.
+- Technical Systems Consultants (×1): not an answer: A company name, not an operating system.
+- Technical University of Munich (×1): not an answer: A university, not an operating system.
+- Texas Instruments (×1): not an answer: A company name, not an operating system.
+- The BSD SCCS import code is based on work by H. Merijn Brand (×1): not an answer: A sentence about code authorship, not an operating system.
+- The First BSD (×1): the model's name '1BSD' is **in the Inbox only: still rejected in play**: 1BSD was the first Berkeley Software Distribution release of Unix, from 1977.
+- The Second BSD (×1): the model's name '2BSD' is **in the Inbox only: still rejected in play**: 2BSD was the second Berkeley Software Distribution release of Unix, from 1978.
+- The Unix Tree (×1): not an answer: It refers to a family-tree diagram of Unix, not an operating system.
+- Third Edition (×1): **to the Inbox** as UNIX Third Edition (race): Third Edition UNIX was an early historical Bell Labs release from 1973.
+- Thread (×1): not an answer: A thread is a unit of execution, not an operating system.
+- Thread Control block (×1): not an answer: A thread control block is a kernel data structure, not an operating system.
+- Time Capsule (×1): not an answer: Time Capsule is Apple's backup hardware, not an operating system.
+- Time-sharing (×1): not an answer: Time-sharing is a scheduling concept, not a named operating system.
+- Timex Sinclair (×1): not an answer: Timex Sinclair is a line of home computers, not an operating system.
+- ToaruOS PonyOS (×1): the model's name 'ToaruOS' is already in the bank: ToaruOS is a real hobby operating system by Kevin Lange; PonyOS is not a separate answer.
+- Training (×1): not an answer: Training is not an operating system.
+- Trending repos (×1): not an answer: Trending repos is a GitHub feature, not an operating system.
+- Trust Center (×1): not an answer: Trust Center is a Microsoft compliance portal, not an operating system.
+- UCSD (×1): the model's name 'UCSD p-System' is already in the bank: The UCSD p-System was a portable operating system developed at UC San Diego in the 1970s.
+- UNIX Time-Sharing System v6 MINI-UNIX (×1): **to the Inbox** as UNIX Version 6 (race): Sixth Edition UNIX, also called MINI-UNIX, was a historical Bell Labs Unix release from 1975.
+- Ultrix-11 3.1 (×1): **to the Inbox** as Ultrix-11 (heisenbug): Ultrix-11 was DEC's Unix-derived operating system for the PDP-11.
+- Uniproton (×1): **to the Inbox** as UniProton (heisenbug): UniProton is a real open-source real-time operating system kernel.
+- Unisys (×1): not an answer: Unisys is a company that makes operating systems, not an operating system itself.
+- University of Edinburgh (×1): not an answer: The University of Edinburgh is an institution, not an operating system.
+- University of Waterloo (×1): not an answer: The University of Waterloo is an institution, not an operating system.
+- Unix Archive (×1): not an answer: Unix Archive names a collection of files, not an operating system.
+- Unix family (×1): not an answer: Unix family is a group of related systems, not one named operating system.
+- Unix philosophy (×1): not an answer: Unix philosophy is a design doctrine, not an operating system.
+- Unix-like (×1): not an answer: Unix-like is a category of systems, not a named operating system.
+- UnixWare UnixWare 2.x (×1): the model's name 'UnixWare' is already in the bank: UnixWare is a real commercial Unix operating system originally from Novell and later SCO.
+- Unnamed NetBSD variant for Airport Extreme and Time Capsule (×1): not an answer: It is an unnamed firmware variant, not a named operating system.
+- User interface (×1): not an answer: A UI is a concept, not an operating system.
+- User space and kernel space (×1): not an answer: These are memory privilege domains, not an operating system.
+- V (×1): not an answer: Too ambiguous to confirm as a named operating system.
+- VAX (×1): not an answer: VAX is a hardware architecture, not an operating system (VAX/VMS is one).
+- VM/IX (×1): **to the Inbox** as VM/IX (heisenbug): IBM's Unix-like environment running under VM on System/370 mainframes.
+- VM2000 by Siemens (×1): the model's name 'VM2000' is already in the bank: Siemens mainframe operating system (virtual machine system for BS2000 lineage).
+- VOS (×1): **to the Inbox** as VOS (race): Stratus VOS, a fault-tolerant operating system for Stratus systems.
+- VapourOS (×1): not an answer: No known operating system by this name; it reads as a joke.
+- Variants (×1): not an answer: A generic word, not an operating system.
+- Version (×1): not an answer: A generic word, not an operating system.
+- View all files (×1): not an answer: A UI action, not an operating system.
+- Virtual (×1): not an answer: A generic word, not an operating system.
+- Virtual Machine Facility/370 (×1): the model's name 'VM/370' is already in the bank: IBM's Virtual Machine Facility/370, the official name of VM/370.
+- Virtual tape library (×1): not an answer: A storage appliance concept, not an operating system.
+- WPS (×1): not an answer: Ambiguous; WPS is mostly known as an office suite, not a confirmed operating system.
+- WPS Wang Word Processing System. Micro-code based system (×1): not an answer: A dedicated word-processing system, not clearly a named operating system.
+- Warner Losh (×1): not an answer: A person (a FreeBSD developer), not an operating system.
+- Why GitHub (×1): not an answer: A phrase, not an operating system.
+- Wikipedia (×1): not an answer: A website, not an operating system.
+- Wind River VxWorks RTOS. [ 22 ] (×1): the model's name 'VxWorks' is already in the bank: Wind River's real-time operating system, widely used in embedded systems.
+- Windows Mobile from Microsoft (×1): the model's name 'Windows Mobile' is already in the bank: Microsoft's mobile operating system, predecessor to Windows Phone.
+- Windows Phone 7 from Microsoft (×1): the model's name 'Windows Phone 7' is already in the bank: Microsoft's 2010 mobile operating system release.
+- Windows Phone based on Windows NT Windows Phone 8 (×1): the model's name 'Windows Phone 8' is already in the bank: Microsoft's mobile OS release built on the Windows NT kernel.
+- X-windowing (×1): not an answer: The X Window System is a windowing system, not an operating system.
+- Xbox (×1): the model's name 'Xbox OS' is already in the bank: The Xbox console runs its own named operating system, the Xbox OS (Xbox System Software).
+- Xbox Series X/S system software (×1): **to the Inbox** as Xbox Series X/S system software (leak): This is the operating system that runs on the Xbox Series X and Series S consoles.
+- Xbox system software Xbox (×1): the model's name 'Xbox system software' is already in the bank: This is the Xbox console's operating system, typed with a repeated word.
+- Xerox (×1): not an answer: Xerox is a company name, not an operating system.
+- Xerox Star (×1): **to the Inbox** as Xerox Star (race): The Xerox Star workstation (1981) ran its own GUI-based operating system.
+- Z80 (×1): not an answer: The Z80 is a microprocessor, not an operating system.
+- Z80A (×1): not an answer: The Z80A is a microprocessor variant, not an operating system.
+- Zenith Data Systems (×1): not an answer: Zenith Data Systems is a computer company, not an operating system.
+- Zenith Z-89 (×1): not an answer: The Zenith Z-89 is a computer model, not an operating system.
+- ZetaLisp (×1): not an answer: ZetaLisp is a Lisp dialect, not an operating system.
+- Zilog Z80 (×1): not an answer: The Zilog Z80 is a microprocessor, not an operating system.
+- Zilog Z8000 (×1): not an answer: The Zilog Z8000 is a microprocessor, not an operating system.
+- adm.s (×1): not an answer: This is a filename-style string, not an operating system.
+- ald.s (×1): not an answer: This is a filename-style string, not an operating system.
+- all available BSD releases, (×1): not an answer: This is a phrase, not a single named operating system.
+- apr.s (×1): not an answer: This is a filename-style string, not an operating system.
+- as.s (×1): not an answer: This is a filename-style string, not an operating system.
+- asynchronous I/O (×1): not an answer: This is a programming concept, not an operating system.
+- bc.s (×1): not an answer: This is a filename-style string, not an operating system.
+- bi.s (×1): not an answer: This is a filename-style string, not an operating system.
+- bl.s (×1): not an answer: This is a filename-style string, not an operating system.
+- cas.cas (×1): not an answer: This is a filename-style string, not an operating system.
+- cas.s (×1): not an answer: This is a filename-style string, not an operating system.
+- cat.s (×1): not an answer: This is a filename-style string, not an operating system.
+- check.s (×1): not an answer: This is a filename-style string, not an operating system.
+- chmod.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- chown.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- chrm.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- cp.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- db.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- dependable (×1): not an answer: An adjective, not a named operating system.
+- dmabs.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- ds.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- dskio.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- dsw.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- ed1.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- ed2.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- fop.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- hypervisor (×1): not an answer: A generic category of software, not a named operating system.
+- iAPX 432 (×1): not an answer: A processor architecture, not an operating system (its OS was iMAX 432).
+- iPad (×1): not an answer: A hardware device; its OS is iPadOS.
+- iPhone (×1): not an answer: A hardware device, not an operating system.
+- iPhone and iPod Touch iOS (×1): the model's name 'iOS' is already in the bank: Apple's mobile operating system, which runs on iPhone and iPod touch.
+- iPod (×1): not an answer: A hardware device, not an operating system.
+- iPod Touch (×1): not an answer: A hardware device, not an operating system.
+- ind.b (×1): not an answer: A source filename from early Unix code, not an operating system.
+- init.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- kernel (×1): not an answer: A generic term for the core of an OS, not a named operating system.
+- lcase.b (×1): not an answer: A source filename from early Unix code, not an operating system.
+- ln.s (×1): not an answer: A source filename from early Unix code, not an operating system.
+- ls.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- moo.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- nm.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- op.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- p1.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- p2.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- p3.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- p4.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- p5.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- pd.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- port (×1): not an answer: Not an operating system; it is a general word for a network or hardware interface.
+- poster (×1): not an answer: Not an operating system; it is a general word for a printed image or a person who posts.
+- psych.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- rm.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- rn.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- roff.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s1.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s2.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s3.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s4.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s5.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s6.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s7.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s8.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- s9.s (×1): not an answer: Not an operating system; it is a filename-style string, not an OS or kernel.
+- salv.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- scalable (×1): not an answer: An adjective, not an operating system or kernel.
+- sh.s (×1): not an answer: A filename-style string (assembly source), not an operating system.
+- smartwatches (×1): not an answer: A device category, not an operating system or kernel.
+- sop.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- st1.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- st2.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- st3.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- st4.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- st5.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- st6.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- st7.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- stat.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- supercomputers (×1): not an answer: A class of machines, not an operating system or kernel.
+- sysmap (×1): not an answer: Refers to the Linux System.map symbol file, not an operating system or kernel.
+- t1.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- t2.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- t3.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- t4.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- t5.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- t6.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- t7.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- t8.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- tm.s (×1): not an answer: A filename-style string, not an operating system or kernel.
+- transputer (×1): not an answer: A microprocessor family from Inmos, not an operating system or kernel.
+- ttt1.s (×1): not an answer: A file name for assembly source, not an operating system.
+- ttt2.s (×1): not an answer: A file name for assembly source, not an operating system.
+- un.s (×1): not an answer: A file name for assembly source, not an operating system.
+- uЭль-76 (×1): not an answer: Not a recognised operating system or kernel.
+- v7.map (×1): not an answer: A map file name, not an operating system.
+- wearables (×1): not an answer: A device category, not an operating system.
+- wristwatches (×1): not an answer: A device category, not an operating system.
+- x86 (×1): not an answer: A processor instruction set architecture, not an operating system.
+- x86-64 (×1): not an answer: A processor instruction set architecture, not an operating system.
+- yellowTAB (×1): not an answer: Not a recognised operating system or kernel.
+- z/Architecture (×1): not an answer: An IBM mainframe processor architecture, not an operating system.
+- μC/OS-II (×1): **to the Inbox** as μC/OS-II (heisenbug): A real real-time operating system kernel by Jean Labrosse, documented in the book 'MicroC/OS-II'.
+- μC/OS-III (×1): **to the Inbox** as μC/OS-III (heisenbug): A real real-time operating system kernel by Micrium (Jean Labrosse), the successor to μC/OS-II.

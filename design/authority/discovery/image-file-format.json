@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Image_file_format",
+   "why": "Wikipedia overview article that names the main raster, vector, compound and metafile formats (JPEG, PNG, GIF, TIFF, BMP, SVG, WMF, EMF and others)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats",
+   "why": "Wikipedia comparison tables for many 2D raster and vector graphics formats, with names, extensions and details"
+  },
+  {
+   "url": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "why": "Official IANA media-types registry; its 'image' section lists every registered image/* subtype, with each subtype naming an image format"
+  },
+  {
+   "url": "https://imagemagick.org/formats/",
+   "why": "ImageMagick's official table of supported image formats, more than 100 major ones (raster and vector), with tags and descriptions"
+  },
+  {
+   "url": "https://graphicsmagick.sourceforge.io/formats.html",
+   "why": "GraphicsMagick's table of supported formats, with a format tag, read/write support and a description for each"
+  },
+  {
+   "url": "https://developer.mozilla.org/docs/Web/Media/Formats/Image_types",
+   "why": "MDN guide to image file types, listing the common web image formats with their MIME types and extensions"
+  }
+ ]
+}

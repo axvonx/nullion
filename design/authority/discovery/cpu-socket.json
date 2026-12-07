@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/CPU_socket",
+   "why": "Main Wikipedia list of CPU sockets and slots, after the separate list pages were merged into it. Has tables with socket name, year, CPU families, package, pin count, pin pitch and bus clock (Socket 1 through Socket 939, LGA 775, later LGA/AM sockets)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:CPU_sockets",
+   "why": "Wikipedia category that collects the article for each CPU socket and slot. Its page titles can be harvested as a list of names."
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/amd/List_of_AMD_CPU_sockets",
+   "why": "WikiChip's AMD socket list, sorted by year and split into desktop, desktop APU, server, mobile, tablet and embedded (Super 7, Slot A, Socket A through AM4/AM5, SP3, FS1, FT3 and others)."
+  },
+  {
+   "url": "https://hardwaresecrets.com/a-complete-list-of-cpu-sockets/",
+   "why": "'A Complete List of CPU Sockets': all socket types up to the date it was written, with compatible CPUs. The article runs over several pages."
+  },
+  {
+   "url": "https://www.allcpus.com/cpu-socket/",
+   "why": "Lists all Intel and AMD desktop and laptop sockets, including current ones like AM4 and AM5, with the CPUs for each socket."
+  },
+  {
+   "url": "https://www.intel.com/content/www/us/en/support/articles/000055173/processors.html",
+   "why": "Official Intel support article giving the socket name for each Intel Xeon generation, including recent ones like LGA7529-1 and LGA4710-2."
+  }
+ ]
+}

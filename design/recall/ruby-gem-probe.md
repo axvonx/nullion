@@ -1,0 +1,118 @@
+# Head-recall probe: ruby-gem (Name a Ruby gem)
+
+Head (18 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 94% playable, bar 80%. All depths: 90 of 100 real probe answers are playable (90%); 0 only in the Inbox; 10 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- app-style gems: brakeman, github-pages
+- auth and security: cancancan
+- background jobs and infrastructure: aws-sdk-core, aws-sdk-s3, whenever, good_job
+- database and storage: mongoid
+- frameworks and umbrella gems: hanami, cuba
+- web servers and middleware: falcon
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- hanami (×1): **to the Inbox** as hanami (leak): Hanami is a well-known Ruby web framework gem listed in the spec's frameworks sub-kind.
+- cuba (×1): not an answer: Cuba is a real microframework gem but its download count is low and likely outside the top ~600.
+- falcon (×1): **to the Inbox** as falcon (race): Falcon is a Ruby async web server gem with substantial downloads, though not widely known.
+- mongoid (×1): **to the Inbox** as mongoid (leak): Mongoid is the main MongoDB ODM gem, listed in the spec's database sub-kind.
+- cancancan (×1): **to the Inbox** as cancancan (race): CanCanCan is a popular authorization gem named in the spec's auth sub-kind.
+- aws-sdk-core (×1): **to the Inbox** as aws-sdk-core (race): aws-sdk-core is a very heavily downloaded gem listed in the spec.
+- aws-sdk-s3 (×1): **to the Inbox** as aws-sdk-s3 (race): aws-sdk-s3 is a heavily downloaded sub-gem explicitly allowed by the spec.
+- whenever (×1): **to the Inbox** as whenever (leak): Whenever is a widely used gem for cron job scheduling in Ruby with high downloads.
+- good_job (×1): **to the Inbox** as good_job (race): GoodJob is a popular Postgres-backed Active Job backend gem with substantial downloads.
+- brakeman (×1): **to the Inbox** as brakeman (leak): Brakeman is a widely used Rails security scanner distributed as a gem with high downloads.
+- github-pages (×1): **to the Inbox** as github-pages (race): github-pages is a gem bundling Jekyll and dependencies, with high total downloads.
+
+## Covered
+- rails
+- sinatra
+- grape
+- padrino
+- roda
+- activerecord
+- actionpack
+- activesupport
+- railties
+- actionmailer
+- activejob
+- activemodel
+- actionview
+- actioncable
+- activestorage
+- puma
+- unicorn
+- thin
+- rack
+- passenger
+- rack-test
+- webrick
+- rackup
+- rspec
+- minitest
+- capybara
+- factory_bot
+- rubocop
+- simplecov
+- webmock
+- cucumber
+- vcr
+- rspec-rails
+- rspec-core
+- selenium-webdriver
+- shoulda-matchers
+- database_cleaner
+- timecop
+- nokogiri
+- json
+- faraday
+- httparty
+- csv
+- bigdecimal
+- mime-types
+- oj
+- addressable
+- multi_json
+- set
+- rexml
+- pg
+- mysql2
+- sqlite3
+- redis
+- sequel
+- dalli
+- connection_pool
+- devise
+- bcrypt
+- omniauth
+- jwt
+- pundit
+- warden
+- doorkeeper
+- oauth2
+- sidekiq
+- resque
+- delayed_job
+- fluentd
+- capistrano
+- bundler
+- rake
+- jekyll
+- pry
+- thor
+- rdoc
+- yard
+- byebug
+- bootsnap
+- foreman
+- guard
+- spring
+- cocoapods
+- metasploit-framework
+- chef
+- fastlane
+- asciidoctor
+- kramdown
+- redcarpet
+- sass

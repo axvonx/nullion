@@ -164,3 +164,28 @@ Bit Flip:
 | links | done | 23 |
 | precision | done | 35 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): z/Architecture memory model, UPC memory consistency model.
+- Folded into an existing answer as an alias (2): Weak Memory Ordering (WMO) -> weak ordering, Weak consistency -> weak ordering.
+- Rejected to design/inbox-rejected/memory-consistency-model.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/memory-consistency-model.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:15 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): ARMv7, OpenMP memory model.
+- Folded into an existing answer as an alias (1): DEC Alpha -> Alpha memory model.
+- Rejected to design/inbox-rejected/memory-consistency-model.md: 10.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

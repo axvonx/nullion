@@ -1,0 +1,166 @@
+# Missed-guess triage: build-tool.md (2026-12-06)
+
+## build-tool · Name a build tool
+
+- ASDF (×1): not an answer: ASDF is a runtime version manager, not a build tool.
+- Admin (×1): not an answer: A generic role or term, not a named build tool.
+- Adobe (×1): not an answer: A company name, not a build tool.
+- AnthillPro (×1): not an answer: A continuous integration and deployment server rather than a dependency-driven build tool.
+- Apache 2.0 (×1): not an answer: A software license, not a build tool.
+- Apache Ivy (×1): not an answer: A dependency manager that is used alongside build tools, but it does not drive compile or link steps itself.
+- Apple (×1): not an answer: A company name, not a build tool.
+- Atlassian (×1): not an answer: A company name, not a build tool.
+- Audio (×1): not an answer: A generic term, not a build tool.
+- Autodesk (×1): not an answer: A company name, not a build tool.
+- BOSGAME M4 Plus (×1): not an answer: A mini PC product, not software.
+- BSD (×1): not an answer: An operating system family or license, not a build tool.
+- BSD 2-clause (×1): not an answer: A software license, not a build tool.
+- BSD 3-clause (×1): not an answer: A software license, not a build tool.
+- Bamboo (×1): not an answer: A continuous integration and deployment server rather than a dependency-driven build tool.
+- Beelink EQi 304 (×1): not an answer: A mini PC product, not software.
+- BitBake (×1): **to the Inbox** as BitBake (race): BitBake is the task execution engine used by the Yocto Project to build software from recipe dependencies.
+- BitBoxApp (×1): not an answer: A cryptocurrency wallet application, not a build tool.
+- Bitbucket (×1): not an answer: A git hosting service, not a build tool.
+- Books (×1): not an answer: A generic term, not a build tool.
+- Boost (×1): not an answer: A collection of C++ libraries, not a build tool, although it ships a separate Boost.Build.
+- Build Systems (×1): not an answer: A generic category, not a named program.
+- Build system (×1): not an answer: A generic category, not a named program.
+- Buildbot (×1): not an answer: A continuous integration framework rather than a dependency-driven build tool.
+- Buildout (×1): **to the Inbox** as zc.buildout (heisenbug): zc.buildout is a Python build system that assembles software from a configuration file describing its parts and dependencies.
+- Buildroot (×1): **to the Inbox** as Buildroot (leak): An embedded Linux build system that generates cross-toolchains and root filesystems from its configuration.
+- C++ (×1): not an answer: A programming language, not a build tool.
+- CFLAGS (×1): not an answer: A make variable for compiler flags, not a program.
+- CI pipelines (×1): not an answer: A general practice, not a named program.
+- CPack (×1): not an answer: CMake's packaging tool for built artifacts, not a build driver.
+- Capistrano (×1): not an answer: A Ruby deployment tool, not a build tool.
+- Cisco (×1): not an answer: A company, not a build tool.
+- Citrix (×1): not an answer: A company, not a build tool.
+- Clojure (×1): not an answer: A programming language, not a build tool.
+- Coding (×1): not an answer: A generic activity, not a named program.
+- Comment FAQ (×1): not an answer: Not a build tool.
+- Comment Policy (×1): not an answer: Not a build tool.
+- Continuum (×1): not an answer: Apache Continuum is a CI server, not a build tool, and the name is ambiguous.
+- Corel (×1): not an answer: A software company, not a build tool.
+- CruiseControl (×1): not an answer: A CI server that triggers builds, not a build tool itself.
+- Desktop (×1): not an answer: Not a build tool.
+- Documents (×1): not an answer: Not a build tool.
+- Dub (×1): **to the Inbox** as DUB (race): The D language's package and build manager, which compiles projects from a dub.json dependency description.
+- Eclipse Public (×1): not an answer: A software license, not a build tool.
+- Education (×1): not an answer: Not a build tool.
+- FASTBuild (×1): **to the Inbox** as FASTBuild (heisenbug): A high-performance build system that drives compilation from a dependency-describing BFF file.
+- Fidus Writer (×1): not an answer: An academic word processor, not a build tool.
+- Finance (×1): not an answer: Not a build tool.
+- Flang (×1): not an answer: A Fortran compiler, not a build tool.
+- Flowtracer (×1): not an answer: Not a recognised build tool, so unsure.
+- Freeware (×1): not an answer: Refers to a software licensing category, not a build tool.
+- GNOME Builder (×1): not an answer: An IDE that invokes build systems rather than being a build tool itself.
+- GNU Autotools (×1): **to the Inbox** as GNU Autotools (leak): Autoconf, Automake, and Libtool generate build systems that drive compiling and linking from Makefile.am dependency descriptions.
+- Games (×1): not an answer: A generic category of software, not a build tool.
+- Gated commit (×1): not an answer: A code-review and CI practice, not a named build tool.
+- GitHub (×1): not an answer: A code hosting platform; its CI feature is not itself a build tool.
+- GitLab (×1): not an answer: A code hosting and DevOps platform, not a build tool.
+- GitLab Runner (×1): not an answer: A CI job executor that runs pipeline scripts, not a dependency-driven build tool.
+- Google (×1): not an answer: A company name, not a build tool.
+- Graphics (×1): not an answer: A general topic, not a build tool.
+- Groovy (×1): not an answer: A programming language; Gradle uses it but Groovy is not a build tool.
+- Hardware (×1): not an answer: A general category, not a build tool.
+- Homebrew (×1): not an answer: A package manager that installs software, not a dependency-driven build tool.
+- Hudson (×1): not an answer: The former name of Jenkins, a CI server rather than a build tool.
+- IDE roundup (×1): not an answer: An article type, not a build tool.
+- IncrediBuild (×1): not an answer: A distributed build accelerator for existing build systems, not a build tool that drives builds itself.
+- Internet (×1): not an answer: A network, not a build tool.
+- Intuit (×1): not an answer: A company name, not a build tool.
+- Java (×1): not an answer: A programming language, not a build tool.
+- JavaScript (×1): not an answer: A programming language, not a build tool.
+- Jenkins (×1): not an answer: A CI automation server that orchestrates jobs, not a build tool.
+- KDevelop (×1): not an answer: An IDE, not a build tool.
+- Kotlin (×1): not an answer: A programming language, not a build tool.
+- LXQt Archiver (×1): not an answer: A file archiving utility, not a build tool.
+- LibreCMC (×1): not an answer: A router firmware distribution, not a build tool.
+- License (×1): not an answer: A software license, not a build tool.
+- Linux resources (×1): not an answer: A generic phrase, not a named build tool.
+- LinuxLinks (×1): not an answer: A Linux software website, not a build tool.
+- Login (×1): not an answer: A login action, not a build tool.
+- Lua (×1): not an answer: A scripting language, not a build tool.
+- MIT (×1): not an answer: A university and license, not a build tool.
+- MPW Make (×1): **to the Inbox** as MPW Make (race): Apple's Macintosh Programmer's Workshop make utility, which drives builds from dependency rules.
+- Maak (×1): **to the Inbox** as Maak (heisenbug): A Java build tool that drives compilation and packaging from a build description.
+- Make variants (×1): not an answer: A vague category, not a single named build tool.
+- Mario (×1): not an answer: A video game character, not a build tool.
+- Menuconfig (×1): not an answer: A Kconfig configuration front-end, not a tool that performs build steps.
+- Microsoft (×1): not an answer: A company, not a build tool.
+- Minisforum M2 (×1): not an answer: A computer hardware product, not a build tool.
+- Name (×1): not an answer: A generic word, not a build tool.
+- Next Post (×1): not an answer: A blog navigation link, not a build tool.
+- Nico (×1): not an answer: A first name, not a build tool.
+- OpenEmbedded (×1): **to the Inbox** as OpenEmbedded (race): A build framework for embedded Linux that drives builds from recipes, used with BitBake.
+- Oracle (×1): not an answer: A database company, not a build tool.
+- Other (×1): not an answer: A generic word, not a build tool.
+- Overleaf (×1): not an answer: An online LaTeX editor, not a build tool.
+- PHing (×1): **to the Inbox** as Phing (leak): A PHP build tool that runs build steps from an XML project file.
+- Perforce (×1): not an answer: A version control system, not a build tool.
+- Previous Post (×1): not an answer: A blog navigation link, not a build tool.
+- Productivity (×1): not an answer: A generic word, not a build tool.
+- Programming (×1): not an answer: A generic word, not a build tool.
+- Progress (×1): not an answer: Generic word, not a build tool.
+- Python (×1): not an answer: A programming language, not a build tool.
+- Qt Build System (×1): not an answer: Not a single named program; the Qt tools are qmake and CMake.
+- Qt Creator (×1): not an answer: An IDE, not a build tool.
+- R using ggplot2 (×1): not an answer: A plotting library used with a language, not a build tool.
+- Reply (×1): not an answer: Not a build tool.
+- Reviews (×1): not an answer: Not a build tool.
+- Roundup (×1): not an answer: An issue tracker, not a build tool.
+- Rust (×1): not an answer: A programming language, not a build tool.
+- Salesforce (×1): not an answer: A CRM company and platform, not a build tool.
+- Science (×1): not an answer: Not a build tool.
+- Scratchbox 2 (×1): not an answer: A cross-compilation environment, not clearly a dependency-driven build tool, so unsure.
+- Search (×1): not an answer: Not a build tool.
+- Security (×1): not an answer: Not a build tool.
+- Series (×1): not an answer: Not a build tool.
+- Skip to content (×1): not an answer: A web accessibility link label, not a build tool.
+- Skribisto (×1): not an answer: A writing application, not a build tool.
+- Software (×1): not an answer: Generic word, not a build tool.
+- Spinnaker (×1): not an answer: A continuous delivery platform, not a build tool.
+- Starlark (×1): not an answer: A configuration language used by Bazel, not a build tool itself.
+- Steve Emms (×1): not an answer: A person's name, not a build tool.
+- TeamCity (×1): **to the Inbox** as TeamCity (leak): JetBrains' build server that runs configured build steps, though it is usually thought of as CI.
+- Tool (×1): not an answer: Generic word, not a named build tool.
+- Travis CI (×1): not an answer: A hosted CI service focused on testing rather than a build tool.
+- Trialware (×1): not an answer: A software distribution model, not a build tool.
+- Unity build (×1): not an answer: Unity build is a compilation technique (merging sources into translation units), not a named build program.
+- Utilities (×1): not an answer: A generic category word, not a named build tool.
+- Video (×1): not an answer: Not a build tool.
+- Web Apps (×1): not an answer: Not a build tool.
+- XML (×1): not an answer: A markup format, not a program.
+- Xbuild (×1): **to the Inbox** as xbuild (race): Mono's xbuild built MSBuild-format project files from their dependency descriptions; it has since been superseded by msbuild.
+- YAML (×1): not an answer: A data serialization format, not a build tool.
+- Yocto Project (×1): **to the Inbox** as Yocto Project (leak): A Linux distribution build framework that drives BitBake to build embedded images from recipe dependencies.
+- autoconf-dickey (×1): not an answer: A maintained variant of Autoconf, which generates configure scripts rather than driving builds itself; too obscure to count.
+- b2 (×1): **to the Inbox** as B2 (race): The b2 executable from Boost.Build drives compiling and linking from Jamfile dependency descriptions.
+- bazelisk (×1): **to the Inbox** as Bazelisk (leak): A launcher that selects and runs the correct Bazel version, so it drives Bazel builds.
+- boost-m4 (×1): not an answer: A set of Autoconf M4 macros from Boost, not a build tool.
+- build (×1): not an answer: A generic word, not a named program.
+- build2 (×1): **to the Inbox** as build2 (heisenbug): The build2 toolchain (b and bdep) is a dependency-aware build system from build2.org.
+- corrosion (×1): not an answer: A CMake integration module for Rust, not a standalone build tool.
+- cython-cmake (×1): not an answer: A CMake helper module for Cython, not a build tool.
+- dagger (×1): not an answer: Dagger is primarily a CI/CD pipeline engine, and that category is too uncertain to count here.
+- ebuilds (×1): not an answer: Gentoo package recipe files consumed by Portage, not a program.
+- eix (×1): not an answer: A Gentoo package search tool, not a build tool.
+- fork (×1): not an answer: Not a build tool.
+- form (×1): not an answer: FORM is a computer algebra system, not a build tool.
+- free (×1): not an answer: Not a build tool.
+- gentoo.org (×1): not an answer: A website, not a build tool.
+- gtk-doc-am (×1): not an answer: An Autoconf macro file for gtk-doc, not a build tool.
+- guide (×1): not an answer: Not a build tool.
+- guildmaster (×1): not an answer: No build tool by this name is known; it reads as a game or role title.
+- kumaOS (×1): not an answer: It is an operating system name, not a tool that drives build steps.
+- melange (×1): **to the Inbox** as melange (race): Chainguard's melange builds packages from declarative YAML build descriptions, driving compile and packaging steps.
+- parmasan (×1): not an answer: No known build tool by this name.
+- parmasan-remake (×1): not an answer: No known build tool by this name.
+- rocm-cmake (×1): not an answer: It is a set of CMake modules for ROCm, not a standalone build driver.
+- slibtool (×1): **to the Inbox** as slibtool (heisenbug): A libtool-compatible tool that drives library creation and linking steps from build descriptions.
+- steve (×1): not an answer: A first name, not a build tool.
+- systems (×1): not an answer: A generic word, not a named build tool.
+- tinycmmc (×1): not an answer: No known build tool by this name.
+- tools (×1): not an answer: A generic word, not a named build tool.
+- xfce4-dev-tools (×1): not an answer: A collection of Xfce autotools helper scripts, not a build tool itself.

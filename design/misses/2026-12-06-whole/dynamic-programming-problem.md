@@ -1,0 +1,270 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## dynamic-programming-problem · Name a dynamic programming problem
+- 0/1 Knapsack Problem · ×1
+- A Discipline of Dynamic Programming over Sequence Data · ×1
+- A058527 · ×1
+- AST · ×1
+- Abstraction 3 min read · ×1
+- Active-set method · ×1
+- Advertise with us · ×1
+- Algorithm Library 4 min read · ×1
+- Algorithms · ×1
+- Algorithms and algorithmic paradigms · ×1
+- All rights reserved · ×1
+- Approximate string matching · ×1
+- Approximation algorithm · ×1
+- Archived · ×1
+- Arrays 4 min read · ×1
+- Associative array · ×1
+- Augmented Lagrangian methods · ×1
+- Automatic basis function construction · ×1
+- Backtracking · ×1
+- Backward induction · ×1
+- Basic Input / Output 2 min read · ×1
+- Bellman equation · ×1
+- Bellman's · ×1
+- Bellman–Ford SPFA · ×1
+- Binary search tree · ×1
+- Binomial Coefficient | DP-9 · ×1
+- Bottom-up · ×1
+- Bottom-up approach · ×1
+- Box Stacking Problem | DP-22 · ×1
+- Branch and bound · ×1
+- Breadth-first search · ×1
+- Broyden–Fletcher–Goldfarb–Shanno and L-BFGS · ×1
+- Brute-force search · ×1
+- Bulletin of the American Mathematical Society · ×1
+- CS Core Subjects · ×1
+- Campus Training Program · ×1
+- Canonical · ×1
+- Category · ×1
+- Chart Left corner · ×1
+- Coin Change | DP-7 · ×1
+- Combinator · ×1
+- Combinatorial · ×1
+- Comparison of parser generators · ×1
+- Conjugate gradient · ×1
+- Constrained nonlinear · ×1
+- Container Library 3 min read · ×1
+- Control Flow Statements 15+ min read · ×1
+- Control Techniques for Complex Networks · ×1
+- Convergence · ×1
+- Convex minimization · ×1
+- Convex optimization · ×1
+- Convexity in economics · ×1
+- Count Number of Ways to Cover a Distance · ×1
+- Criss-cross algorithm · ×1
+- Curse of dimensionality · ×1
+- Cutting a Rod | DP-13 · ×1
+- Cutting-plane method · ×1
+- DSA and Placements · ×1
+- DSA and System Design Course 2 min read · ×1
+- Dantzig's · ×1
+- Data Types 3 min read · ×1
+- Definite clause grammar · ×1
+- Depth-first search · ×1
+- Deterministic parsing · ×1
+- Differentiable · ×1
+- Differential dynamic programming · ×1
+- Dijkstra · ×1
+- Dijkstra's algorithm · ×1
+- Divide and conquer · ×1
+- Dynamic Economics · ×1
+- Dynamic Programming Explained · ×1
+- Dynamic discrete choice · ×1
+- Dynamic programming · ×1
+- Dynamic programming language · ×1
+- Dynamic programming languages · ×1
+- Earley parser · ×1
+- Edit Distance | DP-5 · ×1
+- Edmonds–Karp · ×1
+- Egg Dropping Puzzle | DP-11 · ×1
+- Ellipsoid algorithm of Khachiyan · ×1
+- Encapsulation 3 min read · ×1
+- Evolutionary algorithm · ×1
+- Exception Handling · ×1
+- Exception Handling 5 min read · ×1
+- Fibonacci sequence · ×1
+- File Handling 11 min read · ×1
+- Ford–Fulkerson · ×1
+- Friends Pairing Problem · ×1
+- Functions · ×1
+- Functions 5 min read · ×1
+- GFG Corporate Solution · ×1
+- GND · ×1
+- Gauss–Newton · ×1
+- Generalized · ×1
+- Gold Mine Problem · ×1
+- Golden-section search · ×1
+- Gradient · ×1
+- Gradients · ×1
+- Graph algorithms · ×1
+- Graphical time warping · ×1
+- Greedy algorithm · ×1
+- Hamilton–Jacobi–Bellman equation · ×1
+- Harold J. Kushner · ×1
+- Hessians · ×1
+- History of compiler construction · ×1
+- Hunt–Szymanski algorithm · ×1
+- IEEE · ×1
+- ISBN · ×1
+- Inada conditions · ×1
+- Inheritance 5 min read · ×1
+- Integer programming · ×1
+- Integer programming Branch and bound / cut · ×1
+- International · ×1
+- Interview Corner · ×1
+- Interview Preparation · ×1
+- Interview Questions · ×1
+- Interview Questions 15+ min read · ×1
+- Introduction 2 min read · ×1
+- Introduction to Algorithms · ×1
+- Introduction to Dynamic Programming · ×1
+- Invariant imbedding · ×1
+- Iterators 10 min read · ×1
+- L-BFGS · ×1
+- LALR · ×1
+- LL · ×1
+- LR · ×1
+- Learn how and when to remove this message · ×1
+- Leiserson · ×1
+- Length of the Longest Substring without Repeating Characters · ×1
+- Linear and quadratic · ×1
+- List of algorithms · ×1
+- List of data structures · ×1
+- List of data structures List of algorithms · ×1
+- Longest Palindromic Subsequence | DP-12 · ×1
+- Longest alternating subsequence · ×1
+- Look-ahead · ×1
+- Loops 4 min read · ×1
+- MATLAB code for the book · ×1
+- ML and Data Science · ×1
+- MR · ×1
+- Markov decision process · ×1
+- Mathematics portal · ×1
+- Matrix Chain Multiplication | DP-8 · ×1
+- Maximum Size Square Sub-matrix with All 1s · ×1
+- Maximum Sum Increasing Subsequence | DP-14 · ×1
+- Maximum Sum Rectangle in a 2D Matrix | DP-27 · ×1
+- Memoization · ×1
+- Metaheuristics · ×1
+- Min Cost Path | DP-6 · ×1
+- Minimum Insertions to Form a Palindrome | DP-28 · ×1
+- Minimum Number of Jumps to Reach End · ×1
+- Minimum spanning tree · ×1
+- Multithreading 5 min read · ×1
+- Namespace 6 min read · ×1
+- National · ×1
+- Nelder–Mead method · ×1
+- No disk may be placed on top of a smaller disk · ×1
+- Non-convexity · ×1
+- OEIS · ×1
+- OOP Concepts 9 min read · ×1
+- Only one disk may be moved at a time · ×1
+- Operator · ×1
+- Operator Shunting-yard · ×1
+- Operator-precedence grammar · ×1
+- Operators 9 min read · ×1
+- Optimal Binary Search Tree | DP-24 · ×1
+- Optimal stopping · ×1
+- Optimal substructure · ×1
+- Optimization · ×1
+- Overlapping subproblems · ×1
+- PEG · ×1
+- Packrat parser · ×1
+- Palindrome Partitioning | DP-17 · ×1
+- Paradigms · ×1
+- Parallel metaheuristics · ×1
+- Parser generator · ×1
+- Parser generator LALR · ×1
+- Parsing algorithms · ×1
+- Partially observable Markov decision process · ×1
+- Placement 360 Course 2 min read · ×1
+- Pointers and References 3 min read · ×1
+- Polymorphism 3 min read · ×1
+- Powell's dog leg method · ×1
+- Precedence Simple · ×1
+- Preparation Corner · ×1
+- Prescott · ×1
+- Principal pivoting algorithm of Lemke · ×1
+- Principle of Optimality · ×1
+- Program for Fibonacci Numbers · ×1
+- Programming Examples 4 min read · ×1
+- Programming Languages · ×1
+- Projective algorithm of Karmarkar · ×1
+- Push–relabel maximum flow · ×1
+- Quadratic knapsack problem · ×1
+- Quasi–Newton · ×1
+- RAND · ×1
+- RNA structure prediction · ×1
+- Ramsey–Cass–Koopmans model · ×1
+- Randomized · ×1
+- Recursion · ×1
+- Recursive ascent · ×1
+- Recursive descent · ×1
+- Recursive descent Tail recursive · ×1
+- Recursive economics · ×1
+- Reduced gradient · ×1
+- Reinforcement learning · ×1
+- Revised simplex algorithm · ×1
+- Root-finding · ×1
+- Ruzzo–Tompa algorithm · ×1
+- SPFA · ×1
+- Scannerless parsing · ×1
+- Sequential quadratic programming · ×1
+- Shift-reduce · ×1
+- Shunting-yard · ×1
+- Simplex algorithm of Dantzig · ×1
+- Simulated annealing · ×1
+- Software · ×1
+- Software and Tools · ×1
+- Spiral optimization algorithm · ×1
+- Statistical · ×1
+- Stochastic dynamic programming · ×1
+- Stochastic programming · ×1
+- Streaming · ×1
+- Struct Union Enum 3 min read · ×1
+- Subgradient method · ×1
+- Successive linear programming · ×1
+- Successive parabolic interpolation · ×1
+- Symmetric rank-one · ×1
+- Systems science portal · ×1
+- Tabled logic programming · ×1
+- Templates in C++ 6 min read · ×1
+- This list may not reflect recent changes · ×1
+- Top-down · ×1
+- Top-down approach · ×1
+- Topological sorting · ×1
+- Trending Technologies · ×1
+- Truncated Newton · ×1
+- Unconstrained nonlinear · ×1
+- Value function · ×1
+- Variables 3 min read · ×1
+- Viscosity solution · ×1
+- Wolfe conditions · ×1
+- Wolfram Language · ×1
+- Word Wrap Problem | DP-19 · ×1
+- aerospace engineering · ×1
+- algorithmic paradigm · ×1
+- algorithmic paradigms · ×1
+- backward induction · ×1
+- computational biology · ×1
+- cost-to-go function · ×1
+- divide and conquer · ×1
+- functional equation · ×1
+- improve this section · ×1
+- intertemporal choice · ×1
+- linear programming · ×1
+- mathematical game · ×1
+- new and delete Operators 7 min read · ×1
+- numerical techniques · ×1
+- optimal substructure · ×1
+- overlapping subproblems · ×1
+- production function · ×1
+- programming languages · ×1
+- protein–DNA binding · ×1
+- shortest path problem · ×1
+- social welfare function · ×1
+- systems analysis · ×1
+- transcription factor · ×1

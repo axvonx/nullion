@@ -22,7 +22,7 @@
     {
      "name": "SHAtter",
      "aliases": [
-      "shatter"
+      "shatter exploit"
      ],
      "depth": "mid"
     },
@@ -32,15 +32,15 @@
       "24k pwn",
       "24kpwn"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "steaks4uce",
      "aliases": [
-      "steaks for you",
-      "steaks4uce"
+      "steaks 4 uce",
+      "steaks4you"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "alloc8",
@@ -52,21 +52,24 @@
     {
      "name": "Pwnage",
      "aliases": [
-      "pwnage bootrom"
+      "pwnage bootrom",
+      "pwnage exploit"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://theapplewiki.com/wiki/Bootrom_Exploits",
-     "why": "Apple Wiki list of bootrom exploits"
-    },
-    {
      "kind": "wiki",
      "ref": "Category:IOS jailbreaking",
-     "why": "iOS jailbreak articles"
+     "path": "",
+     "why": "iOS jailbreak articles incl. bootrom exploits"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/IOS_jailbreaking",
+     "path": "",
+     "why": "overview page naming bootrom exploits and tools"
     }
    ]
   },
@@ -93,24 +96,17 @@
      "name": "evasi0n",
      "aliases": [
       "evasion",
-      "evasi0n jailbreak"
+      "evasi0n jailbreak",
+      "evasi0n7"
      ],
-     "depth": "npe"
+     "depth": "off-by-one"
     },
     {
      "name": "Pangu",
      "aliases": [
-      "pangu jailbreak",
-      "pangu8",
-      "pangu9"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "palera1n",
-     "aliases": [
-      "palerain",
-      "palera1n jailbreak"
+      "Pangu8",
+      "Pangu9",
+      "Pangu jailbreak"
      ],
      "depth": "npe"
     },
@@ -123,9 +119,25 @@
      "depth": "npe"
     },
     {
+     "name": "palera1n",
+     "aliases": [
+      "palerain",
+      "palera1n jailbreak"
+     ],
+     "depth": "npe"
+    },
+    {
      "name": "Taurine",
      "aliases": [
       "taurine jailbreak"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Absinthe",
+     "aliases": [
+      "absinthe jailbreak",
+      "absinth"
      ],
      "depth": "mid"
     },
@@ -138,9 +150,9 @@
      "depth": "mid"
     },
     {
-     "name": "Absinthe",
+     "name": "Chimera",
      "aliases": [
-      "absinthe jailbreak"
+      "chimera jailbreak"
      ],
      "depth": "mid"
     },
@@ -153,16 +165,32 @@
      "depth": "mid"
     },
     {
-     "name": "Chimera",
+     "name": "Odyssey",
      "aliases": [
-      "chimera jailbreak"
+      "odyssey jailbreak"
      ],
      "depth": "mid"
     },
     {
-     "name": "Odyssey",
+     "name": "sn0wbreeze",
      "aliases": [
-      "odyssey jailbreak"
+      "snowbreeze",
+      "sn0wbreeze tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PwnageTool",
+     "aliases": [
+      "pwnage tool"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "greenpois0n",
+     "aliases": [
+      "greenpoison",
+      "green poison"
      ],
      "depth": "mid"
     },
@@ -171,15 +199,22 @@
      "aliases": [
       "taig jailbreak"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "greenpois0n",
+     "name": "Dopamine",
      "aliases": [
-      "greenpoison",
-      "green poison"
+      "dopamine jailbreak"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "Yalu",
+     "aliases": [
+      "yalu102",
+      "yalu jailbreak"
+     ],
+     "depth": "mid"
     },
     {
      "name": "blackra1n",
@@ -190,10 +225,17 @@
      "depth": "deep"
     },
     {
-     "name": "Yalu",
+     "name": "Home Depot",
      "aliases": [
-      "yalu102",
-      "yalu jailbreak"
+      "homedepot jailbreak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "H3lix",
+     "aliases": [
+      "helix jailbreak",
+      "doubleh3lix"
      ],
      "depth": "deep"
     },
@@ -205,9 +247,47 @@
      "depth": "deep"
     },
     {
-     "name": "Dopamine",
+     "name": "Fugu15",
      "aliases": [
-      "dopamine jailbreak"
+      "fugu 15",
+      "fugu14"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Saïgon",
+     "aliases": [
+      "saigon",
+      "saigon jailbreak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Spirit",
+     "aliases": [
+      "spirit jailbreak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "p0sixspwn",
+     "aliases": [
+      "posixspwn",
+      "p0sixpwn"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Corona",
+     "aliases": [
+      "corona untether"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Totally Not Spyware",
+     "aliases": [
+      "totallynotspyware"
      ],
      "depth": "deep"
     }
@@ -216,17 +296,14 @@
     {
      "kind": "wiki",
      "ref": "Category:IOS jailbreaking",
+     "path": "",
      "why": "jailbreak tool articles"
     },
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/IOS_jailbreaking",
-     "why": "history and tool list"
-    },
-    {
-     "kind": "url",
-     "ref": "https://theapplewiki.com/wiki/Jailbreak",
-     "why": "Apple Wiki jailbreak index"
+     "path": "",
+     "why": "history section lists tools by iOS version"
     }
    ]
   },
@@ -237,7 +314,7 @@
      "name": "Towelroot",
      "aliases": [
       "towel root",
-      "towelroot"
+      "towelroot apk"
      ],
      "depth": "npe"
     },
@@ -245,8 +322,21 @@
      "name": "Dirty COW",
      "aliases": [
       "dirtycow",
-      "dirty cow",
       "CVE-2016-5195"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "zergRush",
+     "aliases": [
+      "zerg rush"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "GingerBreak",
+     "aliases": [
+      "ginger break"
      ],
      "depth": "mid"
     },
@@ -254,7 +344,7 @@
      "name": "KingRoot",
      "aliases": [
       "king root",
-      "kingroot"
+      "kingoroot"
      ],
      "depth": "mid"
     },
@@ -266,31 +356,61 @@
      "depth": "mid"
     },
     {
-     "name": "zergRush",
+     "name": "SuperOneClick",
      "aliases": [
-      "zerg rush"
+      "super one click"
      ],
-     "depth": "deep"
-    },
-    {
-     "name": "GingerBreak",
-     "aliases": [
-      "ginger break"
-     ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "RageAgainstTheCage",
      "aliases": [
       "rage against the cage",
-      "adb setuid exploit"
+      "rageagainstthecage"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Exploid",
      "aliases": [
       "exploid root"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Psneuter",
+     "aliases": [
+      "psneuter root"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mempodroid",
+     "aliases": [
+      "mempodipper android"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Levitator",
+     "aliases": [
+      "levitator root"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pingpongroot",
+     "aliases": [
+      "ping pong root",
+      "CVE-2015-3636"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dirty Pipe",
+     "aliases": [
+      "dirtypipe",
+      "CVE-2022-0847"
      ],
      "depth": "deep"
     },
@@ -307,7 +427,8 @@
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/Rooting_(Android)",
-     "why": "rooting methods and tools"
+     "path": "",
+     "why": "overview naming root methods and tools"
     }
    ]
   },
@@ -317,66 +438,71 @@
     {
      "name": "Fusée Gelée",
      "aliases": [
-      "fusee gelee",
       "Fusee Gelee",
-      "fusée gelée",
-      "fusee"
+      "fusee-gelee",
+      "CVE-2018-6242"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "PSJailbreak",
      "aliases": [
-      "ps jailbreak",
-      "PS3 jailbreak",
-      "psjailbreak"
+      "PS Jailbreak",
+      "PS3 Jailbreak",
+      "PSJB"
      ],
      "depth": "npe"
     },
     {
      "name": "Henkaku",
      "aliases": [
-      "henkaku vita",
-      "HENkaku"
+      "HENkaku",
+      "Vita Henkaku"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sighax",
+     "aliases": [
+      "sig hax"
      ],
      "depth": "mid"
     },
     {
      "name": "ninjhax",
      "aliases": [
-      "ninjhax 3ds",
-      "ninja hax"
+      "ninjahax",
+      "ninjhax 3ds"
      ],
      "depth": "mid"
     },
     {
-     "name": "sighax",
+     "name": "PSGroove",
      "aliases": [
-      "sig hax",
-      "sighax 3ds"
+      "ps groove"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "h-encore",
+     "aliases": [
+      "hencore",
+      "h encore"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PSFreedom",
+     "aliases": [
+      "ps freedom"
      ],
      "depth": "deep"
     },
     {
-     "name": "ShofEL2",
+     "name": "PS3Xploit",
      "aliases": [
-      "shofel2",
-      "shofel"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "ntrboot",
-     "aliases": [
-      "ntr boot"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "PPPwn",
-     "aliases": [
-      "pppwn ps4",
-      "ppp wn"
+      "ps3 xploit",
+      "PS3Xploit Tools"
      ],
      "depth": "deep"
     },
@@ -388,24 +514,49 @@
      "depth": "deep"
     },
     {
-     "name": "PSGroove",
+     "name": "ShofEL2",
      "aliases": [
-      "ps groove",
-      "psfreedom"
+      "shofel 2",
+      "shofel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MIL-CD exploit",
+     "aliases": [
+      "MIL CD",
+      "MILCD",
+      "MIL-CD"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Menuhax",
+     "aliases": [
+      "menu hax"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "udsploit",
+     "aliases": [
+      "ud sploit"
      ],
      "depth": "deep"
     }
    ],
    "sources": [
     {
-     "kind": "url",
-     "ref": "https://en.wikipedia.org/wiki/Homebrew_(video_games)",
-     "why": "console homebrew and exploit history"
+     "kind": "wiki",
+     "ref": "Category:Homebrew software",
+     "path": "",
+     "why": "console homebrew and exploit articles; filter manually"
     },
     {
      "kind": "url",
-     "ref": "https://www.3dbrew.org/wiki/Homebrew_Exploits",
-     "why": "3DS exploit list"
+     "ref": "https://en.wikipedia.org/wiki/Homebrew_(video_games)",
+     "path": "",
+     "why": "overview naming console exploits"
     }
    ]
   },
@@ -415,40 +566,63 @@
     {
      "name": "Twilight Hack",
      "aliases": [
-      "twilight princess hack",
-      "twilighthack"
+      "Twilight Princess hack",
+      "TwilightHack"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Letterbomb",
      "aliases": [
-      "letter bomb",
-      "LetterBomb"
+      "LetterBomb",
+      "letter bomb"
      ],
      "depth": "npe"
+    },
+    {
+     "name": "Bannerbomb",
+     "aliases": [
+      "BannerBomb",
+      "banner bomb"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Smash Stack",
      "aliases": [
       "smashstack",
-      "smash stack wii"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Bannerbomb",
-     "aliases": [
-      "banner bomb",
-      "BannerBomb"
+      "Smash Stack Wii"
      ],
      "depth": "mid"
     },
     {
      "name": "Indiana Pwns",
      "aliases": [
-      "indiana pwn",
-      "indianapwns"
+      "indianapwns",
+      "Indiana Pwns Wii"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "HEN",
+     "aliases": [
+      "PS3HEN",
+      "PS4 HEN",
+      "Homebrew Enabler"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Soundhax",
+     "aliases": [
+      "sound hax"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Haxchi",
+     "aliases": [
+      "haxchi wii u"
      ],
      "depth": "mid"
     },
@@ -457,54 +631,68 @@
      "aliases": [
       "wilbrand wii"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "HEN",
-     "aliases": [
-      "PS3HEN",
-      "ps3 hen",
-      "homebrew enabler",
-      "PS4 HEN"
-     ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "Tonyhax International",
      "aliases": [
-      "tonyhax",
-      "tonyhax int"
+      "Tonyhax",
+      "tonyhax intl"
      ],
      "depth": "deep"
     },
     {
-     "name": "Soundhax",
+     "name": "Eri HaKawai",
      "aliases": [
-      "sound hax"
+      "erihakawai",
+      "eri hakawai"
      ],
      "depth": "deep"
     },
     {
-     "name": "King Kong exploit",
+     "name": "Bluebomb",
      "aliases": [
-      "king kong hack",
-      "kingkong exploit"
+      "blue bomb"
      ],
      "depth": "deep"
     },
     {
-     "name": "Return of the Jodi",
+     "name": "Mast1c0re",
      "aliases": [
-      "the return of the jodi",
-      "jodi exploit"
+      "masticore",
+      "masticore",
+      "mast1core"
      ],
      "depth": "deep"
     },
     {
-     "name": "Haxchi",
+     "name": "Steelhax",
      "aliases": [
-      "coldboot haxchi",
-      "haxchi wii u"
+      "steel hax"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cubic Ninja",
+     "aliases": [
+      "cubic ninja exploit",
+      "cubicninja"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Flipnote Lenny",
+     "aliases": [
+      "flipnote lenny dsi",
+      "lenny dsi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pandora Battery",
+     "aliases": [
+      "pandora psp",
+      "pandora's battery"
      ],
      "depth": "deep"
     }
@@ -512,13 +700,9 @@
    "sources": [
     {
      "kind": "url",
-     "ref": "https://www.3dbrew.org/wiki/Homebrew_Exploits",
-     "why": "3DS game and save exploits"
-    },
-    {
-     "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/Homebrew_(video_games)",
-     "why": "Wii and console exploit mentions"
+     "path": "",
+     "why": "names save, game, and media exploits per console"
     }
    ]
   },
@@ -529,9 +713,8 @@
      "name": "Reset Glitch Hack",
      "aliases": [
       "RGH",
-      "rgh xbox 360",
-      "reset glitch",
-      "RGH1"
+      "Reset Glitch",
+      "RGH hack"
      ],
      "depth": "npe"
     },
@@ -539,16 +722,24 @@
      "name": "JTAG hack",
      "aliases": [
       "JTAG",
-      "xbox 360 jtag",
-      "jtag exploit"
+      "Xbox 360 JTAG",
+      "JTAG exploit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RGH2",
+     "aliases": [
+      "RGH 2",
+      "RGH2 hack"
      ],
      "depth": "mid"
     },
     {
      "name": "RGH3",
      "aliases": [
-      "rgh 3",
-      "reset glitch hack 3"
+      "RGH 3",
+      "RGH3 hack"
      ],
      "depth": "deep"
     },
@@ -557,6 +748,13 @@
      "aliases": [
       "timing attack xbox 360",
       "360 timing attack"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Collateral Damage",
+     "aliases": [
+      "collateral damage xbox one"
      ],
      "depth": "deep"
     },

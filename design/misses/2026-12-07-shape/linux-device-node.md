@@ -1,0 +1,179 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## linux-device-node · Name a Linux device node
+- /dev/X0R · ×1
+- /dev/bttv0 · ×1
+- /dev/cdrom · ×1
+- /dev/core · ×1
+- /dev/fd · ×1
+- /dev/ftape · ×1
+- /dev/gpmdata · ×1
+- /dev/i2o* · ×1
+- /dev/log · ×1
+- /dev/modem · ×1
+- /dev/mouse · ×1
+- /dev/nfsd · ×1
+- /dev/printer · ×1
+- /dev/pts · ×1
+- /dev/radio · ×1
+- /dev/ramdisk · ×1
+- /dev/root · ×1
+- /dev/scanner · ×1
+- /dev/shm · ×1
+- /dev/stderr · ×1
+- /dev/stdin · ×1
+- /dev/stdout · ×1
+- /dev/swap · ×1
+- /dev/tape · ×1
+- 1077960495b9 · ×1
+- Administration · ×1
+- Adopters · ×1
+- Adoption · ×1
+- Alabaster 0.7.16 · ×1
+- All development-process docs · ×1
+- Block-layer and filesystem administration · ×1
+- Booting process · ×1
+- Booting the kernel · ×1
+- Build system · ×1
+- CPU architectures · ×1
+- Category · ×1
+- Code of conduct · ×1
+- CompTIA Linux+ · ×1
+- Controversies · ×1
+- Core API · ×1
+- Core-kernel subsystems · ×1
+- Criticism of Linux · ×1
+- Desktop · ×1
+- Development process · ×1
+- Development tools · ×1
+- Device-specific guides · ×1
+- Distributions · ×1
+- Distributions list · ×1
+- Distributions that run from RAM · ×1
+- DistroWatch · ×1
+- Documentation · ×1
+- Documentation for /proc/sys · ×1
+- Documentation/process/submitting-patches.rst · ×1
+- Driver APIs · ×1
+- Embedded · ×1
+- Everything else · ×1
+- Fault injection · ×1
+- Feature status on all architectures · ×1
+- Filesystem Hierarchy Standard · ×1
+- Firmware · ×1
+- Firmware and Devicetree · ×1
+- Free Software Magazine · ×1
+- Free and open-source software portal · ×1
+- Full Circle · ×1
+- GNU/Linux naming controversy · ×1
+- Gaming · ×1
+- General comparison · ×1
+- General guides to kernel administration · ×1
+- Gitiles · ×1
+- H. Peter Anvin · ×1
+- Hacking guide · ×1
+- Hardware vulnerabilities · ×1
+- How CPU topology info is exported via sysfs · ×1
+- IANA · ×1
+- Internet · ×1
+- Kernel oops · ×1
+- LWN.net · ×1
+- Licensing rules · ×1
+- Lightweight · ×1
+- Linus's law · ×1
+- Linux · ×1
+- Linux ABI description · ×1
+- Linux Counter · ×1
+- Linux Device List · ×1
+- Linux Documentation Project · ×1
+- Linux Format · ×1
+- Linux Foundation · ×1
+- Linux Gazette · ×1
+- Linux Journal · ×1
+- Linux Magazine · ×1
+- Linux Mark Institute · ×1
+- Linux Outlaws · ×1
+- Linux Security Module Usage · ×1
+- Linux Standard Base · ×1
+- Linux User Group · ×1
+- Linux Voice · ×1
+- Linux allocated devices · ×1
+- Linux kernel · ×1
+- Linux kernel documentation · ×1
+- Linux kernel release 6.x <http://kernel.org/> · ×1
+- Linux malware · ×1
+- Linux portal · ×1
+- Linux portal Free and open-source software portal Category · ×1
+- Linux-libre · ×1
+- Linux.com · ×1
+- LinuxChix · ×1
+- LinuxUser · ×1
+- LinuxUser Ubuntu User · ×1
+- List of software package managers · ×1
+- Livepatching · ×1
+- Locking · ×1
+- LugRadio · ×1
+- Maintainer handbook · ×1
+- Media · ×1
+- Mobile · ×1
+- Netbook-specific comparison · ×1
+- Organizations · ×1
+- Package format · ×1
+- Package manager · ×1
+- Package manager Package format · ×1
+- Page source · ×1
+- Perf events and tool security · ×1
+- Phoronix · ×1
+- Portuguese · ×1
+- Privacy · ×1
+- Private Use Area · ×1
+- Range of use · ×1
+- Red Hat · ×1
+- Reporting issues · ×1
+- Revolution OS · ×1
+- Rules on how to access information in sysfs · ×1
+- Rust · ×1
+- SCL discussion ... · ×1
+- SCO and Linux · ×1
+- Security certifications · ×1
+- Security-focused operating system · ×1
+- Several namespace registries for the Linux Standard Base · ×1
+- Show Source · ×1
+- Sphinx 5.3.0 · ×1
+- State/government-sponsored · ×1
+- Submitting patches · ×1
+- Subsystems · ×1
+- Tanenbaum–Torvalds debate · ×1
+- Terms · ×1
+- Testing guide · ×1
+- The Code · ×1
+- The Linux Assigned Names and Numbers Authority · ×1
+- The Linux Kernel · ×1
+- The Linux kernel user's and administrator's guide · ×1
+- The alternate device name · ×1
+- The symbolic link name · ×1
+- The “tty” name · ×1
+- Tracing · ×1
+- Tracking down and identifying problems · ×1
+- Translations · ×1
+- Tux · ×1
+- Ubuntu User · ×1
+- Unicode · ×1
+- Unsorted documentation · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- Workload analysis · ×1
+- Writing documentation · ×1
+- admin-guide · ×1
+- android · ×1
+- common · ×1
+- completed LANANA proposal · ×1
+- device nodes · ×1
+- file · ×1
+- http://lanana.org · ×1
+- https://www.pathname.com/fhs/ · ×1
+- json · ×1
+- kernel · ×1
+- more… · ×1
+- txt · ×1
+

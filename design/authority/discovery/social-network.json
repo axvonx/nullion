@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_social_networking_services",
+   "why": "Wikipedia's main list of active social networking services that have their own articles, in a table (e.g. LiveJournal, Mastodon). Dating sites are left out."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_defunct_social_networking_services",
+   "why": "Wikipedia's list of notable defunct social networking services, with a name/type/focus table (e.g. 2channel, 43 Things). Covers the 'dead' half (Friendster, Orkut, Vine\u2026). Some rows are imageboards or forums, so filter by the type column."
+  },
+  {
+   "url": "https://wikipedia.com/wiki/Category:Social_networking_services",
+   "why": "Wikipedia category for social networking services (about 117 pages, plus subcategories). Good for adding services the two lists above miss."
+  },
+  {
+   "url": "https://en.wikipedia.com/wiki/List_of_virtual_communities_with_more_than_1_million_users",
+   "why": "Table of large online communities and social networks with user counts. Partly outdated, and it includes forums and messaging apps, so it needs filtering."
+  },
+  {
+   "url": "https://www.wikidata.org/wiki/Q3220391",
+   "why": "Wikidata item for 'social networking service'. SPARQL can pull every item that is an instance of it, which gives a large list a script can read directly."
+  },
+  {
+   "url": "https://wiki.archiveteam.org/index.php/Social_network",
+   "why": "Archive Team wiki page on social networks, which links to many shut-down and at-risk social sites."
+  }
+ ]
+}

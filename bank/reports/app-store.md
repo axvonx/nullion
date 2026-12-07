@@ -175,3 +175,14 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (19): Robot App Store, Tizen Store, Mozilla Marketplace, Jolla Store, OpenStore, LG SmartWorld, OPPO App Market, vivo App Store, SlideME, Myket, Tencent MyApp, Wandoujia, Fanatical, Gamesplanet, IndieGameStand, Game Jolt, Big Fish Games, Xbox Live Arcade, DSi Shop.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/app-store.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

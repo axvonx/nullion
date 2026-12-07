@@ -4,7 +4,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 
 ## Off-by-one
 - Nintendo 64 | N64 (auto)
-- Super Nintendo Entertainment System | SNES | Super NES | Super Famicom | Super Nintendo | SFC (auto)
+- Super Nintendo Entertainment System | SNES | Super NES | Super Famicom | Super Nintendo | SFC | Super Famicom/Super NES (auto)
 - PlayStation | PS1 | PSX | Sony PlayStation | Sony PlayStation 1 (auto)
 
 ## Works on my machine
@@ -22,7 +22,7 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - WonderSwan | Bandai WonderSwan (auto)
 - Atari Jaguar | Jaguar (auto)
 - 3DO | 3DO Interactive Multiplayer | 3DO Multiplayer | 3DO Interactive
-- Neo Geo AES | Neo Geo Advanced Entertainment System
+- Neo Geo AES | Neo Geo Advanced Entertainment System | Neo Geo | SNK Neo Geo
 
 ## Race condition
 - FM Towns Marty | Marty | FM Towns (auto)
@@ -33,12 +33,16 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
 - Amiga CD32 | CD32 | Commodore CD32 (auto)
 - TurboDuo | PC Engine Duo | NEC TurboDuo (auto)
 - TurboExpress (auto)
+- R-Zone (auto)
+- Tandy Video Information System | Video Information System (auto)
+- Barcode Battler (auto)
+- PC Engine GT | PC Engine GT TurboExpress PC Engine LT (auto)
 
 ## Heisenbug
 - Bandai Playdia | Playdia (auto)
 - Pioneer LaserActive | LaserActive (auto)
 - Neo Geo CD (auto)
-- Sega Nomad | Nomad (auto)
+- Sega Nomad | Nomad | Sega Genesis Nomad | Genesis Nomad (auto)
 - Amstrad GX4000 | GX4000 (auto)
 - Gamate (auto)
 - Watara Supervision (auto)
@@ -53,7 +57,9 @@ id: video-game-console-1990s · domain: hardware-security-history · status: app
   note: Casio's 1995 Japan-only console was marketed to girls and had a built-in thermal printer that printed screenshots as stickers.
 
 ## Inbox
-- R-Zone (suggested: race)
 - Terebikko (suggested: heisenbug)
-- Tandy Video Information System | Video Information System (suggested: race)
-- View-Master Interactive Vision (suggested: heisenbug)
+- PocketStation (suggested: race)
+- Zemmix (suggested: heisenbug)
+- Children's Discovery System (suggested: heisenbug)
+- Mattel Children's Discovery System (suggested: heisenbug)
+- Palmtex Portable Videogame System (suggested: heisenbug)

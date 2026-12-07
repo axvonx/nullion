@@ -1,0 +1,333 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## system-on-chip · Name a system on a chip
+- /proc/cpuinfo file · ×1
+- 1080p · ×1
+- 3G GSM · ×1
+- 4i · ×1
+- 50g · ×1
+- 7c · ×1
+- 802.11ac · ×1
+- 802.11n · ×1
+- 910's · ×1
+- AArch64 SoC features table · ×1
+- AArch64 cpu cores information · ×1
+- APQ8009 [ 372 ] [ 366 ] · ×1
+- APQ8030AB [ 49 ] · ×1
+- APQ8064 [ 34 ] [ 37 ] · ×1
+- ARM Cortex-A8 · ×1
+- ARM S32 · ×1
+- ARM7TDMI · ×1
+- ARM926EJ · ×1
+- ARM926EJ-S · ×1
+- ARM946E-S · ×1
+- ASIC · ×1
+- ASIX Electronics · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Actions Semiconductor · ×1
+- Activity · ×1
+- Advanced Micro Devices · ×1
+- Advanced Semiconductor Engineering · ×1
+- Alchip · ×1
+- All Features · ×1
+- Allwinner Technology · ×1
+- Altera · ×1
+- Amkor Technology · ×1
+- Amlogic · ×1
+- Apple iPhone · ×1
+- Apple iPhone 3G · ×1
+- Applied Micro Circuits Corporation · ×1
+- Atheros · ×1
+- Axis Communications · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CEVA · ×1
+- CPLD · ×1
+- Cambridge Silicon Radio · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Cortex-A8 · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cypress Semiconductor · ×1
+- Danger Hiptop · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Digital signal processor · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- EGL 1.3 · ×1
+- Embedded systems · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- FPGA · ×1
+- Financial services · ×1
+- Fork 11 · ×1
+- Freescale Semiconductor · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Graphics processing unit · ×1
+- HP 49g+ · ×1
+- HP IPAQ rx1950 · ×1
+- HP Prime · ×1
+- HP iPAQ · ×1
+- Healthcare · ×1
+- Imagination Technologies · ×1
+- Infineon Technologies · ×1
+- Insights · ×1
+- Integra Technologies · ×1
+- Integrations · ×1
+- Intel Corporation · ×1
+- Issues 6 · ×1
+- JSTOR · ×1
+- Juice Box · ×1
+- LICENSE · ×1
+- LICENSE.GPLv2 · ×1
+- LICENSE.MIT · ×1
+- Lattice Semiconductor · ×1
+- Leadcore Technology · ×1
+- Learn how and when to remove this message · ×1
+- License · ×1
+- List of SoC suppliers · ×1
+- List of countries by integrated circuit exports · ×1
+- List of integrated circuit manufacturers · ×1
+- List of semiconductor companies by country · ×1
+- List of system on a chip suppliers · ×1
+- M-Labs · ×1
+- MIPS Technologies · ×1
+- MIT license · ×1
+- MSM7225AB [ 22 ] · ×1
+- MSM8210 [ 38 ] [ 39 ] · ×1
+- MSM8212 [ 38 ] [ 39 ] · ×1
+- MSM8230AB [ 49 ] · ×1
+- MSM8610 [ 38 ] [ 39 ] · ×1
+- MSM8612 [ 38 ] [ 39 ] · ×1
+- MSM8630AB [ 49 ] · ×1
+- MSM8909AA [ 45 ] · ×1
+- MSM8930AA [ 49 ] · ×1
+- MSM8930AB [ 49 ] · ×1
+- MSM8960 [ 32 ] [ 34 ] · ×1
+- MSM8960DT [ 36 ] · ×1
+- MStar Semiconductor · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Marvell Technology Group · ×1
+- Maxim Integrated Products · ×1
+- Microarchitecture · ×1
+- Microchip Technology · ×1
+- Microchip Technology [ 1 ] [ 2 ] · ×1
+- Microprocessor cores · ×1
+- Mio Moov · ×1
+- Mobile computing · ×1
+- Model Number · ×1
+- Multi-chip module · ×1
+- Multiprocessor SoC · ×1
+- NVIDIA · ×1
+- NXP Semiconductors · ×1
+- Name · ×1
+- Network on a chip · ×1
+- Nokia · ×1
+- Nonprofits · ×1
+- Nordic Semiconductor · ×1
+- Notifications · ×1
+- OMAP 1 · ×1
+- OMAP 2 · ×1
+- OMAP 3 · ×1
+- OMAP 4 · ×1
+- OMAP 5 · ×1
+- Openmoko · ×1
+- Package on a package · ×1
+- Palm Z22 · ×1
+- Partners · ×1
+- Philips Semiconductors · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Processor chronology · ×1
+- Programmable SoC · ×1
+- Pull requests · ×1
+- README · ×1
+- README.md · ×1
+- RISC-V SoC features table · ×1
+- Readme · ×1
+- Related · ×1
+- Reload · ×1
+- Renesas · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- S3C2410 [ 4 ] · ×1
+- S3C2412 [ 5 ] · ×1
+- S3C2413 [ 7 ] · ×1
+- S3C2416 [ 15 ] · ×1
+- S3C2440 [ 8 ] · ×1
+- S3C2442 [ 10 ] · ×1
+- S3C2443 [ 12 ] · ×1
+- S3C2450 [ 17 ] · ×1
+- S3C44B0 [ 2 ] · ×1
+- S3C6410 [ 19 ] · ×1
+- S5L2010 [ 3 ] · ×1
+- S5L8701 [ 11 ] · ×1
+- S5L8702 [ 14 ] · ×1
+- S5L8720 [ 18 ] · ×1
+- S5L8723 [ 23 ] · ×1
+- S5L8730 [ 21 ] · ×1
+- S5L8740 [ 25 ] · ×1
+- S5L8900 [ 13 ] · ×1
+- S5P6450 [ 22 ] · ×1
+- S5PC100 [ 24 ] · ×1
+- SA6155P [ 348 ] [ 349 ] · ×1
+- SA8195P [ 350 ] [ 351 ] · ×1
+- SM4250-AA [ 69 ] · ×1
+- SM4350-AC [ 73 ] · ×1
+- SM4450-AF [ 82 ] · ×1
+- SM6115-AC [ 126 ] · ×1
+- SM6225-AF [ 128 ] · ×1
+- SM6375-AC [ 132 ] · ×1
+- SM6435-AA [ 136 ] · ×1
+- SM6475-AB [ 130 ] · ×1
+- SM7150-AA [ 144 ] · ×1
+- SM7150-AB [ 146 ] · ×1
+- SM7150-AC [ 147 ] · ×1
+- SM7250-AA [ 151 ] · ×1
+- SM7250-AB [ 154 ] · ×1
+- SM7250-AC [ 155 ] · ×1
+- SM7325-AE [ 159 ] · ×1
+- SM7325-AF [ 162 ] · ×1
+- SM7350-AB [ 160 ] · ×1
+- SM7435-AB [ 171 ] · ×1
+- SM7450-AB [ 164 ] · ×1
+- SM7475-AB [ 167 ] · ×1
+- SM7550-AB [ 173 ] · ×1
+- SM7635-AC [ 184 ] · ×1
+- SM7675-AB [ 176 ] · ×1
+- SM7750-AB [ 181 ] · ×1
+- STMicroelectronics · ×1
+- Samsung Galaxy 3 · ×1
+- Samsung S5230 · ×1
+- Samsung i8000 Omnia II · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Semiconductor technology · ×1
+- Sharp · ×1
+- Sign up · ×1
+- Silicon Integrated Systems · ×1
+- Skip to content · ×1
+- Skyworks Solutions · ×1
+- Small and medium teams · ×1
+- SoC name · ×1
+- Star 69 · ×1
+- Startups · ×1
+- Status · ×1
+- Support Customer support · ×1
+- System in a package · ×1
+- System on a chip · ×1
+- Tags · ×1
+- Teridian Semiconductor · ×1
+- Terms · ×1
+- Texas Instruments · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Types · ×1
+- Verifone · ×1
+- View all files · ×1
+- Vimicro · ×1
+- Why GitHub · ×1
+- X105 5G · ×1
+- X24 LTE · ×1
+- X50 5G · ×1
+- X51 5G · ×1
+- X52 5G · ×1
+- X53 5G · ×1
+- X55 5G · ×1
+- X60 5G · ×1
+- X61 5G · ×1
+- X62 5G · ×1
+- X63 5G · ×1
+- X65 5G · ×1
+- X70 5G · ×1
+- X75 5G · ×1
+- X80 5G · ×1
+- X85 5G · ×1
+- Xilinx · ×1
+- Zoran Corporation · ×1
+- ac · ×1
+- acronymic · ×1
+- adding citations to reliable sources · ×1
+- arm-socs-table · ×1
+- books · ×1
+- cellular modem · ×1
+- check-features.py · ×1
+- chronology · ×1
+- controllers · ×1
+- convert-part-to-cores.py · ×1
+- cores · ×1
+- cpuinfo-data · ×1
+- data · ×1
+- decode-id-registers.py · ×1
+- design · ×1
+- generate-cpu-cores-table.py · ×1
+- generate.py · ×1
+- github · ×1
+- gitmodules · ×1
+- gpages.juszkiewicz.com.pl/arm-socs-table/arm-socs.html · ×1
+- hrw · ×1
+- iPod classic · ×1
+- iPod nano · ×1
+- iPod touch · ×1
+- iconX G310 · ×1
+- import-cpuinfo.py · ×1
+- improve this article · ×1
+- microcontrollers · ×1
+- mixed reality · ×1
+- mobile computing · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- overclocked · ×1
+- removed · ×1
+- requirements.txt · ×1
+- rv-generate.py · ×1
+- rv-import-cpuinfo.py · ×1
+- rz1717 · ×1
+- scholar · ×1
+- single-core · ×1
+- stock keeping unit · ×1
+- system name · ×1
+- system-on-a-chip · ×1
+- system-on-chips · ×1
+- systems on chips · ×1
+- tables.py · ×1
+- technology · ×1
+- templates · ×1
+- test_things.py · ×1
+- x86-16 · ×1
+

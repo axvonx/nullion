@@ -10,3 +10,68 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - policy gradient (suggested: race) — Scope explicitly excludes policy gradient as general ML method.
 - Kalman filter (suggested: heisenbug) — Scope explicitly lists Kalman filter as excluded general method.
 - trust region policy optimization (suggested: heisenbug) — General RL algorithm like policy gradient; not a game-AI technique.
+
+## 2026-12-07
+
+- Bayesian network (suggested: race) — General ML method not named as game-AI technique in scope.
+- Markov decision process (suggested: race) — General ML/RL formalism, not a game-AI technique itself.
+- particle filter (suggested: heisenbug) — General estimation method, like Kalman filter; excluded unless game source names it.
+- AlphaGo (suggested: npe) — Product/program, excluded; technique counts, not the program.
+- Blondie24 (suggested: heisenbug) — A specific checkers program, not a technique.
+- Convolutional neural network (suggested: npe) — General ML architecture, not named as game-AI technique.
+- DeepStack (suggested: leak) — Specific poker program, not a technique.
+- Façade (suggested: race) — A specific game, not a technique.
+- Intelligent agent (suggested: npe) — Generic concept, not a specific technique.
+- Libratus (suggested: heisenbug) — Specific poker program, not a technique.
+- Long short-term memory (suggested: leak) — General ML architecture, not named as game-AI technique.
+- Pathfinding (suggested: npe) — Scope excludes 'pathfinding' alone as generic word.
+- Policy gradient (suggested: leak) — Policy gradient explicitly excluded as general ML algorithm.
+- Pursuit (suggested: npe) — Disambiguation page; generic word, not a named technique.
+- Recurrent neural network (suggested: npe) — General ML architecture, not named as a game-AI technique in scope.
+- Residual neural network (suggested: race) — General ML architecture (ResNet), not a game-AI technique itself.
+- Rog-O-Matic (suggested: race) — A specific program that plays Rogue, not a technique.
+- Transformer (suggested: npe) — General ML architecture, not named as a game-AI technique in scope.
+- Neural networks (suggested: npe) — General ML method, not named as a game-AI technique in scope.
+
+## 2026-12-07
+
+- Procedural generation (suggested: npe) — Content generation, not NPC decision-making.
+- Procedural content generation (suggested: npe) — Content generation, not NPC decision-making.
+- A Control-Based Architecture for Animal Behavior (suggested: race) — Article title, not a technique name.
+- A Simple and Practical Social Dynamics System (suggested: race) — Article title, not a technique name.
+- A Simple and Robust Knowledge Representation System (suggested: race) — Article title, not a technique name.
+- A Unified Theory of Locomotion (suggested: race) — Article title, not a technique name.
+- AI-Driven Autoplay Agents for Prelaunch Game Tuning (suggested: race) — Article title describing a use, not a technique name.
+- Asynchronous / time-sliced queries (suggested: race) — Generic implementation practice, not a named technique.
+- Behavior Selection Algorithms (suggested: leak) — Generic chapter title, not a specific technique.
+- CCZero (suggested: race) — Specific program/project, not a technique.
+- Chess-Alpha-Zero | Chess-Alpha-Zero [ code ] (suggested: race) — Code repository, not a technique.
+- Choosing a Search Space Representation (suggested: race) — Chapter title, not a technique name.
+- Collision Avoidance for Pre-Planned Locomotion (suggested: race) — Chapter title, not a technique name.
+- Consensus & Coordination (suggested: race) — Generic heading, not a named technique.
+- Decorator (suggested: npe) — Behaviour tree node type or generic pattern, not a technique.
+- DeepPink | Deep Pink [ code ] (suggested: race) — X11 color name, not a game AI technique
+- Deep mind pokerbot for pokerstars and partypoker | Deep mind pokerbot for pokerstars and partypoker [ code ] (suggested: race) — A specific poker bot project, not a technique
+- DeepHoldem | DeepHoldem [ code ] (suggested: race) — A specific poker bot program, not a technique
+- DeepStack-Leduc | DeepStack-Leduc [ paper ] [ code ] (suggested: race) — A specific program variant for Leduc poker, a product not a technique
+- Dou Dizhu with Combinational Q-Learning | Dou Di Zhu with Combinational Q-Learning [ paper ] [ code ] (suggested: race) — Paper title about a specific game; not a named technique
+- DouZero (suggested: race) — A specific Dou Dizhu AI system, not a technique name
+- Flooding the Influence Map for Chase in Dishonored 2 (suggested: heisenbug) — Chapter title about one game's chase AI
+- Fork 0 (suggested: heisenbug) — Unclear fork repository name, not a technique
+- Hierarchical AI for Multiplayer Bots in Killzone 3 (suggested: race) — Chapter on a specific game's AI (Killzone 3)
+- Hierarchical Architecture for Group Navigation Behaviors (suggested: race) — Descriptive chapter title, not a technique name
+- Looking for Trouble (suggested: race) — Chapter title, not a technique name
+- Modular AI (suggested: npe) — Generic chapter title, not a specific named technique
+- Personality Reinforced Search for Mobile Strategy Games (suggested: heisenbug) — Chapter title describing a specific application
+- Reactivity and Deliberation in Decision Making Systems (suggested: race) — Descriptive chapter title, not a technique name
+- Simulating Character Knowledge Phenomena in Talk of the Town (suggested: race) — Chapter on a specific game's system
+- Simulation Principles from Dwarf Fortress (suggested: race) — Chapter about a specific game's simulation, not a technique
+- Solving Heads-up Limit Texas Hold'em (suggested: race) — Paper title about solving a game, not a technique name
+- Spatial Reasoning for Strategic Decision Making (suggested: race) — Descriptive chapter title, not a technique name
+- Squad Coordination in Days Gone (suggested: race) — Chapter about one game's squad AI
+- Tactical Pathfinding on a NavMesh (suggested: race) — Article title about applying navmesh tactically, not a technique's own name.
+- The Behavior Tree Starter Kit (suggested: race) — Article title, not a technique name; the technique is behaviour tree.
+- The Illusion of Intelligence (suggested: race) — Article title about perceived intelligence, not a technique.
+- heuristics (suggested: npe) — Generic word, not a named game-AI technique.
+- Pathfinding (suggested: off-by-one) — Scope excludes 'pathfinding' alone as a generic word.
+- xaitment (suggested: heisenbug) — A middleware product/company, not a technique name.

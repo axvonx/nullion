@@ -11,6 +11,11 @@ A live-action or animated film, TV series or miniseries, fiction or biopic, in w
 - tech-industry fiction and workplace comedy or drama: stories set around computing work or startups (Silicon Valley, The IT Crowd, Halt and Catch Fire, Mr. Robot)
 - animated computer stories: animation or anime that meets the same central-subject test (Ghost in the Shell, ReBoot, Serial Experiments Lain)
 
+## Main sources
+- Films about computing: films whose subject is computing and hacking (449 names new to the bank)
+- Films about artificial intelligence: films with AI as central subject (436 names new to the bank)
+- Television series about computing: series set inside computer-made realities (57 names new to the bank)
+
 ## In
 - Fiction and biopics where computers, hacking, AI or the tech industry or its history are the central subject.
 - AI-centred works where the AI is the subject or plot driver, not just a menace: 2001, Her, Westworld and Ex Machina are in. These may also fit a fictional-computer category, and sharing a work between the two is fine.

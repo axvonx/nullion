@@ -414,3 +414,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/network-protocol.md: 0.
 - Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:26 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Host Name Server (The IANA 'name' entry is the obsolete Host Name Server service on port 42 (IEN 116), not a name people use for a protocol, and the alias 'name' is a common English word. The Domain Name System lines are unrelated evidence. Not reliably a named protocol.))
+
+- Accepted into their suggested tiers as (auto), no source names them (16): I.430, IEEE 1394, X.21, IEEE 802.16, NCP, MPTCP, DDP, CAN, ESP, IrDA, Message Transfer Part, NNTP, Routing Information Protocol (RIP), SSDP, RLP, Time Protocol.
+- Folded into an existing answer as an alias (1): G.9960 -> G.hn.
+- Rejected to design/inbox-rejected/network-protocol.md: 0.
+- Left for you in the Inbox: 24 (24 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 10:32 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (60): CAN bus, LLDP-MED, HEMS, MPP, HAP, SNMP MUX, Rlogin, Inverse ARP, PPP Link Quality Monitoring, RMCP, Listserv Distribute Protocol (LDP), Z39.50, NARP, SNTP, IP Authentication Header, IP Encapsulating Security Payload, Ascend Tunnel Management Protocol (ATMP), Source Demand Routing Protocol (SDRP), DNSSEC, ATMP, BACP, ITOT, MAPOS, HTCPCP, iMIP, 6over4, S-HTTP, Time-Stamp Protocol, IPComp, PGM, RSVP-TE, TRIP, Mobile IP, SRTP, FLUTE, EAP-SIM, EAP-AKA, Link Management Protocol, ISATAP, Multicast Router Discovery, MOBIKE, OWAMP, CalDAV, Neighbor Discovery Protocol, MSRP, Atom Publishing Protocol, EAP-TLS, ICE, iTIP, RPC over RDMA, TURN, Mobile IPv6, DANE, DNS-Based Service Discovery (DNS-SD), Mail Transfer Protocol, Quote of the Day Protocol, Active Users Protocol, ISO Transport Protocol, Multi-LAN Address Resolution, Internet Reliable Transaction Protocol.
+- Folded into an existing answer as an alias (14): IMAP2 -> IMAP, IMAP3 -> IMAP, RIP version 2 -> RIP, IMAP4 -> IMAP, BGP-4 -> BGP, NFS version 3 -> NFS, SOCKS Protocol Version 5 -> SOCKS, HTTP/1.0 -> HTTP, HTTP/1.1 -> HTTP, RIPv2 -> RIP, IGMPv3 -> IGMP, LDAPv3 -> LDAP, TLS 1.2 -> TLS, NFSv4.1 -> NFS.
+- Rejected to design/inbox-rejected/network-protocol.md: 1242.
+- Left for you in the Inbox: 104 (92 unsure, 12 titles to name, 0 clash with a tiered name).

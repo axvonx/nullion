@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_application_virtualization_software",
+   "why": "Wikipedia comparison table of process/application VMs (JVM, CLR, Dalvik, BEAM, Parrot, Lua, CPython, Dis, Squeak, etc.); it is the best single cross-language list of named bytecode VMs, but it also includes some sandboxing and app-virtualization products, which need filtering"
+  },
+  {
+   "url": "https://research.tedneward.com/vms/index/index.html",
+   "why": "Ted Neward's maintained research index of many named virtual machines and bytecode runtimes, including obscure and academic ones"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Java_virtual_machines",
+   "why": "Wikipedia list of JVM implementations (HotSpot, OpenJ9, JRockit, Zing, JamVM, Kaffe, Microsoft JVM, etc.)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_Java_virtual_machines",
+   "why": "Comparison table of JVM implementations with creator and license, which helps cross-check the list page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/P-code",
+   "why": "Overview of p-code/bytecode machines with examples (UCSD p-System, Z-machine, Java bytecode, Lua VM, and more); only partly a list"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines",
+   "why": "Wikipedia list of JavaScript engines (V8, SpiderMonkey, JavaScriptCore, Hermes, QuickJS, etc.); only engines with a bytecode interpreter count, so it needs filtering"
+  }
+ ]
+}

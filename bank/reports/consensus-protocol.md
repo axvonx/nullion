@@ -149,3 +149,28 @@ Bit Flip:
 | links | done | 62 |
 | precision | done | 36 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:19 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): BEAT (BEAT is a real BFT storage/SMR system (Duan et al., asynchronous BFT: BEAT) but evidence is only a model's memory plus a namesake disambiguation page; BEAT is a family of asynchronous BFT protocols derived from HoneyBadgerBFT, so it is plausibly real. Judged true below.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): CheapBFT, DAG-Rider, EZBFT, HQ, MinBFT, Q/U, RBFT, Katz-Koo.
+- Folded into an existing answer as an alias (2): Nakamoto -> Nakamoto consensus, Basic Paxos -> Paxos.
+- Rejected to design/inbox-rejected/consensus-protocol.md: 14.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): BEAT (No source line, only a model-memory suggestion and a disambiguation page. I know of no consensus protocol named BEAT. There is a BEAT asynchronous BFT family (Duan et al., 2018), but it is a variant of HoneyBadgerBFT, and I can't confirm it as a distinct named protocol here. Unsure it exists, so reject. Heisenbug tier would fit if it did.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/consensus-protocol.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 12:41 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): BEAT (BEAT is a family of asynchronous BFT storage/atomic broadcast protocols (BEAT0-BEAT4); bare 'BEAT' is a vague umbrella name with only a disambiguation page and no source naming it as an entry. Covered by the numbered variants.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): BEAT0, BEAT1, BEAT2, BEAT3, BEAT4, Ben-Or Randomized Consensus, BFT-SMaRt, Feldman-Micali, King-Saia, ByzCoin, HQ Replication, Quantum Byzantine agreement, GHOST, GBCAST.
+- Folded into an existing answer as an alias (1): Pease-Shostak-Lamport -> Oral Messages.
+- Rejected to design/inbox-rejected/consensus-protocol.md: 137.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

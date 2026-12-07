@@ -1,0 +1,2044 @@
+{
+ "filesystem": {
+  "ALTERED": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ALTERED"
+   }
+  ],
+  "Allocate-on-flush": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Allocate-on-flush"
+   }
+  ],
+  "Annotate": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Annotate"
+   }
+  ],
+  "BAD": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BAD"
+   }
+  ],
+  "BlueStore/CephFS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BlueStore/CephFS"
+   }
+  ],
+  "CF card": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CF card"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CF card"
+   }
+  ],
+  "DATA": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DATA"
+   }
+  ],
+  "DCLEAR": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DCLEAR"
+   }
+  ],
+  "DFOUND": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DFOUND"
+   }
+  ],
+  "DOS 3.x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DOS 3.x"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DOS 3.x"
+   }
+  ],
+  "DSTATE": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DSTATE"
+   }
+  ],
+  "DUP": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DUP"
+   }
+  ],
+  "DUPS": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DUPS"
+   }
+  ],
+  "Download": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download"
+   }
+  ],
+  "E2FS_REV0": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E2FS_REV0"
+   }
+  ],
+  "EXT2FS_DIRSIZ": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXT2FS_DIRSIZ"
+   }
+  ],
+  "EXT2F_INCOMPAT_FTYPE": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXT2F_INCOMPAT_FTYPE"
+   }
+  ],
+  "EXT2_FIRSTINO": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXT2_FIRSTINO"
+   }
+  ],
+  "EXT2_FT_DIR": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXT2_FT_DIR"
+   }
+  ],
+  "EXT2_ROOTINO": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXT2_ROOTINO"
+   }
+  ],
+  "FAT12 / FAT16 / FAT32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FAT12 / FAT16 / FAT32"
+   }
+  ],
+  "FAT16 / FAT16B / FAT16X": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FAT16 / FAT16B / FAT16X"
+   }
+  ],
+  "FCLEAR": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FCLEAR"
+   }
+  ],
+  "FFS/FFS2": [
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FFS/FFS2"
+   }
+  ],
+  "FSCK_EXIT_CHECK_FAILED": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FSCK_EXIT_CHECK_FAILED"
+   }
+  ],
+  "FSTATE": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FSTATE"
+   }
+  ],
+  "GPL v2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL v2"
+   }
+  ],
+  "GPL v3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL v3"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "IFDIR": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IFDIR"
+   }
+  ],
+  "IFMT": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IFMT"
+   }
+  ],
+  "ISO 9660 [ 134 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO 9660 [ 134 ]"
+   }
+  ],
+  "KEEPON": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KEEPON"
+   }
+  ],
+  "Line #": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Line #"
+   }
+  ],
+  "MAXPATHLEN": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MAXPATHLEN"
+   }
+  ],
+  "MINDIRSIZE": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MINDIRSIZE"
+   }
+  ],
+  "MISRA C": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MISRA C"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MISRA C"
+   }
+  ],
+  "MapR FS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MapR FS"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MapR FS"
+   }
+  ],
+  "POHMELFS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "POHMELFS"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "POHMELFS"
+   }
+  ],
+  "Plan 9": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Plan 9"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Plan 9"
+   }
+  ],
+  "RADIX-50": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RADIX-50"
+   }
+  ],
+  "Red Hat": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Red Hat"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Red Hat"
+   }
+  ],
+  "SD card": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SD card"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SD card"
+   }
+  ],
+  "SECURITY": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SECURITY"
+   }
+  ],
+  "Software:Rubberhose": [
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software:Rubberhose"
+   }
+  ],
+  "UFS/UFS2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UFS/UFS2"
+   }
+  ],
+  "USTATE": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USTATE"
+   }
+  ],
+  "__RCSID": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__RCSID"
+   }
+  ],
+  "access control lists": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "access control lists"
+   }
+  ],
+  "adding missing items": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding missing items"
+   }
+  ],
+  "again": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "again"
+   }
+  ],
+  "allocdir": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "allocdir"
+   }
+  ],
+  "and": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "and"
+   }
+  ],
+  "bcachefs [ 44 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bcachefs [ 44 ]"
+   }
+  ],
+  "blksort": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "blksort"
+   }
+  ],
+  "block storage": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "block storage"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "block storage"
+   }
+  ],
+  "changeino": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "changeino"
+   }
+  ],
+  "chk1": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "chk1"
+   }
+  ],
+  "chk2": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "chk2"
+   }
+  ],
+  "citation needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "citation needed"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "citation needed"
+   }
+  ],
+  "ckinode": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ckinode"
+   }
+  ],
+  "compact discs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "compact discs"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "compact discs"
+   }
+  ],
+  "computer clusters": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computer clusters"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computer clusters"
+   }
+  ],
+  "cooperative cache": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cooperative cache"
+   }
+  ],
+  "cooperative storage cloud": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cooperative storage cloud"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cooperative storage cloud"
+   }
+  ],
+  "curino": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "curino"
+   }
+  ],
+  "data integrity": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data integrity"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data integrity"
+   }
+  ],
+  "dino": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dino"
+   }
+  ],
+  "direct-access storage devices": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "direct-access storage devices"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "direct-access storage devices"
+   }
+  ],
+  "direrror": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "direrror"
+   }
+  ],
+  "dirp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dirp"
+   }
+  ],
+  "distributed data store": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed data store"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed data store"
+   }
+  ],
+  "distributed file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed file system"
+   }
+  ],
+  "distributed transactions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed transactions"
+   }
+  ],
+  "dp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dp"
+   }
+  ],
+  "e2d_ino": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2d_ino"
+   }
+  ],
+  "e2d_name": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2d_name"
+   }
+  ],
+  "e2d_namlen": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2d_namlen"
+   }
+  ],
+  "e2d_reclen": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2d_reclen"
+   }
+  ],
+  "e2d_type": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2d_type"
+   }
+  ],
+  "e2di_blocks": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2di_blocks"
+   }
+  ],
+  "e2di_mode": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2di_mode"
+   }
+  ],
+  "e2di_nlink": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2di_nlink"
+   }
+  ],
+  "e2fs": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2fs"
+   }
+  ],
+  "e2fs_bsize": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2fs_bsize"
+   }
+  ],
+  "e2fs_features_incompat": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2fs_features_incompat"
+   }
+  ],
+  "e2fs_rev": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e2fs_rev"
+   }
+  ],
+  "embedded systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "embedded systems"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "embedded systems"
+   }
+  ],
+  "entrysize": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "entrysize"
+   }
+  ],
+  "erasure code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "erasure code"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "erasure code"
+   }
+  ],
+  "erasure coding": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "erasure coding"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "erasure coding"
+   }
+  ],
+  "errexit": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "errexit"
+   }
+  ],
+  "errmsg": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "errmsg"
+   }
+  ],
+  "error detection and correction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "error detection and correction"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "error detection and correction"
+   }
+  ],
+  "exit": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "exit"
+   }
+  ],
+  "exitvalues.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "exitvalues.h"
+   }
+  ],
+  "ext ext2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext ext2"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext ext2"
+   }
+  ],
+  "ext2 [ 49 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext2 [ 49 ]"
+   }
+  ],
+  "ext2fs_dinode": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext2fs_dinode"
+   }
+  ],
+  "ext2fs_direct": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext2fs_direct"
+   }
+  ],
+  "ext2fs_dirtemplate": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext2fs_dirtemplate"
+   }
+  ],
+  "ext3 [ 49 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext3 [ 49 ]"
+   }
+  ],
+  "ext4 [ 49 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ext4 [ 49 ]"
+   }
+  ],
+  "extern.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "extern.h"
+   }
+  ],
+  "fault tolerance": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fault tolerance"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fault tolerance"
+   }
+  ],
+  "fault tolerant": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fault tolerant"
+   }
+  ],
+  "file systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file systems"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file systems"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file systems"
+   }
+  ],
+  "fileerror": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fileerror"
+   }
+  ],
+  "flash memory": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "flash memory"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "flash memory"
+   }
+  ],
+  "flat file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "flat file system"
+   }
+  ],
+  "freeino": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "freeino"
+   }
+  ],
+  "fs2h16": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fs2h16"
+   }
+  ],
+  "fs2h32": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fs2h32"
+   }
+  ],
+  "fsck.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fsck.h"
+   }
+  ],
+  "fsck_ext2fs": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fsck_ext2fs"
+   }
+  ],
+  "fsutil.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fsutil.h"
+   }
+  ],
+  "getinoinfo": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getinoinfo"
+   }
+  ],
+  "getpathname": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getpathname"
+   }
+  ],
+  "ginode": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ginode"
+   }
+  ],
+  "h2fs16": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "h2fs16"
+   }
+  ],
+  "h2fs32": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "h2fs32"
+   }
+  ],
+  "high availability": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high availability"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high availability"
+   }
+  ],
+  "high-availability cluster": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-availability cluster"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-availability cluster"
+   }
+  ],
+  "high-availability clusters": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-availability clusters"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-availability clusters"
+   }
+  ],
+  "high-performance computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-performance computing"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-performance computing"
+   }
+  ],
+  "host-side wear leveling": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "host-side wear leveling"
+   }
+  ],
+  "i_blks": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i_blks"
+   }
+  ],
+  "i_dotdot": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i_dotdot"
+   }
+  ],
+  "i_isize": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i_isize"
+   }
+  ],
+  "i_number": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i_number"
+   }
+  ],
+  "i_numblks": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i_numblks"
+   }
+  ],
+  "i_parent": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i_parent"
+   }
+  ],
+  "id_dirp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "id_dirp"
+   }
+  ],
+  "id_entryno": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "id_entryno"
+   }
+  ],
+  "id_func": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "id_func"
+   }
+  ],
+  "id_number": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "id_number"
+   }
+  ],
+  "id_parent": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "id_parent"
+   }
+  ],
+  "id_type": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "id_type"
+   }
+  ],
+  "idesc": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "idesc"
+   }
+  ],
+  "information dispersal algorithms": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "information dispersal algorithms"
+   }
+  ],
+  "ino_t": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ino_t"
+   }
+  ],
+  "inodesc": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inodesc"
+   }
+  ],
+  "inodirty": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inodirty"
+   }
+  ],
+  "inoinfo": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inoinfo"
+   }
+  ],
+  "inossize": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inossize"
+   }
+  ],
+  "inot2ext2dt": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inot2ext2dt"
+   }
+  ],
+  "inp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inp"
+   }
+  ],
+  "inpend": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inpend"
+   }
+  ],
+  "inplast": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inplast"
+   }
+  ],
+  "inpp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inpp"
+   }
+  ],
+  "inpp1": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inpp1"
+   }
+  ],
+  "inpp2": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inpp2"
+   }
+  ],
+  "inpsort": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inpsort"
+   }
+  ],
+  "journaling file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "journaling file system"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "journaling file system"
+   }
+  ],
+  "leader election": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "leader election"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "leader election"
+   }
+  ],
+  "lint": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lint"
+   }
+  ],
+  "lncntp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lncntp"
+   }
+  ],
+  "log-structured file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "log-structured file system"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "log-structured file system"
+   }
+  ],
+  "makeentry": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "makeentry"
+   }
+  ],
+  "maxino": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "maxino"
+   }
+  ],
+  "memcpy": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memcpy"
+   }
+  ],
+  "memset": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memset"
+   }
+  ],
+  "namebuf": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "namebuf"
+   }
+  ],
+  "network protocols": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "network protocols"
+   }
+  ],
+  "object storage": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object storage"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object storage"
+   }
+  ],
+  "object storage device": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object storage device"
+   }
+  ],
+  "object storage devices": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object storage devices"
+   }
+  ],
+  "object store": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object store"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object store"
+   }
+  ],
+  "operating system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating system"
+   }
+  ],
+  "operating systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating systems"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating systems"
+   }
+  ],
+  "or": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "or"
+   }
+  ],
+  "parallel file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "parallel file system"
+   }
+  ],
+  "pass2": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pass2"
+   }
+  ],
+  "pass2.c": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pass2.c"
+   }
+  ],
+  "pass2check": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pass2check"
+   }
+  ],
+  "pathbuf": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pathbuf"
+   }
+  ],
+  "pfatal": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pfatal"
+   }
+  ],
+  "preen": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "preen"
+   }
+  ],
+  "printf": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "printf"
+   }
+  ],
+  "propagate": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "propagate"
+   }
+  ],
+  "proprietary software": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proprietary software"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proprietary software"
+   }
+  ],
+  "proto": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proto"
+   }
+  ],
+  "pwarn": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pwarn"
+   }
+  ],
+  "qsort": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "qsort"
+   }
+  ],
+  "record-oriented file systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "record-oriented file systems"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "record-oriented file systems"
+   }
+  ],
+  "reliable autonomic distributed object store": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reliable autonomic distributed object store"
+   }
+  ],
+  "reply": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reply"
+   }
+  ],
+  "ret": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ret"
+   }
+  ],
+  "roundup": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "roundup"
+   }
+  ],
+  "sbin": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sbin"
+   }
+  ],
+  "sblock": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sblock"
+   }
+  ],
+  "sccsid": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sccsid"
+   }
+  ],
+  "secure shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "secure shell"
+   }
+  ],
+  "size_t": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "size_t"
+   }
+  ],
+  "soft updates": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "soft updates"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "soft updates"
+   }
+  ],
+  "solid-state drive": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "solid-state drive"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "solid-state drive"
+   }
+  ],
+  "special entries": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "special entries"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "special entries"
+   }
+  ],
+  "src": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "src"
+   }
+  ],
+  "statemap": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "statemap"
+   }
+  ],
+  "stdio.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stdio.h"
+   }
+  ],
+  "stdlib.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stdlib.h"
+   }
+  ],
+  "storage area network": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "storage area network"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "storage area network"
+   }
+  ],
+  "strcmp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strcmp"
+   }
+  ],
+  "string.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "string.h"
+   }
+  ],
+  "strlcpy": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strlcpy"
+   }
+  ],
+  "strncmp": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "strncmp"
+   }
+  ],
+  "sys/cdefs.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sys/cdefs.h"
+   }
+  ],
+  "sys/param.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sys/param.h"
+   }
+  ],
+  "sys/time.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sys/time.h"
+   }
+  ],
+  "transaction logging": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "transaction logging"
+   }
+  ],
+  "typemap": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "typemap"
+   }
+  ],
+  "u_long": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "u_long"
+   }
+  ],
+  "ufs/ext2fs/ext2fs.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ufs/ext2fs/ext2fs.h"
+   }
+  ],
+  "ufs/ext2fs/ext2fs_dinode.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ufs/ext2fs/ext2fs_dinode.h"
+   }
+  ],
+  "ufs/ext2fs/ext2fs_dir.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ufs/ext2fs/ext2fs_dir.h"
+   }
+  ],
+  "ufs/ufs/dinode.h": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ufs/ufs/dinode.h"
+   }
+  ],
+  "union mount": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "union mount"
+   }
+  ],
+  "versioning file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "versioning file system"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "versioning file system"
+   }
+  ],
+  "virtual file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "virtual file system"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "virtual file system"
+   }
+  ],
+  "wear leveling": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wear leveling"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wear leveling"
+   }
+  ],
+  "write once read many": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_file_systems",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "write once read many"
+   }
+  ],
+  "xref": [
+   {
+    "source": "https://nxr.netbsd.org/history/src/sys/conf/filesystems.config",
+    "via": "authority-finds.py (filesystem.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "xref"
+   }
+  ]
+ }
+}

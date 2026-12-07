@@ -1,0 +1,809 @@
+# Missed-guess triage: hispanic-latino-computing-pioneer.md (2026-12-06)
+
+## hispanic-latino-computing-pioneer · Name a Hispanic or Latino computing pioneer
+
+- 3-2-1 Contact (×1): not an answer: A children's science TV show, not a person.
+- Aaron Aguilera (×1): not an answer: No notable computing career is recorded for this name.
+- Abel Talamantez (×1): not an answer: No notable computing career is recorded for this name.
+- Adam LaRoche (×1): not an answer: A baseball player, not a computing figure.
+- Adrian Gonzalez (×1): not an answer: A baseball player, not a computing figure.
+- Adrian Molina (×1): not an answer: A Pixar film director, not a computing pioneer.
+- Adriana Briscoe (×1): not an answer: An evolutionary biologist, not a computing figure.
+- Adriana Kugler (×1): not an answer: An economist, not a computing figure.
+- Adriana Lara (×1): not an answer: No notable computing career is recorded for this name.
+- Adrianne Leon (×1): not an answer: No notable computing career is recorded for this name.
+- Adriel Herrera (×1): not an answer: No notable computing career is recorded for this name.
+- Al Cueto (×1): not an answer: No notable computing career is recorded for this name.
+- Al Horford (×1): not an answer: A basketball player, not a computing figure.
+- Al Williamson (×1): not an answer: A comic book artist, not a computing figure.
+- Alabama Creoles (×1): not an answer: An ethnic group, not a person.
+- Albert Baez (×1): not an answer: A physicist known for X-ray work, not computing; he is Joan Baez's father.
+- Albert Pujols (×1): not an answer: A baseball player, not a computing figure.
+- Alberto Díaz Jr (×1): not an answer: No notable computing career is recorded for this name.
+- Alberto Rios (×1): not an answer: A poet, not a computing figure.
+- Alberto Ríos (×1): not an answer: A poet, not a computing figure.
+- Alberto Salazar (×1): not an answer: A marathon runner, not a computing figure.
+- Alec Lazo (×1): not an answer: No notable computing career is recorded for this name.
+- Alek Thomas (×1): not an answer: A baseball player, not a computing figure.
+- Alex Blanco (×1): not an answer: No notable computing career is recorded for this name.
+- Alex Mooney (×1): not an answer: A US politician, not a computing figure.
+- Alex Padilla (×1): not an answer: He is a US senator, not a computing figure.
+- Alex Rodriguez (×1): not an answer: He is a baseball player, not a computing figure.
+- Alexander Gelbukh (×1): **to the Inbox** as Alexander Gelbukh (race): He is a Mexican computer scientist known for natural language processing research.
+- Alfonso Soriano (×1): not an answer: He is a baseball player, not a computing figure.
+- Ali Guarneros Luna (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Alicia Fox (×1): not an answer: She is a professional wrestler, not a computing figure.
+- Allison Iraheta (×1): not an answer: She is a singer, not a computing figure.
+- Amanda Avila (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Amelia Villaseñor (×1): not an answer: I cannot identify a notable computing figure by this name.
+- America Ferrera (×1): not an answer: She is an actress, not a computing figure.
+- American Idol (×1): not an answer: It is a television show, not a person.
+- Amy Serrano (×1): not an answer: She is a singer and political figure, not a computing figure.
+- Ana K. Spalding (×1): not an answer: She is a neuroscientist, not a computing figure.
+- Ana Maria Rey (×1): not an answer: She is a physicist working on quantum physics, not a computing pioneer.
+- Analilia Mejia (×1): not an answer: She is a politician, not a computing figure.
+- Anaïs Nin (×1): not an answer: She is a writer, not a computing figure.
+- Andre Ethier (×1): not an answer: He is a baseball player, not a computing figure.
+- Andrea Salinas (×1): not an answer: She is a politician, not a computing figure.
+- Andres Guibert (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Andres Nocioni (×1): not an answer: He is a basketball player, not a computing figure.
+- Andy García (×1): not an answer: He is an actor, not a computing figure.
+- Andy LaRoche (×1): not an answer: He is a baseball player, not a computing figure.
+- Angel Taveras (×1): not an answer: He is a politician, not a computing figure.
+- Angelo Falcón (×1): not an answer: He is a political scientist and activist, not a computing figure.
+- Angie Cruz (×1): not an answer: She is a writer, not a computing figure.
+- Angie Martinez (×1): not an answer: Radio DJ and rapper, not a computing figure.
+- Anjelica Gonzalez (×1): not an answer: No known notable person in computing by this name.
+- Anthony Muñoz (×1): not an answer: Football player, not a computing figure.
+- Anthony Rendon (×1): not an answer: Baseball player, not a computing figure.
+- Anthony Reyes (×1): not an answer: Baseball player, not a computing figure.
+- Antonia Novello (×1): not an answer: Former U.S. Surgeon General, not a computing figure.
+- Antonio Delgado (×1): not an answer: New York politician, not a computing figure.
+- Antonio Prohías (×1): not an answer: Cuban cartoonist (Spy vs. Spy), not a computing figure.
+- Antonio Roybal (×1): not an answer: No known notable computing figure by this name.
+- Arnaldo Díaz Vázquez (×1): not an answer: No known notable computing figure by this name.
+- Arte Moreno (×1): not an answer: Businessman and Angels owner, not a computing figure.
+- Arturo Elizondo (×1): not an answer: Actor, not a computing figure.
+- Arturo Torres (×1): not an answer: Too generic and no known notable computing figure by this name.
+- Arturo Álvarez-Buylla (×1): not an answer: Neuroscientist, not a computing figure.
+- Ashley Massaro (×1): not an answer: Former professional wrestler, not a computing figure.
+- Asia Nitollano (×1): not an answer: No known notable computing figure by this name.
+- At the Drive-In (×1): not an answer: Rock band, not a person in computing.
+- Aundrea Fimbres (×1): not an answer: No known notable computing figure by this name.
+- Austin Wells (×1): not an answer: Baseball player, not a computing figure.
+- Baby Bash (×1): not an answer: Rapper, not a computing figure.
+- Backstreet Boys (×1): not an answer: Pop group, not a computing figure.
+- Baruj Benacerraf (×1): not an answer: Venezuelan-born immunologist and Nobel laureate in medicine, not computing.
+- Bella Thorne (×1): not an answer: Actress, not a computing figure.
+- Ben Ray Luján (×1): not an answer: U.S. senator, not a computing figure.
+- Benjamin Agosto (×1): not an answer: No known notable computing figure by this name.
+- Bernardo Ruiz (×1): not an answer: Not a notable computing figure; not a known computing pioneer.
+- Bernie Moreno (×1): not an answer: U.S. senator, not a computing figure.
+- Bill Melendez (×1): not an answer: Animator known for Peanuts specials, not computing.
+- Bill Richardson (×1): not an answer: U.S. politician, not a computing figure.
+- Biography portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Birmania Ríos (×1): not an answer: Not a known computing figure.
+- Black Eyed Peas (×1): not an answer: Music group, not a person in computing.
+- Blanca Alvarado (×1): not an answer: Not a known computing figure.
+- Bo Bichette (×1): not an answer: Baseball player, not computing.
+- Bob Menendez (×1): not an answer: U.S. politician, not a computing figure.
+- Bobby Chacon (×1): not an answer: Boxer, not computing.
+- Brad Guzan (×1): not an answer: Soccer goalkeeper, not computing.
+- Brian Fuentes (×1): not an answer: Baseball pitcher, not computing.
+- Brian Mast (×1): not an answer: U.S. politician, not computing.
+- Brian Sandoval (×1): not an answer: U.S. politician, not computing.
+- Brook Lopez (×1): not an answer: Basketball player, not computing.
+- Bryan Llenas (×1): not an answer: Journalist, not computing.
+- Buck Martinez (×1): not an answer: Baseball figure, not computing.
+- Butch Lee (×1): not an answer: Basketball player, not computing.
+- By U.S. state (×1): not an answer: A category heading, not a person.
+- By ethnicity (×1): not an answer: A category heading, not a person.
+- Bárbara Bermudo (×1): not an answer: Not a known computing figure.
+- C.D. Chivas USA (×1): not an answer: Defunct soccer club, not a person.
+- Cain Velasquez (×1): not an answer: Mixed martial artist, not computing.
+- Cameron Díaz (×1): not an answer: Actress, not computing.
+- Camilo Mejía (×1): not an answer: Nicaraguan-American former Army soldier and war resister, not a computing figure.
+- Camilo Villegas (×1): not an answer: Colombian professional golfer.
+- Canelo Álvarez (×1): not an answer: Mexican professional boxer.
+- Cape Verdean (×1): not an answer: A demonym for people from Cape Verde, not a named person.
+- Captain Kidd (×1): not an answer: Scottish-born 17th-century pirate, not Hispanic or computing-related.
+- Carl Herrera (×1): not an answer: No known notable computing pioneer by this name.
+- Carles Torrens (×1): not an answer: No known notable computing pioneer by this name.
+- Carley Shimkus (×1): not an answer: American actress and model, not a computing pioneer.
+- Carlos Arroyo (×1): not an answer: Puerto Rican professional basketball player.
+- Carlos Beltrán (×1): not an answer: Puerto Rican professional baseball player.
+- Carlos Bustamante (×1): not an answer: No known notable computing pioneer by this name.
+- Carlos Cadena (×1): not an answer: No known notable computing pioneer by this name.
+- Carlos Castillo-Chavez (×1): not an answer: Mexican-American mathematical biologist known for epidemiological modelling, not classed as a computing pioneer.
+- Carlos Condit (×1): not an answer: American mixed martial artist.
+- Carlos Delfino (×1): not an answer: Argentine professional basketball player.
+- Carlos Delgado (×1): not an answer: Puerto Rican former professional baseball player.
+- Carlos I. Noriega (×1): not an answer: No known notable computing pioneer by this name.
+- Carlos Lozada (×1): not an answer: American journalist and book critic, not a computing pioneer.
+- Carlos Muñiz (×1): not an answer: No known notable computing pioneer by this name.
+- Carlos Ponce (×1): not an answer: Puerto Rican singer and actor.
+- Carlos Quentin (×1): not an answer: American former professional baseball player.
+- Carlos Santana (×1): not an answer: Mexican-American guitarist, not a computing pioneer.
+- Carlos Vives (×1): not an answer: Colombian singer and actor.
+- Carmelo Anthony (×1): not an answer: Puerto Rican-American former professional basketball player.
+- Catherine Espaillat (×1): not an answer: Dominican-American politician, not a computing pioneer.
+- Cecilia Alvear (×1): not an answer: Not a notable computing figure; I can't confirm a computing link.
+- Cedar Rapids (×1): not an answer: A city in Iowa, not a person.
+- Celia Cruz (×1): not an answer: A salsa singer, not a computing figure.
+- Central Asian (×1): not an answer: A demonym for a region's peoples, not a person.
+- Cesar Millan (×1): not an answer: A dog behaviourist, not a computing figure.
+- Chad Cordero (×1): not an answer: A former baseball pitcher, not a computing figure.
+- Che Guevara (×1): not an answer: A revolutionary, not a computing figure.
+- Chicago Bears (×1): not an answer: An American football team, not a person.
+- Chicago Fire (×1): not an answer: A soccer club, not a person.
+- Chingo Bling (×1): not an answer: A rapper, not a computing figure.
+- Chino Moreno (×1): not an answer: The Deftones vocalist, not a computing figure.
+- Chris Armas (×1): not an answer: A former soccer player and coach, not a computing figure.
+- Chris Montez (×1): not an answer: A pop singer, not a computing figure.
+- Chris Pérez (×1): not an answer: A musician, not a computing figure.
+- Chris Weitz (×1): not an answer: A film director, not a computing figure.
+- Christina Hernández (×1): not an answer: No notable computing figure with this name is known to me.
+- Christopher Loria (×1): not an answer: No notable computing figure with this name is known to me.
+- Chuck & Buck (×1): not an answer: A film title, not a person.
+- Chuy García (×1): not an answer: A politician, not a computing figure.
+- Clara O'Farrell (×1): not an answer: No notable computing figure with this name is known to me.
+- Claudia Benitez-Nelson (×1): not an answer: A marine geochemist, not a computing figure.
+- Cobra Starship (×1): not an answer: A band, not a person.
+- Cody Rhodes (×1): not an answer: A professional wrestler, not a computing figure.
+- Colby O'Donis (×1): not an answer: A singer, not a computing figure.
+- Colorado Rapids (×1): not an answer: A soccer club, not a person.
+- Columbus Crew (×1): not an answer: Soccer club, not a person.
+- Cork Graham (×1): not an answer: No known computing pioneer by this name.
+- Costa Rican (×1): not an answer: Nationality, not a named person.
+- Craig Saavedra (×1): not an answer: No known computing pioneer by this name.
+- Cristela Alonzo (×1): not an answer: Actress and comedian, not known for computing.
+- Cruz Martínez (×1): not an answer: No known computing pioneer by this name.
+- Cuban American (×1): not an answer: Ethnic group label, not a named person.
+- Cuban Americans (×1): not an answer: Ethnic group label, not a named person.
+- Cuban Link (×1): not an answer: Rapper, not a computing figure.
+- Cynthia Gómez (×1): not an answer: No known computing pioneer by this name.
+- Cypress Hill (×1): not an answer: Hip hop group, not a person in computing.
+- César Chávez (×1): not an answer: Labor leader and activist, not computing.
+- DJ Flex/Nigga (×1): not an answer: Joke or slur-based entry, not a person.
+- Daddy Yankee (×1): not an answer: Reggaeton musician, not computing.
+- Dallas Cowboys (×1): not an answer: Football team, not a person.
+- Damacio Page (×1): not an answer: No known computing pioneer by this name.
+- Dan Arvizu (×1): not an answer: Deftones bassist, not computing.
+- Daniel M. Romero (×1): not an answer: Not confidently identified as a Hispanic computing figure on Wikipedia.
+- Daniel Santiago (×1): not an answer: No known computing pioneer by this name.
+- Daniela Blanco (×1): not an answer: No known computing pioneer by this name.
+- Danity Kane (×1): not an answer: Pop group, not computing.
+- Danny Jimenez (×1): not an answer: No known computing pioneer by this name.
+- Danny Noriega (×1): not an answer: No known computing pioneer by this name.
+- Dany Garcia (×1): not an answer: Sports and entertainment executive, not computing.
+- Darren Soto (×1): not an answer: US politician, not computing.
+- Dave Lombardo (×1): not an answer: Slayer drummer, not a computing figure.
+- Dave Navarro (×1): not an answer: Rock guitarist, not a computing figure.
+- David Archuleta (×1): not an answer: Singer, not a computing figure.
+- David Hernandez (×1): not an answer: Too common a name to identify a notable computing pioneer.
+- David Martinez (×1): not an answer: Too common a name to identify a notable computing pioneer.
+- David Obregon (×1): not an answer: No notable computing pioneer by this name is known.
+- David Ortiz (×1): not an answer: Baseball player, not a computing figure.
+- Delia Gonzalez (×1): not an answer: No notable computing pioneer by this name is known.
+- Delia Ramirez (×1): not an answer: Politician, not a computing figure.
+- Demi Lovato (×1): not an answer: Singer and actress, not a computing figure.
+- Dennis Martínez (×1): not an answer: Baseball pitcher, not a computing figure.
+- Denver Broncos (×1): not an answer: Football team, not a person.
+- Derek Parra (×1): not an answer: Speed skater, not a computing figure.
+- Desi Arnaz (×1): not an answer: Actor and bandleader, not a computing figure.
+- Desiré Whitmore (×1): not an answer: No notable computing pioneer by this name is known.
+- Diana López (×1): not an answer: No notable computing pioneer by this name is known.
+- Diego Corrales (×1): not an answer: Boxer, not a computing figure.
+- Diego Gutierrez (×1): not an answer: No notable computing pioneer by this name is known.
+- Diego Sanchez (×1): not an answer: Mixed martial artist, not a computing figure.
+- Dog Whisperer (×1): not an answer: TV show, not a person.
+- Dolores Huerta (×1): not an answer: Labor leader, not a computing figure.
+- Dolores del Río (×1): not an answer: Actress, not a computing figure.
+- Don Omar (×1): not an answer: Reggaeton artist, not a computing figure.
+- Eagle Eye (×1): not an answer: Film title, not a person.
+- Earl Watson (×1): not an answer: Basketball player and coach, not a computing figure.
+- Eddie Guardado (×1): not an answer: Not a computing figure; known for other fields.
+- Eddie Guerrero (×1): not an answer: Professional wrestler, not a computing figure.
+- Eddie Sanchez (×1): not an answer: No known computing notability.
+- Eduardo Najera (×1): not an answer: Basketball player, not a computing figure.
+- Eduardo Sánchez (×1): not an answer: Film director (The Blair Witch Project), not computing.
+- Edward Carrere (×1): not an answer: No known computing notability.
+- Edwin Díaz (×1): not an answer: Baseball pitcher, not a computing figure.
+- Edwin Rosario (×1): not an answer: Boxer, not a computing figure.
+- Efraín Escudero (×1): not an answer: No known computing notability.
+- El Cantante (×1): not an answer: A film title, not a person.
+- El Gran Combo (×1): not an answer: Salsa band, not a computing figure.
+- El Movimiento (×1): not an answer: Not a person; a movement, not computing.
+- El Super (×1): not an answer: Not a person; a film title.
+- Elio Morillo (×1): not an answer: No known computing notability.
+- Eliseo J. Pérez-Stable (×1): not an answer: Physician and NIH director, not computing.
+- Elma González (×1): not an answer: Not confidently identified as a computing pioneer.
+- Eloy Rodriguez (×1): not an answer: Botanist and biochemist; computing link not confidently established.
+- Elsa Salazar Cade (×1): not an answer: No known computing notability.
+- Emile Kuri (×1): not an answer: No known computing notability.
+- Emily Randall (×1): not an answer: UK politician, not computing.
+- Emma Ríos (×1): not an answer: No known computing notability.
+- Enrico Ramirez-Ruiz (×1): not an answer: Astrophysicist, not a computing figure.
+- Enrique De La Cruz (×1): not an answer: No known computing notability.
+- Enrique Lomnitz (×1): not an answer: Seismologist, not computing.
+- Enrique Torres (×1): not an answer: No known computing notability.
+- Eric Chavez (×1): not an answer: Known as an MLB baseball player, not a computing figure.
+- Erika Camacho (×1): not an answer: No known notable computing pioneer by this name.
+- Erneido Oliva (×1): not an answer: Not known for computing; unsure of any computing notability.
+- Esteban Arias (×1): not an answer: No known notable computing pioneer by this name.
+- Esteban Batista (×1): not an answer: Not known for computing; unsure of any computing notability.
+- Eugene Cota-Robles (×1): not an answer: Possibly a computer scientist, but not confident enough to verify notability or Wikipedia classification.
+- Eugene Nelson (×1): not an answer: No known Hispanic or Latino computing pioneer by this name.
+- Eva Aridjis (×1): not an answer: Known as a writer and filmmaker, not computing.
+- Evan Longoria (×1): not an answer: Known as an MLB baseball player, not computing.
+- Eve Torres (×1): not an answer: Known as a wrestler, not computing.
+- F. J. Duarte (×1): not an answer: No known notable computing pioneer by this name.
+- Fabricio Oberto (×1): not an answer: Known as a basketball player, not computing.
+- Fanya Montalvo (×1): not an answer: Not known for computing.
+- Felipe Alfau (×1): not an answer: Known as a novelist, not computing.
+- Felipe López (×1): not an answer: Too common a name with no identifiable computing pioneer.
+- Fernanda Coppel (×1): not an answer: No known notable computing pioneer by this name.
+- Fernando Caldeiro (×1): not an answer: No known notable computing pioneer by this name.
+- Fernando Vargas (×1): not an answer: Known as a boxer, not computing.
+- Fernando Viña (×1): not an answer: Known as a baseball player, not computing.
+- Film Roman (×1): not an answer: An animation studio, not a person.
+- Formula One (×1): not an answer: A motorsport championship, not a person.
+- Fox Features (×1): not an answer: A comics publisher, not a person.
+- Frances Garcia (×1): not an answer: No known notable computing pioneer by this name.
+- Francis Suarez (×1): not an answer: Known as a politician (Miami mayor), not computing.
+- Francisco Gomez (×1): not an answer: Too common a name with no identifiable computing pioneer.
+- Francisco J. Ayala (×1): not an answer: Known as an evolutionary biologist and philosopher, not a computing figure.
+- Frank Arellanes (×1): not an answer: Not a recognised computing pioneer.
+- Frank J. Duarte (×1): not an answer: Not a recognised computing pioneer.
+- Frank Shamrock (×1): not an answer: Mixed martial artist, not a computing figure.
+- Frankie J (×1): not an answer: Singer and actor, not a computing figure.
+- Franklin Chang-Díaz (×1): not an answer: Former NASA astronaut and plasma physicist, not known as a computing pioneer.
+- Freddy Juarez (×1): not an answer: Not a recognised computing pioneer.
+- Freddy Sanchez (×1): not an answer: Baseball player, not a computing figure.
+- Félix Rodríguez (×1): not an answer: Former CIA officer, not a computing figure.
+- Félix Trinidad (×1): not an answer: Boxer, not a computing figure.
+- Gabby Revilla (×1): not an answer: Not a recognised computing pioneer.
+- Gabe Evans (×1): not an answer: Politician and former football player, not a computing figure.
+- Gabe Saporta (×1): not an answer: Musician, not a computing figure.
+- Gabe Vasquez (×1): not an answer: Politician, not a computing figure.
+- Gabriel Ríos (×1): not an answer: Not a recognised computing pioneer.
+- Gabriela Spanic (×1): not an answer: Actress, not a computing figure.
+- Gaby Canizales (×1): not an answer: Actress and model, not a computing figure.
+- George D. Zamka (×1): not an answer: NASA astronaut, not known as a computing pioneer.
+- George Hincapie (×1): not an answer: Cyclist, not a computing figure.
+- George Lopez (×1): not an answer: Comedian and actor, not a computing figure.
+- George Muñoz (×1): not an answer: Not a recognised computing pioneer.
+- George Rabasa (×1): not an answer: Not a recognised computing pioneer.
+- Geraldo Rivera (×1): not an answer: Television journalist, not a computing figure.
+- Gil Cisneros (×1): not an answer: Politician, not a computing figure.
+- Gilbert Arenas (×1): not an answer: Basketball player, not a computing figure.
+- Gina Rodriguez (×1): not an answer: Actress, not a computing figure.
+- Gino Hernandez (×1): not an answer: No known computing notability; unsure.
+- Grace Diaz (×1): not an answer: No known computing notability; unsure.
+- Greg Casar (×1): not an answer: Politician, not a computing figure.
+- Gregory Nava (×1): not an answer: Film director, not a computing figure.
+- Guamanian Jews (×1): not an answer: A community, not a person.
+- Guantanamo Bay (×1): not an answer: A place, not a person.
+- Guillermina Lozano (×1): not an answer: No known computing notability; unsure.
+- Guillermo Diaz (×1): not an answer: Actor, not a computing figure.
+- Hall of Fame (×1): not an answer: A concept, not a person.
+- Hampton Fancher (×1): not an answer: Screenwriter, not a Hispanic computing figure.
+- Harry Gamboa Jr (×1): not an answer: Artist and actor, not a computing figure.
+- Heather Hemmens (×1): not an answer: Actress, not a computing figure.
+- Hector Guerrero (×1): not an answer: No known computing notability; unsure.
+- Hector Ruiz (×1): not an answer: Semiconductor executive rather than a computing pioneer; unsure.
+- Hector Tobar (×1): not an answer: Journalist and author, not a computing figure.
+- Henry Cuellar (×1): not an answer: Politician, not a computing figure.
+- Herculez Gomez (×1): not an answer: Soccer player, not a computing figure.
+- Hezly Rivera (×1): not an answer: No known computing notability; unsure.
+- Hilario Barrero (×1): not an answer: No known computing notability; unsure.
+- Hiram Bithorn (×1): not an answer: Baseball player, not a computing figure.
+- Hope Sandoval (×1): not an answer: Singer, not a computing figure.
+- Horacio Llamas (×1): not an answer: No known computing notability; unsure.
+- Horacio Peña (×1): not an answer: No known computing notability; unsure.
+- Horacio Ramírez (×1): not an answer: No known computing notability; unsure.
+- Howie Dorough (×1): not an answer: Backstreet Boys singer, not a computing figure.
+- Howie Morales (×1): not an answer: Not a known computing figure.
+- Hype Williams (×1): not an answer: Music video director, not Hispanic or a computing figure.
+- Héctor Camacho (×1): not an answer: Boxer, not a computing figure.
+- Héctor E. Pagán (×1): not an answer: Not a known computing figure.
+- Héctor Lavoe (×1): not an answer: Salsa singer, not a computing figure.
+- Ilia Calderón (×1): not an answer: Journalist and TV presenter, not a computing figure.
+- Ingrid Chavez (×1): not an answer: Not a known computing figure.
+- Inés Cifuentes (×1): not an answer: Not a known computing figure.
+- Irene Cara (×1): not an answer: Singer and actress, not a computing figure.
+- Isabel Garcia (×1): not an answer: Not a known computing figure.
+- Isabela Moner (×1): not an answer: Actress, not a computing figure.
+- Ivan Argüelles (×1): not an answer: Not a known computing figure.
+- Ivan Becerra (×1): not an answer: Not a known computing figure.
+- Ivonne Belén (×1): not an answer: Not a known computing figure.
+- Ivy Queen (×1): not an answer: Reggaeton singer, not a computing figure.
+- Iván Calderón (×1): not an answer: Not a known computing figure.
+- Iván Castro (×1): not an answer: Not a known computing figure.
+- Iván Rodríguez (×1): not an answer: Baseball player, not a computing figure.
+- J. D. Martinez (×1): not an answer: Baseball player, not a computing figure.
+- J. J. Barea (×1): not an answer: Basketball player, not a computing figure.
+- J. P. Losman (×1): not an answer: Football player, not a computing figure.
+- J. Robert Bren (×1): not an answer: Not a known computing figure.
+- JR Writer (×1): not an answer: Rapper, not a computing figure.
+- Jaci Velasquez (×1): not an answer: Christian music singer, not a computing figure.
+- Jaime Escalante (×1): not an answer: Known as a high school calculus teacher, not a computing pioneer.
+- Jaime de Angulo (×1): not an answer: Known as a linguist and anthropologist, not in computing.
+- Jake 2.0 (×1): not an answer: Not a real person; it is a fictional or joke answer.
+- Janu Tornell (×1): not an answer: No known computing notability.
+- Jarren Duran (×1): not an answer: Known as a baseball player, not in computing.
+- Jason Castro (×1): not an answer: Known as a musician, not a computing figure.
+- Jason Genao (×1): not an answer: No known computing notability.
+- Javier Vazquez (×1): not an answer: Known as a television personality, not in computing.
+- Jay Hernandez (×1): not an answer: Known as an actor, not in computing.
+- Jeanette Nuñez (×1): not an answer: Known as a politician, not in computing.
+- Jeannie Ortega (×1): not an answer: No known computing notability.
+- Jeff Garcia (×1): not an answer: Known as a football player, not in computing.
+- Jeff Valdez (×1): not an answer: Known as a television writer, not in computing.
+- Jenni Rivera (×1): not an answer: Known as a singer, not in computing.
+- Jennifer Holmgren (×1): not an answer: No known Hispanic or Latino computing notability.
+- Jennifer Lopez (×1): not an answer: Known as an actress and singer, not in computing.
+- Jennifer Peña (×1): not an answer: No known computing notability.
+- Jenée LaMarque (×1): not an answer: No known computing notability.
+- Jesse Orosco (×1): not an answer: Known as a baseball pitcher, not in computing.
+- Jessica Hernandez (×1): not an answer: No known computing notability.
+- Jessie Camacho (×1): not an answer: No known computing notability.
+- Jessy Terrero (×1): not an answer: No known computing notability.
+- Jesús Padilla (×1): not an answer: No known computing notability.
+- Jhonen Vasquez (×1): not an answer: Known as a comic artist and animator, not in computing.
+- Jim Jones (×1): not an answer: Not a computing figure; the name is too generic to identify a notable person.
+- Jim Plunkett (×1): not an answer: NFL quarterback, not a computing figure.
+- Jimmy Gomez (×1): not an answer: US congressman, not a computing figure.
+- Joan Baez (×1): not an answer: Folk singer and activist, not a computing figure.
+- Joaquin Castro (×1): not an answer: US congressman, not a computing figure.
+- Joe Kapp (×1): not an answer: Football player, not a computing figure.
+- Joe Menendez (×1): not an answer: No notable computing figure by this name that I can identify.
+- Joe Quesada (×1): not an answer: Comics editor at Marvel, not a computing figure.
+- Joe Vogel (×1): not an answer: No notable computing figure by this name that I can identify.
+- Joel Casamayor (×1): not an answer: Boxer, not a computing figure.
+- Joey Villasenor (×1): not an answer: No notable computing figure by this name that I can identify.
+- John A. Alonzo (×1): not an answer: Cinematographer, not a computing figure.
+- John C. Baez (×1): not an answer: Mathematical physicist, not a Hispanic or Latino computing pioneer.
+- John D. Olivas (×1): not an answer: No notable computing figure by this name that I can identify.
+- John E. Sununu (×1): not an answer: Former US senator and governor, not a Hispanic or Latino computing figure.
+- John Garcia (×1): not an answer: Too generic to identify a specific notable computing figure.
+- John J. Herrera (×1): not an answer: No notable computing figure by this name that I can identify.
+- John La Montagne (×1): not an answer: No notable computing figure by this name that I can identify.
+- John Paul (×1): not an answer: Too generic to identify a specific notable computing figure.
+- John Quiñones (×1): not an answer: Television journalist, not a computing figure.
+- John Ruiz (×1): not an answer: Boxer, not a computing figure.
+- Johnny Estrada (×1): not an answer: Baseball catcher, not a computing figure.
+- Johnny Sanchez (×1): not an answer: Too generic to identify a specific notable computing figure.
+- Johnny Tapia (×1): not an answer: Boxer, not a computing figure.
+- Jon Secada (×1): not an answer: Singer, not a computing figure.
+- Jonas Rivera (×1): not an answer: Film producer at Pixar, not a computing pioneer.
+- Jonine Figueroa (×1): not an answer: Known as an epidemiologist, not a computing figure.
+- Jordan Chiles (×1): not an answer: Known as an artistic gymnast, not a computing figure.
+- Jorge Cantú (×1): not an answer: No notable computing work I can identify for this name.
+- Jorge Flores (×1): not an answer: Too generic a name with no notable computing work I can identify.
+- Jorge García (×1): not an answer: Too generic a name with no notable computing work I can identify.
+- Jorge Gardea-Torresdey (×1): not an answer: Known as an environmental chemist, not a computing figure.
+- Jorge Nuñez (×1): not an answer: No notable computing work I can identify for this name.
+- Jorge Orta (×1): not an answer: Known as an artist, not a computing figure.
+- Jorge Ramos (×1): not an answer: Known as a journalist, not a computing figure.
+- Jose Cortez (×1): not an answer: No notable computing work I can identify for this name.
+- Jose Gomez-Marquez (×1): not an answer: Known for biomedical engineering and science education, not classed as a computing pioneer.
+- Jose Hernández (×1): not an answer: Known as a NASA astronaut and engineer, not classed as a computing pioneer.
+- Jose Reyes (×1): not an answer: Too generic a name with no notable computing work I can identify.
+- Jose Valdes (×1): not an answer: No notable computing work I can identify for this name.
+- Jose Yglesias (×1): not an answer: Known as a writer, not a computing figure.
+- Joseph M. Acaba (×1): not an answer: Known as a NASA astronaut, not classed as a computing pioneer.
+- Joseph M. Acabá (×1): not an answer: Known as a NASA astronaut, not classed as a computing pioneer.
+- Joseph Vasquez (×1): not an answer: No notable computing work I can identify for this name.
+- Joshua Gomez (×1): not an answer: No notable computing work I can identify for this name.
+- José Argüelles (×1): not an answer: Known as a writer and New Age author, not a computing figure.
+- José Bernal (×1): not an answer: No notable computing work I can identify for this name.
+- José Limón (×1): not an answer: Known as a dancer and choreographer, not a computing figure.
+- José M. Hernández (×1): not an answer: Known as a NASA astronaut and engineer, not classed as a computing pioneer.
+- José M. Portela (×1): not an answer: No notable computing work I can identify for this name.
+- José Nápoles (×1): not an answer: Known as a boxer, not a computing figure.
+- Juan C. Meza (×1): **to the Inbox** as Juan Meza (race): Computational mathematician and optimization researcher at Lawrence Berkeley Lab and UC Merced, of Hispanic descent.
+- Juan Ciscomani (×1): not an answer: Arizona politician, not a computing figure.
+- Juan Díaz (×1): not an answer: Too generic to identify a notable computing pioneer.
+- Juan G. Santiago (×1): not an answer: Mechanical engineer known for microfluidics, not a computing pioneer.
+- Juan Gonzalez (×1): not an answer: Too generic to identify a notable computing pioneer.
+- Juan González (×1): not an answer: Too generic to identify a notable computing pioneer.
+- Juan Vargas (×1): not an answer: Too generic to identify a notable computing pioneer.
+- Juanito Ibarra (×1): not an answer: No notable computing connection.
+- Judy Baca (×1): not an answer: Muralist and artist, not a computing pioneer.
+- Juelz Santana (×1): not an answer: Rapper, not a computing figure.
+- Julia Alvarez (×1): not an answer: Novelist, not a computing figure.
+- Julian Castro (×1): not an answer: Politician, not a computing figure.
+- Julie Banderas (×1): not an answer: Not a notable computing figure.
+- Julieta Venegas (×1): not an answer: Singer, not a computing figure.
+- Junot Díaz (×1): not an answer: Novelist, not a computing figure.
+- Karina Pasian (×1): not an answer: Not a notable computing figure.
+- Kat DeLuna (×1): not an answer: Singer, not a computing figure.
+- Katya Rodríguez-Vázquez (×1): not an answer: Not a notable computing figure.
+- Keith Hernandez (×1): not an answer: Baseball player, not a computing figure.
+- Kellie Ann Jurado (×1): not an answer: Not a notable computing figure.
+- Ken Salazar (×1): not an answer: Politician, not a computing figure.
+- Kentucky Derby (×1): not an answer: Horse race, not a person.
+- Kevin Alejandro (×1): not an answer: Actor, not a computing figure.
+- Kid Chocolate (×1): not an answer: Boxer, not a computing figure.
+- Kid Gavilan (×1): not an answer: Boxer, not a computing figure.
+- Kike Santander (×1): not an answer: No notable computing career is known for this name.
+- Knowshon Moreno (×1): not an answer: Professional American football running back, not a computing figure.
+- Kumbia Kings (×1): not an answer: Latin music band, not a person in computing.
+- La India (×1): not an answer: Puerto Rican singer, not a computing figure.
+- La Mafia (×1): not an answer: Latin music group, not a person in computing.
+- Lalo Guerrero (×1): not an answer: Mexican-American singer and songwriter, not a computing figure.
+- Lalo Ríos (×1): not an answer: No notable computing career is known for this name.
+- Latin America (×1): not an answer: A geographic region, not a person.
+- Laura Aguilar (×1): not an answer: American photographer, not a computing figure.
+- Lauren Sánchez (×1): not an answer: Journalist and media figure, not a computing pioneer.
+- Lazaro Borrell (×1): not an answer: No notable computing career is known for this name.
+- Lee Trevino (×1): not an answer: Professional golfer, not a computing figure.
+- Lefty Gomez (×1): not an answer: Baseball pitcher, not a computing figure.
+- Leo Joskowicz (×1): not an answer: Israeli engineer, not Hispanic or Latino.
+- Leon Ichaso (×1): not an answer: Film director, not a computing figure.
+- Leonard Garcia (×1): not an answer: No notable computing career is known for this name.
+- Linda Mendoza (×1): not an answer: No notable computing career is known for this name.
+- Linda Pauwels (×1): not an answer: Not a known Hispanic or Latino computing figure.
+- Linda Ronstadt (×1): not an answer: Singer, not a computing figure.
+- Linda Sánchez (×1): not an answer: US politician, not a computing figure.
+- Lisa Coleman (×1): not an answer: Musician, not a computing figure.
+- Lisa Loomer (×1): not an answer: Playwright and screenwriter, not a computing figure.
+- Living Dead (×1): not an answer: Not a person; a band or a joke entry.
+- Lloyd Banks (×1): not an answer: Rapper, not a computing figure.
+- Logan Allen (×1): not an answer: Baseball pitcher, not a computing figure.
+- Lola Sánchez (×1): not an answer: Spanish politician, not a computing figure.
+- Lorena Ochoa (×1): not an answer: Mexican professional golfer, not a computing figure.
+- Los Angeles (×1): not an answer: City, not a person.
+- Los Illegals (×1): not an answer: Band, not a person in computing.
+- Los Lobos (×1): not an answer: Band, not a person in computing.
+- Los Lonely Boys (×1): not an answer: Band, not a person in computing.
+- Los Super Reyes (×1): not an answer: Band, not a person in computing.
+- Lost City (×1): not an answer: Not a person; no computing link.
+- Lou Correa (×1): not an answer: US politician, not a computing figure.
+- Louis Martin-Vega (×1): not an answer: Not identifiable as a notable computing figure; unsure.
+- Luis Flores (×1): not an answer: Too common a name; no notable computing figure identified.
+- Luis Fonsi (×1): not an answer: Singer, not a computing figure.
+- Luis Miguel (×1): not an answer: Singer, not a computing figure.
+- Luis Scola (×1): not an answer: Basketball player, not a computing figure.
+- Luis Senarens (×1): not an answer: Dime-novel writer, not classified as a computing pioneer.
+- Luis Valdez (×1): not an answer: Playwright and filmmaker, not a computing figure.
+- Luny Tunes (×1): not an answer: Reggaeton production duo, not a computing figure.
+- Lupita Tovar (×1): not an answer: Actress, not a computing figure.
+- Luz Rivas (×1): not an answer: California politician, not a computing figure.
+- Lydia Morales (×1): not an answer: Not identifiable as a notable computing figure; unsure.
+- Lydia Villa-Komaroff (×1): not an answer: Molecular biologist known for biotechnology, not classed as computing.
+- Lynda Lopez (×1): not an answer: Actress, not a computing figure.
+- MC Magic (×1): not an answer: Rapper, not a computing figure.
+- Mad Magazine (×1): not an answer: Satirical magazine, not a person.
+- Magdalena Bezanilla (×1): not an answer: Not identifiable as a notable computing figure; unsure.
+- Mando Guerrero (×1): not an answer: Not a known Hispanic or Latino computing figure; the name is not associated with computing.
+- Manny Coto (×1): not an answer: Known as a television writer and producer, not a computing figure.
+- Manny Machado (×1): not an answer: Professional baseball player, not a computing figure.
+- Manny Marroquin (×1): not an answer: Known as a music mixing engineer, not a computing figure.
+- Manny Parra (×1): not an answer: Not a known computing figure.
+- Manny Ramirez (×1): not an answer: Professional baseball player, not a computing figure.
+- Manny Rodriguez (×1): not an answer: Not a known computing figure; the name is too generic to identify one.
+- Manu Ginobili (×1): not an answer: Professional basketball player, not a computing figure.
+- Manuel Gonzales (×1): not an answer: Not a known computing figure; the name is too generic to identify one.
+- Manuel Ortiz (×1): not an answer: Known as a boxer, not a computing figure.
+- Manuel Perez (×1): not an answer: Not a known computing figure; the name is too generic to identify one.
+- Marc Anthony (×1): not an answer: Known as a singer and actor, not a computing figure.
+- Marco Rubio (×1): not an answer: Known as a politician, not a computing figure.
+- Marcos Devers (×1): not an answer: Not a known computing figure.
+- Maria Elena Zavala (×1): not an answer: Not a known computing figure; unable to confirm one.
+- Maria Hinojosa (×1): not an answer: Known as a journalist, not a computing figure.
+- Maria Molina (×1): not an answer: Not a known computing figure; the name is too generic to identify one.
+- Mariah Carey (×1): not an answer: Known as a singer, not a computing figure.
+- Mario Molina (×1): not an answer: Known as a chemist who won the Nobel Prize for work on ozone depletion, not computing.
+- Mario Vazquez (×1): not an answer: Not a known computing figure.
+- Marisol Deluna (×1): not an answer: Not a known computing figure.
+- Mark Aguirre (×1): not an answer: Former professional basketball player, not a computing figure.
+- Mark López (×1): not an answer: Not a known computing figure; the name is too generic to identify one.
+- Mark Sanchez (×1): not an answer: Former professional football quarterback, not a computing figure.
+- Mark Vientos (×1): not an answer: Professional baseball player, not a computing figure.
+- Marques Houston (×1): not an answer: R&B singer, not a computing figure.
+- Mars Volta (×1): not an answer: Rock band, not a person in computing.
+- Martha M. Muñoz (×1): not an answer: No known computing notability; unsure.
+- Martin Vasquez (×1): not an answer: No known computing notability; unsure.
+- Marvin Benard (×1): not an answer: No known computing notability; unsure.
+- Max Montoya (×1): not an answer: No known computing notability; unsure.
+- Maxwell Frost (×1): not an answer: US politician, not a computing figure.
+- Mazzy Star (×1): not an answer: Band, not a person in computing.
+- Medal of Honor (×1): not an answer: Military decoration and video game, not a person.
+- Mel Martínez (×1): not an answer: Politician, not a computing figure.
+- Melania Guerra (×1): not an answer: No known computing notability; unsure.
+- Melina Perez (×1): not an answer: Not a known computing figure.
+- Melody Thornton (×1): not an answer: Singer, not a computing figure.
+- Mexican Cession (×1): not an answer: Historical territorial transfer, not a person.
+- Mexico portal (×1): not an answer: Web portal topic, not a person.
+- Mia St. John (×1): not an answer: Actress, not a computing figure.
+- Michael Arias (×1): not an answer: No known computing notability; unsure.
+- Michael Cordúa (×1): not an answer: Restaurateur, not a computing figure.
+- Michael López-Alegría (×1): not an answer: NASA astronaut, not known as a computing pioneer.
+- Michael Peraza (×1): not an answer: No known computing notability; unsure.
+- Michael Peña (×1): not an answer: Actor, not a computing figure.
+- Michael Trevino (×1): not an answer: Actor, not a computing figure.
+- Michael Young (×1): not an answer: Not a Hispanic or Latino computing figure.
+- Michele Ruiz (×1): not an answer: No known computing notability; unsure.
+- Migdia Chinea (×1): not an answer: No known computing notability; unsure.
+- Miguel Algarín (×1): not an answer: Puerto Rican poet and Nuyorican Poets Café founder, not a computing figure.
+- Miguel Arteta (×1): not an answer: Film director, not a computing figure.
+- Miguel Cotto (×1): not an answer: Boxer, not a computing figure.
+- Miguel D'Escoto (×1): not an answer: Nicaraguan priest and politician, not a computing figure.
+- Miguel Gonzalez (×1): not an answer: Too generic to identify a notable computing figure.
+- Miguel José Yacamán (×1): not an answer: Mexican-American physicist known for electron microscopy and nanoscience, not computing.
+- Miguel Martinez (×1): not an answer: Too generic to identify a notable computing figure.
+- Miguel Modestino (×1): not an answer: No known notability in computing; unsure.
+- Miguel Torres (×1): not an answer: Too generic to identify a notable computing figure.
+- Mike Elizalde (×1): not an answer: No known notability in computing; unsure.
+- Mike Fuentes (×1): not an answer: Too generic to identify a notable computing figure.
+- Mike Garcia (×1): not an answer: Too generic; known for baseball, not computing.
+- Mike Levin (×1): not an answer: US politician, not a computing figure.
+- Mike Muñoz (×1): not an answer: Too generic to identify a notable computing figure.
+- Mike Torrez (×1): not an answer: Former baseball pitcher, not a computing figure.
+- Milena Roucka (×1): not an answer: No known notability in computing; unsure.
+- Monica Reza (×1): not an answer: No known notability in computing; unsure.
+- Naima Mora (×1): not an answer: No known notability in computing; unsure.
+- Nancy Arana-Daniel (×1): not an answer: Academic in robotics and computing, but not clearly notable enough to be classed as a pioneer; unsure.
+- Nancy Lopez (×1): not an answer: Golfer, not a computing figure.
+- Narciso López (×1): not an answer: 19th-century Venezuelan-born revolutionary general, not computing.
+- Natalia Almada (×1): not an answer: Filmmaker, not a computing figure.
+- Natalie Chaidez (×1): not an answer: No known notability in computing; unsure.
+- Natalie Mejia (×1): not an answer: No known notability in computing; unsure.
+- Natalie Morales (×1): not an answer: Actress, not a computing figure.
+- Natasha Batalha (×1): not an answer: She is an astrophysicist known for NASA's Kepler mission, not a computing pioneer.
+- Nathan Diaz (×1): not an answer: He is a mixed martial artist, not a computing figure.
+- Nathan Gonzalez (×1): not an answer: No notable Hispanic or Latino computing pioneer by this name is known.
+- Native American (×1): not an answer: This is an ethnic group, not a named person.
+- Native Hawaiian (×1): not an answer: This is an ethnic group, not a named person.
+- Nativo Lopez (×1): not an answer: He was a Mexican American political activist, not a computing figure.
+- Naya Tapper (×1): not an answer: No notable Hispanic or Latino computing pioneer by this name is known.
+- Neal Jimenez (×1): not an answer: He is a screenwriter and director, not a computing figure.
+- Nellie Pou (×1): not an answer: She is an actress and media figure, not a computing pioneer.
+- Nelson Castro (×1): not an answer: He is an Argentine journalist, not a computing figure.
+- Nelson Denis (×1): not an answer: He is an author and journalist, not a computing figure.
+- New Mexican (×1): not an answer: This is a demonym, not a named person.
+- New Spain (×1): not an answer: This is a historical viceroyalty, not a person.
+- New York City (×1): not an answer: This is a city, not a person.
+- New York Jets (×1): not an answer: This is an American football team, not a person.
+- New Zealand (×1): not an answer: This is a country, not a person.
+- Nichole Cordova (×1): not an answer: No notable Hispanic or Latino computing pioneer by this name is known.
+- Nick Diaz (×1): not an answer: He is a mixed martial artist, not a computing figure.
+- Nick Fuentes (×1): not an answer: He is a political commentator, not a computing figure.
+- Nick Gomez (×1): not an answer: He is a film and television director, not a computing figure.
+- Nick Verreos (×1): not an answer: He is a television host and designer, not a computing figure.
+- Nicki Gonzales (×1): not an answer: No notable Hispanic or Latino computing pioneer by this name is known.
+- Nina Sky (×1): not an answer: This is a music duo, not a computing figure.
+- Nolan Arenado (×1): not an answer: He is a baseball player, not a computing figure.
+- Nora Volkow (×1): not an answer: She is a neuroscientist and psychiatrist, not a computing pioneer.
+- Norma García (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Norma Torres (×1): not an answer: Known as a U.S. politician, not a computing figure.
+- North African (×1): not an answer: A regional descriptor, not a named person.
+- Nuria Calvet (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Nydia Velázquez (×1): not an answer: Known as a U.S. politician, not a computing figure.
+- Ofelia Olivero (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Old Stock (×1): not an answer: A phrase, not a named person.
+- Olga Tañon (×1): not an answer: Known as a Puerto Rican singer, not a computing figure.
+- Olivia Longott (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Orlando Cepeda (×1): not an answer: Known as a baseball player, not a computing figure.
+- Orlando Perez (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Oscar Hijuelos (×1): not an answer: Known as a novelist, not a computing figure.
+- Oscar Leeser (×1): not an answer: Known as a city mayor, not a computing figure.
+- Osvaldo Gutierrez (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Oswald Mendez (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Ozzie Alfonso (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Pablo Mastroeni (×1): not an answer: Known as a soccer player and coach, not a computing figure.
+- Pancho Gonzalez (×1): not an answer: Known as a tennis player, not a computing figure.
+- Paola Villarreal (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Pat Corrales (×1): not an answer: Known as a baseball manager, not a computing figure.
+- Patricia Spanic (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Patrick Flores (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Paul Buentello (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Paul Gonzales (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Paul Lerpae (×1): not an answer: No known computing pioneer by this name; the guess is unverified.
+- Paul Weitz (×1): not an answer: American film director, not a computing figure.
+- Paula DeAnda (×1): not an answer: Singer, not a computing figure.
+- Paulie Ayala (×1): not an answer: No known notable computing figure by this name.
+- Paulina Rubio (×1): not an answer: Singer, not a computing figure.
+- Pedro N. Rivera (×1): not an answer: No known notable computing figure by this name.
+- Pedro Rodríguez (×1): not an answer: Known for motorsport, not computing; the name is too generic to be a computing pioneer.
+- Pedro Sevcec (×1): not an answer: No known notable computing figure by this name.
+- Pedro del Valle (×1): not an answer: No known notable computing figure by this name.
+- Pete Aguilar (×1): not an answer: Politician, not a computing figure.
+- Phil Roman (×1): not an answer: Animator, not a computing figure.
+- Pierce the Veil (×1): not an answer: Rock band, not a person.
+- Polish brothers (×1): not an answer: Filmmakers, not Hispanic or Latino and not computing figures.
+- Project Runaway (×1): not an answer: TV show, not a person.
+- Puerto Rican (×1): not an answer: A demonym, not a named person.
+- Puerto Rican scientists (×1): not an answer: A category, not a named person.
+- Puerto Ricans (×1): not an answer: A group of people, not a named person.
+- Puerto Rico (×1): not an answer: A place, not a person.
+- Pussycat Dolls (×1): not an answer: Pop group, not a computing figure.
+- Racial groups (×1): not an answer: A category, not a named person.
+- Rafael Alvarez (×1): not an answer: No known notable computing figure by this name.
+- Rafael Casal (×1): not an answer: Actor and writer, not a computing figure.
+- Rafael Espinal (×1): not an answer: No known notable computing figure by this name.
+- Rafael Yglesias (×1): not an answer: Novelist, not a computing figure.
+- Ralph Alvarez (×1): not an answer: No known notable computing figure by this name.
+- Ramiro Corrales (×1): not an answer: No known notable computing figure by this name.
+- Ramon Rivas (×1): not an answer: No known computing pioneer by this name.
+- Raul Allegre (×1): not an answer: No known computing pioneer by this name.
+- Raul Peimbert (×1): not an answer: Raúl Peimbert is a Mexican astronomer, not a computing figure.
+- Raul Ruiz (×1): not an answer: Raúl Ruiz was a Chilean film director, not a computing figure.
+- Ray Suarez (×1): not an answer: Ray Suarez is a journalist, not a computing figure.
+- Raymond L. Rodriguez (×1): not an answer: No known computing pioneer by this name.
+- Rebecca Lobo (×1): not an answer: Rebecca Lobo is a basketball player and broadcaster.
+- Regina Romero (×1): not an answer: Regina Romero is a politician, not a computing figure.
+- René Echevarria (×1): not an answer: René Echevarria is a television writer, not a computing figure.
+- Rey Mysterio Jr (×1): not an answer: Rey Mysterio is a professional wrestler.
+- Ricardo Arjona (×1): not an answer: Ricardo Arjona is a singer-songwriter.
+- Rich Rodriguez (×1): not an answer: Rich Rodriguez is a football coach.
+- Richard A. Tapia (×1): **to the Inbox** as Richard A. Tapia (race): Hispanic American computational mathematician at Rice University known for optimization and computing work.
+- Richard Carmona (×1): not an answer: Richard Carmona is a former US Surgeon General.
+- Richard Esteras (×1): not an answer: No known computing pioneer by this name.
+- Richard Peña (×1): not an answer: Richard Peña is a film scholar, not a computing figure.
+- Richard Serra (×1): not an answer: Richard Serra is a sculptor, not a computing figure.
+- Rick Sanchez (×1): not an answer: Rick Sanchez is a television journalist and fictional character, not a computing figure.
+- Ricky Martin (×1): not an answer: Ricky Martin is a singer.
+- Rita Hayworth (×1): not an answer: Rita Hayworth is an actress and dancer.
+- Rita Verreos (×1): not an answer: No known computing pioneer by this name.
+- Ritchie Torres (×1): not an answer: Ritchie Torres is a politician.
+- Ritchie Valens (×1): not an answer: Ritchie Valens was a rock musician.
+- Rob Menendez (×1): not an answer: Rob Menendez is a politician.
+- Robert A. Rivas (×1): not an answer: Robert Rivas is a California politician.
+- Robert Alvarez (×1): not an answer: No known computing pioneer by this name.
+- Robert Garcia (×1): not an answer: No known computing pioneer by this name.
+- Robert Guerrero (×1): not an answer: Known as a boxer, not a computing figure.
+- Robert Trujillo (×1): not an answer: Known as a Metallica bassist, not a computing figure.
+- Roberto Benabib (×1): not an answer: No known computing pioneer by this name.
+- Roberto Garza (×1): not an answer: No known computing pioneer by this name.
+- Roberto Orci (×1): not an answer: Known as a screenwriter and producer, not a computing figure.
+- Robin Lopez (×1): not an answer: Known as a basketball player, not a computing figure.
+- Rocky Juarez (×1): not an answer: No known computing pioneer by this name.
+- Rodolfo Llinas (×1): not an answer: Known as a neuroscientist, not a computing pioneer.
+- Rodolfo Llinás (×1): not an answer: Known as a neuroscientist, not a computing pioneer.
+- Rodrigo López (×1): not an answer: No known computing pioneer by this name.
+- Roger Huerta (×1): not an answer: Known as an actor, not a computing figure.
+- Romeo Ortega (×1): not an answer: No known computing pioneer by this name.
+- Rosa Rios (×1): not an answer: No known computing pioneer by this name.
+- Rose Troche (×1): not an answer: Known as a film director, not a computing figure.
+- Rowdy Tellez (×1): not an answer: Known as a baseball player, not a computing figure.
+- Ruben Gallego (×1): not an answer: Known as a politician, not a computing figure.
+- Ruben Garces (×1): not an answer: No known computing pioneer by this name.
+- Ruby Lopez (×1): not an answer: No known computing pioneer by this name.
+- Rubén A. Cubero (×1): not an answer: No known computing pioneer by this name.
+- Rubén Blades (×1): not an answer: Known as a singer and actor, not a computing figure.
+- Rubén Salazar (×1): not an answer: Known as a journalist, not a computing figure.
+- Rudolfo Anaya (×1): not an answer: Known as a novelist, not a computing figure.
+- Rudy Galindo (×1): not an answer: Known as a figure skater, not a computing figure.
+- Rudy Pérez (×1): not an answer: No known computing pioneer by this name; unsure, so judged false.
+- Rudy Regalado (×1): not an answer: No known computing pioneer by this name.
+- Rudy Zamora (×1): not an answer: No known computing pioneer by this name.
+- Ryan Cabrera (×1): not an answer: Known as a singer, not a computing pioneer.
+- S. A. Martinez (×1): not an answer: No known computing pioneer by this name; unsure, so judged false.
+- Sabina Matos (×1): not an answer: No known computing pioneer by this name.
+- Saint Lucian (×1): not an answer: A nationality, not a person.
+- Sal Castro (×1): not an answer: Known as a Chicano educator and activist, not computing.
+- Salsa music (×1): not an answer: A music genre, not a person.
+- Salud Carbajal (×1): not an answer: Known as a politician, not computing.
+- Sam Liccardo (×1): not an answer: Known as a politician, not computing; not Hispanic.
+- San Agustín (×1): not an answer: A place name, not a person.
+- San Antonio (×1): not an answer: A city, not a person.
+- San Diego (×1): not an answer: A city, not a person.
+- San Luis F.C (×1): not an answer: A football club, not a person.
+- Sandra Cisneros (×1): not an answer: Known as a writer, not computing.
+- Sandy Nava (×1): not an answer: No known computing pioneer by this name.
+- Santos Laguna (×1): not an answer: A football club, not a person.
+- Sarah Stewart (×1): not an answer: No known Hispanic computing pioneer by this name.
+- Satcha Pretto (×1): not an answer: Not confidently recognised as a computing pioneer; unsure, so judged false.
+- Scarlin Hernandez (×1): not an answer: No known computing pioneer by this name.
+- Science portal (×1): not an answer: A website type, not a person.
+- Scott Gomez (×1): not an answer: Known as a football player, not computing.
+- Scott Perry (×1): not an answer: No known Hispanic computing pioneer by this name.
+- Selena Gomez (×1): not an answer: Known as an actress and singer, not computing.
+- Serena Auñón-Chancellor (×1): not an answer: She is a NASA astronaut and physician, not a computing pioneer.
+- Serena M. Auñón (×1): not an answer: She is a NASA astronaut and physician, not a computing pioneer.
+- Sergio Andrade (×1): not an answer: No notable computing career is associated with this name.
+- Sergio Aragonés (×1): not an answer: He is a cartoonist known for work on Mad magazine, not computing.
+- Sergio Mora (×1): not an answer: No notable computing career is associated with this name.
+- Sergio Troncoso (×1): not an answer: No notable computing career is associated with this name.
+- Sesame Street (×1): not an answer: It is a children's television program, not a person.
+- Seth Lugo (×1): not an answer: He is a baseball pitcher, not a computing pioneer.
+- Severo Ochoa (×1): not an answer: He was a biochemist and Nobel laureate, not a computing pioneer.
+- Shea Salinas (×1): not an answer: No notable computing career is associated with this name.
+- Sheila E (×1): not an answer: She is a musician, not a computing pioneer.
+- Sheila Lopez (×1): not an answer: No notable computing career is associated with this name.
+- Sid Monge (×1): not an answer: No notable computing career is associated with this name.
+- Sidney M. Gutierrez (×1): not an answer: He is a NASA astronaut and physicist, not a computing pioneer.
+- Sierra Leonean (×1): not an answer: It is a nationality, not a named person.
+- Silvio Horta (×1): not an answer: He is a television writer and producer, not a computing pioneer.
+- Sofia Vergara (×1): not an answer: She is an actress, not a computing pioneer.
+- Soledad O'Brien (×1): not an answer: She is a journalist, not a computing pioneer.
+- Sonny Sandoval (×1): not an answer: He is a singer, not a computing pioneer.
+- South African (×1): not an answer: It is a nationality, not a named person.
+- South Asian (×1): not an answer: It is a regional ethnic term, not a named person.
+- South Sudanese (×1): not an answer: It is a nationality, not a named person.
+- Spanish Cuban (×1): not an answer: It is an ethnic descriptor, not a named person.
+- Spy vs Spy (×1): not an answer: It is a comic strip, not a person.
+- Sri Lankan (×1): not an answer: It is a nationality, not a named person.
+- Stacy Peralta (×1): not an answer: Skateboarder and filmmaker, not a computing figure.
+- Star Trek (×1): not an answer: A TV franchise, not a person.
+- Steve Ramirez (×1): not an answer: Neuroscientist known for memory engram research, not computing.
+- Steven López (×1): not an answer: No notable computing pioneer by this name is known.
+- Stuart Gray (×1): not an answer: No notable Hispanic or Latino computing pioneer by this name is known.
+- Sun Belt (×1): not an answer: A US geographic region, not a person.
+- Susana Martinez (×1): not an answer: Politician and former New Mexico governor, not computing.
+- Sylvia Acevedo (×1): not an answer: Engineer and former Girl Scouts CEO, not clearly a computing pioneer.
+- Sylvia Garcia (×1): not an answer: Texas politician, not computing.
+- Sylvia Morales (×1): not an answer: No notable computing pioneer by this name is known.
+- Sylvia Torti (×1): not an answer: No notable computing pioneer by this name is known.
+- Syrian Jews (×1): not an answer: A religious and ethnic group, not a person.
+- Tab Ramos (×1): not an answer: Former soccer player and coach, not computing.
+- Tatyana Ali (×1): not an answer: Actress, not computing.
+- Ted Cruz (×1): not an answer: US senator, not computing.
+- Ted Williams (×1): not an answer: Baseball player, not computing.
+- Teofilo F. Gonzalez (×1): **to the Inbox** as Teófilo F. Gonzalez (race): Computer scientist known for Gonzalez's k-center clustering algorithm; Hispanic classification inferred from name, not verified.
+- Terri Doty (×1): not an answer: No notable computing pioneer by this name is known.
+- The 4400 (×1): not an answer: A TV series, not a person.
+- The Apprentice (×1): not an answer: A TV show, not a person.
+- The Bella Twins (×1): not an answer: Wrestling and reality TV personalities, not computing.
+- The Diplomats (×1): not an answer: A hip-hop group, not computing.
+- The Proposal (×1): not an answer: A film, not a person.
+- The Simpsons (×1): not an answer: A TV show, not a person.
+- Thee Midniters (×1): not an answer: A rock band, not computing.
+- Thomas Perez (×1): not an answer: US Labor Secretary, not a computing figure.
+- Tito Horford (×1): not an answer: Dominican former basketball player, not a computing figure.
+- Tito Ortiz (×1): not an answer: Mixed martial artist, not a computing figure.
+- Tito Puente (×1): not an answer: Latin jazz musician, not a computing figure.
+- Tito Santana (×1): not an answer: Professional wrestler, not a computing figure.
+- Todd Gloria (×1): not an answer: San Diego mayor, not a computing figure.
+- Todd Martinez (×1): not an answer: No known notable computing figure by this name.
+- Todd Martínez (×1): not an answer: No known notable computing figure by this name.
+- Tom Araya (×1): not an answer: Slayer bassist and vocalist, not a computing figure.
+- Tom Fears (×1): not an answer: Former NFL player and coach, not a computing figure.
+- Tom Flores (×1): not an answer: Former NFL player and coach, not a computing figure.
+- Tom Perez (×1): not an answer: US politician, former DNC chair, not a computing figure.
+- Tony Alva (×1): not an answer: Skateboarder, not a computing figure.
+- Tony Casillas (×1): not an answer: Former NFL player, not a computing figure.
+- Tony Cárdenas (×1): not an answer: US congressman, not a computing figure.
+- Tony Lema (×1): not an answer: Professional golfer, not a computing figure.
+- Tony Plana (×1): not an answer: Actor, not a computing figure.
+- Tony Romo (×1): not an answer: Former NFL quarterback and broadcaster, not a computing figure.
+- Tony Taccone (×1): not an answer: Theatre director, not a computing figure.
+- Tony Touch (×1): not an answer: DJ and producer, not a computing figure.
+- Trevor Ariza (×1): not an answer: NBA player, not a computing figure.
+- U.S. Army (×1): not an answer: A military branch, not a person.
+- Ugly Betty (×1): not an answer: A television series, not a person.
+- Union Army (×1): not an answer: A historical military force, not a person.
+- United States portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Urban Legends (×1): not an answer: It is a film, not a person.
+- V. Ashley Villar (×1): not an answer: No known notability in computing; not a recognized computing pioneer.
+- Vanessa Hudgens (×1): not an answer: She is an actress, not a computing figure.
+- Vic Fuentes (×1): not an answer: He is a musician, not a computing figure.
+- Victor Salva (×1): not an answer: He is a filmmaker, not a computing figure.
+- Vietnam War (×1): not an answer: It is a historical conflict, not a person.
+- Vikki Carr (×1): not an answer: She is a singer, not a computing figure.
+- Virgin Islander (×1): not an answer: It is a demonym, not a person.
+- Víctor Manuelle (×1): not an answer: He is a salsa singer, not a computing figure.
+- Walter Alvarez (×1): not an answer: He is a geologist, not a computing pioneer.
+- Walter C. Alvarez (×1): not an answer: He was a physician, not a computing pioneer.
+- Warner Brothers (×1): not an answer: It is a film studio, not a person.
+- Wendy & Lisa (×1): not an answer: It is a music duo, not a computing figure.
+- Wes Moore (×1): not an answer: He is a politician and author, not a computing figure.
+- Wilfred Benítez (×1): not an answer: He is a boxer, not a computing figure.
+- Wilfredo Gómez (×1): not an answer: He is a boxer, not a computing figure.
+- Willy Chirino (×1): not an answer: He is a musician, not a computing figure.
+- Wisin & Yandel (×1): not an answer: It is a reggaeton duo, not a computing figure.
+- World War II (×1): not an answer: It is a historical conflict, not a person.
+- Wálter Herrmann (×1): not an answer: No known notability in computing; not a recognized computing pioneer.
+- Ximena Cid (×1): not an answer: No known notability in computing; not a recognized computing pioneer.
+- Yadier Molina (×1): not an answer: He is a baseball player, not a computing figure.
+- Yan Bartelemí (×1): not an answer: No known notability in computing; not a recognized computing pioneer.
+- Yasmín Ríos-Solís (×1): not an answer: No known notability in computing; not a recognized computing pioneer.
+- Yo-Yo Boing! (×1): not an answer: It is a band and album, not a computing figure.
+- Yoanna House (×1): not an answer: No known computing pioneer by this name; unsure, so not a member.
+- Zeke Moreno (×1): not an answer: No known computing pioneer by this name; unsure, so not a member.
+- Ángel Méndez (×1): not an answer: No known Hispanic or Latino computing pioneer by this name; unsure, so not a member.
+- Óliver Pérez (×1): not an answer: No known Hispanic or Latino computing pioneer by this name; unsure, so not a member.
+- Óscar Torres (×1): not an answer: No known Hispanic or Latino computing pioneer by this name; unsure, so not a member.

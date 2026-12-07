@@ -1,0 +1,380 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## x86-cpu-feature-flag · Name an x86 CPU feature flag
+- 00H · ×1
+- 01H · ×1
+- 02H · ×1
+- 03H · ×1
+- 04H · ×1
+- 05H · ×1
+- 06H · ×1
+- 07H · ×1
+- 08H · ×1
+- 09H · ×1
+- 0AH · ×1
+- 0BH · ×1
+- 0CH · ×1
+- 0DH · ×1
+- 0EH · ×1
+- 0F A2 · ×1
+- 0FH · ×1
+- 0H · ×1
+- 1. The Linux/x86 Boot Protocol · ×1
+- 10. Zero Page · ×1
+- 10H · ×1
+- 11. The TLB · ×1
+- 11H · ×1
+- 12. MTRR · ×1
+- 12H · ×1
+- 13. PAT · ×1
+- 13H · ×1
+- 14H · ×1
+- 15. Control-flow Enforcement Technology · ×1
+- 15H · ×1
+- 16. x86 IOMMU Support · ×1
+- 16H · ×1
+- 17. Intel · ×1
+- 17H · ×1
+- 18. Debugging AMD Zen systems · ×1
+- 18H · ×1
+- 19. AMD Memory Encryption · ×1
+- 19H · ×1
+- 1=supervisor-state · ×1
+- 1AH · ×1
+- 1BH · ×1
+- 1CH · ×1
+- 1DH · ×1
+- 1EH · ×1
+- 1FH · ×1
+- 2. DeviceTree Booting · ×1
+- 20. AMD HSMP interface · ×1
+- 20H · ×1
+- 21H · ×1
+- 22. Intel Trust Domain Extensions · ×1
+- 22H · ×1
+- 23. Page Table Isolation · ×1
+- 23H · ×1
+- 24. Microarchitectural Data Sampling · ×1
+- 24H · ×1
+- 25. The Linux Microcode Loader · ×1
+- 25H · ×1
+- 26. TSX Async Abort · ×1
+- 27. Bus lock detection and handling · ×1
+- 28. USB Legacy support · ×1
+- 29. i386 Support · ×1
+- 29H · ×1
+- 2CH · ×1
+- 3. x86 Feature Flags · ×1
+- 30. x86_64 Support · ×1
+- 30H · ×1
+- 31. In-Field Scan · ×1
+- 32. Shared Virtual Addressing · ×1
+- 33. Software Guard eXtensions · ×1
+- 34. Feature status on x86 architecture · ×1
+- 35. x86-specific ELF Auxiliary Vectors · ×1
+- 36-bit page size extension · ×1
+- 36. Using XSTATE features in user space applications · ×1
+- 4-operand fused multiply-add instructions · ×1
+- 4. x86 Topology · ×1
+- 40000000H − 4FFFFFFFH · ×1
+- 40H · ×1
+- 41H · ×1
+- 42H · ×1
+- 43H · ×1
+- 44H · ×1
+- 45H · ×1
+- 46H · ×1
+- 47H · ×1
+- 48H · ×1
+- 49H · ×1
+- 4AH · ×1
+- 4BH · ×1
+- 4CH · ×1
+- 4DH · ×1
+- 4EH · ×1
+- 4FH · ×1
+- 5. Kernel level exception handling · ×1
+- 50H · ×1
+- 51H · ×1
+- 52H · ×1
+- 55H · ×1
+- 56H · ×1
+- 57H · ×1
+- 59H · ×1
+- 5AH · ×1
+- 5BH · ×1
+- 5CH · ×1
+- 5DH · ×1
+- 6. Kernel Stacks · ×1
+- 60H · ×1
+- 61H · ×1
+- 63H · ×1
+- 64H · ×1
+- 66H · ×1
+- 67H · ×1
+- 68H · ×1
+- 6AH · ×1
+- 6BH · ×1
+- 6CH · ×1
+- 6DH · ×1
+- 7. Kernel Entries · ×1
+- 70H · ×1
+- 71H · ×1
+- 72H · ×1
+- 76H · ×1
+- 78H · ×1
+- 79H · ×1
+- 7AH · ×1
+- 7BH · ×1
+- 7CH · ×1
+- 7DH · ×1
+- 7FH · ×1
+- 8. Early Printk · ×1
+- 80000000H · ×1
+- 80000001H · ×1
+- 80000002H · ×1
+- 80000003H · ×1
+- 80000004H · ×1
+- 80000005H · ×1
+- 80000006H · ×1
+- 80000007H · ×1
+- 80000008H · ×1
+- 80H · ×1
+- 82H · ×1
+- 83H · ×1
+- 84H · ×1
+- 85H · ×1
+- 86H · ×1
+- 87H · ×1
+- 9. ORC unwinder · ×1
+- A0H · ×1
+- AMD K5 · ×1
+- AMD K6 · ×1
+- AMD K7 · ×1
+- AMD K8 · ×1
+- ARC architecture · ×1
+- ARM Architecture · ×1
+- ARM NEON · ×1
+- ARM64 Architecture · ×1
+- About · ×1
+- Administration · ×1
+- Alabaster 0.7.16 · ×1
+- All development-process docs · ×1
+- B0H · ×1
+- B1H · ×1
+- B2H · ×1
+- B3H · ×1
+- B4H · ×1
+- B5H · ×1
+- B6H · ×1
+- BAH · ×1
+- Basic CPUID Information · ×1
+- Bit # · ×1
+- Brand Index · ×1
+- Build system · ×1
+- C0H · ×1
+- C1H · ×1
+- C2H · ×1
+- C3H · ×1
+- C4H · ×1
+- CAH · ×1
+- CPU architectures · ×1
+- CPU architectures ARC architecture · ×1
+- CPUID · ×1
+- Code of conduct · ×1
+- Core API · ×1
+- D0H · ×1
+- D1H · ×1
+- D2H · ×1
+- D6H · ×1
+- D7H · ×1
+- D8H · ×1
+- DCH · ×1
+- DDH · ×1
+- DEBSOURCES · ×1
+- DEH · ×1
+- December 2023 · ×1
+- Descriptor Value · ×1
+- Development process · ×1
+- Development tools · ×1
+- Documentation · ×1
+- Driver APIs · ×1
+- Dual processor · ×1
+- E2H · ×1
+- E3H · ×1
+- E4H · ×1
+- EAH · ×1
+- EAX Input Value · ×1
+- EBH · ×1
+- ECH · ×1
+- EL2S4 · ×1
+- Extended Function CPUID Information · ×1
+- Extended Topology Enumeration Leaf · ×1
+- F0H · ×1
+- F1H · ×1
+- FEH · ×1
+- FFH · ×1
+- Family · ×1
+- Fault injection · ×1
+- Figure 3-10 · ×1
+- Figure 3-6 · ×1
+- Figure 3-7 · ×1
+- Figure 3-7 and Table 3-10 show encodings for ECX · ×1
+- Figure 3-8 · ×1
+- Figure 3-8 and Table 3-11 show encodings for EDX · ×1
+- Figure 3-9 · ×1
+- Firmware · ×1
+- Firmware and Devicetree · ×1
+- GNU AGPLv3+ · ×1
+- Git · ×1
+- HAMMER TIME · ×1
+- HELLO KITTY · ×1
+- Hacking guide · ×1
+- Home · ×1
+- IA32_HWP_CAPABILITIES · ×1
+- IA32_HWP_REQUEST · ×1
+- IA32_HW_FEEDBACK_PTR · ×1
+- IA32_HW_FEEDBACK_THREAD_CONFIG · ×1
+- IA32_PKG_HDC_CTL · ×1
+- IA32_THREAD_FEEDBACK_CHAR · ×1
+- IA32_THREAD_STALL · ×1
+- Initial EAX Value · ×1
+- Initial EAX Value AX · ×1
+- Intel OverDrive ® Processor · ×1
+- Intel reserved · ×1
+- Key Locker Leaf · ×1
+- Licensing rules · ×1
+- Livepatching · ×1
+- Locking · ×1
+- LoongArch Architecture · ×1
+- MBE1C-PC · ×1
+- MIPS MDMX · ×1
+- MIPS SIMD · ×1
+- MIPS-specific Documentation · ×1
+- MONITOR/MWAIT Leaf · ×1
+- MONOCUB · ×1
+- Maintainer handbook · ×1
+- Model · ×1
+- Nios II Specific Documentation · ×1
+- No longer updated · ×1
+- No longer updated → use Intel documentation · ×1
+- Op/En · ×1
+- Opcode · ×1
+- OpenRISC Architecture · ×1
+- Original OEM Processor · ×1
+- PA-RISC Architecture · ×1
+- PA-RISC MAX · ×1
+- PTS · ×1
+- Page source · ×1
+- Processor Type · ×1
+- RISC-V architecture · ×1
+- Reporting issues · ×1
+- Rust · ×1
+- SPARC VIS · ×1
+- STMicroelectronics · ×1
+- Search · ×1
+- Show Source · ×1
+- Skip Quicknav · ×1
+- Sparc Architecture · ×1
+- Sphinx 5.3.0 · ×1
+- Stats · ×1
+- Submitting patches · ×1
+- Subsystems · ×1
+- SuperH Interfaces Guide · ×1
+- Table 3-10 · ×1
+- Table 3-11 · ×1
+- Table 3-12 · ×1
+- Table 3-13 · ×1
+- Table 3-14 · ×1
+- Table 3-8 · ×1
+- Table 3-9 · ×1
+- Testing guide · ×1
+- The Debsources developers · ×1
+- The Linux Kernel · ×1
+- Thermal and Power Management Leaf · ×1
+- Tile Palette 1 Sub-leaf · ×1
+- Tracing · ×1
+- Translations · ×1
+- Type · ×1
+- UMC UMC UMC · ×1
+- Unimplemented CPUID Leaf Functions · ×1
+- Unsorted documentation · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- VCS · ×1
+- VIA C3 · ×1
+- VIA C7 · ×1
+- Writing documentation · ×1
+- Xtensa Architecture · ×1
+- ZO · ×1
+- arch · ×1
+- area · ×1
+- asm · ×1
+- assembly language · ×1
+- better source needed · ×1
+- by page · ×1
+- cache associativity · ×1
+- coherency line size · ×1
+- compare-and-swap · ×1
+- context switching · ×1
+- copyright and licenses · ×1
+- download · ×1
+- duplicates · ×1
+- dynamic binary translation · ×1
+- file content · ×1
+- in 2013 · ×1
+- in suites · ×1
+- include · ×1
+- lib- · ×1
+- lib1 · ×1
+- lib2 · ×1
+- lib3 · ×1
+- lib6 · ×1
+- liba · ×1
+- libb · ×1
+- libc · ×1
+- libd · ×1
+- libe · ×1
+- libf · ×1
+- libg · ×1
+- libh · ×1
+- libi · ×1
+- libj · ×1
+- libk · ×1
+- libl · ×1
+- libm · ×1
+- libn · ×1
+- libo · ×1
+- libp · ×1
+- libq · ×1
+- libr · ×1
+- libs · ×1
+- libt · ×1
+- libu · ×1
+- libv · ×1
+- libw · ×1
+- libx · ×1
+- liby · ×1
+- libz · ×1
+- links · ×1
+- linux · ×1
+- m68k Architecture · ×1
+- make it understandable to non-experts · ×1
+- microarchitecture · ×1
+- model-specific registers · ×1
+- parent folder · ×1
+- powerpc · ×1
+- processor supplementary instruction · ×1
+- processor topology identification · ×1
+- qa-debsources@lists.alioth.debian.org · ×1
+- s390 Architecture · ×1
+- share a physical processor · ×1
+- size · ×1
+- sources · ×1
+- trusted execution environment · ×1
+- use Intel documentation · ×1
+- view license information · ×1
+- x86 · ×1
+- x86-specific Documentation · ×1
+- x86-specific Documentation 1. The Linux/x86 Boot Protocol · ×1
+

@@ -1,0 +1,636 @@
+# Missed-guess triage: keyboard-layout.md (2026-12-07)
+
+## keyboard-layout · Name a keyboard layout
+
+- Canadian Multilingual Standard (×1): already in the bank
+- US (×1): already in the bank
+- + c → ç (×1): not an answer: A dead-key compose sequence that types a character, not a keyboard layout.
+- + vowel → vowel with grave accent (×1): not an answer: A dead-key compose sequence that types a character, not a keyboard layout.
+- /listing/extra/xkeyboard-config/ (×1): not an answer: A file path, not a keyboard layout.
+- 2-touch input (×1): **to the Inbox** (judge unsure) as 2-touch input (race): Possibly a Japanese mobile input method, but I cannot tell whether it counts as a keyboard layout.
+- 2-touch input [ ja ] (×1): **to the Inbox** (judge unsure) as 2-touch input [ ja ] (race): Possibly a Japanese mobile input method variant, but I cannot tell whether it counts as a keyboard layout.
+- ASCII keyboards (×1): not an answer: A generic category of keyboard, not a named layout.
+- AUR (×1): not an answer: The Arch User Repository, a package repository.
+- Additional Latin letters (×1): not an answer: A descriptive phrase, not a named layout.
+- Alt and Win behavior (×1): not an answer: A modifier-key behaviour setting, not a layout.
+- Alt key (×1): not an answer: A physical modifier key, not a layout.
+- Alternative keyboard layouts (×1): not an answer: A generic phrase, not a named layout.
+- Arabic Intellark (×1): **to the Inbox** (judge unsure) as Arabic Intellark (race): I do not recognise this as a named Arabic layout, so I cannot confirm it.
+- Arch Linux (×1): not an answer: A Linux distribution, not a keyboard layout.
+- Arch Linux Home (×1): not an answer: A website, not a keyboard layout.
+- Armenian Eastern (×1): **to the Inbox** as Armenian Eastern (leak): A named Armenian keyboard layout in Windows and xkeyboard-config.
+- Armenian Phonetic (×1): **to the Inbox** as Armenian Phonetic (leak): A named Armenian keyboard layout in Windows and xkeyboard-config.
+- Armenian Typewriter (×1): **to the Inbox** as Armenian Typewriter (leak): A named Armenian keyboard layout in Windows and xkeyboard-config.
+- Armenian Western (×1): **to the Inbox** as Armenian Western (leak): A named Armenian keyboard layout in Windows and xkeyboard-config.
+- Av Pág (×1): not an answer: A Spanish key label (Page Down), not a keyboard layout.
+- Azerbaijani Cyrillic (×1): **to the Inbox** as Azerbaijani Cyrillic (race): A named Azerbaijani Cyrillic keyboard layout in xkeyboard-config.
+- Azerbaijani Latin (×1): **to the Inbox** as Azerbaijani Latin (race): A named Azerbaijani Latin keyboard layout in xkeyboard-config.
+- Battleship (×1): not an answer: A board game, not a keyboard layout.
+- Big list of various layouts (×1): not an answer: Page text describing a list, not a layout.
+- British and American (×1): not an answer: A descriptive phrase, not a named layout.
+- Caps Lock behavior (×1): not an answer: A key behaviour setting, not a layout.
+- Central Atlas Tamazight (×1): **to the Inbox** as Central Atlas Tamazight (race): A Tamazight (Berber) keyboard layout for Central Atlas Tamazight is shipped in OS keyboard layout sets.
+- Cherokee Phonetic (×1): **to the Inbox** as Cherokee Phonetic (race): Windows ships a Cherokee Phonetic keyboard layout alongside Cherokee Nation.
+- Chorded keyboards (×1): not an answer: A category of input device, not a named keyboard layout.
+- Classical Latin alphabet (×1): not an answer: A writing system, not a named keyboard layout.
+- Compatibility options (×1): not an answer: A generic settings label, not a keyboard layout.
+- Consumer Health Privacy (×1): not an answer: Unrelated page text or a legal topic, not a keyboard layout.
+- Ctrl position (×1): not an answer: A key placement property, not a named keyboard layout.
+- Currency signs (×1): not an answer: Characters, not a keyboard layout.
+- Current standards (×1): not an answer: A vague phrase, not a named keyboard layout.
+- Czech Programmers (×1): **to the Inbox** as Czech Programmers (race): The Czech programmer's keyboard layout is a real named variant in Windows and Linux.
+- DESCRIPTION (×1): not an answer: Page heading text, not a keyboard layout.
+- DIN 91379 (×1): **to the Inbox** as DIN 91379 (race): DIN 91379 is a German standard that defines a Latin keyboard layout.
+- Diacritics Palaeography (×1): not an answer: An academic field, not a keyboard layout.
+- Divehi Typewriter (×1): **to the Inbox** as Divehi Typewriter (race): Windows ships a Divehi Typewriter keyboard layout for the Maldivian script.
+- Download (×1): not an answer: A generic action word, not a keyboard layout.
+- Download Microsoft Keyboard Layout Creator (×1): not an answer: A download link for a tool, not a keyboard layout.
+- Ergonomic keyboard (×1): not an answer: A keyboard category, not a named layout.
+- Esperanto letters with superscripts (×1): not an answer: A description, not a named keyboard layout.
+- FILES (×1): not an answer: Page menu text, not a keyboard layout.
+- Finnish with Sami (×1): **to the Inbox** as Finnish with Sami (race): Windows ships a Finnish with Sami keyboard layout.
+- For mobile devices (×1): not an answer: A device context, not a keyboard layout.
+- Forums (×1): not an answer: Website page text, not a keyboard layout.
+- Function keys (×1): not an answer: Keys on a keyboard, not a layout.
+- GNU/Linux (×1): not an answer: An operating system, not a keyboard layout.
+- GPL-3.0 (×1): not an answer: A software license, not a keyboard layout.
+- GitLab (×1): not an answer: A code-hosting platform, not a keyboard layout.
+- Hindi Traditional (×1): **to the Inbox** as Hindi Traditional (race): A Hindi keyboard layout offered by Windows.
+- Historical standards (×1): not an answer: A generic phrase, not a named layout.
+- History Spread Romanization Roman numerals Ligatures (×1): not an answer: Page text or a jumble of terms, not a layout.
+- Home (×1): not an answer: The Home key or home row, not a layout.
+- Hungarian 101-key (×1): **to the Inbox** as Hungarian 101-key (race): A Hungarian keyboard layout variant offered by Windows.
+- IBM Enhanced Keyboard (×1): not an answer: A keyboard model, which the prompt excludes.
+- IBM Model M (×1): not an answer: A keyboard model, which the prompt excludes.
+- IBM PS/2 (×1): not an answer: A computer line, not a keyboard layout.
+- IBM Personal Computer (×1): not an answer: A computer, not a keyboard layout.
+- ISO 8859-1 (×1): not an answer: A character encoding standard (Latin-1), not a layout.
+- ISO 9995 (×1): not an answer: The standard governing keyboard layouts, not a layout itself.
+- ISO basic Latin alphabet (×1): not an answer: A character set, not a keyboard layout.
+- ISO/IEC 646 (×1): not an answer: A character set standard, not a layout.
+- ISO/IEC 8859 (×1): not an answer: A family of character encoding standards, not a layout.
+- ISO/IEC 9995 (×1): not an answer: The standard governing keyboard layouts, not a layout itself.
+- ISO/IEC 9995-7 (×1): **to the Inbox** (judge unsure) as ISO/IEC 9995-7 (race): A part of the ISO 9995 keyboard standard; unclear whether it names a specific layout.
+- International Phonetic Alphabet (×1): not an answer: A phonetic notation system, not a keyboard layout.
+- Internet Letter Layout DB (×1): **to the Inbox** (judge unsure) as Internet Letter Layout DB (heisenbug): Unrecognised name; may be a layout database rather than a layout.
+- Introduction to keyboards (×1): not an answer: Page title or text, not a layout.
+- Japanese keyboard options (×1): not an answer: A generic phrase, not a named layout.
+- Key sequence to kill the X server (×1): not an answer: A key combination, not a layout.
+- Key to choose the 2nd level (×1): not an answer: A modifier description, not a layout.
+- Key to choose the 3rd level (×1): not an answer: A modifier description, not a layout.
+- Key to choose the 5th level (×1): not an answer: A modifier description, not a layout.
+- Keyboard layouts (×1): not an answer: Generic category heading, not a specific layout.
+- Keyboard layouts category (×1): not an answer: Wiki category page text, not a layout.
+- Korean Hangul/Hanja keys (×1): not an answer: Describes keys on a keyboard, not a named layout.
+- Kʼ ĸ (×1): not an answer: Stray characters, not a keyboard layout.
+- LAYOUTS (×1): not an answer: Page heading text, not a layout.
+- Last updated on 2026-09-28 (×1): not an answer: Page footer text, not a layout.
+- Layout (×1): not an answer: Generic word, not a named layout.
+- Layout of numeric keypad (×1): not an answer: Descriptive phrase, not a named layout.
+- Learn how and when to remove these messages (×1): not an answer: Wiki maintenance boilerplate.
+- Learn how and when to remove this message (×1): not an answer: Wiki maintenance boilerplate.
+- Letters of the ISO basic Latin alphabet (×1): not an answer: Character set description, not a keyboard layout.
+- Letters used in mathematics (×1): not an answer: Character set description, not a keyboard layout.
+- List of Latin-script keyboard layouts (×1): not an answer: Title of a list page, not a single layout.
+- List of typographical symbols and punctuation marks (×1): not an answer: Wiki list title, not a layout.
+- Lithuanian Standard (×1): **to the Inbox** as Lithuanian Standard (race): The Lithuanian national keyboard layout (LST 1582) is a documented standard layout.
+- MODELS (×1): not an answer: Page heading text, and models are excluded.
+- Matrix layout (×1): **to the Inbox** (judge unsure) as Matrix layout (race): Unclear whether this names a keyboard layout or refers to the key matrix hardware.
+- Microsoft Windows (×1): not an answer: Operating system, not a keyboard layout.
+- Miscellaneous options (×1): not an answer: Generic settings heading, not a layout.
+- Model (×1): not an answer: Generic word, and models are excluded.
+- Mongolian Cyrillic (×1): **to the Inbox** as Mongolian Cyrillic (race): Mongolian (Cyrillic) is a standard keyboard layout, shipped in operating systems such as Windows.
+- Most Ergonomic and efficient keyboard (×1): not an answer: Marketing-style phrase, not a named layout.
+- NAME (×1): not an answer: Page heading text, not a layout.
+- Nico Touch [ ja ] (×1): **to the Inbox** (judge unsure) as Nico Touch (heisenbug): Unfamiliar Japanese input name with a wiki language tag; cannot confirm it is a keyboard layout.
+- Non-Latin script (×1): not an answer: Writing-system category, not a layout.
+- Non-breaking space input (×1): not an answer: A character-input technique, not a keyboard layout.
+- Norwegian with Sami (×1): **to the Inbox** as Norwegian with Sami (race): A named Sami variant of the Norwegian layout, found in Windows and Linux layout lists.
+- Num Lock behavior (×1): not an answer: A key's behaviour, not a layout.
+- Numeric keypad Delete behavior (×1): not an answer: A key's behaviour, not a layout.
+- OPTIONS (×1): not an answer: Not a keyboard layout.
+- Old Solaris keycodes compatibility (×1): not an answer: A compatibility setting for keycodes, not a layout.
+- Option (×1): not an answer: Not a keyboard layout.
+- Packages (×1): not an answer: Not a keyboard layout.
+- Phonetic alphabets International Phonetic Alphabet (×1): not an answer: An alphabet, not a keyboard layout.
+- Physical keyboard layout (×1): not an answer: A generic concept, not a named layout.
+- Position of Compose key (×1): not an answer: A configuration detail, not a layout.
+- Precomposed Latin characters in Unicode (×1): not an answer: A Unicode concept, not a keyboard layout.
+- Previous Versions (×1): not an answer: Not a keyboard layout.
+- Printing Telegraph (×1): **to the Inbox** (judge unsure) as Printing Telegraph (heisenbug): I cannot identify this as a named keyboard layout.
+- Question about keyboard layouts and scancodes (×1): not an answer: A question, not a layout.
+- Re Pág (×1): not an answer: A Spanish key label (Page Down), not a layout.
+- Region-specific layouts (×1): not an answer: A generic category, not a named layout.
+- Sami Extended Finland-Sweden (×1): **to the Inbox** as Sami Extended Finland-Sweden (heisenbug): A named Windows Sami keyboard layout.
+- Sami Extended Norway (×1): **to the Inbox** as Sami Extended Norway (heisenbug): A named Windows Sami keyboard layout.
+- Security (×1): not an answer: Not a keyboard layout.
+- Sesotho sa Leboa (×1): **to the Inbox** as Sesotho sa Leboa (heisenbug): A named keyboard layout for Northern Sotho, listed in Windows.
+- Shena'Fu's touch keyboard layouts (×1): **to the Inbox** (judge unsure) as Shena'Fu's touch keyboard layouts (heisenbug): I do not recognise this name, so a reviewer should check it.
+- Some chording keyboard layouts (×1): not an answer: A generic category, not a named layout.
+- Sorbian Extended (×1): **to the Inbox** as Sorbian Extended (heisenbug): A named Windows Sorbian keyboard layout.
+- Sorbian Standard (×1): **to the Inbox** as Sorbian Standard (heisenbug): A named Windows Sorbian keyboard layout.
+- Spanish Variation (×1): **to the Inbox** as Spanish Variation (race): A named Windows keyboard layout.
+- Spelling alphabet (×1): not an answer: A phonetic alphabet, not a keyboard layout.
+- Swedish with Sami (×1): **to the Inbox** (judge unsure) as Swedish with Sami (heisenbug): Possibly a Windows Sami-related layout name, but I cannot confirm it.
+- Switching to another layout (×1): not an answer: Interface text, not a layout.
+- THE CUSTOM LAYOUT (×1): not an answer: Not a named layout; generic wording.
+- Tai Le (×1): **to the Inbox** as Tai Le (race): Windows ships a Tai Le keyboard layout for the Tai Le script.
+- Tenkeyless (×1): not an answer: A physical form factor, which is excluded.
+- Traditional Mongolian (×1): **to the Inbox** as Traditional Mongolian (race): A Windows keyboard layout for Mongolian script.
+- Try Keyboard Layouts in Browser (×1): not an answer: Page text, not a layout.
+- US English Table for IBM Arabic 238_L (×1): **to the Inbox** as US English Table for IBM Arabic 238_L (heisenbug): A named Windows keyboard layout.
+- United Kingdom Extended (×1): **to the Inbox** as United Kingdom Extended (race): A named Windows keyboard layout.
+- United States-Dvorak (×1): **to the Inbox** as United States-Dvorak (leak): The Windows name for the Dvorak layout.
+- United States-Dvorak for left hand (×1): **to the Inbox** as United States-Dvorak for left hand (heisenbug): A named Windows one-handed Dvorak layout.
+- United States-Dvorak for right hand (×1): **to the Inbox** as United States-Dvorak for right hand (heisenbug): A named Windows one-handed Dvorak layout.
+- United States-International (×1): **to the Inbox** as United States-International (race): A named Windows keyboard layout.
+- Unix (×1): not an answer: An operating system family, not a layout.
+- Use keyboard LED to indicate modifiers (×1): not an answer: Interface text, not a layout.
+- Use keyboard LED to show alternative layout (×1): not an answer: Interface text, not a layout.
+- Western Latin character sets (×1): not an answer: A character set, not a keyboard layout.
+- Wiki (×1): not an answer: A website type, not a layout.
+- X Window System (×1): not an answer: A windowing system, not a layout.
+- XKB DATA FILES LOAD PATHS (×1): not an answer: A configuration setting, not a layout.
+- XKEYBOARD-CONFIG (×1): not an answer: A data package that defines layouts, not a layout itself.
+- ^ + vowel → vowel with circumflex accent (×1): not an answer: A description of a dead-key input, not a layout.
+- a4_rfkb23 (×1): **to the Inbox** (judge unsure) as a4_rfkb23 (heisenbug): Unrecognised identifier that may be a layout code; cannot confirm.
+- a4techKB21 (×1): not an answer: A4Tech keyboard model, and keyboard models are excluded.
+- a4techKBS8 (×1): not an answer: A4Tech keyboard model, and keyboard models are excluded.
+- acer_c300 (×1): not an answer: Acer Chromebook C300 is a laptop model, not a layout.
+- acer_ferrari4k (×1): not an answer: Acer Ferrari 4000 is a laptop model, not a layout.
+- acer_laptop (×1): not an answer: A generic laptop reference, not a keyboard layout.
+- acute accent (×1): not an answer: A diacritic mark, not a keyboard layout.
+- acute accents (×1): not an answer: A diacritic mark, not a keyboard layout.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance page text, not a keyboard layout.
+- ady (×1): **to the Inbox** (judge unsure) as ady (heisenbug): Not a layout I recognise; it is a short fragment that needs reviewer checking.
+- alternate action (×1): not an answer: A generic phrase, not a keyboard layout.
+- altwin:alt_super_win (×1): not an answer: An XKB option for swapping Alt and Super keys, not a layout.
+- altwin:alt_win (×1): not an answer: An XKB option for Alt and Win key behaviour, not a layout.
+- altwin:ctrl_alt_win (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:ctrl_rwin (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:ctrl_win (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:hyper_win (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:left_meta_win (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:menu (×1): not an answer: An XKB option for the Menu key, not a layout.
+- altwin:menu_win (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:meta_alt (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:meta_win (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:prtsc_rwin (×1): not an answer: An XKB option for modifier key placement, not a layout.
+- altwin:swap_alt_win (×1): not an answer: An XKB option for swapping Alt and Win keys, not a layout.
+- altwin:swap_lalt_lwin (×1): not an answer: An XKB option for swapping left Alt and left Win keys, not a layout.
+- altwin:swap_ralt_rwin (×1): not an answer: An XKB option for swapping right Alt and right Win keys, not a layout.
+- apostrophe (×1): not an answer: A punctuation mark, not a keyboard layout.
+- apple:alupckeys (×1): not an answer: An XKB option that remaps keys on an Apple keyboard, not a layout in itself.
+- apple:jp_oadg109a (×1): **to the Inbox** as OADG 109A (Japanese) (heisenbug): The OADG 109A is a standard Japanese keyboard layout, listed as an Apple variant in xkeyboard-config.
+- apple:jp_pc106 (×1): **to the Inbox** as PC 106 (Japanese) (race): The PC 106 is the standard Japanese (JIS) keyboard layout, listed as an Apple variant in xkeyboard-config.
+- applealu_ansi (×1): **to the Inbox** as Apple Aluminium ANSI (heisenbug): An ANSI physical layout variant for Apple's aluminium keyboard in xkeyboard-config.
+- applealu_iso (×1): **to the Inbox** as Apple Aluminium ISO (heisenbug): An ISO physical layout variant for Apple's aluminium keyboard in xkeyboard-config.
+- applealu_jis (×1): **to the Inbox** as Apple Aluminium JIS (heisenbug): A JIS physical layout variant for Apple's aluminium keyboard in xkeyboard-config.
+- archmanweb (×1): not an answer: The Arch Linux man-pages website, not a keyboard layout.
+- asus_laptop (×1): not an answer: A laptop keyboard model or driver name, which the prompt excludes.
+- autocorrection (×1): not an answer: A word for a text feature, not a keyboard layout.
+- azonaRF2300 (×1): not an answer: A keyboard model, which the prompt excludes.
+- backslash (×1): not an answer: A key or character, not a keyboard layout.
+- backtick (×1): not an answer: A key or character, not a keyboard layout.
+- below (×1): not an answer: An ordinary word, not a keyboard layout.
+- benqx730 (×1): not an answer: A BenQ keyboard model, which the prompt excludes.
+- benqx800 (×1): not an answer: A BenQ keyboard model, which the prompt excludes.
+- better source needed (×1): not an answer: Page text, not a keyboard layout.
+- blackberry-key2 (×1): not an answer: A BlackBerry Key2 phone keyboard model, which the prompt excludes.
+- books (×1): not an answer: An ordinary word, not a keyboard layout.
+- braces (×1): not an answer: A bracket character, not a keyboard layout.
+- breve (×1): not an answer: A diacritic mark, not a keyboard layout.
+- btc5113rf (×1): not an answer: A BTC keyboard model, which the prompt excludes.
+- btc5126t (×1): not an answer: A BTC keyboard model, which the prompt excludes.
+- btc6301urf (×1): not an answer: A BTC keyboard model, which the prompt excludes.
+- btc9000a (×1): not an answer: A BTC keyboard model, which the prompt excludes.
+- btc9001ah (×1): **to the Inbox** (judge unsure) as btc9001ah (heisenbug): Unrecognised code, possibly a keyboard model, which is out of scope either way.
+- btc9019u (×1): **to the Inbox** (judge unsure) as btc9019u (heisenbug): Unrecognised code, possibly a keyboard model, which is out of scope either way.
+- btc9116u (×1): **to the Inbox** (judge unsure) as btc9116u (heisenbug): Unrecognised code, possibly a keyboard model, which is out of scope either way.
+- caps:backspace (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:capslock (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:ctrl_modifier (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:ctrl_shifted_capslock (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:digits_row (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:digits_row_independent_lock (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:escape (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:escape_shifted_capslock (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:hyper (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:internal (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:internal_nocancel (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:menu (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:none (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:numlock (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:return (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:shift (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:shift_nocancel (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:shift_shifted_capslock (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:shiftlock (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:super (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caps:swapescape (×1): not an answer: An XKB 'caps' option that remaps Caps Lock, not a keyboard layout.
+- caret (×1): not an answer: The caret is a text symbol (^), not a keyboard layout.
+- caron (×1): not an answer: A diacritic mark, not a keyboard layout.
+- cedilha (×1): not an answer: Portuguese word for cedilla, a diacritic, not a layout.
+- cedilla (×1): not an answer: A diacritic mark, not a keyboard layout.
+- cent sign (×1): not an answer: A currency symbol, not a keyboard layout.
+- centavo (×1): not an answer: A currency subunit, not a keyboard layout.
+- changing directories (×1): not an answer: A shell task phrase, not a keyboard layout.
+- character sets (×1): not an answer: An encoding concept, not a keyboard layout.
+- cherryblue (×1): not an answer: Refers to a Cherry MX Blue switch, not a keyboard layout.
+- cherrybluea (×1): not an answer: Not a recognised keyboard layout; reads as a switch-name variant.
+- cherryblueb (×1): not an answer: Not a recognised keyboard layout; reads as a switch-name variant.
+- cherrybunlim (×1): not an answer: Refers to a Cherry B.UNLIMITED keyboard model, which is out of scope.
+- cherrycmexpert (×1): not an answer: Refers to a Cherry CMExpert keyboard model, which is out of scope.
+- cherrycyboard (×1): not an answer: Refers to a Cherry CyBoard keyboard model, which is out of scope.
+- chicony0108 (×1): not an answer: A Chicony keyboard model number, which is out of scope.
+- chicony0420 (×1): not an answer: A Chicony keyboard model number, which is out of scope.
+- chicony9885 (×1): not an answer: A Chicony keyboard model number, which is out of scope.
+- chromebook (×1): not an answer: A laptop product line, not a keyboard layout.
+- circumflex (×1): not an answer: A diacritic mark, not a keyboard layout.
+- circumflex accent (×1): not an answer: A diacritic mark, not a keyboard layout.
+- citation needed (×1): not an answer: Wikipedia page text, not a keyboard layout.
+- cite (×1): not an answer: A citation term, not a keyboard layout.
+- clarification needed (×1): not an answer: Wikipedia page text, not a keyboard layout.
+- code point (×1): not an answer: A Unicode concept, not a keyboard layout.
+- comma below (×1): not an answer: A diacritic mark, not a keyboard layout.
+- comma diacritic (×1): not an answer: A diacritic mark, not a keyboard layout.
+- compalfl90 (×1): not an answer: A physical keyboard model (XKB geometry), which the prompt excludes.
+- compaqeak8 (×1): not an answer: A physical keyboard model (XKB geometry), which the prompt excludes.
+- compaqik13 (×1): not an answer: A physical keyboard model (XKB geometry), which the prompt excludes.
+- compaqik18 (×1): not an answer: A physical keyboard model (XKB geometry), which the prompt excludes.
+- compaqik7 (×1): not an answer: A physical keyboard model (XKB geometry), which the prompt excludes.
+- compose key (×1): not an answer: A modifier key, not a keyboard layout.
+- compose:102 (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:102-altgr (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:caps (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:caps-altgr (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:ins (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:lctrl (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:lctrl-altgr (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:lwin (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:lwin-altgr (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:menu (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:menu-altgr (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:paus (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:prsc (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:ralt (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:rctrl (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:rctrl-altgr (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:rwin (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:rwin-altgr (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- compose:sclk (×1): not an answer: An XKB option that sets the Compose key position, not a layout.
+- control panel (×1): not an answer: A system settings application, not a keyboard layout.
+- create a new article (×1): not an answer: Page text or a phrase, not a keyboard layout.
+- creativedw7000 (×1): not an answer: Not a keyboard layout; it does not match any layout name.
+- cruzeiro (×1): not an answer: A Brazilian football club and former currency, not a keyboard layout.
+- ctrl:aa_ctrl (×1): not an answer: An XKB option that repositions Ctrl, not a keyboard layout.
+- ctrl:ac_ctrl (×1): not an answer: An XKB option that repositions Ctrl, not a keyboard layout.
+- ctrl:grouptoggle_capscontrol (×1): not an answer: An XKB option for key behaviour, not a keyboard layout.
+- ctrl:hyper_capscontrol (×1): not an answer: An XKB option for key behaviour, not a keyboard layout.
+- ctrl:lctrl_meta (×1): not an answer: An XKB option that remaps modifiers, not a keyboard layout.
+- ctrl:menu_rctrl (×1): not an answer: An XKB option that remaps modifiers, not a keyboard layout.
+- ctrl:nocaps (×1): not an answer: An XKB option that disables Caps Lock, not a keyboard layout.
+- ctrl:ralt_rctrl (×1): not an answer: An XKB option that remaps modifiers, not a keyboard layout.
+- ctrl:rctrl_ralt (×1): not an answer: An XKB option that remaps modifiers, not a keyboard layout.
+- ctrl:swap_lalt_lctl (×1): not an answer: An XKB option that swaps modifiers, not a keyboard layout.
+- ctrl:swap_lalt_lctl_lwin (×1): not an answer: An XKB option that swaps modifiers, not a keyboard layout.
+- ctrl:swap_lwin_lctl (×1): not an answer: An XKB option that swaps modifiers, not a keyboard layout.
+- ctrl:swap_ralt_rctl (×1): not an answer: An XKB option that swaps modifiers, not a keyboard layout.
+- ctrl:swap_rwin_rctl (×1): not an answer: An XKB option that swaps modifiers, not a keyboard layout.
+- ctrl:swapcaps (×1): not an answer: An XKB option that swaps Caps Lock and Ctrl, not a keyboard layout.
+- cursor keys (×1): not an answer: A group of keys on the keyboard, not a layout.
+- custom:types (×1): not an answer: Not a keyboard layout; it looks like a config or code fragment.
+- cymotionlinux (×1): not an answer: Not a keyboard layout; it does not match any layout name.
+- dashes (×1): not an answer: Punctuation characters, not a keyboard layout.
+- dead key (×1): not an answer: A keyboard input concept, not a layout.
+- dead keys (×1): not an answer: A keyboard input concept, not a layout.
+- degree sign (×1): not an answer: A character, not a keyboard layout.
+- dellsk8125 (×1): not an answer: A Dell keyboard model, which the prompt excludes.
+- dellsk8135 (×1): not an answer: A Dell keyboard model, which the prompt excludes.
+- dellusbmm (×1): not an answer: A Dell keyboard model, which the prompt excludes.
+- diacritical (×1): not an answer: An adjective for diacritics, not a layout.
+- diacritics (×1): not an answer: A category of marks, not a layout.
+- diaeresis (×1): not an answer: A diacritic mark, not a layout.
+- diaeresis or umlaut (×1): not an answer: Diacritic marks, not a layout.
+- discussion page (×1): not an answer: A wiki page, not a keyboard layout.
+- dot below (×1): not an answer: A diacritic position, not a layout.
+- double acute accents (×1): not an answer: Diacritic marks, not a layout.
+- dzs (×1): **to the Inbox** (judge unsure) as DZS (heisenbug): Not a layout I can recognise; needs reviewer check.
+- eau (×1): not an answer: A French word for water, not a layout.
+- emachines (×1): not an answer: A computer brand, not a keyboard layout.
+- ennyah_dkb1008 (×1): not an answer: An Ennyah keyboard product model, which the prompt excludes.
+- enter key (×1): not an answer: A single key, not a layout.
+- equals sign (×1): not an answer: A symbol, not a layout.
+- ergonomic (×1): not an answer: A design adjective, not a named layout.
+- esperanto:colemak (×1): **to the Inbox** as Esperanto Colemak (heisenbug): A real Esperanto variant of Colemak in XKB keyboard data.
+- esperanto:dvorak (×1): **to the Inbox** as Esperanto Dvorak (heisenbug): A real Esperanto variant of Dvorak in XKB keyboard data.
+- esperanto:qwerty (×1): **to the Inbox** as Esperanto QWERTY (race): A real Esperanto variant of QWERTY in XKB keyboard data.
+- euro sign (×1): not an answer: A currency symbol, not a layout.
+- euro symbol (×1): not an answer: A currency symbol, not a layout.
+- eurosign:2 (×1): not an answer: An XKB option for typing the euro sign, not a layout.
+- eurosign:4 (×1): not an answer: An XKB option for typing the euro sign, not a layout.
+- eurosign:5 (×1): not an answer: An xkeyboard-config option that sets where the euro sign goes, not a keyboard layout.
+- eurosign:E (×1): not an answer: An xkeyboard-config option that sets where the euro sign goes, not a keyboard layout.
+- eurosign:e (×1): not an answer: An xkeyboard-config option that sets where the euro sign goes, not a keyboard layout.
+- extra/xkeyboard-config (×1): not an answer: A package name (Arch repository path), not a keyboard layout.
+- fkeys:basic_13-24 (×1): not an answer: An xkeyboard-config option for F13 to F24 keys, not a layout.
+- florin sign (×1): not an answer: A currency symbol (ƒ), not a keyboard layout.
+- fscaa1667g (×1): not an answer: A keyboard model identifier (Fujitsu Siemens), which the prompt rules out.
+- function keys (×1): not an answer: A group of keys, not a keyboard layout.
+- geniuscomfy (×1): not an answer: A keyboard model identifier (Genius Comfy), which the prompt rules out.
+- geniuscomfy2 (×1): not an answer: A keyboard model identifier (Genius Comfy 2), which the prompt rules out.
+- geniuskb19e (×1): not an answer: A keyboard model identifier (Genius KB-19E), which the prompt rules out.
+- geniuskkb2050hs (×1): not an answer: A keyboard model identifier (Genius KKB-2050HS), which the prompt rules out.
+- glyph (×1): not an answer: A character shape, not a keyboard layout.
+- grab:break_actions (×1): not an answer: An xkeyboard-config option about grab behaviour, not a layout.
+- grab:debug (×1): not an answer: An xkeyboard-config option for debugging grabs, not a layout.
+- grave accent (×1): not an answer: A diacritic mark, not a keyboard layout.
+- grave accents (×1): not an answer: A plural diacritic mark, not a keyboard layout.
+- grp:alt_altgr_toggle (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:alt_caps_toggle (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:alt_shift_toggle (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:alt_shift_toggle_bidir (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:alt_space_toggle (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:alts_toggle (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:caps_select (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:caps_switch (×1): not an answer: An xkeyboard-config option for layout switching, not a layout.
+- grp:caps_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ctrl_alt_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ctrl_alt_toggle_bidir (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ctrl_select (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ctrl_shift_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ctrl_shift_toggle_bidir (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ctrl_space_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ctrls_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lalt_lshift_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lalt_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lctrl_lalt_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lctrl_lshift_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lctrl_lwin_rctrl_menu (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lctrl_lwin_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lctrl_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lshift_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lswitch (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lwin_switch (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:lwin_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:menu_switch (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:menu_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:ralt_rshift_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:rctrl_ralt_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:rctrl_rshift_toggle (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:rctrl_switch (×1): not an answer: An xkeyboard-config layout-switching option (XKB 'grp' group), not a keyboard layout.
+- grp:rctrl_toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:rshift_toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:rwin_switch (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:rwin_toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:sclk_toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:shift_caps_toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:shifts_toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:switch (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:win_menu_select (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:win_space_toggle (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp:win_switch (×1): not an answer: An XKB group-switch option, not a keyboard layout.
+- grp_led:caps (×1): not an answer: An XKB option for an LED indicator, not a keyboard layout.
+- grp_led:num (×1): not an answer: An XKB option for an LED indicator, not a keyboard layout.
+- grp_led:scroll (×1): not an answer: An XKB option for an LED indicator, not a keyboard layout.
+- guillemet (×1): not an answer: A punctuation mark («»), not a keyboard layout.
+- gyration (×1): not an answer: A maker of wireless mice and keyboards, so a brand rather than a layout.
+- honeywell_euroboard (×1): **to the Inbox** (judge unsure) as honeywell_euroboard (leak): Looks like an XKB keyboard-model identifier for a Honeywell board, which would be out of scope, but I can't confirm it.
+- hook (×1): not an answer: Not a keyboard layout.
+- horn (×1): not an answer: Not a keyboard layout.
+- hpmini110 (×1): not an answer: An HP hardware model identifier, which is out of scope.
+- hpnx9020 (×1): not an answer: An HP hardware model identifier, which is out of scope.
+- hpxt1000 (×1): not an answer: An HP hardware model identifier, which is out of scope.
+- hpzt11xx (×1): not an answer: An HP hardware model identifier, which is out of scope.
+- hyper:mod2 (×1): not an answer: An XKB option that assigns a Hyper modifier, not a keyboard layout.
+- hyper:mod3 (×1): not an answer: A modifier-mapping identifier, not a keyboard layout.
+- hyper:mod4 (×1): not an answer: A modifier-mapping identifier, not a keyboard layout.
+- hyper:mod5 (×1): not an answer: A modifier-mapping identifier, not a keyboard layout.
+- ibm_spacesaver (×1): not an answer: IBM Space Saver is a keyboard model, which the prompt excludes.
+- ij (×1): not an answer: A Dutch letter digraph, not a keyboard layout.
+- improve it (×1): not an answer: Wikipedia maintenance page text, not a keyboard layout.
+- improve this article (×1): not an answer: Wikipedia maintenance page text, not a keyboard layout.
+- improve this section (×1): not an answer: Wikipedia maintenance page text, not a keyboard layout.
+- inline citations (×1): not an answer: Wikipedia page text, not a keyboard layout.
+- inspiron (×1): not an answer: Dell Inspiron is a laptop model line, not a keyboard layout.
+- interpunct (×1): not an answer: A punctuation mark (middle dot), not a keyboard layout.
+- inverted question and exclamation marks (×1): not an answer: Punctuation marks, not a keyboard layout.
+- ja (×1): not an answer: A language code, not a keyboard layout.
+- japan:hztg_escape (×1): **to the Inbox** (judge unsure) as japan:hztg_escape (heisenbug): Looks like an XKB Japanese variant name, but I cannot confirm it is a named layout.
+- japan:kana_lock (×1): **to the Inbox** (judge unsure) as japan:kana_lock (heisenbug): Looks like an XKB Japanese option for a kana-lock key, which may be an option rather than a layout.
+- japan:nicola_f_bs (×1): **to the Inbox** as NICOLA-F (race): NICOLA-F is a real Japanese thumb-shift keyboard layout, and this is its backspace variant.
+- junk (×1): not an answer: Not a keyboard layout.
+- keyboard controller (×1): not an answer: A hardware chip, not a keyboard layout.
+- keyboard layout (×1): not an answer: A generic term, not a named instance of a layout.
+- keyboard layouts (×1): not an answer: A generic plural, not a named instance of a layout.
+- keyboard shortcut (×1): not an answer: A key combination, not a keyboard layout.
+- keyboard shortcuts (×1): not an answer: Key combinations, not a keyboard layout.
+- keypad:atm (×1): **to the Inbox** (judge unsure) as keypad:atm (race): Possibly an ATM keypad arrangement, but I cannot confirm it is a named keyboard layout.
+- keypad:future (×1): **to the Inbox** (judge unsure) as keypad:future (heisenbug): I do not recognise this as a named keyboard layout.
+- keypad:future_wang (×1): **to the Inbox** (judge unsure) as keypad:future_wang (heisenbug): I do not recognise this as a named keyboard layout, though it may refer to a Wang keypad.
+- keypad:hex (×1): **to the Inbox** as keypad:hex (heisenbug): XKB keypad symbol variant in xkeyboard-config for a hexadecimal keypad layout.
+- keypad:legacy (×1): **to the Inbox** as keypad:legacy (heisenbug): XKB keypad symbol variant in xkeyboard-config for a legacy keypad layout.
+- keypad:legacy_wang (×1): **to the Inbox** as keypad:legacy_wang (heisenbug): XKB keypad symbol variant in xkeyboard-config for a legacy Wang keypad layout.
+- keypad:oss (×1): **to the Inbox** as keypad:oss (heisenbug): XKB keypad symbol variant in xkeyboard-config for an OSS keypad layout.
+- keypad:oss_wang (×1): **to the Inbox** as keypad:oss_wang (heisenbug): XKB keypad symbol variant in xkeyboard-config for an OSS Wang keypad layout.
+- keypad:pointerkeys (×1): **to the Inbox** as keypad:pointerkeys (heisenbug): XKB keypad symbol variant in xkeyboard-config that maps the keypad to pointer keys.
+- korean:ralt_hangul (×1): not an answer: XKB option that assigns Hangul to Right Alt, not a keyboard layout in itself.
+- korean:ralt_hanja (×1): not an answer: XKB option that assigns Hanja to Right Alt, not a keyboard layout in itself.
+- korean:rctrl_hangul (×1): not an answer: XKB option that assigns Hangul to Right Ctrl, not a keyboard layout in itself.
+- korean:rctrl_hanja (×1): not an answer: XKB option that assigns Hanja to Right Ctrl, not a keyboard layout in itself.
+- kpdl:comma (×1): not an answer: XKB keypad-decimal option, not a keyboard layout.
+- kpdl:commaoss (×1): not an answer: XKB keypad-decimal option, not a keyboard layout.
+- kpdl:dot (×1): not an answer: XKB keypad-decimal option, not a keyboard layout.
+- kpdl:dotoss (×1): not an answer: XKB keypad-decimal option, not a keyboard layout.
+- kpdl:dotoss_latin9 (×1): not an answer: XKB keypad-decimal option, not a keyboard layout.
+- kpdl:kposs (×1): not an answer: XKB keypad-decimal option, not a keyboard layout.
+- kpdl:momayyezoss (×1): not an answer: XKB keypad-decimal option, not a keyboard layout.
+- kpdl:semi (×1): not an answer: XKB keypad option that sets a semicolon-type key, not a keyboard layout.
+- laptops (×1): not an answer: Generic word for a device category, not a keyboard layout.
+- latitude (×1): not an answer: Dell Latitude is a laptop model line, which the prompt excludes.
+- legends (×1): not an answer: Plain word, not a keyboard layout.
+- list (×1): not an answer: Plain word, not a keyboard layout.
+- loanwords (×1): not an answer: Linguistic term, not a keyboard layout.
+- localization (×1): not an answer: Software process term, not a keyboard layout.
+- logiaccess (×1): **to the Inbox** (judge unsure) as logiaccess (heisenbug): Unrecognised name; may be a Logitech accessibility keyboard, needs review.
+- logicd_it (×1): **to the Inbox** (judge unsure) as logicd_it (heisenbug): Unrecognised Logitech-style identifier; if it is a keyboard model it is out of scope, and I cannot confirm it as a layout.
+- logicd_nav (×1): **to the Inbox** (judge unsure) as logicd_nav (heisenbug): Unrecognised Logitech-style identifier; I cannot confirm it as a layout.
+- logicd_opt (×1): **to the Inbox** (judge unsure) as logicd_opt (heisenbug): Unrecognised Logitech-style identifier; I cannot confirm it as a layout.
+- logicink (×1): **to the Inbox** (judge unsure) as logicink (heisenbug): Unrecognised Logitech-style name, most likely a keyboard model rather than a layout.
+- logiclx300 (×1): **to the Inbox** (judge unsure) as logiclx300 (heisenbug): Unrecognised Logitech-style model code, not a layout.
+- logidinovo (×1): not an answer: Logitech diNovo is a keyboard product line, which is out of scope as a model.
+- logidinovoedge (×1): not an answer: Logitech diNovo Edge is a keyboard model, which is out of scope.
+- logiex110 (×1): **to the Inbox** (judge unsure) as logiex110 (heisenbug): Unrecognised Logitech-style model code, not a layout.
+- logii350 (×1): **to the Inbox** (judge unsure) as logii350 (heisenbug): Unrecognised Logitech-style model code, not a layout.
+- logiinkse (×1): **to the Inbox** (judge unsure) as logiinkse (heisenbug): Unrecognised Logitech-style name, likely a keyboard model rather than a layout.
+- logiinkseusb (×1): **to the Inbox** (judge unsure) as logiinkseusb (heisenbug): Unrecognised Logitech-style name, likely a keyboard model rather than a layout.
+- logitech_base (×1): **to the Inbox** (judge unsure) as logitech_base (heisenbug): Generic Logitech product name, not identifiable as a keyboard layout.
+- logitech_g15 (×1): not an answer: Logitech G15 is a keyboard model, which is out of scope.
+- logiultrax (×1): **to the Inbox** (judge unsure) as logiultrax (heisenbug): Unrecognised Logitech-style model name, not a layout.
+- logiultraxc (×1): **to the Inbox** (judge unsure) as logiultraxc (heisenbug): Unrecognised Logitech-style model name, not a layout.
+- lv2:lsgt_switch (×1): not an answer: An xkeyboard-config level option, not a keyboard layout.
+- lv3:alt_switch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:bksl_switch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:bksl_switch_latch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:caps_switch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:caps_switch_capslock_with_ctrl (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:caps_switch_latch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:enter_switch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:lalt_switch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:lsgt_switch (×1): not an answer: An xkeyboard-config level-3 option, not a keyboard layout.
+- lv3:lsgt_switch_latch (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:lwin_switch (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:menu_switch (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:ralt_alt (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:ralt_switch (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:ralt_switch_multikey (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:rwin_switch (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:switch (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv3:win_switch (×1): not an answer: An XKB option that sets the Level 3 switch key, not a keyboard layout.
+- lv5:caps_switch (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:lsgt_switch (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:lsgt_switch_lock (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:lwin_switch_lock (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:menu_switch (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:ralt_switch (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:ralt_switch_lock (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:rctrl_switch (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- lv5:rwin_switch_lock (×1): not an answer: An XKB option that sets the Level 5 switch key, not a keyboard layout.
+- macOS (×1): not an answer: An operating system, not a keyboard layout.
+- macrons (×1): not an answer: Diacritic marks, not a keyboard layout.
+- mechanical layout (×1): not an answer: A generic term for a switch type or form factor, not a named keyboard layout.
+- meta:mod2 (×1): not an answer: An XKB option that assigns the Meta modifier, not a keyboard layout.
+- meta:mod3 (×1): not an answer: An XKB option that assigns the Meta modifier, not a keyboard layout.
+- meta:mod4 (×1): not an answer: An XKB option that assigns the Meta modifier, not a keyboard layout.
+- meta:mod5 (×1): not an answer: An XKB option that assigns the Meta modifier, not a keyboard layout.
+- micro- (×1): not an answer: A bare fragment, not a keyboard layout.
+- microsoft (×1): not an answer: A company name, not a named keyboard layout.
+- microsoft4000 (×1): not an answer: Refers to a keyboard model (Natural Ergonomic 4000), which is out of scope.
+- microsoft7000 (×1): not an answer: Refers to a keyboard model (Ergonomic 7000), which is out of scope.
+- microsoftccurve2k (×1): not an answer: Refers to a keyboard model (Comfort Curve 2000), which is out of scope.
+- microsoftelite (×1): not an answer: Refers to a keyboard model (Wireless Elite), which is out of scope.
+- microsoftinet (×1): not an answer: Refers to a keyboard model (Internet Keyboard), which is out of scope.
+- microsoftmult (×1): not an answer: Refers to a keyboard model (Multimedia Keyboard), which is out of scope.
+- microsoftoffice (×1): not an answer: Refers to a keyboard model (Office Keyboard), which is out of scope.
+- microsoftpro (×1): not an answer: Refers to a keyboard model (Pro keyboard), which is out of scope.
+- microsoftprooem (×1): not an answer: Refers to a keyboard model (Pro OEM), which is out of scope.
+- microsoftprose (×1): not an answer: Refers to a keyboard model, which is out of scope.
+- microsoftprousb (×1): not an answer: Refers to a keyboard model (Pro USB), which is out of scope.
+- microsoftsurface (×1): not an answer: Refers to a keyboard model (Surface keyboard), which is out of scope.
+- misc:apl (×1): **to the Inbox** as APL (race): XKB xkeyboard-config symbols variant misc(apl) for the APL programming language keyboard.
+- misc:typo (×1): **to the Inbox** as Typo (heisenbug): XKB xkeyboard-config symbols variant misc(typo), a typographic layout.
+- mnemonic (×1): not an answer: A generic term for memory aids, not a named keyboard layout.
+- mod_led:compose (×1): not an answer: An XKB option controlling an LED, not a keyboard layout.
+- modifier keys (×1): not an answer: Refers to keys in general, not a keyboard layout.
+- multilingual (×1): not an answer: A generic adjective, not a named keyboard layout.
+- nbsp:level2 (×1): not an answer: An XKB option placing non-breaking space, not a keyboard layout.
+- nbsp:level3 (×1): not an answer: An XKB option placing non-breaking space, not a keyboard layout.
+- nbsp:level3n (×1): not an answer: An XKB option placing non-breaking space, not a keyboard layout.
+- nbsp:level4 (×1): not an answer: An XKB option placing non-breaking space, not a keyboard layout.
+- nbsp:level4n (×1): not an answer: An XKB option placing non-breaking space, not a keyboard layout.
+- nbsp:level4nl (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:none (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:zwnj2 (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:zwnj2nb3 (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:zwnj2nb3nnb4 (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:zwnj2nb3zwj4 (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:zwnj2zwj3 (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:zwnj2zwj3nb4 (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- nbsp:zwnj3zwj4 (×1): not an answer: Not a keyboard layout; it reads as a malformed symbol or option string.
+- news (×1): not an answer: Not a keyboard layout; it is an ordinary word.
+- newspapers (×1): not an answer: Not a keyboard layout; it is an ordinary word.
+- non-breaking space (×1): not an answer: A character, not a keyboard layout.
+- number keys are shifted (×1): not an answer: A description of behaviour, not a named keyboard layout.
+- numeric keypad (×1): not an answer: A physical component, not a keyboard layout.
+- numpad:mac (×1): not an answer: An X11 numpad behaviour option, not a keyboard layout.
+- numpad:microsoft (×1): not an answer: An X11 numpad behaviour option, not a keyboard layout.
+- numpad:numlock_only (×1): not an answer: An X11 numpad behaviour option, not a keyboard layout.
+- numpad:pc (×1): not an answer: An X11 numpad behaviour option, not a keyboard layout.
+- numpad:shift3 (×1): not an answer: An X11 numpad behaviour option, not a keyboard layout.
+- omnikey101 (×1): not an answer: A smart card reader model, not a keyboard layout.
+- ordinal indicator (×1): not an answer: A typographic character concept, not a keyboard layout.
+- ordinal indicators (×1): not an answer: A typographic character concept, not a keyboard layout.
+- ordinal numbers (×1): not an answer: A grammatical concept, not a keyboard layout.
+- ordinals (×1): not an answer: A grammatical concept, not a keyboard layout.
+- original research (×1): not an answer: An academic concept, not a keyboard layout.
+- orthography (×1): not an answer: A writing-system concept, not a keyboard layout.
+- ough (×1): not an answer: English letter cluster, not a keyboard layout.
+- overdots (×1): not an answer: Not a known keyboard layout.
+- overrings (×1): not an answer: Not a known keyboard layout.
+- pc104alt (×1): **to the Inbox** (judge unsure) as pc104alt (heisenbug): Looks like an XKB symbol or keyboard-model name for a 104-key board, which the prompt excludes; not certain.
+- pilcrow (×1): not an answer: The ¶ symbol, not a keyboard layout.
+- precision_m (×1): **to the Inbox** (judge unsure) as precision_m (heisenbug): Possibly a hardware model name, which is excluded; not certain.
+- precomposed characters (×1): not an answer: A Unicode concept, not a keyboard layout.
+- predictive text (×1): not an answer: An input feature, not a keyboard layout.
+- presario (×1): not an answer: Compaq Presario is a computer model line, which is excluded.
+- primary sources (×1): not an answer: A research term, not a keyboard layout.
+- programmers (×1): the model's name 'Programmer Dvorak' is already in the bank: Probably a loose reference to Programmer Dvorak, a real layout, but the guess does not name it outright.
+- propeller (×1): not an answer: Not a keyboard layout.
+- quotation marks (×1): not an answer: Punctuation, not a keyboard layout.
+- rapidaccess (×1): **to the Inbox** (judge unsure) as rapidaccess (heisenbug): Looks like a keyboard model name, which is excluded; not certain.
+- rapidaccess2 (×1): **to the Inbox** (judge unsure) as rapidaccess2 (heisenbug): Looks like a keyboard model name, which is excluded; not certain.
+- real (×1): not an answer: An ordinary word, not a keyboard layout.
+- removed (×1): not an answer: An ordinary word, not a keyboard layout.
+- rupeesign:4 (×1): **to the Inbox** (judge unsure) as rupeesign:4 (heisenbug): Looks like an XKB option or variant for placing the rupee sign, not a standalone layout; not certain.
+- samsung4500 (×1): not an answer: A Samsung keyboard model, which is excluded.
+- samsung4510 (×1): not an answer: A Samsung keyboard model, which is excluded.
+- sanwaskbkg3 (×1): not an answer: A Sanwa keyboard model, which is excluded.
+- scancodes (×1): not an answer: Key identifiers, not a keyboard layout.
+- scholar (×1): not an answer: An ordinary word, not a keyboard layout.
+- scorpius (×1): **to the Inbox** (judge unsure) as scorpius (heisenbug): Possibly a keyboard model name, which is excluded; not certain.
+- scrolllock:mod3 (×1): not an answer: An XKB option that remaps Scroll Lock, not a keyboard layout.
+- secondary or tertiary sources (×1): not an answer: Phrase from unrelated text, not a keyboard layout.
+- section sign (×1): not an answer: The § character, not a keyboard layout.
+- shah (×1): not an answer: A word meaning a Persian monarch, not a keyboard layout.
+- shift (×1): not an answer: A modifier key, not a keyboard layout.
+- shift key (×1): not an answer: A modifier key, not a keyboard layout.
+- shift:both_capslock (×1): not an answer: An XKB option for Caps Lock behaviour, not a keyboard layout.
+- shift:both_capslock_cancel (×1): not an answer: An XKB option for Caps Lock behaviour, not a keyboard layout.
+- shift:both_shiftlock (×1): not an answer: An XKB option for Shift Lock behaviour, not a keyboard layout.
+- shift:breaks_caps (×1): not an answer: An XKB option for Caps Lock behaviour, not a keyboard layout.
+- signing in (×1): not an answer: A phrase, not a keyboard layout.
+- silvercrest (×1): not an answer: A house brand of keyboards, which the prompt excludes as a keyboard model.
+- solaris:sun_compat (×1): not an answer: An XKB option for Sun compatibility, not a keyboard layout in itself.
+- sources (×1): not an answer: A plain word, not a keyboard layout.
+- srvrkeys:none (×1): not an answer: An XKB option for server keys, not a keyboard layout.
+- staggering (×1): not an answer: A word, not a keyboard layout.
+- sun_type6_euro_usb (×1): **to the Inbox** as Sun Type 6 European USB (heisenbug): A real XKB layout variant (European, USB) for the Sun Type 6 keyboard; model-specific, so it is borderline.
+- sun_type6_jp (×1): **to the Inbox** as Sun Type 6 Japanese (heisenbug): A real XKB layout variant (Japanese) for the Sun Type 6 keyboard; model-specific, so it is borderline.
+- sun_type6_jp_usb (×1): **to the Inbox** as Sun Type 6 Japanese USB (heisenbug): A real XKB layout variant (Japanese, USB) for the Sun Type 6 keyboard; model-specific, so it is borderline.
+- sun_type6_unix_usb (×1): **to the Inbox** as Sun Type 6 Unix USB (heisenbug): A real XKB layout variant (Unix, USB) for the Sun Type 6 keyboard; model-specific, so it is borderline.
+- sun_type6_usb (×1): **to the Inbox** as Sun Type 6 USB (heisenbug): A real XKB layout variant (US, USB) for the Sun Type 6 keyboard; model-specific, so it is borderline.
+- sun_type7_euro_usb (×1): **to the Inbox** as Sun Type 7 European USB (heisenbug): A real XKB layout variant (European, USB) for the Sun Type 7 keyboard; model-specific, so it is borderline.
+- sun_type7_jp_usb (×1): **to the Inbox** as Sun Type 7 Japanese USB (heisenbug): A real XKB layout variant (Japanese, USB) for the Sun Type 7 keyboard; model-specific, so it is borderline.
+- sun_type7_unix_usb (×1): **to the Inbox** as Sun Type 7 Unix USB (heisenbug): A real XKB layout variant (Unix, USB) for the Sun Type 7 keyboard; model-specific, so it is borderline.
+- sun_type7_usb (×1): **to the Inbox** as Sun Type 7 USB (heisenbug): A real XKB layout variant (US, USB) for the Sun Type 7 keyboard; model-specific, so it is borderline.
+- tab (×1): not an answer: A key, not a keyboard layout.
+- talk page (×1): not an answer: Wikipedia page text, not a keyboard layout.
+- targa_v811 (×1): not an answer: A keyboard model identifier from xkeyboard-config, and models are out of scope.
+- terminate:ctrl_alt_bksp (×1): not an answer: An XKB option that kills the X server, not a layout.
+- thinkpad (×1): not an answer: An XKB keyboard model name, and models are out of scope.
+- thinkpad60 (×1): not an answer: A keyboard model, which is out of scope.
+- thinkpadz60 (×1): not an answer: A keyboard model, which is out of scope.
+- thorn (×1): **to the Inbox** (judge unsure) as thorn (heisenbug): Thorn is a letter, and I cannot tell whether it names a layout.
+- thumb-shift (×1): not an answer: A ZX Spectrum key-entry technique, not a keyboard layout.
+- tilde (×1): not an answer: A single key character, not a layout.
+- tm2030PS2 (×1): not an answer: A keyboard model identifier, which is out of scope.
+- tm2030USB (×1): not an answer: A keyboard model identifier, which is out of scope.
+- tm2030USB-102 (×1): not an answer: A keyboard model identifier, which is out of scope.
+- tm2030USB-106 (×1): not an answer: A keyboard model identifier, which is out of scope.
+- toshiba_s3000 (×1): not an answer: A keyboard model identifier, which is out of scope.
+- trust_slimline (×1): not an answer: A keyboard model identifier, which is out of scope.
+- underdots (×1): **to the Inbox** (judge unsure) as underdots (heisenbug): I do not recognise this as a named keyboard layout.
+- unitekkb1925 (×1): not an answer: A keyboard model identifier, which is out of scope.
+- uses the same 26-letter alphabet (×1): not an answer: A phrase, not a keyboard layout.
+- verifying (×1): not an answer: An ordinary word, not a keyboard layout.
+- vsonku306 (×1): not an answer: A keyboard model identifier, which is out of scope.
+- which? (×1): not an answer: A question, not a keyboard layout.
+- why? (×1): not an answer: A question, not a keyboard layout.
+- word processors (×1): not an answer: A software category, not a keyboard layout.
+- worldwide view (×1): not an answer: Not a keyboard layout.
+- xkeyboard-config 2.49 (×1): not an answer: It is a software package that ships keyboard layout definitions for X11, not a layout itself, and the 2.49 is a version number.
+- yogh (×1): not an answer: Yogh (ȝ) is a Middle English letter, not a keyboard layout.
+- © Microsoft 2026 (×1): not an answer: This is copyright notice text, not a keyboard layout.
+- đồng (×1): not an answer: Đồng is the Vietnamese currency; the Vietnamese input methods are Telex and VNI, not this word.
+- ↵ Invio (×1): not an answer: Invio is the Italian label for the Enter key, not a keyboard layout.

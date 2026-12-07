@@ -1,0 +1,290 @@
+# Missed-guess triage: bootloader.md (2026-12-06)
+
+## bootloader · Name a bootloader
+
+- #Graphical session (×1): not an answer: A desktop display session, not a program that loads an OS at boot.
+- #initramfs (×1): not an answer: An initial RAM filesystem that a bootloader loads, not a bootloader itself.
+- *BSD (×1): not an answer: A family of Unix-like operating systems, not a bootloader.
+- /boot/ (×1): not an answer: A directory path, not a named program.
+- /etc/motd (×1): not an answer: A message-of-the-day file, not a bootloader.
+- 32-bit IA32 UEFI (×1): not an answer: A firmware architecture variant, not a named bootloader program.
+- 9x (×1): not an answer: Refers to the Windows 9x line of operating systems, not a bootloader.
+- ACPI (×1): not an answer: A firmware/power-management interface specification, not a bootloader.
+- AFFS (×1): not an answer: Amiga Fast File System, a filesystem rather than a bootloader.
+- AFS (×1): not an answer: Andrew File System, a network filesystem rather than a bootloader.
+- AMI Aptio (×1): not an answer: UEFI firmware, not a bootloader program.
+- AMIBIOS (×1): not an answer: System firmware rather than a bootloader program.
+- APFS (×1): not an answer: Apple File System, a filesystem rather than a bootloader.
+- APM (×1): not an answer: Advanced Power Management or Apple Partition Map, neither a bootloader.
+- Acronis OS Selector (×1): **to the Inbox** as Acronis OS Selector (leak): A named boot manager from Acronis that lets users choose which operating system to start at boot.
+- AlphaBIOS (×1): not an answer: Firmware for DEC Alpha systems, not a bootloader program.
+- American Megatrends (×1): not an answer: A company that makes firmware, not a bootloader.
+- Android (×1): not an answer: A mobile operating system, not a bootloader.
+- Apple Inc (×1): not an answer: A company, not a bootloader.
+- Apple Partition Map (×1): not an answer: A disk partitioning scheme, not a bootloader.
+- Autostarting (×1): not an answer: A generic description, not a named program.
+- Award BIOS (×1): not an answer: System firmware rather than a bootloader program.
+- BIOS (×1): not an answer: System firmware that starts boot code, not itself a bootloader program.
+- BIOS Video BIOS (×1): not an answer: A graphics card firmware ROM, not a bootloader.
+- BIOS boot partition (×1): not an answer: A disk partition type, not a bootloader program.
+- BSD-2-Clause (×1): not an answer: A software license, not a bootloader.
+- BSD-3-Clause (×1): not an answer: A software license, not a bootloader.
+- BeFS (×1): not an answer: A filesystem, not a bootloader.
+- Blackfin (×1): not an answer: A processor architecture, not a bootloader.
+- Boot ROM (×1): not an answer: A generic hardware term for read-only boot code, not a named bootloader program.
+- BootKey (×1): not an answer: A Windows SAM encryption key utility, not a bootloader.
+- BootManager (×1): the model's name 'Windows Boot Manager' is already in the bank: Windows Boot Manager (bootmgr) is a named boot program that loads the Windows OS.
+- Bootchart2 (×1): not an answer: A boot performance profiling tool, not a bootloader.
+- Booting firmware (×1): not an answer: A generic description, not a named program.
+- Bootloader (×1): not an answer: The generic category itself, not a named instance.
+- Bootloader unlocking (×1): not an answer: A process on devices, not a named program.
+- Bootloader/de (×1): not an answer: A wiki page path, not a named program.
+- Bootloader/en (×1): not an answer: A wiki page path, not a named program.
+- Bootloader/es (×1): not an answer: A wiki page path, not a named program.
+- Bootloader/hu (×1): not an answer: A wiki page path, not a named program.
+- Bootloader/ja (×1): not an answer: A wiki page path, not a named program.
+- Bootloader/ru (×1): not an answer: A wiki page path, not a named program.
+- Bootloaders (×1): not an answer: A plural of the generic category, not a named program.
+- Btrfs (×1): not an answer: A filesystem, not a bootloader.
+- Built-in (×1): not an answer: A generic adjective, not a named program.
+- Bus Pirate (×1): not an answer: A hardware debugging tool, not a bootloader.
+- CD-ROM (×1): not an answer: An optical storage medium, not a bootloader.
+- Coreboot (×1): not an answer: Firmware that initializes hardware and hands off to a payload, not clearly a named bootloader.
+- Custom firmware (×1): not an answer: A generic category, not a named program.
+- Deutsch (×1): not an answer: The German language, not a bootloader.
+- Devicetree (×1): not an answer: A hardware description data structure that a bootloader passes to the kernel, not a program that loads an OS.
+- Discontinued (×1): not an answer: An adjective, not a named program.
+- Dual boot with Windows (×1): not an answer: A configuration concept, not a named program.
+- EDL mode (×1): not an answer: Qualcomm's Emergency Download mode, a low-level recovery state rather than a bootloader program.
+- EEPROM (×1): not an answer: A type of non-volatile memory chip, not a program.
+- EFI boot stub (×1): not an answer: A kernel feature that lets firmware load the kernel directly, not a standalone named bootloader; unsure.
+- EFI system partition (×1): not an answer: A disk partition that holds bootloader files, not a program.
+- EPROM (×1): not an answer: A type of erasable memory chip, not a program.
+- ESP (×1): not an answer: Abbreviation for the EFI System Partition, not a bootloader.
+- Early microcode loading (×1): not an answer: A technique for applying CPU microcode updates, not a bootloader.
+- English (×1): not an answer: A natural language, not a computing term.
+- Execute in place (×1): not an answer: A memory-access technique, not a bootloader.
+- Ext4 (×1): not an answer: A file system, not a bootloader.
+- Extensible (×1): not an answer: An adjective, not a named program.
+- F2FS (×1): not an answer: A flash-friendly file system, not a bootloader.
+- FAT12 (×1): not an answer: A file system, not a bootloader.
+- FAT16 (×1): not an answer: A file system, not a bootloader.
+- FAT32 (×1): not an answer: A file system, not a bootloader.
+- Fastboot (×1): not an answer: A flashing protocol and client tool that talks to a bootloader, not the loader that starts an OS; unsure.
+- Fbsplash (×1): not an answer: A framebuffer boot splash tool, not a bootloader.
+- File systems (×1): not an answer: A general category, not a named program.
+- Firmware (×1): not an answer: A general category of software, not a named bootloader.
+- Floppy (×1): not an answer: A storage medium, not a program.
+- Free boot loaders (×1): not an answer: A generic plural category, not a single named program.
+- FreeBSD (×1): not an answer: An operating system, not a bootloader, though it ships its own loader.
+- GNU GRUB 2 (×1): the model's name 'GNU GRUB' is already in the bank: GNU GRUB 2 is the GRUB bootloader that loads Linux and other kernels at boot.
+- GNU Project (×1): not an answer: The GNU Project is a free-software project, not a bootloader.
+- GPL-2.0-only (×1): not an answer: This is a software license identifier, not a bootloader.
+- GPLv2 (×1): not an answer: This is a software license, not a bootloader.
+- GPLv3 (×1): not an answer: This is a software license, not a bootloader.
+- GPT (×1): not an answer: GPT is a disk partitioning scheme, not a bootloader.
+- GPT-only (×1): not an answer: This refers to a disk partitioning scheme, not a bootloader.
+- GRUB/de (×1): the model's name 'GRUB' is already in the bank: This is a German-locale tag for GRUB, the bootloader.
+- GRUB/en (×1): the model's name 'GRUB' is already in the bank: This is an English-locale tag for GRUB, the bootloader.
+- GRUB/es (×1): the model's name 'GRUB' is already in the bank: This is a Spanish-locale tag for GRUB, the bootloader.
+- GRUB/fr (×1): the model's name 'GRUB' is already in the bank: This is a French-locale tag for GRUB, the bootloader.
+- GRUB/hu (×1): the model's name 'GRUB' is already in the bank: This is a Hungarian-locale tag for GRUB, the bootloader.
+- GRUB/it (×1): the model's name 'GRUB' is already in the bank: This is an Italian-locale tag for GRUB, the bootloader.
+- GRUB/ja (×1): the model's name 'GRUB' is already in the bank: This is a Japanese-locale tag for GRUB, the bootloader.
+- GRUB/ko (×1): the model's name 'GRUB' is already in the bank: This is a Korean-locale tag for GRUB, the bootloader.
+- GRUB/pl (×1): the model's name 'GRUB' is already in the bank: This is a Polish-locale tag for GRUB, the bootloader.
+- GRUB/pt-br (×1): the model's name 'GRUB' is already in the bank: This is a Brazilian Portuguese-locale tag for GRUB, the bootloader.
+- GRUB/ru (×1): the model's name 'GRUB' is already in the bank: This is a Russian-locale tag for GRUB, the bootloader.
+- GRUB/zh-cn (×1): the model's name 'GRUB' is already in the bank: This is a Simplified Chinese-locale tag for GRUB, the bootloader.
+- GUID Partition Table (×1): not an answer: GUID Partition Table is a disk partitioning scheme, not a bootloader.
+- Grub2Win (×1): **to the Inbox** as Grub2Win (leak): Grub2Win is a Windows installer that sets up GRUB 2 as a bootloader.
+- HFS (×1): not an answer: HFS is a filesystem, not a bootloader.
+- HFS+ (×1): not an answer: HFS+ is a filesystem, not a bootloader.
+- Hans Peter Anvin (×1): not an answer: This is a person, not a bootloader.
+- Hard disk (×1): not an answer: A hard disk is storage hardware, not a bootloader.
+- Hardware (×1): not an answer: A generic term for physical components, not a named bootloader.
+- Heimdall (×1): not an answer: A flashing tool for Samsung devices, not a program that loads an OS at boot.
+- Hybrid MBR (×1): not an answer: A partitioning scheme, not a named program.
+- ISO 9660 (×1): not an answer: A filesystem standard for optical media, not a bootloader.
+- Implementations (×1): not an answer: A generic word, not a named program.
+- Instant-on (×1): not an answer: A power-saving feature concept, not a named bootloader.
+- InsydeH2O (×1): not an answer: A UEFI firmware implementation, not a bootloader in the usual sense.
+- Interfaces (×1): not an answer: A generic word, not a named program.
+- JFFS2 (×1): not an answer: A filesystem for flash memory, not a bootloader.
+- JFS (×1): not an answer: IBM's Journaled File System, not a bootloader.
+- Kernel Newbie Corner (×1): not an answer: A Linux kernel learning resource, not a bootloader.
+- Kickstart (×1): not an answer: A Red Hat automated installation mechanism, not a bootloader.
+- LAN (×1): not an answer: A network type, not a bootloader.
+- LILO/en (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LILO/es (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LILO/hu (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LILO/ja (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LILO/ko (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LILO/ru (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LILO/ta (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LILO/zh-cn (×1): the model's name 'LILO' is already in the bank: LILO (LInux LOader) is a real Linux bootloader; this is a language-tagged variant of it.
+- LTS (×1): not an answer: Long-term support, a release policy, not a bootloader.
+- LVM (×1): not an answer: Logical Volume Manager, a storage layer, not a bootloader.
+- Legacy Plug and Play (×1): not an answer: A device-configuration specification, not a bootloader.
+- Libreboot (×1): not an answer: A free firmware distribution, not clearly a bootloader; unsure, so not counted.
+- License (×1): not an answer: A software license, not a bootloader.
+- Limine [ 6 ] [ 7 ] (×1): the model's name 'Limine' is already in the bank: Limine is an open-source bootloader for x86 and other architectures that loads kernels.
+- Limine [ 9 ] [ 10 ] (×1): the model's name 'Limine' is already in the bank: Limine is an open-source bootloader for x86 and other architectures that loads kernels.
+- Limited (×1): not an answer: Not a bootloader or a named program.
+- Linux (×1): not an answer: The Linux kernel is loaded by a bootloader, not a bootloader itself.
+- Linux Android (×1): not an answer: An operating system, not a bootloader.
+- Linux firmware (×1): not an answer: Device firmware blobs for Linux, not a bootloader.
+- LinuxBoot (×1): **to the Inbox** as LinuxBoot (heisenbug): LinuxBoot is an open-source firmware project that uses a Linux kernel to boot the machine and load the OS.
+- Load the DRM module (×1): not an answer: A phrase describing a kernel action, not a named bootloader.
+- Logical partitions (×1): not an answer: A disk partitioning concept, not a bootloader.
+- MBR (×1): not an answer: The Master Boot Record is a disk boot sector structure, not a named program.
+- MEMDISK (×1): **to the Inbox** as MEMDISK (heisenbug): MEMDISK is a SYSLINUX module that boots DOS and other disk images from memory.
+- MIT (×1): not an answer: A university or software license, not a bootloader.
+- MS-DOS (×1): not an answer: An operating system, not a bootloader.
+- Macs (×1): not an answer: Computers, not a bootloader.
+- Manual (×1): not an answer: Not a bootloader.
+- Master Boot Record (×1): not an answer: A disk boot sector structure, not a named program.
+- Master boot record (×1): not an answer: A disk boot sector structure, not a named program.
+- Me (×1): not an answer: Not a bootloader.
+- MenuetOS (×1): not an answer: An operating system, not a bootloader.
+- Microsoft (×1): not an answer: A company, not a bootloader.
+- Minix (×1): not an answer: An operating system, not a bootloader.
+- Mount (×1): not an answer: A filesystem command, not a bootloader.
+- Multiboot (×1): not an answer: A boot specification, not a named program.
+- NILFS (×1): not an answer: A filesystem, not a bootloader.
+- NT (×1): not an answer: NT is an operating system kernel family, not a bootloader.
+- NTFS (×1): not an answer: NTFS is a filesystem, not a bootloader.
+- NVMe (×1): not an answer: NVMe is a storage interface protocol, not a bootloader.
+- NVRAM (×1): not an answer: NVRAM is a type of non-volatile memory, not a bootloader.
+- Name (×1): not an answer: This is not a named bootloader.
+- NeoSmart (×1): not an answer: NeoSmart is a software company, and its EasyBCD tool configures boot menus rather than loading an OS.
+- NetBoot (×1): not an answer: NetBoot is Apple's network-booting service, not a bootloader program.
+- Network boot (×1): not an answer: This is a generic concept, not a named program.
+- Odin (×1): not an answer: Odin is a Samsung device flashing tool, not a bootloader.
+- Odin Heimdall (×1): not an answer: Odin and Heimdall are flashing tools, not bootloaders.
+- Official website (×1): not an answer: This is not a named program.
+- Open Firmware (×1): not an answer: Open Firmware is a firmware standard (IEEE 1275), not a bootloader program.
+- Open-source firmware (×1): not an answer: This is a generic category, not a named program.
+- OpenBIOS (×1): not an answer: OpenBIOS is an open-source firmware implementation, not a bootloader program.
+- OpeniBoot (×1): **to the Inbox** as OpeniBoot (race): OpeniBoot is an open-source bootloader for Apple iOS devices that loads the kernel at boot.
+- PROM (×1): not an answer: PROM is a type of memory chip, not a bootloader.
+- PXE (×1): not an answer: PXE is a network boot environment and protocol, not a bootloader program.
+- Partial (×1): not an answer: This is not a named bootloader.
+- Partition layouts (×1): not an answer: This is a generic disk concept, not a bootloader.
+- Partition table (×1): not an answer: A partition table is a disk data structure, not a bootloader.
+- Partitions (×1): not an answer: Partitions are disk divisions, not a bootloader.
+- Phoenix SecureCore UEFI (×1): not an answer: This is a firmware product, not a bootloader program.
+- Portable Executable (×1): not an answer: Portable Executable is a file format, not a bootloader.
+- Power-on self-test (×1): not an answer: This is a hardware diagnostic routine, not a bootloader.
+- Processes (×1): not an answer: Processes are running programs, not a bootloader.
+- Proprietary (×1): not an answer: A licensing category, not a named bootloader.
+- Proprietary firmware (×1): not an answer: A generic category of firmware, not a named bootloader.
+- REFInd/en (×1): the model's name 'rEFInd' is already in the bank: rEFInd is a named UEFI boot manager that loads operating systems; the suffix is a locale path, not part of the name.
+- REFInd/fr (×1): the model's name 'rEFInd' is already in the bank: rEFInd is a named UEFI boot manager that loads operating systems; the suffix is a locale path, not part of the name.
+- REFInd/hu (×1): the model's name 'rEFInd' is already in the bank: rEFInd is a named UEFI boot manager that loads operating systems; the suffix is a locale path, not part of the name.
+- REFInd/ja (×1): the model's name 'rEFInd' is already in the bank: rEFInd is a named UEFI boot manager that loads operating systems; the suffix is a locale path, not part of the name.
+- ROM (×1): not an answer: Read-only memory is a hardware type, not a named bootloader program.
+- ROM hacking (×1): not an answer: A hobby about modifying game ROMs, not a bootloader.
+- ROM image (×1): not an answer: A file format for memory contents, not a bootloader.
+- ROM variants (×1): not an answer: A generic phrase, not a named bootloader.
+- Raspberry Pi (×1): not an answer: A hardware board, not a bootloader program.
+- ReFS (×1): not an answer: Resilient File System, a filesystem, not a bootloader.
+- ReactOS (×1): not an answer: An operating system, not a bootloader.
+- Reiser4 (×1): not an answer: A filesystem, not a bootloader.
+- ReiserFS (×1): not an answer: A filesystem, not a bootloader.
+- Related (×1): not an answer: A generic word, not a named program.
+- Rod Smith (×1): not an answer: A person, the author of rEFIt and gdisk, not a bootloader.
+- SFI (×1): not an answer: Not a bootloader I can identify with confidence.
+- SFS (×1): not an answer: Not a bootloader; an unrelated or unidentified term.
+- SPFdisk (×1): not an answer: A partitioning tool, not a bootloader.
+- SRM (×1): not an answer: Alpha console firmware, not clearly a named bootloader; unsure.
+- SeaBIOS (×1): not an answer: A BIOS firmware implementation, not a bootloader that loads an OS.
+- Secure Boot (×1): not an answer: A UEFI verification feature, not a named bootloader program.
+- Software (×1): not an answer: A generic word, not a named bootloader.
+- Source repository (×1): not an answer: A generic term, not a bootloader.
+- SquashFS (×1): not an answer: A compressed read-only filesystem, not a program that loads an OS at boot.
+- Syslinux/en (×1): not an answer: A language-suffixed wiki page path, not the program name; the bootloader itself is Syslinux.
+- Syslinux/es (×1): not an answer: A language-suffixed wiki page path, not the program name; the bootloader itself is Syslinux.
+- Syslinux/hu (×1): not an answer: A language-suffixed wiki page path, not the program name; the bootloader itself is Syslinux.
+- Syslinux/ja (×1): not an answer: A language-suffixed wiki page path, not the program name; the bootloader itself is Syslinux.
+- Syslinux/ko (×1): not an answer: A language-suffixed wiki page path, not the program name; the bootloader itself is Syslinux.
+- Syslinux/ru (×1): not an answer: A language-suffixed wiki page path, not the program name; the bootloader itself is Syslinux.
+- Syslinux/zh-cn (×1): not an answer: A language-suffixed wiki page path, not the program name; the bootloader itself is Syslinux.
+- System Commander (×1): **to the Inbox** as System Commander (race): A commercial multi-boot manager that presents a boot menu and loads the chosen OS.
+- Talk:Arch boot process (×1): not an answer: A wiki discussion page title, not a bootloader.
+- TianoCore EDK II (×1): not an answer: A UEFI firmware development kit, not a bootloader.
+- Types (×1): not an answer: Not a named bootloader.
+- U-boot-tools (×1): not an answer: A set of helper utilities for U-Boot images, not the bootloader itself.
+- UBIFS (×1): not an answer: A flash filesystem, not a bootloader.
+- UDF (×1): not an answer: The Universal Disk Format filesystem, not a bootloader.
+- UEFI (×1): not an answer: A firmware interface specification, not a named bootloader program.
+- UEFI drivers (×1): not an answer: A generic class of firmware components, not a named bootloader.
+- UEFI shell (×1): not an answer: A command-line environment in firmware, not a program that loads an OS.
+- UEFITool (×1): not an answer: A firmware image editor, not a bootloader.
+- UFS (×1): not an answer: A storage interface and filesystem family, not a bootloader.
+- USB (×1): not an answer: A bus standard, not a bootloader.
+- Unified kernel image (×1): not an answer: A bundled kernel-and-initrd executable that a bootloader runs, not a bootloader itself.
+- Utilities (×1): not an answer: Not a named bootloader.
+- VBR (×1): not an answer: A volume boot record data structure, not a named program.
+- Ventoy (×1): **to the Inbox** as Ventoy (leak): A multiboot USB tool that uses a boot loader to load ISO images at startup.
+- Video BIOS (×1): not an answer: Firmware for a graphics card, not a program that loads an OS.
+- Wake-on-LAN (×1): not an answer: A network power-management feature, not a bootloader.
+- Wake-on-ring (×1): not an answer: A modem power-management feature, not a bootloader.
+- Wayland (×1): not an answer: A display protocol, not a bootloader.
+- Wikibooks (×1): not an answer: A Wikimedia wiki project, not software that boots systems.
+- Wikipedia:Linux kernel (×1): not an answer: A Wikipedia article title, not a bootloader.
+- Wikiversity (×1): not an answer: A Wikimedia wiki project, not software that boots systems.
+- Wikivoyage (×1): not an answer: A Wikimedia wiki project, not software that boots systems.
+- Windows (×1): not an answer: An operating system family, not a bootloader.
+- Windows 9x (×1): not an answer: An operating system family, not a bootloader.
+- Windows NT series (×1): not an answer: An operating system family, not a bootloader.
+- Windows Vista (×1): not an answer: An operating system release, not a bootloader.
+- XFS (×1): not an answer: A filesystem, not a bootloader.
+- Xen (×1): not an answer: A hypervisor, not a bootloader.
+- Xorg (×1): not an answer: A display server, not a bootloader.
+- YAFFS (×1): not an answer: A flash filesystem, not a bootloader.
+- YAFFS1 (×1): not an answer: A flash filesystem version, not a bootloader.
+- YAFFS2 (×1): not an answer: A flash filesystem version, not a bootloader.
+- ZFS (×1): not an answer: A filesystem and volume manager, not a bootloader.
+- ZFS/ZFSBootMenu (×1): the model's name 'ZFSBootMenu' is already in the bank: ZFSBootMenu is a named bootloader that loads kernels from ZFS root pools.
+- Zip (×1): not an answer: A file archive format, not a bootloader.
+- booting (×1): not an answer: A generic process, not a named program.
+- bootloaders (×1): not an answer: A generic category, not a single named program.
+- btrfs (×1): not an answer: A filesystem, not a bootloader.
+- configurable (×1): not an answer: An adjective, not a bootloader.
+- cpio (×1): not an answer: cpio is an archive format used for initramfs images, not a bootloader.
+- cramfs (×1): not an answer: cramfs is a compressed read-only filesystem, not a bootloader.
+- dm-crypt (×1): not an answer: dm-crypt is a Linux device-mapper disk encryption target, not a bootloader.
+- dm-verity (×1): not an answer: dm-verity is a block-level integrity verification target, not a bootloader.
+- early KMS (×1): not an answer: Early KMS is an early graphics mode-setting technique, not a bootloader.
+- enabling (×1): not an answer: Not a named program or any computing term for a bootloader.
+- exFAT (×1): not an answer: exFAT is a file system, not a bootloader.
+- ext2 (×1): not an answer: ext2 is a file system, not a bootloader.
+- ext3 (×1): not an answer: ext3 is a file system, not a bootloader.
+- ext4 (×1): not an answer: ext4 is a file system, not a bootloader.
+- firmware (×1): not an answer: Firmware is a generic kind of software, not a named bootloader.
+- flashrom (×1): not an answer: flashrom is a utility for reading and writing flash chips, not a bootloader.
+- ft2232 (×1): not an answer: FT2232 is an FTDI USB-to-serial chip, not a bootloader.
+- fwupd (×1): not an answer: fwupd is a firmware update daemon, not a bootloader.
+- hibernation (×1): not an answer: Hibernation is a power state, not a bootloader.
+- initramfs (×1): not an answer: initramfs is an initial RAM filesystem loaded by a bootloader, not a bootloader itself.
+- kexec (×1): not an answer: kexec is a kernel-loading system call and tool, not a named bootloader, so this is unsure.
+- loader (×1): not an answer: loader is a generic term, not a named bootloader.
+- macOS (×1): not an answer: macOS is an operating system, not a bootloader.
+- microcode (×1): not an answer: Microcode is CPU firmware updates, not a bootloader.
+- mkinitcpio (×1): not an answer: mkinitcpio is a tool for building initramfs images, not a bootloader.
+- relate (×1): not an answer: Not a named program or any computing term for a bootloader.
+- reliable (×1): not an answer: Not a named program or any computing term for a bootloader.
+- rodsbooks (×1): not an answer: rodsbooks is a website about UEFI booting, not a bootloader program.
+- romfs (×1): not an answer: romfs is a read-only file system, not a bootloader.
+- start X at login (×1): not an answer: This describes a login-time action, not a program that loads an OS at boot.
+- summarize (×1): not an answer: This is a generic verb, not a bootloader.
+- switch_root (×1): not an answer: It is an initramfs utility that switches the root filesystem, not a bootloader.
+- synthesis (×1): not an answer: This is a generic word, not a bootloader.
+- systemd-repart (×1): not an answer: It is a partition-management tool, not a bootloader.
+- systemd-stub (×1): not an answer: It is a UEFI boot stub bundling a kernel and initrd, and I am unsure it counts as a bootloader.
+- systems with a IA32 (×1): not an answer: This is a phrase about hardware, not a bootloader.
+- tar (×1): not an answer: It is an archive utility, not a bootloader.
+- verifying (×1): not an answer: This is a generic verb, not a bootloader.
+- wolfBoot (×1): **to the Inbox** as wolfBoot (race): wolfBoot is a real open-source secure bootloader from wolfSSL, though it is niche.
+- wolfSSL (×1): not an answer: It is a TLS/cryptography library, not a bootloader.

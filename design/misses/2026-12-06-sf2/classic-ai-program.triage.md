@@ -1,0 +1,1034 @@
+# Missed-guess triage: classic-ai-program.md (2026-12-06)
+
+## classic-ai-program · Name an AI program from before 2012
+
+- 1K ZX Chess (×1): **to the Inbox** as 1K ZX Chess (race): A 1983 chess program for the Sinclair ZX81 by David Levy and Richard Lang, released well before 2012.
+- 4X (×1): not an answer: A game genre, not an AI program.
+- AI Cold War (×1): not an answer: A concept or rivalry, not a named program.
+- AI Companies (×1): not an answer: A category of organizations, not a named program.
+- AI agent (×1): not an answer: A generic term, not a named program.
+- AI algorithms (×1): not an answer: A bare technique category, not a named program.
+- AI alignment (×1): not an answer: A research field, not a named program.
+- AI arms race (×1): not an answer: A concept, not a named program.
+- AI bubble (×1): not an answer: A market phenomenon, not a named program.
+- AI data center (×1): not an answer: A type of facility, not a named program.
+- AI data centers (×1): not an answer: A type of facility, not a named program.
+- AI effect (×1): not an answer: A observed phenomenon (Tesler's theorem), not a program.
+- AI literacy (×1): not an answer: A concept about understanding AI, not a program.
+- AI projects (×1): not an answer: A generic term, not a named program.
+- AI safety (×1): not an answer: A research field, not a named program.
+- AI takeover (×1): not an answer: A hypothetical scenario, not a program.
+- AI warfare (×1): not an answer: A concept, not a named program.
+- AI winter (×1): not an answer: A historical period of reduced funding, not a program.
+- AI-assisted algorithm discovery (×1): not an answer: A generic technique description, not a named program.
+- AI-assisted mathematical discovery (×1): not an answer: A generic technique description, not a named program.
+- AI-assisted reverse engineering (×1): not an answer: A generic practice, not a named program.
+- AI-assisted software development (×1): not an answer: A generic practice, not a named program.
+- AI-assisted software development tools (×1): not an answer: A generic category, not a named program.
+- AI-generated violent extremist content (×1): not an answer: A content category, not a named program.
+- AI21 Labs (×1): not an answer: A company founded in 2017, so not a pre-2012 program.
+- AIBO (×1): not an answer: Sony's robot dog is a hardware product, not an AI program, system, or toolkit.
+- AIM (×1): not an answer: AIM is AOL Instant Messenger, a messaging program rather than an AI system.
+- AIML (×1): not an answer: AIML is a markup language specification, not a named AI program or toolkit.
+- AIXI (×1): not an answer: AIXI is a theoretical agent framework, not a program, and is closer to a bare technique.
+- ANU (×1): not an answer: ANU is the Australian National University, not an AI program.
+- API (×1): not an answer: API is a generic term for an interface, not a named AI program.
+- Accepted (×1): not an answer: This is an ordinary word, not a named AI program.
+- Action (×1): not an answer: This is a generic word, not a named AI program.
+- Action RPG (×1): not an answer: This is a video game genre, not an AI program.
+- Action selection AutoGPT (×1): not an answer: AutoGPT dates from 2023, after 2012, and the guess mixes in a technique term.
+- Activation (×1): not an answer: This is a generic term, not a named AI program.
+- ActiveBuddy (×1): not an answer: ActiveBuddy was a company that made SmarterChild, so it names a company rather than a program.
+- Advanced Chess (×1): not an answer: Advanced Chess is a human-plus-computer chess variant, not a named chess engine.
+- Adversarial machine learning (×1): not an answer: This is a bare technique, which the prompt excludes.
+- Adversary (×1): not an answer: This is a generic word, not a named AI program.
+- Africa (×1): not an answer: Africa is a continent, not an AI program.
+- Agent2Agent (×1): not an answer: Agent2Agent is a 2025 protocol, after 2012.
+- Agentaus (×1): not an answer: I am unaware of any named AI program called Agentaus, so I cannot confirm membership.
+- Agentic AI (×1): not an answer: Agentic AI is a recent umbrella term, not a pre-2012 named program.
+- Agents (×1): not an answer: This is a generic term for a concept, not a named AI program.
+- Aidan Gomez (×1): not an answer: Aidan Gomez is a person, not an AI program.
+- Alan Turing (×1): not an answer: Alan Turing is a person, not an AI program.
+- Alapin (×1): not an answer: Alapin names a chess opening, not an AI program.
+- Alec Radford (×1): not an answer: Alec Radford is a person, not an AI program.
+- Alekhine's gun (×1): not an answer: Alekhine's gun is a chess tactic, not an AI program.
+- Alex Graves (×1): not an answer: A person (researcher), not a program, system, or toolkit.
+- Alex Krizhevsky (×1): not an answer: A person (researcher), not a program, system, or toolkit.
+- AlexNet (×1): not an answer: Real AI system, but it first appeared in 2012, not before.
+- Algorithms (×1): not an answer: A bare technique or general concept, not a named program.
+- AliGenie (×1): not an answer: Alibaba's voice assistant, launched later than 2012.
+- Alibaba (×1): not an answer: A company, not an AI program.
+- Alibaba Group (×1): not an answer: A company, not an AI program.
+- Alice AI (×1): not an answer: Ambiguous: could mean the 1995 A.L.I.C.E. chatbot or the much later Yandex Alice, so unsure.
+- Alignment (×1): not an answer: A research concept, not a named program.
+- Allen Newell (×1): not an answer: A person (researcher), not a program, system, or toolkit.
+- AlphaFold (×1): not an answer: Real AI system, but it first appeared in 2018 or later.
+- AlphaGo (×1): not an answer: Real AI system, but it first appeared in 2016.
+- AlphaZero (×1): not an answer: Real AI system, but it first appeared in 2017.
+- AltaVista (×1): not an answer: A web search engine, not an AI program.
+- Amateur (×1): not an answer: Not a named AI program or system.
+- Amazon (×1): not an answer: A company, not an AI program.
+- Amazon Alexa (×1): not an answer: Real voice assistant, but it first appeared in 2014.
+- Amazon Bedrock (×1): not an answer: A later cloud AI service, first appearing around 2023.
+- Amazon Polly (×1): not an answer: Real text-to-speech service, but it first appeared in 2016.
+- Amazon Q (×1): not an answer: A later AI assistant, first appearing around 2023.
+- Amiga (×1): not an answer: A computer platform, not an AI program.
+- Andrej Karpathy (×1): not an answer: A person (researcher), not a program, system, or toolkit.
+- Andrew Ng (×1): not an answer: A person (researcher), not a program, system, or toolkit.
+- Android (×1): not an answer: A mobile operating system, not an AI program.
+- Android TV (×1): not an answer: A TV operating system, not an AI program.
+- Anthropic (×1): not an answer: A company, not an AI program, system, or toolkit.
+- Anysphere (×1): not an answer: A company (maker of Cursor), not an AI program, and it was founded after 2012.
+- Apache License (×1): not an answer: A software license, not an AI program.
+- Apache Lucene (×1): not an answer: A search and indexing library, not an AI toolkit.
+- Apache OpenNLP (×1): **to the Inbox** as Apache OpenNLP (race): A machine-learning toolkit for natural language processing, first released in the 2000s.
+- Apertus (×1): not an answer: A language model released in 2025, after the cutoff.
+- Apple Chess (×1): not an answer: Not a recognised named chess engine or AI program.
+- Apple II (×1): not an answer: A personal computer, not an AI program.
+- Apple Inc (×1): not an answer: A company, not an AI program.
+- Applications (×1): not an answer: A generic word, not a named AI program.
+- Applications of artificial intelligence (×1): not an answer: A general topic, not a named program.
+- Arbiter (×1): not an answer: Too generic to identify a specific named AI program.
+- Arena (×1): not an answer: Too generic to identify a specific named AI program.
+- Armenia (×1): not an answer: A country, not an AI program.
+- Arms race (×1): not an answer: A concept, not an AI program.
+- Art Music (×1): not an answer: Not an AI program.
+- Art and media (×1): not an answer: Not an AI program.
+- Arthur Mensch (×1): not an answer: A person (Mistral AI co-founder), not a program.
+- Artificial consciousness (×1): not an answer: A concept, not a named program.
+- Artificial general intelligence (×1): not an answer: A concept, not a named program.
+- Artificial human companion (×1): not an answer: A concept, not a named program.
+- Artificial intelligence art (×1): not an answer: A field or genre, not a named program.
+- Artificial intelligence content detection (×1): not an answer: A technique or field, not a named program.
+- Artificial intelligence for video surveillance (×1): not an answer: An application area, not a named program.
+- Artificial intelligence in architecture (×1): not an answer: An application area, not a named program.
+- Artificial intelligence in education (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial intelligence in fraud detection (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial intelligence in government (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial intelligence in healthcare (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial intelligence in hiring (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial intelligence in industry (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial intelligence in marketing (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial intelligence in video games (×1): not an answer: A field of application, not a named AI program, system, or toolkit.
+- Artificial neural network (×1): not an answer: A bare technique, which the prompt excludes.
+- Artificial neural network Deep learning (×1): not an answer: Bare techniques, not a named AI program, system, or toolkit.
+- Artificial pet (×1): not an answer: A generic concept, not a named AI program.
+- Artificial superintelligence (×1): not an answer: A hypothetical concept, not a named AI program.
+- Artillery (×1): not an answer: A weapon type, unrelated to AI.
+- Ashish Vaswani (×1): not an answer: A researcher's name, not an AI program; he co-authored the 2017 Transformer paper.
+- Assistant (×1): not an answer: A generic term, not a specific named AI program.
+- Astronomy (×1): not an answer: A science field, unrelated to AI programs.
+- Attention (×1): not an answer: A bare technique, and it appeared in 2014 or later.
+- Audio (×1): not an answer: A generic term, not a named AI program.
+- Audio–visual (×1): not an answer: A generic term, not a named AI program.
+- Augmentation (×1): not an answer: A generic technique or concept, not a named AI program.
+- Aurora (×1): not an answer: No pre-2012 named AI program by this name that I can confirm.
+- AutoGPT (×1): not an answer: A 2023 system, which is later than 2012.
+- Autoencoder (×1): not an answer: A bare technique, not a named program.
+- Automated machine learning (×1): not an answer: A bare technique or field, not a named program.
+- Automated theorem proving (×1): not an answer: A field or technique, not a named prover.
+- Autoregression (×1): not an answer: A statistical modelling technique, not a named AI program.
+- Avaya (×1): not an answer: A telecommunications company, not an AI program.
+- Azerbaijan (×1): not an answer: A country.
+- BERT (×1): not an answer: A language model first published in 2018, after the cutoff.
+- BLOOM (×1): not an answer: A language model released in 2022, after the cutoff.
+- Backpropagation (×1): not an answer: A learning technique, not a named program or system.
+- Backward chaining (×1): not an answer: An inference technique, not a named program or system.
+- Baidu (×1): not an answer: A company, not an AI program.
+- Bamberg (×1): not an answer: A German city.
+- Baseball (×1): not an answer: A sport.
+- Basketball (×1): not an answer: A sport.
+- Batchnorm (×1): not an answer: A neural-network technique from 2015, not a named program.
+- Battery (×1): not an answer: An electrical energy storage device.
+- Battle Chess (×1): not an answer: A chess video game, not a chess engine or AI program.
+- Battle royale (×1): not an answer: A video game genre.
+- Beat 'em up (×1): not an answer: A video game genre.
+- Benchmarks (×1): not an answer: Evaluation suites or measurements, not a named AI program.
+- Benko Opening (×1): not an answer: A chess opening, not an AI program.
+- Benoni Defence (×1): not an answer: A chess opening, not an AI program.
+- Bernard Widrow (×1): not an answer: A person, not an AI program.
+- Bing (×1): not an answer: A web search engine, not an AI program, and its AI features came after 2012.
+- Bioinformatics (×1): not an answer: A research field, not an AI program.
+- Bird's Opening (×1): not an answer: A chess opening, not an AI program.
+- Bishop (×1): not an answer: A chess piece.
+- Bixby (×1): not an answer: Samsung's voice assistant, first released after 2012.
+- Black October (×1): not an answer: Not a known AI program; it is not an AI system at all.
+- Blended AI (×1): not an answer: A generic description of a hybrid approach, not a named program.
+- Blitz (×1): not an answer: A chess time control, not an AI program.
+- Block (×1): not an answer: Not a named AI program.
+- Blunder (×1): not an answer: A chess term for a bad move, not an AI program.
+- Board (×1): not an answer: Not a named AI program.
+- Boicho Kokinov (×1): not an answer: A person (a cognitive scientist), not a program.
+- Braina (×1): **to the Inbox** as Braina (race): Braina is a named intelligent personal assistant software first released around 2010.
+- Brave Software (×1): not an answer: A company that makes a browser, not an AI program.
+- Budapest Gambit (×1): not an answer: A chess opening, not an AI program.
+- Business rules engine (×1): not an answer: A generic technique or software category, not a named program.
+- ByteDance (×1): not an answer: A company, and a post-2012 one.
+- CALO (×1): **to the Inbox** as CALO (leak): CALO (Cognitive Assistant that Learns and Organizes) was a named SRI-led DARPA AI system from around 2003 to 2008.
+- CCC (×1): not an answer: Not a named AI program; it is an ambiguous abbreviation.
+- CSVN (×1): not an answer: Not a known AI program.
+- CUDA (×1): not an answer: A general-purpose GPU computing platform, not an AI program or AI toolkit.
+- CapCut (×1): not an answer: A video editing app from ByteDance, not an AI program, and a later product.
+- Capitol Records (×1): not an answer: A record label, not an AI program.
+- Carnegie Mellon University (×1): not an answer: A university, not an AI program.
+- Castling (×1): not an answer: A chess move, not an AI program.
+- Catalan Opening (×1): not an answer: A chess opening, not an AI program.
+- Category (×1): not an answer: Not a named AI program.
+- Category:Large language models (×1): not an answer: A wiki category page title, and LLMs are post-2012.
+- Caïssa (×1): not an answer: Unsure whether a chess program by this name existed before 2012, so judged false.
+- Celia (×1): not an answer: Unsure of any named pre-2012 AI program by this name, so judged false.
+- Chai (×1): not an answer: Chai is a 2021 chatbot app, which is after 2012.
+- Chain-of-thought prompting (×1): not an answer: This is a bare prompting technique from 2022, not a named program.
+- Character.AI (×1): not an answer: Character.AI launched in 2022, which is after 2012.
+- Character.ai (×1): not an answer: Character.AI launched in 2022, which is after 2012.
+- Charlix (×1): not an answer: I cannot identify a real named AI program by this name.
+- ChatBot (×1): not an answer: This is a generic term for a class of program, not a named instance.
+- ChatGLM (×1): not an answer: ChatGLM is a 2023 model, which is after 2012.
+- ChatGPT (×1): not an answer: ChatGPT was released in 2022, which is after 2012.
+- Chatbot (×1): not an answer: This is a generic term for a class of program, not a named instance.
+- Check (×1): not an answer: This is a chess term, not a named AI program.
+- Checkmate (×1): not an answer: This is a chess term, and I cannot confirm a named pre-2012 AI program by this name.
+- Chess (×1): not an answer: This is a game, not a named AI program.
+- Chess Assistant (×1): not an answer: This is mainly a chess database and analysis GUI, not clearly a named AI program.
+- Chess Mates (×1): not an answer: I cannot identify a real named AI program by this name.
+- Chess Olympiad (×1): not an answer: This is a competition, not an AI program.
+- Chess Shogi (×1): not an answer: This is a game variant name, not a clearly identified named AI program.
+- Chess Simulator (×1): not an answer: This is a generic description, not a named AI program.
+- Chess Tiger (×1): **to the Inbox** as Chess Tiger (race): Chess Tiger was a commercial chess engine by Tiger Software from the 1980s and 1990s.
+- Chess Titans (×1): **to the Inbox** as Chess Titans (leak): Chess Titans is a chess program bundled with Windows Vista in 2007.
+- Chess Ultra (×1): not an answer: I cannot confirm a pre-2012 named AI program by this name.
+- Chess World Cup (×1): not an answer: This is a tournament, not an AI program.
+- Chess books (×1): not an answer: This refers to publications, not an AI program.
+- Chess boxing (×1): not an answer: This is a sport, not an AI program.
+- Chess club (×1): not an answer: This is an organization, not an AI program.
+- Chess composer (×1): not an answer: This refers to a person who creates chess problems, not an AI program.
+- Chess engine (×1): not an answer: A generic category, not a named program.
+- Chess libraries (×1): not an answer: A generic category, not a named program.
+- Chess museums (×1): not an answer: Not an AI program.
+- Chess notation (×1): not an answer: A notation system, not an AI program.
+- Chess portal (×1): not an answer: A generic category, not a named program.
+- Chess problem (×1): not an answer: A puzzle type, not an AI program.
+- Chess prodigy (×1): not an answer: A person, not an AI program.
+- Chess set (×1): not an answer: A physical object, not an AI program.
+- Chess set Board (×1): not an answer: A physical object, not an AI program.
+- Chess software (×1): not an answer: A generic category, not a named program.
+- ChessBase (×1): not an answer: A chess database and GUI product, not an AI program.
+- ChessGenius (×1): **to the Inbox** as Chess Genius (race): A named 1980s commercial chess engine from Saitek and Richard Lang.
+- ChessMachine (×1): not an answer: A generic phrase, not a clearly named program.
+- ChessV (×1): **to the Inbox** as ChessV (heisenbug): A named chess variant engine by H.G. Muller, from the early 2000s.
+- Chessaria (×1): not an answer: No known AI program by this name.
+- Chessdroid (×1): not an answer: Unsure of an AI program by this name from before 2012.
+- Chessmaster (×1): **to the Inbox** as Chessmaster (npe): A named chess program series with an AI opponent, dating from 1986.
+- China (×1): not an answer: A country, not an AI program.
+- Chinchilla (×1): not an answer: A later DeepMind model from 2022, and also an animal.
+- Chinese room (×1): not an answer: A thought experiment, not an AI program.
+- ChipTest (×1): **to the Inbox** as ChipTest (race): A Carnegie Mellon chess program from the mid-1980s, precursor to Deep Thought.
+- ChromaDB (×1): not an answer: A vector database from 2022, after the cutoff.
+- ChromeOS (×1): not an answer: An operating system, not an AI program.
+- CilkChess (×1): **to the Inbox** as CilkChess (heisenbug): A parallel chess program written with MIT's Cilk, from the 1990s.
+- City-building (×1): not an answer: A game genre, not an AI program.
+- Claude (×1): not an answer: Anthropic's chatbot family, first released in 2023, so it is after 2012.
+- Claude Code (×1): not an answer: Anthropic's agentic coding tool from 2025, well after 2012.
+- Claude Fable (×1): not an answer: Not a recognised AI program.
+- Claude Mythos (×1): not an answer: Not a recognised AI program.
+- Claude Opus (×1): not an answer: A Claude model tier from 2024, after 2012.
+- Claude Shannon (×1): not an answer: A person (information theorist), not a program.
+- Cliff Shaw (×1): not an answer: A person, co-author of Logic Theorist, not a program.
+- Clock (×1): not an answer: A timekeeping device or generic word, not an AI system.
+- Clova (×1): not an answer: Naver's voice assistant from around 2017, after 2012.
+- Clubhouse Games (×1): not an answer: A Nintendo Switch game collection, not an AI system.
+- Cluely (×1): not an answer: An AI tool for interviews from 2025, after 2012.
+- Cluely is an AI assistant for virtual interviews (×1): not an answer: A sentence describing Cluely, not a program name, and Cluely is post-2012.
+- Clustering (×1): not an answer: A technique, not a named program.
+- CoJACK (×1): **to the Inbox** as CoJACK (race): A cognitive modelling extension of the JACK agent platform from the mid-2000s, so pre-2012.
+- Code generation (×1): not an answer: A general technique, not a named program.
+- Codex (×1): not an answer: OpenAI's code model from 2021, after 2012.
+- Cog (×1): **to the Inbox** as Cog (heisenbug): MIT AI Lab's embodied humanoid robot project from the 1990s, a named AI system.
+- Cognition AI (×1): not an answer: A company founded in the 2020s, after 2012.
+- Cohere (×1): not an answer: A company and model provider founded in 2019, after 2012.
+- Colle System (×1): not an answer: Not a recognised AI program.
+- Colossus Chess (×1): **to the Inbox** as Colossus Chess (leak): A commercial chess engine by Martin Bryant from the late 1970s onward.
+- Combat Chess (×1): not an answer: Not a recognised AI chess program.
+- Combination (×1): not an answer: A general word or technique, not a named program.
+- Common Crawl (×1): not an answer: A web crawl dataset started in 2007, not an AI program.
+- Companies (×1): not an answer: A generic word, not a named AI program.
+- Comparison of cognitive architectures (×1): not an answer: A Wikipedia list article, not a named AI program.
+- Comparison of deep-learning software (×1): not an answer: A Wikipedia list article, not a named AI program.
+- Comparison of machine learning software (×1): not an answer: A Wikipedia list article, not a named AI program.
+- Comparison of speech synthesizers (×1): not an answer: A Wikipedia list article, not a named AI program.
+- Compensation (×1): not an answer: A general word, not an AI program.
+- Competition (×1): not an answer: A general word, not an AI program.
+- Computational creativity (×1): not an answer: A research field, not a named program.
+- Computational linguistics (×1): not an answer: A research field, not a named program.
+- Computer chess (×1): not an answer: A genre or field, not a named program.
+- Computer vision (×1): not an answer: A research field, not a named program.
+- ConceptNet (×1): **to the Inbox** as ConceptNet (race): A semantic network and knowledge base from MIT, first released in 1999.
+- Concepts (×1): not an answer: A general word, not an AI program.
+- Conjugate gradient method (×1): not an answer: A numerical technique, not a named program.
+- Context window (×1): not an answer: A concept, not a named program.
+- Controversies (×1): not an answer: A general word, not an AI program.
+- Convolution (×1): not an answer: A mathematical operation, not a named program.
+- Convolutional neural network (×1): not an answer: A bare technique, not a named program.
+- Copilot (×1): not an answer: Later systems (GitHub Copilot, 2021; Microsoft Copilot, 2023) postdate 2012.
+- Copyright (×1): not an answer: A legal concept, not an AI program.
+- Cortana (×1): not an answer: Microsoft's assistant was released in 2014, after 2012.
+- Creative Labs (×1): not an answer: A company, not an AI program.
+- Cricket (×1): not an answer: A sport, not an AI program.
+- CuckooChess (×1): not an answer: A real chess program, but I am unsure it first appeared before 2012.
+- Cursor (×1): not an answer: The AI code editor dates from 2023, after 2012.
+- Cyber Chess (×1): not an answer: I cannot confirm a chess program by this name.
+- DALL-E (×1): not an answer: Image-generation model released in 2021, after the 2012 cutoff.
+- DBRX (×1): not an answer: Open LLM from Databricks released in 2024.
+- DBpedia (×1): not an answer: A structured knowledge base extracted from Wikipedia, not an AI program, system, or toolkit.
+- Dario Amodei (×1): not an answer: A person, not a program.
+- Data Applied (×1): not an answer: A company name, not an AI program.
+- Data mining (×1): not an answer: A bare technique, not a named program.
+- Data set (×1): not an answer: A generic term for data, not a named AI system.
+- Databricks (×1): not an answer: A company, not an AI program.
+- Datasets (×1): not an answer: A generic term for data, not a named AI system.
+- David Silver (×1): not an answer: A person, not a program.
+- Deaths linked to chatbots (×1): not an answer: A phrase about a topic, not a named AI system.
+- Decisional (×1): not an answer: An adjective, not a named AI program.
+- Declined (×1): not an answer: An ordinary word, not a named AI program.
+- Decoy (×1): not an answer: An ordinary word, not a named AI program.
+- Deep learning (×1): not an answer: A bare technique, not a named program.
+- DeepMind (×1): not an answer: A research company founded in 2010, not a program, and its named systems came later.
+- DeepSeek (×1): not an answer: AI company and models from 2023, after the cutoff.
+- DeepSeek-LLM (×1): not an answer: Language model released in 2023, after the cutoff.
+- DeepSpeech (×1): not an answer: Speech recognition system first released in 2014, after the cutoff.
+- Deepfake (×1): not an answer: A later term for synthetic media, not a named program.
+- Deeplearning4j (×1): not an answer: Deep learning library first released around 2014, after the cutoff.
+- Deflection (×1): not an answer: An ordinary word, not a named AI program.
+- Delfi (×1): not an answer: A news portal, not an AI program.
+- Demis Hassabis (×1): not an answer: A person, not a program.
+- Dependency (×1): not an answer: An ordinary word, not a named AI program.
+- Desperado (×1): not an answer: Not a known pre-2012 AI program; it is better known as a 1995 Western video game.
+- Devin AI (×1): not an answer: Cognition's coding agent was announced in 2024, after the cutoff.
+- Dietrich Dörner (×1): not an answer: A psychologist, not a program.
+- Differentiable neural computer (×1): not an answer: A 2016 DeepMind architecture, after 2012, and a technique rather than a named program.
+- Diffusion (×1): not an answer: A generic technique, not a named program.
+- Donald Michie (×1): not an answer: A person, not a program.
+- Doubao (×1): not an answer: ByteDance's chatbot launched in 2023, after the cutoff.
+- Double check (×1): not an answer: A generic term, not a named AI program.
+- Double descent (×1): not an answer: A machine learning phenomenon, not a program.
+- Douglas Lenat (×1): not an answer: A person, not a program; his system was Cyc.
+- Dragon (×1): not an answer: Too ambiguous to identify a specific pre-2012 AI program.
+- Draw (×1): not an answer: A generic word, not a named AI program.
+- Dream Machine (×1): not an answer: Luma AI's video model is from 2024, after the cutoff.
+- Droidfish (×1): not an answer: An Android chess GUI with engine support, but I am unsure it first appeared before 2012.
+- Drug discovery (×1): not an answer: An application domain, not a named program.
+- Dubrovnik (×1): not an answer: A city, not an AI program.
+- Dunst Opening (×1): not an answer: A chess opening, not a program.
+- Dutch Defence (×1): not an answer: A chess opening, not a program.
+- EGanges (×1): not an answer: Not a recognisable program name.
+- EMUI (×1): not an answer: Huawei's Android user interface, not an AI program.
+- EU AI Act (×1): not an answer: A piece of legislation, not a program.
+- Earth sciences (×1): not an answer: A field of study, not a program.
+- Education (×1): not an answer: A generic term, not a program.
+- Educational (×1): not an answer: A generic adjective, not a program.
+- Elections (×1): not an answer: A generic term, not a program.
+- EleutherAI (×1): not an answer: An AI research collective founded in 2020, not a program, and it postdates 2012.
+- ElevenLabs (×1): not an answer: A voice AI company founded in 2022, so it is neither pre-2012 nor a program.
+- En passant (×1): not an answer: A chess rule, not an AI program.
+- Endgames (×1): not an answer: A chess phase, not an AI program.
+- Engineering (×1): not an answer: A general field, not an AI program.
+- English Defence (×1): not an answer: A chess opening, not an AI program.
+- English Opening (×1): not an answer: A chess opening, not an AI program.
+- Equipment (×1): not an answer: A generic word, not an AI program.
+- Ernie (×1): not an answer: ERNIE is a 2019 Baidu language model and postdates 2012; the Sesame Street character is fictional.
+- Ernie Bot (×1): not an answer: A 2023 Baidu chatbot, which postdates 2012.
+- Eroge (×1): not an answer: A Japanese game genre, not an AI program.
+- Erotic (×1): not an answer: An adjective, not an AI program.
+- Erotic Eroge (×1): not an answer: A game genre phrase, not an AI program.
+- Ethics (×1): not an answer: A field of philosophy, not an AI program.
+- Ethics of AI (×1): not an answer: A field of study, not an AI program.
+- Europe (×1): not an answer: A continent, not an AI program.
+- Evergreen Game (×1): not an answer: A chess term for a famous game, not an AI program.
+- Evi (×1): **to the Inbox** as Evi (race): Evi, the natural-language answer engine and chatbot from True Knowledge, was live before 2012 and was acquired by Amazon in 2012.
+- Exchange (×1): not an answer: A generic word, not an AI program.
+- Expert system (×1): not an answer: A bare technique, which the prompt excludes.
+- Expert systems (×1): not an answer: A bare technique, which the prompt excludes.
+- Explainable AI (×1): not an answer: A research area and concept, not a named program.
+- FAQs (×1): not an answer: A document format, not an AI program.
+- FIDE (×1): not an answer: The international chess federation, not an AI program.
+- FIDE Grand Prix (×1): not an answer: A chess tournament series, not an AI program.
+- FPS (×1): not an answer: A genre of video game, not an AI program.
+- Facebook (×1): not an answer: A social network company, not an AI program.
+- Fairy (×1): not an answer: Too ambiguous to identify as a specific named AI program.
+- Fairy-Max (×1): **to the Inbox** as Fairy-Max (heisenbug): A small chess engine by H.G. Muller, derived from Micro-Max, first released around 2007-2008.
+- Fast chess (×1): not an answer: A chess time control, not a named program.
+- Fei-Fei Li (×1): not an answer: A person, not an AI program.
+- Fernand Gobet (×1): not an answer: A person, not an AI program.
+- Festival Speech Synthesis System (×1): **to the Inbox** as Festival Speech Synthesis System (race): The University of Edinburgh's text-to-speech system, first released in the late 1990s.
+- Fianchetto (×1): not an answer: A chess opening move setup, not a program.
+- Fifty-move rule (×1): not an answer: A chess rule, not an AI program.
+- Fighting (×1): not an answer: A generic word, not a named AI program.
+- Finance (×1): not an answer: A field of study, not an AI program.
+- Fine-tuning (×1): not an answer: A technique, not a named program.
+- Fine-tuning Instruction tuning (×1): not an answer: Techniques, not a named program.
+- Firefly (×1): not an answer: Firefly is a TV show and a name for an algorithm family, not a specific pre-2012 AI program.
+- Flank opening (×1): not an answer: A chess opening category, not a program.
+- Flux (×1): not an answer: Any well-known AI model named Flux is recent, not before 2012.
+- Fool's mate (×1): not an answer: A chess checkmate pattern, not a program.
+- Fork (×1): not an answer: A chess tactic, not a program.
+- Forward chaining (×1): not an answer: An inference technique, not a named program.
+- French Defence (×1): not an answer: A chess opening, not a program.
+- Friendly AI (×1): not an answer: A concept in AI safety, not a named program.
+- Fruit (×1): **to the Inbox** as Fruit (race): A strong chess engine by Fabien Letouzey, released in 2005.
+- GDPR (×1): not an answer: An EU data protection regulation, not an AI program.
+- GLM (×1): not an answer: Generalized linear models are a technique, and the GLM language model is from after 2012.
+- GNOME Chess (×1): not an answer: It is a chess GUI frontend, not an AI program; it drives external engines such as GNU Chess.
+- GPLv3 (×1): not an answer: This is a software license, not an AI program.
+- GPT (×1): not an answer: Generative pre-trained transformer is a model family from 2018 onward and is not a named pre-2012 program.
+- GPT Image (×1): not an answer: It is a later image-generation system, not a pre-2012 program.
+- GPT-3 (×1): not an answer: It was released in 2020, which is after 2012.
+- GPT-3.5 (×1): not an answer: It is a later model from 2022, after 2012.
+- GPT-4 (×1): not an answer: It is a 2023 model, after 2012.
+- GPT-5.5 (×1): not an answer: It is a later model, after 2012.
+- GPT-5.6 (×1): not an answer: It is a later model, after 2012.
+- GPT-6 (×1): not an answer: It is a later model, after 2012.
+- GPT-6.1 (×1): not an answer: It is a later model, after 2012.
+- GPT-J (×1): not an answer: It was released in 2021, after 2012.
+- GPTZero (×1): not an answer: It is an AI-text detector from 2023, after 2012.
+- GPU (×1): not an answer: This is a hardware category, not an AI program.
+- Gambit (×1): not an answer: It is a game-theory toolkit rather than a clearly named AI program in the accepted categories, so I am unsure.
+- Garry Kasparov (×1): not an answer: He is a person, not a program.
+- Gating (×1): not an answer: It is a bare technique, not a named program.
+- Gemini (×1): not an answer: It is Google's 2023 model family, after 2012.
+- Gemini Gemma (×1): not an answer: It is not a recognised pre-2012 program and combines later model names.
+- Gemma (×1): not an answer: It is a 2024 model family, after 2012.
+- Generative AI (×1): not an answer: This is a general concept, not a named program.
+- Generative AI chatbots Arena (×1): not an answer: It is a later benchmarking platform, after 2012.
+- Generative adversarial network (×1): not an answer: It is a technique introduced in 2014, not a named pre-2012 program.
+- Generative artificial intelligence (×1): not an answer: This is a general field, not a named program.
+- Generative engine optimization (×1): not an answer: It is a marketing practice, not an AI program.
+- Generative pre-trained transformer (×1): not an answer: A model architecture family (GPT, 2018 onward), and a technique rather than a named program from before 2012.
+- Genie (×1): not an answer: The named Genie AI models are from 2024 onward, so none predate 2012.
+- Geoffrey Hinton (×1): not an answer: A person, not a program, system, or toolkit.
+- Geometry Expert (×1): **to the Inbox** as Geometry Expert (heisenbug): An automated geometry theorem prover from the 1990s (Chou, Gao and Zhang), predating 2012.
+- Germany (×1): not an answer: A country.
+- GigaChat (×1): not an answer: Sber's chatbot, launched in 2023.
+- Ginkgo (×1): not an answer: A GPU linear algebra library from about 2020, or a biotech company, not a pre-2012 AI program.
+- GitHub (×1): not an answer: A code hosting platform, not an AI program, and founded in 2008 with no AI role.
+- GitHub Copilot (×1): not an answer: An AI coding assistant first released in 2021.
+- Giuoco Piano (×1): not an answer: A chess opening, not a program.
+- Glitch token (×1): not an answer: A concept about language model tokenization, not a named program.
+- GloVe (×1): not an answer: A word embedding method from 2014, after 2012.
+- Glossary (×1): not an answer: A generic word for a list of terms, not an AI program.
+- God (×1): not an answer: Not an AI program.
+- Golf (×1): not an answer: A sport, not an AI program.
+- Google (×1): not an answer: A company, not an AI program.
+- Google Brain (×1): not an answer: A research team founded in 2011, not a named program or system.
+- Google Chrome (×1): not an answer: A web browser, not an AI program.
+- Google DeepMind (×1): not an answer: A company and research lab, not a program, and it came under the Google name after 2014.
+- Google Gemini image generation controversy (×1): not an answer: An event from 2024, not a program.
+- Google Now (×1): not an answer: A predictive assistant launched in 2012, not before 2012.
+- Google Services (×1): not an answer: A generic umbrella term for Google products, not a specific AI program.
+- Google X (×1): not an answer: A research lab, not a named AI program.
+- GooglyMinotaur (×1): not an answer: A joke or fictional name, not a real AI program.
+- Government (×1): not an answer: Not an AI program.
+- Grand strategy (×1): not an answer: A game genre, not an AI program.
+- Grandmaster (×1): not an answer: A chess title, not an AI program.
+- Granite (×1): not an answer: IBM's Granite models date from 2024.
+- Grob's Attack (×1): not an answer: A chess opening, not an AI program.
+- Grok (×1): not an answer: xAI's chatbot, first released in 2023.
+- Grok sexual deepfake scandal (×1): not an answer: A news event, not an AI program.
+- GroupMe (×1): not an answer: A group messaging app, not an AI program.
+- HIARCS (×1): **to the Inbox** as HIARCS (race): A commercial chess engine by Mark Uniacke that was released before 2012.
+- HKChat (×1): not an answer: Not a recognised AI program.
+- HWR (×1): not an answer: An abbreviation for handwriting recognition, a technique rather than a named program.
+- Hailuo AI (×1): not an answer: A MiniMax video model from 2024, after the cutoff.
+- Half-open file (×1): not an answer: A chess term, not an AI program.
+- Halite (×1): not an answer: Two Sigma's AI programming competition from 2016.
+- Hallucination (×1): not an answer: A model failure mode, not a named program.
+- Hardware and infrastructure (×1): not an answer: A general topic, not an AI program.
+- HarmonyOS (×1): not an answer: Huawei's operating system, first released in 2019, and not an AI program.
+- Health (×1): not an answer: A general topic, not an AI program.
+- Healthcare (×1): not an answer: A general topic, not an AI program.
+- Hedgehog (×1): not an answer: An animal, not an AI program.
+- HeyGen (×1): not an answer: A video avatar service from after 2020.
+- HiTech (×1): **to the Inbox** as HiTech (race): A chess program developed at Carnegie Mellon by Hans Berliner in the 1980s.
+- Hiarcs (×1): already added to the Inbox earlier in this run: Same as HIARCS: a chess engine by Mark Uniacke released before 2012.
+- Highway network (×1): not an answer: A neural network architecture from 2015, which is a technique rather than a program.
+- Holmes (×1): not an answer: No well-documented pre-2012 AI program by this name that I can verify.
+- Holmes a new AI created by Wipro . [ 36 ] (×1): not an answer: Wipro's Holmes is a later system, and the guess includes a citation artifact.
+- Horror (×1): not an answer: Not an AI program; it's a genre or word.
+- Houdini (×1): **to the Inbox** as Houdini (race): Robert Houdart's UCI chess engine, first released around 2010-2011, not the escape artist or 3D software.
+- Huawei (×1): not an answer: A company, not a named AI program.
+- Huawei PanGu (×1): not an answer: A large language model first announced in 2021, after the cutoff.
+- Hugging Face (×1): not an answer: A company and platform founded in 2016, not a pre-2012 program.
+- Hypermodernism (×1): not an answer: A chess movement or school of thought, not a program.
+- Hyperparameter (×1): not an answer: A machine learning concept, not a named program.
+- Hypothetical Artificial general intelligence (×1): not an answer: A hypothetical concept, not a named program.
+- IBM (×1): not an answer: A company, not a named AI program.
+- IBM Watsonx (×1): not an answer: An AI platform launched in 2023, after the cutoff.
+- IDA and LIDA (×1): the model's name 'LIDA' is already in the bank: Stan Franklin's cognitive architecture from about 2006, built on the earlier IDA system from the 1990s.
+- IDSIA (×1): not an answer: A research institute, not a program.
+- IRC (×1): not an answer: A chat protocol, not an AI program.
+- Ian Goodfellow (×1): not an answer: A person, not a program.
+- Ice hockey (×1): not an answer: A sport, not an AI program.
+- Ideogram (×1): not an answer: An image generator from 2023, after the cutoff.
+- Ikarus (×1): not an answer: Not confidently identified as a named pre-2012 AI program.
+- Ilya Sutskever (×1): not an answer: A person, not a program.
+- Imagen (×1): not an answer: A Google image model from 2022, after the cutoff.
+- Images (×1): not an answer: A generic word, not a named program.
+- Imitation (×1): not an answer: A generic concept or technique, not a named program.
+- Immortal Game (×1): not an answer: A famous 1851 chess game, not a program.
+- Implementations (×1): not an answer: A generic word, not a named program.
+- In architecture (×1): not an answer: Not a named program.
+- In education (×1): not an answer: Not a named program.
+- In fiction (×1): not an answer: Phrase, not a named AI program.
+- In healthcare (×1): not an answer: Phrase, not a named AI program.
+- In marketing (×1): not an answer: Phrase, not a named AI program.
+- In video games (×1): not an answer: Phrase, not a named AI program.
+- In visual art (×1): not an answer: Phrase, not a named AI program.
+- India (×1): not an answer: A country, not an AI program.
+- Indian Defence (×1): not an answer: A chess opening, not an AI program.
+- Individual (×1): not an answer: Generic word, not an AI program.
+- Industry (×1): not an answer: Generic word, not an AI program.
+- Inference (×1): not an answer: A bare technique, which is excluded.
+- Inference engine (×1): not an answer: A generic component type, not a named program.
+- Inflection AI (×1): not an answer: Founded around 2022, so it is too late.
+- Infobot (×1): **to the Inbox** as Infobot (race): Infobot was a factoid-answering bot from the mid-1990s, and it is a named chatbot-style program.
+- Initiative (×1): not an answer: Generic word, not an AI program.
+- Inkling (×1): not an answer: Unsure of a pre-2012 AI program by this name, so not a member.
+- Institutions (×1): not an answer: Generic word, not an AI program.
+- Intelligent agent AI agent (×1): not an answer: A generic concept, not a named program.
+- Intelligent tutoring system (×1): not an answer: A generic category, not a named program.
+- Interference (×1): not an answer: Generic word, not an AI program.
+- Internet (×1): not an answer: A network, not an AI program.
+- Iron Man (×1): not an answer: Fictional AI (JARVIS-type), which is excluded.
+- Irregular (×1): not an answer: Generic word, not an AI program.
+- It's the Most Terrible Time of the Year (×1): not an answer: A title phrase, not an AI program.
+- Italian Game (×1): not an answer: A chess opening, not an AI program.
+- JSTOR (×1): not an answer: A digital library, not an AI program.
+- Jais (×1): not an answer: Jais is a 2023 large language model, which is later than 2012.
+- James Goodnight (×1): not an answer: A person, the SAS Institute co-founder, not an AI program.
+- Jan Leike (×1): not an answer: A person, an AI alignment researcher, not a program.
+- Jeeney AI (×1): not an answer: No known AI program by this name.
+- John Hopfield (×1): not an answer: A person, the physicist who devised the Hopfield network, not a named program.
+- John Laird (×1): not an answer: A person, the researcher behind Soar, not a program.
+- John McCarthy (×1): not an answer: A person, the computer scientist who coined 'artificial intelligence', not a program.
+- John Schulman (×1): not an answer: A person, an OpenAI researcher, not a program.
+- Jonny (×1): not an answer: Not a recognised AI program.
+- Junior (×1): **to the Inbox** as Junior (race): Junior is a named chess engine from the 1990s, though it is not a common first thought.
+- KV cache (×1): not an answer: A bare technique for transformer inference, and a later one.
+- KaiOS (×1): not an answer: A mobile operating system, not an AI program.
+- Kenneth Colby (×1): not an answer: A person, the creator of PARRY, not a program.
+- Keras (×1): not an answer: A deep learning library first released in 2015, which is after 2012.
+- Kevin Lenzo (×1): not an answer: A person, not an AI program.
+- Key square (×1): not an answer: A chess term, not an AI program.
+- Kik (×1): not an answer: A messaging app, not an AI program.
+- Kimi (×1): not an answer: The Moonshot AI chatbot, which launched in 2023.
+- Kimi Code (×1): not an answer: A later product from the Kimi line, not from before 2012.
+- Kimi Kimi Code (×1): not an answer: Not a recognised AI program; it is a joke entry.
+- King (×1): not an answer: A chess piece, not an AI program.
+- King walk (×1): not an answer: A chess move, not an AI program.
+- King's Gambit (×1): not an answer: A chess opening, not an AI program.
+- Kling (×1): not an answer: A 2024 AI video model, which is later than 2012.
+- Knight (×1): not an answer: A chess piece, not an AI program.
+- KnightCap (×1): **to the Inbox** as KnightCap (race): A 1998 chess program that learned through TDLeaf-style temporal-difference learning, from Baxter, Tridgell and Weaver.
+- Knowledge acquisition (×1): not an answer: A process or subfield of expert-system building, not a named program.
+- Knowledge bases (×1): not an answer: A generic concept, not a named AI program.
+- Knowledge representation (×1): not an answer: A bare technique, not a named program.
+- KnowledgeBench (×1): not an answer: I cannot identify a pre-2012 AI program by this name.
+- Komodo engine (×1): the model's name 'Komodo' is already in the bank: A strong UCI chess engine first released in 2010.
+- Kotok-McCarthy (×1): **to the Inbox** as Kotok-McCarthy (race): A 1962 MIT chess program written by Alan Kotok and John McCarthy.
+- LLM-as-a-Judge (×1): not an answer: A post-2023 evaluation technique, not a pre-2012 program.
+- LLaMA (×1): not an answer: A language model released in 2023, after 2012.
+- LM Studio (×1): not an answer: A local LLM application that appeared after 2012.
+- LMArena (×1): not an answer: A model evaluation platform from 2023, after 2012.
+- LaMDA (×1): not an answer: A Google language model announced in 2021, after 2012.
+- Laguna S (×1): not an answer: I cannot identify a pre-2012 AI program by this name.
+- LangChain (×1): not an answer: An LLM application framework from 2022, after 2012.
+- Language (×1): not an answer: A generic word, not a named AI program.
+- Language and online services (×1): not an answer: A generic phrase, not a named AI program.
+- Language model (×1): not an answer: A generic technique, not a named program.
+- Language model benchmark (×1): not an answer: A generic category of evaluation, not a named program.
+- Larch Prover (×1): **to the Inbox** as Larch Prover (heisenbug): A theorem prover from the Larch project at MIT and DEC SRC in the late 1980s and early 1990s.
+- Large (×1): not an answer: An incomplete or generic term, not a named program.
+- Legal expert system (×1): not an answer: A generic category, not a specifically named program.
+- Lego Chess (×1): not an answer: I cannot identify a named AI chess program by this name.
+- Leo (×1): not an answer: I cannot identify a pre-2012 AI program by this name.
+- Lethal autonomous weapons (×1): not an answer: A category of weapons, not a named AI program.
+- Lewis chessmen (×1): not an answer: Medieval physical chess pieces, not an AI program.
+- Liang Wenfeng (×1): not an answer: A person (founder of High-Flyer and DeepSeek), not an AI program.
+- Libratus (×1): not an answer: A poker AI from 2017, after the 2012 cutoff.
+- Light-gun (×1): not an answer: A light gun input device, not an AI program.
+- Linux (×1): not an answer: An operating system kernel, not an AI program.
+- List (×1): not an answer: A generic data structure, not a named AI program.
+- List of AI-assisted software development tools (×1): not an answer: A Wikipedia list page, not a program.
+- List of LLMs (×1): not an answer: A list page, not a program.
+- List of artificial intelligence algorithms (×1): not an answer: A list of techniques, not a named program.
+- List of artificial intelligence companies (×1): not an answer: A list page, not a program.
+- List of artificial intelligence journals (×1): not an answer: A list page, not a program.
+- List of cognitive architectures (×1): not an answer: A list page, not a program.
+- List of large language models (×1): not an answer: A list page, not a program.
+- List of speech recognition software (×1): not an answer: A list page, not a program.
+- Lists of open-source artificial intelligence software (×1): not an answer: A list page, not a program.
+- Llama (×1): not an answer: Meta's large language model from 2023, after the 2012 cutoff.
+- Loebner Prize (×1): not an answer: A competition, not an AI program.
+- Logic programs (×1): not an answer: A programming paradigm category, not a named program.
+- London System (×1): not an answer: A chess opening, not an AI program.
+- Loss functions (×1): not an answer: A machine learning concept, not a named program.
+- Lotfi A. Zadeh (×1): not an answer: A person (fuzzy logic pioneer), not an AI program.
+- Lucas Chess (×1): not an answer: A chess training GUI, and I am unsure it first appeared before 2012.
+- Lucena position (×1): not an answer: A chess endgame position, not an AI program.
+- Lumo (×1): not an answer: Proton's chatbot from 2025, after the 2012 cutoff.
+- Lumo [ 10 ] (×1): not an answer: Proton's chatbot from 2025, after the 2012 cutoff; the bracketed citation is not part of the name.
+- MChess Pro (×1): **to the Inbox** as MChess Pro (heisenbug): A commercial chess program from the 1980s to 1990s, so it predates 2012 but is very obscure.
+- MIT (×1): not an answer: A university, not an AI program.
+- MIT Media Lab (×1): not an answer: A research lab, not an AI program.
+- ML (×1): not an answer: Machine learning is a field or technique, not a named program.
+- MMLU (×1): not an answer: A benchmark introduced in 2020, so it is too recent and is not a program.
+- MMO (×1): not an answer: A game genre, not an AI program.
+- MMOFPS (×1): not an answer: A game genre, not an AI program.
+- MMORPG (×1): not an answer: A game genre, not an AI program.
+- MMORTS (×1): not an answer: A game genre, not an AI program.
+- MMOTBS (×1): not an answer: A game genre, not an AI program.
+- MOBA (×1): not an answer: A game genre, not an AI program.
+- MS-DOS (×1): not an answer: An operating system, not an AI program.
+- MUD (×1): not an answer: A type of text game, not an AI program.
+- Mac (×1): not an answer: A family of computers, not an AI program.
+- Machine learning In-context learning (×1): not an answer: A technique, and a later one, not a named program.
+- Machine learning in bioinformatics (×1): not an answer: A broad application area, not a named program.
+- Machine learning in earth sciences (×1): not an answer: A broad application area, not a named program.
+- Machine learning in physics (×1): not an answer: A broad application area, not a named program.
+- Major goals (×1): not an answer: Not a recognised AI program or system.
+- Mamba (×1): not an answer: A state-space model architecture from 2023, after 2012.
+- Manus (×1): not an answer: An AI agent released in 2025, after 2012.
+- Maple (×1): not an answer: A computer algebra system, not an AI program.
+- Marcel A. Just (×1): not an answer: A cognitive neuroscientist, not a program.
+- Marcus Hutter (×1): not an answer: A researcher, not a program.
+- Markov chain (×1): not an answer: A mathematical technique, not a named program.
+- Marvin Minsky (×1): not an answer: A person, not a program.
+- Maróczy Bind (×1): not an answer: It is a chess pawn structure, not an AI program.
+- Matchbox Educable Noughts and Crosses Engine (×1): **to the Inbox** as MENACE (race): Donald Michie's 1961 tic-tac-toe learning machine built from matchboxes, a named early AI system.
+- Mathematics (×1): not an answer: It is a field of study, not an AI program.
+- Mathematics and artificial intelligence (×1): not an answer: It is a journal, not an AI program.
+- Maze (×1): not an answer: It is a generic term, not a named AI program.
+- Mechanical Turk (×1): not an answer: The 18th-century chess hoax was not AI, and Amazon's crowdsourcing platform is not an AI program.
+- Mechanistic interpretability (×1): not an answer: It is a research technique, not a named program.
+- Medical expert systems (×1): not an answer: It is a generic category, not a specific named system.
+- Melomics (×1): **to the Inbox** as Melomics (heisenbug): A named algorithmic music composition system from the University of Málaga, developed around 2010 to 2011.
+- Meta (×1): not an answer: It is a company, not an AI program.
+- MiMo (×1): not an answer: It is a recent language model family, too late for the pre-2012 requirement.
+- Microchess (×1): **to the Inbox** as Microchess (race): A 1978 chess program for early microcomputers by Peter Jennings.
+- Microsoft (×1): not an answer: It is a company, not an AI program.
+- Microsoft AI (×1): not an answer: It is a company division, not an AI program.
+- Microsoft Cognitive Toolkit (×1): not an answer: CNTK was first released in 2016, after the cutoff.
+- Middlegame (×1): not an answer: It is a chess phase, not an AI program.
+- Midjourney (×1): not an answer: It is an image generator from 2022, too late.
+- Military (×1): not an answer: It is a generic term, not an AI program.
+- Military applications AI warfare (×1): not an answer: It is a generic topic, not a named program.
+- Military applications of artificial intelligence (×1): not an answer: It is a generic topic, not a named program.
+- MindsDB (×1): not an answer: It was first released around 2018, after the cutoff.
+- Mindscape (×1): not an answer: It is a game publisher, not an AI program.
+- Minerva (×1): not an answer: The well-known Minerva is Google's 2022 language model, and the older memory model is too uncertain to accept.
+- MiniMax (×1): not an answer: Minimax is a search technique, and the AI company is too recent.
+- Minority attack (×1): not an answer: It is a chess pawn-break strategy, not an AI program.
+- Mira Murati (×1): not an answer: A person, not an AI program.
+- Mistral (×1): not an answer: Mistral AI's models date from 2023, after the 2012 cutoff.
+- Mistral AI (×1): not an answer: A company, and founded in 2023.
+- Mistral Vibe (×1): not an answer: Not a recognised pre-2012 AI system.
+- Mittens (×1): not an answer: Not a recognised AI program.
+- Model compression Knowledge distillation (×1): not an answer: A bare technique, not a named program.
+- Model-based reasoning (×1): not an answer: A bare technique, not a named program.
+- Models (×1): not an answer: Too generic to name a specific program.
+- Modern Benoni (×1): not an answer: A chess opening, not an AI program.
+- Modern Defence (×1): not an answer: A chess opening, not an AI program.
+- Moonshot AI (×1): not an answer: A company founded after 2012.
+- Mosaic ML (×1): not an answer: A company founded around 2021, after the cutoff.
+- MuZero (×1): not an answer: Published by DeepMind in 2019, after the cutoff.
+- Multimodal AI (×1): not an answer: A general category, not a named program.
+- Multimodality (×1): not an answer: A general concept, not a named program.
+- Muse Glimmer (×1): not an answer: Not a recognised AI program.
+- Muse Spark (×1): not an answer: Not a recognised pre-2012 AI program.
+- Music (×1): not an answer: Too generic to name a specific program.
+- Music and artificial intelligence (×1): not an answer: A field or topic, not a named program.
+- Music generation Riffusion (×1): not an answer: Riffusion dates from 2022, after the cutoff.
+- Mycroft (×1): not an answer: The voice assistant launched in 2015; the name is better known as a fictional AI.
+- NLG (×1): not an answer: A field of study, not a named program.
+- NLP (×1): not an answer: A field of study, not a named program.
+- NMT (×1): not an answer: A technique, not a named program.
+- Najdorf (×1): not an answer: A chess opening variation, not an AI program.
+- Nationalism (×1): not an answer: A political ideology, not an AI program.
+- Natural language processing (×1): not an answer: A field and technique, not a named program.
+- Naum (×1): not an answer: No known AI program by this name.
+- Navier–Stokes priority controversy (×1): not an answer: A mathematics history dispute, not an AI program.
+- Nemotron (×1): not an answer: An NVIDIA model family from well after 2012.
+- Neural Designer (×1): not an answer: Commercial neural network software, and I cannot confirm it first appeared before 2012.
+- Neural network architectures (×1): not an answer: A general technique category, not a named program.
+- Neural processing unit TPU (×1): not an answer: Hardware, and Google's TPU dates from 2016.
+- New Bulgarian University (×1): not an answer: A university, not an AI program.
+- Noam Shazeer (×1): not an answer: A person, not an AI program.
+- Normalization (×1): not an answer: A general technique, not a named program.
+- North American (×1): not an answer: Not an AI program.
+- Notable games (×1): not an answer: A generic phrase, not a named program.
+- Nvidia (×1): not an answer: A hardware company, not an AI program.
+- OCR (×1): not an answer: A technique for text recognition, not a named program.
+- ONNX (×1): not an answer: An open model format first released in 2017.
+- Oasis (×1): not an answer: Not a pre-2012 AI program that I can identify.
+- Ollama (×1): not an answer: A local LLM runner first released around 2023.
+- Olympic (×1): not an answer: Not an AI program.
+- Olympics (×1): not an answer: Not an AI program.
+- Online chess (×1): not an answer: A generic activity, not a named program.
+- Open Game (×1): not an answer: A generic phrase, not a named AI program.
+- Open file (×1): not an answer: A generic operation, not an AI program.
+- Open weights (×1): not an answer: A licensing and distribution concept, not a program.
+- Open-source (×1): not an answer: A licensing concept, not a named program.
+- Open-source AI (×1): not an answer: A category description, not a named AI program.
+- OpenAI (×1): not an answer: Company founded in 2015, so not an AI program from before 2012.
+- OpenAI Codex (×1): not an answer: Released in 2021, after the 2012 cutoff.
+- OpenAI Five (×1): not an answer: Dota 2 agent from 2019, after the 2012 cutoff.
+- OpenClaw (×1): not an answer: Not a recognised pre-2012 AI system.
+- OpenCog Prime (×1): the model's name 'OpenCog' is **in the Inbox only: still rejected in play**: OpenCog is a named AI framework first released around 2008, though the 'Prime' architecture is a specialised, obscure subset.
+- OpenKBM (×1): not an answer: Not a recognised AI system.
+- OpenRouter (×1): not an answer: LLM routing service from the 2020s, after the cutoff.
+- OpenVINO (×1): not an answer: Intel inference toolkit first released in 2018.
+- Openings (×1): not an answer: A chess term for opening phases, not a program.
+- Opera Game (×1): not an answer: A famous 1858 chess game by Morphy, not an AI program.
+- Opposition to AI data centers (×1): not an answer: A social movement, not an AI program.
+- Organizations (×1): not an answer: A generic word, not an AI program.
+- Oriol Vinyals (×1): not an answer: A researcher's name, not an AI program.
+- Other (×1): not an answer: A generic word, not an AI program.
+- Others (×1): not an answer: A generic word, not an AI program.
+- Otter.ai (×1): not an answer: Transcription service from around 2016, after the cutoff.
+- Otto-Friedrich University (×1): not an answer: A university, not an AI program.
+- Outline (×1): not an answer: A generic word, not an AI program.
+- Outpost (×1): not an answer: A generic word, not an AI program.
+- Overfitting (×1): not an answer: A machine-learning concept, not a named program.
+- Overloading (×1): not an answer: A programming concept, not an AI program.
+- Owen's Defence (×1): not an answer: A chess opening, not an AI program.
+- PGN (×1): not an answer: Portable Game Notation, a chess file format, not an AI program.
+- PHP2Shell (×1): not an answer: Not a recognised AI system.
+- PROPHET system (×1): **to the Inbox** as PROPHET (race): PROPHET was a 1970s BBN knowledge-based expert system, so it predates 2012.
+- PaLM (×1): not an answer: PaLM is a 2022 Google language model, which is too recent.
+- PagedAttention (×1): not an answer: PagedAttention is a 2023 inference technique, not a named AI program.
+- PanGu (×1): not an answer: PanGu is Huawei's model family from 2021, which is too recent.
+- Parameter (×1): not an answer: A parameter is a generic model concept, not a named AI program.
+- Parameter Hyperparameter (×1): not an answer: This is a pair of generic ML terms, not a named AI program.
+- Party (×1): not an answer: Party is not an AI program.
+- Paul Werbos (×1): not an answer: This is a person, not an AI program.
+- Pause Giant AI Experiments (×1): not an answer: This is a 2023 open letter, not an AI program.
+- Pawn (×1): not an answer: A pawn is a chess piece, not an AI program.
+- Pawn promotion (×1): not an answer: Pawn promotion is a chess rule, not an AI program.
+- Pawn storm (×1): not an answer: A pawn storm is a chess tactic, not an AI program.
+- Pawn structure (×1): not an answer: Pawn structure is a chess concept, not an AI program.
+- Pawns (×1): not an answer: Pawns are chess pieces, not an AI program.
+- Pawns backward (×1): not an answer: This is not a named AI program.
+- People (×1): not an answer: People is not an AI program.
+- Percy Liang (×1): not an answer: This is a person, not an AI program.
+- Perl (×1): not an answer: Perl is a programming language, not an AI program.
+- Perpetual check (×1): not an answer: Perpetual check is a chess concept, not an AI program.
+- Perplexity (×1): not an answer: Perplexity is a 2022 AI search tool, and also a metric, so it is too recent or not a program.
+- Perplexity AI (×1): not an answer: Perplexity AI launched in 2022, which is too recent.
+- Phi (×1): not an answer: Microsoft's Phi models date from 2023, which is too recent.
+- Philosophy (×1): not an answer: Philosophy is not an AI program.
+- Physical artificial intelligence (×1): not an answer: This is a general concept, not a named AI program.
+- Physics (×1): not an answer: Physics is not an AI program.
+- Physics-informed neural networks (×1): not an answer: A modelling technique, not a named AI program, system, or toolkit.
+- Piece values (×1): not an answer: A chess concept, not an AI program.
+- Pieces (×1): not an answer: Not an AI program; a generic word for chess pieces.
+- Pieces King (×1): not an answer: Not a recognised AI program.
+- Pin (×1): not an answer: A chess tactic, not an AI program.
+- Pirc Defence (×1): not an answer: A chess opening, not an AI program.
+- Planning (×1): not an answer: A generic AI technique, not a named program.
+- Platformer (×1): not an answer: A video game genre, not an AI program.
+- Play Magnus (×1): not an answer: A chess app first released in 2013, after the 2012 cutoff.
+- Playchess (×1): not an answer: An online chess server, not an AI program.
+- Pocket Fritz (×1): **to the Inbox** as Pocket Fritz (race): A ChessBase chess engine for handhelds, released in the early 2000s.
+- Poe (×1): not an answer: Quora's chatbot aggregator, launched in 2022.
+- Poe * Qwen (×1): not an answer: Not a recognised AI program; a recent combination of names.
+- Policy gradient (×1): not an answer: A reinforcement learning technique, not a named program.
+- Political (×1): not an answer: Not an AI program.
+- PolyAnalyst (×1): not an answer: A data analytics platform, not clearly an AI program, so unsure.
+- Portal (×1): not an answer: A video game, not an AI program.
+- Power Chess (×1): not an answer: A chess game; not confident it is a named AI program, so unsure.
+- Premove (×1): not an answer: A chess interface feature, not an AI program.
+- Procedural reasoning systems (×1): the model's name 'Procedural Reasoning System' is already in the bank: A named SRI agent reasoning architecture from the late 1980s.
+- Production system (×1): not an answer: A generic rule-based paradigm, not a named program.
+- Progress (×1): not an answer: Not an AI program.
+- Project Debater (×1): not an answer: An IBM system first shown in 2018, after the cutoff.
+- Project Panama (×1): not an answer: Not a recognised AI program.
+- Projects (×1): not an answer: Not an AI program.
+- Prompt engineering In-context learning (×1): not an answer: Describes techniques from the LLM era, not a named program.
+- Propaganda (×1): not an answer: A word for persuasive messaging, not an AI program.
+- Prophylaxis (×1): not an answer: A chess term for preventive moves, not an AI program.
+- Proprietary (×1): not an answer: An adjective, not a named AI program.
+- Proton AG (×1): not an answer: A company, not an AI program.
+- Psi-Theory (×1): not an answer: A psychological theory, not a named program; the software is MicroPsi.
+- Pure Chess (×1): not an answer: Not a recognised pre-2012 chess engine or AI program.
+- Puzzle (×1): not an answer: A generic word, not a named AI program.
+- PyChess (×1): not an answer: A chess GUI front-end that drives external engines, not an AI itself.
+- PyTorch (×1): not an answer: Released in 2016, after the 2012 cutoff.
+- Q-learning (×1): not an answer: A bare reinforcement learning technique, not a program.
+- Quantum machine learning (×1): not an answer: A field or technique, not a named program.
+- Queen (×1): not an answer: A chess piece or band, not an AI program.
+- Queen sacrifice (×1): not an answer: A chess tactic, not an AI program.
+- Queen vs. pawn (×1): not an answer: A chess endgame description, not an AI program.
+- Queen vs. rook (×1): not an answer: A chess endgame description, not an AI program.
+- Queen's Gambit (×1): not an answer: A chess opening, not an AI program.
+- Quick (×1): not an answer: A generic word, not a named AI program.
+- Quiz (×1): not an answer: A generic word, not a named AI program.
+- Quoc V. Le (×1): not an answer: A researcher's name, not an AI program.
+- Qwen (×1): not an answer: A model family first released in 2023, after the cutoff.
+- R-CNN (×1): not an answer: Introduced in 2013, after the 2012 cutoff.
+- RAG (×1): not an answer: A retrieval technique from 2020, not a pre-2012 program.
+- REBEL (×1): not an answer: A relation extraction model from after 2012, and I am unsure of any earlier instance.
+- RLHF (×1): not an answer: A training technique, not a named program.
+- RTS (×1): not an answer: Abbreviation for real-time strategy, a game genre, not a named AI program.
+- RTT (×1): not an answer: Not a named AI program; an unrelated networking or timing term.
+- Racing (×1): not an answer: A generic word or game genre, not a named AI program.
+- Radiohead (×1): not an answer: A rock band, not an AI program.
+- Rapid (×1): not an answer: Too generic to name a specific AI program.
+- Rating system (×1): not an answer: A generic category, not a named AI program.
+- Reasoning (×1): not an answer: A generic concept or technique, not a named program.
+- Reasoning model (×1): not an answer: A post-2012 category of model, not a named program.
+- Reasoning system (×1): not an answer: A generic category, not a named AI program.
+- Recraft (×1): not an answer: An image-generation service launched well after 2012.
+- Rectifier (×1): not an answer: A neural network activation function, which is a technique, not a program.
+- Recurrent neural network (×1): not an answer: A bare technique, not a named program.
+- Recursive self-improvement (×1): not an answer: A hypothetical concept, not a named program.
+- Reflection (×1): not an answer: A generic programming technique, not an AI program.
+- Regression (×1): not an answer: A statistical technique, not a named program.
+- Regression Bias–variance tradeoff (×1): not an answer: A statistical concept, not a named program.
+- Regularization (×1): not an answer: A bare technique, not a named program.
+- Regulation (×1): not an answer: A generic word, not an AI program.
+- Reinforcement learning Q-learning (×1): not an answer: A bare technique, not a named program.
+- Related (×1): not an answer: A generic word, not an AI program.
+- Removal of Sam Altman from OpenAI (×1): not an answer: A 2023 corporate event, not an AI program.
+- Rensselaer Polytechnic Institute (×1): not an answer: A university, not an AI program.
+- Replit (×1): not an answer: An online IDE founded in 2016, not a pre-2012 AI program.
+- Replit Agent (×1): not an answer: A later AI coding agent, not from before 2012.
+- Rete algorithm (×1): not an answer: A pattern-matching technique used in expert systems, not a named program.
+- Richard Wallace (×1): not an answer: A person, the creator of the ALICE chatbot, not a program.
+- Riffusion (×1): not an answer: A 2022 diffusion model for music, so it is later than 2012.
+- Rob Pike (×1): not an answer: A person, a Go and Unix developer, not an AI program.
+- Robby Garner (×1): not an answer: A person, the developer of the Robby chatbot, not a program.
+- Robot control (×1): not an answer: A general technique or field, not a named program.
+- Robot learning (×1): not an answer: A general technique or field, not a named program.
+- Robotics (×1): not an answer: A field of engineering, not a named program.
+- Robotics and transportation (×1): not an answer: A subject area, not a named program.
+- Rodney Brooks (×1): not an answer: A person, a robotics researcher, not a program.
+- Roguelike (×1): not an answer: A game genre, not a named AI program.
+- Role-playing (×1): not an answer: A game genre, not a named AI program.
+- Rollo Carpenter (×1): not an answer: A person, the creator of Jabberwacky and Cleverbot, not a program.
+- Romantic chess (×1): not an answer: A historical chess playing style, not a program.
+- Rook (×1): not an answer: A chess piece, not an AI program.
+- Royal Society (×1): not an answer: A scientific academy, not an AI program.
+- Rugby union (×1): not an answer: A sport, not an AI program.
+- Rules (×1): not an answer: A generic term, not a named AI program.
+- Runway Gen (×1): not an answer: A generative video model from after 2012.
+- Ruy Lopez (×1): not an answer: A chess opening, not an AI program.
+- Rybka [ 1 ] (×1): the model's name 'Rybka' is **in the Inbox only: still rejected in play**: A named chess engine first released in 2005, though fairly few players would name it.
+- Réti Opening (×1): not an answer: A chess opening, not an AI program.
+- SARSA (×1): not an answer: A reinforcement learning algorithm, which is a bare technique rather than a named program.
+- SGD (×1): not an answer: Stochastic gradient descent, a bare optimisation technique.
+- SILVIA (×1): not an answer: Not confidently identified as a pre-2012 AI program.
+- Sacrifice (×1): not an answer: A chess move concept, not an AI program.
+- Saitek (×1): not an answer: Saitek is a chess computer hardware brand, not a named AI program.
+- Sam Altman (×1): not an answer: Sam Altman is a person, not a program.
+- Samuel Checkers-playing Program (×1): **to the Inbox** as Samuel Checkers-playing Program (leak): Arthur Samuel's self-learning checkers program dates from the 1950s and is a named early machine learning system.
+- Sargon (×1): **to the Inbox** as Sargon (npe): Sargon is a named chess program first released in 1978.
+- Sarvam AI (×1): not an answer: Sarvam AI is a company founded in 2023, so it is later than 2012.
+- Sberbank (×1): not an answer: Sberbank is a bank, not an AI program.
+- Scachs d'amor (×1): not an answer: Scachs d'amor is a 1514 chess poem, not an AI program.
+- Scheveningen (×1): not an answer: Scheveningen is a chess opening variation, not an AI program.
+- Scholar's mate (×1): not an answer: Scholar's mate is a chess checkmate pattern, not an AI program.
+- School of chess (×1): not an answer: This is a generic phrase for a chess teaching approach, not a named AI program.
+- Science (×1): not an answer: Science is a general field, not a named AI program.
+- Score sheets (×1): not an answer: Score sheets are paper records, not an AI program.
+- Scotch Game (×1): not an answer: The Scotch Game is a chess opening, not an AI program.
+- Seed (×1): not an answer: Seed is a generic term, not a named AI program.
+- Seedance (×1): not an answer: Seedance is a ByteDance video generation model from the 2020s, so it is later than 2012.
+- Sega Chess (×1): not an answer: Uncertain whether this is a named chess program; not confirmed, so treated as a non-member.
+- Self-supervised learning (×1): not an answer: Self-supervised learning is a technique, not a named program.
+- Senior (×1): not an answer: Senior is a job level or generic word, not an AI program.
+- Seq2seq (×1): not an answer: Seq2seq is a technique introduced in 2014, which is later than 2012 and is not a named program.
+- Seymour Papert (×1): not an answer: Seymour Papert is a person, not a program.
+- Shogi (×1): not an answer: Shogi is a board game, not an AI program.
+- Shoot 'em ups (×1): not an answer: Shoot 'em ups are a video game genre, not an AI program.
+- Shredder (×1): **to the Inbox** as Shredder (race): Shredder is a named chess engine first released in the 1990s by Stefan Meyer-Kahlen.
+- Shun'ichi Amari (×1): not an answer: Shun'ichi Amari is a person, not a program.
+- Sigmoid (×1): not an answer: Sigmoid is a mathematical function, not an AI program.
+- Simulation (×1): not an answer: A generic word for a technique or field, not a named AI program.
+- Singapore (×1): not an answer: A country, not an AI program.
+- Sjeng (×1): **to the Inbox** as Sjeng (leak): A chess engine by Gian-Carlo Pascutto, first released in the early 2000s, well before 2012.
+- Skateboarding (×1): not an answer: A sport, not an AI program.
+- Skewer (×1): not an answer: A chess tactic term, not an AI program.
+- Slav Defence (×1): not an answer: A chess opening, not an AI program.
+- SmarThink (×1): not an answer: I cannot identify a reference for it as a named AI program.
+- Smart grid (×1): not an answer: An electrical power concept, not an AI program.
+- Snowboarding (×1): not an answer: A sport, not an AI program.
+- Social (×1): not an answer: A vague word, not a named AI program.
+- Society of Mind (×1): not an answer: Minsky's theory and book, not a program.
+- Socrates II (×1): not an answer: I cannot confirm it as a named pre-2012 AI program.
+- Softmax (×1): not an answer: A mathematical function, not an AI program.
+- Software (×1): not an answer: A generic term, not a named AI program.
+- Solving (×1): not an answer: A generic word, not a named AI program.
+- Solving chess (×1): not an answer: A research goal, not a named AI program.
+- Sora (×1): not an answer: OpenAI's video model from 2024, which is after 2012.
+- South Africa (×1): not an answer: A country, not an AI program.
+- Sovereign AI (×1): not an answer: A policy concept, not a named AI program.
+- Spain (×1): not an answer: A country, not an AI program.
+- Sparrow (×1): not an answer: DeepMind's dialogue agent from 2022, which is after 2012.
+- Speaktoit (×1): **to the Inbox** as Speaktoit (race): A consumer chatbot and voice assistant app that launched around 2010 and later became Api.ai.
+- Speech recognition Whisper (×1): not an answer: OpenAI's Whisper is from 2022, which is after 2012.
+- Sports (×1): not an answer: A generic category, not an AI program.
+- Stalemate (×1): not an answer: A chess rule outcome, not an AI program.
+- Stan Franklin (×1): not an answer: A person (cognitive scientist behind IDA/LIDA), not a named AI program.
+- Star Wars Chess (×1): not an answer: A chess-themed game, not an AI program or engine.
+- Statement on AI Extinction Risk (×1): not an answer: A 2023 open letter, not an AI program.
+- Staunton (×1): not an answer: A chess piece design, not an AI program.
+- StepFun (×1): not an answer: A Chinese AI company founded after 2012, and not a program.
+- Stockfish AI (×1): the model's name 'Stockfish' is already in the bank: The Stockfish chess engine first released in 2008.
+- Strategy (×1): not an answer: A generic word, not a named program.
+- Study (×1): not an answer: A generic word, not a named program.
+- Subsumption architectures (×1): not an answer: A bare technique (Brooks' architecture style), which is excluded.
+- Sumo (×1): not an answer: Not a known AI program; SUMO is a traffic simulator, not AI.
+- Suno (×1): not an answer: An AI music generator from 2023, after 2012.
+- Survival (×1): not an answer: A generic word, not a named program.
+- Swindle (×1): not an answer: Not a recognised named AI program.
+- Symbolic (×1): not an answer: A generic adjective, not a named program.
+- Symbolic AI (×1): not an answer: A paradigm, not a named program.
+- Synthesia (×1): not an answer: An AI video company founded in 2017, after 2012.
+- Synthetic Environment for Analysis and Simulations (×1): not an answer: A simulation framework, not a recognised AI program.
+- Synthetic data (×1): not an answer: A concept, not a named program.
+- Synthetic media (×1): not an answer: A concept, not a named program.
+- T5 (×1): not an answer: Google's text-to-text transformer, first released in 2019.
+- TBS (×1): not an answer: Not a recognised AI program.
+- TBT (×1): not an answer: Not a recognised AI program.
+- TCEC (×1): not an answer: A computer chess tournament, not a program.
+- TPS (×1): not an answer: Not a recognised AI program.
+- TPU (×1): not an answer: Google's hardware accelerator, not an AI program.
+- Table (×1): not an answer: A generic data-structure term, not a named AI program.
+- Tablebase (×1): not an answer: Endgame tablebases are precomputed lookup data, not a named AI program.
+- Tabnine (×1): not an answer: AI code-completion tool first released in the late 2010s, after 2012.
+- Tactical RPG (×1): not an answer: A video game genre, not an AI program.
+- Tactics (×1): not an answer: A generic term, not a named AI program.
+- Takeo Kanade (×1): not an answer: A computer vision researcher, not a program.
+- Tarrasch rule (×1): not an answer: A chess heuristic, not a named AI program.
+- Tay (×1): not an answer: Microsoft's chatbot launched in 2016, after 2012.
+- Taylor Swift deepfake pornography controversy (×1): not an answer: A 2024 news event, not an AI program.
+- Team (×1): not an answer: A generic word, not a named AI program.
+- Technology Innovation Institute (×1): not an answer: A research organisation, not a program; its Falcon models are from 2023.
+- Tempo (×1): not an answer: A musical term, not a named AI program.
+- Tencent (×1): not an answer: A company, not an AI program.
+- Tencent Yuanbao (×1): not an answer: A chatbot launched in 2024, after 2012.
+- Tennis (×1): not an answer: A sport, not an AI program.
+- TensorFlow (×1): not an answer: Google's machine learning library first released in November 2015, after 2012.
+- Term indexing (×1): not an answer: A technique for automated reasoning, not a named program.
+- Terms (×1): not an answer: A generic word, not a named AI program.
+- Terry Winograd (×1): not an answer: A person, not a program; his SHRDLU system is not the name given.
+- Text (×1): not an answer: A generic word, not a named AI program.
+- Text corpus (×1): not an answer: A data collection, not an AI program.
+- Text-to-image models Aurora (×1): not an answer: A generative model family from the 2020s, after 2012.
+- Text-to-video models Dream Machine (×1): not an answer: A video model launched by Luma in 2024, after 2012.
+- The City University of New York (×1): not an answer: A university, not an AI program.
+- The Pile (×1): not an answer: A training dataset released in 2020, not a pre-2012 AI program.
+- Theory (×1): not an answer: A general word, not a named AI program.
+- Theory table (×1): not an answer: A generic term, not a named AI program.
+- Time control (×1): not an answer: A chess rule concept, not an AI program.
+- Timeline (×1): not an answer: A generic term, not a named AI program.
+- Titles (×1): not an answer: A generic term, not a named AI program.
+- Tizen (×1): not an answer: A Linux-based operating system, not an AI program.
+- Tokenization (×1): not an answer: A bare technique, not a named program.
+- Torre Attack (×1): not an answer: A chess opening, not an AI program.
+- Touch-move rule (×1): not an answer: A chess rule, not an AI program.
+- Tournaments (×1): not an answer: A generic term, not a named AI program.
+- Training (×1): not an answer: A bare technique, not a named program.
+- Transformer (×1): not an answer: A neural architecture from 2017, and a bare technique rather than a named system.
+- Transformer Vision transformer (×1): not an answer: A later architecture (2020) and not a pre-2012 named system.
+- Translation (×1): not an answer: A generic task, not a named AI program.
+- Transposition (×1): not an answer: A chess concept or technique, not a named AI program.
+- Trap (×1): not an answer: A generic term, not a named AI program.
+- Trellis Data (×1): not an answer: Not a recognised pre-2012 named AI program.
+- True Knowledge (×1): **to the Inbox** as True Knowledge (race): A natural-language question-answering system launched around 2007 by a company of the same name.
+- Turing test (×1): not an answer: A test of machine intelligence, not a program.
+- Turochamp (×1): **to the Inbox** as Turochamp (race): An early chess-playing program by Alan Turing and David Champernowne, first described in 1948.
+- Twitter (×1): not an answer: A social media platform, not an AI program.
+- Two Sigma (×1): not an answer: A financial company, not an AI program.
+- US (×1): not an answer: A country abbreviation, not an AI program.
+- Udio (×1): not an answer: A music-generation service from after 2012.
+- Uncanny valley (×1): not an answer: A concept in robotics and aesthetics, not a program.
+- Undermining (×1): not an answer: Not an AI program or system.
+- Undetectable.ai (×1): not an answer: AI text-humanizing service from after 2012.
+- United States Department of Defense (×1): not an answer: Government department, not an AI program.
+- University of Hertfordshire (×1): not an answer: University, not an AI program.
+- Unlicense (×1): not an answer: Software license, not an AI program.
+- Usenet (×1): not an answer: Online discussion network, not an AI program.
+- VEO (×1): not an answer: Google's video generation model is from 2024, after 2012.
+- Variants (×1): not an answer: Generic term, not a named AI program.
+- Variants List (×1): not an answer: Generic term, not a named AI program.
+- Vector database (×1): not an answer: Data storage category, not an AI program.
+- Veo (×1): not an answer: Google's video generation model is from 2024, after 2012.
+- Vibe coding (×1): not an answer: Recent programming practice, not an AI program.
+- Vicuna (×1): not an answer: LLM released in 2023, after 2012.
+- Video Chess (×1): **to the Inbox** as Video Chess (race): Early chess-playing program for the Atari 2600 from 1979.
+- Vienna Game (×1): not an answer: Chess opening, not an AI program.
+- Virtua Chess (×1): not an answer: Unable to confirm a named pre-2012 chess engine by this title.
+- Viv (×1): not an answer: Virtual assistant first released in 2016, after 2012.
+- Voiceverse NFT plagiarism scandal (×1): not an answer: Recent news event, not an AI program.
+- Volleyball (×1): not an answer: Sport, not an AI program.
+- WCCC (×1): not an answer: Computer chess championship event, not a program.
+- WCSCC (×1): not an answer: Computer speed chess championship event, not a program.
+- Walter Pitts (×1): not an answer: Person, not an AI program.
+- War Chess (×1): not an answer: Unable to confirm a named pre-2012 AI program by this title.
+- Warren Sturgis McCulloch (×1): not an answer: Person, not an AI program.
+- WaveNet (×1): not an answer: DeepMind speech model from 2016, after 2012.
+- Web scraping (×1): not an answer: A technique for extracting web data, not a named AI program.
+- Whisper (×1): not an answer: OpenAI's speech recognition model was released in 2022, after 2012.
+- White and Black (×1): not an answer: Chess colour terms, not an AI program.
+- Wii Chess (×1): not an answer: Not a recognised named chess AI; too uncertain to accept.
+- Wii Chess [ 2 ] (×1): not an answer: Not a recognised named chess AI; too uncertain to accept.
+- Wikidata (×1): not an answer: A knowledge base launched in 2012, not an AI program.
+- Winboard (×1): not an answer: A graphical front-end for chess engines, not an AI program itself.
+- Windmill (×1): not an answer: A workflow engine unrelated to AI programs from before 2012.
+- Windows (×1): not an answer: An operating system, not an AI program.
+- Windows 10 (×1): not an answer: An operating system released in 2015, not an AI program.
+- Windows 8 (×1): not an answer: An operating system, not an AI program.
+- Windows OS (×1): not an answer: An operating system, not an AI program.
+- Windows Phone (×1): not an answer: A mobile operating system, not an AI program.
+- Wipro (×1): not an answer: An IT services company, not an AI program.
+- Women (×1): not an answer: Not an AI program.
+- Women in chess (×1): not an answer: A topic about chess, not an AI program.
+- Word embedding (×1): not an answer: A technique for representing words, not a named AI program.
+- Word2vec (×1): not an answer: A word-embedding tool first released in 2013, after 2012.
+- World models (×1): not an answer: A technique from 2018, not a pre-2012 named program.
+- World records (×1): not an answer: Not an AI program.
+- Wrong bishop (×1): not an answer: A chess term, not an AI program.
+- Wrong rook pawn (×1): not an answer: A chess term, not an AI program.
+- X-ray (×1): not an answer: An imaging technique, not an AI program.
+- X3D Fritz (×1): **to the Inbox** as X3D Fritz (race): A ChessBase chess-playing program released around 2003, before 2012.
+- XBoard (×1): not an answer: A graphical front-end for chess engines, not an AI program itself.
+- XLNet (×1): not an answer: XLNet is a 2019 language model, so it appeared after 2012.
+- XML (×1): not an answer: XML is a markup language, not an AI program, system, or toolkit.
+- Xiaomi MiMo (×1): not an answer: MiMo is a recent Xiaomi language model, so it appeared after 2012.
+- Xiaowei (×1): not an answer: I am unsure Xiaowei is a named AI system from before 2012.
+- YAGO (×1): **to the Inbox** as YAGO (race): YAGO is a knowledge base system first published in 2007, a recognised AI knowledge-base project.
+- Yahoo! (×1): not an answer: Yahoo! is a web company and portal, not an AI program.
+- Yandex (×1): not an answer: Yandex is a company and search engine, not an AI program.
+- Yann LeCun (×1): not an answer: Yann LeCun is a researcher, not an AI program.
+- Yoshua Bengio (×1): not an answer: Yoshua Bengio is a researcher, not an AI program.
+- You.com (×1): not an answer: You.com is a 2021 AI search service, so it appeared after 2012.
+- YouChat (×1): not an answer: YouChat is a 2022 chatbot, so it appeared after 2012.
+- YouTube (×1): not an answer: YouTube is a video website, not an AI program.
+- Youth (×1): not an answer: Youth is not a named AI program or system.
+- Z.ai (×1): not an answer: Z.ai is a recent AI brand, so it appeared after 2012.
+- Zappa (×1): not an answer: Zappa is a Python WSGI server, not an AI program.
+- Zappa [ 1 ] (×1): not an answer: Zappa [ 1 ] is a malformed entry and not an AI program.
+- Zo (×1): not an answer: Zo is a recent AI assistant, so it appeared after 2012.
+- Zugzwang (×1): not an answer: Zugzwang is a chess concept, not a program.
+- Zwischenzug (×1): not an answer: Zwischenzug is a chess term, not a program.
+- audioOS (×1): not an answer: audioOS is an Apple operating system name, not an AI program.
+- generative AI (×1): not an answer: Generative AI is a broad technique category and mostly post-2012, not a named program.
+- iLands (×1): not an answer: iLands is not a named AI program.
+- iOS (×1): not an answer: iOS is a mobile operating system, not an AI program.
+- iPadOS (×1): not an answer: iPadOS is a tablet operating system, not an AI program.
+- macOS (×1): not an answer: macOS is a desktop operating system, not an AI program.
+- tvOS (×1): not an answer: Apple's television operating system, not an AI program, and it postdates 2012.
+- vLLM (×1): not an answer: An LLM inference engine first released in 2023, so it is later than 2012 and not a pre-2012 AI system.
+- visionOS (×1): not an answer: Apple's spatial-computing operating system, released in 2023, so it is neither an AI program nor pre-2012.
+- watchOS (×1): not an answer: Apple's smartwatch operating system, released in 2015, so it is not an AI program from before 2012.
+- xAI (×1): not an answer: An AI company founded in 2023, so it is a company rather than a pre-2012 AI program.

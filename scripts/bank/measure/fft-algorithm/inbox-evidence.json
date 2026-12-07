@@ -1,0 +1,84 @@
+{
+ "Bluestein's algorithm": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Fast_Fourier_transform",
+   "text": "chirp-z algorithm",
+   "via": "authority-finds.py (fft-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bruun's algorithm": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cooley-Tukey": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+   "text": "Danielson",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Group FFT": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hexagonal fast Fourier transform": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Radix-2 decimation in frequency FFT": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Radix-3": [
+  {
+   "source": "https://docs.rs/rustfft/latest/rustfft/algorithm/index.html",
+   "text": "Radix3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sparse FFT": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Split-radix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+   "text": "Split radix",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "cache-oblivious FFT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cooley%E2%80%93Tukey_FFT_algorithm",
+   "text": "cache-oblivious",
+   "via": "authority-finds.py (fft-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

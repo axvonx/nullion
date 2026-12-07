@@ -1,0 +1,221 @@
+# Missed-guess triage: lossless-compression-algorithm.md (2026-12-06)
+
+## lossless-compression-algorithm · Name a lossless compression algorithm
+
+- 7-Zip (×1): not an answer: 7-Zip is an archiver program, not a named compression algorithm.
+- 7zip (×1): not an answer: 7zip is an archiver program, not a named compression algorithm.
+- ABR (×1): not an answer: ABR usually means adaptive bitrate streaming, not a lossless algorithm.
+- ACELP (×1): not an answer: ACELP is a lossy speech codec.
+- ADPCM (×1): not an answer: ADPCM is a lossy audio coding method.
+- AVIF (×1): not an answer: AVIF is an image file format, not a compression algorithm.
+- Academic Press (×1): not an answer: Academic Press is a publisher.
+- Adaptive (×1): not an answer: Too vague to name a specific lossless algorithm.
+- Adaptive Transform Acoustic Coding (×1): not an answer: This is the expansion of ATRAC, a lossy audio codec.
+- Amiga (×1): not an answer: Amiga is a computer platform.
+- Archived (×1): not an answer: Archived is a status word, not an algorithm.
+- Arithmetic (×1): the model's name 'Arithmetic coding' is already in the bank: Arithmetic coding is a lossless entropy coding method, though the bare word is ambiguous.
+- Arithmetic Encoder (×1): the model's name 'Arithmetic coding' is already in the bank: Arithmetic encoding is the lossless arithmetic coding method.
+- Attributions (×1): not an answer: Attributions is a page heading, not an algorithm.
+- Audio (×1): not an answer: Audio is a general media term, not an algorithm.
+- BMP (×1): not an answer: BMP is an image file format, not a compression algorithm.
+- Back to top (×1): not an answer: This is a web navigation link, not an algorithm.
+- Bit rate (×1): not an answer: Bit rate is a measurement, not an algorithm.
+- Bytes and Binary (×1): not an answer: This is a topic heading, not an algorithm.
+- CCM (×1): not an answer: CCM is a cipher mode of operation, not a compression algorithm.
+- Calgary Corpus (×1): not an answer: The Calgary Corpus is a test dataset, not an algorithm.
+- Calgary corpus (×1): not an answer: The Calgary corpus is a test dataset, not an algorithm.
+- Canterbury corpus (×1): not an answer: The Canterbury corpus is a test dataset, not an algorithm.
+- Category:Lossless compression algorithms (×1): not an answer: This is a wiki category page, not an algorithm.
+- Character Encodings (×1): not an answer: Character encodings are a general topic, not a specific lossless algorithm.
+- Charles Dickens (×1): not an answer: A novelist, not a compression algorithm.
+- Chłopi (×1): not an answer: A Polish novel, not a compression algorithm.
+- Codec (×1): not an answer: A generic term for a coder-decoder, not a named algorithm.
+- Codec parts (×1): not an answer: A generic phrase, not a named algorithm.
+- Community (×1): not an answer: Not a compression algorithm.
+- Compensation (×1): not an answer: Not a compression algorithm.
+- Compressed data structures (×1): not an answer: A category of data structures, not a named lossless compression algorithm.
+- Compressed suffix array (×1): not an answer: A compressed index data structure, not a compression algorithm.
+- Compression Ratios (×1): not an answer: A metric, not an algorithm.
+- Compression ratio (×1): not an answer: A metric, not an algorithm.
+- Concepts (×1): not an answer: Not a compression algorithm.
+- Contributing (×1): not an answer: Not a compression algorithm.
+- Cryptosystems (×1): not an answer: A cryptography category, not a compression algorithm.
+- Data compression (×1): not an answer: The general field, not a named algorithm.
+- Daubechies (×1): not an answer: A wavelet family used mainly in lossy compression, not a named lossless algorithm.
+- Delta (×1): not an answer: Ambiguous; delta encoding is a technique rather than a clearly named algorithm.
+- Dictionary (×1): not an answer: A generic term, not a specific named algorithm.
+- Dictionary Coding (×1): not an answer: A family of methods, not one named algorithm.
+- Discrete Cosine Transform (×1): not an answer: A transform used in lossy compression, not a lossless algorithm.
+- Discrete cosine transform (×1): not an answer: A transform used in lossy compression, not a lossless algorithm.
+- Edit this page on GitHub (×1): not an answer: A website UI link, not a compression algorithm.
+- Executable compression (×1): not an answer: A generic category, not a named algorithm.
+- FLATE (×1): the model's name 'DEFLATE' is already in the bank: A misspelling of DEFLATE, a named lossless compression algorithm.
+- FT (×1): not an answer: Usually the Fourier transform, not a compression algorithm.
+- FreeArc (×1): not an answer: A file archiver program, not a named compression algorithm.
+- Fullscreen Decoder (×1): not an answer: Not a named compression algorithm.
+- Fullscreen Encoder (×1): not an answer: Not a named compression algorithm.
+- GIF (×1): not an answer: A file format that uses LZW internally, not a named algorithm.
+- GNU (×1): not an answer: A project, not an algorithm; its gzip tool uses DEFLATE.
+- Gamma (×1): the model's name 'Elias gamma coding' is already in the bank: A real lossless universal integer code, though the bare name is ambiguous.
+- Generic Compression Benchmark (×1): not an answer: A benchmark, not a compression algorithm.
+- Genetics compression algorithms (×1): not an answer: A generic category, not a named algorithm.
+- Getting Started (×1): not an answer: Not a compression algorithm.
+- Golomb (×1): the model's name 'Golomb coding' is already in the bank: A real lossless entropy code used in compression.
+- Grammar (×1): not an answer: A category; the named algorithms are specific grammar-based schemes like Sequitur.
+- Graphics Interchange Format (×1): not an answer: A file format (GIF), not a named algorithm.
+- HEVC (×1): not an answer: A video codec used mainly for lossy compression.
+- HapMap (×1): not an answer: A genomics database, not a compression algorithm.
+- Huffman Adaptive (×1): the model's name 'Adaptive Huffman coding' is already in the bank: A real lossless variant of Huffman coding (FGK, Vitter).
+- Huffman Tree Building Implementation (×1): not an answer: A description of an implementation step, not a named algorithm.
+- Hybrid (×1): not an answer: Not a named compression algorithm.
+- IFF (×1): not an answer: A container file format, not an algorithm.
+- ILBM (×1): not an answer: An image file format, not a named algorithm.
+- ISBN (×1): not an answer: A book identifier standard, not a compression algorithm.
+- Image (×1): not an answer: Too generic to be a named algorithm.
+- Image Compression Benchmark (×1): not an answer: A benchmark, not a compression algorithm.
+- Incremental (×1): not an answer: Not a named compression algorithm.
+- Interactive Algorithms (×1): not an answer: Not a named compression algorithm.
+- Interactive Algorithms LZ77/LZSS Fullscreen Encoder (×1): not an answer: A mixed phrase that does not name one clean algorithm.
+- JavaScript (×1): not an answer: A programming language, not a compression algorithm.
+- Just the Docs (×1): not an answer: A Jekyll documentation theme, not a compression algorithm.
+- Just the Docs on GitHub (×1): not an answer: A Jekyll documentation theme hosted on GitHub, not a compression algorithm.
+- LHA/LZH (×1): the model's name 'LZH' is **in the Inbox only: still rejected in play**: LZH is a lossless LZ77-plus-Huffman method used by the LHA archiver.
+- LPC (×1): not an answer: Linear predictive coding is a modelling technique, mostly associated with lossy speech coding, not a named lossless algorithm.
+- LZ77 + Huffman + ANS Zstandard (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless compressor combining LZ77, Huffman and ANS entropy coding.
+- LZ77 + Huffman + context Brotli (×1): the model's name 'Brotli' is already in the bank: Brotli is a real lossless compression format built on LZ77, Huffman and context modelling.
+- LZ77 + Huffman Deflate (×1): the model's name 'DEFLATE' is already in the bank: DEFLATE is a real lossless algorithm combining LZ77 and Huffman coding, used in gzip and zip.
+- LZ77 + Range LZMA (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless algorithm using LZ77-style matching with range coding, used in 7-Zip and xz.
+- Large Text Compression Benchmark (×1): not an answer: A benchmark for compressors, not an algorithm.
+- Lempel-Ziv LZ77 (×1): the model's name 'LZ77' is already in the bank: LZ77 is the Lempel-Ziv sliding-window lossless algorithm published in 1977.
+- Lempel-Ziv compression (×1): **to the Inbox** as Lempel-Ziv compression (off-by-one): Lempel-Ziv compression is the named family of lossless dictionary-based algorithms (LZ77, LZ78) that most players would think of.
+- List of lossless compression algorithms (×1): not an answer: A Wikipedia list article, not an algorithm.
+- Lossless (×1): not an answer: A property of compression, not a named algorithm.
+- Lossless audio (×1): not an answer: A category of audio compression, not a named algorithm.
+- Lossless comparison (×1): not an answer: Not a named algorithm.
+- Lossless type (×1): not an answer: Not a named algorithm.
+- Lossy (×1): not an answer: The opposite property, not a lossless algorithm.
+- Lossy type (×1): not an answer: A lossy category, not a lossless algorithm.
+- MNG (×1): not an answer: Multiple-image Network Graphics is an image format, not a compression algorithm.
+- MP3 (×1): not an answer: MP3 is a lossy audio codec, not lossless.
+- MRI (×1): not an answer: Magnetic resonance imaging, unrelated to compression.
+- Matt Mahoney (×1): not an answer: A person, not an algorithm.
+- Methods (×1): not an answer: Not a named algorithm.
+- Morgan Kaufmann (×1): not an answer: A publisher, not an algorithm.
+- MySQL (×1): not an answer: A database system, not a compression algorithm.
+- OpenOffice (×1): not an answer: An office suite, not a compression algorithm.
+- Other (×1): not an answer: Not a named algorithm.
+- Overview (×1): not an answer: A section heading, not a named algorithm.
+- Overview of Algorithms (×1): not an answer: A section heading, not a named algorithm.
+- Overview of Algorithms Lempel-Ziv LZSS (×1): not an answer: A heading that contains LZSS but is not itself a clean algorithm name.
+- PCX (×1): not an answer: An image file format, not an algorithm, though it uses RLE internally.
+- PNG (×1): not an answer: An image file format that uses DEFLATE, not an algorithm itself.
+- People (×1): not an answer: Not a compression algorithm.
+- Portable Network Graphics (×1): not an answer: An image file format that uses DEFLATE, not an algorithm itself.
+- Predictive (×1): not an answer: A generic adjective, not a named algorithm.
+- RLE + BWT + MTF + Huffman bzip2 (×1): the model's name 'bzip2' is already in the bank: bzip2 is a real lossless compressor built on this RLE, BWT, MTF, and Huffman pipeline.
+- Raisin (×1): not an answer: Not a compression algorithm.
+- Range (×1): not an answer: Too vague; it would need to be named as range coding.
+- Reference (×1): not an answer: Not a named algorithm.
+- Reference Bytes and Binary (×1): not an answer: A heading, not a named algorithm.
+- Resources (×1): not an answer: Not a compression algorithm.
+- Run-length Coding (×1): the model's name 'Run-length encoding' is already in the bank: Run-length encoding is a standard lossless compression method.
+- SAO star catalogue (×1): not an answer: An astronomical catalogue, not a compression algorithm.
+- The Hitchhiker's Guide to Compression (×1): not an answer: A reference title, not an algorithm.
+- Theory (×1): not an answer: Not a named algorithm.
+- Theory of Data Compression (×1): not an answer: A subject area, not a named algorithm.
+- Timeline (×1): not an answer: Not a compression algorithm.
+- Total (×1): not an answer: Not a compression algorithm.
+- Transform (×1): not an answer: Too generic; not a named algorithm.
+- Tree Building Implementation (×1): not an answer: A description, not a named algorithm.
+- Tunstall (×1): the model's name 'Tunstall coding' is already in the bank: A lossless variable-to-fixed-length dictionary coding method, though few players would recall it.
+- Turing machines (×1): not an answer: A model of computation, not a compression algorithm.
+- US patent #7,096,360 (×1): not an answer: A patent number, not a named algorithm.
+- UTF-8 (×1): not an answer: A character encoding, not a compression algorithm.
+- Universal (×1): not an answer: Too vague to identify a specific named algorithm.
+- Unix Magic Numbers (×1): not an answer: File-type identification signatures, not a compression algorithm.
+- Variable-length Coding (×1): not an answer: A general category of codes, not a specific named algorithm.
+- Video (×1): not an answer: A media type, not a compression algorithm.
+- View on GitHub (×1): not an answer: A website link label, not an algorithm.
+- Wavelet (×1): not an answer: A mathematical transform used in compression, not itself a named lossless compression algorithm.
+- Wayback Machine (×1): not an answer: An internet archive service, not a compression algorithm.
+- Webster Unabridged Dictionary (×1): not an answer: A reference book, not a compression algorithm.
+- Wikipedia (×1): not an answer: A website, not a compression algorithm.
+- WinRAR (×1): not an answer: A compression program rather than a named algorithm.
+- Władysław Reymont (×1): not an answer: A person, not a compression algorithm.
+- X-Ray (×1): not an answer: An imaging technique, not a compression algorithm.
+- XML (×1): not an answer: A markup language, not a compression algorithm.
+- ZIP (×1): **to the Inbox** as ZIP (off-by-one): A ubiquitous archive format whose DEFLATE-based compression is lossless.
+- autoregressive (×1): not an answer: A modelling property, not a named compression algorithm.
+- bench (×1): not an answer: A generic word for benchmarking, not an algorithm.
+- benchmarks (×1): not an answer: A generic word for measurements, not an algorithm.
+- br (×1): the model's name 'Brotli' is already in the bank: The short token for Brotli, a lossless compression algorithm used in HTTP content encoding.
+- bug (×1): not an answer: A software defect, not an algorithm.
+- by (×1): not an answer: A preposition, not an algorithm.
+- bytes (×1): not an answer: A unit of data, not an algorithm.
+- ccmx (×1): not an answer: No known compression algorithm by this name.
+- chunked (×1): not an answer: Chunked is an HTTP transfer encoding, not a compression algorithm.
+- citation needed (×1): not an answer: A joke, not an algorithm.
+- compress (×1): **to the Inbox** as compress (npe): The Unix compress utility uses the lossless LZW algorithm.
+- compression algorithm (×1): not an answer: A generic category, not a named algorithm.
+- compression rates (×1): not an answer: A metric, not a named algorithm.
+- cryptanalysis (×1): not an answer: A field of study, not a compression algorithm.
+- data (×1): not an answer: Too generic to name an algorithm.
+- data compression (×1): not an answer: A generic field, not a named algorithm.
+- data compression ratio (×1): not an answer: A metric, not a named algorithm.
+- dcb (×1): not an answer: No known compression algorithm by this name.
+- dcz (×1): not an answer: Unsure of any well-known compression algorithm by this name.
+- deflate algorithm (×1): the model's name 'DEFLATE' is already in the bank: DEFLATE is a lossless algorithm combining LZ77 and Huffman coding.
+- demo (×1): not an answer: Not a compression algorithm.
+- doc (×1): not an answer: Not a compression algorithm.
+- eukaryotes (×1): not an answer: A biological term, not a compression algorithm.
+- exi (×1): not an answer: EXI is a binary XML format, not clearly a named lossless compression algorithm.
+- files (×1): not an answer: Not a compression algorithm.
+- flashzip (×1): not an answer: No known compression algorithm by this name.
+- for (×1): not an answer: A keyword, not a compression algorithm.
+- function (×1): not an answer: Too generic to name an algorithm.
+- genetic algorithms (×1): not an answer: An optimization technique, not a compression algorithm.
+- gzip (×1): **to the Inbox** as gzip (off-by-one): gzip is a widely used lossless compressor built on DEFLATE.
+- here (×1): not an answer: Not a compression algorithm.
+- heuristics (×1): not an answer: A general problem-solving approach, not a compression algorithm.
+- host (×1): not an answer: A generic word for a machine, not a compression algorithm.
+- indexed images (×1): not an answer: A describes an image format category, not a named lossless algorithm.
+- indexed-color (×1): not an answer: A color representation concept, not a named compression algorithm.
+- information (×1): not an answer: A general concept, not a named algorithm.
+- information entropy (×1): not an answer: A measure from information theory, not a compression algorithm.
+- inikep (×1): not an answer: A GitHub username associated with compression benchmarks, not an algorithm.
+- injection (×1): not an answer: A security or programming term, not a compression algorithm.
+- kilobyte (×1): not an answer: A unit of data size, not an algorithm.
+- lossy audio (×1): not an answer: A category of compression that is lossy, so it fails the lossless requirement.
+- lossy compression (×1): not an answer: A category of compression that discards data, so it fails the lossless requirement.
+- lz (×1): not an answer: Ambiguous shorthand for the Lempel-Ziv family rather than one specific named algorithm.
+- lzbench (×1): not an answer: A benchmarking tool for compressors, not a compression algorithm.
+- manual (×1): not an answer: A generic word, not a compression algorithm.
+- memcpy (×1): not an answer: A C memory-copy function, not a compression algorithm.
+- mid/side joint stereo (×1): not an answer: A stereo encoding technique used in lossy audio codecs, not a lossless algorithm.
+- misc (×1): not an answer: A generic word, not a compression algorithm.
+- mk (×1): not an answer: Not a recognized compression algorithm.
+- none (×1): not an answer: Not an algorithm name.
+- pi (×1): not an answer: The mathematical constant, not a compression algorithm.
+- pigeonhole principle (×1): not an answer: A counting argument that limits compression, not an algorithm.
+- plain text (×1): not an answer: An uncompressed data format, not an algorithm.
+- proto (×1): not an answer: A generic abbreviation, not a compression algorithm.
+- random (×1): not an answer: A generic word, not a compression algorithm.
+- return (×1): not an answer: A programming keyword, not a compression algorithm.
+- safe (×1): not an answer: A generic word, not a compression algorithm.
+- sao (×1): not an answer: No lossless compression algorithm by this name is widely known; the best-known SAO is a lossy HEVC in-loop filter.
+- shared library (×1): not an answer: A kind of binary artifact, not a compression algorithm.
+- statistical redundancy (×1): not an answer: A concept that compression exploits, not a named algorithm.
+- the original (×1): not an answer: Not an algorithm name.
+- tools (×1): not an answer: Not an algorithm name.
+- unicity distance (×1): not an answer: A cryptography concept, not a compression algorithm.
+- video compression (×1): not an answer: A category of compression, not a named algorithm.
+- wait (×1): not an answer: Not an algorithm name.
+- wavelet transform (×1): not an answer: A mathematical transform used in codecs, not a named lossless compression algorithm.
+- webster (×1): not an answer: Not a compression algorithm.
+- x-gzip (×1): the model's name 'gzip' is **in the Inbox only: still rejected in play**: x-gzip is the legacy content-coding alias for gzip, which is a lossless DEFLATE-based format.
+- x-ray (×1): not an answer: Not a compression algorithm.
+- xml (×1): not an answer: A markup language, not a compression algorithm.
+- xz (×1): **to the Inbox** as xz (npe): xz is a lossless compression format using LZMA2, common on Linux systems.
+- zip (×1): already added to the Inbox earlier in this run: ZIP is a widely known lossless archive and compression format using DEFLATE.
+- zlib (×1): **to the Inbox** as zlib (leak): zlib is a lossless compression library implementing DEFLATE, documented in RFC 1950.
+- § Limitations (×1): not an answer: A document section heading, not a compression algorithm.

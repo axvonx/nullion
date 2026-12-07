@@ -61,3 +61,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/operating-system.md: 0.
 - Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (22): IBM 7040/7044 Operating System, 32V, DPCX, EXEC (UNIVAC), HT-11, Kronos, Managarm, Micrium OS, MontaVista Linux, NestOS, OSE, PDP-7 Unix, RCA TSOS, TI-RTOS Kernel, UniProton, VM/IX, VOS, μC/OS-II, 539kernel, AUSAM, OS/4 for 9000 series, SRI-NOSC Unix.
+- Folded into an existing answer as an alias (17): AIX/370 -> IBM AIX, AIX/ESA -> IBM AIX, Caldera OpenDOS 7.01 -> DR-DOS, Unix Fifth Edition -> Unix, Unix First Edition -> Unix, Unix Fourth Edition -> Unix, PC DOS 4.0 -> IBM PC DOS, MINIX 1.1 -> Minix, MINIX 1.5 -> Minix, MINIX 2.0 -> Minix, PC DOS 6.1 -> IBM PC DOS, Research Unix V1–V6 -> Research Unix, SCO OpenServer 5 -> SODA OS, Seventh Edition Unix -> Research Unix, Sixth Edition Unix -> Version 6 Unix, System V Release 4.2MP -> UNIX System V, UNIX Version 6 -> Version 6 Unix.
+- Rejected to design/inbox-rejected/operating-system.md: 17.
+- Left for you in the Inbox: 25 (22 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): μC/OS-III (A version of μC/OS (the RTOS); version variant of μC/OS-II/μC/OS, not a separate entry. Name the family instead.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): 32V Unix, Exokernel, GEOS-SE, IX/370, MontaVista Mobilinux, Rump kernel, Ultrix-11, Novell "SuperNOS, Interdata 7/32 Unix, nsys kernel, V7M.
+- Folded into an existing answer as an alias (14): Research Unix (PDP-7) -> Research Unix, UNIX Third Edition -> Research Unix, OS/Net -> Solaris, 4.1BSD with BBN TCP/IP -> BSD, 4.3BSD from UWisc -> BSD, Research Unix 8th Edition -> Research Unix, Research Unix 5th Edition -> Research Unix, Research Unix 1st Edition -> Research Unix, Research Unix 4th Edition -> Research Unix, Net/2 -> BSD, Ninth Edition Unix -> Research Unix, Second Edition Unix -> Research Unix, Tenth Edition Unix -> Research Unix, Third Edition Unix -> Research Unix.
+- Rejected to design/inbox-rejected/operating-system.md: 2.
+- Left for you in the Inbox: 17 (14 unsure, 3 titles to name, 0 clash with a tiered name).

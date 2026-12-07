@@ -1,0 +1,108 @@
+# Missed-guess triage: fictional-hacker.md (2026-12-07)
+
+## fictional-hacker · Name a fictional hacker or programmer
+
+- A (×1): not an answer: A single letter, not a named character.
+- Altiera "Alt" Cunningham (×1): **to the Inbox** as Alt Cunningham (race): A Netrunner from the Cyberpunk franchise whose hacking defines her.
+- Altiera 'Alt' Cunningham (×1): already added to the Inbox earlier in this run: A Netrunner from the Cyberpunk franchise whose hacking defines her.
+- Anonymous (×1): not an answer: A real hacktivist collective, not a fictional individual.
+- Antitrust (×1): not an answer: A film title, not a character.
+- Assassins (×1): not an answer: A generic term or film title, not a hacker character.
+- Battle Programmer Shirase (×1): **to the Inbox** (judge unsure) as Battle Programmer Shirase (race): Possibly a fictional programmer-fighter from a Japanese manga or film, but I cannot confirm that hacking defines the character.
+- Blackhat (×1): not an answer: A generic hacker term, and the film title is not a character name.
+- Buffy the Vampire Slayer (×1): not an answer: A show whose lead is defined by slaying vampires, not by hacking.
+- CSEC (×1): not an answer: A real Canadian signals intelligence agency.
+- CSI (×1): not an answer: A TV show about crime scene investigation, not a hacker.
+- Category:Fictional computer scientists (×1): not an answer: A Wikipedia category page title, not a character.
+- Clara Oswald / Oswin Oswald (×1): not an answer: Doctor Who companions whose defining traits are not hacking or programming.
+- Coagula (×1): **to the Inbox** (judge unsure) as Coagula (race): I do not recognise this as a fictional hacker, so a reviewer should check it.
+- Continuum (×1): not an answer: A concept or show title, not a hacker.
+- Copyright/DMCA (×1): not an answer: Legal concepts, not a character.
+- Cryptonomicon (×1): not an answer: A novel title, not a character.
+- Cube 2 (×1): not an answer: A horror film title, not a hacker.
+- Cyborg (×1): not an answer: A generic term for a cybernetic being, not a hacker, and excluded as a robot-like category.
+- D3F4ULT (×1): **to the Inbox** (judge unsure) as D3F4ULT (race): Looks like leetspeak for DEFAULT, possibly a joke, but I cannot rule out a fictional hacker handle.
+- DVDs/Blu-Ray (×1): not an answer: Media formats, not a character.
+- Danganronpa (×1): not an answer: A game series title, not a hacker character.
+- Deus Ex (×1): not an answer: A game series title, not a hacker character.
+- Dev/Null (×1): not an answer: A Unix null device, not a fictional character.
+- Directors (×1): not an answer: A generic job title, not a hacker.
+- Discworld (×1): not an answer: A fictional setting, not a character.
+- Donatello (×1): **to the Inbox** as Donatello (npe): The Teenage Mutant Ninja Turtles character whose hacking and tech skills define him.
+- Elfangor-Sirinial-Shamtul (×1): not an answer: An Animorphs alien, not a hacker or programmer.
+- Explore Content Lists Reviews Pictures Update feed (×1): not an answer: Page navigation text, not a character.
+- FIGJAM Thatcher in The Trusted and The Tao Deception (×1): **to the Inbox** (judge unsure) as FIGJAM Thatcher in The Trusted and The Tao Deception (heisenbug): I cannot identify this character, so it goes to review.
+- Fastjack (×1): **to the Inbox** (judge unsure) as Fastjack (heisenbug): I cannot confirm this as a fictional hacker character, so it goes to review.
+- Fictional software engineers (×1): not an answer: A generic category, not a named character.
+- GoldenEye (×1): not an answer: A film and game title, not a character.
+- Hobgoblin (×1): not an answer: A Spider-Man villain, not a hacker.
+- Invisigoth (×1): not an answer: A Marvel superhero whose defining traits are not hacking or programming.
+- JSTOR (×1): not an answer: A digital library service, not a character.
+- Jaunita gains some of the skills attributed to Enki (×1): not an answer: Plot description text, not a character name.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not an answer.
+- Legion (×1): not an answer: A franchise or superhero team, not a hacker character.
+- Level 9 (×1): not an answer: A text adventure company, not a character.
+- Leverage (×1): not an answer: A TV show title, not a character.
+- List of fictional hackers (×1): not an answer: A list title, not a character.
+- M1K3Y (×1): **to the Inbox** (judge unsure) as M1K3Y (heisenbug): I cannot identify this hacker with confidence, so it goes to review.
+- MacGyver (×1): not an answer: A resourceful all-round problem solver, which the prompt excludes.
+- Millennium (×1): not an answer: A TV show title, not a character.
+- Morpheus (×1): not an answer: A Matrix rebel leader defined by his role, not by hacking or programming.
+- NCIS (×1): not an answer: A TV show title, not a character.
+- Neuromancer (×1): not an answer: A novel title, not a character.
+- Next » (×1): not an answer: Page navigation text, not a character.
+- Overwatch (×1): not an answer: A game title, not a character.
+- Pictures (×1): not an answer: A common word, not a named hacker or programmer character.
+- Ping Wu (×1): **to the Inbox** (judge unsure) as Ping Wu (heisenbug): I do not recognise this as a named fictional hacker, so it needs review.
+- Prankster (×1): not an answer: A generic word, not a named hacker character.
+- Prime_Eight (×1): **to the Inbox** (judge unsure) as Prime_Eight (heisenbug): I do not recognise this as a named fictional hacker, so it needs review.
+- Red Scorpion in The Tao Deception (×1): **to the Inbox** (judge unsure) as Red Scorpion (heisenbug): I do not recognise a hacker character by this name in this work, so it needs review.
+- Reginald (×1): **to the Inbox** (judge unsure) as Reginald (heisenbug): A first name alone, and I cannot identify a specific fictional hacker from it.
+- Rinaldo aka Lucas "Luke" Reynard (×1): **to the Inbox** (judge unsure) as Rinaldo aka Lucas "Luke" Reynard (heisenbug): I do not recognise this character as a fictional hacker, so it needs review.
+- Serenity (×1): not an answer: The name of the Firefly ship, not a hacker or programmer character.
+- Shadowrun (×1): not an answer: The name of a game franchise, not a character.
+- Shantorian (×1): **to the Inbox** (judge unsure) as Shantorian (heisenbug): I do not recognise this as a named fictional hacker, so it needs review.
+- Smallville (×1): not an answer: The name of a TV show, not a character.
+- Sneakers (×1): not an answer: The title of a 1992 film, not a character.
+- Spider-Man (×1): not an answer: A superhero whose defining traits are not hacking or programming.
+- Swordfish (×1): not an answer: The title of a film, not a character; its hacker is Stanley Jobson, but the guess names the film.
+- T-Mobile (×1): not an answer: A company, not a fictional character.
+- Tali'Zorah (×1): not an answer: A Mass Effect engineer whose defining traits are not hacking or programming.
+- The Girl with the Dragon Tattoo (×1): not an answer: The title of a book and film, not a character; its hacker is Lisbeth Salander, but the guess names the work.
+- The Net (×1): not an answer: The title of a 1995 film, not a character.
+- This list may not reflect recent changes (×1): not an answer: Page text, not an answer.
+- Torchwood (×1): not an answer: The name of a TV show, not a character.
+- Undergrads (×1): not an answer: A generic word, not a named hacker character.
+- Unknown/Saeran/Ray (×1): **to the Inbox** as Saeran Choi (race): Saeran Choi is a hacker character in the game Mystic Messenger, who is also revealed as the hacker known as Unknown.
+- V (×1): **to the Inbox** (judge unsure) as V (heisenbug): A single letter that could refer to several characters, so it needs review.
+- Vanderwood (×1): **to the Inbox** (judge unsure) as Vanderwood (heisenbug): I do not recognise this as a named fictional hacker, so it needs review.
+- WarGames (×1): not an answer: The title of a film, not a character; its hacker is David Lightman, but the guess names the film.
+- Warewolf (×1): not an answer: A misspelling of 'werewolf', which is not a fictional hacker or programmer.
+- Woodstock (×1): not an answer: Snoopy's bird friend from Peanuts, not a hacker or programmer.
+- XXX (×1): not an answer: A rating or placeholder, not a named fictional hacker.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance page text, not a character.
+- books (×1): not an answer: A generic noun, not a named character.
+- category (×1): not an answer: A generic word, not a named character.
+- computer (×1): not an answer: A computer, which the prompt excludes, and not a person.
+- computer network (×1): not an answer: A technology concept, not a character.
+- computer software (×1): not an answer: A technology concept, not a character.
+- crimes (×1): not an answer: A generic word, not a named character.
+- cybercriminals (×1): not an answer: A generic category of people, not a named fictional character.
+- cybersecurity experts (×1): not an answer: A generic category of people, not a named fictional character.
+- ezine (×1): not an answer: An electronic magazine, not a character.
+- hackers (×1): not an answer: A generic plural, not a single named character.
+- heroes (×1): not an answer: A generic word, not a named character.
+- improve this article (×1): not an answer: Wikipedia page text, not a character.
+- justice (×1): not an answer: An abstract noun, not a character.
+- law enforcement (×1): not an answer: A generic category of people, not a named character.
+- more citations (×1): not an answer: Wikipedia maintenance page text, not a character.
+- news (×1): not an answer: A generic word, not a named character.
+- newspapers (×1): not an answer: A generic word, not a named character.
+- programmer (×1): not an answer: A generic job title, not a named fictional programmer.
+- removed (×1): not an answer: Page text or a generic word, not a character.
+- scholar (×1): not an answer: A generic word, not a named character.
+- software engineers (×1): not an answer: A generic category of people, not a named fictional character.
+- various Batman-related comics (×1): not an answer: This is a vague category of comics, not a named fictional hacker or programmer.
+- 🎮 Games (×1): not an answer: This is a generic category word with an emoji, not a named character.
+- 🎵 Music (×1): not an answer: This is a generic category word with an emoji, not a named character.
+- 📚 Books (×1): not an answer: This is a generic category word with an emoji, not a named character.

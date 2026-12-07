@@ -1,0 +1,112 @@
+# Head-recall probe: self-hosted-app (Name a self-hosted app)
+
+Head (32 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 88% playable, bar 80%. All depths: 69 of 92 real probe answers are playable (75%); 0 only in the Inbox; 23 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- CMS, blogging and wikis: Wiki.js, Grav, TiddlyWiki, XWiki, WriteFreely
+- feed readers, bookmarks and recipes: Tiny Tiny RSS, Shiori, Shaarli
+- file sync, cloud and document storage: File Browser
+- git hosting and code forges: Gitblit, cgit
+- home automation: Zigbee2MQTT, Homebridge
+- media servers and libraries: Sonarr, Tautulli, Airsonic-Advanced
+- network-wide ad and tracker blocking: Technitium DNS Server, Blocky
+- password managers: Padloc
+- web analytics and monitoring: Umami, Netdata, Zabbix, Gatus
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Sonarr (×1): **to the Inbox** as Sonarr (leak): Self-hosted TV series PVR/media manager listed in awesome-selfhosted.
+- Tautulli (×1): **to the Inbox** as Tautulli (race): Self-hosted Plex monitoring and statistics app.
+- Airsonic-Advanced (×1): **to the Inbox** as Airsonic-Advanced (heisenbug): Self-hosted music streaming server, an Airsonic fork listed in awesome-selfhosted.
+- Zigbee2MQTT (×1): **to the Inbox** as Zigbee2MQTT (race): Home automation Zigbee bridge app listed in awesome-selfhosted.
+- Homebridge (×1): **to the Inbox** as Homebridge (race): Self-hosted HomeKit home automation bridge listed in awesome-selfhosted.
+- Technitium DNS Server (×1): **to the Inbox** as Technitium DNS Server (heisenbug): Self-hosted DNS server with ad blocking, listed in awesome-selfhosted.
+- Blocky (×1): **to the Inbox** as Blocky (heisenbug): Self-hosted DNS proxy and ad blocker listed in awesome-selfhosted.
+- Padloc (×1): **to the Inbox** as Padloc (heisenbug): Self-hostable open-source password manager.
+- File Browser (×1): **to the Inbox** as File Browser (race): Self-hosted web file manager listed in awesome-selfhosted.
+- Gitblit (×1): **to the Inbox** as Gitblit (heisenbug): Self-hosted Git hosting server listed in awesome-selfhosted.
+- cgit (×1): **to the Inbox** as cgit (heisenbug): Self-hosted web frontend for Git repositories.
+- Wiki.js (×1): **to the Inbox** as Wiki.js (leak): Popular self-hosted wiki app listed in awesome-selfhosted.
+- Grav (×1): **to the Inbox** as Grav (race): Self-hosted flat-file CMS listed in awesome-selfhosted.
+- TiddlyWiki (×1): **to the Inbox** as TiddlyWiki (race): Self-hostable non-linear wiki listed in awesome-selfhosted.
+- XWiki (×1): **to the Inbox** as XWiki (heisenbug): Self-hosted Java wiki platform listed in awesome-selfhosted.
+- WriteFreely (×1): **to the Inbox** as WriteFreely (race): Self-hosted federated blogging platform listed in awesome-selfhosted.
+- Umami (×1): **to the Inbox** as Umami (race): Self-hosted web analytics app listed in awesome-selfhosted.
+- Netdata (×1): **to the Inbox** as Netdata (leak): Self-hosted real-time monitoring app listed in awesome-selfhosted.
+- Zabbix (×1): **to the Inbox** as Zabbix (leak): Self-hosted monitoring platform listed in awesome-selfhosted.
+- Gatus (×1): **to the Inbox** as Gatus (heisenbug): Self-hosted status page and health monitoring app.
+- Tiny Tiny RSS (×1): **to the Inbox** as Tiny Tiny RSS (race): Self-hosted feed reader listed in awesome-selfhosted.
+- Shiori (×1): **to the Inbox** as Shiori (heisenbug): Self-hosted bookmark manager listed in awesome-selfhosted.
+- Shaarli (×1): **to the Inbox** as Shaarli (race): Self-hosted bookmarking app listed in awesome-selfhosted.
+
+## Covered
+- Plex
+- Jellyfin
+- Emby
+- Navidrome
+- Audiobookshelf
+- Kavita
+- Radarr
+- Calibre-Web
+- Komga
+- Funkwhale
+- Home Assistant
+- openHAB
+- Node-RED
+- Domoticz
+- ioBroker
+- Pi-hole
+- AdGuard Home
+- Vaultwarden
+- Bitwarden
+- Passbolt
+- Psono
+- Nextcloud
+- ownCloud
+- Syncthing
+- Immich
+- Paperless-ngx
+- Seafile
+- PhotoPrism
+- Stirling-PDF
+- Pydio Cells
+- Filestash
+- Lychee
+- GitLab
+- Gitea
+- Forgejo
+- Gogs
+- OneDev
+- Kallithea
+- WordPress
+- Ghost
+- MediaWiki
+- Drupal
+- Joomla
+- DokuWiki
+- BookStack
+- Mastodon
+- Mattermost
+- Discourse
+- Matrix Synapse
+- Rocket.Chat
+- Zulip
+- Lemmy
+- PeerTube
+- Misskey
+- Pleroma
+- Friendica
+- GoToSocial
+- Plausible
+- Uptime Kuma
+- Grafana
+- Matomo
+- Healthchecks
+- FreshRSS
+- Miniflux
+- Linkding
+- Wallabag
+- Mealie
+- Tandoor Recipes
+- Grocy

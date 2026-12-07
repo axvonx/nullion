@@ -26,6 +26,20 @@ id: elf-section · domain: os-systems · status: approved
 - .hash (auto)
 - .debug_info | debug_info (auto)
 - .rodata | rodata | read-only data (auto)
+- .note | Note Section (auto)
+
+## Memory leak
+- .debug (auto)
+- .preinit_array (auto)
+
+## Race condition
+- .SUNW_ancillary | Ancillary Section (auto)
+- .SUNW_cap | Capabilities Section (auto)
+- .SUNW_symsort | Symbol Sort Sections (auto)
+- .SUNW_syminfo | Syminfo Table Section (auto)
+- .SUNW_ctf (auto)
+- .SUNW_ldynsym (auto)
+- .SUNW_move (auto)
 
 ## Heisenbug
 - .gnu.hash (auto)
@@ -80,7 +94,35 @@ id: elf-section · domain: os-systems · status: approved
 - .BTF | btf (auto)
 - __param (auto)
 - .deplibs (auto)
+- .conflict (auto)
+- .data1 (auto)
+- .gptab (auto)
+- .lbss (auto)
+- .ldata (auto)
+- .line (auto)
+- .lit8 (auto)
+- .lrodata (auto)
+- .rodata1 (auto)
+- .sbss (auto)
+- .sdata (auto)
+- .symtab_shndx (auto)
+- .SUNW_bss (auto)
+- .SUNW_capchain (auto)
+- .SUNW_capinfo (auto)
+- .SUNW_dynsymnsort (auto)
+- .SUNW_dynsymsort (auto)
+- .SUNW_dyntlssort (auto)
+- .SUNW_symtabnsort (auto)
+- .SUNW_symtabsort (auto)
+- .SUNW_symtlssort (auto)
 
 ## Bit Flip
 - .tm_clone_table
   note: GCC's crtstuff startup code adds deregister_tm_clones and register_tm_clones, which manage the .tm_clone_table for GCC's rarely used -fgnu-tm transactional-memory support, so these functions appear in the disassembly of almost every GCC-built Linux executable.
+
+## Inbox
+- SUNW_ancillary_strtab (suggested: race)
+- SUNW_heap (suggested: heisenbug)
+- SUNW_phname (suggested: heisenbug)
+- SUNW_reloc (suggested: heisenbug)
+- SUNW_version (suggested: heisenbug)

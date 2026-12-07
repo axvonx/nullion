@@ -1,0 +1,531 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## assistive-technology · Name an assistive or accessibility technology
+- 2D computer graphics · ×1
+- 3Play Media · ×1
+- 95Reader · ×1
+- APIs · ×1
+- ASAP · ×1
+- ASAW · ×1
+- AT-SPI · ×1
+- ATMs · ×1
+- AbilityNet · ×1
+- Access control · ×1
+- AccessiBe · ×1
+- Accessibility · ×1
+- Adaptive clothing · ×1
+- Adaptive equipment · ×1
+- Algebra · ×1
+- Algebra Linear algebra · ×1
+- Algorithm design · ×1
+- Algorithmic efficiency · ×1
+- Algorithms · ×1
+- Amazon · ×1
+- An Architecture for Transforming Graphical Interfaces · ×1
+- Analysis of algorithms · ×1
+- Android · ×1
+- Animation · ×1
+- Apache 2.0 · ×1
+- Apache OpenOffice · ×1
+- Application security · ×1
+- Applied computing · ×1
+- Approximation algorithm · ×1
+- Artificial intelligence · ×1
+- Assistive Technology Acts · ×1
+- Assistive Technology Industry Association · ×1
+- Assistive Technology for Deaf and Hard of Hearing · ×1
+- Assistive cane · ×1
+- Assistive eating devices · ×1
+- Assistive listening device · ×1
+- Assistive technologies · ×1
+- Assistive technology · ×1
+- Assistive technology in sport · ×1
+- Assistive technology service provider · ×1
+- Audio description · ×1
+- Audio help · ×1
+- Audio induction loop · ×1
+- Augmentative and alternative communication · ×1
+- Auracast · ×1
+- Australia · ×1
+- Auto-text · ×1
+- Autocomplete · ×1
+- Automata theory · ×1
+- Automated reasoning · ×1
+- BBC News · ×1
+- Balabolka from Ilya Morozov · ×1
+- Big data · ×1
+- Bioinformatics · ×1
+- Blindness equipment · ×1
+- Blindows · ×1
+- Bone conduction · ×1
+- Boolean algebra · ×1
+- BrowseAloud from Texthelp Systems Inc · ×1
+- Bug · ×1
+- Bug Debugging · ×1
+- Butler in a Box · ×1
+- COBRA · ×1
+- CPqD · ×1
+- Cambium Learning Group · ×1
+- Canada · ×1
+- Canadian currency tactile feature · ×1
+- Capture Assistant from Renovation Software · ×1
+- Cartilage conduction · ×1
+- Category · ×1
+- Category theory · ×1
+- Cellular automata · ×1
+- Chapal Khasnabis · ×1
+- ChromeOS · ×1
+- ChromeVox Classic Chrome extension · ×1
+- Claro ScreenRuler Suite from Claro Software · ×1
+- ClaroRead from Claro Software · ×1
+- ClickHear Mobile [ 20 ] from gh LLC · ×1
+- ClickHear [ 19 ] from gh LLC · ×1
+- Closed captioning · ×1
+- Closed-circuit television · ×1
+- Cloud computing · ×1
+- Cloud robotics · ×1
+- Coding theory · ×1
+- Cognitive impairments · ×1
+- Cognitive orthotics · ×1
+- ColorADD · ×1
+- Communication access real-time translation · ×1
+- Compiler · ×1
+- Compiler theory · ×1
+- Computability theory · ×1
+- Computational biology · ×1
+- Computational chemistry · ×1
+- Computational finance · ×1
+- Computational geometry · ×1
+- Computational logic · ×1
+- Computational medicine · ×1
+- Computational physics · ×1
+- Computational problem · ×1
+- Computer accessibility · ×1
+- Computer algebra · ×1
+- Computer architecture · ×1
+- Computer engineering · ×1
+- Computer memory · ×1
+- Computer programming · ×1
+- Computer science · ×1
+- Computer vision · ×1
+- Computing platform · ×1
+- Concurrency · ×1
+- Concurrent computing · ×1
+- Control flow · ×1
+- Control method · ×1
+- Cryptography · ×1
+- Curb cut effect · ×1
+- Cybathlon · ×1
+- Cyber-physical system · ×1
+- Cyberwarfare · ×1
+- DRACULA family · ×1
+- Data compression · ×1
+- Data mining · ×1
+- Data science · ×1
+- Data science Big data · ×1
+- Data sonification · ×1
+- Data structure · ×1
+- Database · ×1
+- Database management · ×1
+- Database theory · ×1
+- Debugging · ×1
+- Decision support · ×1
+- Deep learning speech synthesis · ×1
+- Dependability · ×1
+- Descriptive Video Service · ×1
+- Digital art · ×1
+- Digital library · ×1
+- Digital marketing · ×1
+- Digital rights · ×1
+- Disability robots · ×1
+- Disability software · ×1
+- Disabled Living Foundation · ×1
+- Discrete mathematics · ×1
+- Distributed · ×1
+- Distributed computing · ×1
+- Distributed database · ×1
+- Document management · ×1
+- E-commerce · ×1
+- EasyTutor from Dolphin Computer Access · ×1
+- Edge computing · ×1
+- Edit /etc/vconsole.conf · ×1
+- Edit ~/.Xresources · ×1
+- Educational technology · ×1
+- Electronic glasses · ×1
+- Electronic notetaking · ×1
+- Electronic publishing · ×1
+- Electronic voting · ×1
+- Elly Savatia · ×1
+- Embedded system · ×1
+- Emergency text messaging services · ×1
+- EnVision · ×1
+- Enable Reader Professional Speech System · ×1
+- English Braille · ×1
+- Enhanced PC Talking Program · ×1
+- Enterprise information · ×1
+- Enterprise software · ×1
+- Environmental control device · ×1
+- Extended reality · ×1
+- FaceTime · ×1
+- Fault tolerance · ×1
+- Federated learning · ×1
+- Figaro Systems · ×1
+- Fog robotics · ×1
+- Forbrain · ×1
+- Form · ×1
+- Formal language · ×1
+- Formal methods · ×1
+- Formal semantics · ×1
+- Formal verification · ×1
+- Free Standards Group · ×1
+- GNOME · ×1
+- GNOME Shell · ×1
+- GPL2 · ×1
+- Game accessibility · ×1
+- Game theory · ×1
+- Gamification · ×1
+- Geographic information · ×1
+- German Neo layout · ×1
+- Glade · ×1
+- Glossaries · ×1
+- Google · ×1
+- Graph algorithm · ×1
+- Graph theory · ×1
+- Graphics · ×1
+- Green computing · ×1
+- HAL · ×1
+- HP Accessibility · ×1
+- HT Reader · ×1
+- Hands-free computing · ×1
+- Hand–eye coordination · ×1
+- Hardware · ×1
+- Hardware acceleration · ×1
+- Hardware security · ×1
+- Harrington Hump · ×1
+- Hearing aids · ×1
+- Home automation · ×1
+- Home automation for the elderly and disabled · ×1
+- Hybrid Assistive Limb · ×1
+- IAccessible2 · ×1
+- Image compression · ×1
+- Image processing · ×1
+- Induction loop · ×1
+- Information geometry · ×1
+- Information retrieval · ×1
+- Information security · ×1
+- Information storage · ×1
+- Information systems · ×1
+- Information technology · ×1
+- Information theory · ×1
+- Inhaler spacer · ×1
+- Input/output · ×1
+- Integrated circuit · ×1
+- Interaction design · ×1
+- Internet · ×1
+- Interpreter · ×1
+- JP1 remote · ×1
+- James C. Marsters · ×1
+- Java · ×1
+- Java Access Bridge · ×1
+- Java Swing · ×1
+- Kassel kerb · ×1
+- Key finder · ×1
+- Keyboard shortcuts · ×1
+- Knowbility · ×1
+- Kurzweil Educational Systems · ×1
+- LGPL · ×1
+- Large language model · ×1
+- Lean · ×1
+- Leitor de Telas · ×1
+- Level Access · ×1
+- LibreOffice · ×1
+- Linear algebra · ×1
+- Linux · ×1
+- Logic gate · ×1
+- Logitech Harmony · ×1
+- LookOUT · ×1
+- Mac OS X · ×1
+- Mac OS X Accessibility; · ×1
+- Machine learning · ×1
+- Macro recorders · ×1
+- Malware · ×1
+- Mathematical analysis · ×1
+- Mathematical logic · ×1
+- Mathematical software · ×1
+- Mathematics · ×1
+- Medical informatics · ×1
+- Meta smart glasses · ×1
+- Metalmouth · ×1
+- Microsoft Active Accessibility · ×1
+- Microsoft UI Automation · ×1
+- Microsoft Windows · ×1
+- Microsurf · ×1
+- Middleware · ×1
+- Millbrook Healthcare · ×1
+- Mind mapping · ×1
+- Mind mapping software · ×1
+- Mixed reality · ×1
+- Mobile computing · ×1
+- Mobility devices · ×1
+- Mobility mat · ×1
+- Modding · ×1
+- Model T Reader · ×1
+- Model of computation · ×1
+- Modeling language · ×1
+- MonoMouse · ×1
+- Monocular · ×1
+- More spoken articles · ×1
+- Mozilla Firefox · ×1
+- Multi-task · ×1
+- Multimedia information · ×1
+- Multiprocessing · ×1
+- Multithreading · ×1
+- Multivariate analysis · ×1
+- Nana technology · ×1
+- Network architecture · ×1
+- Network components · ×1
+- Network protocol · ×1
+- Network scheduler · ×1
+- Network security · ×1
+- Network service · ×1
+- Networks · ×1
+- Neural networks · ×1
+- Neuromechanics of orthoses · ×1
+- Neuromorphic computing · ×1
+- New BSD License · ×1
+- NoSQL · ×1
+- Number theory · ×1
+- Numerical analysis · ×1
+- OS/2 · ×1
+- Open source · ×1
+- Open source model · ×1
+- Operating system · ×1
+- Operations research · ×1
+- Oracle · ×1
+- Ottobock · ×1
+- Outline · ×1
+- PB/5 pedestrian crossing button · ×1
+- PC-Talker · ×1
+- PCVoz · ×1
+- PROVOX · ×1
+- Parallel computing · ×1
+- Paratransit · ×1
+- Past Projects · ×1
+- Pattern recognition · ×1
+- Penfriend from Penfriend Ltd · ×1
+- Peripheral · ×1
+- Petri net · ×1
+- Philosophy of · ×1
+- Photograph manipulation · ×1
+- Picture Exchange Communication System · ×1
+- Pocket Hal · ×1
+- Predictive text · ×1
+- Printed circuit board · ×1
+- Probability theory · ×1
+- Process control · ×1
+- Processor · ×1
+- Programming language · ×1
+- Programming paradigm · ×1
+- Programming team · ×1
+- Project DIANE · ×1
+- Proportional myoelectric control · ×1
+- Prosthetics · ×1
+- Quantum computing · ×1
+- Quaternion algebra · ×1
+- Radio reading services · ×1
+- Randomized algorithm · ×1
+- Read & Write from TextHelp Systems · ×1
+- Read:OutLoud from Don Johnston · ×1
+- ReadHear [ 22 ] from gh LLC · ×1
+- ReadPlease from ReadPlease Corporation [ 23 ] · ×1
+- ReadSpeaker · ×1
+- ReadSpeaker from ReadSpeaker Holding B.V · ×1
+- Reading machine · ×1
+- Real-time computing · ×1
+- Rear Window Captioning System · ×1
+- Reciprocating gait orthosis · ×1
+- Rehabilitation robotics · ×1
+- Rehabilitation robots · ×1
+- Reinforcement · ×1
+- Relational database · ×1
+- Remote control · ×1
+- Remote therapy · ×1
+- Rendering · ×1
+- Requirements analysis · ×1
+- Reverse engineering · ×1
+- Robotics · ×1
+- Robotron Group · ×1
+- Rotating cone tactile device · ×1
+- Royal National College for the Blind · ×1
+- STS relay · ×1
+- SUSE-Blinux · ×1
+- Same language subtitling · ×1
+- Search methodology · ×1
+- Section 508 · ×1
+- Security · ×1
+- Security hacker · ×1
+- Security services · ×1
+- Segs4Vets · ×1
+- Self-voicing · ×1
+- Semantics · ×1
+- Serverless computing · ×1
+- Shower chair · ×1
+- Silent speech interface · ×1
+- Simply Talker · ×1
+- Size · ×1
+- SlideWiki · ×1
+- Smart Hal · ×1
+- Social computing · ×1
+- Social information · ×1
+- SodelsCot [ 24 ] from Sodels Factory · ×1
+- Soft Vert · ×1
+- Soft computing · ×1
+- Software architecture · ×1
+- Software construction · ×1
+- Software deployment · ×1
+- Software design · ×1
+- Software development · ×1
+- Software engineering · ×1
+- Software framework · ×1
+- Software library · ×1
+- Software maintenance · ×1
+- Software notations · ×1
+- Software organization · ×1
+- Software quality · ×1
+- Software repository · ×1
+- Software testing · ×1
+- Software verification · ×1
+- Solid modeling · ×1
+- SoundBite Hearing System · ×1
+- Spanish flower · ×1
+- Speech synthesis · ×1
+- Spell checkers · ×1
+- Stair lift · ×1
+- Standing frame · ×1
+- Standing wheelchair · ×1
+- Static program analysis · ×1
+- Statistics · ×1
+- Stenomask · ×1
+- Stephen Hawking · ×1
+- Stochastic · ×1
+- Stochastic process · ×1
+- Study skills · ×1
+- Study skills software · ×1
+- Subtitles · ×1
+- Subtitling · ×1
+- Supervised · ×1
+- Supplemental Register · ×1
+- Surtitles · ×1
+- Swarm intelligence · ×1
+- Switch access scanning · ×1
+- Switch adapted toys · ×1
+- System on a chip · ×1
+- Systems architecture · ×1
+- Systems organization · ×1
+- Tactile paving · ×1
+- TalkBack [ 2 ] · ×1
+- Talking ATM · ×1
+- Talking clock · ×1
+- TecAccess · ×1
+- TeleTender · ×1
+- TeleTender.org · ×1
+- Telecommunications device for the deaf · ×1
+- Telecommunications relay service · ×1
+- Telehealth · ×1
+- Telephone interpreting · ×1
+- Telepresence · ×1
+- Telesensory Systems · ×1
+- Text over IP · ×1
+- Text to speech · ×1
+- Text-to-speech · ×1
+- TextAloud from NextUp.com · ×1
+- Theory of computing · ×1
+- Third-party reproduction · ×1
+- This audio file · ×1
+- This list may not reflect recent changes · ×1
+- Tinytalk · ×1
+- Toilet seat riser · ×1
+- Touch typing · ×1
+- Touch typing software · ×1
+- Training wheels · ×1
+- Transfer bench · ×1
+- Transfer learning · ×1
+- Tunstall Healthcare · ×1
+- Type theory · ×1
+- UI Automation · ×1
+- UI design · ×1
+- US Access Board · ×1
+- Ubiquitous computing · ×1
+- Ubiquitous robot · ×1
+- Ultra Hal TTS Reader from Zabaware · ×1
+- Universal Limbs · ×1
+- Universal remote · ×1
+- Unix like · ×1
+- Unix-like · ×1
+- Unsolved problems · ×1
+- Unsupervised · ×1
+- Vanderbilt exoskeleton · ×1
+- Vibratese · ×1
+- Video games · ×1
+- Video relay service · ×1
+- Video remote interpreting · ×1
+- Videotelephony · ×1
+- Virgo · ×1
+- Virtual keyboard · ×1
+- Virtual keyboards · ×1
+- Virtual machine · ×1
+- Visual impairment · ×1
+- Visualization · ×1
+- Voice user interface · ×1
+- VoiceView · ×1
+- Walking sticks · ×1
+- Web accessibility · ×1
+- Welner table · ×1
+- WinVision · ×1
+- WinZoom · ×1
+- Window Bridge · ×1
+- Windows 95 · ×1
+- Windows Mobile · ×1
+- Wireless sensor network · ×1
+- Word board · ×1
+- Word processing · ×1
+- WordQ+SpeakQ · ×1
+- World Wide Web · ×1
+- WriteOnline · ×1
+- X keyboard extension · ×1
+- Xandria Collection · ×1
+- Xcode · ×1
+- accessibility API · ×1
+- activities of daily living · ×1
+- augmentative and alternative communication · ×1
+- bounce key · ×1
+- caps lock · ×1
+- cerebral palsy · ×1
+- color blindness · ×1
+- computer system · ×1
+- dynamic list · ×1
+- educational technologist · ×1
+- enabled · ×1
+- environmental control device · ×1
+- hard of hearing · ×1
+- iOS · ×1
+- iZoom · ×1
+- information and communications technology · ×1
+- input device · ×1
+- internationalization and localization · ×1
+- jQuery UI · ×1
+- keyd · ×1
+- modifier key · ×1
+- mouse gestures · ×1
+- needs update · ×1
+- number lock · ×1
+- qt4 · ×1
+- rehabilitation engineering technologist · ×1
+- repetitive strain injury · ×1
+- screen readers · ×1
+- scroll lock · ×1
+- smart card · ×1
+- sound effects · ×1
+- text to speech · ×1
+- xmodmap · ×1
+- yRead from Spacejock Software · ×1

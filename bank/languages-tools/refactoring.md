@@ -56,6 +56,32 @@ id: refactoring · domain: languages-tools · status: approved
 - form template method (auto)
 - drop column (auto)
 
+## Memory leak
+- Introduce Foreign Key (auto)
+- Change Bidirectional Association to Unidirectional (auto)
+- Change Unidirectional Association to Bidirectional (auto)
+- Hide Method (auto)
+- Introduce Foreign Method (auto)
+- Replace Delegation with Inheritance (auto)
+- Replace Hard-Coded Notification with Observer | Replace Hard-Coded Notifications With Observer (auto)
+- Replace Implicit Language with Interpreter (auto)
+- Replace Implicit Tree with Composite (auto)
+- Replace Parameter with Method Call (auto)
+- Replace State-Altering Conditionals with State (auto)
+- Split Temporary Variable (auto)
+- Replace Parameter with Method (auto)
+
+## Race condition
+- Move Column (auto)
+- Introduce Local Extension (auto)
+- Introduce Polymorphic Creation with Factory Method (auto)
+- Replace Array with Object (auto)
+- Replace Conditional Logic with Strategy (auto)
+- Replace One/Many Distinctions with Composite (auto)
+- Encapsulate Table with View (auto)
+- Compose Method (auto)
+- Extract Adapter (auto)
+
 ## Heisenbug
 - replace loop with pipeline (auto)
 - parallel change | Expand and Contract (auto)
@@ -82,12 +108,19 @@ id: refactoring · domain: languages-tools · status: approved
 - branch by abstraction | branch by abstraction pattern | bba (auto)
 - replace column with table (auto)
 - preserve whole object (auto)
+- Duplicate Observed Data (auto)
+- Encapsulate Classes with Factory (auto)
+- Encapsulate Composite with Builder (auto)
+- Encapsulate Downcast (auto)
+- Inline Singleton (auto)
+- Move Accumulation to Collecting Parameter (auto)
+- Move Accumulation to Visitor (auto)
+- Move Creation Knowledge to Factory (auto)
+- Move Embellishment to Decorator (auto)
+- Replace Conditional Dispatcher with Command (auto)
+- Replace Constructors with Creation Methods (auto)
+- Unify Interfaces with Adapter (auto)
 
 ## Bit Flip
 - replace function with command | Replace Method with Method Object
   note: In the 1999 first edition it was called Replace Method with Method Object, and Fowler credits it to Kent Beck's 'Method Object' pattern from Smalltalk Best Practice Patterns.
-
-## Inbox
-- Move Column (suggested: race)
-- Encapsulate Table with View (suggested: race)
-- Introduce Foreign Key (suggested: leak)

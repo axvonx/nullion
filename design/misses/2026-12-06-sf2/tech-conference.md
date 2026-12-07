@@ -1,0 +1,416 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## tech-conference · Name a tech conference or trade show
+- 0SecCon · ×1
+- ACM · ×1
+- ACM International Conference on Design of Communication · ×1
+- ACM SIGCOMM Conference · ×1
+- ACM SIGIR Conference · ×1
+- ACM SIGMOD Conference · ×1
+- ALGO · ×1
+- ALGO Conference · ×1
+- ASWEC · ×1
+- Advanced persistent threat · ×1
+- Adware · ×1
+- Albany · ×1
+- Algorithms and Data Structures Symposium · ×1
+- Amrita Vishwa Vidyapeetham · ×1
+- Anomaly detection · ×1
+- Antivirus software · ×1
+- Apple Inc. conferences · ×1
+- Application security · ×1
+- Application security Secure coding · ×1
+- Arbitrary code execution · ×1
+- Arizona · ×1
+- Artificial Intelligence · ×1
+- Association for Computing Machinery · ×1
+- Authentication · ×1
+- Authorization · ×1
+- Automotive security · ×1
+- Backdoors · ×1
+- Belgium · ×1
+- Beyond HOPE · ×1
+- Black Hills · ×1
+- Blackhoodie · ×1
+- BlueHat · ×1
+- Bombs Fork · ×1
+- Bordeaux · ×1
+- Botnets · ×1
+- Browser Helper Objects · ×1
+- Brucon · ×1
+- Brussels · ×1
+- CC · ×1
+- CC International Conference on Compiler Construction · ×1
+- CCSC · ×1
+- CTF · ×1
+- CactusCon · ×1
+- CarolinaCon · ×1
+- Chaos Computer Club · ×1
+- Chicago · ×1
+- Cleveland · ×1
+- Cloud computing security · ×1
+- Code injection · ×1
+- Combinatorial Optimization · ×1
+- Computational Intelligence · ×1
+- Computer Space forum · ×1
+- Computer access control · ×1
+- Computer architecture conferences · ×1
+- Computer conference stubs · ×1
+- Computer conferences · ×1
+- Computer fraud · ×1
+- Computer graphics conferences · ×1
+- Computer science conferences · ×1
+- Computer security · ×1
+- Computer security conference · ×1
+- Computer security conferences · ×1
+- Computer security software · ×1
+- Computer security software Antivirus software · ×1
+- Computer-related events · ×1
+- Computers · ×1
+- Conference acronym index · ×1
+- Conference on Knowledge Discovery and Data Mining · ×1
+- Conference on Principles of Security and Trust · ×1
+- Conference on Programming Language Design and Implementation · ×1
+- Conference on Web and Internet Economics · ×1
+- Congress on Evolutionary Computation · ×1
+- Conquest of the Desert · ×1
+- Consortium for Computing Sciences in Colleges · ×1
+- Copy protection · ×1
+- Crimeware · ×1
+- Cross-site leaks · ×1
+- Cross-site scripting · ×1
+- Cryptography · ×1
+- Cryptojacking · ×1
+- Cyber Security · ×1
+- Cybercrime · ×1
+- Cybercrime Cybersex trafficking · ×1
+- Cybergeddon · ×1
+- Cybersecurity · ×1
+- Cybersecurity domains · ×1
+- Cybersex trafficking · ×1
+- Cyberterrorism · ×1
+- Cyberwarfare · ×1
+- CypherCon · ×1
+- DBLP database with conferences and workshops · ×1
+- DEVSEC Conf · ×1
+- DOM clobbering · ×1
+- Data breach · ×1
+- Data masking · ×1
+- Data scraping · ×1
+- Data security · ×1
+- Data storage conferences · ×1
+- Data-centric security · ×1
+- Deadwood · ×1
+- DeepSec · ×1
+- DefCon Black Badge · ×1
+- Defenses · ×1
+- Denial-of-service attack · ×1
+- Department of Defense Cyber Crime Conference · ×1
+- Design · ×1
+- DevOps · ×1
+- Diana Initiative · ×1
+- Digital Overdose Con · ×1
+- Digital forensics · ×1
+- Digital rights management · ×1
+- Drive-by download · ×1
+- EC-Council · ×1
+- ECCB · ×1
+- ECSS · ×1
+- ER · ×1
+- Eavesdropping · ×1
+- Electronic warfare · ×1
+- Email fraud · ×1
+- Email spoofing · ×1
+- Encryption · ×1
+- Energy-related events · ×1
+- Europe · ×1
+- European Chapter on Combinatorial Optimization · ×1
+- European Computer Science Summit · ×1
+- European Conference on Computational Biology · ×1
+- EvoStar or Evo* · ×1
+- Evolutionary Computation · ×1
+- Evolutionary computation · ×1
+- Exploits · ×1
+- Extended · ×1
+- FLoC · ×1
+- FTP · ×1
+- Fast Software Encryption Workshop · ×1
+- Firewall · ×1
+- Florida · ×1
+- Fork · ×1
+- France · ×1
+- Fraudulent dialers · ×1
+- Free-software conferences · ×1
+- Fri3d · ×1
+- GD · ×1
+- GI · ×1
+- Galactic Hacker Party · ×1
+- Games · ×1
+- Genetic Programming · ×1
+- Germany · ×1
+- Ghent · ×1
+- Glenn Greenwald · ×1
+- Global Communications Conference · ×1
+- Governance · ×1
+- Grand Rapids · ×1
+- GreHack.fr · ×1
+- Grenoble · ×1
+- GrrCon · ×1
+- HAL2001 · ×1
+- HITBSecConf / Hack In The Box · ×1
+- HOU.SEC.CON · ×1
+- HackMiami · ×1
+- Hacker Convention Comparison · ×1
+- Hacker camps · ×1
+- Hackers 2 Hackers Conference · ×1
+- Hackers Day · ×1
+- Hackers Idol · ×1
+- Hackers Next Door · ×1
+- Hackers Teaching Hackers · ×1
+- Hackers at Large · ×1
+- Hackfest.ca · ×1
+- HackinParis · ×1
+- Hacking In Progress · ×1
+- Hacking at the End of the Universe · ×1
+- Hacking in Progress · ×1
+- Hackito Ergo Sum · ×1
+- Hacktivism · ×1
+- Hardware Trojans · ×1
+- Hardware backdoors · ×1
+- Heidelberg · ×1
+- High Performance Computing · ×1
+- History sniffing · ×1
+- Host-based intrusion detection system · ×1
+- ICISSP · ×1
+- IDSECCONF · ×1
+- IEEE Conference on Computer Vision and Pattern Recognition · ×1
+- IEEE Signal Processing Society · ×1
+- INFOWARCON · ×1
+- IP EXPO Europe · ×1
+- ISCAS · ×1
+- IT Leader Forum · ×1
+- Identity and access management · ×1
+- India · ×1
+- Indianapolis · ×1
+- IndoCrypt · ×1
+- InfoSec conferences · ×1
+- Information risk management · ×1
+- Information security · ×1
+- Information security management · ×1
+- Information security management Information risk management · ×1
+- Information warfare · ×1
+- Infostealer · ×1
+- Insecure direct object reference · ×1
+- International Conference on Big Data and Smart Computing · ×1
+- International Conference on Computer Graphics and Vision · ×1
+- International Conference on Conceptual Modeling · ×1
+- International Conference on Cryptology in India · ×1
+- International Conference on Developments in Language Theory · ×1
+- International Conference on Multimedia · ×1
+- International Conference on Parallel and Distributed Systems · ×1
+- International Conference on Reachability Problems · ×1
+- International Cybersecurity Challenge · ×1
+- International Symposium on Circuits and Systems · ×1
+- Internet of Things · ×1
+- Internet security · ×1
+- Intrusion detection system · ×1
+- IoT · ×1
+- Kerala · ×1
+- Kernelcon · ×1
+- Keystroke loggers · ×1
+- Kiwicon · ×1
+- LNCS · ×1
+- Las Vegas · ×1
+- LayerOne · ×1
+- LeHack · ×1
+- Linux conferences · ×1
+- List of computer science conference acronyms · ×1
+- List of computer science conferences · ×1
+- List of computer science conferences ranked by h-index · ×1
+- List of computer science journals · ×1
+- List of distributed computing conferences · ×1
+- List of french non-commercial IT sycurity event in 2019 · ×1
+- Logic · ×1
+- Logic for Programming · ×1
+- Los Angeles CA · ×1
+- Lucerne · ×1
+- Lucknow · ×1
+- Luxembourg · ×1
+- MECO · ×1
+- MENA ICT Forum · ×1
+- MM · ×1
+- Madrid · ×1
+- Malware · ×1
+- Malware analysis and reverse engineering · ×1
+- Mediterranean Conference on Embedded Computing · ×1
+- Miami · ×1
+- Miami Beach · ×1
+- Microsoft · ×1
+- Microsoft conferences · ×1
+- Milwaukee · ×1
+- Misuse case · ×1
+- Mobile security · ×1
+- Montreal · ×1
+- Moscow · ×1
+- Multi-factor authentication · ×1
+- Nashville · ×1
+- Network security · ×1
+- Nevada · ×1
+- New York · ×1
+- New York City · ×1
+- North Carolina · ×1
+- NorthSec · ×1
+- Notacon · ×1
+- Nuit Du Hack · ×1
+- OT/ICS security · ×1
+- Ohio · ×1
+- Omaha · ×1
+- Open Angel Forum · ×1
+- Open Source Day · ×1
+- Open Web Application Security Project · ×1
+- Outline of computer science · ×1
+- POST · ×1
+- Paris · ×1
+- Payload · ×1
+- Penetration testing · ×1
+- Philippines · ×1
+- Phishing · ×1
+- Phishing Voice · ×1
+- Polymorphic engine · ×1
+- Privilege escalation · ×1
+- Providence · ×1
+- Pwn2Own · ×1
+- Quadrennial Dutch hacker convention · ×1
+- Quebec · ×1
+- ROOTCON · ×1
+- RP · ×1
+- RSA Security Conference · ×1
+- Ransomware · ×1
+- Related security topics · ×1
+- Remote access trojans · ×1
+- Rennes · ×1
+- Research Triangle · ×1
+- Rhode Island · ×1
+- Rogue security software · ×1
+- Rootkits · ×1
+- RuhrSec · ×1
+- RuleML · ×1
+- RuleML Symposium · ×1
+- Runtime application self-protection · ×1
+- Russia · ×1
+- S4:SCADA Security Scientific Symposium · ×1
+- SHIFT Business Festival · ×1
+- SIN ACM · ×1
+- SOURCE Conference · ×1
+- SQL injection · ×1
+- SSTIC · ×1
+- SWAT and WADS · ×1
+- SWAT and WADS conferences · ×1
+- SYSDREAM · ×1
+- Scandinavian Symposium and Workshops on Algorithm Theory · ×1
+- Scareware · ×1
+- Scrubber Center · ×1
+- Secure by default · ×1
+- Secure by design · ×1
+- Secure by design Misuse case · ×1
+- Secure coding · ×1
+- Security architecture and engineering · ×1
+- Security information and event management · ×1
+- Security operations · ×1
+- Security-focused operating system · ×1
+- Selected Areas in Cryptography · ×1
+- ShellCon · ×1
+- Shellcode · ×1
+- Site isolation · ×1
+- SkyDogCon · ×1
+- Social engineering · ×1
+- Software Engineering for Adaptive and Self-Managing Systems · ×1
+- Software bugs · ×1
+- Software development events · ×1
+- Software obfuscation · ×1
+- South by South Lawn · ×1
+- South by Southwest London · ×1
+- Spain · ×1
+- Spamming · ×1
+- Special Interest Group · ×1
+- Special Interest Group on Management of Data · ×1
+- Springer · ×1
+- Spyware · ×1
+- Swiss Cyber Storm · ×1
+- Symposium on High Performance Interconnects · ×1
+- Symposium on Operating Systems Design and Implementation · ×1
+- TPHOLs · ×1
+- TROOPERS IT Security Conference · ×1
+- Tech Learning Collective · ×1
+- Technical Symposium on Computer Science Education · ×1
+- Technology conferences · ×1
+- Technology conventions · ×1
+- Tennessee · ×1
+- Text · ×1
+- The Hackers Conference · ×1
+- Theoretical computer science § Conferences · ×1
+- This list may not reflect recent changes · ×1
+- Threat intelligence · ×1
+- Threats · ×1
+- Time · ×1
+- Trojan horses · ×1
+- USENIX · ×1
+- United States · ×1
+- VIS · ×1
+- Vancouver · ×1
+- Varaždin · ×1
+- Video game conferences · ×1
+- Vienna · ×1
+- Virus Bulletin · ×1
+- Viruses · ×1
+- Voice · ×1
+- Vulnerability · ×1
+- Vulnerability management · ×1
+- WABI · ×1
+- WADS · ×1
+- WAE · ×1
+- WAOA · ×1
+- WDAG · ×1
+- WINE · ×1
+- Washington · ×1
+- Web shells · ×1
+- Web-related conferences · ×1
+- Wellington · ×1
+- Wiper · ×1
+- Wireless networks · ×1
+- Workshop on Algorithms Engineering · ×1
+- Workshop on Algorithms in Bioinformatics · ×1
+- Workshop on Approximation and Online Algorithms · ×1
+- Workshop on Cryptographic Hardware and Embedded Systems · ×1
+- Workshop on Distributed Algorithms on Graphs · ×1
+- Workshop on Logic · ×1
+- World Quantum Day · ×1
+- World Wide Web · ×1
+- Worms · ×1
+- Z User Meeting · ×1
+- ZUM · ×1
+- Zip · ×1
+- Zombie · ×1
+- algorithms · ×1
+- automata theory · ×1
+- bioinformatics · ×1
+- compilers · ×1
+- computability · ×1
+- computer vision · ×1
+- concurrent · ×1
+- data mining · ×1
+- data structures · ×1
+- databases · ×1
+- distributed · ×1
+- formal methods · ×1
+- grid computing · ×1
+- image analysis · ×1
+- multimedia · ×1
+- storage systems · ×1
+- ubiquitous · ×1
+- user interfaces · ×1
+- § Computer graphics · ×1
+- § Computer networking · ×1
+- § Computer vision · ×1
+- § Concurrent · ×1
+- § High-performance computing · ×1

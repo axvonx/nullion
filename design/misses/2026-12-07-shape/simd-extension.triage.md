@@ -1,0 +1,724 @@
+# Missed-guess triage: simd-extension.md (2026-12-07)
+
+## simd-extension · Name a SIMD extension
+
+- Fused Multiply-Add (×1): **in the Inbox only: still rejected in play until promoted**
+- fused multiply-add (×1): **in the Inbox only: still rejected in play until promoted**
+- /vsib (×1): not an answer: VSIB is an addressing mode used by AVX2 and AVX-512 gathers, not a named extension.
+- 1-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 12-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 128-bit (×1): not an answer: A register width, not a named SIMD extension.
+- 15-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 16-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 16-bit → 32-bit (×1): not an answer: A conversion description, not a named extension.
+- 16-bit → 64-bit (×1): not an answer: A conversion description, not a named extension.
+- 24-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 256-bit (×1): not an answer: A register width, not a named SIMD extension.
+- 2x fp64 (×1): not an answer: A lane count and data type, not a named extension.
+- 2x int64 (×1): not an answer: A lane count and data type, not a named extension.
+- 32-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 32-bit → 16-bit (×1): not an answer: A conversion description, not a named extension.
+- 32-bit → 64-bit (×1): not an answer: A conversion description, not a named extension.
+- 32-bit → 8-bit (×1): not an answer: A conversion description, not a named extension.
+- 4-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 48-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 4x int32 (×1): not an answer: A lane count and data type, not a named extension.
+- 512-bit (×1): not an answer: A register width, not a named SIMD extension.
+- 64-bit (×1): not an answer: A bit width, not a named SIMD extension.
+- 64-bit → 16-bit (×1): not an answer: A conversion description, not a named extension.
+- 64-bit → 32-bit (×1): not an answer: A conversion description, not a named extension.
+- 64-bit → 8-bit (×1): not an answer: A conversion description, not a named extension.
+- 68/69</code>*"}},"i":0}}," "]}'> 68/69 * (×1): not an answer: Markup and page text, not a named SIMD extension.
+- 78/79</code>*"}},"i":0}}," "]}'> 78/79 * (×1): not an answer: Page text and markup debris, not an extension name.
+- 8-bit (×1): not an answer: A data width, not a named SIMD extension.
+- 8-bit → 32-bit (×1): not an answer: A conversion description, not a named SIMD extension.
+- 8-bit → 64-bit (×1): not an answer: A conversion description, not a named SIMD extension.
+- AI accelerator (×1): not an answer: A generic hardware category, not a named extension.
+- AMD "Bobcat (×1): not an answer: Bobcat is a CPU microarchitecture, not a SIMD extension.
+- AMD "Jaguar (×1): not an answer: Jaguar is a CPU microarchitecture, not a SIMD extension.
+- AMD Excavator processors (×1): not an answer: A processor line, not a SIMD extension.
+- AMD FX "Bulldozer (×1): not an answer: A processor line, not a SIMD extension.
+- AMD FX "Excavator (×1): not an answer: A processor line, not a SIMD extension.
+- AMD FX "Piledriver (×1): not an answer: A processor line, not a SIMD extension.
+- AMD K10 (×1): not an answer: A CPU microarchitecture, not a SIMD extension.
+- AMD K6 (×1): not an answer: A processor family, not a SIMD extension.
+- AMD Software (×1): not an answer: A driver suite, not a SIMD extension.
+- AMD Wraith (×1): not an answer: A CPU cooler line, not a SIMD extension.
+- AMD Zen (×1): not an answer: A CPU microarchitecture, not a SIMD extension.
+- AMD Zen 4 (×1): not an answer: A CPU microarchitecture, not a SIMD extension.
+- AMD Zen 5 (×1): not an answer: A CPU microarchitecture, not a SIMD extension.
+- AMD Zen 6 (×1): not an answer: A CPU microarchitecture, not a SIMD extension.
+- AMD Zen 6 processors and newer. [ 39 ] (×1): not an answer: A processor line with citation debris, not a SIMD extension.
+- AMD-Vi / VT-d (×1): not an answer: IOMMU virtualization technologies, not SIMD.
+- AMT versions (×1): not an answer: Intel Active Management Technology, a manageability feature, not SIMD.
+- AMX subset (×1): **to the Inbox** (judge unsure) as AMX (leak): AMX is a real Intel matrix/tile extension, but 'subset' is not a named extension and its SIMD classification is debatable.
+- APX Advanced Performance Extensions (×1): not an answer: Intel APX is real but extends general-purpose registers, not SIMD.
+- Abstract machine (×1): not an answer: A theoretical computing model, not a SIMD extension.
+- Active Management Technology (×1): not an answer: AMT is an Intel out-of-band management feature, not a SIMD extension.
+- Active Management Technology AMT versions (×1): not an answer: This describes AMT versions, which are not a SIMD extension.
+- Add packed integers (×1): not an answer: This describes an operation, not a named SIMD extension.
+- Added with SSE (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Added with SSE 4.2 (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Added with SSE and MMX+ (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Added with SSE2 (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Added with SSE3 (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Added with SSE4.1 (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Added with SSE4a (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Added with SSSE3 (×1): not an answer: This is a phrase about when instructions were added, not an extension name.
+- Address decoder (×1): not an answer: An address decoder is a hardware component, not a SIMD extension.
+- Address generation unit (×1): not an answer: An address generation unit is a hardware component, not a SIMD extension.
+- Addressing modes (×1): not an answer: Addressing modes are an architectural concept, not a SIMD extension.
+- Advanced Programmable Interrupt Controller (×1): not an answer: APIC is an interrupt controller, not a SIMD extension.
+- Alder Lake (×1): not an answer: Alder Lake is an Intel processor microarchitecture, not a SIMD extension.
+- Algorithms (×1): not an answer: This is a general concept, not a SIMD extension.
+- All-pairs shortest path (×1): not an answer: This is a graph algorithm, not a SIMD extension.
+- Alpha MVI (×1): **to the Inbox** as Alpha MVI (race): MVI (Motion Video Instructions) was a packed-byte SIMD-style extension for the DEC Alpha architecture.
+- Amdahl's law (×1): not an answer: This is a performance-scaling principle, not a SIMD extension.
+- Apple Computer (×1): not an answer: This is a company name, not a SIMD extension.
+- Application-specific (×1): not an answer: This is a generic adjective, not a SIMD extension.
+- Architecture (×1): not an answer: This is a general concept, not a SIMD extension.
+- Archived (×1): not an answer: This is a status word, not a SIMD extension.
+- Arithmetic logic unit (×1): not an answer: An ALU is a hardware component, not a SIMD extension.
+- Array processing (×1): not an answer: A generic programming concept, not a named SIMD instruction set extension.
+- Arrow Lake (×1): not an answer: An Intel processor microarchitecture codename, not a SIMD extension.
+- Arrow Lake desktop processors (×1): not an answer: A product line of processors, not a SIMD extension.
+- Arrow Lake-S (×1): not an answer: An Intel desktop processor family, not a SIMD extension.
+- Associative processing (×1): not an answer: A general computing concept, not a named SIMD instruction set extension.
+- Ateji PX (×1): not an answer: A parallel programming language extension for Java, not a processor SIMD extension.
+- Athlon 64 (×1): not an answer: An AMD processor family, not a SIMD instruction set extension.
+- Athlon 64 "Venice (×1): not an answer: A processor core revision of the Athlon 64, not a SIMD extension.
+- Athlon XP (×1): not an answer: An AMD processor family, not a SIMD instruction set extension.
+- BMI ABM (×1): not an answer: Scalar bit-manipulation instruction sets on x86, not SIMD extensions.
+- Barrel shifter (×1): not an answer: A hardware circuit for shifting bits, not a SIMD instruction set extension.
+- Baseband processor (×1): not an answer: A radio signal-processing chip category, not a SIMD instruction set extension.
+- Basic operation (×1): not an answer: A generic term for a single arithmetic step, not a SIMD extension.
+- Belt machine (×1): not an answer: A CPU operand model (as in the Mill architecture), not a SIMD extension.
+- Beowulf cluster (×1): not an answer: A multi-computer cluster design, not a processor instruction set extension.
+- Bfloat16 (×1): not an answer: A 16-bit floating-point number format, not an instruction set extension (AVX512_BF16 would be one).
+- Bill Dally (×1): not an answer: A computer architect's name, not an extension.
+- Binary decoder (×1): not an answer: A combinational logic circuit, not a SIMD extension.
+- Bit Bit-serial (×1): not an answer: Garbled text; bit-serial is a processing style, not a named SIMD extension.
+- Bit-serial (×1): not an answer: A bit-serial processing style, not a named SIMD instruction set extension.
+- Branch prediction (×1): not an answer: A CPU technique for guessing branch outcomes, unrelated to SIMD extensions.
+- Branch predictor (×1): not an answer: A CPU hardware unit, unrelated to SIMD extensions.
+- Branch target predictor (×1): not an answer: A CPU hardware unit for predicting branch targets, unrelated to SIMD extensions.
+- Breadth-first search (×1): not an answer: A graph traversal algorithm, not a processor extension.
+- Bulldozer (×1): not an answer: An AMD CPU microarchitecture, not a SIMD extension (its XOP and FMA4 extensions would be).
+- By application (×1): not an answer: Not a named SIMD extension; it is a phrase, not a name.
+- C++ AMP (×1): not an answer: A Microsoft C++ library for GPU programming, not a SIMD instruction set extension.
+- CDC Star-100 (×1): not an answer: A 1970s vector supercomputer, not a SIMD instruction set extension for a processor architecture.
+- CPU cache (×1): not an answer: A memory component, not a SIMD extension.
+- Cache CPU cache (×1): not an answer: Not a SIMD extension; a garbled repeat of a memory concept.
+- Cache coherence (×1): not an answer: A multiprocessor memory consistency concept, not a SIMD extension.
+- Cache hierarchy (×1): not an answer: A memory organisation concept, not a SIMD extension.
+- Cache invalidation (×1): not an answer: A caching technique, not a SIMD extension.
+- Cache stampede (×1): not an answer: A caching failure pattern, not a SIMD extension.
+- Cannon Lake (×1): not an answer: An Intel processor microarchitecture, not a SIMD extension, though it shipped AVX-512.
+- Cascade Lake (×1): not an answer: An Intel processor microarchitecture, not a SIMD extension.
+- Cascade Lake-SP (×1): not an answer: An Intel server processor line, not a SIMD extension.
+- Category (×1): not an answer: A generic word, not a SIMD extension.
+- Cell processor (×1): not an answer: A multicore processor design, not a SIMD instruction set extension.
+- Cell processor's (×1): not an answer: A possessive form of a processor name, not a SIMD extension.
+- Cellular (×1): not an answer: A generic word, not a SIMD extension.
+- Cellular automaton (×1): not an answer: A computational model, not a SIMD extension.
+- Central processing unit (×1): not an answer: A general processor concept, not a SIMD extension.
+- Centrino (×1): not an answer: An Intel mobile platform brand, not a SIMD extension.
+- Centrino 2 (×1): not an answer: An Intel mobile platform brand, not a SIMD extension.
+- Chip carrier (×1): not an answer: A chip packaging term, not a SIMD extension.
+- Circuitry (×1): not an answer: A generic word, not a SIMD extension.
+- Classic RISC pipeline (×1): not an answer: A processor pipeline design concept, not a SIMD extension.
+- ClearSpeed (×1): not an answer: A company making accelerator boards, not a SIMD instruction set extension.
+- Clipper architecture (×1): not an answer: A RISC processor architecture from Fairchild, not a SIMD extension.
+- Clock gating (×1): not an answer: A power-saving circuit technique, not a SIMD extension.
+- Clock rate (×1): not an answer: A speed measurement, not a SIMD extension.
+- Clock signal (×1): not an answer: A timing signal in hardware, not a SIMD extension.
+- Cloud computing (×1): not an answer: A computing delivery model, not a SIMD extension.
+- Clustered multi-thread (×1): not an answer: A threading concept, not a SIMD extension.
+- Coarray Fortran (×1): not an answer: A parallel programming feature of the Fortran language, not a SIMD instruction set extension.
+- Cognitive (×1): not an answer: An adjective, not a named SIMD extension.
+- Combinational (×1): not an answer: A circuit type, not a SIMD extension.
+- Comparison (×1): not an answer: A generic operation, not a SIMD extension.
+- Components (×1): not an answer: A generic term, not a SIMD extension.
+- Computer cluster (×1): not an answer: A group of networked machines, not a SIMD extension.
+- Computer network (×1): not an answer: A communication system, not a SIMD extension.
+- Concurrency (×1): not an answer: A general programming concept, not a SIMD extension.
+- Connection Machine (×1): not an answer: A parallel computer system, not a SIMD instruction set extension.
+- Control unit (×1): not an answer: A CPU component, not a SIMD extension.
+- Cool'n'Quiet (×1): not an answer: AMD's power-management technology, not a SIMD extension.
+- Cooper Lake (×1): not an answer: An Intel server CPU codename, not a SIMD extension.
+- Cooperative (×1): not an answer: An adjective, not a named SIMD extension.
+- Coordination (×1): not an answer: A general concept, not a SIMD extension.
+- Coprocessor (×1): not an answer: A generic hardware category, not a named SIMD extension.
+- Core count (×1): not an answer: A hardware metric, not a SIMD extension.
+- Cost efficiency (×1): not an answer: A economic concept, not a SIMD extension.
+- Cray 1 (×1): not an answer: A vector supercomputer, not a named SIMD instruction set extension.
+- Cryptographic (×1): not an answer: An adjective; no specific named SIMD extension is given.
+- Cycles per instruction (×1): not an answer: A performance metric, not a SIMD extension.
+- Cypress PSoC (×1): not an answer: A microcontroller family, not a SIMD instruction set extension.
+- Cyrix 6x86 (×1): not an answer: An x86 processor line, not a SIMD extension.
+- DEC Alpha (×1): not an answer: A processor architecture; its SIMD-like extension was MVI, which is not what was typed.
+- DWORD- and QWORD-granularity (×1): not an answer: A descriptive phrase about data element sizes, not a named extension.
+- DWORD- and QWORD-granularity any-to-any permutes (×1): not an answer: A description of an operation, not a named extension.
+- Data Vector (×1): not an answer: A generic phrase, not a known named SIMD extension.
+- Data buffer (×1): not an answer: A generic memory concept, not a SIMD extension.
+- Data cache (×1): not an answer: A hardware cache concept, not a SIMD extension.
+- Data dependency (×1): not an answer: A general computing concept, not a SIMD extension.
+- Dataflow (×1): not an answer: A general execution model, not a SIMD extension.
+- Dataflow architecture (×1): not an answer: A class of processor design, not a named SIMD extension.
+- Dataflow programming (×1): not an answer: A programming paradigm, not a SIMD extension.
+- Datapath (×1): not an answer: A general hardware term, not a SIMD extension.
+- Deadlock (×1): not an answer: A concurrency problem, not a SIMD extension.
+- Demultiplexer (×1): not an answer: A digital logic component, not a SIMD extension.
+- Description (×1): not an answer: Not a name of any SIMD extension.
+- Deterministic algorithm (×1): not an answer: A general algorithms concept, not a SIMD extension.
+- Diamond Rapids (×1): not an answer: An Intel Xeon processor codename, not a SIMD extension.
+- Diamond Rapids Xeon processors and newer (×1): not an answer: A processor product description, not a SIMD extension.
+- Digital electronics (×1): not an answer: A general engineering field, not a SIMD extension.
+- Direct3D (×1): not an answer: A graphics API, not a SIMD instruction set extension.
+- Discontinued (×1): not an answer: A status word, not a SIMD extension.
+- Distributed (×1): not an answer: A general adjective, not a SIMD extension.
+- Distributed computing (×1): not an answer: A general computing paradigm, not a SIMD extension.
+- DragonFly BSD (×1): not an answer: An operating system, not a SIMD extension.
+- Duncan's Taxonomy (×1): not an answer: Duncan's taxonomy is a classification of parallel architectures, not a SIMD extension.
+- Duncan's taxonomy (×1): not an answer: Duncan's taxonomy is a classification of parallel architectures, not a SIMD extension.
+- Dynamic voltage scaling (×1): not an answer: A power-management technique, not a SIMD extension.
+- ECMAScript (×1): not an answer: A scripting language standard, not a SIMD extension.
+- EDGE TRIPS (×1): not an answer: TRIPS is a research EDGE architecture, not a SIMD extension.
+- ETRAX CRIS (×1): not an answer: CRIS is an Axis Communications CPU architecture with no named SIMD extension.
+- EVEX prefix (×1): not an answer: EVEX is an instruction-encoding prefix used by AVX-512, not a named extension.
+- EVEX prefixes (×1): not an answer: EVEX is an instruction-encoding prefix used by AVX-512, not a named extension.
+- EXTRQ xmm,xmm (×1): not an answer: A single SSE4a instruction, not an extension.
+- Eden X4 (×1): not an answer: A VIA processor model, not a SIMD extension.
+- Einstein@Home (×1): not an answer: A volunteer distributed-computing project.
+- Elements (×1): not an answer: Too generic and not a SIMD extension.
+- EmEditor (×1): not an answer: A text editor.
+- Embarrassingly parallel (×1): not an answer: A concept in parallel computing, not a SIMD extension.
+- Embedded system (×1): not an answer: A general class of computer system, not a SIMD extension.
+- Endianness (×1): not an answer: A byte-ordering concept, not a SIMD extension.
+- Epiphany architecture (×1): not an answer: Adapteva's manycore architecture, not a SIMD extension.
+- Excavator (×1): not an answer: An AMD CPU microarchitecture, not a SIMD extension.
+- Execution (×1): not an answer: Too generic and not a SIMD extension.
+- Explicit parallelism (×1): not an answer: A concept in computer architecture, not a SIMD extension.
+- F16C instruction set extension (×1): the model's name 'F16C' is already in the bank: A real x86 SIMD extension for half-precision float conversion.
+- F2 0F 6F /r (×1): not an answer: An opcode byte sequence, not a named extension.
+- F2 0F 7F /r (×1): not an answer: An opcode byte sequence, not a named extension.
+- FMA instruction set (×1): the model's name 'FMA' is **in the Inbox only: still rejected in play**: A real x86 SIMD extension for fused multiply-add.
+- FMA3 Fused Multiply-Add (×1): the model's name 'FMA3' is already in the bank: Intel's name for the VEX-encoded fused multiply-add SIMD extension.
+- FP32 → uint64 (×1): not an answer: A type conversion, not a named SIMD extension.
+- FP64 → int64 (×1): not an answer: A type conversion, not a named SIMD extension.
+- FP64 → uint32 (×1): not an answer: A type conversion, not a named SIMD extension.
+- FP64 → uint64 (×1): not an answer: A type conversion, not a named SIMD extension.
+- False sharing (×1): not an answer: A cache-coherence performance problem, not a SIMD extension.
+- Family 15h (×1): not an answer: An AMD processor family, not a SIMD extension.
+- Finite-state machine (×1): not an answer: A computational model, not a SIMD extension.
+- Flat Assembler (×1): not an answer: An assembler, not a SIMD extension.
+- Float32x4 (×1): not an answer: A SIMD.js data type, not a processor instruction set extension.
+- Floating-point Add (×1): not an answer: A basic arithmetic operation, not a SIMD extension.
+- Floating-point Divide (×1): not an answer: A basic arithmetic operation, not a SIMD extension.
+- Floating-point Multiply (×1): not an answer: A basic arithmetic operation, not a SIMD extension.
+- Floating-point Subtract (×1): not an answer: A basic arithmetic operation, not a SIMD extension.
+- Floating-point unit (×1): not an answer: A hardware component, not a SIMD extension.
+- Flynn's 1972 taxonomy (×1): not an answer: A classification of computer architectures, not a SIMD extension.
+- Flynn's Taxonomy (×1): not an answer: A classification of computer architectures, not a SIMD extension.
+- Flynn's taxonomy (×1): not an answer: A classification of computer architectures, not a SIMD extension.
+- Flynn's taxonomy SISD (×1): not an answer: A category in Flynn's taxonomy, not a SIMD extension.
+- Free Pascal (×1): not an answer: A compiler, not a SIMD extension.
+- Freescale Semiconductor (×1): not an answer: A chipmaker company, not a SIMD extension.
+- Functional units (×1): not an answer: A generic CPU component, not a SIMD extension.
+- GCC 4.9 and newer [ 35 ] (×1): not an answer: Page text with a citation marker, not a SIMD extension.
+- GNU Assembler (×1): not an answer: An assembler, not a SIMD extension.
+- GNU C Compiler (×1): not an answer: A compiler, not a SIMD extension.
+- GNU Compiler Collection (×1): not an answer: A compiler suite, not a SIMD extension.
+- Galois field (×1): not an answer: A algebraic structure, not a SIMD extension.
+- General-purpose registers (×1): not an answer: A generic CPU register category, not a named SIMD extension.
+- Geode LX (×1): not an answer: A low-power AMD x86 processor, not a SIMD extension.
+- Global Arrays (×1): not an answer: A parallel programming toolkit, not a SIMD extension.
+- Grand Ridge special-purpose processors and newer (×1): not an answer: Intel processor family wording from page text, not a SIMD extension.
+- Granite Rapids (×1): not an answer: An Intel Xeon processor microarchitecture, not a SIMD extension.
+- Grid computer (×1): not an answer: A distributed computing concept, not a SIMD extension.
+- Gustafson's law (×1): not an answer: A parallel performance law, not a SIMD extension.
+- Half-Precision (×1): not an answer: A floating-point format description, not a named SIMD extension.
+- Hardware (×1): not an answer: A generic term, not a named SIMD extension.
+- Hardware acceleration (×1): not an answer: A general concept, not a named SIMD extension.
+- Hardware accelerators (×1): not an answer: A general category of devices, not a named SIMD extension.
+- Hardware scout (×1): not an answer: A prefetching technique, not a SIMD extension.
+- Hardwired control unit (×1): not an answer: A CPU control design, not a SIMD extension.
+- Harvard modified (×1): not an answer: A computer architecture variant, not a SIMD extension.
+- Haswell microarchitecture (×1): not an answer: An Intel CPU microarchitecture; it introduced AVX2 but is not itself a SIMD extension.
+- Heterogeneous (×1): not an answer: A general computing adjective, not a SIMD extension.
+- Hewlett-Packard (×1): not an answer: A company name, not a SIMD extension.
+- Hierarchical (×1): not an answer: A generic adjective, not a SIMD extension.
+- High-bandwidth Digital Content Protection (×1): not an answer: A video copy-protection standard, not a SIMD extension.
+- Host Embedded Controller Interface (×1): not an answer: A hardware interface specification, not a SIMD extension.
+- Hyper-threading (×1): not an answer: Intel's SMT implementation, not a SIMD extension.
+- Hypercomputation (×1): not an answer: A theoretical computation model, not a SIMD extension.
+- Hyperthreading (×1): not an answer: Intel's SMT implementation, not a SIMD extension.
+- ICC 15.0.1 and newer [ 36 ] (×1): not an answer: Compiler version text with a citation marker, not a SIMD extension.
+- ILLIAC IV (×1): not an answer: A 1970s parallel array computer, not a SIMD instruction set extension.
+- INSERTQ xmm,xmm (×1): not an answer: A single AMD SSE4a instruction, not a named extension itself.
+- Ice Lake (×1): not an answer: An Intel processor microarchitecture, not a SIMD extension.
+- Image processor (×1): not an answer: A generic hardware category, not a named SIMD extension.
+- Implicit parallelism (×1): not an answer: A general concept, not a named instruction set extension.
+- Instruction (×1): not an answer: A generic term, not a named SIMD extension.
+- Instruction Description (×1): not an answer: Not a named SIMD extension.
+- Instruction cache (×1): not an answer: A CPU cache component, not a SIMD extension.
+- Instruction decoder (×1): not an answer: A CPU pipeline component, not a SIMD extension.
+- Instruction description (×1): not an answer: Not a named SIMD extension.
+- Instruction pipelining (×1): not an answer: A general CPU design technique, not a SIMD extension.
+- Instruction set (×1): not an answer: A generic concept, not a named SIMD extension.
+- Instruction sets (×1): not an answer: A generic concept, not a named SIMD extension.
+- Instruction unit (×1): not an answer: A CPU pipeline component, not a SIMD extension.
+- Instruction window (×1): not an answer: An out-of-order CPU structure, not a SIMD extension.
+- Instructions (×1): not an answer: A generic term, not a named SIMD extension.
+- Instructions per cycle (×1): not an answer: A performance metric, not a SIMD extension.
+- Instructions per second (×1): not an answer: A performance metric, not a SIMD extension.
+- Integrated circuit (×1): not an answer: A hardware category, not a SIMD extension.
+- Integrated circuit 3D (×1): not an answer: A chip packaging concept, not a SIMD extension.
+- Intel Alder Lake processors (×1): not an answer: A processor family, not a SIMD instruction set extension.
+- Intel Atom "Bonnell (×1): not an answer: An Intel Atom microarchitecture, not a SIMD extension.
+- Intel Atom "Gracemont (×1): not an answer: An Intel Atom microarchitecture, not a SIMD extension.
+- Intel Atom "Silvermont (×1): not an answer: An Intel Atom microarchitecture, not a SIMD extension.
+- Intel C++ Compiler (×1): not an answer: A compiler product, not a SIMD extension.
+- Intel Communication Streaming Architecture (×1): not an answer: This is an Intel networking and I/O acceleration feature, not a SIMD instruction set extension.
+- Intel Core "Yonah (×1): not an answer: Yonah is a processor microarchitecture, not a SIMD extension.
+- Intel Core 2 "Penryn (×1): not an answer: Penryn is a processor microarchitecture; the SSE4.1 extension it introduced is the SIMD extension, not the microarchitecture itself.
+- Intel Core i7 "Haswell (×1): not an answer: Haswell is a processor microarchitecture, not a SIMD extension.
+- Intel Core i7 "Nehalem (×1): not an answer: Nehalem is a processor microarchitecture, not a SIMD extension.
+- Intel Ice Lake (×1): not an answer: Ice Lake is a processor microarchitecture, not a SIMD extension.
+- Intel Intrinsics Guide (×1): not an answer: This is Intel's online documentation for SIMD intrinsics, not a SIMD extension.
+- Intel MPX (×1): not an answer: MPX (Memory Protection Extensions) is a memory-safety feature, not a SIMD extension.
+- Intel Play (×1): not an answer: This is not a SIMD instruction set extension.
+- Intel Xeon Phi x200 (×1): not an answer: This is a product line of Xeon Phi processors, not a named SIMD extension.
+- Intel i860 XP (×1): not an answer: The i860 XP is a processor model, not a SIMD extension.
+- Ivy Bridge (×1): not an answer: Ivy Bridge is a processor microarchitecture, not a SIMD extension.
+- KMOVD r32,k (×1): not an answer: This is a single AVX-512 mask instruction, not a named extension.
+- KMOVQ r64,k [ c ] (×1): not an answer: This is a single AVX-512 mask instruction, not a named extension.
+- KSHIFTLD k,k,imm8 (×1): not an answer: This is a single AVX-512 mask instruction, not a named extension.
+- KSHIFTLQ k,k,imm8 (×1): not an answer: This is a single AVX-512 mask instruction, not a named extension.
+- KSHIFTRD k,k,imm8 (×1): not an answer: This is a single AVX-512 mask instruction, not a named extension.
+- KSHIFTRQ k,k,imm8 (×1): not an answer: This is a single AVX-512 mask instruction, not a named extension.
+- Karp–Flatt metric (×1): not an answer: This is a parallel performance metric, not a SIMD extension.
+- Knights Landing (×1): not an answer: Knights Landing is a Xeon Phi microarchitecture; the AVX-512 extensions it introduced are the SIMD extensions.
+- Knights Mill (×1): not an answer: Knights Mill is a Xeon Phi microarchitecture, not a SIMD extension.
+- Load–store (×1): not an answer: Load–store is a general architecture concept, not a SIMD extension.
+- Load–store unit (×1): not an answer: A load–store unit is a hardware component, not a SIMD extension.
+- Lockheed Martin (×1): not an answer: Lockheed Martin is a defence company, not a SIMD extension.
+- Logic gate (×1): not an answer: A logic gate is a basic digital circuit element, not a SIMD extension.
+- Logic gate Quantum (×1): not an answer: Not a SIMD extension; it mixes unrelated terms.
+- Lunar Lake (×1): not an answer: Intel processor family, not a SIMD extension.
+- Lunar Lake mobile processors (×1): not an answer: Intel mobile processor family, not a SIMD extension.
+- MIMD SPMD (×1): not an answer: Parallel programming and architecture classes, not a SIMD extension.
+- MIPS16e ASE (×1): not an answer: MIPS16e is a code-density extension, not a SIMD extension.
+- MMX and iwMMXt (×1): **to the Inbox** as MMX and iwMMXt (npe): MMX (x86) and iwMMXt (Intel XScale) are both real SIMD extensions, though the guess names two.
+- MOVHPS x,m64 (×1): not an answer: An individual SSE instruction mnemonic, not an extension.
+- MOVLPS x,m64 (×1): not an answer: An individual SSE instruction mnemonic, not an extension.
+- MOVQ mm (×1): not an answer: An individual instruction mnemonic, not an extension.
+- Mandelbrot set (×1): not an answer: A mathematical fractal, not a SIMD extension.
+- Manycore (×1): not an answer: A general design concept, not a SIMD extension.
+- Manycore processor (×1): not an answer: A general processor design category, not a SIMD extension.
+- MapReduce (×1): not an answer: A distributed programming model, not a SIMD extension.
+- Martin Marietta (×1): not an answer: An aerospace company, not a SIMD extension.
+- Massively parallel (×1): not an answer: A general computing concept, not a SIMD extension.
+- Matrix multiplication (×1): not an answer: A mathematical operation, not a SIMD extension.
+- MediaGXm (×1): not an answer: A Cyrix/National Semiconductor processor, not a SIMD extension.
+- Memory access (×1): not an answer: A general computing concept, not a SIMD extension.
+- Memory access NUMA (×1): not an answer: A memory architecture concept, not a SIMD extension.
+- Memory address register (×1): not an answer: A CPU register concept, not a SIMD extension.
+- Memory buffer (×1): not an answer: A general hardware concept, not a SIMD extension.
+- Memory coherence (×1): not an answer: A general concept, not a SIMD extension.
+- Memory hierarchy (×1): not an answer: A general architecture concept, not a SIMD extension.
+- Memory management unit (×1): not an answer: A hardware component, not a SIMD extension.
+- Memory shared (×1): not an answer: A general concept with no named SIMD extension.
+- Meteor Lake (×1): not an answer: It is an Intel processor codename, not a SIMD instruction set extension.
+- Meteor Lake mobile processors (×1): not an answer: It names a family of Intel processors, not a SIMD instruction set extension.
+- MicroBlaze (×1): not an answer: It is a Xilinx soft processor architecture with no named SIMD extension of that name.
+- Microarchitecture (×1): not an answer: It is a generic term for processor internal design, not a named SIMD extension.
+- Microcode (×1): not an answer: It is a generic term for low-level control firmware, not a SIMD extension.
+- Microcontroller (×1): not an answer: It is a generic class of chip, not a SIMD extension.
+- Microprocessor (×1): not an answer: It is a generic term for a CPU on a chip, not a SIMD extension.
+- Microsoft (×1): not an answer: It is a company name, not a SIMD extension.
+- Microsoft Macro Assembler (×1): not an answer: It is an assembler tool, not a SIMD instruction set extension.
+- Microsoft Teams (×1): not an answer: It is a collaboration software product, not a SIMD extension.
+- Microsoft Visual Studio 2017 C++ Compiler [ 37 ] (×1): not an answer: It is a compiler product with a leftover citation marker, not a SIMD extension.
+- Minimum spanning trees (×1): not an answer: It is a graph theory concept, not a SIMD extension.
+- Mixed-signal (×1): not an answer: It describes analog and digital circuit design, not a SIMD extension.
+- Mobile Module Connector MMC-1 (×1): not an answer: It is a hardware connector standard, not a SIMD extension.
+- Motorola (×1): not an answer: It is a company name, not a SIMD extension.
+- Motorola 68000 series (×1): not an answer: It is a processor family with no SIMD extension by that name.
+- Multi-chip module (×1): not an answer: It is a packaging technique, not a SIMD extension.
+- Multi-core (×1): not an answer: It is a generic processor design term, not a SIMD extension.
+- MultiProcessor Specification (×1): not an answer: It is Intel's multiprocessor firmware specification, not a SIMD extension.
+- Multiple data streams (×1): not an answer: It describes the general concept behind SIMD, not a named extension.
+- Multiplexer (×1): not an answer: It is a generic digital circuit component, not a SIMD extension.
+- Multiplier (×1): not an answer: It is a generic arithmetic circuit, not a SIMD extension.
+- Multiplier CPU (×1): not an answer: It is not a named SIMD instruction set extension.
+- Multiprocessing (×1): not an answer: It is a generic term for running tasks on multiple processors, not a SIMD extension.
+- Multiprocessor (×1): not an answer: It is a generic term for a system with several processors, not a SIMD extension.
+- Multithreading (×1): not an answer: A general execution technique, not a SIMD instruction set extension.
+- Nano QuadCore C4000 (×1): not an answer: A VIA processor model, not a SIMD extension.
+- Netwide Assembler 2.11 and newer [ 14 ] (×1): not an answer: An assembler program, not a SIMD extension; the bracketed citation is page text.
+- Network on a chip (×1): not an answer: A chip interconnect design concept, not a SIMD extension.
+- Network processor (×1): not an answer: A class of packet-processing chip, not a SIMD extension.
+- Neuromorphic (×1): not an answer: A brain-inspired computing paradigm, not a SIMD extension.
+- Non-blocking algorithm (×1): not an answer: A concurrency design category, not a SIMD extension.
+- Note 1 (×1): not an answer: Not a SIMD extension; likely a phone model or a stray note.
+- Nova Lake (×1): not an answer: An Intel processor codename, not a SIMD extension.
+- Obsolete (×1): not an answer: A status word, not a SIMD extension.
+- Omni-Path (×1): not an answer: An Intel high-performance network fabric, not a SIMD extension.
+- OpenHMPP (×1): not an answer: A directive-based parallel programming model, not a SIMD extension.
+- OpenRISC (×1): not an answer: An open processor architecture, not a SIMD extension.
+- Operand forwarding (×1): not an answer: A pipeline hazard technique, not a SIMD extension.
+- Out-of-order (×1): not an answer: An execution scheduling technique, not a SIMD extension.
+- PEM model (×1): not an answer: A parallel external-memory cost model, not a SIMD extension.
+- PRAM model (×1): not an answer: A theoretical parallel machine model, not a SIMD extension.
+- Package on a package (×1): not an answer: A chip packaging technology, not a SIMD extension.
+- Packed blend (×1): not an answer: A category of SIMD instructions, not a named extension.
+- Packed integer compare (×1): not an answer: A category of SIMD instructions, not a named extension.
+- Packed integer test (×1): not an answer: A category of SIMD instructions, not a named extension.
+- Packed left-rotate (×1): not an answer: An operation type within SIMD instructions, not a named extension.
+- Packed multiply-add (×1): not an answer: An operation type within SIMD instructions, not a named extension.
+- Packed right-rotate (×1): not an answer: An operation type within SIMD instructions, not a named extension.
+- Parallel Extensions (×1): not an answer: Microsoft's .NET parallel programming library, not a SIMD extension.
+- Parallel algorithm (×1): not an answer: A general computing concept, not a SIMD instruction set extension.
+- Parallel computing (×1): not an answer: A broad computing paradigm, not a SIMD extension.
+- Parallel slowdown (×1): not an answer: A performance phenomenon, not a SIMD extension.
+- Parallelism (×1): not an answer: A general concept, not a named SIMD extension.
+- Part of a series on (×1): not an answer: Page text, not a SIMD extension.
+- PathScale (×1): not an answer: A compiler company, not a SIMD instruction set extension.
+- PathScale supports via the (×1): not an answer: Sentence fragment from page text, not a SIMD extension.
+- Pentium 4 (×1): not an answer: A processor, not a SIMD extension; its SIMD extension is SSE2.
+- Pentium II (×1): not an answer: A processor, not a SIMD extension.
+- Pentium III (×1): not an answer: A processor, not a SIMD extension; its SIMD extension is SSE.
+- Pentium M (×1): not an answer: A processor, not a SIMD extension.
+- Pentium MMX (×1): not an answer: A processor variant; the SIMD extension it introduced is MMX itself.
+- Performance per watt (×1): not an answer: A efficiency metric, not a SIMD extension.
+- Physics processing unit (×1): not an answer: A type of hardware accelerator, not a SIMD extension.
+- Piledriver (×1): not an answer: An AMD CPU microarchitecture, not a SIMD extension.
+- Pin grid array (×1): not an answer: A chip packaging type, not a SIMD extension.
+- Pipeline (×1): not an answer: A general CPU design concept, not a SIMD extension.
+- Pipeline stall (×1): not an answer: A pipeline hazard, not a SIMD extension.
+- Pipelined processing (×1): not an answer: A general concept, not a SIMD extension.
+- Pipelined processor (×1): not an answer: A general processor design type, not a SIMD extension.
+- Pipelining (×1): not an answer: A general concept, not a SIMD extension.
+- Pipelining Scalar (×1): not an answer: A general concept, not a SIMD extension.
+- Platform Environment Control Interface (×1): not an answer: A thermal management hardware interface, not a SIMD extension.
+- Platforms (×1): not an answer: Too generic to be a SIMD extension.
+- PlayStation 2 (×1): not an answer: A console, not a SIMD extension.
+- Post–Turing (×1): not an answer: Refers to post-Turing computing concepts, not a SIMD extension.
+- Power ISA (×1): not an answer: The Power instruction set architecture itself, not a SIMD extension.
+- Power ISA VMX (×1): the model's name 'VMX' is already in the bank: VMX, also called AltiVec, is the SIMD extension of the Power ISA (PowerPC).
+- Power POWER (×1): not an answer: Not a SIMD extension; it repeats the name of the Power processor family.
+- Power management (×1): not an answer: A general power-saving concept, not a SIMD extension.
+- PowerNow! (×1): not an answer: AMD's CPU power-saving technology, not a SIMD extension.
+- PowerPlay (×1): not an answer: ATI/AMD GPU power-management technology, not a SIMD extension.
+- PowerTune (×1): not an answer: AMD GPU power-management technology, not a SIMD extension.
+- Preemptive (×1): not an answer: A scheduling adjective, not a SIMD extension.
+- Problems (×1): not an answer: Not a named SIMD extension.
+- Processor design (×1): not an answer: A general discipline, not a SIMD extension.
+- Processor performance (×1): not an answer: A general measurement topic, not a SIMD extension.
+- Processor register (×1): not an answer: A generic CPU storage element, not a SIMD extension.
+- Processor technologies (×1): not an answer: A generic phrase, not a named SIMD extension.
+- Program counter (×1): not an answer: A CPU register concept, not a SIMD extension.
+- Programming (×1): not an answer: A general activity, not a SIMD extension.
+- Queue automaton (×1): not an answer: A theoretical computing model, not a SIMD extension.
+- QuickTime (×1): not an answer: Apple's multimedia framework, not a SIMD instruction set extension.
+- RAD studio (×1): not an answer: Embarcadero's IDE, not a SIMD extension.
+- Race condition (×1): not an answer: A concurrency bug, not a SIMD extension.
+- Random-access (×1): not an answer: A memory access property, not a SIMD extension.
+- Rapid Storage Technology (×1): not an answer: Intel's storage software, not a SIMD extension.
+- Re-order buffer (×1): not an answer: A CPU pipeline structure, not a SIMD extension.
+- Register file (×1): not an answer: A CPU register structure, not a SIMD extension.
+- Register machines (×1): not an answer: A theoretical computing model, not a SIMD extension.
+- Register renaming (×1): not an answer: A register-allocation technique, not a SIMD instruction set extension.
+- Register/memory (×1): not an answer: Generic storage category, not a SIMD extension.
+- Registers (×1): not an answer: Generic hardware storage, not a SIMD extension.
+- Reservation station (×1): not an answer: An out-of-order execution component, not a SIMD extension.
+- Rocket Lake (×1): not an answer: An Intel processor generation codename, not a SIMD extension.
+- Ryzen AI (×1): not an answer: AMD product branding for an NPU, not a SIMD extension.
+- SAT solvers (×1): not an answer: Boolean satisfiability software, unrelated to SIMD.
+- SIMD Array processing (×1): not an answer: A general processing style, not a named instruction set extension.
+- SIMD MIMD (×1): not an answer: Flynn-taxonomy categories, not a named extension.
+- SIMD architectures (×1): not an answer: A general class of architectures, not a named extension.
+- SIMD within a register (×1): not an answer: SWAR is a programming technique, not a named instruction set extension.
+- SISD MISD (×1): not an answer: Flynn-taxonomy categories, not a named extension.
+- SPMD MPMD (×1): not an answer: Parallel programming models, not a named extension.
+- SSE instruction (×1): the model's name 'SSE' is already in the bank: Refers to Intel's Streaming SIMD Extensions family, a named SIMD extension.
+- SSSE3 Supplemental SSE3 (×1): the model's name 'SSSE3' is already in the bank: SSSE3 (Supplemental Streaming SIMD Extensions 3) is a named x86 SIMD extension.
+- STTILECFG m512 (×1): not an answer: An AMX tile-configuration instruction, not a named extension itself.
+- Sandy Bridge (×1): not an answer: An Intel microarchitecture that introduced AVX, not an extension itself.
+- Sapphire Rapids (×1): not an answer: An Intel server processor codename, not a SIMD extension.
+- Scalability (×1): not an answer: A general system property, not a SIMD extension.
+- Scalable Vector Extension for ARM (×1): the model's name 'SVE' is already in the bank: SVE (Scalable Vector Extension) is a named ARMv8-A/ARMv9 SIMD extension.
+- Scalar multiply-add (×1): not an answer: A generic operation (FMA concept), not a named SIMD extension.
+- Scoreboarding (×1): not an answer: An instruction-scheduling technique, not a SIMD extension.
+- Scratchpad memory (×1): not an answer: A generic on-chip memory type, not a SIMD extension.
+- Secondary storage (×1): not an answer: Generic storage category, unrelated to SIMD.
+- Secure cryptoprocessor (×1): not an answer: A security hardware category, not a SIMD extension.
+- Security and cryptography (×1): not an answer: A generic category of work, not a named SIMD instruction set extension.
+- Sequential (×1): not an answer: A generic adjective, not a SIMD extension.
+- Serial Digital Video Out (×1): not an answer: SDVO is a video interface standard, not a SIMD extension.
+- Sierra Forest (×1): not an answer: An Intel Xeon server processor codename, not a SIMD extension.
+- Silicon Optix (×1): not an answer: A graphics chip company, not a SIMD extension.
+- Simultaneous (×1): not an answer: A generic adjective, not a SIMD extension.
+- Single data stream (×1): not an answer: A descriptive phrase from Flynn's taxonomy, not a named extension.
+- Single instruction (×1): not an answer: A descriptive phrase from Flynn's taxonomy, not a named extension.
+- Single program (×1): not an answer: A generic phrase, not a SIMD extension.
+- Single-core (×1): not an answer: Describes a processor design, not a SIMD extension.
+- Skulltrail (×1): not an answer: An Intel dual-socket desktop platform, not a SIMD extension.
+- Skylake-SP (×1): not an answer: A server microarchitecture variant, not a named SIMD extension.
+- Skylake-X (×1): not an answer: A high-end desktop microarchitecture variant, not a named SIMD extension.
+- Slowdown (×1): not an answer: A generic word, not a SIMD extension.
+- Snow Leopard (×1): not an answer: A macOS release, not a SIMD extension.
+- Soft microprocessor (×1): not an answer: A generic term for FPGA-implemented CPUs, not a SIMD extension.
+- Software (×1): not an answer: A generic word, not a SIMD extension.
+- Software lockout (×1): not an answer: A generic phrase, not a SIMD extension.
+- Speculative (×1): not an answer: A generic adjective, not a SIMD extension.
+- SpeedStep (×1): not an answer: Intel's power-management technology, not a SIMD extension.
+- SpiderMonkey (×1): not an answer: Mozilla's JavaScript engine, not a SIMD extension.
+- Stack machine (×1): not an answer: A processor design model, not a SIMD extension.
+- Stack register (×1): not an answer: A generic register concept, not a SIMD extension.
+- Stanford MIPS (×1): not an answer: A research processor project, not a SIMD extension.
+- Starvation (×1): not an answer: A scheduling problem, not a SIMD extension.
+- Status register (×1): not an answer: A CPU register that holds flags, not a SIMD extension.
+- Store MXCSR to memory (×1): not an answer: An instruction operation (STMXCSR), not a named extension.
+- Stored-program computer (×1): not an answer: A general architecture concept, not a SIMD extension.
+- Stream processing (×1): not an answer: A programming paradigm, not a SIMD extension.
+- Structural (×1): not an answer: A generic word, not a SIMD extension.
+- Sum-addressed decoder (×1): not an answer: A circuit design element, not a SIMD extension.
+- Superscalar (×1): not an answer: A processor design technique, not a SIMD extension.
+- Superscalar processor (×1): not an answer: A processor design category, not a SIMD extension.
+- Suspended extensions' dates are struck through (×1): not an answer: Page text, not a SIMD extension.
+- Synchronization (×1): not an answer: A general concurrency concept, not a SIMD extension.
+- System in a package (×1): not an answer: A packaging technology, not a SIMD extension.
+- System on a chip (×1): not an answer: A chip integration category, not a SIMD extension.
+- System/3x0 S/360 (×1): not an answer: An IBM mainframe architecture family, not a SIMD extension.
+- Systems on chip (×1): not an answer: A chip integration category, not a SIMD extension.
+- Systolic array (×1): not an answer: A parallel hardware architecture, not a SIMD extension.
+- TILELOADD tmm (×1): not an answer: An instruction within Intel AMX, not the extension's name.
+- TILESTORED mem (×1): not an answer: An instruction within Intel AMX, not the extension's name.
+- TILEZERO tmm (×1): not an answer: An instruction within Intel AMX, not the extension's name.
+- Task Thread (×1): not an answer: A general concurrency term, not a SIMD extension.
+- Technology (×1): not an answer: A generic word, not a SIMD extension.
+- Temporal (×1): not an answer: A generic word, not a SIMD extension.
+- Tensor Processing Unit (×1): not an answer: Google's accelerator hardware, not a SIMD instruction extension.
+- TensorFlow (×1): not an answer: A machine learning software framework, not a SIMD extension.
+- TeraScale (×1): not an answer: An AMD GPU microarchitecture, not a SIMD instruction extension.
+- Tesseract OCR (×1): not an answer: An OCR software engine, not a SIMD extension.
+- Texas Instruments ASC (×1): not an answer: The TI ASC was a 1970s vector computer, not a SIMD instruction set extension.
+- Thinking Machines (×1): not an answer: A computer company (Connection Machine), not a SIMD extension.
+- Thunderbolt (×1): not an answer: A hardware interface standard, not a SIMD extension.
+- Tick–tock model (×1): not an answer: Intel's process and architecture release cadence, not an instruction set extension.
+- Tiger Lake (×1): not an answer: An Intel processor microarchitecture, not a SIMD extension.
+- Tile processor (×1): not an answer: A general processor architecture family (Tilera), not a SIMD extension.
+- Tilera ISA (×1): not an answer: A general-purpose instruction set for Tilera chips, not a SIMD extension.
+- Tomasulo's algorithm (×1): not an answer: An out-of-order scheduling algorithm, not a SIMD extension.
+- Transactions per second (×1): not an answer: A performance metric, not a SIMD extension.
+- Transistor count (×1): not an answer: A chip complexity metric, not a SIMD extension.
+- Transmeta Crusoe (×1): not an answer: A processor line, not a SIMD extension.
+- Transmeta Efficeon (×1): not an answer: A processor line, not a SIMD extension.
+- Transport-triggered (×1): not an answer: A processor design style (TTA), not a SIMD extension.
+- Turbo Boost (×1): not an answer: An Intel dynamic frequency feature, not a SIMD extension.
+- Turbo Core (×1): not an answer: An AMD dynamic frequency feature, not a SIMD extension.
+- Turing machine (×1): not an answer: A theoretical computation model, not a SIMD extension.
+- Ultra-low-voltage (×1): not an answer: A power-class label for laptop CPUs, not a SIMD extension.
+- UltraSPARC I (×1): not an answer: A processor, not an extension; its SIMD extension is VIS, which is a different name.
+- Ultrabook (×1): not an answer: A laptop form-factor category, not a SIMD extension.
+- Universal (×1): not an answer: Not a named SIMD extension.
+- Upcoming (×1): not an answer: Not a named SIMD extension.
+- VCVTBIASPH2[B,H]F8[,S] (×1): not an answer: A templated instruction mnemonic from the AVX10.2 FP8 conversions, not an extension name.
+- VCVT[,2]PH2[B,H]F8[,S] (×1): not an answer: A templated instruction mnemonic family for FP8 conversions, not an extension name.
+- VEX prefix (×1): not an answer: An instruction encoding prefix used by AVX-family instructions, not a named extension.
+- VIA C3 (×1): not an answer: A VIA processor line, not a SIMD extension.
+- VIA C7 (×1): not an answer: A VIA processor, not a SIMD instruction set extension.
+- VIA Nano (×1): not an answer: A VIA processor line, not a SIMD instruction set extension.
+- VISC architecture (×1): not an answer: A processor architecture concept, not a SIMD instruction set extension.
+- VLIW EPIC (×1): not an answer: A processor design style (VLIW/EPIC), not a SIMD instruction set extension.
+- VMASKMOVPD m256,ymm,ymm (×1): not an answer: A single AVX instruction form, not a named extension.
+- VMASKMOVPS m256,ymm,ymm (×1): not an answer: A single AVX instruction form, not a named extension.
+- VMOVDQU32</code> (×1): not an answer: An AVX-512 instruction mnemonic, not an extension name.
+- VMOVDQU8</code> (×1): not an answer: An AVX-512 instruction mnemonic, not an extension name.
+- VPANDNQ</code>{{zwsp}} (×1): not an answer: An AVX-512 instruction mnemonic, not an extension name.
+- VPANDQ</code>{{zwsp}} (×1): not an answer: An AVX-512 instruction mnemonic, not an extension name.
+- VPDPB[SU,UU,SS]D[,S] (×1): not an answer: An instruction mnemonic family from AVX-VNNI-INT8, not an extension name.
+- VPDPW[SU,US,UU]D[,S] (×1): not an answer: An instruction mnemonic family from AVX-VNNI-INT16, not an extension name.
+- VPMASKMOVD m256,ymm,ymm (×1): not an answer: A single AVX2 instruction form, not a named extension.
+- VPMASKMOVQ m256,ymm,ymm (×1): not an answer: A single AVX2 instruction form, not a named extension.
+- VPMULLQ</code> (×1): not an answer: An AVX-512 instruction mnemonic, not an extension name.
+- VPORQ</code> (×1): not an answer: An AVX-512 instruction mnemonic, not an extension name.
+- VPSRAQ z,z/m512,imm8 (×1): not an answer: An AVX-512 instruction form, not a named extension.
+- VPXORQ</code> (×1): not an answer: An AVX-512 instruction mnemonic, not an extension name.
+- Vector Byte Shuffle (×1): not an answer: A generic vector operation, not a named SIMD extension.
+- Vector Pascal (×1): not an answer: A programming language, not a SIMD instruction set extension.
+- Vector bitwise AND (×1): not an answer: A generic vector operation, not a named SIMD extension.
+- Vector bitwise AND-NOT (×1): not an answer: A generic vector operation, not a named SIMD extension.
+- Vector bitwise OR (×1): not an answer: A generic vector operation, not a named SIMD extension.
+- Vector bitwise XOR (×1): not an answer: A generic vector operation, not a named SIMD extension.
+- Vector compress/expand (×1): not an answer: A pair of AVX-512 operations, not a named extension.
+- Vector processor (×1): not an answer: A general class of processor design, not a named SIMD extension.
+- Vector scatter (×1): not an answer: A type of memory operation, not a named SIMD extension.
+- Vector shuffle/permute (×1): not an answer: A category of SIMD operations, not a named extension.
+- Vector supercomputers (×1): not an answer: A class of machines, not a SIMD instruction set extension.
+- Virtual memory (×1): not an answer: An OS memory-management concept, unrelated to SIMD extensions.
+- Virtualization (×1): not an answer: A general technique, not a SIMD extension.
+- Vision processing unit (×1): not an answer: A type of accelerator chip, not a SIMD instruction set extension.
+- Von Neumann (×1): not an answer: An architecture model named after a person, not a SIMD extension.
+- Vortex86 (×1): not an answer: An x86-compatible SoC family, not a SIMD extension.
+- Wayback Machine (×1): not an answer: An Internet Archive web service, unrelated to SIMD.
+- WebAssembly (×1): not an answer: A virtual bytecode format rather than a processor architecture, and its SIMD proposal is not a processor extension.
+- Wide-issue (×1): not an answer: A microarchitecture design property, not a SIMD extension.
+- Windows 10 (×1): not an answer: An operating system release, not a SIMD extension.
+- Windows 7 (×1): not an answer: An operating system release, not a SIMD extension.
+- Windows XP (×1): not an answer: An operating system release, not a SIMD extension.
+- Word size (×1): not an answer: A general architecture property, not a SIMD extension.
+- Write buffer (×1): not an answer: A memory-hierarchy component, not a SIMD extension.
+- XDNA Ryzen AI (×1): not an answer: AMD's NPU architecture branding, not a SIMD instruction set extension.
+- Xeon Phi ER (×1): not an answer: Not a real extension name; the Xeon Phi SIMD extension is AVX-512ER, which is a different name.
+- Xilinx ISE (×1): not an answer: An FPGA design toolchain, not a SIMD extension.
+- Zen 4 (×1): not an answer: An AMD microarchitecture, not a SIMD extension, though it added AVX-512 support.
+- Zen 5 (×1): not an answer: An AMD microarchitecture, not a SIMD extension.
+- Zen 6 (×1): not an answer: An AMD microarchitecture, not a SIMD extension.
+- Zeno machine (×1): not an answer: A theoretical computation model, not a SIMD extension.
+- ZhangJiang (×1): not an answer: A Shanghai district and research lab name, not a SIMD extension.
+- ^Note 1 (×1): not an answer: Page footnote text, not a SIMD extension.
+- addressing mode (×1): not an answer: A general architecture concept, not a named SIMD extension.
+- alignment (×1): not an answer: A memory concept, not a named SIMD extension.
+- assembly language (×1): not an answer: A programming language category, not a SIMD extension.
+- asymmetric (×1): not an answer: An adjective, not a SIMD extension.
+- asymmetric encryption (×1): not an answer: A cryptography concept, not a SIMD extension.
+- auto-vectorize (×1): not an answer: A compiler optimisation technique, not a named SIMD extension.
+- bfloat16 (×1): not an answer: A number format; the extensions using it (e.g. AVX512_BF16) are named differently.
+- bit manipulation (×1): not an answer: A general operation category, not a named SIMD extension.
+- bit slicing (×1): not an answer: A programming technique, not a named SIMD extension.
+- bitwise AND (×1): not an answer: A logic operation, not a SIMD extension.
+- bitwise OR (×1): not an answer: A logic operation, not a SIMD extension.
+- bitwise XOR (×1): not an answer: A logic operation, not a SIMD extension.
+- central processing unit (×1): not an answer: A hardware component, not a SIMD extension.
+- coherence (×1): not an answer: A cache/memory concept, not a SIMD extension.
+- complex numbers (×1): not an answer: A mathematical concept, not a SIMD extension.
+- concurrency (×1): not an answer: A general computing concept, not a SIMD extension.
+- context switches (×1): not an answer: An OS concept, not a SIMD extension.
+- cryptography (×1): not an answer: A field of study, not a SIMD extension.
+- data level parallelism (×1): not an answer: The general concept SIMD implements, not a named extension.
+- dav1d (×1): not an answer: An AV1 video decoder library that uses SIMD internally, not a SIMD extension.
+- deinterlacing (×1): not an answer: A video processing technique, not a SIMD extension.
+- development tools (×1): not an answer: A general category, not a SIMD extension.
+- digital audio (×1): not an answer: A media domain, not a SIMD extension.
+- digital image (×1): not an answer: A media domain, not a SIMD extension.
+- digital media (×1): not an answer: A broad category of content, not a SIMD instruction set extension.
+- digital signal processor (×1): not an answer: A hardware type, not a SIMD instruction set extension.
+- discuss (×1): not an answer: An ordinary verb, not a SIMD extension.
+- distributed (×1): not an answer: An adjective, not a SIMD extension.
+- distributed shared (×1): not an answer: A memory model phrase, not a SIMD extension.
+- dubious (×1): not an answer: An adjective, not a SIMD extension.
+- dynamic dispatch (×1): not an answer: A programming technique, not a named SIMD extension.
+- extensions (×1): not an answer: The generic word itself, not a named SIMD extension.
+- factual accuracy (×1): not an answer: A general concept, not a SIMD extension.
+- failed verification (×1): not an answer: A general phrase, not a SIMD extension.
+- floating-point (×1): not an answer: A generic number format concept, not a named SIMD extension.
+- four 64-bit double-precision floating-point numbers (×1): not an answer: A description of data, not a named SIMD extension.
+- fp32 (×1): not an answer: A floating-point data type, not a SIMD extension.
+- fp32 scalar (×1): not an answer: A data type with a scalar qualifier, not a SIMD extension.
+- fp64 (×1): not an answer: A floating-point data type, not a SIMD extension.
+- fp64 packed (×1): not an answer: A data layout description, not a named SIMD extension.
+- fp64 scalar (×1): not an answer: A data type with a scalar qualifier, not a SIMD extension.
+- fused multiply-accumulate (×1): not an answer: An operation, not a named extension; the named ones are FMA3 and FMA4.
+- graphics cards (×1): not an answer: Hardware, not a SIMD instruction set extension.
+- gravitational waves (×1): not an answer: A physics phenomenon, not a SIMD extension.
+- half-precision (×1): not an answer: A number format, not a named SIMD extension.
+- hardware threads (×1): not an answer: A CPU concept, not a SIMD extension.
+- high half (×1): not an answer: A register-half description, not a named SIMD extension.
+- high-definition television (×1): not an answer: A video standard, not a computing SIMD extension.
+- i32→fp32 (×1): not an answer: A type conversion, not a named SIMD extension.
+- i32→i32 (×1): not an answer: A type conversion, not a SIMD extension.
+- i64 (×1): not an answer: A 64-bit integer type, not a SIMD extension.
+- i64→fp64 (×1): not an answer: A type conversion, not a SIMD extension.
+- i64→i64 (×1): not an answer: A type conversion, not a SIMD extension.
+- instruction set (×1): not an answer: A generic concept, not a named extension.
+- instruction set architecture (×1): not an answer: A general concept, not a named SIMD extension.
+- int64 → FP64 (×1): not an answer: A type conversion, not a SIMD extension.
+- integer (×1): not an answer: A generic data type, not a SIMD extension.
+- intrinsic functions (×1): not an answer: A compiler concept, not a named SIMD extension.
+- intrinsics (×1): not an answer: A generic compiler concept, not a named SIMD extension.
+- its own page (×1): not an answer: Page text, not a SIMD extension.
+- libm (×1): not an answer: A math library, not a SIMD instruction set extension.
+- libraries (×1): not an answer: A generic term, not a SIMD extension.
+- local store (×1): not an answer: Per-core memory in the Cell processor, not a SIMD extension.
+- macOS Ventura (×1): not an answer: An operating system, not a SIMD extension.
+- massively parallel processing (×1): not an answer: A general architecture concept, not a SIMD extension.
+- matrix (×1): not an answer: A mathematical structure, not a SIMD extension.
+- matrix multiplication (×1): not an answer: An operation, not a SIMD extension.
+- matrix multiplications (×1): not an answer: An operation, not a SIMD extension.
+- microprocessors (×1): not an answer: A generic class of hardware, not a SIMD extension.
+- modified (×1): not an answer: A generic word, not a SIMD extension.
+- module (×1): not an answer: A generic term, not a SIMD extension.
+- multimedia (×1): not an answer: A generic term, not a named SIMD extension.
+- multiple instruction (×1): not an answer: An incomplete fragment, not a named SIMD extension.
+- multiple processing elements (×1): not an answer: A generic architecture concept, not a SIMD extension.
+- noise reduction (×1): not an answer: A signal-processing technique, not a SIMD instruction set extension.
+- non-uniform memory access (×1): not an answer: A memory architecture concept (NUMA), not a SIMD extension.
+- opcode (×1): not an answer: A generic term for an instruction's operation code, not a named extension.
+- operating system (×1): not an answer: System software, not a SIMD instruction set extension.
+- operator overloading (×1): not an answer: A programming-language feature, not a SIMD extension.
+- opmask registers (×1): not an answer: A register set inside AVX-512, not a named SIMD extension itself.
+- others (×1): not an answer: Not a named SIMD extension.
+- others variable (×1): not an answer: Not a named SIMD extension.
+- parallel computing (×1): not an answer: A general computing paradigm, not a named SIMD extension.
+- personal computer (×1): not an answer: A class of computer, not a SIMD extension.
+- predicated (×1): not an answer: An adjective describing an execution style, not a named extension.
+- programming library (×1): not an answer: A software library, not a SIMD instruction set extension.
+- pthreads (×1): not an answer: POSIX threads API, not a SIMD extension.
+- register file (×1): not an answer: A generic hardware component, not a named SIMD extension.
+- registers (×1): not an answer: A generic hardware concept, not a named SIMD extension.
+- replacement policies (×1): not an answer: Cache replacement algorithms, not a SIMD extension.
+- s16*u16 (×1): not an answer: An operand-type pattern, not a named SIMD extension.
+- s32→fp32 (×1): not an answer: A type-conversion notation, not a SIMD extension.
+- s32→fp64 (×1): not an answer: A type-conversion notation, not a SIMD extension.
+- s32→i64 (×1): not an answer: A type-conversion notation, not a SIMD extension.
+- s64→fp32 (×1): not an answer: A type-conversion notation, not a SIMD extension.
+- s64→fp64 (×1): not an answer: A type-conversion notation, not a SIMD extension.
+- s64→i32 (×1): not an answer: A type-conversion notation, not a SIMD extension.
+- s64→i64 (×1): not an answer: A type-conversion notation, not a SIMD extension.
+- s8*s8 (×1): not an answer: An operand-type pattern, not a named SIMD extension.
+- s8*u8 (×1): not an answer: Operand-type notation for a multiply, not a named SIMD extension.
+- shaders (×1): not an answer: GPU programs, not a SIMD instruction set extension.
+- shared (×1): not an answer: Generic word for memory or resources, not a SIMD extension.
+- signed saturation (×1): not an answer: A saturating arithmetic concept, not a named extension.
+- simdjson (×1): not an answer: A JSON parsing library that uses SIMD, not an instruction set extension.
+- single instruction (×1): not an answer: A generic phrase describing SIMD, not a named extension.
+- single-precision (×1): not an answer: A floating-point format, not a SIMD extension.
+- software threads (×1): not an answer: An OS concept unrelated to SIMD extensions.
+- standard library (×1): not an answer: A generic software term, not a SIMD extension.
+- std::simd library (×1): not an answer: A C++ software library abstraction, not a processor instruction set extension.
+- subroutine (×1): not an answer: A programming construct, not a SIMD extension.
+- supercomputers (×1): not an answer: A class of machines, not a SIMD extension.
+- supp (×1): not an answer: Not a recognised SIMD extension name; looks like a fragment of a word.
+- supported (×1): not an answer: A generic adjective, not a SIMD extension.
+- symmetric (×1): not an answer: A generic adjective, not a SIMD extension.
+- template parameters (×1): not an answer: A C++ language feature, not a SIMD extension.
+- truth table (×1): not an answer: A logic concept, not a SIMD extension.
+- u16*s16 (×1): not an answer: Operand-type notation for a multiply, not a named SIMD extension.
+- u16*u16 (×1): not an answer: Operand-type notation for a multiply, not a named SIMD extension.
+- u8*u8 (×1): not an answer: Operand-type notation for a multiply, not a named SIMD extension.
+- uint32 → FP64 (×1): not an answer: A type conversion, not a SIMD extension.
+- uint64 → FP32 (×1): not an answer: A type conversion, not a SIMD extension.
+- uint64 → FP64 (×1): not an answer: A type conversion, not a SIMD extension.
+- unreliable source? (×1): not an answer: A question about information quality, not a SIMD extension.
+- variable (×1): not an answer: A generic programming term, not a SIMD extension.
+- vector processing (×1): not an answer: A general concept, not a named SIMD extension.
+- vector processors (×1): not an answer: A class of processors, not a named SIMD extension.
+- vector shifts (×1): not an answer: A kind of operation, not a named instruction set extension.
+- video compression (×1): not an answer: An application domain, not a SIMD extension.
+- video game console (×1): not an answer: A hardware product, not a SIMD extension.
+- video games (×1): not an answer: A software category, not a SIMD extension.
+- video processing (×1): not an answer: A general task, not a named SIMD extension.
+- voltage droop (×1): not an answer: A power-delivery phenomenon, not a SIMD extension.
+- web browsing (×1): not an answer: A user activity, not a SIMD extension.
+- with datapath (×1): not an answer: Not a name for any SIMD extension; reads as page text or a fragment.
+- x86 (×1): not an answer: An architecture family, not a SIMD extension.
+- x86 Assembly Language Reference Manual (×1): not an answer: A document, not a SIMD extension.
+- x86 Ecosystem Advisory Group (×1): not an answer: An industry group, not a SIMD extension.
+- x86 instruction listings (×1): not an answer: Reference material, not a SIMD extension.
+- x86-64 (×1): not an answer: A 64-bit architecture, not a SIMD extension.
+- x86-simd-sort (×1): not an answer: A sorting library that uses SIMD, not an instruction set extension.
+- x87 (×1): not an answer: The x86 floating-point unit instruction set, not a SIMD extension.
+- z/Architecture (×1): not an answer: The IBM mainframe architecture; its vector facility is the SIMD part, not the name itself.

@@ -1,0 +1,108 @@
+--- gemini call, 14s, exit 0, prompt 1542 chars, stdout 4238 chars
+ "member": false, "name": "254/$FE 16/$10", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 17/$11", "member": false, "name": "254/$FE 17/$11", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 18/$12", "member": false, "name": "254/$FE 18/$12", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 19/$13", "member": false, "name": "254/$FE 19/$13", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 2/$02", "member": false, "name": "254/$FE 2/$02", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 20/$14", "member": false, "name": "254/$FE 20/$14", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 21/$15", "member": false, "name": "254/$FE 21/$15", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 22/$16", "member": false, "name": "254/$FE 22/$16", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."},
+  {"guess": "254/$FE 23/$17", "member": false, "name": "254/$FE 23/$17", "tier": "heisenbug", "why": "Bytecode/token table representation rather than a BASIC keyword."}
+]
+
+
+--- gemini call, 10s, exit 0, prompt 1556 chars, stdout 4085 chars
+me": "254/$FE 4/$04", "tier": "", "why": "This is a two-byte BASIC token encoding, not a BASIC keyword."},
+  {"guess": "254/$FE 5/$05", "member": false, "name": "254/$FE 5/$05", "tier": "", "why": "This is a two-byte BASIC token encoding, not a BASIC keyword."},
+  {"guess": "254/$FE 6/$06", "member": false, "name": "254/$FE 6/$06", "tier": "", "why": "This is a two-byte BASIC token encoding, not a BASIC keyword."},
+  {"guess": "254/$FE 7/$07", "member": false, "name": "254/$FE 7/$07", "tier": "", "why": "This is a two-byte BASIC token encoding, not a BASIC keyword."},
+  {"guess": "254/$FE 8/$08", "member": false, "name": "254/$FE 8/$08", "tier": "", "why": "This is a two-byte BASIC token encoding, not a BASIC keyword."},
+  {"guess": "254/$FE 9/$09", "member": false, "name": "254/$FE 9/$09", "tier": "", "why": "This is a two-byte BASIC token encoding, not a BASIC keyword."},
+  {"guess": "A.P.P.L.E. Legacy", "member": false, "name": "A.P.P.L.E. Legacy", "tier": "", "why": "This is a resource/section of the Apple Pugetsound Program Library Exchange, not a BASIC keyword."},
+  {"guess": "A.P.P.L.E. Library", "member": false, "name": "A.P.P.L.E. Library", "tier": "", "why": "This is a resource/section of the Apple Pugetsound Program Library Exchange, not a BASIC keyword."},
+  {"guess": "A.P.P.L.E. Tutorials", "member": false, "name": "A.P.P.L.E. Tutorials", "tier": "", "why": "This is a resource/section of the Apple Pugetsound Program Library Exchange, not a BASIC keyword."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1741 chars, stdout 4181 chars
+-by-one", "why": "An archive or publication title, not a BASIC keyword."},
+  {"guess": "Apple-Dayton User Group Items", "member": false, "name": "Apple-Dayton User Group Items", "tier": "off-by-one", "why": "An archive collection title, not a BASIC keyword."},
+  {"guess": "Applesoft", "member": false, "name": "Applesoft", "tier": "off-by-one", "why": "A BASIC dialect name, not a BASIC keyword."},
+  {"guess": "Applesoft BASIC Frequently Asked Questions", "member": false, "name": "Applesoft BASIC Frequently Asked Questions", "tier": "off-by-one", "why": "A FAQ document title, not a BASIC keyword."},
+  {"guess": "Applesoft BASIC in JavaScript", "member": false, "name": "Applesoft BASIC in JavaScript", "tier": "off-by-one", "why": "An emulator project title, not a BASIC keyword."},
+  {"guess": "Applesoft Basic Programming Reference Manual", "member": false, "name": "Applesoft Basic Programming Reference Manual", "tier": "off-by-one", "why": "A manual title, not a BASIC keyword."},
+  {"guess": "Applesoft ][ Tokens", "member": false, "name": "Applesoft ][ Tokens", "tier": "off-by-one", "why": "A reference document title, not a BASIC keyword."},
+  {"guess": "Applied Engineering", "member": false, "name": "Applied Engineering", "tier": "off-by-one", "why": "A hardware company, not a BASIC keyword."},
+  {"guess": "Applied Engineering Archives", "member": false, "name": "Applied Engineering Archives", "tier": "off-by-one", "why": "An archive section title, not a BASIC keyword."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1655 chars, stdout 4166 chars
+BASIC keyword."},
+  {"guess": "CPS", "member": false, "name": "CPS", "tier": "heisenbug", "why": "An acronym (such as characters per second), not a classic BASIC keyword."},
+  {"guess": "Call-A.P.P.L.E", "member": false, "name": "Call-A.P.P.L.E", "tier": "heisenbug", "why": "An Apple II magazine and organization, not a BASIC keyword."},
+  {"guess": "Call-A.P.P.L.E. 1978-90", "member": false, "name": "Call-A.P.P.L.E. 1978-90", "tier": "heisenbug", "why": "A magazine archive title, not a BASIC keyword."},
+  {"guess": "Call-A.P.P.L.E. 2002-11", "member": false, "name": "Call-A.P.P.L.E. 2002-11", "tier": "heisenbug", "why": "A magazine issue title, not a BASIC keyword."},
+  {"guess": "Catalogs", "member": false, "name": "Catalogs", "tier": "heisenbug", "why": "A plural noun or category name, not a BASIC keyword."},
+  {"guess": "Commands are in the range 128–162/$80–A2", "member": false, "name": "Commands are in the range 128–162/$80–A2", "tier": "heisenbug", "why": "A descriptive sentence about token ranges, not a BASIC keyword."},
+  {"guess": "Commodore 128", "member": false, "name": "Commodore 128", "tier": "heisenbug", "why": "A home computer model, not a BASIC keyword."},
+  {"guess": "Commodore 16", "member": false, "name": "Commodore 16", "tier": "heisenbug", "why": "A home computer model, not a BASIC keyword."},
+  {"guess": "Contact A.P.P.L.E", "member": false, "name": "Contact A.P.P.L.E", "tier": "heisenbug", "why": "A website navigation link, not a BASIC keyword."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1705 chars, stdout 3999 chars
+ "member": false, "name": "GEOS for Apple ][ File Strucures Explained", "tier": "npe", "why": "Article title, not a BASIC keyword."},
+  {"guess": "GS OS 6.0.2", "member": false, "name": "GS OS 6.0.2", "tier": "npe", "why": "Apple IIGS operating system version, not a BASIC keyword."},
+  {"guess": "Gamezyte", "member": false, "name": "Gamezyte", "tier": "npe", "why": "Gaming website name, not a BASIC keyword."},
+  {"guess": "Global Computing Events", "member": false, "name": "Global Computing Events", "tier": "npe", "why": "Website section/events listing, not a BASIC keyword."},
+  {"guess": "Have a News Tip? Share it With Us", "member": false, "name": "Have a News Tip? Share it With Us", "tier": "npe", "why": "Website call-to-action text, not a BASIC keyword."},
+  {"guess": "Infinite Mac", "member": false, "name": "Infinite Mac", "tier": "npe", "why": "Web-based classic Macintosh emulator project, not a BASIC keyword."},
+  {"guess": "John’s Debugger", "member": false, "name": "John’s Debugger", "tier": "npe", "why": "Software/article title, not a BASIC keyword."},
+  {"guess": "Join A.P.P.L.E. :", "member": false, "name": "Join A.P.P.L.E. :", "tier": "npe", "why": "Website call-to-action text, not a BASIC keyword."},
+  {"guess": "Joshua Bell", "member": false, "name": "Joshua Bell", "tier": "npe", "why": "Person's name, not a BASIC keyword."},
+  {"guess": "Keyword", "member": false, "name": "Keyword", "tier": "npe", "why": "Generic programming term, not a BASIC keyword."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1610 chars, stdout 4384 chars
+"tier": "off-by-one", "why": "Membership Level is a site/account term, not a BASIC keyword."},
+  {"guess": "Miscellaneous BASIC keywords", "member": false, "name": "Miscellaneous BASIC keywords", "tier": "off-by-one", "why": "This is a descriptive phrase rather than an individual BASIC keyword."},
+  {"guess": "Nibble Magazine", "member": false, "name": "Nibble Magazine", "tier": "off-by-one", "why": "Nibble Magazine was an Apple II computing magazine, not a BASIC keyword."},
+  {"guess": "Obelisk 6502", "member": false, "name": "Obelisk 6502", "tier": "off-by-one", "why": "Obelisk 6502 is a 6502 microprocessor reference site, not a BASIC keyword."},
+  {"guess": "Other Magazines", "member": false, "name": "Other Magazines", "tier": "off-by-one", "why": "Other Magazines is a navigation label, not a BASIC keyword."},
+  {"guess": "PETs", "member": false, "name": "PETs", "tier": "off-by-one", "why": "PETs refers to Commodore PET computers, not a BASIC keyword."},
+  {"guess": "PROGRAMMING", "member": false, "name": "PROGRAMMING", "tier": "off-by-one", "why": "PROGRAMMING is a general topic heading, not a BASIC keyword."},
+  {"guess": "PROGRAMMING TOOLS", "member": false, "name": "PROGRAMMING TOOLS", "tier": "off-by-one", "why": "PROGRAMMING TOOLS is a category heading, not a BASIC keyword."},
+  {"guess": "Penguin / Polarware", "member": false, "name": "Penguin / Polarware", "tier": "off-by-one", "why": "Penguin Software / Polarware was a software publisher, not a BASIC keyword."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1681 chars, stdout 4147 chars
+ot a BASIC keyword."},
+  {"guess": "UTILITIES", "member": false, "name": "UTILITIES", "tier": "heisenbug", "why": "A website section heading, not a BASIC keyword."},
+  {"guess": "Usborne Books", "member": false, "name": "Usborne Books", "tier": "heisenbug", "why": "A book publisher, not a BASIC keyword."},
+  {"guess": "VK", "member": false, "name": "VK", "tier": "heisenbug", "why": "A social media platform, not a BASIC keyword."},
+  {"guess": "Vectronic's Apple World DOS 3.3 and ProDOS Guide", "member": false, "name": "Vectronic's Apple World DOS 3.3 and ProDOS Guide", "tier": "heisenbug", "why": "A webpage guide title, not a BASIC keyword."},
+  {"guess": "Virtual Apple", "member": false, "name": "Virtual Apple", "tier": "heisenbug", "why": "An Apple II emulator website, not a BASIC keyword."},
+  {"guess": "Wordperfect 2.21a for the Apple IIgs Updated", "member": false, "name": "Wordperfect 2.21a for the Apple IIgs Updated", "tier": "heisenbug", "why": "A word processor release note or title, not a BASIC keyword."},
+  {"guess": "Z-Machine Converter", "member": false, "name": "Z-Machine Converter", "tier": "heisenbug", "why": "A software tool, not a BASIC keyword."},
+  {"guess": "Z-Machine Games", "member": false, "name": "Z-Machine Games", "tier": "heisenbug", "why": "A game category or webpage heading, not a BASIC keyword."},
+  {"guess": "edit source", "member": false, "name": "edit source", "tier": "heisenbug", "why": "Wiki interface link text, not a BASIC keyword."}
+]
+```
+
+
+--- gemini call, 9s, exit 0, prompt 1194 chars, stdout 696 chars
+[
+  {"guess": "expressions", "member": false, "name": "expressions", "tier": "off-by-one", "why": "It is a general programming concept, not a BASIC statement or function keyword."},
+  {"guess": "most significant bit", "member": false, "name": "most significant bit", "tier": "off-by-one", "why": "It is a binary representation concept, not a BASIC keyword."},
+  {"guess": "variables", "member": false, "name": "variables", "tier": "off-by-one", "why": "It is a general programming concept, not a BASIC statement or function keyword."},
+  {"guess": "← Member Bulletin", "member": false, "name": "← Member Bulletin", "tier": "off-by-one", "why": "It is UI navigation text, not a BASIC keyword."}
+]
+
+

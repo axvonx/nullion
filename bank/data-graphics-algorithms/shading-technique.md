@@ -21,6 +21,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - lightmapping | lightmap | baked lighting (auto)
 - volumetric lighting (auto)
 - color bleeding (auto)
+- Microfacet model | microfacets (auto)
 
 ## Memory leak
 - deferred shading | deferred rendering
@@ -40,6 +41,8 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Phong reflection model (auto)
 - shadow volume (auto)
 - global illumination (auto)
+- Ward anisotropic model | Ward anisotropic (auto)
+- Hanrahan–Krueger (auto)
 
 ## Heisenbug
 - visibility buffer | vbuffer
@@ -110,6 +113,7 @@ id: shading-technique · domain: data-graphics-algorithms · status: approved
 - Irregular z-buffer (auto)
 - bidirectional path tracing (auto)
 - horizon-based ambient occlusion (auto)
+- Hanrahan–Krueger model | Hanrahan–Krueger model of subsurface scattering (auto)
 
 ## Bit Flip
 - Lommel-Seeliger

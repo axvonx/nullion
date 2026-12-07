@@ -1,0 +1,39 @@
+{
+ "ctypes.wintypes": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "encodings": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "test.regrtest": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "urllib.response": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "xml.etree.ElementInclude": [
+  {
+   "source": "https://docs.python.org/py-modindex.html",
+   "text": "xml.etree.ElementInclude",
+   "via": "authority-finds.py (python-stdlib-module.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

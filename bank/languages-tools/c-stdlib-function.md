@@ -112,6 +112,9 @@ id: c-stdlib-function · domain: languages-tools · status: draft
 - memmove (auto)
 - mktime (auto)
 - strftime (auto)
+- signal (auto)
+- setjmp (auto)
+- longjmp (auto)
 
 ## Memory leak
 - tmpfile (auto)
@@ -121,10 +124,21 @@ id: c-stdlib-function · domain: languages-tools · status: draft
 - freopen (auto)
 - expm1 | expm1f (auto)
 - log1p | log1pf (auto)
+- gets (auto)
+- va_start (auto)
+- va_arg (auto)
+- va_end (auto)
+- wcslen (auto)
 
 ## Race condition
 - fgetpos (auto)
 - ungetc (auto)
+- va_copy (auto)
+- wcscpy (auto)
+- towupper (auto)
+- fgetwc (auto)
+- atomic_load (auto)
+- csqrt (auto)
 
 ## Heisenbug
 - fsetpos (auto)
@@ -261,24 +275,7 @@ id: c-stdlib-function · domain: languages-tools · status: draft
 - remainder | remainderf | remainderl (auto)
 - rint | rintf | rintl (auto)
 - tgamma | tgammaf (auto)
+- free_sized (auto)
 
 ## Bit Flip
 - memset_explicit
-
-## Inbox
-- strndup (suggested: race)
-- gets (suggested: leak)
-- free_sized (suggested: heisenbug)
-- signal (suggested: npe)
-- setjmp (suggested: npe)
-- longjmp (suggested: npe)
-- va_start (suggested: leak)
-- va_arg (suggested: leak)
-- va_end (suggested: leak)
-- va_copy (suggested: race)
-- wcslen (suggested: leak)
-- wcscpy (suggested: race)
-- towupper (suggested: race)
-- fgetwc (suggested: race)
-- atomic_load (suggested: race)
-- csqrt (suggested: race)

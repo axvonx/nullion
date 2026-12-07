@@ -1,0 +1,114 @@
+# Head-recall probe: microsoft-api (Name a Microsoft API or framework)
+
+Head (28 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 89% playable, bar 80%. All depths: 80 of 97 real probe answers are playable (82%); 17 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- .NET family: .NET Standard
+- Component and legacy frameworks: Classic ASP
+- Data access: SQL Server Native Client, DB-Library, ADOX
+- DirectX family: DirectStorage, DirectXMath, DirectComposition
+- Driver frameworks: Storport, AVStream, Filter Manager, Virtual HID Framework, NetAdapterCx
+- Windows platform APIs: CNG, ETW, ConPTY, Windows Filtering Platform
+
+## Inbox only (rejected in play until promoted)
+- CNG
+- ETW
+- ConPTY
+- Windows Filtering Platform
+- .NET Standard
+- DirectStorage
+- DirectXMath
+- DirectComposition
+- Classic ASP
+- SQL Server Native Client
+- DB-Library
+- ADOX
+- Storport
+- AVStream
+- Filter Manager
+- Virtual HID Framework
+- NetAdapterCx
+
+## Judged
+
+## Covered
+- Win32
+- WinRT
+- UWP
+- GDI
+- WinUI
+- GDI+
+- Winsock
+- WASAPI
+- Media Foundation
+- WMI
+- CryptoAPI
+- UI Automation
+- MAPI
+- .NET
+- WPF
+- ASP.NET
+- LINQ
+- WinForms
+- Entity Framework
+- .NET Framework
+- Blazor
+- WCF
+- Xamarin
+- .NET MAUI
+- ASP.NET MVC
+- SignalR
+- ML.NET
+- Task Parallel Library
+- Windows Workflow Foundation
+- Managed Extensibility Framework
+- .NET Remoting
+- Reactive Extensions
+- .NET Compact Framework
+- Orleans
+- .NET Compiler Platform
+- DirectX
+- Direct3D
+- DirectInput
+- XInput
+- DirectShow
+- DirectSound
+- Direct2D
+- DirectWrite
+- DirectML
+- DirectDraw
+- DXGI
+- DirectCompute
+- DirectPlay
+- DirectMusic
+- XAudio2
+- DirectX Raytracing
+- DXVA
+- COM
+- MFC
+- ActiveX
+- Silverlight
+- XNA
+- OLE
+- DCOM
+- ATL
+- COM+
+- WTL
+- DDE
+- Microsoft Transaction Server
+- MSXML
+- WinJS
+- ODBC
+- ADO.NET
+- OLE DB
+- ADO
+- DAO
+- LINQ to SQL
+- RDO
+- MDAC
+- WDF
+- KMDF
+- UMDF
+- WDM
+- NDIS
+- WDDM

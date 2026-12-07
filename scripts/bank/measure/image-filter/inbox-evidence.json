@@ -1,0 +1,395 @@
+{
+ "CIELAB transform": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Deriche edge detector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Deriche",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Entropy filter": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "skimage.filters.rank.entropy",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Farid": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "farid",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Farid horizontal": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "farid_h",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Farid vertical": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "farid_v",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Frangi filter": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "frangi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Frei–Chen operator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Frei–Chen operator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Haralick edge detector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Haralick",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Harris corner detector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Harris operator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hessian filter": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "hessian",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hysteresis thresholding": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "Hysteresis thresholding",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Interleaved gradient noise": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Laplacian": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Laplacian",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html",
+   "text": "Laplacian",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 116",
+   "text": "laplacian",
+   "under": "kornia/kornia/kornia/filters (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Log-Gabor filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Log Gabor filter",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Majority filter": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "majority",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Maximum filter": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "skimage.filters.rank.maximum",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mean shift filtering": [
+  {
+   "source": "https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html",
+   "text": "void cv::pyrMeanShiftFiltering",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Meijering filter": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "meijering",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Modal filter": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "modal",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Percentile filter": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "percentile",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Phase congruency": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Phase congruency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Phase stretch transform": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Phase stretch transform",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Prewitt": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "prewitt_h",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rank filter": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "rank",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ridge detector": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "ridge detector",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ridge filter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
+   "text": "Ridge",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ridge operator": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "Ridge operators",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Roberts cross": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "roberts_neg_diag",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Robinson compass mask": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Robinson",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SUSAN": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "SUSAN",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sato filter": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "sato",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Scharr": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "scharr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html",
+   "text": "Scharr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Shapiro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
+   "text": "Shapiro",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sobel (horizontal)": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "sobel_h",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sobel (vertical)": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "sobel_v",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Structure tensor": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "Structure tensor Generalized structure tensor",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "YCbCr transform": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Zero-crossing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "zero-crossing",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "erosion": [
+  {
+   "source": "https://scikit-image.org/docs/stable/api/skimage.filters.html",
+   "text": "minimum",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html",
+   "text": "erode",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "exponential filters": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Edge_detection",
+   "text": "exponential filters",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "geometric mean filter": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "geometric_mean",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "histogram equalization": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "skimage.filters.rank.equalize",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mean shift filter": [
+  {
+   "source": "https://docs.opencv.org/4.x/d4/d86/group__imgproc__filter.html",
+   "text": "cv::pyrMeanShiftFiltering",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "morphological gradient": [
+  {
+   "source": "https://scikit-image.org/docs/0.20.x/api/skimage.filters.rank.html",
+   "text": "skimage.filters.rank.gradient",
+   "via": "authority-finds.py (image-filter.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "unsharp mask": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Kernel_(image_processing)",
+   "text": "Unsharp masking",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

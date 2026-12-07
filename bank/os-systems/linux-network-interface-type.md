@@ -81,3 +81,7 @@ id: linux-network-interface-type · domain: os-systems · status: approved
 
 ## Bit Flip
 - eql
+
+## Inbox
+- ip6gre / ip6gretap | IP6GRE/IP6GRETAP Type Support (suggested: race)
+- macvlan / macvtap | MACVLAN and MACVTAP Support (suggested: leak)

@@ -1,8 +1,10 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Parsing",
  "answers": {
+  "Bounded-context parser": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
   "CYK algorithm": "https://en.wikipedia.org/wiki/CYK_algorithm",
   "Earley parser": "https://en.wikipedia.org/wiki/Earley_parser",
+  "GLL parser": "https://en.wikipedia.org/wiki/GLL_parser",
   "GLR parser": "https://en.wikipedia.org/wiki/GLR_parser",
   "Kasami's algorithm": "https://en.wikipedia.org/wiki/CYK_algorithm",
   "LALR parser": "https://en.wikipedia.org/wiki/LALR_parser",
@@ -13,15 +15,18 @@
   "LR(k) parsing": "https://en.wikipedia.org/wiki/LR_parser",
   "PEG parsing": "https://en.wikipedia.org/wiki/Parsing_expression_grammar",
   "Pratt parsing": "https://en.wikipedia.org/wiki/Pratt_parser",
-  "recursive descent parser": "https://en.wikipedia.org/wiki/Recursive_descent_parser",
-  "simple LR parser": "https://en.wikipedia.org/wiki/LR_parser",
-  "operator-precedence parser": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
-  "shunting yard algorithm": "https://en.wikipedia.org/wiki/Shunting_yard_algorithm",
   "augmented transition network parsing": "https://en.wikipedia.org/wiki/Augmented_transition_network",
   "canonical LR parser": "https://en.wikipedia.org/wiki/LR_parser",
   "canonical LR(1) parsing": "https://en.wikipedia.org/wiki/LR_parser",
-  "simple precedence parsing": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
   "chart parser": "https://en.wikipedia.org/wiki/Chart_parser",
-  "packrat parser": "https://en.wikipedia.org/wiki/Packrat_parser"
+  "left corner parser": "https://en.wikipedia.org/wiki/Left_corner_parser",
+  "operator-precedence parser": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
+  "packrat parser": "https://en.wikipedia.org/wiki/Packrat_parser",
+  "recursive ascent parser": "https://en.wikipedia.org/wiki/Recursive_ascent_parser",
+  "recursive descent parser": "https://en.wikipedia.org/wiki/Recursive_descent_parser",
+  "shunting yard algorithm": "https://en.wikipedia.org/wiki/Shunting_yard_algorithm",
+  "simple LR parser": "https://en.wikipedia.org/wiki/LR_parser",
+  "simple precedence parsing": "https://en.wikipedia.org/wiki/Operator-precedence_parser",
+  "tail recursive parser": "https://en.wikipedia.org/wiki/Tail_recursive_parser"
  }
 }

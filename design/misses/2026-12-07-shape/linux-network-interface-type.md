@@ -1,0 +1,310 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## linux-network-interface-type · Name a Linux network interface type
+- /listing/core/iproute2/ · ×1
+- AMT Type Support · ×1
+- AUTHOR · ×1
+- About Manpages · ×1
+- Alabaster 0.7.16 · ×1
+- All development-process docs · ×1
+- Arch Linux · ×1
+- Arch Linux Home · ×1
+- Attribute sets · ×1
+- Attribute sets link-attrs · ×1
+- BRIDGE Type Support · ×1
+- Bareudp Type Support · ×1
+- Bonding Slave Support · ×1
+- Bridge Slave Support · ×1
+- Build system · ×1
+- COLOPHON · ×1
+- CPU architectures · ×1
+- Code of conduct · ×1
+- Converted to HTML: · ×1
+- Core API · ×1
+- Core subsystems · ×1
+- DESCRIPTION · ×1
+- DSA user port support · ×1
+- Definitions ifinfo-flags · ×1
+- Development process · ×1
+- Development tools · ×1
+- Download · ×1
+- Driver APIs · ×1
+- ERSPAN Type Support · ×1
+- EXAMPLES · ×1
+- Family rt-link netlink specification · ×1
+- Family rt-link netlink specification Summary · ×1
+- Fault injection · ×1
+- Firmware and Devicetree · ×1
+- Forums · ×1
+- GENEVE Type Support · ×1
+- GRE Type Support · ×1
+- GTP Type Support · ×1
+- GitLab · ×1
+- Gitiles · ×1
+- Hacking guide · ×1
+- Home · ×1
+- Human interfaces · ×1
+- IPoIB Type Support · ×1
+- Licensing rules · ×1
+- Linux/UNIX system programming training · ×1
+- Locking · ×1
+- MACsec Type Support · ×1
+- MANPAGES · ×1
+- MHI · ×1
+- Maintainer handbook · ×1
+- Michael Kerrisk · ×1
+- Multicast groups · ×1
+- NAME · ×1
+- Networking interfaces · ×1
+- Networking interfaces Networking · ×1
+- OVPN Type Support · ×1
+- Operations newlink · ×1
+- Other subsystems · ×1
+- PFCP Type Support · ×1
+- Packages · ×1
+- Page source · ×1
+- Privacy · ×1
+- RMNET Type Support · ×1
+- Reporting issues · ×1
+- Rust · ×1
+- SYNOPSIS · ×1
+- Scroll to navigation · ×1
+- Security · ×1
+- Service Information · ×1
+- Show Source · ×1
+- Skip Quicknav · ×1
+- Source file: · ×1
+- Source last updated: · ×1
+- Sphinx 5.3.0 · ×1
+- Storage interfaces · ×1
+- Sub-messages linkinfo-data-msg · ×1
+- Submitting patches · ×1
+- Subsystems Core subsystems · ×1
+- Summary · ×1
+- Terms · ×1
+- Testing guide · ×1
+- The Linux Kernel · ×1
+- The Linux Programming Interface · ×1
+- Tracing · ×1
+- Unsorted documentation · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- VLAN Type Support · ×1
+- VRF Type Support · ×1
+- VXLAN Type Support · ×1
+- Wiki · ×1
+- Writing documentation · ×1
+- XFRM Type Support · ×1
+- address LLADDRESS · ×1
+- addrgenmode eui64|none|stable_secret|random · ×1
+- af-spec-attrs · ×1
+- alias NAME · ×1
+- allmulticast on or allmulticast off · ×1
+- archmanweb · ×1
+- arp on or arp off · ×1
+- auto · ×1
+- bond attribute-set · ×1
+- bond-ad-info-attrs · ×1
+- bond-slave-attrs · ×1
+- br-boolopt-multi · ×1
+- br-stp-mode · ×1
+- brd LLADDRESS · ×1
+- bridge attribute-set · ×1
+- bridge-binding · ×1
+- broadcast LLADDRESS · ×1
+- brvlan · ×1
+- brvlan-compressed · ×1
+- cfm-config · ×1
+- cfm-status · ×1
+- core/iproute2 · ×1
+- dellink · ×1
+- dev DEVICE · ×1
+- dev NAME · ×1
+- disable · ×1
+- down · ×1
+- dynamic on or dynamic off · ×1
+- enable · ×1
+- erspan attribute-set · ×1
+- ethtool · ×1
+- file · ×1
+- geneve attribute-set · ×1
+- getlink · ×1
+- getstats · ×1
+- gre attribute-set · ×1
+- gretap attribute-set · ×1
+- gro_ipv4_max_size BYTES · ×1
+- gro_max_size BYTES · ×1
+- group GROUP · ×1
+- gso_ipv4_max_size BYTES · ×1
+- gso_max_segs SEGMENTS · ×1
+- gso_max_size BYTES · ×1
+- gvrp · ×1
+- hsr attribute-set · ×1
+- https://git.kernel.org/pub/scm/network/iproute2/iproute2.git · ×1
+- hw-s-info-one · ×1
+- if-stats-msg · ×1
+- ifconfig · ×1
+- ifinfo-flags · ×1
+- ifinfomsg · ×1
+- ifla-attrs · ×1
+- ifla-bridge-id · ×1
+- ifla-cacheinfo · ×1
+- ifla-geneve-port-range · ×1
+- ifla-icmp6-stats · ×1
+- ifla-inet6-stats · ×1
+- ifla-vf-guid · ×1
+- ifla-vf-link-state · ×1
+- ifla-vf-link-state-enum · ×1
+- ifla-vf-mac · ×1
+- ifla-vf-rate · ×1
+- ifla-vf-rss-query-en · ×1
+- ifla-vf-spoofchk · ×1
+- ifla-vf-trust · ×1
+- ifla-vf-tx-rate · ×1
+- ifla-vf-vlan · ×1
+- ifla-vf-vlan-info · ×1
+- ifla-vlan-flags · ×1
+- ifla-vlan-qos · ×1
+- ifla-vlan-qos-mapping · ×1
+- ifla6-attrs · ×1
+- index IDX · ×1
+- inet · ×1
+- ip · ×1
+- ip link add · ×1
+- ip link afstats · ×1
+- ip link delete · ×1
+- ip link help · ×1
+- ip link set · ×1
+- ip link show · ×1
+- ip link xstats · ×1
+- ip-macsec · ×1
+- ip-netns · ×1
+- ip-nexthop · ×1
+- ip-stats · ×1
+- ip6gre attribute-set · ×1
+- ip6tnl attribute-set · ×1
+- ipip attribute-set · ×1
+- iproute2 · ×1
+- iproute2 7.3.0-1 · ×1
+- iptables · ×1
+- ipv4-devconf · ×1
+- ipv6-devconf · ×1
+- jambit GmbH · ×1
+- json · ×1
+- kernel · ×1
+- language-indep link · ×1
+- link DEVICE · ×1
+- link-attrs · ×1
+- link-dpll-pin-attrs · ×1
+- link-netnsid · ×1
+- link-offload-xstats · ×1
+- linkinfo-attrs · ×1
+- linkinfo-bond-attrs · ×1
+- linkinfo-bridge-attrs · ×1
+- linkinfo-brport-attrs · ×1
+- linkinfo-data-msg · ×1
+- linkinfo-geneve-attrs · ×1
+- linkinfo-gre-attrs · ×1
+- linkinfo-gre6-attrs · ×1
+- linkinfo-hsr-attrs · ×1
+- linkinfo-ip6tnl-attrs · ×1
+- linkinfo-iptun-attrs · ×1
+- linkinfo-member-data-msg · ×1
+- linkinfo-netkit-attrs · ×1
+- linkinfo-ovpn-attrs · ×1
+- linkinfo-tun-attrs · ×1
+- linkinfo-vlan-attrs · ×1
+- linkinfo-vrf-attrs · ×1
+- linkinfo-vti-attrs · ×1
+- linkinfo-vti6-attrs · ×1
+- loose-binding · ×1
+- man · ×1
+- man-pages · ×1
+- man7.org · ×1
+- man7.org > Linux > man-pages · ×1
+- man8 · ×1
+- mandoc · ×1
+- manifest_repos · ×1
+- master DEVICE · ×1
+- mctp-attrs · ×1
+- mp · ×1
+- mrp · ×1
+- mst · ×1
+- mtu NUMBER · ×1
+- multicast on or multicast off · ×1
+- mvrp · ×1
+- name NAME · ×1
+- nest-open-source · ×1
+- netkit Type Support · ×1
+- netkit attribute-set · ×1
+- netkit-mode · ×1
+- netkit-pairing · ×1
+- netkit-policy · ×1
+- netkit-scrub · ×1
+- netns · ×1
+- netshaper · ×1
+- network_namespaces · ×1
+- newlink · ×1
+- newlink-ntf · ×1
+- nomaster · ×1
+- novf · ×1
+- numrxqueues QUEUE_COUNT · ×1
+- numtxqueues QUEUE_COUNT · ×1
+- ovpn attribute-set · ×1
+- ovpn-mode · ×1
+- p2p · ×1
+- package tracker · ×1
+- peer LLADDRESS · ×1
+- port-self-attrs · ×1
+- promisc on or promisc off · ×1
+- prop-list-link-attrs · ×1
+- protodown on or protodown off · ×1
+- raw · ×1
+- raw man page · ×1
+- refs/heads/main · ×1
+- reorder-hdr · ×1
+- rtext-filter · ×1
+- rtgenmsg · ×1
+- rtnl-link-ifmap · ×1
+- rtnl-link-stats · ×1
+- rtnl-link-stats64 · ×1
+- rtnlgrp-link · ×1
+- rtnlgrp-stats · ×1
+- setlink · ×1
+- sit attribute-set · ×1
+- skip-stats · ×1
+- stats-attrs · ×1
+- testing · ×1
+- testing 7.3.0-1 · ×1
+- trailers on or trailers off · ×1
+- trixie · ×1
+- trixie 6.15.0-1 · ×1
+- tun attribute-set · ×1
+- txqlen NUMBER · ×1
+- txqueuelen NUMBER · ×1
+- txt · ×1
+- type ETYPE TYPE_ARGS · ×1
+- type TYPE · ×1
+- unstable · ×1
+- unstable 7.3.0-1 · ×1
+- up · ×1
+- up and down · ×1
+- user · ×1
+- vf · ×1
+- vf NUM · ×1
+- vf-ports-attrs · ×1
+- vf-stats-attrs · ×1
+- vf-vlan-attrs · ×1
+- vfinfo-attrs · ×1
+- vfinfo-list-attrs · ×1
+- vlan attribute-set · ×1
+- vlan-flags · ×1
+- vlan-protocols · ×1
+- vrf NAME · ×1
+- vrf attribute-set · ×1
+- vti attribute-set · ×1
+- vti6 attribute-set · ×1
+- wg-quick · ×1
+- xdp object | pinned | off · ×1
+- xdp-attrs · ×1
+

@@ -1,0 +1,146 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## socket-address-family · Name a socket address family
+- / include · ×1
+- / linux · ×1
+- / sys · ×1
+- ATM on Linux HOWTO · ×1
+- About · ×1
+- About Manpages · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- All Features · ×1
+- An Introduction to Bluetooth Programming by Albert Huang · ×1
+- Blame · ×1
+- Blog · ×1
+- Bluetooth Management API overview · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- COLOPHON · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Converted to HTML: · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DESCRIPTION · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Econet documentation · ×1
+- English · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Healthcare · ×1
+- IUCV protocol overview · ×1
+- Insights · ×1
+- Integrations · ×1
+- Linux Amateur Radio AX.25 HOWTO · ×1
+- Linux/UNIX system programming training · ×1
+- MANPAGES Skip Quicknav Index · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Michael Kerrisk · ×1
+- NAME · ×1
+- NAME | SYNOPSIS | DESCRIPTION | SEE ALSO | COLOPHON · ×1
+- Nonprofits · ×1
+- Partners · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Pull requests 269 · ×1
+- RFC 2367 PF_KEY Key Management API · ×1
+- Raw · ×1
+- Reload · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- SMC-D Reference Information · ×1
+- SYNOPSIS · ×1
+- Scroll to navigation · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Service Information · ×1
+- Sign up · ×1
+- Skip Quicknav · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Source file: · ×1
+- Source last updated: · ×1
+- Startups · ×1
+- Status · ×1
+- Support Customer support · ×1
+- TIPC Programmer's Guide · ×1
+- Terms · ×1
+- The Linux Programming Interface · ×1
+- The Packet Radio Protocols and Linux · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Why GitHub · ×1
+- address_families · ×1
+- freebsd · ×1
+- freebsd-src · ×1
+- http://tipc.io/programming.html · ×1
+- http://tipc.io/protocol.html · ×1
+- http://www.8bs.com/othrdnld/manuals/econet.shtml · ×1
+- http://www.misdn.eu/wiki/Main_Page/ · ×1
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ · ×1
+- https://tools.ietf.org/html/rfc2367 · ×1
+- https://tools.ietf.org/html/rfc7609 · ×1
+- https://wiki.linuxfoundation.org/networking/llc · ×1
+- https://www.kernel.org/doc/man-pages/ · ×1
+- https://www.tldp.org/HOWTO/AX25-HOWTO/x2107.html · ×1
+- https://www.tldp.org/HOWTO/AX25-HOWTO/x61.html · ×1
+- https://www.tldp.org/HOWTO/text/ATM-Linux-HOWTO · ×1
+- include · ×1
+- jambit GmbH · ×1
+- language-indep link · ×1
+- linux · ×1
+- mISDN wiki · ×1
+- man-pages · ×1
+- man7.org · ×1
+- man7.org > Linux > man-pages · ×1
+- manpages · ×1
+- manpages 6.9.1-1 · ×1
+- openbsd · ×1
+- package tracker · ×1
+- protocol description · ×1
+- raw man page · ×1
+- rtnetlink · ×1
+- some historical notes · ×1
+- src · ×1
+- sys · ×1
+- systemd.exec · ×1
+- testing 6.20-2 · ×1
+- torvalds · ×1
+- trixie 6.9.1-1 · ×1
+- unstable · ×1
+- unstable 6.20-2 · ×1
+

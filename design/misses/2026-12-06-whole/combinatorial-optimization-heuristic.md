@@ -1,0 +1,174 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## combinatorial-optimization-heuristic · Name a combinatorial optimization heuristic
+- A History of Metaheuristics · ×1
+- Across Neighborhood Search · ×1
+- Adaptive Dimensional Search · ×1
+- African Buffalo Optimization · ×1
+- Alienated Ant Algorithm · ×1
+- Animal Migration Optimization · ×1
+- Ant Lion Optimizer · ×1
+- Ant colony optimization algorithms · ×1
+- Artificial Algae Algorithm · ×1
+- Artificial Fish Swarm Algorithm · ×1
+- Artificial Root Foraging Algorithm · ×1
+- Artificial bee colony algorithm · ×1
+- Backtracking Search Algorithm · ×1
+- Bacterial Colony Optimization · ×1
+- Bat Algorithm · ×1
+- Bat algorithm · ×1
+- Biogeography Based Optimization · ×1
+- Bitterling Colony Optimization · ×1
+- Black Hole Algorithm · ×1
+- Bottlenose Dolphin Optimization · ×1
+- Bumble Bees Mating Optimization · ×1
+- Central Force Optimization · ×1
+- Charged System Search · ×1
+- Chicken Swarm Optimization · ×1
+- Clonal Selection Algorithm · ×1
+- Colliding Bodies Optimization · ×1
+- Color Harmony Algorithm · ×1
+- Conceptual metaphor · ×1
+- Coral Reefs Optimization Algorithm · ×1
+- Coyote Optimization Algorithm · ×1
+- Cricket Algorithm · ×1
+- Crow Search Algorithm · ×1
+- Cuckoo Optimization Algorithm · ×1
+- Cuckoo Search · ×1
+- Cultural Algorithm · ×1
+- Dhole Optimization Algorithm · ×1
+- Differential Evolution · ×1
+- Divine Religions Algorithm · ×1
+- Dolphin Echolocation · ×1
+- Dujiangyan Irrigation System · ×1
+- Eagle Strategy · ×1
+- Electromagnetic Field Optimization · ×1
+- Elephant Search Algorithm · ×1
+- Emperor Penguin Optimizer · ×1
+- Emperor Penguins Colony · ×1
+- Energy Valley Optimizer · ×1
+- Evolutionary Algorithm · ×1
+- Evolutionary Computation Bestiary · ×1
+- Evolutionary Computation journal · ×1
+- Fire Hawk Optimizer · ×1
+- Fireworks Algorithm · ×1
+- Flower Pollination Algorithm · ×1
+- Flying Fox Optimization Algorithm · ×1
+- Fruit Fly Optimization · ×1
+- Future Search Algorithm · ×1
+- Giza Pyramids Construction · ×1
+- Glowworm Swarm Optimization · ×1
+- Graph Coarsening Algorithm · ×1
+- Great Wall Construction Algorithm · ×1
+- Grey Wolf Optimizer · ×1
+- Group Search Optimizer · ×1
+- Hannibal Barca Optimizer · ×1
+- Harmony Search · ×1
+- Harris Hawks Optimization · ×1
+- Heap-Based Optimizer · ×1
+- Hunting Search · ×1
+- Imperialistic Competitive Algorithm · ×1
+- Intelligent Water Drops · ×1
+- Invasive Weed Optimization · ×1
+- Iterative Local Search · ×1
+- Jaguar Algorithm · ×1
+- Joint Operations Algorithm · ×1
+- Kentucky Derby · ×1
+- Keshtel Algorithm · ×1
+- Key Cutting Algorithm · ×1
+- Krill Herd Algorithm · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Lightning Search Algorithm · ×1
+- Lion Optimization Algorithm · ×1
+- List of metaphor-based metaheuristics · ×1
+- Locust Swarm Algorithm · ×1
+- Marco Dorigo · ×1
+- Mayfly Optimization Algorithm · ×1
+- Migrating Birds Optimization · ×1
+- Monkey Algorithm · ×1
+- Moth-Flame Optimization · ×1
+- Nature-inspired Swarm-based · ×1
+- Nature-inspired metaheuristics · ×1
+- Newtonian physics · ×1
+- Octopus Optimization Algorithm · ×1
+- Owl Search Algorithm · ×1
+- Parallel metaheuristic · ×1
+- Phototropic Optimization Algorithm · ×1
+- Political Optimizer · ×1
+- Puma Optimizer · ×1
+- Radial Movement Optimization · ×1
+- Red Deer Algorithm · ×1
+- SDA Optimization Algorithm · ×1
+- Schrödinger Optimizer · ×1
+- Scientific community metaphor · ×1
+- Search-based software engineering · ×1
+- Seeker Optimization Algorithm · ×1
+- Sine Cosine Algorithm · ×1
+- Snow Ablation Optimizer · ×1
+- Soccer League Competition · ×1
+- Social Engineering Optimizer · ×1
+- Socio Evolution and Learning Optimization · ×1
+- Special Forces Algorithm · ×1
+- Spider Monkey Optimization · ×1
+- Spider Wasp Optimization · ×1
+- Spiral optimization algorithm · ×1
+- Squid Game Optimizer · ×1
+- Squirrel Search Algorithm · ×1
+- Star Death · ×1
+- Stellar Oscillation Optimizer · ×1
+- Stochastic Diffusion Search · ×1
+- Stochastic Fractal Search · ×1
+- Stochastic Paint Optimizer · ×1
+- Table of metaheuristics · ×1
+- Teaching-Learning-Based Optimization · ×1
+- The Science Matrix's List of Metaheuristic · ×1
+- The Science Matrix's List of Metaheuristic [ dead link ] · ×1
+- Thermal Exchange Optimization · ×1
+- This list may not reflect recent changes · ×1
+- Tianji’s Horse Racing Optimization · ×1
+- Unanimous A.I · ×1
+- Virus Colony Search · ×1
+- Vortex Search Algorithm · ×1
+- Walrus Optimizer · ×1
+- Water Cycle Algorithm · ×1
+- Water Wave Optimization · ×1
+- Waterwheel Plant Algorithm · ×1
+- Whale Optimization Algorithm · ×1
+- adding missing items · ×1
+- biological evolution · ×1
+- candidate solution · ×1
+- citation needed · ×1
+- clarification needed · ×1
+- cost function · ×1
+- dead link · ×1
+- editing the article · ×1
+- encyclopedic tone · ×1
+- evolution strategies · ×1
+- example needed · ×1
+- feature selection · ×1
+- fish school · ×1
+- gradient descent · ×1
+- honey bees · ×1
+- imperialist societies · ×1
+- improve it · ×1
+- improve this article · ×1
+- intelligent water drops · ×1
+- isolated system · ×1
+- law of gravity · ×1
+- layout guidelines · ×1
+- logarithmic spiral · ×1
+- mathematical formulae · ×1
+- more citations · ×1
+- probabilistic algorithm · ×1
+- probabilistic selection · ×1
+- river formation · ×1
+- search algorithm · ×1
+- search space · ×1
+- see the situation · ×1
+- social behaviour · ×1
+- social evolution · ×1
+- swarm intelligence · ×1
+- talk page · ×1
+- waggle dance · ×1
+- weasel words · ×1

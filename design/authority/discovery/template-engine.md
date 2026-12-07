@@ -1,0 +1,13 @@
+# Authority discovery: template-engine (Name a template engine)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://github.com/sshailabh/awesome-template-engine: head 35/40, bank 47/69, 221 list items. Curated list of template engines in all programming languages, with repository stats (search results only showed mirrors of this repo)
+  - new to the bank (examples): Training, Certifications, Integrations, GitHub Sponsors, Startups, Nonprofits, Manufacturing, Government, Trust Center, Resource center, Blog, Community Forum, GitHub Status, Company About, Partners, Changelog, Pricing, Code, Issues 1, Pull requests 2
+- ★ candidate https://en.wikipedia.org/wiki/Comparison_of_web_template_engines: head 24/40, bank 26/69, 84 list items. Wikipedia comparison table listing many web template engines (e.g. Jinja, Twig, Handlebars, Freemarker, Smarty), with each one's language, license and features
+  - new to the bank (examples): Web template system, JavaScript templating, Category:Template engines, Java template engine performance report in spring boot, Engine, ASP.NET, Laravel Blade, CodeCharge Studio, ColdFusion, CTPP, Django, Epsilon Generation Language [ 1 ], Hamlets, Tera [ 3 ], Kid, Lucee, Pebble [ 4 ], PHP, Pug [ 5 ], Slim [ 7 ]
+- ★ candidate https://en.wikipedia.org/wiki/Category:Template_engines: head 21/40, bank 20/69, 33 list items. Wikipedia category containing an article for each notable template engine (not found by the searches; URL comes from prior knowledge)
+  - new to the bank (examples): Comparison of web template engines, Static site generator, Web template system, ASP.NET Web Forms, CakePHP, CodeCharge Studio, JavaScript templating, Li3, Nevow, Template processor, This list may not reflect recent changes
+- · https://github.com/topics/template-engine: head 13/40, bank 14/69, 314 list items. GitHub topic page listing template engine repositories across languages; it is paginated and includes many minor projects
+- · https://en.wikipedia.org/wiki/Template_processor: head 7/40, bank 6/69, 248 list items. Wikipedia article on template processors that names example engines across languages (canonical form of the Template_file URL found in search)
+- · https://wiki.python.org/moin/Templating: head 0/40, bank 0/69, 1 list items. Python wiki page listing Python templating engines such as Jinja2, Mako, Genshi and Chameleon (not found by the searches; URL comes from prior knowledge)

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_video_game_console_emulators",
+   "why": "Wikipedia list of notable video game console and handheld emulators (e.g. Dolphin, bsnes, MAME), grouped by platform"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_computer_system_emulators",
+   "why": "Wikipedia list of computer and hardware system emulators (e.g. UAE, DOSBox, PCem, Hatari), grouped by the emulated system"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_emulators",
+   "why": "Wikipedia umbrella list covering emulators for computer systems, consoles and other hardware"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Video_game_platform_emulators",
+   "why": "Wikipedia category listing every emulator that has its own article, with subcategories by platform"
+  },
+  {
+   "url": "https://blends.debian.org/games/tasks/emulator",
+   "why": "Debian Games Blend emulator task, listing the emulator packages Debian ships (mame, dolphin-emu, dosbox, hatari, mednafen, blastem\u2026)"
+  },
+  {
+   "url": "https://packages.debian.org/trixie/games-emulator",
+   "why": "Debian games-emulator metapackage, whose dependency list enumerates the emulators Debian packages"
+  }
+ ]
+}

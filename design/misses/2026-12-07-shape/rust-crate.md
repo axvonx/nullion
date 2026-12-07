@@ -1,0 +1,221 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## rust-crate · Name a Rust crate
+- 88,948 Commits · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Apache License · ×1
+- Apache-2.0 license · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Cargo.toml · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Fork 10 · ×1
+- Fork 275 · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Healthcare · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues · ×1
+- LICENSE-APACHE · ×1
+- LICENSE-MIT · ×1
+- MIT license · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Name · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Partners · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Pull requests · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- Security policy · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 764 · ×1
+- Star 82 · ×1
+- Startups · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Tags · ×1
+- Terms · ×1
+- The Cargo Book · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- View all files · ×1
+- Why GitHub · ×1
+- a- · ×1
+- a0 · ×1
+- a1 · ×1
+- a2 · ×1
+- a3 · ×1
+- a4 · ×1
+- a6 · ×1
+- a7 · ×1
+- a8 · ×1
+- a9 · ×1
+- a_ · ×1
+- aa · ×1
+- ab · ×1
+- ac · ×1
+- ad · ×1
+- ae · ×1
+- af · ×1
+- ag · ×1
+- ah · ×1
+- ai · ×1
+- aj · ×1
+- ak · ×1
+- al · ×1
+- am · ×1
+- an · ×1
+- ao · ×1
+- ap · ×1
+- aq · ×1
+- ar · ×1
+- as · ×1
+- at · ×1
+- au · ×1
+- av · ×1
+- aw · ×1
+- ax · ×1
+- ay · ×1
+- az · ×1
+- b- · ×1
+- b0/ 0t · ×1
+- b1 · ×1
+- b2 · ×1
+- b3 · ×1
+- b4 · ×1
+- b5 · ×1
+- b6 · ×1
+- b9/ 61 · ×1
+- b_ · ×1
+- ba · ×1
+- bb · ×1
+- bc · ×1
+- bd · ×1
+- be · ×1
+- bf · ×1
+- bg · ×1
+- bh · ×1
+- bi · ×1
+- bj · ×1
+- bk · ×1
+- bl · ×1
+- bm · ×1
+- bn · ×1
+- bo · ×1
+- bp · ×1
+- bq · ×1
+- br · ×1
+- bs · ×1
+- bt · ×1
+- bu · ×1
+- build.rs · ×1
+- bv · ×1
+- bw · ×1
+- bx · ×1
+- by · ×1
+- bz · ×1
+- c- · ×1
+- c0 · ×1
+- c1 · ×1
+- c2 · ×1
+- c3 · ×1
+- c4 · ×1
+- c5 · ×1
+- c6 · ×1
+- c7/ 4d · ×1
+- c8 · ×1
+- c_ · ×1
+- ca · ×1
+- cargo · ×1
+- cb · ×1
+- cc · ×1
+- cd · ×1
+- ce · ×1
+- cf · ×1
+- cg · ×1
+- ch · ×1
+- chart · ×1
+- ci · ×1
+- cj · ×1
+- ck · ×1
+- cl · ×1
+- cm · ×1
+- concat · ×1
+- crates.io · ×1
+- crates.io team · ×1
+- crates.io-index · ×1
+- crate‑downloads · ×1
+- db-dump · ×1
+- db-dump Public Sponsor · ×1
+- dtolnay · ×1
+- examples · ×1
+- github · ×1
+- gitignore · ×1
+- https://github.com/rust-lang/crates.io-index · ×1
+- https://index.crates.io/ · ×1
+- https://index.crates.io/ as an HTTP API · ×1
+- rust-lang · ×1
+- sparse protocol · ×1
+- src · ×1
+- top‑crates · ×1
+- total‑downloads · ×1
+- user‑dependencies · ×1
+- user‑downloads · ×1
+

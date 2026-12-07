@@ -1,0 +1,493 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## map-projection · Name a map projection
+- 18,342 Entries · ×1
+- About GISS · ×1
+- About GISS About GISS · ×1
+- About MathWorld · ×1
+- Abridged Molodensky · ×1
+- Accepted & In Press · ×1
+- Accessibility · ×1
+- Adams Orthembadic · ×1
+- Adams World in a Square I · ×1
+- Adams World in a Square II · ×1
+- Adams square II · ×1
+- Affine parametric transformation · ×1
+- Aitoff Equal-Area · ×1
+- Aitoff Stereographic · ×1
+- Aitoff-Wagner · ×1
+- Albers Equal Area · ×1
+- Aliases: · ×1
+- Alphabetical Index · ×1
+- Alphons J. van der Grinten · ×1
+- American · ×1
+- An Album of Map Projections · ×1
+- Annual Best · ×1
+- Aphylactic Projection · ×1
+- Apian II · ×1
+- Applied Mathematics · ×1
+- Arago · ×1
+- ArcGIS Pro · ×1
+- Arden-Close · ×1
+- Armadillo · ×1
+- Arthur H. Robinson · ×1
+- Aspect-adaptive cylindrical · ×1
+- Astrobiology & ROCKE-3D · ×1
+- Athelstan Spilhaus · ×1
+- Atlantis · ×1
+- August Epicycloidal · ×1
+- Authalic Latitude · ×1
+- Authalic Projection · ×1
+- Author Bibliographies · ×1
+- Auxiliary Latitude · ×1
+- Axis Order Reversal · ×1
+- Azimuth of initial line: · ×1
+- Azimuthal Equal-Area · ×1
+- Azimuthal Far-Side Perspective · ×1
+- Azimuthal Projection · ×1
+- BSAM Cylindical · ×1
+- BSE Modified Polyconic · ×1
+- Baar Sine Series · ×1
+- Babinet · ×1
+- Bacon Globular · ×1
+- Baker Dinomic · ×1
+- Balthasart Projection · ×1
+- Baranyi I · ×1
+- Baranyi II · ×1
+- Baranyi III · ×1
+- Baranyi IV · ×1
+- Baranyi V · ×1
+- Baranyi VI · ×1
+- Baranyi VII · ×1
+- Bartholomew · ×1
+- Bartholomew Nordic · ×1
+- Bartholomew Tetrahedral · ×1
+- Behrmann Cylindrical Equal-Area Projection · ×1
+- Berghaus Star · ×1
+- Berghaus star · ×1
+- Bertin-Rivière · ×1
+- Bomford Modified Gall · ×1
+- Bonne Bonne Regional · ×1
+- Braun Perspective · ×1
+- Braun Stereographic · ×1
+- Breusing Geometric · ×1
+- Breusing Harmonic · ×1
+- Bromley · ×1
+- Brooks-Roberts · ×1
+- Cabot · ×1
+- Calculus and Analysis · ×1
+- Canters · ×1
+- Canters Polyconic W07 · ×1
+- Canters Polyconic W08 · ×1
+- Canters Polyconic W09 · ×1
+- Canters Polyconic W12 · ×1
+- Canters Polyconic W13 · ×1
+- Canters Polyconic W14 · ×1
+- Canters Polyconic W20 · ×1
+- Canters Polyconic W21 · ×1
+- Canters Polyconic W31 · ×1
+- Canters Polyconic W32 · ×1
+- Canters Pseudocylindric W01 · ×1
+- Canters Pseudocylindric W02 · ×1
+- Canters Pseudocylindric W06 · ×1
+- Canters Pseudocylindric W15 · ×1
+- Canters Pseudocylindric W16 · ×1
+- Canters Pseudocylindric W17 · ×1
+- Canters Pseudocylindric W19 · ×1
+- Canters Pseudocylindric W33 · ×1
+- Canters Pseudocylindric W34 · ×1
+- Cauchy's Projection Formula · ×1
+- Cauchy's Surface Area Formula · ×1
+- Central Meridian: · ×1
+- Clarke Twilight · ×1
+- Climate Impacts · ×1
+- Climate Modeling · ×1
+- Compact Miller · ×1
+- Conformal Latitude · ×1
+- Conformal Projection · ×1
+- Conic Equidistant Projection · ×1
+- Conic Projection · ×1
+- Contact GISS · ×1
+- Coordinate Frame rotation · ×1
+- Cordiform · ×1
+- Craster Cylindric · ×1
+- Craster Parabolic · ×1
+- Craster parabolic · ×1
+- Cube · ×1
+- Cylindrical Equal-Area · ×1
+- Cylindrical Equidistant · ×1
+- Cylindrical Equidistant Projection · ×1
+- Cylindrical Projection · ×1
+- Cylindrical Stereographic · ×1
+- Cylindrical equal area · ×1
+- Datasets · ×1
+- Datasets Datasets Overview · ×1
+- Datasets Overview · ×1
+- David A. Aitoff · ×1
+- Deakin Minimum-Error · ×1
+- Delisle Conic · ×1
+- Denoyer Semi-Elliptical · ×1
+- Discrete Mathematics · ×1
+- Dissertations · ×1
+- Double Cordiform · ×1
+- Double stereographic · ×1
+- EPSG code for "standard" CT: · ×1
+- Earth Sciences Division · ×1
+- Eckert I · ×1
+- Eckert III · ×1
+- Eckert V · ×1
+- Eckert VI Projection · ×1
+- Eckert-Greifendorff · ×1
+- Education · ×1
+- Education Education Overview · ×1
+- Education Overview · ×1
+- Employment · ×1
+- Equal-Area Projection · ×1
+- Equidistant Cylindrical · ×1
+- Equidistant Projection · ×1
+- Equidistant cylindrical · ×1
+- Equirectangular Regional · ×1
+- Ernst Hammer · ×1
+- Erwin Raisz · ×1
+- Euler · ×1
+- Events · ×1
+- Events Events Overview · ×1
+- Events Overview · ×1
+- Fairgrieve · ×1
+- Fisher Icosahedron · ×1
+- Foucaut Sinusoidal · ×1
+- Foucaut Stereographic · ×1
+- Foundations of Mathematics · ×1
+- Fournier I Globular · ×1
+- Fournier II · ×1
+- Frančula II · ×1
+- Frančula IV · ×1
+- Frančula V · ×1
+- Frančula VII · ×1
+- Frančula XI · ×1
+- Frančula XIII · ×1
+- Frančula XIV · ×1
+- G.Projector · ×1
+- G.Projector help · ×1
+- G.Projector homepage · ×1
+- GACP Data Products · ×1
+- GCM Model E · ×1
+- GISS Home · ×1
+- GISTEMP Surface Temperature · ×1
+- Gall Orthographic · ×1
+- Gall Orthographic Projection · ×1
+- Gall-Bomford Pseudocylindrical · ×1
+- Gavin A. Schmidt · ×1
+- GeoTIFF: · ×1
+- Geocentric Latitude · ×1
+- Geocentric translations · ×1
+- Geocentric/topocentric conversions · ×1
+- Geocentric_To_Ellipsoid · ×1
+- Geographic/geocentric conversions · ×1
+- Geographic/topocentric conversions · ×1
+- Geographic2D offsets · ×1
+- Geographic2D to 3D conversion · ×1
+- Geographic2D with Height Offsets · ×1
+- Geographic3D offsets · ×1
+- Geographic3D to 2D conversion · ×1
+- Geoid undulation: · ×1
+- Geostationary satellite · ×1
+- Gilbert Two-World · ×1
+- Ginzburg 1966 · ×1
+- Ginzburg I · ×1
+- Ginzburg II · ×1
+- Ginzburg IV · ×1
+- Ginzburg IX · ×1
+- Ginzburg V · ×1
+- Ginzburg VI · ×1
+- Ginzburg VIII · ×1
+- Gnomonic Cubed Sphere · ×1
+- Gnomonic Icosahedron · ×1
+- Go to Main Content · ×1
+- Go to Site Menu · ×1
+- Goddard Institute for Space Studies · ×1
+- Goddard Space Flight Center · ×1
+- Gott Equal-Area Elliptical · ×1
+- Gott-Mugnolo Azimuthal · ×1
+- Gott-Mugnolo Elliptical · ×1
+- Gott-Wagner · ×1
+- Graduate Study · ×1
+- Grieger Triptychial · ×1
+- Gringorten · ×1
+- Guyou · ×1
+- Györffy A · ×1
+- Györffy B · ×1
+- Györffy D · ×1
+- Györffy E · ×1
+- Györffy F · ×1
+- Hammer Azimuthal · ×1
+- Hammer-Aitoff · ×1
+- Hammer-Aitoff Equal-Area Projection · ×1
+- Hammer-Wagner · ×1
+- Hao · ×1
+- Hatano Asymmetric · ×1
+- Hatano Symmetric · ×1
+- Heinrich C. Albers · ×1
+- Hexafoliate Equal-Area · ×1
+- Hexafoliate Equidistant · ×1
+- Hill Eucyclic · ×1
+- History and Terminology · ×1
+- Homalographic · ×1
+- Homolographic · ×1
+- Hotine Oblique Mercator · ×1
+- Hotine oblique Mercator · ×1
+- Hufnagel · ×1
+- Hufnagel I · ×1
+- Hufnagel II · ×1
+- Hufnagel III · ×1
+- Hufnagel IV · ×1
+- Hufnagel IX · ×1
+- Hufnagel V · ×1
+- Hufnagel VI · ×1
+- Hufnagel VII · ×1
+- Hufnagel VIII · ×1
+- Hufnagel X · ×1
+- Hufnagel XI · ×1
+- Hufnagel XII · ×1
+- Hyperbolic Cassini-Soldner · ×1
+- Hölzel · ×1
+- IGAC plano cartesiano · ×1
+- IRI Forecasts · ×1
+- ISCCP Data Products · ×1
+- Internships · ×1
+- Interpolation 1D · ×1
+- James Azimuthal · ×1
+- James-Clarke · ×1
+- John P. Snyder · ×1
+- Joseph Johann Littrow · ×1
+- Kamenetskiy I · ×1
+- Kamenetskiy II · ×1
+- Kavraisky II · ×1
+- Kavraisky V · ×1
+- Kavraisky VI · ×1
+- Kavraisky VII · ×1
+- Kharchenko-Shabanova · ×1
+- Laborde oblique Mercator · ×1
+- Lagrange · ×1
+- Lambert Conic Conformal · ×1
+- Lambert Cylindrical Equal-Area Projection · ×1
+- Lambert conformal · ×1
+- Lambert equal-area · ×1
+- Lambert-Lagrange · ×1
+- Larrivée · ×1
+- Last Updated · ×1
+- Local · ×1
+- Logarithmic Azimuthal · ×1
+- Longitude rotation · ×1
+- Longitude rotation: · ×1
+- Lowry · ×1
+- Lunch Seminars · ×1
+- Management Staff · ×1
+- Map Projection · ×1
+- Map projection · ×1
+- Map projections · ×1
+- Marinus · ×1
+- Mars24 Sunclock · ×1
+- MathWorld Book · ×1
+- MathWorld Classroom · ×1
+- Maurer SNo. 159 Full Globular · ×1
+- Maurer SNo. 160 Apparent Globular · ×1
+- Maurer SNo. 187 All-Globular · ×1
+- Maurer SNo. 231 · ×1
+- Maurer SNo. 73 · ×1
+- Mayr · ×1
+- McBryde P3 · ×1
+- McBryde Q3 · ×1
+- McBryde S2 · ×1
+- McBryde S3 · ×1
+- McBryde-Thomas Flat-Polar Parabolic · ×1
+- McBryde-Thomas Flat-Polar Quartic · ×1
+- McBryde-Thomas Flat-Polar Sinusoidal · ×1
+- McBryde-Thomas I · ×1
+- McBryde-Thomas II · ×1
+- McBryde-Thomas III · ×1
+- McBryde-Thomas IV · ×1
+- McBryde-Thomas V · ×1
+- McBryde-Thomas flat-polar quartic · ×1
+- Mercator -conformal · ×1
+- Mercator Orbis Imago · ×1
+- Mercator Regional · ×1
+- Miller Cylindrical I · ×1
+- Miller Cylindrical II · ×1
+- Miller Equidistant Projection · ×1
+- Miller Modified Mercator · ×1
+- Miller Oblated Stereographic · ×1
+- Miller Perspective Compromise · ×1
+- Model E Simulations · ×1
+- Model Forcings · ×1
+- Modified Azimuthal Equidistant · ×1
+- Moir · ×1
+- Mollweide Equidistant · ×1
+- Molodensky · ×1
+- Most Cited · ×1
+- Murdoch I · ×1
+- Murdoch III · ×1
+- NASA Privacy Policy · ×1
+- National Aeronautics and Space Administration · ×1
+- Natural Earth I · ×1
+- Natural Earth II · ×1
+- Nell-Hammer · ×1
+- New Zealand National Grid · ×1
+- New in MathWorld · ×1
+- News & Features · ×1
+- News & Features News & Features Overview · ×1
+- News & Features Overview · ×1
+- Ney modified · ×1
+- Nordic · ×1
+- North pole rotation · ×1
+- Number Theory · ×1
+- Oblique Stereographic · ×1
+- Ordinary Polyconic · ×1
+- Orthogonal Projection · ×1
+- Orthophanic · ×1
+- Oscar S. Adams · ×1
+- Oswald Winkel · ×1
+- Oxford Atlas · ×1
+- Panoply Data Viewer · ×1
+- Parabolic · ×1
+- Parent I · ×1
+- Parent II · ×1
+- Parent III · ×1
+- Past Special Events · ×1
+- Patterson Cylindrical · ×1
+- Pavlov · ×1
+- People's Liberation Army · ×1
+- Personnel Directory · ×1
+- Perspective cylindrical · ×1
+- Petermann Star · ×1
+- Philbrick Sinu-Mollweide · ×1
+- Polar Stereographic · ×1
+- Polyconic American · ×1
+- Popular Visualisation Pseudo Mercator · ×1
+- Position Vector transformation · ×1
+- Postdoc Research · ×1
+- Postel · ×1
+- Probability and Statistics · ×1
+- Projection Name · ×1
+- Projective Geometry · ×1
+- Projects & Groups · ×1
+- Projects & Groups Projects Overview · ×1
+- Projects Overview · ×1
+- Pseudo Plate Carree · ×1
+- Pseudo sinusoidal · ×1
+- Pseudo-Orthographic · ×1
+- Pseudo-Stereographic · ×1
+- Pseudoconic Projection · ×1
+- Pseudocylindrical Projection · ×1
+- Publications · ×1
+- Publications Overview · ×1
+- Publications Publications Overview · ×1
+- Putniņš P 1 · ×1
+- Putniņš P 2 · ×1
+- Putniņš P 3 · ×1
+- Putniņš P 4 · ×1
+- Putniņš P 5 · ×1
+- Putniņš P 6 · ×1
+- Quartic authalic map · ×1
+- ROCKE-3D Simulations · ×1
+- Raisz Armadillo · ×1
+- Raisz Half Ellipsoidal · ×1
+- Random Entry · ×1
+- Recreational Mathematics · ×1
+- Rectified skewed orthomorphic · ×1
+- Rectifying Latitude · ×1
+- Renner-Apian · ×1
+- Robert B. Schmunk · ×1
+- STEM Curriculum Modules · ×1
+- Satellite-Tracking · ×1
+- Scale factor on initial line: · ×1
+- Sciences and Exploration Directorate · ×1
+- Siemon I · ×1
+- Siemon II · ×1
+- Siemon III · ×1
+- Siemon IV · ×1
+- Sinucyli · ×1
+- Skip to main content · ×1
+- Snyder · ×1
+- Snyder GS50 · ×1
+- Snyder Minimum-Error Flat Pole · ×1
+- Snyder Minimum-Error Pointed Pole · ×1
+- Software · ×1
+- Software Overview · ×1
+- Software Software Overview · ×1
+- Solov'ev Modified Bonne · ×1
+- Solov'ev Perspective Cylindrical · ×1
+- South Pole · ×1
+- South pole rotation · ×1
+- Spherical2D to 3D conversion · ×1
+- Spherical3D to 2D conversion · ×1
+- Spilhaus Oceanic · ×1
+- Spilhaus World Ocean Map · ×1
+- Spilhaus World Ocean in a Circle · ×1
+- Spilhaus World Ocean in a Square · ×1
+- Spilhaus World Ocean in an Ellipse · ×1
+- Spilhaus World Ocean in an Epicycloid · ×1
+- Stabius-Werner · ×1
+- Stabius-Werner I · ×1
+- Stabius-Werner II · ×1
+- Stabius-Werner III · ×1
+- Strebe Equal-Area · ×1
+- Table of content Abridged Molodensky · ×1
+- Terms of Use · ×1
+- Tilted Perspective · ×1
+- Times · ×1
+- Times Atlas · ×1
+- Tobler Cylindrical I · ×1
+- Tobler Cylindrical II · ×1
+- Tobler Foucaut · ×1
+- Tobler G1 · ×1
+- Tobler World in a Square · ×1
+- Tobler cylindrical I · ×1
+- Tobler cylindrical II · ×1
+- Tom Patterson · ×1
+- Transverse Mercator Zoned Grid System · ×1
+- Transverse cylindrical equal-area · ×1
+- Tristan Edwards Projection · ×1
+- TsNIIGAiK 1944 Pseudocylindrical · ×1
+- TsNIIGAiK 1950 Modified Polyconic · ×1
+- TsNIIGAiK 1959-1949 Modified Polyconic · ×1
+- TsNIIGAiK BSE Modified Polyconic · ×1
+- U.S. states · ×1
+- USGS Daisy · ×1
+- Universal Transverse Mercator coordinate system · ×1
+- Urmayev Cylindrical II · ×1
+- Urmayev Cylindrical III · ×1
+- Urmayev Sinusoidal · ×1
+- Van der Grinten I · ×1
+- Van der Grinten II · ×1
+- Van der Grinten III · ×1
+- Van der Grinten IV · ×1
+- Vertical Perspective Projection · ×1
+- Vertical near-side perspective · ×1
+- Vitkovsky I · ×1
+- Wagner I · ×1
+- Wagner II · ×1
+- Wagner III · ×1
+- Wagner IV · ×1
+- Wagner IX · ×1
+- Wagner V · ×1
+- Wagner VII · ×1
+- Wagner VII RC · ×1
+- Wagner VIII · ×1
+- War Office · ×1
+- Werenskiold I · ×1
+- Werenskiold II · ×1
+- Werenskiold III · ×1
+- Werner Projection · ×1
+- Wiechel projection · ×1
+- William-Olsson · ×1
+- Winkel I · ×1
+- Winkel II · ×1
+- Winkel-Snyder · ×1
+- Wolfram for Education · ×1
+- Wraparound · ×1
+- poster that compares all the map projections · ×1
+- ©1999– Wolfram Research · ×1
+- ©1999–2026 Wolfram Research · ×1
+- Édouard Collignon · ×1
+- Érdi-Krausz · ×1

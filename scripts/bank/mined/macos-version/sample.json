@@ -1,0 +1,141 @@
+[
+ {
+  "name": "Mac OS X Public Beta",
+  "aliases": [
+   "Public Beta",
+   "Kodiak"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sierra",
+  "aliases": [
+   "macOS Sierra",
+   "macOS 10.12",
+   "10.12",
+   "macOS Sierra Server"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "High Sierra",
+  "aliases": [
+   "macOS High Sierra",
+   "macOS 10.13",
+   "10.13"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "macOS Server",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Gershwin",
+  "aliases": [
+   "Mac OS Gershwin"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "System 1",
+  "aliases": [
+   "System Software 1",
+   "System Software 1.0"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "System 6.0.8",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OS X 10.7.5",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cheetah",
+  "aliases": [
+   "Mac OS X 10.0",
+   "10.0",
+   "Mac OS X Cheetah",
+   "OS X Cheetah",
+   "Mac OS X Server 10.0",
+   "Mac OS X 10.0 Cheetah",
+   "OS X 10.0"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Golden Gate",
+  "aliases": [
+   "macOS Golden Gate",
+   "macOS 27"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "System 7.5.5",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mac OS X Developer Preview",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "System 6.0.5",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mountain Lion",
+  "aliases": [
+   "OS X Mountain Lion",
+   "OS X 10.8",
+   "10.8",
+   "OS X Server 10.8",
+   "OS X 10.8 Mountain Lion"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Big Sur",
+  "aliases": [
+   "macOS Big Sur",
+   "macOS 11"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "System 3",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mac OS X 10.6.8",
+  "aliases": [
+   "10.6.8"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Mac OS 8.1",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Mac OS 9.2.1",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Mac OS 9.1",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ }
+]

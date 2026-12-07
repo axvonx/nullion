@@ -1,6 +1,6 @@
 # Name a computational geometry algorithm
 id: computational-geometry-algorithm · domain: data-graphics-algorithms · status: approved
-> Any named algorithm for geometric problems on points, segments, polygons or planar subdivisions, such as hulls, triangulations or intersections.
+> Any named algorithm for geometric problems on points, segments, polygons, meshes or planar subdivisions, such as hulls, triangulations, intersections or isosurfaces.
 
 ## Off-by-one
 - Graham scan | Graham's scan | Graham scan algorithm (auto)
@@ -10,15 +10,20 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - gift wrapping algorithm | Jarvis march | gift wrapping | Jarvis's march (auto)
 - sweep line algorithm | sweep line | plane sweep (auto)
 - even–odd rule | even-odd fill rule | odd-even rule (auto)
-- Cohen–Sutherland algorithm | Cohen Sutherland (auto)
+- Cohen–Sutherland algorithm | Cohen Sutherland | Cohen–Sutherland line clipping | Clipping Line clipping Cohen–Sutherland (auto)
 - winding number test | winding number algorithm (auto)
 
 ## Memory leak
 - Ramer–Douglas–Peucker algorithm | Douglas–Peucker | Douglas-Peucker algorithm | Ramer-Douglas-Peucker algorithm | Ramer-Douglas-Peucker | RDP (auto)
+- marching cubes (auto)
 
 ## Race condition
 - Möller–Trumbore intersection algorithm | Moller-Trumbore intersection algorithm | Möller–Trumbore algorithm (auto)
 - Gilbert–Johnson–Keerthi distance algorithm | GJK | Gilbert-Johnson-Keerthi algorithm | Gilbert-Johnson-Keerthi | GJK algorithm | GJK distance algorithm (auto)
+- marching squares (auto)
+- Sweep and prune (auto)
+- Monotone polygon triangulation | Monotone polygon (auto)
+- Snap Rounding | 2D Snap Rounding (auto)
 
 ## Heisenbug
 - Melkman's algorithm | Melkman's simple polygon hull (auto)
@@ -35,7 +40,7 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Shamos-Hoey | Shamos–Hoey algorithm (auto)
 - cone algorithm (auto)
 - Paden–Kahan subproblems (auto)
-- Vatti clipping | Vatti algorithm (auto)
+- Vatti clipping | Vatti algorithm | Vatti clipping algorithm | Vatti (auto)
 - Lin–Canny | Lin–Canny algorithm (auto)
 - Chew's second algorithm (auto)
 - Kirkpatrick's hierarchy | Kirkpatrick's point location (auto)
@@ -88,6 +93,11 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 - Cox–de Boor algorithm (auto)
 - Minkowski sum collision test (auto)
 - Bykat's algorithm (auto)
+- Nicholl–Lee–Nicholl algorithm | Nicholl–Lee–Nicholl (auto)
+- marching tetrahedra | marching tetrahedrons (auto)
+- Jump-and-Walk algorithm (auto)
+- Graham–Yao algorithm | Graham & Yao (auto)
+- Kirkpatrick–Seidel convex hull algorithm | ultimate convex hull algorithm (auto)
 
 ## Bit Flip
 - Chazelle's triangulation
@@ -95,8 +105,28 @@ id: computational-geometry-algorithm · domain: data-graphics-algorithms · stat
 
 ## Inbox
 - Beam tracing (suggested: heisenbug)
-- Cohen–Sutherland line clipping | Clipping Line clipping Cohen–Sutherland (suggested: npe)
 - Nearest neighbour algorithm (suggested: npe)
-- Nicholl–Lee–Nicholl algorithm | Nicholl–Lee–Nicholl (suggested: heisenbug)
 - Warnock algorithm (suggested: race)
-- Segment tree (suggested: leak)
+- Best bin first (suggested: heisenbug)
+- Bitonic tour (suggested: race)
+- Dynamic convex hull (suggested: heisenbug)
+- Kabsch algorithm (suggested: leak)
+- Kirkpatrick's point location algorithm | Kirkpatrick (suggested: race)
+- Newell's algorithm (suggested: race)
+- Point in polygon (suggested: npe)
+- Ray casting (suggested: npe)
+- Largest Inscribed k-gon | 2D Inscribed k-gon as part of Polygon demo (suggested: leak)
+- Optimal Transportation Curve Reconstruction | 2D Optimal Transportation Curve Reconstruction (suggested: heisenbug)
+- Ham sandwich cut | Ham sandwich problem (suggested: race)
+- Kinetic space partition (suggested: heisenbug)
+- MAE1 (suggested: heisenbug)
+- RANSAC (suggested: race)
+- Seidel's algorithm | Seidel (suggested: race)
+- Oriented Bounding Box | cgal:obb-26b (suggested: leak)
+- Kinetic Shape Partition | cgal:ol-kinetic-partition-26b (suggested: heisenbug)
+- Kinetic Surface Reconstruction | cgal:ol-kinetic-reconstruction-26b (suggested: heisenbug)
+- Polygon Mesh Boolean Operations | cgal:pmp-boolop-26b (suggested: race)
+- Half-plane intersection | half-planes (suggested: race)
+- k-nearest neighbors algorithm (suggested: npe)
+- low-dimensional linear programming (suggested: race)
+- Oriented minimum bounding box (suggested: race)

@@ -12,7 +12,7 @@ id: code-smell · domain: languages-tools · status: approved
 - magic number | magic numbers | hardcoded number | Magic number (programming) (auto)
 - callback hell | Pyramid of Doom (auto)
 - switch statements | switch statement | switch smell (auto)
-- copy-paste programming | copy-paste (auto)
+- copy-paste programming | copy-paste | Copy-and-paste programming (auto)
 - global data (auto)
 
 ## Null pointer exception
@@ -49,13 +49,21 @@ id: code-smell · domain: languages-tools · status: approved
 - inappropriate intimacy (auto)
 - spaghetti query (auto)
 - cargo cult programming | cargo cult | cargo cult code (auto)
+- Magic Strings (auto)
+- Premature Optimization (auto)
 
 ## Memory leak
 - analysis paralysis | Paralysis by Analysis (auto)
 - erratic test | Flaky Test (auto)
+- Object Cesspool (auto)
+- Clever Code (auto)
 
 ## Race condition
 - slow tests (auto)
+- Busy waiting (auto)
+- Coding by Exception (auto)
+- Programming by permutation (auto)
+- Reinventing the square wheel (auto)
 
 ## Heisenbug
 - alternative classes with different interfaces (auto)
@@ -106,7 +114,7 @@ id: code-smell · domain: languages-tools · status: approved
 - Boolean blindness (auto)
 - hidden dependencies (auto)
 - type embedded in name (auto)
-- comments as deodorant (auto)
+- comments as deodorant | Comments | Dispensables Comments (auto)
 - eager test (auto)
 - mystery guest (auto)
 - general fixture (auto)
@@ -122,13 +130,13 @@ id: code-smell · domain: languages-tools · status: approved
 - input kludge (auto)
 - Swiss Army knife (auto)
 - database-as-IPC (auto)
+- Input Kluge (auto)
+- Ambiguous Viewpoint (auto)
 
 ## Bit Flip
 - jaywalking
   note: In Bill Karwin's book SQL Antipatterns (2010), storing comma-separated lists in a column is called Jaywalking because it avoids the intersection, meaning the many-to-many intersection table.
 
 ## Inbox
-- Fear of the Unknown (suggested: heisenbug)
-- Input Kluge (suggested: heisenbug)
 - Lazy Test (suggested: heisenbug)
 - Indirect Testing (suggested: heisenbug)

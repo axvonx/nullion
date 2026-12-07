@@ -1,0 +1,692 @@
+{
+ "CLZERO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "CLZERO Zero out full cache line",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CMPPS": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.23 CMPccPS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CMPSS": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.25 CMPccSS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DECSTP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "Decrement x87 FPU Register Stack Pointer",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FEMMS": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.53 FEMMS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FUCOMxx": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.84 FUCOMxx",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBTS": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.93 IBTS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "INVLPGB": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "INVLPGB Invalidate TLB Entries with broadcast",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LKGS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "LKGS r/m16",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MCOMMIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "MCOMMIT Commit Stores To Memory",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MONITORX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "MONITORX Monitor a memory location for writes in user mode",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MOV": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "MOV CR8,reg</code>\"}},\"i\":0}}]}'> MOV CR8,reg",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MOVS": [
+  {
+   "source": "https://github.com/HJLebbink/x86doc",
+   "text": "REP MOVS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NOP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "NOP r/m",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OUTS": [
+  {
+   "source": "https://github.com/HJLebbink/x86doc",
+   "text": "REP OUTS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PAVGUSB": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.156 PAVGUSB",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PF2ID": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.160 PF2ID",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PF2IW": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.161 PF2IW",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFACC": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.162 PFACC",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFADD": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.163 PFADD",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFMAX": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.165 PFMAX",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFMIN": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.166 PFMIN",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFMUL": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.167 PFMUL",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFNACC": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.168 PFNACC",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFPNACC": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.169 PFPNACC",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFRCP": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.170 PFRCP",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFRCPIT1": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.171 PFRCPIT1",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFRCPIT2": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.172 PFRCPIT2",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFSUB": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.175 PFSUB",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PFSUBR": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.176 PFSUBR",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PI2FD": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.177 PI2FD",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PI2FW": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.178 PI2FW",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PMULHRWA": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.188 PMULHRWA",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "POP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "POP FS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "POP GS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PREFETCHI Instruction prefetch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "PREFETCHI Instruction prefetch",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PSWAPD": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.204 PSWAPD",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PUSH": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "PUSH FS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "PUSH GS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "REP MONTMUL2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "REP MONTMUL2",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "REP XRNG2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "REP XRNG2",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RET": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "RETF",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "RETN",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SCASQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "SCASQ",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "STOS": [
+  {
+   "source": "https://github.com/HJLebbink/x86doc",
+   "text": "REP STOS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SVTS": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.250 SVTS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UD0": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "UD0",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UD1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "text": "UD1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UD2": [
+  {
+   "source": "https://github.com/HJLebbink/x86doc",
+   "text": "UD2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UMOV": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.258 UMOV",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VPCMPEQUB": [
+  {
+   "source": "batch-00.txt line 1307",
+   "text": "VPCMPEQUB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPEQUD": [
+  {
+   "source": "batch-00.txt line 1308",
+   "text": "VPCMPEQUD",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPEQUQ": [
+  {
+   "source": "batch-00.txt line 1309",
+   "text": "VPCMPEQUQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPEQUW": [
+  {
+   "source": "batch-00.txt line 1310",
+   "text": "VPCMPEQUW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGEB": [
+  {
+   "source": "batch-00.txt line 1314",
+   "text": "VPCMPGEB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGED": [
+  {
+   "source": "batch-00.txt line 1315",
+   "text": "VPCMPGED",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGEQ": [
+  {
+   "source": "batch-00.txt line 1316",
+   "text": "VPCMPGEQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGEUB": [
+  {
+   "source": "batch-00.txt line 1317",
+   "text": "VPCMPGEUB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGEUD": [
+  {
+   "source": "batch-00.txt line 1318",
+   "text": "VPCMPGEUD",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGEUQ": [
+  {
+   "source": "batch-00.txt line 1319",
+   "text": "VPCMPGEUQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGEUW": [
+  {
+   "source": "batch-00.txt line 1320",
+   "text": "VPCMPGEUW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGEW": [
+  {
+   "source": "batch-00.txt line 1321",
+   "text": "VPCMPGEW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGTUB": [
+  {
+   "source": "batch-00.txt line 1325",
+   "text": "VPCMPGTUB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGTUD": [
+  {
+   "source": "batch-00.txt line 1326",
+   "text": "VPCMPGTUD",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGTUQ": [
+  {
+   "source": "batch-00.txt line 1327",
+   "text": "VPCMPGTUQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPGTUW": [
+  {
+   "source": "batch-00.txt line 1328",
+   "text": "VPCMPGTUW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLEB": [
+  {
+   "source": "batch-00.txt line 1332",
+   "text": "VPCMPLEB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLED": [
+  {
+   "source": "batch-00.txt line 1333",
+   "text": "VPCMPLED",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLEQ": [
+  {
+   "source": "batch-00.txt line 1334",
+   "text": "VPCMPLEQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLEUB": [
+  {
+   "source": "batch-00.txt line 1335",
+   "text": "VPCMPLEUB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLEUD": [
+  {
+   "source": "batch-00.txt line 1336",
+   "text": "VPCMPLEUD",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLEUQ": [
+  {
+   "source": "batch-00.txt line 1337",
+   "text": "VPCMPLEUQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLEUW": [
+  {
+   "source": "batch-00.txt line 1338",
+   "text": "VPCMPLEUW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLEW": [
+  {
+   "source": "batch-00.txt line 1339",
+   "text": "VPCMPLEW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTB": [
+  {
+   "source": "batch-00.txt line 1340",
+   "text": "VPCMPLTB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTD": [
+  {
+   "source": "batch-00.txt line 1341",
+   "text": "VPCMPLTD",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTQ": [
+  {
+   "source": "batch-00.txt line 1342",
+   "text": "VPCMPLTQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTUB": [
+  {
+   "source": "batch-00.txt line 1343",
+   "text": "VPCMPLTUB",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTUD": [
+  {
+   "source": "batch-00.txt line 1344",
+   "text": "VPCMPLTUD",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTUQ": [
+  {
+   "source": "batch-00.txt line 1345",
+   "text": "VPCMPLTUQ",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTUW": [
+  {
+   "source": "batch-00.txt line 1346",
+   "text": "VPCMPLTUW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VPCMPLTW": [
+  {
+   "source": "batch-00.txt line 1347",
+   "text": "VPCMPLTW",
+   "under": "src/nasm/x86/insns.dat (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XBTS": [
+  {
+   "source": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "text": "A.267 XBTS",
+   "via": "authority-finds.py (x86-instruction.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

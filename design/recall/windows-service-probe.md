@@ -1,0 +1,159 @@
+# Head-recall probe: windows-service (Name a Windows service)
+
+Head (35 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 135 of 138 real probe answers are playable (98%); 3 only in the Inbox; 0 new ones added to the Inbox; 6 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- core system and RPC: Core Messaging, Time Broker, Service Control Manager
+- networking: Distributed File System Replication
+- removed or legacy services: Windows Firewall/Internet Connection Sharing, Net Logon legacy, Windows CardSpace, Security Center legacy
+- security and identity: Credential Guard Isolated Service, Security Accounts Manager Server, Certificate Services
+
+## Inbox only (rejected in play until promoted)
+- Core Messaging
+- Time Broker
+- Distributed File System Replication
+
+## Judged
+- Service Control Manager (×1): not an answer: It is a component of services.exe, a system process rather than a service listed in services.msc.
+- Credential Guard Isolated Service (×1): not an answer: Credential Guard runs as an isolated LSA process, not as a named service in services.msc, and that name is not a real service.
+- Security Accounts Manager Server (×1): not an answer: The real service is named Security Accounts Manager (SamSs); the typed name with 'Server' does not exist.
+- Certificate Services (×1): not an answer: Active Directory Certificate Services is a separately installed server role, which the scope excludes.
+- Windows Firewall/Internet Connection Sharing (×1): not an answer: It names two different services in one answer rather than a single service.
+- Net Logon legacy (×1): the model's name 'Net Logon' is already in the bank: Netlogon is a default-install NT-family networking service that still ships in current Windows.
+- Windows CardSpace (×1): not an answer: CardSpace is an identity selector component, not a service registered in services.msc.
+- Security Center legacy (×1): the model's name 'Security Center' is already in the bank: Security Center (wscsvc) is a default-install NT-family service from XP onward, still present in Windows 10 and 11.
+
+## Covered
+- Remote Procedure Call (RPC)
+- Event Log
+- Task Scheduler
+- Windows Management Instrumentation
+- Plug and Play
+- DCOM Server Process Launcher
+- RPC Endpoint Mapper
+- Power
+- System Event Notification Service
+- COM+ Event System
+- Windows Installer
+- Application Information
+- Shell Hardware Detection
+- Background Tasks Infrastructure Service
+- Distributed Transaction Coordinator
+- COM+ System Application
+- User Profile Service
+- Windows Process Activation Service
+- Group Policy Client
+- Distributed Link Tracking Client
+- Windows Font Cache Service
+- DHCP Client
+- DNS Client
+- Windows Firewall
+- Remote Registry
+- Workstation
+- Server
+- Network Location Awareness
+- Remote Desktop Services
+- World Wide Web Publishing Service
+- Routing and Remote Access
+- Internet Connection Sharing
+- Network Connections
+- Computer Browser
+- WLAN AutoConfig
+- Bluetooth Support Service
+- Telephony
+- IP Helper
+- TCP/IP NetBIOS Helper
+- Netlogon
+- Function Discovery Resource Publication
+- SSDP Discovery
+- UPnP Device Host
+- DHCP Server
+- DNS Server
+- Network List Service
+- Remote Access Connection Manager
+- Secure Socket Tunneling Protocol Service
+- WinHTTP Web Proxy Auto-Discovery Service
+- Peer Name Resolution Protocol
+- NetDDE
+- Message Queuing
+- Windows Defender
+- Cryptographic Services
+- Security Accounts Manager
+- Credential Manager
+- Security Center
+- BitLocker Drive Encryption Service
+- Encrypting File System
+- Kerberos Key Distribution Center
+- Windows Defender Advanced Threat Protection Service
+- Smart Card
+- Active Directory Domain Services
+- Certificate Propagation
+- Windows Biometric Service
+- Secondary Logon
+- Windows Hello
+- Microsoft Defender Antivirus Network Inspection Service
+- Windows Remote Management
+- Print Spooler
+- Windows Update
+- Windows Time
+- BITS
+- SysMain
+- Windows Modules Installer
+- Update Orchestrator Service
+- Volume Shadow Copy
+- Disk Defragmenter
+- Windows Error Reporting Service
+- Windows Backup
+- Delivery Optimization
+- Windows Update Medic Service
+- Diagnostic Policy Service
+- Windows Store Service
+- Microsoft Software Shadow Copy Provider
+- Storage Service
+- Virtual Disk
+- Windows Insider Service
+- Performance Logs and Alerts
+- Software Protection
+- Offline Files
+- Indexing Service
+- Windows Search
+- Windows Audio
+- Xbox Live Auth Manager
+- Clipboard User Service
+- Windows Audio Endpoint Builder
+- Themes
+- Xbox Live Game Save
+- Xbox Accessory Management Service
+- Xbox Live Networking Service
+- Print Workflow
+- Touch Keyboard and Handwriting Panel Service
+- Windows Camera Frame Server
+- Geolocation Service
+- Connected Devices Platform Service
+- Connected User Experiences and Telemetry
+- Fax
+- Messenger
+- Alerter
+- Superfetch
+- Remote Access Auto Connection Manager
+- Human Interface Device Service
+- Windows Mobile Hotspot Service
+- Parental Controls
+- Sensor Service
+- Windows Push Notifications System Service
+- Print Spooler (user)
+- Clipbook
+- Windows Media Center Scheduler Service
+- Windows Image Acquisition
+- Remote Installation
+- Network DDE DSDM
+- Windows Management Instrumentation Driver Extensions
+- Uninterruptible Power Supply
+- Help and Support
+- Terminal Services Session Directory
+- NT LM Security Support Provider
+- Smart Card Helper
+- Application Layer Gateway Service
+- Windows Media Player Network Sharing Service
+- Remote Storage
+- Portable Media Serial Number Service

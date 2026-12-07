@@ -1,0 +1,117 @@
+--- gemini call, 15s, exit 0, prompt 1451 chars, stdout 4259 chars
+pic heading for antipatterns rather than an architectural pattern."},
+  {"guess": "Articles", "member": false, "name": "Articles", "tier": "", "why": "A generic word, not an architectural pattern."},
+  {"guess": "Asynchronous Request-Reply", "member": true, "name": "Asynchronous Request-Reply", "tier": "leak", "why": "A distributed architectural pattern that decouples backend processing from a frontend host using asynchronous responses."},
+  {"guess": "BDD", "member": false, "name": "BDD", "tier": "", "why": "Behavior-Driven Development is a software development process, not an architectural pattern."},
+  {"guess": "Batch request", "member": false, "name": "Batch request", "tier": "", "why": "An API request technique rather than a high-level architectural pattern."},
+  {"guess": "Bibcode", "member": false, "name": "Bibcode", "tier": "", "why": "A bibliographic identifier format, not an architectural pattern."},
+  {"guess": "Blog", "member": false, "name": "Blog", "tier": "", "why": "A type of website, not an architectural pattern."},
+  {"guess": "Bulkhead", "member": true, "name": "Bulkhead", "tier": "npe", "why": "A resilience architectural pattern that isolates components into pools so a failure in one does not cascade."},
+  {"guess": "C#", "member": false, "name": "C#", "tier": "", "why": "A programming language, not an architectural pattern."},
+  {"guess": "C++", "member": false, "name": "C++", "tier": "", "why": "A programming language, not an architectural pattern."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1373 chars, stdout 4783 chars
+n, not an architectural pattern."},
+  {"guess": "DAD", "member": false, "name": "DAD", "tier": "off-by-one", "why": "Disciplined Agile Delivery is a software process framework, not an architectural pattern."},
+  {"guess": "DDD", "member": false, "name": "DDD", "tier": "off-by-one", "why": "Domain-Driven Design is a software design methodology, not an architectural pattern."},
+  {"guess": "DSDM", "member": false, "name": "DSDM", "tier": "off-by-one", "why": "Dynamic Systems Development Method is an agile project delivery framework, not an architectural pattern."},
+  {"guess": "Dark", "member": false, "name": "Dark", "tier": "off-by-one", "why": "Dark is not a recognized software architectural pattern."},
+  {"guess": "Data model", "member": false, "name": "Data model", "tier": "off-by-one", "why": "A data model is an abstract representation of data structures, not an architectural pattern."},
+  {"guess": "Data modeling", "member": false, "name": "Data modeling", "tier": "off-by-one", "why": "Data modeling is a design activity, not an architectural pattern."},
+  {"guess": "David Garlan", "member": false, "name": "David Garlan", "tier": "off-by-one", "why": "David Garlan is a computer scientist who researched software architecture, not an architectural pattern."},
+  {"guess": "David Parnas", "member": false, "name": "David Parnas", "tier": "off-by-one", "why": "David Parnas is a computer scientist known for modularization and information hiding, not an architectural pattern."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1595 chars, stdout 4650 chars
+esentation of system functions, not an architectural pattern."},
+  {"guess": "GND", "member": false, "name": "GND", "tier": "", "why": "An electrical engineering term (ground), not a software architectural pattern."},
+  {"guess": "GUI builder", "member": false, "name": "GUI builder", "tier": "", "why": "A software development tool, not an architectural pattern."},
+  {"guess": "Gatekeeper", "member": true, "name": "Gatekeeper", "tier": "race", "why": "A named cloud architecture pattern from Microsoft's Cloud Design Patterns catalogue for protecting applications via a dedicated broker."},
+  {"guess": "Geode", "member": true, "name": "Geode", "tier": "heisenbug", "why": "A named cloud architecture pattern from Microsoft's Cloud Design Patterns catalogue for geo-distributed compute nodes."},
+  {"guess": "Health Endpoint Monitoring", "member": true, "name": "Health Endpoint Monitoring", "tier": "race", "why": "A named cloud architecture pattern from Microsoft's Cloud Design Patterns catalogue for verifying service availability."},
+  {"guess": "IDE", "member": false, "name": "IDE", "tier": "", "why": "An Integrated Development Environment is a tool, not an architectural pattern."},
+  {"guess": "IDEF", "member": false, "name": "IDEF", "tier": "", "why": "A family of modeling languages, not an architectural pattern."},
+  {"guess": "IEEE 1471", "member": false, "name": "IEEE 1471", "tier": "", "why": "A standard for software architecture description, not an architectural pattern."}
+]
+
+
+--- gemini call, 10s, exit 0, prompt 1354 chars, stdout 4635 chars
+SS", "member": false, "name": "LeSS", "tier": "off-by-one", "why": "Large-Scale Scrum (LeSS) is an agile scaling framework, not an architectural pattern."},
+  {"guess": "Lean SD", "member": false, "name": "Lean SD", "tier": "off-by-one", "why": "Lean Software Development is a development methodology, not an architectural pattern."},
+  {"guess": "Light", "member": false, "name": "Light", "tier": "off-by-one", "why": "Light is not a recognized software architectural pattern."},
+  {"guess": "MDE", "member": false, "name": "MDE", "tier": "off-by-one", "why": "Model-Driven Engineering (MDE) is a software development paradigm, not an architectural pattern."},
+  {"guess": "MSF", "member": false, "name": "MSF", "tier": "off-by-one", "why": "Microsoft Solutions Framework (MSF) is a software development methodology, not an architectural pattern."},
+  {"guess": "Mary Shaw", "member": false, "name": "Mary Shaw", "tier": "off-by-one", "why": "Mary Shaw is a computer scientist known for software architecture research, not an architectural pattern."},
+  {"guess": "Melvin Conway", "member": false, "name": "Melvin Conway", "tier": "off-by-one", "why": "Melvin Conway is a computer scientist known for Conway's Law, not an architectural pattern."},
+  {"guess": "Messaging", "member": true, "name": "Messaging", "tier": "npe", "why": "Messaging is a foundational architectural pattern for asynchronous communication between decoupled components, documented in Enterprise Integration Patterns."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1383 chars, stdout 4111 chars
+, "member": false, "name": "Python", "tier": "npe", "why": "A programming language, not an architectural pattern."},
+  {"guess": "Quarantine", "member": false, "name": "Quarantine", "tier": "npe", "why": "A security or operational mechanism rather than a standard named architectural pattern."},
+  {"guess": "Queue-Based Load Leveling", "member": true, "name": "Queue-Based Load Leveling", "tier": "race", "why": "A named cloud architectural pattern documented in Microsoft's Cloud Design Patterns."},
+  {"guess": "RAD", "member": false, "name": "RAD", "tier": "npe", "why": "Rapid Application Development is a software development methodology, not an architectural pattern."},
+  {"guess": "RUP", "member": false, "name": "RUP", "tier": "npe", "why": "Rational Unified Process is a software development process framework, not an architectural pattern."},
+  {"guess": "Rate limiting", "member": true, "name": "Rate Limiting", "tier": "leak", "why": "A named resilience and traffic-management pattern in cloud and API architecture catalogues."},
+  {"guess": "Refactoring", "member": false, "name": "Refactoring", "tier": "npe", "why": "A code-improvement practice, not an architectural pattern."},
+  {"guess": "Related fields", "member": false, "name": "Related fields", "tier": "npe", "why": "Not a named architectural pattern."},
+  {"guess": "Retry", "member": true, "name": "Retry", "tier": "leak", "why": "A named resilience architectural pattern documented in cloud design pattern catalogues."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1386 chars, stdout 4352 chars
+ "member": false, "name": "Software design", "why": "Software design is a general discipline, not a named architectural pattern."},
+  {"guess": "Software system", "member": false, "name": "Software system", "why": "Software system is a general term, not an architectural pattern."},
+  {"guess": "SoftwareArchitecturePortal.org", "member": false, "name": "SoftwareArchitecturePortal.org", "why": "SoftwareArchitecturePortal.org is a website, not an architectural pattern."},
+  {"guess": "SoftwareArchitectures.com", "member": false, "name": "SoftwareArchitectures.com", "why": "SoftwareArchitectures.com is a website, not an architectural pattern."},
+  {"guess": "Spiral", "member": false, "name": "Spiral", "why": "The Spiral model is a software development lifecycle process model, not an architectural pattern."},
+  {"guess": "Spiral model", "member": false, "name": "Spiral model", "why": "The Spiral model is a software development lifecycle process model, not an architectural pattern."},
+  {"guess": "SysML", "member": false, "name": "SysML", "why": "SysML is a general-purpose modeling language for systems engineering, not an architectural pattern."},
+  {"guess": "System design", "member": false, "name": "System design", "why": "System design is a general engineering discipline, not a named architectural pattern."},
+  {"guess": "Systems design", "member": false, "name": "Systems design", "why": "Systems design is a general engineering discipline, not a named architectural pattern."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1377 chars, stdout 4449 chars
+: "Waterfall model", "member": false, "name": "Waterfall model", "tier": "heisenbug", "why": "The Waterfall model is a software development process model, not an architectural pattern."},
+  {"guess": "Wayback Machine", "member": false, "name": "Wayback Machine", "tier": "heisenbug", "why": "The Wayback Machine is a web archive service, not an architectural pattern."},
+  {"guess": "XP", "member": false, "name": "XP", "tier": "heisenbug", "why": "Extreme Programming is an agile development methodology, not an architectural pattern."},
+  {"guess": "Yale LUX", "member": false, "name": "Yale LUX", "tier": "heisenbug", "why": "Yale LUX is a cultural heritage discovery platform, not an architectural pattern."},
+  {"guess": "abstraction", "member": false, "name": "abstraction", "tier": "heisenbug", "why": "Abstraction is a fundamental design principle, not a named architectural pattern."},
+  {"guess": "agile software development", "member": false, "name": "agile software development", "tier": "heisenbug", "why": "Agile is a software development methodology, not an architectural pattern."},
+  {"guess": "arXiv", "member": false, "name": "arXiv", "tier": "heisenbug", "why": "arXiv is a research preprint repository, not an architectural pattern."},
+  {"guess": "architectural characteristics", "member": false, "name": "architectural characteristics", "tier": "heisenbug", "why": "Architectural characteristics are system quality attributes rather than a named architectural pattern."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1577 chars, stdout 5093 chars
+hods are mathematical specification and verification techniques, not an architectural pattern."},
+  {"guess": "ilities", "member": false, "name": "ilities", "tier": "off-by-one", "why": "Ilities refers to non-functional quality attributes like reliability and scalability, not an architectural pattern."},
+  {"guess": "memory", "member": false, "name": "memory", "tier": "off-by-one", "why": "Memory is a hardware or storage resource, not an architectural pattern."},
+  {"guess": "mergers and acquisitions", "member": false, "name": "mergers and acquisitions", "tier": "off-by-one", "why": "Mergers and acquisitions are corporate transactions, not a software architectural pattern."},
+  {"guess": "microservices google group", "member": false, "name": "microservices google group", "tier": "off-by-one", "why": "A Google Group is a mailing list/forum, not an architectural pattern."},
+  {"guess": "non functional requirements", "member": false, "name": "non functional requirements", "tier": "off-by-one", "why": "Non-functional requirements are system quality constraints, not an architectural pattern."},
+  {"guess": "non-functional requirements", "member": false, "name": "non-functional requirements", "tier": "off-by-one", "why": "Non-functional requirements are system quality constraints, not an architectural pattern."},
+  {"guess": "pattern", "member": false, "name": "pattern", "tier": "off-by-one", "why": "Pattern is a generic term rather than a specific named architectural pattern."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1393 chars, stdout 3344 chars
+dy, not an architectural pattern."},
+  {"guess": "software system", "member": false, "name": "software system", "tier": "off-by-one", "why": "A software system is the artifact being built, not an architectural pattern."},
+  {"guess": "solution space", "member": false, "name": "solution space", "tier": "off-by-one", "why": "In domain-driven design, the solution space is where implementation models live, not a named architectural pattern."},
+  {"guess": "systems", "member": false, "name": "systems", "tier": "off-by-one", "why": "Systems is a generic plural noun, not a named architectural pattern."},
+  {"guess": "the design of the software", "member": false, "name": "the design of the software", "tier": "off-by-one", "why": "This is a generic descriptive phrase rather than a named architectural pattern."},
+  {"guess": "the original", "member": false, "name": "the original", "tier": "off-by-one", "why": "This is a generic phrase and not a named architectural pattern."},
+  {"guess": "this form", "member": false, "name": "this form", "tier": "off-by-one", "why": "This is a generic text fragment rather than an architectural pattern."},
+  {"guess": "training workshops", "member": false, "name": "training workshops", "tier": "off-by-one", "why": "Training workshops are educational events, not an architectural pattern."},
+  {"guess": "two hour", "member": false, "name": "two hour", "tier": "off-by-one", "why": "This is a time duration fragment rather than an architectural pattern."}
+]
+
+

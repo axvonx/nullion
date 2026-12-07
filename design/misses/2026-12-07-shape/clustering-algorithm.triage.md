@@ -1,0 +1,391 @@
+# Missed-guess triage: clustering-algorithm.md (2026-12-07)
+
+## clustering-algorithm · Name a clustering algorithm
+
+- 2.3. Clustering (×1): not an answer: A documentation section heading, not a named clustering algorithm.
+- 2.3.10. BIRCH (×1): the model's name 'BIRCH' is already in the bank: BIRCH (Balanced Iterative Reducing and Clustering using Hierarchies) is a hierarchical clustering algorithm.
+- 2.3.2. K-means (×1): the model's name 'K-means' is already in the bank: K-means is a foundational centroid-based clustering algorithm.
+- 2.3.7. DBSCAN (×1): the model's name 'DBSCAN' is already in the bank: DBSCAN is a widely used density-based clustering algorithm.
+- 2.3.8. HDBSCAN (×1): the model's name 'HDBSCAN' is already in the bank: HDBSCAN is a hierarchical density-based clustering algorithm.
+- 2.3.9. OPTICS (×1): the model's name 'OPTICS' is already in the bank: OPTICS is a density-based clustering algorithm closely related to DBSCAN.
+- 5. Inspection (×1): not an answer: A documentation section heading, not a clustering algorithm.
+- 7. Callbacks (×1): not an answer: A documentation section heading, not a clustering algorithm.
+- A Comprehensive Survey of Clustering Algorithms (×1): not an answer: The title of a survey paper, not a clustering algorithm.
+- AGPLv3 License (×1): not an answer: A free software license, not a clustering algorithm.
+- AI Act (×1): not an answer: European Union regulation on artificial intelligence, not a clustering algorithm.
+- AI boom (×1): not an answer: An industry and technological trend, not a clustering algorithm.
+- AI slop (×1): not an answer: A colloquial term for low-quality AI-generated content, not a clustering algorithm.
+- About (×1): not an answer: A generic webpage navigation label, not a clustering algorithm.
+- About us (×1): not an answer: A generic webpage navigation label, not a clustering algorithm.
+- Abstract (×1): not an answer: A paper section heading, not a clustering algorithm.
+- Accelerators (×1): not an answer: A hardware or computing concept, not a clustering algorithm.
+- Accessibility (×1): not an answer: A software design and usability topic, not a clustering algorithm.
+- Advantages and disadvantages (×1): not an answer: A generic section heading, not a clustering algorithm.
+- Agentic (×1): not an answer: An adjective describing autonomous AI systems, not a clustering algorithm.
+- Agrawal et al (×1): not an answer: An author citation, not a named clustering algorithm.
+- AlexNet (×1): not an answer: A convolutional neural network architecture for image classification, not a clustering algorithm.
+- Algorithms (×1): not an answer: A generic category name, not a specific clustering algorithm.
+- Aljalbout et al (×1): not an answer: An author citation, not a named clustering algorithm.
+- All products (×1): not an answer: A generic webpage navigation label, not a clustering algorithm.
+- All terms (×1): not an answer: A generic phrase, not a named clustering algorithm.
+- Alom and Taha (×1): not an answer: Author names rather than a named clustering algorithm.
+- AlphaGo (×1): not an answer: A Go-playing AI system, not a clustering algorithm.
+- Anderson–Darling (×1): not an answer: A statistical goodness-of-fit test, not a clustering algorithm.
+- Android (×1): not an answer: A mobile operating system, not a clustering algorithm.
+- Animal (×1): not an answer: Not a computing or clustering algorithm.
+- Ankerst et al (×1): not an answer: Author citations (e.g., for OPTICS), not the name of a clustering algorithm.
+- Anthropomorphism (×1): not an answer: A concept of attributing human traits to non-humans, not a clustering algorithm.
+- Arithmetic-Geometric (×1): not an answer: Refers to mathematical means or sequences, not a clustering algorithm.
+- Aurora (×1): not an answer: Not a recognized named clustering algorithm.
+- AutoGPT (×1): not an answer: An autonomous AI agent framework, not a clustering algorithm.
+- AutoML (×1): not an answer: Automated machine learning, a broad field rather than a clustering algorithm.
+- Autoencoders (×1): not an answer: Neural network architectures for representation learning, not a clustering algorithm.
+- Bagging (×1): not an answer: An ensemble meta-algorithm (bootstrap aggregating), not a clustering algorithm.
+- Benchmarking (×1): not an answer: The practice of evaluating performance, not a clustering algorithm.
+- Berkhin (×1): not an answer: An author name, not a named clustering algorithm.
+- Bezdek et al (×1): not an answer: Author citations (e.g., for fuzzy c-means), not a clustering algorithm.
+- Bianchi et al (×1): not an answer: Author citations rather than a named clustering algorithm.
+- Biclustering algorithms (×1): not an answer: A broad class of algorithms rather than a specific named clustering algorithm.
+- Bioinformatics (×1): not an answer: An interdisciplinary scientific field, not a clustering algorithm.
+- Biology (×1): not an answer: A natural science, not a clustering algorithm.
+- Biplot (×1): not an answer: A statistical visualization method, not a clustering algorithm.
+- Birant and Kut (×1): not an answer: Author names (e.g., for ST-DBSCAN), not the name of a clustering algorithm.
+- Blei et al (×1): not an answer: Author citations (e.g., for LDA), not a named clustering algorithm.
+- Blog (×1): not an answer: A web publishing format, not a clustering algorithm.
+- Bluesky (×1): not an answer: Bluesky is a social networking platform, not a clustering algorithm.
+- Bora and Gupta (×1): not an answer: This is an author citation rather than the name of a clustering algorithm.
+- Build Android (×1): not an answer: This is a software development phrase, not a clustering algorithm.
+- CaliŃski (×1): not an answer: Caliński-Harabasz is a cluster validity index rather than a clustering algorithm.
+- Campello et al (×1): not an answer: This is an author citation (associated with HDBSCAN) rather than the algorithm's name.
+- Cao et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- Category (×1): not an answer: Category is a generic term, not a named clustering algorithm.
+- Cattell (×1): not an answer: Cattell is associated with factor analysis and the scree test, not a clustering algorithm.
+- Census (×1): not an answer: Census is not a clustering algorithm.
+- Center (×1): not an answer: Center is a generic term, not a named clustering algorithm.
+- Check your understanding (×1): not an answer: This is instructional boilerplate text, not a clustering algorithm.
+- Chrome (×1): not an answer: Chrome is a web browser, not a clustering algorithm.
+- Climate (×1): not an answer: Climate is not a clustering algorithm.
+- Cluster (×1): not an answer: Cluster is a generic term, not a named clustering algorithm.
+- Clustering (×1): not an answer: Clustering is the general task, not a specific named algorithm.
+- Clusty (×1): not an answer: Clusty was a metasearch engine that grouped results, not a clustering algorithm.
+- Commons (×1): not an answer: Commons is not a clustering algorithm.
+- Community-detection (×1): not an answer: Community detection is a general problem class rather than a single named clustering algorithm.
+- Comparison of 61 Sequenced Escherichia coli Genomes (×1): not an answer: This is the title of a genomics paper, not a clustering algorithm.
+- Connect Blog (×1): not an answer: This is website navigation text, not a clustering algorithm.
+- Contact (×1): not an answer: This is website navigation text, not a clustering algorithm.
+- Copyright (×1): not an answer: Copyright is a legal concept, not a clustering algorithm.
+- Creative Commons Attribution 4.0 License (×1): not an answer: This is a content license, not a clustering algorithm.
+- Cross-correlation (×1): not an answer: Cross-correlation is a similarity measure for signals, not a clustering algorithm.
+- Cubic (×1): not an answer: Cubic is not a named clustering algorithm.
+- DBpedia (×1): not an answer: DBpedia is a structured knowledge base extracted from Wikipedia, not a clustering algorithm.
+- Das and Morris (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- Data Mining (×1): not an answer: Data mining is a broad field of study, not a specific clustering algorithm.
+- Data Types (×1): not an answer: Data types are a programming and data representation concept, not a clustering algorithm.
+- Data sets (×1): not an answer: Data sets are collections of data, not a clustering algorithm.
+- Dataset (×1): not an answer: A dataset is a collection of data, not a clustering algorithm.
+- Delias et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- Dempster et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- Deutsch (×1): not an answer: Deutsch is a language name, not a clustering algorithm.
+- DevOps (×1): not an answer: DevOps is a set of software development and IT operations practices, not a clustering algorithm.
+- Development (×1): not an answer: Development is a generic term, not a clustering algorithm.
+- Dhillon et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- Di Gesú (×1): not an answer: This is a researcher's surname, not a named clustering algorithm.
+- Download PDF (×1): not an answer: Download PDF is a web interface label, not a clustering algorithm.
+- ECML PKDD (×1): not an answer: ECML PKDD is a machine learning and data mining conference, not a clustering algorithm.
+- ELKI Data Mining (×1): not an answer: ELKI is a data mining software framework, not a clustering algorithm itself.
+- ELKI Team (×1): not an answer: ELKI Team refers to the developers of the ELKI framework, not a clustering algorithm.
+- Ecology (×1): not an answer: Ecology is a branch of biology, not a clustering algorithm.
+- English (×1): not an answer: English is a natural language, not a clustering algorithm.
+- Español (×1): not an answer: Español is a natural language, not a clustering algorithm.
+- Ester et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- Examples (×1): not an answer: Examples is a generic word, not a clustering algorithm.
+- External Neighborhoods (×1): not an answer: External Neighborhoods is not a recognized named clustering algorithm.
+- Ezugwu et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- F -test (×1): not an answer: An F-test is a statistical hypothesis test, not a clustering algorithm.
+- Fard et al (×1): not an answer: A generic author citation rather than a named clustering algorithm.
+- Firebase (×1): not an answer: A mobile and web application development platform, not a clustering algorithm.
+- Firefly (×1): not an answer: A metaheuristic optimization algorithm rather than a clustering algorithm.
+- Flickr (×1): not an answer: An image and video hosting service, not a clustering algorithm.
+- Flux (×1): not an answer: Not a standard named clustering algorithm.
+- Forgy (×1): **to the Inbox** as Forgy's algorithm (heisenbug): A classic 1965 iterative partitioning clustering method closely related to k-means.
+- Français (×1): not an answer: The French language name, not a clustering algorithm.
+- Fundamentals (×1): not an answer: A generic term, not a clustering algorithm.
+- Fuzzy (×1): not an answer: Too vague on its own; refers to a broad class of methods like fuzzy c-means rather than a specific named algorithm.
+- G -test (×1): not an answer: A statistical likelihood-ratio test for goodness of fit, not a clustering algorithm.
+- GCP (×1): not an answer: Google Cloud Platform, not a clustering algorithm.
+- Gating (×1): not an answer: A neural network routing or control mechanism, not a clustering algorithm.
+- General (×1): not an answer: A generic word, not a clustering algorithm.
+- Generalized/power (×1): not an answer: Not a named clustering algorithm.
+- Generative AI (×1): not an answer: A broad subfield of artificial intelligence, not a clustering algorithm.
+- Genie (×1): **to the Inbox** as Genie (heisenbug): A hierarchical clustering algorithm (genieclust) that uses a Gini-index-based linkage criterion.
+- Geo Mining in ELKI (×1): not an answer: A documentation or module topic in the ELKI framework, not a named clustering algorithm.
+- Getting Started (×1): not an answer: A generic documentation heading, not a clustering algorithm.
+- Glossary (×1): not an answer: A generic term, not a clustering algorithm.
+- Glossary More (×1): not an answer: Generic navigation text, not a clustering algorithm.
+- Google AI (×1): not an answer: An AI research and product division, not a clustering algorithm.
+- Google AI Forum (×1): not an answer: A developer community forum, not a clustering algorithm.
+- Google Cloud (×1): not an answer: A cloud computing platform, not a clustering algorithm.
+- Google Developer Experts (×1): not an answer: A developer recognition program, not a clustering algorithm.
+- Google Developer Program (×1): not an answer: A developer membership program, not a clustering algorithm.
+- Google Developers Site Policies (×1): not an answer: A website legal policy page, not a clustering algorithm.
+- Google Play (×1): not an answer: An app distribution platform, not a clustering algorithm.
+- Greek (×1): not an answer: A language or nationality, not a clustering algorithm.
+- Guha et al (×1): not an answer: An author citation rather than the name of a clustering algorithm.
+- Guides (×1): not an answer: A generic documentation section, not a clustering algorithm.
+- Haraty et al (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Heatmap (×1): not an answer: A data visualization technique, not a clustering algorithm.
+- Heinz (×1): not an answer: Not a recognized clustering algorithm.
+- Higham et al (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Home (×1): not an answer: A generic navigation label, not a clustering algorithm.
+- How To Do (×1): not an answer: A generic phrase, not a clustering algorithm.
+- Human-in-the-loop (×1): not an answer: A machine learning workflow paradigm, not a clustering algorithm.
+- Image Analysis (×1): not an answer: A field of study or task, not a clustering algorithm.
+- Imagen (×1): not an answer: A text-to-image generative model, not a clustering algorithm.
+- Indonesia (×1): not an answer: A country, not a clustering algorithm.
+- Input Format (×1): not an answer: A data specification term, not a clustering algorithm.
+- Instagram (×1): not an answer: A social media platform, not a clustering algorithm.
+- Italiano (×1): not an answer: The Italian word for the Italian language, not a clustering algorithm.
+- Java API (×1): not an answer: A programming interface, not a clustering algorithm.
+- Johnson (×1): not an answer: Ambiguous surname/graph shortest-path algorithm, not a specific named clustering algorithm.
+- Jose and Babu (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Kappa (×1): not an answer: A statistical measure of inter-rater agreement, not a clustering algorithm.
+- Karim et al (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Karypis et al (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Kling (×1): not an answer: An AI video generation model, not a clustering algorithm.
+- Kolmogorov–Smirnov (×1): not an answer: A non-parametric statistical test for comparing distributions, not a clustering algorithm.
+- Kriging (×1): not an answer: A geostatistical interpolation method, not a clustering algorithm.
+- Kumar et al (×1): not an answer: An ambiguous author citation rather than a named clustering algorithm.
+- Kurasova et al (×1): not an answer: An ambiguous author citation rather than a named clustering algorithm.
+- L A T E xml (×1): not an answer: Garbled text rather than a named clustering algorithm.
+- Landauer et al (×1): not an answer: An ambiguous author citation rather than a named clustering algorithm.
+- Large (×1): not an answer: Not a named clustering algorithm.
+- LeNet (×1): not an answer: A convolutional neural network architecture, not a clustering algorithm.
+- Lehmer (×1): not an answer: Refers to a random number generator or mathematical concept, not a clustering algorithm.
+- Li et al (×1): not an answer: An ambiguous author citation rather than a named clustering algorithm.
+- License (×1): not an answer: Not a clustering algorithm.
+- Likelihood-ratio (×1): not an answer: A statistical hypothesis test, not a clustering algorithm.
+- LinkedIn (×1): not an answer: A social networking platform, not a clustering algorithm.
+- Liquid (×1): not an answer: Not a named clustering algorithm.
+- Lloyd (×1): the model's name "Lloyd's algorithm" is already in the bank: The standard iterative algorithm for k-means clustering and Voronoi partitioning.
+- MacQueen et al (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Mamba (×1): not an answer: A state-space sequence model architecture, not a clustering algorithm.
+- Manage cookies (×1): not an answer: Web interface text, not a clustering algorithm.
+- Manova (×1): not an answer: Multivariate analysis of variance, a statistical test rather than a clustering algorithm.
+- Manual similarity measure (×1): not an answer: A generic phrase rather than a named clustering algorithm.
+- Markovitz et al (×1): not an answer: An ambiguous author citation rather than a named clustering algorithm.
+- Marutho et al (×1): not an answer: An ambiguous author citation rather than a named clustering algorithm.
+- Matrix-optimization algorithms (×1): not an answer: A broad class of optimization methods, not a named clustering algorithm.
+- Mean (×1): not an answer: A summary statistic, not a clustering algorithm.
+- Measuring similarity from embeddings (×1): not an answer: A generic task description rather than a named clustering algorithm.
+- Median (×1): not an answer: Median is a statistical measure rather than a named clustering algorithm.
+- Medium (×1): not an answer: Medium is a generic word and publishing platform, not a clustering algorithm.
+- Method name (×1): not an answer: This is a generic label rather than a named clustering algorithm.
+- Metrics (×1): not an answer: Metrics are evaluation measures, not a clustering algorithm.
+- MiniBatch code (×1): not an answer: This refers to code or documentation rather than a named clustering algorithm.
+- Mode (×1): not an answer: Mode is a statistical measure, not a named clustering algorithm.
+- Mohajer et al (×1): not an answer: This is an author citation rather than the name of a clustering algorithm.
+- Moments (×1): not an answer: Moments are statistical quantities, not a clustering algorithm.
+- MuZero (×1): not an answer: MuZero is a reinforcement learning algorithm, not a clustering algorithm.
+- NP-hard (×1): not an answer: NP-hard is a computational complexity class, not a clustering algorithm.
+- NeurIPS (×1): not an answer: NeurIPS is a machine learning conference, not a clustering algorithm.
+- Neural nets for clustering (×1): not an answer: This describes a broad family of approaches rather than a specific named algorithm.
+- Next Clustering workflow arrow_forward (×1): not an answer: This is UI navigation text rather than a clustering algorithm.
+- Ng and Han (×1): not an answer: This is an author citation (for CLARANS) rather than the algorithm's name.
+- Normal (×1): not an answer: Normal is a generic term or probability distribution, not a clustering algorithm.
+- Oasis (×1): not an answer: Oasis is not a standard named clustering algorithm.
+- Olman et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- OpenCog (×1): not an answer: OpenCog is an artificial general intelligence framework, not a clustering algorithm.
+- Outlier (×1): not an answer: An outlier is an anomalous data point, not a clustering algorithm.
+- Outline (×1): not an answer: Outline is a generic word, not a clustering algorithm.
+- Overview (×1): not an answer: Overview is a generic word, not a clustering algorithm.
+- Pal et al (×1): not an answer: This is an author citation rather than a named clustering algorithm.
+- People (×1): not an answer: People is a generic word, not a clustering algorithm.
+- Pivot (×1): not an answer: Pivot is too generic on its own and not clearly a standalone clustering algorithm name.
+- Plant (×1): not an answer: Plant is a generic word, not a clustering algorithm.
+- Plug-in (×1): not an answer: A software extension concept, not a clustering algorithm.
+- Polski (×1): not an answer: The Polish language name, not a clustering algorithm.
+- Português (×1): not an answer: The Portuguese language name, not a clustering algorithm.
+- Power (×1): not an answer: A general mathematical or statistical term, not a named clustering algorithm.
+- Precomputed Distances (×1): not an answer: An input representation or metric option rather than a clustering algorithm.
+- Previous arrow_back What is clustering? (×1): not an answer: Webpage navigation text rather than a clustering algorithm.
+- Privacy (×1): not an answer: A general concept, not a clustering algorithm.
+- Process (×1): not an answer: A general computing term, not a clustering algorithm.
+- Products (×1): not an answer: A website navigation label, not a clustering algorithm.
+- Publications (×1): not an answer: A website navigation label, not a clustering algorithm.
+- Quasi-experiment (×1): not an answer: An empirical study design, not a clustering algorithm.
+- R-tree (×1): not an answer: A spatial indexing data structure, not a clustering algorithm.
+- Ran et al (×1): not an answer: An academic citation rather than a named clustering algorithm.
+- Range (×1): not an answer: A general mathematical or programming term, not a clustering algorithm.
+- Rao–Blackwellization (×1): not an answer: A variance reduction technique for estimators and MCMC, not a clustering algorithm.
+- Rasmussen (×1): not an answer: A researcher surname rather than a named clustering algorithm.
+- Recraft (×1): not an answer: An AI design tool, not a clustering algorithm.
+- Release History (×1): not an answer: A software documentation section, not a clustering algorithm.
+- Releases (×1): not an answer: A software distribution or navigation label, not a clustering algorithm.
+- Responsible AI (×1): not an answer: An AI governance and ethics framework, not a clustering algorithm.
+- Robust (×1): not an answer: A general statistical adjective, not a named clustering algorithm.
+- Rodriguez et al (×1): not an answer: An academic citation rather than a named clustering algorithm.
+- Sajana et al (×1): not an answer: An academic citation rather than a named clustering algorithm.
+- Savaresi et al (×1): not an answer: An academic citation rather than a named clustering algorithm.
+- Shaham et al (×1): not an answer: An academic citation rather than a named clustering algorithm.
+- Shape (×1): not an answer: Generic word rather than a named clustering algorithm.
+- Sigmoid (×1): not an answer: A mathematical activation function, not a clustering algorithm.
+- Sign (×1): not an answer: A mathematical function or generic word, not a clustering algorithm.
+- Sinaga and Yang (×1): not an answer: Paper authors rather than the name of a clustering algorithm.
+- Sisodia et al (×1): not an answer: Paper authors rather than the name of a clustering algorithm.
+- Small (×1): not an answer: Generic word rather than a clustering algorithm.
+- Soar (×1): not an answer: A cognitive architecture, not a clustering algorithm.
+- Softmax (×1): not an answer: A normalization function used in classification, not a clustering algorithm.
+- Sora (×1): not an answer: An AI video generation model, not a clustering algorithm.
+- Sparse Data (×1): not an answer: A data characteristic rather than a clustering algorithm.
+- Squared Sum (×1): not an answer: A mathematical quantity or objective term, not a clustering algorithm.
+- Stop (×1): not an answer: Generic word rather than a clustering algorithm.
+- Subscribe (×1): not an answer: Generic UI text rather than a clustering algorithm.
+- Summary (×1): not an answer: Generic word rather than a clustering algorithm.
+- Suno (×1): not an answer: An AI music generation tool, not a clustering algorithm.
+- Syakur et al (×1): not an answer: Paper authors rather than the name of a clustering algorithm.
+- Syarif et al (×1): not an answer: Paper authors rather than the name of a clustering algorithm.
+- System Settings (×1): not an answer: An operating system menu, not a clustering algorithm.
+- TensorFlow (×1): not an answer: A machine learning framework, not a clustering algorithm.
+- Terms (×1): not an answer: Generic word rather than a clustering algorithm.
+- Test (×1): not an answer: Generic word rather than a clustering algorithm.
+- Text (×1): not an answer: A data type rather than a clustering algorithm.
+- Tiếng Việt (×1): not an answer: The Vietnamese language name, not a clustering algorithm.
+- Trend (×1): not an answer: Generic word rather than a clustering algorithm.
+- Tutorials (×1): not an answer: Generic word rather than a clustering algorithm.
+- Türkçe (×1): not an answer: The Turkish word for the Turkish language, not a clustering algorithm.
+- U-Net (×1): not an answer: A convolutional neural network architecture for image segmentation, not a clustering algorithm.
+- Udio (×1): not an answer: An AI music generation platform, not a clustering algorithm.
+- Uncertain data clustering (×1): not an answer: A research problem area rather than a specific named clustering algorithm.
+- User Guide (×1): not an answer: A generic documentation label, not a clustering algorithm.
+- Using Indexes (×1): not an answer: A generic database documentation phrase, not a clustering algorithm.
+- Veo (×1): not an answer: A generative video model, not a clustering algorithm.
+- View all (×1): not an answer: A generic UI navigation label, not a clustering algorithm.
+- Vision (×1): not an answer: A generic term, not a named clustering algorithm.
+- Wagstaff et al (×1): not an answer: An author citation rather than the name of a clustering algorithm.
+- Wald (×1): not an answer: Not a named clustering algorithm (unlike Ward's method).
+- Wang et al (×1): not an answer: A generic author citation, not a named clustering algorithm.
+- WaveNet (×1): not an answer: A deep generative model for raw audio, not a clustering algorithm.
+- Wavelet (×1): not an answer: A mathematical transform/function, not a clustering algorithm.
+- Weak AI (×1): not an answer: An AI capability classification, not a clustering algorithm.
+- What is k-means clustering? (×1): not an answer: A question or article title rather than a named algorithm.
+- Whisper (×1): not an answer: An automatic speech recognition model, not a clustering algorithm.
+- Why HTML? (×1): not an answer: A question or article title, not a clustering algorithm.
+- Wikipedia page (×1): not an answer: A generic web reference, not a clustering algorithm.
+- X (×1): not an answer: A single letter or platform name, not a named clustering algorithm.
+- Xu and Tian (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Xu and Wunsch (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Yan and Ye (×1): not an answer: An author citation rather than a named clustering algorithm.
+- Yang et al (×1): not an answer: A generic author citation, not a named clustering algorithm.
+- Yin et al (×1): not an answer: A generic author citation, not a named clustering algorithm.
+- You et al (×1): not an answer: This is an academic citation rather than a clustering algorithm.
+- YouTube (×1): not an answer: YouTube is a video-sharing platform, not a clustering algorithm.
+- Yu et al (×1): not an answer: This is an academic citation rather than a clustering algorithm.
+- Z -test (×1): not an answer: A Z-test is a statistical hypothesis test, not a clustering algorithm.
+- Zhang and Chen (×1): not an answer: This is an academic citation rather than a clustering algorithm.
+- Zhang et al (×1): not an answer: This is an academic citation rather than a clustering algorithm.
+- Zhao and Zhang (×1): not an answer: This is an academic citation rather than a clustering algorithm.
+- Zhou et al (×1): not an answer: This is an academic citation rather than a clustering algorithm.
+- aaryani@swin.edu.au (×1): not an answer: This is an email address, not a clustering algorithm.
+- aastudillocontreras@swin.edu.au (×1): not an answer: This is an email address, not a clustering algorithm.
+- adjusted_mutual_info_score (×1): not an answer: This is a clustering evaluation metric in scikit-learn, not a clustering algorithm.
+- adjusted_rand_score (×1): not an answer: This is a clustering evaluation metric in scikit-learn, not a clustering algorithm.
+- aishwarya.nambissan96@gmail.com (×1): not an answer: This is an email address, not a clustering algorithm.
+- another chapter of the documentation (×1): not an answer: This is a documentation phrase, not a clustering algorithm.
+- arXiv:arXiv:2008.05171 (×1): not an answer: This is an arXiv paper identifier, not a clustering algorithm.
+- assign_labels="kmeans (×1): not an answer: This is a code parameter fragment rather than a named clustering algorithm.
+- centroid (×1): not an answer: A centroid is the geometric center of a cluster, not a clustering algorithm.
+- cluster analysis (×1): not an answer: Cluster analysis is the general task or field, not a specific clustering algorithm.
+- coin (×1): not an answer: Coin is not a clustering algorithm.
+- completeness_score (×1): not an answer: This is a clustering evaluation metric in scikit-learn, not a clustering algorithm.
+- confusion matrix (×1): not an answer: A confusion matrix is a classification evaluation table, not a clustering algorithm.
+- developer contributions (×1): not an answer: This is a documentation phrase, not a clustering algorithm.
+- doi:10.1038/srep30750 (×1): not an answer: This is a DOI identifier, not a clustering algorithm.
+- doi:10.1145/1553374.1553511 (×1): not an answer: This is a DOI identifier, not a clustering algorithm.
+- doi:10.1162/153244303321897735 (×1): not an answer: This is a DOI identifier, not a clustering algorithm.
+- eBay (×1): not an answer: An e-commerce company, not a clustering algorithm.
+- elki-project (×1): not an answer: A data mining software framework (ELKI), not a clustering algorithm.
+- financially supported (×1): not an answer: An English phrase, not a clustering algorithm.
+- homogeneity_completeness_v_measure (×1): not an answer: A scikit-learn clustering evaluation metric, not a clustering algorithm.
+- homogeneity_score (×1): not an answer: A scikit-learn clustering evaluation metric, not a clustering algorithm.
+- https://code.google.com/archive/p/jbirch (×1): not an answer: A URL to a software archive, not a named clustering algorithm.
+- https://doi.org/10.1.1.121.9220 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1002/9780470316801.ch2 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/3-540-28349-8_2 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/978-1-4614-3223-4_4 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/978-3-319-09156-3_49 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/978-3-319-21903-5_8 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/978-3-642-30507-8_13 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/978-981-99-1533-0_5 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/s12652-019-01541-6 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1007/s40745-015-0040-1 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/S0306-4379 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.asoc.2017.08.032 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.cam.2006.04.026 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.cose.2020.101739 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.datak.2006.01.013 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.engappai.2022.104743 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.is.2021.101804 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.knosys.2015.04.012 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.patrec.2011.06.008 (×1): not an answer: A DOI URL, not a named clustering algorithm.
+- https://doi.org/10.1016/j.patrec.2020.07.028 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1016/j.procs.2015.06.090 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1080/03610927408827101 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1088/1674-4527/ad0c28 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1093/bib/bbz170 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1101/2020.12.04.412247 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/ACCESS.2020.2988796 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/DSAA49011.2020.00096 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/ICCECE.2017.8526232 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/ICTAI.2014.115 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/INFOCOM.2017.8056956 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/ISEMANTIC.2018.8549751 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/NAECON.2017.8268746 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/TCBB.2007.70272 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/TCYB.2015.2477416 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/TIT.1982.1056489 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/TKDE.2002.1033770 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1109/TNN.2005.845141 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1111/j.1541-0420.2007.00784.x (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1145/233269.233324 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1155/2015/6157 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.1371/journal.pone.0210236 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.14569/IJACSA.2019.0100124 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.17485/ijst/2016/v9i3/75971 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.3390/app112311202 (×1): not an answer: A DOI URL to a paper, not the name of a clustering algorithm.
+- https://doi.org/10.3390/e23060759 (×1): not an answer: A DOI URL, not a clustering algorithm.
+- https://doi.org/10.48550/arXiv.1801.01587 (×1): not an answer: A DOI URL, not a clustering algorithm.
+- https://doi.org/10.48550/arXiv.2206.07579 (×1): not an answer: A DOI URL, not a clustering algorithm.
+- https://doi.org/10.48550/arXiv.2305.09564 (×1): not an answer: A DOI URL, not a clustering algorithm.
+- https://doi.org/10.5121/ijcsit.2018.10203 (×1): not an answer: A DOI URL, not a clustering algorithm.
+- https://en.wikipedia.org/wiki/Elbow_method_ (×1): not an answer: A Wikipedia URL for a heuristic to choose the number of clusters, not a clustering algorithm.
+- https://en.wikipedia.org/wiki/Silhouette_ (×1): not an answer: A Wikipedia URL for a clustering evaluation metric, not a clustering algorithm.
+- huiyin@swin.edu.au (×1): not an answer: An email address, not a clustering algorithm.
+- k -NN (×1): not an answer: k-nearest neighbors is a supervised classification and regression algorithm, not a clustering algorithm.
+- k-means algorithm (×1): the model's name 'k-means' is already in the bank: The canonical centroid-based partitioning clustering algorithm.
+- major funders (×1): not an answer: A generic phrase, not a clustering algorithm.
+- member institutions (×1): not an answer: A generic phrase, not a clustering algorithm.
+- multi-dimensional (×1): not an answer: A general adjective, not a clustering algorithm.
+- mutual_info_score (×1): not an answer: A scikit-learn clustering evaluation metric, not a clustering algorithm.
+- normalized cuts (×1): **to the Inbox** as Normalized cuts (race): A graph-based spectral clustering algorithm introduced by Shi and Malik (2000).
+- normalized_mutual_info_score (×1): not an answer: A scikit-learn clustering evaluation metric, not a clustering algorithm.
+- pyamg (×1): not an answer: A Python library for algebraic multigrid solvers, not a clustering algorithm.
+- scikit-learn-contrib/hdbscan (×1): not an answer: A GitHub repository path rather than the clustering algorithm itself.
+- shengyuan.cao@anu.edu.au (×1): not an answer: An email address, not a clustering algorithm.
+- sklearn.cluster.kmeans_plusplus (×1): not an answer: A scikit-learn function for k-means++ centroid initialization, not a clustering algorithm.
+- sklearn.feature_extraction (×1): not an answer: A scikit-learn module for feature extraction, not a clustering algorithm.
+- sklearn.feature_extraction.image.grid_to_graph (×1): not an answer: A scikit-learn utility for building an image connectivity graph, not a clustering algorithm.
+- sklearn.metrics.calinski_harabasz_score (×1): not an answer: A scikit-learn clustering evaluation metric, not a clustering algorithm.
+- sklearn.metrics.cluster.contingency_matrix (×1): not an answer: A scikit-learn clustering evaluation utility, not a clustering algorithm.
+- sklearn.metrics.cluster.pair_confusion_matrix (×1): not an answer: A scikit-learn clustering evaluation utility, not a clustering algorithm.
+- sklearn.metrics.davies_bouldin_score (×1): not an answer: It is a clustering evaluation metric in scikit-learn, not a clustering algorithm.
+- sklearn.metrics.fowlkes_mallows_score (×1): not an answer: It is a clustering evaluation metric in scikit-learn, not a clustering algorithm.
+- sklearn.metrics.pairwise (×1): not an answer: It is a scikit-learn module for pairwise distances and kernels, not a clustering algorithm.
+- sklearn.metrics.silhouette_score (×1): not an answer: It is a clustering evaluation metric in scikit-learn, not a clustering algorithm.
+- sklearn.neighbors.NearestNeighbors.radius_neighbors_graph (×1): not an answer: It is a scikit-learn method for computing a radius-based neighbor graph, not a clustering algorithm.
+- sklearn.neighbors.kneighbors_graph (×1): not an answer: It is a scikit-learn function for computing a k-nearest neighbors graph, not a clustering algorithm.
+- spetrie@swin.edu.au (×1): not an answer: It is an email address, not a clustering algorithm.
+- t-SNE (×1): not an answer: t-SNE is a dimensionality reduction and visualization algorithm, not a clustering algorithm.
+- the following issues (×1): not an answer: It is a prose fragment, not a clustering algorithm.
+- this example (×1): not an answer: It is a prose fragment, not a clustering algorithm.
+- try OPTICSXi (×1): not an answer: It is a prose instruction fragment rather than a clean algorithm name.
+- view the build logs (×1): not an answer: It is a UI link text fragment, not a clustering algorithm.

@@ -1,0 +1,122 @@
+[
+ {
+  "name": "BIT",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PLX",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SRE",
+  "aliases": [
+   "LSE"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TAX",
+  "aliases": [
+   "transfer a to x"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BNE",
+  "aliases": [
+   "branch if not equal"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CLC",
+  "aliases": [
+   "clear carry"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CLV",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "RRA",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BCS",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "logical and"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "INY",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "LDA",
+  "aliases": [
+   "load accumulator"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "SEI",
+  "aliases": [
+   "set interrupt disable"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "SED",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "EOR",
+  "aliases": [
+   "exclusive or"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BEQ",
+  "aliases": [
+   "branch if equal"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "WAI",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "LSR",
+  "aliases": [
+   "logical shift right"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "CPX",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "DEX",
+  "aliases": [],
+  "tier": "Off-by-one"
+ }
+]

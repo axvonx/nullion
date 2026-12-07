@@ -155,3 +155,28 @@ Bit Flip:
 | links | done | 22 |
 | precision | done | 20 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Escargot, Jsish, MicroQuickJS, Besen, Porffor.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/javascript-engine.md: 14.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/javascript-engine.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:30 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): 42tiny-js, Js2Py, Reeva, YavaShark, starlight, iv, Higgs, Flathead.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/javascript-engine.md: 7.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -2,22 +2,26 @@
  {
   "url": "https://www.cs.kent.ac.uk/people/staff/rej/gcbook/toc.html",
   "ok": true,
-  "head": 16,
-  "head_total": 47,
-  "bank": 11,
-  "bank_total": 48,
+  "head": 14,
+  "head_total": 45,
+  "bank": 9,
+  "bank_total": 44,
   "items": 1,
   "new": [],
+  "new_total": 0,
+  "shape_dropped": [
+   "Richard Jones"
+  ],
   "why": "Richard Jones's 'Garbage Collection' book table of contents, listing named collectors such as copying, generational, treadmill, conservative, and distributed co",
   "candidate": false
  },
  {
   "url": "https://iecc.com/gclist/GC-algorithms.html",
   "ok": true,
-  "head": 10,
-  "head_total": 47,
-  "bank": 8,
-  "bank_total": 48,
+  "head": 9,
+  "head_total": 45,
+  "bank": 7,
+  "bank_total": 44,
   "items": 25,
   "new": [
    "Basic Algorithms",
@@ -37,6 +41,15 @@
    "Language interfaces",
    "Difficult topics"
   ],
+  "new_total": 16,
+  "shape_dropped": [
+   "Jargon",
+   "Copying",
+   "ftp://parcftp.xerox.com/pub/gc/complexity.html",
+   "Lazy Freeing",
+   "Mark-and-don't-sweep",
+   "Silly stuff"
+  ],
   "why": "GC FAQ 'algorithms' page, a maintained GC reference that defines and lists collector families and terms",
   "candidate": false
  },
@@ -44,14 +57,18 @@
   "url": "https://docs.oracle.com/en/java/javase/25/gctuning/available-collectors.html",
   "ok": true,
   "head": 9,
-  "head_total": 47,
+  "head_total": 45,
   "bank": 5,
-  "bank_total": 48,
+  "bank_total": 44,
   "items": 7,
   "new": [
    "The Z Garbage Collector",
    "Selecting a Collector",
    "Previous"
+  ],
+  "new_total": 3,
+  "shape_dropped": [
+   "Next"
   ],
   "why": "Oracle HotSpot GC tuning guide 'Available Collectors' for JDK 25, listing the JVM's collectors (Serial, Parallel, G1, ZGC, Shenandoah, Epsilon)",
   "candidate": false
@@ -60,11 +77,13 @@
   "url": "https://www.cs.tufts.edu/~nr/cs257/archive/paul-wilson/bigsurv.pdf",
   "ok": true,
   "head": 5,
-  "head_total": 47,
+  "head_total": 45,
   "bank": 3,
-  "bank_total": 48,
+  "bank_total": 44,
   "items": 0,
   "new": [],
+  "new_total": 0,
+  "shape_dropped": [],
   "why": "Paul Wilson's 'Uniprocessor Garbage Collection Techniques' survey, enumerating reference counting, mark-sweep, mark-compact, copying, treadmill, and incremental",
   "candidate": false
  },

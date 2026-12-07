@@ -1,6 +1,7 @@
 {
  "LL parser": "LL parser top-down parsing algorithm",
  "recursive descent parser": "recursive descent parser top-down parsing",
+ "LR": "LR parsing bottom-up algorithm",
  "Pratt parsing": "Pratt parsing top-down operator precedence",
  "LR parser": "LR parser bottom-up parsing algorithm",
  "PEG parsing": "parsing expression grammar PEG parsing",
@@ -14,8 +15,14 @@
  "LR(k) parsing": "LR(k) parsing algorithm",
  "shunting yard algorithm": "shunting yard algorithm Dijkstra expression parsing",
  "predictive parsing": "predictive parsing LL(1) top-down parser compiler",
+ "Predictive parser": "predictive parser LL(1) top-down parsing",
+ "Simple precedence parser": "simple precedence parsing Wirth Weber algorithm",
  "Marpa": "Marpa parsing algorithm Earley Leo",
  "Earley parser": "Earley parser parsing algorithm",
+ "Bounded-context parser": "bounded context parsing Floyd grammar algorithm",
+ "Canonical LR(1) parser": "canonical LR(1) parsing Knuth algorithm",
+ "GLL": "GLL parsing generalized LL algorithm",
+ "ALL(*)": "ALL(*) adaptive LL(*) parsing algorithm ANTLR",
  "tail recursive parser": "tail recursive parser parsing technique",
  "Pika parsing": "Pika parsing algorithm dynamic programming",
  "Unger's parsing method": "Unger's parsing method context-free parsing",
@@ -38,5 +45,6 @@
  "IELR(1) parsing": "IELR(1) parsing algorithm LALR",
  "packrat parser": "packrat parsing memoization algorithm",
  "GLL parser": "GLL generalized LL parsing algorithm",
+ "Left-corner chart parser": "left corner chart parsing algorithm",
  "parsing with derivatives": "parsing with derivatives Brzozowski context-free"
 }

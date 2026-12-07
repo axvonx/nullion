@@ -1,0 +1,1255 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## video-game-console-1990s · Name a video game console from the 1990s
+- 10-bit PWM · ×1
+- 16‑bit PCM sampling · ×1
+- 16‑bit audio and 44.1 kHz sampling rate on all channels · ×1
+- 2-channel stereo streaming CD-DA · ×1
+- 2A03 · ×1
+- 2D · ×1
+- 2× Hitachi SH-2 · ×1
+- 2× Hitachi SH-2 7604 · ×1
+- 32X · ×1
+- 32X add-on · ×1
+- 3D · ×1
+- 3D capable · ×1
+- 3D computer graphics · ×1
+- 3D controller · ×1
+- 3D polygon · ×1
+- 3D polygon graphics · ×1
+- 3D polygon graphics with texture mapping · ×1
+- 4X · ×1
+- 64DD · ×1
+- A built-in DAC for each channel · ×1
+- A$ · ×1
+- AAA · ×1
+- ADPCM · ×1
+- AM · ×1
+- AMD · ×1
+- AMD Ryzen · ×1
+- APF · ×1
+- APF Imagination Machine · ×1
+- ARM architecture · ×1
+- ARM11 · ×1
+- ARM60 · ×1
+- ASIC · ×1
+- AU · ×1
+- Accessories · ×1
+- Action · ×1
+- Action Max · ×1
+- Action Soulslike · ×1
+- Activision · ×1
+- Advanced Pico Beena · ×1
+- Adventure · ×1
+- Adventure Vision · ×1
+- Advergame · ×1
+- Africa · ×1
+- Alien vs Predator · ×1
+- Americas · ×1
+- Amico · ×1
+- Amiga · ×1
+- Amlogic · ×1
+- Amstrad · ×1
+- Analog Joystick · ×1
+- Analog controllers · ×1
+- Analogue · ×1
+- Analogue Pocket · ×1
+- Anbernic · ×1
+- Android · ×1
+- Android -based [ 72 ] · ×1
+- Apple · ×1
+- Apple Bandai Pippin · ×1
+- Apple IIGS · ×1
+- Apple Inc · ×1
+- Arcade · ×1
+- Arcade Card · ×1
+- Arcade Duo Card · ×1
+- Arcade Golden age · ×1
+- Arcade Pro Card · ×1
+- Arcade Stick · ×1
+- Arcade video games · ×1
+- Arcadia · ×1
+- Arcadia 2001 · ×1
+- Arcadia 2001 and its variants and clones · ×1
+- Arduboy · ×1
+- Arena · ×1
+- Art · ×1
+- ArtePiazza · ×1
+- Artillery · ×1
+- Asia · ×1
+- Astrocade · ×1
+- Asus · ×1
+- Asus ROG Ally · ×1
+- Atari · ×1
+- Atari 2600 · ×1
+- Atari 2600 / Video Computer System · ×1
+- Atari 2700 · ×1
+- Atari 5200 · ×1
+- Atari 7800 · ×1
+- Atari Corporation · ×1
+- Atari Inc · ×1
+- Atari Jaguar CD · ×1
+- Atari Lynx · ×1
+- Atari Panther · ×1
+- Atari SALLY · ×1
+- Atari ST · ×1
+- Atari VCS · ×1
+- Atari XEGS · ×1
+- Audio · ×1
+- Audiosonic · ×1
+- Australia · ×1
+- Auto battler · ×1
+- Ayaneo · ×1
+- Ayaneo 2 · ×1
+- Ayn Odin · ×1
+- BBC · ×1
+- Background · ×1
+- Backgrounds with pseudo-3D scaling and rotation · ×1
+- Backward compatibility · ×1
+- Bally Astrocade · ×1
+- Bandai · ×1
+- Bandai Super Vision 8000 · ×1
+- Bangladesh · ×1
+- Banjo-Kazooie · ×1
+- Barcode Battler · ×1
+- Battery life · ×1
+- Battle royale · ×1
+- Beat 'em up · ×1
+- Beat 'em up Hack and slash · ×1
+- Belgium · ×1
+- Best-selling game · ×1
+- Best-selling games · ×1
+- Big-endian · ×1
+- Bishōjo · ×1
+- Bit Corporation · ×1
+- Block breaker · ×1
+- Bluetooth · ×1
+- Bonk · ×1
+- Bonk's Adventure · ×1
+- Brazil · ×1
+- Bridge Companion · ×1
+- Broadway · ×1
+- Browser · ×1
+- Bullet hell · ×1
+- Business · ×1
+- By console generation · ×1
+- By decade · ×1
+- By platform · ×1
+- CD · ×1
+- CD BackUp Ram Carts · ×1
+- CD add-on · ×1
+- CD-DA · ×1
+- CD-ROM · ×1
+- CD-ROM drive · ×1
+- CD-ROMs · ×1
+- CD-i Intelligent Discman IVO Released in 1991 · ×1
+- CDTV · ×1
+- CDs · ×1
+- CISC · ×1
+- CMS · ×1
+- CP System II · ×1
+- CPS Changer · ×1
+- CPU · ×1
+- CT510 · ×1
+- Caanoo · ×1
+- Canada · ×1
+- Capcom · ×1
+- Capcom CPS Changer · ×1
+- Capcom Cx4 · ×1
+- Capcom Power System Changer · ×1
+- Cartridge · ×1
+- Casio · ×1
+- Cassette Vision · ×1
+- Castlevania · ×1
+- Casual · ×1
+- Casual Hypercasual · ×1
+- Category · ×1
+- Chameleon · ×1
+- Champion 2711 · ×1
+- Channel F · ×1
+- China · ×1
+- Christian · ×1
+- Christmas shopping season · ×1
+- Chrono Trigger · ×1
+- Chronology of video games · ×1
+- City-building · ×1
+- Clamshell design · ×1
+- ClickStart · ×1
+- Climate change · ×1
+- Clone · ×1
+- Cloud · ×1
+- Co-op · ×1
+- Coleco · ×1
+- Coleco Telstar Arcade · ×1
+- ColecoVision · ×1
+- Colombia · ×1
+- Color · ×1
+- Color depth · ×1
+- Color depth up to 16,777,216 colors · ×1
+- Color palette · ×1
+- Colors · ×1
+- Colors on screen · ×1
+- Combat · ×1
+- Comedy · ×1
+- Commodore · ×1
+- Commodore CDTV Released in 1991 · ×1
+- Compact Vision TV Boy · ×1
+- Comparison of handheld game consoles · ×1
+- Compilation of Final Fantasy VII · ×1
+- Connor Electronics · ×1
+- Console · ×1
+- Console Crash of 1983 · ×1
+- Console war · ×1
+- Consoles · ×1
+- Control-Vision · ×1
+- Controller Pak · ×1
+- Core Design · ×1
+- Cozy · ×1
+- Crash · ×1
+- Crash Bandicoot · ×1
+- Crash of 1983 · ×1
+- CreatiVision · ×1
+- Creative · ×1
+- Cybiko · ×1
+- Cybiko Xtreme · ×1
+- Czech Republic · ×1
+- DAC · ×1
+- DACs · ×1
+- DISCover · ×1
+- DRAM · ×1
+- DSP · ×1
+- DSi · ×1
+- DVD player · ×1
+- DVDs · ×1
+- Daewoo Electronics · ×1
+- Dance pad · ×1
+- Data card · ×1
+- Dating · ×1
+- Deck-building · ×1
+- Deck-building Roguelike deck-building · ×1
+- Dedicated console · ×1
+- Dedicated video game consoles · ×1
+- Design · ×1
+- Design Master Senshi · ×1
+- Developer · ×1
+- Didj · ×1
+- Digi Casse · ×1
+- Digital Pictures · ×1
+- Digital collectible card · ×1
+- Digital tabletop · ×1
+- Dingoo · ×1
+- Dingoo A320 · ×1
+- DirectLink · ×1
+- Discontinued · ×1
+- Display · ×1
+- Display resolutions · ×1
+- Display resolutions from 480i / 480p to 576i · ×1
+- Dolby Surround · ×1
+- Donkey Kong Country · ×1
+- Doom · ×1
+- Doujin soft · ×1
+- Dragon Warrior VII · ×1
+- Dual 8-bit DACs · ×1
+- Dual Analog Controller · ×1
+- DualShock · ×1
+- Dungeon crawl · ×1
+- Duron · ×1
+- EA Sports · ×1
+- EU · ×1
+- EVO Smart Console · ×1
+- Early history · ×1
+- Early history of video games · ×1
+- Early mainframe games · ×1
+- Early units · ×1
+- Early units List · ×1
+- Educational · ×1
+- Eidos Interactive · ×1
+- Eighth · ×1
+- Electronic Arts · ×1
+- Emergent · ×1
+- Emerson Radio · ×1
+- Emotion Engine · ×1
+- Emulator · ×1
+- Emulator Game Services History List Manufacturer · ×1
+- Endless runner · ×1
+- Enhancement chips · ×1
+- Enix · ×1
+- Entertainment Software Rating Board · ×1
+- Entex · ×1
+- Entex Adventure Vision · ×1
+- Entex Select-A-Game · ×1
+- Epic Games Store · ×1
+- Epoch · ×1
+- Eroge · ×1
+- Escape room · ×1
+- Espresso · ×1
+- Europe · ×1
+- Evercade · ×1
+- Evercade VS · ×1
+- Expansion Pak · ×1
+- Extended Play Productions · ×1
+- Extraction · ×1
+- F-Zero · ×1
+- FIFA International Soccer · ×1
+- FIFO · ×1
+- FM synthesis · ×1
+- FM synthesis on all 32 SCSP channels · ×1
+- FMV · ×1
+- FPM DRAM · ×1
+- FPS · ×1
+- FZ-EM256 save memory backup unit · ×1
+- Fairchild · ×1
+- Fairchild Channel F · ×1
+- Fairchild F8 · ×1
+- Falling-sand · ×1
+- Famicom Titler · ×1
+- Family Computer · ×1
+- Family Computer Disk System · ×1
+- Family Computer Disk System [ c ] · ×1
+- Family Computer/Nintendo Entertainment System · ×1
+- Fan game · ×1
+- Farm life · ×1
+- Fifth · ×1
+- Fifth generation · ×1
+- Fifth generation → · ×1
+- Fighting · ×1
+- Fighting Platform fighter · ×1
+- Final Fantasy · ×1
+- Final Fantasy IV · ×1
+- Final Fantasy VI · ×1
+- Final Fantasy VII · ×1
+- Finland · ×1
+- First · ×1
+- Fishing · ×1
+- Fishing reel controllers · ×1
+- Fitness · ×1
+- Five wave channels · ×1
+- Flashback · ×1
+- Flat-shaded · ×1
+- Flat-shaded 3D polygon graphics · ×1
+- Flight · ×1
+- Flight Combat · ×1
+- Focus groups · ×1
+- Form factor · ×1
+- Four square wave channels · ×1
+- Fourth · ×1
+- Fourth generation · ×1
+- France · ×1
+- Friendslop · ×1
+- Fujitsu · ×1
+- Full motion video · ×1
+- Functionality · ×1
+- Funtech · ×1
+- GBA competitor · ×1
+- GBP · ×1
+- GCW Zero · ×1
+- GFLOPS · ×1
+- GHz · ×1
+- GP2X Wiz · ×1
+- GPD Win 2 · ×1
+- GPD Win 3 · ×1
+- GPD Win Max · ×1
+- GPU · ×1
+- GTA clone · ×1
+- Gacha · ×1
+- Gakken · ×1
+- Gakken Compact Vision TV Boy · ×1
+- Gamate Released in 1991 [ 104 ] · ×1
+- Game · ×1
+- Game Boy · ×1
+- Game Boy Advance · ×1
+- Game Boy Advance SP · ×1
+- Game Boy Color Game Pak · ×1
+- Game Boy Game Pak · ×1
+- Game Boy Light · ×1
+- Game Boy Light JP · ×1
+- Game Boy Micro · ×1
+- Game Boy Pocket · ×1
+- Game Boy Pocket JP · ×1
+- Game Boy line · ×1
+- Game Brain · ×1
+- Game Gadget · ×1
+- Game Master · ×1
+- Game Pak · ×1
+- Game Pak cartridge · ×1
+- Game Park · ×1
+- Game Pocket Computer · ×1
+- Game Wave · ×1
+- Game Wave Family Entertainment System · ×1
+- Game.com . Released in 1997 · ×1
+- GameCube · ×1
+- GameKing · ×1
+- GamePark Holdings · ×1
+- GameRankings · ×1
+- Gamegun · ×1
+- Garou · ×1
+- Gekko · ×1
+- General Instrument CP1610 · ×1
+- Generations · ×1
+- Genesis · ×1
+- Genesis Nomad · ×1
+- Genres · ×1
+- Germany · ×1
+- Gex · ×1
+- Ghana · ×1
+- Girls · ×1
+- Gizmondo · ×1
+- Go · ×1
+- God · ×1
+- GoldStar · ×1
+- Golden age · ×1
+- Golden age of arcade video games · ×1
+- GoldenEye 007 · ×1
+- Goldstar · ×1
+- Google Play · ×1
+- Gouraud Shading · ×1
+- Gouraud shading · ×1
+- Government · ×1
+- Gran Turismo · ×1
+- Grand strategy · ×1
+- Graphic adventure · ×1
+- Greece · ×1
+- Guinness World Records · ×1
+- GunCon · ×1
+- Gunpei Yokoi · ×1
+- Gunstar Heroes · ×1
+- Hack and slash · ×1
+- Handheld · ×1
+- Handheld game console · ×1
+- Handheld game consoles · ×1
+- Hardware platforms · ×1
+- Has 7 inch · ×1
+- Has 7-inch IPS · ×1
+- Has a 3.5" 1600x1440 · ×1
+- Hasbro · ×1
+- Hasbro Interactive · ×1
+- Heartbeat · ×1
+- Hero · ×1
+- Hidden object · ×1
+- History of Eastern role-playing video games · ×1
+- History of Western role-playing video games · ×1
+- History of arcade video games · ×1
+- History of browser games · ×1
+- History of cloud gaming · ×1
+- History of emulation · ×1
+- History of massively multiplayer online games · ×1
+- History of mobile games · ×1
+- History of multiplayer video games · ×1
+- History of online games · ×1
+- History of personal computer games · ×1
+- History of real-time strategy games · ×1
+- History of single-player video games · ×1
+- History of tactical role-playing games · ×1
+- History of video game consoles · ×1
+- History of video games · ×1
+- History of virtual reality games · ×1
+- Hitachi · ×1
+- Hitachi SH-1 · ×1
+- Hitachi SH-2 · ×1
+- Home · ×1
+- Home video game console · ×1
+- Home video game console Microconsole · ×1
+- Home video game console generations · ×1
+- Home video game consoles · ×1
+- Home video game consoles Microconsoles · ×1
+- Horror · ×1
+- HuC6270 · ×1
+- HuC6271 · ×1
+- HuC6280A · ×1
+- HuCard · ×1
+- Hudson Soft · ×1
+- Hudson Soft HuC6202 Video Priority Controller · ×1
+- Hudson Soft HuC6260 Video Color Encoder · ×1
+- Hudson Soft HuC6270 · ×1
+- Hudson Soft HuC6270 A Video Display Controller · ×1
+- Hudson Soft HuC6280 · ×1
+- Hudson Soft HuC6280A PSG · ×1
+- Hybrid video game console · ×1
+- HyperScan · ×1
+- Hypercasual · ×1
+- Hyperscan · ×1
+- IBM · ×1
+- IBM PC compatibles · ×1
+- IQue Player · ×1
+- Image · ×1
+- Immersive sim · ×1
+- Impact of COVID-19 · ×1
+- In development · ×1
+- Incremental · ×1
+- India · ×1
+- Indie · ×1
+- Indie Doujin soft · ×1
+- Indonesia · ×1
+- Indrema · ×1
+- Indrema Entertainment System/L600 · ×1
+- Intel 80286 · ×1
+- Intel 8048 · ×1
+- Intel 8086 · ×1
+- Intellivision · ×1
+- Intellivision Entertainment · ×1
+- Intellivision Sprint · ×1
+- Interactive Digital Software Association · ×1
+- Interactive fiction · ×1
+- Interactive film · ×1
+- International Superstar Soccer · ×1
+- Interplay · ×1
+- Interton · ×1
+- Interton VC 4000 · ×1
+- Interton VC 4000 / 1292 Advanced Programmable Video System · ×1
+- Iran · ×1
+- Ireland · ×1
+- Italy · ×1
+- Its predecessor · ×1
+- JP · ×1
+- JP¥ · ×1
+- JTS Corporation · ×1
+- Jaguar CD · ×1
+- Jaguar JagLink Interface · ×1
+- Jaguar MemoryTrack Cartridge · ×1
+- Jaguar Pro Controller · ×1
+- Jaguar TeamTap · ×1
+- Japan · ×1
+- Jerry · ×1
+- Jerry chip · ×1
+- Job · ×1
+- Jogcon · ×1
+- John Madden Football · ×1
+- Joy-Con · ×1
+- Jungle · ×1
+- Kaizo · ×1
+- Kart racing · ×1
+- Keith Courage in Alpha Zones · ×1
+- Kenya · ×1
+- Keyboard · ×1
+- Kickstarter · ×1
+- Kirby · ×1
+- Koei · ×1
+- Konami · ×1
+- Konami Computer Entertainment Tokyo · ×1
+- Konami Justifier · ×1
+- Konix · ×1
+- Konix Multisystem · ×1
+- Krokha [ 34 ] "}},"i":0}}]}'> [ h ] · ×1
+- LAN · ×1
+- LCD screen · ×1
+- LFO [ 73 ] or FM on 2 channels · ×1
+- LJN · ×1
+- LSI LR333x0 · ×1
+- Lara Croft · ×1
+- LaserActive by Pioneer Released in 1993 · ×1
+- Latin America · ×1
+- Latin America Brazil · ×1
+- Launch price · ×1
+- Launch prices · ×1
+- LeapFrog · ×1
+- LeapTV · ×1
+- Leapster · ×1
+- Leapster Explorer · ×1
+- Leapster TV · ×1
+- Lenovo Legion Go · ×1
+- Licensed · ×1
+- Life · ×1
+- Light gun · ×1
+- Light guns · ×1
+- Link Cable · ×1
+- Linux · ×1
+- Linux based handheld · ×1
+- List · ×1
+- List of best-selling game consoles · ×1
+- List of dedicated video game consoles · ×1
+- List of game controllers · ×1
+- List of handheld game consoles · ×1
+- List of microconsoles · ×1
+- List of retro style video game consoles · ×1
+- List of video game console emulators · ×1
+- List of video game genres · ×1
+- List of video games in development · ×1
+- Lists · ×1
+- Lists List of video games in development · ×1
+- Lists of video game consoles · ×1
+- Lists of video games · ×1
+- Lite · ×1
+- Lithuania · ×1
+- Logitech G Cloud · ×1
+- Logo · ×1
+- Looter · ×1
+- Los Angeles · ×1
+- Lunar Lander · ×1
+- Lynx · ×1
+- M2 · ×1
+- MB · ×1
+- MDK · ×1
+- MHz · ×1
+- MIDI · ×1
+- MIPS · ×1
+- MIPS R3051 · ×1
+- MIPS R4000 · ×1
+- MMO oriented handheld · ×1
+- MMORPG · ×1
+- MOBA · ×1
+- MOS Technology 6502 · ×1
+- MOS Technology 6502C · ×1
+- MOS Technology 6507 · ×1
+- MOS Technology 8500 · ×1
+- MP3 · ×1
+- MPEG · ×1
+- MPEG cards · ×1
+- MSRP · ×1
+- MSX · ×1
+- MUD · ×1
+- Mac · ×1
+- Magnavox · ×1
+- Magnavox Odyssey · ×1
+- Mainframe · ×1
+- Majesco · ×1
+- Malaysia · ×1
+- Manufacturer · ×1
+- Mario · ×1
+- Mario Kart 64 · ×1
+- Mario's Tennis · ×1
+- Masocore · ×1
+- Masocore Kaizo · ×1
+- Master System · ×1
+- Match-three · ×1
+- Math co-processor · ×1
+- Mattel · ×1
+- Mattel Electronics · ×1
+- Max · ×1
+- Maze · ×1
+- Media · ×1
+- Mega CD / Sega CD · ×1
+- Mega Drive · ×1
+- Mega Drive/ Genesis · ×1
+- Mega Drive/Genesis · ×1
+- Mega Drive/Genesis Sega CD · ×1
+- Mega Duck/Cougar Boy · ×1
+- Mega Duck/Cougar Boy Released in 1993 · ×1
+- Mega-CD/Sega CD · ×1
+- Megadrive peripherals supported · ×1
+- Memorex · ×1
+- Memory · ×1
+- Memory Expansion Pak · ×1
+- Memory card · ×1
+- Menacer · ×1
+- Metacritic · ×1
+- Metroidvania · ×1
+- Micro · ×1
+- Microconsole · ×1
+- Microconsoles · ×1
+- Microsoft · ×1
+- Microsoft Windows · ×1
+- Microvision · ×1
+- Midway · ×1
+- Midway Games · ×1
+- Milton Bradley Company · ×1
+- Mini · ×1
+- Minigame · ×1
+- MoMA Eve · ×1
+- Mobile · ×1
+- Mod · ×1
+- Monochrome display · ×1
+- Monster-taming · ×1
+- Mortal Kombat · ×1
+- Mortal Kombat II · ×1
+- Motorola · ×1
+- Motorola 6800 · ×1
+- Motorola 68000 · ×1
+- Motorola 68EC000 · ×1
+- Motorola 68EC020 · ×1
+- Motorola MC6801 · ×1
+- Motorola MC68A09 · ×1
+- Mouse · ×1
+- Multi-button game controllers with many buttons · ×1
+- MultiMediaCards · ×1
+- Multiplayer · ×1
+- Multiplayer Co-op · ×1
+- Multitap · ×1
+- Music · ×1
+- Music Rhythm · ×1
+- My Vision · ×1
+- N-Gage · ×1
+- N-Gage QD · ×1
+- NA · ×1
+- NEC · ×1
+- NEC Home Electronics · ×1
+- NEC PC Engine LT · ×1
+- NEC VR4300 · ×1
+- NEC μPD77C25 · ×1
+- NES · ×1
+- NES/Family Computer · ×1
+- NHLPA Hockey '93 · ×1
+- NTSC · ×1
+- Namco · ×1
+- Name · ×1
+- Naughty Dog · ×1
+- NeGcon · ×1
+- Neo Geo CD [ d ] · ×1
+- Neo Geo Controller Pro · ×1
+- Neo Geo MVS to AES Converter · ×1
+- Neo Geo Memory Card · ×1
+- Neo Geo X · ×1
+- Neo Geo line · ×1
+- Neptune · ×1
+- NetLink · ×1
+- Netherlands · ×1
+- Neversoft · ×1
+- New 2DS XL · ×1
+- New Nintendo 3DS · ×1
+- New York City · ×1
+- New Zealand · ×1
+- News · ×1
+- Nex Playground · ×1
+- Nichibutsu · ×1
+- Nigeria · ×1
+- Night Trap · ×1
+- Nights into Dreams · ×1
+- Nintendo · ×1
+- Nintendo 2DS · ×1
+- Nintendo 3DS · ×1
+- Nintendo 3DS XL · ×1
+- Nintendo 3DS line · ×1
+- Nintendo 64 Mouse · ×1
+- Nintendo 64DD · ×1
+- Nintendo DS · ×1
+- Nintendo DS Lite · ×1
+- Nintendo DSi · ×1
+- Nintendo DSi XL · ×1
+- Nintendo Entertainment Analysis & Development · ×1
+- Nintendo Entertainment System · ×1
+- Nintendo Research & Development 1 · ×1
+- Nintendo Switch · ×1
+- Nintendo Switch 2 · ×1
+- Nintendo Switch Lite · ×1
+- Nintendo Switch [ f ] · ×1
+- Nintendo Television · ×1
+- Nintendo custom 65C816 10.74 MHz · ×1
+- Ninth · ×1
+- Nokia · ×1
+- Non-game · ×1
+- Nonlinear · ×1
+- Nonlinear Open world · ×1
+- Nonviolent · ×1
+- North America · ×1
+- North Korea · ×1
+- Norway · ×1
+- Number of channels dependent on software · ×1
+- Nuon · ×1
+- Nvidia Shield Portable · ×1
+- Oceania · ×1
+- Odyssey 2 · ×1
+- Oki MSM5205 · ×1
+- One noise channel · ×1
+- One programmable waveform channel · ×1
+- One waveform channel · ×1
+- One white noise generator · ×1
+- Online services · ×1
+- Open source hardware · ×1
+- Open world · ×1
+- OpenGL · ×1
+- Optical disc · ×1
+- Optional Dolby Surround support · ×1
+- Optional streaming of samples · ×1
+- Optional streaming of samples through any channel · ×1
+- Other · ×1
+- Other genres · ×1
+- Others · ×1
+- Otome · ×1
+- PAL · ×1
+- PC · ×1
+- PC Engine · ×1
+- PC Engine CD-ROM² · ×1
+- PC Engine CoreGrafx II · ×1
+- PC Engine Duo/TurboDuo · ×1
+- PC Engine GT TurboExpress PC Engine LT · ×1
+- PC Engine GT/TurboExpress JP · ×1
+- PC Engine LT · ×1
+- PC Engine SuperGrafx · ×1
+- PC Engine/TurboGrafx-16 · ×1
+- PC Engine2/SuperGrafx · ×1
+- PC-Engine/ TurboGrafx-16 · ×1
+- PC-FX Mouse · ×1
+- PC-FX SCSI Adapter · ×1
+- PCM · ×1
+- PDAs · ×1
+- PSG · ×1
+- PSOne · ×1
+- PSRAM · ×1
+- PSone · ×1
+- PV-1000 · ×1
+- PVP · ×1
+- Pack-in game · ×1
+- Pakistan · ×1
+- Panasonic · ×1
+- Panasonic Q · ×1
+- Pandora · ×1
+- Panic · ×1
+- Panther · ×1
+- Panzer Dragoon Saga · ×1
+- Parallax scrolling · ×1
+- Parallax scrolling of multi-layer tilemap backgrounds · ×1
+- Park Place Productions · ×1
+- Part of a series on the · ×1
+- Party · ×1
+- Personal computer · ×1
+- Personalized · ×1
+- Persuasive · ×1
+- Phantasy Star II · ×1
+- Phantom · ×1
+- Philippines · ×1
+- Philips · ×1
+- Philips SCC68070 · ×1
+- Photography · ×1
+- Picno · ×1
+- Pinball · ×1
+- Pioneer · ×1
+- Pioneer Corporation · ×1
+- Pixter · ×1
+- Platform · ×1
+- Platform fighter · ×1
+- Platformer · ×1
+- Platformer Endless runner · ×1
+- PlayStation 2 · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- PlayStation Mouse · ×1
+- PlayStation Multitap · ×1
+- PlayStation Portable · ×1
+- PlayStation Vita · ×1
+- PlayStation's lead in the market · ×1
+- Playdate · ×1
+- Player modes · ×1
+- Plays · ×1
+- Plays MultiMediaCards · ×1
+- Plays SD cards . [ 48 ] · ×1
+- PocketStation · ×1
+- PocketStation . Released in 1999 in Japan only · ×1
+- Pokémon · ×1
+- Pokémon Gold and Silver · ×1
+- Pokémon Mini · ×1
+- Pokémon Red · ×1
+- Pokémon Red and Blue · ×1
+- Poland · ×1
+- Polygons · ×1
+- Polymega · ×1
+- Pong · ×1
+- Power Base Converter · ×1
+- PowerPC · ×1
+- PowerPC 602 · ×1
+- PowerPC 603 · ×1
+- PowerPC 750 · ×1
+- Production · ×1
+- Programming · ×1
+- Proprietary magnetic disk · ×1
+- Psygnosis · ×1
+- Pulse-code modulation · ×1
+- Puzzle · ×1
+- Pyuuta Jr · ×1
+- QDSP-5 · ×1
+- Quake · ×1
+- R3000 · ×1
+- RAM · ×1
+- RAM expansion cartridges · ×1
+- RCA · ×1
+- RCA Nuon · ×1
+- RCA Studio II · ×1
+- RDI Halcyon · ×1
+- RDI Halcyon [ g ] · ×1
+- RDI Video Systems · ×1
+- RDRAM · ×1
+- RF5c164 · ×1
+- RISC · ×1
+- ROG Ally · ×1
+- ROG Xbox Ally · ×1
+- ROM · ×1
+- ROM cartridge · ×1
+- ROM cartridges · ×1
+- ROM hack · ×1
+- RPGs · ×1
+- RTS · ×1
+- RTT · ×1
+- RX-78 · ×1
+- Racing · ×1
+- Racing Kart racing · ×1
+- Radeon 680M · ×1
+- Rail · ×1
+- Ralph H. Baer · ×1
+- Randnet · ×1
+- Rare · ×1
+- Rayman · ×1
+- Real-time · ×1
+- Reality Co-Processor · ×1
+- Reality Signal Processor · ×1
+- Red Jade · ×1
+- Regional lockout · ×1
+- Related · ×1
+- Related technologies · ×1
+- Release date · ×1
+- Release dates · ×1
+- Remake · ×1
+- Resident Evil · ×1
+- Resolution · ×1
+- Resolutions · ×1
+- Retro style console · ×1
+- Retro style video game consoles · ×1
+- Retroid Pocket 2 · ×1
+- Rhythm · ×1
+- Ricoh · ×1
+- Ricoh 5A22 · ×1
+- Ricoh PPU1 · ×1
+- Ricoh PPU2 · ×1
+- Ricoh RF5c164 · ×1
+- RoadBlasters · ×1
+- Rockwell 6502 · ×1
+- Roguelike · ×1
+- Roguelike deck-building · ×1
+- Role-playing · ×1
+- Romtec Colorvision · ×1
+- Rumble Pak · ×1
+- Russia · ×1
+- SA-1 enhancement chip · ×1
+- SCU · ×1
+- SD cards · ×1
+- SDRAM · ×1
+- SG-1000 · ×1
+- SH-1 · ×1
+- SH-2 · ×1
+- SKB Kontor · ×1
+- SN76489 · ×1
+- SN76496 · ×1
+- SNES-CD · ×1
+- SNK · ×1
+- SNK Neo Geo · ×1
+- SNK Neo Geo Pocket · ×1
+- SNK Playmore · ×1
+- SRAM · ×1
+- SVP chip · ×1
+- Samsung · ×1
+- Samurai Shodown · ×1
+- Samurai Shodown V Special · ×1
+- Sandbox · ×1
+- Sanyo · ×1
+- Satellaview · ×1
+- Saturn digital gamepad · ×1
+- Scaling · ×1
+- Sci-fi · ×1
+- Second · ×1
+- Second model Genesis and Sega CD · ×1
+- Secret of Mana · ×1
+- Sega · ×1
+- Sega 32X · ×1
+- Sega 32x VDP · ×1
+- Sega AM2 · ×1
+- Sega AM7 · ×1
+- Sega ASIC coprocessor · ×1
+- Sega Activator · ×1
+- Sega CD Backup Ram carts · ×1
+- Sega CD/Mega-CD · ×1
+- Sega Channel · ×1
+- Sega Consumer Development Division 2 · ×1
+- Sega Genesis · ×1
+- Sega Genesis/Mega Drive · ×1
+- Sega Mark III/Master System · ×1
+- Sega Mega Drive/Genesis · ×1
+- Sega Meganet · ×1
+- Sega Neptune · ×1
+- Sega Net Link · ×1
+- Sega NetLink · ×1
+- Sega Pico Released in 1993 · ×1
+- Sega Rally Championship · ×1
+- Sega VDP1 · ×1
+- Sega VDP2 · ×1
+- SegaNet · ×1
+- Select-A-Game · ×1
+- Series S · ×1
+- Series X · ×1
+- Serious · ×1
+- Serious Art · ×1
+- Services · ×1
+- Seventh · ×1
+- Sexual · ×1
+- Sexual Eroge · ×1
+- SharkWire Online · ×1
+- Sharp · ×1
+- Shiny Entertainment · ×1
+- Shoot 'em up · ×1
+- Shoot 'em up Bullet hell · ×1
+- Shooter · ×1
+- Side-scrolling · ×1
+- Signetics 2650 · ×1
+- Signetics 2650A · ×1
+- Signetics 2650AI · ×1
+- Sim racing · ×1
+- Simulation · ×1
+- Sine wave · ×1
+- Sine wave LFO · ×1
+- Single-player · ×1
+- Six programmable waveform channels · ×1
+- Sixth · ×1
+- Sixth generation → · ×1
+- SmartMedia · ×1
+- Snake · ×1
+- Social · ×1
+- Social network · ×1
+- Socrates · ×1
+- Sokoban-like · ×1
+- Sonic Team · ×1
+- Sonic the Hedgehog · ×1
+- Sonic the Hedgehog 2 · ×1
+- Sony · ×1
+- Sony Computer Entertainment · ×1
+- Sony GPU · ×1
+- Sony GPU [ 59 ] · ×1
+- Sony SPU · ×1
+- Soulslike · ×1
+- Sound chip · ×1
+- South Africa · ×1
+- South Korea · ×1
+- Space · ×1
+- Space Shuttle · ×1
+- Spain · ×1
+- Sports · ×1
+- Sprite/tilemap scaling & rotation · ×1
+- Sprites · ×1
+- Sprites / textures · ×1
+- Sprites that can individually be scaled and rotated · ×1
+- Square · ×1
+- Square Product Development Division 1 · ×1
+- Star Fox · ×1
+- Star Fox 64 · ×1
+- Stealth · ×1
+- Steam · ×1
+- Steam Deck · ×1
+- Steam Machine · ×1
+- Steam Machines · ×1
+- Stereo · ×1
+- Stereoscopic · ×1
+- Stereoscopic LED display · ×1
+- Strategy · ×1
+- Streaming CD-DA audio · ×1
+- Street Fighter II · ×1
+- Streets of Rage 2 · ×1
+- Submarine · ×1
+- Successor to the GP32 · ×1
+- Super A'Can Released in Taiwan on October 25 · ×1
+- Super Advantage · ×1
+- Super Cassette Vision · ×1
+- Super FX · ×1
+- Super FX 2 · ×1
+- Super Famicom Naizou TV SF1 · ×1
+- Super Famicom/ Super NES · ×1
+- Super Famicom/Super NES · ×1
+- Super Game Boy · ×1
+- Super Mario · ×1
+- Super Mario 64 · ×1
+- Super Mario Bros. 3 · ×1
+- Super Mario Kart · ×1
+- Super Mario RPG · ×1
+- Super Mario World · ×1
+- Super Mario World 2 · ×1
+- Super Metroid · ×1
+- Super Micro · ×1
+- Super Monaco GP · ×1
+- Super Multitap · ×1
+- Super NES Mouse · ×1
+- Super NES/Super Famicom · ×1
+- Super Nintendo Entertainment System SNS-101 · ×1
+- Super Scope · ×1
+- Super Smash Bros · ×1
+- Super System Card · ×1
+- Super Vision 8000 · ×1
+- Surround sound · ×1
+- Surround sound support · ×1
+- Survival · ×1
+- Survival Battle royale · ×1
+- Survival horror · ×1
+- SwanCrystal · ×1
+- Sweden · ×1
+- Switch · ×1
+- Switch 2 · ×1
+- Switch Lite · ×1
+- Switzerland · ×1
+- Synthesis · ×1
+- System · ×1
+- System Card · ×1
+- System control coprocessor · ×1
+- TBS · ×1
+- TBT · ×1
+- TBT Artillery · ×1
+- TECNO Pocket Go · ×1
+- TMS9995 · ×1
+- TPS · ×1
+- Tactical · ×1
+- Tactical Extraction · ×1
+- Tactical RPG · ×1
+- Taito · ×1
+- Taiwan · ×1
+- Tampere · ×1
+- Tandy · ×1
+- Tandy Corp · ×1
+- Tapwave Zodiac · ×1
+- Team Andromeda · ×1
+- TecToy · ×1
+- Tecno Mobile · ×1
+- Tekken 2 · ×1
+- Tekken 3 · ×1
+- Tetris · ×1
+- Text-based · ×1
+- Thailand · ×1
+- The 3DO Company · ×1
+- The Designers Republic · ×1
+- The Finnish Museum of Games · ×1
+- The House of the Dead · ×1
+- The Legend of Zelda · ×1
+- Themes · ×1
+- Third · ×1
+- Three square wave channels · ×1
+- Thumby · ×1
+- Tiger · ×1
+- Tiger Electronics · ×1
+- Tiger Telematics · ×1
+- Tile-matching · ×1
+- Tilemap · ×1
+- Tilemaps · ×1
+- Time Crisis · ×1
+- Time management · ×1
+- Timeline · ×1
+- Timeline of arcade video game history · ×1
+- Tom chip · ×1
+- Tomb Raider · ×1
+- Tommo · ×1
+- Tomy · ×1
+- Tony Hawk's Pro Skater 2 · ×1
+- Toshiba · ×1
+- Toshiba TLCS900H · ×1
+- Tower defense · ×1
+- Toys-to-life · ×1
+- Train · ×1
+- Transfer Pak · ×1
+- Treasure · ×1
+- Turbo CD · ×1
+- TurboBooster · ×1
+- TurboBooster Plus · ×1
+- TurboGrafx-16 · ×1
+- TurboGrafx-CD · ×1
+- TurboStick · ×1
+- TurboTap · ×1
+- Turkey · ×1
+- Turn-based · ×1
+- Twin Famicom · ×1
+- Twin-stick · ×1
+- Twitch · ×1
+- Two square wave channels · ×1
+- Typing · ×1
+- U.S. Congressional · ×1
+- US · ×1
+- US$ · ×1
+- Ubisoft · ×1
+- Ukraine · ×1
+- Unisonic · ×1
+- United Kingdom · ×1
+- United States · ×1
+- Units sold · ×1
+- Universal Media Discs · ×1
+- V.Flash · ×1
+- V.Smile · ×1
+- V.Smile Baby Infant Development System · ×1
+- V.Smile Pocket · ×1
+- V810 · ×1
+- VCS · ×1
+- VR4300 · ×1
+- VRAM · ×1
+- VTech · ×1
+- VTech CreatiVision · ×1
+- VTech Socrates · ×1
+- Valve Corporation · ×1
+- Variable number of channels · ×1
+- Vector math unit · ×1
+- Vectrex · ×1
+- Vehicle · ×1
+- Vehicular combat · ×1
+- Venezuela · ×1
+- Vertically scrolling · ×1
+- Video · ×1
+- Video Arcade System · ×1
+- Video Art · ×1
+- Video Challenger · ×1
+- Video Driver · ×1
+- Video Information System by Tandy Released in 1992 · ×1
+- Video game console · ×1
+- Video game consoles · ×1
+- Video game crash of 1983 · ×1
+- Video game genres · ×1
+- Video game history by platform · ×1
+- Video games portal · ×1
+- VideoNow XP · ×1
+- Videopac+ G7400 · ×1
+- Videopac+ G7400 [ b ] · ×1
+- Videosmarts · ×1
+- Videosmarts [ 3 ] · ×1
+- View-Master · ×1
+- Virtua Cop · ×1
+- Virtua Fighter · ×1
+- Virtua Fighter 2 · ×1
+- Virtua Racing · ×1
+- Virtual Boy AC Adapter · ×1
+- Virtual Boy Stereo Headphones · ×1
+- Virtual pet · ×1
+- Virtual reality · ×1
+- Visual novel · ×1
+- Voice Recognition Unit · ×1
+- WOWOW · ×1
+- WW · ×1
+- Walking sim · ×1
+- Wargame · ×1
+- Wargame Grand strategy · ×1
+- Warner Communications · ×1
+- Watara Supervision Released in 1992 · ×1
+- Wavetable · ×1
+- White noise · ×1
+- White noise generation · ×1
+- White noise generation on 2 channels · ×1
+- Wii · ×1
+- Windows 11 · ×1
+- Wipeout · ×1
+- WonderSwan Color · ×1
+- Worlds of Wonder · ×1
+- X86 based handheld · ×1
+- XEGS · ×1
+- Xavix · ×1
+- Xavix PORT · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox 360 controller · ×1
+- Xbox One · ×1
+- Xbox Series X/S · ×1
+- Xenon · ×1
+- Xperia Play · ×1
+- Yamaha · ×1
+- Yamaha FH1 · ×1
+- Yamaha VDP PSG · ×1
+- Yamaha YM2610 · ×1
+- Yamaha YM2612 · ×1
+- Yamaha YM7101 VDP · ×1
+- Yamaha YMF292 SCSP · ×1
+- Yamaha YMF292 SCSP [ 61 ] · ×1
+- Z-buffering · ×1
+- Z80A · ×1
+- ZAPiT · ×1
+- Zeebo · ×1
+- Zelda II · ×1
+- Zemmix · ×1
+- Zilog Z80 · ×1
+- Zilog Z80A · ×1
+- an abortive CD add-on for the SNES · ×1
+- home version of Pong · ×1
+- id Software · ×1
+- pseudo-3D · ×1
+- six 5-Bit sample Channels · ×1
+- stereoscopic 3D · ×1
+- the Atari name · ×1
+- two ADPCM Channels · ×1
+- uPlay · ×1
+- video RAM · ×1
+- ← Fourth generation · ×1
+- ← Third generation · ×1

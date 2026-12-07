@@ -55,13 +55,13 @@
  "Giant": "FreeBSD Giant kernel lock",
  "mandatory lock": "mandatory file locking Linux",
  "ACCESS EXCLUSIVE lock": "PostgreSQL ACCESS EXCLUSIVE lock",
+ "Sleeping lock": "sleeping lock thread blocking synchronization",
  "qrwlock": "Linux qrwlock queued reader-writer lock",
  "hierarchical backoff lock": "hierarchical backoff lock NUMA",
  "lock cohorting": "lock cohorting NUMA locks",
  "CNA lock": "compact NUMA-aware lock CNA",
  "HMCS lock": "hierarchical MCS lock HMCS NUMA",
  "shuffle lock": "shuffle lock NUMA-aware mutex",
- "Malthusian lock": "Malthusian lock concurrency restriction",
  "Hemlock": "Hemlock spin lock coherence",
  "reciprocating lock": "reciprocating locks mutual exclusion",
  "TWA lock": "ticket locks waiting array TWA",
@@ -115,5 +115,7 @@
  "Lamport's distributed mutual exclusion algorithm": "Lamport distributed mutual exclusion algorithm logical clocks",
  "multiple granularity locking": "Multiple granularity locking database hierarchy intention locks",
  "room synchronization": "room synchronization mutual exclusion concurrency",
- "fissile lock": "fissile lock NUMA"
+ "fissile lock": "fissile lock NUMA",
+ "Robust Mutex": "POSIX robust mutex owner died",
+ "Malthusian lock": "Malthusian lock concurrency restriction"
 }

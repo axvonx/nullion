@@ -1,0 +1,214 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## error-code · Name an error-detecting or error-correcting code
+- ARQ · ×1
+- Algebraic geometry code · ×1
+- AquaHash [ 18 ] · ×1
+- Automated quality control of meteorological observations · ×1
+- Automatic repeat request · ×1
+- BCJR algorithm · ×1
+- BLAKE2 · ×1
+- BLAKE2X · ×1
+- BLAKE3 · ×1
+- Belief propagation · ×1
+- Berlekamp–Massey algorithm · ×1
+- Berlekamp–Welch algorithm · ×1
+- Bernstein · ×1
+- Binary Goppa code · ×1
+- Binary Reed–Solomon encoding · ×1
+- Bipolar violation · ×1
+- Burst error-correcting code · ×1
+- CRHF · ×1
+- Capacity-achieving codes · ×1
+- Capacity-approaching codes · ×1
+- Casting out nines · ×1
+- Certifying algorithm · ×1
+- Check digit · ×1
+- Checksum · ×1
+- Checksum algorithms · ×1
+- Chien search · ×1
+- Chien's search · ×1
+- Chipkill · ×1
+- CityHash [ 4 ] · ×1
+- Coding gain · ×1
+- Coding theory · ×1
+- Concatenated error correction code · ×1
+- Confidential incident reporting · ×1
+- Coset leader · ×1
+- Cosine error · ×1
+- Crew resource management · ×1
+- Cross R-S code · ×1
+- Cryptographic hash function · ×1
+- Cyclic redundancy checks · ×1
+- Data Integrity Field · ×1
+- Data scrubbing · ×1
+- Detection error tradeoff · ×1
+- Drop-out compensator · ×1
+- Dual code · ×1
+- Dual modular redundancy · ×1
+- ECOH · ×1
+- EXIT chart · ×1
+- Echo · ×1
+- Enumerator polynomial · ×1
+- Error concealment · ×1
+- Error correction code · ×1
+- Error correction mode · ×1
+- Error correction model · ×1
+- Error detection and correction · ×1
+- Error floor · ×1
+- Error management theory · ×1
+- Error-correcting code · ×1
+- Error-correcting codes with feedback · ×1
+- FSB · ×1
+- Falkhash [ 16 ] · ×1
+- FarmHash [ 5 ] · ×1
+- Fast-Hash [ 3 ] · ×1
+- File verification · ×1
+- Forney algorithm · ×1
+- Forward error correction · ×1
+- Forward–backward algorithm · ×1
+- GOST · ×1
+- Generalized minimum-distance decoding · ×1
+- Gilbert–Varshamov bound · ×1
+- Go-Back-N ARQ · ×1
+- Group coded recording · ×1
+- GxHash [ 10 ] · ×1
+- HAS-160 · ×1
+- HAS-V · ×1
+- HAVAL · ×1
+- HMAC · ×1
+- Hamming bound · ×1
+- Hamming distance · ×1
+- Hamming weight · ×1
+- Hash calendar · ×1
+- Hash collision · ×1
+- Hash function · ×1
+- Hash functions · ×1
+- Hash list · ×1
+- Hash tree · ×1
+- Header check sequence · ×1
+- HighwayHash [ 22 ] · ×1
+- Homomorphic signatures for network coding · ×1
+- Hybrid automatic repeat request · ×1
+- ISBN · ×1
+- ISMN · ×1
+- Induction puzzles · ×1
+- Integrity check value · ×1
+- Interleaving · ×1
+- Intrinhash [ 17 ] · ×1
+- Introduction to the Theory of Error-Correcting Codes · ×1
+- Iterative Viterbi decoding · ×1
+- JH · ×1
+- Jenkins hash function · ×1
+- K-independent hashing · ×1
+- KMAC · ×1
+- LSH · ×1
+- Latin square · ×1
+- Linear code · ×1
+- Link adaptation · ×1
+- List decoding · ×1
+- M of n codes · ×1
+- MD2 · ×1
+- MD4 · ×1
+- MD5 · ×1
+- MD6 · ×1
+- MDC-2 · ×1
+- Majority logic decoding · ×1
+- Maximum likelihood sequence estimation · ×1
+- McWilliams identity · ×1
+- Md5sum · ×1
+- MeiHash [ 19 ] · ×1
+- Memory ProteXion · ×1
+- Merkle tree · ×1
+- Merkle–Damgård construction · ×1
+- Message authentication · ×1
+- Message authentication code · ×1
+- Message authentication codes · ×1
+- MetroHash [ 6 ] · ×1
+- MurmurHash · ×1
+- N-Hash · ×1
+- NLFSR · ×1
+- Negative-acknowledge character · ×1
+- Null Island · ×1
+- OSDB hash [ 14 ] · ×1
+- One-key MAC · ×1
+- One-way compression function · ×1
+- PJW hash / ELF hash · ×1
+- PMAC · ×1
+- PRF · ×1
+- Pearson hashing · ×1
+- Perceptual hashing · ×1
+- Perfect code · ×1
+- Poly1305-AES · ×1
+- Pseudo bit error ratio · ×1
+- Quantum fingerprinting · ×1
+- Quasigroup · ×1
+- RIPEMD · ×1
+- Rabin fingerprint · ×1
+- RadioGatún · ×1
+- Random oracle · ×1
+- Redundancy check · ×1
+- Redundant array of independent memory · ×1
+- Reliable Data Transfer · ×1
+- Remote error indication · ×1
+- Residual bit error rate · ×1
+- SFV · ×1
+- SHA-1 · ×1
+- SHA-2 · ×1
+- SHA-224 · ×1
+- SHA-256 · ×1
+- SHA-3 · ×1
+- SHA-384 · ×1
+- SHA-512 · ×1
+- SWIFFT · ×1
+- Sanity check · ×1
+- Sanity testing · ×1
+- Secure Hash Algorithms · ×1
+- Selective Repeat ARQ · ×1
+- Sequential decoding · ×1
+- Serial concatenated convolutional codes · ×1
+- Shaping codes · ×1
+- Singleton bound · ×1
+- Slepian–Wolf coding · ×1
+- Snefru · ×1
+- Soft output Viterbi algorithm · ×1
+- Soft-decision decoder · ×1
+- Soft-in soft-out decoder · ×1
+- Spectral Hash · ×1
+- SpookyHash · ×1
+- Stop-and-wait ARQ · ×1
+- Streebog · ×1
+- Summation check · ×1
+- Syndrome decoding · ×1
+- Tanner graph · ×1
+- This list may not reflect recent changes · ×1
+- Tiger · ×1
+- Time triple modular redundancy · ×1
+- Triple modular redundancy · ×1
+- UMAC · ×1
+- UOWHF · ×1
+- Unique Block Iteration · ×1
+- Universal Product Code · ×1
+- Universal hashing · ×1
+- VMAC · ×1
+- Viterbi algorithm · ×1
+- Viterbi decoder · ×1
+- Water-filling algorithm · ×1
+- Whirlpool · ×1
+- Wozencraft ensemble · ×1
+- Zemor's decoding algorithm · ×1
+- Zobrist hashing · ×1
+- Zyablov bound · ×1
+- checksum · ×1
+- fletcher-4 · ×1
+- fletcher-8 · ×1
+- incomplete · ×1
+- operation · ×1
+- pHash [ 11 ] · ×1
+- sum24 · ×1
+- sum32 · ×1
+- sum8 · ×1
+- t1ha · ×1
+- xor8 · ×1
+- xorshift · ×1
+- xxHash [ 8 ] · ×1

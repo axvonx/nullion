@@ -1,0 +1,68 @@
+# Missed-guess triage: error-code.md (2026-12-07)
+
+## error-code · Name an error-detecting or error-correcting code
+
+- Chipkill (×1): **in the Inbox only: still rejected in play until promoted**
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: Just the English alphabet, not an error-detecting or error-correcting code.
+- A Painless Guide to CRC Error Detection Algorithms (×1): not an answer: A famous tutorial essay on CRCs by Ross Williams, not a code itself.
+- Acknowledgement (×1): not an answer: A protocol control signal (ACK), not an error-detecting or error-correcting code.
+- Altogether (×1): not an answer: An English word, not a named code or check scheme.
+- Attested (×1): not an answer: An English word, not a named code or check scheme.
+- BLAKE-256 (×1): not an answer: A cryptographic hash function, not an error-detecting or error-correcting code.
+- BLAKE-512 (×1): not an answer: A cryptographic hash function, not an error-detecting or error-correcting code.
+- BLAKE2b (×1): not an answer: A cryptographic hash function, not an error-detecting or error-correcting code.
+- BLAKE2s (×1): not an answer: A cryptographic hash function, not an error-detecting or error-correcting code.
+- Bernstein 's hash djb2 [ 2 ] (×1): not an answer: A non-cryptographic hash function, not an error-detecting or error-correcting code.
+- Buzhash (×1): not an answer: A rolling hash function, not an error-detecting or error-correcting code.
+- CRC RevEng (×1): not an answer: A software tool for reverse-engineering CRC parameters, not a code itself.
+- CRC width (×1): not an answer: A parameter of a CRC algorithm, not a named code.
+- Catalogue of parametrised CRC algorithms (×1): not an answer: A reference list of CRC parameters, not a named code.
+- Comparison of cryptographic hash functions (×1): not an answer: An article title, not an error-detecting or error-correcting code.
+- Cryptographic hash function (×1): not an answer: A general class of hash functions, not an error-detecting or error-correcting code.
+- Disclaimer (×1): not an answer: An English word, not a named code or check scheme.
+- Fowler–Noll–Vo hash function (×1): not an answer: A non-cryptographic hash function, not an error-detecting or error-correcting code.
+- GNU AWK (×1): not an answer: A text-processing programming language and tool, not a code or check scheme.
+- Grøstl (×1): not an answer: A cryptographic hash function, not an error-detecting or error-correcting code.
+- Hash function security summary (×1): not an answer: A reference summary title, not an error-detecting or error-correcting code.
+- Home (×1): not an answer: An English word, not a named code or check scheme.
+- Hypercorrection (×1): not an answer: A linguistic phenomenon, not an error-correcting code.
+- ISO/IEC 7064 (×1): **to the Inbox** as ISO/IEC 7064 (heisenbug): An international standard defining check character systems for error detection in data.
+- Key derivation functions (×1): not an answer: A category of cryptographic functions, not an error-detecting or error-correcting code.
+- LM hash (×1): not an answer: It is a legacy password hash function, not an error-detecting or error-correcting code.
+- LSH [ 25 ] (×1): not an answer: LSH is a cryptographic hash function, not an error-detecting or error-correcting code.
+- Merkle–Damgård construction (×1): not an answer: It is a method for building cryptographic hash functions, not an error-detecting or error-correcting code.
+- Message authentication code (×1): not an answer: It is a class of cryptographic authentication primitives rather than a named error-detecting or error-correcting code.
+- NIST hash function competition (×1): not an answer: It is a cryptographic competition, not an error-detecting or error-correcting code.
+- Name (×1): not an answer: This is a generic word or table header, not a code.
+- Non-cryptographic hash function (×1): not an answer: It is a broad category of hash functions, not a named error-detecting or error-correcting code.
+- Paul Hsieh's SuperFastHash [ 1 ] (×1): not an answer: SuperFastHash is a non-cryptographic hash function, not an error-detecting or error-correcting code.
+- RIPEMD-128 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- RIPEMD-160 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- RIPEMD-256 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- RIPEMD-320 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- SDBM [ 2 ] [ 13 ] (×1): not an answer: SDBM is a non-cryptographic string hash function, not an error-detecting or error-correcting code.
+- SipHash (×1): not an answer: It is a keyed cryptographic hash function, not an error-detecting or error-correcting code.
+- Skein (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- Snake-in-the-box (×1): **to the Inbox** as Snake-in-the-box code (heisenbug): A snake-in-the-box code is a Gray code designed for single-bit error detection.
+- Snefru (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- Summary (×1): not an answer: This is a generic word or page section heading, not a code.
+- Tiger (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- Top of page (×1): not an answer: This is a page navigation label, not a code.
+- Total (×1): not an answer: This is a generic word or table label, not a code.
+- WHIRLPOOL (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- adding missing items (×1): not an answer: This is a descriptive phrase, not a code.
+- algebraic coding theory (×1): not an answer: It is a mathematical subfield of coding theory rather than a named code.
+- category (×1): not an answer: This is a generic word, not a code.
+- cryptographic hash functions (×1): not an answer: A broad class of cryptographic primitives rather than a specific named error-detecting or error-correcting code.
+- cyclic redundancy checks (×1): the model's name 'cyclic redundancy check' is already in the bank: CRC is one of the most widely known and used error-detecting codes for digital data.
+- dhash [ 12 ] (×1): not an answer: dHash is a perceptual image-hashing algorithm, not an error-detecting or error-correcting code.
+- extendable-output functions (×1): not an answer: Extendable-output functions are cryptographic hash functions with arbitrary-length output, not error-detecting or error-correcting codes.
+- https://reveng.sourceforge.io/crc-catalogue/ (×1): not an answer: A URL to a CRC catalogue rather than a named code or check scheme.
+- komihash [ 15 ] (×1): not an answer: komihash is a fast non-cryptographic hash function, not an error-detecting or error-correcting code.
+- list (×1): not an answer: Not a named error-detecting or error-correcting code.
+- navigate (×1): not an answer: Not a named error-detecting or error-correcting code.
+- numeric hash (×1): not an answer: A generic phrase rather than a specific named error-detecting or error-correcting code.
+- sponge function (×1): not an answer: A sponge function is a cryptographic construction used for hashing, not an error-detecting or error-correcting code.
+- tabulation hashing (×1): not an answer: Tabulation hashing is a hash-table hashing technique, not an error-detecting or error-correcting code.
+- universal one-way hash function (×1): not an answer: A universal one-way hash function is a cryptographic primitive, not an error-detecting or error-correcting code.
+- wifehash [ 20 ] (×1): not an answer: Not a real named error-detecting or error-correcting code.

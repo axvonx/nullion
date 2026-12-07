@@ -1,0 +1,69 @@
+# Missed-guess triage: git-subcommand.md (2026-12-07)
+
+## git-subcommand · Name a git subcommand
+
+- 60f4851bb26b64970f2204fbd227273e68dc314d (×1): not an answer: A 40-character SHA-1 hash, which is a commit or object ID, not a command.
+- About (×1): not an answer: A generic page heading, not a git subcommand.
+- About this site (×1): not an answer: Website navigation text, not a git subcommand.
+- All guides (×1): not an answer: Website navigation text; git help -g lists guides, not commands.
+- Book (×1): not an answer: Refers to the Pro Git book, not a git subcommand.
+- COLOPHON (×1): not an answer: A man page section heading, not a command.
+- CONFIGURATION MECHANISM (×1): not an answer: A man page section heading, not a command.
+- Cheat Sheet (×1): not an answer: A reference document, not a git subcommand.
+- Command Line (×1): not an answer: A generic term, not a git subcommand.
+- Command-line interface conventions (×1): not an answer: The title of the gitcli man page, not a command.
+- Community (×1): not an answer: Website navigation text, not a git subcommand.
+- Complete list of all commands (×1): not an answer: A description of the command list, not a command.
+- Credential helpers (×1): not an answer: A documentation concept; git credential is a command, but this phrase is not one.
+- DESCRIPTION (×1): not an answer: A man page section heading, not a command.
+- ENVIRONMENT VARIABLES (×1): not an answer: A man page section heading, not a command.
+- Everyday Git (×1): not an answer: The title of the giteveryday man page, not a command.
+- FILE FORMATS (×1): not an answer: A man page section heading, not a command.
+- FILE/DIRECTORY STRUCTURE (×1): not an answer: A man page section heading, not a command.
+- FURTHER DOCUMENTATION (×1): not an answer: A man page section heading, not a command.
+- Frequently Asked Questions (×1): not an answer: A documentation page title, not a command.
+- GIT COMMANDS (×1): not an answer: A man page section heading, not a single command.
+- GUIs (×1): not an answer: A plural category term; git gui is a command, but GUIs is not one.
+- Gitiles (×1): not an answer: Google's git web viewer, a separate project and not a git subcommand.
+- Glossary (×1): not an answer: The title of the gitglossary man page, not a command.
+- HIGH-LEVEL COMMANDS (×1): not an answer: A category heading in git documentation, not a command.
+- Hooks (×1): not an answer: Hooks are a concept documented in githooks(5), not a git subcommand.
+- Hosting (×1): not an answer: Not a git subcommand or documented command name.
+- IDENTIFIER TERMINOLOGY (×1): not an answer: A man-page section heading, not a command.
+- Install (×1): not an answer: Git has no install subcommand.
+- LOW-LEVEL COMMANDS (×1): not an answer: A category heading in git help -a output, not a command.
+- Learn (×1): not an answer: Git has no learn subcommand.
+- Learn Book (×1): not an answer: Not a git command; it's a book title or product name.
+- Linux/UNIX system programming training (×1): not an answer: A training course, not a git command.
+- Michael Kerrisk (×1): not an answer: A person, the author of The Linux Programming Interface; not a git command.
+- Privacy (×1): not an answer: Not a git subcommand.
+- REPORTING BUGS (×1): not an answer: A man-page section heading, not a command.
+- REPOSITORY (×1): not an answer: A man-page section heading and general term, not a command.
+- Reference (×1): not an answer: Not a git subcommand.
+- Revisions (×1): not an answer: Refers to the gitrevisions(7) doc page, not a command.
+- SECURITY (×1): not an answer: A man-page section heading, not a command.
+- SYMBOLIC IDENTIFIERS (×1): not an answer: A man-page section heading, not a command.
+- SYNOPSIS (×1): not an answer: A man-page section heading, not a command.
+- Software Freedom Conservancy (×1): not an answer: An organization, not a git command.
+- Submodules (×1): the model's name 'submodule' is already in the bank: Plural form of the git submodule command, which manages submodules.
+- TERMINOLOGY (×1): not an answer: A man-page section heading, not a command.
+- Terms (×1): not an answer: Not a git subcommand.
+- The Linux Programming Interface (×1): not an answer: A book title, not a git command.
+- Tools (×1): not an answer: Not a git subcommand.
+- Tools Command Line (×1): not an answer: Not a git subcommand.
+- Trademark (×1): not an answer: Not a git subcommand.
+- Tutorial (×1): not an answer: A generic word for learning material, not a git subcommand.
+- Videos (×1): not an answer: A media type, not a git subcommand.
+- Workflows (×1): not an answer: A generic term; git has no subcommand by this name.
+- code (×1): not an answer: The VS Code editor's CLI, not a git subcommand.
+- file (×1): not an answer: A Unix utility, not a git subcommand.
+- git (×1): not an answer: The program itself, not one of its subcommands.
+- git-credential-cache--daemon (×1): **to the Inbox** as git-credential-cache--daemon (heisenbug): A real git helper command documented in git's docs, used internally by git-credential-cache.
+- gitprotocol-capabilities (×1): not an answer: A protocol reference page (section 5), not a command.
+- http://git-scm.com/community (×1): not an answer: A URL, not a git subcommand.
+- https://git-scm.com/docs (×1): not an answer: A URL, not a git subcommand.
+- https://github.com/git/git.git (×1): not an answer: A repository URL, not a git subcommand.
+- jambit GmbH (×1): not an answer: A company name, not a git subcommand.
+- json (×1): not an answer: A data format, not a git subcommand.
+- man7.org > Linux > man-pages (×1): not an answer: Breadcrumb page text, not a git subcommand.
+- txt (×1): not an answer: A file extension, not a git subcommand.

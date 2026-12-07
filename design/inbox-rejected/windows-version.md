@@ -6,3 +6,20 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Windows IoT (suggested: race) — Windows IoT is a product family brand, not a version
 - Windows Storage Server (suggested: heisenbug) — Windows Storage Server is an edition/SKU, not a version
+
+## 2026-12-07
+
+- Windows Server (suggested: npe) — Generic product-line name, not a specific version.
+- Hatteras (suggested: heisenbug) — Hatteras was a Visual Studio Team System component, not Windows.
+
+## 2026-12-07
+
+- 810-F (suggested: heisenbug) — I-mate handset model, not a Windows version.
+- A3100 (suggested: heisenbug) — Device model, not a Windows version.
+- H/PC (suggested: race) — Handheld PC device class, not a Windows version.
+- HoloLens (suggested: race) — Hardware headset product, not a Windows version.
+- MVPL (suggested: heisenbug) — A license, not a Windows version.
+- REAL/32 (suggested: heisenbug) — Multiuser DOS-related product, not Windows.
+- Smartflip (suggested: heisenbug) — Phone device codename, not a Windows version.
+- TG01 (suggested: heisenbug) — Phone model, not a Windows version.
+- thin-client (suggested: race) — Generic device category, not a Windows version.

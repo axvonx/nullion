@@ -1,0 +1,1811 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## microprocessor · Name a microprocessor
+- 1,000 nm · ×1
+- 1.3–1.2 V · ×1
+- 1005G1 · ×1
+- 100U · ×1
+- 10100F · ×1
+- 10100T · ×1
+- 10210U · ×1
+- 10300H [ 17 ] · ×1
+- 10300T · ×1
+- 10400F · ×1
+- 10400T · ×1
+- 10500T · ×1
+- 10510U · ×1
+- 10510Y · ×1
+- 105UL · ×1
+- 10600K · ×1
+- 10600KF · ×1
+- 10600T · ×1
+- 1060G7 · ×1
+- 10610U · ×1
+- 1065G7 · ×1
+- 10700F · ×1
+- 10700K · ×1
+- 10700KF · ×1
+- 10700T · ×1
+- 10710U · ×1
+- 10850K · ×1
+- 10900F · ×1
+- 10900K · ×1
+- 10900KF · ×1
+- 10900T · ×1
+- 10th gen · ×1
+- 1110G4 · ×1
+- 1115G4 · ×1
+- 1120G4 · ×1
+- 1125G4 · ×1
+- 11260H · ×1
+- 11300H · ×1
+- 1130G7 · ×1
+- 11320H · ×1
+- 1135G7 · ×1
+- 11370H · ×1
+- 11375H · ×1
+- 11390H · ×1
+- 11400F · ×1
+- 11400H · ×1
+- 11400T · ×1
+- 1140G7 · ×1
+- 1145G7 · ×1
+- 11500H · ×1
+- 11500T · ×1
+- 1155G7 · ×1
+- 115U · ×1
+- 11600H · ×1
+- 11600K · ×1
+- 11600KF · ×1
+- 11600T · ×1
+- 1160G7 · ×1
+- 1165G7 · ×1
+- 11700F · ×1
+- 11700K · ×1
+- 11700KF · ×1
+- 11700T · ×1
+- 11800H · ×1
+- 1180G7 · ×1
+- 11850H · ×1
+- 11855M · ×1
+- 1185G7 · ×1
+- 11900F · ×1
+- 11900H · ×1
+- 11900K · ×1
+- 11900KF · ×1
+- 11900T · ×1
+- 11950H · ×1
+- 11955M · ×1
+- 1195G7 · ×1
+- 11980HK · ×1
+- 11th gen · ×1
+- 120U · ×1
+- 12100F · ×1
+- 12100T · ×1
+- 1210U · ×1
+- 1215U · ×1
+- 1220P · ×1
+- 12300T · ×1
+- 1230U · ×1
+- 12400F · ×1
+- 12400T · ×1
+- 1240P · ×1
+- 1240U · ×1
+- 12450H · ×1
+- 12450HX · ×1
+- 1245U · ×1
+- 12500H · ×1
+- 12500T · ×1
+- 1250P · ×1
+- 1250U · ×1
+- 1255U · ×1
+- 125H · ×1
+- 125HL · ×1
+- 125U · ×1
+- 125UL · ×1
+- 12600H · ×1
+- 12600HX · ×1
+- 12600K · ×1
+- 12600KF · ×1
+- 12600T · ×1
+- 1260P · ×1
+- 1260U · ×1
+- 12650H · ×1
+- 12650HX · ×1
+- 1265U · ×1
+- 12700F · ×1
+- 12700H · ×1
+- 12700K · ×1
+- 12700KF · ×1
+- 12700T · ×1
+- 1270P · ×1
+- 12800H · ×1
+- 12800HX · ×1
+- 1280P · ×1
+- 12850HX · ×1
+- 12900F · ×1
+- 12900H · ×1
+- 12900HK · ×1
+- 12900HX · ×1
+- 12900K · ×1
+- 12900KF · ×1
+- 12900KS · ×1
+- 12900T · ×1
+- 12950HX · ×1
+- 12th gen · ×1
+- 1305U · ×1
+- 13100F · ×1
+- 13100T · ×1
+- 1315U · ×1
+- 1334U · ×1
+- 1335U · ×1
+- 134,000 transistors at 1.5 μm · ×1
+- 13400F · ×1
+- 13400T · ×1
+- 1340P · ×1
+- 13420H · ×1
+- 13450HX · ×1
+- 1345U · ×1
+- 13490F · ×1
+- 134U · ×1
+- 13500H · ×1
+- 13500HX · ×1
+- 13500T · ×1
+- 13505H · ×1
+- 1350P · ×1
+- 1355U · ×1
+- 135H · ×1
+- 135HL · ×1
+- 135U · ×1
+- 135UL · ×1
+- 13600H · ×1
+- 13600HX · ×1
+- 13600K · ×1
+- 13600KF · ×1
+- 13600T · ×1
+- 1360P · ×1
+- 13620H · ×1
+- 13650HX · ×1
+- 1365U · ×1
+- 13700F · ×1
+- 13700H · ×1
+- 13700HX · ×1
+- 13700K · ×1
+- 13700KF · ×1
+- 13700T · ×1
+- 13705H · ×1
+- 1370P · ×1
+- 13790F · ×1
+- 13800H · ×1
+- 13850HX · ×1
+- 13900F · ×1
+- 13900H · ×1
+- 13900HK · ×1
+- 13900HX · ×1
+- 13900K · ×1
+- 13900KF · ×1
+- 13900KS · ×1
+- 13900T · ×1
+- 13905H · ×1
+- 13950HX · ×1
+- 13980HX · ×1
+- 13th gen · ×1
+- 14100F · ×1
+- 14100T · ×1
+- 14400F · ×1
+- 14400T · ×1
+- 14450HX · ×1
+- 14490F · ×1
+- 14500HX · ×1
+- 14500T · ×1
+- 14600K · ×1
+- 14600KF · ×1
+- 14600T · ×1
+- 14650HX · ×1
+- 14700F · ×1
+- 14700HX · ×1
+- 14700K · ×1
+- 14700KF · ×1
+- 14700T · ×1
+- 14790F · ×1
+- 14900F · ×1
+- 14900HX · ×1
+- 14900K · ×1
+- 14900KF · ×1
+- 14900KS · ×1
+- 14900T · ×1
+- 14th gen · ×1
+- 150U · ×1
+- 155H · ×1
+- 155HL · ×1
+- 155U · ×1
+- 155UL · ×1
+- 15–25 MB L3 cache · ×1
+- 16-bit · ×1
+- 16-bit internal architecture · ×1
+- 164U · ×1
+- 165H · ×1
+- 165HL · ×1
+- 165U · ×1
+- 165UL · ×1
+- 185H · ×1
+- 1st gen · ×1
+- 2,300 transistors at 10 μm · ×1
+- 2-channel DDR3-1066 · ×1
+- 2-channel DDR3-1333 · ×1
+- 2-channel DDR3-1333 for G2000 series · ×1
+- 2-channel DDR3-1600 · ×1
+- 2-channel DDR3-1600 for G2100 series · ×1
+- 2-channel DDR3L-1333/1600 · ×1
+- 201E · ×1
+- 201TE · ×1
+- 210H · ×1
+- 211E · ×1
+- 211TE · ×1
+- 213PE · ×1
+- 213PTE · ×1
+- 220H · ×1
+- 220U · ×1
+- 221E · ×1
+- 221TE · ×1
+- 223PE · ×1
+- 223PQE · ×1
+- 223PTE · ×1
+- 225F · ×1
+- 225H · ×1
+- 225U · ×1
+- 226V · ×1
+- 228V · ×1
+- 235H · ×1
+- 235HX · ×1
+- 235T · ×1
+- 235U · ×1
+- 236V · ×1
+- 238V · ×1
+- 240H · ×1
+- 242-pin Slot 1 SEPP · ×1
+- 245HX · ×1
+- 245K · ×1
+- 245KF · ×1
+- 245T · ×1
+- 250H · ×1
+- 250U · ×1
+- 251E · ×1
+- 251HX · ×1
+- 251TE · ×1
+- 253PE · ×1
+- 253PQE · ×1
+- 253PTE · ×1
+- 255H · ×1
+- 255HX · ×1
+- 255U · ×1
+- 256V · ×1
+- 258V · ×1
+- 265F · ×1
+- 265H · ×1
+- 265HX · ×1
+- 265K · ×1
+- 265KF · ×1
+- 265T · ×1
+- 265U · ×1
+- 266V · ×1
+- 268V · ×1
+- 270H · ×1
+- 273PE · ×1
+- 273PQE · ×1
+- 273PTE · ×1
+- 275,000 transistors at 1 μm · ×1
+- 275HX · ×1
+- 285H · ×1
+- 285HX · ×1
+- 285K · ×1
+- 285T · ×1
+- 288V · ×1
+- 29,000 transistors at 3 μm · ×1
+- 2nd gen · ×1
+- 2× 2 MB · ×1
+- 3,000 transistors · ×1
+- 3,500 transistors at 10 μm · ×1
+- 300T · ×1
+- 31W TDP · ×1
+- 32+32 KB · ×1
+- 32+32 KB L1 cache · ×1
+- 32-bit · ×1
+- 32-bit RISC microprocessor based on the ARM architecture · ×1
+- 32-bit internal architecture · ×1
+- 336H · ×1
+- 338H · ×1
+- 350J · ×1
+- 356H · ×1
+- 358H · ×1
+- 360J · ×1
+- 366H · ×1
+- 368H · ×1
+- 378H · ×1
+- 3855U · ×1
+- 3865U · ×1
+- 386H · ×1
+- 388H · ×1
+- 3955U · ×1
+- 3965U · ×1
+- 3B series computers · ×1
+- 3rd gen · ×1
+- 3–6× the performance of the 8086 · ×1
+- 4,500 transistors at 6 μm · ×1
+- 4-channel DDR3-1600 · ×1
+- 4-channel DDR4-2133/2400 · ×1
+- 4405U · ×1
+- 4405Y · ×1
+- 4410Y · ×1
+- 4415U · ×1
+- 4415Y · ×1
+- 4th gen · ×1
+- 50× performance of the 8088 · ×1
+- 533/667 MHz front-side bus · ×1
+- 55,000 transistors · ×1
+- 5th gen · ×1
+- 6,500 transistors at 3 μm · ×1
+- 6006U · ×1
+- 6098P · ×1
+- 6100H · ×1
+- 6100T · ×1
+- 6100U · ×1
+- 6157U · ×1
+- 6167U · ×1
+- 6200U · ×1
+- 6260U · ×1
+- 6267U · ×1
+- 6287U · ×1
+- 6300HQ · ×1
+- 6300T · ×1
+- 6300U · ×1
+- 6350HQ · ×1
+- 6360U · ×1
+- 64-bit · ×1
+- 6400T · ×1
+- 6402P · ×1
+- 6440HQ · ×1
+- 6500T · ×1
+- 6500U · ×1
+- 6560U · ×1
+- 6567U · ×1
+- 6585R · ×1
+- 6600K · ×1
+- 6600T · ×1
+- 6600U · ×1
+- 6650U · ×1
+- 6660U · ×1
+- 6685R · ×1
+- 6700HQ · ×1
+- 6700K · ×1
+- 6700T · ×1
+- 6770HQ · ×1
+- 6785R · ×1
+- 6820HK · ×1
+- 6820HQ · ×1
+- 6870HQ · ×1
+- 6920HQ · ×1
+- 6960E+ · ×1
+- 6970E+ · ×1
+- 6970HQ · ×1
+- 6980E+ · ×1
+- 6990E+ · ×1
+- 6Y30 · ×1
+- 6Y54 · ×1
+- 6Y57 · ×1
+- 6Y75 · ×1
+- 6th gen · ×1
+- 7100T · ×1
+- 7100U · ×1
+- 7101E · ×1
+- 7101TE · ×1
+- 7130U · ×1
+- 7167U · ×1
+- 7200U · ×1
+- 720QM · ×1
+- 7260U · ×1
+- 7267U · ×1
+- 7287U · ×1
+- 7300HQ · ×1
+- 7300T · ×1
+- 7300U · ×1
+- 7360U · ×1
+- 7400T · ×1
+- 740QM · ×1
+- 7500T · ×1
+- 7500U · ×1
+- 7560U · ×1
+- 7567U · ×1
+- 7600K · ×1
+- 7600T · ×1
+- 7600U · ×1
+- 7660U · ×1
+- 7700HQ · ×1
+- 7700K · ×1
+- 7700T · ×1
+- 7740X · ×1
+- 7800X · ×1
+- 7820HK · ×1
+- 7820HQ · ×1
+- 7900X · ×1
+- 7920X · ×1
+- 7940X · ×1
+- 7960X · ×1
+- 7Y30 · ×1
+- 7Y54 · ×1
+- 7Y57 · ×1
+- 7Y75 · ×1
+- 7th gen · ×1
+- 80386DX · ×1
+- 80386EX · ×1
+- 80386SL · ×1
+- 80386SX · ×1
+- 80387DX · ×1
+- 80387SX · ×1
+- 80486DX · ×1
+- 80486DX2 · ×1
+- 80486DX4 · ×1
+- 80486SL · ×1
+- 80486SX · ×1
+- 80C187 · ×1
+- 8100B · ×1
+- 8100H · ×1
+- 8100T [ 20 ] · ×1
+- 8109U · ×1
+- 8130U · ×1
+- 8140U · ×1
+- 8200Y · ×1
+- 820QM · ×1
+- 8210Y · ×1
+- 8250U · ×1
+- 8257U · ×1
+- 8259U · ×1
+- 8260U · ×1
+- 8265U · ×1
+- 8269U · ×1
+- 8279U · ×1
+- 8300H · ×1
+- 8310Y · ×1
+- 8350U · ×1
+- 8365U · ×1
+- 8400B · ×1
+- 8400H · ×1
+- 8400T · ×1
+- 840QM · ×1
+- 8500T [ 19 ] · ×1
+- 8500Y · ×1
+- 855,000 transistors at 1 μm · ×1
+- 8550U · ×1
+- 8557U · ×1
+- 8559U · ×1
+- 8565U · ×1
+- 8569U · ×1
+- 8600T · ×1
+- 860S · ×1
+- 8650U · ×1
+- 8665U · ×1
+- 870/875K · ×1
+- 8700B · ×1
+- 8700K · ×1
+- 8700T [ 18 ] · ×1
+- 870S · ×1
+- 8750H · ×1
+- 8th gen · ×1
+- 9100E · ×1
+- 9100F · ×1
+- 9100T · ×1
+- 9100TE · ×1
+- 9300T · ×1
+- 9350KF · ×1
+- 9400F · ×1
+- 9400T · ×1
+- 9500E · ×1
+- 9500F · ×1
+- 9500T · ×1
+- 9500TE · ×1
+- 9600KF · ×1
+- 9600T · ×1
+- 9700E · ×1
+- 9700F · ×1
+- 9700KF · ×1
+- 9700T · ×1
+- 9700TE · ×1
+- 980X Extreme Edition · ×1
+- 9900K · ×1
+- 9900T · ×1
+- 9th gen · ×1
+- A version of the 80186 with an 8-bit external data bus · ×1
+- A100/A110 · ×1
+- ACPI · ×1
+- AMD · ×1
+- AMD 29000 · ×1
+- AMD 29005 Above without · ×1
+- AMD 29027 FPU · ×1
+- AMD 29030 · ×1
+- AMD 29050 with on-chip FPU · ×1
+- AMD 292xx embedded processor · ×1
+- AMD K5 · ×1
+- AMD K6 · ×1
+- AMD K6-2 · ×1
+- AMD K6-2+ · ×1
+- AMD K6-2-P · ×1
+- AMD K6-III · ×1
+- AMD K6-III+ · ×1
+- AMD K6-III-P · ×1
+- AMD Opteron A1100 series · ×1
+- AMD64 · ×1
+- APM · ×1
+- APU features table · ×1
+- ARM architecture · ×1
+- ARM64 · ×1
+- AT&T PC6300 / Olivetti M24 · ×1
+- AVX · ×1
+- AVX-512 · ×1
+- AVX2 · ×1
+- Abstract machine · ×1
+- Address generation unit · ×1
+- Addressable memory · ×1
+- Addressable memory 16 KB · ×1
+- Addressable memory 16 MB · ×1
+- Addressable memory 4 GB · ×1
+- Addressable memory 64 KB · ×1
+- Addressable memory 640 bytes · ×1
+- Addressing modes · ×1
+- Advanced Micro Devices · ×1
+- Advanced Programmable Interrupt Controller · ×1
+- Alchemist · ×1
+- All recalled and replaced by Itanium 2 · ×1
+- All variants have 6 GPU execution units · ×1
+- All variants have a peak TDP of 130 W · ×1
+- All-Core · ×1
+- Allendale · ×1
+- Alternating Turing machine · ×1
+- Am2902 Look-Ahead Carry Generator · ×1
+- Am2903 4-bit-slice ALU · ×1
+- Am2904 Status and Shift Control Unit · ×1
+- Am2905 Bus Transceiver · ×1
+- Am2906 Bus Transceiver with Parity · ×1
+- Am2907 Bus Transceiver with Parity · ×1
+- Am2908 Bus Transceiver with Parity · ×1
+- Am2909 4-bit-slice address sequencer · ×1
+- Am2910 12-bit address sequencer · ×1
+- Am2911 4-bit-slice address sequencer · ×1
+- Am2912 Bus Transceiver · ×1
+- Am2913 Priority Interrupt Expander · ×1
+- Am2914 Priority Interrupt Controller · ×1
+- Application-specific · ×1
+- Arithmetic logic unit · ×1
+- Arrandale · ×1
+- Array processing · ×1
+- Arrow Lake Refresh · ×1
+- Arrow Lake-HX Refresh · ×1
+- Arrow Lake-S Refresh · ×1
+- Assembly language · ×1
+- Assembly language downward compatible with 8008 · ×1
+- Associative processing · ×1
+- Atari 8-bit computers · ×1
+- Athlon 7020 APU series · ×1
+- Athlon APU series · ×1
+- Atom CE · ×1
+- Auburndale · ×1
+- BCD · ×1
+- BGA 1296 · ×1
+- BGA 1356 · ×1
+- BGA 1377 · ×1
+- BGA 1440 · ×1
+- BGA 1515 · ×1
+- BGA 1526 · ×1
+- BGA 1528 · ×1
+- Banias -512 0.13 μm process technology Introduced March 2003 · ×1
+- Banias 0.13 μm process technology Introduced March 2003 · ×1
+- Barceló Ryzen 5000 series · ×1
+- Barceló-R Ryzen 7030 series · ×1
+- Baseband processor · ×1
+- Based on Yonah core · ×1
+- Battlemage · ×1
+- Bergamo Epyc 9704 series · ×1
+- Binary decoder Address decoder · ×1
+- Bloomfield · ×1
+- Bobcat series APUs · ×1
+- Bonnell Saltwell · ×1
+- Branch prediction · ×1
+- Branch predictor · ×1
+- Branch target predictor · ×1
+- Branding · ×1
+- Braswell · ×1
+- Broadway processor · ×1
+- Broadwell · ×1
+- Broadwell-E · ×1
+- Broadwell-EP · ×1
+- Broadwell-Y · ×1
+- Broadwell-based · ×1
+- Built from the Xeon's "Gallatin" core · ×1
+- Bulldozer Series CPUs · ×1
+- CE · ×1
+- CISC · ×1
+- CMOS · ×1
+- CPU · ×1
+- Cache Acceleration Software · ×1
+- Cache performance metrics · ×1
+- California Institute of Technology · ×1
+- Cascades · ×1
+- Castle Peak Ryzen Threadripper 3000 series · ×1
+- Cedar Mill built on 0.065 μm · ×1
+- Cedarview · ×1
+- Cellular automaton · ×1
+- Central processing unit · ×1
+- Centrino · ×1
+- Cezanne Ryzen 5000 series · ×1
+- Chagall Ryzen Threadripper 5000 series · ×1
+- Chips and Technologies · ×1
+- Chipsets · ×1
+- Clarkdale · ×1
+- Clarksfield · ×1
+- Classic RISC pipeline · ×1
+- Clearwater Forest · ×1
+- Clearwater Forest-AP · ×1
+- Client Initiated Remote Access · ×1
+- Clipper architecture · ×1
+- Clock rate 2 MHz · ×1
+- Clock rate 3 MHz [ 27 ] · ×1
+- Clock rate 500 kHz · ×1
+- Clock rate 740 kHz [ a ] · ×1
+- Clock rates 6 MHz · ×1
+- Clock speed was 740 kHz · ×1
+- Clovertown · ×1
+- Cloverview · ×1
+- Code name Merced · ×1
+- Codenames · ×1
+- Coffee Lake Refresh · ×1
+- Colfax Ryzen Threadripper 2000 series · ×1
+- Comparison Addressing modes · ×1
+- Computer performance by orders of magnitude · ×1
+- Conroe-CL · ×1
+- Conroe-L · ×1
+- Contains 2× Cedar Mill dies in one package · ×1
+- Contains 2× Prescott dies in one package · ×1
+- Contains 2× Wolfdale dual-core dies in one package · ×1
+- Convera Corporation · ×1
+- Coppermine · ×1
+- Core 2 · ×1
+- Core 2 Duo E4400 · ×1
+- Core 2 Duo E4500 · ×1
+- Core 2 Duo E4600 · ×1
+- Core 2 Duo E6300 · ×1
+- Core 2 Duo E6400 · ×1
+- Core 2 Duo E6420 · ×1
+- Core 2 Duo E6550 · ×1
+- Core 2 Duo E6600 · ×1
+- Core 2 Duo E6700 · ×1
+- Core 2 Duo E6750 · ×1
+- Core 2 Duo E6800 · ×1
+- Core 2 Duo E7200 · ×1
+- Core 2 Duo E7300 · ×1
+- Core 2 Duo E7400 · ×1
+- Core 2 Duo E7500 · ×1
+- Core 2 Duo E8135 · ×1
+- Core 2 Duo E8200 · ×1
+- Core 2 Duo E8235 · ×1
+- Core 2 Duo E8300 · ×1
+- Core 2 Duo E8335 · ×1
+- Core 2 Duo E8400 · ×1
+- Core 2 Duo E8435 · ×1
+- Core 2 Duo E8500 · ×1
+- Core 2 Duo T5200 · ×1
+- Core 2 Duo T5250 · ×1
+- Core 2 Duo T5270 · ×1
+- Core 2 Duo T5300 · ×1
+- Core 2 Duo T5450 · ×1
+- Core 2 Duo T5500 · ×1
+- Core 2 Duo T5550 · ×1
+- Core 2 Duo T7100 · ×1
+- Core 2 Duo T7200 · ×1
+- Core 2 Duo T7250 · ×1
+- Core 2 Duo T7300 · ×1
+- Core 2 Duo T7400 · ×1
+- Core 2 Duo T7500 · ×1
+- Core 2 Duo T7600 · ×1
+- Core 2 Duo T7700 · ×1
+- Core 2 Extreme QX9650 · ×1
+- Core 2 Extreme X7800 2.60 GHz · ×1
+- Core 2 Quad Q9650 · ×1
+- Core 2 Quad Q9700 · ×1
+- Core 2 Quad Q9705 · ×1
+- Core 3 · ×1
+- Core 5 · ×1
+- Core 7 · ×1
+- Core 9 · ×1
+- Core Series 2 Plus · ×1
+- Core Ultra 1st gen · ×1
+- Core i 14th generation · ×1
+- Core i 6th generation · ×1
+- Core i 8th generation · ×1
+- Core i3 · ×1
+- Core i5 · ×1
+- Core i7 · ×1
+- Core i9 · ×1
+- Core m3 · ×1
+- Core m5 · ×1
+- Core m7 · ×1
+- Core-based · ×1
+- Covington · ×1
+- Cranford · ×1
+- Cranford Introduced April 2005 · ×1
+- Cranford with 8 MB of L3 cache · ×1
+- Crestmont · ×1
+- Current products · ×1
+- Cycles per instruction · ×1
+- D · ×1
+- DDR · ×1
+- DDR5 · ×1
+- DMA · ×1
+- DMI · ×1
+- DMI 3.0 · ×1
+- DX2 · ×1
+- DX4 · ×1
+- Deeper sleep power 2.9 W · ×1
+- Depletion load NMOS logic · ×1
+- Depletion-mode nMOS · ×1
+- Deschutes · ×1
+- Desktop CPU quad-core · ×1
+- Deterministic finite automaton · ×1
+- Developed in tandem with 4004 · ×1
+- Die shrink of Kentsfield · ×1
+- Die shrink of Prescott-2M · ×1
+- Digital electronics · ×1
+- Digital signal processor · ×1
+- Direct Media Interface · ×1
+- Discontinued · ×1
+- Dothan -1024 90 nm process technology 64 KB L1 cache · ×1
+- Downward binary compatible with the 8080 · ×1
+- Dragon Range Ryzen 7045 series · ×1
+- Dual-Core · ×1
+- Dual-core · ×1
+- Dual-core Xeon 5000 series · ×1
+- Dual-core Xeon 7000 series · ×1
+- Dual-core Xeon 7100-series · ×1
+- Dual-core microprocessor · ×1
+- Dunnington · ×1
+- Dunnington-QC · ×1
+- Dynamic frequency scaling · ×1
+- Dynamic video memory technology · ×1
+- Dynamic voltage scaling · ×1
+- E5506 · ×1
+- EIST · ×1
+- EPIC · ×1
+- EX · ×1
+- EXL 100 · ×1
+- Electronic Arrays 9002 · ×1
+- Electronics portal · ×1
+- Embedded CPUs Core i7-57nnEQ · ×1
+- Enabled Hyper-Threading · ×1
+- Enhanced Intel SpeedStep Technology · ×1
+- Enhancement load NMOS logic · ×1
+- Enhancement load PMOS logic · ×1
+- Epiphany architecture · ×1
+- Epyc 7001 series · ×1
+- Epyc 7002 series · ×1
+- Epyc 7003 series · ×1
+- Epyc 7003X series · ×1
+- Epyc 8004 series · ×1
+- Epyc 9004 series · ×1
+- Epyc 9004X series · ×1
+- Epyc 9704 series · ×1
+- Espresso processor · ×1
+- Execute Disable Bit · ×1
+- External address bus width · ×1
+- External bus width · ×1
+- External data bus width · ×1
+- Extreme Edition · ×1
+- FC-PGA · ×1
+- FC-PGA2 · ×1
+- FOCUS 32-bit stack architecture · ×1
+- FPU · ×1
+- FX · ×1
+- FX "Bulldozer" Interlagos · ×1
+- Family 15 Model 4 · ×1
+- Family 15 model 1 · ×1
+- Family 15 model 2 · ×1
+- Family 4 model 1 · ×1
+- Family 4 model 2 · ×1
+- Family 4 model 3 · ×1
+- Family 4 model 4 · ×1
+- Family 4 model 8 · ×1
+- Family 5 model 1 · ×1
+- Family 5 model 2 · ×1
+- Family 6 Model E · ×1
+- Family 6 model 1 · ×1
+- Family 6 model 10 · ×1
+- Family 6 model 11 · ×1
+- Family 6 model 13 · ×1
+- Family 6 model 3 · ×1
+- Family 6 model 5 · ×1
+- Family 6 model 6 · ×1
+- Family 6 model 7 · ×1
+- Family 6 model 8 · ×1
+- Family 6 model 9 · ×1
+- Finite-state machine · ×1
+- Finite-state machine with datapath · ×1
+- First x86 chip to handle 32-bit data sets · ×1
+- Flexible Display Interface · ×1
+- FlightLinux · ×1
+- Floating-point operations per second · ×1
+- Floating-point unit · ×1
+- Flynn's taxonomy · ×1
+- Founders · ×1
+- Front-side bus replaced with QuickPath up to 6.4 GT/s · ×1
+- Functional units · ×1
+- G2010 · ×1
+- G2020 · ×1
+- G2030 · ×1
+- G2030T · ×1
+- G2100T · ×1
+- G2120 · ×1
+- G2120T · ×1
+- G2130 · ×1
+- G2140 · ×1
+- G3 · ×1
+- G3 EXTREME · ×1
+- G3900 · ×1
+- G3900E · ×1
+- G3900T · ×1
+- G3900TE · ×1
+- G3902E · ×1
+- G3920 · ×1
+- G3930 · ×1
+- G3930T · ×1
+- G4400 · ×1
+- G4400T · ×1
+- G4400TE · ×1
+- G4500 · ×1
+- G4500T · ×1
+- G4520 · ×1
+- G4560 · ×1
+- G4560T · ×1
+- G460 · ×1
+- G4600 · ×1
+- G4600T · ×1
+- G465 · ×1
+- G470 · ×1
+- G530 · ×1
+- G530T · ×1
+- G540 · ×1
+- G540T · ×1
+- G550 · ×1
+- G550T · ×1
+- G555 · ×1
+- G5900 · ×1
+- G5900T · ×1
+- G5905 · ×1
+- G5905T · ×1
+- G5920 · ×1
+- G5925 · ×1
+- G620 · ×1
+- G622 · ×1
+- G630 · ×1
+- G630T · ×1
+- G632 · ×1
+- G640 · ×1
+- G6400 · ×1
+- G6400T · ×1
+- G640T · ×1
+- G645 · ×1
+- G645T · ×1
+- G6500 · ×1
+- G6500T · ×1
+- G6600 · ×1
+- G6900 · ×1
+- G6900T · ×1
+- G6960 · ×1
+- G7400 · ×1
+- G7400T · ×1
+- G840 · ×1
+- G850 · ×1
+- G860 · ×1
+- G860T · ×1
+- G870 · ×1
+- GB · ×1
+- GMA · ×1
+- GPU · ×1
+- Gainestown · ×1
+- Gallatin · ×1
+- General Instrument · ×1
+- Genoa Epyc 9004 series · ×1
+- Genoa-X Epyc 9004X series · ×1
+- Golden Cove Raptor Cove · ×1
+- Goldmont · ×1
+- Gracemont · ×1
+- Gracemont Crestmont · ×1
+- Granite Ridge Ryzen 9000 series · ×1
+- Graphics · ×1
+- Graphics processing unit · ×1
+- Gulftown · ×1
+- HAL Computer Systems · ×1
+- HD 2000 · ×1
+- Hardware accelerators · ×1
+- Hardware security module · ×1
+- Hardware support for fault tolerance · ×1
+- Hardwired control unit · ×1
+- Harpertown · ×1
+- Harris Corporation · ×1
+- Harvard architecture · ×1
+- Harvard modified · ×1
+- Haswell Broadwell · ×1
+- Haswell-E · ×1
+- Haswell-EN · ×1
+- Haswell-EP · ×1
+- Haswell-EX · ×1
+- Haswell-H · ×1
+- Haswell-based · ×1
+- Havendale · ×1
+- Hawk Point Ryzen 8040/8045 series · ×1
+- Heart of the Intel mobile Centrino system · ×1
+- Heterogeneous architecture · ×1
+- High-Tech Employee Antitrust Litigation · ×1
+- History of general-purpose CPUs · ×1
+- History of the transistor · ×1
+- Hyper-Threading · ×1
+- Hyper-Threading is included · ×1
+- Hyper-Threading is included in some models · ×1
+- Hypercomputation · ×1
+- Hypercube · ×1
+- I/O Acceleration Technology · ×1
+- IA-32 · ×1
+- IA-32 Execution Layer · ×1
+- IA-64 · ×1
+- IBM · ×1
+- IBM PC · ×1
+- IBM PC AT · ×1
+- IBM Q processors · ×1
+- IBM z9 · ×1
+- IGP · ×1
+- II · ×1
+- III · ×1
+- IM Flash Technologies · ×1
+- INS · ×1
+- IXP1200 · ×1
+- Improved version of Paxville MP · ×1
+- Initial version 80860XR Introduced February 26 · ×1
+- Inside Films Inside · ×1
+- Instruction cache · ×1
+- Instruction decoder · ×1
+- Instruction pipelining · ×1
+- Instruction set architectures · ×1
+- Instruction sets · ×1
+- Instruction unit · ×1
+- Instructions per cycle · ×1
+- Instructions per second · ×1
+- Integrated GPU Intel HD Graphics 4000 · ×1
+- Integrated GPU Intel HD Graphics 530 · ×1
+- Integrated HD GPU · ×1
+- Integrated circuit · ×1
+- Integrated circuit 3D · ×1
+- Integrated memory controller · ×1
+- Intel "Broadwell · ×1
+- Intel "Cannon Lake · ×1
+- Intel "Sandy Bridge · ×1
+- Intel "Westmere · ×1
+- Intel 3 · ×1
+- Intel Architecture Labs · ×1
+- Intel Celeron 220 · ×1
+- Intel Celeron 420 · ×1
+- Intel Celeron 430 · ×1
+- Intel Celeron 440 · ×1
+- Intel Celeron E1200 · ×1
+- Intel Celeron E1400 · ×1
+- Intel Celeron E1500 · ×1
+- Intel Celeron E3200 · ×1
+- Intel Celeron E3300 · ×1
+- Intel Celeron E3400 · ×1
+- Intel Clear Video · ×1
+- Intel Cluster Ready · ×1
+- Intel Compute Stick · ×1
+- Intel Core Duo L2300 1.5 GHz · ×1
+- Intel Core Duo L2400 1.66 GHz · ×1
+- Intel Core Duo L2500 1.83 GHz · ×1
+- Intel Core Duo T2050 1.6 GHz · ×1
+- Intel Core Duo T2080 1.73 GHz · ×1
+- Intel Core Duo T2300 1.66 GHz · ×1
+- Intel Core Duo T2300e 1.66 GHz · ×1
+- Intel Core Duo T2400 1.83 GHz · ×1
+- Intel Core Duo T2450 2 GHz · ×1
+- Intel Core Duo T2500 2 GHz · ×1
+- Intel Core Duo T2600 2.16 GHz · ×1
+- Intel Core Duo U2500 1.2 GHz · ×1
+- Intel Core Solo T1200 1.5 GHz [ 33 ] · ×1
+- Intel Core Solo T1300 1.66 GHz · ×1
+- Intel Core Solo T1350 1.86 GHz · ×1
+- Intel Corp. v. Advanced Micro Devices · ×1
+- Intel Corp. v. Hamidi · ×1
+- Intel Corporation Inc. v CPM United Kingdom Ltd · ×1
+- Intel Developer Forum · ×1
+- Intel Display Power Saving Technology · ×1
+- Intel Extended Memory 64 Technology · ×1
+- Intel Extreme Masters · ×1
+- Intel Foundation Achievement Award · ×1
+- Intel International Science and Engineering Fair · ×1
+- Intel Iris Xe graphics · ×1
+- Intel Management Engine · ×1
+- Intel Management Engine introduced · ×1
+- Intel Mobile Communications · ×1
+- Intel Modular Server System · ×1
+- Intel Outstanding Researcher Award · ×1
+- Intel OverDrive processor · ×1
+- Intel PRO/Wireless · ×1
+- Intel Pentium E2140 · ×1
+- Intel Pentium E2160 · ×1
+- Intel Pentium E2180 · ×1
+- Intel Pentium E2200 · ×1
+- Intel Pentium E2210 · ×1
+- Intel Pentium E5200 · ×1
+- Intel Pentium E5300 · ×1
+- Intel Pentium E5400 · ×1
+- Intel Pentium E5500 · ×1
+- Intel Pentium E5700 · ×1
+- Intel Pentium E5800 · ×1
+- Intel Pentium E6300 · ×1
+- Intel Pentium E6500 · ×1
+- Intel Pentium E6600 · ×1
+- Intel Pentium E6700 · ×1
+- Intel Processors information · ×1
+- Intel Quick Sync Video · ×1
+- Intel SHA extensions · ×1
+- Intel Tera-Scale · ×1
+- Intel Trusted Execution Technology · ×1
+- Intel Turbo Boost Technology · ×1
+- Intel Upgrade Service · ×1
+- Intel processors · ×1
+- Intel system development kit · ×1
+- Intel740 · ×1
+- Interrupt features were available · ×1
+- Introduced 16 March 2010 · ×1
+- Introduced 3rd quarter · ×1
+- Introduced April · ×1
+- Introduced April 1 · ×1
+- Introduced April 10 · ×1
+- Introduced April 22 · ×1
+- Introduced April 5 · ×1
+- Introduced August 1994 · ×1
+- Introduced August 23 · ×1
+- Introduced December 13 · ×1
+- Introduced February 1 · ×1
+- Introduced February 20 · ×1
+- Introduced February 2004 · ×1
+- Introduced January · ×1
+- Introduced January 16 · ×1
+- Introduced January 2010 · ×1
+- Introduced January 21 · ×1
+- Introduced July 2002 · ×1
+- Introduced July 27 · ×1
+- Introduced June 1 · ×1
+- Introduced June 16 · ×1
+- Introduced June 26 · ×1
+- Introduced June 29 · ×1
+- Introduced June 8 · ×1
+- Introduced March 1976 · ×1
+- Introduced March 22 · ×1
+- Introduced March 29 · ×1
+- Introduced March 3 · ×1
+- Introduced March 7 · ×1
+- Introduced May 7 · ×1
+- Introduced November · ×1
+- Introduced November 1 · ×1
+- Introduced November 17 · ×1
+- Introduced November 9 · ×1
+- Introduced October 15 · ×1
+- Introduced October 17 · ×1
+- Introduced Q2'13 · ×1
+- Introduced Q2'15 · ×1
+- Introduced Q2'16 · ×1
+- Introduced Q3'15 · ×1
+- Introduced September · ×1
+- Introduced September 2003 · ×1
+- Introduced September 8 · ×1
+- Introduced in 1974 by Intel · ×1
+- Introduced on January 7 · ×1
+- Iris Xe Graphics · ×1
+- Irwindale · ×1
+- Irwindale Introduced 2004 · ×1
+- Italics indicates an upcoming architecture · ×1
+- Itanium "Montecito · ×1
+- Itanium "Poulson · ×1
+- Itanium "Tukwila · ×1
+- Ivy Bridge-based · ×1
+- JSTOR · ×1
+- JTAG · ×1
+- Jaguar series APUs · ×1
+- K10 · ×1
+- K12 · ×1
+- K5 · ×1
+- K6 · ×1
+- K6-2 · ×1
+- K6-III · ×1
+- K8 · ×1
+- K9 · ×1
+- KB · ×1
+- Kentsfield · ×1
+- L2 cache was 256 KB Advanced Transfer cache · ×1
+- L5508 · ×1
+- LGA 1151 · ×1
+- LGA 1200 · ×1
+- LGA 1700 · ×1
+- LGA 2066 · ×1
+- LGA 771 · ×1
+- LGA 775 · ×1
+- LPDDR5X · ×1
+- Lakefield · ×1
+- Larrabee · ×1
+- Later renamed Intel386 DX · ×1
+- Later renamed Intel386 SX · ×1
+- Later renamed the iAPX 188 · ×1
+- Later renamed the iAPX 86 [ 29 ] · ×1
+- Later renamed the iAPX 88 [ 29 ] · ×1
+- Later renamed to iAPX 186 · ×1
+- LatticeMico32 32-bit · ×1
+- LatticeMico8 8-bit · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Level 1 cache of 8 KB on chip · ×1
+- Lincroft · ×1
+- List of AMD Athlon 64 processors · ×1
+- List of AMD Athlon X2 processors · ×1
+- List of AMD Athlon XP processors · ×1
+- List of AMD Athlon processors · ×1
+- List of AMD CPU microarchitectures · ×1
+- List of AMD Duron processors · ×1
+- List of AMD FX processors · ×1
+- List of AMD K5 processors · ×1
+- List of AMD Opteron processors · ×1
+- List of AMD Phenom processors · ×1
+- List of AMD Ryzen processors · ×1
+- List of AMD Sempron processors · ×1
+- List of AMD Turion processors · ×1
+- List of AMD accelerated processing units · ×1
+- List of AMD chipsets · ×1
+- List of AMD mobile processors · ×1
+- List of AMD processors · ×1
+- List of AMD processors with 3D graphics · ×1
+- List of Freescale products · ×1
+- List of Intel Atom processors · ×1
+- List of Intel CPU microarchitectures · ×1
+- List of Intel Celeron processors · ×1
+- List of Intel Core 2 processors · ×1
+- List of Intel Core M processors · ×1
+- List of Intel Core desktop processors · ×1
+- List of Intel Core embedded processors · ×1
+- List of Intel Core i3 processors · ×1
+- List of Intel Core i5 processors · ×1
+- List of Intel Core i7 processors · ×1
+- List of Intel Core i9 processors · ×1
+- List of Intel Core mobile processors · ×1
+- List of Intel Core processors · ×1
+- List of Intel Itanium processors · ×1
+- List of Intel Pentium 4 processors · ×1
+- List of Intel Pentium D processors · ×1
+- List of Intel Pentium II processors · ×1
+- List of Intel Pentium III processors · ×1
+- List of Intel Pentium M processors · ×1
+- List of Intel Pentium Pro processors · ×1
+- List of Intel Pentium processors · ×1
+- List of Intel Xeon processors · ×1
+- List of Intel cores · ×1
+- List of Intel graphics processing units · ×1
+- List of Intel manufacturing sites · ×1
+- List of Intel microprocessors · ×1
+- List of Intel processors · ×1
+- List of NXP products · ×1
+- List of PowerPC processors · ×1
+- List of VIA C3 microprocessors · ×1
+- List of VIA C7 microprocessors · ×1
+- List of VIA Eden microprocessors · ×1
+- List of VIA microprocessors · ×1
+- List of mergers and acquisitions by Intel · ×1
+- List of quantum processors · ×1
+- List of semiconductor fabrication plants · ×1
+- Litigation · ×1
+- Logic gate Quantum · ×1
+- Lucienne Ryzen 5000 APU series · ×1
+- Lynnfield · ×1
+- MB · ×1
+- MCS-151 · ×1
+- MCS-251 · ×1
+- MCS-48 · ×1
+- MCS-51 · ×1
+- MCS-96 · ×1
+- MIPS · ×1
+- MIPS Computer Systems · ×1
+- MIPS Technologies · ×1
+- MIPS32 · ×1
+- MMX · ×1
+- MP · ×1
+- MP version of Nocona · ×1
+- MP version of Presler · ×1
+- MP-capable version of Paxville DP · ×1
+- Mac transition to Intel processors · ×1
+- Madison 1.67 GHz · ×1
+- Many variants identified by two-letter suffixes · ×1
+- Math coprocessor on chip · ×1
+- Matisse Ryzen 3000 series · ×1
+- McKinley · ×1
+- McKinley 900 MHz 1.5 MB cache · ×1
+- Memory access NUMA · ×1
+- Memory address register · ×1
+- Memory dependence prediction · ×1
+- Memory hierarchy · ×1
+- Memory hierarchy Virtual memory · ×1
+- Memory management unit · ×1
+- Mendocino · ×1
+- Merom-L 65 nm process technology 64 KB L1 cache · ×1
+- Merrifield · ×1
+- Micro-FCBGA · ×1
+- Micro-FCPGA · ×1
+- MicroBlaze 32-bit · ×1
+- MicroVax II 78032 · ×1
+- Microarchitecture · ×1
+- Microarchitectures · ×1
+- Microcoded operating system primitives · ×1
+- Microprocessor chronology · ×1
+- Microprocessor § History · ×1
+- Microprocessor/Co-processor/Microcontroller families · ×1
+- Milan Epyc 7003 series · ×1
+- Milan-X Epyc 7003X series · ×1
+- Mobile Athlon 64 · ×1
+- Mobile Athlon XP · ×1
+- Mobile CPUs Celeron 32nnU · ×1
+- Mobileye · ×1
+- Montecito · ×1
+- Montvale · ×1
+- Moorefield · ×1
+- Mostly compatible with AMD 's AMD64 architecture · ×1
+- Motorola 68000 series · ×1
+- Multi-chip module · ×1
+- Multichip Module · ×1
+- N100 · ×1
+- N150 · ×1
+- N200 · ×1
+- N250 · ×1
+- N300 · ×1
+- N305 · ×1
+- N3350 · ×1
+- N350 · ×1
+- N355 · ×1
+- N50 · ×1
+- N95 · ×1
+- N97 · ×1
+- NEC V20 · ×1
+- NEC V25 · ×1
+- NEC V40 · ×1
+- NEC V50 · ×1
+- NPU · ×1
+- Naples Epyc 7001 series · ×1
+- Narrower buses enable low-cost 32-bit processing · ×1
+- National Semiconductor · ×1
+- National Semiconductor NS32000 · ×1
+- Nehalem Westmere · ×1
+- Nehalem-based · ×1
+- NetBurst · ×1
+- NetBurst-based · ×1
+- Network on a chip · ×1
+- Network processor · ×1
+- New instruction set · ×1
+- No Hyper-Threading · ×1
+- No Integrated GPU · ×1
+- No integrated GPU · ×1
+- No math co-processor · ×1
+- Nocona Introduced 2004 · ×1
+- Nondeterministic Turing machine · ×1
+- Northwood · ×1
+- Notes sandpile.org for x86 processor information · ×1
+- OPD Mini Processor · ×1
+- OS · ×1
+- OS/2 · ×1
+- OTP · ×1
+- Object/capability architecture · ×1
+- Official designation now Xeon · ×1
+- Officially named Intel486 DX · ×1
+- Officially named Intel486 DX2 · ×1
+- Officially named Intel486 DX4 · ×1
+- Officially named Intel486 SL · ×1
+- Officially named Intel486 SX · ×1
+- Omni-Path · ×1
+- On-chip peripherals · ×1
+- One terabyte virtual address space · ×1
+- Operand forwarding · ×1
+- Opteron "Athens · ×1
+- Opteron "Barcelona · ×1
+- Opteron "Istanbul · ×1
+- Opteron "Magny-cours · ×1
+- Opteron "Shanghai · ×1
+- Organic Land Grid Array · ×1
+- Originally designed to be used in Busicom calculator · ×1
+- Orthogonal instruction set · ×1
+- OverDrive · ×1
+- P5 · ×1
+- P54C · ×1
+- P54CS · ×1
+- P55C · ×1
+- P6 · ×1
+- P6-based · ×1
+- PA-7000 PA-RISC Version 1.0 · ×1
+- PA-7100 PA-RISC Version 1.1 · ×1
+- PA-8000 PA-RISC Version 2.0 · ×1
+- PII Xeon Variants 400 MHz introduced June 29 · ×1
+- PIII Xeon Introduced October 25 · ×1
+- PMOS · ×1
+- POWER2 Super Chip · ×1
+- PS/2 · ×1
+- Package dimensions 2.16 in × 2.16 in · ×1
+- Package on a package · ×1
+- Panther Lake High Power · ×1
+- Pascal MicroEngine · ×1
+- Penryn-3M · ×1
+- Penryn-L · ×1
+- Penryn-QC · ×1
+- Pentium Dual-Core · ×1
+- Pentium Extreme Edition · ×1
+- Pentium Original i586 · ×1
+- Pentium Pro with MMX and improved 16-bit performance · ×1
+- Pentium with MMX Technology · ×1
+- Performance acceleration technology · ×1
+- Performance increase of 60% over similarly clocked Prescott · ×1
+- Performance per watt · ×1
+- Physics processing unit · ×1
+- Pineview · ×1
+- Pinnacle Ridge Ryzen 2000 series · ×1
+- Pipelined processing · ×1
+- Pipelining Scalar · ×1
+- Potomac Introduced April 2005 · ×1
+- Power <1 watt in battery optimized mode · ×1
+- Power management · ×1
+- Precursor to Pentium II and III · ×1
+- Predominantly used in embedded systems · ×1
+- Prescott · ×1
+- Prescott-2M built on 0.09 μm · ×1
+- Prestonia · ×1
+- Primarily used in server systems · ×1
+- Probabilistic Turing machine · ×1
+- Processor Family · ×1
+- Processor branding · ×1
+- Processor branding and model · ×1
+- Processor design · ×1
+- Processor family · ×1
+- Processor package Organic Land Grid Array 603 · ×1
+- Processor package Style was PGA423 · ×1
+- Processor performance · ×1
+- Processor register · ×1
+- Processor technologies · ×1
+- Processors · ×1
+- Process–architecture–optimization model · ×1
+- Products · ×1
+- Program memory 4 KB · ×1
+- Programmable memory size · ×1
+- Programming Textfiles · ×1
+- Puma series APUs · ×1
+- Quad-core · ×1
+- Quantum cellular automaton · ×1
+- QuickPath · ×1
+- QuickPath up to 6.4 GT/s · ×1
+- RAM · ×1
+- RCL/RCR/ROL/ROR/SHL/SHR/SAL/SAR reg · ×1
+- RDIMM · ×1
+- RISC · ×1
+- RISC -like 32-bit architecture · ×1
+- RISC Single Chip · ×1
+- ROM · ×1
+- Radio Shack Model 100 portable · ×1
+- Random-access stored program · ×1
+- Rangeley · ×1
+- Raphael Ryzen 7000 series · ×1
+- RapidCAD · ×1
+- Raptor Lake-H Re-Refresh · ×1
+- Raptor Lake-HX Refresh · ×1
+- Raptor Lake-S Refresh · ×1
+- Raptor Lake-U Re-Refresh · ×1
+- Raptor Lake-U Refresh · ×1
+- Re-Refreshes of Raptor Lake-H · ×1
+- Re-Refreshes of Raptor Lake-U · ×1
+- Recon Instruments · ×1
+- Regeneron Science Talent Search · ×1
+- Register machines · ×1
+- Register machines Counter · ×1
+- Register renaming · ×1
+- Released July 2002 · ×1
+- Rembrandt Ryzen 6000 series · ×1
+- Rembrandt-R Ryzen 7035 series · ×1
+- Replaced by much more successful 80386EX from 1994 · ×1
+- Required two support chips versus 20 for the 8008 · ×1
+- Reservation station · ×1
+- Revised data prefetch unit · ×1
+- Rome Epyc 7002 series · ×1
+- Runs at twice the speed of the external bus · ×1
+- Runs on 3.3 volts · ×1
+- Ryzen 1000 series · ×1
+- Ryzen 2000 series · ×1
+- Ryzen 3000 APU series · ×1
+- Ryzen 3000 series · ×1
+- Ryzen 5000 APU series · ×1
+- Ryzen 5000 series · ×1
+- Ryzen 6000 series · ×1
+- Ryzen 7000 series · ×1
+- Ryzen 7020 APU series · ×1
+- Ryzen 7030 series · ×1
+- Ryzen 7035 series · ×1
+- Ryzen 7040 series · ×1
+- Ryzen 7045 series · ×1
+- Ryzen 8000 APU series · ×1
+- Ryzen 8040/8045 series · ×1
+- Ryzen 9000 series · ×1
+- Ryzen AI 300 series · ×1
+- Ryzen Threadripper 1000 series · ×1
+- Ryzen Threadripper 2000 series · ×1
+- Ryzen Threadripper 3000 series · ×1
+- Ryzen Threadripper 5000 series · ×1
+- Ryzen Threadripper 7000 series · ×1
+- SIMD · ×1
+- SIMD Array processing · ×1
+- SL · ×1
+- SSE2 · ×1
+- SSE2 SIMD Extensions · ×1
+- SSE2 SIMD instructions · ×1
+- SSE3 · ×1
+- SSE3 SIMD instructions · ×1
+- SSE4 · ×1
+- SSE4 SIMD instructions · ×1
+- SSSE3 · ×1
+- SSSE3 SIMD instructions · ×1
+- SW-1 / SW-2 / SW-3 / SW1600 · ×1
+- SW-1 / SW-2 / SW-3 / SW1600 / SW26010 · ×1
+- SX · ×1
+- Saltwell · ×1
+- Same features as Conroe · ×1
+- Same features as Conroe but with 4 CPU cores · ×1
+- Same features as Prescott with the addition of · ×1
+- Same features as Prescott-2M · ×1
+- Same features as Wolfdale · ×1
+- Sandia National Laboratory · ×1
+- Sandy Bridge Ivy Bridge · ×1
+- Sandy Bridge-EP-8 · ×1
+- Sandy Bridge-HE-4 · ×1
+- Sandy Bridge-based · ×1
+- Santa Rosa platform · ×1
+- Saturn Nibble CPU · ×1
+- Scratchpad memory · ×1
+- Secondary storage · ×1
+- Secure cryptoprocessor · ×1
+- See 1.4 and 1.5 chips for details · ×1
+- See main entries Introduced April 2000 · ×1
+- See the 1.4 and 1.5 chips for details · ×1
+- Semiconductor device fabrication · ×1
+- Serial I/O units · ×1
+- Server processors · ×1
+- Siena Epyc 8004 series · ×1
+- Significantly more successful than the 80376 · ×1
+- Silvaco Data Systems v. Intel Corp · ×1
+- Silvermont · ×1
+- Silvermont Airmont · ×1
+- Simple Firmware Interface · ×1
+- Simultaneous Hyperthreading · ×1
+- Simultaneous and heterogenous · ×1
+- Singapore Teleview · ×1
+- Single accumulator Harvard architecture · ×1
+- Single-chip Cloud Computer · ×1
+- Skylake Cannon Lake · ×1
+- Skylake-X · ×1
+- Skylake-based · ×1
+- Slot 1 · ×1
+- Slot A · ×1
+- Smithfield · ×1
+- Socket 2011-v3 LGA · ×1
+- Socket 3 168-pin PGA Package · ×1
+- Socket 4 273 pin PGA Package · ×1
+- Socket 7 296/321 pin PGA · ×1
+- Socket 8 processor package · ×1
+- Socket M / Socket P / 479-ball Micro-FCBGA · ×1
+- Soft microprocessor · ×1
+- Software Guard Extensions · ×1
+- Sossaman · ×1
+- SpeedStep · ×1
+- Stable Image Platform Program · ×1
+- Stanford University · ×1
+- Stellarton · ×1
+- Stored-program computer · ×1
+- Storm Peak Ryzen Threadripper 7000 series · ×1
+- Streaming SIMD Extensions · ×1
+- Strix Point Ryzen AI 300 series · ×1
+- StrongARM · ×1
+- Subsidiaries · ×1
+- Sum-addressed decoder · ×1
+- Summit Ridge Ryzen 1000 series · ×1
+- Sunny Cove Cypress Cove · ×1
+- SuperH SH-1/SH-2 etc · ×1
+- Superscalar · ×1
+- Superscalar architecture · ×1
+- Supervisor Mode Access Prevention · ×1
+- Supports ACPI 2.0 and APM 1.2 System Power Management · ×1
+- Supports up to 1 GB of DDR 266 MHz memory · ×1
+- Synaptic updates per second · ×1
+- System Bus width · ×1
+- System bus clock rate 100 MHz · ×1
+- System bus clock rate 400 MHz · ×1
+- System bus clock rate 60 or 66 MHz · ×1
+- System bus clock rate 66 MHz · ×1
+- System in a package · ×1
+- System on a chip · ×1
+- System/3x0 S/360 · ×1
+- TB · ×1
+- TDP · ×1
+- TDP 130 W · ×1
+- TDP 55 W · ×1
+- TXT · ×1
+- Table of AMD processors · ×1
+- Tejas and Jayhawk · ×1
+- Tensor Processing Unit · ×1
+- Tensor processing unit · ×1
+- Teraflops Research Chip · ×1
+- Texas Instruments · ×1
+- Texas Instruments TMS1000 · ×1
+- Texas Instruments TMS1100 · ×1
+- Texas Instruments TMS320 · ×1
+- Texas Instruments TMS3556 · ×1
+- Texas Instruments TMS7000 · ×1
+- Texas Instruments TMS7020 · ×1
+- Texas Instruments TMS9900 · ×1
+- The 6xx series has 2 MB L2 cache and Intel 64 · ×1
+- The Beauty Inside · ×1
+- The Power Inside · ×1
+- The first x86 CPU · ×1
+- The only Pentium to run on 5 Volts · ×1
+- Tigerton · ×1
+- Tigerton-DC · ×1
+- Tillamook · ×1
+- Timeline of Intel · ×1
+- Timeline of instructions per second · ×1
+- Timers/counters · ×1
+- Tomasulo's algorithm · ×1
+- Tomasulo's algorithm Reservation station · ×1
+- Transactions per second · ×1
+- Transistor count · ×1
+- Transistor count per chip · ×1
+- Translation lookaside buffer · ×1
+- Transport-triggered · ×1
+- Transputer T2/T4/T8 · ×1
+- Tri-gate transistor · ×1
+- Tualatin · ×1
+- Tualatin Celeron · ×1
+- Turin Dense Epyc · ×1
+- Turin Epyc 9005 series · ×1
+- Turing machine Alternating Turing machine · ×1
+- Two CPUs on one die · ×1
+- Two cores on one die · ×1
+- U300 · ×1
+- UDIMM · ×1
+- UHD 630 · ×1
+- UHD 710 · ×1
+- UHD 730 · ×1
+- UHD 750 · ×1
+- UHD 770 · ×1
+- UHD G4 · ×1
+- ULV · ×1
+- Ultra-low-voltage · ×1
+- Up to 10× the performance of 8080 · ×1
+- Up to 10× the performance of the 8008 · ×1
+- Up to 20 MB L3 cache depending on model number · ×1
+- Upgradable with the Intel OverDrive processor · ×1
+- Used aboard several orbiting satellites and microsatellites · ×1
+- Used in IBM PC and PC-XT and compatibles · ×1
+- Used in NASA's FlightLinux project · ×1
+- Used in desktop computing and servers · ×1
+- Used in desktops · ×1
+- Used in desktops and entry-level workstations · ×1
+- Used in entry-level desktop and portable computing · ×1
+- Used in full-size and then light mobile PCs · ×1
+- Used in notebook computers · ×1
+- Used in the Intel iPSC/860 Hypercube parallel supercomputer · ×1
+- VAX DC520 "Rigel · ×1
+- VEGA Microprocessors · ×1
+- VISC architecture · ×1
+- Variant of 386SX intended for embedded systems · ×1
+- Variant of 80386SX intended for embedded systems · ×1
+- Variants · ×1
+- Variants 1.0 GHz · ×1
+- Variants 1.60 GHz · ×1
+- Variants 1133 MHz · ×1
+- Variants 150 MHz · ×1
+- Variants 2.0 GHz · ×1
+- Variants 266 MHz introduced April 15 · ×1
+- Variants 333 MHz introduced January 26 · ×1
+- Variants 500 MHz · ×1
+- Variants 533 MHz · ×1
+- Variants 600 MHz · ×1
+- Variants 650/655K · ×1
+- Variants 900 MHz · ×1
+- Variants 990X Extreme Edition · ×1
+- Variants Core 2 Duo E4700 · ×1
+- Variants Core 2 Duo E6850 · ×1
+- Variants Core 2 Duo E7600 · ×1
+- Variants Core 2 Duo E8600 · ×1
+- Variants Pentium 955 EE · ×1
+- Variants Pentium D 945 · ×1
+- Variants Xeon 5160 · ×1
+- Variants ending in 'P' and the i5-2550K have no GPU · ×1
+- Variants ending in 'T' have a peak TDP of 35 W · ×1
+- Variants i3-2100T · ×1
+- Variants i3-3220T · ×1
+- Variants i3-4370 · ×1
+- Variants i3-6098P · ×1
+- Variants i5-4460 · ×1
+- Variants i5-5575R · ×1
+- Variants i5-6300HQ · ×1
+- Variants i7-2600S · ×1
+- Variants i7-3770T · ×1
+- Variants i7-5775C · ×1
+- Variants i7-6700T · ×1
+- Vermeer Ryzen 5000 series · ×1
+- Vikram 1601 [ 3 ] [ 4 ] · ×1
+- Virtual 8086 mode · ×1
+- Virtual memory 64 TB · ×1
+- Virtual memory 64 TB [ 30 ] · ×1
+- Virtutech · ×1
+- Vision processing unit · ×1
+- Voltage identification pins · ×1
+- Western Design Center · ×1
+- Westmere · ×1
+- Westmere-EP · ×1
+- Westmere-EX · ×1
+- Whitehaven Ryzen Threadripper 1000 series · ×1
+- Widely used in IBM PC AT and AT clones contemporary to it · ×1
+- Willamette · ×1
+- Wind River Systems · ×1
+- Wolfdale · ×1
+- Wolfdale-3M · ×1
+- Wolfdale-CL · ×1
+- Wolfdale-DP · ×1
+- Woodcrest · ×1
+- X2 · ×1
+- X25-M · ×1
+- XLS 200 series multicore processor · ×1
+- XP · ×1
+- Xeon "Nehalem-EX · ×1
+- Xeon 2.0 GHz and up to 3.6 GHz Introduced September 25 · ×1
+- Xeon 6+ · ×1
+- Xeon E7 · ×1
+- Xeon Nehalem-based · ×1
+- Xeon W · ×1
+- Yonah -1024 65 nm process technology 64 KB L1 cache · ×1
+- Yorkfield · ×1
+- Yorkfield-6M · ×1
+- Z80 architecture · ×1
+- Zen 2 · ×1
+- Zen 3 · ×1
+- Zen 3+ · ×1
+- Zen 4 · ×1
+- Zen 4C · ×1
+- Zen 4c · ×1
+- Zen 5 · ×1
+- Zen 5c · ×1
+- Zen 6 · ×1
+- accumulator · ×1
+- adding citations to reliable sources · ×1
+- adding to it · ×1
+- architectural changes · ×1
+- binary compatible · ×1
+- bit slice · ×1
+- bit slicing · ×1
+- bit-slice · ×1
+- bit-slicing · ×1
+- chiplets · ×1
+- citation needed · ×1
+- clock rate · ×1
+- coherence · ×1
+- cruise missile · ×1
+- desktop · ×1
+- dual-CPU · ×1
+- dual-core · ×1
+- embedded · ×1
+- embedded systems · ×1
+- floating point units · ×1
+- front-side bus · ×1
+- frontside bus · ×1
+- hardware multiply · ×1
+- heat dissipation · ×1
+- heatsink · ×1
+- home computers · ×1
+- i3-2120T · ×1
+- i3-3240T · ×1
+- i3-6100T · ×1
+- i3-6300T · ×1
+- i386 SX · ×1
+- i486 SX · ×1
+- i5-2380P · ×1
+- i5-2400S · ×1
+- i5-2405S · ×1
+- i5-2450P · ×1
+- i5-2500K · ×1
+- i5-2500S · ×1
+- i5-2500T · ×1
+- i5-2550K · ×1
+- i5-3330S · ×1
+- i5-3350P · ×1
+- i5-3450S · ×1
+- i5-3470S · ×1
+- i5-3475S · ×1
+- i5-3550S · ×1
+- i5-3570K · ×1
+- i5-3570S · ×1
+- i5-3570T · ×1
+- i5-5675C · ×1
+- i5-5675R · ×1
+- i5-6400T · ×1
+- i5-6440hq · ×1
+- i5-6500T · ×1
+- i5-6600K · ×1
+- i5-6600T · ×1
+- i7-2600K · ×1
+- i7-2700K · ×1
+- i7-3770K · ×1
+- i7-3770S · ×1
+- i7-5775R · ×1
+- i7-6700K · ×1
+- i860 a.k.a. 80860 · ×1
+- i960 a.k.a. 80960 · ×1
+- improve it · ×1
+- improve this article · ×1
+- instruction pipeline · ×1
+- interrupt controller · ×1
+- laptop · ×1
+- list · ×1
+- list of AMD accelerated processing units · ×1
+- main entry · ×1
+- mainframe · ×1
+- market reception · ×1
+- memory management units · ×1
+- microNOVA mN601 and mN602 · ×1
+- microcontroller · ×1
+- microprocessor · ×1
+- microprocessors · ×1
+- minicomputer · ×1
+- modified · ×1
+- more citations · ×1
+- multi-chip module · ×1
+- multi-core processor · ×1
+- newspapers · ×1
+- octo-CPU · ×1
+- others variable · ×1
+- overclocking · ×1
+- paged virtual memory · ×1
+- parallel computing · ×1
+- photoresist · ×1
+- processor · ×1
+- processors · ×1
+- quad-CPU · ×1
+- reduced instruction set computer · ×1
+- replacement policies · ×1
+- sandpile.org · ×1
+- segment registers · ×1
+- semiconductor manufacturing process · ×1
+- semiconductor masking · ×1
+- silicon gates · ×1
+- soft processor · ×1
+- sq. ftP · ×1
+- stack architecture · ×1
+- steppers · ×1
+- talk page · ×1
+- traffic light · ×1
+- transistor · ×1
+- transistor-transistor logic · ×1
+- transistors · ×1
+- tri-gate transistor · ×1
+- v t e Intel processors · ×1
+- variable · ×1
+- with datapath · ×1
+- word lengths · ×1
+- workstations · ×1
+- x86 · ×1
+- x86 ULV · ×1
+- x86-64 · ×1
+- x86-64 desktop · ×1
+- x86-64 low-power · ×1
+- § Pentium II Xeon and Pentium III Xeon · ×1
+- μPD7720/μPD77C25 · ×1
+- μPD780C/μPD780C-1 · ×1
+

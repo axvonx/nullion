@@ -1,0 +1,585 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## simd-extension · Name a SIMD extension
+- 3D · ×1
+- 3D vertex transformation · ×1
+- 5C/5D</code>*"}},"i":0}}," "]}'> 5C/5D * · ×1
+- 5E/5F</code>*"}},"i":0}}," "]}'> 5E/5F * · ×1
+- 6A/6B</code>*"}},"i":0}}," "]}'> 6A/6B * · ×1
+- 6C/6D</code>*"}},"i":0}}," "]}'> 6C/6D * · ×1
+- 6E/6F</code>*"}},"i":0}}," "]}'> 6E/6F * · ×1
+- 7A/7B</code>*"}},"i":0}}," "]}'> 7A/7B * · ×1
+- 7C/7D</code>*"}},"i":0}}," "]}'> 7C/7D * · ×1
+- 7E/7F</code>*"}},"i":0}}," "]}'> 7E/7F * · ×1
+- A6 · ×1
+- A7 · ×1
+- A8 · ×1
+- A9 · ×1
+- AA · ×1
+- AB · ×1
+- ABM · ×1
+- AC · ×1
+- ACPI · ×1
+- AD · ×1
+- ADX · ×1
+- AE · ×1
+- AES · ×1
+- AF · ×1
+- AGESA · ×1
+- AI Compute Extensions · ×1
+- AMD · ×1
+- AMD Zen 5 processors · ×1
+- AMD-V · ×1
+- AMD64 · ×1
+- AMDgpu · ×1
+- AMX · ×1
+- AMX Advanced Matrix Extensions · ×1
+- AMX-TILE AMX control and tile management · ×1
+- APIs · ×1
+- APM · ×1
+- APX · ×1
+- ARC's · ×1
+- ARM · ×1
+- ARM architecture family#64/32-bit architecture · ×1
+- ARM's · ×1
+- ASF · ×1
+- ASIC · ×1
+- ASIP · ×1
+- ASTC · ×1
+- AV1 · ×1
+- AVX Advanced Vector Extensions · ×1
+- AVX-512 § New instructions by sets · ×1
+- AVX-512#New instructions by sets · ×1
+- AVX-IFMA Integer Fused Multiply Add · ×1
+- AVX-VNNI Vector Neural Network Instructions · ×1
+- AVX2 Advanced Vector Extensions 2 · ×1
+- Absoft · ×1
+- Absoft supports with · ×1
+- Absolute value of packed signed integers · ×1
+- Add packed 64-bit integers · ×1
+- Add packed signed integers with saturation · ×1
+- Add packed unsigned integers with saturation · ×1
+- Adder · ×1
+- Advanced Matrix Extensions · ×1
+- Advanced Micro Devices · ×1
+- Aligned load from memory or vector register · ×1
+- Aligned store to memory or vector register · ×1
+- Alpha · ×1
+- Alternating Turing machine · ×1
+- Analog · ×1
+- Analysis of parallel algorithms · ×1
+- Application checkpointing · ×1
+- ArcGIS · ×1
+- Array · ×1
+- Athlons · ×1
+- Automatic parallelization · ×1
+- B6 · ×1
+- B7 · ×1
+- B8 · ×1
+- B9 · ×1
+- BA · ×1
+- BB · ×1
+- BC · ×1
+- BD · ×1
+- BE · ×1
+- BF · ×1
+- BF16 · ×1
+- BMI · ×1
+- BMI1 · ×1
+- BSAFE · ×1
+- Barrel · ×1
+- Barrier · ×1
+- Binary decoder Address decoder · ×1
+- Bit · ×1
+- Bit manipulation · ×1
+- Bitwise AND between two opmask-registers · ×1
+- Bitwise AND-NOT between two opmask-registers · ×1
+- Bitwise NOT of opmask-register · ×1
+- Bitwise OR of two opmask-registers · ×1
+- Bitwise XNOR of two opmask-registers · ×1
+- Bitwise XOR of two opmask-registers · ×1
+- Bitwise ternary logic instruction · ×1
+- Blender · ×1
+- Boolean · ×1
+- Boost · ×1
+- Burroughs Scientific Processor · ×1
+- Bus · ×1
+- C++ · ×1
+- C++26 · ×1
+- CISC · ×1
+- CLMUL · ×1
+- CNVi · ×1
+- COMA · ×1
+- CPLD · ×1
+- CPU · ×1
+- CPUID · ×1
+- CUDA · ×1
+- CULV · ×1
+- CVT16/F16C · ×1
+- Cache · ×1
+- Cache performance metrics · ×1
+- Chapel · ×1
+- Charm++ · ×1
+- Cilk · ×1
+- Clang · ×1
+- Clearwater Forest · ×1
+- Common Building Block · ×1
+- Compare packed 64-bit integers for equality · ×1
+- Compare packed 64-bit signed integers for greater-than · ×1
+- Compare packed integers for equality · ×1
+- Compare packed integers for signed greater-than · ×1
+- Compare packed signed integers into opmask register · ×1
+- Compare packed unsigned integers into opmask register · ×1
+- Comparison Addressing modes · ×1
+- Compressed instructions · ×1
+- Computer cluster Beowulf cluster · ×1
+- Computer performance by orders of magnitude · ×1
+- Concatenate two 16-bit opmasks into a 32-bit opmask · ×1
+- Concatenate two 32-bit opmasks into a 64-bit opmask · ×1
+- Concatenate two 8-bit opmasks into a 16-bit opmask · ×1
+- Control · ×1
+- Conversions between vector register and opmask register · ×1
+- Convert packed signed 32-bit integers to FP32 · ×1
+- Convert packed signed 32-bit integers to FP64 · ×1
+- Convert packed unsigned integers to floating-point · ×1
+- Convert scalar unsigned integer to floating-point · ×1
+- Core · ×1
+- Counter · ×1
+- Covert packed signed integers to floating-point · ×1
+- Cracking Open The Pentium 3 · ×1
+- Cray · ×1
+- Cray-1 · ×1
+- Curie · ×1
+- Current · ×1
+- Dart · ×1
+- Data · ×1
+- Deterministic finite automaton · ×1
+- Digital · ×1
+- Digital signal processor · ×1
+- DirectX · ×1
+- Discontinued by Intel · ×1
+- Dragon · ×1
+- Dryad · ×1
+- Dynamic frequency scaling · ×1
+- EDGE · ×1
+- EPIC · ×1
+- EVEX · ×1
+- EVEX coding scheme · ×1
+- Edison · ×1
+- Esri · ×1
+- Evo · ×1
+- Extract packed floating-point sign mask · ×1
+- F16C Packed conversions between FP16 and FP32 · ×1
+- FIFO · ×1
+- FMA · ×1
+- FMA FMA4 · ×1
+- FP16 · ×1
+- FP32 · ×1
+- FP64 · ×1
+- FP8 · ×1
+- FPGA · ×1
+- FPOA · ×1
+- FPU · ×1
+- Fabric · ×1
+- Fiber · ×1
+- Finite-state machine with datapath · ×1
+- Floating-point Maximum Value [ u ] · ×1
+- Floating-point Square Root · ×1
+- Floating-point operations per second · ×1
+- FreeBSD · ×1
+- Fused Multiply Add · ×1
+- GAPP · ×1
+- GCC · ×1
+- GIMPS · ×1
+- GNU · ×1
+- GPGPU · ×1
+- GPUOpen · ×1
+- Galileo · ×1
+- Gather · ×1
+- Gathers · ×1
+- General · ×1
+- Geometric-Arithmetic Parallel Processor · ×1
+- Glibc · ×1
+- Glue · ×1
+- Goddard Space Flight Center · ×1
+- Graphics processing unit · ×1
+- HPX · ×1
+- HUMA · ×1
+- Hardware security module · ×1
+- Harvard · ×1
+- Haswell · ×1
+- Hazards · ×1
+- Heterogeneous architecture · ×1
+- High Bandwidth Memory · ×1
+- High Definition Audio · ×1
+- High-performance computing · ×1
+- History of general-purpose CPUs · ×1
+- Horus · ×1
+- Hub Architecture · ×1
+- IBM · ×1
+- ICC · ×1
+- ICL Distributed Array Processor · ×1
+- Insert integer into 16-bit vector register lane · ×1
+- Instruction set architecture · ×1
+- Instruction set architectures · ×1
+- Instruction set extension · ×1
+- Int32x4 · ×1
+- Integer addition of two opmask-registers · ×1
+- Integrated memory controller · ×1
+- Intel · ×1
+- Intel Alder Lake · ×1
+- Intel Cannon Lake · ×1
+- Intel Cascade Lake-SP · ×1
+- Intel Cooper Lake · ×1
+- Intel Core 2 "Conroe"/"Merom · ×1
+- Intel Core i7 "Sandy Bridge · ×1
+- Intel Core i9 "Skylake-X · ×1
+- Intel Inboard 386 · ×1
+- Intel Intrinsics Guide · ×1
+- Intel Knights Landing · ×1
+- Intel Knights Mill · ×1
+- Intel Management Engine · ×1
+- Intel Pentium 4 "Prescott · ×1
+- Intel Rocket Lake · ×1
+- Intel Sapphire Rapids · ×1
+- Intel Secure Key · ×1
+- Intel Skylake-SP · ×1
+- Intel Tiger Lake · ×1
+- Intel Turbo Boost · ×1
+- Intel Xeon "Sapphire Rapids · ×1
+- Intel Xeon 6 "Granite Rapids · ×1
+- Itanium · ×1
+- JSON · ×1
+- JWASM · ×1
+- Jaguar · ×1
+- KB2568088 · ×1
+- KSHIFTLW k,k,imm8</code>"}},"i":0}}]}'> KSHIFTLW k,k,imm8 · ×1
+- KSHIFTRW k,k,imm8</code>"}},"i":0}}]}'> KSHIFTRW k,k,imm8 · ×1
+- L0 · ×1
+- LLVM · ×1
+- LMC · ×1
+- Left-shift 128-bit integer by specified number of bytes · ×1
+- Left-shift of packed integers · ×1
+- Level · ×1
+- Levels · ×1
+- Linux · ×1
+- List of discontinued x86 instructions · ×1
+- List of x86 instructions · ×1
+- Load opmask-register from general-purpose register · ×1
+- Load opmask-register from memory or opmask-register · ×1
+- Logic · ×1
+- Loop · ×1
+- M32R · ×1
+- MAJC · ×1
+- MAX · ×1
+- MID · ×1
+- MIMD · ×1
+- MIPS · ×1
+- MIPS MDMX · ×1
+- MIPS SIMD · ×1
+- MIPS-X · ×1
+- MISC · ×1
+- MISD · ×1
+- MMC-1 · ×1
+- MMC-2 · ×1
+- MPI · ×1
+- MPMD · ×1
+- MPX · ×1
+- MVI · ×1
+- MXU · ×1
+- Main · ×1
+- MasPar · ×1
+- Massively Parallel Processor · ×1
+- Massively parallel computer · ×1
+- Maximum-value of packed signed 16-bit integers · ×1
+- Maximum-value of packed unsigned 8-bit integers · ×1
+- Memory · ×1
+- Memory dependence prediction · ×1
+- Memory hierarchy Virtual memory · ×1
+- Microprocessor chronology · ×1
+- Minimum-value of packed signed 16-bit integers · ×1
+- Minimum-value of packed unsigned 8-bit integers · ×1
+- Mobile · ×1
+- Mobile Module Connector · ×1
+- ModR/M · ×1
+- Models · ×1
+- Models Implicit parallelism · ×1
+- Move scalar value from vector register to GPR or memory · ×1
+- Multiprocessor symmetric · ×1
+- NASA · ×1
+- NASM · ×1
+- NET · ×1
+- NISC · ×1
+- NTSC · ×1
+- NUC · ×1
+- NUMA · ×1
+- NXP · ×1
+- Native Instruments · ×1
+- Netwide Assembler · ×1
+- Nondeterministic Turing machine · ×1
+- NumPy · ×1
+- OISC · ×1
+- Open64 · ×1
+- OpenACC · ×1
+- OpenBSD · ×1
+- OpenCL · ×1
+- OpenJDK · ×1
+- OpenMP · ×1
+- OpenSSL · ×1
+- Opmask-register shift left immediate [ a ] · ×1
+- Orthogonal instruction set · ×1
+- Others · ×1
+- PA-RISC · ×1
+- PA-RISC MAX · ×1
+- PAL · ×1
+- PDP-11 · ×1
+- PMU · ×1
+- POWER · ×1
+- PVM · ×1
+- Pack 16-bit signed integers to 8-bit · ×1
+- Pack 16-bit unsigned integers to 8-bit · ×1
+- Pack 32-bit signed integers to 16-bit · ×1
+- Pack 32-bit unsigned integers to 16-bit · ×1
+- Packed · ×1
+- Packed 64-bit integer multiply · ×1
+- Packed Compare Explicit Length Strings · ×1
+- Packed Compare Implicit Length Strings · ×1
+- Packed arithmetic right-shift with per-lane shift-amount · ×1
+- Packed conversions between floating-point and integer · ×1
+- Packed integer narrowing conversions · ×1
+- Packed left-rotate with per-lane rotate-amount · ×1
+- Packed logical left-shift with per-lane shift-amount · ×1
+- Packed logical right-shift with per-lane shift-amount · ×1
+- Packed maximum-value of signed integers · ×1
+- Packed maximum-value of unsigned integers · ×1
+- Packed minimum-value of signed integers · ×1
+- Packed minimum-value of unsigned integers · ×1
+- Packed multiply-subtract · ×1
+- Packed negative-multiply-add · ×1
+- Packed negative-multiply-subtract · ×1
+- Packed pairwise horizontal addition of floating-point values · ×1
+- Packed right-rotate with per-lane rotate-amount · ×1
+- PadLock · ×1
+- Pairwise horizontal add of packed integers · ×1
+- Perform shuffle of 64-bit integers in vector · ×1
+- Perform shuffle of FP64 values in vector · ×1
+- Perform variable shuffle of 32-bit integers in vector · ×1
+- Perform variable shuffle of FP32 values in vector · ×1
+- Philips · ×1
+- Platform Controller Hub · ×1
+- Pointer · ×1
+- PowerPC · ×1
+- Prime95 · ×1
+- Probabilistic Turing machine · ×1
+- Process · ×1
+- Puma · ×1
+- Quantum · ×1
+- Quantum cellular automaton · ×1
+- QuickPath Interconnect · ×1
+- RDRAND · ×1
+- RISC · ×1
+- RISC-V · ×1
+- ROCm · ×1
+- ROM · ×1
+- RVC · ×1
+- RaftLib · ×1
+- Random-access stored program · ×1
+- Reciprocal Approximation [ n ] · ×1
+- Register machines Counter · ×1
+- Related · ×1
+- Right-shift of packed signed integers · ×1
+- Right-shift of packed unsigned integers · ×1
+- Rounding of scalar floating-point value to integer · ×1
+- Rust · ×1
+- S/360 · ×1
+- S/370 · ×1
+- S/390 · ×1
+- SGX · ×1
+- SHA · ×1
+- SIMD · ×1
+- SIMD instruction set extension · ×1
+- SIMD subcategories [ 1 ] · ×1
+- SISD · ×1
+- SPARC · ×1
+- SPMD · ×1
+- SSE Streaming SIMD Extensions · ×1
+- SSE2 Streaming SIMD Extensions 2 · ×1
+- SSE3 Streaming SIMD Extensions 3 · ×1
+- SSE4 · ×1
+- SVT-AV1 · ×1
+- SWAR · ×1
+- Scalar · ×1
+- Scalar multiply-subtract · ×1
+- Scalar negative-multiply-add · ×1
+- Scalar negative-multiply-subtract · ×1
+- Scottish index of multiple deprivation · ×1
+- Semiconductor device fabrication · ×1
+- Short Vector Extensions in Commercial Microprocessor · ×1
+- Sign-extend packed integers into wider packed integers · ×1
+- Silicon Photonics Link · ×1
+- Simultaneous Hyperthreading · ×1
+- Simultaneous and heterogenous · ×1
+- Single-source shortest path · ×1
+- Skylake · ×1
+- Solaris · ×1
+- Sony · ×1
+- Speedup · ×1
+- Spider · ×1
+- Store 64 bits to memory from lower half of XMM register · ×1
+- Store 64 bits to memory from upper half of XMM register · ×1
+- Store opmask-register to memory · ×1
+- Stream · ×1
+- Subtract packed 64-bit integers · ×1
+- Subtract packed integers · ×1
+- Subtract packed signed integers with saturation · ×1
+- Subtract packed unsigned integers with saturation · ×1
+- Sun · ×1
+- SuperH · ×1
+- Swift · ×1
+- Switch · ×1
+- Synaptic updates per second · ×1
+- Synergistic Processing Element's · ×1
+- System Management Bus · ×1
+- TBB · ×1
+- TBM · ×1
+- TDPBSUD tmm1,tmm2,tmm3 [ d ] · ×1
+- TDPBUSD tmm1,tmm2,tmm3 [ d ] · ×1
+- TDPBUUD tmm1,tmm2,tmm3 [ d ] · ×1
+- TDX · ×1
+- TILERELEASE · ×1
+- TRIPS · ×1
+- TSX · ×1
+- TX-2 · ×1
+- Tablet · ×1
+- Task · ×1
+- Teranex · ×1
+- Theory · ×1
+- Thinking Machines Corporation · ×1
+- Thread · ×1
+- Thumb · ×1
+- Tomasulo's algorithm Reservation station · ×1
+- Toshiba · ×1
+- Transactional memory · ×1
+- Translation lookaside buffer · ×1
+- Turing machine Alternating Turing machine · ×1
+- Types · ×1
+- UMA · ×1
+- UPC · ×1
+- Ultra Path Interconnect · ×1
+- Unaligned load from memory or vector register · ×1
+- Unaligned store to memory or vector register · ×1
+- Unicore · ×1
+- Unpack and interleave high-order 64-bit integers · ×1
+- Unpack and interleave high-order floating-point values · ×1
+- Unpack and interleave low-order 64-bit integers · ×1
+- Unpack and interleave low-order floating-point values · ×1
+- V8 · ×1
+- VAX · ×1
+- VBCSTNEBF162PS · ×1
+- VBCSTNESH2PS · ×1
+- VBROADCASTI128 · ×1
+- VBROADCASTSS · ×1
+- VCVT2PS2PHX · ×1
+- VCVTHF82PH · ×1
+- VCVTNEEBF162PS · ×1
+- VCVTNEEPH2PS · ×1
+- VCVTNEPS2BF16 · ×1
+- VEX · ×1
+- VEX coding scheme · ×1
+- VEXTRACTF128 · ×1
+- VEXTRACTI128 · ×1
+- VFP · ×1
+- VGATHERDPD · ×1
+- VIA · ×1
+- VINSERTF128 · ×1
+- VINSERTI128 · ×1
+- VLIW · ×1
+- VMASKMOVPS · ×1
+- VPBLENDD · ×1
+- VPBROADCASTB · ×1
+- VPCLMULQDQ · ×1
+- VPDPBSSD · ×1
+- VPDPBSUD · ×1
+- VPDPBUUD · ×1
+- VPDPWSUD · ×1
+- VPDPWUSD · ×1
+- VPDPWUUD · ×1
+- VPERM2F128 · ×1
+- VPERM2I128 · ×1
+- VPERMILPD ymm,ymm/m256,imm8 · ×1
+- VPERMILPS · ×1
+- VPERMILPS ymm,ymm/m256,imm8 · ×1
+- VPERMPD · ×1
+- VPERMPS · ×1
+- VPGATHERDD · ×1
+- VPMASKMOVD · ×1
+- VPOPCNTDQ · ×1
+- VPSLLVD · ×1
+- VPSRAVD · ×1
+- VPSRLVD · ×1
+- VT-x · ×1
+- VTESTPS · ×1
+- VZEROALL · ×1
+- VZEROUPPER · ×1
+- Vector · ×1
+- Vector lane broadcast/extract/insert · ×1
+- Vector load from unaligned memory or vector register · ×1
+- Vector processor § Vector instruction example · ×1
+- Vector store to unaligned memory or vector register · ×1
+- Viiv · ×1
+- Virtex · ×1
+- Visual Studio 2010 · ×1
+- Vivado · ×1
+- WinChip · ×1
+- Windows · ×1
+- Windows Server 2003 · ×1
+- Windows Server 2008 R2 · ×1
+- Windows Server 2016 · ×1
+- Word · ×1
+- X86 Assembly/AVX · ×1
+- X86-64 · ×1
+- XCode · ×1
+- XDNA · ×1
+- Xetal · ×1
+- Year · ×1
+- ZISC · ×1
+- ZMM0 · ×1
+- ZMM1 · ×1
+- ZMM10 · ×1
+- ZMM11 · ×1
+- ZMM12 · ×1
+- ZMM13 · ×1
+- ZMM14 · ×1
+- ZMM15 · ×1
+- ZMM16 · ×1
+- ZMM17 · ×1
+- ZMM18 · ×1
+- ZMM19 · ×1
+- ZMM2 · ×1
+- ZMM20 · ×1
+- ZMM21 · ×1
+- ZMM22 · ×1
+- ZMM23 · ×1
+- ZMM24 · ×1
+- ZMM25 · ×1
+- ZMM26 · ×1
+- ZMM27 · ×1
+- ZMM28 · ×1
+- ZMM29 · ×1
+- ZMM3 · ×1
+- ZMM30 · ×1
+- ZMM31 · ×1
+- ZMM4 · ×1
+- ZMM5 · ×1
+- ZMM6 · ×1
+- ZMM7 · ×1
+- ZMM8 · ×1
+- ZMM9 · ×1
+- ZPL · ×1
+- Zero-extend packed integers into wider packed integers · ×1
+- Zhaoxin · ×1
+- difference between SIMD and vector processors · ×1
+- iTunes · ×1
+- mP6 · ×1
+- macOS · ×1
+- vPro · ×1

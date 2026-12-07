@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_documentation_generators",
+   "why": "The Wikipedia comparison page. Its main table lists dozens of documentation generators with creator, input format, languages and license. Another table covers output formats."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Documentation_generators",
+   "why": "The Wikipedia category for documentation generator articles. It has the subcategory 'Free documentation generators' (24 pages)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Free_documentation_generators",
+   "why": "The subcategory with 24 articles about free generators, such as Doxygen, Sphinx and JSDoc. I inferred this URL from the subcategory name and did not open it."
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/projects/github.com%2Fdocgeni%2Fawesome-docgen",
+   "why": "Index entry for docgeni/awesome-docgen, a curated list of documentation generators that includes JSDoc and apidoc."
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/lists/furudo-erika%2Fawesome-api-documentation-tools",
+   "why": "A curated list of API documentation tools, with a generator section that includes Doxygen and Redocly."
+  },
+  {
+   "url": "https://github.com/pengqun/awesome-documentation",
+   "why": "A curated list of documentation tools, including API and documentation generators such as SpectaQL and Scalar."
+  }
+ ]
+}

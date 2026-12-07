@@ -1,0 +1,112 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## string-matching-algorithm · Name a string matching algorithm
+- A fast string searching algorithm · ×1
+- Algorithm · ×1
+- Alpha Skip Search algorithm · ×1
+- Apostolico-Crochemore algorithm · ×1
+- Approximate string matching · ×1
+- Archived · ×1
+- Automaton-based matching · ×1
+- Backward Nondeterministic Dawg Matching algorithm · ×1
+- Backward Oracle Matching algorithm · ×1
+- Berry-Ravindran algorithm · ×1
+- Brute Force algorithm · ×1
+- Charles E. Leiserson · ×1
+- Clifford · ×1
+- Clifford Stein · ×1
+- Colussi algorithm · ×1
+- Comparison of regular-expression engines · ×1
+- Compressed pattern matching · ×1
+- Compressed suffix array · ×1
+- DFS algorithm · ×1
+- Damerau–Levenshtein distance · ×1
+- Data structure · ×1
+- Deterministic Finite Automaton algorithm · ×1
+- Edit distance · ×1
+- Exact String Matching Algorithms · ×1
+- Forward Dawg Matching algorithm · ×1
+- Full-text search · ×1
+- Galil-Giancarlo algorithm · ×1
+- Generalized suffix tree · ×1
+- Gestalt pattern matching · ×1
+- Graph matching · ×1
+- Hamming distance · ×1
+- Hirschberg's algorithm · ×1
+- Huge list of pattern matching links · ×1
+- Introduction to Algorithms · ×1
+- Jaro–Winkler distance · ×1
+- KMP Skip Search algorithm · ×1
+- Karp-Rabin algorithm · ×1
+- LCP array · ×1
+- Lee distance · ×1
+- Less commonly · ×1
+- Levenshtein distance · ×1
+- Longest common subsequence · ×1
+- Longest common substring · ×1
+- Match the best factor first · ×1
+- Matching wildcards · ×1
+- Maximal Shift algorithm · ×1
+- Morris-Pratt algorithm · ×1
+- Multiple string searching · ×1
+- NIST list of string-matching algorithms · ×1
+- Naïve algorithm · ×1
+- Needleman–Wunsch algorithm · ×1
+- Nondeterministic finite automaton · ×1
+- Not So Naive algorithm · ×1
+- NyoTengu · ×1
+- Optimal Mismatch algorithm · ×1
+- Other strategy · ×1
+- Paterson · ×1
+- Pattern matching · ×1
+- Patterns not preprocessed · ×1
+- Patterns preprocessed · ×1
+- Phonetic algorithms · ×1
+- Portable Document Format · ×1
+- Quick Search algorithm · ×1
+- Ramesh Hariharan · ×1
+- Regular expression · ×1
+- Regular grammar · ×1
+- Reverse Colussi algorithm · ×1
+- Reverse Factor algorithm · ×1
+- Richard Cole · ×1
+- Ronald L. Rivest · ×1
+- Sequence alignment · ×1
+- Sequential pattern mining · ×1
+- Shift Or algorithm · ×1
+- Skip Search algorithm · ×1
+- Smith–Waterman algorithm · ×1
+- Spaced seed · ×1
+- String Matching on Ordered Alphabets algorithm · ×1
+- String matching algorithms · ×1
+- String metric · ×1
+- String operations · ×1
+- String rewriting systems · ×1
+- String-searching algorithm · ×1
+- StringsAndChars · ×1
+- Substring index · ×1
+- Substring index Suffix array · ×1
+- Suffix array · ×1
+- Suffix automaton · ×1
+- Suffix tree · ×1
+- Ternary search tree · ×1
+- This list may not reflect recent changes · ×1
+- Thomas H. Cormen · ×1
+- Thompson's construction · ×1
+- Trigram search · ×1
+- Tuned Boyer-Moore algorithm · ×1
+- Turbo BM algorithm · ×1
+- Turbo Reverse Factor algorithm · ×1
+- Two-dimensional pattern matching · ×1
+- Wagner–Fischer algorithm · ×1
+- Wayback Machine · ×1
+- Zhu-Takaoka algorithm · ×1
+- Zvi Galil · ×1
+- citation needed · ×1
+- finite set · ×1
+- regular grammar · ×1
+- substring index · ×1
+- suffix array · ×1
+- suffix tree · ×1
+- trigram search · ×1
+- vowel points · ×1

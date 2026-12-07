@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_integer_sequences",
+   "why": "Wikipedia's curated list of notable named integer sequences (Fibonacci, Catalan, Recam\u00e1n, Thue\u2013Morse, etc.), grouped in tables with each sequence's name, short definition and OEIS A-number"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Integer_sequences",
+   "why": "Wikipedia category holding every article about a named integer sequence, plus subcategories such as figurate numbers, prime-number classes and recurrence sequences. Not seen in search results; the URL follows Wikipedia's standard naming"
+  },
+  {
+   "url": "https://oeis.org/wiki/Category:Integer_sequences",
+   "why": "OEIS Wiki category with 26 subcategories and member pages covering integer-sequence topics"
+  },
+  {
+   "url": "https://oeis.org/wiki/Template:Sequence/list/names",
+   "why": "OEIS Wiki table pairing each sequence ID with a short name. It includes many unnamed, purely descriptive entries, so it needs filtering"
+  },
+  {
+   "url": "https://oeis.org/wiki/Template:Sequence/list/names/A000000..A000999",
+   "why": "One sub-page of the OEIS name table above (A000000 to A000999); the older A-numbers include most of the classic named sequences"
+  },
+  {
+   "url": "https://reference.wolfram.com/language/ref/entity/IntegerSequence.html",
+   "why": "Wolfram Language's IntegerSequence entity type, a curated registry of notable named integer sequences"
+  }
+ ]
+}

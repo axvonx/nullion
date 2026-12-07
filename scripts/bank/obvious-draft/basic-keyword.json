@@ -1,0 +1,195 @@
+[
+ {
+  "name": "PRINT",
+  "aliases": [
+   "print statement"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "GOTO",
+  "aliases": [
+   "go to",
+   "goto statement"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "IF",
+  "aliases": [
+   "if then",
+   "if statement"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "FOR",
+  "aliases": [
+   "for next",
+   "for loop"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LET",
+  "aliases": [
+   "let statement"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "INPUT",
+  "aliases": [
+   "input statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "REM",
+  "aliases": [
+   "remark",
+   "rem statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NEXT",
+  "aliases": [
+   "next statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "END",
+  "aliases": [
+   "end statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DATA",
+  "aliases": [
+   "data statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "READ",
+  "aliases": [
+   "read statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "STOP",
+  "aliases": [
+   "stop statement"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "THEN",
+  "aliases": [
+   "then clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "and operator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "OR",
+  "aliases": [
+   "or operator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NOT",
+  "aliases": [
+   "not operator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TO",
+  "aliases": [
+   "for to"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ELSE",
+  "aliases": [
+   "else clause"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "RUN",
+  "aliases": [
+   "run command"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LIST",
+  "aliases": [
+   "list command"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NEW",
+  "aliases": [
+   "new command"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LOAD",
+  "aliases": [
+   "load command"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SAVE",
+  "aliases": [
+   "save command"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LEN",
+  "aliases": [
+   "length"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "INT",
+  "aliases": [
+   "int function"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LEFT$",
+  "aliases": [
+   "left"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "COLOR",
+  "aliases": [
+   "colour"
+  ],
+  "tier": "npe"
+ }
+]

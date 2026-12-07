@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://awesome-go.com/logging/",
+   "why": "Curated awesome-go Logging category: a long list of Go logging libraries (zap, zerolog, slog, log15, glg, logrus, etc.) with links and one-line descriptions"
+  },
+  {
+   "url": "https://awesome-python.com/categories/logging/",
+   "why": "awesome-python Logging category: Python logging libraries (logging, loguru, structlog, etc.) with descriptions"
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/topics/logging?page=1",
+   "why": "Ecosyste.ms index of the 'logging' topic across awesome lists, in several pages (?page=1..5). Covers logging projects in many languages (spdlog, zap, loguru, tracing, etc.) and includes some non-library tools to filter out"
+  },
+  {
+   "url": "https://repos.ecosyste.ms/hosts/GitHub/topics/logging-library",
+   "why": "Ecosyste.ms registry of GitHub repos tagged 'logging-library', in any language. Paginated and machine-readable, with language and star metadata"
+  },
+  {
+   "url": "https://www.libhunt.com/topic/logging",
+   "why": "LibHunt 'logging' topic: open-source logging libraries ranked across languages (spdlog, NLog, Serilog, etc.)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Java_logging_framework",
+   "why": "Wikipedia article on Java logging frameworks. Names and compares the main Java libraries (java.util.logging, Log4j, Log4j 2, Logback, SLF4J, tinylog, Commons Logging, etc.)"
+  }
+ ]
+}

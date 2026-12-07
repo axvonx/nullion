@@ -1,0 +1,84 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## complexity-class · Name a complexity class
+- #RHΠ 1 · ×1
+- +L · ×1
+- +L/poly · ×1
+- 0-1-NP C · ×1
+- BP H SPACE · ×1
+- C = AC 0 · ×1
+- DP or D p · ×1
+- HO · ×1
+- MA E · ×1
+- MA POLYLOG · ×1
+- MA_E · ×1
+- NLOG · ×1
+- PB-OCL · ×1
+- PH cc · ×1
+- PP cc · ×1
+- PQP · ×1
+- PSPACE cc · ×1
+- PostBPP cc · ×1
+- QPIP · ×1
+- R H SPACE · ×1
+- RP cc · ×1
+- S 2 -EXP•P NP · ×1
+- SF k · ×1
+- SKC · ×1
+- SO[ t · ×1
+- SP · ×1
+- StoqMA · ×1
+- TI · ×1
+- TREE-REGULAR · ×1
+- UAM cc · ×1
+- USBP cc · ×1
+- UWAPP cc · ×1
+- VC OR · ×1
+- VC or · ×1
+- VPL · ×1
+- XNLP · ×1
+- YACC · ×1
+- YQP*/poly · ×1
+- ZAM cc · ×1
+- ZPTIME · ×1
+- cocap.AM · ×1
+- cocap.A_0PP · ×1
+- cocap.CFL · ×1
+- cocap.CSL · ×1
+- cocap.CZK · ×1
+- cocap.C_=L · ×1
+- cocap.C_=P · ×1
+- cocap.FewL · ×1
+- cocap.FewP · ×1
+- cocap.FewUL · ×1
+- cocap.MA · ×1
+- cocap.MIP* · ×1
+- cocap.NEE · ×1
+- cocap.NEEE · ×1
+- cocap.NEEXP · ×1
+- cocap.NEXP · ×1
+- cocap.NEXP^{NP} · ×1
+- cocap.NIQSZK · ×1
+- cocap.NISZK · ×1
+- cocap.NLIN · ×1
+- cocap.NP · ×1
+- cocap.NP/log · ×1
+- cocap.NP/poly · ×1
+- cocap.PZK · ×1
+- cocap.QMA · ×1
+- cocap.QMIP · ×1
+- cocap.RL · ×1
+- cocap.RNC · ×1
+- cocap.SAC^0 · ×1
+- cocap.SBP · ×1
+- cocap.UL · ×1
+- cocap.UP · ×1
+- cocap.beta_2P · ×1
+- cocap.compNP · ×1
+- logarithmic space · ×1
+- naCQP · ×1
+- para-L · ×1
+- para-P · ×1
+- span-L · ×1
+- span-P · ×1
+- symP · ×1

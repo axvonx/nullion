@@ -677,3 +677,28 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (78): Pac-Net Raven, Ria Money Transfer, Xoom, Magnetic secure transmission, ALTO, MNET, EBA Clearing, Clinkle, Eagle Cash, Bir ecosystem, Express Payment System, LeoPay, Payonline, Dinarak, Angadia, Visa Buxx, Open Payment Initiative, SBPay, Kuapay, Smscoin, JCB, Cartes Bancaires, Troy, Zengin, CNAPS, EBICS, STEP2, SEPA Instant, RTP, SPEI, PromptPay, CCAvenue, Kill Bill, Open Payments, Rafiki, Octopus, First Virtual, Millicent, PayWord, Chaumian ecash, NetBill, Proton, 3-D Secure, Open Banking, Maestro, e-CNY, 2Checkout, Afterpay, AirPlus International, Azonnali Fizetési Rendszer, Bancomat Pay, Bre-B, CLS, Chase Paymentech, ChronoPay, CliQ, EPC QR code, Electronic Benefit Transfer, FAST, FeliCa, LINE Pay, MB WAY, PESONet, PayShap, PaySwarm, PayPass, PicPay, PowaTag, Tenpay, V.me, Versapay, Vipps MobilePay, Visa Direct, Weve, WiPay, Yandex Pay, Ziina, nanaco.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/payment-system.md: 13.
+- Left for you in the Inbox: 39 (37 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): CRED (Cred is an Indian credit-card bill payment and rewards app/company, listed on Mobile payment page, but mainly a fintech app rather than a system that moves or settles money itself; weakly in scope. Tier also too common for leak given obscurity.))
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Digital River, Xsolla, Maya, NextGenPSD2, STET, CurrencyFair, eFaktura, InstaPay, JPay, Mobile Suica, Nium, Paya, Payzone, Pine Labs, RBI RTGS, Sezzle, TransferMate, Veem, BroBizz, Fonix, GoPago, GovPay, Red Dot Payment.
+- Folded into an existing answer as an alias (3): PayPal Here -> PayPal, SEPA Instant Credit Transfer -> SEPA Instant, Stripe Connect -> Stripe.
+- Rejected to design/inbox-rejected/payment-system.md: 2.
+- Left for you in the Inbox: 22 (20 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): ACI Worldwide (ACI Worldwide is a company (payment software vendor) listed in Wikipedia's Payment systems category and as a Hyperswitch connector. Scope excludes individual companies as such; its products (BASE24, ACI Payments Hub) would be the systems. Tier 'Race condition' is plausible only if it were a member.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Facebook Payments.
+- Folded into an existing answer as an alias (1): Faster Payment System -> Faster Payments.
+- Rejected to design/inbox-rejected/payment-system.md: 5.
+- Left for you in the Inbox: 19 (17 unsure, 2 titles to name, 0 clash with a tiered name).

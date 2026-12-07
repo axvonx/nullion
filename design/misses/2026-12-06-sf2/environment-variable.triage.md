@@ -1,0 +1,451 @@
+# Missed-guess triage: environment-variable.md (2026-12-06)
+
+## environment-variable · Name an environment variable
+
+- %$CLS% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %$DIR% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %$FOOTER% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %$HEADER% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %$LENGTH% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %$OFF% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %$ON% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %$WIDTH% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %BEGINLIBPATH% (×1): **to the Inbox** as BEGINLIBPATH (heisenbug): A real OS/2 variable read by the system loader, documented in IBM OS/2 references, though obscure outside that platform.
+- %DATE% (×1): **to the Inbox** as DATE (race): A dynamic Windows cmd.exe variable documented in its command reference, expanding to the current date.
+- %DAY% (×1): not an answer: Not a documented Windows or POSIX environment variable.
+- %DIRSIZE% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %ENDLIBPATH% (×1): **to the Inbox** as ENDLIBPATH (heisenbug): A real OS/2 variable read by the system loader, documented in IBM OS/2 references, though obscure outside that platform.
+- %ERRORLEVEL% (×1): **to the Inbox** as ERRORLEVEL (leak): A dynamic Windows cmd.exe variable documented in its command reference, holding the last exit code.
+- %HOUR24% (×1): not an answer: Not a documented Windows or POSIX environment variable.
+- %LIBPATH% (×1): **to the Inbox** as LIBPATH (heisenbug): A real OS/2 variable read by the system loader, documented in IBM OS/2 references, though obscure outside that platform.
+- %LOGINNAME% (×1): not an answer: The standard Unix variable is LOGNAME, and no documented Windows variable uses this name.
+- %LOGIN_NAME% (×1): not an answer: Not a standard environment variable in any documented OS, shell, or toolchain.
+- %MINUTE% (×1): not an answer: Not a documented Windows or POSIX environment variable.
+- %MONTH% (×1): not an answer: Not a documented Windows or POSIX environment variable.
+- %NOCHAR% (×1): not an answer: Not a known environment variable in any documented OS, shell, or toolchain.
+- %OS% (×1): **to the Inbox** as OS (npe): A standard Windows environment variable, set to Windows_NT, documented in Windows environment variable references.
+- %OS_VERSION% (×1): not an answer: Not a standard environment variable in any documented OS, shell, or toolchain.
+- %PROMPT% (×1): **to the Inbox** as PROMPT (leak): The cmd.exe prompt variable, documented in Windows cmd references for the prompt command and its environment.
+- %SECOND% (×1): not an answer: Not a documented Windows or POSIX environment variable.
+- %SWITCHAR% (×1): **to the Inbox** as SWITCHAR (race): A DOS and Windows variable that sets the command-line switch character, documented in MS-DOS and FreeDOS references.
+- %VER% (×1): not an answer: VER is a DOS and Windows command, not a standard environment variable.
+- %YESCHAR% (×1): not an answer: Unsure whether this is a documented OS-level variable, so not accepted.
+- %_DAY% (×1): not an answer: A built-in variable of the third-party 4NT/Take Command shell, not a widely documented OS or standard variable.
+- %_HOUR% (×1): not an answer: A built-in variable of the third-party 4NT/Take Command shell, not a widely documented OS or standard variable.
+- %_MINUTE% (×1): not an answer: A built-in variable of the third-party 4NT/Take Command shell, not a widely documented OS or standard variable.
+- %_MONTH% (×1): not an answer: A built-in variable of the third-party 4NT/Take Command shell, not a widely documented OS or standard variable.
+- %_ROWS% (×1): not an answer: A built-in variable of the third-party 4NT/Take Command shell, not a widely documented OS or standard variable.
+- %_SECOND% (×1): not an answer: A built-in variable of the third-party 4NT/Take Command shell, not a widely documented OS or standard variable.
+- %windir% [ 31 ] (×1): **to the Inbox** as WINDIR (npe): The standard Windows environment variable for the Windows directory; the bracketed number is noise.
+- 4DOS (×1): not an answer: The name of a third-party command shell, not an environment variable.
+- 4OS2 (×1): not an answer: The name of a third-party command shell, not an environment variable.
+- ALLUSERSAPPDATA (×1): **to the Inbox** as ALLUSERSAPPDATA (heisenbug): A legacy Windows 2000/XP environment variable for the all-users application data folder, superseded by ALLUSERSPROFILE.
+- ANSI.SYS (×1): not an answer: A DOS device driver file, not an environment variable.
+- API (×1): not an answer: A general acronym, not an environment variable.
+- APPEND (×1): not an answer: A DOS command, not an environment variable.
+- ARFLAGS (×1): **to the Inbox** as ARFLAGS (race): A standard make macro for archiver flags, documented in POSIX make and read from the environment.
+- ASCII (×1): not an answer: A character encoding standard, not an environment variable.
+- ASCII-13 (×1): not an answer: A character code reference, not an environment variable.
+- ASCII-27 (×1): not an answer: A character code reference, not an environment variable.
+- AUTOEXEC.BAT (×1): not an answer: A DOS startup batch file, not an environment variable.
+- Archiving (×1): not an answer: A general term, not an environment variable.
+- BIOS (×1): not an answer: A firmware system, not an environment variable.
+- Bourne (×1): not an answer: Refers to the Bourne shell, not an environment variable.
+- CD (×1): not an answer: A DOS and Windows command, not an environment variable.
+- CHARSET (×1): not an answer: No standard environment variable by this name; locale variables are LANG, LC_ALL, and LC_CTYPE.
+- CHCP (×1): not an answer: A Windows console command that changes the code page, not an environment variable.
+- CLS (×1): not an answer: A DOS/Windows command that clears the screen, not an environment variable.
+- CMD (×1): not an answer: The Windows command interpreter's name; the related variables are COMSPEC and CMDCMDLINE, not CMD.
+- CMD.EXE (×1): not an answer: The Windows command interpreter executable, not an environment variable.
+- COLLATE (×1): not an answer: Not an environment variable; the locale variable is LC_COLLATE, which the prompt's example set does not cover as typed.
+- COMMAND.COM (×1): not an answer: The MS-DOS command interpreter program, not an environment variable.
+- CONFIG.SYS (×1): not an answer: A DOS system configuration file, not an environment variable.
+- COPY (×1): not an answer: A DOS/Windows file-copy command, not an environment variable.
+- COUNTRY (×1): not an answer: A DOS CONFIG.SYS directive for country settings, not an environment variable.
+- CP/M (×1): not an answer: An 8-bit operating system from Digital Research, not an environment variable.
+- CPU (×1): not an answer: A hardware component; no widely documented standard environment variable by this name exists.
+- CSIDL_APPDATA (×1): not an answer: A Windows shell folder identifier constant used in C code, not an environment variable; the environment variable is APPDATA.
+- CSIDL_BITBUCKET (×1): not an answer: A Windows shell folder identifier constant for the Recycle Bin, not an environment variable.
+- CSIDL_CONTACTS (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_CONTROLS (×1): not an answer: A Windows shell folder identifier constant for Control Panel, not an environment variable.
+- CSIDL_COOKIES (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_DESKTOP (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_DRIVES (×1): not an answer: A Windows shell folder identifier constant for My Computer, not an environment variable.
+- CSIDL_FAVORITES (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_FONTS (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_HISTORY (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_INTERNET (×1): not an answer: A Windows shell folder identifier constant for the Internet icon, not an environment variable.
+- CSIDL_MYMUSIC (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_MYVIDEO (×1): not an answer: A Windows shell folder identifier constant, not an environment variable.
+- CSIDL_NETHOOD (×1): not an answer: CSIDL_NETHOOD is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_NETWORK (×1): not an answer: CSIDL_NETWORK is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_PERSONAL (×1): not an answer: CSIDL_PERSONAL is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_PLAYLISTS (×1): not an answer: CSIDL_PLAYLISTS is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_PRINTERS (×1): not an answer: CSIDL_PRINTERS is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_PRINTHOOD (×1): not an answer: CSIDL_PRINTHOOD is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_PROFILE (×1): not an answer: CSIDL_PROFILE is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_PROGRAMS (×1): not an answer: CSIDL_PROGRAMS is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_RECENT (×1): not an answer: CSIDL_RECENT is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_RESOURCES (×1): not an answer: CSIDL_RESOURCES is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_SENDTO (×1): not an answer: CSIDL_SENDTO is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_STARTMENU (×1): not an answer: CSIDL_STARTMENU is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_STARTUP (×1): not an answer: CSIDL_STARTUP is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_SYSTEM (×1): not an answer: CSIDL_SYSTEM is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_TEMPLATES (×1): not an answer: CSIDL_TEMPLATES is a Windows shell folder ID constant, not an environment variable.
+- CSIDL_WINDOWS (×1): not an answer: CSIDL_WINDOWS is a Windows shell folder ID constant, not an environment variable.
+- Chen (×1): not an answer: Chen is a surname, not an environment variable.
+- DATEMSK (×1): **to the Inbox** as DATEMSK (race): DATEMSK is read by the C library's getdate() to locate its template file, per POSIX.
+- DEAD (×1): not an answer: DEAD is not a standard or widely documented environment variable.
+- DIR (×1): not an answer: DIR is not a standard or widely documented environment variable in DOS or Windows.
+- DLLs (×1): not an answer: DLLs is a directory name in Python installations, not an environment variable.
+- DOS (×1): not an answer: DOS is an operating system name, not an environment variable.
+- DOS.INI (×1): not an answer: DOS.INI is a configuration file name, not an environment variable.
+- DR-DOS (×1): not an answer: DR-DOS is an operating system name, not an environment variable.
+- DRDOS.INI (×1): not an answer: DRDOS.INI is a configuration file name, not an environment variable.
+- DTA (×1): not an answer: DTA is a disk transfer address or file transfer tool, not an environment variable.
+- Darwin (×1): not an answer: Darwin is an operating system kernel, not an environment variable.
+- Desktop (×1): not an answer: Desktop is a generic word; the standard variables are XDG_CURRENT_DESKTOP and similar, not this.
+- Documentation (×1): not an answer: Documentation is not an environment variable.
+- ENV (×1): **to the Inbox** as ENV (leak): ENV is defined by POSIX as the startup file for interactive sh shells.
+- ESC/P (×1): not an answer: ESC/P is an Epson printer command language, not an environment variable.
+- EXINIT (×1): **to the Inbox** as EXINIT (heisenbug): EXINIT is a POSIX variable read by the ex and vi editors at startup.
+- Ecosystem (×1): not an answer: Ecosystem is a general term, not an environment variable.
+- Euro (×1): not an answer: Euro is a currency, not an environment variable.
+- FB (×1): not an answer: FB is not a recognised environment variable.
+- FBX (×1): not an answer: FBX is a file format, not an environment variable.
+- FC (×1): not an answer: FC is the shell fc builtin command, not an environment variable; the variable is FCEDIT.
+- FCBs (×1): not an answer: FCBs are DOS file control blocks, not an environment variable.
+- FCEDIT (×1): **to the Inbox** as FCEDIT (heisenbug): FCEDIT is a POSIX variable naming the editor used by the fc shell builtin.
+- FFLAGS (×1): **to the Inbox** as FFLAGS (leak): FFLAGS is the standard Fortran compiler flags variable in GNU make's implicit rules and autoconf conventions.
+- FastBack (×1): not an answer: FastBack was a DOS backup utility, not an environment variable.
+- Firefox (×1): not an answer: Firefox is a web browser, not an environment variable.
+- FreeBSD (×1): not an answer: FreeBSD is an operating system, not an environment variable.
+- GET (×1): not an answer: GET is an HTTP method, not an environment variable.
+- GFLAGS (×1): not an answer: GFLAGS is a Windows debugging tool, not a standard environment variable.
+- HISTFILE (×1): **to the Inbox** as HISTFILE (leak): HISTFILE is a bash variable documented in its man page, naming the command history file.
+- IBMBIO.COM (×1): not an answer: IBMBIO.COM is an MS-DOS system file, not an environment variable.
+- INSTALL[HIGH] (×1): not an answer: INSTALL[HIGH] is not an environment variable.
+- INTERSVR (×1): not an answer: INTERSVR is an obscure Interlnk/Intersvr DOS utility, not an environment variable.
+- IO.SYS (×1): not an answer: IO.SYS is an MS-DOS system file, not an environment variable.
+- IPX (×1): not an answer: IPX is a Novell network protocol, not an environment variable.
+- Interpreters (×1): not an answer: This is a generic term for programs that execute code, not an environment variable.
+- JSTOR (×1): not an answer: JSTOR is an academic journal archive, not an environment variable.
+- LIBPATH (×1): already added to the Inbox earlier in this run: LIBPATH is an AIX environment variable read by the dynamic loader to locate shared libraries.
+- LOADHIGH (×1): not an answer: LOADHIGH is an MS-DOS command for loading drivers into upper memory, not an environment variable.
+- Linux (×1): not an answer: Linux is an operating system kernel, not an environment variable.
+- List (×1): not an answer: This is a generic data-structure term, not an environment variable.
+- Lynx (×1): not an answer: Lynx is a text-mode web browser, not an environment variable.
+- MENUITEM (×1): not an answer: MENUITEM is a CONFIG.SYS menu directive in DOS, not an environment variable.
+- MOVE (×1): not an answer: MOVE is an MS-DOS/Windows file command, not an environment variable.
+- MSCDEX (×1): not an answer: MSCDEX is the MS-DOS CD-ROM extension driver, not an environment variable.
+- Manual (×1): not an answer: This is a generic word for documentation, not an environment variable.
+- Microsoft (×1): not an answer: Microsoft is a company, not an environment variable.
+- Miscellaneous (×1): not an answer: This is a generic category word, not an environment variable.
+- NETX (×1): not an answer: NETX is a Novell NetWare shell component, not an environment variable.
+- NEWFILE (×1): not an answer: This is not a recognized environment variable.
+- NOCHAR (×1): not an answer: This is not a recognized environment variable.
+- NUMA (×1): not an answer: NUMA is a memory architecture, not an environment variable.
+- NWDOS.INI (×1): not an answer: NWDOS.INI is a configuration file name, not an environment variable.
+- Networking (×1): not an answer: This is a generic term, not an environment variable.
+- ODI (×1): not an answer: ODI is a Novell network driver specification, not an environment variable.
+- OPENDOS.INI (×1): not an answer: OPENDOS.INI is a configuration file name, not an environment variable.
+- OS/2 (×1): not an answer: OS/2 is an operating system, not an environment variable.
+- PHP (×1): not an answer: PHP is a programming language, not an environment variable.
+- PROFILESFOLDER (×1): not an answer: This is not a standard Windows environment variable; the documented one is USERPROFILE.
+- PROMPT (×1): already added to the Inbox earlier in this run: PROMPT is a documented MS-DOS and Windows cmd environment variable that sets the command-line prompt string.
+- PSP (×1): not an answer: PSP is the DOS Program Segment Prefix memory structure, not an environment variable.
+- PathPing (×1): not an answer: PathPing is a Windows network diagnostic command, not an environment variable.
+- PowerShell (×1): not an answer: PowerShell is a shell and scripting environment, not an environment variable.
+- Processes (×1): not an answer: Processes is a generic term, not a named environment variable.
+- QBasic (×1): not an answer: QBasic is a BASIC programming language and IDE, not an environment variable.
+- REAL/32 (×1): not an answer: REAL/32 is a DOS memory mode or product reference, not an environment variable.
+- REAgentC (×1): not an answer: REAgentC is a Windows Recovery Environment command-line tool, not an environment variable.
+- RETURN (×1): not an answer: RETURN is a keyword or generic term, not a named environment variable.
+- ROM-DOS (×1): not an answer: ROM-DOS is a DOS operating system product, not an environment variable.
+- Registry (×1): not an answer: The Windows Registry is a configuration database, not an environment variable.
+- SET (×1): not an answer: SET is the command used to define environment variables, not a variable itself.
+- SHIFT (×1): not an answer: SHIFT is a batch-file command, not an environment variable.
+- SLICE (×1): not an answer: SLICE is not a recognized environment variable.
+- SWITCHAR (×1): not an answer: SWITCHAR is a DOS switch-character setting reached via an interrupt, not a standard environment variable.
+- SWITCHES=/L (×1): not an answer: SWITCHES=/L is a CONFIG.SYS directive, not an environment variable.
+- SYS (×1): not an answer: SYS is a DOS command for transferring system files, not an environment variable.
+- SYSTEM (×1): not an answer: SYSTEM is not a standard environment variable; Windows uses SYSTEMROOT instead.
+- SYSTEM.INI (×1): not an answer: SYSTEM.INI is a Windows configuration file, not an environment variable.
+- SYSTEM16 (×1): not an answer: SYSTEM16 is a legacy Windows system directory, not an environment variable.
+- SYSTEM32 (×1): not an answer: SYSTEM32 is a Windows system directory, not an environment variable.
+- SYSTEMPROFILE (×1): not an answer: SYSTEMPROFILE names a Windows system account profile path, not a documented environment variable.
+- Scripting (×1): not an answer: Scripting is a generic term, not a named environment variable.
+- Searching (×1): not an answer: Searching is a generic term, not a named environment variable.
+- Shortcut (×1): not an answer: Shortcut refers to a Windows file type, not an environment variable.
+- Stacker (×1): not an answer: Stacker is a game and a Forth term, not an environment variable.
+- SwitChar (×1): not an answer: SWITCHAR is a DOS switch-character setting read via INT 21h, not an environment variable.
+- TMP (×1): **to the Inbox** as TMP (npe): TMP is a documented Windows environment variable naming the temporary directory, alongside TEMP.
+- TMP.EXE (×1): not an answer: TMP.EXE is a filename, not an environment variable.
+- TYPE (×1): not an answer: TYPE is a DOS/Windows shell command, not an environment variable.
+- Terminals (×1): not an answer: Terminals are devices or programs, not environment variables.
+- URL (×1): not an answer: URL is a web address format, not a standard environment variable.
+- USERSID (×1): not an answer: No standard OS or toolchain environment variable by this name is documented.
+- Unix (×1): not an answer: Unix is an operating system family, not an environment variable.
+- Unix-like (×1): not an answer: Unix-like is a category of operating systems, not an environment variable.
+- VER (×1): not an answer: VER is a DOS/Windows command, not an environment variable.
+- VIEWMAX (×1): not an answer: No standard documented environment variable by this name is known.
+- VIEWMAX.INI (×1): not an answer: VIEWMAX.INI is an application config file, not an environment variable.
+- VLM (×1): not an answer: VLM is a NetWare client program, not an environment variable.
+- VT52 (×1): not an answer: VT52 is a terminal model, not an environment variable.
+- Variable (×1): not an answer: Variable is the generic concept itself, not a named environment variable.
+- WBAdmin (×1): not an answer: WBAdmin is a Windows command-line tool, not an environment variable.
+- WINDIR (×1): already added to the Inbox earlier in this run: WINDIR is a documented Windows environment variable pointing to the Windows directory.
+- Windows (×1): not an answer: Windows is an operating system, not an environment variable.
+- Workgroup (×1): not an answer: Workgroup is a Windows networking concept, not an environment variable.
+- X11 (×1): not an answer: X11 is a windowing system; the related variable is DISPLAY, not X11.
+- XBD (×1): not an answer: XBD is a POSIX specification volume, not an environment variable.
+- XCOPY (×1): not an answer: XCOPY is a Windows copy command, not an environment variable.
+- XCU (×1): not an answer: XCU is a POSIX specification volume, not an environment variable.
+- XRAT (×1): not an answer: XRAT is not a recognised environment variable.
+- XSH (×1): not an answer: XSH is a POSIX/X/Open specification name, not an environment variable.
+- XSI (×1): not an answer: XSI is a POSIX option-group label, not an environment variable.
+- YESCHAR (×1): not an answer: No such environment variable exists in documented OS, shell, C library, or toolchain references.
+- alias (×1): not an answer: alias is a shell builtin, not an environment variable.
+- ar (×1): not an answer: ar is an archiver command, not an environment variable.
+- arp (×1): not an answer: arp is a network utility command, not an environment variable.
+- assoc (×1): not an answer: assoc is a Windows command, not an environment variable.
+- at (×1): not an answer: at is a job-scheduling command, not an environment variable.
+- attrib (×1): not an answer: attrib is a Windows command, not an environment variable.
+- awk (×1): not an answer: awk is a text-processing command; related variables like AWKPATH are not the name itself.
+- bash (×1): not an answer: bash names the shell program, not an environment variable.
+- batch files (×1): not an answer: Batch files are scripts, not environment variables.
+- bc (×1): not an answer: bc is an arbitrary-precision calculator command, not an environment variable.
+- bcdedit (×1): not an answer: bcdedit is a Windows boot configuration command, not an environment variable.
+- bg (×1): not an answer: bg is a shell builtin, not an environment variable.
+- books (×1): not an answer: books is not an environment variable in any standard reference.
+- bootcfg (×1): not an answer: bootcfg is a Windows command, not an environment variable.
+- break (×1): not an answer: break is a shell keyword or Windows command, not an environment variable.
+- cacls (×1): not an answer: cacls is a Windows command, not an environment variable.
+- cal (×1): not an answer: cal is a calendar command, not an environment variable.
+- cat (×1): not an answer: cat is a file-concatenation command, not an environment variable.
+- cd (×1): not an answer: cd is a shell builtin, not an environment variable.
+- chattr (×1): not an answer: chattr is a filesystem attribute command, not an environment variable.
+- chcp (×1): not an answer: chcp is a Windows code page command, not an environment variable.
+- chgrp (×1): not an answer: chgrp is a file group-change command, not an environment variable.
+- child processes (×1): not an answer: A general OS concept, not an environment variable.
+- chkdsk (×1): not an answer: A Windows disk-check command, not an environment variable.
+- chmod (×1): not an answer: A Unix command for changing file permissions, not an environment variable.
+- choice (×1): not an answer: A Windows batch command, not an environment variable.
+- chown (×1): not an answer: A Unix command for changing file ownership, not an environment variable.
+- cipher (×1): not an answer: A Windows command for encrypting files, not an environment variable.
+- citation needed (×1): not an answer: A joke, not an environment variable.
+- cksum (×1): not an answer: A Unix checksum command, not an environment variable.
+- clip (×1): not an answer: A Windows command for piping to the clipboard, not an environment variable.
+- cls (×1): not an answer: A Windows command that clears the console, not an environment variable.
+- cmd.exe (×1): not an answer: The Windows command interpreter program, not an environment variable.
+- cmdkey (×1): not an answer: A Windows command for managing stored credentials, not an environment variable.
+- cmp (×1): not an answer: A Unix command for comparing files, not an environment variable.
+- code page (×1): not an answer: A character-encoding concept, not an environment variable.
+- comm (×1): not an answer: A Unix command for comparing sorted files, not an environment variable.
+- command line (×1): not an answer: A general interface concept, not an environment variable.
+- command shells (×1): not an answer: A general category of programs, not an environment variable.
+- comp (×1): not an answer: A Windows command for comparing files, not an environment variable.
+- compact (×1): not an answer: A Windows command for NTFS compression, not an environment variable.
+- convert (×1): not an answer: A Windows command for converting file systems, not an environment variable.
+- copy (×1): not an answer: A Windows command for copying files, not an environment variable.
+- country code (×1): not an answer: A telephony or locale concept, not an environment variable.
+- cp (×1): not an answer: A Unix command for copying files, not an environment variable.
+- crontab (×1): not an answer: A Unix scheduling command and file format, not an environment variable.
+- cscript (×1): not an answer: A Windows script host program, not an environment variable.
+- csh (×1): not an answer: csh is a shell program, not an environment variable.
+- csplit (×1): not an answer: csplit is a utility command, not an environment variable.
+- ctags (×1): not an answer: ctags is a code-indexing tool, not an environment variable.
+- curl (×1): not an answer: curl is a command-line tool, not an environment variable.
+- cut (×1): not an answer: cut is a text-processing utility, not an environment variable.
+- date (×1): not an answer: date is a command, and no standard DATE environment variable exists.
+- date format (×1): not an answer: Not a real named environment variable.
+- dc (×1): not an answer: dc is a desk-calculator command, not an environment variable.
+- dd (×1): not an answer: dd is a data-copy command, not an environment variable.
+- debug (×1): not an answer: DEBUG is application-specific rather than a widely documented system variable.
+- defrag (×1): not an answer: defrag is a Windows disk-optimisation command, not an environment variable.
+- del (×1): not an answer: del is a Windows command, not an environment variable.
+- deltree (×1): not an answer: deltree is a DOS command, not an environment variable.
+- desktop themes (×1): not an answer: A UI feature, not an environment variable.
+- df (×1): not an answer: df is a disk-usage command, not an environment variable.
+- diff (×1): not an answer: diff is a file-comparison command, not an environment variable.
+- dir (×1): not an answer: dir is a directory-listing command, not an environment variable.
+- dirname (×1): not an answer: dirname is a path utility, not an environment variable.
+- dism (×1): not an answer: DISM is a Windows image-servicing tool, not an environment variable.
+- doskey (×1): not an answer: doskey is a Windows command-line utility, not an environment variable.
+- dpath (×1): not an answer: No widely documented DPATH environment variable exists.
+- du (×1): not an answer: du is a disk-usage command, not an environment variable.
+- dumb (×1): not an answer: dumb is a value sometimes assigned to TERM, not a variable itself.
+- dynamic linker (×1): not an answer: The dynamic linker is a system component; the related variables are LD_LIBRARY_PATH and similar, not this name.
+- echo (×1): not an answer: echo is a shell builtin command, not an environment variable.
+- ed (×1): not an answer: A line text editor, not an environment variable.
+- edlin (×1): not an answer: A DOS line editor, not an environment variable.
+- env (×1): not an answer: The command that runs programs with a modified environment, not a variable.
+- environ (×1): not an answer: A C global array holding the environment, not an environment variable itself.
+- ex (×1): not an answer: A line editor, not an environment variable.
+- exe2bin (×1): not an answer: A DOS utility, not an environment variable.
+- exit (×1): not an answer: A shell builtin, not an environment variable.
+- expand (×1): not an answer: A utility that converts tabs to spaces, not an environment variable.
+- expr (×1): not an answer: A command for evaluating expressions, not an environment variable.
+- extract (×1): not an answer: A utility for unpacking archives, not an environment variable.
+- fc (×1): not an answer: A shell builtin for history editing, not an environment variable.
+- fdisk (×1): not an answer: A disk partitioning utility, not an environment variable.
+- fg (×1): not an answer: A shell builtin for job control, not an environment variable.
+- file (×1): not an answer: A utility for identifying file types, not an environment variable.
+- file system (×1): not an answer: A general concept, not an environment variable.
+- find (×1): not an answer: A file search utility, not an environment variable.
+- findstr (×1): not an answer: A Windows string search utility, not an environment variable.
+- fixboot (×1): not an answer: A Windows recovery console command, not an environment variable.
+- fixmbr (×1): not an answer: A Windows recovery console command, not an environment variable.
+- fold (×1): not an answer: A utility that wraps text lines, not an environment variable.
+- for (×1): not an answer: A shell loop keyword, not an environment variable.
+- forking (×1): not an answer: Informal term for process creation, not an environment variable.
+- format (×1): not an answer: A disk formatting utility, not an environment variable.
+- fsutil (×1): not an answer: A Windows file system utility, not an environment variable.
+- ftype (×1): not an answer: A Windows command for file type associations, not an environment variable.
+- fuser (×1): not an answer: A Linux/Unix command for identifying processes using files, not an environment variable.
+- getmac (×1): not an answer: A Windows command that displays MAC addresses, not an environment variable.
+- goto (×1): not an answer: A batch-file control-flow keyword, not an environment variable.
+- grep (×1): not an answer: A command-line text search utility, not an environment variable.
+- head (×1): not an answer: A Unix command that prints the first lines of a file, not an environment variable.
+- icacls (×1): not an answer: A Windows command for displaying and editing file ACLs, not an environment variable.
+- iconv (×1): not an answer: A character-encoding conversion command and library function, not an environment variable.
+- if (×1): not an answer: A shell and batch conditional keyword, not an environment variable.
+- init (×1): not an answer: The first process started by the Unix kernel, not an environment variable.
+- join (×1): not an answer: A Unix command that joins lines of files on a common field, not an environment variable.
+- kill (×1): not an answer: A shell builtin and command for sending signals to processes, not an environment variable.
+- ksh (×1): not an answer: The Korn shell program, not an environment variable.
+- label (×1): not an answer: A Windows command for setting a volume label, not an environment variable.
+- lex (×1): not an answer: A lexical analyzer generator tool, not an environment variable.
+- libc (×1): not an answer: The C standard library, not an environment variable.
+- ln (×1): not an answer: A Unix command for creating links, not an environment variable.
+- locale (×1): not an answer: A command for displaying locale settings; the related environment variables are LANG and LC_ALL, not 'locale' itself.
+- logman (×1): not an answer: A Windows command for managing performance counter logs, not an environment variable.
+- long file names (×1): not an answer: A filesystem feature description, not an environment variable.
+- long filenames (×1): not an answer: A filesystem feature description, not an environment variable.
+- lp (×1): not an answer: A Unix print command, not an environment variable.
+- ls (×1): not an answer: A Unix command that lists directory contents, not an environment variable.
+- m4 (×1): not an answer: A macro processor tool, not an environment variable.
+- macOS (×1): not an answer: An operating system name, not an environment variable.
+- make (×1): not an answer: A build automation tool; MAKEFLAGS is an environment variable, but 'make' itself is not.
+- makecab (×1): not an answer: A Windows cabinet-making command-line tool, not an environment variable.
+- man (×1): not an answer: A command that displays manual pages; the related variables are MANPATH and MANPAGER, not man.
+- mesg (×1): not an answer: A command that controls terminal write permissions, not an environment variable.
+- mkdir (×1): not an answer: A command that creates directories, not an environment variable.
+- mklink (×1): not an answer: A Windows command that creates symbolic links, not an environment variable.
+- mode (×1): not an answer: A Windows command for configuring devices, not an environment variable.
+- mofcomp (×1): not an answer: A Windows command that compiles WMI MOF files, not an environment variable.
+- more citations (×1): not an answer: A joke answer, not an environment variable.
+- move (×1): not an answer: A Windows command that moves files, not an environment variable.
+- msiexec (×1): not an answer: A Windows Installer command-line program, not an environment variable.
+- mv (×1): not an answer: A POSIX command that moves files, not an environment variable.
+- nbtstat (×1): not an answer: A Windows command that displays NetBIOS statistics, not an environment variable.
+- net (×1): not an answer: A Windows command for network management, not an environment variable.
+- netsh (×1): not an answer: A Windows command for network configuration, not an environment variable.
+- netstat (×1): not an answer: A command that displays network connections, not an environment variable.
+- news (×1): not an answer: A Usenet-related term, not an environment variable.
+- nice (×1): not an answer: A command that sets process scheduling priority, not an environment variable.
+- nl (×1): not an answer: A POSIX command that numbers lines, not an environment variable.
+- nm (×1): not an answer: A toolchain command that lists symbols in object files, not an environment variable.
+- octal numbers (×1): not an answer: A number system, not an environment variable.
+- od (×1): not an answer: A POSIX command that dumps file contents in octal and other formats, not an environment variable.
+- paste (×1): not an answer: A POSIX command that merges lines of files, not an environment variable.
+- patch (×1): not an answer: A command that applies diffs to files, not an environment variable.
+- pause (×1): not an answer: A Windows console command that waits for a keypress, not an environment variable.
+- pax (×1): not an answer: A POSIX archive utility, not an environment variable.
+- pentnt (×1): not an answer: Misspelling of nothing relevant; not an environment variable.
+- ping (×1): not an answer: A network command, not an environment variable.
+- pnputil (×1): not an answer: A Windows driver-management command, not an environment variable.
+- popd (×1): not an answer: A shell builtin, not an environment variable.
+- print (×1): not an answer: A command or function name, not an environment variable.
+- printf (×1): not an answer: A C library function and shell builtin, not an environment variable.
+- prompt (×1): already added to the Inbox earlier in this run: The Windows cmd.exe PROMPT variable controls the command prompt string and is documented by Microsoft.
+- ps (×1): not an answer: A process-listing command, not an environment variable.
+- pushd (×1): not an answer: A shell builtin, not an environment variable.
+- recover (×1): not an answer: A command or function name, not an environment variable.
+- reg (×1): not an answer: A Windows registry command, not an environment variable.
+- regini (×1): not an answer: A Windows registry command, not an environment variable.
+- relog (×1): not an answer: A Windows performance log command, not an environment variable.
+- rem (×1): not an answer: A Windows batch keyword for comments, not an environment variable.
+- removed (×1): not an answer: A plain English word, not an environment variable.
+- ren (×1): not an answer: A Windows rename command, not an environment variable.
+- replace (×1): not an answer: A Windows command, not an environment variable.
+- rm (×1): not an answer: A file-removal command, not an environment variable.
+- rmdir (×1): not an answer: A directory-removal command, not an environment variable.
+- route (×1): not an answer: A network routing command, not an environment variable.
+- rpcping (×1): not an answer: A Windows RPC test tool, not an environment variable.
+- runas (×1): not an answer: A Windows command for running as another user, not an environment variable.
+- sc (×1): not an answer: A Windows service control command, not an environment variable.
+- scholar (×1): not an answer: A plain English word, not an environment variable.
+- scp (×1): not an answer: A secure copy command, not an environment variable.
+- sed (×1): not an answer: A stream editor command, not an environment variable.
+- set (×1): not an answer: A shell builtin that can list or set variables, but it is not itself a variable.
+- setspn (×1): not an answer: A Windows command-line tool for managing service principal names, not an environment variable.
+- setuid (×1): not an answer: A file permission bit and system call, not an environment variable.
+- setver (×1): not an answer: A DOS command for faking the reported MS-DOS version, not an environment variable.
+- setx (×1): not an answer: A Windows command that sets environment variables, but it is a command rather than a variable.
+- sfc (×1): not an answer: The Windows System File Checker command, not an environment variable.
+- sftp (×1): not an answer: A secure file transfer program, not an environment variable.
+- shared objects (×1): not an answer: Refers to shared library files, not an environment variable.
+- shell builtin (×1): not an answer: A category of shell commands, not an environment variable.
+- shell builtins (×1): not an answer: A category of shell commands, not an environment variable.
+- sleep (×1): not an answer: A command that pauses execution, not an environment variable.
+- sort (×1): not an answer: A command for sorting lines of text, not an environment variable.
+- split (×1): not an answer: A command for splitting files, not an environment variable.
+- ssh (×1): not an answer: A remote login client, not an environment variable, though related variables like SSH_AUTH_SOCK exist.
+- ssh-add (×1): not an answer: A command for adding keys to the SSH agent, not an environment variable.
+- start (×1): not an answer: A Windows cmd command for launching programs, not an environment variable.
+- startup scripts (×1): not an answer: A general concept of scripts run at login or boot, not an environment variable.
+- strings (×1): not an answer: A utility for extracting printable text from binaries, not an environment variable.
+- strip (×1): not an answer: A utility for removing symbols from binaries, not an environment variable.
+- subst (×1): not an answer: A Windows command for mapping paths to drive letters, not an environment variable.
+- switch (×1): not an answer: A programming language construct or command-line option, not an environment variable.
+- sys (×1): not an answer: A Python module or filesystem directory, not an environment variable.
+- tail (×1): not an answer: A command for printing the end of a file, not an environment variable.
+- takeown (×1): not an answer: A Windows command for taking ownership of files, not an environment variable.
+- talk (×1): not an answer: No standard environment variable is named TALK; it is a command.
+- tar (×1): not an answer: tar is a command; its environment hooks (TAR_OPTIONS) are not the bare name TAR.
+- tee (×1): not an answer: tee is a command, not an environment variable.
+- temporary files (×1): not an answer: A description of a concept, not a named variable (TMPDIR is the variable it points to).
+- test (×1): not an answer: test is a shell builtin, not an environment variable.
+- the original (×1): not an answer: Not a named environment variable.
+- time (×1): not an answer: No widely documented TIME variable; GNU time's TIME format hook is too obscure to count.
+- timeout (×1): not an answer: timeout is a command; any variable of that name is application-specific.
+- title (×1): not an answer: No standard environment variable named TITLE; the title is a console setting, not a variable.
+- touch (×1): not an answer: touch is a command, not an environment variable.
+- tpmtool (×1): not an answer: tpmtool is a Windows utility, not an environment variable.
+- tput (×1): not an answer: tput is a command; the variables it reads (TERM, LINES, COLUMNS) are different names.
+- tr (×1): not an answer: tr is a command, not an environment variable.
+- tracert (×1): not an answer: tracert is a Windows command, not an environment variable.
+- tree (×1): not an answer: tree is a command, not an environment variable.
+- troff (×1): not an answer: troff is a text-formatting command, not an environment variable.
+- true and false (×1): not an answer: true and false are shell builtins, not environment variables.
+- type (×1): not an answer: type is a shell builtin, not an environment variable.
+- umask (×1): not an answer: umask is a shell builtin that sets a file-creation mask, not an environment variable.
+- uname (×1): not an answer: uname is a command, not an environment variable.
+- uniq (×1): not an answer: uniq is a command, not an environment variable.
+- unset (×1): not an answer: unset is a shell builtin that removes variables, not a variable itself.
+- user profiles (×1): not an answer: A description of a concept; the actual variable is USERPROFILE, which this guess does not name.
+- value (×1): not an answer: Not a named environment variable.
+- ver (×1): not an answer: ver is a Windows command that prints the OS version, not an environment variable.
+- vi (×1): not an answer: vi is an editor command; the related variables are VISUAL and EDITOR, not vi.
+- viewer (×1): not an answer: Not a recognised environment variable in any standard or common toolchain.
+- vol (×1): not an answer: vol is a Windows command for showing a volume label, not an environment variable.
+- vt100 (×1): not an answer: vt100 is a terminal type, usually a value of the TERM variable rather than a variable itself.
+- w32tm (×1): not an answer: w32tm is a Windows time configuration command, not an environment variable.
+- wait (×1): not an answer: wait is a shell builtin, not an environment variable.
+- wc (×1): not an answer: wc is a word-count utility, not an environment variable.
+- web browser (×1): **to the Inbox** as BROWSER (leak): BROWSER is a widely honoured convention for the default browser, read by tools such as Python's webbrowser module and git help.
+- wecutil (×1): not an answer: wecutil is a Windows Event Collector command, not an environment variable.
+- where (×1): not an answer: where is a Windows command for locating files, not an environment variable.
+- who (×1): not an answer: who is a POSIX command listing logged-in users, not an environment variable.
+- whoami (×1): not an answer: whoami is a command; the related variables are USER and USERNAME, not whoami.
+- winmgmt (×1): not an answer: winmgmt is a Windows Management Instrumentation command, not an environment variable.
+- winrm (×1): not an answer: winrm is a Windows Remote Management command, not an environment variable.
+- winrs (×1): not an answer: winrs is a Windows Remote Shell command, not an environment variable.
+- winsat (×1): not an answer: winsat is a Windows System Assessment Tool command, not an environment variable.
+- wmic (×1): not an answer: wmic is a Windows command-line WMI tool, not an environment variable.
+- write (×1): not an answer: write is a POSIX command for messaging users, not an environment variable.
+- wsl (×1): not an answer: wsl is the Windows Subsystem for Linux command; its variables such as WSLENV are separate names.
+- xargs (×1): not an answer: xargs is a POSIX command, not an environment variable.
+- xcopy (×1): not an answer: xcopy is a Windows file-copy command, not an environment variable.
+- yacc (×1): not an answer: yacc is a parser generator; make uses a YACC macro, but that is not a standard environment variable.

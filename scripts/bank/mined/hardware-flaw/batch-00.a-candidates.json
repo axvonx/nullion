@@ -37,21 +37,21 @@
   {
    "name": "Red Ring of Death",
    "aliases": [
-    "Xbox 360 overheating",
-    "E74 error"
+    "Red Ring",
+    "General Hardware Failure"
    ],
    "judge": "off-by-one",
-   "evidence": "E74 error (Wikipedia page: Xbox 360 technical problems (list entries))"
+   "evidence": "General Hardware Failure (\"Red Ring\") errors (Wikipedia page: Xbox 360 technical problems (list entries))"
   }
  ],
  "womm_candidates": [
-  "Pentium F00F bug",
+  "Pentium FDIV bug",
   "Rowhammer",
-  "Pentium FDIV bug"
+  "Red Ring of Death"
  ],
  "bitflip_candidates": [
   "CMD640 bug",
   "Cyrix coma bug",
-  "Red Ring of Death"
+  "Pentium F00F bug"
  ]
 }

@@ -1,0 +1,41 @@
+# Missed-guess triage: string-matching-algorithm.md (2026-12-07)
+
+## string-matching-algorithm · Name a string matching algorithm
+
+- BLAST (×1): **to the Inbox** (judge unsure) as BLAST (race): Heuristic biological sequence-similarity search, not exact pattern-occurrence matching, so borderline.
+- Christian.Charras (×1): not an answer: A person's name (co-author of Charras and Lecroq's book), not an algorithm.
+- DAFSA (×1): not an answer: A compact automaton data structure for word sets, not a string matching algorithm.
+- DAWG (×1): not an answer: A directed acyclic word graph data structure, not a string matching algorithm.
+- DFA (×1): not an answer: A machine model; automaton-based matching is a technique, not a named algorithm.
+- Fischer (×1): **to the Inbox** (judge unsure) as Fischer–Paterson (race): Possibly the Fischer–Paterson don't-care matching algorithm, but the bare surname is ambiguous.
+- ISBN (×1): not an answer: A book identifier standard, not an algorithm.
+- Introduction (×1): not an answer: Generic word, not a named algorithm.
+- Large (×1): not an answer: Generic word, not a named algorithm.
+- Other (×1): not an answer: Generic word, not a named algorithm.
+- Parsing (×1): not an answer: A general concept, not a named string matching algorithm.
+- Postscript (×1): not an answer: A page description language, not an algorithm.
+- Rope (×1): not an answer: A string data structure for editing, not a pattern-matching algorithm.
+- Set-BOM (×1): not an answer: Not a string matching algorithm.
+- Sorting (×1): not an answer: A general category of algorithms, not a named string matching algorithm.
+- Strings (×1): not an answer: Generic word, not a named algorithm.
+- Thierry.Lecroq (×1): not an answer: A person's name (co-author of Charras and Lecroq's book), not an algorithm.
+- Trie (×1): not an answer: A tree data structure used inside matchers like Aho–Corasick, not itself a matching algorithm.
+- algorithm (×1): not an answer: Generic term, not a named algorithm.
+- algorithms (×1): not an answer: Generic term, not a named algorithm.
+- alphabet (×1): not an answer: A set of symbols, not an algorithm.
+- arrays (×1): not an answer: A data structure category, not a named algorithm.
+- bioinformatics (×1): not an answer: A field of study, not an algorithm.
+- category (×1): not an answer: Generic word, not a named algorithm.
+- deterministic finite automaton (×1): not an answer: A machine model, not a named string matching algorithm.
+- diacritical marks (×1): not an answer: Typographic marks on letters, not an algorithm.
+- fuzzy string searching (×1): not an answer: A problem category (approximate string matching), not a single named algorithm.
+- fuzzy" searches (×1): not an answer: Same umbrella category as 'fuzzy string searching', not a named algorithm.
+- ligatures (×1): not an answer: Typographic character combinations, not an algorithm.
+- maximal exact matching (×1): **to the Inbox** (judge unsure) as maximal exact matching (heisenbug): Seeding concept in bioinformatics (maximal exact matches), unclear whether it counts as a named pattern-finding algorithm.
+- non-coding (×1): not an answer: A biology term for DNA regions, not an algorithm.
+- powerset construction (×1): not an answer: Subset construction for converting NFAs to DFAs; it builds automata but does not itself find pattern occurrences.
+- regular expression (×1): not an answer: A pattern notation, not an algorithm.
+- regular expressions (×1): not an answer: A pattern notation, not an algorithm.
+- tags (×1): not an answer: Markup or labels, not an algorithm.
+- text (×1): not an answer: Generic word for character data, not an algorithm.
+- variable-width encoding (×1): not an answer: A character encoding category (e.g. UTF-8), not a string matching algorithm.

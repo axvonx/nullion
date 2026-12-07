@@ -1,0 +1,226 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## filesystem · Name a filesystem
+- ALTERED · ×1
+- Allocate-on-flush · ×1
+- Annotate · ×1
+- BAD · ×1
+- BlueStore/CephFS · ×1
+- CF card · ×1
+- DATA · ×1
+- DCLEAR · ×1
+- DFOUND · ×1
+- DOS 3.x · ×1
+- DSTATE · ×1
+- DUP · ×1
+- DUPS · ×1
+- Download · ×1
+- E2FS_REV0 · ×1
+- EXT2FS_DIRSIZ · ×1
+- EXT2F_INCOMPAT_FTYPE · ×1
+- EXT2_FIRSTINO · ×1
+- EXT2_FT_DIR · ×1
+- EXT2_ROOTINO · ×1
+- FAT12 / FAT16 / FAT32 · ×1
+- FAT16 / FAT16B / FAT16X · ×1
+- FCLEAR · ×1
+- FFS/FFS2 · ×1
+- FSCK_EXIT_CHECK_FAILED · ×1
+- FSTATE · ×1
+- GPL v2 · ×1
+- GPL v3 · ×1
+- Home · ×1
+- IFDIR · ×1
+- IFMT · ×1
+- ISO 9660 [ 134 ] · ×1
+- KEEPON · ×1
+- Line # · ×1
+- MAXPATHLEN · ×1
+- MINDIRSIZE · ×1
+- MISRA C · ×1
+- MapR FS · ×1
+- POHMELFS · ×1
+- Plan 9 · ×1
+- RADIX-50 · ×1
+- Red Hat · ×1
+- SD card · ×1
+- SECURITY · ×1
+- Software:Rubberhose · ×1
+- UFS/UFS2 · ×1
+- USTATE · ×1
+- __RCSID · ×1
+- access control lists · ×1
+- adding missing items · ×1
+- again · ×1
+- allocdir · ×1
+- and · ×1
+- bcachefs [ 44 ] · ×1
+- blksort · ×1
+- block storage · ×1
+- changeino · ×1
+- chk1 · ×1
+- chk2 · ×1
+- citation needed · ×1
+- ckinode · ×1
+- compact discs · ×1
+- computer clusters · ×1
+- cooperative cache · ×1
+- cooperative storage cloud · ×1
+- curino · ×1
+- data integrity · ×1
+- dino · ×1
+- direct-access storage devices · ×1
+- direrror · ×1
+- dirp · ×1
+- distributed data store · ×1
+- distributed file system · ×1
+- distributed transactions · ×1
+- dp · ×1
+- e2d_ino · ×1
+- e2d_name · ×1
+- e2d_namlen · ×1
+- e2d_reclen · ×1
+- e2d_type · ×1
+- e2di_blocks · ×1
+- e2di_mode · ×1
+- e2di_nlink · ×1
+- e2fs · ×1
+- e2fs_bsize · ×1
+- e2fs_features_incompat · ×1
+- e2fs_rev · ×1
+- embedded systems · ×1
+- entrysize · ×1
+- erasure code · ×1
+- erasure coding · ×1
+- errexit · ×1
+- errmsg · ×1
+- error detection and correction · ×1
+- exit · ×1
+- exitvalues.h · ×1
+- ext ext2 · ×1
+- ext2 [ 49 ] · ×1
+- ext2fs_dinode · ×1
+- ext2fs_direct · ×1
+- ext2fs_dirtemplate · ×1
+- ext3 [ 49 ] · ×1
+- ext4 [ 49 ] · ×1
+- extern.h · ×1
+- fault tolerance · ×1
+- fault tolerant · ×1
+- file systems · ×1
+- fileerror · ×1
+- flash memory · ×1
+- flat file system · ×1
+- freeino · ×1
+- fs2h16 · ×1
+- fs2h32 · ×1
+- fsck.h · ×1
+- fsck_ext2fs · ×1
+- fsutil.h · ×1
+- getinoinfo · ×1
+- getpathname · ×1
+- ginode · ×1
+- h2fs16 · ×1
+- h2fs32 · ×1
+- high availability · ×1
+- high-availability cluster · ×1
+- high-availability clusters · ×1
+- high-performance computing · ×1
+- host-side wear leveling · ×1
+- i_blks · ×1
+- i_dotdot · ×1
+- i_isize · ×1
+- i_number · ×1
+- i_numblks · ×1
+- i_parent · ×1
+- id_dirp · ×1
+- id_entryno · ×1
+- id_func · ×1
+- id_number · ×1
+- id_parent · ×1
+- id_type · ×1
+- idesc · ×1
+- information dispersal algorithms · ×1
+- ino_t · ×1
+- inodesc · ×1
+- inodirty · ×1
+- inoinfo · ×1
+- inossize · ×1
+- inot2ext2dt · ×1
+- inp · ×1
+- inpend · ×1
+- inplast · ×1
+- inpp · ×1
+- inpp1 · ×1
+- inpp2 · ×1
+- inpsort · ×1
+- journaling file system · ×1
+- leader election · ×1
+- lint · ×1
+- lncntp · ×1
+- log-structured file system · ×1
+- makeentry · ×1
+- maxino · ×1
+- memcpy · ×1
+- memset · ×1
+- namebuf · ×1
+- network protocols · ×1
+- object storage · ×1
+- object storage device · ×1
+- object storage devices · ×1
+- object store · ×1
+- operating system · ×1
+- operating systems · ×1
+- or · ×1
+- parallel file system · ×1
+- pass2 · ×1
+- pass2.c · ×1
+- pass2check · ×1
+- pathbuf · ×1
+- pfatal · ×1
+- preen · ×1
+- printf · ×1
+- propagate · ×1
+- proprietary software · ×1
+- proto · ×1
+- pwarn · ×1
+- qsort · ×1
+- record-oriented file systems · ×1
+- reliable autonomic distributed object store · ×1
+- reply · ×1
+- ret · ×1
+- roundup · ×1
+- sbin · ×1
+- sblock · ×1
+- sccsid · ×1
+- secure shell · ×1
+- size_t · ×1
+- soft updates · ×1
+- solid-state drive · ×1
+- special entries · ×1
+- src · ×1
+- statemap · ×1
+- stdio.h · ×1
+- stdlib.h · ×1
+- storage area network · ×1
+- strcmp · ×1
+- string.h · ×1
+- strlcpy · ×1
+- strncmp · ×1
+- sys/cdefs.h · ×1
+- sys/param.h · ×1
+- sys/time.h · ×1
+- transaction logging · ×1
+- typemap · ×1
+- u_long · ×1
+- ufs/ext2fs/ext2fs.h · ×1
+- ufs/ext2fs/ext2fs_dinode.h · ×1
+- ufs/ext2fs/ext2fs_dir.h · ×1
+- ufs/ufs/dinode.h · ×1
+- union mount · ×1
+- versioning file system · ×1
+- virtual file system · ×1
+- wear leveling · ×1
+- write once read many · ×1
+- xref · ×1
+

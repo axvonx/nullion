@@ -1,0 +1,321 @@
+# Missed-guess triage: fuzzer.md (2026-12-06)
+
+## fuzzer · Name a fuzzer
+
+- @HexHive (×1): not an answer: This is a GitHub organization handle for a research group, not a fuzzer.
+- @kuggofficial (×1): not an answer: This is a GitHub handle, not a named fuzzing tool.
+- @mboehme (×1): not an answer: This is a personal handle for a researcher, not a tool.
+- @pasi_s7 (×1): not an answer: This is a personal handle, not a fuzzer.
+- @strongcourage (×1): not an answer: This is a personal handle, not a fuzzer.
+- @thuanpv (×1): not an answer: This is a personal handle, not a fuzzer.
+- @yaohway (×1): not an answer: This is a personal handle, not a fuzzer.
+- ACTOR (×1): not an answer: I cannot confirm this as a named fuzzing tool.
+- AFL Fuzzer (×1): the model's name 'AFL' is already in the bank: AFL (American Fuzzy Lop) is the best-known coverage-guided fuzzer.
+- AFL-Workshop (×1): not an answer: I cannot confirm this as a named fuzzer; it looks like a workshop or course name.
+- AFL-abiondo (×1): not an answer: I cannot confirm this as a named fuzzer; it appears to be a personal fork name.
+- AHA-Fuzz (×1): not an answer: I cannot confirm this as a named fuzzing tool.
+- Abiondo (×1): not an answer: This appears to be a person's name, not a fuzzer.
+- About (×1): not an answer: This is a generic web page label, not a tool.
+- Actions (×1): not an answer: This is a GitHub feature (CI automation), not a fuzzer.
+- Activity (×1): not an answer: This is a generic interface label, not a tool.
+- Ada Logics (×1): not an answer: This is a software security company, not a fuzzer.
+- All Features (×1): not an answer: This is a generic interface label, not a tool.
+- AngoraFuzzer (×1): the model's name 'Angora' is already in the bank: Angora is a research fuzzer that uses byte-level taint tracking to solve path constraints.
+- Anti-Fuzzing (×1): not an answer: This names a defensive technique, not a fuzzer.
+- AntiFuzz (×1): not an answer: AntiFuzz is a research tool that impedes fuzzing, not one that performs it.
+- Awesome-AFL (×1): not an answer: This is a curated list of AFL resources, not a fuzzer.
+- Awesome-Fuzzing (×1): not an answer: This is a curated list of fuzzing resources, not a fuzzer.
+- BFF from CERT (×1): **to the Inbox** as BFF (Basic Fuzzing Framework) (heisenbug): BFF is CERT Coordination Center's fuzzing framework for finding crashes in C/C++ programs.
+- BFuzz (×1): not an answer: I cannot confirm this as a named fuzzing tool.
+- Blog (×1): not an answer: A website format, not a fuzzing tool.
+- Books (×1): not an answer: Not a fuzzing tool.
+- Branches (×1): not an answer: A git concept, not a fuzzing tool.
+- Browser Fuzzing (×1): not an answer: A general activity, not a named tool.
+- BuzzBee (×1): not an answer: Not a fuzzer I can identify.
+- CC0-1.0 license (×1): not an answer: A software license, not a fuzzer.
+- Capstone (×1): not an answer: A disassembly framework, not a fuzzer.
+- Cascade (×1): not an answer: Not a fuzzer I can identify.
+- Certifications (×1): not an answer: Not a fuzzing tool.
+- Changelog (×1): not an answer: A project document, not a fuzzer.
+- ChatAFL (×1): **to the Inbox** as ChatAFL (race): An LLM-guided protocol fuzzer published at NDSS 2024.
+- Choronzon (×1): **to the Inbox** as Choronzon (heisenbug): An evolutionary, knowledge-based fuzzer released as open source.
+- Cloud Fuzzers (×1): not an answer: A generic category, not a named tool.
+- Cloudfuzzer (×1): not an answer: Not a fuzzer I can identify.
+- ClusterFuzzer (×1): **to the Inbox** as ClusterFuzz (leak): The name is ClusterFuzz, Google's scalable fuzzing infrastructure.
+- Code (×1): not an answer: Too generic to be a fuzzer.
+- CodeAlchemist (×1): **to the Inbox** as CodeAlchemist (heisenbug): A grammar-based JavaScript engine fuzzer from an ASE 2019 paper.
+- CollAFL (×1): **to the Inbox** as CollAFL (race): A collision-free coverage enhancement for AFL-style fuzzing, published at IEEE S&P 2018.
+- Community (×1): not an answer: Not a fuzzing tool.
+- Community Forum (×1): not an answer: Not a fuzzing tool.
+- Company About (×1): not an answer: A website page, not a fuzzer.
+- Contact (×1): not an answer: A website page, not a fuzzer.
+- Contributing (×1): not an answer: A project document, not a fuzzer.
+- Contributing.md (×1): not an answer: A project file, not a fuzzer.
+- CorbFuzz (×1): not an answer: Not a fuzzer I can confidently identify.
+- CountDown (×1): not an answer: Not a fuzzer; it's a countdown timer or quiz-show name.
+- Courses (×1): not an answer: Generic word for courses, not a fuzzer.
+- Courses Free (×1): not an answer: Not a fuzzer; a course-listing phrase.
+- DARWIN (×1): not an answer: Unsure whether a named fuzzing tool by this name exists, so not counted.
+- DIFUZE (×1): **to the Inbox** as DIFUZE (heisenbug): Real kernel-driver fuzzer from the 2017 CCS paper 'Difuze: Interface Aware Fuzzing Kernel Drivers'.
+- DIFUZZRTL (×1): **to the Inbox** as DifuzzRTL (heisenbug): Real hardware (CPU RTL) fuzzer from the 2021 IEEE S&P paper on differential fuzz testing.
+- DR.FUZZ (×1): not an answer: Unsure whether a named fuzzer by this name exists, so not counted.
+- DeepGo (×1): **to the Inbox** as DeepGo (heisenbug): Real learning-guided directed greybox fuzzer from a 2024 paper.
+- DerbyCon 2016 (×1): not an answer: A security conference, not a fuzzer.
+- DifuzzRTL (×1): already added to the Inbox earlier in this run: Real hardware (CPU RTL) fuzzer from the 2021 IEEE S&P paper on differential fuzz testing.
+- Docs (×1): not an answer: Generic word for documentation, not a fuzzer.
+- Documentation (×1): not an answer: Generic word for documentation, not a fuzzer.
+- Dongdongshe (×1): not an answer: A researcher's name (Dongdong She), not a fuzzer.
+- Drifuzz (×1): **to the Inbox** as Drifuzz (heisenbug): Real device-driver fuzzer from the 2022 USENIX Security paper 'Drifuzz'.
+- Driller (×1): **to the Inbox** as Driller (race): Real hybrid fuzzer combining fuzzing with concolic execution, published at NDSS 2016.
+- EL3XIR (×1): not an answer: Unsure whether a named fuzzer by this name exists, so not counted.
+- EnFuzz (×1): **to the Inbox** as EnFuzz (heisenbug): Real ensemble fuzzer with seed synchronization, published at USENIX Security 2019.
+- Enterprises (×1): not an answer: Generic word, not a fuzzer.
+- Essential Tools (×1): not an answer: Generic phrase, not a named fuzzer.
+- Evan's Debugger (×1): not an answer: A Linux debugger, not a fuzzer.
+- FANS (×1): not an answer: Unsure whether a named fuzzer by this name exists, so not counted.
+- FExM (×1): not an answer: Unsure whether a named fuzzer by this name exists, so not counted.
+- FREEDOM (×1): not an answer: Unsure whether a named fuzzer by this name exists, so not counted.
+- FUZZUER (×1): not an answer: Unsure whether a named fuzzer by this name exists, so not counted.
+- Fluffy (×1): **to the Inbox** as Fluffy (race): Named fuzzing tool from Microsoft Research for protocol and binary fuzzing.
+- FoRTE-Research (×1): not an answer: Unsure whether this is a named fuzzing tool; it reads as a research group or organization name.
+- Fork 843 (×1): not an answer: Not a known fuzzing tool.
+- Free (×1): not an answer: Not a fuzzing tool; a generic word.
+- FreeDom (×1): not an answer: Not a known fuzzing tool.
+- Fuzz Theory (×1): not an answer: A concept or topic, not a named tool.
+- FuzzFactory (×1): **to the Inbox** as FuzzFactory (race): A domain-specific fuzzing framework from a 2019 OOPSLA paper by Padhye et al.
+- FuzzGen (×1): **to the Inbox** as FuzzGen (race): A system that automatically generates library fuzzers, published at USENIX Security 2020.
+- FuzzJIT (×1): **to the Inbox** as FuzzJIT (heisenbug): An oracle-enhanced fuzzer for JavaScript engine JIT compilers, published at USENIX Security 2023.
+- FuzzNG (×1): not an answer: Unsure whether this is a real named fuzzer.
+- FuzzOrigin (×1): not an answer: Unsure whether this is a real named fuzzer.
+- FuzzUSB (×1): **to the Inbox** as FuzzUSB (heisenbug): A fuzzing framework for USB device drivers described in the security research literature.
+- Fuzzgoat (×1): not an answer: A deliberately vulnerable test target for fuzzers, not a fuzzer itself.
+- Fuzzification (×1): not an answer: A generic term, not a named tool.
+- Fuzzinator (×1): **to the Inbox** as Fuzzinator (race): An open-source fuzzing framework by Renata Hodovan.
+- Fuzzing (×1): not an answer: The general technique, not a named tool.
+- Fuzzing 101 (×1): not an answer: A course or educational material, not a tool.
+- Fuzzing Corpus (×1): not an answer: A set of test inputs, not a tool.
+- Fuzzing ImageIO (×1): not an answer: A fuzzing target or activity, not a named tool.
+- Fuzzing Papers (×1): not an answer: A reading list, not a tool.
+- Fuzzing sockets (×1): not an answer: An activity description, not a named tool.
+- Fuzzing-101 (×1): not an answer: A course or educational material, not a tool.
+- Fuzzit (×1): **to the Inbox** as Fuzzit (race): A fuzzing-as-a-service platform for continuous fuzz testing.
+- Fuzzle (×1): not an answer: Unsure whether this is a real named fuzzer.
+- Fuzzotron (×1): not an answer: Unsure whether this is a real named fuzzer.
+- G2FUZZ (×1): not an answer: Unsure whether this is a real named fuzzer.
+- GDB (×1): not an answer: GDB is a debugger, not a fuzzer.
+- GREYONE (×1): **to the Inbox** as GreyOne (heisenbug): GreyOne is a real coverage-guided greybox fuzzer from a 2020 USENIX Security paper.
+- GenHuzz (×1): not an answer: I can't identify a fuzzer by this name.
+- GitHub Sponsors (×1): not an answer: GitHub Sponsors is a funding feature, not a fuzzer.
+- GitHub Status (×1): not an answer: GitHub Status is a service status page, not a fuzzer.
+- Government (×1): not an answer: Government is not a software tool.
+- GraphFuzz (×1): not an answer: I'm unsure this is a named, documented fuzzer.
+- Gray Hat Python (×1): not an answer: Gray Hat Python is a book about Python for security, not a fuzzer.
+- Grizzly (×1): **to the Inbox** as Grizzly (race): Grizzly is Mozilla's open-source fuzzing framework for browser targets.
+- HFL (×1): not an answer: I'm unsure which fuzzer, if any, this refers to.
+- HYPER-CUBE (×1): not an answer: I can't identify a fuzzer by this name.
+- Hawkeye (×1): **to the Inbox** as Hawkeye (race): Hawkeye is a directed greybox fuzzer from a 2018 ACM CCS paper.
+- Healthcare (×1): not an answer: Healthcare is not a software tool.
+- Hodor Fuzzer (×1): not an answer: I'm unsure this is a named, documented fuzzer.
+- Hoedur (×1): **to the Inbox** as Hoedur (heisenbug): Hoedur is a research fuzzer for embedded firmware, published at ACSAC 2021.
+- Hopper (×1): not an answer: Hopper is a disassembler, not a fuzzer.
+- Hydra (×1): not an answer: THC-Hydra is a login brute-forcer, not a fuzzer.
+- HyperPill (×1): **to the Inbox** as HyperPill (heisenbug): HyperPill is a research fuzzer for hypervisor bugs from a 2018 paper.
+- IDA Pro (×1): not an answer: IDA Pro is a disassembler, not a fuzzer.
+- IDFuzz (×1): not an answer: I'm unsure this is a named, documented fuzzer.
+- IJON (×1): **to the Inbox** as IJON (heisenbug): IJON is an annotation-based fuzzing system from a 2020 IEEE S&P paper.
+- ILF (×1): not an answer: I'm unsure which fuzzer, if any, this refers to.
+- IMF (×1): **to the Inbox** as IMF (race): IMF (Inferred Model-based Fuzzer) is a kernel fuzzer from a 2017 OSDI paper.
+- InsTrim (×1): **to the Inbox** as InsTrim (heisenbug): InsTrim is a lightweight instrumentation technique for coverage-guided fuzzing from a research paper.
+- Insights (×1): not an answer: Insights is a generic word, not a named fuzzer.
+- Integrations (×1): not an answer: Not a fuzzer; a generic word.
+- Issues (×1): not an answer: Not a fuzzer; a generic word, likely a GitHub-issues reference.
+- Issues 1 (×1): not an answer: Not a fuzzer; a generic word, likely a GitHub-issues reference.
+- IvySyn (×1): **to the Inbox** as IvySyn (heisenbug): A research fuzzing tool for JavaScript engines from academic work on V8 vulnerability discovery.
+- Jackalope (×1): **to the Inbox** as Jackalope (leak): A generic coverage-guided black-box fuzzer released by Google researchers.
+- Janus (×1): not an answer: Unsure of a fuzzer by this name.
+- KRACE (×1): **to the Inbox** as KRACE (heisenbug): A data-race fuzzer for kernel file systems from academic research (S&P 2020).
+- KernelFuzzer (×1): **to the Inbox** as KernelFuzzer (race): A Windows kernel fuzzer released by Google's security researchers.
+- KextFuzz (×1): not an answer: Unsure whether a fuzzer by this name exists.
+- Krace (×1): already added to the Inbox earlier in this run: Same data-race fuzzer for kernel file systems; usual spelling is all caps.
+- LICENSE (×1): not an answer: Not a fuzzer; a standard repository file name.
+- LOKI (×1): not an answer: Unsure of a fuzzer by this name.
+- Learn&Fuzz (×1): **to the Inbox** as Learn&Fuzz (heisenbug): A machine-learning input fuzzing system from a Microsoft research paper (2017).
+- MALintent (×1): not an answer: Unsure of a fuzzer by this name.
+- MC^2 (×1): **to the Inbox** as MC² (heisenbug): A directed greybox fuzzer from academic work (CCS 2020).
+- MEUZZ (×1): **to the Inbox** as MEUZZ (heisenbug): A machine-learning-based fuzzer from academic research.
+- MINER (×1): not an answer: Unsure of a fuzzer by this name.
+- MOCK (×1): not an answer: Not a fuzzer; a test-double concept.
+- Manage cookies (×1): not an answer: Not a fuzzer; a browser settings label.
+- ManuFuzzer (×1): not an answer: Unsure of a fuzzer by this name.
+- Manufacturing (×1): not an answer: Not a fuzzer; a generic word.
+- Matryoshka (×1): **to the Inbox** as Matryoshka (heisenbug): A fuzzer for deeply nested branches from academic research (CCS 2019).
+- MiniFuzz (×1): **to the Inbox** as MiniFuzz (race): Microsoft's file fuzzing tool from its Security Development Lifecycle toolkit.
+- Mona.py (×1): not an answer: An exploit-development helper script, not a fuzzer.
+- Moneta (×1): not an answer: A memory analysis tool, not a fuzzer.
+- MorFuzz (×1): not an answer: I don't know of a fuzzer by this name.
+- MozPeach (×1): not an answer: I don't know of a fuzzer by this name.
+- Mutiny (×1): **to the Inbox** as Mutiny (heisenbug): Mutiny is a mutation-based network protocol fuzzing framework released by Cisco Talos.
+- NTFuzz (×1): not an answer: I don't know of a fuzzer by this name.
+- NYU Poly (×1): not an answer: This is a university, not a fuzzer.
+- Name (×1): not an answer: This is a generic word, not a fuzzer.
+- Nightmare (×1): not an answer: I can't confirm it as a fuzzer; it is better known as a browser automation library.
+- Nonprofits (×1): not an answer: This is not a computing tool.
+- Notifications (×1): not an answer: This is a generic concept, not a fuzzer.
+- OSmart (×1): not an answer: I don't know of a fuzzer by this name.
+- OllyDbg (×1): not an answer: This is a debugger, not a fuzzer.
+- PANDA (×1): not an answer: This is a dynamic analysis platform, not primarily a fuzzer.
+- PATA (×1): not an answer: I don't know of a fuzzer by this name.
+- PEDA (×1): not an answer: This is a GDB enhancement for exploit development, not a fuzzer.
+- PGFUZZ (×1): **to the Inbox** as PGFUZZ (heisenbug): PGFUZZ is a policy-guided fuzzer for robotic vehicles, published at NDSS 2021.
+- Paid (×1): not an answer: This is a generic word, not a fuzzer.
+- Papers (×1): not an answer: This is a generic word, not a fuzzer.
+- ParmeSan (×1): **to the Inbox** as ParmeSan (heisenbug): ParmeSan is a sanitizer-guided greybox fuzzer published at USENIX Security 2020.
+- Parmesan (×1): already added to the Inbox earlier in this run: This is a misspelling of ParmeSan, the sanitizer-guided greybox fuzzer from USENIX Security 2020.
+- Partners (×1): not an answer: This is a generic word, not a fuzzer.
+- PeriScope (×1): not an answer: I don't know of a fuzzer by this name.
+- Pricing (×1): not an answer: This is a generic word, not a fuzzer.
+- Privacy (×1): not an answer: This is a generic word, not a fuzzer.
+- Projects (×1): not an answer: This is a generic word, not a fuzzer.
+- Pulsar (×1): not an answer: Apache Pulsar is a messaging system, not a fuzzer.
+- QIRA (×1): not an answer: QIRA is a record-and-replay binary analysis tool, not a fuzzer.
+- QSYM (×1): **to the Inbox** as QSYM (race): QSYM is a concolic execution engine built for hybrid fuzzing with AFL (USENIX Security 2018).
+- QSym (×1): already added to the Inbox earlier in this run: Same tool as QSYM: a concolic execution engine used in hybrid fuzzing (USENIX Security 2018).
+- QuickFuzz (×1): **to the Inbox** as QuickFuzz (heisenbug): QuickFuzz is a Haskell-based file-format fuzzer built on QuickCheck-style random generation.
+- README (×1): not an answer: A README is a documentation file, not a fuzzing tool.
+- README.md (×1): not an answer: A Markdown documentation file, not a fuzzing tool.
+- README_ch.md (×1): not an answer: A Markdown documentation file, not a fuzzing tool.
+- REST-ler (×1): **to the Inbox** as RESTler (race): RESTler is Microsoft Research's stateful REST API fuzzer.
+- RGFuzz (×1): not an answer: Unsure whether this is a recognised fuzzer, so not counted.
+- RUB-SysSec (×1): not an answer: A research group at Ruhr University Bochum, not a tool.
+- RVISmith (×1): not an answer: Unsure whether this is a recognised fuzzer, so not counted.
+- Radare2 (×1): not an answer: A reverse-engineering framework, not a fuzzer.
+- Razzer (×1): **to the Inbox** as Razzer (heisenbug): Razzer is a kernel data-race fuzzer from IEEE S&P 2019.
+- Readme (×1): not an answer: A documentation file, not a fuzzing tool.
+- Rehepapp (×1): not an answer: Unsure whether this is a recognised fuzzer, so not counted.
+- Reload (×1): not an answer: A generic word, not a fuzzing tool.
+- ResolverFuzz (×1): **to the Inbox** as ResolverFuzz (heisenbug): ResolverFuzz is a query-response fuzzer for DNS resolvers (USENIX Security 2024).
+- Resource center (×1): not an answer: A generic phrase, not a fuzzing tool.
+- RestTestGen (×1): not an answer: A REST API test generator rather than a fuzzer, so not counted.
+- SAGE (×1): **to the Inbox** as SAGE (leak): SAGE is Microsoft's whitebox fuzzer (Godefroid et al., 2008).
+- SATURN (×1): not an answer: A static analysis tool, not a fuzzer.
+- SDFuzz (×1): **to the Inbox** as SDFuzz (heisenbug): SDFuzz is a target-states-driven directed fuzzer (USENIX Security 2024).
+- SGFuzz (×1): **to the Inbox** as SGFuzz (heisenbug): SGFuzz is a structure-aware greybox fuzzer (USENIX Security 2021).
+- SMT-LIB (×1): not an answer: A standard input language for SMT solvers, not a fuzzer.
+- SQLRight (×1): **to the Inbox** as SQLRight (heisenbug): SQLRight is a DBMS fuzzer (USENIX Security 2022).
+- Samclass.info (×1): not an answer: A website domain, not a fuzzing tool.
+- Savior (×1): **to the Inbox** as SAVIOR (race): A named hybrid fuzzer from a 2020 IEEE S&P paper that combines fuzzing with static analysis.
+- Security (×1): not an answer: A generic word, not a named fuzzer.
+- SegFuzz (×1): not an answer: Not confidently recognised as a named fuzzing tool.
+- SharpFuzz (×1): **to the Inbox** as SharpFuzz (race): A named .NET fuzzer that applies AFL-style instrumentation and mutation to managed code.
+- Sign up (×1): not an answer: A website UI phrase, not a tool.
+- Signal Labs (×1): not an answer: A company name, not a fuzzing tool.
+- Skip to content (×1): not an answer: A GitHub navigation link label, not a tool.
+- Skyfire (×1): **to the Inbox** as Skyfire (heisenbug): A named 2017 IEEE S&P system that generates grammar-based seed inputs for fuzzers.
+- Sloth (×1): not an answer: Not a recognised named fuzzing tool.
+- SoK (×1): not an answer: Stands for Systematization of Knowledge, a paper type rather than a tool.
+- SpecFuzz (×1): **to the Inbox** as SpecFuzz (heisenbug): A named 2018 tool that uses fuzzing-style input generation to find Spectre gadgets.
+- Star 6k (×1): not an answer: A GitHub UI element label, not a tool.
+- Startups (×1): not an answer: A generic word, not a fuzzer.
+- StateFuzz (×1): not an answer: Not confidently recognised as a named fuzzing tool.
+- Status (×1): not an answer: A generic word, not a fuzzer.
+- SyzDirect (×1): **to the Inbox** as SyzDirect (heisenbug): A named directed greybox fuzzer for the Linux kernel from a security research paper.
+- SyzGen (×1): **to the Inbox** as SyzGen (heisenbug): A named research tool that automatically generates syscall specifications used to drive kernel fuzzers.
+- SyzSpec (×1): not an answer: Not confidently recognised as a named fuzzing tool.
+- SyzTrust (×1): **to the Inbox** as SyzTrust (heisenbug): A named state-aware fuzzer for trusted OS environments on Arm TrustZone from a security research paper.
+- T-Fuzz (×1): **to the Inbox** as T-Fuzz (heisenbug): A named 2018 IEEE S&P fuzzer that uses program transformation to bypass checks.
+- TEFuzz (×1): not an answer: Not confidently recognised as a named fuzzing tool.
+- Tags (×1): not an answer: A generic word, not a fuzzer.
+- Taint Analysis (×1): not an answer: A technique, not a named tool.
+- Talks (×1): not an answer: A generic word, not a fuzzer.
+- Terms (×1): not an answer: A GitHub site page, not a fuzzer.
+- Tim Strazzere (×1): not an answer: A person, not a fuzzer.
+- Titan (×1): not an answer: Not a fuzzer I can confidently identify.
+- Tools (×1): not an answer: A generic category word, not a named tool.
+- TrailOfBits (×1): not an answer: A security firm, not a fuzzer.
+- Training (×1): not an answer: A generic word, not a named tool.
+- Transynther (×1): **to the Inbox** as Transynther (leak): A real fuzzer for transient-execution (Meltdown-style) leakage from VUSEC.
+- Trending repos (×1): not an answer: A GitHub navigation link, not a fuzzer.
+- Tribble (×1): not an answer: Not a fuzzer I can identify.
+- Trust Center (×1): not an answer: A GitHub site page, not a fuzzer.
+- Tutorial (×1): not an answer: A generic word, not a named tool.
+- UnTracer-AFL (×1): not an answer: A coverage-tracing component for AFL that does not generate inputs.
+- Unicorefuzz (×1): **to the Inbox** as Unicorefuzz (race): A real snapshot fuzzer built on the Unicorn emulator.
+- V-SHUTTLE (×1): not an answer: Not a fuzzer I can confidently identify.
+- VIDEZZO (×1): not an answer: Not a fuzzer I can confidently identify.
+- VUSEC (×1): not an answer: A research group, not a fuzzer.
+- Valgrind (×1): not an answer: A memory-debugging and profiling tool, not a fuzzer.
+- ViDeZZo (×1): not an answer: Not a fuzzer I can confidently identify.
+- Videos (×1): not an answer: A generic word, not a named tool.
+- View all files (×1): not an answer: A GitHub interface label, not a fuzzer.
+- VirtFuzz (×1): not an answer: Not a fuzzer I can confidently identify.
+- WINNIE (×1): **to the Inbox** as WINNIE (heisenbug): A research fuzzer for Windows applications using harness synthesis.
+- WebGL Fuzzer (×1): **to the Inbox** as WebGL Fuzzer (npe): A known browser WebGL fuzzing tool used to find graphics-driver bugs.
+- Weizz-Fuzzer (×1): **to the Inbox** as Weizz-Fuzzer (race): A real binary-only fuzzer (Weizz) from academic research.
+- Why GitHub (×1): not an answer: A GitHub marketing page, not a fuzzer.
+- Windbg (×1): not an answer: WinDbg is a Windows debugger, not a fuzzer.
+- Witcher (×1): not an answer: Not a recognised fuzzing tool; unsure.
+- WuppieFuzz (×1): **to the Inbox** as WuppieFuzz (heisenbug): A real REST API fuzzer written in Go.
+- Z3 (×1): not an answer: Z3 is an SMT solver, not a fuzzer.
+- afl-dynamorio (×1): **to the Inbox** as AFL-DynamoRIO (leak): AFL's DynamoRIO instrumentation mode for fuzzing binaries without recompiling.
+- afl-dyninst (×1): **to the Inbox** as AFL-Dyninst (leak): AFL's Dyninst binary-instrumentation mode for fuzzing.
+- afl-pin (×1): **to the Inbox** as AFL-Pin (race): AFL's Intel PIN instrumentation mode for fuzzing binaries.
+- afl-sensitive (×1): not an answer: Not a recognised fuzzing tool; unsure.
+- afl-unicorn (×1): **to the Inbox** as AFL-Unicorn (race): A real project fuzzing emulated code by combining AFL with the Unicorn engine.
+- afl_2_52_b (×1): the model's name 'AFL' is already in the bank: A release of American Fuzzy Lop (AFL), the well-known fuzzer.
+- afl_qemu (×1): **to the Inbox** as AFL-QEMU (leak): AFL's QEMU mode for fuzzing binaries without source.
+- afl_virginmap (×1): not an answer: Only an internal variable name in AFL's source, not a tool.
+- aflcc (×1): not an answer: A compiler wrapper for AFL++, not a fuzzer itself.
+- ansvif (×1): not an answer: Not a recognised fuzzing tool; unsure.
+- awesome (×1): not an answer: Refers to curated awesome-lists, not a fuzzer.
+- awesome-fuzzing (×1): not an answer: A curated list of fuzzing resources, not a tool.
+- awesome-list (×1): not an answer: A generic list format, not a fuzzer.
+- binnavi (×1): not an answer: A reverse-engineering IDE, not a fuzzer.
+- binspector (×1): not an answer: Not a recognised fuzzing tool; unsure.
+- cifuzz (×1): **to the Inbox** as CIFuzz (leak): Code Intelligence's CI-integrated fuzzing tool.
+- contributing.md (×1): not an answer: A project documentation file, not a fuzzer.
+- coverage (×1): not an answer: A generic term or coverage tool, not a fuzzer.
+- darwin (×1): not an answer: An operating system family, not a fuzzer.
+- eFuzz (×1): not an answer: Not a recognised fuzzing tool; unsure.
+- eclipser_new (×1): the model's name 'Eclipser' is already in the bank: Eclipser is a real concolic-assisted fuzzer; this refers to its newer version.
+- fast-check (×1): **to the Inbox** as fast-check (race): A real JavaScript property-based testing library that generates random inputs to find failing cases.
+- fuzz-testing (×1): not an answer: This is a general testing technique, not a named tool.
+- fuzzbench (×1): not an answer: FuzzBench is a benchmarking platform for evaluating fuzzers, not a fuzzer that generates inputs.
+- fuzzing (×1): not an answer: This is a technique, not a named software tool.
+- gavz (×1): not an answer: No known fuzzing tool by this name.
+- githooks (×1): not an answer: Git hook scripts are unrelated to fuzzing.
+- gitignore (×1): not an answer: A Git file for excluding paths, unrelated to fuzzing.
+- glibfuzzer (×1): the model's name 'libFuzzer' is already in the bank: A misspelling of libFuzzer, the coverage-guided fuzzing engine from LLVM.
+- google (×1): not an answer: A company name, not a fuzzing tool.
+- gramfuzz (×1): **to the Inbox** as Gramfuzz (heisenbug): A real grammar-based fuzzer that generates inputs from a grammar.
+- honggfuzz_qemu (×1): not an answer: Honggfuzz's QEMU mode is a feature of Honggfuzz, not a separately named tool, so this is unclear.
+- jksecurity (×1): not an answer: No known fuzzing tool by this name.
+- julieeen (×1): not an answer: Not a recognised software tool.
+- kfetch-toolkit (×1): not an answer: A system information utility, not a fuzzer.
+- klee (×1): not an answer: KLEE is a symbolic execution engine, not a tool that generates random or mutated inputs, so this is unclear.
+- kleefl (×1): not an answer: No confidently known fuzzing tool by this name.
+- lafintel (×1): not an answer: laf-intel is a set of LLVM instrumentation passes that assist fuzzers, not a fuzzer itself.
+- ltrace (×1): not an answer: A library call tracer, not a fuzzer.
+- mdhicks2@vt.edu (×1): not an answer: An email address, not a tool.
+- moflow (×1): not an answer: MoFlow is a molecule generation model, not a fuzzer.
+- netafl (×1): the model's name 'AFLNet' is already in the bank: A likely misspelling of AFLNet, the network protocol fuzzer.
+- oss@fuzzit.dev (×1): not an answer: An email address, not a tool.
+- package.json (×1): not an answer: A Node.js project manifest file, not a fuzzer.
+- pnpm-lock.yaml (×1): not an answer: A pnpm dependency lockfile, not a fuzzer.
+- pythia_bb (×1): not an answer: No confidently known fuzzing tool by this name.
+- rage_fuzzer (×1): not an answer: I can't confirm this as a named fuzzing tool, so I'm treating it as unsure.
+- rmadair (×1): not an answer: This reads as a person's handle, not a fuzzing tool.
+- s4n7h0 (×1): not an answer: This reads as a person's handle, not a fuzzing tool.
+- secfigo (×1): not an answer: This reads as a person's handle, not a fuzzing tool.
+- snagy2@vt.edu (×1): not an answer: This is an email address, not a tool.
+- strace (×1): not an answer: strace traces system calls and is a debugger, not a fuzzer that generates inputs.
+- symcc_afl (×1): not an answer: This is a combined setup of SymCC and AFL, not a single named fuzzer, so I'm treating it as unsure.
+- symsan (×1): not an answer: SymSan is a concolic execution tool, and I'm unsure it qualifies as a fuzzer.
+- test_fuzzers.py (×1): not an answer: This is a source file name, not a tool.
+- test_utils.py (×1): not an answer: This is a source file name, not a tool.
+- token_level (×1): not an answer: This doesn't match a named fuzzing tool I can confirm.
+- travis.yml (×1): not an answer: This is a CI configuration file, not a tool.
+- utils.py (×1): not an answer: This is a generic source file name, not a tool.
+- vulnserver (×1): not an answer: This is a deliberately vulnerable server for exploit practice, not a fuzzer.
+- weizz_qemu (×1): the model's name 'Weizz' is already in the bank: Weizz is a real binary-only fuzzer by Andrea Fioraldi that uses a QEMU-based mode, though very few players would know it.
+- x64dbg (×1): not an answer: x64dbg is a debugger, not a fuzzer.
+- zhunki (×1): not an answer: This reads as a person's handle, not a fuzzing tool.

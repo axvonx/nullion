@@ -1,0 +1,106 @@
+{
+ "Code locking": [
+  {
+   "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+   "text": "Code Locking",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Data Locking": [
+  {
+   "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+   "text": "Data Locking",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hardware Spinlock Framework": [
+  {
+   "source": "https://docs.kernel.org/locking/index.html",
+   "text": "Hardware Spinlock Framework",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Robust Mutex": [
+  {
+   "source": "https://docs.oracle.com/cd/E36784_01/html/E36868/sync-31059.html",
+   "text": "Setting the Mutex's Robust Attribute",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sleeping lock": [
+  {
+   "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+   "text": "Sleeping locks",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Wound-Wait": [
+  {
+   "source": "https://docs.kernel.org/locking/index.html",
+   "text": "Wound/Wait Deadlock-Proof Mutex Design",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "futex": [
+  {
+   "source": "https://docs.kernel.org/locking/index.html",
+   "text": "Lightweight PI-futexes",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "local lock": [
+  {
+   "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+   "text": "local_lock_t",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "mtx_pool": [
+  {
+   "source": "https://dyn.manpages.debian.org/buster/freebsd-manpages/locking.9freebsd",
+   "text": "mtx_pool",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mutex": [
+  {
+   "source": "https://docs.kernel.org/locking/index.html",
+   "text": "Generic Mutex Subsystem",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "percpu rwsem": [
+  {
+   "source": "https://docs.kernel.org/locking/index.html",
+   "text": "Percpu rw semaphores",
+   "via": "authority-finds.py (lock.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "read-write lock": [
+  {
+   "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+   "text": "rwlock_t",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "spinlock": [
+  {
+   "source": "https://documentation.ubuntu.com/real-time/latest/explanation/locks",
+   "text": "raw_spinlock_t",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+# Rejected from the typeface Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- November Bangla Traditional Regular Black 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Bold 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Compressed Bold 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Compressed Thin 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Condensed Black 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Condensed Bold 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Condensed Heavy 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Condensed Light 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Condensed Thin 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Extralight 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Hairline 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Heavy 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Light 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Medium 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Regular 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- November Bangla Traditional Regular Thin 20.0d1e7 (suggested: heisenbug) — Single weight with version string, not a family name.
+- October Compressed Devanagari Black 15.0d1e4 (suggested: heisenbug) — Single weight with version string, not a family name.
+- October Compressed Devanagari Bold 15.0d1e4 (suggested: heisenbug) — Single weight with version string, not a family name.
+- October Compressed Devanagari ExtraLight 15.0d1e4 (suggested: heisenbug) — Single weight with version string, not a family name.
+- October Compressed Devanagari Hairline 15.0d1e4 (suggested: heisenbug) — Single weight with version string, not a family name.
+- October Compressed Ol Chiki Bold 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Ol Chiki ExtraLight 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Ol Chiki Hairline 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Ol Chiki Heavy 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Ol Chiki Light 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Ol Chiki Medium 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Ol Chiki Regular 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Ol Chiki Thin 18.0d1e3 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Black 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Bold 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil ExtraLight 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Hairline 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Heavy 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Light 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Medium 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Regular 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Tamil Thin 15.0d1e6 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Telugu Black 18.0d1e2 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Telugu Bold 18.0d1e2 (suggested: heisenbug) — Weight and version string, not a family name
+- October Compressed Telugu ExtraLight 18.0d1e2 (suggested: heisenbug) — Weight and version string, not a family name
+- October Condensed Gurmukhi Bold | October Condensed Gurmukhi Bold 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Gurmukhi ExtraLight | October Condensed Gurmukhi ExtraLight 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Gurmukhi Hairline | October Condensed Gurmukhi Hairline 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Gurmukhi Heavy | October Condensed Gurmukhi Heavy 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Gurmukhi Light | October Condensed Gurmukhi Light 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Gurmukhi Medium | October Condensed Gurmukhi Medium 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Gurmukhi Regular | October Condensed Gurmukhi Regular 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Gurmukhi Thin | October Condensed Gurmukhi Thin 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Black | October Condensed Kannada Black 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Bold | October Condensed Kannada Bold 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada ExtraLight | October Condensed Kannada ExtraLight 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Hairline | October Condensed Kannada Hairline 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Heavy | October Condensed Kannada Heavy 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Light | October Condensed Kannada Light 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Medium | October Condensed Kannada Medium 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Regular | October Condensed Kannada Regular 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Kannada Thin | October Condensed Kannada Thin 18.0d1e2 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Meetei Mayek Black | October Condensed Meetei Mayek Black 18.0d1e3 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Meetei Mayek Bold | October Condensed Meetei Mayek Bold 18.0d1e3 (suggested: heisenbug) — Individual weight of a family, not a family name
+- October Condensed Meetei Mayek ExtraLight | October Condensed Meetei Mayek ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Meetei Mayek Hairline | October Condensed Meetei Mayek Hairline 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Meetei Mayek Heavy | October Condensed Meetei Mayek Heavy 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Meetei Mayek Light | October Condensed Meetei Mayek Light 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Meetei Mayek Medium | October Condensed Meetei Mayek Medium 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Meetei Mayek Regular | October Condensed Meetei Mayek Regular 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Meetei Mayek Thin 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Black 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Bold 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Hairline 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Heavy 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Light 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Medium 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Regular 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Odia Thin 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Black 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Bold 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Hairline 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Heavy 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Light 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Medium 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Regular 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Ol Chiki Thin 18.0d1e3 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Black 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Bold 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil ExtraLight 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Hairline 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Heavy 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Light 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Medium 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Regular 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Tamil Thin 15.0d1e4 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Telugu Black 18.0d1e2 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Telugu Bold 18.0d1e2 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Telugu ExtraLight 18.0d1e2 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Telugu Hairline 18.0d1e2 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Telugu Heavy 18.0d1e2 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Telugu Light 18.0d1e2 (suggested: heisenbug) — Single weight of a script face, plus Apple build string; out of scope.
+- October Condensed Telugu Medium 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Condensed Telugu Regular 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Condensed Telugu Thin 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Black 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Bold 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari ExtraLight 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Hairline 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Heavy 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Light 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Medium 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Regular 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Devanagari Thin 15.0d1e5 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Black 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Bold 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati ExtraLight 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Hairline 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Heavy 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Light 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Medium 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Regular 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gujarati Thin 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Black 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Bold 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi ExtraLight 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Hairline 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Heavy 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Light 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Medium 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Regular 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Gurmukhi Thin 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Black 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Bold 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada ExtraLight 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Hairline 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Heavy 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Light 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Medium 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Regular 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Kannada Thin 18.0d1e2 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Meetei Mayek Black 18.0d1e3 (suggested: heisenbug) — Weight plus version string, not a family name
+- October Meetei Mayek Bold 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Meetei Mayek ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Meetei Mayek Hairline 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Meetei Mayek Heavy 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Meetei Mayek Light 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Meetei Mayek Medium 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Meetei Mayek Regular 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Meetei Mayek Thin 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Black 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Bold 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Hairline 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Heavy 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Light 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Medium 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Regular 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Odia Thin 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Black 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Bold 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki ExtraLight 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Hairline 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Heavy 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Light 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Medium 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Regular 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name
+- October Ol Chiki Thin 18.0d1e3 (suggested: heisenbug) — Single weight with version string, not a family name

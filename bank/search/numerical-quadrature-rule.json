@@ -1,12 +1,19 @@
 {
  "trapezoidal rule": "trapezoidal rule numerical integration",
+ "Rectangle rule": "rectangle rule numerical integration",
  "tanh–sinh quadrature": "tanh-sinh quadrature double exponential numerical integration",
  "Gauss–Legendre quadrature": "Gauss-Legendre quadrature numerical integration",
  "Simpson's rule": "Simpson's rule numerical integration",
  "Romberg integration": "Romberg integration numerical quadrature",
  "midpoint rule": "midpoint rule numerical integration",
  "Gaussian quadrature": "Gaussian quadrature numerical integration",
+ "Adaptive Simpson's method": "adaptive Simpson's method numerical integration",
+ "Romberg's method": "Romberg integration numerical quadrature",
  "Sobol' sequence": "Sobol sequence quasi-Monte Carlo integration",
+ "Chebyshev quadrature": "Chebyshev quadrature numerical integration",
+ "Gregory's formula": "Gregory's formula numerical integration quadrature",
+ "Lebedev quadrature": "Lebedev quadrature sphere numerical integration",
+ "Patterson quadrature": "Patterson quadrature numerical integration",
  "sinh–sinh quadrature": "sinh-sinh quadrature double exponential numerical integration",
  "Ooura Fourier integral quadrature": "Ooura Fourier integral quadrature oscillatory integrals",
  "Filon quadrature": "Filon quadrature oscillatory integrals",
@@ -62,5 +69,7 @@
  "sparse-grid quadrature": "sparse grid quadrature multidimensional integration",
  "van den Bos quadrature": "van den Bos quadrature numerical integration",
  "exp–sinh quadrature": "exp-sinh quadrature double exponential numerical integration",
+ "Chebyshev–Radau quadrature": "Chebyshev-Radau quadrature numerical integration",
+ "Woolhouse's Formulas": "Woolhouse formulas numerical integration quadrature",
  "Bode's rule": "Bode's rule numerical integration Newton-Cotes"
 }

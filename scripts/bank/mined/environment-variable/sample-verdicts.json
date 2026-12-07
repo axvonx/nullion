@@ -1,0 +1,102 @@
+{
+ "BROWSER": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Long-standing Unix convention read by Python's webbrowser module and other tools, and documented there. Well known to many developers, so npe fits better than memory leak."
+ },
+ "MANPATH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Read by man-db and documented in the manpath(1) man page. Known to sysadmins and systems people, which fits memory leak."
+ },
+ "LANGUAGE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "GNU gettext reads it to set message language preference, documented in the gettext manual. Obscure, but it is a locale-tier variable better suited to memory leak or heisenbug than race."
+ },
+ "USERDOMAIN": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows built-in variable documented in Windows environment-variable docs and listed in the source line. Its alias %USERDOMAIN% is the same variable in cmd notation."
+ },
+ "CPPFLAGS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Standard make and GNU coding-standards variable for preprocessor flags, documented in the GNU make and autoconf manuals. Developers know it widely, so npe fits better than race."
+ },
+ "%DIRCMD%": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows cmd variable read by the dir command and documented in its help. Obscure, so heisenbug is plausible."
+ },
+ "TZDIR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "glibc reads it to locate zoneinfo, documented in the tzset(3) man page. Deep-internals tier fits."
+ },
+ "PYTHONIOENCODING": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Python runtime variable documented in the Python command-line and environment docs. Known mainly to Python developers, so heisenbug is plausible."
+ },
+ "PYTHONPATH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Python runtime variable documented in the Python docs. Matches the leak example tier."
+ },
+ "PS4": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX-standardised shell variable for the set -x trace prefix. Known mainly to shell specialists, so race is plausible."
+ },
+ "MALLOC_PERTURB_": {
+  "member": true,
+  "tier_ok": true,
+  "why": "glibc tunable documented in the mallopt(3) man page. Deep-internals tier fits, like MALLOC_CHECK_."
+ },
+ "DATEMSK": {
+  "member": true,
+  "tier_ok": false,
+  "why": "POSIX getdate(3) variable documented in the POSIX standard. Very niche and internal, so heisenbug fits better than race."
+ },
+ "JAVA_TOOL_OPTIONS": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Documented in the official Java java(1) command docs and read by the JVM. Used mainly by ops people, so memory leak fits better than heisenbug."
+ },
+ "SHELL": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Set by login and listed in the POSIX and shell basics examples. This is an off-by-one name, not npe."
+ },
+ "FCEDIT": {
+  "member": true,
+  "tier_ok": false,
+  "why": "POSIX variable read by the fc builtin, documented in the POSIX shell spec. Niche but known to shell people, so race or memory leak fits better than heisenbug."
+ },
+ "%APPDATA%": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Windows variable documented in Windows docs and named in the scope's Windows examples. Widely known, so npe fits."
+ },
+ "PATH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX variable documented in the shell and exec specs and named in the off-by-one examples. Alias 'search path' is a generic description, not a name."
+ },
+ "PWD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "POSIX shell variable set by cd and documented in the POSIX spec. Basic enough for off-by-one."
+ },
+ "MAKEFLAGS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Read by GNU make and documented in the GNU make manual. Known to build people, so memory leak is plausible."
+ },
+ "SOURCE_DATE_EPOCH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Reproducible-builds specification variable read by common toolchains, documented in the spec. Matches the race example."
+ }
+}

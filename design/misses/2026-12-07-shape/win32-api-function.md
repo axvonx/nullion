@@ -1,0 +1,600 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## win32-api-function · Name a Windows API function
+- 4ade15926ba7512b2d53949225e94049b899a8d4 · ×1
+- A Functions · ×1
+- AI Disclaimer · ×1
+- About This Site · ×1
+- Accessibility · ×1
+- Active Directory Domain Services · ×1
+- Active Directory Service Interfaces · ×1
+- Activity Coordinator · ×1
+- AllJoyn · ×1
+- Application Recovery and Restart · ×1
+- Authentication · ×1
+- Authorization · ×1
+- B Functions · ×1
+- Background Intelligent Transfer Service · ×1
+- Backup · ×1
+- Bind Link · ×1
+- Blog · ×1
+- Bluetooth · ×1
+- Boot Configuration Data WMI Provider · ×1
+- Buttons · ×1
+- C Functions · ×1
+- COM · ×1
+- COM+ · ×1
+- Carets · ×1
+- Certificate Enrollment · ×1
+- Clipboard · ×1
+- Combo Boxes · ×1
+- Common Controls · ×1
+- Common Dialog Boxes · ×1
+- Communications Resources · ×1
+- Compression API · ×1
+- Conditions apply · ×1
+- Consoles · ×1
+- Consumer Health Privacy · ×1
+- Contribute · ×1
+- Core Audio · ×1
+- Cryptographic Next Generation · ×1
+- Cryptography · ×1
+- Cursors · ×1
+- D Functions · ×1
+- Dark · ×1
+- Data Backup · ×1
+- Data Backup Backup · ×1
+- Data Deduplication · ×1
+- Data Exchange · ×1
+- Debugging · ×1
+- Desktop Window Manager · ×1
+- Developer License · ×1
+- Device Access · ×1
+- Device Management · ×1
+- Diagnostics · ×1
+- Dialog Boxes · ×1
+- Direct Manipulation · ×1
+- Direct2D · ×1
+- DirectComposition · ×1
+- DirectMusic · ×1
+- DirectShow · ×1
+- DirectSound · ×1
+- DirectWrite · ×1
+- DirectX · ×1
+- Directory Management · ×1
+- Directory Services · ×1
+- Directory Services Active Directory Domain Services · ×1
+- Disk Management · ×1
+- Distributed File System · ×1
+- Distributed File System Replication · ×1
+- Distributed Transaction Coordinator · ×1
+- Domain Name System · ×1
+- Dynamic Data Exchange · ×1
+- Dynamic Data Exchange Management · ×1
+- Dynamic Host Configuration Protocol · ×1
+- Dynamic-Link Libraries · ×1
+- E Functions · ×1
+- Edit Controls · ×1
+- Enhanced Storage · ×1
+- Error Handling · ×1
+- Event Logging · ×1
+- Event Tracing · ×1
+- Extensible Authentication Protocol · ×1
+- Extensible Authentication Protocol Host · ×1
+- Extensible Storage Engine · ×1
+- F Functions · ×1
+- Failover Clusters · ×1
+- Fax Service · ×1
+- File Server Resource Manager · ×1
+- Files and I/O · ×1
+- Function Discovery · ×1
+- Functions by Category · ×1
+- Functions by Release · ×1
+- G Functions · ×1
+- GDI+ · ×1
+- Games Explorer · ×1
+- Get Connected Wizard · ×1
+- Gitiles · ×1
+- Globalization Services · ×1
+- Graphics · ×1
+- Graphics Device Interface · ×1
+- Group Policy · ×1
+- H Functions · ×1
+- HTTP Server · ×1
+- Handle and Objects · ×1
+- Hardware Counter Profiling · ×1
+- Hardware Requirement Evaluator · ×1
+- Header Controls · ×1
+- Help API · ×1
+- High DPI · ×1
+- High contrast · ×1
+- Hooks · ×1
+- I Functions · ×1
+- IP Helper · ×1
+- IPv6 Internet Connection Firewall · ×1
+- Icons · ×1
+- Image Mastering · ×1
+- Ink input · ×1
+- Input Feedback Configuration · ×1
+- Interaction Context · ×1
+- Internet Connection Sharing and Firewall · ×1
+- Interprocess Communications · ×1
+- IrDA · ×1
+- J Functions · ×1
+- K Functions · ×1
+- Kernel Transaction Manager · ×1
+- Keyboard Accelerators · ×1
+- Keyboard Input · ×1
+- L Functions · ×1
+- Last updated on 2010-03-25 · ×1
+- Last updated on 2023-03-15 · ×1
+- Legacy User Interaction · ×1
+- Legacy User Interaction Touch Input · ×1
+- Light · ×1
+- List Boxes · ×1
+- List-View Controls · ×1
+- Location · ×1
+- M Functions · ×1
+- MS-CHAP Password Management · ×1
+- Mailslots · ×1
+- Management Information Base · ×1
+- MapLS · ×1
+- MapSL · ×1
+- Media Streaming · ×1
+- Memory Management · ×1
+- Menus · ×1
+- Message Queuing · ×1
+- Messages and Message Queues · ×1
+- Microsoft ActiveX Data Objects · ×1
+- Microsoft BizTalk Server · ×1
+- Microsoft Management Console · ×1
+- Microsoft Media Foundation · ×1
+- Microsoft OLE DB · ×1
+- Microsoft Open Database Connectivity · ×1
+- Microsoft TV Technologies · ×1
+- Microsoft UDDI SDK · ×1
+- Microsoft Virtual Server · ×1
+- Mobile Broadband · ×1
+- Monitor Configuration · ×1
+- Mouse Input · ×1
+- Multilingual User Interface · ×1
+- Multiple Display Monitors · ×1
+- N Functions · ×1
+- NPXEMULATORTABLE · ×1
+- NTDLL · ×1
+- NTDLL versions · ×1
+- National Language Support · ×1
+- Native Wifi · ×1
+- NetShell · ×1
+- Network Access Protection · ×1
+- Network Address Translation · ×1
+- Network Diagnostics Framework · ×1
+- Network Dynamic Data Exchange · ×1
+- Network List Manager · ×1
+- Network Load Balancing Provider · ×1
+- Network Management · ×1
+- Network Monitor · ×1
+- Network Policy Server Extensions · ×1
+- Network Share Management · ×1
+- Networking · ×1
+- O Functions · ×1
+- Office MAPI · ×1
+- Offline Files · ×1
+- OpenGL · ×1
+- Operation Recorder · ×1
+- P Functions · ×1
+- PK16FNF · ×1
+- Packaging · ×1
+- Parental Controls · ×1
+- Peer-to-Peer · ×1
+- Performance Counters · ×1
+- Performance Logs and Alerts · ×1
+- Picture Acquisition · ×1
+- Pipes · ×1
+- PnP-X Association Database · ×1
+- Pointer Device Input Stack · ×1
+- Pointer Input Messages and Notifications · ×1
+- Power Management · ×1
+- Previous Versions · ×1
+- Print Document Package · ×1
+- Print Schema Specification · ×1
+- Print Spooler · ×1
+- Print Ticket · ×1
+- Printing · ×1
+- Printing Print Spooler · ×1
+- Privacy · ×1
+- Process Snapshotting · ×1
+- Process Status · ×1
+- Processes · ×1
+- Progress Bars · ×1
+- Property Sheets · ×1
+- Q Functions · ×1
+- Quality of Service · ×1
+- R Functions · ×1
+- Radial controller input · ×1
+- Raw Input · ×1
+- Registry · ×1
+- Remote Desktop Services · ×1
+- Remote Differential Compression · ×1
+- Remote Installation Service · ×1
+- Remote Procedure Call · ×1
+- Restart Manager · ×1
+- Rich Edit Controls · ×1
+- Routing and Remote Access Service · ×1
+- S Functions · ×1
+- SMB Management · ×1
+- SMapLS · ×1
+- SSCall · ×1
+- Scroll Bars · ×1
+- Security WMI Providers · ×1
+- Security and Identity · ×1
+- Sensors · ×1
+- Services · ×1
+- Settings Management Infrastructure · ×1
+- Side-by-side Assemblies · ×1
+- Simple Network Management Protocol · ×1
+- Software Inventory Logging · ×1
+- Software Licensing · ×1
+- Static Controls · ×1
+- Strings · ×1
+- Structured Exception Handling · ×1
+- Synchronization · ×1
+- System Event Notification Service · ×1
+- System Monitor · ×1
+- System Restore · ×1
+- System Services · ×1
+- System Shutdown · ×1
+- System administration · ×1
+- T Functions · ×1
+- TPM Base Services · ×1
+- Table of Contents · ×1
+- Task Scheduler · ×1
+- Telephony Application Programming Interfaces · ×1
+- Terminal Services · ×1
+- Terms · ×1
+- Terms of Use · ×1
+- Text Services Framework · ×1
+- Threads · ×1
+- Time · ×1
+- Time Provider · ×1
+- Timers · ×1
+- Tool Help · ×1
+- Toolbars · ×1
+- Tooltips · ×1
+- Touch Hit Testing · ×1
+- Touch Injection · ×1
+- Touch Input · ×1
+- Trackbars · ×1
+- Trademarks · ×1
+- Transactional NTFS · ×1
+- Tree-View Controls · ×1
+- U Functions · ×1
+- UPnP · ×1
+- UnMapLS · ×1
+- User Access Logging · ×1
+- User Interaction · ×1
+- User Interaction Direct Manipulation · ×1
+- User Interface elements · ×1
+- V Functions · ×1
+- Virtual Disk Service · ×1
+- Virtual Hard Disk · ×1
+- Volume Management · ×1
+- Volume Shadow Copy · ×1
+- W Functions · ×1
+- WPF Bitmap Effects · ×1
+- Wait Chain Traversal · ×1
+- Web Services on Devices · ×1
+- WebDAV · ×1
+- WebSocket Protocol Component · ×1
+- What’s New? · ×1
+- Window Classes · ×1
+- Window Procedures · ×1
+- Window Properties · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows 2000 and SP1 · ×1
+- Windows 7 and SP1 · ×1
+- Windows 8 · ×1
+- Windows 8.1 and Update · ×1
+- Windows Animation Manager · ×1
+- Windows Biometric Framework · ×1
+- Windows Color System · ×1
+- Windows Connect Now · ×1
+- Windows Connection Manager · ×1
+- Windows Data Access Components · ×1
+- Windows Defender WMI v2 · ×1
+- Windows Deployment Services · ×1
+- Windows Desktop Sharing · ×1
+- Windows Error Reporting · ×1
+- Windows Event Log · ×1
+- Windows Filtering Platform · ×1
+- Windows Firewall with Advanced Security · ×1
+- Windows Gadget Platform · ×1
+- Windows Genuine Advantage · ×1
+- Windows HTTP Services · ×1
+- Windows Image Acquisition · ×1
+- Windows Imaging Component · ×1
+- Windows Installer · ×1
+- Windows Internet · ×1
+- Windows Kernel Exports · ×1
+- Windows Management Infrastructure · ×1
+- Windows Management Instrumentation · ×1
+- Windows Media Audio and Video Codec and DSP · ×1
+- Windows Media Center · ×1
+- Windows Media Device Manager · ×1
+- Windows Media Format · ×1
+- Windows Media Library Sharing Services · ×1
+- Windows Media Player · ×1
+- Windows Media Rights Manager · ×1
+- Windows Media Services · ×1
+- Windows Messaging · ×1
+- Windows Movie Maker · ×1
+- Windows Multimedia · ×1
+- Windows NT 3.10 and SP3 · ×1
+- Windows NT 3.50 and SP3 · ×1
+- Windows NT 3.51 and SP2 to SP5; · ×1
+- Windows NT 4.0 and SP2 to SP6; · ×1
+- Windows Network Virtualization · ×1
+- Windows Networking · ×1
+- Windows Portable Devices · ×1
+- Windows Property System · ×1
+- Windows RSS Platform · ×1
+- Windows Remote Management · ×1
+- Windows Resource Protection · ×1
+- Windows Ribbon Framework · ×1
+- Windows Search · ×1
+- Windows Server 2003 and SP1 and SP2; · ×1
+- Windows Server Backup · ×1
+- Windows Server Update Services · ×1
+- Windows Shell · ×1
+- Windows SideShow · ×1
+- Windows Sidebar · ×1
+- Windows Sockets · ×1
+- Windows Storage Management · ×1
+- Windows System Assessment Tool · ×1
+- Windows System Information · ×1
+- Windows System Information Handle and Objects · ×1
+- Windows Troubleshooting Platform · ×1
+- Windows Update Agent · ×1
+- Windows Virtual PC · ×1
+- Windows Web Services · ×1
+- Windows XP and SP1 to SP3; · ×1
+- Windows and Messages · ×1
+- WineHQ · ×1
+- Wireless networking · ×1
+- XML HTTP Extended Request · ×1
+- XPS Print · ×1
+- Z Functions · ×1
+- _ Functions · ×1
+- _KERNEL32_100 · ×1
+- _KERNEL32_86 · ×1
+- _KERNEL32_99 · ×1
+- __chkstk · ×1
+- __chkstk_arm64ec · ×1
+- __isascii · ×1
+- __iscsym · ×1
+- __iscsymf · ×1
+- __misaligned_access · ×1
+- __toascii · ×1
+- _abnormal_termination · ×1
+- _alldiv · ×1
+- _alldvrm · ×1
+- _allmul · ×1
+- _alloca_probe · ×1
+- _alloca_probe_16 · ×1
+- _alloca_probe_8 · ×1
+- _allrem · ×1
+- _allshl · ×1
+- _allshr · ×1
+- _atoi64 · ×1
+- _aulldiv · ×1
+- _aulldvrm · ×1
+- _aullrem · ×1
+- _aullshr · ×1
+- _chkstk · ×1
+- _errno · ×1
+- _except_handler2 · ×1
+- _except_handler4_common · ×1
+- _fltused · ×1
+- _ftol · ×1
+- _global_unwind2 · ×1
+- _i64toa · ×1
+- _i64toa_s · ×1
+- _i64tow · ×1
+- _i64tow_s · ×1
+- _itoa · ×1
+- _itoa_s · ×1
+- _itow · ×1
+- _itow_s · ×1
+- _lfind · ×1
+- _local_unwind · ×1
+- _local_unwind2 · ×1
+- _local_unwind4 · ×1
+- _ltoa · ×1
+- _ltoa_s · ×1
+- _ltow · ×1
+- _ltow_s · ×1
+- _makepath_s · ×1
+- _memccpy · ×1
+- _memicmp · ×1
+- _setjmp · ×1
+- _setjmpex · ×1
+- _snprintf · ×1
+- _snprintf_s · ×1
+- _snscanf_s · ×1
+- _snwprintf · ×1
+- _snwprintf_s · ×1
+- _snwscanf_s · ×1
+- _splitpath · ×1
+- _splitpath_s · ×1
+- _strcmpi · ×1
+- _stricmp · ×1
+- _strlwr · ×1
+- _strlwr_s · ×1
+- _strnicmp · ×1
+- _strnset_s · ×1
+- _strset_s · ×1
+- _strupr · ×1
+- _strupr_s · ×1
+- _swprintf · ×1
+- _tolower · ×1
+- _toupper · ×1
+- _ui64toa · ×1
+- _ui64toa_s · ×1
+- _ui64tow · ×1
+- _ui64tow_s · ×1
+- _ultoa · ×1
+- _ultoa_s · ×1
+- _ultow · ×1
+- _ultow_s · ×1
+- _vscwprintf · ×1
+- _vsnprintf · ×1
+- _vsnprintf_s · ×1
+- _vsnwprintf · ×1
+- _vsnwprintf_s · ×1
+- _vswprintf · ×1
+- _wcsicmp · ×1
+- _wcslwr · ×1
+- _wcslwr_s · ×1
+- _wcsnicmp · ×1
+- _wcsnset_s · ×1
+- _wcsset_s · ×1
+- _wcstoi64 · ×1
+- _wcstoui64 · ×1
+- _wcsupr · ×1
+- _wcsupr_s · ×1
+- _wmakepath_s · ×1
+- _wsplitpath_s · ×1
+- _wtoi · ×1
+- _wtoi64 · ×1
+- _wtol · ×1
+- abs · ×1
+- atan · ×1
+- atan2 · ×1
+- atoi · ×1
+- atol · ×1
+- audio · ×1
+- bsearch · ×1
+- ceil · ×1
+- changing directories · ×1
+- cos · ×1
+- dlls · ×1
+- fabs · ×1
+- file · ×1
+- floor · ×1
+- ftol2 · ×1
+- ftol2_sse · ×1
+- goma · ×1
+- iSCSI Discovery Library API · ×1
+- isalnum · ×1
+- isalpha · ×1
+- iscntrl · ×1
+- isdigit · ×1
+- isgraph · ×1
+- islower · ×1
+- isprint · ×1
+- ispunct · ×1
+- isspace · ×1
+- isupper · ×1
+- iswalnum · ×1
+- iswalpha · ×1
+- iswascii · ×1
+- iswctype · ×1
+- iswdigit · ×1
+- iswgraph · ×1
+- iswlower · ×1
+- iswprint · ×1
+- iswspace · ×1
+- iswxdigit · ×1
+- isxdigit · ×1
+- json · ×1
+- kernel32 · ×1
+- kernelbase · ×1
+- krnl386.exe16 · ×1
+- labs · ×1
+- lib-common · ×1
+- log · ×1
+- longjmp · ×1
+- mbstowcs · ×1
+- memchr · ×1
+- memcmp · ×1
+- memcpy · ×1
+- memcpy_s · ×1
+- memmove · ×1
+- memmove_s · ×1
+- memset · ×1
+- mingw · ×1
+- mingw-w64 · ×1
+- mingw-w64-crt · ×1
+- pow · ×1
+- qsort · ×1
+- qsort_s · ×1
+- refs/heads/work · ×1
+- signing in · ×1
+- sin · ×1
+- sprintf · ×1
+- sprintf_s · ×1
+- sqrt · ×1
+- sscanf · ×1
+- sscanf_s · ×1
+- strcat · ×1
+- strcat_s · ×1
+- strchr · ×1
+- strcmp · ×1
+- strcpy · ×1
+- strcpy_s · ×1
+- strcspn · ×1
+- strlen · ×1
+- strncat · ×1
+- strncat_s · ×1
+- strncmp · ×1
+- strncpy · ×1
+- strncpy_s · ×1
+- strnlen · ×1
+- strpbrk · ×1
+- strrchr · ×1
+- strspn · ×1
+- strstr · ×1
+- strtok_s · ×1
+- strtol · ×1
+- strtoul · ×1
+- swprintf · ×1
+- swprintf_s · ×1
+- swscanf_s · ×1
+- sysenter · ×1
+- tan · ×1
+- tolower · ×1
+- toupper · ×1
+- towlower · ×1
+- towupper · ×1
+- txt · ×1
+- vsprintf · ×1
+- vsprintf_s · ×1
+- vswprintf_s · ×1
+- wcscat · ×1
+- wcscat_s · ×1
+- wcschr · ×1
+- wcscmp · ×1
+- wcscpy · ×1
+- wcscpy_s · ×1
+- wcscspn · ×1
+- wcslen · ×1
+- wcsncat · ×1
+- wcsncat_s · ×1
+- wcsncmp · ×1
+- wcsncpy · ×1
+- wcsncpy_s · ×1
+- wcsnlen · ×1
+- wcspbrk · ×1
+- wcsrchr · ×1
+- wcsspn · ×1
+- wcsstr · ×1
+- wcstok · ×1
+- wcstok_s · ×1
+- wcstol · ×1
+- wcstombs · ×1
+- wcstoul · ×1
+- wine · ×1
+- wow64 · ×1
+- © Microsoft 2026 · ×1
+

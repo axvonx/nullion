@@ -1,0 +1,18 @@
+# Rejected from the copy-protection Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- DD-CD (suggested: leak) — Double-density CD is a disc format, not a protection scheme.
+- Intertrust (suggested: race) — Company name disambiguation, not a scheme.
+- Intertrust Technologies | Intertrust Technologies Corporation (suggested: leak) — Company name, not a scheme.
+- Kaleidescape (suggested: race) — Company/product server brand, not itself a protection scheme.
+- UMD (suggested: leak) — UMD is a disc format, not a protection scheme.
+
+## 2026-12-07
+
+- Broadcast encryption (suggested: race) — Broadcast encryption is a generic technique, not a named system.
+- Conditional access (suggested: leak) — Conditional access is a generic term for the approach, not a named scheme.
+- Product key (suggested: off-by-one) — Product key is a generic licence key, which the scope excludes.
+- Traitor tracing (suggested: heisenbug) — Traitor tracing is a generic technique, not a named system.

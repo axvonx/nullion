@@ -82,3 +82,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/instruction-set-architecture.md: 0.
 - Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:14 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (48): CDC 1604, CDC STAR-100, BESM-6, CPU16, CDP1802, 78K, 78K/0, Apollo PRISM, Berkeley RISC, CADR, CAP computer, CDC 3000, CDC 6000, DSP16, F2MC-8L/F2MC-8FX, FR, H8/500, Freescale HC16, GE-600 series, H8, H8/300H, H8/300L, H8S, H8SX, HP 3000, LatticeMico8, M16C, M32C, MAJC, Mico32, Mitsubishi D10V, Mitsubishi D30V, PDP-12, PDP-15, PDP-4, PDP-6, PDP-7, PDP-9, PicoBlaze, NEC SX architecture, TMS320C6000, Tilera ISA, V60/V70, Z8, Z8000, Z80000, i960, picoJava.
+- Folded into an existing answer as an alias (9): 680x0 -> Motorola 68000, Intel 64 -> x86, Power Architecture -> PowerPC, Power ISA v2.04 -> PowerPC, Power ISA v2.05 -> PowerPC, Power ISA v2.06B -> PowerPC, PowerPC v2.01 -> PowerPC, PowerPC v2.02 -> PowerPC, m88k -> Motorola 88000.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 22.
+- Left for you in the Inbox: 53 (53 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:02 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (41): R8C, RH850, SAM8, eZ8, eZ80, Honeywell Bull DPS-88, UNIVAC 1100/2200 series, AMD Am29000, Burroughs B2000/B3000/B4000 series, Burroughs B5000 series, CompactRISC, DG Nova, DSP56800, ECLIPSE/MV, F2MC-16, Honeywell Series 60 Level 66, HP 2100, IBM 1130, IBM 1400 series, IBM 1620, IBM 650, IBM 701, IBM 702, IBM 704, IBM 7070, IBM 709, IBM ACS, IBM Stretch, S-1 (LLNL), MIL-STD-1750A, Teak, TriMedia, V810, μCOM-87, Signetics 2650, Intel 4004, Intel 4040, Mitsubishi 740, 7700 Family, 7900 Series, Intel 8008.
+- Folded into an existing answer as an alias (16): ARM A32 -> ARM, Itanium (IA-64) -> IA-64, MIPS II -> MIPS, MIPS V -> MIPS, MIPS I -> MIPS, SH2A-FPU -> SuperH, SH4AL-DSP -> SuperH, VelociTI VLIW architecture -> TI C6000, 360/195 -> System/360, Motorola 68000 family -> Motorola 68000, Motorola 68020 -> Motorola 68000, Motorola 68030 -> Motorola 68000, Motorola 68040 -> Motorola 68000, Motorola 68060 -> Motorola 68000, Intel 80186 -> x86, Intel 80188 -> x86.
+- Rejected to design/inbox-rejected/instruction-set-architecture.md: 5.
+- Left for you in the Inbox: 60 (60 unsure, 0 titles to name, 0 clash with a tiered name).

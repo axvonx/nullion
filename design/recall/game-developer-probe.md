@@ -1,0 +1,115 @@
+# Head-recall probe: game-developer (Name a video game designer or programmer)
+
+Head (8 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 88% playable, bar 80%. All depths: 81 of 98 real probe answers are playable (83%); 4 only in the Inbox; 13 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- aliases and handles: Cliffski
+- directors credited on a specific game: Cory Barlog, Tetsuya Mizuguchi, Toshihiro Nagoshi, Kazunori Yamauchi
+- early pioneers with credited games: Tomohiro Nishikado, Roy Trubshaw, A. S. Douglas
+- game designers: Brian Reynolds, Chris Taylor, Jane Jensen
+- programmers and engine authors credited on games: Ed Logg, Jordan Mechner
+- solo and indie creators: Davey Wreden, Jeff Vogel, Tynan Sylvester, Sean Murray
+
+## Inbox only (rejected in play until promoted)
+- Ed Logg
+- Cory Barlog
+- Davey Wreden
+- Jeff Vogel
+
+## Judged
+- Jordan Mechner (×1): **to the Inbox** as Jordan Mechner (npe): Designed and programmed the original Prince of Persia.
+- Brian Reynolds (×1): **to the Inbox** as Brian Reynolds (leak): Lead designer of Sid Meier's Civilization II and Alpha Centauri.
+- Chris Taylor (×1): **to the Inbox** as Chris Taylor (race): Designed Total Annihilation and directed Dungeon Siege.
+- Jane Jensen (×1): **to the Inbox** as Jane Jensen (race): Designed and wrote the Gabriel Knight adventure games.
+- Tetsuya Mizuguchi (×1): **to the Inbox** as Tetsuya Mizuguchi (race): Directed Rez and Lumines.
+- Toshihiro Nagoshi (×1): **to the Inbox** as Toshihiro Nagoshi (race): Directed Crazy Taxi and the Yakuza (Like a Dragon) series.
+- Kazunori Yamauchi (×1): **to the Inbox** as Kazunori Yamauchi (leak): Creator and director of the Gran Turismo series.
+- Tynan Sylvester (×1): **to the Inbox** as Tynan Sylvester (heisenbug): Solo developer and designer of RimWorld.
+- Sean Murray (×1): **to the Inbox** as Sean Murray (leak): Director of No Man's Sky at Hello Games.
+- Tomohiro Nishikado (×1): **to the Inbox** as Tomohiro Nishikado (leak): Designed and programmed Space Invaders.
+- Roy Trubshaw (×1): **to the Inbox** as Roy Trubshaw (heisenbug): Co-wrote the original MUD game in 1978 with Richard Bartle.
+- A. S. Douglas (×1): **to the Inbox** as A. S. Douglas (heisenbug): Wrote OXO, an early noughts-and-crosses game for EDSAC in 1952.
+- Cliffski (×1): **to the Inbox** as Cliffski (race): Handle of Cliff Harris, developer of Positech Games titles such as Democracy.
+
+## Covered
+- John Carmack
+- John Romero
+- Yuji Naka
+- Steve Russell
+- Tim Sweeney
+- Michael Abrash
+- Chris Sawyer
+- Eugene Jarvis
+- Satoru Iwata
+- Bill Budge
+- Dona Bailey
+- Rebecca Heineman
+- Gregory Yob
+- Tommy Refenes
+- Shigeru Miyamoto
+- Sid Meier
+- Will Wright
+- Roberta Williams
+- Alexey Pajitnov
+- Tim Schafer
+- Peter Molyneux
+- Ron Gilbert
+- Toru Iwatani
+- Yu Suzuki
+- Hironobu Sakaguchi
+- Yuji Horii
+- Warren Spector
+- Cliff Bleszinski
+- Dan Bunten
+- Shigesato Itoi
+- Hideo Kojima
+- Fumito Ueda
+- Hidetaka Miyazaki
+- Todd Howard
+- Masahiro Sakurai
+- Shinji Mikami
+- Neil Druckmann
+- Hideki Kamiya
+- Yoko Taro
+- Eiji Aonuma
+- Naoki Yoshida
+- Ken Levine
+- Yasumi Matsuno
+- Keiichiro Toyama
+- Takashi Tezuka
+- Goichi Suda
+- Katsuhiro Harada
+- Toby Fox
+- Eric Barone
+- Jonathan Blow
+- Scott Cawthon
+- Derek Yu
+- Lucas Pope
+- Jenova Chen
+- Phil Fish
+- Terry Cavanagh
+- Jason Rohrer
+- Dan Salvato
+- Dean Hall
+- Nolan Bushnell
+- Ralph Baer
+- William Higinbotham
+- Al Alcorn
+- David Braben
+- Jeff Minter
+- Howard Scott Warshaw
+- Warren Robinett
+- David Crane
+- Will Crowther
+- Don Woods
+- Richard Bartle
+- Matthew Smith
+- Ian Bell
+- Don Daglow
+- Notch
+- Lord British
+- ZUN
+- Toady One
+- Pixel
+- Jeb
+- Cactus

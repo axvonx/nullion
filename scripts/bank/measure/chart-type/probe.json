@@ -13,8 +13,8 @@
   "name": "pie chart",
   "aliases": [
    "pie graph",
-   "pie plot",
-   "piechart"
+   "piechart",
+   "circle graph"
   ],
   "sub_kind": "basic comparison and part-to-whole charts",
   "depth": "common"
@@ -32,8 +32,7 @@
   "name": "donut chart",
   "aliases": [
    "doughnut chart",
-   "donut graph",
-   "ring chart"
+   "donut graph"
   ],
   "sub_kind": "basic comparison and part-to-whole charts",
   "depth": "common"
@@ -42,18 +41,8 @@
   "name": "stacked bar chart",
   "aliases": [
    "stacked bar",
-   "stacked column chart",
-   "stacked bar graph"
-  ],
-  "sub_kind": "basic comparison and part-to-whole charts",
-  "depth": "common"
- },
- {
-  "name": "grouped bar chart",
-  "aliases": [
-   "clustered bar chart",
-   "clustered column chart",
-   "grouped bar graph"
+   "stacked bar graph",
+   "stacked column chart"
   ],
   "sub_kind": "basic comparison and part-to-whole charts",
   "depth": "mid"
@@ -72,16 +61,7 @@
   "aliases": [
    "pictograph",
    "picture graph",
-   "isotype chart"
-  ],
-  "sub_kind": "basic comparison and part-to-whole charts",
-  "depth": "mid"
- },
- {
-  "name": "3D pie chart",
-  "aliases": [
-   "three-dimensional pie chart",
-   "3d pie"
+   "icon chart"
   ],
   "sub_kind": "basic comparison and part-to-whole charts",
   "depth": "mid"
@@ -93,34 +73,24 @@
    "lollipop graph"
   ],
   "sub_kind": "basic comparison and part-to-whole charts",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "Marimekko chart",
   "aliases": [
    "mekko chart",
-   "mosaic bar chart",
-   "variable width bar chart"
+   "variable width bar chart",
+   "mosaic bar chart"
   ],
   "sub_kind": "basic comparison and part-to-whole charts",
   "depth": "deep"
  },
  {
-  "name": "diverging bar chart",
+  "name": "Nightingale rose diagram",
   "aliases": [
-   "diverging stacked bar chart",
-   "butterfly chart",
-   "tornado chart"
-  ],
-  "sub_kind": "basic comparison and part-to-whole charts",
-  "depth": "deep"
- },
- {
-  "name": "Cleveland dot plot",
-  "aliases": [
-   "dot plot",
-   "dot chart",
-   "dotplot"
+   "polar area diagram",
+   "coxcomb chart",
+   "rose chart"
   ],
   "sub_kind": "basic comparison and part-to-whole charts",
   "depth": "deep"
@@ -129,8 +99,7 @@
   "name": "histogram",
   "aliases": [
    "frequency histogram",
-   "histogram chart",
-   "histogram plot"
+   "hist"
   ],
   "sub_kind": "distribution plots",
   "depth": "common"
@@ -154,24 +123,14 @@
    "violinplot"
   ],
   "sub_kind": "distribution plots",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "density plot",
   "aliases": [
    "kernel density plot",
    "KDE plot",
-   "density chart"
-  ],
-  "sub_kind": "distribution plots",
-  "depth": "common"
- },
- {
-  "name": "strip plot",
-  "aliases": [
-   "strip chart",
-   "stripplot",
-   "jitter plot"
+   "density curve"
   ],
   "sub_kind": "distribution plots",
   "depth": "mid"
@@ -187,54 +146,41 @@
   "depth": "mid"
  },
  {
-  "name": "ridgeline plot",
-  "aliases": [
-   "joyplot",
-   "ridge plot",
-   "joy plot",
-   "ridgeline chart"
-  ],
-  "sub_kind": "distribution plots",
-  "depth": "mid"
- },
- {
   "name": "stem-and-leaf plot",
   "aliases": [
    "stem and leaf plot",
    "stemplot",
-   "stem plot",
    "stem and leaf display"
   ],
   "sub_kind": "distribution plots",
   "depth": "mid"
  },
  {
-  "name": "swarm plot",
+  "name": "strip plot",
   "aliases": [
-   "beeswarm plot",
-   "bee swarm plot",
-   "swarmplot",
-   "beeswarm chart"
-  ],
-  "sub_kind": "distribution plots",
-  "depth": "mid"
- },
- {
-  "name": "ECDF plot",
-  "aliases": [
-   "empirical cumulative distribution plot",
-   "cumulative distribution plot",
-   "ecdf"
+   "stripchart",
+   "strip chart",
+   "dot strip plot"
   ],
   "sub_kind": "distribution plots",
   "depth": "deep"
  },
  {
-  "name": "letter-value plot",
+  "name": "ridgeline plot",
   "aliases": [
-   "boxen plot",
-   "letter value plot",
-   "boxenplot"
+   "joyplot",
+   "ridgeline chart",
+   "joy plot"
+  ],
+  "sub_kind": "distribution plots",
+  "depth": "deep"
+ },
+ {
+  "name": "beeswarm plot",
+  "aliases": [
+   "bee swarm plot",
+   "swarm plot",
+   "beeswarm chart"
   ],
   "sub_kind": "distribution plots",
   "depth": "deep"
@@ -242,27 +188,8 @@
  {
   "name": "rug plot",
   "aliases": [
-   "rugplot",
-   "rug chart"
-  ],
-  "sub_kind": "distribution plots",
-  "depth": "deep"
- },
- {
-  "name": "P-P plot",
-  "aliases": [
-   "probability-probability plot",
-   "PP plot",
-   "pp plot"
-  ],
-  "sub_kind": "distribution plots",
-  "depth": "deep"
- },
- {
-  "name": "bean plot",
-  "aliases": [
-   "beanplot",
-   "bean chart"
+   "rug chart",
+   "rugplot"
   ],
   "sub_kind": "distribution plots",
   "depth": "deep"
@@ -274,8 +201,7 @@
    "scatter chart",
    "scatter graph",
    "scattergram",
-   "scatter diagram",
-   "XY plot"
+   "scatter diagram"
   ],
   "sub_kind": "relationship and correlation plots",
   "depth": "common"
@@ -299,81 +225,50 @@
   "depth": "common"
  },
  {
-  "name": "hexbin plot",
+  "name": "scatter plot matrix",
   "aliases": [
-   "hexbin",
-   "hexagonal binning plot",
-   "hex bin plot",
-   "hexbin chart"
+   "scatterplot matrix",
+   "pairs plot",
+   "SPLOM",
+   "pair plot"
   ],
   "sub_kind": "relationship and correlation plots",
   "depth": "mid"
  },
  {
-  "name": "scatter plot matrix",
+  "name": "hexbin plot",
   "aliases": [
-   "scatterplot matrix",
-   "pair plot",
-   "pairs plot",
-   "SPLOM",
-   "scatter matrix"
+   "hexbin",
+   "hexagonal binning plot",
+   "hex bin plot"
   ],
   "sub_kind": "relationship and correlation plots",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "correlogram",
   "aliases": [
    "correlation matrix plot",
-   "correlation plot",
-   "corrplot"
+   "correlation plot"
   ],
   "sub_kind": "relationship and correlation plots",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "2D histogram",
+  "name": "connected scatterplot",
   "aliases": [
-   "two-dimensional histogram",
-   "2d density plot",
-   "bivariate histogram"
-  ],
-  "sub_kind": "relationship and correlation plots",
-  "depth": "mid"
- },
- {
-  "name": "connected scatter plot",
-  "aliases": [
-   "connected scatterplot",
+   "connected scatter plot",
    "connected scatter chart"
   ],
   "sub_kind": "relationship and correlation plots",
   "depth": "deep"
  },
  {
-  "name": "sunflower plot",
+  "name": "2D histogram",
   "aliases": [
-   "sunflower scatter plot",
-   "sunflower chart"
-  ],
-  "sub_kind": "relationship and correlation plots",
-  "depth": "deep"
- },
- {
-  "name": "biplot",
-  "aliases": [
-   "bi-plot",
-   "PCA biplot"
-  ],
-  "sub_kind": "relationship and correlation plots",
-  "depth": "deep"
- },
- {
-  "name": "clustered heatmap",
-  "aliases": [
-   "cluster heatmap",
-   "clustermap",
-   "clustered heat map"
+   "2d density plot",
+   "bivariate histogram",
+   "two-dimensional histogram"
   ],
   "sub_kind": "relationship and correlation plots",
   "depth": "deep"
@@ -404,17 +299,7 @@
   "aliases": [
    "candlestick",
    "candle chart",
-   "Japanese candlestick chart",
-   "candlestick plot"
-  ],
-  "sub_kind": "time series and trend charts",
-  "depth": "common"
- },
- {
-  "name": "sparkline",
-  "aliases": [
-   "spark line",
-   "sparkline chart"
+   "japanese candlestick chart"
   ],
   "sub_kind": "time series and trend charts",
   "depth": "common"
@@ -429,21 +314,20 @@
   "depth": "mid"
  },
  {
-  "name": "streamgraph",
+  "name": "sparkline",
   "aliases": [
-   "stream graph",
-   "stream chart",
-   "themeriver",
-   "ThemeRiver"
+   "spark line",
+   "sparkline chart"
   ],
   "sub_kind": "time series and trend charts",
   "depth": "mid"
  },
  {
-  "name": "slope chart",
+  "name": "streamgraph",
   "aliases": [
-   "slope graph",
-   "slopegraph"
+   "stream graph",
+   "stream chart",
+   "themeriver"
   ],
   "sub_kind": "time series and trend charts",
   "depth": "mid"
@@ -453,27 +337,7 @@
   "aliases": [
    "open-high-low-close chart",
    "bar chart OHLC",
-   "OHLC plot"
-  ],
-  "sub_kind": "time series and trend charts",
-  "depth": "mid"
- },
- {
-  "name": "step chart",
-  "aliases": [
-   "step plot",
-   "step line chart",
-   "stairstep chart"
-  ],
-  "sub_kind": "time series and trend charts",
-  "depth": "mid"
- },
- {
-  "name": "calendar heatmap",
-  "aliases": [
-   "calendar heat map",
-   "calendar chart",
-   "contribution graph"
+   "OHLC"
   ],
   "sub_kind": "time series and trend charts",
   "depth": "mid"
@@ -488,10 +352,19 @@
   "depth": "deep"
  },
  {
+  "name": "slope chart",
+  "aliases": [
+   "slope graph",
+   "slopegraph"
+  ],
+  "sub_kind": "time series and trend charts",
+  "depth": "deep"
+ },
+ {
   "name": "Renko chart",
   "aliases": [
    "renko",
-   "renko bricks chart"
+   "renko bricks"
   ],
   "sub_kind": "time series and trend charts",
   "depth": "deep"
@@ -502,33 +375,6 @@
    "point-and-figure chart",
    "P&F chart",
    "point and figure"
-  ],
-  "sub_kind": "time series and trend charts",
-  "depth": "deep"
- },
- {
-  "name": "Kagi chart",
-  "aliases": [
-   "kagi",
-   "kagi plot"
-  ],
-  "sub_kind": "time series and trend charts",
-  "depth": "deep"
- },
- {
-  "name": "cycle plot",
-  "aliases": [
-   "seasonal subseries plot",
-   "cycle chart"
-  ],
-  "sub_kind": "time series and trend charts",
-  "depth": "deep"
- },
- {
-  "name": "spaghetti plot",
-  "aliases": [
-   "spaghetti chart",
-   "spaghetti graph"
   ],
   "sub_kind": "time series and trend charts",
   "depth": "deep"
@@ -548,48 +394,16 @@
   "aliases": [
    "sankey chart",
    "sankey",
-   "sankey graph",
-   "Sankey plot"
+   "sankey graph"
   ],
   "sub_kind": "hierarchical and flow visualizations",
   "depth": "common"
- },
- {
-  "name": "funnel chart",
-  "aliases": [
-   "funnel graph",
-   "sales funnel chart",
-   "funnel plot chart"
-  ],
-  "sub_kind": "hierarchical and flow visualizations",
-  "depth": "common"
- },
- {
-  "name": "flame graph",
-  "aliases": [
-   "flamegraph",
-   "flame chart",
-   "flame diagram"
-  ],
-  "sub_kind": "hierarchical and flow visualizations",
-  "depth": "common"
- },
- {
-  "name": "dendrogram",
-  "aliases": [
-   "cluster dendrogram",
-   "hierarchical clustering dendrogram",
-   "dendrogram plot"
-  ],
-  "sub_kind": "hierarchical and flow visualizations",
-  "depth": "mid"
  },
  {
   "name": "sunburst chart",
   "aliases": [
    "sunburst diagram",
    "sunburst",
-   "sunburst plot",
    "radial treemap"
   ],
   "sub_kind": "hierarchical and flow visualizations",
@@ -599,8 +413,25 @@
   "name": "chord diagram",
   "aliases": [
    "chord chart",
-   "circular flow diagram",
    "chord graph"
+  ],
+  "sub_kind": "hierarchical and flow visualizations",
+  "depth": "mid"
+ },
+ {
+  "name": "dendrogram",
+  "aliases": [
+   "cluster dendrogram",
+   "hierarchical clustering tree"
+  ],
+  "sub_kind": "hierarchical and flow visualizations",
+  "depth": "mid"
+ },
+ {
+  "name": "funnel chart",
+  "aliases": [
+   "funnel graph",
+   "sales funnel chart"
   ],
   "sub_kind": "hierarchical and flow visualizations",
   "depth": "mid"
@@ -608,12 +439,11 @@
  {
   "name": "alluvial diagram",
   "aliases": [
-   "alluvial chart",
    "alluvial plot",
-   "alluvial flow diagram"
+   "alluvial chart"
   ],
   "sub_kind": "hierarchical and flow visualizations",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "icicle chart",
@@ -629,45 +459,7 @@
   "aliases": [
    "circle packing chart",
    "packed circle chart",
-   "circular packing",
-   "bubble treemap"
-  ],
-  "sub_kind": "hierarchical and flow visualizations",
-  "depth": "deep"
- },
- {
-  "name": "Voronoi treemap",
-  "aliases": [
-   "voronoi tree map"
-  ],
-  "sub_kind": "hierarchical and flow visualizations",
-  "depth": "deep"
- },
- {
-  "name": "arc diagram",
-  "aliases": [
-   "arc chart",
-   "arc plot"
-  ],
-  "sub_kind": "hierarchical and flow visualizations",
-  "depth": "deep"
- },
- {
-  "name": "hierarchical edge bundling",
-  "aliases": [
-   "edge bundling",
-   "edge bundle plot",
-   "hierarchical edge bundle"
-  ],
-  "sub_kind": "hierarchical and flow visualizations",
-  "depth": "deep"
- },
- {
-  "name": "parallel sets",
-  "aliases": [
-   "parallel set plot",
-   "parallel categories diagram",
-   "parallel sets diagram"
+   "circular treemap"
   ],
   "sub_kind": "hierarchical and flow visualizations",
   "depth": "deep"
@@ -680,9 +472,7 @@
    "web chart",
    "star chart",
    "radar graph",
-   "star plot",
-   "polar chart",
-   "cobweb chart"
+   "star plot"
   ],
   "sub_kind": "multivariate and comparative charts",
   "depth": "common"
@@ -698,32 +488,10 @@
   "depth": "mid"
  },
  {
-  "name": "polar area chart",
-  "aliases": [
-   "coxcomb chart",
-   "polar area diagram",
-   "rose chart",
-   "radial bar chart"
-  ],
-  "sub_kind": "multivariate and comparative charts",
-  "depth": "mid"
- },
- {
-  "name": "bump chart",
-  "aliases": [
-   "bump graph",
-   "rank chart",
-   "bumpchart"
-  ],
-  "sub_kind": "multivariate and comparative charts",
-  "depth": "mid"
- },
- {
   "name": "Chernoff faces",
   "aliases": [
    "Chernoff face",
-   "chernoff faces plot",
-   "face chart"
+   "chernoff chart"
   ],
   "sub_kind": "multivariate and comparative charts",
   "depth": "deep"
@@ -731,10 +499,9 @@
  {
   "name": "mosaic plot",
   "aliases": [
-   "mosaic chart",
-   "Marimekko plot",
    "mosaic display",
-   "mosaic diagram"
+   "Marimekko plot",
+   "mosaic chart"
   ],
   "sub_kind": "multivariate and comparative charts",
   "depth": "deep"
@@ -743,46 +510,16 @@
   "name": "Andrews curves",
   "aliases": [
    "Andrews plot",
-   "andrews curve"
+   "Andrews curve"
   ],
   "sub_kind": "multivariate and comparative charts",
   "depth": "deep"
  },
  {
-  "name": "Nightingale rose diagram",
+  "name": "biplot",
   "aliases": [
-   "Nightingale rose",
-   "Nightingale coxcomb",
-   "Nightingale rose chart"
-  ],
-  "sub_kind": "multivariate and comparative charts",
-  "depth": "deep"
- },
- {
-  "name": "RadViz",
-  "aliases": [
-   "radial visualization",
-   "radviz plot"
-  ],
-  "sub_kind": "multivariate and comparative charts",
-  "depth": "deep"
- },
- {
-  "name": "spine plot",
-  "aliases": [
-   "spineplot",
-   "spine chart"
-  ],
-  "sub_kind": "multivariate and comparative charts",
-  "depth": "deep"
- },
- {
-  "name": "trellis plot",
-  "aliases": [
-   "trellis chart",
-   "small multiples",
-   "lattice plot",
-   "facet plot"
+   "bi-plot",
+   "PCA biplot"
   ],
   "sub_kind": "multivariate and comparative charts",
   "depth": "deep"
@@ -792,23 +529,10 @@
   "aliases": [
    "choropleth",
    "choropleth chart",
-   "shaded map",
-   "filled map"
+   "shaded area map"
   ],
   "sub_kind": "geographic and spatial graphics",
   "depth": "common"
- },
- {
-  "name": "contour plot",
-  "aliases": [
-   "contour map",
-   "contour chart",
-   "contour graph",
-   "isoline map",
-   "isopleth"
-  ],
-  "sub_kind": "geographic and spatial graphics",
-  "depth": "mid"
  },
  {
   "name": "cartogram",
@@ -816,6 +540,16 @@
    "cartogram map",
    "area cartogram",
    "value-by-area map"
+  ],
+  "sub_kind": "geographic and spatial graphics",
+  "depth": "mid"
+ },
+ {
+  "name": "contour plot",
+  "aliases": [
+   "contour map",
+   "contour chart",
+   "isoline map"
   ],
   "sub_kind": "geographic and spatial graphics",
   "depth": "mid"
@@ -834,8 +568,7 @@
   "name": "flow map",
   "aliases": [
    "flow chart map",
-   "Minard map",
-   "flow mapping"
+   "Minard map"
   ],
   "sub_kind": "geographic and spatial graphics",
   "depth": "deep"
@@ -844,19 +577,7 @@
   "name": "proportional symbol map",
   "aliases": [
    "graduated symbol map",
-   "bubble map",
    "proportional circle map"
-  ],
-  "sub_kind": "geographic and spatial graphics",
-  "depth": "deep"
- },
- {
-  "name": "tile grid map",
-  "aliases": [
-   "hexagon tile map",
-   "hex tile map",
-   "tilegram",
-   "tile map"
   ],
   "sub_kind": "geographic and spatial graphics",
   "depth": "deep"
@@ -865,39 +586,17 @@
   "name": "isopleth map",
   "aliases": [
    "isarithmic map",
-   "isoline plot",
    "isopleth"
   ],
   "sub_kind": "geographic and spatial graphics",
   "depth": "deep"
  },
  {
-  "name": "hillshade map",
-  "aliases": [
-   "shaded relief map",
-   "relief map",
-   "hill shading"
-  ],
-  "sub_kind": "geographic and spatial graphics",
-  "depth": "deep"
- },
- {
-  "name": "scree plot",
-  "aliases": [
-   "scree chart",
-   "scree graph",
-   "elbow plot"
-  ],
-  "sub_kind": "statistical and quality-control charts",
-  "depth": "mid"
- },
- {
   "name": "Pareto chart",
   "aliases": [
    "Pareto diagram",
-   "pareto graph",
-   "80/20 chart",
-   "pareto plot"
+   "Pareto graph",
+   "pareto"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "mid"
@@ -914,22 +613,20 @@
   "depth": "mid"
  },
  {
-  "name": "ROC curve",
+  "name": "run chart",
   "aliases": [
-   "receiver operating characteristic curve",
-   "ROC plot",
-   "ROC chart",
-   "ROC graph"
+   "run sequence plot",
+   "run plot"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "mid"
  },
  {
-  "name": "run chart",
+  "name": "ROC curve",
   "aliases": [
-   "run sequence plot",
-   "run plot",
-   "run graph"
+   "ROC plot",
+   "receiver operating characteristic curve",
+   "ROC chart"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "mid"
@@ -937,8 +634,8 @@
  {
   "name": "funnel plot",
   "aliases": [
-   "funnel plots",
-   "funnel chart meta-analysis"
+   "funnel chart meta-analysis",
+   "publication bias funnel plot"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "deep"
@@ -947,8 +644,7 @@
   "name": "forest plot",
   "aliases": [
    "blobbogram",
-   "forest chart",
-   "forest graph"
+   "forest chart"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "deep"
@@ -965,22 +661,19 @@
   "depth": "deep"
  },
  {
-  "name": "CUSUM chart",
+  "name": "scree plot",
   "aliases": [
-   "cumulative sum chart",
-   "CUSUM control chart",
-   "cusum plot"
+   "scree chart",
+   "scree graph"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "deep"
  },
  {
-  "name": "X-bar chart",
+  "name": "CUSUM chart",
   "aliases": [
-   "xbar chart",
-   "X-bar and R chart",
-   "x-bar control chart",
-   "Xbar-R chart"
+   "cumulative sum chart",
+   "CUSUM control chart"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "deep"
@@ -989,56 +682,16 @@
   "name": "p-chart",
   "aliases": [
    "proportion chart",
-   "p chart",
-   "np chart"
+   "p chart"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "deep"
  },
  {
-  "name": "Kaplan-Meier plot",
+  "name": "Galbraith plot",
   "aliases": [
-   "Kaplan Meier curve",
-   "survival curve",
-   "Kaplan-Meier curve",
-   "survival plot"
-  ],
-  "sub_kind": "statistical and quality-control charts",
-  "depth": "deep"
- },
- {
-  "name": "volcano plot",
-  "aliases": [
-   "volcano chart",
-   "volcanoplot"
-  ],
-  "sub_kind": "statistical and quality-control charts",
-  "depth": "deep"
- },
- {
-  "name": "Manhattan plot",
-  "aliases": [
-   "manhattan chart",
-   "GWAS Manhattan plot"
-  ],
-  "sub_kind": "statistical and quality-control charts",
-  "depth": "deep"
- },
- {
-  "name": "calibration plot",
-  "aliases": [
-   "reliability diagram",
-   "calibration curve",
-   "calibration chart"
-  ],
-  "sub_kind": "statistical and quality-control charts",
-  "depth": "deep"
- },
- {
-  "name": "Lorenz curve",
-  "aliases": [
-   "Lorenz plot",
-   "Lorenz diagram"
+   "radial plot",
+   "Galbraith radial plot"
   ],
   "sub_kind": "statistical and quality-control charts",
   "depth": "deep"
@@ -1046,10 +699,9 @@
  {
   "name": "Gantt chart",
   "aliases": [
-   "gantt",
-   "gantt diagram",
-   "gantt graph",
-   "Gantt schedule"
+   "Gantt",
+   "Gantt diagram",
+   "gantt graph"
   ],
   "sub_kind": "project and schedule charts",
   "depth": "common"
@@ -1059,40 +711,26 @@
   "aliases": [
    "burn down chart",
    "burndown",
-   "sprint burndown chart",
-   "burn-down chart"
+   "sprint burndown chart"
   ],
   "sub_kind": "project and schedule charts",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "waterfall chart",
   "aliases": [
-   "waterfall plot",
    "bridge chart",
-   "cascade chart",
-   "waterfall graph"
+   "waterfall graph",
+   "flying bricks chart"
   ],
   "sub_kind": "project and schedule charts",
-  "depth": "common"
- },
- {
-  "name": "gauge chart",
-  "aliases": [
-   "speedometer chart",
-   "dial chart",
-   "gauge graph",
-   "gauge plot"
-  ],
-  "sub_kind": "project and schedule charts",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "burnup chart",
   "aliases": [
    "burn up chart",
-   "burnup",
-   "burn-up chart"
+   "burnup"
   ],
   "sub_kind": "project and schedule charts",
   "depth": "mid"
@@ -1101,8 +739,7 @@
   "name": "PERT chart",
   "aliases": [
    "PERT diagram",
-   "PERT network chart",
-   "pert chart"
+   "PERT network chart"
   ],
   "sub_kind": "project and schedule charts",
   "depth": "mid"
@@ -1120,36 +757,7 @@
   "name": "cumulative flow diagram",
   "aliases": [
    "CFD chart",
-   "cumulative flow chart",
-   "cumulative flow"
-  ],
-  "sub_kind": "project and schedule charts",
-  "depth": "deep"
- },
- {
-  "name": "velocity chart",
-  "aliases": [
-   "sprint velocity chart",
-   "velocity graph"
-  ],
-  "sub_kind": "project and schedule charts",
-  "depth": "deep"
- },
- {
-  "name": "S-curve",
-  "aliases": [
-   "S curve chart",
-   "project S-curve",
-   "s-curve chart"
-  ],
-  "sub_kind": "project and schedule charts",
-  "depth": "deep"
- },
- {
-  "name": "resource histogram",
-  "aliases": [
-   "resource loading histogram",
-   "resource chart"
+   "cumulative flow chart"
   ],
   "sub_kind": "project and schedule charts",
   "depth": "deep"

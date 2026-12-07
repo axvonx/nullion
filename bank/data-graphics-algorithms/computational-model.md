@@ -3,7 +3,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 > Any named formal model of computation, such as an automaton, machine, rewriting system or calculus, from theory literature.
 
 ## Off-by-one
-- Turing machine | Turing machines | TM model (auto)
+- Turing machine | Turing machines | TM model | Deterministic Turing machine (auto)
 
 ## Works on my machine
 - Langton's ant
@@ -20,7 +20,7 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Markov chain | Markov chains | Markov model (auto)
 - Boolean circuit | Boolean circuits | boolean circuit model (auto)
 - Game of Life | Conway's Game of Life | Life (auto)
-- pushdown automaton | deterministic pushdown automaton | pushdown automata | PDA (auto)
+- pushdown automaton | deterministic pushdown automaton | pushdown automata | PDA | Deterministic context-free automaton | Deterministic context-free (auto)
 - random-access machine | RAM model | RAM (auto)
 - actor model | actors | actor model of computation | actor (auto)
 - nondeterministic Turing machine | nondeterministic Turing machines | NDTM (auto)
@@ -29,11 +29,23 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - multitape Turing machine (auto)
 - stack machine (auto)
 - channel system (auto)
+- Artificial neural network (auto)
+- Nondeterministic pushdown automaton (auto)
+- Deterministic automaton (auto)
+- Abstract machine (auto)
 
 ## Memory leak
 - Lindenmayer system | L-system | L-systems | Lindenmayer systems (auto)
 - sorting network | comparator network (auto)
 - combinatory logic (auto)
+- Recurrent neural network (auto)
+- Abstract rewriting system | Abstract rewriting systems (auto)
+- Membrane computing (auto)
+- Nondeterministic Büchi automaton (auto)
+- Parity automaton (auto)
+- Post machine | Post machines (auto)
+- Transition system (auto)
+- Alternating automaton | alternating automata (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -55,6 +67,23 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - rewriting system | term rewriting | term rewriting system | string rewriting (auto)
 - interaction nets (auto)
 - quantum circuit model | quantum circuit | quantum circuits (auto)
+- Deterministic Büchi automaton (auto)
+- External memory model (auto)
+- General recursive functions (auto)
+- Linear context-free rewriting systems | Linear context-free rewriting language (auto)
+- Multidimensional Turing machine (auto)
+- Oblivious RAM (auto)
+- One-instruction set computer (auto)
+- Partial combinatory algebra (auto)
+- Positive range concatenation grammar | Positive range concatenation (auto)
+- Rabin automaton (auto)
+- Streett automaton (auto)
+- Topological quantum computer (auto)
+- Visibly pushdown automaton | Visibly pushdown (auto)
+- Weak Büchi automaton (auto)
+- sequential machine | sequential machines (auto)
+- Augmented marked graph (auto)
+- ω-automaton | ω-automata (auto)
 
 ## Heisenbug
 - alternating Turing machine | ATM (auto)
@@ -151,8 +180,8 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - hybrid automaton (auto)
 - Büchi automaton | buchi automaton (auto)
 - weighted automaton (auto)
-- quantum finite automaton | QFA (auto)
-- two-way finite automaton (auto)
+- quantum finite automaton | QFA | quantum finite automata (auto)
+- two-way finite automaton | two-way finite automata (auto)
 - stochastic cellular automaton (auto)
 - reversible cellular automaton (auto)
 - quantum cellular automaton (auto)
@@ -199,10 +228,32 @@ id: computational-model · domain: data-graphics-algorithms · status: approved
 - Wireworld (auto)
 - mu-recursive functions (auto)
 - branching program (auto)
+- Accumulator machine (auto)
+- Communicating X-machine (auto)
+- Generalized Büchi automaton (auto)
+- Semi-deterministic Büchi automaton (auto)
+- range concatenation grammar | range concatenation (auto)
+- Peptide computing (auto)
+- Counter-free automaton | Counter-free (auto)
+- P′′ (auto)
 
 ## Bit Flip
 - Wang B-machine
 
 ## Inbox
-- Artificial neural network (suggested: npe)
-- Recurrent neural network (suggested: leak)
+- Boolean differential calculus (suggested: heisenbug)
+- CARDIAC | CARDboard Illustrative Aid to Computation (suggested: heisenbug)
+- E-LOTOS (suggested: heisenbug)
+- Factor oracle (suggested: heisenbug)
+- Formal grammar (suggested: npe)
+- LOTOS | Language of Temporal Ordering Specification (suggested: heisenbug)
+- Polynomial-time Turing machine | PTIME Turing Machine (suggested: leak)
+- Reo | Reo Coordination Language (suggested: heisenbug)
+- UML state machine (suggested: leak)
+- log-space transducer (suggested: race)
+- Parasitic computing (suggested: heisenbug)
+- Context-sensitive grammar | Context-sensitive (suggested: leak)
+- Decider (suggested: leak)
+- Tree-adjoining grammar | Tree-adjoining (suggested: race)
+- Type-0 grammar | Type-0 (suggested: leak)
+- Type-1 grammar | Type-1 (suggested: leak)

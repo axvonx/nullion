@@ -1,0 +1,189 @@
+{
+ "Appropriate Byte Counting": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc5681",
+   "text": "RFC 3465",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BBR": [
+  {
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
+   "text": "BBRv1 [ 44 ]",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "C2TCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+   "text": "C2TCP [ 12 ] [ 13 ]",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Congestion Window Validation (RFC 7661)": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc9438",
+   "text": "https:// www .rfc- editor .org /info /rfc7661",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "D-TCP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+   "text": "D-TCP [ 52 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Generalized FAST TCP": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HSTCP-LP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+   "text": "HSTCP-LP [ 45 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HyStart++": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc9438",
+   "text": "RFC9406",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Limited Slow-Start": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc9438",
+   "text": "RFC3742",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Limited Transmit": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc5681",
+   "text": "RFC3042",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MaxNet": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Proportional Rate Reduction (PRR)": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc9438",
+   "text": "RFC6937",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RFC 3782 (NewReno)": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc5681",
+   "text": "RFC3782",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Slow Start": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc5681",
+   "text": "RFC2001",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TCP ABE": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc9438",
+   "text": "RFC8511",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TCP Alternative Backoff (ABE)": [
+  {
+   "source": "https://www.rfc-editor.org/rfc/rfc9438",
+   "text": "https:// www .rfc- editor .org /info /rfc8511",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TCP-FIT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/TCP_congestion_control",
+   "text": "TCP-FIT [ 49 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TFRC": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VCP": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vegas+ [ 37 ]": [
+  {
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
+   "text": "Vegas+ [ 37 ]",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vegas-A [ 39 ]": [
+  {
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
+   "text": "Vegas-A [ 39 ]",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Vegas-V [ 40 ]": [
+  {
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8271918/table/sensors-21-04510-t001",
+   "text": "Vegas-V [ 40 ]",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XCP": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "tcp_roccet.c": [
+  {
+   "source": "https://github.com/torvalds/linux/tree/master/net/ipv4",
+   "text": "tcp_roccet.c",
+   "via": "authority-finds.py (tcp-congestion-control-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

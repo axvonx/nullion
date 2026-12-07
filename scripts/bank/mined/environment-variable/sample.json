@@ -1,0 +1,108 @@
+[
+ {
+  "name": "BROWSER",
+  "aliases": [
+   "web browser"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "MANPATH",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "LANGUAGE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "USERDOMAIN",
+  "aliases": [
+   "%USERDOMAIN%"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "CPPFLAGS",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "%DIRCMD%",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TZDIR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PYTHONIOENCODING",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "PYTHONPATH",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "PS4",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "MALLOC_PERTURB_",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DATEMSK",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "JAVA_TOOL_OPTIONS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SHELL",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "FCEDIT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "%APPDATA%",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "PATH",
+  "aliases": [
+   "search path"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "PWD",
+  "aliases": [],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "MAKEFLAGS",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "SOURCE_DATE_EPOCH",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

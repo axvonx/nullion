@@ -1,0 +1,247 @@
+# Missed-guess triage: assistive-technology.md (2026-12-07)
+
+## assistive-technology · Name an assistive or accessibility technology
+
+- Augmentative and alternative communication (×1): **in the Inbox only: still rejected in play until promoted**
+- closed captioning (×1): **in the Inbox only: still rejected in play until promoted**
+- closed-captioning (×1): **in the Inbox only: still rejected in play until promoted**
+- text-to-speech (×1): **in the Inbox only: still rejected in play until promoted**
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: The English alphabet is not an assistive or accessibility technology.
+- ACM Computing Classification System (×1): not an answer: A subject classification system for computing literature, not an assistive technology.
+- ADHD (×1): not an answer: A neurodevelopmental condition, not an assistive technology.
+- API (×1): not an answer: A general software interface concept, not an assistive technology.
+- AT-SPI (×1): **to the Inbox** as AT-SPI (race): Assistive Technology Service Provider Interface, a standard accessibility framework for Linux desktops.
+- ATK (×1): **to the Inbox** as ATK (race): Accessibility Toolkit, the GTK/GNOME library providing accessibility interfaces for applications.
+- ATutor (×1): **to the Inbox** as ATutor (heisenbug): An open-source web-based learning management system designed specifically for accessibility.
+- Accessibility in the Opera web browser (×1): not an answer: A descriptive topic or article title rather than a named assistive technology, product, or feature.
+- Artificial General Intelligence (×1): not an answer: A general AI research concept, not an assistive technology.
+- Assistive Technology Service Provider Interface (×1): **to the Inbox** as Assistive Technology Service Provider Interface (race): The full name of AT-SPI, a platform-neutral accessibility framework for Unix-like desktops.
+- Assistive technologies for the GNOME desktop (×1): not an answer: A descriptive category phrase rather than a specific named assistive technology.
+- Automated planning and scheduling (×1): not an answer: A subfield of artificial intelligence, not an assistive technology.
+- Automated theorem proving (×1): not an answer: A subfield of computer science and formal logic, not an assistive technology.
+- Automatik Text Reader (×1): not an answer: Uncertain whether this is a real, established assistive technology product.
+- Better Living Through Technology (×1): not an answer: A slogan or phrase rather than an assistive technology.
+- Biologically-inspired computing (×1): not an answer: A computing paradigm, not an assistive technology.
+- Braille (×1): **to the Inbox** as Braille (off-by-one): The tactile writing system and foundational accessibility technology for blind and visually impaired people.
+- C4EA (×1): not an answer: An acronym for an accessibility consortium organization, not a technology, product, or feature.
+- C4EA Consortium For E-learning Accessibility (×1): not an answer: An organization/consortium rather than an assistive technology, product, or feature.
+- CEN (×1): not an answer: The European Committee for Standardization, a standards body rather than an assistive technology.
+- CENELEC (×1): not an answer: The European Committee for Electrotechnical Standardization, a standards body rather than an assistive technology.
+- Capture Assistant (×1): not an answer: Too generic and uncertain as a specific named assistive technology.
+- Cause and effect software [ 20 ] (×1): not an answer: A generic software category with an inline citation marker, not a named product or technology.
+- Chrome Web Store (×1): not an answer: A browser extension marketplace, not an assistive technology.
+- ChromeVox website (×1): not an answer: A website about ChromeVox rather than the screen reader technology itself.
+- Chromium (×1): not an answer: Chromium is a general-purpose web browser, not an assistive or accessibility technology.
+- Combinatorial optimization (×1): not an answer: Combinatorial optimization is a subfield of mathematics and computer science, not an assistive technology.
+- Compiler Compiler theory (×1): not an answer: Compiler theory is a computer science discipline, not an assistive technology.
+- Computational biology Bioinformatics (×1): not an answer: Computational biology and bioinformatics are scientific fields, not assistive technologies.
+- Computational complexity (×1): not an answer: Computational complexity is a branch of theoretical computer science, not an assistive technology.
+- Computational complexity theory (×1): not an answer: Computational complexity theory is a branch of theoretical computer science, not an assistive technology.
+- Computational engineering (×1): not an answer: Computational engineering is an engineering discipline, not an assistive technology.
+- Computational healthcare (×1): not an answer: Computational healthcare is a research and application domain, not an assistive technology.
+- Computational intelligence (×1): not an answer: Computational intelligence is a subfield of artificial intelligence, not an assistive technology.
+- Computational learning theory (×1): not an answer: Computational learning theory is a subfield of machine learning and theoretical computer science, not an assistive technology.
+- Computational linguistics (×1): not an answer: Computational linguistics is an interdisciplinary field of linguistics and computer science, not an assistive technology.
+- Computational mathematics (×1): not an answer: Computational mathematics is a field of mathematics, not an assistive technology.
+- Computational neuroscience (×1): not an answer: Computational neuroscience is a scientific field studying the brain, not an assistive technology.
+- Computational social science (×1): not an answer: Computational social science is an academic discipline, not an assistive technology.
+- Computer architecture Microarchitecture (×1): not an answer: Computer architecture and microarchitecture are hardware design disciplines, not assistive technologies.
+- Cross-validation (×1): not an answer: Cross-validation is a statistical and machine learning resampling method, not an assistive technology.
+- Crutch (×1): not an answer: A crutch is a physical mobility aid rather than a computing assistive or accessibility technology.
+- DAISY (×1): **to the Inbox** as DAISY (race): DAISY (Digital Accessible Information System) is a digital talking book standard designed for people with print disabilities.
+- Database Database management (×1): not an answer: Database management is a general computing discipline, not an assistive technology.
+- Diagnostic assessment software (×1): not an answer: Diagnostic assessment software is used for evaluation or testing rather than as an assistive technology.
+- Differentiable computing (×1): not an answer: Differentiable computing is a programming paradigm, not an assistive technology.
+- Discrete mathematics Graph theory (×1): not an answer: Discrete mathematics and graph theory are branches of mathematics, not assistive technologies.
+- Dolphin ScreenReader (×1): **to the Inbox** as Dolphin ScreenReader (heisenbug): Dolphin ScreenReader is a commercial screen reader application for Windows.
+- Domain-specific language (×1): not an answer: A domain-specific language is a type of computer language, not an assistive technology.
+- EN 301 549 (×1): not an answer: EN 301 549 is a European accessibility standard for ICT, not an assistive technology, product, or feature itself.
+- ETSI (×1): not an answer: ETSI is a telecommunications standards organization, not an assistive or accessibility technology.
+- EU Web Accessibility Directive (×1): not an answer: This is European Union legislation rather than an assistive or accessibility technology, product, or feature.
+- Educational technology Gamification (×1): not an answer: These are broad educational and design concepts rather than an assistive technology.
+- Electron (×1): not an answer: Electron is a general framework for building desktop applications with web technologies.
+- Electronic design automation (×1): not an answer: Electronic design automation refers to software tools for designing electronic circuits and systems.
+- Electropalatography (×1): **to the Inbox** as Electropalatography (heisenbug): Electropalatography is an assistive and rehabilitative speech technology that monitors tongue-palate contact during speech therapy.
+- ElliQ (×1): **to the Inbox** as ElliQ (heisenbug): ElliQ is an AI-powered social and care companion robot designed as assistive technology for older adults.
+- European Accessibility Act (×1): not an answer: This is an EU directive/law rather than an assistive or accessibility technology, product, or feature.
+- Evolutionary computation (×1): not an answer: Evolutionary computation is a subfield of artificial intelligence, not an assistive technology.
+- Extended reality augmented (×1): not an answer: This is a general, garbled reference to extended/augmented reality rather than a specific assistive technology.
+- FS Me (×1): **to the Inbox** as FS Me (heisenbug): FS Me is an accessibility typeface designed specifically to improve legibility for people with learning disabilities.
+- Fire OS (×1): not an answer: Fire OS is Amazon's Android-based operating system, not an assistive or accessibility technology.
+- Free and open source (×1): not an answer: Free and open source describes a software licensing and development model, not an assistive technology.
+- Freedom Scientific (×1): not an answer: Freedom Scientific is a company that manufactures assistive technology rather than a technology, product, or feature itself.
+- GNOME (×1): not an answer: GNOME is a general-purpose desktop environment for Linux and Unix systems.
+- Global Accessibility Awareness Day (×1): not an answer: This is an annual awareness event rather than an assistive or accessibility technology.
+- Graphics processing unit (×1): not an answer: A GPU is general-purpose computer hardware, not an assistive technology.
+- Hand–eye coordination skills software (×1): not an answer: This is a generic description rather than a specific named assistive or accessibility technology.
+- Hoople (×1): not an answer: Hoople is not a recognized assistive or accessibility technology.
+- Human- centered computing (×1): not an answer: Human-centered computing is an academic and research field, not an assistive technology.
+- Human–computer interaction (×1): not an answer: Human-computer interaction is a research discipline rather than an assistive technology.
+- IBOT (×1): **to the Inbox** as iBOT (heisenbug): The iBOT is a powered, stair-climbing, self-balancing wheelchair and mobility assistive technology.
+- ILIAS (×1): not an answer: ILIAS is a general-purpose open-source learning management system, not an assistive technology.
+- IListen (×1): not an answer: Too ambiguous to confirm as a current, clearly established assistive technology.
+- ISO/IEC (×1): not an answer: ISO/IEC refers to international standards organizations rather than an assistive or accessibility technology.
+- Iansyst (×1): not an answer: Iansyst is a UK assistive technology supplier company rather than a specific assistive technology product or feature.
+- Imitext (×1): not an answer: Not a recognized assistive or accessibility technology.
+- Information and Communication Technology (×1): not an answer: A broad computing and communications field rather than an assistive technology.
+- Information visualization (×1): not an answer: A general data and computer science field rather than an assistive technology.
+- Integrated development environment (×1): not an answer: A general software development tool rather than an assistive technology.
+- Intrusion detection system (×1): not an answer: A cybersecurity system rather than an assistive technology.
+- Isaac (×1): not an answer: Too ambiguous and not a recognized assistive technology.
+- JORDY (×1): **to the Inbox** as JORDY (heisenbug): JORDY (Joint Optical Reflective Display) is a wearable electronic magnifier and low-vision assistive device.
+- Java (×1): not an answer: A general-purpose programming language and platform rather than an assistive technology.
+- Java Access Bridge (×1): **to the Inbox** as Java Access Bridge (race): Java Access Bridge exposes the Java Accessibility API to Windows assistive technologies such as screen readers.
+- KDE (×1): not an answer: A general desktop environment rather than an assistive technology.
+- KDE's (×1): not an answer: A possessive fragment of KDE rather than an assistive technology.
+- KDE's Advanced accessibility applications (×1): not an answer: A documentation heading rather than a specific named assistive technology.
+- Keyboard configuration in Xorg#Using X configuration files (×1): not an answer: A wiki section link about Xorg keyboard configuration rather than an assistive technology.
+- Knowledge representation and reasoning (×1): not an answer: A subfield of artificial intelligence rather than an assistive technology.
+- Lekotek (×1): not an answer: Lekotek is a non-profit organization and toy library network rather than an assistive technology product or feature.
+- Lightweight User Interface Toolkit (×1): not an answer: LWUIT is a general Java ME UI toolkit rather than an assistive technology.
+- Linux Screen Reader (×1): **to the Inbox** as Linux Screen Reader (heisenbug): Linux Screen Reader (LSR) is an extensible screen reader assistive technology for the GNOME desktop.
+- Logic in computer science (×1): not an answer: A subfield of computer science rather than an assistive technology.
+- Logic in computer science Computational logic (×1): not an answer: A subfield of computer science rather than an assistive technology.
+- MEISTeR (×1): not an answer: Not a recognized assistive or accessibility technology.
+- Mask (×1): not an answer: Too generic and not a recognized assistive technology.
+- Mask the at-spi-dbus-bus.service user unit (×1): not an answer: A systemd configuration instruction rather than an assistive technology.
+- Mathematical analysis Multivariate analysis (×1): not an answer: A subfield of mathematics rather than an assistive technology.
+- Mathematics of computing (×1): not an answer: A subfield of mathematics and computer science rather than an assistive technology.
+- Mercator/UltraSonix (×1): **to the Inbox** as Mercator/UltraSonix (heisenbug): Early auditory interface and screen reader for the X Window System developed at Georgia Tech.
+- Microarchitecture (×1): not an answer: A computer hardware design concept, not an assistive or accessibility technology.
+- Microsoft Active Accessibility (×1): **to the Inbox** as Microsoft Active Accessibility (race): Microsoft's accessibility API for Windows introduced in Windows 95.
+- Microsoft Narrator (×1): **to the Inbox** as Microsoft Narrator (npe): The built-in screen reader included in Microsoft Windows.
+- Model of computation Stochastic (×1): not an answer: A theoretical computer science topic, not an assistive technology.
+- Mozilla Accessibility Project (×1): **to the Inbox** as Mozilla Accessibility Project (heisenbug): Mozilla's accessibility engineering project for Firefox and Gecko.
+- Natural language processing (×1): not an answer: A broad AI/CS field rather than an assistive or accessibility technology.
+- Network performance evaluation (×1): not an answer: A computer networking topic, not an assistive technology.
+- Neural networks Biologically-inspired computing (×1): not an answer: A machine learning topic, not an assistive technology.
+- Neuroinformatics (×1): not an answer: An interdisciplinary neuroscience and informatics field, not an assistive technology.
+- NoExtract (×1): not an answer: Not a recognized assistive or accessibility technology.
+- OATS (×1): not an answer: An open-source assistive technology repository/initiative rather than a specific technology, product, or feature.
+- Open Office Accessibility Project (×1): **to the Inbox** as Open Office Accessibility Project (heisenbug): The accessibility initiative and feature set for OpenOffice.
+- Outline Glossaries Unsolved problems Category (×1): not an answer: Wikipedia navigation text, not an assistive technology.
+- PDF/UA (×1): **to the Inbox** as PDF/UA (race): The ISO 14289 international standard for universally accessible PDF documents.
+- Partial differential equations (×1): not an answer: A branch of mathematics, not an assistive technology.
+- Programming language theory (×1): not an answer: A computer science subfield, not an assistive technology.
+- Programming language theory Programming language (×1): not an answer: A computer science topic, not an assistive technology.
+- QEMU (×1): not an answer: A machine emulator and virtualizer, not an assistive technology.
+- Quantum computing Quantum information science (×1): not an answer: A physics and computing field, not an assistive technology.
+- Quantum information science (×1): not an answer: A physics and computing field, not an assistive technology.
+- ReWalk (×1): **to the Inbox** as ReWalk (race): A wearable robotic exoskeleton that enables people with spinal cord injuries to walk.
+- Renovation Software (×1): not an answer: Not a recognized assistive or accessibility technology.
+- SIGACCESS (×1): not an answer: An ACM Special Interest Group organization rather than an assistive technology, product, or feature.
+- SNAPI (×1): not an answer: Not a recognized assistive or accessibility technology.
+- Screen Access for All (×1): **to the Inbox** as Screen Access for All (heisenbug): Screen Access for All (SAFA) is an open-source screen reader for Windows.
+- Self-improving artificial intelligence (×1): not an answer: This is an artificial intelligence concept, not an assistive or accessibility technology.
+- Semantics Formal semantics (×1): not an answer: This is a computer science and logic topic, not an assistive technology.
+- Software configuration management (×1): not an answer: This is a software engineering practice, not an assistive technology.
+- Software development process (×1): not an answer: This is a software engineering concept, not an assistive technology.
+- Software engineering Software verification (×1): not an answer: This is a software engineering discipline, not an assistive technology.
+- Software-defined networking (×1): not an answer: This is a networking architecture, not an assistive technology.
+- SourceBinary.com (×1): not an answer: This is a website domain, not an assistive or accessibility technology.
+- Spell checkers and grammar checkers (×1): not an answer: These are general-purpose writing tools rather than dedicated assistive or accessibility technologies.
+- Spoken (×1): **to the Inbox** as Spoken (heisenbug): Spoken is an augmentative and alternative communication (AAC) app for people with speech disabilities.
+- Stochastic differential equations (×1): not an answer: This is a mathematical concept, not an assistive technology.
+- Stochastic process Stochastic differential equations (×1): not an answer: This is a mathematical topic, not an assistive technology.
+- Sun Microsystems (×1): not an answer: Sun Microsystems was a computer hardware and software company, not an assistive technology.
+- Switch-accessible software (×1): not an answer: This is a generic category description rather than a named assistive technology or product.
+- Symbol-based software [ 21 ] (×1): not an answer: This is a generic category with a citation marker rather than a named assistive technology.
+- TV Ears (×1): **to the Inbox** as TV Ears (heisenbug): TV Ears is a wireless assistive listening system designed for people with hearing loss.
+- Tactile (×1): not an answer: Tactile is a generic adjective, not a specific named assistive technology.
+- Talk:Accessibility (×1): not an answer: This is a Wikipedia talk page title, not an assistive technology.
+- TalkButton [ 3 ] (×1): **to the Inbox** as TalkButton (heisenbug): TalkButton is a speech-generating augmentative and alternative communication aid.
+- Talks & Zooms [ 16 ] (×1): **to the Inbox** as Talks & Zooms (heisenbug): Talks & Zooms is a screen reader and screen magnifier suite for mobile devices.
+- Tazti (×1): **to the Inbox** as Tazti (heisenbug): Tazti is speech recognition software used for hands-free voice control of a computer.
+- TeleSensory Systems (×1): not an answer: TeleSensory Systems was a company that manufactured assistive devices, not a technology or product itself.
+- Text to Speech [ 4 ] (×1): the model's name 'Text-to-Speech' is **in the Inbox only: still rejected in play**: Text-to-speech is a foundational accessibility technology that converts written text into spoken audio.
+- Texthelp Systems Inc (×1): not an answer: Texthelp Systems Inc is an assistive technology company, not a specific product or technology.
+- The annual ERCIM Workshop on 'User Interfaces for All (×1): not an answer: This is an academic workshop series, not an assistive technology.
+- Theoretical computer science (×1): not an answer: An academic field of study, not an assistive or accessibility technology.
+- Theoretical computer science Computational problem (×1): not an answer: A theoretical computing concept, not an assistive or accessibility technology.
+- Thunder ScreenReader (×1): **to the Inbox** as Thunder ScreenReader (heisenbug): A free screen reader for Windows developed by WebbIE.
+- TrackR (×1): not an answer: A Bluetooth item tracker, not an assistive or accessibility technology.
+- UNIX (×1): not an answer: An operating system, not an assistive or accessibility technology.
+- USPTO (×1): not an answer: The United States Patent and Trademark Office, not an assistive technology.
+- UserWay (×1): **to the Inbox** as UserWay (race): A web accessibility widget and compliance platform.
+- Very-large-scale integration (×1): not an answer: An integrated circuit design process, not an assistive or accessibility technology.
+- VirtualBox (×1): not an answer: A virtualization hypervisor, not an assistive or accessibility technology.
+- W3C Web Accessibility Initiative (×1): not an answer: A standards-body initiative/organization rather than a specific technology, product, or feature.
+- WAI-ARIA (×1): **to the Inbox** as WAI-ARIA (leak): A W3C technical specification for making dynamic web content accessible to assistive technologies.
+- WCAG (×1): **to the Inbox** as WCAG (npe): The Web Content Accessibility Guidelines, a foundational web accessibility standard.
+- WCAG 2.1 (×1): **to the Inbox** as WCAG 2.1 (leak): A specific version of the Web Content Accessibility Guidelines standard.
+- Wine (×1): not an answer: A compatibility layer for running Windows applications on POSIX systems, not an assistive technology.
+- X keyboard extension#Mouse control (×1): not an answer: A Wikipedia section anchor rather than a named assistive technology or feature.
+- Xorg (×1): not an answer: An X Window System display server, not an assistive or accessibility technology.
+- Zeen (×1): not an answer: Not a recognized assistive or accessibility technology.
+- accerciser (×1): **to the Inbox** as Accerciser (heisenbug): An interactive accessibility explorer for the GNOME desktop.
+- accessibility (×1): not an answer: A generic concept rather than a specific assistive technology, product, or feature.
+- application software (×1): not an answer: A generic software category, not an assistive or accessibility technology.
+- assistive device (×1): not an answer: A generic term rather than a specific named assistive technology.
+- assistive technologies (×1): not an answer: A generic plural of the prompt rather than a specific named technology.
+- assistive technology (×1): not an answer: A generic term matching the prompt rather than a specific named technology.
+- astrophysicist (×1): not an answer: A scientific profession, not an assistive or accessibility technology.
+- at-spi2-core (×1): **to the Inbox** as at-spi2-core (heisenbug): The core Assistive Technology Service Provider Interface daemon and library for Linux desktops.
+- augmented (×1): not an answer: Too vague; not a specific assistive or accessibility technology.
+- barrier pointing (×1): not an answer: Not a recognized assistive or accessibility technology.
+- blindness (×1): not an answer: A visual impairment/condition, not an assistive technology.
+- broadband (×1): not an answer: General internet connectivity technology, not an assistive technology.
+- carpal tunnel syndrome (×1): not an answer: A medical condition, not an assistive technology.
+- color-blindness (×1): not an answer: A visual condition, not an assistive technology.
+- computer animation (×1): not an answer: A general graphics technique, not an assistive technology.
+- computing (×1): not an answer: A broad field, not an assistive or accessibility technology.
+- computing platform (×1): not an answer: A general computing concept, not an assistive technology.
+- congenital disorders (×1): not an answer: Medical conditions, not an assistive technology.
+- deafness (×1): not an answer: A hearing condition, not an assistive technology.
+- desktop environment (×1): not an answer: A general OS user interface, not an assistive technology.
+- disability (×1): not an answer: A condition or concept, not an assistive technology.
+- disabled persons (×1): not an answer: Refers to people rather than an assistive technology.
+- disease (×1): not an answer: A medical condition, not an assistive technology.
+- dyscalculia (×1): not an answer: A learning disability, not an assistive technology.
+- dyslexia (×1): not an answer: A learning disability, not an assistive technology.
+- dyspraxia (×1): not an answer: A coordination disorder, not an assistive technology.
+- editing the page (×1): not an answer: A general user action, not an assistive technology.
+- enable/start (×1): not an answer: A generic UI phrase, not an assistive technology.
+- environment variable (×1): not an answer: A general OS/programming mechanism, not an assistive technology.
+- ergonomics (×1): not an answer: A general design discipline, not a specific assistive technology.
+- espeakup (×1): **to the Inbox** as espeakup (heisenbug): A Linux daemon connecting the Speakup kernel screen reader to eSpeak.
+- fonts (×1): not an answer: A general typography element, not specifically an assistive technology.
+- grammar checkers (×1): not an answer: A general writing tool, not specifically an assistive or accessibility technology.
+- hyperacusis (×1): not an answer: Hyperacusis is a hearing sensitivity condition, not an assistive or accessibility technology.
+- icons (×1): not an answer: Icons are general graphical UI elements rather than an assistive or accessibility technology.
+- java-atk-wrapper-openjdk8 (×1): **to the Inbox** as java-atk-wrapper-openjdk8 (heisenbug): It is a Linux accessibility bridge package that exposes Java Swing applications to AT-SPI assistive technologies.
+- joysticks (×1): not an answer: Joysticks are general input devices, which are excluded.
+- keyboard (×1): not an answer: A standard keyboard is a general input device, which is excluded.
+- keyboard shortcuts (×1): **to the Inbox** as keyboard shortcuts (leak): Keyboard shortcuts are a core accessibility feature enabling mouse-free navigation.
+- learning disabilities (×1): not an answer: Learning disabilities are conditions rather than an assistive technology.
+- libraries (×1): not an answer: Software libraries are general development components, not an assistive technology.
+- modality (×1): not an answer: Modality is a general human-computer interaction concept rather than a specific assistive technology.
+- mouse (×1): not an answer: A mouse is a general input device, which is excluded.
+- new BSD (×1): not an answer: New BSD is a software license, not an assistive or accessibility technology.
+- numbers (×1): not an answer: Numbers are not an assistive or accessibility technology.
+- numeronym (×1): not an answer: A numeronym (such as a11y) is a naming convention, not an assistive technology.
+- occupational therapist (×1): not an answer: An occupational therapist is a healthcare professional, not a technology.
+- on-screen keyboard (×1): **to the Inbox** as on-screen keyboard (npe): An on-screen keyboard is a standard assistive technology for users who cannot use a physical keyboard.
+- paralysis (×1): not an answer: Paralysis is a medical condition rather than an assistive technology.
+- personalized learning (×1): not an answer: Personalized learning is an educational methodology, not an assistive or accessibility technology.
+- pointer (×1): not an answer: A pointer is a general UI/input concept rather than an assistive technology.
+- recent blog post (×1): not an answer: A recent blog post is not an assistive or accessibility technology.
+- reliable sources (×1): not an answer: Reliable sources is an editorial/citation concept, not an assistive technology.
+- remote desktop software (×1): not an answer: Remote desktop software is a general remote-access tool rather than an assistive technology.
+- screen magnifiers (×1): the model's name 'screen magnifier' is already in the bank: A screen magnifier is a widely used assistive technology that enlarges screen content for low-vision users.
+- silence (×1): not an answer: Silence is not an assistive or accessibility technology.
+- software (×1): not an answer: Software is too broad a category rather than a specific assistive or accessibility technology.
+- sound user interfaces (×1): **to the Inbox** as sound user interface (race): A sound user interface (auditory UI) is an accessibility interface paradigm that conveys information through audio.
+- switches (×1): **to the Inbox** as switches (leak): Adaptive switches are a standard assistive technology hardware input for switch-access scanning.
+- tabbing navigation (×1): **to the Inbox** as tabbing navigation (leak): Keyboard tabbing navigation is a core accessibility feature for navigating interfaces without a mouse.
+- technology (×1): not an answer: Too generic to be a specific assistive or accessibility technology.
+- theming (×1): not an answer: General UI theming is a visual customization feature rather than an assistive technology.
+- tools (×1): not an answer: Too generic to name a specific assistive or accessibility technology.
+- trackballs (×1): not an answer: Trackballs are general pointing input devices, which are excluded.
+- trauma (×1): not an answer: Not an assistive or accessibility technology.
+- user interface elements (×1): not an answer: General UI components are not an assistive or accessibility technology.
+- virtual (×1): not an answer: Too vague and incomplete to name a specific technology.
+- web accessibility (×1): not an answer: Web accessibility is a discipline and standard rather than a specific technology, product, or feature.
+- web cam (×1): not an answer: A webcam is a general input device, which is excluded.
+- wheelchair (×1): not an answer: A wheelchair is a physical mobility aid rather than a computing assistive or accessibility technology.
+- xkeycaps (×1): not an answer: xkeycaps is a general X11 keymapping utility for xmodmap rather than an assistive technology.
+- xorg-xev (×1): not an answer: xev is an X11 event-debugging tool rather than an assistive or accessibility technology.

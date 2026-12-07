@@ -1,0 +1,78 @@
+# Missed-guess triage: complexity-class.md (2026-12-07)
+
+## complexity-class · Name a complexity class
+
+- #P-complete (×1): not an answer: #P-complete is a class of counting/function problems rather than decision problems.
+- Active Inclusion Diagram (×1): not an answer: A diagram tool on the Complexity Zoo wiki, not a complexity class.
+- Arthur–Merlin protocol (×1): not an answer: An interactive proof protocol; the corresponding complexity class is AM.
+- Co-NP-complete (×1): **to the Inbox** as coNP-complete (leak): The class of decision problems that are complete for coNP under polynomial-time reductions.
+- Co-RE-complete (×1): **to the Inbox** as coRE-complete (race): The class of decision problems that are complete for co-RE under many-one reductions.
+- Communication Complexity (×1): not an answer: A subfield and complexity measure in theoretical computer science, not a complexity class.
+- Complexity Class Relations (×1): not an answer: A reference page on the Complexity Zoo, not a complexity class.
+- Complexity Garden (×1): not an answer: A website/visualization of complexity classes, not a complexity class itself.
+- Complexity Zoo (×1): not an answer: The online encyclopedia of complexity classes, not a complexity class.
+- Complexity Zoo Contributor's Guide (×1): not an answer: A documentation page for the Complexity Zoo wiki.
+- Complexity Zoo for iPad (×1): not an answer: An application/wiki page, not a complexity class.
+- Complexity Zoology (×1): not an answer: A wiki page/essay on the Complexity Zoo, not a complexity class.
+- Complexity Zoology Introduction (×1): not an answer: An introductory wiki page on the Complexity Zoo, not a complexity class.
+- Conventions and Notation (×1): not an answer: A documentation section, not a complexity class.
+- Elementary recursive function (×1): not an answer: A class of computable functions rather than a class of decision problems.
+- Fully polynomial-time approximation scheme (×1): not an answer: A type of approximation algorithm for optimization problems, not a decision-problem class.
+- GI-complete (×1): **to the Inbox** as GI-complete (race): The class of decision problems equivalent to Graph Isomorphism under polynomial-time reductions.
+- Greg Kuperberg (×1): not an answer: A mathematician and computer scientist, not a complexity class.
+- Introductory Essay (×1): not an answer: A wiki article section, not a complexity class.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a complexity class.
+- List of complexity classes (×1): not an answer: A Wikipedia list article, not a complexity class.
+- List of computability and complexity topics (×1): not an answer: A Wikipedia list article, not a complexity class.
+- MA=NEXP if and only if NEXP in P/poly (×1): not an answer: A complexity-theoretic theorem/equivalence, not a complexity class.
+- Mediawiki Help page (×1): not an answer: A wiki help page, not a complexity class.
+- Merlin–Arthur protocol (×1): not an answer: An interactive proof protocol; the corresponding complexity class is MA.
+- NL-complete (×1): **to the Inbox** as NL-complete (leak): NL-complete is the standard complexity class of problems complete for NL under log-space reductions.
+- NP-complete (×1): **to the Inbox** as NP-complete (off-by-one): NP-complete is one of the most famous complexity classes in computer science.
+- NP-completeness (×1): not an answer: NP-completeness is a property or concept rather than a named complexity class.
+- NP-equivalent (×1): **to the Inbox** as NP-equivalent (race): NP-equivalent is a named class of problems Turing-equivalent to NP-complete problems.
+- NP-hardness (×1): not an answer: NP-hardness is a reducibility property rather than a complexity class.
+- NP-intermediate (×1): **to the Inbox** as NP-intermediate (leak): NP-intermediate (NPI) is the class of problems in NP that are neither in P nor NP-complete.
+- Optimization problems (×1): not an answer: Optimization problems are a general problem type, not a named complexity class.
+- P-complete (×1): **to the Inbox** as P-complete (npe): P-complete is the standard complexity class of problems complete for P under log-space or NC reductions.
+- PSPACE-complete (×1): **to the Inbox** as PSPACE-complete (npe): PSPACE-complete is the standard complexity class of problems complete for PSPACE.
+- PSPACE-hard (×1): not an answer: PSPACE-hard describes a lower-bound hardness property rather than a bounded complexity class.
+- Polynomial-time approximation scheme (×1): not an answer: A polynomial-time approximation scheme (PTAS) is a type of approximation algorithm for optimization problems, not a decision complexity class.
+- Probabilistic complexity classes (×1): not an answer: This is a plural category description rather than a specific named complexity class.
+- Pronunciation Guide (×1): not an answer: This is a webpage section title rather than a complexity class.
+- RE-complete (×1): **to the Inbox** as RE-complete (race): RE-complete is the class of problems complete for the recursively enumerable languages.
+- Random-access Turing machine (×1): not an answer: A random-access Turing machine is a model of computation, not a complexity class.
+- SLICEWISE PSPACE (×1): not an answer: This is not a standard named complexity class in the Complexity Zoo or core literature.
+- Static Inclusion Diagram (×1): not an answer: This is a diagram/page artifact rather than a complexity class.
+- Strongly-polynomial time (×1): not an answer: Strongly-polynomial time is an algorithmic running-time property rather than a named complexity class.
+- This list may not reflect recent changes (×1): not an answer: This is a Wikipedia notice string, not a complexity class.
+- active (×1): not an answer: This is a generic word, not a complexity class.
+- adding citations to reliable sources (×1): not an answer: This is a Wikipedia maintenance banner string, not a complexity class.
+- alternating Turing machines (×1): not an answer: Alternating Turing machines are a computational model, not a complexity class.
+- books (×1): not an answer: This is a generic noun, not a complexity class.
+- category (×1): not an answer: This is a generic noun, not a complexity class.
+- co-NP-complete (×1): already added to the Inbox earlier in this run: co-NP-complete is the standard complexity class of problems complete for co-NP.
+- co.RP^{PromiseUP} (×1): not an answer: Malformed scraping artifact with a 'co.' prefix rather than a standard named complexity class.
+- co.XOR-MIP*[2,1] (×1): not an answer: Malformed scraping artifact with a 'co.' prefix rather than a standard named complexity class.
+- cocap.1NAuxPDA^p (×1): not an answer: Malformed scraping artifact with a 'cocap.' prefix rather than a standard named complexity class.
+- cocap.AM[polylog] (×1): not an answer: Malformed scraping artifact with a 'cocap.' prefix rather than a standard named complexity class.
+- cocap.RP^{PromiseUP} (×1): not an answer: Malformed scraping artifact with a 'cocap.' prefix rather than a standard named complexity class.
+- cocap.XOR-MIP*[2,1] (×1): not an answer: Malformed scraping artifact with a 'cocap.' prefix rather than a standard named complexity class.
+- complements (×1): not an answer: A general term in complexity theory, not a named complexity class.
+- complexity classes P and NP (×1): not an answer: Refers to two separate classes (P and NP) rather than a single complexity class.
+- computational complexity theory (×1): not an answer: The name of the field of study, not a complexity class.
+- interactive proof system (×1): not an answer: A computational model/protocol rather than a complexity class (the class is IP).
+- list of computability and complexity topics (×1): not an answer: A reference list title, not a complexity class.
+- modified (×1): not an answer: Not a complexity class.
+- news (×1): not an answer: Not a complexity class.
+- newspapers (×1): not an answer: Not a complexity class.
+- oracle (×1): not an answer: A theoretical machine component, not a complexity class.
+- para- (×1): not an answer: A prefix used to form parameterized complexity classes, not a class itself.
+- probabilistic Turing machines (×1): not an answer: A model of computation, not a complexity class.
+- removed (×1): not an answer: Not a complexity class.
+- scholar (×1): not an answer: Not a complexity class.
+- signing up (×1): not an answer: Not a complexity class.
+- static (×1): not an answer: Not a complexity class.
+- this page (×1): not an answer: Not a complexity class.
+- traveling salesman problem (×1): not an answer: A specific computational problem, not a complexity class.
+- ♯P-complete (×1): already added to the Inbox earlier in this run: The class of counting problems complete for #P, written here with a musical sharp symbol.

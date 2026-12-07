@@ -410,3 +410,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (59): Kirby, Statamic, Contao, Mezzanine, ClassicPress, Directus, Payload, Storyblok, Prismic, Hygraph, Cockpit, KeystoneJS, Decap CMS, TinaCMS, ButterCMS, Contentstack, DatoCMS, Agility CMS, Typo, Habari, WriteFreely, Duda, Carrd, Framer, Tilda, Strikingly, Site123, Zyro, Saleor, Medusa, Sylius, Ecwid, Volusion, NodeBB, UBB.threads, Acquia, Hippo CMS, Jahia, Crafter CMS, Brightspot, SDL Tridion, Read the Docs, GitBook, Adobe Business Catalyst, Alfresco, Sling CMS, Bloomreach Experience Manager, CoreMedia Content Cloud, Exponent CMS, Midgard CMS, Netlify CMS, Nuxeo EP, OpenText TeamSite, OpenWGA, Oracle Content Management, Sellerdeck, Sitefinity, Zotonic, phpWebLog.
+- Folded into an existing answer as an alias (1): Episerver CMS -> Episerver.
+- Rejected to design/inbox-rejected/cms.md: 0.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:17 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Alfresco Community Edition, SharePoint, Blox CMS, LiveStreet CMS, ILCH CMS, Neos.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cms.md: 1.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).

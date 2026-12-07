@@ -360,3 +360,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 5 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (16): Event Tracing for Windows, ConPTY, Windows Filtering Platform, .NET Standard, DirectStorage, DirectXMath, DirectComposition, Classic ASP, SQL Server Native Client, DB-Library, ADOX, Storport, AVStream, Filter Manager, Virtual HID Framework, NetAdapterCx.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/microsoft-api.md: 0.
+- Left for you in the Inbox: 1 (0 unsure, 1 titles to name, 0 clash with a tiered name).

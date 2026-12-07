@@ -60,3 +60,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Generalized FAST TCP, XCP, VCP, MaxNet, HSTCP-LP, Limited Slow-Start, TCP ABE, HyStart++, TCP-FIT.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 3.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): Vegas+ [ 37 ] (Vegas+ is a real Vegas variant listed in a PMC survey table, but the answer string includes the citation marker '[ 37 ]', so it is not a clean name. Pass it without the marker as 'Vegas+'. Tier would be heisenbug-level.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): D-TCP, C2TCP.
+- Folded into an existing answer as an alias (1): BBRv1 -> BBR.
+- Rejected to design/inbox-rejected/tcp-congestion-control-algorithm.md: 17.
+- Left for you in the Inbox: 12 (11 unsure, 1 titles to name, 0 clash with a tiered name).

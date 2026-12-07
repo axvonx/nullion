@@ -1,0 +1,672 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## clustering-algorithm · Name a clustering algorithm
+- 1- & 2-tails · ×1
+- 1-way · ×1
+- 15.ai · ×1
+- 2-way · ×1
+- 2.1. Gaussian mixture models · ×1
+- 2.3.2.2. Mini Batch K-Means · ×1
+- 2.3.3. Affinity Propagation · ×1
+- 2.3.4. Mean Shift · ×1
+- 2.3.5. Spectral clustering · ×1
+- 2.3.5.2. Spectral Clustering Graphs · ×1
+- 2.3.6. Hierarchical clustering · ×1
+- 2.3.6.5. Bisecting K-Means · ×1
+- 2.3.8. HDBSCAN 2.3.8.1. Mutual Reachability Graph · ×1
+- 2.3.8.2. Hierarchical Clustering · ×1
+- AI Cold War · ×1
+- AI agent · ×1
+- AI bubble · ×1
+- AI data center · ×1
+- AI effect · ×1
+- AI in government · ×1
+- AI infrastructure · ×1
+- AI literacy · ×1
+- AI safety · ×1
+- AI takeover · ×1
+- AI warfare · ×1
+- AI winter · ×1
+- AIC · ×1
+- ARIMA model · ×1
+- ARMA model · ×1
+- AUC · ×1
+- About this course · ×1
+- Accelerated Hierarchical Density Based Clustering · ×1
+- Accelerated failure time · ×1
+- Action selection · ×1
+- Activation · ×1
+- Actuarial science · ×1
+- Adaptive clinical trial · ×1
+- Adaptive designs · ×1
+- Advanced courses · ×1
+- Advanced courses Home · ×1
+- Agglomerative clustering with different metrics · ×1
+- Algorithms · ×1
+- Alignment · ×1
+- An example of K-Means++ initialization · ×1
+- Analysis of variance · ×1
+- Anscombe transform · ×1
+- Anti-AI movement · ×1
+- Apache 2.0 License · ×1
+- Apple Inc · ×1
+- Applications · ×1
+- Arithmetic · ×1
+- Arms race · ×1
+- Artificial general intelligence · ×1
+- Artificial intelligence · ×1
+- Asymptotics · ×1
+- Audio–visual · ×1
+- Augmentation · ×1
+- Autocorrelation · ×1
+- Autoregressive conditional heteroskedasticity · ×1
+- Autoregressive model · ×1
+- Average absolute deviation · ×1
+- BIC · ×1
+- Bar chart · ×1
+- Batchnorm · ×1
+- Bayes factor · ×1
+- Bayes net · ×1
+- Bayesian estimator · ×1
+- Bayesian estimator Maximum posterior estimator · ×1
+- Bayesian inference · ×1
+- Bayesian probability · ×1
+- Bayesian probability prior · ×1
+- Bayesian regression · ×1
+- Big data · ×1
+- Binomial · ×1
+- Bioinformatics · ×1
+- Biostatistics · ×1
+- Blocking · ×1
+- Boltzmann machine · ×1
+- Bootstrap · ×1
+- Box plot · ×1
+- Box–Cox transformation · ×1
+- Breusch–Godfrey · ×1
+- Business · ×1
+- Canonical correlation · ×1
+- Cartography · ×1
+- Categorical · ×1
+- Categorical / multivariate / time-series / survival analysis · ×1
+- Category · ×1
+- Category Mathematics portal Commons WikiProject · ×1
+- Central limit theorem · ×1
+- Chemometrics · ×1
+- Chi-squared · ×1
+- Clinical trials · ×1
+- Clinical trials / studies · ×1
+- Cluster analysis · ×1
+- Cluster analysis algorithms · ×1
+- Clustering algorithms · ×1
+- Clustering review · ×1
+- Clustering workflow · ×1
+- Cochran–Mantel–Haenszel statistics · ×1
+- Coefficient of variation · ×1
+- Cognitive architectures · ×1
+- Cohen's kappa · ×1
+- Cohort study · ×1
+- Cointegration · ×1
+- Competition · ×1
+- Completeness · ×1
+- Computational Biology · ×1
+- Computer vision · ×1
+- Concepts · ×1
+- Confidence interval · ×1
+- Confounding variable · ×1
+- Contingency table · ×1
+- Continuous data · ×1
+- Contraharmonic · ×1
+- Control chart · ×1
+- Controlled experiments · ×1
+- Convolutional neural network · ×1
+- Correlation · ×1
+- Correlation Regression analysis · ×1
+- Correlogram · ×1
+- Count data · ×1
+- Credible interval · ×1
+- Crime analysis · ×1
+- Crime statistics · ×1
+- Cross validation · ×1
+- Cross-sectional study · ×1
+- Data collection · ×1
+- Data preparation · ×1
+- Data reduction · ×1
+- Data transformation · ×1
+- Datasets · ×1
+- Davies–Bouldin index · ×1
+- Decision Forests · ×1
+- Decisional · ×1
+- Decomposition · ×1
+- Degrees of freedom · ×1
+- Demo of DBSCAN clustering algorithm · ×1
+- Demo of HDBSCAN clustering algorithm · ×1
+- Demo of OPTICS clustering algorithm · ×1
+- Demo of affinity propagation clustering algorithm · ×1
+- Demography · ×1
+- Density-based clustering with DBSCAN · ×1
+- Dependence · ×1
+- Descriptive statistics · ×1
+- Detrending · ×1
+- Dice index · ×1
+- Dickey–Fuller · ×1
+- Differencing · ×1
+- Discriminant analysis · ×1
+- Dispersion · ×1
+- Dream Machine · ×1
+- Dunn index · ×1
+- Durbin–Watson · ×1
+- ECDF plot · ×1
+- EU AI Act · ×1
+- Earth Sciences · ×1
+- Echo state network · ×1
+- Econometrics · ×1
+- Economics · ×1
+- Educational data mining · ×1
+- Effect size · ×1
+- Efficiency · ×1
+- Elections · ×1
+- Elliptical distributions · ×1
+- Empirical distribution · ×1
+- Empirical distribution Density estimation · ×1
+- Engage Google AI Forum · ×1
+- Engineering statistics · ×1
+- Ensembles · ×1
+- Environmental impact · ×1
+- Environmental statistics · ×1
+- Epidemiology · ×1
+- Errors and residuals · ×1
+- Estimating equations · ×1
+- Estimating equations Maximum likelihood · ×1
+- Ethics of AI · ×1
+- Euclidean distance · ×1
+- Evaluating results · ×1
+- Explainable AI · ×1
+- Exponential families · ×1
+- Exponential family · ×1
+- Exponential smoothing · ×1
+- F-measure · ×1
+- Factorial experiment · ×1
+- Fan chart · ×1
+- Feature scaling · ×1
+- First hitting time · ×1
+- Fisher transformation · ×1
+- Forest plot · ×1
+- Foundational courses · ×1
+- Fourier analysis · ×1
+- Fowlkes–Mallows index · ×1
+- Frequency distribution · ×1
+- Frequency domain · ×1
+- Frequentist inference · ×1
+- G-measure · ×1
+- Gated recurrent unit · ×1
+- Gaussian distributions · ×1
+- Gaussian mixtures · ×1
+- General linear model · ×1
+- Generalized linear model · ×1
+- Generative adversarial network · ×1
+- Generative engine optimization · ×1
+- Geochemistry · ×1
+- Geographic information system · ×1
+- Geometric · ×1
+- Geostatistics · ×1
+- Goodness of fit · ×1
+- Google AI Studio · ×1
+- Google Antigravity · ×1
+- Google Cloud & NVIDIA · ×1
+- Google Cloud Platform · ×1
+- Google Developer Groups · ×1
+- Gradient descent · ×1
+- Granger causality · ×1
+- Graph neural network · ×1
+- Graphical model · ×1
+- Graphical models · ×1
+- Graphics · ×1
+- Grouped data · ×1
+- HCS clustering algorithm · ×1
+- Harmonic · ×1
+- Hazard function · ×1
+- Heronian · ×1
+- Hierarchical clustering with and without structure · ×1
+- Highway network · ×1
+- Hinneburg and Keim · ×1
+- Histogram · ×1
+- Hodges–Lehmann estimator · ×1
+- Homoscedasticity and Heteroscedasticity · ×1
+- Hopkins statistic · ×1
+- Human genetic clustering · ×1
+- Hyperparameter · ×1
+- IBM Watson · ×1
+- IBM Watsonx · ×1
+- Image segmentation · ×1
+- Implementations · ×1
+- In architecture · ×1
+- In education · ×1
+- In fiction · ×1
+- In healthcare · ×1
+- In healthcare psychosis · ×1
+- In marketing · ×1
+- In video games · ×1
+- In visual art · ×1
+- In-context learning · ×1
+- Independent Component Analysis · ×1
+- Index of dispersion · ×1
+- Informedness · ×1
+- Intelligent agent · ×1
+- Interaction · ×1
+- Interquartile range · ×1
+- Interval estimation · ×1
+- Isotonic · ×1
+- Jaccard index · ×1
+- Jackknife · ×1
+- Jarque–Bera · ×1
+- Johansen · ×1
+- Joseph Zubin · ×1
+- Jurimetrics · ×1
+- Kaplan–Meier estimator · ×1
+- Kendall's τ · ×1
+- Knowledge bases · ×1
+- Krishnapuram and Keller · ×1
+- Kurtosis · ×1
+- L p space · ×1
+- L-moments · ×1
+- LSTM · ×1
+- Language model · ×1
+- Learn how and when to remove this message · ×1
+- Least-squares spectral analysis · ×1
+- Lehmann–Scheffé theorem · ×1
+- Likelihood · ×1
+- Likelihood interval · ×1
+- Likelihood-ratio G -test · ×1
+- Lilliefors · ×1
+- Line chart · ×1
+- List of datasets for machine-learning research · ×1
+- List of datasets in computer vision and image processing · ×1
+- Location–scale family · ×1
+- Log transformation · ×1
+- Log-linear model · ×1
+- Log-rank test · ×1
+- Logistic · ×1
+- Long short-term memory · ×1
+- M-estimator · ×1
+- MANOVA · ×1
+- MRI · ×1
+- Machine Learning · ×1
+- Machine learning · ×1
+- Machine learning and data mining · ×1
+- Markedness · ×1
+- Market research · ×1
+- Markov chain Monte Carlo methods · ×1
+- Mathematical chemistry · ×1
+- Mathematics portal · ×1
+- Matthews Correlation · ×1
+- Maximum likelihood · ×1
+- Maximum posterior estimator · ×1
+- McNemar's test · ×1
+- Mean Arithmetic · ×1
+- Mean-unbiased minimum-variance · ×1
+- Median unbiased · ×1
+- Medical imaging · ×1
+- Medical statistics · ×1
+- Method of moments · ×1
+- Methods engineering · ×1
+- Military applications · ×1
+- Military applications AI warfare · ×1
+- Minimum distance · ×1
+- Min–max normalization · ×1
+- Missing data · ×1
+- Mixed effects models · ×1
+- Model selection · ×1
+- Model selection Cross validation · ×1
+- Model specification · ×1
+- Moments Kurtosis · ×1
+- Multi-agent · ×1
+- Multilayer perceptron · ×1
+- Multiple comparisons · ×1
+- Multivariate · ×1
+- Multivariate adaptive regression splines · ×1
+- Multivariate distributions · ×1
+- Multivariate distributions Elliptical distributions Normal · ×1
+- Music generation · ×1
+- Mutual information · ×1
+- National accounts · ×1
+- Nationalism · ×1
+- Natural experiment · ×1
+- Natural language processing · ×1
+- Nelson–Aalen estimator · ×1
+- Neural field · ×1
+- Neural network architectures · ×1
+- Neural networks · ×1
+- Neural radiance field · ×1
+- Non-standard predictors · ×1
+- Nonlinear regression · ×1
+- Nonparametric · ×1
+- Nonparametric anova 1-way · ×1
+- Normality · ×1
+- Normalization · ×1
+- Normalized mutual information · ×1
+- Observational studies · ×1
+- Official statistics · ×1
+- Open-source · ×1
+- Opinion poll · ×1
+- Opposition to AI data centers · ×1
+- Optimal decision · ×1
+- Optimal decision loss function · ×1
+- Optimal design · ×1
+- Order statistic · ×1
+- Ordered alternative · ×1
+- Ordinary least squares · ×1
+- Outline Index · ×1
+- PET scans · ×1
+- Parameter · ×1
+- Parameter location · ×1
+- Parametric · ×1
+- Parametric family · ×1
+- Parametric family Likelihood · ×1
+- Parametric tests · ×1
+- Part of a series on · ×1
+- Partial correlation · ×1
+- Partition of variance · ×1
+- Pearson product-moment · ×1
+- Pearson product-moment correlation · ×1
+- Percentile · ×1
+- Permutation test · ×1
+- Permutation test Randomization test · ×1
+- Petroleum Geology · ×1
+- Pew Research Center · ×1
+- Pie chart · ×1
+- Point estimation · ×1
+- Poisson regressions · ×1
+- Political · ×1
+- Population · ×1
+- Population statistics · ×1
+- Power Uniformly most powerful test · ×1
+- Power transform · ×1
+- Power transform Box–Cox transformation · ×1
+- Precautionary principle · ×1
+- Prediction interval · ×1
+- Principal components · ×1
+- Probabilistic design · ×1
+- Probability distribution · ×1
+- Process / quality control · ×1
+- Propaganda · ×1
+- Proportional hazards models · ×1
+- Psychometrics · ×1
+- Q-statistic · ×1
+- Questionnaire · ×1
+- Q–Q plot · ×1
+- R-CNN · ×1
+- Radar chart · ×1
+- Rand index · ×1
+- Random assignment · ×1
+- Randomization test · ×1
+- Randomized controlled trial · ×1
+- Randomized experiment · ×1
+- Rank correlation · ×1
+- Rank correlation Kendall's τ · ×1
+- Rank statistics · ×1
+- Rank sum · ×1
+- Reasoning systems · ×1
+- Recommender Systems · ×1
+- Recurrent neural network · ×1
+- Regression analysis · ×1
+- Regression validation · ×1
+- Regulation of AI · ×1
+- Regulation of AI US · ×1
+- Reliability · ×1
+- Replication · ×1
+- Resampling · ×1
+- Resampling Bootstrap · ×1
+- Residual neural network · ×1
+- Restricted · ×1
+- Riffusion · ×1
+- Robert Tryon · ×1
+- Robustness · ×1
+- Run chart · ×1
+- SGD · ×1
+- Sample median · ×1
+- Sample size determination · ×1
+- Sampling · ×1
+- Sampling Cluster · ×1
+- Sampling distribution · ×1
+- Sampling distribution Order statistic · ×1
+- Scaling and normalization · ×1
+- Scatter Plot Matrix · ×1
+- Scatter plot · ×1
+- Scientific control · ×1
+- Score/Lagrange multiplier · ×1
+- Seasonal adjustment · ×1
+- Self-play · ×1
+- Semiparametric · ×1
+- Sensitivity analysis · ×1
+- Sequence analysis · ×1
+- Sequence analysis in social sciences · ×1
+- Sign Sample median · ×1
+- Signed rank · ×1
+- Silhouette coefficient · ×1
+- Simple linear regression · ×1
+- Simultaneous equations models · ×1
+- Skewness · ×1
+- Slippy Map Optimization · ×1
+- Social Network · ×1
+- Social Sciences · ×1
+- Social and economic · ×1
+- Social statistics · ×1
+- Spatial statistics · ×1
+- Spearman's ρ · ×1
+- Specific tests · ×1
+- Spectral clustering for image segmentation · ×1
+- Spectral density estimation · ×1
+- Speech recognition · ×1
+- Speech synthesis · ×1
+- Standard deviation · ×1
+- Standard error · ×1
+- Standardization · ×1
+- Stationarity · ×1
+- Stationarity transformation · ×1
+- Statistic · ×1
+- Statistical data processing · ×1
+- Statistical distance · ×1
+- Statistical distance divergence · ×1
+- Statistical functional · ×1
+- Statistical functional Bootstrap · ×1
+- Statistical inference · ×1
+- Statistical model · ×1
+- Statistical model Model specification · ×1
+- Statistical power · ×1
+- Statistical theory · ×1
+- Statistics · ×1
+- Stem-and-leaf display · ×1
+- Stochastic approximation · ×1
+- Stratified · ×1
+- Structural break · ×1
+- Structural equation model · ×1
+- Structural equation model Factor analysis · ×1
+- Student's t -test · ×1
+- Study design · ×1
+- Subspace clustering · ×1
+- Sufficiency · ×1
+- Summary tables · ×1
+- Survey methodology · ×1
+- Survival · ×1
+- Survival function · ×1
+- System identification · ×1
+- Template:Least squares and regression analysis · ×1
+- Testing hypotheses · ×1
+- Text-to-image models · ×1
+- Text-to-video models · ×1
+- Time domain · ×1
+- Time-series · ×1
+- Time-series preprocessing · ×1
+- Tolerance interval · ×1
+- Transcriptomics · ×1
+- Transformations · ×1
+- Transformer · ×1
+- Transformer Vision transformer · ×1
+- Truncation · ×1
+- US · ×1
+- Unbiased estimators · ×1
+- Uniformly most powerful test · ×1
+- Unit vector normalization · ×1
+- Up-and-down designs · ×1
+- Van der Waerden test · ×1
+- Variance · ×1
+- Variance-stabilizing transformation · ×1
+- Variational autoencoder · ×1
+- Vector autoregression · ×1
+- Violin plot · ×1
+- Virtual politician · ×1
+- Vision transformer · ×1
+- Voronoi diagram · ×1
+- Wald Z -test · ×1
+- What is clustering? · ×1
+- Whittle likelihood · ×1
+- WikiProject · ×1
+- Winsorizing · ×1
+- Workplace impact · ×1
+- World models · ×1
+- Yeo–Johnson transformation · ×1
+- a series · ×1
+- adding citations to reliable sources · ×1
+- adjusted Rand index · ×1
+- algorithm · ×1
+- algorithmic bias · ×1
+- anomalies · ×1
+- another algorithm introduced this name · ×1
+- anova · ×1
+- apple · ×1
+- balance theory · ×1
+- belief propagation · ×1
+- bioinformatics · ×1
+- centroid · ×1
+- chemical compounds · ×1
+- chi-squared statistic · ×1
+- citation needed · ×1
+- climate · ×1
+- clustering algorithms for high-dimensional data · ×1
+- co-regulated genes · ×1
+- communities · ×1
+- computer graphics · ×1
+- computer science · ×1
+- computer vision · ×1
+- consumers · ×1
+- correlation · ×1
+- correlation and dependence · ×1
+- correlation clustering · ×1
+- credit risk · ×1
+- cycle · ×1
+- data analysis · ×1
+- data compression · ×1
+- data mining · ×1
+- data preprocessing · ×1
+- data set · ×1
+- dendrogram · ×1
+- deterministic · ×1
+- disparate impact · ×1
+- distance based · ×1
+- distance function · ×1
+- distances · ×1
+- distribution models · ×1
+- divergence · ×1
+- document clustering · ×1
+- eigenvalue decomposition · ×1
+- embedding · ×1
+- enzymes · ×1
+- evolutionary biology · ×1
+- exploratory data analysis · ×1
+- expression · ×1
+- facility location problem · ×1
+- false negatives · ×1
+- false positives · ×1
+- feature extraction · ×1
+- fraud detection · ×1
+- gene families · ×1
+- genes · ×1
+- genomic epidemiology · ×1
+- gold standard · ×1
+- graph · ×1
+- heterogeneous · ×1
+- high-dimensional data · ×1
+- histopathology · ×1
+- image analysis · ×1
+- improve this section · ×1
+- information theoretic · ×1
+- intrusion detection · ×1
+- k-means algorithm · ×1
+- kernel density estimation · ×1
+- knowledge discovery · ×1
+- lexical ambiguity · ×1
+- list of statistics algorithms · ×1
+- local optimum · ×1
+- location · ×1
+- loss function · ×1
+- machine learning · ×1
+- machine learning's · ×1
+- market research · ×1
+- market segments · ×1
+- medians · ×1
+- medical imaging · ×1
+- metabolic pathway · ×1
+- meteorologists · ×1
+- more citations · ×1
+- multi-objective optimization · ×1
+- multimodality · ×1
+- multivariate · ×1
+- multivariate normal distributions · ×1
+- mutual information · ×1
+- natural sciences · ×1
+- neural network · ×1
+- number of clusters · ×1
+- numerical taxonomy · ×1
+- object detection · ×1
+- outliers · ×1
+- partial · ×1
+- path · ×1
+- personality psychology · ×1
+- phylogenies · ×1
+- plant systematics · ×1
+- population genetics · ×1
+- portfolio · ×1
+- posterior · ×1
+- precision · ×1
+- precision medicine · ×1
+- predictive policing · ×1
+- prior · ×1
+- product positioning · ×1
+- proteins · ×1
+- proxy variables · ×1
+- psychosis · ×1
+- quality control · ×1
+- ranking algorithm · ×1
+- recall · ×1
+- removed · ×1
+- risk management · ×1
+- satellite imaging · ×1
+- scale · ×1
+- search engines · ×1
+- shape · ×1
+- sign · ×1
+- signed graph · ×1
+- similarity · ×1
+- situational awareness · ×1
+- social networks · ×1
+- statistical · ×1
+- statistical distributions · ×1
+- statistical physics · ×1
+- studies · ×1
+- subspace clustering · ×1
+- surveys · ×1
+- survival analysis · ×1
+- systemic biases · ×1
+- time-series · ×1
+- timeline · ×1
+- tissue · ×1
+- topological indices · ×1
+- true negatives · ×1
+- true positives · ×1
+- unsupervised · ×1
+- variation of information · ×1
+- vector space · ×1
+- verification needed · ×1
+- weather · ×1
+- weather regimes · ×1
+- word embeddings · ×1

@@ -1,0 +1,42 @@
+# Rejected from the timekeeping-bug Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- BC dates in Primary Sources tool (suggested: race) — Wikidata/Phabricator ticket title, not a named timekeeping bug.
+- Date 0s for the decade is shown as 0 CE instead of 0s CE (suggested: race) — Phabricator ticket title about date display, not a named bug.
+- Documentation of year 0 and negative years (suggested: race) — Documentation ticket, not a bug.
+- Esc3300 (suggested: heisenbug) — Phabricator username.
+- Hjfocs (suggested: heisenbug) — Phabricator username.
+- In Wikibase 31 07 2009 can be parsed but 31/07/2009 can not (suggested: heisenbug) — Single Wikibase parsing ticket, not a named bug.
+- Incorrect default month and day for WbTime (suggested: heisenbug) — Single ticket title, not a named bug.
+- Julian calendar leap year error (suggested: race) — Historical calendar error, not a software bug.
+- Localization of dates BCE on repo depends on precision (suggested: heisenbug) — Ticket title about localization, not a named bug.
+- T104749 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T104750 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T106922 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T123888 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T131593 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T131625 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T142852 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T145898 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T148280 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T206973 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T225912 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T289939 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T310981 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T351060 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T364553 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T367637 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T368197 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T425766 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T59704 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- T95532 (suggested: heisenbug) — Bare Phabricator ticket ID.
+- UI broken for Julian calendar model dates (suggested: heisenbug) — Ticket title about UI, not a named bug.
+- WbTime comparison is incorrect (suggested: heisenbug) — Ticket title, not a named bug.
+- Wikidata does not accept dates with the year first (suggested: heisenbug) — Ticket title about input parsing, not a named bug.
+- era names (suggested: heisenbug) — Generic calendar topic, not a named bug.
+- eranroz (suggested: heisenbug) — A Wikimedia username, not a timekeeping bug.
+- freeze (suggested: heisenbug) — Generic symptom word, not a named time bug.
+- hoo (suggested: heisenbug) — A Wikimedia username fragment, not a timekeeping bug.

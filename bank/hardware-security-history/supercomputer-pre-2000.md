@@ -10,20 +10,27 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - ILLIAC IV | ILLIAC 4 | Illiac Four
 
 ## Null pointer exception
-- Cray Y-MP (auto)
+- Cray Y-MP | Cray Y-MP/832 | Y-MP/832 | Cray Y-MP C916/1024 | Y-MP C916/161024, | Cray Y-MP C916/256 | Y-MP C916/16256, | Cray Y-MP C916/512 | Y-MP C916/16512, (auto)
 - CDC 7600 | Control Data 7600 (auto)
-- IBM SP2 | SP2 (auto)
+- IBM SP2 | SP2 | IBM SP2/160 | SP2/160, | IBM SP2/256 | SP2/256, | IBM SP2/400 | SP2/400, | IBM SP2/512 | SP2/512, | IBM SP2/55 | SP2/55, (auto)
 - Intel ASCI Red | ASCI Option Red | ASCI Red (auto)
 - CDC 6600 | Control Data 6600 (auto)
-- Connection Machine | CM-2 | CM-5 | Connection Machine CM-2 (auto)
-- Cray X-MP (auto)
+- Connection Machine | CM-2 | CM-5 | Connection Machine CM-2 | CM-5/1024 (auto)
+- Cray X-MP | Cray X-MP/4 | X-MP/4 (auto)
 - Cray C90 (auto)
-- Cray T3D | T3D | Cray T3D MPP (auto)
+- Cray T3D | T3D | Cray T3D MPP | T3D MC1024-8, | T3D MC128-8, | T3D MC256-8, | T3D MC320-8, | T3D MC512-8, | T3D MCA128-2, | T3D MCA128-8, | T3D SC192-8/464, | T3D SC256-8/264, | T3D SC256-8/364, | T3D SC256-8/464, (auto)
 - Cray T3E | T3E | Cray T3E-900 (auto)
 - Cray-2 (auto)
 - Cray J90 (auto)
 - Cray T90 (auto)
 - Cray SV1 (auto)
+
+## Memory leak
+- Connection Machine CM-5 | CM-5/1056, (auto)
+
+## Race condition
+- Atlas (auto)
+- Connection Machine CM-200 | CM-200/64k, (auto)
 
 ## Heisenbug
 - Tera MTA | Cray MTA (auto)
@@ -58,7 +65,7 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - Parsytec GC (auto)
 - NEC Cenju-3 | Cenju-3 (auto)
 - FPS T Series | Floating Point Systems T Series (auto)
-- Intel Paragon | Paragon XPS | Intel XP/S (auto)
+- Intel Paragon | Paragon XPS | Intel XP/S | Paragon XP/S 140 | Intel Paragon XP/S-MP 14 | XP/S-MP 14, | Intel Paragon XP/S-MP 150 | XP/S-MP 150, | Intel Paragon XP/S-MP 41 | XP/S-MP 41, | Intel Paragon XP/S 140 | XP/S140, | Intel Paragon XP/S 25 | XP/S25, | Intel Paragon XP/S 30 | XP/S30, | Intel Paragon XP/S 35 | XP/S35, (auto)
 - Numerical Wind Tunnel | Fujitsu Numerical Wind Tunnel | NWT (auto)
 - MasPar MP-1 | MP-1 | MasPar (auto)
 - Hitachi SR2201 | SR2201 (auto)
@@ -82,9 +89,9 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - NEC SX-6 (auto)
 - IBM System/360 Model 91 | 360/91 (auto)
 - Hitachi SR8000 (auto)
-- Hitachi S-3800 (auto)
-- Fujitsu VPP500 (auto)
-- NEC SX-3 (auto)
+- Hitachi S-3800 | Hitachi S-3800/380 | S-3800/380, | Hitachi S-3800/480 | S-3800/480, (auto)
+- Fujitsu VPP500 | Fujitsu VPP500/10 | VPP500/10, | Fujitsu VPP500/16 | VPP500/16, | Fujitsu VPP500/28 | VPP500/28, | Fujitsu VPP500/30 | VPP500/30, | Fujitsu VPP500/42 | VPP500/42, | Fujitsu VPP500/7 | VPP500/7, | Fujitsu VPP500/80 | VPP500/80, (auto)
+- NEC SX-3 | NEC SX-3/44 | SX-3/44 (auto)
 - Elbrus-1 (auto)
 - Elbrus-2 (auto)
 - Intel Touchstone Delta | Touchstone Delta (auto)
@@ -96,6 +103,23 @@ id: supercomputer-pre-2000 · domain: hardware-security-history · status: appro
 - KSR1 | Kendall Square Research KSR1 (auto)
 - IBM 7030 Stretch (auto)
 - Loki (auto)
+- CP-PACS (auto)
+- Cray EL90 (auto)
+- Supertek S-1 | Supertek (auto)
+- Fujitsu VP2600/10 | VP2600/10 (auto)
 
 ## Bit Flip
 - Heterogeneous Element Processor | HEP
+
+## Inbox
+- AN/FSQ-7 (suggested: leak)
+- SGI Challenge | Challenge (suggested: race)
+- Cray CS6400 (suggested: race)
+- Cray S-MP (suggested: heisenbug)
+- ENIAC (suggested: npe)
+- ERA 1103 (suggested: race)
+- Origin 2000 (suggested: leak)
+- SGI Origin 2000 (suggested: leak)
+- 1600SW (suggested: heisenbug)
+- Colossus (suggested: leak)
+- LineShine (suggested: heisenbug)

@@ -190,3 +190,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/acpi-table.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): WDRT, BDAT, CCEL, DBGP, DRTM, ETDT, MCHI, NBFT, PRMT, SBST, SDEI, STAO, TCPA, WDDT.
+- Folded into an existing answer as an alias (1): Embedded Controller Boot Resources Table -> ECDT.
+- Rejected to design/inbox-rejected/acpi-table.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Smart Battery Table, ACPI RAS Feature Table, Platform Memory Topology Table, CC Event Log Table, SVKL.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/acpi-table.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:48 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): S3PT (Evidence is only the spec's 'S3PT Pointer' line. That is a record in the FPDT, and the line does not show S3PT is a separate table. From memory S3PT (S3 Performance Table) does have its own signature in the spec, so it is probably a real table, but I am not sure enough to accept it. If accepted, 'leak' would be too common a tier, since it is obscure and sits in the same tier as SLIT or BGRT; heisenbug fits better.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/acpi-table.md: 4.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

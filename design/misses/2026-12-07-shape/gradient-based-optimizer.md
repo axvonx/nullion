@@ -1,0 +1,2473 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## gradient-based-optimizer · Name a gradient-based optimizer
+- API More · ×1
+- About PyTorch Edge · ×1
+- AccumulatorTakeGradient · ×1
+- ActivityRegularization · ×1
+- AdadeltaOptimizer · ×1
+- AdagradDAOptimizer · ×1
+- AdagradOptimizer · ×1
+- AdagradParameters · ×1
+- AddSparseToTensorsMap · ×1
+- AdditiveAttention · ×1
+- AdjustContrastv2 · ×1
+- AdjustSaturation · ×1
+- Adversarial training · ×1
+- AdviceProto.Checker · ×1
+- AggregationMethod · ×1
+- All Symbols · ×1
+- All libraries · ×1
+- All libraries Create advanced models and extend TensorFlow · ×1
+- AllCandidateSampler · ×1
+- AlreadyExistsError · ×1
+- AnonymousHashTable · ×1
+- AnonymousIterator · ×1
+- AnonymousIteratorV2 · ×1
+- AnonymousIteratorV3 · ×1
+- AnonymousMemoryCache · ×1
+- AnonymousSeedGenerator · ×1
+- Apache 2.0 License · ×1
+- Apply Updates · ×1
+- ApplyCenteredRMSProp · ×1
+- ApplyGradientDescent · ×1
+- ApplyProximalAdagrad · ×1
+- ApproximateEqual · ×1
+- ArgumentSerializer · ×1
+- AssertNextDataset · ×1
+- AssertPrevDataset · ×1
+- AssignAddVariableOp · ×1
+- AssignSubVariableOp · ×1
+- AssignVariableOp · ×1
+- Assignment problem · ×1
+- AttrValue.ListValue · ×1
+- AudioSpectrogram · ×1
+- AutoShardDataset · ×1
+- Autograd mechanics · ×1
+- AutotuneAlgorithm · ×1
+- AveragePooling1D · ×1
+- AveragePooling2D · ×1
+- AveragePooling3D · ×1
+- BackupAndRestore · ×1
+- BandedTriangularSolve · ×1
+- BarrierIncompleteSize · ×1
+- BarrierInsertMany · ×1
+- BarrierReadySize · ×1
+- Base class · ×1
+- Base class Optimizer · ×1
+- BaselineClassifier · ×1
+- BaselineEstimator · ×1
+- BaselineRegressor · ×1
+- BatchCholeskyGrad · ×1
+- BatchMatrixBandPart · ×1
+- BatchMatrixDeterminant · ×1
+- BatchMatrixDiagPart · ×1
+- BatchMatrixInverse · ×1
+- BatchMatrixSetDiag · ×1
+- BatchMatrixSolve · ×1
+- BatchMatrixSolveLs · ×1
+- BatchNormalization · ×1
+- BatchSelfAdjointEig · ×1
+- BatchSelfAdjointEigV2 · ×1
+- BatchableExtensionType · ×1
+- Become a Member · ×1
+- BinaryCrossentropy · ×1
+- BinaryFocalCrossentropy · ×1
+- Blog & News · ×1
+- Blog Stay up to date with all things TensorFlow · ×1
+- Blogs & News · ×1
+- BoostedTreesBucketize · ×1
+- BoostedTreesCenterBias · ×1
+- BoostedTreesPredict · ×1
+- Brand Guidelines · ×1
+- Brand guidelines · ×1
+- BroadcastGradientArgs · ×1
+- Broadcasting semantics · ×1
+- CPU threading and TorchScript inference · ×1
+- CSRSparseMatrixToDense · ×1
+- CTCBeamSearchDecoder · ×1
+- CTCGreedyDecoder · ×1
+- CUDA Automatic Mixed Precision examples · ×1
+- CUDA semantics · ×1
+- CantOpenFlagFileError · ×1
+- Case studies · ×1
+- CategoricalAccuracy · ×1
+- CategoricalCrossentropy · ×1
+- CategoricalHinge · ×1
+- CategoryEncoding · ×1
+- CentralStorageStrategy · ×1
+- CheckpointManager · ×1
+- CheckpointOptions · ×1
+- CheckpointSaverHook · ×1
+- CheckpointSaverListener · ×1
+- ChiefSessionCreator · ×1
+- ChooseFastestDataset · ×1
+- Cite TensorFlow · ×1
+- ClassificationOutput · ×1
+- CloseSummaryWriter · ×1
+- ClusterCoordinator · ×1
+- ClusterDeviceFilters · ×1
+- CollectiveAllToAllV3 · ×1
+- CollectiveAssignGroupV2 · ×1
+- CollectiveBcastRecv · ×1
+- CollectiveBcastRecvV2 · ×1
+- CollectiveBcastSend · ×1
+- CollectiveBcastSendV2 · ×1
+- CollectiveGather · ×1
+- CollectiveGatherV2 · ×1
+- CollectivePermute · ×1
+- CollectiveReduce · ×1
+- CollectiveReduceV2 · ×1
+- CollectiveReduceV3 · ×1
+- Combining Optimizers · ×1
+- CommunicationOptions · ×1
+- Community Blog · ×1
+- Community Blog Stories from the PyTorch ecosystem · ×1
+- Community More · ×1
+- Community Stories · ×1
+- Complex Numbers · ×1
+- ComputeAccidentalHits · ×1
+- ComputeBatchSize · ×1
+- ConcatenateDataset · ×1
+- ConcreteFunction · ×1
+- ConditionalAccumulator · ×1
+- ConfigureDistributedTPU · ×1
+- ConfigureTPUEmbedding · ×1
+- ConjugateTranspose · ×1
+- Constructing averaged models · ×1
+- Constructing it · ×1
+- ConsumeMutexLock · ×1
+- Contrib Examples · ×1
+- Contribute Guide for contributing to code and documentation · ×1
+- Contributor Awards · ×1
+- Conv2DBackpropFilter · ×1
+- Conv2DBackpropInput · ×1
+- Conv3DBackpropFilter · ×1
+- Conv3DBackpropFilterV2 · ×1
+- Conv3DBackpropInput · ×1
+- Conv3DBackpropInputV2 · ×1
+- ConversionParams · ×1
+- Cookies Policy · ×1
+- CosineDecayRestarts · ×1
+- CosineSimilarity · ×1
+- CreateSummaryDbWriter · ×1
+- CreateSummaryFileWriter · ×1
+- Creative Commons Attribution 4.0 License · ×1
+- CropAndResizeGradBoxes · ×1
+- CropAndResizeGradImage · ×1
+- CrossShardOptimizer · ×1
+- CrossTrainerCache · ×1
+- CsvListSerializer · ×1
+- CudnnRNNBackprop · ×1
+- CudnnRNNBackpropV2 · ×1
+- CudnnRNNBackpropV3 · ×1
+- CudnnRNNParamsSize · ×1
+- CumulativeLogsumexp · ×1
+- Custom averaging strategies · ×1
+- DDP Communication Hooks · ×1
+- DEFINE_enum_class · ×1
+- DEFINE_multi_enum · ×1
+- DEFINE_multi_enum_class · ×1
+- DEFINE_multi_float · ×1
+- DEFINE_multi_integer · ×1
+- DEFINE_multi_string · ×1
+- DEFINE_spaceseplist · ×1
+- DTensorCheckpoint · ×1
+- Dark · ×1
+- DataFormatDimMap · ×1
+- DataFormatVecPermute · ×1
+- DataServiceDataset · ×1
+- DataServiceDatasetV2 · ×1
+- DataServiceDatasetV3 · ×1
+- DataServiceDatasetV4 · ×1
+- DatasetCardinality · ×1
+- DatasetFromGraph · ×1
+- DatasetInitializer · ×1
+- DatasetToGraphV2 · ×1
+- DatasetToSingleElement · ×1
+- DatasetToTFRecord · ×1
+- DeadlineExceededError · ×1
+- DebugGradientIdentity · ×1
+- DebugNumericSummary · ×1
+- DebugNumericSummaryV2 · ×1
+- DecodeAndCropJpeg · ×1
+- DecodeCompressed · ×1
+- DecodeJSONExample · ×1
+- DeleteMemoryCache · ×1
+- DeleteRecursively · ×1
+- DeleteSeedGenerator · ×1
+- DeleteSessionTensor · ×1
+- DenseCountSparseOutput · ×1
+- DenseToCSRSparseMatrix · ×1
+- DepthwiseConv2dNative · ×1
+- DeserializeIterator · ×1
+- DeserializeManySparse · ×1
+- DeserializeSparse · ×1
+- DestroyResourceOp · ×1
+- Developer Resources · ×1
+- DeviceAssignment · ×1
+- Dilation2DBackpropInput · ×1
+- DirectoryIterator · ×1
+- DirichletMultinomial · ×1
+- DisableCopyOnRead · ×1
+- DispatcherConfig · ×1
+- DistributeOptions · ×1
+- Distributed Data Parallel · ×1
+- Distributed RPC Framework · ×1
+- DistributedDataset · ×1
+- DistributedIterator · ×1
+- DistributedValues · ×1
+- Docs > · ×1
+- DrawBoundingBoxes · ×1
+- DrawBoundingBoxesV2 · ×1
+- DummyIterationCounter · ×1
+- DummyMemoryCache · ×1
+- DummySeedGenerator · ×1
+- DuplicateFlagError · ×1
+- DynamicLossScale · ×1
+- DynamicPartition · ×1
+- DynamicRaggedShape · ×1
+- DynamicRaggedShape.Spec · ×1
+- Ecosystem More · ×1
+- EfficientNetV2B0 · ×1
+- EfficientNetV2B1 · ×1
+- EfficientNetV2B2 · ×1
+- EfficientNetV2B3 · ×1
+- EmbeddingConfigSpec · ×1
+- EnumClassListSerializer · ×1
+- EnumClassSerializer · ×1
+- Events Find events · ×1
+- Examples · ×1
+- ExperimentalCSVDataset · ×1
+- ExperimentalLMDBDataset · ×1
+- ExperimentalMapDataset · ×1
+- ExperimentalScanDataset · ×1
+- ExperimentalSqlDataset · ×1
+- ExponentialDecay · ×1
+- Extending PyTorch · ×1
+- Extending torch.func with autograd.Function · ×1
+- ExternalStatePolicy · ×1
+- ExtractGlimpseV2 · ×1
+- ExtractImagePatches · ×1
+- ExtractJpegShape · ×1
+- ExtractVolumePatches · ×1
+- FSDP Notes · ×1
+- FailedPreconditionError · ×1
+- FakeQuantWithMinMaxArgs · ×1
+- FakeQuantWithMinMaxVars · ×1
+- Features for large-scale deployments · ×1
+- Features.FeatureEntry · ×1
+- FixedLenSequenceFeature · ×1
+- FixedLengthRecordReader · ×1
+- FixedShardsPartitioner · ×1
+- FlushSummaryWriter · ×1
+- Forum Discussion platform for the TensorFlow community · ×1
+- ForwardAccumulator · ×1
+- FractionalAvgPool · ×1
+- FractionalAvgPoolGrad · ×1
+- FractionalMaxPool · ×1
+- FractionalMaxPoolGrad · ×1
+- Frequently Asked Questions · ×1
+- FusedBatchNormGrad · ×1
+- FusedBatchNormGradV2 · ×1
+- FusedBatchNormGradV3 · ×1
+- FusedBatchNormV2 · ×1
+- FusedBatchNormV3 · ×1
+- FusedResizeAndPadConv2D · ×1
+- GCEClusterResolver · ×1
+- GPUOptions.Experimental · ×1
+- GRUBlockCellGrad · ×1
+- GenerateVocabRemapping · ×1
+- Generating a Snapshot · ×1
+- GeneratorDataset · ×1
+- GeneratorEnqueuer · ×1
+- Get Started · ×1
+- GetElementAtIndex · ×1
+- GetSessionHandle · ×1
+- GetSessionHandleV2 · ×1
+- GetSessionTensor · ×1
+- Github Issues · ×1
+- GlobalAveragePooling1D · ×1
+- GlobalAveragePooling2D · ×1
+- GlobalAveragePooling3D · ×1
+- GlobalStepWaiterHook · ×1
+- Google Developers Site Policies · ×1
+- Governing Board · ×1
+- Gradcheck mechanics · ×1
+- Gradient Accumulation · ×1
+- GroupByReducerDataset · ×1
+- GroupByWindowDataset · ×1
+- GroupNormalization · ×1
+- Groups User groups · ×1
+- Guide Learn framework concepts and components · ×1
+- HistogramFixedWidth · ×1
+- HistogramSummary · ×1
+- How to adjust learning rate · ×1
+- How to use an optimizer · ×1
+- IdentityReaderV2 · ×1
+- IgnoreErrorsDataset · ×1
+- IllegalFlagValueError · ×1
+- ImageDataGenerator · ×1
+- InMemoryEvaluatorHook · ×1
+- InceptionResNetV2 · ×1
+- IndexedSlicesSpec · ×1
+- InfeedDequeueTuple · ×1
+- InfeedEnqueueTuple · ×1
+- InitializeTableV2 · ×1
+- InputPipelineConfig · ×1
+- InputReplicationMode · ×1
+- InteractiveSession · ×1
+- InterleaveDataset · ×1
+- Introduction New to TensorFlow? · ×1
+- Introduction to PyTorch · ×1
+- InvalidArgumentError · ×1
+- InverseTimeDecay · ×1
+- InvertPermutation · ×1
+- IsVariableInitialized · ×1
+- IsotonicRegression · ×1
+- Issue tracker · ×1
+- IteratorGetDevice · ×1
+- IteratorGetNextSync · ×1
+- IteratorToStringHandle · ×1
+- JobDef.TasksEntry · ×1
+- LIBRARIES · ×1
+- LSTMBlockCellGrad · ×1
+- LatencyStatsDataset · ×1
+- LayerNormalization · ×1
+- Learn ML · ×1
+- Learn More · ×1
+- Learn the Basics · ×1
+- LearningRateSchedule · ×1
+- LearningRateScheduler · ×1
+- Light · ×1
+- LinearClassifier · ×1
+- LinearOperatorAdjoint · ×1
+- LinearOperatorBlockDiag · ×1
+- LinearOperatorCirculant · ×1
+- LinearOperatorDiag · ×1
+- LinearOperatorIdentity · ×1
+- LinearOperatorInversion · ×1
+- LinearOperatorKronecker · ×1
+- LinearOperatorToeplitz · ×1
+- LinearOperatorTridiag · ×1
+- LinearOperatorZeros · ×1
+- LoadAndRemapMatrix · ×1
+- LocallyConnected1D · ×1
+- LocallyConnected2D · ×1
+- LogMatrixDeterminant · ×1
+- LoggingTensorHook · ×1
+- LogisticRegressionHead · ×1
+- LookupTableExport · ×1
+- LookupTableExportV2 · ×1
+- LookupTableFindV2 · ×1
+- LookupTableImport · ×1
+- LookupTableImportV2 · ×1
+- LookupTableInsert · ×1
+- LookupTableInsertV2 · ×1
+- LookupTableRemoveV2 · ×1
+- LookupTableSizeV2 · ×1
+- LossScaleOptimizer · ×1
+- Losses · ×1
+- MLP MNIST · ×1
+- MPS backend · ×1
+- Manage cookies · ×1
+- MapAndBatchDataset · ×1
+- MapIncompleteSize · ×1
+- MatchingFilesDataset · ×1
+- MatrixDeterminant · ×1
+- MatrixDiagPartV2 · ×1
+- MatrixDiagPartV3 · ×1
+- MatrixExponential · ×1
+- MatrixSquareRoot · ×1
+- MatrixTriangularSolve · ×1
+- MaxPool3DGradGrad · ×1
+- MaxPoolGradGradV2 · ×1
+- MaxPoolGradWithArgmax · ×1
+- MaxPoolWithArgmax · ×1
+- MaxSizePartitioner · ×1
+- MeanAbsoluteError · ×1
+- MeanMetricWrapper · ×1
+- MeanRelativeError · ×1
+- MeanSquaredError · ×1
+- MergeV2Checkpoints · ×1
+- Meta device · ×1
+- Meta-Learning · ×1
+- MethodNameUpdater · ×1
+- Microbatching · ×1
+- MinSizePartitioner · ×1
+- MirroredStrategy · ×1
+- MobileNetV3Large · ×1
+- MobileNetV3Small · ×1
+- Models & datasets · ×1
+- MomentumOptimizer · ×1
+- MonitoredSession · ×1
+- MultiDeviceIterator · ×1
+- MultiDeviceIteratorInit · ×1
+- MultiEnumClassFlag · ×1
+- MultiGraphNodeProto · ×1
+- MultiHeadAttention · ×1
+- Multiprocessing best practices · ×1
+- MutableDenseHashTable · ×1
+- MutableDenseHashTableV2 · ×1
+- MutableHashTable · ×1
+- MutableHashTableV2 · ×1
+- NameAttrList.AttrEntry · ×1
+- Named Tensors · ×1
+- Named Tensors operator coverage · ×1
+- NewCheckpointReader · ×1
+- NodeDef.AttrEntry · ×1
+- NonDeterministicInts · ×1
+- NonMaxSuppression · ×1
+- NonMaxSuppressionV2 · ×1
+- NonMaxSuppressionV3 · ×1
+- NonMaxSuppressionV4 · ×1
+- NonMaxSuppressionV5 · ×1
+- NonSerializableDataset · ×1
+- Numerical accuracy · ×1
+- NumpyArrayIterator · ×1
+- OneDeviceStrategy · ×1
+- OptimizationOptions · ×1
+- OptimizeDatasetV2 · ×1
+- Optimizer Schedules · ×1
+- Optimizer Wrappers · ×1
+- Optimizer.add_param_group · ×1
+- Optimizer.load_state_dict · ×1
+- Optimizer.state_dict · ×1
+- Optimizer.zero_grad · ×1
+- OptimizerOptions · ×1
+- Optimizers · ×1
+- OptionalFromValue · ×1
+- OptionalGetValue · ×1
+- OptionalHasValue · ×1
+- OrderedMapUnstage · ×1
+- OrderedMapUnstageNoKey · ×1
+- OrthogonalRegularizer · ×1
+- OutfeedDequeueTuple · ×1
+- OutfeedDequeueTupleV2 · ×1
+- OutfeedDequeueV2 · ×1
+- OutfeedEnqueueTuple · ×1
+- PaddedBatchDataset · ×1
+- PaddedBatchDatasetV2 · ×1
+- PaddingFIFOQueue · ×1
+- PaddingFIFOQueueV2 · ×1
+- ParallelBatchDataset · ×1
+- ParallelDynamicStitch · ×1
+- ParallelFilterDataset · ×1
+- ParallelMapDataset · ×1
+- ParallelMapDatasetV2 · ×1
+- ParameterServerStrategy · ×1
+- ParseExampleDataset · ×1
+- ParseExampleDatasetV2 · ×1
+- ParseSequenceExample · ×1
+- ParseSequenceExampleV2 · ×1
+- ParseSingleExample · ×1
+- Per-parameter options · ×1
+- PermissionDeniedError · ×1
+- Perturbations · ×1
+- Perturbed optimizers · ×1
+- PiecewiseConstantDecay · ×1
+- Pipeline Parallelism · ×1
+- PlaceholderWithDefault · ×1
+- PoissonRegressionHead · ×1
+- Polyak averaging · ×1
+- PrecisionAtRecall · ×1
+- PrelinearizeTuple · ×1
+- PreprocessingLayer · ×1
+- ProfileOptionBuilder · ×1
+- Projections · ×1
+- Putting it all together · ×1
+- PyTorch Blog · ×1
+- PyTorch Contribution Guide · ×1
+- PyTorch Design Philosophy · ×1
+- PyTorch Domains · ×1
+- PyTorch Foundation · ×1
+- PyTorch Foundation Learn more about the PyTorch Foundation · ×1
+- PyTorch Governance | Build + CI · ×1
+- PyTorch Governance | Maintainers · ×1
+- PyTorch Governance | Mechanics · ×1
+- PyTorch Podcasts · ×1
+- PyTorch Recipes · ×1
+- PyTorch on XLA Devices · ×1
+- Python v2.11.1 · ×1
+- QuantizationConfig · ×1
+- QuantizationDebugger · ×1
+- QuantizeAndDequantize · ×1
+- QuantizeAndDequantizeV2 · ×1
+- QuantizeAndDequantizeV3 · ×1
+- QuantizeAndDequantizeV4 · ×1
+- QuantizedAvgPool · ×1
+- QuantizedBiasAdd · ×1
+- QuantizedConv2DAndRelu · ×1
+- QuantizedConv2DWithBias · ×1
+- QuantizedInstanceNorm · ×1
+- QuantizedMatMulWithBias · ×1
+- QuantizedMaxPool · ×1
+- QuantizedReshape · ×1
+- QuantizedResizeBilinear · ×1
+- QueueDequeueMany · ×1
+- QueueDequeueManyV2 · ×1
+- QueueDequeueUpTo · ×1
+- QueueDequeueUpToV2 · ×1
+- QueueEnqueueMany · ×1
+- QueueEnqueueManyV2 · ×1
+- RESOURCES · ×1
+- RMSPropOptimizer · ×1
+- RNNCellDeviceWrapper · ×1
+- RNNCellDropoutWrapper · ×1
+- RNNCellResidualWrapper · ×1
+- RadialConstraint · ×1
+- RaggedCountSparseOutput · ×1
+- RaggedFeature.RowLimits · ×1
+- RaggedFeature.RowSplits · ×1
+- RaggedFeature.RowStarts · ×1
+- RaggedTensorFromVariant · ×1
+- RaggedTensorSpec · ×1
+- RaggedTensorStructure · ×1
+- RaggedTensorToSparse · ×1
+- RaggedTensorToTensor · ×1
+- RaggedTensorToVariant · ×1
+- RaggedTensorValue · ×1
+- RandomBrightness · ×1
+- RandomFourierFeatures · ×1
+- RandomIndexShuffle · ×1
+- RandomShuffleQueue · ×1
+- RandomShuffleQueueV2 · ×1
+- RandomStandardNormal · ×1
+- RandomTranslation · ×1
+- RandomUniformInt · ×1
+- Read the Docs · ×1
+- ReadVariableXlaSplitND · ×1
+- ReaderReadUpToV2 · ×1
+- ReaderRestoreState · ×1
+- ReaderRestoreStateV2 · ×1
+- ReaderSerializeState · ×1
+- ReaderSerializeStateV2 · ×1
+- RebatchDatasetV2 · ×1
+- RecallAtPrecision · ×1
+- Recommendation systems · ×1
+- ReduceLROnPlateau · ×1
+- ReductionToOneDevice · ×1
+- RefNextIteration · ×1
+- RegisterDatasetV2 · ×1
+- RegisterGradient · ×1
+- RegressionOutput · ×1
+- Release notes · ×1
+- ReparameterizationType · ×1
+- RepresentativeDataset · ×1
+- RequantizationRange · ×1
+- RequantizePerChannel · ×1
+- ResizeBicubicGrad · ×1
+- ResizeBilinearGrad · ×1
+- ResizeNearestNeighbor · ×1
+- ResourceApplyAdaMax · ×1
+- ResourceApplyAdadelta · ×1
+- ResourceApplyAdagrad · ×1
+- ResourceApplyAdagradDA · ×1
+- ResourceApplyAdagradV2 · ×1
+- ResourceApplyAdam · ×1
+- ResourceApplyAddSign · ×1
+- ResourceApplyFtrl · ×1
+- ResourceApplyFtrlV2 · ×1
+- ResourceApplyMomentum · ×1
+- ResourceApplyPowerSign · ×1
+- ResourceApplyRMSProp · ×1
+- ResourceCountUpTo · ×1
+- ResourceExhaustedError · ×1
+- ResourceGatherNd · ×1
+- ResourceScatterAdd · ×1
+- ResourceScatterDiv · ×1
+- ResourceScatterMax · ×1
+- ResourceScatterMin · ×1
+- ResourceScatterMul · ×1
+- ResourceScatterNdAdd · ×1
+- ResourceScatterNdMax · ×1
+- ResourceScatterNdMin · ×1
+- ResourceScatterNdSub · ×1
+- ResourceScatterNdUpdate · ×1
+- ResourceScatterSub · ×1
+- ResourceScatterUpdate · ×1
+- ResourceSparseApplyFtrl · ×1
+- Responsible AI · ×1
+- Responsible AI Resources for every stage of the ML workflow · ×1
+- RootMeanSquaredError · ×1
+- RunOptions.Experimental · ×1
+- SWA learning rate schedules · ×1
+- ScaleAndTranslate · ×1
+- ScaleAndTranslateGrad · ×1
+- ScatterNdNonAliasingAdd · ×1
+- SecondOrStepTimer · ×1
+- SelfAdjointEigV2 · ×1
+- SequenceEnqueuer · ×1
+- SequenceFeatures · ×1
+- Serialization semantics · ×1
+- SerializeIterator · ×1
+- SerializeManySparse · ×1
+- ServingInputReceiver · ×1
+- SessionRunContext · ×1
+- SessionRunValues · ×1
+- ShuffleAndRepeatDataset · ×1
+- ShuffleDatasetV2 · ×1
+- ShuffleDatasetV3 · ×1
+- ShutdownDistributedTPU · ×1
+- SidecarEvaluator · ×1
+- Sign up for the TensorFlow newsletter Subscribe · ×1
+- Simple NN with Flax · ×1
+- SimpleClusterResolver · ×1
+- Skip to main content · ×1
+- SlidingWindowDataset · ×1
+- SlurmClusterResolver · ×1
+- Snapshot API Reference · ×1
+- SnapshotDatasetReader · ×1
+- SnapshotDatasetV2 · ×1
+- SparseApplyAdadelta · ×1
+- SparseApplyAdagrad · ×1
+- SparseApplyAdagradDA · ×1
+- SparseApplyAdagradV2 · ×1
+- SparseApplyFtrlV2 · ×1
+- SparseApplyMomentum · ×1
+- SparseApplyRMSProp · ×1
+- SparseCountSparseOutput · ×1
+- SparseCrossHashed · ×1
+- SparseDenseCwiseAdd · ×1
+- SparseDenseCwiseDiv · ×1
+- SparseDenseCwiseMul · ×1
+- SparseFillEmptyRows · ×1
+- SparseFillEmptyRowsGrad · ×1
+- SparseMatrixMatMul · ×1
+- SparseMatrixOrderingAMD · ×1
+- SparseMatrixSoftmax · ×1
+- SparseMatrixSoftmaxGrad · ×1
+- SparseMatrixTranspose · ×1
+- SparseMatrixZeros · ×1
+- SparseReduceMaxSparse · ×1
+- SparseReduceSumSparse · ×1
+- SparseSegmentMean · ×1
+- SparseSegmentMeanGrad · ×1
+- SparseSegmentSqrtN · ×1
+- SparseSegmentSqrtNGrad · ×1
+- SparseSegmentSum · ×1
+- SparseSegmentSumGrad · ×1
+- SparseSparseMaximum · ×1
+- SparseSparseMinimum · ×1
+- SparseTensorDenseAdd · ×1
+- SparseTensorDenseMatMul · ×1
+- SparseTensorSpec · ×1
+- SparseTensorStructure · ×1
+- SparseTensorValue · ×1
+- SpatialDropout1D · ×1
+- SpatialDropout2D · ×1
+- SpatialDropout3D · ×1
+- SquaredDifference · ×1
+- Stack Overflow · ×1
+- StatefulPartitionedCall · ×1
+- StatefulRandomBinomial · ×1
+- StatefulStandardNormal · ×1
+- StatefulTruncatedNormal · ×1
+- StatefulUniformFullInt · ×1
+- StatefulUniformInt · ×1
+- StatelessMultinomial · ×1
+- StatelessRandomBinomial · ×1
+- StatelessRandomGammaV2 · ×1
+- StatelessRandomGetAlg · ×1
+- StatelessRandomNormal · ×1
+- StatelessRandomNormalV2 · ×1
+- StatelessRandomPoisson · ×1
+- StatelessRandomUniform · ×1
+- StatelessShuffle · ×1
+- StaticRegexFullMatch · ×1
+- StaticRegexReplace · ×1
+- StaticVocabularyTable · ×1
+- StatsAggregatorHandle · ×1
+- StatsAggregatorHandleV2 · ×1
+- StatsAggregatorSummary · ×1
+- Stay connected Blog · ×1
+- Stay up to date · ×1
+- StrategyExtended · ×1
+- StridedSliceAssign · ×1
+- StridedSliceGrad · ×1
+- StringToHashBucket · ×1
+- StringToHashBucketFast · ×1
+- StructuredTensor · ×1
+- StructuredTensor.Spec · ×1
+- StubOutForTesting · ×1
+- Summary · ×1
+- SummaryDescription · ×1
+- SummarySaverHook · ×1
+- Support Issue tracker · ×1
+- SupportsTracingProtocol · ×1
+- SymbolicGradient · ×1
+- SyncBatchNormalization · ×1
+- SyncReplicasOptimizer · ×1
+- System Settings · ×1
+- TFConfigClusterResolver · ×1
+- TFRecordCompressionType · ×1
+- TFRecordReaderV2 · ×1
+- TFX Build production ML pipelines · ×1
+- TPUClusterResolver · ×1
+- TPUCompilationResult · ×1
+- TPUEmbeddingActivations · ×1
+- TPUEmbeddingForServing · ×1
+- TPUEstimatorSpec · ×1
+- TPUOrdinalSelector · ×1
+- TPUPartitionedCall · ×1
+- TPUPartitionedInput · ×1
+- TPUPartitionedOutput · ×1
+- TPUReplicateMetadata · ×1
+- TPUReplicatedInput · ×1
+- TPUReplicatedOutput · ×1
+- TPUSystemMetadata · ×1
+- TaggedRunMetadata · ×1
+- TakeWhileDataset · ×1
+- Taking an optimization step · ×1
+- Taking an optimization step optimizer.step · ×1
+- Taking care of batch normalization · ×1
+- TaskLevelStatusMessage · ×1
+- TemporaryVariable · ×1
+- Tensor Attributes · ×1
+- Tensor Views · ×1
+- TensorArrayClose · ×1
+- TensorArrayCloseV2 · ×1
+- TensorArrayCloseV3 · ×1
+- TensorArrayConcat · ×1
+- TensorArrayConcatV2 · ×1
+- TensorArrayConcatV3 · ×1
+- TensorArrayGather · ×1
+- TensorArrayGatherV2 · ×1
+- TensorArrayGatherV3 · ×1
+- TensorArrayGradV2 · ×1
+- TensorArrayGradV3 · ×1
+- TensorArrayReadV2 · ×1
+- TensorArrayReadV3 · ×1
+- TensorArrayScatter · ×1
+- TensorArrayScatterV2 · ×1
+- TensorArrayScatterV3 · ×1
+- TensorArraySizeV2 · ×1
+- TensorArraySizeV3 · ×1
+- TensorArraySplit · ×1
+- TensorArraySplitV2 · ×1
+- TensorArraySplitV3 · ×1
+- TensorArrayStructure · ×1
+- TensorArrayUnpack · ×1
+- TensorArrayWrite · ×1
+- TensorArrayWriteV2 · ×1
+- TensorArrayWriteV3 · ×1
+- TensorFlow Lite · ×1
+- TensorFlow v2.11.1 · ×1
+- TensorFlow.js Develop web ML applications in JavaScript · ×1
+- TensorInfo.CooSparse · ×1
+- TensorListConcat · ×1
+- TensorListConcatLists · ×1
+- TensorListConcatV2 · ×1
+- TensorListElementShape · ×1
+- TensorListFromTensor · ×1
+- TensorListGather · ×1
+- TensorListGetItem · ×1
+- TensorListLength · ×1
+- TensorListPopBack · ×1
+- TensorListPushBack · ×1
+- TensorListPushBackBatch · ×1
+- TensorListReserve · ×1
+- TensorListResize · ×1
+- TensorListScatter · ×1
+- TensorListScatterV2 · ×1
+- TensorListSetItem · ×1
+- TensorScatterAdd · ×1
+- TensorScatterMax · ×1
+- TensorScatterMin · ×1
+- TensorScatterSub · ×1
+- TensorScatterUpdate · ×1
+- TensorSliceDataset · ×1
+- TerminationConfig · ×1
+- TextFileInitializer · ×1
+- TextLineReaderV2 · ×1
+- TextVectorization · ×1
+- ThreadPoolDataset · ×1
+- ThreadPoolHandle · ×1
+- ThreadingOptions · ×1
+- TimeseriesGenerator · ×1
+- Tools Tools to support and accelerate TensorFlow workflows · ×1
+- TopKCategoricalAccuracy · ×1
+- Torch Environment Variables · ×1
+- TrackableResource · ×1
+- Transformations · ×1
+- TridiagonalMatMul · ×1
+- TridiagonalSolve · ×1
+- Tutorials Whats new in PyTorch tutorials · ×1
+- Type Info · ×1
+- UnauthenticatedError · ×1
+- UnavailableError · ×1
+- UncompressElement · ×1
+- UnconnectedGradients · ×1
+- Understanding CUDA Memory Usage · ×1
+- UnicodeTranscode · ×1
+- UniformCandidateSampler · ×1
+- UniformDequantize · ×1
+- UniformQuantizedDot · ×1
+- UniformRequantize · ×1
+- UnimplementedError · ×1
+- UniqueWithCounts · ×1
+- UniqueWithCountsV2 · ×1
+- UnitNormalization · ×1
+- UnparsedFlagAccessError · ×1
+- UnrecognizedFlagError · ×1
+- UnsortedSegmentJoin · ×1
+- UnsortedSegmentMax · ×1
+- UnsortedSegmentMin · ×1
+- UnsortedSegmentProd · ×1
+- UnsortedSegmentSum · ×1
+- UnwrapDatasetVariant · ×1
+- Using the visualizer · ×1
+- Utilities · ×1
+- VarIsInitializedOp · ×1
+- Variable.SaveSliceInfo · ×1
+- VariableAggregation · ×1
+- VariableSynchronization · ×1
+- View Docs · ×1
+- View Resources · ×1
+- View Tutorials · ×1
+- WarmStartSettings · ×1
+- Weight Averaging · ×1
+- WholeFileReaderV2 · ×1
+- Why TensorFlow · ×1
+- Why TensorFlow More · ×1
+- Windows FAQ · ×1
+- WorkerSessionCreator · ×1
+- WrapDatasetVariant · ×1
+- WriteAudioSummary · ×1
+- WriteGraphSummary · ×1
+- WriteHistogramSummary · ×1
+- WriteImageSummary · ×1
+- WriteRawProtoSummary · ×1
+- WriteScalarSummary · ×1
+- abs · ×1
+- absolute · ×1
+- accumulate_n · ×1
+- accuracy · ×1
+- acos · ×1
+- acosh · ×1
+- activations Overview · ×1
+- add · ×1
+- add_loss · ×1
+- add_metrics · ×1
+- add_n · ×1
+- adjoint · ×1
+- adjust_contrast · ×1
+- adjust_gamma · ×1
+- adjust_hue · ×1
+- advise · ×1
+- all · ×1
+- all_variables · ×1
+- allclose · ×1
+- amax · ×1
+- amin · ×1
+- angle · ×1
+- any · ×1
+- app Overview · ×1
+- append · ×1
+- applications Overview · ×1
+- approx_max_k · ×1
+- approx_min_k · ×1
+- approx_top_k · ×1
+- arange · ×1
+- arccos · ×1
+- arccosh · ×1
+- arcsin · ×1
+- arcsinh · ×1
+- arctan · ×1
+- arctan2 · ×1
+- arctanh · ×1
+- arg_max · ×1
+- arg_min · ×1
+- argmax · ×1
+- argmin · ×1
+- argsort · ×1
+- around · ×1
+- array · ×1
+- array_equal · ×1
+- array_to_img · ×1
+- as_bytes · ×1
+- as_dtype · ×1
+- as_str · ×1
+- as_str_any · ×1
+- as_string · ×1
+- as_text · ×1
+- asanyarray · ×1
+- asarray · ×1
+- asin · ×1
+- asinh · ×1
+- assert_equal · ×1
+- assert_greater · ×1
+- assert_integer · ×1
+- assert_less · ×1
+- assert_near · ×1
+- assert_negative · ×1
+- assert_positive · ×1
+- assert_rank · ×1
+- assert_rank_in · ×1
+- assert_scalar · ×1
+- assert_shapes · ×1
+- assert_type · ×1
+- assert_variables_initialized · ×1
+- assign · ×1
+- assign_add · ×1
+- assign_sub · ×1
+- async_scope · ×1
+- atan · ×1
+- atan2 · ×1
+- atanh · ×1
+- atleast_1d · ×1
+- atleast_2d · ×1
+- atleast_3d · ×1
+- atrous_conv2d · ×1
+- auc · ×1
+- audio · ×1
+- audio Overview · ×1
+- audio_dataset_from_directory · ×1
+- authoring Overview · ×1
+- autograph Overview · ×1
+- average · ×1
+- avg_pool · ×1
+- avg_pool1d · ×1
+- avg_pool2d · ×1
+- avg_pool3d · ×1
+- backend Overview · ×1
+- band_part · ×1
+- barrier · ×1
+- batch · ×1
+- batch_gather · ×1
+- batch_join · ×1
+- batch_norm_with_global_normalization · ×1
+- batch_parallel · ×1
+- batch_to_space · ×1
+- bessel_i0 · ×1
+- bessel_i0e · ×1
+- bessel_i1 · ×1
+- bessel_i1e · ×1
+- bessel_j0 · ×1
+- bessel_j1 · ×1
+- bessel_k0 · ×1
+- bessel_k0e · ×1
+- bessel_k1 · ×1
+- bessel_k1e · ×1
+- bessel_y0 · ×1
+- bessel_y1 · ×1
+- betainc · ×1
+- bfloat16_scope · ×1
+- bias_add · ×1
+- bidirectional_dynamic_rnn · ×1
+- binary_accuracy · ×1
+- binary_focal_crossentropy · ×1
+- bincount · ×1
+- bitcast · ×1
+- bitwise Overview · ×1
+- bitwise_and · ×1
+- bitwise_not · ×1
+- bitwise_or · ×1
+- bitwise_xor · ×1
+- bool_ · ×1
+- boolean_mask · ×1
+- boston_housing Overview · ×1
+- broadcast_to · ×1
+- bucket_by_sequence_length · ×1
+- build_parsing_serving_input_receiver_fn · ×1
+- build_raw_serving_input_receiver_fn · ×1
+- build_raw_supervised_input_receiver_fn · ×1
+- builder Overview · ×1
+- bytes_split · ×1
+- call_logit_fn · ×1
+- callbacks Overview · ×1
+- cardinality · ×1
+- case · ×1
+- cast · ×1
+- categorical · ×1
+- categorical_column_with_hash_bucket · ×1
+- categorical_column_with_identity · ×1
+- categorical_column_with_vocabulary_file · ×1
+- categorical_column_with_vocabulary_list · ×1
+- categorical_crossentropy · ×1
+- cbrt · ×1
+- ceil · ×1
+- central_crop · ×1
+- check_layout · ×1
+- check_numerics · ×1
+- cholesky · ×1
+- cholesky_solve · ×1
+- cifar10 Overview · ×1
+- cifar100 Overview · ×1
+- class Adadelta · ×1
+- class Adagrad · ×1
+- class Adam · ×1
+- class Adamax · ×1
+- class Ftrl · ×1
+- class Nadam · ×1
+- class Optimizer · ×1
+- class RMSprop · ×1
+- class SGD · ×1
+- classification_signature_def · ×1
+- classifier_parse_example_spec · ×1
+- clear_session · ×1
+- client Overview · ×1
+- client_id · ×1
+- clip · ×1
+- clip_by_norm · ×1
+- clip_by_value · ×1
+- clone_model · ×1
+- cluster_resolver Overview · ×1
+- colocate_with · ×1
+- combined_non_max_suppression · ×1
+- compat Overview · ×1
+- compatible · ×1
+- compile · ×1
+- complex · ×1
+- complex128 · ×1
+- complex64 · ×1
+- compress · ×1
+- concat · ×1
+- concatenate · ×1
+- cond · ×1
+- config Overview · ×1
+- conj · ×1
+- conjugate · ×1
+- constant · ×1
+- constant_value · ×1
+- constants Overview · ×1
+- constraints Overview · ×1
+- container · ×1
+- conv1d · ×1
+- conv2d · ×1
+- conv3d · ×1
+- conv_transpose · ×1
+- convert_op_hints_to_stubs · ×1
+- convert_to_tensor_or_indexed_slices · ×1
+- convert_to_tensor_or_sparse_tensor · ×1
+- convert_variables_to_constants · ×1
+- convnext Overview · ×1
+- convolution · ×1
+- coordinator Overview · ×1
+- copy · ×1
+- copy_to_device · ×1
+- copy_to_mesh · ×1
+- core · ×1
+- cos · ×1
+- cosh · ×1
+- cosine_decay · ×1
+- cosine_distance · ×1
+- count_nonzero · ×1
+- count_up_to · ×1
+- create_mesh · ×1
+- create_partitioned_variables · ×1
+- create_tpu_mesh · ×1
+- crelu · ×1
+- crop_and_resize · ×1
+- cross · ×1
+- cross_hashed · ×1
+- crossed_column · ×1
+- ctc_loss · ×1
+- ctc_loss_v2 · ×1
+- cumprod · ×1
+- cumsum · ×1
+- custom_gradient · ×1
+- data Overview · ×1
+- datasets Overview · ×1
+- dawsn · ×1
+- dct · ×1
+- debug · ×1
+- debugging Overview · ×1
+- decode_base64 · ×1
+- decode_bmp · ×1
+- decode_csv · ×1
+- decode_gif · ×1
+- decode_image · ×1
+- decode_jpeg · ×1
+- decode_png · ×1
+- decode_proto · ×1
+- decode_raw · ×1
+- decode_wav · ×1
+- deg2rad · ×1
+- dense · ×1
+- densenet Overview · ×1
+- depth_to_space · ×1
+- depthwise_conv2d_backprop_filter · ×1
+- depthwise_conv2d_backprop_input · ×1
+- dequantize · ×1
+- deserialize · ×1
+- deserialize_keras_object · ×1
+- det · ×1
+- device · ×1
+- device_name · ×1
+- diag · ×1
+- diag_indices · ×1
+- diag_part · ×1
+- diagflat · ×1
+- diagonal · ×1
+- dict · ×1
+- diff · ×1
+- difference · ×1
+- digamma · ×1
+- dilation2d · ×1
+- dimension_value · ×1
+- disable_interactive_logging · ×1
+- disable_mixed_precision_graph_rewrite · ×1
+- disable_mlir_graph_optimization · ×1
+- disable_resource_variables · ×1
+- disable_tf_random_generator · ×1
+- disable_traceback_filtering · ×1
+- disable_v2_dtype_behavior · ×1
+- dispatch_for_binary_elementwise_apis · ×1
+- dispatch_for_binary_elementwise_assert_apis · ×1
+- dispatch_for_unary_elementwise_apis · ×1
+- distribute · ×1
+- distribute Overview · ×1
+- distributed Overview · ×1
+- distributions Overview · ×1
+- div · ×1
+- divide · ×1
+- divide_no_nan · ×1
+- divmod · ×1
+- dlpack Overview · ×1
+- do_not_convert · ×1
+- do_quantize_training_on_graphdef · ×1
+- doc_to_help · ×1
+- dot · ×1
+- dropout · ×1
+- dsplit · ×1
+- dstack · ×1
+- dtensor Overview · ×1
+- dtypes Overview · ×1
+- dynamic_rnn · ×1
+- dynamic_stitch · ×1
+- edit_distance · ×1
+- efficientnet Overview · ×1
+- efficientnet_v2 Overview · ×1
+- eig · ×1
+- eigh · ×1
+- eigvals · ×1
+- eigvalsh · ×1
+- einsum · ×1
+- elu · ×1
+- embedding Overview · ×1
+- empty · ×1
+- empty_like · ×1
+- enable_interactive_logging · ×1
+- enable_mixed_precision_graph_rewrite · ×1
+- enable_mlir_graph_optimization · ×1
+- enable_resource_variables · ×1
+- enable_tensor_float_32_execution · ×1
+- enable_tf_random_generator · ×1
+- enable_traceback_filtering · ×1
+- enable_v2_dtype_behavior · ×1
+- encode_base64 · ×1
+- encode_jpeg · ×1
+- encode_png · ×1
+- encode_proto · ×1
+- encode_wav · ×1
+- ensure_shape · ×1
+- epsilon · ×1
+- equal · ×1
+- erf · ×1
+- erfc · ×1
+- erfcinv · ×1
+- erfinv · ×1
+- erosion2d · ×1
+- error · ×1
+- error_code_from_exception_type · ×1
+- errors Overview · ×1
+- estimator Overview · ×1
+- exception_type_from_error_code · ×1
+- executing_eagerly_outside_functions · ×1
+- exists · ×1
+- exp · ×1
+- exp2 · ×1
+- expand_dims · ×1
+- experimental · ×1
+- experimental Overview · ×1
+- experimental_connect_to_cluster · ×1
+- experimental_connect_to_host · ×1
+- experimental_enable_numpy_behavior · ×1
+- experimental_functions_run_eagerly · ×1
+- experimental_run_functions_eagerly · ×1
+- experimental_set_strategy · ×1
+- expint · ×1
+- expm · ×1
+- expm1 · ×1
+- exponential · ×1
+- export Overview · ×1
+- extract_glimpse · ×1
+- extract_patches · ×1
+- eye · ×1
+- fabs · ×1
+- fake_quant_with_min_max_args · ×1
+- fake_quant_with_min_max_args_gradient · ×1
+- fake_quant_with_min_max_vars · ×1
+- fake_quant_with_min_max_vars_gradient · ×1
+- fake_quant_with_min_max_vars_per_channel · ×1
+- fake_quant_with_min_max_vars_per_channel_gradient · ×1
+- false_negatives · ×1
+- false_negatives_at_thresholds · ×1
+- false_positives · ×1
+- false_positives_at_thresholds · ×1
+- fashion_mnist Overview · ×1
+- fatal · ×1
+- feature_column Overview · ×1
+- fetch_layout · ×1
+- fft · ×1
+- fft2d · ×1
+- fft3d · ×1
+- fftshift · ×1
+- fill · ×1
+- fill_empty_rows · ×1
+- finfo · ×1
+- fingerprint · ×1
+- fix · ×1
+- fixed_unigram_candidate_sampler · ×1
+- flags Overview · ×1
+- flatten · ×1
+- flip · ×1
+- flip_left_right · ×1
+- flip_up_down · ×1
+- fliplr · ×1
+- flipud · ×1
+- float16 · ×1
+- float32 · ×1
+- float64 · ×1
+- float_power · ×1
+- floatx · ×1
+- floor · ×1
+- floor_div · ×1
+- floor_divide · ×1
+- floordiv · ×1
+- floormod · ×1
+- flush · ×1
+- foldl · ×1
+- foldr · ×1
+- format · ×1
+- forward_compatibility_horizon · ×1
+- frame · ×1
+- fresnel_cos · ×1
+- fresnel_sin · ×1
+- from_dataset_id · ×1
+- from_dense · ×1
+- from_dlpack · ×1
+- from_list · ×1
+- from_variant · ×1
+- full · ×1
+- full_job_name · ×1
+- full_like · ×1
+- function · ×1
+- gamma · ×1
+- gather · ×1
+- gather_nd · ×1
+- gcd · ×1
+- gelu · ×1
+- generate_bounding_box_proposals · ×1
+- generate_checkpoint_state_proto · ×1
+- geomspace · ×1
+- get · ×1
+- get_build_info · ×1
+- get_collection · ×1
+- get_experimental_options · ×1
+- get_file · ×1
+- get_global_step · ×1
+- get_help_width · ×1
+- get_include · ×1
+- get_inter_op_parallelism_threads · ×1
+- get_intra_op_parallelism_threads · ×1
+- get_jit · ×1
+- get_lib · ×1
+- get_link_flags · ×1
+- get_log_device_placement · ×1
+- get_logger · ×1
+- get_logical_device_configuration · ×1
+- get_losses · ×1
+- get_memory_info · ×1
+- get_or_create_global_step · ×1
+- get_regularization_losses · ×1
+- get_root_dir_with_all_resources · ×1
+- get_seed · ×1
+- get_session · ×1
+- get_soft_device_placement · ×1
+- get_strategy · ×1
+- get_structure · ×1
+- get_synchronous_execution · ×1
+- get_temp_dir · ×1
+- get_tensor_from_tensor_info · ×1
+- get_total_loss · ×1
+- get_uid · ×1
+- get_variable · ×1
+- get_verbosity · ×1
+- get_word_index · ×1
+- gfile Overview · ×1
+- glob · ×1
+- global_norm · ×1
+- global_policy · ×1
+- global_step · ×1
+- global_variables_initializer · ×1
+- glorot_normal · ×1
+- glorot_uniform · ×1
+- gpu_device_name · ×1
+- gradients · ×1
+- graph · ×1
+- graph_util Overview · ×1
+- greater · ×1
+- greater_equal · ×1
+- group · ×1
+- group_by_window · ×1
+- guarantee_const · ×1
+- hamming_window · ×1
+- hann_window · ×1
+- hard_sigmoid · ×1
+- has_strategy · ×1
+- hashing_trick · ×1
+- he_normal · ×1
+- he_uniform · ×1
+- heaviside · ×1
+- hessians · ×1
+- hinge · ×1
+- hinge_loss · ×1
+- histogram · ×1
+- histogram_fixed_width_bins · ×1
+- hsplit · ×1
+- hstack · ×1
+- hsv_to_rgb · ×1
+- huber · ×1
+- huber_loss · ×1
+- hypot · ×1
+- idct · ×1
+- identity · ×1
+- identity_n · ×1
+- ifft · ×1
+- ifft2d · ×1
+- ifft3d · ×1
+- ifftshift · ×1
+- igamma · ×1
+- igammac · ×1
+- ignore_errors · ×1
+- iinfo · ×1
+- imag · ×1
+- image · ×1
+- image Overview · ×1
+- image_dataset_from_directory · ×1
+- image_gradients · ×1
+- imagenet_utils Overview · ×1
+- imdb Overview · ×1
+- img_to_array · ×1
+- in_cross_replica_context · ×1
+- in_top_k · ×1
+- inception_resnet_v2 Overview · ×1
+- inception_v3 Overview · ×1
+- index_shuffle · ×1
+- index_table_from_dataset · ×1
+- inexact · ×1
+- info · ×1
+- init_scope · ×1
+- initialize · ×1
+- initialize_accelerator_system · ×1
+- initialize_all_variables · ×1
+- initialize_local_variables · ×1
+- initializers Overview · ×1
+- inner · ×1
+- input_layer · ×1
+- input_producer · ×1
+- inputs Overview · ×1
+- inside_function · ×1
+- int16 · ×1
+- int32 · ×1
+- int64 · ×1
+- int8 · ×1
+- intersection · ×1
+- inv · ×1
+- inverse_mdct · ×1
+- inverse_stft · ×1
+- invert · ×1
+- io Overview · ×1
+- irfft · ×1
+- irfft2d · ×1
+- irfft3d · ×1
+- is_built_with_gpu_support · ×1
+- is_finite · ×1
+- is_inf · ×1
+- is_interactive_logging_enabled · ×1
+- is_jpeg · ×1
+- is_keras_tensor · ×1
+- is_nan · ×1
+- is_nested · ×1
+- is_tensor · ×1
+- is_tf_random_generator_enabled · ×1
+- is_traceback_filtering_enabled · ×1
+- isclose · ×1
+- iscomplex · ×1
+- iscomplexobj · ×1
+- isdir · ×1
+- isfinite · ×1
+- isinf · ×1
+- isnan · ×1
+- isneginf · ×1
+- isposinf · ×1
+- isreal · ×1
+- isrealobj · ×1
+- isscalar · ×1
+- issubdtype · ×1
+- ix_ · ×1
+- jit_scope · ×1
+- job_name · ×1
+- jobs · ×1
+- join · ×1
+- kaiser_bessel_derived_window · ×1
+- kaiser_window · ×1
+- keras Overview · ×1
+- kl_divergence · ×1
+- kron · ×1
+- l1_l2 · ×1
+- l2_loss · ×1
+- l2_normalize · ×1
+- layers Overview · ×1
+- lbeta · ×1
+- lcm · ×1
+- leaky_relu · ×1
+- learned_unigram_candidate_sampler · ×1
+- lecun_normal · ×1
+- lecun_uniform · ×1
+- left_shift · ×1
+- legacy · ×1
+- legacy Overview · ×1
+- length · ×1
+- less · ×1
+- less_equal · ×1
+- lgamma · ×1
+- limit_epochs · ×1
+- linalg Overview · ×1
+- linear · ×1
+- linear_model · ×1
+- linear_to_mel_weight_matrix · ×1
+- linspace · ×1
+- list_variables · ×1
+- listdir · ×1
+- lite Overview · ×1
+- load · ×1
+- load_checkpoint · ×1
+- load_data · ×1
+- load_delegate · ×1
+- load_file_system_library · ×1
+- load_img · ×1
+- load_library · ×1
+- load_model · ×1
+- load_op_library · ×1
+- load_resource · ×1
+- load_variable · ×1
+- loader Overview · ×1
+- local_devices · ×1
+- local_response_normalization · ×1
+- local_variables · ×1
+- local_variables_initializer · ×1
+- log · ×1
+- log10 · ×1
+- log1p · ×1
+- log2 · ×1
+- log_cosh · ×1
+- log_every_n · ×1
+- log_first_n · ×1
+- log_if · ×1
+- log_loss · ×1
+- log_sigmoid · ×1
+- log_softmax · ×1
+- log_uniform_candidate_sampler · ×1
+- logaddexp · ×1
+- logaddexp2 · ×1
+- logdet · ×1
+- logging Overview · ×1
+- logical_and · ×1
+- logical_not · ×1
+- logical_or · ×1
+- logical_xor · ×1
+- logm · ×1
+- logspace · ×1
+- lookup Overview · ×1
+- losses Overview · ×1
+- lower · ×1
+- lr_scheduler.ChainedScheduler · ×1
+- lr_scheduler.ConstantLR · ×1
+- lr_scheduler.CosineAnnealingLR · ×1
+- lr_scheduler.CosineAnnealingWarmRestarts · ×1
+- lr_scheduler.CyclicLR · ×1
+- lr_scheduler.ExponentialLR · ×1
+- lr_scheduler.LambdaLR · ×1
+- lr_scheduler.LinearLR · ×1
+- lr_scheduler.MultiStepLR · ×1
+- lr_scheduler.MultiplicativeLR · ×1
+- lr_scheduler.OneCycleLR · ×1
+- lr_scheduler.PolynomialLR · ×1
+- lr_scheduler.ReduceLROnPlateau · ×1
+- lr_scheduler.SequentialLR · ×1
+- lr_scheduler.StepLR · ×1
+- lstsq · ×1
+- lu · ×1
+- lu_reconstruct · ×1
+- lu_solve · ×1
+- main · ×1
+- main_op · ×1
+- main_op Overview · ×1
+- make_batched_features_dataset · ×1
+- make_early_stopping_hook · ×1
+- make_initializable_iterator · ×1
+- make_ndarray · ×1
+- make_saveable_from_iterator · ×1
+- make_stop_at_checkpoint_step_hook · ×1
+- make_template · ×1
+- makedirs · ×1
+- manip Overview · ×1
+- map_and_batch · ×1
+- map_and_batch_with_legacy_function · ×1
+- map_flat_values · ×1
+- map_fn · ×1
+- map_structure · ×1
+- map_values · ×1
+- mark_bool_flags_as_mutual_exclusive · ×1
+- mark_flags_as_mutual_exclusive · ×1
+- mask · ×1
+- matching_files · ×1
+- math Overview · ×1
+- matmul · ×1
+- matrix_rank · ×1
+- matvec · ×1
+- max · ×1
+- max_pool · ×1
+- max_pool1d · ×1
+- max_pool2d · ×1
+- max_pool3d · ×1
+- max_pooling1d · ×1
+- max_pooling2d · ×1
+- max_pooling3d · ×1
+- maximum · ×1
+- maybe_batch · ×1
+- maybe_shuffle_batch_join · ×1
+- mdct · ×1
+- mean · ×1
+- mean_absolute_percentage_error · ×1
+- mean_iou · ×1
+- mean_pairwise_squared_error · ×1
+- mean_squared_logarithmic_error · ×1
+- mean_tensor · ×1
+- merge · ×1
+- merge_all · ×1
+- meshgrid · ×1
+- metrics Overview · ×1
+- mfccs_from_log_mel_spectrograms · ×1
+- min · ×1
+- min_max_variable_partitioner · ×1
+- minimum · ×1
+- mixed_precision Overview · ×1
+- mkdir · ×1
+- mlir Overview · ×1
+- mnist Overview · ×1
+- mobilenet Overview · ×1
+- mobilenet_v2 Overview · ×1
+- mobilenet_v3 Overview · ×1
+- mod · ×1
+- model_from_json · ×1
+- model_from_yaml · ×1
+- model_to_dot · ×1
+- model_variables · ×1
+- models Overview · ×1
+- moments · ×1
+- monitor · ×1
+- moveaxis · ×1
+- moving_average_variables · ×1
+- multinomial · ×1
+- multiply · ×1
+- multiply_no_nan · ×1
+- must_run_on_cpu · ×1
+- my_fact · ×1
+- name_based_save · ×1
+- name_scope · ×1
+- nanmean · ×1
+- nanprod · ×1
+- nansum · ×1
+- nasnet Overview · ×1
+- nce_loss · ×1
+- ndim · ×1
+- ndtri · ×1
+- negative · ×1
+- nest Overview · ×1
+- next optax.adabelief · ×1
+- nextafter · ×1
+- ngrams · ×1
+- nn Overview · ×1
+- no_gradient · ×1
+- no_op · ×1
+- no_regularizer · ×1
+- noisy_linear_cosine_decay · ×1
+- non_max_suppression_overlaps · ×1
+- non_max_suppression_padded · ×1
+- non_max_suppression_with_scores · ×1
+- nondifferentiable_batch_function · ×1
+- nonzero · ×1
+- norm · ×1
+- normal · ×1
+- normalize · ×1
+- not_equal · ×1
+- num_clients · ×1
+- numeric_column · ×1
+- numpy Overview · ×1
+- numpy license · ×1
+- numpy_function · ×1
+- numpy_input_fn · ×1
+- object_ · ×1
+- one_hot · ×1
+- ones · ×1
+- ones_like · ×1
+- op_scope · ×1
+- optax.AdaptiveGradClipState · ×1
+- optax.AddDecayedWeightsState · ×1
+- optax.AddNoiseState · ×1
+- optax.ApplyEvery · ×1
+- optax.ApplyIfFiniteState · ×1
+- optax.ClipByGlobalNormState · ×1
+- optax.ClipState · ×1
+- optax.ConditionallyMaskState · ×1
+- optax.ConditionallyTransformState · ×1
+- optax.EmaState · ×1
+- optax.EmptyState · ×1
+- optax.FactoredState · ×1
+- optax.GradientTransformation · ×1
+- optax.GradientTransformationExtraArgs · ×1
+- optax.LookaheadParams · ×1
+- optax.LookaheadState · ×1
+- optax.MaskedState · ×1
+- optax.MonitorState · ×1
+- optax.MultiSteps · ×1
+- optax.MultiStepsState · ×1
+- optax.NonNegativeParamsState · ×1
+- optax.OptState · ×1
+- optax.Params · ×1
+- optax.PartitionState · ×1
+- optax.ScaleByAdaDeltaState · ×1
+- optax.ScaleByAdamState · ×1
+- optax.ScaleByAdanState · ×1
+- optax.ScaleByAmsgradState · ×1
+- optax.ScaleByBacktrackingLinesearchState · ×1
+- optax.ScaleByBeliefState · ×1
+- optax.ScaleByLBFGSState · ×1
+- optax.ScaleByLionState · ×1
+- optax.ScaleByNovogradState · ×1
+- optax.ScaleByRStdDevState · ×1
+- optax.ScaleByRmsState · ×1
+- optax.ScaleByRpropState · ×1
+- optax.ScaleByRssState · ×1
+- optax.ScaleBySM3State · ×1
+- optax.ScaleByScheduleState · ×1
+- optax.ScaleByTrustRatioState · ×1
+- optax.ScaleByZoomLinesearchState · ×1
+- optax.ScaleState · ×1
+- optax.ShouldSkipUpdateFunction · ×1
+- optax.SnapshotState · ×1
+- optax.TraceState · ×1
+- optax.TransformInitFn · ×1
+- optax.TransformUpdateExtraArgsFn · ×1
+- optax.TransformUpdateFn · ×1
+- optax.Updates · ×1
+- optax.ZeroNansState · ×1
+- optax.ZoomLinesearchInfo · ×1
+- optax.adaptive_grad_clip · ×1
+- optax.add_decayed_weights · ×1
+- optax.apply_every · ×1
+- optax.apply_if_finite · ×1
+- optax.apply_updates · ×1
+- optax.assignment.hungarian_algorithm · ×1
+- optax.bias_correction · ×1
+- optax.centralize · ×1
+- optax.clip_by_block_rms · ×1
+- optax.clip_by_global_norm · ×1
+- optax.conditionally_mask · ×1
+- optax.conditionally_transform · ×1
+- optax.contrib.COCOBState · ×1
+- optax.contrib.DAdaptAdamWState · ×1
+- optax.contrib.DifferentiallyPrivateAggregateState · ×1
+- optax.contrib.DoGState · ×1
+- optax.contrib.DoWGState · ×1
+- optax.contrib.GaLoreState · ×1
+- optax.contrib.HutchinsonState · ×1
+- optax.contrib.MadgradState · ×1
+- optax.contrib.MechanicState · ×1
+- optax.contrib.MomoAdamState · ×1
+- optax.contrib.MomoState · ×1
+- optax.contrib.MuonState · ×1
+- optax.contrib.ProdigyState · ×1
+- optax.contrib.SAMState · ×1
+- optax.contrib.ScaleByAdemamixState · ×1
+- optax.contrib.ScaleBySimplifiedAdEMAMixState · ×1
+- optax.contrib.ScheduleFreeState · ×1
+- optax.contrib.SophiaState · ×1
+- optax.contrib.SplitRealAndImaginaryState · ×1
+- optax.contrib.acprop · ×1
+- optax.contrib.ademamix · ×1
+- optax.contrib.adopt · ×1
+- optax.contrib.cocob · ×1
+- optax.contrib.dadapt_adamw · ×1
+- optax.contrib.differentially_private_aggregate · ×1
+- optax.contrib.dog · ×1
+- optax.contrib.dowg · ×1
+- optax.contrib.dpsgd · ×1
+- optax.contrib.galore · ×1
+- optax.contrib.hutchinson_estimator_diag_hessian · ×1
+- optax.contrib.madgrad · ×1
+- optax.contrib.mechanize · ×1
+- optax.contrib.momo · ×1
+- optax.contrib.momo_adam · ×1
+- optax.contrib.muon · ×1
+- optax.contrib.prodigy · ×1
+- optax.contrib.reduce_on_plateau · ×1
+- optax.contrib.sam · ×1
+- optax.contrib.scale_by_acprop · ×1
+- optax.contrib.scale_by_ademamix · ×1
+- optax.contrib.scale_by_adopt · ×1
+- optax.contrib.scale_by_madgrad · ×1
+- optax.contrib.scale_by_muon · ×1
+- optax.contrib.scale_by_simplified_ademamix · ×1
+- optax.contrib.schedule_free · ×1
+- optax.contrib.schedule_free_adamw · ×1
+- optax.contrib.schedule_free_eval_params · ×1
+- optax.contrib.schedule_free_sgd · ×1
+- optax.contrib.simplified_ademamix · ×1
+- optax.contrib.sophia · ×1
+- optax.contrib.split_real_and_imaginary · ×1
+- optax.global_norm · ×1
+- optax.incremental_update · ×1
+- optax.init_empty_state · ×1
+- optax.keep_params_nonnegative · ×1
+- optax.losses.binary_dice_loss · ×1
+- optax.losses.convex_kl_divergence · ×1
+- optax.losses.cosine_distance · ×1
+- optax.losses.cosine_similarity · ×1
+- optax.losses.ctc_loss · ×1
+- optax.losses.ctc_loss_with_forward_probs · ×1
+- optax.losses.dice_loss · ×1
+- optax.losses.generalized_kl_divergence · ×1
+- optax.losses.hinge_loss · ×1
+- optax.losses.huber_loss · ×1
+- optax.losses.kl_divergence · ×1
+- optax.losses.kl_divergence_with_log_targets · ×1
+- optax.losses.kl_divergence_with_logits · ×1
+- optax.losses.l2_loss · ×1
+- optax.losses.log_cosh · ×1
+- optax.losses.make_fenchel_young_loss · ×1
+- optax.losses.multiclass_generalized_dice_loss · ×1
+- optax.losses.multiclass_hinge_loss · ×1
+- optax.losses.multiclass_perceptron_loss · ×1
+- optax.losses.multiclass_sparsemax_loss · ×1
+- optax.losses.ntxent · ×1
+- optax.losses.perceptron_loss · ×1
+- optax.losses.poly_loss_cross_entropy · ×1
+- optax.losses.ranking_softmax_loss · ×1
+- optax.losses.safe_softmax_cross_entropy · ×1
+- optax.losses.sigmoid_binary_cross_entropy · ×1
+- optax.losses.sigmoid_focal_loss · ×1
+- optax.losses.smooth_labels · ×1
+- optax.losses.softmax_cross_entropy · ×1
+- optax.losses.softmax_cross_entropy_with_integer_labels · ×1
+- optax.losses.sparsemax_loss · ×1
+- optax.losses.squared_error · ×1
+- optax.losses.triplet_margin_loss · ×1
+- optax.matrix_inverse_pth_root · ×1
+- optax.measure_with_ema · ×1
+- optax.microbatching.AccumulationType · ×1
+- optax.microbatching.Accumulator · ×1
+- optax.microbatching.micro_grad · ×1
+- optax.microbatching.micro_vmap · ×1
+- optax.microbatching.microbatch · ×1
+- optax.microbatching.reshape_batch_axis · ×1
+- optax.named_chain · ×1
+- optax.normalize_by_update_norm · ×1
+- optax.optimistic_adam_v2 · ×1
+- optax.optimistic_gradient_descent · ×1
+- optax.per_example_global_norm_clip · ×1
+- optax.per_example_layer_norm_clip · ×1
+- optax.periodic_update · ×1
+- optax.perturbations.Gumbel · ×1
+- optax.perturbations.Normal · ×1
+- optax.perturbations.make_perturbed_fun · ×1
+- optax.polyak_sgd · ×1
+- optax.power_iteration · ×1
+- optax.projections.projection_box · ×1
+- optax.projections.projection_halfspace · ×1
+- optax.projections.projection_hypercube · ×1
+- optax.projections.projection_hyperplane · ×1
+- optax.projections.projection_l1_ball · ×1
+- optax.projections.projection_l1_sphere · ×1
+- optax.projections.projection_l2_ball · ×1
+- optax.projections.projection_l2_sphere · ×1
+- optax.projections.projection_linf_ball · ×1
+- optax.projections.projection_non_negative · ×1
+- optax.projections.projection_simplex · ×1
+- optax.projections.projection_vector · ×1
+- optax.safe_increment · ×1
+- optax.safe_root_mean_squares · ×1
+- optax.scale_by_adadelta · ×1
+- optax.scale_by_adam · ×1
+- optax.scale_by_adamax · ×1
+- optax.scale_by_adan · ×1
+- optax.scale_by_amsgrad · ×1
+- optax.scale_by_backtracking_linesearch · ×1
+- optax.scale_by_belief · ×1
+- optax.scale_by_factored_rms · ×1
+- optax.scale_by_lbfgs · ×1
+- optax.scale_by_learning_rate · ×1
+- optax.scale_by_lion · ×1
+- optax.scale_by_novograd · ×1
+- optax.scale_by_optimistic_gradient · ×1
+- optax.scale_by_param_block_norm · ×1
+- optax.scale_by_param_block_rms · ×1
+- optax.scale_by_polyak · ×1
+- optax.scale_by_radam · ×1
+- optax.scale_by_rms · ×1
+- optax.scale_by_rprop · ×1
+- optax.scale_by_rss · ×1
+- optax.scale_by_schedule · ×1
+- optax.scale_by_sign · ×1
+- optax.scale_by_sm3 · ×1
+- optax.scale_by_stddev · ×1
+- optax.scale_by_trust_ratio · ×1
+- optax.scale_by_yogi · ×1
+- optax.scale_by_zoom_linesearch · ×1
+- optax.scale_gradient · ×1
+- optax.schedules.InjectHyperparamsState · ×1
+- optax.schedules.Schedule · ×1
+- optax.schedules.constant_schedule · ×1
+- optax.schedules.cosine_decay_schedule · ×1
+- optax.schedules.cosine_onecycle_schedule · ×1
+- optax.schedules.exponential_decay · ×1
+- optax.schedules.inject_hyperparams · ×1
+- optax.schedules.join_schedules · ×1
+- optax.schedules.linear_onecycle_schedule · ×1
+- optax.schedules.linear_schedule · ×1
+- optax.schedules.piecewise_constant_schedule · ×1
+- optax.schedules.piecewise_interpolate_schedule · ×1
+- optax.schedules.polynomial_schedule · ×1
+- optax.schedules.sgdr_schedule · ×1
+- optax.schedules.warmup_constant_schedule · ×1
+- optax.schedules.warmup_cosine_decay_schedule · ×1
+- optax.schedules.warmup_exponential_decay_schedule · ×1
+- optax.second_order.fisher_diag · ×1
+- optax.second_order.hessian_diag · ×1
+- optax.second_order.hvp · ×1
+- optax.selective_transform · ×1
+- optax.set_to_zero · ×1
+- optax.skip_large_updates · ×1
+- optax.skip_not_finite · ×1
+- optax.stateless_with_tree_map · ×1
+- optax.tree_utils.NamedTupleKey · ×1
+- optax.tree_utils.tree_add · ×1
+- optax.tree_utils.tree_add_scale · ×1
+- optax.tree_utils.tree_allclose · ×1
+- optax.tree_utils.tree_batch_shape · ×1
+- optax.tree_utils.tree_cast · ×1
+- optax.tree_utils.tree_cast_like · ×1
+- optax.tree_utils.tree_clip · ×1
+- optax.tree_utils.tree_conj · ×1
+- optax.tree_utils.tree_div · ×1
+- optax.tree_utils.tree_dtype · ×1
+- optax.tree_utils.tree_full_like · ×1
+- optax.tree_utils.tree_get · ×1
+- optax.tree_utils.tree_get_all_with_path · ×1
+- optax.tree_utils.tree_map_params · ×1
+- optax.tree_utils.tree_max · ×1
+- optax.tree_utils.tree_min · ×1
+- optax.tree_utils.tree_mul · ×1
+- optax.tree_utils.tree_norm · ×1
+- optax.tree_utils.tree_ones_like · ×1
+- optax.tree_utils.tree_random_like · ×1
+- optax.tree_utils.tree_real · ×1
+- optax.tree_utils.tree_scale · ×1
+- optax.tree_utils.tree_set · ×1
+- optax.tree_utils.tree_size · ×1
+- optax.tree_utils.tree_split_key_like · ×1
+- optax.tree_utils.tree_sub · ×1
+- optax.tree_utils.tree_sum · ×1
+- optax.tree_utils.tree_vdot · ×1
+- optax.tree_utils.tree_where · ×1
+- optax.tree_utils.tree_zeros_like · ×1
+- optax.update_infinity_moment · ×1
+- optax.update_moment · ×1
+- optax.update_moment_per_elem_norm · ×1
+- optax.value_and_grad_from_state · ×1
+- optax.with_extra_args_support · ×1
+- optimistic_adam_v2 · ×1
+- optimistic_gradient_descent · ×1
+- optimizer Overview · ×1
+- optimizer.step · ×1
+- optimizers Overview · ×1
+- outer · ×1
+- output_all_intermediates · ×1
+- overlap_and_add · ×1
+- pack · ×1
+- pad · ×1
+- pad_sequences · ×1
+- pandas_input_fn · ×1
+- parallel_stack · ×1
+- parameters · ×1
+- parse_example · ×1
+- parse_single_sequence_example · ×1
+- parse_tensor · ×1
+- partitioners Overview · ×1
+- path_to_str · ×1
+- per_image_standardization · ×1
+- pinv · ×1
+- placeholder · ×1
+- placeholder_with_default · ×1
+- plot_model · ×1
+- poisson · ×1
+- polygamma · ×1
+- polyval · ×1
+- pool · ×1
+- positive · ×1
+- pow · ×1
+- power · ×1
+- precision · ×1
+- precision_at_k · ×1
+- preprocessing Overview · ×1
+- previous optax.assignment.hungarian_algorithm · ×1
+- print · ×1
+- prod · ×1
+- profile · ×1
+- profiler Overview · ×1
+- promote_types · ×1
+- psnr · ×1
+- ptp · ×1
+- py_func · ×1
+- py_function · ×1
+- python_io Overview · ×1
+- qr · ×1
+- quantization Overview · ×1
+- quantize · ×1
+- quantize_and_dequantize_v2 · ×1
+- quantize_v2 · ×1
+- queue Overview · ×1
+- queue_runner Overview · ×1
+- rad2deg · ×1
+- ragged Overview · ×1
+- raise_exception_on_not_ok_status · ×1
+- rand · ×1
+- randint · ×1
+- randn · ×1
+- random · ×1
+- random Overview · ×1
+- random_contrast · ×1
+- random_crop · ×1
+- random_hue · ×1
+- random_normal_initializer · ×1
+- random_poisson · ×1
+- random_rotation · ×1
+- random_shear · ×1
+- random_shift · ×1
+- random_uniform_initializer · ×1
+- random_zoom · ×1
+- range · ×1
+- rank · ×1
+- ravel · ×1
+- raw_ops Overview · ×1
+- raw_rnn · ×1
+- read_file · ×1
+- real · ×1
+- realdiv · ×1
+- recall · ×1
+- recall_at_k · ×1
+- recall_at_top_k · ×1
+- reciprocal · ×1
+- recompute_grad · ×1
+- record_if · ×1
+- reduce_all · ×1
+- reduce_any · ×1
+- reduce_join · ×1
+- reduce_max · ×1
+- reduce_mean · ×1
+- reduce_min · ×1
+- reduce_prod · ×1
+- reduce_std · ×1
+- reduce_sum · ×1
+- reduce_variance · ×1
+- regex_replace · ×1
+- register_filesystem_plugin · ×1
+- register_keras_serializable · ×1
+- register_multi_flags_validator · ×1
+- register_tensor_conversion_function · ×1
+- regnet Overview · ×1
+- regression_signature_def · ×1
+- regressor_parse_example_spec · ×1
+- regularizers Overview · ×1
+- relayout · ×1
+- relu · ×1
+- relu6 · ×1
+- relu_layer · ×1
+- remainder · ×1
+- remove · ×1
+- rename · ×1
+- reorder · ×1
+- repeat · ×1
+- replicate · ×1
+- report_uninitialized_variables · ×1
+- required_space_to_batch_paddings · ×1
+- reset_shape · ×1
+- reset_uids · ×1
+- reshape · ×1
+- resize · ×1
+- resize_area · ×1
+- resize_bicubic · ×1
+- resize_bilinear · ×1
+- resize_with_pad · ×1
+- resnet Overview · ×1
+- resnet50 Overview · ×1
+- resnet_rs Overview · ×1
+- resnet_v2 Overview · ×1
+- resource_loader Overview · ×1
+- resource_variables_enabled · ×1
+- result_type · ×1
+- retain · ×1
+- reuters Overview · ×1
+- reverse · ×1
+- rewrite · ×1
+- rfft · ×1
+- rfft2d · ×1
+- rfft3d · ×1
+- rgb_to_hsv · ×1
+- rgb_to_yiq · ×1
+- rgb_to_yuv · ×1
+- right_shift · ×1
+- rint · ×1
+- rmtree · ×1
+- rnn · ×1
+- rnn_cell Overview · ×1
+- roll · ×1
+- rot90 · ×1
+- round · ×1
+- row_splits_to_segment_ids · ×1
+- rpc Overview · ×1
+- rsqrt · ×1
+- run · ×1
+- run_on · ×1
+- safe_embedding_lookup_sparse · ×1
+- sample_distorted_bounding_box · ×1
+- saturate_cast · ×1
+- save · ×1
+- save_img · ×1
+- save_model · ×1
+- saved_model Overview · ×1
+- scalar · ×1
+- scalar_mul · ×1
+- scale_regularization_loss · ×1
+- scan · ×1
+- scatter_add · ×1
+- scatter_div · ×1
+- scatter_max · ×1
+- scatter_min · ×1
+- scatter_mul · ×1
+- scatter_nd · ×1
+- scatter_nd_add · ×1
+- scatter_nd_sub · ×1
+- scatter_sub · ×1
+- scatter_update · ×1
+- schedules · ×1
+- schedules Overview · ×1
+- scikit_learn Overview · ×1
+- sdca_fprint · ×1
+- sdca_optimizer · ×1
+- sdca_shrink_l1 · ×1
+- searchsorted · ×1
+- seed · ×1
+- segment_ids_to_row_splits · ×1
+- segment_max · ×1
+- segment_mean · ×1
+- segment_min · ×1
+- segment_prod · ×1
+- segment_sqrt_n · ×1
+- segment_sum · ×1
+- select · ×1
+- selu · ×1
+- sensitivity_at_specificity · ×1
+- sequence Overview · ×1
+- sequence_categorical_column_with_hash_bucket · ×1
+- sequence_categorical_column_with_identity · ×1
+- sequence_categorical_column_with_vocabulary_file · ×1
+- sequence_categorical_column_with_vocabulary_list · ×1
+- sequence_mask · ×1
+- serialize · ×1
+- server Overview · ×1
+- service Overview · ×1
+- serving_embedding_lookup · ×1
+- set_default · ×1
+- set_diag · ×1
+- set_epsilon · ×1
+- set_experimental_options · ×1
+- set_floatx · ×1
+- set_inter_op_parallelism_threads · ×1
+- set_intra_op_parallelism_threads · ×1
+- set_jit · ×1
+- set_keras_style · ×1
+- set_log_device_placement · ×1
+- set_logical_device_configuration · ×1
+- set_random_seed · ×1
+- set_seed · ×1
+- set_session · ×1
+- set_soft_device_placement · ×1
+- set_synchronous_execution · ×1
+- set_verbosity · ×1
+- setdiff1d · ×1
+- sets Overview · ×1
+- shape · ×1
+- shape_n · ×1
+- shard · ×1
+- sharded_save · ×1
+- shared_embedding_columns · ×1
+- shuffle · ×1
+- shuffle_batch · ×1
+- shutdown_accelerator_system · ×1
+- shutdown_system · ×1
+- sigmoid · ×1
+- sigmoid_cross_entropy_with_logits · ×1
+- sign · ×1
+- signal Overview · ×1
+- signature_constants Overview · ×1
+- signature_def_utils Overview · ×1
+- signbit · ×1
+- silu · ×1
+- simple_save · ×1
+- sin · ×1
+- sinc · ×1
+- sinh · ×1
+- size · ×1
+- skipgrams · ×1
+- slice · ×1
+- slogdet · ×1
+- smart_resize · ×1
+- snapshot · ×1
+- sobel_edges · ×1
+- sobol_sample · ×1
+- softmax · ×1
+- softmax_cross_entropy_with_logits · ×1
+- softmax_cross_entropy_with_logits_v2 · ×1
+- softplus · ×1
+- softsign · ×1
+- solve · ×1
+- sort · ×1
+- space_to_batch · ×1
+- space_to_depth · ×1
+- sparse Overview · ×1
+- sparse_add · ×1
+- sparse_average_precision_at_k · ×1
+- sparse_categorical_accuracy · ×1
+- sparse_categorical_crossentropy · ×1
+- sparse_concat · ×1
+- sparse_matmul · ×1
+- sparse_merge · ×1
+- sparse_reduce_max_sparse · ×1
+- sparse_reduce_sum_sparse · ×1
+- sparse_softmax_cross_entropy · ×1
+- sparse_softmax_cross_entropy_with_logits · ×1
+- sparse_split · ×1
+- sparse_to_dense · ×1
+- sparse_top_k_categorical_accuracy · ×1
+- special Overview · ×1
+- specificity_at_sensitivity · ×1
+- spectral Overview · ×1
+- spence · ×1
+- split · ×1
+- split_dataset · ×1
+- sqrt · ×1
+- sqrtm · ×1
+- square · ×1
+- squared_hinge · ×1
+- squeeze · ×1
+- ssim · ×1
+- ssim_multiscale · ×1
+- stack · ×1
+- stack_dynamic_partitions · ×1
+- standard_normal · ×1
+- start · ×1
+- stat · ×1
+- stateless_gamma · ×1
+- stateless_parameterized_truncated_normal · ×1
+- stateless_random_brightness · ×1
+- stateless_random_contrast · ×1
+- stateless_random_flip_left_right · ×1
+- stateless_random_flip_up_down · ×1
+- stateless_random_jpeg_quality · ×1
+- stateless_random_saturation · ×1
+- stateless_sample_distorted_bounding_box · ×1
+- stateless_split · ×1
+- stateless_truncated_normal · ×1
+- static_bidirectional_rnn · ×1
+- static_rnn · ×1
+- std · ×1
+- step · ×1
+- stft · ×1
+- stop · ×1
+- stop_gradient · ×1
+- stop_if_no_decrease_hook · ×1
+- stop_if_no_increase_hook · ×1
+- str · ×1
+- strided_slice · ×1
+- string_ · ×1
+- string_split · ×1
+- strings Overview · ×1
+- strip · ×1
+- substr · ×1
+- subtract · ×1
+- sum · ×1
+- summary Overview · ×1
+- svd · ×1
+- swapaxes · ×1
+- swish · ×1
+- switch_case · ×1
+- sysconfig Overview · ×1
+- tag_constants Overview · ×1
+- take · ×1
+- take_along_axis · ×1
+- take_while · ×1
+- tan · ×1
+- tanh · ×1
+- tensor_diag · ×1
+- tensor_float_32_execution_enabled · ×1
+- tensor_scatter_nd_update · ×1
+- tensor_shape_from_node_def_name · ×1
+- tensor_summary · ×1
+- tensordot · ×1
+- tensorrt Overview · ×1
+- test Overview · ×1
+- text · ×1
+- text Overview · ×1
+- text_dataset_from_directory · ×1
+- text_wrap · ×1
+- tf Overview · ×1
+- tf.audio Overview · ×1
+- tf.autodiff Overview · ×1
+- tf.autograph Overview · ×1
+- tf.bitwise Overview · ×1
+- tf.compat Overview · ×1
+- tf.config Overview · ×1
+- tf.data Overview · ×1
+- tf.debugging Overview · ×1
+- tf.distribute Overview · ×1
+- tf.dtypes Overview · ×1
+- tf.errors Overview · ×1
+- tf.estimator Overview · ×1
+- tf.experimental Overview · ×1
+- tf.feature_column Overview · ×1
+- tf.graph_util Overview · ×1
+- tf.image Overview · ×1
+- tf.io Overview · ×1
+- tf.keras Overview · ×1
+- tf.linalg Overview · ×1
+- tf.lite Overview · ×1
+- tf.lookup Overview · ×1
+- tf.math Overview · ×1
+- tf.mlir Overview · ×1
+- tf.nest Overview · ×1
+- tf.nn Overview · ×1
+- tf.optimizers · ×1
+- tf.profiler Overview · ×1
+- tf.quantization Overview · ×1
+- tf.queue Overview · ×1
+- tf.ragged Overview · ×1
+- tf.random Overview · ×1
+- tf.raw_ops Overview · ×1
+- tf.saved_model Overview · ×1
+- tf.sets Overview · ×1
+- tf.signal Overview · ×1
+- tf.sparse Overview · ×1
+- tf.strings Overview · ×1
+- tf.summary Overview · ×1
+- tf.sysconfig Overview · ×1
+- tf.test Overview · ×1
+- tf.tpu Overview · ×1
+- tf.train Overview · ×1
+- tf.types Overview · ×1
+- tf.version Overview · ×1
+- tf.xla Overview · ×1
+- theme · ×1
+- threading Overview · ×1
+- tile · ×1
+- timeseries_dataset_from_array · ×1
+- timestamp · ×1
+- to_bfloat16 · ×1
+- to_categorical · ×1
+- to_code · ×1
+- to_complex128 · ×1
+- to_complex64 · ×1
+- to_dense · ×1
+- to_dlpack · ×1
+- to_double · ×1
+- to_float · ×1
+- to_graph · ×1
+- to_hash_bucket · ×1
+- to_indicator · ×1
+- to_int32 · ×1
+- to_int64 · ×1
+- to_number · ×1
+- to_variant · ×1
+- toco_convert · ×1
+- top_k · ×1
+- top_k_categorical_accuracy · ×1
+- torch · ×1
+- torch.__config__ · ×1
+- torch.__future__ · ×1
+- torch._logging · ×1
+- torch.amp · ×1
+- torch.autograd · ×1
+- torch.backends · ×1
+- torch.compiler · ×1
+- torch.cpu · ×1
+- torch.cuda · ×1
+- torch.distributed · ×1
+- torch.distributed.algorithms.join · ×1
+- torch.distributed.checkpoint · ×1
+- torch.distributed.elastic · ×1
+- torch.distributed.fsdp · ×1
+- torch.distributed.optim · ×1
+- torch.distributed.tensor.parallel · ×1
+- torch.distributions · ×1
+- torch.export · ×1
+- torch.fft · ×1
+- torch.func · ×1
+- torch.futures · ×1
+- torch.fx · ×1
+- torch.fx.experimental · ×1
+- torch.hub · ×1
+- torch.jit · ×1
+- torch.library · ×1
+- torch.linalg · ×1
+- torch.masked · ×1
+- torch.monitor · ×1
+- torch.mps · ×1
+- torch.nested · ×1
+- torch.nn · ×1
+- torch.nn.attention · ×1
+- torch.nn.functional · ×1
+- torch.nn.init · ×1
+- torch.onnx · ×1
+- torch.optim · ×1
+- torch.optim How to use an optimizer Constructing it · ×1
+- torch.optim.lr_scheduler · ×1
+- torch.optim.lr_scheduler.ReduceLROnPlateau · ×1
+- torch.optim.swa_utils · ×1
+- torch.overrides · ×1
+- torch.package · ×1
+- torch.profiler · ×1
+- torch.random · ×1
+- torch.signal · ×1
+- torch.sparse · ×1
+- torch.special · ×1
+- torch.testing · ×1
+- torch.utils · ×1
+- torch.utils.benchmark · ×1
+- torch.utils.bottleneck · ×1
+- torch.utils.checkpoint · ×1
+- torch.utils.cpp_extension · ×1
+- torch.utils.data · ×1
+- torch.utils.deterministic · ×1
+- torch.utils.dlpack · ×1
+- torch.utils.jit · ×1
+- torch.utils.mobile_optimizer · ×1
+- torch.utils.model_zoo · ×1
+- torch.utils.tensorboard · ×1
+- torch.xpu · ×1
+- torch::deploy · ×1
+- torchaudio · ×1
+- torchtext · ×1
+- torchvision · ×1
+- total_variation · ×1
+- tpu Overview · ×1
+- trace · ×1
+- trace_export · ×1
+- trace_off · ×1
+- trace_on · ×1
+- track_tf1_style_variables · ×1
+- train Overview · ×1
+- transpose · ×1
+- tri · ×1
+- tril · ×1
+- triu · ×1
+- true_divide · ×1
+- true_negatives · ×1
+- true_negatives_at_thresholds · ×1
+- true_positives · ×1
+- true_positives_at_thresholds · ×1
+- truediv · ×1
+- truncated_normal_initializer · ×1
+- truncatediv · ×1
+- truncatemod · ×1
+- tuple · ×1
+- types Overview · ×1
+- uint16 · ×1
+- uint32 · ×1
+- uint64 · ×1
+- uint8 · ×1
+- unbatch · ×1
+- unicode_ · ×1
+- unicode_decode · ×1
+- unicode_decode_with_offsets · ×1
+- unicode_encode · ×1
+- unicode_script · ×1
+- unicode_split · ×1
+- unicode_split_with_offsets · ×1
+- uniform · ×1
+- uniform_candidate_sampler · ×1
+- uniform_unit_scaling_initializer · ×1
+- union · ×1
+- unique · ×1
+- unpack · ×1
+- unpack_x_y_sample_weight · ×1
+- unravel_index · ×1
+- unstack · ×1
+- upper · ×1
+- user_ops Overview · ×1
+- utils Overview · ×1
+- v1 Overview · ×1
+- validator · ×1
+- vander · ×1
+- var · ×1
+- variable_axis_size_partitioner · ×1
+- variable_scope · ×1
+- vdot · ×1
+- vectorized_map · ×1
+- verify_tensor_all_finite · ×1
+- version Overview · ×1
+- vgg16 Overview · ×1
+- vgg19 Overview · ×1
+- vlog · ×1
+- vorbis_window · ×1
+- vsplit · ×1
+- vstack · ×1
+- walk · ×1
+- warm_start · ×1
+- warmstart_embedding_matrix · ×1
+- warn · ×1
+- warning · ×1
+- weighted_categorical_column · ×1
+- weighted_cross_entropy_with_logits · ×1
+- where · ×1
+- while_loop · ×1
+- with_eager_op_as_function · ×1
+- wrap_function · ×1
+- wrappers Overview · ×1
+- write · ×1
+- write_file · ×1
+- write_graph · ×1
+- write_op_log · ×1
+- www.lfprojects.org/policies/ · ×1
+- www.linuxfoundation.org/policies/ · ×1
+- xception Overview · ×1
+- xdivy · ×1
+- xla Overview · ×1
+- xlog1py · ×1
+- xlogy · ×1
+- xw_plus_b · ×1
+- yiq_to_rgb · ×1
+- yuv_to_rgb · ×1
+- zero_fraction · ×1
+- zeros · ×1
+- zeros_like · ×1
+- zeta · ×1
+- 🔧 Contrib · ×1
+- 🖼️ Example gallery · ×1
+- 🚀 Getting started · ×1
+- 🛠️ Development · ×1
+- 🧪 Experimental · ×1
+

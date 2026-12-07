@@ -1,0 +1,384 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## software-license · Name a software license
+- #AGPLv1.0 · ×1
+- #AGPLv3.0 · ×1
+- #ATTPublicLicense · ×1
+- #AcademicFreeLicense · ×1
+- #Aladdin · ×1
+- #Anti-996 · ×1
+- #Arphic · ×1
+- #ArtisticLicense · ×1
+- #ArtisticLicense2 · ×1
+- #BerkeleyDB · ×1
+- #CC-BY-NC · ×1
+- #CC-BY-ND · ×1
+- #CeCILL · ×1
+- #CeCILL-B · ×1
+- #CeCILL-C · ×1
+- #ClarifiedArtistic · ×1
+- #CommonPublicLicense10 · ×1
+- #Condor · ×1
+- #CryptixGeneralLicense · ×1
+- #Designs · ×1
+- #EUDataGrid · ×1
+- #EUPL-1.1 · ×1
+- #EUPL-1.2 · ×1
+- #Eiffel · ×1
+- #Expat · ×1
+- #Expat0 · ×1
+- #FDLOther · ×1
+- #Fonts · ×1
+- #FreeArt · ×1
+- #FreeBSD · ×1
+- #FreeBSDDL · ×1
+- #FreeDocumentationLicenses · ×1
+- #GNUAllPermissive · ×1
+- #GNUGPLv3 · ×1
+- #GNUVerbatim · ×1
+- #GPLCompatibleLicenses · ×1
+- #GPLFonts · ×1
+- #GPLIncompatibleLicenses · ×1
+- #GPLOther · ×1
+- #GPLv2 · ×1
+- #IPAFONT · ×1
+- #Jahia · ×1
+- #LGPLv2.1 · ×1
+- #LGPLv3 · ×1
+- #LPPL-1.2 · ×1
+- #LPPL-1.3a · ×1
+- #Lha · ×1
+- #Llama · ×1
+- #MPL-2.0 · ×1
+- #ModifiedBSD · ×1
+- #Ms-SS · ×1
+- #NetscapeJavaScript · ×1
+- #NoLicense · ×1
+- #Nokia · ×1
+- #NonFreeDocumentationLicenses · ×1
+- #NonFreeSoftwareLicenses · ×1
+- #ODbl · ×1
+- #OculusRiftSDK · ×1
+- #OpenContentL · ×1
+- #OpenPublicL · ×1
+- #OpenPublicationL · ×1
+- #OpenSSL · ×1
+- #OpinionLicenses · ×1
+- #OriginalBSD · ×1
+- #OtherLicenses · ×1
+- #PHP-3.01 · ×1
+- #PPL3a · ×1
+- #PerlLicense · ×1
+- #Phorum · ×1
+- #Plan9 · ×1
+- #PublicDomain · ×1
+- #Python · ×1
+- #Python1.6a2 · ×1
+- #PythonOld · ×1
+- #Ruby · ×1
+- #SGIFreeB · ×1
+- #Scilab · ×1
+- #Scratch · ×1
+- #Squeak · ×1
+- #StandardMLofNJ · ×1
+- #SunCommunitySourceLicense · ×1
+- #SunSolarisSourceCode · ×1
+- #SystemC-3.0 · ×1
+- #Truecrypt-3.0 · ×1
+- #Unicode · ×1
+- #Unicodev3 · ×1
+- #Unlicense · ×1
+- #UtahPublicLicense · ×1
+- #Vim · ×1
+- #Watcom · ×1
+- #WebM · ×1
+- #Wx · ×1
+- #Wxwind · ×1
+- #X11License · ×1
+- #XFree861.1License · ×1
+- #YaST · ×1
+- #Yahoo · ×1
+- #ZLib · ×1
+- #Zend · ×1
+- #Zero-BSD · ×1
+- #Zimbra · ×1
+- #Zope · ×1
+- #Zope2.0 · ×1
+- #anticapitalist · ×1
+- #apache1 · ×1
+- #apache1.1 · ×1
+- #apache2 · ×1
+- #apsl1 · ×1
+- #apsl2 · ×1
+- #bittorrent · ×1
+- #boost · ×1
+- #ccby · ×1
+- #ccbynd · ×1
+- #ccbysa · ×1
+- #clearbsd · ×1
+- #comclause · ×1
+- #cpol · ×1
+- #dsl · ×1
+- #eCos11 · ×1
+- #eCos2.0 · ×1
+- #ecfonts · ×1
+- #fdk · ×1
+- #freetype · ×1
+- #gnuplot · ×1
+- #hippocratic · ×1
+- #iMatix · ×1
+- #ijg · ×1
+- #imlib · ×1
+- #informal · ×1
+- #intel · ×1
+- #josl · ×1
+- #ksh93 · ×1
+- #lucent102 · ×1
+- #ms-pl · ×1
+- #ms-rl · ×1
+- #newOpenLDAP · ×1
+- #oldOpenLDAP · ×1
+- #which-cc · ×1
+- #xinetd · ×1
+- 4,934 Commits · ×1
+- <licensing@fsf.org> · ×1
+- <web-translators@gnu.org> · ×1
+- = LICENSES = · ×1
+- ABOUT GNU · ×1
+- AUDIO & VIDEO · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Associations · ×1
+- BACK TO TOP · ×1
+- BACK TO TOP ▲ · ×1
+- BSD+Patent · ×1
+- BSD-Inferno-Nettverk · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CONTRIBUTING.md · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Checklist · ×1
+- ClearlyDefined · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DOCS · ×1
+- Deutsch · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- EDUCATION · ×1
+- Endorsements · ×1
+- English · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Expat · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Fork 408 · ×1
+- FreeBSD · ×1
+- GNU ART · ×1
+- GNU GPL · ×1
+- GNU'S WHO? · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- HARDWARE · ×1
+- HELP GNU · ×1
+- Healthcare · ×1
+- Insights · ×1
+- Integrations · ×1
+- International · ×1
+- Introduction · ×1
+- Issues 79 · ×1
+- LICENSES · ×1
+- License · ×1
+- Licenses · ×1
+- Licensing · ×1
+- LinkedIn · ×1
+- Makefile · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Mastodon · ×1
+- Name · ×1
+- Newsletter · ×1
+- Non-Reusable · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OSAID 1.0 · ×1
+- PHILOSOPHY · ×1
+- Partners · ×1
+- Plan S · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Programs · ×1
+- Projects · ×1
+- Pull requests 22 · ×1
+- README · ×1
+- README.md · ×1
+- RELEASE-HISTORY.md · ×1
+- RELEASE-NOTES.md · ×1
+- Readme · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- SOFTWARE · ×1
+- SOFTWARE DIRECTORY · ×1
+- SPDX License List · ×1
+- SPDX Specification · ×1
+- SPDX license-list-data repository · ×1
+- SPDX meetings repo · ×1
+- SPDX tools · ×1
+- SPDX-License-identifier · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See RELEASE-NOTES.md for a summary of each release · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Skip · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Sponsors · ×1
+- Star 512 · ×1
+- Startups · ×1
+- Status · ×1
+- Superseded · ×1
+- Support Customer support · ×1
+- Tags · ×1
+- Terms · ×1
+- Timeline · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Türkçe · ×1
+- Uncategorized · ×1
+- Unicode · ×1
+- View all files · ×1
+- Why GitHub · ×1
+- admissions · ×1
+- adopt it · ×1
+- artificial intelligence · ×1
+- auto-comment.yaml · ×1
+- better to copyleft your code · ×1
+- biological · ×1
+- cannot sell copies of the software · ×1
+- català · ×1
+- clarify the article · ×1
+- clear categories · ×1
+- clear search · ×1
+- compatible · ×1
+- confusing or unclear · ×1
+- contests · ×1
+- copyleft · ×1
+- copyright · ×1
+- data files · ×1
+- denying freedoms 2 and 3 in some cases · ×1
+- different license · ×1
+- editorconfig · ×1
+- educational resources · ×1
+- equivalentwords.txt · ×1
+- español · ×1
+- expected-warnings.json · ×1
+- for special circumstances only · ×1
+- four essential freedoms · ×1
+- français · ×1
+- free documentation · ×1
+- free programs that do the same job · ×1
+- free software · ×1
+- free-software license · ×1
+- free-software license comparison · ×1
+- gitattributes · ×1
+- github · ×1
+- gitignore · ×1
+- goneall.gpg · ×1
+- hardware · ×1
+- https://lists.spdx.org/g/Spdx-legal · ×1
+- https://spdx.org/ids · ×1
+- improve it · ×1
+- in the public domain · ×1
+- inline citations · ×1
+- intellectual property · ×1
+- it should not be used on software · ×1
+- italiano · ×1
+- libselinux public domain notice · ×1
+- license compatibility · ×1
+- license review process · ×1
+- license violation page · ×1
+- license-list-XML · ×1
+- licensing@fsf.org · ×1
+- make software safe from patents · ×1
+- making a donation · ×1
+- not compatible · ×1
+- only in special circumstances · ×1
+- open content · ×1
+- open-door policy · ×1
+- open-source · ×1
+- original research · ×1
+- our FAQ · ×1
+- permissive · ×1
+- polski · ×1
+- practical problems · ×1
+- protection · ×1
+- recommend that you keep your changes under the same license · ×1
+- recommendations · ×1
+- rename-license · ×1
+- requirements.txt · ×1
+- restricts what jobs users can use the software for · ×1
+- schema · ×1
+- series of 25-odd uses · ×1
+- short identifiers in your source code · ×1
+- software · ×1
+- software licenses · ×1
+- software patent debate · ×1
+- source code · ×1
+- spdx · ×1
+- spdx.org/licenses · ×1
+- src · ×1
+- synthesis · ×1
+- talk page · ×1
+- terms of use · ×1
+- test · ×1
+- test-one-license · ×1
+- the latest version · ×1
+- to use a copyleft license · ×1
+- top of page · ×1
+- trademark · ×1
+- trolling · ×1
+- validate-schema.py · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- welcome knowledgeable volunteers · ×1
+- zlib/libpng license · ×1
+- {title} · ×1
+- čeština · ×1
+

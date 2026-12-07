@@ -112,6 +112,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/scheduling-algorithm.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:15 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): Borg (Borg is Google's cluster manager, a product/system, not an algorithm. The source line is the paper title 'Large-scale cluster management at Google with Borg', and the scope lists bin-packing as in Borg as the algorithm, not Borg itself.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Drift plus penalty, DRM scheduler, Tokio scheduler, Fixed-priority preemptive, Two-level scheduling.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/scheduling-algorithm.md: 3.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:44 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Aging (Aging is a technique (raising priority of waiting tasks to prevent starvation) used within priority schedulers, not a standalone named scheduling algorithm or policy. Though it appears in Wikipedia's Processor scheduling algorithms category, it is a mechanism rather than a scheduler that picks the next task. Race tier would also be too deep for such a commonly taught concept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): 4BSD scheduler.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/scheduling-algorithm.md: 4.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

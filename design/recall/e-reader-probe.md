@@ -1,0 +1,137 @@
+# Head-recall probe: e-reader (Name an e-reader)
+
+Head (28 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 86% playable, bar 80%. All depths: 71 of 113 real probe answers are playable (63%); 42 only in the Inbox; 0 new ones added to the Inbox; 8 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Android-based e-ink readers: Boox Note, Boox Leaf, Boox Page, Boox Poke, Boox Nova, Boox Tab, Boox Palma, Boox Max, Boox Tab X, Boox Note Air, Likebook, Bigme, Inkbook, Boox Mira, Hisense A5
+- E-paper notetakers: Supernote, Onyx Boox Note, Fujitsu Quaderno, Huawei MatePad Paper, Lenovo Smart Paper, Mobiscribe, Remarkable Paper Pro Move, Boogie Board
+- Historical dedicated readers: Gemstar eBook, Sony Librié, iRex DR1000, Everybook, Plastic Logic Que, Skiff Reader, Txtr Beagle, Kyobo eBook, Hanvon WISEreader, Tolino Page, Sony PRS-505, Sony Reader Pocket Edition, Sony Reader Touch Edition, Sony Reader Daily Edition, Amazon Kindle 1, Zeepad, Ectaco Jetbook Lite, Kindle Fire HD
+- Mainstream e-ink reader lines: Kobo Sage, Kobo Elipsa, Kobo Nia, PocketBook Touch, Tolino Shine, Tolino Vision, Tolino Epos, Kobo Vox, Kobo Arc
+- Named sub-lines of a brand: Kindle Kids, Kindle Paperwhite Signature Edition, Kindle Paperwhite Kids, Kobo Aura Edition 2, Kobo Elipsa 2E, Kindle Basic, Nook GlowLight 4, Nook GlowLight 3, Kindle Oasis 3, Kindle 2, Kindle Fire
+
+## Inbox only (rejected in play until promoted)
+- Kobo Sage
+- Kobo Elipsa
+- Kobo Nia
+- PocketBook Touch
+- Tolino Shine
+- Tolino Vision
+- Tolino Epos
+- Boox Note
+- Boox Leaf
+- Boox Page
+- Boox Poke
+- Boox Nova
+- Boox Tab
+- Boox Palma
+- Boox Max
+- Boox Tab X
+- Boox Note Air
+- Likebook
+- Bigme
+- Inkbook
+- Supernote
+- Onyx Boox Note
+- Fujitsu Quaderno
+- Huawei MatePad Paper
+- Lenovo Smart Paper
+- Mobiscribe
+- Remarkable Paper Pro Move
+- Kindle Kids
+- Kindle Paperwhite Signature Edition
+- Kindle Paperwhite Kids
+- Kobo Aura Edition 2
+- Kobo Elipsa 2E
+- Gemstar eBook
+- Sony Librié
+- iRex DR1000
+- Everybook
+- Plastic Logic Que
+- Skiff Reader
+- Txtr Beagle
+- Kyobo eBook
+- Hanvon WISEreader
+- Tolino Page
+
+## Judged
+- Kobo Vox (×1): not an answer: It was an Android LCD tablet, not a dedicated e-ink reader.
+- Kobo Arc (×1): not an answer: It was a general-purpose Android tablet, which is out of scope.
+- Boox Mira (×1): not an answer: Mira is an e-ink monitor, not a reader or notetaker.
+- Hisense A5 (×1): not an answer: It is an e-ink Android phone, not a named dedicated e-reader line.
+- Boogie Board (×1): not an answer: Boogie Boards are LCD writing tablets, not e-paper readers or notetakers.
+- Kindle Basic (×1): the model's name 'Kindle' is already in the bank: It is the entry-level Kindle model and matches the Kindle line.
+- Nook GlowLight 4 (×1): the model's name 'Nook GlowLight' is already in the bank: A generation of the Nook GlowLight sub-line, which matches the Nook line.
+- Nook GlowLight 3 (×1): the model's name 'Nook GlowLight' is already in the bank: A generation of the Nook GlowLight sub-line, which matches the Nook line.
+- Kindle Oasis 3 (×1): the model's name 'Kindle Oasis' is already in the bank: A generation label that matches the Kindle Oasis sub-line.
+- Kindle 2 (×1): the model's name 'Kindle' is already in the bank: A generation label that matches the Kindle line.
+- Kindle Fire (×1): not an answer: Fire devices are general-purpose tablets, which are out of scope.
+- Sony PRS-505 (×1): the model's name 'Sony Reader' is already in the bank: A model number of the Sony Reader line, so it matches that line.
+- Sony Reader Pocket Edition (×1): the model's name 'Sony Reader' is already in the bank: A Sony Reader model (PRS-300) that matches the line.
+- Sony Reader Touch Edition (×1): the model's name 'Sony Reader' is already in the bank: A Sony Reader model (PRS-600) that matches the line.
+- Sony Reader Daily Edition (×1): the model's name 'Sony Reader' is already in the bank: A Sony Reader model (PRS-900) that matches the line.
+- Amazon Kindle 1 (×1): the model's name 'Kindle' is already in the bank: The first-generation Kindle, which matches the Kindle line.
+- Zeepad (×1): not an answer: It is a generic Android tablet, not a known e-reader line.
+- Ectaco Jetbook Lite (×1): the model's name 'Ectaco Jetbook' is already in the bank: Jetbook is Ectaco's line of dedicated e-ink readers, and the Lite is a model in it.
+- Kindle Fire HD (×1): not an answer: It is a general-purpose tablet, which is out of scope.
+
+## Covered
+- Kindle
+- Kobo
+- Nook
+- Sony Reader
+- PocketBook
+- Tolino
+- Nook Glowlight
+- Nook Simple Touch
+- Kindle Keyboard
+- Kindle DX
+- Kindle Touch
+- Kindle Voyage
+- Kindle Colorsoft
+- Kobo Aura
+- Kobo Glo
+- Kobo Touch
+- Kobo Mini
+- Bookeen Cybook
+- Nook Color
+- Kindle Oasis
+- Kindle Paperwhite
+- Kobo Clara
+- Kobo Libra
+- Kobo Forma
+- Kobo Aura H2O
+- PocketBook InkPad
+- PocketBook Era
+- Onyx Boox
+- Boox Go
+- reMarkable
+- Kindle Scribe
+- Sony Digital Paper
+- Kobo Libra Colour
+- ReMarkable Paper Pro
+- Kindle Scribe Colorsoft
+- Kobo Aura One
+- Kobo Glo HD
+- Kobo Touch 2.0
+- Kobo Clara Colour
+- Kobo Clara BW
+- Nook GlowLight Plus
+- Rocket eBook
+- SoftBook
+- iRex iLiad
+- Cybook
+- Hanlin eReader
+- Franklin eBookMan
+- Ectaco jetBook
+- Iliad Book
+- Sony Data Discman
+- Foxit eSlick
+- Barnes & Noble Nook 1st Edition
+- Pandigital Novel
+- Entourage eDGe
+- Alex eReader
+- Astak EZ Reader
+- Bebook
+- Cool-er
+- Papyre
+- Bookeen Opus

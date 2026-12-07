@@ -153,3 +153,21 @@ Bit Flip:
 | links | done | 17 |
 | precision | done | 17 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Adaptive Simpson's method, Chebyshev quadrature, Chebyshev–Radau quadrature, Gregory's formula, Lebedev quadrature, Patterson quadrature, Rectangle rule, Romberg's method, Woolhouse's Formulas.
+- Folded into an existing answer as an alias (3): Composite Simpson's rule -> Simpson's rule, Composite trapezoidal rule -> trapezoidal rule, Double-exponential quadrature -> tanh–sinh quadrature.
+- Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 7.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/numerical-quadrature-rule.md: 12.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).

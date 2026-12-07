@@ -378,3 +378,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 5 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): JTACS, D-AMPS, 1xEV-DV, WiMAX, UMB, Flash-OFDM, EC-GSM-IoT.
+- Folded into an existing answer as an alias (1): EDGE Evolution -> EDGE.
+- Rejected to design/inbox-rejected/mobile-network-standard.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

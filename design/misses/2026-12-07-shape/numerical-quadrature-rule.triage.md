@@ -1,0 +1,265 @@
+# Missed-guess triage: numerical-quadrature-rule.md (2026-12-07)
+
+## numerical-quadrature-rule · Name a numerical quadrature rule
+
+- rectangle rule (×1): already in the bank
+- 10.1006/jcph.1996.0258 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1007/BF01535429 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1007/s11075-022-01297-9 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1016/S0377-0427 (×1): not an answer: An incomplete DOI prefix, not a named quadrature rule.
+- 10.1016/j.jco.2017.10.002 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1023/A:1022318402393 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1090/S0025-5718-1968-0228171-0 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1090/S0025-5718-1970-0285117-6 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1090/S0025-5718-1973-0331730-X (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1090/S0025-5718-69-99647-1 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.1090/s0025-5718-1965-0178569-1 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 10.24874/jsscm.2017.11.01.02 (×1): not an answer: A DOI is a paper identifier, not a named quadrature rule.
+- 1971JEnMa...5....1P (×1): not an answer: An ADS bibcode for a journal article, not a named quadrature rule.
+- 1991CoPhC..66..271S (×1): not an answer: An ADS bibcode for a journal article, not a named quadrature rule.
+- 1996JCoPh.129..406Y (×1): not an answer: An ADS bibcode for a journal article, not a named quadrature rule.
+- 2001JCoAM.127..201L (×1): not an answer: An ADS bibcode for a journal article, not a named quadrature rule.
+- ALGLIB (×1): not an answer: A numerical library name; it contains integration routines but is not itself a quadrature rule.
+- Abramowitz (×1): not an answer: A surname tied to the Abramowitz and Stegun reference book, not a quadrature rule.
+- AccuracyWarning (×1): not an answer: A warning class name, not a quadrature rule.
+- Algebra (×1): not an answer: A broad mathematical field, not a quadrature rule.
+- Ansatz (×1): not an answer: A general modelling term, not a quadrature rule.
+- Archimedes (×1): not an answer: A person; his quadrature methods are historical and not a named numerical rule.
+- Archived (×1): not an answer: A status word, not a quadrature rule.
+- Arithmetica (×1): not an answer: A title of a historical mathematics work, not a quadrature rule.
+- Astronomy (×1): not an answer: A field of science, not a quadrature rule.
+- Asymptotic (×1): not an answer: An asymptotic expansion or analysis term, not a quadrature rule.
+- Autonomous (×1): not an answer: A term for ODEs with no explicit time dependence, not a quadrature rule.
+- BDF (×1): not an answer: Backward differentiation formulas are multistep methods for ODEs, not quadrature.
+- Bibcode (×1): not an answer: An astronomical bibliographic identifier, unrelated to numerical integration.
+- Biology (×1): not an answer: A life-sciences subject, not a quadrature rule.
+- Boole (×1): the model's name "Boole's rule" is already in the bank: Boole's rule is a five-point Newton–Cotes quadrature rule.
+- Boyer (×1): **to the Inbox** (judge unsure) as Boyer (heisenbug): I do not recognise a quadrature rule by this name.
+- Calculus (×1): not an answer: A broad mathematical field, not a named quadrature rule.
+- Categories (×1): not an answer: A generic word with no link to quadrature rules.
+- Cauchy (×1): **to the Inbox** (judge unsure) as Cauchy (heisenbug): Cauchy names several integral results, but I cannot tell whether any is a named quadrature rule.
+- Chebyshev–Gauss (×1): **to the Inbox** as Chebyshev–Gauss (race): Gauss–Chebyshev quadrature is a named rule for weight 1/√(1−x²).
+- Chemistry (×1): not an answer: A natural science, not a quadrature rule.
+- Clairaut (×1): not an answer: Clairaut's equation is a differential equation, not a quadrature rule.
+- Classification (×1): not an answer: A generic word with no link to quadrature rules.
+- Contribute (×1): not an answer: A verb from page text, not a quadrature rule.
+- Contributions (×1): not an answer: Page text, not a quadrature rule.
+- Coupled (×1): not an answer: An adjective describing systems, not a quadrature rule.
+- Courant (×1): not an answer: Known for the CFL stability condition and as a person's name, not a quadrature rule.
+- Crank (×1): not an answer: A partial name, not a quadrature rule on its own.
+- Crank–Nicolson (×1): not an answer: A time-stepping scheme for PDEs, not a quadrature rule.
+- Created using Sphinx 3.1.2 (×1): not an answer: Documentation footer text, not a quadrature rule.
+- Cubature (×1): **to the Inbox** as Cubature (leak): Cubature is the established name for multidimensional quadrature rules.
+- DOP853 (×1): not an answer: The Dormand–Prince 8(5,3) integrator for ODEs, not a quadrature rule.
+- De Motu (×1): not an answer: A Latin title associated with Newton's mechanics, not a quadrature rule.
+- Decoupled (×1): not an answer: An adjective describing systems, not a quadrature rule.
+- Degree (×1): not an answer: Degree of precision is a property of a rule, not a named quadrature rule.
+- Delay (×1): not an answer: Not a quadrature rule or method.
+- DenseOutput (×1): not an answer: Dense output is an ODE solver interpolation feature, not an integration rule.
+- Depictions (×1): not an answer: Not a quadrature rule.
+- Difference (×1): not an answer: Too generic; finite difference is not a quadrature rule.
+- Differential-algebraic (×1): not an answer: Refers to a class of equations, not a quadrature rule.
+- Dirichlet (×1): not an answer: Dirichlet names boundary conditions and kernels, not a quadrature rule.
+- Docs (×1): not an answer: Not a quadrature rule.
+- Economics (×1): not an answer: Not a quadrature rule.
+- Engineering (×1): not an answer: Not a quadrature rule.
+- Eudoxus (×1): not an answer: The method of exhaustion is ancient geometry, not numerical integration from samples.
+- Euler (×1): **to the Inbox** (judge unsure) as Euler (leak): Euler-Maclaurin is related, but bare Euler is not itself a named quadrature rule.
+- Eves (×1): not an answer: Not a quadrature rule.
+- Exact (×1): not an answer: Not a named quadrature rule.
+- Examples (×1): not an answer: Not a quadrature rule.
+- Existence/uniqueness (×1): not an answer: A theorem topic from analysis, not a quadrature rule.
+- Exponential (×1): **to the Inbox** (judge unsure) as Exponential (race): Exponential quadrature exists in specialist literature, but the bare term is too generic to confirm.
+- Features (×1): not an answer: Not a quadrature rule.
+- Fluxions (×1): not an answer: Newton's old term for calculus, not a numerical quadrature rule.
+- Fourier (×1): not an answer: Fourier names transforms and series, not a named quadrature rule.
+- Fractional (×1): **to the Inbox** (judge unsure) as Fractional (race): Fractional-order quadrature appears in specialist papers, but the bare term is too generic to confirm.
+- GND (×1): **to the Inbox** (judge unsure) as GND (heisenbug): I do not recognise GND as a quadrature rule and cannot confirm it.
+- Galerkin (×1): not an answer: Galerkin is a finite element method for PDEs, not a quadrature rule.
+- Gauss (×1): **to the Inbox** as Gauss (off-by-one): Gaussian quadrature (Gauss-Legendre and related rules) is a standard named integration method.
+- Geology (×1): not an answer: Not a quadrature rule.
+- Geometry (×1): not an answer: Broad field of mathematics, not a named quadrature rule or method.
+- Gil (×1): not an answer: No known quadrature rule or method by this name.
+- Golub (×1): **to the Inbox** as Golub–Welsch algorithm (race): Golub–Welsch computes the nodes and weights of Gauss quadrature rules.
+- Green (×1): not an answer: Green's theorem is a result about line and area integrals, not a numerical quadrature rule.
+- Holonomic (×1): not an answer: A term from differential equations and D-modules, not a quadrature rule.
+- Homogeneous (×1): not an answer: A generic mathematical adjective, not a named quadrature rule.
+- Hrennikoff (×1): not an answer: Hrennikoff's method is a structural-analysis lattice method, not a quadrature rule.
+- ISBN (×1): not an answer: Book identifier standard, unrelated to numerical integration.
+- Inertia (×1): not an answer: A physics concept, not a quadrature rule.
+- Inspection (×1): not an answer: A generic word, not a quadrature rule.
+- Integral (×1): not an answer: The general concept being approximated, not a named rule.
+- Integrating functions (×1): not an answer: A generic phrase, not a named quadrature rule.
+- Integration (×1): not an answer: A generic term, not a named quadrature rule.
+- Integration and ODEs (×1): not an answer: A topic heading, not a named quadrature rule.
+- IntegrationWarning (×1): not an answer: A SciPy warning class, not a quadrature rule.
+- Integro-differential (×1): not an answer: A class of equations, not a quadrature rule.
+- International (×1): not an answer: A generic word, not a quadrature rule.
+- Interpolation (×1): not an answer: A general technique; named rules built on it are answers, but the bare term is not.
+- Interval (×1): not an answer: A generic mathematical term, not a named quadrature rule.
+- JSTOR (×1): not an answer: Academic journal archive, unrelated to numerical integration.
+- Jacobi (×1): the model's name 'Gauss–Jacobi quadrature' is already in the bank: Gauss–Jacobi quadrature is a named rule for weighted integrals using Jacobi polynomial nodes.
+- Japan (×1): not an answer: A country, not a quadrature rule.
+- Jeffreys (×1): not an answer: Jeffreys prior is a statistics concept, not a quadrature rule.
+- Jupiter (×1): not an answer: A planet, not a quadrature rule.
+- Kovalevskaya (×1): not an answer: Refers to a mathematician and PDE theorems, not a quadrature rule.
+- Kutta (×1): **to the Inbox** as Kutta's 3/8 rule (race): Kutta's 3/8 rule is a Newton–Cotes quadrature rule for approximating definite integrals.
+- LCCN (×1): not an answer: Library of Congress Control Number, an identifier system, not a quadrature method.
+- LSODA (×1): not an answer: An ODE solver, not a rule for numerical integration from samples.
+- Lagrange (×1): not an answer: Lagrange interpolation underlies some rules, but 'Lagrange' is not a named quadrature rule.
+- Laplace (×1): not an answer: Laplace's name attaches to transforms and asymptotic methods, not a quadrature rule.
+- Last updated on Dec 31 (×1): not an answer: Page text, not a quadrature rule.
+- Legendre (×1): the model's name 'Gauss–Legendre quadrature' is already in the bank: Short for Gauss–Legendre quadrature, a named rule using Legendre polynomial nodes.
+- Leibniz (×1): not an answer: Leibniz's names attach to the integral rule for differentiation and the pi series, not quadrature rules.
+- Lindelöf (×1): not an answer: Lindelöf is a topology concept, not a quadrature rule.
+- Linear (×1): not an answer: A generic word, not a named quadrature rule.
+- Liouville (×1): not an answer: Liouville's names attach to theorems in analysis, not quadrature rules.
+- Lipschitz (×1): not an answer: A continuity condition, not a quadrature rule.
+- Lyapunov (×1): not an answer: Lyapunov stability concepts, not quadrature rules.
+- MATLAB (×1): not an answer: A software environment, not a quadrature rule.
+- MR (×1): not an answer: Abbreviation unrelated to quadrature, such as Mathematical Reviews.
+- MathWorld (×1): not an answer: A reference website, not a quadrature rule.
+- Mathematicians (×1): not an answer: A generic word for people, not a quadrature rule.
+- Moler (×1): not an answer: Cleve Moler is known for MATLAB, not for a quadrature rule.
+- Namesake (×1): not an answer: A generic word, not a quadrature rule.
+- National (×1): not an answer: A generic word, not a quadrature rule.
+- Neumann (×1): not an answer: Neumann's names attach to series and boundary conditions, not quadrature rules.
+- Newton (×1): the model's name 'Newton–Cotes formulas' is already in the bank: Partial name for the Newton–Cotes family of quadrature rules.
+- Newtonianism (×1): not an answer: A philosophical or physical doctrine, not a quadrature rule.
+- Newton–Cotes (×1): the model's name 'Newton–Cotes formulas' is already in the bank: The Newton–Cotes formulas are a named family of quadrature rules using equally spaced samples.
+- Nicolson (×1): not an answer: Crank–Nicolson is a PDE time-stepping scheme, not a quadrature rule.
+- Non-linear (×1): not an answer: Describes a class of problems, not a named quadrature rule.
+- Nonhomogeneous (×1): not an answer: A term from differential equations, not a quadrature rule.
+- Notation (×1): not an answer: Not a named rule or method.
+- OdeSolution (×1): not an answer: Output object of ODE solvers, not a quadrature rule.
+- OdeSolver (×1): not an answer: Solvers for ordinary differential equations, not definite integrals.
+- Old API (×1): not an answer: Not a named rule or method.
+- Olver (×1): not an answer: A person's surname with no quadrature rule attached.
+- Operations (×1): not an answer: Generic word, not a named rule.
+- Operator (×1): not an answer: Generic term, not a named quadrature rule.
+- Opticks (×1): not an answer: Newton's book on optics, unrelated to quadrature.
+- Order (×1): not an answer: Generic term; the order of a rule is not a named rule.
+- Ordinary (×1): not an answer: Fragment of 'ordinary differential equation', not a rule.
+- Other (×1): not an answer: Not a named rule or method.
+- Partial (×1): not an answer: Fragment of 'partial differential equation', not a rule.
+- People (×1): not an answer: Not a named rule or method.
+- Periodic (×1): not an answer: Only a property; 'periodic trapezoidal rule' would be needed.
+- Petrov–Galerkin (×1): not an answer: A projection method for PDEs, not a quadrature rule.
+- Physics (×1): not an answer: A field of science, not a quadrature rule.
+- Picard (×1): not an answer: Picard iteration is for ODEs and integral equations, not numerical quadrature.
+- Prentice-Hall (×1): not an answer: A publisher, not a quadrature rule.
+- Press (×1): not an answer: Surname of a Numerical Recipes author, not a rule.
+- Principia (×1): not an answer: Newton's Principia, unrelated to quadrature.
+- Publications (×1): not an answer: Generic word, not a rule.
+- Pythagorean (×1): not an answer: Refers to the theorem, not a quadrature rule.
+- QUADPACK (×1): **to the Inbox** as QUADPACK (race): Fortran library of named automatic quadrature routines (e.g. QAGS, QAG) built on Gauss-Kronrod rules.
+- Quadrature (×1): not an answer: Generic term for numerical integration, not a specific named rule.
+- Quaestiones (×1): not an answer: Latin word, not a quadrature rule.
+- Quarteroni (×1): not an answer: Surname of a numerical analysis author, not a rule.
+- Queries (×1): not an answer: Generic word, not a quadrature rule.
+- RK23 (×1): not an answer: Bogacki–Shampine Runge–Kutta pair for solving ODEs, not definite integrals.
+- RK45 (×1): not an answer: Dormand–Prince Runge–Kutta pair for solving ODEs, not definite integrals.
+- Radau (×1): **to the Inbox** (judge unsure) as Radau (leak): Ambiguous: Gauss–Radau quadrature is a real rule, but Radau alone usually means the Radau IIA ODE method.
+- Related (×1): not an answer: Generic word, not a quadrature rule.
+- Relations (×1): not an answer: Generic word, not a quadrature rule.
+- Robin (×1): not an answer: Robin is a boundary condition type, not a quadrature rule.
+- Runge (×1): not an answer: Surname of a mathematician; the associated methods are ODE solvers, not quadrature rules.
+- Runge–Kutta (×1): not an answer: Family of methods for solving ODEs, not for definite integrals.
+- SciPy v1.6.0 Reference Guide (×1): not an answer: Documentation page title, not a rule.
+- SciPy.org (×1): not an answer: Website, not a rule.
+- Scope (×1): not an answer: Generic word, not a quadrature rule.
+- Solution (×1): not an answer: Generic word, not a quadrature rule.
+- Solutions (×1): not an answer: Generic word, not a quadrature rule.
+- Solving boundary value problems for ODE systems (×1): not an answer: SciPy documentation page title, not a rule.
+- Solving initial value problems for ODE systems (×1): not an answer: SciPy documentation page title, not a rule.
+- Solving initial value problems for ODE systems Old API (×1): not an answer: SciPy documentation page title, not a rule.
+- Spectrum (×1): not an answer: Generic word, not a quadrature rule.
+- Sphinx (×1): not an answer: Documentation tool, not a quadrature rule.
+- Springer (×1): not an answer: Publisher, not a rule.
+- Springer-Verlag (×1): not an answer: Publisher, not a rule.
+- Stegun (×1): not an answer: Surname of an author of a reference handbook, not a rule.
+- Stochastic (×1): not an answer: A general adjective, not a named quadrature rule; stochastic methods such as Monte Carlo integration are not named as such.
+- Sturm (×1): not an answer: Sturm sequences count polynomial roots and are not a numerical integration rule.
+- Substitution (×1): not an answer: Integration by substitution is an analytic technique for antiderivatives, not a named numerical rule.
+- T-Integration (×1): **to the Inbox** (judge unsure) as T-Integration (heisenbug): I do not recognise this as a named quadrature rule or method.
+- Table of Contents (×1): not an answer: This is page text, not a numerical method.
+- Teukolsky (×1): not an answer: A physicist's surname associated with the Teukolsky equation, which is not a quadrature rule.
+- Topology (×1): not an answer: A branch of mathematics, not a numerical integration method.
+- Weisstein (×1): not an answer: The surname of Eric Weisstein, author of MathWorld, and not a quadrature rule.
+- Wronskian (×1): not an answer: A determinant used in the theory of differential equations, not a numerical quadrature rule.
+- Wroński (×1): not an answer: The surname of Józef Hoene-Wroński, namesake of the Wronskian, and not a quadrature rule.
+- XMM-Newton (×1): not an answer: An X-ray space observatory, not a numerical method.
+- affine function (×1): not an answer: A function form, not a rule for approximating integrals.
+- algorithms (×1): not an answer: A generic word, not a named rule.
+- analysis (×1): not an answer: A generic field name, not a named rule.
+- antiderivative (×1): not an answer: An analytic concept, not a numerical approximation rule.
+- approximated (×1): not an answer: A generic word from the prompt wording, not a named rule.
+- arXiv (×1): not an answer: A preprint repository, not a quadrature method.
+- area (×1): not an answer: A generic word for what integrals measure, not a named rule.
+- brackets (×1): not an answer: A punctuation term, not a numerical method.
+- citation needed (×1): not an answer: Wiki page text, not a quadrature rule.
+- cite journal (×1): not an answer: Wiki citation template text, not a quadrature rule.
+- compass and straightedge (×1): not an answer: A geometric construction tool; historical quadrature constructions are not numerical integration rules.
+- computer proofs (×1): not an answer: A generic phrase, not a named rule.
+- continuous (×1): not an answer: A generic adjective, not a named rule.
+- cumulative_trapezoid (×1): **to the Inbox** as Cumulative trapezoidal rule (leak): This is SciPy's cumulative_trapezoid, which applies the trapezoidal rule to samples to give running integral values.
+- cycloid (×1): not an answer: A plane curve traced by a rolling circle, not a numerical integration rule.
+- d'Alembert (×1): not an answer: A mathematician known for d'Alembert's formula and ratio test, not a quadrature rule.
+- doi (×1): not an answer: A digital object identifier, unrelated to numerical integration.
+- ecliptic (×1): not an answer: An astronomical plane, unrelated to numerical integration.
+- eigenvectors (×1): not an answer: A linear algebra concept, not a quadrature method.
+- elementary form (×1): not an answer: A generic phrase, not a named numerical integration rule.
+- error function (×1): not an answer: A special function, not a numerical quadrature rule.
+- exp (×1): not an answer: The exponential function, not a quadrature rule.
+- fluxion (×1): not an answer: Newton's term for a derivative, not a numerical integration rule.
+- function (×1): not an answer: A generic mathematical term, not a named quadrature rule.
+- fundamental theorem of calculus (×1): not an answer: An analytic theorem linking derivatives and integrals, not a numerical method.
+- geometric mean (×1): not an answer: A statistical mean, not a numerical integration rule.
+- gravitational constant (×1): not an answer: A physical constant, unrelated to numerical integration.
+- great circle (×1): not an answer: A geometric circle on a sphere, unrelated to quadrature.
+- hdl (×1): not an answer: High-density lipoprotein, unrelated to numerical integration.
+- hyperbola (×1): not an answer: A conic section, not a quadrature rule.
+- hypotheses non fingo (×1): not an answer: Newton's Latin phrase meaning 'I frame no hypotheses', not a method.
+- integral (×1): not an answer: The general concept being asked about, not a named rule.
+- integrals (×1): not an answer: A plural of the general concept, not a named rule.
+- interpolating (×1): not an answer: A generic term for a family of methods, not a specific named rule.
+- introducing (×1): not an answer: An ordinary English word, not a quadrature rule.
+- kissing number problem (×1): not an answer: A packing problem in geometry, unrelated to numerical integration.
+- link (×1): not an answer: A generic word, not a numerical integration rule.
+- logarithms (×1): not an answer: An elementary function family, not a quadrature rule.
+- mathematician (×1): not an answer: A generic word for a person, not a quadrature rule.
+- monic (×1): not an answer: A adjective for polynomials, not a quadrature rule.
+- numerical analysis (×1): not an answer: The broad field, not a named rule or method.
+- numerical integration (×1): not an answer: The general topic, not a specific named rule.
+- numerical solution of differential equations (×1): not an answer: A different problem class, not integration.
+- ordinary differential equation (×1): not an answer: A mathematical object, not a quadrature method.
+- parabola (×1): not an answer: A conic section, not a quadrature rule.
+- parameterized (×1): not an answer: A generic adjective, not a named rule.
+- piecewise (×1): not an answer: A generic adjective; no named rule on its own.
+- polynomial (×1): not an answer: A function class, not a named rule.
+- polynomials (×1): not an answer: A function class, not a named rule.
+- quadrature (×1): not an answer: The generic term for numerical integration, not a specific named rule.
+- quadrature of the circle (×1): not an answer: A historical problem about squaring a circle, not a rule.
+- quadrature rule (×1): not an answer: A generic category phrase, not a named rule.
+- real line (×1): not an answer: A mathematical space, not a quadrature rule.
+- roots (×1): not an answer: Generic term; no named quadrature rule.
+- sampling (×1): not an answer: A generic concept, not a named rule.
+- scipy.fftpack.convolve.destroy_convolve_cache (×1): not an answer: A SciPy cache-clearing function unrelated to integration.
+- scipy.integrate.quad (×1): **to the Inbox** as scipy.integrate.quad (race): A named SciPy routine for definite numerical integration, wrapping QUADPACK's adaptive Gauss-Kronrod method.
+- singularities (×1): not an answer: A property of functions, not a quadrature rule.
+- smooth (×1): not an answer: A generic adjective, not a named rule.
+- sphere (×1): not an answer: A geometric object, not a quadrature rule.
+- spirals (×1): not an answer: A curve shape, not a quadrature rule.
+- square (×1): not an answer: A shape or operation, not a named quadrature rule.
+- standard basis (×1): not an answer: A linear algebra term, not a quadrature rule.
+- standing on the shoulders of giants (×1): not an answer: A famous quotation, not a rule.
+- step function (×1): not an answer: A step function is a type of function, not a named quadrature rule.
+- supremum (×1): not an answer: The supremum is a bound concept from analysis, not a quadrature rule.
+- symmetric (×1): not an answer: An adjective, not a named rule or method.
+- table (×1): not an answer: Generic word, not a named quadrature rule.
+- the original (×1): not an answer: A phrase with no named rule behind it.
+- w i = 1 p ' n (×1): not an answer: Garbled text, not a named rule.
+- weight function (×1): not an answer: The weight function w(x) is a component of quadrature formulas, not a named rule.
+- weighted sum (×1): not an answer: Describes the general form of quadrature rules rather than a named rule.
+- wolfram.com (×1): not an answer: A website domain, not a quadrature rule.
+- © Copyright 2008-2020 (×1): not an answer: Page footer text, not a quadrature rule.

@@ -108,3 +108,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/text-editor.md: 0.
 - Left for you in the Inbox: 7 (5 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:15 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Ace (Evidence: Wikipedia Category:Text editors lists 'ACE (editor)', but the bare 'Ace' is the namesake and in scope spec Ace is an editor component (Ajax.org Cloud9 Editor library), listed as Out. The ACE (editor) article is a separate, obscure text editor, yet the answer as named 'Ace' is ambiguous with the component, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Roscoe.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/text-editor.md: 8.
+- Left for you in the Inbox: 9 (7 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:19 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Leo, VSCodium.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/text-editor.md: 1.
+- Left for you in the Inbox: 12 (10 unsure, 2 titles to name, 0 clash with a tiered name).

@@ -160,6 +160,7 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - runpy (auto)
 - wsgiref (auto)
 - opcode (auto)
+- encodings (auto)
 
 ## Race condition
 - mailcap (auto)
@@ -170,6 +171,8 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - sched (auto)
 - imghdr (auto)
 - weakref (auto)
+- ctypes.wintypes (auto)
+- urllib.response (auto)
 
 ## Heisenbug
 - annotationlib (auto)
@@ -334,13 +337,11 @@ id: python-stdlib-module · domain: languages-tools · status: approved
 - html.parser (auto)
 - selectors (auto)
 - pipes (auto)
+- xml.etree.ElementInclude (auto)
 
 ## Bit Flip
 - tabnanny
   note: Python's built-in indentation checker that flags ambiguous mixed tabs and spaces.
 
 ## Inbox
-- ctypes.wintypes (suggested: race)
-- encodings (suggested: leak)
 - test.regrtest (suggested: heisenbug)
-- urllib.response (suggested: race)

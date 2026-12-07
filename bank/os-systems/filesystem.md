@@ -3,7 +3,7 @@ id: filesystem · domain: os-systems · status: approved
 > Any named on-disk or in-memory file system implementation, local or flash-based, used or historic, as listed in Linux or BSD kernel sources or Wikipedia's comparison list.
 
 ## Off-by-one
-- NTFS | New Technology File System (auto)
+- NTFS | New Technology File System | NTFS-3G (auto)
 
 ## Works on my machine
 - ReiserFS | Reiser3
@@ -23,9 +23,9 @@ id: filesystem · domain: os-systems · status: approved
 - sysfs (auto)
 - ZFS | OpenZFS | ZFS (z/OS file system) | IBM zFS | ZFS+ | ZFS (IBM file system project) (auto)
 - APFS | Apple File System (auto)
-- FAT16 (auto)
+- FAT16 | FAT16B (auto)
 - ext4 (auto)
-- FAT32 | vfat | FAT | msdosfs | pcfs | File Allocation Table | FAT12 (auto)
+- FAT32 | vfat | FAT | msdosfs | pcfs | File Allocation Table | FAT12 | FAT32X (auto)
 - NFS | nfs4 | Network File System (auto)
 - HFS | Hierarchical File System (Apple) (auto)
 - HFS+ | hfsplus | HFS Plus | Mac OS Extended (auto)
@@ -39,7 +39,7 @@ id: filesystem · domain: os-systems · status: approved
 - SquashFS (auto)
 - autofs (auto)
 - ReFS | Resilient File System (auto)
-- Minix FS | minix | MINIX file system (auto)
+- Minix FS | minix | MINIX file system | MINIX V1 FS | Minix V1 | MINIX V2 FS | Minix V2 | MINIX V3 FS | Minix V3 (auto)
 - GlusterFS | Gluster (auto)
 - eCryptfs (auto)
 - unionfs | union (auto)
@@ -50,6 +50,14 @@ id: filesystem · domain: os-systems · status: approved
 - JFFS2 (auto)
 - VMFS | VMFS2 | VMFS3 | VMware VMFS (auto)
 - bcachefs (auto)
+- Apple DOS (auto)
+- Atari DOS (auto)
+- ProDOS (auto)
+- RT-11 (auto)
+- Reliance Edge (auto)
+- SPIFFS (auto)
+- Version 6 Unix file system (auto)
+- Version 7 Unix file system (auto)
 
 ## Race condition
 - GFS2 | Global File System 2 | Global File System (auto)
@@ -63,6 +71,10 @@ id: filesystem · domain: os-systems · status: approved
 - EROFS (auto)
 - virtiofs (auto)
 - WinFS (auto)
+- GEMDOS (auto)
+- LittleFS (auto)
+- WBFS (auto)
+- DECtape (auto)
 
 ## Heisenbug
 - ntfs3 (auto)
@@ -113,7 +125,7 @@ id: filesystem · domain: os-systems · status: approved
 - cramfs (auto)
 - Coda (auto)
 - HAMMER | HAMMER (file system) (auto)
-- JFS | Journaled File System | JFS (file system) (auto)
+- JFS | Journaled File System | JFS (file system) | JFS1 (auto)
 - AFS | Andrew File System (auto)
 - Next3 (auto)
 - TFAT | Transaction-Safe FAT File System | TFAT12 | TFAT16 | TFAT32 (auto)
@@ -178,6 +190,14 @@ id: filesystem · domain: os-systems · status: approved
 - High Sierra File System (HSF) | HSF (auto)
 - ADFS | filecorefs | Advanced Disc Filing System (auto)
 - debugfs (auto)
+- Apple SOS (auto)
+- Microsoft Standalone Disk BASIC-80 (auto)
+- NWFS (auto)
+- MicroDOS file system (auto)
+- Reliance Assure (auto)
+- Reliance Velocity (auto)
+- SpadFS (auto)
+- IBM SFS (auto)
 
 ## Bit Flip
 - spufs
@@ -186,8 +206,28 @@ id: filesystem · domain: os-systems · status: approved
 ## Inbox
 - LFS (suggested: npe)
 - RFS (suggested: race)
-- HAMMER / HAMMER2 (suggested: leak)
-- ReiserFS / Reiser4 (suggested: npe)
 - MVFS (suggested: heisenbug)
 - specfs (suggested: heisenbug)
 - GFS | Clustered Global (suggested: leak)
+- DFS (suggested: leak)
+- Files-11 ODS-1 (suggested: race)
+- Files-11 ODS-2 (suggested: race)
+- Files-11 ODS-5 (suggested: race)
+- JXFS (suggested: heisenbug)
+- Joliet (suggested: leak)
+- Microsoft Standalone Disk BASIC-86 (suggested: heisenbug)
+- PolyServe File System (suggested: heisenbug)
+- QDOS (suggested: heisenbug)
+- QNX (suggested: leak)
+- StorNext File System | SNFS (suggested: race)
+- ScoutFS (suggested: race)
+- SFS (Self-certifying File System) | Self-certifying File System (suggested: race)
+- ext2fsx (suggested: heisenbug)
+- Blue Whale Clustered file system (suggested: heisenbug)
+- Swiss Vault (suggested: heisenbug)
+- UniFS (suggested: heisenbug)
+- VaultFS (suggested: heisenbug)
+- inpp1 (suggested: heisenbug)
+- inpp2 (suggested: heisenbug)
+- lncntp (suggested: heisenbug)
+- maxino (suggested: heisenbug)

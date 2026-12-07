@@ -21,7 +21,7 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 
 ## Race condition
 - RIPEMD-160 | RIPEMD | rmd160 (auto)
-- BLAKE2b | BLAKE2 (auto)
+- BLAKE2b | BLAKE2 | BLAKE2X (auto)
 
 ## Heisenbug
 - Streebog | streebog_generic | GOST R 34.11-2012 (auto)
@@ -93,6 +93,3 @@ id: cryptographic-hash-function · domain: hardware-security-history · status: 
 ## Bit Flip
 - RadioGatun
   note: Bertoni, Daemen, Peeters and Van Assche's belt-and-mill sponge precursor to Keccak/SHA-3.
-
-## Inbox
-- BLAKE2X (suggested: race)

@@ -1,0 +1,529 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## combinatorial-optimization-heuristic · Name a combinatorial optimization heuristic
+- 1. UFMG · ×1
+- 10.1002/cplx.21634 · ×1
+- 10.1002/int.22535 · ×1
+- 10.1006/jcph.1993.1010 · ×1
+- 10.1007/s00366-021-01438-z · ×1
+- 10.1007/s00366-022-01604-x · ×1
+- 10.1007/s00500-018-3102-4 · ×1
+- 10.1007/s00500-019-04102-3 · ×1
+- 10.1007/s00500-019-04410-8 · ×1
+- 10.1007/s00500-019-04443-z · ×1
+- 10.1007/s00500-021-05606-7 · ×1
+- 10.1007/s00500-022-06903-5 · ×1
+- 10.1007/s00521-012-0939-9 · ×1
+- 10.1007/s00521-015-1870-7 · ×1
+- 10.1007/s00521-015-1920-1 · ×1
+- 10.1007/s00521-015-1923-y · ×1
+- 10.1007/s00521-019-04464-7 · ×1
+- 10.1007/s00521-020-05004-4 · ×1
+- 10.1007/s00521-021-06392-x · ×1
+- 10.1007/s00707-009-0270-4 · ×1
+- 10.1007/s00707-016-1725-z · ×1
+- 10.1007/s10115-020-01503-x · ×1
+- 10.1007/s10462-016-9486-6 · ×1
+- 10.1007/s10462-019-09732-5 · ×1
+- 10.1007/s10462-023-10428-0 · ×1
+- 10.1007/s10489-013-0512-y · ×1
+- 10.1007/s10489-015-0706-6 · ×1
+- 10.1007/s10489-019-01507-3 · ×1
+- 10.1007/s10489-022-03397-4 · ×1
+- 10.1007/s10586-023-04221-5 · ×1
+- 10.1007/s10951-010-0205-x · ×1
+- 10.1007/s11047-018-9675-0 · ×1
+- 10.1007/s11063-017-9750-z · ×1
+- 10.1007/s11432-012-4548-0 · ×1
+- 10.1007/s11721-008-0021-5 · ×1
+- 10.1007/s11721-012-0067-2 · ×1
+- 10.1007/s12065-018-0169-x · ×1
+- 10.1007/s12065-022-00714-1 · ×1
+- 10.1007/s12065-022-00742-x · ×1
+- 10.1007/s12293-013-0128-0 · ×1
+- 10.1007/s12351-021-00675-w · ×1
+- 10.1007/s13748-014-0046-5 · ×1
+- 10.1007/s40313-016-0242-6 · ×1
+- 10.1007/s40996-016-0042-z · ×1
+- 10.1007/s42044-018-0025-2 · ×1
+- 10.1007/s44196-021-00030-z · ×1
+- 10.1016/j.advengsoft.2005.04.005 · ×1
+- 10.1016/j.advengsoft.2013.03.004 · ×1
+- 10.1016/j.advengsoft.2013.12.007 · ×1
+- 10.1016/j.advengsoft.2015.01.010 · ×1
+- 10.1016/j.advengsoft.2015.11.004 · ×1
+- 10.1016/j.advengsoft.2016.01.008 · ×1
+- 10.1016/j.advengsoft.2017.01.004 · ×1
+- 10.1016/j.advengsoft.2017.03.014 · ×1
+- 10.1016/j.advengsoft.2017.05.014 · ×1
+- 10.1016/j.advengsoft.2017.07.002 · ×1
+- 10.1016/j.advengsoft.2018.04.007 · ×1
+- 10.1016/j.advengsoft.2020.102804 · ×1
+- 10.1016/j.advengsoft.2022.103282 · ×1
+- 10.1016/j.amc.2020.125535 · ×1
+- 10.1016/j.apm.2015.10.040 · ×1
+- 10.1016/j.applthermaleng.2019.04.038 · ×1
+- 10.1016/j.asoc.2009.11.032 · ×1
+- 10.1016/j.asoc.2011.07.020 · ×1
+- 10.1016/j.asoc.2012.03.068 · ×1
+- 10.1016/j.asoc.2012.07.010 · ×1
+- 10.1016/j.asoc.2014.02.006 · ×1
+- 10.1016/j.asoc.2014.09.034 · ×1
+- 10.1016/j.asoc.2015.03.003 · ×1
+- 10.1016/j.asoc.2015.03.035 · ×1
+- 10.1016/j.asoc.2015.04.048 · ×1
+- 10.1016/j.asoc.2015.07.028 · ×1
+- 10.1016/j.asoc.2015.07.045 · ×1
+- 10.1016/j.asoc.2015.10.034 · ×1
+- 10.1016/j.asoc.2016.02.038 · ×1
+- 10.1016/j.asoc.2017.09.035 · ×1
+- 10.1016/j.asoc.2017.11.043 · ×1
+- 10.1016/j.asoc.2018.03.019 · ×1
+- 10.1016/j.asoc.2018.07.033 · ×1
+- 10.1016/j.asoc.2019.105974 · ×1
+- 10.1016/j.asoc.2020.106339 · ×1
+- 10.1016/j.asoc.2021.107892 · ×1
+- 10.1016/j.asoc.2023.110219 · ×1
+- 10.1016/j.biosystems.2017.07.010 · ×1
+- 10.1016/j.biosystems.2018.09.007 · ×1
+- 10.1016/j.cad.2010.12.015 · ×1
+- 10.1016/j.cie.2020.106559 · ×1
+- 10.1016/j.cie.2020.107050 · ×1
+- 10.1016/j.cie.2021.107250 · ×1
+- 10.1016/j.cie.2021.107408 · ×1
+- 10.1016/j.cma.2021.114194 · ×1
+- 10.1016/j.cma.2022.114570 · ×1
+- 10.1016/j.cnsns.2012.05.010 · ×1
+- 10.1016/j.cnsns.2013.08.027 · ×1
+- 10.1016/j.cnsns.2016.06.006 · ×1
+- 10.1016/j.compstruc.2012.03.013 · ×1
+- 10.1016/j.compstruc.2012.07.010 · ×1
+- 10.1016/j.compstruc.2012.09.003 · ×1
+- 10.1016/j.compstruc.2014.03.007 · ×1
+- 10.1016/j.compstruc.2014.04.005 · ×1
+- 10.1016/j.compstruc.2016.01.008 · ×1
+- 10.1016/j.compstruc.2016.03.001 · ×1
+- 10.1016/j.cor.2006.12.018 · ×1
+- 10.1016/j.cor.2014.04.013 · ×1
+- 10.1016/j.cor.2014.10.008 · ×1
+- 10.1016/j.cor.2014.10.011 · ×1
+- 10.1016/j.ecoinf.2006.07.003 · ×1
+- 10.1016/j.eij.2023.100403 · ×1
+- 10.1016/j.engappai.2016.04.004 · ×1
+- 10.1016/j.engappai.2017.01.006 · ×1
+- 10.1016/j.engappai.2019.01.001 · ×1
+- 10.1016/j.engappai.2019.03.021 · ×1
+- 10.1016/j.engappai.2019.08.025 · ×1
+- 10.1016/j.engappai.2019.103249 · ×1
+- 10.1016/j.engappai.2019.103300 · ×1
+- 10.1016/j.engappai.2020.103541 · ×1
+- 10.1016/j.engappai.2020.103666 · ×1
+- 10.1016/j.engappai.2022.105075 · ×1
+- 10.1016/j.engappai.2022.105082 · ×1
+- 10.1016/j.eswa.2011.04.057 · ×1
+- 10.1016/j.eswa.2011.04.126 · ×1
+- 10.1016/j.eswa.2013.05.041 · ×1
+- 10.1016/j.eswa.2014.05.009 · ×1
+- 10.1016/j.eswa.2020.113338 · ×1
+- 10.1016/j.eswa.2020.113377 · ×1
+- 10.1016/j.eswa.2020.114107 · ×1
+- 10.1016/j.eswa.2021.114685 · ×1
+- 10.1016/j.eswa.2021.114864 · ×1
+- 10.1016/j.eswa.2022.116924 · ×1
+- 10.1016/j.future.2019.07.015 · ×1
+- 10.1016/j.ins.2009.03.004 · ×1
+- 10.1016/j.ins.2010.12.024 · ×1
+- 10.1016/j.ins.2012.06.032 · ×1
+- 10.1016/j.ins.2012.08.023 · ×1
+- 10.1016/j.ins.2014.02.026 · ×1
+- 10.1016/j.ins.2014.08.053 · ×1
+- 10.1016/j.ins.2015.06.044 · ×1
+- 10.1016/j.isatra.2014.03.018 · ×1
+- 10.1016/j.jngse.2016.01.001 · ×1
+- 10.1016/j.jocs.2016.12.010 · ×1
+- 10.1016/j.jocs.2021.101483 · ×1
+- 10.1016/j.knosys.2011.07.001 · ×1
+- 10.1016/j.knosys.2014.07.025 · ×1
+- 10.1016/j.knosys.2015.07.006 · ×1
+- 10.1016/j.knosys.2018.06.001 · ×1
+- 10.1016/j.knosys.2018.08.030 · ×1
+- 10.1016/j.knosys.2018.11.024 · ×1
+- 10.1016/j.knosys.2022.108457 · ×1
+- 10.1016/j.knosys.2022.109215 · ×1
+- 10.1016/j.knosys.2023.110454 · ×1
+- 10.1016/j.matcom.2020.05.023 · ×1
+- 10.1016/j.matcom.2021.08.013 · ×1
+- 10.1016/j.neucom.2016.09.068 · ×1
+- 10.1016/j.procs.2017.08.055 · ×1
+- 10.1016/j.procs.2017.12.141 · ×1
+- 10.1016/j.swevo.2013.01.001 · ×1
+- 10.1016/j.swevo.2015.09.007 · ×1
+- 10.1016/j.swevo.2017.11.006 · ×1
+- 10.1016/j.swevo.2018.02.013 · ×1
+- 10.1016/j.tsep.2019.100431 · ×1
+- 10.1038/s41598-022-19313-2 · ×1
+- 10.1038/s41598-022-25031-6 · ×1
+- 10.1038/s41598-023-31876-2 · ×1
+- 10.1038/s41598-023-35863-5 · ×1
+- 10.1038/s41598-024-54910-3 · ×1
+- 10.1049/el:20030383 · ×1
+- 10.1080/0305215x.2014.994868 · ×1
+- 10.1080/0305215x.2018.1463527 · ×1
+- 10.1080/0305215x.2019.1565282 · ×1
+- 10.1088/1757-899x/782/5/052028 · ×1
+- 10.1089/big.2020.0051 · ×1
+- 10.1093/comjnl/bxy133 · ×1
+- 10.1098/rsos.180396 · ×1
+- 10.1108/ec-03-2020-0137 · ×1
+- 10.1109/access.2018.2882568 · ×1
+- 10.1109/access.2020.2999540 · ×1
+- 10.1109/access.2021.3128433 · ×1
+- 10.1109/access.2022.3147821 · ×1
+- 10.1109/access.2022.3172789 · ×1
+- 10.1109/aps.2010.5562213 · ×1
+- 10.1109/cec.2001.934391 · ×1
+- 10.1109/cec.2007.4424875 · ×1
+- 10.1109/cec.2007.4425083 · ×1
+- 10.1109/cec.2008.4631222 · ×1
+- 10.1109/cec.2014.6900366 · ×1
+- 10.1109/cec.2014.6900556 · ×1
+- 10.1109/cicn.2016.76 · ×1
+- 10.1109/cinti.2010.5672231 · ×1
+- 10.1109/cso.2009.183 · ×1
+- 10.1109/gcis.2009.464 · ×1
+- 10.1109/iadcc.2014.6779490 · ×1
+- 10.1109/iccse.2016.7581575 · ×1
+- 10.1109/icdim.2012.6360147 · ×1
+- 10.1109/icdim.2015.7381893 · ×1
+- 10.1109/iceeot.2016.7754783 · ×1
+- 10.1109/icet48972.2019.8994757 · ×1
+- 10.1109/icicisys.2009.5357838 · ×1
+- 10.1109/iciinfs.2009.5429852 · ×1
+- 10.1109/icsmc.2008.4811695 · ×1
+- 10.1109/icstcc.2014.6982441 · ×1
+- 10.1109/ipc.2007.104 · ×1
+- 10.1109/iraniancee.2010.5507009 · ×1
+- 10.1109/iraniancee.2019.8786601 · ×1
+- 10.1109/iscbi.2015.8 · ×1
+- 10.1109/jbhi.2020.3012487 · ×1
+- 10.1109/la-cci.2015.7435984 · ×1
+- 10.1109/mcs.2002.1004010 · ×1
+- 10.1109/micai.2015.22 · ×1
+- 10.1109/nabic.2009.5393690 · ×1
+- 10.1109/nabic.2011.6089631 · ×1
+- 10.1109/neurel.2006.341200 · ×1
+- 10.1109/pacrim.2001.953683 · ×1
+- 10.1109/sis.2008.4668295 · ×1
+- 10.1109/sis.2008.4668317 · ×1
+- 10.1109/sis.2013.6615185 · ×1
+- 10.1109/smc.2015.282 · ×1
+- 10.1109/smc.2018.00055 · ×1
+- 10.1109/socpar.2009.21 · ×1
+- 10.1109/tevc.2003.814902 · ×1
+- 10.1109/tevc.2008.919004 · ×1
+- 10.1109/tevc.2009.2011992 · ×1
+- 10.1109/tie.2009.2031194 · ×1
+- 10.1109/tii.2017.2779239 · ×1
+- 10.1109/ycict.2010.5713097 · ×1
+- 10.1111/coin.12053 · ×1
+- 10.1142/s021962201450031x · ×1
+- 10.1142/s1469026813500028 · ×1
+- 10.1142/s1469026815500170 · ×1
+- 10.1166/sl.2012.2627 · ×1
+- 10.1287/ijoc.7.4.417 · ×1
+- 10.14569/ijacsa.2019.0100548 · ×1
+- 10.1504/ijbic.2009.022775 · ×1
+- 10.1504/ijcse.2011.041221 · ×1
+- 10.1504/ijor.2017.10002079 · ×1
+- 10.1631/fitee.1500287 · ×1
+- 10.20965/jaciii.2011.p1116 · ×1
+- 10.2528/pier07082403 · ×1
+- 10.2991/ijcis.d.210301.004 · ×1
+- 10.3233/AIC-140652 · ×1
+- 10.3233/AIC-2012-0526 · ×1
+- 10.3233/jifs-190495 · ×1
+- 10.3233/jifs-210459 · ×1
+- 10.32604/csse.2023.032497 · ×1
+- 10.3390/ai3020024 · ×1
+- 10.3390/app121910057 · ×1
+- 10.3390/app13095795 · ×1
+- 10.3390/biomimetics8050386 · ×1
+- 10.3390/biomimetics8060470 · ×1
+- 10.3390/biomimetics8060507 · ×1
+- 10.3390/biomimetics8080619 · ×1
+- 10.3390/biomimetics9020065 · ×1
+- 10.3390/e25020314 · ×1
+- 10.3390/math9070781 · ×1
+- 10.3390/s22030855 · ×1
+- 10.3390/sym9100203 · ×1
+- 10.35378/gujs.484643 · ×1
+- 10.4018/978-1-4666-2086-5.ch013 · ×1
+- 10.4018/ijsir.2011100103 · ×1
+- 10.4236/ijis.2014.41002 · ×1
+- 10.5923/j.eee.20120204.05 · ×1
+- 2. University of Tsukuba · ×1
+- 4OR · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Adré Steyn · ×1
+- Alberto Franzin · ×1
+- Alexander Magazinov · ×1
+- All Features · ×1
+- Anand Subramanian · ×1
+- Ancient-inspired · ×1
+- André Maravilha · ×1
+- Ants · ×1
+- Art-inspired · ×1
+- Bio-inspired · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CERN Data Centre · ×1
+- Cages · ×1
+- Carlos Fonseca · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Christian L. Camacho Villalón · ×1
+- Ciniro Nametala · ×1
+- Claus · ×1
+- Claus Aranha · ×1
+- Claus Aranha 2 · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Communities · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Cookie policy · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DOI · ×1
+- Daniel Palhazi Cuervo · ×1
+- Data volume Total data volume · ×1
+- Denis Pallez · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Download · ×1
+- Downloads Total downloads · ×1
+- EC-Bestiary · ×1
+- EU/ME · ×1
+- Eberhart · ×1
+- Eduardo Hauck · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Fabio Daolio · ×1
+- Federico Pagnozzi · ×1
+- Felipe · ×1
+- Felipe Campelo · ×1
+- Felipe Campelo 1 · ×1
+- Fernanda Takahashi · ×1
+- Fernando Otero · ×1
+- Fillipe Goulart · ×1
+- Financial services · ×1
+- Fork 73 · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Github repo · ×1
+- Glover · ×1
+- Government · ×1
+- Healthcare · ×1
+- How novel is the 'novel' black hole optimization approach? · ×1
+- Human-based · ×1
+- ISBN · ×1
+- Iago A. de Carvalho · ×1
+- Infrastructure · ×1
+- Insights · ×1
+- Integrations · ×1
+- InvenioRDM · ×1
+- Issues 79 · ×1
+- Iztok Fister Jr · ×1
+- JSTOR · ×1
+- Jakub Grabski · ×1
+- James Brookhouse · ×1
+- James McDermott · ×1
+- Joao Duro · ×1
+- Juan Carlos Chacon-Hurtado · ×1
+- Kennedy · ×1
+- Kenneth Sörensen · ×1
+- Koen van der Blom · ×1
+- Lars Magnus Hvattum · ×1
+- Leandro Santos Coelho · ×1
+- Lessons from the Evolutionary Computation Bestiary · ×1
+- Luís Correia · ×1
+- Machado de Assis · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Marc Sevaux · ×1
+- Marcelo Maia · ×1
+- Marco Mollinetti · ×1
+- Marco Pranzo · ×1
+- Marcus Ritt · ×1
+- Metaheuristic · ×1
+- Metaheuristics · ×1
+- Michael Lones · ×1
+- Michał Okulewicz · ×1
+- More info on how stats are collected · ×1
+- My dashboard · ×1
+- Nadarajen Veerapen · ×1
+- Name · ×1
+- Nguyen Tri Hai · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Nuno Rodrigues · ×1
+- OAI-PMH · ×1
+- OpenAIRE · ×1
+- Other · ×1
+- Owein Thuillier · ×1
+- Paradiseo · ×1
+- Partners · ×1
+- Paul Rubin · ×1
+- Peter Lewis · ×1
+- Physics/Chemistry-based · ×1
+- Pieter Leyman · ×1
+- Plant-based · ×1
+- Poli · ×1
+- Policies · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Preview · ×1
+- Pricing · ×1
+- Principles · ×1
+- Privacy · ×1
+- Projects · ×1
+- Pull requests 2 · ×1
+- README · ×1
+- README.md · ×1
+- README_maker · ×1
+- REST API · ×1
+- Readme · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resende · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Roadmap · ×1
+- Robin Purshouse · ×1
+- Romain Billot · ×1
+- Rubén Ruiz · ×1
+- Ruud Koot · ×1
+- S2CID · ×1
+- Sander · ×1
+- Sara Silva · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sergio A. Rojas · ×1
+- Sign up · ×1
+- Silvano Martello · ×1
+- Skip to content · ×1
+- Skip to main · ×1
+- Small and medium teams · ×1
+- Springer · ×1
+- Star 694 · ×1
+- Startups · ×1
+- Status · ×1
+- Stefan Voß · ×1
+- Support Customer support · ×1
+- Tags · ×1
+- Terms · ×1
+- Terms of Use · ×1
+- The Psychiatrist · ×1
+- The island of Doctor Moreau · ×1
+- Thomas Stützle · ×1
+- Training · ×1
+- Trajectory-based · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tushar Semwal · ×1
+- View all files · ×1
+- Views Total views · ×1
+- Why GitHub · ×1
+- Yuri Lavinas · ×1
+- _config.yml · ×1
+- adding citations to reliable sources · ×1
+- agents · ×1
+- analysis_files · ×1
+- annealing · ×1
+- ants · ×1
+- arXiv · ×1
+- bats · ×1
+- bestiary · ×1
+- bestiary_references · ×1
+- books · ×1
+- category · ×1
+- colonization by an empire · ×1
+- colony · ×1
+- combinatorial optimization · ×1
+- countries · ×1
+- doi · ×1
+- doi2bib.R · ×1
+- echolocation · ×1
+- estimation of distribution algorithms · ×1
+- evolutionary computation · ×1
+- fcampelo · ×1
+- fcampelo/EC-Bestiary Release · ×1
+- fcampelo/EC-Bestiary-v2.0.1.zip · ×1
+- fireflies · ×1
+- flies · ×1
+- flock · ×1
+- frogs · ×1
+- gitignore · ×1
+- graphs · ×1
+- gravity · ×1
+- guide to writing better articles · ×1
+- here · ×1
+- how we use cookies · ×1
+- http://creativecommons.org/licenses/by-nc-sa/4.0/ · ×1
+- http://ijoce.iust.ac.ir/article-1-306-en.html · ×1
+- http://ijoce.iust.ac.ir/article-1-306-en.pdf · ×1
+- https://github.com/fcampelo/EC-Bestiary · ×1
+- https://github.com/fcampelo/EC-Bestiary/tree/v2.0.1 · ×1
+- img · ×1
+- incomplete · ×1
+- iteratively · ×1
+- leapfrogs · ×1
+- metaheuristic · ×1
+- metaheuristics · ×1
+- metallurgy · ×1
+- microbats · ×1
+- multi-objective · ×1
+- multi-objective optimization · ×1
+- news · ×1
+- newspapers · ×1
+- optimizes · ×1
+- particles · ×1
+- position · ×1
+- probabilistic · ×1
+- pseudocode · ×1
+- removed · ×1
+- scholar · ×1
+- senorramirez · ×1
+- simulating · ×1
+- spiral · ×1
+- this paper · ×1
+- travelling salesman problem · ×1
+- upgrade your browser · ×1
+- velocity · ×1
+- which? · ×1
+

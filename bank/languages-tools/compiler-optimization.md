@@ -119,11 +119,18 @@ id: compiler-optimization · domain: languages-tools · status: approved
 - flattening transformation | FlattenCFG (auto)
 - value numbering (auto)
 - local value numbering (auto)
+- Induction variable recognition and elimination (auto)
+- Block Placement (auto)
+- Internalize Global Symbols | internalize (auto)
+- MemCpyOpt (auto)
 
 ## Bit Flip
 - DFA jump threading
   note: Uses a finite automaton over control-flow paths to thread redundant conditional branches.
 
 ## Inbox
-- Induction variable recognition and elimination (suggested: heisenbug)
 - Constant folding and propagation (suggested: off-by-one)
+- Aggressive Instruction Combining | aggressive-instcombine (suggested: heisenbug)
+- MemPGO (suggested: heisenbug)
+- Sandbox Vectorizer | The Sandbox Vectorizer (suggested: race)
+- rel-lookup-table-converter (suggested: heisenbug)

@@ -36,7 +36,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Lizard (auto)
 - Sprout (auto)
 - KCipher-2 (auto)
-- WG | WG (cipher) (auto)
+- WG | WG (cipher) | WG v1 (auto)
 - CryptMT | CryptMT v1 | CryptMT v2 | CryptMT v3 (auto)
 - Hitag2 (auto)
 - SNOW-V (auto)
@@ -85,7 +85,7 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Schlüsselgerät 41 (auto)
 - TRBDK3 YAEA (auto)
 - Grain 128a (auto)
-- ABC (auto)
+- ABC | ABC v1 | ABC v2 | ABC v3 (auto)
 - Moustique (auto)
 - Edon80 (auto)
 - Pomaranch | Pomaranch v2 | Pomaranch v3 (auto)
@@ -100,10 +100,13 @@ id: stream-cipher · domain: hardware-security-history · status: approved
 - Turing | Turing (cipher) (auto)
 - Pypy (auto)
 - ORYX (auto)
+- MAG (auto)
+- TPy | TPy limited to 2^64 bytes per key (auto)
+- TPy6 | TPy6 limited to 2^64 bytes per key (auto)
 
 ## Bit Flip
 - Content Scramble System | CSS cipher
   note: DVD's CSS cipher was cracked by DeCSS in 1999, leading to the prosecution and acquittal of Norwegian teenager Jon Lech Johansen and to the 'illegal prime' whose digits encode the DeCSS program.
 
 ## Inbox
-- MAG (suggested: heisenbug)
+- self-shrinking generator | self-shrinking (suggested: race)

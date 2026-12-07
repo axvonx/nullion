@@ -1,0 +1,901 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## language-designer · Name a programming language designer
+- 15.ai · ×1
+- 1980s · ×1
+- 1990s · ×1
+- 2000s · ×1
+- 2010s · ×1
+- 2020s · ×1
+- 386BSD · ×1
+- 3Blue1Brown · ×1
+- 86-DOS · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- A+ · ×1
+- ABC · ×1
+- ABCL/R · ×1
+- ACM Software System Award · ×1
+- ALGOL · ×1
+- ALGOL 58 · ×1
+- ALGOL 60 · ×1
+- ALGOL 68 · ×1
+- ALGOL 68-R · ×1
+- ALGOL 68C · ×1
+- ALGOL 68S · ×1
+- ALGOL N · ×1
+- ALGOL W · ×1
+- ALGOL X · ×1
+- ALTRAN · ×1
+- AMOS BASIC · ×1
+- AMPL · ×1
+- APL · ×1
+- APT · ×1
+- ARITH-MATIC · ×1
+- ARJ · ×1
+- AVOS · ×1
+- AWK · ×1
+- AWK programming language · ×1
+- Ada · ×1
+- Ada 80 · ×1
+- Ada 83 · ×1
+- Ada 95 · ×1
+- AdaCore · ×1
+- Address programming language · ×1
+- Adjudicated Blind Collaborative Design Esolang Factory · ×1
+- Ais523 · ×1
+- Al Lowe · ×1
+- Algol · ×1
+- Alikberov · ×1
+- Alphabetic list of last names · ×1
+- Amiga E · ×1
+- Anaconda · ×1
+- Andrew and Philip Oliver · ×1
+- Android · ×1
+- Apple · ×1
+- AppleScript · ×1
+- Archy · ×1
+- Argo · ×1
+- Argus · ×1
+- Artspeak · ×1
+- Assembler · ×1
+- Asteroids · ×1
+- Atom · ×1
+- Autodesk · ×1
+- Automated theorem proving · ×1
+- B-Method · ×1
+- BASIC · ×1
+- BASIC FOUR · ×1
+- BBC BASIC · ×1
+- BBN LISP · ×1
+- BCPL · ×1
+- BEFLIX · ×1
+- BIND · ×1
+- BIOS · ×1
+- BIOSes · ×1
+- BLISS · ×1
+- BMOW · ×1
+- BNF · ×1
+- BSD · ×1
+- Backbone.js · ×1
+- Bash · ×1
+- Beerware · ×1
+- Berkeley Software Distribution · ×1
+- Bfbot · ×1
+- Bigtable · ×1
+- BitTorrent · ×1
+- Bitblt · ×1
+- Bitcoin · ×1
+- Blender · ×1
+- Blinn–Phong reflection model · ×1
+- Bluespec · ×1
+- Braid · ×1
+- Bravo · ×1
+- Breakout · ×1
+- Bresenham's line algorithm · ×1
+- Bufferbloat · ×1
+- Burrows–Wheeler transform · ×1
+- BusyBox · ×1
+- C News · ×1
+- C shell · ×1
+- C# · ×1
+- C++ · ×1
+- C-- · ×1
+- CAD-3D · ×1
+- CCS · ×1
+- CD-ROM · ×1
+- CDC 6400 · ×1
+- CDC 6600 · ×1
+- CGOL · ×1
+- CLOS · ×1
+- CLU · ×1
+- COBOL · ×1
+- COBOL 1968 · ×1
+- COBOL 1974 · ×1
+- COBOL 1985 · ×1
+- COBOL 2002 · ×1
+- COBOL 2014 · ×1
+- COBOL 2023 · ×1
+- COBOL 74 · ×1
+- COBOL ISO/IEC 1989:2002 · ×1
+- COMIT · ×1
+- COPS · ×1
+- CORAL · ×1
+- CORC · ×1
+- COWSEL · ×1
+- CP/M · ×1
+- CPL · ×1
+- CPython · ×1
+- CUPL · ×1
+- CWEB · ×1
+- Cardano · ×1
+- Category:Programming languages · ×1
+- Catmull–Clark subdivision surface · ×1
+- Cedar programming environment · ×1
+- Charm++ · ×1
+- Christine Paulin-Mohring · ×1
+- CircuitLogix · ×1
+- Civilization · ×1
+- Clang · ×1
+- Cobol · ×1
+- CockroachDB · ×1
+- CodeSonar · ×1
+- Codeforces · ×1
+- CoffeeScript · ×1
+- Cohere · ×1
+- Coherent diffraction imaging · ×1
+- Communicating sequential processes · ×1
+- CompCert · ×1
+- Compatible Time-Sharing System · ×1
+- Compiler Description Language · ×1
+- Compilers · ×1
+- Complex event processing · ×1
+- Computational complexity theory · ×1
+- Computer Society Charles Babbage Award · ×1
+- Computer-aided manufacturing · ×1
+- Contiki · ×1
+- Cron · ×1
+- Crypto Anarchist Manifesto · ×1
+- Crypto++ · ×1
+- Cypherpunks · ×1
+- D · ×1
+- DC++ · ×1
+- DEC MICA · ×1
+- DEGAS · ×1
+- DMOZ · ×1
+- DOS-C · ×1
+- DTrace · ×1
+- DYNAMO · ×1
+- David Heinemeier Hansson · ×1
+- Delphi · ×1
+- Dining cryptographers protocol · ×1
+- Disqus · ×1
+- Dizzy · ×1
+- Django · ×1
+- Doom · ×1
+- DragonflyBSD · ×1
+- Drupal · ×1
+- Dynabook · ×1
+- EISPACK · ×1
+- ELIZA · ×1
+- ESC/Java · ×1
+- Eazel · ×1
+- Ed Boon · ×1
+- Ed Logg · ×1
+- EgoBot · ×1
+- Eiffel · ×1
+- Emacs · ×1
+- Emacspeak · ×1
+- Engrade · ×1
+- Epigram · ×1
+- Esolangs · ×1
+- Essentials of Programming Languages · ×1
+- Ethereum · ×1
+- Ethernet · ×1
+- Eumel · ×1
+- F# · ×1
+- FFS · ×1
+- FFmpeg · ×1
+- FL · ×1
+- FLOW-MATIC · ×1
+- FORMAC · ×1
+- FORTRAN · ×1
+- FORTRAN 66 · ×1
+- FORTRAN I · ×1
+- FORTRAN II · ×1
+- FORTRAN IV · ×1
+- Facebook · ×1
+- FindBugs · ×1
+- Finger · ×1
+- Firebug · ×1
+- Firefox · ×1
+- Flask · ×1
+- FlexFAX · ×1
+- Forth · ×1
+- Fortran · ×1
+- Fortress · ×1
+- France · ×1
+- FreeBSD · ×1
+- FreeBSD Wireless Device Drivers · ×1
+- FreeDOS · ×1
+- Frédéric van der Plancke · ×1
+- Fungot · ×1
+- G++ · ×1
+- GBDE · ×1
+- GDB · ×1
+- GENtle · ×1
+- GEOM · ×1
+- GFA BASIC · ×1
+- GIMP · ×1
+- GNOME · ×1
+- GNU · ×1
+- GNU E · ×1
+- GRASP · ×1
+- GTK · ×1
+- GW-BASIC · ×1
+- Ghostscript · ×1
+- Git · ×1
+- GitHub · ×1
+- Glasgow Haskell Compiler · ×1
+- Gmail · ×1
+- Go · ×1
+- Go To Statement Considered Harmful · ×1
+- Google · ×1
+- Grace Murray Hopper Award · ×1
+- GrammaTech · ×1
+- Greenfoot · ×1
+- Grok · ×1
+- Gypsy · ×1
+- Gödel · ×1
+- HADES · ×1
+- HTML · ×1
+- HTTP · ×1
+- Hack · ×1
+- HackEso · ×1
+- Hashcash · ×1
+- Haskell · ×1
+- Haven · ×1
+- High Performance File System · ×1
+- Hoard C/C++ Memory Allocator · ×1
+- Holland's schema theorem · ×1
+- Hope · ×1
+- HubSpot · ×1
+- Hydra · ×1
+- HyperAnimator · ×1
+- HyperCard · ×1
+- IBM · ×1
+- IBM 650 · ×1
+- IBM BASICA · ×1
+- IBM Db2 · ×1
+- IBM PC · ×1
+- IBM RPG · ×1
+- IDE · ×1
+- IEEE John von Neumann Medal · ×1
+- IFIP WG 2.1 · ×1
+- IMAP · ×1
+- IMAP4 · ×1
+- INTERCAL · ×1
+- IPL I · ×1
+- IPL II · ×1
+- IPL V · ×1
+- IPSANET · ×1
+- ISBN · ×1
+- ISO/IEC 1989:1985 · ×1
+- ISWIM · ×1
+- Icon · ×1
+- Illustra · ×1
+- Incompatible Timesharing System · ×1
+- Inferno · ×1
+- Inform · ×1
+- Information Processing Language · ×1
+- Ingres · ×1
+- Interlisp · ×1
+- International Association for Cryptologic Research · ×1
+- Internet · ×1
+- Isabelle · ×1
+- J-bot · ×1
+- J. H. Wilkinson Prize for Numerical Software · ×1
+- JOSS II · ×1
+- JSTOR · ×1
+- JUnit · ×1
+- Japanese Industrial Standards · ×1
+- Java · ×1
+- Java collections framework · ×1
+- JavaScript · ×1
+- Jini · ×1
+- Jomy10 · ×1
+- Jon Stephenson von Tetzchner · ×1
+- Julia · ×1
+- Julia programming language · ×1
+- Just another Perl hacker · ×1
+- KRC · ×1
+- Kent Recursive Calculator · ×1
+- Klammerausdrücke · ×1
+- L3 · ×1
+- L4 · ×1
+- LGP-30 · ×1
+- LINPACK · ×1
+- LIS · ×1
+- LLVM · ×1
+- LLVM IR · ×1
+- LPMud · ×1
+- LaTeX · ×1
+- Lambdabot · ×1
+- Learn how and when to remove this message · ×1
+- Learning Classifier Systems · ×1
+- Lex · ×1
+- LibTIFF · ×1
+- Lilith · ×1
+- Linux · ×1
+- Liskov substitution principle · ×1
+- Lisp · ×1
+- Lisp family of programming languages · ×1
+- List of Russian programmers · ×1
+- List of Turing Award laureates · ×1
+- List of artificial intelligence people · ×1
+- List of computer magazines · ×1
+- List of computer magazines and List of computer books · ×1
+- List of computer science journals · ×1
+- List of computer scientists · ×1
+- List of computing people · ×1
+- List of pioneers in computer science · ×1
+- List of programming language researchers · ×1
+- List of software programming journals · ×1
+- List of video game industry people · ×1
+- Livejournal · ×1
+- Logo · ×1
+- Lokigames · ×1
+- Lotus Development Corporation · ×1
+- Lua · ×1
+- Lynx · ×1
+- M.U.L.E · ×1
+- MAD · ×1
+- MANIAC I · ×1
+- MATH-MATIC · ×1
+- MATLAB · ×1
+- MATRIX MATH · ×1
+- MD5 · ×1
+- MIT Instrumentation Laboratory · ×1
+- ML · ×1
+- MLIR · ×1
+- MOP · ×1
+- MP/M · ×1
+- MUD · ×1
+- MacHack · ×1
+- Macintosh · ×1
+- Maclisp · ×1
+- Macsyma · ×1
+- Manim · ×1
+- MapReduce · ×1
+- Marlowe · ×1
+- Mathematica · ×1
+- MediaWiki · ×1
+- Merkle–Damgård construction · ×1
+- Merkle–Hellman knapsack cryptosystem · ×1
+- Mesa · ×1
+- Meta · ×1
+- Metafont · ×1
+- MicroProse · ×1
+- Microsoft · ×1
+- Microsoft Flight Simulator · ×1
+- Minix · ×1
+- Miranda · ×1
+- Modula-2 · ×1
+- Modula-3 · ×1
+- Mojo · ×1
+- Mono · ×1
+- Moodle · ×1
+- Mosaic · ×1
+- Mozilla · ×1
+- Multics · ×1
+- Mustache template system · ×1
+- Myndzi · ×1
+- NAE · ×1
+- NCP · ×1
+- NLS · ×1
+- NPL · ×1
+- NSA · ×1
+- NeWS · ×1
+- NeXTSTEP · ×1
+- NetBSD · ×1
+- Netscape · ×1
+- Newspeak · ×1
+- Newsqueak · ×1
+- Newton · ×1
+- Nmap · ×1
+- Node.js · ×1
+- Non-English-based · ×1
+- Note G · ×1
+- NumPy · ×1
+- OCaml · ×1
+- OKL4 · ×1
+- OS/2 · ×1
+- Oberon · ×1
+- Object-oriented Software Construction · ×1
+- Object-oriented programming · ×1
+- Objective-C · ×1
+- Off-the-record messaging · ×1
+- On Lisp · ×1
+- OpenAI · ×1
+- OpenBSD · ×1
+- OpenBSM · ×1
+- OpenID · ×1
+- OpenSSH · ×1
+- OpenTTD · ×1
+- OpenVMS · ×1
+- Opera · ×1
+- Operational Aspects of Type Systems · ×1
+- Opsware · ×1
+- PACT I · ×1
+- PC-File · ×1
+- PC-Talk · ×1
+- PC-Write · ×1
+- PDP-1 · ×1
+- PGP · ×1
+- PHP · ×1
+- PKZIP · ×1
+- PL/C · ×1
+- PL/I · ×1
+- PL/M · ×1
+- POP-11 · ×1
+- POP-2 · ×1
+- POPFile · ×1
+- POPL 2000 Most Influential Paper Award · ×1
+- Pac-Man · ×1
+- Paradigms of AI Programming · ×1
+- Paradroid · ×1
+- Pascal · ×1
+- PayPal · ×1
+- Perl · ×1
+- Phoenix · ×1
+- Pixar · ×1
+- Plan 9 · ×1
+- PokerStars · ×1
+- Pong · ×1
+- Poplog · ×1
+- PostScript · ×1
+- Postfix · ×1
+- PostgreSQL · ×1
+- Postgres · ×1
+- Probabilistic programming · ×1
+- Program dependence graph · ×1
+- Programming Languages Software Award · ×1
+- Programming from Specifications · ×1
+- Programming languages · ×1
+- Prolog · ×1
+- PuTTY · ×1
+- Pugs · ×1
+- Python · ×1
+- Python mathematical library · ×1
+- QED · ×1
+- QEMU · ×1
+- Quake · ×1
+- Quepasa · ×1
+- QuickCheck · ×1
+- QuickDraw · ×1
+- R · ×1
+- R.e.s · ×1
+- RC 4000 multiprogramming system · ×1
+- RDBMSs · ×1
+- READ/PRINT · ×1
+- REPL · ×1
+- RETRIEVE · ×1
+- RPC-4000 · ×1
+- RPG II · ×1
+- RPG III · ×1
+- RSA · ×1
+- RSX-11M · ×1
+- Raise specification language · ×1
+- Raku · ×1
+- Rapira · ×1
+- Readline · ×1
+- Red Hat · ×1
+- Regex · ×1
+- ReiserFS · ×1
+- Revcompgeek · ×1
+- Roberta · ×1
+- Ron.hudson · ×1
+- Rotoshop · ×1
+- Rsync · ×1
+- Rubberhose · ×1
+- Ruby · ×1
+- RubyGems · ×1
+- S/SL · ×1
+- SAP AG · ×1
+- SASL · ×1
+- SETL · ×1
+- SIGPLAN · ×1
+- SNOBOL · ×1
+- SQL · ×1
+- SQLite · ×1
+- STOS BASIC · ×1
+- Safalra · ×1
+- Samba · ×1
+- Scala · ×1
+- Scheme · ×1
+- SciDB · ×1
+- SciPy · ×1
+- Scientific Time Sharing Corporation · ×1
+- ScummVM · ×1
+- Security Administrator Tool for Analyzing Networks · ×1
+- Simple DirectMedia Layer · ×1
+- Simula · ×1
+- Sketchpad · ×1
+- Slackware · ×1
+- Smalltalk · ×1
+- Spacewar! · ×1
+- Spanner · ×1
+- SpinRite · ×1
+- Spotify · ×1
+- Spring · ×1
+- SpringSource · ×1
+- Squeak · ×1
+- Stack · ×1
+- Standard Template Library · ×1
+- Streambase · ×1
+- Strongtalk · ×1
+- SuperBASIC · ×1
+- Swift · ×1
+- SystemVerilog · ×1
+- TCP/IP · ×1
+- TI BASIC · ×1
+- TLA+ · ×1
+- TMG · ×1
+- TRAC · ×1
+- TXL · ×1
+- Taiwan · ×1
+- Tcl · ×1
+- TeX · ×1
+- Telegram · ×1
+- TempleOS · ×1
+- TensorFlow · ×1
+- Tesla · ×1
+- Tetris · ×1
+- The Apache Software Foundation · ×1
+- The Art of Computer Programming · ×1
+- The Design of an Optimizing Compiler · ×1
+- The Devil's DP Dictionary · ×1
+- Theoretical Computer Science · ×1
+- ThingLab · ×1
+- This list may not reflect recent changes · ×1
+- Timsort · ×1
+- Tiny Encryption Algorithm · ×1
+- Tk · ×1
+- TrustedBSD · ×1
+- Turing programming language · ×1
+- Twitter · ×1
+- TypeScript · ×1
+- Types and Programming Languages · ×1
+- UFS2 · ×1
+- UNISURF · ×1
+- UNITY · ×1
+- UTF-8 · ×1
+- Unified Modeling Language · ×1
+- Unix · ×1
+- UnrealScript · ×1
+- Uparrow · ×1
+- Uridium · ×1
+- User:5anz · ×1
+- User:A · ×1
+- User:Aadenboy · ×1
+- User:Camto · ×1
+- User:Ch44d · ×1
+- User:Deltayelta · ×1
+- User:DifferentDance8 · ×1
+- User:Europe2048 · ×1
+- User:Faian36 · ×1
+- User:Flandre-chan · ×1
+- User:GDavid · ×1
+- User:GiratronKode · ×1
+- User:HeckYeah100 · ×1
+- User:Iddi01 · ×1
+- User:KatrinaKitten · ×1
+- User:Malbranche · ×1
+- User:MaowImpl · ×1
+- User:McChuck · ×1
+- User:MihaiEso · ×1
+- User:None1 · ×1
+- User:PIIton345 · ×1
+- User:Palaiologos · ×1
+- User:PrySigneToFry · ×1
+- User:PythonshellDebugwindow · ×1
+- User:Quito0567 · ×1
+- User:Ractangle · ×1
+- User:RainbowDash · ×1
+- User:ReplayShells · ×1
+- User:SunnyMoon · ×1
+- User:TenBillionPlusOne · ×1
+- User:TheCanon2 · ×1
+- User:Tommyaweosme/old userpage · ×1
+- User:Yamaserif · ×1
+- VAXELN · ×1
+- VK · ×1
+- VMAC · ×1
+- VNC · ×1
+- Velik · ×1
+- Vertica · ×1
+- Vidmeter · ×1
+- Vienna Development Method · ×1
+- Vim · ×1
+- ViolaWWW · ×1
+- Virtual Reality Modeling Language · ×1
+- VisiCalc · ×1
+- VoltDB · ×1
+- W3C · ×1
+- WAKE · ×1
+- WATFOR · ×1
+- WYSIWYG · ×1
+- Warlords · ×1
+- Web3 Is Going Just Great · ×1
+- Webflow · ×1
+- Wei Dai · ×1
+- Why's · ×1
+- Wiki · ×1
+- WordPress · ×1
+- X.com · ×1
+- XDS-940 · ×1
+- XLNet · ×1
+- XML-RPC · ×1
+- XScreenSaver · ×1
+- XTEA · ×1
+- Yahoo! · ×1
+- YouTube · ×1
+- Yukihiro Matsumoto "Matz · ×1
+- Z shell · ×1
+- ZRTP · ×1
+- ZZT · ×1
+- Zcash · ×1
+- ZetaLisp · ×1
+- Zfone · ×1
+- Zip · ×1
+- Zip2 · ×1
+- Zonnon · ×1
+- Zork · ×1
+- abstract data types · ×1
+- abstract family of languages · ×1
+- abstract interpretation · ×1
+- acme · ×1
+- adding citations to reliable sources · ×1
+- adding missing items · ×1
+- affix grammars · ×1
+- algorithmic · ×1
+- algorithms · ×1
+- ambient calculus · ×1
+- assembly language · ×1
+- b-money · ×1
+- bisimulation · ×1
+- blockchain · ×1
+- boids · ×1
+- books · ×1
+- bunched logic · ×1
+- call by name · ×1
+- cancer research · ×1
+- category · ×1
+- classic · ×1
+- client · ×1
+- comb operator · ×1
+- communicating sequential processes · ×1
+- compiler · ×1
+- compilers · ×1
+- computer architecture · ×1
+- computer music · ×1
+- computer programs · ×1
+- computer science · ×1
+- computer-assisted translation · ×1
+- concurrency theory · ×1
+- concurrent · ×1
+- concurrent computing · ×1
+- context aware · ×1
+- continuations · ×1
+- cookies · ×1
+- cryptanalyst · ×1
+- cs · ×1
+- csh · ×1
+- data processing · ×1
+- deadlock · ×1
+- debug · ×1
+- debugger · ×1
+- decimal · ×1
+- defunctionalization · ×1
+- denotational semantics · ×1
+- dependability · ×1
+- design · ×1
+- design by contract · ×1
+- device drivers · ×1
+- digital systems · ×1
+- ditroff · ×1
+- djbdns · ×1
+- domain-specific language · ×1
+- domain-specific languages · ×1
+- dynamic list · ×1
+- dynamic logic · ×1
+- eBPF · ×1
+- ed · ×1
+- editing the page · ×1
+- electronic design automation · ×1
+- esolang:authors · ×1
+- esoteric programming languages · ×1
+- every program compiled · ×1
+- existential types · ×1
+- extended static checking · ×1
+- extensibility · ×1
+- f77 · ×1
+- fault tolerance · ×1
+- fetchmail · ×1
+- file-sharing · ×1
+- finger · ×1
+- fingerprint · ×1
+- first webcam · ×1
+- fish · ×1
+- formal languages · ×1
+- formal methods · ×1
+- formal specification · ×1
+- formal verification · ×1
+- free and open-source software · ×1
+- functional programming · ×1
+- garbage collection · ×1
+- garbage collector · ×1
+- generic · ×1
+- generic programming · ×1
+- graphical user interface · ×1
+- hashlife · ×1
+- history of computing hardware · ×1
+- human–computer interaction · ×1
+- iOS · ×1
+- iPad · ×1
+- iPhone · ×1
+- implementation · ×1
+- improve it · ×1
+- improve this article · ×1
+- incomplete · ×1
+- information hiding · ×1
+- inter-process communication · ×1
+- interface icons · ×1
+- interference freedom · ×1
+- interpreter · ×1
+- ioquake3 · ×1
+- iptables · ×1
+- it · ×1
+- jQuery · ×1
+- javac · ×1
+- kernel · ×1
+- kernels · ×1
+- lambda calculus · ×1
+- lazy evaluation · ×1
+- lazy programming · ×1
+- libjpeg · ×1
+- library · ×1
+- linux · ×1
+- liveness · ×1
+- llama · ×1
+- logic as a programming language · ×1
+- logic programming · ×1
+- lwIP · ×1
+- macro processors · ×1
+- macros · ×1
+- make · ×1
+- malloc · ×1
+- man pager · ×1
+- mathematical visualizations · ×1
+- memcached · ×1
+- meta-circular evaluator · ×1
+- microkernel · ×1
+- microkernels · ×1
+- mix-net · ×1
+- mixins · ×1
+- mobile code · ×1
+- modal logic · ×1
+- monitors · ×1
+- more citations · ×1
+- multiprocessing · ×1
+- multiprocessor · ×1
+- news · ×1
+- newspapers · ×1
+- non-diffusing subcategory · ×1
+- number theory · ×1
+- numerical control · ×1
+- nvi · ×1
+- object-oriented programming · ×1
+- occam · ×1
+- occam 2 · ×1
+- off-side rule · ×1
+- open-source · ×1
+- operational semantics · ×1
+- optimizing compiler · ×1
+- parametricity · ×1
+- parsing · ×1
+- partial evaluation · ×1
+- partitioned global address space · ×1
+- patch · ×1
+- peer-to-peer · ×1
+- ping · ×1
+- polyhedra · ×1
+- polymorphic lambda calculus · ×1
+- port scanner · ×1
+- predicative programming · ×1
+- primary sources · ×1
+- privacy-enhancing technologies · ×1
+- program analysis · ×1
+- program optimization · ×1
+- program verifier · ×1
+- programmers · ×1
+- programming by demonstration · ×1
+- programming by example · ×1
+- programming language · ×1
+- programming language design · ×1
+- programming language theory · ×1
+- programming languages · ×1
+- programming methodology · ×1
+- proof-carrying code · ×1
+- protothreads · ×1
+- provably secure · ×1
+- push-pop stack · ×1
+- qmail · ×1
+- quicksort · ×1
+- quote notation · ×1
+- refinement · ×1
+- refinement calculus · ×1
+- reflective · ×1
+- reflective programming · ×1
+- region inference · ×1
+- reliable sources · ×1
+- remote procedure call · ×1
+- removed · ×1
+- rn · ×1
+- rotoscope · ×1
+- safety · ×1
+- sam · ×1
+- satisfiability modulo theories · ×1
+- scholar · ×1
+- secondary or tertiary sources · ×1
+- sed · ×1
+- semantic · ×1
+- semantics · ×1
+- sendmail · ×1
+- separation logic · ×1
+- shareware · ×1
+- sinc function · ×1
+- soft updates · ×1
+- software · ×1
+- software design patterns · ×1
+- software engineering · ×1
+- specification · ×1
+- specification languages · ×1
+- spreadsheet · ×1
+- stack method · ×1
+- static analysis · ×1
+- static code analysis · ×1
+- static program analysis · ×1
+- static single-assignment form · ×1
+- static typing · ×1
+- structured analysis and design technique · ×1
+- structured program theorem · ×1
+- structured programming · ×1
+- subroutine · ×1
+- synchronization · ×1
+- syntactic sugar · ×1
+- syslog · ×1
+- system programming language · ×1
+- talk page · ×1
+- test-driven development · ×1
+- texture mapping · ×1
+- theoretical computer science · ×1
+- time-sharing · ×1
+- timesharing · ×1
+- toolchain · ×1
+- transactional memory · ×1
+- type systems · ×1
+- type theory · ×1
+- uIP · ×1
+- vi · ×1
+- vibe coding · ×1
+- video games · ×1
+- virtual machine · ×1
+- visual programming language · ×1
+- visual programming languages · ×1
+- weakest preconditions · ×1
+- women in technology · ×1
+- workstation · ×1
+- x86 · ×1
+- yacc · ×1
+- μTorrent · ×1
+

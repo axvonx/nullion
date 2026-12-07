@@ -1,0 +1,757 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## social-network · Name a social network, current or dead
+- 23snaps · ×1
+- 4chan · ×1
+- AIM · ×1
+- AT Protocol · ×1
+- About.me · ×1
+- Account verification · ×1
+- Activity stream · ×1
+- ActivityPub · ×1
+- Adolescent · ×1
+- Adult FriendFinder · ×1
+- Advogato · ×1
+- Affinity fraud · ×1
+- Aggregation · ×1
+- Aggregators · ×1
+- Alexa · ×1
+- Ambient awareness · ×1
+- Amen · ×1
+- Amie Street · ×1
+- Amiguinhos · ×1
+- Amikumu · ×1
+- Amina · ×1
+- Analysis software · ×1
+- Anime · ×1
+- Anonymous · ×1
+- Anphabe.com · ×1
+- App.net · ×1
+- Applications · ×1
+- Are.na · ×1
+- Argentina · ×1
+- Asian Americans · ×1
+- AsianAve · ×1
+- Assortative mixing · ×1
+- Athlinks · ×1
+- Attention economy · ×1
+- Attention inequality · ×1
+- Audimated · ×1
+- Avaaz · ×1
+- Avatars United · ×1
+- BDSM · ×1
+- BIGADDA · ×1
+- Baidu Space [ 1 ] · ×1
+- Band · ×1
+- Baratikor.com · ×1
+- Beltrano · ×1
+- BharatMatrimony · ×1
+- BigTent · ×1
+- Biip · ×1
+- Biip.no · ×1
+- BitClout · ×1
+- Black Twitter · ×1
+- Blacksky · ×1
+- Blauk · ×1
+- Blaving · ×1
+- Blind · ×1
+- Blip.fm · ×1
+- Blip.no · ×1
+- Blockmodeling · ×1
+- Blog · ×1
+- Blogger · ×1
+- Bolt · ×1
+- Bolt.com · ×1
+- Boredat · ×1
+- Brainly · ×1
+- BranchOut · ×1
+- Brand page · ×1
+- Brazil · ×1
+- Broadcaster.com · ×1
+- Bulletin board system · ×1
+- Busuu · ×1
+- Buzznet · ×1
+- CafeMom · ×1
+- Cake Financial · ×1
+- CallApp · ×1
+- Canada · ×1
+- Canadian · ×1
+- Capazoo · ×1
+- Care2 · ×1
+- CaringBridge · ×1
+- Catster · ×1
+- Causecast · ×1
+- Cellufun · ×1
+- Central Africa · ×1
+- Change detection · ×1
+- Chechen · ×1
+- Chess.com · ×1
+- Chictopia · ×1
+- Chinese language · ×1
+- CityStrides · ×1
+- Clapper · ×1
+- Classical Lounge · ×1
+- Clique · ×1
+- Clique Adolescent · ×1
+- Cohost · ×1
+- Collaboration graph · ×1
+- Collaborative finance · ×1
+- College Tonight · ×1
+- Colnect · ×1
+- Community recognition · ×1
+- Complex contagion · ×1
+- Computer addiction · ×1
+- Concepts · ×1
+- Concepts and theories · ×1
+- Confessions page · ×1
+- Consequential strangers · ×1
+- Convoz · ×1
+- Corporate social media · ×1
+- CouchSurfing · ×1
+- CozyCot · ×1
+- Co–Star · ×1
+- Creator economy · ×1
+- Cross.tv · ×1
+- Cucumbertown · ×1
+- DXY.cn · ×1
+- DailyBooth · ×1
+- DailyStrength · ×1
+- Dailymotion · ×1
+- Dayviews · ×1
+- Dead Runners Society · ×1
+- Decayenne · ×1
+- Defunct · ×1
+- Delicious · ×1
+- Diary.ru · ×1
+- Diaspora* · ×1
+- Disaboom · ×1
+- Discord · ×1
+- Display · ×1
+- Dispo · ×1
+- Disqus · ×1
+- Divine · ×1
+- Dogolachan · ×1
+- Dogster · ×1
+- Dois Amores · ×1
+- DontStayIn · ×1
+- Draugiem.lv · ×1
+- Dreamwidth · ×1
+- Dudu · ×1
+- Dulwich · ×1
+- Dulwich OnView · ×1
+- Duolingo · ×1
+- Dvach · ×1
+- East Asian · ×1
+- Ebah · ×1
+- Economics · ×1
+- Edmodo · ×1
+- EgoNet · ×1
+- Ekiga · ×1
+- Electronic dance music · ×1
+- Elfster · ×1
+- Elftown · ×1
+- Elfwood · ×1
+- Elgg · ×1
+- Elixio · ×1
+- Emojli · ×1
+- Employment website · ×1
+- English · ×1
+- Epernicus · ×1
+- Ethereum · ×1
+- Eurekster · ×1
+- Europe · ×1
+- Everloop · ×1
+- Experience Project · ×1
+- Experts Exchange · ×1
+- Exploroo · ×1
+- ExpoTV · ×1
+- Eyegroove · ×1
+- Ezboard · ×1
+- FaceGlat · ×1
+- Faceparty · ×1
+- Faces · ×1
+- Faces.com · ×1
+- Fandom · ×1
+- Fark · ×1
+- Fediverse · ×1
+- Fetlife · ×1
+- FictionCity · ×1
+- Fieldoo · ×1
+- Filipino · ×1
+- Fillos de Galicia · ×1
+- FilmAffinity · ×1
+- Filmow · ×1
+- Firefox · ×1
+- Fishbrain · ×1
+- Fishing · ×1
+- FitFinder · ×1
+- Fitlads · ×1
+- Fitocracy · ×1
+- FledgeWing · ×1
+- Flickchart · ×1
+- Flixster · ×1
+- Focus.com · ×1
+- Folkdirect · ×1
+- Foodie.fm · ×1
+- Foodily.com · ×1
+- Formspring · ×1
+- Fotki · ×1
+- Foursquare City Guide · ×1
+- Foursquare Swarm · ×1
+- Free software · ×1
+- Friend of a friend · ×1
+- Friending and following · ×1
+- Friendship paradox · ×1
+- Friendship recession · ×1
+- Frype.com · ×1
+- Frühstückstreff · ×1
+- FullCircle · ×1
+- Fyuse · ×1
+- GEnie · ×1
+- GNU social · ×1
+- Galicia · ×1
+- GameFAQs · ×1
+- GameTZ.com · ×1
+- GamerDNA · ×1
+- Gapo · ×1
+- Gapyear.com · ×1
+- Gas · ×1
+- Gay · ×1
+- Gays.com · ×1
+- Gaysir · ×1
+- Gazzag · ×1
+- Geni.com · ×1
+- Gentlemint · ×1
+- Geosocial networking · ×1
+- Germany · ×1
+- GetGlue · ×1
+- Giant Global Graph · ×1
+- GitHub · ×1
+- Glee.com · ×1
+- GoPets · ×1
+- Gogoyoko · ×1
+- Goodwizz · ×1
+- Google · ×1
+- Google Buzz [ 3 ] · ×1
+- Google Currents · ×1
+- GovLoop · ×1
+- GrabCAD · ×1
+- Green · ×1
+- Green movement · ×1
+- Grindr · ×1
+- Groups · ×1
+- HCL Connections · ×1
+- HER · ×1
+- HR.com · ×1
+- Hallol · ×1
+- Hashtag · ×1
+- Heello · ×1
+- HeiaHeia · ×1
+- Highlight · ×1
+- Hive · ×1
+- Homestays · ×1
+- Horizon Worlds · ×1
+- Hospex · ×1
+- Hospitality Club · ×1
+- Hotlist · ×1
+- Houseparty · ×1
+- Hub Culture · ×1
+- Hubski · ×1
+- Huddles · ×1
+- Human resources · ×1
+- Hungarian · ×1
+- Hungary · ×1
+- I Had Cancer · ×1
+- IA · ×1
+- ICQ · ×1
+- IGTV · ×1
+- IMVU · ×1
+- IMedix · ×1
+- IRC-Galleria · ×1
+- IdeaPlane · ×1
+- Idka · ×1
+- Imageboard · ×1
+- Imgur · ×1
+- Implications · ×1
+- Indaba Music · ×1
+- India · ×1
+- Influencer marketing · ×1
+- Influenster · ×1
+- Information overload · ×1
+- Inspire · ×1
+- Instant messaging · ×1
+- InterNations · ×1
+- Internet addiction · ×1
+- Internet forums · ×1
+- Internet portal · ×1
+- Interpersonal bridge · ×1
+- Invite-only · ×1
+- Issues · ×1
+- Itsmy · ×1
+- Ivoox · ×1
+- JSTOR · ×1
+- Jack'd · ×1
+- Jamaica · ×1
+- JamiiForums · ×1
+- Jammer Direct · ×1
+- Japan · ×1
+- Jappy · ×1
+- Josh · ×1
+- JuiceCaster · ×1
+- Juvenation · ×1
+- Kactoos · ×1
+- KakaoStory · ×1
+- Kaltura · ×1
+- Kaveris · ×1
+- Kibop · ×1
+- Kik · ×1
+- Kiwibox · ×1
+- KizlarSoruyor · ×1
+- Known · ×1
+- Kobo · ×1
+- Koofers · ×1
+- Kroogi · ×1
+- Kumu · ×1
+- LAGbook · ×1
+- LGBTQ · ×1
+- LINE · ×1
+- Lafango · ×1
+- LaiBhaari · ×1
+- LambdaMOO · ×1
+- Laneros · ×1
+- Lateral communication · ×1
+- Latin America · ×1
+- Latvia · ×1
+- Lemmy · ×1
+- Lemon8 · ×1
+- Libon · ×1
+- LibraryThing · ×1
+- Lifecasting · ×1
+- Lifeknot · ×1
+- Like button · ×1
+- Likee · ×1
+- LinguaLeo · ×1
+- LinkExpats · ×1
+- Listography · ×1
+- Lists portal · ×1
+- Lithuania · ×1
+- Livemocha · ×1
+- Loops · ×1
+- Lovetropolis · ×1
+- Lunchclub · ×1
+- Lysn · ×1
+- MEETin · ×1
+- MOG · ×1
+- MOO · ×1
+- MX TakaTak · ×1
+- Makeoutclub · ×1
+- Makeoutclub.com · ×1
+- Marco Polo · ×1
+- Me2day · ×1
+- MeWe · ×1
+- MeatballWiki · ×1
+- Meebo · ×1
+- Meerkat · ×1
+- Meetro · ×1
+- Meettheboss · ×1
+- Meetup · ×1
+- Meez · ×1
+- MeinVZ · ×1
+- MemeStreams · ×1
+- Meta α · ×1
+- MetroMates · ×1
+- MiGente.com · ×1
+- Miaopai · ×1
+- Micro.blog · ×1
+- Microblogging · ×1
+- Micropub · ×1
+- Microsoft FUSE Labs · ×1
+- Miiverse · ×1
+- MillatFacebook · ×1
+- Millonaire Cupid · ×1
+- Minds · ×1
+- Mingle · ×1
+- Mivasocial · ×1
+- MixBit · ×1
+- MoSoSo · ×1
+- Mobile · ×1
+- Mobile social network · ×1
+- Mobilizon · ×1
+- MocoSpace · ×1
+- Models and processes · ×1
+- Moments · ×1
+- Mongolia · ×1
+- Monogatary.com · ×1
+- Moodle · ×1
+- MouthShut.com · ×1
+- Mouthshut · ×1
+- Mubi · ×1
+- Mulu · ×1
+- Muxlim · ×1
+- My Opera · ×1
+- My World@Mail.Ru · ×1
+- MyAnimeList · ×1
+- MyChurch · ×1
+- MyHeritage · ×1
+- MyLOL · ×1
+- MyLife · ×1
+- MyMFB · ×1
+- MySociety · ×1
+- MyVetwork · ×1
+- NGO Post · ×1
+- NK.pl · ×1
+- Name · ×1
+- Narrowcasting · ×1
+- Natter · ×1
+- Natter Social Network · ×1
+- Nearby · ×1
+- Nepal · ×1
+- Netherlands · ×1
+- Netropolitan Club · ×1
+- Networks · ×1
+- Newgrounds · ×1
+- News aggregator · ×1
+- Nexopia · ×1
+- Ning · ×1
+- Nintendo 3DS · ×1
+- Nintendo Network · ×1
+- Nostr · ×1
+- Numbuster · ×1
+- OStatus · ×1
+- OUTeverywhere · ×1
+- Odysee · ×1
+- OkCupid · ×1
+- Omegle · ×1
+- Once · ×1
+- OneClimate · ×1
+- OneWorldTV · ×1
+- Online dating · ×1
+- Online identity · ×1
+- Online petitions · ×1
+- OpenAutonomy · ×1
+- OpenDesktop.org · ×1
+- OpenFeint · ×1
+- OpenID · ×1
+- OpenSocial · ×1
+- Opera Link · ×1
+- Overchoice · ×1
+- Overwolf · ×1
+- PEERtrainer · ×1
+- Palco Principal · ×1
+- Par Perfeito · ×1
+- PartnerUp · ×1
+- Partyflock · ×1
+- Passportstamp · ×1
+- PatientsLikeMe · ×1
+- Peeple · ×1
+- Peer pressure · ×1
+- PeerTube · ×1
+- Periscope · ×1
+- Persona · ×1
+- Personal · ×1
+- Phenomena · ×1
+- Photo-sharing app · ×1
+- Pillowfort · ×1
+- Pincong · ×1
+- Pingsta · ×1
+- Pixelfed · ×1
+- Pixnet · ×1
+- Planet Cancer · ×1
+- PlanetAll · ×1
+- Play.fm · ×1
+- Playahead · ×1
+- Playboy U · ×1
+- Player.me · ×1
+- Playfire · ×1
+- Playlist.com · ×1
+- Pleroma · ×1
+- Poland · ×1
+- Polling · ×1
+- Poparazzi · ×1
+- Portfolium · ×1
+- Portugal · ×1
+- Portuguese · ×1
+- Postcrossing · ×1
+- Posterous · ×1
+- Poupéegirl · ×1
+- Pray.com · ×1
+- Present.ly · ×1
+- Privacy concerns · ×1
+- Professional · ×1
+- Promo.com · ×1
+- Protocols · ×1
+- Qapacity · ×1
+- QuarantineChat · ×1
+- Quechup · ×1
+- Quora · ×1
+- RSS · ×1
+- Raptr · ×1
+- RateItAll · ×1
+- Ravelry · ×1
+- Readgeek · ×1
+- RealCall · ×1
+- Reblogging · ×1
+- Rec Room · ×1
+- Recipes · ×1
+- Red Hat · ×1
+- RedNote · ×1
+- Reddit · ×1
+- Registered · ×1
+- Related topics · ×1
+- Rentboy.com · ×1
+- Reputation system · ×1
+- Researchers · ×1
+- Reunion.com · ×1
+- Right-wing politics · ×1
+- Romania · ×1
+- RoundMe · ×1
+- Running · ×1
+- Rupture · ×1
+- Sarahah · ×1
+- Schoology · ×1
+- ScienceStage · ×1
+- Scispace · ×1
+- Scottish · ×1
+- ScuttlePad · ×1
+- Second Life · ×1
+- Seeking.com · ×1
+- Semantic social network · ×1
+- Services · ×1
+- Sexual · ×1
+- Shaadi.com · ×1
+- Sharesome · ×1
+- Sharing economy · ×1
+- Shelfari · ×1
+- Simply Local · ×1
+- Skoob · ×1
+- Skype · ×1
+- Skype Qik · ×1
+- Skyscrapercity · ×1
+- Small-world experiment · ×1
+- Small-world network · ×1
+- Snip.it · ×1
+- Snow · ×1
+- So.cl · ×1
+- Social Life · ×1
+- Social Reader · ×1
+- Social bot · ×1
+- Social capital · ×1
+- Social commerce · ×1
+- Social data revolution · ×1
+- Social exchange theory · ×1
+- Social graph · ×1
+- Social identity theory · ×1
+- Social invisibility · ×1
+- Social learning network · ×1
+- Social media addiction · ×1
+- Social media analytics · ×1
+- Social media mining · ×1
+- Social network · ×1
+- Social network analysis · ×1
+- Social network game · ×1
+- Social networks · ×1
+- Social news · ×1
+- Social profiling · ×1
+- Social search · ×1
+- Social sorting · ×1
+- Social television · ×1
+- Social web · ×1
+- Social-network game · ×1
+- SocialGO · ×1
+- SocialVibe · ×1
+- Sociogram · ×1
+- Something Awful · ×1
+- Soroush+ · ×1
+- Soup.io · ×1
+- South America · ×1
+- South Korea · ×1
+- Southeast Asia · ×1
+- Southeast Asian · ×1
+- Spain · ×1
+- Spanish · ×1
+- Spire · ×1
+- Spot.IM · ×1
+- Spotify Live · ×1
+- Spring.me · ×1
+- Stack Overflow · ×1
+- Stage 32 · ×1
+- Steam · ×1
+- Steemit · ×1
+- Stickam · ×1
+- StockPickr · ×1
+- Story · ×1
+- Streetlife · ×1
+- Structural cohesion · ×1
+- Structural endogamy · ×1
+- Students Circle Network · ×1
+- StumbleUpon · ×1
+- Supernova.com · ×1
+- Surfbook · ×1
+- Sweden · ×1
+- TOTSE · ×1
+- TV Time · ×1
+- TV Tropes · ×1
+- Taimi · ×1
+- Taiwan · ×1
+- TakingITGlobal · ×1
+- Tal Canal · ×1
+- TalentTrove · ×1
+- Talenthouse · ×1
+- Talkbits · ×1
+- Talkbiznow · ×1
+- Taltopia · ×1
+- Tango Live · ×1
+- Tanzania · ×1
+- Tastebuds.fm · ×1
+- Tawkers · ×1
+- Tea · ×1
+- Tea Party Community · ×1
+- TeaOnHer · ×1
+- TeachStreet · ×1
+- Tellonym · ×1
+- TermWiki · ×1
+- Textboard · ×1
+- Thailand · ×1
+- The Sphere · ×1
+- Third Voice · ×1
+- Thirst trap · ×1
+- Tools · ×1
+- Total Recut · ×1
+- Tout · ×1
+- TradingView · ×1
+- TravBuddy.com · ×1
+- Travellerspoint · ×1
+- Tribe · ×1
+- Triller Inc · ×1
+- Triposo · ×1
+- Trombi.com · ×1
+- TrueX · ×1
+- Truecaller · ×1
+- Trump · ×1
+- Trust Café · ×1
+- Tsu · ×1
+- Tsuita · ×1
+- Turkey · ×1
+- Twister · ×1
+- Twoo.com · ×1
+- Tylted · ×1
+- Types · ×1
+- Universe · ×1
+- UpScrolled · ×1
+- Use in investigations · ×1
+- Use in politics · ×1
+- User interface · ×1
+- User profile · ×1
+- User sex differences · ×1
+- V2V · ×1
+- Value · ×1
+- Ven · ×1
+- Viddy · ×1
+- Video chatting · ×1
+- Video games · ×1
+- Vietnam · ×1
+- Vingle · ×1
+- Viral marketing · ×1
+- Viral messages · ×1
+- Viral phenomenon · ×1
+- Virb · ×1
+- Virtual community · ×1
+- Virtual community list · ×1
+- Virtual reality · ×1
+- Virtual world · ×1
+- Voat · ×1
+- Voobly.com · ×1
+- Vox · ×1
+- VyRT · ×1
+- WAYN · ×1
+- Wakie · ×1
+- Wakoopa · ×1
+- Wallop · ×1
+- Warm Showers · ×1
+- Wasabi · ×1
+- Wattpad · ×1
+- Wcite · ×1
+- We Heart It · ×1
+- WeOurFamily · ×1
+- Web 2.0 Suicide Machine · ×1
+- WebBiographies · ×1
+- WebID · ×1
+- Wellwer · ×1
+- Wepolls.com · ×1
+- Wer-kennt-wen · ×1
+- Werkenntwen · ×1
+- Weverse · ×1
+- WhatsApp · ×1
+- White-label services · ×1
+- Wii U · ×1
+- Wiki · ×1
+- WikiWikiWeb · ×1
+- Wikipedia · ×1
+- Windows Live Messenger · ×1
+- Windows Live Spaces · ×1
+- Wiser.org · ×1
+- Woo Media · ×1
+- Wooxie · ×1
+- Woozworld · ×1
+- WordPress · ×1
+- Worknet · ×1
+- WorldFriends · ×1
+- WorldWideWeb · ×1
+- WriteFreely · ×1
+- Wykop.pl · ×1
+- XMPP · ×1
+- Xt3 · ×1
+- YTMND · ×1
+- Ya.ru · ×1
+- Yahoo! Answers · ×1
+- Yahoo! GeoCities · ×1
+- Yahoo! Kickstart · ×1
+- Yahoo! Mash · ×1
+- Yahoo! Meme · ×1
+- Yahoo! Messenger · ×1
+- Yammer · ×1
+- Yelp · ×1
+- Yo · ×1
+- Yookos · ×1
+- Youmeo · ×1
+- YuBliss · ×1
+- Zalo · ×1
+- Zembly · ×1
+- Zhura · ×1
+- Zoo.gr · ×1
+- Zooppa · ×1
+- Zoopy · ×1
+- ZunZuneo · ×1
+- Zune Social · ×1
+- aSmallWorld · ×1
+- books · ×1
+- display · ×1
+- dol2day · ×1
+- eConozco · ×1
+- eToro · ×1
+- eWorld · ×1
+- fubar · ×1
+- iNaturalist · ×1
+- iTunes Ping · ×1
+- iTunes Ping [ 4 ] · ×1
+- iTwixie · ×1
+- italki · ×1
+- itsmy · ×1
+- kaioo · ×1
+- koottam · ×1
+- list · ×1
+- manga · ×1
+- mewe · ×1
+- myVIP · ×1
+- myYearbook · ×1
+- news · ×1
+- nk.pl · ×1
+- reddit · ×1
+- removed · ×1
+- scholar · ×1
+- tbh · ×1
+- today · ×1
+- tvtag · ×1
+- weRead · ×1
+- zoo.gr · ×1
+- İnci Sözlük · ×1

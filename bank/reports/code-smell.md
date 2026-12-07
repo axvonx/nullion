@@ -166,6 +166,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/code-smell.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:12 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Input Kluge, Ambiguous Viewpoint, Busy waiting, Coding by Exception, Magic Strings, Object Cesspool, Premature Optimization.
+- Folded into an existing answer as an alias (1): Comments -> comments as deodorant.
+- Rejected to design/inbox-rejected/code-smell.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Clever Code, Programming by permutation, Reinventing the square wheel.
+- Folded into an existing answer as an alias (1): Copy-and-paste programming -> copy-paste programming.
+- Rejected to design/inbox-rejected/code-smell.md: 1.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 18/20 sampled answers are members (90%); 13/20 also have an acceptable tier. Not members: Reinvent the Wheel (No source line names it. The only evidence is a Wikipedia article on the general idiom, which may be a namesake, so existence as a named smell is not confirmed.), Jaywalking (No source line names it. The only evidence is a Wikipedia article that may be a namesake, so existence as a code smell is not confirmed.).

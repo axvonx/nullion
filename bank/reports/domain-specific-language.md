@@ -479,3 +479,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/domain-specific-language.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:16 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (65): Work Flow Language, BBCode, 1C:Enterprise, ABAP, AIMMS, APT, ARB assembly language, Adobe Graphics Assembly Language, AutoHotkey, AutoLISP, C/AL, CHILL, CLIST, CMS EXEC, CMS Pipelines, CWIC, Constraint Handling Rules, Control Language (CL), Cuneiform, DIGITAL Command Language (DCL), EXEC 2, Easytrieve, FOCUS, Gelato Shading Language, GrGen, Graphics Layout Engine, RPG, JASS, Jess, LZX, LSE, Lola, MAXScript, MOFM2T, Max/MSP, NXT-G, OPS5, ObjectPAL, Open Shading Language, OptimJ, PLEX, PV-WAVE, PlayStation Shader Language, Pure Data, RDQL, SNOBOL, Simulink, StreamSQL, SuperCollider, TACL, TUTOR, TorqueScript, Triton, UnrealScript, VEE, VisSim, vvvv, WOQL, X++, bc, dBase, Distributed Application Specification Language, Klerer-May System, MAPPER, XOD.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/domain-specific-language.md: 2.
+- Left for you in the Inbox: 45 (42 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:13 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Sterling/Informatics (Listed only on the Wikipedia list of languages by type, with no article or documentation in the evidence, and I cannot confirm it is a real, named DSL. Unsure it exists, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (17): Futhark, MyHDL, ZPL, XPL, Atom, Keysight VEE, Turtle, Abstract-Type and Scheme-Definition Language, Apple Media Tool, BANCStar, Emios, POSXML, psake, Relevance Language, Robot Battle, TACPOL, PROV-N.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/domain-specific-language.md: 4.
+- Left for you in the Inbox: 52 (48 unsure, 4 titles to name, 0 clash with a tiered name).

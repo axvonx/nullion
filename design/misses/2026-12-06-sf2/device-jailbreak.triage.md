@@ -1,0 +1,110 @@
+# Missed-guess triage: device-jailbreak.md (2026-12-06)
+
+## device-jailbreak · Name a console or phone jailbreak exploit
+
+- Ac1dSn0w (×1): not an answer: Unsure it is a real named jailbreak, so not counted.
+- Antares (×1): not an answer: Not a known console or phone jailbreak; it is better known as a star.
+- Aquila (×1): not an answer: Not a known console or phone jailbreak.
+- Backr00m (×1): not an answer: Unsure it is a real named jailbreak.
+- Bakera1n (×1): **to the Inbox** as bakera1n (race): A real checkm8-based bootrom jailbreak tool for iOS devices.
+- Blackb0x (×1): **to the Inbox** as Blackb0x (race): A real iOS jailbreak tool from the earlier iOS 4-era jailbreak scene.
+- Blizzard (×1): not an answer: A game company, not a jailbreak.
+- Bootstrap (×1): not an answer: A CSS framework, not a jailbreak.
+- Breezy (×1): not an answer: Not a known jailbreak; the related tool is Sn0wbreeze.
+- Carbon (×1): not an answer: Not a known console or phone jailbreak.
+- Cheyote (×1): not an answer: Unsure it is a real named jailbreak.
+- Chollima (×1): not an answer: A threat-actor name, not a jailbreak.
+- Cinject (×1): not an answer: Unsure it is a real named jailbreak.
+- Corona (×1): not an answer: Unsure it is a real named jailbreak.
+- Daibutsu (×1): not an answer: Unsure it is a real named jailbreak.
+- Deca5 (×1): not an answer: Not a known jailbreak.
+- DoubleH3lix (×1): **to the Inbox** as DoubleH3lix (heisenbug): A real iOS jailbreak from the Chronic Dev era, though obscure.
+- Elevat0r (×1): not an answer: Unsure it is a real named jailbreak.
+- EtasonJB (×1): not an answer: Unsure it is a real named jailbreak.
+- EverPwnage (×1): not an answer: Unsure it is a real named jailbreak.
+- Failbreak (×1): not an answer: Unsure it is a real named jailbreak.
+- Fugu15 (×1): **to the Inbox** as Fugu15 (race): A real iOS 15 jailbreak by Linus Henze.
+- G1lbertJB (×1): **to the Inbox** as G1lbertJB (heisenbug): A real iOS jailbreak, though obscure.
+- Gala (×1): not an answer: Unsure it is a real named jailbreak.
+- Geeksn0w (×1): **to the Inbox** as Geeksn0w (heisenbug): A real iOS jailbreak tool from the early iOS 4-era scene.
+- Greeng0blin (×1): not an answer: Leetspeak of 'Green Goblin' with no known jailbreak behind it.
+- Greengr4ss (×1): not an answer: Leetspeak variant with no known jailbreak behind it.
+- IActivator (×1): not an answer: Known as a Cydia tweak for app launching, not an exploit that runs unsigned code.
+- IBooty (×1): not an answer: No known jailbreak or exploit by this name.
+- IBrickr (×1): not an answer: No known jailbreak or exploit by this name.
+- IDemocracy (×1): not an answer: Joke name, not a jailbreak.
+- IFuntastic (×1): not an answer: No known jailbreak or exploit by this name.
+- IJailbreak (×1): not an answer: Generic name; I am unsure of a specific documented exploit or tool by this name.
+- ILiberty+ (×1): not an answer: Unsure of any documented jailbreak by this name.
+- INdependence (×1): not an answer: Unsure of any documented jailbreak by this name.
+- IOS exploits (×1): not an answer: Generic category, not a named instance.
+- IPlus (×1): not an answer: No known jailbreak or exploit by this name.
+- Ipwndfu (×1): **to the Inbox** as ipwndfu (leak): Real checkm8 exploit tool by axi0mX for unpatched iOS devices.
+- Jbme (×1): the model's name 'JailbreakMe' is already in the bank: Shorthand for JailbreakMe, the real web-based iPhone jailbreak by comex.
+- JelbrekTime (×1): not an answer: Unsure of any documented jailbreak by this name.
+- Kok3shi9 (×1): not an answer: Leetspeak variant; not a documented jailbreak name I can confirm.
+- Kok3shiX (×1): not an answer: Leetspeak variant; not a documented jailbreak name I can confirm.
+- Kok3shidoll (×1): not an answer: Leetspeak variant; not a documented jailbreak name I can confirm.
+- Lyncis (×1): not an answer: Unsure of any documented jailbreak by this name.
+- Meowbrek2 (×1): not an answer: Unsure of any documented jailbreak by this name.
+- MeridianFix (×1): not an answer: Not a jailbreak name I can confirm.
+- MineekJB (×1): not an answer: Unsure of any documented jailbreak by this name.
+- N1ghtshade (×1): not an answer: Leetspeak of Nightshade; no documented jailbreak I can confirm.
+- NekoJB (×1): not an answer: Unsure of any documented jailbreak by this name.
+- Odysseyn1x (×1): not an answer: Leetspeak variant of Odyssey; the variant itself is not a documented jailbreak I can confirm.
+- Ohd (×1): not an answer: No known console or phone jailbreak by this name.
+- Opensn0w (×1): **to the Inbox** as opensn0w (race): An open-source iOS BootROM jailbreak tool from the sn0wbreak lineage, released around 2010.
+- Orangesn0w (×1): not an answer: Not a jailbreak I can confirm.
+- Overcl0ck (×1): not an answer: A CPU overclocking term, not a jailbreak exploit.
+- P0insettia (×1): not an answer: Not a jailbreak I can confirm.
+- Patchstick (×1): not an answer: Not a jailbreak I can confirm.
+- Pusher (×1): not an answer: Not a known console or phone jailbreak.
+- QuickFreedom (×1): not an answer: Not a jailbreak I can confirm.
+- RageBreak (×1): not an answer: Not a known jailbreak; looks like a joke.
+- RedTool (×1): not an answer: Not a jailbreak I can confirm.
+- RootlessJB4 (×1): **to the Inbox** as RootlessJB4 (heisenbug): A rootless iOS jailbreak in the rootlessJB series, though I'm not certain of the details.
+- Saffron (×1): not an answer: Not a jailbreak I can confirm.
+- Semi-Jailbreaks (×1): not an answer: A generic category, not a named exploit or tool.
+- Serotonin (×1): **to the Inbox** as Serotonin (leak): A named iOS 16.x jailbreak released in 2023.
+- Signing bug (×1): not an answer: A generic description, not a named exploit.
+- Sn0wbreak (×1): **to the Inbox** as sn0wbreak (race): An early iOS 4 jailbreak tool released by iH8sn0w in 2010.
+- SockH3lix (×1): not an answer: Not a jailbreak I can confirm.
+- Socket (×1): not an answer: Too generic; not a known named jailbreak.
+- Spice (×1): not an answer: Not a jailbreak I can confirm.
+- SpiritNET (×1): not an answer: Not a known jailbreak.
+- Star (×1): not an answer: Not a jailbreak I can confirm.
+- System Menu (×1): not an answer: A console UI feature, not a jailbreak exploit.
+- Tetherbootx32 (×1): not an answer: Not a jailbreak I can confirm.
+- To.panga (×1): not an answer: Looks like a misspelling or joke, not a known jailbreak.
+- TouchFree (×1): not an answer: Not a known jailbreak; a touch-free interface term.
+- Unc0verTV (×1): not an answer: Not a known jailbreak tool; it looks like a mangled unc0ver.
+- Unofficialsn0w (×1): **to the Inbox** as Unofficial sn0w (leak): iH8sn0w's Unofficial sn0w was an iPhone jailbreak tool for iOS 4-era devices.
+- Untetherizer (×1): not an answer: Not a confidently recognised named iOS or console exploit.
+- Unthredera1n (×1): not an answer: Not a real jailbreak; it looks like a garbled untethered/redsn0w-style name.
+- Whitera1n (×1): **to the Inbox** as Whitera1n (race): Mineek's Whitera1n is a checkm8-based iOS 15 jailbreak tool.
+- WiNstaller (×1): not an answer: Not a recognised exploit or jailbreak; unsure.
+- Wii Security (×1): not an answer: A generic phrase, not a named exploit or tool.
+- WinPwn (×1): not an answer: A Windows pentesting PowerShell toolkit, not a console or phone exploit.
+- Wtfis (×1): not an answer: A threat-intelligence lookup tool, not a jailbreak.
+- agbhax (×1): not an answer: Not confidently recognised as a named console exploit.
+- derrek (×1): not an answer: A first name, not an exploit.
+- extdata (×1): not an answer: A 3DS filesystem folder name, not an exploit.
+- fasthax (×1): **to the Inbox** as fasthax (race): smealum's fasthax is a 3DS exploit used to run unsigned code.
+- gspwn (×1): **to the Inbox** as gspwn (leak): Kartik's gspwn is a 3DS GSP heap-overflow exploit enabling unsigned code.
+- heaphax (×1): not an answer: Not confidently recognised as a named exploit; unsure.
+- here (×1): not an answer: Not an exploit; a common word.
+- iPad (×1): not an answer: A device, not an exploit.
+- iPhone (×1): not an answer: A device, not an exploit.
+- if (×1): not an answer: A keyword, not an exploit.
+- jakcron (×1): not an answer: A developer handle, not an exploit.
+- ns:s (×1): not an answer: Not an exploit; an unclear string.
+- plutoo (×1): not an answer: A hacker's handle, not an exploit.
+- ps:ps (×1): not an answer: Not an exploit; an unclear string.
+- reboot (×1): not an answer: A generic action, not an exploit.
+- rohax (×1): not an answer: Not confidently recognised as a named exploit; unsure.
+- save (×1): not an answer: A generic word, not a named jailbreak exploit.
+- smpwn (×1): not an answer: I can't verify it as a named console or phone exploit, so I'm not treating it as one.
+- snshax (×1): not an answer: I can't verify it as a named console or phone exploit, so I'm not treating it as one.
+- st4rk (×1): not an answer: This looks like a hacker handle, not a named exploit or jailbreak tool.
+- this (×1): not an answer: A common English word, not a named exploit.
+- twlhax (×1): **to the Inbox** as TWLHax (race): A named Nintendo DSi exploit that lets the console run unsigned code.

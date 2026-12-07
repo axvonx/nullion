@@ -1,0 +1,54 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## game-of-life-pattern · Name a Game of Life pattern
+- 10-engine Cordership · ×1
+- 13-engine Cordership · ×1
+- 135-degree LWSS-to-G · ×1
+- 135-degree MWSS-to-G · ×1
+- 1×N quadratic growth · ×1
+- 2-engine Cordership · ×1
+- 22P4.3 on 56P27 · ×1
+- 24P10 on 30P25 · ×1
+- 258P3 on Achim's p11 · ×1
+- 3-engine Cordership · ×1
+- 30P3 on Rob's p16 · ×1
+- 34P14 shuttle · ×1
+- 4-engine Cordership · ×1
+- 4-in-a-row Cordership · ×1
+- 45-degree MWSS-to-G · ×1
+- 48P9 on 30P25 · ×1
+- 5-engine Cordership · ×1
+- 6-engine Cordership · ×1
+- 6-engine Cordership gun · ×1
+- 6-in-a-row Cordership · ×1
+- Agars · ×1
+- Caber tossers · ×1
+- Category tools · ×1
+- Eaters · ×1
+- Fuses · ×1
+- Gardens of Eden · ×1
+- Growing spaceships · ×1
+- Guns · ×1
+- Important patterns · ×1
+- Induction coils · ×1
+- Infinite growth · ×1
+- Lists of oscillators · ×1
+- Lists of patterns · ×1
+- Major categories · ×1
+- Memory cells · ×1
+- Minor categories · ×1
+- Patterns found by · ×1
+- Patterns found in · ×1
+- Patterns with · ×1
+- Pseudo still lifes · ×1
+- Puffer engines · ×1
+- Puffers · ×1
+- Pure glider generators · ×1
+- Quadratic growth · ×1
+- Rakes · ×1
+- Sparks · ×1
+- Still lifes · ×1
+- Switch engine · ×1
+- Unit cells · ×1
+- Waves · ×1
+- Wicks · ×1

@@ -1,0 +1,378 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## frontend-ui-library · Name a front-end UI library
+- A-Frame · ×1
+- AIDA/Web · ×1
+- ASP.NET Core · ×1
+- ActionScript · ×1
+- Ada · ×1
+- Adobe · ×1
+- Ajax · ×1
+- Ajax framework · ×1
+- Ajax frameworks · ×1
+- Analog · ×1
+- Android · ×1
+- AnyChart · ×1
+- Apache · ×1
+- Apache 2 · ×1
+- Apache ECharts · ×1
+- Apache Royale · ×1
+- Apache Wicket · ×1
+- AppFuse · ×1
+- AribaWeb · ×1
+- ArkTS · ×1
+- Assembly · ×1
+- AssemblyScript · ×1
+- AtScript · ×1
+- Autocompletion · ×1
+- Babel · ×1
+- Babylon.js · ×1
+- Back end · ×1
+- Bada · ×1
+- Bindows · ×1
+- Blaze · ×1
+- Blend4Web · ×1
+- Blockly · ×1
+- BlueBream · ×1
+- Bosque · ×1
+- Brain.js · ×1
+- Brendan Eich · ×1
+- Bun · ×1
+- CHR.js · ×1
+- Caja · ×1
+- CakePHP · ×1
+- Cannon.js · ×1
+- Carakan · ×1
+- Cassowary · ×1
+- Catalyst · ×1
+- Category · ×1
+- Chakra · ×1
+- ChakraCore · ×1
+- Chart.js · ×1
+- CherryPy · ×1
+- Chrome · ×1
+- Chrome DevTools · ×1
+- Client-side · ×1
+- ClojureScript · ×1
+- Closure · ×1
+- Code analysis · ×1
+- CodeIgniter · ×1
+- CoffeeScript · ×1
+- ColdFusion · ×1
+- Common Lisp · ×1
+- CommonJS · ×1
+- Comparison · ×1
+- Concepts · ×1
+- Core · ×1
+- CubicWeb · ×1
+- Curl · ×1
+- Cypress · ×1
+- Cytoscape · ×1
+- D3.js · ×1
+- Dancer · ×1
+- Dart · ×1
+- Data science · ×1
+- Debuggers · ×1
+- Deno · ×1
+- Dialects · ×1
+- Django · ×1
+- Dojo Widgets · ×1
+- Drag and drop · ×1
+- Drogon · ×1
+- Drupal · ×1
+- Dynamic Data · ×1
+- ECMAScript · ×1
+- ES Modules · ×1
+- ESLint · ×1
+- Echo · ×1
+- Echo3 · ×1
+- Edge · ×1
+- Elixir · ×1
+- Elm · ×1
+- Emscripten · ×1
+- Engines · ×1
+- Enyo · ×1
+- Erlang · ×1
+- Express.js · ×1
+- FastAPI · ×1
+- Fastify · ×1
+- Fat-Free · ×1
+- Fetch · ×1
+- Firebug · ×1
+- Firefox · ×1
+- Flash · ×1
+- Flask · ×1
+- Flow · ×1
+- Fortran · ×1
+- Framework · ×1
+- Framework7 · ×1
+- Frameworks · ×1
+- Fresh · ×1
+- Front end · ×1
+- FuelPHP · ×1
+- Full-stack · ×1
+- FusionCharts · ×1
+- Futhark · ×1
+- GPLv3 · ×1
+- Glow · ×1
+- Go · ×1
+- Google Charts · ×1
+- Google Gears · ×1
+- Google Polymer · ×1
+- GraalJS · ×1
+- Grails · ×1
+- Grav · ×1
+- Grid · ×1
+- Grok · ×1
+- Groovy · ×1
+- Gyroscope · ×1
+- Haskell · ×1
+- Haxe · ×1
+- Hono.js · ×1
+- Horde · ×1
+- ICEfaces · ×1
+- JBoss RichFaces · ×1
+- JHipster · ×1
+- JSDoc · ×1
+- JSHint · ×1
+- JSLint · ×1
+- JScript · ×1
+- JScript .NET · ×1
+- JVx · ×1
+- JWt · ×1
+- JackBe · ×1
+- Jasmine · ×1
+- Java · ×1
+- JavaFX · ×1
+- JavaScript · ×1
+- JavaScriptCore · ×1
+- JavaScriptMVC · ×1
+- Jaxer · ×1
+- Jetpack Compose · ×1
+- Jinja-JS · ×1
+- John Resig · ×1
+- JointJS · ×1
+- Joomla! · ×1
+- Julia · ×1
+- JägerMonkey · ×1
+- Komodo IDE · ×1
+- Kotlin · ×1
+- Ktor · ×1
+- Laminas · ×1
+- Laravel · ×1
+- Libraries · ×1
+- License · ×1
+- Lift · ×1
+- Linear B · ×1
+- Linux · ×1
+- Lisp · ×1
+- LiveCode · ×1
+- LiveScript · ×1
+- Lively Kernel · ×1
+- MathJax · ×1
+- Maypole · ×1
+- Merb · ×1
+- Meteor · ×1
+- Midgard · ×1
+- Mocha · ×1
+- MochiKit · ×1
+- Modernizr · ×1
+- Module bundlers · ×1
+- Mojarra · ×1
+- Mojito · ×1
+- Mojolicious · ×1
+- MonoRail · ×1
+- Morfik · ×1
+- Mozilla Firefox · ×1
+- Mustache · ×1
+- Nashorn · ×1
+- NestJS · ×1
+- Nevow · ×1
+- Nim · ×1
+- NoSQL · ×1
+- Node.js · ×1
+- Opa · ×1
+- OpenACS · ×1
+- OpenLaszlo · ×1
+- OpenSilver · ×1
+- OpenUI5 · ×1
+- OpenUI5 by SAP · ×1
+- Opera · ×1
+- Other · ×1
+- Other languages · ×1
+- Outline · ×1
+- PDF.js · ×1
+- PHP-Fusion · ×1
+- PHP-Nuke · ×1
+- Padrino · ×1
+- Panda3D · ×1
+- People · ×1
+- Perl · ×1
+- Phalcon · ×1
+- Phoenix · ×1
+- Play · ×1
+- PlayStation · ×1
+- Playwright · ×1
+- Plotly.js · ×1
+- PrimeFaces · ×1
+- ProcessWire · ×1
+- Processing.js · ×1
+- Proprietary · ×1
+- Prototype · ×1
+- PureScript · ×1
+- Pylons · ×1
+- Pyramid · ×1
+- Python · ×1
+- QUnit · ×1
+- Qcodo · ×1
+- Qooxdoo · ×1
+- QtScript · ×1
+- Quixote · ×1
+- Qwik · ×1
+- RGraph · ×1
+- Raphaël · ×1
+- Razor · ×1
+- ReScript · ×1
+- React Router · ×1
+- Related · ×1
+- Rhino · ×1
+- Rhomobile · ×1
+- Rocket · ×1
+- Ruby · ×1
+- Ruby on Rails · ×1
+- Rust · ×1
+- Ryan Dahl · ×1
+- SWFObject · ×1
+- Safari · ×1
+- Sails.js · ×1
+- Sajax · ×1
+- Scala · ×1
+- Scalatra · ×1
+- Seam · ×1
+- Seaside · ×1
+- Servant · ×1
+- Server push · ×1
+- Server-side · ×1
+- Shadow DOM · ×1
+- Shiny · ×1
+- Sinatra · ×1
+- Sling · ×1
+- Smalltalk · ×1
+- Snap · ×1
+- Socket.IO · ×1
+- Solidity · ×1
+- Source · ×1
+- Source * · ×1
+- SpiderMonkey · ×1
+- Spring · ×1
+- SproutCore · ×1
+- Sproutcore · ×1
+- Spry · ×1
+- Spry framework · ×1
+- Sputnik · ×1
+- Stripes · ×1
+- Struts · ×1
+- Subsets · ×1
+- SunSpider · ×1
+- Swift · ×1
+- Symbian · ×1
+- Symfony · ×1
+- Tamarin · ×1
+- Tapestry · ×1
+- Tcl · ×1
+- TeX · ×1
+- Teechart · ×1
+- TensorFlow · ×1
+- Three.js · ×1
+- Tornado · ×1
+- TraceMonkey · ×1
+- Transpilers · ×1
+- TurboGears · ×1
+- Twig.js · ×1
+- TypeScript · ×1
+- Umbraco · ×1
+- Underscore.js · ×1
+- Unit testing · ×1
+- Unity · ×1
+- VIEwoNLY · ×1
+- Vaadin · ×1
+- Variable · ×1
+- Velocity.js · ×1
+- Verge3D · ×1
+- Vert.x · ×1
+- Vite · ×1
+- WMLScript · ×1
+- Wakanda · ×1
+- WaveMaker · ×1
+- Web Components · ×1
+- Web Forms · ×1
+- Web frameworks · ×1
+- Web service · ×1
+- WebAssembly · ×1
+- WebAuthn · ×1
+- WebGUI · ×1
+- WebOS · ×1
+- WebSharper · ×1
+- WebSocket · ×1
+- Webix · ×1
+- Webpack · ×1
+- Wicket · ×1
+- Wii · ×1
+- Wikibook · ×1
+- WinJS · ×1
+- Windows · ×1
+- WordPress · ×1
+- Wt · ×1
+- XMLHttpRequest · ×1
+- Xbox · ×1
+- Xojo · ×1
+- YUI Library · ×1
+- Yaws · ×1
+- Yesod · ×1
+- Yii · ×1
+- Zope 2 · ×1
+- asm.js · ×1
+- assets · ×1
+- awesome · ×1
+- awesome-list · ×1
+- awesome-uikit · ×1
+- backend · ×1
+- bootstrap4 · ×1
+- docs · ×1
+- eZ Publish · ×1
+- engines · ×1
+- esbuild · ×1
+- framework · ×1
+- github · ×1
+- gitignore · ×1
+- iOS · ×1
+- iPhone · ×1
+- idoc.yml · ×1
+- inline citations · ×1
+- jQWidgets · ×1
+- jQuery Mobile · ×1
+- jaywcjlove · ×1
+- list · ×1
+- li₃ · ×1
+- macOS · ×1
+- ng-admin · ×1
+- npm · ×1
+- original research · ×1
+- p5.js · ×1
+- package.json · ×1
+- pnpm · ×1
+- progressive enhancement · ×1
+- qooxdoo · ×1
+- react-admin · ×1
+- relate · ×1
+- server-side rendering · ×1
+- ui-component · ×1
+- uikit · ×1
+- uiw · ×1
+- verifiably mention · ×1
+- vue-admin · ×1
+- vue-components · ×1
+- wd · ×1
+- web2py · ×1
+- widgets · ×1
+- yarn · ×1

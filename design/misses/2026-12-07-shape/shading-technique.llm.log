@@ -1,0 +1,23 @@
+--- gemini call, 2s, exit 3, prompt 1406 chars, stdout 0 chars
+
+stderr: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"228a080a-7944-4d8a-85cd-850f586885aa-1-2008"}
+
+!!! attempt 1 failed: gemini exited 3: error: Your AI credits balance is too low to continue.
+AGY_ERROR: {"short_error":"RESOURCE_EXHAUSTED (code 429): Resource has been exhausted (e.g. check quota).","status":"RESOURCE_EXHAUSTED","error_code":429,"code_kind":"http","retryable":false,"error_id":"228a080a-7944-4d8a-85cd-850f586885aa-1-2008"}
+--- haiku call, 12s, exit 0, prompt 1384 chars, stdout 565 chars
+[{"guess": "the most current semester", "member": false, "unsure": false, "name": "the most current semester", "tier": null, "why": "Not a shading technique; it is a phrase with no rendering meaning."}, {"guess": "transmitted", "member": false, "unsure": false, "name": "transmitted", "tier": null, "why": "Not a shading technique; it is a generic word, not a rendering method."}, {"guess": "video games", "member": false, "unsure": false, "name": "video games", "tier": null, "why": "Not a shading technique; it names a product category, not a rendering method."}]
+stderr: usage: 2237 in, 418 out
+--- haiku call, 20s, exit 0, prompt 1753 chars, stdout 4113 chars
+ce models such as Cook–Torrance and is a standard shading approach."},
+{"guess": "movies", "member": false, "unsure": false, "name": "movies", "tier": null, "why": "A generic noun, not a technique."},
+{"guess": "news", "member": false, "unsure": false, "name": "news", "tier": null, "why": "A generic noun, not a technique."},
+{"guess": "newspapers", "member": false, "unsure": false, "name": "newspapers", "tier": null, "why": "A generic noun, not a technique."},
+{"guess": "non-metallic", "member": false, "unsure": false, "name": "non-metallic", "tier": null, "why": "A material property, not a shading technique."},
+{"guess": "non-metals", "member": false, "unsure": false, "name": "non-metals", "tier": null, "why": "A material category, not a shading technique."},
+{"guess": "removed", "member": false, "unsure": false, "name": "removed", "tier": null, "why": "Wikipedia page text, not a technique."},
+{"guess": "scattered", "member": false, "unsure": false, "name": "scattered", "tier": null, "why": "A generic word, not a named technique."},
+{"guess": "scholar", "member": false, "unsure": false, "name": "scholar", "tier": null, "why": "A generic noun or the Google Scholar service, not a technique."},
+{"guess": "single source", "member": false, "unsure": false, "name": "single source", "tier": null, "why": "Wikipedia page text, not a technique."},
+{"guess": "submissions", "member": false, "unsure": false, "name": "submissions", "tier": null, "why": "A generic noun, not a technique."}]
+stderr: usage: 2406 in, 2967 out

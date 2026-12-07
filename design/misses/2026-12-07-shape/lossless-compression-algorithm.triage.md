@@ -1,0 +1,540 @@
+# Missed-guess triage: lossless-compression-algorithm.md (2026-12-07)
+
+## lossless-compression-algorithm · Name a lossless compression algorithm
+
+- 4G Wireless (×1): not an answer: A cellular network generation, not a compression algorithm.
+- 802.11g (×1): not an answer: An IEEE Wi-Fi radio standard, not a compression algorithm.
+- ARPA Registry (×1): not an answer: An internet address registry, not a compression algorithm.
+- About (×1): not an answer: A generic web page label, not a compression algorithm.
+- About Us (×1): not an answer: A generic web page label, not a compression algorithm.
+- Abuse Information (×1): not an answer: Page text from a website, not a compression algorithm.
+- Actions (×1): not an answer: A generic UI label, not a compression algorithm.
+- Actions CI/CD and automation (×1): not an answer: Page text from a website, not a compression algorithm.
+- Activity (×1): not an answer: A generic UI label, not a compression algorithm.
+- All Features (×1): not an answer: Page text from a website, not a compression algorithm.
+- Archive (×1): not an answer: A generic term for a file bundle, not a named compression algorithm.
+- BUILD.md (×1): not an answer: A documentation filename, not a compression algorithm.
+- Benchmark (×1): not an answer: A generic term for performance testing, not a compression algorithm.
+- Blog (×1): not an answer: A generic website label, not a compression algorithm.
+- Bootswatch (×1): not an answer: A collection of Bootstrap CSS themes, not a compression algorithm.
+- Branches (×1): not an answer: A generic version-control term, not a compression algorithm.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text from a website, not a compression algorithm.
+- Build Build with Copilot (×1): not an answer: Page text from a website, not a compression algorithm.
+- Build with Copilot (×1): not an answer: Page text from a website, not a compression algorithm.
+- Business insights (×1): not an answer: Page text from a website, not a compression algorithm.
+- Businesses By Stage Enterprises (×1): not an answer: Page text from a website, not a compression algorithm.
+- By Industry Healthcare (×1): not an answer: Page text from a website, not a compression algorithm.
+- C API Reference (×1): not an answer: Documentation page title, not a compression algorithm.
+- C User Guide (×1): not an answer: Documentation page title, not a compression algorithm.
+- CC0 (×1): not an answer: A Creative Commons public-domain license, not a compression algorithm.
+- CHANGELOG (×1): not an answer: A file name for release notes, not a compression algorithm.
+- CONTRIBUTING.md (×1): not an answer: A repository documentation file, not a compression algorithm.
+- COPYING (×1): not an answer: A license file name, not a compression algorithm.
+- CSV (×1): not an answer: A plain-text file format, not a compression algorithm.
+- Cable Internet (×1): not an answer: A network access technology, not a compression algorithm.
+- Certifications (×1): not an answer: Page text from a website, not a compression algorithm.
+- Changelog (×1): not an answer: Release notes, not a compression algorithm.
+- Code (×1): not an answer: A generic word and page text, not a compression algorithm.
+- Code Quality Quality analysis (×1): not an answer: GitHub navigation text, not a compression algorithm.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub product text, not a compression algorithm.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product text, not a compression algorithm.
+- Community (×1): not an answer: Page text, not a compression algorithm.
+- Community Forum (×1): not an answer: Page text, not a compression algorithm.
+- Company About (×1): not an answer: Page text, not a compression algorithm.
+- Compression Ratio (×1): not an answer: A measure of compression, not a named algorithm.
+- Compression Ratio vs. Compression Speed (×1): not an answer: A comparison of metrics, not a named algorithm.
+- Compression Ratio vs. Decompression Speed (×1): not an answer: A comparison of metrics, not a named algorithm.
+- Compression Speed (×1): not an answer: A performance metric, not a named algorithm.
+- Compression Speed vs. Decompression Speed (×1): not an answer: A comparison of metrics, not a named algorithm.
+- Compressor (×1): not an answer: A generic term for any compression tool, not a named algorithm.
+- Compressor name (×1): not an answer: A placeholder phrase, not a named algorithm.
+- Contact (×1): not an answer: Page text, not a compression algorithm.
+- Contributing (×1): not an answer: Page text, not a compression algorithm.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Product marketing text, not a compression algorithm.
+- Customer Stories (×1): not an answer: Page text, not a compression algorithm.
+- Customer support (×1): not an answer: Describes a support service, not a compression algorithm.
+- Customize Copilot (×1): not an answer: A GitHub product feature, not a compression algorithm.
+- DPCM ADPCM (×1): not an answer: Two predictive coding schemes (DPCM and ADPCM) that quantise and are lossy, and the entry is not a single algorithm.
+- Decompression Speed (×1): not an answer: A performance metric, not a named algorithm.
+- Developer articles (×1): not an answer: Website page text, not a compression algorithm.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a compression algorithm.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a compression algorithm.
+- Docs (×1): not an answer: Generic word for documentation, not a compression algorithm.
+- Documentation (×1): not an answer: Generic word for documentation, not a compression algorithm.
+- Domain Names (×1): not an answer: Refers to DNS names, not a compression algorithm.
+- Domains (×1): not an answer: Refers to DNS domains, not a compression algorithm.
+- Encode.ru Thread (×1): not an answer: A forum thread title, not a compression algorithm.
+- Enterprises (×1): not an answer: Generic word, not a compression algorithm.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website page text, not a compression algorithm.
+- Events & webinars (×1): not an answer: Website page text, not a compression algorithm.
+- Explore Trending repos (×1): not an answer: Website page text, not a compression algorithm.
+- FT FFT (×1): not an answer: The Fourier transform (FFT) is a signal transform, not a compression algorithm.
+- Financial services (×1): not an answer: Describes a business sector, not a compression algorithm.
+- Fork 226 (×1): not an answer: A repository fork counter from page text, not a compression algorithm.
+- GiB/s (×1): not an answer: A data-rate unit, not a compression algorithm.
+- GitHub (×1): not an answer: A code hosting platform, not a compression algorithm.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Product marketing text, not a compression algorithm.
+- GitHub Repository hosting (×1): not an answer: Product marketing text, not a compression algorithm.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a compression algorithm.
+- GitHub Status (×1): not an answer: A GitHub service status page, not a compression algorithm.
+- Go (×1): not an answer: Go is a programming language, not a compression algorithm.
+- Government (×1): not an answer: Not a compression algorithm.
+- HTML (×1): not an answer: HTML is a markup language, not a compression algorithm.
+- HTTP Content Coding Registry (×1): not an answer: An IANA registry of content codings, not an algorithm.
+- HTTP Forwarded Parameters (×1): not an answer: An HTTP header parameter set (RFC 7239), not a compression algorithm.
+- HTTP Preferences (×1): not an answer: The HTTP Prefer header (RFC 7240), not a compression algorithm.
+- HTTP Range Unit Registry (×1): not an answer: An IANA registry of range units, not a compression algorithm.
+- HTTP Transfer Coding Registry (×1): not an answer: An IANA registry of transfer codings, not a compression algorithm.
+- Healthcare (×1): not an answer: Not a compression algorithm.
+- ICANN (×1): not an answer: An internet governance organisation, not a compression algorithm.
+- IDN Repository (×1): not an answer: An IANA repository of internationalised domain name tables, not a compression algorithm.
+- IETF Review (×1): not an answer: An IETF process term (RFC 8126), not a compression algorithm.
+- INT Registry (×1): not an answer: A DNS/registry term for the .int domain, not a compression algorithm.
+- IRC (×1): not an answer: Internet Relay Chat, a chat protocol, not a compression algorithm.
+- Insights (×1): not an answer: Not a compression algorithm.
+- Integrations (×1): not an answer: Not a compression algorithm.
+- Issue Tracker (×1): not an answer: A category of software tool, not a compression algorithm.
+- Issues 14 (×1): not an answer: Not a compression algorithm.
+- JPEG 2000 (×1): **to the Inbox** as JPEG 2000 (race): Its reversible 5/3 wavelet mode is a lossless compression method, though it is mostly known as lossy.
+- JPEG XL (×1): **to the Inbox** as JPEG XL (race): JPEG XL has a lossless mode using modular coding.
+- JPEG XR (×1): **to the Inbox** as JPEG XR (heisenbug): JPEG XR (HD Photo) supports lossless compression.
+- JSR 200 (×1): **to the Inbox** (judge unsure) as JSR 200 (heisenbug): I do not recognise JSR 200 as a compression algorithm, so it goes to review.
+- John Rose (×1): not an answer: A person's name, not a compression algorithm.
+- John.Rose&Sun.COM (×1): not an answer: An email-style address, not a compression algorithm.
+- Julian Reschke (×1): not an answer: A person's name, not a compression algorithm.
+- KiB/s (×1): not an answer: A unit of data transfer rate, not an algorithm.
+- Kumar Srinivasan (×1): not an answer: A person's name, not an algorithm.
+- Kumar.Srinivasan&Sun.COM (×1): not an answer: An email-style address, not an algorithm.
+- LICENSE (×1): not an answer: A conventional licence file name, not an algorithm.
+- LPC ACELP (×1): not an answer: A lossy speech coding scheme, not a lossless algorithm.
+- LZ77 + ANS LZFSE (×1): the model's name 'LZFSE' is already in the bank: Apple's lossless codec combining LZ77-style matching with ANS/FSE entropy coding.
+- LZ77/LZSS (×1): **to the Inbox** as LZ77/LZSS (npe): LZ77 and its LZSS variant are both named lossless dictionary-based algorithms.
+- Large Text Compression Benchmark (×1): not an answer: A benchmark corpus and test, not an algorithm.
+- Library Name (×1): not an answer: A generic phrase, not an algorithm.
+- LibreOffice Calc (×1): not an answer: A spreadsheet application, not an algorithm.
+- License (×1): not an answer: A legal term, not an algorithm.
+- Licensing Terms (×1): not an answer: A legal term, not an algorithm.
+- MPEG-4 SLS (×1): **to the Inbox** as MPEG-4 SLS (heisenbug): Scalable to Lossless coding, an MPEG-4 audio standard extension that supports exact reconstruction.
+- Mailing List (×1): not an answer: A communication channel, not an algorithm.
+- Makefile (×1): not an answer: A build script file, not an algorithm.
+- Manage cookies (×1): not an answer: Browser interface page text, not an algorithm.
+- Manufacturing (×1): not an answer: A generic word, not an algorithm.
+- Maximum Compression (×1): not an answer: A generic setting phrase, not a named algorithm.
+- MiB/s (×1): not an answer: A unit of data transfer rate, not an algorithm.
+- Name (×1): not an answer: A generic word, not an algorithm.
+- News (×1): not an answer: Page text, not an algorithm.
+- Nonprofits (×1): not an answer: A category of organisations, not an algorithm.
+- Notifications (×1): not an answer: Page text, not an algorithm.
+- Number Registries (×1): not an answer: A networking/administration term, not an algorithm.
+- Number Resources (×1): not an answer: A networking/administration term, not an algorithm.
+- Numbers (×1): not an answer: Numbers is a spreadsheet app, not a compression algorithm.
+- OData Version 4.01 Part 1 (×1): not an answer: OData is a web data-access protocol specification, not a compression algorithm.
+- OS X (×1): not an answer: OS X is an operating system.
+- Optimal Codecs (×1): not an answer: Not a recognised named compression algorithm; it reads as a generic phrase.
+- Partners (×1): not an answer: A generic word, not a compression algorithm.
+- Performance (×1): not an answer: A generic word, not a compression algorithm.
+- Preference (×1): not an answer: A generic word, not a compression algorithm.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text about a support offering, not a compression algorithm.
+- Pricing (×1): not an answer: Page text, not a compression algorithm.
+- Privacy (×1): not an answer: Page text, not a compression algorithm.
+- Projects (×1): not an answer: Page text, not a compression algorithm.
+- Protocol Registries (×1): not an answer: Refers to IANA-style registries, not a compression algorithm.
+- Protocols (×1): not an answer: A generic word, not a compression algorithm.
+- Public Technical Identifiers (×1): not an answer: Page text about identifiers, not a compression algorithm.
+- Pull requests (×1): not an answer: A GitHub feature, not a compression algorithm.
+- README (×1): not an answer: A documentation file name, not a compression algorithm.
+- README.md (×1): not an answer: A documentation file name, not a compression algorithm.
+- RFC 1950 (×1): **to the Inbox** as zlib (race): RFC 1950 specifies the zlib compressed data format, which is lossless (DEFLATE-based).
+- RFC 1951 (×1): the model's name 'DEFLATE' is already in the bank: RFC 1951 specifies the DEFLATE lossless compression algorithm.
+- RFC 1952 (×1): **to the Inbox** as gzip (npe): RFC 1952 specifies the gzip file format, a lossless DEFLATE-based compressor.
+- RFC 2616 (×1): not an answer: RFC 2616 is the HTTP/1.1 specification, not a compression algorithm.
+- RFC 4918 (×1): not an answer: RFC 4918 is the WebDAV specification, not a compression algorithm.
+- RFC 7239 (×1): not an answer: RFC 7239 defines the HTTP Forwarded header, not a compression algorithm.
+- RFC 7240 (×1): not an answer: RFC 7240 defines the HTTP Prefer header, not a compression algorithm.
+- RFC 7932 (×1): the model's name 'Brotli' is already in the bank: RFC 7932 specifies the Brotli lossless compression format.
+- RFC 8144 (×1): not an answer: RFC 8144 is not a compression algorithm.
+- RFC 8188 (×1): not an answer: RFC 8188 defines HTTP content encryption, not lossless compression.
+- RFC 8674 (×1): not an answer: RFC 8674 is not a compression algorithm.
+- RFC 8878 (×1): the model's name 'Zstandard' is already in the bank: RFC 8878 specifies the Zstandard lossless compression format.
+- RFC 9110 (×1): not an answer: RFC 9110 defines HTTP semantics, not compression.
+- RFC 9112 (×1): not an answer: RFC 9112 defines HTTP/1.1 message syntax, not compression.
+- RFC 9659 (×1): **to the Inbox** (judge unsure) as RFC 9659 (heisenbug): I do not recognise this RFC as a lossless compression algorithm, so a reviewer should check it.
+- RFC 9842 (×1): **to the Inbox** (judge unsure) as RFC 9842 (heisenbug): I do not recognise this RFC well enough to say whether it specifies a lossless compression algorithm.
+- RIR Allocation Data (×1): not an answer: This is a data file format from the regional internet registries, not a compression algorithm.
+- Readme (×1): not an answer: A README is a documentation file, not an algorithm.
+- Reload (×1): not an answer: Reload is a UI action, not a compression algorithm.
+- Report repository (×1): not an answer: This is page text, not a compression algorithm.
+- Resource center (×1): not an answer: This is page text, not a compression algorithm.
+- Resources Learn & Connect Documentation (×1): not an answer: This is page navigation text, not a compression algorithm.
+- Results Table (×1): not an answer: This is a generic UI element, not a compression algorithm.
+- Root Zone Registry (×1): not an answer: The Root Zone Registry is a DNS database, not a compression algorithm.
+- Round-Trip vs. Compression Ratio (×1): not an answer: This is a metric comparison title, not an algorithm.
+- SSD (×1): not an answer: An SSD is a storage device, not a compression algorithm.
+- Sandstone (×1): not an answer: Sandstone is a rock, not a compression algorithm.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is page text, not a compression algorithm.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is page text, not a compression algorithm.
+- Security (×1): not an answer: This is a generic topic, not a compression algorithm.
+- Security and quality (×1): not an answer: This is page text, not a compression algorithm.
+- See all industries (×1): not an answer: This is page text, not a compression algorithm.
+- Sign up (×1): not an answer: This is a web page action, not a compression algorithm.
+- Silesia compression corpus (×1): not an answer: It is a set of test files used to benchmark compressors, not a compression algorithm.
+- Skip to content (×1): not an answer: This is website navigation text, not a compression algorithm.
+- Small and medium teams (×1): not an answer: This is marketing page text, not a compression algorithm.
+- Specification Required (×1): not an answer: This is a registry status label, not a compression algorithm.
+- Squash (×1): not an answer: Squash is a compression abstraction library that wraps many codecs, not an algorithm itself.
+- Squash Compression Benchmark (×1): not an answer: It is a benchmark project that compares compressors, not an algorithm.
+- Squeeze Chart (×1): not an answer: It is a results chart on a compression benchmark site, not an algorithm.
+- Stack Overflow (×1): not an answer: This is a Q&A website, not a compression algorithm.
+- Star 1.1k (×1): not an answer: This is a GitHub star counter from page text, not a compression algorithm.
+- Startups (×1): not an answer: This is page text about a customer segment, not a compression algorithm.
+- Status (×1): not an answer: This is generic page text, not a compression algorithm.
+- Support (×1): not an answer: This is website navigation text, not a compression algorithm.
+- Support Customer support (×1): not an answer: This is website navigation text, not a compression algorithm.
+- Support Mailing List (×1): not an answer: This is website navigation text, not a compression algorithm.
+- TXT (×1): not an answer: TXT is a plain-text file extension, not a compression algorithm.
+- Tags (×1): not an answer: This is generic page text, not a compression algorithm.
+- Terms (×1): not an answer: This is website footer text, not a compression algorithm.
+- Terms of Service (×1): not an answer: This is website legal text, not a compression algorithm.
+- The Organization (×1): not an answer: This is generic page text, not a compression algorithm.
+- Time Zone Database (×1): not an answer: The tz database is a data set of time zone rules, not a compression algorithm.
+- Training (×1): not an answer: This is website navigation text, not a compression algorithm.
+- Transfer + Processing (×1): not an answer: This is page text about data handling, not a compression algorithm.
+- Trending repos (×1): not an answer: This is GitHub page text, not a compression algorithm.
+- Trust Center (×1): not an answer: This is website navigation text, not a compression algorithm.
+- View all files (×1): not an answer: This is GitHub interface text, not a compression algorithm.
+- W3C Recommendation (×1): not an answer: A standards-document status, not a compression algorithm.
+- Why GitHub (×1): not an answer: Page text, not a compression algorithm.
+- Wiki (×1): not an answer: A type of website, not a compression algorithm.
+- World Compression Challenge (×1): not an answer: A contest name, not an algorithm.
+- XML (×1): not an answer: A markup format, not a compression algorithm.
+- Zig (×1): not an answer: A programming language, not a compression algorithm.
+- access to the raw data (×1): not an answer: A phrase, not a named algorithm.
+- aceapex 1.0.1 -1 (×1): **to the Inbox** (judge unsure) as aceapex 1.0.1 -1 (heisenbug): I do not recognise this as a named lossless compression algorithm.
+- aceapex 1.0.1 -2 (×1): **to the Inbox** (judge unsure) as aceapex 1.0.1 -2 (heisenbug): I do not recognise this as a named lossless compression algorithm.
+- aceapex 2.6.6 (×1): **to the Inbox** (judge unsure) as aceapex 2.6.6 (heisenbug): I do not recognise this as a named lossless compression algorithm.
+- add a Windows API plugin (×1): not an answer: An instruction, not a compression algorithm.
+- aes128gcm (×1): not an answer: An encryption cipher mode, not a lossless compression algorithm.
+- an entry in the FAQ (×1): not an answer: A phrase, not a compression algorithm.
+- aocl-compression 6.0.0 (×1): not an answer: A vendor library name, not a single named algorithm.
+- azure-pipelines.yml (×1): not an answer: A configuration file name, not an algorithm.
+- benchmark (×1): not an answer: A generic term, not a compression algorithm.
+- benchmark.c (×1): not an answer: A source file name, not an algorithm.
+- benchmarking (×1): not an answer: A generic term, not a compression algorithm.
+- binary prefixes (×1): not an answer: Units of measurement, not a compression algorithm.
+- brieflz 1.3.0 (×1): **to the Inbox** as BriefLZ (heisenbug): BriefLZ is a real lossless LZ77-based compression library by Jørgen Ibsen.
+- brieflz 1.3.0 -1 (×1): the model's name 'BriefLZ' is **in the Inbox only: still rejected in play**: BriefLZ is a real lossless LZ77-based compression library; the -1 suffix denotes a compression level.
+- brieflz 1.3.0 -3 (×1): the model's name 'BriefLZ' is **in the Inbox only: still rejected in play**: BriefLZ is a real lossless LZ77-based compression library; the -3 suffix denotes a compression level.
+- brieflz 1.3.0 -6 (×1): the model's name 'BriefLZ' is **in the Inbox only: still rejected in play**: BriefLZ is a real lossless LZ77-based compression library; the -6 suffix denotes a compression level.
+- brieflz 1.3.0 -8 (×1): the model's name 'BriefLZ' is **in the Inbox only: still rejected in play**: BriefLZ is a real lossless LZ77-based compression library; the -8 suffix denotes a compression level.
+- brotli 1.2.0 (×1): the model's name 'Brotli' is already in the bank: Brotli is a real lossless compression format (RFC 7932) with a reference implementation.
+- brotli 1.2.0 -0 (×1): the model's name 'Brotli' is already in the bank: Brotli is a named lossless compression algorithm; the version and flag are CLI noise.
+- brotli 1.2.0 -11 (×1): the model's name 'Brotli' is already in the bank: Brotli is a named lossless compression algorithm; the version and flag are CLI noise.
+- brotli 1.2.0 -2 (×1): the model's name 'Brotli' is already in the bank: Brotli is a named lossless compression algorithm; the version and flag are CLI noise.
+- brotli 1.2.0 -5 (×1): the model's name 'Brotli' is already in the bank: Brotli is a named lossless compression algorithm; the version and flag are CLI noise.
+- brotli 1.2.0 -8 (×1): the model's name 'Brotli' is already in the bank: Brotli is a named lossless compression algorithm; the version and flag are CLI noise.
+- bsc 3.3.12 -m0 -e1 (×1): **to the Inbox** as bsc (race): bsc (Block Sorting Compressor) is a named lossless compressor; the version and flags are CLI noise.
+- bsc 3.3.12 -m4 -e1 (×1): the model's name 'bsc' is **in the Inbox only: still rejected in play**: bsc (Block Sorting Compressor) is a named lossless compressor; the version and flags are CLI noise.
+- bsc 3.3.12 -m5 -e1 (×1): the model's name 'bsc' is **in the Inbox only: still rejected in play**: bsc (Block Sorting Compressor) is a named lossless compressor; the version and flags are CLI noise.
+- bsc 3.4.1 (×1): the model's name 'bsc' is **in the Inbox only: still rejected in play**: bsc (Block Sorting Compressor) is a named lossless compressor; the version is CLI noise.
+- bzip2 1.0.8 (×1): the model's name 'bzip2' is already in the bank: bzip2 is a named lossless compression algorithm and tool; the version is CLI noise.
+- bzip2 1.0.8 -1 (×1): the model's name 'bzip2' is already in the bank: bzip2 is a named lossless compression algorithm and tool; the version and flag are CLI noise.
+- bzip2 1.0.8 -5 (×1): the model's name 'bzip2' is already in the bank: bzip2 is a named lossless compression algorithm and tool; the version and flag are CLI noise.
+- bzip2 1.0.8 -9 (×1): the model's name 'bzip2' is already in the bank: bzip2 is a named lossless compression algorithm and tool; the version and flag are CLI noise.
+- bzip3 1.5.4 (×1): **to the Inbox** as bzip3 (heisenbug): bzip3 is a named lossless compressor; the version is CLI noise.
+- bzip3 1.5.4 -1 (×1): the model's name 'bzip3' is **in the Inbox only: still rejected in play**: bzip3 is a named lossless compressor; the version and flag are CLI noise.
+- bzip3 1.5.4 -5 (×1): the model's name 'bzip3' is **in the Inbox only: still rejected in play**: bzip3 is a named lossless compressor; the version and flag are CLI noise.
+- bzip3 1.5.4 -9 (×1): the model's name 'bzip3' is **in the Inbox only: still rejected in play**: bzip3 is a named lossless compressor; the version and flag are CLI noise.
+- choose a machine (×1): not an answer: Page text, not a compression algorithm.
+- comments powered by Disqus (×1): not an answer: Page text, not a compression algorithm.
+- compress (×1): not an answer: A generic verb or command, not a named algorithm.
+- compression (×1): not an answer: A generic term, not a named algorithm.
+- compressor (×1): not an answer: A generic term, not a named algorithm.
+- contributing (×1): not an answer: Page text, not a compression algorithm.
+- crush 1.0 (×1): **to the Inbox** (judge unsure) as Crush (heisenbug): Unsure whether Crush is a recognised named lossless compressor.
+- crush 1.0 -0 (×1): the model's name 'Crush' is **in the Inbox only: still rejected in play**: Unsure whether Crush is a recognised named lossless compressor; the version and flag are CLI noise.
+- crush 1.0 -2 (×1): the model's name 'Crush' is **in the Inbox only: still rejected in play**: Crush is a lossless compressor with levels, benchmarked in the Squash library.
+- csc 2016-10-13 (×1): **to the Inbox** as CSC (heisenbug): CSC is a lossless compressor included in the Squash benchmark suite.
+- density 0.16.6 (×1): **to the Inbox** as Density (race): DENSITY is a lossless compression library by Centaurean focused on speed.
+- density 0.16.6 -1 (×1): the model's name 'Density' is **in the Inbox only: still rejected in play**: DENSITY is a lossless compression library by Centaurean focused on speed.
+- density 0.16.6 -2 (×1): the model's name 'Density' is **in the Inbox only: still rejected in play**: DENSITY is a lossless compression library by Centaurean focused on speed.
+- density 0.16.6 -3 (×1): the model's name 'Density' is **in the Inbox only: still rejected in play**: DENSITY is a lossless compression library by Centaurean focused on speed.
+- depth-noroot (×1): not an answer: Not a known compression algorithm; it reads as a filesystem or tool option.
+- fast-lzma2 1.0.1 (×1): **to the Inbox** as fast-lzma2 (race): fast-lzma2 is a lossless LZMA2-based compressor by Conor McCarthy.
+- fastlz 0.5.0 (×1): the model's name 'FastLZ' is already in the bank: FastLZ is a lossless byte-oriented compressor by Ariya Hidayat.
+- fastlz 0.5.0 -1 (×1): the model's name 'FastLZ' is already in the bank: FastLZ is a lossless byte-oriented compressor by Ariya Hidayat.
+- fastlz 0.5.0 -2 (×1): the model's name 'FastLZ' is already in the bank: FastLZ is a lossless byte-oriented compressor by Ariya Hidayat.
+- fastlzma2 1.0.1 -1 (×1): the model's name 'fast-lzma2' is **in the Inbox only: still rejected in play**: fast-lzma2 is a lossless LZMA2-based compressor by Conor McCarthy.
+- fastlzma2 1.0.1 -10 (×1): the model's name 'fast-lzma2' is **in the Inbox only: still rejected in play**: fast-lzma2 is a lossless LZMA2-based compressor by Conor McCarthy.
+- fastlzma2 1.0.1 -3 (×1): the model's name 'fast-lzma2' is **in the Inbox only: still rejected in play**: fast-lzma2 is a lossless LZMA2-based compressor by Conor McCarthy.
+- fastlzma2 1.0.1 -5 (×1): the model's name 'fast-lzma2' is **in the Inbox only: still rejected in play**: fast-lzma2 is a lossless LZMA2-based compressor by Conor McCarthy.
+- fastlzma2 1.0.1 -8 (×1): the model's name 'fast-lzma2' is **in the Inbox only: still rejected in play**: fast-lzma2 is a lossless LZMA2-based compressor by Conor McCarthy.
+- file an issue (×1): not an answer: This is page text about reporting bugs, not a compression algorithm.
+- file an issue against Squash (×1): not an answer: This is page text about reporting bugs, not a compression algorithm.
+- fsbench (×1): not an answer: fsbench is a benchmarking tool, not a compression algorithm.
+- gipfeli 2016-08-16 (×1): **to the Inbox** as Gipfeli (race): Gipfeli is a fast lossless compressor from Google, included in Squash.
+- gitattributes (×1): not an answer: This is a Git configuration file, not a compression algorithm.
+- github/ workflows (×1): not an answer: This refers to GitHub Actions workflows, not a compression algorithm.
+- gitignore (×1): not an answer: This is a Git configuration file, not a compression algorithm.
+- glza 0.12 (×1): **to the Inbox** as GLZA (heisenbug): GLZA is a grammar-based lossless compressor by Kennon Conrad.
+- go-brrr 1.3.0 (×1): **to the Inbox** (judge unsure) as go-brrr 1.3.0 (heisenbug): I don't recognise a lossless compressor by this name, so a reviewer should check it.
+- gpucompact 1.1 (×1): **to the Inbox** (judge unsure) as gpucompact 1.1 (heisenbug): I do not recognise this compressor, so it goes to a reviewer.
+- handling (×1): not an answer: Not a compression algorithm; it is a generic word.
+- identity (×1): not an answer: The identity coding performs no compression; it only passes data through unchanged.
+- indexed_bzip2 2.0.0 (×1): **to the Inbox** as indexed_bzip2 (heisenbug): A real library for random-access bzip2 decompression, and bzip2 is a lossless compressor.
+- interactive version (×1): not an answer: Not a compression algorithm; it is a generic phrase.
+- kanzi 2.5.3 -1 (×1): **to the Inbox** as Kanzi (heisenbug): Kanzi is a real open-source lossless compressor; this entry is its level 1 setting.
+- kanzi 2.5.3 -2 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 2 setting.
+- kanzi 2.5.3 -3 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 3 setting.
+- kanzi 2.5.3 -4 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 4 setting.
+- kanzi 2.5.3 -5 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 5 setting.
+- kanzi 2.5.3 -6 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 6 setting.
+- kanzi 2.5.3 -7 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 7 setting.
+- kanzi 2.5.3 -8 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 8 setting.
+- kanzi 2.5.3 -9 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry is its level 9 setting.
+- kanzi 2.6.0 (×1): the model's name 'Kanzi' is **in the Inbox only: still rejected in play**: Kanzi is a real open-source lossless compressor; this entry names its 2.6.0 release.
+- lbzip2 2.6.5 (×1): **to the Inbox** as lbzip2 (race): lbzip2 is a real parallel bzip2 implementation, and bzip2 is a lossless compressor.
+- lbzip2 2.6.5 -1 (×1): the model's name 'lbzip2' is **in the Inbox only: still rejected in play**: lbzip2 is a real parallel bzip2 implementation; this entry uses compression level 1.
+- lbzip2 2.6.5 -5 (×1): the model's name 'lbzip2' is **in the Inbox only: still rejected in play**: lbzip2 is a real parallel bzip2 implementation; this entry uses compression level 5.
+- lbzip2 2.6.5 -9 (×1): the model's name 'lbzip2' is **in the Inbox only: still rejected in play**: lbzip2 is a real parallel bzip2 implementation; this entry uses compression level 9.
+- let me know (×1): not an answer: A conversational phrase, not a compression algorithm.
+- let us know (×1): not an answer: A conversational phrase, not a compression algorithm.
+- libdeflate 1.26 -1 (×1): **to the Inbox** as libdeflate (leak): libdeflate is a real DEFLATE compression library; this entry uses compression level 1.
+- libdeflate 1.26 -12 (×1): the model's name 'libdeflate' is **in the Inbox only: still rejected in play**: libdeflate is a real DEFLATE compression library; this entry uses compression level 12.
+- libdeflate 1.26 -3 (×1): the model's name 'libdeflate' is **in the Inbox only: still rejected in play**: libdeflate is a real DEFLATE compression library; this entry uses compression level 3.
+- libdeflate 1.26 -6 (×1): the model's name 'libdeflate' is **in the Inbox only: still rejected in play**: libdeflate is a real DEFLATE compression library; this entry uses compression level 6.
+- libdeflate 1.26 -9 (×1): the model's name 'libdeflate' is **in the Inbox only: still rejected in play**: Named lossless DEFLATE implementation library; the version and level flag are noise.
+- libdeflate v1.26 (×1): the model's name 'libdeflate' is **in the Inbox only: still rejected in play**: Named lossless DEFLATE implementation library; the version is noise.
+- list of lossless video codecs (×1): not an answer: Page title, not a named algorithm.
+- lizard 2.1 -10 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -12 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -15 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -19 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -20 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -22 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -25 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -29 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -30 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -32 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -35 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -39 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -40 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -42 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -45 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard 2.1 -49 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version and level flag are noise.
+- lizard v2.2 (×1): the model's name 'Lizard' is already in the bank: Named lossless compressor (formerly LZ5); version is noise.
+- lossless algorithms (×1): not an answer: Generic category, not a single named algorithm.
+- lossy algorithms (×1): not an answer: Generic category and lossy, so not a lossless algorithm.
+- lz+entropy (×1): not an answer: Generic two-stage approach, not a named algorithm.
+- lz4 1.10.0 (×1): the model's name 'LZ4' is already in the bank: Named lossless fast compression algorithm; version is noise.
+- lz4 1.10.0 --fast -17 (×1): the model's name 'LZ4' is already in the bank: Named lossless fast compression algorithm; version and flags are noise.
+- lz4 1.10.0 --fast -3 (×1): the model's name 'LZ4' is already in the bank: LZ4 is a real, widely used lossless compression algorithm, and this is a versioned, flagged reference to it.
+- lz4 1.10.0 --fast -5 (×1): the model's name 'LZ4' is already in the bank: LZ4 is a real, widely used lossless compression algorithm, and this is a versioned, flagged reference to it.
+- lz4 1.10.0 --fast -9 (×1): the model's name 'LZ4' is already in the bank: LZ4 is a real, widely used lossless compression algorithm, and this is a versioned, flagged reference to it.
+- lz4/lz4hc/lz4frame v1.11.0 (×1): the model's name 'LZ4' is already in the bank: LZ4 is the real algorithm here; lz4hc and lz4frame are its high-compression and frame-format components in the same library.
+- lz4hc 1.10.0 -1 (×1): the model's name 'LZ4HC' is already in the bank: LZ4HC is the real high-compression variant of LZ4 in the lz4 library, still lossless.
+- lz4hc 1.10.0 -12 (×1): the model's name 'LZ4HC' is already in the bank: LZ4HC is the real high-compression variant of LZ4 in the lz4 library, still lossless.
+- lz4hc 1.10.0 -3 (×1): the model's name 'LZ4HC' is already in the bank: LZ4HC is the real high-compression variant of LZ4 in the lz4 library, still lossless.
+- lz4hc 1.10.0 -4 (×1): the model's name 'LZ4HC' is already in the bank: LZ4HC is the real high-compression variant of LZ4 in the lz4 library, still lossless.
+- lz4hc 1.10.0 -9 (×1): the model's name 'LZ4HC' is already in the bank: LZ4HC is the real high-compression variant of LZ4 in the lz4 library, still lossless.
+- lzav 5.17 -1 (×1): **to the Inbox** as LZAV (heisenbug): LZAV is a real, lesser-known lossless compression algorithm by Aleksey Vaneev with public releases.
+- lzav 5.17 -2 (×1): the model's name 'LZAV' is **in the Inbox only: still rejected in play**: LZAV is a real, lesser-known lossless compression algorithm by Aleksey Vaneev with public releases.
+- lzav 7.2 (×1): the model's name 'LZAV' is **in the Inbox only: still rejected in play**: LZAV is a real, lesser-known lossless compression algorithm by Aleksey Vaneev with public releases.
+- lzf 3.6 (×1): the model's name 'LZF' is already in the bank: LZF is a real lossless compression algorithm, implemented in the liblzf library by Marc Lehmann.
+- lzf 3.6 -0 (×1): the model's name 'LZF' is already in the bank: LZF is a real lossless compression algorithm, implemented in the liblzf library by Marc Lehmann.
+- lzf 3.6 -1 (×1): the model's name 'LZF' is already in the bank: LZF is a real lossless compression algorithm, implemented in the liblzf library by Marc Lehmann.
+- lzfse 2017-05-22 (×1): the model's name 'LZFSE' is already in the bank: LZFSE is Apple's real lossless compression algorithm, open-sourced in 2015 and in the lzfse repository.
+- lzfse/lzvn 1.0 (×1): **to the Inbox** as LZFSE/LZVN (race): LZFSE and LZVN are real lossless algorithms from Apple's compression library, both in the lzfse repository.
+- lzg 1.0.10 (×1): **to the Inbox** as LZG (heisenbug): LZG is a real lossless compression library and algorithm by Marcus Geelnard.
+- lzg 1.0.10 -1 (×1): the model's name 'LZG' is **in the Inbox only: still rejected in play**: LZG is a real lossless compression library and algorithm by Marcus Geelnard.
+- lzg 1.0.10 -4 (×1): the model's name 'LZG' is **in the Inbox only: still rejected in play**: LZG is a real lossless compression library and algorithm by Marcus Geelnard.
+- lzg 1.0.10 -6 (×1): the model's name 'LZG' is **in the Inbox only: still rejected in play**: LZG is a real lossless compression library and algorithm by Marcus Geelnard.
+- lzg 1.0.10 -8 (×1): the model's name 'LZG' is **in the Inbox only: still rejected in play**: LZG is a real lossless compression library and algorithm by Marcus Geelnard.
+- lzham 1.0 (×1): the model's name 'LZHAM' is already in the bank: LZHAM is a real lossless compression codec by Richard Geldreich, an LZ-family design with a range coder.
+- lzham 1.0 -d26 -0 (×1): the model's name 'LZHAM' is already in the bank: LZHAM is a real lossless compression codec by Richard Geldreich, an LZ-family design with a range coder.
+- lzham 1.0 -d26 -1 (×1): the model's name 'LZHAM' is already in the bank: LZHAM is a real lossless compression codec by Richard Geldreich, an LZ-family design with a range coder.
+- lzjb 2010 (×1): the model's name 'LZJB' is already in the bank: LZJB is a real LZ-family lossless compressor used in ZFS; the year is not part of the name.
+- lzlib 1.16 (×1): **to the Inbox** as lzlib (race): lzlib is a real lossless compression library implementing LZMA by Antonio Diaz.
+- lzlib 1.16 -0 (×1): the model's name 'lzlib' is **in the Inbox only: still rejected in play**: lzlib is a real lossless compression library; the -0 is a compression level flag.
+- lzlib 1.16 -3 (×1): the model's name 'lzlib' is **in the Inbox only: still rejected in play**: lzlib is a real lossless compression library; the -3 is a compression level flag.
+- lzlib 1.16 -6 (×1): the model's name 'lzlib' is **in the Inbox only: still rejected in play**: lzlib is a real lossless compression library; the -6 is a compression level flag.
+- lzlib 1.16 -9 (×1): the model's name 'lzlib' is **in the Inbox only: still rejected in play**: lzlib is a real lossless compression library; the -9 is a compression level flag.
+- lzma 26.03 -0 (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless algorithm; the version and -0 flag are extra.
+- lzma 26.03 -2 (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless algorithm; the version and -2 flag are extra.
+- lzma 26.03 -4 (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless algorithm; the version and -4 flag are extra.
+- lzma 26.03 -6 (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless algorithm; the version and -6 flag are extra.
+- lzma 26.03 -9 (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless algorithm; the version and -9 flag are extra.
+- lzma v26.03 (×1): the model's name 'LZMA' is already in the bank: LZMA is a real lossless algorithm; the version string is extra.
+- lzmat 1.01 v1.0 (×1): **to the Inbox** (judge unsure) as lzmat 1.01 v1.0 (heisenbug): I do not recognise a lossless compressor named LZMAT with confidence, so this goes to review.
+- lzo 2.10 (×1): the model's name 'LZO' is already in the bank: LZO is a real lossless compression library by Markus Oberhumer; the version is extra.
+- lzo1 2.10 -1 (×1): **to the Inbox** as LZO1 (heisenbug): LZO1 is a real lossless algorithm variant in the LZO family; the version and -1 flag are extra.
+- lzo1 2.10 -99 (×1): the model's name 'LZO1' is **in the Inbox only: still rejected in play**: LZO1 is a real lossless algorithm variant in the LZO family; the version and -99 flag are extra.
+- lzo1a 2.10 -1 (×1): **to the Inbox** as LZO1A (heisenbug): LZO1A is a real lossless algorithm variant in the LZO family; the version and -1 flag are extra.
+- lzo1a 2.10 -99 (×1): the model's name 'LZO1A' is **in the Inbox only: still rejected in play**: LZO1A is a real lossless algorithm variant in the LZO family; the version and -99 flag are extra.
+- lzo1b 2.10 -1 (×1): **to the Inbox** as LZO1B (heisenbug): LZO1B is a real lossless algorithm variant in the LZO family; the version and -1 flag are extra.
+- lzo1b 2.10 -3 (×1): the model's name 'LZO1B' is **in the Inbox only: still rejected in play**: LZO1B is a real lossless algorithm variant in the LZO family; the version and -3 flag are extra.
+- lzo1b 2.10 -6 (×1): the model's name 'LZO1B' is **in the Inbox only: still rejected in play**: LZO1B is a real lossless algorithm variant in the LZO family; the version and -6 flag are extra.
+- lzo1b 2.10 -9 (×1): the model's name 'LZO1B' is **in the Inbox only: still rejected in play**: LZO1B is a real lossless algorithm variant in the LZO family; the version and -9 flag are extra.
+- lzo1b 2.10 -99 (×1): the model's name 'LZO1B' is **in the Inbox only: still rejected in play**: LZO1B is a real lossless algorithm variant in the LZO family; the version and -99 flag are extra.
+- lzo1b 2.10 -999 (×1): the model's name 'LZO1B' is **in the Inbox only: still rejected in play**: LZO1B is a real lossless algorithm variant in the LZO family; the version and -999 flag are extra.
+- lzo1c 2.10 -1 (×1): **to the Inbox** as LZO1C (heisenbug): LZO1C is a real lossless algorithm variant in the LZO family; the version and -1 flag are extra.
+- lzo1c 2.10 -3 (×1): the model's name 'LZO1C' is **in the Inbox only: still rejected in play**: LZO1C is a real LZO-family lossless algorithm in the LZO library; the version and flag are not part of the name.
+- lzo1c 2.10 -6 (×1): the model's name 'LZO1C' is **in the Inbox only: still rejected in play**: LZO1C is a real LZO-family lossless algorithm; the version and level flag are not part of the name.
+- lzo1c 2.10 -9 (×1): the model's name 'LZO1C' is **in the Inbox only: still rejected in play**: LZO1C is a real LZO-family lossless algorithm; the version and level flag are not part of the name.
+- lzo1c 2.10 -99 (×1): the model's name 'LZO1C' is **in the Inbox only: still rejected in play**: LZO1C is a real LZO-family lossless algorithm; the version and level flag are not part of the name.
+- lzo1c 2.10 -999 (×1): the model's name 'LZO1C' is **in the Inbox only: still rejected in play**: LZO1C is a real LZO-family lossless algorithm; the version and level flag are not part of the name.
+- lzo1f 2.10 -1 (×1): **to the Inbox** as LZO1F (heisenbug): LZO1F is a real LZO-family lossless algorithm in the LZO library; the version and flag are extra.
+- lzo1f 2.10 -999 (×1): the model's name 'LZO1F' is **in the Inbox only: still rejected in play**: LZO1F is a real LZO-family lossless algorithm in the LZO library; the version and flag are extra.
+- lzo1x 2.10 -1 (×1): **to the Inbox** as LZO1X (race): LZO1X is a well-known real LZO algorithm, widely used in compressed filesystems and tools; the version and flag are extra.
+- lzo1x 2.10 -11 (×1): the model's name 'LZO1X' is **in the Inbox only: still rejected in play**: LZO1X is a well-known real LZO algorithm; the version and level flag are extra.
+- lzo1x 2.10 -12 (×1): the model's name 'LZO1X' is **in the Inbox only: still rejected in play**: LZO1X is a well-known real LZO algorithm; the version and level flag are extra.
+- lzo1x 2.10 -15 (×1): the model's name 'LZO1X' is **in the Inbox only: still rejected in play**: LZO1X is a well-known real LZO algorithm; the version and level flag are extra.
+- lzo1x 2.10 -999 (×1): the model's name 'LZO1X' is **in the Inbox only: still rejected in play**: LZO1X is a well-known real LZO algorithm; the version and level flag are extra.
+- lzo1y 2.10 -1 (×1): **to the Inbox** as LZO1Y (heisenbug): LZO1Y is a real LZO-family lossless algorithm; the version and flag are extra.
+- lzo1y 2.10 -999 (×1): the model's name 'LZO1Y' is **in the Inbox only: still rejected in play**: LZO1Y is a real LZO-family lossless algorithm; the version and flag are extra.
+- lzo1z 2.10 -999 (×1): **to the Inbox** as LZO1Z (heisenbug): LZO1Z is a real LZO-family lossless algorithm; the version and flag are extra.
+- lzo2a 2.10 -999 (×1): **to the Inbox** as LZO2A (heisenbug): LZO2A is a real LZO-family lossless algorithm; the version and flag are extra.
+- lzrw 15-Jul-1991 (×1): **to the Inbox** as LZRW1 (heisenbug): LZRW1 is a real lossless algorithm by Ross Williams, published in 1991; the date is extra.
+- lzsse 2019-04-18 (×1): **to the Inbox** as LZSSE (heisenbug): LZSSE is a real lossless LZ77-style compression library and format by Conor Stokes; the date is extra.
+- lzsse2 2019-04-18 -1 (×1): **to the Inbox** as LZSSE2 (heisenbug): LZSSE2 is a real lossless compression format from the LZSSE library; the date and flag are extra.
+- lzsse2 2019-04-18 -12 (×1): the model's name 'LZSSE2' is **in the Inbox only: still rejected in play**: LZSSE2 is a real lossless compression format from the LZSSE library; the date and level are extra.
+- lzsse2 2019-04-18 -16 (×1): the model's name 'LZSSE2' is **in the Inbox only: still rejected in play**: LZSSE2 is a real lossless compression format from the LZSSE library; the date and level are extra.
+- lzsse2 2019-04-18 -6 (×1): the model's name 'LZSSE2' is **in the Inbox only: still rejected in play**: LZSSE2 is a real lossless compression format from the LZSSE library; the date and level are extra.
+- lzsse4 2019-04-18 -1 (×1): **to the Inbox** as LZSSE4 (heisenbug): LZSSE4 is a real lossless compression format from the LZSSE library; the date and level are extra.
+- lzsse4 2019-04-18 -12 (×1): the model's name 'LZSSE4' is **in the Inbox only: still rejected in play**: LZSSE4 is a real lossless compression format from the LZSSE library; the date and level are extra.
+- lzsse4 2019-04-18 -16 (×1): the model's name 'LZSSE4' is **in the Inbox only: still rejected in play**: LZSSE4 is a real lossless compression format from the LZSSE library; the date and level are extra.
+- lzsse4 2019-04-18 -6 (×1): the model's name 'LZSSE4' is **in the Inbox only: still rejected in play**: LZSSE4 is a real byte-oriented LZ compressor; the date and flag are benchmark noise.
+- lzsse4fast 2019-04-18 (×1): **to the Inbox** as LZSSE4-Fast (heisenbug): LZSSE4-Fast is the fast variant of the real LZSSE4 lossless compressor.
+- lzsse8 2019-04-18 -1 (×1): **to the Inbox** as LZSSE8 (heisenbug): LZSSE8 is a real lossless LZ-family compressor; the date and level are noise.
+- lzsse8 2019-04-18 -12 (×1): the model's name 'LZSSE8' is **in the Inbox only: still rejected in play**: LZSSE8 is a real lossless LZ-family compressor; the date and level are noise.
+- lzsse8 2019-04-18 -16 (×1): the model's name 'LZSSE8' is **in the Inbox only: still rejected in play**: LZSSE8 is a real lossless LZ-family compressor; the date and level are noise.
+- lzsse8 2019-04-18 -6 (×1): the model's name 'LZSSE8' is **in the Inbox only: still rejected in play**: LZSSE8 is a real lossless LZ-family compressor; the date and level are noise.
+- lzvn 2017-05-22 (×1): **to the Inbox** as LZVN (race): LZVN is Apple's real lossless compression algorithm; the date is noise.
+- mbrotli 0.5.2 -0 (×1): **to the Inbox** (judge unsure) as mbrotli (heisenbug): Unfamiliar name, possibly a wrapper or fork of Brotli; cannot confirm it is a named algorithm.
+- mbrotli 0.5.2 -11 (×1): the model's name 'mbrotli' is **in the Inbox only: still rejected in play**: Unfamiliar name, possibly a wrapper or fork of Brotli; cannot confirm it is a named algorithm.
+- mbrotli 0.5.2 -2 (×1): the model's name 'mbrotli' is **in the Inbox only: still rejected in play**: Unfamiliar name, possibly a wrapper or fork of Brotli; cannot confirm it is a named algorithm.
+- mbrotli 0.5.2 -5 (×1): the model's name 'mbrotli' is **in the Inbox only: still rejected in play**: Unfamiliar name, possibly a wrapper or fork of Brotli; cannot confirm it is a named algorithm.
+- mbrotli 0.5.2 -8 (×1): the model's name 'mbrotli' is **in the Inbox only: still rejected in play**: Unfamiliar name, possibly a wrapper or fork of Brotli; cannot confirm it is a named algorithm.
+- mbrotli 0.5.23 (×1): the model's name 'mbrotli' is **in the Inbox only: still rejected in play**: Unfamiliar name, possibly a wrapper or fork of Brotli; cannot confirm it is a named algorithm.
+- memlz 0.5 beta (×1): **to the Inbox** as MemLZ (heisenbug): MemLZ is a real lossless LZ-style compressor library; the version is noise.
+- misa77 0.6.0 --1 (×1): **to the Inbox** (judge unsure) as misa77 (heisenbug): Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 -0 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 -1 (×1): already added to the Inbox earlier in this run: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 -2 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 -3 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 -4 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 safe --1 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 safe -0 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 safe -1 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 safe -2 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.6.0 safe -3 (×1): the model's name 'misa77' is **in the Inbox only: still rejected in play**: Unfamiliar name; cannot confirm it is a named lossless algorithm.
+- misa77 0.9.0 (×1): **to the Inbox** (judge unsure) as misa77 0.9.0 (heisenbug): I do not recognise this as a named compression algorithm or library.
+- mzstd 0.2.15 (×1): **to the Inbox** (judge unsure) as mzstd 0.2.15 (heisenbug): I am not certain this is a named zstd-family tool or algorithm.
+- nvcomp 2.2.0 (×1): not an answer: NVIDIA's nvCOMP is a GPU compression library, not a named algorithm.
+- odata.allow-entityreferences (×1): not an answer: An OData query option, not a compression algorithm.
+- odata.callback (×1): not an answer: An OData query option, not a compression algorithm.
+- odata.continue-on-error (×1): not an answer: An OData query option, not a compression algorithm.
+- odata.include-annotations (×1): not an answer: An OData query option, not a compression algorithm.
+- odata.maxpagesize (×1): not an answer: An OData preference, not a compression algorithm.
+- odata.track-changes (×1): not an answer: An OData preference, not a compression algorithm.
+- omit-values (×1): not an answer: Not a compression algorithm.
+- openzl 0.3.0 (×1): **to the Inbox** (judge unsure) as OpenZL (heisenbug): I believe this is a recent Meta data compression framework but am not certain enough to confirm it.
+- pack200-gzip (×1): **to the Inbox** as Pack200 (race): Pack200 is a lossless Java JAR packing format, here paired with gzip output.
+- please let us know (×1): not an answer: Page text, not a compression algorithm.
+- ppmd8 26.03 (×1): the model's name 'PPMd' is already in the bank: PPMd (variant I, as PPMd8) is a lossless context-modelling compression algorithm used in 7-Zip.
+- ppmd8 26.03 -1 (×1): the model's name 'PPMd' is already in the bank: PPMd (variant I, as PPMd8) is a lossless context-modelling compression algorithm; the flag only sets the level.
+- ppmd8 26.03 -4 (×1): the model's name 'PPMd' is already in the bank: PPMd (variant I, as PPMd8) is a lossless context-modelling compression algorithm; the flag only sets the level.
+- ppmd8 26.03 -9 (×1): the model's name 'PPMd' is already in the bank: PPMd (variant I, as PPMd8) is a lossless context-modelling compression algorithm; the flag only sets the level.
+- pulsar 2.5.0 (×1): not an answer: Apache Pulsar is a messaging system, not a compression algorithm.
+- quicklz 1.5.1 beta 7 (×1): the model's name 'QuickLZ' is already in the bank: QuickLZ is a real, fast lossless compression library and algorithm.
+- quicklz 1.5.1 beta 7 -1 (×1): the model's name 'QuickLZ' is already in the bank: QuickLZ is a real lossless compression algorithm; the -1 flag only sets the level.
+- quicklz 1.5.1 beta 7 -2 (×1): the model's name 'QuickLZ' is already in the bank: QuickLZ is a real lossless compression algorithm; the -2 flag only sets the level.
+- quicklz 1.5.1 beta 7 -3 (×1): the model's name 'QuickLZ' is already in the bank: QuickLZ is a real lossless compression algorithm; the -3 flag only sets the level.
+- quixdb/squash-benchmark#2 (×1): not an answer: A GitHub issue reference, not a compression algorithm.
+- quixdb/squash-benchmark-web#2 (×1): not an answer: A GitHub issue reference, not a compression algorithm.
+- quixdb/squash-benchmark-web#3 (×1): not an answer: A GitHub issue reference, not a compression algorithm.
+- respond-async (×1): not an answer: Not a compression algorithm; it reads as an async response pattern or package name.
+- silesia.tar (×1): not an answer: The Silesia corpus is a test data set for compressors, not an algorithm.
+- simple theorem about incompressible strings (×1): not an answer: A description of a theorem, not the name of a compression algorithm.
+- skim 0.1.0 (×1): not an answer: Skim is a fuzzy finder tool, not a compression algorithm.
+- slz 1.4.0 (×1): **to the Inbox** as SLZ (race): SLZ (libslz) is a real, fast gzip-compatible DEFLATE compressor by Willy Tarreau.
+- slz_gzip 1.3.1 -1 (×1): **to the Inbox** as SLZ gzip (race): The slz_gzip tool from the SLZ project implements lossless gzip/DEFLATE compression at level 1.
+- slz_gzip 1.3.1 -2 (×1): the model's name 'SLZ gzip' is **in the Inbox only: still rejected in play**: The slz_gzip tool from the SLZ project implements lossless gzip/DEFLATE compression at level 2.
+- slz_gzip 1.3.1 -3 (×1): the model's name 'SLZ gzip' is **in the Inbox only: still rejected in play**: The slz_gzip tool from the SLZ project implements lossless gzip/DEFLATE compression at level 3.
+- snappy 1.3.1 (×1): the model's name 'Snappy' is already in the bank: Snappy is Google's real, named lossless compression algorithm.
+- squash (×1): not an answer: Squash is a compression abstraction library that wraps other algorithms, not an algorithm itself.
+- squash CLI (×1): not an answer: A command-line front end to the Squash library, not an algorithm.
+- squash-benchmark (×1): not an answer: A benchmarking tool for compressors, not an algorithm.
+- squash-benchmark-web (×1): not an answer: A web front end for benchmarking, not an algorithm.
+- squash-benchmark-web git repository (×1): not an answer: A source repository location, not an algorithm.
+- subscribe to the squash-annonce mailing list (×1): not an answer: An action or instruction, not a compression algorithm.
+- tamp 2.3.0 (×1): **to the Inbox** as Tamp (race): Tamp is a real lossless compressor aimed at microcontrollers and embedded use.
+- tamp 2.3.0 -12 (×1): the model's name 'Tamp' is **in the Inbox only: still rejected in play**: Tamp is a real lossless compressor; -12 is a parameter setting of the same algorithm.
+- tamp 2.3.0 -15 (×1): the model's name 'Tamp' is **in the Inbox only: still rejected in play**: Tamp is a real lossless compressor; -15 is a parameter setting of the same algorithm.
+- tamp 2.3.0 -8 (×1): the model's name 'Tamp' is **in the Inbox only: still rejected in play**: Tamp is a real lossless compressor; -8 is a parameter setting of the same algorithm.
+- the data folder (×1): not an answer: A folder reference, not a compression algorithm.
+- tornado 0.6a (×1): **to the Inbox** (judge unsure) as Tornado (race): I don't recognise a lossless compressor called Tornado at version 0.6a, so a reviewer should check.
+- tornado 0.6a -1 (×1): the model's name 'Tornado' is **in the Inbox only: still rejected in play**: I don't recognise a lossless compressor called Tornado at version 0.6a, so a reviewer should check.
+- tornado 0.6a -11 (×1): the model's name 'Tornado' is **in the Inbox only: still rejected in play**: I don't recognise a lossless compressor called Tornado at version 0.6a, so a reviewer should check.
+- tornado 0.6a -16 (×1): the model's name 'Tornado' is **in the Inbox only: still rejected in play**: I don't recognise a lossless compressor called Tornado at version 0.6a, so a reviewer should check.
+- tornado 0.6a -6 (×1): the model's name 'Tornado' is **in the Inbox only: still rejected in play**: I don't recognise a lossless compressor called Tornado at version 0.6a, so a reviewer should check.
+- trailers (×1): **to the Inbox** (judge unsure) as trailers (heisenbug): I don't recognise this as a named lossless compression algorithm, so it needs a reviewer.
+- ucl 1.03 (×1): **to the Inbox** as UCL (leak): UCL (Ultra-fast Compression Library) by Markus Oberhumer is a real lossless compression library.
+- ucl_nrv2b 1.03 -1 (×1): **to the Inbox** as NRV2B (heisenbug): NRV2B is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2b 1.03 -6 (×1): the model's name 'NRV2B' is **in the Inbox only: still rejected in play**: NRV2B is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2b 1.03 -9 (×1): the model's name 'NRV2B' is **in the Inbox only: still rejected in play**: NRV2B is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2d 1.03 -1 (×1): **to the Inbox** as NRV2D (heisenbug): NRV2D is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2d 1.03 -6 (×1): the model's name 'NRV2D' is **in the Inbox only: still rejected in play**: NRV2D is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2d 1.03 -9 (×1): the model's name 'NRV2D' is **in the Inbox only: still rejected in play**: NRV2D is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2e 1.03 -1 (×1): **to the Inbox** as NRV2E (heisenbug): NRV2E is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2e 1.03 -6 (×1): the model's name 'NRV2E' is **in the Inbox only: still rejected in play**: NRV2E is a lossless LZ-based algorithm variant in the UCL library.
+- ucl_nrv2e 1.03 -9 (×1): the model's name 'NRV2E' is **in the Inbox only: still rejected in play**: NRV2E is a lossless LZ-based algorithm variant in the UCL library.
+- wflz 2015-09-16 (×1): **to the Inbox** (judge unsure) as wflz 2015-09-16 (heisenbug): I don't recognise WFLZ well enough to confirm it is a named lossless algorithm, so it needs a reviewer.
+- wlz4/wlz4hc 1.3.0 (×1): **to the Inbox** (judge unsure) as wlz4/wlz4hc 1.3.0 (heisenbug): I can't confirm WLZ4/WLZ4HC as a named lossless algorithm, so it needs a reviewer.
+- x-compress (×1): **to the Inbox** (judge unsure) as x-compress (heisenbug): I can't tell whether this names a specific lossless algorithm or is a generic term, so it needs a reviewer.
+- xz 5.8.4 (×1): **to the Inbox** as XZ (npe): XZ is a real lossless compression format using LZMA2.
+- xz 5.8.4 -1 (×1): the model's name 'XZ' is **in the Inbox only: still rejected in play**: XZ is a real lossless compression format using LZMA2.
+- xz 5.8.4 -3 (×1): the model's name 'XZ' is **in the Inbox only: still rejected in play**: XZ is a real lossless compression format using LZMA2.
+- xz 5.8.4 -5 (×1): the model's name 'XZ' is **in the Inbox only: still rejected in play**: XZ is a real lossless compression format using LZMA2.
+- xz 5.8.4 -7 (×1): the model's name 'XZ' is **in the Inbox only: still rejected in play**: XZ is a real lossless compression format using LZMA2.
+- xz 5.8.4 -9 (×1): the model's name 'XZ' is **in the Inbox only: still rejected in play**: XZ is a real lossless compression format using LZMA2.
+- yalz77 2022-07-06 (×1): **to the Inbox** as yalz77 (race): yalz77 (Yet Another LZ77) by Ilia Muraviev is a real lossless LZ77 compressor.
+- yalz77 2022-07-06 -1 (×1): the model's name 'yalz77' is **in the Inbox only: still rejected in play**: yalz77 (Yet Another LZ77) by Ilia Muraviev is a real lossless LZ77 compressor.
+- yalz77 2022-07-06 -12 (×1): the model's name 'yalz77' is **in the Inbox only: still rejected in play**: yalz77 (Yet Another LZ77) by Ilia Muraviev is a real lossless LZ77 compressor.
+- yalz77 2022-07-06 -6 (×1): the model's name 'yalz77' is **in the Inbox only: still rejected in play**: yalz77 (Yet Another LZ77) by Ilia Muraviev is a real lossless LZ77 compressor.
+- yappy 2014-03-22 (×1): **to the Inbox** (judge unsure) as yappy 2014-03-22 (heisenbug): I don't recognise Yappy well enough to confirm it is a named lossless algorithm, so it needs a reviewer.
+- zlib 1.3.2 -1 (×1): the model's name 'zlib' is **in the Inbox only: still rejected in play**: zlib is a real DEFLATE library, and the version and level flag don't change the algorithm.
+- zlib 1.3.2 -6 (×1): the model's name 'zlib' is **in the Inbox only: still rejected in play**: zlib is a real DEFLATE library, and the version and level flag don't change the algorithm.
+- zlib 1.3.2 -9 (×1): the model's name 'zlib' is **in the Inbox only: still rejected in play**: zlib is a real DEFLATE library, and the version and level flag don't change the algorithm.
+- zlib 1.4 (×1): the model's name 'zlib' is **in the Inbox only: still rejected in play**: zlib is a real DEFLATE library, and the version doesn't change the algorithm.
+- zlib-ng 2.3.3 (×1): **to the Inbox** as zlib-ng (race): zlib-ng is a real zlib-compatible DEFLATE implementation, and the version doesn't change the algorithm.
+- zlib-ng 2.3.3 -1 (×1): the model's name 'zlib-ng' is **in the Inbox only: still rejected in play**: zlib-ng is a real zlib-compatible DEFLATE implementation, and the flag doesn't change the algorithm.
+- zlib-ng 2.3.3 -6 (×1): the model's name 'zlib-ng' is **in the Inbox only: still rejected in play**: zlib-ng is a real zlib-compatible DEFLATE implementation, and the flag doesn't change the algorithm.
+- zlib-ng 2.3.3 -9 (×1): the model's name 'zlib-ng' is **in the Inbox only: still rejected in play**: zlib-ng is a real zlib-compatible DEFLATE implementation, and the flag doesn't change the algorithm.
+- zlib-turbo 1.2.2 (×1): **to the Inbox** (judge unsure) as zlib-turbo (heisenbug): I don't recognise this name; it may be a fork or obscure build, so it goes to review.
+- zling 2018-10-12 (×1): **to the Inbox** as Zling (heisenbug): Zling is a real lossless LZ-based compressor, and the date only names a release.
+- zling 2018-10-12 -0 (×1): the model's name 'Zling' is **in the Inbox only: still rejected in play**: Zling is a real lossless LZ-based compressor, and the flag doesn't change the algorithm.
+- zling 2018-10-12 -2 (×1): the model's name 'Zling' is **in the Inbox only: still rejected in play**: Zling is a real lossless LZ-based compressor, and the flag doesn't change the algorithm.
+- zling 2018-10-12 -4 (×1): the model's name 'Zling' is **in the Inbox only: still rejected in play**: Zling is a real lossless LZ-based compressor, and the flag doesn't change the algorithm.
+- zpaq 7.15 (×1): the model's name 'ZPAQ' is already in the bank: ZPAQ is a real lossless journaling archiver and compression format, and the version doesn't change that.
+- zpaq 7.15 -1 (×1): the model's name 'ZPAQ' is already in the bank: ZPAQ is a real lossless journaling archiver and compression format, and the flag doesn't change that.
+- zpaq 7.15 -5 (×1): the model's name 'ZPAQ' is already in the bank: ZPAQ is a real lossless journaling archiver and compression format, and the flag doesn't change that.
+- zstd 1.5.7 --fast --1 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 --fast --3 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 --fast --5 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 -1 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 -11 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 -12 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 -15 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 -17 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 -18 (×1): the model's name 'Zstandard' is already in the bank: Zstandard (zstd) is a real lossless compressor, and the version and flags don't change the algorithm.
+- zstd 1.5.7 -2 (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless codec; the version and level flag are extra detail.
+- zstd 1.5.7 -22 (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless codec; the version and level flag are extra detail.
+- zstd 1.5.7 -3 (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless codec; the version and level flag are extra detail.
+- zstd 1.5.7 -5 (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless codec; the version and level flag are extra detail.
+- zstd 1.5.7 -7 (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless codec; the version and level flag are extra detail.
+- zstd 1.5.7 -8 (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless codec; the version and level flag are extra detail.
+- zstd 1.6.0 (×1): the model's name 'Zstandard' is already in the bank: Zstandard is a real lossless codec; the version number is extra detail.
+- zxc 0.14.1 -1 (×1): **to the Inbox** (judge unsure) as zxc (heisenbug): I do not recognise zxc as a known lossless compression algorithm, so it goes to review.
+- zxc 0.14.1 -3 (×1): the model's name 'zxc' is **in the Inbox only: still rejected in play**: I do not recognise zxc as a known lossless compression algorithm, so it goes to review.
+- zxc 0.14.1 -6 (×1): the model's name 'zxc' is **in the Inbox only: still rejected in play**: I do not recognise zxc as a known lossless compression algorithm, so it goes to review.
+- zxc 1.0.0 (×1): the model's name 'zxc' is **in the Inbox only: still rejected in play**: I do not recognise zxc as a known lossless compression algorithm, so it goes to review.

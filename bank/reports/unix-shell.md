@@ -372,3 +372,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): busybox ash -> ash.
 - Rejected to design/inbox-rejected/unix-shell.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Closh, Eshell, Ergonomica, Marcel, Nash, Smoosh, dgsh, toysh, Gash.
+- Folded into an existing answer as an alias (1): PWB shell -> Mashey shell.
+- Rejected to design/inbox-rejected/unix-shell.md: 5.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): NGS, Shill, Plash, Oh, Crush.
+- Folded into an existing answer as an alias (1): v6shell -> Thompson shell.
+- Rejected to design/inbox-rejected/unix-shell.md: 9.
+- Left for you in the Inbox: 22 (18 unsure, 4 titles to name, 0 clash with a tiered name).

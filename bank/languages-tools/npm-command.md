@@ -41,12 +41,17 @@ id: npm-command · domain: languages-tools · status: draft
 - logout | npm logout (auto)
 - repo (auto)
 - set (auto)
-- bugs (auto)
+- bugs | issues (auto)
+
+## Race condition
+- shrinkwrap (auto)
+- star (auto)
+- unstar (auto)
 
 ## Heisenbug
 - approve-scripts (auto)
 - deny-scripts (auto)
-- find-dupes (auto)
+- find-dupes | dupes (auto)
 - help-search (auto)
 - install-ci-test | cit (auto)
 - install-scripts (auto)
@@ -73,15 +78,10 @@ id: npm-command · domain: languages-tools · status: draft
 - query (auto)
 - root (auto)
 - team (auto)
+- xmas (auto)
+- set-script (auto)
+- bin (auto)
+- hook (auto)
 
 ## Bit Flip
 - unpublish
-
-## Inbox
-- shrinkwrap (suggested: race)
-- star (suggested: race)
-- unstar (suggested: race)
-- xmas (suggested: heisenbug)
-- set-script (suggested: heisenbug)
-- bin (suggested: heisenbug)
-- hook (suggested: heisenbug)

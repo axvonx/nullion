@@ -1,0 +1,194 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## parsing-algorithm · Name a parsing algorithm
+- # grammar · ×1
+- # parser · ×1
+- # syntax · ×1
+- ANSI C · ×1
+- ANTLR 3 · ×1
+- ANTLR 4 · ×1
+- About · ×1
+- Advertise on DEV · ×1
+- Ambiguity Detection for Context-FreeGrammars in Eli · ×1
+- Animating parsing algorithms · ×1
+- Asti · ×1
+- C# Flex · ×1
+- C# Lex · ×1
+- CUP [ 10 ] [ 11 ] · ×1
+- Comparison of parser generators · ×1
+- Comparison of regular expression engines · ×1
+- Compiler-compiler · ×1
+- Contact · ×1
+- Context-dependent lexing · ×1
+- DEV · ×1
+- DEV++ · ×1
+- DMS Software Reengineering Toolkit · ×1
+- Dismiss · ×1
+- FOLLOW · ×1
+- Forem · ×1
+- GNU GPL · ×1
+- GNU LGPL · ×1
+- GOLD [ 16 ] · ×1
+- Generalised LR parsing algorithms · ×1
+- Grammar · ×1
+- Hide · ×1
+- Hime Parser Generator [ 17 ] · ×1
+- History of compiler construction · ×1
+- Home · ×1
+- Incremental Analysis of Real Programming Languages · ×1
+- LL · ×1
+- LRSTAR [ 27 ] · ×1
+- Learn how and when to remove this message · ×1
+- Lezer [ 24 ] [ 25 ] [ 26 ] · ×1
+- List of program transformation systems · ×1
+- MLH · ×1
+- Matched parentheses · ×1
+- NET CLR · ×1
+- O · ×1
+- Open Source Parser Generators in Java · ×1
+- Operator-precedence grammar · ×1
+- Organization Accounts · ×1
+- PEGTL [ 39 ] · ×1
+- PHP PEG · ×1
+- PQCC · ×1
+- Parsing · ×1
+- Powered by Algolia Search · ×1
+- Programming urban legends # beginners # computerscience · ×1
+- Properly formed arithmetic expressions · ×1
+- REX [ 30 ] · ×1
+- Recursive descent Tail recursive · ×1
+- Runtime-extensible · ×1
+- SDF /SGLR · ×1
+- SLK [ 31 ] · ×1
+- SLY [ 33 ] · ×1
+- SPPF-Style Parsing From Earley Recognisers · ×1
+- Scannerless Boolean Parser · ×1
+- Scannerless generalized-LR parsing · ×1
+- Scott and Johnstone · ×1
+- Streaming parsers · ×1
+- Strings with an equal number of 0’s and 1’s · ×1
+- Subpages of this template · ×1
+- TP Yacc · ×1
+- Template:Parsers · ×1
+- Terence Parr and Kathleen Fisher · ×1
+- The Catalog of Compiler Construction Tools · ×1
+- The tmg recognition schema · ×1
+- Type-0 · ×1
+- Type-1 · ×1
+- Type-2 · ×1
+- Type-3 · ×1
+- Unifying LL and LR parsing · ×1
+- Videos · ×1
+- What’s the Difference Between BNF · ×1
+- adding citations to reliable sources · ×1
+- ambiguity · ×1
+- ambiguous grammars · ×1
+- backtracking · ×1
+- basis of ANTLR 4 · ×1
+- basis of original ANTLR · ×1
+- basis of original ANTLR 3 · ×1
+- bnf2xml · ×1
+- books · ×1
+- bottom-up parsing · ×1
+- byacc · ×1
+- category · ×1
+- citation needed · ×1
+- clarification needed · ×1
+- compiler · ×1
+- complexity zoo · ×1
+- computational complexity · ×1
+- computational complexity theory at SEP · ×1
+- computer languages · ×1
+- computer science · ×1
+- conjunctive grammar · ×1
+- conjunctive grammars · ×1
+- context-free grammar · ×1
+- context-sensitive grammar · ×1
+- context-sensitive grammars · ×1
+- create · ×1
+- deterministic · ×1
+- deterministic context-free languages · ×1
+- deterministic finite automaton · ×1
+- deterministic pushdown automata · ×1
+- diagram of the world of computability and complexity · ×1
+- dynamic · ×1
+- equivalently · ×1
+- exponential time · ×1
+- eyapp [ 15 ] · ×1
+- fewer conflicts · ×1
+- formal grammar · ×1
+- gelex · ×1
+- golex · ×1
+- gplex · ×1
+- improve this article · ×1
+- k is gradually increased w/ backtracking as a failback · ×1
+- kmyacc · ×1
+- left recursion · ×1
+- left-most derivations · ×1
+- left-recursive · ×1
+- lex · ×1
+- lexer generators · ×1
+- lexertl · ×1
+- list of part-of-speech tags · ×1
+- lug · ×1
+- maintains multiple parsing descriptors on a stack · ×1
+- memoization · ×1
+- mildly context-sensitive · ×1
+- mirror · ×1
+- more citations · ×1
+- more complicated lookahead calculation · ×1
+- more efficient than Earley · ×1
+- natural language processing · ×1
+- neotoma · ×1
+- news · ×1
+- nez [ 37 ] · ×1
+- nondeterministic finite automaton · ×1
+- olex · ×1
+- online demo · ×1
+- online demo 1 · ×1
+- online demo 2 · ×1
+- open source · ×1
+- packrat parsers · ×1
+- parse tree · ×1
+- parse-trees · ×1
+- parsed · ×1
+- parsepp · ×1
+- parser combinators · ×1
+- parser generators · ×1
+- parsing · ×1
+- parsing expression grammars · ×1
+- peg · ×1
+- pegc · ×1
+- pest · ×1
+- polynomial · ×1
+- polynomial time · ×1
+- production rules · ×1
+- public domain · ×1
+- racc [ 28 ] · ×1
+- re2c · ×1
+- recognition · ×1
+- regular expression · ×1
+- regular grammar · ×1
+- regular lookaheads w/ cyclic DFAs · ×1
+- removed · ×1
+- scholar · ×1
+- shift-reduce parser · ×1
+- simulates augmented recursive transition networks · ×1
+- spawns parallel parsing processes on conflicts · ×1
+- stereobooster · ×1
+- stereobooster.com · ×1
+- supports any context-free grammar · ×1
+- supports any context-free grammar in Chomsky Normal Form · ×1
+- this · ×1
+- this course · ×1
+- this page · ×1
+- top-down parsing · ×1
+- tree-sitter · ×1
+- very expensive · ×1
+- wikipedia article on parser generators · ×1
+- x86 assembly language · ×1
+- yaep · ×1
+- yapp [ 15 ] · ×1
+- yecc · ×1
+- zlib · ×1
+

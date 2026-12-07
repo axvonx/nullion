@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://learn.microsoft.com/en-us/windows-server/security/windows-services/security-guidelines-for-disabling-system-services-in-windows-server",
+   "why": "Official Microsoft table of every default system service in Windows Server 2016 with Desktop Experience, giving the service name and display name for each, plus a disable recommendation"
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services",
+   "why": "Official Microsoft list of the Windows services in Windows IoT Enterprise (a Windows 10/11 edition), with service names and descriptions"
+  },
+  {
+   "url": "https://learn.microsoft.com/en-us/archive/technet-wiki/4484.windows-7-default-services",
+   "why": "Archived Microsoft TechNet wiki list of the default services in Windows 7, giving short names and display names (e.g. BDESVC = BitLocker Drive Encryption Service)"
+  },
+  {
+   "url": "https://www.majorgeeks.com/content/page/restore_or_verify_default_services_in_windows_7_10.html",
+   "why": "Claims to list every known Windows service for Windows 7, 8, 10 and 11, with display name, service name, status and startup type"
+  },
+  {
+   "url": "https://www.majorgeeks.com/content/page/black_vipers_services_configuration.html",
+   "why": "Black Viper's service configuration tables, starting from Windows XP, giving display name, service name, process name and dependencies; useful for older and removed services"
+  },
+  {
+   "url": "https://github.com/madbomb122/BlackViperScript",
+   "why": "Repository with BlackViper.csv, a machine-readable table of Windows 10 service names and configurations (now public domain), easy for a script to parse"
+  }
+ ]
+}

@@ -30,10 +30,14 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 
 ## Memory leak
 - IPAddress | ip-address-v1 (auto)
+- SelfSubjectAccessReview (auto)
+- SubjectAccessReview (auto)
+- TokenReview (auto)
 
 ## Race condition
 - CSIDriver | csi-driver-v1 (auto)
 - CertificateSigningRequest | CSR | certificate-signing-request-v1 (auto)
+- SelfSubjectReview (auto)
 
 ## Heisenbug
 - MutatingAdmissionPolicyBinding | mutating-admission-policy-binding-v1 (auto)
@@ -82,9 +86,15 @@ id: kubernetes-resource-kind · domain: os-systems · status: approved
 - LimitRange | limit-range-v1 | limits (auto)
 - FlowSchema | flow-schema-v1 (auto)
   note: Part of API Priority and Fairness — classifies incoming API requests into priority queues.
+- LocalSubjectAccessReview | Authorization Resources LocalSubjectAccessReview (auto)
+- SelfSubjectRulesReview (auto)
 
 ## Bit Flip
 - ComponentStatus | component-status-v1
   note: ComponentStatus (kubectl get cs) has been deprecated since v1.19 because its health checks assumed the scheduler and controller-manager were reachable on localhost insecure ports. Many healthy clusters therefore reported them as Unhealthy.
 
 ## Inbox
+- EvictionRequest (suggested: heisenbug)
+- VolumeSnapshotClass | Volume Snapshot Classes (suggested: leak)
+- VolumeSnapshot | Volume Snapshots (suggested: leak)
+- Eviction (suggested: leak)

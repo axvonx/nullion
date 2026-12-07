@@ -1,0 +1,229 @@
+# Missed-guess triage: linux-sysctl-key.md (2026-12-07)
+
+## linux-sysctl-key · Name a Linux sysctl key
+
+- %<NUL> (×1): not an answer: A placeholder or format token, not a sysctl key.
+- %<OTHER> (×1): not an answer: A placeholder token, not a sysctl key.
+- %C (×1): not an answer: A format specifier, not a sysctl key.
+- %E (×1): not an answer: A format specifier, not a sysctl key.
+- %F (×1): not an answer: A format specifier, not a sysctl key.
+- %I (×1): not an answer: A format specifier, not a sysctl key.
+- %P (×1): not an answer: A format specifier, not a sysctl key.
+- -1 if accept_ra_rtr_pref is disabled (×1): not an answer: A value description sentence; the key itself is not given as a bare dotted name.
+- /proc/sys/crypto/ (×1): not an answer: A slash-separated directory path, not a dotted tunable name.
+- /proc/sys/debug/ (×1): not an answer: A slash-separated directory path, not a dotted tunable name.
+- /proc/sys/xen/ (×1): not an answer: A slash-separated directory path, not a dotted tunable name.
+- 0x0001 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0002 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0004 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0008 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0010 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0020 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0040 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0080 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x01 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0100 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0200 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0400 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x0800 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x1 (×1): not an answer: A hex literal value, not a sysctl key.
+- 0x2 (×1): not an answer: A hexadecimal number, not a sysctl key.
+- 0x200 (×1): not an answer: A hexadecimal number, not a sysctl key.
+- 0x4 (×1): not an answer: A hexadecimal number, not a sysctl key.
+- 0x400 (×1): not an answer: A hexadecimal number, not a sysctl key.
+- <$ARCH> (×1): not an answer: A shell-style placeholder used in kernel docs, not a sysctl key.
+- Administration (×1): not an answer: A documentation section heading, not a sysctl key.
+- Alabaster 0.7.16 (×1): not an answer: A Sphinx theme version string, not a sysctl key.
+- All development-process docs (×1): not an answer: A documentation section title, not a sysctl key.
+- Andi Kleen ak @ muc . de (×1): not an answer: An author's name and email address, not a sysctl key.
+- Block-layer and filesystem administration (×1): not an answer: A documentation section title, not a sysctl key.
+- Bodo Bauer < bb @ ricochet . net > (×1): not an answer: An author's name and email address, not a sysctl key.
+- Boot-time tracing (×1): not an answer: A documentation topic about tracing, not a sysctl key.
+- Booting the kernel (×1): not an answer: A documentation section title, not a sysctl key.
+- Build system (×1): not an answer: A documentation section title, not a sysctl key.
+- CPU Isolation (×1): not an answer: A documentation topic, not a sysctl key.
+- CPU architectures (×1): not an answer: A documentation section title, not a sysctl key.
+- Cisco and Allied Telesyn call it Private VLAN (×1): not an answer: A sentence about networking vendor terminology, not a sysctl key.
+- Code of conduct (×1): not an answer: A documentation section title, not a sysctl key.
+- Core API (×1): not an answer: A documentation section title, not a sysctl key.
+- Core subsystems (×1): not an answer: A documentation section title, not a sysctl key.
+- Core-kernel subsystems (×1): not an answer: A documentation section title, not a sysctl key.
+- Delay accounting (×1): not an answer: A kernel feature name (taskstats), not a sysctl key.
+- Development process (×1): not an answer: A documentation section title, not a sysctl key.
+- Development tools (×1): not an answer: A documentation section title, not a sysctl key.
+- Device-specific guides (×1): not an answer: A documentation section title, not a sysctl key.
+- Directory (×1): not an answer: A generic word, not a dotted tunable under /proc/sys.
+- Documentation for /proc/sys (×1): not an answer: A documentation heading, not a sysctl key.
+- Documentation for /proc/sys/abi/ (×1): not an answer: A documentation heading for a directory, not a sysctl key.
+- Documentation for /proc/sys/fs/ (×1): not an answer: A documentation heading for a directory, not a sysctl key.
+- Documentation for /proc/sys/kernel/ (×1): not an answer: A documentation heading for a directory, not a sysctl key.
+- Documentation for /proc/sys/net/ (×1): not an answer: A documentation heading for a directory, not a sysctl key.
+- Documentation for /proc/sys/sunrpc/ (×1): not an answer: A documentation heading for a directory, not a sysctl key.
+- Documentation for /proc/sys/user/ (×1): not an answer: A documentation heading for a directory, not a sysctl key.
+- Documentation for /proc/sys/vm/ (×1): not an answer: A documentation heading for a directory, not a sysctl key.
+- Documentation/admin-guide/sysctl/kernel.rst (×1): not an answer: A file path to documentation, not a tunable name.
+- Driver APIs (×1): not an answer: A documentation book title, not a sysctl key.
+- Ericsson call it MAC-Forced Forwarding (×1): not an answer: A sentence or joke, not a dotted sysctl name.
+- Everything else (×1): not an answer: A phrase, not a sysctl key.
+- FALSE (×1): not an answer: A boolean value, not a sysctl key.
+- Fallback mechanisms (×1): not an answer: A documentation topic heading, not a sysctl key.
+- Fault injection (×1): not an answer: A kernel feature documentation topic, not a sysctl key.
+- Feature status on all architectures (×1): not an answer: A documentation page title, not a sysctl key.
+- Firmware (×1): not an answer: A documentation topic, not a sysctl key.
+- Firmware and Devicetree (×1): not an answer: A documentation section title, not a sysctl key.
+- General guides to kernel administration (×1): not an answer: A documentation section heading, not a sysctl key.
+- Hacking guide (×1): not an answer: A documentation title, not a sysctl key.
+- Hardware vulnerabilities (×1): not an answer: A documentation topic, not a sysctl key.
+- How CPU topology info is exported via sysfs (×1): not an answer: A documentation title, not a sysctl key.
+- HugeTLB Pages (×1): not an answer: A documentation topic; related keys like vm.nr_hugepages exist but this phrase is not one.
+- Human interfaces (×1): not an answer: A documentation section heading, not a sysctl key.
+- IP Sysctl (×1): not an answer: This is the name of a documentation section, not a dotted tunable under /proc/sys.
+- If accept_redirects is TRUE (×1): not an answer: This is a sentence about a sysctl, not the name of one.
+- In RFC 3069 it is called VLAN Aggregation (×1): not an answer: This is a sentence from an RFC, not a sysctl key.
+- InfiniBand (×1): not an answer: InfiniBand is a networking technology, not a sysctl key.
+- IsRouter flag is not set in Neighbour Advertisements (×1): not an answer: This is a description of a protocol flag, not a sysctl key.
+- IsRouter flag is set in Neighbour Advertisements (×1): not an answer: This is a description of a protocol flag, not a sysctl key.
+- Jorge Nerin < comandante @ zaralinux . com > (×1): not an answer: This is an author name and email from kernel documentation, not a sysctl key.
+- Licensing rules (×1): not an answer: This is a documentation page title, not a sysctl key.
+- Linux ABI description (×1): not an answer: This is a documentation page title, not a sysctl key.
+- Linux Magic System Request Key Hacks (×1): not an answer: This is a documentation page title, not a sysctl key.
+- Linux Security Module Usage (×1): not an answer: This is a documentation page title, not a sysctl key.
+- Linux allocated devices (×1): not an answer: This is a documentation page title, not a sysctl key.
+- Linux kernel release 6.x <http://kernel.org/> (×1): not an answer: This is page text with a URL, not a sysctl key.
+- Livepatching (×1): not an answer: Livepatching is a kernel feature, not a dotted sysctl tunable.
+- Locking (×1): not an answer: This is a kernel concept or documentation title, not a sysctl key.
+- MHI (×1): not an answer: MHI is the Modem Host Interface, a bus, not a sysctl key.
+- Maintainer handbook (×1): not an answer: This is a documentation title, not a sysctl key.
+- Max (×1): not an answer: This is a fragment with no sysctl meaning.
+- Memory Hot (×1): not an answer: This is an incomplete fragment, not a sysctl key.
+- Min (×1): not an answer: This is a fragment with no sysctl meaning.
+- NetLabel (×1): not an answer: NetLabel is a kernel labelling subsystem, not a dotted sysctl tunable.
+- Networking (×1): not an answer: This is a documentation section name, not a sysctl key.
+- Networking interfaces (×1): not an answer: This is a documentation page title, not a sysctl key.
+- Networking interfaces Networking (×1): not an answer: This is page text, not a sysctl key.
+- Nicolas Delon delon . nicolas @ wanadoo . fr (×1): not an answer: This is an author name and email from kernel documentation, not a sysctl key.
+- No-MMU memory mapping support (×1): not an answer: Section heading from kernel docs, not a sysctl key.
+- On ARM (×1): not an answer: Phrase from kernel docs, not a sysctl key.
+- Other subsystems (×1): not an answer: Generic doc heading, not a sysctl key.
+- Overcommit Accounting (×1): not an answer: Section heading in vm docs; the real key is vm.overcommit_memory.
+- Page source (×1): not an answer: Sphinx page UI text, not a sysctl key.
+- Perf (×1): not an answer: Tool name, not a dotted tunable under /proc/sys.
+- Perf events and tool security (×1): not an answer: Section heading from kernel docs, not a sysctl key.
+- Portuguese (×1): not an answer: A language, not a sysctl key.
+- RACK (×1): not an answer: TCP loss-recovery algorithm, not a sysctl key; the related sysctl is net.ipv4.tcp_recovery.
+- Redirects are ignored (×1): not an answer: Descriptive sentence from docs, not a sysctl key.
+- Reporting issues (×1): not an answer: Kernel docs section heading, not a sysctl key.
+- Router Advertisements are ignored unless accept_ra is 2 (×1): not an answer: Descriptive sentence from ip-sysctl docs, not a key.
+- Router Solicitations are not sent unless accept_ra is 2 (×1): not an answer: Descriptive sentence from ip-sysctl docs, not a key.
+- Rules on how to access information in sysfs (×1): not an answer: Heading from sysfs-rules docs, not a sysctl key.
+- Rust (×1): not an answer: Programming language, not a sysctl key.
+- Seccomp BPF (×1): not an answer: Kernel feature name, not a dotted sysctl key.
+- Shen Feng < shen @ cn . fujitsu . com > (×1): not an answer: Author contact line from docs, not a sysctl key.
+- Show Source (×1): not an answer: Sphinx UI text, not a sysctl key.
+- Sphinx 5.3.0 (×1): not an answer: Documentation tool version, not a sysctl key.
+- Storage interfaces (×1): not an answer: Generic doc heading, not a sysctl key.
+- Submitting patches (×1): not an answer: Kernel docs heading, not a sysctl key.
+- Subsystems (×1): not an answer: Generic word, not a sysctl key.
+- Subsystems Core subsystems (×1): not an answer: Doc heading text, not a sysctl key.
+- TRUE (×1): not an answer: Boolean value, not a sysctl key.
+- Tainted kernels (×1): not an answer: Doc page heading; the real key is kernel.tainted, which is not what was typed.
+- Terrehon Bowden < terrehon @ pacbell . net > (×1): not an answer: An author's email address from kernel documentation, not a sysctl key.
+- Testing guide (×1): not an answer: A documentation page title, not a sysctl key.
+- The Devpts Filesystem (×1): not an answer: A documentation page title, not a sysctl key.
+- The Linux Kernel (×1): not an answer: The name of the project, not a sysctl key.
+- The Linux/x86 Boot Protocol (×1): not an answer: A documentation page title, not a sysctl key.
+- The kernel’s command-line parameters (×1): not an answer: A documentation page title for boot parameters, not a sysctl key.
+- Thin-streams and TCP (×1): not an answer: A documentation page title, not a dotted sysctl key.
+- Tracing (×1): not an answer: A documentation section title, not a sysctl key.
+- Tracking down and identifying problems (×1): not an answer: A documentation section title, not a sysctl key.
+- Translations (×1): not an answer: A documentation section title, not a sysctl key.
+- Unsorted documentation (×1): not an answer: A documentation section title, not a sysctl key.
+- Userfaultfd (×1): not an answer: A documentation page title; the related key vm.unprivileged_userfaultfd is not named here.
+- Userspace API (×1): not an answer: A documentation section title, not a sysctl key.
+- Userspace tools (×1): not an answer: A documentation section title, not a sysctl key.
+- Value (×1): not an answer: A generic word, not a sysctl key.
+- Video issues with S3 resume (×1): not an answer: A documentation page title, not a sysctl key.
+- Workload analysis (×1): not an answer: A documentation section title, not a sysctl key.
+- Writing documentation (×1): not an answer: A documentation section title, not a sysctl key.
+- a running Linux system (×1): not an answer: A descriptive phrase from documentation, not a sysctl key.
+- abi/ (×1): not an answer: A directory name under /proc/sys, not a dotted tunable key.
+- aio-nr & aio-max-nr (×1): **to the Inbox** as fs.aio-max-nr & fs.aio-nr (leak): Both are real fs sysctl keys documented in admin-guide/sysctl/fs.rst, though the prefix is omitted.
+- ak @ muc . de (×1): not an answer: An email address of a kernel developer, not a sysctl key.
+- appletalk (×1): not an answer: At most a sysctl subdirectory name, not a dotted tunable key.
+- arc (×1): not an answer: A bare architecture name, not a sysctl key.
+- arm32 (×1): not an answer: An architecture name from kernel docs, not a sysctl key.
+- arm64 (×1): not an answer: An CPU architecture name, not a dotted tunable under /proc/sys.
+- bb @ ricochet . net (×1): not an answer: An email address, not a sysctl key.
+- bit 0 (×1): not an answer: A bit position, not a sysctl key.
+- bit 1 (×1): not an answer: A bit position, not a sysctl key.
+- bit 2 (×1): not an answer: A bit position, not a sysctl key.
+- bit 3 (×1): not an answer: A bit position, not a sysctl key.
+- bit 4 (×1): not an answer: A bit position, not a sysctl key.
+- bit 5 (×1): not an answer: A bit position, not a sysctl key.
+- bit 6 (×1): not an answer: A bit position, not a sysctl key.
+- bit 7 (×1): not an answer: A bit position, not a sysctl key.
+- bridge (×1): not an answer: Names a /proc/sys/net/bridge directory, not a tunable key.
+- comandante @ zaralinux . com (×1): not an answer: An email address, not a sysctl key.
+- common sense (×1): not an answer: A phrase, not a sysctl key.
+- core (×1): not an answer: Not a dotted tunable name; core_pattern and similar are the actual keys.
+- crypto/ (×1): not an answer: A directory path, not a tunable name.
+- debug/ (×1): not an answer: A directory path, not a tunable name.
+- delon . nicolas @ wanadoo . fr (×1): not an answer: An email address, not a sysctl key.
+- dev/ (×1): not an answer: A directory path, not a tunable name.
+- disabled if accept_ra is disabled (×1): not an answer: Documentation page text, not a sysctl key.
+- disabled if accept_ra_pinfo is disabled (×1): not an answer: Documentation page text, not a sysctl key.
+- disabled if local forwarding is enabled (×1): not an answer: Documentation page text, not a sysctl key.
+- domainname & hostname (×1): not an answer: Two keys joined together (kernel.domainname and kernel.hostname), not a single tunable name.
+- enabled if accept_ra is enabled (×1): not an answer: Documentation page text, not a sysctl key.
+- enabled if accept_ra_pinfo is enabled (×1): not an answer: Documentation page text, not a sysctl key.
+- enabled if local forwarding is disabled (×1): not an answer: Documentation page text, not a sysctl key.
+- ethernet (×1): not an answer: A network medium, not a sysctl key.
+- file-max & file-nr (×1): **to the Inbox** as fs.file-max & fs.file-nr (leak): Both are real fs sysctls documented in admin-guide/sysctl/fs.rst; the guess omits the fs. prefix.
+- fs/ (×1): not an answer: A directory under /proc/sys, not a dotted tunable name.
+- https://cve.mitre.org/cgi-bin/cvekey.cgi?keyword=/tmp (×1): not an answer: A URL to a CVE search page, not a sysctl key.
+- https://doi.org/10.1145/3544216.3544226 (×1): not an answer: A DOI link to a paper, not a sysctl key.
+- if negative (×1): not an answer: Page text or a joke, not a sysctl key.
+- if zero (×1): not an answer: Page text or a joke, not a sysctl key.
+- inode-nr & inode-state (×1): **to the Inbox** as fs.inode-nr & fs.inode-state (leak): Both are real read-only fs sysctls documented in the kernel's fs.rst; the guess omits the fs. prefix.
+- ipv4 (×1): not an answer: A subtree directory (net.ipv4), not a tunable key.
+- ipv6 (×1): not an answer: A subtree directory (net.ipv6), not a tunable key.
+- it’s free (×1): not an answer: Not a sysctl key.
+- kernel/ (×1): not an answer: A directory under /proc/sys, not a dotted tunable name.
+- knowledge of what all those values mean (×1): not an answer: A phrase, not a sysctl key.
+- kuznet @ ms2 . inr . ac . ru (×1): not an answer: An email address, not a sysctl key.
+- loongarch64 (×1): not an answer: A CPU architecture, not a sysctl key.
+- max (×1): not an answer: Too generic; not a named sysctl key.
+- max length 127 characters (×1): not an answer: A phrase, not a sysctl key.
+- mips (×1): not an answer: A CPU architecture, not a sysctl key.
+- mips64 (×1): not an answer: A CPU architecture, not a sysctl key.
+- net/ (×1): not an answer: A directory under /proc/sys, not a dotted tunable name.
+- none (×1): not an answer: Not a sysctl key.
+- nr_open (×1): the model's name 'fs.nr_open' is already in the bank: A real fs sysctl setting the per-process file descriptor limit ceiling, documented in fs.rst; the guess omits the fs. prefix.
+- numa_balancing_promote_rate_limit_MBps (×1): **to the Inbox** as kernel.numa_balancing_promote_rate_limit_MBps (heisenbug): A real kernel sysctl for NUMA memory-tiering promotion rate, documented in sysctl/kernel.rst; the guess omits the kernel. prefix.
+- out-of-window acknowledgment number (×1): not an answer: A TCP concept phrase, not a sysctl key.
+- out-of-window sequence number, (×1): not an answer: A TCP concept phrase, not a sysctl key.
+- overflowgid & overflowuid (×1): **to the Inbox** as kernel.overflowuid & kernel.overflowgid (leak): Both are real kernel sysctl keys under /proc/sys/kernel, documented in admin-guide/sysctl/kernel.rst.
+- pekkas @ netcore . fi (×1): not an answer: This is an email address, not a sysctl key.
+- pmorreale @ novell . com (×1): not an answer: This is an email address, not a sysctl key.
+- ppc32 (×1): not an answer: This is an architecture name, not a sysctl key.
+- ppc64 (×1): not an answer: This is an architecture name, not a sysctl key.
+- proc/ (×1): not an answer: This is a path fragment, not a dotted tunable name.
+- riel @ nl . linux . org (×1): not an answer: This is an email address, not a sysctl key.
+- riscv32 (×1): not an answer: This is an architecture name, not a sysctl key.
+- riscv64 (×1): not an answer: This is an architecture name, not a sysctl key.
+- root access (×1): not an answer: This is a phrase about privileges, not a sysctl key.
+- s390x (×1): not an answer: This is an architecture name, not a sysctl key.
+- sha256 (×1): not an answer: This is a hash algorithm name, not a sysctl key.
+- shen @ cn . fujitsu . com (×1): not an answer: This is an email address, not a sysctl key.
+- softlockup_sys_info & hardlockup_sys_info (×1): **to the Inbox** (judge unsure) as softlockup_sys_info & hardlockup_sys_info (heisenbug): Documented softlockup and hardlockup sysctls I know are named differently (e.g. softlockup_panic, hardlockup_all_cpu_backtrace), and I can't confirm these names.
+- sparc (×1): not an answer: This is an architecture name, not a sysctl key.
+- sparc64 (×1): not an answer: This is an architecture name, not a sysctl key.
+- sunrpc/ (×1): not an answer: This is a path fragment, not a dotted tunable name.
+- terrehon @ pacbell . net (×1): not an answer: This is an email address, not a sysctl key.
+- user/ (×1): not an answer: This is a path fragment, not a dotted tunable name.
+- vm/ (×1): not an answer: This is a path fragment, not a dotted tunable name.
+- x86_32 (×1): not an answer: This is an architecture name, not a sysctl key.
+- x86_64 (×1): not an answer: This is an architecture name, not a sysctl key.
+- xen/ (×1): not an answer: This is a path fragment, not a dotted tunable name.
+- yoshfuji @ linux-ipv6 . org (×1): not an answer: This is an email address, not a sysctl key.
+- you get what you pay for (×1): not an answer: This is a proverb, not a sysctl key.

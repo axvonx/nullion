@@ -1,0 +1,224 @@
+# Missed-guess triage: programming-contest.md (2026-12-06)
+
+## programming-contest · Name a programming contest or online judge (not a national or regional olympiad)
+
+- 2006a (×1): not an answer: A problem label from a single round, not a named contest or judge.
+- 2006b (×1): not an answer: A problem label from a single round, not a named contest or judge.
+- A+ (×1): not an answer: A hardware/IT certification or grade, not a programming contest.
+- A2 Online Judge (×1): **to the Inbox** as A2 Online Judge (race): A2OJ is an online practice judge for competitive programming problems.
+- ACM-Kyrgyzstan Subregion (×1): not an answer: A regional ICPC round, which is excluded.
+- AI-assisted software development (×1): not an answer: A general practice, not a named contest or judge.
+- About (×1): not an answer: A generic web page label, not a contest.
+- AcDream (×1): **to the Inbox** as AcDream (heisenbug): AcDream is a real online judge for ACM-style programming problems.
+- Actions (×1): not an answer: A generic term (e.g., GitHub Actions), not a contest or judge.
+- Activity (×1): not an answer: A generic term, not a contest or judge.
+- Adjule Online Judge (×1): not an answer: Unsure whether this is a real, named online judge.
+- Advent (×1): the model's name 'Advent of Code' is already in the bank: A partial name for Advent of Code, an international annual programming puzzle event.
+- Algorithmic Puzzles (×1): not an answer: A generic description, not a named contest or judge.
+- All Features (×1): not an answer: A generic UI label, not a contest or judge.
+- AlphaCode (×1): not an answer: A DeepMind AI system, not a contest or judge.
+- Android Developer Challenge (×1): not an answer: A one-off Google app-development competition, not a named programming contest series.
+- BAPC (×1): not an answer: The Benelux Algorithm Programming Contest is regional, which is excluded.
+- BOSS (×1): not an answer: Unsure of any named programming contest or judge by this name.
+- Bangalore (×1): not an answer: A city, not a contest or judge.
+- Blog (×1): not an answer: A generic web term, not a contest or judge.
+- Branches (×1): not an answer: A generic version-control term, not a contest or judge.
+- British Informatics Olympiad (×1): not an answer: A national olympiad, which is excluded.
+- C (×1): not an answer: A programming language, not a contest or judge.
+- C++ Shell (×1): not an answer: A generic tool or environment, not a contest or judge.
+- CDOJ (×1): not an answer: Unsure whether this is a real, named online judge.
+- CONTRIBUTING.md (×1): not an answer: A repository documentation file, not a contest or judge.
+- Canadian Computing Competition (×1): not an answer: A national competition, which the rules exclude.
+- Carribean Online Judge (×1): the model's name 'Caribbean Online Judge' is **in the Inbox only: still rejected in play**: A real online judge; the misspelling is of Caribbean.
+- Category:Computer science competitions (×1): not an answer: A Wikipedia category page, not a contest.
+- Central European Olympiad in Informatics (×1): not an answer: A regional olympiad, which the rules exclude.
+- Certifications (×1): not an answer: A generic term, not a contest or judge.
+- Changelog (×1): not an answer: A generic term for a project's change record.
+- Clausthal University of Technology (×1): not an answer: A university, not a contest.
+- CloudCoder (×1): **to the Inbox** as CloudCoder (heisenbug): A real web-based programming practice and judging system.
+- Code (×1): not an answer: A generic word, not a named contest or judge.
+- Code Fights (×1): **to the Inbox** as CodeFights (race): A real coding-challenge and contest platform, later CodeSignal.
+- Code Runner for Moodle (×1): not an answer: A Moodle plugin for running code, not a contest or judge site.
+- CodeChef [ 17 ] [ 18 ] (×1): the model's name 'CodeChef' is already in the bank: A well-known international competitive programming platform; the citation markers are stripped.
+- CodeEval (×1): **to the Inbox** as CodeEval (race): A real programming challenge and practice site.
+- CodeFights (×1): already added to the Inbox earlier in this run: A real coding-challenge and contest platform, later CodeSignal.
+- CodeHunt (×1): **to the Inbox** as CodeHunt (heisenbug): A real Microsoft coding puzzle game and practice site.
+- CodeSkulptor (×1): not an answer: A browser Python IDE for teaching, not a judge or contest.
+- Codeanywhere (×1): not an answer: A cloud IDE, not a contest or judge.
+- Codeboard (×1): not an answer: An online IDE, not a judge or contest site.
+- Codecademy (×1): not an answer: A learning platform, not a contest or judge site.
+- Codeforces [ 19 ] [ 17 ] (×1): the model's name 'Codeforces' is already in the bank: A major international competitive programming platform; the citation markers are stripped.
+- Codepad (×1): not an answer: An online compiler and paste tool, not a judge.
+- Coding Ground (×1): not an answer: An online compiler and tutorial site, not a contest or judge.
+- CodingBat (×1): **to the Inbox** as CodingBat (race): A real practice site with coding exercises.
+- Codio (×1): not an answer: A classroom IDE platform, not a contest or judge.
+- Community (×1): not an answer: A generic word, not a named programming contest or judge.
+- Community Forum (×1): not an answer: A generic forum label, not a named programming contest or judge.
+- Company About (×1): not an answer: A website page label, not a programming contest or judge.
+- Competitive programmers (×1): not an answer: Refers to people, not a named contest or judge.
+- Competitive programming (×1): not an answer: A general activity category, not a named contest or judge.
+- Contact (×1): not an answer: A generic web page label, not a programming contest or judge.
+- Contest Name (×1): not an answer: A placeholder phrase, not a real contest.
+- Contributing (×1): not an answer: A generic documentation heading, not a programming contest or judge.
+- Conversion report (×1): not an answer: Not a programming contest or judge.
+- Copyright (×1): not an answer: A legal notice term, not a programming contest or judge.
+- Core War (×1): not an answer: A programming game with tournaments rather than a named programming contest or online judge, so I'm unsure.
+- CrowdANALYTIX (×1): not an answer: A data science crowdsourcing platform rather than a programming contest or online judge.
+- DREAM Challenges (×1): not an answer: Biomedical data science challenges, not a programming contest or online judge.
+- Data Science (×1): not an answer: A field of study, not a named contest or judge.
+- Datathon (×1): not an answer: A generic term for data events, not a named programming contest.
+- Deepmind (×1): not an answer: An AI company, not a programming contest or judge.
+- Docs (×1): not an answer: A generic label, not a programming contest or judge.
+- Documentation (×1): not an answer: A generic term, not a programming contest or judge.
+- Don Mills Online Judge (×1): the model's name 'DMOJ' is **in the Inbox only: still rejected in play**: DMOJ is a real online judge and practice site, and this is its expansion, though it is less widely known.
+- EI Judge (×1): not an answer: I can't identify a known programming contest or online judge by this name, so I'm unsure.
+- Embedded Security CTF (×1): not an answer: A security capture-the-flag event rather than a programming contest.
+- Enterprises (×1): not an answer: A generic word, not a programming contest or judge.
+- Facebook (×1): not an answer: Refers to a company; the named contest is Facebook Hacker Cup, and the bare name is not one.
+- FastCode (×1): not an answer: I can't identify a known programming contest or online judge by this name, so I'm unsure.
+- Feeling lucky? (×1): not an answer: A search-engine phrase, not a programming contest or judge.
+- Fuzhou University Online Judge (×1): not an answer: A single university's judge, not an international or worldwide one, so it is unsure to fit.
+- Game Off (×1): **to the Inbox** as Game Off (race): GitHub's annual worldwide game-jam contest, though it is niche for a programming contest.
+- Game jam (×1): not an answer: A generic term, not a named instance.
+- Games (×1): not an answer: A generic word, not a named instance.
+- Games Fleadh (×1): not an answer: Not a recognised programming contest; unsure.
+- Generative Design in Minecraft (×1): not an answer: A design course or challenge, not a programming contest.
+- Gennady Korotkevich (×1): not an answer: A person, not a contest.
+- GitHub Sponsors (×1): not an answer: A funding feature, not a contest.
+- GitHub Status (×1): not an answer: A status page, not a contest.
+- Google (×1): not an answer: A company, not a contest.
+- Google Code-in (×1): **to the Inbox** as Google Code-in (race): Google's worldwide open-source coding contest for pre-university students, run 2010 to 2017.
+- Google Highly Open Participation Contest (×1): **to the Inbox** as Google Highly Open Participation Contest (race): Google's worldwide programming contest for high-school students, the precursor to Code-in.
+- Google Inc (×1): not an answer: A company, not a contest.
+- Google Summer of Code (×1): not an answer: A funded open-source internship programme rather than a contest.
+- Government (×1): not an answer: A generic word, not a named instance.
+- Gridwars (×1): not an answer: Not a recognised programming contest; unsure.
+- Hackathon (×1): not an answer: A generic event type, not a named instance.
+- HackerEarth [ 17 ] (×1): the model's name 'HackerEarth' is already in the bank: A well-known worldwide coding practice and contest platform.
+- Healthcare (×1): not an answer: A generic word, not a named instance.
+- Herbert Online Judge (×1): not an answer: Not a recognised online judge; unsure.
+- Hong Kong Olympiad in Informatics (×1): not an answer: A national or regional olympiad, which is excluded.
+- ITMO University (×1): not an answer: A university, not a contest.
+- Ideone (×1): **to the Inbox** as Ideone (npe): A widely used online compiler and practice site for programming.
+- India (×1): not an answer: A country, not a contest.
+- Indian Computing Olympiad (×1): not an answer: A national olympiad, which is excluded.
+- Indian Computing Olympiad Problems Archive (×1): not an answer: ICO is a national olympiad, which the prompt excludes.
+- Insights (×1): not an answer: Not a programming contest or judge.
+- Integrations (×1): not an answer: Not a programming contest or judge.
+- Internet (×1): not an answer: Not a programming contest or judge.
+- Internet Problem Solving Contest (×1): **to the Inbox** as Internet Problem Solving Contest (race): IPSC is a real international online programming contest.
+- Issues (×1): not an answer: Not a programming contest or judge.
+- Jutge.org (×1): **to the Inbox** as Jutge.org (leak): Jutge.org is a real online judge run by UPC in Barcelona, used internationally.
+- L a T e XML (×1): not an answer: LaTeXML is a document conversion tool, not a contest or judge.
+- LICENSE.md (×1): not an answer: A file name, not a contest.
+- LYDSY (×1): **to the Inbox** as Lydsy OJ (heisenbug): Lydsy is a real Chinese online judge (home of BZOJ).
+- Leek Wars (×1): not an answer: A programming game, not a contest or judge.
+- LeetCode Online Judge (×1): the model's name 'LeetCode' is already in the bank: LeetCode is a widely known online judge and practice site.
+- Les Trophées du Libre (×1): not an answer: A free software awards event, not a programming contest.
+- List may be incomplete (×1): not an answer: Page text, not a contest.
+- MLcomp (×1): not an answer: A machine learning competition platform, not a programming contest or judge.
+- Main (×1): not an answer: Not a programming contest or judge.
+- Manage cookies (×1): not an answer: Web page UI text, not a contest.
+- Manufacturing (×1): not an answer: Not a programming contest or judge.
+- Meta (×1): not an answer: Company name alone, not a contest.
+- Meta Platforms (×1): not an answer: Company name, not a contest.
+- Name (×1): not an answer: Form label, not a contest.
+- Name and URL address (×1): not an answer: Form label, not a contest.
+- Name of the competition [ 8 ] (×1): not an answer: Wikipedia-style table header, not a contest.
+- National Taiwan University Online Judge (×1): not an answer: A single university's judge, not an international one.
+- National Tsing Hua University Online Judge (×1): not an answer: A single university's judge, not an international one.
+- National University of Computer and Emerging Sciences (×1): not an answer: A university, not a contest or online judge.
+- Nonprofits (×1): not an answer: Generic word, not a named programming contest or judge.
+- North University of China Online Judge (×1): not an answer: A local university judge with little international reach, so unsure it fits the international scope.
+- Notable competitions (×1): not an answer: Generic phrase, not a named contest.
+- Notifications (×1): not an answer: Generic UI term, not a programming contest.
+- OOP (×1): not an answer: A programming paradigm, not a contest or judge.
+- Online Compiler (×1): not an answer: Generic category, not a named judge or contest.
+- Online Judge Plugin for Moodle (×1): not an answer: A generic plugin name for Moodle, not a well-known standalone judge or contest.
+- Online integrated development environment (×1): not an answer: Generic category, not a named product.
+- OpenML (×1): not an answer: A machine learning data platform, not a programming contest or judge.
+- Optil.io (×1): **to the Inbox** as Optil.io (heisenbug): A real international optimization programming contest platform.
+- Owen Astrachan (×1): not an answer: A person, not a contest or judge.
+- P3G (×1): not an answer: Not a recognised programming contest or judge.
+- Partners (×1): not an answer: Generic word, not a named contest.
+- Peking University Judge Online (×1): **to the Inbox** as Peking University Judge Online (leak): The widely used international practice judge POJ, run by Peking University.
+- Peter Norvig (×1): not an answer: A person, not a contest or judge.
+- Petr Mitrichev (×1): not an answer: A person, not a contest or judge.
+- Petrozavodsk State University (×1): not an answer: A university that hosts contests, not a contest itself.
+- Pricing (×1): not an answer: Generic word, not a contest or judge.
+- Privacy (×1): not an answer: Generic word, not a contest or judge.
+- Programming Grid (×1): not an answer: Not a recognised programming contest or judge.
+- Programming contests (×1): not an answer: Generic category, not a named contest.
+- Programming games (×1): not an answer: Generic category, not a named contest.
+- Project Euler [ 18 ] (×1): the model's name 'Project Euler' is already in the bank: A well-known international programming and maths practice site.
+- Projects (×1): not an answer: Generic word, not a contest or judge.
+- Pull requests 2 (×1): not an answer: A GitHub UI page, not a programming contest or judge.
+- Puzzles (×1): not an answer: A generic word, not a named contest or judge.
+- Pwn2Own (×1): not an answer: A security exploitation competition, not a programming contest.
+- Python Challenge (×1): not an answer: A single puzzle game site, not a contest series, judge, or practice site.
+- Qualified (×1): not an answer: A generic word, not a named contest.
+- RACSO (×1): not an answer: A regional contest, which the prompt excludes.
+- README (×1): not an answer: A documentation file, not a contest.
+- README.md (×1): not an answer: A documentation file, not a contest.
+- Readme (×1): not an answer: A documentation file, not a contest.
+- Reload (×1): not an answer: A browser or UI action, not a contest.
+- Report an issue (×1): not an answer: A UI link label, not a contest.
+- Resource center (×1): not an answer: A generic phrase, not a contest.
+- RoboWar (×1): not an answer: A robot programming game, not a contest or judge.
+- Roboforge (×1): not an answer: Not a recognised programming contest or judge.
+- Romanian Olympiad in Informatics (×1): not an answer: A national olympiad, which the prompt excludes.
+- SAPO Codebits (×1): not an answer: A Portuguese national hackathon and conference, not an international programming contest.
+- Security (×1): not an answer: A generic word, not a contest.
+- Silicon Valley (×1): not an answer: A place or TV show, not a contest.
+- Site (×1): not an answer: A generic word, not a named contest.
+- Skip to content (×1): not an answer: A web accessibility link label, not a contest.
+- South African Computer Olympiad (×1): not an answer: A national olympiad, which the prompt excludes.
+- Startups (×1): not an answer: A generic word, not a contest.
+- Status (×1): not an answer: A generic word, not a contest.
+- Syrian Collegiate Programming Contest (×1): not an answer: A national or regional contest, which the prompt excludes.
+- Szkopuł (×1): not an answer: A Polish national online judge, not an international one.
+- TJU ACM-ICPC Online Judge (×1): not an answer: A Tianjin University judge, not clearly an international or worldwide one.
+- Tags (×1): not an answer: A generic website navigation label, not a contest or judge.
+- Teddy Online Judge (×1): not an answer: I cannot confirm it as a real, named international judge.
+- Terms (×1): not an answer: A generic website navigation label, not a contest or judge.
+- TestMyCode (×1): not an answer: I cannot confirm it as a real, named international contest or judge.
+- The AI Games (×1): **to the Inbox** as The AI Games (leak): An international bot-programming contest series run online.
+- The Code Room (×1): not an answer: I cannot confirm it as a real, named contest or judge.
+- The Computer Language Benchmarks Game (×1): not an answer: A benchmark comparison site, not a contest, judge or practice site.
+- The Daily WTF (×1): not an answer: A humour site about bad software, not a contest or judge.
+- This list may not reflect recent changes (×1): not an answer: A page disclaimer, not a contest or judge.
+- Timus Online Judge (×1): **to the Inbox** as Timus Online Judge (leak): A well-known international online judge hosting worldwide contests and practice problems.
+- TopCoder Competitive Programming (×1): the model's name 'TopCoder' is already in the bank: A worldwide algorithm contest platform and series.
+- TopCoder Data Science (×1): **to the Inbox** as TopCoder Data Science (race): A data-science competition track run by the worldwide TopCoder platform.
+- Topcoder [ 19 ] [ 17 ] (×1): the model's name 'TopCoder' is already in the bank: A worldwide algorithm contest platform and series; the bracketed text is citation markup.
+- Traditional (×1): not an answer: Not a contest or judge.
+- Training (×1): not an answer: A generic word, not a contest or judge.
+- Trending repos (×1): not an answer: A GitHub page label, not a contest or judge.
+- Trust Center (×1): not an answer: A generic website page, not a contest or judge.
+- Tsinghua Online Judge (×1): not an answer: A Tsinghua University judge, not clearly an international or worldwide one.
+- TunedIT (×1): not an answer: Mainly a machine-learning challenge site, not clearly a programming contest.
+- Two Sigma (×1): not an answer: A financial company, not a contest.
+- URI Online Judge (×1): **to the Inbox** as URI Online Judge (race): A widely used international online judge for practice and contests.
+- USA Computing Olympiad (×1): not an answer: A national olympiad, which the prompt excludes.
+- UVa Online Judge [ 19 ] [ 17 ] (×1): the model's name 'UVa Online Judge' is already in the bank: A worldwide online judge with a large problem archive; the bracketed text is citation markup.
+- United States of America Computing Olympiad (×1): not an answer: A national olympiad, which the prompt excludes.
+- Video game development competitions (×1): not an answer: A generic category, not a named contest or judge.
+- View all files (×1): not an answer: A UI label, not a programming contest or judge.
+- View original on arXiv (×1): not an answer: A UI link label, not a programming contest or judge.
+- Virtual programming lab (×1): not an answer: A generic description of a Moodle-style assignment plugin, not a named contest or judge.
+- Web Compiler (×1): not an answer: A generic tool category, not a named contest or judge.
+- Web-CAT (×1): not an answer: A real automated grading system, but uncertain whether it counts as an online judge or contest-judging system.
+- Why GitHub (×1): not an answer: Not a programming contest or judge.
+- Yandex (×1): not an answer: The name of a company, not a specific contest or judge.
+- data set (×1): not an answer: A data concept, not a programming contest or judge.
+- data structures (×1): not an answer: A computing topic, not a programming contest or judge.
+- devdraft (×1): not an answer: Not a recognised programming contest or judge.
+- exercism.io (×1): the model's name 'Exercism' is **in the Inbox only: still rejected in play**: A real, named practice site for coding exercises.
+- graph theory (×1): not an answer: A mathematical topic, not a programming contest or judge.
+- lines of code (×1): not an answer: A software metric, not a programming contest or judge.
+- local network (×1): not an answer: A networking concept, not a programming contest or judge.
+- mind sport (×1): not an answer: A category of games, not a programming contest or judge.
+- number theory (×1): not an answer: A mathematical topic, not a programming contest or judge.
+- online judge (×1): not an answer: A generic category, not a named online judge.
+- string analysis (×1): not an answer: A computing topic, not a programming contest or judge.
+- xLx (×1): not an answer: Not a recognised programming contest or judge.

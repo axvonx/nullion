@@ -1,0 +1,155 @@
+{
+ "4G": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "6G": [
+  {
+   "source": "batch-00.txt line 860",
+   "text": "6G",
+   "under": "Wikipedia Category:Mobile telecommunications (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 1187",
+   "text": "6G",
+   "under": "Wikipedia Category:Wireless communication systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CDMA2000 1xRTT": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DOCSIS 3.0": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DOCSIS 3.1": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DOCSIS 4.0": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HSUPA": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LMDS": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MMDS": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "O3b": [
+  {
+   "source": "batch-00.txt line 315",
+   "text": "O3b Networks",
+   "under": "Wikipedia Category:Internet access (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 532",
+   "text": "O3b Networks",
+   "under": "Wikipedia Category:Satellite Internet access (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PHS": [
+  {
+   "source": "batch-00.txt line 1091",
+   "text": "Personal Handy-phone System",
+   "under": "Wikipedia Category:Mobile telecommunications (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 682",
+   "text": "Personal Handy-phone System",
+   "under": "Wikipedia Category:Telephony (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "V.92": [
+  {
+   "source": "batch-01.txt line 448",
+   "text": "ITU-T V.92",
+   "under": "Wikipedia Category:Telephony (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 164",
+   "text": "ITU-T V.92",
+   "under": "Wikipedia Category:Telecommunication protocols (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WiMAX": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "long-range Wi-Fi": [
+  {
+   "source": "batch-00.txt line 256",
+   "text": "Long-range Wi-Fi",
+   "under": "Wikipedia Category:Internet access (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "satellite": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

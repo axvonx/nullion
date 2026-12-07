@@ -194,3 +194,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cpu-socket.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:25 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (11): Socket 1207FX -> F, Socket B2 -> LGA 1356, Socket H -> LGA 1156, Socket H2 -> LGA 1155, Socket H3 -> LGA 1150, Socket H4 -> LGA 1151, Socket LS -> LGA 1567, Socket R -> LGA 2011, Socket R4 -> LGA 2066, rPGA 946B/947 -> Intel Socket G3, rPGA988A -> G1.
+- Rejected to design/inbox-rejected/cpu-socket.md: 8.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): mP6 (The Wikipedia CPU socket list names mP6 only as a package/connector designation for an AMD Mobile K6 line, not a documented socket name people use. The MP6 article is a namesake and doesn't establish it. Not confident it is a real named socket, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Socket SP4, Socket 463.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cpu-socket.md: 4.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

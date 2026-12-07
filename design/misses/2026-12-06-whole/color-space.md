@@ -1,0 +1,46 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## color-space · Name a color space
+- AVC · ×1
+- AVIF · ×1
+- Adobe RGB color space · ×1
+- Alabaster 0.7.16 · ×1
+- BT.470/601 · ×1
+- CIECAM16 · ×1
+- CIELAB color space · ×1
+- CIELUV color space · ×1
+- CMYK color model · ×1
+- CPU architectures · ×1
+- Color primaries · ×1
+- Development process · ×1
+- Development tools · ×1
+- Firmware Control · ×1
+- Firmware and Devicetree · ×1
+- ICC profiles · ×1
+- ICtCp Rec. 2100 · ×1
+- ISA Plug & Play support · ×1
+- ISCC–NBS · ×1
+- LMS color space · ×1
+- Lab color space · ×1
+- Maintainer handbook · ×1
+- NTSC-FCC · ×1
+- ProPhoto RGB color space · ×1
+- RAL list · ×1
+- RGB color model · ×1
+- RGB color spaces · ×1
+- RGBA color model · ×1
+- RIMM · ×1
+- Reporting issues · ×1
+- SMPTE 240M/"C · ×1
+- Spot Matching System · ×1
+- Submitting patches · ×1
+- TSL color space is used in face and skin detection · ×1
+- The Linux Kernel · ×1
+- Tristimulus values · ×1
+- Unsorted documentation · ×1
+- Writing documentation · ×1
+- YIQ NTSC · ×1
+- YPbPr MAC · ×1
+- YUV PAL · ×1
+- adobe1998 · ×1
+- subtractive CMYK · ×1

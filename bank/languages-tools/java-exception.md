@@ -32,7 +32,7 @@ id: java-exception · domain: languages-tools · status: draft
 - SecurityException (auto)
 - EmptyStackException (auto)
 - InputMismatchException (auto)
-- EOFException (auto)
+- EOFException | End of file (auto)
 - ConnectException (auto)
 - MalformedURLException | malformed url (auto)
 - SocketException (auto)
@@ -73,6 +73,8 @@ id: java-exception · domain: languages-tools · status: draft
 - PatternSyntaxException (auto)
 - AbstractMethodError (auto)
 - ClassFormatError (auto)
+- BufferOverflowException (auto)
+- BufferUnderflowException (auto)
 
 ## Heisenbug
 - BootstrapMethodError (auto)
@@ -195,14 +197,12 @@ id: java-exception · domain: languages-tools · status: draft
 - SQLIntegrityConstraintViolationException (auto)
 - SQLSyntaxErrorException (auto)
 - SQLTimeoutException (auto)
+- LambdaConversionException (auto)
+- UnsupportedTemporalTypeException (auto)
+- ZoneRulesException (auto)
 
 ## Bit Flip
 - ThreadDeath
 
 ## Inbox
 - IdentityException (suggested: heisenbug)
-- LambdaConversionException (suggested: heisenbug)
-- BufferOverflowException (suggested: race)
-- BufferUnderflowException (suggested: race)
-- UnsupportedTemporalTypeException (suggested: heisenbug)
-- ZoneRulesException (suggested: heisenbug)

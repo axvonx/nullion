@@ -1,0 +1,114 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## string-similarity-measure · Name a string similarity measure
+- Apache Commons Text · ×1
+- Apostolico–Giancarlo algorithm · ×1
+- Approximate string matching · ×1
+- Archive index · ×1
+- Bhattacharyya distance · ×1
+- Bitap algorithm · ×1
+- Block distance or L1 distance or City block distance · ×1
+- Boyer–Moore string-search algorithm · ×1
+- Boyer–Moore–Horspool algorithm · ×1
+- Carnegie Mellon University open source library · ×1
+- CharSequence · ×1
+- City block distance · ×1
+- Classes and Interfaces · ×1
+- Commentz-Walter algorithm · ×1
+- Comparison of regular-expression engines · ×1
+- Compressed pattern matching · ×1
+- Compressed suffix array · ×1
+- Confusion probability · ×1
+- Confusion probability [ 4 ] · ×1
+- DNA analysis · ×1
+- Data structure · ×1
+- Deprecated · ×1
+- Description · ×1
+- Edit Distances · ×1
+- Edit distance · ×1
+- EditDistance · ×1
+- EditDistanceFrom · ×1
+- Fellegi and Sunters metric · ×1
+- Fuzzy Score · ×1
+- FuzzyScore · ×1
+- Generalized suffix tree · ×1
+- Grammar-based distance · ×1
+- Grammar-based distance [ 5 ] · ×1
+- Hellinger distance · ×1
+- Hellinger distance or Bhattacharyya distance · ×1
+- Hirschberg's algorithm · ×1
+- Information radius · ×1
+- IntersectionResult · ×1
+- IntersectionSimilarity · ×1
+- Issue management · ×1
+- JaccardDistance · ×1
+- Jaro-Winkler Similarity · ×1
+- JaroWinklerSimilarity · ×1
+- Jensen–Shannon divergence · ×1
+- Knuth–Morris–Pratt algorithm · ×1
+- Kullback–Leibler divergence · ×1
+- L1 distance · ×1
+- LCP array · ×1
+- Levenshtein automaton · ×1
+- Levenshtein distance and Damerau–Levenshtein distance · ×1
+- LevenshteinDetailedDistance · ×1
+- LevenshteinResults · ×1
+- Longest Common Subsequence Distance · ×1
+- LongestCommonSubsequenceDistance · ×1
+- Maximal matches · ×1
+- Maximal matches [ 4 ] · ×1
+- Most frequent k characters · ×1
+- Multiple string searching · ×1
+- Natural project · ×1
+- Needleman–Wunsch algorithm · ×1
+- Nondeterministic finite automaton · ×1
+- ObjectSimilarityScore · ×1
+- Overview · ×1
+- Pattern matching · ×1
+- Rabin–Karp algorithm · ×1
+- Raita algorithm · ×1
+- Regular expression · ×1
+- Regular grammar · ×1
+- Related Packages · ×1
+- Sequence alignment · ×1
+- Sequential pattern mining · ×1
+- SimilarityInput · ×1
+- SimilarityScore · ×1
+- SimilarityScoreFrom · ×1
+- Skew divergence · ×1
+- Skew divergence [ 4 ] · ×1
+- Skip navigation links · ×1
+- Smith–Waterman algorithm · ×1
+- Source repository · ×1
+- String Similarity Metrics for Information Integration · ×1
+- String metric · ×1
+- String operations · ×1
+- String rewriting systems · ×1
+- String-searching algorithm · ×1
+- StringMetric project · ×1
+- Substring index · ×1
+- Substring index Suffix array · ×1
+- Suffix array · ×1
+- Suffix automaton · ×1
+- Suffix tree · ×1
+- Sørensen–Dice coefficient · ×1
+- TFIDF distance metric [ 6 ] · ×1
+- Tau metric · ×1
+- Ternary search tree · ×1
+- The Apache Software Foundation · ×1
+- Thompson's construction · ×1
+- Trigram search · ×1
+- Two-way string-matching algorithm · ×1
+- Variational distance · ×1
+- Variational distance [ 4 ] · ×1
+- Wagner–Fischer algorithm · ×1
+- Wayback Machine · ×1
+- Zhu–Takaoka string matching algorithm · ×1
+- adist · ×1
+- afind · ×1
+- amatch · ×1
+- dl · ×1
+- jw · ×1
+- lv · ×1
+- qgram · ×1
+- soundex · ×1

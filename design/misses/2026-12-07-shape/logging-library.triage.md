@@ -1,0 +1,341 @@
+# Missed-guess triage: logging-library.md (2026-12-07)
+
+## logging-library · Name a logging library
+
+- CocoaLumberjack (×1): already in the bank
+- POCO (×1): **in the Inbox only: still rejected in play until promoted**
+- + C (×1): not an answer: C is a programming language, not a logging library.
+- + C++ (×1): not an answer: C++ is a programming language, not a logging library.
+- + Go (×1): not an answer: Go is a programming language, not a logging library.
+- + Java (×1): not an answer: Java is a programming language, not a logging library.
+- + JavaScript (×1): not an answer: JavaScript is a programming language, not a logging library.
+- + Objective-C (×1): not an answer: Objective-C is a programming language, not a logging library.
+- + PHP (×1): not an answer: PHP is a programming language, not a logging library.
+- + Python (×1): not an answer: Python is a programming language, not a logging library.
+- + Ruby (×1): not an answer: Ruby is a programming language, not a logging library.
+- + TypeScript (×1): not an answer: TypeScript is a programming language, not a logging library.
+- A note from our sponsor (×1): not an answer: This is page text, not a library name.
+- AGPL-3 (×1): not an answer: AGPL-3 is a software license, not a logging library.
+- API (×1): not an answer: API is a generic term, not a named logging library.
+- API 4 (×1): not an answer: This is a generic term with a version number, not a named logging library.
+- APM Monitoring 33 (×1): not an answer: This is page text, not a logging library.
+- AWS (×1): not an answer: AWS is a cloud platform, not a logging library.
+- About (×1): not an answer: This is a page navigation label, not a logging library.
+- Add a project (×1): not an answer: This is page text, not a logging library.
+- Advisories (×1): not an answer: This is a page navigation label, not a logging library.
+- All projects (×1): not an answer: This is page text, not a logging library.
+- All services (×1): not an answer: This is page text, not a logging library.
+- Archives (×1): not an answer: This is a page navigation label, not a logging library.
+- Artifactory (×1): not an answer: Artifactory is an artifact repository manager, not a logging library.
+- Awesome (×1): not an answer: This is a generic word and page text, not a logging library.
+- Awesome Go (×1): not an answer: Awesome Go is a curated list of Go resources, not a logging library.
+- Awesome Python (×1): not an answer: It is a curated list of Python resources, not a logging library.
+- Become a sponsor (×1): not an answer: This is website page text, not a library.
+- Become a sponsor → (×1): not an answer: This is website page text, not a library.
+- Blog (×1): not an answer: This is a website section, not a library.
+- CC BY-SA 4.0 (×1): not an answer: This is a license, not a logging library.
+- CMS Platforms (×1): not an answer: This is a category label, not a logging library.
+- CSS Frameworks (×1): not an answer: This is a category label, not a logging library.
+- Categories (×1): not an answer: This is website navigation text, not a library.
+- Certifications 4 (×1): not an answer: This is page text with a count, not a logging library.
+- Cloud Security Standards 5 (×1): not an answer: This is page text with a count, not a logging library.
+- Commits (×1): not an answer: This is a version control term, not a logging library.
+- Contact (×1): not an answer: This is website navigation text, not a library.
+- Container Tools 14 (×1): not an answer: This is page text with a count, not a logging library.
+- Contributing (×1): not an answer: This is website navigation text, not a library.
+- DC Monitoring 20 (×1): not an answer: This is page text with a count, not a logging library.
+- Dashboards (×1): not an answer: This is a generic monitoring concept, not a logging library.
+- Databases (×1): not an answer: This is a generic category, not a logging library.
+- Dependabot (×1): not an answer: It is a GitHub dependency-update bot, not a logging library.
+- Dependency Parser (×1): not an answer: This is a generic NLP or build term, not a logging library.
+- Dependency Resolver (×1): not an answer: This is a generic package-management term, not a logging library.
+- Developer Surveys (×1): not an answer: This is a survey topic, not a logging library.
+- Diff (×1): not an answer: This is a generic tool concept, not a logging library.
+- Digest (×1): not an answer: This is a generic term, not a logging library.
+- Distributed Tracing 12 (×1): not an answer: This is page text with a count, and tracing is not logging.
+- Docker (×1): not an answer: Docker is a container platform, not a logging library.
+- Ecosyste.ms (×1): not an answer: A package-ecosystem tracking website, not a logging library.
+- Edit details (×1): not an answer: Page interface text, not a library.
+- Errors logging 4 (×1): not an answer: Page text fragment, not a library.
+- Examples 8 (×1): not an answer: Page text fragment, not a library.
+- Featured on SaaSHub (×1): not an answer: Page text, not a library.
+- Feedback (×1): not an answer: Page text, not a library.
+- Find alternatives (×1): not an answer: Page text, not a library.
+- Framework (×1): not an answer: A generic word, not a named library.
+- Funds (×1): not an answer: Page text, not a library.
+- GitHub (×1): not an answer: A code hosting platform, not a logging library.
+- Home (×1): not an answer: Page navigation text, not a library.
+- Issues (×1): not an answer: Page navigation text, not a library.
+- JS Frameworks (×1): not an answer: A generic category, not a named logging library.
+- JSON Representation (×1): not an answer: A data format concept, not a library.
+- JSON in production (×1): not an answer: An article title or phrase, not a library.
+- Java logging framework (×1): not an answer: A generic description, not a named instance.
+- Javolution (×1): not an answer: A real Java library for real-time and embedded use, not a logging library.
+- Key-value entries (×1): not an answer: A generic concept, not a library.
+- Kubernetes Operators 8 (×1): not an answer: Page text fragment, not a library.
+- Last updated (×1): not an answer: Page text, not a library.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance template text, not a library.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a library.
+- Learn more → (×1): not an answer: Page link text, not a library.
+- Learning 35 (×1): not an answer: Page text fragment, not a library.
+- License Parser (×1): not an answer: A license-parsing tool, not a logging library.
+- Loggifier (×1): **to the Inbox** (judge unsure) as Loggifier (heisenbug): Not a name I recognise as a logging library, so it needs reviewer checking.
+- Logging 2 (×1): not an answer: A numbered page or topic-count label, not a library name.
+- Logging guide (×1): not an answer: Generic page text, not a named library.
+- Logstash (×1): not an answer: A real Elastic log-processing pipeline, not a library for writing log messages from a program.
+- Metrics 10 (×1): not an answer: A numbered page or topic-count label, not a library name.
+- Misc 4 (×1): not an answer: A numbered page or topic-count label, not a library name.
+- Monitoring (×1): not an answer: A generic word for a practice, not a named library.
+- Nagios Monitoring 153 (×1): not an answer: Page text with a count suffix; Nagios is a monitoring system, not a logging library.
+- OST (×1): not an answer: Not a logging library.
+- Observability (×1): not an answer: A concept, not a named library.
+- One ready-made logger with little setup (×1): not an answer: A description, not a library name.
+- Open Collective (×1): not an answer: A funding platform, not a logging library.
+- Open Source Logging Tools in Java (×1): not an answer: Page title text, not a library name.
+- Packages (×1): not an answer: Generic page text, not a named library.
+- Papers (×1): not an answer: Generic page text, not a named library.
+- Popularity Index (×1): not an answer: Page text, not a logging library.
+- Privacy (×1): not an answer: A generic word, not a logging library.
+- Projects 51 (×1): not an answer: A numbered page or topic-count label, not a library name.
+- Protomatter (×1): not an answer: Known as an LED matrix driver library, not a logging library.
+- Public Cloud Governance 5 (×1): not an answer: Page text with a count suffix, not a library name.
+- Python-developer-roadmap 62 (×1): not an answer: A repository name with a count suffix, not a logging library.
+- RSS (×1): not an answer: A feed format, not a logging library.
+- Repositories (×1): not an answer: Generic page text, not a named library.
+- Resources 51 (×1): not an answer: A numbered page or topic-count label, not a library name.
+- Row number (×1): not an answer: A generic term, not a logging library.
+- Ruby (×1): not an answer: Ruby is a programming language, not a logging library.
+- SBOM Parser (×1): not an answer: A software bill of materials parser, not a logging library.
+- Scalatra (×1): not an answer: Scalatra is a web framework for Scala.
+- Self-hosting that platform takes an Enterprise plan (×1): not an answer: A page sentence, not a library name.
+- Shorebird (×1): not an answer: Shorebird is a Flutter over-the-air code push service, not a logging library.
+- Site Generators (×1): not an answer: A generic category phrase, not a named library.
+- Sitemap (×1): not an answer: A sitemap is a file format for search engines, not a logging library.
+- Skip to content (×1): not an answer: Page text from a website navigation link.
+- SonarQube (×1): not an answer: SonarQube is a code quality platform, not a logging library.
+- Spin the Wheel of Names (×1): not an answer: A random picker website, not a logging library.
+- Sponsors (×1): not an answer: Page text from GitHub navigation, not a library.
+- Sponsorship (×1): not an answer: A generic word, not a logging library.
+- Status (×1): not an answer: A generic word, not a logging library.
+- Summary (×1): not an answer: A generic word, not a logging library.
+- Support (×1): not an answer: A generic word, not a logging library.
+- TRIAD setup 2 projects | dev.to | 4 Dec 2026 (×1): not an answer: A dev.to article title with date, not a logging library.
+- Terms (×1): not an answer: Page text for a terms of service link.
+- Timeline (×1): not an answer: A generic word, not a logging library.
+- Tracing 19 (×1): not an answer: Not a named logging library.
+- What would a defender see? 2 projects | dev.to | 5 Dec 2026 (×1): not an answer: A dev.to article title with date, not a logging library.
+- When to Meet (×1): not an answer: A phrase, not a logging library.
+- Wikipedia (×1): not an answer: A website, not a logging library.
+- adding citations to reliable sources (×1): not an answer: Page text from Wikipedia, not a library.
+- agent-observability (×1): not an answer: A descriptive phrase about observability, not a named logging library.
+- ai-observability (×1): not an answer: A descriptive phrase about observability, not a named logging library.
+- all Python modules can participate in logging (×1): not an answer: A sentence about Python's logging design, not a named library.
+- apm-instrumentation (×1): not an answer: A generic term for APM tooling, not a named logging library.
+- append to a database table (×1): not an answer: An action, not a library name.
+- application-logging (×1): not an answer: A generic description of the activity, not a named library.
+- approximate-statistics (×1): not an answer: A generic phrase, not a logging library.
+- attach its handler to logging (×1): not an answer: An instruction, not a library name.
+- awesome-beam-monitoring 38 (×1): not an answer: An awesome-list style page entry with a count, not a library.
+- awesome-cloud-security 156 (×1): not an answer: An awesome-list style page entry with a count, not a library.
+- awesome-go community (×1): not an answer: A community list, not a logging library.
+- awesome-monitoring 237 (×1): not an answer: An awesome-list style page entry with a count, not a library.
+- boilerplate-template (×1): not an answer: A generic template term, not a logging library.
+- bug-tracking-tool (×1): not an answer: A category of software, not a logging library.
+- caarlos0/log (×1): **to the Inbox** as caarlos0/log (race): A Go structured logging library on GitHub by Carlos Alexandro Becker.
+- calculate-statistics (×1): not an answer: A generic phrase, not a logging library.
+- calls structlog.configure (×1): not an answer: A code call that mentions structlog, not a library name.
+- can export to any OpenTelemetry backend (×1): not an answer: A sentence about exporting, not a library name.
+- com.sun.some (×1): not an answer: A package prefix that names no real logging library.
+- com.sun.some.UsefulClass (×1): not an answer: A class path that names no real logging library.
+- command-line-tool (×1): not an answer: A generic category, not a logging library.
+- computer data logging (×1): not an answer: A generic description of the activity, not a named library.
+- context programming (×1): not an answer: A programming concept, not a logging library.
+- correlationcontext (×1): not an answer: A tracing or context concept, not a named logging library.
+- crash-reporting-tool (×1): not an answer: A category of software, not a logging library.
+- data-constraints (×1): not an answer: A generic database concept, not a logging library.
+- dependency-injection (×1): not an answer: A design pattern, not a logging library.
+- developer-experience (×1): not an answer: A general engineering concept, not a logging library.
+- developer-productivity (×1): not an answer: A general engineering concept, not a logging library.
+- discard to the "bit-bucket (×1): not an answer: Describes discarding output to a sink, not a named library.
+- display on the console (×1): not an answer: A descriptive phrase, not a named library.
+- distribute via Java Messaging Services (×1): not an answer: Java Message Service is a messaging API, not a logging library.
+- distributed-systems (×1): not an answer: A field of computing, not a logging library.
+- distributed-tracing (×1): not an answer: A technique, not a named logging library.
+- docker-container (×1): not an answer: A Docker concept, not a logging library.
+- ecosyste.ms All services Data Packages (×1): not an answer: Website page text, not a logging library.
+- efficient-logging (×1): not an answer: A generic phrase, not a named library.
+- encryption-decryption (×1): not an answer: A cryptography concept, not a logging library.
+- error-monitoring (×1): not an answer: A practice category, not a named logging library.
+- error-stack-trace (×1): not an answer: A debugging artifact, not a logging library.
+- exception (×1): not an answer: A programming concept, not a logging library.
+- fluent-bit (×1): **to the Inbox** (judge unsure) as Fluent Bit (race): A real, named log processor and forwarder, but it collects and routes logs rather than being a library for writing log messages from a program.
+- flutter-boilerplate (×1): not an answer: A generic Flutter template term, not a logging library.
+- flutter-state-management (×1): not an answer: A Flutter topic, not a logging library.
+- forward entries to logging (×1): not an answer: A descriptive phrase, not a named library.
+- functional-programming (×1): not an answer: A programming paradigm, not a logging library.
+- generic-functions (×1): not an answer: A programming concept, not a logging library.
+- golang-framework (×1): not an answer: A generic category, not a named logging library.
+- high-performance (×1): not an answer: An adjective, not a named logging library.
+- https://en.wikipedia.org/wiki/Logging_ (×1): not an answer: A Wikipedia URL for the general topic of logging, not a library.
+- https://github.com/CocoaDebug/CocoaDebug (×1): not an answer: CocoaDebug is an iOS debugging tool with a log viewer, not primarily a library for writing log messages.
+- https://github.com/CocoaLumberjack/CocoaLumberjack (×1): the model's name 'CocoaLumberjack' is already in the bank: A real, widely used Objective-C and Swift logging framework for iOS and macOS.
+- https://github.com/DataDog/datadog-agent (×1): not an answer: Datadog Agent is a monitoring and telemetry collector, not a logging library.
+- https://github.com/DaveWoodCom/XCGLogger (×1): the model's name 'XCGLogger' is already in the bank: XCGLogger is a published Swift logging library.
+- https://github.com/Delgan/loguru (×1): the model's name 'loguru' is already in the bank: loguru is a well-known Python logging library.
+- https://github.com/Graylog2/graylog2-server (×1): not an answer: Graylog is a centralized log management server, not a logging library a program uses to write messages.
+- https://github.com/GreptimeTeam/greptimedb (×1): not an answer: GreptimeDB is a time-series database.
+- https://github.com/MicroUtils/kotlin-logging (×1): **to the Inbox** as kotlin-logging (leak): kotlin-logging is a published Kotlin logging facade library.
+- https://github.com/NLog/NLog (×1): the model's name 'NLog' is already in the bank: NLog is a widely used .NET logging library.
+- https://github.com/PlatformLab/NanoLog (×1): the model's name 'NanoLog' is already in the bank: NanoLog is a published nanosecond-scale C++ logging system from Stanford PlatformLab.
+- https://github.com/Seldaek/monolog (×1): the model's name 'Monolog' is already in the bank: Monolog is a widely used PHP logging library.
+- https://github.com/SergiusTheBest/plog (×1): the model's name 'plog' is already in the bank: plog is a header-only C++ logging library.
+- https://github.com/SigmaHQ/sigma (×1): not an answer: Sigma is a generic detection-rule format for SIEM systems, not a logging library.
+- https://github.com/Sirupsen/logrus (×1): the model's name 'Logrus' is already in the bank: Logrus is a well-known structured logger for Go.
+- https://github.com/SwanHubX/SwanLab (×1): not an answer: SwanLab is an machine learning experiment tracking tool, not a diagnostic logging library.
+- https://github.com/SwiftOnSecurity/sysmon-config (×1): not an answer: sysmon-config is a configuration file for Microsoft Sysmon, not a logging library.
+- https://github.com/SwiftyBeaver/SwiftyBeaver (×1): **to the Inbox** as SwiftyBeaver (leak): SwiftyBeaver is a published Swift logging framework.
+- https://github.com/abseil/abseil-py (×1): **to the Inbox** as abseil-py (race): abseil-py is Google's Python library collection, which includes the absl.logging module.
+- https://github.com/abumq/easyloggingpp (×1): the model's name 'Easylogging++' is already in the bank: Easylogging++ is a published C++ logging library.
+- https://github.com/amir20/dozzle (×1): not an answer: Dozzle is a web-based Docker container log viewer, not a logging library.
+- https://github.com/antonioribeiro/tracker (×1): not an answer: Tracker is a Laravel package for visitor analytics, not a logging library.
+- https://github.com/apache/logging-log4j2 (×1): **to the Inbox** as Apache Log4j 2 (off-by-one): Apache Log4j 2 is the widely known Java logging library.
+- https://github.com/apache/skywalking (×1): not an answer: Apache SkyWalking is an application performance monitoring platform, not a logging library.
+- https://github.com/apple/swift-log (×1): **to the Inbox** as swift-log (leak): swift-log is Apple's published Swift logging API package.
+- https://github.com/armink/EasyLogger (×1): **to the Inbox** as EasyLogger (race): EasyLogger is a published C logging library for embedded systems.
+- https://github.com/armink/easylogger (×1): already added to the Inbox earlier in this run: Same repository as EasyLogger, a published C logging library for embedded systems.
+- https://github.com/charmbracelet/log (×1): **to the Inbox** as charmbracelet/log (leak): charmbracelet/log is a published Go logging library.
+- https://github.com/cocoadebug/cocoadebug (×1): not an answer: CocoaDebug is an iOS debugging HUD, not a library for writing log messages from a program.
+- https://github.com/cocoalumberjack/cocoalumberjack (×1): the model's name 'CocoaLumberjack' is already in the bank: CocoaLumberjack is a well-known Objective-C/Swift logging framework.
+- https://github.com/cool-RR/PySnooper (×1): not an answer: PySnooper is a Python debugging tracer, not a logging library.
+- https://github.com/cool-rr/pysnooper (×1): not an answer: PySnooper is a Python debugging tracer, not a logging library.
+- https://github.com/datadog/datadog-agent (×1): not an answer: The Datadog Agent is a monitoring daemon, not a library for writing log messages from a program.
+- https://github.com/davewoodcom/xcglogger (×1): the model's name 'XCGLogger' is already in the bank: XCGLogger is a Swift logging library for Apple platforms.
+- https://github.com/debug-js/debug (×1): the model's name 'debug' is **in the Inbox only: still rejected in play**: The debug npm package is a widely used JavaScript diagnostic logging utility.
+- https://github.com/delgan/loguru (×1): the model's name 'Loguru' is already in the bank: Loguru is a popular Python logging library.
+- https://github.com/dfeneyrou/palanteer (×1): not an answer: Palanteer is a C++ profiling and instrumentation tool, not primarily a logging library.
+- https://github.com/elastic/logstash (×1): not an answer: Logstash is a log processing pipeline server, not a library for writing messages from a program.
+- https://github.com/exceptionless/Exceptionless (×1): the model's name 'Exceptionless' is **in the Inbox only: still rejected in play**: Exceptionless ships .NET client libraries for submitting error and log events from programs.
+- https://github.com/exceptionless/exceptionless (×1): the model's name 'Exceptionless' is **in the Inbox only: still rejected in play**: Exceptionless ships .NET client libraries for submitting error and log events from programs.
+- https://github.com/fluent/fluent-bit (×1): not an answer: Fluent Bit is a log forwarding agent, not a library for writing messages from a program.
+- https://github.com/fluent/fluentd (×1): not an answer: Fluentd is a log collection daemon, not a library for writing messages from a program.
+- https://github.com/gabime/spdlog (×1): the model's name 'spdlog' is already in the bank: spdlog is a well-known fast C++ logging library.
+- https://github.com/gaogaotiantian/viztracer (×1): not an answer: VizTracer is a Python tracing and profiling tool, not a logging library.
+- https://github.com/gofr-dev/gofr (×1): not an answer: GoFr is a Go web framework, not a dedicated logging library.
+- https://github.com/gogf/gf (×1): not an answer: GoFrame is a general-purpose Go framework whose logging is only one component.
+- https://github.com/grafana/loki (×1): not an answer: Loki is a log aggregation system, not a library for writing messages from a program.
+- https://github.com/graylog2/graylog2-server (×1): not an answer: Graylog is a log management server, not a library for writing messages from a program.
+- https://github.com/grepTimeTeam/greptimedb (×1): not an answer: GreptimeDB is a time-series database, not a logging library.
+- https://github.com/grpc-ecosystem/go-grpc-middleware (×1): not an answer: go-grpc-middleware is a collection of gRPC interceptors, not a logging library.
+- https://github.com/hynek/structlog (×1): the model's name 'structlog' is already in the bank: structlog is a well-known Python structured logging library.
+- https://github.com/itsgoingd/clockwork (×1): not an answer: Clockwork is a PHP development and debugging tool, not a logging library.
+- https://github.com/kean/Pulse (×1): **to the Inbox** as Pulse (race): Pulse by Kean is a logging system for Apple platforms with a logger and log viewer.
+- https://github.com/kean/pulse (×1): already added to the Inbox earlier in this run: Pulse is a published Swift logging system for Apple platforms that records app logs and network requests.
+- https://github.com/logdyhq/logdy-core (×1): not an answer: Logdy is a log viewer that ingests existing log output, not a library for writing log messages.
+- https://github.com/mendhak/gpslogger (×1): not an answer: GPSLogger is an Android app for recording GPS tracks, not a programming logging library.
+- https://github.com/microsoft/FASTER (×1): not an answer: FASTER is a Microsoft key-value store library, not a diagnostic logging library.
+- https://github.com/microsoft/faster (×1): not an answer: This is the same Microsoft FASTER key-value store project, not a diagnostic logging library.
+- https://github.com/niieani/bash-oo-framework (×1): **to the Inbox** (judge unsure) as https://github.com/niieani/bash-oo-framework (heisenbug): A Bash object-oriented framework that may include a small logging module, but it is not primarily a logging library.
+- https://github.com/nlog/NLog (×1): the model's name 'NLog' is already in the bank: NLog is a widely used published .NET logging library.
+- https://github.com/nlog/nlog (×1): the model's name 'NLog' is already in the bank: This is the same NLog .NET logging library, with a lowercase repository path.
+- https://github.com/odygrd/quill (×1): the model's name 'Quill' is already in the bank: Quill is a published asynchronous C++ logging library.
+- https://github.com/oklog/oklog (×1): not an answer: OK Log is a distributed log storage and management system, not a library for writing log messages.
+- https://github.com/opcodesio/log-viewer (×1): not an answer: Log Viewer is a Laravel package for browsing existing log files, not for writing them.
+- https://github.com/open-telemetry/opentelemetry-dotnet (×1): **to the Inbox** as OpenTelemetry .NET (leak): The OpenTelemetry .NET SDK is a published library that includes a logging API and bridge.
+- https://github.com/open-telemetry/opentelemetry-go (×1): **to the Inbox** as OpenTelemetry Go (leak): The OpenTelemetry Go SDK is a published library that includes a logs API and SDK.
+- https://github.com/open-telemetry/opentelemetry-python (×1): **to the Inbox** as OpenTelemetry Python (leak): The OpenTelemetry Python SDK is a published library that includes a logging bridge.
+- https://github.com/open-telemetry/opentelemetry-rust (×1): **to the Inbox** as OpenTelemetry Rust (leak): The OpenTelemetry Rust SDK is a published library that includes a logs API and SDK.
+- https://github.com/oshai/kotlin-logging (×1): the model's name 'kotlin-logging' is **in the Inbox only: still rejected in play**: kotlin-logging is a published Kotlin logging facade library.
+- https://github.com/owen-it/laravel-auditing (×1): not an answer: Laravel Auditing records model change audit trails, not diagnostic log messages.
+- https://github.com/p6spy/p6spy (×1): the model's name 'p6spy' is **in the Inbox only: still rejected in play**: P6Spy is a published Java library that logs JDBC SQL statements.
+- https://github.com/pamburus/hl (×1): not an answer: hl is a fast log viewer and analyzer, not a library for writing log messages.
+- https://github.com/pimterry/loglevel (×1): the model's name 'loglevel' is already in the bank: loglevel is a published minimal JavaScript logging library.
+- https://github.com/platformlab/nanolog (×1): the model's name 'NanoLog' is already in the bank: NanoLog is a published high-performance C++ logging system from Stanford's PlatformLab.
+- https://github.com/pmusolino/Wormholy (×1): not an answer: Wormholy is an iOS network-inspection debug tool, not a diagnostic logging library.
+- https://github.com/pmusolino/wormholy (×1): not an answer: This is the same Wormholy iOS network-inspection debug tool, not a diagnostic logging library.
+- https://github.com/pocoproject/poco (×1): the model's name 'POCO' is **in the Inbox only: still rejected in play**: POCO C++ Libraries is a published framework whose Poco::Logger provides diagnostic logging.
+- https://github.com/pydantic/logfire (×1): the model's name 'Logfire' is already in the bank: Logfire is a published Python observability library built on OpenTelemetry for structured logging and tracing.
+- https://github.com/rcoh/angle-grinder (×1): not an answer: Angle-grinder is a command-line tool for analysing log files, not a library for writing log messages.
+- https://github.com/riemann/riemann (×1): not an answer: Riemann is an event-stream monitoring system, not a logging library.
+- https://github.com/rs/zerolog (×1): the model's name 'zerolog' is already in the bank: Zerolog is a Go structured logging library.
+- https://github.com/rsyslog/rsyslog (×1): not an answer: Rsyslog is a syslog daemon and server, not a library a program uses to write log messages.
+- https://github.com/rust-lang/log (×1): the model's name 'log' is already in the bank: The log crate is the standard Rust logging facade.
+- https://github.com/seldaek/monolog (×1): the model's name 'Monolog' is already in the bank: Monolog is a PHP logging library.
+- https://github.com/sergiusthebest/plog (×1): the model's name 'plog' is already in the bank: Plog is a portable, header-only C++ logging library.
+- https://github.com/sigmahq/sigma (×1): not an answer: Sigma is a generic detection-rule format for SIEM systems, not a logging library.
+- https://github.com/sirupsen/logrus (×1): the model's name 'Logrus' is already in the bank: Logrus is a widely used structured logging library for Go.
+- https://github.com/stern/stern (×1): not an answer: Stern is a tool for tailing logs from multiple Kubernetes pods, not a logging library.
+- https://github.com/swanhubx/swanlab (×1): not an answer: SwanLab is an experiment-tracking tool for machine learning, not a library for diagnostic log messages.
+- https://github.com/swiftonsecurity/sysmon-config (×1): not an answer: This is a Sysmon configuration file collection, not a library.
+- https://github.com/swiftybeaver/swiftybeaver (×1): already added to the Inbox earlier in this run: SwiftyBeaver is a logging framework for Swift.
+- https://github.com/symfony/monolog-bundle (×1): **to the Inbox** as Symfony MonologBundle (race): MonologBundle is a published Symfony package that integrates Monolog logging into Symfony applications.
+- https://github.com/syslog-ng/syslog-ng (×1): not an answer: syslog-ng is a log collection and routing daemon, not a library a program uses to write log messages.
+- https://github.com/tokio-rs/tracing (×1): the model's name 'tracing' is already in the bank: The tracing crate is a Rust framework for structured, diagnostic event logging.
+- https://github.com/topics/logging (×1): not an answer: This is a GitHub topic listing page, not a library.
+- https://github.com/tstack/lnav (×1): not an answer: Lnav is a terminal log file viewer, not a logging library.
+- https://github.com/uber-Go/zap (×1): the model's name 'Zap' is already in the bank: Zap is Uber's fast structured logging library for Go, the same project as the next entry.
+- https://github.com/uber-go/zap (×1): the model's name 'Zap' is already in the bank: Zap is Uber's fast structured logging library for Go.
+- https://github.com/victoriametrics/victorialogs (×1): not an answer: VictoriaLogs is a log storage and query database, not a library for writing logs from a program.
+- https://github.com/visionmedia/debug (×1): the model's name 'debug' is **in the Inbox only: still rejected in play**: debug is a widely used Node.js logging utility driven by environment variables.
+- https://github.com/whylabs/whylogs (×1): **to the Inbox** as whylogs (heisenbug): whylogs is a data-logging library that profiles data for machine learning monitoring.
+- https://github.com/zubairehman/flutter_boilerplate_project (×1): not an answer: This is a Flutter project template, not a logging library.
+- improve it (×1): not an answer: This is an instruction, not a logging library name.
+- improve this article (×1): not an answer: Wikipedia maintenance text, not a logging library.
+- inline citations (×1): not an answer: Citation-style term, not a logging library.
+- instrumentation-libraries (×1): not an answer: Generic category phrase, not a named library.
+- llm-observability (×1): not an answer: Generic topic phrase, not a named logging library.
+- log with Logfire directly (×1): not an answer: Phrase describing usage, not a library name.
+- log-visualization (×1): not an answer: Generic activity term, not a named library.
+- logfire Logging 17,116,678 4,580 2026-12-05 Logging DevOps (×1): not an answer: Copied package-index page text, not a library name.
+- logging Logging Stdlib 78,026 2026-12-06 Logging DevOps (×1): not an answer: Copied package-index page text, not a library name.
+- logging-and-metrics (×1): not an answer: Generic phrase, not a named library.
+- logging-framework (×1): not an answer: Generic term, not a named library.
+- logging.getLogger (×1): not an answer: A function in Python's logging module, not a library.
+- logrusly (×1): **to the Inbox** as Logrusly (heisenbug): A real Logrus hook library for sending logs to Loggly.
+- loguru Logging 91,154,322 24,182 2026-12-06 Logging DevOps (×1): not an answer: Copied package-index page text, not a library name.
+- machine-learning (×1): not an answer: Field of study, not a logging library.
+- microservice-framework (×1): not an answer: Generic architecture term, not a logging library.
+- mobile-detection (×1): not an answer: Refers to device detection, not logging.
+- model-performance (×1): not an answer: Generic ML term, not a logging library.
+- model-versioning (×1): not an answer: Generic ML practice, not a logging library.
+- more citations (×1): not an answer: Citation-related phrase, not a logging library.
+- network-analysis (×1): not an answer: Generic networking term, not a logging library.
+- network-monitoring (×1): not an answer: Generic networking term, not a logging library.
+- never calls add (×1): not an answer: Phrase, not a library name.
+- news.ycombinator.com (×1): not an answer: A website domain, not a library.
+- newspapers (×1): not an answer: Ordinary word, not a logging library.
+- original research (×1): not an answer: Academic phrase, not a logging library.
+- performance-analysis (×1): not an answer: A general discipline, not a logging library.
+- phuslu/log (×1): **to the Inbox** as phuslu/log (heisenbug): A published Go logging library on GitHub.
+- protocol-buffers (×1): not an answer: Protocol Buffers is a serialization format, not a logging library.
+- real-time-processing (×1): not an answer: A generic computing concept, not a logging library.
+- send via email (×1): not an answer: A description of an action, not a library.
+- server-side-swift (×1): not an answer: A general concept, not a logging library.
+- skywalking (×1): not an answer: Apache SkyWalking is an APM and tracing platform, not a logging library.
+- slog-datadog (×1): **to the Inbox** as slog-datadog (heisenbug): samber/slog-datadog is a published Go slog handler for sending logs to Datadog.
+- slog-logrus (×1): **to the Inbox** as slog-logrus (race): samber/slog-logrus is a published Go slog handler that bridges to Logrus.
+- slog-loki (×1): **to the Inbox** as slog-loki (heisenbug): samber/slog-loki is a published Go slog handler for Grafana Loki.
+- slog-multi (×1): **to the Inbox** as slog-multi (heisenbug): samber/slog-multi is a published Go slog handler that fans out to multiple handlers.
+- slog-sentry (×1): **to the Inbox** as slog-sentry (heisenbug): samber/slog-sentry is a published Go slog handler for Sentry.
+- slog-slack (×1): **to the Inbox** as slog-slack (heisenbug): samber/slog-slack is a published Go slog handler for Slack.
+- slog-zap (×1): **to the Inbox** as slog-zap (race): samber/slog-zap is a published Go slog handler that bridges to Zap.
+- slog-zerolog (×1): **to the Inbox** as slog-zerolog (race): samber/slog-zerolog is a published Go slog handler that bridges to Zerolog.
+- standard-library (×1): not an answer: A generic phrase that does not name a specific library.
+- state-management (×1): not an answer: A general concept, not a logging library.
+- statistical-properties (×1): not an answer: Not a logging library.
+- stream-processing (×1): not an answer: A general concept, not a logging library.
+- structured-logging (×1): not an answer: A logging concept or practice, not a named library.
+- swift-package-manager (×1): not an answer: A build and dependency tool, not a logging library.
+- swiftybeaver-platform (×1): the model's name 'SwiftyBeaver' is **in the Inbox only: still rejected in play**: SwiftyBeaver is a published Swift logging library, and the guess names its platform service.
+- talk page (×1): not an answer: Wiki page text, not a library.
+- the 5th most popular programming language (×1): not an answer: A joke or description, not a library.
+- translates-json-logs (×1): not an answer: A description of behaviour, not a named library.
+- unhandled-exceptions (×1): not an answer: A description of an error condition, not a logging library.
+- use a logger named after your package and add no handlers (×1): not an answer: A coding tip, not a named library.
+- user-notifications (×1): not an answer: A generic phrase for user alerts, not a logging library.
+- verifying (×1): not an answer: A verb, not a logging library.
+- write to a file or syslog (×1): not an answer: A description of log destinations, not a library.
+- write to a socket (×1): not an answer: A description of an output method, not a library.
+- www.saashub.com (×1): not an answer: A website address, not a logging library.
+- zkits-logger (×1): **to the Inbox** (judge unsure) as zkits-logger (heisenbug): I do not recognise this as a named logging library, so it needs review.
+- |Java Logging Framework by the Object Guy (×1): **to the Inbox** (judge unsure) as Java Logging Framework by the Object Guy (heisenbug): I do not recognise a named Java logging library by this description, so it needs review.
+- ← All categories (×1): not an answer: Navigation text from a web page, not a logging library.

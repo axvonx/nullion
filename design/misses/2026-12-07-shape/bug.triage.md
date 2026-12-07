@@ -1,0 +1,278 @@
+# Missed-guess triage: bug.md (2026-12-07)
+
+## bug · Name a type of bug
+
+- 32-bit (×1): not an answer: A computer architecture or word size, not a named type of software bug.
+- A2LL (×1): not an answer: A German government software system, not a type of software bug.
+- AI Research (×1): not an answer: A research topic or webpage section, not a type of software bug.
+- AI Resource Center (×1): not an answer: A webpage or resource hub, not a type of software bug.
+- AI Risk Management Framework (×1): not an answer: A governance framework, not a type of software bug.
+- AI Standards (×1): not an answer: A standards category, not a type of software bug.
+- AI Standards “Zero Drafts” Pilot Project (×1): not an answer: A standards pilot project, not a type of software bug.
+- AT&T (×1): not an answer: A telecommunications company, not a type of software bug.
+- About NIST About Us Leadership (×1): not an answer: Website navigation text, not a type of software bug.
+- About Us (×1): not an answer: Website navigation text, not a type of software bug.
+- Accessibility (×1): not an answer: A software quality attribute, not a named type of software bug.
+- Advanced communications (×1): not an answer: A general topic or webpage section, not a type of software bug.
+- Airbus A350 (×1): not an answer: An aircraft model, not a type of software bug.
+- All Topics (×1): not an answer: Website navigation text, not a type of software bug.
+- Android (×1): not an answer: A mobile operating system, not a type of software bug.
+- Apple (×1): not an answer: A technology company, not a type of software bug.
+- Ariane 4 (×1): not an answer: A launch vehicle, not a type of software bug.
+- Ariane 5 (×1): not an answer: A launch vehicle, not a type of software bug.
+- Ariane flight V88 (×1): not an answer: A specific rocket launch incident, not a named type of software bug.
+- Awards (×1): not an answer: A webpage section or category, not a type of software bug.
+- Bank of Queensland (×1): not an answer: A financial institution, not a type of software bug.
+- Becton Dickinson (×1): not an answer: A medical technology company, not a type of software bug.
+- Beresheet (×1): not an answer: A lunar lander spacecraft, not a type of software bug.
+- Bioscience (×1): not an answer: A scientific field, not a type of software bug.
+- Blogs (×1): not an answer: A website section, not a type of software bug.
+- Boeing 737 Next Generation (×1): not an answer: An aircraft family, not a type of software bug.
+- Boeing 787 Dreamliner (×1): not an answer: An aircraft model, not a type of software bug.
+- Bombardier CRJ-200 (×1): not an answer: A regional jet aircraft, not a type of software bug.
+- British Post Office scandal (×1): not an answer: A historical miscarriage-of-justice scandal involving the Horizon IT system, not a named kind of software bug.
+- Bubble Bobble Revolution (×1): not an answer: A video game title, not a type of software bug.
+- Budget & Planning (×1): not an answer: A general administrative or organizational category, not a type of software bug.
+- Bugs Framework (×1): not an answer: A NIST taxonomy for classifying software bugs and vulnerabilities, not a type of bug itself.
+- Buildings and construction (×1): not an answer: A general topic or industry category, not a type of software bug.
+- CD (×1): not an answer: An abbreviation for compact disc or continuous delivery, not a type of software bug.
+- CHIPS for America Initiative (×1): not an answer: A U.S. government semiconductor funding program, not a type of software bug.
+- CNST NanoFab (×1): not an answer: A NIST nanofabrication research facility, not a type of software bug.
+- Calibration Services (×1): not an answer: A measurement and calibration service, not a type of software bug.
+- Canada Revenue Agency (×1): not an answer: A Canadian government tax agency, not a type of software bug.
+- CareFusion (×1): not an answer: A medical technology company, not a type of software bug.
+- Careers (×1): not an answer: A general website or employment section, not a type of software bug.
+- Careers Student programs (×1): not an answer: A recruiting or internship program category, not a type of software bug.
+- Category:Computer security exploits (×1): not an answer: A Wikipedia category title, not a named kind of software bug.
+- Chemistry (×1): not an answer: A scientific discipline, not a type of software bug.
+- Chemistry WebBook (×1): not an answer: A NIST chemical database, not a type of software bug.
+- Chinook (×1): not an answer: A helicopter, wind, or salmon species, not a type of software bug.
+- Collins Aerospace (×1): not an answer: An aerospace and defense company, not a type of software bug.
+- Commerce.gov (×1): not an answer: A U.S. government website, not a type of software bug.
+- Communications Technology Laboratory (×1): not an answer: A NIST research laboratory, not a type of software bug.
+- Computer Security Resource Center (×1): not an answer: A NIST cybersecurity resource center, not a type of software bug.
+- Computer Weekly (×1): not an answer: A computing news publication, not a type of software bug.
+- Congressionally Identified Project Program (×1): not an answer: This is a government program name, not a type of software bug.
+- Copyright & Disclaimers (×1): not an answer: This is website legal boilerplate, not a type of software bug.
+- Corrupted Blood incident (×1): not an answer: This was a specific historical bug incident in World of Warcraft rather than a general type of software bug.
+- CryoSat-1 (×1): not an answer: This is a satellite whose launch failed, not a type of software bug.
+- Cybersecurity and Privacy (×1): not an answer: This is a broad computing topic, not a type of software bug.
+- Data (×1): not an answer: This is a general computing term, not a type of software bug.
+- Data Chemistry WebBook (×1): not an answer: This is a scientific database, not a type of software bug.
+- Debian (×1): not an answer: This is a Linux distribution, not a type of software bug.
+- Dharan barracks (×1): not an answer: This is the location of a famous Patriot missile failure, not a type of software bug.
+- Educational Resources (×1): not an answer: This is a website navigation category, not a type of software bug.
+- Edwards Air Force Base (×1): not an answer: This is a military installation, not a type of software bug.
+- Electronics (×1): not an answer: This is an engineering field, not a type of software bug.
+- Energy (×1): not an answer: This is a general subject area, not a type of software bug.
+- Engineering Laboratory (×1): not an answer: This is a research organization, not a type of software bug.
+- Environment (×1): not an answer: This is a general term, not a type of software bug.
+- Environmental Policy (×1): not an answer: This is a policy domain, not a type of software bug.
+- Ether (×1): not an answer: This refers to a cryptocurrency or networking medium, not a type of software bug.
+- European Space Agency (×1): not an answer: This is a space agency, not a type of software bug.
+- Eve Online (×1): not an answer: This is a video game, not a type of software bug.
+- Events (×1): not an answer: This is a general term or website section, not a type of software bug.
+- F-22 Raptors (×1): not an answer: This is a military aircraft, not a type of software bug.
+- FOIA (×1): not an answer: This is an acronym for the Freedom of Information Act, not a type of software bug.
+- Facebook (×1): not an answer: This is a social media platform, not a type of software bug.
+- Feature Stories (×1): not an answer: This is a website section for articles, not a type of software bug.
+- Feedback (×1): not an answer: This is a general term or website section, not a type of software bug.
+- Fire (×1): not an answer: A general noun, not a named kind of software bug or defect.
+- Forensic science (×1): not an answer: A scientific discipline, not a type of software bug.
+- Gemini 4 (×1): not an answer: A NASA spaceflight mission, not a type of software bug.
+- Gemini 5 (×1): not an answer: A NASA spaceflight mission, not a type of software bug.
+- Giphy (×1): not an answer: A GIF search platform, not a type of software bug.
+- Google (×1): not an answer: A technology company and search engine, not a type of software bug.
+- Guitar Hero II (×1): not an answer: A video game, not a type of software bug.
+- Health (×1): not an answer: A general concept, not a named kind of software bug or defect.
+- Heartbleed (×1): not an answer: A specific OpenSSL vulnerability (CVE-2014-0160), not a general kind of software bug.
+- Hickam AFB (×1): not an answer: A military air force base, not a type of software bug.
+- History NIST Digital Archives (×1): not an answer: A NIST archival collection, not a type of software bug.
+- Hitomi (×1): not an answer: Not a named kind of software bug or defect.
+- House of Lords (×1): not an answer: A UK legislative chamber, not a type of software bug.
+- ITL AI Engagement (×1): not an answer: A NIST program/initiative, not a type of software bug.
+- ITL AI Program (×1): not an answer: A NIST program, not a type of software bug.
+- Image Gallery (×1): not an answer: A user interface feature, not a type of software bug.
+- Information Quality Standards (×1): not an answer: A set of standards, not a type of software bug.
+- Information Technology Laboratory (×1): not an answer: A NIST research laboratory, not a type of software bug.
+- Information technology (×1): not an answer: A broad field, not a type of software bug.
+- Infrastructure (×1): not an answer: A general systems term, not a type of software bug.
+- Instagram (×1): not an answer: A social media platform, not a type of software bug.
+- International Date Line (×1): not an answer: A geographic boundary, not a type of software bug.
+- IntrO TO SAMATE (×1): not an answer: An introductory NIST SAMATE page, not a type of software bug.
+- Iraqi Al-Husayn missile (×1): not an answer: A ballistic missile, not a type of software bug.
+- Jet Set Willy (×1): not an answer: A 1984 video game, not a type of software bug.
+- Kadena Air Base (×1): not an answer: A military air base, not a type of software bug.
+- Knight Capital Group (×1): not an answer: A financial firm involved in a famous software incident, not a type of bug.
+- Laboratories (×1): not an answer: A general term for research facilities, not a type of software bug.
+- Laboratory Accreditation (×1): not an answer: A certification process, not a type of software bug.
+- Leadership (×1): not an answer: An organizational concept, not a type of software bug.
+- License & Patents (×1): not an answer: Legal and intellectual property terms, not a type of software bug.
+- Lime (×1): not an answer: Not a named kind of software bug or defect.
+- LinkedIn (×1): not an answer: A professional social networking platform, not a type of software bug.
+- Lockheed YF-22 (×1): not an answer: A prototype fighter aircraft, not a type of software bug.
+- London Ambulance Service § Innovation (×1): not an answer: A Wikipedia section heading, not a type of software bug.
+- Mailing List (×1): not an answer: A communication mechanism, not a type of software bug.
+- Major Programs (×1): not an answer: An organizational heading, not a type of software bug.
+- Major Programs CHIPS for America Initiative (×1): not an answer: A government semiconductor initiative, not a type of software bug.
+- Manual of Style for standalone lists (×1): not an answer: A Wikipedia style guideline, not a type of software bug.
+- Manufacturing (×1): not an answer: An industrial sector, not a type of software bug.
+- Manufacturing Extension Partnership (×1): not an answer: A NIST program, not a type of software bug.
+- Manufacturing USA (×1): not an answer: A network of manufacturing institutes, not a type of software bug.
+- Mars Climate Orbiter (×1): not an answer: A spacecraft lost due to a unit-conversion error, not a type of bug.
+- Mars Global Surveyor (×1): not an answer: A Mars orbiter spacecraft, not a type of software bug.
+- Mars Pathfinder (×1): not an answer: A Mars lander and rover mission, not a type of software bug.
+- Mars Polar Lander (×1): not an answer: A Mars lander spacecraft, not a type of software bug.
+- Material Measurement Laboratory (×1): not an answer: A NIST research laboratory, not a type of software bug.
+- Materials (×1): not an answer: A general noun, not a type of software bug.
+- Mathematics and statistics (×1): not an answer: Academic disciplines, not a type of software bug.
+- Measurements and Standards (×1): not an answer: A general metrology topic, not a type of software bug.
+- Media Contacts (×1): not an answer: A website navigation label, not a type of software bug.
+- Medtronic (×1): not an answer: A medical device company, not a type of software bug.
+- Metrology (×1): not an answer: The science of measurement, not a type of software bug.
+- Minus World (×1): not an answer: A specific glitch level in Super Mario Bros., not a general type of software bug.
+- MissingNo (×1): not an answer: A specific glitch Pokémon in Pokémon Red and Blue, not a type of software bug.
+- Multidata Systems International (×1): not an answer: A company name, not a type of software bug.
+- NASA (×1): not an answer: A space agency, not a type of software bug.
+- NIST AI Consortium (×1): not an answer: An organization/consortium, not a type of software bug.
+- NIST Center for Neutron Research (×1): not an answer: A research facility, not a type of software bug.
+- NIST Digital Archives (×1): not an answer: A digital archive, not a type of software bug.
+- NIST In Focus (×1): not an answer: A NIST publication/feature series, not a type of software bug.
+- NIST Museum (×1): not an answer: A museum, not a type of software bug.
+- NIST Research Library (×1): not an answer: A research library, not a type of software bug.
+- NIST and the Nobel (×1): not an answer: A webpage topic about Nobel laureates, not a type of software bug.
+- Nanotechnology (×1): not an answer: A field of science and engineering, not a type of software bug.
+- National Vulnerability Database (×1): not an answer: A database of security vulnerabilities, not a type of software bug.
+- Neutron research (×1): not an answer: A scientific research area, not a type of software bug.
+- News (×1): not an answer: A general term, not a type of software bug.
+- News & Events News (×1): not an answer: A website navigation label, not a type of software bug.
+- Nintendo DS (×1): not an answer: A handheld game console, not a type of software bug.
+- No Fear Act Policy (×1): not an answer: A U.S. federal employment policy notice, not a type of software bug.
+- Northeast blackout of 2003 (×1): not an answer: A specific historical power outage event, not a type of software bug.
+- Office of Advanced Manufacturing (×1): not an answer: A government office, not a type of software bug.
+- Office of Weights and Measures (×1): not an answer: A government office, not a type of software bug.
+- OpenSSL (×1): not an answer: A cryptography software library, not a type of software bug.
+- Organization Structure (×1): not an answer: An organizational chart or webpage section, not a type of software bug.
+- Our Other Offices (×1): not an answer: A website navigation heading, not a type of software bug.
+- Pac-Man (×1): not an answer: An arcade video game, not a named type of software bug.
+- Performance excellence (×1): not an answer: A general management or quality concept, not a type of software bug.
+- Phobos 1 (×1): not an answer: A Soviet space probe, not a type of software bug.
+- Phobos program (×1): not an answer: A Soviet space exploration program, not a type of software bug.
+- Physical Measurement Laboratory (×1): not an answer: A NIST research laboratory, not a type of software bug.
+- Physical Reference Data (×1): not an answer: A scientific reference dataset or webpage section, not a type of software bug.
+- Physics (×1): not an answer: A branch of natural science, not a type of software bug.
+- PlayStation 2 (×1): not an answer: A video game console, not a type of software bug.
+- PlayStation Underground (×1): not an answer: A video game magazine and loyalty program, not a type of software bug.
+- Pokémon (×1): not an answer: A media and video game franchise, not a type of software bug.
+- Pokémon Red and Blue (×1): not an answer: Video games, not a named type of software bug.
+- Privacy Program (×1): not an answer: An organizational compliance program, not a type of software bug.
+- Public safety (×1): not an answer: A general civic and government domain, not a type of software bug.
+- Publications (×1): not an answer: A general term or webpage section, not a type of software bug.
+- Quality System (×1): not an answer: A quality management framework, not a type of software bug.
+- Quantum information science (×1): not an answer: A scientific field, not a type of software bug.
+- RSS Feed (×1): not an answer: A web syndication format, not a type of software bug.
+- Research Projects (×1): not an answer: A general term or webpage section, not a type of software bug.
+- Research Test Beds (×1): not an answer: Experimental testing environments, not a type of software bug.
+- Resilience (×1): not an answer: A system property or general concept, not a type of software bug.
+- Resources (×1): not an answer: A general term or webpage section, not a type of software bug.
+- Rokot (×1): not an answer: A Russian space launch vehicle, not a type of software bug.
+- RuneScape (×1): not an answer: An online role-playing video game, not a type of software bug.
+- Russian Space Research Institute (×1): not an answer: It is a space research organization, not a type of software bug.
+- S/MIME (×1): not an answer: It is a standard for email encryption and signing, not a type of software bug.
+- SAMATE Home (×1): not an answer: It is the homepage of a NIST software assurance project, not a type of software bug.
+- SARD (×1): not an answer: It is the Software Assurance Reference Dataset, not a type of software bug.
+- SATE (×1): not an answer: It is the Static Analysis Tool Exposition, not a type of software bug.
+- SI Research (×1): not an answer: It refers to a research program or page, not a type of software bug.
+- SI Standards and Guidelines Group (×1): not an answer: It is an organizational group, not a type of software bug.
+- SSH (×1): not an answer: It is a cryptographic network protocol, not a type of software bug.
+- SSL (×1): not an answer: It is a cryptographic network protocol, not a type of software bug.
+- Schiaparelli Mars lander (×1): not an answer: It is a spacecraft involved in a software-related crash, not a type of software bug.
+- Science.gov (×1): not an answer: It is a government science web portal, not a type of software bug.
+- Scientific Integrity (×1): not an answer: It is a research policy principle, not a type of software bug.
+- Site Privacy (×1): not an answer: It is a website privacy policy link, not a type of software bug.
+- Skip to main content (×1): not an answer: It is a web accessibility navigation link, not a type of software bug.
+- Smart ship USS Yorktown (×1): not an answer: It is a naval ship involved in a famous software incident, not a type of software bug.
+- Software (×1): not an answer: It is the general term for computer programs, not a type of software bug.
+- Software research (×1): not an answer: It is a field of study, not a type of software bug.
+- Software testing (×1): not an answer: It is the practice of finding defects, not a type of software bug.
+- Sony BMG (×1): not an answer: It is a music company, not a type of software bug.
+- Sony BMG copy protection rootkit scandal (×1): not an answer: It is a historical incident involving DRM software, not a type of software bug.
+- Spirit (×1): not an answer: It is a Mars rover, not a type of software bug.
+- SpringBoard (×1): not an answer: It is the iOS home screen application, not a type of software bug.
+- Standard Reference Data (×1): not an answer: It is a NIST reference data program, not a type of software bug.
+- Standard Reference Instruments (×1): not an answer: It refers to calibrated measurement instruments, not a type of software bug.
+- Standard Reference Materials (×1): not an answer: It refers to physical reference standards, not a type of software bug.
+- Standards (×1): not an answer: A general term for technical specifications, not a type of software bug.
+- Standards.gov (×1): not an answer: A U.S. government website, not a type of software bug.
+- Steam (×1): not an answer: A digital video game distribution platform, not a type of software bug.
+- Storefront (×1): not an answer: A retail or e-commerce term, not a type of software bug.
+- Student programs (×1): not an answer: Educational initiatives, not a type of software bug.
+- Super Mario Bros (×1): not an answer: A video game, not a type of software bug.
+- Super intelligence (×1): not an answer: An AI concept, not a type of software bug.
+- TLS (×1): not an answer: A cryptographic network protocol, not a type of software bug.
+- Technical Contributions to AI Governance (×1): not an answer: A policy or research topic, not a type of software bug.
+- Technology Partnerships Office (×1): not an answer: An organizational office, not a type of software bug.
+- The DAO (×1): not an answer: A specific smart contract and historical exploit incident, not a named type of bug.
+- Therac-25 (×1): not an answer: A specific radiation therapy machine involved in a famous incident, not a type of bug.
+- Time Services (×1): not an answer: A service or organization, not a type of software bug.
+- Time formatting and storage bugs (×1): not an answer: A broad descriptive category rather than a specific named type of bug.
+- Tool Survey (×1): not an answer: A survey or report, not a type of software bug.
+- Tools & Instruments (×1): not an answer: A general category of equipment, not a type of software bug.
+- Tor (×1): not an answer: An anonymity network and software project, not a type of software bug.
+- Toyota's electronic throttle control system (×1): not an answer: A specific automotive system, not a named type of software bug.
+- Transportation (×1): not an answer: An industry sector, not a type of software bug.
+- Trinity patch (×1): not an answer: A software patch or update, not a type of software bug.
+- USA.gov (×1): not an answer: A U.S. government web portal, not a type of software bug.
+- Unicode (×1): not an answer: A character encoding standard, not a type of software bug.
+- Unix (×1): not an answer: An operating system family, not a type of software bug.
+- User Facilities (×1): not an answer: Research facilities, not a type of software bug.
+- User Facilities NIST Center for Neutron Research (×1): not an answer: A specific research facility, not a type of software bug.
+- Valgrind (×1): not an answer: Valgrind is a memory debugging and profiling tool, not a type of software bug.
+- Valve (×1): not an answer: Valve is a software and gaming company, not a type of software bug.
+- Van Zant (×1): not an answer: Van Zant is a surname and band name, not a type of software bug.
+- Vancouver Stock Exchange (×1): not an answer: This is a stock exchange famous for a rounding-error incident, not a type of bug itself.
+- Video Gallery (×1): not an answer: This is a generic webpage section, not a type of software bug.
+- Viewtiful Joe 2 (×1): not an answer: This is a video game, not a type of software bug.
+- Visit (×1): not an answer: This is a generic verb or link label, not a type of software bug.
+- Vote.gov (×1): not an answer: This is a government website, not a type of software bug.
+- Vulnerability Disclosure (×1): not an answer: Vulnerability disclosure is a security process, not a type of software bug.
+- Webmaster (×1): not an answer: Webmaster is a job title, not a type of software bug.
+- What We Do All Topics (×1): not an answer: This is website navigation text, not a type of software bug.
+- Work with NIST (×1): not an answer: This is a website link or phrase, not a type of software bug.
+- World of Warcraft (×1): not an answer: World of Warcraft is a video game, not a type of software bug.
+- X.com (×1): not an answer: X.com is a website domain, not a type of software bug.
+- Xbox 360 (×1): not an answer: Xbox 360 is a video game console, not a type of software bug.
+- YouTube (×1): not an answer: YouTube is a video-sharing platform, not a type of software bug.
+- ZX Spectrum (×1): not an answer: The ZX Spectrum is a home computer, not a type of software bug.
+- Zenit-3SL (×1): not an answer: Zenit-3SL is a space launch vehicle, not a type of software bug.
+- a bug (×1): not an answer: This is just the generic term from the prompt, not a named type of bug.
+- boot.ini (×1): not an answer: boot.ini is a Windows configuration file, not a type of software bug.
+- boss (×1): not an answer: This is a generic word, not a named type of software bug.
+- characters (×1): not an answer: This is a generic word, not a named type of software bug.
+- corrupted (×1): not an answer: This is an adjective describing a state, not a named type of software bug.
+- crash (×1): not an answer: A crash is a failure symptom rather than a named type of software bug.
+- crashed into the Mull of Kintyre (×1): not an answer: This refers to a specific aviation accident, not a named type of software bug.
+- debuff (×1): not an answer: A video game status effect, not a type of software bug.
+- flight management computer (×1): not an answer: An avionics system, not a type of software bug.
+- freeze (×1): **to the Inbox** as Freeze (npe): A common software bug where a program stops responding to input.
+- iPhone (×1): not an answer: A smartphone, not a type of software bug.
+- integer (×1): not an answer: A data type, not a type of software bug.
+- kill and loot other characters (×1): not an answer: A video game mechanic, not a type of software bug.
+- lag (×1): not an answer: Network or system latency, not a named type of software bug.
+- level (×1): not an answer: A game stage or measurement, not a type of software bug.
+- lives (×1): not an answer: A video game mechanic, not a type of software bug.
+- longitude (×1): not an answer: A geographic coordinate, not a type of software bug.
+- pilot-induced oscillation (×1): not an answer: An aviation control phenomenon, not a type of software bug.
+- player-versus-player (×1): not an answer: A multiplayer game mode, not a type of software bug.
+- precise inclusion criteria (×1): not an answer: A specification or research phrase, not a type of software bug.
+- raid (×1): not an answer: A storage architecture or gaming activity, not a type of software bug.
+- resets (×1): not an answer: A generic system action, not a named type of software bug.
+- rootkit (×1): not an answer: A type of malware, not a type of software bug.
+- shellscript (×1): not an answer: A type of executable script, not a type of software bug.
+- signed (×1): not an answer: A numeric type property, not a type of software bug.
+- software error of a MIM-104 Patriot (×1): not an answer: A specific historical incident rather than a named type of software bug.
+- sudden unintended acceleration (×1): not an answer: An automotive safety issue, not a named type of software bug.
+- symlink (×1): not an answer: A filesystem symbolic link, not a type of software bug.
+- tankers (×1): not an answer: A type of vehicle or vessel, not a type of software bug.
+- the Earth's rotation relative to the fixed stars (×1): not an answer: An astronomical concept, not a type of software bug.
+- truncated (×1): not an answer: A generic adjective rather than a named type of software bug.

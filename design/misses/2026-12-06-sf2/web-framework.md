@@ -1,0 +1,257 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## web-framework · Name a web framework
+- ACL · ×1
+- AGPL · ×1
+- AIDA/Web · ×1
+- APC · ×1
+- ASP.NET Dynamic Data · ×1
+- ASP.NETs · ×1
+- About · ×1
+- Action Pack · ×1
+- ActionScript · ×1
+- Actions · ×1
+- ActiveRecord · ×1
+- Adobe ColdFusion · ×1
+- Ajax · ×1
+- Algebraic data types · ×1
+- Analog · ×1
+- Anonymous functions · ×1
+- Apache · ×1
+- Apache 2.0 · ×1
+- Apache Click · ×1
+- Apache License · ×1
+- Apache OFBiz · ×1
+- Apache Shale · ×1
+- Apache Shiro · ×1
+- Apache Sling · ×1
+- AppFuse · ×1
+- Application Express · ×1
+- Arrays · ×1
+- Assignment · ×1
+- Associative arrays · ×1
+- BASIC · ×1
+- BSD · ×1
+- BSD Licence · ×1
+- BSD-3 · ×1
+- Basic instructions · ×1
+- Basic syntax · ×1
+- Bean Validation · ×1
+- Blog · ×1
+- BlueBream · ×1
+- Boost Software License · ×1
+- Bootstrap · ×1
+- C# · ×1
+- C++ · ×1
+- CAPTCHA · ×1
+- CDDL · ×1
+- CFML · ×1
+- CPL · ×1
+- CSRF · ×1
+- CSS framework · ×1
+- Catalyst · ×1
+- Cayenne · ×1
+- Cheetah · ×1
+- Code · ×1
+- Codeception · ×1
+- ColdBox Platform · ×1
+- Comments · ×1
+- Conditional expressions · ×1
+- Connect · ×1
+- Contact · ×1
+- Continuous Integration · ×1
+- CubicWeb · ×1
+- DAO · ×1
+- DB migration · ×1
+- DBIx::Class · ×1
+- Dancer · ×1
+- Data Mapper Pattern · ×1
+- Data access objects · ×1
+- Dependent types · ×1
+- Derby · ×1
+- Do-while · ×1
+- Docs · ×1
+- Doctrine · ×1
+- Drogon · ×1
+- Drools · ×1
+- Dynamic web page · ×1
+- EOF · ×1
+- Eclipse · ×1
+- Eclipse Mojarra · ×1
+- Eclipse RAP · ×1
+- Ehcache · ×1
+- Elixir · ×1
+- Eloquent · ×1
+- Enumerated types · ×1
+- Evaluation strategy · ×1
+- Exception handling · ×1
+- ExtJS · ×1
+- Facelets · ×1
+- Fat-Free · ×1
+- Fat-Free Framework · ×1
+- Filter · ×1
+- Flex · ×1
+- Flux · ×1
+- Fold · ×1
+- For loops · ×1
+- Foreach loops · ×1
+- FuelPHP · ×1
+- GPL · ×1
+- Geddy · ×1
+- Gemstone/S · ×1
+- General comparison · ×1
+- Generators · ×1
+- Genshi · ×1
+- Google App Engine · ×1
+- Grok · ×1
+- Groovy · ×1
+- Gunicorn · ×1
+- Gyroscope · ×1
+- Haskell · ×1
+- Hibernate · ×1
+- Higher-order functions · ×1
+- Issues · ×1
+- JAAS · ×1
+- JBoss Cache · ×1
+- JBoss Seam · ×1
+- JPA · ×1
+- JSON · ×1
+- JSP · ×1
+- JUnit · ×1
+- JWt · ×1
+- Jamroom · ×1
+- Jamstack · ×1
+- Java · ×1
+- JavaScript · ×1
+- JavaServer Faces · ×1
+- Jinja2 · ×1
+- Jira · ×1
+- Kraken · ×1
+- LCHH · ×1
+- LGPL · ×1
+- LGPL3 · ×1
+- Laminas · ×1
+- Language · ×1
+- Li3 · ×1
+- License · ×1
+- Lift · ×1
+- List comprehension · ×1
+- List of CLI languages · ×1
+- MIT · ×1
+- MIT License · ×1
+- MPL · ×1
+- MVC · ×1
+- MVC push-pull · ×1
+- Map · ×1
+- Memcache · ×1
+- Memcached · ×1
+- Modulo operators · ×1
+- MongoDB · ×1
+- MonoRail · ×1
+- Morfik · ×1
+- Move semantics · ×1
+- Name · ×1
+- Netty · ×1
+- Nevow · ×1
+- ORM · ×1
+- Opa · ×1
+- OpenACS · ×1
+- OpenID · ×1
+- OpenLaszlo · ×1
+- Operators · ×1
+- Oracle ADF · ×1
+- Oracle APEX · ×1
+- PHP · ×1
+- PHPStan · ×1
+- PHPUnit · ×1
+- PL/SQL · ×1
+- PRADO · ×1
+- Padrino · ×1
+- Pascal · ×1
+- PayPal · ×1
+- Perl · ×1
+- Phalcon · ×1
+- Play · ×1
+- Plone · ×1
+- Poco · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Project · ×1
+- Proprietary · ×1
+- Prototype · ×1
+- Pylons · ×1
+- Python · ×1
+- Quixote · ×1
+- RAD · ×1
+- RBAC · ×1
+- REST · ×1
+- Rack · ×1
+- RapidSMS · ×1
+- Readme · ×1
+- Redis · ×1
+- Regular expression · ×1
+- Relational Algebra · ×1
+- Reload · ×1
+- Repoze · ×1
+- Restify · ×1
+- Rocket · ×1
+- Ruby · ×1
+- Rust · ×1
+- SQLObject · ×1
+- Scaffolding · ×1
+- Scala · ×1
+- ScalaTest · ×1
+- Scalatra · ×1
+- Scope · ×1
+- Selenium · ×1
+- Shiny · ×1
+- Smalltalk · ×1
+- Snap · ×1
+- Spring Security · ×1
+- Static site generator · ×1
+- Status · ×1
+- String functions · ×1
+- String operations · ×1
+- Stripes · ×1
+- TYPO3 · ×1
+- Tags · ×1
+- Tcl · ×1
+- Terms · ×1
+- Test Anything Protocol · ×1
+- TestNG · ×1
+- Thymeleaf · ×1
+- Tokio · ×1
+- ToscaWidgets · ×1
+- Travis · ×1
+- Twig · ×1
+- Type systems · ×1
+- Unit Tests · ×1
+- Unit tests · ×1
+- VO · ×1
+- Vaadin · ×1
+- Velocity · ×1
+- Wavemaker · ×1
+- Web.py · ×1
+- WebObjects · ×1
+- While loops · ×1
+- WinCache · ×1
+- Wt · ×1
+- XCache · ×1
+- XML · ×1
+- Xdebug · ×1
+- YAML · ×1
+- YUI · ×1
+- Yii · ×1
+- ZK · ×1
+- ZPL · ×1
+- Zend Platform · ×1
+- Zope · ×1
+- backend · ×1
+- eAccelerator · ×1
+- i18n & L10n? · ×1
+- jQuery · ×1
+- jQuery UI · ×1
+- jsUnit · ×1
+- nose · ×1
+- pytest · ×1
+- relate · ×1

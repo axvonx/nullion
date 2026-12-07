@@ -222,3 +222,14 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:01 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): BlackBerry 950, Vulcan FlipStart, Ruputer, Toshiba Dynapocket, Asus P535, Ericsson R380, Toshiba e740, Handspring Visor Edge, Sony Clié PEG-NR70, Mitac Mio 168, AlphaSmart Dana, Sharp Zaurus SL-C3000, GRiDPad, HP 100LX, HP Jornada 568, Zebra MC series, Honeywell Dolphin, Motorola MC9000, Symbol PDT, Intermec CK series, Symbol PPT 2800, Symbol SPT 1500, Datalogic Falcon, Trimble Juno, Juniper Allegro, Psion Teklogix Ikon.
+- Folded into an existing answer as an alias (1): Apple Newton MessagePad 2100 -> Apple Newton.
+- Rejected to design/inbox-rejected/pda.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

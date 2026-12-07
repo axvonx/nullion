@@ -1,0 +1,215 @@
+# Missed-guess triage: error-code.md (2026-12-06)
+
+## error-code · Name an error-detecting or error-correcting code
+
+- ARQ (×1): **to the Inbox** as Automatic repeat request (leak): A named error-control scheme that detects corrupted frames and retransmits them.
+- Algebraic geometry code (×1): **to the Inbox** as Algebraic geometry code (heisenbug): A named family of error-correcting codes built from algebraic curves.
+- AquaHash [ 18 ] (×1): not an answer: Not a recognised error-detecting code; the bracketed citation marker suggests a stray reference.
+- Automated quality control of meteorological observations (×1): not an answer: A description of a data-validation process, not a named code or check scheme.
+- Automatic repeat request (×1): already added to the Inbox earlier in this run: A named error-control scheme that detects corrupted frames and retransmits them.
+- BCJR algorithm (×1): not an answer: A soft-decision decoding algorithm, not a code or check scheme.
+- BLAKE2 (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- BLAKE2X (×1): not an answer: A cryptographic extendable-output hash, not an error-detecting code.
+- BLAKE3 (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- Belief propagation (×1): not an answer: A message-passing decoding technique, not a named code or check scheme.
+- Berlekamp–Massey algorithm (×1): not an answer: A decoding algorithm for BCH and Reed–Solomon codes, not a code itself.
+- Berlekamp–Welch algorithm (×1): not an answer: A decoding algorithm for Reed–Solomon codes, not a code itself.
+- Bernstein (×1): not an answer: A surname or unrelated term; not a code or check scheme.
+- Binary Goppa code (×1): **to the Inbox** as Binary Goppa code (heisenbug): A named class of error-correcting codes used in the McEliece cryptosystem.
+- Binary Reed–Solomon encoding (×1): the model's name 'Reed–Solomon code' is already in the bank: Refers to Reed–Solomon error-correcting codes, usually realised over binary symbols.
+- Bipolar violation (×1): not an answer: A graph-theory term from planarity testing, unrelated to error detection.
+- Burst error-correcting code (×1): not an answer: A generic descriptive category of codes rather than a named code or scheme.
+- CRHF (×1): not an answer: Collision-resistant hash function, a cryptographic primitive rather than an error-detecting code.
+- Capacity-achieving codes (×1): not an answer: A generic descriptive class of codes, not a named code or scheme.
+- Capacity-approaching codes (×1): not an answer: A generic descriptive class of codes, not a named code or scheme.
+- Casting out nines (×1): **to the Inbox** as Casting out nines (leak): A named mod-9 digit-sum check used to detect arithmetic errors.
+- Certifying algorithm (×1): not an answer: A design concept for verifiable results, not a named error-detecting code or scheme.
+- Check digit (×1): **to the Inbox** as Check digit (npe): A named check scheme where an extra digit is appended to detect errors.
+- Checksum (×1): **to the Inbox** as Checksum (off-by-one): A named check scheme that detects errors by comparing computed sums.
+- Checksum algorithms (×1): the model's name 'Checksum' is **in the Inbox only: still rejected in play**: Refers to the family of checksum schemes used to detect errors in data.
+- Chien search (×1): not an answer: A root-finding step in BCH and Reed-Solomon decoding, not a code itself.
+- Chien's search (×1): not an answer: A root-finding step in BCH and Reed-Solomon decoding, not a code itself.
+- Chipkill (×1): **to the Inbox** as Chipkill (leak): IBM's ECC memory scheme that corrects errors from a full DRAM chip failure.
+- CityHash [ 4 ] (×1): not an answer: A general-purpose hash function, not an error-detecting code.
+- Coding gain (×1): not an answer: A performance measure of a code, not a named code.
+- Coding theory (×1): not an answer: The field of study, not a specific code or check scheme.
+- Concatenated error correction code (×1): not an answer: A generic construction class rather than a specific named code.
+- Confidential incident reporting (×1): not an answer: A safety reporting process, not a data code.
+- Coset leader (×1): not an answer: A decoding concept within linear codes, not a code.
+- Cosine error (×1): not an answer: Not a recognised error-correcting or detecting code.
+- Crew resource management (×1): not an answer: An aviation safety training framework, not a data code.
+- Cross R-S code (×1): not an answer: Not a standard name; the actual scheme is CIRC, so unsure.
+- Cryptographic hash function (×1): not an answer: A category of functions, not a named error-detecting code.
+- Cyclic redundancy checks (×1): the model's name 'Cyclic redundancy check' is already in the bank: CRC is a widely used polynomial-based checksum for detecting data errors.
+- Data Integrity Field (×1): **to the Inbox** as Data Integrity Field (race): T10 DIF is a storage protection scheme with CRC guard tags that detect corruption.
+- Data scrubbing (×1): not an answer: A maintenance process that uses codes, not a code itself.
+- Detection error tradeoff (×1): not an answer: A biometric evaluation curve, not an error code.
+- Drop-out compensator (×1): not an answer: An audio or tape circuit, not a data code.
+- Dual code (×1): not an answer: A concept derived from a linear code, not a named code instance.
+- Dual modular redundancy (×1): not an answer: A hardware fault-tolerance technique, not a data error-coding scheme.
+- ECOH (×1): not an answer: A cryptographic hash function candidate, not an error-detecting code.
+- EXIT chart (×1): not an answer: An analysis tool for iterative decoding, not a code.
+- Echo (×1): not an answer: Not a recognised code or check scheme.
+- Enumerator polynomial (×1): not an answer: A weight-distribution concept for codes, not a named code.
+- Error concealment (×1): not an answer: A media playback technique, not a code or check scheme.
+- Error correction code (×1): not an answer: A generic category, not a named code or scheme.
+- Error correction mode (×1): not an answer: Generic phrase; the named fax mechanism (ECM) is a protocol mode, not a code.
+- Error correction model (×1): not an answer: No such named code or scheme.
+- Error detection and correction (×1): not an answer: Generic description of the field, not a named instance.
+- Error floor (×1): not an answer: A decoding performance phenomenon, not a code.
+- Error management theory (×1): not an answer: A psychology theory, unrelated to data error handling.
+- Error-correcting code (×1): not an answer: Generic term, not a named code.
+- Error-correcting codes with feedback (×1): not an answer: A general class of schemes, not a specific named code.
+- FSB (×1): not an answer: A hash function family, not an error-detecting or correcting code.
+- Falkhash [ 16 ] (×1): not an answer: Not a recognised error-detecting or correcting scheme; appears to be a hash-function citation.
+- FarmHash [ 5 ] (×1): not an answer: A non-cryptographic hash function, not an error-detecting code.
+- Fast-Hash [ 3 ] (×1): not an answer: A hash function, not an error-detecting or correcting code.
+- File verification (×1): not an answer: Generic activity, not a named scheme.
+- Forney algorithm (×1): not an answer: A decoding method for Reed-Solomon codes, not a code or check scheme itself.
+- Forward error correction (×1): not an answer: Generic strategy name, not a specific named code.
+- Forward–backward algorithm (×1): not an answer: A hidden Markov model inference algorithm, unrelated to error coding.
+- GOST (×1): not an answer: A standards family (cipher/hash), not an error-detecting code.
+- Generalized minimum-distance decoding (×1): not an answer: A decoding algorithm for concatenated codes, not a code.
+- Gilbert–Varshamov bound (×1): not an answer: A theoretical bound on code parameters, not a code.
+- Go-Back-N ARQ (×1): **to the Inbox** as Go-Back-N ARQ (leak): A named error-control protocol that detects errors and retransmits data.
+- Group coded recording (×1): not an answer: A run-length line-coding scheme for magnetic storage, not an error-detecting code.
+- GxHash [ 10 ] (×1): not an answer: A hash function, not an error-detecting or correcting code.
+- HAS-160 (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- HAS-V (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- HAVAL (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- HMAC (×1): not an answer: A keyed message authentication code for tamper detection, not a code for detecting or correcting data errors.
+- Hamming bound (×1): not an answer: A limit on code size, not a code itself.
+- Hamming distance (×1): not an answer: A metric between strings, not a code.
+- Hamming weight (×1): not an answer: A count of nonzero symbols, not a code.
+- Hash calendar (×1): not an answer: Not a recognised error-detecting or correcting code.
+- Hash collision (×1): not an answer: An event in hashing, not a code.
+- Hash function (×1): not an answer: A generic category, not a named error-detecting code.
+- Hash functions (×1): not an answer: A generic category, not a named error-detecting code.
+- Hash list (×1): not an answer: A generic data structure, not an error-detecting code.
+- Hash tree (×1): not an answer: A Merkle tree data structure, not an error-detecting code.
+- Header check sequence (×1): **to the Inbox** as Header Check Sequence (race): A CRC-based check sequence protecting protocol headers, as in HDLC and ATM, that detects errors.
+- HighwayHash [ 22 ] (×1): not an answer: A hash function for fast hashing, not an error-detecting code.
+- Homomorphic signatures for network coding (×1): not an answer: An authentication scheme for network coding, not an error-correcting code.
+- Hybrid automatic repeat request (×1): **to the Inbox** as Hybrid automatic repeat request (leak): HARQ combines forward error correction with retransmission to correct errors, so it is a named error-control scheme.
+- ISBN (×1): **to the Inbox** as ISBN (leak): The ISBN check digit is a named check scheme that detects errors in book identifiers.
+- ISMN (×1): **to the Inbox** as ISMN (race): The ISMN check digit is a named check scheme that detects errors in music identifiers.
+- Induction puzzles (×1): not an answer: Logic puzzles, not a code.
+- Integrity check value (×1): not an answer: A generic term for a checksum field, not a named scheme.
+- Interleaving (×1): not an answer: A technique for spreading burst errors, not a code.
+- Intrinhash [ 17 ] (×1): not an answer: Not a recognised error-detecting code.
+- Introduction to the Theory of Error-Correcting Codes (×1): not an answer: A textbook, not a code.
+- Iterative Viterbi decoding (×1): not an answer: A decoding technique, not a code.
+- JH (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- Jenkins hash function (×1): not an answer: A non-cryptographic hash function, not an error-detecting code.
+- K-independent hashing (×1): not an answer: A hashing technique, not an error-detecting code.
+- KMAC (×1): not an answer: A Keccak-based message authentication code, not an error-detecting or correcting scheme.
+- LSH (×1): not an answer: Locality-sensitive hashing or a hash function, not an error-detecting code.
+- Latin square (×1): not an answer: A combinatorial arrangement, not a named error-detecting or correcting code.
+- Linear code (×1): **to the Inbox** as Linear code (npe): A general class of error-correcting block codes, such as Hamming codes.
+- Link adaptation (×1): not an answer: A radio technique for adjusting modulation and coding, not a named code.
+- List decoding (×1): not an answer: A decoding method for error-correcting codes, not a code or check scheme itself.
+- M of n codes (×1): the model's name 'M-of-n code' is already in the bank: A constant-weight error-detecting code, used especially for detecting unidirectional errors.
+- MD2 (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- MD4 (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- MD5 (×1): not an answer: A cryptographic hash function, not an error-detecting code scheme.
+- MD6 (×1): not an answer: A cryptographic hash function, not an error-detecting code.
+- MDC-2 (×1): not an answer: A hash-based modification detection construction, not an error-detecting code, so unsure.
+- Majority logic decoding (×1): not an answer: A decoding algorithm rather than a named code or check scheme.
+- Maximum likelihood sequence estimation (×1): not an answer: A signal equalization technique, not an error-detecting code.
+- McWilliams identity (×1): not an answer: A theorem relating weight enumerators of linear codes, not a code itself.
+- Md5sum (×1): not an answer: A utility that computes MD5 hashes, not a named error-detecting scheme.
+- MeiHash [ 19 ] (×1): not an answer: A hash function, not an error-detecting or correcting code.
+- Memory ProteXion (×1): **to the Inbox** as Memory ProteXion (heisenbug): IBM's named memory error-correction technology used in xSeries servers.
+- Merkle tree (×1): not an answer: A hash tree for verifying data integrity, not an error-detecting code.
+- Merkle–Damgård construction (×1): not an answer: A hash function construction, not an error-detecting code.
+- Message authentication (×1): not an answer: A general security goal, not a named error-detecting code.
+- Message authentication code (×1): not an answer: Detects tampering with keyed authentication, not random data errors, so not a named error code.
+- Message authentication codes (×1): not an answer: A category of keyed authentication primitives, not an error-detecting code.
+- MetroHash [ 6 ] (×1): not an answer: A non-cryptographic hash function, not an error-detecting code.
+- MurmurHash (×1): not an answer: A non-cryptographic hash function, not an error-detecting code.
+- N-Hash (×1): not an answer: A cryptographic hash function, not an error-detecting or error-correcting code.
+- NLFSR (×1): not an answer: A nonlinear feedback shift register used in stream ciphers, not for error detection.
+- Negative-acknowledge character (×1): not an answer: A control character signalling a receive error, not a named check scheme.
+- Null Island (×1): not an answer: A geographic joke about the point at 0°N 0°E, not a computing term.
+- OSDB hash [ 14 ] (×1): not an answer: A file-identification hash used for subtitle matching, not for detecting data errors.
+- One-key MAC (×1): not an answer: A message authentication code for integrity against forgery, not an error-detecting code.
+- One-way compression function (×1): not an answer: A generic cryptographic building block, not a named error-detecting scheme.
+- PJW hash / ELF hash (×1): not an answer: A hash-table string hash function, not an error-detecting code.
+- PMAC (×1): not an answer: A parallelizable message authentication code, not for detecting transmission errors.
+- PRF (×1): not an answer: A pseudorandom function, a cryptographic primitive rather than an error-detecting code.
+- Pearson hashing (×1): not an answer: A table-driven hash function, not an error-detecting or error-correcting code.
+- Perceptual hashing (×1): not an answer: Similarity hashing for media content, not for detecting data errors.
+- Perfect code (×1): **to the Inbox** as Perfect code (race): A class of error-correcting codes, such as Hamming and Golay codes, that meet the sphere-packing bound exactly.
+- Poly1305-AES (×1): not an answer: A message authentication code, not an error-detecting code.
+- Pseudo bit error ratio (×1): not an answer: A test-measurement metric for bit errors, not a code or check scheme.
+- Quantum fingerprinting (×1): not an answer: A quantum communication protocol for comparing data, not an error-detecting code.
+- Quasigroup (×1): not an answer: An algebraic structure, not a named error-detecting or error-correcting scheme.
+- RIPEMD (×1): not an answer: A cryptographic hash function family, not an error-detecting code.
+- Rabin fingerprint (×1): not an answer: A rolling hash for fingerprinting and deduplication, not for error detection.
+- RadioGatún (×1): not an answer: A cryptographic hash and stream function, not an error-detecting code.
+- Random oracle (×1): not an answer: A theoretical model in cryptographic proofs, not an error-detecting code.
+- Redundancy check (×1): not an answer: A generic category rather than a specific named scheme; named schemes such as CRC qualify instead.
+- Redundant array of independent memory (×1): **to the Inbox** as RAIM (heisenbug): IBM's memory-protection scheme that corrects memory errors across independent memory modules.
+- Reliable Data Transfer (×1): not an answer: A general protocol design goal, not a named error-detecting code.
+- Remote error indication (×1): not an answer: A far-end error-reporting bit in SDH/SONET, not a check scheme that detects errors itself.
+- Residual bit error rate (×1): not an answer: This is a performance metric, not a named code or check scheme.
+- SFV (×1): **to the Inbox** as SFV (Simple File Verification) (race): SFV is a file-verification format that uses CRC32 checksums to detect corrupted data.
+- SHA-1 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- SHA-2 (×1): not an answer: It is a cryptographic hash function family, not an error-detecting or error-correcting code.
+- SHA-224 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- SHA-256 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- SHA-3 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- SHA-384 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- SHA-512 (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- SWIFFT (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- Sanity check (×1): not an answer: This is a generic informal idea, not a named code or check scheme.
+- Sanity testing (×1): not an answer: This is a software testing practice, not a named code or check scheme.
+- Secure Hash Algorithms (×1): not an answer: This is the family name for cryptographic hash functions, not an error-detecting or error-correcting code.
+- Selective Repeat ARQ (×1): not an answer: It is a retransmission protocol for error control, not a code or check scheme.
+- Sequential decoding (×1): not an answer: It is a decoding algorithm for convolutional codes, not a named code itself.
+- Serial concatenated convolutional codes (×1): **to the Inbox** as Serially concatenated convolutional codes (heisenbug): This is a named error-correcting code construction, a turbo-style concatenation of convolutional codes.
+- Shaping codes (×1): not an answer: They are used for constellation shaping, not for detecting or correcting errors.
+- Singleton bound (×1): not an answer: It is a theoretical bound on code parameters, not a code or check scheme.
+- Slepian–Wolf coding (×1): not an answer: It is a distributed source coding scheme for compression, not an error-detecting or error-correcting code.
+- Snefru (×1): not an answer: It is a cryptographic hash function, not an error-detecting or error-correcting code.
+- Soft output Viterbi algorithm (×1): not an answer: It is a decoding algorithm, not a named code or check scheme.
+- Soft-decision decoder (×1): not an answer: This describes a class of decoder, not a named code or check scheme.
+- Soft-in soft-out decoder (×1): not an answer: This describes a class of decoder, not a named code or check scheme.
+- Spectral Hash (×1): not an answer: It is a hash function, not an error-detecting or error-correcting code.
+- SpookyHash (×1): not an answer: It is a non-cryptographic hash function, not an error-detecting or error-correcting code.
+- Stop-and-wait ARQ (×1): **to the Inbox** as Stop-and-wait ARQ (npe): A retransmission error-control protocol that detects corrupted frames and resends them.
+- Streebog (×1): not an answer: A cryptographic hash function, not an error-detecting or correcting code.
+- Summation check (×1): **to the Inbox** as Summation check (leak): An additive checksum scheme that sums data words to detect errors.
+- Syndrome decoding (×1): **to the Inbox** as Syndrome decoding (leak): A standard decoding method for linear block codes that uses error syndromes to correct errors.
+- Tanner graph (×1): not an answer: A graph representation used to describe and decode codes, not a code or check scheme itself.
+- This list may not reflect recent changes (×1): not an answer: This is a note from the answer list, not a guess.
+- Tiger (×1): not an answer: A cryptographic hash function, not an error-detecting or correcting code.
+- Time triple modular redundancy (×1): **to the Inbox** as Time triple modular redundancy (heisenbug): A time-redundancy variant of TMR that repeats computation and votes to correct transient errors.
+- Triple modular redundancy (×1): **to the Inbox** as Triple modular redundancy (npe): A fault-tolerance scheme that triplicates data or hardware and uses majority voting to correct errors.
+- UMAC (×1): not an answer: A message authentication code, not an error-detecting or correcting scheme.
+- UOWHF (×1): not an answer: A universal one-way hash function from cryptography, not an error-detecting code.
+- Unique Block Iteration (×1): not an answer: Not a recognized error-detecting or correcting code or scheme.
+- Universal Product Code (×1): not an answer: A retail barcode standard, not an error-detecting code.
+- Universal hashing (×1): not an answer: A hashing technique for data structures, not an error-detecting code.
+- VMAC (×1): not an answer: A message authentication code, not an error-detecting or correcting scheme.
+- Viterbi algorithm (×1): **to the Inbox** as Viterbi algorithm (npe): A maximum-likelihood decoding algorithm for convolutional codes that corrects errors.
+- Viterbi decoder (×1): **to the Inbox** as Viterbi decoder (leak): A hardware or software decoder implementing the Viterbi algorithm to correct convolutional code errors.
+- Water-filling algorithm (×1): not an answer: A power allocation method in information theory, not an error-detecting or correcting code.
+- Whirlpool (×1): not an answer: A cryptographic hash function, not an error-detecting or correcting code.
+- Wozencraft ensemble (×1): **to the Inbox** as Wozencraft ensemble (heisenbug): An ensemble of random convolutional codes used in coding theory analysis and sequential decoding.
+- Zemor's decoding algorithm (×1): **to the Inbox** as Zémor's decoding algorithm (heisenbug): An iterative decoding algorithm for expander-based error-correcting codes.
+- Zobrist hashing (×1): not an answer: A hashing technique used in game-state indexing, not an error-detecting code.
+- Zyablov bound (×1): not an answer: A theoretical bound on code rate and distance, not a code or check scheme.
+- checksum (×1): already added to the Inbox earlier in this run: A generic check value computed from data to detect errors in transmission or storage.
+- fletcher-4 (×1): **to the Inbox** as Fletcher-4 (race): A Fletcher checksum variant that computes position-weighted sums to detect data errors, used in ZFS.
+- fletcher-8 (×1): **to the Inbox** as Fletcher-8 (race): Fletcher checksum has an 8-bit variant with two 4-bit running sums, though Fletcher-16 and Fletcher-32 are far more common.
+- incomplete (×1): not an answer: Not a named error-detecting or error-correcting code.
+- operation (×1): not an answer: Not a named error-detecting or error-correcting code.
+- pHash [ 11 ] (×1): not an answer: pHash is a perceptual image hash, not an error-detecting code.
+- sum24 (×1): not an answer: Generic sum-based checksum with no standard named scheme.
+- sum32 (×1): not an answer: Generic sum-based checksum with no standard named scheme.
+- sum8 (×1): not an answer: Generic sum-based checksum with no standard named scheme.
+- t1ha (×1): not an answer: t1ha is a non-cryptographic hash function, not an error-detecting code.
+- xor8 (×1): not an answer: XOR checksums exist, but 'xor8' is not a recognised named scheme.
+- xorshift (×1): not an answer: Xorshift is a pseudorandom number generator, not an error-detecting code.
+- xxHash [ 8 ] (×1): not an answer: xxHash is a non-cryptographic hash function, not an error-detecting code.

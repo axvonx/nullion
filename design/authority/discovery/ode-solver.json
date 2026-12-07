@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Runge%E2%80%93Kutta_methods",
+   "why": "Wikipedia list of named Runge\u2013Kutta methods: explicit (Euler, RK4, 3/8 rule, Ralston, Heun, SSPRK3), embedded (RKF45, Bogacki\u2013Shampine, Cash\u2013Karp, Dormand\u2013Prince) and implicit (Gauss\u2013Legendre, Radau, Lobatto, DIRK)"
+  },
+  {
+   "url": "https://docs.sciml.ai/DiffEqDocs/dev/solvers/ode_solve/",
+   "why": "DifferentialEquations.jl ODE solver index: hundreds of named algorithms (Tsit5, Vern7, Rodas4, BS3, DP8, CVODE_BDF, LSODA, radau, Feagin, extrapolation methods) with categories"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Linear_multistep_method",
+   "why": "Multistep families: Adams\u2013Bashforth, Adams\u2013Moulton, BDF, Nystr\u00f6m, Milne\u2013Simpson, with orders"
+  },
+  {
+   "url": "https://math.ivanovo.ac.ru/dalgebra/Khashin/rk/sh_rk.html",
+   "why": "List of known Runge\u2013Kutta method families with names and orders"
+  },
+  {
+   "url": "https://search.r-project.org/CRAN/refmans/deSolve/html/rkMethod.html",
+   "why": "R deSolve table of named RK methods (euler, rk2, rk4, rk23bs, rk45dp7, rk45ck, rk78f, irk3r, radau etc.)"
+  },
+  {
+   "url": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/",
+   "why": "Older versioned snapshot of the same SciML ODE solver list; includes wrapped legacy solvers (ODEInterface dopri5/dop853/seulex/odex, Sundials, ODEPACK)"
+  }
+ ]
+}

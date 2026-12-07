@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.freedesktop.org/software/systemd/man/latest/systemd.directives.html",
+   "why": "Official systemd.directives(7) index for the latest release. Its 'Unit directives' section lists every unit-file setting and links it to the systemd.unit/service/exec/socket/timer/mount/resource-control/kill page that documents it."
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man7/systemd.directives.7.html",
+   "why": "man7.org copy of the systemd.directives(7) index. It has the full 'Unit directives' list with the man page for each one, plus separate sections for other directive types."
+  },
+  {
+   "url": "https://manpages.debian.org/trixie/systemd/systemd.directives.7.en.html",
+   "why": "Debian trixie copy of the systemd.directives(7) index. Use it as a mirror or cross-check of the unit directives list."
+  },
+  {
+   "url": "https://manpages.ubuntu.com/manpages/questing/man7/systemd.directives.7.html",
+   "why": "Ubuntu copy of the systemd.directives(7) index for a recent systemd. It lists all unit directives and the man pages that define them."
+  },
+  {
+   "url": "https://www.freedesktop.org/software/systemd/man/254/systemd.directives.html",
+   "why": "Official systemd.directives index pinned to systemd 254. Other versions (247\u2013253) are at the same URL with a different version number, which helps track directives added or removed over time."
+  },
+  {
+   "url": "https://github.com/systemd/systemd/blob/main/src/core/load-fragment-gperf.gperf.in",
+   "why": "systemd's own source table of unit-file settings ('Section.Directive' entries for Unit, Service, Socket, Exec, and others). It's the most complete machine-readable list. I didn't find this URL in my search; it's the known path in systemd's source, so check that it still exists."
+  }
+ ]
+}

@@ -144,3 +144,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (35): Moab, IBM LoadLeveler, OAR, Nomad, Apache Mesos, Hadoop YARN, Chronos, Apache Aurora, Dkron, AutoSys, IBM Tivoli Workload Scheduler, Rundeck, Automic Automation, ActiveBatch, Dollar Universe, JS7 JobScheduler, Cronicle, Luigi, Dagster, Prefect, Apache Oozie, Argo Workflows, Kestra, Azkaban, Apache DolphinScheduler, Celery beat, APScheduler, Hangfire, rufus-scheduler, node-cron, AWS Batch, Amazon EventBridge Scheduler, Google Cloud Scheduler, Azure Batch, Google Cloud Batch.
+- Folded into an existing answer as an alias (4): cronie -> cron, dcron -> cron, Open Grid Scheduler -> Grid Engine, Quartz.NET -> Quartz.
+- Rejected to design/inbox-rejected/job-scheduler.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

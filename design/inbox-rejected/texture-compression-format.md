@@ -6,3 +6,101 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - RDO formats (suggested: heisenbug) — Generic category label, not a single named format; scope example is separate.
 - Swizzled texture layout (suggested: heisenbug) — Generic description of a layout, not a named format.
+
+## 2026-12-07
+
+- BC/DXT (suggested: npe) — Generic grouping heading of BC and DXT families, not a single format.
+- BC1-5 (suggested: leak) — Range of formats BC1 through BC5, not a single format name.
+
+## 2026-12-07
+
+- EXT_texture_compression_s3tc (suggested: race) — OpenGL extension string, excluded by scope.
+- IB 2 (suggested: heisenbug) — Not a texture format; fragment from spec text.
+- OES_texture_compression_astc (suggested: race) — OpenGL ES extension string, excluded by scope.
+- VK_FORMAT_ASTC_10x10_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x10_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x10_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x5_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x5_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x5_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x6_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x6_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x6_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x8_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x8_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_10x8_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant, excluded by scope.
+- VK_FORMAT_ASTC_12x10_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_12x10_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_12x10_UNORM_BLOCK (suggested: race) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_12x12_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_12x12_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_12x12_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_3x3x3_SFLOAT_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_3x3x3_SRGB_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_3x3x3_UNORM_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x3x3_SFLOAT_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x3x3_SRGB_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x3x3_UNORM_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4_SFLOAT_BLOCK (suggested: leak) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4_SRGB_BLOCK (suggested: leak) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4_UNORM_BLOCK (suggested: leak) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4x3_SFLOAT_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4x3_SRGB_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4x3_UNORM_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4x4_SFLOAT_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4x4_SRGB_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_4x4x4_UNORM_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_5x4_SFLOAT_BLOCK (suggested: race) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_5x4_SRGB_BLOCK (suggested: race) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_5x4_UNORM_BLOCK (suggested: race) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_5x4x4_SFLOAT_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_5x4x4_SRGB_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_5x4x4_UNORM_BLOCK_EXT (suggested: heisenbug) — Vulkan enum constant, out of scope
+- VK_FORMAT_ASTC_8x5_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ASTC_8x5_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ASTC_8x6_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ASTC_8x6_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ASTC_8x6_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ASTC_8x8_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ASTC_8x8_SRGB_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ASTC_8x8_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC1_RGBA_SRGB_BLOCK (suggested: npe) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC1_RGBA_UNORM_BLOCK (suggested: npe) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC1_RGB_SRGB_BLOCK (suggested: npe) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC1_RGB_UNORM_BLOCK (suggested: npe) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC2_SRGB_BLOCK (suggested: leak) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC2_UNORM_BLOCK (suggested: leak) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC3_SRGB_BLOCK (suggested: leak) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC3_UNORM_BLOCK (suggested: leak) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC4_SNORM_BLOCK (suggested: race) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC4_UNORM_BLOCK (suggested: race) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC5_SNORM_BLOCK (suggested: race) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC5_UNORM_BLOCK (suggested: race) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC6H_SFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC6H_UFLOAT_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC7_SRGB_BLOCK (suggested: race) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_BC7_UNORM_BLOCK (suggested: race) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_EAC_R11G11_SNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_EAC_R11G11_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_EAC_R11_SNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_EAC_R11_UNORM_BLOCK (suggested: heisenbug) — Vulkan enum constant; scope excludes enum values
+- VK_FORMAT_ETC2_R8G8B8A1_SRGB_BLOCK (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_ETC2_R8G8B8A1_UNORM_BLOCK (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_ETC2_R8G8B8A8_SRGB_BLOCK (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_ETC2_R8G8B8A8_UNORM_BLOCK (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_ETC2_R8G8B8_SRGB_BLOCK (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_ETC2_R8G8B8_UNORM_BLOCK (suggested: leak) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC1_2BPP_SRGB_BLOCK_IMG (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC1_2BPP_UNORM_BLOCK_IMG (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC1_4BPP_SRGB_BLOCK_IMG (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC1_4BPP_UNORM_BLOCK_IMG (suggested: race) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC2_2BPP_SRGB_BLOCK_IMG (suggested: heisenbug) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC2_2BPP_UNORM_BLOCK_IMG (suggested: heisenbug) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC2_4BPP_SRGB_BLOCK_IMG (suggested: heisenbug) — Vulkan enum value, out of scope
+- VK_FORMAT_PVRTC2_4BPP_UNORM_BLOCK_IMG (suggested: heisenbug) — Vulkan enum value, out of scope
+- WEBGL_compressed_texture_astc (suggested: race) — WebGL extension string, out of scope
+- apg_bmp (suggested: heisenbug) — Image loader source file in Basis, not a compression format
+- https://www.iso.org/standard/35876.html (suggested: heisenbug) — URL, not a format name
+- https://www.iso.org/standard/74165.html (suggested: heisenbug) — URL, not a format name
+- https://www.iso.org/standard/80985.html (suggested: heisenbug) — URL, not a format name
+- squaref (suggested: heisenbug) — Data format sample qualifier or term, not a texture compression format

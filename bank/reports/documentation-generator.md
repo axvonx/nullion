@@ -197,3 +197,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/documentation-generator.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): perldoc (perldoc is a viewer for Perl documentation (POD), not a generator that builds documentation from source code. Its only evidence is a Comparison of documentation generators listing, but the tool displays existing docs. pod2man is the generator in the scope spec.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): QuickBook, Scalar, apiDoc, ESDoc, Magidoc, SpectaQL, Swag, SwiftDoc, fpdoc, GraphDoc, GraphQLDocs.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/documentation-generator.md: 1.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:13 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): CWEB, perldoc, documentation.js, protoc-gen-doc.
+- Folded into an existing answer as an alias (1): Maven Javadoc Plugin -> Javadoc.
+- Rejected to design/inbox-rejected/documentation-generator.md: 2.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,99 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## programming-language · Name a programming language
+- Abbreviations · ×1
+- AdaPower.com · ×1
+- Alan · ×1
+- Alloy · ×1
+- Alphabetical Categorical Chronological Generational · ×1
+- Anagrams · ×1
+- Available in · ×1
+- Centum · ×1
+- Combinations · ×1
+- Comments · ×1
+- Computer Sciences Corporation · ×1
+- Content license · ×1
+- Corn · ×1
+- Current status · ×1
+- Death Star · ×1
+- Definitions · ×1
+- Dot product · ×1
+- Dragon curve · ×1
+- ERights.Org · ×1
+- Elf · ×1
+- Factorials · ×1
+- FizzBuzz · ×1
+- FoxBase/FoxPro · ×1
+- GFDL · ×1
+- Galton box · ×1
+- Gamma function · ×1
+- General Purpose Simulation System · ×1
+- G�del · ×1
+- ISO/IEC 8652 · ×1
+- Infinity · ×1
+- J15 · ×1
+- Kobol · ×1
+- LIFE · ×1
+- Ladder · ×1
+- Launched · ×1
+- List of hello world programs · ×1
+- List of programming languages for artificial intelligence · ×1
+- Lucas numbers · ×1
+- MASM Microsoft Assembly x86 · ×1
+- Machine code · ×1
+- Macsyma · ×1
+- Mandelbrot set · ×1
+- MaxScript internal language 3D Studio Max · ×1
+- Media · ×1
+- MediaWiki · ×1
+- Mersenne primes · ×1
+- Miraheze · ×1
+- Morse code · ×1
+- NeoBook · ×1
+- Perfect numbers · ×1
+- Permutations · ×1
+- Phantom · ×1
+- PiXCL · ×1
+- Prime numbers · ×1
+- Primorial · ×1
+- Programming languages · ×1
+- Quaternions · ×1
+- Quine · ×1
+- Quotations · ×1
+- RPL/2 · ×1
+- Random numbers · ×1
+- Resources · ×1
+- Roman numerals · ×1
+- Roots of unity · ×1
+- Rosetta Stone · ×1
+- Rosetta@home · ×1
+- Rot13 · ×1
+- SEDOLs · ×1
+- SPITBOL · ×1
+- Semiprimes · ×1
+- Sourceforge · ×1
+- Statistics · ×1
+- Sudoku · ×1
+- Taxicab numbers · ×1
+- TempleOS · ×1
+- Tensilica · ×1
+- Textbooks · ×1
+- Theta · ×1
+- Tic-tac-toe · ×1
+- Tower of Hanoi · ×1
+- Ulam spiral · ×1
+- UniComal · ×1
+- Vampire numbers · ×1
+- Visual Basic · ×1
+- Website · ×1
+- Wikifunctions · ×1
+- WinBatch · ×1
+- Winbatch · ×1
+- Written in · ×1
+- XMOS architecture · ×1
+- XST · ×1
+- Zebra Puzzle · ×1
+- cT · ×1
+- classic · ×1
+- elastiC · ×1
+- ooRexx · ×1

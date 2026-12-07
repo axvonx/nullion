@@ -18,6 +18,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 - Isabelle/HOL | Isabelle | HOL (auto)
 - Cubical type theory (auto)
 - Principia Mathematica (auto)
+- Homotopy type theory (auto)
 
 ## Race condition
 - Calculus of Constructions | CoC (auto)
@@ -100,4 +101,7 @@ id: proof-system · domain: data-graphics-algorithms · status: approved
 
 ## Inbox
 - Paramodulation (suggested: race)
-- Homotopy type theory (suggested: leak)
+- Miden (suggested: race)
+- Modulo Zero (suggested: heisenbug)
+- PLONK (suggested: leak)
+- RISC Zero (suggested: race)

@@ -8,9 +8,14 @@
  "Riak": "Riak distributed database",
  "S/Kademlia": "S/Kademlia secure Kademlia DHT",
  "Voldemort": "Voldemort distributed key-value store LinkedIn",
+ "P-Grid": "P-Grid peer-to-peer overlay",
+ "Kad network": "Kad network Kademlia DHT",
  "OpenDHT": "OpenDHT distributed hash table",
  "Hyperswarm": "Hyperswarm DHT peer-to-peer networking",
  "rendezvous hashing": "rendezvous hashing highest random weight",
+ "ScyllaDB": "ScyllaDB NoSQL database",
+ "BATON": "BATON balanced tree overlay network",
+ "TomP2P": "TomP2P Java peer-to-peer library DHT",
  "Symphony": "Symphony DHT small-world overlay",
  "Ethereum discv5": "Ethereum discv5 node discovery protocol",
  "Freenet key routing": "Freenet key routing peer-to-peer",
@@ -58,5 +63,6 @@
  "Cassandra token ring": "Apache Cassandra token ring",
  "Maglev hashing": "Maglev consistent hashing Google load balancer",
  "Kelips": "Kelips distributed hash table affinity groups",
+ "OpenStack Swift ring": "OpenStack Swift ring consistent hashing",
  "Overnet": "Overnet peer-to-peer network Kademlia eDonkey"
 }

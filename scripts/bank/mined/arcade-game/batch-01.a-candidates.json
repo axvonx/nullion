@@ -1,0 +1,675 @@
+{
+ "arcade-game": [
+  {
+   "name": "Pong",
+   "aliases": [
+    "Pong (video game)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Doctor Pong (Wikipedia Category:Paddle-and-ball video games (article titles))"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [
+    "Breakout (video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Bolo (Breakout clone) (Wikipedia Category:Paddle-and-ball video games (article titles))"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Super Breakout (Wikipedia Category:Paddle-and-ball video games (article titles))"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Arkanoid (Wikipedia Category:Paddle-and-ball video games (article titles))"
+  },
+  {
+   "name": "Warlords",
+   "aliases": [
+    "Warlords (1981 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Warlords (1981 video game) (Wikipedia Category:Paddle-and-ball video games (article titles))"
+  },
+  {
+   "name": "Windjammers",
+   "aliases": [
+    "Windjammers (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Windjammers (video game) (Wikipedia Category:Paddle-and-ball video games (article titles))"
+  },
+  {
+   "name": "Asteroids",
+   "aliases": [
+    "Asteroids (video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Asteroids (video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Asteroids Deluxe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Asteroids Deluxe (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Aztarac",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Aztarac (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Berzerk",
+   "aliases": [
+    "Berzerk (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Berzerk (video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Black Widow",
+   "aliases": [
+    "Black Widow (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Black Widow (video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Blasteroids",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Blasteroids (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Bosconian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bosconian (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Cannon Spike",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cannon Spike (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Computer Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Computer Space (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Frenzy",
+   "aliases": [
+    "Frenzy (1982 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Frenzy (1982 video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [
+    "Gauntlet (1985 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Gauntlet (1985 video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Gravitar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gravitar (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Mega Zone",
+   "aliases": [
+    "Mega Zone (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Mega Zone (video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Mine Storm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mine Storm (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Robotron: 2084",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robotron: 2084 (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Rip Off",
+   "aliases": [
+    "Rip Off (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Rip Off (video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Smash TV",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Smash TV (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Space Duel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Space Duel (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Space Fury",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Fury (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Space Wars",
+   "aliases": [
+    "Space War"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Space War (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Star Castle",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Star Castle (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Sinistar",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sinistar (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Tank Battalion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tank Battalion (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Time Pilot",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Time Pilot (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Time Pilot '84",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Time Pilot '84 (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Total Carnage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Total Carnage (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Vindicators",
+   "aliases": [
+    "Vindicators (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Vindicators (video game) (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Warp Warp",
+   "aliases": [
+    "Warp & Warp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Warp & Warp (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Zektor",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Zektor (Wikipedia Category:Multidirectional shooters (article titles))"
+  },
+  {
+   "name": "Crash 'N Score",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crash 'N Score (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Hi-way",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Hi-way (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Indy 800",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Indy 800 (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Monaco GP",
+   "aliases": [
+    "Monaco GP (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Monaco GP (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Outlaw",
+   "aliases": [
+    "Outlaw (1976 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Outlaw (1976 video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Space Race",
+   "aliases": [
+    "Space Race (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Space Race (video game) (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Stunt Cycle",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Stunt Cycle (Wikipedia Category:Discrete video arcade games (article titles))"
+  },
+  {
+   "name": "Area 51",
+   "aliases": [
+    "Area 51 (1995 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Area 51 (1995 video game) (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Astron Belt",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Astron Belt (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Buck Rogers: Planet of Zoom",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Buck Rogers: Planet of Zoom (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Galaxy Force",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Galaxy Force (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Ghost Squad",
+   "aliases": [
+    "Ghost Squad (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Ghost Squad (video game) (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Gunblade NY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Gunblade NY (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Lethal Enforcers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lethal Enforcers (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Lethal Enforcers 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lethal Enforcers 3 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Lethal Enforcers II: Gun Fighters",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Lethal Enforcers II: Gun Fighters (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Mad Dog McCree",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mad Dog McCree (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Operation Thunderbolt",
+   "aliases": [
+    "Operation Thunderbolt (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Operation Thunderbolt (video game) (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Operation Wolf",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Operation Wolf (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Silent Scope",
+   "aliases": [
+    "Silent Scope (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Silent Scope (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Silent Scope 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Silent Scope 2 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Silent Scope 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Silent Scope 3 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Space Harrier (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Space Harrier II",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Space Harrier II (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Starblade",
+   "aliases": [
+    "Starblade (1991 game)"
+   ],
+   "judge": "race",
+   "evidence": "Starblade (1991 game) (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Solvalou",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Solvalou (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Thunder Blade (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Time Crisis",
+   "aliases": [
+    "Time Crisis (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Time Crisis (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Time Crisis 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Time Crisis 3 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Time Crisis 4",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Time Crisis 4 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Time Crisis 2nd Strike",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Time Crisis 2nd Strike (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Virtua Cop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Virtua Cop (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Virtua Cop 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Virtua Cop 2 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Virtua Cop 3",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Virtua Cop 3 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "House of the Dead",
+   "aliases": [
+    "The House of the Dead",
+    "The House of the Dead (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "House of the Dead (film) (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "The House of the Dead 2",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The House of the Dead 2 (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "The Ocean Hunter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "The Ocean Hunter (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Touch the Dead",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Touch the Dead (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Zombie Revenge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zombie Revenge (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Beast Busters",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beast Busters (Wikipedia Category:Light gun games (article titles))"
+  },
+  {
+   "name": "Big Buck Hunter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Big Buck Hunter (Wikipedia Category:Light gun games (article titles))"
+  },
+  {
+   "name": "Point Blank",
+   "aliases": [
+    "Point Blank (video game series)"
+   ],
+   "judge": "race",
+   "evidence": "Point Blank (video game series) (Wikipedia Category:Light gun games (article titles))"
+  },
+  {
+   "name": "Revolution X",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Revolution X (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Crisis Zone",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Crisis Zone (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Razing Storm",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Razing Storm (Wikipedia Category:Rail shooters (article titles))"
+  },
+  {
+   "name": "Terminator 2: Judgment Day",
+   "aliases": [
+    "Terminator 2: Judgment Day (arcade game)"
+   ],
+   "judge": "race",
+   "evidence": "Terminator 2: Judgment Day (arcade game) (Wikipedia Category:Light gun games (article titles))"
+  },
+  {
+   "name": "Beatmania",
+   "aliases": [
+    "Beatmania (European video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Beatmania (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Beatmania IIDX",
+   "aliases": [
+    "Beatmania IIDX (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Beatmania IIDX (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Beatmania III",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beatmania III (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution",
+   "aliases": [
+    "Dance Dance Revolution (1998 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "DDRMAX Dance Dance Revolution 6thMix (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution 2ndMix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution 2ndMix (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution 4thMix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution 4thMix (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution A",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution A (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution SuperNova",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution SuperNova (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution Extreme",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution Extreme (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution X",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution X (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "DDRMAX Dance Dance Revolution 6thMix",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "DDRMAX Dance Dance Revolution 6thMix (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Dancing Stage",
+   "aliases": [
+    "Dancing Stage (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Dancing Stage (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "GuitarFreaks and DrumMania",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "GuitarFreaks and DrumMania (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Keyboardmania",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Keyboardmania (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Jubeat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jubeat (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Para Para Paradise",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Para Para Paradise (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Pop'n Music",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Pop'n Music (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Reflec Beat",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Reflec Beat (Wikipedia Category:Bemani games (article titles))"
+  },
+  {
+   "name": "Sound Voltex",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sound Voltex (Wikipedia Category:Bemani games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Computer Space",
+  "Sinistar",
+  "Robotron: 2084"
+ ],
+ "bitflip_candidates": [
+  "Stunt Cycle",
+  "Crash 'N Score",
+  "Hi-way"
+ ]
+}

@@ -1,0 +1,510 @@
+# Missed-guess triage: device-jailbreak.md (2026-12-07)
+
+## device-jailbreak · Name a console or phone jailbreak exploit
+
+- 0x01FFB808 (×1): not an answer: A hexadecimal memory address, not a named exploit or jailbreak tool.
+- 0x10012000 (×1): not an answer: A hexadecimal memory address, not a named exploit or jailbreak tool.
+- 0xEFF00000 (×1): not an answer: A hexadecimal memory address, not a named exploit or jailbreak tool.
+- 0xEFF00000 / 0xDFF00000 ARM11 kernel virtual-memory (×1): not an answer: A pair of memory addresses with a description, not a named exploit or tool.
+- 1.0.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 10.0.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 10.1.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 10.4.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.0.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.13.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.14.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.17.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.2.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.3.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.4.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.6.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 11.8.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 2.0.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 3.0.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 32bits of actual console-unique TWLNAND keydata (×1): not an answer: A description of a key concept, not a named exploit or tool.
+- 3DS key-generator (×1): not an answer: A generic description of a key-generating tool, not a named jailbreak exploit.
+- 5.0.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 9.0.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 9.3.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 9.5.0-X (×1): not an answer: A firmware version string, not a named exploit or tool.
+- 9.6.0-X (×1): **to the Inbox** (judge unsure) as 9.6.0-X (heisenbug): I don't recognise an iOS 9.6.0 jailbreak by this name.
+- 9.7.0-X (×1): **to the Inbox** (judge unsure) as 9.7.0-X (heisenbug): I don't recognise an iOS 9.7.0 jailbreak by this name.
+- A-63146698 (×1): not an answer: This looks like a bug-tracker ID, not a named exploit.
+- AES (×1): not an answer: AES is an encryption standard, not an exploit.
+- AM (×1): not an answer: AM is the 3DS Application Manager module, not an exploit.
+- AM IDisplayController (×1): not an answer: This is a service interface component, not a named exploit.
+- AM IDisplayController ClearCaptureBuffer OOB (×1): **to the Inbox** (judge unsure) as AM IDisplayController ClearCaptureBuffer OOB (heisenbug): This reads as a specific 3DS out-of-bounds bug description, and I can't confirm it is a named exploit.
+- AM IDisplayController TakeScreenShotOfOwnLayer OOB (×1): **to the Inbox** (judge unsure) as AM IDisplayController TakeScreenShotOfOwnLayer OOB (heisenbug): This reads as a specific 3DS out-of-bounds bug description, and I can't confirm it is a named exploit.
+- AM IStorage (×1): not an answer: This is a service interface component, not a named exploit.
+- AM IStorage infoleak (×1): not an answer: This is a generic description of an information leak, not a named exploit.
+- AM module APcert infoleak via 00000000.ctx files (×1): **to the Inbox** (judge unsure) as AM module APcert infoleak via 00000000.ctx files (heisenbug): This is a specific 3DS information-leak description, and I can't confirm it is a named exploit.
+- AM stack/.bss infoleak via AM:ReadTwlBackupInfo (×1): **to the Inbox** (judge unsure) as AM stack/.bss infoleak via AM:ReadTwlBackupInfo (heisenbug): This is a specific 3DS information-leak description, and I can't confirm it is a named exploit.
+- AM:ReadTwlBackupInfo (×1): **to the Inbox** (judge unsure) as AM:ReadTwlBackupInfo (heisenbug): This is a 3DS service command name, and I can't confirm an exploit by this name.
+- AMPXI:ExportDSiWare (×1): **to the Inbox** (judge unsure) as AMPXI:ExportDSiWare (heisenbug): This is a 3DS service command name, and I can't confirm an exploit by this name.
+- AMPXI:ExportDSiWare export path (×1): **to the Inbox** (judge unsure) as AMPXI:ExportDSiWare export path (heisenbug): This reads as a specific 3DS bug description, and I can't confirm it is a named exploit.
+- AMPXI:ValidateDSiWareSectionMAC (×1): **to the Inbox** (judge unsure) as AMPXI:ValidateDSiWareSectionMAC (heisenbug): This is a 3DS service command name, and I can't confirm an exploit by this name.
+- AMPXI:ValidateDSiWareSectionMAC AES keyslot reuse (×1): **to the Inbox** (judge unsure) as AMPXI:ValidateDSiWareSectionMAC AES keyslot reuse (heisenbug): This reads as a specific 3DS key-handling bug description, and I can't confirm it is a named exploit.
+- ARM9/ARM11 bootrom vectors point at uninitialized RAM (×1): not an answer: This is a vulnerability description rather than a named exploit.
+- AffinityMask/processorid validation (×1): not an answer: This is a generic validation topic, not a named exploit.
+- Amfi interpose (×1): **to the Inbox** (judge unsure) as Amfi interpose (race): This may describe an AMFI bypass technique, but I can't confirm it is a named exploit or tool.
+- Amiibo (×1): not an answer: Amiibo are NFC figures, not an exploit.
+- AppTapp Installer (×1): not an answer: This is an unofficial app installer for jailbroken iPhones, not a jailbreak exploit.
+- AppendAudioInBuffer (×1): not an answer: This is an audio API function, not an exploit.
+- AppendAudioOutBuffer (×1): not an answer: This is an audio API function, not an exploit.
+- Application (×1): not an answer: This is a generic term, not a named exploit.
+- BCAT_Content_Container (×1): not an answer: A console service or container identifier, not a named exploit or jailbreak.
+- Bad irq_id check in CreateInterruptEvent (×1): not an answer: A bug description, not a named exploit.
+- Bluetooth (×1): not an answer: A generic technology name, not a specific exploit.
+- Bluetooth A-63146698 (×1): not an answer: An Android bug tracker ID, not a named jailbreak.
+- BluetoothDevicesSettings (×1): not an answer: A settings component name, not an exploit.
+- Boot (×1): not an answer: A generic term, not an exploit.
+- Boot straps are not relatched on watchdog resets (×1): not an answer: A hardware bug description, not a named exploit.
+- Boot9 (×1): not an answer: The name of a 3DS boot ROM component, not an exploit.
+- Boot9 AES keyinit function issues (×1): not an answer: A bug description, not a named exploit.
+- Boot9 FIRM loading doesn't blacklist memory-mapped I/O (×1): not an answer: A bug description, not a named exploit.
+- Broadpwn (×1): **to the Inbox** as Broadpwn (race): Named remote code execution exploit (CVE-2017-9417) against Broadcom Wi-Fi chips in iPhone and Android phones.
+- Broken RNG for Loader ASLR (×1): not an answer: A bug description, not a named exploit.
+- Broken RNG for ro ASLR (×1): not an answer: A bug description, not a named exploit.
+- Broken RNG used by ns (×1): not an answer: A bug description, not a named exploit.
+- Buffer overflow in StringConversion::T2Char8 (×1): not an answer: A bug description, not a named exploit.
+- CECD (×1): not an answer: A 3DS system service name, not an exploit.
+- CECD Streetpass message exheader stack-smashing (×1): not an answer: A bug description, not a named exploit.
+- CECD TMP files parser multiple vulnerabilities (×1): not an answer: A bug description, not a named exploit.
+- CECD message box access (×1): not an answer: A bug description, not a named exploit.
+- CECD packet type 0x32/0x34 stack-smashing (×1): not an answer: A bug description, not a named exploit.
+- CECD:ndm (×1): not an answer: A 3DS service module name, not an exploit.
+- CECD:ndm SetNZoneMacFilter (×1): not an answer: A function name, not a named exploit.
+- CFG (×1): not an answer: A 3DS configuration service name, not an exploit.
+- CFG :CreateConfigInfoBlk integer underflow (×1): not an answer: A bug description, not a named exploit.
+- CFG11_GPUPROT (×1): not an answer: A hardware register name, not an exploit.
+- CFG9_SYSPROT9 (×1): **to the Inbox** (judge unsure) as CFG9_SYSPROT9 (heisenbug): Looks like a 3DS protection-register flag name, and I can't tell if it is a named exploit.
+- CFG9_SYSPROT9 bit1 not set by Kernel9 (×1): **to the Inbox** (judge unsure) as CFG9_SYSPROT9 bit1 not set by Kernel9 (heisenbug): Reads as a bug description rather than a named exploit, and I can't verify it.
+- CIA (×1): not an answer: 3DS installable archive file format, not an exploit.
+- CRO0 (×1): **to the Inbox** (judge unsure) as CRO0 (heisenbug): 3DS relocatable-object header name, and I can't confirm it is a named exploit.
+- CROs (×1): **to the Inbox** (judge unsure) as CROs (heisenbug): Related to 3DS CRO modules, and I can't confirm it is a named exploit.
+- CRR0 (×1): **to the Inbox** (judge unsure) as CRR0 (heisenbug): Unrecognised name.
+- CSND (×1): **to the Inbox** (judge unsure) as CSND (race): 3DS sound system module, and I can't tell if it is a named exploit.
+- CSND sysmodule crash due to out of bounds parameters (×1): **to the Inbox** (judge unsure) as CSND sysmodule crash due to out of bounds parameters (race): Bug description rather than a named exploit, and I can't verify it.
+- CTCert (×1): **to the Inbox** (judge unsure) as CTCert (heisenbug): 3DS certificate name, and I can't confirm it is a named exploit.
+- CTPK buffer overflow (×1): **to the Inbox** (judge unsure) as CTPK buffer overflow (race): Describes a bug, and I can't confirm a named exploit it refers to.
+- CVE-2016-4622 (×1): **to the Inbox** (judge unsure) as CVE-2016-4622 (leak): A CVE identifier, not a named exploit; unclear if tied to a known phone jailbreak.
+- CVE-2016-4657 (×1): **to the Inbox** (judge unsure) as CVE-2016-4657 (leak): A WebKit CVE possibly used in an iPhone exploit chain, but not a named jailbreak.
+- CVE-2017-7005 (×1): **to the Inbox** (judge unsure) as CVE-2017-7005 (leak): A CVE identifier, and I can't tell if it is tied to a named phone exploit.
+- CVE-2018-4441 (×1): **to the Inbox** (judge unsure) as CVE-2018-4441 (leak): A CVE identifier, and I can't tell if it is tied to a named phone exploit.
+- Command (×1): not an answer: Generic term, not an exploit.
+- Command input/output buffer permissions (×1): not an answer: Generic bug description, not a named exploit.
+- Command request/response buffer overflow (×1): not an answer: Generic bug description, not a named exploit.
+- CreateStorage (×1): not an answer: Generic API-style name, not an exploit.
+- Cryptosystem (×1): not an answer: Generic term, not an exploit.
+- DLP (×1): not an answer: Not a known console or phone exploit name.
+- DSi / 3DS-TWL key-generator (×1): **to the Inbox** (judge unsure) as DSi / 3DS-TWL key-generator (race): Describes a key-generation tool, and I can't tell if it is a named exploit.
+- DSiWare_Exports (×1): **to the Inbox** (judge unsure) as DSiWare_Exports (leak): Possibly a DSi exploit name, but I can't verify it.
+- DSiWare_Exports CTCert verification (×1): **to the Inbox** (judge unsure) as DSiWare_Exports CTCert verification (race): Describes a verification flaw, and I can't confirm a named exploit.
+- Dazzozo (×1): **to the Inbox** (judge unsure) as Dazzozo (heisenbug): Unrecognised name.
+- Def1nit3lyN0tAJa1lbr3akTool (×1): not an answer: Joke string, not a real tool.
+- Disc swapping exploits (×1): not an answer: A generic category of attack, not a named exploit or jailbreak tool.
+- Dopamine-roothide (×1): **to the Inbox** as Dopamine (roothide) (leak): Dopamine is a named iOS jailbreak by Opa334, and roothide is its rootless-compatible variant.
+- ENL (×1): **to the Inbox** (judge unsure) as ENL (heisenbug): I do not recognise this as a console or phone exploit.
+- EncryptionType3 (×1): **to the Inbox** (judge unsure) as EncryptionType3 (heisenbug): I do not recognise this as a named console or phone exploit.
+- Ex (×1): not an answer: Too vague to be a named exploit or jailbreak.
+- FAT FS code null-deref (×1): not an answer: A bug description rather than a named exploit or jailbreak.
+- FIRM (×1): not an answer: FIRM is the 3DS firmware, not an exploit.
+- FIRM launch doesn't check target FIRM version (×1): **to the Inbox** (judge unsure) as FIRM launch doesn't check target FIRM version (leak): Describes a 3DS flaw without naming an exploit, so it needs review.
+- FIRM partitions (×1): not an answer: Firmware storage layout, not an exploit.
+- FIRM partitions known-plaintext (×1): **to the Inbox** (judge unsure) as FIRM partitions known-plaintext (heisenbug): Possibly a 3DS cryptanalysis technique, but I cannot confirm a named instance.
+- FS (×1): not an answer: A generic filesystem term, not an exploit.
+- FS:EnumerateExtSaveData (×1): not an answer: A 3DS service function name, not a named exploit.
+- FSDIR null-deref (×1): not an answer: A bug description rather than a named exploit or jailbreak.
+- FSDir:Close (×1): not an answer: A 3DS service command, not a named exploit.
+- FSPXI (×1): not an answer: A 3DS service name, not an exploit.
+- FSPXI OpenArchive SD permissions (×1): **to the Inbox** (judge unsure) as FSPXI OpenArchive SD permissions (heisenbug): Possibly a 3DS permissions bug, but I cannot confirm a named exploit.
+- FUSE_DIS_PGM not written by package1 (×1): **to the Inbox** (judge unsure) as FUSE_DIS_PGM not written by package1 (heisenbug): Possibly a console boot-chain flaw, but I cannot confirm a named exploit.
+- Factory firmware is vulnerable to sighax (×1): the model's name 'sighax' is already in the bank: Refers to sighax, a named 3DS exploit that allowed unsigned code on factory firmware.
+- GMMU DMA attack (×1): **to the Inbox** (judge unsure) as GMMU DMA attack (heisenbug): Possibly a GPU-memory DMA attack, but I cannot confirm a named console exploit.
+- GPU (×1): not an answer: A hardware component, not an exploit.
+- GSP (×1): not an answer: A 3DS GPU service, not an exploit.
+- GSPGPU:AcquireRight (×1): not an answer: A 3DS service command, not a named exploit.
+- GSPGPU:TriggerCmdReqQueue (×1): not an answer: A 3DS service command, not a named exploit.
+- Game (×1): not an answer: A generic word, not an exploit.
+- Gamecard_Services_PXI (×1): not an answer: A 3DS service name, not an exploit.
+- Gamecard_Services_PXI unchecked REG_CTRCARDCNT transfer-size (×1): **to the Inbox** (judge unsure) as Gamecard_Services_PXI unchecked REG_CTRCARDCNT transfer-size (heisenbug): Reads like a specific 3DS kernel or service bug description, but I cannot place it as a named exploit.
+- Generating the keysector console-unique keys with ITCM+Boot9 (×1): not an answer: This describes a key-derivation technique rather than a named exploit or jailbreak tool.
+- GetReleasedAudioInBuffer (×1): not an answer: It is an audio API function name, not an exploit.
+- GetReleasedAudioOutBuffer (×1): not an answer: It is an audio API function name, not an exploit.
+- HID (×1): not an answer: Human Interface Device is a general device class, not an exploit.
+- HID module shared-mem (×1): not an answer: This is a generic description of a memory component, not a named exploit.
+- HIPC (×1): not an answer: It is an inter-process communication mechanism, not an exploit.
+- HTTP (×1): not an answer: It is a network protocol, not an exploit.
+- HackerOne report (×1): not an answer: It is a bug-bounty submission format, not an exploit.
+- Home Depot (×1): not an answer: It is a retail chain, not an exploit.
+- Home Menu (×1): not an answer: It is a console system UI, not an exploit.
+- Homebrew exploits (×1): not an answer: This is a generic category, not a named exploit.
+- HorizonOS Kernel (×1): not an answer: It is the Switch operating system kernel, not an exploit.
+- IFileSystem (×1): not an answer: It is a filesystem service interface, not an exploit.
+- IPC response handle-count unvalidated (×1): not an answer: This is a generic bug description, not a named exploit.
+- IPHUC (×1): **to the Inbox** (judge unsure) as IPHUC (heisenbug): I do not recognise this as a named console or phone jailbreak.
+- IR (×1): not an answer: Infrared is a hardware interface, not an exploit.
+- ITCM (×1): not an answer: Instruction Tightly Coupled Memory is an ARM hardware term, not an exploit.
+- Improper validation of DSiWare title SRLs (×1): not an answer: This is a generic bug description, not a named exploit.
+- Infoleak in nvservices system module (×1): not an answer: This is a generic bug description, not a named exploit.
+- Infoleak with Joy-Con HidCommand PairingIn (×1): not an answer: This is a generic bug description, not a named exploit.
+- Infoleak with hid:sys SetButtonConfigStorage{name}Deprecated (×1): not an answer: This is a generic bug description, not a named exploit.
+- Initialize (×1): not an answer: This is a generic function name, not an exploit.
+- Insecure encryption (×1): not an answer: This is a generic weakness category, not a named exploit.
+- Internet Browser (×1): not an answer: It is a console application, not an exploit.
+- JIT (×1): not an answer: JIT is a general compiler technique, not a named console or phone jailbreak exploit.
+- JIT usability issues (×1): not an answer: This is a description of a problem, not a named exploit or jailbreak tool.
+- Jailbreak Monte (×1): **to the Inbox** (judge unsure) as Jailbreak Monte (race): I do not recognise this as a named jailbreak tool or exploit, so it needs review.
+- JailbreakMe 4.0 (×1): **to the Inbox** as JailbreakMe 4.0 (leak): JailbreakMe 4.0 was a named web-based iOS jailbreak tool by comex that ran unsigned code on iPhones and iPads.
+- Jailbreaks for iOS 10 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 11 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 12 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 13 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 14 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 15 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 16 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 17 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 18 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 26 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 4 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 5 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 6 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 7 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 8 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iOS 9 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iPhone OS 1 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iPhone OS 2 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for iPhone OS 3 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for tvOS 10 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for tvOS 11 (×1): not an answer: This is a generic category of jailbreaks for a version, not a single named exploit or tool.
+- Jailbreaks for tvOS 12 (×1): not an answer: A category description, not a named exploit or tool.
+- Jailbreaks for tvOS 13 (×1): not an answer: A category description, not a named exploit or tool.
+- Jailbreaks using 0x24000 Segment Overflow Exploit (×1): **to the Inbox** as 0x24000 Segment Overflow Exploit (race): A named iOS bootrom-era exploit used in early iPhone jailbreaks.
+- Jailbreaks using Pwnage 2.0 Exploit (×1): **to the Inbox** as Pwnage 2.0 Exploit (leak): The exploit behind the Pwnage Tool 2.0 iPhone jailbreak.
+- Jailbreaks using alloc8 Exploit (×1): **to the Inbox** as alloc8 Exploit (race): A named iOS exploit used in 2010-era jailbreaks.
+- Jailbreaks using checkm8 Exploit (×1): the model's name 'checkm8' is already in the bank: The well-known bootrom exploit for A5 through A11 devices, already in the accepted examples.
+- Jailbreaks using limera1n Exploit (×1): the model's name 'limera1n' is already in the bank: A named iPhone 4-era bootrom exploit used for jailbreaking.
+- Jailbreaks using usb control msg (×1): **to the Inbox** (judge unsure) as Jailbreaks using usb control msg (heisenbug): Not a name I can place as a known exploit; it reads like a function name or description.
+- Joy-Con (×1): not an answer: A Nintendo Switch controller, not an exploit.
+- KLinkedListNode (×1): not an answer: A kernel data structure name, not an exploit.
+- KProcess (×1): not an answer: A kernel object name, not an exploit.
+- Kernel .text mapped executable in usermode (×1): not an answer: A description of a bug, not a named exploit.
+- Kernel RWX identity mapping never unmapped (×1): not an answer: A description of a bug, not a named exploit.
+- Keygen (×1): not an answer: A game-cracking tool, which is excluded.
+- KeygenLdr (×1): not an answer: A cracking-scene loader, which is excluded.
+- LAN (×1): not an answer: A network type, not an exploit.
+- LDN (×1): not an answer: Nintendo's local wireless protocol, not an exploit.
+- LFCS (×1): **to the Inbox** (judge unsure) as LFCS (heisenbug): A console-scene acronym I cannot place, and it does not read as an exploit.
+- Leak of normal-key matching a key-generator key (×1): not an answer: A description of a key leak, not a named exploit.
+- Leak of normal-key matching a key-scrambler key (×1): not an answer: A description of a key leak, not a named exploit.
+- Legacy iOS Kit (×1): **to the Inbox** as Legacy iOS Kit (leak): A named toolkit that uses exploits to run custom code on older iOS devices.
+- Load CRO into the target process using its handle (×1): not an answer: A description of a technique, not a named exploit.
+- Loader (×1): not an answer: Too generic to be a named exploit or jailbreak tool.
+- MP (×1): not an answer: Too generic to be a named exploit or jailbreak tool.
+- MP cmd1 out-of-bounds handle read (×1): not an answer: A description of a bug, not a named exploit.
+- MP:SendDataFrame (×1): **to the Inbox** (judge unsure) as MP:SendDataFrame (heisenbug): Possibly a console service-level bug name, but I cannot confirm it as a named jailbreak exploit.
+- MP:SendDataFrame missing input array index validation (×1): **to the Inbox** (judge unsure) as MP:SendDataFrame missing input array index validation (heisenbug): Reads like a bug description for a service command, and I cannot confirm it as a named exploit.
+- MSET (×1): not an answer: A bare module name, not a named exploit; the known exploit is MSET9.
+- MSET9 (×1): **to the Inbox** as MSET9 (race): A known Nintendo 3DS exploit that enables unsigned code on the console.
+- MVD (×1): **to the Inbox** (judge unsure) as MVD (heisenbug): Could be a media decoder component abbreviation, and I cannot confirm it as a named exploit.
+- MVDSTD:SetupOutputBuffers (×1): **to the Inbox** (judge unsure) as MVDSTD:SetupOutputBuffers (heisenbug): Looks like a media service function bug, and I cannot confirm it as a named exploit.
+- MacAddress (×1): not an answer: A network hardware identifier, not an exploit.
+- Mario Kart World (×1): not an answer: A game title, not an exploit.
+- Memory Controller not properly secured (×1): **to the Inbox** (judge unsure) as Memory Controller not properly secured (heisenbug): A descriptive vulnerability phrase rather than a name, and I cannot confirm an exploit it refers to.
+- Missed BPMP Exception Vector Writes (×1): **to the Inbox** (judge unsure) as Missed BPMP Exception Vector Writes (heisenbug): Reads like a low-level Tegra bug report, and I cannot confirm it as a named jailbreak exploit.
+- Missing AES key clearing (×1): **to the Inbox** (judge unsure) as Missing AES key clearing (heisenbug): Reads like a bug description, and I cannot confirm it as a named jailbreak exploit.
+- MrNbaYoh (×1): not an answer: Appears to be a username or joke, not an exploit.
+- MulticastList (×1): **to the Inbox** (judge unsure) as MulticastList (heisenbug): Could be a console networking structure name, and I cannot confirm it as an exploit.
+- Multiple KLinkedListNode SlabHeap use after free bugs (×1): **to the Inbox** (judge unsure) as Multiple KLinkedListNode SlabHeap use after free bugs (heisenbug): Reads like a kernel bug report, and I cannot confirm it as a named jailbreak exploit.
+- Myria (×1): **to the Inbox** (judge unsure) as Myria (heisenbug): I do not recognise this as a console exploit and cannot rule it out.
+- NAND keystore (×1): not an answer: A storage component of a device, not a named exploit.
+- NCCH (×1): not an answer: A 3DS file container format, not an exploit.
+- NCSD Header (×1): not an answer: A 3DS file format header, not an exploit.
+- NEWSS (×1): **to the Inbox** (judge unsure) as NEWSS (heisenbug): Likely a 3DS system service name, and I cannot confirm it as a named exploit.
+- NEWSS service command notificationID validation failure (×1): **to the Inbox** (judge unsure) as NEWSS service command notificationID validation failure (heisenbug): Reads like a service bug description, and I cannot confirm it as a named exploit.
+- NEWSS:SetNotificationHeader (×1): **to the Inbox** (judge unsure) as NEWSS:SetNotificationHeader (heisenbug): Looks like a service function name, and I cannot confirm it as an exploit.
+- NEX (×1): not an answer: A networking protocol name, not a jailbreak exploit.
+- NFC (×1): not an answer: A generic technology term, not a named exploit.
+- NFC module service command buf-overflows (×1): **to the Inbox** (judge unsure) as NFC module service command buf-overflows (heisenbug): Reads like a bug description, and I cannot confirm it as a named exploit.
+- NIM (×1): not an answer: A system service name, not a named exploit.
+- NIMS:StartDownload (×1): **to the Inbox** (judge unsure) as NIMS:StartDownload (heisenbug): Looks like a 3DS NIMS service call, but I can't tie it to a named jailbreak.
+- NOTE (×1): not an answer: A generic word, not an exploit.
+- NS (×1): not an answer: An abbreviation for Nintendo Switch, not a named exploit.
+- NVGPU_GPU_IOCTL_WAIT_FOR_PAUSE (×1): **to the Inbox** (judge unsure) as NVGPU_GPU_IOCTL_WAIT_FOR_PAUSE (heisenbug): A Switch nvgpu ioctl name; I can't confirm it is a named exploit.
+- NVMAP_IOC_ALLOC (×1): **to the Inbox** (judge unsure) as NVMAP_IOC_ALLOC (heisenbug): A Switch nvmap ioctl name; I can't confirm it is a named exploit.
+- NVMAP_IOC_FREE (×1): **to the Inbox** (judge unsure) as NVMAP_IOC_FREE (heisenbug): A Switch nvmap ioctl name; I can't confirm it is a named exploit.
+- NWM (×1): not an answer: A 3DS wireless module abbreviation, not a named exploit.
+- NWM service-cmd state null-ptr deref (×1): not an answer: A bug description, not a named exploit.
+- NWMUDS:Bind (×1): **to the Inbox** (judge unsure) as NWMUDS:Bind (heisenbug): A 3DS UDS function name; I can't confirm it is a named exploit.
+- NWMUDS:DecryptBeaconData (×1): **to the Inbox** (judge unsure) as NWMUDS:DecryptBeaconData (heisenbug): A 3DS UDS function name; I can't confirm it is a named exploit.
+- NWMUDS:DecryptBeaconData heap buffer overflow (×1): **to the Inbox** (judge unsure) as NWMUDS:DecryptBeaconData heap buffer overflow (heisenbug): A bug description in a 3DS UDS function; I can't confirm it is a named exploit.
+- NWMUDS:InitializeWithVersion (×1): **to the Inbox** (judge unsure) as NWMUDS:InitializeWithVersion (heisenbug): A 3DS UDS function name; I can't confirm it is a named exploit.
+- NWMUDS:Unbind (×1): **to the Inbox** (judge unsure) as NWMUDS:Unbind (heisenbug): A 3DS UDS function name; I can't confirm it is a named exploit.
+- NX bootloader (×1): not an answer: A generic component description, not a named exploit.
+- New3DS has same boot ROM as Old3DS (×1): not an answer: A hardware fact, not a named exploit.
+- New3DS-only AES keyXs (×1): not an answer: A key category, not a named exploit.
+- No RAM clearing on reboots (×1): not an answer: A vulnerability description, not a named exploit.
+- Non-atomic mutexes (×1): not an answer: A general concurrency concept, not an exploit.
+- Normmatt (×1): not an answer: A developer's handle, not an exploit.
+- Null-dereference in panic (×1): not an answer: A bug description, not a named exploit.
+- OOB write in audio system module (×1): not an answer: A bug description, not a named exploit.
+- OTP (×1): not an answer: A 3DS memory type, not a named exploit.
+- OTP data (×1): not an answer: A data category, not a named exploit.
+- One (×1): not an answer: Not an exploit name.
+- Optional Pia packet encryption (×1): not an answer: A network feature description, not a named exploit.
+- Originally discovered in Pia v5.x for Switch (×1): not an answer: Descriptive page text, not a named exploit.
+- Other Jailbreaks (×1): not an answer: Generic phrase, not a named exploit or tool.
+- Overly permissive SPL service (×1): not an answer: Vulnerability description without a name.
+- PS RSA (×1): **to the Inbox** (judge unsure) as PS RSA (heisenbug): I cannot identify this as a named exploit or tool.
+- PS RSA commands buffer overflows (×1): not an answer: Vulnerability description without a name.
+- PXI (×1): not an answer: Name of a hardware communication interface, not an exploit.
+- PXI Command input/output buffer permissions (×1): not an answer: Vulnerability description without a name.
+- PXI cmdbuf buffer overrun (×1): not an answer: Vulnerability description without a name.
+- PXI pxi_id bad check (×1): not an answer: Vulnerability description without a name.
+- PXIAM (×1): not an answer: Name of a system module, not an exploit.
+- PXIAM :ImportCertificates (×1): not an answer: Function reference, not an exploit name.
+- PabloMK7 (×1): not an answer: A hacker's handle, not an exploit or jailbreak tool.
+- Palera1n-roothide (×1): **to the Inbox** as palera1n-roothide (leak): A variant of the named iOS jailbreak palera1n, which runs unsigned code on iPhones.
+- Pia (×1): **to the Inbox** (judge unsure) as Pia (heisenbug): I cannot confirm this as a named console exploit.
+- Pia vulns (×1): **to the Inbox** (judge unsure) as Pia vulns (heisenbug): Vague reference to Pia vulnerabilities that I cannot resolve to a named exploit.
+- PlaySoundDirectly (×1): not an answer: Looks like a function name, not an exploit.
+- Pohlig-Hellman algorithm (×1): not an answer: A discrete-logarithm algorithm, not a jailbreak exploit.
+- PointerBufferSize (×1): not an answer: Looks like a variable name, not an exploit.
+- Potential svcWaitForAddress thread use-after-free (×1): not an answer: Vulnerability description without a name.
+- Press A -> select the bottom menu entry in the list (×1): not an answer: Instruction text, not an exploit.
+- Profile Selector (×1): **to the Inbox** (judge unsure) as Profile Selector (heisenbug): I cannot tell whether this is a named exploit or a module name.
+- Profile Selector uninitialized input data (×1): not an answer: Vulnerability description without a name.
+- Profile_Selector (×1): already added to the Inbox earlier in this run: Same unresolved name as Profile Selector, which I cannot tell is a named exploit.
+- Pseudocode of the function before it was fixed (×1): not an answer: Description of code, not a named exploit.
+- Qwertyoruiop (×1): not an answer: A hacker's handle, not an exploit or jailbreak tool.
+- REV2 (×1): **to the Inbox** (judge unsure) as REV2 (heisenbug): Unrecognised name; cannot tell whether it is a named console exploit.
+- RO (×1): **to the Inbox** (judge unsure) as RO (heisenbug): Too short and ambiguous to identify as a named exploit.
+- RO-module (×1): **to the Inbox** (judge unsure) as RO-module (heisenbug): Possibly a console system-module exploit name, but not recognised.
+- RSA keyslots (×1): not an answer: A hardware component, not a named exploit.
+- RSA keyslots don't clear exponent when setting modulus (×1): not an answer: A bug description, not a named exploit or tool.
+- RSA signature padding checks (×1): not an answer: A generic security-check description, not a named exploit.
+- Rambo6Glaz (×1): **to the Inbox** (judge unsure) as Rambo6Glaz (heisenbug): Unrecognised name; cannot confirm it is a console or phone exploit.
+- Rearrangable keys in the NAND keystore (×1): not an answer: A descriptive phrase about a key layout, not a named exploit.
+- Redsn0w Lite (×1): **to the Inbox** as redsn0w Lite (npe): A named iOS jailbreak tool, a stripped-down version of redsn0w.
+- Region free (×1): not an answer: A property of a console or disc, not a named exploit.
+- Reisyukaku (×1): **to the Inbox** (judge unsure) as Reisyukaku (heisenbug): Unrecognised name; cannot tell whether it is a console exploit.
+- RequestUpdate (×1): not an answer: A generic software function name, not an exploit.
+- Resource limit use-after-free (×1): **to the Inbox** (judge unsure) as Resource limit use-after-free (race): A bug class description; it may match a named console exploit, but I cannot tell.
+- Riley (×1): **to the Inbox** (judge unsure) as Riley (heisenbug): Unrecognised name; cannot tell whether it is a console exploit.
+- Rocky Racoon (×1): **to the Inbox** (judge unsure) as Rocky Racoon (heisenbug): Unrecognised name; cannot tell whether it is a console or phone exploit.
+- SD (×1): not an answer: A storage card format, not an exploit.
+- SHA_HASH register (×1): not an answer: A hardware register, not an exploit.
+- SM (×1): not an answer: Too generic to be a named exploit.
+- SM-module (×1): not an answer: A system service module, not an exploit.
+- SMC (×1): not an answer: A system management controller, not an exploit.
+- SPI (×1): not an answer: A bus protocol, not an exploit.
+- SPI service out-of-bounds write (×1): not an answer: A bug description, not a named exploit.
+- SRL header (×1): not an answer: A file format header, not an exploit.
+- SSL (×1): not an answer: A generic protocol, not an exploit.
+- SSLoth (×1): **to the Inbox** (judge unsure) as SSLoth (heisenbug): Unrecognised name; cannot tell whether it is a console exploit.
+- SVC (×1): not an answer: Generic ARM supervisor-call term, not a named exploit.
+- SVC stack allocation overflows (×1): **to the Inbox** (judge unsure) as SVC stack allocation overflows (race): Bug-class description; I cannot tell whether it names a specific console exploit.
+- SVC table too small (×1): **to the Inbox** (judge unsure) as SVC table too small (race): Bug-class description; I cannot tell whether it names a specific console exploit.
+- SVCs (×1): not an answer: Generic plural term for supervisor calls, not a named exploit.
+- SciresM (×1): not an answer: A hacker's handle, not an exploit or jailbreak tool.
+- Secure Monitor (×1): not an answer: A TrustZone firmware component, not an exploit.
+- Security Engine (×1): not an answer: A Tegra hardware block, not an exploit.
+- Select the SEGA icon -> press A (×1): not an answer: Menu instruction text, not an exploit name.
+- Semi-tethered Jailbreaks (×1): not an answer: A jailbreak category, not a named exploit.
+- Semi-untethered Jailbreaks (×1): not an answer: A jailbreak category, not a named exploit.
+- SetMulticastList (×1): not an answer: A networking API function, unrelated to jailbreaks.
+- Shiny Quagsire (×1): not an answer: A Pokémon, not an exploit.
+- Single session services not really single session (×1): **to the Inbox** (judge unsure) as Single session services not really single session (race): Bug description; I cannot tell whether it names a specific console exploit.
+- Sonic Mania (×1): not an answer: A video game, not an exploit.
+- Splatoon 2 (×1): not an answer: A video game, not an exploit.
+- Splatoon 3 (×1): not an answer: A video game, not an exploit.
+- Splatoon Raiders (×1): not an answer: A video game, not an exploit.
+- Stack smash in TSEC firmware's KeygenLdr (×1): **to the Inbox** as TSEC key exploit (heisenbug): Describes the stack overflow in the TSEC KeygenLdr used in the Switch TSEC key exploit.
+- Summary (×1): not an answer: Page text, not an exploit name.
+- Super Mario Party (×1): not an answer: A video game, not an exploit.
+- Syscall Infoleaks (×1): **to the Inbox** (judge unsure) as Syscall Infoleaks (race): Generic bug class; I cannot tell whether it names a specific console exploit.
+- System modules vulnerable to selective downgrade attacks (×1): **to the Inbox** (judge unsure) as System modules vulnerable to selective downgrade attacks (race): Bug description; I cannot tell whether it names a specific console exploit.
+- TSEC (×1): **to the Inbox** (judge unsure) as TSEC (race): Bare name of a Tegra security processor; may refer to the TSEC key exploit but is not itself named as one.
+- TSEC has access to the secure kernel carveout (×1): **to the Inbox** (judge unsure) as TSEC has access to the secure kernel carveout (heisenbug): Describes a design weakness; I cannot tell whether it names a specific exploit.
+- TSEC signature validation design flaw leads to fake-signing (×1): the model's name 'TSEC key exploit' is **in the Inbox only: still rejected in play**: Describes the TSEC signature flaw that enabled fake-signing in the Switch TSEC key exploit.
+- TWL_FIRM cmd-9 unchecked offset (×1): **to the Inbox** (judge unsure) as TWL_FIRM cmd-9 unchecked offset (heisenbug): Appears to describe a 3DS boot-chain bug, but I can't confirm it is a named exploit.
+- Tatsuko (×1): **to the Inbox** (judge unsure) as Tatsuko (heisenbug): I don't recognise this as a named console or phone exploit.
+- Tethered Jailbreaks (×1): not an answer: A category of jailbreak, not a named exploit.
+- Thog (×1): **to the Inbox** (judge unsure) as Thog (heisenbug): I don't recognise this as a named console or phone exploit.
+- Title downgrading via AM (×1): not an answer: A technique description, not a named exploit.
+- Title_Database (×1): not an answer: A database or component name, not an exploit.
+- Totally-not-spyware v2 (×1): **to the Inbox** (judge unsure) as TotallyNotSpyware v2 (leak): Possibly a named 3DS exploit, but I can't verify it.
+- TotallyNotSpyware (×1): **to the Inbox** (judge unsure) as TotallyNotSpyware (leak): Possibly a named 3DS exploit, but I can't verify it.
+- Transfer Memory leak in nvservices system module (×1): not an answer: A bug description, not a named exploit.
+- TuxSH (×1): not an answer: A developer handle, not an exploit.
+- UDS (×1): **to the Inbox** (judge unsure) as UDS (race): May refer to the 3DS UDS exploit, but the bare name is ambiguous.
+- UDS beacon additional-data buffer overflow (×1): **to the Inbox** (judge unsure) as UDS beacon additional-data buffer overflow (heisenbug): Describes a possible 3DS UDS exploit, but it is unnamed and I can't confirm it.
+- Unchecked domain ID in common IPC code (×1): not an answer: A bug description, not a named exploit.
+- Uncleared New3DS keyslot 0x11 (×1): not an answer: A bug description, not a named exploit.
+- Uncleared input structs for LDN (×1): not an answer: A bug description, not a named exploit.
+- Uninitialized data output for (×1): not an answer: Incomplete text, not a named exploit.
+- Untethered Jailbreaks (×1): not an answer: A category of jailbreak, not a named exploit.
+- Useless SM off-by-one write (×1): not an answer: A bug description, not a named exploit.
+- Using IPC input buffers as output buffers (×1): not an answer: A bug description, not a named exploit.
+- Vale (×1): **to the Inbox** (judge unsure) as Vale (heisenbug): I don't recognise this as a named console or phone exploit.
+- Weak Security Engine context validation (×1): not an answer: A bug description, not a named exploit.
+- Web-applets OpenSSL broken RNG (×1): not an answer: A bug description, not a named exploit.
+- WebApplet (×1): **to the Inbox** (judge unsure) as WebApplet (race): A system component name; I can't tell if it is a named exploit.
+- Wii system flaws (×1): not an answer: A category of flaws, not a named exploit.
+- WulfyStylez (×1): not an answer: A person's handle, not an exploit.
+- Yannik (×1): **to the Inbox** (judge unsure) as Yannik (heisenbug): Reads as a person's name rather than an exploit, and I can't place it, so it goes to review.
+- Yellows8 (×1): not an answer: A researcher's handle, not an exploit or jailbreak name.
+- am (×1): not an answer: Fragment of text, not an exploit name.
+- apps (×1): not an answer: Generic word, not an exploit name.
+- arm9loader runs on Old3DS (×1): **to the Inbox** as arm9loaderhax (leak): Describes the arm9loaderhax 3DS exploit, which runs unsigned code on Old3DS consoles.
+- arm9loaderhax (×1): already added to the Inbox earlier in this run: Named 3DS exploit that lets the console run unsigned code.
+- audctl (×1): not an answer: Switch service name, not an exploit name.
+- audctl GetTargetDeviceInfo infoleak (×1): **to the Inbox** (judge unsure) as audctl GetTargetDeviceInfo infoleak (leak): Specific Switch service bug that may sit in an exploit chain, but I can't confirm it is a named jailbreak.
+- audio (×1): not an answer: Generic service name, not an exploit.
+- audio RequestUpdate IPC buffer sizes not properly validated (×1): **to the Inbox** (judge unsure) as audio RequestUpdate IPC buffer sizes not properly validated (heisenbug): Specific Switch audio bug description; unclear whether it counts as a named jailbreak exploit.
+- audio RequestUpdate SplitterDestinationData unvalidated (×1): **to the Inbox** (judge unsure) as audio RequestUpdate SplitterDestinationData unvalidated (heisenbug): Specific Switch audio bug description; unclear whether it counts as a named jailbreak exploit.
+- audio RequestUpdate SplitterInfo unvalidated (×1): **to the Inbox** (judge unsure) as audio RequestUpdate SplitterInfo unvalidated (heisenbug): Specific Switch audio bug description; unclear whether it counts as a named jailbreak exploit.
+- audren (×1): not an answer: Switch service name, not an exploit name.
+- audren UpdateMixes OOB mem-copy (×1): **to the Inbox** (judge unsure) as audren UpdateMixes OOB mem-copy (heisenbug): Specific Switch audio service bug; unclear whether it counts as a named jailbreak exploit.
+- audren uncleared TransferMemory (×1): **to the Inbox** (judge unsure) as audren uncleared TransferMemory (heisenbug): Specific Switch audio service bug; unclear whether it counts as a named jailbreak exploit.
+- bluetooth (×1): not an answer: Generic technology name, not an exploit.
+- bluetooth BSA allowed ATT MTU is too large (×1): **to the Inbox** (judge unsure) as bluetooth BSA allowed ATT MTU is too large (heisenbug): Specific Switch Bluetooth bug description; unclear whether it counts as a named jailbreak exploit.
+- bluetooth BSA bsa_sv_av_cback stack buffer overflow (×1): **to the Inbox** (judge unsure) as bluetooth BSA bsa_sv_av_cback stack buffer overflow (heisenbug): Specific Switch Bluetooth bug description; unclear whether it counts as a named jailbreak exploit.
+- bluetooth EventInfo infoleak (×1): **to the Inbox** (judge unsure) as bluetooth EventInfo infoleak (leak): Specific Switch Bluetooth info-leak description; unclear whether it counts as a named jailbreak exploit.
+- bluetooth stack buffer overflow with HID DATA packets (×1): **to the Inbox** (judge unsure) as bluetooth stack buffer overflow with HID DATA packets (heisenbug): Specific Switch Bluetooth bug description; unclear whether it counts as a named jailbreak exploit.
+- bsd (×1): not an answer: Generic word, not an exploit name.
+- bsdsocket (×1): not an answer: Service or API name, not an exploit name.
+- bsdsocket SendMMsgNoMem/RecvMMsgNoMem OOB access (×1): **to the Inbox** (judge unsure) as bsdsocket SendMMsgNoMem/RecvMMsgNoMem OOB access (heisenbug): Specific Switch socket bug description; unclear whether it counts as a named jailbreak exploit.
+- bsdsockets (×1): not an answer: Service or API name, not an exploit name.
+- bsdsockets ioctl SIOCGIFCONF infoleak (×1): **to the Inbox** (judge unsure) as bsdsockets ioctl SIOCGIFCONF infoleak (leak): Specific Switch socket info-leak description; unclear whether it counts as a named jailbreak exploit.
+- bsdsockets ioctl SIOCGIFMEDIA input can contain ptr (×1): **to the Inbox** (judge unsure) as bsdsockets ioctl SIOCGIFMEDIA input can contain ptr (heisenbug): Reads as a kernel bug description rather than a named exploit, and I can't confirm it is one.
+- btm (×1): not an answer: Not a known console or phone jailbreak exploit.
+- built-in system modules (×1): not an answer: A generic description of system components, not a named exploit.
+- console-unique NAND keystore decryption key (×1): not an answer: A type of key, not a named exploit or jailbreak tool.
+- csrng (×1): not an answer: A cryptographic term (cryptographically secure RNG), not a jailbreak exploit.
+- ctr-httpwn (×1): **to the Inbox** as ctr-httpwn (race): A real Nintendo 3DS browser-based exploit (httpwn family) that runs unsigned code.
+- daeken (×1): not an answer: A hacker handle, not an exploit or jailbreak tool.
+- dark_samus (×1): **to the Inbox** (judge unsure) as dark_samus (heisenbug): I don't recognise this as a jailbreak exploit name, so a reviewer should check it.
+- data-frame (×1): not an answer: A generic computing term, not a jailbreak exploit.
+- diff (×1): not an answer: A generic tool for comparing files, not a jailbreak exploit.
+- domain messages (×1): not an answer: Generic wording with no named exploit behind it.
+- enhanced-arm9loaderhax (×1): **to the Inbox** as enhanced-arm9loaderhax (heisenbug): A named Nintendo 3DS exploit variant of arm9loaderhax that runs unsigned code.
+- enl::TransportManager::updateReceiveBuffer_ (×1): **to the Inbox** (judge unsure) as enl::TransportManager::updateReceiveBuffer_ (heisenbug): Looks like a function symbol, and I can't tell whether it belongs to a known exploit.
+- expLDR (×1): **to the Inbox** (judge unsure) as expLDR (heisenbug): I don't recognise this name well enough to confirm it as a jailbreak exploit.
+- firmlaunch-hax (×1): **to the Inbox** as firmlaunchhax (race): A named Nintendo 3DS exploit (firmlaunchhax) that runs unsigned code.
+- fs (×1): not an answer: A generic term for a filesystem, not a jailbreak exploit.
+- handles (×1): not an answer: A generic programming term, not a jailbreak exploit.
+- handling (×1): not an answer: Too generic to be a named exploit.
+- hardware generated key (×1): not an answer: A generic key description, not a named exploit.
+- here (×1): not an answer: A filler word, not a jailbreak exploit.
+- hexkyz (×1): **to the Inbox** (judge unsure) as hexkyz (heisenbug): Possibly a hacker or tool name in console research, but I can't confirm it is an exploit.
+- hid:dbg (×1): not an answer: A system service name, not a named jailbreak exploit.
+- hid:sys (×1): not an answer: A system service name, not a named jailbreak exploit.
+- hid:sys ButtonConfig s32 array-index not validated (×1): not an answer: A bug description with no exploit name attached.
+- hidbus (×1): **to the Inbox** (judge unsure) as hidbus (heisenbug): I don't recognise this as a named exploit, so a reviewer should check it.
+- hidbus EnableJoyPollingReceiveMode infoleak (×1): **to the Inbox** (judge unsure) as hidbus EnableJoyPollingReceiveMode infoleak (heisenbug): Describes a specific 3DS HID service bug, not a named exploit, and I can't confirm it.
+- hidbus GetJoyPollingReceivedData buffer overflow (×1): **to the Inbox** (judge unsure) as hidbus GetJoyPollingReceivedData buffer overflow (heisenbug): Describes a specific 3DS HID service bug, not a named exploit, and I can't confirm it.
+- hthh (×1): **to the Inbox** (judge unsure) as hthh (heisenbug): I don't recognise this as an exploit or jailbreak name.
+- iPod touch (×1): not an answer: A device model, not an exploit.
+- initialization (×1): not an answer: A generic programming term, not an exploit.
+- ipctakeover (×1): **to the Inbox** (judge unsure) as ipctakeover (heisenbug): I don't recognise this as a named exploit.
+- kernelhax via gspwn (×1): the model's name 'gspwn' is already in the bank: gspwn is a named 3DS kernel exploit by smealum, used for kernelhax.
+- key = AES-ENCRYPT (×1): not an answer: A code fragment, not an exploit.
+- key data (×1): not an answer: A generic term, not an exploit.
+- ktemkin (×1): not an answer: A researcher's handle, not an exploit name.
+- kynex7510 (×1): not an answer: A developer's handle, not an exploit name.
+- ldn (×1): **to the Inbox** (judge unsure) as ldn (heisenbug): Names a Nintendo local-wireless service, not an exploit, and I'm unsure of any bare exploit called ldn.
+- ldn SendActionFrame buffer overflow (×1): **to the Inbox** (judge unsure) as ldn SendActionFrame buffer overflow (heisenbug): Describes a specific ldn service bug, not a named exploit, and I can't confirm it.
+- loader-aslr-solver (×1): **to the Inbox** (judge unsure) as loader-aslr-solver (heisenbug): I don't recognise this as a named exploit or jailbreak tool.
+- lp2p (×1): **to the Inbox** (judge unsure) as lp2p (heisenbug): I don't recognise this as a named exploit on its own.
+- lp2p DHCP server buffer overflow (×1): **to the Inbox** (judge unsure) as lp2p DHCP server buffer overflow (heisenbug): Describes a specific lp2p bug, not a named exploit, and I can't confirm it.
+- maconstack (×1): **to the Inbox** (judge unsure) as maconstack (heisenbug): I don't recognise this as a named exploit.
+- mapped (×1): not an answer: A generic term, not an exploit.
+- memchunk-headers (×1): **to the Inbox** (judge unsure) as memchunk-headers (heisenbug): Possibly a variant of the memchunkhax family, but I can't confirm it is a named exploit.
+- memchunkhax (×1): **to the Inbox** as memchunkhax (leak): memchunkhax is a named 3DS heap exploit that lets unsigned code run.
+- memchunkhax2 (×1): **to the Inbox** as memchunkhax2 (race): memchunkhax2 is a named 3DS heap exploit, the successor to memchunkhax.
+- memchunkhax2.1 (×1): **to the Inbox** (judge unsure) as memchunkhax2.1 (heisenbug): I can't confirm whether this version name is a distinct named exploit.
+- memchunkhdr (×1): **to the Inbox** (judge unsure) as memchunkhdr (heisenbug): I can't confirm whether this is a named exploit.
+- migration (×1): not an answer: A generic term, not an exploit.
+- motezazer (×1): **to the Inbox** (judge unsure) as motezazer (heisenbug): I don't recognise this as a named exploit.
+- movable.sed (×1): not an answer: A 3DS key file, not an exploit.
+- naehrwert (×1): not an answer: A hacker's handle, a person rather than an exploit.
+- networkstruct (×1): **to the Inbox** (judge unsure) as networkstruct (heisenbug): Unrecognised name; cannot confirm it is an exploit.
+- nfc (×1): not an answer: NFC is a radio technology, not a named exploit.
+- nfc Initialize buffer overflow (×1): **to the Inbox** (judge unsure) as nfc Initialize buffer overflow (race): Possibly a real console bug, but I cannot confirm it is a named exploit.
+- nfc SendCommandByPassThrough buffer overflow (×1): **to the Inbox** (judge unsure) as nfc SendCommandByPassThrough buffer overflow (race): Possibly a real console bug, but I cannot confirm it is a named exploit.
+- ns (×1): not an answer: A bare abbreviation, not a named exploit.
+- nspwn (×1): **to the Inbox** (judge unsure) as nspwn (heisenbug): Unrecognised name; cannot confirm it is a console exploit.
+- ntrcardhax (×1): **to the Inbox** as ntrcardhax (race): A named 3DS hardware-route exploit.
+- nv (×1): not an answer: A bare abbreviation, not a named exploit.
+- nv NVGPU_GPU_IOCTL_GET_CHARACTERISTICS Ioctl3 infoleak (×1): **to the Inbox** as nv NVGPU_GPU_IOCTL_GET_CHARACTERISTICS Ioctl3 infoleak (leak): A named Switch kernel info-leak bug in the nvgpu driver used in exploit research.
+- nvhax (×1): **to the Inbox** (judge unsure) as nvhax (race): Possibly a real console exploit, but I cannot confirm it.
+- nvservices (×1): not an answer: A system service name, not an exploit.
+- one (×1): not an answer: Not an exploit name.
+- one exception (×1): not an answer: A phrase, not an exploit name.
+- ovln:snd (×1): **to the Inbox** as ovln:snd (race): A named Switch service bug used in console exploit research.
+- ovln:snd OpenSender unvalidated count (×1): **to the Inbox** as ovln:snd OpenSender unvalidated count (race): A named Switch ovln:snd bug in the OpenSender call.
+- package1ldr (×1): **to the Inbox** (judge unsure) as package1ldr (race): A Switch boot component that exploits target; not confirmed as a named exploit.
+- pepsipu (×1): **to the Inbox** (judge unsure) as pepsipu (heisenbug): Unrecognised name; possibly a hacker's handle rather than an exploit.
+- pk1ldrhax (×1): **to the Inbox** (judge unsure) as pk1ldrhax (heisenbug): Unrecognised name; cannot confirm it is an exploit.
+- psc (×1): not an answer: A bare abbreviation, not a named exploit.
+- pxips9 AES keyslot reuse (×1): **to the Inbox** (judge unsure) as pxips9 AES keyslot reuse (heisenbug): Unrecognised name; cannot confirm it is a named exploit.
+- qlutoo (×1): not an answer: A misspelling of plutoo, a hacker's handle rather than an exploit.
+- report (×1): not an answer: Not an exploit name.
+- ro (×1): not an answer: A bare abbreviation, not a named exploit.
+- safecerthax (×1): **to the Inbox** as safecerthax (race): A real 3DS exploit in the safe*hax family, used to run unsigned code.
+- safefirmhax (×1): **to the Inbox** as safefirmhax (race): A real 3DS exploit in the safe*hax family, used to run unsigned code.
+- safefirmhax 1.1 (×1): **to the Inbox** as safefirmhax 1.1 (race): A version of the real 3DS exploit safefirmhax.
+- sasbus (×1): **to the Inbox** (judge unsure) as sasbus (leak): I cannot confirm this is a named console jailbreak exploit rather than a service or bus component.
+- sasbus StartPeriodicReceiveMode infoleak (×1): **to the Inbox** (judge unsure) as sasbus StartPeriodicReceiveMode infoleak (leak): An information-leak bug description that I cannot confirm as a named jailbreak exploit.
+- save key (×1): not an answer: A generic term for a decryption key, not a named exploit.
+- sd (×1): not an answer: Too generic to name a specific exploit; it refers to an SD card or storage.
+- seedminer (×1): not an answer: A real 3DS seed-recovery tool, but it does not itself run unsigned code, so it is not a jailbreak.
+- services (×1): not an answer: A generic term for system services, not a named exploit.
+- sharedmem (×1): not an answer: A generic term for shared memory, not a named exploit.
+- shinyquagsire23 (×1): not an answer: A developer's handle, not an exploit.
+- shuffle2 (×1): **to the Inbox** (judge unsure) as shuffle2 (race): I may recognise this as a console exploit, but I cannot confirm it.
+- signature = AES-ENCRYPT (×1): not an answer: A code fragment, not an exploit name.
+- slowhax/waithax (×1): **to the Inbox** as slowhax/waithax (race): Real 3DS exploits from the Smealum-era hax family that run unsigned code.
+- smcCpuSuspend (×1): **to the Inbox** (judge unsure) as smcCpuSuspend (heisenbug): Possibly a Switch secure-monitor function name used in exploit work, but I cannot confirm it is a named exploit.
+- smcReadWriteRegister (×1): **to the Inbox** (judge unsure) as smcReadWriteRegister (heisenbug): Possibly a Switch secure-monitor function name, but I cannot confirm it is a named exploit.
+- spl (×1): not an answer: The Switch Secure Platform Library, a system component rather than an exploit.
+- srv:pm (×1): not an answer: A Switch system service name, not an exploit.
+- srv:pm" process registration (×1): not an answer: A system service and process-registration detail, not an exploit name.
+- ssl (×1): not an answer: A generic term for a TLS/SSL service, not a named exploit.
+- ssl CVE-2021-43527 (×1): not an answer: CVE-2021-43527 is a signature-verification bug in NSS, not a console jailbreak.
+- ssl Certificate verification bypass (×1): not an answer: A generic description of a bug class, not a named console exploit.
+- ssl broken RNG (×1): not an answer: A generic description of a bug class, not a named console exploit.
+- superhax (×1): **to the Inbox** (judge unsure) as superhax (race): I may recognise this as a console exploit name, but I cannot confirm it.
+- svcBackdoor (×1): **to the Inbox** (judge unsure) as svcBackdoor (heisenbug): Possibly a Switch kernel SVC technique name, but I cannot confirm it is a named exploit.
+- svcBreak (×1): not an answer: svcBreak is a 3DS kernel system call, not a named jailbreak exploit.
+- svcControlMemory (×1): not an answer: svcControlMemory is a 3DS kernel system call, not a named exploit.
+- svcControlMemory MemoryOperation MAP memory-permissions (×1): **to the Inbox** (judge unsure) as svcControlMemory MemoryOperation MAP memory-permissions (heisenbug): This describes a kernel bug, not a named exploit, and I cannot confirm a named exploit it belongs to.
+- svcControlMemory Parameter checks (×1): not an answer: This is a generic description of missing parameter checks, not a named exploit.
+- svcCreateProcess (×1): not an answer: svcCreateProcess is a kernel system call, not a named exploit.
+- svcGetInfo (×1): not an answer: svcGetInfo is a kernel system call, not a named exploit.
+- svcGetResourceLimit (×1): not an answer: svcGetResourceLimit is a kernel system call, not a named exploit.
+- svcGetThreadList (×1): not an answer: svcGetThreadList is a kernel system call, not a named exploit.
+- svcGetThreadList process reference leak (×1): **to the Inbox** (judge unsure) as svcGetThreadList process reference leak (leak): This describes a kernel bug, not a named exploit, and I cannot confirm a named exploit it belongs to.
+- svcKernelSetState (×1): not an answer: svcKernelSetState is a kernel system call, not a named exploit.
+- svcKernelSetState op=3 could map the NULL page (×1): **to the Inbox** (judge unsure) as svcKernelSetState op=3 could map the NULL page (heisenbug): This describes a kernel bug, not a named exploit, and I cannot confirm a named exploit it belongs to.
+- svcMapProcessMemory (×1): not an answer: svcMapProcessMemory is a kernel system call, not a named exploit.
+- svcMapProcessMemory can map the NULL page (×1): **to the Inbox** (judge unsure) as svcMapProcessMemory can map the NULL page (heisenbug): This describes a kernel bug, not a named exploit, and I cannot confirm a named exploit it belongs to.
+- svcReadProcessMemory/svcWriteProcessMemory memory (×1): not an answer: This refers to kernel system calls and memory access, not a named exploit.
+- svcSetProcessIdealProcessor (×1): not an answer: svcSetProcessIdealProcessor is a kernel system call, not a named exploit.
+- svcStartInterProcessDma (×1): not an answer: svcStartInterProcessDma is a kernel system call, not a named exploit.
+- svcUnbindInterrupt (×1): not an answer: svcUnbindInterrupt is a kernel system call, not a named exploit.
+- svcUnbindInterrupt double free when irqId = 15 (×1): **to the Inbox** (judge unsure) as svcUnbindInterrupt double free when irqId = 15 (heisenbug): This describes a kernel bug, not a named exploit, and I cannot confirm a named exploit it belongs to.
+- svcWaitForAddress (×1): not an answer: svcWaitForAddress is a kernel system call, not a named exploit.
+- syscalls (×1): not an answer: This is a generic term for system calls, not a named exploit.
+- title-downgrading (×1): not an answer: This is a general practice, not a named exploit or jailbreak tool.
+- transfermeme (×1): not an answer: This is not a real exploit name.
+- usbhs (×1): **to the Inbox** (judge unsure) as usbhs (heisenbug): I recognise it only as a console service name, not as a named jailbreak exploit.
+- usbhs uninitialized IClientEpSession (×1): **to the Inbox** (judge unsure) as usbhs uninitialized IClientEpSession (heisenbug): This describes a service bug, not a named exploit, and I cannot confirm a named exploit it belongs to.
+- version (×1): not an answer: This is a generic word, not a named exploit.
+- veryslowpidhax (×1): **to the Inbox** (judge unsure) as veryslowpidhax (race): Possibly a named console exploit, but I cannot confirm it from memory.
+- vtable (×1): not an answer: A C++ virtual dispatch table, not a console or phone exploit.
+- warmboot binary (×1): **to the Inbox** (judge unsure) as warmboot binary (heisenbug): Sounds like a payload or binary name tied to a console boot exploit, not a clearly named exploit.
+- wlan (×1): not an answer: A generic term for wireless LAN, not a named exploit.
+- wlan SetMulticastList heap buffer overflow (×1): **to the Inbox** (judge unsure) as wlan SetMulticastList heap buffer overflow (heisenbug): A descriptive bug report for a wireless driver that may be real, but I cannot place it as a named jailbreak exploit.
+- yellows8 (×1): **to the Inbox** (judge unsure) as yellows8 (race): Looks like a hacker's handle rather than an exploit name, and I am not certain.

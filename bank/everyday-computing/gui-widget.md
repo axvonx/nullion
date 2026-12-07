@@ -11,7 +11,7 @@ id: gui-widget · domain: everyday-computing · status: draft
 - button | push button | command button (auto)
 - radio button | option button | radio (auto)
 - menu bar | menu strip | main menu (auto)
-- context menu | popup menu | right-click menu | shortcut menu | contextual menu (auto)
+- context menu | popup menu | right-click menu | shortcut menu | contextual menu | cascading menu (auto)
 - progress bar | progress indicator | loading bar (auto)
 - label | static text | text label | caption (auto)
 - toolbar | button bar | tool strip (auto)
@@ -36,7 +36,7 @@ id: gui-widget · domain: everyday-computing · status: draft
 - chart (auto)
 - calendar (auto)
 - panel (auto)
-- slider | trackbar | slide control (auto)
+- slider | trackbar | slide control | seek bar (auto)
 - combo box | combo (auto)
 - list box | list control | select list (auto)
 - spinner | spin box | spin button | number input | input number | numeric input | numeric field | numeric up-down | up-down control (auto)
@@ -94,9 +94,14 @@ id: gui-widget · domain: everyday-computing · status: draft
 
 ## Race condition
 - magnifier | loupe (auto)
+- back to top | back-top | scroll to top button (auto)
+- tri-state checkbox (auto)
+- fader (auto)
+- scrubber (auto)
+- mega menu (auto)
 
 ## Heisenbug
-- navigation rail (auto)
+- navigation rail | nav rail (auto)
 - menu extra | menu bar extra (auto)
 - disclosure triangle | disclosure widget (auto)
 - cycle button (auto)
@@ -112,7 +117,7 @@ id: gui-widget · domain: everyday-computing · status: draft
 - skeleton screen | skeleton | skeleton loader (auto)
 - command palette (auto)
 - gauge (auto)
-- pie menu | radial menu (auto)
+- pie menu | radial menu | marking menu (auto)
 - chip | pill | tag (auto)
 - infobar (auto)
 - color swatch | colour swatch (auto)
@@ -120,24 +125,16 @@ id: gui-widget · domain: everyday-computing · status: draft
 - wheel picker | picker wheel | picker (auto)
 - minimap (auto)
 - palette window | tool palette (auto)
+- angle slider (auto)
+- tour | product tour | coachmark (auto)
+- checked list box (auto)
+- system menu (auto)
+- sparkline (auto)
+- property grid (auto)
 
 ## Bit Flip
 - cover flow
 
 ## Inbox
-- angle slider (suggested: heisenbug)
-- back to top | back-top | scroll to top button (suggested: race)
-- tour | product tour | coachmark (suggested: heisenbug)
-- tri-state checkbox (suggested: race)
 - rocker switch (suggested: heisenbug)
-- checked list box (suggested: heisenbug)
-- seek bar (suggested: leak)
-- fader (suggested: race)
-- scrubber (suggested: race)
 - jog dial (suggested: heisenbug)
-- cascading menu (suggested: leak)
-- marking menu (suggested: heisenbug)
-- mega menu (suggested: race)
-- system menu (suggested: heisenbug)
-- sparkline (suggested: heisenbug)
-- property grid (suggested: heisenbug)

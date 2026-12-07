@@ -12,12 +12,13 @@ id: computer-port · domain: everyday-computing · status: approved
 - Lightning | Apple Lightning | Lightning connector | Lightning port (auto)
 - Thunderbolt | Thunderbolt 3 | Thunderbolt port | TB3 (auto)
 - parallel port | printer port | pc parallel port (auto)
+- D-Sub (auto)
 
 ## Works on my machine
 - DE-9 | DB-9 | D-Sub 9 | RS-232 port
 
 ## Null pointer exception
-- DVI | Digital Visual Interface | dvi connector | DVI-D | DVI-I (auto)
+- DVI | Digital Visual Interface | dvi connector | DVI-D | DVI-I | DVI-A (auto)
 - phone connector | Phone connector (audio) | headphone jack | audio jack | 3.5 mm jack | TRS jack (auto)
 - eSATA | External SATA | eSATA port | ext SATA (auto)
 - RJ-11 | 6P4C (auto)
@@ -37,6 +38,9 @@ id: computer-port · domain: everyday-computing · status: approved
 - Molex connector | Molex | Molex 4-pin | Molex power (auto)
 - coaxial power connector | barrel connector | Barrel jack | DC barrel jack | power jack (auto)
 - DB-25 | 25-pin D-sub (auto)
+- AUI (auto)
+- DIN (auto)
+- TRS connector | TRS (auto)
 
 ## Memory leak
 - BNC connector | Bayonet Neill-Concelman | BNC | British Naval Connector (auto)
@@ -46,6 +50,14 @@ id: computer-port · domain: everyday-computing · status: approved
 - registered jack (auto)
 - XLR | XLR connector | XLR3 | Cannon connector | XLR plug (auto)
 - 12VHPWR (auto)
+- NEMA 5-15 (auto)
+- 8-pin DIN (auto)
+- AV Multi (auto)
+- DA-15 (auto)
+- DB-15 (auto)
+- DC-37 (auto)
+- Euroblock (auto)
+- TNC (auto)
 
 ## Race condition
 - DIN connector (auto)
@@ -59,9 +71,17 @@ id: computer-port · domain: everyday-computing · status: approved
 - Parallel ATA | PATA (auto)
 - PL-259 | UHF connector (auto)
 - GPIB (IEEE-488) | GPIB connector (auto)
-- Centronics (auto)
+- Centronics | Centronics port (auto)
 - game port | joystick port | Atari joystick port (auto)
 - edge connector | Card edge connector (auto)
+- 2.5 mm TRS (auto)
+- Dock connector (auto)
+- 6.35 mm jack (auto)
+- TRRS (auto)
+- 13W3 (auto)
+- DB-19 (auto)
+- GPMI (auto)
+- Mini-UHF | UHF / Mini-UHF (auto)
 
 ## Heisenbug
 - DB13W3 (auto)
@@ -113,7 +133,7 @@ id: computer-port · domain: everyday-computing · status: approved
 - Speakon connector | Speakon (auto)
 - micro ribbon connector (auto)
 - Mobile High-Definition Link | MHL (auto)
-- DIN-5 | DIN 41524 | MIDI connector (auto)
+- DIN-5 | DIN 41524 | MIDI connector | DIN 5-pin (auto)
 - Mini SAS (auto)
 - IEC C14 | IEC 60320 C14 (auto)
 - Winchester connector (auto)
@@ -125,14 +145,45 @@ id: computer-port · domain: everyday-computing · status: approved
 - ST connector (auto)
 - Apple 30-pin dock connector (auto)
 - concentric twinax connector (auto)
+- Apple AAUI (auto)
+- Belling-Lee (auto)
+- HDI-45 (auto)
+- LFH (auto)
+- MMCX (auto)
+- P&D (auto)
+- SpaceWire | SpaceWire networks (auto)
+- SuperMHL (auto)
+- Hex-Bus (auto)
+- LEMO 00 (auto)
 
 ## Bit Flip
 - XJACK
   note: XJACK, created by Megahertz and sold by 3Com after it bought Megahertz in 1995, was a full-size RJ-11/RJ-45 jack that slid out of the edge of a thin PC Card modem or network card, so a standard phone or Ethernet plug could clip into a card too thin to hold one.
 
 ## Inbox
-- 2.5 mm TRS (suggested: race)
-- NEMA 5-15 (suggested: leak)
-- Dock connector (suggested: race)
-- 6.35 mm jack (suggested: race)
-- TRRS (suggested: race)
+- 6P2C (suggested: race)
+- CoaXPress (suggested: race)
+- DiiVA (suggested: heisenbug)
+- FME (suggested: race)
+- Gigabit Video Interface (suggested: race)
+- Hirose W.FL (suggested: race)
+- IDC (suggested: leak)
+- MHF (suggested: race)
+- Mini-jack (suggested: npe)
+- RP-SMA (suggested: leak)
+- RP-TNC (suggested: race)
+- SCSI (suggested: npe)
+- SHV (suggested: heisenbug)
+- SMA (suggested: leak)
+- SMB (suggested: race)
+- SMC (suggested: heisenbug)
+- SDI | Serial digital interface (suggested: race)
+- TDIF (suggested: race)
+- TRRS connector (suggested: npe)
+- TRS phone connector | TRS phone connectors (suggested: npe)
+- Triax (suggested: race)
+- Triaxial (suggested: race)
+- Twin BNC (suggested: race)
+- Twinax (suggested: race)
+- VIVO (suggested: heisenbug)
+- 3.5mm TRS | 1/8" tip-ring-sleeve mini jack (suggested: npe)

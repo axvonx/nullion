@@ -1,0 +1,501 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## orm · Name an ORM
+- ADO.NET Entity Framework · ×1
+- AGPL-3 · ×1
+- AI and Agents 40 · ×1
+- API · ×1
+- ASF · ×1
+- ASP.NET 6 · ×1
+- AST 2 · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Admin Panels 4 · ×1
+- Admin Templates 2 · ×1
+- Advisories · ×1
+- Agile Development Tools 4 · ×1
+- Algorithms and Design Patterns 5 · ×1
+- All Features · ×1
+- All services · ×1
+- Application Servers 3 · ×1
+- Archives · ×1
+- Asynchronous Programming 9 · ×1
+- Audio & Video Processing 8 · ×1
+- Authentication 2 · ×1
+- Authentication 7 · ×1
+- Authorization 2 · ×1
+- Automation 2 · ×1
+- Awesome · ×1
+- BSD 68 · ×1
+- Base One Foundation Component Library · ×1
+- Become a sponsor · ×1
+- Benchmarking 1 · ×1
+- Blog · ×1
+- Blogging 2 · ×1
+- Branches · ×1
+- Brazilian Portuguese 3 · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build Tools 4 · ×1
+- Build tools 9 · ×1
+- Build with Copilot · ×1
+- Built-in Classes Enhancement 5 · ×1
+- Business Software · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C 1 · ×1
+- C 4 · ×1
+- C 6 · ×1
+- C# 1 · ×1
+- C# 43 · ×1
+- C++ 11 · ×1
+- C++ 15 · ×1
+- C++ 9 · ×1
+- CC BY-SA 4.0 · ×1
+- CLI Development 13 · ×1
+- CLI Tools 10 · ×1
+- CMS 2 · ×1
+- CRUD Generators 1 · ×1
+- Caching 6 · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Cheatsheets 3 · ×1
+- Clear All Filters · ×1
+- Clear filters · ×1
+- Code · ×1
+- Code Analysis 20 · ×1
+- Code Generators 15 · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- CoffeeScript 5 · ×1
+- Collaborative Development 1 · ×1
+- Command-line apps 47 · ×1
+- Command-line utilities 40 · ×1
+- Commits · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison of object–relational mapping software · ×1
+- Compression 5 · ×1
+- Computer Vision 7 · ×1
+- Computer-Aided Software Engineering · ×1
+- Configuration Files 5 · ×1
+- Contact · ×1
+- Content management systems 6 · ×1
+- Control flow 10 · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Core Data by Apple for Mac OS X and iOS · ×1
+- Create a Project · ×1
+- Creative Commons Attribution License 6 · ×1
+- Cross-platform integration 4 · ×1
+- Cryptography 4 · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cython 3 · ×1
+- D 1 · ×1
+- Dashboards · ×1
+- Data Analysis 3 · ×1
+- Data Ingestion / ETL 6 · ×1
+- Data Validation 4 · ×1
+- Data Visualization 11 · ×1
+- Data validation 8 · ×1
+- Database 28 · ×1
+- Database 6 · ×1
+- Database Drivers 19 · ×1
+- Date 6 · ×1
+- Date and Time 5 · ×1
+- Debugging / Profiling 14 · ×1
+- Debugging Tools 12 · ×1
+- Deep Learning 7 · ×1
+- Dependabot · ×1
+- Dependency Parser · ×1
+- Dependency Resolver · ×1
+- Desktop Operating Systems 5 · ×1
+- DevOps Tools 16 · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Diff · ×1
+- Digest · ×1
+- Distributed Computing 5 · ×1
+- Distributed Tracing 1 · ×1
+- Distribution 5 · ×1
+- Do not share my personal information · ×1
+- Docker · ×1
+- Docs · ×1
+- Documentation · ×1
+- Documentation 4 · ×1
+- Documentation 6 · ×1
+- Drizzle ORM · ×1
+- ERP 1 · ×1
+- Eclipse Distribution License · ×1
+- Ecosyste.ms · ×1
+- Email 3 · ×1
+- Email 5 · ×1
+- Enterprise Objects Framework · ×1
+- Enterprises · ×1
+- Environment Management 4 · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- File Format Processing 19 · ×1
+- File Manipulation 18 · ×1
+- Filesystem 16 · ×1
+- Financial services · ×1
+- Fork 28 · ×1
+- Formats and Protocols 13 · ×1
+- Forum 1 · ×1
+- Functional Programming 5 · ×1
+- Functional programming 6 · ×1
+- Funds · ×1
+- GNU Lesser General Public License · ×1
+- GUI Development 12 · ×1
+- Game Development 7 · ×1
+- Geolocation 3 · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go 1 · ×1
+- GoBatis · ×1
+- Government · ×1
+- HTML 2 · ×1
+- HTML 4 · ×1
+- HTML Manipulation 5 · ×1
+- HTTP 12 · ×1
+- HTTP Clients 6 · ×1
+- Hardware 4 · ×1
+- Hardware 9 · ×1
+- Healthcare · ×1
+- Humanize 5 · ×1
+- Image 8 · ×1
+- Image Processing 8 · ×1
+- Implementations 5 · ×1
+- Insights · ×1
+- Integrated Development Environments · ×1
+- Integrations · ×1
+- Interactive Interpreter 5 · ×1
+- Internationalization · ×1
+- Issues · ×1
+- Issues 4 · ×1
+- JOOQ Object Oriented Querying · ×1
+- JPA 2.0 · ×1
+- JSON representation · ×1
+- JSP 4 · ×1
+- JavaScript 358 · ×1
+- Job Schedulers 6 · ×1
+- Job queues 12 · ×1
+- Jupyter Notebook 2 · ×1
+- LICENSE · ×1
+- Laravel Doctrine ORM · ×1
+- Learn how and when to remove this message · ×1
+- License Parser · ×1
+- List of object–relational mapping software · ×1
+- LiteSQL C++ Object Persistence Framework · ×1
+- Logging 4 · ×1
+- Logging 5 · ×1
+- MIT license · ×1
+- Machine Learning 13 · ×1
+- Mad science 19 · ×1
+- Makefile · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Math 5 · ×1
+- Messaging 4 · ×1
+- Microsoft ADO.NET Entity Framework · ×1
+- Microsoft Windows 4 · ×1
+- Minifiers 5 · ×1
+- Miscellaneous 2 · ×1
+- Miscellaneous 42 · ×1
+- Mobile Operating Systems 11 · ×1
+- More... Category filters · ×1
+- More... OS filters · ×1
+- More... Programming Language filters · ×1
+- More... Status filters · ×1
+- More... Translations filters · ×1
+- Most Popular Most Popular · ×1
+- Name · ×1
+- Natural Language Processing 8 · ×1
+- Natural language processing 5 · ×1
+- Network 5 · ×1
+- Network Virtualization 3 · ×1
+- Newsletters 4 · ×1
+- Node.js management 5 · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Number 4 · ×1
+- ORM 8 · ×1
+- OSI-Approved Open Source 199 · ×1
+- OST · ×1
+- Object Brokering 1 · ×1
+- Object Oriented 16 · ×1
+- Object-Relational Mapping · ×1
+- Object–relational mapping · ×1
+- Official 1 · ×1
+- Open Collective · ×1
+- Open Source Software · ×1
+- PHP 34 · ×1
+- Package Management 8 · ×1
+- Package Repositories 3 · ×1
+- Packages · ×1
+- Packages 504 · ×1
+- Papers · ×1
+- Parser Generators 1 · ×1
+- Parsing 23 · ×1
+- Partners · ×1
+- Penetration Testing 5 · ×1
+- Podcasts 5 · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Process management 7 · ×1
+- Production/Stable 59 · ×1
+- Project Name · ×1
+- Projects · ×1
+- Projects 558 · ×1
+- Pull requests 3 · ×1
+- Python 2 · ×1
+- Python 458 · ×1
+- Quantum Computing 4 · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Real-time 10 · ×1
+- Recommender Systems 3 · ×1
+- Related lists 2 · ×1
+- Reload · ×1
+- Report repository · ×1
+- Repositories · ×1
+- Resource center · ×1
+- Resources 10 · ×1
+- Resources 17 · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby · ×1
+- Rust 16 · ×1
+- Rust 5 · ×1
+- SBOM Parser · ×1
+- Science 18 · ×1
+- Scientific/Engineering 3 · ×1
+- Search 5 · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security 6 · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Serialization 3 · ×1
+- Serialization 6 · ×1
+- Server Operating Systems 1 · ×1
+- Shell 4 · ×1
+- Sign up · ×1
+- Site Documentation · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Software Development · ×1
+- Software Development 222 Object-Relational Mapping · ×1
+- Software Testing 1 · ×1
+- Source 1 · ×1
+- Source Code Analysis 1 · ×1
+- SourceForge Podcast · ×1
+- SourceForge Reviews · ×1
+- Sponsors · ×1
+- Sponsors 2 · ×1
+- Star 662 · ×1
+- Startups · ×1
+- Static Site Generators 2 · ×1
+- Static site generators 3 · ×1
+- Status · ×1
+- Streams 13 · ×1
+- Subscribe to our Newsletter · ×1
+- Summary · ×1
+- Supply Chain Security 2 · ×1
+- Support · ×1
+- Support Customer support · ×1
+- TOPLink/Smalltalk · ×1
+- Tags · ×1
+- Task Queues 5 · ×1
+- Template Engines 2 · ×1
+- Templating 5 · ×1
+- Terms · ×1
+- Testing 22 · ×1
+- Testing 27 · ×1
+- Text 16 · ×1
+- Text Processing 15 · ×1
+- Timeline · ×1
+- Tools 1 · ×1
+- Top Downloaded Projects · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tutorials 7 · ×1
+- TypeScript 106 · ×1
+- TypeScript 5 · ×1
+- UML 2 · ×1
+- URL 7 · ×1
+- View 6446 business solutions · ×1
+- View all files · ×1
+- Visual Basic .NET 4 · ×1
+- Web APIs 11 · ×1
+- Web Asset Management 3 · ×1
+- Web Frameworks 11 · ×1
+- Web Scraping 8 · ×1
+- Web Security 4 · ×1
+- Web Servers 5 · ×1
+- Web frameworks 23 · ×1
+- WebSocket 5 · ×1
+- Websites 1 · ×1
+- Weird 9 · ×1
+- Why GitHub · ×1
+- XML Editor/Validator/Designer with CAMV · ×1
+- XSL · ×1
+- You're on page 1 · ×1
+- agents 11 · ×1
+- ai 21 · ×1
+- ai-agents 11 · ×1
+- api 11 · ×1
+- api 14 · ×1
+- artificial-intelligence 7 · ×1
+- async 8 · ×1
+- asyncio 21 · ×1
+- awesome 9 · ×1
+- awesome-go-orms · ×1
+- awesome-list · ×1
+- awesome-sqlalchemy · ×1
+- beanie · ×1
+- browser 12 · ×1
+- cam editor · ×1
+- cli 20 · ×1
+- cli 32 · ×1
+- cli-app 8 · ×1
+- code/schema generator · ×1
+- command-line 15 · ×1
+- cross-platform 8 · ×1
+- data 7 · ×1
+- data-analysis 8 · ×1
+- data-engineering 8 · ×1
+- data-science 34 · ×1
+- data-visualization 8 · ×1
+- database 14 · ×1
+- database 9 · ×1
+- deep-learning 17 · ×1
+- developer-tools 8 · ×1
+- django · ×1
+- django 25 · ×1
+- ecosyste.ms · ×1
+- ecosyste.ms All services Data Packages · ×1
+- electron 6 · ×1
+- es6 7 · ×1
+- express 6 · ×1
+- fastapi 8 · ×1
+- fgt_vm64_kvm-v6-build0932-fortinet.out.kvm.qcow2 · ×1
+- flask 12 · ×1
+- framework 10 · ×1
+- framework 11 · ×1
+- github/ workflows · ×1
+- gitignore · ×1
+- go-firestorm · ×1
+- go-queryset · ×1
+- go-sqlbuilder · ×1
+- go-store · ×1
+- golangci.yml · ×1
+- graphql 6 · ×1
+- grimoire · ×1
+- gui 8 · ×1
+- hibernate-orm-5.6.15 · ×1
+- hibernate-release-5.6.15.final.zip · ×1
+- hibernate-release-6.4.4 · ×1
+- html 6 · ×1
+- http 12 · ×1
+- http 15 · ×1
+- https://gitea.com/xorm/xorm · ×1
+- https://github.com/correia-jpv/fucking-awesome-nodejs · ×1
+- https://github.com/vinta/awesome-python · ×1
+- iBoxDB Resources · ×1
+- improve it · ×1
+- inline citations · ×1
+- iot 8 · ×1
+- javascript 149 · ×1
+- js 7 · ×1
+- json 11 · ×1
+- json 14 · ×1
+- koa 6 · ×1
+- linter 11 · ×1
+- linux 6 · ×1
+- linux 7 · ×1
+- list.txt · ×1
+- llm 19 · ×1
+- machine-learning 31 · ×1
+- macos 6 · ×1
+- main_test.go · ×1
+- markdown 9 · ×1
+- microservices 6 · ×1
+- mongodb 10 · ×1
+- mysql 13 · ×1
+- net framework v4.0.30319 · ×1
+- node 47 · ×1
+- node-js 11 · ×1
+- node-module 6 · ×1
+- nodejs 171 · ×1
+- npm 12 · ×1
+- npm-package 17 · ×1
+- object–relational mapping · ×1
+- open-source 8 · ×1
+- openai 12 · ×1
+- original research · ×1
+- orm 8 · ×1
+- ormeter.net · ×1
+- ormeter.net .NET LINQ ORM Comparison · ×1
+- pandas 11 · ×1
+- performance 7 · ×1
+- postgres 7 · ×1
+- postgresql 16 · ×1
+- prisma-client-go · ×1
+- promise 8 · ×1
+- pydantic 13 · ×1
+- pypi 8 · ×1
+- python 359 · ×1
+- python3 30 · ×1
+- pytorch 14 · ×1
+- queue 6 · ×1
+- rag 8 · ×1
+- react 9 · ×1
+- redis 8 · ×1
+- redis 9 · ×1
+- relate · ×1
+- rest 8 · ×1
+- rest 9 · ×1
+- rust 13 · ×1
+- security 7 · ×1
+- server 10 · ×1
+- shell 8 · ×1
+- sql 11 · ×1
+- sql 7 · ×1
+- sqlboiler · ×1
+- sqlite · ×1
+- sqlite 11 · ×1
+- stream 7 · ×1
+- swagger 7 · ×1
+- synthesis · ×1
+- talk page · ×1
+- terminal 10 · ×1
+- terminal 8 · ×1
+- test 6 · ×1
+- testing 14 · ×1
+- testing 15 · ×1
+- testing-tools 6 · ×1
+- typescript 47 · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- web 8 · ×1
+- web 9 · ×1
+- web-scraping 7 · ×1
+- web2py · ×1
+- windows 6 · ×1
+- wsgi 7 · ×1
+- wysiwyg web app builder · ×1
+

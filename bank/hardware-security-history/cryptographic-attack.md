@@ -16,10 +16,10 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - collision attack | hash collision attack | collision attacks (auto)
 - padding oracle attack | padding oracle | padding oracle attacks (auto)
 - differential cryptanalysis | differential attack | differential cryptanalysis attack (auto)
-- chosen-ciphertext attack | chosen ciphertext (auto)
+- chosen-ciphertext attack | chosen ciphertext | Lunchtime attack | Lunchtime (auto)
 - BREACH | BREACH attack (auto)
 - cold boot attack | cold boot (auto)
-- chosen-plaintext attack | chosen plaintext (auto)
+- chosen-plaintext attack | chosen plaintext | Adaptive chosen-plaintext attack | Chosen-plaintext Adaptive (auto)
 - frequency analysis | letter frequency analysis | frequency attack (auto)
 - birthday attack | birthday paradox attack | birthday paradox (auto)
 - rainbow table | rainbow tables | rainbow table attack (auto)
@@ -42,9 +42,21 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - Rowhammer (auto)
 - Logjam (auto)
 
+## Memory leak
+- Adaptive chosen-ciphertext attack (auto)
+- Cross-protocol attack | Cross-Protocol (auto)
+- Electromagnetic attack (auto)
+- Power analysis attack | Power Analysis Attacks (auto)
+- Fluhrer-Mantin-Shamir attack | RC4-Attack-FMS (auto)
+- SSL stripping (auto)
+
 ## Race condition
 - evil maid attack | evil maid (auto)
 - Pollard's rho (auto)
+- Known-key attack | Known-key (auto)
+- AlFardan RC4 attack | RC4-Attack-AlF (auto)
+- TIME (auto)
+- Zygalski sheets (auto)
 
 ## Heisenbug
 - 3-subset meet-in-the-middle attack (auto)
@@ -121,9 +133,15 @@ id: cryptographic-attack · domain: hardware-security-history · status: approve
 - power analysis | differential power analysis | simple power analysis | DPA (auto)
 - Dragonblood (auto)
 - Plundervolt (auto)
+- Mantin attack | RC4-Attack-Man (auto)
+- Paul-Preneel attack | RC4-Attack-Pau (auto)
+- Hill climbing cryptanalysis (auto)
 
 ## Bit Flip
 - Bar mitzvah attack
 
 ## Inbox
-- Hill climbing cryptanalysis (suggested: heisenbug)
+- ROCA | ROCA vulnerability (suggested: leak)
+- Traffic analysis (suggested: leak)
+- Klima03 (suggested: heisenbug)
+- TEMPEST (suggested: leak)

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://github.com/manuzhang/awesome-streaming",
+   "why": "Main curated awesome-list of stream processing systems, grouped by type: streaming engines (Flink, Storm, Samza, Apex, Spark Streaming, Mantis, AthenaX, etc.), libraries, streaming SQL, IoT, DSLs, data pipelines, online ML and closed-source/managed services (Google Cloud Dataflow and others)"
+  },
+  {
+   "url": "https://www.context-awesome.com/list/manuzhang/awesome-streaming",
+   "why": "Mirror of the manuzhang list, possibly a different snapshot; shows the Streaming SQL, Toolkit and Closed Source sections"
+  },
+  {
+   "url": "https://github.com/aalhour/awesome-streaming",
+   "why": "Fork of awesome-streaming whose entries may differ from upstream; lists Storm, Heron, Samza, Flink and other frameworks with descriptions"
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/lists/eric-erki%2Fawesome-streaming",
+   "why": "Ecosyste.ms registry view of the eric-erki awesome-streaming fork; each streaming framework/library is a separate entry tagged by topic"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Stream_processing",
+   "why": "Wikipedia article on stream processing (not confirmed by search; URL from memory). Expected to list stream processing languages, frameworks and research/commercial systems"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Stream_processing",
+   "why": "Wikipedia category of stream processing systems and related articles (not confirmed by search; URL from memory)"
+  }
+ ]
+}

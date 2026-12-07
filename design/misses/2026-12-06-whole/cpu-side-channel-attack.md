@@ -1,0 +1,31 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## cpu-side-channel-attack · Name a CPU side-channel attack
+- About · ×1
+- Accessibility · ×1
+- Blog · ×1
+- CVE · ×1
+- Colophon · ×1
+- Containers · ×1
+- Contribute · ×1
+- Documentation · ×1
+- Downloads · ×1
+- English · ×1
+- Errata · ×1
+- Foreshadow-SGX · ×1
+- Français · ×1
+- Jobs · ×1
+- Knowledge · ×1
+- Knowledgebase · ×1
+- Locations · ×1
+- Packages · ×1
+- Products · ×1
+- RAMBleed · ×1
+- Solution · ×1
+- Subscriptions · ×1
+- Support · ×1
+- The researchers built a tool called InSpectre Gadget · ×1
+- Troubleshoot · ×1
+- X · ×1
+- a user-after-free memory vulnerability but for CPUs · ×1
+- reported in May 2025 by researchers from ETH Zurich · ×1

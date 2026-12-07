@@ -1,0 +1,978 @@
+{
+ "compact_memory": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "compact_memory",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "compact_unevictable_allowed": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "compact_unevictable_allowed",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "compaction_proactiveness": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "compaction_proactiveness",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "core_uses_pid": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "core_uses_pid",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dentry-state": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "text": "dentry-state",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dirty_background_bytes": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "dirty_background_bytes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dirty_bytes": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "dirty_bytes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dirty_expire_centisecs": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "dirty_expire_centisecs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dirty_writeback_centisecs": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "dirty_writeback_centisecs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dirtytime_expire_seconds": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "dirtytime_expire_seconds",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "drop_caches": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "drop_caches",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "enable_soft_offline": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "enable_soft_offline",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "entropy_avail": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "entropy_avail",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "extfrag_threshold": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "extfrag_threshold",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ftrace_enabled": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "ftrace_enabled",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hardlockup_all_cpu_backtrace": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hardlockup_all_cpu_backtrace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "highmem_is_dirtyable": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "highmem_is_dirtyable",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hugetlb_shm_group": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "hugetlb_shm_group",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hung_task_all_cpu_backtrace": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hung_task_all_cpu_backtrace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hung_task_check_count": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hung_task_check_count",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hung_task_check_interval_secs": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hung_task_check_interval_secs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hung_task_detect_count": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hung_task_detect_count",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hung_task_warnings": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hung_task_warnings",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "hyperv_record_panic_msg": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hyperv_record_panic_msg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ignore-unaligned-usertrap": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "ignore-unaligned-usertrap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "io_uring_group": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "io_uring_group",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.acct": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "acct",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.auto_msgmni": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "auto_msgmni",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.bpf_stats_enabled": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "bpf_stats_enabled",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.cap_last_cap": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "cap_last_cap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.core_pipe_limit": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "core_pipe_limit",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.ctrl-alt-del": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "ctrl-alt-del",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.ftrace_dump_on_oops": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "ftrace_dump_on_oops",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.hardlockup_panic": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hardlockup_panic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.hung_task_panic": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hung_task_panic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.hung_task_timeout_secs": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "hung_task_timeout_secs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.io_uring_disabled": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "io_uring_disabled",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.kexec_load_limit_panic": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "kexec_load_limit_panic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.modprobe": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "modprobe",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.msg_next_id": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "msg_next_id",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.msgmax": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "msgmax",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.msgmni": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "msgmni",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.ngroups_max": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "ngroups_max",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.ns_last_pid": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "ns_last_pid",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.numa_balancing": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "numa_balancing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.numa_balancing_promote_rate_limit_MBps": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "numa_balancing_promote_rate_limit_MBps",
+   "via": "authority-finds.py (linux-sysctl-key.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "kernel.oops_all_cpu_backtrace": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "oops_all_cpu_backtrace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.osrelease": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "osrelease",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.panic_on_io_nmi": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "panic_on_io_nmi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.panic_on_oops": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "panic_on_oops",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.panic_on_rcu_stall": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "panic_on_rcu_stall",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.panic_on_stackoverflow": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "panic_on_stackoverflow",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.panic_on_unrecovered_nmi": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "panic_on_unrecovered_nmi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.panic_on_warn": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "panic_on_warn",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.panic_print": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "panic_print",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.perf_cpu_time_max_percent": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "perf_cpu_time_max_percent",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.perf_event_max_contexts_per_stack": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "perf_event_max_contexts_per_stack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.perf_event_max_stack": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "perf_event_max_stack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.sched_util_clamp_max": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "sched_util_clamp_max",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.shmall": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "shmall",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.shmmax": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "shmmax",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.shmmni": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "shmmni",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.soft_watchdog": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "soft_watchdog",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.softlockup_all_cpu_backtrace": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "softlockup_all_cpu_backtrace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.split_lock_mitigate": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "split_lock_mitigate",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.sysctl_writes_strict": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "sysctl_writes_strict",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.tainted": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "tainted",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.task_delayacct": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "task_delayacct",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.threads-max": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "threads-max",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.timer_migration": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "timer_migration",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.traceoff_on_warning": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "traceoff_on_warning",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.tracepoint_printk": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "tracepoint_printk",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.warn_limit": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "warn_limit",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.watchdog": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "watchdog",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.watchdog_cpumask": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "watchdog_cpumask",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kernel.watchdog_thresh": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "watchdog_thresh",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kexec_load_disabled": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "kexec_load_disabled",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "kexec_load_limit_reboot": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "kexec_load_limit_reboot",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "legacy_va_layout": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "legacy_va_layout",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "max_rcu_stall_to_panic": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "max_rcu_stall_to_panic",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "mem_profiling": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "mem_profiling",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "movable_gigantic_pages": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "movable_gigantic_pages",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "nmi_wd_lpm_factor": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "nmi_wd_lpm_factor",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "nr_trim_pages": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "nr_trim_pages",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "perf_event_mlock_kb": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "perf_event_mlock_kb",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "perf_user_access": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "perf_user_access",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "pipe-user-pages-hard": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "text": "pipe-user-pages-hard",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "pipe-user-pages-soft": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "text": "pipe-user-pages-soft",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "poolsize": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "poolsize",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "powersave-nap": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "powersave-nap",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "printk": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "printk",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "printk_delay": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "printk_delay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "printk_devkmsg": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "printk_devkmsg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "printk_ratelimit": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "printk_ratelimit",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "printk_ratelimit_burst": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "printk_ratelimit_burst",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "protected_fifos": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "text": "protected_fifos",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "protected_hardlinks": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "text": "protected_hardlinks",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "protected_regular": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/fs.html",
+   "text": "protected_regular",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "reboot-cmd": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "reboot-cmd",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sched_energy_aware": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "sched_energy_aware",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sched_schedstats": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "sched_schedstats",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sched_util_clamp_min": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "sched_util_clamp_min",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sched_util_clamp_min_rt_default": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "sched_util_clamp_min_rt_default",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "shm_rmid_forced": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "shm_rmid_forced",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "unaligned-trap": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/kernel.html",
+   "text": "unaligned-trap",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.admin_reserve_kbytes": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "admin_reserve_kbytes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.memory_failure_early_kill": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "memory_failure_early_kill",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.memory_failure_recovery": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "memory_failure_recovery",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.mmap_rnd_bits": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "mmap_rnd_bits",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.mmap_rnd_compat_bits": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "mmap_rnd_compat_bits",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.nr_hugepages_mempolicy": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "nr_hugepages_mempolicy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.nr_overcommit_hugepages": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "nr_overcommit_hugepages",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.numa_stat": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "numa_stat",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.oom_dump_tasks": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "oom_dump_tasks",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.overcommit_kbytes": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "overcommit_kbytes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.page_lock_unfairness": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "page_lock_unfairness",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.percpu_pagelist_high_fraction": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "percpu_pagelist_high_fraction",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.stat_interval": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "stat_interval",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.stat_refresh": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "stat_refresh",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.unprivileged_userfaultfd": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "unprivileged_userfaultfd",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.user_reserve_kbytes": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "user_reserve_kbytes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vm.watermark_boost_factor": [
+  {
+   "source": "https://docs.kernel.org/admin-guide/sysctl/vm.html",
+   "text": "watermark_boost_factor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

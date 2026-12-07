@@ -1,0 +1,261 @@
+# Missed-guess triage: language-feature.md (2026-12-07)
+
+## language-feature · Name a programming language feature
+
+- Control flow (×1): already in the bank
+- Type aliasing (×1): already in the bank
+- control flow (×1): already in the bank
+- ACL2 (×1): not an answer: A theorem prover and Lisp-based language, not a named feature of a programming language.
+- ALGOL 68 (×1): not an answer: A programming language itself, not a feature of one.
+- ALGOL W (×1): not an answer: A programming language itself, not a feature of one.
+- ANSI (×1): not an answer: A standards body, not a language feature.
+- Abstract data types (×1): **to the Inbox** as Abstract data types (leak): A named language capability for hiding representation, described in Liskov's papers and PL textbooks.
+- ActionScript (×1): not an answer: A programming language itself, not a feature of one.
+- Ada (×1): not an answer: A programming language itself, not a feature of one.
+- AlexScript (×1): **to the Inbox** (judge unsure) as AlexScript (heisenbug): I do not recognise this as a known language or feature, so it goes to review.
+- AmbientTalk (×1): not an answer: A programming language itself, not a feature of one.
+- Anaphoric macro (×1): **to the Inbox** as Anaphoric macro (race): A named Lisp macro technique (such as aif) described in Paul Graham's On Lisp.
+- Array slicing (×1): **to the Inbox** as Array slicing (leak): A named capability for extracting sub-sequences, documented in Python and other language manuals.
+- Arturo (×1): not an answer: A programming language itself, not a feature of one.
+- Assignment operations (×1): **to the Inbox** as Assignment operators (leak): A named language construct (such as compound assignment operators like +=), covered in language manuals.
+- AutoHotkey (×1): not an answer: A scripting language itself, not a feature of one.
+- AutoIt (×1): not an answer: A scripting language itself, not a feature of one.
+- BASIC (×1): not an answer: A programming language family itself, not a feature of one.
+- Binding time (×1): not an answer: A classification of when bindings occur, not a named construct or capability of a language.
+- Blade (×1): not an answer: A templating engine or language, not a feature of a programming language.
+- Boolean algebra (×1): not an answer: A mathematical structure, not a feature of a programming language.
+- Business object (×1): not an answer: A software design concept, not a named feature of a programming language.
+- C# (×1): not an answer: A programming language itself, not a feature of one.
+- C++ (×1): not an answer: A programming language itself, not a feature of one.
+- C++11 (×1): not an answer: A language standard revision, not a feature.
+- C++98 (×1): not an answer: A language standard revision, not a feature.
+- C89 (×1): not an answer: A language standard revision, not a feature.
+- C90 (×1): not an answer: C90 is a version of the C language standard, not a named language feature.
+- C99 (×1): not an answer: C99 is a version of the C language standard, not a named language feature.
+- COBOL (×1): not an answer: COBOL is a programming language, not a feature of one.
+- COMEFROM (×1): **to the Inbox** as COMEFROM (heisenbug): COMEFROM is a control-flow construct documented in the INTERCAL language manual.
+- Call by object reference (×1): **to the Inbox** as Call by object reference (race): It is a parameter-passing evaluation strategy described in language specifications and programming language literature.
+- Chapel (×1): not an answer: Chapel is a programming language, not a feature.
+- Clean (×1): not an answer: Clean is a programming language, not a feature.
+- Clojure (×1): not an answer: Clojure is a programming language, not a feature.
+- ColdFusion (×1): not an answer: ColdFusion is a programming language and platform, not a feature.
+- Comparison of dependently typed programming languages (×1): not an answer: This is a Wikipedia article title, not a language feature.
+- Comparison of individual programming languages (×1): not an answer: This is a Wikipedia article title, not a language feature.
+- Comparison of multi-paradigm programming languages (×1): not an answer: This is a Wikipedia article title, not a language feature.
+- Comparison of programming languages (×1): not an answer: This is a Wikipedia article title, not a language feature.
+- Comparison of programming languages by type system (×1): not an answer: This is a Wikipedia article title, not a language feature.
+- Concurrent ML (×1): not an answer: Concurrent ML is a programming language, not a feature.
+- Context-free language reachability (×1): not an answer: It is a program-analysis formalism, not a construct or capability of a programming language.
+- Dao (×1): not an answer: Dao is a programming language, not a feature.
+- Data type (×1): **to the Inbox** as Data type (off-by-one): Data types are a core named language feature described in every language manual and specification.
+- Data types (×1): **to the Inbox** as Data types (off-by-one): Data types are a core named language feature described in every language manual and specification.
+- Delphi (×1): not an answer: Delphi is a programming language and IDE, not a feature.
+- Dyalect (×1): not an answer: Dyalect is a programming language, not a feature.
+- Dylan (×1): not an answer: Dylan is a programming language, not a feature.
+- Dynamic variable (×1): **to the Inbox** as Dynamic variable (race): Dynamic variables are a named scoping feature described in Common Lisp and other language specifications.
+- ECMA (×1): not an answer: ECMA is a standards organization, not a language feature.
+- ERRE (×1): not an answer: ERRE is a programming language, not a feature.
+- Ecstasy (×1): not an answer: Ecstasy is a programming language, not a language feature.
+- Eiffel (×1): not an answer: Eiffel is a programming language, not a language feature.
+- Ela (×1): not an answer: Ela is a programming language, not a language feature.
+- Elena (×1): not an answer: Elena is a programming language, not a language feature.
+- Elm (×1): not an answer: Elm is a programming language, not a language feature.
+- Erlang (×1): not an answer: Erlang is a programming language, not a language feature.
+- Evaluation strategy (×1): **to the Inbox** as Evaluation strategy (leak): A named language semantics concept (call-by-value, call-by-name, etc.) described in language specifications and papers.
+- Exception handling syntax (×1): **to the Inbox** as Exception handling syntax (npe): A named construct (try/catch/throw) documented in every major language manual.
+- Execution method/Compiled (×1): not an answer: Looks like a path from a comparison-table page, not a named language feature.
+- Execution method/Compiled/Bytecode (×1): not an answer: Looks like a path from a comparison-table page, not a named language feature.
+- Execution method/Compiled/Machine code (×1): not an answer: Looks like a path from a comparison-table page, not a named language feature.
+- Execution method/Interpreted (×1): not an answer: Looks like a path from a comparison-table page, not a named language feature.
+- Extend (×1): **to the Inbox** (judge unsure) as Extend (npe): Could be a keyword or construct in some language, but I cannot tell which one is meant.
+- Factor (×1): not an answer: Factor is a programming language, not a language feature.
+- Fat comma (×1): **to the Inbox** as Fat comma (heisenbug): Perl's => operator, a named construct documented in perlop.
+- Forth (×1): not an answer: Forth is a programming language, not a language feature.
+- Fortran (×1): not an answer: Fortran is a programming language, not a language feature.
+- FreeMat (×1): not an answer: FreeMat is a programming language and environment, not a language feature.
+- FutureBasic (×1): not an answer: FutureBasic is a programming language, not a language feature.
+- GOST 27974-88 (×1): not an answer: A Russian standard document for the Ada language, not a language feature.
+- Gambas (×1): not an answer: Gambas is a programming language, not a language feature.
+- Garbage collection/Allowed (×1): not an answer: Looks like a table-cell path from a comparison page, not a named language feature.
+- Go (×1): not an answer: Go is a programming language, not a language feature.
+- Gosu (×1): not an answer: Gosu is a programming language, not a language feature.
+- Groovy (×1): not an answer: Groovy is a programming language, not a language feature.
+- Haskell (×1): not an answer: A programming language, not a feature of one.
+- Hazard pointer (×1): **to the Inbox** (judge unsure) as Hazard pointer (heisenbug): A lock-free memory reclamation technique from a research paper, but it is unclear whether it counts as a language feature rather than a library or technique.
+- Here document (×1): **to the Inbox** as Here document (leak): A named redirection construct in the POSIX shell specification and Perl manual.
+- Huginn (×1): not an answer: A Ruby-based agent automation project, not a language feature.
+- ISO (×1): not an answer: A standards organisation, not a language feature.
+- ISO 10206:1991 (×1): not an answer: A standard document for Extended Pascal, not a language feature.
+- ISO 7185:1990 (×1): not an answer: A standard document for Pascal, not a language feature.
+- ISO/IEC 11756:1999 (×1): not an answer: A standard document for the M (MUMPS) language, not a language feature.
+- ISO/IEC 15145:1997 (×1): not an answer: A standard document, not a language feature.
+- Icon (×1): not an answer: A programming language, not a feature of one.
+- Immediately invoked function expression (×1): **to the Inbox** as Immediately invoked function expression (leak): A named JavaScript idiom built on function expressions, covered in ECMAScript-related literature.
+- Index notation (×1): **to the Inbox** (judge unsure) as Index notation (npe): Could mean array subscripting, but the name is vague and could also refer to a mathematical notation.
+- Insitux (×1): not an answer: An esoteric Clojure-inspired programming language, not a feature.
+- Io (×1): not an answer: A programming language, not a feature of one.
+- Iteration in programming (×1): **to the Inbox** (judge unsure) as Iteration in programming (off-by-one): A broad general concept rather than a named construct, so it is unclear whether it counts.
+- JS (×1): not an answer: An abbreviation for the JavaScript language, not a feature.
+- JVM (×1): not an answer: A virtual machine platform, not a language feature.
+- Java (×1): not an answer: A programming language, not a feature of one.
+- JavaScript (×1): not an answer: A programming language, not a feature of one.
+- Joy (×1): not an answer: A functional programming language, not a feature.
+- Kabap (×1): **to the Inbox** (judge unsure) as Kabap (heisenbug): I do not recognise this name as a language feature or any known construct.
+- Keg (×1): **to the Inbox** (judge unsure) as Keg (heisenbug): I do not recognise this name as a language feature or any known construct.
+- Kotlin (×1): not an answer: A programming language, not a feature of one.
+- LDPL (×1): not an answer: A COBOL-like programming language, not a feature.
+- LFE (×1): not an answer: Lisp Flavoured Erlang, a programming language, not a feature.
+- Language (×1): not an answer: A generic word for the whole category, not a named construct or capability.
+- Language Reference Manual (×1): not an answer: A document type, not a language feature.
+- Late binding (×1): **to the Inbox** as Late binding (npe): A named dispatch capability described in many language manuals and papers.
+- Linear syntax (×1): **to the Inbox** (judge unsure) as Linear syntax (race): Not a standard named feature I can place, so a reviewer should check where it was found.
+- Lisp (×1): not an answer: A programming language itself, not a feature of one.
+- List of abstractions (×1): not an answer: A descriptive phrase, not a named construct.
+- Load-link/store-conditional (×1): **to the Inbox** (judge unsure) as Load-link/store-conditional (race): A real hardware atomic primitive, but whether it counts as a language feature is unclear.
+- Logo (×1): not an answer: A programming language, not a feature.
+- Lua (×1): not an answer: A programming language, not a feature.
+- Lucid (×1): not an answer: A dataflow programming language, not a feature.
+- Luck (×1): not an answer: Not a programming term.
+- MATLAB (×1): not an answer: A programming language and environment, not a feature.
+- MAXScript (×1): not an answer: A scripting language, not a feature.
+- MUMPS (×1): not an answer: A programming language, not a feature.
+- Mathematica (×1): not an answer: A software system and language, not a feature.
+- Microsoft-specific exception handling mechanisms (×1): **to the Inbox** as Structured Exception Handling (SEH) (leak): Microsoft's named exception mechanism (__try/__except) documented in its compiler reference.
+- Modula-3 (×1): not an answer: A programming language, not a feature.
+- Monkey patch (×1): **to the Inbox** as Monkey patch (npe): A named runtime-modification capability documented in Ruby and Python communities.
+- Name binding (×1): **to the Inbox** as Name binding (leak): A named language concept covered in the Python reference manual's naming and binding section.
+- Neuro-linguistic programming concepts and methods (×1): not an answer: A pseudoscientific self-help practice, not a programming language feature.
+- Nial (×1): not an answer: An array programming language, not a feature.
+- Nim (×1): not an answer: A programming language, not a feature.
+- OCaml (×1): not an answer: A programming language, not a feature.
+- Oberon-2 (×1): not an answer: A programming language, not a feature.
+- Objeck (×1): not an answer: A programming language, not a feature.
+- Objective-C (×1): not an answer: A programming language itself, not a named construct or capability of one.
+- Occurs check (×1): **to the Inbox** as Occurs check (race): A named unification capability in Prolog, specified in the ISO Prolog standard as the occurs_check flag.
+- Octave (×1): not an answer: A programming language, not a feature of one.
+- Outline of the Java programming language (×1): not an answer: A Wikipedia outline page, not a named language feature.
+- Overlapped I/O (×1): not an answer: An operating-system API capability on Windows rather than a feature of a programming language.
+- Oz (×1): not an answer: A programming language, not a feature of one.
+- PARI/GP (×1): not an answer: A computer algebra system and its scripting language, not a language feature.
+- PHP (×1): not an answer: A programming language, not a feature of one.
+- Paradigm (×1): not an answer: A general concept of programming style, not a named construct or capability.
+- Parameter passing/By reference (×1): **to the Inbox** as Pass by reference (npe): A standard named parameter-passing mechanism described in many language manuals, such as C++ and Java discussions.
+- Parameter passing/By value (×1): **to the Inbox** as Pass by value (npe): A standard named parameter-passing mechanism described in many language manuals and specifications.
+- Pascal (×1): not an answer: A programming language, not a feature of one.
+- Path expression (×1): **to the Inbox** as Path expression (race): A named construct in the XPath and XQuery specifications for navigating document trees.
+- Perl (×1): not an answer: A programming language, not a feature of one.
+- Phix (×1): not an answer: A programming language, not a feature of one.
+- Pike (×1): not an answer: A programming language, not a feature of one.
+- Pop11 (×1): not an answer: A programming language, not a feature of one.
+- Programming constructs (×1): not an answer: A generic category title rather than a single named construct.
+- Programming language concepts (×1): not an answer: A generic category title rather than a single named construct.
+- Programming paradigm/Concatenative (×1): not an answer: A Rosetta Code category page for a paradigm, not a language feature.
+- Programming paradigm/Concurrent (×1): not an answer: A Rosetta Code category page for a paradigm, not a language feature.
+- Programming paradigm/Declarative (×1): not an answer: A Rosetta Code category page for a paradigm, not a language feature.
+- Programming paradigm/Distributed (×1): not an answer: A Rosetta Code category page for a paradigm, not a language feature.
+- Programming paradigm/Dynamic (×1): not an answer: A Rosetta Code category page for a paradigm, not a language feature.
+- Programming paradigm/Event-driven (×1): not an answer: A Rosetta Code category page for a paradigm, not a language feature.
+- Programming paradigm/Functional (×1): not an answer: A paradigm is a style of programming, not a named construct or capability of a language.
+- Programming paradigm/Functional/Flow Based (×1): not an answer: Flow-based programming is a paradigm, not a named language construct or capability.
+- Programming paradigm/Generic (×1): the model's name 'Generics' is already in the bank: Generics are a named language capability described in language manuals such as Java and C# references.
+- Programming paradigm/Imperative (×1): not an answer: Imperative is a paradigm, not a named language construct or capability.
+- Programming paradigm/Logic Programming (×1): not an answer: Logic programming is a paradigm, not a named language construct or capability.
+- Programming paradigm/Object-oriented (×1): not an answer: Object-oriented is a paradigm, not a named language construct or capability.
+- Programming paradigm/Procedural (×1): not an answer: Procedural is a paradigm, not a named language construct or capability.
+- Programming paradigm/Reflective (×1): the model's name 'Reflection' is already in the bank: Reflection is a named language capability documented in manuals such as the Java Reflection API.
+- Programming paradigm/Tacit (×1): not an answer: Tacit programming is a paradigm, not a named language construct or capability.
+- Prolog (×1): not an answer: Prolog is a programming language, not a feature of one.
+- Pure (×1): **to the Inbox** (judge unsure) as Pure (leak): Possibly shorthand for pure functions, but the bare term is too vague to confirm as a named feature.
+- Pyramid of doom (×1): not an answer: A informal name for deeply nested callback code, which is a style anti-pattern rather than a language feature.
+- Python (×1): not an answer: Python is a programming language, not a feature of one.
+- R 5 RS (×1): not an answer: R5RS is a Scheme language specification document, not a language feature.
+- R 6 RS (×1): not an answer: R6RS is a Scheme language specification document, not a language feature.
+- REXX (×1): not an answer: REXX is a programming language, not a feature of one.
+- Ra (×1): **to the Inbox** (judge unsure) as Ra (heisenbug): I do not recognise this as a named language feature, so it needs review.
+- Racket (×1): not an answer: Racket is a programming language, not a feature of one.
+- Raku (×1): not an answer: Raku is a programming language, not a feature of one.
+- RapidQ (×1): not an answer: RapidQ is a BASIC-family programming language, not a language feature.
+- Reserved word (×1): **to the Inbox** as Reserved word (off-by-one): Reserved words (keywords) are a named language construct described in every language specification.
+- Ruby (×1): not an answer: Ruby is a programming language, not a feature of one.
+- Run-time type information (×1): **to the Inbox** as Run-time type information (npe): Run-time type information (RTTI) is a named C++ language capability described in the C++ standard and manuals.
+- Rust (×1): not an answer: Rust is a programming language, not a feature of one.
+- SML '97 (×1): not an answer: SML '97 is a revision of the Standard ML language definition, not a language feature.
+- SPARK (×1): not an answer: A language (an Ada subset), not a named construct or capability of a language.
+- Scala (×1): not an answer: A programming language, not a feature of one.
+- Scheme (×1): not an answer: A programming language, not a feature of one.
+- Seed7 (×1): not an answer: A programming language, not a feature of one.
+- Sidef (×1): not an answer: A programming language, not a feature of one.
+- SkookumScript (×1): not an answer: A programming language, not a feature of one.
+- Slate (×1): not an answer: A programming language, not a feature of one.
+- Smalltalk (×1): not an answer: A programming language, not a feature of one.
+- Strong key (×1): **to the Inbox** (judge unsure) as Strong key (heisenbug): I do not recognise this as a named language construct.
+- Swift (×1): not an answer: A programming language, not a feature of one.
+- TL;DR (×1): not an answer: An internet abbreviation, not a language feature.
+- TMG (×1): not an answer: A programming language (Transmogrifier), not a feature of one.
+- Tagged pointer (×1): **to the Inbox** as Tagged pointer (race): A named representation technique described in language runtime and implementation references.
+- Tcl (×1): not an answer: A programming language, not a feature of one.
+- Template:Comparison of programming languages (×1): not an answer: A wiki template page, not a language feature.
+- The Computer Language Benchmarks Game (×1): not an answer: A benchmarking website, not a language feature.
+- The Scala Language Specification Version 2.9 (×1): not an answer: A specification document title, not a language feature.
+- This list may not reflect recent changes (×1): not an answer: Page boilerplate text, not a language feature.
+- Transd (×1): not an answer: A programming language, not a feature of one.
+- Trith (×1): not an answer: A programming language, not a feature of one.
+- Two-dimensional pattern matching (×1): **to the Inbox** (judge unsure) as Two-dimensional pattern matching (race): Possibly a named capability in research literature, but I cannot confirm it.
+- Type punning (×1): **to the Inbox** as Type punning (race): A named technique of reinterpreting memory as another type, covered in C language documentation.
+- Type systems (×1): **to the Inbox** as Type systems (npe): A named language capability covered throughout language manuals and specifications.
+- Typing (×1): **to the Inbox** as Typing (npe): A named language capability (type checking discipline) covered in language references.
+- Typing/Checking (×1): not an answer: A page path or category label, not a language feature.
+- Typing/Checking/Dynamic (×1): the model's name 'Dynamic typing' is already in the bank: Dynamic type checking is a standard named typing discipline described in language literature.
+- Typing/Checking/Static (×1): the model's name 'Static typing' is already in the bank: Static type checking is a standard named typing discipline described in language literature.
+- Typing/Compatibility (×1): the model's name 'Type compatibility' is **in the Inbox only: still rejected in play**: Type compatibility is a named aspect of type systems covered in language specifications and type theory texts.
+- Typing/Compatibility/Duck (×1): **to the Inbox** as Duck typing (npe): Duck typing is a well-known named compatibility rule used in Python and Ruby documentation.
+- Typing/Compatibility/Nominative (×1): **to the Inbox** as Nominal typing (leak): Nominal typing is a named compatibility discipline found in type theory and language manuals.
+- Typing/Compatibility/Structural (×1): **to the Inbox** as Structural typing (leak): Structural typing is a named compatibility discipline found in type theory and language manuals.
+- Typing/Expression (×1): **to the Inbox** (judge unsure) as Typing/Expression (race): The path is too vague to tell which named expression-typing feature is meant.
+- Typing/Expression/Explicit (×1): **to the Inbox** as Explicitly typed lambda expression (heisenbug): The Java Language Specification defines explicitly typed lambda expressions, which fits this path.
+- Typing/Expression/Implicit (×1): **to the Inbox** as Implicitly typed lambda expression (heisenbug): The Java Language Specification defines implicitly typed lambda expressions, which fits this path.
+- Typing/Expression/Partially implicit (×1): **to the Inbox** (judge unsure) as Partially implicit (heisenbug): It probably refers to partially implicit lambda typing, but I cannot confirm a standard named term.
+- Typing/Safe (×1): **to the Inbox** as Type safety (npe): Type safety is a named property of programming languages covered in language manuals and research.
+- Typing/Strong (×1): **to the Inbox** as Strong typing (leak): Strong typing is a named typing property used in language literature.
+- Typing/Unsafe (×1): not an answer: Unsafe typing is simply the opposite of type safety and is not a named language construct.
+- Typing/Weak (×1): **to the Inbox** as Weak typing (leak): Weak typing is a named typing property used in language literature.
+- Unicon (×1): not an answer: Unicon is a programming language, not a language feature.
+- V (×1): not an answer: V is a programming language, not a language feature, and the single letter is not a feature name.
+- Variable hoisting (×1): **to the Inbox** as Hoisting (leak): Hoisting of variable declarations is a named JavaScript behaviour described in the ECMAScript specification and manuals.
+- Wikipedia (×1): not an answer: Wikipedia is an encyclopedia, not a programming language feature.
+- Wren (×1): not an answer: Wren is a programming language, not a language feature.
+- array (×1): **to the Inbox** as Array (off-by-one): Arrays are a named built-in language construct described in every language manual.
+- aspect-oriented (×1): **to the Inbox** as Aspect-oriented programming (race): Aspect-oriented programming is a named capability with research papers and language support such as AspectJ.
+- category (×1): **to the Inbox** as Category (heisenbug): Objective-C categories are a named language feature for extending classes, described in its manual.
+- classless (×1): **to the Inbox** (judge unsure) as Classless (race): It may refer to classless or prototype-based object models, but the term is not clearly a named construct.
+- co-expressions (×1): **to the Inbox** as Co-expression (heisenbug): Co-expressions are a named coroutine-like feature of the Icon language, described in its manual and papers.
+- communicating event loops (×1): **to the Inbox** (judge unsure) as Communicating event loops (heisenbug): It sounds like a named concurrency model, but I cannot confirm it as a specific language feature.
+- concatenative (×1): **to the Inbox** as Concatenative programming (race): A named programming paradigm, as in Factor and Joy.
+- concurrent (×1): **to the Inbox** as Concurrency (npe): A named language capability, covered in language manuals such as Go's goroutines and Erlang's processes.
+- control constructs (×1): **to the Inbox** as Control structures (off-by-one): A named category of language constructs, such as if, while and switch, described in language manuals.
+- dataflow (×1): **to the Inbox** as Dataflow programming (race): A named programming paradigm, as in Lucid and LabVIEW.
+- declarative (×1): **to the Inbox** as Declarative programming (npe): A named programming paradigm, as in Prolog and SQL.
+- distributed (×1): **to the Inbox** (judge unsure) as Distributed computing (race): Could name a named capability such as distributed programming, but the bare word is too vague to judge.
+- dynamic (×1): **to the Inbox** (judge unsure) as Dynamic (race): Could mean dynamic typing or dynamic dispatch, and the bare word is too ambiguous to judge.
+- eC (×1): not an answer: Names a programming language (Ecere's eC), not a feature of one.
+- event-driven (×1): **to the Inbox** as Event-driven programming (npe): A named programming paradigm, as in GUI frameworks and Node.js.
+- extensions (×1): not an answer: A generic word, not a named construct or capability.
+- functional (×1): **to the Inbox** as Functional programming (npe): A named programming paradigm, as in Haskell and ML.
+- generic (×1): the model's name 'Generics' is already in the bank: A named language feature, as in Java generics and C++ templates.
+- icon (×1): not an answer: Names a programming language (Icon), not a feature of one.
+- imperative (×1): **to the Inbox** as Imperative programming (npe): A named programming paradigm, as in C and Fortran.
+- jq (×1): not an answer: Names a tool and query language for JSON, not a feature of a programming language.
+- language reference (×1): not an answer: A type of document, not a language feature.
+- language specification (×1): not an answer: A type of document, not a language feature.
+- object-capability (×1): **to the Inbox** as Object-capability model (race): A named security capability model, as in E, Caja and Newspeak.
+- object-oriented (×1): **to the Inbox** as Object-oriented programming (off-by-one): A named programming paradigm, as in Java, C++ and Smalltalk.
+- official documentation (×1): not an answer: A generic phrase for documentation, not a language feature.
+- preliminary language specification (×1): not an answer: Page text naming a document, not a language feature.
+- procedural (×1): **to the Inbox** as Procedural programming (npe): A named programming paradigm, as in C and Pascal.
+- processes (×1): not an answer: A generic word, not a named construct or capability.
+- real-time (×1): **to the Inbox** (judge unsure) as Real-time computing (race): Could name a named area such as real-time programming, but the bare term is too vague to judge.
+- reflective (×1): the model's name 'Reflection' is already in the bank: A named language capability, as in Java reflection and Smalltalk.
+- search for languages (×1): not an answer: This is a phrase, not a named programming language feature.
+- stack (×1): not an answer: A stack is a data structure, not a named language construct or capability.
+- structured (×1): **to the Inbox** (judge unsure) as structured (leak): Incomplete; it could mean structured binding, structured exception handling, or structured programming, so a reviewer should decide.
+- tacit (×1): the model's name 'Tacit programming' is already in the bank: Tacit (point-free) programming is a real term from APL and J literature, but it is a style more than a specific language feature.

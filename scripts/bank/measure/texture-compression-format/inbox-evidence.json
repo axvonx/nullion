@@ -1,0 +1,352 @@
+{
+ "ASTC": [
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5_SFLOAT_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5_SRGB_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5_UNORM_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5x4_SFLOAT_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5x4_SRGB_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5x4_UNORM_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5x5_SFLOAT_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5x5_SRGB_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_5x5x5_UNORM_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x5_SFLOAT_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x5_SRGB_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x5_UNORM_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x5x5_SFLOAT_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x5x5_SRGB_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x5x5_UNORM_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6_SFLOAT_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6_SRGB_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6_UNORM_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6x5_SFLOAT_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6x5_SRGB_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6x5_UNORM_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6x6_SFLOAT_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6x6_SRGB_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_6x6x6_UNORM_BLOCK_EXT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.vulkan.org/spec/latest/appendices/compressedtex.html",
+   "text": "VK_FORMAT_ASTC_8x5_SFLOAT_BLOCK",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BC4": [
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "19.2. BC4 signed",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "19.1. BC4 unsigned",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BC5": [
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "19.4. BC5 signed",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "19.3. BC5 unsigned",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Block linear": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Crunch (DXT1)": [
+  {
+   "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+   "text": "RGB Crunched DXT1",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Crunch (DXT5)": [
+  {
+   "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+   "text": "RGBA Crunched DXT5",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Crunch (ETC1)": [
+  {
+   "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+   "text": "RGB Crunched ETC",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Crunch (ETC2A)": [
+  {
+   "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+   "text": "RGBA Crunched ETC2",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DXT1": [
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "18.2. BC1 with alpha",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "18.1. BC1 with no alpha",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://skia.googlesource.com/external/github.com/BinomialLLC/basis_universal/+/6c51561349bc56dad17701aa6be7a3dd986c48a9",
+   "text": "Texture Block Compression in Direct3D 11",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DXT5 YCoCg": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EAC": [
+  {
+   "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+   "text": "R Compressed EAC 4 bit",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.7. Format Signed R11 EAC",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.8. Format Signed RG11 EAC",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.5. Format Unsigned R11 EAC",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.6. Format Unsigned RG11 EAC",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ETC2": [
+  {
+   "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+   "text": "RGBA Compressed ETC2",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.1. Format RGB ETC2",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.9. Format RGB ETC2 with punchthrough alpha",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.3. Format RGBA ETC2",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.2. Format RGB ETC2 with sRGB encoding",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "22.4. Format RGBA ETC2 with sRGB encoding",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ETC2 RGB8A1 (punch-through alpha)": [
+  {
+   "source": "https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference",
+   "text": "RGB + 1-bit Alpha Compressed ETC2 4 bits",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PVRTC": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UASTC PAT": [
+  {
+   "source": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html",
+   "text": "UASTC PAT",
+   "via": "authority-finds.py (texture-compression-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VQ texture": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

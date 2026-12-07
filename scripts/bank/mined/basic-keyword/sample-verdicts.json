@@ -1,0 +1,102 @@
+{
+ "SYS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Machine-access statement in classic BASIC dialects (Commodore, Applesoft); the scope spec lists SYS as a heisenbug example."
+ },
+ "TEMPO": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Commodore 128 music command named in the Microsoft BASIC list source line. A dialect word, but it is specialist knowledge, so race fits better than heisenbug."
+ },
+ "INSTR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Built-in string-search function named in the Applesoft BASIC list source line; well known enough for NPE."
+ },
+ "SCREEN": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Dialect screen word named in the Microsoft BASIC list source line. The scope spec places SCREEN in the race tier, not NPE."
+ },
+ "EQV": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Logical operator in Microsoft BASIC (GW-BASIC, QBasic). Kept from memory with only a disambiguation page, but it parallels the in-scope clause words AND, OR and NOT. Too obscure for heisenbug; race fits better."
+ },
+ "CONT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Immediate-mode debugging command named in the Microsoft BASIC list source line; NPE is plausible."
+ },
+ "HPLOT": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Applesoft high-resolution graphics statement, kept from memory. It is a real dialect word, but heisenbug is too deep; race fits better."
+ },
+ "READ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core data statement of Microsoft BASIC and Commodore BASIC (paired with DATA, as in the spec's In list). Its evidence lines name RESTORE and CPU registers, not READ itself, but the word is a real keyword. NPE is plausible."
+ },
+ "SCRN": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Applesoft function that reads the low-resolution screen, named in the Applesoft list source line. Screen-specialist knowledge, so race fits better than heisenbug."
+ },
+ "ASC": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Built-in string function in the spec's In list, named in the Applesoft source line. It is too common for heisenbug; NPE or leak fits better."
+ },
+ "OUT": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Port I/O statement in Microsoft BASIC (Altair, GW-BASIC), kept from memory. It is a machine-access word like POKE, a leak-tier example, so heisenbug is too deep."
+ },
+ "EXIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "QBasic structure word (EXIT FOR, EXIT DO, EXIT SUB) named in the Microsoft BASIC source line; in scope as a QBasic structure word. NPE is plausible."
+ },
+ "SCRATCH": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Disk command of Commodore BASIC, named in the Microsoft BASIC list source line. A dialect word; race is plausible for specialists."
+ },
+ "FILTER": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Commodore 128 SID sound command named in the Microsoft BASIC list source line. A dialect word, but specialist-only, so race rather than heisenbug."
+ },
+ "HGR": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Applesoft high-resolution graphics command, kept from memory. A real dialect word, but heisenbug is too deep; race fits better."
+ },
+ "LOCATE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Screen-positioning statement in Microsoft BASIC and QBasic; the scope spec places it in the race tier."
+ },
+ "FOR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core loop statement of classic BASIC; the scope spec's off-by-one example. The 'for next' and 'for loop' aliases are inflection or description variants of the same keyword."
+ },
+ "TRON": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Debugging trace command in Microsoft BASIC and Commodore BASIC, named in the source line. Obscure, so heisenbug is acceptable."
+ },
+ "GSHAPE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "GW-BASIC graphics command named in the Microsoft BASIC list source line. A dialect word, but too specialist for heisenbug; race fits better."
+ },
+ "SWAP": {
+  "member": true,
+  "tier_ok": false,
+  "why": "QBasic and Microsoft BASIC statement that swaps two variables, kept from memory. Common among QBasic users, so NPE fits better than race."
+ }
+}

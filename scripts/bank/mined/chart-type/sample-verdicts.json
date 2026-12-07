@@ -1,0 +1,102 @@
+{
+ "treemap": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named chart in plotly and echarts source dirs and on Wikipedia; scope examples place treemap at leak, not Null pointer exception."
+ },
+ "scree plot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Wikipedia Statistical charts and Charts categories and in scope sub-kinds; a specialist design, plausibly deep."
+ },
+ "funnel chart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Funnel trace in plotly and echarts source dirs and on Wikipedia; widely known in business reporting."
+ },
+ "choropleth map": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in Statistical charts category, plotly traces and Wikipedia; scope examples place choropleth at race, not Null pointer exception."
+ },
+ "log–log plot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Statistical charts and Charts categories with a Wikipedia article; known to science students."
+ },
+ "contour boxplot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Statistical charts and Charts categories with a Wikipedia article; a specialist functional-boxplot design."
+ },
+ "bean plot": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Wikipedia title redirects to Violin plot, so it is an alternate name of an existing design rather than a new entry; no source line names it."
+ },
+ "Hertzsprung–Russell diagram": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named astronomical scatter-plot design with a Wikipedia article; well known in astronomy education, so Heisenbug is too deep."
+ },
+ "regression control chart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Statistical charts and Charts categories with a Wikipedia article; a specialist quality-control design."
+ },
+ "burndown chart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Charts and Project management techniques categories; known to many agile practitioners."
+ },
+ "gauge chart": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Gauge chart type in echarts chart dir and a named dial design; widely recognised."
+ },
+ "Renko chart": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in Statistical charts and Charts categories with a Wikipedia article; a finance-specialist design, so Heisenbug is too deep."
+ },
+ "partial regression plot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Statistical charts and Charts categories with a Wikipedia article; a statistics-specialist design."
+ },
+ "isopach map": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named thematic map with a Wikipedia article in a geology/cartography domain; a specialist design, so Heisenbug is too deep."
+ },
+ "volcano plot": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in Statistical charts and Charts categories with a Wikipedia article; a genomics-specialist design, so Heisenbug is too deep."
+ },
+ "Eadie–Hofstee diagram": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named enzyme-kinetics plot with a Wikipedia article; obscure enough for Heisenbug."
+ },
+ "Ramachandran plot": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Listed in Charts category with a Wikipedia article; a structural-biology specialist design, so race fits better than Heisenbug."
+ },
+ "2D histogram": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Descriptive generic name for a 2D histogram; histogram2d is a plotly trace (API), not a named design."
+ },
+ "Logan plot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in Charts category with a Wikipedia article; a specialist design."
+ },
+ "sunburst chart": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named hierarchical chart in plotly and echarts source dirs; scope examples place sunburst at race, not Memory leak."
+ }
+}

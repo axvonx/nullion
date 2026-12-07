@@ -1,0 +1,78 @@
+# Rejected from the keyboard-layout Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- ANSI (suggested: npe) — ANSI is a key shape/standard, explicitly out of scope.
+- Flick input (suggested: race) — Flick input is a mobile input method, not a layout.
+- PPKB (suggested: heisenbug) — XKB identifier for a Palm Pilot keyboard, not a layout name.
+- tw (suggested: heisenbug) — XKB country code, not a layout name.
+- ua (suggested: heisenbug) — XKB country code, not a layout name.
+- uz (suggested: heisenbug) — XKB country code, not a layout name.
+- vn (suggested: heisenbug) — XKB country code, not a layout name.
+- za (suggested: heisenbug) — XKB country code, not a layout name.
+
+## 2026-12-07
+
+- Kk (suggested: heisenbug) — Bare language code 'Kk', not a layout name.
+- kr106 (suggested: heisenbug) — XKB identifier for Korean 106-key, excluded as keymap identifier.
+- tz (suggested: heisenbug) — XKB country code identifier, excluded as keymap identifier.
+
+## 2026-12-07
+
+- MES-2 (suggested: heisenbug) — MES-2 is a Unicode character subset, not a keyboard layout.
+- DIN 91379 (suggested: race) — Character-set standard, not a key layout.
+- ISO/IEC 9995-7 (suggested: race) — Standard for key symbols, not a named layout.
+- Internet Letter Layout DB (suggested: heisenbug) — Layout database or resource, not a layout.
+- Matrix layout (suggested: race) — Physical matrix key arrangement; form factor, not a character layout.
+- Shena'Fu's touch keyboard layouts (suggested: heisenbug) — Collection of touch layouts by a person, not one layout.
+- a4_rfkb23 (suggested: heisenbug) — XKB model identifier for a keyboard model, out of scope.
+- Apple Aluminium ANSI | applealu_ansi (suggested: heisenbug) — Keyboard model identifier, out of scope.
+- Apple Aluminium ISO | applealu_iso (suggested: heisenbug) — Keyboard model identifier, out of scope.
+- Apple Aluminium JIS | applealu_jis (suggested: heisenbug) — Keyboard model identifier, out of scope.
+- btc9001ah (suggested: heisenbug) — XKB keyboard model code, out of scope.
+- btc9019u (suggested: heisenbug) — XKB keyboard model code, out of scope.
+- btc9116u (suggested: heisenbug) — XKB keyboard model code, out of scope.
+- honeywell_euroboard (suggested: leak) — Keyboard model identifier, out of scope.
+- japan:hztg_escape (suggested: heisenbug) — XKB option for Escape remap, not a layout.
+- japan:kana_lock (suggested: heisenbug) — XKB option for kana lock, not a layout.
+- keypad:atm (suggested: race) — XKB keypad option, not a keyboard layout.
+- keypad:future (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- keypad:future_wang (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- keypad:hex (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- keypad:legacy (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- keypad:legacy_wang (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- keypad:oss (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- keypad:oss_wang (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- keypad:pointerkeys (suggested: heisenbug) — XKB keypad option, not a keyboard layout.
+- logiaccess (suggested: heisenbug) — XKB keyboard model identifier, out of scope.
+- logicd_it (suggested: heisenbug) — XKB keyboard model identifier, out of scope.
+- logicd_nav (suggested: heisenbug) — XKB keyboard model identifier, out of scope.
+- logicd_opt (suggested: heisenbug) — XKB keyboard model identifier, out of scope.
+- logicink (suggested: heisenbug) — XKB keyboard model identifier, out of scope.
+- logiclx300 (suggested: heisenbug) — XKB keyboard model identifier, out of scope.
+- logiex110 (suggested: heisenbug) — XKB keyboard model identifier (Logitech), not a layout
+- logii350 (suggested: heisenbug) — XKB keyboard model identifier (Logitech), not a layout
+- logiinkse (suggested: heisenbug) — XKB keyboard model identifier (Logitech), not a layout
+- logiinkseusb (suggested: heisenbug) — XKB keyboard model identifier (Logitech), not a layout
+- logitech_base (suggested: heisenbug) — XKB keyboard model identifier (Logitech), not a layout
+- logiultrax (suggested: heisenbug) — XKB keyboard model identifier (Logitech), not a layout
+- logiultraxc (suggested: heisenbug) — XKB keyboard model identifier (Logitech), not a layout
+- APL | misc:apl (suggested: race) — XKB option misc:apl, a config identifier; APL layout not this
+- Typo | misc:typo (suggested: heisenbug) — XKB option misc:typo, a config identifier, not a layout
+- pc104alt (suggested: heisenbug) — XKB keyboard model identifier, not a layout
+- precision_m (suggested: heisenbug) — XKB keyboard model identifier, not a layout
+- rapidaccess (suggested: heisenbug) — XKB keyboard model identifier, not a layout
+- rapidaccess2 (suggested: heisenbug) — XKB keyboard model identifier, not a layout
+- rupeesign:4 (suggested: heisenbug) — XKB option for rupee sign key, config identifier
+- scorpius (suggested: heisenbug) — XKB keyboard model identifier, not a layout
+- Sun Type 6 European USB | sun_type6_euro_usb (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 6 Japanese | sun_type6_jp (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 6 Japanese USB | sun_type6_jp_usb (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 6 Unix USB (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 6 USB (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 7 European USB | sun_type7_euro_usb (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 7 Japanese USB | sun_type7_jp_usb (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 7 Unix USB (suggested: heisenbug) — Sun keyboard model, out of scope
+- Sun Type 7 USB (suggested: heisenbug) — Sun keyboard model, out of scope

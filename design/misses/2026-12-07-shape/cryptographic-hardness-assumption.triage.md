@@ -1,0 +1,54 @@
+# Missed-guess triage: cryptographic-hardness-assumption.md (2026-12-07)
+
+## cryptographic-hardness-assumption · Name a cryptographic hardness assumption
+
+- 1-vs-2 cycles problem (×1): **to the Inbox** as 1-vs-2 cycles problem (race): A named graph problem assumed hard and used as the basis of some cryptographic security proofs.
+- Appendix (×1): not an answer: Document section heading, not an assumption.
+- Blockchain and Cryptocurrencies (×1): not an answer: Book or course title, not an assumption.
+- Boneh–Lynn–Shacham (×1): not an answer: Names the BLS signature scheme, not a hardness problem.
+- CDH problem (×1): **to the Inbox** as Computational Diffie–Hellman problem (npe): Standard named computational problem whose hardness underlies many cryptographic proofs.
+- Conversion report (×1): not an answer: Unrelated document or report term.
+- Copyright (×1): not an answer: Legal notice text, not an assumption.
+- Cramer–Shoup cryptosystems (×1): not an answer: Names encryption schemes, not a hardness assumption.
+- DDH problem (×1): **to the Inbox** as Decisional Diffie–Hellman problem (npe): Standard named decisional problem used as the basis of many cryptographic proofs.
+- Diffie–Hellman Key Exchange (×1): not an answer: A key-exchange protocol, not a hardness assumption.
+- Digital Signature Algorithm (×1): not an answer: Names a signature scheme, not a hardness assumption.
+- Elliptic-Curve Cryptography (×1): not an answer: A family of cryptosystems, not a single named hardness problem.
+- Elliptic-curve cryptography (×1): not an answer: A family of cryptosystems, not a single named hardness problem.
+- Feeling lucky? (×1): not an answer: Not a cryptographic term.
+- Hash Functions (×1): not an answer: A general category of primitive, not an assumption.
+- How to Use This Glossary (×1): not an answer: Page text, not a term.
+- Implies XDH (×1): not an answer: A sentence fragment that mentions XDH rather than naming a problem.
+- Key Exchange (×1): not an answer: A general category, not a named hardness assumption.
+- L a T e XML (×1): not an answer: Garbled version of a typesetting or tool name, not an assumption.
+- Level (×1): not an answer: Generic word, not an assumption.
+- List of Assumptions Discrete logarithm (×1): not an answer: Page heading text, not a single named problem.
+- Logjam (×1): not an answer: Names an attack on Diffie–Hellman, not a hardness assumption.
+- Non-cryptographic (×1): not an answer: Describes the opposite of the category asked for.
+- P ≠ NP (×1): not an answer: An open conjecture about complexity classes, not a specific problem.
+- Perfectly binding commitment (×1): not an answer: Describes a property of commitment schemes, not an assumption.
+- Post-quantum cryptography (×1): not an answer: This names a field of cryptography, not a specific hardness assumption.
+- RSA encryption (×1): not an answer: This names a cryptosystem; its underlying RSA assumption is not what was given.
+- Report an issue (×1): not an answer: This is page text.
+- Secret Sharing (×1): not an answer: This is a cryptographic primitive, not a hardness assumption.
+- Security (×1): not an answer: This is too generic to name a hardness assumption.
+- Security Proofs (×1): not an answer: This describes proof methodology, not an assumption.
+- Skip to content (×1): not an answer: This is page text.
+- Type (×1): not an answer: This is a page label, not an assumption.
+- View original on arXiv (×1): not an answer: This is page text.
+- gap (×1): **to the Inbox** (judge unsure) as gap (heisenbug): This may be a fragment of Gap Diffie-Hellman, but it is too ambiguous to confirm.
+- graph (×1): not an answer: This is a bare structure word, not a named assumption.
+- group (×1): not an answer: This is a bare mathematical term, not a named assumption.
+- groups (×1): not an answer: This is a bare mathematical term, not a named assumption.
+- here (×1): not an answer: This is page text.
+- http://eprint.iacr.org/2016/403 (×1): not an answer: This is a URL, not an assumption.
+- integer (×1): **to the Inbox** (judge unsure) as integer (leak): This may be a fragment of integer factorization, but it is too ambiguous to confirm.
+- k -SAT (×1): **to the Inbox** (judge unsure) as k-SAT (race): k-SAT is a real named problem, but its use as a crypto hardness assumption is unclear.
+- mehmet.kiraz@tubitak.gov.tr (×1): not an answer: This is an email address.
+- one-way functions (×1): **to the Inbox** (judge unsure) as One-way functions (npe): Existence of one-way functions is a common assumption, but it is a primitive rather than a named problem.
+- osmanbey.uzunkol@tubitak.gov.tr (×1): not an answer: This is an email address.
+- pairing (×1): not an answer: This is a primitive, not a named hardness assumption.
+- polynomial time (×1): not an answer: This is a complexity class description, not a named assumption.
+- post-quantum secure (×1): not an answer: This is a property, not a named assumption.
+- primes (×1): not an answer: This is a bare word, not a named assumption.
+- prove (×1): not an answer: This is a verb, not an assumption.

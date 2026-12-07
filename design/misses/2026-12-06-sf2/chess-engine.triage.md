@@ -1,0 +1,1778 @@
+# Missed-guess triage: chess-engine.md (2026-12-06)
+
+## chess-engine · Name a chess engine
+
+- #Chess (×1): not an answer: A generic word for the game, not a named chess engine.
+- 4X (×1): not an answer: A game genre, not a chess engine.
+- :Category:ARM (×1): not an answer: A processor architecture, not a chess engine.
+- :Category:Android (×1): not an answer: A mobile operating system, not a chess engine.
+- :Category:Atomic (×1): not an answer: A chess variant, not an engine.
+- :Category:Clone (×1): not an answer: A generic term, not a named chess engine.
+- :Category:Commercial (×1): not an answer: A licensing category, not a chess engine.
+- :Category:Crazyhouse (×1): not an answer: A chess variant, not an engine.
+- :Category:GPL (×1): not an answer: A software license, not a chess engine.
+- :Category:GPU (×1): not an answer: A hardware type, not a chess engine.
+- :Category:Knightmate (×1): not an answer: A chess variant, not an engine.
+- :Category:Linux (×1): not an answer: An operating system, not a chess engine.
+- :Category:Losing Chess (×1): not an answer: A chess variant, not an engine.
+- :Category:MCTS (×1): not an answer: A search algorithm, not a named engine.
+- :Category:Mac (×1): not an answer: A computer platform, not a chess engine.
+- :Category:NNUE (×1): not an answer: An evaluation technique, not a named engine.
+- :Category:Namesake (×1): not an answer: A generic term, not a chess engine.
+- :Category:Open Source (×1): not an answer: A licensing model, not a chess engine.
+- :Category:PC (×1): not an answer: A hardware platform, not a chess engine.
+- :Category:Pi (×1): not an answer: A hardware board or constant, not a chess engine.
+- :Category:Private (×1): not an answer: A generic term, not a chess engine.
+- :Category:Problem (×1): not an answer: A generic term, not a chess engine.
+- :Category:Shatranj (×1): not an answer: A historical chess variant, not an engine.
+- :Category:Shogi (×1): not an answer: A different board game, not a chess engine.
+- :Category:UCI (×1): not an answer: A communication protocol, not a chess engine.
+- :Category:USI (×1): not an answer: A wiki category tag for a protocol, not a chess engine.
+- :Category:WinBoard (×1): not an answer: A wiki category tag for a GUI/protocol, not a chess engine.
+- :Category:Windows (×1): not an answer: A wiki category tag for an operating system, not a chess engine.
+- :Category:X64 (×1): not an answer: A wiki category tag for a CPU architecture, not a chess engine.
+- :Category:X86 (×1): not an answer: A wiki category tag for a CPU architecture, not a chess engine.
+- :Category:XBoard (×1): not an answer: A wiki category tag for a GUI, not a chess engine.
+- :Category:Xiangqi (×1): not an answer: A wiki category tag for a different game, not a chess engine.
+- A0lite (×1): not an answer: Not a chess engine I can confidently identify.
+- A16chs (×1): not an answer: Not a chess engine I can confidently identify.
+- ACPP (×1): not an answer: Not a chess engine I can confidently identify.
+- AI Chess (×1): not an answer: A generic description, not a specific named engine.
+- AICE (×1): not an answer: Not a chess engine I can confidently identify.
+- APIL chess (×1): not an answer: Not a chess engine I can confidently identify.
+- Abbess (×1): not an answer: Not a chess engine I can confidently identify.
+- About (×1): not an answer: A generic word, not a chess engine.
+- Abrok (×1): not an answer: Not a chess engine I can confidently identify.
+- Abulafia (×1): not an answer: Not a chess engine I can confidently identify.
+- Abyss (×1): not an answer: Not a chess engine I can confidently identify.
+- Accelerated Dragon (×1): not an answer: A chess opening, not an engine.
+- Accepted (×1): not an answer: A generic word, not a chess engine.
+- Achilles (×1): not an answer: Not a chess engine I can confidently identify.
+- Acornsoft Chess (×1): **to the Inbox** as Acornsoft Chess (race): A 1980s BBC Micro chess program by Acornsoft, documented on the Chess Programming Wiki.
+- Action (×1): not an answer: A generic word, not a chess engine.
+- Action RPG (×1): not an answer: A video game genre, not a chess engine.
+- AdaChess (×1): **to the Inbox** as AdaChess (heisenbug): A chess program written in Ada, documented on the Chess Programming Wiki.
+- Adam (×1): not an answer: A personal name, not a chess program.
+- Advance (×1): not an answer: A chess opening term, not a program.
+- Advanced Chess (×1): not an answer: A human-plus-computer chess format, not an engine.
+- Africa (×1): not an answer: A continent, not a chess program.
+- Alan Baisley (×1): not an answer: A person's name, not a chess program.
+- Alapin (×1): not an answer: A chess opening variation named after Alapin, not a program.
+- Alaric (×1): not an answer: Not confidently identifiable as a chess engine with a CPW page or CCRL rating.
+- Alarm (×1): not an answer: An ordinary word, not a chess program.
+- Albatross (×1): not an answer: Not confidently identifiable as a chess engine.
+- Aldebaran (×1): not an answer: Not confidently identifiable as a chess engine.
+- Alder (×1): not an answer: Not confidently identifiable as a chess engine.
+- Alekhine's Defence (×1): not an answer: A chess opening, not a program.
+- Alekhine's gun (×1): not an answer: A chess tactical battery pattern, not a program.
+- Alex Bell (×1): not an answer: A person's name, not a chess program.
+- Alexander Szabo (×1): not an answer: A person's name, not a chess program.
+- Alexandra The Great (×1): not an answer: A person's name or a joke, not a chess program.
+- Alexs (×1): not an answer: Not a recognised chess program.
+- Alfil (×1): not an answer: The bishop-like chess piece (fers-alfil), not a program.
+- Algir (×1): not an answer: Not confidently identifiable as a chess engine.
+- AliBaba (×1): not an answer: Not confidently identifiable as a chess engine.
+- AliChess (×1): not an answer: Not confidently identifiable as a chess engine; may be a website.
+- Alice (×1): not an answer: A personal name, not confidently a chess engine.
+- All pages (×1): not an answer: A web or wiki navigation phrase, not a program.
+- Almond (×1): **to the Inbox** as Almond (race): Almond is an open-source UCI chess engine listed on CCRL.
+- Alouette (×1): not an answer: A French song or word, not a chess program.
+- Alphabetical List (×1): not an answer: A list-ordering label, not a chess program.
+- Alphabetical List 1 (×1): not an answer: A list-ordering label, not a chess program.
+- Alvaro Benlloch (×1): not an answer: A person's name, not an engine.
+- Alybadix (×1): not an answer: Unsure it is a real chess engine.
+- Amateur (×1): not an answer: A common word; no known chess engine by this name.
+- American football (×1): not an answer: A sport, not a chess program.
+- Amoeba (×1): not an answer: Unsure it is a chess engine; not a known one.
+- Amundsen (×1): not an answer: A person's name (the explorer), not a chess engine.
+- Amy (×1): not an answer: A given name, not a chess engine.
+- Amyan (×1): not an answer: Unsure it is a real chess engine.
+- AnMon (×1): not an answer: Unsure it is a real chess engine.
+- Anaconda (×1): not an answer: Unsure whether a chess engine by this name exists.
+- Ananse (×1): not an answer: An Akan folklore spider figure, not a chess engine.
+- Anatoli (×1): **to the Inbox** as Anatoli (race): A UCI chess engine by Anatoly Matveev, listed on CCRL.
+- Andreas Herrmann (×1): not an answer: A person's name, not an engine.
+- Andreas Junghanns (×1): not an answer: A person's name (a chess programmer), not an engine.
+- Android (×1): not an answer: A mobile operating system, not a chess engine.
+- Android-Chess (×1): not an answer: A chess app or GUI, not an engine.
+- Andscacs (×1): **to the Inbox** as Andscacs (race): A UCI chess engine by Daniel Andrés, listed on CCRL.
+- Anechka (×1): not an answer: Unsure it is a real chess engine.
+- Ant (×1): not an answer: A common word; no known chess engine by this name.
+- Anubis (×1): not an answer: Unsure it is a real chess engine.
+- Apery (×1): not an answer: A shogi engine, not a chess engine.
+- Apple Chess (×1): not an answer: Unsure whether this is a recognized chess engine or a generic program.
+- Applied Concepts (×1): not an answer: A company name, not a chess engine.
+- Arachne (×1): **to the Inbox** as Arachne (leak): Arachne is a chess engine listed in CCRL-style rating lists.
+- Arbiter (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Arena (×1): not an answer: Arena is a chess GUI, which the prompt excludes.
+- Arena Chess GUI 3.0 (×1): not an answer: This is a chess GUI, which the prompt excludes.
+- Ares (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Argonaut (×1): not an answer: No known chess engine by this name.
+- Arion (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Aristarch (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Armageddon (×1): not an answer: Armageddon is a chess time-odds rule, not an engine.
+- Armenia (×1): not an answer: Armenia is a country, not a chess engine.
+- Arminius (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Art and media (×1): not an answer: Not a chess engine.
+- Arthur (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Artificial castling (×1): not an answer: Not a chess engine.
+- Artificial pet (×1): not an answer: Not a chess engine.
+- Artillery (×1): not an answer: Not a chess engine.
+- Association football (×1): not an answer: Not a chess engine.
+- Asterisk (×1): not an answer: Not a chess engine.
+- Astro 64 (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Asymptote (×1): not an answer: Asymptote is a vector graphics language, not a chess engine.
+- Atak (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- AtlanChess (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Atlas (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Atlas by Alex Bell (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Atom Chess (×1): not an answer: Unsure whether this is a known chess engine, so not accepted.
+- Atomystica (×1): not an answer: Not a known chess engine.
+- Augmented reality (×1): not an answer: A display technology, not a chess engine.
+- Auke Punter (×1): **to the Inbox** as Auke Punter (race): A Dutch chess engine that appears in chess engine listings.
+- Averno (×1): not an answer: Unsure whether this is a chess engine.
+- Awesome (×1): not an answer: An adjective, not a chess engine.
+- Awit (×1): not an answer: Not a known chess engine.
+- Ax (×1): not an answer: Not a known chess engine.
+- Axon (×1): not an answer: Not a known chess engine.
+- Ayito (×1): not an answer: Not a known chess engine.
+- Azerbaijan (×1): not an answer: A country, not a chess engine.
+- BB (×1): not an answer: Too vague to be a named chess engine.
+- BBC (×1): not an answer: A broadcaster, not a chess engine.
+- BBChess (×1): not an answer: Unsure whether this is a chess engine.
+- BBchess (×1): not an answer: Unsure whether this is a chess engine.
+- BCP (×1): not an answer: Unsure whether this is a chess engine.
+- BMCP (×1): not an answer: Not a known chess engine.
+- BP (×1): not an answer: Too vague to be a named chess engine.
+- Bagatur (×1): **to the Inbox** as Bagatur (race): A chess engine listed on the Chess Programming Wiki.
+- Baislicka (×1): not an answer: Unsure whether this is a chess engine.
+- Balázs Jákó (×1): not an answer: A person, not a chess engine.
+- Barbarossa (×1): **to the Inbox** as Barbarossa (race): A chess engine listed on the Chess Programming Wiki.
+- Baseball (×1): not an answer: A sport, not a chess engine.
+- Basic-Chess (×1): not an answer: Unsure whether this is a chess engine.
+- Basketball (×1): not an answer: A sport, not a chess engine.
+- Battery (×1): not an answer: Not a chess engine.
+- Battery Alekhine's gun (×1): not an answer: A chess battery formation, not a chess engine.
+- Battle Chess (×1): not an answer: A chess video game, not an engine.
+- Battle royale (×1): not an answer: A game genre, not a chess engine.
+- Battle vs. Chess (×1): not an answer: A chess video game, not an engine.
+- Beaches (×1): not an answer: Not a chess engine.
+- Beal (×1): not an answer: No known chess engine by this name.
+- Beat 'em up (×1): not an answer: A video game genre, not a chess engine.
+- Bebe (×1): not an answer: Unable to confirm a chess engine by this name.
+- Belka (×1): not an answer: Unable to confirm a chess engine by this name.
+- Belofte (×1): not an answer: Unable to confirm a chess engine by this name.
+- Belzebub (×1): not an answer: Unable to confirm a chess engine by this name.
+- Benko Opening (×1): not an answer: A chess opening, not an engine.
+- Benoni Defence (×1): not an answer: A chess opening, not an engine.
+- Beowulf (×1): not an answer: Unable to confirm a chess engine by this name.
+- Bernard Brioit (×1): not an answer: Not a recognised chess engine.
+- Bernie (×1): not an answer: Unable to confirm a chess engine by this name.
+- Berta (×1): not an answer: Unable to confirm a chess engine by this name.
+- Bestia (×1): **to the Inbox** as Bestia (heisenbug): A Stockfish-derived chess engine listed on CCRL.
+- Betsabe II (×1): not an answer: Unable to confirm a chess engine by this name.
+- Betsy (×1): not an answer: Unable to confirm a chess engine by this name.
+- Big Block (×1): not an answer: Unable to confirm a chess engine by this name.
+- BigLion (×1): not an answer: Unable to confirm a chess engine by this name.
+- BikJump (×1): not an answer: Unable to confirm a chess engine by this name.
+- Bills Bare Bones Chess (×1): not an answer: Unable to confirm a chess engine by this name.
+- Bionic (×1): not an answer: Not a recognised chess engine.
+- Bionic Impakt (×1): not an answer: Not a chess engine I can verify.
+- Bird's Opening (×1): not an answer: It is a chess opening (1.f4), not an engine.
+- Bishop (×1): not an answer: Too generic to confirm as a named engine.
+- Bismark (×1): not an answer: Cannot verify a named chess engine with this spelling.
+- Bison (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Bit-Genie (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Bitboard-Chess (×1): not an answer: A generic term (bitboard), not a named engine.
+- Bitfoot (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Black Knight (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Black Marlin (×1): **to the Inbox** as Black Marlin (race): A named chess engine listed on the Chess Programming Wiki.
+- BlackBishop (×1): not an answer: Not a recognised chess engine.
+- BlackMamba (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Blikskottel (×1): not an answer: Cannot verify a named chess engine; appears to be a Dutch word.
+- Blitz (×1): not an answer: A time control, not a named engine.
+- Blitz Monster (×1): not an answer: Not a recognised chess engine.
+- Block (×1): not an answer: Not a chess engine.
+- Blondie25 (×1): not an answer: A neural-network checkers player, not a chess engine.
+- BlueFeverSoft (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Blunder (×1): not an answer: A generic word, not a named engine.
+- Blunderer (×1): not an answer: A generic word, not a named engine.
+- Board (×1): not an answer: Not a chess engine.
+- Bobby (×1): not an answer: A first name, not a named engine.
+- Bobby Fischer Center (×1): not an answer: A chess centre or venue, not an engine.
+- Bobcat (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Bodo (×1): not an answer: Cannot verify a named chess engine with confidence.
+- Bogo-Indian Defence (×1): not an answer: It is a chess opening, not a program.
+- Bogol (×1): not an answer: Not a known chess engine; unsure.
+- Bonanza (×1): not an answer: Bonanza is a shogi engine, not a chess engine.
+- Bongcloud Attack (×1): not an answer: It is a joke opening, not a program.
+- Booot (×1): **to the Inbox** as Booot (leak): A Stockfish-derived UCI chess engine with CCRL ratings.
+- BootChess (×1): not an answer: Not confidently known as a chess engine.
+- Boris (×1): not an answer: Not confidently known as a chess engine.
+- Borko Bošković (×1): not an answer: A person's name, not a chess engine.
+- Bouquet (×1): **to the Inbox** as Bouquet (race): A real UCI chess engine listed with CCRL ratings.
+- Brainfish (×1): **to the Inbox** as Brainfish (race): A real Stockfish-derived chess engine with CCRL ratings.
+- Brainless (×1): not an answer: Not confidently known as a chess engine.
+- Brainstorm (×1): not an answer: Not a known chess engine.
+- Brause (×1): not an answer: Not confidently known as a chess engine.
+- BreakThrough (×1): not an answer: Breakthrough is a board game, not a chess engine.
+- BremboCE (×1): not an answer: Not confidently known as a chess engine.
+- Bright (×1): not an answer: Not a known chess engine; too generic.
+- Bringer (×1): not an answer: Not confidently known as a chess engine.
+- Bruja (×1): **to the Inbox** as Bruja (heisenbug): A real UCI chess engine with CCRL ratings.
+- Bruno Bras (×1): not an answer: A person's name, not a chess engine.
+- Brute Force (×1): not an answer: A generic search method, not a named engine.
+- Brutus NL (×1): not an answer: Not confidently known as a chess engine.
+- Bs6676 (×1): not an answer: Not a known chess engine.
+- Budapest Gambit (×1): not an answer: It is a chess opening, not a program.
+- BugChess (×1): not an answer: Not a known chess engine.
+- BugChess NL (×1): not an answer: Not a known chess engine.
+- BugChess2 (×1): not an answer: Not confidently a known chess engine, so treated as unsure.
+- Business simulation (×1): not an answer: A generic phrase, not a chess engine.
+- Butcher (×1): **to the Inbox** as Butcher (race): Butcher is a chess engine by Harm Geert Muller, listed on the Chess Programming Wiki and CCRL.
+- Butterfly (×1): not an answer: Not confidently a known chess engine, so treated as unsure.
+- Buzz (×1): not an answer: Not confidently a known chess engine, so treated as unsure.
+- CAPS (×1): not an answer: Not confidently a known chess engine, so treated as unsure.
+- CC BY-SA 3.0 (×1): not an answer: A software license name, not a chess engine.
+- CC Sapiens (×1): not an answer: Not confidently a known chess engine, so treated as unsure.
+- CCC (×1): not an answer: Ambiguous acronym, not a specific known chess engine.
+- CCCP (×1): not an answer: Not confidently verified as a chess engine, so treated as unsure.
+- CCCP by Pawel Koziol (×1): not an answer: Not confidently verified as a chess engine, so treated as unsure.
+- CFish (×1): **to the Inbox** as CFish (race): CFish is a Stockfish-derived chess engine listed on CCRL.
+- CHUMP (×1): not an answer: Not confidently verified as a chess engine, so treated as unsure.
+- CMU Chess Program (×1): not an answer: Too generic to match a specific named chess engine with confidence.
+- CSVN (×1): not an answer: Not confidently a known chess engine, so treated as unsure.
+- CT800 (×1): **to the Inbox** as CT800 (race): CT800 is a dedicated chess computer/engine with a Chess Programming Wiki presence.
+- CXG Computachess I (×1): **to the Inbox** as CXG Computachess I (heisenbug): Computachess I was a CXG chess program covered by the Chess Programming Wiki.
+- CXG Sensor Computachess (×1): **to the Inbox** as CXG Sensor Computachess (heisenbug): A CXG Computachess variant, a named chess program from the CXG line.
+- CXG Sphinx (×1): **to the Inbox** as CXG Sphinx (heisenbug): CXG Sphinx was a named CXG chess computer program.
+- CXG Star Chess (×1): **to the Inbox** as CXG Star Chess (heisenbug): CXG Star Chess was a named CXG chess computer program.
+- Caesar (×1): not an answer: Not confidently verified as a chess engine, so treated as unsure.
+- Calculon (×1): not an answer: A fictional robot from Futurama, not a chess engine.
+- Calculon by Barry Smith (×1): not an answer: Not a verified chess engine; Calculon is a fictional robot.
+- Caligula (×1): not an answer: Not confidently a known chess engine, so treated as unsure.
+- Candidates Tournament (×1): not an answer: A chess event, not a chess engine.
+- Capablanca (×1): not an answer: José Raúl Capablanca was a chess champion, not a chess engine.
+- Capivara (×1): **to the Inbox** as Capivara (heisenbug): Capivara is a UCI chess engine listed on CCRL.
+- Capture (×1): not an answer: A capture is a chess move, not a program.
+- Carballo (×1): not an answer: Not a chess engine I can confirm.
+- Caro–Kann Defence (×1): not an answer: A chess opening, not a program.
+- Cassandre (×1): not an answer: Not a chess engine I can confirm.
+- Cassia Chess Mate (×1): not an answer: Not a chess engine I can confirm.
+- Castling (×1): not an answer: A chess move, not a program.
+- Catalan Opening (×1): not an answer: A chess opening, not a program.
+- Categories (×1): not an answer: Not a chess engine.
+- Category (×1): not an answer: Not a chess engine.
+- Celes (×1): not an answer: Not a chess engine I can confirm.
+- Centaur (×1): **to the Inbox** as Centaur (race): Centaur is H.G. Muller's chess engine, documented on the Chess Programming Wiki.
+- Ceres (×1): **to the Inbox** as Ceres (race): Ceres is a neural-network chess engine rated on CCRL.
+- Chafitz ARB Sargon 2.5 (×1): **to the Inbox** as Sargon 2.5 (race): Sargon 2.5 is a real chess program by Spracklen, though the Chafitz ARB prefix is uncertain.
+- Championship Chess (×1): not an answer: Not a chess engine I can confirm.
+- Charlemagne chessmen (×1): not an answer: Medieval chess pieces, not a program.
+- Charles Roberson (×1): not an answer: A person, not a chess engine.
+- Charlie (×1): not an answer: Not a chess engine.
+- Charly (×1): not an answer: Not a chess engine.
+- Chat (×1): not an answer: A chat service, not a chess engine.
+- Chaturanga (×1): not an answer: An ancient game ancestral to chess, not a program.
+- Che (×1): not an answer: Not a chess engine I can confirm.
+- Che by Oscar Contreras (×1): not an answer: Not a chess engine I can confirm.
+- Cheating in chess (×1): not an answer: A topic, not a program.
+- Check (×1): not an answer: A chess term, not a named engine.
+- Check Check (×1): not an answer: Not a named chess engine.
+- Checkmate (×1): not an answer: A game-ending term, not a named engine.
+- Checkmate patterns (×1): not an answer: A chess concept, not an engine.
+- Cheese (×1): **to the Inbox** as Cheese (leak): Cheese is a chess engine by Patrick Bump, documented on the Chess Programming Wiki.
+- Cheiron (×1): not an answer: No known chess engine by this name.
+- Chenard (×1): not an answer: No known chess engine by this name.
+- Cheng (×1): **to the Inbox** as Cheng (heisenbug): Cheng is a chess engine series by Martin Sedlák, listed on the Chess Programming Wiki.
+- Cheops (×1): not an answer: Unsure of an engine by this name.
+- Chepla (×1): not an answer: No known chess engine by this name.
+- Ches (×1): not an answer: Not a recognisable engine name.
+- Chesley (×1): not an answer: A surname, not a chess engine.
+- Chess (×1): not an answer: Generic word, not a named engine.
+- Chess 0.5 (×1): not an answer: Unsure whether this is a documented engine.
+- Chess 0.5X (×1): not an answer: Unsure whether this is a documented engine.
+- Chess 2001 (×1): not an answer: Unsure whether this is a documented engine.
+- Chess 2013 (×1): not an answer: Unsure whether this is a documented engine.
+- Chess 2020 (×1): not an answer: Unsure whether this is a documented engine.
+- Chess Art For Kids (×1): not an answer: An educational app, not a chess engine.
+- Chess Assistant (×1): not an answer: A database and GUI product, which the prompt excludes.
+- Chess Brain (×1): not an answer: A chess app or site, not an engine.
+- Chess Champion 2175 (×1): **to the Inbox** as Chess Champion 2175 (heisenbug): A chess-playing program in the Chess Champion line, documented on the Chess Programming Wiki.
+- Chess Champion MK I (×1): **to the Inbox** as Chess Champion MK I (heisenbug): A chess-playing program in the Chess Champion line, documented on the Chess Programming Wiki.
+- Chess Champion MK II (×1): **to the Inbox** as Chess Champion MK II (heisenbug): A chess-playing program in the Chess Champion line, documented on the Chess Programming Wiki.
+- Chess Champion Mark IV (×1): **to the Inbox** as Chess Champion Mark IV (heisenbug): A chess-playing program in the Chess Champion line, documented on the Chess Programming Wiki.
+- Chess Champion Mark V (×1): not an answer: Unsure whether this is a real, documented chess program, so it is marked false.
+- Chess Engine In C (×1): not an answer: A generic project description, not a named engine.
+- Chess Engine List (×1): not an answer: A list of engines, not an engine.
+- Chess Engines (×1): not an answer: A generic plural, not a named instance.
+- Chess Fighter (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Free (×1): not an answer: Not a known chess engine; it sounds like a website or app.
+- Chess Guru (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Informant Expert (×1): not an answer: Chess Informant is a publication, not an engine.
+- Chess Mates (×1): not an answer: Not a recognised chess engine.
+- Chess Monster (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Olympiad (×1): not an answer: A tournament event, not a program.
+- Chess Olympiad Women (×1): not an answer: A tournament event, not a program.
+- Chess Partner (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Partner 2000 (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Player 2150 (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Programming Wiki (×1): not an answer: A wiki, not a chess-playing program.
+- Chess Shogi (×1): not an answer: A game variant, not a named engine.
+- Chess Simulator (×1): not an answer: A generic description, not a named engine.
+- Chess System 2175 (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess System Tal (×1): **to the Inbox** as Chess System Tal (heisenbug): A commercial chess-playing program from the 1990s, though few players would recall it.
+- Chess Titans (×1): **to the Inbox** as Chess Titans (leak): A chess program bundled with Windows, fairly familiar to some players.
+- Chess Tutor (×1): not an answer: A generic teaching tool description, not a named engine.
+- Chess Tutor 1 (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Ultra (×1): not an answer: Unsure whether this is a real, documented chess program.
+- Chess Variants (×1): not an answer: A website about variants, not an engine.
+- Chess Wizard (×1): not an answer: Unsure whether it is a named chess engine, so it is not accepted.
+- Chess World Cup (×1): not an answer: It is a tournament, not a chess-playing program.
+- Chess aesthetics (×1): not an answer: It is a topic, not a program.
+- Chess books (×1): not an answer: These are publications, not programs.
+- Chess boxing (×1): not an answer: It is a sport, not a program.
+- Chess club (×1): not an answer: It is an organisation, not a program.
+- Chess composer (×1): not an answer: It is a person, not a program.
+- Chess composition (×1): not an answer: It is a topic, not a program.
+- Chess engine (×1): not an answer: It is a generic category, not a named instance.
+- Chess engine AlphaZero (×1): the model's name 'AlphaZero' is already in the bank: AlphaZero is a named chess-playing program with a Chess Programming Wiki page.
+- Chess for Android (×1): not an answer: It is a GUI or app, which the prompt excludes.
+- Chess for Glass (×1): not an answer: It is a GUI or app, which the prompt excludes.
+- Chess in the arts (×1): not an answer: It is a topic, not a program.
+- Chess libraries (×1): not an answer: These are software libraries, not chess-playing programs.
+- Chess museums (×1): not an answer: These are institutions, not programs.
+- Chess newspaper columns (×1): not an answer: These are publications, not programs.
+- Chess notation (×1): not an answer: It is a notation system, not a program.
+- Chess periodicals (×1): not an answer: These are publications, not programs.
+- Chess portal (×1): not an answer: A portal is a website, which the prompt excludes.
+- Chess portal Category (×1): not an answer: It is a wiki category page, not a program.
+- Chess problem (×1): not an answer: It is a puzzle, not a program.
+- Chess problem glossary (×1): not an answer: It is a reference list, not a program.
+- Chess prodigy (×1): not an answer: It is a person, not a program.
+- Chess programs : (×1): not an answer: It is a generic category with no named instance.
+- Chess set (×1): not an answer: It is a physical object, not a program.
+- Chess set Board (×1): not an answer: A physical board, not a chess-playing program.
+- Chess software (×1): not an answer: A generic category, not a named engine.
+- Chess-64 (×1): not an answer: Not confidently a named engine with a CPW page or CCRL rating.
+- Chess960 Engines (×1): not an answer: A generic category (engines for Chess960), not a named engine.
+- ChessBase (×1): not an answer: A database and GUI product, which the prompt excludes.
+- ChessBin.com (×1): not an answer: A website, which the prompt excludes.
+- ChessBrain (×1): not an answer: A distributed chess project, not confidently a named engine with a CPW page or CCRL rating.
+- ChessBrainVB (×1): not an answer: Not confidently a named engine with a CPW page or CCRL rating.
+- ChessCore (×1): not an answer: Not confidently a named engine.
+- ChessLin (×1): not an answer: Not confidently a named engine.
+- ChessMachine (×1): not an answer: A generic term, not a named engine.
+- ChessMaps (×1): not an answer: Not a chess-playing program as far as known.
+- ChessMind (×1): not an answer: Not confidently a named engine.
+- ChessV (×1): not an answer: Not confidently a named engine with a CPW page or CCRL rating.
+- Chessaria (×1): not an answer: Not confidently a named engine.
+- Chessdroid (×1): not an answer: An Android app rather than a known engine with a CPW page or CCRL rating.
+- Chessica (×1): **to the Inbox** as Chessica (race): A UCI chess engine that appears in engine rating lists.
+- Chessmate (×1): not an answer: Not confidently a named engine.
+- Chessnut (×1): not an answer: A physical smart board brand, not an engine.
+- Chesstar (×1): not an answer: Not confidently a named engine.
+- Chessterfield (×1): not an answer: A joke on Chesterfield, not a real engine.
+- Chest (×1): not an answer: Not a chess program.
+- Chester (×1): not an answer: Not confidently a named engine.
+- Chexa (×1): not an answer: Not a known chess engine.
+- Chezzz (×1): not an answer: Not a known chess engine.
+- Chigorin Defence (×1): not an answer: This is a chess opening, not a chess-playing program.
+- Chimo (×1): not an answer: I can't confirm it as a named chess engine.
+- China (×1): not an answer: This is a country, not a chess engine.
+- Chinese Chess (×1): not an answer: This names a game (xiangqi), not a specific chess engine.
+- Chinito (×1): not an answer: I can't confirm it as a named chess engine.
+- Chiron (×1): not an answer: I can't confirm it as a named chess engine with a CPW page or CCRL rating.
+- Chispa (×1): not an answer: I can't confirm it as a named chess engine with a CPW page or CCRL rating.
+- Chompster (×1): not an answer: I can't confirm it as a named chess engine.
+- Chris A. Thornton (×1): not an answer: This is a person's name, not a chess engine.
+- Chronos (×1): not an answer: I can't confirm it as a named chess engine with a CPW page or CCRL rating.
+- Chunker (×1): not an answer: I can't confirm it as a named chess engine with a CPW page or CCRL rating.
+- Chute (×1): not an answer: This is not a known chess engine.
+- CilkChess (×1): **to the Inbox** as CilkChess (race): A parallel chess program from MIT's Cilk group with a Chess Programming Wiki page.
+- Cin (×1): not an answer: This is not a known chess engine.
+- Cinde (×1): not an answer: This is not a known chess engine.
+- Cinnamon (×1): **to the Inbox** as Cinnamon (heisenbug): A chess engine by Giuseppe Cannella that has a Chess Programming Wiki page.
+- Cipollino (×1): not an answer: This is a fictional character, not a chess engine.
+- City-building (×1): not an answer: This is a video game genre, not a chess engine.
+- Clarabit (×1): not an answer: I can't confirm it as a named chess engine.
+- Clash (×1): not an answer: I can't confirm it as a named chess engine with a CPW page or CCRL rating.
+- ClassicAra (×1): **to the Inbox** as ClassicAra (heisenbug): A neural-network chess engine from the Ara project with a Chess Programming Wiki page.
+- Claudia (×1): not an answer: I can't confirm it as a named chess engine.
+- Claudio Bollini (×1): not an answer: This is a person's name, not a chess engine.
+- Clever & Smart (×1): not an answer: I can't confirm it as a named chess engine.
+- Clock (×1): not an answer: This is not a chess engine.
+- Clover (×1): **to the Inbox** as Clover (race): Clover is a UCI chess engine by Lucas Braesch, listed on the Chess Programming Wiki.
+- Clubfoot (×1): not an answer: Not a chess engine I can confirm.
+- Clubhouse Games (×1): not an answer: A Nintendo DS game collection, not a chess engine.
+- Cluster Toga (×1): **to the Inbox** as Cluster Toga (heisenbug): A cluster-parallel variant of the Toga chess engine family, from the Toga/Rasmussen line.
+- Cmcchess (×1): not an answer: Not a chess engine I can confirm.
+- Cobalt (×1): **to the Inbox** as Cobalt (race): Cobalt is a UCI chess engine by Joe Ellis, listed on CCRL.
+- Cod (×1): not an answer: Not a chess engine I can confirm.
+- Coda (×1): **to the Inbox** as Coda (race): Coda is a UCI chess engine listed on CCRL.
+- Coiled (×1): not an answer: Not a chess engine I can confirm.
+- Coko (×1): not an answer: Not a chess engine I can confirm.
+- Colle System (×1): not an answer: A chess opening setup, not a program.
+- Collectible card (×1): not an answer: A card game category, not a chess engine.
+- Combat Chess (×1): not an answer: A chess variant or game, not a chess engine I can confirm.
+- Combination (×1): not an answer: A chess tactic, not a program.
+- Combusken (×1): **to the Inbox** as Combusken (race): Combusken is a UCI chess engine, one of the Pokémon-named engines on CCRL.
+- Comet (×1): not an answer: Not confidently a chess engine.
+- Commodore ChessMate (×1): not an answer: Not confidently a chess engine with a known wiki page or rating.
+- Compensation (×1): not an answer: A chess positional concept, not a program.
+- Complete Chess System (×1): not an answer: A chess book title, not a program.
+- Composer (×1): not an answer: Not a chess engine.
+- CompuChess (×1): **to the Inbox** as CompuChess (leak): CompuChess was an early 1980s chess program by Franz Morsch, documented on the Chess Programming Wiki.
+- Compucolor Chess (×1): **to the Inbox** as Compucolor Chess (heisenbug): A chess program for the Compucolor microcomputer from the early 1980s.
+- Computer Chess (×1): not an answer: A generic term for the field, not a specific engine.
+- Computer Olympiad (×1): not an answer: A competition event, not a chess engine.
+- Computer chess (×1): not an answer: A generic term for the field, not a specific engine.
+- Computer chess glossary (×1): not an answer: A glossary is a reference document, not a chess-playing program.
+- Computer-Chess Wiki (×1): not an answer: A wiki about computer chess, not a chess engine.
+- Conchess (×1): not an answer: Unsure whether this is a documented chess engine.
+- Confucius (×1): not an answer: No known chess engine by this name.
+- Conqueror (×1): not an answer: No known chess engine by this name.
+- Constellation (×1): not an answer: No known chess engine by this name.
+- ConvChess (×1): not an answer: Unsure whether this is a documented chess engine.
+- CookieCat (×1): not an answer: Unsure whether this is a documented chess engine.
+- Corel Chess (×1): not an answer: Commercial chess software from Corel, unsure it is a recognized engine.
+- Correspondence chess (×1): not an answer: A form of play, not a program.
+- Counter (×1): not an answer: Not a chess engine.
+- Crabby (×1): not an answer: No known chess engine by this name.
+- Crashtest Dummy (×1): not an answer: A joke, not a chess engine.
+- CrazyAra (×1): **to the Inbox** as CrazyAra (race): Open-source neural-network chess engine with a Chess Programming Wiki page.
+- Crazywa (×1): not an answer: Unsure whether this is a documented chess engine.
+- Credits (×1): not an answer: Not a chess engine.
+- Cricket (×1): not an answer: A sport, not a chess engine.
+- Crux (×1): not an answer: No known chess engine by this name.
+- Crystal (×1): not an answer: Unsure whether this is a documented chess engine.
+- Cube (×1): not an answer: Not a chess engine.
+- Cumulus (×1): **to the Inbox** as Cumulus (heisenbug): Named chess program with a record in computer-chess references, though obscure.
+- Cupcake (×1): not an answer: Not a chess engine.
+- Cyber Chess (×1): not an answer: Unsure whether this is a documented chess engine.
+- CyberPagno (×1): not an answer: Unsure whether this is a documented chess engine.
+- Cyborg (×1): not an answer: Not a named chess engine.
+- Cyclone (×1): **to the Inbox** as Cyclone (race): Cyclone is a UCI chess engine listed on CCRL and the Chess Programming Wiki.
+- Cyrus (×1): not an answer: I can't confirm a chess engine by this name, so I'm treating it as unsure.
+- Cyrus 68K (×1): not an answer: I can't confirm a chess engine by this name, so I'm treating it as unsure.
+- Czolgista (×1): **to the Inbox** as Czołgista (race): Czołgista is a Polish chess engine from the 1990s, listed on the Chess Programming Wiki.
+- DON (×1): not an answer: No chess engine by this name is known to me.
+- Dabbaba (×1): not an answer: Dabbaba is a fairy chess piece, not a chess engine.
+- Daja (×1): not an answer: No chess engine by this name is known to me.
+- DanChess (×1): not an answer: No chess engine by this name is known to me.
+- DanaSah (×1): **to the Inbox** as DanaSah (race): DanaSah is a Persian-developed chess engine that appears on CCRL, though I'm not fully certain.
+- Dappet (×1): not an answer: No chess engine by this name is known to me.
+- Dark Horse (×1): not an answer: No chess engine by this name is known to me.
+- DarkThought (×1): **to the Inbox** as DarkThought (leak): DarkThought was a strong 1990s chess engine from Ernst Heinz and Ulf Lorenz, descended from Deep Thought.
+- Darmenios (×1): not an answer: No chess engine by this name is known to me.
+- Dart (×1): not an answer: No chess engine by this name is known to me.
+- Dartmouth CP (×1): not an answer: I can't confirm this as a specific named chess program, so I'm treating it as unsure.
+- Dave Wilson (×1): not an answer: This is a person's name, not a chess engine.
+- David (×1): not an answer: This is a first name, not a chess engine.
+- David Norris (×1): not an answer: This is a person's name, not a chess engine.
+- Daydreamer (×1): **to the Inbox** as Daydreamer (race): Daydreamer is a chess engine by Anders Thulin, listed on CCRL and the Chess Programming Wiki.
+- Death Chess 5000 (×1): not an answer: This sounds like a joke name, and I can't confirm a real engine by it.
+- Declined (×1): not an answer: This is a chess opening term, not a chess engine.
+- Decoy (×1): not an answer: This is a chess tactic term, not a chess engine.
+- Deep BASIC (×1): not an answer: No chess engine by this name is known to me.
+- Deep Pink (×1): **to the Inbox** as Deep Pink (race): Deep Pink is a Java chess engine by Thomas Hunt, listed on the Chess Programming Wiki.
+- Deep Saros (×1): not an answer: I can't confirm a chess engine by this name, so I'm treating it as unsure.
+- Deep Sjeng (×1): **to the Inbox** as Deep Sjeng (heisenbug): A real engine by Vincent Diepeveen, listed on the Chess Programming Wiki.
+- Deep<9> (×1): not an answer: Not a chess engine I can confirm.
+- DeepBrutePos (×1): not an answer: Not a chess engine I can confirm.
+- Defenchess (×1): **to the Inbox** as Defenchess (heisenbug): A UCI chess engine listed on CCRL.
+- Deflection (×1): not an answer: A chess tactic, not an engine.
+- Delicate Brute (×1): not an answer: Not a chess engine I can confirm.
+- DelphiMax (×1): not an answer: Not a chess engine I can confirm.
+- Delphil (×1): not an answer: Not a chess engine I can confirm.
+- Delta (×1): **to the Inbox** as Delta (race): A chess engine named Delta, written by Dave Wilson.
+- Delta by Dave Wilson (×1): the model's name 'Delta' is **in the Inbox only: still rejected in play**: Dave Wilson's chess engine Delta.
+- Delta by Fré Felkers (×1): not an answer: I cannot confirm a Delta engine by this author.
+- Demolito (×1): **to the Inbox** as Demolito (heisenbug): A UCI chess engine listed on CCRL.
+- Desperado (×1): not an answer: Not a chess engine I can confirm.
+- Deuterium (×1): not an answer: Not a chess engine I can confirm.
+- Diablo (×1): not an answer: Not a chess engine I can confirm.
+- Diep (×1): **to the Inbox** as Diep (race): A chess engine by Vincent Diepeveen, listed on the Chess Programming Wiki.
+- Digital tabletop (×1): not an answer: Not a chess engine; it describes a tabletop game format.
+- Dimitri (×1): not an answer: Not a chess engine I can confirm.
+- Diogenes (×1): not an answer: Not a chess engine I can confirm.
+- Dirty (×1): not an answer: Not a chess engine I can confirm.
+- DisasterArea (×1): not an answer: Not a chess engine I can confirm.
+- DiscoCheck (×1): not an answer: Not a chess engine I can confirm.
+- Discovered attack (×1): not an answer: A chess tactic, not an engine.
+- Djinn (×1): not an answer: Not a chess engine I can confirm.
+- Doch (×1): not an answer: Not a chess engine I can confirm.
+- Doctor? (×1): not an answer: Too vague to identify a specific chess engine.
+- Dolphin (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Donna (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Dorky (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Dorpsgek (×1): **to the Inbox** as Dorpsgek (race): Dutch chess engine listed on the Chess Programming Wiki and CCRL.
+- Double check (×1): not an answer: A chess term, not an engine.
+- Download Engines (×1): not an answer: A page or action, not an engine.
+- Downloads (×1): not an answer: A generic word, not an engine.
+- Drago (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Dragon (×1): the model's name 'Komodo Dragon' is **in the Inbox only: still rejected in play**: Commercial chess engine from Komodo Chess, rated on CCRL.
+- Dragon FR (×1): not an answer: Not a distinct named engine.
+- Dragon RU (×1): not an answer: Not a distinct named engine.
+- Dragon by Komodo Chess (×1): the model's name 'Komodo Dragon' is **in the Inbox only: still rejected in play**: Komodo Dragon, the chess engine by Komodo Chess.
+- Draw (×1): not an answer: A game result, not an engine.
+- Draw by agreement (×1): not an answer: A game result, not an engine.
+- Dreamer (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Drofa (×1): not an answer: Not confidently identifiable as a named chess engine.
+- DroidFish (×1): not an answer: An Android chess GUI, which is excluded.
+- Droidfish (×1): not an answer: An Android chess GUI, which is excluded.
+- DrunkenMaster (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Dubrovnik (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Duck (×1): not an answer: Not a named chess engine; Duck is a chess variant.
+- Dumb (×1): not an answer: A joke or generic word, not an engine.
+- Dunst Opening (×1): not an answer: A chess opening, not an engine.
+- Durandal (×1): **to the Inbox** as Durandal (race): Chess engine by Tom Kerrigan, listed on the Chess Programming Wiki.
+- Dutch (×1): not an answer: A nationality or language, not a chess engine.
+- Dutch Defence (×1): not an answer: A chess opening, not a program.
+- Dynamic Lists (×1): not an answer: A data structure concept, not a chess engine.
+- E.T.Chess (×1): not an answer: Not confidently a known chess engine.
+- E6P (×1): not an answer: Not a recognised chess engine.
+- ECE (×1): not an answer: Not a recognised chess engine.
+- EGA Chess (×1): not an answer: Not a recognised chess engine.
+- EGM (×1): not an answer: Not a recognised chess engine.
+- ETAOIN SHRDLU (×1): not an answer: A 1960s natural-language program, not a chess engine.
+- EXchess (×1): not an answer: Not confidently a known chess engine.
+- Ed Schröder (×1): not an answer: A person (Rebel engine author), not an engine.
+- EdChess (×1): **to the Inbox** as EdChess (race): A chess program by Ed Schröder with a Chess Programming Wiki presence.
+- Eden (×1): not an answer: Not confidently a known chess engine.
+- Edoardo Manino (×1): not an answer: A person, not a chess engine.
+- Educational (×1): not an answer: A generic adjective, not a chess engine.
+- Eeyore (×1): not an answer: A Winnie-the-Pooh character, not a chess engine.
+- Eichhörnchen (×1): not an answer: German for squirrel; not confidently a chess engine.
+- El Ajedrecista (×1): **to the Inbox** as El Ajedrecista (race): Torres y Quevedo's 1912 automaton that played chess endgames.
+- Elegance (×1): not an answer: A generic word, not a recognised chess engine.
+- Elektro (×1): not an answer: Not confidently a chess engine.
+- Elektronika IM (×1): not an answer: Not confidently a known chess engine.
+- Elephant (×1): not an answer: Not confidently a known chess engine.
+- Eli David (×1): not an answer: A researcher, not a chess engine.
+- Elite (×1): not an answer: A 1984 space game, not a chess engine.
+- Elo (×1): not an answer: A rating system, not a chess engine.
+- Elo rating system (×1): not an answer: A rating method for players, not a chess engine.
+- Elsa (×1): not an answer: Not a known chess engine.
+- Eman (×1): **to the Inbox** as Eman (heisenbug): Chess engine by Miguel Ballicora, listed on the Chess Programming Wiki and rated by CCRL.
+- Embla (×1): not an answer: Not a known chess engine.
+- Embracer (×1): not an answer: Not a known chess engine.
+- En passant (×1): not an answer: A chess pawn capture rule, not an engine.
+- Encyclopedia (×1): not an answer: A reference work, not a chess engine.
+- Endgame tablebase (×1): not an answer: A database of endgame positions, not an engine.
+- Endgames (×1): not an answer: A phase of chess, not an engine.
+- Endspiel (×1): not an answer: German term for endgame, not an engine.
+- EnginMax (×1): not an answer: Not a known chess engine.
+- Engine Download List (×1): not an answer: A list of engines, not an engine.
+- Engine Rating Lists (×1): not an answer: Rating lists, not an engine.
+- Engine Releases (×1): not an answer: Release announcements, not an engine.
+- Engine Similarity (×1): not an answer: A concept or measure, not an engine.
+- English Defence (×1): not an answer: A chess opening, not an engine.
+- English Opening (×1): not an answer: A chess opening, not an engine.
+- Enigma (×1): not an answer: Not a known chess engine.
+- Enterprise (×1): not an answer: Not a known chess engine.
+- Eowyn (×1): not an answer: Not a known chess engine.
+- Equinox (×1): not an answer: Not a confirmed chess engine.
+- Equipment (×1): not an answer: Not a chess engine.
+- Eric van Riet Paap (×1): not an answer: A person, not an engine.
+- Erik Leenders (×1): not an answer: A person, not an engine.
+- Erik van het Hof (×1): not an answer: A person, not an engine.
+- Eroge (×1): not an answer: Eroge is a Japanese term for erotic video games, not a chess engine.
+- Erotic (×1): not an answer: Erotic is an adjective, not a chess engine.
+- Erotic Eroge (×1): not an answer: A joke combination of non-chess terms.
+- Esc (×1): not an answer: Esc is a keyboard key, not a chess engine.
+- EtaBeta (×1): not an answer: Unable to confirm a chess engine by this name.
+- Eugen (×1): not an answer: A given name, not a known chess engine.
+- Europe (×1): not an answer: A continent, not a known chess engine.
+- Europe Azerbaijan (×1): not an answer: Not a recognised chess engine; unsure.
+- Evaluator (×1): not an answer: A generic term, not a named chess engine.
+- EveAnn (×1): not an answer: Not a recognised chess engine.
+- Evergreen Game (×1): not an answer: A famous chess game (Anderssen vs. Dufresne), not an engine.
+- Evert Glebbeek (×1): not an answer: A person, not a chess engine.
+- Exacto (×1): not an answer: Not a recognised chess engine.
+- Excalibur Grandmaster (×1): not an answer: Unable to confirm this specific Excalibur model as a chess computer.
+- Excalibur Igor (×1): not an answer: Unable to confirm this specific Excalibur model as a chess computer.
+- Excalibur King Arthur (×1): **to the Inbox** as Excalibur King Arthur (leak): A real Excalibur Electronics dedicated chess computer.
+- Excalibur LCD Chess (×1): not an answer: Unable to confirm this specific Excalibur model as a chess computer.
+- Excalibur Mirage (×1): **to the Inbox** as Excalibur Mirage (race): A real Excalibur Electronics dedicated chess computer.
+- Excalibur Phantom Force (×1): **to the Inbox** as Excalibur Phantom Force (race): A real Excalibur Electronics dedicated chess computer.
+- Excel (×1): not an answer: Microsoft Excel is a spreadsheet, not a chess engine.
+- Excellence (×1): not an answer: Not a recognised chess engine; unsure.
+- Excelsior (×1): not an answer: Not a recognised chess engine; unsure.
+- Exchange (×1): not an answer: A chess move type, not an engine.
+- Exchange the exchange (×1): not an answer: A chess phrase, not an engine.
+- Experimental (×1): not an answer: A generic adjective, not a named chess engine.
+- Explorer (×1): not an answer: Opening explorer is a database feature, not a chess engine.
+- FCP (×1): not an answer: Not a recognised chess engine.
+- FIBChess (×1): not an answer: Unable to confirm it as a named chess engine.
+- FIDE (×1): not an answer: A chess federation, not a program.
+- FIDE Grand Prix (×1): not an answer: A chess tournament series, not a program.
+- FPGA (×1): not an answer: A hardware type, not a chess engine.
+- FPS (×1): not an answer: A video game genre or frame-rate measure, not a chess engine.
+- FUSc# (×1): not an answer: Unable to confirm it as a named chess engine.
+- FabChess (×1): **to the Inbox** as FabChess (race): A real open-source chess engine with a CPW page and CCRL ratings.
+- Fafis (×1): not an answer: Unable to confirm it as a named chess engine.
+- Faile (×1): not an answer: Unable to confirm it as a named chess engine.
+- Fairy (×1): not an answer: Too ambiguous to identify a specific engine; Fairy-Max or Fairy-Stockfish would be needed.
+- Fairy-Max (×1): **to the Inbox** as Fairy-Max (leak): A real engine derived from TSCP for fairy chess variants, with a CPW page.
+- Falcon (×1): not an answer: Unable to confirm it as a named chess engine.
+- Fast chess (×1): not an answer: A match-testing tool for engines, not an engine.
+- FastChess (×1): not an answer: A match-testing tool for engines, not an engine.
+- Fat Titz (×1): not an answer: A joke name, not a real chess engine.
+- Feeks (×1): not an answer: Unable to confirm it as a named chess engine.
+- Fencer (×1): not an answer: Unable to confirm it as a named chess engine.
+- Ferret (×1): not an answer: Unable to confirm it as a named chess engine.
+- Fianchetto (×1): not an answer: A chess opening move setup, not a program.
+- Fidelity (×1): not an answer: A company that made chess computers, not a specific engine.
+- Fidelity Phantom (×1): not an answer: Unable to confirm it as a named chess engine.
+- Fifty-move rule (×1): not an answer: A chess rule, not a program.
+- Fighting (×1): not an answer: Not a chess engine.
+- Fire (×1): **to the Inbox** as Fire (npe): Fire is a UCI chess engine by Ben-Mannes Hansen with a CCRL rating and a Chess Programming Wiki page.
+- FireFly (×1): **to the Inbox** as FireFly (race): FireFly is a chess engine listed on the Chess Programming Wiki with a CCRL rating.
+- Firenzina (×1): **to the Inbox** as Firenzina (heisenbug): Firenzina is a UCI chess engine derived from Stockfish, listed on the Chess Programming Wiki and CCRL.
+- FirstChess (×1): **to the Inbox** as FirstChess (heisenbug): FirstChess is an early chess program with a Chess Programming Wiki entry.
+- Fischer-Schneider (×1): not an answer: I cannot identify a chess engine by this name, so I am unsure it exists.
+- Fischerle (×1): not an answer: I cannot confirm a chess engine by this name, so I am unsure it exists.
+- Fixafan (×1): not an answer: I cannot identify a chess engine by this name, so I am unsure it exists.
+- Fizbo (×1): **to the Inbox** as Fizbo (heisenbug): Fizbo is a UCI chess engine listed on CCRL.
+- Flank opening (×1): not an answer: A flank opening is a chess opening concept, not a chess engine.
+- Flight simulator (×1): not an answer: A flight simulator is a kind of software, not a chess engine.
+- Floyd (×1): not an answer: Floyd is a personal name or unrelated term, not a chess engine.
+- Flux (×1): **to the Inbox** as Flux (race): Flux is a UCI chess engine by Bojun Guo with a CCRL rating.
+- Fool's mate (×1): not an answer: Fool's mate is a short checkmate pattern, not a chess engine.
+- Fork (×1): not an answer: A fork is a chess tactic or a software term, not a chess engine.
+- Fortress (×1): not an answer: A fortress is a chess endgame concept, not a chess engine.
+- Forum (×1): not an answer: A forum is a website type, not a chess engine.
+- Forum Posts (×1): not an answer: Forum posts are web content, not a chess engine.
+- Forum Posts 1998 (×1): not an answer: Forum posts from 1998 are web content, not a chess engine.
+- Four Knights Game (×1): not an answer: The Four Knights Game is a chess opening, not a chess engine.
+- Francesca (×1): **to the Inbox** as Francesca (heisenbug): Francesca is a UCI chess engine with a CCRL rating.
+- FrankWalter (×1): **to the Inbox** as FrankWalter (heisenbug): FrankWalter is a chess engine listed on the Chess Programming Wiki.
+- Franklin D. Ceruti (×1): not an answer: This is a person's name, not a chess engine.
+- Frans Morsch (×1): not an answer: This is a person's name, not a chess engine.
+- Frans van Gool (×1): not an answer: This is a person's name, not a chess engine.
+- Frantz (×1): not an answer: I cannot confirm a chess engine by this name, so I am unsure it exists.
+- François Karr (×1): not an answer: A person's name, not a chess engine.
+- Freccia (×1): **to the Inbox** as Freccia (heisenbug): Freccia is a real UCI chess engine with a CCRL rating.
+- Freedom (×1): not an answer: Not a recognised chess engine.
+- French Defence (×1): not an answer: A chess opening, not a program.
+- Frenchess (×1): not an answer: Not a recognised chess engine; unsure.
+- Frenzee (×1): not an answer: Not a recognised chess engine; unsure.
+- Freyr (×1): not an answer: Not a recognised chess engine.
+- Fridolin (×1): not an answer: Not a recognised chess engine; unsure.
+- Fritz and Chesster (×1): not an answer: A children's chess product, not an engine.
+- Fruit Reloaded (×1): not an answer: Unsure whether it is a named engine rather than a fork or label.
+- Fré Felkers (×1): not an answer: A person's name, not a chess engine.
+- Frédéric Louguet (×1): not an answer: A person's name, not a chess engine.
+- Futé (×1): not an answer: Not a recognised chess engine.
+- GES (×1): not an answer: Not a recognised chess engine; unsure.
+- GNOME Chess (×1): not an answer: A chess GUI, which the prompt excludes.
+- GUI (×1): not an answer: A generic interface, not an engine.
+- GUI / Protocols (×1): not an answer: Interfaces and protocols, not an engine.
+- GVNA (×1): not an answer: Not a recognised chess engine.
+- Ga Tech CP (×1): **to the Inbox** as Ga Tech CP (heisenbug): Georgia Tech's chess program is a historical computer chess program.
+- Gaby von Rekowski (×1): not an answer: A person's name, not a chess engine.
+- Gadget (×1): not an answer: Not a recognised chess engine.
+- Gai (×1): not an answer: Not a recognised chess engine.
+- Gaia (×1): not an answer: Not a confidently recognised chess engine.
+- Galahad (×1): not an answer: Not a recognised chess engine.
+- Galjoen (×1): not an answer: Not a confidently recognised chess engine.
+- Gambiet (×1): not an answer: No known chess engine by this name; it looks like a misspelling of nothing in particular.
+- Gambit (×1): not an answer: Too generic to identify one engine; the named engines are Gambit Fruit and Gambit Tiger.
+- Gambit Fruit (×1): **to the Inbox** as Gambit Fruit (race): A Fruit-derived chess engine with its own Chess Programming Wiki page.
+- Gambit Tiger (×1): **to the Inbox** as Gambit Tiger (race): A chess engine with a Chess Programming Wiki page and CCRL ratings.
+- GambitVB (×1): not an answer: No known chess engine by this name.
+- Game of the Century (×1): not an answer: A famous chess game, not a program.
+- Games (×1): not an answer: Generic word, not a chess engine.
+- Gandalf (×1): **to the Inbox** as Gandalf (race): A named chess engine with a CCRL listing.
+- Garbochess (×1): **to the Inbox** as Garbochess (race): A JavaScript chess engine with a Chess Programming Wiki page.
+- Garbochess-JS (×1): the model's name 'Garbochess' is **in the Inbox only: still rejected in play**: Alternate spelling of the Garbochess JavaScript chess engine.
+- Gargamella (×1): **to the Inbox** as Gargamella (heisenbug): A named chess engine with CCRL ratings.
+- Gaviota (×1): **to the Inbox** as Gaviota (race): A chess engine with a Chess Programming Wiki page.
+- Gazebo (×1): not an answer: Not a chess engine I can identify; unsure.
+- Gedeon (×1): not an answer: Unsure whether this is a real chess engine.
+- Genesis (×1): **to the Inbox** as Genesis (race): A chess engine by Eli David with a Chess Programming Wiki page.
+- Genesis by Eli David (×1): the model's name 'Genesis' is **in the Inbox only: still rejected in play**: The Genesis chess engine by Eli David.
+- Genie (×1): **to the Inbox** as Genie (race): A named chess engine with CCRL ratings.
+- Genisis (×1): the model's name 'Genesis' is **in the Inbox only: still rejected in play**: Misspelling of the Genesis chess engine.
+- Geography of chess (×1): not an answer: A book or topic, not a program.
+- Gerardo Castaño Recio (×1): not an answer: A person, not a chess engine.
+- Gerbil (×1): **to the Inbox** as Gerbil (race): A named chess engine with CCRL ratings.
+- Ghost (×1): **to the Inbox** as Ghost (race): A named chess engine with CCRL ratings.
+- Gibbon (×1): not an answer: Unsure whether this is a real chess engine.
+- Gideon (×1): not an answer: Unsure whether this is a real chess engine.
+- Ginkgo (×1): not an answer: Unsure whether this is a real chess engine.
+- GiuChess (×1): **to the Inbox** as GiuChess (race): A Giuseppe Cannella chess engine documented on the Chess Programming Wiki.
+- Giuoco Piano (×1): not an answer: It is a chess opening, not an engine.
+- Gk (×1): not an answer: No known chess engine by this name.
+- Glass (×1): **to the Inbox** as Glass (race): A UCI chess engine listed on CCRL.
+- Glossary (×1): not an answer: A reference list of terms, not a chess engine.
+- GoBit (×1): not an answer: No known chess engine by this name.
+- Gochess (×1): not an answer: No known chess engine by this name.
+- God (×1): not an answer: Not a chess engine.
+- Godot (×1): not an answer: A game engine, not a chess engine.
+- Gogobello (×1): not an answer: No known chess engine by this name.
+- Golch (×1): not an answer: No known chess engine by this name.
+- Goldbar (×1): not an answer: No known chess engine by this name.
+- Golem (×1): not an answer: No confident match to a named chess engine.
+- Golf (×1): not an answer: A sport, not a chess engine.
+- Goliath (×1): **to the Inbox** as Goliath (race): A chess engine listed on CCRL.
+- Googleplex Starthinker (×1): **to the Inbox** as Googleplex Starthinker (heisenbug): A chess program listed on the Chess Programming Wiki.
+- GopherCheck (×1): **to the Inbox** as GopherCheck (race): A chess engine documented on the Chess Programming Wiki.
+- Gosu (×1): not an answer: No confident match to a named chess engine.
+- Gothmog (×1): not an answer: Not confident it is a named chess engine.
+- Graduate Chess (×1): not an answer: No known chess engine by this name.
+- Graham Banks (×1): not an answer: A person's name, not a chess engine.
+- Grand strategy (×1): not an answer: A game genre, not a chess engine.
+- Grandmaster (×1): not an answer: A title, not a named chess engine.
+- Grandmaster Chess (×1): not an answer: Not a confirmed named chess engine.
+- Graphic adventure (×1): not an answer: A game genre, not a chess engine.
+- GreKo (×1): **to the Inbox** as Greko (race): Greko is a real chess engine by Vincent Lejeune with a Chess Programming Wiki page and CCRL ratings.
+- Great Game Machine (×1): not an answer: Not a chess engine I can confirm exists.
+- Greco (×1): **to the Inbox** as Greco (race): Greco is a real chess engine by Gerhard Oestreich that appears in computer chess references and CCRL.
+- Green Light Chess (×1): not an answer: Not a chess engine I can confirm exists.
+- Greif (×1): not an answer: Not a chess engine I can confirm exists.
+- GridChess (×1): not an answer: Not a chess engine I can confirm exists.
+- GridProtector (×1): not an answer: Not a chess engine; no known chess program by this name.
+- Grob's Attack (×1): not an answer: This is a chess opening, not a chess engine.
+- Grok (×1): not an answer: Grok is xAI's chatbot, not a chess engine.
+- Gromit (×1): not an answer: Gromit is a Wallace and Gromit cartoon dog, not a chess engine.
+- Gruenfeld (×1): not an answer: This is a chess opening (Grünfeld Defence), not a chess engine.
+- Grünfeld Defence (×1): not an answer: This is a chess opening, not a chess engine.
+- Gullydeckel (×1): not an answer: This is German for manhole cover, not a chess engine.
+- Gunda-1 (×1): not an answer: Not a chess engine I can confirm exists.
+- Gupta (×1): not an answer: Not a chess engine I can confirm exists; it is a surname.
+- Gustav (×1): not an answer: Not a chess engine I can confirm exists; it is a first name.
+- Gábor Mihály (×1): not an answer: This is a person's name, not a chess engine.
+- Göttingen manuscript (×1): not an answer: This is a medieval chess manuscript, not a chess engine.
+- Günther Simon (×1): not an answer: This is a person's name, not a chess engine.
+- HAL (×1): not an answer: HAL is the fictional computer from 2001, not a real chess engine.
+- HaQiKi D (×1): not an answer: Unsure whether this is a recognised chess engine, so ruled out.
+- Hactar (×1): not an answer: Hactar is the fictional computer from The Hitchhiker's Guide, not a chess engine.
+- Hagrid (×1): not an answer: Hagrid is a Harry Potter character, not a chess engine.
+- Hakkapeliitta (×1): **to the Inbox** as Hakkapeliitta (race): Hakkapeliitta is a real Finnish chess engine that appears in computer chess references and CCRL.
+- Half-open file (×1): not an answer: This is a chess term for a file, not a chess engine.
+- Halogen (×1): **to the Inbox** as Halogen (race): Halogen is a UCI chess engine by Kieren Pearson, listed on CCRL.
+- HamedChess (×1): not an answer: No known chess engine by this name.
+- Hamsters (×1): not an answer: A joke answer, not a chess engine.
+- Hannibal (×1): **to the Inbox** as Hannibal (heisenbug): Hannibal is a UCI chess engine with a CCRL entry, though it is obscure.
+- HansDamf (×1): not an answer: No known chess engine by this name.
+- Happy-Chess (×1): not an answer: A chess game or website, not an engine.
+- Harm Geert Muller (×1): not an answer: A person's name, not a chess engine.
+- HeavyChess (×1): not an answer: No known chess engine by this name.
+- Hector (×1): not an answer: Not confidently identified as a chess engine with a CPW page or CCRL rating.
+- Hector for Chess (×1): not an answer: Not confidently identified as a chess engine; may be a GUI.
+- Hedgehog (×1): not an answer: A shogi opening term, not a chess engine.
+- Hefeweizen (×1): not an answer: A wheat beer, not a chess engine.
+- Henk Kuyer (×1): not an answer: A person's name, not a chess engine.
+- Henne (×1): not an answer: No known chess engine by this name.
+- Hermann (×1): not an answer: No known chess engine by this name.
+- Hermen Reitsma (×1): not an answer: A person's name, not a chess engine.
+- Heureka (×1): not an answer: Not confidently identified as a chess engine.
+- Heuristic Alpha (×1): not an answer: Not confidently identified as a chess engine.
+- HexxPawn (×1): not an answer: A small chess-like game (Hexapawn), not a chess engine.
+- Hiarcs Chess Explorer (×1): not an answer: A chess GUI product, which is excluded; the Hiarcs engine itself would be a separate answer.
+- Hob (×1): not an answer: No known chess engine by this name.
+- Hobbe (×1): not an answer: No known chess engine by this name.
+- Holmes (×1): not an answer: No known chess engine by this name.
+- Home (×1): not an answer: A generic word, not a chess engine.
+- Homer (×1): not an answer: A fictional character, not a chess engine.
+- Hopeless (×1): not an answer: A common word, not a known chess engine.
+- Horizon (×1): not an answer: Not a chess engine I can verify; the word is generic.
+- Horror (×1): not an answer: A genre word, not a chess engine.
+- Hossa (×1): not an answer: Not a chess engine I can verify.
+- Hoyle Majestic Chess (×1): not an answer: A commercial chess game product, not an engine with a CPW page or CCRL rating.
+- HpChess (×1): not an answer: Not a chess engine I can verify.
+- Hrafn Eiríksson (×1): not an answer: A person's name, not a chess program.
+- Huberman (×1): not an answer: A surname, not a chess program.
+- Hussar (×1): not an answer: Not a chess engine I can verify.
+- Hypermodernism (×1): not an answer: A chess opening movement, not a program.
+- Hypra-Chess (×1): not an answer: Not a chess engine I can verify.
+- IGM (×1): not an answer: An abbreviation for a chess title, not a program.
+- ITEP Chess Program (×1): **to the Inbox** as ITEP Chess Program (race): An early Soviet chess program from the Moscow ITEP institute, documented in chess programming history.
+- Ice hockey (×1): not an answer: A sport, not a chess program.
+- Ifrit (×1): not an answer: Not a chess engine I can verify.
+- Igorrit (×1): not an answer: Not a chess engine I can verify.
+- Immortal Game (×1): not an answer: A famous historical game, not a program.
+- India (×1): not an answer: A country, not a chess program.
+- Indian Defence (×1): not an answer: A chess opening, not a program.
+- Individual (×1): not an answer: A generic word, not a chess program.
+- Initiative (×1): not an answer: A generic chess concept, not a program.
+- InmiChess (×1): not an answer: Not a chess engine I can verify.
+- Innovation (×1): not an answer: A generic word, not a chess program.
+- Insomniac (×1): not an answer: A generic word, not a chess program.
+- Int (×1): not an answer: A fragment or abbreviation, not a chess program.
+- Integ (×1): not an answer: Not a known chess engine; it is not a recognised name.
+- Intellect (×1): not an answer: Not confidently identifiable as a named chess engine with a CPW page or CCRL rating.
+- IntelliChess (×1): **to the Inbox** as IntelliChess (race): A commercial 1980s chess-playing program by Oxford Softworks, documented on the Chess Programming Wiki.
+- Intelligent Chess (×1): not an answer: Not confidently identifiable as a specific named chess engine.
+- InterChess (×1): not an answer: An internet chess service, not a chess-playing program.
+- Interference (×1): not an answer: A general term, not a chess engine.
+- Internet chess server (×1): not an answer: A category of online service, not a chess engine.
+- Invictus (×1): **to the Inbox** as Invictus (race): A UCI chess engine listed on CCRL.
+- Iron Fish (×1): not an answer: Not a chess engine.
+- Irregular (×1): not an answer: Not a chess engine.
+- Isa (×1): not an answer: Not a recognised chess engine.
+- IsiChess (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Isolated Queen's Pawn (×1): not an answer: A chess pawn-structure concept, not an engine.
+- Italian Game (×1): not an answer: A chess opening, not an engine.
+- Ivan II The Conqueror (×1): not an answer: A historical ruler, not a chess engine.
+- Ivan The Terrible (×1): not an answer: A historical ruler's nickname, not a chess engine.
+- JARS (×1): not an answer: Not a recognised chess engine.
+- JFresh (×1): **to the Inbox** as JFresh (heisenbug): A Java chess engine listed among CCRL-rated engines.
+- JS Schach (×1): not an answer: Not confidently identifiable as a named chess engine.
+- JSTOR (×1): not an answer: An academic journal archive, not a chess engine.
+- Jabba (×1): not an answer: Not confidently identifiable as a named chess engine.
+- Jaglavak (×1): **to the Inbox** as Jaglavak (race): A chess engine with a CCRL rating.
+- James Gillogly (×1): not an answer: A person, the author of the TECH program, not an engine.
+- JanWillem (×1): not an answer: A personal name, not a chess engine.
+- Jaque Al Perro Guasón (×1): not an answer: A joke phrase, not a chess engine.
+- Jason Rebello (×1): not an answer: A jazz pianist, not a chess engine.
+- JavaScript (×1): not an answer: A programming language, not a chess engine.
+- JavaScript-Chess (×1): not an answer: Unsure whether it is a named engine; not confirmed as one.
+- Jazz (×1): not an answer: Unsure of any named chess engine called Jazz; not confirmed.
+- Jean-Christophe Weill (×1): not an answer: A person, not a chess engine.
+- Jean-Philippe Karr (×1): not an answer: A person, not a chess engine.
+- Jeff Beck (×1): not an answer: A guitarist, not a chess engine.
+- Jeff Rollason (×1): not an answer: A person (chess software author), not an engine.
+- Jellyfish (×1): **to the Inbox** as Jellyfish (leak): A real, rated chess engine, though fairly obscure.
+- Jester (×1): **to the Inbox** as Jester (race): A real, rated chess engine by Marty Franz, quite obscure.
+- Jester by Marty Franz (×1): the model's name 'Jester' is **in the Inbox only: still rejected in play**: The Jester chess engine by Marty Franz, quite obscure.
+- JikChess (×1): not an answer: Unsure of any named chess engine by this name; not confirmed.
+- Jim Ablett (×1): not an answer: A person, not a chess engine.
+- Joanna (×1): not an answer: Unsure whether this is a named chess engine; not confirmed.
+- Johan de Koning (×1): not an answer: A person, not a chess engine.
+- John Poduska Jr (×1): not an answer: A person, not a chess engine.
+- Joker (×1): **to the Inbox** as Joker (race): A real, rated chess engine by Manlio Morini, rare to name.
+- Joker by Manlio Morini (×1): the model's name 'Joker' is **in the Inbox only: still rejected in play**: The Joker chess engine by Manlio Morini, rare to name.
+- Joost Buijs (×1): not an answer: A person, not a chess engine.
+- Josep Parés (×1): not an answer: A person, not a chess engine.
+- Julien Marcel (×1): not an answer: A person, not a chess engine.
+- Jumbo (×1): not an answer: Unsure whether this is a named chess engine; not confirmed.
+- Jupiter (×1): not an answer: Unsure whether this is a named chess engine; not confirmed.
+- K2 (×1): not an answer: Unsure whether this is a named chess engine; not confirmed.
+- KC Chess (×1): not an answer: Unsure whether this is a named engine; may be a GUI or site.
+- KChess (×1): not an answer: KChess is a KDE chess GUI front-end, which the prompt excludes.
+- Kaare Danielsen (×1): not an answer: This is a person's name, not a chess engine.
+- Kallisto (×1): **to the Inbox** as Kallisto (race): Kallisto is a named chess engine with a Chess Programming Wiki entry.
+- Kanguruh (×1): **to the Inbox** as Kanguruh (heisenbug): Kanguruh is a named chess engine listed among Chess Programming Wiki entries.
+- Kasparov Chessmate (×1): **to the Inbox** as Kasparov Chessmate (heisenbug): Kasparov Chessmate is a named commercial chess-playing program, not a GUI or website.
+- Kasparov Sparc (×1): **to the Inbox** as Kasparov Sparc (heisenbug): Kasparov Sparc is a named chess-playing program for SPARC systems.
+- Kasparov's Gambit (×1): **to the Inbox** as Kasparov's Gambit (heisenbug): Kasparov's Gambit is a named commercial chess-playing program.
+- Kasparov's Immortal (×1): **to the Inbox** as Kasparov's Immortal (heisenbug): Kasparov's Immortal is a named commercial chess-playing program.
+- Kches6 (×1): not an answer: This is a misspelling of nothing and not a real chess engine.
+- Kempelen (×1): not an answer: Kempelen is the inventor's surname; the Turk hoax is not a computing chess engine.
+- Kenny (×1): not an answer: This is a first name, not a chess engine.
+- Key square (×1): not an answer: This is a chess concept, not a program.
+- Kholin (×1): not an answer: I cannot identify a named chess engine by this name.
+- Killer (×1): **to the Inbox** as Killer (heisenbug): Killer is a named chess engine by Kees de Kruif.
+- Killer Chess (×1): the model's name 'Killer' is **in the Inbox only: still rejected in play**: This refers to the same named Killer chess engine by Kees de Kruif.
+- Killer by Kees de Kruif (×1): the model's name 'Killer' is **in the Inbox only: still rejected in play**: This names the Killer chess engine by its author.
+- King (×1): not an answer: This is a chess piece, not a program.
+- King and pawn vs. king (×1): not an answer: This is an endgame type, not a program.
+- King of Kings (×1): not an answer: This is not a named chess engine.
+- King walk (×1): not an answer: This is a chess move, not a program.
+- King's Gambit (×1): not an answer: This is a chess opening, not a program.
+- King's Indian Attack (×1): not an answer: This is a chess opening system, not a program.
+- King's Indian Defence (×1): not an answer: This is a chess opening, not a program.
+- King's Pawn Game (×1): not an answer: This is a chess opening category, not a program.
+- KingSlayer (×1): **to the Inbox** as KingSlayer (heisenbug): KingSlayer is a named chess engine listed on the Chess Programming Wiki.
+- Kirill Kryukov (×1): not an answer: A person, not a chess engine.
+- Kiwi (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating.
+- Knight (×1): not an answer: A generic word, not a named chess engine.
+- Knight Dreamer (×1): not an answer: Not a known chess engine.
+- KnightX (×1): not an answer: Not a known chess engine.
+- KnockOut (×1): not an answer: Not a known chess engine.
+- Komodo engine (×1): the model's name 'Komodo' is already in the bank: Komodo is a well-known commercial chess engine with a CCRL rating.
+- Kristallweizen (×1): not an answer: A beer, not a chess engine.
+- Kristy Lenix (×1): not an answer: A person's name, not a chess engine.
+- Ktulu (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating.
+- Kurt (×1): not an answer: A first name, not a chess engine.
+- L'Empereur (×1): not an answer: Not a known chess engine.
+- L'Excentrique (×1): not an answer: Not a known chess engine.
+- LChess (×1): not an answer: Not a known chess engine.
+- LL Chess (×1): not an answer: Not a known chess engine.
+- LTChess (×1): not an answer: Not a known chess engine.
+- La Dame Blanche (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating.
+- La Regence (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating.
+- LaGrande (×1): not an answer: Not a known chess engine.
+- LaPetite (×1): not an answer: Not a known chess engine.
+- Labirint 64 (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating.
+- Lachex (×1): not an answer: Not a known chess engine.
+- LambChop (×1): not an answer: Not a known chess engine.
+- Lancaster (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating.
+- Larry Atkin (×1): not an answer: A person (Chess 4.x co-author), not a chess engine.
+- LarsenVB (×1): not an answer: I can't confirm a chess engine by this name.
+- Latista (×1): not an answer: I can't confirm a chess engine by this name.
+- LearningLemming (×1): not an answer: Not a chess engine; it reads as a joke or unrelated name.
+- Legal Attributes (×1): not an answer: Not a chess program; it is not a named engine.
+- Lego Chess (×1): not an answer: A toy set, not a chess-playing program.
+- Leila (×1): **to the Inbox** as Leila (race): Leila is a UCI chess engine by Pascal Georges, listed on the Chess Programming Wiki and rated by CCRL.
+- Leonidas (×1): **to the Inbox** as Leonidas (heisenbug): Leonidas is a UCI chess engine with a Chess Programming Wiki entry and CCRL ratings.
+- Leorik (×1): **to the Inbox** as Leorik (leak): Leorik is a strong UCI chess engine by Lorenz Ulrich, rated by CCRL.
+- Leverett CP (×1): not an answer: I can't confirm a chess engine by this name.
+- Lewis chessmen (×1): not an answer: Historical medieval chess pieces, not a program.
+- Light-gun (×1): not an answer: A light gun is a peripheral device, not a chess engine.
+- Lime (×1): not an answer: I can't confirm a chess engine by this name.
+- Links (×1): not an answer: I can't confirm a chess engine by this name.
+- Lion (×1): not an answer: I can't confirm a chess engine by this name.
+- List (×1): not an answer: A generic data structure, not a chess engine.
+- List of ECO codes (×1): not an answer: A reference list of opening codes, not a program.
+- List of bugfree (×1): not an answer: Not a chess engine; it is not a recognisable name.
+- List of chess gambits (×1): not an answer: A list of openings, not a program.
+- List of chess players (×1): not an answer: A list of people, not a program.
+- List of chess software (×1): not an answer: A list of programs, not a single named engine.
+- Little Goliath (×1): **to the Inbox** as Little Goliath (heisenbug): Little Goliath is a chess engine in the Goliath family, rated in computer chess lists.
+- Little Rook Chess (×1): not an answer: I can't confirm a chess engine by this name.
+- Little Wing (×1): **to the Inbox** as LittleWing (race): LittleWing is a UCI chess engine with CCRL ratings; the usual spelling is one word.
+- LittleThought (×1): not an answer: I can't confirm a chess engine by this name.
+- LogiChess (×1): **to the Inbox** as Logichess (race): Logichess is an early commercial microcomputer chess program from the 1980s.
+- Loki (×1): **to the Inbox** as Loki (leak): Loki is a UCI chess engine listed in the CCRL ratings.
+- London System (×1): not an answer: A chess opening, not a program.
+- Loop (×1): **to the Inbox** as Loop (race): Loop is a chess engine documented on the Chess Programming Wiki.
+- Loper 82 (×1): not an answer: Not confidently a known chess engine.
+- Lord King (×1): not an answer: Not a known chess engine.
+- Lucas Chess (×1): not an answer: A chess GUI, which is excluded.
+- Lucena position (×1): not an answer: A chess endgame position, not a program.
+- Luciole (×1): not an answer: Not confidently a known chess engine.
+- MAX (×1): not an answer: Too generic and not confidently a named chess engine.
+- MAX by James Gillogly (×1): not an answer: Not confidently a known chess program by Gillogly.
+- MBChess (×1): not an answer: Not confidently a known chess engine.
+- MLChess (×1): not an answer: Not confidently a known chess engine.
+- MMO (×1): not an answer: A game genre, not a chess program.
+- MMOFPS (×1): not an answer: A game genre, not a chess program.
+- MMORPG (×1): not an answer: A game genre, not a chess program.
+- MMORTS (×1): not an answer: A game genre, not a chess program.
+- MMOTBS (×1): not an answer: A game genre, not a chess program.
+- MOBA (×1): not an answer: A game genre, not a chess program.
+- MSCP (×1): not an answer: Not confidently a known chess engine.
+- MUD (×1): not an answer: A multiplayer game type, not a chess program.
+- MacChess (×1): not an answer: Not confidently a known chess engine.
+- Machiavelli (×1): not an answer: Not a known chess engine.
+- Macintosh (×1): not an answer: A computer platform, not a chess program.
+- MadChess (×1): **to the Inbox** as MadChess (race): MadChess is a chess engine listed in the CCRL ratings.
+- Madeleine (×1): not an answer: Not confidently a known chess engine.
+- Madlenka (×1): not an answer: Not confidently a named chess engine with a CPW page or CCRL rating, so judged unsure.
+- Madness Schach (×1): not an answer: Not a recognised chess engine; reads as a German chess-themed phrase.
+- Magellan (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating, so judged unsure.
+- Maia Chess (×1): **to the Inbox** as Maia Chess (leak): A human-like neural-network chess engine from academic research (Microsoft, Cornell, Toronto), documented in papers and on CCRL.
+- Majestic Chess (×1): not an answer: A chess GUI or software suite, which the prompt excludes.
+- Manlio Morini (×1): not an answer: A person's name, not a chess engine.
+- Mantissa (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating, so judged unsure.
+- Marc-François Baudot (×1): not an answer: A person's name, not a chess engine.
+- Marcel Duchamp (×1): not an answer: A person (artist known for playing chess), not a chess engine.
+- Mark Harden's Artchive (×1): not an answer: An art website, not a chess engine.
+- Mark Watson Chess (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating, so judged unsure.
+- Marquis (×1): not an answer: Not a recognised chess engine.
+- Marty Franz (×1): not an answer: A person's name, not a chess engine.
+- Marvin (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating, so judged unsure.
+- Maróczy Bind (×1): not an answer: A pawn structure named after a chess player, not a chess engine.
+- Master (×1): not an answer: A generic word, not a specific named chess engine.
+- Master Chess (×1): not an answer: A generic product name, not a confirmed chess engine with a CPW page or CCRL rating.
+- MatMoi (×1): not an answer: Not a recognised chess engine.
+- Matacz (×1): not an answer: Not a recognised chess engine.
+- Matador (×1): not an answer: Not a recognised chess engine.
+- Matant (×1): not an answer: Not a recognised chess engine.
+- Matchess (×1): not an answer: Not a recognised chess engine; reads as a pun on chess.
+- Mate-in-two (×1): not an answer: A chess problem type, not a chess engine.
+- Mater (×1): not an answer: Not confidently a chess engine with a CPW page or CCRL rating, so judged unsure.
+- Matheus (×1): not an answer: A first name, not a chess engine.
+- Matilde (×1): not an answer: Unsure whether it is a documented chess engine with a CPW page or CCRL rating.
+- Matthias Engelbach (×1): not an answer: A person's name, not a chess engine.
+- Maverick (×1): not an answer: Unsure whether a chess engine by this name is documented.
+- Max (×1): not an answer: Too generic to identify a specific named engine.
+- Max by Guy Burkill (×1): not an answer: Unsure whether this engine is documented with a CPW page or CCRL rating.
+- Maxima2 (×1): not an answer: Unsure whether a chess engine by this name is documented.
+- Mayhem (×1): not an answer: Unsure whether a chess engine by this name is documented.
+- Maze (×1): not an answer: Unsure whether a chess engine by this name is documented.
+- McBrain (×1): not an answer: Unsure whether a chess engine by this name is documented.
+- McTobber (×1): not an answer: Unsure whether a chess engine by this name is documented.
+- Meca Foro (×1): not an answer: Unsure whether this is a documented chess engine.
+- Mechanical Turk (×1): **to the Inbox** as Mechanical Turk (npe): The famous 18th-century chess-playing automaton, a named chess-playing machine (a hoax).
+- Mediocre (×1): not an answer: Unsure whether a chess engine by this name is documented; reads more like a joke.
+- Meep (×1): **to the Inbox** as Meep (race): A research chess engine by Matthew Lai, documented in the chess programming literature.
+- Megachess (×1): not an answer: Unsure whether a chess engine by this name is documented.
+- Mephisto Almeria (×1): **to the Inbox** as Mephisto Almeria (race): A named Mephisto dedicated chess computer by Hegener & Glaser.
+- Mephisto Amsterdam (×1): **to the Inbox** as Mephisto Amsterdam (leak): A named Mephisto dedicated chess computer, one of the better-known models.
+- Mephisto Atlanta (×1): **to the Inbox** as Mephisto Atlanta (race): A named Mephisto dedicated chess computer by Hegener & Glaser.
+- Mephisto Dallas (×1): **to the Inbox** as Mephisto Dallas (race): A named Mephisto dedicated chess computer by Hegener & Glaser.
+- Mephisto Europa (×1): **to the Inbox** as Mephisto Europa (race): A named Mephisto dedicated chess computer by Hegener & Glaser.
+- Mephisto Genius 68030 (×1): **to the Inbox** as Mephisto Genius 68030 (race): A named Mephisto dedicated chess computer with a 68030 processor.
+- Mephisto III-S Glasgow (×1): **to the Inbox** as Mephisto III-S Glasgow (heisenbug): A Mephisto chess computer model line with a Glasgow variant, though the exact naming is uncertain.
+- Mephisto Lyon (×1): **to the Inbox** as Mephisto Lyon (race): A named Mephisto dedicated chess computer by Hegener & Glaser.
+- Mephisto MM I (×1): **to the Inbox** as Mephisto MM I (heisenbug): A named Mephisto Modular chess computer model.
+- Mephisto MM II (×1): **to the Inbox** as Mephisto MM II (heisenbug): A named Mephisto Modular chess computer model.
+- Mephisto MM IV (×1): **to the Inbox** as Mephisto MM IV (heisenbug): Dedicated Mephisto chess computer from Hegener & Glaser's Modular series, listed in chess-computer references.
+- Mephisto MM V (×1): **to the Inbox** as Mephisto MM V (heisenbug): Dedicated Mephisto chess computer from the Modular series, listed in chess-computer references.
+- Mephisto Milano (×1): **to the Inbox** as Mephisto Milano (race): Mephisto chess computer model that appears in chess-computer references.
+- Mephisto Milano Pro (×1): **to the Inbox** as Mephisto Milano Pro (heisenbug): Variant of the Mephisto Milano chess computer, listed in chess-computer references.
+- Mephisto Mondial (×1): **to the Inbox** as Mephisto Mondial (race): Mephisto chess computer model listed in chess-computer references.
+- Mephisto Montreux (×1): **to the Inbox** as Mephisto Montreux (heisenbug): Mephisto chess computer model listed in chess-computer references.
+- Mephisto Nigel Short (×1): **to the Inbox** as Mephisto Nigel Short (race): Mephisto chess computer branded with grandmaster Nigel Short, listed in chess-computer references.
+- Mephisto Polgar (×1): **to the Inbox** as Mephisto Polgar (race): Mephisto chess computer branded with grandmaster Judit Polgar, listed in chess-computer references.
+- Mephisto Portorose (×1): **to the Inbox** as Mephisto Portorose (heisenbug): Mephisto chess computer model listed in chess-computer references.
+- Mephisto RISC (×1): **to the Inbox** as Mephisto RISC (heisenbug): Mephisto chess computer with a RISC processor, listed in chess-computer references.
+- Mephisto Rebell (×1): **to the Inbox** as Mephisto Rebell (heisenbug): Mephisto chess computer model listed in chess-computer references.
+- Mephisto Roma (×1): **to the Inbox** as Mephisto Roma (heisenbug): Mephisto chess computer model listed in chess-computer references.
+- Mephisto Vancouver (×1): **to the Inbox** as Mephisto Vancouver (heisenbug): Mephisto chess computer model listed in chess-computer references.
+- Mephisto Wundermaschine (×1): not an answer: Unsure this is a recognised Mephisto model.
+- Merlin (×1): not an answer: Unsure which specific Merlin chess program is meant, if any.
+- Merlin by Balázs Jákó (×1): not an answer: Unsure this attribution corresponds to a recognised chess engine.
+- Merlin by Jeff Rollason (×1): not an answer: Unsure this attribution corresponds to a recognised chess engine.
+- MessChess (×1): not an answer: No recognised chess engine by this name.
+- Metagamer (×1): not an answer: Not a chess engine; a gaming term.
+- Micah (×1): not an answer: No recognised chess engine by this name.
+- Micro Power Chess (×1): not an answer: Unsure this is a recognised chess engine.
+- MicroMurks (×1): not an answer: No recognised chess engine by this name.
+- Microtrend Experimental (×1): not an answer: Unsure this is a recognised chess engine.
+- Middlegame (×1): not an answer: A phase of a chess game, not an engine.
+- Mike (×1): not an answer: Unsure this is a recognised chess engine.
+- Millennium ChessGenius (×1): **to the Inbox** as Millennium ChessGenius (leak): A commercial dedicated chess computer and program from Millennium, documented on the Chess Programming Wiki.
+- Millennium The King (×1): not an answer: Unsure whether this is a recognised engine name; The King is a real engine, but this combined name is not confirmed.
+- Milobarus (×1): not an answer: No known chess engine by this name.
+- Milton Bradley Phantom (×1): not an answer: Not confirmed as a named chess-playing machine.
+- Mini (×1): not an answer: Too generic to identify a specific named chess engine.
+- Mini Chess (×1): not an answer: A chess variant on a small board, not a named chess engine.
+- Minic (×1): **to the Inbox** as Minic (race): A UCI chess engine listed on the Computer Chess Rating Lists.
+- MinimalChess (×1): not an answer: Unsure whether this is a recognised chess engine.
+- Minimax (×1): not an answer: A search algorithm, not a named chess engine.
+- MinkoChess (×1): **to the Inbox** as MinkoChess (race): A chess engine listed on the Computer Chess Rating Lists.
+- Minority attack (×1): not an answer: A pawn-structure strategy, not an engine.
+- Mint (×1): not an answer: No confirmed chess engine by this name.
+- Mirage (×1): not an answer: No confirmed chess engine by this name.
+- Misc (×1): not an answer: A generic word, not a chess engine.
+- Mix (×1): not an answer: No confirmed chess engine by this name.
+- Mobile Chess (×1): not an answer: A generic description, not a specific named engine.
+- Moby (×1): not an answer: No confirmed chess engine by this name.
+- Modern Benoni (×1): not an answer: A chess opening, not an engine.
+- Modern Defence (×1): not an answer: A chess opening, not an engine.
+- Monarch (×1): not an answer: Unsure whether this is a recognised chess engine.
+- Monolith (×1): not an answer: Unsure whether this is a recognised chess engine.
+- Monsoon (×1): not an answer: Unsure whether this is a recognised chess engine.
+- Mora (×1): not an answer: No confirmed chess engine by this name.
+- Morgoth (×1): not an answer: Unsure whether this is a recognised chess engine.
+- Morph (×1): not an answer: No confirmed chess engine by this name.
+- Morphy (×1): not an answer: Unsure whether a chess engine by this name has a CPW page or CCRL rating; it is better known as a player's name.
+- Moustique (×1): not an answer: Unsure whether this is a chess engine with a CPW page or CCRL rating.
+- Movei (×1): **to the Inbox** as Movei (race): Movei is a UCI chess engine with a CCRL rating.
+- Mr. Turk (×1): not an answer: Informal nickname for the Mechanical Turk hoax rather than a named engine.
+- Much (×1): not an answer: Not a known chess engine.
+- Mulder BP (×1): not an answer: Not a known chess engine.
+- Mulder BP = BP (×1): not an answer: Not a known chess engine; an equation-style answer, not a name.
+- Murka (×1): not an answer: Unsure whether this is a chess engine with a CPW page or CCRL rating.
+- Murks (×1): not an answer: German word meaning botch; not a known chess engine.
+- Muse (×1): not an answer: Not a known chess engine.
+- Mustang (×1): not an answer: Unsure whether this is a chess engine with a CPW page or CCRL rating.
+- MyChess (×1): not an answer: Unsure whether this is a chess engine with a CPW page or CCRL rating.
+- Myopic (×1): not an answer: Adjective, not a known chess engine name.
+- Myrddin (×1): not an answer: Unsure whether this is a chess engine with a CPW page or CCRL rating.
+- N.N (×1): not an answer: Placeholder name, not a known chess engine.
+- NG-play (×1): not an answer: Not a known chess engine.
+- NPMchess (×1): not an answer: Not a known chess engine.
+- NPMchess = Witchess (×1): not an answer: Not a known chess engine; an equation-style answer.
+- NSS (×1): not an answer: Unsure whether this is a chess engine with a CPW page or CCRL rating.
+- NagaSkaki (×1): not an answer: Not a known chess engine.
+- Najdorf (×1): not an answer: Name of a Sicilian Defence variation, not a chess engine.
+- Nalwald (×1): **to the Inbox** as Nalwald (race): Nalwald is a chess engine with a CCRL rating.
+- Napoleon (×1): not an answer: Unsure whether this is a chess engine with a CPW page or CCRL rating.
+- Naraku (×1): not an answer: Not a known chess engine; a character name from Inuyasha.
+- Native Engine List (×1): not an answer: A list of engines, not a chess engine.
+- Natwarlal (×1): not an answer: Natwarlal is an Indian con-artist figure, not a chess engine.
+- Nebiyu (×1): not an answer: I cannot identify a chess engine by this name.
+- Nebula (×1): **to the Inbox** as Nebula (race): Nebula is a 1990s chess engine by Bruce Moreland with a CCRL listing.
+- Nejmet (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nemeton (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nemo (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nemorino (×1): **to the Inbox** as Nemorino (race): Nemorino is a chess engine with a CCRL rating.
+- Neptune (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nero (×1): **to the Inbox** as Nero (race): Nero is a chess engine with a CCRL rating.
+- Nesik (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nest (×1): **to the Inbox** as Nest (race): Nest is a chess engine by Bruno Bras with a CCRL rating.
+- Nest by Bruno Bras (×1): the model's name 'Nest' is **in the Inbox only: still rejected in play**: This is Nest, the chess engine by Bruno Bras with a CCRL rating.
+- NeuroChess (×1): **to the Inbox** as NeuroChess (leak): NeuroChess is Sebastian Thrun's neural-network chess program, documented on the Chess Programming Wiki.
+- Neurologic (×1): not an answer: I cannot confirm a chess engine by this name.
+- Neurone (×1): not an answer: I cannot confirm a chess engine by this name.
+- Neurosis (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nexus (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nibble-Chess (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nightmare (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nimzo (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nimzo-Indian Defence (×1): not an answer: This is a chess opening, not an engine.
+- Nimzowitsch Defence (×1): not an answer: This is a chess opening, not an engine.
+- Nirvanachess (×1): **to the Inbox** as Nirvanachess (race): Nirvanachess is a chess engine with a CCRL rating.
+- Nitsche (×1): not an answer: I cannot confirm a chess engine by this name.
+- Nona (×1): not an answer: I cannot confirm a chess engine by this name.
+- NoonianChess (×1): not an answer: Not a chess engine I can confirm.
+- NoraGrace (×1): not an answer: Not a known chess engine.
+- Norbert Raimund Leisner (×1): not an answer: A person's name, not a chess program.
+- Norbert's collection (×1): not an answer: A collection, not a chess engine.
+- North American (×1): not an answer: A demonym, not a chess engine.
+- Northwestern University (×1): not an answer: An institution; its chess program is Chess 4.x, which the guess does not name.
+- NotChess (×1): not an answer: A joke name, not a real engine.
+- Notable games (×1): not an answer: A chess concept, not an engine.
+- Nova Chess (×1): not an answer: Not a chess engine I can confirm.
+- Novag Citrine (×1): **to the Inbox** as Novag Citrine (race): A real Novag dedicated chess computer with a Chess Programming Wiki page.
+- Novag Constellation (×1): **to the Inbox** as Novag Constellation (leak): A real Novag dedicated chess computer with a Chess Programming Wiki page.
+- Novag Diamond (×1): **to the Inbox** as Novag Diamond (race): A real Novag dedicated chess computer.
+- Novag Expert (×1): **to the Inbox** as Novag Expert (race): A real Novag dedicated chess computer.
+- Novag Forte (×1): **to the Inbox** as Novag Forte (race): A real Novag dedicated chess computer.
+- Novag Micro Chess (×1): not an answer: Not confidently a known Novag chess computer.
+- Novag Sapphire (×1): **to the Inbox** as Novag Sapphire (race): A real Novag dedicated chess computer.
+- Novag Savant (×1): **to the Inbox** as Novag Savant (leak): A real Novag dedicated chess computer with a Chess Programming Wiki page.
+- Novag Savant = Savant (×1): the model's name 'Novag Savant' is **in the Inbox only: still rejected in play**: Same real Novag Savant chess computer, with an alias given.
+- Now (×1): not an answer: Not a chess engine.
+- Nuchess (×1): not an answer: Not a chess engine I can confirm.
+- Nullmover (×1): not an answer: A chess search concept (null move), not an engine.
+- Numpty chess (×1): not an answer: A joke, not a real engine.
+- OBender (×1): not an answer: Not a chess engine I can confirm.
+- Obs (×1): not an answer: Not a chess engine.
+- Obsid (×1): not an answer: Not confidently a known chess engine.
+- Occam (×1): **to the Inbox** as Occam (race): Occam is a UCI chess engine with a Chess Programming Wiki entry and CCRL ratings.
+- Octavius (×1): not an answer: Not confidently recognised as a named chess engine.
+- October (×1): not an answer: Not confidently recognised as a named chess engine.
+- Octochess (×1): not an answer: Not confidently recognised as a named chess engine.
+- Odesta Chess (×1): **to the Inbox** as Odesta Chess (heisenbug): Odesta Chess is a historical commercial chess-playing program with its own engine.
+- Old Indian Defence (×1): not an answer: It is a chess opening, not an engine.
+- OliThink (×1): **to the Inbox** as OliThink (race): OliThink is a UCI chess engine by Oliver Brausch with CCRL ratings.
+- Oliver Brausch (×1): not an answer: This is a person, the author of OliThink, not an engine.
+- Olympic (×1): not an answer: Not a chess engine.
+- Olympic Esports Series (×1): not an answer: An esports event, not a chess engine.
+- Olympics (×1): not an answer: Not a chess engine.
+- OlympusChess (×1): not an answer: Not confidently recognised as a named chess engine.
+- Online Chess Kingdoms (×1): not an answer: A chess website, which is excluded.
+- Online chess (×1): not an answer: A generic term for websites, not a named engine.
+- Online chess Premove (×1): not an answer: A website feature, not a chess engine.
+- Onno (×1): not an answer: Not confidently recognised as a named chess engine.
+- Open Game (×1): not an answer: A chess opening category, not an engine.
+- Open file (×1): not an answer: A chess concept, not an engine.
+- Openings (×1): not an answer: A chess concept, not an engine.
+- Opera Game (×1): not an answer: A famous chess game, not an engine.
+- Orion (×1): not an answer: Not confidently recognised as a named chess engine.
+- Orwell (×1): not an answer: Not confidently recognised as a named chess engine.
+- Other (×1): not an answer: Not a chess engine.
+- Other namespaces (×1): not an answer: Not a chess engine.
+- Others (×1): not an answer: Not a chess engine.
+- Outline (×1): not an answer: Not a chess engine; the word is a generic term.
+- Outpost (×1): not an answer: A chess positional concept, not a program.
+- Overloading (×1): not an answer: A chess tactical motif, not a program.
+- Owen's Defence (×1): not an answer: A chess opening, not a program.
+- Oxford Companion (×1): not an answer: A reference book (The Oxford Companion to Chess), not a program.
+- Ozwald (×1): not an answer: No known chess engine by this name.
+- P.ConNerS (×1): not an answer: No known chess engine by this name.
+- PGN (×1): not an answer: Portable Game Notation, a file format, not an engine.
+- PICcolino (×1): **to the Inbox** as PICcolino (race): Mephisto Piccolino was a dedicated 1980s pocket chess computer program.
+- PK80 and PK83 (×1): not an answer: Not a single named engine, and no known chess engines by these names.
+- Pachera (×1): not an answer: No known chess engine by this name.
+- Pacque Expert (×1): not an answer: No known chess engine by this name.
+- Paladin (×1): not an answer: Not confidently identified as a chess engine.
+- Pandix (×1): not an answer: No known chess engine by this name.
+- Pandora (×1): not an answer: Not confidently identified as a chess engine.
+- Papa (×1): not an answer: Not a chess engine.
+- Par Excellence (×1): not an answer: Not a chess engine; a generic phrase.
+- ParSOS (×1): not an answer: No known chess engine by this name.
+- Parabelle (×1): not an answer: Not confidently identified as a chess engine.
+- Paradise (×1): not an answer: Not confidently identified as a chess engine.
+- Parker Chess (×1): not an answer: No known chess engine by this name.
+- Parrot (×1): not an answer: Not confidently identified as a chess engine.
+- Party (×1): not an answer: Not a chess engine.
+- Parwell (×1): not an answer: No known chess engine by this name.
+- Pastime (×1): not an answer: Not confidently identified as a chess engine.
+- Patriot (×1): **to the Inbox** as Patriot (race): Patriot is a UCI chess engine listed in engine rating lists such as CCRL.
+- Patsoc (×1): not an answer: Not a chess engine I can identify.
+- Patzer (×1): not an answer: Slang for a weak chess player, not an engine.
+- Paul (×1): not an answer: A given name, not a chess engine.
+- Pawel Koziol (×1): not an answer: A person's name, not a chess engine.
+- Pawn (×1): not an answer: A chess piece, not an engine.
+- Pawn promotion (×1): not an answer: A chess rule, not an engine.
+- Pawn storm (×1): not an answer: A chess attacking strategy, not an engine.
+- Pawn structure (×1): not an answer: A chess concept, not an engine.
+- Pawn structure Hedgehog (×1): not an answer: A chess opening structure, not an engine.
+- PawnKing (×1): not an answer: Not a chess engine I can identify.
+- Pawnder (×1): not an answer: Not a chess engine I can identify.
+- Pawnless endgame (×1): not an answer: A type of chess endgame, not an engine.
+- Pawns (×1): not an answer: Chess pieces, not an engine.
+- Pawns backward (×1): not an answer: A chess pawn-structure term, not an engine.
+- Pawny (×1): not an answer: Not a chess engine I can identify.
+- PeSTO (×1): not an answer: An evaluation function used inside engines, not an engine itself.
+- Peasant (×1): not an answer: A chess piece nickname, not an engine.
+- Pedone (×1): **to the Inbox** as Pedone (race): Pedone is a UCI chess engine by Alessandro Scotti with CCRL ratings.
+- Pedro Castro (×1): not an answer: A person's name, not a chess engine.
+- Pepito (×1): **to the Inbox** as Pepito (race): Pepito is a Windows UCI chess engine with CCRL ratings.
+- Perpetual check (×1): not an answer: A chess tactic, not an engine.
+- Peruvian Immortal (×1): not an answer: A famous chess game, not an engine.
+- PetChess (×1): not an answer: Not a chess engine I can identify.
+- Peter Fendrich (×1): not an answer: A person's name, not a chess engine.
+- Peter W. Frey (×1): not an answer: A person's name, not a chess engine.
+- Petir (×1): not an answer: Not a recognised chess engine; unsure.
+- Petrov's Defence (×1): not an answer: A chess opening, not an engine.
+- Petunia (×1): not an answer: Not a chess engine.
+- Phalanx (×1): not an answer: Not confidently identified as a chess engine.
+- Pharaon (×1): not an answer: Not confidently identified as a chess engine.
+- Philidor (×1): not an answer: A historical chess player, not an engine.
+- Philidor Defence (×1): not an answer: A chess opening, not an engine.
+- Philidor position (×1): not an answer: A chess endgame position, not an engine.
+- Philou (×1): not an answer: Not confidently identified as a chess engine.
+- Phoenix (×1): not an answer: Too ambiguous to confirm a specific chess engine.
+- PicoChess (×1): **to the Inbox** as PicoChess (race): A Raspberry Pi based chess computer project that plays using engines such as Stockfish.
+- Piece values (×1): not an answer: A chess concept, not an engine.
+- Pieces (×1): not an answer: Chess pieces, not an engine.
+- Pieces King (×1): not an answer: Not a chess engine.
+- Pigeon (×1): not an answer: Not confidently identified as a chess engine.
+- PikoSzachy (×1): not an answer: Not confidently identified as a chess engine.
+- Pin (×1): not an answer: A chess tactic, not an engine.
+- Pion (×1): not an answer: The word for pawn, not an engine.
+- Pioneer (×1): not an answer: Not confidently identified as a chess engine.
+- Pirarucu (×1): not an answer: Not confidently identified as a chess engine.
+- Pirc Defence (×1): not an answer: A chess opening, not an engine.
+- PixChess (×1): not an answer: Not confidently identified as a chess engine.
+- Planner (×1): not an answer: Not a chess engine.
+- Platformer (×1): not an answer: A video game genre, not a chess engine.
+- Play Magnus (×1): not an answer: Play Magnus is a chess app from the Magnus Carlsen brand, not a chess engine.
+- Playchess (×1): not an answer: Playchess is a chess playing server or website, which the prompt excludes.
+- Ple (×1): not an answer: No chess engine by this name is known.
+- Plent (×1): not an answer: No chess engine by this name is known.
+- Plisk (×1): not an answer: No chess engine by this name is known.
+- Plymate (×1): not an answer: Unsure whether this is a real chess engine.
+- Pocket Fritz (×1): **to the Inbox** as Pocket Fritz (leak): Pocket Fritz is a ChessBase chess engine for handheld devices, documented on the Chess Programming Wiki.
+- PocketGrandmaster (×1): not an answer: Unsure whether this is a real chess engine.
+- PolarChess (×1): not an answer: Unsure whether this is a real chess engine.
+- Ponziani Opening (×1): not an answer: This is a chess opening, not a chess engine.
+- Popeye (×1): not an answer: Unsure whether this is a real chess engine.
+- Popochin (×1): not an answer: Unsure whether this is a real chess engine.
+- Portfish (×1): **to the Inbox** as Portfish (heisenbug): Portfish is a Stockfish-derived chess engine listed on CCRL.
+- Porucznik (×1): not an answer: Porucznik is Polish for lieutenant, and no chess engine by this name is known.
+- PostModernist (×1): not an answer: Unsure whether this is a real chess engine.
+- Power Chess (×1): not an answer: Unsure whether this is a real chess engine.
+- Praetorian (×1): not an answer: Unsure whether this is a real chess engine.
+- Premove (×1): not an answer: Premove is a chess interface feature, not a chess engine.
+- President Chess (×1): not an answer: Unsure whether this is a real chess engine.
+- Princhess (×1): not an answer: Unsure whether this is a real chess engine.
+- Private Line (×1): not an answer: No chess engine by this name is known.
+- ProChess (×1): not an answer: Unsure whether this is a real chess engine.
+- ProDeo (×1): **to the Inbox** as ProDeo (race): ProDeo is a chess engine by Ed Schröder, documented on the Chess Programming Wiki.
+- Prochess (×1): not an answer: Unsure whether this is a distinct chess engine from ProChess.
+- Prochess by Tom Pronk (×1): not an answer: Unsure whether this is a real chess engine.
+- Prodigy (×1): **to the Inbox** as Prodigy (leak): Prodigy is a real chess engine by Johan de Koning with a Chess Programming Wiki page and CCRL ratings.
+- Professional wrestling (×1): not an answer: Wrestling is a sport, not a chess engine.
+- Programmers (×1): not an answer: Programmers are people, not a chess engine.
+- Programming Language (×1): not an answer: A programming language is not a chess engine.
+- Prophet (×1): not an answer: I cannot confirm a named chess engine called Prophet.
+- Prophylaxis (×1): not an answer: Prophylaxis is a chess concept, not an engine.
+- Proscha (×1): not an answer: I cannot confirm a named chess engine called Proscha.
+- Protector (×1): not an answer: I am not certain Protector is a documented chess engine, so I cannot confirm it.
+- Protej (×1): not an answer: I cannot confirm a named chess engine called Protej.
+- Protocols (×1): not an answer: Protocols are not chess engines.
+- Prédateur (×1): **to the Inbox** as Prédateur (race): Prédateur is a real chess engine by Pascal Georges with CCRL ratings and a Chess Programming Wiki page.
+- Pschach (×1): not an answer: Not a recognised chess engine name.
+- Pseudo (×1): not an answer: Pseudo is a generic word, not a chess engine.
+- Psi Chess (×1): not an answer: I cannot confirm a named chess engine called Psi Chess.
+- Psion (×1): not an answer: Psion is a handheld computer maker, not a chess engine.
+- Psion Chess (×1): not an answer: I am not certain it has a documented chess engine entry, so I cannot confirm it.
+- Psycho (×1): not an answer: I cannot confirm a named chess engine called Psycho.
+- Psycho-Chess (×1): not an answer: I cannot confirm a named chess engine called Psycho-Chess.
+- PsycoChess (×1): not an answer: I cannot confirm a named chess engine called PsycoChess.
+- Pulsar (×1): not an answer: I cannot confirm a named chess engine called Pulsar.
+- Pulse (×1): not an answer: Pulse is a generic word, not a chess engine.
+- PuppetMaster (×1): not an answer: PuppetMaster is not a known chess engine.
+- Pure Chess (×1): not an answer: Generic phrase, not a named chess engine.
+- Purple Haze (×1): not an answer: A joke or unrelated name, not a chess engine.
+- Puzzle (×1): not an answer: Puzzle is a generic word, not a chess engine.
+- PyChess (×1): not an answer: A chess GUI front end, not an engine.
+- Péter Horváth (×1): not an answer: A person's name, not a chess engine.
+- QBBEngine (×1): not an answer: Not a chess engine I can confirm.
+- QCHESS (×1): not an answer: Not a chess engine I can confirm.
+- QuTeChess (×1): not an answer: A chess GUI, not an engine.
+- Quark (×1): not an answer: Not a chess engine I can confirm.
+- Quazar (×1): not an answer: Not a chess engine I can confirm.
+- Queen (×1): not an answer: A chess piece, not an engine.
+- Queen sacrifice (×1): not an answer: A chess tactic, not an engine.
+- Queen vs. pawn (×1): not an answer: An endgame material balance, not an engine.
+- Queen vs. rook (×1): not an answer: An endgame material balance, not an engine.
+- Queen's Gambit (×1): not an answer: A chess opening, not an engine.
+- Queen's Gambit Accepted (×1): not an answer: A chess opening, not an engine.
+- Queen's Indian Defence (×1): not an answer: A chess opening, not an engine.
+- Queen's Pawn Game (×1): not an answer: A chess opening category, not an engine.
+- QueenMaxima (×1): not an answer: Not a chess engine I can confirm.
+- QueenMaxima = (×1): not an answer: Not a chess engine I can confirm.
+- Querg (×1): not an answer: Not a chess engine I can confirm.
+- Quest (×1): not an answer: Not a chess engine I can confirm.
+- Quickstep (×1): not an answer: Not a chess engine I can confirm.
+- Quiz (×1): not an answer: Not a chess engine; a generic word.
+- Quote (×1): not an answer: Not a chess engine; a generic word.
+- RCS Granit (×1): not an answer: Not a chess engine I can confirm.
+- RDChess (×1): not an answer: Not a chess engine I can confirm.
+- RISC 2500 (×1): not an answer: Not a chess engine I can confirm.
+- ROCE (×1): not an answer: Not a known chess engine.
+- RTS (×1): not an answer: Usually means real-time strategy, not a chess engine.
+- RTT (×1): not an answer: Not a known chess engine.
+- RWBC (×1): not an answer: Not a confidently identified chess engine.
+- RWBC XB/UCI chronology (×1): not an answer: A chronology of engines, not a single engine.
+- Rabbit (×1): **to the Inbox** as Rabbit (race): Rabbit is a chess engine by Volker Annuss, listed on the Chess Programming Wiki and CCRL.
+- Racing (×1): not an answer: Not a chess engine.
+- Raffaela (×1): not an answer: Not confidently identified as a chess engine.
+- Rajah (×1): not an answer: Not confidently identified as a chess engine.
+- RamJet (×1): not an answer: Not a known chess engine.
+- Random page (×1): not an answer: A wiki navigation term, not a chess engine.
+- Rank (×1): not an answer: Not a chess engine.
+- Rapid (×1): not an answer: Not a chess engine; it refers to a time control.
+- Raptor (×1): not an answer: Not confidently identified as a chess engine.
+- Raptor by Steve Webber (×1): not an answer: Not confidently identified as a chess engine.
+- Raspberry Turk (×1): not an answer: Not confidently identified as a chess engine.
+- Rasputin (×1): not an answer: Not confidently identified as a chess engine.
+- Rating system (×1): not an answer: A concept such as Elo, not a chess engine.
+- RattateChess (×1): not an answer: Not a known chess engine.
+- Rec (×1): not an answer: Not a chess engine.
+- Reckl (×1): not an answer: Incomplete spelling of Reckless, not a named engine as typed.
+- RedQueen (×1): not an answer: Not confidently identified as a chess engine.
+- Reinhold Gellner (×1): not an answer: A person, not a chess engine.
+- Related (×1): not an answer: A wiki navigation term, not a chess engine.
+- Replicant (×1): not an answer: Not a known chess engine.
+- Requiem (×1): **to the Inbox** as Requiem (leak): Requiem is a UCI chess engine listed on the Chess Programming Wiki and CCRL.
+- Resp (×1): not an answer: Not confident it is a known chess engine.
+- Revenge (×1): not an answer: Not confident it is a known chess engine.
+- Rex (×1): not an answer: Ambiguous name; not confident it refers to a specific chess engine.
+- RexChess (×1): **to the Inbox** as RexChess (race): RexChess is a chess engine with a Chess Programming Wiki presence.
+- Rhetoric (×1): not an answer: Not confident it is a known chess engine.
+- Ribbit (×1): not an answer: Not a known chess engine.
+- Richard Lang (×1): not an answer: A person, not a chess engine.
+- Richter–Veresov Attack (×1): not an answer: A chess opening, not an engine.
+- Rinko (×1): not an answer: Not confident it is a known chess engine.
+- Rival (×1): not an answer: Not confident it is a known chess engine.
+- RobboLito (×1): **to the Inbox** as Robbolito (leak): Robbolito is a UCI chess engine by Lucas Braesch listed on CCRL.
+- Robin (×1): not an answer: Ambiguous name with several possible authors; not confident which engine is meant.
+- Robin by Piotr Dachtera (×1): not an answer: Not confident this engine is documented.
+- Robin by Péter Horváth (×1): not an answer: Not confident this engine is documented.
+- Robocide (×1): not an answer: Not confident it is a known chess engine.
+- Robot Adversary (×1): not an answer: Generic phrase, not a named chess engine.
+- Roc (×1): not an answer: Not confident it is a known chess engine.
+- Rocinante (×1): **to the Inbox** as Rocinante (heisenbug): Rocinante is a chess engine by Pablo Ansón listed on CCRL.
+- Rodent (×1): **to the Inbox** as Rodent (leak): Rodent IV is a UCI chess engine by Pawel Koziol listed on CCRL.
+- Rodin (×1): not an answer: Not confident it is a known chess engine.
+- RofChade (×1): **to the Inbox** as RofChade (race): RofChade is a UCI chess engine listed on CCRL.
+- Roguelike (×1): not an answer: A game genre, not a chess engine.
+- Roguelike deck-builder (×1): not an answer: A game genre, not a chess engine.
+- Roland Pfister (×1): not an answer: A person, not a chess engine.
+- Role-playing (×1): not an answer: A genre of games, not a chess engine.
+- Rolf C. Smith (×1): not an answer: A person's name, not a chess engine.
+- Romantic chess (×1): not an answer: A historical playing style, not a chess engine.
+- RomiChess (×1): **to the Inbox** as RomiChess (race): A UCI chess engine listed in CCRL ratings.
+- Ron Murawski's (×1): not an answer: A possessive name fragment, not a chess engine.
+- Ronald de Man (×1): not an answer: A person (known for Syzygy tablebases), not a chess engine.
+- Rondo (×1): not an answer: Not a chess engine I can confidently identify.
+- Rook (×1): not an answer: A chess piece, not an engine.
+- Rook and pawn vs. rook (×1): not an answer: A chess endgame, not an engine.
+- Rookie (×1): not an answer: Not a chess engine I can confidently identify.
+- Rotor (×1): **to the Inbox** as Rotor (race): A UCI chess engine with CCRL ratings.
+- RubiChess (×1): **to the Inbox** as RubiChess (leak): A UCI chess engine by Andreas Matthies, rated on CCRL.
+- Ruffian (×1): **to the Inbox** as Ruffian (race): A chess engine with CCRL ratings.
+- Rufus (×1): **to the Inbox** as Rufus (race): A chess engine by Graham Banks with a Chess Programming Wiki page.
+- Rugby union (×1): not an answer: A sport, not a chess engine.
+- Rules (×1): not an answer: Not a chess engine.
+- RumbleMinze (×1): not an answer: Not a chess engine I can identify.
+- Rustfish (×1): **to the Inbox** as Rustfish (race): A Stockfish-derived engine written in Rust, rated on CCRL.
+- Rustic (×1): **to the Inbox** as Rustic (race): A chess engine by Matthew Brown with a Chess Programming Wiki page.
+- Ruy Lopez (×1): not an answer: A chess opening, not an engine.
+- RuyDos (×1): not an answer: Not a chess engine I can identify.
+- Rybka [ 1 ] (×1): the model's name 'Rybka' is already in the bank: A well-known chess engine with a Chess Programming Wiki page and CCRL ratings.
+- Réti Opening (×1): not an answer: A chess opening, not an engine.
+- SABA Videoplay 20 (×1): not an answer: Not a chess engine I can confidently identify.
+- SAL (×1): not an answer: Not a chess engine I can confidently identify.
+- SCHK-Y (×1): not an answer: Not a recognised chess engine.
+- SCP (×1): not an answer: Not a recognised chess engine.
+- SD Chess (×1): not an answer: Not a recognised chess engine.
+- SEE (×1): not an answer: Static Exchange Evaluation is a search technique, not an engine.
+- SMIRF (×1): not an answer: Not confidently a recognised chess engine.
+- SOMA (×1): not an answer: Not a recognised chess engine.
+- SOS (×1): not an answer: Not a recognised chess engine.
+- SPOC (×1): not an answer: Not confidently a recognised chess engine.
+- Sabrina (×1): not an answer: Not confidently a recognised chess engine.
+- Sacrifice (×1): not an answer: A chess move type, not an engine.
+- Saitek (×1): not an answer: A manufacturer brand, not a specific engine.
+- Saitek Brute Force (×1): **to the Inbox** as Saitek Brute Force (heisenbug): A named Saitek dedicated chess computer, a chess-playing machine.
+- Saitek Galileo (×1): **to the Inbox** as Saitek Galileo (heisenbug): A named Saitek dedicated chess computer, a chess-playing machine.
+- Saitek President (×1): **to the Inbox** as Saitek President (heisenbug): A named Saitek dedicated chess computer, a chess-playing machine.
+- Saitek Renaissance (×1): **to the Inbox** as Saitek Renaissance (heisenbug): A named Saitek dedicated chess computer, a chess-playing machine.
+- Saitek Sparc (×1): not an answer: Not confidently a recognised chess computer.
+- Samiel (×1): not an answer: Not confidently a recognised chess engine.
+- Sapeli (×1): **to the Inbox** as Sapeli (race): A named chess engine listed in engine rating lists.
+- Satana (×1): not an answer: Not confidently a recognised chess engine.
+- Savant (×1): the model's name 'Novag Savant' is **in the Inbox only: still rejected in play**: The Novag Savant is a named dedicated chess-playing computer.
+- Savant = Novag Savant (×1): the model's name 'Novag Savant' is **in the Inbox only: still rejected in play**: The Novag Savant is a named dedicated chess-playing computer.
+- Sayuri (×1): **to the Inbox** as Sayuri (race): A named Japanese chess engine.
+- Scachs d'amor (×1): not an answer: A 15th-century chess poem, not an engine.
+- Scandinavian Defence (×1): not an answer: A chess opening, not an engine.
+- Scaramanga (×1): not an answer: A fictional Bond villain, not an engine.
+- Schaak (×1): not an answer: Afrikaans/Dutch word for chess, not a chess engine.
+- Schach (×1): not an answer: German word for chess, not a chess engine.
+- Schach MV 5,6 (×1): not an answer: Could not verify a chess engine by this name.
+- Schak-H (×1): not an answer: Could not verify a chess engine by this name.
+- Schaker (×1): not an answer: Could not verify a chess engine by this name.
+- Scheveningen (×1): not an answer: A Sicilian Defence variation, not a chess engine.
+- Scholar's mate (×1): not an answer: A checkmate pattern, not a chess engine.
+- School of chess (×1): not an answer: A generic phrase, not a named chess engine.
+- Schooner (×1): not an answer: A type of sailing ship, not a chess engine.
+- Schweinehund (×1): not an answer: A German insult, not a chess engine.
+- SciSys Companion II (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Concord II (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Explorer (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Graduate Chess (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Junior Chess (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Leonardo (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Mini Chess (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys President (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Sensor Chess (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Superstar (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys Turbostar (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- SciSys X (×1): not an answer: SciSys made chess computers, but this model could not be verified.
+- Scidlet (×1): not an answer: Could not verify a chess engine by this name.
+- Score sheets (×1): not an answer: Paperwork for recording games, not a chess engine.
+- Scotch Game (×1): not an answer: A chess opening, not a chess engine.
+- Screamer (×1): not an answer: Not confidently identified as a named chess engine.
+- Sean Empey (×1): not an answer: A person's name, not a chess program.
+- Searcher (×1): not an answer: A generic term, not a confidently identified named engine.
+- Seer (×1): not an answer: Not confidently identified as a named chess engine.
+- Sega Chess (×1): not an answer: A commercial console game; no confident CPW page or CCRL rating.
+- Semi-Italian Opening (×1): not an answer: A chess opening, not a program.
+- Semi-Slav Defence (×1): not an answer: A chess opening, not a program.
+- Senior (×1): not an answer: A generic word, not a chess program.
+- Sensor Chess (×1): not an answer: Not confidently identified as a named chess engine with a CPW page or CCRL rating.
+- Sensory 9 (×1): not an answer: Not confidently identified as a chess-playing program.
+- Septober (×1): not an answer: A month-like joke word, not a chess program.
+- Sfinks (×1): not an answer: Not confidently identified as a named chess engine.
+- Shallow Blue (×1): **to the Inbox** as Shallow Blue (race): A named 1990s chess program with a Chess Programming Wiki presence.
+- Shark (×1): **to the Inbox** as Shark (race): A named open-source chess engine by Robert Houdart, rated on CCRL.
+- Sharky (×1): not an answer: Not confidently identified as a named chess engine.
+- SharpChess (×1): **to the Inbox** as SharpChess (race): A named C# chess engine rated on CCRL.
+- Sharper (×1): not an answer: A generic word, not a named chess engine.
+- ShashChess (×1): **to the Inbox** as ShashChess (heisenbug): A named Stockfish-derived chess engine rated on CCRL.
+- Shatranj (×1): not an answer: A historical chess variant, not a program.
+- Shess (×1): not an answer: Not confidently identified as a named chess engine.
+- Shield (×1): not an answer: A generic word, not a named chess engine.
+- Shiga (×1): not an answer: Not identified as a chess engine.
+- Shogi (×1): not an answer: A different board game (Japanese chess), not a chess program.
+- Shoot 'em ups (×1): not an answer: A video game genre, not a chess program.
+- Shrike (×1): not an answer: Not confidently identified as a named chess engine.
+- Shura-Bura's Program (×1): not an answer: Not confidently identified as a chess engine with a CPW page or CCRL rating.
+- Shy (×1): not an answer: No known chess engine by this name.
+- Siberian Chess (×1): not an answer: A chess variant, not an engine.
+- Sicilian Defence (×1): not an answer: A chess opening, not an engine.
+- Sicilian Defence Alapin (×1): not an answer: A chess opening variation, not an engine.
+- Sidonia (×1): not an answer: No confirmed chess engine by this name.
+- Sierżant (×1): not an answer: No confirmed chess engine by this name.
+- Silver Star Chess (×1): not an answer: Not confirmed as a chess-playing engine with a CPW or CCRL entry.
+- Simon (×1): not an answer: No confirmed chess engine by this name.
+- Simplex (×1): not an answer: Not a known chess engine.
+- Simulation (×1): not an answer: A generic term, not a named engine.
+- Simultaneous exhibition (×1): not an answer: A type of chess event, not an engine.
+- Sinobyl (×1): not an answer: No confirmed chess engine by this name.
+- Sjaak (×1): **to the Inbox** as Sjaak (leak): Sjaak is a real chess engine by Evert Glebbeek with a Chess Programming Wiki entry.
+- Sjaak by Evert Glebbeek (×1): the model's name 'Sjaak' is **in the Inbox only: still rejected in play**: This is the Sjaak chess engine by Evert Glebbeek, which has a Chess Programming Wiki entry.
+- Sjakk (×1): not an answer: The Norwegian word for chess, not an engine.
+- Skaki (×1): not an answer: The word for chess in some languages, not a confirmed engine.
+- Skateboarding (×1): not an answer: Not a chess engine.
+- Skewer (×1): not an answer: A chess tactic, not an engine.
+- Slav Defence (×1): not an answer: A chess opening, not an engine.
+- Slow Chess (×1): not an answer: A chess variant, not an engine.
+- Small Potato (×1): **to the Inbox** as Small Potato (race): Small Potato is a real UCI chess engine with a Chess Programming Wiki entry and CCRL rating.
+- Small-C (×1): not an answer: A C compiler, not a chess engine.
+- Smash (×1): not an answer: No confirmed chess engine by this name.
+- Smaug (×1): not an answer: Not confidently identified as a chess engine with a CPW or CCRL entry.
+- SnailChess (×1): not an answer: No known chess engine by this name.
+- Sneaky Pete (×1): not an answer: Not a known chess program; it is a fictional or unrelated name.
+- Snitch (×1): not an answer: Not a known chess program.
+- Snowboarding (×1): not an answer: A sport, not a chess program.
+- Socrates II (×1): **to the Inbox** as Socrates II (race): Novag Socrates II was a dedicated 1980s chess computer, a chess-playing machine.
+- Soft Jacqueline Bras (×1): not an answer: A joke, not a chess program.
+- Soldat (×1): not an answer: A video game, not a chess program.
+- Solving (×1): not an answer: A process or activity, not a named engine.
+- Solving chess (×1): not an answer: A research goal, not a named engine.
+- Sortie (×1): not an answer: Not a known chess program.
+- South Africa (×1): not an answer: A country, not a chess program.
+- Soviet chess school (×1): not an answer: A training tradition, not a program.
+- Space flight simulator (×1): not an answer: A game genre, not a chess program.
+- Spain (×1): not an answer: A country, not a chess program.
+- Spark (×1): not an answer: Unsure whether a named chess engine by this name is documented.
+- Spartacus (×1): not an answer: Unsure whether a named chess engine by this name is documented.
+- Spartan (×1): not an answer: Unsure whether a named chess engine by this name is documented.
+- Special Purpose (×1): not an answer: Not a chess program.
+- Spector (×1): not an answer: Unsure whether a named chess engine by this name is documented.
+- Spectrum Chess (×1): not an answer: A generic label for chess software on the ZX Spectrum, not a named engine.
+- Sphinx (×1): not an answer: Unsure whether a named chess engine by this name is documented.
+- SpiderChess (×1): not an answer: No known chess engine by this name.
+- Sports (×1): not an answer: A category, not a chess program.
+- Square Off (×1): not an answer: A physical chess board product, not an engine.
+- SquarknII (×1): not an answer: No known chess engine by this name.
+- StAndersen (×1): not an answer: Not a known chess engine.
+- Stalemate (×1): not an answer: A chess rule outcome, not an engine.
+- Star Socrates (×1): not an answer: Not confidently identified as a chess engine.
+- Star Wars Chess (×1): not an answer: A video game, not a chess engine.
+- StarTech (×1): not an answer: Not confidently identified as a chess engine.
+- Stash (×1): **to the Inbox** as Stash (race): Stash is an open-source UCI chess engine listed on the Chess Programming Wiki and CCRL.
+- Staunton (×1): not an answer: Howard Staunton was a player; the Staunton set is named after him.
+- Stefano Malloggi (×1): not an answer: Not confidently identified as a chess engine.
+- Steinitz (×1): not an answer: Wilhelm Steinitz was a player, not an engine.
+- Steve Stuart Chess (×1): not an answer: Not confidently identified as a chess engine.
+- Steven Edwards (×1): not an answer: A person's name, not a named engine.
+- Sting (×1): not an answer: Not confidently identified as a chess engine.
+- Sto (×1): not an answer: Not a recognisable chess engine.
+- Stobor (×1): not an answer: Not a recognisable chess engine.
+- Stock (×1): not an answer: A generic word, not a named engine.
+- Stockfish-js (×1): **to the Inbox** as Stockfish.js (leak): A JavaScript port of the Stockfish engine, documented as a playable chess engine.
+- Stonewall (×1): not an answer: A pawn structure, not an engine.
+- Stonewall Attack (×1): not an answer: An opening setup, not an engine.
+- Stoofvlees (×1): not an answer: Not confidently identified as a chess engine.
+- Storm (×1): not an answer: Too generic to identify as a specific engine.
+- Storm by Sean Empey (×1): **to the Inbox** as Storm (race): Storm is a chess engine by Sean Empey, listed on CCRL.
+- Strategist (×1): not an answer: Not confidently identified as a chess engine.
+- Strategy (×1): not an answer: A generic word, not a named engine.
+- Strategy fortress (×1): not an answer: A chess concept, not an engine.
+- Study (×1): not an answer: A chess composition type, not an engine.
+- Stupid (×1): not an answer: Not a chess engine; it is a common adjective.
+- Stéphane Nguyen (×1): not an answer: A person's name, not a chess engine.
+- SugaR (×1): **to the Inbox** as SugaR (race): A Stockfish-derived engine by Marco Costalba with a Chess Programming Wiki page and CCRL rating.
+- Sumo (×1): not an answer: Unsure whether a chess engine by this name is documented or rated.
+- Sungorus (×1): **to the Inbox** as Sungorus (heisenbug): A chess engine with a Chess Programming Wiki page and CCRL ratings.
+- Sunsetter (×1): **to the Inbox** as Sunsetter (heisenbug): A chess engine listed on CCRL.
+- Super Constellation (×1): not an answer: Unsure whether this is a documented chess engine.
+- SuperChess (×1): not an answer: Unsure whether this is a documented chess engine.
+- Superpawn (×1): not an answer: Unsure whether this is a documented chess engine.
+- Superstar (×1): not an answer: Unsure whether this is a documented chess engine.
+- Supra (×1): **to the Inbox** as Supra (heisenbug): A chess engine listed on CCRL.
+- Surprise (×1): not an answer: Unsure whether this is a documented chess engine.
+- Survival (×1): not an answer: Not a chess engine; it is an ordinary word.
+- Swindle (×1): not an answer: Unsure whether this is a documented chess engine.
+- Symbolic (×1): not an answer: Not a chess engine; it is an ordinary word.
+- Systems (×1): not an answer: Not a chess engine; it is a generic word.
+- Szeregowiec (×1): not an answer: Unsure whether this is a documented chess engine.
+- TASC R30 (×1): **to the Inbox** as TASC R30 (heisenbug): A TASC chess computer listed in chess computer references, which counts as a chess-playing machine.
+- TASC R40 (×1): **to the Inbox** as TASC R40 (heisenbug): A TASC chess computer listed in chess computer references, which counts as a chess-playing machine.
+- TBS (×1): not an answer: Not a recognised chess engine.
+- TBT (×1): not an answer: Not a recognised chess engine.
+- TCEC (×1): not an answer: A computer chess tournament, not an engine.
+- TDChess (×1): not an answer: Unsure whether this is a documented chess engine.
+- TPS (×1): not an answer: Refers to the Tuple/position notation (FEN-like), not an engine.
+- TRACE (×1): not an answer: Not a recognised chess engine.
+- Table (×1): not an answer: A generic word, not a chess engine.
+- Tablebase (×1): not an answer: Endgame tablebases are lookup databases, not chess-playing programs.
+- Tactical RPG (×1): not an answer: A video game genre, not a chess engine.
+- Tactics (×1): not an answer: A chess concept, not a chess engine.
+- Taktix (×1): not an answer: Not a chess engine I can verify.
+- Tal Wilkenfeld (×1): not an answer: A bassist, not a chess engine.
+- Tamerlane (×1): not an answer: Not a chess engine I can verify.
+- Tao (×1): not an answer: Not a chess engine I can verify.
+- Tarrasch rule (×1): not an answer: A chess principle about rook placement, not an engine.
+- Team (×1): not an answer: A generic word, not a chess engine.
+- Tech (×1): **to the Inbox** as Tech (race): Tech, by James Gillogly, is a 1970s chess program with a Chess Programming Wiki page.
+- Tech 2 by Alan Baisley (×1): **to the Inbox** as Tech II (heisenbug): Tech II, by Alan Baisley, is a chess program that succeeded Gillogly's Tech.
+- Tech by James Gillogly (×1): the model's name 'Tech' is **in the Inbox only: still rejected in play**: Gillogly's Tech is an early chess program with a Chess Programming Wiki page.
+- TechMate (×1): not an answer: Not a chess engine I can verify.
+- Techno Chess (×1): not an answer: Not a chess engine I can verify.
+- Teki (×1): not an answer: Not a chess engine I can verify.
+- Telepath (×1): not an answer: Not a chess engine I can verify.
+- Tell (×1): not an answer: A generic word, not a chess engine.
+- Tempo (×1): not an answer: A chess concept, not a chess engine.
+- Tenberg Basic Chess (×1): not an answer: Not a chess engine I can verify.
+- Tennis (×1): not an answer: A sport, not a chess engine.
+- Terms (×1): not an answer: A generic word, not a chess engine.
+- Terra (×1): not an answer: Not a chess engine I can verify.
+- Thanks (×1): not an answer: Not a chess engine; a word of gratitude.
+- The Baron (×1): not an answer: Not a chess engine I can verify.
+- The Crazy Bishop (×1): not an answer: Not confidently identified as a named chess engine.
+- The Final Chesscard (×1): not an answer: Not confidently identified as a named chess engine.
+- The King (×1): **to the Inbox** as The King (leak): The King by Johan de Koning is a chess engine with a Chess Programming Wiki page and CCRL rating.
+- The Sniper (×1): not an answer: Not confidently identified as a named chess engine.
+- The Turk (×1): **to the Inbox** as The Turk (npe): The Turk was a famous 18th-century chess-playing automaton, documented on the Chess Programming Wiki.
+- The Turk by Yakup İpek (×1): not an answer: Not confidently identified as a named chess engine.
+- Theme park management (×1): not an answer: A video game title, not a chess engine.
+- Theo van der Storm (×1): not an answer: A person's name, not a chess engine.
+- Theory (×1): not an answer: A generic word, not a named chess engine.
+- Theory table (×1): not an answer: A generic phrase, not a named chess engine.
+- Thinker (×1): not an answer: Not confidently identified as a named chess engine.
+- Thinking Machine 4 (×1): not an answer: Not confidently identified as a named chess engine.
+- Thomas Kreitmair (×1): not an answer: A person's name, not a chess engine.
+- Thor's Hammer (×1): not an answer: Not confidently identified as a named chess engine.
+- Thoughts on Komodo 11 (×1): not an answer: A phrase about an engine, not a named chess engine.
+- Threefold repetition (×1): not an answer: A chess rule, not a chess engine.
+- Tigran (×1): not an answer: Not confidently identified as a specific chess engine.
+- Tigran by Gábor Mihály (×1): not an answer: Not confidently identified as a named chess engine.
+- Tigran by Josep Parés (×1): not an answer: Not confidently identified as a named chess engine.
+- Time control (×1): not an answer: A chess concept, not a chess engine.
+- Time control Fast chess (×1): not an answer: A chess concept, not a chess engine.
+- Timea (×1): not an answer: Not confidently identified as a named chess engine.
+- Timeline (×1): not an answer: A generic word, not a chess engine.
+- Tinker (×1): not an answer: Not confidently identified as a named chess engine.
+- Tinman (×1): not an answer: Not confidently identified as a named chess engine.
+- Tiny Chess 86 (×1): not an answer: Not confidently a known named chess engine, so treated as unsure.
+- Titan (×1): **to the Inbox** as Titan (race): Titan is a named chess program with a CCRL listing and a Chess Programming Wiki presence.
+- Titles (×1): not an answer: Not a chess engine; it is a generic word.
+- Titles Grandmaster (×1): not an answer: Not a chess engine; it is not a recognised program name.
+- Tobber (×1): not an answer: Not a recognised chess engine.
+- Toga Log (×1): not an answer: Not a recognised engine; the real project is Toga II, not Toga Log.
+- Toledo (×1): not an answer: Ambiguous; the recognised engine is the fuller name Toledo Nanochess.
+- Toledo 2000 (×1): not an answer: Not confidently a recognised chess engine.
+- Toledo Nanochess (×1): **to the Inbox** as Toledo Nanochess (race): Oscar Toledo's Nanochess is a named, documented tiny chess program.
+- Tom Pronk (×1): not an answer: A person's name, not a chess engine.
+- Top player comparison (×1): not an answer: Not a chess engine; it is a generic phrase.
+- Topple (×1): not an answer: Not a recognised chess engine.
+- Tor (×1): not an answer: Not a recognised chess engine.
+- Tornado (×1): **to the Inbox** as Tornado (race): Tornado is a named chess engine listed in engine rating lists.
+- Torre Attack (×1): not an answer: A chess opening, not an engine.
+- Touch (×1): not an answer: Not a chess engine; a generic word.
+- Touch-move rule (×1): not an answer: A chess rule, not an engine.
+- Tournaments (×1): not an answer: Not a chess engine; a generic word.
+- Transposition (×1): not an answer: A search concept, not a named engine.
+- Trap (×1): not an answer: Not a chess engine; a generic word.
+- Treebeard (×1): not an answer: Not confidently a recognised chess engine.
+- Treefrog (×1): **to the Inbox** as Treefrog (heisenbug): Treefrog is a named chess engine that appears in engine rating lists.
+- Tri (×1): not an answer: Not a recognised chess engine.
+- Tristram (×1): not an answer: Not a recognised chess engine.
+- Trium (×1): not an answer: Not confidently a recognised chess engine.
+- Trompowsky Attack (×1): not an answer: It is a chess opening, not an engine.
+- Tucano (×1): **to the Inbox** as Tucano (race): Tucano is a UCI chess engine by Alcides Schulz with a CCRL rating.
+- Tumult (×1): not an answer: Not confidently identified as a chess engine.
+- Tunguska (×1): not an answer: Not confidently identified as a chess engine.
+- Turbo Chess (×1): not an answer: Not confidently identified as an engine with a CPW page or CCRL rating.
+- Turbostar (×1): not an answer: Not confidently identified as a chess engine.
+- Turning Point (×1): not an answer: Not confidently identified as a chess engine.
+- Twisted Logic (×1): not an answer: Not confidently identified as a chess engine.
+- Two Knights Defence (×1): not an answer: It is a chess opening, not an engine.
+- Two knights endgame (×1): not an answer: It is a chess endgame concept, not an engine.
+- Typhoon (×1): not an answer: Not confidently identified as a chess engine.
+- Tyro (×1): not an answer: Not confidently identified as a chess engine.
+- Tytan (×1): **to the Inbox** as Tytan (heisenbug): Tytan is a chess engine listed on CCRL.
+- Tzunami (×1): **to the Inbox** as Tzunami (heisenbug): Tzunami is a chess engine listed on CCRL.
+- USCF Chess (×1): not an answer: USCF is the US Chess Federation, an organization, not an engine.
+- Ufim (×1): not an answer: Not confidently identified as a chess engine.
+- Ulf Rathsman (×1): not an answer: A person's name, not a chess engine.
+- Ultra Chess (×1): not an answer: Not confidently identified as a chess engine.
+- Ulysses (×1): not an answer: Not confidently identified as a chess engine.
+- Undermining (×1): not an answer: Not a chess engine.
+- Up one Level (×1): not an answer: Not a chess engine.
+- Uragano (×1): not an answer: Not confidently identified as a chess engine.
+- Usurpator (×1): not an answer: Not confidently identified as a chess engine.
+- Vadim Bykov (×1): not an answer: A person's name, not a chess engine.
+- Vajolet (×1): **to the Inbox** as Vajolet (race): Vajolet is an Italian chess engine (Vajolet2) with a CCRL rating.
+- Vanilla Chess (×1): not an answer: Not a chess engine I can confirm.
+- Vapor (×1): **to the Inbox** as Vapor (race): Chess engine by Tomasz Michniewski, listed on the Chess Programming Wiki and CCRL.
+- Variants (×1): not an answer: Generic term for chess variants, not an engine.
+- Variants List (×1): not an answer: A list of variants, not an engine.
+- Various Tags (×1): not an answer: Not a chess engine.
+- Vaxchess (×1): not an answer: Not a chess engine I can confirm.
+- Vega (×1): **to the Inbox** as Vega (leak): UCI chess engine with CCRL ratings.
+- Vehicular combat (×1): not an answer: A video game genre, not a chess engine.
+- Vektor3 (×1): not an answer: Not a chess engine I can confirm.
+- Velvet (×1): **to the Inbox** as Velvet (race): UCI chess engine with CCRL ratings.
+- Versus de scachis (×1): not an answer: A medieval Latin chess poem, not an engine.
+- Videopac C 7010 (×1): not an answer: Not a confirmed chess engine or chess machine.
+- Vienna Game (×1): not an answer: A chess opening, not an engine.
+- Viktor (×1): not an answer: Not a chess engine I can confirm.
+- Vinnie Colaiuta (×1): not an answer: A drummer, not a chess engine.
+- Viper (×1): **to the Inbox** as Viper (leak): Chess engine listed on the Chess Programming Wiki and CCRL.
+- Virtua Chess (×1): not an answer: Not a confirmed chess engine.
+- Virtual Chess (×1): not an answer: Generic name, not a specific engine.
+- Virtual Chess 64 (×1): not an answer: Not a confirmed chess engine.
+- Virtual Kasparov (×1): **to the Inbox** as Virtual Kasparov (race): Commercial chess program with its own engine, documented on the Chess Programming Wiki.
+- Vitruvius (×1): not an answer: Not a confirmed chess engine.
+- Volleyball (×1): not an answer: A sport, not a chess engine.
+- Voyager (×1): not an answer: Not a confirmed chess engine.
+- WCCC (×1): not an answer: A computer chess championship, not an engine.
+- WCSCC (×1): not an answer: A computer chess championship, not an engine.
+- WChess (×1): not an answer: Unsure it is a chess engine rather than a GUI or other program.
+- WaDuuttie (×1): not an answer: Not a recognised chess engine.
+- Wappler (×1): not an answer: Unsure it is a named chess engine.
+- War Chess (×1): not an answer: A game title, not a chess-playing engine.
+- Warlord (×1): not an answer: Not a recognised chess engine.
+- Warp (×1): not an answer: Not a recognised chess engine.
+- Warrior (×1): not an answer: Unsure it is a named, documented chess engine.
+- Wasp (×1): **to the Inbox** as Wasp (leak): A named chess engine with CCRL ratings.
+- Watch on YouTube (×1): not an answer: A website link label, not a chess engine.
+- Waxman (×1): not an answer: Not a recognised chess engine.
+- Waycool (×1): not an answer: Not a recognised chess engine.
+- Website engines (×1): not an answer: A generic phrase about websites, not a named engine.
+- Weini (×1): not an answer: Unsure it is a named chess engine.
+- Weiss (×1): **to the Inbox** as Weiss (race): A named open-source chess engine by Terje Kirstihagen with CCRL ratings.
+- Werner Koch (×1): not an answer: A person's name, not a chess engine.
+- White Knight (×1): not an answer: Unsure it is a named chess engine.
+- White and Black (×1): not an answer: Not a chess engine; a phrase.
+- Wii Chess (×1): not an answer: A console game, not a chess engine.
+- Wii Chess [ 2 ] (×1): not an answer: A console game, not a chess engine.
+- WildCat (×1): not an answer: Unsure it is a named chess engine.
+- Wilhelm (×1): not an answer: Not a recognised chess engine.
+- Wim Elsenaar (×1): not an answer: A person, not a chess engine.
+- Winboard (×1): not an answer: A chess GUI and protocol, not an engine.
+- Winboard Forum (×1): not an answer: A forum, not a chess engine.
+- Windmill (×1): **to the Inbox** as Windmill (race): A named, long-running chess engine family with Chess Programming Wiki coverage.
+- Wing (×1): not an answer: Not a chess engine.
+- Winglet (×1): not an answer: Not a chess engine.
+- Winter (×1): **to the Inbox** as Winter (race): Winter is a UCI chess engine listed with a CCRL rating and a Chess Programming Wiki page.
+- Wita (×1): not an answer: Not confidently a known chess engine.
+- Witchess (×1): not an answer: A fairy-chess variant, not a chess engine.
+- Witz (×1): not an answer: Not a chess engine.
+- Wizard (×1): not an answer: Not confidently a known named chess engine.
+- Women (×1): not an answer: Not a chess engine.
+- Women in chess (×1): not an answer: A topic, not a chess engine.
+- Woodpecker (×1): **to the Inbox** as Woodpecker (leak): Woodpecker is a strong UCI chess engine with a CCRL rating and a Chess Programming Wiki page.
+- Woodpusher (×1): not an answer: A slang term for a weak player, not an engine.
+- World Class Chess (×1): not an answer: Not confidently a known chess engine.
+- World records (×1): not an answer: Not a chess engine.
+- Wrong bishop (×1): not an answer: A chess endgame term, not an engine.
+- Wrong rook pawn (×1): not an answer: A chess endgame term, not an engine.
+- Wukong (×1): not an answer: Not confidently a chess engine under this name.
+- Wukong JS (×1): **to the Inbox** as Wukong JS (race): Wukong JS is a JavaScript chess engine with a Chess Programming Wiki page.
+- WyldChess (×1): not an answer: Not confidently a known chess engine.
+- X-ray (×1): not an answer: A chess concept (x-ray attack), not an engine.
+- X3D Fritz (×1): not an answer: A 3D chess interface, which is a GUI and excluded.
+- XBoard (×1): not an answer: A chess GUI, which is excluded.
+- XChess (×1): not an answer: A chess GUI, which is excluded.
+- XXXX (×1): not an answer: Not a chess engine.
+- Xadreco (×1): **to the Inbox** as Xadreco (race): Xadreco is a Spanish-developed chess engine with a CCRL rating.
+- Xenarbor (×1): not an answer: Not confidently a known chess engine.
+- Xian (×1): not an answer: Not a chess engine I can confidently identify.
+- XieXie (×1): not an answer: Not a chess engine I can confidently identify.
+- XiniX (×1): not an answer: Not a chess engine I can confidently identify.
+- Xiphos (×1): **to the Inbox** as Xiphos (race): Open-source UCI chess engine by Milos Tatarevic, listed on the Chess Programming Wiki.
+- Xpdnt (×1): not an answer: Not a chess engine I can confidently identify.
+- Y! (×1): not an answer: Not a chess engine; a joke or stray punctuation.
+- YChess (×1): not an answer: Not a chess engine I can confidently identify.
+- YNCT (×1): not an answer: Not a chess engine I can confidently identify.
+- Yace (×1): **to the Inbox** as Yace (race): Chess engine (Yet Another Chess Engine) with a Chess Programming Wiki entry.
+- Yakup İpek (×1): not an answer: A person's name, not a chess engine.
+- YaneuraOu (×1): not an answer: A shogi engine, not a chess engine.
+- Yngvi Björnsson (×1): not an answer: A person (chess-engine researcher), not an engine.
+- Yoda (×1): not an answer: A Star Wars character, not a chess engine.
+- YouTube (×1): not an answer: A video website, not a chess engine.
+- Youth (×1): not an answer: Not a chess engine; a common word.
+- Z-Chess (×1): not an answer: Not a chess engine I can confidently identify.
+- ZCT (×1): not an answer: Not a chess engine I can confidently identify.
+- ZChess (×1): not an answer: Not a chess engine I can confidently identify.
+- ZX Chess (×1): **to the Inbox** as ZX Chess (race): Chess program for the Sinclair ZX Spectrum, documented on the Chess Programming Wiki.
+- ZX Spectrum Chess (×1): the model's name 'ZX Chess' is **in the Inbox only: still rejected in play**: Same Sinclair ZX Spectrum chess program as ZX Chess, under a longer name.
+- Zahak (×1): not an answer: Unsure whether this is a real chess engine.
+- Zappa [ 1 ] (×1): the model's name 'Zappa' is already in the bank: Chess engine by Anthony Cozzie, with a Chess Programming Wiki entry; the bracketed note is a citation artifact.
+- Zarkov (×1): not an answer: Not a chess engine I can confidently identify.
+- Zen (×1): not an answer: Unsure whether this is a real chess engine.
+- Zerker (×1): not an answer: Not a chess engine I can confidently identify.
+- Zeta (×1): not an answer: Not confidently a known chess engine; treated as unsure.
+- Zeta Dva (×1): not an answer: Not confidently a known chess engine; treated as unsure.
+- Zeus (×1): **to the Inbox** as Zeus (race): Zeus is a chess program by Vadim Bykov with a Chess Programming Wiki presence and ratings lists.
+- Zeus by Vadim Bykov (×1): the model's name 'Zeus' is **in the Inbox only: still rejected in play**: Same chess program as Zeus, by Vadim Bykov.
+- Zevra (×1): not an answer: No known chess engine by this name.
+- Ziggurat (×1): not an answer: No known chess engine by this name; it is an architectural term.
+- Ziggy (×1): not an answer: No known chess engine by this name.
+- Zilch (×1): not an answer: A slang word, not a chess engine.
+- Zillions of Games (×1): not an answer: A general game-playing system, not a chess engine.
+- Zochova (×1): not an answer: No known chess engine by this name.
+- Zorland Chess (×1): not an answer: Not a recognised chess engine.
+- Zugzwang (×1): not an answer: A chess term for a forced-move position, not an engine.
+- Zukertort Opening (×1): not an answer: A chess opening, not an engine.
+- Zwischenzug (×1): not an answer: A chess term for an intermediate move, not an engine.
+- Zzzzzz (×1): not an answer: A joke string, not an engine.
+- asmFish (×1): **to the Inbox** as asmFish (race): A Stockfish port to assembly, listed on the Chess Programming Wiki and CCRL.
+- iCE (×1): **to the Inbox** as iCE (race): iCE is a known UCI chess engine with a Chess Programming Wiki page.
+- nanoSzachy (×1): **to the Inbox** as nanoSzachy (race): A Polish chess engine that appears in computer chess engine listings.
+- pChess (×1): not an answer: Not confidently a known chess engine; treated as unsure.
+- symbols in Unicode (×1): not an answer: Refers to Unicode chess symbols, not an engine.
+- tomitankChess (×1): **to the Inbox** as tomitankChess (race): A UCI chess engine by Tomasz Michniewski with a CCRL rating.
+- Échec (×1): not an answer: French word for check, not an engine.
+- Écume (×1): not an answer: Not confidently a known chess engine; treated as unsure.
+- Óscar Toledo Gutiérrez (×1): not an answer: A person's name, not a chess engine.

@@ -227,3 +227,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/removable-storage.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Nintendo 64DD disk, Caleb UHD144, Disk pack, MIL-CD, PDD, UDO, VMD.
+- Folded into an existing answer as an alias (3): BD-R XL -> Blu-ray, BD-RE XL -> Blu-ray, Hi-Vision LaserDisc -> LaserDisc.
+- Rejected to design/inbox-rejected/removable-storage.md: 12.
+- Left for you in the Inbox: 7 (6 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): MD Data 2, Clik!, ProData.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/removable-storage.md: 0.
+- Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:15 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Iomega Clik!, DEC RX01, DEC RX02, DEC RX50, HD DVD-R, HD DVD-RAM, HD DVD-RW, IBM 33FD, IBM 43FD, IBM 53FD.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/removable-storage.md: 4.
+- Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).

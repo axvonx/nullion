@@ -3,7 +3,7 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 > a named elliptic curve used in cryptography, defined in a standard or paper.
 
 ## Off-by-one
-- Curve25519 (auto)
+- Curve25519 | x25519 | 0x00,0x1C-1D (auto)
 - P-256 | secp256r1 | prime256v1 | NIST P256 (auto)
 
 ## Null pointer exception
@@ -14,12 +14,18 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - P-384 | secp384r1 | NIST P384 (auto)
 - Curve41417 (auto)
 
+## Memory leak
+- NIST P-224 (auto)
+
+## Race condition
+- ANSSI FRP256v1 (auto)
+
 ## Heisenbug
 - BLS24-315 (auto)
 - BLS24-317 (auto)
 - BW6-761 (auto)
 - FRP256v1 (auto)
-- SM2 | sm2p256v1 (auto)
+- SM2 | sm2p256v1 | curveSM2 | 0x00,0x29 (auto)
 - Ed448 (auto)
 - c2pnb163v1 (auto)
 - sect193r1 (auto)
@@ -40,14 +46,14 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - sect193r2 (auto)
 - brainpoolP384t1 (auto)
 - BLS12-381 (auto)
-- Curve448 (auto)
-- brainpoolP256r1 (auto)
+- Curve448 | x448 | 0x00,0x1E | Ed448-Goldilocks (auto)
+- brainpoolP256r1 | brainpoolP256r1tls13 | 0x00,0x1A (auto)
 - Jubjub (auto)
 - BN254 | alt_bn128 | bn128 (auto)
 - BLS12-377 (auto)
 - sect163k1 (auto)
 - Curve1174 (auto)
-- brainpoolP384r1 (auto)
+- brainpoolP384r1 | brainpoolP384r1tls13 | 0x00,0x1B (auto)
 - sect571r1 (auto)
 - Pallas (auto)
 - sect571k1 (auto)
@@ -74,7 +80,28 @@ id: elliptic-curve · domain: hardware-security-history · status: approved
 - Grumpkin (auto)
 - Vesta (auto)
 - BW6-633 (auto)
+- E-222 (auto)
+- M-511 (auto)
+- sect163r1 | 0x00,0x02 (auto)
+- secp160k1 | 0x00,0x0F (auto)
+- secp160r1 | 0x00,0x10 (auto)
+- secp160r2 | 0x00,0x11 (auto)
+- GC256A | 0x00,0x22 (auto)
+- GC256B | 0x00,0x23 (auto)
+- GC256C | 0x00,0x24 (auto)
+- GC256D | 0x00,0x25 (auto)
+- GC512A | 0x00,0x26 (auto)
+- GC512B | 0x00,0x27 (auto)
+- GC512C | 0x00,0x28 (auto)
 
 ## Bit Flip
 - FourQ
   note: FourQ (Costello and Longa, Microsoft Research, 2015) uses a four-dimensional scalar decomposition over a Mersenne-prime field and was the fastest known curve at the 128-bit security level when it was published.
+
+## Inbox
+- BLS (suggested: leak)
+- BN (suggested: leak)
+- Brainpool (suggested: leak)
+- KSS (suggested: heisenbug)
+- MNT (suggested: leak)
+- NUMS (suggested: race)

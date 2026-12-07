@@ -1,0 +1,166 @@
+{
+ "4BSD scheduler": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Activity selection problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scheduling_(computing)",
+   "text": "Activity selection problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 184",
+   "text": "Activity selection problem",
+   "under": "Wikipedia Category:Scheduling algorithms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 454",
+   "text": "Activity selection problem",
+   "under": "refs/wikipedia-lists/Scheduling_(computing).links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Aging": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Processor_scheduling_algorithms",
+   "text": "Aging",
+   "via": "authority-finds.py (scheduling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Best-fit bin packing": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bin-packing scheduling": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DRM scheduler": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Drift plus penalty": [
+  {
+   "source": "batch-00.txt line 201",
+   "text": "Drift plus penalty",
+   "under": "Wikipedia Category:Scheduling algorithms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fixed-priority preemptive": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scheduling_(computing)",
+   "text": "Fixed-priority pre-emptive",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Idle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Scheduling_(computing)",
+   "text": "Idle",
+   "via": "authority-finds.py (scheduling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Leaky bucket": [
+  {
+   "source": "batch-00.txt line 232",
+   "text": "Leaky bucket",
+   "under": "Wikipedia Category:Scheduling algorithms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Modified Due Date": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Processor_scheduling_algorithms",
+   "text": "Modified due-date scheduling heuristic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 239",
+   "text": "Modified due-date scheduling heuristic",
+   "under": "Wikipedia Category:Scheduling algorithms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tokio scheduler": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Top-nodes algorithm": [
+  {
+   "source": "batch-00.txt line 270",
+   "text": "Top-nodes algorithm",
+   "under": "Wikipedia Category:Scheduling algorithms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Two-level scheduling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Processor_scheduling_algorithms",
+   "text": "Two-level scheduling",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 273",
+   "text": "Two-level scheduling",
+   "under": "Wikipedia Category:Scheduling algorithms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 757",
+   "text": "Two-level scheduling",
+   "under": "refs/wikipedia-lists/Scheduling_(computing).links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "z/OS Workload Manager": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Scheduling_(computing)",
+   "text": "Workload Manager",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 782",
+   "text": "Workload Manager",
+   "under": "refs/wikipedia-lists/Scheduling_(computing).links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

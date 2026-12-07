@@ -32,6 +32,14 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - JBullet (auto)
 - Chipmunk | Chipmunk2D | Chipmunk Physics (auto)
 - Brax (auto)
+- AGX Multiphysics (auto)
+- Ipion Virtual Physics (auto)
+- MathEngine (auto)
+- Siconos (auto)
+- nphysics (auto)
+- CryPhysics | CryPhysics by CryTek (auto)
+- SOFA (auto)
+- Cyclone Physics | https://github.com/idmillington/cyclone-physics (auto)
 
 ## Heisenbug
 - Meqon (auto)
@@ -74,9 +82,8 @@ id: physics-engine · domain: data-graphics-algorithms · status: approved
 - Open Dynamics Engine | ODE (auto)
 - Dojo (auto)
 - Project Chrono | Chrono (auto)
+- Phun (auto)
+- DiffTaichi (auto)
 
 ## Bit Flip
 - Digital Molecular Matter
-
-## Inbox
-- DiffTaichi (suggested: heisenbug)

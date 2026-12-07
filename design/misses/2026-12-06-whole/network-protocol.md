@@ -1,0 +1,151 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## network-protocol · Name a network protocol
+- 10BASE2 · ×1
+- 10BASE5 · ×1
+- 4. Transport layer TCP UDP SCTP DCCP QUIC SPX more · ×1
+- 6. Presentation layer MIME XDR ASN.1 ASCII TLS PGP more · ×1
+- AFP Apple Filing Protocol [ citation needed ] · ×1
+- ARCnet Attached Resource Computer NETwork · ×1
+- ARP Address Resolution Protocol · ×1
+- ATM Asynchronous Transfer Mode · ×1
+- Abstract Syntax Notation One · ×1
+- AppleTalk DDP · ×1
+- Application Layer · ×1
+- Application layer · ×1
+- Automation · ×1
+- BOOTP Bootstrap Protocol · ×1
+- CDP Cisco Discovery Protocol · ×1
+- CLNP Connectionless Networking Protocol · ×1
+- CSV · ×1
+- Consultative Committee for Space Data Systems · ×1
+- Controller Area Network · ×1
+- DCCP Datagram Congestion Control Protocol · ×1
+- DHCP Dynamic Host Configuration Protocol · ×1
+- DNS Domain Name System · ×1
+- DTP Dynamic Trunking Protocol · ×1
+- Data link layer · ×1
+- Distributed System Security Architecture · ×1
+- E-carrier · ×1
+- EIA · ×1
+- EIA RS-232 · ×1
+- EIA-422 · ×1
+- EIA-423 · ×1
+- ESP · ×1
+- ESP Encapsulating Security Payload over IP or IPSec · ×1
+- Ethernet physical layer · ×1
+- FCP Fibre Channel Protocol · ×1
+- FDDI Fiber Distributed Data Interface · ×1
+- FO Fiber optics · ×1
+- FTP File Transfer Protocol · ×1
+- G.9960 · ×1
+- H.245 Call Control Protocol for Multimedia Communications · ×1
+- HDLC High-Level Data Link Control · ×1
+- HSRP Hot Standby Router protocol · ×1
+- HTML · ×1
+- HTTP HyperText Transfer Protocol · ×1
+- HTTPS HyperText Transfer Protocol Secure · ×1
+- ICANN · ×1
+- ICMP Internet Control Message Protocol · ×1
+- IEEE 1394 interfaces · ×1
+- IEEE 802.15.4 Low-rate wireless personal area network · ×1
+- IESG · ×1
+- IMAP Internet Message Access Protocol · ×1
+- IP Internet Protocol · ×1
+- IPSEC IPsec · ×1
+- IPX Internetwork Packet Exchange · ×1
+- IRC Internet Relay Chat · ×1
+- ISBN · ×1
+- ITU · ×1
+- ITU-T · ×1
+- ITU-T G.hn · ×1
+- ITU-T G.hn DLL · ×1
+- ITU-T G.hn PHY · ×1
+- ITU-T V-Series · ×1
+- Instant messaging · ×1
+- Internet · ×1
+- Internet Protocol Suite · ×1
+- Internet Storage Name Service · ×1
+- IrDA · ×1
+- JSTOR · ×1
+- L2TP Layer 2 Tunneling Protocol · ×1
+- Learn how and when to remove this message · ×1
+- Link aggregation · ×1
+- List of automation protocols · ×1
+- List of network buses · ×1
+- List of network protocols" OSI model · ×1
+- Message Transfer Part · ×1
+- Mobile Industry Processor Interface · ×1
+- Multi-link trunking · ×1
+- NAT · ×1
+- NFS Network File System · ×1
+- NNTP · ×1
+- NTP Network Time Protocol · ×1
+- Named pipe · ×1
+- NetBIOS NetBIOS · ×1
+- Network Layer · ×1
+- Network Protocols Acronyms and Abbreviations · ×1
+- Network Protocols Handbook · ×1
+- Network layer · ×1
+- OSI Reference Model · ×1
+- OSI model · ×1
+- OSI model by layer · ×1
+- OSI protocol family · ×1
+- OSI protocols · ×1
+- OSPF Open Shortest Path First · ×1
+- Open Systems Interconnection model · ×1
+- Outline of computing · ×1
+- PAP Printer Access Protocol · ×1
+- PDH · ×1
+- POP3 Post Office Protocol · ×1
+- PPP Point-to-Point Protocol · ×1
+- PPTP Point-to-Point Tunneling Protocol · ×1
+- Physical layer · ×1
+- Presentation Layer · ×1
+- Presentation layer · ×1
+- Protocol Encapsulation Chart · ×1
+- Q.710 · ×1
+- RS-232 · ×1
+- RS-449 · ×1
+- RS-485 · ×1
+- RTSP Real Time Streaming Protocol · ×1
+- Routing Information Protocol · ×1
+- SCTP Stream Control Transmission Protocol · ×1
+- SLIP Serial Line Internet Protocol · ×1
+- SMB Server Message Block · ×1
+- SMPP Short Message Peer-to-Peer · ×1
+- SMTP Simple Mail Transfer Protocol · ×1
+- SNMP Simple Network Management Protocol · ×1
+- SOCKS "SOCKetS · ×1
+- SPX Sequenced Packet Exchange · ×1
+- SSH Secure Shell Protocol · ×1
+- SSL Secure Socket Tunneling [ citation needed ] · ×1
+- Session Layer · ×1
+- Session layer · ×1
+- Simple Service Discovery Protocol · ×1
+- Split multi-link trunking · ×1
+- T-carrier · ×1
+- TCP Transmission Control Protocol · ×1
+- TCP/IP model · ×1
+- TLS Transport Layer Security [ citation needed ] · ×1
+- TXT · ×1
+- Telnet Tele Communication Protocol · ×1
+- Transport Layer · ×1
+- Transport layer · ×1
+- UDP User Datagram Protocol · ×1
+- UPnP Universal Plug and Play · ×1
+- USB · ×1
+- VLAN · ×1
+- Virtual Extended Network · ×1
+- X.225 [ 1 ] · ×1
+- XML · ×1
+- dsp · ×1
+- mpm · ×1
+- mpm-snd · ×1
+- msg-icp · ×1
+- name · ×1
+- nicname · ×1
+- nsw-fe · ×1
+- rap · ×1
+- rlp · ×1
+- time · ×1

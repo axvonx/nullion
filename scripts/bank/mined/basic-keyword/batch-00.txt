@@ -1,0 +1,173 @@
+## source: Wikipedia page: Microsoft BASIC (list entries)
+Altair BASIC and early microcomputers
+Licenses to home computer makers
+Extended BASIC-80
+Tangerine Microtan 65
+Spectravideo SV-318 and SV-328
+Disk BASIC-80
+Standalone Disk BASIC-80
+BASIC compiler
+TRS-80 Level II/III BASIC
+BASIC-86
+6502 BASIC
+GET statement to detect a key press.
+Line crunching program lines do not require any spaces except between the line number and statement.
+Long variable names can be used, but only the first two characters are significant.
+Dynamic string allocation.
+Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.)
+Graphics commands (CIRCLE, DRAW, BOX, COLOR (of background, border, etc.), PAINT, SCALE)
+Graphics block copy and logical operation with the existing graphical screen (SSHAPE and GSHAPE with OR, AND, XOR, etc.)
+Sprite definition, displaying and animation commands on C128, even saving sprites to binaries
+Sound commands (VOL, SOUND), later on at C=128 Music commands (ADSR and SID filter programming (ENVELOPE and FILTER), PLAY, TEMPO commands)
+Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT.
+Extended I/O commands for special features: JOY, function keys
+Debugging commands: STOP, CONT, TRON, TROFF, RESUME
+Extended handling of character screen: WINDOW
+Support easier program development: RENUMBER, NEW, MONITOR, RREG
+BASIC-68 and BASIC-69
+MSX
+Modern descendants
+Source code
+Variants and derivatives of Microsoft BASIC
+Altair BASIC (MITS Altair and other S-100 computers)
+Amiga BASIC (Commodore Amiga family)
+Applesoft BASIC (Apple II family)
+Atari Microsoft BASIC I and II (Atari 8-bit computers)
+Basic 1.0 (Thomson computer family)
+BASICA ("BASIC Advanced") (PC DOS, on IBM PC)
+Canon X-07 (Canon portable pocket computer)
+Color BASIC and Disk Extended Color BASIC (TRS-80 Color Computer and Dragon 32/64)
+Commodore BASIC (Commodore 8-bit family, including the C64)
+FreeBASIC a free implementation inspired by QuickBASIC
+Galaksija BASIC (Galaksija home computer)
+Gambas free implementation inspired by Visual Basic
+GW-BASIC (BASICA for MS-DOS, on PC compatibles)
+HP2640 HP2647 Programmable Terminal with AGL graphics extensions
+IBM Cassette BASIC (Original IBM PC, built into ROM)
+Microsoft Level III BASIC (Tandy/Radio-Shack TRS-80)
+MBASIC (CP/M, on 8080, 8085, and Z80-based computers)
+MS BASIC for Macintosh (Mac OS on Apple Macintosh)
+MSX BASIC (MSX standard home computers)
+N88-BASIC (NEC PC8801/9801)
+N82-BASIC (NEC PC-8201/8201A, TRS-80 Model 100)
+Oric Extended Basic (Oric 8-bit family)
+QBasic (PC DOS/MS-DOS on IBM PC and compatibles)
+QuickBASIC (PC MS-DOS on IBM PC and compatibles)
+QB64 a free clone of QBasic
+Small Basic (MS Windows on IBM PC and compatibles)
+T-BASIC (Toshiba Pasopia) and T-BASIC7 (Toshiba Pasopia 7)
+TRS-80 Level II BASIC (Tandy/Radio-Shack TRS-80)
+Visual Basic (classic and .NET) (PC DOS/MS-DOS/MS Windows on IBM PC and compatibles)
+Video Technology Basic (Laser 350/500/700)
+WordBasic (pre-VBA) (MS Windows)
+## source: Wikipedia page: Commodore BASIC (list entries)
+History
+Technical details
+Program editing
+Performance
+Alternatives
+Use as user interface
+Example code
+Versions and features
+Released versions
+V1.0: PET 2001 with chiclet keyboard and built-in Datassette (original PET)
+arrays limited to 256 elements
+PEEK command explicitly disabled over BASIC ROM locations above $C000
+V2.0: PET 2001 with full-travel keyboard & upgrade ROMs
+add IEEE-488 support
+improved the garbage collection
+fix array bug
+Easter egg – entering displays an arbitrary number of times
+V4.0: PET/CBM 4000/8000 series (and late version PET 2001s)
+disk operations: etc. (15 in all)
+disk error-channel variables
+greatly improved garbage-collection performance
+V2.1 (says V2 on bootup, internally versioned as 2.1): VIC-20
+V2.2 (says V2 on bootup, internally versioned as 2.2): C64, C64GS (1990)
+V4+ : CBM-II series (aka B, P range)
+memory management
+more disk operations
+formatted printing
+error trapping
+alternative branching
+dynamic error handling
+flexible read: RESTORE [line number]
+string search function
+V3.5: C16/116, Plus/4
+sound and graphics commands
+joystick input
+decimal ↔ hexadecimal conversion
+structured looping
+function key assignment: (also direct mode)
+program entry/editing
+debugging (tracing)
+MLM entry command
+C(1)16, Plus/4 Easter egg – enter
+V7.0: C128
+more sound and graphics commands, including sprite handling
+built-in sprite editor
+multi-statement blocks for structures
+paddle, lightpen input
+exclusive or function
+get variable address
+text mode windowing
+controlled time delay
+CPU speed adjustment: (2 vs 1 MHz)
+enter C64 mode
+undocumented, working: (read CPU registers after a )
+unimplemented commands
+C128 Easter egg – enter
+Unreleased versions
+V3.6 : Commodore LCD (unreleased prototype). Almost identical to V7.0, with the following differences
+instead of
+commands not present
+Additional command
+V10 : Commodore 65 (unreleased prototype)
+graphics/video commands
+mouse input
+text file () utility
+Notable extension packages
+Super Expander (VIC-20; delivered on ROM cartridge) (Commodore)
+Super Expander 64 (C64; cartridge) (Commodore)
+Simons' BASIC (C64; cartridge) (Commodore)
+Graphics BASIC (C64; floppy disk) (Hesware)
+BASIC 8 (C128; floppy disk and optional internal ROM chip) (Walrusoft)
+Vision BASIC (C64; floppy disk) (Dennis Osborn)
+JiffyDOS (Creative Micro Designs)
+## source: Wikipedia page: Applesoft BASIC (list entries)
+History
+Multidimensional arrays (numbers or strings)
+Commands for high-resolution graphics
+DATA statements, with READ and RESTORE commands, for representing numerical and string values in quantity
+CHR$, STR$, and VAL functions for converting between string and numeric types (both languages did have the ASC function)
+User-defined functions: simple one-line functions written in BASIC, with a single parameter
+Error-trapping: allowing BASIC programs to handle unexpected errors via subroutine written in BASIC
+Features
+Limitations
+INSTR (search for a substring in a string)
+PRINT USING (format numbers in printed output)
+INKEY$ (check for a keypress without stopping the program; although a PEEK to location $C000 achieves this action)
+LPRINT (output to a printer instead of the screen)
+Sound and graphics
+Extensions
+Bugs
+Performance
+Sample code
+Early evolution
+All commands supporting Apple's "high resolution" graphics (9 total)
+Error-trapping with ONERR...GOTO and RESUME
+Machine-routine shorthand call "&"
+Screen-clearing HOME (a call to a system ROM routine)
+Text-output control NORMAL, INVERSE, FLASH and SPEED=
+The print-space function SPC() is listed among reserved words in the manual, but is not otherwise documented (the TAB() print-function is documented)
+Cassette tape storage of numerical arrays: STORE and RECALL
+Device response: WAIT
+Program-line deletion: DEL
+Machine-routine access: CALL
+Peripheral device access: IN# and PR# (although IN without "#" is listed among reserved words)
+Memory range control: HIMEM: and LOMEM
+Execution tracking for debugging: TRACE and NOTRACE
+Screen-positioning: HTAB and VTAB
+Subroutine aborting POP
+Functions PDL() to read the analog controllers, and SCRN() to read the low-resolution graphics screen (both accessing system ROM routines)
+Related BASICs

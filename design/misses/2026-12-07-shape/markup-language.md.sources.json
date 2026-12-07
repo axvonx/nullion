@@ -1,0 +1,856 @@
+{
+ "markup-language": {
+  "**bold text**": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "**bold text**"
+   }
+  ],
+  "//italic text//": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "//italic text//"
+   }
+  ],
+  "< b > bold text < / b >": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "< b > bold text < / b >"
+   }
+  ],
+  "ASCII Art": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII Art"
+   }
+  ],
+  "AST 2.0": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AST 2.0"
+   }
+  ],
+  "Annotation Ranges": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Annotation Ranges"
+   }
+  ],
+  "Artistic License": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Artistic License"
+   }
+  ],
+  "Blocks & Attributes": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blocks & Attributes"
+   }
+  ],
+  "CC BY-SA": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CC BY-SA"
+   }
+  ],
+  "Character Language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Character Language"
+   }
+  ],
+  "Coming from Markdown": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coming from Markdown"
+   }
+  ],
+  "Command line and lint": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command line and lint"
+   }
+  ],
+  "Comment Classification": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comment Classification"
+   }
+  ],
+  "Compare Implementations": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compare Implementations"
+   }
+  ],
+  "Comparison Methodology": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comparison Methodology"
+   }
+  ],
+  "Console browsers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Console browsers"
+   }
+  ],
+  "Container Ownership": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Container Ownership"
+   }
+  ],
+  "Content Profiles": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Content Profiles"
+   }
+  ],
+  "Description lists": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Description lists"
+   }
+  ],
+  "Diagrams & Charts": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diagrams & Charts"
+   }
+  ],
+  "Divergence from Djot": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Divergence from Djot"
+   }
+  ],
+  "Divs and admonitions": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Divs and admonitions"
+   }
+  ],
+  "Emacs Lisp": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Emacs Lisp"
+   }
+  ],
+  "Extension Contract": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extension Contract"
+   }
+  ],
+  "Extensions and tabs": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extensions and tabs"
+   }
+  ],
+  "Extreme minimalism": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extreme minimalism"
+   }
+  ],
+  "Feature Design Notes": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature Design Notes"
+   }
+  ],
+  "File Inclusion Rules": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "File Inclusion Rules"
+   }
+  ],
+  "Format Conversion": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Format Conversion"
+   }
+  ],
+  "Geographic information": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Geographic information"
+   }
+  ],
+  "Google Code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Code"
+   }
+  ],
+  "HTML Import Contract": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HTML Import Contract"
+   }
+  ],
+  "Implementing Carve": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implementing Carve"
+   }
+  ],
+  "Language Code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Language Code"
+   }
+  ],
+  "Leaf Extension Line": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Leaf Extension Line"
+   }
+  ],
+  "Lists and task items": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lists and task items"
+   }
+  ],
+  "Man page": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Man page"
+   }
+  ],
+  "Markdown Extra": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Markdown Extra"
+   }
+  ],
+  "Markup language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Markup language"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Markup language"
+   }
+  ],
+  "Nested Braced Emphasis": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nested Braced Emphasis"
+   }
+  ],
+  "Page description": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page description"
+   }
+  ],
+  "Parsed Document JSON": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parsed Document JSON"
+   }
+  ],
+  "Personal knowledge base": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Personal knowledge base"
+   }
+  ],
+  "Processor options": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processor options"
+   }
+  ],
+  "Public Domain": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Public Domain"
+   }
+  ],
+  "Python documentation": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python documentation"
+   }
+  ],
+  "Qt Help": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qt Help"
+   }
+  ],
+  "Reversible Tree Patches": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reversible Tree Patches"
+   }
+  ],
+  "Revision Metadata": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Revision Metadata"
+   }
+  ],
+  "Source Locations": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source Locations"
+   }
+  ],
+  "Specification History": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Specification History"
+   }
+  ],
+  "Static Output Recipes": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Static Output Recipes"
+   }
+  ],
+  "Supported CLI Paths": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Supported CLI Paths"
+   }
+  ],
+  "Syntax Edge Cases": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Syntax Edge Cases"
+   }
+  ],
+  "Table Preservation": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table Preservation"
+   }
+  ],
+  "Tables and captions": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tables and captions"
+   }
+  ],
+  "Technical Rationale": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Technical Rationale"
+   }
+  ],
+  "The AST 2.0 tree": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The AST 2.0 tree"
+   }
+  ],
+  "Three-way Tree Merge": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Three-way Tree Merge"
+   }
+  ],
+  "Upgrade from 0.1": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Upgrade from 0.1"
+   }
+  ],
+  "Upgrading from 0.1": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Upgrading from 0.1"
+   }
+  ],
+  "User interface": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User interface"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User interface"
+   }
+  ],
+  "Vector graphics": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector graphics"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector graphics"
+   }
+  ],
+  "Versioning & Changelog": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Versioning & Changelog"
+   }
+  ],
+  "What's new in 0.2": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What's new in 0.2"
+   }
+  ],
+  "Write an Extension": [
+   {
+    "source": "https://markup-carve.github.io/carve/markup-languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write an Extension"
+   }
+  ],
+  "__bold text__": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "__bold text__"
+   }
+  ],
+  "ad hoc": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ad hoc"
+   }
+  ],
+  "adding missing information": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding missing information"
+   }
+  ],
+  "application": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "application"
+   }
+  ],
+  "as of?": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "as of?"
+   }
+  ],
+  "clarification needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "clarification needed"
+   }
+  ],
+  "definition needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "definition needed"
+   }
+  ],
+  "description/definition list": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "description/definition list"
+   }
+  ],
+  "document": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "document"
+   }
+  ],
+  "document markup language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "document markup language"
+   }
+  ],
+  "document markup languages": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "document markup languages"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "document markup languages"
+   }
+  ],
+  "document type definition": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "document type definition"
+   }
+  ],
+  "file format": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file format"
+   }
+  ],
+  "http://example.com": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://example.com"
+   }
+  ],
+  "hypertext": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hypertext"
+   }
+  ],
+  "improve it": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve it"
+   }
+  ],
+  "inline citations": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inline citations"
+   }
+  ],
+  "lightweight markup languages": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lightweight markup languages"
+   }
+  ],
+  "linguistic": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linguistic"
+   }
+  ],
+  "literary": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "literary"
+   }
+  ],
+  "markup language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "markup language"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "markup language"
+   }
+  ],
+  "markup languages": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "markup languages"
+   }
+  ],
+  "meta-language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "meta-language"
+   }
+  ],
+  "metalanguage": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "metalanguage"
+   }
+  ],
+  "monospace text": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "''monospace text''"
+   }
+  ],
+  "original research": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "original research"
+   }
+  ],
+  "plain text": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "plain text"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "plain text"
+   }
+  ],
+  "scripting": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scripting"
+   }
+  ],
+  "technical documents": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "technical documents"
+   }
+  ],
+  "text box": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "text box"
+   }
+  ],
+  "text editor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "text editor"
+   }
+  ],
+  "vector graphics": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_document-markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vector graphics"
+   }
+  ],
+  "vector image format": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_document_markup_languages",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vector image format"
+   }
+  ],
+  "… [ Text ][] … [ Text ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "… [ Text ][] … [ Text ]"
+   }
+  ],
+  "… [Text] … [ Text ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "… [Text] … [ Text ]"
+   }
+  ],
+  "… anchor:id … xref:id": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Lightweight_markup_language",
+    "via": "authority-finds.py (markup-language.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "… anchor:id … xref:id"
+   }
+  ]
+ }
+}

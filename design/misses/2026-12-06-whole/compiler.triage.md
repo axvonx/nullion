@@ -1,0 +1,474 @@
+# Missed-guess triage: compiler.md (2026-12-06)
+
+## compiler · Name a compiler
+
+- A86 (×1): not an answer: A86 is an assembler, not a compiler for a high-level programming language.
+- ACK (×1): **to the Inbox** as ACK (race): ACK (Amsterdam Compiler Kit) is a real, named retargetable compiler toolkit.
+- AI Engineering (×1): not an answer: This is a field of study, not a named compiler.
+- AIX (×1): not an answer: AIX is IBM's Unix operating system, not a compiler.
+- ALGOL 60 (×1): not an answer: ALGOL 60 is a programming language, not a named compiler program.
+- ALGOL 68 (×1): not an answer: ALGOL 68 is a programming language, not a named compiler program.
+- ALGOL 68-R R (×1): the model's name 'ALGOL 68-R' is already in the bank: ALGOL 68-R was a real ALGOL 68 compiler from the Royal Radar Establishment.
+- ALGOL 68C C (×1): the model's name 'ALGOL 68C' is already in the bank: ALGOL 68C was a real ALGOL 68 compiler developed at Cambridge.
+- ALGOL 68RS RS (×1): the model's name 'ALGOL 68RS' is already in the bank: ALGOL 68RS was a real ALGOL 68 compiler from the Royal Signals and Radar Establishment.
+- ALGOL 68S S (×1): the model's name 'ALGOL 68S' is already in the bank: ALGOL 68S was a real ALGOL 68 compiler listed among historical implementations.
+- ALGOL 68s specification and implementation timeline (×1): not an answer: This describes a historical timeline, not a named compiler.
+- AMD (×1): not an answer: AMD is a chip company, not a compiler.
+- AOCC (×1): **to the Inbox** as AOCC (race): AOCC is AMD's real optimizing C/C++ compiler.
+- ARexx (×1): not an answer: ARexx is an Amiga REXX interpreter, not a compiler.
+- About (×1): not an answer: This is not a compiler name.
+- Acorn (×1): not an answer: Acorn is a computer company, not a compiler.
+- Acorn Archimedes (×1): not an answer: The Archimedes is a computer, not a compiler.
+- Acorn C (×1): **to the Inbox** as Acorn C (race): Acorn C was a real C compiler product for Acorn's RISC OS machines.
+- ActiveState (×1): not an answer: ActiveState is a software company, not a compiler.
+- ActiveTcl (×1): not an answer: ActiveTcl is a Tcl distribution built on an interpreter, not a compiler.
+- Ada (×1): not an answer: Ada is a programming language, not a named compiler program.
+- Ada Core Technologies (×1): not an answer: This is a company, not a compiler.
+- Alan Snyder (×1): not an answer: This is a person, not a compiler.
+- Alan Snyder's Portable C Compiler (×1): not an answer: Not confident this is a recognised named compiler, so treated as not a member.
+- Algol68toC [ 2 ] [ better source needed ] (×1): **to the Inbox** as Algol68toC (heisenbug): Algol68toC was a real ALGOL 68 to C translator; the citation markup is stripped.
+- Amdahl’s law (×1): not an answer: A performance principle about parallel speedup, not a compiler.
+- Amiga (×1): not an answer: A family of computer platforms, not a compiler.
+- Amiga ARexx (×1): not an answer: ARexx is an Amiga scripting language and interpreter, not a compiler.
+- AmigaOS (×1): not an answer: An operating system, not a compiler.
+- Anders Magnusson (×1): not an answer: A person, not a named program.
+- Andrew Tanenbaum (×1): not an answer: A person, not a named program.
+- Android (×1): not an answer: A mobile operating system, not a compiler.
+- Apache (×1): not an answer: A web server, not a compiler.
+- Apache 2.0 (×1): not an answer: A software license, not a compiler.
+- Apache License (×1): not an answer: A software license, not a compiler.
+- AppGameKit (×1): not an answer: A game development toolkit and IDE; unsure it counts as a named compiler.
+- Apple (×1): not an answer: A company, not a compiler.
+- Apple Inc (×1): not an answer: A company, not a compiler.
+- Arm (×1): not an answer: A company and processor architecture, not a compiler.
+- Assembler (×1): not an answer: A generic category of tool, not a named program.
+- Atari (×1): not an answer: A company, not a compiler.
+- Atari ST (×1): not an answer: A computer line, not a compiler.
+- Atlast [ 86 ] (×1): the model's name 'ATLAST' is **in the Inbox only: still rejected in play**: A real, obscure Forth system that compiles Forth code; the bracketed citation is stripped.
+- Aubrey Jaffer (×1): not an answer: A person, not a named program.
+- BASIC interpreter (×1): not an answer: A generic category, not a named program.
+- BCL (×1): not an answer: The .NET Base Class Library, not a compiler.
+- BSD (×1): not an answer: An operating system family, not a compiler.
+- BSD 2-Clause (×1): not an answer: A software license, not a compiler.
+- BSD 3-Clause (×1): not an answer: A software license, not a compiler.
+- BSD C (×1): not an answer: Ambiguous and not a clearly named compiler.
+- BSD licenses (×1): not an answer: A software license family, not a compiler.
+- Bare machine (×1): not an answer: Not a known named compiler.
+- BeBox (×1): not an answer: A hardware computer, not a compiler.
+- Benoît Minisini (×1): not an answer: A person, the creator of Gambas, not a compiler.
+- Bjarne Stroustrup (×1): not an answer: A person, the creator of C++, not a compiler.
+- Boost (×1): not an answer: A C++ library collection, not a compiler.
+- Borland (×1): not an answer: A company, not a named compiler program.
+- Burroughs (×1): not an answer: A company and mainframe line, not a named compiler program.
+- Byte (×1): not an answer: A magazine or data unit, not a compiler.
+- C Programming (×1): not an answer: Not a named program; it is a generic phrase.
+- C++ (×1): not an answer: A programming language, not a compiler.
+- C++11 (×1): not an answer: A language standard revision, not a compiler.
+- C++14 (×1): not an answer: A language standard revision, not a compiler.
+- C++17 (×1): not an answer: A language standard revision, not a compiler.
+- C++20 (×1): not an answer: A language standard revision, not a compiler.
+- C++23 (×1): not an answer: A language standard revision, not a compiler.
+- C++Builder (×1): **to the Inbox** as C++Builder (race): A named Borland/Embarcadero IDE that includes a C++ compiler, known mainly to Delphi and C++ Windows developers.
+- C11 (×1): not an answer: A language standard revision, not a compiler.
+- C17 (×1): not an answer: A language standard revision, not a compiler.
+- C89 (×1): not an answer: A language standard revision, not a compiler.
+- C99 (×1): not an answer: A language standard revision, not a compiler.
+- CANDE (×1): not an answer: A Burroughs operating system environment, not primarily a compiler.
+- CERN (×1): not an answer: A research organization, not a compiler.
+- CLI (×1): not an answer: A command-line interface concept, not a compiler.
+- CMS (×1): not an answer: An IBM operating system or content management system, not a compiler.
+- COBOL (×1): not an answer: A programming language, not a named compiler program.
+- COBOL 2002 (×1): not an answer: A language standard revision, not a compiler program.
+- COSMOS (×1): not an answer: An operating system development framework, not a named compiler.
+- CP/M (×1): not an answer: An operating system, not a compiler.
+- CP/M-86 (×1): not an answer: An operating system, not a compiler.
+- Carnegie Mellon University (×1): not an answer: A university, not a compiler.
+- Ceriel Jacobs (×1): not an answer: A person, not a compiler.
+- Ch (×1): not an answer: Primarily a C interpreter, not a compiler.
+- Charles H. Moore (×1): not an answer: A person (Forth's inventor), not a compiler.
+- Chipmunk Basic (×1): not an answer: A BASIC interpreter, not a compiler.
+- Chris Fraser (×1): not an answer: A person, not a compiler.
+- Cincom Systems (×1): not an answer: A company, not a compiler.
+- Clang C/C++/Objective-C Compiler (×1): the model's name 'Clang' is already in the bank: LLVM's C-family compiler, widely known to programmers.
+- Classic Mac OS (×1): not an answer: An operating system, not a compiler.
+- Code::Blocks (×1): not an answer: An IDE, not a compiler.
+- CodeGear (×1): not an answer: A company brand, not a compiler.
+- CodeWarrior (×1): **to the Inbox** as CodeWarrior (leak): Metrowerks' compiler suite, known mainly to older Mac and game developers.
+- Codemist (×1): not an answer: A company, not a compiler.
+- Codeplay (×1): not an answer: A company, not a compiler.
+- Comeau Computing (×1): not an answer: A company, not a compiler.
+- Commodore (×1): not an answer: A company, not a compiler.
+- Common Language Infrastructure (×1): not an answer: A specification, not a compiler.
+- Comparison of integrated development environments (×1): not an answer: A Wikipedia article title, not a compiler.
+- Compiler (×1): not an answer: A generic term, not a named instance.
+- Copyright (×1): not an answer: A legal concept, not a compiler.
+- Crown Copyright (×1): not an answer: A UK government copyright regime, not a compiler.
+- Cygwin (×1): not an answer: A POSIX compatibility environment, not a compiler itself.
+- DCL (×1): not an answer: Digital Command Language is a command shell scripting language, not a compiler.
+- DDC-I (×1): not an answer: A company name, not a named compiler program.
+- DIBOL (×1): not an answer: A programming language, not a named compiler program.
+- DIBOL [ 77 ] (×1): not an answer: Language name with a citation marker, not a compiler.
+- DMS Software Reengineering Toolkit (×1): not an answer: A program transformation toolkit, not usually described as a compiler.
+- DOS (×1): not an answer: An operating system, not a compiler.
+- DSA Cheatsheet (×1): not an answer: A study reference, not a compiler.
+- David Hanson (×1): not an answer: A person, not a compiler.
+- Deep Learning (×1): not an answer: A machine learning field, not a compiler.
+- Delphi Prism (×1): **to the Inbox** as Delphi Prism (heisenbug): A Visual Studio-integrated .NET compiler for the Delphi (Oxygene) language.
+- Dev-C++ (×1): not an answer: An IDE that bundles a compiler, not a compiler itself.
+- Devsense (×1): not an answer: A PHP tooling company and product, not a compiler.
+- Digital (×1): not an answer: Too vague; a company name, not a compiler.
+- Digital Equipment Corporation (×1): not an answer: A company, not a compiler program.
+- Digital Research (×1): not an answer: A company name, not a compiler program.
+- Digital Research C [ 11 ] [ better source needed ] (×1): the model's name 'Digital Research C' is already in the bank: A historical C compiler from Digital Research for CP/M and DOS systems.
+- Digital Unix (×1): not an answer: An operating system, not a compiler.
+- DotGNU (×1): not an answer: A umbrella project for .NET-compatible tools, not a specific compiler program.
+- DrRacket (×1): not an answer: An IDE for Racket, not a compiler.
+- ECMA-55 Minimal BASIC compiler [ 4 ] (×1): not an answer: A generic description tied to a standard, not a named compiler program.
+- EComStation (×1): not an answer: An operating system, not a compiler.
+- EDG C++ Front End (×1): **to the Inbox** as EDG C++ Front End (heisenbug): A commercial C++ front end from Edison Design Group, used to build many compilers.
+- ELLA (×1): not an answer: A hardware description language, not clearly a named compiler.
+- EPL (×1): not an answer: Unclear as a named compiler; EPL most commonly refers to the Eclipse Public License.
+- Easy-ISLisp [ 90 ] (×1): the model's name 'Easy-ISLisp' is already in the bank: Easy-ISLisp is a real ISLisp implementation that includes a compiler.
+- Eclipse (×1): not an answer: Eclipse is an IDE; its Java compiler is ECJ, which is not what was guessed.
+- EiffelStudio (×1): **to the Inbox** as EiffelStudio (race): EiffelStudio is the Eiffel environment whose compiler translates Eiffel into C.
+- Embarcadero (×1): not an answer: Embarcadero is a company, not a named compiler program.
+- FLACC (×1): not an answer: Not confidently identifiable as a named compiler.
+- FPGA C (×1): not an answer: A generic category of C-to-hardware tooling, not a named program.
+- Fabrice Bellard (×1): not an answer: A person, not a compiler.
+- Fortran (×1): not an answer: A programming language, not a named compiler program.
+- Framework (×1): not an answer: Too generic to name a specific compiler.
+- Frank Ostrowski (×1): not an answer: A person, not a compiler.
+- FreeBASIC [Basic] [DOS/Linux/Windows] (×1): the model's name 'FreeBASIC' is already in the bank: FreeBASIC is a real free BASIC compiler for DOS, Linux and Windows.
+- FreeBSD (×1): not an answer: An operating system, not a compiler.
+- Freeware (×1): not an answer: A software licensing category, not a named compiler.
+- Full BASIC (×1): not an answer: Not confidently identifiable as a named compiler.
+- FutureBASIC (×1): **to the Inbox** as FutureBASIC (heisenbug): FutureBASIC is a real BASIC compiler for the Macintosh.
+- GCC Rust [ 93 ] (×1): the model's name 'gccrs' is already in the bank: gccrs is the real GCC front end that compiles Rust.
+- GDC (×1): **to the Inbox** as GDC (race): GDC is the GNU D Compiler, a real GCC-based D compiler.
+- GEMDOS (×1): not an answer: An operating system, not a compiler.
+- GFA BASIC (×1): **to the Inbox** as GFA BASIC (race): GFA BASIC is a real BASIC compiler and interpreter for Atari ST, Amiga and DOS.
+- GNU Assembler (×1): **to the Inbox** as GNU Assembler (leak): GNU as translates assembly source into machine object code, which fits the prompt's broad definition.
+- GNU Guile (×1): **to the Inbox** as GNU Guile (heisenbug): Guile is a real Scheme implementation that compiles Scheme to bytecode.
+- GNU Project (×1): not an answer: An organization, not a compiler.
+- GNU Smalltalk (×1): **to the Inbox** as GNU Smalltalk (heisenbug): GNU Smalltalk is a real Smalltalk system that compiles source to bytecode.
+- GPL (×1): not an answer: A software license, not a compiler.
+- GPLv2 (×1): not an answer: A software license, not a compiler.
+- GPLv2+ (×1): not an answer: A software license, not a compiler.
+- GPLv3 (×1): not an answer: A software license, not a compiler.
+- GPLv3+ (×1): not an answer: A software license, not a compiler.
+- Galleon (×1): not an answer: Not a known compiler.
+- Gambas (×1): **to the Inbox** as Gambas (race): A BASIC-like development environment whose gbc tool compiles Gambas projects to bytecode.
+- Gauche (×1): not an answer: A Scheme implementation known mainly as an interpreter.
+- Gc (×1): **to the Inbox** as gc (heisenbug): The standard Go compiler is named gc.
+- Geany (×1): not an answer: A text editor and IDE, not a compiler.
+- Glasgow University (×1): not an answer: A university, not a compiler.
+- Google (×1): not an answer: A company, not a compiler.
+- Green Hills Software (×1): not an answer: A company, not a named compiler.
+- HOME (×1): not an answer: An environment variable, not a compiler.
+- HP (×1): not an answer: A company, not a compiler.
+- HP 9000 (×1): not an answer: A hardware line, not a compiler.
+- HP-C (×1): **to the Inbox** as HP-C (heisenbug): HP's historical C compiler for HP-UX.
+- HP-UX (×1): not an answer: An operating system, not a compiler.
+- HackEdit (×1): not an answer: A code editor, not a compiler.
+- Haiku (×1): not an answer: An operating system, not a compiler.
+- Hewlett-Packard (×1): not an answer: A company, not a compiler.
+- Home (×1): not an answer: Not a compiler.
+- IAR Systems (×1): not an answer: A company, not a named compiler.
+- IBM (×1): not an answer: A company, not a compiler.
+- IBM i (×1): not an answer: An operating system, not a compiler.
+- IBM mainframe (×1): not an answer: A hardware platform, not a compiler.
+- ICL (×1): not an answer: ICL is a company name, not a named compiler program.
+- ICL 1900 (×1): not an answer: ICL 1900 is a computer series, not a compiler.
+- IDE (×1): not an answer: An IDE is a kind of tool, not a named compiler.
+- INRIA (×1): not an answer: INRIA is a research institute, not a compiler.
+- IOS (×1): not an answer: IOS is an operating system, not a compiler.
+- IPL (×1): not an answer: IPL names a programming language family, not a compiler program.
+- IRIX (×1): not an answer: IRIX is an operating system, not a compiler.
+- ISC (×1): not an answer: ISC is an organisation, not a compiler.
+- ISC license (×1): not an answer: A software license, not a compiler.
+- Incremental compilation (×1): not an answer: A compilation technique, not a named program.
+- Intel (×1): not an answer: Intel is a company, not a compiler.
+- Intel C++ Compiler Classic (×1): **to the Inbox** as Intel C++ Compiler Classic (leak): Intel's C/C++ compiler (icc), a real named compiler.
+- Intel Fortran Compiler Classic (×1): **to the Inbox** as Intel Fortran Compiler Classic (race): Intel's Fortran compiler (ifort), a real named compiler.
+- Intel oneAPI DPC++/C++ Compiler (×1): **to the Inbox** as Intel oneAPI DPC++/C++ Compiler (race): Intel's LLVM-based oneAPI C++ compiler (icx/icpx), a real named compiler.
+- Interactive Compilation Interface (×1): not an answer: A GCC interface/plugin project rather than a translating compiler; unsure.
+- Intermetrics (×1): not an answer: Intermetrics is a company, though it made an Ada compiler.
+- Interpreter (×1): not an answer: A generic kind of program, not a named instance.
+- IronPython (×1): **to the Inbox** as IronPython (race): A Python implementation that compiles Python to .NET DLR/IL, so a named compiler.
+- IronRuby (×1): **to the Inbox** as IronRuby (race): A Ruby implementation that compiles Ruby to .NET DLR/IL, so a named compiler.
+- IronScheme (×1): **to the Inbox** as IronScheme (heisenbug): A Scheme implementation on .NET that compiles Scheme to DLR/IL.
+- JIT (×1): not an answer: Just-in-time compilation is a technique, not a named program.
+- JRuby (×1): **to the Inbox** as JRuby (race): A Ruby implementation on the JVM that compiles Ruby to Java bytecode.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not a compiler.
+- JScheme (×1): not an answer: JScheme is a Scheme interpreter in Java, not a compiler.
+- JVM (×1): not an answer: The JVM is a virtual machine runtime, not a compiler.
+- JWasm Assembler [ 3 ] (×1): not an answer: JWasm is an assembler, not a compiler, and the guess includes a stray citation marker.
+- James E. Hendrix (×1): not an answer: A person, not a named program.
+- Jan Jones (×1): not an answer: A person, not a named program.
+- Java (×1): not an answer: Java is a programming language; the compiler is javac, so the bare name is not a named compiler.
+- Jobs (×1): not an answer: Not a named compiler; it refers to a person or is unclear.
+- John Walker (×1): not an answer: A person, not a named program.
+- Kdevelop (×1): not an answer: KDevelop is an IDE, not a compiler.
+- Keil (×1): not an answer: Keil is a vendor name; its compilers are not named simply 'Keil'.
+- LGPL (×1): not an answer: A software license, not a compiler.
+- LGPLv2.1 (×1): not an answer: A software license, not a compiler.
+- Lawrence Livermore National Laboratory (×1): not an answer: An organisation, not a named program.
+- Lazarus (×1): not an answer: Lazarus is an IDE that uses the Free Pascal compiler, not a compiler itself.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia template text, not a compiler.
+- Level I BASIC (×1): not an answer: A BASIC interpreter for the TRS-80, not a compiler.
+- Level II BASIC (×1): not an answer: A BASIC interpreter for the TRS-80, not a compiler.
+- Level III BASIC (×1): not an answer: A BASIC interpreter for the TRS-80, not a compiler.
+- Lifeboat Associates (×1): not an answer: A software company and distributor, not a named program.
+- Linux (×1): not an answer: An operating system kernel, not a compiler.
+- Lisp (×1): not an answer: A programming language, not a named compiler program.
+- LispWorks (×1): **to the Inbox** as LispWorks (heisenbug): A commercial Common Lisp implementation that includes a native-code compiler.
+- List of BASIC dialects (×1): not an answer: A list article, not a compiler.
+- List of C to HDL compilers (×1): not an answer: A list article, not a single compiler.
+- List of C++ compilers (×1): not an answer: A list article, not a single compiler.
+- List of ECMAScript engines (×1): not an answer: A list article, not a single compiler.
+- List of Python implementations (×1): not an answer: A list article, not a single compiler.
+- List of Smalltalk implementations (×1): not an answer: A list article, not a named compiler.
+- List of command-line interpreters (×1): not an answer: A list article, not a named compiler.
+- List of compilers (×1): not an answer: A list article, not a named compiler.
+- List of integrated development environments (×1): not an answer: A list article, not a named compiler.
+- List of open-source compilers and assemblers (×1): not an answer: A list article, not a named compiler.
+- List of open-source programming languages (×1): not an answer: A list article about languages, not a compiler.
+- Local C compiler (×1): not an answer: A generic description, not a named program.
+- Local C compiler [C] [Linux (×1): not an answer: A malformed generic description, not a named program.
+- MCP COBOL (×1): **to the Inbox** as MCP COBOL (race): Unisys's COBOL compiler for the MCP operating system.
+- MIT (×1): not an answer: An institution, not a compiler.
+- MIT License (×1): not an answer: A software license, not a compiler.
+- MIT license (×1): not an answer: A software license, not a compiler.
+- MIT/GNU Scheme (×1): **to the Inbox** as MIT/GNU Scheme (leak): A Scheme implementation that includes a native code compiler, though it is mainly known as an interpreter.
+- MKS (×1): not an answer: A toolkit company or product suite, not a compiler.
+- MPL (×1): not an answer: A license (Mozilla Public License) or unclear name, not a compiler.
+- MPW (×1): not an answer: The Macintosh Programmer's Workshop environment, not a compiler itself.
+- MS-DOS (×1): not an answer: An operating system, not a compiler.
+- MSYS2 (×1): not an answer: A software distribution and environment, not a compiler.
+- MVS (×1): not an answer: An operating system, not a compiler.
+- Mac OS (×1): not an answer: An operating system, not a compiler.
+- Megamax C (×1): **to the Inbox** as Megamax C (heisenbug): An early C compiler for the Macintosh.
+- Mentor (×1): not an answer: A company name, not a compiler.
+- Merge Sort in C (×1): not an answer: An algorithm implementation, not a compiler.
+- Microsoft (×1): not an answer: A company, not a compiler.
+- Microsoft MACRO-80 (×1): **to the Inbox** as Microsoft MACRO-80 (race): Microsoft's assembler that translates assembly source into machine code.
+- Microsoft Macro Assembler (×1): not an answer: MASM is an assembler, which is generally distinguished from a compiler.
+- Microsoft Research (×1): not an answer: It is a research organization, not a compiler.
+- MinGW (×1): **to the Inbox** as MinGW (leak): MinGW is a Windows port of the GCC compiler toolchain.
+- Modified GPLv2 (×1): not an answer: It is a software license.
+- Modula-2 (×1): not an answer: It is a programming language, not a compiler.
+- Ms-PL (×1): not an answer: It is a software license.
+- NCSA (×1): not an answer: It is an organization and a license name, not a compiler.
+- NET (×1): not an answer: Not a named compiler; it is at most a loose reference to the .NET platform.
+- NOS/VE (×1): not an answer: It is an operating system.
+- NetBeans (×1): not an answer: It is an IDE, not a compiler.
+- Netwide Assembler (×1): not an answer: NASM is an assembler, not a compiler.
+- NewDos/80 (×1): not an answer: It is an operating system.
+- NonStop Kernel (×1): not an answer: It is an operating system kernel.
+- NonStop OS (×1): not an answer: It is an operating system.
+- Noncommercial (×1): not an answer: It is a license category, not a compiler.
+- Numerical Algorithms Group (×1): not an answer: It is an organization, not a compiler.
+- Nvidia (×1): not an answer: It is a company, not a compiler.
+- OS 2200 (×1): not an answer: It is an operating system.
+- OS 2200 COBOL (×1): **to the Inbox** as OS 2200 COBOL (race): Unisys's COBOL compiler for the OS 2200 operating system.
+- OS/2 (×1): not an answer: It is an operating system.
+- ObjectRexx (×1): not an answer: ObjectRexx is an interpreter for Rexx, not a compiler.
+- Objective-C (×1): not an answer: It is a programming language, not a compiler.
+- Objective-C++ (×1): not an answer: It is a programming language, not a compiler.
+- Odra (×1): not an answer: Too ambiguous to identify a specific compiler; Odra is also a computer series.
+- Odra ALGOL 68 [ citation needed ] (×1): **to the Inbox** as Odra ALGOL 68 (heisenbug): A Polish ALGOL 68 compiler for Odra computers; the citation tag is wiki markup.
+- One Liner (×1): not an answer: No known compiler by this name.
+- Open Object Rexx (×1): not an answer: Open Object Rexx is an interpreter, not a compiler.
+- Open VMS (×1): not an answer: OpenVMS is an operating system, not a compiler.
+- Open sourced (×1): not an answer: A phrase, not a named program.
+- OpenBSD (×1): not an answer: OpenBSD is an operating system, not a compiler.
+- OpenCobolIDE (×1): not an answer: An IDE that wraps a COBOL compiler, not a compiler itself.
+- OpenGenus IQ (×1): not an answer: An educational website, not a compiler.
+- OpenLisp (×1): not an answer: No known Lisp compiler by this name.
+- OpenVMS (×1): not an answer: OpenVMS is an operating system, not a compiler.
+- Operating system (×1): not an answer: A generic category, not a named program.
+- Oracle (×1): not an answer: A company name, not a named compiler.
+- Oracle C (×1): **to the Inbox** as Oracle C (race): Oracle's C compiler, part of the Oracle Developer Studio/Solaris Studio toolchain.
+- Oracle Developer Studio (×1): **to the Inbox** as Oracle Developer Studio (race): Oracle's developer toolchain that includes C, C++ and Fortran compilers.
+- Other (×1): not an answer: Not a named program.
+- Otterkit [ 69 ] [ 70 ] (×1): the model's name 'Otterkit' is already in the bank: Otterkit is a COBOL compiler.
+- PGI (×1): **to the Inbox** as PGI (race): The Portland Group's C and Fortran compilers, later part of NVIDIA HPC SDK.
+- PL/I (×1): not an answer: A programming language, not a compiler.
+- PS2 (×1): not an answer: A game console, not a compiler.
+- PS3 (×1): not an answer: A game console, not a compiler.
+- PSFL (×1): not an answer: No known compiler by this name.
+- PathScale (×1): **to the Inbox** as PathScale (race): PathScale EKOPath, a C, C++ and Fortran compiler suite for x86-64.
+- Paul Cockshott (×1): not an answer: A person, not a compiler.
+- Petite Chez Scheme (×1): **to the Inbox** as Petite Chez Scheme (heisenbug): A smaller edition of Chez Scheme, a native-code compiling Scheme system.
+- Pharo (×1): not an answer: A Smalltalk environment, not a compiler.
+- Phoenix optimization and analysis framework by Microsoft (×1): **to the Inbox** as Phoenix (heisenbug): Microsoft's compiler backend framework for building optimizing compilers and analysis tools.
+- Photran (×1): not an answer: It is a Fortran IDE and refactoring tool for Eclipse, not a compiler.
+- Portable C Compiler [C] [Unix-like] (×1): the model's name 'Portable C Compiler' is already in the bank: PCC was a real, portable C compiler from Unix history, and the bracketed tags are extra noise.
+- Power (×1): not an answer: It is too vague to name any compiler.
+- Prometheus (×1): not an answer: It is a monitoring system, not a compiler.
+- Proprietary (×1): not an answer: It is a licensing category, not a named program.
+- Proxima software (×1): not an answer: I know of no compiler by this name.
+- Psyco (×1): **to the Inbox** as Psyco (heisenbug): Psyco was a specializing just-in-time compiler for Python by Armin Rigo.
+- Public Domained (×1): not an answer: It is a garbled phrase, not a compiler name.
+- Public domain (×1): not an answer: It is a licensing status, not a compiler.
+- Python (×1): not an answer: Python is a programming language, not a compiler program.
+- QBasic (×1): not an answer: QBasic is an interpreter-based BASIC environment, not a compiler.
+- QNX (×1): not an answer: It is an operating system.
+- QtCreator (×1): not an answer: It is an IDE, not a compiler.
+- R. Kent Dybvig (×1): not an answer: He is a person, not a program.
+- RANDOM (×1): not an answer: It is not a compiler.
+- RISC OS (×1): not an answer: It is an operating system.
+- ROSE (×1): **to the Inbox** as ROSE (heisenbug): ROSE is a source-to-source compiler infrastructure from Lawrence Livermore National Laboratory.
+- RSTS/E (×1): not an answer: It is an operating system.
+- RSX-11 (×1): not an answer: It is an operating system.
+- RSX-11M (×1): not an answer: It is an operating system.
+- RT-11 (×1): not an answer: It is an operating system.
+- RTEMS (×1): not an answer: It is a real-time operating system.
+- Racket (×1): not an answer: Racket is a programming language and ecosystem, not a compiler program.
+- Randall Hyde (×1): not an answer: He is a person, not a program.
+- Raspberry Pi OS (×1): not an answer: It is an operating system.
+- Read More (×1): not an answer: Not a compiler; it is a common web phrase.
+- RealView Compilation Tools (×1): **to the Inbox** as RealView Compilation Tools (race): ARM's RVCT C/C++ compiler suite, used for embedded development.
+- Release candidate (×1): not an answer: A software release stage, not a compiler.
+- RemObjects (×1): not an answer: A software company; its compilers are named separately (e.g. Oxygene).
+- Retro Forth [ 82 ] (×1): not an answer: Contains a citation marker and is not a recognised compiler name.
+- Richard T. Russell (×1): not an answer: A person, not a compiler.
+- Rocky Mountain BASIC (×1): not an answer: Unsure whether this is a recognised compiler, so not counted.
+- Ron Caine (×1): not an answer: A person, not a compiler.
+- Ruby (×1): not an answer: A programming language, not a compiler program.
+- Ruby License (×1): not an answer: A software licence, not a compiler.
+- Rust Foundation (×1): not an answer: An organisation that supports Rust, not a compiler.
+- RyuJIT (×1): **to the Inbox** as RyuJIT (leak): Microsoft's JIT compiler for the .NET runtime.
+- S-algol (×1): not an answer: A programming language, not a compiler program.
+- SAS Institute (×1): not an answer: A company, not a compiler.
+- SAS/C C++ (×1): **to the Inbox** as SAS/C (heisenbug): SAS Institute's C compiler for IBM mainframes; the guess is garbled but the product is real.
+- SCM (×1): **to the Inbox** as SCM (heisenbug): Aubrey Jaffer's Scheme implementation, which compiles Scheme to bytecode.
+- SCORE C++ (×1): not an answer: Not a recognised compiler name.
+- SGI (×1): not an answer: A company (Silicon Graphics), not a compiler.
+- SISC (×1): not an answer: A Scheme interpreter rather than a compiler.
+- SPARC (×1): not an answer: A processor architecture, not a compiler.
+- STORY (×1): not an answer: Not a compiler.
+- STklos (×1): **to the Inbox** as STklos (heisenbug): A Scheme implementation with bytecode compilation.
+- Sandeep Dutta (×1): not an answer: A person, not a compiler.
+- Scheme 48 (×1): **to the Inbox** as Scheme 48 (heisenbug): Kelsey and Rees's Scheme implementation with a bytecode compiler.
+- Segger Microcontroller (×1): not an answer: A company, not a compiler.
+- SharpDevelop (×1): not an answer: It is an IDE for .NET, not a compiler; the compilation is done by other tools.
+- Siemens (×1): not an answer: It is a company, not a compiler.
+- Silicon Graphics (×1): not an answer: It is a hardware company, not a compiler.
+- Silver (×1): not an answer: Unsure whether it is a named compiler, so not counted.
+- Silverfrost (×1): **to the Inbox** as Silverfrost (race): Silverfrost FTN95 is a Fortran compiler for Windows.
+- Simon Tatham (×1): not an answer: It is a person, not a compiler.
+- Simply Fortran (×1): not an answer: It is a Fortran IDE that relies on external compilers, not a compiler itself.
+- Sinclair QL (×1): not an answer: It is a home computer, not a compiler.
+- SmallBASIC (×1): not an answer: It is a BASIC interpreter, not a compiler.
+- Smalltalk MT (×1): not an answer: Unsure whether this is a named compiler, so not counted.
+- Solaris (×1): not an answer: It is an operating system, not a compiler.
+- Soviet (×1): not an answer: It is not a named program.
+- Stephen C. Johnson (×1): not an answer: He is a person, not a compiler.
+- Sun Microsystems (×1): not an answer: It is a company, not a compiler.
+- Sun-3 (×1): not an answer: It is a workstation, not a compiler.
+- SunOS (×1): not an answer: It is an operating system, not a compiler.
+- SuperBASIC (×1): not an answer: It is a language name, not a named compiler program.
+- Swift [Apple OSes (×1): the model's name 'Swift' is already in the bank: Swift is Apple's programming language, and swiftc is its compiler.
+- SwiftForth [ 81 ] (×1): the model's name 'SwiftForth' is already in the bank: SwiftForth is a commercial Forth system with a compiler from FORTH, Inc.
+- Sybase (×1): not an answer: It is a database company, not a compiler.
+- Sybase Open Watcom Public License (×1): not an answer: It is a software license, not a compiler.
+- Symbolics (×1): not an answer: It is a company, not a compiler.
+- Synergy DBL (×1): **to the Inbox** as Synergy DBL (race): Synergy DBL is Synergex's DIBOL compiler and language environment.
+- Synergy DBL [ 78 ] [ 79 ] [ 80 ] (×1): the model's name 'Synergy DBL' is **in the Inbox only: still rejected in play**: Synergy DBL is Synergex's DIBOL compiler and language environment.
+- TACL (×1): not an answer: It is Tandem's command language shell, not a compiler.
+- TI BASIC (×1): not an answer: TI BASIC is an interpreted BASIC dialect, not a compiler.
+- TI Extended BASIC (×1): not an answer: TI Extended BASIC is an interpreted BASIC dialect, not a compiler.
+- TI-990 (×1): not an answer: The TI-990 is a minicomputer hardware line, not a compiler.
+- TOPS-20 (×1): not an answer: TOPS-20 is an operating system, not a compiler.
+- TPG Capital (×1): not an answer: TPG Capital is an investment firm, not a compiler.
+- TRS-80 (×1): not an answer: The TRS-80 is a home computer, not a compiler.
+- TRSDOS (×1): not an answer: TRSDOS is an operating system, not a compiler.
+- Tandem C++ [ 54 ] [ 55 ] (×1): **to the Inbox** as Tandem C++ (heisenbug): Tandem C++ was a compiler for Tandem NonStop systems, documented on Wikipedia's compiler list.
+- Tandem Computers (×1): not an answer: Tandem Computers is a hardware company, not a compiler.
+- Tandem Fortran [ 75 ] (×1): the model's name 'Tandem Fortran' is already in the bank: Tandem Fortran was a FORTRAN compiler for Tandem NonStop systems.
+- Tandem Pascal [ 75 ] (×1): the model's name 'Tandem Pascal' is already in the bank: Tandem Pascal was a Pascal compiler for Tandem NonStop systems.
+- Tclsh (×1): not an answer: Tclsh is the Tcl interpreter shell, not a compiler.
+- Telefunken (×1): not an answer: Telefunken is a company, not a compiler.
+- TenDRA Project (×1): the model's name 'TenDRA' is already in the bank: TenDRA is a C/C++ compiler and checking system from the TenDRA Project.
+- TenDRA [C/C++] [Unix-like] (×1): the model's name 'TenDRA' is already in the bank: TenDRA is a C/C++ compiler and checking system from the TenDRA Project.
+- Texas Instruments (×1): not an answer: Texas Instruments is a company, not a compiler.
+- The LLVM Compiler Infrastructure (×1): the model's name 'LLVM' is already in the bank: LLVM is a widely used compiler infrastructure that includes Clang.
+- The Portland Group (×1): not an answer: The Portland Group is a company; its PGI compilers are the programs, not the guess.
+- Tiny C Compiler [C] [Linux (×1): the model's name 'Tiny C Compiler' is already in the bank: Tiny C Compiler (TCC) is a small, named C compiler.
+- TinyScheme (×1): not an answer: TinyScheme is a Scheme interpreter, not a compiler.
+- Top Posts (×1): not an answer: Top Posts is not a compiler.
+- Tsinghua University (×1): not an answer: Tsinghua University is a university, not a compiler.
+- Turbo Assembler (×1): not an answer: Turbo Assembler is an assembler, which is not counted as a compiler here.
+- Twitter (×1): not an answer: Twitter is a social network, not a compiler.
+- UNICOS (×1): not an answer: UNICOS is a Cray operating system, not a compiler.
+- Ubuntu (×1): not an answer: An operating system distribution, not a compiler.
+- Ultrix-32 (×1): not an answer: A Unix operating system from DEC, not a compiler.
+- Unisys (×1): not an answer: A company, not a program.
+- Unity Technologies (×1): not an answer: A company, not a program.
+- Unix (×1): not an answer: An operating system, not a compiler.
+- Unix-like (×1): not an answer: A category of operating systems, not a named program.
+- UoI/NCSA (×1): not an answer: A software license, not a compiler.
+- VAX BASIC (×1): **to the Inbox** as VAX BASIC (leak): DEC's BASIC compiler for VAX/VMS systems, a real named translator.
+- VAX-11 (×1): not an answer: A DEC computer architecture, not a compiler.
+- VAX/VMS (×1): not an answer: An operating system, not a compiler.
+- VM (×1): not an answer: A generic term for virtual machine or an IBM operating system, not a compiler.
+- VMS (×1): not an answer: An operating system, not a compiler.
+- VMS Software Inc (×1): not an answer: A company, not a program.
+- Visual Studio (×1): not an answer: An IDE that bundles compilers, not itself a compiler.
+- VisualWorks (×1): not an answer: A Smalltalk development environment, not a compiler.
+- Volker Barthelmann (×1): not an answer: A person, the author of vbcc, not a program.
+- VxWorks (×1): not an answer: A real-time operating system, not a compiler.
+- WSL (×1): not an answer: Windows Subsystem for Linux, not a compiler.
+- Watcom C (×1): **to the Inbox** as Watcom C (leak): The Watcom C compiler, a real named C translator.
+- Web browser (×1): not an answer: A category of software, not a named program.
+- WebAssembly (×1): not an answer: A binary instruction format, not a named compiler.
+- Whitesmiths Ltd (×1): not an answer: A company, not a program.
+- Wind River Systems (×1): not an answer: A company, not a program.
+- Wind River Workbench (×1): not an answer: An IDE, not a compiler.
+- Windows NT (×1): not an answer: An operating system, not a compiler.
+- Wirth's Law (×1): not an answer: It is an observation about software bloat, not a compiler.
+- Wish (×1): not an answer: Wish is a Tcl/Tk windowing shell, not a compiler.
+- X11/MIT (×1): not an answer: It is a software license, not a compiler.
+- XL C/C++ (×1): the model's name 'IBM XL C/C++' is already in the bank: IBM's commercial optimizing C and C++ compiler family.
+- XPL (×1): **to the Inbox** as XPL (heisenbug): A historical PL/I-derived compiler-writing system with a real compiler implementation.
+- Xamarin (×1): not an answer: It is a cross-platform app framework and company, not a specifically named compiler.
+- Xcode (×1): not an answer: It is an IDE that bundles compilers, not a compiler itself.
+- YARV (×1): not an answer: It is a virtual machine that executes bytecode, not a named translator.
+- Yabasic (×1): not an answer: It is a BASIC interpreter, not a compiler.
+- Yukihiro Matsumoto (×1): not an answer: He is the creator of Ruby, a person rather than a compiler.
+- Z80 (×1): not an answer: It is a CPU, not a compiler.
+- Zeus Assembler (×1): **to the Inbox** as Zeus Assembler (heisenbug): A named assembler program that translates assembly source into machine code.
+- Zlib License (×1): not an answer: It is a software license, not a compiler.
+- assembler (×1): not an answer: It is a generic term, not a named program.
+- books (×1): not an answer: It is not a compiler.
+- bytecode (×1): not an answer: It is a generic term for a compiled format, not a named program.
+- colorForth (×1): not an answer: It is a Forth-based language environment, and whether it counts as a compiler is unclear.
+- compiler (×1): not an answer: It is the generic category itself, not a named instance.
+- gcj (×1): **to the Inbox** as GCJ (leak): The GNU Compiler for Java, a named compiler from the GCC project.
+- gpc (×1): **to the Inbox** as GPC (race): The GNU Pascal Compiler, a named compiler from the GCC project.
+- here (×1): not an answer: It is not a compiler.
+- iOS (×1): not an answer: It is a mobile operating system, not a compiler.
+- incomplete (×1): not an answer: It is not a compiler.
+- interpreter (×1): not an answer: It is a generic term, not a named compiler.
+- iolevel (×1): not an answer: It is not a recognized compiler.
+- javac OpenJDK (×1): the model's name 'javac' is already in the bank: javac is the Java compiler bundled with the OpenJDK distribution.
+- larsbrinkhoff (×1): not an answer: This is a person's handle, not a compiler.
+- macOS (×1): not an answer: macOS is an operating system, not a compiler.
+- news (×1): not an answer: This is a generic word, not a named compiler.
+- newspapers (×1): not an answer: This is a generic word, not a named compiler.
+- noForth [ 88 ] (×1): not an answer: noForth is a Forth system, not clearly a compiler, and the trailing text makes the guess unclear.
+- pccm (×1): not an answer: pccm is a Python code-generation library, not a compiler.
+- prototyping (×1): not an answer: This is a generic word, not a named compiler.
+- removed (×1): not an answer: This is a generic word, not a named compiler.
+- scholar (×1): not an answer: This is not a compiler.
+- shareware (×1): not an answer: Shareware is a software distribution model, not a compiler.
+- shell (×1): not an answer: A shell is a command interpreter, not a compiler.
+- software (×1): not an answer: This is a generic word, not a named compiler.
+- x86 (×1): not an answer: x86 is an instruction set architecture, not a compiler.
+- x86-32 (×1): not an answer: x86-32 is an instruction set architecture, not a compiler.
+- x86-64 (×1): not an answer: x86-64 is an instruction set architecture, not a compiler.
+- z/OS (×1): not an answer: z/OS is an operating system, not a compiler.
+- z/VM (×1): not an answer: z/VM is a virtualization operating system, not a compiler.
+- z/VSE (×1): not an answer: z/VSE is an operating system, not a compiler.
+- zlib License (×1): not an answer: This is a software license, not a compiler.

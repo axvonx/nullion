@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_continuous_integration_software",
+   "why": "Wikipedia comparison table of CI software, hosted and self-hosted (name, platform, license, builders). Not confirmed: the page didn't come up in search, only a link to it from another page."
+  },
+  {
+   "url": "https://github.com/ligurio/awesome-ci",
+   "why": "Main maintained awesome-list of CI services and tools, about 4k stars. Lists hosted CI services and self-hosted/open-source CI servers."
+  },
+  {
+   "url": "https://raw.githubusercontent.com/watson/ci-info/master/vendors.json",
+   "why": "Source-code table (JSON) of every CI vendor the ci-info npm package can detect, with names and constants. Easy to parse. URL not confirmed: it comes from a Kotlin port's README, which says its file is a 1:1 copy of this one."
+  },
+  {
+   "url": "https://github.com/watson/ci-info",
+   "why": "Upstream ci-info README with a table of supported CI vendors, e.g. Travis CI, AppVeyor, Vercel, Woodpecker."
+  },
+  {
+   "url": "https://docs.rs/crate/ci_info/0.14.3/source/src/types.rs",
+   "why": "Rust ci_info crate source: an enum listing every CI vendor it detects. A second source-code table to cross-check against."
+  },
+  {
+   "url": "https://github.com/pditommaso/awesome-ci",
+   "why": "Another curated list of CI services. Useful for finding names the other lists miss."
+  }
+ ]
+}

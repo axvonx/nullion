@@ -14,6 +14,13 @@ A named kind of chart, plot or data-visualization graphic: a standard way of map
 - statistical and quality-control charts: Pareto chart, control chart, funnel plot, forest plot, Bland-Altman plot, scree plot
 - project and schedule charts: Gantt chart, burndown chart, waterfall chart, bullet chart
 
+## Main sources
+- Charts: general chart designs (130 names new to the bank)
+- Quality control tools: Pareto and control chart designs (39 names new to the bank)
+- Statistical charts and diagrams: statistical plot designs (34 names new to the bank)
+- Meta-analysis: funnel and forest plots (25 names new to the bank)
+- plotly/plotly.js/src/traces: bar and pie trace types (15 names new to the bank)
+
 ## In
 - Named chart or plot designs from any field, such as statistics, finance, medicine, engineering or project management.
 - Common variants with their own names (stacked bar chart, grouped bar chart, 3D pie chart, normalized area chart).

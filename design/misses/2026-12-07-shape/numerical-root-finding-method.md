@@ -1,0 +1,135 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## numerical-root-finding-method · Name a numerical root-finding method
+- 18,342 Entries · ×1
+- API reference · ×1
+- About MathWorld · ×1
+- Algebra · ×1
+- Are · ×1
+- Array · ×1
+- Brāhmasphuṭasiddhānta · ×1
+- Budan's · ×1
+- Building from source · ×1
+- CORDIC · ×1
+- Calculus · ×1
+- Contribute · ×1
+- Dark · ×1
+- Development · ×1
+- FFT · ×1
+- Fold · ×1
+- Foundations of Mathematics · ×1
+- Geometry · ×1
+- GitHub · ×1
+- Graph · ×1
+- Greedy · ×1
+- Heap · ×1
+- Installing · ×1
+- Iterative Methods for the Solution of Equations · ×1
+- Last Updated · ×1
+- Light · ×1
+- Limits · ×1
+- MPSolve · ×1
+- Maple · ×1
+- MathWorld · ×1
+- MathWorld Book · ×1
+- Minimax · ×1
+- Number Theory · ×1
+- Online · ×1
+- Optimization and root finding · ×1
+- PARI/GP · ×1
+- Probability and Statistics · ×1
+- PyData Sphinx Theme · ×1
+- Queue · ×1
+- Random Entry · ×1
+- Recreational Mathematics · ×1
+- Release notes · ×1
+- Root · ×1
+- Root-Finding · ×1
+- RootResults · ×1
+- SciPy · ×1
+- SciPy API · ×1
+- Scientific Python Forum · ×1
+- Skip to main content · ×1
+- Sorting · ×1
+- Sphinx · ×1
+- Stack · ×1
+- String · ×1
+- String-searching · ×1
+- System Settings · ×1
+- Terms of Use · ×1
+- Topology · ×1
+- Tree · ×1
+- Trie · ×1
+- User Guide · ×1
+- Weisstein · ×1
+- algorithm · ×1
+- algorithms · ×1
+- approximate zero · ×1
+- arbitrary-precision arithmetic · ×1
+- bit · ×1
+- category · ×1
+- circle with area 30cm^2 · ×1
+- citation needed · ×1
+- complex number · ×1
+- complex numbers · ×1
+- computational complexity · ×1
+- computer algebra systems · ×1
+- continuous · ×1
+- cubic · ×1
+- cubic equations · ×1
+- derivative · ×1
+- derivatives · ×1
+- differentiable · ×1
+- eigenvalues · ×1
+- equation · ×1
+- evaluation with preprocessing · ×1
+- fields · ×1
+- first example of such method · ×1
+- floating-point · ×1
+- free software · ×1
+- function · ×1
+- fundamental theorem of algebra · ×1
+- golden ratio · ×1
+- groups · ×1
+- https://arxiv.org/abs/2610.40660 · ×1
+- https://doi.org/10.1090/S0025-5718-1973-0329236-7 · ×1
+- https://doi.org/10.1145/321850.321860 · ×1
+- https://doi.org/10.1145/363067.363115 · ×1
+- https://mathworld.wolfram.com/Root-FindingAlgorithm.html · ×1
+- insolvability of quintic equations · ×1
+- integers · ×1
+- interpolation · ×1
+- inverse · ×1
+- irrational · ×1
+- iteration · ×1
+- iterative · ×1
+- limit · ×1
+- next brentq · ×1
+- numerical analysis · ×1
+- polynomial · ×1
+- polynomial transformations · ×1
+- polynomials · ×1
+- power method · ×1
+- previous curve_fit · ×1
+- quadratic · ×1
+- quartic · ×1
+- rate of convergence · ×1
+- real · ×1
+- real number · ×1
+- rings · ×1
+- root · ×1
+- root-finding algorithm · ×1
+- root-finding algorithms · ×1
+- roots · ×1
+- scipy.differentiate · ×1
+- scipy.interpolate · ×1
+- sequence · ×1
+- simple root · ×1
+- square-free factorization · ×1
+- tangent line · ×1
+- the roots of polynomials · ×1
+- themselves · ×1
+- wolfram.com · ×1
+- zeros · ×1
+- ©1999–2026 Wolfram Research · ×1
+

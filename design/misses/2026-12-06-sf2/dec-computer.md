@@ -1,0 +1,704 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## dec-computer · Name a Digital Equipment Corporation computer
+- 0891-155X · ×1
+- 1000A · ×1
+- 2000A · ×1
+- 200LX · ×1
+- 2100A · ×1
+- 21064A · ×1
+- 21164A · ×1
+- 21264A · ×1
+- 21264C · ×1
+- 2BSD · ×1
+- 300LX · ×1
+- 3Com · ×1
+- 3DA · ×1
+- 3PAR · ×1
+- 620LX · ×1
+- 660LX · ×1
+- 7100LC · ×1
+- 95LX · ×1
+- AGP · ×1
+- AMD · ×1
+- ANDOS · ×1
+- ARC · ×1
+- ARPANET · ×1
+- ASCII · ×1
+- ASIC · ×1
+- ATE · ×1
+- Acquisitions · ×1
+- Aero · ×1
+- Alcatel-Lucent · ×1
+- Alpha · ×1
+- AlphaServer * · ×1
+- AlphaStation * · ×1
+- AltaVista · ×1
+- Am2901 · ×1
+- Apollo Computer · ×1
+- Apollo/Domain · ×1
+- Apple Lisa · ×1
+- ArcSight · ×1
+- ArcSight † · ×1
+- Architectures · ×1
+- Archived · ×1
+- Armada · ×1
+- Aruba Networks · ×1
+- Assets · ×1
+- At archive.org · ×1
+- Atari ST · ×1
+- Atmel · ×1
+- Autonomy · ×1
+- Autonomy † · ×1
+- BATCH-11/DOS-11 · ×1
+- BSD · ×1
+- BYTE · ×1
+- Bandwidth: · ×1
+- Ben Rosen · ×1
+- Bill Hewlett · ×1
+- Bill Murto · ×1
+- Blackbird 002 · ×1
+- Brio · ×1
+- Bromium · ×1
+- Bucharest · ×1
+- Bug reports · ×1
+- Bulgaria · ×1
+- Bus details: · ×1
+- Bus protocol: · ×1
+- Business · ×1
+- C series · ×1
+- C.mmp · ×1
+- CAPS-11 · ×1
+- CEOs · ×1
+- CERN · ×1
+- CP/M · ×1
+- CPU · ×1
+- CR11 · ×1
+- CSI-DOS · ×1
+- Calculators · ×1
+- Capacity: · ×1
+- Capricorn · ×1
+- Carly Fiorina · ×1
+- Category · ×1
+- Cloud · ×1
+- CloudSystem · ×1
+- CloudSystem * · ×1
+- Color Recovery · ×1
+- Commodore Amiga · ×1
+- Commons · ×1
+- Community · ×1
+- Compaq · ×1
+- Compaq series · ×1
+- Computer buses · ×1
+- Concerto · ×1
+- Consumer · ×1
+- Contura · ×1
+- Contura Aero · ×1
+- ConvergedSystem · ×1
+- Convex Computer · ×1
+- Cross-reference · ×1
+- DAF-2020 · ×1
+- DC100 · ×1
+- DEC · ×1
+- DEC "Fonz-11 · ×1
+- DEC "Jaws-11 · ×1
+- DEC Alpha · ×1
+- DEC Alpha * · ×1
+- DEC hardware · ×1
+- DECpc · ×1
+- DECpc AXP 150 · ×1
+- DECset · ×1
+- DECtape · ×1
+- DECwriter · ×1
+- DEIMOS · ×1
+- DEMOS · ×1
+- DL11 · ×1
+- DS10 · ×1
+- DS10L · ×1
+- DS15 · ×1
+- DS20 · ×1
+- DS20E · ×1
+- DS20L · ×1
+- DS25 · ×1
+- DSM-11 · ×1
+- DVK · ×1
+- DXC Technology · ×1
+- Dagger · ×1
+- Data General · ×1
+- Datalogics · ×1
+- Datamation · ×1
+- Datanet · ×1
+- David Packard · ×1
+- DeskJet · ×1
+- Deskpro · ×1
+- Deskpro 386 · ×1
+- Desktops · ×1
+- Developer · ×1
+- Developers · ×1
+- Dimensions: · ×1
+- Directors · ×1
+- Disclaimer · ×1
+- Discontinued · ×1
+- Documentation · ×1
+- Documentation: · ×1
+- Domain/OS · ×1
+- Drive bays: · ×1
+- Duress · ×1
+- EEsof · ×1
+- EISA · ×1
+- ES40 · ×1
+- ES45 · ×1
+- ES47 [ 20 ] · ×1
+- ES80 [ 20 ] · ×1
+- EV7z · ×1
+- East Germany · ×1
+- Eastern Bloc · ×1
+- Electronika 60 · ×1
+- Electronika 85 · ×1
+- Electronika BK · ×1
+- Elite · ×1
+- Elite x3 · ×1
+- EliteBook · ×1
+- EliteDesk · ×1
+- Enclosure: · ×1
+- Enclosures · ×1
+- Enclosures: · ×1
+- Encompass · ×1
+- Envy · ×1
+- Essential · ×1
+- Evo · ×1
+- Exstream · ×1
+- Exstream † · ×1
+- FAQ & HOWTOs · ×1
+- FPU · ×1
+- Firefly · ×1
+- Floating point · ×1
+- Focus · ×1
+- Forth · ×1
+- Founders · ×1
+- FreeBSD · ×1
+- Frequencies: · ×1
+- GAMMA-11 · ×1
+- GAMMA-11 [ 41 ] · ×1
+- GS1280 [ 20 ] · ×1
+- GS140 · ×1
+- GS160 · ×1
+- GS320 · ×1
+- GS60 · ×1
+- GS60E · ×1
+- GS80 · ×1
+- GSC · ×1
+- GT40 · ×1
+- GT44 · ×1
+- Gordon Bell · ×1
+- H11 · ×1
+- HP · ×1
+- HP 12c Platinum · ×1
+- HP 17bII+ · ×1
+- HP Compaq · ×1
+- HP Compaq ** · ×1
+- HP Garage · ×1
+- HP calculators · ×1
+- HP software · ×1
+- HP-HIL · ×1
+- HP-IB · ×1
+- HP-IL · ×1
+- HP-Interex · ×1
+- HP-UX · ×1
+- Hardware · ×1
+- Heathkit · ×1
+- Heathkit H11 · ×1
+- Helion · ×1
+- Helion * · ×1
+- Hewlett-Packard · ×1
+- HiNote · ×1
+- Hungary · ×1
+- HyperX · ×1
+- IAS · ×1
+- ICE Felix · ×1
+- II · ×1
+- III · ×1
+- IRIS · ×1
+- ISBN · ×1
+- ISSN · ×1
+- IZOT-1016 · ×1
+- Indigo · ×1
+- Integral PC · ×1
+- Intel · ×1
+- Intel 80386 · ×1
+- Intel 8088 · ×1
+- Interface cards · ×1
+- Interface: · ×1
+- Interfaces: · ×1
+- Introduced: · ×1
+- Israel · ×1
+- Itanium · ×1
+- J-11 · ×1
+- J/ψ meson · ×1
+- Jaws-11 · ×1
+- JetDirect · ×1
+- Jim Harris · ×1
+- John A. Young · ×1
+- Jornada · ×1
+- Jornada 560 · ×1
+- Jupiter project · ×1
+- KB · ×1
+- Kayak · ×1
+- Ken Olsen · ×1
+- Kittyhawk · ×1
+- LA30/LA36 · ×1
+- LINC · ×1
+- LINC LINC-8 · ×1
+- LINC-8 · ×1
+- LP11 · ×1
+- LTE · ×1
+- Laptops · ×1
+- LaserJet · ×1
+- LaserJet 4 · ×1
+- Last updated: · ×1
+- Lewis E. Platt · ×1
+- Lifespan · ×1
+- LightScribe · ×1
+- Linux · ×1
+- Lite · ×1
+- Léo Apotheker · ×1
+- M407 · ×1
+- MACRO-11 · ×1
+- MASSBUSes · ×1
+- MAX · ×1
+- MB · ×1
+- MCP-1600 · ×1
+- MEDITECH · ×1
+- MERT · ×1
+- MERT [ 41 ] · ×1
+- MINC-11 · ×1
+- MIPS · ×1
+- MK-DOS · ×1
+- MONECS · ×1
+- MOSFET · ×1
+- MS-DOS · ×1
+- MSN Companion · ×1
+- MTS · ×1
+- MUMPS · ×1
+- MUSS-11 · ×1
+- Macintosh · ×1
+- MagCloud · ×1
+- MagCloud † · ×1
+- Mailing lists · ×1
+- Main article · ×1
+- Manual pages · ×1
+- Mark Hurd · ×1
+- Massbus · ×1
+- Max power: · ×1
+- Media Vault · ×1
+- Meg Whitman · ×1
+- Mem module: · ×1
+- Memory Spot · ×1
+- Mentec Inc · ×1
+- Mentec M1 · ×1
+- Mentec M100 · ×1
+- Mentec M11 · ×1
+- MicroPDP-11/53 · ×1
+- MicroPDP-11/73 · ×1
+- MicroPDP-11/93 · ×1
+- MicroVAX 2000 · ×1
+- MicroVAX 3300 · ×1
+- MicroVAX 3400 · ×1
+- MicroVAX 3500 · ×1
+- MicroVAX 3600 · ×1
+- MicroVAX 3800 · ×1
+- MicroVAX 3900 · ×1
+- MicroVAX I · ×1
+- MicroVAX III · ×1
+- MicroVAX III+ · ×1
+- MicroVAX-I · ×1
+- MicroVAXes · ×1
+- Microcom · ×1
+- Microprocessors · ×1
+- Microprogrammed · ×1
+- Microsoft · ×1
+- Mini · ×1
+- MiniMINC · ×1
+- Minicomputer · ×1
+- Mission · ×1
+- Mobile devices · ×1
+- Model · ×1
+- Monitors · ×1
+- Moonlander · ×1
+- Motorola 68000 · ×1
+- Nanoprocessor · ×1
+- National · ×1
+- Neoware · ×1
+- NetBSD · ×1
+- NetBSD blog · ×1
+- NetServer · ×1
+- NetWorth · ×1
+- Nickname: · ×1
+- Nobel Prize · ×1
+- NonStop · ×1
+- NonStop * · ×1
+- OEM · ×1
+- OEMs · ×1
+- Omen · ×1
+- OmniBook · ×1
+- On LSI-11 · ×1
+- OpenBSD · ×1
+- OpenVMS · ×1
+- Opsware · ×1
+- Opsware † · ×1
+- Order number: · ×1
+- Other · ×1
+- Other hardware · ×1
+- Other topics · ×1
+- P/OS · ×1
+- P3000 · ×1
+- PA-RISC · ×1
+- PA-RISC 7100 · ×1
+- PC LOAD LETTER · ×1
+- PC11 · ×1
+- PCI · ×1
+- PCI-X · ×1
+- PDP · ×1
+- PDP-11/94 · ×1
+- PDP-14 · ×1
+- PDP-16 · ×1
+- PDP-8 PDP-8/e · ×1
+- PDT-11/110 · ×1
+- PDT-11/130 · ×1
+- PDT-11/150 · ×1
+- PL-11 · ×1
+- PRO-325 · ×1
+- PRO-380 · ×1
+- Packages · ×1
+- Palm · ×1
+- Pavilion · ×1
+- Pavilion dv2z · ×1
+- Photosmart · ×1
+- Photosmart M407 · ×1
+- Pilkington · ×1
+- Plantronics · ×1
+- Platform · ×1
+- Plus · ×1
+- Poland · ×1
+- Portable · ×1
+- Power supply: · ×1
+- Precision · ×1
+- Prentice-Hall · ×1
+- Presario · ×1
+- Presario * · ×1
+- Presario * 1200 · ×1
+- Presentations · ×1
+- Prime · ×1
+- Pro · ×1
+- ProBook · ×1
+- ProCurve · ×1
+- ProDesk · ×1
+- ProLiant · ×1
+- ProLiant * · ×1
+- ProLinea · ×1
+- ProSignia · ×1
+- Product family · ×1
+- Products · ×1
+- Projects list · ×1
+- Q-Bus · ×1
+- Quadrics · ×1
+- R3000 · ×1
+- R3000 ** · ×1
+- R607 · ×1
+- RA · ×1
+- RK series · ×1
+- RL01/RL02 · ×1
+- RM · ×1
+- RS-232 · ×1
+- RSTS/E · ×1
+- RSX-11 · ×1
+- RSX-11M · ×1
+- RT-11 · ×1
+- RTL/2 · ×1
+- RX01/RX02 · ×1
+- RX50/RX33 · ×1
+- Rack · ×1
+- Raspberry Pi · ×1
+- Red Hat Linux · ×1
+- Related · ×1
+- Released · ×1
+- Resolution: · ×1
+- Rod Canion · ×1
+- Romania · ×1
+- Runway · ×1
+- SC20 68/833 · ×1
+- SC40 67/667 · ×1
+- SC40 68/833 · ×1
+- SC45 68/1250 · ×1
+- SHAREeleven · ×1
+- SIMH · ×1
+- SLT · ×1
+- SM-1420 · ×1
+- SM-1600 · ×1
+- SM-1620 · ×1
+- SM-4 · ×1
+- SM-4/20 · ×1
+- SNA · ×1
+- SPaM · ×1
+- SVR1 · ×1
+- Saturn · ×1
+- ScanJet · ×1
+- Scitex · ×1
+- Scitex Vision · ×1
+- Security · ×1
+- Server · ×1
+- Servers · ×1
+- Services · ×1
+- Silicon Cowboys · ×1
+- Slate · ×1
+- Slate 500 · ×1
+- Snapfish · ×1
+- Software · ×1
+- Soviet Union · ×1
+- Specification: · ×1
+- Specmark89: · ×1
+- Spectre · ×1
+- Speechbot · ×1
+- Sphere · ×1
+- Spin-offs · ×1
+- Sprout · ×1
+- Spying scandal · ×1
+- Star Wars · ×1
+- Storage devices · ×1
+- Stratavia · ×1
+- Stream · ×1
+- Successor · ×1
+- Sun-1 · ×1
+- SunOS · ×1
+- SystemPro · ×1
+- SystemPro XL · ×1
+- T-11 · ×1
+- TACL · ×1
+- TOWER Software · ×1
+- TRAX · ×1
+- TRIPOS · ×1
+- TRS-80 Model 16 · ×1
+- TSX-Plus · ×1
+- TU10 · ×1
+- TU56 · ×1
+- Teradici · ×1
+- Teradyne · ×1
+- Teramac · ×1
+- The Guide · ×1
+- The HP Way · ×1
+- Therac-25 · ×1
+- Thomas-Conrad · ×1
+- Timișoara · ×1
+- TopShot · ×1
+- TouchPad · ×1
+- TouchSmart · ×1
+- Tru64 UNIX · ×1
+- Turbochannel · ×1
+- Type · ×1
+- UCSD Pascal · ×1
+- UCSD System · ×1
+- UKNC · ×1
+- UNIBUSes · ×1
+- UNIX System III · ×1
+- Ultrix · ×1
+- Ultrix -11 · ×1
+- Unibus · ×1
+- Unimation · ×1
+- United States · ×1
+- Units sold · ×1
+- Unix · ×1
+- Used in: · ×1
+- VAX 10610 · ×1
+- VAX 10620 · ×1
+- VAX 10630 · ×1
+- VAX 10640 · ×1
+- VAX 10650 · ×1
+- VAX 10660 · ×1
+- VAX 11/725 · ×1
+- VAX 11/780s · ×1
+- VAX 11/782 · ×1
+- VAX 11/784 · ×1
+- VAX 11/785s · ×1
+- VAX 11/787 · ×1
+- VAX 4000 M100 · ×1
+- VAX 4000 M100A · ×1
+- VAX 4000 M105A · ×1
+- VAX 4000 M106A · ×1
+- VAX 4000 M108 · ×1
+- VAX 4000 M200 · ×1
+- VAX 4000 M215 · ×1
+- VAX 4000 M300 · ×1
+- VAX 4000 M400 · ×1
+- VAX 4000 M430 · ×1
+- VAX 4000 M500 · ×1
+- VAX 4000 M500A · ×1
+- VAX 4000 M505A · ×1
+- VAX 4000 M600 · ×1
+- VAX 4000 M600A · ×1
+- VAX 4000 M700A · ×1
+- VAX 4000 M705A · ×1
+- VAX 4000 series · ×1
+- VAX 4000/300 · ×1
+- VAX 6000 · ×1
+- VAX 6000 series · ×1
+- VAX 6210 · ×1
+- VAX 6220 · ×1
+- VAX 6230 · ×1
+- VAX 6240 · ×1
+- VAX 6310 · ×1
+- VAX 6320 · ×1
+- VAX 6330 · ×1
+- VAX 6333 · ×1
+- VAX 6340 · ×1
+- VAX 6350 · ×1
+- VAX 6360 · ×1
+- VAX 6410 · ×1
+- VAX 6420 · ×1
+- VAX 6430 · ×1
+- VAX 6440 · ×1
+- VAX 6450 · ×1
+- VAX 6460 · ×1
+- VAX 6510 · ×1
+- VAX 6520 · ×1
+- VAX 6530 · ×1
+- VAX 6540 · ×1
+- VAX 6550 · ×1
+- VAX 6560 · ×1
+- VAX 6610 · ×1
+- VAX 6620 · ×1
+- VAX 6630 · ×1
+- VAX 6640 · ×1
+- VAX 6650 · ×1
+- VAX 6660 · ×1
+- VAX 700 series · ×1
+- VAX 7000 series · ×1
+- VAX 7000/10000 · ×1
+- VAX 7610 · ×1
+- VAX 7620 · ×1
+- VAX 7630 · ×1
+- VAX 7640 · ×1
+- VAX 7650 · ×1
+- VAX 7660 · ×1
+- VAX 7710 · ×1
+- VAX 7720 · ×1
+- VAX 7730 · ×1
+- VAX 7740 · ×1
+- VAX 7750 · ×1
+- VAX 7760 · ×1
+- VAX 7810 · ×1
+- VAX 7820 · ×1
+- VAX 7830 · ×1
+- VAX 7840 · ×1
+- VAX 7850 · ×1
+- VAX 7860 · ×1
+- VAX 8000 · ×1
+- VAX 8000 series · ×1
+- VAX 8250 · ×1
+- VAX 8300 · ×1
+- VAX 8350 · ×1
+- VAX 8500 · ×1
+- VAX 8530 · ×1
+- VAX 8550 · ×1
+- VAX 8700 · ×1
+- VAX 8700s · ×1
+- VAX 8810 · ×1
+- VAX 8820 · ×1
+- VAX 8820s · ×1
+- VAX 8830 · ×1
+- VAX 8840 · ×1
+- VAX 8842 · ×1
+- VAX 8974 · ×1
+- VAX 8978 · ×1
+- VAX 8x00 · ×1
+- VAX 9000 M110 · ×1
+- VAX 9000 M210 · ×1
+- VAX 9000 M310 · ×1
+- VAX 9000 M410 · ×1
+- VAX 9000 M420 · ×1
+- VAX 9000 M430 · ×1
+- VAX 9000 M440 · ×1
+- VAX-11/725 · ×1
+- VAX-11/751 · ×1
+- VAX-11/782 · ×1
+- VAX-11/784 · ×1
+- VAX-11/787 · ×1
+- VAX-11/788 · ×1
+- VAXBI Bus · ×1
+- VAXft · ×1
+- VAXft 110 · ×1
+- VAXft 3000 · ×1
+- VAXft 310 · ×1
+- VAXft 410 · ×1
+- VAXft 520 · ×1
+- VAXft 610 · ×1
+- VAXft 612 · ×1
+- VAXft 810 · ×1
+- VAXft Model 110 · ×1
+- VAXft Model 310 · ×1
+- VAXft Model 410 · ×1
+- VAXft Model 610 · ×1
+- VAXft Model 612 · ×1
+- VAXft Model 810 · ×1
+- VAXmate · ×1
+- VAXserver · ×1
+- VAXserver 3100 · ×1
+- VAXserver 3300 · ×1
+- VAXserver 3400 · ×1
+- VAXserver 3500 · ×1
+- VAXserver 3600 · ×1
+- VAXserver 3602 · ×1
+- VAXserver 3800 · ×1
+- VAXserver 3900 · ×1
+- VAXservers · ×1
+- VAXstation 2000 · ×1
+- VAXstation 3200 · ×1
+- VAXstation 3500 · ×1
+- VAXstation 3520 · ×1
+- VAXstation 3540 · ×1
+- VAXstation 8000 · ×1
+- VAXstation I · ×1
+- VAXstation II · ×1
+- VAXstation-2000 · ×1
+- VAXstations · ×1
+- VT05 · ×1
+- VT100 · ×1
+- VT103 · ×1
+- VT105 · ×1
+- VT1300 · ×1
+- VT220 · ×1
+- VT52 · ×1
+- VXT 2000 · ×1
+- Vectra · ×1
+- Veer · ×1
+- Venix · ×1
+- VenturCom · ×1
+- Verifone · ×1
+- Verifone † · ×1
+- Version 6 Unix · ×1
+- Version 7 Unix · ×1
+- Vertica · ×1
+- Vertica † · ×1
+- Visualize · ×1
+- Visualize-EG · ×1
+- Voodoo Envy · ×1
+- VoodooPC · ×1
+- WD16 · ×1
+- Wayback Machine · ×1
+- Western Digital · ×1
+- Windows NT · ×1
+- Workstations · ×1
+- X-Terminals · ×1
+- X.25 · ×1
+- Xenix · ×1
+- Xinu · ×1
+- Yale LUX · ×1
+- ZBook · ×1
+- Zip2 · ×1
+- iPAQ · ×1
+- iPAQ desktop · ×1
+- iPAQ handheld · ×1
+- iPAQ handheld * · ×1
+- iPod+HP · ×1
+- nPartition · ×1
+- nPartition * · ×1
+- polyForth · ×1

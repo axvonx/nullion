@@ -1,0 +1,1092 @@
+# Missed-guess triage: quantum-algorithm.md (2026-12-07)
+
+## quantum-algorithm · Name a quantum algorithm
+
+- Hamiltonian simulation (×1): already in the bank
+- A Classification table (×1): not an answer: Page text from a paper's table of contents, not an algorithm.
+- AA Amplitude Amplification (×1): the model's name 'Amplitude Amplification' is already in the bank: Brassard, Høyer, Mosca and Tapp's generalisation of Grover's search, with 'AA' as the abbreviation.
+- AA [ 34 ] (×1): not an answer: A citation marker, not an algorithm name.
+- ACM SIGACT News (×1): not an answer: A publication, not an algorithm.
+- ACM Transactions on Algorithms (×1): not an answer: A journal, not an algorithm.
+- ACM Transactions on Quantum Computing (×1): not an answer: A journal, not an algorithm.
+- AMS (×1): not an answer: The American Mathematical Society, not an algorithm.
+- Abelian Hidden Subgroup (×1): **to the Inbox** as Abelian Hidden Subgroup (race): The quantum algorithm for the Abelian hidden subgroup problem, a generalisation of Shor's algorithm.
+- Abelian hidden subgroup (×1): already added to the Inbox earlier in this run: The quantum algorithm for the Abelian hidden subgroup problem, a generalisation of Shor's algorithm.
+- Abelian hidden subgroup problem (×1): **to the Inbox** (judge unsure) as Abelian hidden subgroup problem (race): Names a problem rather than an algorithm, though the algorithm for it is the intended answer.
+- About (×1): not an answer: Website navigation text.
+- Abstract (×1): not an answer: Section heading from a paper, not an algorithm.
+- Accessibility (×1): not an answer: Website navigation text.
+- Acknowledgments (×1): not an answer: Section heading from a paper, not an algorithm.
+- Adiabatic Algorithms (×1): **to the Inbox** (judge unsure) as Adiabatic Algorithms (race): Likely refers to the adiabatic quantum algorithm family, but it is too generic to confirm as a single named algorithm.
+- Advances in Cryptology (×1): not an answer: A conference series, not an algorithm.
+- Advances in Neural Information Processing Systems (×1): not an answer: A conference, not an algorithm.
+- Alejandro Pozas-Kerstjens (×1): not an answer: A researcher's name, not an algorithm.
+- Alessandro Cosentino (×1): not an answer: A researcher's name, not an algorithm.
+- Alexis Fimeyer (×1): not an answer: A researcher's name, not an algorithm.
+- Algebra (×1): not an answer: A broad mathematical field, not a named algorithm.
+- Algebraic & Number Theoretic (×1): not an answer: A category heading, not an algorithm.
+- Algebraically Structured Lattice Problems (×1): not an answer: A class of cryptographic problems, not a named quantum algorithm.
+- Algo. Algorithm (×1): not an answer: A generic term, not a named algorithm.
+- Algorithmica (×1): not an answer: A journal, not an algorithm.
+- Algorithms (×1): not an answer: Generic word for a category, not a named algorithm.
+- Algorithms: (×1): not an answer: Generic word for a category, not a named algorithm.
+- Andrew Childs (×1): not an answer: A researcher's name, not an algorithm.
+- Andriyan Suksmono (×1): not an answer: A researcher's name, not an algorithm.
+- Annals of Mathematics (×1): not an answer: A journal, not an algorithm.
+- Approximation and Simulation (×1): not an answer: Section or page text, not an algorithm.
+- Aram Harrow (×1): not an answer: A researcher's name, not an algorithm.
+- Armando Bellante (×1): not an answer: A researcher's name, not an algorithm.
+- BS Boson Sampling (×1): the model's name 'Boson sampling' is already in the bank: Aaronson and Arkhipov's quantum sampling protocol run on photonic devices, usually framed as a quantum computational task.
+- BS [ 56 ] (×1): not an answer: Citation artifact, not an algorithm.
+- Back to Abstract (×1): not an answer: Page navigation text, not an algorithm.
+- Bacon and van Dam (×1): not an answer: Author names from a citation, not an algorithm.
+- Barry Sanders (×1): not an answer: A researcher's name, not an algorithm.
+- Benjamin Tokgöz (×1): not an answer: A person's name, not an algorithm.
+- Bernstein–Vazirani and Goldreich–Levin (×1): the model's name 'Bernstein–Vazirani algorithm' is already in the bank: Bernstein–Vazirani is a named quantum algorithm; Goldreich–Levin is a classical result and is not counted.
+- Block Encoding [ 49 ] (×1): not an answer: Block encoding is a general technique with a citation tag, not a named algorithm.
+- Cedric Lin (×1): not an answer: A researcher's name, not an algorithm.
+- Charles Greathouse (×1): not an answer: A person's name, not an algorithm.
+- Chicago Journal of Theoretical Computer Science (×1): not an answer: A journal, not an algorithm.
+- Childs (×1): not an answer: A surname, not an algorithm.
+- Childs and van Dam (×1): not an answer: Author names, not an algorithm.
+- Cirq (×1): not an answer: Google's quantum programming framework, a software library rather than an algorithm.
+- Class Group (×1): **to the Inbox** (judge unsure) as Class Group (race): Hallgren's quantum class group algorithm exists, but this bare term is a mathematical object, so the intended answer is unclear.
+- Classiq (×1): not an answer: A quantum software company and platform, not an algorithm.
+- Communications Physics (×1): not an answer: A journal, not an algorithm.
+- Communications in Mathematical Physics (×1): not an answer: A journal title, not a quantum algorithm.
+- Computational Complexity (×1): not an answer: A journal and research field, not a named algorithm.
+- Computing the Principal Eigenvector (×1): not an answer: A generic task description, not a named quantum algorithm.
+- Contact (×1): not an answer: Website page text, not an algorithm.
+- Convex Optimization (×1): not an answer: A general mathematical field, not a named quantum algorithm.
+- Copyright (×1): not an answer: Page text, not an algorithm.
+- Corrected arXiv version (×1): not an answer: Page text about a paper revision, not an algorithm.
+- Correction (×1): not an answer: Page text, not an algorithm.
+- Cryptology ePrint Archive (×1): not an answer: A preprint server, not an algorithm.
+- Dalzell et al (×1): not an answer: A citation to authors, not an algorithm name.
+- Dan Boneh (×1): not an answer: A person's name, not an algorithm.
+- Daniel Lidar (×1): not an answer: A person's name, not an algorithm.
+- David Cornwell (×1): not an answer: A person's name, not an algorithm.
+- Designs (×1): not an answer: A generic word or journal title, not an algorithm.
+- Diego Garcia Martin (×1): not an answer: A person's name, not an algorithm.
+- Disclaimer (×1): not an answer: Page text, not an algorithm.
+- Divide-and-Conquer Algorithms (×1): not an answer: A classical algorithm design paradigm, not a named quantum algorithm.
+- Donny Greenberg (×1): not an answer: A person's name, not an algorithm.
+- Dorit Aharonov (×1): not an answer: A person's name, not an algorithm.
+- Download PDF (×1): not an answer: Page text, not an algorithm.
+- Eduin H. Serna (×1): not an answer: A person's name, not an algorithm.
+- Electronic Colloquium on Computational Complexity (×1): not an answer: A preprint series, not an algorithm.
+- Environmental Policy Statement (×1): not an answer: Page text, not an algorithm.
+- Erratum (×1): not an answer: Page text, not an algorithm.
+- EuDML (×1): not an answer: A digital mathematics library, not an algorithm.
+- F 2 (×1): not an answer: A bare label with no algorithm name.
+- Final_table.pdf (×1): not an answer: A file name, not an algorithm.
+- Formula Evaluation (×1): not an answer: A generic problem class, not a single named algorithm.
+- Forum of Mathematics (×1): not an answer: A mathematics journal.
+- Frameworks for Quantum Algorithms (×1): not an answer: A paper or book title, not a named algorithm.
+- Francisca Góis (×1): not an answer: A person's name.
+- Français (×1): not an answer: The French language.
+- Freedom of Information Act (×1): not an answer: A US law.
+- French (×1): not an answer: The French language.
+- Full text (×1): not an answer: Page text, not an algorithm.
+- GBS Gaussian Boson Sampling (×1): **to the Inbox** as Gaussian Boson Sampling (race): A photonic quantum sampling protocol from the literature, usually abbreviated GBS.
+- Geometric Science of Information (×1): not an answer: A conference series.
+- Geordie Rose (×1): not an answer: A person (D-Wave co-founder).
+- Gradient Estimation (×1): **to the Inbox** as Quantum Gradient Estimation (race): Jordan's 2005 quantum algorithm for numerical gradient estimation is a named algorithm in the literature.
+- Gradient Estimation and Learning Polynomials (×1): **to the Inbox** (judge unsure) as Gradient Estimation and Learning Polynomials (heisenbug): Looks like a paper title; I cannot tell whether it names a specific algorithm.
+- HHL Harrow-Hassidim-Lloyd (×1): the model's name 'HHL' is already in the bank: The Harrow-Hassidim-Lloyd algorithm for solving linear systems on a quantum computer.
+- HSs [ 46 (×1): not an answer: Garbled text, not an algorithm.
+- Hidden Nonlinear Structures (×1): **to the Inbox** (judge unsure) as Hidden Nonlinear Structures (heisenbug): Possibly a quantum problem or paper topic, but I cannot tell whether it is a named algorithm.
+- IACR Transactions on Symmetric Cryptology (×1): not an answer: A journal.
+- IACR ePrint 2019/215 (×1): not an answer: A preprint ID, not an algorithm.
+- IACR ePrint 2019/234 (×1): not an answer: A preprint ID, not an algorithm.
+- IACR ePrint 2020/1081 (×1): not an answer: A preprint ID, not an algorithm.
+- IACR ePrint 2024/555 (×1): not an answer: A preprint ID, not an algorithm.
+- IACR ePrint 2026/1591 (×1): not an answer: A preprint ID, not an algorithm.
+- IACR ePrint 2026/1693 (×1): not an answer: A preprint ID, not an algorithm.
+- IACR ePrint Archive Report 2017/1122 (×1): not an answer: A paper reference, not a quantum algorithm.
+- IACR eprint 2011/474 (×1): not an answer: A paper reference, not a quantum algorithm.
+- IEEE Transactions on Information Theory (×1): not an answer: A journal, not an algorithm.
+- IEEE Xplore (×1): not an answer: A digital library, not an algorithm.
+- Igor Shparlinski (×1): not an answer: A person (mathematician), not an algorithm.
+- Information Processing Letters (×1): not an answer: A journal, not an algorithm.
+- Jack Hidary (×1): not an answer: A person (author), not an algorithm.
+- Japanese (×1): not an answer: A language or nationality, not an algorithm.
+- Jeremy Singer (×1): not an answer: A person, not an algorithm.
+- Jeremy Wright (×1): not an answer: A person, not an algorithm.
+- José Ignacio Espinoza Camacho (×1): not an answer: A person, not an algorithm.
+- Journal of Computer and System Sciences (×1): not an answer: A journal, not an algorithm.
+- Journal of High Energy Physics (×1): not an answer: A journal, not an algorithm.
+- Journal of Machine Learning Research (×1): not an answer: A journal, not an algorithm.
+- Journal of Mathematical Cryptology (×1): not an answer: A journal, not an algorithm.
+- Journal of Mathematical Physics (×1): not an answer: A journal, not an algorithm.
+- Journal of Physics A (×1): not an answer: A journal, not an algorithm.
+- Journal of the ACM (×1): not an answer: A journal, not an algorithm.
+- Juani Bermejo-Vega (×1): not an answer: A person (researcher), not an algorithm.
+- Kane QC (×1): not an answer: A hardware proposal (Kane's silicon qubit design), not an algorithm.
+- Keith Britt (×1): not an answer: A person (researcher), not an algorithm.
+- Kevin Lui (×1): not an answer: A person, not an algorithm.
+- Kunal Marwaha (×1): not an answer: A person (researcher), not an algorithm.
+- L A T E xml (×1): not an answer: A document-conversion tool (LaTeXML), not a quantum algorithm.
+- LCU Linear Combination of Unitaries (×1): **to the Inbox** as Linear Combination of Unitaries (LCU) (race): A named quantum algorithmic technique from the literature (Childs and Wiebe), used as a subroutine in many quantum algorithms.
+- Lattice Problems by Filtering (×1): **to the Inbox** (judge unsure) as Lattice Problems by Filtering (heisenbug): Reads as a paper title or descriptive phrase, not a recognised named quantum algorithm.
+- Lean formalization (×1): not an answer: Refers to the Lean proof assistant's formal verification work, not a quantum algorithm.
+- License (×1): not an answer: A software licence term, not a quantum algorithm.
+- Linear Systems (×1): not an answer: A problem class; the named quantum algorithm for it is HHL, which is not what was typed.
+- Lov Grover (×1): not an answer: The name of the person behind Grover's algorithm, not an algorithm.
+- Luis Kowada (×1): not an answer: A researcher's name, not an algorithm.
+- Machine Learning (×1): not an answer: A broad field, not a named quantum algorithm.
+- Marek Gluza (×1): not an answer: A researcher's name, not an algorithm.
+- Martin Ekerå (×1): not an answer: A researcher's name; the Ekerå–Håstad algorithm is not named by person alone.
+- Martin Larocca (×1): not an answer: A researcher's name, not an algorithm.
+- Martin Schwarz (×1): not an answer: A person's name, not an algorithm.
+- Mathematics of Computation (×1): not an answer: A journal title, not an algorithm.
+- Montanaro (×1): not an answer: A researcher's surname, not an algorithm.
+- Mosca (×1): not an answer: A researcher's surname, not an algorithm.
+- NIST Information Quality Standards (×1): not an answer: A government policy document, not a quantum algorithm.
+- NMR QC (×1): not an answer: A hardware platform (NMR quantum computing), not an algorithm.
+- Nature (×1): not an answer: A journal, not an algorithm.
+- Nature Communications (×1): not an answer: A journal, not an algorithm.
+- Nature Physics (×1): not an answer: A journal, not an algorithm.
+- New Journal of Physics (×1): not an answer: A journal, not an algorithm.
+- Nicola Vitucci (×1): not an answer: A researcher's name, not an algorithm.
+- Nielsen and Chuang (×1): not an answer: The authors of a textbook, not an algorithm.
+- Nikhil Vyas (×1): not an answer: A researcher's name, not an algorithm.
+- No Fear Act Policy (×1): not an answer: A US federal policy, not a quantum algorithm.
+- Numpy (×1): not an answer: A classical Python library, not a quantum algorithm.
+- Operational Status (×1): not an answer: A status label, not an algorithm.
+- Optimization (×1): not an answer: A generic field of study, not a named algorithm.
+- Optimization & Numerics (×1): not an answer: A journal section or field name, not an algorithm.
+- Oracles (×1): not an answer: A generic concept in quantum computing, not a named algorithm.
+- Oracular (×1): not an answer: An adjective, not an algorithm.
+- PDF (×1): not an answer: A file format, not an algorithm.
+- PQC Pro (×1): **to the Inbox** (judge unsure) as PQC Pro (heisenbug): I do not recognise this as a quantum algorithm and it may be a product or program name.
+- PRX Quantum (×1): not an answer: A journal name, not an algorithm.
+- Papers (×1): not an answer: A generic word for publications, not an algorithm.
+- Pattern matching (×1): not an answer: A general computing technique, not a named quantum algorithm.
+- PennyLane (×1): not an answer: A quantum software library, not an algorithm.
+- Phys. Rev. A (×1): not an answer: A journal abbreviation, not an algorithm.
+- Phys. Rev. Research (×1): not an answer: A journal name, not an algorithm.
+- Physical Review A (×1): not an answer: A journal name, not an algorithm.
+- Physical Review D (×1): not an answer: A journal name, not an algorithm.
+- Physical Review Letters (×1): not an answer: A journal name, not an algorithm.
+- Physical Review Research (×1): not an answer: A journal name, not an algorithm.
+- Physical Review X (×1): not an answer: A journal name, not an algorithm.
+- Popular Primitives (×1): **to the Inbox** (judge unsure) as Popular Primitives (heisenbug): I do not recognise this as a named quantum algorithm and it may be a paper or project title.
+- Post-Quantum Cryptography (×1): not an answer: A field of classical cryptography, not a quantum algorithm.
+- Preprint (×1): not an answer: A type of publication, not an algorithm.
+- Preskill (×1): not an answer: A surname of a physicist, John Preskill, not an algorithm.
+- Principal Component Analysis and Recommendation Systems (×1): not an answer: Names two separate topics rather than a single named quantum algorithm.
+- Principal Ideal (×1): not an answer: A term from abstract algebra, not an algorithm.
+- Privacy (×1): not an answer: A general concept, not a named algorithm.
+- Privacy policy / security notice / accessibility statement (×1): not an answer: A set of website policy documents, not an algorithm.
+- Proceedings of APPROX/RANDOM 2015 (×1): not an answer: A conference proceedings volume, not an algorithm.
+- Proceedings of ISAAC 2020 (×1): not an answer: A conference proceedings volume, not an algorithm.
+- Proceedings of PQCrypto 2017 (×1): not an answer: A conference proceedings volume, not an algorithm.
+- Proceedings of SODA 2024 (×1): not an answer: A conference proceedings volume, not an algorithm.
+- Proceedings of Workshop on Quantum and Classical Complexity (×1): not an answer: A workshop proceedings volume, not an algorithm.
+- Proceedings of the National Academy of Sciences (×1): not an answer: A journal name, not an algorithm.
+- Properties of Probability Distributions (×1): not an answer: A general topic, not a named quantum algorithm.
+- Q. Quantum (×1): not an answer: Too vague to name any specific quantum algorithm.
+- QA Q. Adiabatic (×1): **to the Inbox** as Quantum Adiabatic Algorithm (leak): Named quantum algorithm based on adiabatic evolution (Farhi et al., 2000).
+- QA [ 37 ] (×1): not an answer: A citation marker, not an algorithm name.
+- QAE Q. Amplitude Estimation (×1): the model's name 'Quantum Amplitude Estimation' is already in the bank: Named quantum algorithm (Brassard et al., 2002) for estimating amplitudes.
+- QAOA Q. Approximate Optimization Algo (×1): the model's name 'Quantum Approximate Optimization Algorithm' is already in the bank: Named variational quantum algorithm (Farhi, Goldstone, Gutmann, 2014).
+- QFT Q. Fourier Transform (×1): the model's name 'Quantum Fourier Transform' is already in the bank: Named quantum algorithm, a core subroutine of Shor's algorithm.
+- QFT [ 31 ] (×1): not an answer: A citation marker, not an algorithm name.
+- QITE Q. Imaginary-Time Evolution (×1): **to the Inbox** as Quantum Imaginary-Time Evolution (race): Named quantum algorithm (McArdle et al., 2019) for ground-state and thermal state preparation.
+- QPE Q. Phase Estimation (×1): the model's name 'Quantum Phase Estimation' is already in the bank: Named quantum algorithm (Kitaev; Cleve et al.) for estimating eigenvalue phases.
+- QSDP Q. Semi-Definite Programming (×1): **to the Inbox** as Quantum Semi-Definite Programming (race): Named quantum SDP solver from Brandão and Svore (2016).
+- QSP Q. Signal Processing (×1): the model's name 'Quantum Signal Processing' is already in the bank: Named quantum algorithmic framework from Low and Chuang (2016).
+- QSVD Q. Singular-Value Decomposition (×1): **to the Inbox** as Quantum Singular-Value Decomposition (heisenbug): Named quantum algorithm for singular-value decomposition in the literature.
+- QSVT Q. Singular-Value Transformation (×1): the model's name 'Quantum Singular-Value Transformation' is already in the bank: Named quantum algorithmic framework from Gilyén et al. (2018).
+- QUBO Quadratic Unconstrained Binary uuuuu Optimization (×1): not an answer: A problem formulation solved by quantum annealers, not an algorithm; the text is also garbled.
+- Qibo (×1): not an answer: A quantum software framework, not an algorithm.
+- Qrisp (×1): not an answer: A quantum programming framework, not an algorithm.
+- Qrisp/Pennylane (×1): not an answer: Software frameworks, not an algorithm.
+- Quantum (×1): not an answer: A bare field name, not a specific named algorithm.
+- Quantum Chaos and Dynamical Correlations (×1): not an answer: Reads as a paper or book title, not a named algorithm.
+- Quantum Computer Algorithms (×1): not an answer: A generic topic phrase, not a named algorithm.
+- Quantum Cryptanalysis (×1): not an answer: A research field, not a named algorithm.
+- Quantum Field Theory Simulation (×1): not an answer: A generic task description, not a named algorithm.
+- Quantum Information & Computation (×1): not an answer: A journal name, not an algorithm.
+- Quantum Information Processing (×1): not an answer: A journal name and a field, not an algorithm.
+- Quantum Information and Computation (×1): not an answer: A journal name, not an algorithm.
+- Quantum information processing in continuous time (×1): not an answer: A generic phrase or paper title, not a named algorithm.
+- Quartic Reader (×1): not an answer: Not a known quantum algorithm; appears to be an unrelated term.
+- Regression and Data Fitting (×1): not an answer: A generic task description, not a named algorithm.
+- Rich Schroeppel (×1): not an answer: A person, not an algorithm.
+- Robin Kothari (×1): not an answer: A researcher's name, not an algorithm.
+- Rosetta (×1): not an answer: A non-quantum software project, not a quantum algorithm.
+- SIAM Journal on Computing (×1): not an answer: A journal name, not an algorithm.
+- STACS 2002 (×1): not an answer: A conference edition, not an algorithm.
+- Sarah Kaiser (×1): not an answer: A person's name, not an algorithm.
+- Science Advances (×1): not an answer: A journal name, not an algorithm.
+- Scientific Reports (×1): not an answer: A journal name, not an algorithm.
+- Search (×1): not an answer: A generic word; the named algorithm would be Grover's search, which needs to be given explicitly.
+- Searching (×1): not an answer: A generic word, not a named algorithm.
+- Selected Areas in Cryptography (×1): not an answer: A conference name, not an algorithm.
+- Semidefinite Programming (×1): not an answer: A optimisation technique, not a named quantum algorithm.
+- Seongbin Park (×1): not an answer: A person's name, not an algorithm.
+- Shelby Kimmel (×1): not an answer: A researcher's name, not an algorithm.
+- Simulating Quantum Hamiltonian Dynamics (×1): not an answer: Looks like a paper title, not a named algorithm.
+- Simulation (×1): not an answer: A generic word, not a named algorithm.
+- Skip to main content (×1): not an answer: Website navigation text.
+- Spatial Search and Quantum Walks (×1): not an answer: Paper or section title, not a named algorithm.
+- Springer (×1): not an answer: A publisher name.
+- Srinivasa Prasannaa V (×1): not an answer: A person's name.
+- Stacey Jeffery (×1): not an answer: A person's name (a quantum algorithms researcher).
+- String Compression and Edit Distance (×1): not an answer: Paper or section title, not a named algorithm.
+- Subscribe (×1): not an answer: Website UI text.
+- Substring and String Rotation Problems (×1): not an answer: Paper or section title, not a named algorithm.
+- Swap Test [ 59 ] (×1): the model's name 'Swap test' is already in the bank: A real quantum algorithm (Buhrman, Cleve, Watrous and de Wolf, 2001); the bracketed citation is noise.
+- T 1 (×1): not an answer: A fragment with no named algorithm.
+- T 2 (×1): not an answer: A fragment with no named algorithm.
+- Tensor Principal Component Analysis and Planted Inference (×1): not an answer: Paper title, not a named algorithm.
+- The Journal of Chemical Physics (×1): not an answer: A journal name.
+- Theory of Computing (×1): not an answer: A journal name.
+- Theory of Computing Systems (×1): not an answer: A journal name.
+- Tim Stevens (×1): not an answer: A person's name.
+- Timothy Chase (×1): not an answer: A person's name.
+- Topological Data Analysis (×1): not an answer: The name of a field of study, not a specific quantum algorithm.
+- Uses (×1): not an answer: Website navigation text.
+- VQE Variational Q. Eigensolver (×1): the model's name 'Variational Quantum Eigensolver' is already in the bank: A real hybrid quantum-classical algorithm (Peruzzo et al., 2014), typed with an abbreviated name.
+- VQE [ 40 ] (×1): the model's name 'Variational Quantum Eigensolver' is already in the bank: A real hybrid quantum-classical algorithm (Peruzzo et al., 2014); the bracketed citation is noise.
+- Vincent Danos (×1): not an answer: A person's name.
+- Vincenzo Savona (×1): not an answer: A person's name.
+- Vladimir Korepin (×1): not an answer: A physicist's name, not a named quantum algorithm.
+- Why HTML? (×1): not an answer: A joke or page text, not an algorithm.
+- Wikipedia article (×1): not an answer: A generic reference to a web page, not an algorithm.
+- Will Cook (×1): not an answer: A person's name, not a quantum algorithm.
+- Wim van Dam (×1): not an answer: A quantum computing researcher, not an algorithm name.
+- Xiang Li (×1): not an answer: A person's name, not a quantum algorithm.
+- Xujie Song (×1): not an answer: A person's name, not a quantum algorithm.
+- Yann Tal (×1): not an answer: A person's name, not a quantum algorithm.
+- Yansong Feng (×1): not an answer: A person's name, not a quantum algorithm.
+- Yi-Kai Liu (×1): not an answer: A quantum researcher's name, not an algorithm.
+- Yuan Su (×1): not an answer: A person's name, not a quantum algorithm.
+- Zafer Gedik (×1): not an answer: A person's name, not a quantum algorithm.
+- Zoo (×1): not an answer: Refers to a catalogue or site, not a named algorithm.
+- abelian (×1): not an answer: An adjective fragment, not a specific named algorithm.
+- acknowledged (×1): not an answer: An ordinary word, not an algorithm.
+- adiabatic algorithms (×1): not an answer: A general paradigm class, not a single named algorithm.
+- algorithm (×1): not an answer: A generic word, not a named algorithm.
+- algorithms (×1): not an answer: A generic plural, not a named algorithm.
+- amplifier (×1): not an answer: A generic device term; the algorithm is amplitude amplification, not this.
+- ansatz state (×1): not an answer: A variational-circuit concept, not a named algorithm.
+- arXiv:0704.2988 (×1): not an answer: A paper identifier, not an algorithm name.
+- arXiv:0704.3628 (×1): not an answer: A paper identifier, not an algorithm name.
+- arXiv:0705.1180 (×1): not an answer: A paper identifier, not an algorithm name.
+- arXiv:0705.2784 (×1): not an answer: A paper identifier, not an algorithm name.
+- arXiv:0706.1219 (×1): not an answer: A paper identifier, not an algorithm name.
+- arXiv:0707.1260 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0707.2831 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0707.3479 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0708.2584 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0708.3396 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0710.2630 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0710.5794 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0712.1008 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0801.0497 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0801.2986 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0801.4833 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0804.1109 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0804.1571 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0805.0007 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0805.0040 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0805.1214 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0807.1412 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0809.0847 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0809.2307 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0809.2445 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0810.4968 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0811.0416 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0811.0562 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0811.0596 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0811.3171 (×1): not an answer: A bare arXiv preprint ID, not the name of a quantum algorithm.
+- arXiv:0811.3208 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0812.4423 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0904.2759 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0905.2199 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0907.0854 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0907.1622 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0907.1623 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0907.3920 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0908.0022 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0908.1921 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0908.3066 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0909.4766 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0911.0996 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0911.3635 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0911.4724 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0912.0583 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0912.0746 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:0912.4807 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1001.0608 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1001.3855 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1002.2419 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1003.0923 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1005.1601 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1009.0416 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1010.0009 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1010.2745 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1010.3654 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1010.4458 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1011.1443 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1011.3245 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1012.3174 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1012.4019 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1101.0796 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1101.0797 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1102.1360 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1102.2389 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1103.0842 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1103.1345 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1103.3017 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1104.1410 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1105.3310 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1105.3986 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1105.4024 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1106.0739 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1108.3022 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1109.0325 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1109.5135 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1110.2494 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1111.1462 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1111.3633 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1112.0548 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1112.3333 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1112.4833 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1112.5855 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1202.5822 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1203.2603 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1204.1527 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1204.2318 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1204.5242 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1205.1534 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1206.6528 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1207.2485 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1208.3757 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1210.1014 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1210.1148 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1210.1199 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1210.1550 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1211.4050 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1301.2340 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1301.6176 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1302.7316 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1304.5773 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1305.1021 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1305.1327 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1305.1543 (×1): not an answer: This is an arXiv preprint identifier, not a named quantum algorithm.
+- arXiv:1306.1147 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1306.2301 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1307.0401 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1307.0411 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1307.0471 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1307.3595 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1308.1415 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1308.5424 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1309.7713 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1310.3898 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1310.4127 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1310.6238 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1310.7766 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1310.7903 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1311.1851 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1311.6474 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1311.6777 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1312.1414 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1312.2579 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1401.2142 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1401.2430 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1401.4997 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1402.0660 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1402.7359 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1403.1539 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1403.2228 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1403.2975 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1403.5861 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1404.7115 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1405.7479 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1405.7552 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1406.0190 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1407.0085 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1408.1816 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1408.3106 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1409.3435 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1409.5876 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1410.1434 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1411.4028 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1411.5729 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1412.0750 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1412.3489 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1412.4687 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1412.6062 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1501.01715 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1501.07071 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1503.06319 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1503.08121 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1504.06987 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1505.00113 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1505.03424 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1505.06552 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1507.00432 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1507.03126 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1508.00570 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1508.01327 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1509.02374 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1509.05806 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1509.09271 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1510.05836 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1510.07825 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1511.01937 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1511.02235 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1511.02306 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1511.04385 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1512.00859 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1512.03416 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1512.03929 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1512.04965 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1512.05903 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1601.01744 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1601.02036 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1601.04212 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1601.07823 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1602.04799 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1602.06271 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1602.07674 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1603.02940 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1603.06985 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1603.07856 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1603.08675 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1603.09383 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1604.01384 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1605.03590 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1605.05370 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1606.02685 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1606.03443 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1606.06301 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1607.00932 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1607.03236 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1607.06473 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1607.08121 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1608.02005 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1608.02184 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1609.05537 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1609.07786 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1610.00581 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1610.06546 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1611.05484 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1611.05543 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1611.06999 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1611.08104 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1611.09347 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1612.08958 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1612.09512 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1701.03684 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1701.03990 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1701.06806 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1703.00454 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1704.04992 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1704.06174 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1704.06774 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1705.01843 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1706.06752 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1710.02581 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.00465 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.02038 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.02616 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.04006 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.05394 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.10460 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.11025 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1711.11336 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1712.00446 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1712.03193 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:1712.06239 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1801.03922 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1802.03856 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1802.10124 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1803.00745 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1803.07128 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1804.11326 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1805.00109 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1805.00582 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1805.00675 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1806.01838 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1806.09660 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1806.11463 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1807.04271 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1807.05209 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1807.05957 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1808.10378 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1809.00643 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1809.01731 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1809.02622 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1811.00414 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1812.03089 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1812.03584 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1812.04219 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1812.07554 (×1): not an answer: This is a paper identifier, not the name of a quantum algorithm.
+- arXiv:1901.00564 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1901.00961 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1901.07653 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1902.00814 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1902.07890 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1903.07493 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1903.08807 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1904.03180 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1905.09749 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1906.07115 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1906.11213 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1907.09418 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1907.12724 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1908.03903 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1908.04171 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1909.04613 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1909.05500 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1909.13528 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1910.06151 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1910.09756 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1911.01117 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1911.07306 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1912.04233 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:1912.06133 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2002.04016 (×1): not an answer: This is an arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2002.07868 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2002.11146 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2004.06516 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2004.11086 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2004.13234 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2005.03791 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2006.02660 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2007.08285 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2007.14451 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2008.07133 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2009.07268 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2010.01801 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2010.02174 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2010.12122 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2010.12629 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.01938 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.02165 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.03185 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.06475 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.06492 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.06571 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.06576 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.08611 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2011.09823 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2012.00020 (×1): not an answer: A bare arXiv paper identifier, not a named quantum algorithm.
+- arXiv:2012.06283 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2012.09376 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2101.04023 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2102.12655 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2105.05608 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2105.10941 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2105.11105 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2107.00011 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2108.11015 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2109.02115 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2109.14214 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2110.05708 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2110.06942 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2110.09696 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2110.13086 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2110.14206 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2110.15587v2 (×1): not an answer: This is an arXiv paper identifier with a version suffix, not the name of an algorithm.
+- arXiv:2111.00405 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2111.00433 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2111.08152 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2111.09787 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2111.11139 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2112.08451 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2201.05674 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2201.13450 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:2202.01054 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2202.12965 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2203.08882 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2204.02063 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2205.01141 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2205.14023 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2206.11772 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2206.14736 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2207.08643 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2208.06909 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2208.07544 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2208.11060 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2208.13492 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2209.05048 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2209.12887 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2209.13581 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2210.06419 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2210.06539 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2210.14936 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2211.15945 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2212.01513 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2212.09328 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2212.14030 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2212.14781 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2301.03763 (×1): not an answer: An arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2302.03394 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2302.10796 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2302.11454 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2303.01029 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2303.01471 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2303.01492 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2303.13012 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2303.18224 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2304.04932 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2306.00061 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2306.02826 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2307.08851 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2308.01582 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2308.02342 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2308.07956 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2308.09701 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2309.16596 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2310.20651 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2311.00811 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2311.01793 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2311.03215 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2311.09207 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2311.16401 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2312.03057 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2312.05371 (×1): not an answer: This is a paper identifier, not the name of an algorithm.
+- arXiv:2312.08867 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2401.06240 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2401.08355 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2401.17255 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2402.10362 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2402.18714 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2403.09187 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2404.15407 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2405.02027 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2405.10416 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2405.14765 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2406.16023 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2406.19378 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2407.03833 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2407.06290 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2407.17649 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2407.21775 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2408.03987 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2408.08292 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2408.16934 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2409.04550 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2410.06808 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2410.21258 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2411.05208 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2411.12553 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2411.13161 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2412.04554 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2501.12378 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2502.05094 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2502.20253 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2503.12789 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2504.01065 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2504.01077 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2504.02115 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2504.06376 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2504.11049 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2505.01763 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2505.03111 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2505.07929 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2505.22405 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2508.09422 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2509.00913 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2509.19966 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2509.24757 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2509.24796 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.03061 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.04973 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.05588 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.06097 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.06603 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.07273 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.07298 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.07913 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.08494 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2510.20745 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2602.08120 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2602.10366 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2606.06287 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2607.29453 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2610.42069 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2611.09773 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2611.12795 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2611.24640 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:2611.41799 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:cond-mat/0012334 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:cond-mat/9804280 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:cs/0101004 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:cs/0304005 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:cs/0703129 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:math/0411623 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0001108 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0005055 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0007016 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0008059 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0008124 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0010077 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0011023 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0011049 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0011065v2 (×1): not an answer: This is an arXiv preprint identifier with a version suffix, not the name of a quantum algorithm.
+- arXiv:quant-ph/0011067 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0102014 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0102078 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0104129 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0107015 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0108095 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0108110 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0201031 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0201117 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0206003 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0207131 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0208135 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0209131 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0211091 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0211124 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0211140 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0301023 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0301141 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0302112 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0303041 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0303131 (×1): not an answer: This is an arXiv preprint identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0303169 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0304052 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0306054 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0308164 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0309059 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0309064 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0310038 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0310134 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0311001 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0311038 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0401053 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0401083 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0401091 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0402107 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0405081 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0405098 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0405146 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0406151 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0409035 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0411037 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0412033 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0501096 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0503205 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0504012 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0504083 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0505007 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0506265 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0507190 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0507193 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0508139 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0508205 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0509206 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0510027 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0511096 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0512159 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0601001 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0603069 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0603175 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0604172 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0604193 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0605181 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0606114 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0606140 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0606229 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0608026 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0608161 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0610235 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0612101 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0701235 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0702008 (×1): not an answer: This is an arXiv paper identifier, not the name of a quantum algorithm.
+- arXiv:quant-ph/0702144 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/0702160 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/0702241 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/0703015 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/0703023 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/0703037 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/0703223 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/0703231 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9508005 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9508027 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9603026 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9603028 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9605043 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9607014 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9701001 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9701019 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9703054 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9705002 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9705041 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9802049 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9804066 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9805082 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9807009 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9807027 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9807029 (×1): not an answer: This is an arXiv paper identifier, not the name of an algorithm.
+- arXiv:quant-ph/9812070 (×1): not an answer: An arXiv paper identifier, not a named quantum algorithm.
+- arXiv:quant-ph/9901059 (×1): not an answer: An arXiv paper identifier, not a named quantum algorithm.
+- arXiv:quant-ph/9909094 (×1): not an answer: An arXiv paper identifier, not a named quantum algorithm.
+- author's homepage (×1): not an answer: Page text, not an algorithm.
+- bibtex (×1): not an answer: A bibliography format, not a quantum algorithm.
+- black-box (×1): not an answer: A generic oracle-model term, not a named algorithm.
+- black-box group (×1): not an answer: A group-theory concept, not a named quantum algorithm.
+- bosons (×1): not an answer: A particle class, not a named algorithm.
+- bus (×1): not an answer: A hardware term, not a quantum algorithm.
+- category (×1): not an answer: Not a quantum algorithm.
+- channel (×1): not an answer: A quantum-information concept, not a named algorithm.
+- circuit (×1): not an answer: A generic model of computation, not a named algorithm.
+- citation needed (×1): not an answer: Wiki page text, not an algorithm.
+- clique (×1): not an answer: A graph problem; quantum clique-finding methods exist but the bare word is not a named algorithm.
+- cloud-based (×1): not an answer: A delivery model, not a quantum algorithm.
+- cluster state (×1): not an answer: An entangled resource state, not an algorithm.
+- commutative (×1): not an answer: A mathematical property, not a named algorithm.
+- computer (×1): not an answer: A device, not a quantum algorithm.
+- computing (×1): not an answer: A field, not a quantum algorithm.
+- convex optimization (×1): not an answer: A problem class, not a named quantum algorithm.
+- cryptography (×1): not an answer: A field, not a quantum algorithm.
+- developer contributions (×1): not an answer: Repository page text, not an algorithm.
+- dihedral group (×1): not an answer: A group, not a named algorithm (Kuperberg's algorithm is the named one).
+- doi (×1): not an answer: An identifier scheme term, not an algorithm.
+- doi:10.1007/11533719_43 (×1): not an answer: A DOI identifier for a paper, not a named quantum algorithm.
+- doi:10.1007/11809678_15 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/3-540-44750-4_34 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/978-3-642-38348-9_35 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/BF02650179 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/BF03037306 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/BFb0054319 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/s00145-006-0406-9 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/s002000050134 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/s00220-023-04638-4 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/s002200200635 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/s00453-016-0267-z (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/s00453-016-0273-1 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1007/s10994-012-5316-5 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1016/0009-2614 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1016/j.ipl.2007.02.019 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1016/j.ipl.2008.11.006 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1016/j.jco.2003.08.019 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1017/S0305004100049252 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1023/A:1019868924061 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1038/s41467-022-29887-0 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1038/s41534-021-00369-3 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1038/srep09981 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1063/1.2995837 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1080/13647830.2019.1626025 (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1088/2058-9565/ac546a (×1): not an answer: A DOI string, not the name of a quantum algorithm.
+- doi:10.1098/rspa.1985.0070 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1098/rspa.1992.0167 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1103/PhysRevLett.108.230506 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1103/PhysRevLett.117.130501 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1103/PhysRevLett.80.2473 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1103/PhysRevResearch.6.013135 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1137/1.9781611973099.116 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1137/1.9781611974331.ch64 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1137/S0097539704412910 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1137/S0097539796298637 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1142/S1230161223500105 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1142/S1230161223500142 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/1060590.1060660 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/1060590.1060661 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/1206035.1206039 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/1273496.1273497 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/1536414.1536425 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/167088.167097 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/2488608.2488720 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/258533.258548 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/2591796.2591860 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/3186893 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/335305.335392 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.1145/800116.803749 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- doi:10.2514/1.J055896 (×1): not an answer: A DOI identifier, not the name of a quantum algorithm.
+- dynamics (×1): not an answer: A generic field of study, not a named quantum algorithm.
+- electronics (×1): not an answer: A hardware field, not an algorithm.
+- entanglement-assisted (×1): **to the Inbox** (judge unsure) as entanglement-assisted (race): Possibly a qualifier for an entanglement-assisted quantum code or protocol, but too vague to name a specific algorithm.
+- exponential sum (×1): **to the Inbox** (judge unsure) as exponential sum (heisenbug): May refer to a quantum algorithm for estimating exponential sums, but I cannot confirm a named instance.
+- factoring (×1): not an answer: Names a problem, not a specific algorithm; the named algorithm is Shor's.
+- finite automata (×1): not an answer: Quantum finite automata are a computational model, not an algorithm.
+- fulltext (×1): not an answer: Page text, not an algorithm.
+- github (×1): not an answer: A code-hosting service, not an algorithm.
+- gnu (×1): not an answer: A software project or animal, not a quantum algorithm.
+- graph collision (×1): **to the Inbox** (judge unsure) as graph collision (race): May name a quantum collision-finding algorithm on graphs, but I cannot confirm it from the literature.
+- graph sparsification (×1): **to the Inbox** (judge unsure) as graph sparsification (heisenbug): Sparsification is a graph task; I cannot confirm a named quantum algorithm for it.
+- group isomorphism (×1): **to the Inbox** as Grochow-Qiao group isomorphism algorithm (heisenbug): Grochow and Qiao published quantum algorithms for group isomorphism in the literature.
+- hal-02070778 (×1): not an answer: A HAL archive identifier, not an algorithm.
+- here (×1): not an answer: A word, not an algorithm.
+- http://computetube.de/#quantum (×1): not an answer: A URL, not an algorithm.
+- http://dx.doi.org/10.1007/JHEP05 (×1): not an answer: A DOI link, not an algorithm.
+- http://dx.doi.org/10.1007/s00220-006-0150-x (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1007/s00220-009-0930-1 (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1007/s11128-012-0432-5 (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1007/s11128-019-2249-y (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1007/s11128-019-2565-2 (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1007/s42484-019-00001-w (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1016/j.physletb.2023.138000 (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1038/ncomms5213 (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1038/nphoton.2015.153 (×1): not an answer: A DOI link to a paper, not an algorithm.
+- http://dx.doi.org/10.1038/nphys1157 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1038/s41534-021-00379-1 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1038/s41534-023-00705-9 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1038/s42254-021-00348-9 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1038/srep43048 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1088/1361-6633/ab85b8 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1090/conm/305/05215 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1093/acrefore/9780190871994.013.31 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1098/rspa.2015.0301 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevA.103.032433 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevA.81.052306 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevA.88.063853 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevA.98.012322 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevA.98.032310 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevA.99.062304 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevD.103.034027 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevD.49.6920 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevE.101.022134 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevLett.113.100502 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevLett.118.010501 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevLett.120.210501 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevLett.121.030503 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1103/PhysRevResearch.1.033062 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1126/science.abb9811 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1137/16M1087072 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- http://dx.doi.org/10.1137/S0097539795293172 (×1): not an answer: Citation link to Shor's 1997 SIAM paper; a link is not an algorithm name.
+- http://dx.doi.org/10.1142/S0219749921500398 (×1): **to the Inbox** (judge unsure) as http://dx.doi.org/10.1142/S0219749921500398 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- http://dx.doi.org/10.1145/3498331 (×1): **to the Inbox** (judge unsure) as http://dx.doi.org/10.1145/3498331 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- http://dx.doi.org/10.1515/spma-2020-0132 (×1): **to the Inbox** (judge unsure) as http://dx.doi.org/10.1515/spma-2020-0132 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- http://dx.doi.org/10.26421/QIC12.1-2 (×1): **to the Inbox** (judge unsure) as http://dx.doi.org/10.26421/QIC12.1-2 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- http://dx.doi.org/10.26421/QIC12.11-12 (×1): **to the Inbox** (judge unsure) as http://dx.doi.org/10.26421/QIC12.11-12 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- http://dx.doi.org/10.3389/fphy.2014.00005 (×1): **to the Inbox** (judge unsure) as http://dx.doi.org/10.3389/fphy.2014.00005 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- http://www.jstor.org/stable/2033649 (×1): **to the Inbox** (judge unsure) as http://www.jstor.org/stable/2033649 (heisenbug): Unidentified JSTOR link; cannot tell which algorithm, if any, it cites.
+- https://api.semanticscholar.org/CorpusID:102352512 (×1): **to the Inbox** (judge unsure) as https://api.semanticscholar.org/CorpusID:102352512 (heisenbug): Unidentified Semantic Scholar record; cannot tell which algorithm, if any, it cites.
+- https://api.semanticscholar.org/CorpusID:2700333 (×1): **to the Inbox** (judge unsure) as https://api.semanticscholar.org/CorpusID:2700333 (heisenbug): Unidentified Semantic Scholar record; cannot tell which algorithm, if any, it cites.
+- https://api.semanticscholar.org/CorpusID:4614529 (×1): **to the Inbox** (judge unsure) as https://api.semanticscholar.org/CorpusID:4614529 (heisenbug): Unidentified Semantic Scholar record; cannot tell which algorithm, if any, it cites.
+- https://dl.acm.org/doi/10.1145/237814.237866 (×1): not an answer: Citation link to Grover's 1996 STOC paper; a link is not an algorithm name.
+- https://doi.org/10.1007%2F978-3-662-53008-5_8 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1007%2F978-3-662-53008-5_8 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1007%2Fbfb0055105 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1007%2Fbfb0055105 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1007%2Fs00220-006-0150-x (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1007%2Fs00220-006-0150-x (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1007/BF02650179 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1007/BF02650179 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1021/jz501649m (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1021/jz501649m (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038%2Fnature23474 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038%2Fnature23474 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038%2Fnphoton.2013.112 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038%2Fnphoton.2013.112 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038%2Fnphys3029 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038%2Fnphys3029 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038%2Fs41534-019-0130-6 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038%2Fs41534-019-0130-6 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038%2Fs41567-019-0704-4 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038%2Fs41567-019-0704-4 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038%2Fs41567-023-02133-0 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038%2Fs41567-023-02133-0 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038%2Fs41586-023-06095-4 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038%2Fs41586-023-06095-4 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038/ncomms10138 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1038/ncomms10138 (heisenbug): Unidentified paper link; cannot tell which algorithm, if any, it cites.
+- https://doi.org/10.1038/s41598-021-95801-1 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1038/srep00444 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1103%2Fphysreva.101.062310 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1103%2Fphysreva.94.022342 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1103%2Fphysrevapplied.9.044036 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1103%2Fphysreve.101.022134 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1103%2Fphysrevlett.103.150502 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1103%2Fphysrevlett.126.062001 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1103%2Fprxquantum.3.020364 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1137/16M1087072 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1137/S009753970343141X (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1137/S0097539705447311 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1137/S0097539796300921 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1137/S0097539796302452 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1142%2F9789814425988_0003 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1142/S0219749921500398 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/1132516.1132579 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/1273496.1273497 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/167088.167097 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/1993636.1993682 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/3125571.3125585 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/3313276.3316366 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/3406306 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/357980.358017 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1145/509907.510001 (×1): not an answer: A DOI link, not an algorithm name.
+- https://doi.org/10.1209%2F0295-5075%2F119%2F60002 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- https://doi.org/10.1287/opre.2022.2341 (×1): not an answer: A DOI link to a paper, not the name of an algorithm.
+- https://doi.org/10.22331%2Fq-2019-05-13-140 (×1): not an answer: A DOI link to a Quantum journal paper, not the name of an algorithm.
+- https://doi.org/10.22331/q-2019-05-13-140 (×1): not an answer: A DOI link to a Quantum journal paper, not the name of an algorithm.
+- https://doi.org/10.22331/q-2020-03-26-248 (×1): not an answer: A DOI link to a Quantum journal paper, not the name of an algorithm.
+- https://doi.org/10.22331/q-2020-11-11-361 (×1): not an answer: A DOI link to a Quantum journal paper, not the name of an algorithm.
+- https://doi.org/10.22331/q-2022-12-07-873 (×1): not an answer: A DOI link to a Quantum journal paper, not the name of an algorithm.
+- https://epubs.siam.org/doi/10.1137/S0097539796298637 (×1): not an answer: A SIAM journal link, not the name of an algorithm.
+- https://github.com/Evi-Ksn/Typology-of-Quantum-Algorithms (×1): not an answer: A GitHub repository link, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevA.65.042308 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevA.67.052307 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevA.94.022342 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.102.180501 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.103.150502 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.109.050505 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.113.130503 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.114.140501 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.120.050502 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.120.210501 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevLett.126.230504 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/PhysRevResearch.4.023006 (×1): not an answer: A link to a physics paper, not the name of an algorithm.
+- https://link.aps.org/doi/10.1103/RevModPhys.90.015002 (×1): not an answer: A link to a review article, not the name of an algorithm.
+- https://link.springer.com/article/10.1007/s42514-022-00090-3 (×1): not an answer: A Springer article link, not the name of an algorithm.
+- https://quantum-journal.org/papers/q-2018-08-06-79/ (×1): not an answer: A Quantum journal paper link, not the name of an algorithm.
+- https://quantumalgorithmzoo.org/ (×1): not an answer: A website link to a reference catalogue, not the name of an algorithm.
+- https://www.nature.com/articles/npjqi201523 (×1): not an answer: A bare URL to a journal article, not the name of an algorithm.
+- https://www.nature.com/articles/s41534-017-0018-2 (×1): not an answer: A bare URL to a journal article, not the name of an algorithm.
+- https://www.pnas.org/doi/abs/10.1073/pnas.2026805118 (×1): not an answer: A bare URL to a journal article, not the name of an algorithm.
+- https://www.science.org/doi/abs/10.1126/sciadv.aax1950 (×1): not an answer: A bare URL to a journal article, not the name of an algorithm.
+- https://www.science.org/doi/abs/10.1126/science.abb9811 (×1): not an answer: A bare URL to a journal article, not the name of an algorithm.
+- imaging (×1): not an answer: A generic word, not a named algorithm.
+- information (×1): not an answer: A generic word, not a named algorithm.
+- least-squares classification (×1): not an answer: A generic classical method description, not a named quantum algorithm.
+- libquantum (×1): not an answer: A C library for simulating quantum computers, not an algorithm.
+- linear search (×1): not an answer: A classical search method, not a named quantum algorithm.
+- linear systems (×1): not an answer: A generic problem class; the named algorithm is the quantum linear systems algorithm (HHL), which this does not name.
+- little-o (×1): not an answer: An asymptotic notation, not an algorithm.
+- logic (×1): not an answer: A generic word, not a named algorithm.
+- logic clock (×1): not an answer: A hardware clock signal, not an algorithm.
+- logic gate (×1): not an answer: A circuit component, not an algorithm.
+- machine (×1): not an answer: A generic word, not a named algorithm.
+- major funders (×1): not an answer: Website page text, not an algorithm.
+- many others (×1): not an answer: Filler phrase, not an algorithm.
+- measurement (×1): not an answer: A generic word for a quantum operation, not a named algorithm.
+- member institutions (×1): not an answer: Website page text, not an algorithm.
+- metamaterial (×1): not an answer: A physical material class, not an algorithm.
+- network (×1): not an answer: A generic word, not a named algorithm.
+- neural network (×1): not an answer: A generic classical model class, not a named quantum algorithm.
+- non-Abelian hidden subgroup (×1): not an answer: Names a problem class, not a specific named algorithm.
+- npj Quantum Information (×1): not an answer: A journal name, not an algorithm.
+- optics (×1): not an answer: A field of physics, not an algorithm.
+- oracle (×1): not an answer: A black-box abstraction used in algorithms, not a named algorithm.
+- other protocols (×1): not an answer: Generic phrase, not a named algorithm.
+- partition functions (×1): not an answer: A mathematical quantity, not a named algorithm.
+- permanent (×1): not an answer: A matrix function that quantum methods target, not a named algorithm.
+- phase kick-back (×1): not an answer: A technique used inside algorithms, not an algorithm itself.
+- polynomial time (×1): not an answer: A complexity class term, not an algorithm.
+- post-quantum (×1): not an answer: Refers to classical cryptography resistant to quantum attacks, not a quantum algorithm.
+- principal ideal (×1): **to the Inbox** as Principal ideal problem (race): Hallgren's 2002 polynomial-time quantum algorithm for the principal ideal problem.
+- programming (×1): not an answer: A general activity, not a named algorithm.
+- quantum circuit (×1): not an answer: A computational model, not a named algorithm.
+- quantum computer (×1): not an answer: A machine, not an algorithm.
+- quantum gates (×1): not an answer: Hardware or circuit primitives, not an algorithm.
+- quantum graph (×1): not an answer: A mathematical object, not an algorithm.
+- quantum jump (×1): not an answer: A physics phenomenon, not an algorithm.
+- quantum network (×1): not an answer: A communication infrastructure concept, not an algorithm.
+- quantum walks (×1): not an answer: A family of techniques rather than a single named algorithm.
+- qubits (×1): not an answer: The basic unit of quantum information, not an algorithm.
+- random walk (×1): not an answer: A classical stochastic process, not a named quantum algorithm.
+- reduced (×1): not an answer: A generic word, not an algorithm.
+- regression (×1): not an answer: A general statistical method, not a named quantum algorithm.
+- repository (×1): not an answer: A software storage concept, not an algorithm.
+- ring (×1): not an answer: An algebraic structure or network topology, not an algorithm.
+- sensing (×1): not an answer: A measurement application area, not an algorithm.
+- simulator (×1): not an answer: A tool for emulating quantum systems, not an algorithm.
+- sparse (×1): not an answer: A generic adjective for matrices or states, not a named quantum algorithm.
+- spj.jordan@gmail.com (×1): not an answer: An email address, not an algorithm.
+- stabilizer (×1): not an answer: Stabilizer is a formalism for codes and states, not a named algorithm.
+- symmetric group (×1): not an answer: A mathematical group, not an algorithm.
+- teleportation (×1): not an answer: Quantum teleportation is a communication protocol, not an algorithm.
+- the following issues (×1): not an answer: Page text, not an algorithm.
+- this (×1): not an answer: A pronoun, not an algorithm.
+- timeline (×1): not an answer: A generic word, not an algorithm.
+- undecidable (×1): not an answer: A complexity-theory property, not an algorithm.
+- unitarity (×1): not an answer: A property of quantum operations, not an algorithm.
+- van Dam and Sasaki (×1): **to the Inbox** (judge unsure) as van Dam and Sasaki (heisenbug): Reads as an author pair, possibly tied to a quantum paper, but I cannot confirm a named algorithm.
+- view the build logs (×1): not an answer: A UI command or instruction, not an algorithm.

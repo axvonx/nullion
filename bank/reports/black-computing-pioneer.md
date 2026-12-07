@@ -210,3 +210,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:09 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Kaya Thomas, Kelsey Hightower, Nicki Washington, Angie Jones, Kwabena Boahen, Lisa Gelobter, Miriam D. Mann, Victoria Chibuogu Nneji.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/black-computing-pioneer.md: 23.
+- Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:17 UTC (Sonnet; precision check 1/3; flagged (stayed in the Inbox): Geraldine Claudette Darden (Real (Wikipedia 'Geraldine Darden'), but she is a Black mathematician/engineer/educator known for NASA and education roles; computing contribution not clearly documented here, so not clearly in scope.); Janet Emerson Bashen (Real (Wikipedia list), but notable as the first Black woman to hold a software patent, for an EEO claims-processing web application; her notability is as entrepreneur/inventor and is weak for computing pioneer under the scope. Borderline; reject as not clearly computing-notable.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Valencia Koomson.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/black-computing-pioneer.md: 0.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).

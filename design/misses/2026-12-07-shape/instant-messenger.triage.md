@@ -1,0 +1,530 @@
+# Missed-guess triage: instant-messenger.md (2026-12-07)
+
+## instant-messenger · Name an instant messenger
+
+- yaxim (×1): already in the bank
+- 23snaps (×1): **to the Inbox** (judge unsure) as 23snaps (race): Unfamiliar name; I cannot confirm it is an instant messenger.
+- 4chan (×1): not an answer: An imageboard, not an instant messenger.
+- 8x8 (×1): not an answer: A cloud communications company, not a named instant messenger.
+- AES 256 (×1): not an answer: An encryption standard.
+- AGPL-3.0 (×1): not an answer: A software license.
+- AGPL-3.0-or-later (×1): not an answer: A software license.
+- ARP Tunnels PPP MAC more (×1): not an answer: Page text, not a messenger.
+- About XMPP (×1): not an answer: Page text, not a named messenger.
+- Apache License 2.0 (×1): not an answer: A software license.
+- Apps / Clients (×1): not an answer: Page text, not a named messenger.
+- AstraChat [ 1 ] [ 2 ] (×1): **to the Inbox** (judge unsure) as AstraChat (race): Footnote-marked name I cannot verify as an instant messenger.
+- AstraChat [ 22 ] (×1): the model's name 'AstraChat' is **in the Inbox only: still rejected in play**: Footnote-marked name I cannot verify as an instant messenger.
+- Audio/Video Calling (×1): not an answer: Page text, not a named messenger.
+- BSD 2-Clause License (×1): not an answer: A software license.
+- Bada OS (×1): not an answer: A mobile operating system, not a messenger.
+- Become a sponsor (×1): not an answer: Page text, not a messenger.
+- Boogie Chat (×1): **to the Inbox** (judge unsure) as Boogie Chat (race): Unfamiliar name; I cannot confirm it is an instant messenger.
+- Call encryption between all users [ 373 ] (×1): not an answer: Page text, not a messenger.
+- ChatSecure [ 26 ] [ 27 ] [ 28 ] [ 29 ] [ 30 ] [ 31 ] (×1): the model's name 'ChatSecure' is already in the bank: A real XMPP/OTR encrypted instant messaging client for iOS and Android.
+- Cisco Jabber [ 32 ] (×1): the model's name 'Cisco Jabber' is already in the bank: A real Cisco instant messaging and unified communications client based on XMPP.
+- Cisco Jabber [ 4 ] (×1): the model's name 'Cisco Jabber' is already in the bank: A real Cisco instant messaging and unified communications client based on XMPP.
+- Client / XEP status (×1): not an answer: Page text, not a messenger.
+- Client State Indication (×1): not an answer: An XMPP extension (XEP-0352), not a messenger.
+- Client XEP status (×1): not an answer: Page text, not a messenger.
+- CommuniGate Pro (×1): not an answer: A mail and collaboration server rather than an instant messenger.
+- Community Chat/Logs (×1): not an answer: Not a messaging service, client, or protocol; reads as a page or section title.
+- Comparison of CalDAV and CardDAV implementations (×1): not an answer: A list article about calendar and contact protocols, not a named messenger.
+- Comparison of IRC clients (×1): not an answer: A comparison list article, not a single named instance.
+- Comparison of LAN messengers (×1): not an answer: A comparison list article, not a single named instance.
+- Comparison of VoIP software (×1): not an answer: A comparison list article, not a named messenger.
+- Comparison of VoIP software List of SIP software (×1): not an answer: A combined list-article title, not a named messenger.
+- Comparison of XMPP server software (×1): not an answer: A comparison list article about servers, not a named messenger.
+- Comparison of behavioral experiment software (×1): not an answer: A comparison list article about research software, not a messenger.
+- Comparison of cross-platform instant messaging clients (×1): not an answer: A comparison list article, not a single named instance.
+- Comparison of iSCSI targets (×1): not an answer: A comparison list article about storage, not a messenger.
+- Comparison of instant messaging protocols (×1): not an answer: A comparison list article, not a single named protocol.
+- Comparison of sites using the LiveJournal codebase (×1): not an answer: A comparison list article about websites, not a messenger.
+- Comparison of user features of messaging platforms (×1): not an answer: A comparison list article, not a named messenger.
+- Comparison of web search engines (×1): not an answer: A comparison list article about search engines, not a messenger.
+- Compliance Suite (×1): not an answer: A conformance term for XMPP specifications, not a messenger.
+- Compliance Suites (×1): not an answer: A conformance term for XMPP specifications, not a messenger.
+- Conversations [ 33 ] (×1): the model's name 'Conversations' is already in the bank: Conversations is a named Android XMPP instant messaging client.
+- Conversations [ 5 ] [ 6 ] (×1): the model's name 'Conversations' is already in the bank: Conversations is a named Android XMPP instant messaging client.
+- Converse.js [ 34 ] (×1): the model's name 'Converse.js' is already in the bank: Converse.js is a named XMPP chat client for the web.
+- Converse.js [ 7 ] (×1): the model's name 'Converse.js' is already in the bank: Converse.js is a named XMPP chat client for the web.
+- Core Compliance (×1): not an answer: An XMPP conformance category, not a messenger.
+- Cybersectarianism (×1): not an answer: A term for an internet-related idea, not a messenger.
+- DTLS-SRTP (×1): not an answer: A media encryption mechanism for WebRTC, not a messenger.
+- Decentralized Social Networking Protocol (×1): not an answer: A social networking protocol whose main purpose is not messaging.
+- Dino [ 35 ] [ 36 ] (×1): the model's name 'Dino' is already in the bank: Dino is a named desktop XMPP instant messaging client.
+- Distributed Social Networking Protocol (×1): not an answer: A decentralized social networking protocol whose main purpose is not messaging, so it is out.
+- Edit this page (×1): not an answer: Wikipedia interface text, not a messenger.
+- Edithistory:Comparison of XMPP clients (×1): not an answer: Wikipedia page title fragment, not a messenger.
+- Email address invitation (×1): not an answer: A generic feature description, not a named messenger.
+- Federal Communications Commission (×1): not an answer: A US government agency, not a messenger.
+- Fluux XMPP (×1): **to the Inbox** as Fluux (race): Fluux is a real XMPP messaging client and platform.
+- GNU Freetalk (×1): **to the Inbox** as GNU Freetalk (heisenbug): GNU Freetalk is a real command-line instant messaging client for Jabber/XMPP.
+- GNU General Public License (×1): not an answer: A software license, not a messenger.
+- GPL-2.0-or-later (×1): not an answer: A license identifier, not a messenger.
+- GPL-3.0-or-later (×1): not an answer: A license identifier, not a messenger.
+- Gajim [ 9 ] [ 10 ] (×1): the model's name 'Gajim' is already in the bank: Gajim is a real Jabber/XMPP instant messaging client; the bracketed numbers are citation residue.
+- Getting Started (×1): not an answer: Generic documentation heading, not a messenger.
+- Google Summer of Code (×1): not an answer: A Google programme, not a messenger.
+- Google's developer conference (×1): not an answer: A conference, not a messenger.
+- Hospitality exchange service (×1): not an answer: A generic description of a service type, not a messenger.
+- IP v4 (×1): not an answer: A network protocol, not a messenger.
+- IP*Works Internet Toolkit (×1): not an answer: A developer component library, not an instant messenger.
+- Instagram Direct Messenger (×1): **to the Inbox** as Instagram Direct (leak): Instagram Direct was released as a standalone messaging app, so it is a messaging service in its own right.
+- Instant Messaging (×1): not an answer: The generic category itself, not a named instance.
+- Instant message service center (×1): not an answer: A generic description, not a named messenger.
+- Instant messaging Protocols (×1): not an answer: A generic category, not a named instance.
+- Integrated Platforms (×1): not an answer: A generic phrase, not a messenger.
+- Internet Engineering Task Force (×1): not an answer: A standards body, not a messenger.
+- Internet of Things (×1): not an answer: A general technology concept, not a messenger.
+- Interoperability compatibility (×1): not an answer: A generic phrase, not a messenger.
+- IoT Broker (×1): not an answer: A generic IoT term, not an instant messenger.
+- JSXC [ 11 ] (×1): the model's name 'JSXC' is already in the bank: JSXC is a real browser-based XMPP chat client.
+- JSXC [ 38 ] (×1): the model's name 'JSXC' is already in the bank: JSXC is a real browser-based XMPP chat client.
+- Jitsi Desktop (×1): not an answer: Jitsi is primarily a video conferencing tool, not an instant messenger.
+- K-pop & Local Star Friends (×1): not an answer: Not a computing or messaging term; appears to be unrelated page text.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance page text, not a messenger.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance page text, not a messenger.
+- List of defunct instant messaging platforms (×1): not an answer: A Wikipedia list article, not a single named messenger.
+- List of video telecommunication services and product brands (×1): not an answer: A Wikipedia list article about video services, not a messenger.
+- Low-light mode for video (×1): not an answer: A video camera feature, not a messenger.
+- MUCs (×1): not an answer: Multi-User Chats are an XMPP concept, not a named messenger.
+- Mailing Lists (×1): not an answer: Email distribution, not instant messaging.
+- Messaging Layer Security (×1): not an answer: MLS is an encryption protocol standard, not a chat service or protocol people chatted with.
+- Meta α (×1): not an answer: Not a recognised instant messenger; appears to be unrelated text.
+- Miranda NG [ 13 ] (×1): the model's name 'Miranda NG' is already in the bank: Miranda NG is a real multi-protocol instant messaging client.
+- Miranda NG [ 41 ] (×1): the model's name 'Miranda NG' is already in the bank: Miranda NG is a real multi-protocol instant messaging client.
+- Mozilla Application Suite (×1): not an answer: A general browser suite; its chat component is not its main purpose.
+- Mozilla Thunderbird (×1): not an answer: Primarily an email client, not an instant messenger.
+- Multimedia Messaging Service (×1): **to the Inbox** (judge unsure) as Multimedia Messaging Service (leak): MMS is a real mobile messaging standard, but whether it counts as instant messaging is borderline.
+- Myths & Legends (×1): not an answer: Not a computing or messaging term.
+- National Emergency Number Association (×1): not an answer: An emergency services organisation, not a messenger.
+- News Blog (×1): not an answer: A generic web publication, not a messenger.
+- No need of new client software installation. [ 326 ] (×1): not an answer: Wikipedia-style text fragment, not a messenger.
+- Noise cancelling audio filter (×1): not an answer: An audio processing feature, not a messenger.
+- OS X (×1): not an answer: An operating system, not an instant messenger.
+- OSCAR TOC (×1): **to the Inbox** as OSCAR TOC (race): TOC is AOL's text-based client protocol for AIM, which ran over the OSCAR protocol.
+- Office Hours (×1): not an answer: A video-chat or scheduling feature, not an instant messenger.
+- Online Gaming (×1): not an answer: A genre of activity, not a messaging service.
+- Online dating comparison (×1): not an answer: Page text about dating sites, not a messenger.
+- Oracle Communications IM Server (×1): **to the Inbox** as Oracle Communications Instant Messaging Server (heisenbug): A real Oracle instant messaging server product, formerly Sun Java System Instant Messaging.
+- Phonebook contacts scanning if enabled (×1): not an answer: A settings-style feature description, not a named messenger.
+- Polling and scheduling feature for members in the chatroom (×1): not an answer: A generic feature description, not a named messenger.
+- Pontarius XMPP (×1): **to the Inbox** as Pontarius XMPP (heisenbug): A real Haskell XMPP library and messaging implementation.
+- Press Kit (×1): not an answer: Marketing material, not a messenger.
+- Problematic social media use (×1): not an answer: A behavioural concept, not a messenger.
+- Profanity [ 45 ] [ 46 ] (×1): the model's name 'Profanity' is already in the bank: Profanity is a real terminal XMPP chat client; the bracketed citation markers are page text.
+- Progressive web application (×1): not an answer: A web app architecture, not a named messenger.
+- QR code (×1): not an answer: A barcode format, not a messenger.
+- Qxmpp [ 18 ] [ better source needed ] (×1): **to the Inbox** as QXmpp (heisenbug): QXmpp is a real Qt/C++ XMPP client library; the bracketed text is page markup.
+- RFC 6120 (×1): the model's name 'XMPP' is already in the bank: RFC 6120 is the XMPP core specification.
+- RFC 6121 (×1): the model's name 'XMPP' is already in the bank: RFC 6121 defines XMPP instant messaging and presence.
+- RFC 7395 (×1): the model's name 'XMPP' is already in the bank: RFC 7395 is the XMPP subprotocol for WebSocket transport.
+- RFC 7590 (×1): the model's name 'XMPP' is already in the bank: RFC 7590 covers the use of TLS in XMPP.
+- Real-time closed captioning based on speech recognition (×1): not an answer: An accessibility feature, not a messenger.
+- Rich Communication Services (×1): **to the Inbox** as Rich Communication Services (npe): RCS is the GSMA messaging standard that adds chat features to carrier messaging.
+- SIP / SIMPLE (×1): **to the Inbox** as SIP/SIMPLE (race): SIMPLE is the SIP extension for instant messaging and presence.
+- SIP MSRP (×1): the model's name 'MSRP' is already in the bank: MSRP (Message Session Relay Protocol) carries instant-message sessions over SIP.
+- SRV records for XMPP over TLS (×1): not an answer: A DNS configuration detail, not a named messenger.
+- Salut à Toi [ 21 ] (×1): the model's name 'Salut à Toi' is **in the Inbox only: still rejected in play**: Salut à Toi is a real French XMPP/Jabber client; the bracketed number is a citation marker.
+- Salut à Toi [ 48 ] (×1): the model's name 'Salut à Toi' is **in the Inbox only: still rejected in play**: Same real French XMPP/Jabber client as the duplicate entry; the bracketed number is a citation marker.
+- Security Notices (×1): not an answer: A section heading about security advisories, not a messaging service.
+- Show Details (×1): not an answer: UI text, not a messaging service.
+- Siemens OpenScape (×1): **to the Inbox** (judge unsure) as Siemens OpenScape (race): A real Siemens unified-communications platform with presence and IM features, but it is not primarily an instant messenger.
+- Simple IoT Client (×1): not an answer: An IoT device client, not a messaging service.
+- Social network advertising (×1): not an answer: A marketing concept, not an instant messenger.
+- Social network hosting service (×1): not an answer: A generic category, not a named messenger.
+- Social networking services (×1): not an answer: A generic category, and social networks are excluded unless messaging is their main purpose.
+- Software Comparison (×1): not an answer: A generic phrase, not a messaging service.
+- Standards Process (×1): not an answer: A generic phrase about standardisation, not a messenger.
+- Stickers and animated emoticons (×1): not an answer: A feature description, not a named messenger.
+- StropheCappuccino (×1): **to the Inbox** as StropheCappuccino (heisenbug): A real XMPP chat client framework combining Strophe and Cappuccino.
+- Supported platforms (×1): not an answer: A generic documentation heading.
+- TCP UDP DCCP SCTP RSVP QUIC more (×1): not an answer: A list of transport protocols, not a messenger.
+- TV Time (×1): not an answer: A TV-tracking app, not a messaging service.
+- Telecommunication portal (×1): not an answer: A generic category, not a named messenger.
+- Tencent Holdings Limited (×1): not an answer: A company that makes QQ and WeChat, not a messenger itself.
+- The Hitchhiker's Guide to the Galaxy (×1): not an answer: A novel, not a messaging service.
+- The Ultimate Group Text App Guide (×1): not an answer: A guide title, not a messenger.
+- The XSF (×1): not an answer: The XMPP Standards Foundation, an organisation rather than a messenger.
+- Transport Layer Security (×1): not an answer: A cryptographic protocol, not a messenger.
+- Twisted Words (×1): **to the Inbox** as Twisted Words (heisenbug): A real chat and IM protocol library (IRC, XMPP, Jabber) from the Twisted project.
+- Ubiety XMPP Core (×1): **to the Inbox** as Ubiety XMPP Core (heisenbug): A real XMPP framework for Apple platforms.
+- University of Strasbourg (×1): not an answer: A university, not a messaging service.
+- Uses Instant Messaging (×1): not an answer: A phrase, not a named messenger.
+- V&V Messenger (×1): **to the Inbox** (judge unsure) as V&V Messenger (heisenbug): I do not recognise this messenger, so a reviewer should check whether it exists.
+- Virtual Global Taskforce (×1): not an answer: It is a law-enforcement coalition, not a messaging service or protocol.
+- Waher Networking (×1): **to the Inbox** (judge unsure) as Waher Networking (heisenbug): I do not recognise this as a messenger, so it goes to review.
+- Wear OS (×1): not an answer: It is Google's wearable operating system, not a messenger.
+- Web 2.0 (×1): not an answer: It is a general web-design concept, not a messenger.
+- White-label services Ning (×1): not an answer: Ning was a social-network platform whose main purpose was not messaging.
+- Wikimedia list of conference platforms (×1): not an answer: It is a list page, not a named messenger.
+- Windows Messenger service (×1): the model's name 'Windows Messenger' is already in the bank: Windows Messenger was Microsoft's instant-messaging client of the MSN era.
+- XEP-0030 (×1): not an answer: It is an XMPP extension specification (service discovery), not a messenger or chat protocol.
+- XEP-0045 (×1): not an answer: It is an XMPP extension specification (multi-user chat), not a messenger itself.
+- XEP-0048 (×1): not an answer: It is an XMPP extension specification (bookmarks), not a messenger itself.
+- XEP-0049 (×1): not an answer: It is an XMPP extension specification (private XML storage), not a messenger itself.
+- XEP-0054 (×1): not an answer: It is an XMPP extension specification (vcard-temp), not a messenger itself.
+- XEP-0066 (×1): not an answer: It is an XMPP extension specification (out-of-band data), not a messenger itself.
+- XEP-0077 (×1): not an answer: It is an XMPP extension specification (in-band registration), not a messenger itself.
+- XEP-0084 (×1): not an answer: It is an XMPP extension specification (user avatar), not a messenger itself.
+- XEP-0085 (×1): not an answer: It is an XMPP extension specification (chat states), not a messenger itself.
+- XEP-0115 (×1): not an answer: It is an XMPP extension specification (entity capabilities), not a messenger itself.
+- XEP-0124 (×1): not an answer: It is an XMPP extension specification (BOSH), not a messenger itself.
+- XEP-0153 (×1): not an answer: It is an XMPP extension specification (vCard-based avatars), not a messenger itself.
+- XEP-0156 (×1): not an answer: It is an XMPP extension specification (connection method discovery), not a messenger itself.
+- XEP-0157 (×1): not an answer: It is an XMPP extension specification (contact addresses), not a messenger itself.
+- XEP-0163 (×1): not an answer: It is an XMPP extension specification (personal eventing), not a messenger itself.
+- XEP-0167 (×1): not an answer: It is an XMPP extension specification (Jingle audio/video sessions), not a messenger itself.
+- XEP-0176 (×1): not an answer: It is an XMPP extension specification (Jingle ICE transport), not a messenger itself.
+- XEP-0184 (×1): not an answer: It is an XMPP extension specification (message delivery receipts), not a messenger itself.
+- XEP-0191 (×1): not an answer: An XMPP protocol extension specification (Blocking Command), not an instant messenger.
+- XEP-0198 (×1): not an answer: An XMPP protocol extension specification (Stream Management), not an instant messenger.
+- XEP-0206 (×1): not an answer: An XMPP protocol extension specification (BOSH), not an instant messenger.
+- XEP-0215 (×1): not an answer: An XMPP protocol extension specification (External Service Discovery), not an instant messenger.
+- XEP-0223 (×1): not an answer: An XMPP protocol extension specification (persistent storage of private data), not an instant messenger.
+- XEP-0225 (×1): not an answer: An XMPP protocol extension specification (Component Connections), not an instant messenger.
+- XEP-0245 (×1): not an answer: An XMPP protocol extension specification (/me command), not an instant messenger.
+- XEP-0249 (×1): not an answer: An XMPP protocol extension specification (Direct MUC Invitations), not an instant messenger.
+- XEP-0261 (×1): not an answer: An XMPP protocol extension specification (Jingle XML Streams), not an instant messenger.
+- XEP-0280 (×1): not an answer: An XMPP protocol extension specification (Message Carbons), not an instant messenger.
+- XEP-0286 (×1): not an answer: An XMPP protocol extension specification (Jingle Message Initiation), not an instant messenger.
+- XEP-0293 (×1): not an answer: An XMPP protocol extension specification (Jingle RTP Feedback Negotiation), not an instant messenger.
+- XEP-0294 (×1): not an answer: An XMPP protocol extension specification (Jingle RTP Header Extensions Negotiation), not an instant messenger.
+- XEP-0308 (×1): not an answer: An XMPP protocol extension specification (Last Message Correction), not an instant messenger.
+- XEP-0313 (×1): not an answer: An XMPP protocol extension specification (Message Archive Management), not an instant messenger.
+- XEP-0320 (×1): not an answer: An XMPP protocol extension specification (DTLS-SRTP session fingerprints in Jingle), not an instant messenger.
+- XEP-0333 (×1): not an answer: An XMPP protocol extension specification (Chat Markers), not an instant messenger.
+- XEP-0338 (×1): not an answer: An XMPP protocol extension specification (Jingle Grouping Framework), not an instant messenger.
+- XEP-0339 (×1): not an answer: An XMPP protocol extension specification (Source-Specific Media Attributes in Jingle), not an instant messenger.
+- XEP-0352 (×1): not an answer: An XMPP protocol extension specification (Client State Indication), not an instant messenger.
+- XEP-0353 (×1): not an answer: An XMPP protocol extension specification (Jingle Message Initiation, Propose), not an instant messenger.
+- XEP-0357 (×1): not an answer: An XMPP protocol extension specification (Push Notifications), not an instant messenger.
+- XEP-0363 (×1): not an answer: An XMPP protocol extension specification (HTTP File Upload), not an instant messenger.
+- XEP-0368 (×1): not an answer: An XMPP protocol extension specification (SRV records for XMPP over TLS), not an instant messenger.
+- XEP-0369 (×1): not an answer: An XMPP protocol extension specification (Mediated Information eXchange), not an instant messenger.
+- XEP-0374 (×1): not an answer: XEP-0374 is an XMPP extension specification (OpenPGP for XMPP), not an instant messenger, client, or chat protocol in itself.
+- XEP-0379 (×1): not an answer: XEP-0379 is an XMPP extension specification (Pre-Authenticated Roster Load), not a messenger.
+- XEP-0380 (×1): not an answer: XEP-0380 is an XMPP extension specification (Explicit Message Encryption), not a messenger.
+- XEP-0385 (×1): not an answer: XEP-0385 is an XMPP extension specification (Stateless Inline Media Sharing), not a messenger.
+- XEP-0386 (×1): not an answer: XEP-0386 is an XMPP extension specification (Bind 2), not a messenger.
+- XEP-0390 (×1): not an answer: XEP-0390 is an XMPP extension specification (Entity Capabilities 2.0), not a messenger.
+- XEP-0392 (×1): not an answer: XEP-0392 is an XMPP extension specification (Consistent Color Generation), not a messenger.
+- XEP-0393 (×1): not an answer: XEP-0393 is an XMPP extension specification (Message Styling), not a messenger.
+- XEP-0397 (×1): not an answer: XEP-0397 is an XMPP extension specification (Logging in with OAuth bearer tokens via SASL), not a messenger.
+- XEP-0398 (×1): not an answer: XEP-0398 is an XMPP extension specification (User Avatar to vCard-Based Avatars conversion), not a messenger.
+- XEP-0402 (×1): not an answer: XEP-0402 is an XMPP extension specification (PEP Native Bookmarks), not a messenger.
+- XEP-0409 (×1): not an answer: XEP-0409 is an XMPP extension specification (Nickname/Message Sync-related extension), not a messenger.
+- XEP-0410 (×1): not an answer: XEP-0410 is an XMPP extension specification (MUC Self-Ping), not a messenger.
+- XEP-0411 (×1): not an answer: XEP-0411 is an XMPP extension specification (Bookmarks Conversion), not a messenger.
+- XEP-0420 (×1): not an answer: XEP-0420 is an XMPP extension specification (Stanza Content Encryption), not a messenger.
+- XEP-0424 (×1): not an answer: XEP-0424 is an XMPP extension specification (Message Retraction), not a messenger.
+- XEP-0425 (×1): not an answer: XEP-0425 is an XMPP extension specification (Message Moderation), not a messenger.
+- XEP-0433 (×1): not an answer: XEP-0433 is an XMPP extension specification (Extended Channel Search), not a messenger.
+- XEP-0445 (×1): not an answer: XEP-0445 is an XMPP extension specification (Pubsub Attachments-related extension), not a messenger.
+- XEP-0455 (×1): not an answer: XEP-0455 is an XMPP extension specification (Service Discovery of Client Capabilities-related extension), not a messenger.
+- XEP-0459 (×1): not an answer: XEP-0459 is an XMPP extension specification (Stanza Reactions-related extension), not a messenger.
+- XMPP Network Graph (×1): not an answer: This is a tool for visualizing the XMPP network, not an instant messenger, client, or protocol people chatted with.
+- XMPP Software (×1): not an answer: This is a generic term for XMPP software, not a specific named messenger.
+- XMPP Standards Foundation (×1): not an answer: This is the organization that develops XMPP standards, not an instant messenger.
+- XMPP Status Checker (×1): not an answer: This is a server status checking tool, not an instant messenger.
+- XMPP-FTW (×1): **to the Inbox** (judge unsure) as XMPP-FTW (race): I don't recognise this as a named XMPP client or service, so it needs a reviewer.
+- Xabber [ 53 ] [ 54 ] [ 55 ] (×1): not an answer: Page text with citation markers; the underlying name is a real XMPP client but the guess is not a clean answer.
+- Yik Yak (×1): not an answer: Anonymous local posting app whose main purpose is social posting, not messaging.
+- Zephyr Notification Service (×1): the model's name 'Zephyr' is already in the bank: MIT's Zephyr was a real instant-messaging and notification system used for chatting on campus.
+- Zoom Video Communications (×1): not an answer: Video conferencing service whose main purpose is not messaging.
+- active users (×1): not an answer: A metric, not an instant messenger.
+- advertisement targeting (×1): not an answer: An advertising technique, not an instant messenger.
+- adware (×1): not an answer: A category of unwanted software, not an instant messenger.
+- aioxmpp (×1): **to the Inbox** as aioxmpp (race): A real Python asyncio library implementing XMPP for building chat clients.
+- alt-tech (×1): not an answer: A loose category of alternative platforms, not a named messenger.
+- anobii (×1): not an answer: A book-cataloguing social network, not a messaging service.
+- another.im (×1): **to the Inbox** (judge unsure) as another.im (race): I don't recognise this as a named messenger, so it needs a reviewer.
+- anti-vaccine movement (×1): not an answer: A social movement, not an instant messenger.
+- app (×1): not an answer: A generic term, not a named instance.
+- application (×1): not an answer: A generic term, not a named instance.
+- application layer (×1): not an answer: A network-model layer, not an instant messenger.
+- application software (×1): not an answer: A generic category, not a named instance.
+- applications (×1): not an answer: A generic term, not a named instance.
+- apps (×1): not an answer: A generic term, not a named instance.
+- article "Comparison of XMPP clients" is from Wikipedia (×1): not an answer: Page text, not an answer.
+- automatic translation (×1): not an answer: A feature type, not an instant messenger.
+- backend (×1): not an answer: A generic term, not a named instance.
+- bandwidth (×1): not an answer: A networking quantity, not an instant messenger.
+- beta (×1): not an answer: A release stage, not an instant messenger.
+- beta testing cycle (×1): not an answer: A process, not an instant messenger.
+- better source needed (×1): not an answer: Wikipedia maintenance tag, not a messenger.
+- broadcast (×1): not an answer: Generic one-to-many transmission term, not a messenger.
+- browser (×1): not an answer: Web browser category, not a messaging program.
+- browser extension (×1): not an answer: Browser add-on category, not a messenger.
+- call forwarding (×1): not an answer: Telephony feature, not a messenger.
+- call screening (×1): not an answer: Telephony feature, not a messenger.
+- camera-equipped handsets (×1): not an answer: Hardware category, not a messenger.
+- cellular (×1): not an answer: Network type, not a messenger.
+- cellular networks (×1): not an answer: Network type, not a messenger.
+- cellular telephone number (×1): not an answer: Phone number concept, not a messenger.
+- channels (×1): not an answer: Generic term, not a named messenger.
+- chat (×1): not an answer: Generic category term, not a named messenger.
+- chat and data transfer (×1): not an answer: Generic description, not a named messenger.
+- chatbots (×1): not an answer: Automated programs category, not a messenger.
+- citation needed (×1): not an answer: Wikipedia maintenance tag, not a messenger.
+- clarification needed (×1): not an answer: Wikipedia maintenance tag, not a messenger.
+- client (×1): not an answer: Generic architecture term, not a named messenger.
+- client software (×1): not an answer: Generic category term, not a named messenger.
+- client-server (×1): not an answer: Architecture model, not a messenger.
+- closed captioning (×1): not an answer: Accessibility feature, not a messenger.
+- cloud (×1): not an answer: Generic computing term, not a messenger.
+- cloud computing (×1): not an answer: Computing model, not a messenger.
+- codec (×1): not an answer: Encoder/decoder category, not a messenger.
+- collaboration (×1): not an answer: Generic term, not a named messenger.
+- color-coding (×1): not an answer: Visual technique, not a messenger.
+- comic (×1): **to the Inbox** (judge unsure) as comic (race): Could mean Microsoft Comic Chat, an IRC chat client, but the bare word is not a name.
+- commercial software (×1): not an answer: A generic category, not a named messenger.
+- communication protocol (×1): not an answer: A generic category, not a named protocol.
+- communication protocols (×1): not an answer: A generic category, not a named protocol.
+- communication software (×1): not an answer: A generic category, not a named program.
+- communication within organizations (×1): not an answer: A description of a use, not a named instance.
+- comparison (×1): not an answer: A generic word, not a messenger.
+- compatibility layers (×1): not an answer: A generic concept, not a messenger.
+- computers (×1): not an answer: A generic category, not a messenger.
+- confidentiality (×1): not an answer: A security concept, not a messenger.
+- conspiracy theorists (×1): not an answer: A group of people, not a messenger.
+- contact list (×1): not an answer: A feature found in messengers, not a named instance.
+- conversation threading (×1): not an answer: A feature concept, not a named messenger.
+- conversation-level (×1): not an answer: An adjective, not a named messenger.
+- cookies (×1): not an answer: Web browser data, not a messenger.
+- court order (×1): not an answer: A legal term, not a messenger.
+- cross platform (×1): not an answer: A generic property, not a named messenger.
+- cross-platform (×1): not an answer: A generic property, not a named messenger.
+- daily active users (×1): not an answer: A usage metric, not a messenger.
+- data retention (×1): not an answer: A policy concept, not a messenger.
+- dating websites (×1): not an answer: A category of site, not a messenger.
+- decentralized (×1): not an answer: An adjective, not a named messenger.
+- decentralized social networking (×1): not an answer: A category of social networks, which are excluded unless messaging-focused.
+- denial-of-service attacks (×1): not an answer: A type of attack, not a messenger.
+- desktop (×1): not an answer: A generic term, not a named messenger.
+- desktop sharing (×1): not an answer: A screen-sharing feature, not an instant messenger.
+- desktops (×1): not an answer: Generic term for computers, not an instant messenger.
+- digital wallet (×1): not an answer: A payment concept, not an instant messenger.
+- direct marketing (×1): not an answer: A marketing practice, not an instant messenger.
+- display (×1): not an answer: Generic hardware term, not an instant messenger.
+- dm3 (×1): **to the Inbox** (judge unsure) as dm3 (heisenbug): I do not recognise this as a named instant messenger, so a reviewer should check where it was found.
+- dojox.xmpp (×1): **to the Inbox** as dojox.xmpp (heisenbug): The XMPP (Jabber) client module in the Dojo Toolkit's DojoX library, a real named instance of an XMPP chat client.
+- domain (×1): not an answer: A network naming concept, not an instant messenger.
+- double ratchet encryption (×1): not an answer: A cryptographic algorithm used by messengers such as Signal, not an instant messenger itself.
+- dynamic list (×1): not an answer: A generic data structure, not an instant messenger.
+- eM Client (×1): not an answer: An email client whose main purpose is email, not instant messaging.
+- eavesdropping (×1): not an answer: A security attack, not an instant messenger.
+- electronic devices (×1): not an answer: A generic category, not an instant messenger.
+- email (×1): not an answer: Email is a separate messaging medium, not instant messaging.
+- email addresses (×1): not an answer: Identifiers, not an instant messenger.
+- emergencies (×1): not an answer: A generic word, not an instant messenger.
+- emergency numbers (×1): not an answer: Telephone numbers for emergency services, not an instant messenger.
+- emoji (×1): not an answer: Pictographic characters, not an instant messenger.
+- emojis (×1): not an answer: Pictographic characters, not an instant messenger.
+- emoticons (×1): not an answer: Text-based expressions, not an instant messenger.
+- emulators (×1): not an answer: Software that imitates other systems, not an instant messenger.
+- encrypted (×1): not an answer: A generic adjective, not an instant messenger.
+- end-to-end encrypted (×1): not an answer: A property of communication, not an instant messenger.
+- end-to-end encryption (×1): not an answer: A cryptographic technique, not an instant messenger.
+- ephemeral (×1): not an answer: A generic adjective, not a named instant messenger.
+- esports (×1): not an answer: A competitive gaming category, not a messaging service, client, or protocol.
+- exchange (×1): not an answer: Microsoft Exchange is a mail and collaboration server, not an instant messenger.
+- expanding it (×1): not an answer: A phrase, not a named product or protocol.
+- extensible (×1): not an answer: An adjective, not a named instance.
+- fact-check (×1): not an answer: A verification activity, not a messenger.
+- failed verification (×1): not an answer: Page text or a phrase, not a messenger.
+- federated (×1): not an answer: An adjective describing a network model, not a named messenger.
+- file sharing (×1): not an answer: A general activity, not a messenger.
+- file transfer (×1): not an answer: A general activity, not a messenger.
+- filters (×1): not an answer: A generic term, not a messenger.
+- fire alarm (×1): not an answer: A physical device, not a messenger.
+- flat design (×1): not an answer: A UI style, not a messenger.
+- frabjous (×1): not an answer: A word from Carroll's Jabberwocky, not a messenger.
+- free and open-source (×1): not an answer: A licensing description, not a named messenger.
+- free and open-source software (×1): not an answer: A category of software, not a named messenger.
+- free/open source (×1): not an answer: A licensing description, not a named messenger.
+- freemium (×1): not an answer: A business model, not a messenger.
+- freeware (×1): not an answer: A software category, not a named messenger.
+- gaming (×1): not an answer: A general activity, not a messenger.
+- go-sendxmpp (×1): **to the Inbox** (judge unsure) as go-sendxmpp (heisenbug): A real Go XMPP command-line tool that only sends messages, so it is borderline as a chat client.
+- graphical user interface (×1): not an answer: A general concept, not a messenger.
+- group communication (×1): not an answer: A general concept, not a named messenger.
+- guide (×1): not an answer: A generic word, not a messenger.
+- hackint (×1): **to the Inbox** (judge unsure) as hackint (heisenbug): A real IRC network, which is chat infrastructure rather than a named messenger, so it is borderline.
+- hardware as a service (×1): not an answer: A cloud business model, not a messenger.
+- header (×1): not an answer: A generic web or document term, not a messenger.
+- here (×1): not an answer: A common word, not a named messenger.
+- hi5 (×1): not an answer: A social network whose main purpose is not messaging.
+- high definition (×1): not an answer: A display or video term, not a messenger.
+- hostname (×1): not an answer: A networking term, not a messenger.
+- https://arewep2pyet.com/ (×1): not an answer: A web page address, not a messenger.
+- hyperlinks (×1): not an answer: A web concept, not a messenger.
+- hyperlocal (×1): not an answer: A local-news or marketing term, not a messenger.
+- iOS 12 (×1): not an answer: An operating system version, not a messenger.
+- iOS 18 (×1): not an answer: An operating system version, not a messenger.
+- iOS 4 (×1): not an answer: An operating system version, not a messenger.
+- iOS 7 (×1): not an answer: An operating system version, not a messenger.
+- images (×1): not an answer: A generic term, not a messenger.
+- improve it (×1): not an answer: A phrase, not a messenger.
+- in-app purchases (×1): not an answer: A mobile payment concept, not a messenger.
+- inline citations (×1): not an answer: A writing concept, not a messenger.
+- instant communications (×1): not an answer: A generic phrase, not a named messenger.
+- instant messages (×1): not an answer: A generic term for messages, not a named messenger.
+- instant messaging (×1): not an answer: The general category, not a named instance.
+- interactive whiteboard (×1): not an answer: A display device, not a messenger.
+- interoperability (×1): not an answer: A general concept, not a messenger.
+- interoperable (×1): not an answer: An adjective, not a messenger.
+- irssi-xmpp (×1): **to the Inbox** as irssi-xmpp (race): A real XMPP/Jabber plugin for the irssi client, letting users chat over XMPP.
+- jabberd 1.x (×1): **to the Inbox** (judge unsure) as jabberd 1.x (race): A real Jabber/XMPP server, but a server rather than a messenger people chatted with, so borderline for review.
+- jabberd 2.x (×1): **to the Inbox** (judge unsure) as jabberd 2.x (race): A real Jabber/XMPP server, but a server rather than a messenger people chatted with, so borderline for review.
+- keynote speech (×1): not an answer: A talk format, not an instant messenger.
+- laptop (×1): not an answer: A hardware category, not a messaging service, client, or protocol.
+- laptops (×1): not an answer: A hardware category, not a messaging service, client, or protocol.
+- libpurple (×1): **to the Inbox** (judge unsure) as libpurple (heisenbug): A real multi-protocol IM library behind Pidgin, but it is a library rather than a client, service, or protocol, so a reviewer should decide.
+- like (×1): not an answer: A word, not a messaging product.
+- linguistics (×1): not an answer: An academic field, not a messenger.
+- list (×1): not an answer: A generic data structure, not a messenger.
+- live tweeting (×1): not an answer: An activity on a social network, not a messaging service.
+- local area network (×1): not an answer: A network type, not a messaging service.
+- meet.jit.si (×1): not an answer: Jitsi Meet is a video conferencing service whose main purpose is not instant messaging.
+- message-oriented middleware (×1): not an answer: A generic category of middleware, not a named instant messenger.
+- messaging (×1): not an answer: A generic activity, not a named instance.
+- messaging app (×1): not an answer: A generic category, not a named instance.
+- messaging apps (×1): not an answer: A generic category, not a named instance.
+- messaging service (×1): not an answer: A generic category, not a named instance.
+- messenger service (×1): not an answer: A generic category, not a named instance.
+- mewe (×1): not an answer: A social network whose main purpose is not messaging, so it is out.
+- micro.blog (×1): not an answer: A blogging platform, not a messenger.
+- misinformation (×1): not an answer: A concept, not a messenger.
+- mobile app (×1): not an answer: A generic category, not a named instance.
+- mobile apps (×1): not an answer: A generic category, not a named instance.
+- mobile device (×1): not an answer: A hardware category, not a messenger.
+- mobile devices (×1): not an answer: A hardware category, not a messenger.
+- mobile network operators (×1): not an answer: Telecom companies, not messengers.
+- mobile number (×1): not an answer: A phone number, not a messenger.
+- mobile payment (×1): not an answer: A payment category, not an instant messenger.
+- mobile phone (×1): not an answer: A device, not an instant messenger.
+- mobile phones (×1): not an answer: A device category, not an instant messenger.
+- mobile version (×1): not an answer: A generic software variant, not a named messenger.
+- monthly active users (×1): not an answer: A usage metric, not an instant messenger.
+- multicast (×1): not an answer: A network transmission method, not an instant messenger.
+- multimedia (×1): not an answer: A media category, not an instant messenger.
+- multiprotocol instant messaging (×1): not an answer: A generic category description, not a named instance.
+- naim (×1): **to the Inbox** as naim (race): Naim is a historical console-based AIM-style instant messaging client for Unix.
+- near real-time (×1): not an answer: A timing description, not an instant messenger.
+- needs update (×1): not an answer: Page text or a status label, not an instant messenger.
+- needs update? (×1): not an answer: Page text or a status label, not an instant messenger.
+- neighborhoods (×1): not an answer: Not an instant messenger.
+- neural network (×1): not an answer: A machine learning model, not an instant messenger.
+- news (×1): not an answer: A content category, not an instant messenger.
+- one time password (×1): not an answer: An authentication concept, not an instant messenger.
+- one-time passwords (×1): not an answer: An authentication concept, not an instant messenger.
+- online chat (×1): not an answer: A generic term, not a named instance.
+- online identity (×1): not an answer: A concept, not an instant messenger.
+- open standard (×1): not an answer: A general concept, not an instant messenger.
+- open systems (×1): not an answer: A general concept, not an instant messenger.
+- operating systems (×1): not an answer: A software category, not an instant messenger.
+- or proprietary (×1): not an answer: A fragment, not an instant messenger.
+- original research (×1): not an answer: A publishing concept, not an instant messenger.
+- over-the-top (×1): not an answer: A service category term, not a named instant messenger.
+- peer-to-peer (×1): not an answer: A network architecture, not a messaging service, client or protocol.
+- personal computers (×1): not an answer: A class of hardware, not a messaging program.
+- photographs (×1): not an answer: Images, not a messaging service.
+- point-to-point (×1): not an answer: A generic communication topology, not a messenger.
+- political advertising (×1): not an answer: Not a computing instance of a messenger.
+- presence information (×1): not an answer: A concept used by messengers, not a named messenger.
+- presentations (×1): not an answer: Slide documents, not a messaging service.
+- privacy settings (×1): not an answer: A configuration feature, not a messenger.
+- private messages (×1): not an answer: A generic feature, not a named messenger.
+- productivity (×1): not an answer: A general concept, not a messenger.
+- proof-of-work (×1): not an answer: A cryptographic technique, not a messenger.
+- proprietary (×1): not an answer: A licensing adjective, not a messenger.
+- proxy server (×1): not an answer: A network intermediary, not a messaging service.
+- push technology (×1): not an answer: A delivery model, not a named messenger.
+- radio telegraphy (×1): not an answer: A historical radio communication method, not an instant messenger.
+- rcirc (×1): **to the Inbox** as rcirc (race): An IRC chat client bundled with Emacs, and IRC is a chat protocol.
+- real life (×1): not an answer: Not a computing term or messenger.
+- real-time collaborative editing (×1): not an answer: A feature category of editors, not a messenger.
+- real-time text (×1): not an answer: A text-transmission concept, not a named messenger.
+- relate (×1): not an answer: A verb, not a messenger.
+- reliably sourced (×1): not an answer: Page text about citations, not a messenger.
+- screen sharing (×1): not an answer: A feature, not a named messenger.
+- screenshots (×1): not an answer: Images of a display, not a messenger.
+- secure communication (×1): not an answer: A generic concept, not a named messenger.
+- service mark (×1): not an answer: A trademark category, not a messenger.
+- session identifier (×1): not an answer: A generic identifier concept, not an instant messenger.
+- session-tracking (×1): not an answer: A technique or concept, not an instant messenger.
+- skins (×1): not an answer: A visual theme concept, not an instant messenger.
+- slideshow (×1): not an answer: A presentation format, not an instant messenger.
+- slixmpp (×1): **to the Inbox** (judge unsure) as Slixmpp (heisenbug): A Python XMPP client library; unclear whether a library counts as a messenger client.
+- smart grid (×1): not an answer: An electricity distribution concept, not an instant messenger.
+- smartphone (×1): not an answer: A device category, not an instant messenger.
+- smartphones (×1): not an answer: A device category, not an instant messenger.
+- social media (×1): not an answer: A broad category of platforms, not a named instant messenger.
+- social movements (×1): not an answer: A sociological concept, not an instant messenger.
+- social networking (×1): not an answer: A general category, not an instant messenger.
+- social networking service (×1): not an answer: A general category of social networks, which are excluded here.
+- social networking services (×1): not an answer: A general category of social networks, which are excluded here.
+- social networking sites (×1): not an answer: A general category of social networks, which are excluded here.
+- social relationships (×1): not an answer: A sociological concept, not an instant messenger.
+- software (×1): not an answer: A generic term, not an instant messenger.
+- software application (×1): not an answer: A generic term, not an instant messenger.
+- software license (×1): not an answer: A legal concept, not an instant messenger.
+- source code (×1): not an answer: A generic term, not an instant messenger.
+- speech recognition (×1): not an answer: A technology field, not an instant messenger.
+- spreadsheets (×1): not an answer: A document type, not an instant messenger.
+- standardized (×1): not an answer: An adjective, not an instant messenger.
+- stickers (×1): not an answer: A chat feature, not an instant messenger.
+- stravaganza (×1): **to the Inbox** (judge unsure) as Stravaganza (heisenbug): I do not recognise this as an instant messenger, so it needs review.
+- submit a pull request! (×1): not an answer: A phrase from a code-review workflow, not an instant messenger.
+- subscribing (×1): not an answer: A generic verb, not a named messaging service, client or protocol.
+- synthesis (×1): not an answer: Not a messaging service, client or protocol.
+- tablet computers (×1): not an answer: A hardware category, not an instant messenger.
+- talk page (×1): not an answer: A Wikipedia discussion page, not an instant messaging service.
+- tbh (×1): not an answer: An internet abbreviation meaning 'to be honest', not a messenger.
+- telephone (×1): not an answer: A generic voice device or technology, not a named instant messenger.
+- telephone calls (×1): not an answer: Voice calls are not an instant messenger.
+- telephone numbers (×1): not an answer: Identifiers, not a messaging service.
+- text (×1): not an answer: A generic medium, not a named messenger.
+- text messages (×1): not an answer: A generic kind of message, not a named service, client or protocol.
+- text messaging (×1): not an answer: A generic activity, not a named service, client or protocol.
+- texts (×1): not an answer: A generic plural noun, not a named messenger.
+- tribe.net (×1): not an answer: A social network whose main purpose is not messaging, so it is out.
+- tvtag (×1): **to the Inbox** (judge unsure) as TVTAG (heisenbug): I do not recognise this as a named messenger, so a reviewer should check where it was found.
+- underground (×1): not an answer: Not a messaging service, client or protocol.
+- user interface (×1): not an answer: A general concept, not an instant messenger.
+- user-interface (×1): not an answer: A general concept, not an instant messenger.
+- username (×1): not an answer: An account identifier, not a messaging service.
+- v4 (×1): not an answer: Refers to IP version 4, not an instant messenger.
+- v6 (×1): not an answer: Refers to IP version 6, not an instant messenger.
+- verifiably mention (×1): not an answer: Not a named messaging service, client or protocol.
+- verified accounts (×1): not an answer: A feature of accounts, not a named messenger.
+- verifying (×1): not an answer: A generic verb, not a messenger.
+- video (×1): not an answer: A generic media type, not a named messenger.
+- video calling (×1): not an answer: A generic feature, not a named messaging service.
+- video calls (×1): not an answer: Generic feature description, not a named messenger.
+- video chat (×1): not an answer: Generic feature description, not a named messenger.
+- video chatting (×1): not an answer: Generic activity description, not a named messenger.
+- video conference calls (×1): not an answer: Generic description of a call type, not a named messenger.
+- video conferencing (×1): not an answer: Generic category of service, not a named messenger.
+- video hosting service (×1): not an answer: Generic category; video hosting is not messaging.
+- video messaging (×1): not an answer: Generic description, not a named messenger.
+- video on demand (×1): not an answer: Streaming concept, not a messenger.
+- video-communication service (×1): not an answer: Generic category, not a named messenger.
+- videotelephony (×1): not an answer: Technology concept, not a named instance.
+- voice (×1): not an answer: Single word naming a medium, not a messenger.
+- voice calls (×1): not an answer: Generic call type, not a named messenger.
+- voice messages (×1): not an answer: Generic message type, not a named messenger.
+- voice transcription (×1): not an answer: Speech-to-text process, not a messenger.
+- voicemail (×1): not an answer: Telephony feature, not an instant messenger.
+- walkie talkie (×1): not an answer: Radio device, not an instant messenger.
+- web browser (×1): not an answer: Software category, not a messenger.
+- web conferencing (×1): not an answer: Generic category, not a named messenger.
+- web portal (×1): not an answer: Generic category, not a messenger.
+- website links (×1): not an answer: Web hyperlinks, not a messenger.
+- why? (×1): not an answer: Not an answer; a question or joke.
+- widgets (×1): not an answer: Generic UI components, not a messenger.
+- working group (×1): not an answer: Organisational term, not a messenger.
+- xmpp-client (×1): **to the Inbox** as XMPP client (leak): Any XMPP/Jabber client is explicitly accepted, and this names that class of client.
+- yaxim [ 17 ] (×1): the model's name 'Yaxim' is already in the bank: Yaxim is a real Android XMPP client; the bracketed citation marker is page residue, not part of the name.

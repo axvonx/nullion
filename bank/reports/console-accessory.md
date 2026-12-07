@@ -111,3 +111,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Satellaview (Satellaview was a satellite modem add-on for the Super Famicom delivering games and broadcasts, effectively a service/system add-on rather than an input or output controller. Listed in the accessories category, but it is closer to the add-on-as-system exclusion. Reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (36): RedOctane X-Plorer Controller, Dreamcast light gun, WingMan Warrior, ThrustMaster DirectConnect, Genius Flight 2000, Subor Keyboard, Joybooster, Panther XL, Gravis Stinger, Spaceball, Creative Blaster GamePad Cobra, InterAct HammerHead, Saturn 3D Control Pad, Atari Jaguar ProController, CD-i Gamepad, Intellivision controller, PlayStation Aim Controller, Sega Activator, Ring-Con, Wii Vitality Sensor, Rock Band drum kit, Taiko drum controller, Donkey Konga bongos, Thrustmaster HOTAS Warthog, Samba de Amigo maracas, Dreamcast Fishing Controller, Expansion Pak, Xbox Memory Unit, Dreamcast Jump Pack, Action Replay DS, Wii Speak, Nintendo Headset, Nintendo 64 Voice Recognition Unit, Dreamcast Microphone, LEGO Dimensions Toy Pad, Pokéwalker.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/console-accessory.md: 0.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).

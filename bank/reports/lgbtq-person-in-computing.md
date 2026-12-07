@@ -147,6 +147,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:14 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Zoe Quinn, Emily Gorcenski.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 2.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Kate Starbird, Pamela Zave, Sarah Jamie Lewis.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/lgbtq-person-in-computing.md: 28.
+- Left for you in the Inbox: 23 (23 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 16/16 sampled answers are members (100%); 13/16 also have an acceptable tier. Not members: none.

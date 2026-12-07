@@ -27,22 +27,23 @@
  ],
  "covers": {
   "core system and RPC": [
-   "reactos/reactos/base/services",
-   "Category:Windows services",
    "Category:Windows components",
+   "Category:Windows services",
+   "reactos/reactos/base/services",
    "src/win32",
    "src/windows-driver-docs"
   ],
   "networking": [
-   "reactos/reactos/base/services",
    "Category:Windows communication and services",
    "Category:Windows services",
+   "reactos/reactos/base/services",
    "src/win32",
    "src/windows-driver-docs"
   ],
   "security and identity": [
    "Category:Windows components",
    "Category:Windows services",
+   "reactos/reactos/base/services",
    "src/win32",
    "src/windows-driver-docs"
   ],
@@ -55,15 +56,30 @@
   "default-install client services": [
    "Category:Windows components",
    "Category:Windows services",
+   "reactos/reactos/base/services",
+   "src/microsoft-terminal",
    "src/win32",
-   "src/windows-driver-docs",
-   "src/microsoft-terminal"
+   "src/windows-driver-docs"
   ],
   "removed or legacy services": [
    "Category:Windows communication and services",
    "Category:Windows services",
    "reactos/reactos/base/services",
    "src/win32"
+  ]
+ },
+ "main": {
+  "Windows components": [
+   "Category:Windows components"
+  ],
+  "Windows communication and services": [
+   "Category:Windows communication and services"
+  ],
+  "Windows services": [
+   "Category:Windows services"
+  ],
+  "reactos/reactos/base/services": [
+   "reactos/reactos/base/services"
   ]
  }
 }

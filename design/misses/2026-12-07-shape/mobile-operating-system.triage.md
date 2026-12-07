@@ -1,0 +1,468 @@
+# Missed-guess triage: mobile-operating-system.md (2026-12-07)
+
+## mobile-operating-system · Name a smartphone or mobile operating system
+
+- KDE Plasma Mobile (×1): already in the bank
+- #debian-arm (×1): not an answer: A hashtag or IRC channel name, not a named mobile OS.
+- #debian-mobile (×1): not an answer: A hashtag or channel name; the real project is Mobian.
+- ? BenediktWildenhain (×1): not an answer: A person's name, not an OS.
+- ? MatíasTeplitzky (×1): not an answer: A person's name, not an OS.
+- ? kgoetz (×1): not an answer: A handle or person's name, not an OS.
+- Alternative routes in maps (×1): not an answer: A map feature, not an OS.
+- Always visible scrollbar (×1): not an answer: A UI setting, not an OS.
+- Amazon released Fire OS 6 to supported Fire HD devices (×1): not an answer: Page text sentence, not a bare OS name.
+- Android 6.0 "Marshmallow (×1): not an answer: A release of Android, not a distinct OS.
+- Android Builders Summit (×1): not an answer: A conference, not an OS.
+- Android-on-FreeRunner (×1): not an answer: A port of Android to the FreeRunner phone, not a separate OS.
+- Android_%28operating_system%29 (×1): not an answer: A URL slug for Android's article, not a name.
+- Apple Push Notification Service (×1): not an answer: A notification service, not an OS.
+- Apple Watch Series 1 and 2 (×1): not an answer: Hardware models, not an OS.
+- August Google posts the Fuchsia source code on GitHub (×1): not an answer: Page text sentence, not a bare OS name.
+- August Google releases Android 8.0 "Oreo (×1): not an answer: Page text about an Android release, not a distinct OS.
+- August Google releases Android 9.0 "Pie (×1): not an answer: Page text about an Android release, not a distinct OS.
+- August Huawei officially announces HarmonyOS (×1): not an answer: Page text sentence, not a bare OS name.
+- Autoexpanding text replacements (×1): not an answer: A text-input feature, not an OS.
+- B2G OS (×1): **to the Inbox** as B2G OS (leak): Mozilla's Boot to Gecko project, the name for Firefox OS.
+- BQ Aquaris E5 HD Ubuntu Edition (×1): not an answer: A phone model edition, not an OS.
+- Being upstreamed (×1): not an answer: Page text, not an OS.
+- Binary Runtime Environment for Wireless (×1): **to the Inbox** as BREW (leak): Qualcomm's mobile platform and OS for feature phones, expanded name.
+- BlackBerry includes all versions (×1): not an answer: Page text, not an OS name.
+- BlackBerry releases BlackBerry 10 version 10.3.3 (×1): not an answer: Page text sentence, not a bare OS name.
+- Browser can use its own engine (×1): not an answer: A browser feature description, not a named mobile operating system.
+- Browser force enable zoom (×1): not an answer: A browser setting description, not an operating system.
+- Browser keeps windows open on shutdown or crash (×1): not an answer: A browser behaviour description, not an operating system.
+- Browser keeps windows open when cleaning cookies (×1): not an answer: A browser behaviour description, not an operating system.
+- Browser open PDFs without storing (×1): not an answer: A browser feature description, not an operating system.
+- Browser private browsing mode (×1): not an answer: A browser feature, not an operating system.
+- Browser save audio/video (×1): not an answer: A browser feature description, not an operating system.
+- Browser search engine options (×1): not an answer: A browser settings description, not an operating system.
+- Browser text reflow [ 135 ] (×1): not an answer: A browser feature with a citation artifact, not an operating system.
+- Browser–email save images (×1): not an answer: A browser or email feature description, not an operating system.
+- Built-in system-wide dictionary (×1): not an answer: A generic feature description, not a named operating system.
+- Camera exposure metering from specified point (×1): not an answer: A camera feature description, not an operating system.
+- Camera focus at specified point (×1): not an answer: A camera feature description, not an operating system.
+- CategoryHardware (×1): not an answer: A wiki category label, not an operating system.
+- Check completeness of transclusions (×1): not an answer: A MediaWiki maintenance page title, not an operating system.
+- Cherry Mobile release Cherry OS based on Android (×1): **to the Inbox** (judge unsure) as Cherry OS (heisenbug): Cherry Mobile is a real phone brand, but I cannot confirm that Cherry OS is a distinct mobile OS rather than a custom skin.
+- Chromium for Debian (×1): not an answer: Chromium is a browser project and Debian is not a phone OS, so this is not an instance.
+- Chroot on Android (×1): not an answer: A technique for running a Linux environment on Android, not a named operating system.
+- Common APIs for smartphones (×1): not an answer: A generic concept, not a named operating system.
+- Comparison of Android-based Operating Systems (×1): not an answer: A comparison article title, not an operating system.
+- Comparison of Firefox OS devices (×1): not an answer: A comparison article title, not an operating system.
+- Comparison of mobile operating systems (×1): not an answer: A comparison article title, not a single operating system.
+- Comparison of open-source mobile phones (×1): not an answer: A comparison article title, not an operating system.
+- Comparison of satellite navigation software (×1): not an answer: A comparison article title, not a mobile operating system.
+- Core apps missing search (×1): not an answer: A bug or feature description, not an operating system.
+- Cosmo Communicator (×1): not an answer: It is a handheld device, not a mobile operating system.
+- Cost to develop for the mobile OS (×1): not an answer: This is a phrase about cost, not a named operating system.
+- Cost to publish app to official store (×1): not an answer: This is a phrase about app store fees, not a named operating system.
+- Creative Commons Attribution-ShareAlike 4.0 International (×1): not an answer: This is a license, not an operating system.
+- Current version release dates (×1): not an answer: This is a generic phrase, not a named operating system.
+- Custom home and lock screen wallpaper (×1): not an answer: This is a UI feature, not an operating system.
+- Custom vibrate alert patterns (×1): not an answer: This is a notification feature, not an operating system.
+- DRI for the Freerunner (×1): not an answer: DRI is a graphics subsystem term, and Freerunner names a phone, not an operating system.
+- DebConf22 sprint (×1): not an answer: This is a conference event, not an operating system.
+- Debian Android tools team (×1): not an answer: This is a project team, not an operating system.
+- Debian Free Software Guidelines (×1): not an answer: These are a policy document, not an operating system.
+- Debian Squeeze dual-booting with Maemo 5 (×1): not an answer: This describes a dual-boot activity rather than naming a single operating system.
+- Debian on a smart phone (×1): not an answer: This is a generic description, not a named operating system.
+- Debian on mobile devices (×1): not an answer: This is a generic description, not a named operating system.
+- Debian privacy policy (×1): not an answer: This is a policy document, not an operating system.
+- DebianOnMobile team (×1): not an answer: This is a project team, not an operating system.
+- Default web browser/engine (×1): not an answer: This is a generic software component, not a named operating system.
+- Desktop interactive widgets (×1): not an answer: This is a UI feature, not an operating system.
+- Device independent system updates (×1): not an answer: This is a generic concept, not a named operating system.
+- Direct file transfer over Bluetooth (×1): not an answer: This is a file transfer method, not an operating system.
+- Direct file transfer over NFC (×1): not an answer: This is a file transfer method, not an operating system.
+- Direct file transfer over Wi-Fi Direct (×1): not an answer: This is a file transfer method, not an operating system.
+- Dismiss repeating alarm clock before trigger (×1): not an answer: This is an alarm feature, not an operating system.
+- Document-centric multitasking (×1): not an answer: This is a multitasking concept, not a named operating system.
+- DragonBox Pyra Mobile Edition (×1): not an answer: This is a handheld device, not an operating system.
+- ECS G10IL (×1): not an answer: It is a motherboard model, not an operating system.
+- EMUI 9.0 (×1): not an answer: EMUI is Huawei's Android skin, which the prompt excludes.
+- EO Personal Communicator (×1): **to the Inbox** as EO OS (race): EO OS, from General Magic, ran on the EO Personal Communicator, an early handheld PDA.
+- Electromagnetic hypersensitivity (×1): not an answer: It is a medical condition, not an operating system.
+- Email sync protocols supported (×1): not an answer: This is a feature list phrase, not an operating system.
+- Embedded Linux Conference Europe (×1): not an answer: It is a conference, not an operating system.
+- End-to-end encrypted push notifications (×1): not an answer: This is a feature, not an operating system.
+- External storage encryption (×1): not an answer: This is a feature, not an operating system.
+- February Microsoft releases Windows Phone 8.1 (×1): not an answer: This is a sentence fragment, not an operating system name.
+- File manager write access to external storage (×1): not an answer: This is a permission description, not an operating system.
+- Fine grained storage usage (×1): not an answer: This is a feature description, not an operating system.
+- Firefox OS/Boot to Gecko (×1): the model's name 'Firefox OS' is already in the bank: Firefox OS, also called Boot to Gecko, was Mozilla's mobile operating system, now discontinued.
+- Fixed-priority preemptive (×1): not an answer: This is a scheduling technique, not an operating system.
+- Free Software Foundation (×1): not an answer: It is a non-profit organization, not an operating system.
+- Free and open-source software portal (×1): not an answer: This is a website or portal, not an operating system.
+- Freeing my tablet (×1): not an answer: This is a page title or phrase, not an operating system.
+- Further information (×1): not an answer: This is page text, not an operating system.
+- GNU General Public License (×1): not an answer: It is a software license, not an operating system.
+- GNU on Smartphones (×1): not an answer: This is a page or talk title, not an operating system name.
+- Galaxy Note 10.1 (×1): not an answer: It is a Samsung tablet model, not an operating system.
+- General protection fault (×1): not an answer: This is a CPU exception, not an operating system.
+- Gentoo on Android (×1): not an answer: It is a Gentoo chroot project running on Android, not a standalone operating system.
+- Golden Delicious Letux 2804 (×1): not an answer: It is a hardware handheld device, not an operating system.
+- Golden Delicious Pyra Phone (×1): not an answer: It is a hardware handheld device, not an operating system.
+- Google Chrome for Android (×1): not an answer: It is a browser app, not an operating system.
+- Google releases Android "9" as a developer preview (×1): not an answer: Sentence from page text, not the name of an OS.
+- Google releases Android 10 (×1): not an answer: Sentence from page text, not the name of an OS.
+- Google releases Android 6.0 "Marshmallow (×1): not an answer: Sentence from page text, not the name of an OS.
+- Google releases Android 7.0 "Nougat" . [ 114 ] (×1): not an answer: Sentence with a citation marker from page text, not the name of an OS.
+- Google releases Android KitKat 4.4 (×1): not an answer: Sentence from page text, not the name of an OS.
+- HarmonyOS HarmonyOS NEXT (×1): the model's name 'HarmonyOS' is already in the bank: Huawei's mobile and device operating system, with HarmonyOS NEXT as a version of it.
+- History of tablet computers (×1): not an answer: Article title, not the name of an OS.
+- How to run Debian or Ubuntu GNU/Linux on your Android (×1): not an answer: Article title, not the name of an OS.
+- Huawei releases EMUI 9.0 (×1): not an answer: Sentence from page text; EMUI is a custom skin, which is out of scope.
+- Huawei/Honor Band Operating System (×1): not an answer: Wearable fitness-band OS, which is not a phone, PDA or tablet OS.
+- Hybris/libhybris (×1): not an answer: libhybris is an Android compatibility library, not an operating system.
+- Inter-process communication (×1): not an answer: General computing concept, not an OS.
+- Interchangeable external memory cards (×1): not an answer: Hardware feature, not an OS.
+- Is there hope for Linux on Smartphones? (×1): not an answer: Article title, not the name of an OS.
+- Jonathan Michalon (×1): not an answer: Person's name, not an OS.
+- Keyboard cursor controller (×1): not an answer: Input concept, not an OS.
+- Keyboard next word prediction (×1): not an answer: Input feature, not an OS.
+- Latest GTK3 work (×1): not an answer: Phrase from page text, not an OS.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not an OS.
+- Legality of recording by civilians (×1): not an answer: Legal topic, not an OS.
+- Linux Embedded Conference (×1): not an answer: Conference, not an OS.
+- Linux for mobile devices (×1): not an answer: Topic or category, not a named OS.
+- Linux mainlining (×1): not an answer: Kernel development process, not an OS.
+- List of custom Android distributions (×1): not an answer: List page title, not a named OS.
+- List of open-source hardware projects (×1): not an answer: List page title, not an OS.
+- List of open-source mobile phones (×1): not an answer: A Wikipedia-style list title, not an operating system.
+- List_of_open_source_Android_applications (×1): not an answer: A page title for a list of apps, not an operating system.
+- MPL 2.0 (×1): not an answer: A software licence, not an operating system.
+- Maemo 5 (×1): **to the Inbox** as Maemo 5 (race): Nokia's Linux-based mobile OS, version 5, used on the N900.
+- Maemo CSSU repositories (×1): not an answer: Software repositories for a community update project, not an operating system.
+- Mainline board file (×1): not an answer: A kernel board configuration term, not an operating system.
+- Major web browsers available [ 110 ] (×1): not an answer: Wikipedia page text with a citation marker, not an operating system.
+- May Huawei release LiteOS version 2.1 (×1): not an answer: A sentence, not the name of an operating system.
+- Media player audio scrubbing (×1): not an answer: A media player feature, not an operating system.
+- Media player double speed playing (×1): not an answer: A media player feature, not an operating system.
+- Media player fine scrubbing (×1): not an answer: A media player feature, not an operating system.
+- Media player on-device playlist creation (×1): not an answer: A media player feature, not an operating system.
+- Media player video scrubbing (×1): not an answer: A media player feature, not an operating system.
+- MeeGo 1.2 Harmattan (×1): **to the Inbox** as MeeGo Harmattan (heisenbug): The MeeGo-based mobile OS for the Nokia N9, released as MeeGo 1.2 Harmattan.
+- Meizu MX4 Ubuntu Edition (×1): not an answer: A phone model with a software edition, not an operating system itself.
+- Meizu PRO 5 Ubuntu Edition (×1): not an answer: A phone model with a software edition, not an operating system itself.
+- Mental health from overuse (×1): not an answer: A phrase about health, not an operating system.
+- Metropolitan Area Network Darmstadt (×1): not an answer: A network project in Darmstadt, not an operating system.
+- MichaelDorrington (×1): not an answer: A personal name, not an operating system.
+- Mobile app distributions (×1): not an answer: A generic category of app distribution, not a named operating system.
+- Mobile operating systems (×1): not an answer: A generic category, not a named instance of an operating system.
+- Mobile specific software (×1): not an answer: A generic description, not a named operating system.
+- More links in the devices and installers sections (×1): not an answer: Page text, not an operating system.
+- More on the ChrootOnAndroid page (×1): not an answer: Page text referring to a tool, not an operating system.
+- Moto X (×1): not an answer: A Motorola phone model, not an operating system.
+- Motorola Droid 4 XT894 (×1): not an answer: A phone model, not an operating system.
+- Motorola Razr Ultra [ 22 ] (×1): not an answer: A phone model with a footnote marker, not an operating system.
+- Move apps to external storage (×1): not an answer: A feature description, not an operating system.
+- Multilevel feedback queue (×1): not an answer: A CPU scheduling algorithm, not an operating system.
+- Multimedia Messaging Service (×1): not an answer: A messaging protocol, not an operating system.
+- Multiple mobile phones per contact (×1): not an answer: A contacts feature description, not an operating system.
+- Multitasking Cooperative (×1): not an answer: A multitasking concept, not an operating system.
+- My phone runs Debian (×1): not an answer: A joke or sentence, not an operating system name.
+- N9 Kernel update project (×1): not an answer: A kernel update project for a device, not a named operating system.
+- Needs upstreaming (×1): not an answer: Page text or a note, not an operating system.
+- Network operating system (×1): not an answer: A generic category of operating system, not a named phone or tablet OS.
+- Nexus 4 (×1): not an answer: A phone model, not an operating system.
+- Nexus S (×1): not an answer: A phone model, not an operating system.
+- Nintendo 3DS system software (×1): not an answer: Console firmware for a handheld game console, not a phone, PDA or tablet OS.
+- Nintendo DSi system software (×1): not an answer: Console firmware for a handheld game console, not a phone, PDA or tablet OS.
+- Nintendo Switch system software (×1): not an answer: Console firmware for a game console, not a phone, PDA or tablet OS.
+- Nintendo system software (×1): not an answer: A generic console firmware reference, not a named phone or tablet OS.
+- Nokia N800 / N810 (×1): not an answer: Internet tablet device models, not an operating system name.
+- Non-English languages support (×1): not an answer: A feature description, not an operating system.
+- Non-English voice recognition (×1): not an answer: A feature description, not an operating system.
+- Non-carrier-based integrated messaging (×1): not an answer: A messaging feature description, not an operating system.
+- Non-discriminatory stores (×1): not an answer: A phrase about app stores, not an operating system.
+- Non-intrusive incoming calls (×1): not an answer: A feature description, not an operating system.
+- Non-intrusive notifications (×1): not an answer: A feature description, not an operating system.
+- Notification view widgets (×1): not an answer: A UI feature description, not an operating system.
+- November Tizen releases Tizen 3.0 (×1): not an answer: Page text fragment from a release timeline, not a name.
+- OS X (×1): not an answer: Apple's desktop operating system, not one made for phones, PDAs or tablets.
+- Obsolete / Unclassed (×1): not an answer: Page text or a category label, not an operating system.
+- Offline voice recognition (×1): not an answer: A software feature, not an operating system.
+- On device picture categorization (×1): not an answer: A software feature, not an operating system.
+- On device picture description and search (×1): not an answer: A software feature, not an operating system.
+- Open-source mobile phones (×1): not an answer: A category of devices, not a named operating system.
+- OpenPVRSGX Linux Driver Group (×1): not an answer: A driver project for a GPU, not an operating system.
+- Openmoko FreeRunner (×1): not an answer: A phone handset, not an operating system.
+- Openmoko Neo 1973 (×1): not an answer: A phone handset, not an operating system.
+- Openmoko Neo FreeRunner (×1): not an answer: A phone handset, not an operating system.
+- Optical character recognition (×1): not an answer: A technique, not an operating system.
+- Optical character recognition input method (×1): not an answer: A technique, not an operating system.
+- PEN/GEOS 3.0 (×1): **to the Inbox** as PenGEOS (race): A GEOS variant by GeoWorks for pen-based PDAs, so a real dead mobile OS.
+- PRISM surveillance program (×1): not an answer: A government surveillance program, not an operating system.
+- Per-app background execution (×1): not an answer: An OS permission feature, not an operating system.
+- Per-app microphone access (×1): not an answer: An OS permission feature, not an operating system.
+- Per-app network data usage auditing (×1): not an answer: An OS feature, not an operating system.
+- Per-app shared files access (×1): not an answer: An OS permission feature, not an operating system.
+- Per-app user data access (×1): not an answer: An OS permission feature, not an operating system.
+- Phantom vibration syndrome (×1): not an answer: A perceptual phenomenon, not an operating system.
+- Phone number links to dialer (×1): not an answer: A UI behaviour, not an operating system.
+- Photo/video import from memory cards (×1): not an answer: A feature, not an operating system.
+- PlayStation Portable system software (×1): not an answer: Firmware for a handheld console, not a phone, PDA or tablet OS.
+- PlayStation Vita system software (×1): not an answer: Firmware for a handheld console, not a phone, PDA or tablet OS.
+- Preboot Execution Environment (×1): not an answer: PXE is a network boot protocol, not a mobile operating system.
+- Privacy of synchronization [ 385 ] (×1): not an answer: This is a page or citation fragment, not an operating system.
+- Project Sandcastle (×1): not an answer: Sandcastle is a documentation-generation tool, not a mobile operating system.
+- Real-time operating system (×1): not an answer: This is a generic category of operating system, not a named instance.
+- Related ML thread (×1): not an answer: This is page text, not an operating system.
+- Remote device location tracking (×1): not an answer: This describes a feature, not an operating system.
+- Remote device locking and/or data wipe (×1): not an answer: This describes a security feature, not an operating system.
+- Replicant guide to rooting Android devices (×1): not an answer: This is a guide title; Replicant itself is an OS but the answer is the document.
+- Roku Digital Video Player (×1): not an answer: This is a streaming hardware device, not a phone or tablet operating system.
+- Sailfish OS Hardware Adaptation Development Kit (×1): not an answer: This is a developer kit for Sailfish OS, not the operating system itself.
+- Samsung Galaxy Note 10.1 (×1): not an answer: This is a device, not an operating system.
+- Samsung Galaxy S (×1): not an answer: This is a device, not an operating system.
+- Samsung Galaxy S3 / Note II (×1): not an answer: These are devices, not operating systems.
+- Samsung Galaxy S5 (×1): not an answer: This is a device, not an operating system.
+- Samsung Galaxy S8+ (×1): not an answer: This is a device, not an operating system.
+- Samsung eMMC unlock (×1): not an answer: This is an unlocking procedure, not an operating system.
+- Search all fields of internal objects (×1): not an answer: This is a feature description, not an operating system.
+- Search multiple internal apps at once (×1): not an answer: This is a feature description, not an operating system.
+- See also the devices section and the exploits (×1): not an answer: This is page text, not an operating system.
+- See the MobileApps page (×1): not an answer: This is page text, not an operating system.
+- Separate volume for ringtone and media (×1): not an answer: This is a feature description, not an operating system.
+- Shell Command-line interface (×1): not an answer: A command-line shell is a program interface, not a mobile operating system.
+- Shiftphone Shift 6mq (×1): not an answer: This is a phone model, not an operating system.
+- Show remembered Wi-Fi connections (×1): not an answer: This is a feature description, not an operating system.
+- Smartphone operating systems (×1): not an answer: This is a generic category, not a named operating system.
+- Software Freedom Conservancy (×1): not an answer: A nonprofit organisation, not an operating system.
+- Sony Ericsson Java Platform (×1): not an answer: A Java ME runtime platform for feature phones, not a standalone operating system.
+- Subpages of this template (×1): not an answer: Wiki page text, not an operating system.
+- Supported CPU architecture (×1): not an answer: A generic concept, not an operating system.
+- Sync to cloud communication encryption (×1): not an answer: A description of a security feature, not an operating system.
+- System wide base text size (×1): not an answer: A display setting, not an operating system.
+- TCL Wearable Real Time Operating System (×1): **to the Inbox** (judge unsure) as TCL Wearable Real Time Operating System (heisenbug): Unfamiliar wearable RTOS; wearables are outside the phone, PDA and tablet scope, and it is not recognised.
+- Tablet operating systems (×1): not an answer: A category name, not a specific operating system.
+- Telecommunication (×1): not an answer: A generic concept, not an operating system.
+- Telecommunication portal (×1): not an answer: Wiki portal page title, not an operating system.
+- Telecommunication portal Telephones portal Category (×1): not an answer: Wiki category page text, not an operating system.
+- Template:Navbox documentation (×1): not an answer: Wiki template page text, not an operating system.
+- Template:Navbox/doc (×1): not an answer: Wiki template page reference, not an operating system.
+- The current state of Debian on smartphones (×1): not an answer: An article title, not an operating system.
+- The people who work on various distributions (×1): not an answer: A description of people, not an operating system.
+- Third party input methods (×1): not an answer: A generic concept, not an operating system.
+- This list may not reflect recent changes (×1): not an answer: Wiki boilerplate text, not an operating system.
+- Towards a bright future with Mobian? (×1): not an answer: An article title; Mobian is real but the guess is not an operating system name.
+- Transclusion maintenance (×1): not an answer: Wiki page text, not an operating system.
+- USA use restrictions while driving (×1): not an answer: A legal topic, not an operating system.
+- Ubuntu 16.04 LTS "Xenial Xerus (×1): not an answer: A desktop/server Ubuntu release, not a phone or tablet operating system.
+- Underlining spell checker (×1): not an answer: A text feature, not an operating system.
+- Update Your Mobile Operating System (×1): not an answer: An instruction, not an operating system.
+- Usage share of operating systems (×1): not an answer: A statistics topic, not an operating system.
+- User features comparison (×1): not an answer: Wiki page text, not an operating system.
+- User space and kernel space (×1): not an answer: This is a pair of OS design concepts, not a named phone, PDA, or tablet OS.
+- Version 1803 "April 2018 Update (×1): not an answer: This is a Windows 10 feature update release, not a separate mobile operating system.
+- Version 1809 "October 2018 Update (×1): not an answer: This is a Windows 10 feature update release, not a separate mobile operating system.
+- WPA PEAP (×1): not an answer: This is a Wi-Fi security authentication method, not an operating system.
+- While-in-use permissions (×1): not an answer: This is a mobile permission model feature, not an operating system.
+- Windows 10 Mobile version history (×1): not an answer: This describes the history of an OS rather than naming one.
+- Windows XP Tablet PC Edition (×1): **to the Inbox** as Windows XP Tablet PC Edition (race): This was a Windows XP edition built for tablet PCs, so it counts as a tablet OS.
+- Wired digital audio output (×1): not an answer: This is an audio connection type, not an operating system.
+- Wireless Application Protocol (×1): not an answer: WAP is a protocol stack for mobile web access, not an operating system.
+- Wireless anti-tracking [ 390 ] (×1): not an answer: This is a privacy feature description with page-text markers, not an operating system.
+- Wireless video/audio streaming to set top boxes/TVs/speakers (×1): not an answer: This describes a streaming function, not an operating system.
+- XDA Developers forum (×1): not an answer: This is an online community, not an operating system.
+- XHTML-MP (×1): not an answer: This is a markup language profile for mobile web pages, not an operating system.
+- Xiaomi Mi Band Operating System (×1): not an answer: The Mi Band is a fitness wearable, which falls outside the phone, PDA, and tablet scope.
+- Zero knowledge encryption [ 374 ] (×1): not an answer: This is an encryption concept with page-text markers, not an operating system.
+- address book (×1): not an answer: This is a phone app feature, not an operating system.
+- adoption (×1): not an answer: This is a generic word, not an operating system.
+- advertising (×1): not an answer: This is a generic word, not an operating system.
+- agenda (×1): not an answer: This is a generic word, not a named mobile operating system.
+- airplane mode (×1): not an answer: This is a phone setting, not an operating system.
+- alarm clock (×1): not an answer: This is a generic app or feature, not an operating system.
+- android-rooting-tools (×1): not an answer: This is a tool package for rooting, not an operating system.
+- android-tools-devel (×1): not an answer: This is a developer tools package such as adb, not an operating system.
+- app store (×1): not an answer: This is a software distribution service, not an operating system.
+- application framework (×1): not an answer: This is a software component within an OS, not an operating system itself.
+- applications (×1): not an answer: A generic word for software, not a named mobile operating system.
+- arm-sdk (×1): not an answer: A development kit for ARM processors, not an operating system.
+- autotools (×1): not an answer: A build-system toolchain, not an operating system.
+- baseband (×1): not an answer: The cellular radio subsystem, not an operating system.
+- baseband chip (×1): not an answer: A hardware component, not an operating system.
+- baseband processor (×1): not an answer: A hardware component, not an operating system.
+- being upstreamed (×1): not an answer: A phrase about code merging into upstream projects, not an operating system.
+- brute-force attacks (×1): not an answer: A category of security attack, not an operating system.
+- bugs (×1): not an answer: A generic term for software defects, not an operating system.
+- bzr (×1): not an answer: Bazaar, a version control system, not an operating system.
+- campaigns (×1): not an answer: A generic term, not an operating system.
+- categories (×1): not an answer: A generic term, not an operating system.
+- cedarus (×1): not an answer: A video decoder driver for Allwinner chips, not an operating system.
+- changing this notice to be more specific (×1): not an answer: Page text from a wiki maintenance notice, not an operating system.
+- citation needed (×1): not an answer: Wikipedia page text, not an operating system.
+- clarification needed (×1): not an answer: Page text from a wiki maintenance notice, not an operating system.
+- clipboard (×1): not an answer: A system feature for copy and paste, not an operating system.
+- closed-source (×1): not an answer: A licensing property, not an operating system.
+- cmake (×1): not an answer: A build-system generator, not an operating system.
+- compiled (×1): not an answer: A generic term, not an operating system.
+- config (×1): not an answer: A generic term for configuration, not an operating system.
+- contactless (×1): not an answer: A generic term for payment or NFC technology, not an operating system.
+- copyleft (×1): not an answer: A licensing concept, not an operating system.
+- custom skins (×1): not an answer: Launchers and custom skins are explicitly excluded by the prompt.
+- debian-arm (×1): not an answer: A Debian Linux port for ARM hardware, not a phone or tablet operating system.
+- debian-cd (×1): not an answer: A Debian CD-image build tooling name, not a phone or mobile OS.
+- debian-devel (×1): not an answer: A Debian developers' mailing list, not an operating system.
+- debian-embedded (×1): not an answer: A Debian embedded-systems mailing list, not an operating system.
+- debian-kernel (×1): not an answer: A Debian kernel mailing list, not an operating system.
+- debian-mobile mailing list (×1): not an answer: A mailing list, not an operating system.
+- desktop computer (×1): not an answer: A hardware category, not an operating system.
+- desktop computers (×1): not an answer: A hardware category, not an operating system.
+- devices (×1): not an answer: A generic term for hardware, not an operating system.
+- dfu-util (×1): not an answer: A command-line firmware-flashing tool, not an operating system.
+- disambiguation page (×1): not an answer: A wiki page type, not an operating system.
+- disclosures (×1): not an answer: A generic term for security reports, not an operating system.
+- distributions (×1): not an answer: A generic term for Linux distributions, not a specific mobile OS.
+- documentation (×1): not an answer: A generic term, not an operating system.
+- donating (×1): not an answer: An action, not an operating system.
+- e-readers (×1): not an answer: A device category, not an operating system.
+- embedded Linux events (×1): not an answer: Conference or event names, not an operating system.
+- embedded systems (×1): not an answer: A general category, not an operating system.
+- encryption (×1): not an answer: A cryptographic technique, not an operating system.
+- existing FLOSS user experiences (×1): not an answer: A phrase, not an operating system.
+- exploits (×1): not an answer: A generic security term, not an operating system.
+- fbkeyboard (×1): not an answer: A framebuffer virtual keyboard component, not an operating system.
+- feature phones (×1): not an answer: A device category, not an operating system.
+- firmware (×1): not an answer: A generic term for device software, not a named OS.
+- firmwares_nonfree (×1): not an answer: A package or repository name for proprietary firmware, not an operating system.
+- first generation (×1): not an answer: A generic phrase, not an operating system.
+- fork (×1): not an answer: A generic word for a code copy, not a named phone or mobile OS.
+- forked (×1): not an answer: A generic past-tense word, not a named phone or mobile OS.
+- formatted (×1): not an answer: A generic word meaning a disk or device was wiped, not a named OS.
+- frameworks (×1): not an answer: A generic category of software, not a named OS.
+- free and open-source (×1): not an answer: A licensing description, not a named OS.
+- free and open-source software (×1): not an answer: A generic category of software, not a named OS.
+- free software (×1): not an answer: A generic category of software, not a named OS.
+- freedreno (×1): not an answer: A Mesa GPU driver for Adreno chips, not an operating system.
+- further explanation needed (×1): not an answer: Page text, not an OS name.
+- gaming computer (×1): not an answer: A generic hardware category, not an OS.
+- general purpose computers (×1): not an answer: A generic hardware category, not an OS.
+- glshim (×1): not an answer: An OpenGL compatibility library, not an operating system.
+- gpl-violations.org (×1): not an answer: A website, not an OS.
+- graphical user interface (×1): not an answer: A generic concept, not a named OS.
+- grate-driver (×1): not an answer: A driver project for NVIDIA Tegra hardware, not an operating system.
+- gta01/gta02 (×1): not an answer: Openmoko hardware revision codenames, not an operating system.
+- handheld (×1): not an answer: A generic device category, not an OS.
+- hardware (×1): not an answer: A generic category, not an OS.
+- heavy use of proprietary components (×1): not an answer: Page text, not an OS name.
+- hezukame@gmail.com (×1): not an answer: An email address, not an OS.
+- http://forum.xda-developers.com/showthread.php?t=890460 (×1): not an answer: A URL, not an OS.
+- http://news.ycombinator.com/item?id=2348907 (×1): not an answer: A URL, not an OS.
+- http://rzr.online.fr/q/mobile (×1): not an answer: A URL, not an OS.
+- http://talk.maemo.org/showthread.php?p=961128#post961128 (×1): not an answer: A URL, not an OS.
+- http://wiki.debian.org/ (×1): not an answer: A URL, not an OS.
+- http://wiki.debian.org/DebianOnHandhelds (×1): not an answer: A wiki URL about Debian on handhelds, not a named mobile OS.
+- http://wiki.debian.org/Handheld (×1): not an answer: A wiki URL for a handheld topic page, not a named mobile OS.
+- http://wiki.debian.org/Hardware (×1): not an answer: A wiki URL for a hardware page, not a named mobile OS.
+- http://www.cyanogenmod.com/ (×1): the model's name 'CyanogenMod' is already in the bank: CyanogenMod was a custom Android-based firmware distribution, a full mobile OS for phones and tablets.
+- https://code.google.com/p/android/issues/detail?id=3732 (×1): not an answer: A bug tracker issue URL, not a named mobile OS.
+- https://garage.maemo.org/projects/moebian (×1): **to the Inbox** as Moebian (heisenbug): Moebian was a Debian-based Linux userland for Maemo handhelds such as the Nokia N900.
+- https://github.com/etnaviv (×1): not an answer: A GitHub URL for a GPU driver project, not a mobile OS.
+- https://programm.froscon.org/2023/events/2950.html (×1): not an answer: An event page URL, not a named mobile OS.
+- https://wiki.ubuntu.com/MobileTeam (×1): not an answer: A wiki URL for a team page, not an OS name.
+- improve this article (×1): not an answer: Wikipedia page text, not a mobile OS.
+- imx_usb_loader (×1): not an answer: A USB boot-loading tool for NXP i.MX chips, not an OS.
+- input methods (×1): not an answer: A generic concept, not a mobile OS.
+- installers (×1): not an answer: A generic concept, not a mobile OS.
+- ipwndfu (×1): not an answer: An iOS exploit tool, not an operating system.
+- jailbreaking (×1): not an answer: A process, not a mobile OS.
+- kernel and core (×1): not an answer: Generic OS terms, not a named mobile OS.
+- kexecboot (×1): not an answer: A boot loader for handheld devices, not an operating system.
+- kill switches (×1): not an answer: A generic concept, not a mobile OS.
+- last modified 2026-11-21 21:22:37 (×1): not an answer: Page text, not a mobile OS.
+- libraries (×1): not an answer: A generic concept, not a mobile OS.
+- lk2nd (×1): not an answer: A second-stage bootloader for Qualcomm Android devices, not an OS.
+- logic board (×1): not an answer: A hardware component, not a mobile OS.
+- make (×1): not an answer: A build tool, not a mobile OS.
+- mesa (×1): not an answer: A graphics library, not a mobile OS.
+- middleware (×1): not an answer: A generic software category, not a mobile OS.
+- mobile and embedded devices (×1): not an answer: A category of devices, not a named operating system.
+- mobile devices (×1): not an answer: A category of devices, not a named operating system.
+- mobile effort (×1): not an answer: Not an operating system or any named software.
+- mobile phones (×1): not an answer: Devices, not an operating system.
+- mobile web site (×1): not an answer: A web page type, not an operating system.
+- modem not isolated (×1): not an answer: Reads as a joke or page text, not an operating system.
+- more than one topic (×1): not an answer: Page text, not an operating system.
+- named references (×1): not an answer: Page text, not an operating system.
+- navigational template (×1): not an answer: Page text, not an operating system.
+- netbooks (×1): not an answer: A class of small laptops, not an operating system.
+- notes (×1): not an answer: Generic word, not an operating system.
+- old Debian packages (×1): not an answer: Software packages, not an operating system for phones.
+- open architecture (×1): not an answer: A design concept, not a named operating system.
+- open source (×1): not an answer: A licensing model, not a named operating system.
+- open-hardware (×1): not an answer: A hardware philosophy, not an operating system.
+- open-source (×1): not an answer: A licensing model, not a named operating system.
+- operating system (×1): not an answer: The generic term itself, not a named instance.
+- operating systems (×1): not an answer: The generic term itself, not a named instance.
+- original message (×1): not an answer: Not an operating system.
+- osk-sdl (×1): not an answer: An on-screen keyboard library for SDL, not an operating system.
+- others in Android/MeeGo/Maemo/Tizen/FirefoxOS (×1): not an answer: A list of references rather than a single named operating system.
+- packaged (×1): not an answer: Generic word, not an operating system.
+- parameter (×1): not an answer: Programming term, not an operating system.
+- penguinphone (×1): **to the Inbox** (judge unsure) as penguinphone (heisenbug): Not recognised as a known phone operating system, so sent to review.
+- permissive (×1): not an answer: A licensing adjective, not an operating system.
+- permissive license (×1): not an answer: A software license type, not an operating system.
+- personal (×1): not an answer: A generic adjective, not an operating system.
+- personal computer (×1): not an answer: A hardware category, not a mobile operating system.
+- personal computers (×1): not an answer: A hardware category, not a mobile operating system.
+- phone cloning (×1): not an answer: A fraud technique, not an operating system.
+- pkg-e (×1): not an answer: A packaging tool name, not a mobile operating system.
+- pkg-fso (×1): not an answer: A Debian package for the freesmartphone.org framework, not an operating system.
+- ported to mainline linux (×1): not an answer: A phrase describing a porting effort, not an operating system.
+- predictive text (×1): not an answer: An input feature, not an operating system.
+- printers (×1): not an answer: Hardware devices, not an operating system.
+- proprietary (×1): not an answer: An adjective, not an operating system.
+- proprietary drivers (×1): not an answer: Driver software, not an operating system.
+- proprietary software (×1): not an answer: A software category, not a named operating system.
+- proprietized (×1): not an answer: Not an operating system name.
+- qi (×1): not an answer: A wireless charging standard, not an operating system.
+- real-time operating system (×1): not an answer: A generic category, not a named instance.
+- real-time operating systems (×1): not an answer: A generic category, not a named instance.
+- realme Wearable Operating System (×1): not an answer: A smartwatch OS, which falls outside phones, PDAs and tablets.
+- removed from Debian (×1): not an answer: A phrase about packaging status, not an operating system.
+- repo (×1): not an answer: A version-control term, not an operating system.
+- rkflashtool (×1): not an answer: A firmware flashing tool, not an operating system.
+- security concerns (×1): not an answer: A phrase, not an operating system.
+- semi-supported by OsmocomBB (×1): not an answer: A phrase about support status, not an operating system.
+- services (×1): not an answer: A generic term, not an operating system.
+- sfdroid (×1): **to the Inbox** (judge unsure) as SFDroid (heisenbug): Appears to be an Android compatibility layer for Sailfish OS rather than a standalone phone OS, and I am not certain.
+- shell script (×1): not an answer: A kind of program file, not an operating system.
+- silent mode (×1): not an answer: A phone setting, not an operating system.
+- single-board computer (×1): not an answer: A hardware category, not an operating system.
+- smartglasses (×1): not an answer: A device category, not an operating system.
+- smartphones (×1): not an answer: A device category, not a named operating system.
+- smartwatch (×1): not an answer: A device category, not an operating system.
+- software (×1): not an answer: Too generic to be a named operating system.
+- source code (×1): not an answer: A generic term for program text, not an operating system.
+- spell checker (×1): not an answer: A type of software tool, not an operating system.
+- splitting (×1): not an answer: A generic word, not an operating system.
+- standard article appendices (×1): not an answer: Wiki page text, not an operating system.
+- subnotebook (×1): not an answer: A laptop category, not an operating system.
+- substituted (×1): not an answer: A generic word, not an operating system.
+- supported devices (×1): not an answer: Generic phrase, not an operating system.
+- svn (×1): not an answer: Subversion, a version control system, not a mobile operating system.
+- table with the collapsible attribute (×1): not an answer: Wiki/HTML markup text, not an operating system.
+- talk page (×1): not an answer: A wiki page type, not an operating system.
+- targets (×1): not an answer: A generic word, not an operating system.
+- team (×1): not an answer: A generic word, not an operating system.
+- tegra-re (×1): not an answer: A reverse-engineering project for Nvidia Tegra chips, not a mobile operating system.
+- territories of the United States (×1): not an answer: A geopolitical topic, not an operating system.
+- touch screen (×1): not an answer: A hardware component, not an operating system.
+- transcluded (×1): not an answer: Wiki terminology, not an operating system.
+- u-boot (×1): not an answer: A bootloader, not an operating system for phones or tablets.
+- u-boot branch (×1): not an answer: A source-control branch of the U-Boot bootloader, not an operating system.
+- u-boot upstream (×1): not an answer: U-Boot is a bootloader, not a phone, PDA, or tablet operating system.
+- unlock (×1): not an answer: This is an action, not an operating system.
+- unofficial ports (×1): not an answer: This describes unofficial builds in general, not a named operating system.
+- user-interface (×1): not an answer: This is a generic term, not a named operating system.
+- utagboot (×1): **to the Inbox** (judge unsure) as utagboot (heisenbug): I do not recognise this as a named mobile operating system or bootloader.
+- video (×1): not an answer: This is a generic media term, not an operating system.
+- videocoreiv (×1): not an answer: VideoCore IV is a GPU, not an operating system.
+- wearables (×1): not an answer: This is a device category, not a named operating system.
+- web applications (×1): not an answer: This is a software category, not a named operating system.
+- wishlist (×1): not an answer: This is an ordinary word, not an operating system.
+- xmpp:debacle@debian.org (×1): not an answer: This is an XMPP address, not an operating system.
+- § Devices with third-party support (×1): not an answer: This is page text, not an operating system.
+- ✝ Excluding Android devices (×1): not an answer: This is page text, not an operating system.

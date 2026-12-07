@@ -1,0 +1,43 @@
+# Missed-guess triage: bug.md (2026-12-06)
+
+## bug · Name a type of bug
+
+- became unresponsive (×1): not an answer: A symptom description, not a named kind of bug.
+- beta radiation (×1): not an answer: Physics term with no connection to software defects.
+- carrier rocket (×1): not an answer: Aerospace term, not a bug.
+- cascading failure (×1): not an answer: A system-level failure pattern rather than a named kind of software defect.
+- citation needed (×1): not an answer: Wikipedia editing tag, not a bug.
+- computer resets (×1): not an answer: A symptom, not a named bug type.
+- concurrent software (×1): not an answer: A category of software, not a bug.
+- copy protection (×1): not an answer: A software feature, not a defect.
+- dynamic list (×1): not an answer: A data structure, not a bug.
+- editing the page (×1): not an answer: A web/wiki action, not a bug.
+- electric scooters (×1): not an answer: Unrelated vehicle.
+- engine control computer (×1): not an answer: A car component, not a bug.
+- factory reset (×1): not an answer: A device restore procedure, not a bug.
+- failure mode (×1): not an answer: A generic term, not a named bug.
+- flash memory (×1): not an answer: A hardware storage type, not a bug.
+- goto fail (×1): **to the Inbox** as goto fail (npe): Named Apple SSL/TLS certificate validation bug (CVE-2014-1266) caused by a duplicated goto line.
+- guitar controllers (×1): not an answer: Game peripherals, not a bug.
+- impossible to complete (×1): not an answer: A symptom description, not a named bug.
+- improve this article (×1): not an answer: A Wikipedia maintenance tag, not a bug.
+- kill screen (×1): **to the Inbox** as kill screen (race): Named arcade glitch, such as Pac-Man's level 256 screen, where a game defect halts play.
+- legacy system (×1): not an answer: An old system, not a bug.
+- memory cards (×1): not an answer: Storage hardware, not a bug.
+- missed approach (×1): not an answer: Aviation procedure, not a bug.
+- path concatenation (×1): not an answer: An operation, not a named bug type.
+- radiation therapy (×1): not an answer: Medical treatment, not a bug.
+- red ring of death (×1): not an answer: It names a hardware failure on the Xbox 360 console, not a software bug.
+- reliable sources (×1): not an answer: It is a Wikipedia editorial policy term, not a bug or defect.
+- root directory (×1): not an answer: It is a filesystem concept, not a bug or defect.
+- runs out of (×1): not an answer: It is an incomplete phrase, not a named bug.
+- saved data (×1): not an answer: It is a general data concept, not a named bug.
+- software bug (×1): not an answer: It is the generic category itself, not a named kind of bug.
+- software bugs (×1): not an answer: It is the generic category in plural, not a named kind of bug.
+- software error (×1): not an answer: It is a generic term, not a named kind of bug.
+- solar day (×1): not an answer: It is an astronomical time unit, not a bug.
+- stop working altogether (×1): not an answer: It is a description of a failure, not a named bug.
+- talk page (×1): not an answer: It is a Wikipedia discussion page, not a bug.
+- the empty string (×1): not an answer: It is a data value, not a named kind of bug.
+- trojan horse (×1): not an answer: It is a type of malware, not a bug or defect.
+- warp zone (×1): not an answer: It is a Super Mario Bros. game feature, not a bug.

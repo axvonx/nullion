@@ -1,0 +1,136 @@
+# Missed-guess triage: stream-cipher.md (2026-12-07)
+
+## stream-cipher · Name a stream cipher
+
+- 128-bit key (×1): not an answer: A key length, not a cipher.
+- 256-bit key (×1): not an answer: A key length, not a cipher.
+- ABC v1 (×1): **to the Inbox** as ABC v1 (race): An early version of the ABC stream cipher designed by Ross Anderson and others.
+- ABC v2 (×1): **to the Inbox** as ABC v2 (race): A later version of the ABC stream cipher.
+- ABC v3 (×1): **to the Inbox** as ABC v3 (race): The latest version of the ABC stream cipher.
+- AES (×1): not an answer: A block cipher, not a stream cipher.
+- AES with 10 rounds (×1): not an answer: A block cipher configuration, not a stream cipher.
+- AES with 14 rounds (×1): not an answer: A block cipher configuration, not a stream cipher.
+- Authenticated encryption (×1): not an answer: A general security concept, not a named cipher.
+- Authentication protocol (×1): not an answer: A category of protocol, not a cipher.
+- Broader evaluations: (×1): not an answer: Page text fragment, not a cipher.
+- CAESAR (×1): not an answer: The authenticated encryption competition, not a cipher.
+- CAESAR Competition (×1): not an answer: The authenticated encryption competition, not a cipher.
+- CAESAR details: (×1): not an answer: Page text fragment, not a cipher.
+- CRYPTREC (×1): not an answer: A Japanese cryptographic evaluation project, not a cipher.
+- Call draft 1 (×1): not an answer: Document text, not a cipher.
+- Call draft 2 (×1): not an answer: Document text, not a cipher.
+- Call draft 3 (×1): not an answer: Document text, not a cipher.
+- Call draft 4 (×1): not an answer: Document text, not a cipher.
+- Call draft 5 (×1): not an answer: Document text, not a cipher.
+- Call for submissions (×1): not an answer: Document text, not a cipher.
+- Classical cipher (×1): not an answer: A category of ciphers, not a named one.
+- Committee (×1): not an answer: Not a cipher.
+- Cryptographic competitions (×1): not an answer: A category of events, not a cipher.
+- Cryptographic hash function (×1): not an answer: A category of primitive, not a stream cipher.
+- Cryptographic nonce (×1): not an answer: A nonce is a concept used in ciphers, not a named stream cipher.
+- Cryptographic primitive (×1): not an answer: A general category of building block, not a named cipher.
+- Cryptographic protocol (×1): not an answer: A general category, not a named cipher.
+- Cryptographic protocol Authentication protocol (×1): not an answer: Two generic categories run together, not a named cipher.
+- Cryptographically secure pseudorandom number generator (×1): not an answer: A category of generator, not a named stream cipher.
+- Daniel J. Bernstein (×1): not an answer: A cryptographer's name; he designed Salsa20 and ChaCha, but the guess names a person, not a cipher.
+- Digital signature (×1): not an answer: A cryptographic concept, not a cipher.
+- Disasters (×1): not an answer: Not a cryptographic term.
+- Discussion forum (×1): not an answer: Not a cryptographic term.
+- Dragon limited to 2^64 bits per key (×1): the model's name 'Dragon' is already in the bank: Dragon is a real eSTREAM stream cipher by Chen, Gong and Zhang; the trailing text is extra.
+- End-to-end encryption (×1): not an answer: A communication model, not a named cipher.
+- Features (×1): not an answer: Not a cryptographic term.
+- Focused competitions: (×1): not an answer: Not a cryptographic term; looks like page text.
+- Frequently asked questions (×1): not an answer: Page text, not a cipher.
+- HC-128 Archived 2012-07-01 at the Wayback Machine (×1): the model's name 'HC-128' is already in the bank: HC-128 is a real eSTREAM stream cipher by Hongjun Wu; the trailing text is archive-link page text.
+- Hash function Cryptographic hash function (×1): not an answer: Hash function is a category, not a stream cipher.
+- Hash functions and ciphers (×1): not an answer: A general topic, not a named cipher.
+- History of cryptography (×1): not an answer: A topic, not a named cipher.
+- Homepage for the project (×1): not an answer: Page text, not a cipher.
+- Information-theoretic security (×1): not an answer: A security concept, not a named cipher.
+- Insecure channel (×1): not an answer: A concept from protocol descriptions, not a named cipher.
+- Introduction (×1): not an answer: Page text, not a cipher.
+- Jennifer Seberry (×1): not an answer: A cryptographer's name, not a cipher.
+- Key derivation function (×1): not an answer: A category of function, not a named cipher.
+- Key-based routing (×1): not an answer: A networking concept, not a cipher.
+- LEX v1 limited to 2^46 bytes per key (×1): not an answer: Page text with a limit description attached, not a clean cipher name.
+- LEX v2 limited to 2^46 bytes per key (×1): not an answer: Page text with a limit description attached, not a clean cipher name.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance banner text.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text.
+- MAG v0 (×1): the model's name 'MAG' is already in the bank: MAG is a stream cipher submitted to the eSTREAM project, with versions v0 to v3.
+- MAG v1 (×1): the model's name 'MAG' is already in the bank: MAG is a stream cipher submitted to the eSTREAM project, with versions v0 to v3.
+- MAG v2 (×1): the model's name 'MAG' is already in the bank: MAG is a stream cipher submitted to the eSTREAM project, with versions v0 to v3.
+- MAG v3 (×1): the model's name 'MAG' is already in the bank: MAG is a stream cipher submitted to the eSTREAM project, with versions v0 to v3.
+- Message authentication code (×1): not an answer: A general concept (MAC), not a stream cipher.
+- NESSIE (×1): not an answer: A European cryptography evaluation project, not a stream cipher.
+- NLS v1 (×1): the model's name 'NLS' is already in the bank: NLS (Non-Linear Stream cipher) by Ekdahl and Johansson is a stream cipher, with v1 and v2 variants.
+- NLS v2 limited to 2^64 bits per key (×1): not an answer: Page text with a limit description attached, not a clean cipher name.
+- Nicolas Courtois (×1): not an answer: A cryptographer's name, not a cipher.
+- Notes on the ECRYPT Stream Cipher Project (×1): not an answer: Document title about the eSTREAM project, not a cipher.
+- Notes on the ECRYPT Stream Cipher project (×1): not an answer: Document title about the eSTREAM project, not a cipher.
+- Outline of cryptography (×1): not an answer: Wikipedia article title, not a cipher.
+- PHC (×1): not an answer: Password Hashing Competition, not a stream cipher.
+- Post-quantum cryptography (×1): not an answer: A field of cryptography, not a cipher.
+- Pseudorandom noise (×1): not an answer: A general concept, not a named cipher.
+- Public-key cryptography (×1): not an answer: A field of cryptography, not a stream cipher.
+- Quantum cryptography (×1): not an answer: A field of cryptography, not a cipher.
+- Quantum key distribution (×1): not an answer: A key-exchange technique, not a stream cipher.
+- Rabbit Archived 2012-06-13 at the Wayback Machine (×1): not an answer: Wikipedia citation text, not a clean cipher name.
+- Random number generation (×1): not an answer: A general concept, not a cipher.
+- SHA-3 (×1): not an answer: A hash function standard, not a stream cipher.
+- SOSEMANUK Archived 2012-04-14 at the Wayback Machine (×1): not an answer: Citation page text, not a cipher name.
+- Salsa20 /12 Archived 2016-04-05 at the Wayback Machine (×1): not an answer: Citation page text, not a cipher name.
+- Secret-key cryptography (×1): not an answer: A general field of cryptography, not a stream cipher.
+- Secure Hash Algorithms (×1): not an answer: A family of hash functions, not stream ciphers.
+- Subliminal channel (×1): not an answer: A steganography concept, not a cipher.
+- Submissions (×1): not an answer: Not a cipher name.
+- Symmetric-key algorithm (×1): not an answer: A category of cipher, not a named instance.
+- TPy limited to 2^64 bytes per key (×1): **to the Inbox** (judge unsure) as TPy (heisenbug): Trailing limit note is page text; I can't confirm TPy as a named stream cipher.
+- TPy6 limited to 2^64 bytes per key (×1): **to the Inbox** (judge unsure) as TPy6 (heisenbug): Trailing limit note is page text; I can't confirm TPy6 as a named stream cipher.
+- Trapdoor function (×1): not an answer: A public-key concept, not a cipher.
+- Trusted timestamping (×1): not an answer: A protocol concept, not a cipher.
+- WG v1 (×1): **to the Inbox** as WG v1 (race): Welch-Gong (WG) is a real stream cipher family; this is a version of it.
+- WG v2 limited to 2^45 bits per key (×1): not an answer: Trailing limit note is page text, not a cipher name.
+- Widely used ciphers (×1): not an answer: A category phrase, not a named cipher.
+- alternating step (×1): the model's name 'Alternating step generator' is already in the bank: A named keystream generator (alternating step generator) from Günther's 1987 work.
+- another paper (×1): not an answer: Not a cipher; a reference, not a name.
+- block cipher (×1): not an answer: A cipher category, not a stream cipher.
+- block ciphers in stream mode (×1): not an answer: Describes a mode of operation, not a named stream cipher.
+- books (×1): not an answer: Not a cipher name.
+- correlation attack (×1): not an answer: A cryptanalysis technique, not a cipher.
+- correlation immunity (×1): not an answer: A property of Boolean functions, not a cipher.
+- counter mode (×1): not an answer: A block cipher mode of operation, not a stream cipher.
+- cryptanalysis (×1): not an answer: The study of breaking ciphers, not a cipher.
+- deleted (×1): not an answer: Not a cipher name.
+- eSTREAM (×1): not an answer: The eSTREAM project, not a single cipher.
+- eSTREAM Optimized Code HOWTO (×1): not an answer: A documentation title about optimized eSTREAM code, not a cipher.
+- eSTREAM Portfolio (×1): not an answer: The eSTREAM portfolio is the project's list of selected ciphers, not a single cipher.
+- gate count (×1): not an answer: A hardware complexity metric, not a cipher.
+- general notability guideline (×1): not an answer: A Wikipedia policy page, not a cipher.
+- help improve it (×1): not an answer: Wikipedia page text, not a cipher.
+- improve it (×1): not an answer: Wikipedia page text, not a cipher.
+- independent (×1): not an answer: A generic word, not a cipher.
+- link removed (×1): not an answer: Wikipedia page text, not a cipher.
+- make it understandable to non-experts (×1): not an answer: Wikipedia maintenance template text, not a cipher.
+- merged (×1): not an answer: Wikipedia page text, not a cipher.
+- news (×1): not an answer: A generic word, not a cipher.
+- newspapers (×1): not an answer: A generic word, not a cipher.
+- paper (×1): not an answer: A generic word, not a cipher.
+- pat (×1): not an answer: Not a known stream cipher.
+- permanent dead link (×1): not an answer: Wikipedia page text, not a cipher.
+- portfolio (×1): not an answer: A generic word, not a cipher.
+- primary sources (×1): not an answer: Wikipedia page text, not a cipher.
+- redirected (×1): not an answer: Wikipedia page text, not a cipher.
+- reliable secondary sources (×1): not an answer: Wikipedia page text, not a cipher.
+- scholar (×1): not an answer: A generic word, not a cipher.
+- secondary or tertiary sources (×1): not an answer: Wikipedia page text, not a cipher.
+- self-shrinking (×1): **to the Inbox** as self-shrinking generator (race): A real keystream construction by Meier and Staffelbach (1994), a stream cipher design.
+- separate page (×1): not an answer: Wikipedia page text, not a cipher.
+- shift register (×1): not an answer: A building block used in ciphers, not a named cipher.
+- shrinking (×1): the model's name 'shrinking generator' is already in the bank: A real keystream construction by Coppersmith, Krawczyk and Mansour (1993), a stream cipher design.
+- software (×1): not an answer: A general term for programs, not a named stream cipher.
+- stream cipher attacks (×1): not an answer: A category of cryptanalysis techniques, not a named cipher.
+- stream ciphers (×1): not an answer: The general class of ciphers, not one named instance.
+- talk page (×1): not an answer: Wikipedia page-navigation text, not a cipher.
+- throughput (×1): not an answer: A performance metric, not a cipher.
+- v t e Cryptography (×1): not an answer: Wikipedia navbox template text, not a cipher.
+- v t e Stream ciphers (×1): not an answer: Wikipedia navbox template text, not a cipher.

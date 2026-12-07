@@ -1,0 +1,182 @@
+# Missed-guess triage: compiler-optimization.md (2026-12-07)
+
+## compiler-optimization · Name a compiler optimization
+
+- 1. Building a JIT (×1): not an answer: It is a chapter title from the LLVM Kaleidoscope tutorial, not a named compiler optimization.
+- 1. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 10. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 2. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 3. Building a JIT (×1): not an answer: It is a chapter title from the LLVM Kaleidoscope tutorial, not a named compiler optimization.
+- 3. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 4. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 5. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 7. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 8. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- 9. Kaleidoscope (×1): not an answer: Kaleidoscope is a toy language from the LLVM tutorial, and the numbered form is page text, not a transformation.
+- ALUs (×1): not an answer: Arithmetic logic units are hardware components, not compiler transformations.
+- AMDGPU DMA Operations (×1): not an answer: It is a documentation section heading about hardware DMA, not a named code transformation.
+- AMDGPU Memory Model (×1): not an answer: It is a documentation section on memory semantics, not a code transformation.
+- Analysis Passes (×1): not an answer: It is a generic documentation category for analyses, not a named transformation.
+- BEAM (×1): not an answer: BEAM is the Erlang virtual machine, not a compiler optimization.
+- BLISS (×1): not an answer: BLISS is a programming language, not a compiler optimization.
+- Back to top (×1): not an answer: It is website navigation text.
+- Benchmarking tips (×1): not an answer: It is advice on measuring performance, not a compiler transformation.
+- Bisecting LLVM code (×1): not an answer: It is a debugging procedure, not a code transformation.
+- C++ (×1): not an answer: C++ is a programming language, not a compiler optimization.
+- CISC (×1): not an answer: CISC is an instruction set architecture style, not a compiler optimization.
+- CMake Primer (×1): not an answer: CMake is a build tool, and this is tutorial text rather than a transformation.
+- CPU (×1): not an answer: A CPU is hardware, not a compiler optimization.
+- CPython (×1): not an answer: CPython is the reference Python interpreter, not a compiler optimization.
+- Clang (×1): not an answer: Clang is a compiler front end, not a named optimization.
+- Code (×1): not an answer: A generic word, not a named code transformation.
+- CodeView Symbol Records (×1): not an answer: A debug-info format structure, not an optimization.
+- CodeView Type Records (×1): not an answer: A debug-info format structure, not an optimization.
+- Common Attributes (×1): not an answer: An LLVM documentation topic about attributes, not a transformation.
+- Contributing to LLVM (×1): not an answer: A documentation page title, not an optimization.
+- Core Pipeline (×1): not an answer: Not a named code transformation.
+- Coroutines in LLVM (×1): not an answer: A documentation topic on coroutine support, not a named optimization.
+- DXIL Resource Handling (×1): not an answer: A DirectX backend topic, not an optimization.
+- Debug info migration (×1): not an answer: A debug-info maintenance topic, not an optimization.
+- Debugging JIT-ed Code (×1): not an answer: A debugging guide topic, not an optimization.
+- Debugging LLVM (×1): not an answer: A debugging guide topic, not an optimization.
+- Debugging with XRay (×1): not an answer: XRay is an instrumentation and tracing tool, not an optimization.
+- Dependence Analysis (×1): not an answer: An analysis that supports transformations, not a transformation itself.
+- DirectX Container (×1): not an answer: A binary container format, not an optimization.
+- Dynamic Debugging (×1): not an answer: A debugging activity, not a compiler optimization.
+- Edit this page (×1): not an answer: Website page text, not an optimization.
+- Extending LLVM (×1): not an answer: A documentation topic, not an optimization.
+- FPUs (×1): not an answer: Floating-point hardware units, not a code transformation.
+- FatLTO (×1): not an answer: A build output format for LTO, not a transformation itself.
+- FileCheck (×1): not an answer: An LLVM testing tool, not an optimization.
+- Furo (×1): not an answer: A Sphinx documentation theme, not an optimization.
+- Future work (×1): not an answer: Documentation section text, not an optimization.
+- GCC (×1): not an answer: A compiler suite, not a named optimization.
+- GCC Command Options (×1): not an answer: A list of compiler flags, not a named optimization.
+- GWP-ASan (×1): not an answer: It is a sampling memory-error detector in the sanitizer family, not a compiler optimization.
+- Generic Machine IR (×1): not an answer: It is LLVM's machine-level intermediate representation, not a transformation.
+- Generic Opcodes (×1): not an answer: These are target-independent instruction opcodes in GlobalISel, not an optimization.
+- Getting Involved (×1): not an answer: It is an LLVM documentation page about contributing to the project.
+- Global (×1): not an answer: On its own it names no transformation.
+- How To Build On ARM (×1): not an answer: It is an LLVM build-instructions page, not an optimization.
+- How To Use Attributes (×1): not an answer: It is an LLVM documentation page about IR attributes, not an optimization.
+- IRTranslator (×1): not an answer: It is a GlobalISel pass that lowers LLVM IR to generic machine IR, not an optimization.
+- InstructionSelect (×1): not an answer: It is a GlobalISel lowering pass, not an optimization.
+- Intel (×1): not an answer: It is a company name, not a compiler transformation.
+- Introduction (×1): not an answer: It is a generic documentation heading, not a named optimization.
+- JIT (×1): not an answer: It is a compilation strategy (just-in-time), not a named code transformation.
+- Java (×1): not an answer: It is a programming language, not a compiler optimization.
+- KernelInfo (×1): not an answer: It is an LLVM documentation page about GPU kernel metadata, not an optimization.
+- Known Bits Analysis (×1): not an answer: It is an LLVM dataflow analysis that other passes use, not a code transformation itself.
+- LLVM (×1): not an answer: It is a compiler infrastructure project, not an optimization.
+- LLVM AI Tool Use Policy (×1): not an answer: It is an LLVM project policy document, not an optimization.
+- LLVM Admin Tasks (×1): not an answer: It is an LLVM project administration page, not an optimization.
+- LLVM Bug Life Cycle (×1): not an answer: It is an LLVM project process document, not an optimization.
+- LLVM CI Best Practices (×1): not an answer: It is an LLVM project documentation page, not an optimization.
+- LLVM Coding Standards (×1): not an answer: It is an LLVM project documentation page, not an optimization.
+- LLVM Command Guide (×1): not an answer: It is LLVM tool reference documentation, not an optimization.
+- LLVM Cycle Terminology (×1): not an answer: It is an LLVM documentation page about cycle analysis terms, not an optimization.
+- LLVM Developer Policy (×1): not an answer: It is an LLVM project policy document, not an optimization.
+- LLVM Extensions (×1): not an answer: It is an LLVM documentation page about language extensions, not an optimization.
+- LLVM GitHub User Guide (×1): not an answer: A documentation page, not a code transformation.
+- LLVM Loop Terminology (×1): not an answer: A documentation page defining terms, not a transformation.
+- LLVM Tutorial (×1): not an answer: A tutorial document, not a code transformation.
+- Legalizer (×1): not an answer: A GlobalISel pass that makes code legal for the target, not an optimization.
+- Linking (×1): not an answer: A build stage, not a named optimization; link-time optimization is a different thing.
+- Lisp (×1): not an answer: A programming language, not a compiler optimization.
+- Loop (×1): not an answer: Too generic; it names a construct, not a specific transformation.
+- Loop Fusion in LLVM (×1): the model's name 'Loop Fusion' is already in the bank: A standard loop transformation that merges adjacent loops, implemented in LLVM.
+- Loop Terminology (×1): not an answer: A glossary topic, not a transformation.
+- LuaJIT (×1): not an answer: A JIT compiler for Lua, not a named optimization.
+- ML (×1): not an answer: A language family or field, not a compiler optimization.
+- MSVC (×1): not an answer: Microsoft's C/C++ compiler, not an optimization.
+- Machine IR (×1): not an answer: An intermediate representation, not a transformation.
+- Machine Learning (×1): not an answer: A general field, not a compiler optimization.
+- MemPGO (×1): **to the Inbox** (judge unsure) as MemPGO (heisenbug): I do not recognise this as a named compiler optimization, so it needs review.
+- MemTagSanitizer (×1): not an answer: A bug-detection instrumentation pass, not an optimization.
+- MemorySSA (×1): not an answer: An analysis used by optimizations, not a transformation itself.
+- MergeFunctions pass (×1): the model's name 'MergeFunctions' is already in the bank: An LLVM pass that merges identical functions to shrink code.
+- Misexpect (×1): not an answer: A diagnostic about branch-expectation mismatches, not an optimization.
+- Mono (×1): not an answer: A runtime and compiler project, not a named optimization.
+- MyFirstTypoFix (×1): not an answer: A joke or placeholder, not a real optimization.
+- Next KernelInfo (×1): not an answer: Not a recognised compiler optimization.
+- Node.js (×1): not an answer: A JavaScript runtime, not a compiler optimization.
+- On-Disk Format (×1): not an answer: A storage format description, not a transformation.
+- Opaque Pointers (×1): not an answer: An LLVM IR change to pointer typing, not an optimization.
+- Open64 (×1): not an answer: Open64 is a compiler suite, not a named optimization.
+- Options Controlling the Kind of Output (×1): not an answer: This is a GCC documentation section heading, not a transformation.
+- Options for Debugging Your Program (×1): not an answer: This is a GCC documentation section heading, not a transformation.
+- Other (×1): not an answer: This is a generic word, not a compiler optimization.
+- PL/I (×1): not an answer: PL/I is a programming language.
+- Pointer Authentication (×1): not an answer: Pointer Authentication is a hardware security feature, not a compiler optimization.
+- Program Instrumentation Options (×1): not an answer: This is a GCC documentation section heading, not a transformation.
+- Project Governance (×1): not an answer: Project Governance is an organizational topic, not a compiler optimization.
+- PyPy (×1): not an answer: PyPy is a Python implementation with a JIT, not a named optimization.
+- RISC (×1): not an answer: RISC is an architecture design philosophy, not a code transformation.
+- RISC-V Vector Extension (×1): not an answer: This is an instruction set extension, not a compiler transformation.
+- Reference (×1): not an answer: This is a generic word, not a compiler optimization.
+- RegBankSelect (×1): not an answer: It is an LLVM GlobalISel instruction-selection pass, not an optimization.
+- Remarks (×1): not an answer: Optimization remarks are diagnostic output, not a transformation.
+- Request For Comment (×1): not an answer: An RFC is a document type, not a compiler optimization.
+- Resources (×1): not an answer: This is a generic word, not a compiler optimization.
+- Response Guide (×1): not an answer: This is not a compiler optimization.
+- Root Signatures (×1): not an answer: Root signatures are a DirectX shader binding concept, not an optimization.
+- SGI (×1): not an answer: SGI is a company, not a compiler optimization.
+- SSA (×1): not an answer: Static single assignment is an intermediate representation form, not a named optimization.
+- Sandbox IR (×1): not an answer: Sandbox IR is an LLVM IR framework, not a named optimization.
+- Scope (×1): not an answer: This is a generic programming term, not a compiler optimization.
+- Semantic Signatures (×1): not an answer: This is not a compiler optimization.
+- Space (×1): not an answer: This is a generic word, not a named optimization.
+- Sphinx (×1): not an answer: Sphinx is a documentation tool, not a compiler optimization.
+- Stack Safety Analysis (×1): not an answer: This is an LLVM analysis pass, not a code transformation.
+- Structures (×1): not an answer: A generic data-structure term, not a named compiler optimization.
+- Support Library (×1): not an answer: LLVM's support library is infrastructure, not an optimization.
+- Swift (×1): not an answer: This is a programming language, not an optimization.
+- System Library (×1): not an answer: A generic system-library term, not a named compiler optimization.
+- TableGen BackEnds (×1): not an answer: This is an LLVM documentation page title, not a transformation.
+- TableGen Fundamentals (×1): not an answer: This is an LLVM documentation page title, not a transformation.
+- TableGen Overview (×1): not an answer: This is an LLVM documentation page title, not a transformation.
+- Test-Suite Extensions (×1): not an answer: This is an LLVM documentation page title, not a transformation.
+- The LLVM Lexicon (×1): not an answer: This is an LLVM glossary page, not a transformation.
+- The LLVM gold plugin (×1): not an answer: This is a linker plugin, not a code transformation.
+- The MSF File Format (×1): not an answer: This is a file-format documentation title, not a compiler optimization.
+- The PDB DBI (×1): not an answer: This is a PDB file-format section, not a compiler optimization.
+- The PDB File Format (×1): not an answer: This is a file-format documentation title, not a compiler optimization.
+- The PDB Info Stream (×1): not an answer: This is a PDB file-format section, not a compiler optimization.
+- The Sandbox Vectorizer (×1): **to the Inbox** as Sandbox Vectorizer (race): LLVM's Sandbox Vectorizer is a named vectorization pass framework, a real code transformation.
+- Transform Passes (×1): not an answer: This is an LLVM documentation page title, not a transformation.
+- Transform Passes adce (×1): not an answer: This is page text with an anchor, not the name of an optimization.
+- Type Metadata (×1): not an answer: This is an LLVM metadata concept, not a code transformation.
+- User Guides (×1): not an answer: This is a generic documentation section, not a compiler optimization.
+- Utility Passes (×1): not an answer: This is an LLVM documentation section title, not a transformation.
+- V8 (×1): not an answer: This is a JavaScript engine, not a compiler optimization.
+- Variable Names Plan (×1): not an answer: This is not a named compiler optimization.
+- Vectorization Plan (×1): not an answer: VPlan is LLVM's internal vectorization planning representation, not a named transformation.
+- When is a Volatile Object Accessed? (×1): not an answer: This is an LLVM Language Reference section heading, not a transformation.
+- Wikipedia (×1): not an answer: A website, not a compiler optimization.
+- Writing an LLVM Backend (×1): not an answer: A title of LLVM documentation about backend development, not an optimization.
+- Writing an LLVM Pass (×1): not an answer: A title of LLVM documentation about writing passes, not a named optimization.
+- XOR (×1): not an answer: A bitwise instruction, not a named code transformation.
+- XRay Instrumentation (×1): not an answer: LLVM's function-call tracing instrumentation, which is not an optimization.
+- YAML I/O (×1): not an answer: An LLVM library for YAML serialization, not an optimization.
+- add X (×1): not an answer: Not a named optimization.
+- blocks (×1): not an answer: Too generic; not a named optimization.
+- cache (×1): not an answer: Too generic; cache optimizations are named more specifically, such as cache blocking.
+- crt0 (×1): not an answer: A program startup object, not an optimization.
+- debug information (×1): not an answer: Metadata for debuggers, not an optimization.
+- documented separately (×1): not an answer: Page text, not an optimization.
+- edit source (×1): not an answer: An instruction, not an optimization.
+- https://github.com/google/autofdo (×1): **to the Inbox** as AutoFDO (race): Google's sampling-based feedback-directed optimization, a named profile-guided optimization used by compilers such as GCC and LLVM.
+- https://perfwiki.github.io/main/ (×1): not an answer: A Linux perf documentation site, not an optimization.
+- libFuzzer (×1): not an answer: A fuzz-testing tool, not a compiler optimization.
+- linked (×1): not an answer: Not a named optimization.
+- llvm-extract-bundle-entry (×1): not an answer: An LLVM command-line tool, not an optimization.
+- macro (×1): not an answer: Macro expansion is preprocessing, not a named optimization.
+- names for virtual registers (×1): not an answer: A description of naming, not an optimization.
+- rel-lookup-table-converter (×1): **to the Inbox** as rel-lookup-table-converter (heisenbug): A real LLVM pass that converts lookup tables to relative form to reduce relocations, defined in LLVM's source.
+- stack (×1): not an answer: A data structure or memory region, not an optimization.
+- symbols for internal globals and functions (×1): not an answer: A descriptive phrase about linkage, not a named optimization.
+- test-suite Guide (×1): not an answer: A title of LLVM documentation, not an optimization.
+- threads (×1): not an answer: Not a compiler optimization.
+- x86 (×1): not an answer: x86 is an instruction set architecture, not a compiler optimization.
+- zero ’ Initialize automatic variables with zeroes (×1): not an answer: This is a descriptive fragment with a separator and a sentence, not a name for an optimization.
+- … etc (×1): not an answer: This is a placeholder ellipsis, not a named transformation.

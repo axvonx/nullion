@@ -1,0 +1,88 @@
+{
+ "Eviction": [
+  {
+   "source": "https://kubernetes.io/docs/reference/kubernetes-api/definitions/_print/",
+   "text": "Eviction",
+   "via": "authority-finds.py (kubernetes-resource-kind.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EvictionRequest": [
+  {
+   "source": "https://kubernetes.io/docs/reference/kubernetes-api/group-versions/",
+   "text": "EvictionRequest",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://kubernetes.io/docs/reference/kubectl/generated/kubectl_api-resources/",
+   "text": "EvictionRequest",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LocalSubjectAccessReview": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "LocalSubjectAccessReview",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SelfSubjectAccessReview": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "SelfSubjectAccessReview",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SelfSubjectReview": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "SelfSubjectReview",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SelfSubjectRulesReview": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "SelfSubjectRulesReview",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SubjectAccessReview": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "SubjectAccessReview",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TokenReview": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "TokenReview",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VolumeSnapshot": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "Volume Snapshots",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VolumeSnapshotClass": [
+  {
+   "source": "https://v1-35.docs.kubernetes.io/docs/api/",
+   "text": "Volume Snapshot Classes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

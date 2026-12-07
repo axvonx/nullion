@@ -1,0 +1,1119 @@
+# Missed-guess triage: linux-errno.md (2026-12-07)
+
+## linux-errno · Name a Linux errno value
+
+- 19bb609b45fb (×1): not an answer: A hexadecimal string, not an errno constant.
+- COLOPHON (×1): not an answer: A man-page section heading, not an errno constant.
+- DESCRIPTION (×1): not an answer: A man-page section heading, not an errno constant.
+- FAT_IOCTL_GET_VOLUME_ID (×1): not an answer: A FAT filesystem ioctl from linux/msdos_fs.h, not an E-prefixed errno constant.
+- FAT_IOCTL_SET_ATTRIBUTES (×1): not an answer: A FAT filesystem ioctl from linux/msdos_fs.h, not an E-prefixed errno constant.
+- FICLONE (×1): not an answer: A filesystem ioctl from linux/fs.h, not an errno constant.
+- FIDEDUPERANGE (×1): not an answer: A filesystem ioctl from linux/fs.h, not an errno constant.
+- FIONREAD (×1): not an answer: A socket/terminal ioctl request, not an E-prefixed errno constant.
+- FS_IOC_SETFSLABEL (×1): not an answer: A filesystem ioctl, not an errno constant.
+- FUTEX_CMP_REQUEUE (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_CMP_REQUEUE_PI (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_FD (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_LOCK_PI (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_REQUEUE (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_TRYLOCK_PI (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_UNLOCK_PI (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_WAIT (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_WAIT_BITSET (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_WAIT_REQUEUE_PI (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_WAKE (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- FUTEX_WAKE_OP (×1): not an answer: A futex operation code from linux/futex.h, not an errno constant.
+- F_DUPFD (×1): not an answer: A fcntl command from fcntl headers, not an E-prefixed errno constant.
+- F_GETDELEG (×1): not an answer: A fcntl command for file delegations, not an E-prefixed errno constant.
+- F_GETFD (×1): not an answer: A fcntl command from fcntl headers, not an E-prefixed errno constant.
+- F_GETFL (×1): not an answer: A fcntl command from fcntl headers, not an E-prefixed errno constant.
+- F_GETLEASE (×1): not an answer: An fcntl command from fcntl.h, not an E-prefixed errno constant.
+- F_GETPIPE_SZ (×1): not an answer: An fcntl command from fcntl.h, not an E-prefixed errno constant.
+- F_GETSIG (×1): not an answer: An fcntl command from fcntl.h, not an E-prefixed errno constant.
+- F_GET_RW_HINT (×1): not an answer: An fcntl command from fcntl.h, not an E-prefixed errno constant.
+- F_GET_SEALS (×1): not an answer: An fcntl command from fcntl.h, not an E-prefixed errno constant.
+- F_NOTIFY (×1): not an answer: An fcntl command from fcntl.h, not an E-prefixed errno constant.
+- Gitiles (×1): not an answer: A Google git web frontend, not an errno constant.
+- IP_RECVERR (×1): not an answer: A socket option constant, not an E-prefixed errno constant.
+- KEYCTL_ASSUME_AUTHORITY (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_CHOWN (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_CLEAR (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_DESCRIBE (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_DH_COMPUTE (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_GET_KEYRING_ID (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_GET_PERSISTENT (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_GET_SECURITY (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_INSTANTIATE (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_INVALIDATE (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_JOIN_SESSION_KEYRING (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_LINK (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_READ (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_RESTRICT_KEYRING (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_REVOKE (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_SEARCH (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_SESSION_TO_PARENT (×1): not an answer: A keyctl() command from linux/keyctl.h, not an errno constant.
+- KEYCTL_SETPERM (×1): not an answer: A keyctl() operation code, not an E-prefixed errno constant.
+- KEYCTL_SET_REQKEY_KEYRING (×1): not an answer: A keyctl() operation code, not an errno constant.
+- KEYCTL_SET_TIMEOUT (×1): not an answer: A keyctl() operation code, not an errno constant.
+- KEYCTL_UNLINK (×1): not an answer: A keyctl() operation code, not an errno constant.
+- KEYCTL_UPDATE (×1): not an answer: A keyctl() operation code, not an errno constant.
+- LIBRARY (×1): not an answer: Not an errno constant; a generic word.
+- Linux/UNIX system programming training (×1): not an answer: A training course title, not an errno constant.
+- Michael Kerrisk (×1): not an answer: A person (author of The Linux Programming Interface), not an errno constant.
+- NAME (×1): not an answer: A man page section heading, not an errno constant.
+- NOTES (×1): not an answer: A man page section heading, not an errno constant.
+- NS_GET_NSTYPE (×1): not an answer: A namespace ioctl request, not an errno constant.
+- NS_GET_OWNER_UID (×1): not an answer: A namespace ioctl request, not an errno constant.
+- NS_GET_USERNS (×1): not an answer: A namespace ioctl request, not an errno constant.
+- PAGEMAP_SCAN (×1): not an answer: A pagemap ioctl request, not an errno constant.
+- PR_CAPBSET_DROP (×1): not an answer: A prctl() option, not an errno constant.
+- PR_CAPBSET_READ (×1): not an answer: A prctl() option, not an errno constant.
+- PR_CAP_AMBIENT (×1): not an answer: A prctl() option, not an errno constant.
+- PR_CAP_AMBIENT_CLEAR_ALL (×1): not an answer: A prctl() sub-operation, not an errno constant.
+- PR_CAP_AMBIENT_IS_SET (×1): not an answer: A prctl() sub-operation, not an errno constant.
+- PR_CAP_AMBIENT_LOWER (×1): not an answer: A prctl() sub-operation, not an errno constant.
+- PR_CAP_AMBIENT_RAISE (×1): not an answer: A prctl() sub-operation, not an errno constant.
+- PR_FUTEX_HASH (×1): not an answer: A prctl() option, not an errno constant.
+- PR_FUTEX_HASH_GET_SLOTS (×1): not an answer: A prctl() sub-operation, not an errno constant.
+- PR_FUTEX_HASH_SET_SLOTS (×1): not an answer: A prctl() sub-operation, not an errno constant.
+- PR_GET_AUXV (×1): not an answer: Not an errno constant; it names an auxiliary-vector related interface, not an E-prefixed error.
+- PR_GET_CHILD_SUBREAPER (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_DUMPABLE (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_ENDIAN (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_FPEMU (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_FPEXC (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_FP_MODE (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_IO_FLUSHER (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_KEEPCAPS (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_MDWE (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_NO_NEW_PRIVS (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_PDEATHSIG (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_SECCOMP (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_SECUREBITS (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_SPECULATION_CTRL (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_TAGGED_ADDR_CTRL (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_THP_DISABLE (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_TID_ADDRESS (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_TIMERSLACK (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_TIMING (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_TSC (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_GET_UNALIGN (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_MCE_KILL (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_MCE_KILL_CLEAR (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_MCE_KILL_GET (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_MCE_KILL_SET (×1): not an answer: A prctl() option from linux/prctl.h, not an E-prefixed errno constant.
+- PR_MPX_ENABLE_MANAGEMENT (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_PAC_RESET_KEYS (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_CHILD_SUBREAPER (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_DUMPABLE (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_ENDIAN (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_FPEMU (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_FPEXC (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_FP_MODE (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_IO_FLUSHER (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_KEEPCAPS (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MDWE (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_ARG_START (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_AUXV (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_BRK (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_EXE_FILE (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_MAP (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_START_BRK (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_START_CODE (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_START_DATA (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_MM_START_STACK (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_NAME (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_NO_NEW_PRIVS (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_PDEATHSIG (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_PTRACER (×1): not an answer: PR_ prefix marks a prctl option from linux/prctl.h, not an errno constant.
+- PR_SET_SECCOMP (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_SECUREBITS (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_SPECULATION_CTRL (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_SYSCALL_USER_DISPATCH (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_TAGGED_ADDR_CTRL (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_THP_DISABLE (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_TIMERSLACK (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_TIMING (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_TSC (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_UNALIGN (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SET_VMA (×1): not an answer: A prctl() option constant, not an errno value.
+- PR_SVE_GET_VL (×1): not an answer: A prctl() option constant for ARM SVE, not an errno value.
+- PR_SVE_SET_VL (×1): not an answer: A prctl() option constant for ARM SVE, not an errno value.
+- PR_TASK_PERF_EVENTS_DISABLE (×1): not an answer: A prctl() option constant, not an errno value.
+- Privacy (×1): not an answer: A man page section heading, not an errno constant.
+- SO_PEERSEC (×1): not an answer: A socket option constant, not an errno value.
+- SYNOPSIS (×1): not an answer: A man page section heading, not an errno constant.
+- TCSBRK (×1): not an answer: A termios ioctl request, not an errno value.
+- TCSETS (×1): not an answer: A termios ioctl request, not an errno value.
+- TCXONC (×1): not an answer: A termios ioctl request, not an errno value.
+- TIOCCONS (×1): not an answer: A terminal ioctl request, not an errno value.
+- TIOCEXCL (×1): not an answer: A terminal ioctl request, not an errno value.
+- TIOCLINUX (×1): not an answer: A terminal ioctl request, not an errno value.
+- TIOCMSET (×1): not an answer: A terminal ioctl request, not an errno value.
+- TIOCPKT (×1): not an answer: A terminal ioctl request, not an errno value.
+- TIOCSCTTY (×1): not an answer: It is a terminal ioctl request code, not an E-prefixed errno constant.
+- TIOCSETD (×1): not an answer: It is a terminal ioctl request code, not an E-prefixed errno constant.
+- TIOCSLCKTRMIOS (×1): not an answer: It is a terminal ioctl request code, not an E-prefixed errno constant.
+- TIOCSPGRP (×1): not an answer: It is a terminal ioctl request code, not an E-prefixed errno constant.
+- TIOCSSOFTCAR (×1): not an answer: It is a terminal ioctl request code, not an E-prefixed errno constant.
+- TIOCSTI (×1): not an answer: It is a terminal ioctl request code, not an E-prefixed errno constant.
+- TIOCSWINSZ (×1): not an answer: It is a terminal ioctl request code, not an E-prefixed errno constant.
+- TIOCTTYGSTRUCT (×1): not an answer: It is a tty ioctl request code, not an E-prefixed errno constant.
+- Terms (×1): not an answer: It is an ordinary word, not an errno constant.
+- The Linux Programming Interface (×1): not an answer: It is the title of a book, not an errno constant.
+- UFFDIO_API (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_CONTINUE (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_COPY (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_MOVE (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_POISON (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_REGISTER (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_RWPROTECT (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_SET_MODE (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_UNREGISTER (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_WAKE (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_WRITEPROTECT (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- UFFDIO_ZEROPAGE (×1): not an answer: It is a userfaultfd ioctl request code, not an E-prefixed errno constant.
+- VFAT_IOCTL_READDIR_BOTH (×1): not an answer: It is a VFAT filesystem ioctl code, not an E-prefixed errno constant.
+- _Exit (×1): not an answer: It is a C standard library function, not an errno constant.
+- _llseek (×1): not an answer: It is a syscall name, not an E-prefixed errno constant.
+- _syscall (×1): not an answer: A macro for defining syscall wrappers, not an E-prefixed errno constant.
+- accept (×1): not an answer: A socket system call and API function, not an errno constant.
+- access (×1): not an answer: A file-access system call and libc function, not an errno constant.
+- acct (×1): not an answer: A process-accounting system call, not an errno constant.
+- acl_add_perm (×1): not an answer: A libacl library function, not an errno constant.
+- acl_calc_mask (×1): not an answer: A libacl library function, not an errno constant.
+- acl_check (×1): not an answer: A libacl library function, not an errno constant.
+- acl_clear_perms (×1): not an answer: A libacl library function, not an errno constant.
+- acl_cmp (×1): not an answer: A libacl library function, not an errno constant.
+- acl_copy_entry (×1): not an answer: A libacl library function, not an errno constant.
+- acl_copy_ext (×1): not an answer: A libacl library function, not an errno constant.
+- acl_copy_int (×1): not an answer: A libacl library function, not an errno constant.
+- acl_create_entry (×1): not an answer: A libacl library function, not an errno constant.
+- acl_delete_def_file (×1): not an answer: A libacl library function, not an errno constant.
+- acl_delete_entry (×1): not an answer: A libacl library function, not an errno constant.
+- acl_delete_perm (×1): not an answer: A libacl library function, not an errno constant.
+- acl_dup (×1): not an answer: A libacl library function, not an errno constant.
+- acl_entries (×1): not an answer: A libacl library function, not an errno constant.
+- acl_equiv_mode (×1): not an answer: A libacl library function, not an errno constant.
+- acl_extended_fd (×1): not an answer: A libacl library function, not an errno constant.
+- acl_extended_file (×1): not an answer: A libacl library function, not an errno constant.
+- acl_free (×1): not an answer: A libacl library function, not an errno constant.
+- acl_from_mode (×1): not an answer: A libacl library function, not an errno constant.
+- acl_from_text (×1): not an answer: A libacl library function, not an errno constant.
+- acl_get_entry (×1): not an answer: A libacl library function, not an errno constant.
+- acl_get_fd (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_get_file (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_get_perm (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_get_permset (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_get_qualifier (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_get_tag_type (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_init (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_set_fd (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_set_file (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_set_permset (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_set_qualifier (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_set_tag_type (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_size (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_to_any_text (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_to_text (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acl_valid (×1): not an answer: A libacl function, not an E-prefixed errno constant.
+- acos (×1): not an answer: A C math library function, not an E-prefixed errno constant.
+- acosh (×1): not an answer: A C math library function, not an E-prefixed errno constant.
+- add_key (×1): not an answer: A Linux keyring system call, not an E-prefixed errno constant.
+- adjtime (×1): not an answer: A time adjustment library function, not an E-prefixed errno constant.
+- adjtimex (×1): not an answer: A Linux clock adjustment system call, not an E-prefixed errno constant.
+- aio_cancel (×1): not an answer: A POSIX asynchronous I/O function, not an E-prefixed errno constant.
+- aio_error (×1): not an answer: A POSIX asynchronous I/O function, not an E-prefixed errno constant.
+- aio_fsync (×1): not an answer: A POSIX asynchronous I/O function, not an E-prefixed errno constant.
+- aio_read (×1): not an answer: A POSIX asynchronous I/O function, not an E-prefixed errno constant.
+- aio_return (×1): not an answer: Its a POSIX AIO function, not an E-prefixed errno constant.
+- aio_suspend (×1): not an answer: It is a POSIX AIO function, not an E-prefixed errno constant.
+- aio_write (×1): not an answer: It is a POSIX AIO function, not an E-prefixed errno constant.
+- aligned_alloc (×1): not an answer: It is a C standard library memory allocation function, not an errno constant.
+- alloc_hugepages (×1): not an answer: It is a kernel or library function name, not an E-prefixed errno constant.
+- alphasort (×1): not an answer: It is a scandir comparison function, not an errno constant.
+- android (×1): not an answer: It is an operating system name, not an errno constant.
+- aprintf (×1): not an answer: It is not a standard errno constant and has no E prefix.
+- arch_prctl (×1): not an answer: It is a Linux system call, not an E-prefixed errno constant.
+- asin (×1): not an answer: It is a C math function, not an errno constant.
+- asinh (×1): not an answer: It is a C math function, not an errno constant.
+- asm-generic (×1): not an answer: It is a Linux kernel header directory, not an errno constant.
+- asprintf (×1): not an answer: It is a GNU string formatting function, not an errno constant.
+- atan (×1): not an answer: It is a C math function, not an errno constant.
+- atan2 (×1): not an answer: It is a C math function, not an errno constant.
+- atanh (×1): not an answer: It is a C math function, not an errno constant.
+- atoi (×1): not an answer: It is a C standard library conversion function, not an errno constant.
+- attr_get (×1): not an answer: It is an extended attribute function, not an E-prefixed errno constant.
+- attr_list (×1): not an answer: It is an extended attribute function, not an E-prefixed errno constant.
+- attr_multi (×1): not an answer: It is an XFS attribute function, not an E-prefixed errno constant.
+- attr_remove (×1): not an answer: It is an extended attribute function, not an E-prefixed errno constant.
+- attr_set (×1): not an answer: It is an extended attribute function, not an E-prefixed errno constant.
+- audit_open (×1): not an answer: It is a Linux audit library function, not an E-prefixed errno constant.
+- auparse_feed (×1): not an answer: It is an auparse library function, not an E-prefixed errno constant.
+- auparse_flush_feed (×1): not an answer: It is an auparse library function, not an E-prefixed errno constant.
+- ausearch (×1): not an answer: It is the audit log search tool from the audit userspace package, not an errno constant.
+- avc_add_callback (×1): not an answer: It is a libselinux userspace AVC function, not an errno constant.
+- avc_compute_create (×1): not an answer: It is a libselinux AVC function, not an errno constant.
+- avc_context_to_sid (×1): not an answer: It is a libselinux AVC function, not an errno constant.
+- avc_has_perm (×1): not an answer: It is a libselinux AVC function, not an errno constant.
+- avc_init (×1): not an answer: It is a libselinux AVC function, not an errno constant.
+- avc_netlink_loop (×1): not an answer: It is an internal libselinux AVC function, not an errno constant.
+- avc_open (×1): not an answer: It is a libselinux AVC function, not an errno constant.
+- bind (×1): not an answer: It is a socket system call, not an errno constant.
+- bindresvport (×1): not an answer: It is a glibc networking function, not an errno constant.
+- bionic (×1): not an answer: It is Android's C library, not an errno constant.
+- bpf (×1): not an answer: It is a system call, not an errno constant.
+- brk (×1): not an answer: It is a system call for changing the program break, not an errno constant.
+- btree (×1): not an answer: It is a general data structure or database index type, not an errno constant.
+- cacheflush (×1): not an answer: It is an ARM-specific system call, not an errno constant.
+- cachestat (×1): not an answer: It is a system call for page cache statistics, not an errno constant.
+- calloc (×1): not an answer: It is a C standard library memory allocation function, not an errno constant.
+- canonicalize_file_name (×1): not an answer: It is a glibc path-resolution function, not an errno constant.
+- cap_clear (×1): not an answer: It is a libcap function, not an errno constant.
+- cap_from_text (×1): not an answer: It is a libcap function, not an errno constant.
+- cap_get_file (×1): not an answer: It is a libcap function, not an errno constant.
+- cap_get_proc (×1): not an answer: It is a libcap function, not an errno constant.
+- cap_iab (×1): not an answer: It is a libcap inheritable-capability bounding type or function family, not an errno constant.
+- cap_init (×1): not an answer: It is a libcap function, not an errno constant.
+- cap_launch (×1): not an answer: It is a libcap helper function, not an errno constant.
+- capget (×1): not an answer: A Linux syscall name, not an E-prefixed errno constant.
+- catclose (×1): not an answer: A POSIX catalog function, not an errno constant.
+- catgets (×1): not an answer: A POSIX message-catalog function, not an errno constant.
+- catopen (×1): not an answer: A POSIX message-catalog function, not an errno constant.
+- ceil (×1): not an answer: A math library function, not an errno constant.
+- cfmakeraw (×1): not an answer: A termios function, not an errno constant.
+- cfree (×1): not an answer: A legacy allocator function, not an errno constant.
+- cfsetispeed (×1): not an answer: A termios function, not an errno constant.
+- cfsetospeed (×1): not an answer: A termios function, not an errno constant.
+- cfsetspeed (×1): not an answer: A termios function, not an errno constant.
+- chdir (×1): not an answer: A system call wrapper, not an errno constant.
+- chmod (×1): not an answer: A system call wrapper, not an errno constant.
+- chown (×1): not an answer: A system call wrapper, not an errno constant.
+- chroot (×1): not an answer: A system call wrapper, not an errno constant.
+- clearerr (×1): not an answer: A stdio function, not an errno constant.
+- clock_getres (×1): not an answer: A POSIX clock function, not an errno constant.
+- clone (×1): not an answer: A Linux system call, not an errno constant.
+- close (×1): not an answer: A system call wrapper, not an errno constant.
+- close_range (×1): not an answer: A Linux system call, not an errno constant.
+- closedir (×1): not an answer: A directory-handling function, not an errno constant.
+- closelog (×1): not an answer: A syslog function, not an errno constant.
+- common (×1): not an answer: A generic word, not an errno constant.
+- confstr (×1): not an answer: A POSIX configuration function, not an errno constant.
+- connect (×1): not an answer: A socket system call wrapper, not an errno constant.
+- context_new (×1): not an answer: A library function name, not an errno constant.
+- copy_file_range (×1): not an answer: It is a system call, not an E-prefixed errno constant.
+- cos (×1): not an answer: It is a math library function, not an errno constant.
+- cosh (×1): not an answer: It is a math library function, not an errno constant.
+- cpuset (×1): not an answer: It is a Linux CPU-affinity facility or shell command, not an errno constant.
+- create_module (×1): not an answer: It is a removed system call, not an errno constant.
+- crypt (×1): not an answer: It is a password-hashing library function, not an errno constant.
+- ctime (×1): not an answer: It is a C time library function, not an errno constant.
+- curs_get_wch (×1): not an answer: It is an ncurses input function, not an errno constant.
+- curs_getch (×1): not an answer: It is an ncurses input function, not an errno constant.
+- curs_pad (×1): not an answer: It is an ncurses documentation page name, not an errno constant.
+- daemon (×1): not an answer: It is a C library function or background-process concept, not an errno constant.
+- dbopen (×1): not an answer: It is a Berkeley DB function, not an errno constant.
+- delete_module (×1): not an answer: It is a system call, not an E-prefixed errno constant.
+- dirfd (×1): not an answer: It is a POSIX function returning a directory file descriptor, not an errno constant.
+- dup (×1): not an answer: It is a system call and function, not an errno constant.
+- duplocale (×1): not an answer: It is a POSIX locale function, not an errno constant.
+- encrypt (×1): not an answer: It is a generic crypto function, not an errno constant.
+- endgrent (×1): not an answer: It is a C library group-database function, not an errno constant.
+- endpwent (×1): not an answer: It is a C library password-database function, not an errno constant.
+- epoll_create (×1): not an answer: It is a system call, not an E-prefixed errno constant.
+- epoll_ctl (×1): not an answer: It is a system call, not an E-prefixed errno constant.
+- epoll_wait (×1): not an answer: It is a system call, not an E-prefixed errno constant.
+- erf (×1): not an answer: It is a math library function, not an errno constant.
+- erfc (×1): not an answer: It is a math library function, not an errno constant.
+- err (×1): not an answer: It is a BSD error-reporting function, not an errno constant.
+- errno (×1): not an answer: errno is the thread-local error variable, not an E-prefixed error constant.
+- errno.h (×1): not an answer: errno.h is a header file, not an error constant.
+- error (×1): not an answer: error is a generic word, not an E-prefixed errno constant.
+- euidaccess (×1): not an answer: euidaccess is a libc function, not an error constant.
+- eventfd (×1): not an answer: eventfd is a system call, not an error constant.
+- exec (×1): not an answer: exec is a family of functions, not an error constant.
+- execve (×1): not an answer: execve is a system call, not an error constant.
+- execveat (×1): not an answer: execveat is a system call, not an error constant.
+- exp (×1): not an answer: exp is a math library function, not an error constant.
+- exp10 (×1): not an answer: exp10 is a math library function, not an error constant.
+- exp2 (×1): not an answer: exp2 is a math library function, not an error constant.
+- expm1 (×1): not an answer: expm1 is a math library function, not an error constant.
+- fallocate (×1): not an answer: fallocate is a system call, not an error constant.
+- fanotify (×1): not an answer: fanotify is a kernel notification API, not an error constant.
+- fanotify_init (×1): not an answer: fanotify_init is a system call, not an error constant.
+- fanotify_mark (×1): not an answer: fanotify_mark is a system call, not an error constant.
+- fattach (×1): not an answer: fattach is a STREAMS function, not an error constant.
+- fchdir (×1): not an answer: fchdir is a system call, not an error constant.
+- fchmod (×1): not an answer: fchmod is a system call, not an error constant.
+- fchown (×1): not an answer: fchown is a system call, not an error constant.
+- fclose (×1): not an answer: fclose is a stdio function, not an error constant.
+- fcntl (×1): not an answer: fcntl is a system call, not an error constant.
+- fcntl_locking (×1): not an answer: fcntl_locking is a locking technique name, not an error constant.
+- fdatasync (×1): not an answer: fdatasync is a system call, not an error constant.
+- fdetach (×1): not an answer: fdetach is a STREAMS function, not an error constant.
+- fdim (×1): not an answer: A C math function, not an errno constant.
+- fdopen (×1): not an answer: A C stdio function, not an errno constant.
+- fdopendir (×1): not an answer: A POSIX directory function, not an errno constant.
+- feof (×1): not an answer: A C stdio function, not an errno constant.
+- ferror (×1): not an answer: A C stdio function, not an errno constant.
+- fexecve (×1): not an answer: A C library function for executing files, not an errno constant.
+- fflush (×1): not an answer: A C stdio function, not an errno constant.
+- fgetc (×1): not an answer: A C stdio function, not an errno constant.
+- fgetgrent (×1): not an answer: A glibc group-database function, not an errno constant.
+- fgetpos (×1): not an answer: A C stdio function, not an errno constant.
+- fgetpwent (×1): not an answer: A glibc passwd-database function, not an errno constant.
+- fgets (×1): not an answer: A C stdio function, not an errno constant.
+- fgetwc (×1): not an answer: A C wide-character function, not an errno constant.
+- fgetws (×1): not an answer: A C wide-character function, not an errno constant.
+- file (×1): not an answer: A Unix command or generic word, not an errno constant.
+- fileno (×1): not an answer: A C stdio function, not an errno constant.
+- flock (×1): not an answer: A system call for file locking, not an errno constant.
+- floor (×1): not an answer: A C math function, not an errno constant.
+- fma (×1): not an answer: A C math function, not an errno constant.
+- fmemopen (×1): not an answer: A POSIX/glibc stdio function, not an errno constant.
+- fmod (×1): not an answer: A C math function, not an errno constant.
+- fopen (×1): not an answer: A C stdio function, not an errno constant.
+- fork (×1): not an answer: A process-creation system call, not an errno constant.
+- form (×1): not an answer: An ncurses library name, not an errno constant.
+- form_cursor (×1): not an answer: An ncurses form-library function, not an errno constant.
+- form_driver (×1): not an answer: Function in ncurses' form library, not an E-prefixed errno constant.
+- form_field (×1): not an answer: ncurses form-library identifier, not an E-prefixed errno constant.
+- form_field_attributes (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_field_buffer (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_field_info (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_field_just (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_field_opts (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_field_validation (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_fieldtype (×1): not an answer: ncurses form-library identifier, not an E-prefixed errno constant.
+- form_hook (×1): not an answer: Not an errno constant; ncurses form-library naming, no E prefix.
+- form_opts (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_page (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_post (×1): not an answer: ncurses form-library function, not an E-prefixed errno constant.
+- form_win (×1): not an answer: ncurses form-library identifier, not an E-prefixed errno constant.
+- fpathconf (×1): not an answer: POSIX unistd function, not an E-prefixed errno constant.
+- fprintf (×1): not an answer: C stdio function, not an E-prefixed errno constant.
+- fpurge (×1): not an answer: stdio extension function, not an E-prefixed errno constant.
+- fputc (×1): not an answer: C stdio function, not an E-prefixed errno constant.
+- fputs (×1): not an answer: C stdio function, not an E-prefixed errno constant.
+- fputwc (×1): not an answer: C wide-character stdio function, not an E-prefixed errno constant.
+- fputws (×1): not an answer: C wide-character stdio function, not an E-prefixed errno constant.
+- fread (×1): not an answer: C stdio function, not an E-prefixed errno constant.
+- freeaddrinfo (×1): not an answer: Networking function in netdb.h, not an E-prefixed errno constant.
+- freopen (×1): not an answer: C stdio function, not an E-prefixed errno constant.
+- fscanf (×1): not an answer: C stdio function, not an E-prefixed errno constant.
+- fsconfig (×1): not an answer: fsconfig is a mount-API syscall, not an E-prefixed errno constant.
+- fseek (×1): not an answer: fseek is a C stdio function, not an errno constant.
+- fseeko (×1): not an answer: fseeko is a C stdio function, not an errno constant.
+- fsetpos (×1): not an answer: fsetpos is a C stdio function, not an errno constant.
+- fsmount (×1): not an answer: fsmount is a mount-API syscall, not an errno constant.
+- fsopen (×1): not an answer: fsopen is a mount-API syscall, not an errno constant.
+- fspick (×1): not an answer: fspick is a mount-API syscall, not an errno constant.
+- fstat (×1): not an answer: fstat is a file-status syscall and C function, not an errno constant.
+- fstatat (×1): not an answer: fstatat is a file-status syscall and C function, not an errno constant.
+- fstatvfs (×1): not an answer: fstatvfs is a filesystem-statistics function, not an errno constant.
+- fsync (×1): not an answer: fsync is a file-sync syscall, not an errno constant.
+- ftell (×1): not an answer: ftell is a C stdio function, not an errno constant.
+- ftok (×1): not an answer: ftok is a System V IPC key-generation function, not an errno constant.
+- ftruncate (×1): not an answer: ftruncate is a file-size syscall and C function, not an errno constant.
+- fts (×1): not an answer: fts is a file-tree traversal function family, not an errno constant.
+- ftw (×1): not an answer: ftw is a file-tree walk function, not an errno constant.
+- futex (×1): not an answer: futex is a kernel synchronization syscall, not an errno constant.
+- futex_waitv (×1): not an answer: futex_waitv is a futex syscall, not an errno constant.
+- futimens (×1): not an answer: futimens is a file-timestamp function, not an errno constant.
+- futimes (×1): not an answer: futimes is a file-timestamp function, not an errno constant.
+- futimesat (×1): not an answer: futimesat is a file-timestamp function, not an errno constant.
+- fwide (×1): not an answer: fwide is a C wide-orientation function, not an errno constant.
+- fwprintf (×1): not an answer: fwprintf is a C wide-character output function, not an errno constant.
+- fwrite (×1): not an answer: fwrite is a C stdio function, not an errno constant.
+- fwscanf (×1): not an answer: fwscanf is a C wide-character input function, not an errno constant.
+- get_kernel_syms (×1): not an answer: Names a removed kernel syscall, not an E-prefixed errno constant.
+- get_mempolicy (×1): not an answer: Names a NUMA syscall, not an E-prefixed errno constant.
+- get_phys_pages (×1): not an answer: Names a glibc function, not an E-prefixed errno constant.
+- getaddrinfo (×1): not an answer: Names a networking library function, not an E-prefixed errno constant.
+- getcontext (×1): not an answer: Names a ucontext function, not an E-prefixed errno constant.
+- getcpu (×1): not an answer: Names a syscall, not an E-prefixed errno constant.
+- getcwd (×1): not an answer: Names a C library function, not an E-prefixed errno constant.
+- getdate (×1): not an answer: Names a date-parsing library function, not an E-prefixed errno constant.
+- getdelim (×1): not an answer: Names a stdio function, not an E-prefixed errno constant.
+- getdents (×1): not an answer: Names a directory-reading syscall, not an E-prefixed errno constant.
+- getdirentries (×1): not an answer: Names a BSD directory function, not an E-prefixed errno constant.
+- getdomainname (×1): not an answer: Names a system call or libc function, not an E-prefixed errno constant.
+- getegid (×1): not an answer: Names a credentials function, not an E-prefixed errno constant.
+- getentropy (×1): not an answer: Names a randomness function, not an E-prefixed errno constant.
+- geteuid (×1): not an answer: Names a credentials function, not an E-prefixed errno constant.
+- getexeccon (×1): not an answer: Names an SELinux function, not an E-prefixed errno constant.
+- getfilecon (×1): not an answer: Names an SELinux function, not an E-prefixed errno constant.
+- getgid (×1): not an answer: Names a credentials function, not an E-prefixed errno constant.
+- getgrent (×1): not an answer: Names a group-database function, not an E-prefixed errno constant.
+- getgrgid (×1): not an answer: Names a group-database function, not an E-prefixed errno constant.
+- getgrnam (×1): not an answer: Names a group-database function, not an E-prefixed errno constant.
+- getgroups (×1): not an answer: Names a credentials function, not an E-prefixed errno constant.
+- gethostid (×1): not an answer: Names a host-identity function, not an E-prefixed errno constant.
+- gethostname (×1): not an answer: Names a system call or libc function, not an E-prefixed errno constant.
+- getifaddrs (×1): not an answer: Names a network interface function, not an E-prefixed errno constant.
+- getitimer (×1): not an answer: A POSIX function that gets interval timer values, not an E-prefixed errno constant.
+- getline (×1): not an answer: A stdio function that reads a line, not an errno constant.
+- getlogin (×1): not an answer: A libc function that returns the login name, not an errno constant.
+- getmsg (×1): not an answer: A STREAMS message-retrieval function, not an errno constant.
+- getnameinfo (×1): not an answer: A networking function for reverse name lookup, not an errno constant.
+- getopt (×1): not an answer: A libc function for parsing command-line options, not an errno constant.
+- getpass (×1): not an answer: A libc function that prompts for a password, not an errno constant.
+- getpeername (×1): not an answer: A socket system call that returns the remote address, not an errno constant.
+- getpgid (×1): not an answer: A system call that returns a process group ID, not an errno constant.
+- getpriority (×1): not an answer: A system call that gets scheduling priority, not an errno constant.
+- getpt (×1): not an answer: A libc function that opens a pseudoterminal master, not an errno constant.
+- getpw (×1): not an answer: A legacy libc function that looks up a passwd entry, not an errno constant.
+- getpwent (×1): not an answer: A libc function that iterates over passwd entries, not an errno constant.
+- getpwnam (×1): not an answer: A libc function that looks up a passwd entry by name, not an errno constant.
+- getpwuid (×1): not an answer: A libc function that looks up a passwd entry by UID, not an errno constant.
+- getrandom (×1): not an answer: A system call that fills a buffer with random bytes, not an errno constant.
+- getresuid (×1): not an answer: A system call that gets real, effective and saved UIDs, not an errno constant.
+- getrlimit (×1): not an answer: A system call that gets resource limits, not an errno constant.
+- getrusage (×1): not an answer: A system call that gets resource usage statistics, not an errno constant.
+- gets (×1): not an answer: A removed stdio function for unbounded line reading, not an errno constant.
+- getseuserbyname (×1): not an answer: A SELinux library function that maps a login name to an SELinux user, not an errno constant.
+- getsid (×1): not an answer: A system call that returns a session ID, not an errno constant.
+- getsockname (×1): not an answer: A socket system call that returns the local address, not an errno constant.
+- getsockopt (×1): not an answer: A socket system call that reads socket options, not an errno constant.
+- getspnam (×1): not an answer: A libc function that looks up a shadow password entry by name, not an errno constant.
+- gettimeofday (×1): not an answer: A POSIX time function, not an E-prefixed errno constant.
+- getuid (×1): not an answer: A system call returning the user ID, not an errno constant.
+- getunwind (×1): not an answer: A libc-style function name, not an errno constant.
+- getutent (×1): not an answer: A utmp accessor function, not an errno constant.
+- getwchar (×1): not an answer: A wide-character I/O function, not an errno constant.
+- getxattr (×1): not an answer: An extended-attribute system call, not an errno constant.
+- glob (×1): not an answer: A pathname-expansion function, not an errno constant.
+- gmtime (×1): not an answer: A time-conversion function, not an errno constant.
+- gnutls_transport_set_errno (×1): not an answer: A GnuTLS function for setting errno, not an errno constant.
+- grantpt (×1): not an answer: A pseudo-terminal function, not an errno constant.
+- handle (×1): not an answer: A generic word for a reference, not an errno constant.
+- hash (×1): not an answer: A generic term for a hash function or value, not an errno constant.
+- here (×1): not an answer: Not an errno constant; it is a word, not a Linux identifier.
+- hsearch (×1): not an answer: A hash-table search function, not an errno constant.
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ (×1): not an answer: A URL, not an errno constant.
+- https://www.kernel.org/doc/man-pages/ (×1): not an answer: A URL, not an errno constant.
+- hypot (×1): not an answer: A math library function, not an errno constant.
+- ibv_alloc_buf (×1): not an answer: A function-style name from the RDMA verbs API, not an errno constant.
+- ibv_export_buf_dmabuf_fd (×1): not an answer: A function-style name from the RDMA verbs API, not an errno constant.
+- ibv_free_buf (×1): not an answer: A function-style name from the RDMA verbs API, not an errno constant.
+- ibv_free_device_list (×1): not an answer: A libibverbs function, not an errno constant.
+- ibv_get_device_list (×1): not an answer: A libibverbs function, not an errno constant.
+- ibv_reg_buf_mr (×1): not an answer: A function-style name from the RDMA verbs API, not an errno constant.
+- iconv (×1): not an answer: A character-set conversion function, not an errno constant.
+- iconv_close (×1): not an answer: A character-set conversion function, not an errno constant.
+- iconv_open (×1): not an answer: It is a libc function, not an E-prefixed errno constant.
+- if_indextoname (×1): not an answer: It is a networking function from net/if.h, not an errno constant.
+- if_nameindex (×1): not an answer: It is a networking function from net/if.h, not an errno constant.
+- if_nametoindex (×1): not an answer: It is a networking function from net/if.h, not an errno constant.
+- ilogb (×1): not an answer: It is a C math library function, not an errno constant.
+- include (×1): not an answer: It is a preprocessor directive, not an errno constant.
+- inet_net_pton (×1): not an answer: It is a resolver/networking function, not an errno constant.
+- inet_ntop (×1): not an answer: It is a networking function, not an errno constant.
+- inet_pton (×1): not an answer: It is a networking function, not an errno constant.
+- init_module (×1): not an answer: It is a kernel system call, not an errno constant.
+- initgroups (×1): not an answer: It is a libc function for group lookup, not an errno constant.
+- inotify_add_watch (×1): not an answer: It is a system call, not an errno constant.
+- inotify_init (×1): not an answer: It is a system call, not an errno constant.
+- inotify_rm_watch (×1): not an answer: It is a system call, not an errno constant.
+- intro (×1): not an answer: It is a man page section name, not an errno constant.
+- io_cancel (×1): not an answer: It is a kernel AIO system call, not an errno constant.
+- io_destroy (×1): not an answer: It is a kernel AIO system call, not an errno constant.
+- io_getevents (×1): not an answer: It is a kernel AIO system call, not an errno constant.
+- io_setup (×1): not an answer: It is a kernel AIO system call, not an errno constant.
+- io_submit (×1): not an answer: It is a kernel AIO system call, not an errno constant.
+- io_uring (×1): not an answer: It is a kernel I/O interface, not an errno constant.
+- io_uring_enter (×1): not an answer: It is a system call, not an errno constant.
+- io_uring_enter2 (×1): not an answer: It is an io_uring call name, not an errno constant.
+- io_uring_prep_accept (×1): not an answer: It is a liburing helper function, not an errno constant.
+- io_uring_prep_accept_direct (×1): not an answer: It is a liburing helper function, not an errno constant.
+- io_uring_prep_bind (×1): not an answer: liburing function that prepares a bind SQE; it is not an errno constant.
+- io_uring_prep_close (×1): not an answer: liburing function that prepares a close SQE; it is not an errno constant.
+- io_uring_prep_close_direct (×1): not an answer: liburing function that prepares a direct-descriptor close SQE; it is not an errno constant.
+- io_uring_prep_cmd_discard (×1): not an answer: liburing function that prepares a discard command SQE; it is not an errno constant.
+- io_uring_prep_cmd_getsockname (×1): not an answer: liburing function that prepares a getsockname command SQE; it is not an errno constant.
+- io_uring_prep_connect (×1): not an answer: liburing function that prepares a connect SQE; it is not an errno constant.
+- io_uring_prep_epoll_wait (×1): not an answer: liburing function that prepares an epoll_wait SQE; it is not an errno constant.
+- io_uring_prep_fadvise (×1): not an answer: liburing function that prepares a fadvise SQE; it is not an errno constant.
+- io_uring_prep_fadvise64 (×1): not an answer: liburing function that prepares a fadvise64 SQE; it is not an errno constant.
+- io_uring_prep_fallocate (×1): not an answer: liburing function that prepares a fallocate SQE; it is not an errno constant.
+- io_uring_prep_fsync (×1): not an answer: liburing function that prepares an fsync SQE; it is not an errno constant.
+- io_uring_prep_ftruncate (×1): not an answer: liburing function that prepares an ftruncate SQE; it is not an errno constant.
+- io_uring_prep_futex_wait (×1): not an answer: liburing function that prepares a futex wait SQE; it is not an errno constant.
+- io_uring_prep_futex_waitv (×1): not an answer: liburing function that prepares a futex waitv SQE; it is not an errno constant.
+- io_uring_prep_futex_wake (×1): not an answer: liburing function that prepares a futex wake SQE; it is not an errno constant.
+- io_uring_prep_link (×1): not an answer: liburing function that prepares a link SQE; it is not an errno constant.
+- io_uring_prep_linkat (×1): not an answer: liburing function that prepares a linkat SQE; it is not an errno constant.
+- io_uring_prep_listen (×1): not an answer: liburing function that prepares a listen SQE; it is not an errno constant.
+- io_uring_prep_madvise (×1): not an answer: liburing function that prepares a madvise SQE; it is not an errno constant.
+- io_uring_prep_madvise64 (×1): not an answer: liburing function that prepares a madvise64 SQE; it is not an errno constant.
+- io_uring_prep_mkdir (×1): not an answer: liburing function that prepares a mkdir SQE; it is not an errno constant.
+- io_uring_prep_mkdirat (×1): not an answer: liburing function that prepares a mkdirat SQE; it is not an errno constant.
+- io_uring_prep_multishot_accept (×1): not an answer: liburing function that prepares a multishot accept SQE; it is not an errno constant.
+- io_uring_prep_multishot_accept_direct (×1): not an answer: liburing function that prepares a multishot direct accept SQE; it is not an errno constant.
+- io_uring_prep_open (×1): not an answer: liburing function that prepares an open SQE; it is not an errno constant.
+- io_uring_prep_open_direct (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_openat (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_openat2 (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_openat2_direct (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_openat_direct (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_pipe (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_pipe_direct (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_poll_add (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_poll_multishot (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_read (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_read_fixed (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_read_multishot (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_readv (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_readv2 (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_recv (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_recv_multishot (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_recvmsg (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_recvmsg_multishot (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_rename (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_renameat (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_send (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_send_bundle (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_send_zc (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_send_zc_fixed (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_sendmsg (×1): not an answer: This is a liburing helper function, not an E-prefixed errno constant.
+- io_uring_prep_sendmsg_zc (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_sendto (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_shutdown (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_socket (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_socket_direct (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_socket_direct_alloc (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_splice (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_statx (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_symlink (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_symlinkat (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_sync_file_range (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_tee (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_unlink (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_unlinkat (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_waitid (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_write (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_write_fixed (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_writev (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_prep_writev2 (×1): not an answer: A liburing function name, not an E-prefixed errno constant.
+- io_uring_register (×1): not an answer: A system call wrapper name, not an E-prefixed errno constant.
+- io_uring_setup (×1): not an answer: A system call name, not an E-prefixed errno constant.
+- ioctl (×1): not an answer: A system call name, not an E-prefixed errno constant.
+- ioctl_console (×1): not an answer: A man page name for console ioctls, not an E-prefixed errno constant.
+- ioctl_eventpoll (×1): not an answer: A man page name for epoll ioctls, not an E-prefixed errno constant.
+- ioctl_fat (×1): not an answer: A man page name for FAT filesystem ioctls, not an E-prefixed errno constant.
+- ioctl_fs (×1): not an answer: It is an ioctl interface name, not an E-prefixed errno constant.
+- ioctl_fsmap (×1): not an answer: It is an ioctl interface name, not an E-prefixed errno constant.
+- ioctl_kd (×1): not an answer: It is an ioctl interface name, not an E-prefixed errno constant.
+- ioctl_tty (×1): not an answer: It is an ioctl interface name, not an E-prefixed errno constant.
+- ioctl_userfaultfd (×1): not an answer: It is an ioctl interface name, not an E-prefixed errno constant.
+- ioctl_vt (×1): not an answer: It is an ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_ag_geometry (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_bulkstat (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_commit_range (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_exchange_range (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_fsbulkstat (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_fscounts (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_fsgeometry (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_fsgetxattr (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_fsinumbers (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_getbmapx (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_getparents (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_getresblks (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_goingdown (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_health_fd_on_monitored_fs (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_health_monitor (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_inumbers (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_rtgroup_geometry (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_scrub_metadata (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_scrubv_metadata (×1): not an answer: It is an XFS ioctl interface name, not an E-prefixed errno constant.
+- ioctl_xfs_verify_media (×1): not an answer: An XFS ioctl request name, not an E-prefixed errno constant.
+- ioperm (×1): not an answer: A Linux system call for port I/O permissions, not an errno constant.
+- iopl (×1): not an answer: A Linux system call for I/O privilege level, not an errno constant.
+- ioprio_set (×1): not an answer: A Linux system call for setting I/O priority, not an errno constant.
+- isastream (×1): not an answer: A STREAMS library function, not an errno constant.
+- isatty (×1): not an answer: A C library function that tests for a terminal, not an errno constant.
+- isfdtype (×1): not an answer: A POSIX library function for testing file descriptor type, not an errno constant.
+- j0 (×1): not an answer: A Bessel function from the C math library, not an errno constant.
+- jambit GmbH (×1): not an answer: A company name, not an errno constant.
+- json (×1): not an answer: A data format name, not an errno constant.
+- kcmp (×1): not an answer: A Linux system call for comparing kernel resources, not an errno constant.
+- kernel (×1): not an answer: A general term for the OS core, not an errno constant.
+- kexec_load (×1): not an answer: A Linux system call for loading a new kernel, not an errno constant.
+- keyctl (×1): not an answer: A Linux system call for kernel key management, not an errno constant.
+- keyctl_capabilities (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_chown (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_clear (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_describe (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_get_keyring_ID (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_get_persistent (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_get_security (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_instantiate (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_invalidate (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_join_session_keyring (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_link (×1): not an answer: A keyctl subcommand name, not an errno constant.
+- keyctl_move (×1): not an answer: Keyring syscall command name, not an E-prefixed errno constant.
+- keyctl_pkey_encrypt (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_pkey_query (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_pkey_sign (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_read (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_restrict_keyring (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_revoke (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_search (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_session_to_parent (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_set_reqkey_keyring (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_set_timeout (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_setperm (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_update (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- keyctl_watch_key (×1): not an answer: Keyctl subcommand name, not an E-prefixed errno constant.
+- kill (×1): not an answer: POSIX/Linux system call, not an errno constant.
+- killpg (×1): not an answer: Library function for signalling process groups, not an errno constant.
+- landlock_add_rule (×1): not an answer: Landlock system call, not an errno constant.
+- landlock_create_ruleset (×1): not an answer: Landlock system call, not an errno constant.
+- landlock_restrict_self (×1): not an answer: Landlock system call, not an errno constant.
+- lchown (×1): not an answer: System call for changing symlink ownership, not an errno constant.
+- ldap_dup (×1): not an answer: OpenLDAP library function, not an errno constant.
+- ldap_get_dn (×1): not an answer: OpenLDAP library function, not an errno constant.
+- ldap_open (×1): not an answer: OpenLDAP library function, not an errno constant.
+- ldexp (×1): not an answer: C math library function, not an errno constant.
+- lgamma (×1): not an answer: C math library function, not an errno constant.
+- libc (×1): not an answer: A C standard library, not an E-prefixed errno constant.
+- libcap (×1): not an answer: A capabilities library, not an E-prefixed errno constant.
+- libmagic (×1): not an answer: A file-type identification library, not an E-prefixed errno constant.
+- libpsx (×1): not an answer: A library name without an E-prefixed errno constant.
+- link (×1): not an answer: A system call or function, not an E-prefixed errno constant.
+- lio_listio (×1): not an answer: A POSIX asynchronous I/O function, not an E-prefixed errno constant.
+- listen (×1): not an answer: A socket system call, not an E-prefixed errno constant.
+- listmount (×1): not an answer: A mount-listing system call, not an E-prefixed errno constant.
+- listxattr (×1): not an answer: An extended-attribute system call, not an E-prefixed errno constant.
+- llrint (×1): not an answer: A C math function, not an E-prefixed errno constant.
+- llround (×1): not an answer: A C math function, not an E-prefixed errno constant.
+- localtime (×1): not an answer: A C time function, not an E-prefixed errno constant.
+- lockf (×1): not an answer: A POSIX file-locking function, not an E-prefixed errno constant.
+- log (×1): not an answer: A math function, not an E-prefixed errno constant.
+- log10 (×1): not an answer: A math function, not an E-prefixed errno constant.
+- log1p (×1): not an answer: A math function, not an E-prefixed errno constant.
+- log2 (×1): not an answer: A math function, not an E-prefixed errno constant.
+- logb (×1): not an answer: A math function, not an E-prefixed errno constant.
+- lookup_dcookie (×1): not an answer: A Linux system call, not an E-prefixed errno constant.
+- lrint (×1): not an answer: A C math function, not an E-prefixed errno constant.
+- lround (×1): not an answer: A C math function, not an E-prefixed errno constant.
+- lseek (×1): not an answer: A file-offset system call, not an E-prefixed errno constant.
+- madvise (×1): not an answer: A memory-advice system call, not an E-prefixed errno constant.
+- makecontext (×1): not an answer: A user-context function, not an E-prefixed errno constant.
+- malloc (×1): not an answer: A memory allocation function, not an E-prefixed errno constant.
+- malloc_info (×1): not an answer: A glibc malloc function, not an errno constant.
+- mallopt (×1): not an answer: A glibc malloc tuning function, not an errno constant.
+- man-pages (×1): not an answer: The Linux man-pages project name, not an errno constant.
+- man7.org (×1): not an answer: A documentation website, not an errno constant.
+- man7.org > Linux > man-pages (×1): not an answer: Breadcrumb page text, not an errno constant.
+- math_error (×1): not an answer: Not an errno constant; math error handling is done via matherr and math_errhandling.
+- matherr (×1): not an answer: A legacy math error-handling function, not an errno constant.
+- mbind (×1): not an answer: A NUMA memory-policy system call, not an errno constant.
+- mblen (×1): not an answer: A C standard library multibyte function, not an errno constant.
+- mbrlen (×1): not an answer: A C standard library multibyte function, not an errno constant.
+- mbrtowc (×1): not an answer: A C standard library multibyte function, not an errno constant.
+- mbsnrtowcs (×1): not an answer: A C standard library conversion function, not an errno constant.
+- mbsrtowcs (×1): not an answer: A C standard library conversion function, not an errno constant.
+- mbstowcs (×1): not an answer: A C standard library conversion function, not an errno constant.
+- mbtowc (×1): not an answer: A C standard library multibyte function, not an errno constant.
+- membarrier (×1): not an answer: A Linux memory-barrier system call, not an errno constant.
+- memfd_create (×1): not an answer: A Linux system call, not an errno constant.
+- memfd_secret (×1): not an answer: A Linux system call, not an errno constant.
+- menu (×1): not an answer: An ncurses menu library term, not an errno constant.
+- menu_attributes (×1): not an answer: An ncurses menu library function, not an errno constant.
+- menu_cursor (×1): not an answer: An ncurses menu library function, not an errno constant.
+- menu_driver (×1): not an answer: An ncurses menu library function, not an errno constant.
+- menu_format (×1): not an answer: An ncurses menu library function, not an errno constant.
+- menu_hook (×1): not an answer: An ncurses menu library function, not an errno constant.
+- menu_items (×1): not an answer: An ncurses menu library function, not an errno constant.
+- menu_mark (×1): not an answer: Lacks the E prefix; it is a menu-library identifier, not an errno constant.
+- menu_new (×1): not an answer: Lacks the E prefix; it is a menu-library identifier, not an errno constant.
+- menu_opts (×1): not an answer: Lacks the E prefix; it is a menu-library identifier, not an errno constant.
+- menu_pattern (×1): not an answer: Lacks the E prefix; it is a menu-library identifier, not an errno constant.
+- menu_post (×1): not an answer: Lacks the E prefix; it is a menu-library identifier, not an errno constant.
+- menu_win (×1): not an answer: Lacks the E prefix; it is a menu-library identifier, not an errno constant.
+- migrate_pages (×1): not an answer: Lacks the E prefix; it is a system call name, not an errno constant.
+- mincore (×1): not an answer: Lacks the E prefix; it is a system call name, not an errno constant.
+- mitem_current (×1): not an answer: Lacks the E prefix; it is a menu-item identifier, not an errno constant.
+- mitem_new (×1): not an answer: Lacks the E prefix; it is a menu-item identifier, not an errno constant.
+- mitem_opts (×1): not an answer: Lacks the E prefix; it is a menu-item identifier, not an errno constant.
+- mitem_value (×1): not an answer: Lacks the E prefix; it is a menu-item identifier, not an errno constant.
+- mkdir (×1): not an answer: Lacks the E prefix; it is a command and system call name, not an errno constant.
+- mkdtemp (×1): not an answer: Lacks the E prefix; it is a library function name, not an errno constant.
+- mkfifo (×1): not an answer: Lacks the E prefix; it is a command and function name, not an errno constant.
+- mknod (×1): not an answer: Lacks the E prefix; it is a system call name, not an errno constant.
+- mkstemp (×1): not an answer: Lacks the E prefix; it is a library function name, not an errno constant.
+- mktemp (×1): not an answer: Lacks the E prefix; it is a command and function name, not an errno constant.
+- mktime (×1): not an answer: Lacks the E prefix; it is a C time library function, not an errno constant.
+- mlock (×1): not an answer: Lacks the E prefix; it is a system call name, not an errno constant.
+- mlockall (×1): not an answer: Lacks the E prefix; it is a system call name, not an errno constant.
+- mmap (×1): not an answer: Lacks the E prefix; it is a system call name, not an errno constant.
+- mmap2 (×1): not an answer: Lacks the E prefix; it is a system call name, not an errno constant.
+- mmv_stats_init (×1): not an answer: Lacks the E prefix; it is a function-style identifier, not an errno constant.
+- mmv_stats_registry (×1): not an answer: Lacks the E prefix; it is an identifier, not an errno constant.
+- modify_ldt (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- mount (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- mount_setattr (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- move_mount (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- move_pages (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- mpool (×1): not an answer: Not an E-prefixed errno constant and not a Linux errno value.
+- mprotect (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- mq_close (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mq_getattr (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mq_notify (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mq_open (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mq_receive (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mq_send (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mq_setattr (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mq_unlink (×1): not an answer: A POSIX message queue function, not an E-prefixed errno constant.
+- mremap (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- msgctl (×1): not an answer: A SysV IPC syscall name, not an E-prefixed errno constant.
+- msgget (×1): not an answer: A SysV IPC syscall name, not an E-prefixed errno constant.
+- msgop (×1): not an answer: Not a real errno constant; the SysV IPC call is msgop-style internal, not an E-prefixed errno.
+- msgrcv (×1): not an answer: A SysV IPC syscall name, not an E-prefixed errno constant.
+- msgsnd (×1): not an answer: A SysV IPC syscall name, not an E-prefixed errno constant.
+- msync (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- munmap (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- mv (×1): not an answer: A shell command, not an E-prefixed errno constant.
+- nanosleep (×1): not an answer: A syscall name, not an E-prefixed errno constant.
+- netdb.h (×1): not an answer: A header file name, not an E-prefixed errno constant.
+- newlocale (×1): not an answer: A libc locale function, not an errno value.
+- nextafter (×1): not an answer: A libm floating-point function, not an errno value.
+- nfsservctl (×1): not an answer: A Linux system call, not an errno constant.
+- nftw (×1): not an answer: A POSIX file-tree walking function, not an errno value.
+- nice (×1): not an answer: A process-priority function and command, not an errno value.
+- nougat-release (×1): not an answer: An Android version name, not an errno value.
+- numa (×1): not an answer: A memory-policy topic and library, not an errno value.
+- open (×1): not an answer: A file-open function and system call, not an E-prefixed errno constant.
+- open_by_handle_at (×1): not an answer: A Linux system call, not an errno constant.
+- open_memstream (×1): not an answer: A libc stdio function, not an errno value.
+- open_tree (×1): not an answer: A Linux system call, not an errno constant.
+- openat2 (×1): not an answer: A Linux system call, not an errno constant.
+- opendir (×1): not an answer: A POSIX directory function, not an errno value.
+- openpty (×1): not an answer: A libutil pseudo-terminal function, not an errno value.
+- pause (×1): not an answer: A POSIX signal-wait function, not an errno value.
+- pciconfig_read (×1): not an answer: A kernel PCI config access function, not an errno constant.
+- pclose (×1): not an answer: A stdio function for closing pipes, not an errno value.
+- pcpintro (×1): not an answer: A Performance Co-Pilot man page, not an errno value.
+- perf_event_open (×1): not an answer: A Linux system call, not an errno constant.
+- perfmonctl (×1): not an answer: A Linux system call for performance monitoring, not an errno constant.
+- perror (×1): not an answer: A libc function that prints errno messages, not an errno value.
+- personality (×1): not an answer: A Linux system call, not an errno constant.
+- pidfd_getfd (×1): not an answer: A Linux system call, not an errno constant.
+- pidfd_open (×1): not an answer: A Linux system call, not an errno constant.
+- pidfd_send_signal (×1): not an answer: A system call, not an E-prefixed errno constant.
+- pipe (×1): not an answer: A system call, not an E-prefixed errno constant.
+- pivot_root (×1): not an answer: A system call, not an E-prefixed errno constant.
+- pkey_alloc (×1): not an answer: A memory-protection-key function, not an E-prefixed errno constant.
+- platform (×1): not an answer: A generic word for a kernel bus or hardware layer, not an errno constant.
+- pmfault (×1): not an answer: A Performance Co-Pilot tool name, not an errno constant.
+- pmfstring (×1): not an answer: A Performance Co-Pilot function name, not an errno constant.
+- pmisetimportprogram (×1): not an answer: Not an E-prefixed errno constant.
+- pmrecord (×1): not an answer: A Performance Co-Pilot tool name, not an errno constant.
+- poll (×1): not an answer: A system call, not an E-prefixed errno constant.
+- popen (×1): not an answer: A C library function, not an E-prefixed errno constant.
+- posix_fallocate (×1): not an answer: A C library function, not an E-prefixed errno constant.
+- posix_memalign (×1): not an answer: A C library function, not an E-prefixed errno constant.
+- posix_openpt (×1): not an answer: A C library function, not an E-prefixed errno constant.
+- posix_typed_mem_open (×1): not an answer: A POSIX function, not an E-prefixed errno constant.
+- pow (×1): not an answer: A math library function, not an E-prefixed errno constant.
+- prctl (×1): not an answer: A system call, not an E-prefixed errno constant.
+- pread (×1): not an answer: A system call and C library function, not an E-prefixed errno constant.
+- printf (×1): not an answer: A C library function, not an E-prefixed errno constant.
+- probe::kprocess.exec_complete (×1): not an answer: A SystemTap probe point, not an E-prefixed errno constant.
+- proc (×1): not an answer: The procfs filesystem name, not an errno constant.
+- proc_sys_fs (×1): not an answer: A procfs/sysctl path identifier, not an errno constant.
+- process_madvise (×1): not an answer: A system call, not an E-prefixed errno constant.
+- process_vm_readv (×1): not an answer: A system call, not an E-prefixed errno constant.
+- pselect (×1): not an answer: A system call and C library function, not an E-prefixed errno constant.
+- psiginfo (×1): not an answer: A glibc signal-description function, not an E-prefixed errno constant.
+- pthread_sigmask (×1): not an answer: A POSIX threads function for signal masks, not an errno constant.
+- pthreads (×1): not an answer: The POSIX threads library or API, not an errno constant.
+- ptrace (×1): not an answer: A system call for process tracing, not an errno constant.
+- ptsname (×1): not an answer: A C library function for pseudo-terminal names, not an errno constant.
+- putenv (×1): not an answer: A C library function for setting environment variables, not an errno constant.
+- putmsg (×1): not an answer: A STREAMS message-passing function, not an errno constant.
+- putpwent (×1): not an answer: A C library function for writing passwd entries, not an errno constant.
+- puts (×1): not an answer: A standard C I/O function, not an errno constant.
+- putwchar (×1): not an answer: A standard C wide-character I/O function, not an errno constant.
+- query_module (×1): not an answer: A retired Linux system call, not an errno constant.
+- quotactl (×1): not an answer: A Linux system call for disk quota control, not an errno constant.
+- raise (×1): not an answer: A standard C function for sending signals, not an errno constant.
+- random (×1): not an answer: A C library function for pseudo-random numbers, not an errno constant.
+- random_r (×1): not an answer: A reentrant glibc random-number function, not an errno constant.
+- rcmd (×1): not an answer: A BSD/glibc remote command function, not an errno constant.
+- readahead (×1): not an answer: A Linux system call for file prefetching, not an errno constant.
+- readdir (×1): not an answer: A POSIX directory-reading function, not an errno constant.
+- readlink (×1): not an answer: A POSIX system call for reading symbolic links, not an errno constant.
+- readv (×1): not an answer: A POSIX scatter-read system call, not an errno constant.
+- realloc (×1): not an answer: A standard C memory allocation function, not an errno constant.
+- realpath (×1): not an answer: A POSIX function for resolving canonical paths, not an errno constant.
+- reboot (×1): not an answer: A Linux system call for rebooting the machine, not an errno constant.
+- recno (×1): not an answer: A Berkeley DB record-number access method, not an errno constant.
+- recursive_key_scan (×1): not an answer: Not a recognised errno constant and not E-prefixed.
+- recv (×1): not an answer: recv is a socket system call and library function, not an E-prefixed errno constant.
+- recvfrom (×1): not an answer: recvfrom is a socket system call, not an E-prefixed errno constant.
+- recvmmsg (×1): not an answer: recvmmsg is a socket system call, not an E-prefixed errno constant.
+- recvmsg (×1): not an answer: recvmsg is a socket system call, not an E-prefixed errno constant.
+- refs/heads/main (×1): not an answer: This is a Git reference path, not a Linux errno constant.
+- regcomp (×1): not an answer: regcomp is a POSIX regex function, not an errno constant.
+- remainder (×1): not an answer: remainder is a C math library function, not an errno constant.
+- remap_file_pages (×1): not an answer: remap_file_pages is a memory-mapping system call, not an errno constant.
+- remove (×1): not an answer: remove is a C standard library function, not an errno constant.
+- removexattr (×1): not an answer: removexattr is a filesystem system call, not an errno constant.
+- remquo (×1): not an answer: remquo is a C math library function, not an errno constant.
+- rename (×1): not an answer: rename is a C library and system call, not an errno constant.
+- request_key (×1): not an answer: request_key is a keyring system call, not an errno constant.
+- restart_syscall (×1): not an answer: restart_syscall is a kernel system call, not an errno constant.
+- rewind (×1): not an answer: rewind is a C stdio function, not an errno constant.
+- rint (×1): not an answer: rint is a C math library function, not an errno constant.
+- rmdir (×1): not an answer: rmdir is a filesystem system call, not an errno constant.
+- round (×1): not an answer: round is a C math library function, not an errno constant.
+- rpm-lua (×1): not an answer: rpm-lua is an RPM packaging term, not an errno constant.
+- rpmatch (×1): not an answer: rpmatch is a C library function, not an errno constant.
+- rt_sigqueueinfo (×1): not an answer: rt_sigqueueinfo is a signal system call, not an errno constant.
+- rtime (×1): not an answer: rtime is not an errno constant in the Linux errno headers.
+- s390_guarded_storage (×1): not an answer: s390_guarded_storage is an s390 system call, not an errno constant.
+- s390_pci_mmio_write (×1): not an answer: s390_pci_mmio_write is an s390 system call, not an errno constant.
+- s390_runtime_instr (×1): not an answer: s390_runtime_instr is an s390 system call, not an errno constant.
+- s390_sthyi (×1): not an answer: A s390 Linux syscall name, not an E-prefixed errno constant.
+- scalb (×1): not an answer: A C math library function, not an errno constant.
+- scalbln (×1): not an answer: A C math library function, not an errno constant.
+- scandir (×1): not an answer: A POSIX directory-listing function, not an errno constant.
+- scanf (×1): not an answer: A C standard input function, not an errno constant.
+- sched_get_priority_max (×1): not an answer: A POSIX scheduling function, not an errno constant.
+- sched_getcpu (×1): not an answer: A glibc scheduling function, not an errno constant.
+- sched_getparam (×1): not an answer: A POSIX scheduling function, not an errno constant.
+- sched_getscheduler (×1): not an answer: A POSIX scheduling function, not an errno constant.
+- sched_rr_get_interval (×1): not an answer: A POSIX scheduling function, not an errno constant.
+- sched_setaffinity (×1): not an answer: A Linux scheduling function, not an errno constant.
+- sched_setattr (×1): not an answer: A Linux scheduling syscall wrapper, not an errno constant.
+- sched_setparam (×1): not an answer: A POSIX scheduling function, not an errno constant.
+- sched_setscheduler (×1): not an answer: A POSIX scheduling function, not an errno constant.
+- sched_yield (×1): not an answer: A POSIX function that yields the processor, not an errno constant.
+- sctp_bindx (×1): not an answer: An SCTP socket API function, not an errno constant.
+- sctp_connectx (×1): not an answer: An SCTP socket API function, not an errno constant.
+- sctp_peeloff (×1): not an answer: An SCTP socket API function, not an errno constant.
+- sd-bus-errors (×1): not an answer: A systemd header filename, not an errno constant.
+- sd_bus_error (×1): not an answer: A systemd bus library type, not an errno constant.
+- sd_bus_error_add_map (×1): not an answer: A systemd bus library function, not an errno constant.
+- sd_bus_message_new_method_error (×1): not an answer: A systemd bus library function, not an errno constant.
+- sd_bus_process (×1): not an answer: A systemd bus library function, not an errno constant.
+- sd_bus_wait (×1): not an answer: A systemd bus library function, not an errno constant.
+- sd_journal_print (×1): not an answer: A systemd journal logging function, not an errno constant.
+- sd_varlink_is_connected (×1): not an answer: It is a systemd libsystemd function, not an E-prefixed errno constant.
+- seccomp (×1): not an answer: It names a Linux kernel facility and its API, not an errno constant.
+- seccomp_export_bpf (×1): not an answer: It is a libseccomp function, not an errno constant.
+- seccomp_init (×1): not an answer: It is a libseccomp function, not an errno constant.
+- seccomp_load (×1): not an answer: It is a libseccomp function, not an errno constant.
+- seccomp_notify_alloc (×1): not an answer: It is a libseccomp function, not an errno constant.
+- seccomp_precompute (×1): not an answer: It is a libseccomp function, not an errno constant.
+- seccomp_rule_add (×1): not an answer: It is a libseccomp function, not an errno constant.
+- seccomp_unotify (×1): not an answer: It is a libseccomp notify-related identifier, not an errno constant.
+- security_class_to_string (×1): not an answer: It is an SELinux libselinux function, not an errno constant.
+- selabel_digest (×1): not an answer: It is a libselinux function, not an errno constant.
+- selabel_file (×1): not an answer: It is a libselinux label-backend name, not an errno constant.
+- selabel_lookup (×1): not an answer: It is a libselinux function, not an errno constant.
+- selabel_lookup_best_match (×1): not an answer: It is a libselinux function, not an errno constant.
+- selabel_open (×1): not an answer: It is a libselinux function, not an errno constant.
+- select (×1): not an answer: It is a system call and C library function, not an E-prefixed errno constant.
+- select_tut (×1): not an answer: It is not a known errno constant or standard identifier.
+- selinux_file_context_verify (×1): not an answer: It is a libselinux function, not an errno constant.
+- selinux_raw_context_to_color (×1): not an answer: It is a libselinux function, not an errno constant.
+- selinux_restorecon (×1): not an answer: It is a libselinux function, not an errno constant.
+- selinux_restorecon_default_handle (×1): not an answer: It is a libselinux function, not an errno constant.
+- selinux_restorecon_set_alt_rootpath (×1): not an answer: It is a libselinux function, not an errno constant.
+- selinux_restorecon_xattr (×1): not an answer: It is a libselinux function, not an errno constant.
+- selinux_set_callback (×1): not an answer: It is a libselinux function, not an errno constant.
+- selinux_set_mapping (×1): not an answer: It is a libselinux function, not an errno constant.
+- sem_close (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_destroy (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_getvalue (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_init (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_open (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_post (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_timedwait (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_trywait (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_unlink (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- sem_wait (×1): not an answer: A POSIX semaphore function, not an E-prefixed errno constant.
+- semctl (×1): not an answer: A System V IPC system call, not an E-prefixed errno constant.
+- semget (×1): not an answer: A System V IPC system call, not an E-prefixed errno constant.
+- semop (×1): not an answer: A System V IPC system call, not an E-prefixed errno constant.
+- send (×1): not an answer: A socket system call or function, not an E-prefixed errno constant.
+- sendfile (×1): not an answer: A system call, not an E-prefixed errno constant.
+- sendmmsg (×1): not an answer: A system call, not an E-prefixed errno constant.
+- sendmsg (×1): not an answer: A system call, not an E-prefixed errno constant.
+- sendto (×1): not an answer: A system call, not an E-prefixed errno constant.
+- set_mempolicy (×1): not an answer: A NUMA system call, not an E-prefixed errno constant.
+- set_thread_area (×1): not an answer: An x86 system call, not an E-prefixed errno constant.
+- setbuf (×1): not an answer: A C stdio function, not an E-prefixed errno constant.
+- setegid (×1): not an answer: A system call or libc function, not an E-prefixed errno constant.
+- setenv (×1): not an answer: A libc function, not an E-prefixed errno constant.
+- seteuid (×1): not an answer: A system call or libc function, not an E-prefixed errno constant.
+- setfilecon (×1): not an answer: An SELinux library function, not an E-prefixed errno constant.
+- setfsgid (×1): not an answer: A Linux syscall that sets the filesystem group ID, not an errno constant.
+- setfsuid (×1): not an answer: A Linux syscall that sets the filesystem user ID, not an errno constant.
+- setgid (×1): not an answer: A POSIX syscall that sets the group ID, not an errno constant.
+- setkey (×1): not an answer: A libc function (setkey(3)) for DES key setup, not an errno constant.
+- setns (×1): not an answer: A Linux syscall that joins a namespace, not an errno constant.
+- setpgid (×1): not an answer: A POSIX syscall that sets a process group ID, not an errno constant.
+- setregid (×1): not an answer: A Linux syscall that sets real and effective group IDs, not an errno constant.
+- setresuid (×1): not an answer: A Linux syscall that sets real, effective and saved user IDs, not an errno constant.
+- setreuid (×1): not an answer: A Linux syscall that sets real and effective user IDs, not an errno constant.
+- setsid (×1): not an answer: A POSIX syscall that creates a new session, not an errno constant.
+- setsockopt (×1): not an answer: A socket API call that sets socket options, not an errno constant.
+- setuid (×1): not an answer: A POSIX syscall that sets the user ID, not an errno constant.
+- setvbuf (×1): not an answer: A C stdio function that sets stream buffering, not an errno constant.
+- setxattr (×1): not an answer: A Linux syscall that sets extended attributes, not an errno constant.
+- shm_open (×1): not an answer: A POSIX function that opens a shared memory object, not an errno constant.
+- shm_unlink (×1): not an answer: A POSIX function that removes a shared memory object, not an errno constant.
+- shmat (×1): not an answer: A System V IPC call that attaches shared memory, not an errno constant.
+- shmctl (×1): not an answer: A System V IPC call that controls shared memory segments, not an errno constant.
+- shmdt (×1): not an answer: A System V IPC call that detaches shared memory, not an errno constant.
+- shmget (×1): not an answer: A System V IPC call that gets a shared memory segment, not an errno constant.
+- shmop (×1): not an answer: Not an errno constant; a shared-memory operation term, not an error code.
+- shutdown (×1): not an answer: A socket syscall that shuts down a connection, not an errno constant.
+- sigaction (×1): not an answer: A POSIX/Linux call that sets signal handling, not an errno constant.
+- sigaddset (×1): not an answer: A libc function that adds a signal to a signal set, not an errno constant.
+- sigaltstack (×1): not an answer: A Linux syscall that sets an alternate signal stack, not an errno constant.
+- sigdelset (×1): not an answer: A POSIX signal-set function, not an E-prefixed errno constant.
+- sigemptyset (×1): not an answer: A POSIX signal-set function, not an E-prefixed errno constant.
+- sigfillset (×1): not an answer: A POSIX signal-set function, not an E-prefixed errno constant.
+- sighold (×1): not an answer: A POSIX signal function, not an E-prefixed errno constant.
+- siginterrupt (×1): not an answer: A signal function, not an E-prefixed errno constant.
+- sigismember (×1): not an answer: A POSIX signal-set function, not an E-prefixed errno constant.
+- signal (×1): not an answer: A signal-handling function, not an E-prefixed errno constant.
+- signal-safety (×1): not an answer: A man-page section topic, not an errno constant.
+- signal.h (×1): not an answer: A header file name, not an errno constant.
+- signalfd (×1): not an answer: A Linux system call, not an E-prefixed errno constant.
+- sigpause (×1): not an answer: A signal function, not an E-prefixed errno constant.
+- sigpending (×1): not an answer: A POSIX signal function, not an E-prefixed errno constant.
+- sigprocmask (×1): not an answer: A POSIX signal function, not an E-prefixed errno constant.
+- sigqueue (×1): not an answer: A signal function, not an E-prefixed errno constant.
+- sigreturn (×1): not an answer: A Linux system call, not an E-prefixed errno constant.
+- sigset (×1): not an answer: A signal function, not an E-prefixed errno constant.
+- sigsetops (×1): not an answer: A group of signal-set operations, not an E-prefixed errno constant.
+- sigsuspend (×1): not an answer: A POSIX signal function, not an E-prefixed errno constant.
+- sigtimedwait (×1): not an answer: A POSIX signal function, not an E-prefixed errno constant.
+- sigvec (×1): not an answer: A BSD signal function, not an E-prefixed errno constant.
+- sigwaitinfo (×1): not an answer: A POSIX signal function, not an E-prefixed errno constant.
+- sin (×1): not an answer: A math library function, not an E-prefixed errno constant.
+- sincos (×1): not an answer: A math library function, not an E-prefixed errno constant.
+- sinh (×1): not an answer: A math library function, not an E-prefixed errno constant.
+- snprintf (×1): not an answer: A C string-formatting function, not an E-prefixed errno constant.
+- sockatmark (×1): not an answer: A socket function (sockatmark(3)), not an errno constant.
+- socket (×1): not an answer: A syscall name, not an errno constant.
+- socketpair (×1): not an answer: A syscall name, not an errno constant.
+- splice (×1): not an answer: A syscall name, not an errno constant.
+- spu_create (×1): not an answer: A Cell SPU syscall name, not an errno constant.
+- spu_run (×1): not an answer: A Cell SPU syscall name, not an errno constant.
+- spufs (×1): not an answer: A Cell SPU filesystem name, not an errno constant.
+- sqrt (×1): not an answer: A math library function, not an errno constant.
+- stat (×1): not an answer: A syscall and struct name, not an errno constant.
+- statfs (×1): not an answer: A syscall and struct name, not an errno constant.
+- statmount (×1): not an answer: A syscall name, not an errno constant.
+- statvfs (×1): not an answer: A POSIX function name, not an errno constant.
+- statx (×1): not an answer: A syscall name, not an errno constant.
+- stime (×1): not an answer: A syscall name, not an errno constant.
+- strace (×1): not an answer: A tracing tool name, not an errno constant.
+- strcoll (×1): not an answer: A C library function, not an errno constant.
+- strdup (×1): not an answer: A C library function, not an errno constant.
+- strerror (×1): not an answer: A C library function that returns errno text, not an errno constant.
+- strfmon (×1): not an answer: A C library function, not an errno constant.
+- strftime (×1): not an answer: A C library function, not an errno constant.
+- string_copying (×1): not an answer: Not a real name and not an errno constant.
+- strndup (×1): not an answer: A C library function, not an errno constant.
+- strsignal (×1): not an answer: A C library function, not an errno constant.
+- strtod (×1): not an answer: A C library function, not an errno constant.
+- strtoimax (×1): not an answer: A C library function, not an errno constant.
+- strtol (×1): not an answer: Not an E-prefixed errno constant; it is a C standard library string-to-integer function.
+- strtoul (×1): not an answer: Not an E-prefixed errno constant; it is a C standard library string-to-unsigned-integer function.
+- strxfrm (×1): not an answer: Not an E-prefixed errno constant; it is a C standard library locale-aware string transformation function.
+- sudo_plugin (×1): not an answer: Not an E-prefixed errno constant; it is a sudo plugin API header name.
+- swapon (×1): not an answer: Not an E-prefixed errno constant; it is a Linux system call and command for enabling swap.
+- symlink (×1): not an answer: Not an E-prefixed errno constant; it is a POSIX function and filesystem link type.
+- sync (×1): not an answer: Not an E-prefixed errno constant; it is a system call and shell command that flushes filesystem buffers.
+- sync_file_range (×1): not an answer: Not an E-prefixed errno constant; it is a Linux system call.
+- syscall (×1): not an answer: Not an E-prefixed errno constant; it is the general mechanism for invoking kernel services.
+- syscalls (×1): not an answer: Not an E-prefixed errno constant; it is the plural of syscall, a kernel service invocation.
+- sysconf (×1): not an answer: Not an E-prefixed errno constant; it is a POSIX function for runtime system configuration values.
+- sysctl (×1): not an answer: Not an E-prefixed errno constant; it is a Linux command and interface for kernel parameters.
+- sysfs (×1): not an answer: Not an E-prefixed errno constant; it is a Linux virtual filesystem.
+- sysinfo (×1): not an answer: Not an E-prefixed errno constant; it is a Linux system call that reports system statistics.
+- syslog (×1): not an answer: Not an E-prefixed errno constant; it is a logging function and protocol.
+- system (×1): not an answer: Not an E-prefixed errno constant; it is a C standard library function for running shell commands.
+- systemd.exec (×1): not an answer: Not an E-prefixed errno constant; it is a systemd configuration manual page.
+- systemd.journal-fields (×1): not an answer: Not an E-prefixed errno constant; it is a systemd manual page listing journal field names.
+- tan (×1): not an answer: Not an E-prefixed errno constant; it is the trigonometric tangent function.
+- tanh (×1): not an answer: Not an E-prefixed errno constant; it is the hyperbolic tangent function.
+- tcdrain (×1): not an answer: Not an E-prefixed errno constant; it is a POSIX terminal control function.
+- tcflow (×1): not an answer: Not an E-prefixed errno constant; it is a POSIX terminal control function.
+- tcflush (×1): not an answer: Not an E-prefixed errno constant; it is a POSIX terminal control function.
+- tcgetattr (×1): not an answer: Not an E-prefixed errno constant; it is a POSIX terminal attributes function.
+- tcgetpgrp (×1): not an answer: Not an E-prefixed errno constant; it is a POSIX function returning the terminal's foreground process group.
+- tcgetsid (×1): not an answer: A termios function (tcgetsid(3)), not an E-prefixed errno constant.
+- tcp (×1): not an answer: A network protocol name, not an errno constant.
+- tcsendbreak (×1): not an answer: A termios function (tcsendbreak(3)), not an errno constant.
+- tcsetattr (×1): not an answer: A termios function (tcsetattr(3)), not an errno constant.
+- tcsetpgrp (×1): not an answer: A termios function (tcsetpgrp(3)), not an errno constant.
+- tee (×1): not an answer: A syscall and shell command, not an errno constant.
+- telldir (×1): not an answer: A directory-stream function (telldir(3)), not an errno constant.
+- tempnam (×1): not an answer: A stdio function (tempnam(3)), not an errno constant.
+- termios (×1): not an answer: A terminal-attributes struct, not an errno constant.
+- tgamma (×1): not an answer: A math library function (tgamma(3)), not an errno constant.
+- time (×1): not an answer: A time function (time(2)), not an errno constant.
+- timegm (×1): not an answer: A time conversion function (timegm(3)), not an errno constant.
+- timer_create (×1): not an answer: A POSIX timer function (timer_create(2)), not an errno constant.
+- timer_delete (×1): not an answer: A POSIX timer function (timer_delete(2)), not an errno constant.
+- timer_getoverrun (×1): not an answer: A POSIX timer function (timer_getoverrun(2)), not an errno constant.
+- timer_settime (×1): not an answer: A POSIX timer function (timer_settime(2)), not an errno constant.
+- timerfd_create (×1): not an answer: A syscall (timerfd_create(2)), not an errno constant.
+- times (×1): not an answer: A process-times function (times(2)), not an errno constant.
+- tkill (×1): not an answer: A signal syscall (tkill(2)), not an errno constant.
+- tmpfile (×1): not an answer: A stdio function (tmpfile(3)), not an errno constant.
+- towctrans (×1): not an answer: A wide-character function (towctrans(3)), not an errno constant.
+- tracefs_filter_string_append (×1): not an answer: A libtracefs library function, not an errno constant.
+- truncate (×1): not an answer: A file-size syscall/function (truncate(2)), not an errno constant.
+- ttyname (×1): not an answer: A terminal function (ttyname(3)), not an errno constant.
+- txt (×1): not an answer: A file extension or abbreviation, not an errno constant.
+- uapi (×1): not an answer: The uapi directory holds Linux kernel userspace headers, not an errno constant.
+- udev_device_new_from_syspath (×1): not an answer: This is a libudev function, not an errno constant.
+- ulimit (×1): not an answer: This is a shell builtin for resource limits, not an errno constant.
+- umount (×1): not an answer: This is a system call or command, not an errno constant.
+- uname (×1): not an answer: This is a system call or command, not an errno constant.
+- ungetwc (×1): not an answer: This is a C library wide-character function, not an errno constant.
+- unimplemented (×1): not an answer: The errno constant for this meaning is ENOSYS, not a name called unimplemented.
+- unlink (×1): not an answer: This is a system call or C function, not an errno constant.
+- unlockpt (×1): not an answer: This is a C library pseudo-terminal function, not an errno constant.
+- unsetenv (×1): not an answer: This is a C library environment function, not an errno constant.
+- unshare (×1): not an answer: This is a system call, not an errno constant.
+- uselib (×1): not an answer: This is a system call, not an errno constant.
+- uselocale (×1): not an answer: This is a C library locale function, not an errno constant.
+- userfaultfd (×1): not an answer: This is a system call, not an errno constant.
+- usleep (×1): not an answer: This is a C library sleep function, not an errno constant.
+- ustat (×1): not an answer: This is a system call, not an errno constant.
+- utime (×1): not an answer: This is a system call or C function, not an errno constant.
+- utimensat (×1): not an answer: This is a system call, not an errno constant.
+- vhangup (×1): not an answer: This is a system call, not an errno constant.
+- vm86 (×1): not an answer: This is a legacy system call, not an errno constant.
+- vmsplice (×1): not an answer: This is a system call, not an errno constant.
+- wait (×1): not an answer: This is a system call or C function, not an errno constant.
+- waitid (×1): not an answer: This is a system call or C function, not an errno constant.
+- wcrtomb (×1): not an answer: This is a C library wide-character function, not an errno constant.
+- wcscoll (×1): not an answer: This is a C library wide-character function, not an errno constant.
+- wcsdup (×1): not an answer: It is a wide-character string function, not an E-prefixed errno constant.
+- wcsnrtombs (×1): not an answer: It is a wide-character conversion function, not an errno constant.
+- wcsrtombs (×1): not an answer: It is a wide-character conversion function, not an errno constant.
+- wcstod (×1): not an answer: It is a wide-character string-to-double function, not an errno constant.
+- wcstoimax (×1): not an answer: It is a wide-character string-to-intmax function, not an errno constant.
+- wcstol (×1): not an answer: It is a wide-character string-to-long function, not an errno constant.
+- wcstoul (×1): not an answer: It is a wide-character string-to-unsigned-long function, not an errno constant.
+- wcsxfrm (×1): not an answer: It is a wide-character locale transformation function, not an errno constant.
+- wctrans (×1): not an answer: It is a wide-character mapping function, not an errno constant.
+- wordexp (×1): not an answer: It is a POSIX shell word-expansion function, not an errno constant.
+- wprintf (×1): not an answer: It is a wide-character formatted output function, not an errno constant.
+- write (×1): not an answer: It is a system call, not an errno constant.
+- writev (×1): not an answer: It is a vectored write system call, not an errno constant.
+- xattr (×1): not an answer: It refers to extended attributes as a concept or tool name, not an errno constant.
+- y0 (×1): not an answer: It is a Bessel function of the second kind, not an errno constant.

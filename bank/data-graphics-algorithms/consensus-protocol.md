@@ -3,7 +3,7 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 > Any named protocol from the literature or a system that lets distributed processes agree on a value or log.
 
 ## Off-by-one
-- Paxos | Paxos algorithm | The Part-Time Parliament (auto)
+- Paxos | Paxos algorithm | The Part-Time Parliament | Basic Paxos (auto)
 - Raft | Raft consensus | Raft algorithm (auto)
 
 ## Works on my machine
@@ -13,12 +13,21 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Algorand | Algorand consensus | Algorand protocol (auto)
 - Avalanche | Avalanche consensus | Avalanche protocol (auto)
 - PBFT | Practical Byzantine Fault Tolerance | Practical BFT (auto)
-- Nakamoto consensus | Nakamoto consensus protocol | Bitcoin consensus protocol (auto)
+- Nakamoto consensus | Nakamoto consensus protocol | Bitcoin consensus protocol | Nakamoto (auto)
 - Tendermint | Tendermint consensus | Tendermint BFT (auto)
 - Gasper (auto)
 
 ## Memory leak
 - Hashgraph | Hashgraph consensus | Swirlds Hashgraph (auto)
+- Ben-Or Randomized Consensus | Ben-Or et al (auto)
+
+## Race condition
+- MinBFT (auto)
+- RBFT (auto)
+- BFT-SMaRt | Bessani et al (auto)
+- King-Saia | King and Saia (auto)
+- ByzCoin | Kogias et al (auto)
+- GHOST | Sompolinsky and Zohar (auto)
 
 ## Heisenbug
 - M2Paxos (auto)
@@ -76,23 +85,33 @@ id: consensus-protocol · domain: data-graphics-algorithms · status: approved
 - Flexible Paxos | FPaxos (auto)
 - CASPaxos (auto)
 - Disk Paxos (auto)
-- Oral Messages | Oral Messages algorithm | Lamport Oral Messages (auto)
+- Oral Messages | Oral Messages algorithm | Lamport Oral Messages | Pease-Shostak-Lamport | Pease et al (auto)
 - Bosco (auto)
+- CheapBFT (auto)
+- DAG-Rider (auto)
+- EZBFT (auto)
+- HQ (auto)
+- Q/U (auto)
+- Katz-Koo | Katz-Koo [ 25 ] (auto)
+- BEAT0 (auto)
+- BEAT1 (auto)
+- BEAT2 (auto)
+- BEAT3 (auto)
+- BEAT4 (auto)
+- Feldman-Micali | Feldman-Micali [ 24 ] (auto)
+- HQ Replication | Kotla and Dahlin (auto)
+- Quantum Byzantine agreement (auto)
+- GBCAST (auto)
 
 ## Bit Flip
 - Synod | Synod protocol | Lamport Synod
   note: The Synod protocol is the single-decree core of Lamport's 'The Part-Time Parliament', which presented consensus as the rediscovered law-making of a fictional ancient Greek island's parliament; the paper was submitted around 1990 and only published in 1998.
 
 ## Inbox
-- ACS (suggested: race)
 - BEAT (suggested: heisenbug)
-- Bracha (suggested: race)
-- CheapBFT (suggested: heisenbug)
-- DAG-Rider (suggested: heisenbug)
-- EZBFT (suggested: heisenbug)
-- HQ (suggested: heisenbug)
-- MinBFT (suggested: race)
-- Nakamoto (suggested: npe)
-- Q/U (suggested: heisenbug)
-- RBFT (suggested: race)
-- Hyperledger Fabric | Hyperledger (suggested: leak)
+- Ben-Or's Randomized Consensus (suggested: leak)
+- Ben-Or's Binary Consensus (suggested: race)
+- Interactive Consistency (suggested: race)
+- SecureRing | Kihlstrom et al (suggested: heisenbug)
+- OmniLedger | Kokoris-Kogias et al (suggested: race)
+- TTP | Kopetz and Grunsteidl (suggested: heisenbug)

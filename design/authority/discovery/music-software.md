@@ -1,0 +1,13 @@
+# Authority discovery: music-software (Name a music-making program)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/List_of_music_software: head 25/28, bank 129/187, 655 list items. Main Wikipedia list of music software, grouped by type: DAWs, scorewriters and notation programs, trackers, sequencers, software synths and related tools
+  - new to the bank (examples): CDex, Exact Audio Copy, fre:ac, k3b, SingingCoach, Main article, Final Scratch, Serato, Rekordbox, AudioDesk, Cubasic, LUNA, MetaSynth, n-Track Studio [ 4 ], Orion Studio, Pyramix, Ambient music, Electroacoustic music Musique concrète, Glitch, Industrial music
+- ★ candidate https://en.wikipedia.org/wiki/Comparison_of_digital_audio_editors: head 18/28, bank 48/187, 175 list items. Comparison of audio editors and DAWs used for recording and arranging; some are editors only and need filtering
+  - new to the bank (examples): Jokosher, SoX, WaveSurfer, AudioDesk, Magix Samplitude, Steinberg WaveLab, Synapse Orion, Total Recorder, Vegas Pro, WavePad, Adobe Soundbooth, BIAS Peak, Logic Express, SoundEdit, Soundtrack Pro, TC Works Spark, CapCut, List of music software, Comparison, Category
+- ★ candidate https://en.wikipedia.org/wiki/Comparison_of_MIDI_editors_and_sequencers: head 17/28, bank 45/187, 148 list items. Table of notable MIDI editors and sequencers, with platform, license and developer for each
+  - new to the bank (examples): Comparison of free software for audio, MIDI Show Control, MIDI Show Control software, List of music software, Category:MIDI standards, Circuit bending, Computer music, Experimental music, Hyperinstrument, Loop, Tape loop, Microsound, Musique concrète, Noise music, Octophonic sound, Chile, France, Germany, Computer Music Center, Electronic Music Foundation
+- · https://en.wikipedia.org/wiki/List_of_audio_programming_languages: head 9/28, bank 26/187, 48 list items. Live-coding, synthesis and algorithmic-composition languages such as Csound, SuperCollider, ChucK, Pure Data, FAUST and Sonic Pi
+- · https://en.wikipedia.org/wiki/List_of_scorewriters: head 6/28, bank 38/187, 52 list items. Wikipedia list of scorewriters and music notation programs (linked from the List of music software page)
+- · https://en.wikipedia.org/wiki/Comparison_of_scorewriters: head 6/28, bank 43/187, 121 list items. Comparison table of notation programs such as Dorico, Finale, Sibelius, MuseScore, LilyPond and Denemo

@@ -295,3 +295,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/design-pattern.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:12 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Transactional Inbox/Outbox (Wikipedia names it 'Inbox and outbox pattern'. Listed name differs only by wording/punctuation, so it is a variant of that name. The entry name is a spelling variant.))
+
+- Accepted into their suggested tiers as (auto), no source names them (54): Money, Version Number, Action–Domain–Responder, Aggregate, Application Controller, Association Table Mapping, Blackboard, Broker, Canonical Data Model, Class Table Inheritance, Coarse-Grained Lock, Concrete Table Inheritance, DAO Factory, Database Session State, Delegation pattern, Dependent Mapping, Dispose pattern, Entity component system, Embedded Value, Foreign Key Mapping, Form Template Method, Generation Gap, Health Check, Identity Field, Initialization-on-demand holder idiom, Interceptor, Layer Supertype, Layered Architecture, Lazy Load, Marker interface pattern, Message Broker, Aggregator, Client-Side UI Composition, Distributed Tracing, Log Aggregation, Mock Object, Model–view–adapter, Module pattern, Multiton pattern, Non-Virtual Interface, Pessimistic Offline Lock, Proactor, Query Object, Readers–Writer Lock, Record Set, Remote Facade, Row Data Gateway, Server Session State, Single Serving Visitor, Table Data Gateway, Transform View, Two Step View, Connection Pool, Twin pattern.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/design-pattern.md: 0.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:18 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Transactional Inbox/Outbox, Promise, Retry, Throttling, Data Bus, Model 2, Presentation-abstraction-control.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/design-pattern.md: 3.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

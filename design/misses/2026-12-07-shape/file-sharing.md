@@ -1,0 +1,238 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## file-sharing · Name a file-sharing network or program
+- / ˈ z oʊ l ɒ k s / · ×1
+- 1337x · ×1
+- A topic titled FDM 6 on the General forum · ×1
+- Additional Vuze Features · ×1
+- Advanced Direct Connect · ×1
+- Advanced Peer-to-Peer Networking · ×1
+- Android Downloads · ×1
+- Announcements » μTorrent 1.7 Release Candidate 6 · ×1
+- BEP 11 · ×1
+- BEP 14 · ×1
+- BEP 15 · ×1
+- BEP 16 · ×1
+- BEP 18 · ×1
+- BEP 28 · ×1
+- BEP 36 · ×1
+- BEP 5 · ×1
+- BEP 53 · ×1
+- BEP 55 · ×1
+- BEP 9 · ×1
+- BSD · ×1
+- BitComet Command Line · ×1
+- BitTorrent Open Source License · ×1
+- BitTorrent client · ×1
+- BitTorrent clients · ×1
+- BitTorrent issues · ×1
+- BitTorrent library · ×1
+- BitTorrent protocol · ×1
+- BitTorrent protocol encryption · ×1
+- BitTorrent tracker · ×1
+- BitTorrent- Torrent Downloads · ×1
+- By country or region Canada Japan Singapore UK USA · ×1
+- COPYING in trunk · ×1
+- Category Commons · ×1
+- Chris Sutcliffe · ×1
+- Command Line Options · ×1
+- Comparison of Advanced Direct Connect software · ×1
+- Comparison of BitTorrent clients · ×1
+- Comparison of BitTorrent sites · ×1
+- Comparison of BitTorrent tracker software · ×1
+- Comparison of G2 software · ×1
+- Comparison of Gnutella software · ×1
+- Comparison of IRC clients · ×1
+- Comparison of Usenet newsreaders · ×1
+- Comparison of download managers · ×1
+- Comparison of file sharing applications · ×1
+- Comparison of file transfer protocols · ×1
+- Comparison of file-sharing applications · ×1
+- Comparison of gnutella software · ×1
+- Comparisons of clients · ×1
+- DCC · ×1
+- DarkMX HTTPS over Tor Protocol · ×1
+- Deluge 2.2.0 Release · ×1
+- Deluge BitTorrent client gets uTP support · ×1
+- Discontinued Gnutella Clients · ×1
+- Distributed hash table · ×1
+- Distributed hash tables · ×1
+- Download FrostWire · ×1
+- Embedded tracker · ×1
+- File sharing and online piracy · ×1
+- File sharing in Canada · ×1
+- File-hosting services · ×1
+- Fopnu Peer Networking Protocol · ×1
+- Free Download Manager · ×1
+- Friend-to-friend · ×1
+- FrostWire 5.7.2 · ×1
+- FrostWire 7.1.2 build 334 · ×1
+- GNU AGPLv3 or later · ×1
+- GNU GPL · ×1
+- GPL · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- Game and video sharing · ×1
+- Gene Kan · ×1
+- Getright Webseeding spec · ×1
+- Gnutella crawler · ×1
+- HTTP/FTP WebSeeding Method for BitTorrent · ×1
+- How To Encrypt BitTorrent Traffic · ×1
+- How to Disable Ads in uTorrent · ×1
+- How to use RSS & BitTorrent to download TV shows · ×1
+- I2P · ×1
+- IRC · ×1
+- Internal technologies · ×1
+- Internet Archive · ×1
+- Java 6 · ×1
+- Justin Frankel · ×1
+- Latest release version · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- List of P2P protocols · ×1
+- List of file-sharing programs for Linux and BSD · ×1
+- Local Peer Discovery · ×1
+- MLDonkey 3.1.3 release notes · ×1
+- MP3 Rocket · ×1
+- Magnet URI scheme · ×1
+- Micro Transport Protocol · ×1
+- Microsoft Defender Antivirus · ×1
+- Mutella development site · ×1
+- NAT Port Mapping Protocol · ×1
+- NAT traversal · ×1
+- Oink's Pink Palace · ×1
+- Online video platform · ×1
+- Open Music Model · ×1
+- Open music model · ×1
+- Opera 9.5 Beta 1 for Windows Changelog · ×1
+- Opera web browser · ×1
+- Opera web browser no longer includes P2P functionality · ×1
+- Operating system · ×1
+- Overlay network · ×1
+- Part of a series on · ×1
+- Participatory Culture Foundation · ×1
+- Peer-to-peer file sharing · ×1
+- Programming language · ×1
+- Protocol encryption · ×1
+- Query flooding · ×1
+- RISC OS · ×1
+- Release 0.16.29 · ×1
+- Release 1.2.19 · ×1
+- Setting up μTorrent for your internet connection · ×1
+- Shareaza-2.7.10.2 · ×1
+- Sharing software · ×1
+- Spencer Kimball · ×1
+- Stream Torrents · ×1
+- Systems Network Architecture · ×1
+- TLS · ×1
+- That magnet uri ticket thing reincarnated · ×1
+- Tiger Tree hash · ×1
+- Timeline of file sharing · ×1
+- Tom Pepper · ×1
+- Tracker software · ×1
+- Transmission 2.30 · ×1
+- Transmission-Qt · ×1
+- UDP hole punching · ×1
+- UNIX · ×1
+- Video watching sites 123Movies PeerTube Putlocker · ×1
+- Vuze Torrent Downloader application for Android · ×1
+- WebTorrent Desktop · ×1
+- WinMX Peer Networking Protocol · ×1
+- XDCC · ×1
+- a series · ×1
+- adding citations to reliable sources · ×1
+- adware · ×1
+- ambiguous · ×1
+- bash · ×1
+- books · ×1
+- citation needed · ×1
+- cite web · ×1
+- clients · ×1
+- client–server model · ×1
+- communications protocol · ×1
+- comparison · ×1
+- comparison of BitTorrent clients · ×1
+- comparison of download managers · ×1
+- computer programs · ×1
+- daemon · ×1
+- digital media · ×1
+- download managers · ×1
+- electronically stored information · ×1
+- etree · ×1
+- file sharing · ×1
+- forks · ×1
+- freeware · ×1
+- frostwire-android-2.9.4-build-746 Latest · ×1
+- gui · ×1
+- historical clients · ×1
+- http://wiki.vuze.com/w/ChangeLog · ×1
+- http://yangtai.xunlei.com/?p=11648 · ×1
+- https://app.mi.com/details?id=com.xunlei.downloadprovider · ×1
+- https://github.com/Tribler/tribler/releases · ×1
+- https://github.com/arvidn/libtorrent/releases/tag/v2.1.3 · ×1
+- https://invent.kde.org/network/ktorrent/-/tags/v25.08.0 · ×1
+- https://www.bittorrent.com/blog/releases/windows/ · ×1
+- https://www.bittorrent.com/de/downloads/mac/ · ×1
+- improve it · ×1
+- improve this article · ×1
+- imule · ×1
+- indexing service · ×1
+- inline citations · ×1
+- iphex · ×1
+- lftp · ×1
+- libtorrent · ×1
+- libtorrent manual · ×1
+- link · ×1
+- local peer discovery · ×1
+- magnet · ×1
+- magnet download not verified for existing data · ×1
+- making_torrents_with_bitcomet · ×1
+- more citations · ×1
+- news · ×1
+- online piracy · ×1
+- open-source software · ×1
+- opentracker · ×1
+- original research · ×1
+- peer-to-peer · ×1
+- peer-to-peer file sharing · ×1
+- peers · ×1
+- qBittorrent Official Website · ×1
+- qBittorrent v5.3.1 · ×1
+- relate · ×1
+- release 2.0.9 · ×1
+- removed · ×1
+- scholar · ×1
+- server · ×1
+- shareware · ×1
+- sig2dat · ×1
+- specify · ×1
+- spyware · ×1
+- squid · ×1
+- swarm · ×1
+- synthesis · ×1
+- t411 · ×1
+- talk page · ×1
+- task #4401 SOCKS proxy · ×1
+- the conventional meaning · ×1
+- the original · ×1
+- tracker · ×1
+- transmission/libtransmission/peer-msgs.c · ×1
+- uTorrent 1.7 Stable Finally Released · ×1
+- usage share · ×1
+- user interfaces · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- web browser · ×1
+- when? · ×1
+- www.xolox.nl was the Official Website. Dead since June 2007 · ×1
+- µTorrent 1.9 alpha 15380 · ×1
+- µTorrent Downloads for Mac · ×1
+- μTorrent 1.6 released · ×1
+- μTorrent 1.8 released · ×1
+- μTorrent 3.13 Apk For Android · ×1
+- ↑ "A topic titled FDM 6 on the General forum · ×1
+- ↑ "Release 1.2.19" . 22 May 2023 . Retrieved 5 June 2023 · ×1
+- ↑ "Release 6.0" . 5 April 2013 . Retrieved 18 October 2018 · ×1
+- ↑ "Shareaza-2.7.10.2" . 18 September 2017 · ×1
+- ↑ "release 2.0.9" . 22 May 2023 . Retrieved 22 May 2023 · ×1
+

@@ -1,0 +1,1727 @@
+# Missed-guess triage: software-easter-egg.md (2026-12-07)
+
+## software-easter-egg · Name a software Easter egg
+
+- 100th birthday (×1): **to the Inbox** (judge unsure) as 100th birthday (heisenbug): I don't recognise this as a named software Easter egg, so it needs reviewer checking.
+- 20% time (×1): not an answer: It is a workplace policy at Google, not a software Easter egg.
+- 200LX (×1): not an answer: It is the name of an HP palmtop hardware model, not a software Easter egg.
+- 3a (×1): not an answer: It is a Pixel phone model name, not a software Easter egg.
+- 4a (×1): not an answer: It is a Pixel phone model name, not a software Easter egg.
+- 5X (×1): not an answer: It is a Nexus phone model name, not a software Easter egg.
+- 5a (×1): not an answer: It is a Pixel phone model name, not a software Easter egg.
+- 6-7 internet meme (×1): not an answer: It is an internet meme, not a software Easter egg.
+- 6P (×1): not an answer: It is a Nexus phone model name, not a software Easter egg.
+- 6Wunderkinder (×1): not an answer: It is the former name of the company behind Wunderlist, not a software Easter egg.
+- 6a (×1): not an answer: It is a Pixel phone model name, not a software Easter egg.
+- 7a (×1): not an answer: It is a Pixel phone model name, not a software Easter egg.
+- 8a (×1): not an answer: It is a Pixel phone model name, not a software Easter egg.
+- 9a (×1): not an answer: It is a Pixel phone model name, not a software Easter egg.
+- >see it (×1): not an answer: It is page text or a joke, not a named software Easter egg.
+- AAB (×1): not an answer: It is the Android App Bundle file format, not a software Easter egg.
+- AI (×1): not an answer: It is a general field, not a named software Easter egg.
+- AI Mode (×1): not an answer: It is a Google Search feature, not a software Easter egg.
+- ALTS (×1): not an answer: It is Google's Application Layer Transport Security protocol, not a software Easter egg.
+- AMI BIOS (×1): not an answer: It is a firmware product, not a software Easter egg.
+- AMP (×1): not an answer: It is a web framework, not a software Easter egg.
+- APIs (×1): not an answer: It is a general category, not a named software Easter egg.
+- APK (×1): not an answer: It is the Android package file format, not a software Easter egg.
+- ARCore (×1): not an answer: It is Google's augmented reality SDK, not a software Easter egg.
+- ASCII (×1): not an answer: It is a character encoding standard, not a software Easter egg.
+- ATAP (×1): not an answer: ATAP is a storage interface standard, not a hidden feature.
+- AV1 (×1): not an answer: AV1 is a video codec, not a hidden feature.
+- Aardvark (×1): not an answer: Aardvark is an animal, not a hidden software feature.
+- About Us (×1): not an answer: A generic website page label, not a hidden feature.
+- Accelerated Linear Algebra (×1): not an answer: XLA is a compiler for linear algebra, not an Easter egg.
+- Access contained a hidden Access 97 developer credits [ 27 ] (×1): **to the Inbox** as Microsoft Access 97 developer credits (race): Microsoft Access 97 hid a developer credits screen, a deliberate Easter egg; the bracketed citation is page-text residue.
+- Account (×1): not an answer: A generic account settings label, not a hidden feature.
+- Account Dashboard (×1): not an answer: A normal account management page, not a hidden feature.
+- Acid1 (×1): not an answer: Acid1 is a browser standards test page; its smiley is a test, not an Easter egg.
+- Acompli (×1): not an answer: Acompli is a company acquired by Microsoft, not a hidden feature.
+- Acquisitions (×1): not an answer: A generic business term, not a hidden feature.
+- Acrostic (×1): not an answer: An acrostic is a word puzzle form, not a software Easter egg.
+- Actifio (×1): not an answer: Actifio is a data management company, not a hidden feature.
+- Actions on Google (×1): not an answer: A Google developer platform, not a hidden feature.
+- Activision Blizzard (×1): not an answer: A video game company, not a hidden feature.
+- Activision Blizzard acquisition (×1): not an answer: A corporate event, not a hidden feature.
+- Actor Easter Eggs (×1): not an answer: A generic category phrase, not a specific Easter egg.
+- AdMob (×1): not an answer: AdMob is an advertising platform, not a hidden feature.
+- AdSense (×1): not an answer: AdSense is an advertising product, not a hidden feature.
+- Add an Egg (×1): not an answer: An instruction phrase, not a named Easter egg.
+- Ads (×1): not an answer: A generic word for advertisements, not a hidden feature.
+- Adscape (×1): not an answer: Adscape is an advertising company, not a hidden feature.
+- Adventure (×1): **to the Inbox** as Adventure (leak): Colossal Cave Adventure's hidden secret room, placed by Warren Robinett, is a well-documented deliberate Easter egg.
+- Adventure Time (×1): not an answer: A TV show, not a software Easter egg.
+- Adventures of Tintin (×1): not an answer: A comic and film franchise, not a software Easter egg.
+- Adventurous (×1): not an answer: A plain adjective, not a software Easter egg.
+- Advertising (×1): not an answer: A general concept, not a software Easter egg.
+- Affiliate Network (×1): not an answer: A general business or marketing concept, not a software Easter egg.
+- Africa (×1): not an answer: A continent, not a software Easter egg.
+- Akwan Information Technologies (×1): not an answer: A company name, not a software Easter egg.
+- Al Gore (×1): not an answer: A person, not a software Easter egg.
+- Alaskan brown bear (×1): not an answer: An animal, not a software Easter egg.
+- Alcatel-Lucent v. Microsoft (×1): not an answer: A patent lawsuit, not a software Easter egg.
+- Alerts (×1): not an answer: A general software feature type, not a hidden Easter egg.
+- All I Want for Christmas Is You (×1): not an answer: A song title, not a software Easter egg.
+- All your base are belong to us (×1): not an answer: A famous mistranslation meme from a game's text, not a deliberately hidden feature.
+- Allo (×1): not an answer: A greeting or word, not a software Easter egg.
+- Alluri Sitarama Raju (×1): not an answer: A historical figure, not a software Easter egg.
+- AlphaDev (×1): not an answer: A DeepMind research system, not a hidden software feature.
+- AlphaFold (×1): not an answer: A DeepMind protein-structure system, not a hidden software feature.
+- AlphaGeometry (×1): not an answer: A DeepMind geometry AI, not a hidden software feature.
+- AlphaGo (×1): not an answer: A DeepMind Go-playing AI, not a hidden software feature.
+- AlphaGo versus Fan Hui (×1): not an answer: A match between an AI and a player, not a hidden software feature.
+- AlphaGo versus Ke Jie (×1): not an answer: A match between an AI and a player, not a hidden software feature.
+- AlphaGo versus Lee Sedol (×1): not an answer: A match between an AI and a player, not a hidden software feature.
+- AlphaStar (×1): not an answer: A DeepMind StarCraft AI, not a hidden software feature.
+- AlphaZero (×1): not an answer: A DeepMind game-playing AI, not a hidden software feature.
+- Alphabet (×1): not an answer: A company name, not a software Easter egg.
+- Alphabet Workers Union (×1): not an answer: A labour union, not a software Easter egg.
+- Altamira Software (×1): not an answer: A company name, not a software Easter egg.
+- AltspaceVR (×1): not an answer: A VR social platform, not a hidden developer feature.
+- American Fuzzy Lop (×1): not an answer: A fuzzing tool, not a hidden feature.
+- Anagram (×1): not an answer: A generic word-game concept, not a software Easter egg.
+- Analytics (×1): not an answer: A generic category, not a named Easter egg.
+- Android (×1): not an answer: The operating system itself, not a hidden feature.
+- Android Cloud to Device Messaging (×1): not an answer: A Google messaging service, not an Easter egg.
+- Android Debug Bridge (×1): not an answer: A developer tool, not a hidden feature.
+- Android Dev Phone (×1): not an answer: A developer hardware product, not an Easter egg.
+- Android Developer Challenge (×1): not an answer: A developer contest, not an Easter egg.
+- Android Developer Day (×1): not an answer: A developer event, not an Easter egg.
+- Android Developer Lab (×1): not an answer: A developer program, not an Easter egg.
+- Android Phones (×1): not an answer: A generic product category, not an Easter egg.
+- Android Version Egg (×1): the model's name 'Android version Easter egg' is already in the bank: Tapping the Android version repeatedly in Settings reveals a deliberately hidden easter egg screen.
+- Android lawn statues (×1): not an answer: Physical sculptures at Google's campus, not software.
+- Android operating system (×1): not an answer: The operating system itself, not a hidden feature.
+- Androidland (×1): **to the Inbox** (judge unsure) as Androidland (race): Possibly a hidden Android easter egg game, but I cannot confirm it.
+- Andy Bechtolsheim (×1): not an answer: A person, not a software feature.
+- Angular (×1): not an answer: A web framework, not an Easter egg.
+- AngularJS (×1): not an answer: A web framework, not an Easter egg.
+- Animal Crossing (×1): not an answer: A game, not a hidden software feature.
+- Answers (×1): not an answer: A generic word, not a named Easter egg.
+- Antarctica (×1): not an answer: A geographic place, not a named Easter egg.
+- Antigravity (×1): not an answer: Not a known hidden software feature.
+- Antitrust (×1): not an answer: A legal term and a game title, not an Easter egg.
+- Anvato (×1): not an answer: A video company, not an Easter egg.
+- Apigee (×1): not an answer: Google's API management platform, a product rather than a hidden feature.
+- Apollo space missions (×1): not an answer: Spaceflight history, not software, and not a hidden feature.
+- Apophenia (×1): not an answer: A psychological term for perceiving patterns, not an Easter egg.
+- App Runtime for Chrome (×1): not an answer: A Chrome platform product, not a hidden feature.
+- AppNexus (×1): not an answer: An ad-technology company, not an Easter egg.
+- AppSheet (×1): not an answer: Google's no-code app platform, not a hidden feature.
+- Apple v. Microsoft (×1): not an answer: A lawsuit, not a software feature.
+- Application Software Easter Eggs (×1): not an answer: A category name, not a specific instance.
+- Apps (×1): not an answer: A generic term, not a named Easter egg.
+- April Fools' Day (×1): not an answer: A holiday, not a software Easter egg.
+- April Fools' Day jokes (×1): not an answer: A generic category of pranks, not a named Easter egg.
+- Apture (×1): not an answer: A former search and linking company, not an Easter egg.
+- Area 51 (×1): not an answer: A military site, not a software Easter egg.
+- Argentina (×1): not an answer: A country, not a software Easter egg.
+- Arial (×1): not an answer: A typeface, not a hidden feature.
+- Around February 8 (×1): **to the Inbox** (judge unsure) as Around February 8 (heisenbug): Unrecognised; it may refer to a date-based hidden feature but cannot be identified.
+- Art (×1): not an answer: A generic term, not a named Easter egg.
+- Art Work of Art Easter Eggs (×1): not an answer: Not a specific instance; it is a garbled category phrase.
+- Arthur Ashe Stadium (×1): not an answer: A tennis venue, not a software Easter egg.
+- Artist Eggs (×1): not an answer: A generic phrase, not a named Easter egg.
+- Artistic (×1): not an answer: An adjective, not a named Easter egg.
+- Asia (×1): not an answer: A continent, not a software Easter egg.
+- Assistant (×1): not an answer: A generic term, or Google Assistant as a product, not a hidden feature.
+- Asteroids (×1): not an answer: An arcade game itself, not a hidden feature within software.
+- Attention Is All You Need (×1): not an answer: A research paper introducing the Transformer, not an Easter egg.
+- Attribution (×1): not an answer: Generic term, not a named hidden feature.
+- Audio (×1): not an answer: Generic category word, not a named Easter egg.
+- Authenticator (×1): not an answer: Generic security term or app category, not a hidden feature.
+- Author Eggs (×1): not an answer: Not a recognised named software Easter egg.
+- Automotive (×1): not an answer: Generic industry word, not an Easter egg.
+- Avatar (×1): not an answer: Generic term for a user image or character, not a named hidden feature.
+- Avengers (×1): not an answer: A film franchise, not a named software Easter egg.
+- Awards (×1): not an answer: Generic word, not a named hidden feature.
+- Azure (×1): not an answer: Microsoft's cloud platform, not an Easter egg.
+- Azyxxi (×1): not an answer: A hospital records software product, not a hidden feature.
+- A–C (×1): not an answer: Not a software feature; an alphabetical range.
+- BASIC (×1): not an answer: A programming language, not a hidden feature.
+- BASIC V2 (×1): not an answer: A language version, not a named Easter egg.
+- BASIC VB.NET (×1): not an answer: A language name, not a hidden feature.
+- BERT (×1): not an answer: A language model, not an Easter egg.
+- BTS (×1): not an answer: A band, not a software Easter egg.
+- Backdoor advertisement controversy (×1): not an answer: A news event about unwanted ads, not a hidden feature.
+- Backmasking (×1): not an answer: An audio recording technique, not a software feature.
+- Backmasking list (×1): not an answer: A list of music examples, not a software Easter egg.
+- Badadadada (×1): not an answer: Not a recognised software Easter egg.
+- Baklava (×1): not an answer: A food, not a software Easter egg.
+- Bali (×1): not an answer: An island, not a software Easter egg.
+- Band and Musical Artist Easter Eggs (×1): not an answer: A category of Easter eggs, not a single named instance.
+- BandPage (×1): not an answer: A music-marketing platform, not an Easter egg.
+- Barbie (×1): not an answer: A toy brand, not a software Easter egg.
+- Barges (×1): not an answer: No known software Easter egg by this name.
+- Base (×1): not an answer: Too generic to be a named Easter egg.
+- Bat-Signal (×1): not an answer: A fictional Batman device, not a software feature.
+- Batcave (×1): not an answer: A fictional Batman location, not a known software Easter egg.
+- Batman v Superman (×1): not an answer: A film, not a software feature.
+- Bazel (×1): not an answer: A build tool, not an Easter egg.
+- Beam (×1): not an answer: Apache Beam is a data processing framework, not an Easter egg.
+- BeatThatQuote.com (×1): not an answer: A website game, not a hidden feature.
+- BebaPay (×1): **to the Inbox** (judge unsure) as BebaPay (heisenbug): Unrecognised name; cannot confirm it is an Easter egg.
+- Berkeley (×1): not an answer: Berkeley DB is a database, not an Easter egg.
+- Bethesda Softworks (×1): not an answer: A game company, not an Easter egg.
+- BeyondCorp (×1): not an answer: A Google security model, not an Easter egg.
+- BigQuery (×1): not an answer: A Google data warehouse product, not an Easter egg.
+- Bigtable (×1): not an answer: A Google database service, not an Easter egg.
+- Billboard Changes (×1): not an answer: Not a named software feature.
+- Bing (×1): not an answer: A search engine; no well-known hidden feature fits the prompt.
+- Binoculars Building (×1): **to the Inbox** (judge unsure) as Binoculars Building (heisenbug): Unsure whether this is a hidden mapping-software feature or a real building.
+- Bionic (×1): not an answer: Not a recognised software Easter egg.
+- Bitium (×1): not an answer: A single sign-on company, not an Easter egg.
+- Blackhole (×1): not an answer: Not a recognised software Easter egg.
+- Blackpink (×1): not an answer: A K-pop band, not software.
+- Blink (×1): not an answer: A browser rendering engine, not an Easter egg.
+- Blinky (×1): not an answer: A Pac-Man ghost character, not an Easter egg.
+- Blocking of YouTube videos in Germany (×1): not an answer: A censorship event, not a software feature.
+- Blockly (×1): not an answer: A visual programming library, not an Easter egg.
+- Blogger (×1): not an answer: Blogger is a blogging platform, not a hidden feature.
+- Board of directors (×1): not an answer: A corporate governance body, not a software feature.
+- Body (×1): not an answer: Too generic to name any software Easter egg.
+- Book Easter Eggs (×1): not an answer: Refers to Easter eggs in books, not software.
+- BookTube (×1): not an answer: A YouTube book-review community, not an Easter egg.
+- Bookmarks (×1): not an answer: A standard browser feature, not hidden.
+- Books (×1): not an answer: Too generic to name any software Easter egg.
+- Books Book Easter Eggs (×1): not an answer: Not a software Easter egg; it repeats the page text.
+- Books Ngram Viewer (×1): not an answer: A Google Books tool, not known as a hidden feature.
+- Borg (×1): not an answer: A Star Trek species, not a known software Easter egg.
+- Bork (×1): not an answer: A joke word from Ubuntu-era culture, not a named Easter egg.
+- Brain (×1): not an answer: The Brain boot-sector virus is malware, not an Easter egg.
+- BrandConnect (×1): not an answer: A Google advertising program, not an Easter egg.
+- BreadTube (×1): not an answer: A video-essay community, not an Easter egg.
+- Breakout (×1): **to the Inbox** as Breakout (npe): Google Images hid a playable Atari Breakout game in search results for 'atari breakout'.
+- Bruce Wayne's residence (×1): not an answer: A fictional Batman location, not a software Easter egg.
+- Buckingham Palace (×1): not an answer: A real building, not a software Easter egg.
+- Buds (×1): not an answer: A Google earbuds product name, not an Easter egg.
+- BufferBox (×1): not an answer: Not a known software Easter egg.
+- Build (×1): not an answer: Too generic to name any software Easter egg.
+- Bump (×1): not an answer: Too generic; not a known software Easter egg.
+- BumpTop (×1): not an answer: A 3D desktop app, not a hidden feature.
+- Bundling of Microsoft Windows (×1): not an answer: An antitrust issue, not an Easter egg.
+- Bungie (×1): not an answer: A game studio name, not a specific hidden feature.
+- Buzz (×1): not an answer: Google Buzz was a social product, not an Easter egg.
+- C# (×1): not an answer: A programming language, not a hidden feature.
+- C/AL a.k.a. Navision Attain (×1): not an answer: A programming language used in Microsoft Dynamics NAV, not a hidden feature.
+- CMYK (×1): not an answer: A color model, not a software feature.
+- CNN/YouTube presidential debates (×1): not an answer: A 2007 televised event, not a hidden software feature.
+- Caja (×1): not an answer: Google Caja is a JavaScript sandboxing project, not a hidden feature.
+- Calendar (×1): not an answer: A generic application type, not a specific hidden feature.
+- Calibri (×1): not an answer: A typeface, not a hidden feature.
+- Call of Duty:Black Ops 2 (×1): not an answer: A video game title; its Easter eggs are secrets within it, but the game itself is not one.
+- Cambria (×1): not an answer: A typeface, not a hidden feature.
+- Cameyo (×1): not an answer: An application virtualization product, not a hidden feature.
+- Campaigns (×1): not an answer: A generic term, not a specific hidden feature.
+- Canada (×1): not an answer: A country, not a software feature.
+- Carbon (×1): not an answer: A design system or language name, not a hidden feature.
+- Cardboard (×1): not an answer: Google Cardboard is a VR viewer platform, not a hidden feature.
+- Carlos A. Rodriguez (×1): not an answer: A person's name, not a software Easter egg.
+- Carlsbad (×1): not an answer: A place name, not a software feature.
+- Carolina Dybeck Happe (×1): not an answer: A person's name, not a software Easter egg.
+- Cast (×1): not an answer: A generic term, not a specific hidden feature.
+- Catalogs (×1): not an answer: A generic term, not a specific hidden feature.
+- Category (×1): not an answer: A generic term, not a specific hidden feature.
+- Catherine MacGregor (×1): not an answer: A person's name, not a software Easter egg.
+- Censorship (×1): not an answer: A generic concept, not a hidden feature.
+- Central Saint Giles (×1): not an answer: A London office location, not a software feature.
+- Champagne (×1): not an answer: A drink name, not a known software Easter egg.
+- Channels Most-subscribed (×1): not an answer: A generic YouTube page listing, not a deliberately hidden feature.
+- Charts (×1): not an answer: Generic word for a visual data display, not a named software Easter egg.
+- Chat (×1): not an answer: Generic term for real-time messaging, not a hidden feature.
+- Checkout (×1): not an answer: Generic term for a purchase flow, not a hidden feature.
+- Chennai Super Kings (×1): not an answer: A cricket team, not software.
+- Chile (×1): not an answer: A country, not software.
+- China (×1): not an answer: A country, not software.
+- Chinchilla (×1): not an answer: An animal, not software.
+- Christmas carols (×1): not an answer: Songs, not a named software Easter egg.
+- Christopher Nolan (×1): not an answer: A film director, not software.
+- Chrome (×1): not an answer: The Google Chrome browser itself, not a hidden feature (Chrome Dino is the Easter egg, which is a different entry).
+- ChromeOS (×1): not an answer: An operating system, not a hidden feature.
+- ChromeOS ChromiumOS (×1): not an answer: Two operating system names combined, not an Easter egg.
+- Chromebit (×1): not an answer: A hardware device, not a software Easter egg.
+- Chromebook (×1): not an answer: A laptop product, not a software Easter egg.
+- Chromebook Pixel (×1): not an answer: A hardware product, not a software Easter egg.
+- Chromebox (×1): not an answer: A hardware product, not a software Easter egg.
+- Chromecast (×1): not an answer: A streaming device, not a software Easter egg.
+- Chromium (×1): not an answer: An open-source browser project, not a hidden feature.
+- ChromiumOS (×1): not an answer: An open-source operating system project, not a hidden feature.
+- Chronogram (×1): not an answer: A type of text inscription, not software.
+- Classroom (×1): not an answer: Google Classroom is a product, not a hidden feature.
+- Clipchamp (×1): not an answer: A video editing product, not a hidden feature.
+- Clippy (×1): not an answer: The Office assistant character, a visible product feature rather than a hidden Easter egg.
+- Clips (×1): not an answer: A video app product, not a hidden feature.
+- Clustering illusion (×1): not an answer: A cognitive bias, not software.
+- Cocktails and Drink Recipes at Drinkswap.com (×1): not an answer: A drinks website, not a hidden software feature.
+- Code-in (×1): not an answer: A coding outreach programme, not a hidden software feature.
+- Colloquis (×1): not an answer: A chatbot company, not a hidden software feature.
+- Colombia (×1): not an answer: A country, not a software feature.
+- Commodore (×1): not an answer: A computer company, not a hidden software feature.
+- Company (×1): not an answer: A generic word, not a specific software feature.
+- Compulsion Games (×1): not an answer: A game studio, not a hidden software feature.
+- Computing University Initiative (×1): not an answer: An education programme, not a hidden software feature.
+- Concepts (×1): not an answer: A generic word, not a specific software feature.
+- Concert venues for Blackpink 's Deadline World Tour (×1): not an answer: A list of concert venues, not a software Easter egg.
+- Conferences (×1): not an answer: A generic word, not a specific software feature.
+- Connectix (×1): not an answer: A software company, not a hidden software feature.
+- Consumers Software (×1): not an answer: A generic phrase, not a specific software feature.
+- Contacts (×1): not an answer: A standard app feature, not a hidden one.
+- Contributor (×1): not an answer: A generic role, not a software feature.
+- Coolvetica (×1): not an answer: A typeface, not a hidden software feature.
+- Copilot (×1): not an answer: A Microsoft AI assistant, not a hidden feature.
+- Copyright strike (×1): not an answer: A platform enforcement action, not a software Easter egg.
+- Cortana (×1): not an answer: A Microsoft voice assistant, not a hidden feature.
+- Cortana is no longer available (×1): not an answer: A status message, not a software Easter egg.
+- Courier (×1): not an answer: A typeface or courier service, not a hidden software feature.
+- Cpplint (×1): not an answer: A C++ linter tool, not a hidden feature.
+- Crashlytics (×1): not an answer: A crash-reporting service, not a hidden feature.
+- Cricket World Cup (×1): not an answer: A sporting event, not a software Easter egg.
+- Criticism (×1): not an answer: A generic word, not a software feature.
+- Croscore (×1): **to the Inbox** (judge unsure) as Croscore (heisenbug): I don't recognise this as a software Easter egg.
+- CrossCheck (×1): **to the Inbox** (judge unsure) as CrossCheck (heisenbug): I don't recognise this as a software Easter egg.
+- Crowdsource (×1): not an answer: A general term for crowd-sourced work, not a hidden feature.
+- Cryptic crossword (×1): not an answer: A puzzle type, not software.
+- Cryptic crossword Anagram (×1): not an answer: A puzzle device, not software.
+- Cryptology (×1): not an answer: A field of study, not an Easter egg.
+- Cupcake (×1): not an answer: Android 1.5's codename, not a hidden feature.
+- Curious (×1): not an answer: An adjective, not a software Easter egg.
+- Current (×1): not an answer: A generic word, not an Easter egg.
+- Currents (×1): not an answer: A generic word, not an Easter egg.
+- Custom distributions (×1): not an answer: A generic practice, not a named Easter egg.
+- Cyrillic (×1): not an answer: A writing system, not an Easter egg.
+- DVD Easter Eggs (×1): **to the Inbox** (judge unsure) as DVD Easter Eggs (leak): A real term for hidden disc content, but it's unclear whether disc content counts as software.
+- Dalek (×1): not an answer: A Doctor Who villain, not software.
+- Dalvik (×1): not an answer: Android's runtime VM, not an Easter egg.
+- Danger (×1): not an answer: A generic word, not an Easter egg.
+- Dart (×1): not an answer: A programming language, not an Easter egg.
+- Dashboard (×1): not an answer: A generic UI term, not an Easter egg.
+- Data Liberation Front (×1): not an answer: A Google team, not a hidden feature.
+- Data Transfer Project (×1): not an answer: An open-source project, not an Easter egg.
+- Day After Tomorrow (×1): not an answer: A film title, not software.
+- Daydream (×1): not an answer: Google's VR platform, not an Easter egg.
+- DeGoogle (×1): not an answer: A movement to remove Google services, not an Easter egg.
+- Deadline World Tour (×1): **to the Inbox** (judge unsure) as Deadline World Tour (heisenbug): I don't recognise this as a software Easter egg.
+- DeepMind (×1): not an answer: An AI company, not an Easter egg.
+- Defunct (×1): not an answer: A status word, not a hidden feature in any software.
+- Desktop (×1): not an answer: A generic interface concept, not a hidden feature.
+- Developer Network (×1): not an answer: A developer program or portal, not a hidden feature.
+- Development (×1): not an answer: A generic process term, not a named Easter egg.
+- Dialogflow (×1): not an answer: A Google conversational AI product, not an Easter egg.
+- Dictionary (×1): not an answer: A generic software component type, not a named Easter egg.
+- DigiKavach (×1): not an answer: A cybersecurity initiative, not a hidden feature in software.
+- DigiPivot (×1): not an answer: A digital transformation initiative, not an Easter egg.
+- Digital Crimes Unit (×1): not an answer: A Microsoft legal and enforcement team, not an Easter egg.
+- Digital News Initiative (×1): not an answer: A Google funding programme for journalism, not an Easter egg.
+- Digital Unlocked (×1): not an answer: A marketing or training programme name, not an Easter egg.
+- Dino (×1): the model's name 'Chrome Dino' is already in the bank: The intentional offline T-Rex runner game hidden in Google Chrome.
+- DirectMusic (×1): not an answer: A DirectX audio component, not a hidden feature.
+- DirectX Diagnostic Tool (×1): not an answer: A documented diagnostic utility, not a hidden feature.
+- Director and Producer Easter Eggs (×1): not an answer: A descriptive phrase about credits, not a single named Easter egg.
+- Directory (×1): not an answer: A generic file system concept, not an Easter egg.
+- Dirty Hungarian Phrasebook (×1): **to the Inbox** (judge unsure) as Dirty Hungarian Phrasebook (heisenbug): I recognise this as a possible Easter egg but cannot confirm its software and details, so it needs review.
+- Divisions (×1): not an answer: A generic term, not a named hidden feature.
+- Docs (×1): not an answer: A generic term for documentation, not an Easter egg.
+- Docs Editors Docs (×1): not an answer: A documentation page title, not an Easter egg.
+- Documentaries (×1): not an answer: A film genre, not a software feature.
+- Dodgeball (×1): **to the Inbox** (judge unsure) as Dodgeball (heisenbug): I cannot tell whether this names a hidden software feature, so it needs review.
+- Domains (×1): not an answer: A generic networking concept, not an Easter egg.
+- Don't be evil (×1): not an answer: Google's informal motto, not a hidden software feature.
+- Donut (×1): not an answer: A generic word or a visual demo, not a named hidden feature in mainstream software.
+- Donuts (×1): not an answer: Generic word; no known hidden software Easter egg by this name.
+- Doodle Champion Island Games (×1): not an answer: A publicly announced Google Doodle game, not a hidden Easter egg.
+- Doodle4Google (×1): not an answer: A public Google design contest, not a hidden feature.
+- Doodles (×1): not an answer: Google Doodles are openly published, not hidden secrets.
+- Doodles Doodle Champion Island Games (×1): not an answer: Garbled repeat of public Google Doodle content, not a hidden Easter egg.
+- Doodley (×1): not an answer: Not a recognised hidden software Easter egg.
+- Doom (×1): not an answer: The game itself, not a hidden feature inside software.
+- Double Asteroid Redirection Test (×1): not an answer: A NASA spacecraft mission, not software.
+- Double Sided Purple Light Sabre (×1): not an answer: Appears to be a joke, not a real software Easter egg.
+- DoubleClick (×1): not an answer: An advertising company, not an Easter egg.
+- Dragged near the Kennedy Space Center (×1): **to the Inbox** (judge unsure) as Google Maps Pegman drop at Kennedy Space Center (race): Possibly a Google Maps Street View Pegman Easter egg, but unverified.
+- Dragged onto Legoland in Carlsbad (×1): **to the Inbox** (judge unsure) as Google Maps Pegman drop at Legoland Carlsbad (race): Possibly a Google Maps Street View Pegman Easter egg, but unverified.
+- Dragged onto Sun Valley (×1): **to the Inbox** (judge unsure) as Google Maps Pegman drop at Sun Valley (race): Possibly a Google Maps Street View Pegman Easter egg, but unverified.
+- Dragged onto Telegraph Avenue in Berkeley (×1): **to the Inbox** (judge unsure) as Google Maps Pegman drop at Telegraph Avenue, Berkeley (race): Possibly a Google Maps Street View Pegman Easter egg, but unverified.
+- Dragonfly (×1): not an answer: Known as a NASA rotorcraft or generic name, not a software Easter egg.
+- Drawings (×1): not an answer: Generic word, not a named hidden feature.
+- DreamBooth (×1): not an answer: A machine learning fine-tuning technique, not an Easter egg.
+- Drive (×1): not an answer: A product name (Google Drive), not a hidden feature.
+- Dropcam (×1): not an answer: A camera product and company, not an Easter egg.
+- Dunant (×1): not an answer: Refers to Henry Dunant, not a software Easter egg.
+- Duo (×1): not an answer: A Google product name, not a hidden feature.
+- D–L (×1): not an answer: Not a recognisable software Easter egg.
+- D–N (×1): not an answer: Not a recognisable software Easter egg.
+- ELIZA (×1): not an answer: A famous early chatbot, not a hidden Easter egg.
+- Earth (×1): not an answer: Too generic; not a specific named hidden feature.
+- Eclair (×1): not an answer: Eclair is a pastry and an Android codename, not a named hidden feature.
+- Education (×1): not an answer: A general category, not a specific software Easter egg.
+- EfficientNet (×1): not an answer: A neural network architecture, not a hidden software feature.
+- Eggs with Pictures (×1): not an answer: A phrase, not a named instance of a software Easter egg.
+- Elphaba (×1): not an answer: A character from Wicked.
+- Elsagate (×1): not an answer: A YouTube content controversy, not an Easter egg.
+- Emacs (×1): not an answer: An editor; it has Easter eggs, but the software itself is not one.
+- Emmett "Doc" Brown (×1): not an answer: A fictional character from Back to the Future.
+- Encanto (×1): not an answer: An animated film.
+- Encarta (×1): not an answer: Microsoft's encyclopedia product, not a known hidden feature.
+- Endoxon (×1): **to the Inbox** (judge unsure) as Endoxon (heisenbug): I do not recognise this as a named software Easter egg, so it needs review.
+- Energy (×1): not an answer: A general term, not a named software Easter egg.
+- Engineering groups (×1): not an answer: A generic organisational term, not a software Easter egg.
+- Engineering groups Mobile (×1): not an answer: A generic organisational term, not a software Easter egg.
+- Epic Games v. Google (×1): not an answer: A lawsuit, not a software feature.
+- Estates (×1): not an answer: A general term, not a software Easter egg.
+- Etherpad (×1): not an answer: A collaborative editor, not a known hidden feature.
+- Europe (×1): not an answer: A continent, not a software Easter egg.
+- Events (×1): not an answer: A generic term, not a software Easter egg.
+- Everything Everywhere All at Once (×1): not an answer: A film.
+- Expeditions (×1): not an answer: A generic term, not a software Easter egg.
+- Experiments (×1): not an answer: A generic term, not a software Easter egg.
+- Exposure Notification (×1): not an answer: A public health API, not a hidden feature.
+- Express (×1): not an answer: A generic term or web framework, not a software Easter egg.
+- F# (×1): not an answer: A programming language, not a hidden feature.
+- FIFA World Cup 2010 (×1): not an answer: A licensed football video game, not a hidden developer feature.
+- FTC v. Microsoft (×1): not an answer: A legal antitrust case, not an Easter egg.
+- FairSearch (×1): not an answer: A competition advocacy coalition, not an Easter egg.
+- Faker (×1): not an answer: A esports player's nickname, not a software feature.
+- Family Guy (×1): not an answer: A television show.
+- Fantastic Adventures scandal (×1): **to the Inbox** (judge unsure) as Fantastic Adventures scandal (heisenbug): Not recognised as a software Easter egg; needs review.
+- Fantastic Beasts and Where to Find Them (×1): not an answer: A film and book, not software.
+- Farecast (×1): not an answer: A Microsoft airfare prediction service, not an Easter egg.
+- Fast Search & Transfer (×1): not an answer: An enterprise search company, not an Easter egg.
+- Fastboot (×1): not an answer: An Android bootloader tool, not a hidden feature.
+- Features (×1): not an answer: A generic word, not a named Easter egg.
+- Federated Learning of Cohorts (×1): not an answer: Google's FLoC privacy proposal, not an Easter egg.
+- FeedBurner (×1): not an answer: An RSS feed service, not an Easter egg.
+- Feldman v. Google (×1): not an answer: A legal case, not an Easter egg.
+- Festivus (×1): not an answer: A fictional Seinfeld holiday, not a software Easter egg.
+- Files (×1): not an answer: A generic word, not a named Easter egg.
+- Finance (×1): not an answer: A generic word, not a named Easter egg.
+- Firebase (×1): not an answer: A Google app development platform, not an Easter egg.
+- Firebase Cloud Messaging (×1): not an answer: A Firebase push messaging service, not an Easter egg.
+- Firefly (×1): not an answer: A product or TV series name, not a hidden feature.
+- Fit (×1): not an answer: A generic word or product name, not an Easter egg.
+- Fitbit (×1): not an answer: A fitness tracker brand, not an Easter egg.
+- Five Nights at Freddy's 2 (×1): not an answer: A horror video game, not a hidden developer feature.
+- FlatBuffers (×1): not an answer: A serialization library, not an Easter egg.
+- Flight of the Conchords (×1): not an answer: A comedy band, not software.
+- Flights (×1): not an answer: Google Flights is a travel search product, not a hidden feature.
+- Florida (×1): not an answer: A US state, not a software Easter egg.
+- Flushing Meadows–Corona Park (×1): not an answer: A New York City park, not a software Easter egg.
+- Flutter (×1): not an answer: Flutter is Google's UI framework, not a hidden feature.
+- Fnord (×1): not an answer: A word from Illuminatus! and Discordian lore, not a software Easter egg.
+- Fold (×1): not an answer: Not a recognised software Easter egg.
+- Fonts (×1): not an answer: A generic term, not a named Easter egg.
+- For the release of Star Wars (×1): not an answer: A phrase, not a named software Easter egg.
+- Forethought (×1): not an answer: Not a recognised software Easter egg.
+- Formats (×1): not an answer: A generic term, not a named Easter egg.
+- Former (×1): not an answer: A generic word, not a software Easter egg.
+- Forms (×1): not an answer: A generic term, not a named Easter egg.
+- Founders (×1): not an answer: A generic word, not a software Easter egg.
+- Freebase (×1): not an answer: A knowledge graph database, not a hidden feature.
+- Friends (×1): not an answer: A generic word or TV show, not a software Easter egg.
+- Froyo (×1): not an answer: Android 2.2's codename, not a hidden feature.
+- Fuchsia (×1): not an answer: Google's operating system project, not an Easter egg.
+- Funny (×1): not an answer: A joke answer, not a software Easter egg.
+- Future of Go Summit (×1): not an answer: A Google event, not a software Easter egg.
+- G-Day (×1): not an answer: Not a recognised software Easter egg.
+- GIANT Company Software (×1): **to the Inbox** (judge unsure) as GIANT Company Software (heisenbug): Possibly a credit string hidden in a program, but I cannot confirm it.
+- GIF (×1): not an answer: A file format, not a hidden feature.
+- GLOP (×1): not an answer: Not a recognised software Easter egg.
+- GOOG-411 (×1): not an answer: Google's former phone directory service, a real product rather than a hidden feature.
+- GYP (×1): not an answer: A build tool, not a software Easter egg.
+- Gadgets (×1): not an answer: A generic word for devices, not a named software Easter egg.
+- Galaxy (×1): not an answer: A generic astronomical or product term, not a hidden software feature.
+- Galápagos Islands (×1): not an answer: A geographic location, not software.
+- Gamecube and Homage to Original Game (×1): not an answer: A hardware name combined with a phrase, not a recognised hidden feature.
+- Games (×1): not an answer: A generic category, not a specific Easter egg.
+- Ganeti (×1): not an answer: A cluster management tool, not a hidden feature.
+- Garage (×1): not an answer: A generic word, not a named Easter egg.
+- Garamond (×1): not an answer: A typeface, not a hidden feature.
+- Garcia v. Google (×1): not an answer: A legal case, not a software Easter egg.
+- Gato (×1): not an answer: A generic Spanish word for cat, not a named Easter egg.
+- Gayglers (×1): not an answer: An employee community group at Google, not a hidden feature.
+- Gboard (×1): not an answer: Google's keyboard app, not a hidden feature.
+- Gears (×1): not an answer: A generic term, not a named Easter egg.
+- Gematria (×1): not an answer: A numerology system, not a software Easter egg.
+- Gemini (×1): not an answer: Google's AI model, not a hidden feature.
+- Gemma (×1): not an answer: Google's open model family, not a hidden feature.
+- General (×1): not an answer: A generic word, not a named Easter egg.
+- Generative pre-trained transformer (×1): not an answer: A general AI architecture term, not a hidden feature.
+- Generous (×1): not an answer: A generic adjective, not a named Easter egg.
+- GeoEye-1 (×1): not an answer: A satellite, not software.
+- Georgia (×1): not an answer: A country or US state, and also a typeface, not a hidden feature.
+- Gerrit (×1): not an answer: A code review tool, not a hidden feature.
+- Get Your Business Online (×1): not an answer: A Google training programme, not a hidden feature.
+- Ghoulardi Interview (×1): not an answer: A television interview, not software.
+- Gimel (×1): not an answer: A Hebrew letter, not a software Easter egg.
+- Gingerbread (×1): not an answer: Gingerbread is the codename of Android 2.3, a release name rather than a hidden feature.
+- GitHub (×1): not an answer: GitHub is a product name, not a specific hidden feature.
+- Gizmo5 (×1): not an answer: Gizmo5 was a VoIP service, not an Easter egg.
+- Glass (×1): not an answer: Glass is a product or generic word, not a named hidden feature.
+- Glinda (×1): not an answer: Glinda is a fictional character from The Wizard of Oz and Wicked, not software.
+- Global IP Solutions (×1): not an answer: Global IP Solutions was a company acquired by Google, not an Easter egg.
+- Global LGBTQIA+ Employee & Allies at Microsoft (×1): not an answer: This is an employee resource group, not a software feature.
+- Gmail (×1): not an answer: Gmail is a product name, not a specific hidden feature.
+- Go (×1): not an answer: Go is a programming language, not a specific Easter egg.
+- Goddard v. Google (×1): not an answer: This is a court case, not software.
+- Goggles (×1): not an answer: Google Goggles is a visual search app, not a hidden feature.
+- Gollum (×1): not an answer: Gollum is a fictional character from Tolkien's works, not software.
+- Gonzalez v. Google LLC (×1): not an answer: This is a court case, not software.
+- Goobuntu (×1): not an answer: Goobuntu is Google's internal Ubuntu-based desktop distribution, not an Easter egg.
+- Google (×1): not an answer: Google is a company name; it does not name a specific Easter egg.
+- Google Assistant (×1): not an answer: Google Assistant is a product name, not a specific hidden feature.
+- Google Copernicus hoax (×1): **to the Inbox** (judge unsure) as Google Copernicus hoax (heisenbug): I cannot identify this item and it may be a hoax or joke rather than a hidden feature.
+- Google Fi Wireless (×1): not an answer: Google Fi is a mobile service, not an Easter egg.
+- Google Hot Trends (×1): not an answer: Google Hot Trends was a public trends page, not a hidden feature.
+- Google LLC v Defteros (×1): not an answer: This is a court case, not software.
+- Google LLC v. Oracle America (×1): not an answer: This is a court case, not an Easter egg.
+- Google Maps Road Trip (×1): **to the Inbox** (judge unsure) as Google Maps Road Trip (heisenbug): I am not certain whether this was a hidden Google Maps feature or a public product, so I cannot decide.
+- Google Pixel phones (×1): not an answer: Pixel phones are hardware products, not software Easter eggs.
+- Google Play Games (×1): not an answer: Google Play Games is a product, not a hidden feature.
+- Google Play Store (×1): not an answer: Google Play Store is a product, not a hidden feature.
+- Google Santa Tracker (×1): not an answer: A publicly promoted Google holiday site, not a feature hidden in software.
+- Google Search § Special interactive features (×1): not an answer: A Wikipedia section heading, which is page text rather than an Easter egg.
+- Google Spain v AEPD and Mario Costeja González (×1): not an answer: A court case about the right to be forgotten, not an Easter egg.
+- Google Street View (×1): not an answer: A publicly launched mapping product, not a hidden feature.
+- Google Street View § Pegman (×1): not an answer: A section reference to the Pegman icon, which is a visible UI element rather than a hidden feature.
+- Google Translate (×1): not an answer: A public translation product, not a hidden feature.
+- Google and the World Brain (×1): not an answer: An essay and book by H. G. Wells, unrelated to Easter eggs.
+- Google as a verb (×1): not an answer: A linguistic concept, not a software feature.
+- Google bombing 2004 U.S. presidential election (×1): not an answer: An unintended manipulation of search results, which is excluded.
+- Google for Education (×1): not an answer: An education product and program, not a hidden feature.
+- Google for Health (×1): not an answer: A health initiative, not a hidden feature.
+- Google for Startups (×1): not an answer: A startup support program, not a hidden feature.
+- Google image search (×1): not an answer: A visible, advertised search feature, not a hidden one.
+- Google's Ideological Echo Chamber (×1): not an answer: An internal memo title, not an Easter egg.
+- Google+ (×1): not an answer: A publicly launched social network, not a hidden feature.
+- Google.org (×1): not an answer: Google's philanthropic foundation, not a software feature.
+- Google.org Crisis Response (×1): not an answer: A public crisis-information program, not a hidden feature.
+- Googlebook (×1): not an answer: A Google laptop concept name, not a hidden feature.
+- Googlebot (×1): not an answer: Google's public web crawler, not a hidden feature.
+- Googled (×1): not an answer: The past tense of a verb, not a software feature.
+- Googlefight (×1): not an answer: A public website for comparing search-result counts, not a hidden feature.
+- Googleplex (×1): not an answer: Google's headquarters campus, not a software feature.
+- Googleplex Android lawn statues (×1): not an answer: Public campus sculptures, not a software feature.
+- Googlewhack (×1): not an answer: A word game of finding two words with exactly one search result, not an Easter egg.
+- Googlization (×1): not an answer: A term for Google's social and cultural influence, not a software feature.
+- Grasshopper (×1): **to the Inbox** (judge unsure) as Grasshopper (race): Known as a Rhino visual programming plugin; I cannot confirm any hidden Easter egg by this name.
+- Great Plains Software (×1): not an answer: A company (later part of Microsoft Dynamics), not a hidden feature.
+- Greedo (×1): not an answer: A Star Wars character, not a hidden software feature.
+- GreenBorder (×1): not an answer: A secure browser sandbox product, not an Easter egg.
+- GreenButton (×1): not an answer: An energy-data standard initiative, not an Easter egg.
+- Gridcentric (×1): not an answer: A virtualization company, not an Easter egg.
+- Groups (×1): not an answer: A generic word, not a named hidden feature.
+- Gson (×1): not an answer: Google's Java JSON library, not an Easter egg.
+- Guava (×1): not an answer: Google's core Java libraries, not an Easter egg.
+- Guetzli (×1): not an answer: Google's JPEG encoder, not an Easter egg.
+- Guice (×1): not an answer: Google's Java dependency injection framework, not an Easter egg.
+- H2G2-42 (×1): **to the Inbox** (judge unsure) as H2G2-42 (npe): Refers to the 42 joke from The Hitchhiker's Guide, but I cannot confirm a specific software Easter egg by this name.
+- HEXCALC.EXM (×1): **to the Inbox** (judge unsure) as HEXCALC.EXM (heisenbug): Looks like a Windows Calculator-related file, but I cannot confirm it is a deliberate Easter egg.
+- HP (×1): not an answer: The Hewlett-Packard company, not an Easter egg.
+- HP-45 (×1): not an answer: An HP calculator model, not an Easter egg.
+- Hacker (×1): not an answer: A generic term, not a named hidden feature.
+- Hacking of consumer electronics (×1): not an answer: A topic phrase, not a named software Easter egg.
+- Half Moon Island (×1): not an answer: An Antarctic island, not software.
+- Half-Life (×1): not an answer: A video game title, not a hidden feature.
+- Halloween (×1): not an answer: A generic holiday name, not a named hidden feature.
+- Halo (×1): not an answer: A video game franchise title, not a hidden feature.
+- Halo 4 (×1): not an answer: A video game title, not a hidden feature.
+- Hangouts (×1): not an answer: A Google communication product, not an Easter egg.
+- Hardware (×1): not an answer: A generic word, not a named hidden feature.
+- Hardware and Electronics Easter Eggs (×1): not an answer: A category title, not a named Easter egg.
+- Harry Potter and the Philosopher's Stone (×1): not an answer: A book and film title, not a software feature.
+- Havok (×1): not an answer: A physics engine, not a hidden feature.
+- Hawaii (×1): not an answer: A U.S. state, not a software Easter egg.
+- He (×1): not an answer: Not a software Easter egg; a bare pronoun.
+- Help and FAQ (×1): not an answer: An ordinary documentation menu, not hidden.
+- Helpouts (×1): not an answer: A Google service, not a hidden feature.
+- Hibnick v. Google (×1): not an answer: A lawsuit, not a software Easter egg.
+- Hidden Luigi "Choose a Game" screen (×1): **to the Inbox** (judge unsure) as Hidden Luigi "Choose a Game" screen (race): Possibly a developer-hidden video game secret, but I cannot confirm the specific title.
+- Hidden News (×1): not an answer: Generic page text, not a named Easter egg.
+- Hidden track pregap list (×1): not an answer: A CD format feature, not a developer-hidden software secret.
+- High Heat Major League Baseball (×1): not an answer: A baseball video game title, not an Easter egg.
+- Hillsborough Castle (×1): not an answer: A building in Northern Ireland, not software.
+- History of Microsoft (×1): not an answer: A company history topic, not a hidden feature.
+- HoloLens (×1): not an answer: A Microsoft hardware product, not an Easter egg.
+- Home (×1): not an answer: A generic navigation label, not a named Easter egg.
+- Homefront (×1): not an answer: A video game title, not an Easter egg.
+- Honeycomb (×1): not an answer: An Android version codename, not a hidden feature.
+- Hornet (×1): not an answer: Not a recognised software Easter egg.
+- Hotmail (×1): not an answer: An email service, not a hidden feature.
+- How Google Works (×1): not an answer: A book or talk title, not an Easter egg.
+- Hub (×1): not an answer: A generic term, not a named Easter egg.
+- Hummingbird (×1): not an answer: A Google search algorithm update, not a hidden feature.
+- Hungry (×1): not an answer: Not a software Easter egg.
+- Hyper Text Coffee Pot Control Protocol (×1): not an answer: An April Fools RFC joke protocol, not a hidden software feature.
+- I'm Feeling Lucky (×1): not an answer: A documented Google search button, not a hidden secret.
+- I/O (×1): not an answer: Google I/O is a conference, not a hidden software feature.
+- Ice Cream Sandwich (×1): **to the Inbox** (judge unsure) as Ice Cream Sandwich (leak): Android 4.0's codename; I can't confirm a deliberate hidden feature under that name.
+- Ignite (×1): not an answer: Microsoft Ignite is a conference, not a hidden feature.
+- Illegal flower tribute (×1): **to the Inbox** (judge unsure) as Illegal flower tribute (leak): I don't recognise this as a software feature.
+- ImageAmerica (×1): **to the Inbox** (judge unsure) as ImageAmerica (leak): I don't recognise this as a software feature.
+- Imagen (×1): not an answer: Google's text-to-image model, not a hidden feature.
+- Images (×1): not an answer: Generic word, not a named Easter egg.
+- Images Image Labeler (×1): not an answer: Not a recognised hidden feature.
+- Impact (×1): not an answer: A typeface, not an Easter egg.
+- Impermium (×1): not an answer: An anti-spam company, not a hidden feature.
+- Inception (×1): not an answer: A film title, not a software Easter egg.
+- Incidents (×1): not an answer: Generic word, not a named Easter egg.
+- Infrastructure (×1): not an answer: Generic term, not a named Easter egg.
+- Ingenuity (×1): not an answer: NASA's Mars helicopter, not a software Easter egg.
+- Input Tools Japanese Input (×1): not an answer: A Google input method, not a hidden feature.
+- Insights for Search (×1): not an answer: A Google analytics product, not a hidden feature.
+- Inspire (×1): not an answer: Generic word or product name, not an Easter egg.
+- Intellectual property (×1): not an answer: A legal concept, not software.
+- Intelligence Quotient (×1): not an answer: A psychometric measure, not software.
+- Internet Explorer (×1): not an answer: A browser, not a hidden feature.
+- Internet Explorer 5 for Mac OS (×1): **to the Inbox** (judge unsure) as Internet Explorer 5 for Mac OS (leak): I can't confirm a deliberate hidden feature in this version.
+- Is Google Making Us Stupid? (×1): not an answer: An article title, not software.
+- Ishihara color test plate (×1): not an answer: A physical colour-vision test, not software.
+- Island of Lost Souls (×1): not an answer: A film title, not a software Easter egg.
+- Israel (×1): not an answer: A country, not a software Easter egg.
+- It (×1): not an answer: A bare pronoun, not a software Easter egg.
+- It's never too late to learn to play the piano (×1): not an answer: A phrase, not a named software Easter egg.
+- Italics denote discontinued products . Category Outline (×1): not an answer: Page text, not a software feature.
+- Ivanpah Solar Power Facility (×1): not an answer: A solar power plant, not software.
+- J-Hope (×1): not an answer: A K-pop musician, not software.
+- JAX (×1): not an answer: Google's numerical computing library, not a hidden feature.
+- JSTOR (×1): not an answer: A digital academic journal archive, not an Easter egg.
+- Jaiku (×1): not an answer: A microblogging service, not an Easter egg.
+- Jamboard (×1): not an answer: A Google whiteboard product, not an Easter egg.
+- James R. Thompson Center (×1): not an answer: A government building in Chicago, not software.
+- Japanese macaque (×1): not an answer: A monkey species, not software.
+- Jellyfish.com (×1): not an answer: A company website, not a hidden software feature.
+- Jeopardy! (×1): not an answer: A TV quiz show, not software.
+- Jet2holidays (×1): not an answer: A travel company, not software.
+- Jigsaw (×1): not an answer: A Google think tank or a film villain, not a software Easter egg.
+- Jimin (×1): not an answer: A K-pop musician, not software.
+- Jin (×1): not an answer: A K-pop musician, not software.
+- John L. Hennessy (×1): not an answer: A computer scientist, not an Easter egg.
+- Jungkook (×1): not an answer: A K-pop musician, not software.
+- Kaggle (×1): not an answer: A data science competition platform, not an Easter egg.
+- Kaltix (×1): not an answer: A search technology company Google acquired, not an Easter egg.
+- Kansas City Chiefs (×1): not an answer: A football team, not software.
+- Keep (×1): not an answer: A generic word or a note-taking app, not an Easter egg.
+- Kennedy Space Center (×1): not an answer: A NASA facility, not software.
+- Kerning (×1): not an answer: A typography spacing concept, not an Easter egg.
+- Keyhole Markup Language (×1): not an answer: KML is a file format for geographic data, not a hidden feature.
+- Kids (×1): not an answer: Page text or a generic word, not an Easter egg.
+- KitKat (×1): **to the Inbox** as KitKat (race): Android 4.4 KitKat had a hidden easter egg reached by repeatedly tapping the version screen.
+- Klingon (×1): not an answer: A fictional Star Trek language, and its software support is not a hidden feature.
+- Knol (×1): not an answer: Google Knol was a publicly announced product, not a hidden feature.
+- Kohistan honour killing (×1): not an answer: A social crime, not software.
+- Kolkata Knight Riders (×1): not an answer: A cricket team.
+- Kraken (×1): not an answer: A cryptocurrency exchange or mythical sea monster, not a hidden software feature.
+- Kubernetes (×1): not an answer: An open container orchestration system with no hidden feature of this kind.
+- Kythe (×1): not an answer: A code-indexing project, not an Easter egg.
+- LaMDA (×1): not an answer: A language model, not a hidden feature.
+- Labs (×1): not an answer: A generic word or product area, not an Easter egg.
+- Language (×1): not an answer: A generic word, not a specific Easter egg.
+- Laptop (×1): not an answer: A hardware category, not software.
+- Laptops Chromebook Pixel (×1): not an answer: A hardware product, not a software Easter egg.
+- Latest 25 Eggs (×1): not an answer: Not a recognised Easter egg.
+- Latitude (×1): not an answer: Google Latitude was a location-sharing product, not a hidden feature.
+- League of Legends (×1): not an answer: A video game, with no widely known deliberate hidden feature matching this prompt.
+- Learn (×1): not an answer: A generic word, not an Easter egg.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not an Easter egg.
+- Leet (×1): not an answer: Leetspeak is an internet writing style, not a hidden software feature.
+- Lego Batman 2 (×1): not an answer: A video game, with no specifically known deliberate hidden feature matching this prompt.
+- Legoland (×1): not an answer: A theme park.
+- Lens (×1): not an answer: Google Lens is a visual search product, not a hidden feature.
+- Lenz v. Universal Music Corp (×1): not an answer: A US copyright court case.
+- LevelDB (×1): not an answer: A key-value storage library, not a hidden feature.
+- LifeCam (×1): not an answer: A Microsoft webcam product, not an Easter egg.
+- Liftware (×1): not an answer: A Verily assistive spoon product, not an Easter egg.
+- Lighthouse (×1): not an answer: A web auditing tool, not a hidden feature.
+- Lightsaber (×1): not an answer: A generic Star Wars term, not a named hidden software feature.
+- Like.com (×1): not an answer: A former shopping website, not an Easter egg.
+- Link (×1): not an answer: A generic term or character name, not a named Easter egg.
+- LinkExchange (×1): not an answer: A 1990s banner advertising network, not an Easter egg.
+- LinkedIn (×1): not an answer: A professional networking company, not an Easter egg.
+- LinkedIn Learning (×1): not an answer: An online course service, not an Easter egg.
+- LinkedIn LinkedIn Learning (×1): not an answer: Garbled text, not an Easter egg.
+- Lionhead Studios (×1): not an answer: A video game studio, not an Easter egg.
+- Lisa (×1): not an answer: The Apple Lisa computer, not an Easter egg.
+- List of Easter eggs in Microsoft products (×1): not an answer: Page title text, not an Easter egg.
+- List of Easter eggs in Tesla products (×1): not an answer: Page title text, not an Easter egg.
+- List of Google April Fools' Day jokes (×1): not an answer: Page title text, not an Easter egg.
+- List of Google Easter eggs (×1): not an answer: Page title text, not an Easter egg.
+- List of filmmaker's signatures (×1): not an answer: Page title text, not a software Easter egg.
+- List of video games (×1): not an answer: Page title text, not an Easter egg.
+- Litigation (×1): not an answer: A legal process, not an Easter egg.
+- Live (×1): not an answer: A generic word, not a named Easter egg.
+- Lively (×1): not an answer: Microsoft's desktop wallpaper tool, not an Easter egg.
+- Loch Ness Monster (×1): not an answer: A legendary creature, not a software feature.
+- Logo (×1): not an answer: A programming language and generic term, not an Easter egg.
+- Lollipop (×1): **to the Inbox** as Android Lollipop Easter egg (leak): Android 5.0 hid a lollipop mini-game in Settings > About after repeatedly tapping the version.
+- London (×1): **to the Inbox** (judge unsure) as London (heisenbug): I don't recognise this as a named software Easter egg, so it needs review.
+- Longhorn (×1): not an answer: Longhorn was Windows' development codename, not a deliberately hidden feature.
+- Looker (×1): not an answer: Looker is a Google analytics product, not an Easter egg.
+- LucasArts (×1): not an answer: LucasArts is a game company, not an Easter egg.
+- Lyra (×1): **to the Inbox** (judge unsure) as Lyra (heisenbug): I can't identify a software Easter egg by this name, so it needs review.
+- ME (×1): not an answer: This is too vague to name a specific Easter egg.
+- MIX (×1): not an answer: MIX is Knuth's hypothetical computer from The Art of Computer Programming, not an Easter egg.
+- MSN (×1): not an answer: MSN is a Microsoft portal and messaging service, not an Easter egg.
+- MST3K-US (×1): not an answer: This refers to a TV show, not a software Easter egg.
+- MVPL (×1): **to the Inbox** (judge unsure) as MVPL (heisenbug): I don't recognise this as a named software Easter egg, so it needs review.
+- Macintosh (×1): not an answer: Macintosh is a computer line, not a hidden feature.
+- Magdalene College (×1): not an answer: This is a Cambridge college, not software.
+- Magic Cat Academy (×1): not an answer: This is a video game title, not a software Easter egg.
+- Main (×1): not an answer: This is a generic word, not a named Easter egg.
+- Maluuba (×1): not an answer: Maluuba was an AI company acquired by Microsoft, not an Easter egg.
+- Mandiant (×1): not an answer: Mandiant is a cybersecurity firm, not an Easter egg.
+- Manual of Style for standalone lists (×1): not an answer: This is a Wikipedia style guideline page, not an Easter egg.
+- MapReduce (×1): not an answer: MapReduce is a programming model, not a hidden feature.
+- Mapathon (×1): not an answer: A mapathon is a mapping event, not an Easter egg.
+- Maps (×1): not an answer: Maps is a generic product category, not a specific hidden feature.
+- Mario (×1): not an answer: Mario is a game character and does not name a specific Easter egg.
+- Marketing Platform (×1): not an answer: This is a Google marketing product, not an Easter egg.
+- Marketplace (×1): not an answer: Marketplace is a generic product type, not an Easter egg.
+- Marratech (×1): not an answer: Marratech is a web conferencing company, not an Easter egg.
+- Mars (×1): **to the Inbox** (judge unsure) as Mars (heisenbug): I can't confirm a specific software Easter egg named Mars, so it needs review.
+- Marshmallow (×1): not an answer: Name of a Python serialization library, not a hidden feature.
+- Martha's Vineyard (×1): not an answer: A place, not a software Easter egg.
+- Mass Effect 2 (×1): not an answer: A game title; it names the game, not a specific hidden feature.
+- Massive Incorporated (×1): not an answer: An advertising company, not an Easter egg.
+- Master (×1): not an answer: Too generic to name any specific Easter egg.
+- Matter (×1): not an answer: A smart-home connectivity standard, not an Easter egg.
+- McDonald's (×1): not an answer: A restaurant chain, not a software Easter egg.
+- Me at the zoo (×1): not an answer: The first YouTube video, not a hidden feature.
+- MediaPipe (×1): not an answer: A Google machine-learning framework, not an Easter egg.
+- Meebo (×1): not an answer: A former web-based instant messaging service, not an Easter egg.
+- Meet (×1): not an answer: Google Meet is a video product, not an Easter egg.
+- Mergers and acquisitions (×1): not an answer: A business concept, not software.
+- Merriweather (×1): not an answer: A serif typeface, not an Easter egg.
+- Messages (×1): not an answer: A generic app name, not a specific Easter egg.
+- Metamorphosis (×1): not an answer: A Kafka novella, not a software Easter egg.
+- Metaswitch (×1): not an answer: A telecom software company, not an Easter egg.
+- Metaweb (×1): not an answer: A former semantic-web company, not an Easter egg.
+- Metro (×1): not an answer: The Windows UI design language, not a hidden feature.
+- MicroVAX (×1): not an answer: A DEC hardware line, not an Easter egg.
+- Microsoft (×1): not an answer: A company name, not a specific Easter egg.
+- Microsoft 365 Office (×1): not an answer: A product suite, not a specific hidden feature.
+- Microsoft Access (×1): not an answer: A database product, not a named Easter egg.
+- Microsoft Flight Simulator X (×1): not an answer: A flight simulation game, not a hidden feature.
+- Microsoft Office (×1): not an answer: A product suite, not a specific Easter egg.
+- Microsoft Plus! for Windows 95 (×1): **to the Inbox** (judge unsure) as Microsoft Plus! for Windows 95 (heisenbug): A Windows add-on pack; I can't confirm a specific hidden feature it contains.
+- Microsoft PowerPoint (×1): not an answer: A product name, not a hidden feature.
+- Microsoft Word 2007 (×1): not an answer: A product version, not a hidden feature.
+- Microsoft Word contained a hidden cast of developers [ 32 ] (×1): not an answer: Page text with a citation marker, not a named Easter egg.
+- Microsoft and unions (×1): not an answer: Not an Easter egg.
+- Microsoft campus (×1): not an answer: A place, not a software feature.
+- Microsoft v. Commission (×1): not an answer: A legal case, not an Easter egg.
+- Microsoft v. Lindows (×1): not an answer: A trademark lawsuit, not an Easter egg.
+- Microsoft v. MikeRoweSoft (×1): not an answer: A legal dispute, not an Easter egg.
+- Microsoft v. Shah (×1): not an answer: A legal case, not an Easter egg.
+- Microsoft v. United States (×1): not an answer: A legal case, not an Easter egg.
+- Microware (×1): not an answer: A software company, not a hidden feature.
+- Minecraft (×1): not an answer: A game itself, not a hidden feature within one.
+- Minesweeper (×1): not an answer: A game itself, not a hidden feature.
+- Minolta Dynax/Maxxum/Alpha 9 (×1): not an answer: A camera model, not software.
+- Mobile (×1): not an answer: Too generic; not an Easter egg.
+- Mobile Data Labs (×1): not an answer: A company name, not an Easter egg.
+- MobileNet (×1): not an answer: A neural network architecture, not an Easter egg.
+- Mobilegeddon (×1): not an answer: A nickname for Google's 2015 search update, not an Easter egg.
+- Moderation (×1): not an answer: A generic term, not an Easter egg.
+- Moderator (×1): not an answer: A generic role, not an Easter egg.
+- Mojave Experiment (×1): not an answer: A marketing campaign, not a hidden feature.
+- Moon (×1): not an answer: Not an Easter egg.
+- Moonlander (×1): not an answer: A game, not a hidden feature.
+- Mordor (×1): not an answer: A fictional place, not an Easter egg.
+- Morrissey (×1): not an answer: A musician, not an Easter egg.
+- Mosley v SARL Google (×1): not an answer: A French/UK court case about Google search results, not a hidden feature.
+- Most downloaded Google Play applications (×1): not an answer: A store chart category, not an Easter egg.
+- Most-disliked (×1): not an answer: A YouTube chart or sort category, not an Easter egg.
+- Most-liked (×1): not an answer: A YouTube chart or sort category, not an Easter egg.
+- Most-subscribed (×1): not an answer: A YouTube chart or sort category, not an Easter egg.
+- Most-viewed (×1): not an answer: A YouTube chart or sort category, not an Easter egg.
+- Movie Easter Eggs (×1): not an answer: A generic category name, not a specific Easter egg.
+- Movies (×1): not an answer: A generic category name, not an Easter egg.
+- Movies > DVDs (×1): not an answer: A category path, not an Easter egg.
+- Movies > Movies (×1): not an answer: A category path, not an Easter egg.
+- Movies > Other Movie Related (×1): not an answer: A category path, not an Easter egg.
+- Movies DVD Easter Eggs (×1): not an answer: A generic category name, not a specific Easter egg.
+- MuZero (×1): not an answer: A DeepMind game-playing algorithm, not a hidden software feature.
+- Music (×1): not an answer: A generic category name, not an Easter egg.
+- Music Album Easter Eggs (×1): not an answer: A generic category name, not a specific Easter egg.
+- Music Awards 2013 (×1): not an answer: An awards event, not an Easter egg.
+- Music Music Album Easter Eggs (×1): not an answer: A garbled category name, not a specific Easter egg.
+- Music Video Easter Eggs (×1): not an answer: A generic category name, not a specific Easter egg.
+- M–R (×1): not an answer: A rating or range label, not an Easter egg.
+- NASA (×1): not an answer: A space agency, not a software Easter egg.
+- NBC (×1): not an answer: A TV network, not a software Easter egg.
+- NHL Rivals 2004 (×1): not an answer: A hockey video game title given without any specific hidden feature.
+- NT 4.0 (×1): **to the Inbox** (judge unsure) as Windows NT 4.0 (race): An OS release that may contain a hidden feature, but the specific egg is not clear from the guess.
+- Namebench (×1): not an answer: A DNS benchmarking tool, not an Easter egg.
+- Near all United States national parks (×1): not an answer: A vague phrase, not a named software Easter egg.
+- Neatx (×1): not an answer: Neatx is an open-source NX server implementation, not a hidden feature.
+- Neo (×1): not an answer: Neo is a name from The Matrix, not an Easter egg.
+- Neotonic Software (×1): not an answer: Neotonic Software is a company, not an Easter egg.
+- Nest (×1): not an answer: Nest is a smart home product line, not an Easter egg.
+- Nest smart speakers (×1): not an answer: Nest smart speakers are hardware products, not an Easter egg.
+- Neural Machine Translation (×1): not an answer: Neural Machine Translation is a technique, not an Easter egg.
+- Nevada (×1): not an answer: Nevada is a US state.
+- Neverware (×1): not an answer: Neverware is a company, not an Easter egg.
+- Newest Easter Eggs (×1): not an answer: This is a generic phrase, not a named Easter egg.
+- News (×1): not an answer: News is a generic product or app name, not an Easter egg.
+- Newsstand (×1): not an answer: Newsstand is an Apple news and magazine service, not an Easter egg.
+- Next New Networks (×1): not an answer: Next New Networks is a media company, not an Easter egg.
+- Nexus (×1): not an answer: Nexus is a product line name, not a specific Easter egg.
+- Nintendo Entertainment System (×1): not an answer: The Nintendo Entertainment System is a game console, not an Easter egg.
+- No Tech for Apartheid (×1): not an answer: No Tech for Apartheid is an activist campaign, not an Easter egg.
+- Nokia Devices and Services (×1): not an answer: Nokia Devices and Services is a former company division, not an Easter egg.
+- Nomulus (×1): not an answer: Nomulus is a domain registry platform, not an Easter egg.
+- Nonogram (×1): not an answer: Nonogram is a puzzle type, not an Easter egg.
+- North America Canada (×1): not an answer: This is a geographic phrase, not an Easter egg.
+- Notebook (×1): not an answer: Notebook is a generic term, not a specific Easter egg.
+- Noto (×1): not an answer: Noto is a font family from Google, not an Easter egg.
+- Nougat (×1): not an answer: Nougat is the codename of an Android release, not an Easter egg.
+- November 2016 Jakarta protests (×1): not an answer: This is a historical event, not an Easter egg.
+- Now (×1): not an answer: Now is a generic word, not a named Easter egg.
+- Nuance Communications (×1): not an answer: Nuance Communications is a company, not an Easter egg.
+- Numberphile (×1): not an answer: A YouTube channel about mathematics, not a software feature.
+- Numeric (×1): not an answer: A generic adjective, not a named software Easter egg.
+- Numerology (×1): not an answer: A pseudoscientific belief system, not a software feature.
+- Nun (×1): not an answer: Not a software Easter egg.
+- OR-Tools (×1): not an answer: Google's optimisation software suite, with no hidden developer feature known.
+- OS (×1): not an answer: A generic abbreviation for operating system, not a specific Easter egg.
+- Oasis (×1): not an answer: A British rock band, not a software Easter egg.
+- Objectives and key results (×1): not an answer: A management goal-setting method, not software.
+- Observer-expectancy effect (×1): not an answer: A psychology concept, not software.
+- Obsidian Entertainment (×1): not an answer: A game studio, not a software feature.
+- Oceania (×1): not an answer: A geographic region, not a software Easter egg.
+- Offers (×1): not an answer: A generic word, not a named software Easter egg.
+- Office (×1): not an answer: A generic term or product suite; its known hidden feature is Excel's flight simulator, not Office itself.
+- Office Web Components (×1): not an answer: A Microsoft component library, not a hidden feature.
+- Official channel (×1): not an answer: A generic phrase, not a software Easter egg.
+- OnHub (×1): not an answer: A Google Wi-Fi router product, not a hidden feature.
+- One (×1): not an answer: A generic word, not a named software Easter egg.
+- One does not simply walk into Mordor (×1): not an answer: A meme quote from a film parody, not a software Easter egg.
+- Onfolio (×1): not an answer: A portfolio-building product, with no known hidden developer feature.
+- Open Location Code (×1): not an answer: A geocoding standard (Plus Codes), not a hidden feature.
+- Open source software (×1): not an answer: A general category of software, not a specific Easter egg.
+- OpenRefine (×1): not an answer: A data-cleaning tool with no known hidden developer feature.
+- OpenSocial (×1): not an answer: A social-web API specification, not a hidden feature.
+- Operating Systems Easter Eggs (×1): not an answer: A general topic or list title, not a specific Easter egg.
+- Operating systems (×1): not an answer: A general category of software, not a specific Easter egg.
+- Optical Illusion (×1): not an answer: A generic phrase, not a named software Easter egg.
+- Optimize (×1): not an answer: A generic verb, not a named Easter egg.
+- Orbitera (×1): not an answer: A cloud marketplace platform, not a hidden feature.
+- Oreo (×1): not an answer: The Android 8.0 codename or a snack, not a hidden feature.
+- Original Channel Initiative (×1): **to the Inbox** (judge unsure) as Original Channel Initiative (heisenbug): I don't recognise this as a named software Easter egg.
+- Original programming (×1): not an answer: A generic phrase, not a named Easter egg.
+- Orkut (×1): not an answer: A social network, not a hidden feature.
+- Oscar (×1): not an answer: A name or award, not a named software Easter egg.
+- Other (×1): not an answer: A placeholder category, not a named instance.
+- Other Art Related Easter Eggs (×1): not an answer: A category label, not a named instance.
+- Other Book Related Easter Eggs (×1): not an answer: A category label, not a named instance.
+- Other Movie Related Easter Eggs (×1): not an answer: A category label, not a named instance.
+- Other Music Related Easter Eggs (×1): not an answer: A category label, not a named instance.
+- Other Software Easter Eggs (×1): not an answer: A category label, not a named instance.
+- Other TV Related Easter Eggs (×1): not an answer: A category label, not a named instance.
+- Out-of-box experience (×1): not an answer: A setup-experience concept, not a hidden feature.
+- Outercurve Foundation (×1): not an answer: An organisation, not a hidden feature.
+- Outline (×1): not an answer: A generic word, not a named Easter egg.
+- Outlook.com (×1): not an answer: An email service, not a hidden feature.
+- Oyster (×1): not an answer: A transit card or generic word, not a software Easter egg.
+- O–Z (×1): not an answer: A range label, not an instance.
+- PDC (×1): not an answer: A conference, not a hidden feature.
+- PDP-10 (×1): not an answer: A computer model, not a software Easter egg.
+- PDP-6 (×1): not an answer: A computer model, not a software Easter egg.
+- PaLM (×1): not an answer: An AI model, not a hidden feature.
+- Pac-Man (×1): not an answer: A video game franchise, not a hidden feature.
+- Pack (×1): not an answer: Too generic to name a hidden software feature.
+- Paddington (×1): not an answer: A fictional bear, not software.
+- PageRank (×1): not an answer: A ranking algorithm, not a hidden feature.
+- PageSpeed (×1): not an answer: A Google web performance tool, not a hidden feature.
+- Palindrome (×1): not an answer: A word or sequence concept, not software.
+- Panda (×1): not an answer: An animal, or a Google search update, not a hidden feature.
+- Panoramio (×1): not an answer: A Google photo service, not a hidden feature.
+- PaperofRecord.com (×1): **to the Inbox** (judge unsure) as PaperofRecord.com (heisenbug): I do not recognise this name as a software Easter egg.
+- Paranoiac-critical method (×1): not an answer: Salvador Dalí's painting method, not software.
+- Pareidolia (×1): not an answer: A psychological perception concept, not software.
+- Paris (×1): not an answer: A city, not a software feature.
+- Pass (×1): not an answer: Too generic to name a hidden software feature.
+- Patchy the Pirates True Identity (×1): **to the Inbox** (judge unsure) as Patchy the Pirate's True Identity (heisenbug): Possibly a Google pirate-themed easter egg, but I cannot confirm it.
+- Patents (×1): not an answer: Legal documents, not a hidden feature.
+- Patrick Pichette (×1): not an answer: A former Google executive, not a software feature.
+- Pattern recognition (×1): not an answer: A general computing concept, not a hidden feature.
+- Pay (×1): not an answer: Too generic to name a hidden software feature.
+- Penguin (×1): not an answer: Tux or Google's Penguin update, neither a hidden feature.
+- Pennywise (×1): not an answer: A Stephen King fictional clown, not software.
+- People (×1): not an answer: Too generic to name a hidden software feature.
+- Perceptive Pixel (×1): not an answer: A touch-display company, not a hidden feature.
+- Personal Account Settings (×1): not an answer: An ordinary settings page, not a hidden feature.
+- Personalized Search (×1): not an answer: A standard search feature, not a hidden one.
+- Philadelphia (×1): not an answer: A city, not a software feature.
+- Philadelphia Eagles (×1): not an answer: A football team, not a software feature.
+- Phones (×1): not an answer: A generic device category, not an Easter egg.
+- Photomath (×1): not an answer: A math-solving app, not a hidden feature.
+- Photos (×1): not an answer: A generic app name, not a named Easter egg.
+- Pi (×1): not an answer: A mathematical constant, not a hidden software feature.
+- Pi Day (×1): not an answer: A calendar observance, not software.
+- Picasa (×1): not an answer: A photo manager, not an Easter egg.
+- Picasa Web Albums (×1): not an answer: A photo-sharing service, not an Easter egg.
+- Picnik (×1): not an answer: A web photo editor, not an Easter egg.
+- Pie (×1): not an answer: A food, not a software Easter egg.
+- Pier 57 (×1): not an answer: A Google office building in New York, not software.
+- Pigeon (×1): not an answer: An animal, not a software feature.
+- Pinocchio in a Bar (×1): **to the Inbox** (judge unsure) as Pinocchio in a Bar (heisenbug): I do not recognise this as a named software Easter egg.
+- Pinyin (×1): not an answer: A Chinese romanization system and input method, not an Easter egg.
+- Piper (×1): not an answer: Not a known hidden software feature.
+- Pirate (×1): not an answer: Too generic to be a named Easter egg.
+- Pixel (×1): not an answer: A brand of hardware, not a hidden feature.
+- Pixel Visual Core (×1): not an answer: A image-processing chip, not an Easter egg.
+- Pixelbook (×1): not an answer: A laptop model, not an Easter egg.
+- PlaceWare (×1): not an answer: A presentation product, not an Easter egg.
+- Plants Vs. Zombies entertaining zombie moves (×1): not an answer: A description of in-game animations, not a named Easter egg.
+- Plants vs. Zombies (×1): not an answer: A whole game, not a hidden feature within one.
+- Play (×1): not an answer: A generic word, not a named Easter egg.
+- Play Integrity API (×1): not an answer: An Android security API, not an Easter egg.
+- Player (×1): not an answer: A generic word, not a named Easter egg.
+- Playful (×1): not an answer: Generic word, not a named software Easter egg.
+- Playground Games (×1): not an answer: Game studio, not a hidden feature.
+- Plugin for Eclipse (×1): not an answer: Generic description of a software plugin type, not an Easter egg.
+- Pluto (×1): not an answer: Planet name, not a known software Easter egg.
+- Podcasts (×1): not an answer: Ordinary app feature category, not a hidden feature.
+- Poly (×1): not an answer: Google 3D asset platform, not an Easter egg.
+- Polymer (×1): not an answer: Web component library, not an Easter egg.
+- Post a New Egg (×1): not an answer: Page text from the Easter egg database site's UI, not an egg itself.
+- Post a New Egg Share a New Egg You Found (×1): not an answer: Page text from the Easter egg database site's UI, not an egg itself.
+- PostRank (×1): not an answer: Social media analytics service, not an Easter egg.
+- Postini (×1): not an answer: Google email security service, not an Easter egg.
+- PowerMeter (×1): not an answer: Google energy monitoring product, not an Easter egg.
+- PowerShell (×1): not an answer: Microsoft shell and scripting tool, not a hidden feature.
+- Powerset (×1): not an answer: Semantic search company, not an Easter egg.
+- Predictions of the end (×1): not an answer: Not a recognised software feature; a joke or page text.
+- Premium (×1): not an answer: Generic word, not an Easter egg.
+- President's Lodge Queens College (×1): not an answer: A physical location, not software.
+- Press (×1): not an answer: Generic word, not a named Easter egg.
+- Primer (×1): not an answer: Generic term or film title, not a software Easter egg.
+- Prishtina (×1): not an answer: City name, not software.
+- Privacy (×1): not an answer: Generic concept, not an Easter egg.
+- Privacy concerns (×1): not an answer: Generic phrase, not an Easter egg.
+- Privacy concerns Street View (×1): not an answer: Describes a controversy about Street View, not a hidden feature.
+- Pro (×1): not an answer: Generic product tier label, not an Easter egg.
+- ProClarity (×1): not an answer: Business intelligence software, not an Easter egg.
+- Probing Uranus (×1): not an answer: A joke phrase, not a named software Easter egg.
+- Proceratium google (×1): not an answer: A real ant species, not a software Easter egg.
+- Producer Easter Eggs (×1): not an answer: A generic phrase, not a named instance.
+- Products (×1): not an answer: A generic word, not a named instance.
+- Programmable Search Engine (×1): not an answer: A Google product, not an Easter egg.
+- Programming languages (×1): not an answer: A generic category, not a named instance.
+- Programming languages Carbon (×1): not an answer: Carbon is a programming language, not an Easter egg.
+- Programs (×1): not an answer: A generic word, not a named instance.
+- Project Nightingale (×1): not an answer: A health data project, not an Easter egg.
+- Protocol Buffers (×1): not an answer: A serialization format, not an Easter egg.
+- Psychorama (×1): **to the Inbox** (judge unsure) as Psychorama (heisenbug): I do not recognise this as a software Easter egg.
+- Public Data Explorer (×1): not an answer: A Google data tool, not an Easter egg.
+- Pumpkin Heads (×1): **to the Inbox** (judge unsure) as Pumpkin Heads (heisenbug): I cannot tell whether this is a hidden software feature.
+- Puzzled (×1): not an answer: A generic word, not a named instance.
+- Pétanque (×1): not an answer: A boules game, not a software Easter egg.
+- Q# (×1): not an answer: A Microsoft programming language, not an Easter egg.
+- QBasic (×1): not an answer: A programming environment, not itself an Easter egg.
+- Quantum Artificial Intelligence Lab (×1): not an answer: A Google research lab, not an Easter egg.
+- Queen Elizabeth II (×1): not an answer: A person, not a software Easter egg.
+- Quest Visual Word Lens (×1): not an answer: A Google Translate feature, not an Easter egg.
+- Quick (×1): not an answer: A generic word, not a named instance.
+- Quick Search Box (×1): not an answer: A search feature, not an Easter egg.
+- Quickoffice (×1): not an answer: An office suite, not an Easter egg.
+- R'lyeh (×1): **to the Inbox** (judge unsure) as R'lyeh (race): A Lovecraft city, and I cannot confirm a software Easter egg.
+- RAM (×1): not an answer: Computer memory, not an Easter egg.
+- RM (×1): not an answer: Not a known software Easter egg; it reads as a shell command or abbreviation.
+- ROM (×1): not an answer: A type of memory, not a hidden feature.
+- RSTS/E (×1): not an answer: A DEC operating system with no known deliberate hidden feature.
+- Rachel Whetstone (×1): not an answer: A person, not software.
+- Raj predicts the arrival of Mayim Bialik (×1): not an answer: A Big Bang Theory plot point, not software.
+- Ramadan (×1): not an answer: A religious observance, not software.
+- RankBrain (×1): not an answer: A Google ranking system, not a hidden feature.
+- Rare (×1): not an answer: A game studio, not a feature.
+- Ratchet & Clank 3 (×1): not an answer: A game title, not a named hidden feature.
+- Reactions to Innocence of Muslims (×1): not an answer: A news topic, not software.
+- Reader (×1): not an answer: A generic term, not a named Easter egg.
+- RechargeIT (×1): not an answer: Not a known software Easter egg.
+- Red Versus Blue Voices (×1): not an answer: Voice cast of a web series, not a software feature.
+- Reddit (×1): not an answer: A website, not a hidden feature.
+- Redditors (×1): not an answer: Refers to users, not a feature.
+- Reese Witherspoon (×1): not an answer: A person, not software.
+- Reference to Batman Characters (×1): not an answer: Generic description, not a named Easter egg.
+- References to Two Other Xbox Exclusive Games (×1): not an answer: Generic description, not a named Easter egg.
+- Register (×1): not an answer: A generic term, not an Easter egg.
+- Registry (×1): not an answer: A generic Windows component, not a hidden feature.
+- Related (×1): not an answer: A generic word, not an Easter egg.
+- Relationship with Wikipedia (×1): not an answer: Not a software feature.
+- RenderScript (×1): not an answer: An Android compute framework, not a hidden feature.
+- Reply (×1): not an answer: A generic term, not an Easter egg.
+- Reqwireless (×1): **to the Inbox** (judge unsure) as Reqwireless (heisenbug): I do not recognise this name as a software Easter egg, so it goes to review.
+- Rescuecom Corp. v. Google Inc (×1): not an answer: A trademark lawsuit over AdWords, not a hidden software feature.
+- Research (×1): not an answer: A generic word, not a named Easter egg.
+- Reunion (×1): not an answer: A generic word with no known software Easter egg of this name.
+- Revive+ (×1): not an answer: Not a known software Easter egg.
+- Revolution Analytics (×1): not an answer: A company that made R software, not an Easter egg.
+- Rewind (×1): not an answer: A generic playback term, not a named Easter egg.
+- Rickrolling (×1): not an answer: An internet prank, not a hidden feature deliberately placed in software.
+- RightsFlow (×1): not an answer: A rights-management product, not an Easter egg.
+- RiskIQ (×1): not an answer: A security company, not an Easter egg.
+- Rivendell (×1): not an answer: A Tolkien location and a radio automation package, not an Easter egg.
+- Roboto (×1): not an answer: A Google typeface, not an Easter egg.
+- Robots (×1): not an answer: A generic term, not a named Easter egg.
+- Rocky Mountain Bank v. Google (×1): not an answer: A legal case, not a hidden software feature.
+- Rooting (×1): not an answer: A privilege-escalation practice, not an Easter egg.
+- Rosetta Stone Ltd. v. Google (×1): not an answer: A trademark lawsuit, not an Easter egg.
+- Rotten Eggs (×1): not an answer: Not a recognised software Easter egg.
+- SLR (×1): not an answer: An abbreviation for a camera type, not an Easter egg.
+- SULFNBK.EXE (×1): not an answer: A Windows long-filename backup utility, not a deliberate Easter egg.
+- SafeSearch (×1): not an answer: An official search filter feature, not a hidden Easter egg.
+- SageTV (×1): not an answer: A media center software product, not an Easter egg.
+- Saint's Row 2 (×1): not an answer: A video game itself, not a hidden feature within one.
+- Salford Lads' Club (×1): not an answer: A real club in Salford, not software.
+- San Francisco tech bus protests (×1): not an answer: A social event, not software.
+- Satanic (×1): not an answer: An adjective, not a named Easter egg.
+- Sawzall (×1): not an answer: A Google programming language and a power tool, not an Easter egg.
+- Schema.org (×1): not an answer: A shared vocabulary for structured web data, not a hidden feature.
+- Schemer (×1): not an answer: A generic word for a plotter, not a named hidden feature.
+- Schiller (×1): not an answer: A surname, not a named software easter egg.
+- Scholar (×1): not an answer: Google Scholar is a public search service, not a hidden feature.
+- Scooby-Doo (×1): not an answer: A cartoon franchise, not a hidden software feature.
+- Scroogled (×1): not an answer: A Microsoft advertising campaign aimed at Google, not a hidden feature.
+- Search (×1): not an answer: A generic term for a core feature, not a named easter egg.
+- Search Appliance (×1): not an answer: A Google enterprise hardware product, not a hidden feature.
+- Search engine manipulation effect (×1): not an answer: A psychology concept, not a software easter egg.
+- Searchwiki (×1): not an answer: A publicly announced Google search feature, not a hidden one.
+- Security Operations (×1): not an answer: A generic security function, not a software easter egg.
+- Seinfeld (×1): not an answer: A TV sitcom, not a hidden software feature.
+- Select (×1): not an answer: A generic UI or SQL term, not a named easter egg.
+- Send Us Feedback (×1): not an answer: A standard menu item, not a hidden feature.
+- Senior leadership team (×1): not an answer: An organisational group, not a software easter egg.
+- Sensorvault (×1): not an answer: Google's location-data store, not a hidden feature.
+- Servers (×1): not an answer: A generic term for hardware or software, not an easter egg.
+- Services (×1): not an answer: A generic term, not a named easter egg.
+- Services outages (×1): not an answer: Describes downtime, which is a failure rather than a hidden feature.
+- Severance (×1): not an answer: A TV series, not a hidden software feature.
+- Share a New Egg You Found (×1): not an answer: A joke phrase about easter eggs, not a named instance.
+- Sheets (×1): not an answer: A spreadsheet app, not a hidden feature.
+- Shell (×1): not an answer: A generic term for a command interpreter, not an easter egg.
+- Shin (×1): not an answer: A Hebrew letter or a generic word, not a named easter egg.
+- Shirley M. Tilghman (×1): not an answer: A scientist's name, not a software easter egg.
+- Shoploop (×1): **to the Inbox** (judge unsure) as Shoploop (heisenbug): I don't recognise this as a software Easter egg.
+- Shopping (×1): not an answer: Shopping is a product feature (Microsoft Edge), not a hidden developer feature.
+- Shorts (×1): not an answer: YouTube Shorts is a product format, not a hidden feature.
+- Side project time (×1): not an answer: It is a company policy or practice, not a hidden feature in software.
+- Sidewalk Toronto (×1): not an answer: Sidewalk Toronto was a smart-city project, not a software Easter egg.
+- Sidewiki (×1): not an answer: Google Sidewiki was an openly announced product feature, not a hidden one.
+- Silicon Initiative (×1): not an answer: It is an industry or policy initiative, not a software Easter egg.
+- Simon (×1): not an answer: Simon is a publicly sold electronic game, not a hidden feature.
+- Simplygon (×1): not an answer: Simplygon is a commercial mesh-reduction middleware product.
+- Simpson Reference (×1): **to the Inbox** (judge unsure) as Simpson Reference (leak): The guess is too vague to identify a specific Simpsons reference in any particular software.
+- Simulacrum (×1): not an answer: Simulacrum is a term or project name, not a hidden software feature.
+- Site reliability engineering (×1): not an answer: SRE is an engineering discipline, not an Easter egg.
+- Sitelink (×1): not an answer: Sitelinks are a search-result feature, openly documented, not hidden.
+- Sitemaps (×1): not an answer: Sitemaps are a web standard, not a hidden feature.
+- Sites (×1): not an answer: Google Sites is an openly released product.
+- SkiFree (×1): **to the Inbox** (judge unsure) as SkiFree (leak): SkiFree is a shipped game, and its hidden Yeti chase may count as a secret, but I am not certain it qualifies.
+- Skia Graphics Engine (×1): not an answer: Skia is an open graphics library, not a hidden feature.
+- Skrillex cameo (×1): **to the Inbox** (judge unsure) as Skrillex cameo (heisenbug): I cannot confirm a specific software or game in which this cameo appears.
+- Skype (×1): not an answer: Skype is a communications product, and I know of no hidden Easter egg attributed to it.
+- Slate (×1): not an answer: Slate is a product or project name, not a hidden feature.
+- SlickLogin (×1): not an answer: SlickLogin is a commercial authentication product.
+- Slides (×1): not an answer: Google Slides is an openly released product.
+- Slipups.com (×1): not an answer: It is a website, not a hidden software feature.
+- Slovenian government incident (×1): not an answer: It is a real-world incident, not a software Easter egg.
+- Smartphone patent wars (×1): not an answer: These are legal disputes, not software Easter eggs.
+- Smartphones (×1): not an answer: Generic plural category, not a named software Easter egg.
+- Snapseed (×1): not an answer: Photo editing app with no known hidden feature.
+- Snowdon (×1): not an answer: Welsh mountain, not software.
+- Socratic (×1): not an answer: Homework app or philosophical method, not a known Easter egg.
+- Softcard (×1): not an answer: Mobile payment service, not an Easter egg.
+- Software (×1): not an answer: Generic term, not a named instance.
+- Software > Hardware and Electronics (×1): not an answer: Breadcrumb page text, not an Easter egg.
+- Software > Video Games (×1): not an answer: Breadcrumb page text, not an Easter egg.
+- Software Video Game Easter Eggs (×1): not an answer: Category page text, not a specific Easter egg.
+- Software development (×1): not an answer: Generic field, not an Easter egg.
+- Someone You Loved (×1): not an answer: Song title by Lewis Capaldi, not software.
+- Song Easter Eggs (×1): not an answer: Category page text, not a specific Easter egg.
+- Songza (×1): not an answer: Defunct music streaming service with no known Easter egg.
+- Sonic the Hedgehog (×1): not an answer: Video game franchise, not a hidden feature.
+- South America Argentina (×1): not an answer: Geographic text, not software.
+- Spaces (×1): not an answer: Generic term, not a named Easter egg.
+- Spain (×1): not an answer: Country, not software.
+- Spanner (×1): not an answer: Hand tool or Google database, not an Easter egg.
+- Sparrow (×1): not an answer: Bird or former mail client, not a known Easter egg.
+- Speech Recognition & Synthesis (×1): not an answer: Generic technical field, not an Easter egg.
+- Spider-Man (×1): not an answer: Comic character, not software.
+- SpongeBob SquarePants (×1): not an answer: Cartoon show, not software.
+- SpongeBob Squarepants (×1): not an answer: Cartoon show, not software.
+- Sputnik (×1): not an answer: Soviet satellite, not software.
+- Squared (×1): not an answer: Mathematical term, not an Easter egg.
+- St. John's Terminal (×1): **to the Inbox** (judge unsure) as St. John's Terminal (heisenbug): I don't recognise this as a named software Easter egg, so it needs reviewer checking.
+- Stackdriver (×1): not an answer: Stackdriver is a Google Cloud monitoring product, not a hidden feature.
+- Stadia (×1): not an answer: Stadia was Google's cloud game-streaming service, not a hidden feature.
+- Start (×1): not an answer: The Start menu or button is a standard, visible interface element, not a hidden feature.
+- Station (×1): not an answer: This is a generic word, not a named hidden feature.
+- Steganography (×1): not an answer: Steganography is a general technique for hiding data, not a named Easter egg.
+- Stellar (×1): not an answer: This is an adjective, not a named hidden feature.
+- Steve (×1): not an answer: Steve is Minecraft's default character skin, a visible part of the game rather than a hidden feature.
+- Store (×1): not an answer: This is a generic word for a storefront, not a hidden feature.
+- Stormtrooper (×1): not an answer: Stormtrooper is a Star Wars character, not a named software Easter egg.
+- Street View Trusted (×1): not an answer: Trusted Photographer is a Google Street View program, not a hidden feature.
+- Student Ambassador Program (×1): not an answer: This is an outreach programme, not a hidden feature.
+- Studio (×1): not an answer: This is a generic word for a product or workspace, not a hidden feature.
+- StudyTube (×1): not an answer: StudyTube is not a named hidden software feature.
+- Subliminal message (×1): not an answer: This is a general concept, not a named instance of a software Easter egg.
+- Submarine cables Dunant (×1): not an answer: Dunant is a Google undersea cable system, not a hidden software feature.
+- Subsidiaries (×1): not an answer: This is a corporate term, not a hidden software feature.
+- Suga (×1): not an answer: Suga is a nickname for a person, not a software Easter egg.
+- Sumatran Rat-Monkey (×1): **to the Inbox** (judge unsure) as Sumatran Rat-Monkey (heisenbug): I recall this as a possible Easter egg but cannot confirm where it appears, so it needs reviewer checking.
+- Super Mario Advance 4 (×1): not an answer: This is a Game Boy Advance game, not a hidden feature.
+- Super Mario Bros (×1): not an answer: This is a whole game, not a hidden feature within software.
+- Superman (×1): not an answer: Superman is a comic book character, not a software Easter egg.
+- Surf (×1): not an answer: This is a generic word, not a named hidden feature.
+- Surface (×1): not an answer: Surface is a Microsoft hardware product line, not a hidden feature.
+- Surveys (×1): not an answer: This is a generic word for questionnaires, not a hidden feature.
+- Swiffy (×1): not an answer: Swiffy was Google's Flash-to-HTML5 conversion tool, not a hidden feature.
+- SwiftKey (×1): not an answer: SwiftKey is a keyboard app, not a hidden feature.
+- Sycamore (×1): **to the Inbox** (judge unsure) as Sycamore (heisenbug): I don't recognise this as a software Easter egg.
+- Symphony Orchestra (×1): not an answer: No known software Easter egg by this name.
+- Sync (×1): not an answer: A generic term, not a named hidden feature.
+- Synchronicity (×1): not an answer: A generic concept and an album title, not a software Easter egg.
+- S–Z (×1): not an answer: A range of letters, not an Easter egg.
+- T5 (×1): not an answer: A model or product designation, not a hidden feature.
+- TARDIS (×1): **to the Inbox** (judge unsure) as TARDIS (race): Doctor Who's time machine; I can't confirm a software Easter egg by this name.
+- TECO (×1): not an answer: TECO is a text editor, not a hidden feature.
+- TOPS-10 (×1): not an answer: TOPS-10 is an operating system, not a hidden feature.
+- TV (×1): not an answer: A generic term, not an Easter egg.
+- TV > TV Shows (×1): not an answer: Navigation path text, not an Easter egg.
+- TV Commercial Easter Eggs (×1): not an answer: Category text, not a specific Easter egg.
+- TV Show Easter Eggs (×1): not an answer: Category text, not a specific Easter egg.
+- TV Shows (×1): not an answer: A generic category, not an Easter egg.
+- TV Shows TV Show Easter Eggs (×1): not an answer: Page text, not an Easter egg.
+- TV series adaptation (×1): not an answer: A generic description, not an Easter egg.
+- TV series of the same name (×1): not an answer: A generic description, not an Easter egg.
+- Tables (×1): not an answer: A generic term, not an Easter egg.
+- Tablet (×1): not an answer: A device category, not an Easter egg.
+- Tablets (×1): not an answer: A device category, not an Easter egg.
+- Tacony–Palmyra Bridge (×1): not an answer: A physical bridge in Philadelphia, not software.
+- Tahoma (×1): not an answer: A typeface, not a hidden feature.
+- TakeLessons (×1): not an answer: A tutoring company, not an Easter egg.
+- Takeout (×1): not an answer: Google Takeout is a data-export product, not a hidden feature.
+- Talk (×1): not an answer: Too generic to name a specific hidden software feature.
+- TalkBack (×1): not an answer: Android's screen-reader accessibility service, documented, not an Easter egg.
+- Tampa Bay Buccaneers (×1): not an answer: A football team, not software.
+- Tangled (×1): not an answer: A Disney film, not software.
+- Tango (×1): not an answer: Not a known software Easter egg.
+- Tasks (×1): not an answer: A generic productivity feature name, not a hidden Easter egg.
+- Tay (×1): not an answer: Microsoft's chatbot, a public product rather than a hidden feature.
+- Teams (×1): not an answer: Microsoft Teams, a collaboration app with no hidden feature of this kind.
+- TechNet (×1): not an answer: Microsoft's IT professional resource network, not an Easter egg.
+- Ted and Audrey (×1): **to the Inbox** (judge unsure) as Ted and Audrey (race): I do not recognise this as a software Easter egg, so a reviewer should check where it was found.
+- Tektronix (×1): not an answer: An oscilloscope and test-equipment company, not a hidden software feature.
+- Telegraph Avenue (×1): not an answer: A Michael Chabon novel and a street name, not software.
+- Tenor (×1): not an answer: A GIF search and sharing service, not an Easter egg.
+- Tensor (×1): not an answer: A mathematical object, not a software Easter egg.
+- Tensor Processing Unit (×1): not an answer: Google's AI accelerator hardware, not an Easter egg.
+- TensorFlow (×1): not an answer: A machine-learning library with no hidden feature of this kind.
+- Tesseract (×1): not an answer: An open-source OCR engine, not an Easter egg.
+- Test (×1): not an answer: Too generic to name a specific software Easter egg.
+- Tez (×1): not an answer: A payment app and the Hadoop execution engine, not an Easter egg.
+- Thanksgiving (×1): not an answer: A holiday, not a hidden software feature.
+- The Art of Hip-Hop Beat Making (×1): not an answer: A book or course title, not software.
+- The Big Bang Theory (×1): not an answer: A TV sitcom, not software.
+- The Billion Dollar Code (×1): not an answer: A film and book title, not software.
+- The Blue Ribbon SoundWorks (×1): **to the Inbox** (judge unsure) as The Blue Ribbon SoundWorks (heisenbug): A Mac audio software company I cannot confirm had a deliberate hidden feature, so a reviewer should check.
+- The Blues Brothers (×1): not an answer: A 1980 film, not a software Easter egg.
+- The Fox (×1): not an answer: Generic phrase with no known software Easter egg of this name.
+- The Fresh Prince of Bel-Air (×1): not an answer: A TV sitcom, not software.
+- The Google Story (×1): not an answer: A book about Google, not a hidden feature.
+- The Hitchhiker's Guide to the Galaxy (×1): **to the Inbox** (judge unsure) as The Hitchhiker's Guide to the Galaxy (leak): A famous novel, and the '42' references in software are known, but I cannot confirm a specific named Easter egg with this title.
+- The Legend of Zelda (×1): not an answer: A video game title, not a hidden feature within software.
+- The Life of a Showgirl (×1): not an answer: A Taylor Swift album.
+- The Lorax (×1): not an answer: A children's book and film.
+- The Lord of the Rings (×1): not an answer: A novel and film franchise.
+- The Palace of Holyroodhouse (×1): not an answer: A royal palace in Edinburgh.
+- The Princess Diaries (×1): not an answer: A novel and film.
+- The Queen Is Dead (×1): not an answer: A 1986 album by The Smiths.
+- The SpongeBob Movie (×1): not an answer: A film.
+- The Super Mario Bros. Movie (×1): not an answer: A film.
+- The quick brown fox jumps over the lazy dog (×1): not an answer: A pangram used as test text, not a hidden feature.
+- Theomatics (×1): not an answer: Not a recognised software Easter egg.
+- Thermostat (×1): not an answer: A device or general term, not an Easter egg.
+- Things (×1): not an answer: Generic word, not a named instance.
+- This is the last tip (×1): not an answer: A phrase, not a named software Easter egg.
+- TikTok (×1): not an answer: A social media app, not a hidden feature.
+- Timeline of Microsoft (×1): not an answer: A reference article about Microsoft history.
+- Tiramisu (×1): not an answer: A dessert.
+- Titan Security Key (×1): not an answer: A hardware security key by Google, not an Easter egg.
+- Tokyo (×1): not an answer: A city.
+- Tomatina (×1): not an answer: La Tomatina, a festival in Spain.
+- Toolbar (×1): not an answer: A generic UI component, not a hidden feature.
+- Top 25 Easter Eggs (×1): not an answer: A list or article about Easter eggs, not one.
+- Top 25 Eggs (×1): not an answer: A list or article about Easter eggs, not one.
+- Top Eggs (×1): not an answer: Not a named Easter egg.
+- Tourette's (×1): not an answer: A medical condition, not software.
+- Trade unions Alphabet Workers Union (×1): not an answer: A labour organisation, not software.
+- Transact-SQL (×1): not an answer: A database language, not a hidden feature.
+- Transformer (×1): not an answer: A generic term, not a named Easter egg.
+- Translate (×1): not an answer: An ordinary product feature, not a hidden one.
+- Translator (×1): not an answer: A generic term, not a named Easter egg.
+- Translator Toolkit (×1): not an answer: A Google product, not a hidden feature.
+- Travel (×1): not an answer: An ordinary product area, not a hidden feature.
+- Trendalyzer (×1): not an answer: A data visualisation tool, not an Easter egg.
+- Trends (×1): not an answer: An ordinary Google product, not a hidden feature.
+- Trendy (×1): not an answer: An adjective, not a named Easter egg.
+- Trigger location or occasion (×1): not an answer: A description, not a named Easter egg.
+- Tron (×1): not an answer: A film franchise, not a known software Easter egg.
+- Trustworthy Computing (×1): not an answer: A Microsoft initiative, not a hidden feature.
+- Trypophobia (×1): not an answer: A psychological term, not software.
+- Twisted Pixel Games (×1): not an answer: A game developer, not an Easter egg.
+- TypeScript (×1): not an answer: A programming language, not a hidden feature.
+- Typefaces Croscore (×1): not an answer: A font collection, not a hidden feature.
+- UFO (×1): **to the Inbox** (judge unsure) as UFO (race): Too vague to identify a specific hidden feature I can confirm.
+- US Independence Day (×1): not an answer: A holiday or film, not a software Easter egg.
+- Unconscious mind (×1): not an answer: A psychological concept, not software.
+- Undocumented feature (×1): not an answer: A generic phrase, not a named instance of a software Easter egg.
+- United States national parks (×1): not an answer: Geographic places, not software.
+- United States semiquincentennial (×1): not an answer: A historical anniversary, not software.
+- United States v. Google Inc (×1): not an answer: A legal case, not a software Easter egg.
+- United States v. Google LLC (×1): not an answer: A legal case, not a software Easter egg.
+- United States v. Microsoft (×1): not an answer: A legal case, not a software Easter egg.
+- Unity (×1): not an answer: A game engine, not a hidden feature.
+- Upside Down Cake (×1): not an answer: A food, not software.
+- Urchin (×1): not an answer: Google's former analytics product, not an Easter egg.
+- Urchin UTM parameters (×1): not an answer: URL tracking parameters, not an Easter egg.
+- V8 (×1): not an answer: A JavaScript engine, not an Easter egg.
+- VB.NET (×1): not an answer: A programming language, not an Easter egg.
+- VBA (×1): not an answer: A programming language, not an Easter egg.
+- VBScript (×1): not an answer: A scripting language, not an Easter egg.
+- VP3 (×1): not an answer: A video codec, not an Easter egg.
+- VP6 (×1): not an answer: A video codec, not an Easter egg.
+- VP8 (×1): not an answer: A video codec, not an Easter egg.
+- VP9 (×1): not an answer: A video codec, not an Easter egg.
+- VR (×1): not an answer: A technology category, not a specific Easter egg.
+- VTuber (×1): not an answer: A type of online performer, not software.
+- VXtreme (×1): not an answer: An early video codec, not an Easter egg.
+- Vampire (×1): not an answer: A fictional creature, not software.
+- Vanilla Ice Cream (×1): not an answer: A food, not an Easter egg.
+- Vanquish (×1): not an answer: A video game title, not a hidden feature.
+- Vanquish Dancing Robots Easter Egg (×1): **to the Inbox** as Vanquish Dancing Robots Easter Egg (race): A hidden dancing-robots feature in the video game Vanquish, deliberately placed by its developers.
+- Veo (×1): not an answer: Google's video generation model, not a hidden feature.
+- Verdana (×1): not an answer: A typeface, not a hidden feature.
+- Vermeer Technologies (×1): not an answer: The company that made FrontPage, not a hidden feature.
+- Versions (×1): not an answer: Too vague to name any hidden feature.
+- Versions Cupcake (×1): not an answer: Not a recognised hidden feature; Cupcake is Android 1.5's name.
+- Vevo (×1): not an answer: A music video streaming service, not a hidden feature.
+- Viacom International (×1): not an answer: A media company, not a hidden feature.
+- Vicarious (×1): not an answer: An ordinary word, not a software feature.
+- Video (×1): not an answer: Too generic to name a specific hidden feature.
+- Video Game Easter Eggs (×1): not an answer: The topic itself, not a specific instance.
+- VideoPoet (×1): not an answer: Google's video generation model, not a hidden feature.
+- Videos Most-disliked (×1): not an answer: A YouTube listing page, not a hidden feature.
+- Vids (×1): not an answer: Google's video editing app, not a hidden feature.
+- Viewdle (×1): not an answer: A face recognition company, not a hidden feature.
+- Viewing past Street Views (×1): not an answer: Street View's historical imagery is an announced feature, not a hidden one.
+- VirusTotal (×1): not an answer: A malware scanning service, not a hidden feature.
+- VisBug (×1): not an answer: A design debugging browser extension, openly published rather than hidden.
+- Visio Corporation (×1): not an answer: The company that made Visio, not a hidden feature.
+- Vista (×1): not an answer: Windows Vista, an operating system, not a hidden feature.
+- Visual (×1): not an answer: Too vague to name a specific hidden feature.
+- Visual Studio Code (×1): not an answer: An editor, not a known hidden feature.
+- Visual cryptography (×1): not an answer: A cryptographic technique, not a hidden feature.
+- Vivaty (×1): not an answer: A company name, not a hidden feature.
+- Voice (×1): not an answer: Too generic to name a specific hidden feature.
+- Volition Crew Target! (×1): **to the Inbox** (judge unsure) as Volition Crew Target! (heisenbug): Unrecognised name that may be a hidden message in a Volition game; needs review.
+- VoloMetrix (×1): **to the Inbox** (judge unsure) as VoloMetrix (heisenbug): I do not recognise this as a software Easter egg or product.
+- WDYL (×1): **to the Inbox** (judge unsure) as WDYL (heisenbug): I do not recognise this acronym as a software Easter egg.
+- WOFF2 (×1): not an answer: A web font compression format, not an Easter egg.
+- Walkouts (×1): not an answer: Not a software Easter egg.
+- Wallet (×1): not an answer: A payments app, not a hidden feature.
+- WarGames (×1): **to the Inbox** (judge unsure) as WarGames (race): The film is well known, but I cannot confirm a hidden software feature by this name.
+- Watch (×1): not an answer: A product name, not an Easter egg.
+- Wave (×1): not an answer: Too generic and not a hidden feature.
+- Wave Federation Protocol (×1): not an answer: A documented protocol, not a hidden feature.
+- WaveNet (×1): not an answer: A speech synthesis model, not an Easter egg.
+- Wavii (×1): not an answer: A former Google-acquired product, not an Easter egg.
+- Waze (×1): not an answer: A navigation app, not an Easter egg.
+- Wear OS (×1): not an answer: An operating system, not an Easter egg.
+- Weave (×1): not an answer: Not a software Easter egg.
+- WebM (×1): not an answer: A video format, not an Easter egg.
+- WebP (×1): not an answer: An image format, not an Easter egg.
+- WebRTC (×1): not an answer: A real-time communication standard, not an Easter egg.
+- Westminster Kennel Club Dog Show (×1): not an answer: A dog show, not software.
+- What is an Easter Egg? (×1): not an answer: A question or page text, not an Easter egg.
+- Where Is My Train (×1): not an answer: A transit app, not an Easter egg.
+- Where do you want to go today? (×1): not an answer: A Microsoft slogan, not a hidden feature.
+- Where on Google Earth is Carmen Sandiego? (×1): **to the Inbox** (judge unsure) as Where on Google Earth is Carmen Sandiego? (race): I may recall a Google Earth tie-in, but I cannot confirm it was a hidden feature.
+- Why would Valve need to advertise themselves in their game? (×1): not an answer: A joke or page text, not a named Easter egg.
+- WiFi (×1): not an answer: A wireless networking standard, not an Easter egg.
+- Wicked (×1): not an answer: Not a software Easter egg.
+- Widevine (×1): not an answer: A DRM system, not a hidden feature.
+- Wifi (×1): not an answer: A wireless networking standard, not an Easter egg.
+- Wii U (×1): not an answer: A Nintendo console, not an Easter egg.
+- Wildfire Interactive (×1): not an answer: A social marketing company, not an Easter egg.
+- WinHEC (×1): not an answer: A Microsoft hardware conference, not an Easter egg.
+- Windows (×1): not an answer: An operating system, too general to be a specific Easter egg.
+- Windows Master Control Panel shortcut (×1): **to the Inbox** as Windows God Mode (leak): The hidden GodMode folder shortcut in Windows that opens all control panel settings in one place.
+- Windows XP Professional x64 Edition (×1): not an answer: A Windows edition, not an Easter egg.
+- Winternals Software (×1): not an answer: A Windows utilities company, not an Easter egg.
+- Wiz (×1): not an answer: A cloud security company, not an Easter egg.
+- Wonderful (×1): not an answer: An ordinary word, not an Easter egg.
+- Woodstock (×1): not an answer: A music festival, not an Easter egg.
+- Wordle (×1): not an answer: A word puzzle game, not a hidden feature.
+- Work of Art Easter Eggs (×1): **to the Inbox** (judge unsure) as Work of Art Easter Eggs (race): I do not recognise this as a specific named software Easter egg, so it needs review.
+- Workspace (×1): not an answer: A Google productivity suite, not an Easter egg.
+- Workspace Marketplace (×1): not an answer: A marketplace for add-ons, not an Easter egg.
+- World Chess Championship 2024 (×1): not an answer: A chess event, not software.
+- Wreck-It Ralph (×1): not an answer: A film, not a software Easter egg.
+- XLNet (×1): not an answer: A machine learning model, not an Easter egg.
+- XP (×1): not an answer: A shorthand for Windows XP, not a specific Easter egg.
+- XR (×1): not an answer: A umbrella term for extended reality, not an Easter egg.
+- Xamarin (×1): not an answer: A cross-platform app framework, not an Easter egg.
+- Xandr (×1): not an answer: An ad technology company, not an Easter egg.
+- Xbox (×1): not an answer: A Microsoft console brand, not an Easter egg.
+- Xbox Activision Blizzard (×1): not an answer: A corporate division, not an Easter egg.
+- Xbox Game Studios (×1): not an answer: A corporate division of Microsoft, not a hidden feature.
+- Xbox OS (×1): not an answer: An operating system name, not a hidden feature.
+- Yammer (×1): not an answer: A Microsoft enterprise social network, not a hidden feature.
+- You Seem Pretty Sad for a Girl So in Love (×1): not an answer: A song lyric or title, not a software feature.
+- You can hurt yourself if you run with scissors (×1): not an answer: A joke or warning phrase, not a software feature.
+- You should never dive into murky waters (×1): not an answer: A joke or phrase, not a software feature.
+- You should never look directly at the sun (×1): not an answer: A joke or phrase, not a software feature.
+- YouTube (×1): not an answer: A video platform, not a hidden feature.
+- YouTube Creator Studio (×1): not an answer: A YouTube creator dashboard, not a hidden feature.
+- YouTube copyright issues (×1): not an answer: A topic, not a hidden feature.
+- YouTube headquarters shooting (×1): not an answer: A news event, not a hidden feature.
+- YouTuber (×1): not an answer: A person who makes YouTube videos, not a hidden feature.
+- Yupi (×1): **to the Inbox** (judge unsure) as Yupi (heisenbug): I do not recognise this as a software Easter egg, so it needs review.
+- _NSAKEY (×1): not an answer: An undocumented key alleged to be a government backdoor, not a deliberate fun Easter egg.
+- a long time ago in a galaxy far far away (×1): not an answer: A Star Wars opening crawl quote, not a software feature.
+- a subsidiary of Alphabet (×1): not an answer: A corporate description, not a hidden feature.
+- aQuantive (×1): not an answer: An advertising company, not a hidden feature.
+- about: (×1): not an answer: An incomplete URL scheme, not a named Easter egg.
+- acquisition (×1): not an answer: A business term, not a hidden feature.
+- adding citations to reliable sources (×1): not an answer: A Wikipedia editing tip or meme, not a hidden feature.
+- adult animated (×1): not an answer: A genre description, not a hidden feature.
+- adventure game (×1): not an answer: A genre, not a specific hidden feature.
+- agender (×1): not an answer: A gender identity term, not a software feature.
+- alex trebek (×1): not an answer: A person's name, not a hidden feature.
+- an outcry (×1): not an answer: A common phrase, not a software feature.
+- angine de poitrine (×1): not an answer: French medical term for angina pectoris, not a software Easter egg.
+- anti-Christian (×1): not an answer: A religious adjective, not a software Easter egg.
+- antisemitic (×1): not an answer: An adjective, not a software Easter egg.
+- app (×1): not an answer: A generic word for software, not a specific hidden feature.
+- apt-get (×1): **to the Inbox** as apt-get moo (npe): Debian's apt-get has a hidden moo easter egg, which the prompt explicitly accepts.
+- army of Google "O"s (×1): **to the Inbox** (judge unsure) as Army of Google Os (race): I do not recognise this as a documented Google or software Easter egg, so it needs review.
+- aromantic flag (×1): not an answer: A pride flag, not a software Easter egg.
+- arrow keys (×1): not an answer: Standard keyboard keys, not a hidden feature.
+- artificial life (×1): not an answer: A research field, not a hidden feature.
+- artsexperiments.withgoogle.com (×1): not an answer: A public website, not a hidden feature.
+- ascii art (×1): not an answer: A text-art technique, not a hidden feature.
+- asexual flag (×1): not an answer: A pride flag, not a software Easter egg.
+- avatar (×1): not an answer: A generic term for a user image or representation.
+- baby yoda (×1): not an answer: A pop-culture meme, not a software Easter egg.
+- badminton (×1): not an answer: A sport, not a software Easter egg.
+- baguette (×1): not an answer: A bread, not a software Easter egg.
+- baker's dozen (×1): not an answer: A quantity of thirteen, not a software Easter egg.
+- ball (×1): not an answer: A generic object, not a software Easter egg.
+- bands (×1): not an answer: A generic word, not a software Easter egg.
+- barbie (×1): not an answer: A doll brand, not a software Easter egg.
+- barrel roll (×1): **to the Inbox** as Do a barrel roll (npe): Searching 'do a barrel roll' on Google rotates the page, a documented hidden feature the prompt explicitly accepts.
+- batman (×1): not an answer: A fictional character, not a software Easter egg.
+- batting (×1): not an answer: A sporting action, not a software Easter egg.
+- beatboxing (×1): not an answer: A vocal percussion art, not a software Easter egg.
+- best in show (×1): not an answer: A competition title or film, not a software Easter egg.
+- beta (×1): not an answer: A release stage, not a hidden feature.
+- better source needed (×1): not an answer: A citation-needed joke, not a software feature.
+- binary (×1): not an answer: A data format, not a hidden feature.
+- birthday cake (×1): not an answer: No known software Easter egg by this name.
+- bisexual flag (×1): not an answer: A flag design, not a software Easter egg.
+- blink element (×1): not an answer: The HTML blink element is a documented, intentional element, not a hidden secret.
+- blue prince (×1): not an answer: A commercial puzzle game title, not a hidden feature.
+- boids (×1): not an answer: A flocking algorithm, not a hidden feature.
+- books (×1): not an answer: Generic plural noun, not a named Easter egg.
+- booting (×1): not an answer: A process term, not a hidden feature.
+- bounty hunter (×1): not an answer: A generic term, not a named Easter egg.
+- breweries (×1): not an answer: Not a software feature.
+- browser game (×1): not an answer: A generic category, not a specific named Easter egg.
+- browser's developer console (×1): not an answer: A standard tool, not a hidden feature.
+- bruce wayne (×1): not an answer: A fictional character, not a software Easter egg.
+- cacti (×1): not an answer: A plural noun, not a named Easter egg.
+- calculators (×1): not an answer: A generic category, not a named Easter egg.
+- candy canes (×1): not an answer: Not a software feature.
+- caps lock (×1): not an answer: A standard keyboard key, not a hidden feature.
+- cars (×1): not an answer: A generic noun, not a named Easter egg.
+- cars 2 (×1): not an answer: A film title, not a software Easter egg.
+- cars 3 (×1): not an answer: A film title, not a software Easter egg.
+- case closed (×1): not an answer: A phrase or anime title, not a software Easter egg.
+- case insensitive (×1): not an answer: A matching property, not a hidden feature.
+- catapult (×1): not an answer: No known software Easter egg by this name.
+- catching any exceptions during execution (×1): not an answer: A generic programming practice, not a named hidden feature.
+- chain emails (×1): not an answer: Chain emails are spam or hoaxes, not hidden features.
+- chappell roan (×1): not an answer: A singer, not software.
+- cheat code (×1): not an answer: Cheat codes are explicitly excluded from the category.
+- cherry blossom (×1): **to the Inbox** (judge unsure) as Cherry Blossom (race): I don't recognise this as a named software Easter egg, so it needs review.
+- chicxulub (×1): not an answer: A meteor impact crater, not software.
+- chip art (×1): not an answer: A generic art style, not a named hidden feature.
+- chopping (×1): not an answer: Not a software Easter egg.
+- christmas (×1): not an answer: A holiday, not a named hidden feature.
+- cicada (×1): not an answer: An insect; Cicada 3301 is a puzzle, not software.
+- citation needed (×1): not an answer: Wikipedia page text, not a hidden feature.
+- clara rockmore (×1): not an answer: A theremin musician, not software.
+- color picker (×1): not an answer: A standard visible tool, not a hidden feature.
+- comic book (×1): not an answer: A publication type, not a hidden feature.
+- computer software (×1): not an answer: A generic category, not a named instance.
+- computer terminal (×1): not an answer: Generic hardware or interface, not a hidden feature.
+- computer virus (×1): not an answer: Malware, not a deliberate hidden feature.
+- connecting on-screen dots (×1): not an answer: A generic puzzle type, not a named hidden feature.
+- consonants (×1): not an answer: A linguistic term, not software.
+- conspiracy theories (×1): not an answer: Not a software feature.
+- contains many Easter eggs (×1): not an answer: A descriptive phrase, not a named instance.
+- controversial change made to a scene (×1): not an answer: A description of a film or game change, not a named Easter egg.
+- conversion between RGB and hexadecimal (×1): not an answer: A standard colour-conversion function, not a hidden feature.
+- cordyceps (×1): not an answer: A fungus genus, not software.
+- creeper (×1): not an answer: A Minecraft mob, not a hidden feature.
+- cricket world cup (×1): not an answer: A sporting event, not a software feature.
+- curt cignetti (×1): not an answer: A football coach, not a software feature.
+- david attenborough (×1): not an answer: A person, not a software feature.
+- death of Elizabeth II (×1): not an answer: A historical event, not a software feature.
+- debug (×1): not an answer: A general programming term, not a hidden feature.
+- debug room (×1): **to the Inbox** (judge unsure) as debug room (heisenbug): I don't recognise a specific named hidden debug room in software, so a reviewer should check where it was found.
+- demisexual (×1): not an answer: A sexual orientation term, not a software feature.
+- desktop wallpaper (×1): not an answer: A common interface element, not a hidden feature.
+- destroyed half of all life in the universe (×1): not an answer: A quoted phrase or joke, not a software feature.
+- dev (×1): not an answer: A generic term for developers or development builds, not a hidden feature.
+- devices (×1): not an answer: A generic word for hardware, not a hidden feature.
+- die (×1): not an answer: A common word or physical object, not a hidden feature.
+- discontinued products (×1): not an answer: A business concept, not a hidden feature.
+- discourage their use (×1): not an answer: A phrase, not a hidden feature.
+- discuss (×1): not an answer: A common verb, not a hidden feature.
+- diwali (×1): not an answer: A festival, not a software feature.
+- dizzy face emoji (×1): not an answer: An emoji, not a hidden feature.
+- do a barrel roll (×1): already added to the Inbox earlier in this run: A well-known hidden trigger in Star Fox 64 and a listed example of the prompt's category.
+- doctor who (×1): not an answer: A TV show, not a software feature.
+- dragon (×1): not an answer: A mythical creature or general term, not a hidden feature.
+- dreidel (×1): not an answer: A spinning top toy, not a software feature.
+- dropdown menu (×1): not an answer: A standard interface widget, not a hidden feature.
+- dubious (×1): not an answer: A common adjective, not a hidden feature.
+- dutch angle (×1): not an answer: A camera framing term, not a software feature.
+- dvd screensaver (×1): not an answer: A known bouncing-logo screensaver that was an intended feature, not a hidden secret.
+- editor war (×1): not an answer: A rivalry between editor communities, not a hidden feature in software.
+- egg hunt (×1): not an answer: A generic term for searching for hidden items, not a named Easter egg.
+- eggcorn (×1): not an answer: A linguistic term for a mishearing, not software.
+- eid al fitr (×1): not an answer: A religious holiday, not software.
+- elden ring (×1): not an answer: A video game title, not a hidden feature.
+- elgooG (×1): not an answer: A reversed spelling of Google, a joke rather than a named Easter egg.
+- emoji (×1): not an answer: A category of pictograms, not a hidden feature.
+- erling haaland (×1): not an answer: A footballer, not software.
+- etching (×1): not an answer: A printing and manufacturing technique, not software.
+- ever given (×1): not an answer: A container ship involved in a 2021 Suez Canal blockage, not software.
+- exit status (×1): not an answer: A process return code concept, not a hidden feature.
+- failed verification (×1): not an answer: A generic outcome, not a named Easter egg.
+- fandom (×1): not an answer: A fan community concept, not software.
+- fat bear week (×1): not an answer: A wildlife-watching event, not software.
+- festival (×1): not an answer: A generic event type, not software.
+- fflick (×1): not an answer: A misspelling of nothing in particular, not a named Easter egg.
+- fictional language (×1): not an answer: A generic concept, not a named software feature.
+- fictional languages (×1): not an answer: A generic concept, not a named software feature.
+- fictitious telephone number (×1): not an answer: A generic concept such as the 555 numbers in film, not software.
+- fidget spinner (×1): not an answer: A physical toy, not software.
+- fifa (×1): not an answer: A football governing body and video game series, not a hidden feature.
+- fifth and final season (×1): not an answer: A phrase about a TV season, not software.
+- filler text (×1): not an answer: A generic placeholder concept such as lorem ipsum, not a named Easter egg.
+- film (×1): not an answer: A generic medium, not software.
+- film adaptation (×1): not an answer: A generic adaptation concept, not software.
+- film critics (×1): not an answer: Not a software Easter egg; it is a generic phrase about film reviewers.
+- final episode (×1): not an answer: Not a software Easter egg; it is a generic phrase about a TV or series finale.
+- find out more! (×1): not an answer: Looks like page text or a link label, not a named hidden feature.
+- firmware (×1): not an answer: A general category of software, not a specific Easter egg.
+- first of the reboot films (×1): not an answer: A descriptive phrase about films, not a named software Easter egg.
+- five nights at freddy's (×1): not an answer: A horror video game title, not a hidden feature inside software.
+- flight simulator (×1): **to the Inbox** (judge unsure) as flight simulator (npe): Could mean the Excel 97 flight simulator (an accepted example) or the Microsoft Flight Simulator product, which is not an Easter egg, so a reviewer should decide.
+- flock (×1): not an answer: A word for a group of birds or a Linux file-locking command, not a known Easter egg.
+- flocking (×1): not an answer: The boids flocking algorithm is a technique, not a hidden feature.
+- flyana boss (×1): **to the Inbox** (judge unsure) as Flyana Boss (heisenbug): I do not recognise this name as a software Easter egg, so a reviewer should check where it was found.
+- forrest gump (×1): not an answer: A film title, not a software Easter egg.
+- fortune cookie (×1): not an answer: The fortune command prints random sayings but is not a hidden Easter egg.
+- fourth of july (×1): not an answer: A holiday, not a named software Easter egg.
+- from 2010 (×1): not an answer: A fragment with no identifiable software Easter egg.
+- functions (×1): not an answer: A generic programming concept, not a named Easter egg.
+- g.co (×1): not an answer: Google's short-link domain, not a hidden feature.
+- gLinux (×1): not an answer: Google's Linux distribution, a product rather than a hidden feature.
+- gRPC (×1): not an answer: A remote procedure call framework, not an Easter egg.
+- gVisor (×1): not an answer: A container sandbox project, not an Easter egg.
+- gamepad (×1): not an answer: A hardware input device, not a software Easter egg.
+- genderfluid (×1): not an answer: A gender identity term, not a software Easter egg.
+- genderqueer (×1): not an answer: A gender identity term, not a software Easter egg.
+- geocities (×1): not an answer: A defunct web hosting service, not a hidden feature.
+- georges seurat (×1): not an answer: A painter, not a software Easter egg.
+- gerta gerwig (×1): not an answer: A misspelling of the director Greta Gerwig, not a software Easter egg.
+- ghostbusters (×1): not an answer: A film franchise, not a hidden software feature.
+- gingerbread man (×1): **to the Inbox** (judge unsure) as gingerbread man (leak): Possibly an Android 2.3 hidden feature, but I cannot confirm it.
+- google (×1): not an answer: A company name, not a specific hidden feature.
+- google.by (×1): not an answer: A regional domain, not a hidden feature.
+- gotham city (×1): not an answer: A fictional setting from Batman, not a software Easter egg.
+- graphical (×1): not an answer: A generic adjective, not a named instance.
+- green hill zone (×1): not an answer: A Sonic the Hedgehog level, not a hidden feature.
+- grogu (×1): not an answer: A Star Wars character, not a known software Easter egg.
+- hacker collective (×1): not an answer: A generic group description, not a hidden feature.
+- halloween (×1): not an answer: A holiday, not a named hidden feature.
+- hannah montana (×1): not an answer: A TV show and pop star, not a software Easter egg.
+- hanukkah (×1): not an answer: A holiday, not a hidden feature.
+- heartstopper (×1): not an answer: A Netflix series, not a software Easter egg.
+- hexadecimal (×1): not an answer: A number system, not a hidden feature.
+- hilary duff (×1): not an answer: A celebrity, not a software Easter egg.
+- hip-hop (×1): not an answer: A music genre, not a hidden feature.
+- hitting the side (×1): not an answer: A vague phrase, not a named instance.
+- hold my hand (×1): not an answer: A song title, not a software Easter egg.
+- holi (×1): not an answer: A festival, not a hidden feature.
+- hollow knight (×1): not an answer: A game title, not a specific hidden feature.
+- home (×1): not an answer: A generic word, not a named instance.
+- honeybee (×1): not an answer: An insect, not a hidden feature.
+- hundred points symbol (×1): not an answer: A vague description, not a named hidden feature.
+- hunger games (×1): not an answer: A novel and film franchise, not a software Easter egg.
+- iGoogle (×1): not an answer: A discontinued Google homepage product, not a hidden feature.
+- iLBC (×1): not an answer: It is an audio codec, not a hidden feature.
+- iLoo (×1): not an answer: It is a portable toilet product, not software.
+- iOS (×1): not an answer: It is an operating system, not a hidden feature.
+- iSAC (×1): not an answer: It is an audio codec, not a hidden feature.
+- icc men's t20 world cup (×1): not an answer: It is a cricket tournament.
+- ice cream sandwich (×1): not an answer: It is Android 4.0's version codename, not a hidden feature.
+- icon (×1): not an answer: It is a generic UI term, not a named Easter egg.
+- image scanner (×1): not an answer: It is a device or software category, not a named Easter egg.
+- improve this article (×1): not an answer: It is page text, not an Easter egg.
+- inXile Entertainment (×1): not an answer: It is a game studio, not a hidden feature.
+- indian premier league (×1): not an answer: It is a cricket league.
+- infinite craft (×1): not an answer: It is a standalone browser game, not a hidden feature.
+- infinity gauntlet (×1): not an answer: It is a fictional Marvel artifact.
+- inside out (×1): not an answer: It is a film.
+- inside out 2 (×1): not an answer: It is a film.
+- instrument tuner (×1): not an answer: It is a generic app category, not a named Easter egg.
+- integrated circuit (×1): not an answer: It is a hardware component.
+- intentional tools used to detect illegal copying (×1): not an answer: It is a description of copy-detection tools, not a named Easter egg.
+- interactive Google Doodle (×1): not an answer: Doodles are publicly displayed, not hidden secrets.
+- intersex flag (×1): not an answer: It is a flag design, not software.
+- irides (×1): not an answer: It is not a recognised software Easter egg.
+- is google down (×1): **to the Inbox** (judge unsure) as is google down (leak): It may be a known Google search Easter egg, but I cannot confirm it.
+- is the earth flat (×1): not an answer: It is a search query, not an Easter egg.
+- isaac newton (×1): not an answer: It is a person.
+- it follows (×1): not an answer: It is a film.
+- ive (×1): not an answer: A fragment or K-pop group name, not a software Easter egg.
+- j dilla (×1): not an answer: A music producer, not a software Easter egg.
+- jack-o'-lantern (×1): not an answer: A Halloween decoration, not a known hidden software feature.
+- jawan (×1): not an answer: A Bollywood film, not a software Easter egg.
+- jdbgmgr.exe virus hoax (×1): not an answer: A hoax about a legitimate Windows file, not a deliberate hidden feature.
+- jerry lawson (×1): not an answer: A hardware engineer, not a software Easter egg.
+- jess glynne (×1): not an answer: A singer, not a software Easter egg.
+- jimothy (×1): not an answer: A fictional character name, not a software Easter egg.
+- johann sebastian bach (×1): not an answer: A composer, not a software Easter egg.
+- john cena (×1): not an answer: A wrestler, not a software Easter egg.
+- katamari (×1): not an answer: A video game series, not a hidden feature within software.
+- katamari damacy (×1): not an answer: A video game, not a hidden feature within software.
+- keyboard (×1): not an answer: A hardware input device, not a software Easter egg.
+- keyboard shortcut (×1): not an answer: A general UI concept, not a specific hidden feature.
+- killer-robots.txt (×1): **to the Inbox** (judge unsure) as killer-robots.txt (race): Possibly a joke robots.txt file on a website, but I cannot verify it is a deliberate hidden feature.
+- kpop demon hunters (×1): not an answer: A film, not a software Easter egg.
+- krypto (×1): not an answer: A fictional dog or cryptocurrency term, not a software Easter egg.
+- kwanzaa (×1): not an answer: A holiday, not a software Easter egg.
+- lake xochimilco (×1): not an answer: A geographic place, not a software Easter egg.
+- legally blonde (×1): not an answer: A film, not a software Easter egg.
+- lesbian (×1): not an answer: A word, not a software Easter egg.
+- lesbian flag (×1): not an answer: A flag design, not a software Easter egg.
+- libvpx (×1): not an answer: A real VP8/VP9 video codec library with no deliberate hidden feature known.
+- lionel messi (×1): not an answer: A footballer, not a software Easter egg.
+- list (×1): not an answer: A generic data structure, not a software Easter egg.
+- literally (×1): not an answer: An ordinary adverb, not a hidden software feature.
+- lmctfy (×1): not an answer: Google's Linux container project, an open-source tool rather than a hidden feature.
+- logic bomb (×1): not an answer: A type of malicious code, not an intentional developer secret.
+- lollipop (×1): already added to the Inbox earlier in this run: Android 5.0's codename, and I can't confirm whether it has a deliberate hidden feature.
+- lotería (×1): not an answer: A Mexican bingo-style card game, not a software Easter egg.
+- lower case (×1): not an answer: A text-casing convention, not a software feature.
+- lunar module (×1): not an answer: The Apollo spacecraft, not a hidden software feature.
+- machine generated speech (×1): not an answer: A generic concept (speech synthesis), not a named hidden feature.
+- madonna (×1): not an answer: A singer, not a software Easter egg.
+- maine mendoza (×1): not an answer: A Filipino television personality, not a software Easter egg.
+- mainframe computer (×1): not an answer: A class of hardware, not a software feature.
+- malware (×1): not an answer: Malicious software in general, not an intentional secret.
+- mandelbrot (×1): **to the Inbox** (judge unsure) as Mandelbrot (race): The Mandelbrot set may appear as a deliberate hidden feature in some software, but I can't confirm a specific instance.
+- maned wolf (×1): not an answer: An animal species, not a software feature.
+- marc cucurella (×1): not an answer: A footballer, not a software Easter egg.
+- margot robbie (×1): not an answer: An actress, not a software Easter egg.
+- marquee element (×1): not an answer: A standard HTML element, not a hidden feature.
+- marshmallow (×1): **to the Inbox** (judge unsure) as Marshmallow (leak): Android 6.0's codename, and I can't confirm whether it has a deliberate hidden feature.
+- mascot (×1): not an answer: A brand character, not a hidden software feature.
+- mathematical (×1): not an answer: An adjective, not a named software feature.
+- matrix (×1): not an answer: Too generic to name a specific hidden software feature.
+- metronome (×1): **to the Inbox** (judge unsure) as Metronome (race): Google Search has a metronome tool, but I can't confirm it is a deliberate hidden Easter egg.
+- minecraft (×1): not an answer: A video game title, not a specific Easter egg within it.
+- minigame (×1): not an answer: A generic term, not a named hidden feature.
+- minigames (×1): not an answer: A generic term, not a named hidden feature.
+- miniseries (×1): not an answer: A TV or publishing format, not a hidden software feature.
+- mobile device (×1): not an answer: A generic hardware category, not a hidden software feature.
+- monarch butterfly (×1): not an answer: An insect species with no known software Easter egg.
+- mondegreen (×1): not an answer: A misheard-lyric term, not a software feature.
+- more citations (×1): not an answer: A phrase, not a named software feature.
+- motherboard (×1): not an answer: A computer hardware component, not a software Easter egg.
+- motherboards (×1): not an answer: A computer hardware component, not a software Easter egg.
+- mouse pointer (×1): not an answer: A generic UI element, not a hidden feature.
+- music (×1): not an answer: A generic category, not a named Easter egg.
+- naruto (×1): not an answer: An anime franchise, not a hidden software feature.
+- natural language processing (×1): not an answer: A field of computer science, not a software Easter egg.
+- neo-noir (×1): not an answer: A film genre, not a software feature.
+- new year's eve (×1): not an answer: A holiday, not a hidden software feature.
+- news (×1): not an answer: A generic category, not a named Easter egg.
+- newspapers (×1): not an answer: A publication type, not a software feature.
+- no symbol (×1): not an answer: A generic glyph description, not a hidden feature.
+- non-binary flag (×1): not an answer: A flag design, not a software Easter egg.
+- not war? (×1): not an answer: Page text or a joke, not a software feature.
+- npm (×1): not an answer: A real package manager, but I know of no hidden feature it ships on purpose.
+- numeral system (×1): not an answer: A mathematical concept, not a software Easter egg.
+- octal (×1): not an answer: A number base, not a software Easter egg.
+- once in a blue moon (×1): not an answer: An idiom, not a software feature.
+- operating system (×1): not an answer: A general category of software, not a specific Easter egg.
+- operating systems (×1): not an answer: A general category of software, not a specific Easter egg.
+- original research? (×1): not an answer: Page text or a joke, not a software feature.
+- oscilloscopes (×1): not an answer: Test equipment, not a software Easter egg.
+- ozzy osbourne (×1): not an answer: A musician, not a software Easter egg.
+- paddington (×1): not an answer: A fictional bear or film, not a software Easter egg.
+- paddington 2 (×1): not an answer: A film, not a software Easter egg.
+- paddington in peru (×1): not an answer: A book, not a software Easter egg.
+- pangram (×1): not an answer: A text-based concept, not a named software Easter egg.
+- panipuri (×1): not an answer: A food, not a software Easter egg.
+- pansexual flag (×1): not an answer: A flag, not a software Easter egg.
+- patrick stewart (×1): not an answer: An actor, not a software Easter egg.
+- peanuts (×1): not an answer: A food or comic strip, not a software Easter egg.
+- pelé (×1): not an answer: A footballer, not a software Easter egg.
+- periodic table (×1): not an answer: A chemistry reference, not a named software Easter egg.
+- personal computers (×1): not an answer: A hardware category, not a software Easter egg.
+- photolithography (×1): not an answer: A chip manufacturing process, not a software Easter egg.
+- pinball (×1): **to the Inbox** (judge unsure) as Pinball (race): A generic game genre; a specific hidden pinball feature in some software may exist but I cannot confirm one.
+- pixel art (×1): not an answer: An art style, not a software Easter egg.
+- planet of the bass (×1): **to the Inbox** (judge unsure) as Planet of the Bass (heisenbug): I do not recognise this as a named software Easter egg.
+- platitudes (×1): not an answer: A word for trite remarks, not a software Easter egg.
+- pluribus (×1): not an answer: A TV show or Latin motto, not a software Easter egg.
+- polysexual (×1): not an answer: A sexual orientation term, not a software Easter egg.
+- popcorn (×1): not an answer: A food, not a named software Easter egg.
+- precise inclusion criteria (×1): not an answer: A phrase from research or documentation, not a software Easter egg.
+- pregap list (×1): not an answer: A CD table-of-contents term, not a software Easter egg.
+- pride flags (×1): not an answer: Flags, not a software Easter egg.
+- pride parade (×1): not an answer: An event, not a software Easter egg.
+- pro controller (×1): not an answer: A hardware input device, not a hidden software feature.
+- products and services (×1): not an answer: A generic business phrase, not a named Easter egg.
+- progress bar (×1): not an answer: A standard UI element, not a hidden feature.
+- protagonists (×1): not an answer: A generic word for story characters, not an Easter egg.
+- pterodactyls (×1): not an answer: Dinosaur-era creatures; the Chrome Dino obstacle is public, not a hidden secret.
+- public domain (×1): not an answer: A copyright status, not a software feature.
+- punch monkey (×1): **to the Inbox** (judge unsure) as Punch Monkey (race): I cannot confirm a hidden software feature by this name, so it needs review.
+- qibla (×1): not an answer: A religious direction concept, not a software Easter egg.
+- racket (×1): not an answer: A sports or sound-related term, not an Easter egg.
+- random number generator (×1): not an answer: A general programming component, not a hidden feature.
+- rap battle (×1): **to the Inbox** (judge unsure) as Rap Battle (race): Possibly a hidden Google Assistant response, but the specific instance is unclear and needs review.
+- reCAPTCHA (×1): not an answer: A public anti-bot service, not a hidden feature.
+- recursion (×1): not an answer: A general programming concept, not an Easter egg.
+- related interactive Google Doodle from 2010 (×1): not an answer: A public, announced doodle rather than a hidden software secret.
+- removed (×1): not an answer: A generic word, not a named Easter egg.
+- reserved device names (×1): not an answer: Windows filename restrictions, documented rather than hidden.
+- reverse engineering (×1): not an answer: A general technique, not an Easter egg.
+- roblox (×1): not an answer: A public gaming platform, not a hidden feature.
+- robots.txt (×1): not an answer: A documented web crawler file, not a hidden secret.
+- rrr (×1): not an answer: Not a recognised named software Easter egg.
+- ruby slippers (×1): not an answer: A film prop from The Wizard of Oz, not software.
+- ryan gosling (×1): not an answer: A person and meme, not a software Easter egg.
+- sausage roll (×1): not an answer: A food item, not a software feature.
+- scholar (×1): not an answer: A generic word, not a named Easter egg.
+- science fiction (×1): not an answer: A literary genre, not a software feature.
+- screen saver (×1): not an answer: A generic category of software, not a named instance of a hidden feature.
+- screensaver (×1): not an answer: A generic category of software, not a named instance of a hidden feature.
+- second season (×1): **to the Inbox** (judge unsure) as Second Season (heisenbug): I cannot identify a specific software Easter egg this refers to.
+- secret levels (×1): not an answer: A generic category of hidden content, not a named instance.
+- see above (×1): not an answer: Page text, not an answer.
+- see it (×1): not an answer: Page text or a joke, not an answer.
+- self-published source? (×1): not an answer: A question phrase, not a named instance.
+- shaboozey (×1): not an answer: A musician, not a software Easter egg.
+- shah rukh khan (×1): not an answer: A person, not a software Easter egg.
+- sitcom (×1): not an answer: A genre of television, not a software Easter egg.
+- smart speakers (×1): not an answer: A hardware category, not a software Easter egg.
+- snap (×1): not an answer: Refers to a product or a generic feature, not a hidden Easter egg.
+- snoop dogg (×1): not an answer: A musician, not a software Easter egg.
+- snoopy (×1): **to the Inbox** (judge unsure) as Snoopy (heisenbug): A Peanuts character; I cannot confirm a hidden software Easter egg featuring him.
+- software (×1): not an answer: Too generic to be a named instance.
+- solar eclipse 2024 (×1): not an answer: A real-world event, not a software Easter egg.
+- sparkler (×1): **to the Inbox** (judge unsure) as Sparkler (heisenbug): I cannot identify a software Easter egg by this name.
+- spicy tuna roll (×1): not an answer: A food item, not a software Easter egg.
+- spider-man (×1): not an answer: A fictional character, not a software Easter egg.
+- spider-noir (×1): not an answer: A fictional character, not a software Easter egg.
+- spirit level (×1): not an answer: A physical measuring tool, not a software Easter egg.
+- splatoon (×1): not an answer: A game series, not a specific hidden feature.
+- splatoon 2 (×1): not an answer: A game, not a specific hidden feature.
+- splatoon 3 (×1): not an answer: A game, not a specific hidden feature.
+- spongebob squarepants (×1): not an answer: A cartoon show, not a software Easter egg.
+- squid game (×1): not an answer: A TV series, not a software Easter egg.
+- standalone TV series (×1): not an answer: A generic phrase, not a named software Easter egg.
+- stopwatch (×1): not an answer: A generic device, not a named software Easter egg.
+- stranger things (×1): not an answer: A TV series, not a software Easter egg.
+- stray kids (×1): not an answer: A K-pop group, not a software Easter egg.
+- street fighter (×1): not an answer: A video game franchise, not an Easter egg.
+- suez canal (×1): not an answer: A waterway, not a software Easter egg.
+- super bowl (×1): not an answer: A sporting event, not a software Easter egg.
+- super deformed (×1): not an answer: An art style term, not a software Easter egg.
+- supergirl (×1): not an answer: A comic character, not a software Easter egg.
+- superman (×1): not an answer: A comic character, not a software Easter egg.
+- swiss roll (×1): not an answer: A cake, not a software Easter egg.
+- taiko no tatsujin (×1): not an answer: A rhythm game with no known deliberate hidden feature cited as an Easter egg.
+- talk page (×1): not an answer: A Wikipedia discussion page, a documented feature rather than a hidden one.
+- tasman (×1): not an answer: A place or person name, not a software Easter egg.
+- taylor swift (×1): not an answer: A musician, not a software Easter egg.
+- technoblade (×1): not an answer: A content creator, not a software Easter egg.
+- teddy bear (×1): not an answer: A generic toy, not a software Easter egg.
+- text-based (×1): not an answer: A genre descriptor, not a named Easter egg.
+- thanos (×1): not an answer: A fictional character, not a software Easter egg.
+- the 2026 remake (×1): not an answer: Not a named instance of a software Easter egg.
+- the Back to the Future universe (×1): not an answer: A film franchise, not a software Easter egg.
+- the Funniest Joke in the World (×1): not an answer: A Monty Python sketch, not a software Easter egg.
+- the amazing digital circus (×1): not an answer: An animated series, not a software Easter egg.
+- the attraction (×1): not an answer: Not a named software Easter egg.
+- the devil wears prada (×1): not an answer: A film title, not a software Easter egg.
+- the devil wears prada 2 (×1): not an answer: A film title, not a software Easter egg.
+- the film of the same name (×1): not an answer: Page text or a joke, not a named instance.
+- the first human landing on the Moon (×1): not an answer: A historical event, not software.
+- the game (×1): not an answer: Generic phrase, not a named Easter egg.
+- the last of us (×1): not an answer: A video game, not a hidden feature.
+- the legend of zelda (×1): not an answer: A video game series, not a hidden feature.
+- the mandalorian (×1): not an answer: A TV show, not software.
+- the nightmare before christmas (×1): not an answer: A film, not software.
+- the odyssey (×1): not an answer: Not a named software Easter egg.
+- the tiny chef show (×1): not an answer: A TV show, not software.
+- tic-tac-toe (×1): **to the Inbox** as Tic-Tac-Toe (Google Search) (npe): Searching for tic-tac-toe on Google deliberately shows a playable game in the results page.
+- tie-dyed (×1): not an answer: A fabric-dyeing term, not software.
+- tim payne (×1): not an answer: A person's name, not a software Easter egg.
+- timestamped (×1): not an answer: A generic description, not a named Easter egg.
+- tina turner (×1): not an answer: A performer's name, not software.
+- toni stone (×1): not an answer: A person's name, not a software Easter egg.
+- tooltip (×1): not an answer: A standard UI element, not a hidden feature.
+- tornado (×1): not an answer: A weather phenomenon, not a named Easter egg.
+- toy story (×1): not an answer: A film franchise, not software.
+- toy story 2 (×1): not an answer: A film, not software.
+- toy story 3 (×1): not an answer: A film, not software.
+- toy story 4 (×1): not an answer: A film, not software.
+- toy story 5 (×1): not an answer: A film, not software.
+- transgender flag (×1): not an answer: A symbol, not software.
+- trustworthy computing (×1): not an answer: Microsoft's security initiative, not a hidden feature.
+- twosday (×1): not an answer: A date-based celebration (2/22/22), not a hidden software feature.
+- unicorn (×1): not an answer: Generic word, not a named hidden feature.
+- v t e Litigation (×1): not an answer: Wikipedia navbar page text, not an Easter egg.
+- video game (×1): not an answer: Generic category, not a named instance.
+- vim (×1): not an answer: Names the editor itself rather than a specific hidden feature.
+- vincent connare (×1): not an answer: A person (Comic Sans designer), not an Easter egg.
+- virtual reality (×1): not an answer: Generic technology category, not an Easter egg.
+- volcanoes (×1): not an answer: Generic word, not a hidden software feature.
+- volcanoes in the United States (×1): not an answer: Wikipedia article title, not an Easter egg.
+- we love katamari (×1): not an answer: Title of a game, not a hidden feature within one.
+- when? (×1): not an answer: Not a software feature; a question word.
+- which? (×1): not an answer: Not a software feature; a question word.
+- widow's bay (×1): not an answer: A fictional town title, not a known software Easter egg.
+- wizard of oz (×1): not an answer: A film, not a software Easter egg.
+- wolf (×1): not an answer: Generic word, not a named hidden feature.
+- wonderwall (×1): not an answer: An Oasis song, not a software Easter egg.
+- world cup (×1): not an answer: Sporting event, not a software feature.
+- x64 builds of Windows Server 2003 (×1): not an answer: Software build variant, not a hidden feature.
+- xyzzy (×1): **to the Inbox** as Xyzzy (npe): Deliberate hidden magic word in Colossal Cave Adventure that triggers a teleport.
+- zelda ocarina of time (×1): not an answer: Names a whole game rather than a specific hidden feature.
+- zip (×1): not an answer: Generic file format name, not an Easter egg.
+- zombies (×1): not an answer: Generic game mode term, not a named hidden feature.

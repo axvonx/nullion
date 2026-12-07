@@ -1,0 +1,253 @@
+{
+ "Apktool": [
+  {
+   "source": "https://github.com/wtsxDev/reverse-engineering",
+   "text": "APKtool",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BAP": [
+  {
+   "source": "https://github.com/wtsxDev/reverse-engineering",
+   "text": "bap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/nforest/awesome-decompilation",
+   "text": "BAP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bastard": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://bastard.sourceforge.net/",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BeaEngine": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "https://github.com/BeaEngine/beaengine",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bytecode Viewer": [
+  {
+   "source": "https://github.com/wtsxDev/reverse-engineering",
+   "text": "Bytecode Viewer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CIASDIS": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://home.hccnet.nl/a.w.m.van.der.horst/ciasdis.html",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cerbero Profiler": [
+  {
+   "source": "https://github.com/wtsxDev/reverse-engineering",
+   "text": "Cerbero Profiler",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EDB (Evan's Debugger)": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "https://github.com/eteran/edb-debugger",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hex-Rays": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.hex-rays.com/products/decompiler/index.shtml",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hiew": [
+  {
+   "source": "https://github.com/wtsxDev/reverse-engineering",
+   "text": "Hiew",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IDA Pro": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.themel.com/idafree.zip",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.datarescue.be/idafreeware/freeida43.exe",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JPEXS Free Flash Decompiler": [
+  {
+   "source": "https://github.com/wtsxDev/reverse-engineering",
+   "text": "JPEXS Flash Decompiler",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jakstab": [
+  {
+   "source": "https://github.com/user1342/Awesome-Binary-Analysis-Automation",
+   "text": "Jakstab",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LDasm": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.tucows.com/preview/59983/LDasm",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Lida": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://lida.sourceforge.net",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Mocha": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OllyDbg": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Disassemblers",
+   "text": "OllyDbg",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 35",
+   "text": "OllyDbg",
+   "under": "Wikipedia Category:Disassemblers (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Online Disassembler": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.onlinedisassembler.com",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PE Explorer": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.heaventools.com/PE_Explorer_disassembler.htm",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "REC Studio": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.backerstreet.com/rec/rec.htm",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Relyze": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "https://www.relyze.com/overview.html",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SharpDisasm": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://sharpdisasm.codeplex.com/",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SmartDec": [
+  {
+   "source": "https://github.com/nforest/awesome-decompilation",
+   "text": "SmartDec",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UQBT": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "University of Queensland Binary Translator",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "angr": [
+  {
+   "source": "https://github.com/wtsxDev/reverse-engineering",
+   "text": "angr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "bin2ml": [
+  {
+   "source": "https://github.com/user1342/Awesome-Binary-Analysis-Automation",
+   "text": "☆ bin2ml",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "obj2asm": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.digitalmars.com/ctg/obj2asm.html",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "objconv": [
+  {
+   "source": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers",
+   "text": "http://www.agner.org/optimize/#objconv",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "rev.ng": [
+  {
+   "source": "https://github.com/nforest/awesome-decompilation",
+   "text": "rev.ng-c",
+   "via": "authority-finds.py (disassembler.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

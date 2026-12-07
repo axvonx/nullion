@@ -1,0 +1,135 @@
+# Head-recall probe: email-client (Name an email client or service)
+
+Head (26 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 81% playable, bar 80%. All depths: 77 of 115 real probe answers are playable (67%); 0 only in the Inbox; 38 new ones added to the Inbox; 2 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- desktop clients: Opera Mail, Mimestream, IncrediMail, Icedove, DreamMail
+- editor-based clients: rmail, mu4e, VM, Wanderlust, MH-E, Mew, ZMail
+- groupware and suite clients: cc:Mail, BeyondMail, Open-Xchange, Citrix Podio Mail
+- mobile clients: BlueMail, Edison Mail, Samsung Email, Newton Mail, Aqua Mail, Dispatch, Boxer, Nine, TypeApp
+- terminal clients: notmuch, Sup, Z-Mail, MUSH, Cone, Himalaya, Heirloom mailx
+- webmail and hosted services: Mail.ru, Rediffmail, RainLoop, SnappyMail, OpenWebMail, Lycos Mail, Juno, NetZero, Excite Mail
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Opera Mail (×1): **to the Inbox** as Opera Mail (race): Opera's standalone desktop email client (M2), a real desktop client.
+- Mimestream (×1): **to the Inbox** as Mimestream (race): A native macOS Gmail client.
+- IncrediMail (×1): **to the Inbox** as IncrediMail (leak): Popular 2000s desktop email client with animated themes.
+- Icedove (×1): **to the Inbox** as Icedove (race): Debian's rebranded Thunderbird.
+- DreamMail (×1): **to the Inbox** as DreamMail (heisenbug): Chinese freeware desktop email client.
+- notmuch (×1): **to the Inbox** as notmuch (race): Listed terminal mail indexer/client in the scope spec's terminal clients.
+- Sup (×1): **to the Inbox** as Sup (heisenbug): Console-based Ruby email client with Gmail-like threading.
+- Z-Mail (×1): **to the Inbox** as Z-Mail (heisenbug): 1990s commercial Unix/Windows email client from Z-Code.
+- MUSH (×1): **to the Inbox** as MUSH (heisenbug): Mail User's Shell, a Unix mail reader.
+- Cone (×1): **to the Inbox** as Cone (heisenbug): Text-mode email client from the Courier project.
+- Himalaya (×1): **to the Inbox** as Himalaya (heisenbug): Rust command-line email client.
+- Heirloom mailx (×1): **to the Inbox** as Heirloom mailx (heisenbug): A mailx implementation, a command-line mail client.
+- Mail.ru (×1): **to the Inbox** as Mail.ru (race): Large Russian webmail service.
+- Rediffmail (×1): **to the Inbox** as Rediffmail (race): Indian webmail service from Rediff.com.
+- RainLoop (×1): **to the Inbox** as RainLoop (heisenbug): Installable PHP webmail client.
+- SnappyMail (×1): **to the Inbox** as SnappyMail (heisenbug): Fork of RainLoop, installable webmail client.
+- OpenWebMail (×1): **to the Inbox** as OpenWebMail (heisenbug): Installable Perl webmail software.
+- Lycos Mail (×1): **to the Inbox** as Lycos Mail (race): Webmail service from Lycos.
+- Juno (×1): **to the Inbox** as Juno (race): 1990s free email service with its own client software.
+- NetZero (×1): not an answer: Primarily a free dial-up ISP, not chiefly an email client or service.
+- Excite Mail (×1): **to the Inbox** as Excite Mail (heisenbug): Webmail service from the Excite portal.
+- BlueMail (×1): **to the Inbox** as BlueMail (leak): Listed mobile email client, also on desktop.
+- Edison Mail (×1): **to the Inbox** as Edison Mail (race): Mobile email app for iOS and Android.
+- Samsung Email (×1): **to the Inbox** as Samsung Email (race): Default email app on Samsung Galaxy devices.
+- Newton Mail (×1): **to the Inbox** as Newton Mail (race): Cross-platform email client formerly CloudMagic, later discontinued.
+- Aqua Mail (×1): **to the Inbox** as Aqua Mail (race): Aqua Mail is a real Android email client app.
+- Dispatch (×1): **to the Inbox** as Dispatch (heisenbug): Dispatch was an iOS email client (Dispatch by Contrast) that integrated with task apps.
+- Boxer (×1): **to the Inbox** as Boxer (heisenbug): Boxer was a mobile email app (Boxer by Baydin), later acquired by VMware.
+- Nine (×1): **to the Inbox** as Nine (heisenbug): Nine is an Android email client with Exchange ActiveSync support.
+- TypeApp (×1): **to the Inbox** as TypeApp (heisenbug): TypeApp is a mobile email client from Blue Mail's developer.
+- cc:Mail (×1): **to the Inbox** as cc:Mail (race): cc:Mail was a widely used LAN-based email client/system, later bought by Lotus and IBM.
+- BeyondMail (×1): **to the Inbox** as BeyondMail (heisenbug): BeyondMail was a 1990s workflow-capable email client from Beyond Inc., later bought by Banyan.
+- Open-Xchange (×1): **to the Inbox** as Open-Xchange (race): Open-Xchange (OX App Suite) is a webmail and groupware product used by many hosting providers.
+- Citrix Podio Mail (×1): not an answer: Not a known email client; Podio is a work platform and I can't cite a mail product by this name.
+- rmail (×1): **to the Inbox** as rmail (heisenbug): Rmail is the Emacs mail reader, an editor-based client listed in the scope.
+- mu4e (×1): **to the Inbox** as mu4e (heisenbug): mu4e is an Emacs mail client built on the mu indexer.
+- VM (×1): **to the Inbox** as VM (heisenbug): VM (View Mail) is an Emacs mail reader.
+- Wanderlust (×1): **to the Inbox** as Wanderlust (heisenbug): Wanderlust is an Emacs-based mail and news client.
+- MH-E (×1): **to the Inbox** as MH-E (heisenbug): MH-E is the Emacs interface to the MH mail system, bundled with Emacs.
+- Mew (×1): **to the Inbox** as Mew (heisenbug): Mew is an Emacs mail client, Messaging in the Emacs World.
+- ZMail (×1): the model's name 'ZMail' is **in the Inbox only: still rejected in play**: ZMail was the mail client for MIT/Symbolics Lisp Machines.
+
+## Covered
+- Outlook
+- Thunderbird
+- Apple Mail
+- Eudora
+- Evolution
+- Outlook Express
+- Windows Live Mail
+- KMail
+- Windows Mail
+- Mailbird
+- Claws Mail
+- Sylpheed
+- Geary
+- Postbox
+- eM Client
+- Mailspring
+- Microsoft Entourage
+- Foxmail
+- The Bat!
+- Pegasus Mail
+- Becky! Internet Mail
+- Mulberry
+- Claris Emailer
+- Balsa
+- Betterbird
+- Pine
+- mutt
+- Alpine
+- elm
+- mailx
+- NeoMutt
+- aerc
+- mh
+- nmh
+- meli
+- s-nail
+- Gmail
+- Yahoo Mail
+- Hotmail
+- Outlook.com
+- ProtonMail
+- AOL Mail
+- iCloud Mail
+- Roundcube
+- SquirrelMail
+- Fastmail
+- Zoho Mail
+- GMX Mail
+- Mail.com
+- Tuta
+- Hushmail
+- Yandex Mail
+- Inbox by Gmail
+- Hey
+- RocketMail
+- Horde
+- Mailfence
+- Mailpile
+- Gmail app
+- Spark
+- K-9 Mail
+- Airmail
+- Superhuman
+- FairEmail
+- Spike
+- Canary Mail
+- Sparrow
+- Polymail
+- Lotus Notes
+- GroupWise
+- Netscape Messenger
+- Zimbra Desktop
+- Kontact
+- SeaMonkey
+- Microsoft Exchange Client
+- Microsoft Mail
+- Gnus

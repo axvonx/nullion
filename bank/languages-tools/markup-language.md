@@ -3,9 +3,9 @@ id: markup-language · domain: languages-tools · status: approved
 > Any named language that embeds structure or formatting in plain text through markup tags or syntax, with a published specification or documentation.
 
 ## Off-by-one
-- HTML | XHTML | CE-HTML | DVB-HTML | Hypertext Markup Language | eXtensible HyperText Markup Language (auto)
+- HTML | XHTML | CE-HTML | DVB-HTML | Hypertext Markup Language | eXtensible HyperText Markup Language | HTML5 (auto)
 - XML | Extensible Markup Language (auto)
-- Markdown | MultiMarkdown | CommonMark | GitHub Flavored Markdown | GFM (auto)
+- Markdown | MultiMarkdown | CommonMark | GitHub Flavored Markdown | GFM | MyST Markdown | Markdown Extra (auto)
 
 ## Null pointer exception
 - LaTeX | AMS-LaTeX | LaTeX2e | Lamport TeX (auto)
@@ -53,6 +53,10 @@ id: markup-language · domain: languages-tools · status: approved
 - SyncML | Synchronization Markup Language (auto)
 - XSL Formatting Objects | XSL-FO (auto)
 - troff | groff (auto)
+- SCRIPT (auto)
+- SpreadsheetML (auto)
+- XBRL (auto)
+- XHTML Basic (auto)
 
 ## Race condition
 - Txt2tags (auto)
@@ -66,6 +70,23 @@ id: markup-language · domain: languages-tools · status: approved
 - Gemtext | Gemini text | Gemini markup (auto)
 - nroff (auto)
 - Djot (auto)
+- CFML (auto)
+- DrawingML (auto)
+- EmotionML | Emotion Markup Language (auto)
+- GuideML | Guide Markup Language (auto)
+- Halibut (auto)
+- InkML (auto)
+- Maker Interchange Format (auto)
+- PresentationML (auto)
+- Rd (auto)
+- Remote Telescope Markup Language (auto)
+- S1000D (auto)
+- Scribble (auto)
+- TeXmacs | TeXmacs format (auto)
+- WordprocessingML (auto)
+- XBEL (auto)
+- MIF (auto)
+- RDF/XML (auto)
 
 ## Heisenbug
 - ZimWiki (auto)
@@ -202,10 +223,37 @@ id: markup-language · domain: languages-tools · status: approved
 - DARPA Agent Markup Language | DAML (auto)
 - International Development Markup Language | IDML (auto)
 - Information Presentation Facility (auto)
+- AmigaGuide (auto)
+- Aozora Bunko (auto)
+- BulletML (auto)
+- C-HTML (auto)
+- GestureML | Gesture Markup Language (auto)
+- IPF (auto)
+- Jira Formatting Notation (auto)
+- Unified Office Format | Uniform Office Format (auto)
+- XBL (auto)
+- XOXO (auto)
+- EtText (auto)
+- FHTML (auto)
+- GolfML (auto)
+- Grutatext (auto)
+- Skriv (auto)
+- RTML (auto)
+- UOF (auto)
+- ReportML (auto)
+- Time Management Markup Language (auto)
 
 ## Bit Flip
 - IBM Generalized Markup Language
   note: GML, created at IBM in 1969 by Charles Goldfarb, Edward Mosher and Raymond Lorie, was the direct ancestor of SGML (and so of HTML and XML), and its name was chosen to match its inventors' initials G, M and L.
 
 ## Inbox
-- SCRIPT (suggested: leak)
+- Compact HTML (suggested: leak)
+- EPUB (suggested: npe)
+- Microsoft Office 2003 XML formats (suggested: race)
+- Office Open XML PresentationML (suggested: race)
+- OBML (suggested: heisenbug)
+- RFT (suggested: heisenbug)
+- SKiCal (suggested: heisenbug)
+- Universal Document Output (suggested: heisenbug)
+- Xupl (suggested: heisenbug)

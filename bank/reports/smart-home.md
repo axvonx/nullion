@@ -335,3 +335,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): BTHome, Freedompro, Awair, Muzzley, iSocket, HomeLink Wireless Control System, Savant, Jeedom, ioBroker, FHEM, Mozilla WebThings.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/smart-home.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

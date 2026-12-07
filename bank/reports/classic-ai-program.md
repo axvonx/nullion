@@ -425,3 +425,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (93): GNU Chess, Rybka, Crafty, GNU Go, Maven, Hydra, Belle, Kaissa, MoGo, Cray Blitz, Deep Junior, Elbot, PROSPECTOR, EMYCIN, PUFF, MOLGEN, Drools, Z3, EURISKO, Vampire, Nqthm, Automated Mathematician, ROS, Stanley, Remote Agent, SHOP, Graphplan, FF, CLARAty, Fast Downward, ABSTRIPS, NOAH, HSP, Player/Stage, OpenCog, EPIC, NARS, ID3, C4.5, SVMlight, ALVINN, SpamAssassin, WolframAlpha, SYSTRAN, Babel Fish, Moses, Apertium, Stanford Parser, OPS5, KEE, Interlisp, KL-ONE, CONNIVER, Mac Hack, 1K ZX Chess, Apache OpenNLP, CALO, Chess Tiger, Chess Titans, Chess Genius, ChessV, Chessmaster, ChipTest, CilkChess, CoJACK, Cog, Colossus Chess, ConceptNet, Evi, Fairy-Max, Festival Speech Synthesis System, Fruit, Geometry Expert, HIARCS, HiTech, Houdini, Infobot, Junior, KnightCap, Kotok-McCarthy, Larch Prover, MChess Pro, MENACE, Melomics, Microchess, Samuel Checkers-playing Program, Sargon, Shredder, Sjeng, True Knowledge, Turochamp, Video Chess, Socrates II.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/classic-ai-program.md: 4.
+- Left for you in the Inbox: 11 (10 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 7/9; flagged (stayed in the Inbox): POP-2 (POP-2 is a general-purpose programming language from Edinburgh, not a named AI program; the scope excludes pure programming languages not tied to AI use, and no source evidence supports it as a system.); Theorem Proving System (This is a generic description rather than a name; the category listing entry points to Peter B. Andrews' article (TPS is the system, but 'Theorem Proving System' is a generic phrase), so it is not a distinct named system as listed.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Harpy, CARINE, CleverPath Aion Business Rules Expert, Open Mind Common Sense, Toledo Nanochess, Zillions of Games, EQP.
+- Folded into an existing answer as an alias (2): X3D Fritz -> Fritz, Hiarcs Chess Explorer -> HIARCS.
+- Rejected to design/inbox-rejected/classic-ai-program.md: 4.
+- Left for you in the Inbox: 29 (28 unsure, 1 titles to name, 0 clash with a tiered name).

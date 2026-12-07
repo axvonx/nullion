@@ -120,11 +120,64 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## display-resolution
+_Name a display resolution_
+
+Works on my machine:
+- [ ] Hercules
+- [ ] WQXGA
+- [ ] QVGA
+- [ ] WUXGA
+- [ ] QHD+
+- [ ] other: 
+
+Bit Flip:
+- [ ] Mode X
+- [ ] IBM 8514/A
+- [ ] HQVGA
+- [ ] Plantronics Colorplus
+- [ ] WQUXGA
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 17 |
+| harvest | done | 16 |
+| filter | done | 24 |
+| compare | done | 0 |
+| escalate | done | 10 |
+| merge | done | 36 |
+| aliases | done | 12 |
+| recall | failed | 16 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Re-source report
+
+2026-12-06 23:50 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 66 -> 66 (0 added). Scope: existing.
+- Head recall (probe of 50): 41 -> 41 playable. Still missed (no source names them; add by hand if they belong): PGA, TIGA, HXGA, HSXGA, WHSXGA, WHXGA, 360p, 240p, DCI 8K.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 5,906 tokens in, 14,400 out; 57 s wall (memory 57s).
+
+### Added, by tier
+
+
+## Precision sample
+
+19/20 sampled answers are members (95%); 14/20 also have an acceptable tier. Not members: XGA+ (Differs from XGA only by a plus sign, so it is a punctuation alias of XGA under the membership rule, not a new entry.).
+
 ## Pipeline report
 
-Generated 2026-12-06 00:10 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 39/49 well-known probe answers playable (80%, bar 80% for claude-sonnet-5-5); all depths 52/67 (78%); 14 Inbox-only, 1 added to the Inbox; misses: PGC, Hercules InColor, Super EGA, nHD, HXGA, HSXGA, HUXGA, WHXGA, WHSXGA, WHUXGA, 360p, 240p ... (design/recall/display-re**
+Generated 2026-12-07 00:02 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/display-resolution.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -136,26 +189,29 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 68, pass B kept 64 of 1392 harvested lines |
 | obvious coverage | PASS | 21/21 obvious answers accepted |
-| head recall | FAIL | head 39/49 well-known probe answers playable (80%, bar 80% for claude-sonnet-5-5); all depths 52/67 (78%); 14 Inbox-only, 1 added to the Inbox; misses: PGC, Hercules InColor, Super EGA, nHD, HXGA, HSXGA, HUXGA, WHXGA, WHSXGA, WHUXGA, 360p, 240p ... (design/recall/display-resolution-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| head recall | PASS | head 37/42 well-known probe answers playable (88%, bar 80% for claude-sonnet-5-5); all depths 49/58 (84%); 8 Inbox-only, 1 added to the Inbox; misses: PGC, HXGA, WHXGA, WHSXGA, nHD, 360p, 240p, 6K, 10K (design/recall/display-resolution-probe.md) |
+| head recall (re-source: no drop) | PASS | 41/50 -> 41/50 probe answers playable; misses: PGA, TIGA, HXGA, HSXGA, WHSXGA, WHXGA, 360p, 240p, DCI 8K |
+| link coverage | WARN | 23/66 answers have an article (23 found now) (35%); score.py looks up the rest itself |
+| precision | PASS | 19/20 sampled answers are members (95%), 14/20 with acceptable tier |
 | answer count | PASS | 66 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | graphics-card: 10/66 (15%) already score there, e.g. vga, svga, xga, cga, ega |
+| overlap with existing categories | PASS | graphics-card: 10/66 (15%) already score there, e.g. vga, svga, xga, mcga, ibm 8514/a |
 | picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 2 | 2 |
+| Off-by-one | 3 | 3 |
 | Works on my machine | 1 | 0 |
-| Null pointer exception | 6 | 6 |
-| Memory leak | 9 | 9 |
-| Race condition | 20 | 20 |
-| Heisenbug | 27 | 27 |
+| Null pointer exception | 12 | 12 |
+| Memory leak | 0 | 0 |
+| Race condition | 0 | 0 |
+| Heisenbug | 49 | 49 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 15.
+Inbox (never accepted in play): 16.
 
-Source gaps (report only, adopting a source is the owner's call): 15 listed answers the bank lacks; 13 proposed sources exist (design/source-audit/display-resolution.md).
+Source gaps (report only, adopting a source is the owner's call): 9 listed answers the bank lacks; 11 proposed sources exist (design/source-audit/display-resolution.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -205,8 +261,19 @@ Bit Flip:
 | escalate | done | 10 |
 | merge | done | 36 |
 | aliases | done | 12 |
-| recall | failed | 16 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| recall | done | 98 |
+| links | done | 0 |
+| precision | done | 22 |
+| search | done | 18 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): PGC, Hercules InColor, nHD, HXGA, HSXGA, HUXGA, WHXGA, WHSXGA, WHUXGA, 360p, 240p, 144p, 6K, 10K.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/display-resolution.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

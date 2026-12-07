@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://db-engines.com/en/ranking/time+series+dbms",
+   "why": "DB-Engines ranking of every system it classes as a time-series DBMS (about 45 entries), with one row per named system. It's an actively maintained registry."
+  },
+  {
+   "url": "https://db-engines.com/en/ranking/time+series+dbms/all",
+   "why": "The same DB-Engines ranking with systems that have time series as a secondary model added, such as MongoDB and Vertica. Filter these by the 'designed primarily for' rule."
+  },
+  {
+   "url": "https://github.com/xephonhq/awesome-time-series-database",
+   "why": "Curated awesome-list of time-series databases, grouped by language and storage backend. It's the most complete community list and includes many small and research TSDBs."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Time_series_database",
+   "why": "Wikipedia article with a 'List of time series databases' section, including historians, open-source and commercial TSDBs."
+  },
+  {
+   "url": "https://www.wikipedia.com/wiki/User:Paul.wehland/sandbox/List_of_Time_Series_Databases",
+   "why": "Draft Wikipedia table of time-series databases with license and implementation-language columns. It's a sandbox page, so it isn't authoritative."
+  },
+  {
+   "url": "https://ondataengineering.github.io/tech-categories/time-series-databases",
+   "why": "Directory of time-series database technologies, including Atlas, SiriDB, Akumuli, Machbase, kdb+ and Azure Time Series Insights."
+  }
+ ]
+}

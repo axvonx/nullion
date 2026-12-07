@@ -1,0 +1,372 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## fuzzer · Name a fuzzer
+- A 15 minute introduction to fuzzing · ×1
+- A Review of Machine Learning Applications in Fuzzing · ×1
+- A year of Windows kernel font fuzzing Part-1 the results · ×1
+- A year of Windows kernel font fuzzing Part-2 the techniques · ×1
+- AFL / WinAFL Tips and Tricks · ×1
+- AFL-based Fuzzing for Java with Kelinci · ×1
+- ARMored CoreSight · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Adventures in Fuzzing · ×1
+- Alex Groce · ×1
+- All Features · ×1
+- Andrea Fioraldi · ×1
+- Attacking Antivirus Software's Kernel Driver · ×1
+- Auto generation of Peach pit files/fuzzers · ×1
+- Automated Whitebox Fuzz Testing · ×1
+- Awesome Directed Fuzzing · ×1
+- Basic usage of American Fuzzy Lop with real world examples · ×1
+- Blog · ×1
+- Branches · ×1
+- Brendan Dolan-Gavitt aka moyix · ×1
+- Browser bug hunting · ×1
+- Bug Hunting with American Fuzzy Lop · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Building A Feedback Fuzzer · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CC0-1.0 license · ×1
+- CNAME · ×1
+- CONTRIBUTING.md · ×1
+- COPYING.md · ×1
+- CSRC · ×1
+- Caroline Lemieux of UC-Berkeley · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Christoffer Jerkeby · ×1
+- Cisco Talos Lab · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Conference talks and tutorials · ×1
+- Constraint-guided Directed Greybox Fuzzing · ×1
+- Contact · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Coverage-Guided Fuzzing for Deep Neural Networks · ×1
+- Coverage-based Greybox Fuzzing as Markov Chain · ×1
+- Creating custom peach fuzzer publishers · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cyber Security Research Center · ×1
+- Deep Reinforcement Fuzzing · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Directed Greybox Fuzzing · ×1
+- Directed-Fuzzing · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Double-Free RCE in VLC. A honggfuzz how-to · ×1
+- Effective AFL Fuzzing 1 · ×1
+- Effective File Format Fuzzing · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Evaluating Fuzz Testing · ×1
+- Events & webinars · ×1
+- Exodus Intelligence · ×1
+- Explore Trending repos · ×1
+- F-Secure Labs Fuzzing C Programs Pasi & Kugg · ×1
+- FUZZING FOR BEGINNERS · ×1
+- Failure Observation Engine · ×1
+- Feedback-directed random test generation · ×1
+- File Format Fuzzers · ×1
+- Filesystem Fuzzing with American Fuzzy Lop · ×1
+- Filesystem Fuzzing with American Fuzzy lop · ×1
+- Financial services · ×1
+- Finding Specification Blind Spots via Fuzz Testing · ×1
+- Finding pearls · ×1
+- Fork 0 · ×1
+- Fork 100 · ×1
+- Fork 24 · ×1
+- Forming Faster Firmware Fuzzers · ×1
+- From crash to exploit · ×1
+- From fuzzing to 0-day · ×1
+- Fuzz on the Beach · ×1
+- Fuzzer Test Suite · ×1
+- Fuzzing 101 · ×1
+- Fuzzing Blogs and Books · ×1
+- Fuzzing Closed Source PDF Viewers · ×1
+- Fuzzing FastCGI With AFL-Fuzz · ×1
+- Fuzzing FastCGI With AFL-Fuzz by Omaid Faizyar · ×1
+- Fuzzing For Worms · ×1
+- Fuzzing Hardware Like Software · ×1
+- Fuzzing Image Parsing in Windows · ×1
+- Fuzzing JavaScript Engines with a Graph-based IR · ×1
+- Fuzzing Labs · ×1
+- Fuzzing Perl/XS modules with AFL · ×1
+- Fuzzing Survey · ×1
+- Fuzzing Survey AAA Show Stats · ×1
+- Fuzzing arbitrary functions in ELF binaries · ×1
+- Fuzzing capstone using AFL persistent mode · ×1
+- Fuzzing for Software Security Testing and Quality Assurance · ×1
+- Fuzzing projects with american fuzzy lop · ×1
+- Fuzzing software · ×1
+- Fuzzing the Office Ecosystem · ×1
+- Fuzzing the OpenSSH daemon using AFL · ×1
+- Fuzzing the PHP Interpreter via Dataflow Fusion · ×1
+- Fuzzing the Windows Kernel · ×1
+- Fuzzing with AFL · ×1
+- Fuzzing with AFL is an Art · ×1
+- Fuzzing with Code Fragments · ×1
+- Fuzzing with FOE · ×1
+- Fuzzing with Peach Part 1 · ×1
+- Fuzzing with Peach Part 2 · ×1
+- Fuzzing with Spike · ×1
+- Fuzzing with Spike to find overflows · ×1
+- Fuzzing workflows · ×1
+- Fuzzing-Survey · ×1
+- FuzzingLabs Academy · ×1
+- GPL-3.0 license · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Grammar-based whitebox fuzzing · ×1
+- Gray Hat Python by Justin Seitz · ×1
+- Grey-box Concolic Testing on Binary Code · ×1
+- Greybox Fuzzing of Distributed Systems · ×1
+- Guided Fuzzing with Driller · ×1
+- Healthcare · ×1
+- Heng Yin · ×1
+- How Heartbleed could've been found · ×1
+- How to Use Fuzzing in Security Research · ×1
+- How to fuzz a server with American Fuzzy Lop · ×1
+- Hunting For Bugs With AFL 101 · ×1
+- Hunting for bugs in VirtualBox · ×1
+- INTRO TO AMERICAN FUZZY LOP · ×1
+- Immunity Debugger · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intent-aware Fuzzing for Android Hardened Application · ×1
+- Interesting bugs and resources at fuzzing project · ×1
+- Introduction to Anti-Fuzzing · ×1
+- Issues 1 · ×1
+- Issues 216 · ×1
+- Ivan Fratric · ×1
+- Jesse Hertz and Tim Newsham of nccgroup · ×1
+- KAIST-Softsec Lab · ×1
+- Large Language Model guided Protocol Fuzzing · ×1
+- MS Office file format documentation · ×1
+- MTF-Storm:a high performance fuzzer for Modbus/TCP · ×1
+- Maksim Shudrak · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Marcel Böhme · ×1
+- Metasploit Framework · ×1
+- Michal Zalewski · ×1
+- Microsvuln / Awesome-AFL · ×1
+- Modern Binary Exploitation · ×1
+- NYU Poly Course videos · ×1
+- Name · ×1
+- Nautilus 2.0 · ×1
+- Nemanja Mijailovic · ×1
+- Network Protocol Fuzzers · ×1
+- Newer version of Rehepapp · ×1
+- Nonprofits · ×1
+- Not all bytes are equal · ×1
+- Notifications · ×1
+- Offensive Computer Security · ×1
+- Omaid Faizyar · ×1
+- Open Source Fuzzing Tools · ×1
+- Open Source Fuzzing Tools by by Gadi Evron and Noam Rathaus · ×1
+- Optimizing Seed Selection for Fuzzing · ×1
+- PDF Test Corpus from Mozilla · ×1
+- Partners · ×1
+- Peach Fuzzer Introductionh · ×1
+- Please refer the guidelines at contributing.md for details · ×1
+- Predecessor-aware Directed Greybox Fuzzing · ×1
+- Predictive Context-sensitive Fuzzing · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Program Environment Fuzzing · ×1
+- Program-Adaptive Mutational Fuzzing · ×1
+- Projects · ×1
+- Prompt Fuzzing for Fuzz Driver Generation · ×1
+- Protocol State Fuzzing of TLS Implementations · ×1
+- Pull Request · ×1
+- Pull requests · ×1
+- Pull requests 13 · ×1
+- Pull requests 2 · ×1
+- Pull requests 91 · ×1
+- RAM disks and saving your SSD from AFL Fuzzing · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Regression Greybox Fuzzing · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Rohan Padhye · ×1
+- Rohan Padhye of UC-Berkeley · ×1
+- Root Cause Analysis of the Crash during Fuzzing · ×1
+- Root cause analysis of integer flow · ×1
+- SSLab of Georgia Tech University · ×1
+- Scheduling Black-box Mutational Fuzzing · ×1
+- Sebastian Österlund · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Segfaulting Python with afl-fuzz · ×1
+- Shellphish Fuzzer · ×1
+- Shellphish team of University of Santa Barbara · ×1
+- Show Stats · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Slides-ISSTA-2020 · ×1
+- Small and medium teams · ×1
+- SoftSec Lab · ×1
+- SoftSec Lab. at KAIST · ×1
+- SoftSec-KAIST · ×1
+- Software Exploit Development · ×1
+- Star 0 · ×1
+- Star 1k · ×1
+- Star 231 · ×1
+- Starting fuzz with AFL · ×1
+- Startups · ×1
+- Stateful Greybox Fuzzing · ×1
+- Status · ×1
+- Super Awesome Fuzzing · ×1
+- Support Customer support · ×1
+- Symbolic Execution SAT and SMT Solvers · ×1
+- Syssec lab of Ruhr university of germany · ×1
+- Systematic Fuzzing and Testing of TLS Libraries · ×1
+- Systems and Network Security Group at VU Amsterdam · ×1
+- Tags · ×1
+- Taint-based directed whitebox fuzzing · ×1
+- Taming compiler fuzzers · ×1
+- Terms · ×1
+- The Art · ×1
+- The Fuzzing Book · ×1
+- The Importance of Fuzzing...Emulators? · ×1
+- Thuan Pham · ×1
+- Tim Blazytko · ×1
+- Tools Cloud Fuzzers · ×1
+- Towards Generic Database Management System Fuzzing · ×1
+- Towards Smart Contract Fuzzing on GPU · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tutorials and Blogs · ×1
+- Valentin Manès aka Jilyac · ×1
+- Vegard Nossum · ×1
+- Videos NYU Poly Course videos · ×1
+- View all files · ×1
+- Vulnerable Applications · ×1
+- Want to Contribute? · ×1
+- Why GitHub · ×1
+- WineAFLplusplusDEMO · ×1
+- Youtube Playlist of various fuzzing talks and presentations · ×1
+- afl-compiler-fuzzer · ×1
+- afl-pin by van Hauser run AFL with pintool · ×1
+- afl_random_favored · ×1
+- aflplusplus_frida · ×1
+- aflplusplus_qemu · ×1
+- aflplusplus_um_parallel · ×1
+- aflplusplus_um_prioritize · ×1
+- aflplusplus_um_prioritize_75 · ×1
+- aflplusplus_um_random · ×1
+- aflplusplus_um_random_75 · ×1
+- aflpp_random_default · ×1
+- aflpp_random_no_favs · ×1
+- aflpp_random_wrs · ×1
+- aflpp_random_wrs_rf · ×1
+- aflpp_random_wrs_rf_rp · ×1
+- aflpp_random_wrs_rp · ×1
+- aflsmart_plusplus · ×1
+- and these awesome people · ×1
+- autofz · ×1
+- awesome · ×1
+- centipede_function_filter · ×1
+- code-of-conduct.md · ×1
+- contribution guideline · ×1
+- contribution guidelines · ×1
+- cpuu · ×1
+- css · ×1
+- data · ×1
+- eclipser_aflplusplus · ×1
+- fonts · ×1
+- force-directed graph layout algorithm · ×1
+- frida-js-afl-instr · ×1
+- frida-js-afl-instr by Andrea Fioraldi · ×1
+- fuzzer · ×1
+- fuzzing · ×1
+- fuzzing-framework · ×1
+- fuzzing-survey.org/ · ×1
+- fuzzolic_aflplusplus_fuzzy · ×1
+- fuzzolic_aflplusplus_z3 · ×1
+- genealogy-database · ×1
+- gitattributes · ×1
+- github/ workflows · ×1
+- honggfuzz_um_parallel · ×1
+- honggfuzz_um_prioritize · ×1
+- honggfuzz_um_prioritize_75 · ×1
+- honggfuzz_um_random · ×1
+- honggfuzz_um_random_75 · ×1
+- http://synthesis.to/papers/NDSS19-Redqueen.pdf · ×1
+- http://www.carolemieux.com/fairfuzz-ase18.pdf · ×1
+- http://www.carolemieux.com/perffuzz-issta2018.pdf · ×1
+- https://abiondo.me/2018/09/21/improving-afl-qemu-mode/ · ×1
+- https://arxiv.org/abs/1803.01307 · ×1
+- https://arxiv.org/abs/1807.05620 · ×1
+- https://arxiv.org/pdf/1906.07327.pdf · ×1
+- https://cs.berkeley.edu/~rohanpadhye/files/zest-issta19.pdf · ×1
+- https://dl.acm.org/doi/10.1145/3360600 · ×1
+- https://files.fuzzing-project.org/ · ×1
+- https://fuzzing-survey.org · ×1
+- https://mboehme.github.io/paper/CCS16.pdf · ×1
+- https://mboehme.github.io/paper/CCS17.pdf · ×1
+- https://mijailovic.net/2019/01/03/sharpfuzz/ · ×1
+- https://packetstormsecurity.com/files/tags/exploit/ · ×1
+- https://thuanpv.github.io/publications/AFLNet_ICST20.pdf · ×1
+- https://thuanpv.github.io/publications/TSE19_aflsmart.pdf · ×1
+- https://www.cs.ucr.edu/~heng/pubs/afl-sensitive.pdf · ×1
+- https://www.cs.vu.nl/~giuffrida/papers/vuzzer-ndss-2017.pdf · ×1
+- https://www.ee.oulu.fi/research/ouspg/Fuzzers · ×1
+- https://www.exploit-db.com · ×1
+- https://www.jiliac.com/files/ankou-icse2020.pdf · ×1
+- https://www.usenix.org/system/files/sec19-blazytko.pdf · ×1
+- https://www.usenix.org/system/files/woot19-paper_maier.pdf · ×1
+- iOS Hacker's Handbook · ×1
+- images · ×1
+- index.html · ×1
+- js · ×1
+- kleefl by julieeen Seeding fuzzers with symbolic execution · ×1
+- libFuzzer Tutorial · ×1
+- libFuzzer Workshop · ×1
+- libafl_libfuzzer · ×1
+- nvmrc · ×1
+- parent directory · ×1
+- pre-print of our survey · ×1
+- pythia_effect_bb · ×1
+- script.py · ×1
+- scripts · ×1
+- symcc_afl_single · ×1
+- symcc_aflplusplus · ×1
+- symcc_aflplusplus_single · ×1
+- symqemu_aflplusplus · ×1
+- this · ×1
+- van Hauser · ×1
+- visualization · ×1
+

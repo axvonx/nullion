@@ -1,0 +1,51 @@
+# Missed-guess triage: dns-record-type.md (2026-12-06)
+
+## dns-record-type · Name a DNS record type
+
+- AXFR (×1): **to the Inbox** as AXFR (leak): Registered in the IANA DNS RR TYPE registry as type 252, though it is a zone-transfer query type rather than a stored record.
+- DNS basics (×1): not an answer: A general topic, not a DNS record type.
+- DNSSEC Trust Anchor History Service (×1): not an answer: A service, not a DNS record type.
+- DNS_TYPE_A 0x0001 (×1): the model's name 'A' is already in the bank: The A record, IANA TYPE 1, is the most widely known record type.
+- DNS_TYPE_AAAA 0x001C (×1): the model's name 'AAAA' is already in the bank: The IPv6 address record, IANA TYPE 28, is widely known.
+- DNS_TYPE_AFSDB 0x0012 (×1): the model's name 'AFSDB' is already in the bank: AFS database location record, IANA TYPE 18, registered (RFC 1183) but fairly obscure.
+- DNS_TYPE_ATMA 0x0022 (×1): the model's name 'ATMA' is already in the bank: ATM address record, IANA TYPE 34, registered but very rarely encountered.
+- DNS_TYPE_CNAME 0x0005 (×1): the model's name 'CNAME' is already in the bank: The canonical name (alias) record, IANA TYPE 5, is one of the most common record types.
+- DNS_TYPE_DHCID 0x0031 (×1): the model's name 'DHCID' is already in the bank: DHCP identifier record, IANA TYPE 49 (RFC 4701), rarely recalled.
+- DNS_TYPE_DNAME 0x0027 (×1): the model's name 'DNAME' is already in the bank: Delegation name record, IANA TYPE 39 (RFC 6672), known mainly to DNS specialists.
+- DNS_TYPE_DNSKEY 0x0030 (×1): the model's name 'DNSKEY' is already in the bank: DNSSEC public key record, IANA TYPE 48, commonly known among DNS-aware players.
+- DNS_TYPE_DS 0x002B (×1): the model's name 'DS' is already in the bank: Delegation signer record, IANA TYPE 43, a DNSSEC record fairly rare outside DNSSEC knowledge.
+- DNS_TYPE_HINFO 0x000D (×1): the model's name 'HINFO' is already in the bank: Host information record, IANA TYPE 13, registered but rarely used and seldom recalled.
+- DNS_TYPE_ISDN 0x0014 (×1): the model's name 'ISDN' is already in the bank: ISDN address record, IANA TYPE 20, obscure and very rarely recalled.
+- DNS_TYPE_KEY 0x0019 (×1): the model's name 'KEY' is already in the bank: Original DNSSEC key record, IANA TYPE 25, now obsolete and rarely recalled.
+- DNS_TYPE_LOC 0x001D (×1): the model's name 'LOC' is already in the bank: Location record, IANA TYPE 29 (RFC 1876), registered but rarely recalled.
+- DNS_TYPE_MB 0x0007 (×1): the model's name 'MB' is already in the bank: Mailbox record, IANA TYPE 7, experimental and very rarely recalled.
+- DNS_TYPE_MD 0x0003 (×1): the model's name 'MD' is already in the bank: Mail destination record, IANA TYPE 3, obsolete and very rarely recalled.
+- DNS_TYPE_MF 0x0004 (×1): the model's name 'MF' is already in the bank: Mail forwarder record, IANA TYPE 4, obsolete and very rarely recalled.
+- DNS_TYPE_MG 0x0008 (×1): the model's name 'MG' is already in the bank: Mail group record, IANA TYPE 8, experimental and very rarely recalled.
+- DNS_TYPE_MINFO 0x000E (×1): the model's name 'MINFO' is already in the bank: Mailbox information record, IANA TYPE 14, obsolete and rarely recalled.
+- DNS_TYPE_MR 0x0009 (×1): the model's name 'MR' is already in the bank: Mail rename record, IANA TYPE 9, experimental and very rarely recalled.
+- DNS_TYPE_MX 0x000F (×1): the model's name 'MX' is already in the bank: The mail exchanger record, IANA TYPE 15, is one of the most common record types.
+- DNS_TYPE_NAPTR 0x0023 (×1): the model's name 'NAPTR' is already in the bank: Naming authority pointer record, IANA TYPE 35, registered but fairly rare outside telecom and SIP contexts.
+- DNS_TYPE_NS 0x0002 (×1): the model's name 'NS' is already in the bank: The name server record, IANA TYPE 2, is among the most widely known record types.
+- DNS_TYPE_NSEC 0x002F (×1): the model's name 'NSEC' is already in the bank: NSEC is DNS RR type 47 (0x2F) in the IANA registry, used for DNSSEC authenticated denial of existence.
+- DNS_TYPE_NSEC3 0x0032 (×1): the model's name 'NSEC3' is already in the bank: NSEC3 is DNS RR type 50 (0x32) in the IANA registry, a hashed DNSSEC denial-of-existence record.
+- DNS_TYPE_NULL 0x000A (×1): the model's name 'NULL' is already in the bank: NULL is DNS RR type 10 (0x0A) in the IANA registry, an experimental record type with arbitrary data.
+- DNS_TYPE_NXT 0x001E (×1): the model's name 'NXT' is already in the bank: NXT is DNS RR type 30 (0x1E) in the IANA registry, an obsolete DNSSEC precursor to NSEC.
+- DNS_TYPE_PTR 0x000C (×1): the model's name 'PTR' is already in the bank: PTR is DNS RR type 12 (0x0C) in the IANA registry, used for reverse DNS lookups.
+- DNS_TYPE_RP 0x0011 (×1): the model's name 'RP' is already in the bank: RP is DNS RR type 17 (0x11) in the IANA registry, the Responsible Person record.
+- DNS_TYPE_RRSIG 0x002E (×1): the model's name 'RRSIG' is already in the bank: RRSIG is DNS RR type 46 (0x2E) in the IANA registry, carrying DNSSEC signatures over record sets.
+- DNS_TYPE_RT 0x0015 (×1): the model's name 'RT' is already in the bank: RT is DNS RR type 21 (0x15) in the IANA registry, the Route Through record.
+- DNS_TYPE_SIG 0x0018 (×1): the model's name 'SIG' is already in the bank: SIG is DNS RR type 24 (0x18) in the IANA registry, the obsolete DNSSEC signature record superseded by RRSIG.
+- DNS_TYPE_SOA 0x0006 (×1): the model's name 'SOA' is already in the bank: SOA is DNS RR type 6 (0x06) in the IANA registry, the start-of-authority record for a zone.
+- DNS_TYPE_SRV 0x0021 (×1): the model's name 'SRV' is already in the bank: SRV is DNS RR type 33 (0x21) in the IANA registry, locating services by host and port.
+- DNS_TYPE_TLSA 0x0034 (×1): the model's name 'TLSA' is already in the bank: TLSA is DNS RR type 52 (0x34) in the IANA registry, binding TLS certificates to DNS names (DANE).
+- DNS_TYPE_TXT 0x0010 (×1): the model's name 'TXT' is already in the bank: TXT is DNS RR type 16 (0x10) in the IANA registry, holding arbitrary text data.
+- DNS_TYPE_WKS 0x000B (×1): the model's name 'WKS' is already in the bank: WKS is DNS RR type 11 (0x0B) in the IANA registry, the well-known services record.
+- DNS_TYPE_X25 0x0013 (×1): the model's name 'X25' is already in the bank: X25 is DNS RR type 19 (0x13) in the IANA registry, mapping a name to an X.25 PSDN address.
+- DOA over DNS (×1): not an answer: Names a DOA-over-DNS approach or draft, not a registered RR type name (its record type is DOA).
+- Host Identity Protocol (×1): not an answer: Names a protocol, not a DNS RR type; its record type is HIP.
+- IANA SSHFP RR parameters registry (×1): not an answer: Names a registry document, not a resource record type.
+- IXFR (×1): not an answer: Incremental zone transfer is a query type (QTYPE), not a resource record type.
+- MAILA (×1): not an answer: MAILA is an obsolete query-only meta-type (QTYPE), not a resource record type.
+- MAILB (×1): not an answer: MAILB is an obsolete query-only meta-type (QTYPE), not a resource record type.
+- PTR Resource Record (×1): the model's name 'PTR' is already in the bank: PTR is DNS RR type 12 (0x0C) in the IANA registry, used for reverse DNS lookups.

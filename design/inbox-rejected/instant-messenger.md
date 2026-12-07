@@ -5,3 +5,43 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-11-30
 
 - IRCv3 (suggested: heisenbug) — IRCv3 is an extension spec set for IRC, not separate answer.
+
+## 2026-12-07
+
+- IRCv3 (suggested: race) — IRCv3 is an extension spec of IRC, not a separate messenger; unclear.
+- AnyEvent::XMPP (suggested: heisenbug) — Perl XMPP library, not a messenger.
+- DJabberd (suggested: heisenbug) — DJabberd is an XMPP server, out of scope.
+- IRC Galleria (suggested: heisenbug) — Finnish social network, not primarily messaging.
+- QuakeNet (suggested: race) — QuakeNet is an IRC network, not a messenger product.
+- Rizon (suggested: heisenbug) — Rizon is an IRC network, not a messenger.
+- SMS (suggested: npe) — SMS as a standard is out of scope.
+- Telepathy (suggested: race) — Telepathy is a framework for building messengers, not a messenger.
+- Undernet (suggested: heisenbug) — Undernet is an IRC network, not a messenger.
+- UnrealIRCd (suggested: heisenbug) — UnrealIRCd is an IRC server, out of scope.
+- Yo (suggested: race) — Yo sent a single 'Yo' notification; not a real messenger.
+- psyced (suggested: heisenbug) — psyced is a server/chat daemon, not a client.
+- AXMPP (suggested: heisenbug) — AXMPP is an XMPP library, out of scope.
+- Heello (suggested: heisenbug) — Heello was a microblogging social network, not a messenger.
+- Spring.me (suggested: heisenbug) — Spring.me (Formspring) was a Q&A social network, not a messenger.
+
+## 2026-12-07
+
+- Multimedia Messaging Service (suggested: leak) — MMS standard is out of scope
+- Oracle Communications Instant Messaging Server | Oracle Communications IM Server (suggested: heisenbug) — IM server software
+- Pontarius XMPP (suggested: heisenbug) — XMPP library
+- QXmpp | Qxmpp [ 18 ] [ better source needed ] (suggested: heisenbug) — XMPP library
+- StropheCappuccino (suggested: heisenbug) — XMPP library
+- Twisted Words (suggested: heisenbug) — Python library
+- Ubiety XMPP Core (suggested: heisenbug) — XMPP library
+- Waher Networking (suggested: heisenbug) — Networking library
+- XMPP-FTW (suggested: race) — XMPP library
+- aioxmpp (suggested: race) — Python XMPP library
+- dojox.xmpp (suggested: heisenbug) — JavaScript library
+- go-sendxmpp (suggested: heisenbug) — CLI send tool, not a messenger
+- irssi-xmpp (suggested: race) — Plugin for irssi
+- jabberd 1.x (suggested: race) — IM server software
+- jabberd 2.x (suggested: race) — IM server software
+- libpurple (suggested: heisenbug) — Library that builds messengers
+- Slixmpp (suggested: heisenbug) — Slixmpp is an XMPP library, not a messenger; libraries are out of scope.
+- TVTAG (suggested: heisenbug) — TVTAG is a TV check-in social app, not an instant messenger.
+- XMPP client (suggested: leak) — Generic descriptive phrase, not a named messenger.

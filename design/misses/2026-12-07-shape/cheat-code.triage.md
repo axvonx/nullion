@@ -1,0 +1,583 @@
+# Missed-guess triage: cheat-code.md (2026-12-07)
+
+## cheat-code · Name a video game cheat code
+
+- 8ing/Raizing (×1): not an answer: A video game developer, not a cheat code.
+- AMAZON (×1): not an answer: A technology and retail company, not a cheat code.
+- ANDROID (×1): not an answer: A mobile operating system, not a cheat code.
+- APPLE (×1): not an answer: A technology company, not a cheat code.
+- ASKMOJO (×1): not an answer: A website feature name, not a cheat code.
+- About us (×1): not an answer: A website navigation link, not a cheat code.
+- Accessibility (×1): not an answer: A software or website feature, not a cheat code.
+- Activision (×1): not an answer: A video game publisher, not a cheat code.
+- Adventure Games (×1): not an answer: A video game genre, not a cheat code.
+- Advertise (×1): not an answer: A website navigation link, not a cheat code.
+- Ahoerstemeier (×1): not an answer: A user handle, not a cheat code.
+- Akumajou Special (×1): not an answer: Part of a video game title, not a cheat code.
+- Anime (×1): not an answer: An animation medium, not a cheat code.
+- Another Top 10 Famous Cheats In Video Games (×1): not an answer: An article or video title, not a cheat code.
+- Anticipated (×1): not an answer: A website category or tag, not a cheat code.
+- AphoenixnamedBOB (×1): not an answer: A user handle, not a cheat code.
+- Apostrophe (×1): not an answer: A punctuation mark, not a cheat code.
+- Asymmetric Publications (×1): not an answer: A video game studio, not a cheat code.
+- Australia (×1): not an answer: A country, not a cheat code.
+- Available on the App Store (×1): not an answer: An app store badge text, not a cheat code.
+- BETS (×1): not an answer: A website section label, not a cheat code.
+- Bets (×1): not an answer: A website section label, not a cheat code.
+- Blog (×1): not an answer: A website section label, not a cheat code.
+- COMMUNITY (×1): not an answer: A website navigation link, not a cheat code.
+- COVER STORIES (×1): not an answer: A website section label, not a cheat code.
+- Callum Janes (×1): not an answer: A person's name or wiki contributor, not a video game cheat code.
+- Canada (×1): not an answer: A country name, not a video game cheat code.
+- CaptainMurphy (×1): not an answer: A username or wiki editor, not a video game cheat code.
+- Careers (×1): not an answer: A website navigation label, not a video game cheat code.
+- Castlevania (×1): not an answer: A video game title and series, not a cheat code.
+- Castlevania Chronicles (×1): not an answer: A video game title, not a cheat code.
+- Categories (×1): not an answer: A wiki navigation label, not a video game cheat code.
+- Celeb (×1): not an answer: A media category label, not a video game cheat code.
+- Channels MsMojo (×1): not an answer: A media channel reference, not a video game cheat code.
+- CmdrObot (×1): not an answer: A bot or username, not a video game cheat code.
+- Combination (×1): not an answer: A generic word, not a named video game cheat code.
+- Comic (×1): not an answer: A generic medium or category name, not a video game cheat code.
+- Complex Chinese (×1): not an answer: A regional media brand or language label, not a video game cheat code.
+- Complex MENA (×1): not an answer: A regional media brand, not a video game cheat code.
+- Complexcon (×1): not an answer: A cultural event name, not a video game cheat code.
+- Copyrights (×1): not an answer: A website footer link, not a video game cheat code.
+- Corporate (×1): not an answer: A website navigation label, not a video game cheat code.
+- Current revision (×1): not an answer: A wiki interface label, not a video game cheat code.
+- Dance Dance Revolution 2ndMIX (×1): not an answer: A video game title, not a cheat code.
+- Dance Dance Revolution 3rd Mix (×1): not an answer: A video game title, not a cheat code.
+- Dance Dance Revolution EXTREME (×1): not an answer: A video game title, not a cheat code.
+- Dance Dance Revolution ULTRAMIX (×1): not an answer: A video game title, not a cheat code.
+- Detana!! Twinbee (×1): not an answer: A video game title, not a cheat code.
+- Deutsch (×1): not an answer: A language name, not a video game cheat code.
+- Dooly00000 (×1): not an answer: A username, not a video game cheat code.
+- DrumMania (×1): not an answer: DrumMania is a Konami arcade rhythm game, not a cheat code.
+- DuoDeathscyther 02 (×1): not an answer: This appears to be a username or Gundam reference rather than a video game cheat code.
+- English (×1): not an answer: English is a language name, not a cheat code.
+- Erekrose (×1): not an answer: This appears to be a username or character name rather than a video game cheat code.
+- Español (×1): not an answer: Español is a language name, not a cheat code.
+- Events (×1): not an answer: Events is a generic site or wiki navigation term, not a cheat code.
+- Exclusive (×1): not an answer: Exclusive is a generic word, not a video game cheat code.
+- Exclusive! (×1): not an answer: Exclusive! is a generic label, not a video game cheat code.
+- Facebook (×1): not an answer: Facebook is a social media platform, not a video game cheat code.
+- Famicom Disk System (×1): not an answer: The Famicom Disk System is a console peripheral, not a cheat code.
+- Famicom/NES (×1): not an answer: Famicom/NES refers to Nintendo's 8-bit home console, not a cheat code.
+- Famicom/NES/Wii Virtual Console (×1): not an answer: This refers to video game platforms, not a cheat code.
+- Family Style (×1): not an answer: Family Style is not a known video game cheat code.
+- Featured content (×1): not an answer: Featured content is a wiki navigation label, not a cheat code.
+- Film (×1): not an answer: Film is a media category, not a video game cheat code.
+- Forgot Password? (×1): not an answer: Forgot Password? is a standard web login link, not a video game cheat code.
+- Français (×1): not an answer: Français is a language name, not a cheat code.
+- GBA (×1): not an answer: GBA is an abbreviation for the Game Boy Advance console, not a cheat code.
+- GNU Free Documentation License (×1): not an answer: The GNU Free Documentation License is a copyright license, not a cheat code.
+- Game Boy Advance (×1): not an answer: Game Boy Advance is a handheld console, not a cheat code.
+- GameCube (×1): not an answer: GameCube is a home video game console, not a cheat code.
+- Gear Up (×1): not an answer: Gear Up is not a known video game cheat code.
+- GetMojo (×1): not an answer: GetMojo is not a known video game cheat code.
+- Gradius Galaxies (×1): not an answer: Gradius Galaxies is a shoot-'em-up video game, not a cheat code.
+- Gradius IV Fukkatsu (×1): not an answer: Gradius IV Fukkatsu is an arcade shoot-'em-up video game, not a cheat code.
+- Gradius-themed (×1): not an answer: Descriptive phrase rather than a cheat code.
+- HelmsC1978 (×1): not an answer: Appears to be a username, not a cheat code.
+- Hi-Tech Expressions (×1): not an answer: A video game publisher, not a cheat code.
+- Home (×1): not an answer: Generic word or navigation label, not a cheat code.
+- I'm O.K (×1): not an answer: Not a recognized video game cheat code.
+- Insaniquarium (×1): not an answer: A video game title, not a cheat code.
+- Instagram (×1): not an answer: A social media platform, not a cheat code.
+- International Superstar Soccer Deluxe (×1): not an answer: A video game title, not a cheat code.
+- Italiano (×1): not an answer: A language name, not a cheat code.
+- JOBS (×1): not an answer: Not a notable video game cheat code.
+- Japanese (×1): not an answer: A language name, not a cheat code.
+- Jenn xD (×1): not an answer: Appears to be a username, not a cheat code.
+- Jim Jones Receives Honorary Doctorate of Philosophy (×1): not an answer: Unrelated phrase, not a cheat code.
+- Johnny Reynolds (×1): not an answer: A person's name or username, not a cheat code.
+- Join or sign in (×1): not an answer: Website UI text, not a cheat code.
+- Kid Klown in Night Mayor World (×1): not an answer: A video game title, not a cheat code.
+- Kingdom of Loathing (×1): not an answer: A video game title, not a cheat code.
+- Konami Collector's Series (×1): not an answer: A video game compilation, not a cheat code.
+- Legend of the Mystical Ninja (×1): not an answer: A video game title, not a cheat code.
+- Lightdarkness (×1): not an answer: Appears to be a username, not a cheat code.
+- LucasArts (×1): not an answer: A video game developer and publisher, not a cheat code.
+- MSMOJO (×1): not an answer: Not a recognized video game cheat code.
+- MUSIC (×1): not an answer: Generic word, not a notable cheat code.
+- Macromedia Flash (×1): not an answer: A multimedia software platform, not a cheat code.
+- Marasmusine (×1): not an answer: Appears to be a username, not a cheat code.
+- Metal Gear Solid 2 (×1): not an answer: Metal Gear Solid 2 is a video game title, not a cheat code.
+- Metal Gear Solid 3 (×1): not an answer: Metal Gear Solid 3 is a video game title, not a cheat code.
+- Microsoft Xbox 360 (×1): not an answer: Microsoft Xbox 360 is a video game console, not a cheat code.
+- Miguel Concepcion (×1): not an answer: Miguel Concepcion is a person, not a video game cheat code.
+- Mister.Manticore (×1): not an answer: Mister.Manticore is a YouTube channel/creator, not a cheat code.
+- Misterkillboy (×1): not an answer: Misterkillboy is a username, not a video game cheat code.
+- Mojo Minute (×1): not an answer: Mojo Minute is a video series, not a cheat code.
+- MojoPlays (×1): not an answer: MojoPlays is a gaming YouTube channel, not a cheat code.
+- MojoTalks (×1): not an answer: MojoTalks is a YouTube channel/series, not a cheat code.
+- MojoTravels (×1): not an answer: MojoTravels is a travel YouTube channel, not a cheat code.
+- MsMojo (×1): not an answer: MsMojo is a YouTube channel, not a cheat code.
+- Music (×1): not an answer: Music is a generic term, not a video game cheat code.
+- MyComplex Rewards (×1): not an answer: MyComplex Rewards is a rewards program, not a cheat code.
+- NES (×1): not an answer: NES is a video game console, not a cheat code.
+- Naconkantari (×1): not an answer: Naconkantari is a username, not a video game cheat code.
+- Nagano Winter Olympics '98 (×1): not an answer: Nagano Winter Olympics '98 is a video game title, not a cheat code.
+- Namco Tales Studio (×1): not an answer: Namco Tales Studio is a game developer, not a cheat code.
+- New Arrivals (×1): not an answer: New Arrivals is a generic catalog label, not a cheat code.
+- Nintendo (×1): not an answer: Nintendo is a video game company, not a cheat code.
+- Nintendo Game Boy (×1): not an answer: Nintendo Game Boy is a handheld console, not a cheat code.
+- Nintendo Game Boy Color (×1): not an answer: Nintendo Game Boy Color is a handheld console, not a cheat code.
+- Nintendo GameCube (×1): not an answer: Nintendo GameCube is a video game console, not a cheat code.
+- Nintendo Gamecube (×1): not an answer: Nintendo Gamecube is a video game console, not a cheat code.
+- Origins (×1): not an answer: Origins is a generic word, not a specific video game cheat code.
+- PC (×1): not an answer: PC is a computing and gaming platform, not a cheat code.
+- PLAY (×1): not an answer: Website navigation text, not a video game cheat code.
+- PLAY ∨ Trivia Home (×1): not an answer: Website navigation text, not a video game cheat code.
+- POP CULTURE (×1): not an answer: A topic category, not a video game cheat code.
+- PS2 (×1): not an answer: A video game console (PlayStation 2), not a cheat code.
+- PSP (×1): not an answer: A handheld game console (PlayStation Portable), not a cheat code.
+- Parodius Da! －Shinwa kara Owarai e－ (×1): not an answer: A video game title, not a cheat code.
+- Parrothead1983 (×1): not an answer: A username or handle, not a video game cheat code.
+- Play Trivia (×1): not an answer: Website navigation text, not a video game cheat code.
+- PlayStation (×1): not an answer: A video game console brand, not a cheat code.
+- PlayStation Portable (×1): not an answer: A handheld game console, not a cheat code.
+- Please Login to Continue Reading (×1): not an answer: A website login prompt, not a video game cheat code.
+- Pop Culture (×1): not an answer: A topic category, not a video game cheat code.
+- Pop culture (×1): not an answer: A topic category, not a video game cheat code.
+- Pop-Ups (×1): not an answer: A web interface element, not a video game cheat code.
+- Portuguese (×1): not an answer: A language, not a video game cheat code.
+- PostScript (×1): not an answer: A page description language, not a video game cheat code.
+- Press Releases (×1): not an answer: A website section, not a video game cheat code.
+- Prince of Persia (×1): not an answer: A video game title, not a cheat code.
+- Public Notice (×1): not an answer: A website or legal notice, not a video game cheat code.
+- Quake 4 (×1): not an answer: A video game title, not a cheat code.
+- READ ∨ Categories Film (×1): not an answer: Website navigation text, not a video game cheat code.
+- ROKU (×1): not an answer: A streaming media device brand, not a video game cheat code.
+- Ratchet and Clank (×1): not an answer: A video game title, not a cheat code.
+- Refund Policy (×1): not an answer: A website policy link, not a video game cheat code.
+- Remembering the Celebrities Who Died in 2026 (×1): not an answer: An article headline, not a video game cheat code.
+- RobJ1981 (×1): not an answer: Username or handle, not a video game cheat code.
+- SEARCH (×1): not an answer: Website UI label, not a video game cheat code.
+- SFC (×1): not an answer: Abbreviation for Super Famicom, not a video game cheat code.
+- SHOP (×1): not an answer: Website navigation label, not a video game cheat code.
+- SNEAKERS (×1): not an answer: General noun or store category, not a video game cheat code.
+- SNES (×1): not an answer: Abbreviation for Super Nintendo Entertainment System, not a cheat code.
+- SPORTS (×1): not an answer: General category label, not a video game cheat code.
+- STYLE (×1): not an answer: General noun or category label, not a video game cheat code.
+- SUGGEST ∨ WATCHMOJO (×1): not an answer: Website UI element from WatchMojo, not a video game cheat code.
+- Salamander (×1): not an answer: A Konami arcade/console game title, not a cheat code.
+- Send (×1): not an answer: UI button label, not a video game cheat code.
+- Shipping Policy (×1): not an answer: E-commerce footer link text, not a video game cheat code.
+- Shows Anticipated (×1): not an answer: Website heading or UI text, not a video game cheat code.
+- Sign in with Facebook (×1): not an answer: Login button text, not a video game cheat code.
+- Sign in with Google (×1): not an answer: Login button text, not a video game cheat code.
+- Sign up now (×1): not an answer: Website call-to-action text, not a video game cheat code.
+- Sitemap (×1): not an answer: Website footer link, not a video game cheat code.
+- Snapchat (×1): not an answer: A social media app, not a video game cheat code.
+- Sneakers (×1): not an answer: General noun or store category, not a video game cheat code.
+- Sock of Steel359 (×1): not an answer: Username or handle, not a video game cheat code.
+- Sockatume (×1): not an answer: Username or handle, not a video game cheat code.
+- Sonicrazy (×1): not an answer: Username or handle, not a video game cheat code.
+- Spider-Man (×1): not an answer: A fictional character and game franchise, not a cheat code.
+- Sports (×1): not an answer: General category label, not a video game cheat code.
+- Squarecircleco (×1): not an answer: Username or brand name, not a video game cheat code.
+- Street Fighter 2 (×1): not an answer: This is a video game title, not a cheat code.
+- Street Fighter 2 Turbo (×1): not an answer: This is a video game title, not a cheat code.
+- Style (×1): not an answer: This is a generic word, not a video game cheat code.
+- Super Famicom/SNES (×1): not an answer: This refers to a video game console, not a cheat code.
+- Super Monkey Ball (×1): not an answer: This is a video game title, not a cheat code.
+- Support (×1): not an answer: This is a generic website section, not a cheat code.
+- TV (×1): not an answer: This is an abbreviation for television, not a cheat code.
+- Tales of Phantasia (×1): not an answer: This is a video game title, not a cheat code.
+- Teenage Mutant Ninja Turtles (×1): not an answer: This is a media franchise and game title, not a cheat code.
+- Teenage Mutant Ninja Turtles II (×1): not an answer: This is a video game title, not a cheat code.
+- Teenage Mutant Ninja Turtles III (×1): not an answer: This is a video game title, not a cheat code.
+- Teenage Mutant Ninja Turtles IV (×1): not an answer: This is a video game title, not a cheat code.
+- Terms & Conditions (×1): not an answer: This is a legal document section, not a cheat code.
+- Terms of Service (×1): not an answer: This is a legal document section, not a cheat code.
+- The 10 Most Famous Video Game Cheats Of All Time (×1): not an answer: This is an article or video title, not a cheat code.
+- The 20 Best Rappers in Their 20s Right Now (×1): not an answer: This is an article title, not a cheat code.
+- The 50 Best NBA Players Right Now (×1): not an answer: This is an article title, not a cheat code.
+- The Brothers Chaps (×1): not an answer: This refers to the creators of Homestar Runner, not a cheat code.
+- The End (×1): not an answer: This is a generic phrase, not a cheat code.
+- The Legend of Spyro (×1): not an answer: This is a video game series, not a cheat code.
+- TikTok (×1): not an answer: This is a social media platform, not a cheat code.
+- Tony Hawk's Pro Skater 2 (×1): not an answer: This is a video game title, not a cheat code.
+- Top 10 (×1): not an answer: This is a generic list heading, not a cheat code.
+- Top 10 Best God Modes in Video Games (×1): not an answer: This is an article or video title, not a cheat code.
+- Top 10 Easter Eggs HIDDEN for Video Game CHEATERS (×1): not an answer: This is an article or video title, not a cheat code.
+- Top 10 Most Hilarious Video Game CHEATS (×1): not an answer: This is a YouTube video title, not a video game cheat code.
+- Top 10 Video Game Rumors That Turned Out To Be True (×1): not an answer: This is a YouTube video title, not a video game cheat code.
+- Top 10 Video Games With the BEST Cheat Codes (×1): not an answer: This is a YouTube video title, not a video game cheat code.
+- Top 20 Games That Trolled the Cheaters And Pirates (×1): not an answer: This is a YouTube video title, not a video game cheat code.
+- Top 20 Most Brutal Punishments Given To Cheaters (×1): not an answer: This is a YouTube video title, not a video game cheat code.
+- Top 20 Most Famous Video Game Cheats Ever (×1): not an answer: This is a YouTube video title, not a video game cheat code.
+- Top 20 Video Games That Reinvented Gaming (×1): not an answer: This is a YouTube video title, not a video game cheat code.
+- Top Gun (×1): not an answer: This is a movie and video game title, not a cheat code.
+- TopX (×1): not an answer: This is a WatchMojo series name, not a video game cheat code.
+- Trivia Battles (×1): not an answer: This is a trivia series or game name, not a video game cheat code.
+- Trivia Home (×1): not an answer: This is a generic navigation label, not a video game cheat code.
+- Ty the Tasmanian Tiger 2 (×1): not an answer: This is a video game title, not a cheat code.
+- UnVeiled (×1): not an answer: This is a YouTube channel name, not a video game cheat code.
+- United Kingdom (×1): not an answer: This is a country, not a video game cheat code.
+- United States (×1): not an answer: This is a country, not a video game cheat code.
+- VERZUZ (×1): not an answer: This is a music webcast series, not a video game cheat code.
+- VS (×1): not an answer: This is a generic abbreviation for versus, not a video game cheat code.
+- Verzuz (×1): not an answer: This is a music webcast series, not a video game cheat code.
+- Video Games (×1): not an answer: This is a broad medium/topic, not a video game cheat code.
+- Video game cheating (×1): not an answer: This is a general topic, not a specific video game cheat code.
+- WATCH (×1): not an answer: This is a generic word or UI label, not a video game cheat code.
+- WATCHMOJO (×1): not an answer: This is a YouTube channel name, not a video game cheat code.
+- WM CLUB (×1): not an answer: This is a WatchMojo membership label, not a video game cheat code.
+- WM Facts (×1): not an answer: This is a WatchMojo series label, not a video game cheat code.
+- WM Myths (×1): not an answer: This is a WatchMojo series label, not a video game cheat code.
+- WM News (×1): not an answer: WM News is a news/wiki reference, not a video game cheat code.
+- WarioWare (×1): not an answer: WarioWare is a video game series, not a cheat code.
+- Watch (×1): not an answer: Watch is generic UI text, not a video game cheat code.
+- Watch Video (×1): not an answer: Watch Video is generic UI text, not a video game cheat code.
+- Watch on YouTube (×1): not an answer: Watch on YouTube is web UI text, not a video game cheat code.
+- WatchMojo UK (×1): not an answer: WatchMojo UK is a YouTube channel, not a video game cheat code.
+- WhatsApp (×1): not an answer: WhatsApp is a messaging app, not a video game cheat code.
+- Wikimedia Foundation (×1): not an answer: Wikimedia Foundation is a non-profit organization, not a video game cheat code.
+- Williams Entertainment (×1): not an answer: Williams Entertainment is a video game publisher, not a cheat code.
+- Withdraw from Contract (×1): not an answer: Withdraw from Contract is not a video game cheat code.
+- Wolfteam (×1): not an answer: Wolfteam is a video game, not a cheat code.
+- X (×1): not an answer: X is a social media platform or letter, not a named video game cheat code.
+- Xbox Live Arcade (×1): not an answer: Xbox Live Arcade is a digital distribution service, not a cheat code.
+- Xxboxx65 (×1): not an answer: Xxboxx65 looks like a username, not a video game cheat code.
+- YouTube (×1): not an answer: YouTube is a video-sharing platform, not a video game cheat code.
+- Your Privacy Choices (×1): not an answer: Your Privacy Choices is website privacy link text, not a video game cheat code.
+- Yu-Gi-Oh! GX Tag Force (×1): not an answer: Yu-Gi-Oh! GX Tag Force is a video game, not a cheat code.
+- Yu-Gi-Oh! The Falsebound Kingdom (×1): not an answer: Yu-Gi-Oh! The Falsebound Kingdom is a video game, not a cheat code.
+- Zone of the Enders (×1): not an answer: Zone of the Enders is a video game, not a cheat code.
+- aa (×1): not an answer: aa is not a known video game cheat code.
+- ab (×1): not an answer: ab is not a known video game cheat code.
+- ace (×1): not an answer: ace is not a known video game cheat code.
+- af (×1): not an answer: af is not a known video game cheat code.
+- af_2 (×1): not an answer: af_2 is not a known video game cheat code.
+- ak (×1): not an answer: ak is not a known video game cheat code.
+- al (×1): not an answer: Two-letter code (such as the Albanian language code), not a video game cheat code.
+- albanian (×1): not an answer: A language and nationality, not a video game cheat code.
+- als (×1): not an answer: A language/wiki code or medical abbreviation, not a video game cheat code.
+- am (×1): not an answer: A language code (Amharic) or common word, not a video game cheat code.
+- an (×1): not an answer: A language code (Aragonese) or English article, not a video game cheat code.
+- ang (×1): not an answer: A language code (Old English), not a video game cheat code.
+- ar (×1): not an answer: A language code (Arabic) or abbreviation for Action Replay (a cheat device, which is excluded).
+- arc (×1): not an answer: A language code (Aramaic) or common word, not a video game cheat code.
+- as (×1): not an answer: A language code (Assamese) or English word, not a video game cheat code.
+- ast (×1): not an answer: A language code (Asturian) or computing abbreviation, not a video game cheat code.
+- asv (×1): not an answer: An unrelated abbreviation, not a video game cheat code.
+- av (×1): not an answer: A language code (Avaric) or abbreviation, not a video game cheat code.
+- ay (×1): not an answer: A language code (Aymara), not a video game cheat code.
+- az (×1): not an answer: A language code (Azerbaijani), not a video game cheat code.
+- ba (×1): not an answer: A language code (Bashkir), not a video game cheat code.
+- banjo-kazooie (×1): not an answer: The name of a video game, not a cheat code.
+- bar (×1): not an answer: A language code (Bavarian) or common word, not a video game cheat code.
+- bat_smg (×1): not an answer: Not a recognized video game cheat code.
+- bcl (×1): not an answer: A language code (Central Bikol), not a video game cheat code.
+- be (×1): not an answer: A language code (Belarusian) or English word, not a video game cheat code.
+- ben (×1): not an answer: A language code (Bengali) or given name, not a video game cheat code.
+- best cheat codes (×1): not an answer: A generic search phrase rather than a specific cheat code.
+- best video game cheats (×1): not an answer: A generic search phrase rather than a specific cheat code.
+- bg (×1): not an answer: A language code (Bulgarian), not a video game cheat code.
+- bh (×1): not an answer: A language code (Bihari), not a video game cheat code.
+- bi (×1): not an answer: ISO 639-1 language code for Bislama, not a video game cheat code.
+- big5 (×1): not an answer: A Traditional Chinese character encoding, not a video game cheat code.
+- bm (×1): not an answer: ISO 639-1 language code for Bambara, not a video game cheat code.
+- bn (×1): not an answer: ISO 639-1 language code for Bengali, not a video game cheat code.
+- bo (×1): not an answer: ISO 639-1 language code for Tibetan, not a video game cheat code.
+- bpy (×1): not an answer: ISO 639-3 language code for Bishnupriya Manipuri, not a video game cheat code.
+- br (×1): not an answer: ISO 639-1 language code for Breton, not a video game cheat code.
+- bs (×1): not an answer: ISO 639-1 language code for Bosnian, not a video game cheat code.
+- bug (×1): not an answer: ISO 639-2/3 language code for Buginese (or a software defect), not a video game cheat code.
+- bxr (×1): not an answer: ISO 639-3 language code for Russia Buriat, not a video game cheat code.
+- ca (×1): not an answer: ISO 639-1 language code for Catalan, not a video game cheat code.
+- cbk_zam (×1): not an answer: Wikipedia language code for Zamboanga Chavacano, not a video game cheat code.
+- cdo (×1): not an answer: ISO 639-3 language code for Min Dong Chinese, not a video game cheat code.
+- ce (×1): not an answer: ISO 639-1 language code for Chechen, not a video game cheat code.
+- ceb (×1): not an answer: ISO 639-2/3 language code for Cebuano, not a video game cheat code.
+- cebuano (×1): not an answer: A Philippine language, not a video game cheat code.
+- ch (×1): not an answer: ISO 639-1 language code for Chamorro, not a video game cheat code.
+- charity (×1): not an answer: Not a notable video game cheat code.
+- cho (×1): not an answer: ISO 639-2/3 language code for Choctaw, not a video game cheat code.
+- chr (×1): not an answer: ISO 639-2/3 language code for Cherokee, not a video game cheat code.
+- chy (×1): not an answer: ISO 639-2/3 language code for Cheyenne, not a video game cheat code.
+- closed_zh_tw (×1): not an answer: A closed Wikipedia/Wikimedia language edition code, not a video game cheat code.
+- co (×1): not an answer: ISO 639-1 language code for Corsican, not a video game cheat code.
+- cr (×1): not an answer: ISO 639-1 language code for Cree, not a video game cheat code.
+- crh (×1): not an answer: ISO 639-2/3 language code for Crimean Tatar, not a video game cheat code.
+- cs (×1): not an answer: Two-letter language code, not a notable video game cheat code.
+- csb (×1): not an answer: Language code (Kashubian), not a notable video game cheat code.
+- cu (×1): not an answer: Language code (Church Slavonic), not a notable video game cheat code.
+- cutscene (×1): not an answer: A video game term for a non-interactive sequence, not a cheat code.
+- cv (×1): not an answer: Language code (Chuvash), not a notable video game cheat code.
+- cy (×1): not an answer: Language code (Welsh), not a notable video game cheat code.
+- cz (×1): not an answer: Country/language code, not a notable video game cheat code.
+- da (×1): not an answer: Language code (Danish), not a notable video game cheat code.
+- darby (×1): not an answer: Not a notable video game cheat code.
+- de (×1): not an answer: Language code (German), not a notable video game cheat code.
+- diq (×1): not an answer: Language code (Dimli), not a notable video game cheat code.
+- dk (×1): not an answer: Country code or Donkey Kong abbreviation, not a notable video game cheat code.
+- douay (×1): not an answer: Not a notable video game cheat code.
+- drc (×1): not an answer: Not a notable video game cheat code.
+- dsb (×1): not an answer: Language code (Lower Sorbian), not a notable video game cheat code.
+- dutch (×1): not an answer: A language/nationality, not a notable video game cheat code.
+- dv (×1): not an answer: Language code (Divehi), not a notable video game cheat code.
+- dz (×1): not an answer: Language code (Dzongkha), not a notable video game cheat code.
+- ee (×1): not an answer: Language code (Ewe), not a notable video game cheat code.
+- el (×1): not an answer: Language code (Greek), not a notable video game cheat code.
+- eml (×1): not an answer: Language code (Emiliano-Romagnolo), not a notable video game cheat code.
+- en (×1): not an answer: Language code (English), not a notable video game cheat code.
+- eo (×1): not an answer: Language code (Esperanto), not a notable video game cheat code.
+- es (×1): not an answer: Language code (Spanish), not a notable video game cheat code.
+- et (×1): not an answer: Language code (Estonian), not a notable video game cheat code.
+- eu (×1): not an answer: ISO 639-1 language code for Basque, not a video game cheat code.
+- ext (×1): not an answer: Generic abbreviation, not a video game cheat code.
+- fa (×1): not an answer: ISO 639-1 language code for Persian, not a video game cheat code.
+- ff (×1): not an answer: ISO 639-1 language code for Fulah, not a video game cheat code.
+- fi (×1): not an answer: ISO 639-1 language code for Finnish, not a video game cheat code.
+- fiu_vro (×1): not an answer: Language code for Võro, not a video game cheat code.
+- fj (×1): not an answer: ISO 639-1 language code for Fijian, not a video game cheat code.
+- fo (×1): not an answer: ISO 639-1 language code for Faroese, not a video game cheat code.
+- fr (×1): not an answer: ISO 639-1 language code for French, not a video game cheat code.
+- freestyle aerials (×1): not an answer: A skiing discipline, not a video game cheat code.
+- french (×1): not an answer: A language, not a video game cheat code.
+- frp (×1): not an answer: ISO 639-3 language code for Franco-Provençal, not a video game cheat code.
+- fur (×1): not an answer: ISO 639-2 language code for Friulian, not a video game cheat code.
+- fy (×1): not an answer: ISO 639-1 language code for Western Frisian, not a video game cheat code.
+- ga (×1): not an answer: ISO 639-1 language code for Irish, not a video game cheat code.
+- gan (×1): not an answer: ISO 639-3 language code for Gan Chinese, not a video game cheat code.
+- gb (×1): not an answer: Not a video game cheat code.
+- gb_cat (×1): not an answer: Not a video game cheat code.
+- gd (×1): not an answer: ISO 639-1 language code for Scottish Gaelic, not a video game cheat code.
+- german (×1): not an answer: A language, not a video game cheat code.
+- gk (×1): not an answer: Not a video game cheat code.
+- gk_2 (×1): not an answer: Not a video game cheat code.
+- gl (×1): not an answer: ISO 639-1 language code for Galician, not a video game cheat code.
+- glk (×1): not an answer: ISO 639-3 language code for Gilaki, not a video game cheat code.
+- gn (×1): not an answer: ISO 639-1 language code for Guarani, not a video game cheat code.
+- goldeneye (×1): not an answer: GoldenEye 007 is a video game, not a cheat code.
+- got (×1): not an answer: Not a known video game cheat code.
+- grand theft auto (×1): not an answer: Grand Theft Auto is a video game series, not a cheat code.
+- gu (×1): not an answer: Not a known video game cheat code.
+- guj (×1): not an answer: Not a known video game cheat code.
+- gv (×1): not an answer: Not a known video game cheat code.
+- ha (×1): not an answer: Not a known video game cheat code.
+- hak (×1): not an answer: Not a known video game cheat code.
+- haw (×1): not an answer: Not a known video game cheat code.
+- he (×1): not an answer: Not a known video game cheat code.
+- hebrew (×1): not an answer: Hebrew is a language, not a video game cheat code.
+- here is a large collection (×1): not an answer: Not a video game cheat code.
+- hi (×1): not an answer: Not a known video game cheat code.
+- hif (×1): not an answer: Not a known video game cheat code.
+- ho (×1): not an answer: Not a known video game cheat code.
+- hr (×1): not an answer: Not a known video game cheat code.
+- hsb (×1): not an answer: Not a known video game cheat code.
+- ht (×1): not an answer: Not a known video game cheat code.
+- hu (×1): not an answer: Not a known video game cheat code.
+- hy (×1): not an answer: Not a known video game cheat code.
+- hz (×1): not an answer: Not a known video game cheat code.
+- ia (×1): not an answer: Not a known video game cheat code.
+- id (×1): not an answer: Not a standalone video game cheat code.
+- id_tb (×1): not an answer: Not a known video game cheat code.
+- ie (×1): not an answer: Not a known video game cheat code.
+- ig (×1): not an answer: ISO 639-1 language code for Igbo, not a video game cheat code.
+- ii (×1): not an answer: ISO 639-1 language code for Sichuan Yi, not a video game cheat code.
+- ik (×1): not an answer: ISO 639-1 language code for Inupiaq, not a video game cheat code.
+- ilo (×1): not an answer: ISO 639-2 language code for Iloko, not a video game cheat code.
+- in (×1): not an answer: Deprecated ISO 639-1 language code for Indonesian (or English preposition), not a video game cheat code.
+- in_tr (×1): not an answer: Locale/corpus identifier, not a video game cheat code.
+- io (×1): not an answer: ISO 639-1 language code for Ido, not a video game cheat code.
+- is (×1): not an answer: ISO 639-1 language code for Icelandic, not a video game cheat code.
+- it (×1): not an answer: ISO 639-1 language code for Italian, not a video game cheat code.
+- iu (×1): not an answer: ISO 639-1 language code for Inuktitut, not a video game cheat code.
+- ja (×1): not an answer: ISO 639-1 language code for Japanese, not a video game cheat code.
+- jbo (×1): not an answer: ISO 639-2 language code for Lojban, not a video game cheat code.
+- jp (×1): not an answer: Country/region code for Japan, not a video game cheat code.
+- jv (×1): not an answer: ISO 639-1 language code for Javanese, not a video game cheat code.
+- ka (×1): not an answer: ISO 639-1 language code for Georgian, not a video game cheat code.
+- kaa (×1): not an answer: ISO 639-2 language code for Kara-Kalpak, not a video game cheat code.
+- kab (×1): not an answer: ISO 639-2 language code for Kabyle, not a video game cheat code.
+- kg (×1): not an answer: ISO 639-1 language code for Kongo, not a video game cheat code.
+- ki (×1): not an answer: ISO 639-1 language code for Kikuyu, not a video game cheat code.
+- kj (×1): not an answer: ISO 639-1 language code for Kuanyama, not a video game cheat code.
+- kjv20 (×1): not an answer: Bible corpus/version identifier, not a video game cheat code.
+- kjvlarge (×1): not an answer: Bible corpus/version identifier, not a video game cheat code.
+- kk (×1): not an answer: ISO 639-1 language code for Kazakh, not a video game cheat code.
+- kl (×1): not an answer: ISO 639-1 language code for Kalaallisut, not a video game cheat code.
+- km (×1): not an answer: ISO 639-1 language code for Khmer, not a video game cheat code.
+- kn (×1): not an answer: ISO 639-1 code for Kannada, not a video game cheat code.
+- ko (×1): not an answer: ISO 639-1 code for Korean, not a video game cheat code.
+- korean (×1): not an answer: Name of a language, not a video game cheat code.
+- kr (×1): not an answer: ISO 639-1 code for Kanuri, not a video game cheat code.
+- ks (×1): not an answer: ISO 639-1 code for Kashmiri, not a video game cheat code.
+- ksh (×1): not an answer: ISO 639-3 code for Kölsch (or the KornShell), not a video game cheat code.
+- ku (×1): not an answer: ISO 639-1 code for Kurdish, not a video game cheat code.
+- kv (×1): not an answer: ISO 639-1 code for Komi, not a video game cheat code.
+- kw (×1): not an answer: ISO 639-1 code for Cornish, not a video game cheat code.
+- ky (×1): not an answer: ISO 639-1 code for Kyrgyz, not a video game cheat code.
+- la (×1): not an answer: ISO 639-1 code for Latin, not a video game cheat code.
+- lad (×1): not an answer: ISO 639-3 code for Ladino, not a video game cheat code.
+- lb (×1): not an answer: ISO 639-1 code for Luxembourgish, not a video game cheat code.
+- lbe (×1): not an answer: ISO 639-3 code for Lak, not a video game cheat code.
+- lg (×1): not an answer: ISO 639-1 code for Ganda, not a video game cheat code.
+- li (×1): not an answer: ISO 639-1 code for Limburgish, not a video game cheat code.
+- lij (×1): not an answer: ISO 639-3 code for Ligurian, not a video game cheat code.
+- lmo (×1): not an answer: ISO 639-3 code for Lombard, not a video game cheat code.
+- ln (×1): not an answer: ISO 639-1 code for Lingala, not a video game cheat code.
+- lo (×1): not an answer: ISO 639-1 code for Lao, not a video game cheat code.
+- lt (×1): not an answer: ISO 639-1 code for Lithuanian, not a video game cheat code.
+- lug (×1): not an answer: ISO 639-3 code for Ganda, not a video game cheat code.
+- lv (×1): not an answer: ISO 639-1 code for Latvian, not a video game cheat code.
+- maori (×1): not an answer: Name of a language, not a video game cheat code.
+- map_bms (×1): not an answer: Wikimedia language code for Banyumasan, not a video game cheat code.
+- mar (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mdf (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mg (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mh (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mi (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mk (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- ml (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mn (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mo (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mr (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- ms (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mt (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mus (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- my (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- myv (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- mzn (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- na (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- nah (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- nap (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- nba jam (×1): not an answer: NBA Jam is a video game, not a cheat code.
+- nds (×1): not an answer: Not a video game cheat code (appears to be a language code or console abbreviation).
+- nds_nl (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- ne (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- new (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- ng (×1): not an answer: Not a video game cheat code (appears to be a language code).
+- nl (×1): not an answer: Not a recognized video game cheat code or password.
+- nn (×1): not an answer: Not a recognized video game cheat code or password.
+- no (×1): not an answer: Not a recognized video game cheat code or password.
+- nonprofit (×1): not an answer: Not a recognized video game cheat code or password.
+- nov (×1): not an answer: Not a recognized video game cheat code or password.
+- nrm (×1): not an answer: Not a recognized video game cheat code or password.
+- nv (×1): not an answer: Not a recognized video game cheat code or password.
+- ny (×1): not an answer: Not a recognized video game cheat code or password.
+- oc (×1): not an answer: Not a recognized video game cheat code or password.
+- om (×1): not an answer: Not a recognized video game cheat code or password.
+- or (×1): not an answer: Not a recognized video game cheat code or password.
+- os (×1): not an answer: Not a recognized video game cheat code or password.
+- pa (×1): not an answer: Not a recognized video game cheat code or password.
+- pag (×1): not an answer: Not a recognized video game cheat code or password.
+- pam (×1): not an answer: Not a recognized video game cheat code or password.
+- pap (×1): not an answer: Not a recognized video game cheat code or password.
+- pdc (×1): not an answer: Not a recognized video game cheat code or password.
+- pi (×1): not an answer: Not a recognized video game cheat code or password.
+- pih (×1): not an answer: Not a recognized video game cheat code or password.
+- pl (×1): not an answer: Not a recognized video game cheat code or password.
+- pms (×1): not an answer: Not a recognized video game cheat code or password.
+- pn (×1): not an answer: Not a recognized video game cheat code or password.
+- po (×1): not an answer: Not a recognized video game cheat code or password.
+- previous list (×1): not an answer: Not a recognized video game cheat code or password.
+- ps (×1): not an answer: Not a recognized video game cheat code or password.
+- pt (×1): not an answer: ISO 639-1 language code for Portuguese, not a video game cheat code.
+- qu (×1): not an answer: ISO 639-1 language code for Quechua, not a video game cheat code.
+- rm (×1): not an answer: ISO 639-1 language code for Romansh, not a video game cheat code.
+- rmy (×1): not an answer: ISO 639-3 language code for Vlax Romani, not a video game cheat code.
+- rn (×1): not an answer: ISO 639-1 language code for Kirundi, not a video game cheat code.
+- ro (×1): not an answer: ISO 639-1 language code for Romanian, not a video game cheat code.
+- roa_rup (×1): not an answer: Wikimedia language code for Aromanian, not a video game cheat code.
+- roa_tara (×1): not an answer: Wikimedia language code for Tarantino, not a video game cheat code.
+- ru (×1): not an answer: ISO 639-1 language code for Russian, not a video game cheat code.
+- ru_sib (×1): not an answer: Wikimedia language code for Siberian, not a video game cheat code.
+- rumanian (×1): not an answer: A language name spelling, not a video game cheat code.
+- rw (×1): not an answer: ISO 639-1 language code for Kinyarwanda, not a video game cheat code.
+- sa (×1): not an answer: ISO 639-1 language code for Sanskrit, not a video game cheat code.
+- sah (×1): not an answer: ISO 639-2/3 language code for Sakha (Yakut), not a video game cheat code.
+- sc (×1): not an answer: ISO 639-1 language code for Sardinian, not a video game cheat code.
+- scn (×1): not an answer: ISO 639-2/3 language code for Sicilian, not a video game cheat code.
+- sco (×1): not an answer: ISO 639-2/3 language code for Scots, not a video game cheat code.
+- sd (×1): not an answer: ISO 639-1 language code for Sindhi, not a video game cheat code.
+- se (×1): not an answer: ISO 639-1 language code for Northern Sami, not a video game cheat code.
+- searchcom (×1): not an answer: Not a recognized video game cheat code.
+- sg (×1): not an answer: ISO 639-1 language code for Sango, not a video game cheat code.
+- sh (×1): not an answer: ISO 639-1 language code for Serbo-Croatian, not a video game cheat code.
+- si (×1): not an answer: ISO 639-1 language code for Sinhala, not a video game cheat code.
+- simple (×1): not an answer: Wikimedia subdomain code for Simple English Wikipedia, not a video game cheat code.
+- sk (×1): not an answer: ISO 639-1 language code for Slovak, not a video game cheat code.
+- sl (×1): not an answer: ISO 639-1 language code for Slovene, not a video game cheat code.
+- sm (×1): not an answer: ISO 639-1 language code for Samoan, not a video game cheat code.
+- sn (×1): not an answer: ISO 639-1 language code for Shona, not a video game cheat code.
+- so (×1): not an answer: ISO 639-1 language code for Somali, not a video game cheat code.
+- sonic the hedgehog (×1): not an answer: A video game series and character, not a cheat code.
+- sp (×1): not an answer: Not a notable video game cheat code.
+- spanish (×1): not an answer: A language, not a video game cheat code.
+- sq (×1): not an answer: ISO 639-1 language code for Albanian, not a video game cheat code.
+- sr (×1): not an answer: ISO 639-1 language code for Serbian, not a video game cheat code.
+- srn (×1): not an answer: ISO 639-2 language code for Sranan Tongo, not a video game cheat code.
+- ss (×1): not an answer: ISO 639-1 language code for Swati, not a video game cheat code.
+- st (×1): not an answer: ISO 639-1 language code for Southern Sotho, not a video game cheat code.
+- starcraft (×1): not an answer: A video game title, not a cheat code.
+- stq (×1): not an answer: ISO 639-3 language code for Saterland Frisian, not a video game cheat code.
+- su (×1): not an answer: ISO 639-1 language code for Sundanese, not a video game cheat code.
+- sv (×1): not an answer: ISO 639-1 language code for Swedish, not a video game cheat code.
+- sw (×1): not an answer: ISO 639-1 language code for Swahili, not a video game cheat code.
+- swedish (×1): not an answer: A language, not a video game cheat code.
+- szl (×1): not an answer: ISO 639-3 language code for Silesian, not a video game cheat code.
+- ta (×1): not an answer: ISO 639-1 language code for Tamil, not a video game cheat code.
+- tagalog (×1): not an answer: A language, not a video game cheat code.
+- tax-deductible (×1): not an answer: An ordinary English adjective, not a video game cheat code.
+- te (×1): not an answer: ISO 639-1 language code for Telugu, not a video game cheat code.
+- test (×1): not an answer: A generic word, not a notable video game cheat code.
+- tet (×1): not an answer: ISO 639-2 language code for Tetum, not a video game cheat code.
+- tg (×1): not an answer: ISO 639-1 language code for Tajik, not a video game cheat code.
+- th (×1): not an answer: ISO 639-1 language code for Thai, not a video game cheat code.
+- ti (×1): not an answer: ISO 639-1 language code for Tigrinya, not a video game cheat code.
+- title sequence (×1): not an answer: A game's opening sequence, not a cheat code.
+- tk (×1): not an answer: ISO 639-1 language code for Turkmen, not a video game cheat code.
+- tl (×1): not an answer: ISO 639-1 language code for Tagalog, not a video game cheat code.
+- tlh (×1): not an answer: ISO 639-2 language code for Klingon, not a video game cheat code.
+- tn (×1): not an answer: ISO 639-1 language code for Tswana, not a video game cheat code.
+- to (×1): not an answer: ISO 639-1 language code for Tonga, not a video game cheat code.
+- tokipona (×1): not an answer: A constructed language (Toki Pona), not a video game cheat code.
+- top 10 (×1): not an answer: A ranking list label, not a video game cheat code.
+- tpi (×1): not an answer: ISO 639-2 language code for Tok Pisin, not a video game cheat code.
+- tr (×1): not an answer: ISO 639-1 language code for Turkish, not a video game cheat code.
+- ts (×1): not an answer: ISO 639-1 language code for Tsonga, not a video game cheat code.
+- tt (×1): not an answer: ISO 639-1 language code for Tatar, not a video game cheat code.
+- tum (×1): not an answer: ISO 639-2 language code for Tumbuka, not a video game cheat code.
+- tw (×1): not an answer: ISO 639-1 language code for Twi, not a video game cheat code.
+- ty (×1): not an answer: ISO 639-1 language code for Tahitian, not a video game cheat code.
+- udm (×1): not an answer: ISO 639-2 language code for Udmurt, not a video game cheat code.
+- ug (×1): not an answer: ISO 639-1 language code for Uyghur, not a video game cheat code.
+- uk (×1): not an answer: ISO 639-1 language code for Ukrainian, not a video game cheat code.
+- uma_nt (×1): not an answer: Not a recognized video game cheat code.
+- ur (×1): not an answer: ISO 639-1 language code for Urdu, not a video game cheat code.
+- uz (×1): not an answer: ISO 639-1 language code for Uzbek, not a video game cheat code.
+- ve (×1): not an answer: ISO 639-1 language code for Venda, not a video game cheat code.
+- vec (×1): not an answer: ISO 639-3 language code for Venetian, not a video game cheat code.
+- vg (×1): not an answer: Not a notable video game cheat code.
+- vi (×1): not an answer: Text editor and ISO 639-1 language code for Vietnamese, not a video game cheat code.
+- vls (×1): not an answer: ISO 639-3 language code for West Flemish, not a video game cheat code.
+- vo (×1): not an answer: ISO 639-1 language code for Volapük, not a video game cheat code.
+- vt (×1): not an answer: Not a notable video game cheat code.
+- vulgate (×1): not an answer: A Latin translation of the Bible, not a video game cheat code.
+- wa (×1): not an answer: ISO 639-1 language code for Walloon, not a video game cheat code.
+- war (×1): not an answer: A common English word and ISO 639-2 code, not a video game cheat code.
+- watchmojo (×1): not an answer: A YouTube media channel, not a video game cheat code.
+- web (×1): not an answer: Refers to the World Wide Web or World English Bible, not a video game cheat code.
+- webster (×1): not an answer: Refers to Webster's dictionary or Bible translation, not a video game cheat code.
+- weymouth (×1): not an answer: Refers to the Weymouth New Testament, not a video game cheat code.
+- wo (×1): not an answer: ISO 639-1 language code for Wolof, not a video game cheat code.
+- wuu (×1): not an answer: ISO 639-3 language code for Wu Chinese, not a video game cheat code.
+- xal (×1): not an answer: ISO 639-3 language code for Kalmyk, not a video game cheat code.
+- xh (×1): not an answer: ISO 639-1 language code for Xhosa, not a video game cheat code.
+- xho_2 (×1): not an answer: A corpus/language identifier for Xhosa, not a video game cheat code.
+- yi (×1): not an answer: ISO 639-1 language code for Yiddish, not a video game cheat code.
+- yo (×1): not an answer: ISO 639-1 language code for Yoruba, not a video game cheat code.
+- youngs (×1): not an answer: Refers to Young's Literal Translation of the Bible, not a video game cheat code.
+- za (×1): not an answer: ISO 639-1 language code for Zhuang, not a video game cheat code.
+- zea (×1): not an answer: ISO 639-3 language code for Zealandic, not a video game cheat code.
+- zh (×1): not an answer: ISO 639-1 language code for Chinese, not a video game cheat code.
+- zh_classical (×1): not an answer: A language/wiki code for Classical Chinese, not a video game cheat code.
+- zh_min_nan (×1): not an answer: This is a Wikimedia/ISO language code for Min Nan Chinese, not a video game cheat code.
+- zh_yue (×1): not an answer: This is a Wikimedia/ISO language code for Yue Chinese (Cantonese), not a video game cheat code.
+- zu (×1): not an answer: This is the ISO 639-1 language code for Zulu, not a video game cheat code.
+- zu_2 (×1): not an answer: This appears to be a variant of the Zulu language code rather than a known video game cheat code.

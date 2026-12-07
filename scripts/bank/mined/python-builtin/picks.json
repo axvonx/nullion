@@ -1,0 +1,15 @@
+{
+ "womm_candidates": [
+  "memoryview",
+  "frozenset",
+  "NotImplemented",
+  "Ellipsis",
+  "__debug__"
+ ],
+ "bitflip_candidates": [
+  "__debug__",
+  "BaseExceptionGroup",
+  "PythonFinalizationError",
+  "EncodingWarning"
+ ]
+}

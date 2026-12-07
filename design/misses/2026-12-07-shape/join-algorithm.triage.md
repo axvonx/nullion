@@ -1,0 +1,83 @@
+# Missed-guess triage: join-algorithm.md (2026-12-07)
+
+## join-algorithm · Name a join algorithm
+
+- < prev (×1): not an answer: Page navigation text, not an algorithm.
+- A Gentle (×1): not an answer: Fragment of page text, not an algorithm.
+- About (×1): not an answer: Website navigation text, not an algorithm.
+- Accessibility (×1): not an answer: Website navigation text, not an algorithm.
+- Advanced search (×1): not an answer: Website UI text, not an algorithm.
+- Atri Rudra (×1): not an answer: A researcher's name, not an algorithm.
+- Audio Summary (×1): not an answer: Page text, not an algorithm.
+- Author (×1): not an answer: Page text, not an algorithm.
+- Christopher Re (×1): not an answer: A researcher's name, not an algorithm.
+- Christopher Ré (×1): not an answer: A researcher's name, not an algorithm.
+- Cite as: (×1): not an answer: Page text, not an algorithm.
+- Contact (×1): not an answer: Website navigation text, not an algorithm.
+- Copyright (×1): not an answer: Page text, not an algorithm.
+- DBLP (×1): not an answer: A bibliography database, not a join algorithm.
+- Disable MathJax (×1): not an answer: Page UI text, not an algorithm.
+- Google Scholar (×1): not an answer: A search service, not an algorithm.
+- HTML (×1): not an answer: A markup language, not an algorithm.
+- Hung Q. Ngo (×1): not an answer: A researcher's name, not an algorithm.
+- ISSN (×1): not an answer: A serial numbering standard, not an algorithm.
+- Institution (×1): not an answer: Generic page text, not an algorithm.
+- Join (×1): not an answer: The generic operation, not a named algorithm.
+- Learn more about arXivLabs (×1): not an answer: Page text, not an algorithm.
+- LogicBlox system (×1): not an answer: A database system, not a join algorithm.
+- Operational Status (×1): not an answer: Page text, not an algorithm.
+- Privacy (×1): not an answer: Website navigation text, not an algorithm.
+- S2CID (×1): not an answer: It is Semantic Scholar's corpus ID scheme, not a join algorithm.
+- SciX (×1): not an answer: It is an astrophysics literature search platform, not a join algorithm.
+- Search (×1): not an answer: It is a generic word, not a named join algorithm.
+- Semantic Scholar (×1): not an answer: It is an academic search engine, not a join algorithm.
+- Skip to main content (×1): not an answer: It is page navigation text, not an algorithm.
+- Subjects: (×1): not an answer: It is page label text, not an algorithm.
+- Submit (×1): not an answer: It is a button label, not an algorithm.
+- Subscribe (×1): not an answer: It is a button label, not an algorithm.
+- TeX Source (×1): not an answer: It is page link text, not an algorithm.
+- This list may not reflect recent changes (×1): not an answer: It is page disclaimer text, not an algorithm.
+- Topic (×1): not an answer: It is a generic word, not an algorithm.
+- Venue (×1): not an answer: It is a generic word, not an algorithm.
+- View PDF (×1): not an answer: It is page link text, not an algorithm.
+- What are Influence Flowers? (×1): not an answer: It is a question about a research visualisation tool, not a join algorithm.
+- What are Smart Citations? (×1): not an answer: It is a question about a citation feature, not a join algorithm.
+- What is CORE? (×1): not an answer: It is an open-access research aggregator, not a join algorithm.
+- What is CatalyzeX? (×1): not an answer: It is a site that links papers to code, not a join algorithm.
+- What is Connected Papers? (×1): not an answer: It is a paper-graph visualisation tool, not a join algorithm.
+- What is DagsHub? (×1): not an answer: It is an ML project hosting platform, not a join algorithm.
+- What is GotitPub? (×1): not an answer: It is a research paper platform, not a join algorithm.
+- What is Huggingface? (×1): not an answer: It is an ML model hub company, not a join algorithm.
+- What is Litmaps? (×1): not an answer: It is a literature mapping tool, not a join algorithm.
+- What is MathJax? (×1): not an answer: It is a JavaScript maths rendering library, not a join algorithm.
+- What is Replicate? (×1): not an answer: It is an ML model hosting service, not a join algorithm.
+- What is ScienceCast? (×1): not an answer: It is a research video and paper site, not a join algorithm.
+- What is Spaces? (×1): not an answer: Not a join algorithm; it is a question-style phrase, not a name for one.
+- What is TXYZ.AI? (×1): not an answer: A website or company name, not a join algorithm.
+- What is alphaXiv? (×1): not an answer: A paper-discussion website, not a join algorithm.
+- What is the Explorer? (×1): not an answer: Not a join algorithm; a generic or unrelated name.
+- Which authors of this paper are endorsers? (×1): not an answer: A question from arXiv page text, not a join algorithm.
+- Worst-case Optimal Join Algorithms (×1): **to the Inbox** as Worst-case optimal join (race): The prompt explicitly accepts worst-case-optimal joins; this is the plural form of that class.
+- Worst-case optimal join algorithm (×1): the model's name 'Worst-case optimal join' is **in the Inbox only: still rejected in play**: The prompt explicitly accepts worst-case-optimal joins; this is that class named in singular.
+- algorithm (×1): not an answer: A generic word, not a named join algorithm.
+- arXiv (×1): not an answer: A preprint repository, not a join algorithm.
+- arXiv:1310.3314 (×1): not an answer: A paper identifier, not an algorithm name.
+- arXiv:1310.3314v2 (×1): not an answer: A paper identifier with version suffix, not an algorithm name.
+- bibtex (×1): not an answer: A bibliography format, not a join algorithm.
+- category (×1): not an answer: A generic arXiv label, not a join algorithm.
+- cs (×1): not an answer: An arXiv subject prefix, not a join algorithm.
+- cs.DS (×1): not an answer: An arXiv category code, not a join algorithm.
+- doi (×1): not an answer: An identifier system, not a join algorithm.
+- e-matching (×1): not an answer: A pattern-matching technique for e-graphs, not a relational join algorithm.
+- https://doi.org/10.48550/arXiv.1310.3314 (×1): not an answer: A URL to a paper, not an algorithm name.
+- listing (×1): not an answer: Generic page text, not a join algorithm.
+- major funders (×1): not an answer: Page text, not a join algorithm.
+- member institutions (×1): not an answer: Page text, not a join algorithm.
+- new (×1): not an answer: A generic word, not a join algorithm.
+- next > (×1): not an answer: A pagination control label, not a join algorithm.
+- recent (×1): not an answer: A generic word, not a join algorithm.
+- relational joins (×1): not an answer: A general topic, not a named join algorithm.
+- v1 (×1): not an answer: A version label, not a join algorithm.
+- view email (×1): not an answer: A UI or page action, not a join algorithm.
+- view license (×1): not an answer: A UI or page action, not a join algorithm.
+- worst-case (×1): the model's name 'Worst-case optimal join' is **in the Inbox only: still rejected in play**: A truncated form of the accepted worst-case-optimal join family, such as Generic Join or Leapfrog Triejoin.

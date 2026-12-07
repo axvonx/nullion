@@ -1,0 +1,422 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## tech-flop · Name a tech product flop
+- 20th century · ×1
+- 21st century · ×1
+- 3Com’s Audrey. Image courtesy of Retro Thing · ×1
+- 64-bit · ×1
+- 6502A · ×1
+- AMD64 · ×1
+- AT&T · ×1
+- About · ×1
+- About AdChoices · ×1
+- About Us · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Add Computerworld as a Preferred Source in Google Search · ×1
+- Advertise · ×1
+- All Features · ×1
+- Analytics · ×1
+- Android · ×1
+- Apple · ×1
+- Apple Lisa. Image courtesy of Stan Sieler · ×1
+- Apple Newton. Image courtesy of Retro Thing · ×1
+- Artificial Intelligence · ×1
+- Augmented Reality · ×1
+- Australia · ×1
+- BASIC · ×1
+- Blame · ×1
+- Blog · ×1
+- Blogs · ×1
+- Book Excerpt · ×1
+- BrandPosts · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- Buyer’s Guides · ×1
+- By Industry Healthcare · ×1
+- CC ShareAlike · ×1
+- CIO · ×1
+- COPY · ×1
+- CP/M · ×1
+- CSO · ×1
+- Careers · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Cloud Computing · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- ColecoVision · ×1
+- Collaboration Software · ×1
+- Commercial Content · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compute! for the PC and PCjr · ×1
+- Computers and Peripherals · ×1
+- Consumer Electronics Show · ×1
+- Contact · ×1
+- Continuum · ×1
+- Cookie Policy · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Copyright Notice · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Data Center · ×1
+- David Haskin · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- E-commerce Software · ×1
+- E3 2017 · ×1
+- E3 2018 · ×1
+- Editorial Ethics Policy · ×1
+- Emerging Technology · ×1
+- Engadget · ×1
+- Enterprise Applications · ×1
+- Enterprise Buyer’s Guides · ×1
+- Enterprise Technology Flops · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Facebook · ×1
+- Features · ×1
+- Federal Communications Commission · ×1
+- Financial services · ×1
+- Foundry Careers · ×1
+- Frank Hayes · ×1
+- GB · ×1
+- GFDL · ×1
+- Generative AI · ×1
+- Germany · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google News · ×1
+- Government · ×1
+- Healthcare · ×1
+- Hewlett-Packard · ×1
+- Home · ×1
+- How-To · ×1
+- Hybrid and Remote Work · ×1
+- IA-64 · ×1
+- IBM · ×1
+- IBM PC · ×1
+- IDC · ×1
+- ISBN · ×1
+- IT Leadership · ×1
+- IT Management · ×1
+- IT Operations · ×1
+- In the beginning · ×1
+- India · ×1
+- Industry · ×1
+- InfoWorld · ×1
+- Insights · ×1
+- Integrations · ×1
+- International Data Group · ×1
+- Issues 11 · ×1
+- KB · ×1
+- Korea · ×1
+- LCD · ×1
+- Latest · ×1
+- LinkedIn · ×1
+- List of commercial failures in video games · ×1
+- Lotus Development Corporation · ×1
+- MB · ×1
+- MS-DOS · ×1
+- MSN TV · ×1
+- Macintosh · ×1
+- Macworld · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Member Preferences · ×1
+- Microsoft · ×1
+- Mobile · ×1
+- NBC · ×1
+- Netherlands · ×1
+- Network World · ×1
+- Networking · ×1
+- New Zealand · ×1
+- News · ×1
+- Newsletters · ×1
+- Nonprofits · ×1
+- Office Suites · ×1
+- Open Source · ×1
+- OpenContent License · ×1
+- Operating Systems · ×1
+- Opinion · ×1
+- Osborne Computer Corporation · ×1
+- PA-RISC · ×1
+- PC AT · ×1
+- PC DOS 2.1 · ×1
+- PC Data · ×1
+- PC XT · ×1
+- PIM · ×1
+- Partners · ×1
+- Podcasts · ×1
+- Poland · ×1
+- PowerBook · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Privacy Settings · ×1
+- Productivity Software · ×1
+- Projects · ×1
+- Pull requests 4 · ×1
+- QNX · ×1
+- RAM · ×1
+- RFI · ×1
+- RadioShack · ×1
+- Raw · ×1
+- Read full bio · ×1
+- Reload · ×1
+- Reprints · ×1
+- Resource center · ×1
+- Resources · ×1
+- Resources Learn & Connect Documentation · ×1
+- Retro Thing · ×1
+- SCSI · ×1
+- Search · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Shark Bait · ×1
+- Show external content from podigee.com · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and Medium Business · ×1
+- Small and medium teams · ×1
+- Smartphones · ×1
+- Sony DAT player. Image courtesy of Retro Thing · ×1
+- Sony Reader · ×1
+- Sony Reader. Image courtesy of Sony · ×1
+- Spain · ×1
+- Stan Sieler · ×1
+- Startups · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Sweden · ×1
+- Synertek · ×1
+- TI-99/4 · ×1
+- TI-99/4A · ×1
+- TI-990 · ×1
+- TMS9900 · ×1
+- TechCrunch · ×1
+- Terms · ×1
+- Terms of Service · ×1
+- The Myth of the Paperless Office · ×1
+- The Pets.com spokespuppet · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- URL · ×1
+- USB · ×1
+- United Kingdom · ×1
+- United States · ×1
+- Universal Windows Platform · ×1
+- University of California · ×1
+- Vendors and Providers · ×1
+- Videos · ×1
+- View remainder of file in raw view · ×1
+- Vintage hype from the PointCast Network · ×1
+- When Cable Went Qubist · ×1
+- Why GitHub · ×1
+- Wikipedia entry for e-books · ×1
+- Windows · ×1
+- Wired News backtracked · ×1
+- YouTube · ×1
+- Your California Privacy Rights · ×1
+- Your Votes Tallied · ×1
+- acrylic glass · ×1
+- action adventure · ×1
+- action role-playing game · ×1
+- action-adventure · ×1
+- action-adventure game · ×1
+- active matrix · ×1
+- adding missing items · ×1
+- adventure game · ×1
+- backward compatible with · ×1
+- barcode reader · ×1
+- barcodes · ×1
+- battery of consumer complaints · ×1
+- beat 'em up · ×1
+- bit-slice · ×1
+- break even · ×1
+- cannibalizing · ×1
+- capacitive touch · ×1
+- cassette tape · ×1
+- chic · ×1
+- chiclet keyboard · ×1
+- citation needed · ×1
+- cite book · ×1
+- clipboard · ×1
+- cloud computing · ×1
+- codyogden · ×1
+- command-line interface · ×1
+- commercial disappointments · ×1
+- commercial failures · ×1
+- compatibility with the IBM PC · ×1
+- copy protection · ×1
+- copy-and-paste · ×1
+- cover story · ×1
+- crunch time · ×1
+- cult following · ×1
+- cult games · ×1
+- cutting and pasting · ×1
+- daisy-chained · ×1
+- daisy-chaining · ×1
+- daisy-wheel printer · ×1
+- data cassettes · ×1
+- david_haskin · ×1
+- dedicated to the video display · ×1
+- design language · ×1
+- development hell · ×1
+- digital collectible card game · ×1
+- dot-com bubble · ×1
+- double-density · ×1
+- double-sided · ×1
+- endless runner · ×1
+- esports · ×1
+- extraction shooter · ×1
+- fairy tale · ×1
+- feature phones · ×1
+- fighting game · ×1
+- fighting games · ×1
+- file servers · ×1
+- fire sale · ×1
+- first-person shooter · ×1
+- flame wars · ×1
+- floppy drives · ×1
+- free to play · ×1
+- free-to-play · ×1
+- gamers · ×1
+- general managers · ×1
+- graphic violence · ×1
+- graphical user interface · ×1
+- handheld · ×1
+- hardware · ×1
+- heavy metal music · ×1
+- hero shooter · ×1
+- https://www.podigee.com/en/about/privacy · ×1
+- iMac G3 · ×1
+- iMac G4 · ×1
+- iPad 2 · ×1
+- immersive sim · ×1
+- impairment loss · ×1
+- in a 2005 article · ×1
+- incomplete · ×1
+- infrared · ×1
+- instruction set architecture · ×1
+- introduce links · ×1
+- joystick ports · ×1
+- killedbygoogle · ×1
+- killer application · ×1
+- lead-acid batteries · ×1
+- levels · ×1
+- link · ×1
+- link to it · ×1
+- lithium-ion battery · ×1
+- live service · ×1
+- live service game · ×1
+- live service games · ×1
+- live-service game · ×1
+- local area network · ×1
+- manga series · ×1
+- megapixel · ×1
+- memory · ×1
+- menu bar · ×1
+- microprocessors · ×1
+- microtransactions · ×1
+- minicomputers · ×1
+- mobile operating system · ×1
+- modems · ×1
+- movie of the same name · ×1
+- multiplayer online game · ×1
+- multitasking · ×1
+- near-field communication · ×1
+- netbook · ×1
+- network interface controllers · ×1
+- non-game · ×1
+- oendan · ×1
+- off-color humor · ×1
+- one of the worst video games of all time · ×1
+- ongoing video game crash · ×1
+- orphan · ×1
+- out of print · ×1
+- part of the frenzy · ×1
+- personal digital assistants · ×1
+- phablets · ×1
+- phosphor · ×1
+- pixels · ×1
+- platform · ×1
+- podigee.com · ×1
+- portable computer · ×1
+- poster child · ×1
+- preemptive multitasking · ×1
+- printed circuit boards · ×1
+- profanity · ×1
+- pull-down menus · ×1
+- pulp magazines · ×1
+- puzzle video game · ×1
+- raid · ×1
+- random number generation · ×1
+- real time strategy · ×1
+- real-time · ×1
+- real-time strategy · ×1
+- real-time strategy game · ×1
+- region free · ×1
+- related articles · ×1
+- remade · ×1
+- restructuring · ×1
+- reviews Taking the Droid on the road Nov 13 · ×1
+- rhythm game · ×1
+- rotoscoped · ×1
+- sequel · ×1
+- short-circuit · ×1
+- side-scrolling · ×1
+- sidecars · ×1
+- smartphones · ×1
+- soft launched · ×1
+- software · ×1
+- speech balloons · ×1
+- spiritual successor · ×1
+- spreadsheet · ×1
+- static random-access memory · ×1
+- stealth · ×1
+- tablet computer · ×1
+- tethering · ×1
+- the ill-fated ocean liner · ×1
+- thermal runaway · ×1
+- third title · ×1
+- third-person · ×1
+- three-dimensional graphics · ×1
+- trackball · ×1
+- turn-based tactics · ×1
+- tweeted · ×1
+- urban legend · ×1
+- vector game · ×1
+- video game · ×1
+- video game crash of 1983 · ×1
+- video game industry · ×1
+- virtual assistant · ×1
+- virtually all major appliance vendors · ×1
+- vote on the next page · ×1
+- vote on which is the biggest tech flop · ×1
+- web page · ×1
+- woke · ×1
+- word processor · ×1
+- x86 · ×1
+- © 2026 FoundryCo · ×1
+

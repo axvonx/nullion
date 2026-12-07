@@ -1,0 +1,406 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## display-technology · Name a display technology
+- 0XhtwBpMtA8C · ×1
+- 16K resolution · ×1
+- 32K resolution · ×1
+- 3D display · ×1
+- 3D lookup table · ×1
+- 3D television · ×1
+- 4K resolution · ×1
+- 5K resolution · ×1
+- 960H · ×1
+- ALiS · ×1
+- AMOLED display · ×1
+- Active matrix · ×1
+- Active-Matrix Organic light-emitting diode · ×1
+- Addressing modes · ×1
+- After Dark · ×1
+- Alternate lighting of surfaces · ×1
+- Always-on display · ×1
+- Amate Trema micrantha · ×1
+- Analog display connectors · ×1
+- Andotrope · ×1
+- Animal skin Parchment · ×1
+- Aperture grille · ×1
+- Archived · ×1
+- Aspect ratio · ×1
+- Audification · ×1
+- Audio and video interfaces and connectors · ×1
+- Auditory displays · ×1
+- Autostereoscopy · ×1
+- Bamboo and wooden slips · ×1
+- Bas-relief · ×1
+- Billboards · ×1
+- Birch bark · ×1
+- Black Widow · ×1
+- Black level · ×1
+- Blue Phase · ×1
+- Blue only mode · ×1
+- Book Codex · ×1
+- Borassus · ×1
+- Broadcast reference monitor · ×1
+- Broussonetia papyrifera · ×1
+- Burst dimming · ×1
+- CEA-861 · ×1
+- CRT front projection · ×1
+- Carbon nanotubes · ×1
+- Carrier objects · ×1
+- CastAR · ×1
+- Cathode-ray tube display · ×1
+- Cathode-ray tubes · ×1
+- China Girl · ×1
+- Choosing an IT device · ×1
+- Chroma dots · ×1
+- Clay tablet · ×1
+- Color Light Output · ×1
+- Color emission and control · ×1
+- Color television · ×1
+- Comparison of CRT · ×1
+- Comparison of display technology · ×1
+- Computer monitor · ×1
+- Computer-generated holography · ×1
+- Control display unit · ×1
+- Corypha umbraculifera · ×1
+- Cross-cockpit collimated display · ×1
+- Current generation · ×1
+- Curved screen · ×1
+- Cyperus papyrus · ×1
+- Dark mode · ×1
+- Destination sign · ×1
+- Dial · ×1
+- Digital Light Processing display · ×1
+- Digital display connectors · ×1
+- Digital imaging · ×1
+- Digital microshutter display · ×1
+- Digital paper · ×1
+- Direct view display · ×1
+- Display Reparatur · ×1
+- Display Technologies · ×1
+- Display addressing scheme · ×1
+- Display aspect ratio · ×1
+- Display capabilities · ×1
+- Display contrast · ×1
+- Display devices · ×1
+- Display lag · ×1
+- Display modes of observation · ×1
+- Display resolution · ×1
+- Display size · ×1
+- Display tech ­ nology · ×1
+- Display technology · ×1
+- Display technology companies · ×1
+- DisplayID · ×1
+- Dots per inch · ×1
+- Driving modes · ×1
+- Dual input · ×1
+- EBeam · ×1
+- EDID · ×1
+- EPLaR · ×1
+- Earcon · ×1
+- Editing help · ×1
+- Eggcrate · ×1
+- Eight-segment display · ×1
+- Electrochromism · ×1
+- Electroluminescent Quantum Dots · ×1
+- Electroluminescent wire · ×1
+- Electromechanical Flip-dot · ×1
+- Electronic flight instrument system · ×1
+- Electronic media · ×1
+- Electronic paper E Ink · ×1
+- Electronic paper technology · ×1
+- Electronic shelf label · ×1
+- Electronic visual display · ×1
+- Electronic visual displays · ×1
+- Electronics portal · ×1
+- Electrophoresis · ×1
+- Em · ×1
+- Enduring · ×1
+- Epiphany Eyewear · ×1
+- Extended Display Identification Data · ×1
+- FTIR · ×1
+- Feature connector · ×1
+- Ferro ­ electric LCD · ×1
+- Fiber-optic · ×1
+- Ficus aurea · ×1
+- Film-type patterned retarder · ×1
+- Flat panel display · ×1
+- Flat-panel display · ×1
+- Flexible display · ×1
+- Flexible displays · ×1
+- Flexible organic light-emitting diode · ×1
+- Flicker · ×1
+- Flicker-free · ×1
+- Flight information display system · ×1
+- Flight instruments · ×1
+- Focus-plus-context screen · ×1
+- Folding-book manuscript · ×1
+- Folding-book manuscript Streblus asper · ×1
+- Forth Dimension Displays · ×1
+- Fourteen-segment display · ×1
+- Frame rate control · ×1
+- Frankfurt · ×1
+- GND · ×1
+- Gain · ×1
+- Gamma correction · ×1
+- Geoglyph · ×1
+- Glass cockpit · ×1
+- Glasstron · ×1
+- Glossy display · ×1
+- Google Books · ×1
+- Google Contact Lens · ×1
+- Google Glass · ×1
+- Graphical user interfaces · ×1
+- Graphics hardware · ×1
+- Haptic technology · ×1
+- Head-mounted display · ×1
+- Head-mounted displays · ×1
+- Heads-up displays · ×1
+- Helmet-mounted display · ×1
+- Hemp paper · ×1
+- High Dynamic Range · ×1
+- High dynamic range · ×1
+- High-Definition Multimedia Interface · ×1
+- High-dynamic-range television · ×1
+- High-performance addressing · ×1
+- History of display technology · ×1
+- History of writing · ×1
+- Hologram · ×1
+- Hologram Computer-generated holography · ×1
+- Holographic screen · ×1
+- Hu / Shaku · ×1
+- IAC Video Wall · ×1
+- IPS panel · ×1
+- Image persistence · ×1
+- Impermanent · ×1
+- Incandescence · ×1
+- Indiglo · ×1
+- Indium tin oxide · ×1
+- Inflatable movie screen · ×1
+- Information display systems</span>"}]]}'> United States · ×1
+- Input device · ×1
+- Inscription · ×1
+- Inscription Bas-relief · ×1
+- Intaglio · ×1
+- Integrated optical phased array · ×1
+- Interactive whiteboard · ×1
+- International · ×1
+- International Community for Auditory Display · ×1
+- Israel · ×1
+- JSTOR · ×1
+- Journal of the Society for Information Display · ×1
+- Jumbotron · ×1
+- LCD crosstalk · ×1
+- LCD front-projection · ×1
+- LCD self-contained rear-projection · ×1
+- LED · ×1
+- LED art · ×1
+- LED display OLED · ×1
+- LED-backlit · ×1
+- LEDs · ×1
+- Large-screen television technology · ×1
+- Laser · ×1
+- Laser Phosphor Display · ×1
+- Laser TV · ×1
+- Laser TV Liquid crystal · ×1
+- Laser beam · ×1
+- Laser display · ×1
+- Laser-powered phosphor display · ×1
+- Layout of picture elements · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Leia · ×1
+- Light field displays · ×1
+- Light valve · ×1
+- Light-emitting diode · ×1
+- Light-emitting electrochemical cell · ×1
+- Liquid Fidelity · ×1
+- Liquid crystal · ×1
+- Liquid crystal displays · ×1
+- List of common display resolutions · ×1
+- List of flat panel display manufacturers · ×1
+- List of glossy display branding manufacturers · ×1
+- List of writing systems · ×1
+- Luidia · ×1
+- Lumus · ×1
+- MEMS · ×1
+- MEMS display IMoD · ×1
+- MPEG-4 · ×1
+- Magic lantern · ×1
+- Magic lanterns · ×1
+- Manuscript · ×1
+- Manuscript Palimpsest · ×1
+- Matte display · ×1
+- Mechanical counter · ×1
+- Medical monitors · ×1
+- Metals Intaglio · ×1
+- MicroTiles · ×1
+- Microform · ×1
+- Mobile displays · ×1
+- Mobile phone · ×1
+- Mobile phones · ×1
+- Mocmex · ×1
+- Monitor filter · ×1
+- Mono ­ chrome · ×1
+- Monoscope · ×1
+- Motion interpolation · ×1
+- Movie projector · ×1
+- Moving panorama · ×1
+- Multi-monitor · ×1
+- Multiplexed display · ×1
+- Multiscopic · ×1
+- Multiscopy · ×1
+- Nanotextured surface · ×1
+- National · ×1
+- Native resolution · ×1
+- Neon sign · ×1
+- Next generation · ×1
+- Next generation of display technology · ×1
+- Nine-segment display · ×1
+- Nixie tubes · ×1
+- Non-video · ×1
+- Notebook · ×1
+- Ola leaf · ×1
+- Open Pluggable Specification · ×1
+- Operational display system · ×1
+- Optacon · ×1
+- Optics of Liquid Crystal Displays · ×1
+- Optimum HDTV viewing distance · ×1
+- Oracle bone · ×1
+- Organic light-emitting diode display · ×1
+- Organic light-emitting transistor · ×1
+- Other · ×1
+- Other materials · ×1
+- Overhead projector · ×1
+- Palimpsest · ×1
+- Palm leaf · ×1
+- Parchment · ×1
+- Passive Displays · ×1
+- Past generation · ×1
+- Penveu · ×1
+- Petroglyph · ×1
+- Phased-array optics · ×1
+- Phosphor · ×1
+- Photographic film · ×1
+- Pimax · ×1
+- Pixel · ×1
+- Pixel shifting · ×1
+- Pixels per inch · ×1
+- Plant-based · ×1
+- Principle · ×1
+- Professional Graphics Controller · ×1
+- Progressive scan · ×1
+- Projection panel · ×1
+- Projection screen · ×1
+- Projector · ×1
+- Projectors · ×1
+- Pupillary distance · ×1
+- Q-Warrior · ×1
+- QDLED · ×1
+- Quantum dot · ×1
+- Reality Labs · ×1
+- Rear-projection display · ×1
+- Refresh rate · ×1
+- Related articles · ×1
+- Related topics · ×1
+- Reverse video · ×1
+- Rollsign · ×1
+- SID · ×1
+- Scan conversion · ×1
+- Scan line · ×1
+- Science On a Sphere · ×1
+- Screen burn-in · ×1
+- Screen goo · ×1
+- Screen protector · ×1
+- Screen reading · ×1
+- Screen-door effect · ×1
+- Screenless video · ×1
+- Screensaver · ×1
+- Screensavers · ×1
+- See-through display · ×1
+- SeeReal Technologies · ×1
+- Sensics · ×1
+- Seven-segment display character representations · ×1
+- Shadow mask · ×1
+- Silk screen effect · ×1
+- Silk text · ×1
+- Sixteen-segment display · ×1
+- Skywriting · ×1
+- Slide projector · ×1
+- Smartglasses · ×1
+- Smartphone displays · ×1
+- Soap opera effect · ×1
+- Society for Information Display · ×1
+- Sonification · ×1
+- Spatial application · ×1
+- Spatial light modulator · ×1
+- Stamping · ×1
+- Standard-dynamic-range video · ×1
+- Static media · ×1
+- Stereopticon · ×1
+- Stereoscopic · ×1
+- Stone Geoglyph · ×1
+- Streblus asper · ×1
+- Subpages of this template · ×1
+- Super AMOLED display · ×1
+- Super LCD · ×1
+- Super fine TFT · ×1
+- Swept-volume display · ×1
+- TFT · ×1
+- TMOS · ×1
+- TV · ×1
+- Tablets Clay tablet · ×1
+- Tactile electronic displays · ×1
+- Telescopic pixel display · ×1
+- Television set · ×1
+- Tell-tale · ×1
+- Text display · ×1
+- Text mode · ×1
+- Textile printing · ×1
+- Textile printing Silk text · ×1
+- Thick-film dielectric electroluminescent technology · ×1
+- Thin film transistor liquid crystal display · ×1
+- Thin-film transistor · ×1
+- Thin-film transistor display · ×1
+- This list may not reflect recent changes · ×1
+- Ticker tape · ×1
+- Time-multiplexed optical shutter · ×1
+- Transparency · ×1
+- Trema micrantha · ×1
+- Triad · ×1
+- Two-color projection · ×1
+- United States · ×1
+- University of Waterloo Stratford Campus · ×1
+- User interface · ×1
+- VF display · ×1
+- Vacuum tube displays · ×1
+- Vane display · ×1
+- Video card · ×1
+- Video displays · ×1
+- Video signal · ×1
+- Video walls · ×1
+- Virtual reality headsets · ×1
+- Visual artifacts · ×1
+- Volumetric · ×1
+- Wax tablet · ×1
+- Wayback Machine · ×1
+- Wireless display technologies · ×1
+- Writing systems · ×1
+- Written language · ×1
+- Yale LUX · ×1
+- active matrix addressing · ×1
+- adding citations to reliable sources · ×1
+- additive mixing primary colors add up to produce white light · ×1
+- digital micromirror device · ×1
+- laser-projection displays · ×1
+- mLED' LED · ×1
+- passive matrix addressing · ×1
+- rear-projection television · ×1
+- reflective mode of operation · ×1
+- sub-pixel arrangements 1 · ×1
+- sub-pixel arrangements 2 · ×1
+- sub-pixel arrangements 3 · ×1
+- transflective LCD · ×1
+- transflective mode of operation · ×1
+- transmissive mode of operation · ×1
+- transmitted electronically · ×1
+- wxxTAAAAMAAJ · ×1

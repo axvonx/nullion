@@ -1,0 +1,122 @@
+{
+ "Audible AA": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Audible AAX": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BMV audio": [
+  {
+   "source": "batch-00.txt line 262",
+   "text": "bmvaudio",
+   "under": "FFmpeg/FFmpeg/libavcodec (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DFF (DSDIFF)": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DSD": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DSICIN audio": [
+  {
+   "source": "batch-00.txt line 418",
+   "text": "dsicinaudio",
+   "under": "FFmpeg/FFmpeg/libavcodec (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DV Audio": [
+  {
+   "source": "batch-00.txt line 428",
+   "text": "dvaudio",
+   "under": "FFmpeg/FFmpeg/libavcodec (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-04.txt line 237",
+   "text": "DV Audio",
+   "under": "Wikipedia page: Comparison of container formats (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DXD": [
+  {
+   "source": "batch-02.txt line 1150",
+   "text": "Digital eXtreme Definition",
+   "under": "Wikipedia Category:Audio codecs (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 37",
+   "text": "Digital eXtreme Definition",
+   "under": "Wikipedia Category:Audio file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FastAudio": [
+  {
+   "source": "batch-00.txt line 485",
+   "text": "fastaudio",
+   "under": "FFmpeg/FFmpeg/libavcodec (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LPCNet": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MPEG Multichannel": [
+  {
+   "source": "batch-02.txt line 1217",
+   "text": "MPEG Multichannel",
+   "under": "Wikipedia Category:Audio codecs (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 107",
+   "text": "MPEG Multichannel",
+   "under": "Wikipedia Category:Audio file formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MusicDNA": [
+  {
+   "source": "batch-02.txt line 1239",
+   "text": "MusicDNA (file format)",
+   "under": "Wikipedia Category:Audio codecs (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

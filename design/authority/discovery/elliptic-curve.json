@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://neuromancer.sk/std/",
+   "why": "Standard Curve Database: about 246 named curves from many standards and papers (SECG, NIST, X9.62/X9.63, Brainpool, ANSSI, GOST, NUMS, BN, BLS, Curve25519/448, and others), each with a JSON export"
+  },
+  {
+   "url": "https://dissect.crocs.fi.muni.cz/",
+   "why": "DiSSECT: says it has the largest public database of standard elliptic curves, listed by source standard"
+  },
+  {
+   "url": "https://www.iana.org/assignments/tls-parameters/tls-parameters.xhtml",
+   "why": "IANA TLS Supported Groups registry, formerly the EC Named Curve registry: secp*/sect* curves, brainpoolP*r1(tls13), x25519, x448, curveSM2 and others"
+  },
+  {
+   "url": "https://github.com/openssl/openssl/blob/master/crypto/ec/ec_curve.c",
+   "why": "OpenSSL source table of built-in named curves (secp, sect, prime, c2pnb/c2tnb, brainpool, wap-wsg, SM2)"
+  },
+  {
+   "url": "https://safecurves.cr.yp.to/",
+   "why": "SafeCurves: table of named curves from standards and papers (Anomalous, M-221, E-222, Curve1174, Curve25519, BN(2,254), brainpoolP*, ANSSI FRP256v1, P-224/256/384, secp256k1, E-382, M-383, Curve383187, Curve41417, Ed448-Goldilocks, M-511, E-521)"
+  },
+  {
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf",
+   "why": "NIST SP 800-186: the official list of approved curves (P-, B- and K- curves, Curve25519/448, Edwards25519/448, plus Brainpool and secp256k1 for reference)"
+  }
+ ]
+}

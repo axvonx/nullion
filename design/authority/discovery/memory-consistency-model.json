@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Consistency_model",
+   "why": "Main Wikipedia overview with a section per named model: strict, sequential, causal, processor, PRAM/FIFO, cache, slow, weak ordering, release, entry, local, general, eventual, client-centric models (monotonic read/write, read-your-writes, writes-follow-reads), TSO, PSO and others"
+  },
+  {
+   "url": "https://jepsen.io/consistency/models",
+   "why": "Jepsen's maintained index and hierarchy of named models, each with its own page: strict serializable, serializable, linearizable, sequential, causal, PRAM, monotonic reads/writes, read-your-writes, writes-follow-reads, snapshot isolation, repeatable read, cursor stability, read committed and read uncommitted"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Consistency_models",
+   "why": "Wikipedia category that groups the individual consistency-model articles (sequential, release, processor, weak, eventual, causal, linearizability, etc.); my searches did not return this page, so check that it exists"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Memory_ordering",
+   "why": "Hardware memory-ordering article with a table of how each architecture's model reorders loads and stores (x86 TSO, SPARC TSO/PSO/RMO, Alpha, ARM, POWER, IA-64, RISC-V RVWMO); my searches did not return this page, so check that it exists"
+  },
+  {
+   "url": "https://xdn.cs.umass.edu/consistency-definitions/",
+   "why": "Academic page of formal definitions for many named consistency models from the distributed-systems literature"
+  },
+  {
+   "url": "https://learn.microsoft.com/en-my/archive/blogs/csliu/consistency-model-a-survey",
+   "why": "Survey blog post that lists data-centric and client-centric consistency models (strict, sequential, causal, PRAM, weak, release, entry, eventual, client-centric variants)"
+  }
+ ]
+}

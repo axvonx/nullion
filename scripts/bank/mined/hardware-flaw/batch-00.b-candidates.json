@@ -16,17 +16,13 @@
   },
   {
    "name": "Pentium F00F bug",
-   "aliases": [
-    "F00F bug"
-   ],
+   "aliases": [],
    "judge": "npe",
    "evidence": "Pentium F00F bug (Wikipedia Category:Hardware bugs (article titles))"
   },
   {
    "name": "Pentium FDIV bug",
-   "aliases": [
-    "FDIV bug"
-   ],
+   "aliases": [],
    "judge": "off-by-one",
    "evidence": "Pentium FDIV bug (Wikipedia Category:Hardware bugs (article titles))"
   },
@@ -41,22 +37,23 @@
   {
    "name": "Red Ring of Death",
    "aliases": [
-    "Xbox 360 overheating",
+    "Red Ring",
+    "General Hardware Failure",
     "E74 error",
-    "General Hardware Failure"
+    "Four light segment error code"
    ],
    "judge": "off-by-one",
    "evidence": "General Hardware Failure (\"Red Ring\") errors (Wikipedia page: Xbox 360 technical problems (list entries))"
   }
  ],
  "womm_candidates": [
-  "Rowhammer",
-  "Pentium FDIV bug",
-  "Red Ring of Death"
- ],
- "bitflip_candidates": [
   "CMD640 bug",
   "Cyrix coma bug",
   "Pentium F00F bug"
+ ],
+ "bitflip_candidates": [
+  "Rowhammer",
+  "Pentium FDIV bug",
+  "Red Ring of Death"
  ]
 }

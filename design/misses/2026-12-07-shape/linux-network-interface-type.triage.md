@@ -1,0 +1,310 @@
+# Missed-guess triage: linux-network-interface-type.md (2026-12-07)
+
+## linux-network-interface-type · Name a Linux network interface type
+
+- /listing/core/iproute2/ (×1): not an answer: This is a URL path, not a link type.
+- AMT Type Support (×1): the model's name 'AMT' is already in the bank: The amt (Automatic Multicast Tunneling) link type is listed in ip-link's link types.
+- AUTHOR (×1): not an answer: This is a man page section heading, not a link type.
+- About Manpages (×1): not an answer: This is site navigation text, not a link type.
+- Alabaster 0.7.16 (×1): not an answer: This is a Sphinx theme version, not a network interface type.
+- All development-process docs (×1): not an answer: This is documentation page text, not a link type.
+- Arch Linux (×1): not an answer: This is a Linux distribution, not a network interface type.
+- Arch Linux Home (×1): not an answer: This is a website navigation label, not a network interface type.
+- Attribute sets (×1): not an answer: This is a netlink documentation heading, not a link type.
+- Attribute sets link-attrs (×1): not an answer: This is a netlink documentation heading, not a link type.
+- BRIDGE Type Support (×1): the model's name 'bridge' is already in the bank: The bridge link type is a standard ip link add type.
+- Bareudp Type Support (×1): the model's name 'bareudp' is already in the bank: The bareudp link type is supported by ip link add type bareudp.
+- Bonding Slave Support (×1): not an answer: This is a heading about bond slave attributes, not a link type itself.
+- Bridge Slave Support (×1): not an answer: This is a heading about bridge port attributes, not a link type itself.
+- Build system (×1): not an answer: This is a build documentation heading, not a link type.
+- COLOPHON (×1): not an answer: This is a man page section heading, not a link type.
+- CPU architectures (×1): not an answer: This is a hardware architecture, not a network interface type.
+- Code of conduct (×1): not an answer: This is a community policy document, not a link type.
+- Converted to HTML: (×1): not an answer: This is conversion footer text, not a link type.
+- Core API (×1): not an answer: This is a kernel API heading, not a link type.
+- Core subsystems (×1): not an answer: This is a kernel documentation heading, not a link type.
+- DESCRIPTION (×1): not an answer: This is a man page section heading, not a link type.
+- DSA user port support (×1): not an answer: This describes a DSA port feature, not an ip link add link type.
+- Definitions ifinfo-flags (×1): not an answer: This is a documentation heading for interface flags, not a link type.
+- Development process (×1): not an answer: This is a documentation section heading, not a link type.
+- Development tools (×1): not an answer: A kernel documentation section heading, not a link type.
+- Download (×1): not an answer: A website navigation label, not a link type.
+- Driver APIs (×1): not an answer: A kernel documentation section heading, not a link type.
+- ERSPAN Type Support (×1): the model's name 'ERSPAN' is already in the bank: iproute2 supports the erspan link type (ip link add ... type erspan), though the guess adds kernel doc wording.
+- EXAMPLES (×1): not an answer: A man page section heading, not a link type.
+- Family rt-link netlink specification (×1): not an answer: A netlink spec document title, not a link type.
+- Family rt-link netlink specification Summary (×1): not an answer: A netlink spec document heading, not a link type.
+- Fault injection (×1): not an answer: A kernel debugging feature, not a link type.
+- Firmware and Devicetree (×1): not an answer: A kernel documentation section heading, not a link type.
+- Forums (×1): not an answer: A website navigation label, not a link type.
+- GENEVE Type Support (×1): the model's name 'GENEVE' is already in the bank: iproute2 supports the geneve link type (ip link add ... type geneve), though the guess adds kernel doc wording.
+- GRE Type Support (×1): the model's name 'GRE' is already in the bank: iproute2 supports the gre link type (ip link add ... type gre), though the guess adds kernel doc wording.
+- GTP Type Support (×1): the model's name 'GTP' is already in the bank: iproute2 supports the gtp link type (ip link add ... type gtp), though the guess adds kernel doc wording.
+- GitLab (×1): not an answer: A software forge product, not a link type.
+- Gitiles (×1): not an answer: A Git web frontend, not a link type.
+- Hacking guide (×1): not an answer: A documentation page title, not a link type.
+- Home (×1): not an answer: A website navigation label, not a link type.
+- Human interfaces (×1): not an answer: A kernel documentation section heading, not a link type.
+- IPoIB Type Support (×1): the model's name 'IPoIB' is already in the bank: iproute2 supports the ipoib link type (ip link add ... type ipoib), though the guess adds kernel doc wording.
+- Licensing rules (×1): not an answer: A kernel documentation section heading, not a link type.
+- Linux/UNIX system programming training (×1): not an answer: A training course title, not a link type.
+- Locking (×1): not an answer: A kernel synchronization topic, not a link type.
+- MACsec Type Support (×1): the model's name 'MACsec' is already in the bank: iproute2 supports the macsec link type (ip link add ... type macsec), though the guess adds kernel doc wording.
+- MANPAGES (×1): not an answer: A documentation section heading, not a link type.
+- MHI (×1): not an answer: The Modem Host Interface kernel bus, which is not an ip link type.
+- Maintainer handbook (×1): not an answer: Kernel documentation page text, not a link type.
+- Michael Kerrisk (×1): not an answer: A person (man-pages maintainer), not a network interface type.
+- Multicast groups (×1): not an answer: A networking concept and page heading, not an ip link type.
+- NAME (×1): not an answer: Man page section heading.
+- Networking interfaces (×1): not an answer: Kernel documentation page title, not a link type.
+- Networking interfaces Networking (×1): not an answer: Concatenated page text, not a link type.
+- OVPN Type Support (×1): not an answer: Documentation section heading; the underlying driver name is ovpn, but this string is page text.
+- Operations newlink (×1): not an answer: A netlink operation name (RTM_NEWLINK), not a link type.
+- Other subsystems (×1): not an answer: Documentation page text.
+- PFCP Type Support (×1): not an answer: Documentation section heading; the underlying link type is pfcp, but this string is page text.
+- Packages (×1): not an answer: Generic page navigation text.
+- Page source (×1): not an answer: Documentation site UI text.
+- Privacy (×1): not an answer: Website footer text.
+- RMNET Type Support (×1): not an answer: Documentation section heading; the underlying link type is rmnet, but this string is page text.
+- Reporting issues (×1): not an answer: Documentation site UI text.
+- Rust (×1): not an answer: A programming language, not a link type.
+- SYNOPSIS (×1): not an answer: Man page section heading.
+- Scroll to navigation (×1): not an answer: Documentation site UI text.
+- Security (×1): not an answer: Generic page navigation text.
+- Service Information (×1): not an answer: Generic page text, not a link type.
+- Show Source (×1): not an answer: Documentation site UI text.
+- Skip Quicknav (×1): not an answer: Documentation site UI text.
+- Source file: (×1): not an answer: Documentation site UI text.
+- Source last updated: (×1): not an answer: Documentation site UI text.
+- Sphinx 5.3.0 (×1): not an answer: Documentation generator version footer, not a link type.
+- Storage interfaces (×1): not an answer: A vague category phrase, not a Linux link type.
+- Sub-messages linkinfo-data-msg (×1): not an answer: A netlink message name, not a link type.
+- Submitting patches (×1): not an answer: A kernel documentation page, not a link type.
+- Subsystems Core subsystems (×1): not an answer: A kernel documentation heading, not a link type.
+- Summary (×1): not an answer: A generic word, not a link type.
+- Terms (×1): not an answer: A generic word, not a link type.
+- Testing guide (×1): not an answer: A kernel documentation page, not a link type.
+- The Linux Kernel (×1): not an answer: The kernel itself, not a network interface type.
+- The Linux Programming Interface (×1): not an answer: A book title, not a link type.
+- Tracing (×1): not an answer: A kernel documentation topic, not a link type.
+- Unsorted documentation (×1): not an answer: A kernel documentation heading, not a link type.
+- Userspace API (×1): not an answer: A kernel documentation heading, not a link type.
+- Userspace tools (×1): not an answer: A kernel documentation heading, not a link type.
+- VLAN Type Support (×1): the model's name 'VLAN' is already in the bank: The vlan link type is documented under VLAN Type Support in ip-link(8).
+- VRF Type Support (×1): the model's name 'VRF' is already in the bank: The vrf link type is documented under VRF Type Support in ip-link(8).
+- VXLAN Type Support (×1): the model's name 'VXLAN' is already in the bank: The vxlan link type is documented under VXLAN Type Support in ip-link(8).
+- Wiki (×1): not an answer: A generic word, not a link type.
+- Writing documentation (×1): not an answer: A kernel documentation page, not a link type.
+- XFRM Type Support (×1): the model's name 'XFRM' is already in the bank: The xfrm link type is documented under XFRM Type Support in ip-link(8).
+- address LLADDRESS (×1): not an answer: An ip link set option syntax, not a link type.
+- addrgenmode eui64|none|stable_secret|random (×1): not an answer: An ip link option for IPv6 address generation, not a link type.
+- af-spec-attrs (×1): not an answer: A netlink attribute name, not a link type.
+- alias NAME (×1): not an answer: An ip link set option, not a link type.
+- allmulticast on or allmulticast off (×1): not an answer: An ip link set option, not a link type.
+- archmanweb (×1): not an answer: A documentation tool or site, not a link type.
+- arp on or arp off (×1): not an answer: This is an ip link option for toggling ARP, not a link type.
+- auto (×1): not an answer: This is not a link type in iproute2.
+- bond attribute-set (×1): not an answer: This is a phrase about attributes; the bond link type itself is not named here.
+- bond-ad-info-attrs (×1): not an answer: This is a netlink attribute name, not a link type.
+- bond-slave-attrs (×1): not an answer: This is a netlink attribute name, not a link type.
+- br-boolopt-multi (×1): not an answer: This is a bridge option name, not a link type.
+- br-stp-mode (×1): not an answer: This is a bridge STP setting, not a link type.
+- brd LLADDRESS (×1): not an answer: This is a placeholder argument from command syntax, not a link type.
+- bridge attribute-set (×1): not an answer: The word bridge is a real link type, but this phrase adds attribute-set and does not name one type.
+- bridge-binding (×1): not an answer: This is not among iproute2's link types; the bridge types are bridge and bridge_slave.
+- broadcast LLADDRESS (×1): not an answer: This is a command argument placeholder, not a link type.
+- brvlan (×1): not an answer: This is a bridge VLAN subcommand, not a link type.
+- brvlan-compressed (×1): not an answer: This is a bridge VLAN output mode, not a link type.
+- cfm-config (×1): not an answer: This is a CFM configuration keyword, not a link type.
+- cfm-status (×1): not an answer: This is a CFM status keyword, not a link type.
+- core/iproute2 (×1): not an answer: This is a source path, not a link type.
+- dellink (×1): not an answer: This is a netlink message name, not a link type.
+- dev DEVICE (×1): not an answer: This is a placeholder argument from command syntax, not a link type.
+- dev NAME (×1): not an answer: This is a placeholder argument from command syntax, not a link type.
+- disable (×1): not an answer: This is an interface state keyword, not a link type.
+- down (×1): not an answer: This is an interface state keyword, not a link type.
+- dynamic on or dynamic off (×1): not an answer: This is an on/off option, not a link type.
+- enable (×1): not an answer: This is an interface state keyword, not a link type.
+- erspan attribute-set (×1): not an answer: The word erspan is a real link type, but this phrase adds attribute-set and does not name one type.
+- ethtool (×1): not an answer: This is a separate ethtool utility, not a link type in ip link.
+- file (×1): not an answer: A generic word, not a link type in the ip-link documentation.
+- geneve attribute-set (×1): not an answer: Includes appended man-page text; the link type geneve is real, but this guess is not a clean instance.
+- getlink (×1): not an answer: A netlink message name (RTM_GETLINK), not a link type.
+- getstats (×1): not an answer: Not a link type; it is a stats-related term, not an ip link type.
+- gre attribute-set (×1): not an answer: Includes appended man-page text; the link type gre is real, but this guess is not a clean instance.
+- gretap attribute-set (×1): not an answer: Includes appended man-page text; the link type gretap is real, but this guess is not a clean instance.
+- gro_ipv4_max_size BYTES (×1): not an answer: A parameter of ip link set, not a link type.
+- gro_max_size BYTES (×1): not an answer: A parameter of ip link set, not a link type.
+- group GROUP (×1): not an answer: A parameter of ip link, not a link type.
+- gso_ipv4_max_size BYTES (×1): not an answer: A parameter of ip link set, not a link type.
+- gso_max_segs SEGMENTS (×1): not an answer: A parameter of ip link set, not a link type.
+- gso_max_size BYTES (×1): not an answer: A parameter of ip link set, not a link type.
+- gvrp (×1): not an answer: GVRP is an 802.1Q protocol, not an iproute2 link type.
+- hsr attribute-set (×1): not an answer: Includes appended man-page text; the link type hsr is real, but this guess is not a clean instance.
+- https://git.kernel.org/pub/scm/network/iproute2/iproute2.git (×1): not an answer: A repository URL, not a link type.
+- hw-s-info-one (×1): not an answer: Not a link type or any recognised iproute2 name.
+- if-stats-msg (×1): not an answer: A netlink structure name, not a link type.
+- ifconfig (×1): not an answer: A separate net-tools command, not an ip link type.
+- ifinfo-flags (×1): not an answer: Not a link type; not a recognised iproute2 name.
+- ifinfomsg (×1): not an answer: A netlink message struct, not a link type.
+- ifla-attrs (×1): not an answer: An IFLA attribute family name, not a link type.
+- ifla-bridge-id (×1): not an answer: An IFLA attribute name, not a link type.
+- ifla-cacheinfo (×1): not an answer: An IFLA attribute name, not a link type.
+- ifla-geneve-port-range (×1): not an answer: An IFLA attribute name, not a link type.
+- ifla-icmp6-stats (×1): not an answer: An IFLA attribute name, not a link type.
+- ifla-inet6-stats (×1): not an answer: IFLA_INET6_STATS is a netlink attribute name, not a link type in iproute2.
+- ifla-vf-guid (×1): not an answer: IFLA_VF_GUID is a netlink VF attribute, not a link type.
+- ifla-vf-link-state (×1): not an answer: IFLA_VF_LINK_STATE is a netlink VF attribute, not a link type.
+- ifla-vf-link-state-enum (×1): not an answer: Not a link type; it is an enum value name for a netlink VF attribute.
+- ifla-vf-mac (×1): not an answer: IFLA_VF_MAC is a netlink VF attribute, not a link type.
+- ifla-vf-rate (×1): not an answer: IFLA_VF_RATE is a netlink VF attribute, not a link type.
+- ifla-vf-rss-query-en (×1): not an answer: IFLA_VF_RSS_QUERY_EN is a netlink VF attribute, not a link type.
+- ifla-vf-spoofchk (×1): not an answer: IFLA_VF_SPOOFCHK is a netlink VF attribute, not a link type.
+- ifla-vf-trust (×1): not an answer: IFLA_VF_TRUST is a netlink VF attribute, not a link type.
+- ifla-vf-tx-rate (×1): not an answer: IFLA_VF_TX_RATE is a netlink VF attribute, not a link type.
+- ifla-vf-vlan (×1): not an answer: IFLA_VF_VLAN is a netlink VF attribute, not a link type.
+- ifla-vf-vlan-info (×1): not an answer: IFLA_VF_VLAN_INFO is a netlink VF attribute, not a link type.
+- ifla-vlan-flags (×1): not an answer: IFLA_VLAN_FLAGS is a netlink VLAN attribute, not a link type.
+- ifla-vlan-qos (×1): not an answer: IFLA_VLAN_QOS is a netlink VLAN attribute, not a link type.
+- ifla-vlan-qos-mapping (×1): not an answer: IFLA_VLAN_QOS_MAPPING is a netlink VLAN attribute, not a link type.
+- ifla6-attrs (×1): not an answer: Not a link type; it is a netlink attribute family name, not an ip link type.
+- index IDX (×1): not an answer: The index keyword is an ip link add parameter, not a link type.
+- inet (×1): not an answer: inet is an address family, not a link type.
+- ip (×1): not an answer: ip is the iproute2 command itself, not a link type.
+- ip link add (×1): not an answer: This is an iproute2 command, not a link type.
+- ip link afstats (×1): not an answer: This is an ip link subcommand that shows address family stats, not a link type.
+- ip link delete (×1): not an answer: This is an ip link subcommand, not a link type.
+- ip link help (×1): not an answer: This is an ip link subcommand, not a link type.
+- ip link set (×1): not an answer: This is an ip link subcommand, not a link type.
+- ip link show (×1): not an answer: This is an ip link subcommand, not a link type.
+- ip link xstats (×1): not an answer: It is an ip link subcommand for statistics, not a link type accepted by ip link add.
+- ip-macsec (×1): the model's name 'MACsec' is already in the bank: It names the iproute2 man page for the macsec link type (ip-macsec(8)), so it refers to a real link type.
+- ip-netns (×1): not an answer: It is the ip netns namespace command, not a link type.
+- ip-nexthop (×1): not an answer: It is the ip nexthop command for routing, not a link type.
+- ip-stats (×1): not an answer: It is an ip statistics command, not a link type.
+- ip6gre attribute-set (×1): not an answer: It is a documentation section heading, not a link type name; the underlying ip6gre type is not named by this text.
+- ip6tnl attribute-set (×1): not an answer: It is a documentation section heading, not a link type name.
+- ipip attribute-set (×1): not an answer: It is a documentation section heading, not a link type name.
+- iproute2 (×1): not an answer: It is the toolkit that provides ip, not a link type.
+- iproute2 7.3.0-1 (×1): not an answer: It is a package version string, not a link type.
+- iptables (×1): not an answer: It is a firewall tool, not a link type.
+- ipv4-devconf (×1): not an answer: It is a per-device IPv4 configuration set, not a link type.
+- ipv6-devconf (×1): not an answer: It is a per-device IPv6 configuration set, not a link type.
+- jambit GmbH (×1): not an answer: It is a company name, not a link type.
+- json (×1): not an answer: It is an output format option, not a link type.
+- kernel (×1): not an answer: It is the operating system kernel, not a link type.
+- language-indep link (×1): not an answer: It is a page-text fragment, not a link type.
+- link DEVICE (×1): not an answer: It is a synopsis placeholder from the man page, not a link type.
+- link-attrs (×1): not an answer: It is a netlink attribute grouping, not a link type.
+- link-dpll-pin-attrs (×1): not an answer: It is a netlink attribute set, not a link type.
+- link-netnsid (×1): not an answer: It is a netlink attribute, not a link type.
+- link-offload-xstats (×1): not an answer: It is a statistics attribute, not a link type.
+- linkinfo-attrs (×1): not an answer: It is a netlink attribute grouping, not a link type.
+- linkinfo-bond-attrs (×1): not an answer: It is a netlink attribute set for bonds, not a link type.
+- linkinfo-bridge-attrs (×1): not an answer: It is a netlink attribute set for bridges, not a link type.
+- linkinfo-brport-attrs (×1): not an answer: A netlink attribute group name for bridge ports, not an ip link type.
+- linkinfo-data-msg (×1): not an answer: An internal netlink attribute label, not a link type.
+- linkinfo-geneve-attrs (×1): not an answer: Names the GENEVE attribute set; the link type itself is just 'geneve'.
+- linkinfo-gre-attrs (×1): not an answer: Names the GRE attribute set; the link type itself is just 'gre'.
+- linkinfo-gre6-attrs (×1): not an answer: Names the GRE6 attribute set; the link type itself is just 'ip6gre'.
+- linkinfo-hsr-attrs (×1): not an answer: Names the HSR attribute set, not a link type.
+- linkinfo-ip6tnl-attrs (×1): not an answer: Names the ip6tnl attribute set; the link type itself is 'ip6tnl'.
+- linkinfo-iptun-attrs (×1): not an answer: Names an IP tunnel attribute set, not a link type.
+- linkinfo-member-data-msg (×1): not an answer: An internal netlink attribute label, not a link type.
+- linkinfo-netkit-attrs (×1): not an answer: Names the netkit attribute set; the link type itself is 'netkit'.
+- linkinfo-ovpn-attrs (×1): not an answer: Names an OVPN attribute set, not a link type.
+- linkinfo-tun-attrs (×1): not an answer: Names a tun attribute set; the link type itself is 'tun'.
+- linkinfo-vlan-attrs (×1): not an answer: Names the VLAN attribute set; the link type itself is 'vlan'.
+- linkinfo-vrf-attrs (×1): not an answer: Names the VRF attribute set; the link type itself is 'vrf'.
+- linkinfo-vti-attrs (×1): not an answer: Names the VTI attribute set; the link type itself is 'vti'.
+- linkinfo-vti6-attrs (×1): not an answer: Names the VTI6 attribute set; the link type itself is 'vti6'.
+- loose-binding (×1): not an answer: Not a link type; it is a binding option, not a device kind.
+- man (×1): not an answer: A manual-page command, not a link type.
+- man-pages (×1): not an answer: A documentation project, not a link type.
+- man7.org (×1): not an answer: A documentation website, not a link type.
+- man7.org > Linux > man-pages (×1): not an answer: A documentation web path, not a link type.
+- man8 (×1): not an answer: A manual section number, not a link type.
+- mandoc (×1): not an answer: A manual-page formatter, not a link type.
+- manifest_repos (×1): not an answer: Not a link type or any recognised network device kind.
+- master DEVICE (×1): not an answer: The 'master' keyword is an ip link option, not a link type.
+- mctp-attrs (×1): not an answer: Not a link type; it is not a type name in ip link add or its documentation.
+- mp (×1): not an answer: Not a link type and not a recognised interface type.
+- mrp (×1): not an answer: MRP is a registration protocol, not an interface link type.
+- mst (×1): not an answer: MST is a spanning-tree protocol, not a link type.
+- mtu NUMBER (×1): not an answer: An option argument for ip link, not a link type.
+- multicast on or multicast off (×1): not an answer: Option arguments for ip link, not a link type.
+- mvrp (×1): not an answer: MVRP is a VLAN registration protocol, not a link type.
+- name NAME (×1): not an answer: A placeholder argument for ip link add, not a link type.
+- nest-open-source (×1): not an answer: Not a recognised link type or any real named thing.
+- netkit Type Support (×1): not an answer: Page text around the real netkit type, not a type name itself.
+- netkit attribute-set (×1): not an answer: Mixes the netkit type with an attribute name; not a link type on its own.
+- netkit-mode (×1): not an answer: A netkit attribute (mode), not a link type.
+- netkit-pairing (×1): not an answer: A netkit attribute (pairing), not a link type.
+- netkit-policy (×1): not an answer: A netkit attribute (policy), not a link type.
+- netkit-scrub (×1): not an answer: A netkit attribute (scrub), not a link type.
+- netns (×1): not an answer: An ip link argument for the target namespace, not a link type.
+- netshaper (×1): not an answer: A kernel net-shaper API, not an ip link interface type.
+- network_namespaces (×1): not an answer: A kernel concept, not a link type.
+- newlink (×1): not an answer: The RTM_NEWLINK netlink message name, not a link type.
+- newlink-ntf (×1): not an answer: Not a link type; no such interface type exists.
+- nomaster (×1): not an answer: An ip link set flag for detaching from a master, not a link type.
+- novf (×1): not an answer: Not a recognised link type.
+- numrxqueues QUEUE_COUNT (×1): not an answer: An option with a placeholder argument, not a link type.
+- numtxqueues QUEUE_COUNT (×1): not an answer: An option with a placeholder argument, not a link type.
+- ovpn attribute-set (×1): not an answer: The ovpn type is real, but 'attribute-set' is not a link type of its own.
+- ovpn-mode (×1): not an answer: A mode parameter for the ovpn link type, not a link type itself.
+- p2p (×1): not an answer: A mode value for ovpn, not an ip link type.
+- package tracker (×1): not an answer: Not a link type or any iproute2 term.
+- peer LLADDRESS (×1): not an answer: Usage syntax from the man page, not a link type.
+- port-self-attrs (×1): not an answer: Not a link type; not an ip link type name.
+- promisc on or promisc off (×1): not an answer: Usage syntax for a flag, not a link type.
+- prop-list-link-attrs (×1): not an answer: Not a link type; no such iproute2 type.
+- protodown on or protodown off (×1): not an answer: Usage syntax for a flag, not a link type.
+- raw (×1): not an answer: No raw link type exists in ip link add.
+- raw man page (×1): not an answer: Refers to documentation, not a link type.
+- refs/heads/main (×1): not an answer: A git ref, unrelated to network interfaces.
+- reorder-hdr (×1): not an answer: A VLAN option (reorder_hdr), not a link type.
+- rtext-filter (×1): not an answer: A netlink extended-info filter, not a link type.
+- rtgenmsg (×1): not an answer: A netlink message struct, not a link type.
+- rtnl-link-ifmap (×1): not an answer: Not a link type; not an iproute2 link type.
+- rtnl-link-stats (×1): not an answer: A statistics structure, not a link type.
+- rtnl-link-stats64 (×1): not an answer: A statistics structure, not a link type.
+- rtnlgrp-link (×1): not an answer: A netlink multicast group, not a link type.
+- rtnlgrp-stats (×1): not an answer: A netlink multicast group, not a link type.
+- setlink (×1): not an answer: A netlink message (RTM_SETLINK), not a link type.
+- sit attribute-set (×1): not an answer: Contains the real type sit but adds a non-type phrase, so it does not name one cleanly.
+- skip-stats (×1): not an answer: Not a link type or iproute2 term.
+- stats-attrs (×1): not an answer: Not a link type or iproute2 term.
+- testing (×1): not an answer: A word with no link-type meaning.
+- testing 7.3.0-1 (×1): not an answer: A Debian package version string, not a link type.
+- trailers on or trailers off (×1): not an answer: This is an ip link setting for trailers, not a link type.
+- trixie (×1): not an answer: Trixie is a Debian release codename, not an ip link type.
+- trixie 6.15.0-1 (×1): not an answer: This is a Debian release and kernel version string, not a link type.
+- tun attribute-set (×1): not an answer: This is not a link type; it combines a name with an attribute-set label.
+- txqlen NUMBER (×1): not an answer: This is a placeholder for a transmit queue length option, not a link type.
+- txqueuelen NUMBER (×1): not an answer: This is a placeholder for a transmit queue length option, not a link type.
+- txt (×1): not an answer: This is a file extension, not a link type.
+- type ETYPE TYPE_ARGS (×1): not an answer: This is a syntax placeholder, not a link type.
+- type TYPE (×1): not an answer: This is a syntax placeholder, not a link type.
+- unstable (×1): not an answer: This is a Debian release name, not a link type.
+- unstable 7.3.0-1 (×1): not an answer: This is a Debian release and version string, not a link type.
+- up (×1): not an answer: This is an ip link state keyword, not a link type.
+- up and down (×1): not an answer: These are ip link state keywords, not a link type.
+- user (×1): not an answer: This is not a link type.
+- vf (×1): not an answer: VF is a virtual function option for ip link set, not a link type.
+- vf NUM (×1): not an answer: This is a virtual function option placeholder, not a link type.
+- vf-ports-attrs (×1): not an answer: This is a netlink attribute name, not a link type.
+- vf-stats-attrs (×1): not an answer: This is a netlink attribute name, not a link type.
+- vf-vlan-attrs (×1): not an answer: This is a netlink attribute name, not a link type.
+- vfinfo-attrs (×1): not an answer: This is a netlink attribute name, not a link type.
+- vfinfo-list-attrs (×1): not an answer: This is a netlink attribute name, not a link type.
+- vlan attribute-set (×1): not an answer: This is not a link type; it pairs vlan with an attribute-set label.
+- vlan-flags (×1): not an answer: This is a VLAN flags sub-option of ip link, not a link type.
+- vlan-protocols (×1): not an answer: This is a VLAN protocols sub-option, not a link type.
+- vrf NAME (×1): the model's name 'vrf' is already in the bank: VRF is a link type accepted by ip link add type vrf, with NAME as its argument placeholder.
+- vrf attribute-set (×1): not an answer: vrf is a real ip link type, but 'attribute-set' is not part of any link type name.
+- vti attribute-set (×1): not an answer: vti is a real ip link type, but 'attribute-set' is not part of any link type name.
+- vti6 attribute-set (×1): not an answer: vti6 is a real ip link type, but 'attribute-set' is not part of any link type name.
+- wg-quick (×1): not an answer: wg-quick is a WireGuard shell script, not an ip link type; the matching link type is wireguard.
+- xdp object | pinned | off (×1): not an answer: This is option syntax for ip link set ... xdp, not a link type.
+- xdp-attrs (×1): not an answer: xdp is an ip link attachment mode, not a link type, and 'xdp-attrs' is not a link type name.

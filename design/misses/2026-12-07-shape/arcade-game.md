@@ -1,0 +1,327 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## arcade-game · Name an arcade video game
+- 0–C · ×1
+- 19XX · ×1
+- 32X · ×1
+- 3D Classics · ×1
+- 3DO · ×1
+- 3DO Panasonic M2 · ×1
+- 3DS · ×1
+- 3DS A–M · ×1
+- 3DS Virtual Console · ×1
+- 64DD · ×1
+- 8-bit computer · ×1
+- A.D. 2083 · ×1
+- A.P.B · ×1
+- APB · ×1
+- ATV Track:Quads on Amazon · ×1
+- AV Hanafuda Hana no Ageman · ×1
+- AV Hanafuda Hana no Christmas Eve · ×1
+- AV2 Mahjong No.1 Bay Bridge no Seijo · ×1
+- AV2 Mahjong No.2 Rouge no Kaori · ×1
+- Acorn Electron · ×1
+- Adam · ×1
+- After Burner Climax [ 1 ] · ×1
+- Aggressors of Dark Kombat · ×1
+- Akatsuki Blitzkampf Ausf. Achse · ×1
+- Alien vs. Predator [ 3 ] · ×1
+- Amiga · ×1
+- Amstrad · ×1
+- Amstrad CPC · ×1
+- Amstrad PCW · ×1
+- An–Az · ×1
+- Apple · ×1
+- Apple II · ×1
+- Arcade · ×1
+- Arcade Games · ×1
+- Arcade video game emulators · ×1
+- Arcade video game flyer images · ×1
+- Arcade video game franchises · ×1
+- Arcade video game players · ×1
+- Arcade video games by platform · ×1
+- Arcade video games with multi-monitor setups · ×1
+- Arcade-History.com · ×1
+- Atari · ×1
+- Atari Lynx · ×1
+- Avengers in Galactic Storm · ×1
+- Azumanga Daioh Puzzle Bobble · ×1
+- A–Am · ×1
+- A–C · ×1
+- A–D · ×1
+- A–K · ×1
+- A–L · ×1
+- A–M · ×1
+- Backward compatible · ×1
+- Bad Dudes Vs. DragonNinja · ×1
+- Bandai · ×1
+- Bandai LCD Solarpower · ×1
+- Baseball Stars Professional · ×1
+- Battle Arena Toshinden 2 · ×1
+- Beatmania IIDX 10th Style · ×1
+- Beatmania IIDX 18 Resort Anthem · ×1
+- Beatmania IIDX 3rd Style · ×1
+- Beatmania IIDX 5th Style · ×1
+- Beatmania IIDX 6th Style · ×1
+- Beatmania IIDX 7th Style · ×1
+- Beatmania IIDX 8th Style · ×1
+- Beatmania IIDX 9th Style · ×1
+- Beatmania IIDX Club Version · ×1
+- Beatmania IIDX Substream · ×1
+- Bell-Fruit Manufacturing · ×1
+- Browser · ×1
+- CD · ×1
+- CD32 · ×1
+- CPS2 · ×1
+- Cancelled arcade video games · ×1
+- Cancelled games · ×1
+- Classics HD · ×1
+- Coleco · ×1
+- ColecoVision · ×1
+- Commodore · ×1
+- Commodore 16 · ×1
+- Commodore 64 · ×1
+- Commodore 64 A–M · ×1
+- Computer · ×1
+- Console · ×1
+- Contacts · ×1
+- Credits & info · ×1
+- C–G · ×1
+- DS · ×1
+- DS 0–C · ×1
+- DSiWare · ×1
+- Disk System · ×1
+- Download · ×1
+- Dreamcast · ×1
+- Dreamcast VMU · ×1
+- D–I · ×1
+- EyeToy · ×1
+- E–H · ×1
+- FM Towns · ×1
+- Family BASIC · ×1
+- Free-to-play · ×1
+- GP32 · ×1
+- Game & Watch · ×1
+- Game & Watch Mini Classics · ×1
+- Game Boy · ×1
+- Game Boy Advance · ×1
+- Game Boy Advance Nintendo e-Reader · ×1
+- Game Boy Color · ×1
+- Game Boy Game Boy Color · ×1
+- Game Gear · ×1
+- Game Informer · ×1
+- Game Over · ×1
+- GameCube · ×1
+- GamePro · ×1
+- GameRoom · ×1
+- Games · ×1
+- Games for Windows · ×1
+- Games for Windows Games on Demand · ×1
+- Games on Demand · ×1
+- Gamester's Guide to Arcade Video Games · ×1
+- Genesis · ×1
+- Genesis Sega CD · ×1
+- Gizmondo · ×1
+- Golden age of arcade video games · ×1
+- HTC Vive · ×1
+- Handheld · ×1
+- Hyper Neo Geo 64 · ×1
+- H–P · ×1
+- IBM PC compatibles · ×1
+- IBM PC compatibles self-booting · ×1
+- IIGS · ×1
+- Intellivision · ×1
+- I–L · ×1
+- JSTOR · ×1
+- Jaguar · ×1
+- Jaguar CD · ×1
+- J–P · ×1
+- Kaypro · ×1
+- Killer List of Videogames · ×1
+- Learn how and when to remove this message · ×1
+- Link to this page · ×1
+- Linux · ×1
+- List of Amiga arcade conversions · ×1
+- List of arcade video games · ×1
+- List of highest-grossing arcade games · ×1
+- List of trackball arcade games · ×1
+- Lists of arcade video games · ×1
+- Live · ×1
+- Lynx · ×1
+- L–Z · ×1
+- MAME · ×1
+- MS-DOS · ×1
+- MSX · ×1
+- Mac · ×1
+- Master System · ×1
+- Meta Quest · ×1
+- Microsoft · ×1
+- Microsoft Xbox · ×1
+- Mini Classics · ×1
+- Missing files · ×1
+- MotionPlus · ×1
+- Multi-directional shooter · ×1
+- Multidirectional shooter · ×1
+- M–O · ×1
+- M–Z · ×1
+- N-Gage · ×1
+- NEC · ×1
+- NES · ×1
+- NES Disk System · ×1
+- Neo Geo · ×1
+- Neo Geo Pocket · ×1
+- Net Yaroze · ×1
+- Network · ×1
+- Nintendo · ×1
+- Nintendo 64 · ×1
+- Nintendo 64 64DD · ×1
+- Nintendo NES · ×1
+- Nintendo Network · ×1
+- Nintendo Power · ×1
+- Nintendo e-Reader · ×1
+- N–Z · ×1
+- OS/2 · ×1
+- Oculus Rift · ×1
+- Odyssey 2 · ×1
+- Online · ×1
+- Other computers · ×1
+- Other consoles · ×1
+- Other platforms · ×1
+- Ouya · ×1
+- PC · ×1
+- PC-88 · ×1
+- PC-98 · ×1
+- PC-FX · ×1
+- PET · ×1
+- PS1 Classics · ×1
+- PS2 · ×1
+- PS2 A–K · ×1
+- PS2 Classics · ×1
+- PS3 · ×1
+- PS3 A–C · ×1
+- PS4 · ×1
+- PS4 A–L · ×1
+- PS5 · ×1
+- PSN · ×1
+- PSP · ×1
+- PSP PlayStation minis · ×1
+- PSVR · ×1
+- Panasonic M2 · ×1
+- Philips CD-i · ×1
+- Pico · ×1
+- Pippin · ×1
+- PlayStation · ×1
+- PlayStation A–L · ×1
+- PlayStation minis · ×1
+- PocketStation · ×1
+- Pole Position and Final Lap series · ×1
+- P–R · ×1
+- Q–Z · ×1
+- Reality Labs · ×1
+- SETA · ×1
+- SG-1000 · ×1
+- SNK · ×1
+- ST · ×1
+- Satellaview · ×1
+- Saturn · ×1
+- Screenshots of arcade video games · ×1
+- Sega · ×1
+- Sega CD · ×1
+- Sega Master System · ×1
+- Show all supported systems · ×1
+- Show import details · ×1
+- Software · ×1
+- Sony · ×1
+- Sony PlayStation · ×1
+- Stadia · ×1
+- Starcade · ×1
+- Steve L. Kent · ×1
+- Super Game Boy · ×1
+- Super NES · ×1
+- Super NES Nintendo Power · ×1
+- Switch · ×1
+- Switch 0–9 · ×1
+- Switch 2 · ×1
+- System Link · ×1
+- TCH · ×1
+- TI-99/4A · ×1
+- TRS-80 · ×1
+- TRS-80 Color Computer · ×1
+- The Adventure of Valkyrie · ×1
+- The Adventures of Robby Roto! · ×1
+- The Amazing Adventures of Mr. F. Lea · ×1
+- The Encyclopedia of Arcade Video Games · ×1
+- The Ultimate History of Video Games · ×1
+- This list may not reflect recent changes · ×1
+- Timeline of arcade video game history · ×1
+- Tsunami Visual Technologies · ×1
+- TurboGrafx-16 · ×1
+- T–V · ×1
+- VCS · ×1
+- VIC-20 · ×1
+- VMU · ×1
+- Vector arcade video games · ×1
+- Vectrex · ×1
+- Video game lists by platform · ×1
+- Virtual Boy · ×1
+- Vita · ×1
+- Vita A–D · ×1
+- Wii · ×1
+- Wii U · ×1
+- Wii U MotionPlus · ×1
+- Wii U Virtual Console · ×1
+- Wii Virtual Console · ×1
+- Wii WiiWare · ×1
+- Wii games for Wii U · ×1
+- WiiWare · ×1
+- Wikipedia · ×1
+- Windows · ×1
+- Windows 3.x · ×1
+- Windows Mobile Professional · ×1
+- Windows Phone · ×1
+- WonderSwan · ×1
+- WonderSwan Color · ×1
+- W–Z · ×1
+- X68000 · ×1
+- XEGS · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox 360 Backward compatible · ×1
+- Xbox Live Xbox Live on Windows 8 · ×1
+- Xbox Live on Windows 10 · ×1
+- Xbox Live on Windows 8 · ×1
+- Xbox Network · ×1
+- Xbox One · ×1
+- Xbox One Backward compatible · ×1
+- Xbox One X enhanced · ×1
+- Xbox Series X/S · ×1
+- Xbox Series X/S Backward compatible · ×1
+- ZX Spectrum · ×1
+- Zeebo · ×1
+- adding citations to reliable sources · ×1
+- arcade games · ×1
+- arcade genre · ×1
+- arcade video games · ×1
+- books · ×1
+- category · ×1
+- console · ×1
+- contacts page · ×1
+- download latest release · ×1
+- download previous releases · ×1
+- iOS · ×1
+- iPod · ×1
+- iQue Player · ×1
+- improve this article · ×1
+- list of lists · ×1
+- lists of video games · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- next page · ×1
+- removed · ×1
+- scholar · ×1
+- self-booting · ×1
+- source code · ×1
+- video arcade · ×1
+- video arcades · ×1
+

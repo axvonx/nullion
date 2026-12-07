@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "why": "Official TFP API index of MCMC transition-kernel classes: HamiltonianMonteCarlo, NoUTurnSampler, MetropolisHastings, RandomWalkMetropolis, MetropolisAdjustedLangevinAlgorithm, ReplicaExchangeMC, SliceSampler, plus the uncalibrated variants"
+  },
+  {
+   "url": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "why": "Experimental TFP kernels: EllipticalSliceSampler, PreconditionedHamiltonianMonteCarlo, PreconditionedNoUTurnSampler, SequentialMonteCarlo and others"
+  },
+  {
+   "url": "https://blackjax-devs.github.io/blackjax/",
+   "why": "Official BlackJAX index of sampling algorithms: HMC, NUTS, MALA, random walk Metropolis, elliptical slice, periodic orbital HMC, MCLMC variants, SGLD and SGHMC (SMC and VI entries need filtering out)"
+  },
+  {
+   "url": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "why": "PyMC API list of step methods: NUTS, HamiltonianMC, Metropolis variants, Slice, DEMetropolis, DEMetropolisZ, BinaryGibbs, CompoundStep and others"
+  },
+  {
+   "url": "https://search.r-project.org/CRAN/refmans/nimble/html/samplers.html",
+   "why": "NIMBLE reference listing all built-in MCMC samplers: RW, RW_block, slice, AF_slice, ess, crossLevel, RJ samplers, conjugate Gibbs samplers and others"
+  },
+  {
+   "url": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
+   "why": "Mamba.jl sampler index: AMM, AMWG, BHMC, BMC3, BMG, DGS, HMC, MALA, NUTS, RWM, Slice, SliceSimplex"
+  }
+ ]
+}

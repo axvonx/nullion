@@ -1,0 +1,305 @@
+# Missed-guess triage: computer-film.md (2026-12-06)
+
+## computer-film · Name a film or TV series about computers or hackers
+
+- A-X-L (×1): **to the Inbox** as A.X.L. (race): A 2010 film about a boy and his AI-equipped robot dog, with the technology central to the plot.
+- Airplane II (×1): not an answer: A comedy sequel in which computers play no central role.
+- Alien (×1): not an answer: A horror film where the android Ash and the ship's computer are secondary to the creature plot.
+- Alien Resurrection (×1): not an answer: A horror sequel where the android Call is secondary to the creature plot.
+- Aliens (×1): not an answer: An action horror sequel where the android Bishop is secondary to the creature plot.
+- Alita (×1): not an answer: A cyborg action film; it is not centrally about computers, hacking or AI.
+- Alpha 5 (×1): not an answer: A robot character from Power Rangers, not a film or series about computers.
+- American Ultra (×1): not an answer: A stoner spy comedy with no central computing or AI theme.
+- Android (×1): **to the Inbox** as Android (race): A 1982 science fiction film centred on an android living alone on a space station.
+- Animator vs. Animation (×1): not an answer: A web series about animation, not computers or technology.
+- Ann Droid (×1): not an answer: No known film or series by this name.
+- Annihilator (×1): not an answer: No known film or series matching this about computers or AI.
+- Arcade (×1): not an answer: No known film or series about computers or hacking under this title.
+- Are You Human? (×1): not an answer: No known well-referenced film or series by this title.
+- Artificial intelligence in fiction (×1): not an answer: A generic topic rather than a named film or TV series.
+- Assassination Nation (×1): **to the Inbox** as Assassination Nation (race): A 2018 thriller in which a hacker leaks the private data of a whole town and hacking drives the plot.
+- Austin Powers (×1): not an answer: A spy comedy series with no central computing theme.
+- Avengers (×1): not an answer: A superhero franchise where AI, such as Ultron, is only one plot element among many.
+- BB-8 (×1): not an answer: A droid character in Star Wars, not a film or series title.
+- Bade Miyan Chote Miyan (×1): not an answer: An action comedy film with no central computing or AI theme.
+- Battle droids (×1): not an answer: Star Wars robot soldiers, not a film or series title.
+- Big Hero 6 (×1): **to the Inbox** as Big Hero 6 (npe): A 2014 animated film in which the robot Baymax and advanced technology are central to the story.
+- Black Mirror (×1): **to the Inbox** as Black Mirror (npe): A TV anthology series in which technology and its social effects are its central subject.
+- Blade Runner 2049 (×1): **to the Inbox** as Blade Runner 2049 (leak): A 2017 science fiction film centred on replicants and an AI hologram companion.
+- Blade Runner 2099 (×1): **to the Inbox** as Blade Runner 2099 (race): A 2025 anime series set in the Blade Runner universe, centred on replicants and artificial beings.
+- Blankman (×1): not an answer: A 1994 superhero comedy with no central computer or tech theme.
+- Blood Machines (×1): not an answer: Not a title I can confirm as a film or series centred on computing.
+- Bloodshot (×1): not an answer: A 2020 superhero film whose nanotech is not computing-centred.
+- Brainscan (×1): not an answer: A 1994 horror film about a game, too uncertain to count as computer-centred.
+- Brian and Charles (×1): **to the Inbox** as Brian and Charles (heisenbug): A 2022 British comedy where the robot companion Charles is central to the story.
+- Bujji & Bhairava (×1): not an answer: Bujji is a robot character from Kalki 2898 AD, and I cannot confirm a standalone work with that title.
+- C-3PO (×1): not an answer: A character from Star Wars, not a film or series.
+- C.O.G (×1): not an answer: Not a title I can confirm as a computing-centred film or series.
+- Captain America (×1): not an answer: A superhero franchise with no central computing or tech theme.
+- Captain Marvel (×1): not an answer: A superhero film with no central computing or tech theme.
+- Category:Works created using generative AI (×1): not an answer: A Wikipedia category, not a film or series.
+- Chitti (×1): not an answer: A robot character from Enthiran, not the film itself.
+- Clank (×1): not an answer: A character from the Ratchet & Clank games, not a film or series.
+- Class of '09 (×1): not an answer: Not a recognised film or series title.
+- Class of 1999 (×1): **to the Inbox** as Class of 1999 (heisenbug): A 1990 sci-fi film about android and cyborg teachers at the centre of the plot.
+- Cloak & Dagger (×1): not an answer: A 1984 espionage film and a superhero series, neither centred on computing.
+- Codebreaker (×1): not an answer: Too uncertain to identify as a computing-centred film or series.
+- Coded Bias (×1): **to the Inbox** as Coded Bias (race): A 2020 documentary about algorithmic bias and facial recognition in tech.
+- Cosmoball (×1): not an answer: Not a title I can confirm as a film or series.
+- Criminal (×1): not an answer: A 2016 action thriller about brain transplants, not computing-centred.
+- Cupertino (×1): not an answer: A city in California, not a film or series.
+- Cyberbully (×1): **to the Inbox** as Cyberbully (race): A 2011 TV film centred on online bullying through computers and the internet.
+- Cyberpunk films (×1): not an answer: A genre, not a named film or series.
+- Cypher (×1): **to the Inbox** as Cypher (heisenbug): A 2002 sci-fi film about corporate data espionage and surveillance.
+- Dark Star (×1): **to the Inbox** as Dark Star (race): A 1974 sci-fi comedy where the ship's computer and AI bomb are central to the plot.
+- Darkdrive (×1): not an answer: Not a film or series I can confidently identify as a computing-focused work.
+- Data (×1): not an answer: Too generic; it is a character name or a word, not a named work.
+- David (×1): not an answer: Too generic to identify a specific computing-focused work.
+- Death Spa (×1): **to the Inbox** as Death Spa (race): A 1989 horror film in which a health club's computer system becomes sentient and kills people.
+- Delete (×1): not an answer: I cannot confidently identify a specific computing-focused film or series with this title.
+- Der Herr der Welt (×1): not an answer: A German-titled work not about computers or technology.
+- Digimon Universe (×1): not an answer: Digimon is about digital monsters and adventure, not computers, hacking or the tech industry as the core story.
+- Disconnect (×1): **to the Inbox** as Disconnect (leak): A 2012 drama in which internet use, cyberbullying and online identity theft drive the story.
+- Do Not Fold (×1): not an answer: Not a computing-focused film or series I can identify.
+- Documentary films about artificial intelligence (×1): not an answer: A category rather than a named film or series.
+- Documentary films about computing (×1): not an answer: A category rather than a named film or series.
+- Dog 51 (×1): not an answer: Not a computing-focused film or series I can identify.
+- Dumb Money (×1): not an answer: A 2023 film about the GameStop short squeeze and retail investing, not computers or hacking.
+- Edge of the Axe (×1): not an answer: Not a computing-focused film or series I can identify.
+- Elysium (×1): not an answer: A 2013 science-fiction film where technology is incidental rather than central to the story.
+- Emergence (×1): not an answer: I cannot confidently identify a specific computing-focused work with this title.
+- Eva (×1): **to the Inbox** as Eva (race): A 2011 Spanish science-fiction film about a robotics engineer building an android child.
+- Extinction (×1): not an answer: The films with this title are not centrally about computers, AI or hacking.
+- F.R.I.D.A.Y (×1): not an answer: A fictional AI assistant character, not a film or series title.
+- Fateful Findings (×1): not an answer: Not a computing-focused film or series I can identify.
+- Fateh (×1): not an answer: A 2025 action film not centrally about computing.
+- Films about Steve Jobs (×1): not an answer: A category rather than a named film or series.
+- Films about artificial intelligence (×1): not an answer: A category rather than a named film or series.
+- Films about computer and internet entrepreneurs (×1): not an answer: A category rather than a named film or series.
+- Films about computer security (×1): not an answer: A category rather than a named film or series.
+- Films about cryptocurrencies (×1): not an answer: A category description, not a named film or series.
+- Films about the Internet (×1): not an answer: A category description, not a named film or series.
+- Films about video games (×1): not an answer: A category description, not a named film or series.
+- Flight of the Navigator (×1): **to the Inbox** as Flight of the Navigator (race): 1986 Disney film centred on a ship's AI computer, Max, that abducts a boy.
+- Genesis (×1): not an answer: Too ambiguous to identify a specific computer-centred film or series.
+- Godzilla (×1): not an answer: A monster franchise with no computer or hacking theme.
+- Godzilla Against Mechagodzilla (×1): not an answer: A monster film where the robot is not a computer or AI story.
+- Godzilla vs. King Ghidorah (×1): not an answer: A monster film with no computer or hacking theme.
+- Godzilla vs. Kong (×1): not an answer: A monster film with no computer or hacking theme.
+- Godzilla vs. Mechagodzilla (×1): not an answer: A monster film where the robot is not a computer or AI story.
+- Godzilla vs. Mechagodzilla II (×1): not an answer: A monster film where the robot is not a computer or AI story.
+- Godzilla vs. SpaceGodzilla (×1): not an answer: A monster film with no computer or hacking theme.
+- GoldenEye (×1): not an answer: A Bond spy film where computers are not central to the story.
+- Good Luck (×1): not an answer: Not identifiable as a specific computer-centred film or series.
+- Gort (×1): not an answer: A robot character from The Day the Earth Stood Still, not a computer or AI story.
+- Gunhed (×1): not an answer: A 1989 action film with no computer or hacking theme.
+- HAL 9000 (×1): not an answer: A computer character, not a film or series title (the film is 2001: A Space Odyssey).
+- Hacked (×1): not an answer: Too generic to identify a specific film with certainty.
+- Halo (×1): not an answer: A franchise about soldiers and an AI-ruled ring, but computers are not the story's central subject.
+- Hardwired (×1): not an answer: Unsure which film this refers to and whether computers are central.
+- Heads of State (×1): not an answer: A political comedy with no computer or hacking theme.
+- Heart of Stone (×1): **to the Inbox** as Heart of Stone (race): 2023 Netflix spy film in which The Heart is a sentient AI system central to the plot.
+- Hello Friend (×1): not an answer: Not identifiable as a specific computer-centred film or series.
+- Hi (×1): not an answer: Not a film or series title.
+- Hide and Seek (×1): not an answer: A thriller with no computer or hacking theme.
+- Hoppers (×1): not an answer: Pixar animated film about animal-robot hybrids, not about computers or hacking.
+- Hot Millions (×1): not an answer: 1968 crime comedy about an embezzlement scheme, with computers at most incidental.
+- Huey (×1): not an answer: Not a recognised film or TV series matching the prompt.
+- Hulkbuster (×1): not an answer: A Hulk armour suit from the Marvel films, not a film or series.
+- I (×1): not an answer: Not a named film or series.
+- I Did It My Way (×1): not an answer: Not a film or series about computers or hacking.
+- IMurders (×1): not an answer: Not a recognised film or series; looks like a misspelling of nothing.
+- Ignition (×1): not an answer: Ambiguous title with no known computing-centred film or series.
+- Inayathalam (×1): not an answer: Tamil film not known for computers or hacking as a central theme.
+- Infinity Chamber (×1): not an answer: Not a recognised film or series.
+- Interface (×1): not an answer: Not a recognised film or series with computers central to its story.
+- Interstellar (×1): not an answer: Space drama where the robot TARS and AI are peripheral to the story.
+- Invasion (×1): not an answer: Alien invasion series; technology is not the central theme.
+- Iron Man (×1): **to the Inbox** as Iron Man (npe): Marvel film centred on tech entrepreneur Tony Stark, his industry and the AI JARVIS.
+- Iron Man 2 (×1): **to the Inbox** as Iron Man 2 (leak): Sequel in which Stark Industries and the tech-industry plot remain central.
+- Iron Man 3 (×1): **to the Inbox** as Iron Man 3 (leak): Sequel in which Stark's technology and industry remain central to the plot.
+- Irumbu Thirai (×1): not an answer: Tamil action film not known for computers or hacking as a central theme.
+- Ism (×1): not an answer: Not a recognised film or series.
+- J.A.R.V.I.S (×1): not an answer: An AI character, not a film or series.
+- Jaegers (×1): not an answer: Giant robots from Pacific Rim, not a film or series about computers.
+- Jawan (×1): not an answer: Hindi action film not about computers or hacking.
+- Je Suis Auto (×1): not an answer: Not a recognised film or series.
+- Jimmy Neutron (×1): not an answer: Animated boy-genius inventor series where computers are not central.
+- Jumpin' Jack Flash (×1): **to the Inbox** as Jumpin' Jack Flash (race): 1986 thriller where a bank clerk is drawn into a spy plot through computer messages and hacking.
+- K-2SO (×1): not an answer: A droid character from Rogue One, not a film or series.
+- Kalki 2898 AD (×1): not an answer: Dystopian sci-fi epic where computers and AI are not central to the story.
+- Kamen Rider Drive (×1): not an answer: Tokusatsu series centred on car-based superheroes, not computers or hacking.
+- Kamen Rider Ex-Aid (×1): not an answer: Its central theme is video games, not computers or hacking, so it is unsure.
+- Krrish (×1): not an answer: Indian superhero film with no central computing theme.
+- Laptop (×1): not an answer: A device, not a film or TV series.
+- Lawnmower Man 2 (×1): **to the Inbox** as Lawnmower Man 2: Beyond Cyberspace (leak): 1996 film where virtual reality and cyberspace technology drive the plot.
+- LifeHack (×1): not an answer: A productivity term, not a film or TV series.
+- List of films about computers (×1): not an answer: A Wikipedia list, not a named work.
+- Logan's Run (×1): not an answer: Dystopian film where a computer governs society, but computers are not central to the story; unsure.
+- Loss of Sensation (×1): not an answer: Not a known film or TV series.
+- Lost in Space (×1): not an answer: Space-family adventure where the robot is not about computers or AI.
+- Love Flops (×1): not an answer: Not a known film or TV series about computing.
+- Love Phobia (×1): not an answer: Not a known film or TV series about computing.
+- Lucy (×1): not an answer: Luc Besson film about drug-enhanced brain capacity, not computers.
+- Machine (×1): not an answer: Too generic to identify a specific film or series; unsure.
+- Magic Kombat (×1): not an answer: A joke or misspelling of a fighting game, not a film about computing.
+- Margaux (×1): not an answer: Not a film or series about computers.
+- Marvin the Paranoid Android (×1): not an answer: A robot character in The Hitchhiker's Guide, not a work about computers.
+- Maschinenmensch (×1): not an answer: The robot Maria in Metropolis, where the robot is not about computing or AI as a central theme.
+- Master Control Program (×1): not an answer: A character in Tron, not a film or series itself.
+- Masterminds (×1): not an answer: Heist comedy with no central computing theme.
+- Max Knight (×1): not an answer: Not a known film or TV series about computing.
+- Max Steel (×1): not an answer: Superhero franchise with no central computing theme.
+- Mecha-King Ghidorah (×1): not an answer: Kaiju monster, not about computers.
+- Mechagodzilla (×1): not an answer: Robotic kaiju, not about computers or AI as a central theme.
+- Meet the Robinsons (×1): not an answer: Animated family film with no central computer or AI theme.
+- Men (×1): not an answer: Ambiguous title with no computing theme.
+- Menno's Mind (×1): not an answer: Unsure it exists as a computing-themed film or series.
+- Meta Runner (×1): not an answer: No known film or series by this name.
+- Metropolis (×1): not an answer: Its robot is central, but the story is about class and industry rather than computers or AI.
+- Mighty Morphin Power Rangers (×1): not an answer: Superhero series with no computing theme.
+- Minority Report (×1): not an answer: Precognition is the story's focus, and the computing system is secondary.
+- Mission (×1): not an answer: Ambiguous title with no computing theme.
+- Monsters of Man (×1): not an answer: War film with no computing theme.
+- Moon (×1): **to the Inbox** as Moon (leak): 2009 sci-fi film where the AI companion GERTY is central to the story.
+- Moonfall (×1): not an answer: Disaster film with no computing theme.
+- Murder Drones (×1): **to the Inbox** as Murder Drones (race): Animated series about self-aware robots, so AI is central to the story.
+- Nerve (×1): not an answer: The online platform is a plot device rather than the story's central tech theme.
+- Next (×1): not an answer: Precognition thriller with no central computing theme.
+- Nightmares (×1): not an answer: Ambiguous title with no computing theme.
+- O Horizon (×1): not an answer: No known film or series by this name.
+- Oblivion (×1): not an answer: Drones feature, but the story is not centrally about computers or AI.
+- Operation (×1): not an answer: Ambiguous title with no computing theme.
+- Operation Fortune (×1): not an answer: Spy comedy with no computing theme.
+- Osmosis (×1): not an answer: Unsure whether this is a computing-themed series.
+- Overdrawn at the Memory Bank (×1): not an answer: Unsure it exists as a computing-themed film.
+- PSV Garuda Vega (×1): not an answer: Not a known film or series.
+- Pacific Rim (×1): not an answer: Giant robot monster film where computers and AI are not central.
+- Paper Man (×1): not an answer: Comedy with no computing theme.
+- Paradise Lost (×1): not an answer: Title refers to a non-computing work or documentary with no computing theme.
+- Passengers (×1): not an answer: A 2016 romance about a hibernation ship; computers are not central to the story.
+- Perfect (×1): not an answer: Not a computing film; the title is generic and does not match a known work about tech.
+- Please Don't Date Him (×1): not an answer: Not a computing film or series; it is a romantic comedy.
+- Power Rangers (×1): not an answer: A superhero franchise with no central computing or hacking theme.
+- Predator (×1): not an answer: An alien hunter action film; technology is not central to the story.
+- Prometheus (×1): not an answer: A 2012 Alien prequel; its android is a supporting element, not a central theme.
+- Pulsar (×1): not an answer: Not a known film or series about computers or hacking.
+- R2-D2 (×1): not an answer: A fictional droid character, not a film or series.
+- RPG Metanoia (×1): not an answer: Not a recognised film or series about computers or hacking.
+- Rabbids Invasion (×1): not an answer: An animated kids' series about rabbit characters, with no computing theme.
+- Ratchet & Clank (×1): not an answer: A video-game adaptation about a lombax and a robot, not about computers or hacking.
+- Real Steel (×1): not an answer: A robot boxing drama; the robots are not computers or AI at the story's core.
+- Rebel Moon (×1): not an answer: A space-opera action film with no central computing or tech-industry theme.
+- Red One (×1): not an answer: A Christmas action-comedy about a Santa security operation, not about computing.
+- Red Rooms (×1): **to the Inbox** as Red Rooms (race): A 2023 Canadian thriller in which the dark-web livestreams of crimes are central to the plot.
+- Renner (×1): not an answer: A surname, not a film or series title.
+- Replicants (×1): not an answer: Refers to Blade Runner's androids; it is not a standalone film or series.
+- Replicas (×1): not an answer: A 2018 Keanu Reeves film about human cloning, not about computers or AI.
+- Resident Evil (×1): not an answer: A zombie horror franchise; corporate villainy is not about computing or hacking.
+- Rev-9 (×1): not an answer: Not a recognised film or series about computers or hacking.
+- Robby the Robot (×1): not an answer: A robot character from Forbidden Planet, not a film or series about computers.
+- RoboCop (×1): not an answer: A cyborg cop action film; the story centres on the man-machine hybrid rather than computing.
+- RoboCop 2 (×1): not an answer: A sequel focused on cyborg policing, not computers or hacking as central.
+- RoboCop 3 (×1): not an answer: A sequel focused on cyborg policing, not computers or hacking as central.
+- Robocop (×1): not an answer: The same film as RoboCop; the cyborg-cop story is not centrally about computing.
+- Rogue One (×1): not an answer: A Star Wars heist film about stealing Death Star plans, not centrally about computers or hacking.
+- Sanxingdui (×1): not an answer: An ancient archaeological site in China, not a film or TV series.
+- Sarap Mong Patayin (×1): not an answer: Not known to be a film or series about computers or hacking; unsure, so not a member.
+- Saturn 3 (×1): not an answer: A 1980 sci-fi film centred on a space station and a robot, not on computers or AI as the story's core.
+- Scream 7 (×1): not an answer: A slasher horror film with no central computer or hacking theme.
+- Screamers (×1): not an answer: A 1995 robot-war film; autonomous machines are present but computers or AI are not clearly central, so unsure.
+- Screenlife films (×1): not an answer: A genre label for films told through screens, not a specific named film or series.
+- Self/less (×1): not an answer: A 2015 film about mind transfer into a new body, not about computers or hacking.
+- Sentinels (×1): not an answer: No specific well-known film or series by this name centred on computers; unsure.
+- Serenity (×1): not an answer: A 2005 space western film about a ship's crew, not about computers or hacking.
+- Severance (×1): not an answer: A corporate dystopia about surgically divided memories; tech is present but not the central subject, so unsure.
+- Short Circuit 2 (×1): **to the Inbox** as Short Circuit 2 (race): A 1988 sequel centred on Johnny 5, a sentient robot whose AI nature drives the story.
+- Sibyl System (×1): the model's name 'Psycho-Pass' is already in the bank: The Sibyl System is the AI-driven judgement system at the centre of the anime series Psycho-Pass.
+- Sigaram Thodu (×1): not an answer: A Tamil film not known for computers or hacking as a central theme.
+- Silent Running (×1): not an answer: A 1972 film about a lone botanist tending plants in space; ship computers are incidental, not central.
+- Singularity (×1): not an answer: Refers to a concept; no clearly identified film or series by this name is known, so unsure.
+- Skyfall (×1): not an answer: A James Bond film where cyber threats are a plot element, not the central focus.
+- Skynet (×1): not an answer: A fictional AI from the Terminator franchise, not a film or series itself.
+- Small Soldiers (×1): not an answer: A 1998 film about toy soldiers with military programming; computers are not central to the story.
+- Spider-Man (×1): not an answer: A superhero franchise not centred on computers, hacking, or AI.
+- Spyder (×1): not an answer: A Tamil thriller not known for computers or hacking as a central theme.
+- Star Trek (×1): not an answer: A space exploration franchise where computers and AI are present but not the central story focus.
+- Star Trek Generations (×1): not an answer: A 1994 Star Trek film centred on time and the Nexus, not computers or hacking.
+- Star Wars (×1): not an answer: A space opera franchise where droids feature, but computers or AI are not central.
+- Superman (×1): not an answer: A superhero franchise with no central computer or hacking theme.
+- Superman III (×1): not an answer: Computers feature in the plot, but the film is a superhero comedy where technology is secondary.
+- Sword Art Online The Movie (×1): **to the Inbox** as Sword Art Online: The Movie -Ordinal Scale- (race): The story centres on a virtual-reality game and its hardware, so technology drives the plot.
+- T-1000 (×1): not an answer: A fictional Terminator robot, not a film or series.
+- T-3000 (×1): not an answer: A fictional robot model name, not a film or series.
+- T-800 (×1): not an answer: A fictional Terminator robot, not a film or series.
+- T-X (×1): not an answer: A fictional Terminator robot, not a film or series.
+- Tamizhuku En Ondrai Azhuthavum (×1): not an answer: Not confident it is a tech-centred work, so treated as not a member.
+- Team America (×1): not an answer: A puppet action comedy about world politics with no computer-centred story.
+- Television series (×1): not an answer: A generic phrase, not a named work.
+- Teri Baaton Mein Aisa Uljha Jiya (×1): not an answer: A romantic comedy in which technology is not central.
+- Terminal Entry (×1): not an answer: Not confident this is a real, tech-centred film or series.
+- Terminator (×1): **to the Inbox** as The Terminator (off-by-one): Skynet, an AI defence network, is central to the story of this film.
+- Terminator 2 (×1): **to the Inbox** as Terminator 2: Judgment Day (off-by-one): Skynet and the AI-driven future war are central to this film.
+- Terminator 3 (×1): **to the Inbox** as Terminator 3: Rise of the Machines (npe): The story centres on Skynet and machine takeover, making AI central.
+- Terminator Genisys (×1): **to the Inbox** as Terminator Genisys (npe): The plot revolves around Skynet and AI-driven time-travel conflict.
+- Terminator Salvation (×1): **to the Inbox** as Terminator Salvation (leak): The film depicts the war against Skynet's machines, with AI central to the story.
+- Terror of Mechagodzilla (×1): not an answer: A kaiju film with no computer or tech-centred story.
+- The AI Doc (×1): **to the Inbox** as The AI Doc: Or How I Became an Apocaloptimist (heisenbug): A documentary about artificial intelligence and its risks, making AI central.
+- The Age of A.I (×1): **to the Inbox** as The Age of A.I. (race): A docuseries about artificial intelligence and its impact on society.
+- The Avengers (×1): not an answer: A superhero ensemble film in which computers play only a minor role.
+- The Beast (×1): not an answer: Not a tech-centred film or series.
+- The Black Hole (×1): not an answer: A space adventure where robots are present but computers are not central.
+- The Borg (×1): not an answer: A fictional Star Trek collective, not a film or series.
+- The Bourne Ultimatum (×1): not an answer: A spy thriller where surveillance is a theme but computers are not central.
+- The Day the Earth Stood Still (×1): not an answer: A science-fiction film about an alien visitor, not computers or tech.
+- The Den (×1): not an answer: 2013 found-footage horror about a webcam site; the technology is a setting, not clearly the central subject.
+- The Deserter's Wife (×1): not an answer: Not a recognised film or series about computers or hackers.
+- The Dungeonmaster (×1): not an answer: 1984 fantasy film about a wizard-like figure in a dungeon, not about computers.
+- The Emoji Movie (×1): not an answer: Animated comedy about emojis living in a phone; the device is a setting, not a computing subject.
+- The First $20 Million Is Always the Hardest (×1): not an answer: Unsure of any such film or series about computers or the tech industry.
+- The Hitchhiker's Guide to the Galaxy (×1): not an answer: Space comedy; Deep Thought and the computer Earth feature, but computers are not the story's core.
+- The Invisible Boy (×1): **to the Inbox** as The Invisible Boy (heisenbug): 1957 film in which the supercomputer ARGUS is the central antagonist and plot driver.
+- The Iron Giant (×1): not an answer: A giant robot story about friendship and war, not about computers, hacking or AI.
+- The Last Screenwriter (×1): not an answer: Not a recognised film or series about computers or hackers.
+- The Last Starfighter (×1): not an answer: Space adventure where an arcade game is a recruitment device; computers are not central to the story.
+- The Residence (×1): not an answer: Not a recognised film or series about computers or hackers.
+- The Signal (×1): **to the Inbox** as The Signal (race): 2014 sci-fi thriller centred on hackers who intercept a mysterious signal.
+- The Social Reckoning (×1): not an answer: Not a recognised film or series about computers or the tech industry.
+- The Stepford Wives (×1): not an answer: Story about android-like wives in a suburb; not centrally about computers or AI.
+- The Supreme Intelligence (×1): not an answer: Unsure of any such film or series about computers or AI.
+- The Taken (×1): not an answer: Not a film or series about computers; unsure of the title.
+- The Terminator (×1): already added to the Inbox earlier in this run: 1984 film where the AI Skynet and its machines are central to the story.
+- The Time Machine (×1): not an answer: Time-travel story; no computers or AI are central to it.
+- The Wandering Earth (×1): **to the Inbox** as The Wandering Earth (race): 2019 Chinese sci-fi film in which the AI MOSS is central to the plot.
+- This list may not reflect recent changes (×1): not an answer: Not a film or series; it is interface text.
+- To Hare Is Human (×1): not an answer: Looney Tunes short about Bugs Bunny; no computers involved.
+- Tokyo Override (×1): not an answer: Unsure of any such film or series about computers or hackers.
+- Tomorrowland (×1): not an answer: Science fiction about a future world; computers are not central to the story.
+- Total Recall (×1): not an answer: Memory implants and identity; computers are not central to the story.
+- Tower Prep (×1): not an answer: Unsure of any such series; not known as being about computers.
+- Toy Story 5 (×1): not an answer: A family animated film about toys, with no central computer, hacking, or AI plot.
+- Turbulence 3 (×1): not an answer: A airplane-set thriller with no central computing or hacking plot.
+- Turn-On (×1): not an answer: A 1969 sitcom not about computers or technology.
+- UK (×1): not an answer: A country, not a film or TV series.
+- USSR (×1): not an answer: A country, not a film or TV series.
+- Ultron (×1): not an answer: A character name rather than a film or series title, so it is not a clear named instance.
+- Uncanny (×1): not an answer: Unsure of a film by this title centred on computers or AI.
+- Universal Soldier (×1): not an answer: An action film about cybernetically enhanced soldiers, not about computers or hacking.
+- Unknown (×1): not an answer: A generic word, not a named film or series.
+- Virtual Weapon (×1): not an answer: Unsure of a film by this title centred on computers or hacking.
+- Vision (×1): not an answer: A Marvel character name, not a film or series title.
+- VisionQuest (×1): not an answer: A sports drama about wrestling, not about computers.
+- WALL-E (×1): not an answer: An animated film about robots and environmental collapse, with computers and AI only as backdrop.
+- Wallace & Gromit (×1): not an answer: A claymation comedy series about inventions, not computers or AI.
+- We Need to Talk About A.I (×1): not an answer: Unsure this is a verifiable named film or series about AI.
+- Why Him? (×1): not an answer: A comedy where the tech industry is only a backdrop to the family plot.
+- Wreck-It Ralph (×1): not an answer: An animated film about video game characters, not computers or hacking.
+- X-Men (×1): not an answer: A superhero franchise about mutants, not computers or AI.
+- Year (×1): not an answer: A generic word, not a named film or series.
+- Yonder (×1): not an answer: Not a known film or series about computers or hacking.
+- Zardoz (×1): not an answer: A 1974 sci-fi film about a post-apocalyptic society, not about computers.
+- Zeiram (×1): not an answer: A sci-fi action franchise about a bounty hunter and a creature, not centred on computers or hacking.
+- Zeiram 2 (×1): not an answer: A sequel in the Zeiram action franchise, not centred on computers or hacking.
+- Zordon (×1): not an answer: A Power Rangers character name, not a film or series title.
+- Zords (×1): not an answer: Power Rangers vehicle name, not a film or series title.
+- iHuman (×1): **to the Inbox** as iHuman (race): Tiffany Shlain's 2003 documentary, in which technology's effect on humanity is central, though it is non-fiction rather than fiction or biopic.

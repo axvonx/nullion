@@ -35,6 +35,10 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - combinatory logic (auto)
 - answer set programming (auto)
 - tacit programming (auto)
+- Class-based (auto)
+- Higher-order programming | Higher-order (auto)
+- Parallel programming model (auto)
+- Visual programming (auto)
 
 ## Race condition
 - communicating sequential processes | CSP (auto)
@@ -50,6 +54,17 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - differentiable programming (auto)
 - array programming | Array-oriented | array language (auto)
 - dataflow programming | dataflow (auto)
+- Applicative programming | Applicative (auto)
+- Distributed programming (auto)
+- Unstructured programming | Non-structured programming (auto)
+- Object-based programming | Object-based (auto)
+- Partitioned global address space (auto)
+- Production system | Production (auto)
+- Rule-based programming (auto)
+- Service-oriented programming | Service-oriented (auto)
+- Point-free style (auto)
+- Programming by demonstration | by demonstration (auto)
+- Programming by example | by example (auto)
 
 ## Heisenbug
 - concurrent constraint logic programming (auto)
@@ -98,6 +113,24 @@ id: programming-paradigm · domain: languages-tools · status: approved
 - abductive logic programming (auto)
 - membrane computing (auto)
 - stack-oriented programming (auto)
+- Agent-oriented programming | Agent (auto)
+- Automatic mutual exclusion (auto)
+- Attribute-oriented programming (auto)
+- Invariant-based (auto)
+- von Neumann languages | Von Neumann programming languages (auto)
+- Attribute-oriented (auto)
 
 ## Bit Flip
 - choreographic programming
+
+## Inbox
+- Concurrent computing (suggested: leak)
+- Parallel computing (suggested: leak)
+- Petri net (suggested: race)
+- Quantum computing (suggested: race)
+- Signal programming (suggested: race)
+- EUP (suggested: heisenbug)
+- Origami programming | FOSD origami (suggested: heisenbug)
+- ROOP (suggested: heisenbug)
+- Message passing (suggested: race)
+- Shared memory (suggested: leak)

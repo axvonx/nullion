@@ -1,0 +1,465 @@
+# Missed-guess triage: javascript-engine.md (2026-12-07)
+
+## javascript-engine · Name a JavaScript engine
+
+- 100% Spec Compliance (×1): not an answer: Page text, not an engine name.
+- 42tiny-js branch (×1): **to the Inbox** (judge unsure) as 42tiny-js (heisenbug): Appears to be a branch or fork of the tiny-js interpreter, which I cannot confirm as a named engine.
+- ADOPTERS (×1): not an answer: GitHub page text.
+- About (×1): not an answer: GitHub page text.
+- Abstract-Syntax-Tree based optimizations (×1): not an answer: A technique, not an engine.
+- ActionScript Haxe (×1): not an answer: A language and a compiler, not a JavaScript engine.
+- Actions (×1): not an answer: GitHub page text.
+- Actions CI/CD and automation (×1): not an answer: GitHub page text.
+- Active Server Pages (×1): not an answer: A server-side web framework, not a JavaScript engine.
+- Activity (×1): not an answer: GitHub page text.
+- Adobe Flash Player 9 (×1): not an answer: Runs ActionScript, not JavaScript.
+- All Features (×1): not an answer: GitHub page text.
+- All gists (×1): not an answer: GitHub page text.
+- Any valid ES6 code is not necessarily a valid mJS code (×1): not an answer: A sentence, not an engine name.
+- Any valid mJS code is a valid ES6 code (×1): not an answer: A sentence, not an engine name.
+- Application Bundlers (×1): not an answer: A category of build tools, not an engine.
+- Asynchronous module definition (×1): not an answer: A module format specification, not an engine.
+- Aug 21 (×1): not an answer: A date, not an engine.
+- Aug 24 (×1): not an answer: A date, not an engine.
+- Back to GitHub (×1): not an answer: GitHub page text.
+- Backwards compatible with Node.js and npm (×1): not an answer: A description, not an engine name.
+- Blog (×1): not an answer: GitHub page text.
+- Branches (×1): not an answer: GitHub page text.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub page text.
+- Build Build with Copilot (×1): not an answer: GitHub page text.
+- Build with Copilot (×1): not an answer: GitHub navigation text, not a JavaScript engine.
+- Built-in Unicode support (×1): not an answer: A feature description, not a named engine.
+- Built-in debugger (×1): not an answer: A generic feature, not a named engine.
+- Built-in regular expression engine (×1): not an answer: A generic component description, not a named engine.
+- Business insights (×1): not an answer: Page text, not a JavaScript engine.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a JavaScript engine.
+- By Industry Healthcare (×1): not an answer: Page text, not a JavaScript engine.
+- Bytecode compiler (×1): not an answer: A generic component, not a named engine.
+- Bytecode dump/load for caching compiled functions (×1): not an answer: A feature description, not a named engine.
+- CBOR bindings (×1): not an answer: A data-format binding, not a JavaScript engine.
+- Call-Subroutine-Threaded Register-based virtual machine (×1): not an answer: A design description, not a named engine.
+- Calling C/C++ code from JavaScript (×1): not an answer: A feature description, not a named engine.
+- Cappuccino Objective-J (×1): not an answer: Objective-J is a language and Cappuccino a framework, neither a JavaScript engine.
+- Cascading Style Sheets (×1): not an answer: CSS, a styling language, not a JavaScript engine.
+- Category Outline Index Wikibook (×1): not an answer: Page text, not a JavaScript engine.
+- Certifications (×1): not an answer: Page text, not a JavaScript engine.
+- ChakraCore Chakra (×1): the model's name 'ChakraCore' is already in the bank: ChakraCore is Microsoft's open-source JavaScript engine, derived from Chakra.
+- Changelog (×1): not an answer: Page text, not a JavaScript engine.
+- Clone via HTTPS Clone using the web URL (×1): not an answer: GitHub UI text, not a JavaScript engine.
+- Cloudflare Workers (×1): not an answer: A serverless platform, not a JavaScript engine itself.
+- Code (×1): not an answer: Page text, not a JavaScript engine.
+- Code Quality Quality analysis (×1): not an answer: Page text, not a JavaScript engine.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text, not a JavaScript engine.
+- Code of Conduct (×1): not an answer: Page text, not a JavaScript engine.
+- CodeMirror Light Table (×1): not an answer: CodeMirror is a code editor component, not a JavaScript engine.
+- Codespaces Cloud development environments (×1): not an answer: This is GitHub Codespaces page text, not a JavaScript engine.
+- Common Language Runtime (×1): not an answer: The CLR is .NET's runtime for managed code, not a JavaScript engine.
+- Community (×1): not an answer: This is generic site navigation text.
+- Community Forum (×1): not an answer: This is generic site navigation text.
+- Company About (×1): not an answer: This is generic site navigation text.
+- Comparison of JavaScript frameworks (×1): not an answer: This is an article title about frameworks, not an engine.
+- Comparison of application virtualization software (×1): not an answer: This is an article title about virtualization software, not a JavaScript engine.
+- Comparison of browser engines (×1): not an answer: This is an article title, not a single named engine.
+- Comparison of engines (×1): not an answer: This is an article title, not a single named engine.
+- Comparison of engines DOM support (×1): not an answer: This is an article title about DOM support, not an engine.
+- Comparison of web browsers (×1): not an answer: This is an article title about browsers, not a JavaScript engine.
+- Constant folding (×1): not an answer: This is a compiler optimization technique, not an engine.
+- Contact (×1): not an answer: This is generic site navigation text.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: This is marketing page text, not a JavaScript engine.
+- Customer Stories (×1): not an answer: This is generic site navigation text.
+- Customer support (×1): not an answer: This is generic site navigation text.
+- Customize Copilot (×1): not an answer: This is UI text, not a JavaScript engine.
+- Dead code elimination (×1): not an answer: This is a compiler optimization technique, not an engine.
+- Dec 14 (×1): not an answer: This is a date, not a JavaScript engine.
+- Dec 15 (×1): not an answer: This is a date, not a JavaScript engine.
+- Developer articles (×1): not an answer: This is generic site navigation text.
+- Developers Learn Documentation (×1): not an answer: This is generic site navigation text.
+- Discord server (×1): not an answer: This is a community link, not a JavaScript engine.
+- Discussions (×1): not an answer: This is generic site navigation text.
+- Do not share my personal information (×1): not an answer: This is privacy page text, not a JavaScript engine.
+- Docker Hub (×1): not an answer: A container image registry, not a JavaScript engine.
+- Docs (×1): not an answer: Generic word for documentation, not an engine.
+- Document Object Model (×1): not an answer: A browser API for document structure, not an engine that runs JavaScript.
+- Documentation (×1): not an answer: Generic term, not an engine.
+- Documentation generators (×1): not an answer: A category of tools, not a named JavaScript engine.
+- Douglas Crockford (×1): not an answer: A person, not an engine.
+- Download ZIP (×1): not an answer: Page text from a download button, not an engine.
+- ECMA-262 (×1): not an answer: The ECMAScript language specification, not an implementation.
+- ECMA-402 (×1): not an answer: The ECMAScript Internationalization API specification, not an implementation.
+- ECMAScript 2015 (×1): not an answer: A specification edition, not an implementation.
+- ECMAScript 2016 (×1): not an answer: A specification edition, not an implementation.
+- ECMAScript 5.1 (×1): not an answer: A specification edition, not an implementation.
+- ECMAScript 6 (×1): not an answer: A specification edition, not an implementation.
+- ECMAScript E5/E5.1 (×1): not an answer: A specification edition, not an implementation.
+- ECMAScript Edition 5.1 Language Specification (×1): not an answer: A specification document, not an implementation.
+- ECMAScript Test Suite (×1): not an answer: A conformance test suite, not an engine.
+- ECMAScript proposals (×1): not an answer: Proposed language features, not an implementation.
+- ES2015 TypedArray and Node.js Buffer bindings (×1): not an answer: Bindings and data types, not a named engine.
+- ES5.1 (×1): not an answer: A specification edition, not an implementation.
+- ES6 with some exceptions (×1): not an answer: A phrase about spec compliance, not a named implementation.
+- ES6/7 (×1): not an answer: A specification edition reference, not an implementation.
+- Ease of modification (×1): not an answer: A generic quality, not an engine.
+- Easy to embed (×1): not an answer: A generic quality phrase, not an engine name.
+- Ecma International (×1): not an answer: The standards organisation, not an engine.
+- Embed Embed this gist in your website (×1): not an answer: GitHub gist page text, not an engine.
+- Embeddability in systems like Oracle RDBMS or MySQL (×1): not an answer: Page text describing a feature, not a named engine.
+- Encoding API (×1): not an answer: A web API, not a JavaScript engine.
+- Enterprises (×1): not an answer: Page navigation text.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page navigation text.
+- Events & webinars (×1): not an answer: Page navigation text.
+- Explore Trending repos (×1): not an answer: Page navigation text.
+- Ext JS (×1): not an answer: A JavaScript UI framework, not an engine that executes JavaScript.
+- Feb 10 (×1): not an answer: A date, not an engine.
+- Financial services (×1): not an answer: Page text, not an engine.
+- Firefox Inspector (×1): not an answer: A developer tool, not a JavaScript engine.
+- Fork 15 (×1): not an answer: Page UI text.
+- Fork 4 (×1): not an answer: Page UI text.
+- Forks 15 (×1): not an answer: Page UI text.
+- Full compatibility with the latest ECMAScript specification (×1): not an answer: A description, not a named engine.
+- GPL v2 with the Classpath exception (×1): not an answer: A license, not an engine.
+- GPL-2.0+ (×1): not an answer: A license, not an engine.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Page marketing text.
+- GitHub Repository hosting (×1): not an answer: Page text, not an engine.
+- GitHub Sponsors (×1): not an answer: A GitHub feature, not an engine.
+- GitHub Status (×1): not an answer: A GitHub status page, not an engine.
+- GitHub issues (×1): not an answer: A GitHub feature, not an engine.
+- GitHub releases (×1): not an answer: A GitHub feature, not an engine.
+- Go fast (×1): not an answer: A slogan, not an engine.
+- Google Closure Compiler (×1): not an answer: A JavaScript compiler/optimizer that does not execute JavaScript.
+- Google Web Toolkit (×1): not an answer: A Java-to-JavaScript compiler and framework, not a JavaScript engine.
+- Government (×1): not an answer: Not a JavaScript engine; a generic word.
+- HTML HTML5 (×1): not an answer: HTML markup standard, not a JavaScript engine.
+- Healthcare (×1): not an answer: Generic word, not a JavaScript engine.
+- High performance async I/O with Rust and Tokio (×1): not an answer: A description of a technique, not a named engine.
+- ICU4X for Intl-related functionality (×1): not an answer: ICU4X is an internationalization library, not a JavaScript engine.
+- ISC license (×1): not an answer: A software license, not a JavaScript engine.
+- Incremental praise/exact mark-and-sweep garbage collector (×1): not an answer: A garbage collection technique, not a named engine.
+- Insights (×1): not an answer: Generic word, not a JavaScript engine.
+- Integrations (×1): not an answer: Generic word, not a JavaScript engine.
+- Internet Archive (×1): not an answer: A digital library, not a JavaScript engine.
+- Internet Explorer (×1): not an answer: A browser; its engine (Trident/Chakra) is the answer, not the browser name.
+- Internet Explorer 9 (×1): not an answer: A browser version; its engine is Trident, not the browser name.
+- Interoperability with Java (×1): not an answer: A feature description, not a named engine.
+- Issues (×1): not an answer: Generic word, not a JavaScript engine.
+- Issues 8 (×1): not an answer: Not a JavaScript engine.
+- JDK 6 (×1): not an answer: A Java development kit release; Nashorn, its JS engine, arrived in JDK 8.
+- JSON parsing and output (×1): not an answer: A task description, not a named engine.
+- JScript JScript .NET (×1): the model's name 'JScript' is already in the bank: Microsoft's ECMAScript-based JScript engine, with JScript .NET as a variant.
+- James Webb Space Telescope (×1): not an answer: An astronomy observatory, not a JavaScript engine.
+- Java Development Kit (×1): not an answer: A Java toolkit, not a JavaScript engine.
+- JavaScript (×1): not an answer: The language itself, not a named engine implementation.
+- JavaScript engine (×1): not an answer: A generic category, not a named engine.
+- JavaScript engines (×1): not an answer: A generic category, not a named engine.
+- JavaScript frameworks (×1): not an answer: A generic category, not a JavaScript engine.
+- JavaScript libraries (×1): not an answer: A generic category, not a JavaScript engine.
+- JavaScript library (×1): not an answer: A category of software, not a named JavaScript engine.
+- JavaScript syntax (×1): not an answer: The language's grammar, not an engine.
+- JavaScript web frameworks (×1): not an answer: A category of libraries for building web apps, not an engine.
+- Jesse James Garrett (×1): not an answer: A person, credited with coining AJAX.
+- JsUnit (×1): not an answer: A JavaScript unit testing framework, not an engine.
+- Just-in-time compilation (×1): not an answer: A compilation technique used by engines, not a named engine.
+- LGPL-2.0 (×1): not an answer: A software license.
+- LGPL-2.0+ (×1): not an answer: A software license.
+- LGPL-2.1 (×1): not an answer: A software license.
+- LGPL-2.1+ (×1): not an answer: A software license.
+- LGPL-3.0+ (×1): not an answer: A software license.
+- LICENSE (×1): not an answer: A generic file name for license text.
+- Learn more about clone URLs (×1): not an answer: Page text from a git hosting UI.
+- LibJS test-js (×1): not an answer: A test runner for the LibJS engine, not an engine itself.
+- LibJS tests (×1): not an answer: The test suite for LibJS, not an engine.
+- Liberal license (×1): not an answer: A generic description of a license type.
+- List of ECMAScript engines (×1): not an answer: A Wikipedia list title, not an engine.
+- List of JavaScript engines (×1): not an answer: A Wikipedia list title, not an engine.
+- List of JavaScript libraries (×1): not an answer: A Wikipedia list title, not an engine.
+- List of JavaScript unit testing frameworks (×1): not an answer: A Wikipedia list title, not an engine.
+- Logo (×1): not an answer: A programming language, not a JavaScript engine.
+- MIT license (×1): not an answer: A software license.
+- MIX 10 (×1): not an answer: Not a JavaScript engine; MIX is Knuth's assembly language.
+- MPL-1.1+ (×1): not an answer: A software license.
+- Makefile (×1): not an answer: A build script file, not an engine.
+- Manage cookies (×1): not an answer: A browser settings action, not a JavaScript engine.
+- Manufacturing (×1): not an answer: A general industry word, not a JavaScript engine.
+- Mar 29 (×1): not an answer: A date, not a JavaScript engine.
+- Microsoft Edge Legacy (×1): not an answer: A browser whose JavaScript engine was Chakra; the browser itself is not an engine.
+- Microsoft Script Debugger (×1): not an answer: A debugging tool for JScript, not an engine that executes code.
+- Microsoft Script Editor (×1): not an answer: An editing tool, not an engine that executes code.
+- Name (×1): not an answer: A generic word, not a JavaScript engine.
+- Native support for TypeScript and JSX (×1): not an answer: A feature description, not a named engine.
+- Netscape Navigator (×1): not an answer: A browser, not a JavaScript engine.
+- Netscape Navigator 2.0b1 (×1): not an answer: A browser release, not a JavaScript engine.
+- No bytecode. Interprets JS code directly (×1): not an answer: A description of execution style, not a named engine.
+- Node.js Buffer (×1): not an answer: A Node.js API class for binary data, not an engine.
+- Node/npm support IN ANY SHAPE OR FORM (×1): not an answer: A phrase, not a named engine.
+- Nonprofits (×1): not an answer: A category of organisations, not a JavaScript engine.
+- Notifications (×1): not an answer: A browser feature, not a JavaScript engine.
+- Nov 12 (×1): not an answer: A date, not a JavaScript engine.
+- Nov 19 (×1): not an answer: A date, not a JavaScript engine.
+- Oct 16 (×1): not an answer: A date, not a JavaScript engine.
+- Oct 17 (×1): not an answer: A date, not a JavaScript engine.
+- Oracle RDBMS (×1): not an answer: A relational database system, not a JavaScript engine.
+- Package managers (×1): not an answer: A category of tools, not a JavaScript engine.
+- Partners (×1): not an answer: A generic word, not a JavaScript engine.
+- Perfomance optimized hash maps (×1): not an answer: A data-structure description, not a named engine.
+- Please reload this page (×1): not an answer: Page text, not a JavaScript engine.
+- Post-ES5 feature status (×1): not an answer: A compatibility-table title, not a named engine.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Vendor marketing page text, not an engine.
+- Pricing (×1): not an answer: Website navigation text, not an engine.
+- Privacy (×1): not an answer: Website navigation text, not an engine.
+- Projects (×1): not an answer: Website navigation text, not an engine.
+- Pull requests (×1): not an answer: Code-hosting UI text, not an engine.
+- Pull requests 5 (×1): not an answer: Code-hosting UI text with a count, not an engine.
+- QuickJS attribution (×1): not an answer: Page text ('attribution') appended to a real engine name, so it is not a clean engine name.
+- README (×1): not an answer: Repository file name, not an engine.
+- README.md (×1): not an answer: Repository file name, not an engine.
+- Readme (×1): not an answer: Repository file name, not an engine.
+- Related technologies (×1): not an answer: Page section heading, not an engine.
+- Reload (×1): not an answer: Browser UI action, not an engine.
+- Report repository (×1): not an answer: Code-hosting UI text, not an engine.
+- Resource center (×1): not an answer: Website navigation text, not an engine.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not an engine.
+- Revisions 33 (×1): not an answer: Version-history UI text, not an engine.
+- Running JavaScript with the best possible performance (×1): not an answer: Marketing sentence, not an engine name.
+- Safari Web Inspector (×1): not an answer: A developer tool; Safari's JS engine is JavaScriptCore, not the inspector.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Vendor marketing text, not an engine.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Vendor marketing text, not an engine.
+- Secure by default (×1): not an answer: Marketing phrase, not an engine.
+- Security (×1): not an answer: Website navigation text, not an engine.
+- Security and quality (×1): not an answer: Website navigation text, not an engine.
+- See all industries (×1): not an answer: Website navigation text, not an engine.
+- Sep 10 (×1): not an answer: A date, not an engine.
+- Sep 23 (×1): not an answer: A calendar date, not a JavaScript engine.
+- Sep 8 (×1): not an answer: A calendar date, not a JavaScript engine.
+- Sep 9 (×1): not an answer: A calendar date, not a JavaScript engine.
+- SerenityOS's LibJS (×1): the model's name 'LibJS' is already in the bank: LibJS is the JavaScript engine in the SerenityOS project, later used in Ladybird.
+- Server-side JavaScript (×1): not an answer: A general concept or usage, not a named engine.
+- Share Copy sharable link for this gist (×1): not an answer: GitHub gist page UI text.
+- Sign in to comment (×1): not an answer: Website UI text.
+- Sign up (×1): not an answer: Website UI text.
+- Sign up for free (×1): not an answer: Website UI text.
+- Simple upgrading from applications based on Nashorn or Rhino (×1): not an answer: Marketing text describing a migration path, not an engine name.
+- Skip to content (×1): not an answer: Website accessibility link text.
+- Small and medium teams (×1): not an answer: Website page text about customers.
+- Small and simple embedding API (×1): not an answer: A feature description, not a named engine.
+- Small built-in standard library with C library wrappers (×1): not an answer: A feature description, not a named engine.
+- SpiderMonkey TraceMonkey (×1): not an answer: TraceMonkey was a tracing JIT inside SpiderMonkey, not a separate engine.
+- Spidermonkey tests (×1): not an answer: A test suite for an engine, not an engine itself.
+- Star 16 (×1): not an answer: GitHub star count text.
+- Star 189 (×1): not an answer: GitHub star count text.
+- Star 251 (×1): not an answer: GitHub star count text.
+- Stars 188 (×1): not an answer: GitHub star count text.
+- Startups (×1): not an answer: Website page text about customers.
+- Status (×1): not an answer: Website navigation text.
+- Support Customer support (×1): not an answer: Website navigation text.
+- Support as many Web Standard API's as possible (×1): not an answer: A goal statement, not an engine name.
+- Support for Deno.* APIs outside of possible shims (×1): not an answer: A feature description, not an engine name.
+- Support for Node.js applications (×1): not an answer: A feature description, not a JavaScript engine.
+- TC39 (×1): not an answer: The TC39 committee standardises ECMAScript but does not implement an engine.
+- Tags (×1): not an answer: A generic GitHub page label, not an engine.
+- Terms (×1): not an answer: A legal page, not an engine.
+- Training (×1): not an answer: A generic word, not an engine.
+- Trending repos (×1): not an answer: A GitHub page section, not an engine.
+- Trust Center (×1): not an answer: A Microsoft/GitHub security portal, not an engine.
+- Type inference (×1): not an answer: A type-system concept, not an engine.
+- URL Imports (×1): not an answer: A module-loading feature, not an engine.
+- URL imports (×1): not an answer: A module-loading feature, not an engine.
+- Unit testing frameworks (×1): not an answer: A category of tools, not an engine.
+- Unlicense (×1): not an answer: A public-domain licence, not an engine.
+- Unlicense license (×1): not an answer: A public-domain licence, not an engine.
+- Unobtrusive JavaScript (×1): not an answer: A web-development practice, not an engine.
+- View all files (×1): not an answer: A GitHub UI label, not an engine.
+- Visual Studio Code (×1): not an answer: A code editor, not a JavaScript engine.
+- Visual Studio Express (×1): not an answer: A Microsoft IDE edition, not a JavaScript engine.
+- Visual Studio Team Services (×1): not an answer: A Microsoft DevOps service, not a JavaScript engine.
+- Visual Studio Visual Studio Express (×1): not an answer: A garbled IDE name, not a JavaScript engine.
+- Wakanda Framework (×1): not an answer: A web application framework, not a JavaScript engine.
+- Web IDL (×1): not an answer: An interface definition language, not an engine.
+- WebAssembly Components (×1): not an answer: A WebAssembly concept, not a JavaScript engine.
+- Why GitHub (×1): not an answer: A GitHub marketing page, not an engine.
+- Winter Community Group specification (×1): not an answer: A specification from a community group, not an engine.
+- WinterCG (×1): not an answer: A web-interoperability community group, not an engine.
+- Zig programming language (×1): not an answer: Zig is a systems programming language, not a JavaScript engine.
+- ahaoboy (×1): not an answer: A username, not a named JavaScript engine.
+- ahead-of-time (×1): not an answer: A compilation technique, not a named engine.
+- app (×1): not an answer: Generic word, not a named engine.
+- asm.js (×1): not an answer: A strict subset of JavaScript, not an engine that executes code.
+- bdwgc for garbage collected allocations (×1): not an answer: Boehm-Demers-Weiser garbage collector, a memory library rather than a JavaScript engine.
+- bench (×1): not an answer: Generic word, not a named engine.
+- bga (×1): **to the Inbox** (judge unsure) as bga (heisenbug): Not recognised as a JavaScript engine; needs reviewer check.
+- bkil (×1): **to the Inbox** (judge unsure) as bkil (heisenbug): Not recognised as a JavaScript engine; looks like a username; needs reviewer check.
+- boajs.dev/conformance (×1): not an answer: A URL to the Boa project's conformance page, not a named engine.
+- browser engine (×1): not an answer: A generic category, not a named engine.
+- bterlson/test262-harness (×1): not an answer: A test harness repository, not a JavaScript engine.
+- build (×1): not an answer: Generic word, not a named engine.
+- bundling. elsa bundle (×1): not an answer: A description of an action, not a named engine.
+- buttondown.com (×1): not an answer: A website, not a JavaScript engine.
+- bytecode (×1): not an answer: A generic concept, not a named engine.
+- cd engines/<name>/ && make (×1): not an answer: A shell command, not a named engine.
+- comparison (×1): not an answer: Generic word, not a named engine.
+- compiles TypeScript out of the box (×1): not an answer: A feature description, not a named engine.
+- compiling to native distributable binaries. elsa compile (×1): not an answer: A description of an action, not a named engine.
+- conformance (×1): not an answer: Generic word, not a named engine.
+- container (×1): not an answer: Generic word, not a named engine.
+- container run -it docker.io/ivankra/javascript-zoo (×1): not an answer: A container command for a collection of engines, not a single named engine.
+- context threading (×1): not an answer: An interpreter technique, not a named engine.
+- data @ 450da50 (×1): not an answer: A git reference, not a named engine.
+- direct-threaded (×1): not an answer: A dispatch technique for interpreters, not a named JavaScript engine.
+- docker run -it ivankra/javascript-zoo (×1): not an answer: A shell command, not an engine name.
+- documentation (×1): not an answer: A generic word, not an engine.
+- eatonphil.com (×1): not an answer: A personal blog domain, not an engine.
+- ecma-262 (×1): not an answer: The ECMAScript specification document, not an implementation.
+- ecmascript (×1): not an answer: The standard's name, not a named implementation.
+- ecmascript-wiki (×1): not an answer: A wiki about the standard, not an engine.
+- ecmascript.wiki (×1): not an answer: A wiki about the standard, not an engine.
+- engines (×1): not an answer: A generic plural word, not a specific engine.
+- engines.json (×1): not an answer: A configuration file name, not an engine.
+- esbuild (×1): not an answer: A bundler and minifier that does not execute JavaScript.
+- eshost (×1): not an answer: A host-abstraction tool for running engines, not an engine itself.
+- eshost-cli (×1): not an answer: Command-line front end to eshost, not an engine.
+- esvu (×1): not an answer: An installer/updater for JavaScript engines, not an engine.
+- full sketch (×1): not an answer: Not an engine name.
+- game engines (×1): not an answer: A generic category, not a JavaScript engine.
+- github/ workflows (×1): not an answer: A GitHub Actions folder, not an engine.
+- gitignore (×1): not an answer: A Git config file, not an engine.
+- gitmodules (×1): not an answer: A Git config file, not an engine.
+- guest271314 (×1): not an answer: A GitHub username, not an engine.
+- harness (×1): not an answer: A generic testing term, not an engine.
+- http://piter.io/projects/js2py (×1): **to the Inbox** as Js2Py (race): A Python library that translates and runs JavaScript, effectively a JS engine written in Python.
+- https://bellard.org/quickjs/ (×1): the model's name 'QuickJS' is already in the bank: A small, real JavaScript engine by Fabrice Bellard.
+- https://boajs.dev (×1): the model's name 'Boa' is already in the bank: A JavaScript engine written in Rust.
+- https://code.qt.io/cgit/qt/qtdeclarative.git/tree/src/qml (×1): the model's name 'Qt V4' is already in the bank: The JavaScript engine inside Qt's QML module, historically called V4.
+- https://code.qt.io/cgit/qt/qtscript.git (×1): the model's name 'Qt Script' is already in the bank: Qt Script is Qt's ECMAScript engine, and this is its source repository.
+- https://codeberg.org/kiesel-js/kiesel (×1): the model's name 'Kiesel' is already in the bank: Kiesel is an ECMAScript engine project hosted on Codeberg.
+- https://doc.qt.io/qt-5/qtscript-index.html (×1): the model's name 'Qt Script' is already in the bank: Qt 5 documentation for the Qt Script JavaScript engine.
+- https://doc.qt.io/qt-6/qjsengine.html (×1): **to the Inbox** as QJSEngine (race): Qt 6 documentation for QJSEngine, which executes JavaScript.
+- https://engine262.js.org (×1): the model's name 'engine262' is already in the bank: engine262 is a spec-compliant ECMAScript engine written in JavaScript.
+- https://git.ghostscript.com/?p=mujs.git (×1): the model's name 'MuJS' is already in the bank: MuJS is Artifex's small embeddable JavaScript interpreter.
+- https://github.com/BeRo1985/besen (×1): the model's name 'Besen' is already in the bank: Besen is a JavaScript engine written in Pascal.
+- https://github.com/CanadaHonk/porffor (×1): the model's name 'Porffor' is already in the bank: Porffor is an experimental JavaScript engine and ahead-of-time compiler.
+- https://github.com/Moddable-OpenSource/moddable (×1): the model's name 'XS' is already in the bank: The Moddable SDK includes the XS JavaScript engine.
+- https://github.com/NeilFraser/JS-Interpreter (×1): the model's name 'JS-Interpreter' is already in the bank: JS-Interpreter is Neil Fraser's JavaScript interpreter written in JavaScript.
+- https://github.com/PerryTS/perry (×1): **to the Inbox** (judge unsure) as perry (heisenbug): I do not recognise this as a JavaScript engine.
+- https://github.com/PiotrDabkowski/Js2Py (×1): the model's name 'Js2Py' is **in the Inbox only: still rejected in play**: Js2Py translates and executes JavaScript from within Python.
+- https://github.com/ReevaJS/reeva (×1): **to the Inbox** as Reeva (heisenbug): Reeva is a JavaScript engine written in Java.
+- https://github.com/Samsung/escargot (×1): the model's name 'Escargot' is already in the bank: Escargot is Samsung's embeddable JavaScript engine.
+- https://github.com/Sharktheone/yavashark (×1): **to the Inbox** as YavaShark (heisenbug): YavaShark is a JavaScript engine project written in Rust.
+- https://github.com/Starlight-JS/starlight (×1): **to the Inbox** (judge unsure) as starlight (heisenbug): I am not sure this is a JavaScript engine rather than an unrelated project.
+- https://github.com/akakist (×1): not an answer: This is a GitHub user profile, not a named engine.
+- https://github.com/akakist/mtjs (×1): **to the Inbox** (judge unsure) as mtjs (heisenbug): I do not recognise this as a JavaScript engine.
+- https://github.com/bellard/quickjs (×1): the model's name 'QuickJS' is already in the bank: QuickJS is Fabrice Bellard's small ECMAScript engine.
+- https://github.com/boa-dev/boa (×1): the model's name 'Boa' is already in the bank: Boa is an ECMAScript engine written in Rust.
+- https://github.com/cesanta/elk (×1): the model's name 'Elk' is already in the bank: Elk is Cesanta's small embedded JavaScript engine.
+- https://github.com/cesanta/mjs (×1): the model's name 'mJS' is already in the bank: mJS is Cesanta's embedded JavaScript engine.
+- https://github.com/chakra-core/ChakraCore (×1): the model's name 'ChakraCore' is already in the bank: ChakraCore is Microsoft's open-source JavaScript engine.
+- https://github.com/constellation/iv (×1): **to the Inbox** as iv (heisenbug): iv is a JavaScript engine written in C++ by Constellation.
+- https://github.com/dop251/goja (×1): the model's name 'Goja' is already in the bank: Goja is an ECMAScript/JavaScript engine written in Go.
+- https://github.com/dop251/goja/milestone/1?closed=1 (×1): the model's name 'Goja' is already in the bank: Goja is a Go implementation of ECMAScript 5.1+; the link is a milestone page within its repo.
+- https://github.com/eclipsesource/J2V8 (×1): **to the Inbox** as J2V8 (heisenbug): J2V8 is a Java binding that executes JavaScript through the V8 engine.
+- https://github.com/engine262/engine262 (×1): the model's name 'engine262' is already in the bank: engine262 is a spec-compliant ECMAScript engine written in JavaScript.
+- https://github.com/espruino/Espruino (×1): the model's name 'Espruino' is already in the bank: Espruino is a JavaScript interpreter for microcontrollers.
+- https://github.com/facebook/hermes (×1): the model's name 'Hermes' is already in the bank: Hermes is Meta's JavaScript engine, used by React Native.
+- https://github.com/ferus-web/bali (×1): **to the Inbox** (judge unsure) as https://github.com/ferus-web/bali (heisenbug): I do not recognise Bali as a JavaScript engine, so it goes to review.
+- https://github.com/gfwilliams/tiny-js (×1): the model's name 'tiny-js' is already in the bank: tiny-js is a small C++ JavaScript interpreter by Gordon Williams, the author of Espruino.
+- https://github.com/higgsjs/Higgs (×1): **to the Inbox** as Higgs (heisenbug): Higgs is a research JavaScript engine written in D.
+- https://github.com/jerryscript-project/jerryscript (×1): the model's name 'JerryScript' is already in the bank: JerryScript is a lightweight ECMAScript engine for IoT devices.
+- https://github.com/mozilla/rhino (×1): the model's name 'Rhino' is already in the bank: Rhino is Mozilla's JavaScript engine for Java.
+- https://github.com/ndreynolds/flathead (×1): **to the Inbox** as Flathead (heisenbug): Flathead is a JavaScript interpreter written in Ruby.
+- https://github.com/nginx/njs (×1): the model's name 'njs' is already in the bank: njs is NGINX's JavaScript engine used for scripting in NGINX.
+- https://github.com/openjdk/nashorn (×1): the model's name 'Nashorn' is already in the bank: Nashorn was the JavaScript engine bundled with Java 8 to 14.
+- https://github.com/oracle/graaljs (×1): the model's name 'GraalJS' is already in the bank: GraalJS is Oracle's ECMAScript implementation on the GraalVM platform.
+- https://github.com/robertkrimen/otto (×1): the model's name 'Otto' is already in the bank: Otto is a JavaScript interpreter written in Go.
+- https://github.com/sebastienros/jint (×1): the model's name 'Jint' is already in the bank: Jint is a JavaScript interpreter for .NET.
+- https://github.com/svaarala/duktape (×1): the model's name 'Duktape' is already in the bank: Duktape is an embeddable ECMAScript engine written in C.
+- https://github.com/trynova/nova (×1): the model's name 'Nova' is already in the bank: Nova is a JavaScript engine written in Rust.
+- https://github.com/vercel-labs/scriptc (×1): **to the Inbox** (judge unsure) as https://github.com/vercel-labs/scriptc (heisenbug): I do not recognise scriptc as a JavaScript engine, so it goes to review.
+- https://jerryscript.net (×1): the model's name 'JerryScript' is already in the bank: jerryscript.net is the project site for JerryScript, an ECMAScript engine.
+- https://kiesel.dev (×1): the model's name 'Kiesel' is already in the bank: Kiesel is an ECMAScript engine project, with its site at kiesel.dev.
+- https://libjs.dev (×1): the model's name 'LibJS' is already in the bank: LibJS is the JavaScript engine of the SerenityOS and Ladybird browser projects.
+- https://mongoose-os.com (×1): not an answer: Mongoose OS is an IoT operating system, not a JavaScript engine itself.
+- https://mozilla.github.io/rhino (×1): the model's name 'Rhino' is already in the bank: This is the documentation site for Mozilla's Rhino JavaScript engine.
+- https://mujs.com (×1): the model's name 'MuJS' is already in the bank: MuJS is a lightweight embeddable JavaScript interpreter from Artifex.
+- https://nginx.org/en/docs/njs/ (×1): the model's name 'njs' is already in the bank: njs is NGINX's embedded JavaScript engine, an ECMAScript subset that runs inside nginx.
+- https://openjdk.org/projects/nashorn (×1): the model's name 'Nashorn' is already in the bank: Nashorn was the JavaScript engine bundled with Java 8 through 14, built on the JVM.
+- https://perryts.com/ (×1): **to the Inbox** (judge unsure) as PerryTS (heisenbug): I don't recognise this project well enough to tell whether it is a JavaScript engine.
+- https://porffor.dev (×1): the model's name 'Porffor' is already in the bank: Porffor is an independent JavaScript engine and ahead-of-time compiler, written from scratch.
+- https://porffor.goose.icu (×1): the model's name 'Porffor' is already in the bank: This is another site for the Porffor JavaScript engine project.
+- https://scriptc.dev (×1): **to the Inbox** (judge unsure) as ScriptC (heisenbug): I don't recognise this project well enough to tell whether it is a JavaScript engine.
+- https://searchfox.org/mozilla-central/source/js (×1): the model's name 'SpiderMonkey' is already in the bank: This is Mozilla's source tree for the js directory, where SpiderMonkey, Firefox's JavaScript engine, lives.
+- https://source.chromium.org/chromium/chromium/src/+/main:v8/ (×1): the model's name 'V8' is already in the bank: This is the v8 directory of Chromium's source, and V8 is Google's JavaScript engine.
+- https://spidermonkey.dev (×1): the model's name 'SpiderMonkey' is already in the bank: SpiderMonkey is Mozilla's JavaScript engine used in Firefox.
+- https://teletype.in/@starlight-js (×1): the model's name 'Starlight' is **in the Inbox only: still rejected in play**: I don't recognise this project well enough to tell whether it is a JavaScript engine.
+- https://trac.webkit.org/wiki/JavaScriptCore (×1): the model's name 'JavaScriptCore' is already in the bank: JavaScriptCore is WebKit's JavaScript engine, used in Safari.
+- https://v8.dev (×1): the model's name 'V8' is already in the bank: V8 is Google's open-source JavaScript engine used in Chrome and Node.js.
+- https://www.espruino.com (×1): the model's name 'Espruino' is already in the bank: Espruino is a JavaScript interpreter for microcontrollers.
+- https://www.graalvm.org/dev/reference-manual/js/ (×1): the model's name 'GraalJS' is already in the bank: GraalJS is the ECMAScript implementation on GraalVM.
+- https://www.moddable.com (×1): the model's name 'XS' is already in the bank: Moddable's SDK runs JavaScript on its embedded XS engine.
+- inline caching (×1): not an answer: Inline caching is an optimisation technique used inside engines, not an engine itself.
+- interpreter (×1): not an answer: This is a generic term for a kind of program, not a named JavaScript engine.
+- interpreters (×1): not an answer: This is a generic plural term, not a named JavaScript engine.
+- intro article (×1): not an answer: This describes a document, not a JavaScript engine.
+- invokedynamic (×1): not an answer: invokedynamic is a JVM bytecode instruction, not a JavaScript engine.
+- is relatively easy to emit and compile (×1): not an answer: This is a phrase from page text, not a JavaScript engine.
+- it can be used essentially everywhere (×1): not an answer: This is a phrase from page text, not a JavaScript engine.
+- ivankra (×1): not an answer: This looks like a person's handle, not a JavaScript engine.
+- javascript (×1): not an answer: This names the language itself, not an engine that executes it.
+- javascript-engine (×1): not an answer: This is a generic category, not a named JavaScript engine.
+- javascript-zoo (×1): not an answer: A collection of many engines packaged for testing, not a single engine itself.
+- javascript_engines_and_runtimes.md (×1): not an answer: A filename, not an engine.
+- jlucaso1/js-compiled#2 (×1): not an answer: A GitHub issue reference, not an engine.
+- js (×1): the model's name 'SpiderMonkey' is already in the bank: Bare 'js' is the name of SpiderMonkey's shell binary, but it could be read as a generic term, so a reviewer should decide.
+- jsvu (×1): not an answer: A tool that installs and updates JavaScript engines, not an engine.
+- just-in-time compilation (×1): not an answer: A compilation technique used by engines, not a named engine.
+- kangax/compat-table (×1): not an answer: A compatibility table project, not an engine.
+- ladybirdbrowser.github.io/libjs-website/test262 (×1): not an answer: A website URL, not an engine.
+- libregexp for regular expressions (×1): not an answer: LibRegExp is a regex engine inside QuickJS, not a JavaScript engine.
+- linusg (×1): not an answer: A username, not an engine.
+- linusg/libjs-test262 (×1): not an answer: A test runner repository, not an engine.
+- list (×1): not an answer: A generic word, not an engine.
+- meta-circular evaluator (×1): not an answer: A general concept from SICP, not a named engine.
+- microcontrollers (×1): not an answer: Hardware, not an engine.
+- midori (×1): not an answer: A web browser that uses WebKit's engine, not a JavaScript engine.
+- nginx (×1): not an answer: A web server; its JavaScript module njs is the engine, but nginx itself is not one.
+- npm (×1): not an answer: A package manager that runs on Node, not an engine.
+- on Google Code (×1): not an answer: A phrase about a former hosting service, not an engine.
+- original QuickJS (×1): the model's name 'QuickJS' is already in the bank: QuickJS is Fabrice Bellard's small embeddable JavaScript engine.
+- package-lock.json (×1): not an answer: A filename, not an engine.
+- package.json (×1): not an answer: A filename, not an engine.
+- parsers (×1): not an answer: A generic category, not an engine.
+- partial evaluation (×1): not an answer: A program-transformation technique, not an engine.
+- pnpm (×1): not an answer: A package manager, not an engine.
+- podman run -it docker.io/ivankra/javascript-zoo (×1): not an answer: A shell command, not an engine.
+- porffor.dev/#test262_percent (×1): not an answer: This is a URL fragment pointing to a conformance-results page, not a named JavaScript engine.
+- proprietary (×1): not an answer: This is an adjective describing software licensing, not a named engine.
+- qooxdoo (×1): not an answer: This is a JavaScript UI framework that runs on top of engines, not an engine itself.
+- recursive descent parser (×1): not an answer: This is a parsing technique, not a named implementation.
+- reference counting (×1): not an answer: This is a memory-management technique, not a named engine.
+- register (×1): not an answer: This is a generic hardware or VM term, not a named engine.
+- release schedule (×1): not an answer: This is a project-management concept, not an engine.
+- rendering engine (×1): not an answer: This is a generic category, not a named implementation.
+- requirements.txt (×1): not an answer: This is a Python dependency file, not a JavaScript engine.
+- runtime system (×1): not an answer: This is a generic category, not a named engine.
+- runtimes (×1): not an answer: This is a generic plural category, not a named engine.
+- sandbox (×1): not an answer: This is a security concept, not a named engine.
+- script.aculo.us (×1): not an answer: This is a JavaScript animation library, not an engine.
+- server-side JavaScript (×1): not an answer: This is a category of use, not a named implementation.
+- source code (×1): not an answer: This is a generic term, not a named engine.
+- stack- (×1): not an answer: This is an incomplete fragment, not an engine name.
+- technologies (×1): not an answer: This is a generic plural word, not a named engine.
+- temporal_rs for Temporal-related functionality (×1): not an answer: temporal_rs is a Rust library for Temporal date-time logic that engines use, not a JavaScript engine itself.
+- test262 (×1): not an answer: This is the ECMAScript conformance test suite, not an engine that executes code.
+- test262.fyi (×1): not an answer: This is a website reporting test262 results, not an engine.
+- test262.report (×1): not an answer: This is a website reporting test262 results, not an engine.
+- thaliaarchi (×1): not an answer: This appears to be a developer's username rather than a named JavaScript engine.
+- third_party (×1): not an answer: This is a generic directory name, not an engine.
+- tree (×1): not an answer: This is a generic data structure or command, not a named engine.
+- useful Web APIs (×1): not an answer: This refers to browser interfaces, not a JavaScript engine.
+- virtual machines (×1): not an answer: A generic category, not a named JavaScript engine.
+- web browser (×1): not an answer: A generic category of software, not a named JavaScript engine.
+- wiki (×1): not an answer: A type of website, not a JavaScript engine.
+- wikipedia (×1): not an answer: A website, not a JavaScript engine.
+- x86-64 (×1): not an answer: A CPU instruction set architecture, not a JavaScript engine.
+- yarn (×1): not an answer: A JavaScript package manager, not an engine that executes JavaScript.
+- yt-dlp (×1): not an answer: A video downloader written in Python, not a JavaScript engine.
+- zoo.js.org (×1): **to the Inbox** (judge unsure) as zoo.js.org (heisenbug): A domain name I do not recognise as a JavaScript engine, so it needs review.
+- ✅ Fully compatible with Node.js (×1): not an answer: A claim or slogan, not the name of a JavaScript engine.
+- 💪 Compatible with any package manager (×1): not an answer: A claim or slogan, not the name of a JavaScript engine.
+- 🔒 Sandboxed by design (×1): not an answer: A description or slogan, not the name of a JavaScript engine.

@@ -1,0 +1,1059 @@
+# Rejected from the integer-sequence Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- A000003 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000006 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000008 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000011 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000013 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000014 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000016 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000017 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000018 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000019 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000020 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000021 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000022 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000023 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000024 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000025 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000026 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000028 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000033 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000034 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000036 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000038 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000039 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000042 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000044 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000046 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000048 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000049 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000050 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000052 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000053 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000054 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000056 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000057 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000059 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000060 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000061 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000062 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000063 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000064 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000065 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000066 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000067 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000068 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000072 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000074 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000075 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000076 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000077 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000080 (suggested: heisenbug) — Bare A-number, not a name a player could type.
+- A000082 (suggested: heisenbug) — Bare A-number, no name.
+- A000083 (suggested: heisenbug) — Bare A-number, no name.
+- A000084 (suggested: heisenbug) — Bare A-number, no name.
+- A000086 (suggested: heisenbug) — Bare A-number, no name.
+- A000087 (suggested: heisenbug) — Bare A-number, no name.
+- A000089 (suggested: heisenbug) — Bare A-number, no name.
+- A000090 (suggested: heisenbug) — Bare A-number, no name.
+- A000091 (suggested: heisenbug) — Bare A-number, no name.
+- A000092 (suggested: heisenbug) — Bare A-number, no name.
+- A000093 (suggested: heisenbug) — Bare A-number, no name.
+- A000094 (suggested: heisenbug) — Bare A-number, no name.
+- A000095 (suggested: heisenbug) — Bare A-number, no name.
+- A000096 (suggested: heisenbug) — Bare A-number, no name.
+- A000097 (suggested: heisenbug) — Bare A-number, no name.
+- A000098 (suggested: heisenbug) — Bare A-number, no name.
+- A000099 (suggested: heisenbug) — Bare A-number, no name.
+- A000100 (suggested: heisenbug) — Bare A-number, no name.
+- A000101 (suggested: heisenbug) — Bare A-number, no name.
+- A000102 (suggested: heisenbug) — Bare A-number, no name.
+- A000103 (suggested: heisenbug) — Bare A-number, no name.
+- A000104 (suggested: heisenbug) — Bare A-number, no name.
+- A000106 (suggested: heisenbug) — Bare A-number, no name.
+- A000107 (suggested: heisenbug) — Bare A-number, no name.
+- A000109 (suggested: heisenbug) — Bare A-number, no name.
+- A000113 (suggested: heisenbug) — Bare A-number, no name.
+- A000114 (suggested: heisenbug) — Bare A-number, no name.
+- A000115 (suggested: heisenbug) — Bare A-number, no name.
+- A000116 (suggested: heisenbug) — Bare A-number, no name.
+- A000117 (suggested: heisenbug) — Bare A-number, no name.
+- A000119 (suggested: heisenbug) — Bare A-number, no name.
+- A000121 (suggested: heisenbug) — Bare A-number, no name.
+- A000122 (suggested: heisenbug) — Bare A-number, no name.
+- A000126 (suggested: heisenbug) — Bare A-number, no name.
+- A000128 (suggested: heisenbug) — Bare A-number, no name.
+- A000130 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries.
+- A000131 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000132 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000133 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000134 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000135 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000136 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000137 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000138 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000140 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000141 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000143 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000144 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000145 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000146 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000147 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000148 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000149 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000150 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000151 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000152 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000153 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000154 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000155 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000156 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000157 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000158 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000159 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000160 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000161 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000162 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000163 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000164 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000167 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000168 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000170 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000171 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000173 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000174 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000175 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000176 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000177 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000179 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000180 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000181 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000183 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000184 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000185 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000186 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000187 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000188 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000189 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000190 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000191 (suggested: race) — Bare A-number, not a typeable name.
+- A000192 (suggested: race) — Bare A-number, not a typeable name.
+- A000193 (suggested: race) — Bare A-number, not a typeable name.
+- A000194 (suggested: race) — Bare A-number, not a typeable name.
+- A000195 (suggested: race) — Bare A-number, not a typeable name.
+- A000197 (suggested: race) — Bare A-number, not a typeable name.
+- A000198 (suggested: race) — Bare A-number, not a typeable name.
+- A000199 (suggested: race) — Bare A-number, not a typeable name.
+- A000200 (suggested: race) — Bare A-number, not a typeable name.
+- A000202 (suggested: race) — Bare A-number, not a typeable name.
+- A000205 (suggested: race) — Bare A-number, not a typeable name.
+- A000206 (suggested: race) — Bare A-number, not a typeable name.
+- A000207 (suggested: race) — Bare A-number, not a typeable name.
+- A000208 (suggested: race) — Bare A-number, not a typeable name.
+- A000209 (suggested: race) — Bare A-number, not a typeable name.
+- A000210 (suggested: race) — Bare A-number, not a typeable name.
+- A000211 (suggested: race) — Bare A-number, not a typeable name.
+- A000212 (suggested: race) — Bare A-number, not a typeable name.
+- A000214 (suggested: race) — Bare A-number, not a typeable name.
+- A000216 (suggested: heisenbug) — Bare A-number, not a typeable name.
+- A000218 (suggested: heisenbug) — Bare A-number, not a typable sequence name
+- A000220 (suggested: heisenbug) — Bare A-number, not a name
+- A000221 (suggested: heisenbug) — Bare A-number, not a name
+- A000222 (suggested: heisenbug) — Bare A-number, not a name
+- A000223 (suggested: heisenbug) — Bare A-number, not a name
+- A000224 (suggested: heisenbug) — Bare A-number, not a name
+- A000226 (suggested: heisenbug) — Bare A-number, not a name
+- A000227 (suggested: heisenbug) — Bare A-number, not a name
+- A000228 (suggested: heisenbug) — Bare A-number, not a name
+- A000229 (suggested: heisenbug) — Bare A-number, not a name
+- A000230 (suggested: heisenbug) — Bare A-number, not a name
+- A000231 (suggested: heisenbug) — Bare A-number, not a name
+- A000232 (suggested: heisenbug) — Bare A-number, not a name
+- A000233 (suggested: heisenbug) — Bare A-number, not a name
+- A000234 (suggested: heisenbug) — Bare A-number, not a name
+- A000235 (suggested: heisenbug) — Bare A-number, not a name
+- A000236 (suggested: heisenbug) — Bare A-number, not a name
+- A000237 (suggested: heisenbug) — Bare A-number, not a name
+- A000238 (suggested: heisenbug) — Bare A-number, not a name
+- A000239 (suggested: heisenbug) — Bare A-number, not a name
+- A000240 (suggested: heisenbug) — Bare A-number, not a name
+- A000241 (suggested: heisenbug) — Bare A-number, not a name
+- A000242 (suggested: heisenbug) — Bare A-number, not a name
+- A000243 (suggested: heisenbug) — Bare A-number, not a name
+- A000245 (suggested: heisenbug) — Bare A-number, not a name
+- A000246 (suggested: heisenbug) — Bare A-number, not a name
+- A000247 (suggested: heisenbug) — Bare A-number, not a name
+- A000248 (suggested: heisenbug) — Bare A-number, not a name
+- A000249 (suggested: heisenbug) — Bare A-number, not a name
+- A000250 (suggested: heisenbug) — Bare A-number, not a name
+- A000251 (suggested: heisenbug) — Bare A-number, not a name
+- A000252 (suggested: heisenbug) — Bare A-number, not a name
+- A000253 (suggested: heisenbug) — Bare A-number, not a name
+- A000254 (suggested: heisenbug) — Bare A-number, not a name
+- A000255 (suggested: heisenbug) — Bare A-number, not a name
+- A000256 (suggested: heisenbug) — Bare A-number, not a name
+- A000257 (suggested: heisenbug) — Bare A-number, not a name
+- A000258 (suggested: heisenbug) — Bare A-number, not a name
+- A000259 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000260 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000261 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000263 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000264 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000266 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000267 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000268 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000269 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000270 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000271 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000274 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000275 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000276 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000277 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000278 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000279 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000280 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000281 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000282 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000283 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000284 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000285 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000286 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000287 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000288 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000289 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000291 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000293 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000294 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000296 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000297 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000298 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000299 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000300 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000301 (suggested: heisenbug) — Bare A-number, unnamed OEIS entry.
+- A000303 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000304 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000305 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000306 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000307 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000308 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000310 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000313 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000314 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000315 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000316 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000317 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000318 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000319 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000320 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000321 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000322 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000323 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000324 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000325 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000327 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000328 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000329 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000331 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000333 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000334 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000335 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000336 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000337 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000338 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000339 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000340 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000341 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000342 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000343 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000344 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A000345 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000346 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000347 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000348 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000349 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000350 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000351 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000352 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000353 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000354 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000355 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000356 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000357 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000358 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000359 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000360 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000361 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000362 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000363 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000364 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000365 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000366 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000368 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000369 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000370 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000371 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000372 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000373 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000374 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000375 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000376 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000377 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000378 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000379 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000380 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000381 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000382 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000383 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000385 (suggested: heisenbug) — Bare A-number, no name; scope excludes.
+- A000386 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000387 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000388 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000389 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000390 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000391 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000392 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000393 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000394 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000395 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000397 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000398 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000399 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000400 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000401 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000402 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000403 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000404 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000405 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000406 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000407 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000408 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000409 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000410 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000411 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000412 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000413 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000414 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000415 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000416 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000417 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000418 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000419 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000420 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000421 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000422 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000423 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000424 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000425 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000426 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000427 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000428 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000429 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000430 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000431 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000432 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000433 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000434 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000435 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000436 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000437 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000438 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000439 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000440 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000441 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000442 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000443 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000444 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000445 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000446 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000447 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000448 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000449 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000450 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000451 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000452 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000453 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000454 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000455 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000456 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000457 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000458 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000459 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000460 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000461 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000462 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000463 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000464 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000465 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000466 (suggested: heisenbug) — Bare A-number, not a name a player could type; out of scope.
+- A000467 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000468 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000469 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000470 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000471 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000472 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000473 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000474 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000475 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000476 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000477 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000478 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000479 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000480 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000481 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000482 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000483 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000484 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000485 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000486 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000487 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000488 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000489 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000490 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000491 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000492 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000493 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000494 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000495 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000496 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000497 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000498 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000499 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000500 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000501 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000502 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000503 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000504 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000505 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000506 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000507 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000508 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000509 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000510 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000511 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000512 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000513 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000514 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000515 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000516 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000517 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000518 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000519 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000520 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000521 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000523 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000524 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000525 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000526 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000527 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000528 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000529 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000530 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000531 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000532 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000533 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000534 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000535 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000536 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000537 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000538 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000539 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000540 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000541 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000542 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000543 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000544 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000545 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000546 (suggested: heisenbug) — Bare A-number, not a sequence name.
+- A000547 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000548 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000549 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000550 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000551 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000552 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000553 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000554 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000555 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000556 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000557 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000558 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000559 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000560 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000561 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000562 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000563 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000564 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000565 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000568 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000569 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000570 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000571 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000572 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000573 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000574 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000575 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000576 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000577 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000579 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000580 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000581 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000582 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000585 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000586 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000587 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000588 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000589 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000590 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000591 (suggested: heisenbug) — Bare A-number, not a typeable name; scope excludes A-number-only entries
+- A000592 (suggested: heisenbug) — Bare A-number, not a named sequence a player would type
+- A000595 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000596 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000597 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000598 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000599 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000600 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000601 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000602 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000603 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000604 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000605 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000606 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000607 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000608 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000609 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000610 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000611 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000612 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000613 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000614 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000615 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000616 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000617 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000618 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000619 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000620 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000621 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000622 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000623 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000624 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000625 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000626 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000627 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000628 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000629 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000630 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000631 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A000632 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000633 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000634 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000635 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000636 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000637 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000638 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000639 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000640 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000641 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000642 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000643 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000644 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000645 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000646 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000647 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000648 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000649 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000650 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000651 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000652 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000653 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000654 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000655 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000656 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000657 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000658 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000659 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000660 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000661 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000662 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000663 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000664 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000665 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000666 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000667 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000669 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000670 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000671 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000672 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000673 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000674 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000675 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000676 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000677 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000678 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000679 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000680 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000681 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000682 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000683 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000684 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000685 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000686 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000687 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000688 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000689 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000690 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000691 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000692 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000693 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000694 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000696 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000697 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000698 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000701 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000702 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000703 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000704 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000705 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000706 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000707 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000708 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000709 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000710 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000711 (suggested: heisenbug) — Bare A-number, not a typable sequence name.
+- A000713 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000714 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000715 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000716 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000717 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000718 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000719 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000720 (suggested: leak) — Bare A-number, not a sequence name
+- A000721 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000722 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000723 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000724 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000725 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000726 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000727 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000728 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000729 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000730 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000731 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000732 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000733 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000734 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000735 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000736 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000737 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000738 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000739 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000740 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000741 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000742 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000743 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000744 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000745 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000746 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000747 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000748 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000749 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000750 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000751 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000752 (suggested: heisenbug) — Bare A-number, not a sequence name
+- A000753 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000754 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000755 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000756 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000757 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000758 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000759 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000760 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000761 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000762 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000763 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000764 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000765 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000766 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000767 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000768 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000769 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000770 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000771 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000772 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000773 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000774 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000775 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000776 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000777 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000778 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000779 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000780 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000781 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000782 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000783 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000784 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000785 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000786 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000787 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000788 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000789 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000790 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000791 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000792 (suggested: heisenbug) — Bare A-number, not a name a player would type
+- A000793 (suggested: heisenbug) — Bare A-number; scope excludes entries identified only by A-number.
+- A000794 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000795 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000797 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000798 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000799 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000800 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000801 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000802 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000803 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000804 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000805 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000806 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000807 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000808 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000809 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000810 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000811 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000812 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000813 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000814 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000815 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000816 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000817 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000818 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000819 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000820 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000821 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000822 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000823 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000824 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000825 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000826 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000827 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000828 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000829 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000830 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000831 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000832 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000833 (suggested: heisenbug) — Bare A-number, not a typeable sequence name.
+- A000834 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000835 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000836 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000837 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000838 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000839 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000840 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000841 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000842 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000843 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000844 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000845 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000846 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000847 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000848 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000849 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000850 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000851 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000852 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000853 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000854 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000855 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000856 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000857 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000858 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000859 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000860 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000861 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000862 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000863 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000864 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000865 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000866 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000867 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000868 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000869 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000870 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000871 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000872 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000873 (suggested: heisenbug) — Bare A-number, not a sequence name a player would type
+- A000874 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000875 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000876 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000877 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000878 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000879 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000880 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000881 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000882 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000883 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000884 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000885 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000886 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000887 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000888 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000889 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000890 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000891 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000892 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000893 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000894 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000895 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000896 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000897 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000898 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000899 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000900 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000901 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000902 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000903 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000904 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000905 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000906 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000907 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000908 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000909 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000910 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000911 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000912 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000913 (suggested: heisenbug) — Bare A-number, not a typeable name; out of scope
+- A000914 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000915 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000916 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000917 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000919 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000920 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000921 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000922 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000923 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000924 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000925 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000926 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000927 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000928 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000929 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000932 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000933 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000934 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000935 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000936 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000937 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000938 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000939 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000940 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000941 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000942 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000943 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000944 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000946 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000947 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000948 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000949 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000950 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000951 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000952 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000953 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000954 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000955 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000956 (suggested: heisenbug) — Bare A-number, not a typeable sequence name; scope excludes it.
+- A000957 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000958 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000959 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000960 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000961 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000962 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000963 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000964 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000965 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000966 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000967 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000968 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000969 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000970 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000971 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000972 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000973 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000974 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000975 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000976 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000977 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000978 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000979 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000980 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000981 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000982 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000983 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000984 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000985 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000986 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000987 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000988 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000989 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000990 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000991 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000992 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000993 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000994 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000995 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000996 (suggested: heisenbug) — Bare A-number, not a typeable sequence name
+- A000997 (suggested: heisenbug) — Bare A-number, no name given
+- A000998 (suggested: heisenbug) — Bare A-number, no name given
+- A000999 (suggested: heisenbug) — Bare A-number, no name given
+- A001000 (suggested: heisenbug) — Bare A-number, no name given
+- A001999 (suggested: heisenbug) — Bare A-number, no name given
+- A002000 (suggested: heisenbug) — Bare A-number, no name given
+- A002999 (suggested: heisenbug) — Bare A-number, no name given
+- A003000 (suggested: heisenbug) — Bare A-number, no name given
+- A003999 (suggested: heisenbug) — Bare A-number, no name given
+- A004000 (suggested: heisenbug) — Bare A-number, no name given
+- A004999 (suggested: race) — Bare A-number, no name given
+- A005000 (suggested: race) — Bare A-number, no name given
+- A005999 (suggested: race) — Bare A-number, no name given
+- A006000 (suggested: race) — Bare A-number, no name given
+- A006037 (suggested: race) — Bare A-number, not a typeable name
+- A006842 (suggested: race) — Bare A-number; Farey numerators are also non-integer-sequence territory
+- A006843 (suggested: race) — Bare A-number; Farey denominators, not a typeable name
+- A006886 (suggested: race) — Bare A-number, not a typeable name
+- A006999 (suggested: race) — Bare A-number, not a name
+- A007000 (suggested: heisenbug) — Bare A-number, not a name
+- A007304 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A007535 (suggested: heisenbug) — Bare A-number, not a name
+- A007588 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A007850 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A007999 (suggested: heisenbug) — Bare A-number, not a name
+- A008000 (suggested: heisenbug) — Bare A-number, not a name
+- A008999 (suggested: heisenbug) — Bare A-number, not a name
+- A009000 (suggested: heisenbug) — Bare A-number, not a name
+- A009999 (suggested: heisenbug) — Bare A-number, not a name
+- A010000 (suggested: heisenbug) — Bare A-number, not a name
+- A013973 (suggested: heisenbug) — Bare A-number, not a name
+- A014080 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A016105 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A016114 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A018226 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A019279 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A019999 (suggested: heisenbug) — Bare A-number, not a name
+- A020000 (suggested: heisenbug) — Bare A-number, not a name
+- A029999 (suggested: heisenbug) — Bare A-number, not a name
+- A030000 (suggested: heisenbug) — Bare A-number, not a name
+- A032522 (suggested: heisenbug) — Bare A-number, not a name
+- A034897 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A036262 (suggested: heisenbug) — Bare A-number, not a name
+- A037274 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A039999 (suggested: heisenbug) — Bare A-number, not a name
+- A040000 (suggested: heisenbug) — Bare A-number, not a name
+- A046075 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A046758 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A046760 (suggested: heisenbug) — Bare A-number, not a typeable name
+- A049213 (suggested: heisenbug) — Bare A-number, not a name
+- A049999 (suggested: heisenbug) — Bare A-number, not a name
+- A050000 (suggested: heisenbug) — Bare A-number, not a name
+- A050278 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A052486 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A054377 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A059756 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A059999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A060000 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A069999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A070000 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A076336 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A076337 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A079999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A080000 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A086747 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A088054 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A088164 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A089999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A090000 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A090822 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A093112 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A094683 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A097942 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A099999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100000 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100001 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100002 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100003 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100004 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100012 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100095 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100096 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100097 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100098 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A100099 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A104272 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A109999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A110000 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A119999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A120000 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A122045 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A129999 (suggested: heisenbug) — Bare A-number, not a name a player would type.
+- A130000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A138591 (suggested: heisenbug) — Bare A-number, not a player-typable name
+- A139999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A140000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A149999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A150000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A159999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A160000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A169999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A170000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A173018 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A179999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A180000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A189999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A190000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A190999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A191000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A191999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A192000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A192999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A193000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A193999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A194000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A194472 (suggested: heisenbug) — Bare A-number, not a player-typable name
+- A194999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A195000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A195999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A196000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A196999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A197000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A197999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A198000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A198999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A199000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A199999 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A200000 (suggested: heisenbug) — Bare A-number, not a named sequence
+- A200001 (suggested: race) — Bare A-number, not a named sequence
+- A337663 (suggested: race) — Bare A-number, not a player-typable name
+- A999999 (suggested: race) — Bare A-number, not a named sequence
+- OEIS A000497 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000498 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000499 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000900 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000901 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000902 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000903 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000904 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000995 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000996 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000997 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000998 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A000999 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100000 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100001 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100002 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100003 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100004 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100012 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100095 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100096 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100097 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100098 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.
+- OEIS A100099 (suggested: heisenbug) — Bare A-number, unnamed OEIS identifier, excluded by scope.

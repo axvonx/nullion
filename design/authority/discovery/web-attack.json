@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://owasp.org/www-community/attacks/",
+   "why": "OWASP Community attacks index: a maintained list of named web attack techniques (SQL injection, XSS, CSRF, clickjacking, HTTP response splitting, cache poisoning, and others)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Web_security_exploits",
+   "why": "Wikipedia category of named web security exploits and attack classes (about 43 pages plus subcategories)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Injection_exploits",
+   "why": "Wikipedia subcategory listing injection attack classes (SQL, LDAP, XPath, code and header injection, and others)"
+  },
+  {
+   "url": "https://capec.mitre.org/data/definitions/333.html",
+   "why": "CAPEC view mapping the WASC Threat Classification 2.0 web attack classes to CAPEC attack patterns"
+  },
+  {
+   "url": "https://capec.mitre.org/data/definitions/659.html",
+   "why": "CAPEC view of attack patterns mapped to OWASP attacks, mostly web application attack techniques"
+  },
+  {
+   "url": "https://cwe.mitre.org/documents/sources/WASCThreatClassificationTaxonomyGraphic.pdf",
+   "why": "WASC Threat Classification taxonomy listing the named web attacks (for example HTTP request smuggling, session fixation, XML external entities)"
+  }
+ ]
+}

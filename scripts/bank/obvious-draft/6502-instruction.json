@@ -1,0 +1,206 @@
+[
+ {
+  "name": "LDA",
+  "aliases": [
+   "load accumulator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "STA",
+  "aliases": [
+   "store accumulator"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "LDX",
+  "aliases": [
+   "load x register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LDY",
+  "aliases": [
+   "load y register"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TAX",
+  "aliases": [
+   "transfer a to x"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "TXS",
+  "aliases": [
+   "transfer x to stack pointer"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PHA",
+  "aliases": [
+   "push accumulator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "PLA",
+  "aliases": [
+   "pull accumulator",
+   "pop accumulator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "INX",
+  "aliases": [
+   "increment x"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "ADC",
+  "aliases": [
+   "add with carry"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SBC",
+  "aliases": [
+   "subtract with carry"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "AND",
+  "aliases": [
+   "logical and"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "EOR",
+  "aliases": [
+   "exclusive or"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "INC",
+  "aliases": [
+   "increment memory"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "DEC",
+  "aliases": [
+   "decrement memory"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "CMP",
+  "aliases": [
+   "compare accumulator"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ASL",
+  "aliases": [
+   "arithmetic shift left"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "LSR",
+  "aliases": [
+   "logical shift right"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "JMP",
+  "aliases": [
+   "jump"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "JSR",
+  "aliases": [
+   "jump to subroutine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RTS",
+  "aliases": [
+   "return from subroutine"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "RTI",
+  "aliases": [
+   "return from interrupt"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BRK",
+  "aliases": [
+   "break"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BNE",
+  "aliases": [
+   "branch if not equal"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BEQ",
+  "aliases": [
+   "branch if equal"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NOP",
+  "aliases": [
+   "no operation"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "CLC",
+  "aliases": [
+   "clear carry"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SEC",
+  "aliases": [
+   "set carry"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "SEI",
+  "aliases": [
+   "set interrupt disable"
+  ],
+  "tier": "npe"
+ }
+]

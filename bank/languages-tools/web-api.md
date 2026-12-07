@@ -97,6 +97,8 @@ id: web-api · domain: languages-tools · status: draft
 - VirtualKeyboard API | VirtualKeyboard (auto)
 - WebVTT API | VTTCue | TextTrack | VTTRegion | TextTrackCue | WebVTT (auto)
 - Handwriting Recognition API | handwriting-recognition (auto)
+- Screen API | Screen (auto)
+- Navigator (auto)
 
 ## Race condition
 - Storage Access API | storage-access | StorageAccessHandle (auto)
@@ -109,6 +111,10 @@ id: web-api · domain: languages-tools · status: draft
 - FedCM API | Federated Credential Management API | IdentityCredential | FedCM | IdentityProvider | IdentityCredentialError | IdentityCredentialRequestOptions | NavigatorLogin (auto)
 - Web NFC | NDEFReader | NDEFMessage | Web NFC API | NDEFRecord | NDEFReadingEvent (auto)
 - Houdini APIs | CSS Houdini (auto)
+- Scroll-driven Animations | ScrollTimeline | ViewTimeline | scroll-animations (auto)
+- Page Lifecycle API | Page Lifecycle (auto)
+- Web SQL Database | WebSQL (auto)
+- Web Messaging | Cross-document messaging (auto)
 
 ## Heisenbug
 - Attribution Reporting API | attribution | attribution reporting (auto)
@@ -177,26 +183,20 @@ id: web-api · domain: languages-tools · status: draft
 - Web Locks API | LockManager | Lock | web-locks (auto)
 - Paint Timing API | PerformancePaintTiming | paint-timing (auto)
 - View Transition API | ViewTransition | css-view-transitions | View Transitions | PageSwapEvent | PageRevealEvent | CSSViewTransitionRule | CSS View Transitions API | ViewTransitionTypeSet (auto)
+- Navigation Preload | NavigationPreloadManager (auto)
+- Proximity Sensor API | proximity (auto)
+- Secure Payment Confirmation | SPC (auto)
+- Get Installed Related Apps API | getInstalledRelatedApps (auto)
+- Back/forward cache NotRestoredReasons API | NotRestoredReasons | NotRestoredReasonDetails (auto)
+- Login Status API (auto)
+- Fetch Later API (auto)
+- WebVR API | VRDisplayEvent | HMDVRDevice | VRFrameData (auto)
+- Media Capture from DOM Elements API (auto)
+- Cache manifest in HTML5 | Application Cache | AppCache (auto)
 
 ## Bit Flip
 - Battery Status API | BatteryManager | battery-status | Battery API | battery
 
 ## Inbox
-- Navigation Preload | NavigationPreloadManager (suggested: heisenbug)
-- Scroll-driven Animations | ScrollTimeline | ViewTimeline | scroll-animations (suggested: race)
-- Proximity Sensor API | proximity (suggested: heisenbug)
-- Secure Payment Confirmation | SPC (suggested: heisenbug)
-- Page Lifecycle API | Page Lifecycle (suggested: race)
-- Get Installed Related Apps API | getInstalledRelatedApps (suggested: heisenbug)
 - Secure Payment Confirmation API | SecurePaymentConfirmationRequest (suggested: heisenbug)
-- Back/forward cache NotRestoredReasons API | NotRestoredReasons | NotRestoredReasonDetails (suggested: heisenbug)
-- Screen API | Screen (suggested: leak)
-- Navigator (suggested: leak)
-- Login Status API (suggested: heisenbug)
-- Fetch Later API (suggested: heisenbug)
-- WebVR API | VRDisplayEvent | HMDVRDevice | VRFrameData (suggested: heisenbug)
-- Media Capture from DOM Elements API (suggested: heisenbug)
 - MathML DOM (suggested: heisenbug)
-- Web SQL Database | WebSQL (suggested: race)
-- Cache manifest in HTML5 | Application Cache | AppCache (suggested: heisenbug)
-- Web Messaging | Cross-document messaging (suggested: race)

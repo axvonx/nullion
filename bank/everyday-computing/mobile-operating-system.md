@@ -3,8 +3,8 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 > Any operating system made for phones, PDAs or tablets, current or dead (Symbian, webOS, Sailfish, Firefox OS); launchers and custom skins (One UI) are out.
 
 ## Off-by-one
-- iOS | iPhone OS | Apple iOS | original iPhone OS (auto)
-- Android | Android (operating system) | Google Android | Android OS (auto)
+- iOS | iPhone OS | Apple iOS | original iPhone OS | iOS 10 | iOS 11 | iOS 12 | iOS 13 | iOS 14 | iOS 15 | iOS 16 | iOS 17 | iOS 18 | iOS 26 | iOS 4 | iOS 5 | iOS 6 | iOS 7 | iOS 8 | iOS 9 | iPhone OS 2 | iPhone OS 3 | iOS 27 (auto)
+- Android | Android (operating system) | Google Android | Android OS | Android 3.0 Honeycomb | Android 3.0 | Android 4.0 Ice Cream Sandwich | Android 4.0 | Android 5.0 Lollipop | Android 7.0 Nougat | Android 8.0 Oreo | Android Go (auto)
 
 ## Works on my machine
 - Newton OS
@@ -17,28 +17,31 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - Windows Phone | Windows Phone 7 | Windows Phone 8 | Windows Phone 8.1 | Windows Phone 8.x | WP7 (auto)
 - BlackBerry 10 | BB10 (auto)
 - HarmonyOS | HarmonyOS 5 | Huawei HarmonyOS (auto)
-- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 (auto)
+- Windows CE | Windows CE 5.0 | Windows Embedded CE 6.0 | Windows Embedded Compact 7 | Pocket PC (auto)
 - /e/ | /e/ (operating system) (auto)
 
 ## Memory leak
 - Fire OS | Amazon Fire OS (auto)
-- Firefox OS | B2G | Boot to Gecko (auto)
+- Firefox OS | B2G | Boot to Gecko | B2G OS (auto)
 - KaiOS (auto)
 - Bada | Bada (operating system) (auto)
-- MeeGo (auto)
+- MeeGo | MeeGo Harmattan | MeeGo 1.2 Harmattan (auto)
 - GrapheneOS (auto)
-- Symbian | Symbian OS (auto)
+- Symbian | Symbian OS | Symbian^3 (auto)
 - Palm OS | Palm Pilot OS | Garnet OS | Palm OS Cobalt (auto)
-- webOS | Palm webOS | HP webOS (auto)
+- webOS | Palm webOS | HP webOS | webOS OSE (auto)
 - Sailfish OS | Sailfish (auto)
 - Windows 10 Mobile | W10M (auto)
-- Maemo (auto)
+- Maemo | Maemo 5 (auto)
 - Ubuntu Touch | Ubuntu Phone (auto)
 - Nokia X platform | Nokia X (auto)
 - Nura | Nura (operating system) (auto)
 - Series 40 | S40 (auto)
 - Windows RT (auto)
 - postmarketOS | pmOS (auto)
+- HarmonyOS NEXT (auto)
+- Series 60 (auto)
+- Smart Feature OS (auto)
 
 ## Race condition
 - S60 | S60 (software platform) (auto)
@@ -46,13 +49,19 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - BlackBerry OS | BB OS (auto)
 - CalyxOS (auto)
 - Series 30 | Nokia Series 30 | Series 30+ (auto)
-- GEOS | GEOS (16-bit operating system) (auto)
+- GEOS | GEOS (16-bit operating system) | PenGEOS | PEN/GEOS 3.0 (auto)
 - Droidian (auto)
 - Mobian (auto)
 - DivestOS (auto)
 - IodéOS | IodeOS (auto)
 - Openmoko Linux | Openmoko (auto)
-- Plasma Mobile (auto)
+- Plasma Mobile | KDE Plasma Mobile (auto)
+- /e/OS (auto)
+- Baidu Yi (auto)
+- JingOS (auto)
+- OpenEZX (auto)
+- QtMoko (auto)
+- Nokia X software platform | Nokia X family (auto)
 
 ## Heisenbug
 - Mer | Mer (software distribution) (auto)
@@ -66,7 +75,7 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - BlackBerry Tablet OS | PlayBook OS (auto)
 - Replicant | Replicant (operating system) (auto)
 - CopperheadOS (auto)
-- EPOC | EPOC (operating system) (auto)
+- EPOC | EPOC (operating system) | EPOC32 (auto)
 - LuneOS (auto)
 - Paranoid Android | Paranoid Android (operating system) (auto)
 - OmniROM (auto)
@@ -89,6 +98,11 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 - PenPoint OS (auto)
 - OpenZaurus (auto)
 - Maemo Leste (auto)
+- Capyloon (auto)
+- DebianN900 | DebiaN900 (auto)
+- Kin OS | Kin (auto)
+- MontaVista MotoMAGX (auto)
+- QuantumSTEP (auto)
 
 ## Bit Flip
 - Magic Cap
@@ -96,3 +110,12 @@ id: mobile-operating-system · domain: everyday-computing · status: approved
 ## Inbox
 - Fuchsia (suggested: leak)
 - LiMo (suggested: heisenbug)
+- Chai OS | Chai (suggested: heisenbug)
+- Jolla Phone | Jolla (suggested: race)
+- Zaurus OS | Zaurus (suggested: leak)
+- NITDroid (suggested: heisenbug)
+- BREW | Binary Runtime Environment for Wireless (suggested: leak)
+- Cherry OS | Cherry Mobile release Cherry OS based on Android (suggested: heisenbug)
+- Windows XP Tablet PC Edition (suggested: race)
+- Moebian | https://garage.maemo.org/projects/moebian (suggested: heisenbug)
+- penguinphone (suggested: heisenbug)

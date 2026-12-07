@@ -1,0 +1,1441 @@
+{
+ "2Checkout": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "3-D Secure": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ACI Worldwide": [
+  {
+   "source": "batch-00.txt line 246",
+   "text": "aci",
+   "under": "juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 9",
+   "text": "ACI Worldwide",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ALTO": [
+  {
+   "source": "batch-01.txt line 10",
+   "text": "ALTO (interbank network)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Afterpay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Afterpay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AirPlus International": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "AirPlus International",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 32",
+   "text": "AirPlus International",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 14",
+   "text": "AirPlus International",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Alelo": [
+  {
+   "source": "batch-00.txt line 4",
+   "text": "alelo",
+   "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AllPay": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "allpay",
+   "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Angadia": [
+  {
+   "source": "batch-01.txt line 49",
+   "text": "Angadia",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 21",
+   "text": "Angadia",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Archipel": [
+  {
+   "source": "batch-00.txt line 252",
+   "text": "archipel",
+   "under": "juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Azonnali Fizetési Rendszer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "Azonnali Fizetési Rendszer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bancomat Pay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Bancomat Pay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Barclaycard": [
+  {
+   "source": "batch-00.txt line 14",
+   "text": "barclaycard_smartpay",
+   "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 258",
+   "text": "barclaycard",
+   "under": "juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bir ecosystem": [
+  {
+   "source": "batch-01.txt line 122",
+   "text": "Bir ecosystem",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 45",
+   "text": "Bir ecosystem",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Blackhawk Network": [
+  {
+   "source": "batch-00.txt line 262",
+   "text": "blackhawknetwork",
+   "under": "juspay/hyperswitch/crates/hyperswitch_connectors/src/connectors (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bre-B": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "Bre-B",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BroBizz": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "BroBizz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 144",
+   "text": "BroBizz",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 52",
+   "text": "BroBizz",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bundle Africa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "Bundle Africa",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 146",
+   "text": "Bundle Africa",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 54",
+   "text": "Bundle Africa",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "CCAvenue": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CLS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "CLS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CNAPS": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CRED": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Cred",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cartes Bancaires": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cashnet": [
+  {
+   "source": "batch-00.txt line 34",
+   "text": "cashnet",
+   "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Chase Paymentech": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Chase Paymentech",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Chaumian ecash": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ChronoPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "ChronoPay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Clearstream": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "Clearstream",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 214",
+   "text": "Clearstream",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 83",
+   "text": "Clearstream",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CliQ": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "CliQ",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Clinkle": [
+  {
+   "source": "batch-01.txt line 215",
+   "text": "Clinkle",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CurrencyFair": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "CurrencyFair",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 278",
+   "text": "CurrencyFair",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Digital River": [
+  {
+   "source": "batch-01.txt line 301",
+   "text": "Digital River",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Dinarak": [
+  {
+   "source": "batch-01.txt line 306",
+   "text": "Dinarak",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 120",
+   "text": "Dinarak",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 541",
+   "text": "Dinarak",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EBA Clearing": [
+  {
+   "source": "batch-01.txt line 331",
+   "text": "EBA Clearing",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EBICS": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EPC QR code": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
+   "text": "EPC QR code",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 337",
+   "text": "EPC QR code",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 543",
+   "text": "EPC QR code",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Eagle Cash": [
+  {
+   "source": "batch-01.txt line 344",
+   "text": "Eagle Cash",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 135",
+   "text": "Eagle Cash",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Electronic Benefit Transfer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "Electronic benefit transfer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 366",
+   "text": "Electronic benefit transfer",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 152",
+   "text": "Electronic benefit transfer",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Express Payment System": [
+  {
+   "source": "batch-01.txt line 389",
+   "text": "Express Payment System",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 165",
+   "text": "Express Payment System",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FAST": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "Fast and Secure Transfers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Facebook Payments": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Facebook Payments",
+   "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Faster Payment System (Hong Kong)": [
+  {
+   "source": "batch-01.txt line 397",
+   "text": "Faster Payment System (Hong Kong)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 1102",
+   "text": "Faster Payment System (Hong Kong)",
+   "under": "Wikipedia Category:Payment clearing systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Faster Payment System (Russia)": [
+  {
+   "source": "batch-01.txt line 398",
+   "text": "Faster Payment System (Russia)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 1103",
+   "text": "Faster Payment System (Russia)",
+   "under": "Wikipedia Category:Payment clearing systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Faster Payments": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "Faster Payment System",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 397",
+   "text": "Faster Payment System (Hong Kong)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 398",
+   "text": "Faster Payment System (Russia)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 399",
+   "text": "Faster Payment System (United Kingdom)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FeliCa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "FeliCa",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "First Virtual": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fonix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
+   "text": "Fonix",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 416",
+   "text": "Fonix",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 551",
+   "text": "Fonix",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fortis": [
+  {
+   "source": "batch-00.txt line 81",
+   "text": "fortis",
+   "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GoPago": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "GoPago",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "GovPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "GovPay",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 453",
+   "text": "GovPay",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 207",
+   "text": "GovPay",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gyft": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Gyft",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "InstaPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "InstaPay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 91",
+   "text": "instapay",
+   "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JCB": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "JPay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 526",
+   "text": "JPay",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 254",
+   "text": "JPay",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kill Bill": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kuapay": [
+  {
+   "source": "batch-01.txt line 543",
+   "text": "Kuapay",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 569",
+   "text": "Kuapay",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LINE Pay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Line Pay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LeoPay": [
+  {
+   "source": "batch-01.txt line 552",
+   "text": "LeoPay",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 266",
+   "text": "LeoPay",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 572",
+   "text": "LeoPay",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MB WAY": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
+   "text": "MB Way",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MMQR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "MMQR",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "MNET": [
+  {
+   "source": "batch-01.txt line 574",
+   "text": "MNET (interbank network)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Maestro": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Magnetic secure transmission": [
+  {
+   "source": "batch-01.txt line 579",
+   "text": "Magnetic secure transmission",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Maya": [
+  {
+   "source": "batch-01.txt line 587",
+   "text": "Maya (financial services)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 576",
+   "text": "Maya (financial services)",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Millicent": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mobile Suica": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
+   "text": "Mobile Suica",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Mobile Suica",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mozilla WebPayment API": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Mozilla WebPayment API",
+   "via": "authority-finds.py (payment-system.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NetBill": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NextGenPSD2": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Nium": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Nium",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 670",
+   "text": "Nium",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Octopus": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Open Banking": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Open Payment Initiative": [
+  {
+   "source": "batch-01.txt line 691",
+   "text": "Open Payment Initiative",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 314",
+   "text": "Open Payment Initiative",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Open Payments": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PESONet": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "PESONet",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Pac-Net Raven": [
+  {
+   "source": "batch-00.txt line 145",
+   "text": "pac_net_raven",
+   "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PayPal": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Paypal Here",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PayPal Beacon": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Paypal Beacon",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PayPass": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Paypass",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PayShap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "PayShap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PaySwarm": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "PaySwarm",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PayWord": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Paya": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Paya",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Payonline": [
+  {
+   "source": "batch-01.txt line 753",
+   "text": "Payonline",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 343",
+   "text": "Payonline",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Payzone": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Payzone",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 759",
+   "text": "Payzone (Ireland)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PicPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "PicPay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Pine Labs": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Pine Labs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 769",
+   "text": "Pine Labs",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 610",
+   "text": "Pine Labs",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PowaTag": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "PowaTag",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PromptPay": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Proton": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RBI RTGS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "RBI RTGS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RTP": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rafiki": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Red Dot Payment": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Red Dot Payment",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 821",
+   "text": "Red Dot Payment",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ria Money Transfer": [
+  {
+   "source": "batch-01.txt line 840",
+   "text": "Ria Money Transfer",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ripple": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Ripple",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SBPay": [
+  {
+   "source": "batch-01.txt line 849",
+   "text": "SBPay",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 618",
+   "text": "SBPay",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SEPA Instant": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "SEPA Instant Credit Transfer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SPEI": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "STEP2": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "STET": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sezzle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Sezzle",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smscoin": [
+  {
+   "source": "batch-01.txt line 900",
+   "text": "Smscoin",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 629",
+   "text": "Smscoin",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Stripe": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Stripe Connect",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tenpay": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Tenpay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TransferMate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "TransferMate",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 985",
+   "text": "TransferMate",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Troy": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "V.me": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "V.me",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Veem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Veem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 1020",
+   "text": "Veem",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Versapay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Versapay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 231",
+   "text": "versa_pay",
+   "under": "activemerchant/active_merchant/lib/active_merchant/billing/gateways (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 1029",
+   "text": "Versapay",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 486",
+   "text": "Versapay",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vipps MobilePay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "Vipps and MobilePay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Visa Buxx": [
+  {
+   "source": "batch-01.txt line 1039",
+   "text": "Visa Buxx",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 491",
+   "text": "Visa Buxx",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Visa Direct": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Instant_payment",
+   "text": "Visa Direct",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Weve": [
+  {
+   "source": "https://www.w3.org/wiki/Brief_survey_of_existing_payment_services",
+   "text": "Weve",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WiPay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "WiPay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 1058",
+   "text": "WiPay",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xoom": [
+  {
+   "source": "batch-01.txt line 1073",
+   "text": "Xoom (money transfer service)",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Xsolla": [
+  {
+   "source": "batch-01.txt line 1074",
+   "text": "Xsolla",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Yandex Pay": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Yandex Pay",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Zengin": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ziina": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "Ziina",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 1086",
+   "text": "Ziina",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "e-CNY": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "eFaktura": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Payment_systems",
+   "text": "EFaktura",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 334",
+   "text": "EFaktura",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 134",
+   "text": "EFaktura",
+   "under": "Wikipedia Category:Payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "eServGlobal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Mobile_payments",
+   "text": "EServGlobal",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "EServGlobal",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 339",
+   "text": "EServGlobal",
+   "under": "Wikipedia Category:Payment systems (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 544",
+   "text": "EServGlobal",
+   "under": "Wikipedia Category:Mobile payments (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "nanaco": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Mobile_payment",
+   "text": "nanaco",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

@@ -1,0 +1,500 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## dns-record-type · Name a DNS record type
+- *.ext · ×1
+- 0x0 · ×1
+- 0x0000 · ×1
+- 0x0001 · ×1
+- 0x0002 · ×1
+- 0x0003 · ×1
+- 0x0003-0xFFFE · ×1
+- 0x0004-0x003F · ×1
+- 0x0040 · ×1
+- 0x0040-0xF7FF · ×1
+- 0x0041 · ×1
+- 0x0042 · ×1
+- 0x0043 · ×1
+- 0x0044-0xF7FF · ×1
+- 0x1 · ×1
+- 0x2 · ×1
+- 0x3 · ×1
+- 0x4 · ×1
+- 0x5 · ×1
+- 0xF800-0xFBFF · ×1
+- 0xFC00-0xFFFF · ×1
+- 0xFFFF · ×1
+- 0xd098ea5e · ×1
+- AFSDB RR Subtype · ×1
+- AI 고지 사항 · ×1
+- AMTRELAY/amtrelay-completed-template · ×1
+- ARPA Registry · ×1
+- AVC/avc-completed-template · ×1
+- About · ×1
+- About Us · ×1
+- About docs.rs · ×1
+- Abuse Information · ×1
+- Archive · ×1
+- BRID/brid-completed-template · ×1
+- Badges · ×1
+- Bit · ×1
+- Bit 0 · ×1
+- Bit 1 · ×1
+- Bit 2 · ×1
+- Bit 3-15 · ×1
+- Build queue · ×1
+- Builds · ×1
+- CAA/caa-completed-template · ×1
+- CDS/cds-completed-template · ×1
+- CLA/cla-completed-template · ×1
+- Child Synchronization · ×1
+- Cisco CIE DNS team · ×1
+- Clippy Documentation · ×1
+- Cloudflare · ×1
+- Constant/value · ×1
+- Contact URI Schemes · ×1
+- Crate · ×1
+- DHCID RR Digest Type Codes · ×1
+- DHCID RR Identifier Type Codes · ×1
+- DNS CLASSes · ×1
+- DNS Catalog Zones Properties · ×1
+- DNS EDNS0 Option Codes · ×1
+- DNS Header Flags · ×1
+- DNS Label Types · ×1
+- DNS OpCodes · ×1
+- DNS RCODEs · ×1
+- DNS Resolver Information Keys · ×1
+- DNS Server Cookie Methods · ×1
+- DNS-over-QUIC Error Codes · ×1
+- DNSBLs · ×1
+- DNS_TYPE_NSEC3PARAM 0x0033 · ×1
+- DOA/doa-completed-template · ×1
+- DPRIVE working group · ×1
+- DSO Type Codes · ×1
+- DSYNC/dsync-completed-template · ×1
+- Decimal · ×1
+- Delegates · ×1
+- Digest Type Code · ×1
+- Docs.rs · ×1
+- Documentation · ×1
+- Domain Names · ×1
+- Domains · ×1
+- Donald E. Eastlake · ×1
+- Download · ×1
+- EDNS Header Flags · ×1
+- EDNS version Number · ×1
+- EUI48/eui48-completed-template · ×1
+- EUI64/eui64-completed-template · ×1
+- EXTRA-TEXT JSON Names · ×1
+- Expert Review · ×1
+- Extended DNS Error Codes · ×1
+- Extended DNS Sub-Error Codes · ×1
+- FQDN · ×1
+- Feature flags · ×1
+- Frederico A C Neves · ×1
+- HHIT/hhit-completed-template · ×1
+- HTTPS/https-completed-template · ×1
+- Hide files · ×1
+- Hugo Salgado · ×1
+- IDN Repository · ×1
+- IETF Review · ×1
+- ILNP/l32-completed-template · ×1
+- ILNP/l64-completed-template · ×1
+- ILNP/lp-completed-template · ×1
+- ILNP/nid-completed-template · ×1
+- INT Registry · ×1
+- IPN/ipn-completed-template · ×1
+- IPsec · ×1
+- IPv4 · ×1
+- IPv6 · ×1
+- ISO/iso-completed-template · ×1
+- Identifier Type Code · ×1
+- JSON Name · ×1
+- Jim Reid · ×1
+- Johan Stenstam · ×1
+- Licensing Terms · ×1
+- Metadata · ×1
+- Michael Patton · ×1
+- NINFO/ninfo-completed-template · ×1
+- NXNAME/nxname-completed-template · ×1
+- N_a · ×1
+- N_a6 · ×1
+- N_aaaa · ×1
+- N_afsdb · ×1
+- N_amtrelay · ×1
+- N_any · ×1
+- N_apl · ×1
+- N_atma · ×1
+- N_axfr · ×1
+- N_brid · ×1
+- N_caa · ×1
+- N_cdnskey · ×1
+- N_cds · ×1
+- N_cert · ×1
+- N_cla · ×1
+- N_cname · ×1
+- N_csync · ×1
+- N_dhcid · ×1
+- N_dname · ×1
+- N_dnskey · ×1
+- N_ds · ×1
+- N_dsync · ×1
+- N_eid · ×1
+- N_gpos · ×1
+- N_hhit · ×1
+- N_hinfo · ×1
+- N_hip · ×1
+- N_https · ×1
+- N_ipn · ×1
+- N_ipseckey · ×1
+- N_isdn · ×1
+- N_ixfr · ×1
+- N_key · ×1
+- N_kx · ×1
+- N_l32 · ×1
+- N_l64 · ×1
+- N_loc · ×1
+- N_lp · ×1
+- N_maila · ×1
+- N_mailb · ×1
+- N_mb · ×1
+- N_md · ×1
+- N_mf · ×1
+- N_mg · ×1
+- N_minfo · ×1
+- N_mr · ×1
+- N_mx · ×1
+- N_naptr · ×1
+- N_nid · ×1
+- N_nimloc · ×1
+- N_ninfo · ×1
+- N_ns · ×1
+- N_nsap · ×1
+- N_nsapptr · ×1
+- N_nsec · ×1
+- N_nsec3 · ×1
+- N_nsec3param · ×1
+- N_null · ×1
+- N_nxname · ×1
+- N_nxt · ×1
+- N_openpgpkey · ×1
+- N_opt · ×1
+- N_ptr · ×1
+- N_px · ×1
+- N_resinfo · ×1
+- N_rkey · ×1
+- N_rp · ×1
+- N_rrsig · ×1
+- N_rt · ×1
+- N_sig · ×1
+- N_sink · ×1
+- N_smimea · ×1
+- N_soa · ×1
+- N_srv · ×1
+- N_sshfp · ×1
+- N_svcb · ×1
+- N_talink · ×1
+- N_tlsa · ×1
+- N_txt · ×1
+- N_wallet · ×1
+- N_wks · ×1
+- N_x25 · ×1
+- N_zonemd · ×1
+- Name · ×1
+- Net.DNSBase.Internal.Nat16 · ×1
+- Net.DNSBase.Internal.Present · ×1
+- Net.DNSBase.Internal.RRTYPE · ×1
+- Net.DNSBase.Internal.Util · ×1
+- News · ×1
+- Number · ×1
+- Number Registries · ×1
+- Number Resources · ×1
+- Numbers · ×1
+- OPENPGPKEY/openpgpkey-completed-template · ×1
+- Ondřej Surý · ×1
+- OpCode · ×1
+- Otto Moerbeek · ×1
+- Paul Hoffman · ×1
+- Performance · ×1
+- Peter Thomassen · ×1
+- Petr Špaček · ×1
+- Platform · ×1
+- Platform i686-unknown-linux-gnu · ×1
+- Presentable · ×1
+- Private use · ×1
+- Property Prefix · ×1
+- Protocol Registries · ×1
+- Protocols · ×1
+- Public Technical Identifiers · ×1
+- RESINFO/resinfo-completed-template · ×1
+- RFC 1002 · ×1
+- RFC 10023 · ×1
+- RFC 10029 · ×1
+- RFC 1035 · ×1
+- RFC 1183 · ×1
+- RFC 1706 · ×1
+- RFC 1712 · ×1
+- RFC 1876 · ×1
+- RFC 1995 · ×1
+- RFC 1996 · ×1
+- RFC 2136 · ×1
+- RFC 2163 · ×1
+- RFC 2230 · ×1
+- RFC 2434 · ×1
+- RFC 2535 · ×1
+- RFC 2536 · ×1
+- RFC 2539 · ×1
+- RFC 2673 · ×1
+- RFC 2782 · ×1
+- RFC 2874 · ×1
+- RFC 2930 · ×1
+- RFC 2931 · ×1
+- RFC 3110 · ×1
+- RFC 3123 · ×1
+- RFC 3225 · ×1
+- RFC 3226 · ×1
+- RFC 3363 · ×1
+- RFC 3364 · ×1
+- RFC 3403 · ×1
+- RFC 3425 · ×1
+- RFC 3596 · ×1
+- RFC 3755 · ×1
+- RFC 3921 · ×1
+- RFC 3966 · ×1
+- RFC 4025 · ×1
+- RFC 4034 · ×1
+- RFC 4035 · ×1
+- RFC 4255 · ×1
+- RFC 4340 · ×1
+- RFC 4386 · ×1
+- RFC 4398 · ×1
+- RFC 4431 · ×1
+- RFC 4701 · ×1
+- RFC 4949 · ×1
+- RFC 5001 · ×1
+- RFC 5026 · ×1
+- RFC 5155 · ×1
+- RFC 5198 · ×1
+- RFC 5509 · ×1
+- RFC 5518 · ×1
+- RFC 5646 · ×1
+- RFC 5864 · ×1
+- RFC 5901 · ×1
+- RFC 5936 · ×1
+- RFC 6068 · ×1
+- RFC 6118 · ×1
+- RFC 6315 · ×1
+- RFC 6376 · ×1
+- RFC 6563 · ×1
+- RFC 6672 · ×1
+- RFC 6698 · ×1
+- RFC 6742 · ×1
+- RFC 6762 · ×1
+- RFC 6763 · ×1
+- RFC 6840 · ×1
+- RFC 6891 · ×1
+- RFC 6895 · ×1
+- RFC 6975 · ×1
+- RFC 7043 · ×1
+- RFC 7208 · ×1
+- RFC 7314 · ×1
+- RFC 7344 · ×1
+- RFC 7477 · ×1
+- RFC 7553 · ×1
+- RFC 7566 · ×1
+- RFC 7671 · ×1
+- RFC 7828 · ×1
+- RFC 7830 · ×1
+- RFC 7871 · ×1
+- RFC 7873 · ×1
+- RFC 7901 · ×1
+- RFC 7929 · ×1
+- RFC 8005 · ×1
+- RFC 8145 · ×1
+- RFC 8162 · ×1
+- RFC 8460 · ×1
+- RFC 8461 · ×1
+- RFC 8482 · ×1
+- RFC 8489 · ×1
+- RFC 8490 · ×1
+- RFC 8552 · ×1
+- RFC 8555 · ×1
+- RFC 8572 · ×1
+- RFC 8656 · ×1
+- RFC 8659 · ×1
+- RFC 8749 · ×1
+- RFC 8764 · ×1
+- RFC 8765 · ×1
+- RFC 8767 · ×1
+- RFC 8777 · ×1
+- RFC 8914 · ×1
+- RFC 8945 · ×1
+- RFC 8976 · ×1
+- RFC 9018 · ×1
+- RFC 9077 · ×1
+- RFC 9108 · ×1
+- RFC 9250 · ×1
+- RFC 9276 · ×1
+- RFC 9432 · ×1
+- RFC 9460 · ×1
+- RFC 9461 · ×1
+- RFC 9567 · ×1
+- RFC 9606 · ×1
+- RFC 9615 · ×1
+- RFC 9660 · ×1
+- RFC 9664 · ×1
+- RFC 9704 · ×1
+- RFC 9824 · ×1
+- RFC 9859 · ×1
+- RFC 9886 · ×1
+- RFC 9989 · ×1
+- RFC Errata 3604 · ×1
+- RFC Errata 4924 · ×1
+- RFC Errata 4927 · ×1
+- RFC Errata 4928 · ×1
+- RFC Errata 7064 · ×1
+- RFC Errata 7065 · ×1
+- RFC Errata 7066 · ×1
+- RFC Errata 7067 · ×1
+- RFC Errata 7068 · ×1
+- RFC-ietf-dance-client-auth-17 · ×1
+- RFC-ietf-dnsop-structured-dns-error-27 · ×1
+- RIR Allocation Data · ×1
+- RKEY/rkey-completed-template · ×1
+- RR Type · ×1
+- RRtype · ×1
+- Range · ×1
+- Registry closed per RFC 6895 · ×1
+- Reserved · ×1
+- Resource Record · ×1
+- Root Zone Registry · ×1
+- Rust · ×1
+- Rust Rust website · ×1
+- Rust by Example · ×1
+- Rust website · ×1
+- Rustdoc JSON · ×1
+- SMIMEA/smimea-completed-template · ×1
+- SVCB/svcb-completed-template · ×1
+- Sam Weiler · ×1
+- Sara Dickinson · ×1
+- Shorthand URLs · ×1
+- Source · ×1
+- Specification Required · ×1
+- Standard Library API Reference · ×1
+- Standards Action · ×1
+- TALINK/talink-completed-template · ×1
+- Ted Lemon · ×1
+- Terms of Service · ×1
+- The Book · ×1
+- The Cargo Guide · ×1
+- The Organization · ×1
+- Time Zone Database · ×1
+- Tirumal Reddy · ×1
+- Type · ×1
+- UNECE/unece-completed-template · ×1
+- URI/uri-completed-template · ×1
+- URIs · ×1
+- Unassigned · ×1
+- Underscored and Globally Scoped DNS Node Names · ×1
+- VTX 1 Wire Specification · ×1
+- Value · ×1
+- Version · ×1
+- Version 1-239 · ×1
+- Version 240-254 · ×1
+- WALLET/wallet-completed-template · ×1
+- Warren Kumari · ×1
+- Willem Toorop · ×1
+- Windows Internet Name Service · ×1
+- Wireshark · ×1
+- Wolfgang Riedel · ×1
+- Wouter Wijngaards · ×1
+- ZONEMD Hash Algorithms · ×1
+- ZONEMD Schemes · ×1
+- ZONEMD/zonemd-completed-template · ×1
+- ZONEVERSION TYPE · ×1
+- ZONEVERSION TYPE Values · ×1
+- all other property prefixes · ×1
+- authoritative · ×1
+- authoritative name servers · ×1
+- bit 10 · ×1
+- bit 11 · ×1
+- bit 5 · ×1
+- bit 6 · ×1
+- bit 7 · ×1
+- bit 8 · ×1
+- bit 9 · ×1
+- cie-eng.dns-team&cisco.com · ×1
+- class.rs · ×1
+- coo · ×1
+- cryptographic message digest · ×1
+- d3e3e3&gmail.com · ×1
+- de · ×1
+- deleg · ×1
+- dig · ×1
+- digestalg.rs · ×1
+- digital certificates · ×1
+- dns-privacy&ietf.org · ×1
+- docs.rs · ×1
+- docs.rs About docs.rs · ×1
+- domain-0.7.1 · ×1
+- draft-bellis-dnsop-edns-tags-01 · ×1
+- draft-cheshire-edns0-owner-option-00 · ×1
+- draft-durand-doa-over-dns-02 · ×1
+- draft-eastlake-kitchen-sink-02 · ×1
+- draft-farrokhi-dnsop-ede-nta-00 · ×1
+- draft-hawkins-x402-dns-discovery-01 · ×1
+- draft-homburg-dnsop-codcp-00 · ×1
+- draft-ietf-deleg-10 · ×1
+- draft-ietf-deleg-11 · ×1
+- draft-ietf-deleg-12 · ×1
+- draft-ietf-dnsop-delext-08 · ×1
+- draft-johnson-dns-ipn-cla-07 · ×1
+- draft-muks-dns-ede-rate-limited-02 · ×1
+- draft-muks-dns-filtering-05 · ×1
+- draft-toco-abiz-dns-00 · ×1
+- draft-woodcock-faltstrom-external-registry-rrtypes-00 · ×1
+- exterr · ×1
+- exterr.rs · ×1
+- forwarder · ×1
+- group · ×1
+- hostnames · ×1
+- http://ana-3.lcs.mit.edu/~jnc/nimrod/dns.txt · ×1
+- https://github.com/PowerDNS/pdns/pull/12334 · ×1
+- i686-unknown-linux-gnu · ×1
+- iana-dns-class-rr-type · ×1
+- infourl · ×1
+- jim&telnic.org · ×1
+- machine-readable data · ×1
+- macros.rs · ×1
+- mailto · ×1
+- map&bbn.com · ×1
+- mod.rs · ×1
+- nsec3.rs · ×1
+- nslookup · ×1
+- opcode.rs · ×1
+- opportunistic encryption · ×1
+- opt.rs · ×1
+- otto.moerbeek&powerdns.com · ×1
+- paul.hoffman&icann.org · ×1
+- permanent · ×1
+- present · ×1
+- property prefix ends in the label "ext · ×1
+- provisional · ×1
+- provisional registration Date field update · ×1
+- qnamemin · ×1
+- rcode.rs · ×1
+- resource records · ×1
+- rrtypeMax · ×1
+- rtype.rs · ×1
+- secalg.rs · ×1
+- svcb.rs · ×1
+- tel · ×1
+- ty · ×1
+- version · ×1
+- weiler+iana&tislabs.com · ×1
+- willem&nlnetlabs.nl · ×1
+- wolfgang&cisco.com · ×1
+- wouter&nlnetlabs.nl · ×1
+- x86_64-unknown-linux-gnu · ×1
+- zones · ×1
+- Ólafur Guðmundsson · ×1
+

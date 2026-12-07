@@ -1,0 +1,28 @@
+# Rejected from the terminal-emulator Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Terminal (suggested: off-by-one) — Generic word 'Terminal', not a specific program; Terminal.app is covered separately.
+- Windows Console (suggested: npe) — Windows Console is the console subsystem (conhost), out of scope.
+
+## 2026-12-07
+
+- Linux Desktop-Integrated Emulators 15 (suggested: heisenbug) — A list heading with a count, not a program.
+- https://cges30901.github.io/hmtimer-website/ (suggested: heisenbug) — URL of HmTimer website, a timer app, not a terminal emulator.
+- https://codeberg.org/sylphenix/sff (suggested: heisenbug) — Bare URL; sff is a file manager/not a typeable terminal name.
+- https://cubocore.gitlab.io/ (suggested: heisenbug) — Bare URL of the CuboCore suite site, not a program name.
+- https://db-mobile.github.io/resonance/ (suggested: heisenbug) — Bare URL; Resonance is an API client, not a terminal emulator.
+- https://github.com/artefact2/hitome (suggested: heisenbug) — Bare URL; hitome is a system monitor, not a terminal emulator.
+- https://github.com/dakotac1994/Awesome-terminal (suggested: heisenbug) — Bare URL of an awesome-list repository, not a program.
+- https://github.com/eepp/jome/ (suggested: heisenbug) — Bare URL; jome is an emoji picker, not a terminal emulator.
+- https://github.com/euclio/fm (suggested: heisenbug) — Bare URL; fm is a file manager, not a terminal emulator.
+- https://github.com/sitkevij/hex (suggested: heisenbug) — Bare URL; hex is a hex viewer, not a terminal emulator.
+- https://github.com/sweetbbak/hexxy (suggested: heisenbug) — Bare URL; hexxy is a hex viewer, not a terminal emulator.
+- https://github.com/xapp-project/superlight (suggested: heisenbug) — Bare URL; Superlight is a Xapp brightness/theme tool, not a terminal.
+- https://github.com/xapp-project/unfold (suggested: heisenbug) — Bare URL; Unfold is not a terminal emulator.
+- https://github.com/ynikitenko/yarsync (suggested: heisenbug) — Bare URL; yarsync is a rsync-based backup tool.
+- https://gitlab.com/bytesweep/bytewalk (suggested: heisenbug) — Bare URL; bytewalk is a firmware analysis tool, not a terminal emulator.
+- https://gitlab.com/zj/snippet (suggested: heisenbug) — Bare URL; snippet manager, not a terminal emulator.
+- https://www.brow.sh/ (suggested: heisenbug) — Browsh is a text-mode web browser, not a terminal emulator.

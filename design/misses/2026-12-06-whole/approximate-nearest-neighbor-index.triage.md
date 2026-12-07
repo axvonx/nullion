@@ -1,0 +1,96 @@
+# Missed-guess triage: approximate-nearest-neighbor-index.md (2026-12-06)
+
+## approximate-nearest-neighbor-index · Name an approximate nearest neighbor index
+
+- A template for the nearest neighbor problem (×1): not an answer: A generic description of the problem, not a named index or algorithm.
+- BSP tree (×1): not an answer: A general spatial partitioning structure that is exact by default, not a named approximate NN index.
+- CBIR (×1): not an answer: Content-based image retrieval is an application area, not an index.
+- CPU Faiss Intel SVS ‐ Usage (×1): not an answer: A documentation heading, not an index name.
+- Cell probe method with a flat index as coarse quantizer (×1): not an answer: A description of a technique rather than a named index.
+- Closest pair of points problem (×1): not an answer: A computational geometry problem, not an approximate NN search method.
+- Coding theory (×1): not an answer: A field of study unrelated to nearest neighbor search.
+- Computer vision (×1): not an answer: A field of study, not an index or algorithm.
+- Content-based image retrieval (×1): not an answer: An application area, not a named index.
+- DNA sequencing (×1): not an answer: Unrelated to nearest neighbor search.
+- Digital signal processing (×1): not an answer: A field of study, not an index.
+- Donald Knuth (×1): not an answer: A person, not an index or algorithm.
+- Euclidean space (×1): not an answer: A mathematical space, not an index.
+- Fixed-radius near neighbors (×1): not an answer: A query problem variant, not a named index.
+- Hierarchical Navigable Small World graph exploration (×1): the model's name 'HNSW' is already in the bank: Hierarchical Navigable Small World is a well-known graph-based ANN index from Malkov and Yashunin.
+- Home (×1): not an answer: A generic page label, not an index.
+- ISBN (×1): not an answer: A book identifier standard, unrelated to ANN.
+- ISSN (×1): not an answer: A serial identifier standard, unrelated to ANN.
+- L p norm (×1): not an answer: A distance measure, not an index.
+- Learn how and when to remove this message (×1): not an answer: A Wikipedia maintenance notice, not an index.
+- MPEG-2 (×1): not an answer: A video codec standard, unrelated to ANN.
+- Maximum inner-product search (×1): not an answer: A search problem, not a named index.
+- Multidimensional analysis (×1): not an answer: A general analysis term, not an index.
+- NGT-qg (×1): **to the Inbox** as NGT-qg (heisenbug): NGT-qg is a quantized-graph index variant in Yahoo Japan's NGT library, but very few players would know it.
+- Nearest Neighbors and Similarity Search (×1): not an answer: A book title, not an index or algorithm.
+- Nearest neighbor distance ratio (×1): not an answer: It is a ratio test for filtering matches, not a named index or search algorithm.
+- Nearest neighbours search (×1): not an answer: It is a generic description of the task, not a named index or algorithm.
+- Nearest-neighbor interpolation (×1): not an answer: It is an image resampling method, unrelated to vector search.
+- Principal component analysis (×1): not an answer: It is a dimensionality-reduction technique, not an search index.
+- Range search (×1): not an answer: It is a generic query type, not a named index or algorithm.
+- Retrieval-augmented generation (×1): not an answer: It is an LLM architecture pattern, not a nearest-neighbor index.
+- S2CID (×1): not an answer: It is Semantic Scholar's citation ID format, unrelated to search.
+- Sampling-based motion planning (×1): not an answer: It is a robotics planning family, not a vector search method.
+- Semantic search (×1): not an answer: It is a generic search approach, not a named index or algorithm.
+- Singular value decomposition (×1): not an answer: It is a matrix factorization, not a search index.
+- Solr (×1): not an answer: It is a search platform; its vector search relies on HNSW from Lucene rather than being a named index itself.
+- Sparse distributed memory (×1): not an answer: It is Kanerva's associative memory model, not usually cited as an ANN index.
+- Spell checking (×1): not an answer: It is a text-processing task, unrelated to vector search.
+- Statistical classification (×1): not an answer: It is a machine-learning task, not a search index.
+- The Art of Computer Programming (×1): not an answer: It is Knuth's book series, not an index or algorithm.
+- Time series (×1): not an answer: It is a data type, not a search index.
+- VQLite (×1): not an answer: I cannot confirm it as a real, named vector search library.
+- Voronoi diagram (×1): not an answer: It is a geometric partition, not a named ANN index as such.
+- Voy (×1): **to the Inbox** as Voy (race): Voy is a real serverless vector similarity search library using k-d trees, compiled to WASM.
+- awesome (×1): not an answer: It is not a named index or algorithm.
+- best bin first (×1): **to the Inbox** as Best-Bin-First (leak): Best-Bin-First is a classic approximate nearest neighbor search algorithm by Beis and Lowe, used in FLANN.
+- brinicle (×1): not an answer: It is a sea-ice formation phenomenon, unrelated to search.
+- bruteforce-blas (×1): not an answer: It is an exact brute-force baseline used in benchmarks, not an approximate method.
+- chromem-go (×1): not an answer: It is an embedded Go vector store that uses exhaustive search rather than an ANN index.
+- content-based image retrieval (×1): not an answer: It is a general task category, not a named index or algorithm.
+- cover tree (×1): not an answer: A cover tree is a classic nearest-neighbor structure, but it is normally used for exact search rather than approximate search.
+- dangkhoasdc (×1): not an answer: Not a recognizable named ANN index, library, or paper.
+- datasketch (×1): **to the Inbox** as datasketch (race): Python library providing MinHash LSH indexes for approximate near-duplicate and similarity search.
+- distance metric (×1): not an answer: A mathematical concept used by search methods, not a named index or algorithm.
+- doi (×1): not an answer: Digital Object Identifier, unrelated to nearest-neighbor search.
+- elastiknn-l2lsh (×1): **to the Inbox** as Elastiknn L2LSH (heisenbug): L2LSH is an locality-sensitive hashing model for approximate nearest-neighbor search in the Elastiknn Elasticsearch plugin.
+- faiss-ivf (×1): **to the Inbox** as FAISS IVF (leak): Inverted file index (IVF) in Meta's FAISS library for approximate nearest-neighbor search.
+- faiss-ivfpqfs (×1): **to the Inbox** as FAISS IVFPQfs (heisenbug): FAISS index combining an inverted file with product quantization and fast-scan SIMD distance computation.
+- havenask (×1): not an answer: Alibaba's search engine with vector retrieval, but it is not clearly a named ANN index or algorithm.
+- infinity (×1): not an answer: Not clearly a named ANN index; it is a generic word or a database product rather than a specific index.
+- k -nearest neighbor algorithm (×1): not an answer: A generic exact method for nearest-neighbor search, not a named approximate index.
+- k -nearest neighbor search (×1): not an answer: A generic problem description, not a named approximate index or algorithm.
+- k-nearest neighbor algorithm (×1): not an answer: A generic exact method for nearest-neighbor search, not a named approximate index.
+- kd (×1): the model's name 'k-d tree' is already in the bank: Classic space-partitioning nearest-neighbor index, with approximate variants such as best-bin-first and FLANN's randomized kd-trees.
+- kosarak-jaccard (×1): not an answer: Refers to a dataset and similarity measure, not an index or algorithm.
+- lattice problem (×1): not an answer: A mathematical problem class, unrelated to a named nearest-neighbor index.
+- link removed (×1): not an answer: Not a computing term for nearest-neighbor search.
+- luceneknn (×1): **to the Inbox** as Lucene kNN (heisenbug): Apache Lucene's built-in approximate vector search, implemented with an HNSW graph.
+- maximum likelihood decoding (×1): not an answer: A coding-theory decoding method, not an ANN index.
+- metric space (×1): not an answer: A mathematical space concept, not a named index or algorithm.
+- metric tree (×1): not an answer: A generic family of tree structures rather than one named index.
+- nucliadb (×1): not an answer: A search and knowledge database product; it is not clearly a named ANN index or algorithm.
+- opensearchknn (×1): **to the Inbox** as OpenSearch k-NN (race): OpenSearch's k-NN plugin provides approximate nearest-neighbor search backed by nmslib, FAISS, and Lucene engines.
+- optical character recognition (×1): not an answer: An image-to-text task, unrelated to nearest-neighbor search.
+- point cloud registration (×1): not an answer: A 3D alignment task, unrelated to nearest-neighbor indexing.
+- pynndescent (×1): **to the Inbox** as PyNNDescent (leak): A Python library implementing approximate nearest neighbor search via NN-descent, used by UMAP and others.
+- redisearch (×1): **to the Inbox** as RediSearch (race): A Redis module whose vector search supports approximate HNSW indexes.
+- running time (×1): not an answer: A generic complexity measure, not a named index or algorithm.
+- search-engine (×1): not an answer: A generic category of software, not a named index or algorithm.
+- similar (×1): not an answer: An ordinary adjective, not a named index or algorithm.
+- space (×1): not an answer: A generic word, not a named index or algorithm.
+- spatial index (×1): not an answer: A general category of index structure, not a specific named one.
+- sqlite-vec (×1): not an answer: Its vector search is primarily exact brute-force KNN, so I am unsure it qualifies as approximate.
+- the talk page (×1): not an answer: A wiki discussion page, unrelated to nearest neighbor search.
+- tinyvector (×1): not an answer: I cannot identify a real, named ANN library by this name.
+- vector (×1): not an answer: A generic data structure term, not a named index or algorithm.
+- vector space (×1): not an answer: A mathematical concept, not a named index or algorithm.
+- vector-database (×1): not an answer: A generic category of database, not a specific named index.
+- vector-io (×1): not an answer: A generic I/O or API concept, not a named ANN index.
+- vector-search (×1): not an answer: A generic description of the task, not a named index or algorithm.
+- weaviate (×1): **to the Inbox** as Weaviate (leak): An open-source vector database whose vector indexes use HNSW for approximate nearest neighbor search.
+- ε-approximate nearest neighbor search (×1): not an answer: It restates the problem and approximation criterion rather than naming a specific index or algorithm.

@@ -1,0 +1,632 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## home-computer-1980s · Name a home computer from the 1980s
+- 380Z · ×1
+- 480Z · ×1
+- 6502B · ×1
+- 65C02 · ×1
+- 65C816 · ×1
+- 80386SX · ×1
+- A7000 · ×1
+- ABC 80 · ×1
+- ABC 800 · ×1
+- ABC 800 series · ×1
+- ABC80 · ×1
+- ACT Apricot · ×1
+- AGA · ×1
+- AGAT-9 · ×1
+- AI Computer · ×1
+- ANTIC · ×1
+- APA · ×1
+- APF Electronics · ×1
+- APF Imagination Machine · ×1
+- APF-MP1000 · ×1
+- ASCII · ×1
+- ASIC · ×1
+- Aamber Pegasus · ×1
+- Ace · ×1
+- Acorn · ×1
+- Acorn BBC Model B · ×1
+- Acorn Computers · ×1
+- Acorn Eurocard systems · ×1
+- Acorn RiscPC · ×1
+- Acorn System 1 · ×1
+- Adam · ×1
+- Agat series · ×1
+- Agnus · ×1
+- Alphatronic · ×1
+- Amico 2000 · ×1
+- Amiga Series · ×1
+- Amstrad · ×1
+- Apple Computer · ×1
+- Apple II [ 39 ] · ×1
+- Apple II clones · ×1
+- Apple II family · ×1
+- Apple III · ×1
+- Apple IIc Plus · ×1
+- Apple Lisa · ×1
+- Applix 1616 · ×1
+- Apricot · ×1
+- Aquarius · ×1
+- Archimedes · ×1
+- Aster CT-80 · ×1
+- Atari · ×1
+- Atari 2600 · ×1
+- Atari 600XL · ×1
+- Atari 600XL and 800XL · ×1
+- Atari 8-bit computers · ×1
+- Atari Corporation · ×1
+- Atari Falcon · ×1
+- Atari Portfolio · ×1
+- Atari TT · ×1
+- Atmos · ×1
+- Atmos Review of Atmos · ×1
+- Atom · ×1
+- Australia · ×1
+- BASIC · ×1
+- BCS3 · ×1
+- BCS3 [ 33 ] · ×1
+- BK-0010 · ×1
+- BTX · ×1
+- Back to Home Page · ×1
+- Backward compatible · ×1
+- Bally Astrocade · ×1
+- Bally Consumer Products · ×1
+- Belgium · ×1
+- Brazil · ×1
+- Bulgaria · ×1
+- By Maker · ×1
+- By Name · ×1
+- By Year Launched · ×1
+- C-Lab · ×1
+- C-One · ×1
+- CC-40 · ×1
+- CCE MC-1000 · ×1
+- CDP 1861 · ×1
+- CDP 1864 · ×1
+- CGA · ×1
+- COMX 35 · ×1
+- COMX COMX 35 · ×1
+- COMX-35 · ×1
+- COSMAC VIP · ×1
+- CP-200 · ×1
+- CP-300 · ×1
+- CPLD · ×1
+- CT-80 · ×1
+- CTIA/GTIA · ×1
+- Cambridge Computer Z88 · ×1
+- Camputers · ×1
+- Casio · ×1
+- Casio FX 790P · ×1
+- Casio FX-9000P · ×1
+- Cassette recorders · ×1
+- Ceefax · ×1
+- Chiclet keyboard · ×1
+- China · ×1
+- Cobra 1 · ×1
+- Codimex CD-6809 · ×1
+- Coleco · ×1
+- Colour Computer 1 · ×1
+- Colour Computer 3 · ×1
+- Colour Genie · ×1
+- Commodore · ×1
+- Commodore 16 and 116 · ×1
+- Commodore 64x · ×1
+- Commodore 65 · ×1
+- Commodore CBM-II · ×1
+- Commodore CBM-II Series · ×1
+- Commodore PET 2001 · ×1
+- Commodore SX-64 · ×1
+- Compis · ×1
+- Compucolor II · ×1
+- Compukit · ×1
+- Compukit UK 101 · ×1
+- Compukit UK101 · ×1
+- Computers Page · ×1
+- Comx-35 · ×1
+- Comx-35 and clones · ×1
+- Cortex · ×1
+- Croatia · ×1
+- Custom 6502 · ×1
+- CyberVision 2001 · ×1
+- Czechoslovakia · ×1
+- DAI · ×1
+- DAI Dragon 32 » Review · ×1
+- DAI Personal Computer · ×1
+- Datapoint 2200 · ×1
+- Denise · ×1
+- Dick Smith · ×1
+- Dick Smith VZ200 · ×1
+- Dick Smith VZ300 · ×1
+- Didaktik · ×1
+- Digi-Comp I · ×1
+- Digi-Comp II · ×1
+- Display list · ×1
+- Dragon 32/64 · ×1
+- Dragon Data · ×1
+- Dubna 48K · ×1
+- Durango F-85 · ×1
+- EACA · ×1
+- ECS · ×1
+- EDUC-8 · ×1
+- EF9345 · ×1
+- EGA · ×1
+- EXL 100 · ×1
+- East Germany · ×1
+- Educ-8 · ×1
+- Electronics portal · ×1
+- Electronika BK · ×1
+- Elektor Junior Computer · ×1
+- Elektronika · ×1
+- Enterprise · ×1
+- Enterprise 64 [ 124 ] · ×1
+- Enterprise 64 and 128 · ×1
+- Enterprise Computers · ×1
+- Epson HX-20 · ×1
+- Euro PC · ×1
+- Exelvision · ×1
+- Exidy · ×1
+- Exidy Sorcerer · ×1
+- FIFO · ×1
+- FPGA · ×1
+- FX 790P · ×1
+- FX790P · ×1
+- Fairchild F8 · ×1
+- Falcon · ×1
+- Falcon 030 · ×1
+- Falcon FX790P · ×1
+- Ferguson Big Board · ×1
+- France · ×1
+- Fujitsu · ×1
+- G7480 · ×1
+- GDR · ×1
+- GEM · ×1
+- GTIA · ×1
+- Galaksija · ×1
+- Galeb · ×1
+- Geneve 9640 · ×1
+- Geniac · ×1
+- Genie I · ×1
+- Genie Mark I · ×1
+- Genie Mk1 · ×1
+- Germany · ×1
+- Gradiente · ×1
+- Gradiente Expert · ×1
+- Grandstand Tutor · ×1
+- Grundy NewBrain · ×1
+- Grundy Newbrain · ×1
+- HC · ×1
+- HH Tiger · ×1
+- HP Integral PC · ×1
+- HP-71B · ×1
+- HP-75 · ×1
+- HX 20 · ×1
+- HX-20 · ×1
+- Heathkit H11 · ×1
+- Heathkit H8 · ×1
+- Hector 1 · ×1
+- Hercules · ×1
+- Hercules Graphics Card · ×1
+- Hewlett Packard HP-75 · ×1
+- Hewlett-Packard · ×1
+- Hewlett-Packard 71B · ×1
+- History of Computers · ×1
+- Hobbit · ×1
+- Hobby ZR-84 · ×1
+- Home Page · ×1
+- Home computer · ×1
+- Home computer magazines · ×1
+- Home computer remakes · ×1
+- Home computer software · ×1
+- Home computers · ×1
+- Homebrew Computer Club · ×1
+- Homebuilt computer · ×1
+- Honeywell · ×1
+- Hong Kong · ×1
+- Hungary · ×1
+- IBM · ×1
+- IBM 5150 · ×1
+- IBM 5150 PC · ×1
+- IBM PC · ×1
+- IBM PC Junior · ×1
+- IBM PC compatible · ×1
+- IBM PCjr & Tandy 1000 · ×1
+- IBM PS/1 · ×1
+- IBM-PC · ×1
+- ICL One Per Desk · ×1
+- IMKO-1 · ×1
+- IMSAI 8080 · ×1
+- IQ 151 · ×1
+- Imagination Machine · ×1
+- Integral PC · ×1
+- Intel 8275 · ×1
+- Interact Home Computer · ×1
+- International Computers · ×1
+- Intertec Superbrain II · ×1
+- Iskra-1030 · ×1
+- Ivel Ultra · ×1
+- Ivel Z3 · ×1
+- Japan · ×1
+- Jupiter Cantab · ×1
+- KB · ×1
+- KC 85 · ×1
+- KC 85/3 · ×1
+- KC 85/4 · ×1
+- KC 87 · ×1
+- Kaypro · ×1
+- Kaypro II series · ×1
+- Kenbak-1 · ×1
+- Kenbak-1 Kim 1 · ×1
+- Komputer 2086 · ×1
+- LC80 · ×1
+- LINK 480Z · ×1
+- LNW-80 · ×1
+- LOBO MAX-80 · ×1
+- LZ Color 64 · ×1
+- Lambda 8300 · ×1
+- Laser 200 · ×1
+- Light pen · ×1
+- Lisa · ×1
+- List of TRS-80 clones · ×1
+- List of ZX80/81 clones · ×1
+- List of home computers · ×1
+- Lola 8 · ×1
+- Luxor · ×1
+- Lynx · ×1
+- Lynx Review of Lynx 1 · ×1
+- M5 · ×1
+- MAX Machine · ×1
+- MAŤO · ×1
+- MC6845 · ×1
+- MC6847 · ×1
+- MDA · ×1
+- MGT SAM Coupe · ×1
+- MITS Altair 8800 · ×1
+- MK 14 · ×1
+- MK 14 Peripherals · ×1
+- MK14 · ×1
+- MO5 · ×1
+- MO6 · ×1
+- MOS KIM 1 · ×1
+- MOS Technology KIM 1 · ×1
+- MSX Group · ×1
+- MSX Group MSX Range · ×1
+- MSX Range · ×1
+- MSX1 · ×1
+- MTX 500 · ×1
+- MTX-500 · ×1
+- MUPID · ×1
+- MZ 700 Review of MZ 700 · ×1
+- MZ 80K · ×1
+- MZ series · ×1
+- MZ-700 [ 188 ] · ×1
+- MZ-80K · ×1
+- Macintosh XL · ×1
+- Magnavox Odyssey 2 · ×1
+- Mark-8 · ×1
+- Matra · ×1
+- Matra Alice · ×1
+- Matra Alice 32/90 · ×1
+- Matsushita JR series · ×1
+- Mattel · ×1
+- Mattel Aquarius II · ×1
+- Memotech · ×1
+- Memotech MTX-500 series · ×1
+- Memotech MTX500 · ×1
+- Mera-Elzab Meritum · ×1
+- Micral · ×1
+- Micro-Professor I · ×1
+- Micro-Professor II · ×1
+- Micro-Professor MPF-I · ×1
+- MicroAce · ×1
+- MicroBee · ×1
+- Microbee Systems · ×1
+- Microdigital Eletronica · ×1
+- Microdigital Eletrônica · ×1
+- Microprofessor II · ×1
+- Microprofessor III · ×1
+- Microtan 65 · ×1
+- Miles Gordon Technology · ×1
+- Mindset · ×1
+- Minivac 601 · ×1
+- Montgomery Ward · ×1
+- Multitech · ×1
+- NASCOM · ×1
+- NASCOM 1 · ×1
+- NASCOM 3 · ×1
+- NEC · ×1
+- NEC Home Electronics · ×1
+- NEC V20 · ×1
+- NTSC · ×1
+- Nascom · ×1
+- Nascom 1 and Nascom 2 · ×1
+- Netherlands · ×1
+- New Zealand · ×1
+- Newbear 77-68 · ×1
+- Newbrain · ×1
+- Nimbus PC-186 · ×1
+- Norway · ×1
+- Noval 760 · ×1
+- OCS · ×1
+- OPD · ×1
+- OSI C4P · ×1
+- OSI Superboard II · ×1
+- One Per Desk · ×1
+- OoCities.org · ×1
+- Orao · ×1
+- Organiser · ×1
+- Organiser 1 · ×1
+- Oric 1 [ 128 ] · ×1
+- Oric Atmos · ×1
+- Oric Int'l · ×1
+- Oric Products · ×1
+- Origin · ×1
+- Osborne Executive · ×1
+- Osborne Vixen · ×1
+- Oscom NANO · ×1
+- P2000 · ×1
+- P2000T · ×1
+- P2000T [ 252 ] · ×1
+- PAL · ×1
+- PC 1500 · ×1
+- PC 200 · ×1
+- PC Junior · ×1
+- PC-6000 series · ×1
+- PC-8000 series · ×1
+- PC-8001 · ×1
+- PC-8800 series · ×1
+- PC-9800 series · ×1
+- PC1512 · ×1
+- PCG · ×1
+- PCW · ×1
+- PET · ×1
+- PETSCII · ×1
+- PLD · ×1
+- PMD 85 · ×1
+- PSI Comp 80 · ×1
+- Palette support · ×1
+- Panasonic JR-100 · ×1
+- Panasonic JR-200 · ×1
+- Panasonic JR-800 · ×1
+- Pecom 32 · ×1
+- Pecom 64 · ×1
+- Pencil 2 · ×1
+- Peripherals · ×1
+- Philips · ×1
+- Philips :YES · ×1
+- Philips P2000 · ×1
+- Philips VG5000 · ×1
+- Pied Piper · ×1
+- Poly-1 · ×1
+- Polycorp Poly-1 · ×1
+- Popular Electronics · ×1
+- Portfolio · ×1
+- Portugal · ×1
+- Portugal/ Poland · ×1
+- Powertran Cortex · ×1
+- Pravetz · ×1
+- Pravetz 8D · ×1
+- Pravetz series 8 · ×1
+- Prestel · ×1
+- Prológica CP-400 · ×1
+- Prológica computers · ×1
+- Psion · ×1
+- Psion Organiser 1 · ×1
+- Psion Organiser Model 1 · ×1
+- QL · ×1
+- R2E Micral · ×1
+- RAM · ×1
+- RCA · ×1
+- RCA CDP1861 · ×1
+- RF modulator · ×1
+- RML 380Z · ×1
+- RML 480Z · ×1
+- ROM cartridges · ×1
+- ROMs · ×1
+- Rabbit RX83 · ×1
+- Radio Shack · ×1
+- Regency Systems R2C · ×1
+- Replica 1 · ×1
+- Research Machines 380Z · ×1
+- Research Machines 480Z · ×1
+- Research Machines Ltd · ×1
+- Review · ×1
+- Review 1 · ×1
+- Review 2 · ×1
+- Review of '64 · ×1
+- Review of 99/4 · ×1
+- Review of Ace 1 · ×1
+- Review of Ace 2 · ×1
+- Review of Aquarius · ×1
+- Review of Archimedes · ×1
+- Review of Atmos · ×1
+- Review of CC 40 · ×1
+- Review of CoCo 1 · ×1
+- Review of Dragon · ×1
+- Review of Enterprise · ×1
+- Review of Genie · ×1
+- Review of Integral PC · ×1
+- Review of Lynx 1 · ×1
+- Review of Lynx 2 · ×1
+- Review of MPF-II · ×1
+- Review of MTX-500 · ×1
+- Review of MZ 700 · ×1
+- Review of Microtan · ×1
+- Review of NASCOMs · ×1
+- Review of Portable · ×1
+- Review of Spectrum · ×1
+- Review of System 1 · ×1
+- Review of System 3 · ×1
+- Review of TX8000 · ×1
+- Review of Tiger · ×1
+- Review of ZX80 · ×1
+- Review of ZX81 · ×1
+- Robik · ×1
+- Robotron 1715 · ×1
+- Robotron KC 85 /2 · ×1
+- Robotron KC 87 · ×1
+- Robotron Z1013 · ×1
+- Romania · ×1
+- SAA5050 · ×1
+- SAA5243 · ×1
+- SAM Coupe · ×1
+- SAM Coupé · ×1
+- SCELBI · ×1
+- SOL-20 · ×1
+- SPC-1000 · ×1
+- ST Series · ×1
+- SV 318 · ×1
+- SV 318 & SV 328 · ×1
+- SV 328 · ×1
+- SV-318 · ×1
+- SV-328 · ×1
+- SVI-728 · ×1
+- SVI-738 · ×1
+- SWTPC · ×1
+- SWTPC 6800 · ×1
+- Salora Fellow · ×1
+- Salora Manager · ×1
+- Sam Coupe · ×1
+- Samsung · ×1
+- Sanyo PHC · ×1
+- Sanyo PHC-10 · ×1
+- Sanyo PHC-20 · ×1
+- Sanyo PHC-25 · ×1
+- Sanyo PHC-28 · ×1
+- Schneider Euro PC · ×1
+- Sega · ×1
+- Sega AI Computer · ×1
+- Seltron 200 · ×1
+- Serbia · ×1
+- Sharp · ×1
+- Sharp MZ · ×1
+- Sharp MZ-700 Series · ×1
+- Sharp MZ-80K · ×1
+- Sharp PC1500 · ×1
+- Simon · ×1
+- Sinclair PC200 · ×1
+- Sinclair Research · ×1
+- Sinclair Spectrum 128 · ×1
+- Sinclair ZX80 kit · ×1
+- Single-board computer · ×1
+- Sol-20 · ×1
+- Sony SMC-70 · ×1
+- Sorcerer · ×1
+- South Korea · ×1
+- Spectravideo · ×1
+- Spectrum +2 · ×1
+- Spectrum +2/+3 · ×1
+- Spectrum 128 · ×1
+- Spectrum 128K · ×1
+- Spectrum 16K/48K · ×1
+- Spectrum 48K · ×1
+- Superbrain II · ×1
+- Sweden · ×1
+- System 1 · ×1
+- System name · ×1
+- TEA1002 · ×1
+- TEC-1 · ×1
+- TED · ×1
+- TI · ×1
+- TI 99/4 · ×1
+- TI 99/4 Review of 99/4 · ×1
+- TI CC-40 · ×1
+- TI-99/4 · ×1
+- TIM-011 · ×1
+- TK82C · ×1
+- TK90X · ×1
+- TMS9900 · ×1
+- TMS9918 · ×1
+- TO7 · ×1
+- TO8 · ×1
+- TO9+ · ×1
+- TRS-80 · ×1
+- TRS-80 MC-10 · ×1
+- TRS-80 Model 4 · ×1
+- TV Typewriter · ×1
+- TVC · ×1
+- TX8000 · ×1
+- TX8000 Review of TX8000 · ×1
+- Taiwan · ×1
+- Tandy 2000 · ×1
+- Tandy 3000 · ×1
+- Tandy Radio Shack · ×1
+- Tandy TRS-80 Model I · ×1
+- Tangerine · ×1
+- Tangerine MICROTAN 65 · ×1
+- Tangerine Microtan 65 · ×1
+- Tatung · ×1
+- Technosys · ×1
+- Teletext · ×1
+- Telmac 1800 · ×1
+- Telmac TMC-600 · ×1
+- Tesla · ×1
+- Texas Instruments · ×1
+- Texet TX8000 · ×1
+- Text · ×1
+- Text mode · ×1
+- Text semigraphics · ×1
+- Thomson · ×1
+- Thomson MO5 · ×1
+- Thomson MO6 · ×1
+- Thomson TO16 · ×1
+- Thomson TO7 · ×1
+- Thomson computers · ×1
+- Thomson systems MO6 · ×1
+- Tiger · ×1
+- Tiger Review of Tiger · ×1
+- Tiki 100 · ×1
+- Timex Computer 2048 · ×1
+- Timex Computer 2068 · ×1
+- Timex Computer 3256 · ×1
+- Timex Sinclair · ×1
+- Timex Sinclair 2048 · ×1
+- Timex/Sinclair TS2068 · ×1
+- Titus Mark-8 · ×1
+- Tomy · ×1
+- Tomy Tutor · ×1
+- Tomy Tutor/Pyuuta · ×1
+- Torch · ×1
+- Torch Computers Torch · ×1
+- Transam Triton · ×1
+- Triumph Adler · ×1
+- UK · ×1
+- UK 101 · ×1
+- UK101 · ×1
+- ULA · ×1
+- USA · ×1
+- USA/ UK/ Portugal · ×1
+- USSR · ×1
+- Unisys ICON · ×1
+- VDC · ×1
+- VEB Robotron · ×1
+- VG5000 · ×1
+- VGA · ×1
+- VIC · ×1
+- VIC-II · ×1
+- VIC-III · ×1
+- VIDC1 · ×1
+- VIDC20 · ×1
+- VLSI · ×1
+- VRAM · ×1
+- VTech CreatiVision · ×1
+- VTech Laser 200 · ×1
+- VTech Laser 310 · ×1
+- Various · ×1
+- Vector-06C · ×1
+- Video Genie · ×1
+- Video tweaking · ×1
+- Videoton TV-Computer · ×1
+- Wave Mate Bullet · ×1
+- West PC-800 · ×1
+- Xerox Alto · ×1
+- Yamaha V9938 · ×1
+- Yamaha V9958 · ×1
+- Z 1013 · ×1
+- Z1013 · ×1
+- Z80 · ×1
+- ZX 80 Review of ZX80 · ×1
+- ZX 81 Review of ZX81 · ×1
+- ZX Spectrum Next · ×1
+- ZX8301 · ×1
+- font ROM · ×1

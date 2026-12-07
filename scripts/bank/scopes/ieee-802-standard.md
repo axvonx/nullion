@@ -17,6 +17,7 @@ A named IEEE 802 LAN/MAN standard or the working-group project behind it, identi
 - Any IEEE 802 standard by number, including amendments and task-group letter suffixes (802.11ac, 802.3bt).
 - Common names when the standard is the usual reference: Ethernet, Wi-Fi, WiMAX, Bluetooth (802.15.1), Zigbee (802.15.4), STP, VLAN tagging.
 - Historical or withdrawn IEEE 802 standards (802.4 token bus, 802.5 token ring, 802.12 demand priority).
+- Working groups and technical advisory groups by number, even ones that publish no standard of their own (802.18 radio regulatory, 802.19 coexistence, 802.24 vertical applications; owner, 2026-12-06).
 
 ## Out
 - Non-IEEE standards: TCP, IP, USB, HDMI, Thread's own spec, Zigbee Alliance profiles unless named as 802.15.4.

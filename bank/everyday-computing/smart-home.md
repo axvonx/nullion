@@ -44,7 +44,7 @@ id: smart-home · domain: everyday-computing · status: draft
 
 ## Memory leak
 - Honeywell Home | Honeywell | Lyric | Evohome | Total Connect Comfort | Honeywell Lyric | Honeywell Evohome | Honeywell T87 (auto)
-- openHAB (auto)
+- openHAB | Open Home Automation Bus (auto)
 - ESPHome (auto)
 - Hunter Douglas PowerView | PowerView (auto)
 - Ajax Systems | Ajax | ajax_online (auto)
@@ -56,10 +56,12 @@ id: smart-home · domain: everyday-computing · status: draft
 - Domoticz (auto)
 - KNX | Instabus | EIB | BatiBUS (auto)
 - Tasmota | tasmotaplug (auto)
-- Vivint (auto)
+- Vivint | Vivint Smart Home (auto)
 - Bluetooth Mesh | Bluetooth mesh networking (auto)
 - Twine | Twine (device) | Twine device (auto)
 - Yandex Alice | Yandex Station | Yandex Smart Home (auto)
+- HomeLink Wireless Control System | HomeLink (auto)
+- Savant | Savant Systems (auto)
 
 ## Heisenbug
 - HomeWizard | HomeWizard Energy (auto)
@@ -90,7 +92,7 @@ id: smart-home · domain: everyday-computing · status: draft
 - Nikobus (auto)
 - Securifi Almond | Securifi | Almond (auto)
 - Lagotek (auto)
-- HomeRF (auto)
+- HomeRF | Home Radio Frequency (auto)
 - Rhasspy (auto)
 - Qivicon | Telekom Qivicon (auto)
 - LonWorks | LON | Echelon LonWorks (auto)
@@ -162,7 +164,7 @@ id: smart-home · domain: everyday-computing · status: draft
 - Universal Devices ISY | ISY994 | ISY (auto)
 - Lightwave RF | Lightwave (auto)
 - LimitlessLED | MiLight (auto)
-- Hydrawise (auto)
+- Hydrawise | Hunter Hydrawise (auto)
 - HomeSeer (auto)
 - Loxone (auto)
 - Somfy | Somfy TaHoma | TaHoma | Somfy myLink (auto)
@@ -210,23 +212,21 @@ id: smart-home · domain: everyday-computing · status: draft
 - Orbit B-hyve | B-hyve (auto)
 - Verisure (auto)
 - Toon | Eneco Toon (auto)
+- BTHome (auto)
+- Freedompro (auto)
+- Awair (auto)
+- Muzzley (auto)
+- iSocket (auto)
+- Jeedom (auto)
+- ioBroker (auto)
+- FHEM | Freundliche Hausautomation und Energie-Messung (auto)
+- Mozilla WebThings | WebThings Gateway | Project Things (auto)
 
 ## Bit Flip
 - Revolv
 
 ## Inbox
-- BTHome (suggested: heisenbug)
-- Freedompro (suggested: heisenbug)
 - Legrand (suggested: race)
 - HomeView (suggested: heisenbug)
-- Awair (suggested: heisenbug)
-- Muzzley (suggested: heisenbug)
-- iSocket (suggested: heisenbug)
 - Amazon Sidewalk | Sidewalk (suggested: leak)
-- HomeLink Wireless Control System | HomeLink (suggested: race)
-- Savant (suggested: race)
-- Jeedom (suggested: heisenbug)
-- ioBroker (suggested: heisenbug)
-- FHEM (suggested: heisenbug)
-- Mozilla WebThings (suggested: heisenbug)
 - Weave (suggested: heisenbug)

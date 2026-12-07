@@ -1,0 +1,220 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## graphics-card · Name a graphics card
+- /drm/amdgpu [ l ] · ×1
+- /drm/radeon [ l ] · ×1
+- 384:24:8 6 CU · ×1
+- 640:40:16 10 CU · ×1
+- 810-DC100 · ×1
+- AGP 4x · ×1
+- AGP 8x · ×1
+- AMD · ×1
+- AMD APP SDK · ×1
+- AMD Eyefinity introduced · ×1
+- AMD Instinct MI350X [ 688 ] [ 689 ] [ 690 ] · ×1
+- AMD Instinct accelerators · ×1
+- AMD Radeon RX 5000 series § Mobile · ×1
+- AMD Radeon RX 6000 series § Mobile · ×1
+- AMD Radeon RX 7000 series § Mobile · ×1
+- All models do not support double-precision FP · ×1
+- All models feature 3D Blu-ray Disc acceleration · ×1
+- All models feature VLIW5 · ×1
+- All models feature the UNB/MC Bus interface · ×1
+- All models lack double-precision FP · ×1
+- All models support Direct3D 7.0 and OpenGL 1.3 · ×1
+- All models support Direct3D 8.1 and OpenGL 1.4 · ×1
+- All models support Direct3D 9.0b and OpenGL 2.0 · ×1
+- All models use a PCIe ×16 interface · ×1
+- All models use an AGP 8x interface · ×1
+- April 1 · ×1
+- April 2 · ×1
+- April 4 · ×1
+- Arc 3 · ×1
+- Arc 5 · ×1
+- Arc 7 · ×1
+- Arc Pro · ×1
+- Arctic Islands / Polaris · ×1
+- Based on the Radeon 9200 · ×1
+- Based on the Radeon X300 · ×1
+- Discrete GPUs · ×1
+- Discrete graphics Clustering · ×1
+- Embedded GPUs as part of AMD's Lynx platform APUs · ×1
+- External links [ edit ] TechPowerUp! GPU Database · ×1
+- FireMV 2200 PCIe [ 335 ] · ×1
+- FireMV 2400 PCIe [ 339 ] · ×1
+- FirePro 2450 Multi-View [ 342 ] · ×1
+- FirePro 2460 Multi-View [ 343 ] [ 344 ] · ×1
+- GPU die · ×1
+- Graphics Core Next § fifth · ×1
+- Graphics Core Next § first · ×1
+- Graphics Core Next § fourth · ×1
+- Graphics Core Next § second · ×1
+- Graphics Core Next § third · ×1
+- Graphics Processing Units · ×1
+- Graphics pipeline Geometry · ×1
+- Graphics processing unit · ×1
+- H.264/MPEG-4 AVC · ×1
+- HBM HBM2 · ×1
+- HD 2000 HD 3000 HD 4000 HD 5000 HD 6000 · ×1
+- HD 2600 XT · ×1
+- HD 2900 GT · ×1
+- HD 2900 XT · ×1
+- HD 7000 HD 8000 200 300 400 500 RX Vega 600 · ×1
+- HDMI 2.1 · ×1
+- HLSL2GLSL · ×1
+- IP core · ×1
+- Image processing Compression · ×1
+- Input–output memory management unit · ×1
+- Instruction set architecture · ×1
+- Integrated GPUs · ×1
+- Intel · ×1
+- July 7 · ×1
+- June 10 · ×1
+- June 18 · ×1
+- June 28 · ×1
+- List of AMD processors with 3D graphics · ×1
+- List of Intel graphics processing units · ×1
+- List of Nvidia graphics processing units · ×1
+- Manufacturer · ×1
+- May 17 · ×1
+- May 21 · ×1
+- Microarchitecture · ×1
+- Microsoft "Asus" ROG Xbox Ally · ×1
+- Mobile PCI Express Module · ×1
+- Mobility FireGL 7800 [ 481 ] · ×1
+- Mobility FireGL 9000 [ 482 ] · ×1
+- Mobility FireGL T2 [ 483 ] · ×1
+- Mobility FireGL T2e [ 484 ] · ×1
+- Mobility FireGL V3100 [ 485 ] · ×1
+- Mobility FireGL V3200 [ 486 ] · ×1
+- Mobility FireGL V5000 [ 487 ] · ×1
+- Mobility FireGL V5200 [ 488 ] · ×1
+- Mobility FireGL V5250 [ 489 ] · ×1
+- Mobility FireGL V5600 [ 490 ] · ×1
+- Mobility FireGL V5700 [ 491 ] · ×1
+- Mobility FireGL V5725 [ 492 ] · ×1
+- NVIDIA · ×1
+- NVIDIA DLSS 3 & 3.5 · ×1
+- NVIDIA T1000 [ 635 ] [ 640 ] [ 641 ] · ×1
+- NVIDIA T400 [ 635 ] [ 636 ] [ 637 ] · ×1
+- NVIDIA T600 [ 635 ] [ 638 ] [ 639 ] · ×1
+- Others · ×1
+- PCIe · ×1
+- RT core · ×1
+- RTX A1000 [ 651 ] · ×1
+- RTX A2000 [ 652 ] [ 653 ] [ 654 ] [ 642 ] · ×1
+- RTX A400 [ 650 ] · ×1
+- RTX A4000 [ 655 ] [ 656 ] [ 657 ] · ×1
+- RTX A4500 [ 658 ] · ×1
+- RTX A5000 [ 659 ] [ 660 ] [ 661 ] · ×1
+- RTX A5500 [ 642 ] · ×1
+- RTX A6000 [ 662 ] [ 663 ] [ 664 ] · ×1
+- RX 7000 RX 9000 · ×1
+- Radeon 200 series § Mobile · ×1
+- Radeon 300 series § Mobile · ×1
+- Radeon 400 series § Mobile · ×1
+- Radeon 530X [ 278 ] Radeon 535 [ 279 ] · ×1
+- Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ] · ×1
+- Radeon HD 7770 GHz Edition · ×1
+- Radeon HD 7870 GHz Edition · ×1
+- Radeon HD 7970 GHz Edition · ×1
+- Radeon Pro 5000/5000M series · ×1
+- Radeon Pro Duo [ 88 ] [ 89 ] [ 90 ] [ 91 ] · ×1
+- Radeon Pro W5000/W5000M series · ×1
+- Radeon Pro W6000/W6000M series · ×1
+- Radeon Pro W7900 Dual Slot · ×1
+- Radeon R7 360 [ 82 ] [ 83 ] · ×1
+- Radeon R7 M460 [ 266 ] [ 267 ] · ×1
+- Radeon R7 M465 [ 269 ] [ 270 ] · ×1
+- Radeon R9 295X2 [ 68 ] [ 78 ] · ×1
+- Radeon R9 Fury X [ 84 ] [ 87 ] · ×1
+- Radeon R9 M395X [ 260 ] Amethyst XT) · ×1
+- Radeon RX 560 [ 284 ] [ 285 ] · ×1
+- Radeon RX 6550S [ dead link ] · ×1
+- Radeon RX 6600S [ dead link ] · ×1
+- Radeon RX 6650M [ dead link ] · ×1
+- Radeon RX 6700M [ dead link ] · ×1
+- Radeon RX Vega 64 Liquid · ×1
+- Radeon RX Vega series § Radeon VII branded discrete graphics · ×1
+- SGRAM GDDR · ×1
+- SIMD SIMT · ×1
+- Software and technologies · ×1
+- Supported displays [ k ] · ×1
+- TechPowerUp! GPU Database · ×1
+- Unified shaders & memory · ×1
+- Vertex and fragment shaders · ×1
+- Video display controller · ×1
+- Voltage regulator module · ×1
+- Workstations & supercomputers · ×1
+- X1800 XT · ×1
+- adding citations to reliable sources · ×1
+- adding missing information · ×1
+- antialiasing · ×1
+- bit · ×1
+- chipsets · ×1
+- citation needed · ×1
+- clock frequency · ×1
+- co-processor · ×1
+- codename · ×1
+- compute · ×1
+- condensing · ×1
+- current line of integrated graphics accelerators · ×1
+- data centers · ×1
+- dead link · ×1
+- deblocking filter · ×1
+- die · ×1
+- digital video · ×1
+- discrete cosine transform · ×1
+- double precision · ×1
+- dual-issue · ×1
+- electronic circuits · ×1
+- fab · ×1
+- frame buffer · ×1
+- graphics processing unit · ×1
+- graphics processing units · ×1
+- hardware acceleration · ×1
+- high performance computing · ×1
+- improve it · ×1
+- improve this article · ×1
+- interface · ×1
+- introduce links · ×1
+- link to it · ×1
+- list of lists · ×1
+- memory · ×1
+- memory bandwidth · ×1
+- microarchitecture · ×1
+- mm 2 · ×1
+- modified discrete cosine transform · ×1
+- more citations · ×1
+- motherboard · ×1
+- newspapers · ×1
+- nm · ×1
+- nouveau · ×1
+- original research? · ×1
+- orphan · ×1
+- personal computers · ×1
+- pixel · ×1
+- pixel shaders · ×1
+- precision · ×1
+- rack-mount · ×1
+- related articles · ×1
+- relocating · ×1
+- render output units · ×1
+- resolution · ×1
+- spinning off · ×1
+- split · ×1
+- splitting · ×1
+- strained silicon · ×1
+- subheadings · ×1
+- supercomputers · ×1
+- talk · ×1
+- talk page · ×1
+- texture mapping units · ×1
+- too long · ×1
+- transistors · ×1
+- unified shaders · ×1
+- vertex shaders · ×1
+- video cards · ×1
+- view · ×1
+- workstation · ×1
+

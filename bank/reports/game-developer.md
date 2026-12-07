@@ -6,363 +6,128 @@ Counts only rows that also mention: video game, game designer, game programmer, 
 
 ## game-developer
 
-289 candidates; 288 with no evidence.
+71 candidates; 71 with no evidence.
 
 | answer | kernel | dblp | arxiv | score | tier | source | judge | bank file |
 |---|---|---|---|---|---|---|---|---|
-| Adrian Chmielarz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Alec Holowka ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Anne Westfall ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Arjan Brussee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Betty Ryan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Brie Code ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Carla Meninsky ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Carol Shaw ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Cathryn Mataga ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Corrinne Yu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Costa Panayi ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dan Gorlin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Danielle Bunten Berry ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| David W. Bradley ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dona Bailey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Emily Short ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| František Fuka ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gary Grigsby ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Glenn Wichman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Julian LeFay ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Karen Crowther ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Laura Nikolich ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Minh Le ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Nicky Robinson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Paul Neurath ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Randy Linden ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Rebecca Heineman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Swen Vincke ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Terry Cavanagh ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Thecatamites ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tim Skelly ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Vitor Vilela ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andries Brouwer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| AP Thomson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Al Lowe ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Alan Kotok ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Alan Miller ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Alexey Pajitnov ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Allan Alcorn ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Amy Briggs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andrew Kirmse ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andrew Plotkin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andy Gavin ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Andy Hollis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ben Esposito ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bill Budge ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bill Williams ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bob Whitehead ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Brad Muir ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Brian Moriarty ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Brodie Lockard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bruce Artwick ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bruce Daniels ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Casey Muratori ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Chris Hecker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Chris Oberth ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chris Roberts ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Chuck Jordan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Damon Slye ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dave Grossman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Dave Lebling ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Dave Taylor ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| David Brevik ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| David Crane ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| David Fox ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| David Lubar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| David Mullich ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Don Daglow ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Don Woods ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Douglas E. Smith ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ed Averett ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ed Boon ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Eddie Dombrower ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Edmund McMillen ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Eric Barone ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Eugene Jarvis ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Fred Ford ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Garry Kitchen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Glyn Anderson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gregory Yob ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Guido Henkel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Howard Scott Warshaw ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Izchak Miller ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jake Solomon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| James D. Sachs ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jamie Fenton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jason Jones ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jeff Lander ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jeff Strain ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jeff Tunnell ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Joe Sparks ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| John Baez ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| John Carmack ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| John Dunn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| John Harris ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| John Romero ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Jon Shafer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jonathan Blow ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Joyce Weisbecker | 0 | 0 | 0 | 0.00 | bitflip | pin | heisenbug | — |
-| Ken Arnold ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ken Lightner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ken Silverman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Ken Williams ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Larry DeMar ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Larry Kaplan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lawrence Holland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Louis Castle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lucas Pope ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Marc Blank ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Mark Cerny ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Mark Lesser ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Michael Abrash ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Michael Cranford ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mick West ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mike McShaffry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mike O'Brien ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mike Zaimont ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nasir Gebelli ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Ned Lerner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Patrick Wyatt ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Peter Oliphant ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Peter Samson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Richard Garriott ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Rob Fulop ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Robert Alan Saunders ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Robert Woodhead ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ron Gilbert ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Russ Wetmore ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ryan C. Gordon ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Scott Adams ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Scott Cawthon ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Scott Miller ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Scott Murphy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Sid Meier ⚠ no evidence | 0 | 2 | 2 | 0.00 | off-by-one | judge | off-by-one | — |
-| Soren Johnson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Steve Pavlina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Steve Polge ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Steve Russell ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Tarn Adams ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Tim Anderson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tim Cain ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Tim Schafer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Tim Sweeney ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Tod Frye ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Todd Replogle ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tom Hudson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Warren Robinett ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Will Harvey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| William Crowther ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Zoë Quinn ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andrew Braybrook ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Andrew Glaister ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Antony Crowther ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Archer Maclean ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Brian Howarth ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chris Sawyer ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Christopher Strachey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| David Braben ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| David Jones ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Demis Hassabis ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Don Priestley ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Garry Newman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Geoff Crammond ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Giles Goddard ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Graeme Devine ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Graham Nelson ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Ian Bell ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Jeff Minter ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Jez San ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jon Burton ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jon Ritman ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Julian Gollop ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Kevin Toms ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Matthew Smith ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Mike Bithell ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mike Dailly ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mike Singleton ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Patrick Buckland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Pete Cooke ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Peter Molyneux ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Raffaele Cecco ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Steve Turner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tony Warriner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Yahtzee Croshaw ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bruce Shelley ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Hideo Kojima ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| Hironobu Sakaguchi ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Shigeru Miyamoto ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| Todd Howard ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Will Wright ⚠ no evidence | 0 | 0 | 0 | 0.00 | off-by-one | judge | off-by-one | — |
-| Yu Suzuki ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Amy Hennig ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Gunpei Yokoi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Warren Spector ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Yuji Horii ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Yuji Naka ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Adam Saltsman ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Asher Vollmer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bennett Foddy ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Brianna Wu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Christian Whitehead ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Christine Love ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Daisuke Amaya ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Derek Yu ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| George Fan ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Increpare ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jason Rohrer ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jens Bergensten ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Jenova Chen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Kan Gao ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Maddy Thorson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Markus Persson ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Mat Dickie ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Michael Brough ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nathalie Lawhead ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nicky Case ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Paolo Pedercini ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Petri Purho ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Phil Fish ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Robert Yang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Toby Fox ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
-| Tyler Glaiel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| ZUN ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Zach Gage ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ralph Baer ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| William Higinbotham ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dan Salvato ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Evan Wells ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Holly Liu ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tommy Refenes ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
-| Philip Oliver ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Ste Pickford ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| John Pickford ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Tim Stamper ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
-| Bart Bonte ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Benjamin Rivers ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Dan Paladin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| David Szymanski ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Greg Lobanov ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Greg Wohlwend ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jonatan Söderström ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jordan Magnuson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Karoliina Korppoo ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Andrew Bradfield ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Bruce Carver ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Carlos Abril ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Christina Curlee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Donald Brown ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Eric Eve ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Gordon J. Key ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| James Lambert ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| José Rafael Marcano ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ken Demarest ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ken Kalish ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Lucy Gilbert ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Marco Corbetta ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Suki Lee ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Thomas Jakobsen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Veda Hlubinka-Cook ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Amanda Wixted ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Alex Balfanz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Brent Erickson ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Brian Green ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chris Rhinehart ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chuck Bueche ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| David Joiner ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| David Kalina ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Emma Kinema ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Eric Lengyel ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jeff Spangenberg ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Klint Honeychurch ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mark Lorenzen ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mike Harrington ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Mike Perry ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ray Tobey ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Robert Boyd ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Robert Duffy ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Steve Barcia ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Steve Rabin ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Teddy Dief ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Chris Sutherland ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Ian Bird ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Jonathan Smith ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Joshua Portway ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Martin Bryant ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Paul Owens ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Simon Phipps ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| William Tang ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
-| Nifflas ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| André LaMothe ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Dietrich Prinz ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Akitoshi Kawazu ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Eiji Aonuma ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Goichi Suda ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hideaki Itsuno ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hideki Kamiya ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Hidemaro Fujibayashi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Katsuhiro Harada ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Koji Igarashi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Kotaro Uchikoshi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Keiichiro Toyama ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Shinji Mikami ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Shu Takumi ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Satoru Iwata ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Satoshi Tajiri ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Takashi Tezuka ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Tokuro Fujiwara ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yasumi Matsuno ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Yoko Taro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Yoshinori Kitase ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Yoshio Sakamoto ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Masato Kato ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Naoto Ohshima ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Naoki Yoshida ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Tetsuya Takahashi ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Tetsuya Nomura ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Richard Bartle ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Raph Koster ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Robert Kurvitz ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ragnar Tørnquist ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| David Gaider ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Chris Avellone ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Josh Sawyer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| James Ohlen ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Brett Sperry ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| David Cage ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Josef Fares ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Dean Hall ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Mark Kern ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Mark Jacobs ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ian Bogost ⚠ no evidence | 0 | 1 | 0 | 0.00 | race | judge | race | — |
+| Anna Anthropy ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Robin Walker ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Daniel Benmergui ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| American McGee ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Danny Ledonne ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Ray Muzyka ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Akihiko Yoshida ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hajime Tabata ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hidetaka Suehiro ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Junichi Masuda ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Shigesato Itoi ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Takashi Tokita ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Takumi Nakazawa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Muriel Tramis ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| David Perry ⚠ no evidence | 0 | 0 | 0 | 0.00 | npe | judge | npe | — |
+| Sam Lake ⚠ no evidence | 0 | 0 | 0 | 0.00 | leak | judge | leak | — |
+| Daniel Vávra ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Kara Stone ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Rami Ismail ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hideo Yoshizawa ⚠ no evidence | 0 | 0 | 0 | 0.00 | heisenbug | judge | heisenbug | — |
+| Hideki Konno ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hiroshi Minagawa ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Genyo Takeda ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Katsura Hashino ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Hiroyuki Ito ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Drew Karpyshyn ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Randy Farmer ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Chip Morningstar ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
+| Navid Khonsari ⚠ no evidence | 0 | 0 | 0 | 0.00 | race | judge | race | — |
 
 Counts vs judgement disagreed by more than 1 tier (judgement used, please review): none
 
 Your file tier and the scored tier differ by more than one (your file wins; worth a look): none
 
-In the bank file but not scored: none
+In the bank file but not scored: adam saltsman, adrian chmielarz, al lowe, alan kotok, alan miller, alec holowka, alex balfanz, alexey pajitnov, allan alcorn, amanda wixted, amy briggs, amy hennig, andrew bradfield, andrew braybrook, andrew glaister, andrew kirmse, andrew plotkin, andries brouwer, andy gavin, andy hollis, anne westfall, antony crowther, ap thomson, archer maclean, arjan brussee, asher vollmer, bart bonte, ben esposito, benjamin rivers, bennett foddy, betty ryan, bill budge, bill williams, bob whitehead, brad muir, brent erickson, brian green, brian howarth, brian moriarty, brianna wu, brie code, brodie lockard, bruce artwick, bruce carver, bruce daniels, bruce shelley, carla meninsky, carlos abril, carol shaw, casey muratori, cathryn mataga, chris hecker, chris oberth, chris rhinehart, chris roberts, chris sawyer, chris sutherland, christian whitehead, christina curlee, christine love, christopher strachey, chuck bueche, chuck jordan, cliffyb, corrinne yu, costa panayi, daisuke amaya, damon slye, dan gorlin, dan paladin, dan salvato, danielle bunten berry, dave grossman, dave lebling, dave taylor, david braben, david brevik, david crane, david fox, david joiner, david jones, david kalina, david lubar, david mullich, david szymanski, david w. bradley, demis hassabis, derek yu, don daglow, don priestley, don woods, dona bailey, donald brown, douglas e. smith, ed averett, ed boon, eddie dombrower, edmund mcmillen, emily short, emma kinema, eric barone, eric eve, eric lengyel, eugene jarvis, evan wells, františek fuka, fred ford, fumito ueda, garry kitchen, garry newman, gary grigsby, geoff crammond, george fan, giles goddard, glenn wichman, glyn anderson, gordon j. key, graeme devine, graham nelson, greg lobanov, greg wohlwend, gregory yob, guido henkel, gunpei yokoi, hideo kojima, hidetaka miyazaki, hironobu sakaguchi, holly liu, howard scott warshaw, ian bell, ian bird, increpare, izchak miller, jake solomon, james d. sachs, james lambert, jamie fenton, jason jones, jason rohrer, jeff lander, jeff minter, jeff spangenberg, jeff strain, jeff tunnell, jenova chen, jens bergensten, jez san, joe sparks, john baez, john carmack, john dunn, john harris, john pickford, john romero, jon burton, jon ritman, jon shafer, jonatan söderström, jonathan blow, jonathan smith, jordan magnuson, joshua portway, josé rafael marcano, joyce weisbecker, julian gollop, julian lefay, kan gao, karen crowther, karoliina korppoo, ken arnold, ken demarest, ken kalish, ken levine, ken lightner, ken silverman, ken williams, kevin toms, klint honeychurch, larry demar, larry kaplan, laura nikolich, lawrence holland, localthunk, louis castle, lucas pope, lucy gilbert, maddy thorson, marc blank, marco corbetta, mark cerny, mark lesser, mark lorenzen, markus persson, martin bryant, masahiro sakurai, mat dickie, matthew smith, michael abrash, michael brough, michael cranford, mick west, mike bithell, mike dailly, mike harrington, mike mcshaffry, mike o'brien, mike perry, mike singleton, mike zaimont, minh le, nasir gebelli, nathalie lawhead, ned lerner, neil druckmann, nicky case, nicky robinson, nifflas, nolan bushnell, paolo pedercini, patrick buckland, patrick wyatt, paul neurath, paul owens, pete cooke, peter molyneux, peter oliphant, peter samson, petri purho, phil fish, philip oliver, raffaele cecco, ralph baer, randy linden, ray tobey, rebecca heineman, richard garriott, rob fulop, robert alan saunders, robert boyd, robert duffy, robert woodhead, robert yang, roberta williams, ron gilbert, russ wetmore, ryan c. gordon, scott adams, scott cawthon, scott miller, scott murphy, shigeru miyamoto, sid meier, simon phipps, soren johnson, ste pickford, steve barcia, steve pavlina, steve polge, steve rabin, steve russell, steve turner, suki lee, swen vincke, tarn adams, teddy dief, terry cavanagh, thecatamites, thomas jakobsen, tim anderson, tim cain, tim schafer, tim skelly, tim stamper, tim sweeney, toby fox, tod frye, todd howard, todd replogle, tom hudson, tommy refenes, tony warriner, toru iwatani, tyler glaiel, veda hlubinka-cook, vitor vilela, warren robinett, warren spector, will harvey, will wright, william crowther, william higinbotham, william tang, yahtzee croshaw, yu suzuki, yuji horii, yuji naka, zach gage, zoë quinn, zun
 
-## game-developer
-_Name a video game designer or programmer_
+## Re-source report
 
-Works on my machine:
-- [ ] Jeff Minter
-- [ ] Tarn Adams
-- [ ] Michael Abrash
-- [ ] Steve Russell
-- [ ] Jonathan Blow
-- [ ] Warren Robinett
-- [ ] other: 
+2026-12-06 23:54 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
 
-Bit Flip:
-- [ ] Dona Bailey
-- [ ] Andries Brouwer
-- [ ] Joyce Weisbecker
-- [ ] William Higinbotham
-- [ ] Peter Samson
-- [ ] other: 
+- Answers: 299 -> 370 (71 added). Scope: existing.
+- Head recall (probe of 60): 51 -> 53 playable. Still missed (no source names them; add by hand if they belong): Ed Logg, Chris Crawford, Kazunori Yamauchi, Cory Barlog, Eric Chahi, Jeff Vogel, Martin Graetz.
+- Precision on added answers: 10/10 members.
+- Sources added to the plan: Category:Japanese video game directors, Category:Video game designers, Category:Video game developers; scope Main sources written: Video game developers, Indie game developers, Video game designers, Japanese video game directors, Early history of video games.
+- Cost: 8 calls, 63,661 tokens in, 73,876 out; 251 s wall (memory 65s, pipeline 72s, promote 1s, names 100s, precision 12s).
 
-```
+### Added, by tier
 
-### Stage timings
+- **Null pointer exception** (6): Hideki Kamiya, Satoshi Tajiri, Tetsuya Nomura, Junichi Masuda, Shigesato Itoi, David Perry
+- **Memory leak** (20): Takashi Tezuka, Shinji Mikami, Akitoshi Kawazu, Katsuhiro Harada, Koji Igarashi, Satoru Iwata, Yasumi Matsuno, Yoshinori Kitase, Masato Kato, Naoto Ohshima, Naoki Yoshida, Tetsuya Takahashi, Richard Bartle, David Gaider, David Cage, Josef Fares, Dean Hall, American McGee, Ray Muzyka, Sam Lake
+- **Race condition** (40): Eiji Aonuma, Keiichiro Toyama, Yoshio Sakamoto, Goichi Suda, Hideaki Itsuno, Hidemaro Fujibayashi, Kotaro Uchikoshi, Shu Takumi, Tokuro Fujiwara, Yoko Taro, Raph Koster, Robert Kurvitz, Ragnar Tørnquist, Chris Avellone, Josh Sawyer, James Ohlen, Brett Sperry, Mark Kern, Mark Jacobs, Ian Bogost, Anna Anthropy, Robin Walker, Daniel Benmergui, Danny Ledonne, Akihiko Yoshida, Hajime Tabata, Hidetaka Suehiro, Takashi Tokita, Takumi Nakazawa, Daniel Vávra, Rami Ismail, Hideki Konno, Hiroshi Minagawa, Genyo Takeda, Katsura Hashino, Hiroyuki Ito, Drew Karpyshyn, Randy Farmer, Chip Morningstar, Navid Khonsari
+- **Heisenbug** (5): André LaMothe, Dietrich Prinz, Muriel Tramis, Kara Stone, Hideo Yoshizawa
 
-| stage | status | seconds |
-|---|---|---|
-| plan | done | 9 |
-| harvest | done | 0 |
-| filter | done | 103 |
-| compare | done | 0 |
-| escalate | done | 41 |
-| merge | done | 25 |
-| aliases | done | 49 |
-| recall | failed | 135 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+## Precision sample
+
+20/20 sampled answers are members (100%); 15/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-06 02:24 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 7/9 well-known probe answers playable (78%, bar 80% for claude-sonnet-5-5); all depths 61/81 (75%); 20 Inbox-only, 0 added to the Inbox; misses: Dave Theurer, Ed Logg, Takashi Tezuka, Greg Costikyan, Cory Barlog, Shinji Mikami, Eiji Aonuma, Keiichiro Toyama, Yoshio Sak**
+Generated 2026-12-07 00:04 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/game-developer.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine are PRELIMINARY (Joyce Weisbecker; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
 
 ### Gates
 
 | gate | result | detail |
 |---|---|---|
-| filter kept | PASS | pass A kept 245, pass B kept 276 of 579 harvested lines |
+| filter kept | PASS | pass A kept 71, pass B kept 70 of 1209 harvested lines |
+| link coverage | PASS | 337/370 answers have an article (337 found now) (91%); score.py looks up the rest itself |
+| head recall (re-source: no drop) | PASS | 51/60 -> 53/60 probe answers playable; misses: Ed Logg, Chris Crawford, Kazunori Yamauchi, Cory Barlog, Eric Chahi, Jeff Vogel, Martin Graetz |
+| precision (added answers) | PASS | 10/10 sampled additions are members |
 | obvious coverage | PASS | 31/31 obvious answers accepted |
-| head recall | FAIL | head 7/9 well-known probe answers playable (78%, bar 80% for claude-sonnet-5-5); all depths 61/81 (75%); 20 Inbox-only, 0 added to the Inbox; misses: Dave Theurer, Ed Logg, Takashi Tezuka, Greg Costikyan, Cory Barlog, Shinji Mikami, Eiji Aonuma, Keiichiro Toyama, Yoshio Sakamoto, Bruce Straley, Tomonobu Itagaki, Davey Wreden ... (design/recall/game-developer-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 299 tiered answers (roadmap admission test: at least 40) |
+| head recall | PASS | head 7/8 well-known probe answers playable (88%, bar 80% for claude-sonnet-5-5); all depths 81/98 (83%); 4 Inbox-only, 13 added to the Inbox; misses: Ed Logg, Cory Barlog, Davey Wreden, Jeff Vogel, Jordan Mechner, Brian Reynolds, Chris Taylor, Jane Jensen, Tetsuya Mizuguchi, Toshihiro Nagoshi, Kazunori Yamauchi, Tynan Sylvester ... (design/recall/game-developer-probe.md) |
+| precision | PASS | 20/20 sampled answers are members (100%), 15/20 with acceptable tier |
+| answer count | PASS | 370 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
@@ -370,27 +135,17 @@ Needs a human look:
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 5 | 5 |
+| Off-by-one | 9 | 9 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 20 | 20 |
-| Memory leak | 22 | 22 |
-| Race condition | 53 | 53 |
-| Heisenbug | 198 | 198 |
+| Null pointer exception | 49 | 49 |
+| Memory leak | 30 | 30 |
+| Race condition | 47 | 47 |
+| Heisenbug | 234 | 234 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 20.
+Inbox (never accepted in play): 28.
 
-Source gaps (report only, adopting a source is the owner's call): 20 listed answers the bank lacks; 14 proposed sources exist (design/source-audit/game-developer.md).
-
-### Preliminary picks (confirm or swap)
-
-- **Bit Flip: Joyce Weisbecker**: first: She programmed RCA Studio II games in 1976 and is recognised as the earliest known woman to design and program a commercial video game.
-- **Works on my machine: none**: People categories get none: naming a game designer shows knowledge, not a clever move, and no name here is a known in-joke or shibboleth that players type to seem smart.
-
-Contenders:
-
-- Bit Flip: Brodie Lockard: other: Lockard created the tile-matching game later known as Mahjong solitaire, first on the PLATO system and then as Activision's Shanghai, after a gymnastics accident left him paralysed.
-- Bit Flip: Christopher Strachey: first: Strachey wrote a draughts program in 1951–52 that ran on the Ferranti Mark 1 and is often cited as one of the first computer games with a visual display.
+Source gaps (report only, adopting a source is the owner's call): 17 listed answers the bank lacks; 14 proposed sources exist (design/source-audit/game-developer.md).
 
 ### Bit Flip / Works on my machine shortlists
 
@@ -401,20 +156,9 @@ Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose
 _Name a video game designer or programmer_
 
 Works on my machine:
-- [ ] Jeff Minter
-- [ ] Tarn Adams
-- [ ] Michael Abrash
-- [ ] Steve Russell
-- [ ] Jonathan Blow
-- [ ] Warren Robinett
 - [ ] other: 
 
 Bit Flip:
-- [ ] Dona Bailey
-- [ ] Andries Brouwer
-- [ ] Joyce Weisbecker
-- [ ] William Higinbotham
-- [ ] Peter Samson
 - [ ] other: 
 
 ```
@@ -425,13 +169,24 @@ Bit Flip:
 |---|---|---|
 | plan | done | 9 |
 | harvest | done | 0 |
-| filter | done | 103 |
+| filter | done | 46 |
 | compare | done | 0 |
-| escalate | done | 41 |
-| merge | done | 25 |
-| aliases | done | 49 |
-| recall | failed | 6 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| escalate | done | 23 |
+| merge | done | 2 |
+| aliases | done | 98 |
+| recall | done | 113 |
+| links | done | 1 |
+| precision | done | 23 |
+| search | done | 1 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:04 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): Dave Theurer, Ed Logg, Cory Barlog, Bruce Straley, Tomonobu Itagaki, Davey Wreden, Jeff Vogel, Alexander S. Douglas, Martin Graetz, Suda51, Orteil, Hakita, Dinnerbone, Jordan Mechner, Brian Reynolds, Chris Taylor, Jane Jensen, Tetsuya Mizuguchi, Toshihiro Nagoshi, Kazunori Yamauchi, Tynan Sylvester, Sean Murray, Tomohiro Nishikado, Roy Trubshaw, Cliffski.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/game-developer.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

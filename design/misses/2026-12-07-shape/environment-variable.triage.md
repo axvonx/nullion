@@ -1,0 +1,464 @@
+# Missed-guess triage: environment-variable.md (2026-12-07)
+
+## environment-variable · Name an environment variable
+
+- %windir% (×1): already in the bank
+- env (×1): already in the bank
+- %APPDATA% [ 31 ] (×1): the model's name '%APPDATA%' is already in the bank: Standard Windows environment variable documented in Windows docs for the roaming app data folder.
+- %CommonProgramFiles (×1): **to the Inbox** as %CommonProgramFiles% (race): Real Windows environment variable; the guess is missing its closing percent sign.
+- %CommonProgramFiles% [ 31 ] (×1): the model's name '%CommonProgramFiles%' is **in the Inbox only: still rejected in play**: Real Windows environment variable documented in Windows docs.
+- %CommonProgramW6432% [ 31 ] (×1): **to the Inbox** as %CommonProgramW6432% (heisenbug): Real Windows environment variable set on 64-bit systems for the common 64-bit files folder.
+- %HOMEDRIVE% [ 31 ] (×1): the model's name '%HOMEDRIVE%' is already in the bank: Real Windows environment variable for the drive holding the user's home path.
+- %HOMEPATH% [ 31 ] (×1): the model's name '%HOMEPATH%' is already in the bank: Real Windows environment variable for the user's home path on the home drive.
+- %LOCALAPPDATA% [ 31 ] (×1): the model's name '%LOCALAPPDATA%' is already in the bank: Standard Windows environment variable documented in Windows docs for the local app data folder.
+- %PUBLIC% [ 31 ] (×1): the model's name '%PUBLIC%' is already in the bank: Real Windows environment variable pointing to the Public users folder.
+- %ProgramData% [ 31 ] (×1): the model's name '%ProgramData%' is already in the bank: Real Windows environment variable documented in Windows docs for the shared program data folder.
+- %ProgramFiles% [ 31 ] (×1): the model's name '%ProgramFiles%' is already in the bank: Standard Windows environment variable documented in Windows docs for the Program Files folder.
+- %ProgramW6432% [ 31 ] (×1): the model's name '%ProgramW6432%' is already in the bank: Real Windows environment variable for the 64-bit Program Files folder.
+- %SystemDrive% [ 31 ] (×1): the model's name '%SystemDrive%' is already in the bank: Real Windows environment variable for the drive holding the system folder.
+- %SystemRoot% [ 31 ] (×1): the model's name '%SystemRoot%' is already in the bank: Real Windows environment variable documented in Windows docs for the Windows directory.
+- %TEMP% [ 31 ] and %TMP% [ 31 ] (×1): **to the Inbox** as %TEMP% and %TMP% (leak): Both are real Windows environment variables for the temporary folder, documented in Windows docs.
+- %USERPROFILE% [ 31 ] (×1): the model's name '%USERPROFILE%' is already in the bank: Standard Windows environment variable documented in Windows docs for the user's profile folder.
+- /gettextlib/de_DE/LC_MESSAGES/ textdomain .mo (×1): not an answer: A file path, not an environment variable.
+- /gettextlib/fr_FR/LC_MESSAGES/ textdomain .mo (×1): not an answer: A file path, not an environment variable.
+- /gettextlib/it/LC_MESSAGES/ textdomain .mo (×1): not an answer: A file path, not an environment variable.
+- 2. Shell Command Language (×1): not an answer: A POSIX document section heading, not an environment variable.
+- <<< Previous (×1): not an answer: Page navigation text, not an environment variable.
+- <pwd.h> (×1): not an answer: A C header file, not an environment variable.
+- AI Disclaimer (×1): not an answer: Page text, not an environment variable.
+- Application Data (×1): not an answer: A Windows folder name, not an environment variable; the related variable is %APPDATA%.
+- BUGS (×1): not an answer: A man page section heading, not an environment variable.
+- Blog (×1): not an answer: Page text, not an environment variable.
+- Boot management (×1): not an answer: A boot-loader concept, not an environment variable.
+- Bourne shell (×1): not an answer: A shell program, not an environment variable.
+- C SIDL_DEFAULT_LOCAL_APPDATA (×1): not an answer: Not a recognised environment variable; the SIDL name is not a documented Windows variable.
+- C shell (×1): not an answer: A shell program, not an environment variable.
+- CCI Multiuser DOS (×1): not an answer: An operating system, not an environment variable.
+- CCI Multiuser DOS 7.00 (×1): not an answer: An operating system release, not an environment variable.
+- CCI Multiuser DOS 7.21 (×1): not an answer: An operating system release, not an environment variable.
+- CCI Multiuser DOS 7.22 (×1): not an answer: An operating system release, not an environment variable.
+- COLOPHON (×1): not an answer: A man page section name, not an environment variable.
+- COMMONPROGRAMFILES (×1): already added to the Inbox earlier in this run: A documented Windows environment variable (%CommonProgramFiles%) set by the operating system.
+- CSIDL_ADMINTOOLS (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_ALTSTARTUP (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_CDBURN_AREA (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_ADMINTOOLS (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_ALTSTARTUP (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_APPDATA (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_DESKTOPDIRECTORY (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_DOCUMENTS (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_FAVORITES (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_MUSIC (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_PICTURES (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_PROGRAMS (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_STARTMENU (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_STARTUP (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_TEMPLATES (×1): not an answer: A Windows API shell-folder constant, not an environment variable.
+- CSIDL_COMMON_VIDEO (×1): not an answer: A Windows shell folder ID constant for SHGetFolderPath, not an environment variable.
+- CSIDL_CONNECTIONS (×1): not an answer: A Windows shell folder ID constant for SHGetFolderPath, not an environment variable.
+- CSIDL_DEFAULT_APPDATA (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_CONTACTS (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_COOKIES (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_DESKTOP (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_DOWNLOADS (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_FAVORITES (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_HISTORY (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_INTERNET_CACHE (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_MYDOCUMENTS (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_MYMUSIC (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_MYPICTURES (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_MYVIDEO (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_PERSONAL (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_PROGRAMS (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_QUICKLAUNCH (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_RECENT (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_SENDTO (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_STARTMENU (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_STARTUP (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DEFAULT_TEMPLATES (×1): not an answer: A shell folder-style constant name, not an environment variable.
+- CSIDL_DESKTOPDIRECTORY (×1): not an answer: A Windows shell folder ID constant for SHGetFolderPath, not an environment variable.
+- CSIDL_INTERNET_CACHE (×1): not an answer: A Windows shell folder ID constant for SHGetFolderPath, not an environment variable.
+- CSIDL_LOCAL_APPDATA (×1): not an answer: A Windows shell folder ID constant for SHGetFolderPath, not an environment variable.
+- CSIDL_MYDOCUMENTS (×1): not an answer: CSIDL is a Windows shell special-folder constant, not an environment variable.
+- CSIDL_MYPICTURES (×1): not an answer: CSIDL is a Windows shell special-folder constant, not an environment variable.
+- CSIDL_PROGRAM_FILES (×1): not an answer: CSIDL is a Windows shell special-folder constant, not an environment variable.
+- CSIDL_PROGRAM_FILESX86 (×1): not an answer: CSIDL is a Windows shell special-folder constant, not an environment variable.
+- CSIDL_PROGRAM_FILES_COMMON (×1): not an answer: CSIDL is a Windows shell special-folder constant, not an environment variable.
+- CSIDL_PROGRAM_FILES_COMMONX86 (×1): not an answer: CSIDL is a Windows shell special-folder constant, not an environment variable.
+- Caldera DR-OpenDOS 7.02 (×1): not an answer: This is an operating system, not an environment variable.
+- Caldera OpenDOS 7.01 (×1): not an answer: This is an operating system, not an environment variable.
+- Categories Standard Unix programs (×1): not an answer: This is man page text, not an environment variable.
+- Command Prompt (×1): not an answer: This is the Windows cmd.exe program, not an environment variable (the related variable is COMSPEC).
+- Concurrent DOS (×1): not an answer: This is an operating system, not an environment variable.
+- Concurrent DOS 386 (×1): not an answer: This is an operating system, not an environment variable.
+- Concurrent DOS 386 2.0 (×1): not an answer: This is an operating system, not an environment variable.
+- Concurrent DOS 386 3.0 (×1): not an answer: This is an operating system, not an environment variable.
+- Concurrent DOS XM (×1): not an answer: This is an operating system, not an environment variable.
+- Concurrent PC DOS (×1): not an answer: This is an operating system, not an environment variable.
+- Concurrent PC DOS 4.1 (×1): not an answer: This is an operating system, not an environment variable.
+- Consumer Health Privacy (×1): not an answer: This is a phrase with no link to environment variables.
+- Contribute (×1): not an answer: This is an ordinary word, not an environment variable.
+- Controlling the Compilation Driver gcc (×1): not an answer: This is a man page section heading, not an environment variable.
+- Copyright and license for this manual page (×1): not an answer: This is man page text, not an environment variable.
+- DEFAULTUSERPROFILE (×1): **to the Inbox** as DEFAULTUSERPROFILE (heisenbug): This is a real Windows environment variable pointing to the Default user profile, set by the OS and used in Windows setup.
+- DESCRIPTION (×1): not an answer: This is a man page section heading, not an environment variable.
+- DOS BIOS (×1): not an answer: This is a DOS system component, not an environment variable.
+- DOS Plus (×1): not an answer: This is an operating system, not an environment variable.
+- DOS Plus 1.2 (×1): not an answer: This is a DOS operating system version, not an environment variable.
+- DOS Program Area (×1): not an answer: This is a DOS memory region, not an environment variable.
+- DR Concurrent DOS XM 6.0 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR Concurrent DOS XM 6.2 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS (×1): not an answer: This is an operating system, not an environment variable.
+- DR DOS 3.31 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 3.32 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 3.33 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 3.34 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 3.35 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 3.40 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 3.41 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 3.41T (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 5.0 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS 6.0 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS Panther (×1): not an answer: This is an operating system release, not an environment variable.
+- DR DOS StarTrek (×1): not an answer: This is an operating system release, not an environment variable.
+- DR Multiuser DOS (×1): not an answer: This is an operating system, not an environment variable.
+- DR Multiuser DOS 5.0 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR-DOS 7.02 (×1): not an answer: This is an operating system release, not an environment variable.
+- DR-DOS 7.07 (×1): not an answer: This is an operating system release, not an environment variable.
+- Dark (×1): not an answer: This is a generic word, not an environment variable.
+- Datalight ROM-DOS (×1): not an answer: This is an operating system, not an environment variable.
+- Digital Research (×1): not an answer: This is a company name, not an environment variable.
+- Disk management (×1): not an answer: This is a general concept or a Windows tool, not an environment variable.
+- ENVIRONMENT (×1): not an answer: A generic word for the concept, not a named variable.
+- EZ-DOS 3.41 (×1): not an answer: A DOS software product, not an environment variable.
+- Environment Modules (×1): not an answer: A Tcl-based software tool for managing environments, not a variable.
+- Environment Variables Wiki (×1): not an answer: A website or page title, not a variable.
+- Environment variable (×1): not an answer: The generic concept, not a named instance.
+- Environment variables (×1): not an answer: The generic concept in plural, not a named instance.
+- FILES (×1): not an answer: A CONFIG.SYS directive in DOS, not an environment variable.
+- File contents (×1): not an answer: A general phrase, not a variable.
+- File management (×1): not an answer: A general topic, not a variable.
+- File system (×1): not an answer: A general concept, not a variable.
+- File system navigation (×1): not an answer: A general activity, not a variable.
+- GCC Command Options (×1): not an answer: Compiler command-line options, not an environment variable.
+- High contrast (×1): not an answer: An accessibility display setting, not a variable.
+- IF ERRORLEVEL (×1): not an answer: A batch-file command construct, not a variable.
+- IMS Multiuser DOS (×1): not an answer: An operating system product, not an environment variable.
+- IMS Multiuser DOS 7.1 (×1): not an answer: An operating system product version, not an environment variable.
+- ISO 8601 (×1): not an answer: A date and time standard, not a variable.
+- Last updated on 2025-01-29 (×1): not an answer: Page footer text, not a variable.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text, not a variable.
+- Light (×1): not an answer: A generic word or display theme, not a variable.
+- Linux/UNIX system programming training (×1): not an answer: A course or training description, not a variable.
+- List of DOS commands (×1): not an answer: A reference list title, not a variable.
+- List of POSIX commands (×1): not an answer: A reference list title, not a variable.
+- Long filenames (×1): not an answer: A general file system feature, not a variable.
+- MAC address (×1): not an answer: A hardware network identifier, not an environment variable.
+- MS-DOS 5.0 (×1): not an answer: An operating system version, not an environment variable.
+- MS-DOS 6.0 (×1): not an answer: An operating system version, not an environment variable.
+- MS-DOS 6.2 (×1): not an answer: An operating system version, not an environment variable.
+- MS-DOS 7.0 (×1): not an answer: An operating system version, not an environment variable.
+- Main Index (×1): not an answer: Documentation page navigation text, not an environment variable.
+- Maintenance and care (×1): not an answer: Documentation heading text, not an environment variable.
+- Messages objects are by default searched for in /gettextlib (×1): not an answer: A sentence from documentation, not the name of an environment variable.
+- Michael Kerrisk (×1): not an answer: A person, the author of the man-pages project, not an environment variable.
+- Microsoft Windows (×1): not an answer: An operating system, not an environment variable.
+- Multiuser DOS (×1): not an answer: An operating system, not an environment variable.
+- NAME (×1): not an answer: A man page section heading, not an environment variable.
+- NOTES (×1): not an answer: A man page section heading, not an environment variable.
+- NT 3.1 (×1): not an answer: A Windows NT version, not an environment variable.
+- NT 3.51 (×1): not an answer: A Windows NT version, not an environment variable.
+- NT 4.0 (×1): not an answer: A Windows NT version, not an environment variable.
+- Next >>> (×1): not an answer: Documentation navigation text, not an environment variable.
+- Novell DOS 7 (×1): not an answer: An operating system version, not an environment variable.
+- Novell DR Multiuser DOS 5.1 (×1): not an answer: An operating system version, not an environment variable.
+- Novell NetWare (×1): not an answer: A network operating system, not an environment variable.
+- OPTIONS (×1): not an answer: A man page section heading, not an environment variable.
+- Options Controlling the Preprocessor (×1): not an answer: A GCC documentation section title, not an environment variable.
+- Options for Directory Search (×1): not an answer: A GCC documentation section title, not an environment variable.
+- PC DOS 2.0 (×1): not an answer: An operating system version, not an environment variable.
+- PC DOS 5.0 (×1): not an answer: An operating system version, not an environment variable.
+- PC DOS 6.1 (×1): not an answer: An operating system version, not an environment variable.
+- PC DOS 6.3 (×1): not an answer: This is an operating system version, not an environment variable.
+- PR_SET_FP_MODE (×1): not an answer: This is a Linux prctl() option, not an environment variable.
+- PR_SET_MM (×1): not an answer: This is a Linux prctl() option, not an environment variable.
+- PWB shell (×1): not an answer: This is a Unix shell variant, not an environment variable.
+- PalmDOS 1.0 (×1): not an answer: This is an operating system version, not an environment variable.
+- Personal NetWare (×1): not an answer: This is a networking product, not an environment variable.
+- Portable Character Set (×1): not an answer: This is a POSIX character set concept, not an environment variable.
+- Previous Versions (×1): not an answer: This is a Windows feature name, not an environment variable.
+- Privacy (×1): not an answer: This is a general concept, not an environment variable.
+- Recovery Console (×1): not an answer: This is a Windows tool, not an environment variable.
+- SYNOPSIS (×1): not an answer: This is a man page section heading, not an environment variable.
+- Shell builtins (×1): not an answer: This is a category of shell commands, not an environment variable.
+- Shell scripts (×1): not an answer: This is a general concept, not an environment variable.
+- Software development (×1): not an answer: This is a general concept, not an environment variable.
+- Solaris 11.4 (×1): not an answer: This is an operating system version, not an environment variable.
+- Special folder (×1): not an answer: This is a Windows shell concept, not an environment variable.
+- Standard Unix programs (×1): not an answer: This is a category of programs, not an environment variable.
+- Take Command (×1): not an answer: This is a command shell product, not an environment variable.
+- Target-Specific Options (×1): not an answer: This is a GNU make manual section, not an environment variable.
+- Terms of Use (×1): not an answer: This is legal page text, not an environment variable.
+- Text processing (×1): not an answer: This is a general concept, not an environment variable.
+- The LANGUAGE environment variable is "fr_FR:it (×1): not an answer: This is a sentence fragment, not a named environment variable.
+- The Linux Programming Interface (×1): not an answer: This is a book title, not an environment variable.
+- The default text domain (×1): not an answer: This is a gettext concept, not an environment variable.
+- Trademarks (×1): not an answer: This is legal page text, not an environment variable.
+- USMT XML reference (×1): not an answer: This is a documentation topic about the Windows User State Migration Tool, not an environment variable.
+- Unix SUS2008 utilities (×1): not an answer: This names a standard's utility set, not an environment variable.
+- Unix command line shells (×1): not an answer: This is a category of programs, not an environment variable.
+- User Environment Variables (×1): not an answer: This is a general category, not a specific named variable.
+- User environment (×1): not an answer: This is a general concept, not a named variable.
+- Using Precompiled Headers (×1): not an answer: This is a compiler feature or documentation heading, not an environment variable.
+- Variable (×1): not an answer: This is a generic word, not a named environment variable.
+- Version 7 Unix (×1): not an answer: This is an operating system release, not an environment variable.
+- What are these strange =C (×1): not an answer: This is a question or page text, not a named environment variable.
+- Windows 10 (×1): not an answer: This is an operating system, not an environment variable.
+- Windows 11 (×1): not an answer: This is an operating system, not an environment variable.
+- Windows 2000 (×1): not an answer: This is an operating system, not an environment variable.
+- Windows 95 (×1): not an answer: This is an operating system, not an environment variable.
+- Windows 9x (×1): not an answer: This is an operating system family, not an environment variable.
+- Windows Chicago (×1): not an answer: This is a development codename for an operating system, not an environment variable.
+- Windows Console (×1): not an answer: This is a component of Windows, not an environment variable.
+- Windows Domain (×1): not an answer: This is a network or directory concept, not an environment variable.
+- Windows ME (×1): not an answer: This is an operating system, not an environment variable.
+- Windows NT (×1): not an answer: This is an operating system family, not an environment variable.
+- Windows NT 3.5 (×1): not an answer: This is an operating system release, not an environment variable.
+- Windows NT 3.5 and NT 3.51 uses " \WINNT35 (×1): not an answer: This is page text describing a default path, not an environment variable name.
+- Windows NT 4.0 Terminal Server (×1): not an answer: This is an operating system edition, not an environment variable.
+- Windows NT 4.0 Terminal Server uses " \WTSRV (×1): not an answer: This is page text describing a default path, not an environment variable name.
+- Windows NT family (×1): not an answer: This is an operating system family, not an environment variable.
+- Windows PowerShell (×1): not an answer: This is a shell, not an environment variable.
+- Windows Registry (×1): not an answer: The Registry is a configuration database, not an environment variable.
+- Windows Support Tools (×1): not an answer: This is a toolkit package, not an environment variable.
+- Windows Terminal (×1): not an answer: This is an application, not an environment variable.
+- Windows Vista (×1): not an answer: This is an operating system release, not an environment variable.
+- Windows XP (×1): not an answer: This is an operating system release, not an environment variable.
+- Windows XP and newer versions use " \WINDOWS (×1): not an answer: This is page text fragment, not an environment variable.
+- Windows error reporting (×1): not an answer: This is a Windows feature, not an environment variable.
+- Windows-on-Windows 64-bit (×1): not an answer: WOW64 is a compatibility subsystem, not an environment variable.
+- adding citations to reliable sources (×1): not an answer: This is page text, not an environment variable.
+- associative array (×1): not an answer: This is a data structure, not an environment variable.
+- auditpol (×1): not an answer: This is a Windows command-line tool, not an environment variable.
+- basename (×1): not an answer: This is a Unix command, not an environment variable.
+- bash (×1): not an answer: This names the shell program, not an environment variable.
+- batch file parameters (×1): not an answer: These are positional arguments such as %1, not environment variables.
+- batchjobs (×1): not an answer: No such standard environment variable is known.
+- bitsadmin (×1): not an answer: This is a Windows command-line tool, not an environment variable.
+- bootsect (×1): not an answer: This is a Windows boot utility, not an environment variable.
+- capabilities (×1): not an answer: Linux capabilities are a kernel privilege mechanism, not an environment variable.
+- catopen (×1): not an answer: This is a C library function, not an environment variable.
+- cd (×1): not an answer: This is a shell builtin, not an environment variable.
+- changing directories (×1): not an answer: This is an action, not an environment variable.
+- chdir (×1): not an answer: This is a system call or function, not an environment variable.
+- clearenv (×1): not an answer: This is a C function, not an environment variable.
+- command interpreter (×1): not an answer: This is a generic description; the variable is COMSPEC, which was not given.
+- command processor (×1): not an answer: This is a generic description, not an environment variable name.
+- command-line (×1): not an answer: A general term for a text interface, not a named environment variable.
+- command-line shells (×1): not an answer: A category of programs, not an environment variable.
+- computer terminal (×1): not an answer: A hardware or software concept, not an environment variable.
+- ctime (×1): not an answer: A C library function (and time-string format), not an environment variable.
+- dcgettext (×1): not an answer: A gettext library function, not an environment variable.
+- dcgettext_l (×1): not an answer: A gettext library function, not an environment variable.
+- dcngettext (×1): not an answer: A gettext library function, not an environment variable.
+- dcngettext_l (×1): not an answer: A gettext library function, not an environment variable.
+- directory passwords (×1): not an answer: Not a named environment variable or real technical term.
+- directory structure (×1): not an answer: A general filesystem concept, not an environment variable.
+- diskcomp (×1): not an answer: A Windows/DOS command, not an environment variable.
+- diskcopy (×1): not an answer: A Windows/DOS command, not an environment variable.
+- diskpart (×1): not an answer: A Windows disk partitioning utility, not an environment variable.
+- diskraid (×1): not an answer: A Windows disk utility, not an environment variable.
+- diskshadow (×1): not an answer: A Windows volume shadow copy utility, not an environment variable.
+- dispdiag (×1): not an answer: A Windows display diagnostic tool, not an environment variable.
+- dl_iterate_phdr (×1): not an answer: A C library function, not an environment variable.
+- dladdr (×1): not an answer: A dynamic linker function, not an environment variable.
+- dlinfo (×1): not an answer: A dynamic linker function, not an environment variable.
+- dlmopen (×1): not an answer: A dynamic linker function, not an environment variable.
+- dlopen (×1): not an answer: A dynamic linker function, not an environment variable.
+- dlsym (×1): not an answer: A dynamic linker function, not an environment variable.
+- documentation (×1): not an answer: A general concept, not an environment variable.
+- domain controller (×1): not an answer: A Windows server role, not an environment variable.
+- driverquery (×1): not an answer: A Windows command-line tool, not an environment variable.
+- drvspace (×1): not an answer: MS-DOS disk compression utility, not an environment variable.
+- elf (×1): not an answer: Executable file format, not an environment variable.
+- environ (×1): not an answer: POSIX global array pointer holding the environment, not an environment variable itself.
+- eventcreate (×1): not an answer: Windows command-line tool, not an environment variable.
+- eventtriggers (×1): not an answer: Windows command-line tool, not an environment variable.
+- exec (×1): not an answer: Shell builtin and function family, not an environment variable.
+- executable files (×1): not an answer: Generic phrase for a file type, not an environment variable.
+- execve (×1): not an answer: System call, not an environment variable.
+- extrac32 (×1): not an answer: Windows cabinet extraction utility, not an environment variable.
+- feature_test_macros (×1): not an answer: Preprocessor macros such as _GNU_SOURCE, not environment variables.
+- fix setx.exe not found bug (×1): not an answer: Bug-report phrase, not an environment variable.
+- fmtmsg (×1): not an answer: C library function, not an environment variable.
+- forfiles (×1): not an answer: Windows command-line tool, not an environment variable.
+- fork (×1): not an answer: System call, not an environment variable.
+- getauxval (×1): not an answer: C library function for reading auxiliary vector values, not an environment variable.
+- getdate (×1): not an answer: C library function, not an environment variable.
+- getenv (×1): not an answer: C library function that reads environment variables, not one itself.
+- gethostbyname (×1): not an answer: Networking library function, not an environment variable.
+- gettext (×1): not an answer: Localization library function, not an environment variable.
+- gpresult (×1): not an answer: Windows command-line tool, not an environment variable.
+- gpupdate (×1): not an answer: Windows command-line tool, not an environment variable.
+- graftabl (×1): not an answer: DOS code page utility, not an environment variable.
+- here (×1): not an answer: Not a named environment variable; it is a shell heredoc term or a plain word.
+- hostname (×1): **to the Inbox** as HOSTNAME (npe): Bash documents HOSTNAME as a shell variable set to the current host name.
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ (×1): not an answer: A URL, not an environment variable.
+- https://www.kernel.org/doc/man-pages/ (×1): not an answer: A URL to documentation, not an environment variable.
+- improve this article (×1): not an answer: Wikipedia page text, not an environment variable.
+- intro (×1): not an answer: A man page section name, not an environment variable.
+- ipconfig (×1): not an answer: A Windows networking command, not an environment variable.
+- isalpha (×1): not an answer: A C library character-classification function, not an environment variable.
+- jambit GmbH (×1): not an answer: A company name, not an environment variable.
+- ld (×1): not an answer: The GNU linker program, not an environment variable.
+- ld.so (×1): not an answer: The dynamic linker program, not an environment variable.
+- ld.so.conf (×1): not an answer: A configuration file for the dynamic linker, not an environment variable.
+- ldconfig (×1): not an answer: A command that configures the dynamic linker cache, not an environment variable.
+- ldd (×1): not an answer: A command that lists shared library dependencies, not an environment variable.
+- less (×1): **to the Inbox** as LESS (race): The LESS variable sets default options for the less pager and is documented in its man page.
+- loaddrive (×1): **to the Inbox** (judge unsure) as loaddrive (heisenbug): I do not recognise this as a standard environment variable.
+- locale (×1): not an answer: A command for showing locale settings; the related variables are LANG and LC_*, not this name.
+- localedef (×1): not an answer: A command that compiles locale definitions, not an environment variable.
+- localtime (×1): not an answer: A C library function for time conversion, not an environment variable (TZ is the variable).
+- localtime_r (×1): not an answer: A reentrant C library time function, not an environment variable.
+- login (×1): not an answer: A program that starts a user session, not an environment variable.
+- lpr (×1): not an answer: A print submission command, not an environment variable.
+- lttng-ust (×1): not an answer: A user-space tracing library, not an environment variable.
+- lttng-ust-cyg-profile (×1): not an answer: A tracing library instrumentation module, not an environment variable.
+- malloc (×1): not an answer: A C memory allocation function, not an environment variable (MALLOC_* variables are separate).
+- man (×1): not an answer: A manual page viewer command, not an environment variable (MANPATH is the variable).
+- man-pages (×1): not an answer: A documentation project, not an environment variable.
+- man7.org (×1): not an answer: A website hosting man pages, not an environment variable.
+- man7.org > Linux > man-pages (×1): not an answer: This is a documentation site path, not an environment variable.
+- manage-bde (×1): not an answer: This is a Windows BitLocker command-line tool, not an environment variable.
+- memory footprint (×1): not an answer: This is a general concept, not an environment variable.
+- memusage (×1): not an answer: This is a glibc profiling utility script, not an environment variable.
+- mktime (×1): not an answer: This is a C library function, not an environment variable.
+- mmap (×1): not an answer: This is a system call and library function, not an environment variable.
+- newlocale (×1): not an answer: This is a C library function, not an environment variable.
+- newspapers (×1): not an answer: This is an ordinary word with no link to environment variables.
+- nfs.conf (×1): not an answer: This is a configuration file, not an environment variable.
+- ngettext (×1): not an answer: This is a gettext C library function, not an environment variable.
+- non-exported variables (×1): not an answer: This is a general shell concept, not a named environment variable.
+- nslookup (×1): not an answer: This is a DNS lookup command, not an environment variable.
+- ntbackup (×1): not an answer: This is a Windows backup command, not an environment variable.
+- openfiles (×1): not an answer: This is a Windows command, not an environment variable.
+- operating system (×1): not an answer: This is a general concept, not a named environment variable.
+- pam (×1): not an answer: PAM is an authentication framework, not an environment variable.
+- pam_env (×1): not an answer: This is a PAM module that reads a config file, not an environment variable.
+- pam_env.conf (×1): not an answer: This is a configuration file, not an environment variable.
+- passwd (×1): not an answer: This is a command and password file, not an environment variable.
+- pcp-atopsar (×1): not an answer: This is a Performance Co-Pilot command, not an environment variable.
+- pcp-buddyinfo (×1): not an answer: This is a Performance Co-Pilot command, not an environment variable.
+- pcp-free (×1): not an answer: This is a Performance Co-Pilot command, not an environment variable.
+- pcp-meminfo (×1): not an answer: This is a Performance Co-Pilot command, not an environment variable.
+- pcp-mpstat (×1): not an answer: This is a Performance Co-Pilot command, not an environment variable.
+- pcp-netstat (×1): not an answer: This is a Performance Co-Pilot command, not an environment variable.
+- pcp-nfsiostat (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp-pidstat (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp-ps (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp-rocestat (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp-slabinfo (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp-uptime (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp-xsos (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp-zoneinfo (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pcp2arrow (×1): not an answer: A Performance Co-Pilot archive converter tool, not an environment variable.
+- pcp2json (×1): not an answer: A Performance Co-Pilot archive converter tool, not an environment variable.
+- pcp2openmetrics (×1): not an answer: A Performance Co-Pilot archive converter tool, not an environment variable.
+- pcp2opentelemetry (×1): not an answer: A Performance Co-Pilot archive converter tool, not an environment variable.
+- pcp2template (×1): not an answer: A Performance Co-Pilot archive converter tool, not an environment variable.
+- pcp2xlsx (×1): not an answer: A Performance Co-Pilot archive converter tool, not an environment variable.
+- pcp2xml (×1): not an answer: A Performance Co-Pilot archive converter tool, not an environment variable.
+- pcpintro (×1): not an answer: The Performance Co-Pilot introductory man page, not an environment variable.
+- pldd (×1): not an answer: A Solaris/illumos tool that lists shared libraries of a process, not an environment variable.
+- pmchart (×1): not an answer: A Performance Co-Pilot graphical charting tool, not an environment variable.
+- pmclient (×1): not an answer: A Performance Co-Pilot sample client program, not an environment variable.
+- pmdiff (×1): not an answer: A Performance Co-Pilot tool for comparing archives, not an environment variable.
+- pmdumptext (×1): not an answer: A Performance Co-Pilot tool for dumping metric values, not an environment variable.
+- pmgetconfig (×1): not an answer: A Performance Co-Pilot command that prints configuration values, not an environment variable.
+- pmie (×1): not an answer: The Performance Co-Pilot inference engine daemon, not an environment variable.
+- pminfo (×1): not an answer: A Performance Co-Pilot command for listing metrics, not an environment variable.
+- pmlc (×1): not an answer: A Performance Co-Pilot control command for pmlogger, not an environment variable.
+- pmlogcheck (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmlogdump (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmlogextract (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmloglabel (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmlogreduce (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmlogsummary (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmnewcontextzone (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmnewzone (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmprobe (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmrep (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmseries (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmstat (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmval (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pmview (×1): not an answer: A Performance Co-Pilot command-line tool, not an environment variable.
+- pnpunattend (×1): not an answer: Not a recognised environment variable; it does not match a documented Windows or POSIX variable.
+- prctl (×1): not an answer: A Linux system call and command, not an environment variable.
+- printenv (×1): not an answer: A utility that prints environment variables, not a variable itself.
+- printf (×1): not an answer: A C library function and shell builtin, not an environment variable.
+- proc_pid_environ (×1): not an answer: A /proc file that exposes a process's environment, not an environment variable.
+- processes (×1): not an answer: A generic term, not an environment variable.
+- pthreads (×1): not an answer: The POSIX threads API, not an environment variable.
+- putenv (×1): not an answer: A C library function for setting environment variables, not a variable.
+- readonly (×1): not an answer: A shell builtin, not an environment variable.
+- refsutil (×1): not an answer: A Windows utility, not an environment variable.
+- regsvr32 (×1): not an answer: A Windows command-line utility, not an environment variable.
+- relocated (×1): not an answer: Not an environment variable; it is an ordinary English word.
+- replaces (×1): not an answer: Not an environment variable; it is an ordinary English word.
+- return to top of page (×1): not an answer: This is web page text, not an environment variable.
+- robocopy (×1): not an answer: A Windows command-line program, not an environment variable.
+- rtld-audit (×1): not an answer: A glibc dynamic-linker feature name; the related environment variable is LD_AUDIT, not this name.
+- run-time environment (×1): not an answer: A generic phrase describing a concept, not a named environment variable.
+- scandisk (×1): not an answer: A Windows disk-checking utility, not an environment variable.
+- scanf (×1): not an answer: A C standard library function, not an environment variable.
+- schtasks (×1): not an answer: A Windows command-line tool, not an environment variable.
+- sd_bus_default (×1): not an answer: A systemd library function, not an environment variable.
+- secure_getenv (×1): not an answer: A C library function for reading environment variables, not a variable itself.
+- setenv (×1): not an answer: A POSIX C library function, not an environment variable.
+- setjmp (×1): not an answer: A C standard library function, not an environment variable.
+- setlocale (×1): not an answer: A C standard library function, not an environment variable.
+- sh (×1): not an answer: A shell program, not an environment variable.
+- shutdown (×1): not an answer: A system command, not an environment variable.
+- signing in (×1): not an answer: Ordinary phrase, not an environment variable.
+- sln (×1): not an answer: A Visual Studio solution file extension, not an environment variable.
+- sort (×1): not an answer: A standard Unix command, not an environment variable.
+- sprof (×1): not an answer: A glibc profiling command, not an environment variable.
+- ssh-agent (×1): not an answer: An SSH authentication program, not an environment variable.
+- ssh-keygen (×1): not an answer: An SSH key generation program, not an environment variable.
+- ssh-keyscan (×1): not an answer: An SSH host key collection program, not an environment variable.
+- strcoll (×1): not an answer: A C standard library function, not an environment variable.
+- strftime (×1): not an answer: A C standard library function, not an environment variable.
+- strtod (×1): not an answer: A C library function, not an environment variable.
+- strxfrm (×1): not an answer: A C library function, not an environment variable.
+- su (×1): not an answer: A shell command, not an environment variable.
+- sxstrace (×1): not an answer: A Windows diagnostic tool, not an environment variable.
+- systemd-system.conf (×1): not an answer: A systemd configuration file, not an environment variable.
+- systemd.exec (×1): not an answer: A systemd man page section, not an environment variable.
+- systeminfo (×1): not an answer: A Windows command, not an environment variable.
+- taskkill (×1): not an answer: A Windows command, not an environment variable.
+- tasklist (×1): not an answer: A Windows command, not an environment variable.
+- tcgetwinsize (×1): not an answer: A terminal function, not an environment variable.
+- tempnam (×1): not an answer: A C library function, not an environment variable.
+- terminal emulator (×1): not an answer: A category of software, not an environment variable.
+- terminate-and-stay-resident programs (×1): not an answer: A DOS program type, not an environment variable.
+- textdomain (×1): not an answer: A gettext function, not an environment variable.
+- thousands-separators (×1): not an answer: A locale formatting concept, not an environment variable.
+- tolower (×1): not an answer: A C library function, not an environment variable.
+- toupper (×1): not an answer: A C library function, not an environment variable.
+- tpmvscmgr (×1): not an answer: A Windows TPM management command, not an environment variable.
+- tracerpt (×1): not an answer: A Windows trace reporting command, not an environment variable.
+- tset (×1): not an answer: A terminal setup command that reads TERM, not an environment variable itself.
+- tunables.conf (×1): not an answer: A file name; glibc tunables are set through the GLIBC_TUNABLES variable, not this file.
+- typeperf (×1): not an answer: A Windows performance counter command, not an environment variable.
+- tzselect (×1): not an answer: A timezone selection command, not an environment variable.
+- tzset (×1): not an answer: A C library function that reads TZ, not an environment variable.
+- udev_device_new_from_syspath (×1): not an answer: A libudev function, not an environment variable.
+- underscore (×1): not an answer: A character name, not an environment variable; bash's $_ is a special parameter, not a named variable players would be asked for.
+- unsetenv (×1): not an answer: A C library function that removes a variable, not a variable itself.
+- uselib (×1): not an answer: A Linux system call, not an environment variable.
+- utilities (×1): not an answer: A generic word for command-line tools, not a named environment variable.
+- variables (×1): not an answer: A generic word for the category, not a named instance.
+- vssadmin (×1): not an answer: A Windows command-line tool for Volume Shadow Copy, not an environment variable.
+- wevtutil (×1): not an answer: A Windows command-line tool for event logs, not an environment variable.
+- © Microsoft 2026 (×1): not an answer: Copyright page text, not an environment variable.

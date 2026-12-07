@@ -20,7 +20,7 @@ id: operating-system · domain: os-systems · status: approved
 
 ## Null pointer exception
 - FreeBSD
-- Unix | UNIX Time-Sharing System v2 | UNIX Time-Sharing System v3 | UNIX Time-Sharing System v4 | UNIX Time-Sharing System v5 | UNIX Time-Sharing System v8 | AT&T UNIX | USG Unix | AT&T USG Unix
+- Unix | UNIX Time-Sharing System v2 | UNIX Time-Sharing System v3 | UNIX Time-Sharing System v4 | UNIX Time-Sharing System v5 | UNIX Time-Sharing System v8 | AT&T UNIX | USG Unix | AT&T USG Unix | Unix Fifth Edition | Fifth Edition | Unix First Edition | First Edition | Unix Fourth Edition | Fourth Edition
 - MS-DOS | dos
 - Windows 8 (auto)
 - GNU | GNU's Not Unix (auto)
@@ -59,7 +59,7 @@ id: operating-system · domain: os-systems · status: approved
 - Raspberry Pi OS | Raspberry Pi (auto)
 - macOS Big Sur | Big Sur | macOS 11.0 (auto)
 - OS X Mountain Lion | Mountain Lion | Mac OS X Mountain Lion | OS X 10.8 | OS X v10.8 (auto)
-- IBM PC DOS | IBM Personal Computer Disk Operating System | IBM Personal Computer DOS | Personal Computer DOS | PC DOS | IBM DOS (auto)
+- IBM PC DOS | IBM Personal Computer Disk Operating System | IBM Personal Computer DOS | Personal Computer DOS | PC DOS | IBM DOS | PC DOS 4.0 | IBM DOS 4.x | PC DOS 6.1 (auto)
 - Alpine Linux | Alpine (auto)
 - Windows Server 2008 R2 | Microsoft Windows Server 2008 R2 (auto)
 - Windows Server 2012 | Microsoft Windows Server 2012 (auto)
@@ -79,7 +79,7 @@ id: operating-system · domain: os-systems · status: approved
 - CentOS Stream (auto)
 - Ubuntu Server Edition | Ubuntu Server (auto)
 - Android Open Source Project | AOSP (auto)
-- BSD | BSD operating system | BSD derivative | BSD descendant | BSD system | Berkeley Software Distribution | 4.4BSD | Berkeley System Distribution | Berkeley Unix | BSD UNIX (auto)
+- BSD | BSD operating system | BSD derivative | BSD descendant | BSD system | Berkeley Software Distribution | 4.4BSD | Berkeley System Distribution | Berkeley Unix | BSD UNIX | 4.1BSD with BBN TCP/IP | 4.1BSD with BBN's TCP/IP Code | 4.3BSD from UWisc | Net/2 (auto)
 - Microsoft Windows 98 Second Edition | Microsoft Windows 98 SE | Windows 98 SE | Windows 98 Second Edition (auto)
 - Debian Buster | Debian 10.0 (auto)
 - Debian 12 "bookworm" | Debian Bookworm | Debian 12 (auto)
@@ -130,7 +130,7 @@ id: operating-system · domain: os-systems · status: approved
 
 ## Memory leak
 - OpenBSD
-- Solaris | Oracle Solaris | Solaris version 2.0 | Solaris 2.0
+- Solaris | Oracle Solaris | Solaris version 2.0 | Solaris 2.0 | OS/Net
 - Haiku | beos
 - elementary OS | elementary (auto)
 - Windows 10 Mobile | Microsoft Windows 10 Mobile | Windows Phone 10 | Windows Phone 8.2 | Windows Phone 9 (auto)
@@ -153,7 +153,7 @@ id: operating-system · domain: os-systems · status: approved
 - Mac OS X Leopard | Mac OS X 10.5 | Mac OS X 10.5 Leopard (auto)
 - QNX (auto)
 - Android Gingerbread | Gingerbread | Android 2.3 Gingerbread | Android 2.3.3 | Android 2.3.7 (auto)
-- UNIX System V | AT&T UNIX System V | System V | SysV (auto)
+- UNIX System V | AT&T UNIX System V | System V | SysV | System V Release 4.2MP (auto)
 - HP-UX (auto)
 - Scientific Linux (auto)
 - Android Honeycomb | Android 3.0 | Android 3.1 | Android 3.2 (auto)
@@ -282,7 +282,7 @@ id: operating-system · domain: os-systems · status: approved
 - Linux Mint Debian Edition | LMDE (auto)
 - Azure Sphere | Microsoft Azure Sphere | Azure Sphere OS (auto)
 - Container-Optimized OS | Google Container-Optimized OS (auto)
-- IBM AIX | AIX (auto)
+- IBM AIX | AIX | AIX/370 | AIX/ESA (auto)
 - visionOS | rOS (auto)
 - SteamOS (auto)
 - XNU (auto)
@@ -304,9 +304,13 @@ id: operating-system · domain: os-systems · status: approved
 - 9front | Plan 9 Front (auto)
 - GNU/Hurd (auto)
 - /e/OS | Eelo (auto)
+- EXEC (UNIVAC) | Executive (auto)
+- Kronos (auto)
+- MontaVista Linux | MontaVista (auto)
+- 32V Unix (auto)
 
 ## Race condition
-- Minix
+- Minix | MINIX 1.1 | MINIX 1.5 | MINIX 2.0
 - seL4
 - Multics
 - Fuchsia | Google Fuchsia
@@ -369,12 +373,12 @@ id: operating-system · domain: os-systems · status: approved
 - AROS Research Operating System | AROS | Amiga Research Operating System | AROS OS | AROS Programs (auto)
 - GhostBSD (auto)
 - 86-DOS | Quick and Dirty Operating System (auto)
-- Research Unix | Bell Labs Unix | Unix V7 | Version 7 Unix | 7th Edition Research Unix | Research Unix Edition 7 | UNIX Time-Sharing System V7 (auto)
+- Research Unix | Bell Labs Unix | Unix V7 | Version 7 Unix | 7th Edition Research Unix | Research Unix Edition 7 | UNIX Time-Sharing System V7 | Research Unix V1–V6 | Research-V1–6 | Seventh Edition Unix | Seventh Edition | Research Unix (PDP-7) | Research-PDP7 | UNIX Third Edition | Third Edition | Research Unix 8th Edition | Eighth Edition Unix | Research Unix 5th Edition | Fifth Edition Unix | Research Unix 1st Edition | First Edition Unix | Research Unix 4th Edition | Fourth Edition Unix | Ninth Edition Unix | Second Edition Unix | Tenth Edition Unix | Third Edition Unix (auto)
 - Samsung Experience | SɅMSUNG Experience (auto)
 - Inferno (auto)
 - 386BSD | Jolix (auto)
 - RISC OS (auto)
-- DR-DOS | Digital Research Disk Operating System | Digital Research DOS | Novell DOS 7 | Novell DOS | DR-DOS 7.06 | OEM DR-DOS 7.06 | DR-DOS 7.07 | OEM DR-DOS 7.07 (auto)
+- DR-DOS | Digital Research Disk Operating System | Digital Research DOS | Novell DOS 7 | Novell DOS | DR-DOS 7.06 | OEM DR-DOS 7.06 | DR-DOS 7.07 | OEM DR-DOS 7.07 | Caldera OpenDOS 7.01 (auto)
 - TWRP (auto)
 - Windows XP Professional x64 Edition (auto)
 - CRUX (auto)
@@ -407,11 +411,11 @@ id: operating-system · domain: os-systems · status: approved
 - Damn Small Linux | DSL (auto)
 - Tiny Core Linux | TCL (auto)
 - L4 | L4 microkernel | L4 kernel | L4 microkernel family (auto)
-- SODA OS | SODA operating system | STOP OS | BAE STOP | Secure Trusted Operating Program | SPARC64/OS | Subgraph OS | Smartisan OS | Super OS | Samsung Orsay | Orsay | Orsay OS | SEP OS | Secure Enclave OS | Secure Enclave Processor Operating System | Xinuos OpenServer | SCO OpenServer | SCO UNIX | OpenServer | SO (auto)
+- SODA OS | SODA operating system | STOP OS | BAE STOP | Secure Trusted Operating Program | SPARC64/OS | Subgraph OS | Smartisan OS | Super OS | Samsung Orsay | Orsay | Orsay OS | SEP OS | Secure Enclave OS | Secure Enclave Processor Operating System | Xinuos OpenServer | SCO OpenServer | SCO UNIX | OpenServer | SO | SCO OpenServer 5 (auto)
 - Visopsys (auto)
 - Kylin (auto)
 - GEOS (auto)
-- Version 6 Unix | 6th Edition Research Unix | Research Unix Edition 6 | UNIX Time-Sharing System V6 (auto)
+- Version 6 Unix | 6th Edition Research Unix | Research Unix Edition 6 | UNIX Time-Sharing System V6 | Sixth Edition Unix | Sixth Edition | UNIX Version 6 | UNIX Time-Sharing System v6 MINI-UNIX (auto)
 - AmigaDOS (auto)
 - OS/400 (auto)
 - Apple Pascal | Apple II Pascal (auto)
@@ -475,6 +479,15 @@ id: operating-system · domain: os-systems · status: approved
 - Plasma Mobile (auto)
 - Proxmox Backup Server | PBS (auto)
 - rPath | rPath Linux (auto)
+- 32V | Bell-32V (auto)
+- DPCX (auto)
+- NestOS (auto)
+- OSE (auto)
+- PDP-7 Unix (auto)
+- VOS (auto)
+- Exokernel (auto)
+- GEOS-SE (auto)
+- MontaVista Mobilinux (auto)
 
 ## Heisenbug
 - THE multiprogramming system | the os
@@ -2194,6 +2207,26 @@ id: operating-system · domain: os-systems · status: approved
 - PC/IX (auto)
 - AlphaMicro Operating System | AMOS (auto)
 - Neptune | Windows Neptune | Microsoft Neptune | Microsoft Windows Neptune | Win2001 | Windows 2001 (auto)
+- IBM 7040/7044 Operating System | 7040/7044 Operating System (auto)
+- HT-11 (auto)
+- Managarm (auto)
+- Micrium OS (auto)
+- RCA TSOS (auto)
+- TI-RTOS Kernel (auto)
+- UniProton (auto)
+- VM/IX (auto)
+- μC/OS-II (auto)
+- 539kernel (auto)
+- AUSAM (auto)
+- OS/4 for 9000 series (auto)
+- SRI-NOSC Unix (auto)
+- IX/370 (auto)
+- Rump kernel (auto)
+- Ultrix-11 | Ultrix-11 3.1 (auto)
+- Novell "SuperNOS (auto)
+- Interdata 7/32 Unix | Interdata 7/32 Port (auto)
+- nsys kernel | The 'nsys' Kernel (auto)
+- V7M | V7M 2.1 (auto)
 
 ## Bit Flip
 - Atlas Supervisor
@@ -2202,6 +2235,18 @@ id: operating-system · domain: os-systems · status: approved
 ## Inbox
 - IBM System/3 DMS (suggested: heisenbug)
 - MERLIN | MERLIN for the Corvus Concept (suggested: heisenbug)
-- Serpent OS | SerpaeOS (suggested: heisenbug)
-- LCOS (suggested: heisenbug)
 - Cosmos (Olivetti) (suggested: heisenbug)
+- BeOS (BeIA) (suggested: race)
+- Corvus Concept (suggested: leak)
+- ES/EVM (suggested: heisenbug)
+- EDX (Event Driven Executive) | IBM Series/1 EDX (suggested: heisenbug)
+- MAI Basic Four (suggested: heisenbug)
+- Pink (suggested: race)
+- Xerox Star (suggested: race)
+- μC/OS-III (suggested: heisenbug)
+- OIS (suggested: heisenbug)
+- System/88 (suggested: heisenbug)
+- BBN V6 with TCP/IP (suggested: heisenbug)
+- Epoch (suggested: heisenbug)
+- PDP-11 3+2 (suggested: heisenbug)
+- UNIX Program Generic Issue 3 (suggested: heisenbug)

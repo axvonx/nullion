@@ -395,60 +395,6 @@ In the bank file but not scored: none
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.
 
-## Pipeline report
-
-Generated 2026-11-30 22:11 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/top-level-domain.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine are PRELIMINARY (tp; su): the owner confirms or swaps them (reasons and contenders in the report)
-- scripts/bank/obvious-draft/top-level-domain.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 374, pass B kept 371 of 815 harvested lines |
-| obvious coverage | PASS | 25/25 obvious answers accepted |
-| head recall | PASS | 62/67 real probe answers playable (93%); 0 Inbox-only, 5 added to the Inbox; misses: 한국, مصر, 台湾, ישראל (design/recall/top-level-domain-probe.md) |
-| link coverage | WARN | 1/372 answers have an article (1 found now) (0%); score.py looks up the rest itself |
-| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
-| answer count | PASS | 372 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 8 | 8 |
-| Works on my machine | 1 | 0 |
-| Null pointer exception | 34 | 34 |
-| Memory leak | 97 | 97 |
-| Race condition | 222 | 222 |
-| Heisenbug | 9 | 9 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 6.
-
-Source gaps (report only, adopting a source is the owner's call): 6 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/top-level-domain.md).
-
-### Preliminary picks (confirm or swap)
-
-- **Bit Flip: tp**: East Timor's former ccTLD, delegated in the 1990s and removed from the root zone in 2015, so almost nobody would type it.
-- **Works on my machine: su**: The USSR's country-code TLD was never retired and still resolves, a famous oddity for anyone who knows a dead state's domain is alive.
-
-Contenders:
-
-- Bit Flip: an: Netherlands Antilles' retired ccTLD, removed in 2010, real and verifiable but still a bit too familiar to the scope's examples.
-- Bit Flip: cs: Serbia and Montenegro's retired ccTLD, removed in 2006, exotic and verifiable but already named in the scope's heisenbug examples.
-- Works on my machine: arpa: The infrastructure TLD for Internet naming and protocol, a well-known technical trivia item but less of a story than .su.
-- Works on my machine: yu: Yugoslavia's retired ccTLD, removed in 2010, a cult-trivia name with a story, though fewer people would reach for it than .su.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## top-level-domain
 _Name a top-level domain_
 
@@ -500,3 +446,108 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/top-level-domain.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:34 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (756): .aarp, .abb, .aol, .abbvie, .abbott, .academy, .accenture, .aetna, .agakhan, .agilent, .airbus, .allstate, .alsace, .alstom, .aws, .americanexpress, .amica, .amsterdam, Audi, AXA, BBC, BMW, Barcelona, Barclays, Bloomberg, .boston, .bridgestone, .bugatti, .cbs, .cern, .canon, .catholic, .chanel, .chrome, Dell, Dubai, .ferrari, .football, .gmbh, .gucci, .hsbc, .hamburg, .hitachi, .homegoods, .homesense, .honda, .honeywell, .hkt, .hughes, .hyatt, .hyundai, .ibm, Lamborghini, Lexus, Lidl, MTN, Madrid, Marriott, Mattel, McKinsey, Melbourne, MetLife, Mini, Mitsubishi, Monash, Moscow, Netflix, Neustar, Niconico, Nike, Nikon, Nissan, Nokia, Office, Okinawa, Omega, Oracle, Orange, Origins, Osaka, PCCW, Panasonic, philips, quebec, ricoh, bosch, rogers, .seat, .sfr, .sncf, .samsung, .sandvik, .sanofi, .shell, Suzuki, Taipei, Tatar, .toyota, .tirol, .ubs, .volvo, .walmart, Xbox, Zurich, AAA, Abarth, ABC, Abogado, Abu Dhabi, Accountant, .actor, .adac, .adult, .afamilycompany, .afl, .agency, .aig, .airforce, .airtel, .akdn, .alfaromeo, .ally, americanfamily, apartments, apple, arab, aramco, archi, army, associates, athleta, attorney, auction, audio, auspost, author, auto, autos, avianca, azure, baby, band, barclaycard, barefoot, bargains, baseball, basketball, bauhaus, bayern, bbva, bcg, beats, beauty, beer, bentley, best, bet, bharti, bid, bike, bingo, bio, black, blackfriday, .bnpparibas, .boats, .boehringer, .bond, .boo, .book, .booking, .boots, .bostik, .bot, .boutique, .box, .bradesco, broker, brother, budapest, build, builders, business, buy, buzz, bv, cab, cafe, cal, call, calvinklein, cam, camera, camp, cancerresearch, capetown, capital, car, .care, .career, .careers, .cars, .cartier, .casa, .case, .caseih, .cash, .casino, .catering, .cbre, .center, .ceo, .channel, .charity, .chase, .chat, .cheap, .chintai, .christmas, .church, .circle, .cisco, .citi, .city, .claims, .cleaning, .click, .clinic, .clothing, .coach, .codes, .coffee, .cologne, .comcast, .commbank, .community, .company, .compare, .computer, .condos, .construction, .consulting, .contact, .contractors, .cooking, .cookingchannel, .cool, .corsica, .country, .coupon, .coupons, .cpa, .creditunion, .cricket, .crown, .cruise, .dad, .dance, .data, .date, .dating, .day, .dclk, .deal, .dealer, .deals, .degree, .delivery, .deloitte, .delta, .democrat, .dental, .dentist, .dhl, .diamonds, .diet, .digital, .direct, .directory, .discount, .discover, .dish, .diy, .docs, .doctor, .dodge, .dog, .doha, .domains, .download, .drive, .eat, .edeka, .email, .energy, .engineer, .engineering, .enterprises, .equipment, .esq, .estate, .events, .exchange, .expert, .express, .faith, .family, .fan, .farm, .farmers, .fashion, .fedex, .feedback, .fiat, .fidelity, .film, .finance, .financial, .fire, .firestone, .fishing, .fit, .fitness, .flickr, .flights, florist, flowers, flsmidth, foo, food, ford, forsale, forum, foundation, fox, free, fresenius, frontier, fujitsu, fujixerox, fund, .futbol, .fyi, .gallery, .game, .games, .gap, .garden, .genting, .gift, .gifts, .gives, .giving, .glass, .globo, .gold, .golf, .goo, .graphics, .gratis, .green, .grocery, .group, .guardian, .guide, .guitars, .hair, .haus, .health, .healthcare, .helsinki, .here, .hockey, .holdings, .holiday, .homes, .hospital, .host, .hosting, .hot, .hoteles, .hotels, .house, .how, .htc, .icbc, .ice, .icu, .immo, .immobilien, .industries, .infiniti, .ing, .ink, .institute, .insurance, .intuit, .investments, .ipiranga, .ismaili, .ist, .itau, .itv, jaguar, jetzt, jewelry, jio, joburg, joy, juegos, kerryhotels, .kerrylogistics, .kerryproperties, .kim, .kindle, .kitchen, .kpmg, .kred, .kyoto, .latino, .law, .lawyer, .lds, .lease, .leclerc, .legal, .lego, .life, .lifestyle, .lighting, .lilly, .limited, .limo, .lincoln, .linde, .link, .live, .llc, .locker, .loft, .lol, .london, .lotte, .love, .ltd, .luxe, .luxury, .maison, .makeup, .management, .market, .marketing, .mba, .mcd, .media, .meet, .meme, .men, .menu, .merck, .merckmsd, .miami, .microsoft, .mit, .mlb, .mls, .mobile, .moda, .moi, .mom, .money, .mortgage, .moto, .motorcycles, .movie, .movistar, .msd, .nationwide, .navy, .nba, .nec, network, new, news, nextdirect, nexus, nfl, nissay, norton, now, ntt, obi, observer, ooo, open, organic, otsuka, .party, .pfizer, .phd, .photo, .photography, .photos, .pics, .pictures, .pink, .plumbing, .plus, .poker, .porn, .press, .prime, .productions, .progressive, .promo, .properties, .property, .prudential, .pub, .qpon, .quest, .qvc, .racing, .raid, .realty, .recipes, .red, .redumbrella, .rehab, .reise, .reisen, .reit, .reliance, .ren, .rent, .rentals, .republican, .rest, .restaurant, .review, .reviews, .rich, .rmit, .rocks, .rodeo, .room, .rugby, .run, sakura, sale, salon, samsclub, sandvikcoromant, sarl, saxo, sbi, sbs, sca, schaeffler, schmidt, scholarships, school, schule, schwarz, .search, .security, .seek, .services, .sex, .sharp, .shaw, .shoes, .shopping, .show, .singles, .ski, .smart, .smile, .soccer, .software, .solar, .solutions, .song, .sony, .soy, .spa, .space, .sport, .spot, .spreadbetting, .staples, .star, .storage, .stream, .studio, .study, .style, .supplies, .support, .surf, .sydney, .systems, .talk, .tattoo, .tax, .taxi, .team, .technology, .tennis, .theater, .theatre, .tickets, .tienda, .tiffany, .tips, .tires, .tjmaxx, .tkmaxx, .today, .tools, .toray, .total, tours, town, toys, trade, trading, training, travelchannel, travelers, trust, trv, tube, tui, tunes, tushu, tvs, uconnect, unicom, university, uno, uol, ups, vacations, .vegas, .ventures, .versicherung, .viajes, .viking, .villas, .vin, .vip, .virgin, .vision, .vistaprint, .vlaanderen, .vodka, .volkswagen, .vote, .voto, .voyage, .vuelos, .wang, .watch, .watches, .weather, .web, .webcam, .weber, .website, .wedding, .weir, .williamhill, .win, .windows, .wine, .wolterskluwer, .work, .works, .world, .wtc, .微博, .xerox, .xfinity, .xin, .移动, .中国联通, .淡马锡, .アマゾン, .삼성, .工行, .中信, .谷歌, .亚马逊, .ارامكو, .اتصالات, .グーグル, .yachts, .yamaxun, .yodobashi, .yoga, .zone, Frogans, Mango, Maserati, Mobily, Motorola, able, aco, active, ads, alibaba, alipay, allfinanz, audible, baidu, banamex, bananarepublic, bbt, cfd, fast, ferrero, fido, final, firmdale, fish, ifm, jeep, jot, lixil, pay, phone, physio, piaget, pictet, report, rocher, rsvp, rwe, ryukyu, safe, sap, sas, save, scb, ubank, vet, visa, vista, viva, vivo, xn--kcrx77d1x4a, xn--w4rs40l, yandex, yun, zero.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/top-level-domain.md: 1.
+- Left for you in the Inbox: 17 (12 unsure, 0 titles to name, 5 clash with a tiered name).
+
+### 2026-12-07 11:53 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (153): .whoswho, wanggou, .lupin, .mtr, NRA, PwC, Dunlop, pramerica, redstone, .travelersinsurance, .vermögensberater, .vermögensberatung, .कॉम, .佛山, .慈善, .集团, .在线, موقع, বাংলা, 公益, 公司, 香格里拉, 网站, 我爱你, московский, католик, онлайн, сайт, קום, அமைப்பு, орг, नेट, ストア, 商标, 商城, дети, ポイント, كوم, 中文网, xn--fzys8d69uvgm, .购物, .クラウド, .संगठन, .网络, .ком, .手机, .بازار, .موبايلي, .ابوظبي, .كاثوليك, .매장, .政府, .شبكة, .بيتك, .عرب, .机构, .みんな, .世界, .网址, .닷넷, xn--w4r85el8fhu5dnra, 广东, भारत, δοκιμή, ελ, ευ, ею, испытание, москва, .परीक्षा, .भारतम्, .ভারত, .ভাৰত, .ਭਾਰਤ, .ભારત, .ଭାରତ, .இந்தியா, .இலங்கை, .சிங்கப்பூர், .பரிட்சை, .భారత్, .ಭಾರತ, .ഭാരതം, .ලංකා, .คอม, .ไทย, .ລາວ, טעסט, آزمایشی, إختبار, الاردن, البحرين, الجزائر, السعودية, العليان, المغرب, امارات, ایران, بارت, بھارت, تونس, سودان, سورية, عراق, عمان, فلسطين, قطر, مليسيا, موريتانيا, همراه, پاکستان, ڀارت, セール, テスト, ファッション, 中国, 中國, 企业, 健康, 八卦, 商店, 嘉里, 嘉里大酒店, 大众汽车, 大拿, 天主教, 娱乐, .家電, .手表, .招聘, .政务, .新加坡, .新闻, .时尚, .書籍, .测试, .測試, .游戏, .澳門, .点看, .珠宝, .组织机构, 网店, 联通, 诺基亚, 通販, 電訊盈科, 飞利浦, 食品, 餐厅, 香港, 닷컴, 테스트.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/top-level-domain.md: 7.
+- Left for you in the Inbox: 16 (11 unsure, 0 titles to name, 5 clash with a tiered name).
+
+## Pipeline report
+
+Generated 2026-12-07 12:41 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py top-level-domain` exited 1: top-level-domain: FAILED: haiku failed after 2 attempts: ValueError: alias keys not entry names exactly as listed: ['.ntt']**
+
+Needs a human look:
+- scripts/bank/plans/top-level-domain.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine are PRELIMINARY (tp; su): the owner confirms or swaps them (reasons and contenders in the report)
+- scripts/bank/obvious-draft/top-level-domain.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 374, pass B kept 371 of 815 harvested lines |
+| obvious coverage | PASS | 25/25 obvious answers accepted |
+| head recall | PASS | 62/67 real probe answers playable (93%); 0 Inbox-only, 5 added to the Inbox; misses: 한국, مصر, 台湾, ישראל (design/recall/top-level-domain-probe.md) |
+| link coverage | WARN | 15/1137 answers have an article (13 found now) (1%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 20/20 with acceptable tier |
+| answer count | PASS | 1290 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | common-password: 131/1290 (10%) already score there, e.g. in, com, au, ca, cn |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 6 | 6 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 56 | 56 |
+| Memory leak | 119 | 119 |
+| Race condition | 395 | 395 |
+| Heisenbug | 712 | 712 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 16.
+
+Source gaps (report only, adopting a source is the owner's call): 6 listed answers the bank lacks; 9 proposed sources exist (design/source-audit/top-level-domain.md).
+
+### Preliminary picks (confirm or swap)
+
+- **Bit Flip: tp**: East Timor's former ccTLD, delegated in the 1990s and removed from the root zone in 2015, so almost nobody would type it.
+- **Works on my machine: su** (?): The USSR's country-code TLD was never retired and still resolves, a famous oddity for anyone who knows a dead state's domain is alive.
+
+Contenders:
+
+- Bit Flip: an: Netherlands Antilles' retired ccTLD, removed in 2010, real and verifiable but still a bit too familiar to the scope's examples.
+- Bit Flip: cs: Serbia and Montenegro's retired ccTLD, removed in 2006, exotic and verifiable but already named in the scope's heisenbug examples.
+- Works on my machine: arpa: The infrastructure TLD for Internet naming and protocol, a well-known technical trivia item but less of a story than .su.
+- Works on my machine: yu: Yugoslavia's retired ccTLD, removed in 2010, a cult-trivia name with a story, though fewer people would reach for it than .su.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## top-level-domain
+_Name a top-level domain_
+
+Works on my machine:
+- [ ] su
+- [ ] arpa
+- [ ] yu
+- [ ] other: 
+
+Bit Flip:
+- [ ] an
+- [ ] cs
+- [ ] tp
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 20 |
+| harvest | done | 0 |
+| filter | done | 67 |
+| compare | done | 0 |
+| escalate | done | 14 |
+| merge | done | 10 |
+| aliases | failed | 2881 |
+| recall | done | 44 |
+| links | pending |  |
+| precision | done | 11 |
+| search | pending |  |
+| report | done | 0 |

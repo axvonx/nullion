@@ -96,3 +96,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): ECM Mark I (SIGABA) -> SIGABA.
 - Rejected to design/inbox-rejected/historical-cipher.md: 0.
 - Left for you in the Inbox: 5 (4 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): KzU-63 (Unsure it is a cipher system; I cannot place KzU-63 as a named cipher machine from memory, only a cryptomuseum list line, so it may be an item not a kind.))
+
+- Accepted into their suggested tiers as (auto), no source names them (47): Alberti cipher disc, BC-38, BC-543, C-35, C-36, C-37, C-38, C-48, C-52, CD-55, CD-57, CX-52, Confederate Cipher Disc, Enigma A, Enigma B, Enigma C, Enigma D, Enigma E, Enigma H, Enigma II, Enigma K, Enigma KD, Enigma M4, Enigma T, K-37, KL-43, Kryha, KzU-42, KzU-44, Naval Cypher No. 3, PURPLE, Railway Enigma, SIGTOT, Schlüsselzusatz, Strip Cipher, Swiss-K Enigma, Siemens T-43, Siemens T-52, Telekrypto-Gerät 35, US Army Cipher Disk, WWII 'Fish' ciphers, Yachta, Zählwerk Enigma, A-21, AFSAM-7, B-211, BC-52.
+- Folded into an existing answer as an alias (2): ECM Mark II -> SIGABA, Shift cipher -> Caesar cipher.
+- Rejected to design/inbox-rejected/historical-cipher.md: 8.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 12:57 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): KL-47, Lorenz SZ40/42, OMI-Nistri, Hebern Code Machine.
+- Folded into an existing answer as an alias (7): Geheimfernschreiber -> Siemens T-52, CSP-1500 -> M-209, CSP-2900 -> SIGABA, CSP-888/889 -> SIGABA, Geheimschreiber -> Siemens T-52, STURGEON -> Siemens T-52, Schreibende Enigma -> Enigma.
+- Rejected to design/inbox-rejected/historical-cipher.md: 33.
+- Left for you in the Inbox: 114 (112 unsure, 2 titles to name, 0 clash with a tiered name).

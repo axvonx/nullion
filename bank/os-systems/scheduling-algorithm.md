@@ -34,9 +34,11 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - Backfilling | Backfill scheduling (auto)
 - Least connection scheduling (auto)
 - SCHED_RR (auto)
+- Fixed-priority preemptive (auto)
 
 ## Memory leak
 - Cilk | Cilk scheduler (auto)
+- Tokio scheduler (auto)
 
 ## Race condition
 - scx_rusty (auto)
@@ -46,6 +48,8 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - SCHED_DEADLINE (auto)
 - Token bucket | TBF | Token Bucket Filter (auto)
 - CoDel | sch_codel | Controlled Delay (auto)
+- Two-level scheduling (auto)
+- 4BSD scheduler (auto)
 
 ## Heisenbug
 - Proportional-fair scheduling | PF scheduler (auto)
@@ -142,17 +146,20 @@ id: scheduling-algorithm · domain: os-systems · status: approved
 - BEAM scheduler (auto)
 - Tetris | Tetris scheduler (auto)
 - Interleaved polling with adaptive cycle time | IPACT (auto)
+- Drift plus penalty (auto)
+- DRM scheduler (auto)
 
 ## Bit Flip
 - Anticipatory scheduler | AS scheduler | Anticipatory I/O scheduler
   note: It deliberately left the disk idle for a few milliseconds after a read, betting the same process would soon ask for a nearby block, and this beat serving the next queued request; it was Linux's default I/O scheduler from 2.6.0 until CFQ replaced it in 2.6.18.
 
 ## Inbox
-- Drift plus penalty (suggested: heisenbug)
 - Top-nodes algorithm (suggested: heisenbug)
 - Leaky bucket (suggested: leak)
-- DRM scheduler (suggested: heisenbug)
-- 4BSD scheduler (suggested: race)
-- Tokio scheduler (suggested: leak)
 - Best-fit bin packing (suggested: race)
 - Bin-packing scheduling (suggested: race)
+- Activity selection problem (suggested: race)
+- Modified Due Date | Modified due-date scheduling heuristic (suggested: heisenbug)
+- z/OS Workload Manager | Workload Manager (suggested: race)
+- Aging (suggested: race)
+- Idle (suggested: race)

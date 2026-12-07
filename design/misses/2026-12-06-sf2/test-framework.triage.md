@@ -1,0 +1,790 @@
+# Missed-guess triage: test-framework.md (2026-12-06)
+
+## test-framework · Name a test framework
+
+- ABAP (×1): not an answer: ABAP is a programming language; its test framework is ABAP Unit.
+- ABAP Unit (×1): **to the Inbox** as ABAP Unit (race): ABAP Unit is the built-in unit test framework for SAP's ABAP language.
+- AJAX applications are supported, (×1): not an answer: This is a sentence fragment, not a test framework.
+- API (×1): not an answer: API is a generic term, not a named test framework.
+- ASPUnit (×1): **to the Inbox** as ASPUnit (heisenbug): ASPUnit is a unit testing framework for Classic ASP.
+- ASTUce (×1): not an answer: Unsure whether this is a real test framework.
+- ASTest (×1): not an answer: Unsure whether this is a real test framework.
+- ASUnit (×1): **to the Inbox** as ASUnit (heisenbug): ASUnit is a unit testing framework for ActionScript.
+- AUnit (×1): **to the Inbox** as AUnit (race): AUnit is AdaCore's unit testing framework for Ada.
+- AVA (×1): **to the Inbox** as AVA (leak): AVA is a JavaScript test runner.
+- About (×1): not an answer: About is a common word, not a test framework.
+- Acceptance test-driven development (×1): not an answer: This is a development methodology, not a tool or library.
+- AceUnit (×1): **to the Inbox** as AceUnit (heisenbug): AceUnit is a unit testing framework for C.
+- ActionScript (×1): not an answer: ActionScript is a programming language, not a test framework.
+- Actions (×1): not an answer: Actions is a generic word; GitHub Actions is a CI service, not a test framework.
+- Activity (×1): not an answer: Activity is a generic word, not a test framework.
+- AcuTest (×1): **to the Inbox** as Acutest (heisenbug): Acutest is a lightweight unit testing framework for C and C++.
+- Ada (×1): not an answer: Ada is a programming language, not a test framework.
+- AdaTEST 95 (×1): **to the Inbox** as AdaTEST 95 (heisenbug): AdaTEST 95 is a commercial testing tool for Ada.
+- Aeryn (×1): not an answer: Unsure whether this is a real test framework.
+- Agitar (×1): **to the Inbox** as Agitar (race): Agitar (AgitarOne) is a Java automated testing tool.
+- Ahven (×1): **to the Inbox** as Ahven (heisenbug): Ahven is a unit testing framework for Ada.
+- Aircrack-ng (×1): not an answer: Aircrack-ng is a Wi-Fi security tool, not a test framework.
+- Alcotest (×1): **to the Inbox** as Alcotest (race): Alcotest is a unit testing framework for OCaml.
+- All Features (×1): not an answer: This is a phrase, not a test framework.
+- Alsatian (×1): **to the Inbox** as Alsatian (leak): Alsatian is a TypeScript and JavaScript unit test framework.
+- AntUnit (×1): **to the Inbox** as AntUnit (race): AntUnit is an Apache Ant extension for unit testing build files.
+- Apache 2 (×1): not an answer: This is a web server version, not a test framework.
+- Apache 2.0 (×1): not an answer: This is a software license, not a test framework.
+- Apache Ant (×1): not an answer: Apache Ant is a build tool, not a test framework.
+- Apache Flex (×1): not an answer: Apache Flex is an SDK for building applications, not a test framework.
+- Apache Groovy (×1): not an answer: Apache Groovy is a programming language, not a test framework.
+- Apache License (×1): not an answer: This is a software license, not a test framework.
+- Apache-Test (×1): **to the Inbox** as Apache-Test (heisenbug): Apache-Test is a Perl framework for testing Apache HTTP server modules.
+- ApacheBench (×1): not an answer: ApacheBench is a benchmarking tool, not a framework for writing automated tests.
+- Appium (×1): **to the Inbox** as Appium (npe): Appium is a widely used framework for automating tests of mobile apps.
+- AppleScript (×1): not an answer: AppleScript is a scripting language, not a test framework.
+- Arquillian (×1): **to the Inbox** as Arquillian (leak): Arquillian is a Java framework for integration testing, including in containers.
+- Artillery (×1): **to the Inbox** as Artillery (leak): Artillery is a load and functional testing toolkit for running automated tests.
+- Artos (×1): not an answer: I cannot identify a known test framework by this name.
+- AsUnit (×1): already added to the Inbox earlier in this run: AsUnit is a unit testing framework for ActionScript.
+- AssertJ (×1): **to the Inbox** as AssertJ (leak): AssertJ is a Java library for fluent assertions used in automated tests.
+- Atata (×1): **to the Inbox** as Atata (heisenbug): Atata is a C# test automation framework built on Selenium.
+- Athena (×1): not an answer: Athena is an AWS query service, not a test framework.
+- Atoum (×1): **to the Inbox** as atoum (heisenbug): atoum is a unit testing framework for PHP.
+- AutoLISP (×1): not an answer: AutoLISP is a programming language, not a test framework.
+- Ava (×1): already added to the Inbox earlier in this run: AVA is a JavaScript test runner for Node.js and browsers.
+- Awesome CI (×1): not an answer: This is not a known test framework.
+- Awesome QA (×1): not an answer: This is not a known test framework.
+- BASIC (×1): not an answer: BASIC is a programming language, not a test framework.
+- BDD (×1): not an answer: BDD is a development methodology, not a named testing library or tool.
+- BDD-for-C (×1): **to the Inbox** as BDD-for-C (heisenbug): BDD-for-C is a small behaviour-driven test framework for C.
+- BPELUnit (×1): **to the Inbox** as BPELUnit (heisenbug): BPELUnit is a unit-testing framework for BPEL process definitions.
+- BSD (×1): not an answer: BSD is an operating system family, not a test framework.
+- Bacon (×1): **to the Inbox** as Bacon (race): Bacon is a small RSpec-style BDD testing library for Ruby.
+- Balder (×1): **to the Inbox** as Balder (heisenbug): Balder is a Python test framework with scenario and fixture support.
+- Bandit (×1): not an answer: The best-known Bandit is a Python security linter, not a test framework, and I am unsure of any other.
+- Bash (×1): not an answer: Bash is a shell, not a test framework (Bats is the Bash testing tool).
+- BeanTest (×1): not an answer: I cannot confirm a named testing library called BeanTest.
+- Behavior Driven Development (×1): not an answer: This is a methodology, not a named library or tool.
+- Behavior-driven development (×1): not an answer: This is a methodology, not a named library or tool.
+- Behaviour-driven development (×1): not an answer: This is a methodology, not a named library or tool.
+- BlazeMatter (×1): not an answer: BlazeMeter is a load-testing platform, not a framework for writing tests in a programming language.
+- Blog (×1): not an answer: A blog is not a test framework.
+- Boost (×1): not an answer: Boost is a C++ library collection; only its Boost.Test component is a test framework.
+- Branches (×1): not an answer: Branches is a version-control concept, not a test framework.
+- Breeze Test (×1): not an answer: I cannot confirm a test framework by this name.
+- BrowserStack (×1): not an answer: BrowserStack is a cloud testing service that runs tests, not a framework for writing them.
+- BugBug (×1): not an answer: BugBug is a low-code browser test recorder, not a programming-language test framework.
+- BugEye (×1): not an answer: I cannot confirm a test framework by this name.
+- Burp Suite (×1): not an answer: Burp Suite is a security-testing proxy, not a library for automated tests.
+- Business Process Execution Language (×1): not an answer: This is a workflow language, not a test framework.
+- Buster.JS (×1): **to the Inbox** as Buster.JS (heisenbug): Buster.JS is a JavaScript unit-testing framework.
+- Buttercup (×1): not an answer: Buttercup is a password manager, not a test framework.
+- C (×1): not an answer: C is a programming language, not a test framework.
+- C++ (×1): not an answer: A programming language, not a test framework.
+- CBDD (×1): not an answer: Not a test framework I can confidently identify.
+- CC Analyzer (×1): not an answer: A code-analysis tool, not a test framework.
+- CFUnit (×1): **to the Inbox** as CFUnit (race): A C unit-testing framework, though fairly obscure.
+- CHANGELOG.md (×1): not an answer: A documentation file, not a test framework.
+- CHEAT (×1): not an answer: Not a test framework I can confidently identify.
+- CLUnit (×1): **to the Inbox** as CLUnit (race): A Common Lisp unit-testing framework.
+- CMake (×1): not an answer: A build-system generator; its CTest component is the test runner, but CMake itself is not one.
+- COBOL (×1): not an answer: A programming language, not a test framework.
+- COBOLUnit (×1): **to the Inbox** as COBOLUnit (heisenbug): A unit-testing framework for COBOL programs.
+- CONTRIBUTING.md (×1): not an answer: A documentation file, not a test framework.
+- CPPOCL/test (×1): not an answer: Not a test framework I can identify.
+- CPUnit (×1): not an answer: Not a test framework I can confidently identify.
+- CTest (×1): **to the Inbox** as CTest (leak): CMake's test driver for running registered test suites.
+- CU (×1): not an answer: Not a test framework I can confidently identify.
+- CUT (×1): not an answer: Not a test framework I can confidently identify.
+- CUTE (×1): **to the Inbox** as CUTE (race): C++ Unit Testing Easier, a C++ test framework.
+- CUnitWin32 (×1): **to the Inbox** as CUnitWin32 (heisenbug): The Windows build and GUI runner for the CUnit C testing framework.
+- Cactus (×1): **to the Inbox** as Cactus (race): Apache Cactus, a framework for testing Java EE components in-container.
+- Canoo WebTest (×1): **to the Inbox** as Canoo WebTest (race): A Groovy-based web application testing tool.
+- Cantata++ (×1): **to the Inbox** as Cantata++ (heisenbug): A commercial C++ unit-testing tool from QA Systems.
+- Capybara (×1): **to the Inbox** as Capybara (leak): A Ruby acceptance-testing framework for web applications.
+- Caraya (×1): not an answer: Not a test framework I can confidently identify.
+- Casmine (×1): not an answer: A misspelling of Jasmine, not a distinct framework.
+- Catch or Catch2 (×1): the model's name 'Catch2' is already in the bank: Catch2 is a widely used C++ test framework.
+- Catsrunner (×1): not an answer: Not a known test framework.
+- Cedar (×1): not an answer: Cedar is an AWS authorization policy language, not a test framework.
+- CentiTF (×1): not an answer: Not a known test framework.
+- Certifications (×1): not an answer: A generic term, not a test framework.
+- Cg (×1): not an answer: Cg is a shading language, not a test framework.
+- Cgreen (×1): **to the Inbox** as Cgreen (heisenbug): Cgreen is a unit testing framework for C.
+- Chai (×1): **to the Inbox** as Chai (leak): Chai is a JavaScript assertion library widely used for writing tests with runners like Mocha.
+- Changelog (×1): not an answer: A changelog is a project document, not a test framework.
+- Checkbot (×1): not an answer: Checkbot is a link-checking tool, not a test framework.
+- Client-side (×1): not an answer: A generic architectural term, not a test framework.
+- Clojure (×1): not an answer: Clojure is a programming language, not a test framework.
+- Cmockery (×1): **to the Inbox** as CMockery (heisenbug): CMockery is a unit testing framework for C from Google.
+- Cobertura (×1): not an answer: Cobertura is a code coverage tool, not a test framework.
+- Code (×1): not an answer: A generic term, not a test framework.
+- Code Coverage (×1): not an answer: A testing metric, not a test framework.
+- Code of conduct (×1): not an answer: A community document, not a test framework.
+- CodeceptJS (×1): **to the Inbox** as CodeceptJS (race): CodeceptJS is a JavaScript end-to-end testing framework.
+- Codeception (×1): **to the Inbox** as Codeception (leak): Codeception is a PHP testing framework.
+- Codecov (×1): not an answer: Codecov is a coverage reporting service, not a test framework.
+- ColdFusion (×1): not an answer: ColdFusion is a programming language platform, not a test framework.
+- Common Lisp (×1): not an answer: Common Lisp is a programming language, not a test framework.
+- Community (×1): not an answer: A generic term, not a test framework.
+- Community Forum (×1): not an answer: A discussion venue, not a test framework.
+- Company About (×1): not an answer: A web page type, not a test framework.
+- Concordion (×1): **to the Inbox** as Concordion (race): Concordion is a Java framework for executable specification and acceptance testing.
+- Concutest (×1): not an answer: No test framework by this name is known to me.
+- Contact (×1): not an answer: A generic word, not a test framework.
+- Contributing (×1): not an answer: A generic word, not a test framework.
+- Coveralls (×1): not an answer: A code coverage reporting service, not a test framework.
+- CppTest (×1): **to the Inbox** as CppTest (race): A C++ unit testing framework from the CppTest project on SourceForge.
+- CppUnit (×1): **to the Inbox** as CppUnit (npe): A well-known C++ port of JUnit for unit testing.
+- CppUnitLite (×1): **to the Inbox** as CppUnitLite (heisenbug): A lightweight C++ unit test framework by Michael Feathers.
+- Cput (×1): not an answer: CPUT is an Intel sample utility toolkit, not a test framework.
+- Crosscheck (×1): not an answer: Unsure whether a test framework by this name exists.
+- Crotest (×1): not an answer: No test framework by this name is known to me.
+- Crystal (×1): not an answer: Crystal is a programming language, not a test framework.
+- Cucumber-JVM (×1): **to the Inbox** as Cucumber-JVM (leak): The Java/JVM implementation of the Cucumber BDD testing tool.
+- Cuppa (×1): **to the Inbox** as Cuppa (heisenbug): A BDD-style test framework for C++ (also a JavaScript variant).
+- Curl (×1): not an answer: curl is an HTTP transfer tool, not a test framework.
+- CurlUnit (×1): not an answer: Unsure whether a test framework by this name exists.
+- CuteX (×1): not an answer: No test framework by this name is known to me.
+- Cutter (×1): **to the Inbox** as Cutter (heisenbug): A C unit test framework built on GLib, from the Cutter project.
+- DBFit (×1): **to the Inbox** as DBFit (heisenbug): A database testing framework built on the Fit acceptance-testing model.
+- DFUnit (×1): **to the Inbox** as DFUnit (heisenbug): A unit testing framework for the D programming language.
+- DOH (×1): **to the Inbox** as DOH (race): Dojo Objective Harness, the JavaScript test framework from the Dojo Toolkit.
+- DUnit (×1): **to the Inbox** as DUnit (leak): A long-standing unit testing framework for Delphi.
+- DUnit2 (×1): **to the Inbox** as DUnit2 (heisenbug): An updated Delphi unit testing framework in the DUnit family.
+- DUnitX (×1): **to the Inbox** as DUnitX (heisenbug): A modern Delphi unit testing framework by Vincent Parrett.
+- DUnitm (×1): not an answer: No test framework by this name is known to me.
+- Dapp.tools (×1): **to the Inbox** as Dapp.tools (heisenbug): The Dapphub Ethereum toolkit, whose dapp test command runs Solidity tests.
+- Dart (×1): not an answer: Dart is a programming language, not a test framework; its test library is a separate package.
+- DataFlex (×1): not an answer: DataFlex is a database development language and is not a test framework.
+- Database (×1): not an answer: A generic category of software, not a named test framework.
+- Datadog (×1): not an answer: Datadog is a monitoring and observability service, not a test framework.
+- DbFit (×1): already added to the Inbox earlier in this run: DbFit is a FIT-based framework for writing and running database tests.
+- DbUnit (×1): **to the Inbox** as DbUnit (race): DbUnit is a Java extension of JUnit for database-driven testing.
+- DbUnit.NET (×1): **to the Inbox** as DbUnit.NET (heisenbug): DbUnit.NET is a .NET port of DbUnit for database testing.
+- Dell (×1): not an answer: Dell is a hardware company, not a test framework.
+- Dell Software (×1): not an answer: A software business unit of Dell, not a test framework.
+- Delphi (×1): not an answer: Delphi is a programming language and IDE; its test framework is DUnit, a separate tool.
+- Docs (×1): not an answer: A generic word for documentation, not a test framework.
+- Documentation (×1): not an answer: A generic category, not a test framework.
+- Dogelog Tester (×1): not an answer: Unable to confirm this as a named test framework.
+- Dojo (×1): not an answer: Dojo is a JavaScript toolkit; its test harness is DOH, not Dojo itself.
+- Domain specific language (×1): not an answer: A general concept in language design, not a test framework.
+- Domain-specific language (×1): not an answer: A general concept in language design, not a test framework.
+- ECBLUnit (×1): not an answer: Unable to confirm this as a named test framework.
+- ECMAScript (×1): not an answer: A language specification standard, not a test framework.
+- EUnit (×1): **to the Inbox** as EUnit (leak): EUnit is the unit testing framework for Erlang.
+- EasyMock (×1): **to the Inbox** as EasyMock (leak): EasyMock is a Java library for creating mock objects used in automated tests.
+- ElUnit (×1): not an answer: Unable to confirm this as a named test framework.
+- Elliott Management Corporation (×1): not an answer: An investment firm, not a test framework.
+- Emacs Lisp (×1): not an answer: A programming language, not a test framework (ERT is a separate tool).
+- Embarcadero Technologies (×1): not an answer: A software company, not a test framework.
+- EmbeddedUnit (×1): **to the Inbox** as EmbeddedUnit (heisenbug): EmbeddedUnit (embUnit) is a C unit testing framework for embedded systems.
+- Embunit (×1): **to the Inbox** as EmbUnit (leak): EmbUnit is a real C unit-testing framework aimed at embedded systems.
+- End-to-End (×1): not an answer: End-to-end is a testing approach, not a named tool or library.
+- Enhance JS (×1): not an answer: Unsure whether this is a specific named JavaScript test framework.
+- Enhance PHP (×1): not an answer: Unsure whether this is a specific named PHP test framework.
+- Enterprises (×1): not an answer: Not a testing tool or library.
+- Epic (×1): not an answer: Not a test framework; Epic is a game studio and an EHR vendor.
+- Erlang (×1): not an answer: Erlang is a programming language, not a test framework (its unit-test library is EUnit).
+- ErrorUnit (×1): not an answer: No known test framework by this name.
+- Espresso (×1): **to the Inbox** as Espresso (npe): Espresso is Google's widely used Android UI testing framework.
+- EtlUnit (×1): not an answer: No known test framework by this name.
+- EvoSuite (×1): **to the Inbox** as EvoSuite (race): EvoSuite is a research tool that automatically generates Java unit tests.
+- ExcelVbaUnit (×1): not an answer: Unsure whether this is a specific named test framework.
+- Exercisix (×1): not an answer: No known test framework by this name.
+- Expectations (×1): not an answer: Unsure whether this is a specific named test library.
+- Experitest (×1): **to the Inbox** as Experitest (race): Experitest is a commercial platform (SeeTest) for automated mobile and web testing.
+- FCTX (×1): not an answer: Unsure whether this is a specific named test framework.
+- FORT (×1): not an answer: Unsure whether this is a specific named test framework.
+- FPCUnit (×1): **to the Inbox** as FPCUnit (race): FPCUnit is the xUnit-style unit-testing framework bundled with Free Pascal.
+- FPTest (×1): not an answer: Unsure whether this is a specific named test framework.
+- FRUIT (×1): **to the Inbox** as FRUIT (race): FRUIT is a unit-testing framework for Fortran.
+- FReT (×1): not an answer: Unsure whether this is a specific named test framework.
+- FUTS (×1): not an answer: Unsure whether this is a specific named test framework.
+- FUnit (×1): not an answer: Unsure whether this is a specific named test framework.
+- FakeIt (×1): **to the Inbox** as FakeIt (race): FakeIt is a C++ mocking library used to write automated unit tests.
+- FireUnit (×1): **to the Inbox** as FireUnit (heisenbug): FireUnit was a Firebug extension for unit-testing JavaScript in the browser.
+- Firebug (×1): not an answer: Firebug is a Firefox debugging extension, not a test framework.
+- FitNesse (×1): **to the Inbox** as FitNesse (leak): FitNesse is a wiki-based acceptance testing framework.
+- FiveAM (×1): **to the Inbox** as FiveAM (race): FiveAM is a unit testing framework for Common Lisp.
+- Fixie (×1): not an answer: Unsure whether Fixie is a named test framework.
+- Fixtures (×1): not an answer: Fixtures is a general testing concept, not a named library or tool.
+- FlexUni (×1): **to the Inbox** as FlexUnit (race): Likely a misspelling of FlexUnit, the ActionScript/Flex unit testing framework.
+- FlexUnit 4 (×1): the model's name 'FlexUnit' is **in the Inbox only: still rejected in play**: FlexUnit 4 is a version of the ActionScript/Flex unit testing framework.
+- Fluint (×1): not an answer: Unsure whether Fluint is a named test framework.
+- Foq (×1): **to the Inbox** as Foq (heisenbug): Foq is a mocking library for F#, used in writing unit tests.
+- Foresight (×1): not an answer: Not a test framework I can identify.
+- Fortran (×1): not an answer: Fortran is a programming language, not a test framework.
+- Foundry (×1): **to the Inbox** as Foundry (race): Foundry is an Ethereum toolkit whose Forge runner writes and runs Solidity tests.
+- FoxUnit (×1): **to the Inbox** as FoxUnit (heisenbug): FoxUnit is a unit testing framework for XSLT and XQuery.
+- Free Pascal (×1): not an answer: Free Pascal is a compiler, not a test framework.
+- Fructose (×1): not an answer: Unsure whether Fructose is a named test framework.
+- FsCheck (×1): **to the Inbox** as FsCheck (heisenbug): FsCheck is a property-based testing library for F#.
+- FsMocks (×1): not an answer: Unsure whether FsMocks is a named test framework.
+- FsTest (×1): not an answer: Unsure whether FsTest is a named test framework.
+- FsUnit (×1): **to the Inbox** as FsUnit (heisenbug): FsUnit is an F# library for writing unit test assertions, built on NUnit.
+- Ftnunit (×1): **to the Inbox** as FTNUnit (heisenbug): FTNUnit is a unit testing framework for Fortran.
+- Fuzzing (×1): not an answer: Fuzzing is a testing technique, not a named tool or library.
+- GCBLUnit (×1): not an answer: Unsure whether GCBLUnit is a named test framework.
+- GHUnit (×1): **to the Inbox** as GHUnit (race): GHUnit is a unit testing framework for Objective-C and iOS.
+- GLib (×1): not an answer: GLib is a general-purpose C utility library, not a test framework on its own.
+- GLib Testing (×1): **to the Inbox** as GLib Testing (race): GLib Testing is the unit testing framework bundled with GLib.
+- GNOME (×1): not an answer: A desktop environment, not a test framework.
+- GNU General Public License (×1): not an answer: A software license, not a test framework.
+- GNU Octave (×1): not an answer: A numerical computing language, not a test framework.
+- GUnit (×1): **to the Inbox** as GUnit (heisenbug): A Google Web Toolkit unit testing framework.
+- Gallio (×1): **to the Inbox** as Gallio (race): A .NET test automation platform that hosts MbUnit and other test frameworks.
+- Ganache (×1): not an answer: A local Ethereum blockchain, not a test framework.
+- Gatling (×1): **to the Inbox** as Gatling (leak): A load and performance testing tool with tests written in Scala or Java.
+- Gherkin (×1): not an answer: A specification language for behaviour-driven development, not a test runner.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a test framework.
+- GitHub Status (×1): not an answer: A service status page, not a test framework.
+- Gmock (×1): **to the Inbox** as gMock (npe): Google's C++ mocking library, used to write tests.
+- Go (×1): not an answer: A programming language, not a test framework, though it ships a built-in testing package.
+- GoConvey (×1): **to the Inbox** as GoConvey (race): A Go testing framework with a web UI and BDD-style syntax.
+- Google (×1): not an answer: A company, not a test framework.
+- Google C++ Mocking Framework (×1): the model's name 'gMock' is **in the Inbox only: still rejected in play**: The full name of Google's C++ mocking library, gMock.
+- Google Guice (×1): not an answer: A dependency injection framework, not a test framework.
+- Government (×1): not an answer: Not a software test framework.
+- Grafana K6 (×1): **to the Inbox** as k6 (leak): A load testing tool with tests written in JavaScript.
+- GrandTestAuto (×1): not an answer: Unsure whether this is a real named test framework.
+- Green (×1): **to the Inbox** as green (race): A test runner for Python's unittest framework.
+- GroboUtils (×1): **to the Inbox** as GroboUtils (heisenbug): A Java testing utility library, including multithreaded test support.
+- HEUTE (×1): not an answer: German for 'today', not a test framework.
+- HTTP request (×1): not an answer: A network protocol message, not a test framework.
+- HUnit-Plus (×1): **to the Inbox** as HUnit-Plus (heisenbug): An extension to HUnit, the Haskell unit testing framework.
+- Hamcrest (×1): **to the Inbox** as Hamcrest (npe): A matcher library widely used for assertions in Java and other test suites.
+- Hammocking (×1): not an answer: Not a named testing library or tool.
+- Hardhat (×1): not an answer: Primarily an Ethereum development environment, not a test framework.
+- Haskell (×1): not an answer: A programming language, not a testing tool.
+- HavaRunner (×1): not an answer: Not a recognised testing tool.
+- Haxe (×1): not an answer: A programming language, not a testing tool.
+- Healthcare (×1): not an answer: Not a software testing tool.
+- Hestia (×1): not an answer: Not a recognised testing tool.
+- High-Level Shader Language (×1): not an answer: A shading language for graphics, not a testing tool.
+- Hippomocks (×1): **to the Inbox** as Hippomocks (heisenbug): A C++ mock-object library used for writing unit tests.
+- HtmlUnit (×1): **to the Inbox** as HtmlUnit (race): A headless Java browser library widely used for automated web testing.
+- HttpUnit (×1): **to the Inbox** as HttpUnit (race): A Java library for automated testing of web applications.
+- IBM mainframe (×1): not an answer: A hardware platform, not a testing tool.
+- IDL (×1): not an answer: Interface Definition Language or Interactive Data Language, neither a testing tool.
+- IEUnit (×1): not an answer: Unsure whether this is a recognised testing framework.
+- IGOR Pro (×1): not an answer: Scientific data analysis software, not a testing tool.
+- IdMUnit (×1): not an answer: Unsure whether this is a recognised testing framework.
+- Igloo (×1): **to the Inbox** as Igloo (heisenbug): A C++ BDD testing framework for writing and running tests.
+- Insights (×1): not an answer: Not a named testing tool.
+- InstaCoverage (×1): not an answer: Not a recognised testing tool.
+- Instancio (×1): not an answer: A test data generator rather than a test framework, and unsure.
+- Instinct (×1): not an answer: Not a named testing tool.
+- Integrations (×1): not an answer: A generic word, not a testing tool.
+- Issues (×1): not an answer: A generic word, not a testing tool.
+- Istanbul/nyc (×1): not an answer: Code coverage tools for JavaScript, not test frameworks.
+- J3Unit (×1): **to the Inbox** as J3Unit (heisenbug): A unit testing framework for Java ME, in the JUnit style.
+- JBehave (×1): **to the Inbox** as JBehave (leak): A real Java BDD framework for writing and running behaviour-driven tests.
+- JDave (×1): **to the Inbox** as JDave (race): A real Java BDD framework that extends JUnit-style testing with behaviour specs.
+- JExample (×1): not an answer: Not confidently a known named test framework, so treated as unsure.
+- JGiven (×1): **to the Inbox** as JGiven (race): A real Java BDD testing library that structures tests as given/when/then steps.
+- JMeter (×1): **to the Inbox** as JMeter (leak): Apache JMeter is a real named tool for writing and running (load and functional) automated tests.
+- JMock (×1): **to the Inbox** as JMock (leak): A real Java mocking library used to write unit tests.
+- JMockit (×1): **to the Inbox** as JMockit (race): A real Java testing toolkit for mocking and writing unit tests.
+- JRuby (×1): not an answer: A Ruby implementation on the JVM, not a test framework.
+- JSNUnit (×1): not an answer: Not confidently a known named test framework, so treated as unsure.
+- JSSpec (×1): **to the Inbox** as JSSpec (heisenbug): A real JavaScript BDD-style testing framework.
+- JSTest (×1): not an answer: Too generic to confidently identify a single named framework, so treated as unsure.
+- JSTest.NET (×1): **to the Inbox** as JSTest.NET (heisenbug): A real JavaScript unit testing framework for .NET.
+- JSUS (×1): not an answer: A JavaScript utility library, not a test framework.
+- JSUnit (×1): **to the Inbox** as JSUnit (leak): A real JavaScript unit testing framework in the xUnit family.
+- JSpec (×1): **to the Inbox** as JSpec (race): A real JavaScript BDD testing framework.
+- JUnitEE (×1): **to the Inbox** as JUnitEE (heisenbug): A real JUnit extension for testing Java EE components.
+- JWalk (×1): **to the Inbox** as JWalk (heisenbug): A real Java tool for lazy, systematic unit testing.
+- JasUnit (×1): not an answer: Not confidently a known named test framework, so treated as unsure.
+- Java (×1): not an answer: A programming language, not a test framework.
+- Java Server-Side Testing framework (×1): not an answer: A generic description rather than a recognised framework name.
+- JavaScript (×1): not an answer: A programming language, not a test framework.
+- Jmeter (×1): already added to the Inbox earlier in this run: Apache JMeter is a real named tool for writing and running automated tests; this is a spelling variant.
+- Jnario (×1): **to the Inbox** as Jnario (race): A real BDD-style specification framework for Java and Xtend.
+- John-the-ripper (×1): not an answer: A password-cracking tool, not a test framework.
+- Js-test-driver (×1): **to the Inbox** as JsTestDriver (leak): A real Google tool for running JavaScript unit tests across browsers.
+- Js-test-runner (×1): not an answer: A generic descriptive phrase, not a specific named test framework.
+- JsonSchema (×1): not an answer: A JSON validation format or schema concept, not a test framework.
+- Jtest (×1): **to the Inbox** as Jtest (leak): Parasoft Jtest is a commercial Java unit testing tool.
+- Jukito (×1): **to the Inbox** as Jukito (race): Jukito is a Java testing framework combining JUnit and Guice.
+- Kahlan (×1): **to the Inbox** as Kahlan (race): Kahlan is a PHP BDD testing framework.
+- Kali Linux (×1): not an answer: A Linux distribution for security testing, not a test framework.
+- Kaputt (×1): not an answer: Unsure whether this is a real test framework.
+- Karate (×1): **to the Inbox** as Karate (leak): Karate is an open-source DSL-based API test automation framework.
+- Karma (×1): **to the Inbox** as Karma (npe): Karma is a widely used JavaScript test runner.
+- Katalon Studio (×1): **to the Inbox** as Katalon Studio (leak): Katalon Studio is a test automation tool for web, API, and mobile testing.
+- Kiwi (×1): not an answer: Kiwi TCMS is a test case management system, not a test framework.
+- L-Unit (×1): **to the Inbox** as Lunit (race): Lunit is a unit testing framework for Lua, and this is a likely spelling of it.
+- LGPL (×1): not an answer: A software license, not a test framework.
+- LIFT (×1): not an answer: Unsure whether this is a real test framework.
+- LaTeX (×1): not an answer: A document typesetting system, not a test framework.
+- LabVIEW (×1): not an answer: A visual programming environment, not a test framework by itself.
+- LabVIEW Unit Test Framework (×1): **to the Inbox** as LabVIEW Unit Test Framework (heisenbug): NI's built-in unit testing framework for LabVIEW.
+- LambdaTest (×1): **to the Inbox** as LambdaTest (leak): LambdaTest is a cloud platform for running automated browser and app tests.
+- Lasso (×1): not an answer: A web application language, not a test framework.
+- Legland's MUnit (×1): not an answer: Unsure whether this is a real test framework.
+- Lens (×1): not an answer: A Kubernetes IDE, not a test framework.
+- LibU (×1): not an answer: Unsure whether this is a real test framework.
+- License (×1): not an answer: A generic term for software licensing, not a test framework.
+- LightBDD (×1): **to the Inbox** as LightBDD (heisenbug): LightBDD is a .NET behaviour-driven development testing framework.
+- Lighttest (×1): not an answer: Unsure whether this is a real test framework.
+- Lime (×1): not an answer: Lime is not a test framework.
+- Lisp (×1): not an answer: Lisp is a programming language, not a test framework.
+- List of GUI testing tools (×1): not an answer: This is a generic category phrase, not a named tool.
+- LoadUI (×1): not an answer: LoadUI is a GUI-driven load-testing tool, not a library for writing tests in a programming language.
+- Locust (×1): **to the Inbox** as Locust (leak): Locust is a Python load-testing framework whose tests are written as Python code.
+- Logtalk (×1): not an answer: Logtalk is a logic programming language, not a test framework.
+- Lua (×1): not an answer: Lua is a programming language, not a test framework.
+- LuaUnit (×1): **to the Inbox** as LuaUnit (race): LuaUnit is a unit-testing framework for the Lua language.
+- Lucee (×1): not an answer: Lucee is a CFML server engine, not a test framework.
+- MATLAB (×1): not an answer: MATLAB is a programming environment, not a test framework.
+- MATLAB xUnit Test Framework (×1): **to the Inbox** as MATLAB xUnit Test Framework (heisenbug): This is a real xUnit-style unit-testing framework for MATLAB by Steve Eddins.
+- MGunit (×1): not an answer: I am not confident this is a real named test framework.
+- MIT (×1): not an answer: MIT is a software license, not a test framework.
+- MOxUnit (×1): **to the Inbox** as MOxUnit (heisenbug): MOxUnit is an xUnit-style unit-testing framework for MATLAB and GNU Octave.
+- MPL (×1): not an answer: MPL usually refers to the Mozilla Public License, not a test framework.
+- MXUnit (×1): **to the Inbox** as MXUnit (race): MXUnit is a unit-testing framework for ColdFusion (CFML).
+- Maestro (×1): not an answer: Maestro is a mobile UI testing tool whose tests are written in YAML, not a programming language.
+- Manage cookies (×1): not an answer: This is a browser feature, not a test framework.
+- Manufacturing (×1): not an answer: This is an unrelated word, not a test framework.
+- MbUnit (×1): **to the Inbox** as MbUnit (leak): MbUnit is a unit-testing framework for .NET.
+- MetaSploit (×1): not an answer: Metasploit is a penetration-testing framework, not a programming test framework.
+- Microsoft Unit Testing Framework for C++ (×1): **to the Inbox** as Microsoft Unit Testing Framework for C++ (race): This is Microsoft's C++ unit-testing framework shipped with Visual Studio.
+- Midje (×1): **to the Inbox** as Midje (race): Midje is a testing framework for Clojure.
+- Mimicc (×1): not an answer: I know of no test framework by this name.
+- MinUnit (×1): **to the Inbox** as MinUnit (heisenbug): MinUnit is a minimal C unit-testing macro pattern from a well-known article.
+- Mock object (×1): not an answer: A generic concept (test double), not a named library or tool.
+- MockBox (×1): **to the Inbox** as MockBox (heisenbug): A mocking and stubbing library for CFML, part of the ColdBox ecosystem and used with TestBox.
+- Mockator (×1): not an answer: Not confidently identified as a named testing library or tool.
+- Mockito (×1): **to the Inbox** as Mockito (npe): A widely used Java mocking framework for writing unit tests.
+- Mockrunner (×1): **to the Inbox** as Mockrunner (heisenbug): A Java mock library for testing J2EE components such as servlets and JDBC code.
+- Mocks (×1): not an answer: A generic plural term, not a named library or tool.
+- Moose (×1): not an answer: A Perl object system, not a test framework.
+- Moq (×1): **to the Inbox** as Moq (leak): A popular .NET mocking library for unit testing.
+- Mut (×1): not an answer: Not confidently identified as a named testing tool.
+- MySQL (×1): not an answer: A database management system, not a testing tool.
+- MyTAP (×1): **to the Inbox** as MyTAP (heisenbug): A C unit-testing library using TAP output, built for testing MySQL code.
+- NBi (×1): **to the Inbox** as NBi (heisenbug): A .NET testing framework for business intelligence and data warehouse tests.
+- NET (×1): not an answer: Ambiguous; refers to the .NET platform, not a testing tool.
+- NFluent (×1): **to the Inbox** as NFluent (heisenbug): A .NET fluent assertion library used in automated tests.
+- NMate (×1): not an answer: Not confidently identified as a named testing tool.
+- NUTester (×1): not an answer: Not confidently identified as a named testing tool.
+- NUnitAsp (×1): **to the Inbox** as NUnitAsp (heisenbug): A testing extension for ASP.NET pages built on NUnit.
+- Nala (×1): **to the Inbox** as Nala (heisenbug): A Python test framework with a focus on acceptance and integration testing.
+- Name (×1): not an answer: Not a named testing library or tool.
+- NanoCppUnit (×1): **to the Inbox** as NanoCppUnit (heisenbug): A small C++ unit-testing framework.
+- NaturalSpec (×1): **to the Inbox** as NaturalSpec (heisenbug): A Java testing framework that uses readable, specification-style test definitions.
+- Needle (×1): not an answer: A dependency injection framework for Swift, not a test framework.
+- NetSparker (×1): not an answer: A web application security scanner, not a test framework.
+- Nette Tester (×1): **to the Inbox** as Nette Tester (race): A PHP testing framework from the Nette project.
+- Nikto (×1): not an answer: A web server vulnerability scanner, not a test framework.
+- Nmap (×1): not an answer: A network scanner, not a test framework.
+- Nodeunit (×1): **to the Inbox** as Nodeunit (race): A historical JavaScript unit-testing framework for Node.js.
+- Nonprofits (×1): not an answer: Organizations, not a test framework.
+- Notifications (×1): not an answer: A general concept, not a test framework.
+- NovaProva (×1): **to the Inbox** as NovaProva (heisenbug): A C/C++ unit-testing framework.
+- Nuclear.Test (×1): not an answer: Not a test framework I can identify.
+- NullUnit (×1): not an answer: Not a test framework I can identify.
+- OAKUT (×1): not an answer: Not a test framework I can identify.
+- OCUnit (×1): **to the Inbox** as OCUnit (race): A historical Objective-C unit-testing framework for Apple platforms.
+- OCaml (×1): not an answer: A programming language, not a test framework.
+- OEUnit (×1): not an answer: Not a test framework I can identify.
+- OOP (×1): not an answer: A programming paradigm, not a test framework.
+- OUnit (×1): **to the Inbox** as OUnit (heisenbug): An OCaml unit-testing framework.
+- ObjcUnit (×1): not an answer: Not a test framework I can identify.
+- Object Pascal (×1): not an answer: A programming language, not a test framework.
+- Objective-C (×1): not an answer: A programming language, not a test framework.
+- OnionTest (×1): not an answer: Not a test framework I can identify.
+- OpenEdge Advanced Business Language (×1): not an answer: A programming language, not a test framework.
+- OpenPojo (×1): **to the Inbox** as OpenPojo (heisenbug): A Java library for testing POJOs, used alongside other test frameworks.
+- Opmock (×1): not an answer: Not a test framework I can identify.
+- Oscar (×1): not an answer: Not a test framework I can identify.
+- Other (×1): not an answer: Not a named test framework.
+- Overeasy (×1): not an answer: Not a test framework I can identify.
+- PBUnit (×1): not an answer: Not a test framework I can identify.
+- PFUnit (×1): **to the Inbox** as pFUnit (heisenbug): A Fortran unit-testing framework.
+- PGUnit (×1): **to the Inbox** as PGUnit (heisenbug): A PostgreSQL unit-testing framework historically hosted on pgFoundry.
+- PGtools (×1): not an answer: A generic name for PostgreSQL utilities, not a named test framework.
+- PHP (×1): not an answer: A programming language, not a test framework.
+- PHP Unit Testing Framework (×1): the model's name 'PHPUnit' is already in the bank: A descriptive phrase for PHPUnit, the standard PHP unit-testing framework.
+- PHPSpec (×1): **to the Inbox** as PHPSpec (leak): A behaviour-driven development testing framework for PHP.
+- PL/SQL (×1): not an answer: Oracle's procedural database language, not a test framework.
+- PL/SQL Unit Testing for Oracle (×1): **to the Inbox** as utPLSQL (heisenbug): The open-source unit-testing framework for PL/SQL, described by this phrase.
+- PRUnit (×1): **to the Inbox** as PRUnit (heisenbug): A unit-testing framework for the Progress 4GL/OpenEdge ABL language.
+- Pa11y (×1): **to the Inbox** as Pa11y (race): An automated accessibility testing tool scriptable from JavaScript.
+- Pact (×1): **to the Inbox** as Pact (leak): A consumer-driven contract testing framework with libraries in many languages.
+- ParrotOS (×1): not an answer: A Linux distribution, not a test framework.
+- Partners (×1): not an answer: Not a testing tool or framework.
+- Perl (×1): not an answer: A programming language, not a test framework.
+- Pest (×1): **to the Inbox** as Pest (leak): A PHP testing framework built on PHPUnit with an expressive syntax.
+- Pex (×1): **to the Inbox** as Pex (heisenbug): Microsoft's parameterized unit test generation tool for .NET, later part of IntelliTest.
+- PhpInlineTest (×1): not an answer: Unsure it is a recognised named PHP testing tool.
+- Phpstan (×1): not an answer: A static analyser for PHP, not a test framework.
+- PicoTest (×1): **to the Inbox** as PicoTest (heisenbug): A small C unit-testing library.
+- Pitest (×1): not an answer: A mutation-testing tool that evaluates tests rather than a framework for writing and running them.
+- PlUnit (×1): **to the Inbox** as plunit (leak): SWI-Prolog's built-in unit-testing library.
+- PostgreSQL (×1): not an answer: A database system, not a test framework.
+- PowerBuilder (×1): not an answer: A development environment and language, not a test framework.
+- PowerMock (×1): **to the Inbox** as PowerMock (race): A Java framework that extends mocking libraries for use in unit tests.
+- PowerShell (×1): not an answer: A shell and scripting language, not a test framework.
+- Pricing (×1): not an answer: Not a testing tool or framework.
+- Privacy (×1): not an answer: A privacy concept, not a test framework.
+- Projects (×1): not an answer: A generic word, not a test framework.
+- Prolog (×1): not an answer: A programming language, not a test framework.
+- Psalm (×1): not an answer: A PHP static analysis tool, not a test framework.
+- Pull requests (×1): not an answer: A version-control workflow, not a test framework.
+- Puppet (×1): not an answer: A configuration management tool, not a test framework.
+- Puppeteer (×1): not an answer: A browser automation library, not primarily a test framework.
+- Puppetry (×1): not an answer: A general term, not a test framework.
+- Python (×1): not an answer: A programming language, not a test framework.
+- QtTest (×1): **to the Inbox** as QtTest (race): The unit testing module shipped with the Qt framework.
+- Query language (×1): not an answer: A category of languages, not a test framework.
+- Quest Software (×1): not an answer: A company name, not a test framework.
+- Quick (×1): **to the Inbox** as Quick (race): A BDD testing framework for Swift and Objective-C.
+- QuickCheck++ (×1): **to the Inbox** as QuickCheck++ (heisenbug): A C++ port of QuickCheck for property-based testing.
+- QuickTest (×1): **to the Inbox** as QuickTest Professional (race): A commercial automated functional testing tool, now UFT.
+- QuickUnit.net (×1): not an answer: Not confidently a known .NET test framework.
+- R (×1): not an answer: A programming language, not a test framework.
+- RBUnit (×1): not an answer: Not confidently a known test framework.
+- RCUNIT (×1): not an answer: Not confidently a known test framework.
+- README.md (×1): not an answer: A documentation file, not a test framework.
+- RITEway (×1): **to the Inbox** as RITEway (heisenbug): A JavaScript assertion library and test framework.
+- RPGUnit (×1): **to the Inbox** as RPGUnit (heisenbug): A unit testing framework for ILE RPG.
+- RT (×1): not an answer: Not a test framework; RT is Request Tracker.
+- RTRT (×1): not an answer: Not confidently a known test framework.
+- RUnit (×1): **to the Inbox** as RUnit (leak): A unit testing framework for the R language.
+- Racket (×1): not an answer: Racket is a programming language; its test library, RackUnit, is the test framework.
+- Railo (×1): not an answer: Railo is a CFML server engine, not a testing tool.
+- Randoop (×1): **to the Inbox** as Randoop (leak): Randoop is a tool that generates and runs unit tests for Java and .NET.
+- Randoop.NET (×1): **to the Inbox** as Randoop.NET (heisenbug): Randoop.NET is the .NET version of Randoop, a random unit test generator.
+- ReSharper (×1): not an answer: ReSharper is primarily a refactoring and code-quality tool for .NET, though it includes a test runner.
+- Readme (×1): not an answer: A README is a documentation file, not a testing tool.
+- ReadyAPI (×1): **to the Inbox** as ReadyAPI (leak): ReadyAPI is SmartBear's commercial tool for writing and running automated API and functional tests.
+- Rebol (×1): not an answer: Rebol is a programming language.
+- Reflex Unit (×1): not an answer: I am unsure this is a known testing framework.
+- Rehersal (×1): not an answer: This is a misspelling of 'rehearsal', not a named testing tool.
+- Reload (×1): not an answer: Reload is a generic term, not a testing framework.
+- Resource center (×1): not an answer: A resource center is not a testing tool.
+- RestAssured (×1): **to the Inbox** as REST Assured (leak): REST Assured is a Java library for writing and running automated tests of REST APIs.
+- RestQA (×1): not an answer: I am unsure this is a known testing tool.
+- Rexo (×1): not an answer: I do not recognise this as a testing tool.
+- RhUnit (×1): not an answer: I am unsure this is a known testing framework.
+- Rhino (×1): not an answer: Rhino is a JavaScript engine, not a testing tool.
+- Rhino Mocks (×1): **to the Inbox** as Rhino Mocks (race): Rhino Mocks is a .NET mocking library used for writing unit tests.
+- RhinoUnit (×1): not an answer: I am unsure this is a known testing framework.
+- Roaster (×1): not an answer: Roaster is a Java source parsing and generation library, not a testing tool.
+- Robolectric (×1): **to the Inbox** as Robolectric (npe): Robolectric is an Android unit testing framework that runs tests on the JVM.
+- Robotium (×1): **to the Inbox** as Robotium (race): Robotium is an Android UI testing framework.
+- Roundup (×1): not an answer: Roundup is best known as an issue tracker, not a testing framework.
+- Rspec-puppet (×1): **to the Inbox** as rspec-puppet (heisenbug): rspec-puppet is an RSpec extension for testing Puppet manifests.
+- Ruby (×1): not an answer: Ruby is a programming language; its test framework is Test::Unit or RSpec, not Ruby itself.
+- Runit (×1): not an answer: Runit is an init system and service supervisor, not a test framework.
+- SAS (×1): not an answer: SAS is a statistical analysis software suite, not a test framework.
+- SASUnit (×1): **to the Inbox** as SASUnit (leak): SASUnit is a unit-testing framework for SAS programs.
+- SCLUnit (×1): not an answer: Not confident that a named SCLUnit test framework exists, so not accepted.
+- SOAtest (×1): **to the Inbox** as SOAtest (leak): SOAtest is Parasoft's commercial tool for automated API and functional testing.
+- SQL (×1): not an answer: SQL is a query language, not a test framework.
+- SQL Developer (×1): not an answer: Oracle SQL Developer is a database IDE, not a test framework.
+- SQLUnit (×1): not an answer: Not confident that a named SQLUnit test framework exists, so not accepted.
+- SRFI-64 (×1): **to the Inbox** as SRFI-64 (race): SRFI 64 is the Scheme standard API for writing and running test suites.
+- STK/Unit (×1): not an answer: Not confident that a named STK/Unit test framework exists, so not accepted.
+- STRIDE (×1): not an answer: STRIDE is a threat-modeling method, not a test framework.
+- SUnit (×1): **to the Inbox** as SUnit (npe): SUnit is the Smalltalk unit-testing framework that inspired the xUnit family.
+- SVUnit (×1): **to the Inbox** as SVUnit (race): SVUnit is a unit-testing framework for SystemVerilog.
+- SafetyNet (×1): not an answer: SafetyNet is an Android device attestation API, not a test framework.
+- Sahi (×1): **to the Inbox** as Sahi (leak): Sahi is an open-source browser automation and web testing tool.
+- ScUnit (×1): not an answer: Not confident that a named ScUnit test framework exists, so not accepted.
+- Scala (×1): not an answer: Scala is a programming language, not a test framework.
+- Scala.js (×1): not an answer: Scala.js is a Scala-to-JavaScript compiler, not a test framework.
+- ScalaCheck (×1): **to the Inbox** as ScalaCheck (leak): ScalaCheck is a property-based testing library for Scala.
+- Scheme (×1): not an answer: Scheme is a programming language, not a test framework.
+- SchemeUnit (×1): **to the Inbox** as SchemeUnit (race): SchemeUnit is a unit-testing framework for Racket and Scheme.
+- Scilab (×1): not an answer: Scilab is a numerical computing environment, not a test framework.
+- Scilab test_run (×1): **to the Inbox** as test_run (heisenbug): test_run is Scilab's built-in function for running its unit test suites.
+- SeaTest (×1): **to the Inbox** as SeaTest (leak): SeaTest is a lightweight unit-testing framework for C.
+- Security (×1): not an answer: Security is a general concept, not a named test framework.
+- Security policy (×1): not an answer: A security policy document, not a testing tool.
+- Selenium (×1): **to the Inbox** as Selenium (npe): Widely used browser-automation tool for writing and running automated web tests.
+- Server-side (×1): not an answer: A general architecture term, not a named testing tool.
+- ShUnit (×1): **to the Inbox** as ShUnit (leak): A unit-testing framework for shell scripts.
+- Shell (×1): not an answer: A command-line interface, not a test framework.
+- ShortCUT (×1): not an answer: Not a known testing framework.
+- Should DSL (×1): not an answer: A assertion style, not a named test framework.
+- Shoulda (×1): **to the Inbox** as Shoulda (leak): A Ruby testing library that extends Test::Unit with a BDD-style syntax.
+- SilkTest (×1): **to the Inbox** as SilkTest (leak): A commercial automated functional testing tool from Borland, later Micro Focus.
+- SimpleTest (×1): **to the Inbox** as SimpleTest (leak): A historical PHP unit testing framework.
+- SimplyVBUnit (×1): **to the Inbox** as SimplyVBUnit (race): A unit-testing framework for Visual Basic .NET.
+- Simulink (×1): not an answer: A MATLAB modelling and simulation environment, not a test framework.
+- Simulink Test (×1): **to the Inbox** as Simulink Test (race): MathWorks' product for writing and running automated tests of Simulink models.
+- Sinon.js (×1): **to the Inbox** as Sinon.js (leak): A JavaScript library for spies, stubs and mocks used when writing automated tests.
+- Skip to content (×1): not an answer: A web accessibility link, not a testing tool.
+- Slacker (×1): not an answer: Not a known testing framework.
+- Sleipnir (×1): not an answer: Not a known testing framework.
+- Smalltalk (×1): not an answer: A programming language, not a test framework (its xUnit framework is SUnit).
+- Smarttester (×1): not an answer: Not a known testing framework.
+- SnapTest (×1): not an answer: Not a known testing framework I can confirm.
+- SoapUI (×1): **to the Inbox** as SoapUI (leak): A tool for functional and load testing of SOAP and REST web services.
+- Specification by example (×1): not an answer: A collaborative practice, not a named testing tool.
+- Speclj (×1): **to the Inbox** as Speclj (heisenbug): A behaviour-driven testing framework for Clojure.
+- Specta (×1): **to the Inbox** as Specta (heisenbug): A behaviour-driven testing framework for Objective-C and Swift.
+- Specter (×1): not an answer: A Clojure library for navigating and transforming data, not testing.
+- Spock (×1): **to the Inbox** as Spock (npe): Spock is a well-known testing and specification framework for Groovy and Java.
+- SpryTest (×1): **to the Inbox** as SpryTest (heisenbug): SpryTest is a commercial unit testing tool for C and C++ from Sprysoft.
+- Sput (×1): **to the Inbox** as Sput (heisenbug): Sput is a small single-header unit testing framework for C.
+- Squish (×1): **to the Inbox** as Squish (race): Squish is froglogic's GUI test automation tool, scriptable in several programming languages.
+- Startups (×1): not an answer: Not a testing tool or framework.
+- Status (×1): not an answer: A generic word, not a named test framework.
+- Suitest (×1): **to the Inbox** as Suitest (heisenbug): Suitest is a commercial automated test platform for web and mobile apps.
+- Supertest (×1): **to the Inbox** as Supertest (leak): Supertest is a Node.js library for testing HTTP servers, commonly used with Mocha or Jest.
+- SureAssert (×1): **to the Inbox** as SureAssert (heisenbug): SureAssert is a commercial unit testing tool for C, C++, and Java.
+- Swift (×1): not an answer: Swift is a programming language, not a test framework (XCTest is the test framework).
+- Symbian OS Unit (×1): **to the Inbox** as Symbian OS Unit (heisenbug): Symbian OS Unit was a historical C++ unit testing framework for Symbian OS.
+- Symfony (×1): not an answer: Symfony is a PHP web framework, not a test framework.
+- SystemVerilog (×1): not an answer: SystemVerilog is a hardware description and verification language, not a test framework.
+- T.S.T (×1): not an answer: No known test framework by this name.
+- TAP (×1): not an answer: Test Anything Protocol is a test output format, not a framework or tool.
+- TBrun (×1): **to the Inbox** as TBrun (heisenbug): TBrun is a commercial unit testing tool for embedded C and C++ from Razorcat.
+- TDOG (×1): not an answer: No known test framework by this name.
+- TESSY (×1): **to the Inbox** as TESSY (heisenbug): TESSY is a commercial unit testing tool for embedded C from Razorcat.
+- TEST (×1): not an answer: A generic word, not a named test framework.
+- TEST.easy (×1): not an answer: Unsure whether this is a real named testing tool.
+- TF unit test (×1): not an answer: Not a recognised named test framework.
+- TMF (×1): not an answer: Generic abbreviation for test management framework, not a named tool.
+- TPT (×1): **to the Inbox** as TPT (heisenbug): TPT (Time Partition Testing) is a PikeTec tool for automated embedded software testing.
+- TSQLUnit (×1): **to the Inbox** as TSQLUnit (heisenbug): TSQLUnit is an open-source unit testing framework for T-SQL.
+- TTEST (×1): not an answer: No known test framework by this name.
+- TUT (×1): **to the Inbox** as TUT (heisenbug): TUT is an obscure lightweight C++ unit test framework.
+- TUnit (×1): **to the Inbox** as TUnit (leak): TUnit is a modern .NET testing framework.
+- Tacinga (×1): not an answer: No known test framework by this name.
+- Tags (×1): not an answer: A generic word, not a named test framework.
+- Tap4Pascal (×1): not an answer: Unsure whether this is a real named Pascal TAP library.
+- Tape (×1): **to the Inbox** as tape (leak): tape is a well-known minimal JavaScript test framework.
+- TargetLink (×1): not an answer: A code generation tool for Simulink models, not a test framework.
+- Tau (×1): not an answer: No known test framework by this name.
+- Tcl (×1): not an answer: A programming language, not a test framework.
+- Telerik (×1): not an answer: A company name, not a specific test framework.
+- Tennison Tests (×1): not an answer: No known test framework by this name.
+- Terms (×1): not an answer: A generic word, not a test framework.
+- Test Automation (×1): not an answer: A general practice, not a named tool.
+- Test Dept (×1): not an answer: An industrial music band, not a test framework.
+- Test soon (×1): not an answer: Not a named test framework.
+- Test.More (×1): **to the Inbox** as Test::More (npe): A dotted misspelling of Perl's Test::More, the standard Perl testing module.
+- Test.Simple (×1): **to the Inbox** as Test::Simple (leak): Perl's Test::Simple is a real, minimal testing module.
+- Test::Able (×1): not an answer: Unsure whether this is a real named test library.
+- Test::Builder (×1): **to the Inbox** as Test::Builder (race): Perl's Test::Builder is the real module underlying Test::More.
+- Test::Class (×1): **to the Inbox** as Test::Class (heisenbug): Test::Class is a real xUnit-style Perl testing module.
+- Test::DBUnit (×1): **to the Inbox** as Test::DBUnit (heisenbug): Test::DBUnit is a real Perl module for database-backed tests.
+- Test::Harness (×1): **to the Inbox** as Test::Harness (race): Test::Harness is Perl's real test runner behind prove.
+- Test::More (×1): already added to the Inbox earlier in this run: Test::More is Perl's standard, widely used testing module.
+- Test::Unit (×1): **to the Inbox** as Test::Unit (leak): Test::Unit is a real, historical Ruby unit testing framework (test-unit).
+- TestApe (×1): not an answer: Unsure whether this is a real named test framework.
+- TestBox (×1): **to the Inbox** as TestBox (race): TestBox is a BDD and unit testing framework for CFML (ColdFusion) from Ortus Solutions.
+- TestCafe (×1): **to the Inbox** as TestCafe (npe): TestCafe is a widely used open-source end-to-end testing framework for JavaScript web apps.
+- TestCafé (×1): already added to the Inbox earlier in this run: TestCafé is the accented spelling of the JavaScript end-to-end testing framework TestCafe.
+- TestCase (×1): not an answer: TestCase is a generic term, such as the unittest base class, not a named test framework.
+- TestComplete (×1): **to the Inbox** as TestComplete (leak): TestComplete is a commercial GUI and functional test automation tool from SmartBear.
+- TestDriven.NET (×1): **to the Inbox** as TestDriven.NET (race): TestDriven.NET is a Visual Studio add-in for running .NET unit tests.
+- TestIt (×1): not an answer: I cannot confirm a well-known test framework by this name.
+- TestSimple (×1): already added to the Inbox earlier in this run: Test::Simple is a Perl testing module, the basis of the Test::More family.
+- Testcontainers (×1): **to the Inbox** as Testcontainers (leak): Testcontainers is a library for running throwaway Docker containers in automated tests, available for many languages.
+- Testeez (×1): not an answer: I cannot confirm a real test framework by this name.
+- Tester (×1): not an answer: Tester is a generic word for a person or role, not a named framework.
+- Testify (×1): **to the Inbox** as Testify (race): Testify is a popular assertion and mocking toolkit for Go's testing package.
+- Testilence (×1): not an answer: I cannot confirm a real test framework by this name.
+- Testim (×1): **to the Inbox** as Testim (race): Testim is a commercial, AI-assisted end-to-end test automation tool, now part of Tricentis.
+- Testing Types (×1): not an answer: This is a generic phrase, not a named framework or tool.
+- Testwell CTA++ (×1): not an answer: CTA++ is a static analysis tool for C and C++, not a framework for writing and running tests.
+- Testy.Ts (×1): not an answer: I cannot confirm a real test framework by this name.
+- Theft (×1): not an answer: Theft is a common word, and I cannot confirm a test framework by this name.
+- TickSpec (×1): **to the Inbox** as TickSpec (heisenbug): TickSpec is a behaviour-driven development framework that runs Gherkin specifications in Python and .NET.
+- TinyOS (×1): not an answer: TinyOS is an operating system for wireless sensor networks, not a test framework.
+- TinyUnit (×1): not an answer: I cannot confirm this as a well-known test framework.
+- Toad (×1): not an answer: Toad is a database development tool, not a test framework.
+- Traffic Parrot (×1): **to the Inbox** as Traffic Parrot (heisenbug): Traffic Parrot is a service virtualisation tool used to mock APIs and dependencies in automated tests.
+- Training (×1): not an answer: Training is a generic word, not a named test framework.
+- Transact-SQL (×1): not an answer: Transact-SQL is a database query language, not a test framework.
+- Travis-ci (×1): not an answer: A CI service, not a test framework.
+- Trending repos (×1): not an answer: Not a testing tool; a GitHub listing feature.
+- Trompeloeil (×1): **to the Inbox** as Trompeloeil (race): A C++14 mocking library used for writing unit tests.
+- Truffle Suites (×1): **to the Inbox** as Truffle Suite (race): An Ethereum development framework with a built-in test runner for smart contracts.
+- Trust Center (×1): not an answer: A security/compliance portal term, not a testing tool.
+- TwistedTrial (×1): **to the Inbox** as Twisted Trial (heisenbug): Trial is the unit test framework bundled with the Python Twisted project.
+- TypeScript (×1): not an answer: A programming language, not a test framework.
+- Tyrtle (×1): not an answer: No known testing tool by this name.
+- UTF (×1): not an answer: An abbreviation for a text encoding family, not a test framework.
+- UTF-X (×1): not an answer: Not a recognised testing tool; unsure.
+- Unit Testing (×1): not an answer: A generic practice, not a named library or tool.
+- Unit testing (×1): not an answer: A generic practice, not a named library or tool.
+- Unit++ (×1): not an answer: Unsure whether this is a recognised named testing framework.
+- Unit-test.el (×1): not an answer: Unsure whether this is a recognised named Emacs testing library.
+- Unit.js (×1): **to the Inbox** as Unit.js (heisenbug): A JavaScript assertion and testing library distributed on npm.
+- UnitTest++ (×1): **to the Inbox** as UnitTest++ (race): A lightweight C++ unit testing framework.
+- UnitTestCg (×1): not an answer: Unsure whether this is a recognised testing framework.
+- UnitTesting (×1): not an answer: A generic term, not a specific named framework.
+- Unitils (×1): **to the Inbox** as Unitils (heisenbug): A Java library of utilities extending unit testing, including DBUnit and mock support.
+- Unquote (×1): not an answer: Not a testing framework; a term from metaprogramming.
+- UquoniTest (×1): not an answer: No known testing tool by this name.
+- VBLiteUnit (×1): **to the Inbox** as VBLiteUnit (heisenbug): A lightweight unit testing framework for Visual Basic.
+- VHDL (×1): not an answer: A hardware description language, not a test framework.
+- VI Tester (×1): **to the Inbox** as VI Tester (heisenbug): JKI's unit testing tool for LabVIEW VIs.
+- VM (×1): not an answer: A virtual machine, not a test framework.
+- VUnit (×1): **to the Inbox** as VUnit (leak): VUnit is an open-source unit-test framework for VHDL and SystemVerilog testbenches.
+- VbaUnit (×1): not an answer: I can't confirm a known VBA test framework by this exact name.
+- VectorCAST/Ada (×1): **to the Inbox** as VectorCAST/Ada (race): VectorCAST is a commercial test tool, and its Ada edition is a real named product.
+- VectorCAST/C (×1): **to the Inbox** as VectorCAST/C (race): VectorCAST is a commercial test tool, and its C edition is a real named product.
+- VectorCAST/C++ (×1): **to the Inbox** as VectorCAST/C++ (race): VectorCAST is a commercial test tool, and its C++ edition is a real named product.
+- Vibz Automation (×1): not an answer: I don't recognise this as a known test framework.
+- View all files (×1): not an answer: This is a UI phrase, not a test framework.
+- Visual Assert (×1): not an answer: I can't identify a known test framework by this name.
+- Visual Basic (×1): not an answer: Visual Basic is a programming language, not a test framework.
+- Visual Basic for Applications (×1): not an answer: VBA is a programming language, not a test framework.
+- Visual FoxPro (×1): not an answer: Visual FoxPro is a database programming language and IDE, not a test framework.
+- Visual Studio (×1): not an answer: Visual Studio is an IDE; its testing tools are not a named test framework.
+- Visual Studio Team Edition for Database Professionals (×1): not an answer: This is an IDE edition for database development, not a named test framework.
+- Visual Studio Unit Testing Framework (×1): **to the Inbox** as Visual Studio Unit Testing Framework (leak): This was Microsoft's historical name for the MSTest unit-testing framework.
+- Visual T# (×1): not an answer: Visual T# is a Microsoft programming language, not a test framework.
+- Vows (×1): **to the Inbox** as Vows (race): Vows is a Node.js behaviour-driven testing framework.
+- WOTest (×1): not an answer: I can't identify a known test framework by this name.
+- WUnit (×1): not an answer: I can't confirm a known test framework by this exact name.
+- Wallaby.js (×1): **to the Inbox** as Wallaby.js (race): Wallaby.js is a continuous JavaScript test runner that integrates with editors.
+- Watir (×1): **to the Inbox** as Watir (leak): Watir is a Ruby library for automating browser-based tests.
+- Why GitHub (×1): not an answer: This is not a test framework.
+- WinUnit (×1): not an answer: I can't confirm a known test framework by this exact name.
+- WireMock (×1): **to the Inbox** as WireMock (race): WireMock is a Java tool for mocking HTTP APIs in automated tests.
+- Wireshark (×1): not an answer: Wireshark is a network packet analyser, not a test framework.
+- XCTest (×1): **to the Inbox** as XCTest (leak): XCTest is Apple's built-in unit-testing framework for Swift and Objective-C.
+- XFunit (×1): the model's name 'xUnit' is already in the bank: Misspelling of xUnit, the widely used family of unit-testing frameworks.
+- XLUnit (×1): **to the Inbox** as XLUnit (race): Early name of XMLUnit, a JUnit-based framework for testing XML.
+- XML (×1): not an answer: A markup language, not a test framework.
+- XMLUnit (×1): **to the Inbox** as XMLUnit (leak): Java and .NET library for unit-testing XML output, built on the xUnit model.
+- XSD (×1): not an answer: XML Schema Definition, a schema language, not a test framework.
+- XSLT (×1): not an answer: A stylesheet transformation language, not a test framework.
+- XSLTs (×1): not an answer: Plural of a stylesheet language, not a test framework.
+- XSLTunit (×1): not an answer: Unsure whether this is a real named testing tool.
+- XSpec (×1): **to the Inbox** as XSpec (heisenbug): BDD-style testing framework for XSLT, XQuery and XSD.
+- Xojo (×1): not an answer: A programming language and IDE, not a test framework.
+- XojoUnit (×1): **to the Inbox** as XojoUnit (heisenbug): Unit-testing framework for the Xojo language.
+- YUI Test (×1): **to the Inbox** as YUI Test (race): Historical JavaScript unit-testing framework from the Yahoo! UI library.
+- Zofu (×1): not an answer: Not a known test framework.
+- Zoran Pandovski (×1): not an answer: A person's name, not a test framework.
+- and Java programs that deal with XML data (×1): not an answer: A description, not a named tool.
+- assert.sh (×1): **to the Inbox** as assert.sh (heisenbug): Assertion library for writing tests in Bash.
+- assertion (×1): not an answer: A generic concept, not a named framework.
+- awelist (×1): not an answer: Not a known test framework.
+- awesome (×1): not an answer: A word, not a test framework.
+- awesome-list (×1): not an answer: A type of curated list, not a test framework.
+- awesome-lists (×1): not an answer: A type of curated list, not a test framework.
+- awesome-testing (×1): not an answer: A curated list of testing resources, not a framework.
+- axe-core (×1): not an answer: An accessibility rules engine used within tests, not a test framework; unsure.
+- bach (×1): **to the Inbox** as Bach (heisenbug): Bash Automated Testing System, a bash test framework.
+- bash_unit (×1): **to the Inbox** as bash_unit (heisenbug): Unit-testing framework for Bash scripts.
+- bats-core (×1): **to the Inbox** as bats-core (leak): Bats (Bash Automated Testing System) is a real, named shell-script test framework and a fairly well-known one.
+- bdd (×1): not an answer: BDD is a development methodology, not a named library or tool.
+- beanSpec (×1): not an answer: Unsure whether this is a real, named test framework.
+- cfcUnit (×1): **to the Inbox** as cfcUnit (race): cfcUnit is a real unit testing framework for ColdFusion components.
+- cfix (×1): not an answer: Unsure whether this is a real, named test framework.
+- chuchu (×1): not an answer: Not a known test framework.
+- clojure.test (×1): **to the Inbox** as clojure.test (leak): clojure.test is Clojure's built-in standard testing library.
+- cobol-unit-test (×1): **to the Inbox** as cobol-unit-test (heisenbug): cobol-unit-test is a real unit testing tool for COBOL programs.
+- cpptest-lite (×1): **to the Inbox** as cpptest-lite (heisenbug): CppTestLite is a real lightweight C++ unit testing framework.
+- crpcut (×1): **to the Inbox** as crpcut (heisenbug): crpcut is a real C++ unit test framework for Linux.
+- csUnit (×1): **to the Inbox** as csUnit (race): csUnit is a real, named unit testing framework for .NET.
+- cutee (×1): not an answer: Unsure whether this is a real, named test framework.
+- dartunit (×1): not an answer: Unsure whether this is a real, named test framework.
+- db2unit (×1): not an answer: Unsure whether this is a real, named test framework.
+- dpUInt (×1): not an answer: Not a known test framework.
+- easyb (×1): **to the Inbox** as easyb (race): easyb is a real behaviour-driven testing framework for Groovy.
+- editorconfig (×1): not an answer: EditorConfig is an editor-settings file format, not a test framework.
+- elk-test (×1): not an answer: Unsure whether this is a real, named test framework.
+- filterunit (×1): not an answer: Unsure whether this is a real, named test framework.
+- gitattributes (×1): not an answer: A Git configuration file, not a test framework.
+- github (×1): not an answer: GitHub is a code hosting platform, not a test framework.
+- go2xunit (×1): not an answer: It is a converter that turns Go test output into xUnit XML, not a framework for writing tests.
+- grand-prix (×1): not an answer: Not a known test framework.
+- hexUnit (×1): not an answer: Not a known test framework; the Elixir framework is ExUnit.
+- indiscriminate (×1): not an answer: An ordinary English word, not a test framework.
+- individual XSLT templates, (×1): not an answer: XSLT templates are a transformation feature, not a test framework.
+- integration (×1): not an answer: A testing concept, not a named test framework.
+- intern (×1): **to the Inbox** as Intern (heisenbug): Intern is a JavaScript test framework from theintern.io.
+- jQuery (×1): not an answer: jQuery is a DOM manipulation library, not a test framework.
+- jqwik (×1): **to the Inbox** as jqwik (race): jqwik is a Java property-based testing engine for the JUnit Platform.
+- jsUnitTest (×1): **to the Inbox** as jsUnitTest (heisenbug): jsUnitTest is an early JavaScript unit testing framework.
+- jsUnity (×1): **to the Inbox** as jsUnity (heisenbug): jsUnity is an early JavaScript unit testing framework.
+- jshu (×1): not an answer: No known test framework by this name.
+- juxy (×1): not an answer: No known test framework by this name.
+- k6 (×1): already added to the Inbox earlier in this run: k6 is an open-source load testing tool with automated test scripts written in JavaScript.
+- lcut (×1): not an answer: No known test framework by this name.
+- lest (×1): **to the Inbox** as lest (heisenbug): lest is a lightweight C++ test framework by Kevlin Henney.
+- lgtunit (×1): **to the Inbox** as lgtunit (heisenbug): lgtunit is the unit testing tool bundled with Logtalk.
+- libcester (×1): **to the Inbox** as libcester (heisenbug): libcester (Cester) is a lightweight C unit testing framework.
+- liblittletest (×1): not an answer: Not confident this is a known test framework.
+- libunittest (×1): not an answer: Not confident this is a known test framework.
+- lime (×1): **to the Inbox** as lime (heisenbug): lime is a PHP unit testing library that shipped with Symfony 1.x.
+- lisp-unit (×1): **to the Inbox** as lisp-unit (race): lisp-unit is a Common Lisp unit testing library.
+- lua-TestMore (×1): **to the Inbox** as lua-TestMore (heisenbug): lua-TestMore is a Lua testing library modelled on Perl's Test::More.
+- lunit (×1): already added to the Inbox earlier in this run: lunit is a unit testing framework for Lua.
+- lychee.toml (×1): not an answer: A configuration file for the lychee link checker, not a test framework.
+- matlab.unittest (×1): **to the Inbox** as matlab.unittest (leak): matlab.unittest is MathWorks' built-in unit testing framework for MATLAB.
+- mettle (×1): not an answer: Not confident this is a known test framework.
+- mfunit (×1): **to the Inbox** as MFUnit (heisenbug): MFUnit is a unit testing framework for Fortran.
+- microtest (×1): not an answer: Not confident this is a known test framework.
+- mlUnit (×1): **to the Inbox** as MLUnit (leak): A unit-testing framework for ML-family languages, with an xUnit-style design.
+- mlUnit 2008a (×1): the model's name 'MLUnit' is **in the Inbox only: still rejected in play**: A versioned release of the MLUnit testing framework.
+- mock++/mockcpp (×1): **to the Inbox** as mockcpp (race): A C++ mocking framework used for writing unit tests.
+- mockitopp (×1): **to the Inbox** as mockitopp (race): A C++ mocking library modelled on Mockito for writing tests.
+- mockpp (×1): **to the Inbox** as mockpp (heisenbug): A C++ mock object library for unit testing.
+- mocks (×1): not an answer: A generic word for test doubles, not a named framework.
+- mojotest (×1): not an answer: No known test framework by this name.
+- morefluent (×1): not an answer: No known test framework by this name.
+- munit (×1): **to the Inbox** as MUnit (leak): A Scala testing library for writing and running tests.
+- nesC (×1): not an answer: A programming language for TinyOS, not a test framework.
+- node.js (×1): not an answer: A JavaScript runtime, not a test framework.
+- pFUnit (×1): already added to the Inbox earlier in this run: A unit-testing framework for Fortran.
+- pgTAP (×1): **to the Inbox** as pgTAP (leak): A TAP-based unit-testing framework for PostgreSQL.
+- pl/unit (×1): already added to the Inbox earlier in this run: A unit-testing framework for Oracle PL/SQL.
+- proUnit (×1): **to the Inbox** as proUnit (heisenbug): A unit-testing framework for Progress OpenEdge ABL.
+- prove (×1): **to the Inbox** as prove (leak): Perl's command-line tool for running TAP-based tests.
+- qc (×1): not an answer: Ambiguous shorthand, not a named test framework.
+- qstest (×1): not an answer: No known test framework by this name.
+- rackunit (×1): **to the Inbox** as RackUnit (leak): The unit-testing framework bundled with Racket.
+- ruby-plsql-spec (×1): **to the Inbox** as ruby-plsql-spec (race): A Ruby-based spec framework for testing Oracle PL/SQL.
+- sTest (×1): not an answer: No known test framework by this name.
+- savvytest (×1): not an answer: No known test framework by this name.
+- screw-unit (×1): **to the Inbox** as screw-unit (heisenbug): A JavaScript BDD-style unit-testing framework.
+- script.aculo.us (×1): not an answer: A JavaScript UI effects library, not a test framework.
+- slUnit (×1): not an answer: Unsure whether this is a real named test framework.
+- snitch (×1): not an answer: No known test framework by this name; it is not a recognised testing tool.
+- specs2 (×1): **to the Inbox** as specs2 (leak): A Scala testing library for behaviour-style specifications and unit tests.
+- stefil (×1): **to the Inbox** as stefil (heisenbug): A Common Lisp test framework by Attila Lendvai.
+- system (×1): not an answer: A generic word, not a named test framework.
+- t-unit (×1): already added to the Inbox earlier in this run: TUnit is a modern .NET testing framework; the guess is a hyphenated spelling of it.
+- tSQLt (×1): **to the Inbox** as tSQLt (heisenbug): A unit testing framework for Microsoft SQL Server written in T-SQL.
+- tclUnit (×1): not an answer: Unsure whether this is a real Tcl test framework; Tcl's built-in one is tcltest.
+- teenytest (×1): not an answer: Unsure whether this is a real test framework.
+- test (×1): not an answer: A generic word, not a named test framework.
+- test-framework (×1): not an answer: A generic phrase, not a named tool.
+- test.check (×1): **to the Inbox** as test.check (race): A Clojure property-based testing library.
+- testdouble.js (×1): **to the Inbox** as testdouble.js (heisenbug): A JavaScript library for test doubles used when writing automated tests.
+- testing (×1): not an answer: A generic word; the Go standard library package of this name is not what was typed.
+- tests are written in XML/XPath (×1): not an answer: A description, not a named tool.
+- tinytest (×1): **to the Inbox** as tinytest (heisenbug): A lightweight unit testing package for R.
+- tpunit++ (×1): **to the Inbox** as tpunit++ (heisenbug): A lightweight C++ unit testing framework.
+- tsUnit (×1): **to the Inbox** as tsUnit (heisenbug): A unit testing framework for TypeScript.
+- unexpected (×1): **to the Inbox** as Unexpected (race): An assertion library for JavaScript, also known as unexpected.js.
+- unit.hpp (×1): not an answer: Unsure whether this is a real C++ test framework.
+- unverified (×1): not an answer: An ordinary word, not a test framework.
+- upp11 (×1): not an answer: Unsure whether this is a real test framework.
+- usfstl (×1): not an answer: Unsure whether this is a real test framework.
+- utMySQL (×1): not an answer: Unsure whether this is a real MySQL test framework.
+- utPLSQL (×1): already added to the Inbox earlier in this run: A unit testing framework for Oracle PL/SQL.
+- utTSQL (×1): not an answer: Unsure whether this is a real T-SQL test framework.
+- vREST NG (×1): not an answer: I don't recognise this as a named test framework.
+- vbUnit (×1): **to the Inbox** as VbUnit (heisenbug): VbUnit is a historical unit testing framework for Visual Basic.
+- vbUnitFree (×1): **to the Inbox** as vbUnitFree (heisenbug): vbUnitFree is a historical unit testing framework for VB6.
+- vl-unit (×1): not an answer: I am unsure this is a named test framework.
+- wru (×1): **to the Inbox** as wru (heisenbug): WRU is a JavaScript test framework by Andrea Giammarchi.
+- xTests (×1): not an answer: This is a generic family name, not a specific named tool.
+- xUnit++ (×1): **to the Inbox** as xUnit++ (heisenbug): xUnit++ is a C++ unit testing framework.
+- z/OS (×1): not an answer: This is an operating system, not a test framework.
+- zUnit (×1): not an answer: I am unsure this is a named test framework.
+- μTest (×1): not an answer: I am unsure this is a named test framework.
+- μt (×1): not an answer: I am unsure this is a named test framework.

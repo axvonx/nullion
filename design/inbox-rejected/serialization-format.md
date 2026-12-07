@@ -1,0 +1,1283 @@
+# Rejected from the serialization-format Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Geofeed | application/geofeed+csv (suggested: heisenbug) — Geofeed is a CSV-based file profile for IP geolocation, not a format.
+- PDF | application/pdf (suggested: leak) — Page-description document format, not structured data serialization
+- RTF | application/rtf (suggested: leak) — Document markup format, not structured data serialization
+- SQLite | application/vnd.sqlite3 (suggested: leak) — Database storage engine file format, excluded by scope.
+- auth-policy+xml (suggested: heisenbug) — Media type string, not a named format.
+- conference-info (XML) | conference-info+xml (suggested: heisenbug) — Media type string for SIP conference state XML.
+- CPL (XML) | cpl+xml (suggested: race) — Call Processing Language is a scripting language.
+- application/dns+json | dns+json (suggested: race) — Media type string, not a format name.
+- application/dns-message | dns-message (suggested: heisenbug) — Media type string for DNS wire format.
+- application/dots+cbor | dots+cbor (suggested: heisenbug) — Media type string, not a format name; it is CBOR used in DOTS.
+- application/dskpp+xml | dskpp+xml (suggested: heisenbug) — Media type string for an XML-based protocol vocabulary.
+- application/dssc+der | dssc+der (suggested: heisenbug) — Media type string for DSSC DER data, not a format name.
+- application/dssc+xml | dssc+xml (suggested: heisenbug) — Media type string for an XML vocabulary.
+- EmotionML | emotionml+xml (suggested: heisenbug) — XML vocabulary for emotions, not a serialization format itself.
+- Geofeed CSV | geofeed+csv (suggested: heisenbug) — CSV profile for IP geolocation feeds, not its own format.
+- GeoPackage | geopackage+sqlite3 (suggested: race) — SQLite-based container; SQLite file format is out of scope.
+- GeoPose JSON | geopose+json (suggested: heisenbug) — Domain JSON schema, not a standalone serialization format.
+- GeoXACML JSON | geoxacml+json (suggested: heisenbug) — Domain JSON encoding of a policy language, not a serialization format.
+- GeoXACML XML | geoxacml+xml (suggested: heisenbug) — XML vocabulary for geospatial access policy.
+- KPML Request (XML) | kpml-request+xml (suggested: heisenbug) — XML message vocabulary of a protocol.
+- KPML Response (XML) | kpml-response+xml (suggested: heisenbug) — XML message vocabulary of a protocol.
+- LGR XML | lgr+xml (suggested: heisenbug) — XML vocabulary for label generation rulesets.
+- Load Control XML | load-control+xml (suggested: heisenbug) — XML vocabulary for load control.
+- LoST | lost+xml (suggested: heisenbug) — Protocol for location-to-service mapping, XML-based.
+- LoST Sync | lostsync+xml (suggested: heisenbug) — Protocol message vocabulary, not a serialization format.
+- MathML | mathml+xml (suggested: race) — XML markup language for math, not a serialization format.
+- Content MathML | mathml-content+xml (suggested: heisenbug) — Subset of MathML, an XML vocabulary.
+- Presentation MathML | mathml-presentation+xml (suggested: heisenbug) — Subset of MathML, an XML vocabulary.
+- Metalink | metalink4+xml (suggested: heisenbug) — XML download description vocabulary.
+- PRC | model/prc (suggested: heisenbug) — PRC is a 3D CAD model file format, not data serialization.
+- STEP | model/step (suggested: leak) — STEP is a CAD product-model exchange format; geometry, not general serialization.
+- STEP XML | model/step+xml (suggested: heisenbug) — STEP XML is a CAD model media type, not general serialization.
+- STL | model/stl (suggested: npe) — STL is a 3D mesh file format, not general serialization.
+- U3D | model/u3d (suggested: heisenbug) — U3D is a 3D graphics model format.
+- DWF | model/vnd.dwf (suggested: race) — DWF is a CAD design drawing format.
+- 3DML | model/vnd.flatland.3dml (suggested: heisenbug) — 3DML is a 3D world markup format, not general serialization.
+- GDL | model/vnd.gdl (suggested: heisenbug) — GDL is a 3D model media type, not serialization.
+- PYOX | model/vnd.pytha.pyox (suggested: heisenbug) — PYOX is a CAD model media type.
+- application/msc-ivr+xml | msc-ivr+xml (suggested: heisenbug) — Media type string for an MSC IVR XML language, not a named format.
+- application/msc-mixer+xml | msc-mixer+xml (suggested: heisenbug) — Media type string for MSC mixer XML, not a named format.
+- MUD+JSON (suggested: heisenbug) — MUD+JSON is a media type for a policy file, not a format.
+- multipart (suggested: race) — MIME top-level type, not a serialization format.
+- multipart/alternative (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/byteranges (suggested: heisenbug) — MIME media type for HTTP range responses.
+- multipart/digest (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/encrypted (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/header-set (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/mixed (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/multilingual (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/parallel (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/related (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/report (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/signed (suggested: heisenbug) — MIME media type, not a serialization format.
+- multipart/voice-message (suggested: heisenbug) — MIME media type, not a serialization format.
+- OPF | oebps-package+xml (suggested: heisenbug) — OPF is an EPUB package document, a per-book file.
+- PIDF-Diff | pidf-diff+xml (suggested: heisenbug) — PIDF-Diff is a presence document diff media type; borderline, not a standalone format.
+- PKIX attribute certificate (DER) | pkix-attr-cert (suggested: heisenbug) — A DER-encoded attribute certificate; a specific data type, not a format.
+- PKIX PkiPath (suggested: heisenbug) — A PkiPath is an ASN.1 DER certificate sequence type.
+- PLS+XML (suggested: heisenbug) — PLS is a pronunciation lexicon XML language, not general serialization.
+- PNG (suggested: off-by-one) — PNG is an image format, not structured data serialization.
+- POC settings (XML) | poc-settings+xml (suggested: heisenbug) — Application-specific XML vocabulary, not a standalone serialization format.
+- PPSP tracker JSON | ppsp-tracker+json (suggested: heisenbug) — Protocol-specific JSON payload schema, not its own format.
+- Problem Details (JSON) | problem+json (suggested: race) — Error-report schema layered on JSON; not a serialization format.
+- Problem Details (XML) | problem+xml (suggested: heisenbug) — Error-report schema layered on XML; not a serialization format.
+- PSKC | pskc+xml (suggested: heisenbug) — XML key container vocabulary; application schema.
+- ResourceSync Metadata (XML) | rs-metadata+xml (suggested: heisenbug) — Application-specific XML vocabulary.
+- SAML Assertion (XML) | samlassertion+xml (suggested: leak) — SAML XML document type, not a serialization format.
+- SAML Metadata (XML) | samlmetadata+xml (suggested: race) — SAML XML document type, not a serialization format.
+- SCIM (JSON) | scim+json (suggested: leak) — Provisioning protocol/schema over JSON, not a format.
+- SD-JWT+JSON (suggested: heisenbug) — Token format built on JWT, not a serialization format.
+- SDF+JSON (suggested: race) — Device description schema in JSON.
+- SFNT (suggested: heisenbug) — Font container format, not a structured data serialization format.
+- SPDX (suggested: race) — SBOM data standard, not a serialization format.
+- SPDX 3 JSON-LD | spdx3+json (suggested: heisenbug) — SBOM data model serialized as JSON-LD, not a format.
+- SUIT envelope | suit-envelope+cose (suggested: heisenbug) — Firmware manifest envelope, application-specific.
+- SUIT report | suit-report+cose (suggested: heisenbug) — Firmware report document, application-specific.
+- SVG | svg+xml (suggested: leak) — Image format, not a data serialization format.
+- SWID | swid+cbor (suggested: heisenbug) — Software identification tag schema, application-specific.
+- TEI XML | tei+xml (suggested: heisenbug) — Text markup vocabulary for scholarly documents.
+- DVB subtitle | text/vnd.dvb.subtitle (suggested: heisenbug) — Subtitle format, not a structured data serialization.
+- KSpread | vnd.kde.kspread (suggested: heisenbug) — Name of an application, not a format.
+- KWord | vnd.kde.kword (suggested: heisenbug) — Name of an application, not a format.
+- Keyman KMX | vnd.keyman.kmx (suggested: heisenbug) — Compiled keyboard layout file, not a general serialization format.
+- Kidspiration | vnd.kidspiration (suggested: heisenbug) — Educational software document type, not a serialization format.
+- Koan | vnd.koan (suggested: race) — Music software file type, not a serialization format.
+- LASzip | vnd.laszip (suggested: heisenbug) — LiDAR compression format; compression is out of scope.
+- Lotus 1-2-3 | vnd.lotus-1-2-3 (suggested: npe) — Spreadsheet application file, not a serialization format.
+- Lotus Approach | vnd.lotus-approach (suggested: leak) — Database application file, not a serialization format.
+- Lotus Freelance | vnd.lotus-freelance (suggested: leak) — Presentation application file, not a serialization format.
+- Lotus Notes | vnd.lotus-notes (suggested: leak) — Application database/document type, not a serialization format.
+- Lotus Organizer | vnd.lotus-organizer (suggested: leak) — Organizer application file, not a serialization format.
+- ConML (WBXML) | vnd.nokia.conml+wbxml (suggested: race) — Media type for WBXML-encoded content, not a format itself.
+- OCF CBOR | vnd.ocf+cbor (suggested: heisenbug) — Media type for CBOR payload, not a distinct format.
+- LwM2M CBOR encoding | vnd.oma.lwm2m+cbor (suggested: heisenbug) — Media type for CBOR encoding of a data model, not distinct format.
+- LwM2M JSON encoding | vnd.oma.lwm2m+json (suggested: heisenbug) — Media type for JSON encoding of a data model, not distinct format.
+- Note Block Studio (NBS) | vnd.opennbs.nbs (suggested: heisenbug) — Music composition file type, not a serialization format.
+- OpenTimestamps (OTS) | vnd.opentimestamps.ots (suggested: heisenbug) — Timestamp proof file type, not a general serialization format.
+- OpenVPI DSPX | vnd.openvpi.dspx+json (suggested: heisenbug) — Singing-synth project file type, not a serialization format.
+- Mol2 | vnd.sybyl.mol2 (suggested: heisenbug) — Chemistry molecule file format, not a general serialization format.
+- SyncML DM (WBXML) | vnd.syncml.dm+wbxml (suggested: heisenbug) — Media type variant of SyncML, not a separate format.
+- SyncML DM (XML) | vnd.syncml.dm+xml (suggested: heisenbug) — Media type variant of SyncML, not a separate format.
+- SyncML DMDDF (WBXML) | vnd.syncml.dmddf+wbxml (suggested: heisenbug) — Media type variant of SyncML, not a separate format.
+- SyncML DMDDF (XML) | vnd.syncml.dmddf+xml (suggested: heisenbug) — Media type variant of SyncML, not a separate format.
+- SyncML DMTNDS (WBXML) | vnd.syncml.dmtnds+wbxml (suggested: heisenbug) — Media type variant of SyncML, not a separate format.
+- SyncML DMTNDS (XML) | vnd.syncml.dmtnds+xml (suggested: heisenbug) — Media type variant of SyncML, not a separate format.
+- Table Schema (JSON) | vnd.tableschema+json (suggested: race) — Schema description language, out of scope.
+- Qt Linguist TS | vnd.trolltech.linguist (suggested: heisenbug) — Translation file type for one toolkit, not a serialization format.
+- UFDL | vnd.ufdl (suggested: heisenbug) — XML form document type, not a serialization format.
+- UIC DOSIPAS | vnd.uic.dosipas.v1 (suggested: heisenbug) — Ticket data media type using ASN.1 encoding, not a distinct format.
+- UIC OSDM (JSON) | vnd.uic.osdm+json (suggested: heisenbug) — Media type for a JSON-based data model, not a distinct format.
+- USDZ | vnd.usdz+zip (suggested: race) — 3D scene package in zip, not a serialization format.
+- VRML (suggested: race) — 3D scene description format, not a general structured-data serialization format.
+- WebVTT | vtt (suggested: leak) — Subtitle/caption text format, not a data serialization format.
+- UEMCLIP (suggested: heisenbug) — Media type string for a media clip, not a serialization format.
+- VDVI (suggested: heisenbug) — Audio media type, not a serialization format.
+- application/index.cmd (suggested: heisenbug) — Index protocol command media type, not a serialization format.
+- application/index.obj (suggested: heisenbug) — Index protocol media type, not a serialization format.
+- application/index.vnd (suggested: heisenbug) — Index protocol media type, not a serialization format.
+- application/kbl+xml (suggested: heisenbug) — Media type string for a domain XML vocabulary, not a named serialization format.
+- application/scaip+xml (suggested: heisenbug) — Media type string for a domain XML vocabulary.
+- application/sep+xml (suggested: heisenbug) — Media type for a smart-energy XML schema, not a serialization format.
+- application/sep-exi (suggested: heisenbug) — Media type for EXI-encoded SEP data, not a standalone format.
+- application/shf+xml (suggested: heisenbug) — Media type string for a domain XML vocabulary.
+- application/sipc (suggested: heisenbug) — Media type string, not a serialization format.
+- cmw+cbor (suggested: heisenbug) — Media type string for a message wrapper, not a named format.
+- cmw+cose (suggested: heisenbug) — Media type string for a message wrapper, not a named format.
+- cmw+json (suggested: heisenbug) — Media type string for a message wrapper, not a named format.
+- cmw+jws (suggested: heisenbug) — Media type string for a message wrapper, not a named format.
+- kbl+xml (suggested: heisenbug) — Bare media type string for a domain XML vocabulary.
+- prs.aaud (suggested: heisenbug) — Vendor media type for audio, not a serialization format.
+- prs.aimg (suggested: heisenbug) — Vendor media type for images, not a serialization format.
+- prs.bwtc32key (suggested: heisenbug) — Vendor media type for a key file, not a serialization format.
+- prs.cww (suggested: heisenbug) — Vendor media type for a specific file type.
+- prs.cyn (suggested: heisenbug) — Vendor media type for a specific file type.
+- prs.elupon-eua (suggested: heisenbug) — Vendor media type for a specific file type.
+- prs.fallenstein.rst (suggested: heisenbug) — Media type for a reStructuredText variant, a markup not serialization.
+- prs.implied-object+json (suggested: heisenbug) — Media type string for a JSON profile, not a distinct format.
+- prs.implied-object+yaml (suggested: heisenbug) — Media type string for a YAML profile, not a distinct format.
+- prs.ktb+zip (suggested: heisenbug) — Vendor media type for a zipped file type.
+- prs.lines.tag (suggested: heisenbug) — Vendor media type for a specific file type.
+- prs.mayfile (suggested: heisenbug) — Vendor media type for a specific file type.
+- prs.mtsv (suggested: heisenbug) — Vendor media type for a specific file type.
+- prs.nprend (suggested: heisenbug) — Vendor media type for a specific file type.
+- prs.prop.logic (suggested: heisenbug) — IANA media type string, not a named serialization format
+- prs.pti (suggested: heisenbug) — IANA media type string, not a named serialization format
+- scaip+xml (suggested: heisenbug) — MIME subtype for SCAIP XML; MIME types are out of scope
+- vnd.everad.plj (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.exchangeable (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.faf+yaml (suggested: heisenbug) — Vendor MIME type, a YAML-based file; out of scope
+- vnd.fafa+yaml (suggested: heisenbug) — Vendor MIME type, a YAML-based file; out of scope
+- vnd.fafm+yaml (suggested: heisenbug) — Vendor MIME type, a YAML-based file; out of scope
+- vnd.msign (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.nomos+json (suggested: heisenbug) — Vendor MIME type for JSON payload; out of scope
+- vnd.obn (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.pyon+json (suggested: heisenbug) — Vendor MIME type for JSON payload; out of scope
+- vnd.sri (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.sss-cod (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.sss-dtf (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.street-stream (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.superfile.super (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.sus-calendar (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.svd (suggested: heisenbug) — Vendor MIME subtype; out of scope
+- vnd.sycle+xml (suggested: heisenbug) — Vendor MIME type for XML payload; out of scope
+
+## 2026-12-07
+
+- MTL | model/mtl (suggested: race) — MTL is a material library file for 3D, not general serialization.
+- C3VOC Schedule | vnd.c3voc.schedule+json (suggested: heisenbug) — Conference schedule JSON schema; per-purpose data, not a general format.
+- XPAK | vnd.gentoo.xpak (suggested: heisenbug) — Gentoo binary package archive container, not a data serialization format.
+- EmergencyCallData.Comment+xml (suggested: race) — Media type for a specific emergency call data element, not a standalone format.
+- EmergencyCallData.Control+xml (suggested: race) — Media type for a specific emergency call data element, not a standalone format.
+- Hill Hanxv (suggested: heisenbug) — Not a recognizable serialization format; looks like a mis-parsed entry.
+- Org Mode (suggested: leak) — Org Mode is a markup/outliner document format, not a data serialization format.
+- RFC 10013 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 10034 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 10049 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 10070 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 1314 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 1767 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 1874 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 1894 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 1895 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 1896 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 2077 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 2122 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 2220 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 2483 (suggested: heisenbug) — A bare RFC number, not a format name.
+- RFC 2652 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 2660 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 2862 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 2935 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 2957 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 2958 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3009 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3029 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3073 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3839 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3858 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3862 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3863 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3886 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3902 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 3950 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4027 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4047 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4060 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4194 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4235 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4263 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4267 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4298 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4337 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4348 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4351 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4352 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4354 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4374 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4393 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4396 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4424 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4425 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4536 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4539 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4598 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 4612 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5188 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5215 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5219 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5222 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5261 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5262 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5334 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5362 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5371 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5372 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5391 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5404 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5408 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5438 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5459 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5537 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5574 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5577 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5584 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5655 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5686 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5691 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 5698 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6721 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6739 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6796 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6849 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6884 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6910 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6917 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6922 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 6940 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7061 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7071 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7114 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7193 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7200 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7265 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7310 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7351 (suggested: heisenbug) — Bare RFC number, not a format name
+- RFC 7655 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 7736 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 7846 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 7865 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 7903 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 7940 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 7991 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8010 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8072 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8075 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8081 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8098 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8118 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8130 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8142 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8148 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8181 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8225 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8255 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8331 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8351 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8417 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8427 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8450 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8627 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8710 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8790 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8801 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8817 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8840 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8846 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8847 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8876 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8895 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 8908 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9043 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9083 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9163 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9177 (suggested: heisenbug) — Bare RFC number, not a format name a player would type.
+- RFC 9237 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9239 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9240 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9241 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9254 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9264 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9290 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9323 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9328 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9431 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9528 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9553 (suggested: heisenbug) — Bare RFC number; the format is JSContact, not this string.
+- RFC 9559 (suggested: heisenbug) — Bare RFC number; the format would be Matroska, a container.
+- RFC 9569 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9578 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9582 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9584 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9594 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9595 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9607 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9635 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9636 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9649 (suggested: heisenbug) — Bare RFC number; the format would be WOFF2, a font format.
+- RFC 9691 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9695 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9701 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9770 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9781 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9782 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9806 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9811 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9820 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9828 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9850 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9877 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9880 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9901 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9943 (suggested: heisenbug) — Bare RFC number, not a format name.
+- RFC 9993 (suggested: heisenbug) — RFC number, not a format name
+- RFC 9996 (suggested: heisenbug) — RFC number, not a format name
+- RFC 9999 (suggested: heisenbug) — RFC number, not a format name
+- RIR Allocation Data (suggested: heisenbug) — Media type for registry data, not a named serialization format
+- application/alto-endpointcostparams+json | alto-endpointcostparams+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/alto-endpointpropparams+json | alto-endpointpropparams+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/alto-networkmapfilter+json | alto-networkmapfilter+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/alto-updatestreamcontrol+json | alto-updatestreamcontrol+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/alto-updatestreamparams+json | alto-updatestreamparams+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/3gpdash-qoe-report+xml (suggested: heisenbug) — MIME type, excluded by scope
+- application/3gpp-ims+xml (suggested: heisenbug) — MIME type, excluded by scope
+- application/3gpp-mbs-object-manifest+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/3gpp-mbs-user-service-descriptions+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/3gpp-media-delivery-metrics-report+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/3gppHal+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/3gppHalForms+json (suggested: heisenbug) — MIME type, excluded by scope
+- application/ATXML (suggested: heisenbug) — MIME type, excluded by scope
+- application/CEA (suggested: heisenbug) — MIME type for CEA-2018 task model, not a named serialization format
+- application/CSTAdata+xml (suggested: heisenbug) — MIME type, excluded by scope
+- application/DCD (suggested: heisenbug) — MIME type, obscure and not a named format
+- application/DII (suggested: heisenbug) — MIME type, not a named format
+- application/DIT (suggested: heisenbug) — MIME type, not a named format
+- application/EDI-consent (suggested: heisenbug) — MIME type, not a named format
+- EmergencyCallData.DeviceInfo+xml | application/EmergencyCallData.DeviceInfo+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- EmergencyCallData.LegacyESN+json | application/EmergencyCallData.LegacyESN+json (suggested: heisenbug) — MIME type for a JSON payload, not a serialization format
+- EmergencyCallData.ProviderInfo+xml | application/EmergencyCallData.ProviderInfo+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- EmergencyCallData.ServiceInfo+xml | application/EmergencyCallData.ServiceInfo+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- EmergencyCallData.SubscriberInfo+xml | application/EmergencyCallData.SubscriberInfo+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- EmergencyCallData.VEDS+xml | application/EmergencyCallData.VEDS+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- EmergencyCallData.cap+xml | application/EmergencyCallData.cap+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- application/ST2110-41 (suggested: heisenbug) — Media type for a video-related metadata transport, not a serialization format
+- application/TETRA_ISI (suggested: heisenbug) — Protocol interface media type, not a serialization format
+- application/ace-groupcomm+cbor (suggested: heisenbug) — MIME type for a CBOR payload; CBOR itself is the format
+- application/ace-trl+cbor (suggested: heisenbug) — MIME type for a CBOR payload; CBOR itself is the format
+- application/activemessage (suggested: heisenbug) — MIME type, not a named serialization format
+- application/alto-cdni+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-cdnifilter+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-costmap+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-costmapfilter+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-directory+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-endpointcost+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-endpointprop+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-error+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-networkmap+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-propmap+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-propmapparams+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-tips+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- application/alto-tipsparams+json (suggested: heisenbug) — MIME type for a JSON protocol message
+- AsyncAPI (JSON) | application/asyncapi+json (suggested: race) — API description language carried in JSON, not a serialization format
+- AsyncAPI (YAML) | application/asyncapi+yaml (suggested: leak) — API description language carried in YAML, not a serialization format
+- Atom deleted-entry (XML) | application/atomdeleted+xml (suggested: race) — MIME type for an XML payload, not a serialization format
+- ATSC DWD (XML) | application/atsc-dwd+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- application/atsc-dynamic-event-message (suggested: heisenbug) — MIME type for a broadcast message, not a serialization format
+- application/atsc-held+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- ATSC RDT (JSON) | application/atsc-rdt+json (suggested: heisenbug) — MIME type for a JSON payload, not a serialization format
+- ATSC RSAT (XML) | application/atsc-rsat+xml (suggested: heisenbug) — MIME type for an XML payload, not a serialization format
+- Authorization Policy (XML) | application/auth-policy+xml (suggested: race) — MIME type for an XML payload, not a serialization format
+- BACnet XDD (ZIP) | application/bacnet-xdd+zip (suggested: heisenbug) — A ZIP-packaged document type listed as a MIME type, not a standalone serialization format.
+- application/call-completion (suggested: heisenbug) — A bare MIME type, not a serialization format.
+- Captive Portal API (JSON) | application/captive+json (suggested: race) — An API document type over JSON; the MIME type is not a format of its own.
+- CDMI capability | application/cdmi-capability (suggested: heisenbug) — A storage-protocol object media type, not a serialization format.
+- CDMI container | application/cdmi-container (suggested: heisenbug) — A storage-protocol object media type, not a serialization format.
+- CEA-2018 (XML) | application/cea-2018+xml (suggested: heisenbug) — An XML application document type, not a serialization format.
+- application/city+json-seq (suggested: heisenbug) — A MIME type for a JSON sequence variant of CityJSON, not its own format.
+- application/client-authentication+jwt (suggested: heisenbug) — A JWT media type, not a serialization format.
+- commonground | application/commonground (suggested: heisenbug) — An obscure MIME type, not a serialization format.
+- Concise Problem Details (CBOR) | application/concise-problem-details+cbor (suggested: heisenbug) — A CBOR-based document type, not its own serialization format.
+- conference-info+xml | application/conference-info+xml (suggested: heisenbug) — An XML document type for SIP, not a serialization format.
+- COSE C509 | application/cose-c509+cbor (suggested: heisenbug) — A CBOR-based certificate media type, not a serialization format.
+- COSE C509 certificate (CBOR) | application/cose-c509-cert+cbor (suggested: heisenbug) — A CBOR certificate media type, not a serialization format.
+- COSE C509 certificate template (CBOR) | application/cose-c509-crtemplate+cbor (suggested: heisenbug) — A CBOR certificate template media type, not a serialization format.
+- COSE C509 PEM (CBOR) | application/cose-c509-pem+cbor (suggested: heisenbug) — A CBOR PEM media type, not a serialization format.
+- COSE C509 PKCS#10 (CBOR) | application/cose-c509-pkcs10+cbor (suggested: heisenbug) — A CBOR PKCS#10 media type, not a serialization format.
+- COSE C509 private key (CBOR) | application/cose-c509-privkey+cbor (suggested: heisenbug) — A CBOR private key media type, not a serialization format.
+- cose-certhash+cbor | application/cose-certhash+cbor (suggested: heisenbug) — A CBOR media type, not a serialization format.
+- DASH PATCH XML | application/dash-patch+xml (suggested: heisenbug) — An XML patch document media type, not a serialization format.
+- DAVmount | application/davmount+xml (suggested: race) — An XML WebDAV mount document type, not a serialization format.
+- dialog-info+xml | application/dialog-info+xml (suggested: heisenbug) — An XML document type for SIP, not a serialization format.
+- EAT Bundle (CBOR) | application/eat-bun+cbor (suggested: heisenbug) — An attestation bundle media type over CBOR, not a serialization format.
+- EAT Bundle (JSON) | application/eat-bun+json (suggested: heisenbug) — An attestation bundle media type over JSON, not a serialization format.
+- EAT UCCS (CBOR) | application/eat-ucs+cbor (suggested: heisenbug) — An attestation claims-set media type over CBOR, not a serialization format.
+- EAT UCCS (JSON) | application/eat-ucs+json (suggested: heisenbug) — An attestation claims-set media type over JSON, not a serialization format.
+- EmotionML | application/emotionml+xml (suggested: heisenbug) — An XML-based markup language for emotions, not a serialization format.
+- OpenID Federation entity statement (JWT) | application/entity-statement+jwt (suggested: heisenbug) — A JWT media type, not a serialization format.
+- Expect-CT report (JSON) | application/expect-ct-report+json (suggested: heisenbug) — A JSON report media type, not a serialization format.
+- explicit-registration-response+jwt | application/explicit-registration-response+jwt (suggested: heisenbug) — A JWT media type, not a serialization format.
+- application/framework-attributes+xml (suggested: heisenbug) — An XML document type, not a serialization format.
+- GeoPackage | application/geopackage+sqlite3 (suggested: race) — A SQLite-based container, and SQLite file formats are out of scope.
+- GeoPose | application/geopose+json (suggested: heisenbug) — A JSON encoding of a pose, not its own serialization format.
+- GeoXACML | application/geoxacml+json (suggested: heisenbug) — A JSON policy encoding, not its own serialization format.
+- IBE Key Request (XML) | application/ibe-key-request+xml (suggested: heisenbug) — An XML message type, not a serialization format.
+- IBE PKG Reply (XML) | application/ibe-pkg-reply+xml (suggested: heisenbug) — An XML message type, not a serialization format.
+- isComposing (XML) | application/im-iscomposing+xml (suggested: heisenbug) — An XML message type, not a serialization format.
+- application/index.response (suggested: heisenbug) — A bare MIME type, not a serialization format.
+- JF2 Feed | application/jf2feed+json (suggested: heisenbug) — A JSON feed media type, not a standalone serialization format.
+- application/json-patch-query+json (suggested: heisenbug) — Media type string for a patch query, not a named format.
+- KPML Request (XML) | application/kpml-request+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- KPML Response (XML) | application/kpml-response+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- SIP Load Control (XML) | application/load-control+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- LoST Synchronization | application/lostsync+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- Web App Manifest | application/manifest+json (suggested: race) — A JSON file/config kind, per-instance data not a format.
+- MBMS Associated Procedure Description | application/mbms-associated-procedure-description+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS Deregister | application/mbms-deregister+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS Envelope | application/mbms-envelope+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS MSK | application/mbms-msk+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS MSK Response | application/mbms-msk-response+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS Protection Description | application/mbms-protection-description+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS Reception Report | application/mbms-reception-report+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS Register | application/mbms-register+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS Register Response | application/mbms-register-response+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS Schedule | application/mbms-schedule+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- MBMS User Service Description | application/mbms-user-service-description+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- Measured Component CBOR | application/measured-component+cbor (suggested: heisenbug) — Media type for a CBOR payload; not a standalone format.
+- Measured Component JSON | application/measured-component+json (suggested: heisenbug) — Media type for a JSON payload; not a standalone format.
+- Media Policy Dataset | application/media-policy-dataset+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- Media Control | application/media_control+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- Media Server Control | application/mediaservercontrol+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- application/missing-blocks+cbor-seq (suggested: heisenbug) — Media type string, not a named format.
+- application/mosskey-data (suggested: heisenbug) — Media type string, not a named format.
+- application/mosskey-request (suggested: heisenbug) — Media type string, not a named format.
+- application/multipart-core (suggested: heisenbug) — Media type string for multipart container; not a named format.
+- application/pkix-attr-cert (suggested: heisenbug) — Media type string for attribute certificates; not a named format.
+- application/pkix-pkipath (suggested: heisenbug) — Media type string, not a named format.
+- OMA PoC settings XML | application/poc-settings+xml (suggested: heisenbug) — Media type for an XML application; not a standalone serialization format.
+- application/ppsp-tracker+json (suggested: heisenbug) — Media type string, not a named format.
+- application/provided-claims+jwt (suggested: heisenbug) — Media type string for a JWT; not a named format.
+- application/prs.alvestrand.titrax-sheet (suggested: heisenbug) — Media type string for a vendor file type.
+- application/prs.archive-markdown-format (suggested: heisenbug) — Media type string, not a serialization format.
+- application/prs.bwtc32key (suggested: heisenbug) — Media type string for a key file.
+- application/prs.hpub+zip (suggested: heisenbug) — Media type string for a publication package.
+- application/prs.implied-document+xml (suggested: heisenbug) — MIME type string, out of scope; implied-document is a media type, not a format name
+- application/prs.implied-executable (suggested: heisenbug) — MIME type string for implied executable; not a serialization format
+- application/prs.implied-object+json (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- application/prs.implied-object+json-seq (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- application/prs.implied-object+yaml (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- application/prs.implied-structure (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- application/prs.rdf-xml-crypt (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- application/prs.vcfbzip2 (suggested: heisenbug) — MIME type string; compression-wrapped vCard media type
+- application/resolve-response+jwt (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- resource-lists XML | application/resource-lists+xml (suggested: race) — Media type for XML document instances; not a standalone format
+- resource-lists-diff XML | application/resource-lists-diff+xml (suggested: heisenbug) — Media type for XML diff documents; not a standalone format
+- RLS Services XML | application/rls-services+xml (suggested: heisenbug) — Media type for XML document instances; not a standalone format
+- Roughtime malfeasance report (JSON) | application/roughtime-malfeasance+json (suggested: heisenbug) — Media type for a JSON report; per-instance data type
+- Roughtime server list (JSON) | application/roughtime-server+json (suggested: heisenbug) — Media type for a JSON server list; per-instance data type
+- application/route-apd+xml (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- ROUTE S-TSID XML | application/route-s-tsid+xml (suggested: heisenbug) — Media type for an XML document; not a standalone format
+- ROUTE USD XML | application/route-usd+xml (suggested: heisenbug) — Media type for an XML document; not a standalone format
+- application/rpki-ccr+gzip (suggested: heisenbug) — MIME type string; gzip-compressed content
+- application/rpki-checklist (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- RPKI Ghostbusters record | application/rpki-ghostbusters (suggested: heisenbug) — RPKI object media type; ASN.1/CMS-based signed object, not a general format
+- RPKI manifest | application/rpki-manifest (suggested: race) — RPKI object media type; signed object, not a general format
+- RPKI publication protocol | application/rpki-publication (suggested: heisenbug) — Protocol message media type, not a serialization format
+- RPKI signed TAL | application/rpki-signed-tal (suggested: heisenbug) — RPKI signed object media type; not a general format
+- application/rs-metadata+xml (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- SAML assertion XML | application/samlassertion+xml (suggested: npe) — Media type for SAML XML documents; not a standalone format
+- SAML metadata XML | application/samlmetadata+xml (suggested: npe) — Media type for SAML XML documents; not a standalone format
+- SARIF external properties JSON | application/sarif-external-properties+json (suggested: heisenbug) — Media type for SARIF JSON file; per-instance data type
+- SCITT receipt (COSE) | application/scitt-receipt+cose (suggested: heisenbug) — Media type for a COSE message; not a standalone format
+- SCITT statement (COSE) | application/scitt-statement+cose (suggested: heisenbug) — Media type for a COSE message; not a standalone format
+- SCVP CV request | application/scvp-cv-request (suggested: heisenbug) — Protocol request media type, not a serialization format
+- SCVP CV response | application/scvp-cv-response (suggested: heisenbug) — Protocol response media type, not a serialization format
+- SCVP VP Request | application/scvp-vp-request (suggested: heisenbug) — Protocol request media type, not a serialization format
+- SCVP VP Response | application/scvp-vp-response (suggested: heisenbug) — Protocol response media type, not a serialization format
+- Security Event Token (JWT) | application/secevent+jwt (suggested: race) — Media type for a JWT token; not a standalone format
+- SenML ETCH (CBOR) | application/senml-etch+cbor (suggested: heisenbug) — Media type for SenML CBOR variant; not a standalone format
+- SenML ETCH (JSON) | application/senml-etch+json (suggested: heisenbug) — Media type for SenML JSON variant; not a standalone format
+- session-info | application/session-info (suggested: heisenbug) — MIME type string; scope excludes MIME types
+- SET Payment Initiation | application/set-payment-initiation (suggested: heisenbug) — Payment protocol message media type, not a serialization format
+- SET Registration | application/set-registration (suggested: heisenbug) — Payment protocol message media type, not a serialization format
+- SET Registration Initiation | application/set-registration-initiation (suggested: heisenbug) — Protocol/message type from IANA media type list, not a serialization format
+- SGML Open Catalog | application/sgml-open-catalog (suggested: heisenbug) — SGML catalog file media type, not a serialization format
+- Simple Filter (XML) | application/simple-filter+xml (suggested: heisenbug) — Media type for a filter document; not a standalone named format
+- Simple Message Summary | application/simple-message-summary (suggested: heisenbug) — Message waiting summary media type; not a named serialization format
+- simpleSymbolContainer | application/simpleSymbolContainer (suggested: heisenbug) — Media type for a symbol container; not a general serialization format
+- SPIRITS Event (XML) | application/spirits-event+xml (suggested: heisenbug) — Media type for a SPIRITS event, not a named serialization format
+- SSLKEYLOGFILE | application/sslkeylogfile (suggested: heisenbug) — TLS key log file, not a serialization format; per-instance file
+- Token Status List (CWT) | application/statuslist+cwt (suggested: heisenbug) — Media type for a token document, not a format
+- Token Status List (JWT) | application/statuslist+jwt (suggested: heisenbug) — Media type for a token document, not a format
+- SUIT Envelope (COSE) | application/suit-envelope+cose (suggested: heisenbug) — Media type for a SUIT manifest envelope, not a general format
+- SUIT Report (COSE) | application/suit-report+cose (suggested: heisenbug) — Media type for a SUIT report, not a general format
+- TAMP Apex Update | application/tamp-apex-update (suggested: heisenbug) — TAMP protocol message media type, not a format
+- TAMP Apex Update Confirm | application/tamp-apex-update-confirm (suggested: heisenbug) — TAMP protocol message media type, not a format
+- TAMP Community Update | application/tamp-community-update (suggested: heisenbug) — TAMP protocol message media type, not a format
+- application/vec-package+gzip (suggested: heisenbug) — MIME type string, out of scope
+- application/vec-package+zip (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcdata-signalling (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcdata-ue-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcdata-user-profile+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-affiliation-command+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-floor-request+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-location-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-mbms-usage-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-regroup+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-service-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-signed+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-ue-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-ue-init-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcptt-user-profile+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcs-location-user-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-affiliation-command+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-affiliation-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-location-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-mbms-usage-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-regroup+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-service-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.3gpp.mcvideo-transmission-request+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp.mcvideo-ue-config+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp.mcvideo-user-profile+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp.srvcc-ext+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp.state-and-event-info+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp.ussd+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp.v2x (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp.vae-info+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp2.bcmcsinfo+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp2.sms (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3gpp2.tcap (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.3lightssoftware.imagescal (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.BCG.TrustDeclaration (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.FloGraphIt (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.HandHeld-Entertainment+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Kinar (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Mobius.DAF (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Mobius.DIS (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Mobius.MBK (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Mobius.MQY (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Mobius.MSL (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Mobius.PLC (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.Mobius.TXF (suggested: heisenbug) — MIME type string, not a format name
+- Sandboxels save format (JSON) | application/vnd.R74n.sandboxels+json (suggested: heisenbug) — Per-application JSON save file; JSON is the format, MIME type out of scope
+- application/vnd.RenLearn.rlprint (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.SimTech-MindMapper (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.abdalsecuritygroup.lockbox (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.accpac.simply.aso (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.accpac.simply.imp (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.acm.addressxfer+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.acm.chatbot+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.acucobol (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.adobe.formscentral.fcdt (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.adobe.fxp (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.aethel.package (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.aether.imp (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.afpc.modca-pagesegment (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.agentmug.agent+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.agtp.identity+json (suggested: heisenbug) — Media type string, not a format name
+- application/vnd.agtp.identity+yaml (suggested: heisenbug) — Media type string, not a format name
+- application/vnd.ah-barcode (suggested: heisenbug) — Vendor media type string
+- application/vnd.ahead.space (suggested: heisenbug) — Vendor media type string
+- application/vnd.airzip.filesecure.azf (suggested: heisenbug) — Vendor media type string
+- application/vnd.airzip.filesecure.azs (suggested: heisenbug) — Vendor media type string
+- application/vnd.americandynamics.acc (suggested: heisenbug) — Vendor media type string
+- application/vnd.amiga.ami (suggested: heisenbug) — Vendor media type string
+- application/vnd.amundsen.maze+xml (suggested: heisenbug) — Media type string
+- application/vnd.apexlang (suggested: heisenbug) — Media type for a language, not a serialization format
+- application/vnd.aplextor.warrp+json (suggested: heisenbug) — Media type string
+- application/vnd.apothekende.reservation+json (suggested: heisenbug) — Media type string
+- application/vnd.apple.steering-list (suggested: heisenbug) — Media type string
+- application/vnd.arastra.swi (suggested: heisenbug) — Media type string
+- application/vnd.artisan+json (suggested: heisenbug) — Media type string
+- application/vnd.artsquare (suggested: heisenbug) — Media type string
+- application/vnd.as207960.vas.config+jer (suggested: heisenbug) — Media type string
+- application/vnd.as207960.vas.config+uper (suggested: heisenbug) — Media type string
+- application/vnd.as207960.vas.tap+jer (suggested: heisenbug) — Media type string
+- application/vnd.as207960.vas.tap+uper (suggested: heisenbug) — Media type string
+- application/vnd.astraea-software.iota (suggested: heisenbug) — Media type string
+- application/vnd.audiograph (suggested: heisenbug) — Media type string
+- application/vnd.aumtrix.aum (suggested: heisenbug) — Media type string
+- application/vnd.avalon+json (suggested: heisenbug) — Media type string
+- application/vnd.avistar+xml (suggested: heisenbug) — Media type string
+- application/vnd.bekitzur-stech+json (suggested: heisenbug) — Media type string
+- application/vnd.belightsoft.lhzd+zip (suggested: heisenbug) — Media type string
+- application/vnd.belightsoft.lhzl+zip (suggested: heisenbug) — Media type string
+- application/vnd.bint.med-content (suggested: heisenbug) — Media type string
+- application/vnd.blink-idb-value-wrapper (suggested: heisenbug) — Media type string
+- application/vnd.blockfact.facts (suggested: heisenbug) — Media type string
+- application/vnd.blueice.multipass (suggested: heisenbug) — Media type string
+- BYU UAPI (JSON) | application/vnd.byu.uapi+json (suggested: heisenbug) — MIME type for a JSON-based API profile, not a serialization format
+- c3voc schedule (JSON) | application/vnd.c3voc.schedule+json (suggested: race) — Conference schedule JSON profile; a MIME type, not a format
+- c3voc schedule (XML) | application/vnd.c3voc.schedule+xml (suggested: race) — Conference schedule XML profile; a MIME type, not a format
+- application/vnd.cab-jscript (suggested: heisenbug) — Bare MIME type string for a script format; not a serialization format
+- application/vnd.capasystems-pg+json (suggested: heisenbug) — Bare MIME type string; JSON profile, not a format name
+- application/vnd.century-systems.tcp_stream (suggested: heisenbug) — Bare MIME type string; not a serialization format name
+- application/vnd.chipnuts.karaoke-mmd (suggested: heisenbug) — Bare MIME type for a karaoke file; not a serialization format
+- application/vnd.claymore (suggested: heisenbug) — Bare MIME type string; vendor application file
+- application/vnd.cluetrust.cartomobile-config (suggested: heisenbug) — Bare MIME type for app config file; out of scope
+- application/vnd.cluetrust.cartomobile-config-pkg (suggested: heisenbug) — Bare MIME type for app config package; out of scope
+- application/vnd.cmmf-configuration-information+json (suggested: heisenbug) — Bare MIME type string; JSON profile
+- application/vnd.cmmf-efd+xml (suggested: heisenbug) — Bare MIME type string; XML profile
+- application/vnd.cmmf-encoder-configuration+json (suggested: heisenbug) — Bare MIME type string; JSON profile
+- application/vnd.codynamicslab.latch (suggested: heisenbug) — Bare MIME type string; vendor file
+- application/vnd.codynamicslab.latchdoc (suggested: heisenbug) — Bare MIME type string; vendor document
+- application/vnd.colabox.fppd+json (suggested: heisenbug) — Bare MIME type string; JSON profile
+- application/vnd.collection.doc+json (suggested: heisenbug) — Bare MIME type string; Collection+JSON variant media type
+- application/vnd.collection.next+json (suggested: heisenbug) — Bare MIME type string; Collection+JSON variant media type
+- application/vnd.commerce-battelle (suggested: heisenbug) — Bare MIME type string; vendor file
+- application/vnd.commonspace (suggested: heisenbug) — Bare MIME type string; vendor file
+- application/vnd.contact.cmsg (suggested: heisenbug) — Bare MIME type string; vendor file
+- Ignition | application/vnd.coreos.ignition+json (suggested: race) — Ignition is a config schema/tool; JSON profile, not a serialization format
+- application/vnd.cosmocaller (suggested: heisenbug) — Bare MIME type string; vendor file
+- application/vnd.crick.clicker (suggested: heisenbug) — Bare MIME type string; vendor application file
+- application/vnd.crick.clicker.keyboard (suggested: heisenbug) — Bare MIME type string; vendor application file
+- application/vnd.crick.clicker.palette (suggested: heisenbug) — Bare MIME type string; vendor application file
+- application/vnd.crick.clicker.template (suggested: heisenbug) — Bare MIME type string; vendor application file
+- application/vnd.crick.clicker.wordbank (suggested: heisenbug) — Bare MIME type string; vendor application file
+- application/vnd.criticaltools.wbs+xml (suggested: heisenbug) — Bare MIME type string; XML profile
+- application/vnd.cryptii.pipe+json (suggested: heisenbug) — Bare MIME type string; JSON profile
+- application/vnd.crypto-shade-file (suggested: heisenbug) — Bare MIME type string; encrypted file, out of scope
+- application/vnd.cryptomator.vault (suggested: heisenbug) — Bare MIME type string; encrypted vault file, out of scope
+- application/vnd.ctc-posml (suggested: heisenbug) — Bare MIME type string; vendor file
+- application/vnd.ctct.ws+xml (suggested: heisenbug) — Bare MIME type string; XML profile
+- PPD | application/vnd.cups-ppd (suggested: heisenbug) — Printer description file format; not a general serialization format
+- application/vnd.cyan.dean.root+xml (suggested: heisenbug) — Bare MIME type string; XML profile
+- application/vnd.data-vision.rdz (suggested: heisenbug) — Bare MIME type string; vendor report file
+- Frictionless Data Package (JSON) | application/vnd.datapackage+json (suggested: race) — JSON descriptor profile; a MIME type, not its own encoding
+- application/vnd.dcmp+xml (suggested: heisenbug) — Bare MIME type string; XML profile
+- application/vnd.dece.data (suggested: heisenbug) — Bare MIME type string; vendor file
+- application/vnd.deckyard.deck (suggested: heisenbug) — MIME type string, not a format name.
+- application/vnd.denovo.fcselayout-link (suggested: heisenbug) — MIME type string, not a format name.
+- application/vnd.deut+json (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.digitalstack.document+zip (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.dir-bi.plate-dl-nosuffix (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.dm.delegation+xml (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.document+json (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.doremir.scorecloud-binary-document (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.drawoble.drawing+zip (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.drive+json (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.dvb.notif-init+xml (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.dvb.service (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.easykaraoke.cdgdownload (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ecdis-update (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ecip.rlp (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.eclipse.ditto+json (suggested: race) — MIME type string, out of scope.
+- application/vnd.ecowin.chart (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ecowin.filerequest (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ecowin.fileupdate (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ecowin.series (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ecowin.seriesrequest (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ecowin.seriesupdate (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.edulith.edux+json (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.emclient.accessrequest+xml (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.emilia.authorization-evidence-challenge+json (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.emirian.blueprint (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.enphase.envoy (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.eprints.data+xml (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.epson.esf (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.epson.msf (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.epson.quickanime (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.epson.salt (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.epson.ssf (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.ericsson.quickcall (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.espass-espass+zip (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.evdelion.utlagg+json (suggested: heisenbug) — MIME type string, out of scope.
+- application/vnd.evolv.ecig.profile (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.evolv.ecig.settings (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.evolv.ecig.theme (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.excelano.slipcase+zip (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.exstream-empower+zip (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.exstream-package (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.ezpix-album (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.ezpix-package (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.f-secure.mobile (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fabylon.book (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.faf+yaml (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fafa+yaml (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fafm+yaml (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fastcopy-disk-image (suggested: heisenbug) — MIME type string for a disk image, not a named format
+- application/vnd.ficlab.flb+zip (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fiduswriter+zip (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fiduswriter.book+zip (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fiduswriter.template+zip (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.filmit.zfc (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.firemonkeys.cloudcell (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fluxtime.clip (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.foritech.container (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.freelog.comic (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.frogans.fnc (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.frogans.ltf (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fsc.weblaunch (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fujifilm.fb.jfi+xml (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fujixerox.ART-EX (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fujixerox.ART4 (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fujixerox.ddd (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fut-misnet (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.fuzzysheet (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.g3pix.g3fc (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.genomatix.tuxedo (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.gentics.grd+json (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.geocube+xml (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.geometry-explorer (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.geospace (suggested: heisenbug) — MIME type string, not a named format
+- application/vnd.geovirtuallis.geov+zip (suggested: heisenbug) — MIME type string, not a format name; excluded by scope
+- application/vnd.godot.project.binary (suggested: heisenbug) — MIME type string; Godot binary project is a file, not named format
+- application/vnd.godot.project.text (suggested: heisenbug) — MIME type string; Godot text project file, out of scope
+- application/vnd.gov.sk.e-form+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.gov.sk.e-form+zip (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.gov.sk.xmldatacontainer+xml (suggested: heisenbug) — MIME type string, not a format name
+- GPXSee map XML | application/vnd.gpxsee.map+xml (suggested: heisenbug) — Application-specific map file MIME type, not a serialization format
+- application/vnd.hcl-bireports (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.hhe.lesson-player (suggested: heisenbug) — MIME type string for a product file, not a format name
+- application/vnd.httphone (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.hyper+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.hyper-item+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.hyperdrive+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.ibus+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.idop+zip (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.igloader (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.infotech.project (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.infotech.project+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.innopath.wamp.notification (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.insors.igm (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.intercon.formnet (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.intertrust.nncp (suggested: heisenbug) — MIME type string, not a format name
+- ipunplugged rcprofile | application/vnd.ipunplugged.rcprofile (suggested: heisenbug) — Vendor MIME type for a profile file, not a serialization format
+- irepository package+xml | application/vnd.irepository.package+xml (suggested: heisenbug) — Vendor package MIME type, not a serialization format
+- isac fcs | application/vnd.isac.fcs (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet directory service | application/vnd.japannet-directory-service (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet jpnstore wakeup | application/vnd.japannet-jpnstore-wakeup (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet payment wakeup | application/vnd.japannet-payment-wakeup (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet registration | application/vnd.japannet-registration (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet registration wakeup | application/vnd.japannet-registration-wakeup (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet setstore wakeup | application/vnd.japannet-setstore-wakeup (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet verification | application/vnd.japannet-verification (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- japannet verification wakeup | application/vnd.japannet-verification-wakeup (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- joost joda archive | application/vnd.joost.joda-archive (suggested: heisenbug) — Vendor MIME type for an archive, not a serialization format
+- jsk isdn ngn | application/vnd.jsk.isdn-ngn (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- jupiter jdx+json | application/vnd.jupiter.jdx+json (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- KFormula | application/vnd.kde.kformula (suggested: heisenbug) — Application document MIME type, not a serialization format
+- Kivio | application/vnd.kde.kivio (suggested: heisenbug) — Application document MIME type, not a serialization format
+- Kontour | application/vnd.kde.kontour (suggested: heisenbug) — Vector drawing app file type, listed as a MIME type, not a serialization format.
+- KPresenter | application/vnd.kde.kpresenter (suggested: heisenbug) — Presentation application document format, known here only via a MIME type.
+- KSpread | application/vnd.kde.kspread (suggested: heisenbug) — Spreadsheet application document format, known here only via a MIME type.
+- KWord | application/vnd.kde.kword (suggested: heisenbug) — Word processor document format, known here only via a MIME type.
+- application/vnd.kenameaapp (suggested: heisenbug) — Bare MIME type string, not a named serialization format.
+- Keyman KMP | application/vnd.keyman.kmp+zip (suggested: heisenbug) — Keyboard package zip for an app, known only via a MIME type.
+- Keyman KMX | application/vnd.keyman.kmx (suggested: heisenbug) — Compiled keyboard file for an app, known only via a MIME type.
+- application/vnd.kidspiration (suggested: heisenbug) — Bare MIME type for an application file, not a serialization format.
+- application/vnd.klypix+zip (suggested: heisenbug) — Bare MIME type string for an app-specific zip.
+- application/vnd.kodak-descriptor (suggested: heisenbug) — Bare MIME type string, not a named serialization format.
+- application/vnd.krypteon.krpt (suggested: heisenbug) — Bare MIME type string for a proprietary file.
+- application/vnd.las.las+json (suggested: heisenbug) — MIME type string for a vendor JSON payload, not a format.
+- application/vnd.las.las+xml (suggested: heisenbug) — MIME type string for a vendor XML payload, not a format.
+- application/vnd.ldev.productlicensing (suggested: heisenbug) — Bare MIME type string for a licensing file.
+- application/vnd.leap+json (suggested: heisenbug) — MIME type string for a vendor JSON payload, not a format.
+- Liberty Request XML | application/vnd.liberty-request+xml (suggested: heisenbug) — Vendor XML vocabulary known by MIME type, not a standalone serialization format.
+- application/vnd.llamagraphics.life-balance.desktop (suggested: heisenbug) — Bare MIME type string for an app file.
+- application/vnd.llamagraphics.life-balance.exchange+xml (suggested: heisenbug) — MIME type string for a vendor XML exchange payload.
+- application/vnd.logipipe.circuit+zip (suggested: heisenbug) — Bare MIME type string for a zip bundle.
+- Lotus 1-2-3 | application/vnd.lotus-1-2-3 (suggested: race) — Spreadsheet application file format, not a general serialization format.
+- Lotus Approach | application/vnd.lotus-approach (suggested: heisenbug) — Database application file format, not a serialization format.
+- Lotus Freelance | application/vnd.lotus-freelance (suggested: heisenbug) — Presentation application file format, not a serialization format.
+- Lotus Notes | application/vnd.lotus-notes (suggested: race) — Groupware application database format, not a serialization format.
+- application/vnd.lukuid.package+zip (suggested: heisenbug) — Bare MIME type string for a zip package.
+- application/vnd.majikah.bundle (suggested: heisenbug) — Bare MIME type string, not a named serialization format.
+- application/vnd.majikah.mjksig (suggested: heisenbug) — Bare MIME type string for a signature file.
+- application/vnd.majikah.mjksmap (suggested: heisenbug) — Bare MIME type string for a map file.
+- application/vnd.mdl-mbsdf (suggested: heisenbug) — Bare MIME type string, not a named serialization format.
+- application/vnd.medicalholodeck.recordxr (suggested: heisenbug) — Bare MIME type string for an app record file.
+- application/vnd.meridian-slingshot (suggested: heisenbug) — Bare MIME type string, not a named serialization format.
+- application/vnd.micro+json (suggested: heisenbug) — MIME type string for a vendor JSON payload, not a format.
+- application/vnd.minisoft-hp3000-save (suggested: heisenbug) — Bare MIME type string for a tape-save file.
+- application/vnd.mohnetic (suggested: heisenbug) — Bare MIME type string, not a named serialization format.
+- application/vnd.multiad.creator.cif (suggested: heisenbug) — Bare MIME type string for an app file.
+- application/vnd.musician (suggested: heisenbug) — Bare MIME type string for a music app file.
+- application/vnd.nacamar.ybrid+json (suggested: heisenbug) — MIME type string for a vendor JSON payload, not a format.
+- application/vnd.nanorix.auditproof+json (suggested: heisenbug) — MIME type string for a vendor JSON payload, not a format.
+- NATO Binding Data Object (CBOR) | application/vnd.nato.bindingdataobject+cbor (suggested: heisenbug) — Media type for per-instance CBOR object, not a separate format.
+- NATO Binding Data Object (JSON) | application/vnd.nato.bindingdataobject+json (suggested: heisenbug) — Media type for per-instance JSON object, not a separate format.
+- NATO Binding Data Object (XML) | application/vnd.nato.bindingdataobject+xml (suggested: heisenbug) — MIME type string for a vendor XML document, not a named serialization format
+- application/vnd.nato.openxmlformats-package.iepd+zip (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.ncd.control (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.ncd.reference (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nearst.inv+json (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nebumind.line (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.neurolanguage.nlu (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.ngdtuanh.abook+zip (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.ngdtuanh.abookproj+zip (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nila.protobuf-bundle+zip (suggested: heisenbug) — MIME type string for a zip bundle, not a format name
+- application/vnd.nnu.profile+json (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.noblenet-directory (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.noblenet-sealer (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.noblenet-web (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.catalogs (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.conml+wbxml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.conml+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.iSDS-radio-presets (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.iptv.config+xml (suggested: heisenbug) — MIME type string, out of scope
+- OMA Landmark (WBXML) | application/vnd.nokia.landmark+wbxml (suggested: heisenbug) — Media type registration for a landmark document, not a general serialization format
+- OMA Landmark (XML) | application/vnd.nokia.landmark+xml (suggested: heisenbug) — Media type registration for a landmark document, not a general serialization format
+- OMA Landmark Collection (XML) | application/vnd.nokia.landmarkcollection+xml (suggested: heisenbug) — Media type registration for a landmark collection document, not a serialization format
+- application/vnd.nokia.n-gage.ac+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.n-gage.data (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.ncd (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.pcd+wbxml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.pcd+xml (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.radio-preset (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nokia.radio-presets (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.nomos+json (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.novadigm.EDM (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.novadigm.EDX (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.novadigm.EXT (suggested: heisenbug) — MIME type string, out of scope
+- application/vnd.oai.workflows (suggested: heisenbug) — MIME type string, out of scope
+- OpenDocument Base | application/vnd.oasis.opendocument.base (suggested: race) — Office document file type, not a serialization format; MIME listing
+- OpenDocument Chart | application/vnd.oasis.opendocument.chart (suggested: race) — Office document file type, not a serialization format; MIME listing
+- OpenDocument Chart Template | application/vnd.oasis.opendocument.chart-template (suggested: heisenbug) — Office document template type, not a serialization format
+- OpenDocument Database | application/vnd.oasis.opendocument.database (suggested: race) — Office document file type, not a serialization format
+- OpenDocument Formula | application/vnd.oasis.opendocument.formula (suggested: race) — Office document file type, not a serialization format
+- OpenDocument Formula Template | application/vnd.oasis.opendocument.formula-template (suggested: heisenbug) — Office document template type, not a serialization format
+- OpenDocument Graphics | application/vnd.oasis.opendocument.graphics (suggested: race) — Document file type/MIME registration, not a serialization format.
+- OpenDocument Graphics Template | application/vnd.oasis.opendocument.graphics-template (suggested: heisenbug) — Document template MIME type, not a serialization format.
+- OpenDocument Image | application/vnd.oasis.opendocument.image (suggested: race) — Document file MIME type, not a serialization format.
+- OpenDocument Image Template | application/vnd.oasis.opendocument.image-template (suggested: heisenbug) — Document template MIME type, not a serialization format.
+- OpenDocument Presentation | application/vnd.oasis.opendocument.presentation (suggested: leak) — Document file MIME type, not a serialization format.
+- OpenDocument Presentation Template | application/vnd.oasis.opendocument.presentation-template (suggested: heisenbug) — Document template MIME type, not a serialization format.
+- OpenDocument Spreadsheet | application/vnd.oasis.opendocument.spreadsheet (suggested: leak) — Document file MIME type, not a serialization format.
+- OpenDocument Spreadsheet Template | application/vnd.oasis.opendocument.spreadsheet-template (suggested: heisenbug) — Document template MIME type, not a serialization format.
+- OpenDocument Text | application/vnd.oasis.opendocument.text (suggested: leak) — Document file MIME type, not a serialization format.
+- OpenDocument Text Master | application/vnd.oasis.opendocument.text-master (suggested: heisenbug) — Document file MIME type, not a serialization format.
+- OpenDocument Text Master Template | application/vnd.oasis.opendocument.text-master-template (suggested: heisenbug) — Document template MIME type, not a serialization format.
+- OpenDocument Text Template | application/vnd.oasis.opendocument.text-template (suggested: heisenbug) — Document template MIME type, not a serialization format.
+- OpenDocument Text Web | application/vnd.oasis.opendocument.text-web (suggested: heisenbug) — Document file MIME type, not a serialization format.
+- OCF CBOR | application/vnd.ocf+cbor (suggested: heisenbug) — Media type for CBOR payloads, not a separate format.
+- OMA XCAP directory document | application/vnd.oma.xcap-directory+xml (suggested: heisenbug) — Protocol document type MIME registration, not a general format.
+- OMA DS email object | application/vnd.omads-email+xml (suggested: heisenbug) — OMA DS object MIME type, not a serialization format.
+- OMA DS file object | application/vnd.omads-file+xml (suggested: heisenbug) — OMA DS object MIME type, not a serialization format.
+- OMA DS folder object | application/vnd.omads-folder+xml (suggested: heisenbug) — OMA DS object MIME type, not a serialization format.
+- OMA SUPL INIT | application/vnd.omaloc-supl-init (suggested: heisenbug) — Location protocol message type, not a serialization format.
+- application/vnd.oms.cellular-cose-content+cbor (suggested: heisenbug) — MIME type string, not a format name.
+- application/vnd.onepager (suggested: heisenbug) — Vendor application file MIME type, not a serialization format.
+- application/vnd.onepagertamp (suggested: heisenbug) — Vendor application file MIME type, not a serialization format.
+- application/vnd.onepagertamx (suggested: heisenbug) — Vendor application file MIME type, not a serialization format.
+- application/vnd.onepagertat (suggested: heisenbug) — Vendor application file MIME type, not a serialization format.
+- application/vnd.onepagertatp (suggested: heisenbug) — Vendor application file MIME type, not a serialization format.
+- application/vnd.onepagertatx (suggested: heisenbug) — Vendor application file MIME type, not a serialization format.
+- ONVIF metadata | application/vnd.onvif.metadata (suggested: heisenbug) — Camera metadata MIME type, not a serialization format.
+- application/vnd.ootmm.patch+zip (suggested: heisenbug) — Game patch zip MIME type, not a serialization format.
+- application/vnd.openblox.game+xml (suggested: heisenbug) — Game file MIME type, not a serialization format.
+- application/vnd.openblox.game-binary (suggested: heisenbug) — Game file MIME type, not a serialization format.
+- OpenVPI DSPX | application/vnd.openvpi.dspx+json (suggested: heisenbug) — Music project file MIME type, not a serialization format.
+- Office Open XML theme | application/vnd.openxmlformats-officedocument.theme+xml (suggested: heisenbug) — Office theme part MIME type, not a serialization format.
+- OPC core properties | application/vnd.openxmlformats-package.core-properties+xml (suggested: heisenbug) — MIME type for an OPC package part, not a standalone serialization format
+- Oracle Resource JSON | application/vnd.oracle.resource+json (suggested: heisenbug) — MIME type for a JSON document kind, not a format
+- application/vnd.orange.indata (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.osa.netdeploy (suggested: heisenbug) — Vendor MIME type string, out of scope
+- MapGuide Package | application/vnd.osgeo.mapguide.package (suggested: heisenbug) — Application package MIME type, not a serialization format
+- application/vnd.otps.ct-kip+xml (suggested: heisenbug) — MIME type for a key-provisioning protocol XML; out of scope
+- application/vnd.patentdive (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.patientecommsdoc (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pawaafile (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pebblestream.psosf+zip (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.penguin-pn.theuip (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pg.format (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pg.osasli (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.phbk+xml (suggested: heisenbug) — MIME type for a specific XML document, out of scope
+- application/vnd.piaccess.application-licence (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pmi.widget (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pocketlearn (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.portableweb+zip (suggested: heisenbug) — Vendor MIME type for a zip package, out of scope
+- application/vnd.preminet (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.previewsystems.box (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.prismatic (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.prml+yaml (suggested: heisenbug) — MIME type for a YAML document kind, out of scope
+- application/vnd.project-graph (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pt.mundusmundi (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.publishare-delta-tree (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.pvi.ptid1 (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.quantumsequrity.qnsqy (suggested: heisenbug) — Vendor MIME type string, out of scope
+- application/vnd.quobject-quoxdocument (suggested: heisenbug) — Vendor MIME type string, out of scope
+- Radisys MSML audit XML | application/vnd.radisys.msml-audit+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML audit-conf XML | application/vnd.radisys.msml-audit-conf+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML audit-conn XML | application/vnd.radisys.msml-audit-conn+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML audit-dialog XML | application/vnd.radisys.msml-audit-dialog+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML audit-stream XML | application/vnd.radisys.msml-audit-stream+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML conf XML | application/vnd.radisys.msml-conf+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML dialog XML | application/vnd.radisys.msml-dialog+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML dialog-base XML | application/vnd.radisys.msml-dialog-base+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML dialog-fax-detect XML | application/vnd.radisys.msml-dialog-fax-detect+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML dialog-fax-sendrecv XML | application/vnd.radisys.msml-dialog-fax-sendrecv+xml (suggested: heisenbug) — Protocol-specific XML document type, not a serialization format
+- Radisys MSML dialog-group XML | application/vnd.radisys.msml-dialog-group+xml (suggested: heisenbug) — MIME type for a specific application XML; not a standalone serialization format
+- Radisys MSML dialog-speech XML | application/vnd.radisys.msml-dialog-speech+xml (suggested: heisenbug) — MIME type for a specific application XML; not a standalone serialization format
+- Radisys MSML dialog-transform XML | application/vnd.radisys.msml-dialog-transform+xml (suggested: heisenbug) — MIME type for a specific application XML; not a standalone serialization format
+- application/vnd.rainstor.data (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.realvnc.bed (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.resilient.logic (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.rig.cryptonote (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.route66.link66+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.ruckus.download (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.sailingtracker.track (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.salvanote.sal (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.sbm.mid2 (suggested: heisenbug) — MIME type string, not a format name
+- SEIS JSON | application/vnd.seis+json (suggested: race) — Application-specific JSON payload type; MIME type, not a serialization format
+- Shade save file | application/vnd.shade-save-file (suggested: heisenbug) — Application save file MIME type, not a general serialization format
+- Shana Informed formdata | application/vnd.shana.informed.formdata (suggested: race) — Application-specific form data MIME type
+- Shana Informed formtemplate | application/vnd.shana.informed.formtemplate (suggested: race) — Application-specific form template MIME type
+- Shana Informed interchange | application/vnd.shana.informed.interchange (suggested: race) — Application-specific interchange MIME type
+- Shana Informed package | application/vnd.shana.informed.package (suggested: race) — Application-specific package MIME type
+- sigrok session | application/vnd.sigrok.session (suggested: heisenbug) — Application session file MIME type, not a general serialization format
+- SIRTX vmv0 | application/vnd.sirtx.vmv0 (suggested: heisenbug) — Application-specific MIME type
+- application/vnd.smintio.portals.archive (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.snesdev-page-table (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.software602.filler.form+xml (suggested: race) — MIME type string, not a format name
+- application/vnd.software602.filler.form-xml-zip (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.solent.sdkm+xml (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.spotfire.dxp (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.spotfire.sfs (suggested: heisenbug) — MIME type string, not a format name
+- StepMania stepchart | application/vnd.stepmania.stepchart (suggested: leak) — Game chart file MIME type, not a general serialization format
+- application/vnd.street-stream (suggested: heisenbug) — MIME type string, not a format name
+- WADL | application/vnd.sun.wadl+xml (suggested: race) — WADL is an interface description language, not an encoding; out of scope
+- application/vnd.superfile.super (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.sus-calendar (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.svr.receipt+json (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.swiftview-ics (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.sycle+xml (suggested: heisenbug) — MIME type string, not a format name
+- Syft JSON | application/vnd.syft+json (suggested: race) — Application-specific JSON output MIME type
+- SyncML DM WBXML | application/vnd.syncml.dm+wbxml (suggested: heisenbug) — SyncML-specific MIME type; WBXML itself is the format
+- SyncML DM XML | application/vnd.syncml.dm+xml (suggested: race) — SyncML-specific XML MIME type, not a standalone format
+- application/vnd.syncml.dm.notification (suggested: heisenbug) — MIME type string, not a format name
+- application/vnd.syncml.dmddf+wbxml (suggested: heisenbug) — MIME type string for a SyncML DDF document, not a named serialization format
+- SyncML DM DDF (XML) | application/vnd.syncml.dmddf+xml (suggested: heisenbug) — MIME type for a specific SyncML XML document type, not a general format
+- SyncML DM TNDS (WBXML) | application/vnd.syncml.dmtnds+wbxml (suggested: heisenbug) — MIME type for a WBXML-encoded SyncML document, not a named format
+- SyncML DM TNDS (XML) | application/vnd.syncml.dmtnds+xml (suggested: heisenbug) — MIME type for a SyncML TNDS XML document, not a general format
+- application/vnd.tablafocus.notation (suggested: heisenbug) — Vendor MIME type for a notation file, not a serialization format
+- Table Schema (JSON) | application/vnd.tableschema+json (suggested: heisenbug) — Schema description language for tabular data, which scope excludes
+- application/vnd.tao.intent-module-archive (suggested: heisenbug) — Vendor archive MIME type, not a serialization format
+- application/vnd.think-cell.ppttc+json (suggested: heisenbug) — Vendor MIME type for a product's JSON input, not a format
+- application/vnd.tmd.mediaflex.api+xml (suggested: heisenbug) — Vendor API MIME type, not a serialization format
+- application/vnd.tri.onesource (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.trid.tpt (suggested: heisenbug) — Vendor application file MIME type, not a serialization format
+- application/vnd.triscape.mxs (suggested: heisenbug) — Vendor application file MIME type, not a serialization format
+- UIC OSDM (JSON) | application/vnd.uic.osdm+json (suggested: heisenbug) — Ticketing API data model over JSON, not a serialization format
+- application/vnd.uoml+xml (suggested: heisenbug) — MIME type for a specific XML vocabulary, not a serialization format
+- application/vnd.vd-study (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.vel+json (suggested: heisenbug) — Vendor JSON MIME type, not a serialization format
+- application/vnd.veritone.aion+json (suggested: heisenbug) — Vendor JSON MIME type, not a serialization format
+- application/vnd.vertifile.pvf (suggested: heisenbug) — Vendor document MIME type, not a serialization format
+- application/vnd.veryant.thin (suggested: heisenbug) — Vendor client MIME type, not a serialization format
+- application/vnd.ves.encrypted (suggested: heisenbug) — Encrypted container MIME type; encryption formats are out of scope
+- application/vnd.vimina.vma (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.visionary (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.vocalshaper.vsp4 (suggested: race) — Vocal synthesis project file MIME type, not a serialization format
+- application/vnd.wantverse (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.wasmflow.wafl (suggested: heisenbug) — Vendor workflow MIME type, not a serialization format
+- application/vnd.webturbo (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.wiredwebservices.wws (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.wolfram.mathematica (suggested: race) — MIME type for Mathematica files, not a general serialization format
+- application/vnd.wrq-hp3000-labelled (suggested: heisenbug) — MIME type for HP3000 labelled files, not a serialization format
+- application/vnd.wv.csp+wbxml (suggested: heisenbug) — MIME type for a Wireless Village protocol document, not a general format
+- application/vnd.wv.csp+xml (suggested: heisenbug) — MIME type for a Wireless Village protocol document, not a general format
+- application/vnd.wv.ssp+xml (suggested: heisenbug) — MIME type for a Wireless Village protocol document, not a general format
+- XACML JSON profile | application/vnd.xacml+json (suggested: heisenbug) — Policy request profile, not a standalone serialization format
+- application/vnd.xarin.cpj (suggested: heisenbug) — Vendor MIME type, not a serialization format
+- application/vnd.xfdl.webform (suggested: heisenbug) — Vendor form MIME type, not a serialization format
+- voucher-cms+json | application/voucher-cms+json (suggested: heisenbug) — MIME type for a voucher artifact, not a serialization format
+- voucher-jws+json | application/voucher-jws+json (suggested: heisenbug) — MIME type for a voucher artifact, not a serialization format
+- watcherinfo+xml | application/watcherinfo+xml (suggested: heisenbug) — MIME type for presence watcher info XML, not a serialization format
+- WS-Policy | application/wspolicy+xml (suggested: race) — Policy framework specification, not a serialization format
+- application/x-pki-message (suggested: heisenbug) — MIME type string
+- application/xcap-att+xml (suggested: heisenbug) — MIME type string
+- application/xcap-caps+xml (suggested: heisenbug) — MIME type string
+- application/xcap-diff+xml (suggested: heisenbug) — MIME type string
+- application/xcap-error+xml (suggested: heisenbug) — MIME type string
+- application/xcon-conference-info+xml (suggested: heisenbug) — MIME type string
+- application/xcon-conference-info-diff+xml (suggested: heisenbug) — MIME type string
+- application/xml-external-parsed-entity (suggested: heisenbug) — MIME type string
+- application/xml-patch+xml (suggested: heisenbug) — MIME type string
+- application/yang-data+cbor (suggested: heisenbug) — MIME type string
+- application/yang-data+json (suggested: heisenbug) — MIME type string
+- application/yang-data+xml (suggested: heisenbug) — MIME type string
+- application/yang-patch+json (suggested: heisenbug) — MIME type string
+- application/yang-patch+xml (suggested: heisenbug) — MIME type string
+- application/yang-sid+json (suggested: heisenbug) — MIME type string
+- atsc-dynamic-event-message (suggested: heisenbug) — MIME type string
+- Batch SMTP (suggested: race) — MIME type for batched SMTP, not a serialization format
+- CBOR Concise Problem Details | concise-problem-details+cbor (suggested: heisenbug) — MIME type for problem details, not a format itself
+- cose-c509-crtemplate+cbor (suggested: heisenbug) — MIME type string
+- framework-attributes+xml (suggested: race) — MIME type string
+- MathML | http://www.w3.org/TR/MathML3/appendixb.html (suggested: race) — Math markup language, not a serialization format
+- SVG | http://www.w3.org/TR/SVG/mimereg.html (suggested: leak) — Image format, not a data serialization format
+- https://doi.org/10.17487/RFC8877 (suggested: heisenbug) — DOI URL, not a format name
+- https://doi.org/10.23919/EECSI48112.2019.8977050 (suggested: heisenbug) — DOI URL, not a format name
+- https://doi.org/10.4230/OASIcs.SLATE.2014.93 (suggested: heisenbug) — DOI URL, not a format name
+- https://doi.org/10.5120/ijca2018916670 (suggested: heisenbug) — DOI URL, not a format name
+- https://github.com/OneNoteDev/GoldFish (suggested: heisenbug) — Repository URL, not a format name
+- https://github.com/PelionIoT/cbor-sync (suggested: heisenbug) — CBOR library repository URL
+- FST | https://github.com/RuedigerMoeller/fast-serialization (suggested: heisenbug) — Java serialization library, not a format
+- PotentCodables | https://github.com/outfoxx/PotentCodables (suggested: heisenbug) — Swift library, not a format
+- https://public.ccsds.org/Pubs/911x2b3.pdf (suggested: heisenbug) — PDF URL, not a format name
+- JT | model/JT (suggested: heisenbug) — 3D CAD visualization format, not a data serialization format
+- model/vnd.pygrassreal.py3s (suggested: heisenbug) — IANA media type string for a 3D model file, not a serialization format
+- model/vnd.pygrassreal.py4s (suggested: heisenbug) — IANA media type string for a 3D model file, not a serialization format
+- model/vnd.valve.source.compiled-map (suggested: heisenbug) — Media type for a compiled game map file, not a serialization format
+- multipart/vnd.bint.med-plus (suggested: heisenbug) — MIME type string, out of scope
+- prs.alvestrand.titrax-sheet (suggested: heisenbug) — MIME type string for a product-specific file
+- prs.archive-markdown-format (suggested: heisenbug) — MIME type string for a markdown archive variant
+- prs.implied-document+xml (suggested: heisenbug) — MIME type string, out of scope
+- prs.implied-object+json-seq (suggested: heisenbug) — MIME type string, out of scope
+- text/vnd.DMClientScript (suggested: heisenbug) — MIME type string for a product script, not a serialization format
+- text/vnd.esmertec.theme-descriptor (suggested: heisenbug) — MIME type string, out of scope
+- text/vnd.motorola.reflex (suggested: heisenbug) — MIME type string, out of scope
+- text/vnd.ms-mediapackage (suggested: heisenbug) — MIME type string, out of scope
+- text/vnd.net2phone.commcenter.command (suggested: heisenbug) — MIME type string, out of scope
+- text/vnd.si.uricatalogue (suggested: race) — MIME type string, out of scope
+- 1000minds Decision Model XML | vnd.1000minds.decision-model+xml (suggested: heisenbug) — Product-specific XML media type, not a standalone named format
+- vnd.3M.Post-it-Notes (suggested: heisenbug) — MIME type string, out of scope
+- 3GPP ProSe PC3ACH XML | vnd.3gpp-prose-pc3ach+xml (suggested: heisenbug) — 3GPP-specific XML media type, not a standalone named format
+- 3GPP ProSe PC3CH XML | vnd.3gpp-prose-pc3ch+xml (suggested: heisenbug) — 3GPP-specific XML media type, not a standalone named format
+- vnd.3gpp-v2x-local-service-information (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.5gsa2x-local-service-information (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.5gsv2x-local-service-information (suggested: heisenbug) — MIME type string, out of scope
+- 3GPP GMOP XML | vnd.3gpp.GMOP+xml (suggested: heisenbug) — 3GPP-specific XML media type, not a standalone named format
+- vnd.3gpp.SRVCC-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.access-transfer-events+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.current-location-discovery+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.interworking-data (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mc-signalling-ear (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-affiliation-command+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-msgstore-ctrl-request+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-regroup+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-service-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-signalling (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-ue-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcdata-user-profile+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-affiliation-command+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-floor-request+xml (suggested: heisenbug) — MIME type for a specific document kind, not a named format
+- vnd.3gpp.mcptt-location-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-mbms-usage-info+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-regroup+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-service-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-signed+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-ue-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-ue-init-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcptt-user-profile+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcs-location-user-config+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3gpp.mcvideo-affiliation-command+xml (suggested: heisenbug) — MIME type string, out of scope
+- vnd.3lightssoftware.imagescal (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.4SB (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.BCG.TrustDeclaration (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.CCTV (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.DMClientScript (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.FloGraphIt (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.Kinar (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.R74n.sandboxels+json (suggested: heisenbug) — MIME type for a game's JSON files, out of scope
+- vnd.RenLearn.rlprint (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.abdalsecuritygroup.lockbox (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.acm.addressxfer+json (suggested: heisenbug) — MIME type string, out of scope
+- vnd.adobe.formscentral.fcdt (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.as207960.vas.config+jer (suggested: heisenbug) — MIME type for a specific instance; JER is the real format
+- vnd.as207960.vas.config+uper (suggested: heisenbug) — MIME type for a specific instance; UPER is the real format
+- vnd.as207960.vas.tap+jer (suggested: heisenbug) — MIME type for a specific instance; JER is the real format
+- vnd.as207960.vas.tap+uper (suggested: heisenbug) — MIME type for a specific instance; UPER is the real format
+- vnd.astraea-software.iota (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.century-systems.tcp_stream (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- Chipnuts Karaoke MMD | vnd.chipnuts.karaoke-mmd (suggested: heisenbug) — Vendor karaoke file MIME type, not a general serialization format
+- vnd.cluetrust.cartomobile-config (suggested: heisenbug) — Vendor config MIME type, out of scope
+- vnd.cluetrust.cartomobile-config-pkg (suggested: heisenbug) — Vendor config package MIME type, out of scope
+- vnd.cmmf-configuration-information+json (suggested: heisenbug) — MIME type string, out of scope
+- vnd.cmmf-encoder-configuration+json (suggested: heisenbug) — MIME type string, out of scope
+- vnd.codynamicslab.latchdoc (suggested: heisenbug) — Vendor MIME type, not a serialization format name
+- vnd.collabio.xodocuments.document (suggested: heisenbug) — Vendor document MIME type, out of scope
+- vnd.collabio.xodocuments.document-template (suggested: heisenbug) — Vendor template MIME type, out of scope
+- vnd.collabio.xodocuments.presentation (suggested: heisenbug) — IANA media type string for a document format, not a serialization format name
+- vnd.collabio.xodocuments.presentation-template (suggested: heisenbug) — IANA media type string, out of scope
+- vnd.collabio.xodocuments.spreadsheet (suggested: heisenbug) — IANA media type string, out of scope
+- vnd.collabio.xodocuments.spreadsheet-template (suggested: heisenbug) — IANA media type string, out of scope
+- vnd.collection.next+json (suggested: heisenbug) — MIME type, out of scope
+- vnd.criticaltools.wbs+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.d2l.coursepackage1p0+zip (suggested: heisenbug) — MIME type, out of scope
+- vnd.denovo.fcselayout-link (suggested: heisenbug) — MIME type, out of scope
+- vnd.digitalstack.document+zip (suggested: heisenbug) — MIME type, out of scope
+- vnd.dir-bi.plate-dl-nosuffix (suggested: heisenbug) — MIME type, out of scope
+- vnd.doremir.scorecloud-binary-document (suggested: heisenbug) — MIME type, out of scope
+- vnd.drawoble.drawing+zip (suggested: heisenbug) — MIME type, out of scope
+- DVB-DASH playlist | vnd.dvb.dash-playlist+xml (suggested: heisenbug) — MIME type registration, out of scope
+- vnd.dvb.ipdcdftnotifaccess (suggested: heisenbug) — MIME type, out of scope
+- vnd.dvb.iptv.alfec-enhancement (suggested: heisenbug) — MIME type, out of scope
+- vnd.dvb.notif-aggregate-root+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.dvb.notif-container+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.dvb.notif-generic+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.dvb.notif-ia-msglist+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.dvb.notif-ia-registration-request+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.dvb.notif-ia-registration-response+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.easykaraoke.cdgdownload (suggested: heisenbug) — MIME type, out of scope
+- vnd.ecowin.seriesrequest (suggested: heisenbug) — MIME type, out of scope
+- vnd.emclient.accessrequest+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.emilia.authorization-evidence-challenge+json (suggested: heisenbug) — MIME type, out of scope
+- vnd.esmertec.theme-descriptor (suggested: heisenbug) — MIME type, out of scope
+- vnd.etsi.iptvcommand+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.etsi.iptvdiscovery+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.etsi.iptvprofile+xml (suggested: heisenbug) — MIME type, out of scope
+- vnd.etsi.iptvsad-cod+xml (suggested: heisenbug) — MIME type, out of scope
+- ETSI IPTV SAD-NPVR XML | vnd.etsi.iptvsad-npvr+xml (suggested: heisenbug) — MIME type registration, out of scope
+- ETSI IPTV Service XML | vnd.etsi.iptvservice+xml (suggested: heisenbug) — MIME type registration, out of scope
+- ETSI IPTV UE Profile XML | vnd.etsi.iptvueprofile+xml (suggested: heisenbug) — MIME type registration, out of scope
+- ETSI Overload Control Policy Dataset XML | vnd.etsi.overload-control-policy-dataset+xml (suggested: heisenbug) — MIME type registration, out of scope
+- vnd.etsi.timestamp-token (suggested: heisenbug) — MIME type, out of scope
+- vnd.eu.kasparian.car+json (suggested: heisenbug) — MIME type, out of scope
+- vnd.evdelion.utlagg+json (suggested: heisenbug) — MIME type, out of scope
+- vnd.excelano.slipcase+zip (suggested: heisenbug) — MIME type, out of scope
+- vnd.exstream-empower+zip (suggested: heisenbug) — MIME type, out of scope
+- vnd.fiduswriter.book+zip (suggested: heisenbug) — MIME type, out of scope
+- vnd.fiduswriter.template+zip (suggested: heisenbug) — IANA media type string for a zip-based file, not a serialization format name
+- vnd.firemonkeys.cloudcell (suggested: heisenbug) — Media type string for a game file, not a named serialization format
+- vnd.fujifilm.fb.docuworks (suggested: heisenbug) — Media type for a document file; MIME types are out of scope
+- vnd.fujifilm.fb.docuworks.binder (suggested: heisenbug) — Media type for a document binder file; MIME types are out of scope
+- vnd.fujifilm.fb.docuworks.container (suggested: heisenbug) — Media type for a document container file; MIME types are out of scope
+- vnd.fujixerox.ART-EX (suggested: heisenbug) — Media type for a printer data stream; MIME types are out of scope
+- vnd.fujixerox.ART4 (suggested: heisenbug) — Media type for a printer data stream; MIME types are out of scope
+- vnd.fujixerox.HBPL (suggested: heisenbug) — Media type for a printer language; MIME types are out of scope
+- vnd.fujixerox.docuworks.binder (suggested: heisenbug) — Media type for a document binder file; MIME types are out of scope
+- vnd.fujixerox.docuworks.container (suggested: heisenbug) — Media type for a document container file; MIME types are out of scope
+- vnd.fujixerox.edmics-mmr (suggested: heisenbug) — Media type for a fax image coding; MIME types are out of scope
+- vnd.fujixerox.edmics-rlc (suggested: heisenbug) — Media type for an image coding; MIME types are out of scope
+- Gentoo catmetadata XML | vnd.gentoo.catmetadata+xml (suggested: heisenbug) — Media type for a per-purpose XML metadata file, not a format
+- Gentoo pkgmetadata XML | vnd.gentoo.pkgmetadata+xml (suggested: race) — Media type for a per-purpose XML metadata file, not a format
+- vnd.geovirtuallis.geov+zip (suggested: heisenbug) — Media type string for a zip-based file; MIME types are out of scope
+- vnd.godot.project.binary (suggested: race) — Media type for a single project file, per-instance data
+- vnd.groove-identity-message (suggested: heisenbug) — Media type for an application message; MIME types are out of scope
+- vnd.groove-tool-template (suggested: heisenbug) — Media type for an application template; MIME types are out of scope
+- vnd.hydrostatix.sof-data (suggested: heisenbug) — Media type for application data; MIME types are out of scope
+- vnd.ibm.electronic-media (suggested: heisenbug) — Media type string; MIME types are out of scope
+- vnd.imagemeter.folder+zip (suggested: heisenbug) — Media type string for a zip-based file; MIME types are out of scope
+- vnd.imagemeter.image+zip (suggested: heisenbug) — Media type string for a zip-based file; MIME types are out of scope
+- LTI v2 Tool Settings (JSON) | vnd.ims.lti.v2.toolsettings+json (suggested: race) — Media type for a JSON payload, not a separate serialization format
+- LTI v2 Tool Settings Simple (JSON) | vnd.ims.lti.v2.toolsettings.simple+json (suggested: race) — Media type for a JSON payload, not a separate serialization format
+- vnd.informedcontrol.rms+xml (suggested: heisenbug) — Media type for an XML application document; MIME types are out of scope
+- vnd.infotech.project+xml (suggested: heisenbug) — Media type for an XML project file; MIME types are out of scope
+- NewsML-G2 CatalogItem (XML) | vnd.iptc.g2.catalogitem+xml (suggested: race) — NewsML-G2 item document type, an XML media type, not a serialization format
+- NewsML-G2 ConceptItem (XML) | vnd.iptc.g2.conceptitem+xml (suggested: race) — NewsML-G2 item document type, an XML media type, not a serialization format
+- NewsML-G2 KnowledgeItem (XML) | vnd.iptc.g2.knowledgeitem+xml (suggested: race) — NewsML-G2 item document type, an XML media type, not a serialization format
+- NewsML-G2 NewsItem (XML) | vnd.iptc.g2.newsitem+xml (suggested: leak) — NewsML-G2 item document type, an XML media type, not a serialization format
+- NewsML-G2 NewsMessage (XML) | vnd.iptc.g2.newsmessage+xml (suggested: race) — NewsML-G2 item document type, an XML media type, not a serialization format
+- NewsML-G2 PackageItem (XML) | vnd.iptc.g2.packageitem+xml (suggested: race) — NewsML-G2 item document type, an XML media type, not a serialization format
+- NewsML-G2 PlanningItem (XML) | vnd.iptc.g2.planningitem+xml (suggested: race) — NewsML-G2 item document type, an XML media type, not a serialization format
+- vnd.ipunplugged.rcprofile (suggested: heisenbug) — Media type for a profile file; MIME types are out of scope
+- vnd.irepository.package+xml (suggested: heisenbug) — Media type for an XML package file; MIME types are out of scope
+- vnd.japannet-verification-wakeup (suggested: heisenbug) — Media type for a protocol message; MIME types are out of scope
+- vnd.ldev.productlicensing (suggested: heisenbug) — Media type for licensing data; MIME types are out of scope
+- vnd.llamagraphics.life-balance.desktop (suggested: heisenbug) — Media type for an application file; MIME types are out of scope
+- vnd.llamagraphics.life-balance.exchange+xml (suggested: heisenbug) — MIME type string, not a named serialization format
+- vnd.logipipe.circuit+zip (suggested: heisenbug) — MIME type for a zip-based application file
+- Marlin DRM action token (XML) | vnd.marlin.drm.actiontoken+xml (suggested: heisenbug) — DRM token media type, not a general serialization format
+- Marlin DRM configuration token (XML) | vnd.marlin.drm.conftoken+xml (suggested: heisenbug) — DRM token media type, not a general serialization format
+- Marlin DRM license (XML) | vnd.marlin.drm.license+xml (suggested: heisenbug) — DRM license media type, not a general serialization format
+- vnd.maxar.archive.3tz+zip (suggested: heisenbug) — MIME type for a zip archive
+- vnd.medicalholodeck.recordxr (suggested: heisenbug) — MIME type string for a vendor application
+- vnd.minisoft-hp3000-save (suggested: heisenbug) — MIME type for a vendor save file
+- vnd.mitsubishi.misty-guard.trustweb (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.motorola.flexsuite.adsi (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.motorola.flexsuite.fis (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.motorola.flexsuite.gotap (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.motorola.flexsuite.kmr (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.motorola.flexsuite.ttc (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.motorola.flexsuite.wem (suggested: heisenbug) — MIME type string for a vendor product
+- PrintDeviceCapabilities (XML) | vnd.ms-PrintDeviceCapabilities+xml (suggested: heisenbug) — Print document MIME type; per-application XML, not a format
+- PrintSchemaTicket (XML) | vnd.ms-PrintSchemaTicket+xml (suggested: heisenbug) — Print document MIME type; per-application XML, not a format
+- vnd.nanorix.auditproof+json (suggested: heisenbug) — MIME type for vendor JSON data
+- vnd.net2phone.commcenter.command (suggested: heisenbug) — MIME type string for a vendor command
+- vnd.ngdtuanh.abookproj+zip (suggested: heisenbug) — MIME type for a zip project file
+- vnd.nila.protobuf-bundle+zip (suggested: race) — MIME type for a zip bundle, not a format itself
+- vnd.nokia.iSDS-radio-presets (suggested: race) — MIME type for radio presets file
+- vnd.nokia.interleaved-multimedia (suggested: race) — MIME type for multimedia, not serialization
+- Nokia IPTV Configuration (XML) | vnd.nokia.iptv.config+xml (suggested: race) — Vendor config MIME type, not a general format
+- Nokia Landmark (WBXML) | vnd.nokia.landmark+wbxml (suggested: race) — Vendor landmark MIME type, not a general format
+- Nokia Landmark Collection (XML) | vnd.nokia.landmarkcollection+xml (suggested: race) — Vendor landmark MIME type, not a general format
+- vnd.novadigm.EDM (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.novadigm.EDX (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.novadigm.EXT (suggested: heisenbug) — MIME type string for a vendor product
+- vnd.nubaltec.nudoku-game (suggested: heisenbug) — MIME type for a game file
+- OCI Image Manifest | vnd.oci.image.manifest.v1+json (suggested: heisenbug) — MIME type for a JSON manifest, not a format
+- OIPF Content Access Download | vnd.oipf.contentaccessdownload+xml (suggested: heisenbug) — Vendor XML MIME type, not a general format
+- OIPF Content Access Streaming | vnd.oipf.contentaccessstreaming+xml (suggested: heisenbug) — Vendor XML MIME type, not a general format
+- OIPF MIPPV Control Message | vnd.oipf.mippvcontrolmessage+xml (suggested: heisenbug) — Vendor XML MIME type, not a general format
+- OIPF SP Discovery | vnd.oipf.spdiscovery+xml (suggested: heisenbug) — Vendor XML MIME type, not a general format
+- OIPF User Profile | vnd.oipf.userprofile+xml (suggested: heisenbug) — Vendor XML MIME type, not a general format
+- OMA SCWS HTTP Request | vnd.oma-scws-http-request (suggested: heisenbug) — Protocol message MIME type, not a serialization format
+- OMA SCWS HTTP Response | vnd.oma-scws-http-response (suggested: heisenbug) — Protocol message MIME type, not a serialization format
+- OMA BCAST Associated Procedure Parameter | vnd.oma.bcast.associated-procedure-parameter+xml (suggested: heisenbug) — Vendor XML MIME type, not a general format
+- OMA BCAST DRM Trigger | vnd.oma.bcast.drm-trigger+xml (suggested: heisenbug) — IANA media type for DRM trigger document, not a general serialization format
+- OMA BCAST Notification | vnd.oma.bcast.notification+xml (suggested: heisenbug) — Media type for a specific notification document, not a named format
+- OMA BCAST Provisioning Trigger | vnd.oma.bcast.provisioningtrigger (suggested: heisenbug) — Media type for a specific trigger message, not a serialization format
+- OMA BCAST Simple Symbol Container | vnd.oma.bcast.simple-symbol-container (suggested: heisenbug) — Media type for a specific container; not a general serialization format
+- OMA BCAST Smartcard Trigger | vnd.oma.bcast.smartcard-trigger+xml (suggested: heisenbug) — Media type for a specific trigger document, not a serialization format
+- OMA CAB Address Book | vnd.oma.cab-address-book+xml (suggested: heisenbug) — Media type for a specific XML document, not a serialization format
+- OMA CAB Feature Handler | vnd.oma.cab-feature-handler+xml (suggested: heisenbug) — Media type for a specific XML document, not a serialization format
+- OMA CAB Subscription Invite | vnd.oma.cab-subs-invite+xml (suggested: heisenbug) — Media type for a specific XML document, not a serialization format
+- OMA CAB user preferences (XML) | vnd.oma.cab-user-prefs+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- OMA XDM group usage list (XML) | vnd.oma.group-usage-list+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- OMA PoC detailed progress report (XML) | vnd.oma.poc.detailed-progress-report+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- OMA PoC final report (XML) | vnd.oma.poc.final-report+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- OMA PoC invocation descriptor (XML) | vnd.oma.poc.invocation-descriptor+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- OMA PoC optimized progress report (XML) | vnd.oma.poc.optimized-progress-report+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- OMA SCIDM messages (XML) | vnd.oma.scidm.messages+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- OMA XCAP directory (XML) | vnd.oma.xcap-directory+xml (suggested: heisenbug) — Per-instance XML document media type, not a serialization format
+- vnd.oms.cellular-cose-content+cbor (suggested: heisenbug) — MIME type string, out of scope; underlying format is CBOR
+- vnd.openblox.game-binary (suggested: heisenbug) — MIME type for game binary file, not a named serialization format
+- OOXML custom document properties (XML) | vnd.openxmlformats-officedocument.custom-properties+xml (suggested: heisenbug) — MIME type for a part of OOXML, not a format by itself
+- OOXML custom XML properties (XML) | vnd.openxmlformats-officedocument.customXmlProperties+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML Excel drawing (XML) | vnd.openxmlformats-officedocument.drawing+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML DrawingML chart (XML) | vnd.openxmlformats-officedocument.drawingml.chart+xml (suggested: leak) — MIME type for an OOXML part, not a standalone format
+- OOXML DrawingML chart shapes (XML) | vnd.openxmlformats-officedocument.drawingml.chartshapes+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML DrawingML diagram data (XML) | vnd.openxmlformats-officedocument.drawingml.diagramData+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML DrawingML diagram style (XML) | vnd.openxmlformats-officedocument.drawingml.diagramStyle+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML extended properties (XML) | vnd.openxmlformats-officedocument.extended-properties+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML PresentationML slide | vnd.openxmlformats-officedocument.presentationml.slide (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML PresentationML slide (XML) | vnd.openxmlformats-officedocument.presentationml.slide+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML PowerPoint slide show (PPSX) | vnd.openxmlformats-officedocument.presentationml.slideshow (suggested: race) — Presentation document file type, not a serialization format
+- OOXML PresentationML tags (XML) | vnd.openxmlformats-officedocument.presentationml.tags+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- OOXML PowerPoint template (POTX) | vnd.openxmlformats-officedocument.presentationml.template (suggested: race) — Presentation template file type, not a serialization format
+- OOXML SpreadsheetML comments (XML) | vnd.openxmlformats-officedocument.spreadsheetml.comments+xml (suggested: heisenbug) — MIME type for an OOXML part, not a standalone format
+- vnd.oracle.resource+json (suggested: heisenbug) — MIME type string, not a named format
+- vnd.osgeo.mapguide.package (suggested: heisenbug) — MIME type for a MapGuide package, not a serialization format
+- Pasti STX | vnd.pasti-stx-disk-image (suggested: heisenbug) — Disk image format, not structured data serialization
+- vnd.pebblestream.psosf+zip (suggested: heisenbug) — MIME type string for a zip package, not a named format
+- vnd.piaccess.application-licence (suggested: heisenbug) — MIME type for a licence file, not a serialization format
+- vnd.qualcomm.brew-app-res (suggested: heisenbug) — IANA media type subtype for a BREW app resource, not a named serialization format
+- vnd.quobject-quoxdocument (suggested: heisenbug) — IANA media type subtype for a document, out as a MIME type
+- vnd.radisys.msml-audit-conf+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-audit-conn+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-audit-dialog+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-audit-stream+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-basic-layout (suggested: heisenbug) — MIME subtype for an MSML layout, not a standalone format name
+- vnd.radisys.msml-conf+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-dialog+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-dialog-base+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-dialog-fax-detect+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-dialog-fax-sendrecv+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-dialog-group+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-dialog-speech+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.radisys.msml-dialog-transform+xml (suggested: heisenbug) — MIME subtype of an MSML XML document, not a standalone format name
+- vnd.rosette.annotated-data-model (suggested: heisenbug) — IANA media type subtype, out as a MIME type
+- vnd.sailingtracker.track (suggested: heisenbug) — IANA media type subtype for a track file, out as a MIME type
+- vnd.shana.informed.formdata (suggested: race) — IANA media type subtype for form data, out as a MIME type
+- vnd.shana.informed.formtemplate (suggested: race) — IANA media type subtype for a form template, out as a MIME type
+- vnd.shana.informed.interchange (suggested: race) — IANA media type subtype, out as a MIME type

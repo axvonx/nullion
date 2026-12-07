@@ -1,0 +1,359 @@
+# Missed-guess triage: documentation-generator.md (2026-12-07)
+
+## documentation-generator · Name a documentation generator
+
+- AGPL-3 (×1): not an answer: A software license, not a documentation generator.
+- AI-Powered Documentation Tools 4 (×1): not an answer: A generic category heading with a list number, not a named tool.
+- AI-powered Tools (×1): not an answer: A generic category, not a named tool.
+- API (×1): not an answer: A generic term, not a named tool.
+- API Blueprint Examples (×1): not an answer: Examples of a specification format, not a generator that builds docs from source comments.
+- API Design Tools 3 (×1): not an answer: A generic category with a list number, not a named tool.
+- API Documentation (×1): not an answer: A generic term for the output, not a named tool.
+- API Documentation Best Practices (×1): not an answer: A guidance topic, not a named tool.
+- API Documentation Guide (×1): not an answer: A generic guide, not a named tool.
+- API Documentation Template (×1): not an answer: A generic template, not a named tool.
+- API Gateways with Doc Features 5 (×1): not an answer: A generic category with a list number, not a named tool.
+- API Monitoring Tools 5 (×1): not an answer: A generic category with a list number, not a named tool.
+- API Reference template (×1): not an answer: A generic template, not a named tool.
+- API Testing with Doc Features 7 (×1): not an answer: A generic category with a list number, not a named tool.
+- About (×1): not an answer: A generic page label, not a tool.
+- Actions CI/CD and automation (×1): not an answer: A generic description of CI tooling, not a named documentation generator.
+- Advisories (×1): not an answer: A generic page label, not a tool.
+- All services (×1): not an answer: A generic page label, not a tool.
+- Architectural Documentation (×1): not an answer: A generic category of documentation, not a named tool.
+- Archives (×1): not an answer: A generic page label, not a tool.
+- Async API Generator (×1): not an answer: AsyncAPI Generator builds code and docs from AsyncAPI spec files, not from source comments or annotations.
+- AsyncAPI React Component (×1): not an answer: A React component for rendering AsyncAPI specs, not a generator that reads source comments.
+- AsyncAPI Specification (×1): not an answer: A specification format, not a documentation generator.
+- Awesome (×1): not an answer: A generic word or list-name prefix, not a named tool.
+- Awesome Documentation | vipulgupta2048 (×1): not an answer: A curated awesome-list repository by a user, not a documentation generator.
+- Awesome GitHub Wikis (×1): not an answer: A curated link list of wiki resources, not a documentation generator.
+- Awesome Open Source Documents (×1): not an answer: A curated link list, not a tool that builds documentation from source.
+- Become a sponsor (×1): not an answer: Page text, not a tool.
+- Best practices for writing code comments (×1): not an answer: A topic or article title, not a named tool.
+- Best-README-Template (×1): not an answer: A README template repository, not a documentation generator.
+- Blog (×1): not an answer: Generic page text, not a tool.
+- Bug report template (×1): not an answer: A generic template, not a documentation generator.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Marketing page text, not a tool.
+- Build Build with Copilot (×1): not an answer: Page text, not a documentation generator.
+- Build with Copilot (×1): not an answer: Page text for an AI coding assistant, not a documentation generator.
+- Business insights (×1): not an answer: Page text, not a tool.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a tool.
+- By Industry Healthcare (×1): not an answer: Page text, not a tool.
+- C# 2 (×1): not an answer: A programming language version, not a documentation generator.
+- C4 Diagrams | Mermaid (×1): not an answer: A diagramming notation and syntax, not a tool that generates documentation from source comments.
+- CC BY-SA 4.0 (×1): not an answer: A license, not a documentation generator.
+- CONTRIBUTING template (×1): not an answer: A generic template, not a documentation generator.
+- CSS (×1): not an answer: A stylesheet language, not a documentation generator.
+- CSS 2 (×1): not an answer: A stylesheet language version, not a documentation generator.
+- Capitalize My Title (×1): not an answer: A title-casing utility, not a documentation generator.
+- Checker & Formatter (×1): not an answer: Generic description of linting tools, not a named documentation generator.
+- Cloudflare Pages (×1): not an answer: A static hosting service, not a documentation generator.
+- Code Documentation (×1): not an answer: A generic phrase, not a named tool.
+- Code Of Conduct template (×1): not an answer: A generic template, not a documentation generator.
+- Code Quality Quality analysis (×1): not an answer: Generic page text, not a documentation generator.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A security-scanning topic, not a documentation generator.
+- Code readability (×1): not an answer: A general code-quality concept, not a tool.
+- Codespaces Cloud development environments (×1): not an answer: GitHub Codespaces is a development environment service, not a documentation generator.
+- Color Contrast Checker (×1): not an answer: An accessibility checker for colours, not a documentation generator.
+- Command Line Interface Guidelines (×1): not an answer: A design guide (clig.dev), not a documentation generator.
+- Comments and Docstrings (×1): not an answer: A general topic about code comments, not a named tool.
+- Commits (×1): not an answer: A version-control concept, not a documentation generator.
+- Communication Patterns (×1): not an answer: A generic software design concept, not a tool.
+- Comparison of documentation generators (×1): not an answer: A comparison article about documentation generators, not one of them.
+- Complete Platforms 9 (×1): not an answer: Not a recognised documentation generator.
+- Concept template (×1): not an answer: A generic document template, not a named documentation generator.
+- Confluence in a Docker container (×1): not an answer: Refers to a wiki product deployed in Docker, not a documentation generator.
+- Contact (×1): not an answer: A website page label, not a tool.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Marketing text for GitHub Copilot, not a documentation generator.
+- Create accessible documents | UW Madison (×1): not an answer: University web page text, not a documentation generator.
+- Created (×1): not an answer: A UI label, not a tool.
+- Customer Stories (×1): not an answer: A marketing web page section, not a tool.
+- Customer support (×1): not an answer: A generic service function, not a tool.
+- Customize Copilot (×1): not an answer: A settings page for GitHub Copilot, not a documentation generator.
+- Dashboards (×1): not an answer: A generic category of monitoring UI, not a tool.
+- Default Branch (×1): not an answer: A git concept, not a documentation generator.
+- Dependabot (×1): not an answer: A dependency-update bot, not a documentation generator.
+- Dependency Parser (×1): not an answer: A generic parsing concept, not a documentation generator.
+- Dependency Resolver (×1): not an answer: A generic package-management concept, not a documentation generator.
+- Design Docs at Google (×1): not an answer: An essay on design documents, not a documentation generator.
+- Developer articles (×1): not an answer: Page text for a site section, not a documentation tool.
+- Developers Learn Documentation (×1): not an answer: Page text from a documentation site, not a tool.
+- Diff (×1): not an answer: A generic file-comparison concept, not a documentation generator.
+- Digest (×1): not an answer: A generic term for a hash or summary, not a documentation generator.
+- Do not share my personal information (×1): not an answer: Privacy-notice text, not a tool.
+- DocOps Collection (×1): **to the Inbox** (judge unsure) as DocOps Collection (heisenbug): I do not recognise this as a named documentation generator, so it goes to review.
+- Docker (×1): not an answer: A container platform, not a documentation generator.
+- Docstring Conventions (×1): not an answer: A style convention, not a named tool.
+- Documentation Generators 14 (×1): not an answer: Page title with a list count, not a tool name.
+- Documentation Hosting 8 (×1): not an answer: Page title with a list count, not a tool name.
+- Documentation Templates 5 (×1): not an answer: Page title with a list count, not a tool name.
+- Documentation Types (×1): not an answer: A general category, not a named tool.
+- Documentation Types User Documentation (×1): not an answer: Page text about documentation categories, not a tool.
+- Documentation generator (×1): not an answer: The generic category itself, not a named instance.
+- Documenting Python Code (×1): not an answer: A guide title, not a named tool.
+- Documents Accessibility (×1): not an answer: A topic about accessible documents, not a documentation generator.
+- Ecosyste.ms (×1): not an answer: A package-metadata analytics service, not a documentation generator.
+- Editorial guidelines for Apple (×1): not an answer: Page text from Apple's style guide, not a tool.
+- Evaluate GitHub Why GitHub (×1): not an answer: Marketing page text, not a tool.
+- Events & webinars (×1): not an answer: Website navigation text, not a tool.
+- Explore Trending repos (×1): not an answer: GitHub navigation text, not a tool.
+- Financial services (×1): not an answer: Unrelated page text, not a tool.
+- Flexible REST API Visualizer (×1): **to the Inbox** (judge unsure) as Flexible REST API Visualizer (heisenbug): I do not recognise this as a documentation generator, so it goes to review.
+- Fork 44 (×1): not an answer: GitHub UI text with a count, not a tool.
+- Forks (×1): not an answer: GitHub UI text, not a tool.
+- Free and open-source software portal (×1): not an answer: This is a site or portal name, not a documentation generator.
+- Free documentation generators (×1): not an answer: This is a generic phrase, not a named tool.
+- Funds (×1): not an answer: This is a word that is not a documentation tool.
+- General Tools Site Builder (×1): not an answer: I know of no documentation generator by this name.
+- GitHub (×1): not an answer: GitHub is a code hosting platform, not a documentation generator.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: This is marketing text for a GitHub security product, not a documentation generator.
+- GitHub Docs Style guide (×1): not an answer: This is a style guide, not a documentation generator.
+- GitHub GraphQL API documentation (×1): not an answer: This is a documentation page, not a documentation generator.
+- GitHub Repository hosting (×1): not an answer: This describes a hosting service, not a documentation generator.
+- Go 2 (×1): not an answer: This is a version of the Go language, not a documentation generator.
+- Google developer documentation style guide (×1): not an answer: This is a style guide, not a documentation generator.
+- GraphQL Documentation Guide (×1): not an answer: This is a guide, not a documentation generator.
+- HAL (×1): not an answer: HAL is a hypermedia format, not a documentation generator.
+- Homepage: (×1): not an answer: This is a page label, not a tool.
+- Host (×1): not an answer: This is a generic word, not a documentation generator.
+- How to Write Good Documentation | UC Berkeley (×1): not an answer: This is a guide title from UC Berkeley, not a documentation generator.
+- IDE Extensions & Plugins 5 (×1): not an answer: This is a page heading, not a documentation generator.
+- IEEE Test Plan Template (×1): not an answer: This is a test planning template, not a documentation generator.
+- Illustrations | Popsy (×1): not an answer: This is an illustration site, not a documentation generator.
+- Installation template (×1): not an answer: This is a generic template, not a documentation generator.
+- Issues (×1): not an answer: This is a generic word, not a documentation generator.
+- JSON Schema Tools (×1): not an answer: This is a category of validation tools, not a documentation generator.
+- JSON representation (×1): not an answer: This is a data format concept, not a documentation generator.
+- Java 2 (×1): not an answer: This is a version of the Java platform, not a documentation generator.
+- LICENSE (×1): not an answer: This is a license file name, not a documentation generator.
+- Language-Specific Tools 9 (×1): not an answer: Page text from a listing, not a documentation generator.
+- Last Pushed (×1): not an answer: Page text, not a tool.
+- Last Synced (×1): not an answer: Page text, not a tool.
+- License Parser (×1): not an answer: Parses license metadata; it does not build documentation from source.
+- License templates (×1): not an answer: License text templates, not a documentation generator.
+- Literate programming (×1): not an answer: A programming paradigm, not a named tool.
+- Localize the Docs (×1): not an answer: Page text or a service heading, not a tool.
+- Markdown Tools 5 (×1): not an answer: Page text, not a tool.
+- Material for MkDocs (×1): not an answer: A theme for MkDocs that builds docs from Markdown pages, not from source code comments or annotations.
+- Maven Javadoc Plugin (×1): **to the Inbox** as Maven Javadoc Plugin (npe): A Maven plugin that runs Javadoc to generate API reference docs from Java source comments.
+- Mermaid Live Editor (×1): not an answer: A diagram editor, not a documentation generator.
+- Metadata Files (×1): not an answer: A generic file category, not a named tool.
+- Microsoft Writing Style Guide (×1): not an answer: A style guide, not a tool.
+- More Topics Communities (×1): not an answer: Page text, not a tool.
+- NRG (×1): not an answer: A disc image file format, not a documentation generator.
+- Node.js server version (×1): not an answer: Not a documentation tool.
+- Nordic APIs Blog (×1): not an answer: A blog, not a tool.
+- OST (×1): **to the Inbox** (judge unsure) as OST (race): Unrecognised acronym with no clear match to a documentation generator.
+- Open Collective (×1): not an answer: A funding platform, not a documentation tool.
+- Open Issues (×1): not an answer: Page text, not a tool.
+- Open Source Tools 10 (×1): not an answer: Page text, not a tool.
+- OpenAPI Editor for Eclipse (×1): not an answer: An editor for OpenAPI specs, not a generator of docs from source comments.
+- OpenAPI Examples (×1): not an answer: Example specs, not a documentation generator.
+- OpenAPI Generator (×1): not an answer: Generates code and docs from OpenAPI spec files, not from source code comments or annotations.
+- OpenAPI Preview for VS Code (×1): not an answer: Previews existing specs, not a generator from source code.
+- OpenAPI Specification (×1): not an answer: It is a specification format for describing APIs, not a tool that generates documentation from source comments.
+- Owner (×1): not an answer: A generic word, not a documentation generator.
+- PRD (×1): not an answer: A product requirements document, not a documentation generator.
+- PRD templates for product managers (×1): not an answer: Page text describing templates, not a documentation generator.
+- Packages (×1): not an answer: A generic word, not a documentation generator.
+- Papers (×1): not an answer: A generic word, not a documentation generator.
+- Performance Test Plan Document (×1): not an answer: A testing document, not a documentation generator.
+- Performance Test Report Template (×1): not an answer: A testing document template, not a documentation generator.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text about a support offering, not a documentation generator.
+- Privacy (×1): not an answer: A generic word, not a documentation generator.
+- Product Templates (×1): not an answer: Generic template listing, not a documentation generator.
+- Project documentation | Slite (×1): not an answer: Slite is a hosted wiki and docs workspace, not a tool that builds reference docs from source code.
+- RAML (×1): not an answer: RAML is an API modeling language, not a documentation generator itself.
+- RAML Documentation Guide (×1): not an answer: A guide about RAML, not a documentation generator.
+- RAML Specification (×1): not an answer: A specification document, not a documentation generator.
+- README (×1): not an answer: A project file convention, not a documentation generator.
+- REST API Design Rulebook (×1): not an answer: A book or guide, not a documentation generator.
+- REST API Tutorial (×1): not an answer: A tutorial, not a documentation generator.
+- RapidAPI Analytics (×1): not an answer: An API analytics feature, not a documentation generator.
+- ReDoc for VS Code (×1): the model's name 'ReDoc' is already in the bank: ReDoc is a known tool that renders API reference docs from OpenAPI specs, and this is its VS Code extension.
+- Readability checker (×1): not an answer: A writing-quality tool, not a documentation generator.
+- Reasoning Formats (×1): not an answer: Not a documentation tool.
+- Red Hat Technical Writing Style Guide (×1): not an answer: A style guide, not a documentation generator.
+- Reference guides (×1): not an answer: A generic phrase, not a documentation generator.
+- Reference template (×1): not an answer: A generic template, not a documentation generator.
+- Release Notes template (×1): not an answer: A release-notes template is not a documentation generator tool.
+- Report repository (×1): not an answer: Generic phrase, not a named documentation generator.
+- Repositories (×1): not an answer: Generic word for code storage, not a documentation generator.
+- Request for Comment template (×1): not an answer: An RFC template is a document format, not a documentation generator.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a documentation generator.
+- Ruby (×1): not an answer: Ruby is a programming language; its documentation tool is RDoc, not Ruby itself.
+- Ruby 2 (×1): not an answer: Ruby 2 is a language version, not a documentation generator.
+- Rust 1 (×1): not an answer: Rust 1 is a language version; the Rust documentation tool is rustdoc, not this.
+- SBOM Parser (×1): not an answer: An SBOM parser processes software bill of materials, not source comments into documentation.
+- SDK Reference Manuals (×1): not an answer: Generic phrase for printed or online manuals, not a named tool.
+- SEO (×1): not an answer: Search engine optimization is unrelated to documentation generation.
+- SONiC Test Plan Template (×1): not an answer: A test plan template is a document template, not a documentation generator.
+- Search Engine Optimization (×1): not an answer: Search engine optimization is unrelated to documentation generation.
+- Search engine optimization (×1): not an answer: Search engine optimization is unrelated to documentation generation.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is GitHub product page text about security, not a documentation generator.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is product page text about security scanning, not a documentation generator.
+- Security and quality (×1): not an answer: Generic phrase about code quality, not a documentation generator.
+- See all industries (×1): not an answer: Website navigation text, not a documentation generator.
+- Self-documenting code (×1): not an answer: Self-documenting code is a programming practice, not a named tool.
+- Sign up (×1): not an answer: Website button text, not a documentation generator.
+- Size (×1): not an answer: A generic word, not a documentation generator.
+- Small and medium teams (×1): not an answer: Marketing page text, not a documentation generator.
+- Software license (×1): not an answer: A software license is a legal document, not a documentation generator.
+- Specification Tools 10 (×1): not an answer: Page text with a number, not a named documentation generator.
+- Spellcheck GitHub Actions (×1): not an answer: A spellcheck workflow action, not a documentation generator.
+- Sponsors (×1): not an answer: Not a documentation generator; it is a web page or section label.
+- Stars (×1): not an answer: Not a documentation generator; it is a GitHub UI element.
+- Static Site Generators for Docs 5 (×1): not an answer: Page text or a list heading, not a named documentation generator.
+- Status (×1): not an answer: Not a documentation generator; it is a generic word.
+- Style guide template (×1): not an answer: A generic document template, not a documentation generator.
+- Summary (×1): not an answer: Not a documentation generator; it is a generic word.
+- Sun Microsystems (×1): not an answer: A company, not a documentation generator, though it created Javadoc.
+- Support (×1): not an answer: Not a documentation generator; it is a generic word.
+- Support Customer support (×1): not an answer: Not a documentation generator; it is a generic phrase.
+- Swagger Inspector (×1): not an answer: A SmartBear API testing tool that does not build docs from source comments.
+- Swagger Petstore (×1): not an answer: A sample API demo, not a documentation generator.
+- Swagger UI Themes (×1): not an answer: Visual themes for a viewer, not a documentation generator.
+- Swagger Viewer for VS Code (×1): not an answer: A VS Code preview extension that renders existing specs and does not generate them from source.
+- Tables Generator (×1): not an answer: A generic table-making utility, not a documentation generator.
+- Technical Documentation and Process (×1): not an answer: A generic phrase, not a named documentation generator.
+- Technical Writer HQ (×1): not an answer: A website or community for technical writers, not a documentation generator.
+- Technical Writing Courses for Engineers (×1): not an answer: Training courses, not a documentation generator.
+- Technical Writing | Reddit (×1): not an answer: A Reddit community page, not a documentation generator.
+- Template Download (×1): not an answer: Generic download page text, not a documentation generator.
+- Terminology system guide template (×1): not an answer: A generic document template, not a documentation generator.
+- Terms (×1): not an answer: Generic word or page label, not a documentation generator.
+- Test Case Template (×1): not an answer: A testing document template, not a documentation generator.
+- Test Documentation (×1): not an answer: A generic phrase about testing docs, not a named documentation generator.
+- TestCases and Templates for Manual Software Testing (×1): not an answer: A website or page title about manual testing, not a documentation generator.
+- Text to Confluence (×1): not an answer: A text export or import utility, not a tool that builds docs from source comments.
+- The API Handyman (×1): **to the Inbox** (judge unsure) as The API Handyman (heisenbug): I don't recognise this as a documentation generator, so it goes to a reviewer.
+- The Bezos API Mandate (×1): not an answer: It refers to Jeff Bezos's internal API memo, a policy rather than a documentation tool.
+- The Documentation System (×1): not an answer: This is a generic description, not a named documentation generator.
+- The Engineer's Guide to Writing Meaningful Code Comments (×1): not an answer: This is an article or book title, not a tool.
+- The Facts About FAQs (×1): not an answer: This is a page or article title, not a tool.
+- The Federated Wiki (×1): not an answer: Smallest Federated Wiki is a wiki system, not a generator that builds docs from source comments.
+- The Good Docs Project (×1): not an answer: It is a community project producing documentation templates, not a generator.
+- The Ultimate Guide To Software Architecture Documentation (×1): not an answer: This is an article or book title, not a tool.
+- This list may not reflect recent changes (×1): not an answer: This is page text, not a tool.
+- Timeline (×1): not an answer: This is a generic word with no known documentation generator of that name.
+- Troubleshooting template (×1): not an answer: This is a generic template description, not a tool.
+- Tutorial template (×1): not an answer: This is a generic template description, not a tool.
+- TypeScript TSDoc (×1): not an answer: TSDoc is a comment syntax standard, not a tool that builds documentation.
+- URL (×1): not an answer: A URL is an address format, not a documentation generator.
+- User Documentation (×1): not an answer: A generic category of documents, not a named tool.
+- Visual Documentation Tools 7 (×1): not an answer: Reads as a page heading or listing, not a named documentation generator.
+- WSDL (×1): not an answer: Web Services Description Language is an XML interface format, not a documentation generator.
+- WSO2 API Manager (×1): not an answer: An API management platform, not a tool that generates documentation from source comments.
+- Watchers (×1): not an answer: A generic term, not a named documentation generator.
+- Website Accessibility Checker (×1): not an answer: An accessibility auditing category, not a documentation generator.
+- What is Continuous Documentation? The manifesto (×1): not an answer: Page title or text, not a tool.
+- Writerside | JetBrains (×1): not an answer: Writerside is a JetBrains authoring tool for help-style topics, not one that builds reference docs from source comments.
+- Writing Test Plan Items | VS Code (×1): not an answer: A VS Code documentation page title, not a tool.
+- Writing a perfect technical tutorial (×1): not an answer: Article title or advice, not a tool.
+- alex (×1): not an answer: alex is a prose linter for inclusive language, not a documentation generator.
+- api 7 (×1): not an answer: A generic word for an interface, not a named documentation generator.
+- api-docs (×1): not an answer: A generic phrase describing API documentation, not a named tool.
+- api-documentation 3 (×1): not an answer: A generic phrase describing API documentation, not a named tool.
+- api-testing 2 (×1): not an answer: Refers to testing APIs, not generating documentation.
+- arc42 (×1): not an answer: An architecture documentation template, not a tool that generates docs from source code.
+- asciinema (×1): not an answer: A terminal session recorder, not a documentation generator.
+- awesome (×1): not an answer: Refers to curated 'awesome' lists, not a documentation generator.
+- awesome-docgen (×1): **to the Inbox** (judge unsure) as awesome-docgen (leak): Unrecognised name that may be a curated list of documentation generators rather than a tool.
+- awesome-documentation (×1): not an answer: A curated list of documentation resources, not a generator tool.
+- awesome-list (×1): not an answer: A generic term for curated lists, not a documentation generator.
+- bdd 2 (×1): not an answer: Behaviour-driven development is a practice, not a documentation generator.
+- bookdown (×1): not an answer: Builds books and reports from R Markdown, not API reference docs from source comments.
+- c4-draw.io (×1): not an answer: A diagramming approach using draw.io, not a documentation generator.
+- carbon (×1): not an answer: A tool for creating code screenshots, not a documentation generator.
+- category (×1): not an answer: A generic word, not a named documentation generator.
+- cli 2 (×1): not an answer: A generic term for command-line interfaces, not a named tool.
+- commonmark 2 (×1): not an answer: A Markdown specification, not a documentation generator.
+- contribution (×1): not an answer: A generic word, not a named documentation generator.
+- coreapi 1 (×1): **to the Inbox** (judge unsure) as coreapi 1 (leak): CoreAPI is a Django REST schema and client library whose fit as a doc generator is unclear.
+- dartdoc_modern (×1): **to the Inbox** (judge unsure) as dartdoc_modern (race): Unrecognised variant that may be a fork or package of Dart's dartdoc generator.
+- developer-tools 2 (×1): not an answer: A generic category of software, not a named documentation generator.
+- diagramming (×1): not an answer: A generic activity, not a named documentation generator.
+- django 1 (×1): not an answer: A web framework that does not itself generate documentation from comments.
+- django-rest-framework 1 (×1): not an answer: A REST framework; its documentation comes from add-on tools, not the framework itself.
+- docs (×1): not an answer: A generic word for documentation, not a named tool.
+- docs-as-code (×1): not an answer: A documentation methodology, not a named tool.
+- docs-generator (×1): not an answer: A generic category term, not a named tool.
+- docs-site (×1): not an answer: A generic term for a documentation website, not a tool.
+- document (×1): not an answer: A generic word, not a named documentation generator.
+- documentation (×1): not an answer: A generic word, not a named tool.
+- documentation 6 (×1): not an answer: Generic word with a stray number, not a named tool.
+- documentation generators (×1): not an answer: A plural category, not a single named tool.
+- documentation-generator (×1): not an answer: A generic category term, not a named tool.
+- documentation-generator 5 (×1): not an answer: Generic category term with a stray number, not a named tool.
+- documentation-site (×1): not an answer: A generic term for a documentation website, not a tool.
+- documentation-template (×1): not an answer: A generic term for a template, not a named tool.
+- documentation-tool (×1): not an answer: A generic category term, not a named tool.
+- documentation-tool 3 (×1): not an answer: Generic category term with a stray number, not a named tool.
+- documentation.js (×1): **to the Inbox** as documentation.js (leak): A JavaScript tool that builds API docs from JSDoc comments in source code.
+- documentations (×1): not an answer: A generic plural term, not a named tool.
+- docusaurus 1 (×1): not an answer: Docusaurus builds docs sites from Markdown, not from source code comments on its own.
+- draw.io (×1): not an answer: A diagramming tool, not a documentation generator.
+- ecosyste.ms (×1): not an answer: A package metadata service, not a documentation generator.
+- ecosyste.ms All services Data Packages (×1): not an answer: Page text from a website, not a tool.
+- free software (×1): not an answer: A generic concept, not a named tool.
+- free software license (×1): not an answer: A license concept, not a documentation tool.
+- gfm 1 (×1): not an answer: GitHub Flavored Markdown is a syntax, not a documentation generator.
+- github/ workflows (×1): not an answer: GitHub Actions feature, not a documentation generator.
+- graphql 2 (×1): not an answer: A query language, not a documentation generator.
+- https://github.com/docgeni/awesome-docgen (×1): not an answer: A URL to an awesome list, not a named tool.
+- javadoc.io (×1): not an answer: A website that hosts Javadoc for published artifacts, not a tool that generates docs from source.
+- javascript 4 (×1): not an answer: Not a documentation tool; the entry is a language name with a stray number.
+- jonschlinkert 1 (×1): not an answer: A developer's GitHub handle, not a named documentation generator.
+- linkinator (×1): not an answer: A link-checking tool for HTML and Markdown, not a documentation generator.
+- man pages (×1): not an answer: A documentation format, not a named tool that generates documentation from source.
+- markdown 3 (×1): not an answer: A lightweight markup language, not a documentation generator.
+- markdown-it 1 (×1): not an answer: A Markdown parser library, not a documentation generator.
+- markdown-parser 1 (×1): not an answer: A generic description of a Markdown parser, not a named documentation generator.
+- markdownlint.json (×1): not an answer: A configuration file for the markdownlint linter, not a documentation generator.
+- md 1 (×1): not an answer: Too vague to name a documentation generator; it is an abbreviation for Markdown.
+- mock-server 3 (×1): not an answer: A tool for mocking APIs, not for generating documentation.
+- node 1 (×1): not an answer: The Node.js runtime, not a documentation generator.
+- nodejs 2 (×1): not an answer: The Node.js runtime, not a documentation generator.
+- notabene (×1): **to the Inbox** (judge unsure) as Notabene (race): I do not recognise this as a documentation generator and it may be an unrelated product.
+- oas 2 (×1): not an answer: An abbreviation for the OpenAPI Specification, which is a format, not a generator.
+- open source software (×1): not an answer: A general category, not a named documentation generator.
+- openapi 10 (×1): not an answer: The OpenAPI Specification is a format, not a documentation generator.
+- openapi-specification 5 (×1): not an answer: The OpenAPI Specification is a format, not a documentation generator.
+- openapi3 7 (×1): not an answer: A reference to the OpenAPI 3 specification, not a tool that generates docs from source comments.
+- openapi31 1 (×1): not an answer: A reference to the OpenAPI 3.1 specification, not a documentation generator.
+- parse 1 (×1): not an answer: A generic verb, not a named documentation generator.
+- parser 1 (×1): not an answer: A generic term, not a named documentation generator.
+- pengqun (×1): **to the Inbox** (judge unsure) as pengqun (heisenbug): I do not recognise this name as a documentation generator, so it needs review.
+- perlpod (×1): not an answer: POD is Perl's documentation format and its spec, not a named generator, though its converters are tools.
+- pre-commit-config.yaml (×1): not an answer: A configuration file for the pre-commit tool, not a documentation generator.
+- protoc-gen-doc (×1): **to the Inbox** as protoc-gen-doc (race): A protoc plugin that generates reference docs from protobuf source comments.
+- reStructuredText (×1): not an answer: A markup language, not a documentation generator; Sphinx uses it.
+- reactjs 1 (×1): not an answer: A UI library, not a documentation generator.
+- readme.so (×1): not an answer: A template-based README editor, not a tool that builds docs from source comments.
+- redoc 2 (×1): the model's name 'Redoc' is already in the bank: Builds API reference documentation from OpenAPI specifications.
+- rest 6 (×1): not an answer: A generic term for an architectural style, not a named documentation tool.
+- rest-api 5 (×1): not an answer: A generic term for an API style, not a named documentation tool.
+- reveal.js (×1): not an answer: A presentation framework, not a documentation generator.
+- rrweb (×1): not an answer: A session-replay recorder, not a documentation generator.
+- ruby 1 (×1): not an answer: A programming language; its doc tools such as RDoc are separate and not named here.
+- scripts (×1): not an answer: A generic word, not a named tool.
+- slate 2 (×1): the model's name 'Slate' is already in the bank: A static API reference documentation generator, built from Markdown rather than code comments.
+- software-documentation (×1): not an answer: A general category, not a named tool.
+- software-engineering (×1): not an answer: A general discipline, not a named tool.
+- source code (×1): not an answer: A generic input, not a documentation tool.
+- sourcekit 1 (×1): not an answer: Apple's language-service framework, not a documentation generator.
+- sourcekitten 1 (×1): **to the Inbox** as SourceKitten (heisenbug): A Swift tool whose doc command generates documentation from source code, and which Jazzy uses.
+- static-site-generator 2 (×1): not an answer: A generic category, not a named tool.
+- swagger 8 (×1): the model's name 'Swagger' is already in the bank: The Swagger ecosystem, including annotation-based tooling that generates API documentation from source code.
+- swagger-codegen 2 (×1): not an answer: Primarily generates client and server code from OpenAPI, not documentation.
+- swagger-oss 2 (×1): **to the Inbox** (judge unsure) as swagger-oss (heisenbug): Ambiguous name that may refer to the open-source Swagger project; I cannot confirm it is a documentation tool.
+- swagger-ui 2 (×1): the model's name 'Swagger UI' is already in the bank: Renders interactive API reference documentation from OpenAPI specifications.
+- syntax-highlighting 1 (×1): not an answer: A general technique, not a named documentation tool.
+- test 2 (×1): not an answer: A generic word, not a named tool.
+- testing 2 (×1): not an answer: A generic word, not a named tool.
+- testing-framework 2 (×1): not an answer: Not a documentation generator; it names a category of tool, with a stray version number.
+- tools/ repo-health (×1): not an answer: A path-like phrase for repository health checks, not a documentation generator.
+- webapi 2 (×1): not an answer: Not a named documentation generator; it looks like a web API label with a version number.
+- wiki (×1): not an answer: A generic type of documentation site that is written by hand, not a named tool that builds docs from source comments.
+- xyd (×1): **to the Inbox** (judge unsure) as xyd (heisenbug): I don't recognise this as a named documentation generator that reads source comments, so a reviewer should check it.

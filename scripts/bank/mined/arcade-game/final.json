@@ -1,0 +1,4931 @@
+{
+ "arcade-game": [
+  {
+   "name": "Pac-Man",
+   "aliases": [
+    "Puck Man"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Ms. Pac-Man",
+   "aliases": [
+    "Ms Pac-Man"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Super Pac-Man",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pac-Land",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pac-Mania",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Jr. Pac-Man",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Professor Pac-Man",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Galaga",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Galaxian",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Xevious",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Dig Dug",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Mappy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Bosconian",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Warp & Warp",
+   "aliases": [
+    "Warp Warp"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Radar Scope",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Computer Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "Pong",
+   "aliases": [
+    "Pong (video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [
+    "Breakout (video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Asteroids",
+   "aliases": [
+    "Asteroids (video game)"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Space Duel",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Battlezone",
+   "aliases": [
+    "Battlezone (1980 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gravitar",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [
+    "Lunar Lander (1979 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tempest",
+   "aliases": [
+    "Tempest (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [
+    "Centipede (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Missile Command",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Frogger",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Zaxxon",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Star Wars",
+   "aliases": [
+    "Star Wars (1983 video game)",
+    "Star Wars (1983)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [
+    "Gauntlet (1985 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [
+    "Paperboy (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pole Position",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Hard Drivin'",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Daytona USA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "OutRun",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ridge Racer",
+   "aliases": [
+    "Ridge Racer (1993 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Fighter",
+   "aliases": [
+    "Virtua Fighter (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Tekken",
+   "aliases": [
+    "Tekken (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Time Crisis",
+   "aliases": [
+    "Time Crisis (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Crisis II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The House of the Dead",
+   "aliases": [
+    "The House of the Dead (video game)",
+    "House of the Dead"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Cop",
+   "aliases": [
+    "Virtua Cop (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tapper",
+   "aliases": [
+    "Tapper (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rampart",
+   "aliases": [
+    "Rampart (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rolling Thunder",
+   "aliases": [
+    "Rolling Thunder (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [
+    "Golden Axe (video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Altered Beast",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Shinobi",
+   "aliases": [
+    "Shinobi (1987 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Spirit",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tank Battalion",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Arkanoid",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Warlords",
+   "aliases": [
+    "Warlords (1981 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Windjammers",
+   "aliases": [
+    "Windjammers (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Asteroids Deluxe",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Berzerk",
+   "aliases": [
+    "Berzerk (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Black Widow",
+   "aliases": [
+    "Black Widow (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Blasteroids",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Mine Storm",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Robotron: 2084",
+   "aliases": [
+    "Robotron 2084"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rip Off",
+   "aliases": [
+    "Rip Off (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Smash TV",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Star Castle",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Sinistar",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Time Pilot",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Pilot '84",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Total Carnage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vindicators",
+   "aliases": [
+    "Vindicators (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Zektor",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crash 'N Score",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Hi-way",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Indy 800",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Monaco GP",
+   "aliases": [
+    "Monaco GP (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Outlaw",
+   "aliases": [
+    "Outlaw (1976 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Space Race",
+   "aliases": [
+    "Space Race (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Stunt Cycle",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Area 51",
+   "aliases": [
+    "Area 51 (1995 video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Galaxy Force",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Ghost Squad",
+   "aliases": [
+    "Ghost Squad (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Gunblade NY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Lethal Enforcers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lethal Enforcers 3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mad Dog McCree",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Operation Thunderbolt",
+   "aliases": [
+    "Operation Thunderbolt (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Operation Wolf",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Silent Scope",
+   "aliases": [
+    "Silent Scope (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Silent Scope 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Starblade",
+   "aliases": [
+    "Starblade (1991 game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Crisis 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Crisis 4",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Cop 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Cop 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The House of the Dead 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "The Ocean Hunter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zombie Revenge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Revolution X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crisis Zone",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Terminator 2: Judgment Day",
+   "aliases": [
+    "Terminator 2: Judgment Day (arcade game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beatmania",
+   "aliases": [
+    "Beatmania (European video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Beatmania IIDX",
+   "aliases": [
+    "Beatmania IIDX (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Beatmania III",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution",
+   "aliases": [
+    "Dance Dance Revolution (1998 video game)",
+    "DDR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dance Dance Revolution 2ndMix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution 4thMix",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution SuperNova",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DDRMAX Dance Dance Revolution 6thMix",
+   "aliases": [
+    "DDRMAX"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "GuitarFreaks and DrumMania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Keyboardmania",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jubeat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Para Para Paradise",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pop'n Music",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Reflec Beat",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sound Voltex",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Street Fighter II Turbo",
+   "aliases": [
+    "Street Fighter 2 Turbo"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Street Fighter II: Champion Edition",
+   "aliases": [
+    "Street Fighter 2: Champion Edition"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter III: 3rd Strike",
+   "aliases": [
+    "Street Fighter 3: 3rd Strike"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter Alpha",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter: The Movie",
+   "aliases": [
+    "Street Fighter: The Movie (arcade game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Street Smart",
+   "aliases": [
+    "Street Smart (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mortal Kombat",
+   "aliases": [
+    "Mortal Kombat (1992 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mortal Kombat II",
+   "aliases": [
+    "Mortal Kombat 2"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mortal Kombat 3",
+   "aliases": [
+    "Mortal Kombat III"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Ultimate Mortal Kombat 3",
+   "aliases": [
+    "UMK3"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Killer Instinct",
+   "aliases": [
+    "Killer Instinct (1994 video game)"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Killer Instinct 2",
+   "aliases": [
+    "Killer Instinct II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tekken 2",
+   "aliases": [
+    "Tekken II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Tekken 3",
+   "aliases": [
+    "Tekken III"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tekken Tag Tournament",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Fighter 2",
+   "aliases": [
+    "Virtua Fighter II"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Soul Edge",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dead or Alive",
+   "aliases": [
+    "Dead or Alive (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Dead or Alive 2",
+   "aliases": [
+    "Dead or Alive II"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Darkstalkers",
+   "aliases": [
+    "Darkstalkers: The Night Warriors"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Night Warriors: Darkstalkers' Revenge",
+   "aliases": [
+    "Darkstalkers 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Vampire Savior",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samurai Shodown",
+   "aliases": [
+    "Samurai Shodown (1993 video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Samurai Shodown II",
+   "aliases": [
+    "Samurai Shodown 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fatal Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Real Bout Fatal Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Art of Fighting",
+   "aliases": [
+    "Art of Fighting (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The King of Fighters '94",
+   "aliases": [
+    "King of Fighters '94"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "The King of Fighters '95",
+   "aliases": [
+    "King of Fighters '95"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Garou: Mark of the Wolves",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Guilty Gear",
+   "aliases": [
+    "Guilty Gear (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Guilty Gear X2",
+   "aliases": [
+    "Guilty Gear X2 updated versions"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Power Stone",
+   "aliases": [
+    "Power Stone (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Primal Rage",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fighting Vipers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Heroes",
+   "aliases": [
+    "World Heroes (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Rival Schools: United by Fate",
+   "aliases": [
+    "Rival Schools"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "SpikeOut",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mace: The Dark Age",
+   "aliases": [
+    "Mace"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Warrior",
+   "aliases": [
+    "Warrior (arcade game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Mutant Fighter",
+   "aliases": [
+    "Mutant Fighter (arcade game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Marvel Super Heroes",
+   "aliases": [
+    "Marvel Super Heroes (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marvel vs. Capcom: Clash of Super Heroes",
+   "aliases": [
+    "Marvel vs. Capcom"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "X-Men: Children of the Atom",
+   "aliases": [
+    "X-Men Children of the Atom",
+    "X-Men: Children of the Atom (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Battle Arena Toshinden",
+   "aliases": [
+    "Battle Arena Toshinden (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Bloody Roar",
+   "aliases": [
+    "Bloody Roar (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Baby Pac-Man",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pac & Pal",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Galaga '88",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gaplus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Space Wars",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Red Baron",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Major Havoc",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Millipede",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Pole Position II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sega Rally Championship",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dragon Buster",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ordyne",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Splatterhouse",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wonder Boy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Zero Wing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crazy Kong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "Virtua Racing",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Crazy Taxi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dance Dance Revolution A",
+   "aliases": [
+    "DDR A"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Golden Axe: The Duel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sega Rally 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Final Lap",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Spy Hunter II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super Sprint",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Space Fury",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Speed Freak",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Tower of Druaga",
+   "aliases": [
+    "The Tower of Druaga"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Puyo Pop Fever",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samurai Shodown 64",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The King of Fighters XI",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Vendetta",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Street Fighter II: Rainbow Edition",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Sonic the Fighters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtua Striker 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gotcha",
+   "aliases": [
+    "Gotcha (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Wrestle War",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mr. Driller",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pop'n Bounce",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Metal Slug 6",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Aztarac",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cannon Spike",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Frenzy",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mega Zone",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Astron Belt",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Buck Rogers: Planet of Zoom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Lethal Enforcers II: Gun Fighters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Silent Scope 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Space Harrier II",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Solvalou",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Time Crisis 2nd Strike",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Touch the Dead",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Beast Busters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Big Buck Hunter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Point Blank",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Razing Storm",
+   "aliases": [
+    "Time Crisis: Razing Storm"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution Extreme",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Dance Dance Revolution X",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dancing Stage",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Grobda",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gun Fight",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Circus",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Gee Bee",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Anti-Aircraft",
+   "aliases": [
+    "Anti-Aircraft (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Destruction Derby (1975)",
+   "aliases": [
+    "Destruction Derby (1975 video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "F-1",
+   "aliases": [
+    "F-1 (arcade game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Indy 4",
+   "aliases": [
+    "Indy 4 (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Jet Fighter",
+   "aliases": [
+    "Jet Fighter (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Pursuit",
+   "aliases": [
+    "Pursuit (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Qwak!",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Rebound",
+   "aliases": [
+    "Rebound (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Steeplechase",
+   "aliases": [
+    "Steeplechase (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Alien 3: The Gun",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Alien Brigade",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Assault City",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CarnEvil",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Deadstorm Pirates",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Galaxian3: Project Dragoon",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Jurassic Park",
+   "aliases": [
+    "Jurassic Park (arcade game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Maximum Force",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The House of the Dead III",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Wild Gunman",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Track & Field II",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Zaxxon 3-D",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Dance Dance Revolution Universe",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Super Street Fighter II",
+   "aliases": [
+    "Super Street Fighter 2"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Hyper Street Fighter II",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Mortal Kombat 4",
+   "aliases": [
+    "Mortal Kombat IV"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "Soulcalibur",
+   "aliases": [
+    "Soulcalibur (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "BlazBlue: Calamity Trigger",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Power Stone 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Ehrgeiz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Yie Ar Kung-Fu",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Rushing Beat",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Last Blade",
+   "aliases": [
+    "Last Blade"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Fighter's History",
+   "aliases": [
+    "Fighter's History (video game)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Power Instinct",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Urban Champion",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cyberbots: Fullmetal Madness",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Super Gem Fighter Mini Mix",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "The Outfoxies",
+   "aliases": [
+    "Outfoxies"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Psychic Force",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Arcana Heart",
+   "aliases": [
+    "Arcana Heart (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Super Street Fighter II Turbo",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Street Fighter Alpha 2",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter Alpha 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter III",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Street Fighter III: 2nd Impact",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Final Fight",
+   "aliases": [
+    "Final Fight (video game)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Tekken Tag Tournament 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Virtua Fighter 3",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Fighter 4",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Virtua Fighter 5",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Samurai Shodown III",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samurai Shodown IV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Samurai Shodown V",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fatal Fury 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fatal Fury 3: Road to the Final Victory",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fatal Fury Special",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Real Bout Fatal Fury 2: The Newcomers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Art of Fighting 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Art of Fighting 3: The Path of the Warrior",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Heroes 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "World Heroes Perfect",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "One Must Fall: 2097",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Star Gladiator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Soulcalibur II",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Bloody Roar 2",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low"
+  },
+  {
+   "name": "Fighting Vipers 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Marvel vs. Capcom 2: New Age of Heroes",
+   "aliases": [
+    "Marvel vs. Capcom 2"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Marvel Super Heroes vs. Street Fighter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "X-Men vs. Street Fighter",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Capcom vs. SNK 2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pokkén Tournament",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Time Killers",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Saturday Night Slam Masters",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "The King of Fighters '97",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "War Gods",
+   "aliases": [
+    "War Gods (video game)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Black Belt",
+   "aliases": [
+    "Black Belt (1984 video game)"
+   ],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [
+   "Razing Storm ← Time Crisis: Razing Storm"
+  ],
+  "decisions": [
+   {
+    "a": "Pac-Man",
+    "b": "Ms. Pac-Man",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pac-Man",
+    "b": "Super Pac-Man",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pac-Man",
+    "b": "Pac-Land",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pac-Man",
+    "b": "Pac-Mania",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pac-Man",
+    "b": "Jr. Pac-Man",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pac-Man",
+    "b": "Professor Pac-Man",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pac-Man",
+    "b": "Baby Pac-Man",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ms. Pac-Man",
+    "b": "Super Pac-Man",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ms. Pac-Man",
+    "b": "Pac-Mania",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Ms. Pac-Man",
+    "b": "Jr. Pac-Man",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ms. Pac-Man",
+    "b": "Professor Pac-Man",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Ms. Pac-Man",
+    "b": "Baby Pac-Man",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super Pac-Man",
+    "b": "Jr. Pac-Man",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super Pac-Man",
+    "b": "Professor Pac-Man",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Super Pac-Man",
+    "b": "Baby Pac-Man",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pac-Mania",
+    "b": "Jr. Pac-Man",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Jr. Pac-Man",
+    "b": "Professor Pac-Man",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Jr. Pac-Man",
+    "b": "Baby Pac-Man",
+    "score": 1.62,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Professor Pac-Man",
+    "b": "Baby Pac-Man",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Galaga",
+    "b": "Galaga '88",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Galaxian",
+    "b": "Galaxian3: Project Dragoon",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Breakout",
+    "score": 0.6,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Asteroids",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Battlezone",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Tempest",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Centipede",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Gauntlet",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Paperboy",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Tekken",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Tapper",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Rampart",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Shinobi",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Warlords",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Windjammers",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Berzerk",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Rip Off",
+    "score": 0.69,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Vindicators",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Monaco GP",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Outlaw",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Power Stone",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Gotcha",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Pursuit",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Rebound",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Steeplechase",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pong",
+    "b": "Soulcalibur",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Super Breakout",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Asteroids",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Battlezone",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Tempest",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Centipede",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Gauntlet",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Paperboy",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Tekken",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Tapper",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Rampart",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Shinobi",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Warlords",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Windjammers",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Berzerk",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Vindicators",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Outlaw",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Gotcha",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Pursuit",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Rebound",
+    "score": 1.24,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Steeplechase",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Breakout",
+    "b": "Soulcalibur",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Battlezone",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Tempest",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Centipede",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Gauntlet",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Paperboy",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Tekken",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Tapper",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Rampart",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Shinobi",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Warlords",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Windjammers",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Asteroids Deluxe",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Berzerk",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Vindicators",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Outlaw",
+    "score": 0.17,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Gotcha",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Pursuit",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Rebound",
+    "score": 0.15,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Steeplechase",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Asteroids",
+    "b": "War Gods",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Tempest",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Centipede",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Gauntlet",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Paperboy",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Tekken",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Tapper",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Rampart",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Shinobi",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Warlords",
+    "score": 0.18,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Windjammers",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Berzerk",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Vindicators",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Outlaw",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Gotcha",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Pursuit",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Rebound",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Steeplechase",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Battlezone",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Centipede",
+    "score": 0.4,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Gauntlet",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Paperboy",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Tekken",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Tapper",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Rampart",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Shinobi",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Warlords",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Windjammers",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Berzerk",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Vindicators",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Outlaw",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Gotcha",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Pursuit",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Rebound",
+    "score": 0.47,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Steeplechase",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tempest",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Gauntlet",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Paperboy",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Tekken",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Tapper",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Rampart",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Shinobi",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Warlords",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Windjammers",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Berzerk",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Vindicators",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Outlaw",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Gotcha",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Pursuit",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Rebound",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Steeplechase",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Centipede",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Zaxxon",
+    "b": "Zaxxon 3-D",
+    "score": 1.33,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Star Wars",
+    "b": "Warlords",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Paperboy",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Tekken",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Tapper",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Rampart",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Shinobi",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Warlords",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Windjammers",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Berzerk",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Vindicators",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Outlaw",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Gotcha",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Pursuit",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Rebound",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Steeplechase",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gauntlet",
+    "b": "Soulcalibur",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Tekken",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Tapper",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Rampart",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Shinobi",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Warlords",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Windjammers",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Berzerk",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Vindicators",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Outlaw",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Gotcha",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Pursuit",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Rebound",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Steeplechase",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Paperboy",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pole Position",
+    "b": "Pole Position II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Virtua Cop",
+    "score": 0.93,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Virtua Fighter 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Pit-Fighter",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Jet Fighter",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Fighter's History",
+    "score": 0.67,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Final Fight",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Virtua Fighter 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Virtua Fighter 4",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter",
+    "b": "Virtua Fighter 5",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Tapper",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Rampart",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Shinobi",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Warlords",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Windjammers",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Berzerk",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Vindicators",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Outlaw",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Tekken 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Tekken 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Tekken Tag Tournament",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Gotcha",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Pursuit",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Rebound",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Steeplechase",
+    "score": 0.07,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Soulcalibur",
+    "score": 0.73,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tekken",
+    "b": "Tekken Tag Tournament 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Time Crisis",
+    "b": "Time Crisis II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Time Crisis",
+    "b": "Time Crisis 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Time Crisis",
+    "b": "Time Crisis 4",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Time Crisis",
+    "b": "Time Crisis 2nd Strike",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Time Crisis",
+    "b": "Time Crisis: Razing Storm",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Time Crisis II",
+    "b": "Time Crisis 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Time Crisis II",
+    "b": "Time Crisis 4",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "The House of the Dead",
+    "b": "The House of the Dead 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "The House of the Dead",
+    "b": "Dead or Alive",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The House of the Dead",
+    "b": "The House of the Dead III",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Virtua Cop",
+    "b": "Virtua Cop 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Virtua Cop",
+    "b": "Virtua Cop 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Rampart",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Shinobi",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Warlords",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Windjammers",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Berzerk",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Vindicators",
+    "score": 0.24,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Outlaw",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Gotcha",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Pursuit",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Rebound",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Steeplechase",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Tapper",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Shinobi",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Warlords",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Windjammers",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Berzerk",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Vindicators",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Outlaw",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Street Smart",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Gotcha",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Pursuit",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Rebound",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Steeplechase",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Soulcalibur",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rampart",
+    "b": "Arcana Heart",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Golden Axe",
+    "b": "Golden Axe: The Duel",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Warlords",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Windjammers",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Berzerk",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Vindicators",
+    "score": 0.1,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Outlaw",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Gotcha",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Pursuit",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Rebound",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Steeplechase",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Shinobi",
+    "b": "Soulcalibur",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Windjammers",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Berzerk",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Vindicators",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Outlaw",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Gotcha",
+    "score": 0.14,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Pursuit",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Rebound",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Steeplechase",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Warlords",
+    "b": "War Gods",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Berzerk",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Vindicators",
+    "score": 0.2,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Outlaw",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Gotcha",
+    "score": 1.34,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Pursuit",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Rebound",
+    "score": 1.44,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Steeplechase",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Windjammers",
+    "b": "Soulcalibur",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berzerk",
+    "b": "Vindicators",
+    "score": 0.25,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berzerk",
+    "b": "Outlaw",
+    "score": 0.11,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berzerk",
+    "b": "Gotcha",
+    "score": 0.23,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berzerk",
+    "b": "Pursuit",
+    "score": 0.12,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berzerk",
+    "b": "Rebound",
+    "score": 0.39,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berzerk",
+    "b": "Steeplechase",
+    "score": 0.05,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Berzerk",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Black Widow",
+    "b": "Black Belt",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Time Pilot",
+    "b": "Time Pilot '84",
+    "score": 1.11,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Vindicators",
+    "b": "Outlaw",
+    "score": 0.13,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vindicators",
+    "b": "Gotcha",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vindicators",
+    "b": "Pursuit",
+    "score": 0.63,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vindicators",
+    "b": "Rebound",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vindicators",
+    "b": "Steeplechase",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Vindicators",
+    "b": "Soulcalibur",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlaw",
+    "b": "Gotcha",
+    "score": 0.38,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlaw",
+    "b": "Pursuit",
+    "score": 0.58,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlaw",
+    "b": "Rebound",
+    "score": 0.21,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlaw",
+    "b": "Steeplechase",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Outlaw",
+    "b": "Soulcalibur",
+    "score": 0.01,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lethal Enforcers",
+    "b": "Lethal Enforcers 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Lethal Enforcers",
+    "b": "Lethal Enforcers II: Gun Fighters",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Silent Scope",
+    "b": "Silent Scope 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Silent Scope",
+    "b": "Silent Scope 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Space Harrier",
+    "b": "Space Harrier II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Virtua Cop 2",
+    "b": "Virtua Fighter 2",
+    "score": 0.75,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Cop 2",
+    "b": "Virtua Striker 2",
+    "score": 0.66,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Cop 3",
+    "b": "Virtua Fighter 3",
+    "score": 0.85,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "The House of the Dead 2",
+    "b": "The House of the Dead III",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Revolution X",
+    "b": "Dance Dance Revolution X",
+    "score": 0.77,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Beatmania",
+    "b": "Beatmania IIDX",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Beatmania",
+    "b": "Beatmania III",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Beatmania IIDX",
+    "b": "Beatmania III",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "Dance Dance Revolution 2ndMix",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "Dance Dance Revolution 4thMix",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "Dance Dance Revolution SuperNova",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "DDRMAX Dance Dance Revolution 6thMix",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "Dance Dance Revolution A",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "Dance Dance Revolution Extreme",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "Dance Dance Revolution X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution",
+    "b": "Dance Dance Revolution Universe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 2ndMix",
+    "b": "Dance Dance Revolution 4thMix",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 2ndMix",
+    "b": "Dance Dance Revolution SuperNova",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 2ndMix",
+    "b": "DDRMAX Dance Dance Revolution 6thMix",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 2ndMix",
+    "b": "Dance Dance Revolution A",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 2ndMix",
+    "b": "Dance Dance Revolution Extreme",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 2ndMix",
+    "b": "Dance Dance Revolution X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 2ndMix",
+    "b": "Dance Dance Revolution Universe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 4thMix",
+    "b": "Dance Dance Revolution SuperNova",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 4thMix",
+    "b": "DDRMAX Dance Dance Revolution 6thMix",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 4thMix",
+    "b": "Dance Dance Revolution A",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 4thMix",
+    "b": "Dance Dance Revolution Extreme",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 4thMix",
+    "b": "Dance Dance Revolution X",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution 4thMix",
+    "b": "Dance Dance Revolution Universe",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution SuperNova",
+    "b": "Dance Dance Revolution A",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution SuperNova",
+    "b": "Dance Dance Revolution Extreme",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution SuperNova",
+    "b": "Dance Dance Revolution X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution SuperNova",
+    "b": "Dance Dance Revolution Universe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "DDRMAX Dance Dance Revolution 6thMix",
+    "b": "Dance Dance Revolution A",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "DDRMAX Dance Dance Revolution 6thMix",
+    "b": "Dance Dance Revolution X",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pop'n Music",
+    "b": "Pop'n Bounce",
+    "score": 0.54,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter II Turbo",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter II: Champion Edition",
+    "score": 1.07,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter III: 3rd Strike",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter Alpha",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter: The Movie",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Virtua Fighter 2",
+    "score": 0.76,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter II: Rainbow Edition",
+    "score": 1.16,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Jet Fighter",
+    "score": 0.06,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Super Street Fighter II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Hyper Street Fighter II",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Super Street Fighter II Turbo",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter Alpha 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter Alpha 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter III",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "Street Fighter III: 2nd Impact",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II",
+    "b": "X-Men vs. Street Fighter",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Street Fighter II: Champion Edition",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Street Fighter III: 3rd Strike",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Street Fighter: The Movie",
+    "score": 0.89,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Street Fighter II: Rainbow Edition",
+    "score": 1.18,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Super Street Fighter II",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Hyper Street Fighter II",
+    "score": 1.19,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Super Street Fighter II Turbo",
+    "score": 1.4,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Street Fighter Alpha 2",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II Turbo",
+    "b": "Street Fighter III",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter II: Champion Edition",
+    "b": "Street Fighter II: Rainbow Edition",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II: Champion Edition",
+    "b": "Super Street Fighter II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II: Champion Edition",
+    "b": "Hyper Street Fighter II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II: Champion Edition",
+    "b": "Street Fighter Alpha 2",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter III: 3rd Strike",
+    "b": "Street Fighter Alpha 3",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter III: 3rd Strike",
+    "b": "Street Fighter III",
+    "score": 1.22,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter Alpha",
+    "b": "Street Fighter: The Movie",
+    "score": 0.92,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter Alpha",
+    "b": "Street Fighter Alpha 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter Alpha",
+    "b": "Street Fighter Alpha 3",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter Alpha",
+    "b": "Street Fighter III",
+    "score": 0.97,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Street Fighter: The Movie",
+    "b": "Mutant Fighter",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter: The Movie",
+    "b": "Street Fighter III",
+    "score": 0.95,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mortal Kombat",
+    "b": "Mortal Kombat II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mortal Kombat",
+    "b": "Mortal Kombat 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mortal Kombat",
+    "b": "Ultimate Mortal Kombat 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mortal Kombat",
+    "b": "Mortal Kombat 4",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mortal Kombat II",
+    "b": "Mortal Kombat 3",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Mortal Kombat II",
+    "b": "Mortal Kombat 4",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Mortal Kombat 3",
+    "b": "Ultimate Mortal Kombat 3",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Killer Instinct",
+    "b": "Killer Instinct 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tekken 2",
+    "b": "Tekken Tag Tournament 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tekken Tag Tournament",
+    "b": "Tekken Tag Tournament 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Tekken Tag Tournament",
+    "b": "Pokkén Tournament",
+    "score": 0.7,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter 2",
+    "b": "Pit-Fighter",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Virtua Fighter 2",
+    "b": "Virtua Striker 2",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Dead or Alive",
+    "b": "Dead or Alive 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Darkstalkers",
+    "b": "Night Warriors: Darkstalkers' Revenge",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown",
+    "b": "Samurai Shodown II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown",
+    "b": "Samurai Shodown 64",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown",
+    "b": "Samurai Shodown III",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown",
+    "b": "Samurai Shodown IV",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown",
+    "b": "Samurai Shodown V",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown II",
+    "b": "Samurai Shodown 64",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown II",
+    "b": "Samurai Shodown III",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown II",
+    "b": "Samurai Shodown IV",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown II",
+    "b": "Samurai Shodown V",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fatal Fury",
+    "b": "Real Bout Fatal Fury",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fatal Fury",
+    "b": "Fatal Fury 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fatal Fury",
+    "b": "Fatal Fury 3: Road to the Final Victory",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fatal Fury",
+    "b": "Fatal Fury Special",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fatal Fury",
+    "b": "Real Bout Fatal Fury 2: The Newcomers",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Real Bout Fatal Fury",
+    "b": "Real Bout Fatal Fury 2: The Newcomers",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Art of Fighting",
+    "b": "Art of Fighting 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Art of Fighting",
+    "b": "Art of Fighting 3: The Path of the Warrior",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "The King of Fighters '94",
+    "b": "The King of Fighters XI",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "The King of Fighters '95",
+    "b": "The King of Fighters XI",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Guilty Gear",
+    "b": "Guilty Gear X2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Power Stone",
+    "b": "Power Stone 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Pit-Fighter",
+    "b": "Jet Fighter",
+    "score": 0.19,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pit-Fighter",
+    "b": "Virtua Fighter 3",
+    "score": 0.68,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pit-Fighter",
+    "b": "Virtua Fighter 4",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pit-Fighter",
+    "b": "Virtua Fighter 5",
+    "score": 0.78,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fighting Vipers",
+    "b": "Fighting Vipers 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "World Heroes",
+    "b": "Marvel Super Heroes",
+    "score": 0.82,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "World Heroes",
+    "b": "World Heroes 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "World Heroes",
+    "b": "World Heroes Perfect",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Warrior",
+    "b": "Art of Fighting 3: The Path of the Warrior",
+    "score": 0.41,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marvel Super Heroes",
+    "b": "Marvel vs. Capcom: Clash of Super Heroes",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Marvel Super Heroes",
+    "b": "Marvel Super Heroes vs. Street Fighter",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Marvel vs. Capcom: Clash of Super Heroes",
+    "b": "Marvel vs. Capcom 2: New Age of Heroes",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Marvel vs. Capcom: Clash of Super Heroes",
+    "b": "Marvel Super Heroes vs. Street Fighter",
+    "score": 1.3,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Bloody Roar",
+    "b": "Bloody Roar 2",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Sega Rally Championship",
+    "b": "Sega Rally 2",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution A",
+    "b": "Dance Dance Revolution Extreme",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution A",
+    "b": "Dance Dance Revolution X",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution A",
+    "b": "Dance Dance Revolution Universe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown 64",
+    "b": "Samurai Shodown III",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown 64",
+    "b": "Samurai Shodown IV",
+    "score": 1.38,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown 64",
+    "b": "Samurai Shodown V",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "The King of Fighters XI",
+    "b": "The King of Fighters '97",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II: Rainbow Edition",
+    "b": "Super Street Fighter II",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter II: Rainbow Edition",
+    "b": "Hyper Street Fighter II",
+    "score": 1.06,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Gotcha",
+    "b": "Pursuit",
+    "score": 1.13,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Gotcha",
+    "b": "Rebound",
+    "score": 0.43,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gotcha",
+    "b": "Steeplechase",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Gotcha",
+    "b": "Soulcalibur",
+    "score": 0.04,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Lethal Enforcers II: Gun Fighters",
+    "b": "Gun Fight",
+    "score": 0.94,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Razing Storm",
+    "b": "Time Crisis: Razing Storm",
+    "score": 1.81,
+    "vetted": "same",
+    "same": true
+   },
+   {
+    "a": "Dance Dance Revolution Extreme",
+    "b": "Dance Dance Revolution X",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution Extreme",
+    "b": "Dance Dance Revolution Universe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Dance Dance Revolution X",
+    "b": "Dance Dance Revolution Universe",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Jet Fighter",
+    "b": "Fighter's History",
+    "score": 0.16,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pursuit",
+    "b": "Rebound",
+    "score": 0.36,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pursuit",
+    "b": "Steeplechase",
+    "score": 0.72,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Pursuit",
+    "b": "Soulcalibur",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rebound",
+    "b": "Steeplechase",
+    "score": 0.08,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rebound",
+    "b": "Soulcalibur",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rebound",
+    "b": "War Gods",
+    "score": 0.03,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Steeplechase",
+    "b": "Soulcalibur",
+    "score": 0.02,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super Street Fighter II",
+    "b": "Hyper Street Fighter II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Super Street Fighter II",
+    "b": "Super Street Fighter II Turbo",
+    "score": 1.32,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Super Street Fighter II",
+    "b": "Street Fighter Alpha 2",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Super Street Fighter II",
+    "b": "Street Fighter III",
+    "score": 0.98,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Hyper Street Fighter II",
+    "b": "Super Street Fighter II Turbo",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Hyper Street Fighter II",
+    "b": "Street Fighter III",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Soulcalibur",
+    "b": "Soulcalibur II",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Street Fighter III",
+    "b": "Street Fighter III: 2nd Impact",
+    "score": 1.03,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown III",
+    "b": "Samurai Shodown IV",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown III",
+    "b": "Samurai Shodown V",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Samurai Shodown IV",
+    "b": "Samurai Shodown V",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fatal Fury 2",
+    "b": "Fatal Fury Special",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Fatal Fury 2",
+    "b": "Real Bout Fatal Fury 2: The Newcomers",
+    "score": 1.01,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Art of Fighting 2",
+    "b": "Fighting Vipers 2",
+    "score": 0.42,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "World Heroes 2",
+    "b": "World Heroes Perfect",
+    "score": 1.12,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Marvel vs. Capcom 2: New Age of Heroes",
+    "b": "Capcom vs. SNK 2",
+    "score": 0.96,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "arcade-game": [
+   "arcade"
+  ]
+ }
+}

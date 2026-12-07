@@ -1,0 +1,184 @@
+# Missed-guess triage: linux-tracing-tool.md (2026-12-06)
+
+## linux-tracing-tool · Name a Linux tracing tool
+
+- 1. Introduction (×1): not an answer: A section heading, not a named tracing program or facility.
+- 2. Clocks events (×1): not an answer: A documentation section heading, not a named tool.
+- 2. Using Event Tracing (×1): not an answer: A documentation section heading, not a named tool.
+- 3. Enabling Events (×1): not an answer: A documentation section heading, not a named tool.
+- 3. Page allocation (×1): not an answer: A kernel topic, not a named tracing tool or facility.
+- 3. Power domains events (×1): not an answer: A documentation section heading, not a named tool.
+- 4. Event Filtering (×1): not an answer: A documentation section heading, not a named tool.
+- 4. Event formats (×1): not an answer: A documentation section heading, not a named tool.
+- 4. PM QoS events (×1): not an answer: A documentation section heading, not a named tool.
+- 5. Event filtering (×1): not an answer: A documentation section heading, not a named tool.
+- 6. Event triggers (×1): not an answer: A documentation section heading, not a named tool.
+- A couple special cases (×1): not an answer: A phrase from prose, not a named tool.
+- API Reference (×1): not an answer: A generic documentation heading, not a named tool.
+- About (×1): not an answer: A generic page title, not a named tool.
+- Actions and Handlers (×1): not an answer: A generic phrase, not a named tracing tool.
+- Additional Tracing (×1): not an answer: A generic phrase, not a named tool.
+- Administration (×1): not an answer: A generic heading, not a named tool.
+- Alabaster 0.7.16 (×1): not an answer: A Sphinx documentation theme, not a tracing tool.
+- Architectures Supported (×1): not an answer: A generic documentation heading, not a named tool.
+- Archives (×1): not an answer: A generic page title, not a named tool.
+- BPF-tools (×1): not an answer: A vague category of tools rather than a single named program.
+- BTF arguments (×1): not an answer: A phrase about BPF type information, not a named tracing tool or facility.
+- Basic histograms (×1): not an answer: A documentation section heading, not a named tool.
+- Blog (×1): not an answer: A generic page title, not a named tool.
+- Bluesky (×1): not an answer: A social network, not a Linux tracing tool.
+- Books (×1): not an answer: A generic word for printed or electronic texts, not a tracing tool.
+- Brendan Gregg (×1): not an answer: A performance engineer, not a tool.
+- Build system (×1): not an answer: A generic category of software build tooling, not a tracing tool.
+- Bus and Subdevices (×1): not an answer: A kernel documentation section heading, not a tracing facility.
+- CPU architectures (×1): not an answer: Hardware designs, not a tracing tool.
+- Catapult (×1): not an answer: Google's trace-viewer project is not Linux-specific and is unsure to fit the prompt.
+- Code of conduct (×1): not an answer: A project policy document, not a tool.
+- Concepts (×1): not an answer: A generic word, not a named tool.
+- Configuring Kprobes (×1): not an answer: A documentation topic about the Kprobes facility, not the facility itself.
+- Core API (×1): not an answer: A generic kernel documentation heading, not a tracing tool.
+- Counting (×1): not an answer: A generic word, not a named tool.
+- DTraceToolkit (×1): not an answer: A real DTrace script collection, but it targets Solaris and BSD rather than Linux, so it is unsure to fit.
+- Data sources (×1): not an answer: A generic term, not a tracing tool.
+- Deleting (×1): not an answer: A generic action word, not a tool.
+- Deprecated Features (×1): not an answer: A documentation heading, not a tracing tool.
+- Deterministic Automata (×1): not an answer: A formal-automata concept, not a tracing tool.
+- Development process (×1): not an answer: A generic phrase about project workflow, not a tool.
+- Development tools (×1): not an answer: A generic category, not a named tracing tool.
+- Driver APIs (×1): not an answer: A kernel documentation heading, not a tracing tool.
+- DtkshDemos (×1): not an answer: Not a recognised named tracing tool.
+- Error conditions (×1): not an answer: A generic phrase, not a tool.
+- Event Histograms (×1): **to the Inbox** as Event Histograms (heisenbug): A documented Linux kernel tracing facility (ftrace event histograms) for aggregating trace events.
+- Event Profiling (×1): not an answer: A generic phrase, not a named tracing facility.
+- Event Tracing (×1): **to the Inbox** as Event Tracing (race): The name of the Linux kernel trace events facility documented in the ftrace docs, though the phrase is also generic.
+- Example (×1): not an answer: A generic word, not a tool.
+- Example Code (×1): not an answer: Generic phrase, not a named tracing tool.
+- Examples (×1): not an answer: Generic word, not a named tracing tool.
+- Fault injection (×1): not an answer: Linux fault-injection framework is for testing failure paths, not recording execution traces.
+- Favorites (×1): not an answer: Not a tracing tool.
+- Filter commands (×1): not an answer: Generic description of ftrace filter files, not a named tool.
+- Firmware (×1): not an answer: Not a tracing tool.
+- Firmware and Devicetree (×1): not an answer: Kernel documentation topic, not a tracing tool.
+- Frontends (×1): not an answer: Generic term for ftrace front-ends, not a specific named tool.
+- Function Tracer Design (×1): not an answer: Documentation title, not a named tool.
+- Github (×1): not an answer: A hosting website, not a tracing tool.
+- Hacking guide (×1): not an answer: Kernel documentation title, not a tracing tool.
+- Histogram Design Notes (×1): not an answer: Documentation title for ftrace histograms, not a named tool.
+- Homepage (×1): not an answer: Not a tracing tool.
+- Host Debugger Mode (×1): not an answer: Not a recognised Linux tracing tool.
+- How Mmiotrace Works (×1): not an answer: Documentation title; the actual tool name is mmiotrace, but this guess is not a name.
+- IRQ stacktrace (×1): not an answer: Descriptive phrase, not a named tool.
+- Implementation Details (×1): not an answer: Generic documentation heading, not a tool.
+- Instances (×1): not an answer: Generic ftrace feature term, not a named tool.
+- Intel (×1): not an answer: A company, not a tracing tool.
+- Introduction (×1): not an answer: Generic heading, not a tool.
+- Julia Evans (×1): not an answer: A person who writes about tracing tools, not a tool.
+- Kernel Boot Parameter (×1): not an answer: Generic kernel configuration term, not a tracing tool.
+- Kernel Probes (×1): the model's name 'Kprobes' is already in the bank: Kprobes is the named Linux kernel facility for dynamically instrumenting kernel code to trace execution.
+- Kprobes Example (×1): not an answer: Refers to an example of kprobes, not a named tool itself.
+- Kretprobes Example (×1): not an answer: Refers to an example of kretprobes, not a named tool itself.
+- LWN article (×1): not an answer: LWN articles are news and commentary, not a tracing tool.
+- Latency trace format (×1): not an answer: This describes an output layout, not a named tool or kernel facility.
+- Licensing rules (×1): not an answer: Licensing rules are a legal topic, not a tracing tool.
+- Limitations (×1): not an answer: This is a generic word, not a named tracing tool.
+- Livepatching (×1): not an answer: Livepatching patches running kernels and does not record or analyse traces.
+- Locking (×1): not an answer: Locking is a general concept, not a named tracing tool.
+- MIPI SyS-T over STP (×1): **to the Inbox** as MIPI SyS-T over STP (heisenbug): A MIPI trace protocol carried over STP, supported in Linux's STM subsystem for hardware trace logging.
+- MSR Trace Events (×1): **to the Inbox** as MSR Trace Events (heisenbug): The Linux x86 kernel defines tracepoints for MSR accesses, used to trace them.
+- Maintainer handbook (×1): not an answer: This is a development guide, not a tracing tool.
+- Mastodon (×1): not an answer: Mastodon is a social network, not a tracing tool.
+- Memory mapping setup (×1): not an answer: This describes a memory operation, not a named tracing tool.
+- Monitor wip (×1): **to the Inbox** as RV wip monitor (heisenbug): The Linux runtime verification subsystem has a documented 'wip' monitor that checks traced wakeup events.
+- Monitor wwnr (×1): **to the Inbox** as RV wwnr monitor (heisenbug): The Linux runtime verification subsystem has a documented 'wwnr' monitor that checks traced wakeup events.
+- NMI Trace Events (×1): **to the Inbox** as NMI Trace Events (heisenbug): The Linux kernel has NMI tracepoints for recording non-maskable interrupt handling.
+- Nested writes (×1): not an answer: This is a generic concept, not a named tracing tool.
+- OSNOISE Tracer Usage (×1): the model's name 'osnoise tracer' is already in the bank: osnoise is an ftrace tracer that records OS noise interference on Linux, and this guess refers to its usage documentation.
+- Output format: (×1): not an answer: This is a section heading, not a tracing tool.
+- Overview (×1): not an answer: This is a generic heading, not a named tracing tool.
+- Page source (×1): not an answer: This refers to viewing web page HTML, not a tracing tool.
+- Preparation (×1): not an answer: This is a generic word, not a named tracing tool.
+- Prerequisites (×1): not an answer: This is a generic heading, not a named tracing tool.
+- Probe Overhead (×1): not an answer: This is a performance concept about probes, not a named tracing tool.
+- Projects (×1): not an answer: This is a generic word, not a named tracing tool.
+- Protect your callback (×1): not an answer: This is a generic programming phrase, not a tracing tool.
+- Purpose of tracepoints (×1): not an answer: This is a topic heading about tracepoints, not a named tool.
+- Quick example (×1): not an answer: Not a named tracing tool or kernel facility.
+- Recurse Center (×1): not an answer: A programming community, not a tracing tool.
+- Registering (×1): not an answer: Not a named tracing tool or kernel facility.
+- Reporting issues (×1): not an answer: A documentation section heading, not a tracing tool.
+- Runtime Verification (×1): not an answer: The kernel RV framework is for verifying behaviour via monitors, not documented as recording or analysing traces.
+- Rust (×1): not an answer: A programming language, not a tracing tool.
+- Scheduler monitors (×1): not an answer: A generic description, not a named tracing tool.
+- Show Source (×1): not an answer: A documentation UI link, not a tracing tool.
+- Single thread tracing (×1): not an answer: A generic description, not a named tool or facility.
+- Snapshot (×1): not an answer: A generic ftrace feature name, not a distinct named tracing tool.
+- Software Sinks (×1): not an answer: Not a named tracing tool or kernel facility.
+- Specials (×1): not an answer: Not a named tracing tool or kernel facility.
+- Sphinx 5.3.0 (×1): not an answer: A documentation generator, not a tracing tool.
+- Stack trace (×1): not an answer: A generic concept, not a named tool or facility.
+- Status (×1): not an answer: Not a named tracing tool or kernel facility.
+- Submitting patches (×1): not an answer: A kernel documentation heading, not a tracing tool.
+- Subsystem Trace Points (×1): not an answer: A generic concept (tracepoints), not a named tool.
+- Subsystems (×1): not an answer: Not a named tracing tool or kernel facility.
+- Suchakra (×1): not an answer: Unsure whether it is a real Linux tracing tool.
+- System Trace Module (×1): **to the Inbox** as System Trace Module (heisenbug): Documented in the Linux kernel as the stm subsystem for hardware-based trace recording.
+- System calls (×1): not an answer: A kernel interface concept, not a tracing tool.
+- Talks (×1): not an answer: Not a named tracing tool or kernel facility.
+- Testing guide (×1): not an answer: A documentation heading, not a tracing tool.
+- The File System (×1): not an answer: A documentation heading, not a tracing tool.
+- The Generic Ring Buffer (×1): **to the Inbox** as Generic Ring Buffer (race): The kernel's documented ring buffer that ftrace and tracing use to record trace data.
+- The Linux Kernel (×1): not an answer: The kernel itself is not a tracing tool.
+- The Tracers (×1): not an answer: A generic plural, not a named tool.
+- The callback function (×1): not an answer: A generic programming term, not a named tracing tool.
+- The ftrace FLAGS (×1): not an answer: Refers to ftrace's flags rather than naming a tool.
+- The ftrace context (×1): not an answer: Refers to a concept within ftrace rather than naming a tool.
+- The missed counter (×1): not an answer: Not a named tracing tool.
+- The usage of fprobe (×1): the model's name 'fprobe' is already in the bank: fprobe is a Linux kernel function-probing facility documented for tracing kernel function entry and exit.
+- Timerlat tracer Usage (×1): the model's name 'timerlat' is already in the bank: timerlat is an ftrace tracer documented in the kernel for measuring timer wakeup latency.
+- Tools for Developers (×1): not an answer: A generic heading, not a named tool.
+- Trace Buffer Extension (×1): not an answer: An ARM hardware feature, not a named Linux tracing tool.
+- Trace Log Format (×1): not an answer: A generic description of a file format, not a named tool.
+- Tracer Configuration (×1): not an answer: A generic phrase, not a named tool.
+- Tracer Options (×1): not an answer: A generic phrase, not a named tool.
+- Tracer options (×1): not an answer: A generic phrase, not a named tool.
+- Tracing (×1): not an answer: A generic word, not a named tool.
+- Translations (×1): not an answer: Unrelated to tracing tools.
+- Tune (×1): not an answer: Unrelated to tracing tools.
+- Types (×1): not an answer: Unrelated to tracing tools.
+- UltraSoc (×1): not an answer: A hardware SoC monitoring company, not a Linux tracing tool.
+- Unregistering (×1): not an answer: A generic action, not a named tool.
+- Unsorted documentation (×1): not an answer: A generic heading, not a named tool.
+- Usage (×1): not an answer: A generic heading, not a named tool.
+- Usage Quick Reference (×1): not an answer: A generic heading, not a named tool.
+- Usage examples (×1): not an answer: A generic heading, not a named tool.
+- User Memory Access (×1): not an answer: The kernel's uaccess facility is for memory access, not tracing.
+- User frontends (×1): not an answer: Generic phrase, not a named tracing tool or kernel facility.
+- User-space interface (×1): not an answer: Generic phrase, not a named tracing tool or kernel facility.
+- Userspace API (×1): not an answer: Generic phrase, not a named tracing tool or kernel facility.
+- Userspace tools (×1): not an answer: Generic phrase, not a named tracing tool or kernel facility.
+- Using trace_printk (×1): **to the Inbox** as trace_printk (race): trace_printk is a real kernel ftrace macro for writing trace messages into the ring buffer, though the guess is phrased as a sentence.
+- Variables (×1): not an answer: Not a tracing tool or kernel facility.
+- Vector (×1): not an answer: Not a Linux tracing tool (Vector is a general observability pipeline, not a kernel or execution tracer).
+- When to Start (×1): not an answer: Not a tracing tool or kernel facility.
+- Writing Data (×1): not an answer: Not a tracing tool or kernel facility.
+- Writing documentation (×1): not an answer: Not a tracing tool or kernel facility.
+- Zines (×1): not an answer: Refers to educational zines, not a tracing tool.
+- article on LWN (×1): not an answer: A piece of writing, not a tracing tool.
+- blogs I love (×1): not an answer: Not a tracing tool or kernel facility.
+- books I've read (×1): not an answer: Not a tracing tool or kernel facility.
+- ftrace.txt (×1): not an answer: Name of a kernel documentation file for ftrace, not a tool or facility itself.
+- ftrace_enabled (×1): not an answer: A control switch for ftrace, not a named tracing facility in its own right.
+- home (×1): not an answer: Not a tracing tool or kernel facility.
+- nmi_handler (×1): not an answer: Generic kernel NMI handler concept, not a tracing facility.
+- perf ftrace (×1): **to the Inbox** as perf ftrace (leak): perf ftrace is a real perf subcommand that drives the kernel ftrace facility to record function traces.
+- register_kprobe (×1): **to the Inbox** as register_kprobe (race): register_kprobe is the real kernel API for placing kprobes, the kernel facility used for dynamic tracing.
+- source (×1): not an answer: Generic word, not a tracing tool or kernel facility.
+- stm_console (×1): **to the Inbox** as stm_console (heisenbug): stm_console is a real Linux kernel module that routes console output into the System Trace Module for trace recording.
+- stm_ftrace (×1): **to the Inbox** as stm_ftrace (heisenbug): stm_ftrace is a real Linux kernel module that sends ftrace trace output through the System Trace Module.
+- stm_source (×1): not an answer: Generic term for an STM trace source class, not a clearly named tool or facility.
+- the Python docs (×1): not an answer: Documentation for Python, not a Linux tracing tool.
+- this blog post (×1): not an answer: A phrase about a blog post, not a named tracing tool.
+- this file (×1): not an answer: A generic phrase, not a named tracing tool.
+- timestamps (×1): not an answer: A generic concept that trace records carry, not a named program or kernel facility.
+- trace_options (×1): not an answer: A control file within the ftrace tracefs interface, not a named tool or facility in itself.
+- trace_pipe (×1): not an answer: A tracefs output file for ftrace, not a named tool or facility in itself.

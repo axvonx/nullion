@@ -1,0 +1,281 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## memory-consistency-model · Name a memory consistency model
+- 1996Compr..29l..66A · ×1
+- A = 1 · ×1
+- A = B = 0 · ×1
+- A formal kernel memory-ordering model · ×1
+- A formal kernel memory-ordering model by Jade Alglave et al · ×1
+- ACID · ×1
+- AI Disclaimer · ×1
+- APIs · ×1
+- ARMv7 · ×1
+- ARMv7 [ 22 ] · ×1
+- Alpha 21264 · ×1
+- Amdahl's law · ×1
+- Analyses · ×1
+- Array · ×1
+- Ateji PX · ×1
+- Atomic can be reordered with loads · ×1
+- Atomic can be reordered with stores · ×1
+- B = 1 · ×1
+- Bailis · ×1
+- Barrier · ×1
+- Beowulf cluster · ×1
+- Bibcode · ×1
+- Bit · ×1
+- Blog · ×1
+- Boost · ×1
+- C++ · ×1
+- C++ AMP · ×1
+- COMA · ×1
+- CUDA · ×1
+- Cache coherence · ×1
+- Cache stampede · ×1
+- Chapel · ×1
+- Charm++ · ×1
+- Cilk · ×1
+- Cloud computing · ×1
+- Coarray Fortran · ×1
+- Concurrency · ×1
+- Consistency · ×1
+- Consistency Consistency Overview · ×1
+- Consistency Models · ×1
+- Consumer Health Privacy · ×1
+- Contribute · ×1
+- Cost efficiency · ×1
+- Crashes · ×1
+- DEC Alpha · ×1
+- Dark · ×1
+- Data · ×1
+- Dependencies · ×1
+- Dependent loads can be reordered · ×1
+- Developer Developer Control-plane API · ×1
+- Developer guide · ×1
+- Dryad · ×1
+- Fiber · ×1
+- Fortran · ×1
+- Functions · ×1
+- Fundamental Concepts · ×1
+- G-single · ×1
+- GPGPU · ×1
+- GPUOpen · ×1
+- General · ×1
+- Getting started · ×1
+- Global Arrays · ×1
+- Grid computer · ×1
+- Gustafson's law · ×1
+- HPX · ×1
+- Hardware scout · ×1
+- High contrast · ×1
+- Histories · ×1
+- Home · ×1
+- I/O operation · ×1
+- IETF slides · ×1
+- II · ×1
+- Incoherent instruction cache/pipeline · ×1
+- Invocation & Completion Times · ×1
+- Itanium · ×1
+- Java · ×1
+- Last updated on 2009-06-14 · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Levels · ×1
+- Light · ×1
+- Linux Journal · ×1
+- Loads can be reordered after loads · ×1
+- Loads can be reordered after stores · ×1
+- Loop · ×1
+- MIMD · ×1
+- MISD · ×1
+- MPI · ×1
+- Memory · ×1
+- Memory Access Buffering in Multiprocessors · ×1
+- Memory Consistency Models · ×1
+- Memory Ordering in Modern Microprocessors · ×1
+- Memory Ordering in Modern Microprocessors by Paul E McKenney · ×1
+- Memory barrier · ×1
+- Memory model · ×1
+- Memory ordering · ×1
+- Memory shared · ×1
+- Models · ×1
+- Multi-container services · ×1
+- NUMA · ×1
+- Notes On Consistency · ×1
+- OSTI · ×1
+- OpenACC · ×1
+- OpenCL · ×1
+- OpenMP · ×1
+- Operations · ×1
+- PEM model · ×1
+- PRAM model · ×1
+- PVM · ×1
+- Part II · ×1
+- Phenomena · ×1
+- PowerPC · ×1
+- Previous Versions · ×1
+- Privacy · ×1
+- Process · ×1
+- Processes · ×1
+- Quick Start · ×1
+- Quick Start Quick Start Getting started · ×1
+- ROCm · ×1
+- Race condition · ×1
+- RaftLib · ×1
+- Repeatable Read · ×1
+- Request flow · ×1
+- S2CID · ×1
+- SAT solvers · ×1
+- SIMD · ×1
+- SISD · ×1
+- Services · ×1
+- Shared Memory Consistency Models · ×1
+- Skip to content · ×1
+- Snapshot Isolation · ×1
+- Speedup · ×1
+- Stores can be reordered after loads · ×1
+- Stores can be reordered after stores · ×1
+- Summary on Consistency Model by CTO@Amazon · ×1
+- Sun Studio Compiler Suite · ×1
+- Systems · ×1
+- Systolic array · ×1
+- TBB · ×1
+- Talks · ×1
+- Task · ×1
+- Terms of Use · ×1
+- The setup · ×1
+- Theory · ×1
+- This list may not reflect recent changes · ×1
+- Thread · ×1
+- Trademarks · ×1
+- Type · ×1
+- UMA · ×1
+- UPC · ×1
+- Uninterruptibility · ×1
+- Vahdat · ×1
+- Viotti and Vukolic · ×1
+- W. Vogels. Eventually Consistent. CACM 52 · ×1
+- Weak vs. Strong Memory Models · ×1
+- Weak vs. Strong Memory Models by Jeff Preshing · ×1
+- Wiki on Cache Coherence · ×1
+- Wiki on Consistency Model · ×1
+- Windows API · ×1
+- WordPress primary-backup investigation · ×1
+- YouTube · ×1
+- ZPL · ×1
+- acquire → all, · ×1
+- adding citations to reliable sources · ×1
+- aliasing · ×1
+- all → release, · ×1
+- arXiv · ×1
+- as-if rule · ×1
+- associative property · ×1
+- asymmetric · ×1
+- available · ×1
+- bandwidth · ×1
+- books · ×1
+- builtins · ×1
+- cache coherence · ×1
+- cached · ×1
+- caches · ×1
+- category · ×1
+- causal · ×1
+- changes the order of any operations · ×1
+- changing directories · ×1
+- citation needed · ×1
+- cite journal · ×1
+- commutative property · ×1
+- compile time · ×1
+- compiler · ×1
+- computer memory · ×1
+- concurrent computing · ×1
+- concurrent programming · ×1
+- consistent · ×1
+- const qualifier · ×1
+- continuum · ×1
+- cursor stability · ×1
+- data type · ×1
+- databases · ×1
+- dereferencing · ×1
+- distributed · ×1
+- distributed shared memory · ×1
+- doi · ×1
+- embedded system · ×1
+- every replica's apply order is consistent with \ · ×1
+- exploit · ×1
+- fadhilkurnia/xdn · ×1
+- filesystems · ×1
+- flag1 = 1 · ×1
+- floating-point arithmetic · ×1
+- function calls · ×1
+- functional programming · ×1
+- general references · ×1
+- improve it · ×1
+- improve this article · ×1
+- improve this template · ×1
+- inline assembler · ×1
+- inline citations · ×1
+- integer overflow · ×1
+- introducing · ×1
+- let us know · ×1
+- linearizable · ×1
+- link · ×1
+- local variable · ×1
+- memory banks · ×1
+- memory barrier · ×1
+- memory barriers · ×1
+- memory model · ×1
+- microcontroller · ×1
+- model checking · ×1
+- monotonic atomic view · ×1
+- monotonic reads · ×1
+- monotonic writes · ×1
+- more citations · ×1
+- multithreading · ×1
+- news · ×1
+- newspapers · ×1
+- order of operations · ×1
+- parallel algorithms · ×1
+- pointers · ×1
+- procedural programming · ×1
+- program counter · ×1
+- programming language · ×1
+- pthreads · ×1
+- read committed · ×1
+- read uncommitted · ×1
+- read your writes · ×1
+- reg1 = 1 · ×1
+- reg1 = A · ×1
+- reg2 = flag2 · ×1
+- removed · ×1
+- repeatable read · ×1
+- represents a history · ×1
+- return value · ×1
+- runtime · ×1
+- scholar · ×1
+- self-modifying code · ×1
+- sequence point · ×1
+- sequential · ×1
+- serializable · ×1
+- shared · ×1
+- signing in · ×1
+- single-threaded · ×1
+- snapshot isolation · ×1
+- software frameworks · ×1
+- stack frame · ×1
+- strict serializable · ×1
+- symmetric · ×1
+- systems programming · ×1
+- talk page · ×1
+- the original · ×1
+- the talk page · ×1
+- type cast · ×1
+- undecidable · ×1
+- undefined behavior · ×1
+- web caching · ×1
+- write buffer · ×1
+- writes follow reads · ×1
+- x86 · ×1
+- x86-64 · ×1
+- © Microsoft 2026 · ×1
+

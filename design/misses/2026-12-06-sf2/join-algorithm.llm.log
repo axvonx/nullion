@@ -1,0 +1,3 @@
+--- haiku call, 4s, exit 0, prompt 1048 chars, stdout 415 chars
+[{"guess": "Block nested loop", "member": true, "name": "Block nested loop join", "tier": "leak", "why": "A standard named variant of the nested loop join that processes blocks of the outer relation at a time, covered in database textbooks."}, {"guess": "Join algorithms", "member": false, "name": "Join algorithms", "tier": null, "why": "This is a general category of join methods, not a single named algorithm."}]
+stderr: usage: 2145 in, 550 out

@@ -265,3 +265,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/matrix-factorization.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Jordan–Chevalley decomposition (Wikipedia article in Category:Matrix decompositions, but it splits an operator or matrix into semisimple plus nilpotent parts as a sum, not a product of structured matrices. It is also not among the scope's listed kinds. The Jordan normal form already covers that ground.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Sparse NMF -> non-negative matrix factorization.
+- Rejected to design/inbox-rejected/matrix-factorization.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Jordan–Chevalley decomposition (Wikipedia lists it under Matrix decompositions, but it splits an endomorphism into semisimple plus nilpotent parts as a sum, not a product of structured matrices. Still, it is a named decomposition in the category; borderline. Rejected as an additive decomposition, not a factorization.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Hermite decomposition, Polynomial matrix spectral factorization, Rank decomposition, Smith normal form, LDLᵀ, LQ, UL decomposition, Pivoted Cholesky, Generalized Schur (QZ), RZ factorization, Schmidt decomposition.
+- Folded into an existing answer as an alias (9): Generalized Schur decomposition -> Schur decomposition, Jordan decomposition -> Jordan normal form, Givens QR -> QR decomposition, Bunch-Kaufman -> Bunch–Kaufman factorization, Cholesky -> Cholesky decomposition, Generalized SVD -> generalized singular value decomposition, pivoted QR decomposition -> rank-revealing QR, QR with column pivoting -> rank-revealing QR, Generalized singular value decomposition (GGSVD3) -> generalized singular value decomposition.
+- Rejected to design/inbox-rejected/matrix-factorization.md: 9.
+- Left for you in the Inbox: 20 (3 unsure, 17 titles to name, 0 clash with a tiered name).

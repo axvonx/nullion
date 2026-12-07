@@ -1,0 +1,102 @@
+{
+ "Mac OS X Public Beta": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope as Public Beta under the Mac OS X cats; spec example places it at heisenbug."
+ },
+ "Sierra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named macOS release (macOS Sierra) per the scope's named-releases list and the category source line; npe fits a well-known release."
+ },
+ "High Sierra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named macOS release listed in scope and in the MacOS versions category source line; npe is plausible."
+ },
+ "macOS Server": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope explicitly lists macOS Server as an in-scope server edition counted as its base release; but it is a specialist product, so npe is too high."
+ },
+ "Gershwin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cancelled release named in scope; spec example places it at heisenbug."
+ },
+ "System 1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in scope (System 1 through System 7) and in the Classic Mac OS category source line; spec example places it at heisenbug."
+ },
+ "System 6.0.8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named point release of System 6, which scope allows; Wikipedia System 6 article supports the family. Obscure point release fits heisenbug."
+ },
+ "OS X 10.7.5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Point release of Lion (10.7), which scope allows as an in-scope OS X release. Specialist-level knowledge fits race."
+ },
+ "Cheetah": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Cheetah is in scope and in the MacOS versions source line, but the scope spec places it at race, not heisenbug."
+ },
+ "Golden Gate": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Codename for a macOS release, present in the MacOS versions category source lines; codenames known mainly to insiders fit heisenbug."
+ },
+ "System 7.5.5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Point release named in scope (System 7.5.5 is a specified example); heisenbug matches the scope's deep-point-release placement for System 7.5.x."
+ },
+ "Mac OS X Developer Preview": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pre-release of Mac OS X, analogous to the in-scope Public Beta; obscure, so heisenbug is plausible."
+ },
+ "System 6.0.5": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Point release of System 6, which scope allows; obscure, heisenbug is plausible."
+ },
+ "Mountain Lion": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In scope as OS X 10.8 and listed in the MacOS source lines; the scope spec places it at race, not npe."
+ },
+ "Big Sur": {
+  "member": true,
+  "tier_ok": false,
+  "why": "In scope as a named macOS release and in the MacOS source lines; the scope spec places it at npe, not off-by-one."
+ },
+ "System 3": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Falls within System 1 through System 7 in scope and has a Wikipedia disambiguation entry; obscure enough for heisenbug."
+ },
+ "Mac OS X 10.6.8": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named point release of Snow Leopard (10.6), which scope explicitly allows (10.6.8 is an example); obscure, heisenbug fits."
+ },
+ "Mac OS 8.1": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Point release explicitly listed in scope as an example; it is less known than Mac OS 8 (npe), so npe overstates it."
+ },
+ "Mac OS 9.2.1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Point release of Mac OS 9 within the scope's 9.2.x examples; specialist knowledge fits leak."
+ },
+ "Mac OS 9.1": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real point release of Mac OS 9 in scope, but it is a specialist point release, so npe overstates it."
+ }
+}

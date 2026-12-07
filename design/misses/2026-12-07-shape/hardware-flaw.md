@@ -1,0 +1,1219 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## hardware-flaw · Name a hardware defect or design flaw
+- 1,4-butanediol · ×1
+- 1,5-Pentanediol · ×1
+- 2,4,6-Tribromoanisole · ×1
+- 2009–2011 Toyota vehicle recalls · ×1
+- 3D Printer Best Picks · ×1
+- 3D Printers · ×1
+- ABS-CBN · ×1
+- AI Architecture Nvidia Vera Rubin · ×1
+- AI Data Centers · ×1
+- AM5 · ×1
+- AMD · ×1
+- AMD Gorgon Point · ×1
+- AMD Instinct · ×1
+- AMD Radeon · ×1
+- AMD Ryzen · ×1
+- AMD Strix Point · ×1
+- AMD Venice · ×1
+- ANEC · ×1
+- ARM · ×1
+- ASML · ×1
+- Abbott Laboratories · ×1
+- Abort · ×1
+- About Us · ×1
+- About us · ×1
+- Accessibility Statement · ×1
+- Accessibility statement · ×1
+- Accessories · ×1
+- Accessories & Tech Gaming Controllers · ×1
+- Acer · ×1
+- Acer Aspire · ×1
+- Action · ×1
+- Action Games · ×1
+- Action Movies · ×1
+- Action RPGs · ×1
+- Add as a preferred source on Google · ×1
+- Administrative Council for Economic Defense · ×1
+- Adults Only · ×1
+- Adventure Games · ×1
+- Advertise with us · ×1
+- Air Cooling · ×1
+- Airline complaints · ×1
+- Akher Saa · ×1
+- Alaska PIRG · ×1
+- Alienware · ×1
+- Amazon Prime Video · ×1
+- Animated Shows · ×1
+- Anime Movies · ×1
+- Anime Shows · ×1
+- Anthony Pollina · ×1
+- Anthropic · ×1
+- Anti-competitive practices · ×1
+- Antimonopoly Committee · ×1
+- Antitrust · ×1
+- Anycubic Discount codes · ×1
+- Apple · ×1
+- Apple Computer · ×1
+- Apple II · ×1
+- Apple Inc · ×1
+- Apple Silicon · ×1
+- Apple TV Plus · ×1
+- Applications · ×1
+- Arizona PIRG · ×1
+- Arshad Hasan · ×1
+- Artificial Intelligence · ×1
+- Artificial Intelligence View Artificial Intelligence · ×1
+- Asianovela Channel · ×1
+- Assassin's Creed · ×1
+- Assassin's Creed II · ×1
+- Association of Community Organizations for Reform Now · ×1
+- Asus · ×1
+- Asus Coupon Codes · ×1
+- Audi · ×1
+- Audi TT · ×1
+- Australia · ×1
+- Australian Competition and Consumer Commission · ×1
+- Autoridade da Concorrência · ×1
+- Autorité de la concurrence · ×1
+- Avanos Medical · ×1
+- Aveeno · ×1
+- BEUC · ×1
+- BYD Auto · ×1
+- BYD Tang · ×1
+- BYD Yuan Pro · ×1
+- Baby Einstein · ×1
+- Bacillus cereus · ×1
+- Bad command or file name · ×1
+- Banking Standards Board · ×1
+- Barney · ×1
+- Baycol · ×1
+- Bayer Pharmaceuticals · ×1
+- Beats Pill · ×1
+- Become a member · ×1
+- Become a premium member · ×1
+- Bench Database · ×1
+- Beobachter · ×1
+- Bessemer City · ×1
+- Best Gaming Laptops 2026 · ×1
+- Best Picks · ×1
+- Best Picks CPU Buying Advice CPU Best Picks · ×1
+- Best Picks View Best Picks · ×1
+- Better Business Bureau · ×1
+- Bextra · ×1
+- Big Lots · ×1
+- Big Preview · ×1
+- Big Screen Spotlight · ×1
+- Big in 2026 · ×1
+- Bindeez · ×1
+- Bioscience Resource Project · ×1
+- Bitdefender Coupons · ×1
+- Black screen of death · ×1
+- Blue Bell Creameries · ×1
+- Blue screen of death · ×1
+- Blue's Clues & You! · ×1
+- Bomb · ×1
+- Bounds checking · ×1
+- Bounds-checking elimination · ×1
+- Brett Elston · ×1
+- Brick · ×1
+- British Standards Institute · ×1
+- Bronco · ×1
+- Bug · ×1
+- Buick · ×1
+- Buick LeSabre · ×1
+- Bureau of Consumer Protection · ×1
+- Burger King · ×1
+- Burger King Pokémon container recall · ×1
+- Burkholderia pseudomallei · ×1
+- Burst error-correcting code · ×1
+- Bus error · ×1
+- Buying Guides · ×1
+- C-Max · ×1
+- CEO · ×1
+- CFIA · ×1
+- CPSC · ×1
+- CPSC Recalls · ×1
+- CPU Best Picks · ×1
+- CPU Brands Nvidia RTX Spark · ×1
+- CPU Buying Advice CPU Best Picks · ×1
+- CPU News · ×1
+- CPU Reviews · ×1
+- CPUs · ×1
+- CPUs CPU Brands Nvidia RTX Spark · ×1
+- CPUs View CPUs · ×1
+- CU Japan · ×1
+- CVS Health · ×1
+- CableHell · ×1
+- Cadbury-Schweppes · ×1
+- Cadillac · ×1
+- Cadillac CT6 · ×1
+- Cadillacs · ×1
+- California PIRG · ×1
+- Can't extend · ×1
+- Canada · ×1
+- Careers · ×1
+- Carhartt · ×1
+- Carter's · ×1
+- Casio · ×1
+- Casio Inc · ×1
+- Celeste Thorson · ×1
+- Center for Auto Safety · ×1
+- Centers for Disease Control · ×1
+- Cerebras · ×1
+- Chamber for Workers and Employees · ×1
+- Channel 2 · ×1
+- Channel Islands Competition and Regulatory Authorities · ×1
+- Chapter 11 bankruptcy · ×1
+- Chapter 7 liquidation · ×1
+- Chevrolet · ×1
+- Chevrolet Cruze · ×1
+- Chevrolet Impala · ×1
+- Chevrolet Monte Carlo · ×1
+- Chipmaking · ×1
+- Chipmaking DUV · ×1
+- Chipmaking View Chipmaking · ×1
+- Chips Act · ×1
+- Choice · ×1
+- ChromeOS · ×1
+- Cine Mo! · ×1
+- Citizens Advice · ×1
+- Citizens Advice Edinburgh · ×1
+- Citizens Advice International · ×1
+- Citizens Advice Scotland · ×1
+- Citizens Advice outside the United Kingdom · ×1
+- Civic · ×1
+- Class action · ×1
+- Cleveland Clinic · ×1
+- Colorado PIRG · ×1
+- Comics · ×1
+- Comics Marvel Comics · ×1
+- Comics View Comics · ×1
+- Comisión Federal de Competencia Económica · ×1
+- Comisión Nacional de los Mercados y la Competencia · ×1
+- Comment from the forums · ×1
+- Commerce Commission · ×1
+- Commodore 64 · ×1
+- Company News AMD · ×1
+- Competition Appeal Tribunal · ×1
+- Competition Bureau · ×1
+- Competition Commission · ×1
+- Competition and Consumer Commission · ×1
+- Competition and Consumer Protection Commission · ×1
+- Competition and Markets Authority · ×1
+- Competition regulator · ×1
+- Compilation error · ×1
+- Computer errors · ×1
+- Computing Desktop PCs · ×1
+- ConAgra · ×1
+- Connecticut Citizen Action Group · ×1
+- Connecticut PIRG · ×1
+- Consumentenbond · ×1
+- Consumer Alert · ×1
+- Consumer Council of Fiji · ×1
+- Consumer Direct · ×1
+- Consumer Federation of California · ×1
+- Consumer Financial Protection Bureau · ×1
+- Consumer NZ · ×1
+- Consumer Reports · ×1
+- Consumer Rights Commission of Pakistan · ×1
+- Consumer Rights Directive 2011 · ×1
+- Consumer Watchdog · ×1
+- Consumer complaint · ×1
+- Consumer organization · ×1
+- Consumer protection · ×1
+- ConsumerLab.com · ×1
+- Consumers Council of Canada · ×1
+- Consumers International · ×1
+- Consumers Union · ×1
+- Consumers' Association · ×1
+- Consumers' Checkbook · ×1
+- Consumers' Coalition · ×1
+- Consumers' Federation of Australia · ×1
+- Consumers' Research · ×1
+- Contact Future's experts · ×1
+- Contamination control · ×1
+- Cookies policy · ×1
+- Cooling · ×1
+- Cooling Air Cooling · ×1
+- Cooling View Cooling · ×1
+- Cooling-off period · ×1
+- Core dump · ×1
+- Corsair · ×1
+- Corsair Discount Codes · ×1
+- Costco · ×1
+- Cottonelle · ×1
+- Coupons · ×1
+- Coupons Laptop and PC Coupons Dell Coupon Codes · ×1
+- Coupons View Coupons · ×1
+- Cow & Gate · ×1
+- Crackdown · ×1
+- Crash · ×1
+- Credit · ×1
+- Credit and debt · ×1
+- Critical error · ×1
+- Curious George · ×1
+- Current competition regulators · ×1
+- Cyber Monday PS5 deals · ×1
+- CyberPowerPC · ×1
+- Cyberpunk · ×1
+- Cybersecurity · ×1
+- DC Comics · ×1
+- DC Movies · ×1
+- DC TV Shows · ×1
+- DDR5 · ×1
+- DRAM · ×1
+- DS · ×1
+- DS Lite · ×1
+- DUV · ×1
+- Dairy Crest · ×1
+- Danone · ×1
+- Databending · ×1
+- Deal of the Day · ×1
+- Deals · ×1
+- Deep Analysis · ×1
+- DeepSeek · ×1
+- Dell · ×1
+- Dell Coupon Codes · ×1
+- Delphi Technologies · ×1
+- Dependency hell · ×1
+- Desktop Brands Acer · ×1
+- Desktop PCs · ×1
+- Desktops · ×1
+- Desktops PC Building PC Cases · ×1
+- Desktops View Desktops · ×1
+- Diana Zuckerman · ×1
+- Dick's Sporting Goods · ×1
+- DirectX · ×1
+- Directorate-General for Competition · ×1
+- Disney Plus · ×1
+- Disney Store · ×1
+- Division by infinity · ×1
+- Division by zero · ×1
+- Dole plc · ×1
+- Don Woligroski · ×1
+- Don't Get Done · ×1
+- Donald Kemp Ross · ×1
+- Doritos · ×1
+- Double fault · ×1
+- Drivers · ×1
+- Dungeons and Dragons · ×1
+- Duty to warn · ×1
+- E. coli contamination · ×1
+- E18 error · ×1
+- EUV · ×1
+- East Jakarta · ×1
+- Econoline · ×1
+- Edge · ×1
+- Elantra · ×1
+- Elizabeth · ×1
+- Email · ×1
+- Entertainment · ×1
+- Entertainment Software Rating Board · ×1
+- Entertainment TV Shows TV News · ×1
+- Entertainment View Entertainment · ×1
+- Environment America · ×1
+- Environmental · ×1
+- Environmental Action · ×1
+- Errata · ×1
+- Errno values · ×1
+- Error 58 · ×1
+- Error detection and correction · ×1
+- Error message · ×1
+- Error-tolerant design · ×1
+- Escape · ×1
+- Escherichia coli · ×1
+- Escherichia coli O157:H7 · ×1
+- Ethical Consumer · ×1
+- Euroconsumers · ×1
+- European Consumer Centres Network · ×1
+- Everson · ×1
+- Excedrin · ×1
+- Exclusive Features · ×1
+- Excursion · ×1
+- Expedition · ×1
+- Explore · ×1
+- Explore PREMIUM · ×1
+- Explore Quizzes · ×1
+- Explore premium · ×1
+- Explorer · ×1
+- Extended warranty · ×1
+- F-150 · ×1
+- F00F bug · ×1
+- FAST · ×1
+- FDA · ×1
+- FDA Recall Classification Levels · ×1
+- FDIV bug · ×1
+- FPS · ×1
+- FPS Games · ×1
+- Facebook · ×1
+- Fair Go · ×1
+- Fair Trade Commission · ×1
+- Fair-trade certification · ×1
+- Fake Britain · ×1
+- Far Cry 2 · ×1
+- Fatal exception error · ×1
+- Fatal system error · ×1
+- Features · ×1
+- Federal Antimonopoly Service · ×1
+- Federal Cartel Office · ×1
+- Federal Office of Consumer Protection and Food Safety · ×1
+- Federal Trade Commission · ×1
+- Fiesta · ×1
+- Fight Back! with David Horowitz · ×1
+- Financial Consumer Agency of Canada · ×1
+- Financial Markets Authority · ×1
+- Financial Services Commission · ×1
+- Finanztest · ×1
+- Firestone · ×1
+- Firestone and Ford tire controversy · ×1
+- First frame black · ×1
+- Fisher-Price · ×1
+- Flex · ×1
+- Flipboard · ×1
+- Florence Kelley · ×1
+- Flying Tiger Copenhagen · ×1
+- Follow us · ×1
+- Food Inspectors · ×1
+- Food Lion · ×1
+- Food Safety and Inspection Service · ×1
+- Food and Drug Administration · ×1
+- Food portal · ×1
+- Food safety · ×1
+- Foodwatch · ×1
+- Ford · ×1
+- Ford E-Series · ×1
+- Ford Explorer · ×1
+- Ford Kuga · ×1
+- Ford Motor Company · ×1
+- Ford Pintos · ×1
+- Ford Super Duty · ×1
+- Forky · ×1
+- Fortnite · ×1
+- Forums · ×1
+- Franchisees and Dealers · ×1
+- Franchises Grand Theft Auto · ×1
+- Frijj · ×1
+- Frito-Lay · ×1
+- Fujitsu · ×1
+- Fusion · ×1
+- Future Games Show · ×1
+- G+RLS Podcast · ×1
+- GDDR7 · ×1
+- GDDR8 · ×1
+- GHB · ×1
+- GMC · ×1
+- GND · ×1
+- GO PREMIUM · ×1
+- GO TO PREMIUM HUB · ×1
+- GPU Best Picks · ×1
+- GPU Brands Nvidia Blackwell · ×1
+- GPU Buying Advice GPU Best Picks · ×1
+- GPU News · ×1
+- GPU Reviews · ×1
+- GPUs · ×1
+- GPUs GPU Brands Nvidia Blackwell · ×1
+- GPUs View GPUs · ×1
+- GR+ Replay · ×1
+- GTA 6 News · ×1
+- GTA 6 guides · ×1
+- Galaxy Note 7 · ×1
+- Galt · ×1
+- Game Insights Games News · ×1
+- Games · ×1
+- Games Features · ×1
+- Games Game Insights Games News · ×1
+- Games Guides · ×1
+- Games News · ×1
+- Games Reviews · ×1
+- Games View Games · ×1
+- GamesRadar+ · ×1
+- Gaming Chairs · ×1
+- Gaming Controllers · ×1
+- Gaming Coupons · ×1
+- Gaming Coupons Kinguin Discount Codes · ×1
+- Gaming Coupons View Gaming Coupons · ×1
+- Gaming Headset Best Picks · ×1
+- Gaming Keyboards · ×1
+- Gaming Laptops · ×1
+- Gaming Laptops Best Gaming Laptops 2026 · ×1
+- Gaming Mice · ×1
+- Gaming Monitor Best Picks · ×1
+- Gaming Monitors · ×1
+- Gaming PCs · ×1
+- Gaming PCs Grab an all-AMD RX 9070 XT gaming PC for $600 off · ×1
+- Garbage in · ×1
+- Garden Grove · ×1
+- Gemini · ×1
+- Gene Karpinski · ×1
+- Gene Russianoff · ×1
+- General Mills · ×1
+- General Motors · ×1
+- General Motors ignition switch recalls · ×1
+- General protection fault · ×1
+- Genres Action Games · ×1
+- Georgia PIRG · ×1
+- Gerber · ×1
+- Gift Guides · ×1
+- Gigabyte · ×1
+- Glitch · ×1
+- Glitch art · ×1
+- Glitch removal · ×1
+- Go Ad-free · ×1
+- Golden Joystick Awards · ×1
+- Goldfish crackers · ×1
+- Google TPU · ×1
+- Governmental entities · ×1
+- Graco · ×1
+- Grand Theft Auto · ×1
+- Great Michigan Pizza Funeral · ×1
+- Great Value · ×1
+- Green Corps · ×1
+- Grok · ×1
+- Ground Beef · ×1
+- Gruen · ×1
+- Guidant Corporation · ×1
+- Guru Meditation · ×1
+- Guter Rat · ×1
+- H-E-B · ×1
+- HBM · ×1
+- HBO · ×1
+- HDDs · ×1
+- HP · ×1
+- HTTP 403 · ×1
+- HTTP 404 · ×1
+- HTTP 500 · ×1
+- Hachette Book Group · ×1
+- Hairy heart · ×1
+- Halo 3 · ×1
+- Halt and Catch Fire · ×1
+- Handhelds · ×1
+- Hang · ×1
+- Hangzhou · ×1
+- Happy Meal · ×1
+- Hardware · ×1
+- Hardware Coupons · ×1
+- Hardware Coupons Newegg Promo Codes · ×1
+- Hardware Coupons View Hardware Coupons · ×1
+- Hardware Features · ×1
+- Hardware Insights Hardware News · ×1
+- Hardware News · ×1
+- Hardware Reviews · ×1
+- Hardware View Hardware · ×1
+- Hardware reset · ×1
+- Hardware security bug · ×1
+- Headphones · ×1
+- Headsets & Headphones · ×1
+- Hellgate · ×1
+- Hello Kitty · ×1
+- Here’s how it works · ×1
+- Historic competition regulators · ×1
+- Hitachi · ×1
+- Home · ×1
+- Honda · ×1
+- Honda Civic · ×1
+- Honey Smacks · ×1
+- Horror Movies · ×1
+- Hostess · ×1
+- Hot Coffee · ×1
+- Hot Pockets · ×1
+- Hotpoint · ×1
+- How We Test · ×1
+- How to pitch to us · ×1
+- How we score · ×1
+- Hulu · ×1
+- Hyper Text Coffee Pot Control Protocol · ×1
+- Hyundai · ×1
+- Hyundai Motor Company · ×1
+- IBM · ×1
+- ICRT · ×1
+- ICRT Members · ×1
+- IKEA · ×1
+- INDEPABIS · ×1
+- Illinois PIRG · ×1
+- Indesit · ×1
+- Industrial Commission · ×1
+- Insights Hardware News · ×1
+- Instagram · ×1
+- Intel · ×1
+- Intel Arc · ×1
+- Intel Core Ultra · ×1
+- Intel Gaudi · ×1
+- Intel Lunar Lake · ×1
+- Intel Panther Lake · ×1
+- International · ×1
+- International Competition Network · ×1
+- Iowa PIRG · ×1
+- Israel · ×1
+- Issues · ×1
+- Italian Competition Authority · ×1
+- JE · ×1
+- Jacques Nasser · ×1
+- James Love · ×1
+- Japan · ×1
+- Jeep · ×1
+- Jeepney TV · ×1
+- Jersey Competition Regulatory Authority · ×1
+- Jif Peanut Butter · ×1
+- Jim Jontz · ×1
+- Joanna Guy · ×1
+- Joe Lycett's Got Your Back · ×1
+- Johnson & Johnson · ×1
+- Joyce Elaine Roop · ×1
+- Kellogg's · ×1
+- Kernel panic · ×1
+- Keyboard Best Picks · ×1
+- Keyboards · ×1
+- Kia · ×1
+- Kidde · ×1
+- Kids II · ×1
+- Kinder brand chocolate · ×1
+- Kinguin Discount Codes · ×1
+- Knowledge Channel · ×1
+- Known error · ×1
+- Kona · ×1
+- Konsumentenbund · ×1
+- Kraft Heinz · ×1
+- L.L.Bean · ×1
+- LG · ×1
+- LG Chem · ×1
+- LLMs · ×1
+- LLMs OpenAI · ×1
+- LLMs View LLMs · ×1
+- Labdoor · ×1
+- Laptop Best Picks · ×1
+- Laptop Brands Apple · ×1
+- Laptop Buying Advice Laptop Best Picks · ×1
+- Laptop Reviews · ×1
+- Laptop and PC Coupons · ×1
+- Laptop and PC Coupons View Laptop and PC Coupons · ×1
+- Laptops · ×1
+- Laptops Gaming Laptops · ×1
+- Laptops View Laptops · ×1
+- Lead poisoning · ×1
+- League of Conservation Voters · ×1
+- Learn how and when to remove this message · ×1
+- Lee's Sandwiches · ×1
+- Lego · ×1
+- Lenovo · ×1
+- Light & Fit Greek · ×1
+- Lincoln MKC · ×1
+- Lincoln MKZ · ×1
+- Lincoln Nautilus · ×1
+- Linux · ×1
+- Linux kernel oops · ×1
+- Liquid Cooling · ×1
+- List of FTP server return codes · ×1
+- List of HTTP status codes · ×1
+- List of consumer organizations · ×1
+- List of food labeling regulations · ×1
+- Lists · ×1
+- Loaded Discount Codes · ×1
+- Logging · ×1
+- Logic error · ×1
+- Logitech · ×1
+- Logitech G Promo Codes · ×1
+- Logitech Promo Codes · ×1
+- Lp0 on fire · ×1
+- Lunchables · ×1
+- MOS Technology 6502 · ×1
+- MOS Technology 6510 · ×1
+- MSI · ×1
+- MY ACCOUNT · ×1
+- MacOS · ×1
+- MacPaw Coupons · ×1
+- Mach-E · ×1
+- Machine Learning · ×1
+- Machine-check exception · ×1
+- Magazines · ×1
+- Malt-O-Meal · ×1
+- Mandatory labelling · ×1
+- Manhattan · ×1
+- Maple Leaf Foods · ×1
+- Marketplace · ×1
+- Mars · ×1
+- Mars Incorporated · ×1
+- Marvel Comics · ×1
+- Marvel Movies · ×1
+- Marvel TV Shows · ×1
+- Maryland PIRG · ×1
+- Massachusetts PIRG · ×1
+- Matsushita · ×1
+- Matsushita Electric Corporation · ×1
+- Mattel · ×1
+- Maxima · ×1
+- Maytag · ×1
+- Mazda 3s · ×1
+- Mazda 6s · ×1
+- Mazda North American Operations · ×1
+- McDonald's · ×1
+- McNeil Consumer Healthcare · ×1
+- Medical device · ×1
+- Memory RAM · ×1
+- Memory Tech GDDR7 · ×1
+- Menu Foods · ×1
+- Merch · ×1
+- Meta MTIA · ×1
+- Mexico · ×1
+- Mice · ×1
+- Mice Best Picks · ×1
+- Michael Vernon · ×1
+- Michelin · ×1
+- Michigan PIRG · ×1
+- Mickey & Minnie's Runaway Railway · ×1
+- Microsoft · ×1
+- Microsoft Maia · ×1
+- Microsoft Office · ×1
+- Ministry of Commerce of the People's Republic of China · ×1
+- Minnesota PIRG · ×1
+- Minute Maid · ×1
+- Missouri PIRG · ×1
+- Mojibake · ×1
+- Mojo Motors · ×1
+- Monitors · ×1
+- Monitors Gaming Monitors · ×1
+- Monitors View Monitors · ×1
+- Monster Hunter · ×1
+- More Buying Advice Keyboard Best Picks · ×1
+- Motherboards · ×1
+- Movie Central · ×1
+- Movie News · ×1
+- Movie Reviews · ×1
+- Movies · ×1
+- Movies Movie News · ×1
+- Movies View Movies · ×1
+- Mr. Sub · ×1
+- Mrs. Freshley's · ×1
+- Murano · ×1
+- Mustang · ×1
+- My Account · ×1
+- Myx · ×1
+- NO CARRIER · ×1
+- National · ×1
+- National Anti-Scam Centre · ×1
+- National Beef · ×1
+- National Board for Prices and Incomes · ×1
+- National Cancer Institute · ×1
+- National Highway Traffic Safety Administration · ×1
+- National Homelessness Advice Service · ×1
+- National Research Center for Women and Families · ×1
+- National Telecommunications Commission · ×1
+- Navigator · ×1
+- Nesquik · ×1
+- Nestlé · ×1
+- Netflix · ×1
+- Netherlands Competition Authority · ×1
+- Netsplit · ×1
+- Networking · ×1
+- Networking Routers · ×1
+- Networking View Networking · ×1
+- Neutrogena · ×1
+- New England Compounding Center · ×1
+- New Jersey PIRG · ×1
+- New Mexico PIRG · ×1
+- New York PIRG · ×1
+- Newegg Promo Codes · ×1
+- News · ×1
+- News Tech Industry News CPU News · ×1
+- News View News · ×1
+- Newsarama · ×1
+- Newsletters · ×1
+- Next Page Page 2 · ×1
+- Nintendo · ×1
+- Nintendo Switch · ×1
+- Nintendo Switch 2 · ×1
+- Nissan · ×1
+- Nokia · ×1
+- Norovirus · ×1
+- North Carolina PIRG · ×1
+- Norwegian Competition Authority · ×1
+- Not a typewriter · ×1
+- Nova Lake · ×1
+- November · ×1
+- November 13 · ×1
+- Nvidia · ×1
+- Nvidia Blackwell · ×1
+- Nvidia GeForce · ×1
+- Nvidia RTX Spark · ×1
+- Nvidia Vera Rubin · ×1
+- October · ×1
+- Office Depot · ×1
+- Office for Fair Trading · ×1
+- Office of Fair Trading · ×1
+- Ohio PIRG · ×1
+- Oldsmobile 88 · ×1
+- Ombudsman · ×1
+- Ontario PIRG · ×1
+- Open Food Facts · ×1
+- OpenAI · ×1
+- Operating Systems · ×1
+- Operating Systems View Operating Systems · ×1
+- Operating Systems Windows · ×1
+- Option consommateurs · ×1
+- Organizations · ×1
+- Oryon · ×1
+- Other · ×1
+- Out of memory · ×1
+- Overclocking · ×1
+- P&G · ×1
+- P. F. Chang's · ×1
+- PC · ×1
+- PC Building · ×1
+- PC Building View PC Building · ×1
+- PC Cases · ×1
+- PC Components · ×1
+- PC Components Memory RAM · ×1
+- PC Components View PC Components · ×1
+- PC Gaming · ×1
+- PC LOAD LETTER · ×1
+- PS5 · ×1
+- PSOD · ×1
+- Packed file is corrupt · ×1
+- Page 1 · ×1
+- Page 2 · ×1
+- Page 3 · ×1
+- Page 4 · ×1
+- Page fault · ×1
+- Pamela B. Gilbert · ×1
+- Panasonic · ×1
+- Pantene · ×1
+- Park Avenue · ×1
+- Peanut Corporation of America · ×1
+- Pennsylvania PIRG · ×1
+- Pension Wise · ×1
+- Pentium · ×1
+- Pentium FDIV bug · ×1
+- People · ×1
+- Pepperidge Farm · ×1
+- Pepsi · ×1
+- PepsiCo · ×1
+- Perdue Farms · ×1
+- Peripherals · ×1
+- Peripherals Headsets & Headphones · ×1
+- Peripherals Keyboards · ×1
+- Peripherals View Peripherals · ×1
+- Pfizer · ×1
+- Phil Radford · ×1
+- Philippine · ×1
+- Philippine Competition Commission · ×1
+- Photonics · ×1
+- Pilgrim's Pride · ×1
+- Pillsbury Company · ×1
+- Pinnacle Foods · ×1
+- Pinterest · ×1
+- Pirkka · ×1
+- Planned obsolescence · ×1
+- Platforms · ×1
+- Platforms PS5 · ×1
+- Platforms View Platforms · ×1
+- Platforms X86 · ×1
+- PlayStation · ×1
+- Playmobil · ×1
+- Playtex · ×1
+- Pluralibacter gergoviae · ×1
+- Pokemon · ×1
+- Pontiac Bonneville · ×1
+- Power Supplies · ×1
+- Powerstroke Diesel · ×1
+- Premium · ×1
+- ProSource Produce LLC · ×1
+- Processors Intel Lunar Lake · ×1
+- Product Recall · ×1
+- Product recall · ×1
+- Product recall</span>"}]]}'> United States · ×1
+- Programming · ×1
+- Proton Savvy · ×1
+- Public Interest Research Group · ×1
+- Publix · ×1
+- Puffed Rice · ×1
+- Puffed Wheat · ×1
+- Pulo Gadung · ×1
+- Purple Screen of Death · ×1
+- Qualcomm Snapdragon X · ×1
+- Qualcomm Snapdragon X2 · ×1
+- Quantum Computing · ×1
+- Queensland Competition Authority · ×1
+- Quizzes · ×1
+- R&D · ×1
+- RAM · ×1
+- RAM Combo Deals · ×1
+- RAM Shortage · ×1
+- RISC-V · ×1
+- RPG News · ×1
+- RPGs · ×1
+- RSS · ×1
+- RTX Spark Deals · ×1
+- Radeon · ×1
+- Ralph Nader · ×1
+- Ranger · ×1
+- Rare Earth Metals · ×1
+- Raspberries · ×1
+- Razer · ×1
+- Razer Promo Codes · ×1
+- Read Now · ×1
+- Reboot · ×1
+- Red Dead · ×1
+- Red Ring of Death · ×1
+- Reddit · ×1
+- Reebok · ×1
+- Reply · ×1
+- Retro · ×1
+- Retro Gamer · ×1
+- Review guidelines · ×1
+- Rhode Island PIRG · ×1
+- Rice Cereal · ×1
+- Ring of death · ×1
+- Rip–Off Britain · ×1
+- Ritz Crackers · ×1
+- Roadmaps · ×1
+- Rockstar Games · ×1
+- Rofecoxib § Withdrawal · ×1
+- Rogue Traders · ×1
+- Roman blind · ×1
+- Routers · ×1
+- Runtime Error 200 · ×1
+- S. C. Johnson & Son · ×1
+- SPONSORED · ×1
+- SPONSORED SPONSORED_HEADLINE · ×1
+- SSDs · ×1
+- SSDs & Hard Drives · ×1
+- SUV · ×1
+- Sabra · ×1
+- Safety Gate · ×1
+- Salmonella · ×1
+- Salmonella contamination · ×1
+- Samsung · ×1
+- Samsung Promo codes · ×1
+- San Antonio · ×1
+- Sanyo · ×1
+- Sci-Fi Movies · ×1
+- Sci-Fi Shows · ×1
+- Screens of death · ×1
+- Securities Commission of New Zealand · ×1
+- See all Black Friday deals · ×1
+- See all comments · ×1
+- Segmentation fault · ×1
+- Semantic error · ×1
+- Semiconductors · ×1
+- September · ×1
+- Sesame seeds contamination · ×1
+- Sharp · ×1
+- ShopRite · ×1
+- Short Change · ×1
+- Shrek Forever After · ×1
+- Shutdown of ABS-CBN broadcasting · ×1
+- Sign Out · ×1
+- Sign out · ×1
+- Similac · ×1
+- Simplisafe Coupons · ×1
+- Skip to main content · ×1
+- Snak King · ×1
+- Snickers · ×1
+- Sno Balls · ×1
+- Sofia Produce LLC dba TruFresh · ×1
+- Software · ×1
+- Software & AI · ×1
+- Software & AI Artificial Intelligence Machine Learning · ×1
+- Software & AI View Software & AI · ×1
+- Software Coupons · ×1
+- Software Coupons Bitdefender Coupons · ×1
+- Software Coupons View Software Coupons · ×1
+- Software Programming · ×1
+- Software View Software · ×1
+- Software anomalies · ×1
+- Software brittleness · ×1
+- Sony · ×1
+- South Africa · ×1
+- South Korean · ×1
+- Speakers & Audio · ×1
+- Spendere Meglio · ×1
+- Spinning pinwheel · ×1
+- Sponsored · ×1
+- Squarespace Coupon Codes · ×1
+- Stack buffer overflow · ×1
+- Stack overflow · ×1
+- Star Wars TV Shows · ×1
+- StarLink corn recall § Product recalls · ×1
+- SteelSeries Coupons · ×1
+- Stella Nickell · ×1
+- Stellantis North America · ×1
+- Stiftung Warentest · ×1
+- StopBadware · ×1
+- Storage · ×1
+- Storage HDDs · ×1
+- Storage View Storage · ×1
+- Streaming · ×1
+- Streaming Apple TV Plus · ×1
+- Streaming View Streaming · ×1
+- Street Cents · ×1
+- Sudan I · ×1
+- SunLand · ×1
+- SunOpta · ×1
+- Super Duty 2017-2019 models · ×1
+- Supercomputers · ×1
+- Superhero Movies · ×1
+- Superhero Shows · ×1
+- Superintendency of Industry and Commerce · ×1
+- Swedish Consumers' Association · ×1
+- Swiss Alliance of Consumer Organisations · ×1
+- Syntax error · ×1
+- System crash screen · ×1
+- TH App · ×1
+- TSMC · ×1
+- TV News · ×1
+- TV Reviews · ×1
+- TV Shows · ×1
+- TV Shows View TV Shows · ×1
+- TVs & Monitors · ×1
+- Tabletop Gaming · ×1
+- Takata · ×1
+- Take-Two Interactive · ×1
+- Target · ×1
+- Taurus · ×1
+- Taylor Farms · ×1
+- Tech · ×1
+- Tech Industry News · ×1
+- Tech Industry News View Tech Industry News · ×1
+- Ted Halstead · ×1
+- TeleRadyo Serbisyo · ×1
+- Telephone Consumer Protection Act of 1991 · ×1
+- Television · ×1
+- Terms & Conditions · ×1
+- Terms and conditions · ×1
+- Terra Bella · ×1
+- Tesco · ×1
+- Tesla · ×1
+- Tesla Inc · ×1
+- Testachats · ×1
+- Texas · ×1
+- That's Life! · ×1
+- The Checkout · ×1
+- The Coca-Cola Company · ×1
+- The Elder Scrolls · ×1
+- The Investigators · ×1
+- The Sims · ×1
+- Thermal Paste · ×1
+- Third Person Shooters · ×1
+- This list may not reflect recent changes · ×1
+- This week in Tom's Hardware Premium · ×1
+- This week on Tom's Hardware Premium · ×1
+- Thomson International · ×1
+- Toll House cookie dough · ×1
+- Tom Hucker · ×1
+- Tom's 30th Anniversary · ×1
+- Tom's Hardware · ×1
+- Topps Meat Company · ×1
+- Toshiba · ×1
+- Toy Story 4 · ×1
+- Toy safety · ×1
+- Toyota · ×1
+- Toys "R" Us · ×1
+- Toys & Collectibles · ×1
+- Toys & Merch Toys & Collectibles · ×1
+- Track and trace · ×1
+- Trader Joe's · ×1
+- Transit · ×1
+- Transit Connect · ×1
+- Transparency · ×1
+- Triple fault · ×1
+- Triumph 1500 · ×1
+- Triumph Dolomite · ×1
+- Triumph Toledo · ×1
+- Tropicana · ×1
+- Truth in Advertising · ×1
+- Tylenol Scare of 1982 · ×1
+- Tyson Foods · ×1
+- Tyson Fresh Meats · ×1
+- U.S. Consumer Product Safety Commission · ×1
+- U.S. Environmental Protection Agency · ×1
+- UFC-Que Choisir · ×1
+- UK · ×1
+- UK government · ×1
+- US · ×1
+- USA · ×1
+- USDA · ×1
+- Ultrabooks · ×1
+- Undocumented feature · ×1
+- Unilever · ×1
+- United States · ×1
+- United States Department of Justice Antitrust Division · ×1
+- User error · ×1
+- VAIO · ×1
+- VR · ×1
+- Valdecoxib § Side effects and withdrawal from market · ×1
+- Vallejo · ×1
+- Veloster · ×1
+- Vera Rubin · ×1
+- Vermont PIRG · ×1
+- Video · ×1
+- Video Videos · ×1
+- Video View Video · ×1
+- Videos · ×1
+- View All 239 Comments · ×1
+- View Artificial Intelligence · ×1
+- View Best Picks · ×1
+- View CPUs · ×1
+- View Chipmaking · ×1
+- View Comics · ×1
+- View Cooling · ×1
+- View Coupons · ×1
+- View Desktops · ×1
+- View Entertainment · ×1
+- View GPUs · ×1
+- View Games · ×1
+- View Gaming Coupons · ×1
+- View Hardware · ×1
+- View Hardware Coupons · ×1
+- View LLMs · ×1
+- View Laptop and PC Coupons · ×1
+- View Laptops · ×1
+- View Monitors · ×1
+- View Movies · ×1
+- View Networking · ×1
+- View News · ×1
+- View Operating Systems · ×1
+- View PC Building · ×1
+- View PC Components · ×1
+- View Peripherals · ×1
+- View Platforms · ×1
+- View Profile · ×1
+- View Software · ×1
+- View Software & AI · ×1
+- View Software Coupons · ×1
+- View Storage · ×1
+- View Streaming · ×1
+- View TV Shows · ×1
+- View Tech Industry News · ×1
+- View Video · ×1
+- Vioxx · ×1
+- Visit our corporate site · ×1
+- Volkswagen T6.1 · ×1
+- Walmart · ×1
+- Walt Disney World · ×1
+- Washington PIRG · ×1
+- Watch full video here: · ×1
+- Watchdog · ×1
+- Water Industry Commission for Scotland · ×1
+- Waymo · ×1
+- Web Browsers · ×1
+- Webcam Best Picks · ×1
+- Week of Hate · ×1
+- Whatsapp · ×1
+- Which? · ×1
+- Whirlpool · ×1
+- Whole Foods · ×1
+- Wii · ×1
+- Win a GTA 6 collector's box · ×1
+- Windows · ×1
+- Windows 7 · ×1
+- Windows Hardware Error Architecture · ×1
+- Wisconsin · ×1
+- Wisconsin PIRG · ×1
+- Witness Service · ×1
+- Worcestershire sauce · ×1
+- Wright County Egg · ×1
+- Write for us · ×1
+- X86 · ×1
+- Xbox · ×1
+- Xbox 360 technical problems · ×1
+- Xbox Series X · ×1
+- Yale LUX · ×1
+- Yayakd · ×1
+- Yellow light of death · ×1
+- Yey! · ×1
+- Yuma · ×1
+- Zen 5 · ×1
+- Zero to the power of zero · ×1
+- adding missing information · ×1
+- air bag · ×1
+- allergens · ×1
+- an outbreak of listeriosis · ×1
+- autonomous driving · ×1
+- bearing · ×1
+- benzene · ×1
+- bobfrys Stay classy. Reply · ×1
+- bug · ×1
+- cadmium poisoning · ×1
+- carcinogenic · ×1
+- cereulide · ×1
+- chicken nuggets · ×1
+- citation needed · ×1
+- class action lawsuit · ×1
+- computer hardware · ×1
+- consumer protection · ×1
+- continued pouring in · ×1
+- coronavirus vaccine · ×1
+- cyanide · ×1
+- cyclospora cayetanensis · ×1
+- cyclosporiasis · ×1
+- dTest · ×1
+- debt · ×1
+- economic crisis of 2009–2010 · ×1
+- edit source · ×1
+- editing the article · ×1
+- filet mignon · ×1
+- financial compensation · ×1
+- flopping around · ×1
+- formally said · ×1
+- glitch · ×1
+- ground beef · ×1
+- hepatitis A · ×1
+- hood · ×1
+- hoverboards · ×1
+- iMac · ×1
+- iOS · ×1
+- iPod Nanos · ×1
+- iceburg · ×1
+- jryan388 Love the FX 5800 picture Reply · ×1
+- later poll · ×1
+- layout guidelines · ×1
+- lead exposure and poisoning · ×1
+- lead levels in their paint · ×1
+- lead poisoning · ×1
+- lettuce · ×1
+- listeria · ×1
+- listeria monocytogenes · ×1
+- marshmallow · ×1
+- melamine · ×1
+- memory protection · ×1
+- meningitis outbreak · ×1
+- modding · ×1
+- nasogastric tube · ×1
+- negligence · ×1
+- outbreak · ×1
+- overdosing dangers · ×1
+- paint · ×1
+- parking brake calipers · ×1
+- patched version · ×1
+- peanut allergies · ×1
+- peanut butter · ×1
+- pedals · ×1
+- pet food recalls · ×1
+- phamhlam Where is Windows Vista? Reply · ×1
+- pharmaceutical companies · ×1
+- pistachios · ×1
+- plastic container · ×1
+- privilege level · ×1
+- product defects · ×1
+- recalled · ×1
+- receivership · ×1
+- return · ×1
+- rhabdomyolysis · ×1
+- robotaxis · ×1
+- salmonella · ×1
+- sand castle · ×1
+- serious skin reactions · ×1
+- software · ×1
+- software bug · ×1
+- speculative execution · ×1
+- strawberries · ×1
+- supply chain · ×1
+- throttle · ×1
+- tucked · ×1
+- vending machines · ×1
+- warranties · ×1
+- wasn’t responsible · ×1
+- xAI · ×1
+

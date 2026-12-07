@@ -1,0 +1,96 @@
+# Missed-guess triage: programming-paradigm.md (2026-12-07)
+
+## programming-paradigm · Name a programming paradigm
+
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A run of letters, not a named paradigm.
+- ALF (×1): not an answer: A functional-logic language, not a paradigm name.
+- ALGOL (×1): not an answer: A language family, not a paradigm name.
+- APL (×1): not an answer: A language, not a paradigm name.
+- BASIC (×1): not an answer: A language, not a paradigm name.
+- BETA (×1): not an answer: An object-oriented language, not a paradigm name.
+- C# (×1): not an answer: A language, not a paradigm name.
+- C++ (×1): not an answer: A language, not a paradigm name.
+- CI/CD (×1): not an answer: A software delivery practice, not a paradigm.
+- CMMI (×1): not an answer: A process maturity model, not a paradigm.
+- COBOL (×1): not an answer: A language, not a paradigm name.
+- CORBA (×1): not an answer: A middleware standard, not a paradigm.
+- Concepts (×1): not an answer: A C++ language feature, not a paradigm name.
+- D (×1): not an answer: A language, not a paradigm name.
+- Department of Computing Science and Engineering (×1): not an answer: An academic department, not a paradigm.
+- Direct function (×1): not an answer: Not a recognised named paradigm in the literature.
+- E4X (×1): not an answer: An ECMAScript XML extension, not a paradigm.
+- EUP (×1): **to the Inbox** (judge unsure) as EUP (heisenbug): Possibly end-user programming, but the abbreviation is not clearly a named paradigm.
+- F# (×1): not an answer: A language, not a paradigm name.
+- FORTRAN (×1): not an answer: A language, not a paradigm name.
+- FOSD origami (×1): **to the Inbox** (judge unsure) as Origami programming (heisenbug): Origami programming is a literature term (Gibbons), but this mashed-up guess with FOSD is unclear.
+- Filter (×1): not an answer: Not a named paradigm; pipes and filters is an architectural style.
+- Hop (×1): not an answer: A Scheme-based language, not a paradigm name.
+- IDEF (×1): not an answer: A family of modelling methods, not a paradigm.
+- MATLAB (×1): not an answer: A language and environment, not a paradigm name.
+- ML (×1): not an answer: ML is a family of programming languages, not a named paradigm.
+- Mirror (×1): not an answer: A mirror is a reflection design pattern or library, not a paradigm.
+- NET (×1): not an answer: .NET is a software platform, not a paradigm.
+- OO (×1): the model's name 'Object-oriented programming' is already in the bank: OO is the standard abbreviation of object-oriented programming, a recognised paradigm.
+- PHP (×1): not an answer: PHP is a programming language, not a paradigm.
+- PHP [ 90 ] [ 91 ] [ 92 ] (×1): not an answer: Citation markers from page text, not a paradigm.
+- PL/I (×1): not an answer: PL/I is a programming language, not a paradigm.
+- Paradigms poster in French (×1): not an answer: A poster is an artefact, not a named paradigm.
+- Peter Van Roy (×1): not an answer: A person, the author of a paradigm taxonomy, not a paradigm.
+- Presentation–abstraction–control (×1): not an answer: PAC is a software architecture pattern, not a programming paradigm.
+- Presenter first (×1): not an answer: Presenter First is a UI design or testing approach, not a paradigm.
+- ProbLog (×1): not an answer: ProbLog is a specific probabilistic logic language, not a paradigm name.
+- RAD (×1): not an answer: Rapid application development is a development methodology, not a paradigm.
+- ROOP (×1): **to the Inbox** (judge unsure) as ROOP (heisenbug): I do not recognise ROOP as a named programming paradigm, so a reviewer should check it.
+- SAS (×1): not an answer: SAS is a commercial analytics software product and language, not a paradigm.
+- SDLC (×1): not an answer: The software development life cycle is a process model, not a paradigm.
+- SISAL (×1): not an answer: SISAL is a functional programming language, not a paradigm.
+- SPICE (×1): not an answer: SPICE is a circuit simulation program, not a paradigm.
+- SQL (×1): not an answer: SQL is a query language, not a named paradigm.
+- STL (×1): not an answer: The C++ Standard Template Library is a library, not a paradigm.
+- Sequence point (×1): not an answer: A sequence point is a C language semantic concept, not a paradigm.
+- UML (×1): not an answer: UML is a modelling language, not a programming paradigm.
+- UP (×1): not an answer: The Unified Process is a software development methodology, not a paradigm.
+- USL (×1): not an answer: USL is the Universal Scalability Law or similar, not a programming paradigm.
+- Université catholique de Louvain (×1): not an answer: A university, not a paradigm.
+- Value semantics (×1): not an answer: A property of how values are copied and compared, not a named paradigm for classifying languages.
+- Vibe coding (×1): not an answer: An informal development practice of prompting AI tools, not a computing paradigm.
+- XP (×1): not an answer: An agile software development methodology, not a programming paradigm.
+- by demonstration (×1): **to the Inbox** (judge unsure) as Programming by demonstration (race): A named end-user programming approach in the literature (Myers, Lieberman), but its status as a language-classifying paradigm is unclear.
+- by example (×1): **to the Inbox** (judge unsure) as Programming by example (race): A named end-user programming approach in the literature, but its status as a language-classifying paradigm is unclear.
+- by type (×1): not an answer: Incomplete phrase with no recognised paradigm name.
+- category (×1): not an answer: Too generic; category theory is a mathematical field, not a programming paradigm.
+- citation needed (×1): not an answer: Internet meme text, not a paradigm.
+- compile time (×1): not an answer: A phase of execution, not a paradigm.
+- create (×1): not an answer: A generic verb with no paradigm meaning.
+- data structures (×1): not an answer: A topic of computer science, not a paradigm.
+- eager (×1): not an answer: Eager evaluation is an evaluation strategy, not a paradigm.
+- execution flow (×1): not an answer: A generic term for control flow, not a named paradigm.
+- execution model (×1): not an answer: A generic category, not a named paradigm.
+- expert systems (×1): not an answer: An AI application type, not a programming paradigm.
+- filters (×1): not an answer: A generic programming idiom, not a named paradigm.
+- futures (×1): not an answer: A concurrency construct, not a paradigm.
+- higher-order function (×1): not an answer: A function concept used within functional programming, not a paradigm itself.
+- improve it (×1): not an answer: Not a computing term.
+- inference rules (×1): not an answer: A logic concept, not a named paradigm.
+- inline citations (×1): not an answer: Document-writing term, not a paradigm.
+- lazy (×1): **to the Inbox** (judge unsure) as Lazy evaluation (race): A named evaluation strategy used to describe languages such as Haskell, but it may not count as a paradigm.
+- message passing (×1): **to the Inbox** as Message passing (race): A named model of computation, used in the actor model and in languages such as Smalltalk and Erlang.
+- mirror (×1): not an answer: Not a paradigm.
+- mobile web site (×1): not an answer: Page text, not a paradigm.
+- navbox (×1): not an answer: A Wikipedia navigation template, not a programming paradigm.
+- navigational template (×1): not an answer: A Wikipedia page-layout element, not a programming paradigm.
+- original research (×1): not an answer: A Wikipedia content policy, not a programming paradigm.
+- problem domain (×1): not an answer: A software-engineering term for the subject area of a problem, not a paradigm.
+- prove theorems (×1): not an answer: A descriptive phrase, not a named paradigm.
+- pure (×1): not an answer: Incomplete; 'pure functional' is the named paradigm, but 'pure' alone is not.
+- purge (×1): not an answer: A data-removal operation, not a paradigm.
+- shared memory (×1): **to the Inbox** as Shared memory (leak): Shared-memory versus message-passing is a named concurrency model used to classify languages.
+- side effects (×1): not an answer: A programming concept, not a paradigm.
+- sidebar (×1): not an answer: A user-interface or web-page layout element, not a paradigm.
+- simplex algorithm (×1): not an answer: An optimization algorithm, not a model for classifying programming languages.
+- software bloat (×1): not an answer: A software-quality problem, not a paradigm.
+- spaghetti code (×1): not an answer: An anti-pattern, not a paradigm.
+- standard article appendices (×1): not an answer: A Wikipedia article-structure convention, not a paradigm.
+- table with the collapsible attribute (×1): not an answer: An HTML table attribute, not a paradigm.
+- vibe coding (×1): not an answer: An informal development practice, not a paradigm used to classify languages.
+- view (×1): not an answer: A component in MVC or a database object, not a paradigm.

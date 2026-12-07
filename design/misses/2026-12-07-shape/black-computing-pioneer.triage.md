@@ -1,0 +1,1287 @@
+# Missed-guess triage: black-computing-pioneer.md (2026-12-07)
+
+## black-computing-pioneer · Name a Black pioneer in computing
+
+- #BlackInAstro (×1): not an answer: A social media campaign and organization for Black astronomers, not a person.
+- #BlackInPhysics (×1): not an answer: A social media campaign and organization for Black physicists, not a person.
+- #BlackinChem (×1): not an answer: A social media campaign and organization for Black chemists, not a person.
+- 047138707X (×1): not an answer: An ISBN book identifier, not a person.
+- 1954–1968 Civil Rights Movement (×1): not an answer: A historical social movement, not a person.
+- 1954–1968 Civil Rights Movement Montgomery bus boycott (×1): not an answer: A historical event and movement, not a person.
+- 1991– present (×1): not an answer: A date range, not a person.
+- 93rd Infantry Division (×1): not an answer: A United States Army unit, not a person.
+- A. Philip Randolph (×1): not an answer: A prominent labor unionist and civil rights leader, not notable in computing.
+- ADOS (×1): not an answer: An acronym for American Descendants of Slavery, not a person.
+- AME (×1): not an answer: An acronym commonly referring to the African Methodist Episcopal Church, not a person.
+- Abolitionism (×1): not an answer: A historical movement, not a person.
+- Acid (×1): not an answer: A chemical term or database acronym, not a person.
+- Acoustician (×1): not an answer: A profession, not a named individual.
+- Activists (×1): not an answer: A plural noun describing a group, not a named individual.
+- Actors (×1): not an answer: A plural noun describing a group, not a named individual.
+- Adam Clayton Powell Jr (×1): not an answer: A U.S. politician and civil rights leader, not notable in computing.
+- Addgene (×1): not an answer: A nonprofit plasmid repository organization, not a person.
+- Aerospace engineer (×1): not an answer: A profession, not a named individual.
+- Affirlachians (×1): not an answer: A misspelling of a regional cultural group, not a person.
+- Affirlachians Black Ozarkers (×1): not an answer: Regional cultural groups, not a person.
+- Affrilachian (×1): not an answer: A regional cultural term, not a person.
+- Affrilachians (×1): not an answer: A regional cultural group, not a person.
+- Africa (×1): not an answer: A continent, not a person.
+- Africa Gambia (×1): not an answer: A continent and a country, not a person.
+- Africadian (×1): not an answer: Africadian refers to a cultural and regional group, not an individual person.
+- African American founding fathers (×1): not an answer: This is a historical group category, not a named individual.
+- African Americans (×1): not an answer: This is a demographic group, not an individual person.
+- African Americans Activists (×1): not an answer: This is a category of people, not a named individual.
+- African Hebrew Israelites (×1): not an answer: This is a religious group, not an individual person.
+- African-American (×1): not an answer: This is a demographic term, not an individual person.
+- African-American English (×1): not an answer: This is a linguistic variety, not a person.
+- African-American Jews (×1): not an answer: This is a demographic group, not an individual person.
+- African-American Southerners (×1): not an answer: This is a demographic group, not an individual person.
+- African-American Vernacular English (×1): not an answer: This is a linguistic variety, not a person.
+- African-American Vernacular English Ebonics (×1): not an answer: This is a linguistic variety, not a person.
+- African-American dance (×1): not an answer: This is an art form, not a person.
+- African-American firsts (×1): not an answer: This is a category or list topic, not a named individual.
+- African-American firsts Mayors (×1): not an answer: This is a category of people, not a named individual.
+- African-American women in computer science (×1): not an answer: This is a category of people, not a named individual.
+- African-American women in medicine (×1): not an answer: This is a category of people, not a named individual.
+- Afro-Diasphoric Religions (×1): not an answer: This is a category of religions, not a person.
+- Afro-Diasphoric Religions Hoodoo (×1): not an answer: This refers to a religious tradition, not a person.
+- Afro-Latinos (×1): not an answer: This is a demographic group, not an individual person.
+- Afro-Latinos Blaxicans (×1): not an answer: This is a demographic group, not an individual person.
+- Afro-Romani (×1): not an answer: This is a demographic group, not an individual person.
+- Afro-Seminole Creole (×1): not an answer: This is a language and cultural group, not an individual person.
+- Afro-Surrealism (×1): not an answer: This is an artistic movement, not a person.
+- Afrocentrism (×1): not an answer: This is an ideology and cultural movement, not a person.
+- Afrofuturism (×1): not an answer: This is a cultural and artistic movement, not a person.
+- Akransas (×1): not an answer: Misspelling of the US state Arkansas, not a person.
+- Al Sharpton (×1): not an answer: Civil rights activist and media personality, not a computing pioneer.
+- Alabama (×1): not an answer: A US state, not a person.
+- Albanian (×1): not an answer: A nationality or language, not a person.
+- Alexander (×1): not an answer: A single first name without a surname, not a specific named computing pioneer.
+- Alternative (×1): not an answer: A common word, not a person.
+- Amelia Boynton (×1): not an answer: Civil rights activist, not notable in computing.
+- America Canada (×1): not an answer: Names of two countries, not a person.
+- American Civil War (×1): not an answer: A historical conflict, not a person.
+- American English (×1): not an answer: A language dialect, not a person.
+- American Institute of Chemical Engineers (×1): not an answer: A professional organization, not a person.
+- American Sign (×1): not an answer: An incomplete reference to American Sign Language, not a person.
+- American Sign Black American Sign (×1): not an answer: References to sign languages, not a person.
+- American Society of Muslims (×1): not an answer: A religious organization, not a person.
+- Americo-Liberians (×1): not an answer: An ethnic group, not a person.
+- Anarchism (×1): not an answer: A political philosophy, not a person.
+- Andrew Young (×1): not an answer: Politician, diplomat, and civil rights activist, not notable in computing.
+- AnitaB.org (×1): not an answer: A nonprofit organization, not a person.
+- Antebellum (×1): not an answer: A historical era or adjective, not a person.
+- Apollo program (×1): not an answer: A spaceflight program, not a person.
+- Archeology (×1): not an answer: An academic discipline, not a person.
+- Archived (×1): not an answer: A common word, not a person.
+- Archives of Internal Medicine (×1): not an answer: A medical journal, not a person.
+- Argonne National Laboratory (×1): not an answer: A research laboratory, not a person.
+- Ark-La-Tex (×1): not an answer: A geographic region in the United States, not a person.
+- Arkansas (×1): not an answer: Arkansas is a U.S. state, not a person.
+- Armenian (×1): not an answer: Armenian is a nationality and language, not a person.
+- Art (×1): not an answer: Art is a broad field of human expression, not a person.
+- Arthur Ashe (×1): not an answer: Arthur Ashe was a famous tennis player, not a pioneer in computing.
+- Asian Americans (×1): not an answer: Asian Americans is a demographic group, not an individual person.
+- Asian Americans in science and technology (×1): not an answer: This is a broad topic/category rather than an individual person.
+- Aspects (×1): not an answer: Aspects is a generic noun, not a person.
+- Astronaut (×1): not an answer: Astronaut is an occupation, not a named person.
+- Astronauts (×1): not an answer: Astronauts is a plural occupation, not a named person.
+- Astronomer (×1): not an answer: Astronomer is an occupation, not a named person.
+- Astrophysicist (×1): not an answer: Astrophysicist is an occupation, not a named person.
+- Athletic associations and conferences (×1): not an answer: This is a category of organizations, not a person.
+- Atlanta (×1): not an answer: Atlanta is a city, not a person.
+- Atlantic Creoles (×1): not an answer: Atlantic Creoles refers to a historical ethnic group, not an individual person.
+- Atlantic Creoles Tidewater (×1): not an answer: This refers to a historical population group, not an individual person.
+- Atlantic slave trade (×1): not an answer: The Atlantic slave trade is a historical event, not a person.
+- Atmospheric scientist (×1): not an answer: Atmospheric scientist is an occupation, not a named person.
+- Aureomycin (×1): not an answer: Aureomycin is an antibiotic, not a person.
+- Ausar Auset Society (×1): not an answer: The Ausar Auset Society is a religious organization, not a person.
+- Austin (×1): not an answer: Austin is a city or common first name, not a specific notable Black pioneer in computing.
+- Australia (×1): not an answer: Australia is a country, not a person.
+- Austrian (×1): not an answer: Austrian is a nationality, not a person.
+- Automotive engineer (×1): not an answer: Automotive engineer is an occupation, not a named person.
+- Azerbaijan (×1): not an answer: Azerbaijan is a country, not a person.
+- Azusa Street Revival (×1): not an answer: The Azusa Street Revival was a religious revival movement, not a person.
+- Back-to-Africa movement (×1): not an answer: A historical movement, not a person.
+- Bacteriologist (×1): not an answer: A profession, not a person.
+- Ballroom (×1): not an answer: A type of room or dance culture, not a person.
+- Baltimore (×1): not an answer: A city, not a person.
+- Baltimore-Washington Parkway (×1): not an answer: A highway, not a person.
+- Bangladesh (×1): not an answer: A country, not a person.
+- Banneker (×1): not an answer: Benjamin Banneker was a mathematician and astronomer, not a pioneer in computing.
+- Barack Obama (×1): not an answer: A U.S. president, not a pioneer in computing.
+- Barbara Jordan (×1): not an answer: A U.S. politician and civil rights leader, not a pioneer in computing.
+- Baseball color line (×1): not an answer: A historical policy in baseball, not a person.
+- Bawlmerese (×1): not an answer: A regional dialect, not a person.
+- Beauty (×1): not an answer: A concept, not a person.
+- Beauty and Fashion (×1): not an answer: A topic category, not a person.
+- Before 1890 (×1): not an answer: A time period, not a person.
+- Before 1890 1890–1945 1946–1991 1991– present (×1): not an answer: A list of historical eras, not a person.
+- Bell Hooks (×1): not an answer: An author and feminist theorist, not a pioneer in computing.
+- Bell Laboratories (×1): not an answer: A research laboratory, not a person.
+- Benjamin (×1): not an answer: A bare given name, not an identifiable pioneer in computing.
+- Berger-Sweeney (×1): not an answer: Joanne Berger-Sweeney is a neuroscientist and academic administrator, not a pioneer in computing.
+- Bernard Lafayette (×1): not an answer: A civil rights activist, not a pioneer in computing.
+- Bharucha-Reid (×1): not an answer: Albert Turner Bharucha-Reid was a mathematician known for probability theory, not a pioneer in computing.
+- Billionaires (×1): not an answer: A category of people, not a named individual.
+- Biochemist (×1): not an answer: A profession, not a person.
+- Biochemistry (×1): not an answer: A scientific field, not a person.
+- Bioengineer (×1): not an answer: A profession, not a person.
+- Biology (×1): not an answer: Biology is a scientific discipline, not a person.
+- Biophysicist (×1): not an answer: Biophysicist is a profession, not a specific person.
+- Biostatistics (×1): not an answer: Biostatistics is a scientific field, not a person.
+- Biotechnology (×1): not an answer: Biotechnology is a field of technology, not a person.
+- Birmingham movement (×1): not an answer: The Birmingham movement was a civil rights campaign, not a person.
+- Black American Sign (×1): not an answer: Black American Sign Language is a dialect of sign language, not a person.
+- Black Codes (×1): not an answer: Black Codes were historical laws, not a person.
+- Black Hebrew Israelites (×1): not an answer: Black Hebrew Israelites are a religious group, not a person.
+- Black Hebrew Israelites Moorish Science Temple of America (×1): not an answer: This refers to religious movements, not a person.
+- Black Indians (×1): not an answer: Black Indians refers to a demographic group, not a specific person.
+- Black Indians Seminoles (×1): not an answer: This refers to Black Seminoles as a group, not a specific person.
+- Black Lives Matter (×1): not an answer: Black Lives Matter is a social movement, not a person.
+- Black Maskers (×1): not an answer: Black Maskers refers to a cultural tradition or group, not a person.
+- Black Mennonites (×1): not an answer: Black Mennonites refers to a religious group, not a person.
+- Black NFL quarterbacks (×1): not an answer: This refers to a category of athletes, not a person in computing.
+- Black Ozarkers (×1): not an answer: Black Ozarkers refers to a regional demographic group, not a person.
+- Black Panther Party (×1): not an answer: The Black Panther Party was a political organization, not a person.
+- Black Panther Uniform (×1): not an answer: This refers to a style of dress, not a person.
+- Black Twitter (×1): not an answer: Black Twitter is an online cultural community, not a person.
+- Black church (×1): not an answer: The Black church is a religious institution, not a person.
+- Black church Boyd Convention (×1): not an answer: This refers to a religious convention, not a person.
+- Black cowboys (×1): not an answer: Black cowboys refers to a historical group, not a specific person in computing.
+- Black dandyism (×1): not an answer: Black dandyism is a fashion and cultural movement, not a person.
+- Black genocide (×1): not an answer: Black genocide is a historical and political concept, not a person.
+- Black is beautiful (×1): not an answer: Black is beautiful is a cultural movement, not a person.
+- Black mecca (×1): not an answer: A cultural and geographic term, not a person in computing.
+- Black players in ice hockey (×1): not an answer: A sports topic, not a person in computing.
+- Black players in professional American football (×1): not an answer: A sports topic, not a person in computing.
+- Black power (×1): not an answer: A political slogan and movement, not a person.
+- Black power Movement (×1): not an answer: A political movement, not a person.
+- Black resorts (×1): not an answer: A historical tourism topic, not a person.
+- Black schools (×1): not an answer: An education topic, not a person.
+- Black studies (×1): not an answer: An academic discipline, not a person.
+- Black theology (×1): not an answer: A theological movement, not a person.
+- Blackface (×1): not an answer: A theatrical practice, not a person.
+- Blackwell (×1): not an answer: An ambiguous surname or GPU architecture name rather than a clearly identified computing pioneer.
+- Blackwell channel (×1): not an answer: Not a person in computing.
+- Blanche Bruce (×1): not an answer: A U.S. politician, not notable in computing.
+- Blasians (×1): not an answer: A demographic term, not a person.
+- Blaxicans (×1): not an answer: A demographic term, not a person.
+- Blaxploitation (×1): not an answer: A film genre, not a person.
+- Bling-bling (×1): not an answer: A slang term, not a person.
+- Blues (×1): not an answer: A music genre, not a person.
+- Blues subgenres (×1): not an answer: A music topic, not a person.
+- Bob Moses (×1): not an answer: A civil rights leader and mathematics educator, not a computing pioneer.
+- Booker T. Washington (×1): not an answer: An educator and author, not notable in computing.
+- Boston (×1): not an answer: A city, not a person.
+- Botanical (×1): not an answer: An adjective relating to plants, not a person.
+- Boyd Convention (×1): not an answer: Not a person in computing.
+- Brain tumor (×1): not an answer: A medical condition, not a person.
+- Brandywine people (×1): not an answer: An ethnic group, not an individual person in computing.
+- Brass Ankles (×1): not an answer: An ethnic group, not an individual person in computing.
+- Britain England (×1): not an answer: A geographic place, not a person.
+- Browder v. Gayle (×1): not an answer: A U.S. Supreme Court case, not a person.
+- Brown v. Board of Education (×1): not an answer: A U.S. Supreme Court case, not a person.
+- Bucket hats (×1): not an answer: A type of headwear, not a person.
+- Bulgarian (×1): not an answer: A nationality or language, not a person.
+- Businesses (×1): not an answer: A general category, not a person.
+- By African origin (×1): not an answer: A Wikipedia category grouping, not a person.
+- By country or region (×1): not an answer: A Wikipedia category grouping, not a person.
+- By state/city (×1): not an answer: A Wikipedia category grouping, not a person.
+- By topic (×1): not an answer: A Wikipedia category grouping, not a person.
+- Byzantine Empire (×1): not an answer: A historical empire, not a person.
+- C. T. Vivian (×1): not an answer: A civil rights leader, not notable for computing.
+- CAVES (×1): not an answer: Not a named person in computing.
+- COVID-19 impact (×1): not an answer: A topic/category, not a person.
+- California (×1): not an answer: A U.S. state, not a person.
+- California Los Angeles (×1): not an answer: A geographic place, not a person.
+- Call and response (×1): not an answer: A musical and cultural form, not a person.
+- Canada (×1): not an answer: A country, not a person.
+- Cane River (×1): not an answer: A geographic place and title, not a person.
+- Capitalism (×1): not an answer: An economic system, not a person.
+- Carmelites (×1): not an answer: A Catholic religious order, not a person.
+- Carol Moseley Braun (×1): not an answer: A U.S. Senator and politician, not notable for computing.
+- Carruthers (×1): not an answer: A surname alone without identifying a specific person in computing.
+- Category (×1): not an answer: A Wikipedia namespace term, not a person.
+- Category United States portal (×1): not an answer: A Wikipedia portal/category title, not a person.
+- Category:American computer scientists (×1): not an answer: A Wikipedia category page, not an individual person.
+- Catholicism (×1): not an answer: A religion, not a person.
+- Celebrations (×1): not an answer: A general topic/noun, not a person.
+- Centaur (×1): not an answer: A mythological creature, not a person.
+- Central (×1): not an answer: An adjective/word, not a person.
+- Ceres (×1): not an answer: A dwarf planet and Roman deity, not a computing pioneer.
+- Chandler (×1): not an answer: A generic name/place, not a specific Black computing pioneer.
+- Chappelle (×1): not an answer: A surname (commonly associated with comedian Dave Chappelle), not a computing pioneer.
+- Charles Orren Bailiff (×1): not an answer: Not a recognized Black pioneer in computing.
+- Chemical engineer (×1): not an answer: An occupation, not a named person.
+- Chemistry (×1): not an answer: A scientific discipline, not a person.
+- Cherokee (×1): not an answer: An Indigenous nation, not a person.
+- Chestnut Ridge (×1): not an answer: A place name, not a person.
+- Chicago (×1): not an answer: A city, not a person.
+- Chicago Freedom Movement (×1): not an answer: A civil rights campaign, not a person.
+- Chickasaw (×1): not an answer: An Indigenous nation, not a person.
+- Children of the plantation (×1): not an answer: A historical phrase/topic, not a person.
+- China inventions (×1): not an answer: A general topic, not a person.
+- Choctaw (×1): not an answer: An Indigenous nation, not a person.
+- Choreopoem (×1): not an answer: A theatrical/literary form, not a person.
+- Cincinnati (×1): not an answer: A city, not a person.
+- Civic and economic groups (×1): not an answer: A descriptive category, not a person.
+- Civil Rights (×1): not an answer: A social movement/concept, not a person.
+- Civil Rights Acts 1964 (×1): not an answer: Legislation, not a person.
+- Civil engineer (×1): not an answer: A profession, not a named person.
+- Clarence Thomas (×1): not an answer: A U.S. Supreme Court Justice, not a pioneer in computing.
+- Claudette Colvin (×1): not an answer: A civil rights pioneer, not a pioneer in computing.
+- Clemson University (×1): not an answer: A university, not a person.
+- Cleveland (×1): not an answer: A city, not a person.
+- Clinical researcher (×1): not an answer: A profession, not a named person.
+- Co-founder (×1): not an answer: A role, not a named person.
+- Colin Powell (×1): not an answer: A military leader and statesman, not a pioneer in computing.
+- Collapsible (×1): not an answer: An adjective, not a person.
+- Columbia University (×1): not an answer: A university, not a person.
+- Comet Churyumov–Gerasimenko (×1): not an answer: A comet, not a person.
+- Computer engineer (×1): not an answer: A profession, not a named person.
+- Computer scientist (×1): not an answer: A profession, not a named person.
+- Congress of Racial Equality (×1): not an answer: An organization, not a person.
+- Conservatism (×1): not an answer: A political ideology, not a person.
+- Coretta Scott King (×1): not an answer: A civil rights leader, not a pioneer in computing.
+- Cornbread (×1): not an answer: A food, not a person.
+- Cornerstone Speech (×1): not an answer: A historical speech, not a person.
+- Creek (×1): not an answer: Not a named person in computing.
+- Creoles of color (×1): not an answer: A demographic group, not a person.
+- Creoles of color Alabama (×1): not an answer: A demographic group, not a person.
+- Crispus Attucks (×1): not an answer: An American Revolutionary figure, not a pioneer in computing.
+- Crosthwait (×1): not an answer: A surname (David Crosthwait was an HVAC/mechanical engineer, not a computing pioneer).
+- Culture (×1): not an answer: A concept, not a person.
+- Czech Republic (×1): not an answer: A country, not a person in computing.
+- DNA (×1): not an answer: A biological molecule, not a person in computing.
+- DNA testing (×1): not an answer: A genetic procedure, not a person in computing.
+- Dallas–Fort Worth (×1): not an answer: A metropolitan area, not a person in computing.
+- Dance (×1): not an answer: An art form, not a person in computing.
+- Dapper Dan (×1): not an answer: A fashion designer, not a pioneer in computing.
+- Dashiki (×1): not an answer: A garment, not a person in computing.
+- Data analyst (×1): not an answer: A job title rather than a named person.
+- Davenport (×1): not an answer: A surname or place name, not a specific Black pioneer in computing.
+- David Walker (×1): not an answer: A 19th-century abolitionist, not a pioneer in computing.
+- Delaware Moors (×1): not an answer: An ethnic community, not a person in computing.
+- Demographics (×1): not an answer: A statistical field, not a person in computing.
+- Denmark Vesey (×1): not an answer: A 19th-century abolitionist leader, not a pioneer in computing.
+- Detroit (×1): not an answer: A city, not a person in computing.
+- Development (×1): not an answer: A general concept, not a person in computing.
+- Diane Nash (×1): not an answer: A civil rights activist, not a pioneer in computing.
+- Diasphoric (×1): not an answer: A misspelled adjective, not a person in computing.
+- Diaspora (×1): not an answer: A population concept, not a person in computing.
+- Disco (×1): not an answer: A music genre, not a person in computing.
+- Disco Post (×1): not an answer: Not a person in computing.
+- Discoveries (×1): not an answer: A general noun, not a person in computing.
+- Discoveries chemistry (×1): not an answer: A topic phrase, not a person in computing.
+- Doctrine of Father Divine (×1): not an answer: A religious doctrine, not a person in computing.
+- Dominican Republic (×1): not an answer: A country, not a person in computing.
+- Dominickers (×1): not an answer: A group term, not a person in computing.
+- Down-low (×1): not an answer: Slang and cultural term, not a person.
+- Dred Scott v. Sandford (×1): not an answer: A landmark U.S. Supreme Court case, not a person.
+- Duke University (×1): not an answer: A university, not a person.
+- Durag (×1): not an answer: A type of headwear, not a person.
+- ENIAC (×1): not an answer: An early electronic computer, not a person.
+- Ebonics (×1): not an answer: A linguistic term, not a person.
+- Economist (×1): not an answer: An occupation, not a specific person.
+- Education (×1): not an answer: A field and concept, not a person.
+- Edward Brooke (×1): not an answer: A U.S. Senator and politician, not a computing pioneer.
+- Electrical engineer (×1): not an answer: An occupation, not a specific person.
+- Electro (×1): not an answer: A music genre or fictional character, not a real computing pioneer.
+- Emancipation Proclamation (×1): not an answer: A historical executive order, not a person.
+- Emmett Till (×1): not an answer: A civil rights figure, not a computing pioneer.
+- Endocrinology (×1): not an answer: A branch of medicine, not a person.
+- Engineer (×1): not an answer: An occupation, not a specific person.
+- Engineering (×1): not an answer: A discipline, not a person.
+- English (×1): not an answer: A language and nationality, not a person.
+- English American English (×1): not an answer: A language dialect, not a person.
+- Entomologist (×1): not an answer: An occupation, not a specific person.
+- Entrepreneur (×1): not an answer: An occupation, not a specific person.
+- Environmental chemist (×1): not an answer: An occupation, not a specific person.
+- Epidemiology (×1): not an answer: A branch of medicine, not a person.
+- Equal Employment Opportunity (×1): not an answer: A legal and policy concept, not a person.
+- Essence Festival of Culture (×1): not an answer: A cultural festival, not a person.
+- Ethnic subdivisions (×1): not an answer: A demographic term, not a person.
+- Europe France (×1): not an answer: A geographic region and country, not a person.
+- European-led (×1): not an answer: An adjective, not a person.
+- Evolutionary biologist (×1): not an answer: A scientific profession, not a person.
+- Exodusters (×1): not an answer: A historical migration group, not a person in computing.
+- Exploratorium (×1): not an answer: A science museum, not a person.
+- Ezerioha (×1): not an answer: A surname not associated with a notable pioneer in computing.
+- FDA (×1): not an answer: A government agency, not a person.
+- FUBU (×1): not an answer: A clothing company, not a person.
+- Fairchild Channel F (×1): not an answer: A video game console rather than a person.
+- Family structure (×1): not an answer: A sociological concept, not a person.
+- Fannie Lou Hamer (×1): not an answer: A civil rights activist, not notable in computing.
+- Ferguson (×1): not an answer: A city or surname, not a specific Black pioneer in computing.
+- Fermilab (×1): not an answer: A physics laboratory, not a person.
+- Field holler (×1): not an answer: A musical form, not a person.
+- Field holler Call and response (×1): not an answer: Musical forms, not a person.
+- Film (×1): not an answer: A medium, not a person.
+- Film Blaxploitation (×1): not an answer: A film genre, not a person.
+- Fitzhugh (×1): not an answer: A surname, not a specific Black pioneer in computing.
+- Five-Percent Nation (×1): not an answer: A cultural and religious movement, not a person.
+- Florida (×1): not an answer: A US state, not a person.
+- Florida A&M University (×1): not an answer: A university, not a person.
+- Florida Jacksonville (×1): not an answer: A geographic location, not a person.
+- Folktales (×1): not an answer: Traditional stories, not a person.
+- France (×1): not an answer: A country, not a person.
+- Fraternities (×1): not an answer: Social organizations, not a person.
+- Fred Gray (×1): not an answer: Fred Gray was a civil rights attorney, not a pioneer in computing.
+- Fred Shuttlesworth (×1): not an answer: Fred Shuttlesworth was a civil rights activist, not a pioneer in computing.
+- Frederick Douglass (×1): not an answer: Frederick Douglass was an abolitionist and writer, not a pioneer in computing.
+- Free Blacks (×1): not an answer: Free Blacks refers to a historical demographic group, not an individual person.
+- Free people of color (×1): not an answer: Free people of color refers to a historical demographic group, not an individual person.
+- Freedmen (×1): not an answer: Freedmen refers to a historical group of formerly enslaved people, not an individual person.
+- Freedmen Cherokee (×1): not an answer: Cherokee Freedmen refers to a historical group, not an individual person.
+- Freedom Riders (×1): not an answer: Freedom Riders were a group of civil rights activists, not an individual computing pioneer.
+- Freedom Summer (×1): not an answer: Freedom Summer was a 1964 voter registration campaign, not a person.
+- Fula (×1): not an answer: Fula is an ethnic group and language in West Africa, not a person.
+- Funk (×1): not an answer: Funk is a music genre, not a person.
+- Funk Minneapolis (×1): not an answer: Minneapolis funk is a music subgenre, not a person.
+- GIFs (×1): not an answer: GIF is an image file format, not a person.
+- GNetX Sequence (×1): not an answer: GNetX Sequence is not a real, named Black pioneer in computing.
+- GPS (×1): not an answer: GPS is a satellite navigation system, not a person.
+- Gabriel Prosser (×1): not an answer: Gabriel Prosser was an enslaved blacksmith who led a 1800 rebellion, not a computing pioneer.
+- Galileo mission (×1): not an answer: The Galileo mission was a NASA space exploration mission, not a person.
+- Gambia (×1): not an answer: The Gambia is a country in West Africa, not a person.
+- Garage (×1): not an answer: Garage is a common noun, not a person.
+- Garveyism (×1): not an answer: Garveyism is a political and social movement, not a person.
+- Gastroenterologist (×1): not an answer: Gastroenterologist is a medical profession, not a named person.
+- Gastroscope (×1): not an answer: A gastroscope is a medical instrument, not a person.
+- Gee's Bend (×1): not an answer: Gee's Bend is a community in Alabama known for quilting, not a person.
+- Geneticist (×1): not an answer: Geneticist is a scientific profession, not a named person.
+- Geochemist (×1): not an answer: Geochemist is a scientific profession, not a named person.
+- Geologist (×1): not an answer: A profession, not a person in computing.
+- Geology (×1): not an answer: An academic field, not a person in computing.
+- George Floyd protests (×1): not an answer: A historical protest movement, not a person.
+- George Washington Carver (×1): not an answer: A renowned agricultural scientist and inventor, not a computing pioneer.
+- Georgia (×1): not an answer: A place, not a person.
+- Georgia Atlanta (×1): not an answer: A place, not a person.
+- Ghana (×1): not an answer: A country, not a person.
+- GlaxoSmithKline (×1): not an answer: A pharmaceutical company, not a person.
+- Gospel (×1): not an answer: A music genre, not a person.
+- Great Dismal Swamp (×1): not an answer: A geographic region, not a person.
+- Great Migration (×1): not an answer: A historical migration, not a person.
+- Great Migration Second (×1): not an answer: A historical migration, not a person.
+- Great Migrators (×1): not an answer: Not a named individual in computing.
+- Greenaugh (×1): not an answer: Not a recognized Black pioneer in computing.
+- Grills (×1): not an answer: Not a person.
+- Gullah (×1): not an answer: A cultural and linguistic group, not a person.
+- Gullah Afro-Seminole Creole (×1): not an answer: A creole language, not a person.
+- HBCU (×1): not an answer: An abbreviation for Historically Black Colleges and Universities, not a person.
+- HVAC (×1): not an answer: An engineering system acronym, not a person.
+- Hair (×1): not an answer: Not a person.
+- Haiti (×1): not an answer: A country, not a person.
+- Hansen's disease (×1): not an answer: A medical condition, not a person.
+- Harewood (×1): not an answer: A surname not associated with a recognized Black pioneer in computing.
+- Harlem Renaissance (×1): not an answer: A cultural movement, not a person.
+- Harlem Renaissance 1969 Cultural Festival (×1): not an answer: A cultural event, not a person.
+- Harlem Renaissance Fashion (×1): not an answer: A fashion movement rather than a person in computing.
+- Harriet Jacobs (×1): not an answer: 19th-century abolitionist and writer, not a computing pioneer.
+- Harriet Tubman (×1): not an answer: 19th-century abolitionist and activist, not a computing pioneer.
+- Harvard Medical School (×1): not an answer: An academic institution rather than a person.
+- Harvard Society of Fellows (×1): not an answer: An academic organization rather than a person.
+- Harvard University (×1): not an answer: A university rather than a person.
+- Hawaii (×1): not an answer: A U.S. state rather than a person.
+- Henry Highland Garnet (×1): not an answer: 19th-century abolitionist and educator, not a computing pioneer.
+- Hepatitis C (×1): not an answer: A viral disease rather than a person.
+- Hepatology (×1): not an answer: A branch of medicine rather than a person.
+- Hip-hop (×1): not an answer: A music and cultural genre rather than a person.
+- Hip-hop culture (×1): not an answer: A cultural movement rather than a person.
+- Hip-hop fashion (×1): not an answer: A fashion style rather than a person.
+- Hip-hop fashion Bucket hats (×1): not an answer: A fashion topic rather than a person.
+- Hiram Revels (×1): not an answer: 19th-century U.S. senator and minister, not a computing pioneer.
+- Historic inventions (×1): not an answer: A general topic rather than a person.
+- Historic inventions Sub-Saharan African (×1): not an answer: A general topic rather than a person.
+- Historic places (×1): not an answer: A general topic rather than a person.
+- Historically black colleges and universities (×1): not an answer: A category of educational institutions rather than a person.
+- History of United States patent law (×1): not an answer: A legal history topic rather than a person.
+- Hollywood (×1): not an answer: A place and film industry rather than a person.
+- Hoodoo (×1): not an answer: A folk spiritual tradition rather than a person.
+- Hoteps (×1): not an answer: A subculture term rather than a specific person.
+- House (×1): not an answer: A music genre or building rather than a person.
+- House Acid (×1): not an answer: A music genre rather than a person.
+- Houston (×1): not an answer: A city or surname rather than a specific Black pioneer in computing.
+- Houze Jr (×1): not an answer: An ambiguous partial name with no clear match to a notable Black computing pioneer.
+- Huddie Ledbetter (×1): not an answer: A folk musician (Lead Belly), not a pioneer in computing.
+- IBM Fellow (×1): not an answer: A corporate honor/title, not a person.
+- IEEE (×1): not an answer: A professional engineering organization, not a person.
+- ISA (×1): not an answer: An acronym for a computing standard or organization, not a person.
+- ISBN (×1): not an answer: A book identifier standard, not a person.
+- Ida B. Wells (×1): not an answer: A journalist and civil rights activist, not a computing pioneer.
+- Ideologies (×1): not an answer: A general concept/category, not a person.
+- Ideraabdullah (×1): not an answer: Not a recognized Black pioneer in computing.
+- Igbo (×1): not an answer: An ethnic group and language, not a person.
+- Illinois (×1): not an answer: A US state, not a person.
+- Illinois Chicago (×1): not an answer: A university/location reference, not a person.
+- Image (×1): not an answer: A common noun, not a person.
+- Inauguration of Barack Obama 2009 (×1): not an answer: A historical event, not a person.
+- Inauguration of Barack Obama 2009 / 2013 (×1): not an answer: Historical events, not a person.
+- Index of related articles (×1): not an answer: Wikipedia navigation text, not a person.
+- Indiana (×1): not an answer: A US state, not a person.
+- Indonesia (×1): not an answer: A country, not a person.
+- Indus Valley (×1): not an answer: A geographic region and ancient civilization, not a person.
+- Innovator (×1): not an answer: A generic role/noun, not a named person.
+- Inventions (×1): not an answer: A common noun, not a person.
+- Inventor (×1): not an answer: A generic role/noun, not a named person.
+- Inventors (×1): not an answer: A generic plural noun, not a named person.
+- Inventors and scientists (×1): not an answer: A category/description, not a named person.
+- Iowa (×1): not an answer: Iowa is a U.S. state, not a person.
+- Iowa Davenport (×1): not an answer: Davenport, Iowa is a city, not a person.
+- Ironing board (×1): not an answer: An ironing board is a household object, not a person.
+- Islam (×1): not an answer: Islam is a religion, not a person.
+- Islam American Society of Muslims (×1): not an answer: This is a religious organization, not a person.
+- Israel (×1): not an answer: Israel is a country, not a person.
+- JPL (×1): not an answer: JPL (Jet Propulsion Laboratory) is a research facility, not a person.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not a person.
+- Jack Johnson (×1): not an answer: Jack Johnson was a boxer (and another is a musician), not a computing pioneer.
+- Jackie Robinson (×1): not an answer: Jackie Robinson was a baseball player, not a computing pioneer.
+- Jacksonville (×1): not an answer: Jacksonville is a city, not a person.
+- James Baldwin (×1): not an answer: James Baldwin was a writer and activist, not a computing pioneer.
+- James Bevel (×1): not an answer: James Bevel was a civil rights leader, not a computing pioneer.
+- James Bradley (×1): not an answer: James Bradley is not a known Black pioneer in computing.
+- James Farmer (×1): not an answer: James Farmer was a civil rights leader, not a computing pioneer.
+- James Lawson (×1): not an answer: James Lawson was a civil rights activist, not a computing pioneer.
+- Janney coupler (×1): not an answer: The Janney coupler is a railway coupling device, not a person.
+- Jazz (×1): not an answer: Jazz is a music genre, not a person.
+- Jazz subgenres (×1): not an answer: Jazz subgenres are musical categories, not a person.
+- Jefferson (×1): not an answer: Jefferson is an ambiguous surname or place name, not a specific Black computing pioneer.
+- Jennings (×1): not an answer: Jennings is an ambiguous surname, not a specific Black computing pioneer.
+- Jesse Jackson (×1): not an answer: Jesse Jackson is a civil rights leader and politician, not a computing pioneer.
+- Jesse Owens (×1): not an answer: Jesse Owens was a track and field athlete, not a computing pioneer.
+- Jim Crow laws (×1): not an answer: Jim Crow laws were historical segregation statutes, not a person.
+- Jimi Hendrix (×1): not an answer: Jimi Hendrix was a musician, not a computing pioneer.
+- Jive (×1): not an answer: Jive is a dance, slang term, or software company, not a Black pioneer in computing.
+- Joe Biden (×1): not an answer: Joe Biden is a U.S. politician and president, not a Black pioneer in computing.
+- Joe Louis (×1): not an answer: Joe Louis was a heavyweight boxer, not a pioneer in computing.
+- John Lewis (×1): not an answer: John Lewis was a civil rights leader and congressman, not a pioneer in computing.
+- Johns Hopkins University (×1): not an answer: Johns Hopkins University is an academic institution, not a person.
+- Joseph Lowery (×1): not an answer: Joseph Lowery was a civil rights leader and minister, not a pioneer in computing.
+- Joseph Rainey (×1): not an answer: Joseph Rainey was the first Black member of the U.S. House of Representatives, not a pioneer in computing.
+- Journalists (×1): not an answer: Journalists is a general profession, not a named person.
+- Judaism (×1): not an answer: Judaism is a religion, not a person.
+- Jug (×1): not an answer: Jug is an object or music genre, not a person.
+- Julian Bond (×1): not an answer: Julian Bond was a civil rights leader and politician, not a pioneer in computing.
+- Juneteenth (×1): not an answer: Juneteenth is a holiday, not a person.
+- Jurists (×1): not an answer: Jurists is a general profession, not a named person.
+- Kamala Harris (×1): not an answer: Kamala Harris is a U.S. politician and vice president, not a pioneer in computing.
+- Kansas (×1): not an answer: Kansas is a U.S. state, not a person.
+- Kentucky (×1): not an answer: Kentucky is a U.S. state, not a person.
+- Kentucky Lexington (×1): not an answer: Lexington, Kentucky is a city, not a person.
+- Ketanji Brown Jackson (×1): not an answer: Ketanji Brown Jackson is a U.S. Supreme Court Justice, not a pioneer in computing.
+- Keypunch (×1): not an answer: A keypunch is a data-entry machine, not a person.
+- Killed by their own invention (×1): not an answer: This is a category or list topic, not a named person.
+- Kolokwa (×1): not an answer: Kolokwa is a Liberian English creole language, not a person.
+- Korea North Korea (×1): not an answer: North Korea is a country, not a person.
+- Krebiozen (×1): not an answer: Krebiozen was a controversial alternative cancer drug, not a person.
+- Kwanzaa (×1): not an answer: Kwanzaa is a cultural holiday, not a person.
+- L'Oréal (×1): not an answer: L'Oréal is a cosmetics company, not a person.
+- LGBTQ community (×1): not an answer: A community, not a person.
+- LGBTQ community Ballroom (×1): not an answer: A subculture/community, not a person.
+- Landmark African-American legislation (×1): not an answer: Legislation, not a person.
+- Langley Research Center (×1): not an answer: A NASA research center, not a person.
+- Lawrence Livermore Laboratory (×1): not an answer: A national laboratory, not a person.
+- Leftism (×1): not an answer: A political ideology, not a person.
+- Legislation (×1): not an answer: A category of laws, not a person.
+- Lemelson–MIT Prize (×1): not an answer: An invention prize, not a person.
+- Lettuce hem (×1): not an answer: A sewing/fashion term, not a person.
+- Lewis Research Center (×1): not an answer: A NASA research center, not a person.
+- Lexington (×1): not an answer: A place name, not a person.
+- Liberalism (×1): not an answer: A political philosophy, not a person.
+- Liberia (×1): not an answer: A country, not a person.
+- Linguist (×1): not an answer: An occupation, not a named person.
+- Lisa D. Cook (×1): not an answer: An economist and Federal Reserve Governor, not a computing pioneer.
+- List of African scientists (×1): not an answer: A list article, not a person.
+- List of African-American mathematicians (×1): not an answer: A list article, not a person.
+- List of African-American women in STEM fields (×1): not an answer: A list article, not a person.
+- List of inventors (×1): not an answer: A list article, not a person.
+- Lists (×1): not an answer: A general noun, not a person.
+- Lists of African Americans (×1): not an answer: A list of lists, not a person.
+- Literature (×1): not an answer: A field of writing, not a person.
+- LittleAfrica.com website (×1): not an answer: A website, not a person.
+- Logomania (×1): not an answer: A fashion/design trend, not a person.
+- Lonnie George Johnson (×1): not an answer: An aerospace engineer and inventor (Super Soaker), not notable as a computing pioneer.
+- Los Alamos National Laboratory (×1): not an answer: A national research laboratory, not a person.
+- Los Angeles (×1): not an answer: A city, not a person.
+- Lost inventions (×1): not an answer: A general topic, not a person.
+- Louisiana (×1): not an answer: A US state, not a person.
+- Louisiana Creole (×1): not an answer: An ethnic group and language, not a person.
+- Louisiana Mina (×1): not an answer: A historical cultural group, not a person.
+- Louisiana Voodoo (×1): not an answer: A religion, not a person.
+- Lumbee (×1): not an answer: A Native American tribe, not a person.
+- Lunar Module Eagle (×1): not an answer: A spacecraft, not a person.
+- Lynching (×1): not an answer: A form of extrajudicial killing, not a person.
+- Lynching victims (×1): not an answer: A group of people, not a named pioneer in computing.
+- Maillard reaction pathway (×1): not an answer: A chemical reaction, not a person.
+- Malaysia (×1): not an answer: A country, not a person.
+- Malcolm X (×1): not an answer: A civil rights leader, not a pioneer in computing.
+- Manhattan Project (×1): not an answer: A World War II research project, not a person.
+- March on Washington (×1): not an answer: A historical civil rights event, not a person.
+- Marcus Garvey (×1): not an answer: A political activist and Pan-Africanist leader, not a pioneer in computing.
+- Markov chain (×1): not an answer: A mathematical model, not a person.
+- Maroons (×1): not an answer: Historical communities of escaped enslaved people, not a person.
+- Maroons Great Dismal Swamp (×1): not an answer: Historical communities, not a person.
+- Martin Luther King Jr (×1): not an answer: A civil rights leader, not a pioneer in computing.
+- Maryland (×1): not an answer: A US state, not a person.
+- Maryland Baltimore (×1): not an answer: A US state and city, not a person.
+- Mascogos (×1): not an answer: An Afro-Seminole community, not a person.
+- Massachusetts Boston (×1): not an answer: A US state and city, not a person.
+- Mathematician (×1): not an answer: This is a profession rather than a named person.
+- Mathematicians (×1): not an answer: This is a plural profession rather than a named person.
+- Matthews (×1): not an answer: This is an ambiguous surname rather than a specific named person.
+- Maya Angelou (×1): not an answer: Maya Angelou was a poet and civil rights activist, not a computing pioneer.
+- Mayors (×1): not an answer: This is a plural title rather than a named person.
+- McCaskill-Stevens (×1): not an answer: Worta McCaskill-Stevens was an oncologist, not a computing pioneer.
+- McKinney (×1): not an answer: This is an ambiguous surname rather than a specific named person.
+- McLurkin (×1): the model's name 'James McLurkin' is already in the bank: James McLurkin is a notable Black computer scientist and roboticist.
+- McWhorter (×1): not an answer: This is an ambiguous surname not associated with a computing pioneer.
+- Medgar Evers (×1): not an answer: Medgar Evers was a civil rights activist, not a computing pioneer.
+- Medicine (×1): not an answer: This is a field of study rather than a named person.
+- Medieval Islamic (×1): not an answer: This refers to a historical period rather than a named person.
+- Melungeon (×1): not an answer: This is an ethnic group rather than a named person.
+- Membrane (×1): not an answer: This is a biological or physical structure, not a named person.
+- Merico (×1): not an answer: This is not a known Black pioneer in computing.
+- Merikins (×1): not an answer: This refers to a historical group rather than a named person.
+- Metabolism (×1): not an answer: This is a biological process rather than a named person.
+- Metropolitan areas (×1): not an answer: This is a geographic concept rather than a named person.
+- Mexico (×1): not an answer: This is a country rather than a named person.
+- Michael Jackson (×1): not an answer: Michael Jackson was a musician and entertainer, not a computing pioneer.
+- Michelle Obama (×1): not an answer: Michelle Obama is a lawyer and author, not a computing pioneer.
+- Michigan Detroit (×1): not an answer: These are place names rather than a named person.
+- Microbiologist (×1): not an answer: This is a profession rather than a named person.
+- Microsoft (×1): not an answer: This is a technology company rather than a named person.
+- Microwave (×1): not an answer: This is an appliance or wave type rather than a named person.
+- Mid-Eastern (×1): not an answer: A geographic or cultural descriptor, not a person.
+- Middle class (×1): not an answer: A socioeconomic category, not a person.
+- Migrations (×1): not an answer: A general historical or demographic concept, not a person.
+- Military (×1): not an answer: An armed forces institution, not a person.
+- Military history (×1): not an answer: A field of historical study, not a person.
+- Million Man March (×1): not an answer: A 1995 gathering in Washington, D.C., not a person.
+- Minneapolis (×1): not an answer: A city in Minnesota, not a person.
+- Mississippi (×1): not an answer: A U.S. state and river, not a person.
+- Missouri (×1): not an answer: A U.S. state, not a person.
+- Molecular biologist (×1): not an answer: A scientific profession, not a specific person.
+- Montgomery (×1): not an answer: A city name or ambiguous surname, not a named Black pioneer in computing.
+- Montgomery bus boycott (×1): not an answer: A civil rights protest event, not a person.
+- Monuments (×1): not an answer: Physical structures, not a person.
+- Moorish Science Temple of America (×1): not an answer: A religious organization, not a person.
+- Morehouse College (×1): not an answer: A historically Black college, not a person.
+- Motown (×1): not an answer: A record label and music style, not a person.
+- Movement (×1): not an answer: A general noun, not a person.
+- Muhammad Ali (×1): not an answer: A world champion boxer and activist, not a computing pioneer.
+- Multiethnic (×1): not an answer: A demographic adjective, not a person.
+- Murphy bed (×1): not an answer: A type of fold-down bed, not a person.
+- Museums (×1): not an answer: Cultural institutions, not a person.
+- Music (×1): not an answer: An art form, not a person.
+- Musical theater (×1): not an answer: A theatrical art form, not a person.
+- NAACP (×1): not an answer: A civil rights organization, not a person.
+- NACA (×1): not an answer: A U.S. federal aeronautics agency (precursor to NASA), not a person.
+- NASA (×1): not an answer: NASA is a space agency, not a person.
+- NASA spin-off technologies (×1): not an answer: This refers to technologies derived from space research, not a person.
+- NASA spinoff (×1): not an answer: This refers to a technology or publication, not a person.
+- NIH (×1): not an answer: The National Institutes of Health is a medical research agency, not a person.
+- NOAA (×1): not an answer: The National Oceanic and Atmospheric Administration is a government agency, not a person.
+- Nadir of American race relations (×1): not an answer: This is a historical period, not a person.
+- Names (×1): not an answer: This is a generic noun, not a person.
+- Nashville Student Movement (×1): not an answer: This was a civil rights organization, not an individual person.
+- Nat Turner (×1): not an answer: Nat Turner was an enslaved preacher and rebellion leader, not a pioneer in computing.
+- Nation of Islam (×1): not an answer: The Nation of Islam is a religious and political organization, not a person.
+- National Advisory Committee for Aeronautics (×1): not an answer: NACA was a federal agency, not a person.
+- National Aeronautics and Space Administration (×1): not an answer: NASA is a government agency, not a person.
+- National Baptist Convention (×1): not an answer: This is a religious organization, not a person.
+- National Black Chamber of Commerce (×1): not an answer: This is a business organization, not a person.
+- National Council of Negro Women (×1): not an answer: This is an advocacy organization, not a person.
+- National Council of Teachers of Mathematics (×1): not an answer: This is a professional organization, not a person.
+- National Heart (×1): not an answer: This is a partial organization name, not a person.
+- National Inventors Hall of Fame (×1): not an answer: This is an institution honoring inventors, not a person.
+- National Pan-Hellenic Council (×1): not an answer: This is an organization of fraternities and sororities, not a person.
+- National Science Board (×1): not an answer: This is a governing board, not a person.
+- National Urban League (×1): not an answer: This is a civil rights organization, not a person.
+- Nationalism (×1): not an answer: Nationalism is a political ideology, not a person.
+- Native American (×1): not an answer: This refers to an ethnic group, not a specific person.
+- Native Americans (×1): not an answer: This refers to an ethnic group, not a specific person.
+- Nebraska (×1): not an answer: Nebraska is a U.S. state, not a person.
+- Nebraska Omaha (×1): not an answer: A city/university location, not a person.
+- Negro Dutch (×1): not an answer: A creole language, not a person.
+- Negro National Anthem (×1): not an answer: A song, not a person.
+- Negro league baseball (×1): not an answer: Baseball leagues, not a person.
+- Neighborhoods (×1): not an answer: A generic plural noun, not a person.
+- Neighborhoods list (×1): not an answer: A generic phrase, not a person.
+- Neoabolitionism (×1): not an answer: A social movement, not a person.
+- Netherlands (×1): not an answer: A country, not a person.
+- Netherlands inventions (×1): not an answer: A topic/category, not a person.
+- Neurosurgeon (×1): not an answer: A profession, not a named person.
+- New (×1): not an answer: An adjective, not a person.
+- New Jersey (×1): not an answer: A U.S. state, not a person.
+- New Negro (×1): not an answer: A cultural movement, not a person.
+- New York (×1): not an answer: A U.S. state/city, not a person.
+- New York City (×1): not an answer: A city, not a person.
+- New York New York City (×1): not an answer: A location name, not a person.
+- New Zealand (×1): not an answer: A country, not a person.
+- New jack swing (×1): not an answer: A music genre, not a person.
+- Newspapers (×1): not an answer: A generic plural noun, not a person.
+- North Carolina (×1): not an answer: A U.S. state, not a person.
+- North Carolina Central University (×1): not an answer: A university, not a person.
+- North Carolina State University (×1): not an answer: A university, not a person.
+- North Korea (×1): not an answer: A country, not a person.
+- Notable people (×1): not an answer: A generic phrase, not a person.
+- Nuclear engineer (×1): not an answer: A profession, not a named person.
+- Nuclear scientist (×1): not an answer: A profession rather than a named person.
+- Nuwaubian (×1): not an answer: A religious group or adherent rather than a person in computing.
+- Nuwaubian Nation (×1): not an answer: A religious organization rather than a named person.
+- Oceanic and Aboriginal (×1): not an answer: A geographic and demographic descriptor rather than a person.
+- Ohio (×1): not an answer: A US state rather than a person.
+- Ohio Cleveland (×1): not an answer: A city and state rather than a person.
+- Oklahoma (×1): not an answer: A US state rather than a person.
+- Omaha (×1): not an answer: A US city rather than a person.
+- Oncology (×1): not an answer: A medical field rather than a person.
+- Ophthalmologist (×1): not an answer: A medical profession rather than a named person.
+- Oprah Winfrey (×1): not an answer: A media executive and television host, not a pioneer in computing.
+- Oregon (×1): not an answer: A US state rather than a person.
+- Organic chemistry (×1): not an answer: A scientific discipline rather than a person.
+- Orisha-Voodoo (×1): not an answer: A religious tradition rather than a person.
+- Orthodontist (×1): not an answer: A dental profession rather than a named person.
+- Outline of African diaspora (×1): not an answer: A reference outline topic rather than a person.
+- Pakistan (×1): not an answer: A country rather than a person.
+- Paleontologist (×1): not an answer: A scientific profession rather than a named person.
+- Pan-Africanism (×1): not an answer: A political and cultural movement rather than a person.
+- Partus sequitur ventrem (×1): not an answer: A legal doctrine rather than a person.
+- Patent No. 305,474 (×1): not an answer: A patent identifier rather than a named person.
+- Patriotism (×1): not an answer: An abstract concept rather than a person.
+- Paul Robeson (×1): not an answer: A singer, actor, and activist, not a pioneer in computing.
+- Pediatric (×1): not an answer: A medical adjective rather than a person.
+- Pediatrician (×1): not an answer: A medical profession rather than a named person.
+- Pee Dee Lumbee (×1): not an answer: An Indigenous tribe in South Carolina, not a person in computing.
+- Pennsylvania Philadelphia (×1): not an answer: A geographic location, not a person.
+- Percy Lavon Julian (×1): not an answer: A pioneering Black chemist, not notable in computing.
+- Ph.D (×1): not an answer: An academic degree, not a person.
+- PhD (×1): not an answer: An academic degree, not a person.
+- Pharmaceuticals (×1): not an answer: An industry, not a person.
+- Phase 2 (×1): not an answer: Not a person.
+- Philadelphia (×1): not an answer: A city, not a person.
+- Philippines (×1): not an answer: A country, not a person.
+- Physical therapist (×1): not an answer: A profession, not a person.
+- Physician (×1): not an answer: A profession, not a person.
+- Physician-scientist (×1): not an answer: A profession, not a person.
+- Physicist (×1): not an answer: A profession, not a person.
+- Physics (×1): not an answer: A scientific field, not a person.
+- Physiology (×1): not an answer: A scientific field, not a person.
+- Plantations (×1): not an answer: A type of estate, not a person.
+- Plessy v. Ferguson (×1): not an answer: A U.S. Supreme Court case, not a person.
+- Poindexter (×1): not an answer: An ambiguous surname, not a named Black pioneer in computing.
+- Political movements (×1): not an answer: A general category, not a person.
+- Politicians (×1): not an answer: A profession, not a person.
+- Populism (×1): not an answer: A political ideology, not a person.
+- Portugal (×1): not an answer: A country, not a person.
+- Portugal inventions (×1): not an answer: Not a person.
+- Post (×1): not an answer: Not a named Black pioneer in computing.
+- Post-black art (×1): not an answer: An art movement, not a person.
+- Post–civil rights era (×1): not an answer: This is a historical period, not a person.
+- Prathia Hall (×1): not an answer: Prathia Hall was a civil rights activist and theologian, not a computing pioneer.
+- Pritzker School of Medicine (×1): not an answer: This is a medical school, not a person.
+- Probability theory (×1): not an answer: This is a branch of mathematics, not a person.
+- Prosthetic (×1): not an answer: This is a medical device, not a person.
+- Proteomics (×1): not an answer: This is a field of biology, not a person.
+- Psychoanalytic (×1): not an answer: This is an adjective relating to psychoanalysis, not a person.
+- Psychologist (×1): not an answer: This is a profession, not a named person.
+- Puerto Rican (×1): not an answer: This is a demonym, not a person.
+- Puerto Ricans (×1): not an answer: This refers to a group of people, not an individual computing pioneer.
+- Quarterman (×1): not an answer: This is an ambiguous surname and not a recognized Black pioneer in computing.
+- Quilting (×1): not an answer: This is a craft, not a person.
+- Quilting Gee's Bend (×1): not an answer: This refers to a quilting tradition, not a person.
+- Quilts (×1): not an answer: These are textile objects, not a person.
+- ROM cartridge (×1): not an answer: This is a piece of hardware, not a person.
+- Radicalism (×1): not an answer: This is a political concept, not a person.
+- Ragtime (×1): not an answer: This is a musical genre, not a person.
+- Raised fist (×1): not an answer: This is a political symbol, not a person.
+- Ralph Abernathy (×1): not an answer: Ralph Abernathy was a civil rights leader, not a computing pioneer.
+- Ralph Bunche (×1): not an answer: Ralph Bunche was a political scientist and diplomat, not a computing pioneer.
+- Ramapo Mountain People (×1): not an answer: This is an ethnic group, not an individual person.
+- Rao–Blackwell theorem (×1): not an answer: This is a mathematical theorem, not a person.
+- Reconstruction Amendments (×1): not an answer: These are constitutional amendments, not a person.
+- Reconstruction era (×1): not an answer: This is a historical period, not a person.
+- Redbone (×1): not an answer: This is not a Black pioneer in computing.
+- Redbones (×1): not an answer: Redbones is a band and not a person in computing.
+- Redlining (×1): not an answer: Redlining is a discriminatory housing practice, not a person.
+- Religion (×1): not an answer: Religion is a concept, not a person.
+- Republic of New Afrika (×1): not an answer: The Republic of New Afrika is a political movement, not a person.
+- Republicans (×1): not an answer: Republicans refers to a political group, not a person.
+- Research engineer (×1): not an answer: Research engineer is a job title, not a named person.
+- Research institute (×1): not an answer: Research institute is a type of organization, not a person.
+- Rhythm and blues (×1): not an answer: Rhythm and blues is a music genre, not a person.
+- Rhythm and blues Alternative (×1): not an answer: Rhythm and blues Alternative is a music genre, not a person.
+- Rillieux (×1): not an answer: Norbert Rillieux was a chemical engineer and inventor in sugar refining, not computing.
+- Robinson (×1): not an answer: Robinson is just a surname and does not uniquely identify a Black pioneer in computing.
+- Roboticist (×1): not an answer: Roboticist is a profession, not a named person.
+- Rock (×1): not an answer: Rock is a music genre or geological material, not a person.
+- Rock / Rock and roll (×1): not an answer: Rock / Rock and roll is a music genre, not a person.
+- Rock and roll (×1): not an answer: Rock and roll is a music genre, not a person.
+- Rockville (×1): not an answer: Rockville is a place name, not a person.
+- Roman Empire (×1): not an answer: The Roman Empire is a historical state, not a person.
+- Romanian (×1): not an answer: Romanian is a nationality or language, not a person.
+- Roosevelt University (×1): not an answer: Roosevelt University is an educational institution, not a person.
+- Rosa Parks (×1): not an answer: Rosa Parks was a civil rights activist, not a computing pioneer.
+- Rosetta mission (×1): not an answer: The Rosetta mission was a spaceflight mission, not a person.
+- Rotary-blade lawn mower (×1): not an answer: A rotary-blade lawn mower is a machine, not a person.
+- Roy Wilkins (×1): not an answer: Roy Wilkins was a civil rights leader, not a computing pioneer.
+- Rutherfordium (×1): not an answer: Rutherfordium is a chemical element, not a person.
+- STEM (×1): not an answer: STEM is an acronym for academic disciplines, not a person.
+- Sagging (×1): not an answer: Sagging is a fashion practice, not a person in computing.
+- San Antonio (×1): not an answer: San Antonio is a city in Texas, not a person.
+- San Francisco (×1): not an answer: San Francisco is a city in California, not a person.
+- Sarah E. Goode (×1): not an answer: Sarah E. Goode was an inventor of a folding cabinet bed, not a pioneer in computing.
+- Schools (×1): not an answer: Schools is a plural noun for educational institutions, not a person.
+- Science and technology in the United States (×1): not an answer: This is a general topic rather than a specific person.
+- Science and technology of the United States of America (×1): not an answer: This is a general topic rather than a specific person.
+- Scotland (×1): not an answer: Scotland is a country, not a person.
+- Second (×1): not an answer: Second is an ordinal number or unit of time, not a person.
+- Self-determination (×1): not an answer: Self-determination is a political and philosophical concept, not a person.
+- Self-determination Nationalism (×1): not an answer: This is a political concept, not a person.
+- Selma to Montgomery marches (×1): not an answer: The Selma to Montgomery marches were civil rights protests, not a person.
+- Seminole (×1): not an answer: Seminole refers to a Native American people, not a person in computing.
+- Seminoles (×1): not an answer: Seminoles refers to a Native American people, not a person in computing.
+- Separate but equal (×1): not an answer: Separate but equal is a legal doctrine, not a person.
+- Separatism (×1): not an answer: Separatism is a political concept, not a person.
+- Serena Williams (×1): not an answer: Serena Williams is a professional tennis player, not a pioneer in computing.
+- Shirley Chisholm (×1): not an answer: Shirley Chisholm was a politician and educator, not a pioneer in computing.
+- Siberian (×1): not an answer: Siberian is a geographic or demographic term, not a person.
+- Sickle cell anemia (×1): not an answer: Sickle cell anemia is a genetic blood disorder, not a person.
+- Sierra Leone (×1): not an answer: Sierra Leone is a country in West Africa, not a person.
+- Silent Parade (×1): not an answer: The Silent Parade was a 1917 civil rights march, not a person.
+- Silicon retina (×1): not an answer: A silicon retina is a neuromorphic engineering device, not a person.
+- Singapore (×1): not an answer: Singapore is a country, not a person.
+- Singers (×1): not an answer: Singers is a plural occupation, not a specific person.
+- Sit-in movement (×1): not an answer: A civil rights protest tactic, not a person in computing.
+- Skiffle (×1): not an answer: A music genre, not a person in computing.
+- Skiffle Jug (×1): not an answer: A musical style, not a person in computing.
+- Slavery (×1): not an answer: A historical system, not a person in computing.
+- Slavery Treatment of slaves (×1): not an answer: A historical topic, not a person in computing.
+- Sneaker Culture (×1): not an answer: A fashion subculture, not a person in computing.
+- Socialism (×1): not an answer: A political and economic ideology, not a person in computing.
+- Sojourner Truth (×1): not an answer: An abolitionist and women's rights activist, not a computing pioneer.
+- Sorrow songs (×1): not an answer: A genre of African American religious songs, not a person in computing.
+- Soul (×1): not an answer: A music genre or concept, not a person in computing.
+- Soul Motown (×1): not an answer: A music genre and record label, not a person in computing.
+- Soul food (×1): not an answer: A cuisine, not a person in computing.
+- South Africa (×1): not an answer: A country, not a person in computing.
+- South Carolina (×1): not an answer: A U.S. state, not a person in computing.
+- South Dakota (×1): not an answer: A U.S. state, not a person in computing.
+- South Korea (×1): not an answer: A country, not a person in computing.
+- Southern (×1): not an answer: A geographic adjective, not a person in computing.
+- Southern Christian Leadership Conference (×1): not an answer: A civil rights organization, not a person in computing.
+- Southwestern (×1): not an answer: A geographic adjective, not a person in computing.
+- Spingarn Medal (×1): not an answer: An NAACP award, not a person in computing.
+- Spingarn Medal winners (×1): not an answer: A category of award recipients, not a specific person in computing.
+- Spirituals (×1): not an answer: A genre of religious songs, not a person in computing.
+- Sports (×1): not an answer: A category of athletic activities, not a person in computing.
+- Sports firsts (×1): not an answer: A category of athletic milestones, not a person in computing.
+- Sportspeople (×1): not an answer: A category of athletes, not a specific person in computing.
+- Spurious inventions (×1): not an answer: This is a general phrase, not a Black pioneer in computing.
+- Staphylococcus aureus (×1): not an answer: This is a bacterium, not a person.
+- States and territories (×1): not an answer: This is a general category, not a person.
+- Stepping (×1): not an answer: This is a dance/cultural practice or general term, not a person.
+- Stereotype threat (×1): not an answer: This is a psychological concept, not a person.
+- Stereotypes (×1): not an answer: This is a concept, not a person.
+- Street sweeper (×1): not an answer: This is an occupation or vehicle, not a person.
+- Streetwear (×1): not an answer: This is a fashion style, not a person.
+- Streptococcus pneumoniae (×1): not an answer: This is a bacterium, not a person.
+- Student Nonviolent Coordinating Committee (×1): not an answer: This is a civil rights organization, not a person.
+- Studies (×1): not an answer: This is a general noun, not a person.
+- Sub-Saharan African (×1): not an answer: This is a geographic or demographic descriptor, not a specific person.
+- Sub-communities (×1): not an answer: This is a general noun, not a person.
+- Super Soaker (×1): not an answer: This is a water gun brand, not a person.
+- Surgical technician (×1): not an answer: This is an occupation, not a person.
+- Survivor (×1): not an answer: This is a general noun or media title, not a person.
+- Switzerland (×1): not an answer: This is a country, not a person.
+- TATB (×1): not an answer: This is a chemical compound, not a person.
+- Tagging (×1): not an answer: This is an activity or computing concept, not a person.
+- Tallahassee (×1): not an answer: This is a city, not a person.
+- Techno (×1): not an answer: This is a music genre, not a person.
+- Techno Detroit (×1): not an answer: This refers to a music scene/genre, not a person.
+- Technological and industrial history (×1): not an answer: This is a historical topic, not a person.
+- Technological and industrial history of the United States (×1): not an answer: This is a historical topic, not a person.
+- Tennessee (×1): not an answer: This is a U.S. state, not a person.
+- Texas (×1): not an answer: Texas is a U.S. state, not a person.
+- Texas Austin (×1): not an answer: Refers to the University of Texas at Austin or the city, not a person.
+- Thailand (×1): not an answer: Thailand is a country, not a person.
+- The Black Inventor Online Museum (×1): not an answer: This is a website/online museum, not a person.
+- The Faces of Science (×1): not an answer: This is a website/project profiling scientists, not a person.
+- The Lunar Module Eagle ascending from the Moon in July 1969 (×1): not an answer: This is a description of a historical event/photograph, not a person.
+- The Negro Motorist Green Book (×1): not an answer: This is a historical travel guidebook, not a person.
+- Theologies (×1): not an answer: Theologies is a plural noun referring to religious studies, not a person.
+- Theoretical physicist (×1): not an answer: This is a profession/title, not a named person.
+- This article is part of a series on the (×1): not an answer: This is Wikipedia template boilerplate, not a person.
+- This list may not reflect recent changes (×1): not an answer: This is Wikipedia template boilerplate, not a person.
+- Thurgood Marshall (×1): not an answer: Thurgood Marshall was a U.S. Supreme Court Justice, not a computing pioneer.
+- Thurgood Marshall College Fund (×1): not an answer: This is an educational nonprofit organization, not a person.
+- Tidal Basin (×1): not an answer: The Tidal Basin is a reservoir in Washington, D.C., not a person.
+- Tidewater (×1): not an answer: Tidewater is a geographic region, not a person.
+- Timeline (×1): not an answer: Timeline is a generic term, not a person.
+- Timeline of United States discoveries (×1): not an answer: This is a Wikipedia article title, not a person.
+- Timeline of United States inventions (×1): not an answer: This is a Wikipedia article title, not a person.
+- Toni Morrison (×1): not an answer: Toni Morrison was a Nobel Prize-winning novelist, not a computing pioneer.
+- Top List of Black Inventions That Changed The World (×1): not an answer: This is an article or list title, not a person.
+- TransAfrica (×1): not an answer: TransAfrica is an advocacy organization, not a person.
+- Treatment of slaves (×1): not an answer: This is a historical topic, not a person.
+- Trinidad and Tobago (×1): not an answer: Trinidad and Tobago is a country, not a person.
+- Trinity College (×1): not an answer: Trinity College is an educational institution, not a person.
+- Tulsa race massacre (×1): not an answer: The Tulsa race massacre was a historical event, not a person.
+- Tutnese (×1): not an answer: Tutnese is a language game/argot, not a person.
+- U.S. cities with large populations (×1): not an answer: This is a demographic list/category, not a person.
+- U.S. cities with large populations 2000 majorities (×1): not an answer: This is a demographic list/category, not a person.
+- UK English (×1): not an answer: UK English is a language variety, not a person.
+- UNCF (×1): not an answer: UNCF is an organization (United Negro College Fund), not a person.
+- US African-American (×1): not an answer: This is a demographic group/category, not a person.
+- US cabinet members (×1): not an answer: This is a political office/category, not a person.
+- US representatives (×1): not an answer: This is a political office/category, not a person.
+- US senators (×1): not an answer: This is a political office/category, not a person.
+- US state firsts (×1): not an answer: This is a category/list of historical milestones, not a person.
+- Underground Railroad (×1): not an answer: The Underground Railroad was a historical network, not a person.
+- Underground Railroad Quilts (×1): not an answer: This refers to historical textiles/folklore, not a person.
+- United Negro College Fund (×1): not an answer: The United Negro College Fund is an organization, not a person.
+- United States National Arboretum (×1): not an answer: This is a botanical institution, not a person.
+- United States Patent and Trademark Office (×1): not an answer: This is a government agency, not a person.
+- United States inventions before 1890 (×1): not an answer: This is a historical category/list, not a person.
+- United States patent law (×1): not an answer: This is a legal topic, not a person.
+- United States portal (×1): not an answer: This is a Wikipedia portal, not a person.
+- University Hospitals (×1): not an answer: University Hospitals is a health system, not a person.
+- University of California (×1): not an answer: The University of California is a university system, not a person.
+- University of Chicago (×1): not an answer: The University of Chicago is a university, not a person.
+- Upper class (×1): not an answer: Upper class is a social class, not a person.
+- Utah (×1): not an answer: Utah is a U.S. state, not a person.
+- Valerino (×1): not an answer: Valerino is not a known Black pioneer in computing.
+- Vanderbilt University (×1): not an answer: Vanderbilt University is a university, not a person.
+- Vanderbilt University School of Medicine (×1): not an answer: It is a medical school, not a person.
+- Victor Glover (×1): not an answer: He is a NASA astronaut and naval aviator, not a computing pioneer.
+- Virginia (×1): not an answer: It is a US state, not a person.
+- Visual artists (×1): not an answer: It is a general category of people, not a named individual.
+- Vitamin D (×1): not an answer: It is a nutrient, not a person.
+- Voice over IP (×1): not an answer: It is a communications technology, not a person.
+- Voodoo Revival (×1): not an answer: It is not a person.
+- Voting Rights Act of 1965 (×1): not an answer: It is a piece of US legislation, not a person.
+- W. E. B. Du Bois (×1): not an answer: He was a sociologist and civil rights activist, not a computing pioneer.
+- Washington (×1): not an answer: It is a place name or bare surname, not a specific computing pioneer.
+- Wattstax (×1): not an answer: It is a 1972 concert and documentary film, not a person.
+- West Virginia (×1): not an answer: It is a US state, not a person.
+- Whitehurst Freeway (×1): not an answer: It is a highway in Washington, D.C., not a person.
+- Whitney Young (×1): not an answer: He was a civil rights leader, not a computing pioneer.
+- William Procter Prize for Scientific Achievement (×1): not an answer: It is a scientific award, not a person.
+- Williams (×1): not an answer: It is only a surname, not a specific named person.
+- Winkfield (×1): not an answer: It is only a surname, not a specific computing pioneer.
+- Wireless communications (×1): not an answer: It is a field of technology, not a person.
+- Women in computer science (×1): not an answer: It is a topic or category, not a named individual.
+- Women's suffrage movement (×1): not an answer: It is a historical movement, not a person.
+- Worldwide (×1): not an answer: It is a general word, not a person.
+- Worldwide Killed by their own invention (×1): not an answer: It is a category or list title, not a person.
+- Writers (×1): not an answer: It is a general occupation, not a named individual.
+- X-ray spectrometer (×1): not an answer: It is a scientific instrument, not a person.
+- Xerox PARC (×1): not an answer: It is a research center, not a person.
+- Yale University (×1): not an answer: A university, not a person.
+- Yankee ingenuity (×1): not an answer: A cultural phrase, not a person.
+- Year (×1): not an answer: A unit of time, not a person.
+- Yoruba (×1): not an answer: An ethnic group and language, not a person.
+- Zachary Taylor (×1): not an answer: The 12th U.S. President, not a Black pioneer in computing.
+- Zoologist (×1): not an answer: A profession, not a named person.
+- Zoot suit (×1): not an answer: A style of clothing, not a person.
+- Zydeco (×1): not an answer: A music genre, not a person.
+- a series (×1): not an answer: A generic phrase, not a person.
+- abolitionist (×1): not an answer: A historical role, not a named person.
+- academic administrator (×1): not an answer: A profession, not a named person.
+- adjustable sanitary belt (×1): not an answer: An invention, not a person.
+- administrator (×1): not an answer: A profession, not a named person.
+- aerospace engineer (×1): not an answer: A profession, not a named person.
+- aerospace engineering (×1): not an answer: An engineering field, not a person.
+- after 1991 (×1): not an answer: A time reference, not a person.
+- air conditioning (×1): not an answer: A technology, not a person.
+- algebraic topology (×1): not an answer: A branch of mathematics, not a person.
+- algorithmic bias (×1): not an answer: A computing concept, not a person.
+- almanacs (×1): not an answer: A type of publication, not a person.
+- anatomy (×1): not an answer: A branch of biology, not a person.
+- angiogenesis (×1): not an answer: A biological process, not a person.
+- anthropologist (×1): not an answer: A profession, not a named person.
+- application security (×1): not an answer: A computing field, not a person.
+- applications of mathematics (×1): not an answer: A topic, not a person.
+- applied mathematician (×1): not an answer: A profession or role, not a named person.
+- applied mathematics (×1): not an answer: An academic field, not a named person.
+- arsenic (×1): not an answer: A chemical element, not a named person.
+- artificial intelligence (×1): not an answer: A field of computing, not a named person.
+- artificial organs (×1): not an answer: A biomedical topic, not a named person.
+- associate professor (×1): not an answer: An academic title, not a named person.
+- astrobiologist (×1): not an answer: A profession, not a named person.
+- astrochemist (×1): not an answer: A profession, not a named person.
+- astrochemistry (×1): not an answer: A scientific field, not a named person.
+- astronaut (×1): not an answer: A profession, not a named person.
+- astronomer (×1): not an answer: A profession, not a named person.
+- astronomy (×1): not an answer: A scientific field, not a named person.
+- astrophysicist (×1): not an answer: A profession, not a named person.
+- astrophysics (×1): not an answer: A scientific field, not a named person.
+- attosecond (×1): not an answer: A unit of time, not a named person.
+- automation (×1): not an answer: A technology or concept, not a named person.
+- automotive designer (×1): not an answer: A profession, not a named person.
+- autonomous transportation (×1): not an answer: A technology field, not a named person.
+- bacteriologist (×1): not an answer: A profession, not a named person.
+- bash (×1): not an answer: A Unix shell, not a named person.
+- before 1890 (×1): not an answer: A time period, not a named person.
+- behavioral scientist (×1): not an answer: A profession, not a named person.
+- biochemist (×1): not an answer: A profession, not a named person.
+- biochemistry (×1): not an answer: A scientific field, not a named person.
+- bioengineering (×1): not an answer: A scientific field, not a named person.
+- biologist (×1): not an answer: A profession, not a named person.
+- biology (×1): not an answer: A scientific field, not a named person.
+- bioluminescence (×1): not an answer: A biological phenomenon, not a named person.
+- biomechanical engineer (×1): not an answer: A profession, not a named person.
+- biomechanics (×1): not an answer: A scientific field, not a named person.
+- biomedical (×1): not an answer: An adjective/field, not a named person.
+- biomedical engineer (×1): not an answer: A profession, not a named person.
+- biomedical engineering (×1): not an answer: An engineering field, not a named person.
+- biophysicist (×1): not an answer: A profession, not a named person.
+- biostatistician (×1): not an answer: A profession, not a named person.
+- biostatistics (×1): not an answer: A scientific field, not a named person.
+- biotechnology (×1): not an answer: A technological field, not a named person.
+- birder (×1): not an answer: A hobbyist/activity, not a named person.
+- birth control pills (×1): not an answer: A medication, not a named person.
+- black holes (×1): not an answer: Astronomical objects, not a named person.
+- blacksmith (×1): not an answer: A profession, not a named person.
+- botanist (×1): not an answer: A profession, not a named person.
+- brooms (×1): not an answer: Household objects, not a named person.
+- business consultant (×1): not an answer: A profession, not a named person.
+- cancer biology (×1): not an answer: A scientific field, not a named person.
+- cancer drug discovery (×1): not an answer: A research area, not a named person.
+- cancer prevention (×1): not an answer: A medical field/practice, not a named person.
+- cancer researcher (×1): not an answer: A profession, not a named person.
+- cannabis (×1): not an answer: A plant, not a named person.
+- carbon dioxide (×1): not an answer: A chemical compound, not a named person.
+- carcinogenesis (×1): not an answer: A biological process of cancer formation, not a person.
+- cardiovascular disease (×1): not an answer: A medical condition, not a person.
+- carpenter (×1): not an answer: A trade or occupation, not a named person.
+- cataract (×1): not an answer: A medical condition of the eye, not a person.
+- cataracts (×1): not an answer: A medical condition of the eye, not a person.
+- chaulmoogra (×1): not an answer: A tree and medicinal oil, not a person.
+- chef (×1): not an answer: An occupation, not a named person.
+- chemical engineer (×1): not an answer: A profession, not a named person.
+- chemical engineering (×1): not an answer: An engineering discipline, not a person.
+- chemical synthesis (×1): not an answer: A chemical process, not a person.
+- chemist (×1): not an answer: A profession, not a named person.
+- chemistry (×1): not an answer: A scientific discipline, not a person.
+- chemotherapy (×1): not an answer: A medical treatment, not a person.
+- chief executive officer (×1): not an answer: A corporate title, not a named person.
+- chromatin (×1): not an answer: A biological substance in cells, not a person.
+- citation needed (×1): not an answer: A Wikipedia editorial tag, not a person.
+- civil rights activist (×1): not an answer: A role or description, not a named person.
+- clinical psychologist (×1): not an answer: A profession, not a named person.
+- clinical trials (×1): not an answer: Medical research studies, not a person.
+- coding theory (×1): not an answer: A mathematical and computer science field, not a person.
+- colloidal (×1): not an answer: A chemical/physical adjective, not a person.
+- combinatorics (×1): not an answer: A branch of mathematics, not a person.
+- commutative algebra (×1): not an answer: A branch of mathematics, not a person.
+- commutative ring theory (×1): not an answer: A branch of mathematics, not a person.
+- comorbidities (×1): not an answer: A medical term for co-occurring conditions, not a person.
+- computational biologist (×1): not an answer: A profession/role, not a named person.
+- computational biology (×1): not an answer: An academic field, not a named person.
+- computational fluid dynamics (×1): not an answer: A scientific/engineering field, not a named person.
+- computer engineer (×1): not an answer: A profession/role, not a named person.
+- computer engineering (×1): not an answer: An academic/engineering field, not a named person.
+- computer processor (×1): not an answer: A hardware component, not a named person.
+- computer programmer (×1): not an answer: A profession/role, not a named person.
+- computer science (×1): not an answer: An academic field, not a named person.
+- computer scientist (×1): not an answer: A profession/role, not a named person.
+- computer security (×1): not an answer: A computing subfield, not a named person.
+- coprolites (×1): not an answer: Fossilized feces, not a named person.
+- corticosteroids (×1): not an answer: A class of steroid hormones, not a named person.
+- cortisone (×1): not an answer: A steroid hormone, not a named person.
+- cosmology (×1): not an answer: A branch of astronomy/physics, not a named person.
+- craniopagus twins (×1): not an answer: A medical term for conjoined twins, not a named person.
+- creole language (×1): not an answer: A linguistic category, not a named person.
+- cryovolcanic (×1): not an answer: A planetary geology adjective, not a named person.
+- culture (×1): not an answer: A general concept, not a named person.
+- data mining (×1): not an answer: A computing field/technique, not a named person.
+- data science (×1): not an answer: An academic/professional field, not a named person.
+- developmental biologist (×1): not an answer: A profession/role, not a named person.
+- developmental psychologist (×1): not an answer: A profession/role, not a named person.
+- developmental psychology (×1): not an answer: An academic field, not a named person.
+- diabetes (×1): not an answer: A medical condition, not a named person.
+- diffeomorphisms (×1): not an answer: A mathematical concept, not a named person.
+- differential geometry (×1): not an answer: This is a mathematical field, not a named Black pioneer in computing.
+- discoveries (×1): not an answer: This is a generic noun, not a named Black pioneer in computing.
+- disease monitoring (×1): not an answer: This is a public health activity, not a named Black pioneer in computing.
+- doctorate (×1): not an answer: This is an academic degree, not a named Black pioneer in computing.
+- drugs (×1): not an answer: This is a generic noun, not a named Black pioneer in computing.
+- dynamic list (×1): not an answer: This is a generic term, not a named Black pioneer in computing.
+- dynamical systems (×1): not an answer: This is a mathematical field, not a named Black pioneer in computing.
+- economics (×1): not an answer: This is an academic discipline, not a named Black pioneer in computing.
+- editing the page (×1): not an answer: This is a Wikipedia interface phrase, not a named Black pioneer in computing.
+- educator (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- electrical engineer (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- electrical engineering (×1): not an answer: This is an engineering field, not a named Black pioneer in computing.
+- electronics engineer (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- elevator (×1): not an answer: This is a mechanical device, not a named Black pioneer in computing.
+- elliptical galaxies (×1): not an answer: This is an astronomical term, not a named Black pioneer in computing.
+- endocrine (×1): not an answer: This is a biological term, not a named Black pioneer in computing.
+- engineer (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- engineering education (×1): not an answer: This is an academic field, not a named Black pioneer in computing.
+- entomologist (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- entrepreneur (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- environmental engineer (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- environmental engineering (×1): not an answer: This is an engineering field, not a named Black pioneer in computing.
+- environmental health sciences (×1): not an answer: This is an academic field, not a named Black pioneer in computing.
+- ephemerides (×1): not an answer: This is an astronomical term, not a named Black pioneer in computing.
+- epidemiologist (×1): not an answer: This is a profession, not a named Black pioneer in computing.
+- epidemiology (×1): not an answer: Epidemiology is a scientific field, not a named person.
+- eponyms (×1): not an answer: Eponyms are words named after people, not a person.
+- estimators (×1): not an answer: Estimators are statistical functions, not a person.
+- evolutionary biologist (×1): not an answer: This is a profession, not a named individual.
+- evolutionary biology (×1): not an answer: Evolutionary biology is a scientific discipline, not a person.
+- excerpt (×1): not an answer: An excerpt is a passage from a text, not a person.
+- exclusive runway contract (×1): not an answer: This is a modeling industry term, not a person.
+- experimental psychologist (×1): not an answer: This is a profession, not a named individual.
+- explorations (×1): not an answer: Explorations is a general noun, not a person.
+- faculae (×1): not an answer: Faculae are bright spots on the Sun, not a person.
+- female computers (×1): not an answer: This refers to a group of people rather than a named individual.
+- fiber optic (×1): not an answer: Fiber optic is a technology, not a person.
+- filament (×1): not an answer: A filament is a physical component, not a person.
+- filmmaker (×1): not an answer: This is a profession, not a named individual.
+- fire extinguisher (×1): not an answer: A fire extinguisher is a safety device, not a person.
+- fire safe (×1): not an answer: A fire safe is a protective container, not a person.
+- fluid mechanics (×1): not an answer: Fluid mechanics is a branch of physics, not a person.
+- fluorine-19 (×1): not an answer: Fluorine-19 is a chemical isotope, not a person.
+- foil electret microphone (×1): not an answer: This is an invention, not a person.
+- food science (×1): not an answer: Food science is an academic discipline, not a person.
+- forensic scientist (×1): not an answer: This is a profession, not a named individual.
+- functional analysis (×1): not an answer: Functional analysis is a branch of mathematics, not a person.
+- fungi (×1): not an answer: Fungi are biological organisms, not a person.
+- gas mask (×1): not an answer: A gas mask is a piece of protective equipment, not a person.
+- gastroenterologist (×1): not an answer: This is a medical profession, not a named individual.
+- gene regulation (×1): not an answer: A biological process, not a person.
+- geneticist (×1): not an answer: A profession, not a named person.
+- genome (×1): not an answer: A biological term, not a person.
+- geologist (×1): not an answer: A profession, not a named person.
+- geology (×1): not an answer: A scientific field, not a person.
+- geomicrobiologist (×1): not an answer: A profession, not a named person.
+- geophysicist (×1): not an answer: A profession, not a named person.
+- geophysics (×1): not an answer: A scientific field, not a person.
+- geoscience (×1): not an answer: A scientific field, not a person.
+- geriatrician (×1): not an answer: A medical profession, not a named person.
+- gigahertz (×1): not an answer: A unit of frequency, not a person.
+- golf tee (×1): not an answer: An object, not a person.
+- government official (×1): not an answer: An occupation, not a named person.
+- graph theory (×1): not an answer: A mathematical field, not a person.
+- gravitational lensing (×1): not an answer: An astrophysical phenomenon, not a person.
+- hairbrush (×1): not an answer: An object, not a person.
+- health disparities (×1): not an answer: A public health concept, not a person.
+- health sciences (×1): not an answer: An academic field, not a person.
+- hematologist (×1): not an answer: A medical profession, not a named person.
+- herpes zoster virus (×1): not an answer: A virus, not a person.
+- herpetologist (×1): not an answer: A profession, not a named person.
+- histological chemist (×1): not an answer: A profession, not a named person.
+- honey bees (×1): not an answer: Insects, not a person.
+- horseshoe (×1): not an answer: An object, not a person.
+- hospital administrator (×1): not an answer: An occupation, not a named person.
+- hot comb (×1): not an answer: A hair-styling invention, not a named person.
+- human computer (×1): not an answer: A job role rather than a named individual.
+- human computer interaction (×1): not an answer: An academic field, not a named person.
+- human factors (×1): not an answer: A field of study, not a named person.
+- human genetics (×1): not an answer: A scientific field, not a named person.
+- human-centered (×1): not an answer: An adjective, not a named person.
+- human-centered design (×1): not an answer: A design discipline, not a named person.
+- hydrodynamics (×1): not an answer: A branch of physics, not a named person.
+- illusion transmitter (×1): not an answer: An optical invention, not a named person.
+- image processing (×1): not an answer: A computing field, not a named person.
+- immunologist (×1): not an answer: A profession, not a named person.
+- immunology (×1): not an answer: A medical field, not a named person.
+- implementation scientist (×1): not an answer: A profession, not a named person.
+- in STEM fields (×1): not an answer: A descriptive phrase, not a named person.
+- in computer science (×1): not an answer: A descriptive phrase, not a named person.
+- in medicine (×1): not an answer: A descriptive phrase, not a named person.
+- infectious disease specialist (×1): not an answer: A medical profession, not a named person.
+- informatics (×1): not an answer: An academic field, not a named person.
+- information scientist (×1): not an answer: A profession, not a named person.
+- information theory (×1): not an answer: A mathematical field, not a named person.
+- inventions (×1): not an answer: A plural noun, not a named person.
+- inventor (×1): not an answer: A general role, not a named person.
+- jellyfish (×1): not an answer: A marine animal, not a named person.
+- laser (×1): not an answer: An optical device, not a named person.
+- laser physicist (×1): not an answer: A profession, not a named person.
+- laser physics (×1): not an answer: This is a field of physics, not a named person.
+- laser surgery (×1): not an answer: This is a medical procedure, not a named person.
+- lead poisoning thesis (×1): not an answer: This is a topic or document, not a named person.
+- limnologist (×1): not an answer: This is a profession, not a named person.
+- list (×1): not an answer: This is a general noun or data structure, not a named person.
+- literary scholar (×1): not an answer: This is a profession, not a named person.
+- liver support systems (×1): not an answer: This is a medical technology, not a named person.
+- malaria (×1): not an answer: This is a disease, not a named person.
+- marine biologist (×1): not an answer: This is a profession, not a named person.
+- marine science (×1): not an answer: This is an academic field, not a named person.
+- materia medica (×1): not an answer: This is a medical subject or text, not a named person.
+- material science (×1): not an answer: This is an academic field, not a named person.
+- materials science (×1): not an answer: This is an academic field, not a named person.
+- mathematical biology (×1): not an answer: This is an academic field, not a named person.
+- mathematical epidemiology (×1): not an answer: This is an academic field, not a named person.
+- mathematical physics (×1): not an answer: This is an academic field, not a named person.
+- mathematical visualization (×1): not an answer: This is a research topic, not a named person.
+- mathematician (×1): not an answer: This is a profession, not a named person.
+- mathematics (×1): not an answer: This is an academic discipline, not a named person.
+- mathematics education (×1): not an answer: This is an academic field, not a named person.
+- mathematics educator (×1): not an answer: This is a profession, not a named person.
+- matrices (×1): not an answer: This is a mathematical concept, not a named person.
+- matroids (×1): not an answer: This is a mathematical concept, not a named person.
+- mechanical engineering (×1): not an answer: This is an engineering discipline, not a named person.
+- media depictions (×1): not an answer: This is a general topic, not a named person.
+- medical physicist (×1): not an answer: A profession/field of study, not a named person.
+- medical researcher (×1): not an answer: A profession, not a named person.
+- medicine (×1): not an answer: A field of study and practice, not a named person.
+- mental health (×1): not an answer: A health topic/field, not a named person.
+- metastasis (×1): not an answer: A biological process, not a named person.
+- meteorology (×1): not an answer: A scientific field, not a named person.
+- methotrexate (×1): not an answer: A medication, not a named person.
+- methylation (×1): not an answer: A biochemical process, not a named person.
+- microbiologist (×1): not an answer: A profession, not a named person.
+- micropaleontology (×1): not an answer: A scientific field, not a named person.
+- military history (×1): not an answer: A field of study, not a named person.
+- minorities (×1): not an answer: A general demographic term, not a named person.
+- molecular biology (×1): not an answer: A scientific field, not a named person.
+- molecular research (×1): not an answer: A research area, not a named person.
+- multilayer (×1): not an answer: A general descriptive term, not a named person.
+- multiple discoveries (×1): not an answer: A sociological/scientific concept, not a named person.
+- mycologist (×1): not an answer: A profession, not a named person.
+- nanoparticles (×1): not an answer: A class of microscopic particles, not a named person.
+- natural science (×1): not an answer: A branch of science, not a named person.
+- naturalist (×1): not an answer: A profession/role, not a named person.
+- neurobiology (×1): not an answer: A scientific field, not a named person.
+- neurofeedback (×1): not an answer: A biofeedback technique, not a named person.
+- neurologist (×1): not an answer: A medical profession, not a named person.
+- neurology (×1): not an answer: A medical field, not a named person.
+- neuropsychologist (×1): not an answer: A profession, not a named person.
+- neuroscience (×1): not an answer: A scientific field, not a Black pioneer in computing.
+- neuroscientist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- neurosurgeon (×1): not an answer: A medical profession, not a named Black pioneer in computing.
+- neurosurgery (×1): not an answer: A medical specialty, not a Black pioneer in computing.
+- non-diffusing subcategory (×1): not an answer: A mathematical concept, not a Black pioneer in computing.
+- noncommutative rings (×1): not an answer: A mathematical concept, not a Black pioneer in computing.
+- normal incidence (×1): not an answer: A physics and optics concept, not a Black pioneer in computing.
+- nuclear engineer (×1): not an answer: A profession, not a named Black pioneer in computing.
+- nuclear fallout (×1): not an answer: A physical phenomenon, not a Black pioneer in computing.
+- nuclear magnetic resonance (×1): not an answer: A physical phenomenon, not a Black pioneer in computing.
+- nuclear magnetic resonance spectroscopy (×1): not an answer: An analytical technique, not a Black pioneer in computing.
+- nuclear physicist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- nuclear scientist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- numerical partial differential equations (×1): not an answer: A mathematical field, not a Black pioneer in computing.
+- nurse (×1): not an answer: A profession, not a named Black pioneer in computing.
+- nutritionist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- oceanographer (×1): not an answer: A profession, not a named Black pioneer in computing.
+- oncologist (×1): not an answer: A medical profession, not a named Black pioneer in computing.
+- oncology (×1): not an answer: A medical specialty, not a Black pioneer in computing.
+- online banking (×1): not an answer: A financial service, not a Black pioneer in computing.
+- open science (×1): not an answer: A scientific movement, not a Black pioneer in computing.
+- operations researcher (×1): not an answer: A profession, not a named Black pioneer in computing.
+- ophthalmologist (×1): not an answer: A medical profession, not a named Black pioneer in computing.
+- organic chemistry (×1): not an answer: A scientific field, not a Black pioneer in computing.
+- organic medicinal chemist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- organizational scholar (×1): not an answer: A generic academic role, not a named Black pioneer in computing.
+- ornithologist (×1): not an answer: A profession studying birds, not a named Black pioneer in computing.
+- paleontologist (×1): not an answer: A profession studying fossils, not a named Black pioneer in computing.
+- paper science (×1): not an answer: An academic/industrial field, not a named Black pioneer in computing.
+- pathogenesis (×1): not an answer: A biological process, not a named Black pioneer in computing.
+- peanut (×1): not an answer: A legume/food, not a named Black pioneer in computing.
+- pediatrician (×1): not an answer: A medical profession, not a named Black pioneer in computing.
+- periodical cicadas (×1): not an answer: A group of insects, not a named Black pioneer in computing.
+- person of color (×1): not an answer: A general demographic descriptor, not a named Black pioneer in computing.
+- pharmacy (×1): not an answer: A healthcare field or place, not a named Black pioneer in computing.
+- philanthropist (×1): not an answer: A generic role, not a named Black pioneer in computing.
+- phylogenomics (×1): not an answer: A scientific field, not a named Black pioneer in computing.
+- physician (×1): not an answer: A medical profession, not a named Black pioneer in computing.
+- physician-scientist (×1): not an answer: A medical/research role, not a named Black pioneer in computing.
+- physicist (×1): not an answer: A scientific profession, not a named Black pioneer in computing.
+- physics (×1): not an answer: A scientific discipline, not a named Black pioneer in computing.
+- physiology (×1): not an answer: A biological discipline, not a named Black pioneer in computing.
+- physostigmine (×1): not an answer: A chemical compound, not a named Black pioneer in computing.
+- planetary geologist (×1): not an answer: A scientific profession, not a named Black pioneer in computing.
+- planetary science (×1): not an answer: A scientific field, not a named Black pioneer in computing.
+- planetary scientist (×1): not an answer: A scientific profession, not a named Black pioneer in computing.
+- plant sterols (×1): not an answer: Chemical compounds found in plants, not a named Black pioneer in computing.
+- plutonium (×1): not an answer: A chemical element, not a named Black pioneer in computing.
+- professor (×1): not an answer: An academic title, not a named Black pioneer in computing.
+- progesterone (×1): not an answer: A hormone, not a named Black pioneer in computing.
+- program manager (×1): not an answer: A generic job title, not a named Black pioneer in computing.
+- provost (×1): not an answer: A generic academic title, not a named Black pioneer in computing.
+- psychoanalyst (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- psychophysiologist (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- psychotherapist (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- public access (×1): not an answer: A general concept, not a named Black pioneer in computing.
+- quantitative biology (×1): not an answer: An academic field, not a named Black pioneer in computing.
+- quantum optics (×1): not an answer: A physics subfield, not a named Black pioneer in computing.
+- radiation oncologist (×1): not an answer: A generic medical profession, not a named Black pioneer in computing.
+- radiation poisoning (×1): not an answer: A medical condition, not a named Black pioneer in computing.
+- radio astronomer (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- railroad worker (×1): not an answer: A generic occupation, not a named Black pioneer in computing.
+- reliable sources (×1): not an answer: A general concept, not a named Black pioneer in computing.
+- research (×1): not an answer: A general activity, not a named Black pioneer in computing.
+- research scientist (×1): not an answer: A generic job title, not a named Black pioneer in computing.
+- roboticist (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- robotics (×1): not an answer: A field of engineering, not a named Black pioneer in computing.
+- rocket scientist (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- satellite geodesy models (×1): not an answer: A scientific topic, not a named Black pioneer in computing.
+- schooling fish (×1): not an answer: A biological phenomenon, not a named Black pioneer in computing.
+- science (×1): not an answer: A broad discipline, not a named Black pioneer in computing.
+- science communicator (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- scientist (×1): not an answer: A generic profession, not a named Black pioneer in computing.
+- sickle cell (×1): not an answer: A medical condition, not a named Black pioneer in computing.
+- sickle cell anemia (×1): not an answer: A medical condition, not a named Black pioneer in computing.
+- sickle cell disease (×1): not an answer: A genetic blood disorder, not a Black pioneer in computing.
+- smoke hood (×1): not an answer: A safety device, not a Black pioneer in computing.
+- social context (×1): not an answer: A sociological concept, not a Black pioneer in computing.
+- social entrepreneur (×1): not an answer: A profession or role, not a named Black pioneer in computing.
+- social psychologist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- social scientist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- sociologist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- software (×1): not an answer: Computer programs in general, not a Black pioneer in computing.
+- software engineer (×1): not an answer: A profession, not a named Black pioneer in computing.
+- solar corona (×1): not an answer: The outermost part of the Sun's atmosphere, not a Black pioneer in computing.
+- solid acid fuel cells (×1): not an answer: A type of fuel cell technology, not a Black pioneer in computing.
+- solid mechanics (×1): not an answer: A branch of continuum mechanics, not a Black pioneer in computing.
+- space scientist (×1): not an answer: A profession, not a named Black pioneer in computing.
+- spatial statistics (×1): not an answer: A field of statistics, not a Black pioneer in computing.
+- speech recognition (×1): not an answer: A computing subfield and technology, not a Black pioneer in computing.
+- statistician (×1): not an answer: A profession, not a named Black pioneer in computing.
+- steroids (×1): not an answer: A class of organic compounds, not a Black pioneer in computing.
+- stigmasterol (×1): not an answer: A plant sterol compound, not a Black pioneer in computing.
+- stoops (×1): not an answer: Architectural steps or a generic plural noun, not a Black pioneer in computing.
+- subgenres (×1): not an answer: A generic classification term, not a Black pioneer in computing.
+- substance abuse (×1): not an answer: A medical and social issue, not a Black pioneer in computing.
+- sunspot (×1): not an answer: A solar phenomenon, not a Black pioneer in computing.
+- supercritical fluid extraction (×1): not an answer: A chemical separation process, not a Black pioneer in computing.
+- supergravity (×1): not an answer: A theoretical physics framework, not a Black pioneer in computing.
+- superstring theory (×1): not an answer: A theoretical physics framework, not a Black pioneer in computing.
+- supersymmetry (×1): not an answer: A theoretical physics concept, not a person.
+- surveyor (×1): not an answer: A generic profession, not a named person.
+- sustainability (×1): not an answer: A concept, not a person.
+- symplectomorphisms (×1): not an answer: A mathematical term, not a person.
+- synthetic (×1): not an answer: An adjective, not a person.
+- taphonomist (×1): not an answer: A generic profession, not a named person.
+- technologist (×1): not an answer: A generic profession, not a named person.
+- technology policy (×1): not an answer: A policy field, not a person.
+- telescopes (×1): not an answer: Optical instruments, not a person.
+- tennessine (×1): not an answer: A chemical element, not a person.
+- testosterone (×1): not an answer: A hormone, not a person.
+- the original (×1): not an answer: A generic phrase, not a named person.
+- theoretical astrophysicist (×1): not an answer: A generic profession, not a named person.
+- theoretical physics (×1): not an answer: A scientific field, not a person.
+- thermal management of electronics (×1): not an answer: An engineering topic, not a person.
+- think tank (×1): not an answer: A type of organization, not a person.
+- timeline (×1): not an answer: A generic noun, not a person.
+- toxicologic pathologist (×1): not an answer: A generic profession, not a named person.
+- tropical diseases (×1): not an answer: A medical category, not a person.
+- tumors (×1): not an answer: A medical term, not a person.
+- university administrator (×1): not an answer: A generic profession, not a named person.
+- uranium isotopes (×1): not an answer: A chemistry and physics term, not a person.
+- urokinase (×1): not an answer: An enzyme, not a person.
+- vaccine (×1): not an answer: A medical preparation, not a person.
+- ventilation (×1): not an answer: A mechanical or physiological process, not a person.
+- venture capitalist (×1): not an answer: A profession/role, not a named Black pioneer in computing.
+- veterinarian (×1): not an answer: A medical profession, not a named Black pioneer in computing.
+- veterinary scientist (×1): not an answer: A scientific profession, not a named Black pioneer in computing.
+- video game console (×1): not an answer: A hardware device category, not a named Black pioneer in computing.
+- virologist (×1): not an answer: A scientific profession, not a named Black pioneer in computing.
+- whooping cough (×1): not an answer: An infectious disease, not a named Black pioneer in computing.
+- wind farm (×1): not an answer: A power generation facility, not a named Black pioneer in computing.
+- zoologist (×1): not an answer: A scientific profession, not a named Black pioneer in computing.

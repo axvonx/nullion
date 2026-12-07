@@ -1,0 +1,1469 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## language-designer · Name a programming language designer
+- 3D Studio · ×1
+- A+ · ×1
+- A-0 · ×1
+- ABAP · ×1
+- ABB · ×1
+- ABC · ×1
+- ACM Fellow · ×1
+- ALGAE · ×1
+- ALGOL · ×1
+- ALGOL 68 transput · ×1
+- ALGOL Simula · ×1
+- AMPL · ×1
+- ANS Forth · ×1
+- ANSI · ×1
+- APL · ×1
+- APL implementers · ×1
+- APT · ×1
+- ARC/Birkbeck Assembler · ×1
+- ARM architecture · ×1
+- AWK · ×1
+- Aaron Swartz · ×1
+- Abraham Karplus · ×1
+- Acorn Computers · ×1
+- Acorn RISC Machine · ×1
+- ActionScript · ×1
+- Active contour model · ×1
+- Actor · ×1
+- Actor Model · ×1
+- Ada · ×1
+- Ada 2005 · ×1
+- Ada 2012 · ×1
+- Ada 2022 · ×1
+- Ada ISO 8652:1987 · ×1
+- Ada Lovelace · ×1
+- Ada compiler · ×1
+- AdaCore · ×1
+- Adam Back · ×1
+- Adam Dunkels · ×1
+- Address programming language · ×1
+- Adele Goldstine · ×1
+- Adi Shamir · ×1
+- Adrian Holovaty · ×1
+- Agda · ×1
+- AgentSheets · ×1
+- Agile Manifesto · ×1
+- Akinori Yonezawa · ×1
+- Alan Cooper · ×1
+- Alan Cox · ×1
+- Alan Mycroft · ×1
+- Alan Turing · ×1
+- Alef · ×1
+- Alexander Dewdney · ×1
+- Alexander Repenning · ×1
+- Alexander Stepanov · ×1
+- Alexandr Wang · ×1
+- Alexey Andreevich Lyapunov · ×1
+- Alexey Pajitnov · ×1
+- Algol 60 · ×1
+- Algol 68 · ×1
+- Algorithms · ×1
+- Alick Glennie · ×1
+- Allaire · ×1
+- Allan Alcorn · ×1
+- Allen Holub · ×1
+- Allen Newell · ×1
+- Alloy · ×1
+- Alloy Analyzer · ×1
+- Alma-0 · ×1
+- Alonzo Church · ×1
+- Alphabet Blocks · ×1
+- Alphabetical · ×1
+- Alphabetical Categorical Chronological Generational · ×1
+- Alsys · ×1
+- Altair BASIC · ×1
+- Amir Pnueli · ×1
+- Amir Taaki · ×1
+- Analytical Engine · ×1
+- Andi Gutmans · ×1
+- Andre LaMothe · ×1
+- Andrei Alexandrescu · ×1
+- Andrej Karpathy · ×1
+- Andrew Appel · ×1
+- Andrew Braybrook · ×1
+- Andrew Fluegelman · ×1
+- Andrew Gordon · ×1
+- Andrew Koenig · ×1
+- Andrew Phillips · ×1
+- Andrew R. Koenig · ×1
+- Andrew Tanenbaum · ×1
+- Andrew Tridgell · ×1
+- Andries Brouwer · ×1
+- Andy Hertzfeld · ×1
+- Andy Rubin · ×1
+- Andy Wellings · ×1
+- Anne Veling · ×1
+- Antonio Maschio · ×1
+- Apache HTTP Server · ×1
+- Apache Hadoop · ×1
+- Apache Lucene · ×1
+- Apache Nutch · ×1
+- Apache Spark · ×1
+- Apollo program · ×1
+- Apple Computer · ×1
+- Apple III Microsoft BASIC · ×1
+- Apple Inc · ×1
+- AppleScript · ×1
+- Applesoft BASIC · ×1
+- Applesoft II BASIC · ×1
+- Applesoft III · ×1
+- Argonne National Laboratory · ×1
+- ArkTS · ×1
+- Armin Ronacher · ×1
+- Arthur Burks · ×1
+- Artificial Intelligence · ×1
+- Artificial intelligence · ×1
+- Arvind Mithal · ×1
+- AspectJ · ×1
+- Assembly · ×1
+- AssemblyScript · ×1
+- AtScript · ×1
+- Ateji · ×1
+- Atlas Autocode · ×1
+- Audrey "Autrijus" Tang · ×1
+- Autocode · ×1
+- Avie Tevanian · ×1
+- BACAIC · ×1
+- BASIC · ×1
+- BASIC Visual Basic classic · ×1
+- BBN · ×1
+- BCPL · ×1
+- BLISS · ×1
+- Baby Modula-3 · ×1
+- Backus–Naur form · ×1
+- Ballerina · ×1
+- Barbara G. Ryder · ×1
+- Bard's Tale III · ×1
+- Barry J. Mailloux · ×1
+- Bash · ×1
+- Basic Assembly Language · ×1
+- Bauer–Fike theorem · ×1
+- Bayesian filter · ×1
+- Before 1950 · ×1
+- Begriffsschrift · ×1
+- Bell Laboratories · ×1
+- Bell Labs · ×1
+- Ben Horowitz · ×1
+- Ben Rudiak-Gould · ×1
+- Ben Russell · ×1
+- Benjamin C. Pierce · ×1
+- Benjamin Fry · ×1
+- Beowulf clustering · ×1
+- Bernard Vauquois · ×1
+- Bert Bos · ×1
+- Bert Sutherland · ×1
+- Beta · ×1
+- Betty Holberton · ×1
+- Bill Atkinson · ×1
+- Bill Gates · ×1
+- Bill Gosper · ×1
+- Bill Joy · ×1
+- Bill Schelter · ×1
+- Binary prefixes · ×1
+- Bird–Meertens formalism · ×1
+- Blake Ross · ×1
+- Blizzard Entertainment · ×1
+- Bloomberg L.P · ×1
+- BlueJ · ×1
+- Bo Jangeborg · ×1
+- Bob Bemer · ×1
+- Bob Frankston · ×1
+- Bob Kahn · ×1
+- Bob Miner · ×1
+- Bob Sabiston · ×1
+- Bob Scheifler · ×1
+- Bob Sproull · ×1
+- Bob Truel · ×1
+- Bob Wallace · ×1
+- Boehm unnamed coding system · ×1
+- Boo · ×1
+- Borland · ×1
+- Borland Pascal · ×1
+- Bosque · ×1
+- Bourne Shell · ×1
+- Bourne shell · ×1
+- Boyd Munro · ×1
+- Brad A. Myers · ×1
+- Brad Fitzpatrick · ×1
+- Brainfuck · ×1
+- Bram Cohen · ×1
+- Bram Moolenaar · ×1
+- Brendan Gregg · ×1
+- Bri Holt · ×1
+- Brian Behlendorf · ×1
+- Brian Cantwell Smith · ×1
+- Brian Fox · ×1
+- Brian Harris · ×1
+- Brian Randell · ×1
+- Brian Silverman · ×1
+- Brian Thompson · ×1
+- Bright Star Technology · ×1
+- Bruce Arden · ×1
+- Bruce Artwick · ×1
+- Bruce Nelson · ×1
+- Bruce Perens · ×1
+- Bruce Wilcox · ×1
+- Bézier curve · ×1
+- Bézier surface · ×1
+- Böhm's language · ×1
+- C Traps and Pitfalls · ×1
+- C with Classes · ×1
+- C# · ×1
+- C++ · ×1
+- C++03 · ×1
+- C++11 · ×1
+- C++14 · ×1
+- C++17 · ×1
+- C++20 · ×1
+- C++23 · ×1
+- C11 · ×1
+- C17 · ×1
+- C23 · ×1
+- C90 · ×1
+- C99 · ×1
+- CBASIC · ×1
+- CII Honeywell Bull · ×1
+- CL · ×1
+- CLIPPER · ×1
+- CLU · ×1
+- COBOL · ×1
+- COMAL · ×1
+- COMIT · ×1
+- COMPOOL · ×1
+- COMTRAN · ×1
+- CORAL · ×1
+- COWSEL · ×1
+- CSS · ×1
+- CUDA · ×1
+- CYK parsing algorithm · ×1
+- Cadence Design Systems · ×1
+- California Institute of Technology · ×1
+- Calvin Mooers · ×1
+- Caml · ×1
+- Camlp4 · ×1
+- Cangjie · ×1
+- Canon Cat · ×1
+- Carbon · ×1
+- Cardano · ×1
+- Carl Adam Petri · ×1
+- Carnegie Mellon University · ×1
+- Carroll Morgan · ×1
+- Cascading Style Sheets · ×1
+- Casey Reas · ×1
+- Categorical · ×1
+- Category · ×1
+- Category:Programming language researchers · ×1
+- Catmull–Rom spline · ×1
+- Cecil · ×1
+- Centrum Wiskunde & Informatica · ×1
+- Ceylon · ×1
+- Chan's algorithm · ×1
+- Chapel · ×1
+- Charles Babbage · ×1
+- Charles Babbages · ×1
+- Charles H. Lindsey · ×1
+- Charles Katz · ×1
+- Charles Petzold · ×1
+- Charles Simonyi · ×1
+- Chase Roycroft · ×1
+- Cher Scarlett · ×1
+- Chris Barker · ×1
+- Chris Sawyer · ×1
+- Chris Tomic · ×1
+- Chris Wanstrath · ×1
+- Chronological · ×1
+- Cicely Popplewell · ×1
+- City College · ×1
+- Claire · ×1
+- Clarion · ×1
+- Clascal · ×1
+- Claude Shannon · ×1
+- Clean · ×1
+- Cliff Jones · ×1
+- Cliff L. Biffle · ×1
+- Cliff Shaw · ×1
+- Clive Gifford · ×1
+- Clojure · ×1
+- Cobra · ×1
+- CoffeeScript · ×1
+- ColdFusion · ×1
+- Colin Simpson · ×1
+- Colossal Cave Adventure · ×1
+- Columbia University · ×1
+- Combined Programming Language · ×1
+- Commodore BASIC · ×1
+- Common Lisp · ×1
+- Comparison · ×1
+- Comparison Timeline History · ×1
+- Compiler Description Language · ×1
+- Component Pascal · ×1
+- Computer Pioneer Award · ×1
+- Computer science · ×1
+- Computer-aided design · ×1
+- Computing · ×1
+- Concrete Mathematics · ×1
+- Concurrent Haskell · ×1
+- Concurrent Pascal · ×1
+- Constantin Sotiropoulos · ×1
+- CorVision · ×1
+- Corbin Simpson · ×1
+- Cordell Green · ×1
+- Cornelis H. A. Koster · ×1
+- Cornelis H.A. Koster · ×1
+- Corrado Böhm · ×1
+- Courant Institute of Mathematical Sciences · ×1
+- Craig Federighi · ×1
+- Craig McClanahan · ×1
+- Craig Reynolds · ×1
+- Cray · ×1
+- Cryptography · ×1
+- Cryptol · ×1
+- Crystal · ×1
+- Cuneiform · ×1
+- Curl · ×1
+- Cyclone · ×1
+- Cython · ×1
+- D. Richard Hipp · ×1
+- D.G. Jones · ×1
+- DCL · ×1
+- DEC · ×1
+- DIBOL · ×1
+- DOM Inspector · ×1
+- DOS family · ×1
+- DSSSL · ×1
+- Dafny · ×1
+- Dahl–Nygaard Prize · ×1
+- Damien Doligez · ×1
+- Dan Bricklin · ×1
+- Dan Farmer · ×1
+- Dan Ingalls · ×1
+- Daniel B. Cristofani · ×1
+- Daniel Bobrow · ×1
+- Daniel Brockman · ×1
+- Daniel D. McCracken · ×1
+- Daniel G. Bobrow · ×1
+- Daniel Ha · ×1
+- Daniel J. Bernstein · ×1
+- Daniel Jackson · ×1
+- Daniel P. Friedman · ×1
+- Daniel Siewiorek · ×1
+- Danielle Bunten Berry · ×1
+- DarkBASIC · ×1
+- Dart · ×1
+- Dartmouth College · ×1
+- Dataflow programming · ×1
+- Dave Cutler · ×1
+- Dave Hyatt · ×1
+- Dave Winer · ×1
+- David A. Huffman · ×1
+- David A. Moon · ×1
+- David Bradley · ×1
+- David Canfield Smith · ×1
+- David Chaum · ×1
+- David Filo · ×1
+- David Gries · ×1
+- David J. Wheeler · ×1
+- David Kuck · ×1
+- David Luckham · ×1
+- David Madore · ×1
+- David May · ×1
+- David Park · ×1
+- David Parnas · ×1
+- David Roberts · ×1
+- David Sayre · ×1
+- David Warren · ×1
+- David Wheeler · ×1
+- Davie Janeway · ×1
+- Delphi · ×1
+- Design Patterns · ×1
+- Dexter Kozen · ×1
+- Diagram & history of programming languages · ×1
+- Dick Lathwell · ×1
+- Digital Mars · ×1
+- Digital Research · ×1
+- Dijkstra Prizes · ×1
+- Dijkstra's algorithm · ×1
+- Dines Bjørner · ×1
+- Direct functions · ×1
+- Donald Becker · ×1
+- Donald D. Chamberlin · ×1
+- Donald E. Knuth · ×1
+- Donald Haderle · ×1
+- Donald R. Woods · ×1
+- Doug Bell · ×1
+- Doug Cutting · ×1
+- Doug Lea · ×1
+- Douglas Engelbart · ×1
+- Douglas McIlroy · ×1
+- Douglas T. Ross · ×1
+- Draco · ×1
+- Dragon Book · ×1
+- Dragon Wars · ×1
+- Dries Buytaert · ×1
+- Duke Nukem 3D · ×1
+- Dungeon Master · ×1
+- Dwarf Fortress · ×1
+- Dylan · ×1
+- E-Toys · ×1
+- EATCS award · ×1
+- ECMA · ×1
+- ECMAScript · ×1
+- EDSAC Initial Orders · ×1
+- ENIAC Short Code · ×1
+- ENIAC coding system · ×1
+- ESPOL · ×1
+- EXAPT · ×1
+- Ed Oates · ×1
+- Edgar F. Codd · ×1
+- Edinburgh IMP · ×1
+- Edinburgh University · ×1
+- Editing Generator · ×1
+- Edward Snowden · ×1
+- Edwin Catmull · ×1
+- Eiffel · ×1
+- Eiiti Wada · ×1
+- Electronika 60 · ×1
+- Elixir · ×1
+- Elizabeth Rather · ×1
+- Elm · ×1
+- Elon Gasper · ×1
+- Elon Musk · ×1
+- Emily Short · ×1
+- Emina Torlak · ×1
+- Epic Games · ×1
+- Epigram · ×1
+- Eqn · ×1
+- Eric Allman · ×1
+- Eric Bina · ×1
+- Eric Hehner · ×1
+- Eric S. Raymond · ×1
+- Eric Schmidt · ×1
+- Erich Gamma · ×1
+- Ericsson · ×1
+- Erik Meijer · ×1
+- Erlang · ×1
+- Erlang Elixir · ×1
+- Ethereum · ×1
+- Ettore Marmo · ×1
+- EuLisp · ×1
+- Euclid · ×1
+- Euler · ×1
+- Euphoria · ×1
+- Evan Williams · ×1
+- Evans & Sutherland · ×1
+- Excel formulas · ×1
+- Extreme programming · ×1
+- F# · ×1
+- F* · ×1
+- FACT · ×1
+- FARGO · ×1
+- FORTRAN · ×1
+- FP · ×1
+- Fabrice Bellard · ×1
+- Facebook · ×1
+- Factor · ×1
+- Fantom · ×1
+- Fernando J. Corbató · ×1
+- Flapjax · ×1
+- Fletcher R. Jones · ×1
+- Forth · ×1
+- Fortran · ×1
+- Fortran 2008 · ×1
+- Fortran 2018 · ×1
+- Fortran 2023 · ×1
+- Fortran 77 · ×1
+- Fortress · ×1
+- Frances Allen · ×1
+- Frances Spence · ×1
+- Frank Ostrowski · ×1
+- Franz Lisp · ×1
+- François Lionet · ×1
+- Fred B. Schneider · ×1
+- Freddy II · ×1
+- Fredrik Neij · ×1
+- Free and open-source software · ×1
+- FreeBASIC · ×1
+- FreeBSD Jails · ×1
+- Freedom Scientific · ×1
+- Freiburger Code [ 11 ] [ 12 ] · ×1
+- Fritz Bauer · ×1
+- GDScript · ×1
+- GEORGE · ×1
+- GNOME · ×1
+- GNU Common Lisp · ×1
+- GNU Compiler Collection · ×1
+- GNU Debugger · ×1
+- GNU Maxima · ×1
+- GPSS · ×1
+- GRASS · ×1
+- GScript · ×1
+- Gabor de Mooij · ×1
+- Gabriella Gonzalez · ×1
+- Gambas · ×1
+- Game Maker · ×1
+- Game Maker Language · ×1
+- Gang of Four · ×1
+- Gary Kildall · ×1
+- Gavin Wood · ×1
+- Geir Ivarsøy · ×1
+- General Magic · ×1
+- Generational · ×1
+- Generics in Java · ×1
+- Gennady Korotkevich · ×1
+- George Boole · ×1
+- George N. Baird · ×1
+- George Necula · ×1
+- George Radin · ×1
+- Gernot Heiser · ×1
+- Gerson Kurz · ×1
+- Gilad Bracha · ×1
+- Gilles Kahn · ×1
+- Gleam · ×1
+- Glennie Autocode · ×1
+- Go · ×1
+- Godot · ×1
+- Google · ×1
+- Google Chrome · ×1
+- Gordon Eubanks · ×1
+- Gordon Letwin · ×1
+- Gordon Plotkin · ×1
+- Gosling Emacs · ×1
+- Gosu · ×1
+- Gottfrid Svartholm · ×1
+- Gottlob Frege · ×1
+- Grady Booch · ×1
+- Graham Nelson · ×1
+- Grant Sanderson · ×1
+- Grap · ×1
+- Greg Morrisett · ×1
+- Gregor Richards · ×1
+- Greibach normal form · ×1
+- Groovy · ×1
+- Gul Agha · ×1
+- Gérard Huet · ×1
+- HAL/S · ×1
+- HPF · ×1
+- Hack · ×1
+- Hal Abelson · ×1
+- Hal Finney · ×1
+- Hamilton C shell · ×1
+- Hans Peter Luhn · ×1
+- Hans Reiser · ×1
+- Happy Hacking Keyboard · ×1
+- Harlan Mills · ×1
+- Harold Lawson · ×1
+- Harvard Mark I · ×1
+- Harvard Medical School · ×1
+- Harvard University · ×1
+- Haskell · ×1
+- Haxe · ×1
+- Heinz Zemanek · ×1
+- Henri Bal · ×1
+- Henry Spencer · ×1
+- Herb Sutter · ×1
+- Herbrand Award · ×1
+- Herman Goldstine · ×1
+- Hermes · ×1
+- Hewlett-Packard · ×1
+- History of computing hardware · ×1
+- History of programming languages · ×1
+- HolyC · ×1
+- Hope · ×1
+- Hope+ · ×1
+- Hopscotch · ×1
+- Huawei · ×1
+- Huffman coding · ×1
+- Hungarian notation · ×1
+- Hy · ×1
+- HyperCard · ×1
+- HyperTalk · ×1
+- Hypertext technology · ×1
+- Håkon Wium Lie · ×1
+- I. P. Sharp Associates · ×1
+- IBM · ×1
+- IBM Laboratory Vienna · ×1
+- IDL · ×1
+- IEEE Computer Society · ×1
+- IFIP · ×1
+- IITRAN · ×1
+- INMOS · ×1
+- INRIA · ×1
+- ISLISP · ×1
+- ISWIM · ×1
+- IT · ×1
+- Ian Goldberg · ×1
+- Ian Osgood · ×1
+- Icon · ×1
+- Idris · ×1
+- Ilya Sergey · ×1
+- Infer Static Analyzer · ×1
+- Informatics · ×1
+- Informix · ×1
+- Informix-4GL · ×1
+- Integer BASIC · ×1
+- InterPress · ×1
+- Interactive fiction · ×1
+- Interference freedom · ×1
+- Interlisp · ×1
+- Intermediate Programming Language · ×1
+- Internet · ×1
+- Internet Relay Chat · ×1
+- Internet conflicts · ×1
+- Io · ×1
+- Isai Scheinberg · ×1
+- Ivan Sutherland · ×1
+- J operator · ×1
+- J. Eliot B. Moss · ×1
+- J. Halcombe Laning · ×1
+- J. J. Horning · ×1
+- J. Presper Eckert · ×1
+- JAWS screen reader · ×1
+- JOSS · ×1
+- JOVIAL · ×1
+- JSTOR · ×1
+- JUnit · ×1
+- Jaap A. Zonneveld · ×1
+- Jacek Sieka · ×1
+- Jack Dorsey · ×1
+- Jack Eisenmann · ×1
+- Jack Elton Bresenham · ×1
+- Jack Tramiel · ×1
+- Jacquard loom · ×1
+- Jacquard machine · ×1
+- Jai · ×1
+- Jakarta Struts · ×1
+- James Clark · ×1
+- James Cordy · ×1
+- James H. Morris · ×1
+- James M. Lyon · ×1
+- James Noble · ×1
+- James Strachan · ×1
+- Jamie Zawinski · ×1
+- Jannis Harder · ×1
+- Jarkko Oikarinen · ×1
+- Java · ×1
+- Java 5.0 · ×1
+- Java Hotspot · ×1
+- Java Memory Model · ×1
+- Java generics · ×1
+- JavaScript · ×1
+- Jawed Karim · ×1
+- Jayadev Misra · ×1
+- Jean Bartik · ×1
+- Jean-Raymond Abrial · ×1
+- Jeanne Ferrante · ×1
+- Jeannette Wing · ×1
+- Jef Raskin · ×1
+- Jeff Dean · ×1
+- Jeff Minter · ×1
+- Jeff Rulifson · ×1
+- Jeffrey Peterson · ×1
+- Jeffrey Ullman · ×1
+- Jeffry Johnston · ×1
+- Jennifer Widom · ×1
+- Jensen's device · ×1
+- Jeremy Gibbons · ×1
+- Jerry Yang · ×1
+- Jet Set Willy · ×1
+- JetBrains · ×1
+- Jim Blinn · ×1
+- Jim Gettys · ×1
+- Jim Hall · ×1
+- Jim Knopf · ×1
+- Jim Weirich · ×1
+- Jochen Liedtke · ×1
+- Joe Hewitt · ×1
+- Joel Spolsky · ×1
+- John Bridges · ×1
+- John C. Mitchell · ×1
+- John Carmack · ×1
+- John Cocke · ×1
+- John Colagioia · ×1
+- John Darlington · ×1
+- John E. L. Peck · ×1
+- John George Kemeny · ×1
+- John Gilmore · ×1
+- John Graham-Cumming · ×1
+- John Guttag · ×1
+- John Henry Holland · ×1
+- John Horton Conway · ×1
+- John Kelly · ×1
+- John Mashey · ×1
+- John Reif · ×1
+- John Resig · ×1
+- John Romero · ×1
+- John Vincent Atanasoff · ×1
+- John Vlissides · ×1
+- John W. Backus · ×1
+- John Walker · ×1
+- John von Neumann · ×1
+- Join Java · ×1
+- Jordan Dehmel · ×1
+- Joseph Kruskal · ×1
+- Joseph Marie Jacquard · ×1
+- Joseph Weizenbaum · ×1
+- Joshua Bloch · ×1
+- Joy · ×1
+- Jude Milhon · ×1
+- Jules Schwartz · ×1
+- Julia · ×1
+- Julian Assange · ×1
+- Juraj Borza · ×1
+- Juris Hartmanis · ×1
+- Jussef Swissen · ×1
+- Jørn Jensen · ×1
+- K. Mani Chandy · ×1
+- KRL · ×1
+- Karl Glazebrook · ×1
+- Kathleen Antonelli · ×1
+- Kathryn S. McKinley · ×1
+- Kees Koster · ×1
+- Keith Bostic · ×1
+- Keith Cooper · ×1
+- Keith Packard · ×1
+- Ken Kennedy · ×1
+- Ken Silverman · ×1
+- Ken Williams · ×1
+- Kenner Gordon · ×1
+- Keno Fischer · ×1
+- Kent Beck · ×1
+- Kent Pitman · ×1
+- Keshav K Pingali · ×1
+- Khaled Mardam-Bey · ×1
+- Kim Bruce · ×1
+- King's Quest · ×1
+- Klára Dán von Neumann · ×1
+- Koenig lookup · ×1
+- KornShell · ×1
+- Kotlin · ×1
+- Krishna Palem · ×1
+- Krzysztof Apt · ×1
+- Krzysztof R. Apt · ×1
+- L. Peter Deutsch · ×1
+- LEXX editor · ×1
+- LF logical framework · ×1
+- LIS · ×1
+- LISP · ×1
+- LOLCODE · ×1
+- LPC · ×1
+- LabVIEW · ×1
+- Lambda calculus · ×1
+- Lambert Meertens · ×1
+- Language People · ×1
+- Laning and Zierler system · ×1
+- Larch · ×1
+- Larch Prover · ×1
+- Larch family · ×1
+- Larry Breed · ×1
+- Larry Ellison · ×1
+- Larry Masinter · ×1
+- Larry Page · ×1
+- Larry Tesler · ×1
+- Lars Pensjö · ×1
+- Lasso · ×1
+- Laurie Hendren · ×1
+- Lawrence Paulson · ×1
+- Laxmikant Kale · ×1
+- Lean · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Lee E. McMahon · ×1
+- Leisure Suit Larry · ×1
+- Lennart Augustsson · ×1
+- Leonard Adleman · ×1
+- Les Earnest · ×1
+- Leslie Lamport · ×1
+- Limbo · ×1
+- Linköping University · ×1
+- Linus Torvalds · ×1
+- Linux · ×1
+- Linux kernel · ×1
+- Lisp · ×1
+- Lisp machine · ×1
+- List of computer books · ×1
+- List of programmers · ×1
+- List of programming language researchers · ×1
+- Lists · ×1
+- Little b · ×1
+- LiveCode Transcript · ×1
+- LiveScript · ×1
+- Lode Vandevenne · ×1
+- Logo · ×1
+- Logtalk · ×1
+- Lois Haibt · ×1
+- Loki library · ×1
+- Lotus 1-2-3 · ×1
+- Lou Montulli · ×1
+- Louis Hodes · ×1
+- Lua · ×1
+- Lucid Emacs · ×1
+- Ludvig Strigeus · ×1
+- Lynne Jolitz · ×1
+- MAD · ×1
+- MAD/I · ×1
+- MAPPER · ×1
+- MATLAB · ×1
+- MESM · ×1
+- MIMIC · ×1
+- MIT · ×1
+- ML · ×1
+- ML Caml OCaml · ×1
+- MUMPS · ×1
+- Mach kernel · ×1
+- Machine learning · ×1
+- Mads Tofte · ×1
+- Magik · ×1
+- Magnus Manske · ×1
+- Malcolm Ryan · ×1
+- Malware · ×1
+- Manchester Mark 1 · ×1
+- Manchester University · ×1
+- Manfred Paul · ×1
+- Manfred von Thun · ×1
+- Manic Miner · ×1
+- Marc Andreessen · ×1
+- Marc Blank · ×1
+- Marc Ewing · ×1
+- Marc McDonald · ×1
+- Margaret Burnett · ×1
+- Margaret Hamilton · ×1
+- Mark C. Chu-Carroll · ×1
+- Mark Crispin · ×1
+- Mark I Autocode · ×1
+- Mark Overmars · ×1
+- Mark Russinovich · ×1
+- Mark S. Miller · ×1
+- Mark Wegman · ×1
+- Mark Zuckerberg · ×1
+- Mark-IV · ×1
+- Markus Persson · ×1
+- Marlowe · ×1
+- Marlyn Meltzer · ×1
+- Marshall Kirk McKusick · ×1
+- Martin Dougiamas · ×1
+- Martin Fowler · ×1
+- Martin Vechev · ×1
+- Martín Abadi · ×1
+- Marvin Zelkowitz · ×1
+- Mary Kenneth Keller · ×1
+- Mary Lou Soffa · ×1
+- Massachusetts General Hospital · ×1
+- Matei Zaharia · ×1
+- Mathematica · ×1
+- Matt Dillon · ×1
+- Matt Mullenweg · ×1
+- Matthew Smith · ×1
+- Maurice Herlihy · ×1
+- Maurice Ling · ×1
+- Maurice Nivat · ×1
+- Max · ×1
+- Max Demian · ×1
+- Max Levchin · ×1
+- McDowell Award · ×1
+- Mel Kaye · ×1
+- Mercury · ×1
+- Merkle tree · ×1
+- Merkle's puzzles · ×1
+- Mesa · ×1
+- Michael Abrash · ×1
+- Michael Guy · ×1
+- Michael Kass · ×1
+- Michael Kölling · ×1
+- Michael Lesk · ×1
+- Michael Stonebraker · ×1
+- Michael Tiemann · ×1
+- Microsoft · ×1
+- Microsoft Power Fx · ×1
+- Microsoft Research · ×1
+- Microsoft Windows · ×1
+- Microsoft Word · ×1
+- Miguel de Icaza · ×1
+- Mike Little · ×1
+- Mike Muuss · ×1
+- Mike Paterson · ×1
+- Mike Shaver · ×1
+- Miller Puckette · ×1
+- Milly Koss · ×1
+- Milner Award · ×1
+- Miranda · ×1
+- Mitch Kapor · ×1
+- Mitchel Resnick · ×1
+- Mitchell Wand · ×1
+- Modula · ×1
+- Modula-2 · ×1
+- Modula-3 · ×1
+- Mojo · ×1
+- Molly White · ×1
+- Mongrel Web Server · ×1
+- Monica S. Lam · ×1
+- Moonshot AI · ×1
+- Moore · ×1
+- Mortal Kombat · ×1
+- Mosaic web browser · ×1
+- Mozilla · ×1
+- Mozilla Firefox · ×1
+- Mozilla Organization · ×1
+- Muni Sakya · ×1
+- NEMESIS Go Master · ×1
+- NET · ×1
+- Nancy Leveson · ×1
+- Nantucket · ×1
+- Napier88 · ×1
+- Nathan van Doorn · ×1
+- National Instruments · ×1
+- Neil D. Jones · ×1
+- Neil J. Gunther · ×1
+- Nemerle · ×1
+- NetRexx · ×1
+- Netscape · ×1
+- Netscape Navigator · ×1
+- Netwide Assembler · ×1
+- Newsqueak · ×1
+- NewtonScript · ×1
+- Nick Frosst · ×1
+- Nico Habermann · ×1
+- Nikita Ayzikovsky · ×1
+- Nim · ×1
+- Nix · ×1
+- Nobuo Yoneda · ×1
+- Norcroft C compiler · ×1
+- Norsk Regnesentral · ×1
+- Norton Utilities · ×1
+- Notable cypherpunks · ×1
+- Notable people · ×1
+- OCaml · ×1
+- OO programming · ×1
+- OPL · ×1
+- Oberon · ×1
+- Oberon-07 · ×1
+- Oberon-2 · ×1
+- Object Oberon · ×1
+- Object Pascal · ×1
+- Object REXX · ×1
+- Objective-C · ×1
+- Octave · ×1
+- Olivetti · ×1
+- Olivier Danvy · ×1
+- One Laptop per Child · ×1
+- Online Historical Encyclopaedia of Programming Languages · ×1
+- Opa · ×1
+- Open Source Initiative · ×1
+- Open Source movement · ×1
+- Operating systems · ×1
+- Operating systems DOS family · ×1
+- Operator programming · ×1
+- OptimJ · ×1
+- Oracle Corporation · ×1
+- Oracle Database · ×1
+- Orc · ×1
+- Oscar Nierstrasz · ×1
+- Oxygene · ×1
+- Oz · ×1
+- P. J. Hyett · ×1
+- P4 · ×1
+- P4.org · ×1
+- PARADOX · ×1
+- PHP · ×1
+- PILOT · ×1
+- PL/I · ×1
+- PL/M · ×1
+- PL/S · ×1
+- PL360 · ×1
+- PLEX · ×1
+- POP-1 · ×1
+- POP-2 · ×1
+- PRINT · ×1
+- PROMAL · ×1
+- PROSE modeling language · ×1
+- PWB shell · ×1
+- Panu Kalliokoski · ×1
+- Parasail · ×1
+- Pascal · ×1
+- Pascal Object Pascal · ×1
+- Pat Ambler · ×1
+- Pat Villani · ×1
+- Patrick Cousot · ×1
+- Patrick Volkerding · ×1
+- Paul Allen · ×1
+- Paul Buchheit · ×1
+- Paul Jardetzky · ×1
+- Paul Vixie · ×1
+- Paulo Jorente · ×1
+- Pavel Durov · ×1
+- PayPal Mafia · ×1
+- Pedro Gimeno Fortea · ×1
+- Pei-Yuan Wei · ×1
+- Perl · ×1
+- Perl Data Language · ×1
+- Perl Raku · ×1
+- Peter J. Landin · ×1
+- Peter Larsen · ×1
+- Peter Lee · ×1
+- Peter Lucas · ×1
+- Peter Mattis · ×1
+- Peter Müller · ×1
+- Peter Norton · ×1
+- Peter Norvig · ×1
+- Peter O'Hearn · ×1
+- Peter Wegner · ×1
+- Petr Mitrichev · ×1
+- Petri net · ×1
+- Phil Katz · ×1
+- Phil Zimmermann · ×1
+- Philip Rubin · ×1
+- Philip Woodward · ×1
+- Philipp Winterberg · ×1
+- Phyllis Fox · ×1
+- Pic · ×1
+- Pierre Bézier · ×1
+- Plan 9 from Bell Labs · ×1
+- Plankalkül · ×1
+- Polish Academy of Sciences · ×1
+- Polymorphic Programming Language · ×1
+- Polyphonic C# · ×1
+- Pony · ×1
+- Poplog · ×1
+- PostScript · ×1
+- Poul-Henning Kamp · ×1
+- PowerBASIC · ×1
+- PowerShell · ×1
+- Pratt parsing · ×1
+- Pretty Good Privacy · ×1
+- Princeton University · ×1
+- Processing · ×1
+- Programming language · ×1
+- Programming language designers · ×1
+- Programming language lists · ×1
+- Programming languages · ×1
+- Project Whirlwind · ×1
+- Prolog · ×1
+- Psion · ×1
+- Pure · ×1
+- Pure Data · ×1
+- PureBasic · ×1
+- PureScript · ×1
+- Puzzle Quest · ×1
+- Python · ×1
+- P′′ · ×1
+- Q# · ×1
+- QB64 · ×1
+- Quantum computing and communication · ×1
+- Quentin Stafford-Fraser · ×1
+- QuickBASIC · ×1
+- RAND · ×1
+- RAPID · ×1
+- RAPT · ×1
+- REBOL · ×1
+- REFAL · ×1
+- REXX · ×1
+- REXX and NetRexx · ×1
+- RPG · ×1
+- RPL · ×1
+- RWTH Aachen University · ×1
+- Racket · ×1
+- Radboud University Nijmegen · ×1
+- Radhia Cousot · ×1
+- Railroad Tycoon · ×1
+- Raku · ×1
+- Ralph Johnson · ×1
+- Ralph Merkle · ×1
+- Ralph-Johan Back · ×1
+- Randal L. Schwartz · ×1
+- Rapira · ×1
+- Ratfor · ×1
+- Rational Software · ×1
+- Ravi Sethi · ×1
+- ReScript · ×1
+- Real Programmer · ×1
+- Reason · ×1
+- Rebecca Heineman · ×1
+- Rebol · ×1
+- Red · ×1
+- Red Hat Linux · ×1
+- Redcode · ×1
+- Reinder van de Riet · ×1
+- RemObjects Software · ×1
+- Ric Holt · ×1
+- Ric Weiland · ×1
+- Rice University · ×1
+- Rich Skrenta · ×1
+- Richard Bartle · ×1
+- Richard Brodie · ×1
+- Richard Burton · ×1
+- Richard Greenblatt · ×1
+- Richard H. Lathwell · ×1
+- Richard Merrill · ×1
+- Richard P. Gabriel · ×1
+- Richard Stallman · ×1
+- Richard W. Conway · ×1
+- Robby Findler · ×1
+- Robert Bernecky · ×1
+- Robert C. Martin · ×1
+- Robert Dewar · ×1
+- Robert France · ×1
+- Robert Graham · ×1
+- Robert Harper · ×1
+- Robert K. Jung · ×1
+- Robert Love · ×1
+- Robert M. Graham · ×1
+- Robert W. Floyd · ×1
+- Robert Watson · ×1
+- Rocq · ×1
+- Rod Johnson · ×1
+- Roger D. Moore · ×1
+- Roger Moore · ×1
+- Roland Backhouse · ×1
+- Roland Carl Backhouse · ×1
+- RollerCoaster Tycoon · ×1
+- Ron Rivest · ×1
+- Ronald Kaplan · ×1
+- Roy Nutt · ×1
+- Roy Trubshaw · ×1
+- Royal McBee · ×1
+- Ruby · ×1
+- Ruby on Rails · ×1
+- Rune Berge · ×1
+- Rust · ×1
+- Rusty Russell · ×1
+- Ruth A. Weiss · ×1
+- Ruth Teitelbaum · ×1
+- Ryan C. Gordon · ×1
+- Ryan Dahl · ×1
+- Ryan Kusnery · ×1
+- S-Lang · ×1
+- S. R. Farmer · ×1
+- SAIL · ×1
+- SAKO · ×1
+- SAS · ×1
+- SAS Institute · ×1
+- SASL · ×1
+- SDC · ×1
+- SECD machine · ×1
+- SETL · ×1
+- SGML · ×1
+- SHARE · ×1
+- SKILL · ×1
+- SLD resolution · ×1
+- SMALL · ×1
+- SNOBOL · ×1
+- SP/k · ×1
+- SPARK · ×1
+- SQL · ×1
+- Sam Lantinga · ×1
+- Samson Abramsky · ×1
+- Samuel J. Leffler · ×1
+- Sather · ×1
+- Satoshi Nakamoto · ×1
+- Scala · ×1
+- Scale AI · ×1
+- Scheme · ×1
+- Scientific · ×1
+- Scott A. McGregor · ×1
+- Scott Adams · ×1
+- Scott Fahlman · ×1
+- Scott Feeney · ×1
+- Scott Forstall · ×1
+- Scott Guthrie · ×1
+- Scratch · ×1
+- Sean Heber · ×1
+- SecPAL · ×1
+- Seed7 · ×1
+- Self · ×1
+- Semyon Korsakov · ×1
+- Sergey Brin · ×1
+- Seymour Ginsburg · ×1
+- Shakespeare Programming Language · ×1
+- Sheila Greibach · ×1
+- Shell · ×1
+- Short Code · ×1
+- Shriram Krishnamurthi · ×1
+- Sid Meier · ×1
+- Sierra Entertainment · ×1
+- Simon Marlow · ×1
+- Simon Tatham · ×1
+- Simon Thompson · ×1
+- Simon Willison · ×1
+- Simula · ×1
+- Slava Pestov · ×1
+- Smalltalk · ×1
+- Smallworld · ×1
+- Software · ×1
+- Solidity · ×1
+- Sophia Drossopoulou · ×1
+- Sophie Wilson · ×1
+- Sort Merge Generator · ×1
+- Speakeasy-2 · ×1
+- Speakeasy-3 · ×1
+- Speakeasy-IV · ×1
+- Spec# · ×1
+- Speedcoding · ×1
+- Spencer Kimball · ×1
+- Spring Framework · ×1
+- Squeak · ×1
+- Squirrel · ×1
+- Stack Overflow · ×1
+- Stagecast Creator · ×1
+- Stan Kelly-Bootle · ×1
+- Standard C++ · ×1
+- Standard ML · ×1
+- Standard MUMPS · ×1
+- Stanford University · ×1
+- Stanislaus · ×1
+- StarLogo · ×1
+- Stefan Karpinski · ×1
+- Stephanie Weirich · ×1
+- Stephen C. Johnson · ×1
+- Stephen Cook · ×1
+- Stephen Dolan · ×1
+- Steve Capps · ×1
+- Steve Chen · ×1
+- Steve Fawkner · ×1
+- Steve Gibson · ×1
+- Steve Omohundro · ×1
+- Steve Russell · ×1
+- Steve Wozniak · ×1
+- Steven Pemberton · ×1
+- Stuart Feldman · ×1
+- Subtext · ×1
+- Sultan's daughter · ×1
+- Sun Microsystems · ×1
+- Superplan · ×1
+- Susan B. Horwitz · ×1
+- Susan G. Bond · ×1
+- Susan Graham · ×1
+- Susan Owicki · ×1
+- Swift · ×1
+- T. V. Raman · ×1
+- TCP Wrapper · ×1
+- TELCOMP · ×1
+- TI Extended BASIC · ×1
+- TRAC · ×1
+- TTM · ×1
+- TU Berlin · ×1
+- TUTOR · ×1
+- Tarn Adams · ×1
+- Tartan · ×1
+- Tartan Laboratories · ×1
+- Tcl · ×1
+- Tea · ×1
+- Ted Henter · ×1
+- Ted Kaehler · ×1
+- Terry Winograd · ×1
+- Texas Instruments · ×1
+- The Game Creators · ×1
+- The Pirate Bay · ×1
+- The Rakudo Team · ×1
+- The Unreal engine · ×1
+- The Witness · ×1
+- Theo de Raadt · ×1
+- Thierry Coquand · ×1
+- This list may not reflect recent changes · ×1
+- Thomas A. DeFanti · ×1
+- Thomas Eugene Kurtz · ×1
+- Thomas Henzinger · ×1
+- Thomas W. Reps · ×1
+- Tim Paterson · ×1
+- Tim Peters · ×1
+- Tim Sweeney · ×1
+- Tim Teitelbaum · ×1
+- Timeline · ×1
+- Timeline of computing · ×1
+- Timeline of programming language theory · ×1
+- Timeline of programming languages · ×1
+- Timelines of computing · ×1
+- Timothy C. May · ×1
+- Timothy M. Chan · ×1
+- Tk · ×1
+- Tom Hudson · ×1
+- Tom Knight · ×1
+- Tom Lane · ×1
+- Tom Murphy VII · ×1
+- Tom Preston-Werner · ×1
+- Tomcat Catalina · ×1
+- Ton Roosendaal · ×1
+- Tony Brooker · ×1
+- Tony Parisi · ×1
+- Toru Iwatani · ×1
+- Transport Tycoon · ×1
+- Travis Oliphant · ×1
+- True BASIC · ×1
+- Trygve Reenskaug · ×1
+- Tslil Clingman · ×1
+- Turbo Basic · ×1
+- Turbo Pascal · ×1
+- Turbo Pascal OOP · ×1
+- Turing · ×1
+- Turing Award · ×1
+- Turing machine · ×1
+- TypeScript · ×1
+- UNESCO · ×1
+- USA Today · ×1
+- Unified Parallel C · ×1
+- Unisys · ×1
+- University of Auckland · ×1
+- University of California · ×1
+- University of Chicago · ×1
+- University of Coimbra · ×1
+- University of Freiburg · ×1
+- University of Illinois at Urbana–Champaign · ×1
+- University of Kent · ×1
+- University of Melbourne · ×1
+- University of Michigan · ×1
+- University of New Mexico · ×1
+- University of Nijmegen · ×1
+- University of St Andrews · ×1
+- University of Toronto · ×1
+- University of Washington · ×1
+- UnrealScript · ×1
+- Urs Hölzle · ×1
+- User:Yunasha Hotora · ×1
+- Uwe Schöning · ×1
+- V · ×1
+- V8 JavaScript · ×1
+- VBScript · ×1
+- Vala · ×1
+- Van Wijngaarden grammar · ×1
+- Vaughan Pratt · ×1
+- Vauquois triangle · ×1
+- Verse · ×1
+- Victor A. Vyssotsky · ×1
+- Victor Yngve · ×1
+- Vikram Adve · ×1
+- Viktor T. Toth · ×1
+- Vint Cerf · ×1
+- Viral B. Shah · ×1
+- Viral Shah · ×1
+- Virtualization development · ×1
+- VisSim · ×1
+- VisiCalc · ×1
+- VisiCorp · ×1
+- Visual Basic · ×1
+- Vitalik Buterin · ×1
+- Vulcan dBase-II · ×1
+- W3C · ×1
+- WSO2 · ×1
+- Ward Christensen · ×1
+- Ward Cunningham · ×1
+- Warnock · ×1
+- Warren Abstract Machine · ×1
+- Warren Teitelman · ×1
+- Wayne Ratliff · ×1
+- Web browsers · ×1
+- Web search engines · ×1
+- WebAssembly · ×1
+- Whetstone compiler · ×1
+- Whiley · ×1
+- Wietse Venema · ×1
+- Will Wright · ×1
+- William Cook · ×1
+- William Crowther · ×1
+- William Jolitz · ×1
+- William Pugh · ×1
+- Wim Ebbinkhuijsen · ×1
+- Windows · ×1
+- Windows 1.0 · ×1
+- Windows NT · ×1
+- Wolfram Alpha · ×1
+- Wolfram Language · ×1
+- Wolfram Research · ×1
+- Women in computing · ×1
+- World Wide Technology · ×1
+- World Wide Web · ×1
+- Wrocław · ×1
+- X Window System · ×1
+- XPL · ×1
+- XPath · ×1
+- XSLT · ×1
+- Xerox PARC · ×1
+- Xerox Star · ×1
+- Xojo · ×1
+- Yahoo! Store · ×1
+- Yang Zhilin · ×1
+- Yanhong Annie Liu · ×1
+- Yasmin Kafai · ×1
+- Year · ×1
+- Yoneda lemma · ×1
+- Yoneda product · ×1
+- Yoshihiko Futamura · ×1
+- Z notation · ×1
+- ZPL · ×1
+- ZX Spectrum · ×1
+- Zed Shaw · ×1
+- Zeev Suraski · ×1
+- Zig · ×1
+- Zodiac Working Group · ×1
+- Zoltan Somogyi · ×1
+- Zonnon · ×1
+- Zooko Wilcox-O'Hearn · ×1
+- ambiguity function · ×1
+- analysis of algorithms · ×1
+- articulatory synthesis · ×1
+- artificial intelligence · ×1
+- binary recompilers · ×1
+- blind signatures · ×1
+- community interpreting · ×1
+- competitive programmer · ×1
+- computer algebra · ×1
+- computer graphics · ×1
+- computer program · ×1
+- computer science · ×1
+- computer scientists · ×1
+- computer security · ×1
+- computer-aided design · ×1
+- concurrent computing · ×1
+- concurrent programming · ×1
+- constraint programming · ×1
+- dBase · ×1
+- data-flow analysis · ×1
+- dataflow architectures · ×1
+- dependency injection · ×1
+- design by contract · ×1
+- digital currency · ×1
+- distributed computing · ×1
+- editing the page · ×1
+- electronic mailing list · ×1
+- electronic voting · ×1
+- first-person shooters · ×1
+- formal verification · ×1
+- functional programming · ×1
+- genetic algorithms · ×1
+- improve this article · ×1
+- interactive fiction · ×1
+- intersection types · ×1
+- inversion of control · ×1
+- logic programming · ×1
+- machine translation · ×1
+- mobile computing · ×1
+- operating system · ×1
+- operating systems · ×1
+- optimizing compiler · ×1
+- optimizing compilers · ×1
+- other Atari video games · ×1
+- parallel computing · ×1
+- pattern recognition · ×1
+- pipes and filters · ×1
+- predicative programming · ×1
+- program optimization · ×1
+- program verification · ×1
+- programming languages · ×1
+- public key cryptography · ×1
+- rapid prototyping · ×1
+- regular expressions · ×1
+- relational model · ×1
+- reliability computing · ×1
+- reliable sources · ×1
+- reusable proof-of-work · ×1
+- separation logic · ×1
+- simulation software · ×1
+- sinewave synthesis · ×1
+- software componentry · ×1
+- software engineering · ×1
+- software verification · ×1
+- technical standards · ×1
+- the Story of Mel · ×1
+- time-lock puzzle · ×1
+- wearable computing · ×1
+- Ørjan Johansen · ×1

@@ -1,0 +1,788 @@
+# Missed-guess triage: typeface.md (2026-12-06)
+
+## typeface · Name a font or typeface
+
+- AI Disclaimer (×1): not an answer: A disclaimer phrase, not a font or typeface.
+- Academy Engraved (×1): **to the Inbox** as Academy Engraved (race): Academy Engraved LET is a real engraved-style display typeface shipped with Mac and Windows systems.
+- Adelle Sans (×1): **to the Inbox** as Adelle Sans (heisenbug): Adelle Sans is a real sans-serif companion to the Adelle slab serif family.
+- Adobe Originals (×1): not an answer: A type foundry's design group label, not a single named typeface family.
+- Adrian Frutiger (×1): not an answer: A type designer's name, not a typeface.
+- Agate (×1): not an answer: Unsure whether a named typeface called Agate is documented, so not counted.
+- Aharoni (×1): **to the Inbox** as Aharoni (heisenbug): Aharoni is a real Hebrew typeface bundled with Microsoft Office and Windows.
+- Aharoni Bold (×1): not an answer: A weight of Aharoni, which the prompt excludes.
+- Aharoni [ 6 ] (×1): the model's name 'Aharoni' is **in the Inbox only: still rejected in play**: The guess is the real typeface Aharoni with a stray citation marker attached.
+- Akzidenz-Grotesk and derivatives like Gothic 725 (×1): the model's name 'Akzidenz-Grotesk' is already in the bank: Akzidenz-Grotesk is a real historic grotesque typeface and the basis of Helvetica.
+- Al Bayan (×1): **to the Inbox** as Al Bayan (heisenbug): Al Bayan is a real Arabic typeface bundled with Windows.
+- Aldhabi (×1): **to the Inbox** as Aldhabi (heisenbug): Aldhabi is a real Arabic typeface bundled with Windows.
+- Aldhabi [ 6 ] (×1): the model's name 'Aldhabi' is **in the Inbox only: still rejected in play**: The guess is the real typeface Aldhabi with a stray citation marker attached.
+- Alignment (×1): not an answer: A text layout property, not a font.
+- All caps (×1): not an answer: A text casing style, not a typeface.
+- American Scribe (×1): not an answer: Unsure whether a named typeface by this name is documented, so not counted.
+- Andalus (×1): **to the Inbox** as Andalus (heisenbug): Andalus is a real Arabic typeface bundled with Windows.
+- Andalus [ 6 ] (×1): the model's name 'Andalus' is **in the Inbox only: still rejected in play**: The guess is the real typeface Andalus with a stray citation marker attached.
+- Angsana New (×1): **to the Inbox** as Angsana New (heisenbug): Angsana New is a real Thai typeface bundled with Windows.
+- Angsana New [ 6 ] (×1): the model's name 'Angsana New' is **in the Inbox only: still rejected in play**: The guess is the real typeface Angsana New with a stray citation marker attached.
+- AngsanaUPC (×1): **to the Inbox** as AngsanaUPC (heisenbug): AngsanaUPC is a real Thai typeface from the Angsana family.
+- AngsanaUPC [ 6 ] (×1): the model's name 'AngsanaUPC' is **in the Inbox only: still rejected in play**: The guess is the real typeface AngsanaUPC with a stray citation marker attached.
+- Anonymous Pro [ 1 ] (×1): the model's name 'Anonymous Pro' is already in the bank: Anonymous Pro is a real monospaced programming typeface, with the guess carrying a stray citation marker.
+- Antiqua (×1): **to the Inbox** as Antiqua (heisenbug): Linotype and Monotype have issued real typefaces named Antiqua.
+- Antique Olive and derivatives like Incised 901 (×1): the model's name 'Antique Olive' is already in the bank: Antique Olive is a real grotesque sans-serif typeface designed by Roger Excoffon.
+- Anuthin Wongsunkakon (×1): not an answer: Not confidently identifiable as a named font or font family.
+- Aparajita (×1): **to the Inbox** as Aparajita (race): Windows Devanagari/Latin font family shipped with Windows 7 and later.
+- Aparajita [ 6 ] (×1): the model's name 'Aparajita' is **in the Inbox only: still rejected in play**: Windows Devanagari/Latin font family; the bracketed citation marker is stripped.
+- Apple Braille (×1): **to the Inbox** as Apple Braille (race): Braille font bundled with macOS.
+- Apple Casual (×1): **to the Inbox** as Apple Casual (race): Casual-style font shipped in Apple's Mac OS font collection.
+- Apple Garamond (×1): **to the Inbox** as Apple Garamond (race): Garamond-style font bundled with classic Mac OS.
+- Apple Gothic (×1): **to the Inbox** as Apple Gothic (leak): Korean Hangul font bundled with macOS.
+- Apple LiGothic (×1): **to the Inbox** as Apple LiGothic (race): Traditional Chinese font bundled with macOS.
+- Apple LiSung (×1): **to the Inbox** as Apple LiSung (race): Traditional Chinese serif font bundled with macOS.
+- Apple Myungjo (×1): **to the Inbox** as Apple Myungjo (race): Korean serif (Myungjo) font bundled with macOS.
+- Apple's documentation (×1): not an answer: Refers to documentation, not a font.
+- AppleWorks (×1): not an answer: An application suite, not a font.
+- AquaKana (×1): **to the Inbox** as AquaKana (race): Japanese font bundled with Mac OS X.
+- Arabic (×1): not an answer: A writing system, not a font.
+- Arabic Typesetting (×1): **to the Inbox** as Arabic Typesetting (race): Arabic script font shipped with Windows Vista and later.
+- Arial Hebrew (×1): **to the Inbox** as Arial Hebrew (leak): Hebrew font bundled with macOS.
+- Arial Nova (×1): **to the Inbox** as Arial Nova (race): Font family shipped with Windows 10 and later.
+- Arial [ 6 ] (×1): the model's name 'Arial' is already in the bank: Extremely common sans-serif font; the bracketed citation marker is stripped.
+- Armenian (×1): not an answer: A writing system, not a font.
+- Arno * (×1): the model's name 'Arno' is already in the bank: Adobe's Arno serif font family; the asterisk is stripped.
+- Ascender (×1): not an answer: Usually refers to a foundry or a typographic term, not a specific font.
+- Aurora and derivatives like News 706 (×1): not an answer: A group of related fonts rather than a single named family.
+- Ayuthaya (×1): **to the Inbox** as Ayuthaya (race): Thai font bundled with macOS.
+- BIZ UDMincho Medium (×1): the model's name 'BIZ UDMincho' is already in the bank: Japanese Mincho font family by Morisawa; the weight name is dropped.
+- BMP (×1): not an answer: An image file format, not a font.
+- Baghdad (×1): not an answer: Not a font I can confirm as a named typeface.
+- Bahnschrift (×1): **to the Inbox** as Bahnschrift (race): Variable sans-serif shipped with Windows 10 and later.
+- Bahnschrift [ 6 ] (×1): the model's name 'Bahnschrift' is **in the Inbox only: still rejected in play**: Same Windows typeface, with a citation marker attached.
+- Bank Script (×1): not an answer: Not a font I can confirm as a named typeface.
+- Baseline (×1): not an answer: A typographic term, not a typeface.
+- Baskerville MT (×1): **to the Inbox** as Baskerville MT (npe): Monotype's version of the Baskerville transitional serif, widely shipped with Office.
+- Bastarda (×1): not an answer: A historical script style, not a specific named typeface family.
+- Batang [ 6 ] (×1): the model's name 'Batang' is already in the bank: Korean serif typeface shipped with Windows, with a citation marker attached.
+- BatangChe [ 6 ] (×1): the model's name 'BatangChe' is already in the bank: Fixed-width Korean typeface shipped with Windows, with a citation marker attached.
+- Bauhaus 93 (×1): **to the Inbox** as Bauhaus 93 (leak): Display typeface shipped with Microsoft Office and Windows.
+- Beijing (×1): not an answer: A city, not a typeface.
+- Bembo and derivatives like Aldine 401 (×1): the model's name 'Bembo' is already in the bank: Old-style serif typeface based on Renaissance designs, named in the guess.
+- Bengali (×1): not an answer: A writing script, not a named typeface.
+- BiauKai (×1): **to the Inbox** as BiauKai (heisenbug): Taiwanese Kai-style Chinese typeface shipped with Windows.
+- Big Caslon (×1): **to the Inbox** as Big Caslon (race): Display cut of the Caslon family by Morris Fuller Benton, shipped on Mac OS.
+- Bitstream Symbols (×1): not an answer: Not a font I can confirm as a named typeface.
+- Blackboard bold (×1): not an answer: A letter style used in mathematics, not a named font family.
+- Blackletter (×1): not an answer: A general typeface class, not a specific named font.
+- Blackletter type (×1): not an answer: A general typeface class, not a specific named font.
+- Blog (×1): not an answer: Not a typeface.
+- Bodoni 72 (×1): **to the Inbox** as Bodoni 72 (leak): Named Bodoni family variant designed for high-contrast display use.
+- Body height (×1): not an answer: A typographic measurement, not a typeface.
+- Bold (×1): not an answer: A weight or style, not a font family.
+- Book Antiqua (×1): **to the Inbox** as Book Antiqua (leak): Palatino-derived serif typeface shipped with Microsoft Office and Windows.
+- Book Antiqua [ 2 ] (×1): the model's name 'Book Antiqua' is **in the Inbox only: still rejected in play**: Palatino-derived serif typeface, with a citation marker attached.
+- Bradley Hand Bold (×1): not an answer: Bold is an individual weight of the Bradley Hand family, which the rules exclude.
+- Browallia New (×1): **to the Inbox** as Browallia New (race): A Windows Thai typeface family from Microsoft's core fonts.
+- Browallia New [ 6 ] (×1): the model's name 'Browallia New' is **in the Inbox only: still rejected in play**: Same Windows Thai typeface, with a stray citation marker.
+- BrowalliaUPC (×1): **to the Inbox** as BrowalliaUPC (heisenbug): A Windows Thai font from the Browallia family, with the UPC variant name.
+- BrowalliaUPC [ 6 ] (×1): the model's name 'BrowalliaUPC' is **in the Inbox only: still rejected in play**: Same Windows Thai font, with a stray citation marker.
+- Bullet (×1): not an answer: A typographic symbol, not a typeface.
+- Bézier curves (×1): not an answer: A mathematical curve concept used in font outlines, not a typeface.
+- CJK characters (×1): not an answer: A group of writing systems, not a typeface.
+- Calibri [ 6 ] (×1): the model's name 'Calibri' is already in the bank: Microsoft's Office default sans-serif typeface.
+- Calisto MT [ 2 ] (×1): the model's name 'Calisto MT' is already in the bank: A Monotype serif typeface bundled with Microsoft Office.
+- Calligraphy (×1): not an answer: A handwriting style and craft, not a named typeface.
+- Cambria Math [ 6 ] (×1): the model's name 'Cambria Math' is **in the Inbox only: still rejected in play**: Microsoft's math-oriented typeface shipped with Office.
+- Cambria [ 6 ] (×1): the model's name 'Cambria' is already in the bank: Microsoft's serif typeface designed for ClearType.
+- Camel case (×1): not an answer: A naming convention, not a typeface.
+- Canadian Syllabics (×1): not an answer: A writing system, not a typeface.
+- Candara [ 6 ] (×1): the model's name 'Candara' is already in the bank: Microsoft's humanist sans-serif typeface designed for ClearType.
+- Canela (×1): **to the Inbox** as Canela (heisenbug): A commercial serif typeface by Commercial Type.
+- Canons of page construction (×1): not an answer: A typographic layout theory, not a typeface.
+- Cantonese (×1): not an answer: A language, not a typeface.
+- Cap height (×1): not an answer: A typographic metric, not a typeface.
+- Capitalization (×1): not an answer: A text-casing concept, not a typeface.
+- Capitals (×1): not an answer: Uppercase letters, not a typeface.
+- Cascadia Code [ 6 ] (×1): the model's name 'Cascadia Code' is already in the bank: Microsoft's monospace programming font for Windows Terminal.
+- Casey (×1): not an answer: Not a recognised typeface.
+- Caslon Antique / Fifteenth Century (×1): the model's name 'Caslon Antique' is already in the bank: A display serif in the Caslon lineage; the slash-joined second name is not a recognised typeface.
+- Caslon Wyld (×1): not an answer: I can't confirm a typeface by this name; it may be a misremembered Caslon or Wild variant.
+- Category (×1): not an answer: A category is not a typeface or font family.
+- Century Gothic * (×1): the model's name 'Century Gothic' is already in the bank: Century Gothic is a widely distributed geometric sans-serif shipped with Microsoft Office.
+- Century Gothic [ 2 ] (×1): the model's name 'Century Gothic' is already in the bank: Century Gothic is a widely distributed geometric sans-serif shipped with Microsoft Office.
+- Century Schoolbook (×1): **to the Inbox** as Century Schoolbook (race): Century Schoolbook is a real serif typeface, documented in type references and shipped with Windows and TeX.
+- Century Schoolbook Monospace (×1): not an answer: I can't confirm a monospaced Century Schoolbook as a named font family.
+- Chalkboard (×1): **to the Inbox** as Chalkboard (leak): Chalkboard is a real macOS and iOS handwriting-style font.
+- Chalkduster (×1): **to the Inbox** as Chalkduster (race): Chalkduster is a real macOS font, documented in Apple's font list.
+- Character (×1): not an answer: A character is a unit of text, not a typeface.
+- Character encoding (×1): not an answer: Character encoding is a concept, not a font.
+- Charcoal CY (×1): **to the Inbox** as Charcoal CY (heisenbug): Charcoal CY is a real Cyrillic-capable variant of Apple's classic Charcoal system font.
+- Cheltenham and derivatives like Gloucester (×1): the model's name 'Cheltenham' is already in the bank: Cheltenham is a real serif typeface, with Gloucester as a documented derivative.
+- Cherokee (×1): **to the Inbox** as Plantagenet Cherokee (heisenbug): Plantagenet Cherokee is a real Windows font that supports the Cherokee script.
+- Chinese (×1): not an answer: Chinese is a language, not a typeface.
+- Choc and derivatives like Staccato 555 (×1): the model's name 'Choc' is already in the bank: Choc is a real display typeface, and Staccato 555 is a documented derivative.
+- Cicero (×1): not an answer: Cicero is a typographic measure unit, not a typeface I can confirm.
+- Cloud fonts in Office (×1): not an answer: This refers to a delivery mechanism, not a named typeface.
+- Cochin and derivatives like Engravers' Oldstyle 205 (×1): the model's name 'Cochin' is already in the bank: Cochin is a real serif typeface shipped with macOS, and Engravers' Oldstyle is a documented derivative.
+- Code2001 (×1): **to the Inbox** as Code2001 (heisenbug): Code2001 is a real Unicode-coverage font by James Kass, part of the Code2000 family.
+- Color printing (×1): not an answer: Color printing is a process, not a typeface.
+- Column (×1): not an answer: A column is a layout element, not a typeface.
+- Comic Mono [ 3 ] (×1): the model's name 'Comic Mono' is already in the bank: Comic Mono is a real monospaced font derived from the Comic Sans style.
+- Comic Sans MS [ 6 ] (×1): the model's name 'Comic Sans MS' is already in the bank: Comic Sans MS is a widely known Microsoft typeface.
+- Computer font (×1): not an answer: This is a generic description, not a named typeface.
+- Consolas Designer (×1): not an answer: Consolas is real, but I can't confirm a separate font called Consolas Designer.
+- Consolas [ 6 ] (×1): the model's name 'Consolas' is already in the bank: Microsoft's monospace font, common among developers; the bracketed suffix is an artifact.
+- Constantia [ 6 ] (×1): the model's name 'Constantia' is already in the bank: Microsoft serif typeface bundled with Windows, but fairly rare in casual conversation.
+- Consumer Health Privacy (×1): not an answer: Not a typeface; it is a privacy-related term.
+- Contribute (×1): not an answer: Adobe Contribute is authoring software, not a font.
+- Cooper (×1): **to the Inbox** as Cooper (leak): Cooper Black and Cooper Std are typeface families designed by Oswald Cooper.
+- Copperplate (×1): **to the Inbox** as Copperplate (leak): Copperplate Gothic is a documented typeface family.
+- Corbel [ 6 ] (×1): the model's name 'Corbel' is already in the bank: Microsoft ClearType sans-serif typeface; known mainly to Windows users and designers.
+- Cordia New (×1): **to the Inbox** as Cordia New (heisenbug): Windows Thai-script font, very rarely thought of outside Thai computing.
+- Cordia New [ 6 ] (×1): the model's name 'Cordia New' is **in the Inbox only: still rejected in play**: Windows Thai-script font; the bracketed suffix is an artifact.
+- CordiaUPC (×1): **to the Inbox** as CordiaUPC (heisenbug): Windows Thai font family from the UPC series, very rarely known.
+- CordiaUPC [ 6 ] (×1): the model's name 'CordiaUPC' is **in the Inbox only: still rejected in play**: Windows Thai font family from the UPC series; the bracketed suffix is an artifact.
+- Core fonts for the Web (×1): not an answer: A Microsoft font pack, not a single named typeface or family.
+- Coronet and derivatives like Ribbon 131 (×1): the model's name 'Coronet' is already in the bank: Coronet is a documented script typeface; the Ribbon 131 part is a derivative, not the answer itself.
+- Corsiva Hebrew (×1): **to the Inbox** as Corsiva Hebrew (heisenbug): Microsoft Windows font for Hebrew script, very rarely known.
+- Counter (×1): not an answer: Counter is a typographic term for enclosed letter space, not a typeface.
+- Courier Courier New (×1): the model's name 'Courier New' is already in the bank: Courier New is a common monospace typeface; the doubled name is a typing artifact.
+- Courier New [ 6 ] (×1): the model's name 'Courier New' is already in the bank: Common monospace typeface; the bracketed suffix is an artifact.
+- Cousine Designer (×1): the model's name 'Cousine' is already in the bank: Open-source monospace family by Steve Matteson; the 'Designer' part is extra text.
+- Cyrillic (×1): not an answer: Cyrillic is a writing system, not a typeface.
+- Cyrillic PT Fonts (×1): the model's name 'PT Fonts' is already in the bank: ParaType's PT font family (PT Sans, PT Serif); 'Cyrillic' is descriptive noise.
+- DFKai-SB (×1): **to the Inbox** as DFKai-SB (heisenbug): DynaFont Kai-style Chinese typeface, very rarely known outside Taiwan.
+- DFKai-SB [ 6 ] (×1): the model's name 'DFKai-SB' is **in the Inbox only: still rejected in play**: DynaFont Kai-style Chinese typeface; the bracketed suffix is an artifact.
+- Dark (×1): not an answer: Not a known typeface; it is a common word.
+- Dash (×1): not an answer: Not a known typeface; it is a punctuation mark or ordinary word.
+- DaunPenh (×1): **to the Inbox** as DaunPenh (heisenbug): Khmer-script font shipped with Windows, very rarely known.
+- DaunPenh [ 6 ] (×1): the model's name 'DaunPenh' is **in the Inbox only: still rejected in play**: Daun Penh is a Khmer font shipped with Windows, a real named typeface.
+- David (×1): **to the Inbox** as David (race): David is a Hebrew typeface shipped with Windows by Monotype.
+- David [ 6 ] (×1): the model's name 'David' is **in the Inbox only: still rejected in play**: David is a Hebrew typeface shipped with Windows by Monotype.
+- DecoType Naskh (×1): **to the Inbox** as DecoType Naskh (heisenbug): DecoType Naskh is a real Arabic-script typeface shipped with Windows.
+- DengXian (×1): **to the Inbox** as DengXian (leak): DengXian (等线) is a Chinese typeface shipped with Windows.
+- DengXian [ 6 ] (×1): the model's name 'DengXian' is **in the Inbox only: still rejected in play**: DengXian (等线) is a Chinese typeface shipped with Windows.
+- Descender (×1): not an answer: A descender is a part of a glyph, not a typeface.
+- Desktop publishing (×1): not an answer: Desktop publishing is an activity, not a typeface.
+- Devanagari (×1): not an answer: Devanagari is a writing system, not a named typeface or font family.
+- Diacritics (×1): not an answer: Diacritics are marks on letters, not a typeface.
+- Didone (×1): not an answer: Didone is a generic classification of typefaces, not a named one.
+- Digital typography (×1): not an answer: Digital typography is a field of practice, not a typeface.
+- DilleniaUPC (×1): **to the Inbox** as DilleniaUPC (heisenbug): DilleniaUPC is a real Thai-script typeface shipped with Windows.
+- DilleniaUPC [ 6 ] (×1): the model's name 'DilleniaUPC' is **in the Inbox only: still rejected in play**: DilleniaUPC is a real Thai-script typeface shipped with Windows.
+- Dingbat (×1): not an answer: Dingbat is a generic term for ornament glyphs, not a named font family.
+- Display (×1): not an answer: Display is a generic category of typeface, not a named one.
+- Display typeface (×1): not an answer: Display typeface is a generic category, not a named typeface.
+- Display typeface script (×1): not an answer: This is a generic description, not a named typeface.
+- DokChampa (×1): **to the Inbox** as DokChampa (heisenbug): DokChampa is a real Lao-script typeface shipped with Windows.
+- DokChampa [ 6 ] (×1): the model's name 'DokChampa' is **in the Inbox only: still rejected in play**: DokChampa is a real Lao-script typeface shipped with Windows.
+- Domaine (×1): **to the Inbox** as Domaine (heisenbug): Domaine is a commercial display typeface family from a type foundry.
+- Dotum [ 6 ] (×1): the model's name 'Dotum' is already in the bank: Dotum (돋움) is a Korean typeface shipped with Windows.
+- DotumChe [ 6 ] (×1): the model's name 'DotumChe' is already in the bank: DotumChe is a Korean monospaced typeface shipped with Windows.
+- Droid Sans Mono [ 5 ] (×1): the model's name 'Droid Sans Mono' is already in the bank: Droid Sans Mono is a Google/Android monospaced typeface widely used by developers.
+- Druk (×1): **to the Inbox** as Druk (heisenbug): Druk is a commercial display typeface family from a type foundry.
+- East Asian (×1): not an answer: A script category, not a named typeface.
+- Ebrima [ 6 ] (×1): the model's name 'Ebrima' is already in the bank: Ebrima is a Microsoft font for African scripts, shipped with Windows.
+- El Capitan (×1): not an answer: A macOS release name, not a font.
+- Em (×1): not an answer: A typographic unit, not a typeface.
+- Emoji (×1): not an answer: A character category, not a named font family.
+- En (×1): not an answer: A typographic unit, not a typeface.
+- Envy Code R [ 6 ] (×1): the model's name 'Envy Code R' is already in the bank: Envy Code R is a real monospaced programming font by Damien Guard.
+- Estrangelo Edessa (×1): **to the Inbox** as Estrangelo Edessa (leak): Estrangelo Edessa is a Microsoft Syriac font shipped with Windows.
+- Estrangelo Edessa [ 6 ] (×1): the model's name 'Estrangelo Edessa' is **in the Inbox only: still rejected in play**: Estrangelo Edessa is a Microsoft Syriac font shipped with Windows.
+- Etaoin shrdlu (×1): not an answer: A nonsense phrase of frequent letters from Linotype keyboards, not a font.
+- Ethiopic (×1): not an answer: A script name; no typeface is commonly documented under this exact name.
+- EucrosiaUPC (×1): **to the Inbox** as EucrosiaUPC (heisenbug): EucrosiaUPC is a Thai font in the UPC family distributed with Windows.
+- EucrosiaUPC [ 6 ] (×1): the model's name 'EucrosiaUPC' is **in the Inbox only: still rejected in play**: EucrosiaUPC is a Thai font in the UPC family distributed with Windows.
+- Euphemia UCAS (×1): **to the Inbox** as Euphemia UCAS (heisenbug): Euphemia UCAS is a Windows font for Canadian Aboriginal Syllabics.
+- Euphemia [ 6 ] (×1): the model's name 'Euphemia' is already in the bank: Euphemia is a Microsoft font with broad Unicode coverage, shipped with Windows.
+- Eurostile and derivatives like Square 721 (×1): the model's name 'Eurostile' is already in the bank: Eurostile is a real geometric display typeface, and the guess names it correctly.
+- Even working (×1): not an answer: Not a font name.
+- Everson Mono [ 7 ] (×1): the model's name 'Everson Mono' is already in the bank: Everson Mono is a real Unicode-focused monospace font by Michael Everson.
+- FF Meta * (×1): the model's name 'FF Meta' is already in the bank: FF Meta is a real sans-serif typeface designed by Erik Spiekermann.
+- Fabrizio Schiavi (×1): not an answer: A person's name, not a typeface.
+- Fallback font (×1): not an answer: A generic concept, not a named typeface.
+- Family (×1): not an answer: A generic term, not a named font family.
+- Family Name (×1): not an answer: A generic CSS-style term, not a named typeface.
+- FangSong (×1): **to the Inbox** as FangSong (race): FangSong (仿宋) is a real Chinese typeface family shipped with Windows.
+- FangSong [ 6 ] (×1): the model's name 'FangSong' is **in the Inbox only: still rejected in play**: FangSong (仿宋) is a real Chinese typeface family shipped with Windows.
+- Fangsong (×1): already added to the Inbox earlier in this run: A Chinese typeface family, documented in CJK type references, that few players would recall.
+- Fat face (×1): not an answer: A style classification for heavy Didone faces, not a named typeface.
+- Feature On Demand (×1): not an answer: An OpenType/font-feature concept, not a typeface.
+- Figure space (×1): not an answer: A Unicode whitespace character, not a font.
+- File:Magneto font.svg (×1): not an answer: A Wikimedia file name, not a font name.
+- Fira Code [ 8 ] (×1): the model's name 'Fira Code' is already in the bank: A widely used monospaced programming font by Mozilla, with a citation marker left on the name.
+- Fira Mono [ 9 ] (×1): the model's name 'Fira Mono' is already in the bank: A monospaced member of the Fira family, with a citation marker left on the name.
+- Fira Mono and Fira Code (×1): not an answer: Two fonts joined in one answer, so it is not a single named typeface.
+- Fira Sans and variants (×1): not an answer: A hedged answer naming a family plus unspecified variants, so it is not a clean single name.
+- Font (×1): not an answer: A generic term, not a named typeface.
+- Font catalog (×1): not an answer: A list or database of fonts, not a typeface.
+- Font computer (×1): not an answer: Not a recognised typeface or font name.
+- Font family (×1): not an answer: A concept describing a group of fonts, not a named typeface.
+- Font management software (×1): not an answer: A category of software, not a font.
+- Fontographer (×1): not an answer: A font-editing application, not a typeface.
+- Fonts on the Mac (×1): not an answer: A topic or documentation title, not a font name.
+- For position only (×1): not an answer: A phrase from print workflows, not a recognised typeface.
+- Founders Grotesk (×1): **to the Inbox** as Founders Grotesk (race): A real commercial grotesque typeface by Klim Type Foundry.
+- FrankRuehl (×1): **to the Inbox** as FrankRuehl (race): A real Hebrew serif typeface, shipped with Windows and documented by Monotype.
+- FrankRuehl [ 6 ] (×1): the model's name 'FrankRuehl' is **in the Inbox only: still rejected in play**: A real Hebrew serif typeface, with a citation marker left on the name.
+- Franklin Gothic * (×1): the model's name 'Franklin Gothic' is already in the bank: A widely used grotesque typeface family, with a footnote mark left on the name.
+- Franklin Gothic Medium (×1): **to the Inbox** as Franklin Gothic Medium (leak): A distinct named font shipped with Windows and Office, though it is also a weight of the Franklin Gothic family.
+- Franklin Gothic [ 6 ] (×1): the model's name 'Franklin Gothic' is already in the bank: A widely used grotesque typeface family, with a citation marker left on the name.
+- Free UCS Outline Fonts (×1): **to the Inbox** as Free UCS Outline Fonts (race): A named free font collection covering Unicode characters, documented by Markus Kuhn.
+- FreeMono (×1): **to the Inbox** as FreeMono (leak): A monospaced typeface in the GNU FreeFont family.
+- FreeMono [ 10 ] (×1): the model's name 'FreeMono' is **in the Inbox only: still rejected in play**: A real monospace typeface from the GNU FreeFont project; the bracketed size is noise.
+- FreesiaUPC (×1): **to the Inbox** as FreesiaUPC (heisenbug): A real Windows font from the Thai-Japanese UPC font set.
+- FreesiaUPC [ 6 ] (×1): the model's name 'FreesiaUPC' is **in the Inbox only: still rejected in play**: A real Windows font; the bracketed size is noise.
+- Frutiger and derivatives like Humanist 777 (×1): the model's name 'Frutiger' is already in the bank: Frutiger is a real, widely documented sans-serif typeface, and the rest of the guess is commentary.
+- Gabriola [ 6 ] (×1): the model's name 'Gabriola' is already in the bank: A real decorative Windows font; the bracketed size is noise.
+- Gadget (×1): not an answer: Not a font I can confidently identify.
+- Gadugi (×1): **to the Inbox** as Gadugi (heisenbug): A real Windows font from Microsoft, designed for Cherokee and other scripts.
+- Gadugi [ 6 ] (×1): the model's name 'Gadugi' is **in the Inbox only: still rejected in play**: A real Windows font; the bracketed size is noise.
+- Gaelic type (×1): not an answer: A general category of blackletter-style type, not a named typeface.
+- Gautami [ 6 ] (×1): the model's name 'Gautami' is already in the bank: A real Windows Telugu font; the bracketed size is noise.
+- Geeza Pro (×1): **to the Inbox** as Geeza Pro (heisenbug): A real macOS Arabic typeface.
+- Geezah (×1): not an answer: Not a font I can confidently identify as a named typeface.
+- Geneva CY (×1): the model's name 'Geneva' is already in the bank: Geneva is a real classic Mac typeface, and CY denotes its Cyrillic variant.
+- Georgia [ 6 ] (×1): the model's name 'Georgia' is already in the bank: A real, widely used serif typeface from Microsoft; the bracketed size is noise.
+- Gill Sans * Gill Sans Schoolbook (×1): the model's name 'Gill Sans' is already in the bank: Gill Sans is a real humanist sans-serif typeface, and Gill Sans Schoolbook is a real variant.
+- Gill Sans Nova (×1): **to the Inbox** as Gill Sans Nova (race): A real Monotype revival of the Gill Sans design.
+- Gisha (×1): **to the Inbox** as Gisha (heisenbug): A real Windows Hebrew typeface.
+- Gisha [ 6 ] (×1): the model's name 'Gisha' is **in the Inbox only: still rejected in play**: A real Windows Hebrew typeface; the bracketed size is noise.
+- GitHub issue #188 (×1): not an answer: A bug-tracker reference, not a typeface.
+- Glyph (×1): not an answer: A generic term for a character shape, not a named typeface.
+- Go Mono [ 11 ] (×1): the model's name 'Go Mono' is already in the bank: A real monospace typeface from the Go project; the bracketed size is noise.
+- Google (×1): not an answer: A company name, not a typeface; Google Sans would be the typeface.
+- Gotham * (×1): the model's name 'Gotham' is already in the bank: Gotham is a real geometric sans-serif typeface by Hoefler&Co; the asterisk is noise.
+- Goudy (×1): the model's name 'Goudy Old Style' is already in the bank: Goudy Old Style is a real serif typeface by Frederic Goudy, and this is a shortened form of it.
+- Goudy Old Style / Goudy (×1): the model's name 'Goudy Old Style' is already in the bank: Goudy Old Style is a real serif typeface by Frederic Goudy.
+- Goudy Stout (×1): **to the Inbox** as Goudy Stout (race): A real display typeface by Frederic Goudy, known mainly to type enthusiasts and some Windows users.
+- Grand Slang (×1): not an answer: Not confidently identifiable as a real named typeface.
+- Grasset (×1): not an answer: Not confidently identifiable as a real named typeface.
+- Greek (×1): not an answer: A writing system, not a named typeface.
+- Gujarati (×1): not an answer: A writing system, not a named typeface.
+- Gulim [ 6 ] (×1): the model's name 'Gulim' is already in the bank: A standard Korean typeface shipped with Windows.
+- GulimChe [ 6 ] (×1): the model's name 'GulimChe' is already in the bank: The fixed-width Korean font family variant of Gulim shipped with Windows.
+- Gung Seoche (×1): the model's name 'Gungsuh' is already in the bank: The Korean-script name for the Gungsuh typeface, a Windows Korean font.
+- Gungsuh [ 6 ] (×1): the model's name 'Gungsuh' is already in the bank: A standard Korean brush-style typeface shipped with Windows.
+- GungsuhChe [ 6 ] (×1): the model's name 'GungsuhChe' is already in the bank: The fixed-width Korean font family variant of Gungsuh shipped with Windows.
+- Gurmukhi (×1): not an answer: A writing system, not a named typeface.
+- Hack [ 12 ] (×1): the model's name 'Hack' is already in the bank: A real open-source monospace font for programming, by Source Foundry.
+- Handwriting (×1): not an answer: A generic term for a style, not a named typeface.
+- Handwriting script (×1): not an answer: A generic term for a style, not a named typeface.
+- Hangangche (×1): not an answer: Not confidently identifiable as a real named typeface.
+- Hanging punctuation (×1): not an answer: A typographic concept, not a typeface.
+- Hanja (×1): not an answer: Chinese characters used in Korean, not a typeface.
+- Harlow Solid Italic (×1): not an answer: A specific style of the Harlow typeface, and individual styles are excluded.
+- HeadlineA (×1): not an answer: Not confidently identifiable as a real named typeface.
+- Hebrew (×1): not an answer: A writing system, not a named typeface.
+- Hebrew script (×1): not an answer: A writing system, not a named typeface.
+- Hei (×1): not an answer: A generic Chinese term for sans-serif styles, not a specific named typeface.
+- Helvetica CY (×1): **to the Inbox** as Helvetica CY (race): A real Helvetica variant with Cyrillic character support in the PostScript font set.
+- Helvetica Neue (×1): **to the Inbox** as Helvetica Neue (npe): A widely used redesign of Helvetica, a common font on Apple and Adobe systems.
+- Helvetica and derivatives like Helvetica Neue and Swiss 721 (×1): not an answer: A multi-name phrase rather than a single named typeface.
+- Herculanum (×1): **to the Inbox** as Herculanum (leak): A decorative serif typeface bundled with macOS and iOS.
+- Hermann Zapf (×1): not an answer: A type designer, not a typeface.
+- High Sierra (×1): not an answer: A macOS release name, not a font.
+- High contrast (×1): not an answer: A typographic property, not a named typeface.
+- Hinting (×1): not an answer: A rendering technique, not a font.
+- Hiragino Mincho Pro (×1): **to the Inbox** as Hiragino Mincho Pro (race): A Japanese serif font family shipped with macOS.
+- Hiragino Mincho ProN (×1): **to the Inbox** as Hiragino Mincho ProN (race): The ProN variant of the Hiragino Mincho font family shipped with macOS.
+- History of Western typography (×1): not an answer: A topic, not a typeface.
+- HoloLens MDL2 Assets (×1): **to the Inbox** as Segoe MDL2 Assets (heisenbug): Microsoft's icon font, originally named HoloLens MDL2 Assets.
+- Horizon (×1): not an answer: No well-known typeface by this name.
+- Horizontal aspects (×1): not an answer: A typographic concept, not a font.
+- Humanist (×1): not an answer: A type classification, not a named typeface.
+- Hyphen (×1): not an answer: A punctuation character, not a font.
+- Hyphen minus sign (×1): not an answer: A character, not a font.
+- Höfðaletur (×1): not an answer: Not a clearly identifiable named typeface.
+- IBM Plex Mono * (×1): the model's name 'IBM Plex Mono' is already in the bank: IBM's open-source monospaced font family, popular with developers.
+- IBM Plex Mono [ 13 ] (×1): the model's name 'IBM Plex Mono' is already in the bank: IBM's open-source monospaced font family, with a citation marker in the guess.
+- IBM Plex Sans * (×1): the model's name 'IBM Plex Sans' is already in the bank: IBM's open-source sans-serif font family.
+- IBM Plex Serif * (×1): the model's name 'IBM Plex Serif' is already in the bank: IBM's open-source serif font family.
+- IPA (×1): not an answer: Usually refers to the International Phonetic Alphabet, not a typeface.
+- ISO 8859-x (×1): not an answer: A character encoding standard, not a font.
+- ITF Devanagari (×1): **to the Inbox** as ITF Devanagari (heisenbug): A Devanagari font family from the Indian Type Foundry, distributed via Google Fonts.
+- Image (×1): not an answer: Not a font.
+- Impact [ 6 ] (×1): the model's name 'Impact' is already in the bank: Monotype's bold condensed sans-serif, widely known from meme captions.
+- Inai Mathi (×1): not an answer: Unsure whether this is a documented typeface.
+- InaiMathi (×1): **to the Inbox** as InaiMathi (race): A Tamil Unicode font bundled with Windows, known mainly to Tamil users and font enthusiasts.
+- Inconsolata [ 14 ] (×1): the model's name 'Inconsolata' is already in the bank: A widely used open-source monospace font favored by programmers and in many code editors.
+- Indic scripts (×1): not an answer: A category of writing systems, not a named typeface.
+- Initial (×1): not an answer: A generic word for a letter, not a named font family.
+- Ink Free (×1): **to the Inbox** as Ink Free (leak): A handwriting-style font bundled with Windows 10 and later.
+- Ink Free [ 6 ] (×1): the model's name 'Ink Free' is **in the Inbox only: still rejected in play**: A handwriting-style font bundled with Windows 10 and later.
+- Ink trap (×1): not an answer: A typographic design feature of letterforms, not a typeface.
+- Insular (×1): not an answer: A historical script style, not a clearly named typeface family I can confirm.
+- Intel One Mono [ 15 ] (×1): the model's name 'Intel One Mono' is already in the bank: A monospace font released by Intel as an open-source programming typeface in 2020.
+- Intellectual property protection of typefaces (×1): not an answer: A legal topic, not a font.
+- Intentionally blank page (×1): not an answer: A page-layout concept, not a typeface.
+- Interpunct (×1): not an answer: A punctuation mark (middle dot), not a font.
+- Iosevka [ 16 ] (×1): the model's name 'Iosevka' is already in the bank: A narrow monospace programming font by Belleve Invis, popular with developers.
+- IrisUPC (×1): **to the Inbox** as IrisUPC (heisenbug): A Thai-script font shipped with Microsoft Office and Windows, rarely known outside Thai-language contexts.
+- IrisUPC [ 6 ] (×1): the model's name 'IrisUPC' is **in the Inbox only: still rejected in play**: A Thai-script font shipped with Microsoft Office and Windows, rarely known outside Thai-language contexts.
+- Iskoola Pota (×1): **to the Inbox** as Iskoola Pota (heisenbug): A Sinhala-script font bundled with Windows, very rarely recalled by general players.
+- Iskoola Pota [ 6 ] (×1): the model's name 'Iskoola Pota' is **in the Inbox only: still rejected in play**: A Sinhala-script font bundled with Windows, very rarely recalled by general players.
+- Italics (×1): not an answer: A style variant, not a named font family.
+- Japanese (×1): not an answer: A language, not a typeface.
+- Japanese Gothic (×1): not an answer: A generic descriptive phrase, not a specific named font I can confirm.
+- JasmineUPC (×1): **to the Inbox** as JasmineUPC (heisenbug): A Thai-script font shipped with Microsoft Office and Windows, rarely known outside Thai-language contexts.
+- JasmineUPC [ 6 ] (×1): the model's name 'JasmineUPC' is **in the Inbox only: still rejected in play**: A Thai-script font shipped with Microsoft Office and Windows, rarely known outside Thai-language contexts.
+- Javanese (×1): not an answer: A language and script, not a typeface.
+- Javanese Text (×1): **to the Inbox** as Javanese Text (heisenbug): A Javanese-script font bundled with Windows 10, very rarely recalled by general players.
+- Javanese Text [ 6 ] (×1): the model's name 'Javanese Text' is **in the Inbox only: still rejected in play**: A Javanese-script font bundled with Windows 10, very rarely recalled by general players.
+- JetBrains Mono [ 17 ] (×1): the model's name 'JetBrains Mono' is already in the bank: A widely used programming typeface from JetBrains, so most developers would know it but it is not a household name.
+- Johnston/New Johnston (×1): the model's name 'Johnston' is already in the bank: Johnston is the London Underground typeface, and New Johnston is its revision, both documented named families.
+- Jung Gothic (×1): not an answer: Unsure whether this is a real named typeface.
+- Kabel and clones like Geometric 231 (×1): the model's name 'Kabel' is already in the bank: Kabel is a 1927 German geometric sans-serif by Ludwig Goller, with Geometric 231 as a documented clone.
+- Kai (×1): not an answer: Too ambiguous to be a specific named font; it is a shorthand for KaiTi.
+- KaiTi (×1): **to the Inbox** as KaiTi (race): KaiTi (楷体) is a standard Chinese regular-script font shipped with Windows.
+- KaiTi [ 6 ] (×1): the model's name 'KaiTi' is **in the Inbox only: still rejected in play**: KaiTi (楷体) is a standard Chinese regular-script font shipped with Windows.
+- Kaiti SC (×1): **to the Inbox** as Kaiti SC (heisenbug): Kaiti SC is a Simplified Chinese Kaiti font bundled with macOS.
+- Kalinga (×1): **to the Inbox** as Kalinga (heisenbug): Kalinga is a Microsoft font for Indic scripts shipped with Windows.
+- Kalinga [ 6 ] (×1): the model's name 'Kalinga' is **in the Inbox only: still rejected in play**: Kalinga is a Microsoft font for Indic scripts shipped with Windows.
+- Kannada (×1): not an answer: Kannada is a writing system, not a typeface.
+- Kartika (×1): **to the Inbox** as Kartika (heisenbug): Kartika is a Microsoft font for Malayalam script shipped with Windows.
+- Kartika [ 6 ] (×1): the model's name 'Kartika' is **in the Inbox only: still rejected in play**: Kartika is a Microsoft font for Malayalam script shipped with Windows.
+- Kerning (×1): not an answer: Kerning is a typographic spacing concept, not a font.
+- Keyboard (×1): not an answer: Keyboard is a hardware input device, not a font.
+- Khmer UI (×1): **to the Inbox** as Khmer UI (heisenbug): Khmer UI is a Microsoft Khmer-script font shipped with Windows.
+- Khmer UI [ 6 ] (×1): the model's name 'Khmer UI' is **in the Inbox only: still rejected in play**: Khmer UI is a Microsoft Khmer-script font shipped with Windows.
+- KodchiangUPC (×1): **to the Inbox** as KodchiangUPC (heisenbug): KodchiangUPC is a documented Thai font from the Thai font collection.
+- KodchiangUPC [ 6 ] (×1): the model's name 'KodchiangUPC' is **in the Inbox only: still rejected in play**: KodchiangUPC is a documented Thai font from the Thai font collection.
+- Kohinoor Devanagari (×1): **to the Inbox** as Kohinoor Devanagari (heisenbug): Kohinoor Devanagari is a Devanagari font bundled with macOS.
+- Kokila (×1): **to the Inbox** as Kokila (heisenbug): Kokila is a Microsoft Devanagari font shipped with Windows.
+- Kokila [ 6 ] (×1): the model's name 'Kokila' is **in the Inbox only: still rejected in play**: Kokila is a Microsoft Devanagari font shipped with Windows.
+- Korean (×1): not an answer: Korean is a language, not a typeface.
+- Koren (×1): not an answer: Unsure whether this is a real named typeface.
+- Krungthep (×1): **to the Inbox** as Krungthep (heisenbug): Krungthep is a Thai font bundled with macOS.
+- KufiStandard GK (×1): **to the Inbox** as Kufi Standard GK (heisenbug): Monotype Arabic display font shipped with Microsoft Office and Windows.
+- Lao (×1): not an answer: Lao is a writing system, not a typeface name.
+- Lao UI [ 6 ] (×1): **to the Inbox** as Lao UI (race): Lao UI is a Windows system font for Lao script; the bracketed suffix is a footnote artifact.
+- Latha (×1): **to the Inbox** as Latha (race): Latha is a Microsoft Windows font for Tamil script.
+- Latha [ 6 ] (×1): the model's name 'Latha' is **in the Inbox only: still rejected in play**: Latha is a Microsoft Windows font for Tamil script; the bracketed suffix is a footnote artifact.
+- Latin (×1): not an answer: Latin is a script, not a named typeface.
+- Latin Wide (×1): not an answer: Not a recognised named font family.
+- Leader (×1): not an answer: A typographic dot leader, not a font.
+- Leading (×1): not an answer: A spacing term, not a font.
+- Leelawadee (×1): **to the Inbox** as Leelawadee (race): Leelawadee is a Microsoft Windows font family for Thai script.
+- Leelawadee UI (×1): **to the Inbox** as Leelawadee UI (race): Leelawadee UI is a Microsoft Windows UI font for Thai script.
+- Leelawadee UI [ 6 ] (×1): the model's name 'Leelawadee UI' is **in the Inbox only: still rejected in play**: Leelawadee UI is a Microsoft Windows UI font; the bracketed suffix is a footnote artifact.
+- Leelawadee [ 6 ] (×1): the model's name 'Leelawadee' is **in the Inbox only: still rejected in play**: Leelawadee is a Microsoft Windows font for Thai script; the bracketed suffix is a footnote artifact.
+- Legibility Group (×1): not an answer: A typeface classification category, not a font.
+- Letter Gothic [ 18 ] (×1): the model's name 'Letter Gothic' is already in the bank: Letter Gothic is a monospaced typewriter-style typeface; the bracketed suffix is a footnote artifact.
+- Letter case (×1): not an answer: A typographic concept, not a font.
+- Letter spacing (×1): not an answer: A typographic property, not a font.
+- Lettering (×1): not an answer: A craft or art of letterforms, not a named font.
+- Letterpress (×1): not an answer: A printing technique, not a font.
+- Levenim MT (×1): **to the Inbox** as Levenim MT (heisenbug): Monotype Hebrew font shipped with Microsoft Office and Windows.
+- Levenim MT [ 6 ] (×1): the model's name 'Levenim MT' is **in the Inbox only: still rejected in play**: Monotype Hebrew font shipped with Microsoft Office; the bracketed suffix is a footnote artifact.
+- Lexia (×1): not an answer: Not confidently recognised as a named typeface.
+- LiHei Pro (×1): **to the Inbox** as LiHei Pro (heisenbug): LiHei Pro (儷黑 Pro) is a Chinese sans-serif font shipped with macOS.
+- LiSong Pro (×1): **to the Inbox** as LiSong Pro (heisenbug): LiSong Pro (儷宋 Pro) is a Chinese serif font shipped with macOS.
+- Ligature (×1): not an answer: A typographic feature, not a font.
+- Light (×1): not an answer: A weight of many families, not a typeface name in its own right.
+- LilyUPC (×1): **to the Inbox** as LilyUPC (heisenbug): A real Lily family of Thai-oriented fonts shipped with some Windows and Linux systems.
+- LilyUPC [ 6 ] (×1): the model's name 'LilyUPC' is **in the Inbox only: still rejected in play**: Same real font as LilyUPC; the bracketed number is a stray citation marker.
+- Line length (×1): not an answer: A typographic measure, not a typeface.
+- List (×1): not an answer: A generic word, not a typeface.
+- List of Apple typefaces (×1): not an answer: A list article, not a single typeface.
+- List of CJK fonts (×1): not an answer: A list article, not a single typeface.
+- List of display typefaces (×1): not an answer: A list article, not a single typeface.
+- List of monospaced typefaces (×1): not an answer: A list article, not a single typeface.
+- List of public signage typefaces (×1): not an answer: A list article, not a single typeface.
+- List of sans serif typefaces (×1): not an answer: A list article, not a single typeface.
+- List of script typefaces (×1): not an answer: A list article, not a single typeface.
+- List of serif typefaces (×1): not an answer: A list article, not a single typeface.
+- List of typefaces (×1): not an answer: A list article, not a single typeface.
+- List of typefaces designed by Frederic Goudy (×1): not an answer: A list article, not a single typeface.
+- List of typefaces included with Microsoft Windows (×1): not an answer: A list article, not a single typeface.
+- List of typefaces included with macOS (×1): not an answer: A list article, not a single typeface.
+- Lorem ipsum (×1): not an answer: Placeholder text, not a typeface.
+- Lucas de Groot (×1): not an answer: A type designer, not a typeface.
+- Lucida * and variants (×1): the model's name 'Lucida' is already in the bank: Refers to the real Lucida family; the asterisk and 'variants' are noise.
+- Lucida Bright * (×1): the model's name 'Lucida Bright' is **in the Inbox only: still rejected in play**: A real serif member of the Lucida family; the asterisk is noise.
+- Lucida Console (×1): **to the Inbox** as Lucida Console (npe): A real monospaced font that ships with Windows and is familiar to programmers.
+- Lucida Console [ 20 ] (×1): the model's name 'Lucida Console' is **in the Inbox only: still rejected in play**: Same real font as Lucida Console; the bracketed number is a stray citation marker.
+- Lucida Console [ 6 ] (×1): the model's name 'Lucida Console' is **in the Inbox only: still rejected in play**: Same real font as Lucida Console; the bracketed number is a stray citation marker.
+- Lucida Sans (×1): **to the Inbox** as Lucida Sans (leak): A real sans-serif member of the Lucida family, less widely known than Lucida Console.
+- Ludwig & Mayer (×1): not an answer: It is a type foundry, not a typeface.
+- Luminari (×1): **to the Inbox** as Luminari (leak): Luminari is a decorative fantasy font shipped with Windows and Mac Office.
+- MES-1 (×1): not an answer: Not a recognisable named typeface, so unsure.
+- MS Gothic [ 6 ] (×1): the model's name 'MS Gothic' is **in the Inbox only: still rejected in play**: MS Gothic is a Japanese Windows typeface documented on Wikipedia.
+- MS Mincho [ 6 ] (×1): the model's name 'MS Mincho' is **in the Inbox only: still rejected in play**: MS Mincho is a Japanese Windows serif typeface documented on Wikipedia.
+- MS PGothic [ 6 ] (×1): **to the Inbox** as MS PGothic (leak): MS PGothic is the proportional-spacing variant of MS Gothic, a named Windows font.
+- MS PMincho [ 6 ] (×1): **to the Inbox** as MS PMincho (race): MS PMincho is the proportional Japanese Mincho font shipped with Windows.
+- MS UI Gothic [ 6 ] (×1): **to the Inbox** as MS UI Gothic (race): MS UI Gothic is a Japanese Windows UI font documented on Wikipedia.
+- MV Boli [ 6 ] (×1): **to the Inbox** as MV Boli (race): MV Boli is a Windows decorative font included with Windows Vista and later.
+- Mac OS 8 (×1): not an answer: This is an operating system version, not a font.
+- Mac OS 8.5 (×1): not an answer: This is an operating system version, not a font.
+- Mac OS 9 (×1): not an answer: This is an operating system version, not a font.
+- Mac OS X 10.0 (×1): not an answer: This is an operating system version, not a font.
+- Mac OS X 10.5 (×1): not an answer: This is an operating system version, not a font.
+- Macintosh (×1): not an answer: This names a computer line, not a typeface.
+- Magneto (×1): **to the Inbox** as Magneto (race): Magneto is a decorative display font bundled with Microsoft Office.
+- Main article (×1): not an answer: This is a Wikipedia hatnote phrase, not a font.
+- Malayalam (×1): not an answer: Malayalam is a writing script and language, not a typeface.
+- Malgun Gothic [ 6 ] (×1): the model's name 'Malgun Gothic' is already in the bank: Malgun Gothic is the default Korean Windows sans-serif typeface.
+- Manchu (×1): not an answer: Manchu is a writing script and language, not a typeface.
+- Mangal (×1): **to the Inbox** as Mangal (race): Mangal is a Devanagari typeface shipped with Windows.
+- Mangal [ 6 ] (×1): the model's name 'Mangal' is **in the Inbox only: still rejected in play**: Mangal is a Devanagari typeface shipped with Windows.
+- Margin (×1): not an answer: This is a layout term, not a typeface.
+- Marion (×1): not an answer: Not a confidently recognised named typeface, so unsure.
+- Marker Felt (×1): **to the Inbox** as Marker Felt (leak): Marker Felt is a handwritten-style Apple font bundled with macOS.
+- Marlett [ 6 ] (×1): the model's name 'Marlett' is already in the bank: Marlett is a real Windows symbol font; the bracketed suffix is not part of the name.
+- Matthew Carter (×1): not an answer: Matthew Carter is a type designer, not a typeface.
+- Mean line (×1): not an answer: Mean line is a typographic term for a line of text metrics, not a font.
+- Melior and derivatives like Zapf Elliptical 711 (×1): the model's name 'Melior' is **in the Inbox only: still rejected in play**: Melior is a real typeface designed by Hermann Zapf; the derivatives mentioned are not separately named here.
+- Menlo [ 21 ] (×1): the model's name 'Menlo' is already in the bank: Menlo is a real monospace font widely used by macOS and developers; the bracketed suffix is not part of the name.
+- Metric units (×1): not an answer: Metric units are measurement systems, not fonts.
+- Microprinting (×1): not an answer: Microprinting is a security printing technique, not a typeface.
+- Microsoft Himalaya (×1): **to the Inbox** as Microsoft Himalaya (heisenbug): Microsoft Himalaya is a real Windows font for Tibetan script.
+- Microsoft New Tai Lue (×1): **to the Inbox** as Microsoft New Tai Lue (heisenbug): Microsoft New Tai Lue is a real Windows font for the New Tai Lue script.
+- Microsoft Office (×1): not an answer: Microsoft Office is a software suite, not a font.
+- Microsoft PhagsPa (×1): **to the Inbox** as Microsoft PhagsPa (heisenbug): Microsoft PhagsPa is a real Windows font for the Phags-pa script.
+- Microsoft PhagsPa [ 6 ] (×1): the model's name 'Microsoft PhagsPa' is **in the Inbox only: still rejected in play**: Microsoft PhagsPa is a real Windows font; the bracketed suffix is not part of the name.
+- Microsoft Tai Le (×1): **to the Inbox** as Microsoft Tai Le (heisenbug): Microsoft Tai Le is a real Windows font for the Tai Le script.
+- Microsoft Tai Le [ 6 ] (×1): the model's name 'Microsoft Tai Le' is **in the Inbox only: still rejected in play**: Microsoft Tai Le is a real Windows font; the bracketed suffix is not part of the name.
+- Microsoft Uighur (×1): **to the Inbox** as Microsoft Uighur (heisenbug): Microsoft Uighur is a real Windows font for the Uyghur Arabic script.
+- Microsoft Uighur [ 6 ] (×1): the model's name 'Microsoft Uighur' is **in the Inbox only: still rejected in play**: Microsoft Uighur is a real Windows font; the bracketed suffix is not part of the name.
+- Microsoft Windows (×1): not an answer: Microsoft Windows is an operating system, not a font.
+- Microsoft YaHei [ 6 ] (×1): the model's name 'Microsoft YaHei' is already in the bank: Microsoft YaHei is a real Windows font for Chinese text; the bracketed suffix is not part of the name.
+- Microsoft Yi Baiti (×1): **to the Inbox** as Microsoft Yi Baiti (heisenbug): Microsoft Yi Baiti is a real Windows font for the Yi script.
+- Microtypography (×1): not an answer: Microtypography is a typesetting technique, not a typeface.
+- Minchō (×1): **to the Inbox** as Minchō (race): Minchō (Mincho) is a real Japanese serif typeface family.
+- Ming (×1): not an answer: Ming is a general Chinese typeface style category rather than a specific named font family, so this is unsure.
+- Ming/Song (×1): not an answer: Ming/Song names two general Chinese typeface style categories rather than one specific font.
+- MingLiU (×1): **to the Inbox** as MingLiU (race): MingLiU is a real Traditional Chinese font shipped with Windows.
+- MingLiU-ExtB (×1): **to the Inbox** as MingLiU-ExtB (heisenbug): MingLiU-ExtB is a real Windows font family covering CJK Extension B characters.
+- MingLiU_HKSCS [ 6 ] (×1): **to the Inbox** as MingLiU_HKSCS (race): A real Windows Traditional Chinese font variant of MingLiU, documented on Wikipedia.
+- Minion * (×1): the model's name 'Minion' is already in the bank: Adobe's Minion is a real serif typeface designed by Robert Slimbach.
+- Miriam (×1): **to the Inbox** as Miriam (heisenbug): Miriam is a Microsoft Hebrew typeface shipped with Windows.
+- Miriam Fixed [ 6 ] (×1): **to the Inbox** as Miriam Fixed (heisenbug): Miriam Fixed is the monospaced companion of the Miriam Hebrew font.
+- Miriam [ 6 ] (×1): the model's name 'Miriam' is **in the Inbox only: still rejected in play**: Miriam is a Microsoft Hebrew typeface shipped with Windows.
+- Mistral and derivatives like Staccato 222 (×1): the model's name 'Mistral' is already in the bank: Mistral is a real Monotype brush-script typeface, and the guess names it as the base family.
+- Modern (×1): not an answer: Modern is a generic font-family classification, not a specific named typeface.
+- Modernised Old Style (×1): not an answer: This is a style category for typefaces, not a named typeface.
+- Monaco CY (×1): **to the Inbox** as Monaco CY (heisenbug): Monaco CY is the Cyrillic-script variant of Apple's Monaco font.
+- Monaco [ 22 ] (×1): the model's name 'Monaco' is already in the bank: Monaco is Apple's classic monospaced font, long used as the Terminal default.
+- Mongolian (×1): not an answer: Mongolian is a writing system, not a named typeface.
+- Mongolian Baiti (×1): **to the Inbox** as Mongolian Baiti (heisenbug): Mongolian Baiti is a Microsoft font for the Mongolian script.
+- Mongolian Baiti [ 6 ] (×1): the model's name 'Mongolian Baiti' is **in the Inbox only: still rejected in play**: Mongolian Baiti is a Microsoft font for the Mongolian script.
+- Monofur [ 23 ] (×1): the model's name 'Monofur' is already in the bank: Monofur is a real free monospaced programming typeface.
+- Monospace (×1): not an answer: Monospace is a generic category and CSS family name, not a specific typeface.
+- Monospaced (×1): not an answer: Monospaced is a generic description, not a named typeface.
+- Monospaced font (×1): not an answer: This is a generic description, not a named typeface.
+- Monotype LingWai Medium (×1): **to the Inbox** as Monotype LingWai Medium (heisenbug): Monotype LingWai is a real Chinese font family, and LingWai Medium is its distinct Windows font name.
+- MoolBoran (×1): **to the Inbox** as MoolBoran (heisenbug): MoolBoran is a Microsoft Khmer script typeface shipped with Windows.
+- MoolBoran [ 6 ] (×1): the model's name 'MoolBoran' is **in the Inbox only: still rejected in play**: MoolBoran is a Microsoft Khmer script typeface shipped with Windows.
+- Movable type (×1): not an answer: Movable type is a printing technique, not a typeface.
+- Mrs Eaves * (×1): the model's name 'Mrs Eaves' is already in the bank: Mrs Eaves is a real serif typeface by Zuzana Licko for Emigre, based on Baskerville.
+- Mshtakan (×1): **to the Inbox** as Mshtakan (heisenbug): Mshtakan is a real Armenian-script typeface.
+- Multilingual (×1): not an answer: Multilingual describes a property of fonts, not a named typeface.
+- Myanmar (×1): not an answer: Myanmar is a country and script name, not a specific named typeface.
+- Myanmar Text (×1): **to the Inbox** as Myanmar Text (leak): Microsoft's Myanmar script font bundled with Windows 8.1 and later.
+- Myanmar Text [ 6 ] (×1): the model's name 'Myanmar Text' is **in the Inbox only: still rejected in play**: Same Microsoft Myanmar Text font; the bracketed note is not part of the name.
+- Myriad * (×1): the model's name 'Myriad' is already in the bank: Adobe's Myriad sans-serif typeface by Slimbach and Twombly, documented in Adobe's type catalogue.
+- Myriad Arabic (×1): **to the Inbox** as Myriad Arabic (race): Microsoft's Arabic companion to Myriad, shipped with Office.
+- N'Ko (×1): not an answer: N'Ko is a writing system, not a named typeface.
+- NK57 Monospace [ 25 ] (×1): **to the Inbox** as NK57 Monospace (heisenbug): Japanese monospace font shipped with Windows, documented in Microsoft's font listings.
+- NSimSun [ 6 ] (×1): **to the Inbox** as NSimSun (leak): Windows Chinese monospace-leaning font, the monospaced counterpart to SimSun.
+- Nadeem (×1): **to the Inbox** as Nadeem (heisenbug): Arabic typeface bundled with Windows for Arabic-script text.
+- Narkisim (×1): **to the Inbox** as Narkisim (heisenbug): Hebrew typeface bundled with Windows.
+- Narkisim [ 6 ] (×1): the model's name 'Narkisim' is **in the Inbox only: still rejected in play**: Same Hebrew Narkisim font; the bracketed note is not part of the name.
+- Naskh (×1): not an answer: Naskh is a calligraphic script style, not a specific named typeface.
+- Naskh Arabic (×1): not an answer: Too generic to match a specific named typeface with confidence.
+- Nastaliq Navees (×1): not an answer: Nastaliq is a script style and no named typeface with this name is known.
+- National Fonts (×1): not an answer: A generic category, not a named typeface.
+- New Peninim (×1): not an answer: Unsure whether a typeface by this name exists.
+- New Tai Lue (×1): **to the Inbox** as New Tai Lue (heisenbug): Microsoft's Tai Lue script font bundled with Windows.
+- News Gothic MT (×1): **to the Inbox** as News Gothic MT (heisenbug): Monotype gothic typeface shipped with Microsoft Office and Windows.
+- Nimbus Sans Global (×1): not an answer: The real family is Nimbus Sans; the 'Global' suffix is not a known name.
+- Nirmala UI [ 6 ] (×1): the model's name 'Nirmala UI' is already in the bank: Microsoft's Indic-script UI font shipped with Windows 8 and later.
+- Non-alphabetic (×1): not an answer: A description of a script type, not a typeface name.
+- Noteworthy (×1): **to the Inbox** as Noteworthy (race): Handwriting-style font bundled with macOS and iOS.
+- Noto Mono [B] Designer (×1): the model's name 'Noto Mono' is already in the bank: Google's Noto Mono monospace font; the trailing text is not part of the name.
+- Noto Sans [ 2 ] (×1): the model's name 'Noto Sans' is already in the bank: Google's widely used Noto Sans family, documented on Google Fonts.
+- Noto Serif * (×1): the model's name 'Noto Serif' is already in the bank: Google's Noto Serif family, documented on Google Fonts.
+- Noto Serif [ 2 ] (×1): the model's name 'Noto Serif' is already in the bank: Google's Noto Serif family; the bracketed note is not part of the name.
+- Nyala [ 6 ] (×1): the model's name 'Nyala' is already in the bank: Nyala is a Monotype/Microsoft Windows typeface, though few players would recall it.
+- OCR A Extended (×1): **to the Inbox** as OCR-A Extended (race): OCR-A Extended is a documented variant of the OCR-A typeface, known mainly to typography and OCR enthusiasts.
+- OCR-A Designer (×1): not an answer: "Designer" is not a recognised name for an OCR-A typeface.
+- OCR-B Designer (×1): not an answer: "Designer" is not a recognised name for an OCR-B typeface.
+- OS X El Capitan (×1): not an answer: This is a macOS release name, not a typeface.
+- Oblique (×1): not an answer: Oblique is a style, which the prompt excludes.
+- October (×1): not an answer: October is a month, not a typeface.
+- Odia (×1): not an answer: Odia is a writing system, not a typeface.
+- Old English Text MT and clones like Cloister Black (×1): the model's name 'Old English Text MT' is already in the bank: Old English Text MT is a well-known Monotype blackletter typeface, and Cloister Black is a real clone.
+- Old English Text and clones like Cloister Black (×1): the model's name 'Old English Text' is already in the bank: Old English Text is the Monotype blackletter typeface (Old English Text MT), and Cloister Black is a real clone.
+- Operator Mono (×1): **to the Inbox** as Operator Mono (race): Operator Mono is a real coding typeface by Hoefler & Co./Typotheque, used by some developers.
+- Optima Zapf Humanist 601 (×1): the model's name 'Zapf Humanist 601' is **in the Inbox only: still rejected in play**: Zapf Humanist 601 is a real Linotype typeface designed by Hermann Zapf, though it is very obscure.
+- Orator Designer (×1): not an answer: "Designer" is not a recognised part of a typeface name here, so the guess is treated as unsure.
+- Ornaments (×1): not an answer: Ornaments is a generic category, not a named typeface.
+- Osaka (×1): **to the Inbox** as Osaka (leak): Osaka was a bitmap typeface shipped with classic Mac OS, and it is fairly well known to Mac users.
+- Other (×1): not an answer: Other is not a typeface name.
+- Overshoot (×1): not an answer: Overshoot is a word, not a typeface.
+- Oxygen Mono [ 26 ] (×1): the model's name 'Oxygen Mono' is already in the bank: Oxygen Mono is a real monospaced typeface from the KDE Oxygen family, known mainly to Linux users.
+- PC Myungjo (×1): **to the Inbox** as PC Myungjo (heisenbug): PC Myungjo is a real Korean typeface shipped with Windows, though very few players would know it.
+- PT Mono [ 30 ] (×1): the model's name 'PT Mono' is already in the bank: PT Mono is a real monospaced typeface from ParaType's PT family, known mainly to developers.
+- Page numbering (×1): not an answer: Page numbering is a document feature, not a typeface.
+- Pagination (×1): not an answer: Pagination is a layout process, not a typeface.
+- Palatino Linotype [ 6 ] (×1): the model's name 'Palatino Linotype' is already in the bank: Palatino Linotype is a Windows-bundled version of the Palatino typeface, which many players have seen.
+- Pangram (×1): not an answer: A pangram is a sentence using every letter, not a typeface.
+- Paper size (×1): not an answer: Paper size is a printing standard, not a typeface.
+- Paragraph (×1): not an answer: A typographic term for a block of text, not a typeface.
+- Paris (×1): not an answer: Not a recognised typeface name; unsure.
+- Penmanship (×1): not an answer: Refers to handwriting skill, not a named typeface.
+- Penmanship Handwriting (×1): not an answer: Refers to handwriting, not a named typeface; unsure.
+- Perpetua and derivatives like Lapidary 333 (×1): the model's name 'Perpetua' is already in the bank: Eric Gill's Monotype serif typeface, known mainly to typographers.
+- Phags-pa (×1): not an answer: A writing script, not a typeface.
+- Phosphate (×1): not an answer: Not a recognised typeface name; unsure.
+- Phototypesetting (×1): not an answer: A printing process, not a typeface.
+- Pica (×1): not an answer: A unit of measurement and type size, not a typeface.
+- Pilgiche (×1): not an answer: Not a recognised typeface name; unsure.
+- Pitch (×1): not an answer: A character-spacing measure, not a typeface.
+- Plantagenet Cherokee (×1): already added to the Inbox earlier in this run: A Windows font for the Cherokee script, documented by Microsoft.
+- Plantin and derivatives like Aldine 721 (×1): the model's name 'Plantin' is already in the bank: Robert Granjon-based typeface released by Monotype, known mainly to typographers.
+- Point (×1): not an answer: A unit of measurement, not a typeface.
+- Point traditional point-size names (×1): not an answer: Refers to type-size naming conventions, not a typeface.
+- PragmataPro [ 27 ] (×1): the model's name 'PragmataPro' is already in the bank: A commercial monospace font for programmers.
+- Prestige Elite [ 28 ] (×1): the model's name 'Prestige Elite' is already in the bank: A typewriter typeface used on IBM Selectric machines.
+- Previous Versions (×1): not an answer: A Windows feature, not a typeface.
+- Privacy (×1): not an answer: Not a typeface.
+- ProFont [ 29 ] (×1): the model's name 'ProFont' is already in the bank: A monospace programming font by Andrew Welch.
+- Produkt (×1): **to the Inbox** as Produkt (heisenbug): A sans-serif typeface by Commercial Type.
+- Proportional (×1): not an answer: A spacing category, not a named typeface.
+- Publico (×1): **to the Inbox** as Publico (heisenbug): A serif typeface family by Dinamo.
+- Pull quote (×1): not an answer: A layout element, not a typeface.
+- Punchcutting (×1): not an answer: A type-making process, not a typeface.
+- Punctuation (×1): not an answer: A category of marks, not a typeface.
+- Punctuation and other typographic symbols (×1): not an answer: A category of characters, not a typeface.
+- QuickDraw GX (×1): not an answer: A graphics technology from Apple, not a typeface.
+- Quotes (×1): not an answer: Punctuation marks, not a typeface.
+- RATP Group (×1): not an answer: A transit operator, and I am unsure it names a font.
+- Raanana (×1): not an answer: A city in Israel, and I am unsure of any font by this name.
+- Raavi (×1): **to the Inbox** as Raavi (race): A Microsoft Gurmukhi (Punjabi) font shipped with Windows.
+- Raavi [ 6 ] (×1): the model's name 'Raavi' is **in the Inbox only: still rejected in play**: A Microsoft Gurmukhi (Punjabi) font shipped with Windows; the bracketed footnote is ignored.
+- Rasterization (×1): not an answer: A rendering process, not a typeface.
+- Record type (×1): not an answer: A data concept, not a typeface.
+- Recto and verso (×1): not an answer: Page-side terms, not a typeface.
+- Red Hat Bugzilla (×1): not an answer: A bug tracker, not a typeface.
+- Related articles (×1): not an answer: A web page section, not a typeface.
+- Related template (×1): not an answer: A wiki template, not a typeface.
+- Reversing type (×1): not an answer: A typographic technique, not a named typeface.
+- Revised (×1): not an answer: An ordinary word, not a typeface.
+- River (×1): not an answer: A typesetting term for gaps in text, not a typeface.
+- Roboto Mono [ 31 ] (×1): the model's name 'Roboto Mono' is already in the bank: A Google monospace font family; the bracketed footnote is ignored.
+- Rockwell and clones like Geometric Slabserif 712 (×1): the model's name 'Rockwell' is already in the bank: A commonly used slab serif typeface; the clone names are ignored.
+- Rod (×1): not an answer: A unit of measure, not a typeface.
+- Rod [ 6 ] (×1): not an answer: A unit of measure, not a typeface.
+- Roman type (×1): not an answer: A general style category, not a named typeface.
+- Rotation (×1): not an answer: A transformation concept, not a typeface.
+- Rotis * (×1): the model's name 'Rotis' is already in the bank: A typeface family designed by Otl Aicher; the asterisk is ignored.
+- Rudolph Ruzicka (×1): not an answer: A typographer and wood engraver, not a typeface.
+- Runaround (×1): not an answer: I can't confirm this is a named font family.
+- Russian Federation (×1): not an answer: A country, not a typeface.
+- SMP (×1): not an answer: I can't identify a font family by this name.
+- SST Typewriter (×1): **to the Inbox** as SST Typewriter (heisenbug): A named typewriter-style font family distributed with some software and documented in font lists.
+- ST FangSong (×1): **to the Inbox** as STFangsong (race): A Chinese-script font bundled with macOS, usually written STFangsong.
+- ST FangSong 2 (×1): not an answer: Looks like a variant or version of STFangsong rather than a distinct named family.
+- ST Heiti (×1): **to the Inbox** as STHeiti (race): A Chinese-script sans font bundled with macOS, usually written STHeiti.
+- ST Kaiti (×1): **to the Inbox** as STKaiti (race): A Chinese-script kaiti font bundled with macOS, usually written STKaiti.
+- ST Song (×1): **to the Inbox** as STSong (race): A Chinese-script serif font bundled with macOS, usually written STSong.
+- STIX Fonts (×1): **to the Inbox** as STIX Fonts (leak): The STIX family of scientific and mathematical fonts, widely documented.
+- Sakkal Majalla (×1): **to the Inbox** as Sakkal Majalla (race): An Arabic-script font bundled with Windows.
+- Sakkal Majalla [ 6 ] (×1): not an answer: The bracketed suffix is not a font name.
+- Sand (×1): not an answer: I can't confirm a typeface by this name.
+- Sans-serif (×1): not an answer: A generic font category, not a named typeface.
+- Sanskrit Text (×1): **to the Inbox** as Sanskrit Text (race): A Devanagari-script font bundled with Windows.
+- Sanskrit Text [ 6 ] (×1): not an answer: The bracketed suffix is not a font name.
+- Sathu (×1): not an answer: I can't confirm a font family by this name.
+- Sauber Script (×1): not an answer: I can't confirm this as a documented font family.
+- Savoye LET (×1): **to the Inbox** as Savoye LET (heisenbug): A Letraset script font family documented in font catalogues.
+- Script (×1): not an answer: A generic style category, not a named typeface.
+- Script / Display (×1): not an answer: A generic category label, not a named typeface.
+- Script / display (×1): not an answer: A generic category label, not a named typeface.
+- Script typeface (×1): not an answer: A generic category, not a named typeface.
+- Segoe Fluent Icons (×1): **to the Inbox** as Segoe Fluent Icons (race): A Microsoft icon font family shipped with Windows 11.
+- Segoe MDL2 Assets (×1): already added to the Inbox earlier in this run: A Microsoft icon font family shipped with Windows 10.
+- Segoe MDL2 Assets [ 6 ] (×1): the model's name 'Segoe MDL2 Assets' is **in the Inbox only: still rejected in play**: Real Windows icon font, known mainly to Windows developers and designers.
+- Segoe Print (×1): **to the Inbox** as Segoe Print (leak): Real handwriting-style font bundled with Windows, moderately familiar to many players.
+- Segoe Print [ 6 ] (×1): the model's name 'Segoe Print' is **in the Inbox only: still rejected in play**: Real handwriting-style font bundled with Windows, moderately familiar to many players.
+- Segoe Script [ 6 ] (×1): the model's name 'Segoe Script' is **in the Inbox only: still rejected in play**: Real script font bundled with Windows, moderately familiar to many players.
+- Segoe UI Emoji (×1): **to the Inbox** as Segoe UI Emoji (leak): Real Windows emoji font, fairly familiar to Windows users.
+- Segoe UI Emoji [ 6 ] (×1): the model's name 'Segoe UI Emoji' is **in the Inbox only: still rejected in play**: Real Windows emoji font, fairly familiar to Windows users.
+- Segoe UI Historic (×1): **to the Inbox** as Segoe UI Historic (race): Real Windows font for historic scripts, known mainly to specialists.
+- Segoe UI Historic [ 6 ] (×1): the model's name 'Segoe UI Historic' is **in the Inbox only: still rejected in play**: Real Windows font for historic scripts, known mainly to specialists.
+- Segoe UI Mono (×1): **to the Inbox** as Segoe UI Mono (race): Real Windows monospaced font, rarely thought of by most players.
+- Segoe UI Symbol [ 6 ] (×1): the model's name 'Segoe UI Symbol' is **in the Inbox only: still rejected in play**: Real Windows symbol font, known mainly to Windows developers.
+- Segoe UI Variable (×1): **to the Inbox** as Segoe UI Variable (race): Real Windows variable font, rarely thought of by most players.
+- Segoe UI Variable [ 6 ] (×1): the model's name 'Segoe UI Variable' is **in the Inbox only: still rejected in play**: Real Windows variable font, rarely thought of by most players.
+- Segoe UI [ 6 ] (×1): the model's name 'Segoe UI' is already in the bank: Widely used default Windows interface font, commonly known.
+- Sentence spacing (×1): not an answer: A typographic concept, not a typeface or font.
+- Seoul (×1): not an answer: Unclear whether this refers to a named font family rather than the city.
+- Serif (×1): not an answer: A generic style category, not a named typeface.
+- Serif Antiqua (×1): not an answer: Not a font I can confidently identify as a real named typeface.
+- Shin Myungjo Neue (×1): **to the Inbox** as Shin Myungjo Neue (heisenbug): Adobe Korean serif typeface, very rarely recalled outside Korean typography.
+- Shonar Bangla (×1): **to the Inbox** as Shonar Bangla (heisenbug): Real Windows Bengali font, very rarely recalled by most players.
+- Shonar Bangla [ 6 ] (×1): the model's name 'Shonar Bangla' is **in the Inbox only: still rejected in play**: Real Windows Bengali font, very rarely recalled by most players.
+- Shree Devanagari 714 (×1): **to the Inbox** as Shree Devanagari 714 (heisenbug): Real Windows Devanagari font, very rarely recalled by most players.
+- Shruti [ 6 ] (×1): the model's name 'Shruti' is **in the Inbox only: still rejected in play**: Real Windows Indic font, very rarely recalled by most players.
+- Sierra (×1): not an answer: Not a font I can confidently identify as a real named typeface.
+- SignPainter (×1): **to the Inbox** as SignPainter (race): Real script typeface, known mainly to designers.
+- Silom (×1): **to the Inbox** as Silom (heisenbug): Real macOS Thai-and-Latin font, very rarely recalled by most players.
+- SimHei [ 6 ] (×1): the model's name 'SimHei' is **in the Inbox only: still rejected in play**: A common Windows CJK sans-serif typeface, though not widely known outside that context.
+- SimSun [ 6 ] (×1): the model's name 'SimSun' is **in the Inbox only: still rejected in play**: A standard Windows Chinese serif-style typeface.
+- SimSun-ExtB [ 6 ] (×1): **to the Inbox** as SimSun-ExtB (heisenbug): A named Windows font variant covering CJK Extension B characters.
+- SimSun-ExtG [ 16 ] (×1): **to the Inbox** as SimSun-ExtG (heisenbug): A named Windows font variant covering CJK Extension G characters.
+- Simplified (×1): not an answer: Not a typeface name; it is an adjective for Chinese writing.
+- Simplified Arabic [ 6 ] (×1): the model's name 'Simplified Arabic' is already in the bank: A real Microsoft Arabic-script typeface shipped with Windows.
+- Simplified Chinese (×1): not an answer: A writing system, not a typeface.
+- Sinhala (×1): not an answer: A language and script, not a typeface.
+- Sitka (×1): **to the Inbox** as Sitka (leak): A real Microsoft typeface family included with Office and Windows.
+- Sitka Banner [ 6 ] (×1): not an answer: An optical-size style of the Sitka family, not a separate typeface.
+- Sitka Display [ 6 ] (×1): not an answer: An optical-size style of the Sitka family, not a separate typeface.
+- Sitka Heading [ 6 ] (×1): not an answer: An optical-size style of the Sitka family, not a separate typeface.
+- Sitka Small [ 6 ] (×1): not an answer: An optical-size style of the Sitka family, not a separate typeface.
+- Sitka Subheading [ 6 ] (×1): not an answer: An optical-size style of the Sitka family, not a separate typeface.
+- Sitka Text [ 6 ] (×1): not an answer: An optical-size style of the Sitka family, not a separate typeface.
+- Slab serif (×1): not an answer: A generic typeface category, not a named font.
+- Small caps (×1): not an answer: A typographic feature or style, not a font.
+- Snake case (×1): not an answer: A naming convention, not a typeface.
+- Songti (×1): not an answer: A generic category name for Song-style Chinese typefaces, not a specific font.
+- Sort (×1): not an answer: Not a typeface.
+- Source Code Pro [ 32 ] (×1): the model's name 'Source Code Pro' is already in the bank: A widely used open-source monospace programming font by Adobe.
+- Space (×1): not an answer: Not a typeface.
+- Specialist (×1): not an answer: Not a recognized typeface name.
+- Spleen [ 33 ] (×1): the model's name 'Spleen' is already in the bank: A real open-source bitmap monospace font for terminals.
+- Spot Mono (×1): not an answer: Not a font I can confidently identify.
+- Squarish Sans CT (×1): **to the Inbox** as Squarish Sans CT (heisenbug): A named sans-serif typeface family that a few type enthusiasts would recall.
+- Stephenson Blake (×1): not an answer: A type foundry, not a typeface.
+- Steve Matteson (×1): not an answer: A type designer, not a typeface.
+- Style guide (×1): not an answer: A document type, not a typeface.
+- Subscript and superscript (×1): not an answer: A text formatting feature, not a typeface.
+- Sukothai (×1): not an answer: A misspelling of Sukhothai, which names a historical kingdom and no well-known typeface.
+- Sumner Stone (×1): not an answer: A type designer, not a typeface.
+- Superclarendon (×1): **to the Inbox** as Superclarendon (heisenbug): A named Clarendon-style slab serif typeface.
+- Superfamilies (×1): not an answer: A general concept, not a typeface.
+- Swash (×1): not an answer: A typographic decorative feature, not a typeface.
+- Sylfaen [ 6 ] (×1): the model's name 'Sylfaen' is already in the bank: A Microsoft typeface covering Georgian and Armenian scripts, shipped with Windows.
+- Symbol [ 6 ] (×1): the model's name 'Symbol' is already in the bank: Adobe's Symbol font, a standard font on many systems and printers.
+- Syriac (×1): not an answer: A writing system, not a typeface name.
+- Tae Graphic (×1): not an answer: Not a known typeface.
+- Tahoma [ 4 ] has a very extensive character set including: (×1): the model's name 'Tahoma' is already in the bank: A Microsoft sans-serif typeface widely shipped with Windows.
+- Tahoma [ 6 ] (×1): the model's name 'Tahoma' is already in the bank: A Microsoft sans-serif typeface widely shipped with Windows.
+- Taipei (×1): not an answer: A city name, not a typeface name as typed.
+- Tamil (×1): not an answer: A writing system, not a typeface name.
+- Technical lettering (×1): not an answer: A lettering style, not a typeface.
+- Techno (×1): not an answer: A generic word, not a known typeface.
+- Telugu (×1): not an answer: A writing system, not a typeface name.
+- Tengwar (×1): not an answer: The name of a writing system, not a typeface as typed.
+- Terminus Class (×1): the model's name 'Terminus' is already in the bank: Terminus is a known bitmap typeface, though the trailing word is extraneous.
+- Terms of Use (×1): not an answer: A legal phrase, not a typeface.
+- Text figures (×1): not an answer: A typographic feature (old-style numerals), not a typeface.
+- Text shaping (×1): not an answer: Text shaping is a rendering process, not a typeface.
+- Textile (×1): not an answer: Not a recognised typeface name; unsure.
+- Textualis (×1): not an answer: A blackletter script style, not a named font family; unsure.
+- Thaana (×1): not an answer: A writing script (Maldivian), not a named font.
+- Thai (×1): not an answer: A language and script, not a font.
+- Thai National Fonts (×1): not an answer: A font collection rather than a named typeface; unsure.
+- Thesis Sans * (×1): the model's name 'Thesis Sans' is **in the Inbox only: still rejected in play**: A real sans-serif family by Lucas de Groot (FontFont).
+- Thin space (×1): not an answer: A typographic space character, not a typeface.
+- Thonburi (×1): **to the Inbox** as Thonburi (race): A Thai typeface bundled with macOS and iOS.
+- Tibetan script (×1): not an answer: A writing system, not a font.
+- Tifinagh (×1): not an answer: A writing system (Berber script), not a font.
+- Times CY (×1): **to the Inbox** as Times CY (heisenbug): A Cyrillic-extended variant of Times used in older font sets.
+- Times New Roman [ 6 ] (×1): the model's name 'Times New Roman' is already in the bank: The classic Microsoft serif typeface, found in nearly every system.
+- Title case (×1): not an answer: A capitalisation convention, not a typeface.
+- Tittle (×1): not an answer: The dot over a lowercase i or j, not a font.
+- Titus Cyberbit Basic (×1): **to the Inbox** as Titus Cyberbit Basic (heisenbug): A Unicode-oriented font family by Titus, as in the Cyberbit line.
+- Trademarks (×1): not an answer: Legal marks, not a typeface.
+- Traditional (×1): not an answer: Too vague to name a specific typeface.
+- Traditional Chinese (×1): not an answer: A character set variant, not a font.
+- Transitional serif (×1): not an answer: A serif style category, not a named typeface.
+- Trattatello (×1): **to the Inbox** as Trattatello (race): A decorative display typeface by Aldo Novarese, distributed with macOS and Adobe.
+- Trebuchet MS [ 6 ] (×1): the model's name 'Trebuchet MS' is already in the bank: A common Microsoft humanist sans-serif typeface shipped with Windows.
+- TrueType (×1): not an answer: A font file format, which the prompt excludes.
+- Tunga (×1): **to the Inbox** as Tunga (race): A Microsoft Windows font for Indic scripts (Kannada and Gujarati).
+- Tunga [ 6 ] (×1): the model's name 'Tunga' is **in the Inbox only: still rejected in play**: A Microsoft Windows font for Indic scripts (Kannada and Gujarati).
+- Twip (×1): not an answer: A unit of measurement, not a typeface.
+- Type color (×1): not an answer: A design concept, not a named font.
+- Type design (×1): not an answer: A discipline, not a named font.
+- Type foundry (×1): not an answer: A company that makes typefaces, not a typeface.
+- Typeface (×1): not an answer: The generic concept, not a named typeface.
+- Typeface anatomy (×1): not an answer: A topic about letterform structure, not a font.
+- Typeface classifications (×1): not an answer: A category system, not a named font.
+- Typeface list (×1): not an answer: A list article, not a font.
+- Typeface name (×1): not an answer: A generic term, not a named font.
+- Typeface § Ethnic typefaces (×1): not an answer: A Wikipedia section heading, not a font.
+- Typeface § Ornamental typefaces (×1): not an answer: A Wikipedia section heading, not a font.
+- Typesetting (×1): not an answer: A process, not a font.
+- Typographic features (×1): not an answer: Generic OpenType-style features, not a named font.
+- Typographic units (×1): not an answer: Units of measurement, not a font.
+- Typography (×1): not an answer: A field of study, not a font.
+- Typography in other writing systems (×1): not an answer: An article topic, not a font.
+- UD Digi Kyokasho (×1): **to the Inbox** as UD Digi Kyokasho (heisenbug): A real Japanese font family designed for textbook readability, known mainly to Japanese-language users.
+- Ubuntu Mono [ 34 ] (×1): the model's name 'Ubuntu Mono' is already in the bank: A real monospace font family from Canonical; the bracketed number is a citation artifact.
+- Uighur (×1): not an answer: A language and script, not a typeface.
+- Uncial (×1): not an answer: A historical script style, not a named font family.
+- Underline (×1): not an answer: A text decoration, not a font.
+- Unicode 2.0 (×1): not an answer: A standard version, not a font.
+- Unicode Standard (×1): not an answer: A character encoding standard, not a font.
+- Unicode font (×1): not an answer: A generic category, not a named font.
+- Unicode planes (×1): not an answer: Code point ranges, not a font.
+- Unicode scripts (×1): not an answer: Refers to character scripts, not a typeface or font family.
+- Unicode symbols (×1): not an answer: Refers to a character set, not a typeface or font family.
+- Unicode typefaces (×1): not an answer: A generic category, not a named typeface.
+- Univers Zurich (×1): the model's name 'Univers' is already in the bank: Univers is Adrian Frutiger's named sans-serif family, and the Zurich qualifier is a loose reference to its origin.
+- Urdu Typesetting (×1): **to the Inbox** as Urdu Typesetting (race): A Microsoft Windows font for Urdu script, documented by Microsoft.
+- Urdu Typesetting [ 6 ] (×1): the model's name 'Urdu Typesetting' is **in the Inbox only: still rejected in play**: A Microsoft Windows font for Urdu script, documented by Microsoft.
+- Utsaah (×1): **to the Inbox** as Utsaah (race): A Microsoft Windows font for Devanagari script, documented by Microsoft.
+- Utsaah [ 6 ] (×1): the model's name 'Utsaah' is **in the Inbox only: still rejected in play**: A Microsoft Windows font for Devanagari script, documented by Microsoft.
+- Vai (×1): not an answer: Vai is a writing script, not a typeface name.
+- Vani (×1): **to the Inbox** as Vani (race): A Microsoft Windows font for Devanagari script, documented by Microsoft.
+- Vani [ 6 ] (×1): the model's name 'Vani' is **in the Inbox only: still rejected in play**: A Microsoft Windows font for Devanagari script, documented by Microsoft.
+- Verdana Pro (×1): **to the Inbox** as Verdana Pro (leak): An extended Verdana family by Matthew Carter and Microsoft, less known than base Verdana.
+- Verdana [ 6 ] (×1): the model's name 'Verdana' is already in the bank: Microsoft's widely used screen sans-serif designed by Matthew Carter.
+- Vertical aspects (×1): not an answer: Not a typeface or font name.
+- Vertical bar (×1): not an answer: A character, not a typeface or font family.
+- Vietnamese (×1): not an answer: A language, not a typeface.
+- Vijaya (×1): **to the Inbox** as Vijaya (race): A Microsoft Windows font for Telugu script, documented by Microsoft.
+- Vijaya [ 6 ] (×1): the model's name 'Vijaya' is **in the Inbox only: still rejected in play**: A Microsoft Windows font for Telugu script, documented by Microsoft.
+- Vista (×1): not an answer: Refers to the Windows Vista operating system, not a font.
+- Visual distinction (×1): not an answer: A design concept, not a typeface.
+- Vox-ATypI classification (×1): not an answer: A font classification system, not a typeface.
+- Vrinda (×1): **to the Inbox** as Vrinda (race): A Microsoft Windows font for Bengali script, documented by Microsoft.
+- Vrinda [ 6 ] (×1): the model's name 'Vrinda' is **in the Inbox only: still rejected in play**: A Microsoft Windows font for Bengali script, documented by Microsoft.
+- Web typography (×1): not an answer: A practice or discipline, not a typeface.
+- Webdings [ 6 ] (×1): the model's name 'Webdings' is already in the bank: Microsoft's symbol font shipped with Windows, widely known.
+- Whitespace (×1): not an answer: A character class, not a typeface.
+- Widows and orphans (×1): not an answer: A typesetting term for layout problems, not a font.
+- Widows and orphans runt (×1): not an answer: A typesetting term, not a font.
+- Wilson Greek (×1): not an answer: Not a font I can confirm exists.
+- Windows (×1): not an answer: An operating system, not a typeface.
+- Windows 11 (×1): not an answer: An operating system version, not a typeface.
+- Windows 2.1 (×1): not an answer: An operating system version, not a typeface.
+- Windows 3.1x (×1): not an answer: An operating system version, not a typeface.
+- Windows 3.x (×1): not an answer: An operating system version, not a typeface.
+- Wingdings Wingdings 2 (×1): the model's name 'Wingdings 2' is already in the bank: Wingdings 2 is a real symbol font by Microsoft; the guess repeats the family name.
+- Wingdings [ 6 ] (×1): not an answer: Not a recognised font name.
+- Word spacing (×1): not an answer: A CSS property and typographic term, not a font.
+- Wumpus Mono (×1): not an answer: Not a font I can confirm exists.
+- Wumpus Mono Designer (×1): not an answer: Not a font I can confirm exists.
+- Wyld (×1): not an answer: Not a font I can confirm exists.
+- Xibo (×1): not an answer: Digital signage software, not a typeface.
+- Yi (×1): not an answer: A writing system, not a typeface name.
+- Yosemite (×1): not an answer: A macOS version, not a typeface.
+- Yu Gothic (×1): **to the Inbox** as Yu Gothic (npe): Yu Gothic is a real Japanese sans-serif font shipped by Microsoft.
+- Yu Gothic UI [ 6 ] (×1): not an answer: The bracketed suffix is not part of a real font name.
+- Yu Gothic [ 6 ] (×1): not an answer: The bracketed suffix is not part of a real font name.
+- Yu Mincho (×1): **to the Inbox** as Yu Mincho (leak): Yu Mincho is a real Japanese serif font shipped by Microsoft.
+- Yu Mincho [ 6 ] (×1): not an answer: The bracketed suffix is not part of a real font name.
+- Zurich (×1): **to the Inbox** as Zurich (race): Zurich is a real Linotype-family typeface.
+- and clones like Humanist 521 (×1): **to the Inbox** as Humanist 521 (heisenbug): Humanist 521 is a real Linotype/Bitstream humanist sans typeface.
+- basic Latin alphabet (×1): not an answer: A character set, not a named typeface or font family.
+- iMacs (×1): not an answer: Computer hardware, not a typeface.
+- iOS 7.0 (×1): not an answer: An operating system version, not a typeface.
+- iOS 9 (×1): not an answer: An operating system version, not a typeface.
+- macOS (×1): not an answer: An operating system, not a typeface.
+- macOS 10.14 (×1): not an answer: An operating system version, not a typeface.
+- open-source Unicode typefaces (×1): not an answer: A generic category, not a named typeface.
+- the Georgia typeface (×1): the model's name 'Georgia' is already in the bank: Georgia is a named serif typeface shipped with Windows and macOS, fairly well known but not the first font most people name.
+- © Microsoft 2026 (×1): not an answer: A copyright notice, not a typeface.

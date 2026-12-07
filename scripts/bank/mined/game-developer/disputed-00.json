@@ -1,292 +1,7 @@
 [
  {
-  "name": "Dan Salvato",
-  "a": {
-   "name": "Dan Salvato",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Dan Salvato (Wikipedia Category:American video game programmers (article titles))"
-  },
-  "b": {
-   "name": "Dan Salvato",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Dan Salvato (Wikipedia Category:American video game programmers (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Evan Wells",
-  "a": {
-   "name": "Evan Wells",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Evan Wells (Wikipedia Category:American video game programmers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Holly Liu",
-  "a": {
-   "name": "Holly Liu",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Holly Liu (Wikipedia Category:American video game programmers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Tommy Refenes",
-  "a": {
-   "name": "Tommy Refenes",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Tommy Refenes (Wikipedia Category:American video game programmers (article titles))"
-  },
-  "b": {
-   "name": "Tommy Refenes",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Tommy Refenes (Wikipedia Category:American video game programmers (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Philip Oliver",
-  "a": {
-   "name": "Philip Oliver",
-   "aliases": [
-    "Oliver Twins"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Oliver Twins (Wikipedia Category:British video game programmers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Andrew Oliver",
-  "a": {
-   "name": "Andrew Oliver",
-   "aliases": [
-    "Oliver Twins"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Oliver Twins (Wikipedia Category:British video game programmers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ste Pickford",
-  "a": {
-   "name": "Ste Pickford",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "unverified: the filter says batch, no line names it"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "John Pickford",
-  "a": {
-   "name": "John Pickford",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ste and John Pickford (Wikipedia Category:British video game programmers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Tim Stamper",
-  "a": {
-   "name": "Tim Stamper",
-   "aliases": [
-    "Stamper brothers"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Stamper brothers (Wikipedia Category:British video game programmers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Chris Stamper",
-  "a": {
-   "name": "Chris Stamper",
-   "aliases": [
-    "Stamper brothers"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Stamper brothers (Wikipedia Category:British video game programmers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Bart Bonte",
-  "a": {
-   "name": "Bart Bonte",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Bart Bonte (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Benjamin Rivers",
-  "a": {
-   "name": "Benjamin Rivers",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Benjamin Rivers (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Dan Paladin",
-  "a": {
-   "name": "Dan Paladin",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Dan Paladin (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "David Szymanski",
-  "a": {
-   "name": "David Szymanski",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "David Szymanski (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Greg Lobanov",
-  "a": {
-   "name": "Greg Lobanov",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Greg Lobanov (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Greg Wohlwend",
-  "a": {
-   "name": "Greg Wohlwend",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Greg Wohlwend (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Jonatan Söderström",
-  "a": {
-   "name": "Jonatan Söderström",
-   "aliases": [
-    "Cactus"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Jonatan Söderström (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Jordan Magnuson",
-  "a": {
-   "name": "Jordan Magnuson",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Jordan Magnuson (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Karoliina Korppoo",
-  "a": {
-   "name": "Karoliina Korppoo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Karoliina Korppoo (Wikipedia Category:Indie game developers (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Alexey Pajitnov Jr.",
-  "a": null,
-  "b": {
-   "name": "Alexey Pajitnov Jr.",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Sid Meier Jr.",
-  "a": null,
-  "b": {
-   "name": "Sid Meier Jr.",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "memory (no source)"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Andrew Bradfield",
-  "a": null,
-  "b": {
-   "name": "Andrew Bradfield",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Andrew Bradfield (Wikipedia Category:Video game programmers (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Bruce Carver",
-  "a": null,
-  "b": {
-   "name": "Bruce Carver",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Bruce Carver (Wikipedia Category:Video game programmers (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Carlos Abril",
-  "a": null,
-  "b": {
-   "name": "Carlos Abril",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Carlos Abril (Wikipedia Category:Video game programmers (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
   "name": "Christina Curlee",
-  "a": null,
-  "b": {
+  "a": {
    "name": "Christina Curlee",
    "aliases": [
     "Phazero"
@@ -294,174 +9,332 @@
    "judge": "heisenbug",
    "evidence": "Christina \"Phazero\" Curlee (Wikipedia Category:Video game programmers (article titles))"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
   "name": "Donald Brown",
-  "a": null,
-  "b": {
+  "a": {
    "name": "Donald Brown",
-   "aliases": [
-    "Donald Brown (programmer)"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "evidence": "Donald Brown (programmer) (Wikipedia Category:Video game programmers (article titles))"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Eric Eve",
-  "a": null,
-  "b": {
-   "name": "Eric Eve",
+  "name": "David Crane",
+  "a": {
+   "name": "David Crane",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Eric Eve (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "David Crane (programmer) (Wikipedia Category:American video game programmers (article titles))"
   },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Gordon J. Key",
-  "a": null,
   "b": {
-   "name": "Gordon J. Key",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Gordon J. Key (Wikipedia Category:Video game programmers (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "James Lambert",
-  "a": null,
-  "b": {
-   "name": "James Lambert",
+   "name": "David Crane",
    "aliases": [
-    "James Lambert (programmer)"
+    "David Crane (programmer)"
    ],
-   "judge": "heisenbug",
-   "evidence": "James Lambert (programmer) (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "npe",
+   "evidence": "David Crane (programmer) (Wikipedia Category:American video game programmers (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "José Rafael Marcano",
-  "a": null,
-  "b": {
-   "name": "José Rafael Marcano",
+  "name": "Greg Zeschuk",
+  "a": {
+   "name": "Greg Zeschuk",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "José Rafael Marcano (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "leak",
+   "evidence": "Greg Zeschuk (Wikipedia Category:Academy of Interactive Arts & Sciences Hall of Fame inductees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ray Muzyka",
+  "a": {
+   "name": "Ray Muzyka",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ray Muzyka (Wikipedia Category:Academy of Interactive Arts & Sciences Hall of Fame inductees (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Akihiko Yoshida",
+  "a": {
+   "name": "Akihiko Yoshida",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Akihiko Yoshida (Wikipedia Category:Video game designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hajime Tabata",
+  "a": {
+   "name": "Hajime Tabata",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hajime Tabata (Wikipedia Category:Video game designers (article titles))"
+  },
+  "b": {
+   "name": "Hajime Tabata",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Hajime Tabata (Wikipedia Category:Video game designers (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Ken Demarest",
-  "a": null,
-  "b": {
-   "name": "Ken Demarest",
+  "name": "Hidetaka Suehiro",
+  "a": {
+   "name": "Hidetaka Suehiro",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ken Demarest (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "Hidetaka Suehiro (Wikipedia Category:Japanese video game directors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Junichi Masuda",
+  "a": {
+   "name": "Junichi Masuda",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Junichi Masuda (Wikipedia Category:Japanese video game directors (article titles))"
+  },
+  "b": {
+   "name": "Junichi Masuda",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Junichi Masuda (Wikipedia Category:Japanese video game directors (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Ken Kalish",
-  "a": null,
-  "b": {
-   "name": "Ken Kalish",
+  "name": "Shigesato Itoi",
+  "a": {
+   "name": "Shigesato Itoi",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Ken Kalish (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "Shigesato Itoi (Wikipedia Category:Japanese video game directors (article titles))"
+  },
+  "b": {
+   "name": "Shigesato Itoi",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Shigesato Itoi (Wikipedia Category:Japanese video game directors (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Lucy Gilbert",
-  "a": null,
-  "b": {
-   "name": "Lucy Gilbert",
+  "name": "Takashi Tokita",
+  "a": {
+   "name": "Takashi Tokita",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Takashi Tokita (Wikipedia Category:Japanese video game directors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Takumi Nakazawa",
+  "a": {
+   "name": "Takumi Nakazawa",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Takumi Nakazawa (Wikipedia Category:Japanese video game directors (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Muriel Tramis",
+  "a": {
+   "name": "Muriel Tramis",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Lucy Gilbert (Wikipedia Category:Video game programmers (article titles))"
+   "evidence": "Muriel Tramis (Wikipedia Category:Video game designers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "David Perry (game developer)",
+  "a": {
+   "name": "David Perry (game developer)",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "David Perry (game developer) (Wikipedia Category:Video game developers (article titles))"
+  },
+  "b": {
+   "name": "David Perry",
+   "aliases": [
+    "David Perry (game developer)"
+   ],
+   "judge": "race",
+   "evidence": "David Perry (game developer) (Wikipedia Category:Video game developers (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Marco Corbetta",
-  "a": null,
-  "b": {
-   "name": "Marco Corbetta",
+  "name": "Sam Lake",
+  "a": {
+   "name": "Sam Lake",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sam Lake (Wikipedia Category:Video game developers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Daniel Vávra",
+  "a": {
+   "name": "Daniel Vávra",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Daniel Vávra (Wikipedia Category:Video game developers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kara Stone",
+  "a": {
+   "name": "Kara Stone",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Marco Corbetta (Wikipedia Category:Video game programmers (article titles))"
+   "evidence": "Kara Stone (Wikipedia Category:Indie game developers (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Rami Ismail",
+  "a": null,
+  "b": {
+   "name": "Rami Ismail",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rami Ismail (Wikipedia Category:Indie game developers (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Suki Lee",
+  "name": "Hideo Yoshizawa",
   "a": null,
   "b": {
-   "name": "Suki Lee",
+   "name": "Hideo Yoshizawa",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Suki Lee (Wikipedia Category:Video game programmers (article titles))"
+   "evidence": "Hideo Yoshizawa (Wikipedia Category:Japanese video game directors (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Thomas Jakobsen",
+  "name": "Hideki Konno",
   "a": null,
   "b": {
-   "name": "Thomas Jakobsen",
+   "name": "Hideki Konno",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Thomas Jakobsen (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "Hideki Konno (Wikipedia Category:Japanese video game directors (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Veda Hlubinka-Cook",
+  "name": "Hiroshi Minagawa",
   "a": null,
   "b": {
-   "name": "Veda Hlubinka-Cook",
+   "name": "Hiroshi Minagawa",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Veda Hlubinka-Cook (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "Hiroshi Minagawa (Wikipedia Category:Video game designers (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Amanda Wixted",
+  "name": "Genyo Takeda",
   "a": null,
   "b": {
-   "name": "Amanda Wixted",
+   "name": "Genyo Takeda",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Amanda Wixted (Wikipedia Category:Video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "Genyo Takeda (Wikipedia Category:Japanese video game directors (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Alex Balfanz",
+  "name": "Katsura Hashino",
   "a": null,
   "b": {
-   "name": "Alex Balfanz",
+   "name": "Katsura Hashino",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Alex Balfanz (Wikipedia Category:American video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "Katsura Hashino (Wikipedia Category:Japanese video game directors (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Brent Erickson",
+  "name": "Hiroyuki Ito",
   "a": null,
   "b": {
-   "name": "Brent Erickson",
+   "name": "Hiroyuki Ito",
    "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "Brent Erickson (Wikipedia Category:American video game programmers (article titles))"
+   "judge": "race",
+   "evidence": "Hiroyuki Ito (Wikipedia Category:Video game designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Drew Karpyshyn",
+  "a": null,
+  "b": {
+   "name": "Drew Karpyshyn",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Drew Karpyshyn (Wikipedia Category:Video game designers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Randy Farmer",
+  "a": null,
+  "b": {
+   "name": "Randy Farmer",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Randy Farmer (Wikipedia Category:Video game developers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Chip Morningstar",
+  "a": null,
+  "b": {
+   "name": "Chip Morningstar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Chip Morningstar (Wikipedia Category:Video game developers (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Navid Khonsari",
+  "a": null,
+  "b": {
+   "name": "Navid Khonsari",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Navid Khonsari (Wikipedia Category:Video game developers (article titles))"
   },
   "batch": "batch-00.txt"
  }

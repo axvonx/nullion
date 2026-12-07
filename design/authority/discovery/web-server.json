@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software",
+   "why": "Wikipedia comparison tables of web server software, current and discontinued (Apache, nginx, IIS, LiteSpeed, NCSA HTTPd, Mongoose, etc.), with developer, license and version"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Web_server_software",
+   "why": "Wikipedia category listing every article about software that implements HTTP as a web server, with subcategories"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Free_web_server_software",
+   "why": "Wikipedia category of free/open-source web servers; adds members not in the comparison tables"
+  },
+  {
+   "url": "https://www.w3.org/Servers.html",
+   "why": "W3C's historical list of early World Wide Web server software (CERN httpd, NCSA, Netsite, etc.)"
+  },
+  {
+   "url": "https://packages.gentoo.org/categories/www-servers",
+   "why": "Gentoo's maintained www-servers package category (nginx, h2o, civetweb, gunicorn, nginx-unit, lighttpd, etc.)"
+  },
+  {
+   "url": "https://wsgi.readthedocs.io/en/latest/servers.html",
+   "why": "Official WSGI reference list of Python HTTP servers (gunicorn, waitress, twisted.web, Spawning, etc.)"
+  }
+ ]
+}

@@ -1,0 +1,749 @@
+# Missed-guess triage: programming-paradigm.md (2026-12-06)
+
+## programming-paradigm · Name a programming paradigm
+
+- 2D computer graphics (×1): not an answer: A graphics topic, not a programming paradigm.
+- ACM Computing Classification System (×1): not an answer: A taxonomy of computing topics, not a paradigm.
+- ALGOL Simula (×1): not an answer: Names two languages, not a single paradigm.
+- AT&T Bell Labs (×1): not an answer: An organisation, not a paradigm.
+- Abductive logic (×1): the model's name 'Abductive logic programming' is already in the bank: A named logic programming paradigm in the literature (Kakas, Kowalski, Toni).
+- Abstraction (×1): not an answer: A general design concept, not a named paradigm.
+- Access control (×1): not an answer: A security concept, not a paradigm.
+- Accessibility (×1): not an answer: A usability concern, not a paradigm.
+- Action (×1): not an answer: Not a recognised named paradigm.
+- ActionScript (×1): not an answer: A programming language, not a paradigm.
+- Actor programming (×1): the model's name 'Actor model' is already in the bank: A named model of concurrent computation (Hewitt, 1973) used to classify languages.
+- Actor-based (×1): the model's name 'Actor model' is already in the bank: A named model of concurrent computation (Hewitt, 1973) used to classify languages.
+- Ada (×1): not an answer: A programming language, not a paradigm.
+- Ada [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] (×1): not an answer: Citation markup around the name of a language, not a paradigm.
+- Agent (×1): **to the Inbox** as Agent-oriented programming (heisenbug): A named paradigm introduced by Shoham (1993) for programming with agents.
+- Agile (×1): not an answer: A software development methodology, not a programming paradigm.
+- Alexander Stepanov (×1): not an answer: A person, not a paradigm.
+- Algebra (×1): not an answer: A mathematical field, not a named programming paradigm.
+- Algebra Linear algebra (×1): not an answer: A mathematical topic, not a programming paradigm.
+- Algebraic modeling (×1): not an answer: Refers to modelling tools for optimisation, not a paradigm classification.
+- Algorithm design (×1): not an answer: A general activity, not a paradigm.
+- Algorithmic efficiency (×1): not an answer: A property of algorithms, not a paradigm.
+- Algorithms (×1): not an answer: A general topic, not a paradigm.
+- Alphabetical (×1): not an answer: An ordering, not a paradigm.
+- AmigaE (×1): not an answer: A programming language, not a paradigm.
+- AmigaE [ citation needed ] (×1): not an answer: AmigaE is a programming language, not a paradigm.
+- Analysis of algorithms (×1): not an answer: A field of study, not a programming paradigm.
+- Animation (×1): not an answer: Not a programming paradigm.
+- Anonymous function (×1): not an answer: A language feature (lambda), not a paradigm.
+- Answer set (×1): the model's name 'Answer set programming' is already in the bank: Truncated form of the named paradigm Answer set programming.
+- Application security (×1): not an answer: A security discipline, not a programming paradigm.
+- Applicative (×1): **to the Inbox** as Applicative programming (race): Named style from Backus's work on function-level programming, found in the literature.
+- Applied computing (×1): not an answer: A broad field, not a programming paradigm.
+- Approximation algorithm (×1): not an answer: An algorithm type, not a programming paradigm.
+- Architecture description (×1): not an answer: A documentation/design concept, not a programming paradigm.
+- Array (×1): the model's name 'Array programming' is already in the bank: Named paradigm (APL, J, NumPy style) that is a truncated guess here.
+- Artificial General Intelligence (×1): not an answer: A research goal in AI, not a programming paradigm.
+- Artificial intelligence (×1): not an answer: A field of study, not a programming paradigm.
+- Aspects (×1): the model's name 'Aspect-oriented programming' is already in the bank: Truncated form of the named paradigm Aspect-oriented programming.
+- Assembly (×1): not an answer: A low-level language category, not a named paradigm.
+- Assembly language (×1): not an answer: A low-level language category, not a named paradigm.
+- Attribute-oriented (×1): not an answer: Unsure whether this is an established paradigm name.
+- Attribute-oriented programming (×1): not an answer: Unsure whether this is an established paradigm name.
+- Automata theory (×1): not an answer: A theoretical field, not a programming paradigm.
+- Automata-based (×1): the model's name 'Automata-based programming' is already in the bank: Named paradigm (Shalyto) in the literature, truncated here.
+- Automated planning and scheduling (×1): not an answer: An AI field, not a programming paradigm.
+- Automated reasoning (×1): not an answer: A field of computer science, not a programming paradigm.
+- Automated theorem proving (×1): not an answer: A task/field, not a programming paradigm.
+- Automatic (×1): not an answer: Too vague; 'automatic programming' is not a named paradigm.
+- Automatic mutual exclusion (×1): **to the Inbox** as Automatic mutual exclusion (heisenbug): Named concurrency paradigm (AME) listed in paradigm references.
+- Automatic programming (×1): not an answer: A general term for generating code automatically, not a named model of computation that classifies languages.
+- BASIC Visual Basic classic (×1): not an answer: Garbled text naming a language family and dialect, not a paradigm.
+- BETA [ citation needed ] (×1): not an answer: BETA is a programming language, and the bracketed text is a wiki artifact.
+- Backward compatibility (×1): not an answer: A design property of software, not a programming paradigm.
+- Bayesian (×1): not an answer: Too vague to name a recognised paradigm; the established term is probabilistic programming.
+- Bayesian program synthesis (×1): not an answer: A synthesis technique, not a recognised paradigm for classifying languages.
+- Big data (×1): not an answer: A data-volume concept, not a programming paradigm.
+- Bioinformatics (×1): not an answer: An interdisciplinary field, not a programming paradigm.
+- Biologically-inspired computing (×1): not an answer: A broad research field rather than a named paradigm for classifying languages.
+- Block-structured (×1): not an answer: A syntactic feature of languages, not a paradigm.
+- Boolean algebra (×1): not an answer: A mathematical system, not a programming paradigm.
+- Bug (×1): not an answer: A software defect, not a paradigm.
+- Bug Debugging (×1): not an answer: An activity, not a paradigm.
+- Caml (×1): not an answer: A language family, not a paradigm.
+- Carbon (×1): not an answer: A programming language, not a paradigm.
+- Categorical (×1): not an answer: Not an established paradigm name on its own.
+- Category (×1): not an answer: Too generic to be a paradigm.
+- Category Commons (×1): not an answer: Not a paradigm; it refers to a wiki or media-organisation concept.
+- Category theory (×1): not an answer: A branch of mathematics that influences languages but is not itself a classifying paradigm.
+- Category:Lists of computer languages (×1): not an answer: A wiki category page title, not a paradigm.
+- Category:Lists of programming languages (×1): not an answer: A wiki category page title, not a paradigm.
+- Cellular automata (×1): not an answer: A named model of computation, but not one normally used to classify programming languages, so unsure.
+- Check completeness of transclusions (×1): not an answer: A wiki maintenance task, not a paradigm.
+- ChucK (×1): not an answer: An audio programming language, not a paradigm.
+- ChucK [ citation needed ] (×1): not an answer: ChucK is a programming language, and the bracketed text is a wiki artifact.
+- Claire (×1): not an answer: A personal name, not a programming paradigm.
+- Class-based (×1): **to the Inbox** as Class-based (leak): Class-based versus prototype-based is a recognised model for classifying object-oriented languages.
+- Classification of the principal programming paradigms (×1): not an answer: A article title about paradigms, not a paradigm itself.
+- Clojure (×1): not an answer: A programming language, not a paradigm.
+- Cloud computing (×1): not an answer: A deployment and service model, not a programming paradigm.
+- Coding theory (×1): not an answer: A field of information theory, not a programming paradigm.
+- Combinatorial optimization (×1): not an answer: A class of computational problems, not a programming paradigm.
+- Command (×1): not an answer: Command is a design pattern, not a named programming paradigm.
+- Common Lisp (×1): not an answer: A programming language, not a paradigm.
+- Commons (×1): not an answer: Not a programming paradigm.
+- Comparison (×1): not an answer: Not a programming paradigm.
+- Comparison Timeline History (×1): not an answer: Not a programming paradigm.
+- Comparison of multi-paradigm programming languages (×1): not an answer: A list article about languages, not a paradigm.
+- Comparisons/Lists (×1): not an answer: Not a programming paradigm.
+- Compatibility (×1): not an answer: Not a programming paradigm.
+- Compatibility Backward compatibility (×1): not an answer: A software-engineering property, not a paradigm.
+- Compatibility layer (×1): not an answer: A software component, not a paradigm.
+- Compatibility mode (×1): not an answer: A runtime setting, not a paradigm.
+- Compiled (×1): not an answer: Describes an implementation strategy, not a paradigm.
+- Compiler (×1): not an answer: A tool, not a paradigm.
+- Compiler Compiler theory (×1): not an answer: Not a recognised programming paradigm.
+- Compiler theory (×1): not an answer: A field of computer science, not a paradigm.
+- Component-based software engineering (×1): not an answer: A software engineering methodology rather than a paradigm for classifying languages; unsure.
+- Components (×1): not an answer: Not a programming paradigm.
+- Computability theory (×1): not an answer: A branch of theoretical computer science, not a paradigm.
+- Computational biology (×1): not an answer: A research field that applies computation to biology, not a model of computation for classifying languages.
+- Computational biology Bioinformatics (×1): not an answer: Two overlapping application fields in biology, not a programming paradigm.
+- Computational chemistry (×1): not an answer: A field applying computation to chemistry, not a programming paradigm.
+- Computational complexity (×1): not an answer: A subfield of theoretical computer science that studies resource bounds, not a paradigm for classifying languages.
+- Computational complexity theory (×1): not an answer: A theory of problem difficulty, not a programming paradigm.
+- Computational engineering (×1): not an answer: An applied engineering field, not a programming paradigm.
+- Computational finance (×1): not an answer: A field applying computation to finance, not a programming paradigm.
+- Computational geometry (×1): not an answer: A branch of algorithms dealing with geometric problems, not a programming paradigm.
+- Computational healthcare (×1): not an answer: An applied domain, not a programming paradigm.
+- Computational intelligence (×1): not an answer: An umbrella field of AI techniques, not a paradigm for classifying programming languages.
+- Computational learning theory (×1): not an answer: A theoretical study of machine learning, not a programming paradigm.
+- Computational linguistics (×1): not an answer: A field applying computation to natural language, not a programming paradigm.
+- Computational logic (×1): not an answer: A broad field using logic in computing; the specific paradigm is logic programming, not this umbrella term.
+- Computational mathematics (×1): not an answer: A field of mathematics using computation, not a programming paradigm.
+- Computational medicine (×1): not an answer: An applied medical field, not a programming paradigm.
+- Computational neuroscience (×1): not an answer: A field modelling the nervous system, not a programming paradigm.
+- Computational physics (×1): not an answer: A field applying computation to physics, not a programming paradigm.
+- Computational problem (×1): not an answer: A generic term for a task solvable by computation, not a programming paradigm.
+- Computational social science (×1): not an answer: A field applying computation to social research, not a programming paradigm.
+- Computer algebra (×1): not an answer: A field of symbolic mathematical computation, not a programming paradigm.
+- Computer architecture (×1): not an answer: A hardware design discipline, not a programming paradigm.
+- Computer architecture Microarchitecture (×1): not an answer: Hardware design terms, not a programming paradigm.
+- Computer engineering (×1): not an answer: A discipline spanning hardware and software design, not a programming paradigm.
+- Computer memory (×1): not an answer: A hardware component, not a programming paradigm.
+- Computer programming (×1): not an answer: The general activity of writing programs, not a named paradigm.
+- Computer programming portal (×1): not an answer: A website, not a model of computation.
+- Computer science (×1): not an answer: A broad academic field, not a programming paradigm.
+- Computer vision (×1): not an answer: An application area of AI, not a programming paradigm.
+- Computing platform (×1): not an answer: Hardware or software environment, not a paradigm.
+- Concepts (×1): not an answer: A vague term; not a recognised named paradigm.
+- Concurrency (×1): not an answer: A general property of programs, not a named paradigm on its own.
+- Concurrent (×1): not an answer: An adjective, not a named paradigm.
+- Concurrent OO (×1): the model's name 'Concurrent object-oriented programming' is already in the bank: A recognised model in the literature combining actors/concurrency with object orientation.
+- Concurrent computing (×1): **to the Inbox** as Concurrent computing (leak): Named as a programming style in paradigm classifications such as Wikipedia's list.
+- Concurrent constraint logic (×1): the model's name 'Concurrent constraint logic programming' is already in the bank: A named paradigm from Saraswat's concurrent constraint programming work.
+- Concurrent logic (×1): the model's name 'Concurrent logic programming' is already in the bank: A named paradigm from Shapiro and Concurrent Prolog.
+- Constraint logic (×1): the model's name 'Constraint logic programming' is already in the bank: A named paradigm combining logic programming with constraint solving.
+- Control flow (×1): not an answer: A concept about execution order, not a named paradigm.
+- Control method (×1): not an answer: A generic term from control theory, not a programming paradigm.
+- Cross-validation (×1): not an answer: A machine-learning evaluation technique, not a paradigm.
+- Cryptography (×1): not an answer: A field of security, not a programming paradigm.
+- Curl (×1): not an answer: A command-line tool, not a paradigm.
+- Curry (×1): not an answer: The name of a language, not a paradigm; the paradigm is functional logic programming.
+- Cyber-physical system (×1): not an answer: A type of engineered system, not a programming paradigm.
+- Cyberwarfare (×1): not an answer: A security concept, not a programming paradigm.
+- Data (×1): not an answer: Too generic; not a named paradigm.
+- Data compression (×1): not an answer: A technique for reducing data size, not a paradigm.
+- Data exchange (×1): not an answer: A process of transferring data, not a paradigm.
+- Data mining (×1): not an answer: A data analysis field, not a programming paradigm.
+- Data model (×1): not an answer: A way of describing data structure, not a paradigm for classifying languages.
+- Data modeling (×1): not an answer: A database and system-design activity, not a named paradigm for classifying languages.
+- Data science (×1): not an answer: A field of analysis, not a programming paradigm.
+- Data science Big data (×1): not an answer: Not a programming paradigm; it combines two unrelated fields.
+- Data structure (×1): not an answer: A way of organising data, not a model of computation.
+- Data-driven (×1): not an answer: A vague design descriptor, not a recognised named paradigm in the literature.
+- Data-oriented (×1): not an answer: A performance-oriented design approach, not a recognised language classification.
+- Data-oriented design (×1): not an answer: A game-development and performance design methodology, not a paradigm for classifying languages.
+- Data-oriented programming (×1): not an answer: A informal style with no established standing as a classification paradigm.
+- Database (×1): not an answer: A data storage system, not a programming paradigm.
+- Database Database management (×1): not an answer: Not a programming paradigm; it repeats a term and combines unrelated concepts.
+- Database management (×1): not an answer: A discipline of storing and administering data, not a programming paradigm.
+- Database theory (×1): not an answer: A theoretical field about data systems, not a paradigm for classifying languages.
+- Debugging (×1): not an answer: A development activity, not a paradigm.
+- Decision support (×1): not an answer: An application area of information systems, not a programming paradigm.
+- Defensive programming (×1): not an answer: A coding practice for robustness, not a model of computation used to classify languages.
+- Delphi (×1): not an answer: A specific language and IDE (Object Pascal), not a paradigm.
+- Dennis Ritchie (×1): not an answer: A person, the creator of C, not a paradigm.
+- Dependability (×1): not an answer: A system quality attribute, not a programming paradigm.
+- Dependent types (×1): **to the Inbox** as Dependent types (race): A named type-theoretic model of programming, used to classify languages such as Agda and Idris.
+- Dependently typed programming (×1): **to the Inbox** as Dependently typed programming (race): A named programming style in the literature, used to classify languages such as Agda, Idris and Coq.
+- Design by contract (×1): not an answer: A design methodology for specifying correctness, not a paradigm used to classify languages.
+- DevOps (×1): not an answer: A software delivery culture and practice, not a programming paradigm.
+- Developmental (×1): not an answer: Not a programming paradigm; an ambiguous term that does not name a model of computation.
+- Differentiable (×1): the model's name 'Differentiable programming' is already in the bank: A named paradigm in the literature where programs are built from differentiable components, as in automatic differentiation frameworks.
+- Differentiable computing (×1): the model's name 'Differentiable programming' is already in the bank: A near-synonym for the named paradigm of differentiable programming, as used in the literature.
+- Digital art (×1): not an answer: A field of art, not a programming paradigm.
+- Digital library (×1): not an answer: An information system, not a programming paradigm.
+- Digital marketing (×1): not an answer: A business discipline, not a programming paradigm.
+- Discrete mathematics (×1): not an answer: A branch of mathematics, not a programming paradigm.
+- Discrete mathematics Graph theory (×1): not an answer: A mathematics topic and not a recognised paradigm name.
+- Distributed (×1): not an answer: An incomplete fragment that does not name a specific paradigm.
+- Distributed computing (×1): not an answer: A broad field of computing rather than a paradigm used to classify languages.
+- Distributed database (×1): not an answer: A type of data system, not a programming paradigm.
+- Distributed programming (×1): **to the Inbox** as Distributed programming (race): Used in the literature as a named style of programming for classifying languages, though rarely thought of.
+- Distributed stream processing (×1): not an answer: A data-processing architecture, not a programming paradigm.
+- Document management (×1): not an answer: A records and workflow practice, not a programming paradigm.
+- Domain- specific language (×1): not an answer: Classifies languages by scope rather than by a model of computation.
+- Domain-specific language (×1): not an answer: Classifies languages by scope rather than by a model of computation.
+- Domain-specific multimodeling (×1): not an answer: Not a recognised paradigm name.
+- Dylan (×1): not an answer: A programming language, not a paradigm.
+- Dylan [ citation needed ] (×1): not an answer: A programming language with stray citation text, not a paradigm.
+- Dynamic (×1): not an answer: Incomplete term; dynamic typing is a typing discipline, not a paradigm.
+- E-commerce (×1): not an answer: A business model, not a programming paradigm.
+- ECMAScript (×1): not an answer: A language specification standard, not a paradigm.
+- ER model (×1): not an answer: A database data model, not a programming paradigm.
+- Edge computing (×1): not an answer: A deployment architecture, not a programming paradigm.
+- Edit template data (×1): not an answer: Not a recognised paradigm name.
+- Educational technology (×1): not an answer: A field of education, not a programming paradigm.
+- Educational technology Gamification (×1): not an answer: Not a programming paradigm.
+- Eiffel (×1): not an answer: A programming language, not a paradigm.
+- Electronic design automation (×1): not an answer: A field of electronics tooling, not a named style of computation for classifying languages.
+- Electronic publishing (×1): not an answer: Refers to publishing media, not a programming paradigm.
+- Electronic voting (×1): not an answer: A voting system, not a programming paradigm.
+- Elixir (×1): not an answer: A programming language, not a paradigm used to classify languages.
+- Elm (×1): not an answer: A programming language, not a paradigm.
+- Embedded system (×1): not an answer: A class of hardware-software system, not a programming paradigm.
+- Empirical software engineering (×1): not an answer: A research methodology field, not a programming paradigm.
+- End-to-end principle (×1): not an answer: A networking design principle, not a programming paradigm.
+- End-user (×1): not an answer: Describes a type of user, not a programming paradigm.
+- End-user programming (×1): not an answer: Describes who programs, not a named style of computation used to classify languages.
+- Enterprise architecture (×1): not an answer: An organisational IT discipline, not a programming paradigm.
+- Enterprise information (×1): not an answer: Not a recognised programming paradigm.
+- Enterprise software (×1): not an answer: A category of software products, not a programming paradigm.
+- Erlang (×1): not an answer: A programming language, not a paradigm.
+- Erlang Elixir (×1): not an answer: Names two languages together, not a paradigm.
+- Esoteric (×1): not an answer: Describes obscure languages generally, not a named paradigm.
+- Essential analysis (×1): not an answer: A systems analysis technique, not a programming paradigm.
+- Evolutionary computation (×1): not an answer: A field of computational intelligence, not normally used to classify programming languages, so unsure.
+- Executable UML (×1): not an answer: A modelling approach, not a recognised programming paradigm.
+- Experimental software engineering (×1): not an answer: A research methodology field, not a programming paradigm.
+- Exploratory programming (×1): not an answer: A development practice, not a named paradigm classifying languages.
+- Expression-oriented (×1): not an answer: An informal style description, not an established named paradigm.
+- Extended reality (×1): not an answer: A display technology umbrella term, not a programming paradigm.
+- Extended reality augmented (×1): not an answer: Not a recognised programming paradigm.
+- Extensible (×1): not an answer: An adjective describing a property, not a named paradigm.
+- Fate-sharing (×1): not an answer: A networking design principle for state lifetime, not a programming paradigm.
+- Fault tolerance (×1): not an answer: A system property, not a named paradigm for classifying languages.
+- Features (×1): not an answer: Too vague to be a named paradigm.
+- Federated learning (×1): not an answer: A machine learning training approach, not a programming paradigm.
+- Fields (×1): not an answer: A data structure concept, not a named programming paradigm.
+- Fifth (×1): not an answer: An ordinal with no paradigm meaning.
+- First (×1): not an answer: An ordinal with no paradigm meaning.
+- Flow chart language (×1): not an answer: Flowcharts are diagrams, not a recognised programming paradigm.
+- Flow-based (×1): the model's name 'Flow-based programming' is already in the bank: A recognised paradigm from J. Paul Morrison's work, where programs are networks of asynchronous components passing data.
+- Form (×1): not an answer: Too vague to be a named paradigm.
+- Formal language (×1): not an answer: A theory-of-computation concept, not a programming paradigm.
+- Formal methods (×1): not an answer: A verification approach, not a paradigm for classifying languages.
+- Formal semantics (×1): not an answer: A way of specifying meaning, not a programming paradigm.
+- Formal verification (×1): not an answer: A correctness-checking activity, not a programming paradigm.
+- Forth (×1): not an answer: A programming language, not a paradigm name.
+- Fortran (×1): not an answer: A programming language, not a paradigm name.
+- Forward compatibility (×1): not an answer: A software versioning property, not a paradigm.
+- Fourth (×1): not an answer: An ordinal with no paradigm meaning.
+- Function model (×1): not an answer: Not a recognised paradigm name; the closest is functional programming, which is not what was typed.
+- Function-level (×1): the model's name 'Function-level programming' is already in the bank: A term from John Backus's work on FP and APL-style languages, used to classify languages.
+- Functional logic (×1): the model's name 'Functional logic programming' is already in the bank: A recognised paradigm combining functional and logic programming, as in Curry.
+- Functional reactive (×1): the model's name 'Functional reactive programming' is already in the bank: A recognised paradigm for programming with time-varying values and event streams, as in Elm and Haskell FRP libraries.
+- Functional specification (×1): not an answer: A requirements document, not a programming paradigm.
+- GADTs (×1): not an answer: A type system feature, not a programming paradigm.
+- Game theory (×1): not an answer: A branch of economics and mathematics, not a programming paradigm.
+- Gamification (×1): not an answer: Gamification is applying game elements to non-game contexts, not a model of computation.
+- Generation (×1): not an answer: Language generations classify eras of languages, not programming paradigms.
+- Generational (×1): not an answer: Generational describes language generations or garbage-collection schemes, not a paradigm.
+- Generic (×1): the model's name 'Generic programming' is already in the bank: Generic programming is a recognised style of programming with a literature name, though 'Generic' alone is shorthand.
+- Geographic information (×1): not an answer: Geographic information is a data domain, not a programming paradigm.
+- Glossaries (×1): not an answer: Glossaries are reference documents, not programming paradigms.
+- Go (×1): not an answer: Go is a programming language, not a paradigm.
+- Grammar-oriented (×1): not an answer: Not a recognised named paradigm in the literature that I can confirm.
+- Graph algorithm (×1): not an answer: A graph algorithm is a specific algorithm, not a model of computation for classifying languages.
+- Graph theory (×1): not an answer: Graph theory is a mathematical field, not a programming paradigm.
+- Graphics (×1): not an answer: Graphics is a application domain, not a programming paradigm.
+- Graphics processing unit (×1): not an answer: A GPU is a hardware component, not a programming paradigm.
+- Green computing (×1): not an answer: Green computing concerns energy-efficient computing, not programming paradigms.
+- Hardware (×1): not an answer: Hardware is physical equipment, not a programming paradigm.
+- Hardware acceleration (×1): not an answer: Hardware acceleration is a performance technique, not a programming paradigm.
+- Hardware description (×1): not an answer: Hardware description refers to HDLs, which are languages for hardware, not a paradigm.
+- Hardware security (×1): not an answer: Hardware security is a security field, not a programming paradigm.
+- Haskell (×1): not an answer: Haskell is a programming language, not a paradigm.
+- High Level Assembly (×1): not an answer: High Level Assembly is a language, not a paradigm.
+- High-level (×1): not an answer: High-level describes abstraction level, not a paradigm.
+- Higher order message (×1): not an answer: Higher-order messages are a Smalltalk feature, not a paradigm.
+- Higher-order (×1): **to the Inbox** as Higher-order programming (leak): Higher-order programming is a recognised style, though 'Higher-order' alone is shorthand.
+- Higher-order higher-order function (×1): not an answer: This is not a recognised term; it is a garbled phrase.
+- Higher-order programming (×1): already added to the Inbox earlier in this run: Higher-order programming is a recognised programming style with a literature name.
+- Homoiconicity (×1): not an answer: Homoiconicity is a language property, not a named paradigm.
+- How programming paradigms evolve and get adopted? (×1): not an answer: This is a question about paradigms, not the name of one.
+- Human- centered computing (×1): not an answer: It is a research field, not a programming paradigm.
+- Human–computer interaction (×1): not an answer: It is a research field, not a programming paradigm.
+- Hygienic (×1): not an answer: Hygienic macros are a macro technique, not a paradigm, and the word alone is not one.
+- Image compression (×1): not an answer: It is a data-processing task, not a programming paradigm.
+- Image processing (×1): not an answer: It is an application domain, not a programming paradigm.
+- Immutable object (×1): not an answer: Immutability is a property of data, not a named paradigm.
+- Incremental model (×1): not an answer: It is a software development process model, not a programming paradigm.
+- Inductive (×1): not an answer: Too ambiguous to be a named paradigm on its own.
+- Inductive logic (×1): not an answer: Inductive logic programming is a machine-learning technique rather than a paradigm that classifies languages.
+- Information geometry (×1): not an answer: It is a mathematics field, not a programming paradigm.
+- Information model (×1): not an answer: It is a data-modelling concept, not a programming paradigm.
+- Information retrieval (×1): not an answer: It is a field of study, not a programming paradigm.
+- Information science (×1): not an answer: It is an academic discipline, not a programming paradigm.
+- Information security (×1): not an answer: It is a field, not a programming paradigm.
+- Information storage (×1): not an answer: It is a generic storage concept, not a programming paradigm.
+- Information systems (×1): not an answer: It is a field, not a programming paradigm.
+- Information technology (×1): not an answer: It is a broad field, not a programming paradigm.
+- Information theory (×1): not an answer: It is a mathematical field, not a programming paradigm.
+- Information visualization (×1): not an answer: It is a field of study, not a programming paradigm.
+- Input/output (×1): not an answer: It is a generic I/O concept, not a programming paradigm.
+- Integrated circuit (×1): not an answer: It is a hardware component, not a programming paradigm.
+- Integrated development environment (×1): not an answer: It is a software tool, not a programming paradigm.
+- Interaction design (×1): not an answer: It is a design discipline, not a programming paradigm.
+- Interactive (×1): not an answer: Interactive programming is a usage style, not an established named paradigm.
+- Interactive programming (×1): not an answer: Describes a development workflow (REPL-style), not a recognised classification paradigm.
+- Interface description (×1): not an answer: Refers to interface description languages, which are not programming paradigms.
+- Internet (×1): not an answer: A computer network, not a programming paradigm.
+- Interpreted (×1): not an answer: An execution method, not a paradigm for classifying languages.
+- Interpreter (×1): not an answer: A program that executes code, not a paradigm.
+- Intrusion detection system (×1): not an answer: A security tool, unrelated to programming paradigms.
+- Invariant-based (×1): not an answer: Unsure whether this is an established named paradigm in the literature.
+- Io (×1): not an answer: A programming language, not a paradigm.
+- Iterative model (×1): not an answer: A software development lifecycle model, not a programming paradigm.
+- J [ citation needed ] (×1): not an answer: Refers to the J programming language, not a paradigm; the citation tag is noise.
+- JScript (×1): not an answer: A Microsoft scripting language, not a paradigm.
+- Jackson structured programming (×1): not an answer: A program design method, not a paradigm used to classify languages.
+- Jackson structures (×1): not an answer: A diagramming notation tied to JSP, not a paradigm.
+- Java (×1): not an answer: A programming language, not a paradigm.
+- JavaScript (×1): not an answer: A programming language, not a paradigm.
+- Julia (×1): not an answer: A programming language, not a paradigm.
+- Knowledge representation (×1): not an answer: An AI research area, not a named programming paradigm.
+- Knowledge representation and reasoning (×1): not an answer: An AI research field, not a named programming paradigm.
+- Kotlin (×1): not an answer: A programming language, not a paradigm.
+- LabVIEW (×1): not an answer: A visual programming environment and language, not a paradigm.
+- Language (×1): not an answer: Too generic; not a named paradigm.
+- Language-agnostic (×1): not an answer: A design property, not a named paradigm.
+- Language-oriented (×1): the model's name 'Language-oriented programming' is already in the bank: Named paradigm in the literature (Ward; Fowler) where software is built by defining domain-specific languages.
+- Large language model (×1): not an answer: An AI model type, not a programming paradigm.
+- Lava (×1): not an answer: A programming language (and hardware description tool), not a paradigm.
+- Lean (×1): not an answer: Lean is a theorem prover and programming language, not a paradigm.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia boilerplate text, not a paradigm.
+- Level (×1): not an answer: Not a programming paradigm.
+- Linear algebra (×1): not an answer: A branch of mathematics, not a programming paradigm.
+- Lisp (×1): **to the Inbox** as Lisp (npe): Lisp is a named family of languages that defines the Lisp-style (functional/symbolic) paradigm.
+- LispWorks (×1): not an answer: A commercial Common Lisp IDE and implementation, not a paradigm.
+- List (×1): not an answer: A data structure, not a paradigm.
+- List comprehension (×1): not an answer: A language syntax feature, not a paradigm.
+- List of low-code development platforms (×1): not an answer: A Wikipedia list title, not a paradigm.
+- List of programming languages by type (×1): not an answer: A Wikipedia list title, not a paradigm.
+- Lists (×1): not an answer: A data structure, not a paradigm.
+- Literate (×1): the model's name 'Literate programming' is already in the bank: Literate programming is a named paradigm from Knuth, though the guess is truncated.
+- Logic gate (×1): not an answer: A hardware circuit element, not a paradigm.
+- Logic in computer science (×1): not an answer: A broad field or article title, not a named paradigm.
+- Logic in computer science Computational logic (×1): not an answer: Concatenated article title, not a paradigm.
+- Low-code (×1): not an answer: A development approach, not a model of computation for classifying languages.
+- Low-level (×1): not an answer: A description of abstraction level, not a named paradigm.
+- Lua (×1): not an answer: A programming language, not a paradigm.
+- Lua [ citation needed ] (×1): not an answer: Wikipedia markup, not a paradigm.
+- ML Caml OCaml (×1): not an answer: Names of programming languages, not a paradigm.
+- Machine (×1): not an answer: Too vague to name a paradigm.
+- Machine code (×1): not an answer: A level of representation, not a classification paradigm.
+- Machine learning (×1): not an answer: A field of study, not a programming paradigm.
+- Macro (×1): not an answer: A language feature, not a paradigm.
+- Malware (×1): not an answer: Malicious software, not a paradigm.
+- Markup (×1): not an answer: Markup languages describe document structure and are not programming paradigms.
+- Mathematica (×1): not an answer: Mathematica is a software product, not a named style of computation.
+- Mathematical analysis (×1): not an answer: Mathematical analysis is a branch of mathematics, not a programming paradigm.
+- Mathematical analysis Multivariate analysis (×1): not an answer: This is a malformed combination of two mathematics topics and names no paradigm.
+- Mathematical logic (×1): not an answer: Mathematical logic is a field of study; the related paradigm is logic programming, which was not named.
+- Mathematical software (×1): not an answer: Mathematical software is a category of tools, not a programming paradigm.
+- Mathematics (×1): not an answer: Mathematics is a broad discipline, not a named programming paradigm.
+- Mathematics of computing (×1): not an answer: This is an ACM classification category, not a programming paradigm.
+- Medical informatics (×1): not an answer: Medical informatics is an application field, not a programming paradigm.
+- Metalinguistic abstraction (×1): not an answer: Metalinguistic abstraction is a general technique for creating languages, not a named paradigm classifying languages.
+- Metamodeling (×1): not an answer: Metamodeling is a modelling technique, not a named programming paradigm.
+- Microarchitecture (×1): not an answer: Microarchitecture is a hardware design level, not a programming paradigm.
+- Middleware (×1): not an answer: Middleware is a class of software infrastructure, not a programming paradigm.
+- Mixed reality (×1): not an answer: Mixed reality is a display technology domain, not a programming paradigm.
+- Mobile computing (×1): not an answer: Mobile computing is a field of computing platforms, not a programming paradigm.
+- Model of computation (×1): not an answer: This is a generic term, not a named instance such as lambda calculus or the Turing machine.
+- Model of computation Stochastic (×1): not an answer: This is a malformed phrase and does not name a recognised paradigm.
+- Model-driven engineering (×1): not an answer: Model-driven engineering is a software development methodology, not a paradigm classifying languages.
+- Modeling (×1): not an answer: Modeling is a general activity, not a named programming paradigm.
+- Modeling language (×1): not an answer: Modeling language is a category of notations, not a named programming paradigm.
+- Models (×1): not an answer: Models is too generic and names no specific paradigm.
+- Modular (×1): the model's name 'Modular programming' is already in the bank: Modular programming is a recognised style in the literature, and languages such as Modula-2 and Oberon are classified by it.
+- Monad (×1): not an answer: A monad is a design pattern or abstraction in functional programming, not a classifying paradigm.
+- Multi-paradigm programming languages (×1): not an answer: This is a category of languages, not a single named paradigm.
+- Multi-stage (×1): the model's name 'Multi-stage programming' is already in the bank: Multi-stage programming is a named metaprogramming paradigm from the literature (Taha and Sheard), though few players would recall it.
+- Multi-task (×1): not an answer: Multitasking is an OS scheduling concept, not a paradigm for classifying languages.
+- Multimedia information (×1): not an answer: A data domain, not a model of computation.
+- Multiple dispatch (×1): not an answer: A polymorphism mechanism found in some languages, not a named paradigm.
+- Multiprocessing (×1): not an answer: An execution model, not a paradigm used to classify languages.
+- Multithreading (×1): not an answer: An execution model, not a paradigm used to classify languages.
+- Multivariate analysis (×1): not an answer: A statistical method, unrelated to programming paradigms.
+- Natural language (×1): not an answer: Not a named programming paradigm on its own.
+- Natural language processing (×1): not an answer: An AI field, not a programming paradigm.
+- Nemerle (×1): not an answer: A programming language, not a paradigm.
+- Nested function (×1): not an answer: A language feature, not a paradigm.
+- Network architecture (×1): not an answer: A networking concept, not a programming paradigm.
+- Network components (×1): not an answer: A networking concept, not a programming paradigm.
+- Network performance evaluation (×1): not an answer: A networking activity, not a programming paradigm.
+- Network protocol (×1): not an answer: A communication standard, not a programming paradigm.
+- Network scheduler (×1): not an answer: A networking component, not a programming paradigm.
+- Network security (×1): not an answer: A security field, not a programming paradigm.
+- Network service (×1): not an answer: A networking concept, not a programming paradigm.
+- Networks (×1): not an answer: Too vague to be a named paradigm.
+- Neural networks (×1): not an answer: A machine learning model, not used to classify programming languages.
+- Neural networks Biologically-inspired computing (×1): not an answer: Malformed combination of terms, not a recognised paradigm name.
+- Neuroinformatics (×1): not an answer: A research field about neural data, not a programming paradigm.
+- Neuromorphic computing (×1): not an answer: A hardware design approach, not a paradigm used to classify languages.
+- NoSQL (×1): not an answer: A database model, not a programming paradigm.
+- Non-English-based (×1): not an answer: Not a recognised paradigm name.
+- Non-structured (×1): not an answer: Too vague to be a recognised named paradigm.
+- Non-structured programming (×1): **to the Inbox** as Unstructured programming (race): A recognised literature term for goto-driven, non-structured code, contrasted with structured programming.
+- Nondeterministic (×1): the model's name 'Nondeterministic programming' is already in the bank: A named style where choices are made nondeterministically, as with Floyd's amb operator.
+- Number theory (×1): not an answer: A branch of mathematics, not a programming paradigm.
+- Numerical analysis (×1): not an answer: A field of mathematics, not a programming paradigm.
+- OCaml (×1): not an answer: A programming language, not a paradigm.
+- Object Pascal (×1): not an answer: A programming language, not a paradigm.
+- Object model (×1): not an answer: A general concept of object semantics, not a named classification of languages.
+- Object orientation (×1): the model's name 'Object-oriented programming' is already in the bank: The standard named paradigm built on objects, classes and message passing.
+- Object-based (×1): **to the Inbox** as Object-based programming (race): Wegner's named category of languages supporting objects without full inheritance, such as Ada.
+- Object-based language (×1): the model's name 'Object-based programming' is **in the Inbox only: still rejected in play**: The same literature category, Wegner's object-based languages.
+- Offensive programming (×1): not an answer: A defensive-coding practice term, not a paradigm.
+- Ontology (×1): not an answer: A knowledge-representation concept, not a programming paradigm.
+- Open source (×1): not an answer: A licensing and development model, not a programming paradigm.
+- Open source model (×1): not an answer: A licensing and development model, not a programming paradigm.
+- Operating system (×1): not an answer: A type of software, not a programming paradigm.
+- Operations research (×1): not an answer: A field of applied mathematics, not a programming paradigm.
+- Organic computing (×1): not an answer: A research field on self-organising systems, not a programming paradigm.
+- Orientations (×1): not an answer: Not a recognised paradigm name.
+- Other (×1): not an answer: Not a paradigm name.
+- Ousterhout's dichotomy (×1): not an answer: A split between system and scripting languages, not a named paradigm.
+- Outline (×1): not an answer: Not a programming paradigm.
+- Outline Glossaries Unsolved problems Category (×1): not an answer: Wikipedia navigation text, not a programming paradigm.
+- Oz (×1): not an answer: A multiparadigm programming language, not a paradigm.
+- Page description (×1): not an answer: Refers to page description languages, which are not a paradigm.
+- Parallel computing (×1): **to the Inbox** as Parallel computing (leak): A named model of computation that many classify as a programming paradigm.
+- Parallel programming model (×1): **to the Inbox** as Parallel programming model (leak): A named model of computation for parallel software, described in the parallel computing literature and used to classify languages.
+- Parallel programming models (×1): the model's name 'Parallel programming model' is **in the Inbox only: still rejected in play**: Plural form of the named parallel programming model concept in the parallel computing literature.
+- Parameter (×1): not an answer: A function input, not a programming paradigm.
+- Partial application (×1): not an answer: A technique for functions, not a paradigm.
+- Partial differential equations (×1): not an answer: A mathematical topic, not a programming paradigm.
+- Partitioned global address space (×1): **to the Inbox** as Partitioned global address space (race): PGAS is a named parallel programming model used to classify languages such as UPC, Chapel and X10.
+- Pascal (×1): not an answer: A programming language, not a paradigm.
+- Pascal Object Pascal (×1): not an answer: A programming language and dialect, not a paradigm.
+- Pattern (×1): not an answer: Too generic; not a named paradigm.
+- Pattern matching programming languages (×1): not an answer: Pattern matching is a language feature, not a named paradigm.
+- Pattern recognition (×1): not an answer: A machine learning task, not a programming paradigm.
+- Peripheral (×1): not an answer: A hardware device, not a programming paradigm.
+- Perl (×1): not an answer: A programming language, not a paradigm.
+- Perl Raku (×1): not an answer: Programming languages, not a paradigm.
+- Perl [ citation needed ] (×1): not an answer: Contains a citation placeholder and refers to a language, not a paradigm.
+- Persistent (×1): not an answer: Too vague; not a named paradigm.
+- Petri net (×1): **to the Inbox** as Petri net (race): A named formal model of concurrent computation with a substantial literature and Petri-net-based languages.
+- Philosophy of (×1): not an answer: Incomplete phrase, not a paradigm.
+- Photograph manipulation (×1): not an answer: An image-editing activity, not a programming paradigm.
+- Pipeline (×1): not an answer: A generic processing structure, not a named paradigm.
+- Pipeline programming (×1): not an answer: Not a recognised named paradigm in the literature.
+- Pipes (×1): not an answer: A Unix mechanism, not a programming paradigm.
+- Pipes and filters (×1): not an answer: An architectural pattern rather than a paradigm used to classify languages.
+- Point-free style (×1): **to the Inbox** as Point-free style (race): A named programming style (tacit programming) in the functional literature, used to describe languages such as Haskell.
+- Poplog (×1): not an answer: A multi-language programming environment, not a paradigm.
+- Printed circuit board (×1): not an answer: A hardware manufacturing term, not a programming paradigm.
+- Probabilistic (×1): the model's name 'Probabilistic programming' is already in the bank: Probabilistic programming is a recognised programming style in the literature, and this guess is a shortened form of it.
+- Probabilistic logic (×1): not an answer: Names a logic formalism rather than a named programming paradigm, so it is unsure.
+- Probability theory (×1): not an answer: A mathematical field, not a programming paradigm.
+- Procedural languages (×1): the model's name 'Procedural programming' is already in the bank: Refers to the procedural paradigm, a standard classification of programming languages.
+- Process control (×1): not an answer: An engineering and control-systems term, not a programming paradigm.
+- Process-oriented (×1): not an answer: Not a widely recognised named paradigm, so it is unsure.
+- Processor (×1): not an answer: A hardware component, not a programming paradigm.
+- Production (×1): **to the Inbox** as Production system (race): Production systems (rule-based computation after Post) are a recognised model of computation used in paradigm classification.
+- Program synthesis (×1): not an answer: A technique for generating programs, not a paradigm.
+- Programming by demonstration (×1): not an answer: An end-user programming technique rather than a classification paradigm.
+- Programming by example (×1): not an answer: An end-user programming technique rather than a classification paradigm.
+- Programming domain (×1): not an answer: A generic phrase, not a named paradigm.
+- Programming in the large and in the small (×1): not an answer: A software engineering scale distinction, not a paradigm.
+- Programming in the large and programming in the small (×1): not an answer: A software engineering scale distinction, not a paradigm.
+- Programming language (×1): not an answer: Names the general category being classified, not a paradigm.
+- Programming language by paradigm (×1): not an answer: Describes a classification scheme, not a paradigm.
+- Programming language theory (×1): not an answer: An academic field, not a paradigm.
+- Programming language theory Programming language (×1): not an answer: A garbled phrase naming a field, not a paradigm.
+- Programming languages (×1): not an answer: The general category being classified, not a paradigm.
+- Programming model (×1): not an answer: A broad, generic term rather than a named paradigm.
+- Programming paradigm (×1): not an answer: Restates the question itself rather than naming a paradigm.
+- Programming paradigms (×1): not an answer: Restates the question itself rather than naming a paradigm.
+- Programming paradigms navbox (×1): not an answer: A Wikipedia navigation template, not a paradigm.
+- Programming team (×1): not an answer: A group of people, not a programming paradigm.
+- Prograph (×1): **to the Inbox** as Prograph (race): Prograph is a named visual dataflow programming language, so it's a recognised paradigm instance.
+- Project management (×1): not an answer: It is a management discipline, not a programming paradigm.
+- Prolog (×1): **to the Inbox** as Prolog (npe): Prolog is the standard named example of the logic programming paradigm.
+- Prototype model (×1): not an answer: It is a software development process model, not a programming paradigm.
+- Purely functional (×1): not an answer: It describes a property within functional programming rather than a separate named paradigm.
+- Python (×1): not an answer: Python is a programming language, not a paradigm.
+- Quantum (×1): not an answer: The bare term is ambiguous and not a recognised paradigm name on its own.
+- Quantum computing (×1): **to the Inbox** as Quantum computing (race): Quantum computing is a named model of computation used to classify quantum programming languages.
+- Quantum computing Quantum information science (×1): not an answer: This is two concatenated field names, not a single paradigm.
+- Quantum information science (×1): not an answer: It is a research field, not a programming paradigm.
+- Quaternion algebra (×1): not an answer: It is a mathematical structure, not a programming paradigm.
+- Query (×1): not an answer: It is a generic term, not a named programming paradigm.
+- Racket (×1): not an answer: Racket is a programming language, not a paradigm.
+- Raku (×1): not an answer: Raku is a programming language, not a paradigm.
+- Randomized algorithm (×1): not an answer: It is an algorithm design technique, not a paradigm for classifying languages.
+- Real-time computing (×1): not an answer: It is a category of system timing requirements, not a programming paradigm.
+- Recursive (×1): not an answer: Recursion is a technique or feature, not a named paradigm.
+- Reflective (×1): not an answer: Reflection is a language feature, not a named paradigm used for classification.
+- Reinforcement (×1): not an answer: Reinforcement learning is a machine learning paradigm, not a programming paradigm.
+- Related fields (×1): not an answer: This is a generic phrase, not a paradigm.
+- Relational database (×1): not an answer: It is a data storage system, not a programming paradigm.
+- Relational model (×1): not an answer: It is a data model for databases, not a model of computation for classifying languages.
+- Relativistic programming (×1): not an answer: It is a niche synchronisation technique, not an established paradigm for classifying languages.
+- Rendering (×1): not an answer: It is a graphics process, not a programming paradigm.
+- Requirements analysis (×1): not an answer: It is a software engineering activity, not a programming paradigm.
+- Requirements engineering (×1): not an answer: A software-development discipline, not a programming paradigm.
+- Reverse engineering (×1): not an answer: An analysis activity, not a programming paradigm.
+- Richard Stallman (×1): not an answer: A person, not a programming paradigm.
+- Risk management (×1): not an answer: A project-management practice, not a programming paradigm.
+- Robert W. Floyd (×1): not an answer: A person, not a programming paradigm.
+- Robotics (×1): not an answer: An application field, not a programming paradigm.
+- Roles (×1): the model's name 'Role-oriented programming' is already in the bank: Role-oriented programming is a named paradigm in the literature, though the guess is an incomplete form of it.
+- Round-trip engineering (×1): not an answer: A modelling and code-generation practice, not a programming paradigm.
+- Ruby (×1): not an answer: A programming language, not a paradigm.
+- Rule-based programming (×1): **to the Inbox** as Rule-based programming (race): Rule-based programming is a recognised paradigm in which computation is expressed as condition-action rules.
+- Rust (×1): not an answer: A programming language, not a paradigm.
+- Sather (×1): not an answer: A programming language, not a paradigm.
+- Sather [ citation needed ] (×1): not an answer: A programming language with a Wikipedia citation artifact, not a paradigm.
+- Scala (×1): not an answer: A programming language, not a paradigm.
+- Scala [ 121 ] [ 122 ] (×1): not an answer: A programming language with Wikipedia citation artifacts, not a paradigm.
+- Scientific (×1): not an answer: An adjective, not a named programming paradigm.
+- Scientific programming language (×1): not an answer: A loose category of languages, not a named paradigm.
+- Scratch (×1): not an answer: A visual programming language, not a paradigm.
+- Scripting (×1): not an answer: Scripting describes a style of language use rather than a recognised named computational model, so I am unsure it qualifies.
+- Scripting language (×1): not an answer: A class of languages defined by their use, not a computational model.
+- Scrum (×1): not an answer: An agile project-management framework, not a programming paradigm.
+- Search methodology (×1): not an answer: A research or engineering method, not a programming paradigm.
+- Search-based software engineering (×1): not an answer: An optimisation approach to software engineering, not a programming paradigm.
+- Second (×1): not an answer: Not a programming paradigm.
+- Security (×1): not an answer: A field of concern, not a programming paradigm.
+- Security hacker (×1): not an answer: A person who finds security flaws, not a style or model of computation.
+- Security services (×1): not an answer: A set of protective functions, not a programming paradigm.
+- Self-improving artificial intelligence (×1): not an answer: An AI concept, not a paradigm for classifying programming languages.
+- Self-modifying code (×1): not an answer: A programming technique, not a named paradigm used to classify languages.
+- Semantics (×1): not an answer: The study of meaning, not a paradigm.
+- Semantics Formal semantics (×1): not an answer: A theory of meaning for languages, not a paradigm.
+- Separation of concerns (×1): not an answer: A design principle, not a paradigm.
+- Serverless computing (×1): not an answer: A cloud deployment model, not a paradigm for classifying languages.
+- Service orientation (×1): not an answer: An architectural style term, not a named language paradigm.
+- Service-oriented (×1): **to the Inbox** as Service-oriented programming (race): Short form of service-oriented programming, a paradigm used for languages such as Jolie.
+- Service-oriented programming (×1): already added to the Inbox earlier in this run: A named paradigm in the literature, exemplified by the Jolie language.
+- Set-theoretic (×1): not an answer: An adjective for a mathematical foundation, not a named paradigm.
+- Shading (×1): not an answer: A graphics rendering technique, not a paradigm.
+- Shell (×1): not an answer: A command interface or scripting environment, not a paradigm.
+- Signal programming (×1): **to the Inbox** as Signal programming (race): A named dataflow-style paradigm, as in the synchronous language Signal.
+- Signals (×1): not an answer: Too generic; refers to OS or hardware mechanisms, not a paradigm name.
+- Simula (×1): not an answer: A programming language, not a paradigm.
+- Simula [ citation needed ] (×1): not an answer: A programming language, not a paradigm; the citation marker is noise.
+- Simulation (×1): not an answer: A modelling activity, not a recognised programming paradigm.
+- Simulink (×1): not an answer: A MATLAB-based modelling tool, not a paradigm.
+- Site reliability engineering (×1): not an answer: An operations discipline, not a paradigm.
+- Size (×1): not an answer: Not a paradigm.
+- Smalltalk (×1): not an answer: A programming language, not a paradigm.
+- Social computing (×1): not an answer: A field studying social systems, not a paradigm.
+- Social information (×1): not an answer: Not a paradigm.
+- Social software engineering (×1): not an answer: A research area about social aspects of software development, not a style or model of computation for classifying languages.
+- Soft computing (×1): not an answer: A umbrella field of AI techniques (fuzzy logic, neural networks, etc.), not a programming paradigm used to classify languages.
+- Software (×1): not an answer: Too generic; it names a product category, not a paradigm.
+- Software archaeology (×1): not an answer: A informal term for studying legacy code, not a computational model.
+- Software architecture (×1): not an answer: A design discipline for system structure, not a paradigm for classifying languages.
+- Software configuration management (×1): not an answer: A process discipline for tracking changes to software, not a programming paradigm.
+- Software construction (×1): not an answer: A phase of the software lifecycle, not a style of computation.
+- Software deployment (×1): not an answer: A release and operations activity, not a programming paradigm.
+- Software design (×1): not an answer: A general development activity, not a named model of computation.
+- Software development (×1): not an answer: A general activity, not a paradigm.
+- Software development process (×1): not an answer: A process concept for project management, not a programming paradigm.
+- Software development process/methodology (×1): not an answer: A process or methodology concept (e.g. Agile, Waterfall), not a paradigm for classifying languages.
+- Software engineering (×1): not an answer: The overall discipline of building software, not a programming paradigm.
+- Software engineering Software verification (×1): not an answer: Two unrelated disciplines run together; verification is a practice, not a paradigm.
+- Software framework (×1): not an answer: A reusable code platform, not a style or model of computation.
+- Software incompatibility (×1): not an answer: A problem condition between components, not a paradigm.
+- Software library (×1): not an answer: A collection of reusable code, not a paradigm.
+- Software maintenance (×1): not an answer: A lifecycle activity, not a programming paradigm.
+- Software notations (×1): not an answer: Too vague; notations are tools for expressing programs, not paradigms as such.
+- Software organization (×1): not an answer: A structural or management concept, not a computational model.
+- Software quality (×1): not an answer: A property or attribute of software, not a paradigm.
+- Software quality assurance (×1): not an answer: A process discipline for quality control, not a programming paradigm.
+- Software repository (×1): not an answer: A storage location for code, not a paradigm.
+- Software system (×1): not an answer: A generic term for a collection of software, not a paradigm.
+- Software testing (×1): not an answer: A verification activity, not a programming paradigm.
+- Software verification (×1): not an answer: A software engineering activity, not a model or style of computation.
+- Software verification and validation (×1): not an answer: A software quality process, not a programming paradigm.
+- Software-defined networking (×1): not an answer: A networking architecture, not a programming paradigm.
+- Solid modeling (×1): not an answer: A CAD geometry technique, not a programming paradigm.
+- Spacecraft (×1): not an answer: A physical vehicle, unrelated to programming.
+- Specification (×1): not an answer: A general term for a document or formal description, not a named paradigm.
+- Speech recognition (×1): not an answer: An AI and signal-processing field, not a programming paradigm.
+- Speech synthesis (×1): not an answer: An audio generation field, not a programming paradigm.
+- Spiral model (×1): not an answer: A software development process model, not a programming paradigm.
+- Spreadsheets (×1): not an answer: A software application type; spreadsheet programming is not a standard named classification paradigm.
+- Stack-based (×1): the model's name 'Stack-oriented programming' is already in the bank: Stack-oriented programming (e.g. Forth, PostScript) is a named paradigm in the literature.
+- Standard ML (×1): not an answer: A specific programming language, not a paradigm.
+- State (×1): not an answer: Too vague to name a recognised paradigm.
+- Static program analysis (×1): not an answer: A technique for analysing code, not a paradigm for classifying languages.
+- Statistics (×1): not an answer: A mathematical discipline, not a programming paradigm.
+- Stochastic (×1): not an answer: Describes randomness generally; no recognised paradigm of this bare name.
+- Stochastic differential equations (×1): not an answer: A mathematical topic, not a programming paradigm.
+- Stochastic process (×1): not an answer: A probability concept, not a programming paradigm.
+- Stochastic process Stochastic differential equations (×1): not an answer: A concatenation of two mathematical topics, not a programming paradigm.
+- Streams (×1): the model's name 'Stream programming' is already in the bank: Stream programming is a named paradigm in the literature for dataflow-style languages.
+- Strict (×1): not an answer: Refers to strict evaluation, an evaluation strategy rather than a paradigm.
+- Strict programming language (×1): not an answer: Not a named paradigm; 'strict' describes evaluation, not a language classification.
+- Structured analysis (×1): not an answer: A systems analysis method, not a programming paradigm.
+- Structured analysis Essential analysis (×1): not an answer: A systems analysis method pairing, not a programming paradigm.
+- Structured concurrency (×1): not an answer: A concurrency design principle, not a recognised paradigm for classifying languages.
+- Stylesheet (×1): not an answer: A style document, not a named paradigm for classifying languages.
+- Subjects (×1): not an answer: Not a programming paradigm.
+- Subpages of this template (×1): not an answer: Wiki template text, not a paradigm.
+- Supervised (×1): not an answer: Supervised learning is a machine-learning method, not a programming paradigm.
+- Swarm intelligence (×1): not an answer: An AI/optimisation technique, not a paradigm used to classify programming languages.
+- Swift (×1): not an answer: A programming language, not a paradigm.
+- Symbolic (×1): the model's name 'Symbolic programming' is already in the bank: A recognised paradigm built on symbolic expressions as the core data, as in Lisp-family systems and Mathematica.
+- Synchronous (×1): the model's name 'Synchronous programming' is already in the bank: A recognised reactive paradigm, with languages such as Esterel, Lustre and Signal.
+- SysML (×1): not an answer: A systems modelling language, not a programming paradigm.
+- System (×1): not an answer: Too generic; not a named paradigm.
+- System on a chip (×1): not an answer: A hardware design, not a programming paradigm.
+- Systems analysis (×1): not an answer: A discipline of analysis, not a programming paradigm.
+- Systems architecture (×1): not an answer: A design discipline, not a programming paradigm.
+- Systems engineering (×1): not an answer: A discipline of engineering, not a programming paradigm.
+- Systems model (×1): not an answer: Too generic; not a named paradigm.
+- Systems organization (×1): not an answer: Too generic; not a named paradigm.
+- Table-oriented programming (×1): not an answer: Not confidently a established named paradigm in the literature.
+- Tactile (×1): not an answer: Not a programming paradigm.
+- Tcl (×1): not an answer: A programming language, not a paradigm.
+- Tcl with Snit extension [ citation needed ] (×1): not an answer: A language plus a library with wiki markup, not a paradigm.
+- Template (×1): not an answer: Too generic; not a named paradigm.
+- Template metaprogramming (×1): not an answer: A metaprogramming technique, not a paradigm classifying languages.
+- Template:Navbox documentation (×1): not an answer: A wiki page title, not a paradigm.
+- Template:Navbox/doc (×1): not an answer: A wiki page title, not a paradigm.
+- Templating (×1): not an answer: A text-generation technique, not a programming paradigm.
+- The Structure of Scientific Revolutions (×1): not an answer: A 1962 book by Thomas Kuhn on the philosophy of science, not a programming paradigm.
+- Theoretical computer science (×1): not an answer: An academic field, not a style or model used to classify programming languages.
+- Theoretical computer science Computational problem (×1): not an answer: A field plus a concept from complexity theory, not a programming paradigm.
+- Theory of computing (×1): not an answer: A broad academic field, not a programming paradigm.
+- Third (×1): not an answer: Not a programming paradigm.
+- This list may not reflect recent changes (×1): not an answer: A Wikipedia-style disclaimer, not a programming paradigm.
+- Thomas Kuhn (×1): not an answer: A philosopher of science, not a programming paradigm.
+- Timeline (×1): not an answer: Not a programming paradigm.
+- Total (×1): not an answer: Not a programming paradigm.
+- Transclusion maintenance (×1): not an answer: A wiki-software maintenance concept, not a programming paradigm.
+- Transfer learning (×1): not an answer: A machine learning technique, not a programming paradigm.
+- Transformation (×1): not an answer: Too vague to identify a named paradigm; the full term would be transformational programming, which is unclear from the guess alone.
+- Turing Award (×1): not an answer: An award in computing, not a programming paradigm.
+- Turing completeness (×1): not an answer: A property of computational systems, not a paradigm for classifying languages.
+- Type theory (×1): not an answer: A formal theory of types, not a programming paradigm.
+- Types (×1): not an answer: Too generic; not a named programming paradigm.
+- Types of computer language (×1): not an answer: A category description, not a specific named paradigm.
+- Types of programming languages (×1): not an answer: A category description, not a specific named paradigm.
+- Ubiquitous computing (×1): not an answer: A vision of pervasive computing, not a programming paradigm.
+- Uniform access principle (×1): not an answer: A software design principle, not a paradigm for classifying languages.
+- Uniform function call syntax (×1): not an answer: A language syntax feature, not a paradigm.
+- Unsolved problems (×1): not an answer: Not a programming paradigm.
+- Unsupervised (×1): not an answer: A machine learning category, not a programming paradigm.
+- V-model (×1): not an answer: A software development lifecycle model, not a programming paradigm.
+- Value-level (×1): not an answer: Not a recognised named programming paradigm.
+- Very high-level (×1): not an answer: Describes a language level, not a paradigm.
+- Very-large-scale integration (×1): not an answer: A chip-fabrication term, not a programming paradigm.
+- Video games (×1): not an answer: An application domain, not a paradigm.
+- View model (×1): not an answer: A UI design pattern component, not a paradigm.
+- Virtual machine (×1): not an answer: An execution environment, not a paradigm.
+- Visual (×1): not an answer: Too ambiguous to match a specific named paradigm.
+- Visual Basic (×1): not an answer: A programming language, not a paradigm.
+- Visual Basic .NET (×1): not an answer: A programming language, not a paradigm.
+- Visual programming (×1): **to the Inbox** as Visual programming (leak): Recognised paradigm for classifying visual programming languages.
+- Visualization (×1): not an answer: A general activity or field, not a paradigm.
+- Von Neumann programming languages (×1): **to the Inbox** as von Neumann languages (heisenbug): Backus's named class of imperative languages built on the von Neumann architecture.
+- Waterfall model (×1): not an answer: A software development process model, not a programming paradigm.
+- Windows PowerShell (×1): not an answer: A shell and scripting language, not a paradigm.
+- Wireless sensor network (×1): not an answer: A networking concept, not a paradigm.
+- Wolfram Language (×1): not an answer: A programming language, not a paradigm.
+- Wolfram Language & Mathematica (×1): not an answer: A language and software product, not a paradigm.
+- Word processing (×1): not an answer: An application category, not a paradigm.
+- World Wide Web (×1): not an answer: An information system, not a paradigm.
+- abstract data types (×1): not an answer: A data-abstraction concept, not a classification of languages.
+- algorithms (×1): not an answer: A general concept, not a paradigm.
+- artificial intelligence (×1): not an answer: A research field, not a programming paradigm.
+- assignment (×1): not an answer: An operation, not a paradigm.
+- augmented (×1): not an answer: No recognised paradigm by this name.
+- automated reasoning (×1): not an answer: A field of research, not a recognised language paradigm.
+- automatic differentiation (×1): not an answer: A computational technique, not a paradigm.
+- by demonstration (×1): not an answer: Programming by demonstration is an end-user technique, not a named style or model used to classify languages.
+- categories (×1): not an answer: A generic word, not a named programming paradigm.
+- classic (×1): not an answer: An adjective, not a named programming paradigm.
+- code (×1): not an answer: A generic word for program text, not a paradigm.
+- computer language (×1): not an answer: A generic term for any programming language, not a specific paradigm.
+- computer program (×1): not an answer: A generic term for software, not a paradigm.
+- computer science (×1): not an answer: The academic field itself, not a paradigm.
+- computing (×1): not an answer: A generic term for the field, not a paradigm.
+- controversy (×1): not an answer: Not a programming term.
+- copy (×1): not an answer: A generic operation, not a paradigm.
+- data (×1): not an answer: A generic term, not a named paradigm.
+- differentiated (×1): not an answer: An adjective, not a programming term.
+- distributed memory (×1): not an answer: A memory architecture for parallel machines, not a paradigm for classifying languages.
+- documentation (×1): not an answer: Written material about software, not a paradigm.
+- efficacy (×1): not an answer: A general word for effectiveness, not a programming term.
+- efficiency (×1): not an answer: A general quality of software, not a paradigm.
+- embedded systems (×1): not an answer: A category of hardware and software systems, not a paradigm.
+- encapsulation (×1): not an answer: A design principle used in object-oriented programming, not a paradigm itself.
+- file (×1): not an answer: A storage object, not a paradigm.
+- filters (×1): not an answer: A generic construct or pipeline component, not a named paradigm.
+- first-generation programming language (×1): not an answer: Generations classify abstraction level, not style or model of computation.
+- fourth generation language (×1): not an answer: Generations classify abstraction level, not style or model of computation.
+- functions (×1): not an answer: A programming construct, not a named paradigm.
+- futures (×1): not an answer: A concurrency construct, not a named paradigm.
+- goto (×1): not an answer: A control-flow statement, not a named paradigm.
+- grammar (×1): not an answer: A grammar describes a language's syntax; it is not a programming paradigm.
+- hierarchical relationship (×1): not an answer: This is a data or design concept, not a named paradigm.
+- high-level languages (×1): not an answer: This is a category of languages defined by abstraction level, not a paradigm.
+- higher-order function (×1): not an answer: This is a language feature, not a paradigm.
+- hypertext (×1): not an answer: Hypertext is a document model, not a recognised programming paradigm.
+- inheritance (×1): not an answer: Inheritance is a feature of object-oriented languages, not a paradigm itself.
+- machine instructions (×1): not an answer: Machine instructions are the low-level operations a CPU executes, not a paradigm.
+- mathematical (×1): not an answer: This is an adjective, not a named paradigm.
+- mathematical functions (×1): not an answer: This is a concept that underlies functional programming, but it is not itself a named paradigm.
+- memes (×1): not an answer: This is a joke answer and not a paradigm.
+- memory addresses (×1): not an answer: Memory addresses are a low-level concept, not a paradigm.
+- methodologies (×1): not an answer: Methodologies are development processes, not programming paradigms.
+- methods (×1): not an answer: Methods are a language construct, not a paradigm.
+- move (×1): not an answer: This is not a programming paradigm; it is a generic verb.
+- multi-paradigm (×1): not an answer: This describes languages that combine paradigms; it does not name one.
+- natural-language processing (×1): not an answer: This is an application field of AI, not a programming paradigm.
+- object (×1): not an answer: This is a partial term; the paradigm is named object-oriented programming.
+- objects (×1): not an answer: This is a partial term; the paradigm is named object-oriented programming.
+- paradigms (×1): not an answer: This is the general word itself, not a named paradigm.
+- parallel (×1): not an answer: This is too vague to name a specific paradigm.
+- parallel computing (×1): not an answer: This names a field of computing rather than a style used to classify languages.
+- parameter (×1): not an answer: A parameter is a function argument, not a paradigm.
+- phab:T124168 (×1): not an answer: This is a Phabricator task reference, not a paradigm.
+- pointers (×1): not an answer: Pointers are a memory-reference feature, not a paradigm.
+- polymorphism (×1): not an answer: Polymorphism is a language feature or concept, not a paradigm.
+- procedures (×1): not an answer: Plural of a general concept, not the named paradigm (procedural programming).
+- processes (×1): not an answer: An OS/runtime concept, not a named programming paradigm.
+- programming language (×1): not an answer: The category being asked about, not an instance of a paradigm.
+- programming models (×1): not an answer: Too generic; not a specific named paradigm.
+- recursion (×1): not an answer: A technique usable within paradigms, not a named paradigm.
+- research (×1): not an answer: Not a programming paradigm.
+- second-generation programming language (×1): not an answer: A generation classification, not a paradigm.
+- side-effects (×1): not an answer: A program property, not a named paradigm.
+- simplex algorithm (×1): not an answer: An optimisation algorithm, not a programming paradigm.
+- software development (×1): not an answer: A broad activity, not a paradigm.
+- software engineering (×1): not an answer: A discipline, not a paradigm.
+- spreadsheets (×1): not an answer: Application software, not a recognised named paradigm in the literature.
+- subroutine (×1): not an answer: A code construct, not a paradigm.
+- substituted (×1): not an answer: A verb form, not a named paradigm.
+- syntax (×1): not an answer: Language structure, not a paradigm.
+- third-generation programming languages (×1): not an answer: A generation classification, not a paradigm.
+- tools (×1): not an answer: Not a programming paradigm.
+- transcluded (×1): not an answer: A verb form (wiki transclusion), not a paradigm.
+- verifying (×1): not an answer: A verb form, not a paradigm.
+- virtual (×1): not an answer: An adjective, not a named paradigm.

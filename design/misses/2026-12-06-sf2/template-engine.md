@@ -1,0 +1,388 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## template-engine · Name a template engine
+- @breejs · ×1
+- @cabinjs · ×1
+- @forwardemail · ×1
+- @ladjs · ×1
+- @spamscanner · ×1
+- ASP.NET · ×1
+- ASP.NET Web Forms · ×1
+- About · ×1
+- Ace · ×1
+- Action · ×1
+- Actions · ×1
+- Active Server Pages · ×1
+- Activity · ×1
+- Agent · ×1
+- Algebraic modeling · ×1
+- All Features · ×1
+- Amber · ×1
+- Anonymous function · ×1
+- Apache · ×1
+- Array · ×1
+- Art-template · ×1
+- Aspects · ×1
+- BSD · ×1
+- Barber · ×1
+- Beard · ×1
+- Blade One · ×1
+- Blog · ×1
+- Branches · ×1
+- C# · ×1
+- C++ · ×1
+- CFML · ×1
+- CFScript · ×1
+- CTPP · ×1
+- CakePHP · ×1
+- Carbone · ×1
+- Category:Template engines · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Cheetah3 · ×1
+- Chevron · ×1
+- Classic ASP · ×1
+- Code · ×1
+- CodeCharge Studio · ×1
+- ColdFusion · ×1
+- Command · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison of web template engines · ×1
+- Concurrent logic · ×1
+- Consolidate.js · ×1
+- Constraint logic · ×1
+- Contact · ×1
+- Design by contract · ×1
+- Django · ×1
+- DocPad · ×1
+- Docs · ×1
+- Document automation · ×1
+- Document modelling · ×1
+- Documentation · ×1
+- Dom · ×1
+- DotLiquid · ×1
+- Dwoo · ×1
+- Dynamic · ×1
+- ECT · ×1
+- Eclipse Public License · ×1
+- Ego · ×1
+- Engine · ×1
+- Enterprises · ×1
+- Epsilon Generation Language [ 1 ] · ×1
+- Events · ×1
+- Explore · ×1
+- F# · ×1
+- Fenom · ×1
+- Fluid · ×1
+- Functional logic · ×1
+- Functional reactive · ×1
+- GADTs · ×1
+- GRMustache.swift · ×1
+- Generic · ×1
+- Giraffe · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go · ×1
+- GoRazor · ×1
+- Government · ×1
+- Hamlets · ×1
+- Hamlit · ×1
+- Handlebars-rust · ×1
+- Handlebars.Net · ×1
+- Handlebars.java · ×1
+- Handlebars.scala · ×1
+- Hardware description · ×1
+- Healthcare · ×1
+- Hepek · ×1
+- Hero · ×1
+- HtmlFlow · ×1
+- IDEs · ×1
+- Immutable object · ×1
+- Insights · ×1
+- Integrations · ×1
+- Interface description · ×1
+- Issues · ×1
+- Issues 1 · ×1
+- JBuilder · ×1
+- JMustache · ×1
+- JSTOR · ×1
+- JStachio · ×1
+- Jackson structures · ×1
+- Jade · ×1
+- Java · ×1
+- Java template engine performance report in spring boot · ×1
+- Java/JSP · ×1
+- JavaScript · ×1
+- JavaScript templating · ×1
+- Jb · ×1
+- Jinja2Cpp · ×1
+- Jsonnet · ×1
+- Kajiki · ×1
+- Keats · ×1
+- Kid · ×1
+- LGPL · ×1
+- LGPL3 · ×1
+- LICENSE.txt · ×1
+- Laravel · ×1
+- Laravel Blade · ×1
+- Last updated · ×1
+- Learn how and when to remove this message · ×1
+- Li3 · ×1
+- Liquid-rust · ×1
+- LiquidJS · ×1
+- List · ×1
+- List comprehension · ×1
+- Lodash · ×1
+- Logic · ×1
+- Lucee · ×1
+- MIT · ×1
+- MIT license · ×1
+- MJML · ×1
+- MJML.Net · ×1
+- Macro · ×1
+- ManTL · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Markup · ×1
+- Maud · ×1
+- Modular · ×1
+- Monad · ×1
+- Multitier programming · ×1
+- Mustache.go · ×1
+- Mustache.java · ×1
+- Mustache.php · ×1
+- Name · ×1
+- Natural language · ×1
+- Nevow · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Organic computing · ×1
+- PHP · ×1
+- PHP License · ×1
+- Page description · ×1
+- Partial application · ×1
+- Partners · ×1
+- Pattern · ×1
+- Pebble [ 4 ] · ×1
+- Perl · ×1
+- Pipes · ×1
+- Pipes and filters · ×1
+- Point-free style · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Probabilistic logic · ×1
+- Program synthesis · ×1
+- Programming language · ×1
+- Programming languages · ×1
+- Programming paradigms · ×1
+- Projects · ×1
+- Proprietary · ×1
+- Pug [ 5 ] · ×1
+- Pug4J · ×1
+- Pull requests 2 · ×1
+- Purely functional · ×1
+- Python · ×1
+- Qentem · ×1
+- Quantum · ×1
+- Query · ×1
+- README · ×1
+- README.md · ×1
+- RainTPL 3 · ×1
+- Raymond · ×1
+- RazorLight · ×1
+- Readme · ×1
+- Reload · ×1
+- Resource center · ×1
+- Rivets · ×1
+- Rocker · ×1
+- Roles · ×1
+- Ruby · ×1
+- Ruby License · ×1
+- Rust · ×1
+- Rust-Mustache · ×1
+- SailFish · ×1
+- Savant · ×1
+- ScalaTags · ×1
+- Scalate · ×1
+- Scriban · ×1
+- Security · ×1
+- Self-modifying code · ×1
+- Separation of concerns · ×1
+- Shading · ×1
+- Signals · ×1
+- Skip to content · ×1
+- Slim [ 7 ] · ×1
+- Soy · ×1
+- Spark · ×1
+- Sponsor · ×1
+- Star · ×1
+- Startups · ×1
+- Static site generator · ×1
+- Status · ×1
+- Streams · ×1
+- Strict · ×1
+- Structured concurrency · ×1
+- Stubble · ×1
+- System · ×1
+- Tactile · ×1
+- Tags · ×1
+- Template processor · ×1
+- Tera [ 3 ] · ×1
+- Terms · ×1
+- Thera · ×1
+- This list may not reflect recent changes · ×1
+- TinyButStrong · ×1
+- Topics · ×1
+- Total · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trimou · ×1
+- Trust Center · ×1
+- Twig.js · ×1
+- Types · ×1
+- Unprompted · ×1
+- VB.NET · ×1
+- Velocity.js · ×1
+- View all files · ×1
+- Visual · ×1
+- Volt · ×1
+- Vue · ×1
+- Web template system · ×1
+- Web template systems · ×1
+- Whisker · ×1
+- Why GitHub · ×1
+- android-studio · ×1
+- ant-design-vue · ×1
+- app · ×1
+- art-template · ×1
+- aspnet-core · ×1
+- bcosca · ×1
+- bigdata · ×1
+- browser · ×1
+- cache-engine · ×1
+- carbone · ×1
+- carboneio · ×1
+- code-generator · ×1
+- coffeescript · ×1
+- csharp · ×1
+- css · ×1
+- custom · ×1
+- data-warehouse · ×1
+- database-engine · ×1
+- databinding · ×1
+- datamapper · ×1
+- delegation · ×1
+- developer-tools · ×1
+- django · ×1
+- docpad · ×1
+- docpad-core · ×1
+- dotliquid · ×1
+- dotnet · ×1
+- dotnet-core · ×1
+- duck-typing · ×1
+- email · ×1
+- email-templates · ×1
+- express · ×1
+- fast · ×1
+- fatfree · ×1
+- flosch · ×1
+- forwardemail · ×1
+- frontend · ×1
+- fsharp · ×1
+- giraffe · ×1
+- giraffe-fsharp · ×1
+- go · ×1
+- golang · ×1
+- golang-library · ×1
+- goofychris · ×1
+- graphql · ×1
+- graphql-java · ×1
+- harttle · ×1
+- header-only · ×1
+- hive · ×1
+- html · ×1
+- html5 · ×1
+- http-handler · ×1
+- inline · ×1
+- inline-css · ×1
+- intellij · ×1
+- jTDAL · ×1
+- java · ×1
+- java-sql · ×1
+- java-tooling · ×1
+- java8 · ×1
+- javascript · ×1
+- json · ×1
+- juice · ×1
+- koa · ×1
+- lambda-fairy · ×1
+- lets-blade · ×1
+- libreoffice · ×1
+- liquidjs · ×1
+- liyupi · ×1
+- macro · ×1
+- mailchimp · ×1
+- mandrill · ×1
+- manifold · ×1
+- maud · ×1
+- metaprogramming · ×1
+- micro-framework · ×1
+- microsoft · ×1
+- middleware · ×1
+- mikeric · ×1
+- monaco-editor · ×1
+- multilingual · ×1
+- mvc-framework · ×1
+- mysql · ×1
+- netty4 · ×1
+- node · ×1
+- nodejs · ×1
+- nodemailer · ×1
+- online-tool · ×1
+- pallets · ×1
+- pantor · ×1
+- pdf-generation · ×1
+- php · ×1
+- php-template · ×1
+- postmark · ×1
+- preprocessor · ×1
+- python · ×1
+- responsive · ×1
+- restful · ×1
+- rivets · ×1
+- route-handler · ×1
+- rust · ×1
+- rust-library · ×1
+- sendgrid · ×1
+- spark · ×1
+- spring · ×1
+- spring-boot · ×1
+- spring-mvc · ×1
+- spring-security · ×1
+- spring-webflux · ×1
+- sql · ×1
+- sql-engine · ×1
+- sql-generator · ×1
+- sql-mapper · ×1
+- template · ×1
+- template-engine · ×1
+- templates · ×1
+- templating · ×1
+- type-providers · ×1
+- typescript · ×1
+- uwp · ×1
+- uwp-apps · ×1
+- valyala · ×1
+- visual-studio · ×1
+- vite · ×1
+- vue · ×1
+- vue3 · ×1
+- web · ×1
+- web-framework · ×1
+- webpack · ×1
+- webresource · ×1
+- windows-10 · ×1
+- xaml · ×1
+- xml · ×1

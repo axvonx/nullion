@@ -1,0 +1,166 @@
+# Missed-guess triage: cpu-socket.md (2026-12-07)
+
+## cpu-socket · Name a CPU socket
+
+- # Tutorials (×1): not an answer: A webpage section heading rather than a CPU socket.
+- 1. Introduction (×1): not an answer: A numbered article heading rather than a CPU socket.
+- 2. Sockets for the Desktop Market (×1): not an answer: A numbered article heading rather than a specific CPU socket.
+- 3. Sockets for the Server Market (×1): not an answer: A numbered article heading rather than a specific CPU socket.
+- 4. Sockets for the Mobile Market (×1): not an answer: A numbered article heading rather than a specific CPU socket.
+- 480X/570X/580X (×1): not an answer: AMD/ATI chipset models, not a CPU socket.
+- 6x86 (×1): not an answer: A Cyrix processor family, not a CPU socket.
+- 7-Series (×1): not an answer: An Intel chipset series, not a CPU socket.
+- 8-Series (×1): not an answer: An Intel chipset series, not a CPU socket.
+- 9-Series (×1): not an answer: An Intel chipset series, not a CPU socket.
+- ATI / AMD chipsets (×1): not an answer: A chipset category rather than a CPU socket.
+- Arrandale (×1): not an answer: An Intel processor codename, not a CPU socket.
+- Audio (×1): not an answer: A general hardware/media category, not a CPU socket.
+- Broadwell (×1): not an answer: An Intel processor microarchitecture codename, not a CPU socket.
+- CPU (×1): not an answer: The generic term for a processor, not a named socket.
+- CPU Sockets Chart (×1): not an answer: A reference chart title rather than a CPU socket.
+- CPU sockets and slots (×1): not an answer: A generic category title rather than a named socket.
+- Cameras (×1): not an answer: A device category, not a CPU socket.
+- Cancel reply (×1): not an answer: UI button text, not a CPU socket.
+- Case (×1): not an answer: A computer chassis component, not a CPU socket.
+- Clarksfield (×1): not an answer: An Intel mobile processor codename, not a CPU socket.
+- Coffee Lake Refresh (×1): not an answer: An Intel processor generation codename, not a CPU socket.
+- Combined sockets (×1): not an answer: A generic grouping label rather than a named CPU socket.
+- Consumer Electronics (×1): not an answer: A broad product category, not a CPU socket.
+- Cooling (×1): not an answer: A thermal management category, not a CPU socket.
+- Core 2 (×1): not an answer: Core 2 is an Intel processor brand, not a CPU socket.
+- Core i3 (×1): not an answer: Core i3 is an Intel processor brand, not a CPU socket.
+- Core i5 (×1): not an answer: Core i5 is an Intel processor brand, not a CPU socket.
+- Core i7 (×1): not an answer: Core i7 is an Intel processor brand, not a CPU socket.
+- CrossFire Xpress 3200 (×1): not an answer: CrossFire Xpress 3200 is an ATI/AMD motherboard chipset, not a CPU socket.
+- Desktops (×1): not an answer: Desktops is a computer form factor category, not a CPU socket.
+- Dual in-line package (×1): not an answer: Dual in-line package (DIP) is an integrated circuit packaging format rather than a named CPU socket standard.
+- External links [ edit ] Socket ID Guide up to 2005 (×1): not an answer: This is a scraped Wikipedia section heading and link text, not a CPU socket.
+- February 14 (×1): not an answer: February 14 is a calendar date, not a CPU socket.
+- Fixing the IE8 Black Bar Bug (×1): not an answer: This is a web browser bug article title, not a CPU socket.
+- Fusion Controller Hubs (×1): not an answer: Fusion Controller Hubs are AMD motherboard chipsets, not CPU sockets.
+- Godavari (×1): not an answer: Godavari is an AMD APU codename, not a CPU socket.
+- Haswell-E (×1): not an answer: Haswell-E is an Intel processor family codename, not a CPU socket.
+- Haswell-EP (×1): not an answer: Haswell-EP is an Intel Xeon processor family codename, not a CPU socket.
+- Headset (×1): not an answer: A headset is an audio peripheral, not a CPU socket.
+- How to Clean and Fine-Tune a Tape Deck (×1): not an answer: This is an article title about audio equipment maintenance, not a CPU socket.
+- IDF Tel Aviv 2005 Coverage (×1): not an answer: This is an event coverage article title, not a CPU socket.
+- IGP 300 series/RX380 (×1): not an answer: IGP 300 series/RX380 refers to ATI motherboard chipsets, not a CPU socket.
+- Intel CPU sockets (×1): not an answer: Intel CPU sockets is a generic category name rather than a specific named socket.
+- Itanium 9300-series (×1): not an answer: Itanium 9300-series is an Intel processor product line, not a CPU socket.
+- Itanium processors (×1): not an answer: Itanium processors is a CPU family, not a CPU socket.
+- Kadence WP (×1): not an answer: Kadence WP is a WordPress theme and plugin suite, not a CPU socket.
+- Keyboard (×1): not an answer: A keyboard is an input peripheral, not a CPU socket.
+- LGA 1150 / Socket H3 (×1): the model's name 'LGA 1150' is already in the bank: LGA 1150 (Socket H3) is a well-known Intel desktop CPU socket used by Haswell and Broadwell processors.
+- LGA 1151 / Socket H4 (×1): the model's name 'LGA 1151' is already in the bank: LGA 1151 (Socket H4) is a widely used Intel desktop CPU socket for Skylake through Coffee Lake processors.
+- LGA 1155 / Socket H2 (×1): the model's name 'LGA 1155' is already in the bank: Intel LGA 1155 (Socket H2) is a widely known desktop CPU socket.
+- LGA 1156 / Socket H (×1): the model's name 'LGA 1156' is already in the bank: Intel LGA 1156 (Socket H) is a desktop CPU socket for first-generation Core processors.
+- LGA 1356 / Socket B2 (×1): the model's name 'LGA 1356' is already in the bank: Intel LGA 1356 (Socket B2) is a server CPU socket for Xeon E5-2400 processors.
+- LGA 1366 / Socket B (×1): the model's name 'LGA 1366' is already in the bank: Intel LGA 1366 (Socket B) is an enthusiast and server CPU socket.
+- LGA 1567 / Socket LS (×1): the model's name 'LGA 1567' is already in the bank: Intel LGA 1567 (Socket LS) is a multi-processor Xeon server CPU socket.
+- LGA 2011 / Socket R (×1): the model's name 'LGA 2011' is already in the bank: Intel LGA 2011 (Socket R) is a well-known high-end desktop and server CPU socket.
+- LGA 2066 / Socket R4 (×1): the model's name 'LGA 2066' is already in the bank: Intel LGA 2066 (Socket R4) is a high-end desktop CPU socket for Skylake-X and later.
+- LGA 771 / Socket J (×1): the model's name 'LGA 771' is already in the bank: Intel LGA 771 (Socket J) is a server CPU socket for Xeon processors.
+- LGA 775 / Socket T (×1): the model's name 'LGA 775' is already in the bank: Intel LGA 775 (Socket T) is a classic desktop CPU socket used from Pentium 4 through Core 2.
+- Laptops (×1): not an answer: A category of computers, not a CPU socket.
+- List of AMD processors (×1): not an answer: A Wikipedia article title, not a CPU socket.
+- List of CPU sockets (×1): not an answer: A Wikipedia article title, not a specific CPU socket.
+- List of Intel processors (×1): not an answer: A Wikipedia article title, not a CPU socket.
+- Llano Processors (×1): not an answer: An AMD APU codename/processor family, not a CPU socket.
+- Memory (×1): not an answer: A computer component, not a CPU socket.
+- Mike S (×1): not an answer: A person's name, not a CPU socket.
+- Mobile (×1): not an answer: A generic term, not a named CPU socket.
+- Mobile Expand (×1): not an answer: UI navigation text, not a CPU socket.
+- Mobile Expand Laptops (×1): not an answer: UI navigation text, not a CPU socket.
+- Mobile Module Connector (×1): **to the Inbox** as Mobile Module Connector (heisenbug): Intel's Mobile Module Connector (MMC-1/MMC-2) is a laptop CPU mounting standard.
+- Mobile Pentium II (×1): not an answer: A processor model, not a CPU socket.
+- Mobile Toggle child menu Expand Laptops (×1): not an answer: UI navigation text, not a CPU socket.
+- Motherboard (×1): not an answer: A printed circuit board that houses the socket, not a CPU socket itself.
+- Mouse (×1): not an answer: An input peripheral, not a CPU socket.
+- Museum (×1): not an answer: Not a CPU socket.
+- Networking (×1): not an answer: A general computing category, not a named CPU socket.
+- Next Continue Cougar Challenger Case Review (×1): not an answer: Website navigation text for a PC case review, not a CPU socket.
+- Other (×1): not an answer: A generic label, not a named CPU socket.
+- Other Expand (×1): not an answer: UI menu text, not a CPU socket.
+- Other Expand Audio (×1): not an answer: UI menu text, not a CPU socket.
+- Other Toggle child menu Expand Audio (×1): not an answer: UI menu text, not a CPU socket.
+- Pentium III Xeon (×1): not an answer: An Intel processor line, not a CPU socket.
+- Pentium OverDrive (×1): not an answer: An Intel upgrade processor line, not a CPU socket.
+- Peripherals (×1): not an answer: A hardware category, not a CPU socket.
+- Peripherals Expand (×1): not an answer: UI menu text, not a CPU socket.
+- Peripherals Expand Headset (×1): not an answer: UI menu text, not a CPU socket.
+- Peripherals Toggle child menu Expand Headset (×1): not an answer: UI menu text, not a CPU socket.
+- Phenom II X6 1090T CPU Review (×1): not an answer: An article title about a CPU model, not a CPU socket.
+- Power (×1): not an answer: A general term, not a CPU socket.
+- Pre- Pentium II PGA Sockets (×1): not an answer: A broad grouping of sockets rather than a specific named socket standard.
+- Printers (×1): not an answer: A peripheral category, not a CPU socket.
+- Processor sockets (×1): not an answer: The category name itself, not a specific CPU socket.
+- Quad in-line package (×1): not an answer: An integrated circuit packaging format, not a named CPU socket standard.
+- Radeon Xpress 1250 (×1): not an answer: An ATI motherboard chipset, not a CPU socket.
+- Radeon Xpress 200 (×1): not an answer: An ATI motherboard chipset, not a CPU socket.
+- Raven Ridge 14nm (×1): not an answer: An AMD APU codename, not a CPU socket.
+- Read More Fixing the IE8 Black Bar Bug Continue (×1): not an answer: Website navigation text for an article, not a CPU socket.
+- Read More How to Clean and Fine-Tune a Tape Deck Continue (×1): not an answer: Website navigation text for an article, not a CPU socket.
+- Read More IDF Tel Aviv 2005 Coverage Continue (×1): not an answer: Website navigation text for an article, not a CPU socket.
+- Read More Phenom II X6 1090T CPU Review Continue (×1): not an answer: Website navigation text for a CPU review, not a CPU socket.
+- Reply (×1): not an answer: UI text from a web page, not a CPU socket.
+- Richland" and "Trinity (×1): not an answer: AMD APU codenames and a scraped text fragment, not a CPU socket.
+- Sandy Berger (×1): not an answer: Not a CPU socket or slot standard.
+- Skip to content (×1): not an answer: Web navigation link text, not a CPU socket.
+- Slot 1 (×1): **to the Inbox** as Slot 1 (leak): Intel's 242-contact SECC slot used for Pentium II and early Pentium III processors.
+- Slot 2 (×1): **to the Inbox** as Slot 2 (race): Intel's 330-contact slot used for Pentium II Xeon and Pentium III Xeon processors.
+- Slot A (×1): **to the Inbox** as Slot A (leak): AMD's 242-contact slot used for early Athlon processors.
+- Slot B (×1): **to the Inbox** as Slot B (heisenbug): DEC's 587-contact slot used for Alpha 21264 processors.
+- Slotket (×1): not an answer: An adapter card for mounting a socketed CPU into a slot, not a socket or slot standard itself.
+- Slotkets (×1): not an answer: Plural of slotket, which is an adapter card rather than a CPU socket or slot standard.
+- Smartphones (×1): not an answer: A device category, not a CPU socket.
+- Socket 463/ Socket NexGen (×1): **to the Inbox** as Socket 463 (heisenbug): The 463-pin PGA socket used by NexGen Nx586 processors.
+- Socket 478 / Socket N (×1): the model's name 'Socket 478' is already in the bank: Intel's 478-pin mPGA socket used for Pentium 4 and Celeron processors.
+- Socket A / Socket 462 (×1): the model's name 'Socket A' is already in the bank: AMD's 462-pin PGA socket used for Athlon, Athlon XP, and Duron processors.
+- Socket F / Socket L (×1): the model's name 'Socket F' is already in the bank: AMD's 1207-pin LGA server socket used for Opteron processors.
+- Socket ID Guide up to 2005 (×1): not an answer: An article or guide title, not a CPU socket.
+- Socket TR4 / Socket SP3r2 (×1): the model's name 'Socket TR4' is already in the bank: AMD's 4094-pin LGA socket for first- and second-generation Ryzen Threadripper processors.
+- Socket sTRX4 / Socket SP3r3 (×1): the model's name 'Socket sTRX4' is already in the bank: AMD's 4094-pin LGA socket for third-generation Ryzen Threadripper processors.
+- Sockets for the Desktop Market (×1): not an answer: A section heading, not a CPU socket.
+- Sockets for the Mobile Market (×1): not an answer: A section heading, not a CPU socket.
+- Sockets for the Server Market (×1): not an answer: A section heading, not a CPU socket.
+- Software (×1): not an answer: A general computing category, not a CPU socket.
+- Storage (×1): not an answer: A general computing category, not a CPU socket.
+- Tablets (×1): not an answer: A device category, not a CPU socket.
+- Technology (×1): not an answer: A general topic category, not a CPU socket.
+- This list may not reflect recent changes (×1): not an answer: This is a Wikipedia notice banner, not a CPU socket.
+- Tomás (×1): not an answer: This is a person's name, not a CPU socket.
+- Tomás says (×1): not an answer: This is a comment fragment, not a CPU socket.
+- Tradeshows & Events (×1): not an answer: This is a webpage section heading, not a CPU socket.
+- Trinity Processors (×1): not an answer: Trinity is an AMD processor family, not a CPU socket.
+- Westmere (×1): not an answer: Westmere is an Intel CPU microarchitecture, not a CPU socket.
+- Windows 10 Privacy (×1): not an answer: This is an operating system privacy topic, not a CPU socket.
+- Xeon 6500/7500-series (×1): not an answer: This is an Intel Xeon processor series, not a CPU socket.
+- Zero insertion force (×1): not an answer: ZIF is a general socket mechanism rather than a named socket standard.
+- broken anchor (×1): not an answer: This is a web/wiki link error term, not a CPU socket.
+- category (×1): not an answer: This is a generic classification term, not a CPU socket.
+- central processing unit (×1): not an answer: This is the processor itself, not a CPU socket.
+- chip carrier (×1): not an answer: A chip carrier is a general IC package type, not a named CPU socket.
+- clock (×1): not an answer: A clock is a timing signal or circuit, not a CPU socket.
+- compression force (×1): not an answer: This is a mechanical property, not a CPU socket.
+- computer hardware (×1): not an answer: This is a broad hardware category, not a CPU socket.
+- desktop (×1): not an answer: This is a computer form factor, not a CPU socket.
+- differential signaling (×1): not an answer: This is an electrical signaling method, not a CPU socket.
+- heat sink (×1): not an answer: A heat sink is a cooling component, not a CPU socket.
+- land grid array (×1): not an answer: LGA is a general packaging and socket family rather than a named socket standard.
+- microprocessor (×1): not an answer: This is a processor, not a CPU socket.
+- motherboard (×1): not an answer: A motherboard is the main circuit board that holds the socket, not a socket itself.
+- packages (×1): not an answer: This is a generic term for IC packaging, not a CPU socket.
+- pin grid array (×1): not an answer: PGA is a general packaging and socket family rather than a named socket standard.
+- pins (×1): not an answer: Pins are electrical contacts, not a CPU socket.
+- printed circuit board (×1): not an answer: A printed circuit board is the board itself, not a named CPU socket or slot standard.
+- rPGA 946B/947 / Socket G3 (×1): the model's name 'Socket G3' is already in the bank: Socket G3 (rPGA 946B/947) is an Intel mobile CPU socket used for Haswell processors.
+- rPGA 988A / Socket G1 (×1): the model's name 'Socket G1' is already in the bank: Socket G1 (rPGA 988A) is an Intel mobile CPU socket used for first-generation Core processors.
+- rPGA 988B / Socket G2 (×1): the model's name 'Socket G2' is already in the bank: Socket G2 (rPGA 988B) is an Intel mobile CPU socket used for Sandy Bridge and Ivy Bridge processors.
+- reflow soldering (×1): not an answer: Reflow soldering is a manufacturing process for attaching components, not a CPU socket.
+- server (×1): not an answer: A server is a class of computer, not a CPU socket.
+- signal integrity (×1): not an answer: Signal integrity is an electrical engineering property, not a CPU socket.
+- surface-mount (×1): not an answer: Surface-mount is a general component-mounting technology rather than a named CPU socket standard.
+- techPowerUp! CPU Database (×1): not an answer: TechPowerUp CPU Database is a hardware reference website, not a CPU socket.
+- transfers (×1): not an answer: Transfers is not a named CPU socket or slot standard.
+- wire bonding (×1): not an answer: Wire bonding is an integrated-circuit packaging technique, not a CPU socket.
+- zero insertion force (×1): not an answer: Zero insertion force (ZIF) is a general socket mechanism rather than a specific named CPU socket standard.

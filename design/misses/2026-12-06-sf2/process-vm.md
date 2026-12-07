@@ -1,0 +1,489 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## process-vm · Name a bytecode virtual machine
+- AArch64 · ×1
+- AIR · ×1
+- AIX · ×1
+- AOT · ×1
+- AOT compiler · ×1
+- ARM · ×1
+- ASM · ×1
+- ASP.NET · ×1
+- ActionScript · ×1
+- ActionScript Haxe · ×1
+- Active / Maintained · ×1
+- Ada · ×1
+- Adaptive optimization · ×1
+- Adobe Flash · ×1
+- Adobe Flash Player · ×1
+- Adobe Flash Player 9 · ×1
+- Adobe Flash objects · ×1
+- Adobe Flex SDK · ×1
+- Ahead-of-time · ×1
+- Ajax · ×1
+- Ajax frameworks · ×1
+- Algorand · ×1
+- Alice · ×1
+- Alpha · ×1
+- Amazon · ×1
+- Amiga · ×1
+- Amsterdam Compiler Kit · ×1
+- Android · ×1
+- Apache License · ×1
+- Apache-2.0 · ×1
+- Appeal Virtual Machines · ×1
+- Apple · ×1
+- Apple SWEET16 · ×1
+- ArkTS · ×1
+- AssemblyScript · ×1
+- AtScript · ×1
+- Avalanche · ×1
+- Azul · ×1
+- Azul Platform Prime · ×1
+- Azul Systems · ×1
+- BANCStar · ×1
+- BASIC · ×1
+- BCEL · ×1
+- BCPL · ×1
+- BSD · ×1
+- BSD-2-Clause · ×1
+- BSD-3-Clause · ×1
+- Babel · ×1
+- Backbone.js · ×1
+- Berkeley Pascal [ 14 ] · ×1
+- Blackdown Java · ×1
+- Blink · ×1
+- Bosque · ×1
+- Brendan Eich · ×1
+- Bun · ×1
+- Bytecode · ×1
+- C# · ×1
+- C++ · ×1
+- C++/CLI · ×1
+- C2 · ×1
+- C99 · ×1
+- CIL · ×1
+- CLI languages · ×1
+- CMUCL · ×1
+- COM Interop · ×1
+- CPython and PyPy · ×1
+- CSS · ×1
+- Cacao · ×1
+- Caja · ×1
+- Calling convention · ×1
+- Carakan · ×1
+- Category · ×1
+- Category of discontinued JVMs · ×1
+- ChakraCore Chakra · ×1
+- Chrome · ×1
+- Chrome DevTools · ×1
+- Chromium · ×1
+- Clang · ×1
+- Client-side · ×1
+- Clojure · ×1
+- ClojureScript · ×1
+- Code · ×1
+- Code analysis · ×1
+- Code security · ×1
+- Codename One · ×1
+- CoffeeScript · ×1
+- Common Lisp · ×1
+- CommonJS · ×1
+- Comparison of Java virtual machines · ×1
+- Compilation strategies · ×1
+- Compile and go system · ×1
+- Compile time · ×1
+- Compiler · ×1
+- Computer programming portal · ×1
+- Computing platform · ×1
+- Concepts · ×1
+- CouchDB · ×1
+- Cuneiform · ×1
+- Cygwin · ×1
+- DHTML · ×1
+- DOM · ×1
+- Dalvik virtual machine · ×1
+- Dart · ×1
+- Darwin · ×1
+- Debuggers · ×1
+- Deno · ×1
+- Dialects · ×1
+- Discontinued · ×1
+- Document Object Model · ×1
+- Dojo · ×1
+- DotGNU · ×1
+- DotGNU -Portable.NET · ×1
+- DotGNU Portable.NET · ×1
+- Douglas Crockford · ×1
+- Dynamic typing · ×1
+- ECMAScript · ×1
+- ECMAScript 5 · ×1
+- ES4 · ×1
+- ES6 · ×1
+- ESLint · ×1
+- Echo · ×1
+- Ecma International · ×1
+- Eiffel · ×1
+- EiffelStudio · ×1
+- Electron · ×1
+- Elixir · ×1
+- Elm · ×1
+- Emacs · ×1
+- Emacs Lisp · ×1
+- Embeddable Common Lisp · ×1
+- Embedded · ×1
+- Emscripten · ×1
+- Engine · ×1
+- Engines · ×1
+- Erlang · ×1
+- Ethereum · ×1
+- Excelsior JET · ×1
+- Executable · ×1
+- Execution · ×1
+- F# · ×1
+- Fabrice Bellard · ×1
+- Facebook · ×1
+- Firebug · ×1
+- Firefox · ×1
+- Firefox Inspector · ×1
+- Forth · ×1
+- Fortran · ×1
+- Frameworks · ×1
+- Free Java implementations · ×1
+- FreeBSD · ×1
+- Futhark · ×1
+- GC · ×1
+- GCJ · ×1
+- GNU · ×1
+- GNU Classpath · ×1
+- GNU Compiler Collection · ×1
+- GNU Compiler for Java · ×1
+- GNU lightning · ×1
+- GPL · ×1
+- GPL-2.0 · ×1
+- Garbage Collection · ×1
+- Gecko · ×1
+- Gemstone · ×1
+- General concepts · ×1
+- Gleam · ×1
+- Go · ×1
+- Google · ×1
+- Google Chrome · ×1
+- Google Closure Compiler · ×1
+- Google Web Toolkit · ×1
+- GraalJS · ×1
+- GraalVM Graal · ×1
+- Groovy · ×1
+- HTML · ×1
+- HTML5 · ×1
+- Hack · ×1
+- Haxe · ×1
+- HotSpot C1 · ×1
+- HotSpot JVM · ×1
+- IBM · ×1
+- IRIX · ×1
+- ISC · ×1
+- ISWIM · ×1
+- IcedTea · ×1
+- Icon · ×1
+- Inactive / Archived / Maintenance · ×1
+- Inferno · ×1
+- Infocom · ×1
+- Intel x86 · ×1
+- Intent · ×1
+- Internet Archive · ×1
+- Internet Explorer · ×1
+- Internet Explorer 9 · ×1
+- Interpreter · ×1
+- IronPython · ×1
+- IronRuby · ×1
+- Itanium · ×1
+- JDK · ×1
+- JIT · ×1
+- JOP · ×1
+- JRuby · ×1
+- JS++ · ×1
+- JSDoc · ×1
+- JSGI · ×1
+- JSHint · ×1
+- JSLint · ×1
+- JSON · ×1
+- JSSS · ×1
+- JSTOR · ×1
+- JScript · ×1
+- JScript .NET · ×1
+- JScript JScript .NET · ×1
+- JVM bytecode · ×1
+- JX · ×1
+- Jakarta EE · ×1
+- Jasmine · ×1
+- Java · ×1
+- Java ME · ×1
+- Java Operating Systems · ×1
+- Java SE · ×1
+- Java bytecode · ×1
+- Java platform · ×1
+- Java processor · ×1
+- Java virtual machines · ×1
+- JavaOS · ×1
+- JavaScript · ×1
+- JavaScript engines · ×1
+- JavaScript libraries · ×1
+- JavaScript library · ×1
+- JavaScript syntax · ×1
+- Javassist · ×1
+- Jaxer · ×1
+- Jesse James Garrett · ×1
+- John Resig · ×1
+- Juice · ×1
+- Jupiter · ×1
+- Just-in-time · ×1
+- Jython · ×1
+- JägerMonkey · ×1
+- KDE Plasma · ×1
+- KDE Plasma 6 · ×1
+- KEYB · ×1
+- KHTML · ×1
+- KJS · ×1
+- KVM · ×1
+- Keiko bytecode · ×1
+- Kinoma · ×1
+- Komodo IDE · ×1
+- Konqueror · ×1
+- Kotlin · ×1
+- LFE · ×1
+- LGPL · ×1
+- LLVM · ×1
+- LLVM and Clang · ×1
+- Ladybird · ×1
+- Language binding · ×1
+- Learn how and when to remove this message · ×1
+- LibJS · ×1
+- Libraries · ×1
+- Limbo · ×1
+- Linear A · ×1
+- Linear B · ×1
+- Linking · ×1
+- Links · ×1
+- Linux · ×1
+- Lisp · ×1
+- Lispkit Lisp · ×1
+- List of JVMs · ×1
+- List of Java virtual machines · ×1
+- LiveScript · ×1
+- Lively Kernel · ×1
+- MATLAB · ×1
+- MIPS · ×1
+- MIT · ×1
+- MMIX · ×1
+- MPL-1.1 · ×1
+- MPL-2.0 · ×1
+- MS-DOS · ×1
+- MSHTML · ×1
+- MSJVM · ×1
+- MSVC · ×1
+- Machine code · ×1
+- Machine model · ×1
+- Major implementations · ×1
+- Malbolge · ×1
+- Maxine · ×1
+- Memory management · ×1
+- Meta-tracing · ×1
+- Microcode · ×1
+- Microsoft · ×1
+- Microsoft Edge · ×1
+- Microsoft Edge Legacy · ×1
+- Microsoft P-code · ×1
+- Mocha · ×1
+- MochiKit · ×1
+- Module bundlers · ×1
+- MooTools · ×1
+- Morfik · ×1
+- Mozilla · ×1
+- MuPDF · ×1
+- MultiValue BASIC · ×1
+- Multiplan · ×1
+- Multiplan [ 24 ] · ×1
+- NET · ×1
+- NET Core · ×1
+- NET Framework · ×1
+- NaCl · ×1
+- Name · ×1
+- Name mangling · ×1
+- Nashorn · ×1
+- NetBSD · ×1
+- NetSurf · ×1
+- Netscape · ×1
+- Netscape Navigator · ×1
+- Nim · ×1
+- Node.js · ×1
+- Notable runtimes · ×1
+- O-code · ×1
+- O-code machine · ×1
+- OCaml · ×1
+- OTP · ×1
+- Oberon operating system · ×1
+- Oberon-2 · ×1
+- Object Model · ×1
+- Object code · ×1
+- Objective-C · ×1
+- Opa · ×1
+- OpenBSD · ×1
+- OpenJDK · ×1
+- OpenSolaris · ×1
+- Opera · ×1
+- Optimizing compiler · ×1
+- Oracle · ×1
+- Oracle Corporation · ×1
+- Oracle Forms · ×1
+- Other · ×1
+- Others · ×1
+- Outline · ×1
+- Oz · ×1
+- P-Code · ×1
+- PASM · ×1
+- PBC · ×1
+- PHP · ×1
+- PIR · ×1
+- Package managers · ×1
+- Parallax · ×1
+- ParparVM · ×1
+- Pascal · ×1
+- People · ×1
+- Perl · ×1
+- Perl virtual machine · ×1
+- Pick BASIC · ×1
+- Portable.NET · ×1
+- Power ISA · ×1
+- PowerPC · ×1
+- Precompilation · ×1
+- PreonVM · ×1
+- Program execution · ×1
+- Proprietary · ×1
+- Prototype · ×1
+- Psyco · ×1
+- PureScript · ×1
+- Pyramid 2000 · ×1
+- Python · ×1
+- QML · ×1
+- QUnit · ×1
+- Qt · ×1
+- Qt Quick · ×1
+- Qt's · ×1
+- QtScript · ×1
+- Raku · ×1
+- ReScript · ×1
+- React Native · ×1
+- Recompilation · ×1
+- Redhat · ×1
+- Related technologies · ×1
+- Ruby · ×1
+- Runtime system · ×1
+- Rust · ×1
+- Ryan Dahl · ×1
+- S/390 · ×1
+- SAP · ×1
+- SLoC · ×1
+- SPARC · ×1
+- SQLite · ×1
+- SWF · ×1
+- SWFObject · ×1
+- SWI-Prolog · ×1
+- Safari · ×1
+- Safari Web Inspector · ×1
+- Samsung · ×1
+- Scala · ×1
+- Scheme 48 · ×1
+- ScummVM · ×1
+- Self hosting · ×1
+- Self-hosting · ×1
+- SerenityOS · ×1
+- Server-side · ×1
+- Server-side JavaScript · ×1
+- Shared libraries · ×1
+- Silverlight · ×1
+- Smalltalk · ×1
+- Solana · ×1
+- Solaris · ×1
+- Solidity · ×1
+- Source · ×1
+- Source * · ×1
+- Source code · ×1
+- Spin interpreter · ×1
+- SproutCore · ×1
+- Spry · ×1
+- Sputnik · ×1
+- Standard · ×1
+- Steel Bank Common Lisp · ×1
+- StoffelVM [ 3 ] · ×1
+- StoffelVM [ 8 ] · ×1
+- Subsets · ×1
+- Substrate · ×1
+- SubstrateVM · ×1
+- Sun · ×1
+- Sun CVM · ×1
+- SunSpider · ×1
+- Swift · ×1
+- TCK · ×1
+- TIMI · ×1
+- The Qt Company · ×1
+- Tiny BASIC · ×1
+- TraceMonkey · ×1
+- Tracing just-in-time · ×1
+- Translation · ×1
+- Translation Compiler · ×1
+- Transpilers · ×1
+- TrueType · ×1
+- TypeScript · ×1
+- Types of code · ×1
+- Underscore.js · ×1
+- Unicon · ×1
+- Unit testing · ×1
+- Unit testing frameworks · ×1
+- Unlicense · ×1
+- V · ×1
+- V4 · ×1
+- V8 and Node.js · ×1
+- VB.NET · ×1
+- VM · ×1
+- VMKit · ×1
+- Valgrind · ×1
+- Virtual machine · ×1
+- Visual Basic · ×1
+- Visual C++ · ×1
+- Visual FoxPro · ×1
+- VisualWorks · ×1
+- Vite · ×1
+- Voyager · ×1
+- Vx32 · ×1
+- Vx32 virtual machine · ×1
+- WMLScript · ×1
+- Waba · ×1
+- WebAuthn · ×1
+- WebKit · ×1
+- WebSharper · ×1
+- Webpack · ×1
+- Wikibook · ×1
+- Windows · ×1
+- XML · ×1
+- XS · ×1
+- YAP · ×1
+- ZCODE · ×1
+- Zig · ×1
+- discontinued Maxine · ×1
+- generational GC · ×1
+- improve it · ×1
+- instruction set · ×1
+- jQuery · ×1
+- macOS · ×1
+- machine code · ×1
+- more citations · ×1
+- object modules · ×1
+- source code · ×1
+- stack machine · ×1
+- stack machines · ×1
+- talk page · ×1
+- virtual machine · ×1
+- virtual memory · ×1
+- z/Architecture · ×1
+- zlib License · ×1

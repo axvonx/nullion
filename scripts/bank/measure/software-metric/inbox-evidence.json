@@ -1,0 +1,243 @@
+{
+ "Code size": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Code size",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cohesion": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Cohesion",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+   "text": "Cohesion",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Comment density": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Comment density [ 3 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Comment lines": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Comment lines",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Complexity": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Complexity",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Corrective Commit Probability": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Corrective Commit Probability [ 7 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cost per line of code": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Cost to develop one line of code",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Coupling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Coupling",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+   "text": "Coupling",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cycle time": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Cycle time",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cyclomatic complexity density": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Cyclomatic complexity density [ 4 ] [ 5 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Defect removal rate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Defect removal rate",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Duplicated Lines": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Duplications",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Duplicated Lines and Blocks": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Duplicated lines and blocks",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EL": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "EL",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Executable Lines of Code (ELOC)": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "EL = total number of executable lines",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HIS Source Code Metrics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "HIS Source Code Metrics",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Instruction path length": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Instruction path length",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "LC": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "LC",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Line coverage": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "LC = covered lines = lines_to_cover",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Lines of code (LOC)": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Number of lines of code",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Maintainability": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Maintainability",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Size": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "SIZE",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Software package metrics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "Software package metrics",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+   "text": "Software package metrics",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 53",
+   "text": "Software package metrics",
+   "under": "Wikipedia Category:Software metrics (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Technical debt": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "Technical debt",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WEAVE score": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Software_metric",
+   "text": "WEAVE score",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "burnup chart": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "propagating cascades": [
+  {
+   "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "text": "propagating cascades",
+   "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

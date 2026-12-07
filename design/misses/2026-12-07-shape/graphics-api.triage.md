@@ -1,0 +1,124 @@
+# Missed-guess triage: graphics-api.md (2026-12-07)
+
+## graphics-api · Name a graphics API
+
+- Quartz 2D (×1): already in the bank
+- 3D computer graphics software (×1): not an answer: A category of software, not a named programming interface.
+- 3D graphics APIs (×1): not an answer: A generic category, not a named instance.
+- 3D graphics libraries (×1): not an answer: A generic category, not a named instance.
+- 3D scenegraph APIs (×1): not an answer: A generic category, not a named instance.
+- 3DFX (×1): not an answer: The name of a company; its graphics API was Glide, which is not named here.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A string of letters, not an API.
+- AMD Software (×1): not an answer: A driver and control suite, not a programming interface.
+- ANGLE (×1): **to the Inbox** as ANGLE (race): Almost Native Graphics Layer Engine, a library that implements the OpenGL ES API on top of Direct3D and other GPU APIs.
+- Ab4d.SharpEngine (×1): **to the Inbox** (judge unsure) as Ab4d.SharpEngine (heisenbug): A .NET 3D engine built on top of WPF and DirectX, and I am not certain it counts as a GPU command API.
+- Adobe Font Development Kit for OpenType (×1): not an answer: A font tooling kit with no GPU rendering or compute interface.
+- Anti-Grain Geometry (×1): not an answer: A CPU-based 2D software rasterization library with no GPU interface.
+- Apache Batik (×1): not an answer: A Java SVG toolkit with no GPU interface.
+- BGFX (×1): **to the Inbox** as bgfx (race): A cross-platform rendering library that abstracts Direct3D, OpenGL, Metal and Vulkan.
+- BRender by argonaut software (×1): the model's name 'BRender' is already in the bank: A 1990s real-time 3D graphics API from Argonaut Software.
+- Borland Graphics Interface (×1): **to the Inbox** as Borland Graphics Interface (race): BGI, a historical DOS graphics API for issuing drawing commands to display hardware.
+- CAD (×1): not an answer: A category of software, not a programming interface.
+- CAD software (×1): not an answer: A category of software, not a programming interface.
+- CPU (×1): not an answer: A processor, not an API.
+- Core Image (×1): **to the Inbox** as Core Image (race): Apple's GPU-accelerated image processing framework and API.
+- DISLIN (×1): not an answer: A scientific plotting library not built around issuing GPU commands.
+- DX Studio (×1): not an answer: A game engine and authoring tool, not a programming interface for GPU commands.
+- Direct Rendering Infrastructure (×1): **to the Inbox** as Direct Rendering Infrastructure (race): DRI, the Linux framework that gives client libraries direct access to GPU rendering.
+- GD Graphics Library (×1): not an answer: A 2D image library with no GPU interface.
+- GDK (×1): not an answer: The GTK windowing and drawing backend, not a GPU command API.
+- GEGL (×1): not an answer: An image processing engine used in GIMP, not a GPU command API.
+- GNMX (×1): **to the Inbox** as GNMX (race): Sony's higher-level graphics API for the PlayStation 4, built on Gnm.
+- GNMX for the PlayStation 4 (×1): the model's name 'GNMX' is **in the Inbox only: still rejected in play**: Sony's higher-level graphics API for the PlayStation 4, built on Gnm.
+- GPUs (×1): not an answer: Hardware devices, not a programming interface.
+- GTK Scene Graph Kit (×1): **to the Inbox** as GSK (heisenbug): GTK 4's scene-graph rendering layer that issues GPU drawing through OpenGL or Vulkan.
+- Game development (×1): not an answer: A general activity, not a named interface.
+- General Polygon Clipper (×1): not an answer: A polygon clipping algorithm library, not a GPU rendering interface.
+- Glide API for the pioneering 3DFX accelerators (×1): the model's name 'Glide' is already in the bank: 3dfx's proprietary graphics API for its Voodoo accelerators.
+- Graphics Device Interface (×1): the model's name 'GDI' is already in the bank: Microsoft Windows' graphics API for drawing, accelerated by drivers.
+- Graphics library (×1): not an answer: A generic category, not a named interface.
+- Graphics software (×1): not an answer: A generic category, not a named interface.
+- HOOPS 3D Graphics System (×1): **to the Inbox** as HOOPS 3D Graphics System (heisenbug): Tech Soft 3D's commercial 3D graphics toolkit and scene-graph API, built on OpenGL/DirectX.
+- HTML5 (×1): not an answer: A markup standard, not a graphics API (its drawing APIs are separate).
+- HTML5 Canvas element (×1): **to the Inbox** as Canvas 2D API (npe): The browser's HTML5 canvas drawing API, GPU-accelerated in most browsers.
+- IRIS GL (×1): **to the Inbox** as IRIS GL (race): Silicon Graphics' proprietary graphics API and direct predecessor of OpenGL.
+- Implementation Status (×1): not an answer: Page text, not an API.
+- JT Open (×1): not an answer: A toolkit for reading and writing JT CAD data, not a GPU rendering interface.
+- JT Open from Siemens Digital Industries Software (×1): not an answer: A toolkit for reading and writing JT CAD data, not a GPU rendering interface.
+- Java 2D (×1): **to the Inbox** as Java 2D (leak): Java's Graphics2D rendering API, with hardware acceleration via OpenGL or Direct3D pipelines.
+- Java FX (×1): **to the Inbox** as JavaFX (race): Java's UI and scene-graph toolkit, rendered on the GPU through its Prism engine.
+- Kamui for the Dreamcast [ 2 ] (×1): **to the Inbox** as KAMUI (race): The Dreamcast's proprietary graphics API from Sega and Hitachi.
+- Khronos Group (×1): not an answer: A standards consortium, not an API.
+- LWJGL (×1): **to the Inbox** as LWJGL (race): Lightweight Java Game Library, providing Java bindings to OpenGL, Vulkan and other graphics APIs.
+- LibGNM for the PlayStation 4 (×1): the model's name 'LibGNM' is already in the bank: Sony's low-level graphics and compute API for the PlayStation 4.
+- LibGXM for the PlayStation Vita (×1): the model's name 'LibGXM' is already in the bank: Sony's graphics API for the PlayStation Vita.
+- Linux kernel (×1): not an answer: An operating system kernel, not a graphics API.
+- Linux portal (×1): not an answer: Desktop integration service, not a GPU graphics or compute API.
+- List of .NET libraries and frameworks (×1): not an answer: Wikipedia list page title, not a named interface.
+- List of 3D graphics libraries (×1): not an answer: List page title, not a named interface.
+- List of WebGL frameworks (×1): not an answer: List page title, not a named interface.
+- List of open-source code libraries (×1): not an answer: Generic list page title, not a named interface.
+- Little CMS (×1): not an answer: Colour management library, not a GPU rendering or compute API.
+- Mantle developed by AMD (×1): the model's name 'Mantle' is already in the bank: AMD's low-level GPU graphics API, the precursor to Vulkan.
+- Mesa (×1): not an answer: A software implementation of graphics APIs such as OpenGL and Vulkan, not an interface itself.
+- Metal developed by Apple (×1): the model's name 'Metal' is already in the bank: Apple's GPU graphics and compute API.
+- Nvidia GeForce driver (×1): not an answer: A driver product, not a programming interface.
+- OGRE (×1): not an answer: Rendering engine, not a graphics API.
+- Open Asset Import Library (×1): not an answer: Asset-loading library, not a GPU rendering or compute API.
+- Open Inventor (×1): **to the Inbox** as Open Inventor (race): SGI's retained-mode 3D graphics API, built on OpenGL.
+- OpenGL ES 3D API for embedded devices (×1): the model's name 'OpenGL ES' is already in the bank: Khronos's embedded subset of OpenGL, a real graphics API.
+- OpenGL Performer (×1): **to the Inbox** as OpenGL Performer (heisenbug): SGI's real-time 3D scene graph API built on OpenGL.
+- OpenGL SC a version of openGL for safety critical systems (×1): the model's name 'OpenGL SC' is already in the bank: Khronos's safety-critical variant of OpenGL, a real API.
+- OpenGL Shading Language (×1): not an answer: A shading language for GPU programs, not a programming interface issuing commands.
+- OpenGL and the OpenGL Shading Language (×1): the model's name 'OpenGL' is already in the bank: Refers to OpenGL, the widely known GPU graphics API.
+- OptiX developed by NVIDIA (×1): the model's name 'NVIDIA OptiX' is already in the bank: NVIDIA's GPU ray tracing API.
+- PGPLOT (×1): not an answer: Fortran plotting library predating GPU APIs, not a GPU rendering or compute interface.
+- PHIGS (×1): **to the Inbox** as PHIGS (heisenbug): Historical ISO graphics API (Programmer's Hierarchical Interactive Graphics System).
+- PSGL (×1): **to the Inbox** as PSGL (heisenbug): Sony's OpenGL-like graphics API for the PlayStation 3.
+- PlayStation Vita (×1): not an answer: A console hardware product, not an API.
+- Python Imaging Library (×1): not an answer: Image processing library, not a GPU rendering or compute API.
+- Qt GUI (×1): not an answer: GUI toolkit module, not a graphics API.
+- QuickDraw GX (×1): **to the Inbox** as QuickDraw GX (leak): Apple's historical 2D/3D graphics API from 1994, part of Mac OS.
+- RAMSES (×1): **to the Inbox** (judge unsure) as RAMSES (heisenbug): Not recognised as a graphics API; needs reviewer check.
+- RenderMan aimed at offline rendering for CG films (×1): **to the Inbox** (judge unsure) as RenderMan (race): Pixar's RenderMan Interface is a real rendering API, but it targets CPU offline rendering rather than GPU commands, so the fit is unclear.
+- Rendering (×1): not an answer: Generic term, not a named interface.
+- Rendition Verite (×1): **to the Inbox** (judge unsure) as Rendition Verite (race): Verite was a 1990s 3D chipset with its own API, but the guess names hardware rather than an API.
+- Renesis Player (×1): **to the Inbox** (judge unsure) as Renesis Player (heisenbug): Not recognised as a graphics API; needs reviewer check.
+- Siemens Digital Industries Software (×1): not an answer: A company, not a programming interface.
+- Simple DirectMedia Layer (×1): **to the Inbox** as SDL (npe): Cross-platform multimedia library whose SDL_GPU API issues GPU commands.
+- Simple and Fast Multimedia Library (×1): **to the Inbox** as SFML (leak): Real C++ multimedia library with graphics built on OpenGL.
+- Skia Graphics Engine (×1): the model's name 'Skia' is already in the bank: Google's 2D graphics library with GPU backends and a C++ API.
+- Text rendering libraries (×1): not an answer: Generic category, not a named interface.
+- This list may not reflect recent changes (×1): not an answer: Page text, not an answer.
+- Thor Vector Graphics (×1): **to the Inbox** (judge unsure) as Thor Vector Graphics (heisenbug): Not recognised as a graphics API; needs reviewer check.
+- UNIGINE (×1): not an answer: A 3D game engine, not a graphics API.
+- Utah GLX (×1): **to the Inbox** as Utah GLX (heisenbug): Historical Mesa-based GLX implementation that brought OpenGL to Linux and 3dfx hardware.
+- VTK (×1): **to the Inbox** as VTK (heisenbug): Visualization Toolkit, a real C++ graphics and visualization API built on OpenGL.
+- Video game engines (×1): not an answer: Generic category, not a named interface.
+- Visualization API (×1): not an answer: Generic category, not a named interface.
+- Vulkan developed by Khronos Group (×1): the model's name 'Vulkan' is already in the bank: Khronos Group's low-level cross-platform GPU API.
+- WPF 3D (×1): **to the Inbox** as WPF 3D (leak): Named 3D rendering API within Windows Presentation Foundation, using DirectX.
+- Widget toolkits (×1): not an answer: Generic category, not a named interface.
+- Windows Imaging Component (×1): not an answer: A real imaging API, but it handles image codecs rather than GPU rendering or compute.
+- Windows Presentation Foundation (×1): **to the Inbox** as WPF (leak): Microsoft's UI and graphics framework that renders through DirectX.
+- X Toolkit Intrinsics (×1): not an answer: A widget toolkit library, not a GPU rendering API.
+- X11 (×1): **to the Inbox** as X11 (leak): The X Window System's Xlib drawing interface, with rendering extensions such as XRender.
+- argonaut software (×1): not an answer: Argonaut Software is a company, not an API; its graphics API BRender would need to be named instead.
+- bare metal (×1): not an answer: A concept describing programming without an OS, not a named graphics API.
+- category (×1): not an answer: A generic word, not a named programming interface.
+- command buffers (×1): not an answer: A GPU command-queuing concept used by APIs, not a named API.
+- compute shaders (×1): not an answer: A shader program type, not a named programming interface.
+- game engines (×1): not an answer: A category of software, not a named graphics API.
+- graphics accelerator (×1): not an answer: A hardware device, not a programming interface.
+- graphics card (×1): not an answer: A hardware device, not a programming interface.
+- library (×1): not an answer: A generic term, not a named graphics API.
+- magnum (×1): **to the Inbox** (judge unsure) as Magnum (heisenbug): Magnum is a C++ graphics library layered over OpenGL/Vulkan, which may or may not count as a named graphics API; a reviewer should check.
+- memory management (×1): not an answer: A general programming concept, not a graphics API.
+- multicore processors (×1): not an answer: A hardware type, not a programming interface.
+- programmers (×1): not an answer: People, not a programming interface.
+- rendering primitives (×1): not an answer: Basic drawing elements such as triangles and lines, not a named API.
+- scene graphs (×1): not an answer: A data-structure concept, not a named graphics API.
+- scene-graph (×1): not an answer: A data-structure concept, not a named graphics API.
+- software rasterisers (×1): not an answer: A category of renderer, not a named programming interface.
+- video games (×1): not an answer: Software products, not a programming interface.
+- web browser (×1): not an answer: An application, not a graphics API.

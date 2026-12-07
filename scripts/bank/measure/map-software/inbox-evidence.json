@@ -1,0 +1,968 @@
+{
+ "A/B Street": [
+  {
+   "source": "batch-02.txt line 12",
+   "text": "A/B Street",
+   "under": "src/awesome-geospatial/README.md (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AfriGIS Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"AfriGIS Maps\"",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Altair Guide": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Altair Guide",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "ArcGIS Editor for OpenStreetMap": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/GIS",
+   "text": "ArcGIS Editor for OSM",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ArcGIS Engine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:GIS_software",
+   "text": "ArcGIS Engine",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ArcGIS Urban": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:GIS_software",
+   "text": "ArcGIS Urban",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ArcGlobe": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AutoNavi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "AutoNavi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Avenza Maps": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Baato Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Baato Maps",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bahrain Locator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"Bahrain Locator\"",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Balad": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Balad [ 3 ] [ 4 ] [ 5 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bing Geocode Dataflow API": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Microsoft Bing Geocode Dataflow API [ 24 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Boeing Spatial Query Server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Boeing's Spatial Query Server",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cadcorp SIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Cadcorp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_geographic_information_systems_software",
+   "text": "Cadcorp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 1183",
+   "text": "Cadcorp",
+   "under": "Wikipedia Category:GIS companies (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Canadian Geographic Information System": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Canadian Geographic Information System",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CoPilot": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DAVE-G": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:GIS_software",
+   "text": "Dialogue-Assisted Visual Environment for Geoinformation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 321",
+   "text": "Dialogue-Assisted Visual Environment for Geoinformation",
+   "under": "Wikipedia Category:GIS software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Daum Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"Daum Map\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DeLorme": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:GIS_software",
+   "text": "DeLorme",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 38",
+   "text": "DeLorme",
+   "under": "Wikipedia Category:Satellite navigation software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 320",
+   "text": "DeLorme",
+   "under": "Wikipedia Category:GIS software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 649",
+   "text": "DeLorme",
+   "under": "Wikipedia Category:Geographical technology (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Digimap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Digimap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 92",
+   "text": "Digimap",
+   "under": "Wikipedia Category:Web mapping (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Dragon/ips": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Dragon/ips",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "EOS Landviewer": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/GIS",
+   "text": "Landviewer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ecosystem Management Decision Support (EMDS)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:GIS_software",
+   "text": "Ecosystem Management Decision Support",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 325",
+   "text": "Ecosystem Management Decision Support",
+   "under": "Wikipedia Category:GIS software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Eniro": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Eniro.se",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 96",
+   "text": "Eniro.se",
+   "under": "Wikipedia Category:Web mapping (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FME Cloud": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "FME Cloud",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gaia GPS": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Garmin BaseCamp": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GeoBase": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "GeoBase",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_geographic_information_systems_software",
+   "text": "GeoBase",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GeoMedia WebMap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_geographic_information_systems_software",
+   "text": "GeoMedia WebMap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GeoNames": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+   "text": "GeoNames",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 101",
+   "text": "GeoNames",
+   "under": "Wikipedia Category:Web mapping (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-02.txt line 296",
+   "text": "GeoNames",
+   "under": "src/awesome-geospatial/README.md (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Geosoft": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Geosoft",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GfK GeoMarketing": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "GfK GeoMarketing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Google Earth": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_geographic_information_systems_software",
+   "text": "Google Earth Plugin",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Google Maps JavaScript API": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Google Maps JavaScript API version 3 [ 22 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Google Street View": [
+  {
+   "source": "batch-01.txt line 111",
+   "text": "Google Street View",
+   "under": "Wikipedia Category:Web mapping (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 346",
+   "text": "Google Street View",
+   "under": "Wikipedia Category:GIS software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 427",
+   "text": "Google Street View",
+   "under": "Wikipedia Category:Virtual globes (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HERE Maps JavaScript API": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Here Maps JavaScript API version [ 23 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Here WeGo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Here",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+   "text": "Here",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Here Maps",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "INSPIRE Geoportal": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"INSPIRE Geoportal\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Intergraph MGE": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kalypso": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Kalypso",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Leica Photogrammetry Suite": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Leica Photogrammetry Suite",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Longdo Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"Longdo Map\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Magic Earth": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MapFan": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"MapFan\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mapcode": [
+  {
+   "source": "batch-01.txt line 654",
+   "text": "Denso mapcode",
+   "under": "Wikipedia Category:Geographical technology (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 873",
+   "text": "Mapcode",
+   "under": "Wikipedia Category:Geographical technology (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mapcreator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Mapcreator",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Maperitive": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mappls": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"Mappls\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mapsforge": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MetaCarta": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "MetaCarta",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NOSTRA Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"NOSTRA Map\"",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Namaa": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "namaa",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Naver Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Naver",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Naver Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"Naver Maps\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Navizon": [
+  {
+   "source": "batch-01.txt line 913",
+   "text": "Navizon",
+   "under": "Wikipedia Category:Geographical technology (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Nominatim": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OS Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"OS Maps\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "One Navi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "One Navi by KT corporation",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OneMap": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"OneMap\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenTripPlanner": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Overpass API": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/GIS",
+   "text": "Overpass",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Panoramio": [
+  {
+   "source": "batch-01.txt line 157",
+   "text": "Panoramio",
+   "under": "Wikipedia Category:Web mapping (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PeakFinder": [
+  {
+   "source": "batch-01.txt line 945",
+   "text": "PeakFinder",
+   "under": "Wikipedia Category:Geographical technology (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Pelias": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QField": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QGIS": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RegioGraph": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "RegioGraph",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_geographic_information_systems_software",
+   "text": "RegioGraph",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Relate": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+   "text": "relate",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Roadtrippers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Roadtrippers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RoboGEO": [
+  {
+   "source": "batch-01.txt line 387",
+   "text": "RoboGEO",
+   "under": "Wikipedia Category:GIS software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SIMDIS": [
+  {
+   "source": "batch-01.txt line 390",
+   "text": "SIMDIS",
+   "under": "Wikipedia Category:GIS software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 435",
+   "text": "SIMDIS",
+   "under": "Wikipedia Category:Virtual globes (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SITPA-IDEAS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "SITPA-IDEAS",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SYMAP": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Seznam Mapy.com": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Seznam Mapy.com",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sogou Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Sogou",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Stadia Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Stadia Maps",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Survey123": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sygic": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TerraServer-USA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "TerraServer-USA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "The Australian National Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"The Australian National Map\"",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "The National Map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "The National Map",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Thunderforest": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Thunderforest Maps",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TileServer GL": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tilemaker": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Traccar": [
+  {
+   "source": "batch-01.txt line 67",
+   "text": "Traccar",
+   "under": "Wikipedia Category:Satellite navigation software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Trucker Path": [
+  {
+   "source": "batch-01.txt line 179",
+   "text": "Trucker Path",
+   "under": "Wikipedia Category:Web mapping (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "US Census Geocoder": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "US Census Geocoder [ 25 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VMDS": [
+  {
+   "source": "batch-01.txt line 405",
+   "text": "VMDS",
+   "under": "Wikipedia Category:GIS software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Whitebox GAT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "Whitebox GAT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Windows Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "Windows Maps",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Yahoo! Japan Maps": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "\"Yahoo! Japan Maps\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Yandex Directory": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+   "text": "Yandex.Directory",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Yandex Navigator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_web_map_services",
+   "text": "Yandex.Navigator",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "featureserver": [
+  {
+   "source": "batch-03.txt line 155",
+   "text": "featureserver",
+   "under": "src/awesome-geojson/README.md (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "geo.be": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "geo.be",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "gvSIG": [
+  {
+   "source": "https://wiki.openstreetmap.org/wiki/GIS",
+   "text": "gvSIG Desktop",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "pycsw": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software",
+   "text": "pycsw",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "search.ch/map": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_online_map_services",
+   "text": "search.ch/map by search.ch",
+   "via": "authority-finds.py (map-software.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "sits": [
+  {
+   "source": "batch-03.txt line 9",
+   "text": "sits",
+   "under": "src/awesome-geospatial/README.md (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-03.txt line 10",
+   "text": "sits: Satellite Image Time Series Analysis on Earth Observation Data Cubes",
+   "under": "src/awesome-geospatial/README.md (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sp": [
+  {
+   "source": "batch-03.txt line 15",
+   "text": "sp",
+   "under": "src/awesome-geospatial/README.md (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "stars": [
+  {
+   "source": "batch-03.txt line 55",
+   "text": "stars",
+   "under": "src/awesome-geospatial/README.md (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

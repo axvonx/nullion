@@ -17,6 +17,7 @@
   "Landweber iteration": "https://en.wikipedia.org/wiki/Landweber_iteration",
   "Levenberg-Marquardt": "https://en.wikipedia.org/wiki/Levenberg%E2%80%93Marquardt_algorithm",
   "Lookahead": "https://github.com/michaelrzhang/lookahead",
+  "MADGRAD": "https://github.com/facebookresearch/madgrad",
   "Newton's method": "https://en.wikipedia.org/wiki/Newton%27s_method_in_optimization",
   "Prodigy": "https://github.com/konstmish/prodigy",
   "RMSProp": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent#RMSProp",
@@ -24,13 +25,12 @@
   "SGD": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent",
   "Schedule-Free AdamW": "https://github.com/facebookresearch/schedule_free",
   "Sophia": "https://github.com/Liuhong99/Sophia",
-  "natural gradient": "https://en.wikipedia.org/wiki/Natural_gradient",
-  "nonlinear conjugate gradient": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
-  "momentum": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Momentum",
   "conjugate gradient": "https://en.wikipedia.org/wiki/Conjugate_gradient_method",
-  "proximal gradient descent": "https://en.wikipedia.org/wiki/Proximal_gradient_method",
   "coordinate descent": "https://en.wikipedia.org/wiki/Coordinate_descent",
   "mirror descent": "https://en.wikipedia.org/wiki/Mirror_descent",
-  "MADGRAD": "https://github.com/facebookresearch/madgrad"
+  "momentum": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent#Momentum",
+  "natural gradient": "https://en.wikipedia.org/wiki/Natural_gradient",
+  "nonlinear conjugate gradient": "https://en.wikipedia.org/wiki/Nonlinear_conjugate_gradient_method",
+  "proximal gradient descent": "https://en.wikipedia.org/wiki/Proximal_gradient_method"
  }
 }

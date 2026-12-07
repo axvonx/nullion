@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://ligm.univ-eiffel.fr/~lecroq/string/",
+   "why": "Charras & Lecroq's online book, Exact String Matching Algorithms. Its index lists about 35 named algorithms, one chapter each with C code, from Brute Force through KMP, Boyer-Moore, Horspool, Quick Search and Two Way (the search returned the node2.html chapter page; this index URL is inferred from it)."
+  },
+  {
+   "url": "https://arxiv.org/pdf/1605.05067",
+   "why": "Faro's 'Exact Online String Matching Bibliography' (2016). It lists more than 120 named exact string matching algorithms, grouped as character-comparison, automata, bit-parallel and packed algorithms, with references."
+  },
+  {
+   "url": "https://www.dmi.unict.it/faro/smart/",
+   "why": "The SMART (String Matching Algorithms Research Tool) site. It has a maintained list of the algorithms implemented in the tool, using short codes and full names; the source code is at github.com/smart-tool."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/String-searching_algorithm",
+   "why": "Wikipedia's string-searching algorithm article. It has a comparison table and a classification of named single-pattern and multi-pattern algorithms, such as Naive, Rabin-Karp, KMP, Boyer-Moore, BMH, Two-way, BNDM, BOM, Aho-Corasick and Commentz-Walter."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:String_matching_algorithms",
+   "why": "Wikipedia category that indexes every article about a named string matching algorithm (URL not confirmed by search)."
+  },
+  {
+   "url": "https://arxiv.org/pdf/1012.2547.pdf",
+   "why": "Faro & Lecroq's 2010 report comparing exact string matching algorithms. It lists 85 algorithms in 130 variants, including comparison-based, automata and bit-parallel algorithms."
+  }
+ ]
+}

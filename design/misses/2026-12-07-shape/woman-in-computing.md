@@ -1,0 +1,602 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## woman-in-computing · Name a woman in computing
+- 1980s · ×1
+- 1990s · ×1
+- 2000s · ×1
+- 2010s · ×1
+- 2020s · ×1
+- A-0 · ×1
+- ACM Software System Award · ×1
+- ACM Transactions of Database Systems · ×1
+- ACM-W · ×1
+- APE · ×1
+- Activision · ×1
+- Ada Developers Academy · ×1
+- Address · ×1
+- Afghani · ×1
+- Afghanistan · ×1
+- African-American women in computer science · ×1
+- Albania · ×1
+- Alexandra Illmer Forsythe · ×1
+- Algeria · ×1
+- Algorithms · ×1
+- Alicia Troncoso Lora · ×1
+- Allison Gardner · ×1
+- American Federation of Information Processing Societies · ×1
+- American Society for Engineering Education · ×1
+- American women computer scientists · ×1
+- Amina Doumane · ×1
+- Andorra · ×1
+- Angola · ×1
+- Ani Nenkova · ×1
+- Archeology · ×1
+- Architecture · ×1
+- Argentina · ×1
+- Argentine women computer scientists · ×1
+- Armenia · ×1
+- Art · ×1
+- Art history field Women's cinema · ×1
+- Arts · ×1
+- Association for Computing Machinery · ×1
+- Association for Women in Computing · ×1
+- Audrey Tang becomes "digital minister" in Taiwan. [ 168 ] · ×1
+- Australia · ×1
+- Australian women computer scientists · ×1
+- Austrian women computer scientists · ×1
+- Autodesk · ×1
+- Azerbaijan · ×1
+- Azerbaijani women computer scientists · ×1
+- Bahrain · ×1
+- Bangladesh · ×1
+- Bangladeshi women computer scientists · ×1
+- Barking · ×1
+- Baseball · ×1
+- Basketball · ×1
+- Bath · ×1
+- Beatrice Cave-Brown-Cave · ×1
+- Belgian women computer scientists · ×1
+- Belgium · ×1
+- Belén Clarisa Velutini · ×1
+- Benin · ×1
+- Bhutan · ×1
+- Bianca Schroeder · ×1
+- Bible · ×1
+- Biography portal · ×1
+- Birmingham · ×1
+- Black Girls Code · ×1
+- Bolivia · ×1
+- Bose Chaudhuri-Hocquenghem · ×1
+- Bosnia · ×1
+- Boxing · ×1
+- Bradford · ×1
+- Brazil · ×1
+- Brazilian women computer scientists · ×1
+- British Computer Society · ×1
+- British women computer scientists · ×1
+- Brunei · ×1
+- Buddhism · ×1
+- Bulgaria · ×1
+- Business · ×1
+- Business Female entrepreneurs · ×1
+- CIO · ×1
+- COBOL · ×1
+- Cambodia · ×1
+- Cambridge · ×1
+- Canadian women computer scientists · ×1
+- Carly Fiorina starts as the CEO of Hewlett-Packard. [ 14 ] · ×1
+- Carnegie Mellon University · ×1
+- Carol Bartz becomes the CEO of Autodesk . [ 110 ] · ×1
+- Carol Bartz joins Yahoo! as CEO. [ 147 ] · ×1
+- Category:Computer scientists · ×1
+- Category:Computer scientists by nationality · ×1
+- Catherine Kiguru · ×1
+- Catholicism · ×1
+- Cathy Edwards · ×1
+- Center for Women and Information Technology · ×1
+- Center for Women in Technology · ×1
+- Chad · ×1
+- Chemistry · ×1
+- Chief technology officer · ×1
+- Chile · ×1
+- China · ×1
+- Chinese women computer scientists · ×1
+- Christianity · ×1
+- Christianity Catholicism · ×1
+- Christine Paulin-Mohring · ×1
+- Cincinnati · ×1
+- Code First Girls · ×1
+- Colombia · ×1
+- Combat · ×1
+- Comics · ×1
+- Comics Portrayal in American comics · ×1
+- Comoros · ×1
+- Computer Engineer Barbie · ×1
+- Computer science timeline · ×1
+- Computing · ×1
+- Confidence Staveley · ×1
+- Cricket · ×1
+- Croatia · ×1
+- Cryptography · ×1
+- Cuba · ×1
+- Curling · ×1
+- Cycling · ×1
+- Cyprus · ×1
+- Czech women computer scientists · ×1
+- Dame Rosie Stephenson-Goodknight · ×1
+- Dame Stephanie "Steve" Shirley · ×1
+- Dames Making Games · ×1
+- Dance · ×1
+- Danish women computer scientists · ×1
+- Denmark · ×1
+- Diana Vicezar · ×1
+- Diversity · ×1
+- Doctoral Dissertation Award · ×1
+- Dorking · ×1
+- Dortmund · ×1
+- Dutch women computer scientists · ×1
+- Dwana Franklin-Davis · ×1
+- ELIXIR · ×1
+- ENIAC · ×1
+- Ecuador · ×1
+- Edinburgh University Settlement · ×1
+- Education · ×1
+- Egypt · ×1
+- Egyptian women computer scientists · ×1
+- Elham Tabassi · ×1
+- Engineering · ×1
+- Estonia · ×1
+- Estonian women computer scientists · ×1
+- Ethiopia · ×1
+- Ethiopian women computer scientists · ×1
+- Eva Tardos earns the Gödel Prize . [ 104 ] · ×1
+- FLOWMATIC · ×1
+- FORMAC programming language · ×1
+- Facebook · ×1
+- Fareham · ×1
+- Farida Bedwei co-founds Logiciel in Ghana . [ 149 ] [ 150 ] · ×1
+- Fatmah Baothman · ×1
+- Female computer scientists · ×1
+- Feminism · ×1
+- Feminist · ×1
+- Fereshteh Forough · ×1
+- Fermi-Pasta-Ulam-Tsingou problem · ×1
+- Fiji · ×1
+- Film · ×1
+- Finland · ×1
+- Finnish women computer scientists · ×1
+- France · ×1
+- Frances Elizabeth "Betty" Snyder · ×1
+- Frankfurt · ×1
+- Free and open-source software · ×1
+- French women computer scientists · ×1
+- Gender disparity in computing · ×1
+- Gender representation in video games · ×1
+- Gender representation on corporate boards of directors · ×1
+- Geology · ×1
+- Georgia · ×1
+- German women computer scientists · ×1
+- Germany · ×1
+- Ghana · ×1
+- Ghanaian women computer scientists · ×1
+- Girls Make Games · ×1
+- Golf · ×1
+- Google's Ideological Echo Chamber · ×1
+- Government · ×1
+- Government Conservatives in the US · ×1
+- Grace Hopper Celebration of Women in Computing · ×1
+- Grace Murray Hopper Award · ×1
+- Graffiti · ×1
+- Greece · ×1
+- Greek women computer scientists · ×1
+- Guatemala · ×1
+- Guyana · ×1
+- Gymnastics · ×1
+- Haiti · ×1
+- Halifax · ×1
+- Handspring · ×1
+- Heads of state or government · ×1
+- Health · ×1
+- Hinduism · ×1
+- Honduras · ×1
+- Honeywell · ×1
+- Huawei · ×1
+- Huddersfield · ×1
+- Humanities · ×1
+- Hungarian women computer scientists · ×1
+- INRIA · ×1
+- ISBN · ×1
+- Iceland · ×1
+- Imams · ×1
+- India · ×1
+- Indian women computer scientists · ×1
+- Indonesia · ×1
+- Institute for Computational Sustainability · ×1
+- Internet · ×1
+- Internet Engineering Task Force · ×1
+- Internet service provider · ×1
+- Iran · ×1
+- Iraq · ×1
+- Irish women computer scientists · ×1
+- Irma Wyman was the first Honeywell CIO . [ 97 ] · ×1
+- Islam · ×1
+- Israel · ×1
+- Israeli women computer scientists · ×1
+- Italian women computer scientists · ×1
+- Italy · ×1
+- JSTOR · ×1
+- Janie Tsao co-founds Linksys . [ 14 ] · ×1
+- Japan · ×1
+- Japanese women computer scientists · ×1
+- Jazz · ×1
+- Jennie Si · ×1
+- Jet Propulsion Laboratory · ×1
+- Jordan · ×1
+- Journalism · ×1
+- Judaism · ×1
+- Julia Lawall · ×1
+- Kateryna Yushchenko · ×1
+- Kathleen Booth creates Assembly Language . [ 35 ] · ×1
+- Kay McNulty Mauchly Antonelli · ×1
+- Kazakhstan · ×1
+- Kazakhstani women computer scientists · ×1
+- Kenya · ×1
+- Kenyan women computer scientists · ×1
+- Kiribati · ×1
+- Knight of the St. Sava Order of Diplomatic Pacifism · ×1
+- Kode With Klossy · ×1
+- Kuwait · ×1
+- Kyrgyzstan · ×1
+- LEO · ×1
+- LINC · ×1
+- Lacrosse · ×1
+- Lancashire · ×1
+- Laos · ×1
+- Latafat Gardashova · ×1
+- Latifa Al-Abdulkarim · ×1
+- Law · ×1
+- Lebanon · ×1
+- Leeds · ×1
+- Legislators · ×1
+- Libya · ×1
+- Linksys · ×1
+- Linux · ×1
+- LinuxChix · ×1
+- Liskov substitution principle · ×1
+- List · ×1
+- ListeriaBot · ×1
+- Literature · ×1
+- Literature Science fiction · ×1
+- Lixia Zhang coined the term · ×1
+- London · ×1
+- Lourdes Muñoz Santamaría · ×1
+- MANIAC I · ×1
+- MIT Instrumentation Laboratory · ×1
+- MacWWW · ×1
+- Madagascar · ×1
+- Mahr · ×1
+- Maja Matarić co-founds Embodied Robotics. [ 170 ] · ×1
+- Maja Vuković · ×1
+- Malawian women computer scientists · ×1
+- Malaysia · ×1
+- Maldives · ×1
+- Mali · ×1
+- Malware · ×1
+- Mariana Costa Checa · ×1
+- Marie-France Sagot · ×1
+- Marine Carpuat · ×1
+- Mark II · ×1
+- María Cecilia Rivara · ×1
+- María Dolores Gómez Castro · ×1
+- Massachusetts Institute of Technology · ×1
+- Mathematical Tables Project · ×1
+- Mauritania · ×1
+- Mauritius · ×1
+- Mead and Conway revolution · ×1
+- Medicine · ×1
+- Medicine dentistry in the United States · ×1
+- Meg Whitman becomes CEO of Hewlett-Packard. [ 14 ] · ×1
+- Meg Whitman becomes the CEO of eBay . [ 14 ] · ×1
+- Merseyside · ×1
+- Mexican women computer scientists · ×1
+- Mexico · ×1
+- Middlesbrough · ×1
+- Mihaela Ulieru · ×1
+- Military · ×1
+- Mongolia · ×1
+- Montreal · ×1
+- Mormonism · ×1
+- Morocco · ×1
+- Mother · ×1
+- Motherwell · ×1
+- Music · ×1
+- Myanmar · ×1
+- NASA · ×1
+- NLnet · ×1
+- Namibian women computer scientists · ×1
+- National Advisory Committee for Aeronautics · ×1
+- National Center for Women & Information Technology · ×1
+- Native Girls Code · ×1
+- Nazanin Daneshvar · ×1
+- NeXT · ×1
+- Nepal · ×1
+- Netball · ×1
+- Newtownards · ×1
+- Nicola Dell · ×1
+- Nicole-Reine Etable de la Brière Lepaute · ×1
+- Niger · ×1
+- Nigeria · ×1
+- Nigerian women computer scientists · ×1
+- North · ×1
+- Norwegian Computing Center · ×1
+- Norwegian women computer scientists · ×1
+- Norwich · ×1
+- Office of Scientific Research and Development · ×1
+- Ohio Scientific Instruments · ×1
+- Oman · ×1
+- Operating systems DOS family · ×1
+- Organizations · ×1
+- Oxford · ×1
+- Pakistan · ×1
+- Pakistani women computer scientists · ×1
+- Palau · ×1
+- Palestine · ×1
+- Palm · ×1
+- Panama · ×1
+- Paraguay · ×1
+- Perl · ×1
+- Peru · ×1
+- Petra Isenberg · ×1
+- Petrie multiplier · ×1
+- Philippines · ×1
+- Philosophy · ×1
+- Philosophy Feminist philosophy · ×1
+- Photographers · ×1
+- Physics · ×1
+- Pink Programming · ×1
+- Pioneering Women in Computer Science · ×1
+- Piracy · ×1
+- Pixelles · ×1
+- Poland · ×1
+- Polish women computer scientists · ×1
+- Portrayal in American comics · ×1
+- Portugal · ×1
+- Portuguese women computer scientists · ×1
+- Presentation-abstraction-control · ×1
+- Programmed Inequality · ×1
+- Programming Languages · ×1
+- Programming languages created by women · ×1
+- Pugs · ×1
+- PyLadies · ×1
+- Python · ×1
+- Qatar · ×1
+- Quantum computing and communication · ×1
+- RFID · ×1
+- Raku · ×1
+- Red Hat · ×1
+- Religion · ×1
+- Rocq · ×1
+- Rodeo · ×1
+- Romanian women computer scientists · ×1
+- Rowing · ×1
+- Russia · ×1
+- Russian women computer scientists · ×1
+- Ruth M. Davis founds Pymatuning Group in Virginia. [ 88 ] · ×1
+- S2CID · ×1
+- SHA-1 · ×1
+- SPARQL · ×1
+- STEM · ×1
+- Sara L. Uckelman · ×1
+- Sarah Jamie Lewis · ×1
+- Science · ×1
+- Scientific · ×1
+- Segregation · ×1
+- Senegal · ×1
+- Senegalese women computer scientists · ×1
+- Serbian women computer scientists · ×1
+- Sex segregation Feminist · ×1
+- Seychelles · ×1
+- Shawinigan · ×1
+- Sheffield · ×1
+- Sihem Amer-Yahia · ×1
+- Sikhism · ×1
+- Singapore · ×1
+- Singaporean women computer scientists · ×1
+- Sister Mary Kenneth Keller · ×1
+- Slovak women computer scientists · ×1
+- Slovenian women computer scientists · ×1
+- Smalltalk · ×1
+- Software · ×1
+- Somalia · ×1
+- South African women computer scientists · ×1
+- South Korean women computer scientists · ×1
+- Space · ×1
+- Spain · ×1
+- Spanish women computer scientists · ×1
+- Sports · ×1
+- Sri Lankan women computer scientists · ×1
+- Stoke-on-Trent · ×1
+- Stourbridge · ×1
+- Sudan · ×1
+- Surfing · ×1
+- Suriname · ×1
+- Sweden · ×1
+- Swedish women computer scientists · ×1
+- Swimming · ×1
+- Swiss women computer scientists · ×1
+- Symbolics Document Examiner · ×1
+- Syria · ×1
+- Syrian women computer scientists · ×1
+- Systers · ×1
+- TCP/IP · ×1
+- TELCO · ×1
+- Taiwan · ×1
+- Taiwanese women computer scientists · ×1
+- Tajikistan · ×1
+- Taoism · ×1
+- Technology · ×1
+- Telegraphy · ×1
+- Tennis · ×1
+- Thai women computer scientists · ×1
+- Thailand · ×1
+- The Diana Initiative · ×1
+- This list may not reflect recent changes · ×1
+- Time · ×1
+- Timeline of women in computing · ×1
+- Timeline of women in science · ×1
+- Timor-Leste · ×1
+- Tonga · ×1
+- Top Secret Rosies · ×1
+- Transmission Control Protocol · ×1
+- Tunisia · ×1
+- Turkey · ×1
+- Turkish women computer scientists · ×1
+- Turkmenistan · ×1
+- Tuvalu · ×1
+- U.S. Nautical Almanac Office · ×1
+- USCTO · ×1
+- Uganda · ×1
+- Ukraine · ×1
+- Ukrainian women computer scientists · ×1
+- United States of America · ×1
+- University of Pennsylvania · ×1
+- Uruguay · ×1
+- Uruguayan women computer scientists · ×1
+- Uzbekistan · ×1
+- VLSI · ×1
+- Vanuatu · ×1
+- Vegetarianism and veganism advocacy · ×1
+- Venezuela · ×1
+- Venus · ×1
+- Video games Gender representation in video games · ×1
+- Vietnam · ×1
+- Virtualization development · ×1
+- Volleyball · ×1
+- WEIZAC · ×1
+- WW2 · ×1
+- Wallasey · ×1
+- Warlords · ×1
+- Washington · ×1
+- When Computers Were Human · ×1
+- Wikidata · ×1
+- Wikipedia · ×1
+- Willow Run Research Center · ×1
+- Windows · ×1
+- Woman · ×1
+- Women bioinformaticians · ×1
+- Women computational biologists · ×1
+- Women computer scientists · ×1
+- Women computer scientists by nationality · ×1
+- Women in computing · ×1
+- Women in computing in Canada · ×1
+- Women in the video game industry · ×1
+- Women roboticists · ×1
+- Women video game programmers · ×1
+- Womyn · ×1
+- Workforce · ×1
+- Xerox · ×1
+- Yahoo! · ×1
+- Yemen · ×1
+- Ying Lu · ×1
+- Yorkshire · ×1
+- Zoroastrianism · ×1
+- adviser · ×1
+- analysis of algorithms · ×1
+- analytical engine · ×1
+- archaeologist · ×1
+- artificial intelligence researcher · ×1
+- assembly language · ×1
+- ballistics · ×1
+- bioinformatician · ×1
+- blogger · ×1
+- business informatician · ×1
+- businessperson · ×1
+- category · ×1
+- cepheid variable · ×1
+- chairperson · ×1
+- chemist · ×1
+- classical archaeologist · ×1
+- code of conduct · ×1
+- compiler · ×1
+- computational biologist · ×1
+- computational chemist · ×1
+- computational linguist · ×1
+- computational neuroscientist · ×1
+- computational science · ×1
+- computer and algorithmic arts · ×1
+- computer science · ×1
+- computer scientist · ×1
+- computer security conference · ×1
+- computer-related crime · ×1
+- computerized algebra · ×1
+- container category · ×1
+- cryptanalyst · ×1
+- cryptographer · ×1
+- dentistry · ×1
+- desegregates · ×1
+- differential analyzer · ×1
+- doi · ×1
+- eBay · ×1
+- electronic mailing list · ×1
+- engineer · ×1
+- entrepreneur · ×1
+- executive · ×1
+- expansion of the universe · ×1
+- expert in archaeoinformatics · ×1
+- facial recognition · ×1
+- famous textbook · ×1
+- frequency hopping · ×1
+- graphical adventure games · ×1
+- human computer interactions · ×1
+- human computers · ×1
+- hypertext · ×1
+- information scientist · ×1
+- interpreter · ×1
+- inventor · ×1
+- legal rights · ×1
+- linguist · ×1
+- manager · ×1
+- mathematician · ×1
+- middlebox · ×1
+- minicomputer · ×1
+- neuroscientist · ×1
+- non-diffusing subcategory · ×1
+- novelist · ×1
+- numismatist · ×1
+- open source · ×1
+- opera singer · ×1
+- packet switching · ×1
+- pedagogue · ×1
+- personal computers · ×1
+- philanthropist · ×1
+- philosopher · ×1
+- poet · ×1
+- pointers · ×1
+- political scientist · ×1
+- politician · ×1
+- preservationist · ×1
+- programmer · ×1
+- psychologist · ×1
+- quantum computer · ×1
+- quantum physicist · ×1
+- researcher · ×1
+- roboticist · ×1
+- robust architecture · ×1
+- rootkit · ×1
+- science fiction writer · ×1
+- science writer · ×1
+- scientist · ×1
+- sociologist · ×1
+- sort-merge generator · ×1
+- subcategories · ×1
+- switching algebra · ×1
+- teacher · ×1
+- textbook · ×1
+- timeline · ×1
+- university teacher · ×1
+- webmaster · ×1
+- women in computing · ×1
+- women's rights activist · ×1
+- writer · ×1
+- x86 virtualization · ×1
+

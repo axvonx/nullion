@@ -195,3 +195,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): ListEnt, PageDefrag, MoveFile, TDIMon.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/sysinternals-tool.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

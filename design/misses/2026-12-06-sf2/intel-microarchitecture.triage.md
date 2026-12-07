@@ -1,0 +1,267 @@
+# Missed-guess triage: intel-microarchitecture.md (2026-12-06)
+
+## intel-microarchitecture · Name an Intel microarchitecture
+
+- 16-bit (×1): not an answer: A data width, not an Intel CPU microarchitecture.
+- 32-bit (×1): not an answer: A data width, not an Intel CPU microarchitecture.
+- 4-bit (×1): not an answer: A data width, not an Intel CPU microarchitecture.
+- 64-bit (×1): not an answer: A data width, not an Intel CPU microarchitecture.
+- 8-bit (×1): not an answer: A data width, not an Intel CPU microarchitecture.
+- 80387DX (×1): not an answer: A math coprocessor, not a CPU core microarchitecture.
+- 80387SX (×1): not an answer: A math coprocessor, not a CPU core microarchitecture.
+- 80C187 (×1): not an answer: A math coprocessor, not a CPU core microarchitecture.
+- AES-NI (×1): not an answer: An instruction set extension, not a microarchitecture.
+- AI (×1): not an answer: A general field, not an Intel microarchitecture.
+- AMX (×1): not an answer: An instruction set extension, not a microarchitecture.
+- ARM (×1): not an answer: A competing company's architecture, not an Intel one.
+- AVX (×1): not an answer: An instruction set extension, not a microarchitecture.
+- AVX-512 (×1): not an answer: An instruction set extension, not a microarchitecture.
+- AVX2 (×1): not an answer: An instruction set extension, not a microarchitecture.
+- Amber Lake (×1): **to the Inbox** as Amber Lake (leak): A real Intel low-power processor codename derived from Kaby Lake/Whiskey Lake lineage.
+- Apollo Lake (×1): **to the Inbox** as Apollo Lake (leak): A real Intel Atom-based (Goldmont) SoC microarchitecture codename.
+- Arc (×1): not an answer: Intel's GPU brand, not a CPU core microarchitecture.
+- Arctic Wolf (×1): not an answer: A security company, not an Intel microarchitecture.
+- Arrandale (×1): **to the Inbox** as Arrandale (race): A real Intel mobile Westmere-based Core codename from 2010.
+- Arrow Lake (×1): **to the Inbox** as Arrow Lake (npe): A real Intel Core Ultra 200-series microarchitecture codename.
+- Arrow Lake-U (×1): **to the Inbox** as Arrow Lake-U (race): A real Arrow Lake U-series mobile platform codename variant.
+- Atom (×1): **to the Inbox** as Atom (npe): Intel's low-power CPU microarchitecture family (Bonnell through Gracemont and beyond).
+- Atom Examples (×1): not an answer: Not a real Intel microarchitecture.
+- Atom SoC (×1): not an answer: A product category of SoCs, not a named microarchitecture.
+- BCD (×1): not an answer: Binary-coded decimal is a number encoding, not an Intel microarchitecture.
+- BCD oriented (×1): not an answer: Not a named microarchitecture; it is a phrase unrelated to Intel CPU cores.
+- Beckton (×1): **to the Inbox** as Beckton (heisenbug): Codename for the Nehalem-EX-based Xeon 7500 server chips.
+- Berryville (×1): not an answer: Not confidently identified as a named Intel CPU core microarchitecture.
+- Bloomfield (×1): **to the Inbox** as Bloomfield (leak): Codename for the first Nehalem-based desktop Core i7 processors.
+- Broadwell-E (×1): **to the Inbox** as Broadwell-E (leak): Named high-end desktop and server variant of the Broadwell microarchitecture.
+- Broadwell-based (×1): the model's name 'Broadwell' is already in the bank: Refers to the named Broadwell microarchitecture, a 14nm Intel core design.
+- CE (×1): not an answer: An abbreviation that does not name an Intel microarchitecture.
+- CISC (×1): not an answer: A general instruction-set design category, not an Intel microarchitecture.
+- CPU (×1): not an answer: A generic term for a processor, not a named microarchitecture.
+- CPU code name (×1): not an answer: A generic phrase, not a named microarchitecture.
+- Cedar Mill (×1): **to the Inbox** as Cedar Mill (race): Codename for the 65nm NetBurst-based Pentium 4 and Celeron D processors.
+- Cedarmill (×1): already added to the Inbox earlier in this run: Alternate spelling of the NetBurst-based Cedar Mill codename.
+- Cedarview (×1): **to the Inbox** as Cedarview (heisenbug): Codename for Intel Atom processors based on the Saltwell core.
+- Celeron (×1): not an answer: A product brand line, not a named microarchitecture.
+- Celeron D (×1): not an answer: A product line name, not a named microarchitecture.
+- Centerton (×1): **to the Inbox** as Centerton (heisenbug): Codename for the Atom S1200 server processors based on the Saltwell core.
+- Chipsets (×1): not an answer: A category of support hardware, not a CPU core microarchitecture.
+- Clarkdale (×1): **to the Inbox** as Clarkdale (race): Codename for the 32nm Westmere-based dual-core desktop processors.
+- Clarksfield (×1): **to the Inbox** as Clarksfield (race): Codename for the Nehalem-based mobile quad-core processors.
+- Clovertown (×1): **to the Inbox** as Clovertown (race): Codename for the Core-microarchitecture quad-core Xeon server processors.
+- Cloverview (×1): not an answer: Not confidently identified as a named Intel CPU core microarchitecture.
+- Codenames (×1): not an answer: A generic plural term, not a specific microarchitecture.
+- Comet Lake-W (×1): **to the Inbox** as Comet Lake-W (leak): Named workstation variant of the Comet Lake microarchitecture.
+- Core (×1): **to the Inbox** as Core (off-by-one): Intel's Core microarchitecture, the 2006 design that the Core brand is named after.
+- Core 10th gen (×1): not an answer: A generation label for a span of Intel chips, not a named microarchitecture.
+- Core Penryn (×1): the model's name 'Penryn' is already in the bank: Penryn is Intel's 45nm Core 2 microarchitecture, a named codename.
+- Core Ultra (×1): not an answer: A marketing brand covering several different microarchitectures, not one named microarchitecture.
+- Core desktop (×1): not an answer: A market segment description, not a named microarchitecture.
+- Core i3-40xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i3-41xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i3-43xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i5-32xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i5-33xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i5-42xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i5-43xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i5-44xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i5-45xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i5-46xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i7-35xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i7-37xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i7-45xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i7-46xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i7-47xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i7-48xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core i7-49xx (×1): not an answer: A processor model-number pattern, not a microarchitecture name.
+- Core-based (×1): not an answer: A generic adjective, not a named microarchitecture.
+- Cougar Cove (×1): **to the Inbox** as Cougar Cove (race): Cougar Cove is Intel's newer P-core microarchitecture codename, used in Panther Lake.
+- Coyote Cove (×1): **to the Inbox** as Coyote Cove (heisenbug): Coyote Cove is an Intel P-core microarchitecture codename from its later roadmap.
+- D (×1): not an answer: A single letter, not a named microarchitecture.
+- DDR3 (×1): not an answer: DDR3 is a memory standard, not an Intel CPU microarchitecture.
+- DDR4 (×1): not an answer: DDR4 is a memory standard, not an Intel CPU microarchitecture.
+- DMA (×1): not an answer: DMA is a data-transfer technique, not a CPU microarchitecture.
+- DX2 (×1): not an answer: DX2 is a 486DX2 clock-multiplier product variant, not a microarchitecture.
+- DX4 (×1): not an answer: DX4 is a 486DX4 clock-multiplier product variant, not a microarchitecture.
+- Darkmont (×1): **to the Inbox** as Darkmont (race): Darkmont is Intel's E-core (Atom-line) microarchitecture, successor to Crestmont.
+- Dempsey (×1): **to the Inbox** as Dempsey (race): Dempsey is the codename for Intel's dual-core NetBurst-based Xeon 5000 processors.
+- Desktop (×1): not an answer: Desktop is a market segment, not a named microarchitecture.
+- Devil's Canyon (×1): not an answer: Devil's Canyon is a marketing name for a Haswell refresh stepping, not its own microarchitecture.
+- Diamond Rapids (×1): **to the Inbox** as Diamond Rapids (race): Diamond Rapids is Intel's codename for a server Xeon processor generation.
+- Diamondville (×1): **to the Inbox** as Diamondville (leak): Diamondville is the codename for the first Intel Atom platform, based on the Bonnell microarchitecture.
+- Discontinued (×1): not an answer: Discontinued is a status, not a microarchitecture.
+- Dual-Core (×1): not an answer: Dual-Core describes a core count, not a named microarchitecture.
+- Dunnington (×1): **to the Inbox** as Dunnington (race): Dunnington is the codename for Intel's six-core Penryn-based Xeon 7400 processors.
+- E-21xx (×1): not an answer: E-21xx is a Xeon product line designation, not a microarchitecture.
+- E3-12xx v5 (×1): not an answer: E3-12xx v5 is a Xeon product model range, not a microarchitecture name.
+- E3-12xx v6 (×1): not an answer: E3-12xx v6 is a Xeon product model range, not a microarchitecture name.
+- E3-15xx v5 (×1): not an answer: E3-15xx v5 is a Xeon product model range, not a microarchitecture name.
+- EPIC (×1): not an answer: EPIC is an instruction-set design philosophy behind IA-64, not a named CPU microarchitecture.
+- EX (×1): not an answer: EX is a vague suffix, not a named microarchitecture.
+- Early x86 (×1): not an answer: Early x86 is a general era description, not a named microarchitecture.
+- Elkhart Lake (×1): **to the Inbox** as Elkhart Lake (leak): Elkhart Lake is Intel's codename for a low-power SoC family using Tremont cores.
+- Emerald Rapids (×1): **to the Inbox** as Emerald Rapids (race): Emerald Rapids is Intel's codename for the 5th-generation Xeon Scalable processors.
+- Entry (×1): not an answer: Entry is a market tier descriptor, not a named microarchitecture.
+- Extreme Edition (×1): not an answer: Extreme Edition is a marketing branding term, not a microarchitecture.
+- FMA (×1): not an answer: Fused multiply-add is an instruction, not a CPU core microarchitecture.
+- FPUs (×1): not an answer: Floating-point units are a generic component type, not a named microarchitecture.
+- FSB (×1): not an answer: Front-side bus is a system interconnect, not a CPU microarchitecture.
+- GMA (×1): not an answer: Graphics Media Accelerator is an integrated GPU family, not a CPU core microarchitecture.
+- Gainestown (×1): **to the Inbox** as Gainestown (race): Codename for Nehalem-based Intel Xeon 5500-series server processors.
+- Gemini Lake (×1): **to the Inbox** as Gemini Lake (leak): Intel codename for Goldmont Plus-based Celeron and Pentium Silver processors.
+- Goldmont [ 63 ] (×1): the model's name 'Goldmont' is already in the bank: Intel Atom-line CPU core microarchitecture; the bracketed text is a citation artifact.
+- Granite Rapids (×1): **to the Inbox** as Granite Rapids (leak): Intel codename for the Xeon 6 performance-core server microarchitecture.
+- Griffin Cove (×1): not an answer: Not confidently recognised as a named Intel CPU core microarchitecture.
+- Groveland (×1): not an answer: Not recognised as a named Intel CPU core microarchitecture.
+- Gulftown (×1): **to the Inbox** as Gulftown (race): Codename for the six-core Westmere-based Intel processor die.
+- HT (×1): not an answer: Hyper-Threading is a technology, not a microarchitecture.
+- Harpertown (×1): **to the Inbox** as Harpertown (race): Codename for the 45nm Penryn-based Xeon 5400 dual-die processors.
+- Haswell-based (×1): the model's name 'Haswell' is already in the bank: Refers to Intel's Haswell microarchitecture, which most players would name directly.
+- IA-32 (×1): not an answer: IA-32 is an instruction set architecture, not a microarchitecture.
+- IA-64 (×1): not an answer: IA-64 is an instruction set architecture, not a microarchitecture.
+- ICHs (×1): not an answer: I/O Controller Hubs are chipset components, not CPU microarchitectures.
+- II (×1): not an answer: A bare roman numeral does not name a microarchitecture.
+- III (×1): not an answer: A bare roman numeral does not name a microarchitecture.
+- Intel (×1): not an answer: Intel is the company, not a microarchitecture.
+- Intel 18A (×1): not an answer: Intel 18A is a process node, not a microarchitecture.
+- Intel 4 [ 19 ] (×1): not an answer: Intel 4 is a process node, not a microarchitecture.
+- Intel Core (×1): the model's name 'Core' is **in the Inbox only: still rejected in play**: Maps to Intel's Core microarchitecture, the 2006 design behind the Core brand.
+- Intel Core 2 (×1): the model's name 'Core' is **in the Inbox only: still rejected in play**: Core 2 CPUs use the Core microarchitecture, so the guess maps to it.
+- Intel GPUs (×1): not an answer: A product class, not a specific named microarchitecture.
+- Intel GPUs GMA (×1): not an answer: GMA is an integrated graphics family, not a CPU core microarchitecture.
+- Intel HD (×1): not an answer: Intel HD Graphics is a GPU line, not a CPU core microarchitecture.
+- Introduction (×1): not an answer: Generic word, not a named Intel microarchitecture.
+- IoT (×1): not an answer: Internet of Things is a market category, not a CPU microarchitecture.
+- Itanium (×1): **to the Inbox** as Itanium (npe): Intel's IA-64 processor family, a named CPU architecture.
+- Itanium 2 (×1): **to the Inbox** as Itanium 2 (leak): Second-generation Itanium family name for the McKinley-based line.
+- Ivy Bridge-M (×1): not an answer: A mobile variant suffix of Ivy Bridge, not a distinct microarchitecture; unsure.
+- Jasper Lake (×1): **to the Inbox** as Jasper Lake (leak): Intel low-power codename for the Tremont-based Atom-class cores.
+- Kaby Lake-X (×1): not an answer: An X-series SKU variant of Kaby Lake, not a distinct microarchitecture; unsure.
+- Kentsfield (×1): **to the Inbox** as Kentsfield (race): Codename for the 65nm quad-core Core 2 Quad, built on the Core microarchitecture.
+- Kittson (×1): **to the Inbox** as Kittson (heisenbug): Codename for the Itanium 9700-series (Poulson-derived) microarchitecture.
+- Lakefield (×1): **to the Inbox** as Lakefield (leak): Intel hybrid-core codename combining Sunny Cove and Tremont cores.
+- Lincroft (×1): **to the Inbox** as Lincroft (race): Codename for the Atom Z600-series SoC (Moorestown platform) with Saltwell-era cores.
+- Lists (×1): not an answer: Generic plural word, not a microarchitecture.
+- Lynnfield (×1): **to the Inbox** as Lynnfield (race): Codename for the 45nm mainstream Nehalem-based quad-core chips.
+- MC (×1): not an answer: Abbreviation with no named Intel CPU microarchitecture behind it.
+- MIC (×1): not an answer: Many Integrated Core is an accelerator architecture, not a CPU core microarchitecture; unsure.
+- MID (×1): not an answer: Mobile Internet Device is a device category, not a microarchitecture.
+- Mainstream (×1): not an answer: Generic marketing term, not a named microarchitecture.
+- Microarch (×1): not an answer: Short for 'microarchitecture', not a named instance.
+- Mobile (×1): not an answer: Generic word, not a named microarchitecture.
+- Motorola (×1): not an answer: A different company, not an Intel microarchitecture.
+- NPU (×1): not an answer: Neural processing unit is an accelerator type, not a CPU core microarchitecture.
+- NX (×1): not an answer: NX bit is a memory-protection feature, not a microarchitecture.
+- Nehalem-EP (×1): not an answer: A server variant designation of Nehalem, not a distinct microarchitecture; unsure.
+- Nehalem-EX (×1): not an answer: A Nehalem-based server die or platform name, not a distinct core microarchitecture.
+- Nehalem-based (×1): not an answer: A descriptive phrase, not a named microarchitecture.
+- NetBurst-based (×1): not an answer: A descriptive phrase, not a named microarchitecture.
+- Note (×1): not an answer: Not an Intel microarchitecture.
+- Original i586 (×1): not an answer: A generic x86 generation label, not a named microarchitecture.
+- Other (×1): not an answer: Not an Intel microarchitecture.
+- OverDrive (×1): not an answer: An upgrade-processor product line, not a microarchitecture.
+- P6 P6 variant (×1): not an answer: Garbled description, not a named microarchitecture.
+- P6 variant (×1): not an answer: A descriptive phrase, not a named microarchitecture.
+- P6-based (×1): not an answer: A descriptive phrase, not a named microarchitecture.
+- PCHs (×1): not an answer: Platform Controller Hubs are chipset components, not CPU cores.
+- PIIXs (×1): not an answer: PCI-to-ISA chipsets, not CPU cores.
+- Palm Cove (×1): **to the Inbox** as Palm Cove (race): Intel's 10nm core microarchitecture codename used in Cannon Lake.
+- Panther Cove (×1): **to the Inbox** as Panther Cove (heisenbug): Intel's announced core microarchitecture codename, a successor in the Cove line.
+- Panther Cove X (×1): not an answer: Unsure whether this is a recognized distinct Intel codename rather than a variant label.
+- Pentium (×1): not an answer: A processor brand spanning several microarchitectures, not a core microarchitecture.
+- Pentium 4 (×1): not an answer: A processor model; its microarchitecture is NetBurst.
+- Pentium D (×1): not an answer: A processor model, not a microarchitecture.
+- Pentium G3xxx (×1): not an answer: A processor model series, not a microarchitecture.
+- Pentium II (×1): not an answer: A processor model; its microarchitecture is P6.
+- Pentium II Xeon (×1): not an answer: A server processor model, not a microarchitecture.
+- Pentium III (×1): not an answer: A processor model; its microarchitecture is P6.
+- Pentium M (×1): not an answer: A processor brand; its cores are Banias/Dothan.
+- Penwell (×1): not an answer: A smartphone platform codename, not a CPU core microarchitecture.
+- Pineview (×1): not an answer: A platform codename for Atom chips; the core microarchitecture is Bonnell.
+- Prescott‑2M (×1): not an answer: A suffixed variant of the Prescott core, not a distinct microarchitecture.
+- Presler (×1): **to the Inbox** as Presler (leak): Intel's 65nm dual-core NetBurst design behind the Pentium D 900 series.
+- Presler-XE (×1): not an answer: A product label (Pentium Extreme Edition) on the Presler core, not a microarchitecture name.
+- Pro (×1): not an answer: Not a microarchitecture; Pentium Pro used the P6 core.
+- Processors (×1): not an answer: A generic word, not a microarchitecture.
+- Processors Atom (×1): not an answer: Not a named microarchitecture; the Atom core family has codenames such as Saltwell.
+- Quark (×1): **to the Inbox** as Quark (race): Intel's documented Quark microarchitecture used in the Quark X1000 SoC family.
+- RISC (×1): not an answer: A general architecture concept, not an Intel microarchitecture.
+- RapidCAD (×1): not an answer: Unsure of any Intel microarchitecture by this name.
+- Raptor Cove (×1): **to the Inbox** as Raptor Cove (race): The performance-core microarchitecture in Intel's 13th-gen Raptor Lake CPUs.
+- Related (×1): not an answer: A generic word, not a microarchitecture.
+- Rocket Lake-W (×1): not an answer: A workstation variant of Rocket Lake, not a distinct microarchitecture.
+- SCHs (×1): not an answer: Not a recognized Intel microarchitecture.
+- SHA (×1): not an answer: A hash algorithm family; SHA extensions are instructions, not a microarchitecture.
+- SIMD (×1): not an answer: A general parallelism concept, not a microarchitecture.
+- SL (×1): not an answer: Not a recognized Intel microarchitecture.
+- SSE4.1 (×1): not an answer: An instruction set extension, not a microarchitecture.
+- SSE4.2 (×1): not an answer: An instruction set extension, not a microarchitecture.
+- SX (×1): not an answer: Not a recognized Intel microarchitecture.
+- Saltwell (×1): **to the Inbox** as Saltwell (race): Intel's 32nm Atom microarchitecture used in Cedar Trail chips.
+- Sandy Bridge-E (×1): not an answer: A high-end variant of the Sandy Bridge core, not a distinct microarchitecture.
+- Sandy Bridge-EN (×1): not an answer: A server die variant of Sandy Bridge, not a distinct microarchitecture.
+- Sandy Bridge-EP (×1): not an answer: A two-socket server die variant of Sandy Bridge, not a distinct microarchitecture.
+- Sandy Bridge-M (×1): not an answer: A mobile die variant of Sandy Bridge, not a distinct microarchitecture.
+- Sapphire Rapids (×1): **to the Inbox** as Sapphire Rapids (leak): The Golden Cove-based server microarchitecture behind Xeon Scalable 4th gen.
+- Server (×1): not an answer: A generic word for a class of machine, not a named Intel microarchitecture.
+- Show article (×1): not an answer: Not a computing term for an Intel microarchitecture; it is a wiki page-type phrase.
+- Sierra Forest (×1): **to the Inbox** as Sierra Forest (race): Intel's E-core server microarchitecture launched in 2024, a named Xeon core family.
+- Silverthorne (×1): **to the Inbox** as Silverthorne (race): Codename for the first-generation Intel Atom core, based on the Bonnell microarchitecture.
+- Skylake [ a ] (×1): the model's name 'Skylake' is already in the bank: Intel's 2015 Core microarchitecture; the bracketed footnote is stripped from the name.
+- Skylake-X (×1): **to the Inbox** as Skylake-X (npe): The Skylake-derived high-end desktop and server core variant that Intel names as its own microarchitecture.
+- Skylake-based (×1): not an answer: A descriptive phrase meaning 'built on Skylake', not a distinct named microarchitecture.
+- Smithfield (×1): **to the Inbox** as Smithfield (leak): NetBurst-based dual-core Pentium D core codename from 2005.
+- Smithfield-XE (×1): not an answer: A processor model variant of the Smithfield core, not a separate named microarchitecture.
+- SoC (×1): not an answer: Acronym for system-on-chip, a generic design category rather than a microarchitecture.
+- Sodaville (×1): not an answer: An Atom system-on-chip platform codename, not a core microarchitecture name.
+- Sossaman (×1): not an answer: A Xeon platform codename built on the Yonah core, not a distinct microarchitecture.
+- SpeedStep (×1): not an answer: Intel's dynamic frequency and voltage scaling technology, not a microarchitecture.
+- Stratix (×1): not an answer: An Altera FPGA product family, not an Intel CPU core.
+- StrongARM (×1): not an answer: A DEC-designed ARM processor that Intel later produced, not an Intel-designed core microarchitecture.
+- TBA (×1): not an answer: An abbreviation meaning 'to be announced', not a microarchitecture.
+- Tick–tock model (×1): not an answer: Intel's former product cadence strategy, not a named microarchitecture.
+- Tigerton (×1): not an answer: A quad-socket Xeon platform codename built on Core microarchitecture, not a distinct microarchitecture.
+- Tolapai (×1): not an answer: An Intel system-on-chip platform codename, not a core microarchitecture.
+- Tukwila (×1): **to the Inbox** as Tukwila (leak): Itanium microarchitecture (Itanium 9300 series) from 2010.
+- Tulsa (×1): **to the Inbox** as Tulsa (leak): NetBurst-based dual-core Xeon and Pentium 4 core codename from 2006.
+- Tunnel Creek (×1): not an answer: An Atom system-on-chip platform codename, not a core microarchitecture.
+- UEFI (×1): not an answer: A firmware interface specification, not a CPU microarchitecture.
+- ULV (×1): not an answer: An abbreviation for ultra-low voltage, a power class rather than a microarchitecture.
+- Werner Fischer (×1): not an answer: A person's name, not a microarchitecture.
+- Westmere-EP (×1): not an answer: Server die variant of the Westmere core, not a separate microarchitecture.
+- Westmere-EX (×1): not an answer: Server die variant of the Westmere core, not a separate microarchitecture.
+- Whiskey Lake U (×1): the model's name 'Whiskey Lake' is already in the bank: Whiskey Lake is a named Intel 14nm core refresh; the trailing U is a mobile SKU suffix.
+- Wildcat Lake (×1): **to the Inbox** as Wildcat Lake (race): Intel's low-power client codename, a named core family, though rarely recalled.
+- Wolfdale (×1): **to the Inbox** as Wolfdale (leak): Intel's 45nm Penryn-generation core codename for dual-core Core 2 chips.
+- Wolfdale DP (×1): not an answer: A dual-processor Xeon variant of Wolfdale, not a separate microarchitecture.
+- Woodcrest (×1): **to the Inbox** as Woodcrest (leak): Intel's Core-microarchitecture codename for dual-core Xeon 5100 server chips.
+- XScale (×1): **to the Inbox** as XScale (leak): Intel's ARM-based microarchitecture family, later sold to Marvell.
+- Xe (×1): not an answer: Intel's GPU architecture family, not a CPU core microarchitecture.
+- Xeon (×1): not an answer: A product brand, not a microarchitecture.
+- Xeon E3-12xx (×1): not an answer: A product SKU family, not a microarchitecture.
+- Xeon E3-12xx v2 (×1): not an answer: A product SKU family, not a microarchitecture.
+- Xeon E3-12xx v3 (×1): not an answer: A product SKU family, not a microarchitecture.
+- Xeon E5-16xx v2 (×1): not an answer: A product SKU family, not a microarchitecture.
+- Xeon E5-26xx v2 (×1): not an answer: A product SKU family, not a microarchitecture.
+- Xeon E5-26xx v3 (×1): not an answer: A product SKU family, not a microarchitecture.
+- Xeon P6-based (×1): not an answer: A descriptive product phrase; the underlying P6 microarchitecture is not named by it.
+- Xeon Phi (×1): not an answer: A many-core accelerator product line, not a core microarchitecture.
+- Year (×1): not an answer: Not a microarchitecture.
+- Yorkfield (×1): **to the Inbox** as Yorkfield (leak): Intel's Penryn-generation quad-core Core 2 codename.
+- Z80 (×1): not an answer: A Zilog CPU, not an Intel microarchitecture.
+- Zilog (×1): not an answer: A semiconductor company, not a microarchitecture.
+- chiplet (×1): not an answer: A packaging concept, not a named microarchitecture.
+- desktop (×1): not an answer: A form factor, not a microarchitecture.
+- i3-8121U (×1): not an answer: A specific processor SKU, not a microarchitecture.
+- i386 (×1): **to the Inbox** as i386 (npe): Intel's 80386 core, a named 32-bit x86 microarchitecture that many players would recall.
+- i5-9600K (×1): not an answer: A retail processor SKU, not a named microarchitecture; its core is Coffee Lake.
+- i7-9700K (×1): not an answer: A retail processor SKU, not a named microarchitecture; its core is Coffee Lake.
+- i860 (×1): **to the Inbox** as i860 (race): Intel's i860 RISC processor, a named Intel CPU architecture and family from the late 1980s.
+- i9-9900K (×1): not an answer: A retail processor SKU, not a named microarchitecture; its core is Coffee Lake.
+- i960 (×1): **to the Inbox** as i960 (race): Intel's i960 RISC processor family, a named Intel CPU architecture from the 1980s and 1990s.
+- iAPX 432 (×1): **to the Inbox** as iAPX 432 (heisenbug): Intel's early object-oriented 1981 processor architecture, a named Intel CPU design that very few players would know.
+- mobile (×1): not an answer: A market segment descriptor, not a named microarchitecture.
+- pre-x86 (×1): not an answer: A vague period descriptor, not a named microarchitecture.
+- x86 (×1): not an answer: An instruction set architecture family, not a named microarchitecture.
+- x86-64 (×1): not an answer: An instruction set extension (AMD64/Intel 64), not a microarchitecture.
+- x87 (×1): not an answer: A floating-point instruction set extension, not a microarchitecture.
+- μop (×1): not an answer: A micro-operation, an internal instruction unit rather than a microarchitecture.

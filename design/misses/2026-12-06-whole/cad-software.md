@@ -1,0 +1,352 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## cad-software · Name a CAD program
+- *BSD · ×1
+- 123D Circuits · ×1
+- 20-sim · ×1
+- 2D computer-aided design software · ×1
+- 3D graphics software · ×1
+- 3D modeling · ×1
+- 3D scanning · ×1
+- 3DM · ×1
+- 4MCAD IntelliCAD · ×1
+- ADEM Group · ×1
+- ANSYS · ×1
+- ANSYS Electronics · ×1
+- ANSYS HFSS · ×1
+- ANSYS Maxwell · ×1
+- ASCII Topo Survey · ×1
+- AVSnap · ×1
+- Adobe Atmosphere · ×1
+- Aldec · ×1
+- Altium Limited · ×1
+- Analog Devices · ×1
+- Ansys · ×1
+- Ansys HFSS · ×1
+- Architectural geometry · ×1
+- Architecture Design and Assessment System · ×1
+- Arduino · ×1
+- AutoLISP · ×1
+- AutoShade · ×1
+- Autodesk Maya · ×1
+- Autodesk Vault · ×1
+- Autorouter · ×1
+- Aveva · ×1
+- BSD-3-Clause · ×1
+- Bitmap · ×1
+- Building information modeling · ×1
+- C to HDL · ×1
+- CAADRIA · ×1
+- CAD Overlay · ×1
+- CATIA V4/V5 · ×1
+- CATIA v4 · ×1
+- CIS/2 · ×1
+- COMOS · ×1
+- COMSOL Multiphysics · ×1
+- CR-5000 by Zuken · ×1
+- CR-8000 by Zuken · ×1
+- CST Studio Suite · ×1
+- CadSoft Computer · ×1
+- Cadence Design Systems · ×1
+- Cadence Innovus · ×1
+- Campaign Cartographer · ×1
+- Canoma · ×1
+- Catapult C · ×1
+- Category · ×1
+- Chief Architect Software · ×1
+- Chisel · ×1
+- ChromeOS · ×1
+- Cinema 4D · ×1
+- Circuit design · ×1
+- Circuit simulation · ×1
+- CircuitLogix · ×1
+- CircuitMaker by Altium · ×1
+- Class A surface · ×1
+- Comparison of computer-aided design software · ×1
+- Computer-aided architectural design · ×1
+- Computer-aided design parametric software · ×1
+- Computer-aided design software for Linux · ×1
+- Computer-aided design software for Unix · ×1
+- Computer-aided design software for Windows · ×1
+- Computer-aided design stubs · ×1
+- Conferences · ×1
+- Constraint · ×1
+- Control · ×1
+- DRC · ×1
+- DSTV · ×1
+- DWG 2.5 to 2018 · ×1
+- DWT · ×1
+- DXB · ×1
+- David Laserscanner · ×1
+- Design Compiler · ×1
+- Design and verification · ×1
+- Design closure · ×1
+- Design flow · ×1
+- Design rule checking · ×1
+- DipTrace by Novarm · ×1
+- DriveWorks · ×1
+- EDA companies · ×1
+- EDIF · ×1
+- EEsof · ×1
+- EM · ×1
+- EMF/WMF · ×1
+- EMTP · ×1
+- EMTP-RV · ×1
+- EMTPWorks · ×1
+- EPSF · ×1
+- ETAP · ×1
+- EXAPT · ×1
+- Electrical engineering · ×1
+- Electronic design automation software · ×1
+- Electronics · ×1
+- Eliplan · ×1
+- Elmer · ×1
+- Excellon · ×1
+- FEKO · ×1
+- FPGA · ×1
+- FREE!ship [ uk ] · ×1
+- FabTrol · ×1
+- Flow to HDL · ×1
+- Flux.ai · ×1
+- Formal verification · ×1
+- Free computer-aided design software · ×1
+- FreeCAD#Optics Workbench · ×1
+- FreeRouting · ×1
+- Freeware · ×1
+- Freeware / Trialware · ×1
+- Functional verification · ×1
+- GDF · ×1
+- GDSII · ×1
+- GNU Octave · ×1
+- GNU Radio · ×1
+- GPL · ×1
+- GPL-2.0-only · ×1
+- GPX · ×1
+- Gerber · ×1
+- Gerber format · ×1
+- Gnucap · ×1
+- GridLAB-D · ×1
+- HDL simulators · ×1
+- HOOPS Meta File · ×1
+- HTML · ×1
+- Hardware emulation · ×1
+- High-level synthesis · ×1
+- History of CAD software · ×1
+- Holobuilder · ×1
+- HydroCAD · ×1
+- HyperX and HyperSizer Software · ×1
+- IC · ×1
+- IC and FPGA · ×1
+- IOSO · ×1
+- Icarus Verilog · ×1
+- InCa3D · ×1
+- IntelliCAD Technology Consortium · ×1
+- JCMsuite · ×1
+- Java · ×1
+- KML · ×1
+- KMZ · ×1
+- KOMPAS-3D · ×1
+- KOMPAS:24 · ×1
+- Keysight Technologies · ×1
+- Kimeme · ×1
+- LWO · ×1
+- LabVIEW · ×1
+- Languages and formats · ×1
+- Large file support · ×1
+- Linear Technology · ×1
+- List · ×1
+- List of 3D printing software · ×1
+- List of CAx companies · ×1
+- List of EDA companies · ×1
+- List of Lego computer-aided design programs · ×1
+- List of Maya plugins · ×1
+- List of STEP · ×1
+- List of automotive engineering software · ×1
+- List of lighting design software · ×1
+- Lists · ×1
+- Live Home 3D · ×1
+- Logic synthesis · ×1
+- Lumion · ×1
+- MATLAB · ×1
+- MIT · ×1
+- MIT License · ×1
+- MPB · ×1
+- MacOS computer-aided design software · ×1
+- Magicplan · ×1
+- MasterSpec · ×1
+- Materialise Mimics · ×1
+- MathWorks · ×1
+- Mecabricks · ×1
+- Meep · ×1
+- Mental Images · ×1
+- MeshInspector · ×1
+- MeshLab · ×1
+- MeshLib · ×1
+- Microsoft Windows · ×1
+- ModeFRONTIER · ×1
+- ModelSim · ×1
+- Momentum · ×1
+- Motor-CAD · ×1
+- MyHDL · ×1
+- NCSim · ×1
+- NEC · ×1
+- NL5 circuit simulator · ×1
+- Name · ×1
+- National Instruments · ×1
+- Nemetschek · ×1
+- NetBSD · ×1
+- Novarm · ×1
+- Nvidia RTX · ×1
+- ODB++ · ×1
+- OFF · ×1
+- Objet Geometries · ×1
+- Open CASCADE is an open-source modeling kernel · ×1
+- Open source · ×1
+- Open-source software · ×1
+- OpenAccess · ×1
+- OpenCores · ×1
+- OpenRISC · ×1
+- OpenROAD · ×1
+- OpenROAD Project · ×1
+- OptiSLang · ×1
+- OptiY · ×1
+- Optimus platform · ×1
+- Other · ×1
+- PCB design · ×1
+- PCon.planner · ×1
+- PIDO · ×1
+- PLECS · ×1
+- PLate OPtimizer · ×1
+- POV · ×1
+- POV-Ray · ×1
+- PS · ×1
+- PSIM · ×1
+- PSS/E · ×1
+- PTC · ×1
+- Parasolid is developed and licensed by Siemens · ×1
+- Photogrammetry software · ×1
+- Physical design · ×1
+- Pix4D · ×1
+- Place and route · ×1
+- Portal · ×1
+- PostScript · ×1
+- Power · ×1
+- Power systems CAD · ×1
+- PowerEsim · ×1
+- Primavera · ×1
+- Prime Computer · ×1
+- PrimeTime · ×1
+- Printed circuit board · ×1
+- ProjectWise · ×1
+- Proprietary software · ×1
+- Pulsonix by WestDev Ltd · ×1
+- Quartus Prime · ×1
+- Qucs-S · ×1
+- RF · ×1
+- RF and EM · ×1
+- RF microwave CAE CAD · ×1
+- RFA · ×1
+- RHEL · ×1
+- RHEL [ 1 ] · ×1
+- RVT/RFA · ×1
+- Raspberry Pi · ×1
+- RealityScan · ×1
+- Rhino 3DM · ×1
+- Rhinoceros 3D Grasshopper 3D · ×1
+- Ribbon Soft · ×1
+- Rockworks · ×1
+- Romulus was a predecessor to Parasolid · ×1
+- SHP · ×1
+- SIGraDi · ×1
+- SUSE Linux · ×1
+- Saber · ×1
+- SaberRD · ×1
+- Scan2CAD · ×1
+- Schematic · ×1
+- Schematic capture · ×1
+- Schematic editor · ×1
+- Scilab · ×1
+- Screenshots of CAD software · ×1
+- Semiconductor IP core · ×1
+- Sescoi · ×1
+- Shape Data · ×1
+- Sieb & Meyer · ×1
+- Siemens Calibre · ×1
+- Siemens EDA · ×1
+- Siemens Energy · ×1
+- Siemens Questa · ×1
+- Signal processing · ×1
+- Sigrok · ×1
+- Silicon compiler · ×1
+- Silvaco · ×1
+- Sim4Life/SEMCAD · ×1
+- Simulia · ×1
+- Simulink · ×1
+- SmartDO · ×1
+- SmartDraw · ×1
+- SmartGeometry Group · ×1
+- SmartSpice · ×1
+- Softree Technical Systems · ×1
+- SolidWork · ×1
+- Solidworks SLDPTR/SLDASM · ×1
+- Spatial Corp · ×1
+- Spectre · ×1
+- Static timing analysis · ×1
+- SuSE · ×1
+- SuSE [ 1 ] · ×1
+- SynchroTrace · ×1
+- Synopsys · ×1
+- SystemC · ×1
+- SystemVerilog · ×1
+- T-FLEX · ×1
+- T-Square · ×1
+- TECHTRAN · ×1
+- TINA · ×1
+- TINA-TI · ×1
+- Technology CAD · ×1
+- Tecnomatix · ×1
+- Test points · ×1
+- This list may not reflect recent changes · ×1
+- Timing closure · ×1
+- Top Systems Ltd · ×1
+- Trajpar · ×1
+- Trialware · ×1
+- Trimble · ×1
+- Trimble Tekla · ×1
+- US customary units · ×1
+- Universal File Format · ×1
+- VCS · ×1
+- VDA-FS · ×1
+- VHDL · ×1
+- VLSI · ×1
+- VectorPict · ×1
+- Verilator · ×1
+- Verilog · ×1
+- Verilog-A · ×1
+- Verilog-AMS · ×1
+- Virtual home design software · ×1
+- Visioncivil · ×1
+- Vivado · ×1
+- Web Application · ×1
+- Web application · ×1
+- Web application [ 6 ] · ×1
+- Windows [ 1 ] · ×1
+- WorkNC-CAD Hybrid Modeling · ×1
+- WorkXPlore 3D · ×1
+- XFdtd · ×1
+- XML · ×1
+- XSI · ×1
+- XTrackCAD [ uk ] · ×1
+- X_T · ×1
+- Xilinx ISE · ×1
+- Xpedition · ×1
+- Zuken · ×1
+- atopile · ×1
+- drill · ×1
+- du · ×1
+- gbXML · ×1
+- gem5 · ×1
+- lv · ×1
+- metric · ×1
+- rattleCAD 4.0 · ×1
+- tu · ×1

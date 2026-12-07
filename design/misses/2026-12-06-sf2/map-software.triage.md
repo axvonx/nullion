@@ -1,0 +1,344 @@
+# Missed-guess triage: map-software.md (2026-12-06)
+
+## map-software · Name a map app or GIS program
+
+- 2GIS / Urbi (×1): the model's name '2GIS' is already in the bank: 2GIS is a named city map and navigation app; the Urbi half is not a map program, so the answer is credited only for 2GIS.
+- 3D landmarks (×1): not an answer: It is a feature of some map apps, not a named program.
+- AJAX (×1): not an answer: It is a web programming technique, not a map or GIS program.
+- AMP (×1): not an answer: It is a web software stack or acronym, not a map or GIS program.
+- API available (×1): not an answer: It is a generic phrase, not a named program.
+- ARC Macro Language (×1): not an answer: It is a scripting language used inside ArcGIS/ArcInfo, not a map or GIS program itself.
+- Abu Dhabi (×1): not an answer: It is a city.
+- Address Point (×1): not an answer: It is a geodata concept, not a program.
+- Advertising (×1): not an answer: It is not a program.
+- AfriGIS Maps (×1): not an answer: Unsure whether this is a named mapping program rather than a data product from a company.
+- Afrikaans (×1): not an answer: It is a language.
+- Alphabet (×1): not an answer: It is a company, not a map program.
+- Alphabet Google Maps (×1): the model's name 'Google Maps' is already in the bank: Google Maps is the best-known map and navigation app; the Alphabet prefix is just the parent company.
+- Altair Guide (×1): not an answer: Unsure whether this is a named map or GIS program.
+- Android (×1): not an answer: It is a mobile operating system.
+- Apple (×1): not an answer: It is a company.
+- Apple Maps [ 26 ] (×1): the model's name 'Apple Maps' is already in the bank: Apple Maps is a named map and navigation app; the bracketed number is a stray citation marker.
+- ArangoDB (×1): not an answer: It is a database.
+- ArcGIS Engine (×1): **to the Inbox** as ArcGIS Engine (leak): ArcGIS Engine is Esri's named GIS developer software product.
+- ArcGIS Urban (×1): **to the Inbox** as ArcGIS Urban (race): ArcGIS Urban is Esri's named urban planning GIS product.
+- ArcGIS extension (×1): not an answer: It is a generic category, not a named program.
+- Archived (×1): not an answer: It is not a program.
+- Army Corps of Engineers (×1): not an answer: It is an organization.
+- Asturias (×1): not an answer: It is a region.
+- AutoCAD (×1): not an answer: It is a general CAD drafting program, not a map or GIS program.
+- AutoNavi (×1): **to the Inbox** as AutoNavi (leak): AutoNavi is the Chinese map and navigation service, known as Gaode Maps, so it is a real named map app.
+- Autodesk (×1): not an answer: Autodesk is a software company, not a named map or GIS program.
+- Availability (×1): not an answer: This is a generic word, not a map or GIS program.
+- Azerbaijan (×1): not an answer: This is a country.
+- Azure Maps API (×1): the model's name 'Azure Maps' is already in the bank: Microsoft Azure Maps is a named mapping and geospatial platform.
+- BSD (×1): not an answer: BSD is an operating system family, not a map program.
+- Baato Maps (×1): **to the Inbox** as Baato Maps (race): Baato Maps is a named Nepali mapping platform.
+- Backend (×1): not an answer: This is a generic software term, not a map program.
+- Bahasa Melayu (×1): not an answer: This is a language.
+- Bahrain (×1): not an answer: This is a country.
+- Bahrain Locator (×1): not an answer: I cannot confirm this as a named map program.
+- Balad [ 3 ] [ 4 ] [ 5 ] (×1): **to the Inbox** as Balad (race): Balad is a real Iranian map and navigation app, and the bracketed citation markers are not part of the name.
+- Bentley Systems (×1): not an answer: Bentley Systems is a company; its programs are not named by this guess.
+- Bing (×1): the model's name 'Bing Maps' is already in the bank: Bing is commonly used for Microsoft's Bing Maps, a named map app.
+- Blom (×1): not an answer: Blom is a mapping company, not a named map program.
+- Blue Marble Geographics (×1): not an answer: This is a company; its product Global Mapper is not named by this guess.
+- Boeing's Spatial Query Server (×1): **to the Inbox** as Boeing Spatial Query Server (race): Boeing's Spatial Query Server is a named open-source geodata server.
+- Bureau of Land Management (×1): not an answer: This is a government agency.
+- C# (×1): not an answer: C# is a programming language.
+- CIETmap (×1): not an answer: I am unsure this is a real named map or GIS program.
+- CSW (×1): not an answer: CSW is an OGC catalogue standard, not a program.
+- Cadcorp (×1): **to the Inbox** as Cadcorp SIS (race): Cadcorp SIS is a named commercial GIS program.
+- Caliper (×1): not an answer: Caliper is a company name, and the guess does not name a specific program.
+- Caliper Corporation (×1): not an answer: This is a company, not a named program.
+- Canadian Geographic Information System (×1): **to the Inbox** as Canadian Geographic Information System (leak): The Canadian Geographic Information System is a real, named, historical GIS program.
+- CarPlay (×1): not an answer: Apple's in-car interface platform, not a map program itself.
+- CartoDB (×1): the model's name 'CARTO' is already in the bank: CARTO (formerly CartoDB) is a real location-intelligence and mapping platform.
+- Cartopedia (×1): not an answer: Not a recognised GIS or mapping program.
+- Clark University (×1): not an answer: A university, not a program.
+- Comparison of geographic information systems software (×1): not an answer: A Wikipedia article title, not a program.
+- Conform (×1): not an answer: Not a map or GIS program.
+- Craigslist (×1): not an answer: A classifieds website, not a mapping program.
+- Crime concentration (×1): not an answer: A concept in criminology, not a program.
+- Crnogorski (×1): not an answer: The Montenegrin language, not a program.
+- Crop to print (×1): not an answer: A print or layout operation, not a program.
+- DBMS (×1): not an answer: A generic category (database management system), not a named program.
+- DPS Map (×1): not an answer: Unable to identify a named mapping program with this name.
+- DaaS (×1): not an answer: A generic acronym (data or desktop as a service), not a mapping program.
+- Data (×1): not an answer: Too generic; data files are excluded.
+- Daum (×1): not an answer: A Korean web portal company; the map service is named Daum Maps.
+- Daum Map (×1): **to the Inbox** as Daum Maps (race): Daum Maps was a real Korean web mapping and navigation service.
+- DeLorme (×1): **to the Inbox** as DeLorme (leak): DeLorme was a real mapping company known for Street Atlas and Topo USA software.
+- Deutsch (×1): not an answer: The German language, not a program.
+- Dialogue-Assisted Visual Environment for Geoinformation (×1): **to the Inbox** as DAVE-G (heisenbug): DAVE-G is a real GIS program whose name expands to this phrase.
+- Digimap (×1): **to the Inbox** as Digimap (race): Digimap is a real UK academic web mapping and GIS data service run by EDINA.
+- Digital Cadastral DataBase (×1): not an answer: A cadastral dataset, which is data rather than a program.
+- DigitalGlobe (×1): not an answer: A satellite imagery company, not a map app or GIS program.
+- Directions (×1): not an answer: A generic word, not a named program.
+- Dragon/ips (×1): not an answer: Unsure whether this is a recognised GIS program.
+- Dubai Municipality (×1): not an answer: A government body, not a program.
+- ECW (×1): not an answer: ECW is a compressed image file format, and data files are excluded.
+- EagleView Technologies (×1): not an answer: This is a company that supplies aerial imagery, not a named program or project.
+- Ecosystem Management Decision Support (×1): **to the Inbox** as Ecosystem Management Decision Support (EMDS) (race): EMDS is a named GIS-based decision support system from the USDA Forest Service.
+- English (×1): not an answer: English is a natural language.
+- Eniro.se (×1): **to the Inbox** as Eniro (race): Eniro was a Swedish online map and directory service.
+- Entity (×1): not an answer: This is a generic term, not a named program.
+- Esperanto (×1): not an answer: Esperanto is a constructed language.
+- Esri (×1): not an answer: Esri is a company; its named program is ArcGIS, and the company name alone does not qualify.
+- Esri software (×1): not an answer: This is a generic category, not a single named program.
+- Estonian Land Board (×1): not an answer: This is a government agency.
+- FES (×1): not an answer: I am not aware of a named mapping program with this name.
+- FME Cloud (×1): **to the Inbox** as FME Cloud (race): FME Cloud is Safe Software's cloud deployment of the FME spatial data integration platform.
+- FME Cloud [ 21 ] (×1): the model's name 'FME Cloud' is **in the Inbox only: still rejected in play**: The bracketed number is a stray footnote marker; the answer is FME Cloud.
+- Feature (×1): not an answer: This is a generic term, not a named program.
+- Fish & Wildlife Service (×1): not an answer: This is a government agency.
+- Fosm.org (×1): not an answer: I am not confident this is a documented named mapping project.
+- Foursquare (×1): not an answer: Foursquare is a location-based social app, and a map is not its primary purpose.
+- Free GIS software (×1): not an answer: This is a generic category, not a named program.
+- Free software (×1): not an answer: This is a generic category, not a named program.
+- Freedom of Information Act (×1): not an answer: This is a law.
+- French territory (×1): not an answer: This is a place, not a program.
+- Frysk (×1): not an answer: Frysk is a language.
+- GIS (×1): not an answer: GIS is a generic term for a field of systems, not a named program.
+- GIS Live DVD (×1): not an answer: I am not aware of a named mapping program with this name.
+- GIS for Dummies (×1): not an answer: This is a book.
+- GIS software (×1): not an answer: A generic category, not a named program or project.
+- GIS software companies (×1): not an answer: A plural category of companies, not a named program or project.
+- GPS integration (×1): not an answer: A technique, not a named program or project.
+- GameSim (×1): not an answer: Not a known map, navigation, GIS, or geodata program.
+- GeaBios (×1): not an answer: Not a recognised mapping or GIS program.
+- GeoBase (×1): **to the Inbox** as GeoBase (race): GeoBase is a Canadian national geospatial data project, a geodata project under the criteria.
+- GeoMOLG (×1): not an answer: Not a recognised mapping or GIS program.
+- GeoMedia WebMap (×1): **to the Inbox** as GeoMedia WebMap (leak): Intergraph's GeoMedia WebMap is a named web GIS product.
+- GeoNames (×1): **to the Inbox** as GeoNames (leak): GeoNames is a named open geographic database and gazetteer project.
+- GeoRSS (×1): not an answer: A geo-annotation format standard, not a map or GIS program.
+- GeoSTAC (×1): not an answer: Not a recognised mapping or GIS program.
+- GeoTime (×1): not an answer: Uncertain whether it is a mapping or GIS program, so not counted.
+- Geographic information system (×1): not an answer: The generic concept, not a named program.
+- Geographic information system software (×1): not an answer: A generic category, not a named program.
+- Geoserver map portal (×1): the model's name 'GeoServer' is already in the bank: GeoServer is a real open-source map server; the 'map portal' suffix is extra wording.
+- Geosoft (×1): **to the Inbox** as Geosoft (race): Geosoft (Oasis montaj) is a named geophysical mapping and GIS software product.
+- Geospatial (×1): not an answer: A general adjective, not a named program.
+- Geosrbija (×1): not an answer: Uncertain whether it is a named mapping project, so not counted.
+- GfK GeoMarketing (×1): **to the Inbox** as GfK GeoMarketing (race): GfK GeoMarketing is a named geomarketing mapping and GIS product.
+- Global Forest (×1): not an answer: Not a specific named program; the known project is Global Forest Watch.
+- GoMap.Az (×1): not an answer: Uncertain whether it is a named mapping program, so not counted.
+- Golden Software (×1): not an answer: A company name; the program it makes is Surfer, but the guess names the company.
+- Google Earth Plugin (×1): **to the Inbox** as Google Earth Plugin (leak): A named Google browser plugin for embedding Google Earth.
+- Google Earth#Google_Earth_Engine (×1): the model's name 'Google Earth Engine' is already in the bank: Google Earth Engine is a named geospatial analysis platform.
+- Google Maps JavaScript API version 3 [ 22 ] (×1): **to the Inbox** as Google Maps JavaScript API (leak): A named Google mapping library; the version and citation markup are extra.
+- Google Maps [ 27 ] (×1): the model's name 'Google Maps' is already in the bank: Google Maps is a major, widely known web and navigation mapping service; the bracketed number is an annotation, not part of the name.
+- Google+ (×1): not an answer: Google+ was a social network, not a map or GIS program.
+- Green Kenue (×1): not an answer: Not a recognised map or GIS program; uncertain, so not accepted.
+- Gàidhlig (×1): not an answer: Scottish Gaelic language, not a computing program.
+- HERE (×1): **to the Inbox** as HERE (npe): HERE is a named mapping and navigation platform, formerly Nokia Maps.
+- HTML5 (×1): not an answer: A web markup standard, not a map program.
+- HTTP server (×1): not an answer: A generic category of software, not a named map program.
+- Here (×1): already added to the Inbox earlier in this run: Here is the typed form of HERE, the named mapping platform.
+- Here Here WeGo (×1): the model's name 'HERE WeGo' is already in the bank: HERE WeGo is a named navigation app from HERE Technologies.
+- Here Maps (×1): **to the Inbox** as HERE Maps (npe): HERE Maps is a named mapping product from HERE Technologies.
+- Here Maps JavaScript API version [ 23 ] (×1): **to the Inbox** as HERE Maps JavaScript API (leak): The HERE Maps JavaScript API is a named mapping library; the version number is an annotation.
+- Here Maps [ 28 ] (×1): the model's name 'HERE Maps' is **in the Inbox only: still rejected in play**: HERE Maps is a named mapping product; the bracketed number is an annotation.
+- Hitta.se (×1): not an answer: Primarily a directory service that includes a map, not a named map program; uncertain.
+- Howard T. Fisher (×1): not an answer: A person, not a program, though he created SYMAP.
+- ICEBlock (×1): not an answer: A reporting app that uses a map, which does not qualify as a map app.
+- INSPIRE Geoportal (×1): **to the Inbox** as INSPIRE Geoportal (leak): The INSPIRE Geoportal is a named EU geodata portal with map viewing.
+- ISRO (×1): not an answer: Indian Space Research Organisation, an agency rather than a program.
+- Ido (×1): not an answer: A constructed language or an Emacs package, not a map program.
+- Ina-Geoportal (×1): not an answer: Not a recognised named map or GIS program; uncertain.
+- Informix (×1): not an answer: A database system, not a map program.
+- Interactive Scenario Builder (×1): not an answer: Not a recognised map or GIS program; uncertain.
+- Intergraph (×1): not an answer: A company, not a program, though its GeoMedia product is GIS.
+- Intermap (×1): not an answer: A company providing mapping data, not a named program.
+- Internet (×1): not an answer: A global network, not a map program.
+- JAXA (×1): not an answer: Japan Aerospace Exploration Agency, an agency rather than a program.
+- Java (×1): not an answer: A programming language and platform, not a map or GIS program.
+- JavaScript (×1): not an answer: A programming language, not a map or GIS program.
+- KML (×1): not an answer: A data file format, which the prompt excludes.
+- Kalypso (×1): **to the Inbox** as Kalypso (race): An open-source GIS-integrated framework for water and hydrological modelling.
+- Kongsberg Gallium Ltd (×1): not an answer: A company name, not a program.
+- Kreyòl ayisyen (×1): not an answer: A language, not a program.
+- Kuwait (×1): not an answer: A country, not a program.
+- Lagos State (×1): not an answer: A place, not a program.
+- Land allocation decision support system (×1): not an answer: A generic description of a system type, not a named program.
+- Landviewer (×1): **to the Inbox** as EOS Landviewer (leak): A named online satellite imagery and GIS viewer from EOS Data Analytics.
+- Leica Photogrammetry Suite (×1): **to the Inbox** as Leica Photogrammetry Suite (race): A named photogrammetry and mapping software suite from Leica Geosystems, used with ERDAS IMAGINE.
+- Libre Map Project (×1): not an answer: Not a clearly identifiable named mapping program.
+- License (×1): not an answer: A generic term, not a program.
+- Linux (×1): not an answer: An operating system kernel, not a map or GIS program.
+- Location (×1): not an answer: A generic term, not a program.
+- Longdo Map (×1): **to the Inbox** as Longdo Map (race): A named Thai web mapping service and API from Longdo.
+- Lëtzebuergesch (×1): not an answer: A language, not a program.
+- MS-DOS (×1): not an answer: An operating system, not a map or GIS program.
+- Mac OS X (×1): not an answer: An operating system, not a map or GIS program.
+- Mail.Ru (×1): not an answer: A company and email service, not a map program as typed.
+- Map types (×1): not an answer: A generic concept, not a named program.
+- Map zoom (×1): not an answer: A generic map feature, not a named program.
+- MapBasic (×1): not an answer: A programming language for MapInfo, not a map or GIS program itself.
+- MapFan (×1): **to the Inbox** as MapFan (race): A named Japanese web map and navigation service.
+- MapQuest Maps (×1): the model's name 'MapQuest' is already in the bank: A named online map and navigation service and app.
+- Mapcreator (×1): not an answer: Unsure whether this is a real named mapping program.
+- Mappls (×1): **to the Inbox** as Mappls (race): MapmyIndia's rebranded mapping and navigation platform.
+- Maps Blog (×1): not an answer: A blog, not a map program.
+- MapsLore (×1): not an answer: Not a recognised map or GIS program.
+- Maptitude Online (×1): the model's name 'Maptitude' is already in the bank: Caliper's Maptitude is a real GIS program, and this is its online edition.
+- MetaCarta (×1): **to the Inbox** as MetaCarta (race): A real geographic text search and geoparsing product with GIS roots.
+- MicroStation (×1): not an answer: A CAD design program, not primarily a map or GIS program.
+- Microsoft (×1): not an answer: A company, not a program.
+- Microsoft Bing Geocode Dataflow API [ 24 ] (×1): **to the Inbox** as Bing Geocode Dataflow API (heisenbug): A real Bing Maps geocoding service; the bracketed citation is noise.
+- Microsoft Bing Maps [ 30 ] (×1): the model's name 'Bing Maps' is already in the bank: Microsoft's real web mapping application; the bracketed citation is noise.
+- Microsoft SQL Server (×1): not an answer: A database server, not a map program.
+- Microsoft Windows (×1): not an answer: An operating system, not a map program.
+- MinView (×1): not an answer: Not a recognised map or GIS program.
+- Ministry of Water (×1): not an answer: A government body, not a program.
+- Mobile (×1): not an answer: Not a named program.
+- Molly Burhans (×1): not an answer: A person, not a program.
+- Monaco (×1): not an answer: A country, not a program.
+- MySQL (×1): not an answer: A database system, not a map program.
+- NASA (×1): not an answer: An agency; its World Wind program is not what was typed.
+- NAVTEQ (×1): not an answer: A map data provider and company, not a program.
+- NOSTRA Map (×1): not an answer: Unsure whether this is a real named mapping program.
+- NZGB Gazetteer (×1): not an answer: A place-name dataset, not a program.
+- Name (×1): not an answer: Not a named program.
+- National mapping agency (×1): not an answer: A generic category, not a named program.
+- Naver (×1): **to the Inbox** as Naver Map (race): Naver's real map service, though the bare name also refers to the company.
+- Naver Maps (×1): **to the Inbox** as Naver Maps (leak): Naver's Korean map and navigation service, less known to most players than Google Maps.
+- Navicom (×1): not an answer: No map, navigation, or GIS program by this name that I can confirm.
+- Navteq (×1): not an answer: A map-data company (later part of HERE), not a named program or project.
+- Nederlands (×1): not an answer: The Dutch word for 'Dutch', not a mapping program.
+- Notes (×1): not an answer: A generic word, not a mapping program.
+- ODbL (×1): not an answer: The Open Database License, a license rather than a program.
+- OS Maps (×1): **to the Inbox** as OS Maps (leak): Ordnance Survey's official UK mapping app and service.
+- Oman (×1): not an answer: A country, not a mapping program.
+- OneMap (×1): **to the Inbox** as OneMap (race): Singapore's government geospatial mapping portal and platform.
+- Open Geospatial Consortium (×1): not an answer: A standards organisation, not a program or project.
+- Open Source Geospatial Foundation (×1): not an answer: A foundation that hosts GIS projects, not a program itself.
+- Open source (×1): not an answer: A general term for software licensing and development, not a specific program.
+- OpenStreetMap Mapbox (×1): not an answer: Two separate names run together, not one named program.
+- OpenStreetMap [ 29 ] (×1): the model's name 'OpenStreetMap' is already in the bank: The collaborative open map project; the bracketed citation marker is stray text.
+- Ordnance Survey (×1): not an answer: The UK mapping agency, an organisation rather than a program.
+- OrientDB (×1): not an answer: A graph database, not a mapping or GIS program.
+- Other (×1): not an answer: A generic word, not a mapping program.
+- Other languages (×1): not an answer: A generic phrase, not a mapping program.
+- Output (×1): not an answer: A generic word, not a mapping program.
+- Overpass (×1): **to the Inbox** as Overpass API (race): A query API for OpenStreetMap data, used in geodata tooling.
+- PaaS (×1): not an answer: Platform as a service, a cloud model rather than a mapping program.
+- Palestine (×1): not an answer: A place name, not a mapping program.
+- Personalization (×1): not an answer: A generic concept, not a mapping program.
+- PostgreSQL (×1): not an answer: A general database; its GIS extension PostGIS is not the same program.
+- Print option (×1): not an answer: A generic phrase, not a mapping program.
+- Printing (×1): not an answer: A generic printing action, not a named map or GIS program.
+- Proprietary (×1): not an answer: A software licensing category, not a named program.
+- Python (×1): not an answer: A programming language, not a map or GIS program.
+- Qatar (×1): not an answer: A country, not a program.
+- RegioGraph (×1): **to the Inbox** as RegioGraph (race): A commercial German geomarketing mapping and GIS software product by Regiograph.
+- Roadtrippers (×1): **to the Inbox** as Roadtrippers (leak): A named road-trip route planning and map app.
+- Rosreestr (×1): not an answer: The Russian federal land registry agency, not a program.
+- SAGA GIS [8] (×1): the model's name 'SAGA GIS' is already in the bank: The open-source System for Automated Geoscientific Analyses, a named GIS program.
+- SAP HANA (×1): not an answer: An in-memory database platform, not a map or GIS program.
+- SK Telecom (×1): not an answer: A telecommunications company, not a program.
+- SLD (×1): not an answer: Styled Layer Descriptor, an OGC standard rather than a program.
+- SQL (×1): not an answer: A database query language, not a map or GIS program.
+- SQLite (×1): not an answer: A general-purpose database engine, not a map or GIS program.
+- SaaS (×1): not an answer: A software delivery model, not a named program.
+- Save maps (×1): not an answer: A generic action, not a named program.
+- Scale to print (×1): not an answer: A map printing setting, not a named program.
+- Searching (×1): not an answer: A generic action, not a named program.
+- Sedris (×1): not an answer: SEDRIS is a geodata representation standard, not a map or GIS application.
+- Send to device (×1): not an answer: A generic action, not a named program.
+- SensorThings API (×1): not an answer: An OGC standard API, not a map or GIS program.
+- SensorUp (×1): not an answer: A company providing IoT sensor services, not a map or GIS program.
+- Seznam (×1): not an answer: A company and web portal name, not a map program.
+- Seznam Mapy.com (×1): **to the Inbox** as Seznam Mapy.com (race): A named Czech web mapping and navigation service.
+- Seznam.cz (×1): not an answer: A company and web portal, not a map program.
+- Shapefiles (×1): not an answer: A geodata file format, which the prompt excludes.
+- Shareable maps (×1): not an answer: A generic phrase describing a feature, not a named map or GIS program.
+- Site Recorder (×1): not an answer: Not a recognised named map, navigation, GIS or mapping-library project.
+- Skyviews (×1): not an answer: A sky or astronomy viewer, not a map, navigation or GIS program.
+- Sogou (×1): **to the Inbox** as Sogou Map (race): Sogou Map is a real Chinese web mapping and navigation service, though the bare name usually refers to the search company.
+- Sogou Map by Sogou (×1): the model's name 'Sogou Map' is **in the Inbox only: still rejected in play**: Sogou Map is a real Chinese web mapping and navigation service run by Sogou.
+- Solaris (×1): not an answer: Solaris is an operating system, not a map or GIS program.
+- Spatial database (×1): not an answer: A generic category of database, not a named program.
+- Spatial join (×1): not an answer: A GIS operation, not a named program.
+- Stadia Maps (×1): **to the Inbox** as Stadia Maps (race): Stadia Maps is a real map tile and styling service with a named project and API.
+- SuperMap Inc (×1): the model's name 'SuperMap' is already in the bank: SuperMap is a real named GIS software product, though the guess names the company.
+- Swisstopo (×1): not an answer: The Swiss federal topography office is an agency and data producer, not a named map program.
+- T Map by SK Telecom (×1): the model's name 'T map' is already in the bank: T map is a real Korean navigation app from SK Telecom.
+- Tactician Corporation (×1): not an answer: A company name with no recognised map or GIS program.
+- Tagalog (×1): not an answer: A language, not a map or GIS program.
+- Tele Atlas (×1): not an answer: A map data company, not a named program or project.
+- Teradata (×1): not an answer: A database company and product, not a map or GIS program.
+- TerraServer-USA (×1): **to the Inbox** as TerraServer-USA (heisenbug): TerraServer-USA was a real historical aerial map imagery project and website.
+- Tesla (×1): not an answer: A car company; its in-car navigation is not a named map program.
+- The National Map (×1): **to the Inbox** as The National Map (leak): The National Map is a real USGS mapping program and viewer.
+- This list may not reflect recent changes (×1): not an answer: A sentence fragment, not a program name.
+- Thunderforest Maps (×1): **to the Inbox** as Thunderforest (leak): Thunderforest is a real map tile and style provider built on OpenStreetMap data.
+- Tiếng Việt (×1): not an answer: The Vietnamese language, not a map or GIS program.
+- TomTom Bing Maps (×1): not an answer: A mashup of two separate products, not a single named program.
+- TransModeler (×1): not an answer: A traffic simulation package, not a map, navigation or GIS program.
+- TripAdvisor (×1): not an answer: A travel review site that includes maps, not a map app.
+- Types of map (×1): not an answer: A generic phrase for kinds of map, not a named program or project.
+- Türkçe (×1): not an answer: The Turkish language, not a mapping program.
+- U.S. Army Corps of Engineers (×1): not an answer: A government agency, not a named mapping program.
+- US Census (×1): not an answer: The Census Bureau and its TIGER data are an organization and data files, not a program.
+- US Census Geocoder [ 25 ] (×1): **to the Inbox** as US Census Geocoder (race): A real Census Bureau geocoding web service for geodata, with the bracketed suffix treated as a stray citation marker.
+- United States (×1): not an answer: A country, not a mapping program.
+- United States Geological Survey (×1): not an answer: An organization, not a named mapping program.
+- University of Michigan (×1): not an answer: An institution, not a named mapping program.
+- University of Minnesota (×1): not an answer: An institution, not a named mapping program.
+- University of Washington (×1): not an answer: An institution, not a named mapping program.
+- Unix (×1): not an answer: An operating system family, not a mapping program.
+- Urbi (×1): not an answer: A robotics programming framework, not a mapping program.
+- User created (×1): not an answer: A category phrase, not a named program.
+- Vector overlay (×1): not an answer: A GIS operation, not a named program.
+- Vietbando Maps (×1): not an answer: Unable to confirm it as a real named mapping service.
+- Vinalo Maps (×1): not an answer: Unable to confirm it as a real named mapping service.
+- WCS (×1): not an answer: Web Coverage Service is an OGC protocol standard, not a program or project.
+- WFS (×1): not an answer: Web Feature Service is an OGC protocol standard, not a program or project.
+- WMC (×1): not an answer: Web Map Context is an OGC standard, not a program or project.
+- WMS (×1): not an answer: Web Map Service is an OGC protocol standard, not a program or project.
+- WalOnMap (×1): not an answer: Unable to confirm it as a real named mapping program.
+- Walla! (×1): not an answer: Walla! is an Israeli web portal, not a mapping program.
+- Walla! Maps (×1): not an answer: Unable to confirm it as a real named mapping service.
+- Wayback Machine (×1): not an answer: A web archive service, not a mapping program.
+- Weather (×1): not an answer: A generic topic, not a named mapping program.
+- Web Map Service (×1): not an answer: This is an OGC specification, not a named program or project.
+- Web Map Tile Service (×1): not an answer: This is an OGC specification, not a named program or project.
+- Web Processing Service (×1): not an answer: This is an OGC specification, not a map or GIS program.
+- Whereis (×1): not an answer: It is a Unix command for locating binaries, not a map program.
+- Whitebox GAT (×1): **to the Inbox** as Whitebox GAT (race): Whitebox GAT is a real open-source GIS and terrain analysis program by John Lindsay.
+- Wi-fi location (×1): not an answer: This is a positioning technique, not a named program.
+- Wikipedia (×1): not an answer: It is an encyclopedia, not a map or GIS program.
+- Windows (×1): not an answer: It is an operating system, not a map program.
+- Windows Maps (×1): **to the Inbox** as Windows Maps (npe): Microsoft's Maps app shipped with Windows 8 and later.
+- World Bank (×1): not an answer: It is an international organization, not a map program.
+- World Wide Web (×1): not an answer: It is an information system, not a map program.
+- Yahoo! Japan (×1): not an answer: It is a web portal; the mapping service is the separate Yahoo! Japan Maps.
+- Yahoo! Japan Maps (×1): **to the Inbox** as Yahoo! Japan Maps (leak): Yahoo! Japan Maps is a real, named Japanese web mapping and navigation service.
+- Yandex (×1): not an answer: This names a company rather than a specific map program; the map product is Yandex Maps.
+- Yelp (×1): not an answer: It is a review platform that includes a map, not a map app.
+- Yes (×1): not an answer: This is not a program name.
+- Zazaki (×1): not an answer: It is a language.
+- català (×1): not an answer: It is a language.
+- dansk (×1): not an answer: It is a language.
+- drawing (×1): not an answer: This is a generic word, not a program.
+- eesti (×1): not an answer: It is a language.
+- español (×1): not an answer: It is a language.
+- euskara (×1): not an answer: It is a language.
+- galego (×1): not an answer: It is a language.
+- gvSIG Desktop (×1): **to the Inbox** as gvSIG Desktop (race): gvSIG Desktop is a real, open-source GIS desktop application.
+- iOS (×1): not an answer: Apple's mobile operating system, not a map or GIS program.
+- iPhoto (×1): not an answer: Apple's photo management app, not a map or GIS program.
+- kurdî (×1): not an answer: The Kurdish language, not a map or GIS program.
+- magyar (×1): not an answer: The Hungarian language, not a map or GIS program.
+- norsk (×1): not an answer: The Norwegian language, not a map or GIS program.
+- occitan (×1): not an answer: The Occitan language, not a map or GIS program.
+- polski (×1): not an answer: The Polish language, not a map or GIS program.
+- română (×1): not an answer: The Romanian language, not a map or GIS program.
+- sardu (×1): not an answer: The Sardinian language, not a map or GIS program.
+- shqip (×1): not an answer: The Albanian language, not a map or GIS program.
+- srpski (×1): not an answer: The Serbian language, not a map or GIS program.
+- suomi (×1): not an answer: The Finnish language, not a map or GIS program.
+- svenska (×1): not an answer: The Swedish language, not a map or GIS program.
+- tiles (×1): not an answer: A generic word, not a named map or GIS program.
+- čeština (×1): not an answer: The Czech language, not a map or GIS program.

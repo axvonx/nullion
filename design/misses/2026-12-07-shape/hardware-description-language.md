@@ -1,0 +1,537 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## hardware-description-language · Name a hardware description language
+- ## Paper · ×1
+- ## Tutorial · ×1
+- ARMmbed DAPLink · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Adafruit Feather Board Specification · ×1
+- Advanced Design System · ×1
+- Aliaksei Chapyzhenka · ×1
+- All Features · ×1
+- Amaranth HDL · ×1
+- Annapolis Micro Systems · ×1
+- Asynchronous & Synchronous Reset Design Techniques · ×1
+- Asynchronous logic · ×1
+- Automating Bare-Metal Tests with PSS · ×1
+- Awesome resources for Hardware Description · ×1
+- Bare Hugo · ×1
+- Blog · ×1
+- Bluespec SystemVerilog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C++ SystemC · ×1
+- CC0-1.0 license · ×1
+- CHIPS Alliance Workshops and Meetings · ×1
+- CIRCT · ×1
+- CIRCT ksim · ×1
+- CONTRIBUTING.md · ×1
+- Cadence Design Systems · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Chisel/FIRRTL Hardware Compiler Framework · ×1
+- Chronologic Simulation · ×1
+- Circuit minimization · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Combinational logic · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Computer architecture · ×1
+- Computer hardware · ×1
+- Contact · ×1
+- Contributing · ×1
+- Cooperating Validity Checker · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Coroutine Co-simulation Test Bench · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DFHDL · ×1
+- Data I/O Corporation · ×1
+- Declarative Programming and Multi-Core Tests · ×1
+- Design and verification · ×1
+- Design rule checking · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Device Firmware Upgrade Utilities · ×1
+- Digilent PMOD Interface Specification · ×1
+- Digital audio radio · ×1
+- Digital electronics · ×1
+- Digital photography · ×1
+- Digital telephone · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- EDA playground · ×1
+- EPFL Logic Synthesis Libraries · ×1
+- Electronic Design Automation Abstraction · ×1
+- Electronic circuit · ×1
+- Electronic literature · ×1
+- Emitter-coupled logic · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- F4PGA · ×1
+- FASM · ×1
+- FPGA Logic block · ×1
+- FPGA-Litecoin-Miner · ×1
+- FPGACPU.CA · ×1
+- Financial services · ×1
+- Finite-state machine · ×1
+- Fork 112 · ×1
+- Fork 2 · ×1
+- Fork 4 · ×1
+- Formal verification · ×1
+- Four-valued logic · ×1
+- Functional verification · ×1
+- GDS3D · ×1
+- GHDL · ×1
+- Generic Array Logic · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- HDL Checker · ×1
+- HWT · ×1
+- Hardware Join Java · ×1
+- Hardware acceleration · ×1
+- Hardware description · ×1
+- Hardware emulation · ×1
+- Haskell concat Haskell to hardware · ×1
+- Healthcare · ×1
+- Hierarchical Asynchronous Circuit Kompiler Toolkit · ×1
+- High-level synthesis · ×1
+- Highly Agile Masks Made Effortlessly from RTL · ×1
+- IEEE Std 1076-2000 · ×1
+- IEEE Std 1364-2001 · ×1
+- IEEE Std 1666-2011 · ×1
+- IRSIM · ×1
+- Icarus Verilog · ×1
+- In use · ×1
+- Insights · ×1
+- Integrated circuit · ×1
+- Integrations · ×1
+- Intel Quartus Prime · ×1
+- Intellectual property · ×1
+- Interacting with Devices via PSS Registers · ×1
+- IntroToSpartanFPGABook · ×1
+- Issues 1 · ×1
+- Issues 2 · ×1
+- Java jhdl ..2006 · ×1
+- JavaScript reqack · ×1
+- Keysight Technologies · ×1
+- LICENCE · ×1
+- LICENSE · ×1
+- LLHD · ×1
+- Languages and formats · ×1
+- LibreCores CI · ×1
+- List of EDA companies · ×1
+- List of HDL simulators · ×1
+- Logic simulation · ×1
+- Low Level Hardware Description · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Matthew Ballance · ×1
+- Microchip Technology · ×1
+- Modeling DMA Test Scenarios with PSS · ×1
+- Modeling language · ×1
+- NVC · ×1
+- Name · ×1
+- National Instruments · ×1
+- Nios II · ×1
+- No longer in common use · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- ORD · ×1
+- Opal Kelly SYZYGY Interface Specification · ×1
+- Open Logic · ×1
+- Open Source Design Automation · ×1
+- Open Source VHDL Verification Methodology · ×1
+- OpenROAD Project · ×1
+- PSHDL · ×1
+- PSS 2.1 LRM · ×1
+- PSS Concurrency and Resources · ×1
+- PSS CookBook · ×1
+- PSS Fundamentals · ×1
+- PSS Memory Management Fundamentals · ×1
+- PSSTools Org · ×1
+- Paper · ×1
+- Parallel Programming for FPGAs · ×1
+- Partners · ×1
+- Pile of Cores Library · ×1
+- Power ISA Libre-SOC · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Princeton Reconfigurable Gate Array · ×1
+- Printed circuit board · ×1
+- Printed electronics · ×1
+- Privacy · ×1
+- Programmable logic · ×1
+- Programming language · ×1
+- Project Apicula · ×1
+- Project Bureau · ×1
+- Project Oxide · ×1
+- Project Trellis · ×1
+- Project U-Ray · ×1
+- Project X-Ray · ×1
+- Projects · ×1
+- Proprietary software · ×1
+- Proteus Design Suite · ×1
+- Pull requests · ×1
+- Pull requests 1 · ×1
+- Pull requests 4 · ×1
+- PyCoRAM · ×1
+- PyMTL 3 · ×1
+- Pyverilog · ×1
+- Pyverilog-toolbox · ×1
+- Quick Ref Guide · ×1
+- README · ×1
+- README.md · ×1
+- RHDL · ×1
+- ROHD · ×1
+- Readme · ×1
+- Register-transfer level · ×1
+- Relating Actions with Dataflow · ×1
+- Relating Actions with Dataflow Part2 -- Parallelism · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby RHDL · ×1
+- Rust Filament · ×1
+- SLAC Ultimate RTL Framework · ×1
+- Scala chisel · ×1
+- Schematic capture · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Semiconductor IP core · ×1
+- Sequential logic · ×1
+- Sign up · ×1
+- Silicon compiler · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Soft microprocessor · ×1
+- Specification language · ×1
+- Star 1.2k · ×1
+- Star 40 · ×1
+- Star 77 · ×1
+- Startups · ×1
+- Static timing analysis · ×1
+- Status · ×1
+- Super Prove · ×1
+- Support Customer support · ×1
+- Synchronous logic · ×1
+- SystemC standards IEEE Std 1666-2011 · ×1
+- SystemRDL Compiler · ×1
+- SystemVerilog 3.1a · ×1
+- SystemVerilog DPI · ×1
+- Tags · ×1
+- Taxi Transport Library · ×1
+- Tensor Processing Unit · ×1
+- Terms · ×1
+- Texas Instruments · ×1
+- Tim’s Open FPGA Expansion · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tutorial · ×1
+- Universal Hardware Data Model · ×1
+- Universal VHDL Verification Methodology · ×1
+- VASG Packages · ×1
+- VHDL standards IEEE Std 1076-2000 · ×1
+- VHDL-Implementation · ×1
+- VHDL-Toolkit · ×1
+- VLSIR · ×1
+- Verilog Verilator Verilog to C++ transpiler · ×1
+- Verilog simulators · ×1
+- Verilog to Routing · ×1
+- Verilog-Books · ×1
+- Verilog-Implementation · ×1
+- Verilog-Toolkit · ×1
+- Versatile Place and Route · ×1
+- View all files · ×1
+- Visual Debug · ×1
+- Why GitHub · ×1
+- Writing Testbenches using SystemVerilog · ×1
+- XLS · ×1
+- XSCHEM · ×1
+- Yices 2 · ×1
+- Yosys Open SYnthesis Suite · ×1
+- Z3 · ×1
+- adders · ×1
+- adding citations to reliable sources · ×1
+- amiga2000-gfxcard · ×1
+- application software · ×1
+- application-specific integrated circuits · ×1
+- architecture exploration · ×1
+- assembly languages · ×1
+- atopile · ×1
+- awesome-fpga-programming · ×1
+- black boxes · ×1
+- books · ×1
+- category · ×1
+- chisel/firrtl essent · ×1
+- cinematography · ×1
+- citation needed · ×1
+- class libraries · ×1
+- clock edges · ×1
+- combinatorylogic/soc · ×1
+- computer engineering · ×1
+- computer language · ×1
+- computer-aided design · ×1
+- concurrency · ×1
+- concurrent programming · ×1
+- control flow · ×1
+- dataflow · ×1
+- design verification · ×1
+- digital hardware · ×1
+- digital logic · ×1
+- electronic circuits · ×1
+- electronic design automation · ×1
+- emanueledelsozzo · ×1
+- embedded system · ×1
+- emitter-coupled logic · ×1
+- executable · ×1
+- field-programmable gate arrays · ×1
+- finite-state machines · ×1
+- flip-flops · ×1
+- flowchart · ×1
+- formal · ×1
+- formal verification · ×1
+- functional specification · ×1
+- gate array · ×1
+- gem5 · ×1
+- general-purpose programming languages · ×1
+- ghdl-yosys-plugin · ×1
+- gplgpu · ×1
+- graphical user interfaces · ×1
+- hardware design · ×1
+- hardware-description-language · ×1
+- help improve it · ×1
+- high-level synthesis · ×1
+- http://darkroom-lang.org · ×1
+- http://dx.doi.org/10.13140/2.1.1680.9760 · ×1
+- http://hls-labsticc.univ-ubs.fr/ · ×1
+- http://mcl.csa.iisc.ernet.in/polymage.html · ×1
+- http://p4fpga.github.io · ×1
+- http://roccc.cs.ucr.edu/ · ×1
+- http://spiral.net/index.html · ×1
+- http://wiki.bluespec.com · ×1
+- http://www.lift-project.org · ×1
+- https://anydsl.github.io · ×1
+- https://bitbucket.org/raghup17/dhdl/src/master/ · ×1
+- https://bitbucket.org/udayb/polymage/src/master/ · ×1
+- https://calyxir.org · ×1
+- https://clash-lang.org · ×1
+- https://dfianthdl.github.io · ×1
+- https://docs.xilinx.com/v/u/en-US/ug1416-vitis-documentation · ×1
+- https://doi.org/10.1007/978-1-4020-8588-8_3 · ×1
+- https://doi.org/10.1007/978-1-4020-8588-8_9 · ×1
+- https://doi.org/10.1007/978-3-319-16214-0_42 · ×1
+- https://doi.org/10.1016/j.sysarc.2019.08.001 · ×1
+- https://doi.org/10.1109/92.820756 · ×1
+- https://doi.org/10.1109/ASAP.2018.8445108 · ×1
+- https://doi.org/10.1109/DSD.2010.21 · ×1
+- https://doi.org/10.1109/FCCM.2008.46 · ×1
+- https://doi.org/10.1109/FCCM.2010.28 · ×1
+- https://doi.org/10.1109/FCCM.2016.46 · ×1
+- https://doi.org/10.1109/FPGA.1998.707895 · ×1
+- https://doi.org/10.1109/FPL.2012.6339221 · ×1
+- https://doi.org/10.1109/FPL.2012.6339272 · ×1
+- https://doi.org/10.1109/FPL.2013.6645550 · ×1
+- https://doi.org/10.1109/FPL.2014.6927454 · ×1
+- https://doi.org/10.1109/ICBIR.2018.8391195 · ×1
+- https://doi.org/10.1109/ICCAD.2017.8203894 · ×1
+- https://doi.org/10.1109/ICCD.2017.75 · ×1
+- https://doi.org/10.1109/ICCD.2017.91 · ×1
+- https://doi.org/10.1109/ISCA.2016.20 · ×1
+- https://doi.org/10.1109/JPROC.2018.2873289 · ×1
+- https://doi.org/10.1109/MCSoC.2013.38 · ×1
+- https://doi.org/10.1109/MEMCOD.2004.1459818 · ×1
+- https://doi.org/10.1109/MICRO.2014.50 · ×1
+- https://doi.org/10.1109/MICRO.2018.00028 · ×1
+- https://doi.org/10.1109/TCAD.2020.3012172 · ×1
+- https://doi.org/10.1109/TPDS.2015.2394802 · ×1
+- https://doi.org/10.1109/VLSI-DAT.2017.7939656 · ×1
+- https://doi.org/10.1145/1950413.1950423 · ×1
+- https://doi.org/10.1145/2159542.2159547 · ×1
+- https://doi.org/10.1145/2228360.2228472 · ×1
+- https://doi.org/10.1145/2228360.2228584 · ×1
+- https://doi.org/10.1145/2514740 · ×1
+- https://doi.org/10.1145/2601097.2601174 · ×1
+- https://doi.org/10.1145/2656075.2656081 · ×1
+- https://doi.org/10.1145/2872362.2872415 · ×1
+- https://doi.org/10.1145/2897824.2925892 · ×1
+- https://doi.org/10.1145/2967938.2967969 · ×1
+- https://doi.org/10.1145/3050220.3050234 · ×1
+- https://doi.org/10.1145/3107953 · ×1
+- https://doi.org/10.1145/3174243.3174250 · ×1
+- https://doi.org/10.1145/3174243.3174264 · ×1
+- https://doi.org/10.1145/3174243.3174270 · ×1
+- https://doi.org/10.1145/3180481 · ×1
+- https://doi.org/10.1145/3192366.3192379 · ×1
+- https://doi.org/10.1145/3289602.3293910 · ×1
+- https://doi.org/10.1145/3315454.3329957 · ×1
+- https://doi.org/10.1145/3373087.3375320 · ×1
+- https://doi.org/10.1145/3373087.3375391 · ×1
+- https://doi.org/10.1145/3373271.3373274 · ×1
+- https://doi.org/10.1145/3385412.3385965 · ×1
+- https://doi.org/10.1145/3400302.3415644 · ×1
+- https://doi.org/10.1145/3445814.3446712 · ×1
+- https://doi.org/10.1145/3477053 · ×1
+- https://doi.org/10.1145/3532989 · ×1
+- https://doi.org/10.23919/FPL.2017.8056858 · ×1
+- https://doi.org/10.23919/FPL.2017.8056860 · ×1
+- https://doi.org/10.5446/43800 · ×1
+- https://dspace.mit.edu/handle/1721.1/41543 · ×1
+- https://dynamatic.epfl.ch · ×1
+- https://github.com/AnyDSL/anyhls · ×1
+- https://github.com/B-Lang-org/bsc · ×1
+- https://github.com/DFiantHDL/DFiant · ×1
+- https://github.com/IntelLabs/t2sp · ×1
+- https://github.com/Lombiq/Hastlayer-SDK · ×1
+- https://github.com/PyHDI/Pyverilog · ×1
+- https://github.com/SpinalHDL/SpinalHDL · ×1
+- https://github.com/TL-X-org · ×1
+- https://github.com/UCLA-VAST/heterohalide · ×1
+- https://github.com/UCSBarchlab/PyRTL · ×1
+- https://github.com/VeriScala/VeriScala · ×1
+- https://github.com/chipsalliance/chisel3 · ×1
+- https://github.com/civol/HDLRuby · ×1
+- https://github.com/clash-lang/clash-compiler · ×1
+- https://github.com/conal/talk-2015-haskell-to-hardware · ×1
+- https://github.com/cornell-zhang/heterocl · ×1
+- https://github.com/cucapra/calyx · ×1
+- https://github.com/engjefersonsantiago/P4HLS · ×1
+- https://github.com/ferrandi/PandA-bambu · ×1
+- https://github.com/google/xls/ · ×1
+- https://github.com/hipacc/hipacc-fpga · ×1
+- https://github.com/jameshegarty/darkroom · ×1
+- https://github.com/jameshegarty/rigel · ×1
+- https://github.com/jingpu/Halide-HLS · ×1
+- https://github.com/lana555/dynamatic · ×1
+- https://github.com/lift-project/lift · ×1
+- https://github.com/lssfau/ExaStencils · ×1
+- https://github.com/nxt4hll/roccc-2.0 · ×1
+- https://github.com/p4fpga/p4fpga · ×1
+- https://github.com/pymtl/pymtl3 · ×1
+- https://github.com/robstewart57/ripl · ×1
+- https://github.com/sfu-arch/tapas · ×1
+- https://github.com/stanford-ppl/spatial · ×1
+- https://github.com/utwente-fmt · ×1
+- https://github.com/wincle626/HLS_Legup · ×1
+- https://github.com/wnew/phdl · ×1
+- https://google.github.io/xls/ · ×1
+- https://hastlayer.com · ×1
+- https://heterocl.csl.cornell.edu · ×1
+- https://hipacc-lang.org/install.html · ×1
+- https://panda.dei.polimi.it/?page_id=31 · ×1
+- https://pymtl.github.io · ×1
+- https://robstewart57.github.io/ripl/ · ×1
+- https://rubygems.org/gems/HDLRuby/versions/2.5.0 · ×1
+- https://sourceforge.net/projects/myhdl/ · ×1
+- https://spatial-lang.org · ×1
+- https://spinalhdl.github.io/SpinalDoc-RTD/master/index.html · ×1
+- https://ucsbarchlab.github.io/PyRTL/ · ×1
+- https://web.archive.org/web/20061205060548/http://jhdl.org/ · ×1
+- https://www.chisel-lang.org · ×1
+- https://www.cl.cam.ac.uk/~djg11/kiwi/ · ×1
+- https://www.exastencils.fau.de · ×1
+- https://www.legupcomputing.com/ · ×1
+- https://www.linuxjournal.com/article/7542 · ×1
+- https://www.mathworks.com/products/hdl-coder.html · ×1
+- https://www.maxeler.com/products/software/maxcompiler/ · ×1
+- https://www.mentor.com/hls-lp/catapult-high-level-synthesis/ · ×1
+- https://www.nec.com/en/global/prod/cwb/index.html · ×1
+- https://www.redwoodeda.com/tl-verilog · ×1
+- https://www.xilinx.com/products/design-tools/vitis.html · ×1
+- improve it · ×1
+- improve this article · ×1
+- initialism · ×1
+- input/output · ×1
+- inputs and the outputs · ×1
+- integrated circuit · ×1
+- jargon · ×1
+- language · ×1
+- logic gate · ×1
+- logic gates · ×1
+- logic simulator · ×1
+- logic synthesis · ×1
+- logic synthesis tool · ×1
+- macro · ×1
+- make it understandable to non-experts · ×1
+- microprocessor · ×1
+- microprocessors · ×1
+- mixed-signal circuit · ×1
+- modeling languages · ×1
+- more citations · ×1
+- netlist · ×1
+- news · ×1
+- newspapers · ×1
+- nvc · ×1
+- object-oriented programming · ×1
+- oh · ×1
+- pipelines · ×1
+- placed and routed · ×1
+- placement and routing · ×1
+- ports · ×1
+- printed circuit board · ×1
+- procedural · ×1
+- programmable logic devices · ×1
+- programming language · ×1
+- programming languages · ×1
+- radio · ×1
+- reconfigurable systems · ×1
+- register transfer level · ×1
+- register-transfer level · ×1
+- removed · ×1
+- schematic · ×1
+- scholar · ×1
+- semantics · ×1
+- set of masks · ×1
+- shared memory · ×1
+- shorted · ×1
+- simulation · ×1
+- software development · ×1
+- software engineers · ×1
+- solution space · ×1
+- source code · ×1
+- space-invaders-vhdl · ×1
+- specification languages · ×1
+- standard cell · ×1
+- syntax · ×1
+- synthesis · ×1
+- synthesizer · ×1
+- talk page · ×1
+- television · ×1
+- test bench · ×1
+- test cases · ×1
+- transactions · ×1
+- transistors · ×1
+- transistor–transistor logic · ×1
+- user manual · ×1
+- verilog-ethernet · ×1
+- very-large-scale integration · ×1
+- vtr-verilog-to-routing · ×1
+- vunit · ×1
+- when? · ×1
+- why? · ×1
+- x86 · ×1
+

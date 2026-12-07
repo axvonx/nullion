@@ -1,0 +1,634 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## character-encoding · Name a character encoding
+- 8-bit Greek · ×1
+- 8-bit Turkish · ×1
+- ABC 800 · ×1
+- ADOS · ×1
+- AIX · ×1
+- API · ×1
+- ASCII ISO/IEC 646 · ×1
+- ASMO 449+ · ×1
+- AST Premium Exec DOS 5.0 · ×1
+- Abandoned parts -12 · ×1
+- About · ×1
+- Acknowledgments · ×1
+- Acorn RISC OS · ×1
+- Adaptations Welsh · ×1
+- Adobe · ×1
+- Adobe Standard · ×1
+- Adobe Symbols · ×1
+- AllowShared · ×1
+- Alternative code page · ×1
+- Amstrad CPC · ×1
+- Append · ×1
+- Apple · ×1
+- Apple I character set · ×1
+- Apple II · ×1
+- Approved parts -1 · ×1
+- Arabic · ×1
+- Archive · ×1
+- Armenian · ×1
+- ArrayBuffer · ×1
+- Assert · ×1
+- BIOS · ×1
+- BSCII · ×1
+- Baltic · ×1
+- Bangladesh Standard Code for Information Interchange · ×1
+- Barents Cyrillic · ×1
+- Baudot and Murray · ×1
+- Bibliographic use · ×1
+- Big5hk · ×1
+- Box-drawing characters · ×1
+- Braille · ×1
+- Bulgarian · ×1
+- C0 and C1 control codes · ×1
+- C0 and C1 control codes ISO/IEC 6429 · ×1
+- CCCII/EACC · ×1
+- CCIT 2 · ×1
+- CCITT 2 · ×1
+- CCITT T.61 · ×1
+- CCSID · ×1
+- CCSID IBM's official "code page" definitions and assignments · ×1
+- CDC · ×1
+- CER-GS · ×1
+- CJK · ×1
+- CP 1009 · ×1
+- CP/M+ · ×1
+- CROSCII · ×1
+- CSV · ×1
+- CSX Indic · ×1
+- CSX+ Indic · ×1
+- Calculator character sets · ×1
+- Canadian French · ×1
+- Caret notation · ×1
+- Casio calculators · ×1
+- Category:Character encoding · ×1
+- Celtic · ×1
+- Central Europe · ×1
+- Central European · ×1
+- Character Encodings/Code Tables · ×1
+- Character Sets And Code Pages At The Push Of A Button · ×1
+- Character encoding · ×1
+- Character encoding § Terminology · ×1
+- Character encodings · ×1
+- Character encodings in HTML · ×1
+- Character sets · ×1
+- Charset detection · ×1
+- Chinese · ×1
+- Chinese character encodings · ×1
+- Classic Mac OS character encodings · ×1
+- Cluff–Foster–Idelson code · ×1
+- Code page 10081 · ×1
+- Code page 10082 · ×1
+- Code page 1038 · ×1
+- Code page 1050 · ×1
+- Code page 1051 · ×1
+- Code page 1090 · ×1
+- Code page 1093 · ×1
+- Code page 1100 · ×1
+- Code page 1114 · ×1
+- Code page 1167 · ×1
+- Code page 1168 · ×1
+- Code page 1200 · ×1
+- Code page 12000 · ×1
+- Code page 1201 · ×1
+- Code page 1275 · ×1
+- Code page 1276 · ×1
+- Code page 20105 · ×1
+- Code page 20106 · ×1
+- Code page 20261 · ×1
+- Code page 20269 · ×1
+- Code page 20866 · ×1
+- Code page 21866 · ×1
+- Code page 353 · ×1
+- Code page 354 · ×1
+- Code page 355 · ×1
+- Code page 357 · ×1
+- Code page 358 · ×1
+- Code page 359 · ×1
+- Code page 360 · ×1
+- Code page 500 · ×1
+- Code page 57344 · ×1
+- Code page 61439 · ×1
+- Code page 65280 · ×1
+- Code page 65533 · ×1
+- Code page 878 · ×1
+- Code page 932 · ×1
+- Code pages · ×1
+- Comparison of Unicode encodings · ×1
+- Compucolor 8001 · ×1
+- Compucolor II · ×1
+- Control character · ×1
+- Convert · ×1
+- Cork · ×1
+- Croatian · ×1
+- Cyrillic · ×1
+- Cyrillic + French · ×1
+- Cyrillic + German · ×1
+- Czech · ×1
+- DBCS · ×1
+- DEC · ×1
+- DEC MCS / NRCS · ×1
+- DEC terminals · ×1
+- DIN 91379 · ×1
+- DOMString · ×1
+- DOS · ×1
+- DOS code pages · ×1
+- Danish · ×1
+- Devanagari · ×1
+- Digital encoding of APL symbols ISO-IR-68 · ×1
+- Domains · ×1
+- Dutch · ×1
+- EBCDIC code pages · ×1
+- ECMA-1 · ×1
+- ECMA-121 · ×1
+- ECMA-6 · ×1
+- ECMA-94 · ×1
+- ELOT 928 · ×1
+- EPROMs · ×1
+- Early telecommunication · ×1
+- Encodings of Asian languages · ×1
+- End-of-queue · ×1
+- Enqueue · ×1
+- Estonian · ×1
+- Extended Latin-8 · ×1
+- FOCAL · ×1
+- Farsi · ×1
+- Finnish · ×1
+- French · ×1
+- French Canadian · ×1
+- GB 12052 · ×1
+- GCCS · ×1
+- GEM · ×1
+- GOST 13052 · ×1
+- Gaelic · ×1
+- Galaksija · ×1
+- Georgian · ×1
+- Google · ×1
+- Government Chinese Character Set · ×1
+- Greek · ×1
+- Gujarati · ×1
+- Gurmukhi · ×1
+- HDOS · ×1
+- HKSCS-1999 · ×1
+- HKSCS-2004 · ×1
+- HP · ×1
+- HP FOCAL · ×1
+- HP RPL · ×1
+- HP Roman Extension · ×1
+- HP-UX · ×1
+- HTML · ×1
+- Han unification · ×1
+- Hardware code page · ×1
+- Hebrew · ×1
+- Hewlett-Packard · ×1
+- Hungarian · ×1
+- IBM · ×1
+- IBM AIX · ×1
+- IBM AIX code pages · ×1
+- IBM CDRA · ×1
+- IBM CDRA glossary · ×1
+- IBM Character Data Representation Architecture · ×1
+- IBM PC · ×1
+- IBM code pages · ×1
+- IBM code pages at the Wayback Machine · ×1
+- IBM code pages by encoding scheme · ×1
+- IBM/ICU Charset Information · ×1
+- ICANN · ×1
+- ID · ×1
+- INIS 7-bit · ×1
+- IRA · ×1
+- IRV · ×1
+- ISO 10585 · ×1
+- ISO 6429 · ×1
+- ISO-8859-12 · ×1
+- ISO-8859-6-E · ×1
+- ISO-8859-6-I · ×1
+- ISO-8859-8-E · ×1
+- ISO-8859-8-I · ×1
+- ISO-IR · ×1
+- ISO/IEC 10646 · ×1
+- ISO/IEC 6429 · ×1
+- ISO/IEC TR 15285:1998 · ×1
+- ITA3 · ×1
+- ITU T.101 · ×1
+- ITU T.51 · ×1
+- Iceland · ×1
+- Icelandic · ×1
+- International Alphabet No. 5 · ×1
+- International Reference Alphabet · ×1
+- International Telegraph Alphabet No. 1 · ×1
+- International Telegraph Alphabet No. 2 · ×1
+- International Telegraph Alphabet No. 3 · ×1
+- Internet Assigned Numbers Authority · ×1
+- Internet Explorer · ×1
+- Inuit · ×1
+- Iran System · ×1
+- Iran System encoding standard · ×1
+- JUS I.B1.002 · ×1
+- JUS I.B1.003 · ×1
+- JUS I.B1.004 · ×1
+- Japanese · ×1
+- Japanese language in EBCDIC · ×1
+- KOI KOI8-R · ×1
+- KOI-8 Cyrillic · ×1
+- KPS 9566 · ×1
+- KS X 1001 · ×1
+- KS X 1002 · ×1
+- Kamenický · ×1
+- Keld&keldix.com · ×1
+- Keyboard · ×1
+- Korean · ×1
+- Latin · ×1
+- List of information system character sets · ×1
+- List of writing systems · ×1
+- MARC-8 ANSEL · ×1
+- MICR code · ×1
+- MS-DOS · ×1
+- MSDN · ×1
+- MSX · ×1
+- Macintosh Central Europe · ×1
+- Macintosh Cyrillic · ×1
+- Mazovia · ×1
+- Mazovia encoding · ×1
+- Microsoft · ×1
+- Microsoft Code Page Identifiers · ×1
+- Microsoft Windows · ×1
+- Mojibake · ×1
+- Morse Non-Latin · ×1
+- Morse prosigns · ×1
+- Multinational · ×1
+- NEC APC · ×1
+- Name · ×1
+- National Replacement · ×1
+- National standards · ×1
+- NeXT · ×1
+- Needle · ×1
+- NewObject · ×1
+- News · ×1
+- Non-Latin · ×1
+- Norwegian · ×1
+- Norwegian and Danish · ×1
+- Numbers · ×1
+- OS/2 · ×1
+- Ogham · ×1
+- Oracle · ×1
+- Oracle Corporation · ×1
+- Other · ×1
+- PC DOS · ×1
+- Performance · ×1
+- Persian language · ×1
+- Platform specific · ×1
+- Polish · ×1
+- Polytonic Greek · ×1
+- Portuguese · ×1
+- PostScript Latin 1 · ×1
+- PostScript Standard · ×1
+- Printer Command Language · ×1
+- Private Use Area · ×1
+- Proposed but not approved KOI-8 Cyrillic · ×1
+- Protocols · ×1
+- Push · ×1
+- RFC 1345 · ×1
+- RFC 1428 · ×1
+- RFC 1456 · ×1
+- RFC 1468 · ×1
+- RFC 1489 · ×1
+- RFC 1554 · ×1
+- RFC 1556 · ×1
+- RFC 1557 · ×1
+- RFC 1641 · ×1
+- RFC 1642 · ×1
+- RFC 1815 · ×1
+- RFC 1842 · ×1
+- RFC 1843 · ×1
+- RFC 1922 · ×1
+- RFC 1947 · ×1
+- RFC 2046 · ×1
+- RFC 2237 · ×1
+- RFC 2278 · ×1
+- RFC 2319 · ×1
+- RFC 2781 · ×1
+- RFC 2978 · ×1
+- RFC 3629 · ×1
+- RFC 3808 · ×1
+- RPL · ×1
+- RUSCII · ×1
+- RangeError · ×1
+- ReadableStream · ×1
+- Related topics · ×1
+- Remove · ×1
+- Restore · ×1
+- Roman · ×1
+- Romanian · ×1
+- SAM Coupé · ×1
+- SAP · ×1
+- SBCS · ×1
+- SEASCII · ×1
+- SHARE · ×1
+- SQUOZE · ×1
+- Sakhr Software · ×1
+- Sega SC-3000 · ×1
+- Serbo-Croatian · ×1
+- Sharp MZ · ×1
+- Sharp calculators · ×1
+- Simplified Chinese · ×1
+- Sinclair QL · ×1
+- Slovak · ×1
+- Slovenian · ×1
+- Spanish · ×1
+- Special Graphics · ×1
+- Stanford/ITS · ×1
+- Swedish · ×1
+- Swiss · ×1
+- Symbol · ×1
+- Symbol Set 0D · ×1
+- Symbol Set 0F · ×1
+- Symbol Set 0G · ×1
+- Symbol Set 0I · ×1
+- Symbol Set 0K · ×1
+- Symbol Set 0M · ×1
+- Symbol Set 0S · ×1
+- Symbol Set 0T · ×1
+- Symbol Set 0U · ×1
+- Symbol Set 0V · ×1
+- Symbol Set 10T · ×1
+- Symbol Set 11N · ×1
+- Symbol Set 12N · ×1
+- Symbol Set 13J · ×1
+- Symbol Set 13R · ×1
+- Symbol Set 14J · ×1
+- Symbol Set 14L · ×1
+- Symbol Set 18K — · ×1
+- Symbol Set 18N · ×1
+- Symbol Set 18T — · ×1
+- Symbol Set 19C — · ×1
+- Symbol Set 19K — · ×1
+- Symbol Set 19M · ×1
+- Symbol Set 1D · ×1
+- Symbol Set 1E · ×1
+- Symbol Set 1F · ×1
+- Symbol Set 1G · ×1
+- Symbol Set 1K · ×1
+- Symbol Set 1S · ×1
+- Symbol Set 1T · ×1
+- Symbol Set 2K · ×1
+- Symbol Set 2N · ×1
+- Symbol Set 2S · ×1
+- Symbol Set 2U · ×1
+- Symbol Set 3N · ×1
+- Symbol Set 3S · ×1
+- Symbol Set 4N · ×1
+- Symbol Set 4S · ×1
+- Symbol Set 4U · ×1
+- Symbol Set 5N · ×1
+- Symbol Set 5S · ×1
+- Symbol Set 6J · ×1
+- Symbol Set 6M · ×1
+- Symbol Set 6N · ×1
+- Symbol Set 6S · ×1
+- Symbol Set 7H · ×1
+- Symbol Set 7J · ×1
+- Symbol Set 7S · ×1
+- Symbol Set 8E · ×1
+- Symbol Set 8H · ×1
+- Symbol Set 8I · ×1
+- Symbol Set 8K · ×1
+- Symbol Set 8L · ×1
+- Symbol Set 8M · ×1
+- Symbol Set 8R · ×1
+- Symbol Set 8S · ×1
+- Symbol Set 8T · ×1
+- Symbol Set 8V · ×1
+- Symbol Set 9J · ×1
+- Symbol Set 9K · ×1
+- Symbol Set 9L · ×1
+- Symbol Set 9N · ×1
+- Symbol Set 9U · ×1
+- Sámi · ×1
+- TI calculators · ×1
+- TRS-80 · ×1
+- TXT · ×1
+- TeX · ×1
+- TeX typesetting · ×1
+- Technical · ×1
+- Telegraph code · ×1
+- Telegraph code Needle · ×1
+- Teletex · ×1
+- Teletex and Videotex / Teletext T.51/ISO/IEC 6937 · ×1
+- Teletext · ×1
+- TextDecoder · ×1
+- TextEncoder · ×1
+- Thai · ×1
+- This list may not reflect recent changes · ×1
+- Throw · ×1
+- Torsten Mohrin's list · ×1
+- Traditional Chinese · ×1
+- Transcode · ×1
+- TransformStream · ×1
+- Turkic Cyrillic · ×1
+- Turkish · ×1
+- TypeError · ×1
+- UCS-PUP15 · ×1
+- UCS-PUP16 · ×1
+- USVString · ×1
+- UTF-16BE/LE · ×1
+- Uint32Array · ×1
+- Uint8Array · ×1
+- Ukrainian · ×1
+- Ukrainian Cyrillic · ×1
+- Unicode Technical Report #17 · ×1
+- Unicode control · ×1
+- United Kingdom · ×1
+- Urdu · ×1
+- VGA-compatible · ×1
+- VT100 · ×1
+- VTx · ×1
+- Variable-length encoding · ×1
+- Videotex · ×1
+- Vietnamese · ×1
+- W3C · ×1
+- Wabun/Kana · ×1
+- Wayback Machine · ×1
+- Welsh · ×1
+- Western · ×1
+- Whitespace characters · ×1
+- Windows · ×1
+- Windows Glyph List 4 · ×1
+- Windows code page · ×1
+- Windows code pages · ×1
+- World System Teletext background · ×1
+- Write · ×1
+- XML · ×1
+- ZX Spectrum · ×1
+- ZX80 · ×1
+- ZX81 · ×1
+- aliases.py · ×1
+- append · ×1
+- back slash · ×1
+- below · ×1
+- boolean · ×1
+- break · ×1
+- byte · ×1
+- bytes · ×1
+- bytes.decode · ×1
+- bz2.compress · ×1
+- bz2.decompress · ×1
+- bz2_codec · ×1
+- chunks · ×1
+- code page 1050 · ×1
+- code page 1051 · ×1
+- code page 1052 · ×1
+- code page 1055 · ×1
+- code page 1056 · ×1
+- code page 1058 · ×1
+- code page 1118 · ×1
+- code page 1119 · ×1
+- code page 1250 · ×1
+- code page 1251 · ×1
+- code page 1252 · ×1
+- code page 1253 · ×1
+- code page 1254 · ×1
+- code page 1256 · ×1
+- code page 1257 · ×1
+- code page 737 · ×1
+- code page 772 · ×1
+- code page 774 · ×1
+- code page 858 · ×1
+- code page 861 · ×1
+- code page 862 · ×1
+- code page 863 · ×1
+- code page 864 · ×1
+- code page 865 · ×1
+- code page 866 · ×1
+- code page 869 · ×1
+- code points · ×1
+- codecs · ×1
+- codecs.decode · ×1
+- codecs.encode · ×1
+- codecs.lookup · ×1
+- constructor · ×1
+- contain · ×1
+- contains · ×1
+- continue · ×1
+- convert · ×1
+- converting · ×1
+- creating · ×1
+- decode · ×1
+- decoder · ×1
+- decoders · ×1
+- destination · ×1
+- dictionary · ×1
+- display adapter · ×1
+- encode · ×1
+- encodeInto · ×1
+- encoder · ×1
+- encoders · ×1
+- encoding · ×1
+- encodings · ×1
+- encodings.idna · ×1
+- encodings.json · ×1
+- encodings.mbcs · ×1
+- end-of-queue · ×1
+- enqueue · ×1
+- error · ×1
+- errors · ×1
+- escape · ×1
+- euro sign · ×1
+- fatal · ×1
+- finished · ×1
+- flushAlgorithm · ×1
+- ftplib · ×1
+- generator · ×1
+- getstate · ×1
+- handler · ×1
+- hex_codec · ×1
+- http.client · ×1
+- idna · ×1
+- ignore · ×1
+- ignoreBOM · ×1
+- ignore_errors · ×1
+- index-big5.txt · ×1
+- indexes · ×1
+- indexes.json · ×1
+- input · ×1
+- insert · ×1
+- io · ×1
+- item · ×1
+- items · ×1
+- iterencode · ×1
+- katakana · ×1
+- label · ×1
+- labels · ×1
+- list · ×1
+- lists · ×1
+- lookup · ×1
+- mbcs · ×1
+- name · ×1
+- namereplace · ×1
+- names · ×1
+- new · ×1
+- next · ×1
+- number 437 · ×1
+- oem · ×1
+- ongoing · ×1
+- open · ×1
+- options · ×1
+- page numbers · ×1
+- parity bit · ×1
+- peek · ×1
+- peeking · ×1
+- pickle · ×1
+- pipeThrough · ×1
+- prepend · ×1
+- previous · ×1
+- push · ×1
+- pushed · ×1
+- queues · ×1
+- quopri.decode · ×1
+- quopri.encode · ×1
+- quotation marks · ×1
+- readable · ×1
+- reading · ×1
+- realm · ×1
+- register_error · ×1
+- replace · ×1
+- replace_errors · ×1
+- replacement · ×1
+- repr · ×1
+- restore · ×1
+- rot_13 · ×1
+- size · ×1
+- socket · ×1
+- source · ×1
+- startingOffset · ×1
+- str · ×1
+- str.encode · ×1
+- stream · ×1
+- strict · ×1
+- strict_errors · ×1
+- string · ×1
+- stringprep · ×1
+- struct · ×1
+- surrogate · ×1
+- surrogatepass · ×1
+- surrogates · ×1
+- text mode · ×1
+- this · ×1
+- throw · ×1
+- throws · ×1
+- transform · ×1
+- tuple · ×1
+- undefined · ×1
+- unicode_escape · ×1
+- value · ×1
+- writable · ×1
+- write · ×1
+- written · ×1
+- x-mac-cyrillic · ×1
+- x-user-defined · ×1
+- yen sign · ×1
+- zlib.compress · ×1
+- zlib.decompress · ×1
+- zlib_codec · ×1

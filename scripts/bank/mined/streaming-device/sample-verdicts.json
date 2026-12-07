@@ -1,0 +1,102 @@
+{
+ "Channel Master DVR+": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Retail DVR box that records and plays TV, in scope as a DVR. Kept from memory; I'm fairly confident it exists. Niche, so race fits."
+ },
+ "Slingbox": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Place-shifting box named in scope (Slingbox is an npe example in the scope spec), so Heisenbug is too deep. Wikipedia article exists."
+ },
+ "Boxee Box": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named Boxee Box line in the In list (scope leak example), not race. Wikipedia article and Category:Streaming media systems source line support it."
+ },
+ "Xiaomi Mi TV Stick": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercially sold Android TV streaming stick in scope. Kept from memory; leak is plausible for domain people."
+ },
+ "Chromecast Ultra": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Model name of the Chromecast line, a version variant of Chromecast, so it is not a separate entry. Tier is moot."
+ },
+ "Streamium": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Branded network media player appliance with a Wikipedia article. Obscure defunct product, comparable to scope race examples, not leak."
+ },
+ "Hwacom AmazeTV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named commercial Amlogic-based TV box, evidenced by kernel DTS file meson-gxl-s905x-hwacom-amazetv. Deep-source evidence fits Heisenbug."
+ },
+ "Iomega ScreenPlay": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Branded defunct media player line from memory. Specialist-only, so race fits better than Heisenbug."
+ },
+ "Nexus Player": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google/ASUS Android TV streaming box with Wikipedia article and two category source lines. Race is plausible for a defunct line."
+ },
+ "Kaleidescape": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named home media-server appliance in the In list and matches the scope heisenbug example. Wikipedia article exists."
+ },
+ "ReplayTV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DVR line in scope and matches the scope leak example. Wikipedia article exists."
+ },
+ "Asus O!Play": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Branded ASUS media-player line, in scope. Obscure and defunct, so race fits better than Heisenbug. Kept from memory."
+ },
+ "Philips Streamium": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Same product line as Streamium, a spelling and brand variant, so it is a duplicate. Tier is moot."
+ },
+ "Sezmi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named DVR/streaming box in the In list and matches the scope heisenbug example. Wikipedia article exists."
+ },
+ "Phicomm N1": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Commercially sold Amlogic Android TV box, evidenced by kernel DTS file meson-gxl-s905d-phicomm-n1. Deep-source evidence fits Heisenbug."
+ },
+ "H96 Max": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named commercially sold Android TV box model, evidenced by kernel DTS file meson-sm1-h96-max. Hobbyist-level depth fits Heisenbug."
+ },
+ "X96 Max": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named commercially sold Android TV box model, evidenced by kernel DTS file meson-g12a-x96-max. X96 Air resolves to a separate model and is covered by the DTS file meson-sm1-x96-air. Heisenbug fits."
+ },
+ "Netgear NeoTV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named defunct network media player in the In list and matches the scope race example."
+ },
+ "Amazon Fire TV Recast": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named Amazon DVR box in scope. Kept from memory; specialist knowledge fits race."
+ },
+ "TiVo": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named DVR line in scope. Widely known, so it is an off-by-one answer (scope example), not npe. Wikipedia article exists."
+ }
+}

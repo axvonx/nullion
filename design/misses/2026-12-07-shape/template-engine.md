@@ -1,0 +1,359 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## template-engine · Name a template engine
+- ASP.NET · ×1
+- Abductive logic · ×1
+- Actions CI/CD and automation · ×1
+- Actor-based · ×1
+- All 2,309 · ×1
+- All Features · ×1
+- Answer set · ×1
+- Apache FreeMarker · ×1
+- Applicative · ×1
+- Architecture description · ×1
+- Attribute-oriented · ×1
+- Automata-based · ×1
+- Automatic · ×1
+- Automatic mutual exclusion · ×1
+- Bayesian · ×1
+- Block-structured · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C# · ×1
+- C# 91 · ×1
+- C++ · ×1
+- C++ 55 · ×1
+- Category:Lists of computer languages · ×1
+- Category:Lists of programming languages · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Choreographic programming · ×1
+- Class-based · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- CoffeeScript · ×1
+- Collections · ×1
+- Common Locale Data Repository · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison · ×1
+- Comparison of web template engines · ×1
+- Comparisons/Lists · ×1
+- Components · ×1
+- Concatenative · ×1
+- Concurrent · ×1
+- Concurrent OO · ×1
+- Concurrent constraint logic · ×1
+- Constraint · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Data exchange · ×1
+- Data-driven · ×1
+- Data-oriented · ×1
+- Dataflow · ×1
+- Declarative · ×1
+- Dependent types · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Differentiable · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Documentation · ×1
+- Domain- specific language · ×1
+- Domain-specific programming language · ×1
+- End-user · ×1
+- Enforcing Strict Model-View Separation in Template Engines · ×1
+- Ensure to add in the correct language category · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Event-driven · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Expression-oriented · ×1
+- Extensible · ×1
+- F# · ×1
+- Features · ×1
+- Fewest forks · ×1
+- Fewest stars · ×1
+- Financial services · ×1
+- Flow-based · ×1
+- Fork 4 · ×1
+- Function-level · ×1
+- Functional · ×1
+- GNU GPL · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Glossary of operating systems terms § Templating · ×1
+- Go 195 · ×1
+- Government · ×1
+- Grammar-oriented · ×1
+- Graph rewriting · ×1
+- HTML · ×1
+- HTML 79 · ×1
+- Healthcare · ×1
+- Higher-order · ×1
+- Higher-order higher-order function · ×1
+- Homoiconicity · ×1
+- Hygienic · ×1
+- If not · ×1
+- Imperative · ×1
+- Inductive · ×1
+- Inductive logic · ×1
+- Integrations · ×1
+- Interactive · ×1
+- Internationalization and localization · ×1
+- Invariant-based · ×1
+- Java 121 · ×1
+- JavaScript · ×1
+- JavaScript 456 · ×1
+- Jenkins Templating Engine · ×1
+- Knowledge representation · ×1
+- Language-oriented · ×1
+- Layout engines · ×1
+- Learn more · ×1
+- Least recently updated · ×1
+- List of programming languages by type · ×1
+- Literate · ×1
+- Low-code · ×1
+- Lua Resty Template · ×1
+- MVC · ×1
+- Macroprogramming · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Metalinguistic abstraction · ×1
+- Metaprogramming · ×1
+- Modeling · ×1
+- Most forks · ×1
+- Most stars · ×1
+- Multi-stage · ×1
+- Nested function · ×1
+- Non-English-based · ×1
+- Non-structured · ×1
+- Nondeterministic · ×1
+- Nonprofits · ×1
+- OO · ×1
+- Object-based · ×1
+- Object-oriented · ×1
+- Ontology · ×1
+- PHP · ×1
+- PHP 300 · ×1
+- PHP Text Template · ×1
+- Parallel programming models · ×1
+- Partitioned global address space · ×1
+- Partners · ×1
+- Persistent · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Probabilistic · ×1
+- Procedural · ×1
+- Process-oriented · ×1
+- Production · ×1
+- Programming in the large and in the small · ×1
+- Prototype-based · ×1
+- Pull requests · ×1
+- Python 232 · ×1
+- Reactive · ×1
+- Recently updated · ×1
+- Recursive · ×1
+- Reflective · ×1
+- Relativistic programming · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Rich Text Format · ×1
+- Rust 133 · ×1
+- Scientific · ×1
+- Scripting · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Service-oriented · ×1
+- Set-theoretic · ×1
+- Sign up · ×1
+- Simulation · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Spacecraft · ×1
+- Specification · ×1
+- Stack-based · ×1
+- Star 1.9k · ×1
+- Star 11.8k · ×1
+- Star 2.2k · ×1
+- Star 2.3k · ×1
+- Star 2.7k · ×1
+- Star 2.8k · ×1
+- Star 2k · ×1
+- Star 3.1k · ×1
+- Star 3.2k · ×1
+- Star 3.3k · ×1
+- Star 3.4k · ×1
+- Star 3.7k · ×1
+- Star 3k · ×1
+- Star 4.4k · ×1
+- Star 5.9k · ×1
+- Star 75 · ×1
+- Star 8.4k · ×1
+- Star 9.8k · ×1
+- Startups · ×1
+- Structured · ×1
+- Stylesheet · ×1
+- Subjects · ×1
+- Support Customer support · ×1
+- Symbolic · ×1
+- Synchronous · ×1
+- Template · ×1
+- TemplateStudio · ×1
+- Templating · ×1
+- The template engine is open source · ×1
+- Training · ×1
+- Transformation · ×1
+- Trending · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- TypeScript · ×1
+- TypeScript 208 · ×1
+- Uniform function call syntax · ×1
+- Updated Aug 27 · ×1
+- Updated Dec 1 · ×1
+- Updated Dec 6 · ×1
+- Updated Feb 11 · ×1
+- Updated Feb 21 · ×1
+- Updated Jul 13 · ×1
+- Updated Jul 21 · ×1
+- Updated Jun 14 · ×1
+- Updated May 15 · ×1
+- Updated May 2 · ×1
+- Updated Nov 12 · ×1
+- Updated Nov 14 · ×1
+- Updated Nov 18 · ×1
+- Updated Nov 23 · ×1
+- Updated Nov 26 · ×1
+- Updated Nov 30 · ×1
+- Updated Oct 2 · ×1
+- Updated Oct 20 · ×1
+- Value-level · ×1
+- W3C · ×1
+- Web template system Comparison of web template engines · ×1
+- Why GitHub · ×1
+- XML · ×1
+- XSLT · ×1
+- a processor or template engine ; · ×1
+- according to a pre-existing programming language; · ×1
+- according to a specially defined template language; · ×1
+- adding citations to reliable sources · ×1
+- an associated data model ; · ×1
+- application framework · ×1
+- awesome · ×1
+- awesome-list · ×1
+- awesome-template-engine · ×1
+- benchmarks.md · ×1
+- books · ×1
+- by demonstration · ×1
+- by example · ×1
+- by type · ×1
+- category · ×1
+- computer language · ×1
+- computer programmers · ×1
+- conditional evaluation and loops · ×1
+- connecting to the data model; · ×1
+- data model · ×1
+- document-conversion · ×1
+- documents · ×1
+- dynamic lists · ×1
+- ed · ×1
+- editing the page · ×1
+- escape sequences · ×1
+- extension-methods · ×1
+- file inclusion · ×1
+- filter · ×1
+- filters · ×1
+- flat file database · ×1
+- functional · ×1
+- functions · ×1
+- gen · ×1
+- general-purpose programming languages · ×1
+- generated output in the form of result documents · ×1
+- gettext · ×1
+- github/ workflows · ×1
+- gitignore · ×1
+- high-level programming languages · ×1
+- higher-order function · ×1
+- http://sql.yupi.icu · ×1
+- icon.png · ×1
+- improve this article · ×1
+- java-development · ×1
+- js-java-interoperability · ×1
+- loops · ×1
+- mail merge · ×1
+- manifold-systems · ×1
+- microsoft-office · ×1
+- model-view-presenter · ×1
+- more citations · ×1
+- mstch · ×1
+- multi-paradigm · ×1
+- natural-templates · ×1
+- news · ×1
+- newspapers · ×1
+- object-oriented · ×1
+- one or more source templates ; · ×1
+- parallel · ×1
+- parsing · ×1
+- pipeline · ×1
+- plain text · ×1
+- preprocessor · ×1
+- printf’ print format strings · ×1
+- processing the code specified in the source templates · ×1
+- programming language · ×1
+- programs · ×1
+- reflection-framework · ×1
+- regular expression · ×1
+- relational database · ×1
+- relational database management systems · ×1
+- reliable sources · ×1
+- removed · ×1
+- rendering-engine · ×1
+- rendering-engines · ×1
+- report-generator · ×1
+- scholar · ×1
+- sed · ×1
+- server-side-rendering · ×1
+- snippets · ×1
+- software · ×1
+- software application · ×1
+- source code · ×1
+- source code editors · ×1
+- source code generation · ×1
+- spreadsheet · ×1
+- sshailabh · ×1
+- static-site-generator · ×1
+- stream · ×1
+- structural-typing · ×1
+- template-engine · ×1
+- template-language · ×1
+- templates · ×1
+- text editors · ×1
+- text file · ×1
+- text replacement · ×1
+- thymeleaf-template-engine · ×1
+- transclusion · ×1
+- variables · ×1
+- vibe coding · ×1
+- web · ×1
+- web development · ×1
+- web documents · ×1
+- web pages · ×1
+- web template system · ×1
+- web2py · ×1
+- word processors · ×1
+

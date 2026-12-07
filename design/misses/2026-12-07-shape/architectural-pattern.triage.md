@@ -1,0 +1,222 @@
+# Missed-guess triage: architectural-pattern.md (2026-12-07)
+
+## architectural-pattern · Name an architectural pattern
+
+- Circuit Breaker (×1): **in the Inbox only: still rejected in play until promoted**
+- 10.1109/EDOC.2006.54 (×1): not an answer: A DOI identifier for a paper, not an architectural pattern.
+- 10.1109/MS.2003.1231144 (×1): not an answer: A DOI identifier for a paper, not an architectural pattern.
+- 10.1109/MS.2005.26 (×1): not an answer: A DOI identifier for a paper, not an architectural pattern.
+- 2003ISoft..20e..11F (×1): not an answer: A bibliographic bibcode identifier, not an architectural pattern.
+- 2005ISoft..22b..28G (×1): not an answer: A bibliographic bibcode identifier, not an architectural pattern.
+- 3rd party registration (×1): **to the Inbox** as 3rd Party Registration (race): A microservices service-discovery pattern where an external registrar registers and deregisters service instances.
+- 4+1 architectural view model (×1): not an answer: A view model for organizing architecture documentation rather than an architectural pattern.
+- AI agent orchestration patterns (×1): not an answer: A category heading for multiple patterns rather than a single named pattern.
+- ASD (×1): not an answer: Adaptive Software Development is an agile methodology, not an architectural pattern.
+- ATAM (×1): not an answer: The Architecture Tradeoff Analysis Method is an evaluation method, not an architectural pattern.
+- ATDD (×1): not an answer: Acceptance Test-Driven Development is a development practice, not an architectural pattern.
+- About (×1): not an answer: A generic navigation label, not an architectural pattern.
+- Adopt (×1): not an answer: A generic word, not an architectural pattern.
+- Agile (×1): not an answer: A software development methodology, not an architectural pattern.
+- Ambassador (×1): **to the Inbox** as Ambassador (leak): A cloud architectural pattern that offloads client connectivity tasks like monitoring and routing to a helper service.
+- Antipatterns for cloud applications (×1): not an answer: A topic heading for antipatterns rather than an architectural pattern.
+- Articles (×1): not an answer: A generic word, not an architectural pattern.
+- Asynchronous Request-Reply (×1): **to the Inbox** as Asynchronous Request-Reply (leak): A distributed architectural pattern that decouples backend processing from a frontend host using asynchronous responses.
+- BDD (×1): not an answer: Behavior-Driven Development is a software development process, not an architectural pattern.
+- Batch request (×1): not an answer: An API request technique rather than a high-level architectural pattern.
+- Bibcode (×1): not an answer: A bibliographic identifier format, not an architectural pattern.
+- Blog (×1): not an answer: A type of website, not an architectural pattern.
+- Bulkhead (×1): **to the Inbox** as Bulkhead (npe): A resilience architectural pattern that isolates components into pools so a failure in one does not cascade.
+- C# (×1): not an answer: A programming language, not an architectural pattern.
+- C++ (×1): not an answer: A programming language, not an architectural pattern.
+- C4 Model (×1): not an answer: C4 is a hierarchical diagramming notation for documenting software architecture, not an architectural pattern.
+- C4 model (×1): not an answer: C4 is a hierarchical diagramming notation for documenting software architecture, not an architectural pattern.
+- CCO (×1): not an answer: CCO is not a recognized software architectural pattern.
+- CD (×1): not an answer: Continuous Delivery is a software release practice, not an architectural pattern.
+- CI (×1): not an answer: Continuous Integration is a development practice, not an architectural pattern.
+- CI/CD (×1): not an answer: CI/CD is a DevOps automation practice, not an architectural pattern.
+- CMMI (×1): not an answer: Capability Maturity Model Integration is a process improvement framework, not an architectural pattern.
+- CPU (×1): not an answer: A Central Processing Unit is a hardware component, not a software architectural pattern.
+- Cache-Aside (×1): **to the Inbox** as Cache-Aside (leak): Cache-Aside is a documented cloud architectural pattern for loading data on demand into a cache from a data store.
+- Carnegie Mellon (×1): not an answer: Carnegie Mellon is a university known for software engineering research, not an architectural pattern.
+- Choreography (×1): **to the Inbox** as Choreography (leak): Choreography is a documented distributed-systems architectural pattern where services coordinate via events without a central orchestrator.
+- Commons (×1): not an answer: Commons is not a recognized software architectural pattern.
+- Compensating Transaction (×1): **to the Inbox** as Compensating Transaction (race): Compensating Transaction is a documented cloud architectural pattern for undoing work in eventually consistent distributed operations.
+- Component versioning is simple (×1): not an answer: This is a statement rather than a named architectural pattern.
+- Compute Resource Consolidation (×1): **to the Inbox** as Compute Resource Consolidation (heisenbug): Compute Resource Consolidation is a documented cloud architectural pattern in the Azure Architecture Center for packing multiple tasks into a single compute unit.
+- Contribute (×1): not an answer: Contribute is a verb, not an architectural pattern.
+- Conway's Law (×1): not an answer: Conway's Law is an adage about organizational communication and system design, not an architectural pattern.
+- DAD (×1): not an answer: Disciplined Agile Delivery is a software process framework, not an architectural pattern.
+- DDD (×1): not an answer: Domain-Driven Design is a software design methodology, not an architectural pattern.
+- DSDM (×1): not an answer: Dynamic Systems Development Method is an agile project delivery framework, not an architectural pattern.
+- Dark (×1): not an answer: Dark is not a recognized software architectural pattern.
+- Data model (×1): not an answer: A data model is an abstract representation of data structures, not an architectural pattern.
+- Data modeling (×1): not an answer: Data modeling is a design activity, not an architectural pattern.
+- David Garlan (×1): not an answer: David Garlan is a computer scientist who researched software architecture, not an architectural pattern.
+- David Parnas (×1): not an answer: David Parnas is a computer scientist known for modularization and information hiding, not an architectural pattern.
+- Design (×1): not an answer: Too generic; not a named architectural pattern.
+- Design patterns to support the Cost Optimization pillar (×1): not an answer: A documentation section heading rather than a named architectural pattern.
+- Design patterns to support the Operational Excellence pillar (×1): not an answer: A documentation section heading rather than a named architectural pattern.
+- Design patterns to support the Performance Efficiency pillar (×1): not an answer: A documentation section heading rather than a named architectural pattern.
+- Design patterns to support the Reliability pillar (×1): not an answer: A documentation section heading rather than a named architectural pattern.
+- Design patterns to support the Security pillar (×1): not an answer: A documentation section heading rather than a named architectural pattern.
+- DevOps (×1): not an answer: A software development culture and set of practices, not an architectural pattern.
+- ER model (×1): not an answer: A data modeling technique rather than a software architectural pattern.
+- EUP (×1): not an answer: Enterprise Unified Process is a software development methodology, not an architectural pattern.
+- Edsger Dijkstra (×1): not an answer: A computer scientist, not an architectural pattern.
+- Executable UML (×1): not an answer: A modeling language and methodology, not an architectural pattern.
+- External Configuration Store (×1): **to the Inbox** as External Configuration Store (race): A named cloud architecture pattern from Microsoft's Cloud Design Patterns catalogue for centralizing configuration.
+- FDD (×1): not an answer: Feature-Driven Development is an agile methodology, not an architectural pattern.
+- Fields (×1): not an answer: Not a recognized software architectural pattern.
+- Formal methods (×1): not an answer: A mathematical approach to specification and verification, not an architectural pattern.
+- Fred Brooks (×1): not an answer: A computer scientist, not an architectural pattern.
+- Function model (×1): not an answer: A modeling representation of system functions, not an architectural pattern.
+- GND (×1): not an answer: An electrical engineering term (ground), not a software architectural pattern.
+- GUI builder (×1): not an answer: A software development tool, not an architectural pattern.
+- Gatekeeper (×1): **to the Inbox** as Gatekeeper (race): A named cloud architecture pattern from Microsoft's Cloud Design Patterns catalogue for protecting applications via a dedicated broker.
+- Geode (×1): **to the Inbox** as Geode (heisenbug): A named cloud architecture pattern from Microsoft's Cloud Design Patterns catalogue for geo-distributed compute nodes.
+- Health Endpoint Monitoring (×1): **to the Inbox** as Health Endpoint Monitoring (race): A named cloud architecture pattern from Microsoft's Cloud Design Patterns catalogue for verifying service availability.
+- IDE (×1): not an answer: An Integrated Development Environment is a tool, not an architectural pattern.
+- IDEF (×1): not an answer: A family of modeling languages, not an architectural pattern.
+- IEEE 1471 (×1): not an answer: A standard for software architecture description, not an architectural pattern.
+- IEEE Software (×1): not an answer: IEEE Software is a technical magazine, not a software architectural pattern.
+- IEEE standards (×1): not an answer: IEEE standards are technical specifications and guidelines, not an architectural pattern.
+- IID (×1): not an answer: Iterative and incremental development (IID) is a software development process, not an architectural pattern.
+- IREB (×1): not an answer: The International Requirements Engineering Board (IREB) is an organization, not an architectural pattern.
+- ISBN (×1): not an answer: ISBN is a book identifier standard, not an architectural pattern.
+- ISO 9001 (×1): not an answer: ISO 9001 is a quality management standard, not an architectural pattern.
+- ISO/IEC 12207 (×1): not an answer: ISO/IEC 12207 is a standard for software life cycle processes, not an architectural pattern.
+- ISO/IEC 15288 (×1): not an answer: ISO/IEC 15288 is a standard for system life cycle processes, not an architectural pattern.
+- ISO/IEC 25010 (×1): not an answer: ISO/IEC 25010 is a software quality model standard, not an architectural pattern.
+- ISO/IEC/IEEE 42010:2011 (×1): not an answer: ISO/IEC/IEEE 42010:2011 is a standard for architecture descriptions, not an architectural pattern itself.
+- ITIL (×1): not an answer: ITIL is an IT service management framework, not a software architectural pattern.
+- Israel (×1): not an answer: Israel is a country, not an architectural pattern.
+- Iterative model (×1): not an answer: The iterative model is a software development lifecycle model, not an architectural pattern.
+- Java (×1): not an answer: Java is a programming language and platform, not an architectural pattern.
+- Kanban (×1): not an answer: Kanban is a lean workflow management method, not an architectural pattern.
+- Kramer (×1): not an answer: Kramer is a surname (e.g., software engineering researcher Jeff Kramer), not an architectural pattern.
+- Last updated on 2026-06-03 (×1): not an answer: This is a date metadata string, not an architectural pattern.
+- LeSS (×1): not an answer: Large-Scale Scrum (LeSS) is an agile scaling framework, not an architectural pattern.
+- Lean SD (×1): not an answer: Lean Software Development is a development methodology, not an architectural pattern.
+- Light (×1): not an answer: Light is not a recognized software architectural pattern.
+- MDE (×1): not an answer: Model-Driven Engineering (MDE) is a software development paradigm, not an architectural pattern.
+- MSF (×1): not an answer: Microsoft Solutions Framework (MSF) is a software development methodology, not an architectural pattern.
+- Mary Shaw (×1): not an answer: Mary Shaw is a computer scientist known for software architecture research, not an architectural pattern.
+- Melvin Conway (×1): not an answer: Melvin Conway is a computer scientist known for Conway's Law, not an architectural pattern.
+- Messaging (×1): **to the Inbox** as Messaging (npe): Messaging is a foundational architectural pattern for asynchronous communication between decoupled components, documented in Enterprise Integration Patterns.
+- Models (×1): not an answer: Too generic and not a named architectural pattern.
+- O'Reilly Media (×1): not an answer: A publishing company, not an architectural pattern.
+- OMG (×1): not an answer: The Object Management Group is a standards consortium, not an architectural pattern.
+- Object model (×1): not an answer: A general programming/modeling concept rather than a named architectural pattern.
+- Observability implementation can be delayed (×1): not an answer: A statement or advice rather than a named architectural pattern.
+- Other (×1): not an answer: A generic word, not an architectural pattern.
+- PMBOK (×1): not an answer: The Project Management Body of Knowledge is a project management guide, not an architectural pattern.
+- PP (×1): not an answer: An ambiguous abbreviation that does not name a recognized architectural pattern.
+- PSP (×1): not an answer: Personal Software Process is a software development process, not an architectural pattern.
+- Pattern (×1): not an answer: A generic term, not a specific named architectural pattern.
+- Patterns (×1): not an answer: A generic term, not a specific named architectural pattern.
+- Perl (×1): not an answer: A programming language, not an architectural pattern.
+- Presentations (×1): not an answer: A generic word, not a named architectural pattern.
+- Privacy (×1): not an answer: A system quality attribute or concern, not an architectural pattern.
+- Prototype model (×1): not an answer: A software development lifecycle model, not an architectural pattern.
+- Publisher-Subscriber (×1): **to the Inbox** as Publisher-Subscriber (npe): A foundational messaging architectural pattern documented in POSA and cloud architecture catalogues.
+- Python (×1): not an answer: A programming language, not an architectural pattern.
+- Quarantine (×1): not an answer: A security or operational mechanism rather than a standard named architectural pattern.
+- Queue-Based Load Leveling (×1): **to the Inbox** as Queue-Based Load Leveling (race): A named cloud architectural pattern documented in Microsoft's Cloud Design Patterns.
+- RAD (×1): not an answer: Rapid Application Development is a software development methodology, not an architectural pattern.
+- RUP (×1): not an answer: Rational Unified Process is a software development process framework, not an architectural pattern.
+- Rate limiting (×1): **to the Inbox** as Rate Limiting (leak): A named resilience and traffic-management pattern in cloud and API architecture catalogues.
+- Refactoring (×1): not an answer: A code-improvement practice, not an architectural pattern.
+- Related fields (×1): not an answer: Not a named architectural pattern.
+- Retry (×1): **to the Inbox** as Retry (leak): A named resilience architectural pattern documented in cloud design pattern catalogues.
+- Risk management (×1): not an answer: Risk management is a project and engineering management practice, not an architectural pattern.
+- Roy Fielding (×1): not an answer: Roy Fielding is a computer scientist known for defining REST, not an architectural pattern.
+- Rust (×1): not an answer: Rust is a programming language, not an architectural pattern.
+- S2CID (×1): not an answer: S2CID is the Semantic Scholar Open Research Corpus, not an architectural pattern.
+- SAFe (×1): not an answer: SAFe (Scaled Agile Framework) is a software development methodology, not an architectural pattern.
+- SBE (×1): not an answer: Specification by Example (SBE) is a requirements and testing approach, not an architectural pattern.
+- SDLC (×1): not an answer: SDLC (Software Development Life Cycle) is a development process, not an architectural pattern.
+- SEMAT (×1): not an answer: SEMAT is a software engineering theory and method initiative, not an architectural pattern.
+- SPICE (×1): not an answer: SPICE (ISO/IEC 15504) is a process assessment standard (or circuit simulator), not an architectural pattern.
+- SWEBOK (×1): not an answer: SWEBOK is the Software Engineering Body of Knowledge guide, not an architectural pattern.
+- Saga (×1): **to the Inbox** as Saga (leak): The Saga pattern is a microservices architectural pattern for managing distributed transactions via compensating actions.
+- Saga pattern (×1): the model's name 'Saga' is **in the Inbox only: still rejected in play**: The Saga pattern is a microservices architectural pattern for managing distributed transactions via compensating actions.
+- Scheduler Agent Supervisor (×1): **to the Inbox** as Scheduler Agent Supervisor (heisenbug): Scheduler Agent Supervisor is a documented cloud architectural pattern for coordinating distributed actions and recovery.
+- Scrum (×1): not an answer: Scrum is an agile project management framework, not an architectural pattern.
+- Sharding (×1): **to the Inbox** as Sharding (npe): Sharding is a data and cloud architectural pattern for horizontally partitioning data across multiple stores.
+- Sidecar (×1): **to the Inbox** as Sidecar (leak): The Sidecar pattern is a cloud and microservices architectural pattern that deploys helper components alongside a primary service.
+- Software design (×1): not an answer: Software design is a general discipline, not a named architectural pattern.
+- Software system (×1): not an answer: Software system is a general term, not an architectural pattern.
+- SoftwareArchitecturePortal.org (×1): not an answer: SoftwareArchitecturePortal.org is a website, not an architectural pattern.
+- SoftwareArchitectures.com (×1): not an answer: SoftwareArchitectures.com is a website, not an architectural pattern.
+- Spiral (×1): not an answer: The Spiral model is a software development lifecycle process model, not an architectural pattern.
+- Spiral model (×1): not an answer: The Spiral model is a software development lifecycle process model, not an architectural pattern.
+- SysML (×1): not an answer: SysML is a general-purpose modeling language for systems engineering, not an architectural pattern.
+- System design (×1): not an answer: System design is a general engineering discipline, not a named architectural pattern.
+- Systems design (×1): not an answer: Systems design is a general engineering discipline, not a named architectural pattern.
+- Systems model (×1): not an answer: A generic modeling concept rather than a named software architectural pattern.
+- TDD (×1): not an answer: Test-Driven Development is a software development practice, not an architectural pattern.
+- TOGAF (×1): not an answer: TOGAF is an enterprise architecture framework, not a software architectural pattern.
+- TSP (×1): not an answer: Team Software Process is a development process framework, not an architectural pattern.
+- Testing (×1): not an answer: Testing is a software engineering activity, not an architectural pattern.
+- There's one administrator (×1): not an answer: Not a recognized architectural pattern.
+- Throttling (×1): not an answer: Throttling is a rate-limiting mechanism or cloud resilience tactic rather than a high-level system-organising architectural pattern.
+- Tools (×1): not an answer: A generic term, not a named architectural pattern.
+- Trademarks (×1): not an answer: A legal concept, not an architectural pattern.
+- UML (×1): not an answer: Unified Modeling Language is a modeling notation, not an architectural pattern.
+- UML modeling (×1): not an answer: Modeling with UML is a design activity, not an architectural pattern.
+- UP (×1): not an answer: Unified Process is a software development process framework, not an architectural pattern.
+- USL (×1): not an answer: Universal Scalability Law is a performance model, not an architectural pattern.
+- User experience (×1): not an answer: User experience is a design discipline, not an architectural pattern.
+- V model (×1): not an answer: The V-model is a software development lifecycle model, not an architectural pattern.
+- V-model (×1): not an answer: The V-model is a software development lifecycle model, not an architectural pattern.
+- View model (×1): not an answer: A ViewModel is a component role within MVVM rather than a standalone architectural pattern.
+- Waterfall model (×1): not an answer: The Waterfall model is a software development process model, not an architectural pattern.
+- Wayback Machine (×1): not an answer: The Wayback Machine is a web archive service, not an architectural pattern.
+- XP (×1): not an answer: Extreme Programming is an agile development methodology, not an architectural pattern.
+- Yale LUX (×1): not an answer: Yale LUX is a cultural heritage discovery platform, not an architectural pattern.
+- abstraction (×1): not an answer: Abstraction is a fundamental design principle, not a named architectural pattern.
+- agile software development (×1): not an answer: Agile is a software development methodology, not an architectural pattern.
+- arXiv (×1): not an answer: arXiv is a research preprint repository, not an architectural pattern.
+- architectural characteristics (×1): not an answer: Architectural characteristics are system quality attributes rather than a named architectural pattern.
+- architectural design decisions (×1): not an answer: Design decisions are general architectural choices rather than a named architectural pattern.
+- architecture description languages (×1): not an answer: Architecture description languages are notations for modeling architectures, not architectural patterns.
+- architecture documentation (×1): not an answer: Architecture documentation refers to written artifacts rather than a system-organizing pattern.
+- architecture pattern (×1): not an answer: This is the generic category name rather than a specific named pattern.
+- budget overruns (×1): not an answer: Budget overruns are a project management outcome, not a software architectural pattern.
+- bus (×1): not an answer: On its own, bus is too vague and usually refers to hardware rather than a named software pattern like message bus.
+- changing directories (×1): not an answer: Changing directories is a filesystem operation, not an architectural pattern.
+- comprehensive workshops (×1): not an answer: Workshops are collaborative meetings, not a software architectural pattern.
+- consulting engagements (×1): not an answer: Consulting engagements are business services, not a software architectural pattern.
+- cost reduction (×1): not an answer: Cost reduction is a business objective, not an architectural pattern.
+- data structures (×1): not an answer: Data structures are low-level ways of organizing data rather than high-level system architecture patterns.
+- dead link (×1): not an answer: A dead link is a broken hyperlink, not an architectural pattern.
+- design (×1): not an answer: Design is a broad discipline rather than a specific named architectural pattern.
+- design patterns (×1): not an answer: Design patterns is a general category of lower-level object-oriented solutions, not a named architectural pattern.
+- distributed architecture (×1): not an answer: Distributed architecture is a broad class of systems rather than a specific named architectural pattern.
+- doi (×1): not an answer: A DOI is a Digital Object Identifier, not a software architectural pattern.
+- fallacies of distributed computing (×1): not an answer: The fallacies of distributed computing are common false assumptions, not an architectural pattern.
+- formal methods (×1): not an answer: Formal methods are mathematical specification and verification techniques, not an architectural pattern.
+- ilities (×1): not an answer: Ilities refers to non-functional quality attributes like reliability and scalability, not an architectural pattern.
+- memory (×1): not an answer: Memory is a hardware or storage resource, not an architectural pattern.
+- mergers and acquisitions (×1): not an answer: Mergers and acquisitions are corporate transactions, not a software architectural pattern.
+- microservices google group (×1): not an answer: A Google Group is a mailing list/forum, not an architectural pattern.
+- non functional requirements (×1): not an answer: Non-functional requirements are system quality constraints, not an architectural pattern.
+- non-functional requirements (×1): not an answer: Non-functional requirements are system quality constraints, not an architectural pattern.
+- pattern (×1): not an answer: Pattern is a generic term rather than a specific named architectural pattern.
+- pattern language (×1): not an answer: A pattern language is a structured collection of interrelated patterns rather than a specific architectural pattern.
+- premium.microservices.io (×1): not an answer: This is a website URL for microservices training rather than an architectural pattern.
+- problem space (×1): not an answer: In domain-driven design, the problem space is the domain being addressed, not an architectural pattern.
+- signing in (×1): not an answer: Signing in is a user authentication action, not an architectural pattern.
+- software application design (×1): not an answer: Software application design is a general activity rather than a named architectural pattern.
+- software architecture definitions (×1): not an answer: This is a generic topic phrase rather than a named architectural pattern.
+- software design (×1): not an answer: Software design is a broad discipline, not a specific architectural pattern.
+- software design patterns (×1): not an answer: Software design patterns is a broad category of patterns rather than a single named architectural pattern.
+- software engineering (×1): not an answer: Software engineering is an entire field of study, not an architectural pattern.
+- software system (×1): not an answer: A software system is the artifact being built, not an architectural pattern.
+- solution space (×1): not an answer: In domain-driven design, the solution space is where implementation models live, not a named architectural pattern.
+- systems (×1): not an answer: Systems is a generic plural noun, not a named architectural pattern.
+- the design of the software (×1): not an answer: This is a generic descriptive phrase rather than a named architectural pattern.
+- the original (×1): not an answer: This is a generic phrase and not a named architectural pattern.
+- this form (×1): not an answer: This is a generic text fragment rather than an architectural pattern.
+- training workshops (×1): not an answer: Training workshops are educational events, not an architectural pattern.
+- two hour (×1): not an answer: This is a time duration fragment rather than an architectural pattern.

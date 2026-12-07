@@ -1,0 +1,187 @@
+# Missed-guess triage: linux-sysctl-key.md (2026-12-06)
+
+## linux-sysctl-key · Name a Linux sysctl key
+
+- %c (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %d (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %e (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %f (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %g (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %h (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %i (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %p (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %s (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %t (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- %u (×1): not an answer: A core_pattern format specifier, not a sysctl key.
+- <instance> (×1): not an answer: A placeholder, not a named tunable.
+- <instance>=2 (×1): not an answer: A placeholder with an assignment, not a named tunable.
+- acct (×1): **to the Inbox** as kernel.acct (leak): Real kernel sysctl at /proc/sys/kernel/acct, documented in admin-guide/sysctl/kernel.rst.
+- acpi_video_flags (×1): not an answer: A module parameter for acpi_video, not a /proc/sys sysctl.
+- admin_reserve_kbytes (×1): **to the Inbox** as vm.admin_reserve_kbytes (leak): Real sysctl at /proc/sys/vm/admin_reserve_kbytes, documented in admin-guide/sysctl/vm.rst.
+- all_bt (×1): not an answer: Not a sysctl I can place under /proc/sys or in the admin-guide docs.
+- arch (×1): not an answer: Not a sysctl key; it is a uname-style value, not a tunable.
+- auto_msgmni (×1): **to the Inbox** as kernel.auto_msgmni (race): Real sysctl at /proc/sys/kernel/auto_msgmni, documented in admin-guide/sysctl/kernel.rst.
+- blocked_tasks (×1): not an answer: A sysrq-trigger command, not a sysctl key.
+- bootloader_type (×1): not an answer: A boot_params field exposed elsewhere, not a /proc/sys sysctl.
+- bootloader_version (×1): not an answer: A boot_params field exposed elsewhere, not a /proc/sys sysctl.
+- bpf_stats_enabled (×1): **to the Inbox** as kernel.bpf_stats_enabled (race): Real sysctl at /proc/sys/kernel/bpf_stats_enabled, documented in admin-guide/sysctl/kernel.rst.
+- cad_pid (×1): not an answer: An internal kernel variable, not exposed as a /proc/sys sysctl.
+- cap_last_cap (×1): **to the Inbox** as kernel.cap_last_cap (leak): Real read-only sysctl at /proc/sys/kernel/cap_last_cap, documented in admin-guide/sysctl/kernel.rst.
+- compact_memory (×1): **to the Inbox** as compact_memory (leak): Write-only vm sysctl that triggers memory compaction, documented in admin-guide/sysctl/vm.rst.
+- compact_unevictable_allowed (×1): **to the Inbox** as compact_unevictable_allowed (heisenbug): vm sysctl controlling compaction of unevictable pages, documented in admin-guide/sysctl/vm.rst.
+- compaction_proactiveness (×1): **to the Inbox** as compaction_proactiveness (heisenbug): vm sysctl setting proactive compaction aggressiveness, documented in admin-guide/sysctl/vm.rst.
+- console_loglevel (×1): not an answer: Not its own key; it is one field of the kernel.printk sysctl.
+- core_pipe_limit (×1): **to the Inbox** as core_pipe_limit (race): kernel sysctl limiting concurrent core-dump pipe handlers, documented in admin-guide/sysctl/kernel.rst.
+- core_sort_vma (×1): not an answer: Not confidently a documented kernel sysctl key.
+- core_uses_pid (×1): **to the Inbox** as core_uses_pid (leak): kernel sysctl that appends the PID to core dump filenames, documented in admin-guide/sysctl/kernel.rst.
+- ctrl-alt-del (×1): **to the Inbox** as ctrl-alt-del (npe): kernel sysctl controlling the action on Ctrl-Alt-Del, documented in admin-guide/sysctl/kernel.rst.
+- default_console_loglevel (×1): not an answer: Not its own key; it is one field of the kernel.printk sysctl.
+- default_message_loglevel (×1): not an answer: Not its own key; it is one field of the kernel.printk sysctl.
+- defrag_mode (×1): not an answer: Not confidently a documented sysctl key; defrag settings live under sysfs THP.
+- dentry-negative (×1): not an answer: Not a sysctl key; it is a field in the fs.dentry-state output.
+- dentry-state (×1): **to the Inbox** as dentry-state (leak): Read-only fs sysctl reporting dentry cache statistics, documented in admin-guide/sysctl/fs.rst.
+- dirty_background_bytes (×1): **to the Inbox** as dirty_background_bytes (npe): vm sysctl setting the background writeback threshold in bytes, documented in admin-guide/sysctl/vm.rst.
+- dirty_bytes (×1): **to the Inbox** as dirty_bytes (npe): vm sysctl setting the dirty-page threshold in bytes, documented in admin-guide/sysctl/vm.rst.
+- dirty_expire_centisecs (×1): **to the Inbox** as dirty_expire_centisecs (leak): vm sysctl setting how old dirty data must be before writeback, documented in admin-guide/sysctl/vm.rst.
+- dirty_writeback_centisecs (×1): **to the Inbox** as dirty_writeback_centisecs (leak): vm sysctl setting the flusher thread wakeup interval, documented in admin-guide/sysctl/vm.rst.
+- dirtytime_expire_seconds (×1): **to the Inbox** as dirtytime_expire_seconds (heisenbug): vm sysctl setting when lazytime dirty inodes are written back, documented in admin-guide/sysctl/vm.rst.
+- drop_caches (×1): **to the Inbox** as drop_caches (npe): Write-only vm sysctl that frees page cache and/or slab caches, documented in admin-guide/sysctl/vm.rst.
+- enable_soft_offline (×1): **to the Inbox** as enable_soft_offline (heisenbug): vm sysctl controlling soft offlining of pages, documented in admin-guide/sysctl/vm.rst.
+- entropy_avail (×1): **to the Inbox** as entropy_avail (leak): Read-only kernel.random sysctl showing available entropy, documented in admin-guide/sysctl/kernel.rst.
+- extfrag_threshold (×1): **to the Inbox** as extfrag_threshold (heisenbug): vm sysctl setting the external fragmentation threshold, documented in admin-guide/sysctl/vm.rst.
+- firmware_config (×1): not an answer: Not a sysctl key; it is a firmware-loader module parameter exposed through sysfs.
+- ftrace (×1): not an answer: Not a sysctl key; the related sysctl is kernel.ftrace_enabled.
+- ftrace_dump_on_oops (×1): **to the Inbox** as ftrace_dump_on_oops (heisenbug): kernel sysctl controlling ftrace buffer dumps on oops, documented in admin-guide/sysctl/kernel.rst.
+- ftrace_enabled (×1): **to the Inbox** as ftrace_enabled (leak): kernel.ftrace_enabled is a real sysctl documented in the kernel admin-guide's kernel.rst.
+- hardlockup_all_cpu_backtrace (×1): **to the Inbox** as hardlockup_all_cpu_backtrace (race): kernel.hardlockup_all_cpu_backtrace is a real sysctl documented in kernel.rst.
+- hardlockup_panic (×1): **to the Inbox** as hardlockup_panic (leak): kernel.hardlockup_panic is a real sysctl documented in kernel.rst.
+- highmem_is_dirtyable (×1): **to the Inbox** as highmem_is_dirtyable (race): vm.highmem_is_dirtyable is a real sysctl documented in vm.rst.
+- hotplug (×1): not an answer: No current documented sysctl named hotplug exists under /proc/sys.
+- hugetlb_shm_group (×1): **to the Inbox** as hugetlb_shm_group (race): vm.hugetlb_shm_group is a real sysctl documented in vm.rst.
+- hung_task_all_cpu_backtrace (×1): **to the Inbox** as hung_task_all_cpu_backtrace (race): kernel.hung_task_all_cpu_backtrace is a real sysctl documented in kernel.rst.
+- hung_task_check_count (×1): **to the Inbox** as hung_task_check_count (heisenbug): kernel.hung_task_check_count is a real hung-task sysctl documented in kernel.rst.
+- hung_task_check_interval_secs (×1): **to the Inbox** as hung_task_check_interval_secs (heisenbug): kernel.hung_task_check_interval_secs is a real hung-task sysctl documented in kernel.rst.
+- hung_task_detect_count (×1): **to the Inbox** as hung_task_detect_count (heisenbug): kernel.hung_task_detect_count is a real read-only sysctl documented in kernel.rst.
+- hung_task_panic (×1): **to the Inbox** as hung_task_panic (race): kernel.hung_task_panic is a real sysctl documented in kernel.rst.
+- hung_task_sys_info (×1): not an answer: No such hung-task sysctl exists; the related knob is hung_task_all_cpu_backtrace.
+- hung_task_timeout_secs (×1): **to the Inbox** as hung_task_timeout_secs (leak): kernel.hung_task_timeout_secs is a real sysctl documented in kernel.rst.
+- hung_task_warnings (×1): **to the Inbox** as hung_task_warnings (race): kernel.hung_task_warnings is a real sysctl documented in kernel.rst.
+- hyperv_record_panic_msg (×1): **to the Inbox** as hyperv_record_panic_msg (heisenbug): kernel.hyperv_record_panic_msg is a real Hyper-V panic sysctl in the kernel tree.
+- ignore-unaligned-usertrap (×1): **to the Inbox** as ignore-unaligned-usertrap (heisenbug): kernel.ignore-unaligned-usertrap is a real sysctl for ia64-era unaligned-access handling.
+- ignore_sysfs_fallback (×1): not an answer: It is a firmware_class module parameter under /sys, not a /proc/sys sysctl.
+- io_uring_disabled (×1): **to the Inbox** as io_uring_disabled (race): kernel.io_uring_disabled is a real sysctl documented in kernel.rst.
+- io_uring_group (×1): **to the Inbox** as io_uring_group (heisenbug): kernel.io_uring_group is a real sysctl documented in kernel.rst.
+- kernel_sys_info (×1): not an answer: No such sysctl exists; it is a made-up name.
+- kexec_load_disabled (×1): **to the Inbox** as kexec_load_disabled (race): kernel.kexec_load_disabled is a real sysctl documented in kernel.rst.
+- kexec_load_limit_panic (×1): **to the Inbox** as kexec_load_limit_panic (heisenbug): kernel.kexec_load_limit_panic is a real sysctl documented in kernel.rst.
+- kexec_load_limit_reboot (×1): **to the Inbox** as kexec_load_limit_reboot (heisenbug): kernel.kexec_load_limit_reboot is a real sysctl documented in kernel.rst.
+- legacy_va_layout (×1): **to the Inbox** as legacy_va_layout (race): vm.legacy_va_layout is a real sysctl documented in kernel.rst.
+- locks (×1): not an answer: /proc/locks is a file, not a sysctl key under /proc/sys.
+- lowmem_reserve_ratio (×1): the model's name 'vm.lowmem_reserve_ratio' is already in the bank: Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- max_rcu_stall_to_panic (×1): not an answer: Unsure it exists as a documented /proc/sys key.
+- mem (×1): not an answer: Not a sysctl key under /proc/sys.
+- mem_profiling (×1): not an answer: Unsure it is documented in the admin-guide or sysctl references.
+- memory_failure_early_kill (×1): **to the Inbox** as vm.memory_failure_early_kill (leak): Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- memory_failure_recovery (×1): **to the Inbox** as vm.memory_failure_recovery (leak): Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- min_slab_ratio (×1): the model's name 'vm.min_slab_ratio' is already in the bank: Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- min_unmapped_ratio (×1): the model's name 'vm.min_unmapped_ratio' is already in the bank: Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- minimum_console_loglevel (×1): not an answer: Not a /proc/sys key; it is a printk-related name, not a sysctl.
+- mmap_rnd_bits (×1): **to the Inbox** as vm.mmap_rnd_bits (leak): Real vm sysctl for ASLR entropy, documented in admin-guide/sysctl/vm.rst.
+- mmap_rnd_compat_bits (×1): **to the Inbox** as vm.mmap_rnd_compat_bits (leak): Real vm sysctl for compat ASLR entropy, documented in admin-guide/sysctl/vm.rst.
+- modprobe (×1): **to the Inbox** as kernel.modprobe (leak): Real kernel sysctl giving the modprobe helper path, documented in admin-guide/sysctl/kernel.rst.
+- mount-max (×1): not an answer: No such sysctl key is known.
+- movable_gigantic_pages (×1): not an answer: Unsure it exists as a documented /proc/sys key.
+- msg_next_id (×1): **to the Inbox** as kernel.msg_next_id (race): Real kernel sysctl for IPC message queue ID, documented in admin-guide/sysctl/kernel.rst.
+- msgmax (×1): **to the Inbox** as kernel.msgmax (npe): Real kernel IPC sysctl for maximum message size, documented in admin-guide/sysctl/kernel.rst.
+- msgmni (×1): **to the Inbox** as kernel.msgmni (leak): Real kernel IPC sysctl for maximum message queues, documented in admin-guide/sysctl/kernel.rst.
+- ngroups_max (×1): **to the Inbox** as kernel.ngroups_max (leak): Real read-only kernel sysctl for maximum supplementary groups, documented in admin-guide/sysctl/kernel.rst.
+- nmi_wd_lpm_factor (×1): not an answer: Unsure it is a documented /proc/sys key.
+- nr_hugepages (×1): the model's name 'vm.nr_hugepages' is already in the bank: Real vm sysctl for the hugepage pool, documented in admin-guide/mm/hugetlbpage.rst and vm.rst.
+- nr_hugepages_mempolicy (×1): **to the Inbox** as vm.nr_hugepages_mempolicy (leak): Real vm sysctl for NUMA-policy hugepage allocation, documented in admin-guide/mm/hugetlbpage.rst.
+- nr_overcommit_hugepages (×1): **to the Inbox** as vm.nr_overcommit_hugepages (leak): Real vm sysctl for surplus hugepages, documented in admin-guide/mm/hugetlbpage.rst.
+- nr_trim_pages (×1): not an answer: Unsure it is a current documented /proc/sys key.
+- ns_last_pid (×1): **to the Inbox** as kernel.ns_last_pid (race): Real kernel sysctl for the last PID allocated in a PID namespace, documented in admin-guide/sysctl/kernel.rst.
+- numa_balancing (×1): **to the Inbox** as kernel.numa_balancing (leak): Real kernel sysctl enabling automatic NUMA balancing, documented in admin-guide/sysctl/kernel.rst.
+- numa_stat (×1): **to the Inbox** as vm.numa_stat (race): Real vm sysctl (vm.numa_stat) documented in admin-guide/sysctl/vm.rst.
+- numa_zonelist_order (×1): not an answer: Once a vm sysctl, but removed from current kernels, so not under /proc/sys now.
+- off (×1): not an answer: A value, not a sysctl key.
+- on (×1): not an answer: A value, not a sysctl key.
+- oom_dump_tasks (×1): **to the Inbox** as vm.oom_dump_tasks (race): Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- oops_all_cpu_backtrace (×1): **to the Inbox** as kernel.oops_all_cpu_backtrace (heisenbug): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- oops_limit (×1): the model's name 'kernel.oops_limit' is already in the bank: Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- osrelease (×1): **to the Inbox** as kernel.osrelease (leak): Read-only kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- overcommit_kbytes (×1): **to the Inbox** as vm.overcommit_kbytes (race): Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- overcommit_ratio (×1): the model's name 'vm.overcommit_ratio' is already in the bank: Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- page-cluster (×1): the model's name 'vm.page-cluster' is already in the bank: Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- page_lock_unfairness (×1): **to the Inbox** as vm.page_lock_unfairness (heisenbug): Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- panic_on_io_nmi (×1): **to the Inbox** as kernel.panic_on_io_nmi (race): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- panic_on_oops (×1): **to the Inbox** as kernel.panic_on_oops (leak): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- panic_on_rcu_stall (×1): **to the Inbox** as kernel.panic_on_rcu_stall (heisenbug): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- panic_on_stackoverflow (×1): **to the Inbox** as kernel.panic_on_stackoverflow (race): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- panic_on_unrecoverable_memory_failure (×1): not an answer: No such sysctl is known to exist under /proc/sys.
+- panic_on_unrecovered_nmi (×1): **to the Inbox** as kernel.panic_on_unrecovered_nmi (heisenbug): Real x86 kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- panic_on_warn (×1): **to the Inbox** as kernel.panic_on_warn (race): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- panic_print (×1): **to the Inbox** as kernel.panic_print (race): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- panic_sys_info (×1): not an answer: Not a sysctl key; the related setting is kernel.panic_print.
+- percpu_pagelist_high_fraction (×1): **to the Inbox** as vm.percpu_pagelist_high_fraction (heisenbug): Real vm sysctl documented in admin-guide/sysctl/vm.rst.
+- perf_cpu_time_max_percent (×1): **to the Inbox** as kernel.perf_cpu_time_max_percent (heisenbug): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- perf_event_max_contexts_per_stack (×1): **to the Inbox** as kernel.perf_event_max_contexts_per_stack (heisenbug): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- perf_event_max_stack (×1): **to the Inbox** as kernel.perf_event_max_stack (race): Real kernel sysctl documented in admin-guide/sysctl/kernel.rst.
+- perf_event_mlock_kb (×1): **to the Inbox** as perf_event_mlock_kb (race): kernel.perf_event_mlock_kb is a documented kernel sysctl in admin-guide/sysctl/kernel.rst.
+- perf_user_access (×1): not an answer: Unsure it is a documented sysctl key under admin-guide, so not counted.
+- pipe-user-pages-hard (×1): **to the Inbox** as pipe-user-pages-hard (leak): fs.pipe-user-pages-hard is documented in admin-guide/sysctl/fs.rst.
+- pipe-user-pages-soft (×1): **to the Inbox** as pipe-user-pages-soft (leak): fs.pipe-user-pages-soft is documented in admin-guide/sysctl/fs.rst.
+- poolsize (×1): **to the Inbox** as poolsize (race): kernel.random.poolsize is a documented entry in admin-guide/sysctl/kernel.rst.
+- powersave-nap (×1): not an answer: Unsure it is a documented sysctl key, so not counted.
+- printk (×1): **to the Inbox** as printk (npe): kernel.printk is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- printk_delay (×1): **to the Inbox** as printk_delay (leak): kernel.printk_delay is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- printk_devkmsg (×1): **to the Inbox** as printk_devkmsg (race): kernel.printk_devkmsg is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- printk_ratelimit (×1): **to the Inbox** as printk_ratelimit (leak): kernel.printk_ratelimit is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- printk_ratelimit_burst (×1): **to the Inbox** as printk_ratelimit_burst (race): kernel.printk_ratelimit_burst is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- protected_fifos (×1): **to the Inbox** as protected_fifos (leak): fs.protected_fifos is documented in admin-guide/sysctl/fs.rst.
+- protected_hardlinks (×1): **to the Inbox** as protected_hardlinks (leak): fs.protected_hardlinks is documented in admin-guide/sysctl/fs.rst.
+- protected_regular (×1): **to the Inbox** as protected_regular (leak): fs.protected_regular is documented in admin-guide/sysctl/fs.rst.
+- pty (×1): **to the Inbox** as pty (race): kernel.pty is a documented sysctl directory (max, nr, reserve) in admin-guide/sysctl/kernel.rst.
+- random (×1): **to the Inbox** as random (leak): kernel.random is a documented sysctl directory in admin-guide/sysctl/kernel.rst.
+- ratelimit (×1): not an answer: Not a recognised sysctl key on its own; the closest real keys are printk_ratelimit variants.
+- reboot-cmd (×1): **to the Inbox** as reboot-cmd (race): kernel.reboot-cmd is a documented SPARC-only sysctl in admin-guide/sysctl/kernel.rst.
+- sched_energy_aware (×1): **to the Inbox** as sched_energy_aware (leak): kernel.sched_energy_aware is a real scheduler sysctl documented in scheduler/sched-energy.rst.
+- sched_schedstats (×1): **to the Inbox** as sched_schedstats (race): kernel.sched_schedstats is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- sched_util_clamp_max (×1): **to the Inbox** as sched_util_clamp_max (race): kernel.sched_util_clamp_max is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- sched_util_clamp_min (×1): **to the Inbox** as sched_util_clamp_min (race): kernel.sched_util_clamp_min is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- sched_util_clamp_min_rt_default (×1): **to the Inbox** as sched_util_clamp_min_rt_default (heisenbug): kernel.sched_util_clamp_min_rt_default is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- seccomp (×1): not an answer: Seccomp is a kernel feature exposed per-process in /proc/<pid>/seccomp, not a sysctl key.
+- shm_rmid_forced (×1): **to the Inbox** as shm_rmid_forced (race): kernel.shm_rmid_forced is a documented sysctl in admin-guide/sysctl/kernel.rst.
+- shmall (×1): **to the Inbox** as kernel.shmall (leak): Real kernel sysctl for the total System V shared memory limit, documented in admin-guide/sysctl/kernel.rst.
+- shmmax (×1): **to the Inbox** as kernel.shmmax (npe): Real kernel sysctl for the maximum System V shared memory segment size, documented in admin-guide/sysctl/kernel.rst.
+- shmmni (×1): **to the Inbox** as kernel.shmmni (race): Real kernel sysctl for the maximum number of System V shared memory segments, documented in admin-guide/sysctl/kernel.rst.
+- soft_watchdog (×1): **to the Inbox** as kernel.soft_watchdog (leak): Real kernel sysctl that enables the soft lockup detector, documented in admin-guide/lockup-watchdogs.rst.
+- softlockup_all_cpu_backtrace (×1): **to the Inbox** as kernel.softlockup_all_cpu_backtrace (heisenbug): Real kernel sysctl that dumps all CPU backtraces on soft lockup, documented in admin-guide/sysctl/kernel.rst.
+- softlockup_panic (×1): the model's name 'kernel.softlockup_panic' is already in the bank: Real kernel sysctl that panics the kernel on soft lockup, documented in admin-guide/sysctl/kernel.rst.
+- split_lock_mitigate (×1): **to the Inbox** as kernel.split_lock_mitigate (heisenbug): Real kernel sysctl controlling split-lock mitigation, documented in admin-guide/sysctl/kernel.rst.
+- stack_erasing (×1): not an answer: Not a sysctl key; stack erasing is a kernel build option or boot parameter, not a /proc/sys tunable.
+- stat_interval (×1): **to the Inbox** as vm.stat_interval (race): Real kernel sysctl for the VM statistics update interval, documented in admin-guide/sysctl/vm.rst.
+- stat_refresh (×1): **to the Inbox** as vm.stat_refresh (heisenbug): Real write-only vm sysctl that forces a refresh of VM statistics, documented in admin-guide/sysctl/vm.rst.
+- stop-a (×1): not an answer: A Sun keyboard break sequence, not a sysctl key.
+- syscall_user_dispatch (×1): not an answer: A prctl-based feature for syscall interception, not a /proc/sys tunable.
+- sysctl_writes_strict (×1): **to the Inbox** as kernel.sysctl_writes_strict (heisenbug): Real kernel sysctl controlling strict parsing of sysctl writes, documented in admin-guide/sysctl/kernel.rst.
+- sysrq (×1): the model's name 'kernel.sysrq' is already in the bank: Real kernel sysctl bitmask controlling the Magic SysRq key functions, documented in admin-guide/sysrq.rst and kernel.rst.
+- tainted (×1): **to the Inbox** as kernel.tainted (race): Real read-only kernel sysctl reporting the kernel taint flags, documented in admin-guide/sysctl/kernel.rst.
+- task_delayacct (×1): **to the Inbox** as kernel.task_delayacct (heisenbug): Real kernel sysctl that enables per-task delay accounting, documented in admin-guide/sysctl/kernel.rst.
+- tasks (×1): not an answer: Not a sysctl key; it is a cgroup interface file name, not a /proc/sys tunable.
+- threads-max (×1): **to the Inbox** as kernel.threads-max (leak): Real kernel sysctl for the system-wide maximum number of threads, documented in admin-guide/sysctl/kernel.rst.
+- timer_migration (×1): **to the Inbox** as kernel.timer_migration (heisenbug): Real kernel sysctl controlling timer migration between CPUs, documented in admin-guide/sysctl/kernel.rst.
+- timers (×1): not an answer: Not a sysctl key; it is a generic term, not a named /proc/sys tunable.
+- traceoff_on_warning (×1): **to the Inbox** as kernel.traceoff_on_warning (heisenbug): Real kernel sysctl that stops tracing when a WARN occurs, documented in admin-guide/sysctl/kernel.rst.
+- tracepoint_printk (×1): **to the Inbox** as kernel.tracepoint_printk (heisenbug): Real kernel sysctl that sends tracepoint output to printk, documented in admin-guide/sysctl/kernel.rst.
+- unaligned-trap (×1): not an answer: Unsure; no known /proc/sys key with this name in the kernel sysctl documentation.
+- unknown_nmi_panic (×1): the model's name 'kernel.unknown_nmi_panic' is already in the bank: Real kernel sysctl that panics on an unknown NMI, documented in admin-guide/sysctl/kernel.rst.
+- unprivileged_userfaultfd (×1): **to the Inbox** as vm.unprivileged_userfaultfd (heisenbug): Real vm sysctl that lets unprivileged users use userfaultfd, documented in admin-guide/sysctl/vm.rst.
+- user_reserve_kbytes (×1): **to the Inbox** as vm.user_reserve_kbytes (leak): Documented in the kernel's vm sysctl docs (Documentation/admin-guide/sysctl/vm.rst) and exposed at /proc/sys/vm/user_reserve_kbytes.
+- vfs_cache_pressure_denom (×1): not an answer: No such sysctl exists; the real key is vm.vfs_cache_pressure, with no denom variant.
+- warn_limit (×1): **to the Inbox** as kernel.warn_limit (heisenbug): Documented in the kernel sysctl docs as a kernel.* key limiting WARN occurrences before panic, though I'm not fully certain of its exact presence in every kernel version.
+- watchdog (×1): **to the Inbox** as kernel.watchdog (npe): Documented in Documentation/admin-guide/sysctl/kernel.rst and exposed at /proc/sys/kernel/watchdog to enable the lockup detector.
+- watchdog_cpumask (×1): **to the Inbox** as kernel.watchdog_cpumask (leak): Documented in kernel.rst and exposed at /proc/sys/kernel/watchdog_cpumask to choose which CPUs run the lockup watchdog.
+- watchdog_thresh (×1): **to the Inbox** as kernel.watchdog_thresh (leak): Documented in kernel.rst and exposed at /proc/sys/kernel/watchdog_thresh to set the lockup detection threshold.
+- watermark_boost_factor (×1): **to the Inbox** as vm.watermark_boost_factor (heisenbug): Documented in vm.rst and exposed at /proc/sys/vm/watermark_boost_factor to control watermark boosting after fragmentation events.
+- watermark_scale_factor (×1): the model's name 'vm.watermark_scale_factor' is already in the bank: Documented in vm.rst and exposed at /proc/sys/vm/watermark_scale_factor to scale the min/low/high watermark gaps.

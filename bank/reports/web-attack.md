@@ -189,3 +189,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/web-attack.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Form grabbing (Wikipedia lists it in Web security exploits, but it is a malware technique (banking trojans capturing form data in the browser), not an attack on a web app or HTTP; out as malware behaviour.))
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Padding oracle attack, Abuse of Functionality, Blind XPath Injection, Content Spoofing, Cross-Frame Scripting, Cross-Site History Manipulation, Cross-Site Tracing, Cross-User Defacement, Cross-Site Cooking, Direct Dynamic Code Evaluation, Double Encoding, Email injection, Execution After Redirect, Forced browsing, Form action hijacking, Frame injection, Full Path Disclosure, HTTP/2 Rapid Reset attack, History sniffing, IDN homograph attack, IP spoofing via HTTP headers, Log injection, QRLJacking, RSQL injection, Reflected DOM injection, Regular expression denial of service, Resource injection, Self-XSS, Server-Side Includes, Session prediction, Web parameter tampering, Web skimming, Setting Manipulation.
+- Folded into an existing answer as an alias (3): HTTP header injection -> CRLF injection, XML external entity (XXE) attack -> XML external entity injection, Cookiemonster attack -> session hijacking.
+- Rejected to design/inbox-rejected/web-attack.md: 5.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): FREAK, Man-in-the-browser attack, Logjam.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/web-attack.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

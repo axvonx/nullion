@@ -1,0 +1,7245 @@
+# nullion missed guesses (Opus source finding, every fetched page's new items)
+
+## penetration-testing-tool · Name a penetration testing tool
+- $ 0trace.sh · ×1
+- $ 1password2john · ×1
+- $ 6lowpan-tester · ×1
+- $ 7z · ×1
+- $ 7z2john · ×1
+- $ 7za · ×1
+- $ 7zr · ×1
+- $ 7zz · ×1
+- $ AzureHound · ×1
+- $ DPAPImk2john · ×1
+- $ DumpsterDiver · ×1
+- $ FileCheck · ×1
+- $ PassDetective · ×1
+- $ PatchLeaks · ×1
+- $ SIPdump · ×1
+- $ Xtightvnc · ×1
+- $ _posh-common · ×1
+- $ a2disconf · ×1
+- $ a2dismod · ×1
+- $ a2dissite · ×1
+- $ a2enconf · ×1
+- $ a2enmod · ×1
+- $ a2ensite · ×1
+- $ a2query · ×1
+- $ ab · ×1
+- $ adaptixclient · ×1
+- $ adaptixserver · ×1
+- $ addpart · ×1
+- $ addr6 · ×1
+- $ addspn · ×1
+- $ adxcsouf2john · ×1
+- $ aem2john · ×1
+- $ affcat · ×1
+- $ affcompare · ×1
+- $ affconvert · ×1
+- $ affcopy · ×1
+- $ affcrypto · ×1
+- $ affdiskprint · ×1
+- $ affinfo · ×1
+- $ affix · ×1
+- $ affrecover · ×1
+- $ affsegment · ×1
+- $ affsign · ×1
+- $ affstats · ×1
+- $ affuse · ×1
+- $ affverify · ×1
+- $ affxml · ×1
+- $ afl-addseeds · ×1
+- $ afl-analyze · ×1
+- $ afl-c++ · ×1
+- $ afl-cc · ×1
+- $ afl-clang · ×1
+- $ afl-clang++ · ×1
+- $ afl-clang-fast · ×1
+- $ afl-clang-fast++ · ×1
+- $ afl-clang-lto · ×1
+- $ afl-clang-lto++ · ×1
+- $ afl-cmin · ×1
+- $ afl-cmin.awk · ×1
+- $ afl-cmin.bash · ×1
+- $ afl-cmin.py · ×1
+- $ afl-fuzz · ×1
+- $ afl-g++ · ×1
+- $ afl-g++-fast · ×1
+- $ afl-gcc · ×1
+- $ afl-gcc-fast · ×1
+- $ afl-gotcpu · ×1
+- $ afl-health · ×1
+- $ afl-ld-lto · ×1
+- $ afl-lto · ×1
+- $ afl-lto++ · ×1
+- $ afl-merge · ×1
+- $ afl-network-client · ×1
+- $ afl-network-server · ×1
+- $ afl-persistent-config · ×1
+- $ afl-plot · ×1
+- $ afl-showmap · ×1
+- $ afl-system-config · ×1
+- $ afl-tmin · ×1
+- $ afl-whatsup · ×1
+- $ agentxtrap · ×1
+- $ agetty · ×1
+- $ airbase-ng · ×1
+- $ airdecap-ng · ×1
+- $ airdecloak-ng · ×1
+- $ aireplay-ng · ×1
+- $ airgraph-ng · ×1
+- $ airmon-ng · ×1
+- $ airodump-join · ×1
+- $ airodump-ng · ×1
+- $ airolib-ng · ×1
+- $ airserv-ng · ×1
+- $ airtun-ng · ×1
+- $ airventriloquist-ng · ×1
+- $ aix2john · ×1
+- $ alias_generator · ×1
+- $ alias_generator.py · ×1
+- $ amap · ×1
+- $ amap6 · ×1
+- $ amapcrap · ×1
+- $ amdgpu-arch · ×1
+- $ analyze-build · ×1
+- $ andotp2john · ×1
+- $ androidbackup2john · ×1
+- $ androidfde2john · ×1
+- $ ansible2john · ×1
+- $ apache2 · ×1
+- $ apache2ctl · ×1
+- $ apachectl · ×1
+- $ apex2john · ×1
+- $ apop2john · ×1
+- $ applenotes2john · ×1
+- $ apxs · ×1
+- $ apxs2 · ×1
+- $ armitage · ×1
+- $ arp · ×1
+- $ arp-fingerprint · ×1
+- $ arp-scan · ×1
+- $ arp2ethers · ×1
+- $ arpaname · ×1
+- $ arpfetch · ×1
+- $ arpsnmp · ×1
+- $ arpspoof · ×1
+- $ arpwatch · ×1
+- $ aruba2john · ×1
+- $ asan_symbolize · ×1
+- $ ascii-xfr · ×1
+- $ asleap · ×1
+- $ asn2deb · ×1
+- $ ass · ×1
+- $ astraceroute · ×1
+- $ atftp · ×1
+- $ atftpd · ×1
+- $ atk6-address6 · ×1
+- $ atk6-alive6 · ×1
+- $ atk6-connect6 · ×1
+- $ atk6-connsplit6 · ×1
+- $ atk6-covert_send6 · ×1
+- $ atk6-covert_send6d · ×1
+- $ atk6-denial6 · ×1
+- $ atk6-detect-new-ip6 · ×1
+- $ atk6-detect_sniffer6 · ×1
+- $ atk6-dnsdict6 · ×1
+- $ atk6-dnsrevenum6 · ×1
+- $ atk6-dnssecwalk · ×1
+- $ atk6-dos-new-ip6 · ×1
+- $ atk6-dump_dhcp6 · ×1
+- $ atk6-dump_router6 · ×1
+- $ atk6-exploit6 · ×1
+- $ atk6-extract_hosts6 · ×1
+- $ atk6-fake_advertise6 · ×1
+- $ atk6-fake_dhcps6 · ×1
+- $ atk6-fake_dns6d · ×1
+- $ atk6-fake_dnsupdate6 · ×1
+- $ atk6-fake_mipv6 · ×1
+- $ atk6-fake_mld26 · ×1
+- $ atk6-fake_mld6 · ×1
+- $ atk6-fake_mldrouter6 · ×1
+- $ atk6-fake_pim6 · ×1
+- $ atk6-fake_router26 · ×1
+- $ atk6-fake_router6 · ×1
+- $ atk6-fake_solicitate6 · ×1
+- $ atk6-firewall6 · ×1
+- $ atk6-flood_advertise6 · ×1
+- $ atk6-flood_dhcpc6 · ×1
+- $ atk6-flood_mld26 · ×1
+- $ atk6-flood_mld6 · ×1
+- $ atk6-flood_mldrouter6 · ×1
+- $ atk6-flood_redir6 · ×1
+- $ atk6-flood_router26 · ×1
+- $ atk6-flood_router6 · ×1
+- $ atk6-flood_rs6 · ×1
+- $ atk6-flood_unreach6 · ×1
+- $ atk6-four2six · ×1
+- $ atk6-fragmentation6 · ×1
+- $ atk6-fragrouter6 · ×1
+- $ atk6-fuzz_dhcpc6 · ×1
+- $ atk6-fuzz_dhcps6 · ×1
+- $ atk6-fuzz_ip6 · ×1
+- $ atk6-implementation6 · ×1
+- $ atk6-implementation6d · ×1
+- $ atk6-inject_alive6 · ×1
+- $ atk6-inverse_lookup6 · ×1
+- $ atk6-kill_router6 · ×1
+- $ atk6-ndpexhaust26 · ×1
+- $ atk6-ndpexhaust6 · ×1
+- $ atk6-node_query6 · ×1
+- $ atk6-parasite6 · ×1
+- $ atk6-randicmp6 · ×1
+- $ atk6-redir6 · ×1
+- $ atk6-redirsniff6 · ×1
+- $ atk6-rsmurf6 · ×1
+- $ atk6-sendpees6 · ×1
+- $ atk6-sendpeesmp6 · ×1
+- $ atk6-smurf6 · ×1
+- $ atk6-thcping6 · ×1
+- $ atk6-thcsyn6 · ×1
+- $ atk6-toobig6 · ×1
+- $ atk6-toobigsniff6 · ×1
+- $ atk6-trace6 · ×1
+- $ atmail2john · ×1
+- $ atomic-operator · ×1
+- $ atomizer · ×1
+- $ authenticator2john · ×1
+- $ autoexpect · ×1
+- $ autopasswd · ×1
+- $ axcrypt2john · ×1
+- $ azurehound · ×1
+- $ b1ee · ×1
+- $ baksmali · ×1
+- $ base64conv · ×1
+- $ bbc · ×1
+- $ beef-xss · ×1
+- $ beef-xss-start · ×1
+- $ beef-xss-stop · ×1
+- $ berate_ap · ×1
+- $ besside-ng · ×1
+- $ besside-ng-crawler · ×1
+- $ bestcrypt2john · ×1
+- $ bestcryptve2john · ×1
+- $ bgrep · ×1
+- $ bihourly · ×1
+- $ binwalk · ×1
+- $ binwalk3 · ×1
+- $ bitcoin2john · ×1
+- $ bitlocker2john · ×1
+- $ bits · ×1
+- $ bitshares2john · ×1
+- $ bitwarden2john · ×1
+- $ bks2john · ×1
+- $ blackhole6 · ×1
+- $ blitz · ×1
+- $ blkcalc · ×1
+- $ blkcat · ×1
+- $ blkdeactivate · ×1
+- $ blkdiscard · ×1
+- $ blkid · ×1
+- $ blkls · ×1
+- $ blkpr · ×1
+- $ blkstat · ×1
+- $ blkzone · ×1
+- $ blockchain2john · ×1
+- $ blockdev · ×1
+- $ bloodhound-python · ×1
+- $ bloodhound-setup · ×1
+- $ bloodhound-start · ×1
+- $ bloodhound-stop · ×1
+- $ blue_hydra · ×1
+- $ bluemoon · ×1
+- $ bluetoothctl · ×1
+- $ bluetoothd · ×1
+- $ bnep-tester · ×1
+- $ bombardment · ×1
+- $ bpfc · ×1
+- $ brutesharkcli · ×1
+- $ bsondump · ×1
+- $ btattach · ×1
+- $ btmgmt · ×1
+- $ btmon · ×1
+- $ btvirt · ×1
+- $ buddy-ng · ×1
+- $ bugpoint · ×1
+- $ bulk_extractor · ×1
+- $ c-index-test · ×1
+- $ calc_stat · ×1
+- $ calicoctl · ×1
+- $ capinfos · ×1
+- $ captiveflask · ×1
+- $ captype · ×1
+- $ cardano2john · ×1
+- $ ccache2john · ×1
+- $ ccat · ×1
+- $ ccdecrypt · ×1
+- $ ccencrypt · ×1
+- $ ccguess · ×1
+- $ ccrypt · ×1
+- $ cdp · ×1
+- $ cewl · ×1
+- $ cfdisk · ×1
+- $ cgdisk · ×1
+- $ cge.pl · ×1
+- $ cgpt · ×1
+- $ chcpu · ×1
+- $ check_forensic · ×1
+- $ checkfy · ×1
+- $ checkfy.py · ×1
+- $ checkgid · ×1
+- $ checkrad · ×1
+- $ chg · ×1
+- $ chirpc · ×1
+- $ chirpw · ×1
+- $ chklastlog · ×1
+- $ chkrootkit · ×1
+- $ chkrootkit-daily · ×1
+- $ chkwtmp · ×1
+- $ chmem · ×1
+- $ chntpw · ×1
+- $ choom · ×1
+- $ chromedriver · ×1
+- $ chromeos-tpm-recovery · ×1
+- $ chromium · ×1
+- $ chromium-shell · ×1
+- $ chrt · ×1
+- $ cifs.idmap · ×1
+- $ cifs.upcall · ×1
+- $ cifscreds · ×1
+- $ cifsdd · ×1
+- $ cilium · ×1
+- $ ciphey · ×1
+- $ ciptool · ×1
+- $ cisco-decrypt · ×1
+- $ cisco2john · ×1
+- $ citrix · ×1
+- $ clamav-config · ×1
+- $ clamav-milter · ×1
+- $ clambc · ×1
+- $ clamconf · ×1
+- $ clamd · ×1
+- $ clamdscan · ×1
+- $ clamdtop · ×1
+- $ clamonacc · ×1
+- $ clamscan · ×1
+- $ clamsubmit · ×1
+- $ clang · ×1
+- $ clang++ · ×1
+- $ clang-check · ×1
+- $ clang-cl · ×1
+- $ clang-cpp · ×1
+- $ clang-doc · ×1
+- $ clang-extdef-mapping · ×1
+- $ clang-format · ×1
+- $ clang-format-diff · ×1
+- $ clang-include-cleaner · ×1
+- $ clang-include-fixer · ×1
+- $ clang-installapi · ×1
+- $ clang-linker-wrapper · ×1
+- $ clang-move · ×1
+- $ clang-nvlink-wrapper · ×1
+- $ clang-offload-bundler · ×1
+- $ clang-query · ×1
+- $ clang-refactor · ×1
+- $ clang-reorder-fields · ×1
+- $ clang-repl · ×1
+- $ clang-scan-deps · ×1
+- $ clang-sycl-linker · ×1
+- $ clang-tblgen · ×1
+- $ clang-tidy · ×1
+- $ clangd · ×1
+- $ cloud_enum · ×1
+- $ cmedb · ×1
+- $ code · ×1
+- $ code-oss · ×1
+- $ coinomi2john · ×1
+- $ col · ×1
+- $ colcrt · ×1
+- $ colly · ×1
+- $ colorize · ×1
+- $ colrm · ×1
+- $ column · ×1
+- $ command-not-found · ×1
+- $ copy-router-config.pl · ×1
+- $ copyfilerange · ×1
+- $ coresched · ×1
+- $ cosign · ×1
+- $ cowpatty · ×1
+- $ cprepair · ×1
+- $ cracf2john · ×1
+- $ crictl · ×1
+- $ critest · ×1
+- $ cryptdir · ×1
+- $ cryptdisks_start · ×1
+- $ cryptdisks_stop · ×1
+- $ cryptsetup · ×1
+- $ cryptsetup-ssh · ×1
+- $ cstool · ×1
+- $ ctdb · ×1
+- $ ctdb_diagnostics · ×1
+- $ ctdbd · ×1
+- $ ctrlaltdel · ×1
+- $ cupid-hostapd · ×1
+- $ cupid-hostapd_cli · ×1
+- $ cupid-wpa_cli · ×1
+- $ cupid-wpa_passphrase · ×1
+- $ cupid-wpa_supplicant · ×1
+- $ curl · ×1
+- $ curl-config · ×1
+- $ curvetun · ×1
+- $ cutter · ×1
+- $ cvtsudoers · ×1
+- $ cymothoa · ×1
+- $ d2j-apk-sign · ×1
+- $ d2j-asm-verify · ×1
+- $ d2j-baksmali · ×1
+- $ d2j-decrypt-string · ×1
+- $ d2j-dex-weaver · ×1
+- $ d2j-dex2jar · ×1
+- $ d2j-dex2smali · ×1
+- $ d2j-jar-access · ×1
+- $ d2j-jar-weaver · ×1
+- $ d2j-jar2dex · ×1
+- $ d2j-jar2jasmin · ×1
+- $ d2j-jasmin2jar · ×1
+- $ d2j-smali · ×1
+- $ d2j-std-apk · ×1
+- $ d2j_invoke · ×1
+- $ dashlane2john · ×1
+- $ dbwrap_tool · ×1
+- $ dceoversmb · ×1
+- $ dcrack · ×1
+- $ dd_rescue · ×1
+- $ ddcmon · ×1
+- $ ddns-confgen · ×1
+- $ decode-dimms · ×1
+- $ decode-edid · ×1
+- $ decode-vaio · ×1
+- $ decryptdir · ×1
+- $ dedupe · ×1
+- $ deepsound2john · ×1
+- $ defectdojo · ×1
+- $ defectdojo-start · ×1
+- $ defectdojo-stop · ×1
+- $ delpart · ×1
+- $ delv · ×1
+- $ dev_debug_vboot · ×1
+- $ dex-tools · ×1
+- $ dfkaa · ×1
+- $ dh_apache2 · ×1
+- $ dhcpig · ×1
+- $ dhcpig-web · ×1
+- $ dhcpx · ×1
+- $ diagtool · ×1
+- $ dictstat · ×1
+- $ die · ×1
+- $ diec · ×1
+- $ diel · ×1
+- $ dig · ×1
+- $ dirb-gendict · ×1
+- $ diskcryptor2john · ×1
+- $ dislocate · ×1
+- $ dislocker · ×1
+- $ dislocker-bek · ×1
+- $ dislocker-file · ×1
+- $ dislocker-find · ×1
+- $ dislocker-fuse · ×1
+- $ dislocker-metadata · ×1
+- $ dltest · ×1
+- $ dmesg · ×1
+- $ dmeventd · ×1
+- $ dmg2john · ×1
+- $ dmsetup · ×1
+- $ dmstats · ×1
+- $ dns-rebind · ×1
+- $ dns2tcpc · ×1
+- $ dns2tcpd · ×1
+- $ dnscat · ×1
+- $ dnscat2-server · ×1
+- $ dnsmap · ×1
+- $ dnsmap-bulk · ×1
+- $ dnssec-cds · ×1
+- $ dnssec-dsfromkey · ×1
+- $ dnssec-importkey · ×1
+- $ dnssec-keyfromlabel · ×1
+- $ dnssec-keygen · ×1
+- $ dnssec-ksr · ×1
+- $ dnssec-revoke · ×1
+- $ dnssec-settime · ×1
+- $ dnssec-signzone · ×1
+- $ dnssec-verify · ×1
+- $ dnsspoof · ×1
+- $ dnstap-read · ×1
+- $ dnstool · ×1
+- $ do_post · ×1
+- $ domainfy · ×1
+- $ domainfy.py · ×1
+- $ donut · ×1
+- $ dos2unix · ×1
+- $ dpl4hydra · ×1
+- $ dploot · ×1
+- $ dradis · ×1
+- $ dradis-start · ×1
+- $ dradis-stop · ×1
+- $ dscan · ×1
+- $ dsniff · ×1
+- $ dsymutil · ×1
+- $ dump_fmap · ×1
+- $ dump_kernel_config · ×1
+- $ dumpcap · ×1
+- $ dupemap · ×1
+- $ dvwa-start · ×1
+- $ dvwa-stop · ×1
+- $ eapmd5tojohn · ×1
+- $ easside-ng · ×1
+- $ ecryptfs2john · ×1
+- $ edb · ×1
+- $ editcap · ×1
+- $ ejabberd2john · ×1
+- $ eject · ×1
+- $ electrum2john · ×1
+- $ enable_dev_usb_boot · ×1
+- $ encdatavault2john · ×1
+- $ encfs2john · ×1
+- $ encode_keychange · ×1
+- $ enosys · ×1
+- $ enpass2john · ×1
+- $ enpass5tojohn · ×1
+- $ ethereum2john · ×1
+- $ ettercap-pkexec · ×1
+- $ etterfilter · ×1
+- $ etterlog · ×1
+- $ eventlogadm · ×1
+- $ evil-winrm-py · ×1
+- $ evilgrade · ×1
+- $ evilqr3 · ×1
+- $ ewfacquire · ×1
+- $ ewfacquirestream · ×1
+- $ ewfdebug · ×1
+- $ ewfexport · ×1
+- $ ewfinfo · ×1
+- $ ewfmount · ×1
+- $ ewfrecover · ×1
+- $ ewfverify · ×1
+- $ ewp · ×1
+- $ exch · ×1
+- $ exe2hex · ×1
+- $ exifgrep · ×1
+- $ exifprobe · ×1
+- $ exiftool · ×1
+- $ exiv2 · ×1
+- $ expect · ×1
+- $ expect8.6 · ×1
+- $ expect9.1 · ×1
+- $ expect_autoexpect · ×1
+- $ expect_autopasswd · ×1
+- $ expect_cryptdir · ×1
+- $ expect_decryptdir · ×1
+- $ expect_dislocate · ×1
+- $ expect_kibitz · ×1
+- $ expect_lpunlock · ×1
+- $ expect_mkpasswd · ×1
+- $ expect_multixterm · ×1
+- $ expect_passmass · ×1
+- $ expect_rftp · ×1
+- $ expect_rlogin-cwd · ×1
+- $ expect_timed-read · ×1
+- $ expect_timed-run · ×1
+- $ expect_tknewsbiff · ×1
+- $ expect_tkpasswd · ×1
+- $ expect_unbuffer · ×1
+- $ expect_weather · ×1
+- $ expect_xkibitz · ×1
+- $ expect_xpstat · ×1
+- $ experttune · ×1
+- $ exploitdb · ×1
+- $ exploitdb-bin-sploit · ×1
+- $ exportfs · ×1
+- $ eyewitness · ×1
+- $ ezhexviewer · ×1
+- $ f18-parse-demo · ×1
+- $ fab-cewl · ×1
+- $ fadvise · ×1
+- $ fallocate · ×1
+- $ fang · ×1
+- $ fantaip · ×1
+- $ faraday · ×1
+- $ faraday-beat · ×1
+- $ faraday-dispatcher · ×1
+- $ faraday-manage · ×1
+- $ faraday-server · ×1
+- $ faraday-start · ×1
+- $ faraday-stop · ×1
+- $ faraday-worker · ×1
+- $ faraday-worker-gevent · ×1
+- $ fcat · ×1
+- $ fcgistarter · ×1
+- $ fcrackzip · ×1
+- $ fcrackzipinfo · ×1
+- $ fdisk · ×1
+- $ ffind · ×1
+- $ fidentify · ×1
+- $ filan · ×1
+- $ file2cable · ×1
+- $ filecompare · ×1
+- $ filesnarf · ×1
+- $ filezilla2john · ×1
+- $ fincore · ×1
+- $ find-all-symbols · ×1
+- $ findfs · ×1
+- $ findmnt · ×1
+- $ fir-lsp-server · ×1
+- $ fir-opt · ×1
+- $ fiwalk · ×1
+- $ fixparts · ×1
+- $ fixproc · ×1
+- $ flang · ×1
+- $ flang-new · ×1
+- $ flashrom · ×1
+- $ flock · ×1
+- $ flow6 · ×1
+- $ flowtop · ×1
+- $ fls · ×1
+- $ fpc · ×1
+- $ fping · ×1
+- $ fping6 · ×1
+- $ frag6 · ×1
+- $ free · ×1
+- $ freeradius · ×1
+- $ freerdp-proxy · ×1
+- $ freerdp-proxy3 · ×1
+- $ freerdp-shadow-cli · ×1
+- $ freerdp-shadow-cli3 · ×1
+- $ freport · ×1
+- $ freshclam · ×1
+- $ freshquark · ×1
+- $ fsadm · ×1
+- $ fsck · ×1
+- $ fsck.cramfs · ×1
+- $ fsck.minix · ×1
+- $ fsck.winregfs · ×1
+- $ fsfreeze · ×1
+- $ fsfs-access-map · ×1
+- $ fsfs-stats · ×1
+- $ fsidd · ×1
+- $ fsstat · ×1
+- $ fstrim · ×1
+- $ ftest · ×1
+- $ ftestd · ×1
+- $ ftguess · ×1
+- $ futility · ×1
+- $ fvde2john · ×1
+- $ fwb_compile_all · ×1
+- $ fwb_iosacl · ×1
+- $ fwb_ipf · ×1
+- $ fwb_ipfw · ×1
+- $ fwb_ipt · ×1
+- $ fwb_pf · ×1
+- $ fwb_pix · ×1
+- $ fwb_procurve_acl · ×1
+- $ fwbedit · ×1
+- $ fwbuilder · ×1
+- $ gap-tester · ×1
+- $ gausscombinator · ×1
+- $ gaussfilter · ×1
+- $ gbb_utility · ×1
+- $ gcore · ×1
+- $ gdb · ×1
+- $ gdb-add-index · ×1
+- $ gdb-multiarch · ×1
+- $ gdbserver · ×1
+- $ gdbtui · ×1
+- $ gdisk · ×1
+- $ geckodriver · ×1
+- $ geli2john · ×1
+- $ gencat · ×1
+- $ generic_chunked · ×1
+- $ generic_listen_tcp · ×1
+- $ generic_send_tcp · ×1
+- $ generic_send_udp · ×1
+- $ genkeys · ×1
+- $ genmkvpwd · ×1
+- $ genpmk · ×1
+- $ gentest · ×1
+- $ get-iab · ×1
+- $ get-oui · ×1
+- $ getcifsacl · ×1
+- $ getconf · ×1
+- $ getent · ×1
+- $ getino · ×1
+- $ getopt · ×1
+- $ getpass · ×1
+- $ getty · ×1
+- $ git · ×1
+- $ git-clang-format · ×1
+- $ git-cvsserver · ×1
+- $ git-receive-pack · ×1
+- $ git-shell · ×1
+- $ git-upload-archive · ×1
+- $ git-upload-pack · ×1
+- $ gitea2john · ×1
+- $ gitk · ×1
+- $ gitleaks · ×1
+- $ go-donut · ×1
+- $ gopherd · ×1
+- $ gophish-start · ×1
+- $ gophish-stop · ×1
+- $ gparted · ×1
+- $ gpg2john · ×1
+- $ grokevt-addlog · ×1
+- $ grokevt-builddb · ×1
+- $ grokevt-dumpmsgs · ×1
+- $ grokevt-findlogs · ×1
+- $ grokevt-parselog · ×1
+- $ grokevt-ripdll · ×1
+- $ gs-mount · ×1
+- $ gs-netcat · ×1
+- $ gs-sftp · ×1
+- $ gsocket · ×1
+- $ gstack · ×1
+- $ gtkhash · ×1
+- $ gvimtutor · ×1
+- $ gvm-check-setup · ×1
+- $ gvm-setup · ×1
+- $ gvm-start · ×1
+- $ gvm-stop · ×1
+- $ hackrf_biast · ×1
+- $ hackrf_clock · ×1
+- $ hackrf_cpldjtag · ×1
+- $ hackrf_debug · ×1
+- $ hackrf_info · ×1
+- $ hackrf_operacake · ×1
+- $ hackrf_spiflash · ×1
+- $ hackrf_sweep · ×1
+- $ hackrf_transfer · ×1
+- $ halflife · ×1
+- $ hardlink · ×1
+- $ hashdeep · ×1
+- $ hb-honeypot · ×1
+- $ hb_honeypot.pl · ×1
+- $ hccap2john · ×1
+- $ hccapx2john · ×1
+- $ hci-tester · ×1
+- $ hciattach · ×1
+- $ hciconfig · ×1
+- $ hcitool · ×1
+- $ hcxeiutool · ×1
+- $ hcxhash2cap · ×1
+- $ hcxhashtool · ×1
+- $ hcxpcapngtool · ×1
+- $ hcxpmktool · ×1
+- $ hcxpottool · ×1
+- $ hcxpsktool · ×1
+- $ hcxwltool · ×1
+- $ hd · ×1
+- $ helm · ×1
+- $ helpztags · ×1
+- $ hex2hcd · ×1
+- $ hex2raw · ×1
+- $ hexdig · ×1
+- $ hexdump · ×1
+- $ hexeditor · ×1
+- $ hexinject · ×1
+- $ hexstrike_mcp · ×1
+- $ hexstrike_server · ×1
+- $ hexwalk · ×1
+- $ hfind · ×1
+- $ hfp · ×1
+- $ hg · ×1
+- $ hg-ssh · ×1
+- $ hivexget · ×1
+- $ hivexml · ×1
+- $ hivexregedit · ×1
+- $ hivexsh · ×1
+- $ hmaptool · ×1
+- $ host · ×1
+- $ hostapd-mana · ×1
+- $ hostapd-mana_cli · ×1
+- $ hostapd-wpe · ×1
+- $ hostapd-wpe_cli · ×1
+- $ hotpatcher · ×1
+- $ hsrp · ×1
+- $ htcacheclean · ×1
+- $ htdbm · ×1
+- $ htdigest · ×1
+- $ htdigest2john · ×1
+- $ html2dic · ×1
+- $ htpasswd · ×1
+- $ htsserver · ×1
+- $ httrack · ×1
+- $ httxt2dbm · ×1
+- $ hugetop · ×1
+- $ hwasan_symbolize · ×1
+- $ hwclock · ×1
+- $ hydra-wizard · ×1
+- $ i2c-stub-from-dump · ×1
+- $ i2cdetect · ×1
+- $ i2cdump · ×1
+- $ i2cget · ×1
+- $ i2cset · ×1
+- $ i2ctransfer · ×1
+- $ i386 · ×1
+- $ ibmiscanner2john · ×1
+- $ icat · ×1
+- $ icmp6 · ×1
+- $ icmp_redirect · ×1
+- $ iconv · ×1
+- $ iconvconfig · ×1
+- $ idl2deb · ×1
+- $ idl2wrs · ×1
+- $ ifconfig · ×1
+- $ ifind · ×1
+- $ ifpps · ×1
+- $ igrp · ×1
+- $ ike-scan · ×1
+- $ ikescan2john · ×1
+- $ ils · ×1
+- $ img_cat · ×1
+- $ img_stat · ×1
+- $ imhex · ×1
+- $ imhex-updater · ×1
+- $ impacket-addcomputer · ×1
+- $ impacket-atexec · ×1
+- $ impacket-changepasswd · ×1
+- $ impacket-dacledit · ×1
+- $ impacket-dcomexec · ×1
+- $ impacket-dpapi · ×1
+- $ impacket-esentutl · ×1
+- $ impacket-exchanger · ×1
+- $ impacket-lookupsid · ×1
+- $ impacket-machine_role · ×1
+- $ impacket-mimikatz · ×1
+- $ impacket-mqtt_check · ×1
+- $ impacket-mssqlclient · ×1
+- $ impacket-net · ×1
+- $ impacket-netview · ×1
+- $ impacket-ntfs-read · ×1
+- $ impacket-ntlmrelayx · ×1
+- $ impacket-owneredit · ×1
+- $ impacket-ping · ×1
+- $ impacket-ping6 · ×1
+- $ impacket-psexec · ×1
+- $ impacket-rbcd · ×1
+- $ impacket-rdp_check · ×1
+- $ impacket-reg · ×1
+- $ impacket-rpcdump · ×1
+- $ impacket-rpcmap · ×1
+- $ impacket-samrdump · ×1
+- $ impacket-secretsdump · ×1
+- $ impacket-services · ×1
+- $ impacket-smbclient · ×1
+- $ impacket-smbexec · ×1
+- $ impacket-smbserver · ×1
+- $ impacket-sniff · ×1
+- $ impacket-sniffer · ×1
+- $ impacket-split · ×1
+- $ impacket-ticketer · ×1
+- $ impacket-tstool · ×1
+- $ impacket-wmiexec · ×1
+- $ impacket-wmipersist · ×1
+- $ impacket-wmiquery · ×1
+- $ in.tftpd · ×1
+- $ inetmask · ×1
+- $ integritysetup · ×1
+- $ intercept-build · ×1
+- $ ioctl-tester · ×1
+- $ iodine · ×1
+- $ iodine-client-start · ×1
+- $ iodined · ×1
+- $ ionice · ×1
+- $ ios7tojohn · ×1
+- $ ipcmk · ×1
+- $ ipcrm · ×1
+- $ ipcs · ×1
+- $ ipmaddr · ×1
+- $ iptunnel · ×1
+- $ irdp · ×1
+- $ irdpresponder · ×1
+- $ iso-tester · ×1
+- $ isosize · ×1
+- $ isotest · ×1
+- $ istat · ×1
+- $ itrace · ×1
+- $ itunes_backup2john · ×1
+- $ ivre · ×1
+- $ ivstools · ×1
+- $ iwork2john · ×1
+- $ jadx · ×1
+- $ jadx-gui · ×1
+- $ jboss-linux · ×1
+- $ jboss-win · ×1
+- $ jcat · ×1
+- $ jls · ×1
+- $ joplin · ×1
+- $ joplin-cli · ×1
+- $ jpackage · ×1
+- $ jpeg_extract · ×1
+- $ jsql · ×1
+- $ jsql-injection · ×1
+- $ juice-shop · ×1
+- $ juice-shop-start · ×1
+- $ juice-shop-stop · ×1
+- $ jumbo6 · ×1
+- $ kal · ×1
+- $ kali-deprecated · ×1
+- $ kali-motd · ×1
+- $ kali-server-mcp · ×1
+- $ kali-service-start · ×1
+- $ kali-service-stop · ×1
+- $ kali-setup · ×1
+- $ kali-treecd · ×1
+- $ kali-winexec · ×1
+- $ kdcdump2john · ×1
+- $ keepass2john · ×1
+- $ keplr2john · ×1
+- $ keychain2john · ×1
+- $ keyring2john · ×1
+- $ keystore2john · ×1
+- $ kibitz · ×1
+- $ kill · ×1
+- $ kirbi2john · ×1
+- $ kismet_cap_cell_at · ×1
+- $ kismet_cap_cell_diag · ×1
+- $ kismet_cap_kismetdb · ×1
+- $ kismet_cap_linux_wifi · ×1
+- $ kismet_cap_lorapipe · ×1
+- $ kismet_cap_nrf_51822 · ×1
+- $ kismet_cap_nrf_52840 · ×1
+- $ kismet_cap_nxp_kw41z · ×1
+- $ kismet_cap_pcapfile · ×1
+- $ kismet_cap_sdr_rtl433 · ×1
+- $ kismet_cap_sdr_rtlais · ×1
+- $ kismet_cap_ti_cc_2531 · ×1
+- $ kismet_cap_ti_cc_2540 · ×1
+- $ kismet_cap_usbwifi · ×1
+- $ kismet_discovery · ×1
+- $ kismet_eventbus · ×1
+- $ kismet_proxytest · ×1
+- $ kismet_server · ×1
+- $ kismet_usbserial · ×1
+- $ kismetdb_clean · ×1
+- $ kismetdb_dump_devices · ×1
+- $ kismetdb_statistics · ×1
+- $ kismetdb_to_atlog · ×1
+- $ kismetdb_to_celllog · ×1
+- $ kismetdb_to_gpx · ×1
+- $ kismetdb_to_hdlc · ×1
+- $ kismetdb_to_kml · ×1
+- $ kismetdb_to_pcap · ×1
+- $ kismetdb_to_wiglecsv · ×1
+- $ known_hosts2john · ×1
+- $ koi · ×1
+- $ koifuscator · ×1
+- $ koireview · ×1
+- $ krb2john · ×1
+- $ krbrelayx · ×1
+- $ kstats · ×1
+- $ kustomize · ×1
+- $ kvm · ×1
+- $ kwallet2john · ×1
+- $ l2cap-tester · ×1
+- $ l2ping · ×1
+- $ l2test · ×1
+- $ lastlog2 · ×1
+- $ lastpass2john · ×1
+- $ ld.lld · ×1
+- $ ld.so · ×1
+- $ ld64.lld · ×1
+- $ ldapdomaindump · ×1
+- $ ldattach · ×1
+- $ ldbadd · ×1
+- $ ldbdel · ×1
+- $ ldbedit · ×1
+- $ ldbmodify · ×1
+- $ ldbrename · ×1
+- $ ldbsearch · ×1
+- $ ldconfig · ×1
+- $ ldd · ×1
+- $ ldd2bloodhound · ×1
+- $ ldd2pretty · ×1
+- $ ldif2john · ×1
+- $ lft.db · ×1
+- $ libreoffice2john · ×1
+- $ ligolo-agent · ×1
+- $ ligolo-mp · ×1
+- $ ligolo-mp-client · ×1
+- $ ligolo-proxy · ×1
+- $ line_send_tcp · ×1
+- $ linpeas · ×1
+- $ linux32 · ×1
+- $ linux64 · ×1
+- $ lion2john · ×1
+- $ llc · ×1
+- $ lld · ×1
+- $ lld-link · ×1
+- $ lldb · ×1
+- $ lldb-argdumper · ×1
+- $ lldb-dap · ×1
+- $ lldb-instr · ×1
+- $ lldb-server · ×1
+- $ lli · ×1
+- $ lli-child-target · ×1
+- $ llvm-addr2line · ×1
+- $ llvm-ar · ×1
+- $ llvm-as · ×1
+- $ llvm-bcanalyzer · ×1
+- $ llvm-bitcode-strip · ×1
+- $ llvm-bolt · ×1
+- $ llvm-bolt-heatmap · ×1
+- $ llvm-boltdiff · ×1
+- $ llvm-c-test · ×1
+- $ llvm-cat · ×1
+- $ llvm-cfi-verify · ×1
+- $ llvm-cgdata · ×1
+- $ llvm-config · ×1
+- $ llvm-count · ×1
+- $ llvm-cov · ×1
+- $ llvm-ctxprof-util · ×1
+- $ llvm-cvtres · ×1
+- $ llvm-cxxdump · ×1
+- $ llvm-cxxfilt · ×1
+- $ llvm-cxxmap · ×1
+- $ llvm-debuginfod · ×1
+- $ llvm-debuginfod-find · ×1
+- $ llvm-diff · ×1
+- $ llvm-dis · ×1
+- $ llvm-dlltool · ×1
+- $ llvm-dwarfdump · ×1
+- $ llvm-dwarfutil · ×1
+- $ llvm-dwp · ×1
+- $ llvm-exegesis · ×1
+- $ llvm-extract · ×1
+- $ llvm-gsymutil · ×1
+- $ llvm-ifs · ×1
+- $ llvm-jitlink · ×1
+- $ llvm-jitlink-executor · ×1
+- $ llvm-lib · ×1
+- $ llvm-libtool-darwin · ×1
+- $ llvm-link · ×1
+- $ llvm-lipo · ×1
+- $ llvm-lit · ×1
+- $ llvm-lto · ×1
+- $ llvm-lto2 · ×1
+- $ llvm-mc · ×1
+- $ llvm-mca · ×1
+- $ llvm-ml · ×1
+- $ llvm-ml64 · ×1
+- $ llvm-modextract · ×1
+- $ llvm-mt · ×1
+- $ llvm-nm · ×1
+- $ llvm-not · ×1
+- $ llvm-objcopy · ×1
+- $ llvm-objdump · ×1
+- $ llvm-opt-report · ×1
+- $ llvm-otool · ×1
+- $ llvm-pdbutil · ×1
+- $ llvm-profdata · ×1
+- $ llvm-profgen · ×1
+- $ llvm-ranlib · ×1
+- $ llvm-rc · ×1
+- $ llvm-readelf · ×1
+- $ llvm-readobj · ×1
+- $ llvm-readtapi · ×1
+- $ llvm-reduce · ×1
+- $ llvm-remarkutil · ×1
+- $ llvm-rtdyld · ×1
+- $ llvm-sim · ×1
+- $ llvm-size · ×1
+- $ llvm-split · ×1
+- $ llvm-split-file · ×1
+- $ llvm-stress · ×1
+- $ llvm-strings · ×1
+- $ llvm-strip · ×1
+- $ llvm-symbolizer · ×1
+- $ llvm-tblgen · ×1
+- $ llvm-tli-checker · ×1
+- $ llvm-undname · ×1
+- $ llvm-windres · ×1
+- $ llvm-xray · ×1
+- $ llvm-yaml-bench · ×1
+- $ locale · ×1
+- $ locale-gen · ×1
+- $ localedef · ×1
+- $ locktest · ×1
+- $ logger · ×1
+- $ login · ×1
+- $ logresolve · ×1
+- $ look · ×1
+- $ losetup · ×1
+- $ lotus2john · ×1
+- $ lpunlock · ×1
+- $ lsar · ×1
+- $ lsblk · ×1
+- $ lsclocks · ×1
+- $ lscpu · ×1
+- $ lsfd · ×1
+- $ lsipc · ×1
+- $ lsirq · ×1
+- $ lslocks · ×1
+- $ lslogins · ×1
+- $ lsmem · ×1
+- $ lsns · ×1
+- $ lsof · ×1
+- $ lspst · ×1
+- $ ltdbtool · ×1
+- $ luks2john · ×1
+- $ luksformat · ×1
+- $ lvchange · ×1
+- $ lvconvert · ×1
+- $ lvcreate · ×1
+- $ lvdisplay · ×1
+- $ lvextend · ×1
+- $ lvm · ×1
+- $ lvmconfig · ×1
+- $ lvmdbusd · ×1
+- $ lvmdiskscan · ×1
+- $ lvmdump · ×1
+- $ lvmlockctl · ×1
+- $ lvmlockd · ×1
+- $ lvmpolld · ×1
+- $ lvmsadc · ×1
+- $ lvmsar · ×1
+- $ lvreduce · ×1
+- $ lvremove · ×1
+- $ lvrename · ×1
+- $ lvresize · ×1
+- $ lvs · ×1
+- $ lvscan · ×1
+- $ mac2john · ×1
+- $ mac2unix · ×1
+- $ macof · ×1
+- $ mactime · ×1
+- $ magicrescue · ×1
+- $ magicsort · ×1
+- $ mailer · ×1
+- $ mailfy · ×1
+- $ mailfy.py · ×1
+- $ mailsnarf · ×1
+- $ makeivs-ng · ×1
+- $ maskgen · ×1
+- $ masktest · ×1
+- $ massagevendor · ×1
+- $ mausezahn · ×1
+- $ mc · ×1
+- $ mcafee_epo2john · ×1
+- $ mcdiff · ×1
+- $ mcedit · ×1
+- $ mcookie · ×1
+- $ mcp-server · ×1
+- $ mcview · ×1
+- $ md5deep · ×1
+- $ mdb-array · ×1
+- $ mdb-count · ×1
+- $ mdb-export · ×1
+- $ mdb-header · ×1
+- $ mdb-hexdump · ×1
+- $ mdb-import · ×1
+- $ mdb-json · ×1
+- $ mdb-parsecsv · ×1
+- $ mdb-prop · ×1
+- $ mdb-queries · ×1
+- $ mdb-schema · ×1
+- $ mdb-sql · ×1
+- $ mdb-tables · ×1
+- $ mdb-ver · ×1
+- $ mdig · ×1
+- $ mdsearch · ×1
+- $ memusage · ×1
+- $ memusagestat · ×1
+- $ merge-fdata · ×1
+- $ mergebad · ×1
+- $ mergecap · ×1
+- $ merlin-agent · ×1
+- $ merlinserver · ×1
+- $ mesh-cfgclient · ×1
+- $ mesh-cfgtest · ×1
+- $ mesh-tester · ×1
+- $ meshctl · ×1
+- $ messi · ×1
+- $ mfbc · ×1
+- $ mfile · ×1
+- $ mgmt-tester · ×1
+- $ mib2c · ×1
+- $ mib2c-update · ×1
+- $ mii-tool · ×1
+- $ minicom · ×1
+- $ miredo · ×1
+- $ miredo-checkconf · ×1
+- $ miredo-server · ×1
+- $ mitmdump · ×1
+- $ mitmrelay · ×1
+- $ mitmweb · ×1
+- $ mkfs · ×1
+- $ mkfs.bfs · ×1
+- $ mkfs.cramfs · ×1
+- $ mkfs.minix · ×1
+- $ mkpasswd · ×1
+- $ mkswap · ×1
+- $ mkvcalcproba · ×1
+- $ mldq6 · ×1
+- $ mmcat · ×1
+- $ mmdbresolve · ×1
+- $ mmls · ×1
+- $ mmstat · ×1
+- $ modularize · ×1
+- $ monero2john · ×1
+- $ money2john · ×1
+- $ mongodump · ×1
+- $ mongoexport · ×1
+- $ mongofiles · ×1
+- $ mongoimport · ×1
+- $ mongorestore · ×1
+- $ mongostat · ×1
+- $ more · ×1
+- $ mosquitto2john · ×1
+- $ mount · ×1
+- $ mount.cifs · ×1
+- $ mount.nfs · ×1
+- $ mount.nfs4 · ×1
+- $ mount.smb3 · ×1
+- $ mount.winregfs · ×1
+- $ mountpoint · ×1
+- $ mountstats · ×1
+- $ mozilla2john · ×1
+- $ mp32 · ×1
+- $ mp64 · ×1
+- $ mpaltalk · ×1
+- $ mpris-proxy · ×1
+- $ mraptor · ×1
+- $ msf-egghunter · ×1
+- $ msf-exe2vba · ×1
+- $ msf-exe2vbs · ×1
+- $ msf-find_badchars · ×1
+- $ msf-halflm_second · ×1
+- $ msf-hmac_sha1_crack · ×1
+- $ msf-java_deserializer · ×1
+- $ msf-jsobfu · ×1
+- $ msf-makeiplist · ×1
+- $ msf-md5_lookup · ×1
+- $ msf-metasm_shell · ×1
+- $ msf-msf_irb_shell · ×1
+- $ msf-nasm_shell · ×1
+- $ msf-pattern_create · ×1
+- $ msf-pattern_offset · ×1
+- $ msf-pdf2xdp · ×1
+- $ msf-virustotal · ×1
+- $ msfconsole · ×1
+- $ msfd · ×1
+- $ msfdb · ×1
+- $ msfrpc · ×1
+- $ msfrpcd · ×1
+- $ msfupdate · ×1
+- $ msfvenom · ×1
+- $ msgsnarf · ×1
+- $ msibuild · ×1
+- $ msidiff · ×1
+- $ msidump · ×1
+- $ msiextract · ×1
+- $ msiinfo · ×1
+- $ msodde · ×1
+- $ msrpcfuzz · ×1
+- $ msrpcfuzz_udp · ×1
+- $ mtrace · ×1
+- $ multibit2john · ×1
+- $ multiforcer · ×1
+- $ multixterm · ×1
+- $ mvxattr · ×1
+- $ mwmail · ×1
+- $ myrescue · ×1
+- $ myrescue-bitmap2ppm · ×1
+- $ myrescue-stat · ×1
+- $ na6 · ×1
+- $ name-that-hash · ×1
+- $ named · ×1
+- $ named-checkconf · ×1
+- $ named-checkzone · ×1
+- $ named-compilezone · ×1
+- $ named-journalprint · ×1
+- $ named-nzd2nzf · ×1
+- $ named-rrchecker · ×1
+- $ namei · ×1
+- $ nameif · ×1
+- $ nasm · ×1
+- $ nc.traditional · ×1
+- $ ncat · ×1
+- $ ndiff · ×1
+- $ ndisasm · ×1
+- $ ndrdump · ×1
+- $ neo2john · ×1
+- $ net · ×1
+- $ net-snmp-config · ×1
+- $ netenum · ×1
+- $ netsniff-ng · ×1
+- $ netstat · ×1
+- $ netwag · ×1
+- $ netwox · ×1
+- $ newgrp · ×1
+- $ nexus-adb · ×1
+- $ nexus-fastboot · ×1
+- $ nfsconf · ×1
+- $ nfsdcld · ×1
+- $ nfsdclddb · ×1
+- $ nfsdclnts · ×1
+- $ nfsdctl · ×1
+- $ nfsidmap · ×1
+- $ nfsiostat · ×1
+- $ nfsref · ×1
+- $ nfsstat · ×1
+- $ ni6 · ×1
+- $ nick2ldif · ×1
+- $ nipper · ×1
+- $ nmbd · ×1
+- $ nmblookup · ×1
+- $ nologin · ×1
+- $ nping · ×1
+- $ ns6 · ×1
+- $ nscd · ×1
+- $ nsec3hash · ×1
+- $ nsenter · ×1
+- $ nslookup · ×1
+- $ nsupdate · ×1
+- $ nth · ×1
+- $ ntlm2 · ×1
+- $ ntlm_auth · ×1
+- $ ntlm_brute · ×1
+- $ nvptx-arch · ×1
+- $ nxc · ×1
+- $ nxcdb · ×1
+- $ oLschema2ldif · ×1
+- $ obexctl · ×1
+- $ obj2yaml · ×1
+- $ oclgausscrack · ×1
+- $ office2john · ×1
+- $ offload-arch · ×1
+- $ ofs2rva · ×1
+- $ olebrowse · ×1
+- $ oledir · ×1
+- $ olefile · ×1
+- $ oleid · ×1
+- $ olemap · ×1
+- $ olemeta · ×1
+- $ oleobj · ×1
+- $ oletimes · ×1
+- $ olevba · ×1
+- $ onnode · ×1
+- $ openbsd_softraid2john · ×1
+- $ openssl · ×1
+- $ openssl2john · ×1
+- $ opentaxii-job-cleanup · ×1
+- $ opentaxii-run-dev · ×1
+- $ opentaxii-sync-data · ×1
+- $ ophcrack-cli · ×1
+- $ opt · ×1
+- $ oracle2john · ×1
+- $ osrf · ×1
+- $ osrframework-cli · ×1
+- $ oubliette2john · ×1
+- $ p7zip · ×1
+- $ pack2 · ×1
+- $ pack200 · ×1
+- $ packetforge-ng · ×1
+- $ packets.tcl · ×1
+- $ padlock2john · ×1
+- $ parted · ×1
+- $ partprobe · ×1
+- $ partx · ×1
+- $ passmass · ×1
+- $ patchleaks · ×1
+- $ path6 · ×1
+- $ pcap2john · ×1
+- $ pcf2vpnc · ×1
+- $ pdb · ×1
+- $ pdb2 · ×1
+- $ pdbedit · ×1
+- $ pdf2john · ×1
+- $ peass · ×1
+- $ pedis · ×1
+- $ pedump-ruby · ×1
+- $ pehash · ×1
+- $ peldd · ×1
+- $ pem2john · ×1
+- $ pepack · ×1
+- $ peres · ×1
+- $ perf2bolt · ×1
+- $ pescan · ×1
+- $ pesec · ×1
+- $ pestr · ×1
+- $ pfx2john · ×1
+- $ pgpdisk2john · ×1
+- $ pgpsda2john · ×1
+- $ pgpwde2john · ×1
+- $ pgrep · ×1
+- $ phar.default · ×1
+- $ phar.phar.default · ×1
+- $ phishkin3 · ×1
+- $ phonefy · ×1
+- $ phonefy.py · ×1
+- $ photorec · ×1
+- $ php-cgi.default · ×1
+- $ php-config.default · ×1
+- $ php.default · ×1
+- $ phpdbg.default · ×1
+- $ phpdismod · ×1
+- $ phpenmod · ×1
+- $ phpize.default · ×1
+- $ phpquery · ×1
+- $ pidwait · ×1
+- $ ping_pong · ×1
+- $ pip · ×1
+- $ pip3 · ×1
+- $ pipesz · ×1
+- $ pipx · ×1
+- $ pivot_root · ×1
+- $ pkill · ×1
+- $ plaso-image_export · ×1
+- $ plaso-log2timeline · ×1
+- $ plaso-pinfo · ×1
+- $ plaso-psort · ×1
+- $ plaso-psteal · ×1
+- $ pldd · ×1
+- $ plipconfig · ×1
+- $ plocate · ×1
+- $ plocate-build · ×1
+- $ pm3 · ×1
+- $ pm3-flash · ×1
+- $ pm3-flash-all · ×1
+- $ pm3-flash-bootrom · ×1
+- $ pm3-flash-fullimage · ×1
+- $ pmap · ×1
+- $ pmspike · ×1
+- $ pnscan · ×1
+- $ poc-console · ×1
+- $ pocsuite · ×1
+- $ policygen · ×1
+- $ portspoof · ×1
+- $ portspoof-start · ×1
+- $ portspoof-stop · ×1
+- $ posh · ×1
+- $ posh-api-server · ×1
+- $ posh-config · ×1
+- $ posh-cookie-decrypter · ×1
+- $ posh-log · ×1
+- $ posh-project · ×1
+- $ posh-server · ×1
+- $ posh-service · ×1
+- $ posh-stop-service · ×1
+- $ post_fuzz · ×1
+- $ post_spike · ×1
+- $ pp-trace · ×1
+- $ prettypacket · ×1
+- $ printerbug · ×1
+- $ prlimit · ×1
+- $ procan · ×1
+- $ profiles · ×1
+- $ prosody2john · ×1
+- $ protos · ×1
+- $ proxify · ×1
+- $ proxmark3 · ×1
+- $ proxychains4 · ×1
+- $ proxychains4-daemon · ×1
+- $ proxytrack · ×1
+- $ ps · ×1
+- $ ps_token2john · ×1
+- $ pse2john · ×1
+- $ psk-crack · ×1
+- $ pskracker · ×1
+- $ pspy · ×1
+- $ pspy-binaries · ×1
+- $ pst2dii · ×1
+- $ pst2ldif · ×1
+- $ pstat · ×1
+- $ pth-curl · ×1
+- $ pth-net · ×1
+- $ pth-rpcclient · ×1
+- $ pth-smbclient · ×1
+- $ pth-smbget · ×1
+- $ pth-sqsh · ×1
+- $ pth-winexe · ×1
+- $ pth-wmic · ×1
+- $ pth-wmis · ×1
+- $ putty2john · ×1
+- $ pvchange · ×1
+- $ pvck · ×1
+- $ pvcreate · ×1
+- $ pvdisplay · ×1
+- $ pvmove · ×1
+- $ pvremove · ×1
+- $ pvresize · ×1
+- $ pvs · ×1
+- $ pvscan · ×1
+- $ pw-inspector · ×1
+- $ pwdx · ×1
+- $ pwsafe2john · ×1
+- $ pwsh · ×1
+- $ pyclean · ×1
+- $ pycompile · ×1
+- $ pydoc · ×1
+- $ pydoc2 · ×1
+- $ pygettext2 · ×1
+- $ pyi-archive_viewer · ×1
+- $ pyi-bindepend · ×1
+- $ pyi-grab_version · ×1
+- $ pyi-makespec · ×1
+- $ pyi-set_version · ×1
+- $ pyinstaller · ×1
+- $ python · ×1
+- $ python-config · ×1
+- $ python-faraday · ×1
+- $ python2 · ×1
+- $ python2-config · ×1
+- $ python2-dbg · ×1
+- $ python2-dbg-config · ×1
+- $ pyversions · ×1
+- $ pyxswf · ×1
+- $ qemu-aarch64 · ×1
+- $ qemu-aarch64_be · ×1
+- $ qemu-alpha · ×1
+- $ qemu-amd64 · ×1
+- $ qemu-arm · ×1
+- $ qemu-arm64 · ×1
+- $ qemu-armeb · ×1
+- $ qemu-armel · ×1
+- $ qemu-armhf · ×1
+- $ qemu-ga · ×1
+- $ qemu-hexagon · ×1
+- $ qemu-hppa · ×1
+- $ qemu-i386 · ×1
+- $ qemu-img · ×1
+- $ qemu-io · ×1
+- $ qemu-loong64 · ×1
+- $ qemu-loongarch64 · ×1
+- $ qemu-m68k · ×1
+- $ qemu-microblaze · ×1
+- $ qemu-microblazeel · ×1
+- $ qemu-mips · ×1
+- $ qemu-mips64 · ×1
+- $ qemu-mips64el · ×1
+- $ qemu-mipsel · ×1
+- $ qemu-mipsn32 · ×1
+- $ qemu-mipsn32el · ×1
+- $ qemu-nbd · ×1
+- $ qemu-or1k · ×1
+- $ qemu-powerpc · ×1
+- $ qemu-ppc · ×1
+- $ qemu-ppc64 · ×1
+- $ qemu-ppc64el · ×1
+- $ qemu-ppc64le · ×1
+- $ qemu-pr-helper · ×1
+- $ qemu-riscv32 · ×1
+- $ qemu-riscv64 · ×1
+- $ qemu-s390x · ×1
+- $ qemu-sh4 · ×1
+- $ qemu-sh4eb · ×1
+- $ qemu-sparc · ×1
+- $ qemu-sparc32plus · ×1
+- $ qemu-sparc64 · ×1
+- $ qemu-storage-daemon · ×1
+- $ qemu-system-aarch64 · ×1
+- $ qemu-system-alpha · ×1
+- $ qemu-system-amd64 · ×1
+- $ qemu-system-arm · ×1
+- $ qemu-system-arm64 · ×1
+- $ qemu-system-armel · ×1
+- $ qemu-system-armhf · ×1
+- $ qemu-system-avr · ×1
+- $ qemu-system-hexagon · ×1
+- $ qemu-system-hppa · ×1
+- $ qemu-system-i386 · ×1
+- $ qemu-system-loong64 · ×1
+- $ qemu-system-m68k · ×1
+- $ qemu-system-mips · ×1
+- $ qemu-system-mips64 · ×1
+- $ qemu-system-mips64el · ×1
+- $ qemu-system-mipsel · ×1
+- $ qemu-system-or1k · ×1
+- $ qemu-system-powerpc · ×1
+- $ qemu-system-ppc · ×1
+- $ qemu-system-ppc64 · ×1
+- $ qemu-system-ppc64el · ×1
+- $ qemu-system-ppc64le · ×1
+- $ qemu-system-riscv32 · ×1
+- $ qemu-system-riscv64 · ×1
+- $ qemu-system-rx · ×1
+- $ qemu-system-s390x · ×1
+- $ qemu-system-sh4 · ×1
+- $ qemu-system-sh4eb · ×1
+- $ qemu-system-sparc · ×1
+- $ qemu-system-sparc64 · ×1
+- $ qemu-system-tricore · ×1
+- $ qemu-system-x86_64 · ×1
+- $ qemu-system-xtensa · ×1
+- $ qemu-system-xtensaeb · ×1
+- $ qemu-vmsr-helper · ×1
+- $ qemu-x86_64 · ×1
+- $ qemu-xtensa · ×1
+- $ qemu-xtensaeb · ×1
+- $ qphotorec · ×1
+- $ quake · ×1
+- $ quakeserver · ×1
+- $ quark · ×1
+- $ r2 · ×1
+- $ r2agent · ×1
+- $ r2pm · ×1
+- $ r2r · ×1
+- $ r2sdb · ×1
+- $ ra6 · ×1
+- $ rabin2 · ×1
+- $ racf2john · ×1
+- $ rad_counter · ×1
+- $ radare2 · ×1
+- $ radclient · ×1
+- $ radconf2json · ×1
+- $ radcrypt · ×1
+- $ raddebug · ×1
+- $ raddict2json · ×1
+- $ radeapclient · ×1
+- $ radiff2 · ×1
+- $ radius2john · ×1
+- $ radlast · ×1
+- $ radmin · ×1
+- $ radmod2json · ×1
+- $ radsecret · ×1
+- $ radsniff · ×1
+- $ radsqlrelay · ×1
+- $ radtest · ×1
+- $ radwho · ×1
+- $ radzap · ×1
+- $ rafind2 · ×1
+- $ ragg2 · ×1
+- $ rahash2 · ×1
+- $ randpkt · ×1
+- $ rapatch2 · ×1
+- $ rar2john · ×1
+- $ rarp · ×1
+- $ rarun2 · ×1
+- $ rasign2 · ×1
+- $ rasm2 · ×1
+- $ ravc2 · ×1
+- $ raw2dyna · ×1
+- $ rawshark · ×1
+- $ rax2 · ×1
+- $ rcrack · ×1
+- $ rcracki_mt · ×1
+- $ rctest · ×1
+- $ rd6 · ×1
+- $ rdesktop · ×1
+- $ readpe · ×1
+- $ readprofile · ×1
+- $ readpst · ×1
+- $ recon-cli · ×1
+- $ recon-web · ×1
+- $ recoverdm · ×1
+- $ recoverjpeg · ×1
+- $ recovermov · ×1
+- $ reduce-chunk-list · ×1
+- $ regdiff · ×1
+- $ reged · ×1
+- $ reglookup · ×1
+- $ reglookup-recover · ×1
+- $ reglookup-timeline · ×1
+- $ regpatch · ×1
+- $ regshell · ×1
+- $ regtree · ×1
+- $ rehex · ×1
+- $ remove-duplicates · ×1
+- $ rename.ul · ×1
+- $ renice · ×1
+- $ reordercap · ×1
+- $ replay · ×1
+- $ replay-proxify · ×1
+- $ resizepart · ×1
+- $ restic2john · ×1
+- $ rev · ×1
+- $ rfcat · ×1
+- $ rfcat_bootloader · ×1
+- $ rfcat_msfrelay · ×1
+- $ rfcat_server · ×1
+- $ rfcomm · ×1
+- $ rfcomm-tester · ×1
+- $ rfkill · ×1
+- $ rfkill-reset · ×1
+- $ rfnoc_image_builder · ×1
+- $ rfnoc_modtool · ×1
+- $ rifiuti-vista · ×1
+- $ rifiuti2 · ×1
+- $ rizin · ×1
+- $ rling · ×1
+- $ rlm_ippool_tool · ×1
+- $ rlm_sqlippool_tool · ×1
+- $ rlogin-cwd · ×1
+- $ rndc · ×1
+- $ rndc-confgen · ×1
+- $ robots.txt-check · ×1
+- $ rotatelogs · ×1
+- $ route · ×1
+- $ routerkeygen · ×1
+- $ routerkeygen-cli · ×1
+- $ routersploit · ×1
+- $ rpc.gssd · ×1
+- $ rpc.idmapd · ×1
+- $ rpc.mountd · ×1
+- $ rpc.nfsd · ×1
+- $ rpc.statd · ×1
+- $ rpc.svcgssd · ×1
+- $ rpcclient · ×1
+- $ rpcctl · ×1
+- $ rpcdebug · ×1
+- $ rs6 · ×1
+- $ rsf.py · ×1
+- $ rt2rtc · ×1
+- $ rtc2rt · ×1
+- $ rtcwake · ×1
+- $ rtfobj · ×1
+- $ rtgen · ×1
+- $ rtmerge · ×1
+- $ rtsort · ×1
+- $ rulegen · ×1
+- $ run-clang-tidy · ×1
+- $ runscript · ×1
+- $ runuser · ×1
+- $ rva2ofs · ×1
+- $ rz-ar · ×1
+- $ rz-asm · ×1
+- $ rz-ax · ×1
+- $ rz-bin · ×1
+- $ rz-diff · ×1
+- $ rz-find · ×1
+- $ rz-gg · ×1
+- $ rz-hash · ×1
+- $ rz-run · ×1
+- $ rz-sign · ×1
+- $ rz-test · ×1
+- $ rzsh · ×1
+- $ samba · ×1
+- $ samba-gpupdate · ×1
+- $ samba-log-parser · ×1
+- $ samba-regedit · ×1
+- $ samba-tool · ×1
+- $ samba_dnsupdate · ×1
+- $ samba_kcc · ×1
+- $ samba_spnupdate · ×1
+- $ samba_upgradedns · ×1
+- $ sampasswd · ×1
+- $ samunlock · ×1
+- $ samusrgrp · ×1
+- $ sancov · ×1
+- $ sanstats · ×1
+- $ sap2john · ×1
+- $ scalar · ×1
+- $ scan-build · ×1
+- $ scan-build-py · ×1
+- $ scan-view · ×1
+- $ scan6 · ×1
+- $ scapy · ×1
+- $ scapy3 · ×1
+- $ sco-tester · ×1
+- $ scp · ×1
+- $ scp1 · ×1
+- $ scrappy · ×1
+- $ screen · ×1
+- $ script · ×1
+- $ script6 · ×1
+- $ scriptlive · ×1
+- $ scriptreplay · ×1
+- $ sd-c · ×1
+- $ sd-eng · ×1
+- $ sd-engf · ×1
+- $ sdl-freerdp · ×1
+- $ sdl-freerdp3 · ×1
+- $ sdptool · ×1
+- $ sdrangel · ×1
+- $ sdrangel-mcp-bridge · ×1
+- $ sdrangelbench · ×1
+- $ sdrangelsrv · ×1
+- $ se-toolkit · ×1
+- $ searchfy · ×1
+- $ searchfy.py · ×1
+- $ sendEmail · ×1
+- $ sendemail · ×1
+- $ sendmsrpc · ×1
+- $ sendprobe · ×1
+- $ sense2john · ×1
+- $ setarch · ×1
+- $ setcifsacl · ×1
+- $ setoolkit · ×1
+- $ setpriv · ×1
+- $ setsid · ×1
+- $ setterm · ×1
+- $ sfdisk · ×1
+- $ sfo · ×1
+- $ sftp · ×1
+- $ sfuzz · ×1
+- $ sg · ×1
+- $ sgdisk · ×1
+- $ sgpt · ×1
+- $ sha1deep · ×1
+- $ sha256deep · ×1
+- $ sharesec · ×1
+- $ sharkd · ×1
+- $ show_flows · ×1
+- $ showconfig-opencl · ×1
+- $ showmount · ×1
+- $ sidguess · ×1
+- $ siege · ×1
+- $ siege.config · ×1
+- $ siege2csv · ×1
+- $ sigfind · ×1
+- $ signal2john · ×1
+- $ sigtool · ×1
+- $ sipcrack · ×1
+- $ sipdump · ×1
+- $ sipdump2john · ×1
+- $ sippts · ×1
+- $ sippts-gui · ×1
+- $ sj-commit-results · ×1
+- $ sj-iptcpopt-probe · ×1
+- $ skill · ×1
+- $ slabtop · ×1
+- $ slattach · ×1
+- $ slim-sensor · ×1
+- $ slimtoolkit · ×1
+- $ sliver-client · ×1
+- $ sliver-server · ×1
+- $ sm-notify · ×1
+- $ smali · ×1
+- $ smb2-quota · ×1
+- $ smbcacls · ×1
+- $ smbclient · ×1
+- $ smbcontrol · ×1
+- $ smbcquotas · ×1
+- $ smbd · ×1
+- $ smbencrypt · ×1
+- $ smbget · ×1
+- $ smbinfo · ×1
+- $ smbpasswd · ×1
+- $ smbspool · ×1
+- $ smbstatus · ×1
+- $ smbtar · ×1
+- $ smbtorture · ×1
+- $ smbtree · ×1
+- $ smp-tester · ×1
+- $ snaffler · ×1
+- $ snice · ×1
+- $ sniffjoke · ×1
+- $ sniffjoke-autotest · ×1
+- $ sniffjokectl · ×1
+- $ snmp-bridge-mib · ×1
+- $ snmp-check · ×1
+- $ snmpbulkget · ×1
+- $ snmpbulkwalk · ×1
+- $ snmpcheck · ×1
+- $ snmpconf · ×1
+- $ snmpd · ×1
+- $ snmpdelta · ×1
+- $ snmpdf · ×1
+- $ snmpget · ×1
+- $ snmpgetnext · ×1
+- $ snmpinform · ×1
+- $ snmpnetstat · ×1
+- $ snmpping · ×1
+- $ snmpps · ×1
+- $ snmpset · ×1
+- $ snmpstatus · ×1
+- $ snmptable · ×1
+- $ snmptest · ×1
+- $ snmptls · ×1
+- $ snmptranslate · ×1
+- $ snmptrap · ×1
+- $ snmptrapd · ×1
+- $ snmpusm · ×1
+- $ snmpvacm · ×1
+- $ snmpwalk · ×1
+- $ snort · ×1
+- $ snort2lua · ×1
+- $ socat · ×1
+- $ socat-broker.sh · ×1
+- $ socat-chain.sh · ×1
+- $ socat-mux.sh · ×1
+- $ socat1 · ×1
+- $ sort-pictures · ×1
+- $ sorter · ×1
+- $ sotruss · ×1
+- $ sp32 · ×1
+- $ sp64 · ×1
+- $ sparrow-wifi · ×1
+- $ sparrowwifiagent · ×1
+- $ spiderfoot · ×1
+- $ spiderfoot-cli · ×1
+- $ spindrift · ×1
+- $ spire-agent · ×1
+- $ spire-server · ×1
+- $ split-logfile · ×1
+- $ splitlen · ×1
+- $ sprayingtoolkit · ×1
+- $ sprof · ×1
+- $ sqlmapapi · ×1
+- $ srch_strings · ×1
+- $ ss_spike · ×1
+- $ ssdeep · ×1
+- $ ssh · ×1
+- $ ssh-add · ×1
+- $ ssh-agent · ×1
+- $ ssh-argv0 · ×1
+- $ ssh-copy-id · ×1
+- $ ssh-keygen · ×1
+- $ ssh-keygen1 · ×1
+- $ ssh-keyscan · ×1
+- $ ssh1 · ×1
+- $ ssh2john · ×1
+- $ sshd · ×1
+- $ sshmitm · ×1
+- $ sshow · ×1
+- $ sslh · ×1
+- $ sslh-ev · ×1
+- $ sslh-select · ×1
+- $ sslstrip3 · ×1
+- $ sspr2john · ×1
+- $ starkiller · ×1
+- $ starkiller-start · ×1
+- $ starkiller-stop · ×1
+- $ staroffice2john · ×1
+- $ start-statd · ×1
+- $ statd_spike · ×1
+- $ statsgen · ×1
+- $ steghide · ×1
+- $ strato · ×1
+- $ stratoshark · ×1
+- $ strip2john · ×1
+- $ stunnel · ×1
+- $ stunnel3 · ×1
+- $ stunnel4 · ×1
+- $ su · ×1
+- $ sudo · ×1
+- $ sudo_logsrvd · ×1
+- $ sudo_sendlog · ×1
+- $ sudoedit · ×1
+- $ sudoreplay · ×1
+- $ sulogin · ×1
+- $ sunrpcfuzz · ×1
+- $ svcrack · ×1
+- $ svcrash · ×1
+- $ svmap · ×1
+- $ svn · ×1
+- $ svn-backup-dumps · ×1
+- $ svn-bisect · ×1
+- $ svn-clean · ×1
+- $ svn-hot-backup · ×1
+- $ svn-vendor · ×1
+- $ svn_apply_autoprops · ×1
+- $ svn_load_dirs · ×1
+- $ svnadmin · ×1
+- $ svnauthz · ×1
+- $ svnauthz-validate · ×1
+- $ svnbench · ×1
+- $ svndumpfilter · ×1
+- $ svnfsfs · ×1
+- $ svnlook · ×1
+- $ svnmucc · ×1
+- $ svnraisetreeconflict · ×1
+- $ svnrdump · ×1
+- $ svnserve · ×1
+- $ svnsync · ×1
+- $ svnversion · ×1
+- $ svnwrap · ×1
+- $ svreport · ×1
+- $ svwar · ×1
+- $ swaplabel · ×1
+- $ swapoff · ×1
+- $ swapon · ×1
+- $ switch_root · ×1
+- $ sysctl · ×1
+- $ t_listen · ×1
+- $ tailscale · ×1
+- $ tailscaled · ×1
+- $ taskset · ×1
+- $ tco · ×1
+- $ tcp6 · ×1
+- $ tcpbridge · ×1
+- $ tcpcapinfo · ×1
+- $ tcpflow · ×1
+- $ tcpkill · ×1
+- $ tcpliveplay · ×1
+- $ tcpnice · ×1
+- $ tcpprep · ×1
+- $ tcpreplay · ×1
+- $ tcpreplay-edit · ×1
+- $ tcprewrite · ×1
+- $ tcptraceroute.db · ×1
+- $ tctrace · ×1
+- $ tdbbackup.tdbtools · ×1
+- $ tdbdump · ×1
+- $ tdbrestore · ×1
+- $ tdbtool · ×1
+- $ teamserver · ×1
+- $ telegram2john · ×1
+- $ teredo-mire · ×1
+- $ test-discovery · ×1
+- $ test_tezos2john · ×1
+- $ testdisk · ×1
+- $ testparm · ×1
+- $ testssl · ×1
+- $ tetra · ×1
+- $ text2pcap · ×1
+- $ tezos2john · ×1
+- $ tftp · ×1
+- $ tgtsnarf · ×1
+- $ tiger · ×1
+- $ tigercron · ×1
+- $ tigerdeep · ×1
+- $ tigexp · ×1
+- $ tightvncconnect · ×1
+- $ tightvncpasswd · ×1
+- $ tightvncserver · ×1
+- $ timed-read · ×1
+- $ timed-run · ×1
+- $ timestamp · ×1
+- $ tkiptun-ng · ×1
+- $ tkmib · ×1
+- $ tknewsbiff · ×1
+- $ tkpasswd · ×1
+- $ tload · ×1
+- $ tnftp · ×1
+- $ top · ×1
+- $ tpm-nvsize · ×1
+- $ tpmc · ×1
+- $ traceproto.db · ×1
+- $ traceroute-nanog · ×1
+- $ traceroute.db · ×1
+- $ traceroute6.db · ×1
+- $ trafgen · ×1
+- $ traptoemail · ×1
+- $ trigcap · ×1
+- $ truecrypt2john · ×1
+- $ tshark · ×1
+- $ tsig-keygen · ×1
+- $ tsk_comparedir · ×1
+- $ tsk_gettimes · ×1
+- $ tsk_imageinfo · ×1
+- $ tsk_loaddb · ×1
+- $ tsk_recover · ×1
+- $ tzselect · ×1
+- $ u2boat · ×1
+- $ u2spewfoo · ×1
+- $ uaf2john · ×1
+- $ ubertooth-afh · ×1
+- $ ubertooth-btbr · ×1
+- $ ubertooth-btle · ×1
+- $ ubertooth-debug · ×1
+- $ ubertooth-dfu · ×1
+- $ ubertooth-ducky · ×1
+- $ ubertooth-dump · ×1
+- $ ubertooth-ego · ×1
+- $ ubertooth-follow · ×1
+- $ ubertooth-rx · ×1
+- $ ubertooth-scan · ×1
+- $ ubertooth-specan · ×1
+- $ ubertooth-specan-ui · ×1
+- $ ubertooth-util · ×1
+- $ uclampset · ×1
+- $ udp6 · ×1
+- $ udp_server · ×1
+- $ uhd_adc_self_cal · ×1
+- $ uhd_cal_rx_iq_balance · ×1
+- $ uhd_cal_tx_dc_offset · ×1
+- $ uhd_cal_tx_iq_balance · ×1
+- $ uhd_config_info · ×1
+- $ uhd_find_devices · ×1
+- $ uhd_image_loader · ×1
+- $ uhd_images_downloader · ×1
+- $ uhd_usrp_probe · ×1
+- $ ul · ×1
+- $ umount · ×1
+- $ umount.nfs · ×1
+- $ umount.nfs4 · ×1
+- $ unafs · ×1
+- $ unar · ×1
+- $ unbuffer · ×1
+- $ undrop · ×1
+- $ unhide · ×1
+- $ unhide-gui · ×1
+- $ unhide-linux · ×1
+- $ unhide-posix · ×1
+- $ unhide-tcp · ×1
+- $ unhide_rb · ×1
+- $ unibrow · ×1
+- $ unicfgtst · ×1
+- $ unicornscan · ×1
+- $ unique · ×1
+- $ uniscan · ×1
+- $ uniscan-gui · ×1
+- $ unix2dos · ×1
+- $ unix2mac · ×1
+- $ unpack200 · ×1
+- $ unrar-nonfree · ×1
+- $ unshadow · ×1
+- $ unshare · ×1
+- $ update-locale · ×1
+- $ updatedb.plocate · ×1
+- $ uptime · ×1
+- $ urlsnarf · ×1
+- $ us · ×1
+- $ userchan-tester · ×1
+- $ usleep · ×1
+- $ usnjls · ×1
+- $ usrp2_card_burner · ×1
+- $ usrpctl · ×1
+- $ usufy · ×1
+- $ usufy.py · ×1
+- $ uuidd · ×1
+- $ uuidgen · ×1
+- $ uuidparse · ×1
+- $ validlocale · ×1
+- $ vbutil_firmware · ×1
+- $ vbutil_kernel · ×1
+- $ vbutil_key · ×1
+- $ vbutil_keyblock · ×1
+- $ vconfig · ×1
+- $ vdi2john · ×1
+- $ verify-uselistorder · ×1
+- $ veritysetup · ×1
+- $ vgcfgbackup · ×1
+- $ vgcfgrestore · ×1
+- $ vgchange · ×1
+- $ vgck · ×1
+- $ vgconvert · ×1
+- $ vgcreate · ×1
+- $ vgdisplay · ×1
+- $ vgexport · ×1
+- $ vgextend · ×1
+- $ vgimport · ×1
+- $ vgimportclone · ×1
+- $ vgmerge · ×1
+- $ vgmknodes · ×1
+- $ vgreduce · ×1
+- $ vgremove · ×1
+- $ vgrename · ×1
+- $ vgs · ×1
+- $ vgscan · ×1
+- $ vgsplit · ×1
+- $ vim.basic · ×1
+- $ vim.gtk3 · ×1
+- $ vim.motif · ×1
+- $ vim.nox · ×1
+- $ vim.tiny · ×1
+- $ vimtutor · ×1
+- $ virtualenv · ×1
+- $ visudo · ×1
+- $ vmstat · ×1
+- $ vmx2john · ×1
+- $ vncpcap2john · ×1
+- $ vpnc · ×1
+- $ vpnc-connect · ×1
+- $ vpnc-disconnect · ×1
+- $ vscode · ×1
+- $ vwifi-tool · ×1
+- $ w · ×1
+- $ waitpid · ×1
+- $ wall · ×1
+- $ wapiti-getcookie · ×1
+- $ wash · ×1
+- $ wasm-ld · ×1
+- $ watch · ×1
+- $ wbinfo · ×1
+- $ wcurl · ×1
+- $ wcvs · ×1
+- $ wdctl · ×1
+- $ webfuzz · ×1
+- $ webhttrack · ×1
+- $ webmitm · ×1
+- $ webspy · ×1
+- $ wesside-ng · ×1
+- $ wget · ×1
+- $ whereis · ×1
+- $ whirlpooldeep · ×1
+- $ whois · ×1
+- $ whoismac · ×1
+- $ wifi_coconut · ×1
+- $ wifipumpkin3 · ×1
+- $ wig-ng · ×1
+- $ wig-ng.py · ×1
+- $ winbindd · ×1
+- $ windows-binaries · ×1
+- $ windows-resources · ×1
+- $ winexe · ×1
+- $ winpeas · ×1
+- $ winpr-hash · ×1
+- $ winpr-makecert · ×1
+- $ winpr-makecert3 · ×1
+- $ wipefs · ×1
+- $ witnessme · ×1
+- $ wixl · ×1
+- $ wixl-heat · ×1
+- $ wlancap2wpasec · ×1
+- $ wlfreerdp · ×1
+- $ wlfreerdp3 · ×1
+- $ wmapi · ×1
+- $ wmdb · ×1
+- $ wmic · ×1
+- $ wmis · ×1
+- $ wp3 · ×1
+- $ wpa_sycophant · ×1
+- $ wpaclean · ×1
+- $ wpapcap2john · ×1
+- $ wsgidav · ×1
+- $ x11_spike · ×1
+- $ x86_64 · ×1
+- $ xclip · ×1
+- $ xclip-copyfile · ×1
+- $ xclip-cutfile · ×1
+- $ xclip-pastefile · ×1
+- $ xfreerdp · ×1
+- $ xfreerdp3 · ×1
+- $ xhydra · ×1
+- $ xkibitz · ×1
+- $ xminicom · ×1
+- $ xplico · ×1
+- $ xplico-webui · ×1
+- $ xplico-webui-start · ×1
+- $ xplico-webui-stop · ×1
+- $ xpstat · ×1
+- $ xtightvncviewer · ×1
+- $ xxd · ×1
+- $ yaml2obj · ×1
+- $ yara · ×1
+- $ yarac · ×1
+- $ zaproxy · ×1
+- $ zdump · ×1
+- $ zed2john · ×1
+- $ zenmap · ×1
+- $ zic · ×1
+- $ zip2john · ×1
+- $ zonedb · ×1
+- $ zramctl · ×1
+- $ zsh · ×1
+- $ zsh-static · ×1
+- /r/lockpicking · ×1
+- 0d1n · ×1
+- 0trace · ×1
+- 0trace $ 0trace.sh · ×1
+- 3proxy · ×1
+- 3proxy-win32 · ×1
+- 42zip · ×1
+- 44Con · ×1
+- 7zip · ×1
+- 7zip 7zip $ 7z · ×1
+- 7zip-standalone · ×1
+- 7zip-standalone $ 7zz · ×1
+- ACLight · ×1
+- AT Commands · ×1
+- AWS Tool Arsenal · ×1
+- About · ×1
+- Actions · ×1
+- Activity · ×1
+- Airgeddon · ×1
+- All Features · ×1
+- All Kali Tools · ×1
+- All tools · ×1
+- Amazon AWS · ×1
+- Android Exploits · ×1
+- Android Security · ×1
+- Android Tamer · ×1
+- Android Utilities · ×1
+- Anevicon · ×1
+- Anonymity Tools · ×1
+- AntiVirus Evasion Tool · ×1
+- AppSec · ×1
+- AppSecUSA · ×1
+- ArchStrike · ×1
+- Archived Releases · ×1
+- Armitage · ×1
+- Asia · ×1
+- AttifyOS · ×1
+- Auto Package Test · ×1
+- AutoSploit · ×1
+- Awesome Awesomness · ×1
+- Awesome List · ×1
+- Awesome Lists · ×1
+- Awesome Malware · ×1
+- Awesome Shodan Queries · ×1
+- Awesome-Pentest · ×1
+- BSides · ×1
+- BackBox · ×1
+- BalCCon · ×1
+- Bash Bunny · ×1
+- BeeF · ×1
+- Beelogger · ×1
+- Bella · ×1
+- BinGoo · ×1
+- Black Hat · ×1
+- BlackArch · ×1
+- Bless · ×1
+- BlindElephant · ×1
+- Blog · ×1
+- Blue Team · ×1
+- Bokken · ×1
+- Books · ×1
+- BoopSuite · ×1
+- Brakeman · ×1
+- Branches · ×1
+- BruCON · ×1
+- BruteForce Wallet · ×1
+- Bug Tracker · ×1
+- Bugtraq · ×1
+- Build with Copilot · ×1
+- Bully · ×1
+- Buscador · ×1
+- Business insights · ×1
+- By Industry Healthcare · ×1
+- C/C++ Programming · ×1
+- CHCon · ×1
+- CONTRIBUTING.md · ×1
+- CTF Field Guide · ×1
+- CTF Tools · ×1
+- CTFTime.org · ×1
+- CTFs · ×1
+- CXSecurity · ×1
+- Capstone · ×1
+- CarbonCopy · ×1
+- CarolinaCon · ×1
+- Catphish · ×1
+- CeWL · ×1
+- Censys · ×1
+- CertGraph · ×1
+- Certifications · ×1
+- Changelog · ×1
+- ChipWhisperer · ×1
+- Ciphey · ×1
+- Cloakify · ×1
+- CloudFail · ×1
+- CloudHunter · ×1
+- Cloudsplaining · ×1
+- Code · ×1
+- Collaboration Tools · ×1
+- Commando VM · ×1
+- Community · ×1
+- Community Forum · ×1
+- Community Support · ×1
+- Company About · ×1
+- Conferences and Events · ×1
+- Contact · ×1
+- Continuous Integration · ×1
+- Contributing · ×1
+- Contributing Guidelines · ×1
+- Contribution · ×1
+- Cookie Policy · ×1
+- Cowpatty · ×1
+- Crackers · ×1
+- Create a new page · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cybrary · ×1
+- DAws · ×1
+- DDoS Tools · ×1
+- DNSDumpster · ×1
+- DVCS Ripper · ×1
+- DataSploit · ×1
+- DeathStar · ×1
+- Debookee · ×1
+- Decker · ×1
+- DeepSec · ×1
+- DefCamp · ×1
+- Depix · ×1
+- DerbyCon · ×1
+- Detect It Easy · ×1
+- Developer articles · ×1
+- Docs · ×1
+- Documentation · ×1
+- Documentation Pages · ×1
+- Dorking tools · ×1
+- DotDotPwn · ×1
+- Download / Get Kali · ×1
+- Dradis · ×1
+- Dshell · ×1
+- Eddie the Wire books · ×1
+- Ekoparty · ×1
+- Endgame · ×1
+- Enterprises · ×1
+- Europe · ×1
+- Evan's Debugger · ×1
+- Events & webinars · ×1
+- EvilOSX · ×1
+- Evilginx2 · ×1
+- Exfiltration Tools · ×1
+- ExifTool · ×1
+- Exploit development · ×1
+- Exploit-DB · ×1
+- ExploitPack · ×1
+- Explore Trending repos · ×1
+- EyeWitness · ×1
+- FSec · ×1
+- Faraday · ×1
+- Fibratus · ×1
+- Fiddler · ×1
+- FiercePhish · ×1
+- Financial services · ×1
+- FindBugs · ×1
+- Fing · ×1
+- Fluxion · ×1
+- Forensics · ×1
+- Frhed · ×1
+- Frida · ×1
+- Fridax · ×1
+- Full-Disclosure · ×1
+- Fulldisclosure · ×1
+- FuzzDB · ×1
+- GCPBucketBrute · ×1
+- GDB-peda · ×1
+- GNU/Linux Utilities · ×1
+- GTFOBins · ×1
+- Get Involved · ×1
+- Get Kali · ×1
+- Ghidra · ×1
+- GhostProject · ×1
+- Git Repositories · ×1
+- GitHub Advisories · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitTools · ×1
+- GoCrack · ×1
+- GooDork · ×1
+- Google Hacking Database · ×1
+- Government · ×1
+- GraphQL Voyager · ×1
+- GyoiThon · ×1
+- H26Forge · ×1
+- Habu · ×1
+- Hachoir · ×1
+- Hack.lu · ×1
+- Hack3rCon · ×1
+- Hackers Handbook Series · ×1
+- Hackers Next Door · ×1
+- Hackers On Planet Earth · ×1
+- Hackfest · ×1
+- Hacking · ×1
+- Hash Cracking Tools · ×1
+- Healthcare · ×1
+- Hex Editors · ×1
+- Hex Fiend · ×1
+- HexEdit.js · ×1
+- Hexinator · ×1
+- HoneyCON · ×1
+- Honeypots · ×1
+- Hunter.io · ×1
+- Hwacha · ×1
+- Hyperion · ×1
+- IDA Free · ×1
+- IKEForce · ×1
+- Infosec · ×1
+- Infosecurity Europe · ×1
+- Inj3ct0r · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intercepter-NG · ×1
+- Intrigue · ×1
+- Inveigh · ×1
+- Iodine · ×1
+- Issues · ×1
+- JWT Cracker · ×1
+- JavaScript Programming · ×1
+- Join Newsletter · ×1
+- KRACK Detector · ×1
+- Kadimus · ×1
+- Kaitai Struct · ×1
+- Kali · ×1
+- Kali Linux Overview · ×1
+- Kali Linux Tools · ×1
+- Kali NetHunter Stats · ×1
+- Kali Swag Store · ×1
+- King Phisher · ×1
+- Known Issues · ×1
+- LAN Turtle · ×1
+- LFISuite · ×1
+- LaZagne · ×1
+- Lair · ×1
+- Lambda-Proxy · ×1
+- LayerOne · ×1
+- Legion · ×1
+- License · ×1
+- LinEnum · ×1
+- Linux Exploit Suggester · ×1
+- Linux Utils · ×1
+- Lock Picking · ×1
+- Lock Picking Books · ×1
+- Lock Picking Resources · ×1
+- Low Orbit Ion Canon · ×1
+- Lynis · ×1
+- MITMf · ×1
+- MS Advisory · ×1
+- MS Bulletin · ×1
+- Magic Unicorn · ×1
+- MailSniper · ×1
+- Malware Analysis · ×1
+- Malware Analysis Books · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Mass Scan · ×1
+- Medusa disassembler · ×1
+- Meet The Kali Team · ×1
+- Memcrashed · ×1
+- Merlin · ×1
+- Metasploit Unleashed · ×1
+- Microsoft Azure · ×1
+- Microsoft Store · ×1
+- Mirror Location · ×1
+- Modlishka · ×1
+- Morpheus · ×1
+- Muhammd · ×1
+- NET Programming · ×1
+- Name · ×1
+- National Cyber Summit · ×1
+- Ncrack · ×1
+- NetBootcamp OSINT Tools · ×1
+- Network Analysis Books · ×1
+- Network Mirror · ×1
+- Network Tools · ×1
+- Netzob · ×1
+- Nipe · ×1
+- NoSQLmap · ×1
+- Nonprofits · ×1
+- North America · ×1
+- Notifications · ×1
+- Nullcon · ×1
+- OS Documentation · ×1
+- OSINT Framework · ×1
+- OSINT Online Resources · ×1
+- OSInt Tools · ×1
+- OWASP Juice Shop · ×1
+- OWASP NodeGoat · ×1
+- OWASP Security Shepherd · ×1
+- OWASP Zed Attack Proxy · ×1
+- OllyDbg · ×1
+- Onion service · ×1
+- OnionScan · ×1
+- Online MD5 cracker · ×1
+- Online Resources · ×1
+- OpalOPC · ×1
+- Open Security Training · ×1
+- Other Lists Online · ×1
+- PCAP Tools · ×1
+- PCILeech · ×1
+- PSKracker · ×1
+- Package Tracker · ×1
+- Packet Squirrel · ×1
+- Packet Storm · ×1
+- PacketTotal · ×1
+- Parrot · ×1
+- Partners · ×1
+- Password Spraying Tools · ×1
+- Penetration testing · ×1
+- Pentest Cheat Sheets · ×1
+- PentestBox · ×1
+- Pentoo · ×1
+- Periodicals · ×1
+- PhpSploit · ×1
+- Phrack Magazine · ×1
+- PhreakNIC · ×1
+- Physical Access Tools · ×1
+- Poisontap · ×1
+- Postenum · ×1
+- Praeda · ×1
+- Press Pack · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Progpilot · ×1
+- Projects · ×1
+- Proxmark3 · ×1
+- Pull requests · ×1
+- Pull requests 6 · ×1
+- Pupy · ×1
+- Pwntools · ×1
+- PyREBox · ×1
+- Pyew · ×1
+- QueenSono · ×1
+- README.md · ×1
+- RSA Conference USA · ×1
+- Raccoon · ×1
+- Radare2 · ×1
+- Rar Crack · ×1
+- Readme · ×1
+- Reconmap · ×1
+- Red Teaming · ×1
+- RedELK · ×1
+- ReelPhish · ×1
+- RegEx-DoS · ×1
+- Reload · ×1
+- Removed Tools From Kali · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Reverse Engineering · ×1
+- RsaCtfTool · ×1
+- Rtfm · ×1
+- Ruler · ×1
+- RustScan · ×1
+- SANS Security Training · ×1
+- SCOMDecrypt · ×1
+- SGX-Step · ×1
+- SQLmate · ×1
+- SSL Analysis Tools · ×1
+- SSLyze · ×1
+- ScanCannon · ×1
+- Schuyler Towne channel · ×1
+- SecApps · ×1
+- SecLists · ×1
+- SecTools · ×1
+- Secapps · ×1
+- SecuriTeam · ×1
+- Security · ×1
+- Security Courses · ×1
+- Security Ninjas · ×1
+- Security Talks · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Seoul · ×1
+- Serverless Security · ×1
+- SharPyShell · ×1
+- Shell Scripting · ×1
+- Shellcode Examples · ×1
+- Shellcode Tutorial · ×1
+- Shellter · ×1
+- ShmooCon · ×1
+- Shodan · ×1
+- Side-channel Tools · ×1
+- SigPloit · ×1
+- SimplyEmail · ×1
+- Skip to content · ×1
+- Skiptracer · ×1
+- SkyDogCon · ×1
+- SlowLoris · ×1
+- Small and medium teams · ×1
+- Sn1per · ×1
+- Snyk Vulnerability DB · ×1
+- Social Engineering · ×1
+- SocialFish · ×1
+- Source · ×1
+- South America · ×1
+- Spiderfoot · ×1
+- SprayingToolkit · ×1
+- Star 261 · ×1
+- Star 286 · ×1
+- Startups · ×1
+- Static Analyzers · ×1
+- Status · ×1
+- SteelCon · ×1
+- StegCracker · ×1
+- StegOnline · ×1
+- Steganography Tools · ×1
+- Submit new tool · ×1
+- SummerCon · ×1
+- Support Forum · ×1
+- Swiss Cyber Storm · ×1
+- Sysinternals Suite · ×1
+- System Status · ×1
+- TRRespass · ×1
+- Tags · ×1
+- Tails · ×1
+- Terms · ×1
+- ThotCon · ×1
+- Threat Crowd · ×1
+- Thunderclap · ×1
+- Tool Documentation · ×1
+- Tools · ×1
+- Tools Documentation · ×1
+- Tor · ×1
+- Tor Tools · ×1
+- TraceWrangler · ×1
+- Trademark Policy · ×1
+- Training · ×1
+- Trending repos · ×1
+- TrevorC2 · ×1
+- Troopers · ×1
+- Trust Center · ×1
+- Tsunami · ×1
+- UEFITool · ×1
+- UFONet · ×1
+- USB Rubber Ducky · ×1
+- UniByAv · ×1
+- VHostScan · ×1
+- Veil · ×1
+- Veles · ×1
+- View all files · ×1
+- Virus Total · ×1
+- Voltron · ×1
+- VulDB · ×1
+- Vulmon · ×1
+- Vulnerability Databases · ×1
+- Vulnerability Lab · ×1
+- Vulnerability Scanners · ×1
+- Vulners · ×1
+- Vuls · ×1
+- WDK/WinDbg · ×1
+- WPScan · ×1
+- WPSploit · ×1
+- Wappalyzer · ×1
+- Web Exploitation · ×1
+- Web Exploitation Books · ×1
+- Web exploitation · ×1
+- Web injection tools · ×1
+- WebReaver · ×1
+- WhatBreach · ×1
+- WhatWaf · ×1
+- WhatWeb · ×1
+- Why GitHub · ×1
+- WiFi Pineapple · ×1
+- WiFi-Pumpkin · ×1
+- WiGLE.net · ×1
+- WinPwn · ×1
+- Windows Books · ×1
+- Windows Utilities · ×1
+- Windows Utils · ×1
+- WireEdit · ×1
+- Wireless Network Tools · ×1
+- XRay · ×1
+- XSS-Payloads · ×1
+- Yar · ×1
+- Zarp · ×1
+- Zealandia · ×1
+- Zero Day Initiative · ×1
+- ZoomEye · ×1
+- a2sv · ×1
+- abcd · ×1
+- above · ×1
+- above $ · ×1
+- abuse-ssl-bypass-waf · ×1
+- acccheck · ×1
+- ace · ×1
+- aclpwn · ×1
+- activedirectoryenum · ×1
+- ad-ldap-enum · ×1
+- ad-miner · ×1
+- adape-script · ×1
+- adaptix-c2 · ×1
+- adaptixc2 · ×1
+- adassault · ×1
+- adenum · ×1
+- adexplorersnapshot · ×1
+- adfind · ×1
+- adfspray · ×1
+- adidnsdump · ×1
+- admid-pack · ×1
+- adminpagefinder · ×1
+- admsnmp · ×1
+- adpeas · ×1
+- aesfix · ×1
+- aesfix $ · ×1
+- aeskeyfind · ×1
+- aeskeyfind $ · ×1
+- aespipe · ×1
+- aesshell · ×1
+- afflib · ×1
+- afflib-tools · ×1
+- afl++ · ×1
+- afl++-doc · ×1
+- aflplusplus · ×1
+- agafi · ×1
+- against · ×1
+- aggroargs · ×1
+- aide · ×1
+- aiengine · ×1
+- aimage · ×1
+- aimap · ×1
+- aiodnsbrute · ×1
+- air · ×1
+- airflood · ×1
+- airgeddon · ×1
+- airgeddon $ · ×1
+- airgraph-ng · ×1
+- airopy · ×1
+- airoscript · ×1
+- airpwn · ×1
+- airspyhf · ×1
+- ajpfuzzer · ×1
+- albatar · ×1
+- allthevhosts · ×1
+- altdns · ×1
+- altdns $ · ×1
+- alterx · ×1
+- amap · ×1
+- amap $ amap · ×1
+- amber · ×1
+- amoco · ×1
+- analyzemft · ×1
+- analyzepesig · ×1
+- androbugs · ×1
+- androguard · ×1
+- androick · ×1
+- android-apktool · ×1
+- android-ndk · ×1
+- android-sdk · ×1
+- android-sdk-build-tools · ×1
+- android-sdk-common · ×1
+- android-sdk-meta · ×1
+- android-udev-rules · ×1
+- androidmeda · ×1
+- androidpincrack · ×1
+- androidsniffer · ×1
+- androwarn · ×1
+- angr · ×1
+- angr-management · ×1
+- angr-py2 · ×1
+- angrop · ×1
+- anonify · ×1
+- anontwi · ×1
+- anti-xss · ×1
+- antiransom · ×1
+- anubis-netsec · ×1
+- apache-users · ×1
+- apache-users $ · ×1
+- apache2 · ×1
+- apache2-bin · ×1
+- apache2-bin $ apache2 · ×1
+- apache2-data · ×1
+- apache2-dev · ×1
+- apache2-dev $ apxs · ×1
+- apache2-doc · ×1
+- apache2-ssl-dev · ×1
+- apache2-suexec-custom · ×1
+- apache2-suexec-pristine · ×1
+- apache2-utils · ×1
+- apache2-utils $ ab · ×1
+- apachetomcatscanner · ×1
+- apacket · ×1
+- aphopper · ×1
+- apkhunt · ×1
+- apkid · ×1
+- apkleaks · ×1
+- apkstat · ×1
+- apkstudio · ×1
+- apktool $ · ×1
+- apkurlgrep · ×1
+- apnbf · ×1
+- apple-bleee $ · ×1
+- appmon · ×1
+- apt2 · ×1
+- aptdec · ×1
+- aquatone · ×1
+- aranea · ×1
+- arcane · ×1
+- archivebox · ×1
+- ares · ×1
+- argus · ×1
+- argus-clients · ×1
+- arjun · ×1
+- arjun $ · ×1
+- armitage · ×1
+- armitage $ armitage · ×1
+- armor · ×1
+- armscgen · ×1
+- arp-scan · ×1
+- arpalert · ×1
+- arping $ · ×1
+- arping-th · ×1
+- arpoison · ×1
+- arpon · ×1
+- arpspoof-smikims · ×1
+- arpstraw · ×1
+- arptools · ×1
+- arpwatch · ×1
+- arpwatch $ arp2ethers · ×1
+- arpwner · ×1
+- arsenal-ng $ · ×1
+- artex · ×1
+- artillery · ×1
+- artlas · ×1
+- asleap · ×1
+- asleap $ asleap · ×1
+- asn · ×1
+- asnmap · ×1
+- asp-audit · ×1
+- aspisec · ×1
+- assassingo · ×1
+- assetfinder · ×1
+- assetfinder $ · ×1
+- assetnote-wordlists · ×1
+- astra · ×1
+- atear · ×1
+- atftp · ×1
+- atftp atftp $ atftp · ×1
+- atftpd · ×1
+- atftpd $ atftpd · ×1
+- athena-ssl-scanner · ×1
+- atlas · ×1
+- atomic-operator · ×1
+- atscan · ×1
+- atstaketools · ×1
+- attacksurfacemapper · ×1
+- attk · ×1
+- aurebeshjs · ×1
+- auto-eap · ×1
+- auto-xor-decryptor · ×1
+- autochrome · ×1
+- automato · ×1
+- autonessus · ×1
+- autonse · ×1
+- autopsy · ×1
+- autopsy $ · ×1
+- autopwn · ×1
+- autorecon · ×1
+- autorecon $ · ×1
+- autosint · ×1
+- autosploit · ×1
+- autovpn · ×1
+- avaloniailspy · ×1
+- avet · ×1
+- avml · ×1
+- awesome · ×1
+- awesome-list · ×1
+- awesome-osint · ×1
+- awesome-pentest · ×1
+- awesome-tor · ×1
+- aws-extender-cli · ×1
+- aws-iam-privesc · ×1
+- aws-inventory · ×1
+- awsbucketdump · ×1
+- axel $ · ×1
+- azazel · ×1
+- aztarna · ×1
+- azurehound · ×1
+- b374k $ · ×1
+- backcookie · ×1
+- backdoor-apk · ×1
+- backdoor-factory · ×1
+- backdoorme · ×1
+- backdoorppt · ×1
+- backfuzz · ×1
+- backhack · ×1
+- backoori · ×1
+- backorifice · ×1
+- bad-pdf · ×1
+- badkarma · ×1
+- badministration · ×1
+- badsecrets · ×1
+- badtouch · ×1
+- bagbak · ×1
+- balbuzard · ×1
+- bamf-framework · ×1
+- bandicoot · ×1
+- bandit · ×1
+- barf · ×1
+- barmie · ×1
+- barq · ×1
+- base64dump · ×1
+- basedomainname · ×1
+- bashfuscator · ×1
+- bashscan · ×1
+- batman-adv · ×1
+- batman-alfred · ×1
+- bbot · ×1
+- bbqsql · ×1
+- bbscan · ×1
+- bdfproxy · ×1
+- bdlogparser · ×1
+- bed · ×1
+- bed $ · ×1
+- beebug · ×1
+- beef · ×1
+- beef-xss · ×1
+- beef-xss $ beef-xss · ×1
+- beeswarm · ×1
+- beholder · ×1
+- belati · ×1
+- beleth · ×1
+- berate-ap · ×1
+- berate-ap $ berate_ap · ×1
+- berate_ap · ×1
+- beroot · ×1
+- bettercap-ui · ×1
+- bfac · ×1
+- bfbtester · ×1
+- bfuzz · ×1
+- bgp-md5crack · ×1
+- bgrep · ×1
+- billcipher · ×1
+- binaryninja · ×1
+- bind9 · ×1
+- bind9 bind9 $ arpaname · ×1
+- bind9-dev · ×1
+- bind9-dnsutils · ×1
+- bind9-dnsutils $ delv · ×1
+- bind9-doc · ×1
+- bind9-host · ×1
+- bind9-host $ host · ×1
+- bind9-libs · ×1
+- bind9-utils · ×1
+- bindead · ×1
+- bindiff · ×1
+- binex · ×1
+- binflow · ×1
+- bing-ip2hosts · ×1
+- bing-ip2hosts $ · ×1
+- bing-lfi-rfi · ×1
+- bingoo · ×1
+- binnavi · ×1
+- binproxy · ×1
+- binwalk · ×1
+- binwalk3 · ×1
+- binwally · ×1
+- bios_memimage · ×1
+- birp · ×1
+- bitdump · ×1
+- bittwist · ×1
+- bkcrack · ×1
+- bkhive · ×1
+- blackarch-ai · ×1
+- blackarch-anti-forensic · ×1
+- blackarch-automation · ×1
+- blackarch-automobile · ×1
+- blackarch-backdoor · ×1
+- blackarch-binary · ×1
+- blackarch-bluetooth · ×1
+- blackarch-code-audit · ×1
+- blackarch-cracker · ×1
+- blackarch-crypto · ×1
+- blackarch-database · ×1
+- blackarch-debugger · ×1
+- blackarch-decompiler · ×1
+- blackarch-defensive · ×1
+- blackarch-disassembler · ×1
+- blackarch-dos · ×1
+- blackarch-drone · ×1
+- blackarch-exploitation · ×1
+- blackarch-fingerprint · ×1
+- blackarch-firmware · ×1
+- blackarch-forensic · ×1
+- blackarch-fuzzer · ×1
+- blackarch-hardware · ×1
+- blackarch-honeypot · ×1
+- blackarch-ids · ×1
+- blackarch-keylogger · ×1
+- blackarch-malware · ×1
+- blackarch-misc · ×1
+- blackarch-mobile · ×1
+- blackarch-networking · ×1
+- blackarch-nfc · ×1
+- blackarch-officials · ×1
+- blackarch-packer · ×1
+- blackarch-proxy · ×1
+- blackarch-radio · ×1
+- blackarch-recon · ×1
+- blackarch-reversing · ×1
+- blackarch-scanner · ×1
+- blackarch-sniffer · ×1
+- blackarch-social · ×1
+- blackarch-spoof · ×1
+- blackarch-stego · ×1
+- blackarch-threat-model · ×1
+- blackarch-tunnel · ×1
+- blackarch-voip · ×1
+- blackarch-webapp · ×1
+- blackarch-windows · ×1
+- blackarch-wireless · ×1
+- blackarch-wordlist · ×1
+- blackbox-scanner · ×1
+- blackeye · ×1
+- blackhash · ×1
+- blacknurse · ×1
+- bleah · ×1
+- bless · ×1
+- bletchley · ×1
+- blind-sql-bitshifting · ×1
+- blindelephant · ×1
+- blindsql · ×1
+- blindy · ×1
+- blisqy · ×1
+- bloodhound $ bloodhound · ×1
+- bloodhound-ce-python · ×1
+- bloodhound-ce-python $ · ×1
+- bloodhound-cli · ×1
+- bloodhound-python · ×1
+- bloodhound.py · ×1
+- bloodyad · ×1
+- bloodyad $ · ×1
+- blue-hydra · ×1
+- blue-hydra $ blue_hydra · ×1
+- bluebox-ng · ×1
+- bluebugger · ×1
+- bluediving · ×1
+- bluefog · ×1
+- bluelog · ×1
+- bluelog $ · ×1
+- bluepot · ×1
+- blueprint · ×1
+- blueranger · ×1
+- blueranger $ · ×1
+- bluescan · ×1
+- bluesnarfer · ×1
+- bluesnarfer $ · ×1
+- bluetooth · ×1
+- bluez · ×1
+- bluez $ bluemoon · ×1
+- bluez bluetooth · ×1
+- bluez-cups · ×1
+- bluez-meshd · ×1
+- bluez-obexd · ×1
+- bluez-source · ×1
+- bluez-test-scripts · ×1
+- bluez-test-tools · ×1
+- bluffy · ×1
+- bluphish · ×1
+- bluto · ×1
+- bmap-tools · ×1
+- bmc-tools · ×1
+- bob-the-butcher · ×1
+- bof-detector · ×1
+- bonesi · ×1
+- boofuzz · ×1
+- boopsuite · ×1
+- bopscrk · ×1
+- bopscrk $ · ×1
+- botb · ×1
+- bowcaster · ×1
+- box-js · ×1
+- boxxy · ×1
+- bpf-linker $ · ×1
+- bqm · ×1
+- braa · ×1
+- braa $ · ×1
+- braces · ×1
+- brainstorm · ×1
+- brakeman · ×1
+- bridgekeeper · ×1
+- brosec · ×1
+- browselist · ×1
+- browser-fuzzer · ×1
+- brute-force · ×1
+- brute12 · ×1
+- bruteforce-luks · ×1
+- bruteforce-luks $ · ×1
+- bruteforce-wallet · ×1
+- bruteforce-wallet $ · ×1
+- brutemap · ×1
+- bruteshark · ×1
+- brutespray · ×1
+- brutespray $ · ×1
+- brutessh · ×1
+- brutex · ×1
+- brutexss · ×1
+- brutus · ×1
+- bsdextrautils · ×1
+- bsdiff · ×1
+- bsdutils · ×1
+- bsdutils $ renice · ×1
+- bsqlbf · ×1
+- bsqlinjector · ×1
+- bss · ×1
+- bt_audit · ×1
+- btcrack · ×1
+- btlejack · ×1
+- btproxy-mitm · ×1
+- btscanner · ×1
+- btscanner $ · ×1
+- bulk-extractor · ×1
+- bully $ · ×1
+- bunny · ×1
+- buster · ×1
+- buttinsky · ×1
+- bvi · ×1
+- byepass · ×1
+- bytecode-viewer · ×1
+- bytecode-viewer $ · ×1
+- c5scan · ×1
+- c7decrypt · ×1
+- cSploit · ×1
+- cabextract $ · ×1
+- cachedump · ×1
+- cadaver $ · ×1
+- cafebabe · ×1
+- cai · ×1
+- caido $ · ×1
+- caido-cli · ×1
+- caido-cli $ · ×1
+- caido-desktop · ×1
+- caja-gtkhash · ×1
+- caldera $ · ×1
+- calico · ×1
+- calicoctl · ×1
+- cameradar · ×1
+- camover · ×1
+- camscan · ×1
+- can-utils · ×1
+- canalyzat0r · ×1
+- canari · ×1
+- cangibrina · ×1
+- cansina · ×1
+- cantoolz · ×1
+- capa · ×1
+- capfuzz · ×1
+- capstone · ×1
+- capstone-tool · ×1
+- captipper · ×1
+- cardpwn · ×1
+- cariddi · ×1
+- carwhisperer · ×1
+- casefile · ×1
+- catana · ×1
+- catnthecanary · ×1
+- catphish · ×1
+- ccrawldns · ×1
+- ccrypt · ×1
+- ccrypt ccrypt $ ccat · ×1
+- cdpsnarf · ×1
+- cecster · ×1
+- celerystalk · ×1
+- cent · ×1
+- centry · ×1
+- cero · ×1
+- certgraph · ×1
+- certgraph $ · ×1
+- certi · ×1
+- certi $ · ×1
+- certipy · ×1
+- certipy-ad $ · ×1
+- certsync · ×1
+- cewl · ×1
+- cewl $ cewl · ×1
+- cflow · ×1
+- cgpt · ×1
+- chainsaw · ×1
+- chainsaw $ · ×1
+- chameleon · ×1
+- chameleonmini · ×1
+- changeme · ×1
+- changeme $ · ×1
+- chankro · ×1
+- chaos-client · ×1
+- chaosmap · ×1
+- chaosreader · ×1
+- chaosreader $ · ×1
+- chapcrack · ×1
+- cheat-sh · ×1
+- check-weak-dh-ssh · ×1
+- checkiban · ×1
+- checkov · ×1
+- checksec.sh · ×1
+- cherrytree $ · ×1
+- chiasm-shell · ×1
+- chipsec · ×1
+- chiron · ×1
+- chirp · ×1
+- chirp $ chirpc · ×1
+- chisel · ×1
+- chisel $ · ×1
+- chkrootkit · ×1
+- chkrootkit $ chklastlog · ×1
+- chntpw · ×1
+- chntpw $ chntpw · ×1
+- chopshop · ×1
+- choronzon · ×1
+- chownat · ×1
+- chrome-decode · ×1
+- chromefreak · ×1
+- chromensics · ×1
+- chromium · ×1
+- chromium-common · ×1
+- chromium-driver · ×1
+- chromium-headless-shell · ×1
+- chromium-l10n · ×1
+- chromium-sandbox · ×1
+- chromium-shell · ×1
+- chronoleak · ×1
+- chw00t · ×1
+- cidr2range · ×1
+- cifs-utils · ×1
+- cifs-utils $ cifs.idmap · ×1
+- cilium-cli · ×1
+- cilium-cli $ cilium · ×1
+- cintruder · ×1
+- cipherscan · ×1
+- ciphertest · ×1
+- ciphey · ×1
+- ciphr · ×1
+- cirt-fuzzer · ×1
+- cisco-auditing-tool · ×1
+- cisco-global-exploiter · ×1
+- cisco-ocs · ×1
+- cisco-ocs $ · ×1
+- cisco-router-config · ×1
+- cisco-scanner · ×1
+- cisco-snmp-enumeration · ×1
+- cisco-snmp-slap · ×1
+- cisco-torch · ×1
+- cisco-torch $ · ×1
+- cisco5crack · ×1
+- cisco7crack · ×1
+- cisco7crack $ · ×1
+- ciscos · ×1
+- citadel · ×1
+- cjexploiter · ×1
+- clair · ×1
+- clairvoyance · ×1
+- clamav · ×1
+- clamav clamav $ clambc · ×1
+- clamav-base · ×1
+- clamav-daemon · ×1
+- clamav-doc · ×1
+- clamav-docs · ×1
+- clamav-freshclam · ×1
+- clamav-milter · ×1
+- clamav-testfiles · ×1
+- clamdscan · ×1
+- clamdscan $ clamdscan · ×1
+- clamscanlogparser · ×1
+- clang · ×1
+- clang-format · ×1
+- clang-tidy · ×1
+- clang-tidy $ clang-tidy · ×1
+- clang-tools · ×1
+- clangd · ×1
+- clangd $ clangd · ×1
+- cleverhans · ×1
+- climber · ×1
+- cloakify · ×1
+- cloud-audit · ×1
+- cloud-buster · ×1
+- cloud-enum · ×1
+- cloud-enum $ cloud_enum · ×1
+- cloud_enum · ×1
+- cloudbrute $ · ×1
+- cloudfail · ×1
+- cloudflare-enum · ×1
+- cloudget · ×1
+- cloudlist · ×1
+- cloudmare · ×1
+- cloudsploit · ×1
+- cloudunflare · ×1
+- clusterd · ×1
+- cminer · ×1
+- cmospwd · ×1
+- cmospwd $ · ×1
+- cms-explorer · ×1
+- cms-few · ×1
+- cmseek · ×1
+- cmseek $ · ×1
+- cmsfuzz · ×1
+- cmsmap · ×1
+- cmsscan · ×1
+- cmsscanner · ×1
+- cnamulator · ×1
+- cntlm · ×1
+- cntlm $ · ×1
+- code-oss · ×1
+- code-oss $ code · ×1
+- codeql · ×1
+- codetective · ×1
+- coercer · ×1
+- coercer $ · ×1
+- colly · ×1
+- colly colly $ colly · ×1
+- comission · ×1
+- command-not-found · ×1
+- commentor · ×1
+- commonspeak · ×1
+- compp · ×1
+- configpush · ×1
+- conpass · ×1
+- conpot · ×1
+- conscan · ×1
+- cook · ×1
+- cookie-cadger · ×1
+- copy-router-config · ×1
+- corscanner · ×1
+- corstest · ×1
+- corsy · ×1
+- cosign · ×1
+- cosign cosign $ cosign · ×1
+- cottontail · ×1
+- country-ip-blocks · ×1
+- covenant-kbx $ · ×1
+- cowpatty · ×1
+- cowpatty $ cowpatty · ×1
+- cpfinder · ×1
+- cpp2il · ×1
+- cppcheck · ×1
+- cpptest · ×1
+- cr3dov3r · ×1
+- crabstick · ×1
+- crack · ×1
+- crack-common · ×1
+- crack-md5 · ×1
+- cracken · ×1
+- crackhor · ×1
+- crackle · ×1
+- crackle $ · ×1
+- crackmapexec $ cmedb · ×1
+- crackmapexec-pingcastle · ×1
+- crackpkcs12 · ×1
+- crackq · ×1
+- crackql · ×1
+- crackserver · ×1
+- crawlic · ×1
+- creak · ×1
+- create_ap · ×1
+- creddump · ×1
+- creddump7 $ · ×1
+- credmap · ×1
+- credmaster · ×1
+- creds · ×1
+- credsniper · ×1
+- creepy · ×1
+- cri-tools · ×1
+- cri-tools $ crictl · ×1
+- cribdrag · ×1
+- crlf-injector · ×1
+- crlfuzz · ×1
+- crlfuzz $ · ×1
+- crosslinked · ×1
+- crowbar · ×1
+- crowbar $ · ×1
+- crozono · ×1
+- crunch · ×1
+- crunch $ · ×1
+- cryptcat $ · ×1
+- crypthook · ×1
+- cryptohazemultiforcer · ×1
+- cryptonark · ×1
+- cryptsetup · ×1
+- cryptsetup-bin · ×1
+- cryptsetup-initramfs · ×1
+- cryptsetup-ssh · ×1
+- cryptsetup-suspend · ×1
+- cryptsetup-udeb · ×1
+- csdr · ×1
+- csrftester · ×1
+- ct-exposer · ×1
+- ctdb · ×1
+- ctf-party · ×1
+- ctf-tools · ×1
+- ctftool · ×1
+- ctunnel · ×1
+- ctypes-sh · ×1
+- cubicsdr · ×1
+- cudahashcat · ×1
+- cupid-hostapd · ×1
+- cupid-wpa · ×1
+- cupid-wpasupplicant · ×1
+- cupp · ×1
+- curl · ×1
+- curl curl $ curl · ×1
+- cutecom $ · ×1
+- cutycapt · ×1
+- cutycapt $ · ×1
+- cve-api · ×1
+- cve-search · ×1
+- cvechecker · ×1
+- cvemap · ×1
+- cwe_checker · ×1
+- cybercrowl · ×1
+- cyberscan · ×1
+- cymothoa · ×1
+- cymothoa $ bgrep · ×1
+- d-tect · ×1
+- dagon · ×1
+- dalfox · ×1
+- dalfox $ · ×1
+- damm · ×1
+- daredevil · ×1
+- dark-dork-searcher · ×1
+- darkarmour · ×1
+- darkbing · ×1
+- darkd0rk3r · ×1
+- darkdump · ×1
+- darkjumper · ×1
+- darkmysqli · ×1
+- darkspiritz · ×1
+- darkstat $ · ×1
+- datajackproxy · ×1
+- datasploit · ×1
+- davoset · ×1
+- davscan · ×1
+- davtest · ×1
+- davtest $ · ×1
+- dawnscanner · ×1
+- dbd · ×1
+- dbd $ · ×1
+- dbeaver $ · ×1
+- dbpwaudit · ×1
+- dbusmap · ×1
+- dc3dd · ×1
+- dc3dd $ · ×1
+- dcdetector · ×1
+- dcfldd · ×1
+- dcfldd $ · ×1
+- dcrawl · ×1
+- ddosify · ×1
+- ddrescue · ×1
+- ddrescue $ dd_rescue · ×1
+- de4dot · ×1
+- de4dotex · ×1
+- deathstar · ×1
+- debinject · ×1
+- deblaze · ×1
+- decodify · ×1
+- deen · ×1
+- deepce · ×1
+- deepzero · ×1
+- default-mysql-client · ×1
+- default-mysql-server · ×1
+- defectdojo · ×1
+- defectdojo $ defectdojo · ×1
+- delldrac · ×1
+- delorean · ×1
+- demiguise · ×1
+- densityscout · ×1
+- depant · ×1
+- depdep · ×1
+- dependency-check · ×1
+- depix · ×1
+- der-ascii · ×1
+- deskhpsdr · ×1
+- det · ×1
+- detect-it-easy · ×1
+- detect-it-easy $ die · ×1
+- detect-secrets · ×1
+- detect-sniffer · ×1
+- detectem · ×1
+- devaudit · ×1
+- device-pharmer · ×1
+- dex2jar · ×1
+- dex2jar $ d2j-apk-sign · ×1
+- dexpatcher · ×1
+- dfdatetime · ×1
+- dff-scanner · ×1
+- dfir-ntfs · ×1
+- dftimewolf · ×1
+- dfvfs · ×1
+- dfvfs python3-dfvfs · ×1
+- dfwinreg · ×1
+- dga-detection · ×1
+- dharma · ×1
+- dhcdrop · ×1
+- dhcpf · ×1
+- dhcpig · ×1
+- dhcpig $ dhcpig · ×1
+- dhcpoptinj · ×1
+- didier-stevens-suite · ×1
+- dinouml · ×1
+- dirb $ dirb · ×1
+- dirble · ×1
+- dirbuster · ×1
+- dirbuster $ · ×1
+- dirbuster-ng · ×1
+- directorytraversalscan · ×1
+- dirhunt · ×1
+- dirscanner · ×1
+- dirscraper · ×1
+- dirsearch · ×1
+- dirsearch $ · ×1
+- dirstalk · ×1
+- disitool · ×1
+- dislocker · ×1
+- dissector · ×1
+- distorm3 · ×1
+- distorm3 libdistorm3-3 · ×1
+- dizzy · ×1
+- dkmc · ×1
+- dmde · ×1
+- dmeventd · ×1
+- dmg2img · ×1
+- dmitry · ×1
+- dmitry $ · ×1
+- dmsetup · ×1
+- dmsetup $ blkdeactivate · ×1
+- dmsetup-udeb · ×1
+- dnSpy · ×1
+- dnmap · ×1
+- dns-parallel-prober · ×1
+- dns-reverse-proxy · ×1
+- dns-spoof · ×1
+- dns2geoip · ×1
+- dns2tcp · ×1
+- dns2tcp $ dns2tcpc · ×1
+- dnsbf · ×1
+- dnsbrute · ×1
+- dnscan · ×1
+- dnscat2 · ×1
+- dnscat2 dnscat2 · ×1
+- dnscat2-client · ×1
+- dnscat2-client $ dnscat · ×1
+- dnscat2-server · ×1
+- dnschef · ×1
+- dnschef $ · ×1
+- dnscobra · ×1
+- dnsdiag · ×1
+- dnsdrdos · ×1
+- dnsenum · ×1
+- dnsenum $ · ×1
+- dnsfilexfer · ×1
+- dnsgen · ×1
+- dnsgen $ · ×1
+- dnsgoblin · ×1
+- dnsgrep · ×1
+- dnsmap · ×1
+- dnsmap $ dnsmap · ×1
+- dnsobserver · ×1
+- dnspredict · ×1
+- dnsprobe · ×1
+- dnspy · ×1
+- dnsrecon · ×1
+- dnsrecon $ · ×1
+- dnssearch · ×1
+- dnsspider · ×1
+- dnsteal · ×1
+- dnstracer · ×1
+- dnstracer $ · ×1
+- dnstwist · ×1
+- dnstwist $ · ×1
+- dnsvalidator · ×1
+- dnswalk · ×1
+- dnswalk $ · ×1
+- dnswatch · ×1
+- dnsx · ×1
+- dnsx $ · ×1
+- docem · ×1
+- dockerscan · ×1
+- domain-analyzer · ×1
+- domain-stats · ×1
+- domained · ×1
+- domainhunter · ×1
+- domato · ×1
+- domi-owned · ×1
+- domlink · ×1
+- donpapi · ×1
+- dontgo403 · ×1
+- donut · ×1
+- donut-shellcode · ×1
+- doona · ×1
+- doona $ · ×1
+- doork · ×1
+- doozer · ×1
+- dork-cli · ×1
+- dorkbot · ×1
+- dorkme · ×1
+- dorknet · ×1
+- dorks · ×1
+- dorkscout · ×1
+- dos-over-tor · ×1
+- dos2unix · ×1
+- dos2unix $ dos2unix · ×1
+- dotdotpwn · ×1
+- dotdotpwn $ · ×1
+- dotpeek · ×1
+- dpeparser · ×1
+- dploot · ×1
+- dpscan · ×1
+- dr-checker · ×1
+- dr0p1t-framework · ×1
+- dracnmap · ×1
+- dradis · ×1
+- dradis $ dradis · ×1
+- dradis-ce · ×1
+- dragon-backdoor · ×1
+- dragonrepo · ×1
+- driftnet $ · ×1
+- drinkme · ×1
+- dripcap · ×1
+- dripper · ×1
+- droopescan · ×1
+- drozer · ×1
+- drupal-module-enum · ×1
+- drupalscan · ×1
+- drupwn · ×1
+- dscan · ×1
+- dscan dscan $ dscan · ×1
+- dscan-doc · ×1
+- dsd · ×1
+- dsd-fme · ×1
+- dsfs · ×1
+- dshell · ×1
+- dsjs · ×1
+- dsniff · ×1
+- dsniff $ arpspoof · ×1
+- dsss · ×1
+- dsstore-crawler · ×1
+- dsxs · ×1
+- dtp-spoof · ×1
+- dublin-traceroute · ×1
+- ducktoolkit · ×1
+- dufflebag $ · ×1
+- dumb0 · ×1
+- dump1090 · ×1
+- dumpacl · ×1
+- dumpsmbshare · ×1
+- dumpsterdiver · ×1
+- dumpusers · ×1
+- dumpzilla · ×1
+- dumpzilla $ · ×1
+- duplicut · ×1
+- dutas · ×1
+- dvcs-ripper · ×1
+- dvwa · ×1
+- dvwa $ dvwa-start · ×1
+- dwarf · ×1
+- dwarf2json $ · ×1
+- dynamorio · ×1
+- eapeak · ×1
+- eaphammer · ×1
+- eaphammer $ · ×1
+- eapmd5pass · ×1
+- eapmd5pass $ · ×1
+- easy-creds · ×1
+- easyda · ×1
+- easyfuzzer · ×1
+- eazy · ×1
+- ecfs · ×1
+- edb · ×1
+- edb-debugger · ×1
+- edb-debugger-plugins · ×1
+- eggshell · ×1
+- eigrp-tools · ×1
+- eindeutig · ×1
+- eject · ×1
+- eject $ eject · ×1
+- eject-udeb · ×1
+- eksctl $ · ×1
+- electric-fence · ×1
+- elettra · ×1
+- elettra-gui · ×1
+- elevate · ×1
+- elfparser · ×1
+- elidecode · ×1
+- elite-proxy-finder · ×1
+- elpa-ps-ccrypt · ×1
+- email2phonenumber · ×1
+- email2phonenumber $ · ×1
+- emailharvester $ · ×1
+- emldump · ×1
+- emp3r0r · ×1
+- enabler · ×1
+- encodeshellcode · ×1
+- ent · ×1
+- enteletaor · ×1
+- entropy · ×1
+- enum-shares · ×1
+- enum4linux · ×1
+- enum4linux $ · ×1
+- enum4linux-ng · ×1
+- enum4linux-ng $ · ×1
+- enumerate-iam · ×1
+- enumerid · ×1
+- enumiax · ×1
+- enumiax $ · ×1
+- enyelkm · ×1
+- eos · ×1
+- epicwebhoneypot · ×1
+- erase-registrations · ×1
+- eraser · ×1
+- eresi · ×1
+- erl-matter · ×1
+- espionage · ×1
+- eternal-scanner · ×1
+- etherchange · ×1
+- etherflood · ×1
+- ethtool $ · ×1
+- ettercap-common · ×1
+- ettercap-graphical · ×1
+- ettercap-text-only · ×1
+- evil-opencode · ×1
+- evil-ssdp · ×1
+- evil-ssdp $ · ×1
+- evil-winrm · ×1
+- evil-winrm $ · ×1
+- evil-winrm-py · ×1
+- evilclippy · ×1
+- evilginx2 $ · ×1
+- evilgrade · ×1
+- evilize · ×1
+- evillimiter · ×1
+- evilmaid · ×1
+- evilpdf · ×1
+- evine · ×1
+- evtkit · ×1
+- ewf-tools · ×1
+- exabgp · ×1
+- exe2hex · ×1
+- exe2hexbat · ×1
+- exe2hexbat $ exe2hex · ×1
+- exe2image · ×1
+- exescan · ×1
+- exiflooter · ×1
+- exiflooter $ · ×1
+- exifprobe · ×1
+- exifprobe $ exifgrep · ×1
+- exitmap · ×1
+- exiv2 · ×1
+- exiv2 exiv2 $ exiv2 · ×1
+- expect · ×1
+- expimp-lookup · ×1
+- exploit-db · ×1
+- exploitdb · ×1
+- exploitdb $ exploitdb · ×1
+- exploitdb-bin-sploits · ×1
+- exploitdb-papers $ · ×1
+- exploitpack · ×1
+- expose · ×1
+- exrex · ×1
+- ext3grep $ · ×1
+- ext4magic · ×1
+- ext4magic $ · ×1
+- extended-ssrf-search · ×1
+- extractbitlockerkeys · ×1
+- extracthosts · ×1
+- extractusnjrnl · ×1
+- extundelete $ · ×1
+- eyeballer · ×1
+- eyepwn · ×1
+- eyewitness · ×1
+- eyewitness $ eyewitness · ×1
+- f-scrack · ×1
+- fabacab · ×1
+- facebash · ×1
+- facebookosint · ×1
+- facebot · ×1
+- facebrok · ×1
+- facebrute · ×1
+- factordb-pycli · ×1
+- fakeap · ×1
+- fakedns · ×1
+- fakemail · ×1
+- fakenet-ng · ×1
+- fakenetbios · ×1
+- fang · ×1
+- faraday · ×1
+- faraday-cli $ · ×1
+- faradaysec · ×1
+- fast-recon · ×1
+- fastnetmon · ×1
+- fatcat $ · ×1
+- fav-up · ×1
+- favfreak · ×1
+- fbht · ×1
+- fbi · ×1
+- fbid · ×1
+- fcrackzip · ×1
+- fcrackzip $ fcrackzip · ×1
+- fdisk · ×1
+- fdisk $ cfdisk · ×1
+- fdisk-udeb · ×1
+- fdsploit · ×1
+- featherduster · ×1
+- fernflower · ×1
+- fernmelder · ×1
+- feroxbuster · ×1
+- feroxbuster $ · ×1
+- ferret-sidejack $ · ×1
+- ffdec · ×1
+- ffm · ×1
+- ffuf-scripts · ×1
+- fgscanner · ×1
+- fhttp · ×1
+- fi6s · ×1
+- fierce · ×1
+- fierce $ · ×1
+- fiked · ×1
+- fiked $ · ×1
+- filebuster · ×1
+- filefuzz · ×1
+- filegps · ×1
+- fileintel · ×1
+- filibuster · ×1
+- fimap · ×1
+- finalrecon · ×1
+- finalrecon $ · ×1
+- find-dns · ×1
+- find3 · ×1
+- findmyhash · ×1
+- findmyiphone · ×1
+- findomain $ · ×1
+- findsploit · ×1
+- finduncommonshares · ×1
+- fingerprinter · ×1
+- firebaseenum · ×1
+- firecat · ×1
+- firefox-decrypt · ×1
+- fireprox · ×1
+- firewalk · ×1
+- firewalk $ · ×1
+- firmwalker · ×1
+- firmware-mod-kit · ×1
+- firstexecution · ×1
+- firstorder · ×1
+- fl0p · ×1
+- flang · ×1
+- flang $ bbc · ×1
+- flare · ×1
+- flare-floss · ×1
+- flashlight · ×1
+- flashrom · ×1
+- flashscanner · ×1
+- flashsploit · ×1
+- flask-unsign · ×1
+- flasm · ×1
+- flowinspect · ×1
+- flunym0us · ×1
+- fluxion · ×1
+- fluxion $ · ×1
+- flyr · ×1
+- fockcache · ×1
+- forager · ×1
+- foremost $ · ×1
+- forensic-artifacts · ×1
+- forensics-colorize · ×1
+- foresight · ×1
+- forkingportscanner · ×1
+- formatstringexploiter · ×1
+- fortiscan · ×1
+- fpdns · ×1
+- fping · ×1
+- fping $ fping · ×1
+- fport · ×1
+- fprotlogparser · ×1
+- fragrouter $ · ×1
+- framework2 $ · ×1
+- fraud-bridge · ×1
+- fred · ×1
+- freeradius · ×1
+- freeradius-common · ×1
+- freeradius-config · ×1
+- freeradius-dhcp · ×1
+- freeradius-iodbc · ×1
+- freeradius-krb5 · ×1
+- freeradius-ldap · ×1
+- freeradius-memcached · ×1
+- freeradius-mysql · ×1
+- freeradius-postgresql · ×1
+- freeradius-python3 · ×1
+- freeradius-redis · ×1
+- freeradius-rest · ×1
+- freeradius-utils · ×1
+- freeradius-wpe $ · ×1
+- freeradius-yubikey · ×1
+- freerdp-proxy · ×1
+- freerdp-proxy-modules · ×1
+- freerdp-sdl · ×1
+- freerdp-shadow-x11 · ×1
+- freerdp-wayland · ×1
+- freerdp-x11 · ×1
+- freerdp-x11 $ xfreerdp · ×1
+- freerdp3 · ×1
+- freerdp3-dev · ×1
+- freerdp3-proxy · ×1
+- freerdp3-proxy-modules · ×1
+- freerdp3-sdl · ×1
+- freerdp3-shadow-x11 · ×1
+- freerdp3-wayland · ×1
+- freerdp3-x11 · ×1
+- freewifi · ×1
+- frida-extract · ×1
+- frida-ios-dump · ×1
+- fridump · ×1
+- frisbeelite · ×1
+- fs-exploit · ×1
+- fs-nyarl · ×1
+- fscan · ×1
+- fsnoop · ×1
+- fssb · ×1
+- fstealer · ×1
+- ftester · ×1
+- ftester $ freport · ×1
+- ftp · ×1
+- ftp-fuzz · ×1
+- ftp-scanner · ×1
+- ftp-spider · ×1
+- ftpmap · ×1
+- ftpscout · ×1
+- fuddly · ×1
+- fusil · ×1
+- fuxploider · ×1
+- fuzzap · ×1
+- fuzzball2 · ×1
+- fuzzbunch · ×1
+- fuzzdb · ×1
+- fuzzdiff · ×1
+- fuzzowski · ×1
+- fuzztalk · ×1
+- fwbuilder · ×1
+- fwbuilder-common · ×1
+- fwbuilder-doc · ×1
+- g72x++ · ×1
+- gOSINT · ×1
+- gadgetinspector · ×1
+- gadgettojscript · ×1
+- galleta · ×1
+- galleta $ · ×1
+- gasmask · ×1
+- gatecrasher · ×1
+- gau · ×1
+- gcat · ×1
+- gcpbucketbrute · ×1
+- gcrypt · ×1
+- gdb · ×1
+- gdb gdb $ gcore · ×1
+- gdb-minimal · ×1
+- gdb-multiarch · ×1
+- gdb-peda · ×1
+- gdb-source · ×1
+- gdbgui · ×1
+- gdbserver · ×1
+- gdbserver $ gdbserver · ×1
+- gdir.pl · ×1
+- gdisk · ×1
+- gdisk $ cgdisk · ×1
+- gef $ · ×1
+- gemini-cli $ · ×1
+- gene · ×1
+- genisys · ×1
+- genlist · ×1
+- geoedge · ×1
+- geoipgen · ×1
+- gerix-wifi-cracker · ×1
+- getallurls $ · ×1
+- gethsploit · ×1
+- getsids · ×1
+- getsploit · ×1
+- getsploit $ · ×1
+- gf · ×1
+- gg-images · ×1
+- gggooglescan · ×1
+- gh-dork · ×1
+- ghauri · ×1
+- ghettotooth · ×1
+- ghidra $ · ×1
+- ghidriff · ×1
+- ghost · ×1
+- ghost-phisher · ×1
+- ghost-py · ×1
+- ghostdelivery · ×1
+- ghostpack · ×1
+- ghunt · ×1
+- gibberish-detector · ×1
+- gir1.2-libmsi-1.0 · ×1
+- girsh · ×1
+- giskard · ×1
+- giskismet · ×1
+- git · ×1
+- git git $ git · ×1
+- git-all · ×1
+- git-cvs · ×1
+- git-cvs $ git-cvsserver · ×1
+- git-doc · ×1
+- git-dump · ×1
+- git-dumper · ×1
+- git-email · ×1
+- git-gui · ×1
+- git-hound · ×1
+- git-man · ×1
+- git-scanner · ×1
+- git-svn · ×1
+- git-wild-hunt · ×1
+- gitdorker · ×1
+- gitdump · ×1
+- gitem · ×1
+- gitgraber · ×1
+- githack · ×1
+- githound · ×1
+- github · ×1
+- github-dorks · ×1
+- github-subdomains · ×1
+- githubcloner · ×1
+- gitignore · ×1
+- gitk · ×1
+- gitk $ gitk · ×1
+- gitleaks · ×1
+- gitmails · ×1
+- gitminer · ×1
+- gitrecon · ×1
+- gitrob · ×1
+- gittools · ×1
+- gitweb · ×1
+- gitxray $ · ×1
+- glibc · ×1
+- glibc glibc-doc · ×1
+- glibc-doc · ×1
+- glibc-source · ×1
+- gloom · ×1
+- glpwnme · ×1
+- glue · ×1
+- gmsadumper · ×1
+- go-exploitdb · ×1
+- go-windapsearch · ×1
+- gobd · ×1
+- gocabrito · ×1
+- goddi · ×1
+- godoh $ · ×1
+- goldeneye · ×1
+- goldeneye $ · ×1
+- golismero · ×1
+- gomapenum · ×1
+- goodork · ×1
+- goofile $ · ×1
+- goofuzz · ×1
+- goog-mail · ×1
+- google-explorer · ×1
+- google-nexus-tools · ×1
+- googlesub · ×1
+- goohak · ×1
+- goop · ×1
+- goop-dump · ×1
+- gooscan · ×1
+- gopherus · ×1
+- gophish $ gophish · ×1
+- goshs · ×1
+- goshs $ · ×1
+- gosint · ×1
+- gospider · ×1
+- gospider $ · ×1
+- gostringsr2 · ×1
+- gowitness · ×1
+- gowitness $ · ×1
+- gpart $ · ×1
+- gparted · ×1
+- gparted-common · ×1
+- gplist · ×1
+- gpocrack · ×1
+- gpowned · ×1
+- gpp-decrypt · ×1
+- gpp-decrypt $ · ×1
+- gpredict · ×1
+- gps-sdr-sim · ×1
+- gqrx-scanner · ×1
+- gr-air-modes · ×1
+- gr-dect2 · ×1
+- gr-gsm · ×1
+- gr-paint · ×1
+- grabbb · ×1
+- grabber · ×1
+- grabing · ×1
+- grabitall · ×1
+- graffiti · ×1
+- grammarinator · ×1
+- graphinder · ×1
+- graphql-cop · ×1
+- graphql-path-enum · ×1
+- graphqlmap · ×1
+- graphw00f · ×1
+- graudit · ×1
+- graudit $ · ×1
+- grepforrfi · ×1
+- grokevt · ×1
+- grpc-pentest-suite · ×1
+- grr · ×1
+- grype · ×1
+- gsd · ×1
+- gsmevil2 · ×1
+- gsocket · ×1
+- gsocket $ blitz · ×1
+- gspoof · ×1
+- gspy · ×1
+- gss-ntlmssp · ×1
+- gss-ntlmssp gss-ntlmssp · ×1
+- gss-ntlmssp-dev · ×1
+- gtalk-decode · ×1
+- gtfo · ×1
+- gtfoblookup · ×1
+- gtkhash · ×1
+- gtkhash $ gtkhash · ×1
+- gtkhash caja-gtkhash · ×1
+- gtp-scan · ×1
+- guymager · ×1
+- guymager $ · ×1
+- gvm · ×1
+- gvm $ gvm-check-setup · ×1
+- gwcheck · ×1
+- gwtenum · ×1
+- h2buster · ×1
+- h2csmuggler · ×1
+- h2spec · ×1
+- h2t · ×1
+- h8mail · ×1
+- h8mail $ · ×1
+- habu · ×1
+- hackersh · ×1
+- hackredis · ×1
+- hackrf · ×1
+- hackrf-doc · ×1
+- hackrf-firmware · ×1
+- hacktv · ×1
+- haiti · ×1
+- hak5-wifi-coconut · ×1
+- haka · ×1
+- hakku · ×1
+- hakrawler · ×1
+- hakrawler $ · ×1
+- hakrevdns · ×1
+- halberd · ×1
+- halcyon · ×1
+- halcyon-ide · ×1
+- hamster · ×1
+- hamster-sidejack $ · ×1
+- handle · ×1
+- harness · ×1
+- harpoon · ×1
+- hasere · ×1
+- hash-buster · ×1
+- hash-extender · ×1
+- hash-identifier · ×1
+- hash-identifier $ · ×1
+- hashcat-data · ×1
+- hashcat-utils · ×1
+- hashcatch · ×1
+- hashcheck · ×1
+- hashdb · ×1
+- hashdeep · ×1
+- hashdeep $ hashdeep · ×1
+- hasher · ×1
+- hashfind · ×1
+- hashid · ×1
+- hashid $ · ×1
+- hashpeek · ×1
+- hashpump · ×1
+- hashrat · ×1
+- hashrat $ · ×1
+- hashtag · ×1
+- hatcloud · ×1
+- hate-crack · ×1
+- hate_crack · ×1
+- havoc $ · ×1
+- havoc-c2 · ×1
+- haystack · ×1
+- hb-honeypot · ×1
+- hbad · ×1
+- hcraft · ×1
+- hcxtools · ×1
+- hcxtools $ hcxeiutool · ×1
+- hdcp-genkey · ×1
+- hdmi-sniff · ×1
+- heaptrace · ×1
+- heartbleed-honeypot · ×1
+- heartleech · ×1
+- heartleech $ · ×1
+- hekatomb · ×1
+- hekatomb $ · ×1
+- helix-osint · ×1
+- hellraiser · ×1
+- hemingway · ×1
+- hercules-payload · ×1
+- hetty · ×1
+- hex2bin · ×1
+- hexedit · ×1
+- hexhttp · ×1
+- hexinject · ×1
+- hexinject $ hex2raw · ×1
+- hexodus · ×1
+- hexorbase · ×1
+- hexstrike-ai · ×1
+- hexwalk · ×1
+- hexwalk $ hexdig · ×1
+- hharp · ×1
+- hidattack · ×1
+- hiddeneye · ×1
+- hiddeneye-legacy · ×1
+- hikpwn · ×1
+- hivex · ×1
+- hlextend · ×1
+- hoaxshell · ×1
+- hoaxshell $ · ×1
+- hodor · ×1
+- holehe · ×1
+- hollows-hunter · ×1
+- homepwn · ×1
+- honeycreds · ×1
+- honeyd · ×1
+- honeypy · ×1
+- honggfuzz · ×1
+- honssh · ×1
+- hookanalyser · ×1
+- hookshot · ×1
+- hoover · ×1
+- hoper · ×1
+- hopper · ×1
+- hoppy · ×1
+- horst $ · ×1
+- horusec · ×1
+- host-extract · ×1
+- hostapd-mana · ×1
+- hostapd-wpe · ×1
+- hostbox-ssh · ×1
+- hosthunter · ×1
+- hosthunter $ · ×1
+- hostsman $ · ×1
+- hotpatch · ×1
+- hotpatch $ hotpatcher · ×1
+- hotspotter · ×1
+- howmanypeoplearearound · ×1
+- hpfeeds · ×1
+- hping3 · ×1
+- hping3 $ · ×1
+- hqlmap · ×1
+- hsecscan · ×1
+- htcap · ×1
+- htexploit · ×1
+- htpwdscan · ×1
+- htrosbif · ×1
+- htshells · ×1
+- htshells $ · ×1
+- http-enum · ×1
+- http-fuzz · ×1
+- http-put · ×1
+- http-traceroute · ×1
+- http2smugl · ×1
+- httpbog · ×1
+- httpforge · ×1
+- httpgrep · ×1
+- httppwnly · ×1
+- httprecon · ×1
+- httprint · ×1
+- httprint $ · ×1
+- httprint-win32 · ×1
+- httprobe · ×1
+- httprobe $ · ×1
+- httpry · ×1
+- httpscreenshot · ×1
+- httpsniff · ×1
+- httpsscanner · ×1
+- httpx · ×1
+- httpx-toolkit $ · ×1
+- httrack · ×1
+- httrack-doc · ×1
+- hubbit-sniffer · ×1
+- hubble $ · ×1
+- hulk · ×1
+- humble $ · ×1
+- hungry-interceptor · ×1
+- hurl · ×1
+- hurl $ hURL · ×1
+- hurl-encoder · ×1
+- hwk · ×1
+- hxd · ×1
+- hyde · ×1
+- hydra hydra $ dpl4hydra · ×1
+- hydra-gtk · ×1
+- hydra-gtk $ xhydra · ×1
+- hyenae · ×1
+- hyperfox · ×1
+- hyperion · ×1
+- hyperion-crypter · ×1
+- i2c-tools · ×1
+- iaxflood · ×1
+- iaxflood $ · ×1
+- iaxscan · ×1
+- ibombshell $ · ×1
+- ibrute · ×1
+- icloudbrutter · ×1
+- icmpquery · ×1
+- icmpsh · ×1
+- icmptx · ×1
+- id-entify · ×1
+- ida-free · ×1
+- idb · ×1
+- ident-user-enum $ · ×1
+- identywaf · ×1
+- idswakeup · ×1
+- ifchk · ×1
+- ifenslave · ×1
+- ifuzz · ×1
+- iheartxor · ×1
+- iis-shortname-scanner · ×1
+- iisbruteforcer · ×1
+- ike-scan · ×1
+- ike-scan $ ike-scan · ×1
+- ikecrack · ×1
+- ikeforce · ×1
+- ikeprobe · ×1
+- ikeprober · ×1
+- ilo4-toolbox · ×1
+- ilty · ×1
+- image-match · ×1
+- imagegrep · ×1
+- imagejs · ×1
+- imagemounter · ×1
+- imhex · ×1
+- imhex $ imhex · ×1
+- impacket-ba · ×1
+- impacket-scripts · ×1
+- impulse · ×1
+- inception · ×1
+- indx2csv · ×1
+- indxcarver · ×1
+- indxparse · ×1
+- inetsim · ×1
+- infection-monkey · ×1
+- infernal-twin · ×1
+- infip · ×1
+- infoga · ×1
+- infosec · ×1
+- inguma · ×1
+- injectus · ×1
+- innounp · ×1
+- inquisitor · ×1
+- insanity · ×1
+- inspectrum $ · ×1
+- inspy $ · ×1
+- instagramosint · ×1
+- instaloader $ · ×1
+- instashell · ×1
+- intelmq · ×1
+- intelplot · ×1
+- intensio-obfuscator · ×1
+- interactsh-client · ×1
+- intercepter-ng · ×1
+- interlace · ×1
+- interrogate · ×1
+- intersect · ×1
+- intrace · ×1
+- intrace $ · ×1
+- inundator · ×1
+- inurlbr · ×1
+- inviteflood · ×1
+- inviteflood $ · ×1
+- invoke-cradlecrafter · ×1
+- invoke-dosfuscation · ×1
+- invoke-obfuscation · ×1
+- inzider · ×1
+- iodine · ×1
+- iodine $ iodine · ×1
+- iosforensic · ×1
+- iotaudit · ×1
+- ip-https-tools · ×1
+- ip-tracer · ×1
+- ip2clue · ×1
+- ipaudit · ×1
+- ipba2 · ×1
+- ipcountry · ×1
+- ipdecap · ×1
+- iphoneanalyzer · ×1
+- ipmipwn · ×1
+- ipobfuscator · ×1
+- ipsourcebypass · ×1
+- iptodomain · ×1
+- iptv · ×1
+- ipv4bypass · ×1
+- ipv666 · ×1
+- ipv6toolkit · ×1
+- ipv6toolkit $ addr6 · ×1
+- ircsnapshot · ×1
+- irpas · ×1
+- irpas $ ass · ×1
+- isf · ×1
+- isip · ×1
+- isme · ×1
+- ismtp $ · ×1
+- isr-evilgrade · ×1
+- isr-form · ×1
+- issniff · ×1
+- issue · ×1
+- ivre · ×1
+- ivre ivre $ ivre · ×1
+- ivre-doc · ×1
+- ivre-docs · ×1
+- ivre-web · ×1
+- iw $ · ×1
+- ja3 · ×1
+- jaadas · ×1
+- jackdaw · ×1
+- jadx · ×1
+- jadx $ jadx · ×1
+- jaeles · ×1
+- jaidam · ×1
+- jast · ×1
+- javasnoop · ×1
+- javasnoop $ · ×1
+- jbe · ×1
+- jboss-autopwn · ×1
+- jbrofuzz · ×1
+- jbrute · ×1
+- jcrack · ×1
+- jd-cli · ×1
+- jd-gui · ×1
+- jd-gui $ · ×1
+- jdeserialize · ×1
+- jdwp-knife · ×1
+- jeangrey · ×1
+- jeb-android · ×1
+- jeb-arm · ×1
+- jeb-intel · ×1
+- jeb-mips · ×1
+- jeb-webasm · ×1
+- jefferson · ×1
+- jeopardize · ×1
+- jexboss · ×1
+- jinjector · ×1
+- jira-scan · ×1
+- jndi-injection-exploit · ×1
+- jnetmap · ×1
+- john-data · ×1
+- johnny · ×1
+- johnny $ · ×1
+- jok3r · ×1
+- jomplug · ×1
+- jondo · ×1
+- jooforce · ×1
+- joomlascan · ×1
+- joomlavs · ×1
+- joomscan · ×1
+- joomscan $ · ×1
+- joplin · ×1
+- joplin joplin $ joplin · ×1
+- joplin-cli · ×1
+- joplin-cli $ joplin-cli · ×1
+- jpegdump · ×1
+- jpexs-decompiler · ×1
+- jsearch · ×1
+- jsfuck · ×1
+- jshell · ×1
+- jsonbee · ×1
+- jsp-file-browser $ · ×1
+- jsparser · ×1
+- jsql · ×1
+- jsql-injection · ×1
+- jstillery · ×1
+- juice-shop · ×1
+- juice-shop $ juice-shop · ×1
+- juicy-potato · ×1
+- junkie · ×1
+- justdecompile · ×1
+- juumla · ×1
+- jwscan · ×1
+- jwt-cracker · ×1
+- jwt-hack · ×1
+- jwt-key-recovery · ×1
+- jwt-tool · ×1
+- jwtcat · ×1
+- jynx2 · ×1
+- k55 · ×1
+- kacak · ×1
+- kadimus · ×1
+- kali-autopilot $ · ×1
+- kali-defaults · ×1
+- kali-defaults-desktop · ×1
+- kali-desktop-core · ×1
+- kali-desktop-e17 · ×1
+- kali-desktop-gnome · ×1
+- kali-desktop-i3 · ×1
+- kali-desktop-i3-gaps · ×1
+- kali-desktop-kde · ×1
+- kali-desktop-live · ×1
+- kali-desktop-lxde · ×1
+- kali-desktop-mate · ×1
+- kali-desktop-xfce · ×1
+- kali-legacy-wallpapers · ×1
+- kali-linux-arm · ×1
+- kali-linux-core · ×1
+- kali-linux-default · ×1
+- kali-linux-everything · ×1
+- kali-linux-firmware · ×1
+- kali-linux-headless · ×1
+- kali-linux-labs · ×1
+- kali-linux-large · ×1
+- kali-linux-nethunter · ×1
+- kali-linux-wsl · ×1
+- kali-meta · ×1
+- kali-nethunter-core · ×1
+- kali-nethunter-full · ×1
+- kali-nethunter-nano · ×1
+- kali-sbc-allwinner · ×1
+- kali-sbc-amlogic · ×1
+- kali-sbc-qualcomm · ×1
+- kali-sbc-raspberrypi · ×1
+- kali-sbc-rockchip · ×1
+- kali-system-cli · ×1
+- kali-system-core · ×1
+- kali-system-gui · ×1
+- kali-tools-802-11 · ×1
+- kali-tools-bluetooth · ×1
+- kali-tools-crypto-stego · ×1
+- kali-tools-database · ×1
+- kali-tools-detect · ×1
+- kali-tools-exploitation · ×1
+- kali-tools-forensics · ×1
+- kali-tools-fuzzing · ×1
+- kali-tools-gpu · ×1
+- kali-tools-hardware · ×1
+- kali-tools-identify · ×1
+- kali-tools-passwords · ×1
+- kali-tools-protect · ×1
+- kali-tools-recover · ×1
+- kali-tools-reporting · ×1
+- kali-tools-respond · ×1
+- kali-tools-rfid · ×1
+- kali-tools-sdr · ×1
+- kali-tools-top10 · ×1
+- kali-tools-voip · ×1
+- kali-tools-web · ×1
+- kali-tools-wireless · ×1
+- kali-tweaks $ · ×1
+- kali-wallpapers · ×1
+- kali-wallpapers-2019.4 · ×1
+- kali-wallpapers-2020.4 · ×1
+- kali-wallpapers-2022 · ×1
+- kali-wallpapers-2023 · ×1
+- kali-wallpapers-2024 · ×1
+- kali-wallpapers-2025 · ×1
+- kali-wallpapers-2026 · ×1
+- kali-wallpapers-all · ×1
+- kali-wallpapers-legacy · ×1
+- kalibrate-rtl · ×1
+- kalibrate-rtl $ kal · ×1
+- kalitorify · ×1
+- kamerka · ×1
+- katana $ · ×1
+- katana-framework · ×1
+- katana-pd · ×1
+- katsnoop · ×1
+- kautilya · ×1
+- keimpx · ×1
+- kekeo · ×1
+- kerbcrack · ×1
+- kerberoast · ×1
+- kerberoast $ · ×1
+- kerbrute · ×1
+- kernelpop · ×1
+- keye · ×1
+- keyhound · ×1
+- kh2hc · ×1
+- khc · ×1
+- kickthemout · ×1
+- killcast · ×1
+- killerbee · ×1
+- kimi · ×1
+- kippo · ×1
+- kismet kismet · ×1
+- kismet-capture-cell-at · ×1
+- kismet-capture-common · ×1
+- kismet-capture-lorapipe · ×1
+- kismet-capture-rtl433 · ×1
+- kismet-capture-rtladsb · ×1
+- kismet-capture-rtlais · ×1
+- kismet-capture-usbwifi · ×1
+- kismet-core · ×1
+- kismet-core $ kismet · ×1
+- kismet-earth · ×1
+- kismet-logtools · ×1
+- kismet-plugins · ×1
+- kismet2earth · ×1
+- kismon · ×1
+- kiterunner · ×1
+- kitty-framework · ×1
+- klar · ×1
+- klee · ×1
+- klogger · ×1
+- knock · ×1
+- knocker $ · ×1
+- knxmap · ×1
+- koadic · ×1
+- koadic $ · ×1
+- koi · ×1
+- koi $ koi · ×1
+- kolkata · ×1
+- konan · ×1
+- kraken · ×1
+- krbjack · ×1
+- krbrelayx · ×1
+- krbrelayx $ addspn · ×1
+- kscan · ×1
+- kube-hunter · ×1
+- kubernetes-helm · ×1
+- kubernetes-helm $ helm · ×1
+- kubesploit · ×1
+- kubestriker · ×1
+- kubolt · ×1
+- kustomize · ×1
+- kustomize $ kustomize · ×1
+- kwetza · ×1
+- l0l · ×1
+- laf · ×1
+- lanmap2 · ×1
+- lans · ×1
+- lapsdumper $ · ×1
+- lastlog2 · ×1
+- lastlog2 $ lastlog2 · ×1
+- latd · ×1
+- laudanum · ×1
+- laudanum $ · ×1
+- lazagne · ×1
+- lazydroid · ×1
+- lbd · ×1
+- lbd $ · ×1
+- lbmap · ×1
+- ld-shatner · ×1
+- ldap-brute · ×1
+- ldapconsole · ×1
+- ldapenum · ×1
+- ldapmonitor · ×1
+- ldapscripts · ×1
+- ldapwordlistharvester · ×1
+- ldb-tools · ×1
+- ldb-tools $ ldbadd · ×1
+- ldeep · ×1
+- ldeep $ · ×1
+- ldsview · ×1
+- leaklooker · ×1
+- leena · ×1
+- legba $ · ×1
+- legion · ×1
+- legion $ · ×1
+- leo · ×1
+- leroy-jenkins · ×1
+- lethalhta · ×1
+- letmefuckit-scanner · ×1
+- leviathan · ×1
+- levye · ×1
+- lfi-autopwn · ×1
+- lfi-exploiter · ×1
+- lfi-fuzzploit · ×1
+- lfi-image-helper · ×1
+- lfi-scanner · ×1
+- lfi-sploiter · ×1
+- lfifreak · ×1
+- lfimap · ×1
+- lfisuite · ×1
+- lfle · ×1
+- lft · ×1
+- lhf · ×1
+- libafflib-dev · ×1
+- libafflib0t64 · ×1
+- libapache2-mod-php · ×1
+- libapache2-mod-svn · ×1
+- libbde · ×1
+- libblkid-dev · ×1
+- libblkid1 · ×1
+- libblkid1-udeb · ×1
+- libbluetooth-dev · ×1
+- libbluetooth3 · ×1
+- libbolt-dev · ×1
+- libc++-dev · ×1
+- libc++-dev-wasm32 · ×1
+- libc++abi-dev · ×1
+- libc-bin · ×1
+- libc-bin $ getconf · ×1
+- libc-database · ×1
+- libc-dev-bin · ×1
+- libc-dev-bin $ gencat · ×1
+- libc-devtools · ×1
+- libc-l10n · ×1
+- libc0.3 · ×1
+- libc0.3-dbg · ×1
+- libc0.3-dev · ×1
+- libc0.3-udeb · ×1
+- libc6 · ×1
+- libc6-amd64 · ×1
+- libc6-dbg · ×1
+- libc6-dev · ×1
+- libc6-dev-amd64 · ×1
+- libc6-dev-i386 · ×1
+- libc6-dev-mips32 · ×1
+- libc6-dev-mips64 · ×1
+- libc6-dev-mipsn32 · ×1
+- libc6-dev-powerpc · ×1
+- libc6-dev-ppc64 · ×1
+- libc6-dev-sparc · ×1
+- libc6-dev-sparc64 · ×1
+- libc6-dev-x32 · ×1
+- libc6-i386 · ×1
+- libc6-mips32 · ×1
+- libc6-mips64 · ×1
+- libc6-mipsn32 · ×1
+- libc6-powerpc · ×1
+- libc6-ppc64 · ×1
+- libc6-sparc · ×1
+- libc6-sparc64 · ×1
+- libc6-udeb · ×1
+- libc6-x32 · ×1
+- libc6.1 · ×1
+- libc6.1-dbg · ×1
+- libc6.1-dev · ×1
+- libc6.1-udeb · ×1
+- libcapstone-dev · ×1
+- libcapstone5 · ×1
+- libclamav-dev · ×1
+- libclamav12 · ×1
+- libclang-cpp-dev · ×1
+- libclang-dev · ×1
+- libclang-rt-dev · ×1
+- libclang-rt-dev-wasm32 · ×1
+- libclang-rt-dev-wasm64 · ×1
+- libclang-rt-dev-win · ×1
+- libcrypto3-udeb · ×1
+- libcryptsetup-dev · ×1
+- libcryptsetup12 · ×1
+- libcryptsetup12-udeb · ×1
+- libcurl3t64-gnutls · ×1
+- libcurl4-doc · ×1
+- libcurl4-gnutls · ×1
+- libcurl4-gnutls-dev · ×1
+- libcurl4-openssl-dev · ×1
+- libcurl4t64 · ×1
+- libdevmapper-dev · ×1
+- libdevmapper1.02.1 · ×1
+- libdevmapper1.02.1-udeb · ×1
+- libdisasm · ×1
+- libdislocker0-dev · ×1
+- libdislocker0.7t64 · ×1
+- libdistorm3-3 · ×1
+- libdistorm3-dev · ×1
+- libewf · ×1
+- libewf-dev · ×1
+- libewf2 · ×1
+- libexiv2-28 · ×1
+- libexiv2-data · ×1
+- libexiv2-dev · ×1
+- libexiv2-doc · ×1
+- libfdisk-dev · ×1
+- libfdisk1 · ×1
+- libfdisk1-udeb · ×1
+- libfindrtp · ×1
+- libflang-dev · ×1
+- libflashrom-dev · ×1
+- libflashrom1 · ×1
+- libfreeradius-dev · ×1
+- libfreeradius3 · ×1
+- libfreerdp-client3-3 · ×1
+- libfreerdp-server3-3 · ×1
+- libfreerdp-shadow3-3 · ×1
+- libfreerdp3-3 · ×1
+- libfuzzer-dev · ×1
+- libfuzzy-dev · ×1
+- libfuzzy2 · ×1
+- libfvde · ×1
+- libhackrf-dev · ×1
+- libhackrf0 · ×1
+- libhivex-bin · ×1
+- libhivex-dev · ×1
+- libhivex-ocaml · ×1
+- libhivex-ocaml-dev · ×1
+- libhivex0 · ×1
+- libhttrack-dev · ×1
+- libhttrack3 · ×1
+- libi2c-dev · ×1
+- libi2c0 · ×1
+- libimage-exiftool-perl · ×1
+- liblastlog2-2 · ×1
+- liblastlog2-dev · ×1
+- libldb-dev · ×1
+- libldb2 · ×1
+- liblld-dev · ×1
+- liblldb-dev · ×1
+- libllvm-ocaml-dev · ×1
+- liblsof-dev · ×1
+- liblsof0 · ×1
+- liblvm2-dev · ×1
+- liblvm2cmd2.03 · ×1
+- libmdb3t64 · ×1
+- libmdbsql3t64 · ×1
+- libmount-dev · ×1
+- libmount1 · ×1
+- libmount1-udeb · ×1
+- libmsi-1.0-0 · ×1
+- libmsi-dev · ×1
+- libnetsnmptrapd45 · ×1
+- libnfsidmap-dev · ×1
+- libnfsidmap1 · ×1
+- libnss-sudo · ×1
+- libnss-winbind · ×1
+- libomp-dev · ×1
+- libosmocore · ×1
+- libpam-lastlog2 · ×1
+- libpam-winbind · ×1
+- libparistraceroute · ×1
+- libparted-dev · ×1
+- libparted-fs-resize0t64 · ×1
+- libparted-i18n · ×1
+- libparted2-udeb · ×1
+- libparted2t64 · ×1
+- libpe-dev · ×1
+- libpe1t64 · ×1
+- libphp-embed · ×1
+- libpolly-dev · ×1
+- libproc2-1 · ×1
+- libproc2-dev · ×1
+- libproxychains4 · ×1
+- libpst · ×1
+- libpst libpst-dev · ×1
+- libpst-dev · ×1
+- libpst4t64 · ×1
+- libpython-all-dbg · ×1
+- libpython-all-dev · ×1
+- libpython2-dbg · ×1
+- libpython2-dev · ×1
+- libpython2-stdlib · ×1
+- libradare2-6.0.0t64 · ×1
+- libradare2-common · ×1
+- libradare2-dev · ×1
+- libregfi-dev · ×1
+- libregfi1t64 · ×1
+- librizin-common · ×1
+- librizin-cutter-dev · ×1
+- librizin-dev · ×1
+- librizin0 · ×1
+- librust-binwalk-dev · ×1
+- libsleuthkit-java · ×1
+- libsleuthkit-jni · ×1
+- libsmali-java · ×1
+- libsmartcols-dev · ×1
+- libsmartcols1 · ×1
+- libsmartcols1-udeb · ×1
+- libsmbclient · ×1
+- libsmbclient-dev · ×1
+- libsmbclient0 · ×1
+- libsnmp-base · ×1
+- libsnmp-dev · ×1
+- libsnmp-dev $ mib2c · ×1
+- libsnmp-perl · ×1
+- libsnmp45 · ×1
+- libssl-dev · ×1
+- libssl-doc · ×1
+- libssl3-udeb · ×1
+- libssl3t64 · ×1
+- libsvn-dev · ×1
+- libsvn-doc · ×1
+- libsvn-java · ×1
+- libsvn-perl · ×1
+- libsvn1 · ×1
+- libtalloc-dev · ×1
+- libtalloc2 · ×1
+- libtdb-dev · ×1
+- libtdb1 · ×1
+- libtevent-dev · ×1
+- libtevent0 · ×1
+- libtevent0t64 · ×1
+- libtins · ×1
+- libtsk-dev · ×1
+- libtsk23 · ×1
+- libubertooth-dev · ×1
+- libubertooth1 · ×1
+- libuhd-dev · ×1
+- libuhd4.9.0 · ×1
+- libuhd4.9.0-dpdk · ×1
+- libuhd4.9.0-dpdk-tests · ×1
+- libunrar-dev · ×1
+- libunrar-headers · ×1
+- libunrar5t64 · ×1
+- libuuid1 · ×1
+- libuuid1-udeb · ×1
+- libwbclient-dev · ×1
+- libwbclient0 · ×1
+- libwin-hivex-perl · ×1
+- libwinpr-tools3-3 · ×1
+- libwinpr3-3 · ×1
+- libwinpr3-dev · ×1
+- libwireshark-data · ×1
+- libwireshark-dev · ×1
+- libwireshark19 · ×1
+- libwiretap-dev · ×1
+- libwiretap16 · ×1
+- libwsutil-dev · ×1
+- libwsutil17 · ×1
+- libyara-dev · ×1
+- libyara10 · ×1
+- lief · ×1
+- liffy · ×1
+- lightbulb · ×1
+- ligolo-mp · ×1
+- ligolo-mp $ ligolo-mp · ×1
+- ligolo-ng · ×1
+- limeaide · ×1
+- limelighter · ×1
+- linenum · ×1
+- linikatz · ×1
+- linkedin2username · ×1
+- linkedin2username $ · ×1
+- linkedint · ×1
+- linkfinder · ×1
+- linset · ×1
+- linux-exploit-suggester · ×1
+- linux-inject · ×1
+- linux-smart-enumeration · ×1
+- lisa.py · ×1
+- list-urls · ×1
+- littleblackbox · ×1
+- littlebrother · ×1
+- lld · ×1
+- lld $ ld.lld · ×1
+- lldb · ×1
+- lldb $ lldb · ×1
+- llm-tools-nmap · ×1
+- llvm · ×1
+- llvm $ bugpoint · ×1
+- llvm-bolt · ×1
+- llvm-bolt $ llvm-bolt · ×1
+- llvm-defaults · ×1
+- llvm-dev · ×1
+- llvm-runtime · ×1
+- llvm-runtime $ lli · ×1
+- llvm-tools · ×1
+- loadlibrary · ×1
+- locales · ×1
+- locales $ locale-gen · ×1
+- locales-all · ×1
+- locasploit · ×1
+- lodowep · ×1
+- log-file-parser · ×1
+- log4j-bypass · ×1
+- log4j-scan · ×1
+- login · ×1
+- login $ login · ×1
+- logkeys · ×1
+- logmepwn · ×1
+- loic · ×1
+- loki-scanner · ×1
+- lolbas · ×1
+- loot · ×1
+- lorg · ×1
+- lorsrf · ×1
+- lotophagi · ×1
+- lsof · ×1
+- lsof $ lsof · ×1
+- lsof liblsof-dev · ×1
+- lsrtunnel · ×1
+- lte-cell-scanner · ×1
+- luksipc · ×1
+- lulzbuster · ×1
+- lunar · ×1
+- luyten · ×1
+- lvm2 · ×1
+- lvm2 $ fsadm · ×1
+- lvm2-dbusd · ×1
+- lvm2-dbusd $ lvmdbusd · ×1
+- lvm2-lockd · ×1
+- lvm2-lockd $ lvmlockctl · ×1
+- lvm2-udeb · ×1
+- lynis $ · ×1
+- lyricpass · ×1
+- m3-gen · ×1
+- mac-robber · ×1
+- mac-robber $ · ×1
+- macOS Utilities · ×1
+- macchanger $ · ×1
+- machinae · ×1
+- maclookup · ×1
+- magescan · ×1
+- magicrescue · ×1
+- magicrescue $ dupemap · ×1
+- magictree · ×1
+- maigret · ×1
+- mail-crawl · ×1
+- mailcat · ×1
+- mailsend-go · ×1
+- make-pdf · ×1
+- maketh · ×1
+- malboxes · ×1
+- malcom · ×1
+- maldoctrace · ×1
+- malheur · ×1
+- malice · ×1
+- malicious-pdf · ×1
+- maligno · ×1
+- mallory · ×1
+- malmon · ×1
+- malscan · ×1
+- maltego-teeth · ×1
+- maltrail · ×1
+- maltrieve · ×1
+- malware-check-tool · ×1
+- malwareanalyser · ×1
+- malwaredetect · ×1
+- malybuzz · ×1
+- mana · ×1
+- mando.me · ×1
+- manspider · ×1
+- manticore · ×1
+- mantra · ×1
+- manul · ×1
+- mapcidr · ×1
+- mara-framework · ×1
+- marc4dasm · ×1
+- marshalsec · ×1
+- maryam · ×1
+- maryam $ · ×1
+- maskprocessor · ×1
+- maskprocessor $ mp32 · ×1
+- massbleed · ×1
+- masscan-automation · ×1
+- massdns · ×1
+- massdns $ · ×1
+- massexpconsole · ×1
+- mat · ×1
+- matahari · ×1
+- matroschka · ×1
+- mausezahn · ×1
+- mbenum · ×1
+- mboxgrep · ×1
+- mc · ×1
+- mc mc $ mc · ×1
+- mc-data · ×1
+- mcp-kali-server · ×1
+- mdbtools · ×1
+- mdbtools $ mdb-array · ×1
+- mdbtools libmdb3t64 · ×1
+- mdbtools-dev · ×1
+- mdbtools-doc · ×1
+- mdcrack · ×1
+- mdk3 · ×1
+- mdk3 $ · ×1
+- mdk4 $ · ×1
+- mdns-recon · ×1
+- meanalyzer · ×1
+- medusa-ai · ×1
+- meg · ×1
+- melkor · ×1
+- memdump · ×1
+- memdump $ · ×1
+- memfetch · ×1
+- memimager · ×1
+- mentalist · ×1
+- mercurial · ×1
+- mercurial-common · ×1
+- mercury · ×1
+- merlin · ×1
+- merlin-agent · ×1
+- merlin-server · ×1
+- metabigor · ×1
+- metacam $ · ×1
+- metacoretex · ×1
+- metafinder · ×1
+- metaforge · ×1
+- metagoofil · ×1
+- metagoofil $ · ×1
+- metame · ×1
+- metasploit-autopwn · ×1
+- metasploitmcp $ · ×1
+- meterssh · ×1
+- metoscan · ×1
+- mfcuk · ×1
+- mfsniffer · ×1
+- mft2csv · ×1
+- mftcarver · ×1
+- mftrcrd · ×1
+- mftref2name · ×1
+- mibble · ×1
+- microsploit · ×1
+- middler · ×1
+- mikrotik-npk · ×1
+- mildew · ×1
+- mimipenguin · ×1
+- mingsweeper · ×1
+- minicom · ×1
+- minicom $ ascii-xfr · ×1
+- minimodem · ×1
+- minimysqlator · ×1
+- miranda-upnp · ×1
+- miredo · ×1
+- miredo miredo $ miredo · ×1
+- miredo-server · ×1
+- missidentify · ×1
+- missidentify $ · ×1
+- missionplanner · ×1
+- mitm · ×1
+- mitm-relay · ×1
+- mitm6 · ×1
+- mitm6 $ · ×1
+- mitmap · ×1
+- mitmap-old · ×1
+- mitmer · ×1
+- mitmf · ×1
+- mitmproxy $ mitmdump · ×1
+- mkbrutus · ×1
+- mkyara · ×1
+- mobiusft · ×1
+- mobsf · ×1
+- modifycerttemplate · ×1
+- modlishka · ×1
+- modscan · ×1
+- moloch · ×1
+- mongo-tools · ×1
+- mongo-tools $ bsondump · ×1
+- mongoaudit · ×1
+- monocle · ×1
+- monsoon · ×1
+- moonwalk · ×1
+- mooscan · ×1
+- morxbook · ×1
+- morxbrute · ×1
+- morxbtcrack · ×1
+- morxcoinpwn · ×1
+- morxcrack · ×1
+- morxkeyfmt · ×1
+- morxtraversal · ×1
+- morxtunel · ×1
+- mosca · ×1
+- mosquito · ×1
+- mots · ×1
+- motsa-dns-spoofing · ×1
+- mount · ×1
+- mount $ losetup · ×1
+- mousejack · ×1
+- mp3nema · ×1
+- mptcp · ×1
+- mptcp-abuse · ×1
+- mqtt-pwn · ×1
+- mrkaplan · ×1
+- mrsip · ×1
+- mrtparse · ×1
+- ms-sys · ×1
+- msf-mpc · ×1
+- msfdb · ×1
+- msfenum · ×1
+- msfpc $ · ×1
+- msitools · ×1
+- msitools $ msibuild · ×1
+- msmailprobe · ×1
+- mssqlpwner $ · ×1
+- mssqlrelay · ×1
+- mssqlscan · ×1
+- msvpwn · ×1
+- mtscan · ×1
+- mubeng · ×1
+- multiforcer · ×1
+- multiinjector · ×1
+- multimac · ×1
+- multimac $ · ×1
+- multimon-ng $ · ×1
+- multiscanner · ×1
+- multitun · ×1
+- munin-hashchecker · ×1
+- muraena · ×1
+- mutator · ×1
+- mwebfp · ×1
+- mxcheck $ · ×1
+- mxtract · ×1
+- mybff · ×1
+- myjwt · ×1
+- mylg · ×1
+- myrescue · ×1
+- myrescue $ myrescue · ×1
+- mysql-common · ×1
+- mysql-defaults · ×1
+- mysql2sqlite · ×1
+- n1qlmap · ×1
+- naabu · ×1
+- naabu $ · ×1
+- nacker · ×1
+- naft · ×1
+- name-that-hash · ×1
+- narthex · ×1
+- nasm · ×1
+- nasm $ nasm · ×1
+- nasnum · ×1
+- nasty $ · ×1
+- navgix · ×1
+- nbname · ×1
+- nbnspoof · ×1
+- nbtenum · ×1
+- nbtool · ×1
+- nbtscan $ · ×1
+- nbtscan-unixwiz $ · ×1
+- ncat · ×1
+- ncat-w32 $ · ×1
+- ncpfs · ×1
+- ncrack $ · ×1
+- ncurses-hexedit · ×1
+- ndiff · ×1
+- ndiff $ ndiff · ×1
+- necromant · ×1
+- needle · ×1
+- neglected · ×1
+- nemesis · ×1
+- nemo-gtkhash · ×1
+- neo-regeorg · ×1
+- nerva · ×1
+- net-creds · ×1
+- net-snmp · ×1
+- net-tools · ×1
+- net-tools $ arp · ×1
+- netactview · ×1
+- netattack · ×1
+- netbase · ×1
+- netbios-share-scanner · ×1
+- netbus · ×1
+- netcat-traditional · ×1
+- netcommander · ×1
+- netcon · ×1
+- netdiscover · ×1
+- netdiscover $ · ×1
+- netexec $ netexec · ×1
+- netexec-pingcastle · ×1
+- netkit-bsd-finger · ×1
+- netkit-rusers · ×1
+- netkit-rwho · ×1
+- netmap · ×1
+- netmask · ×1
+- netmask $ · ×1
+- netreconn · ×1
+- netripper · ×1
+- netscan · ×1
+- netscan2 · ×1
+- netscanner $ · ×1
+- netscout · ×1
+- netsed · ×1
+- netsed $ · ×1
+- netsniff-ng · ×1
+- netspionage · ×1
+- netstumbler · ×1
+- nettacker · ×1
+- netw-ib-ox-ag · ×1
+- netwag · ×1
+- netwag-doc · ×1
+- networkmap · ×1
+- networkminer · ×1
+- netwox · ×1
+- netwox $ netwox · ×1
+- netwox-doc · ×1
+- netz · ×1
+- netzob · ×1
+- nexfil · ×1
+- nextnet · ×1
+- nextnet $ · ×1
+- nfcutils · ×1
+- nfdump · ×1
+- nfex · ×1
+- nfs-common · ×1
+- nfs-common $ mount.nfs · ×1
+- nfs-kernel-server · ×1
+- nfs-utils · ×1
+- nfspy · ×1
+- nfsshell · ×1
+- ngrep $ · ×1
+- ngrok · ×1
+- nield · ×1
+- nikto $ nikto · ×1
+- nili · ×1
+- nimbostratus · ×1
+- nimrm · ×1
+- nimux · ×1
+- nipe · ×1
+- nipper · ×1
+- nipper-ng · ×1
+- nipper-ng $ nipper · ×1
+- nirsoft · ×1
+- nishang · ×1
+- nishang $ · ×1
+- njsscan · ×1
+- nkiller2 · ×1
+- nmap $ nmap · ×1
+- nmap ncat $ ncat · ×1
+- nmap-common · ×1
+- nmap-parse-output · ×1
+- nmapsi4 $ · ×1
+- nmbscan · ×1
+- nohidy · ×1
+- nomorexor · ×1
+- noriben · ×1
+- nosqlattack · ×1
+- nosqli · ×1
+- nosqli-user-pass-enum · ×1
+- nosqlmap · ×1
+- notspikefile · ×1
+- novahot · ×1
+- nox-framework · ×1
+- nray · ×1
+- nscd · ×1
+- nscd $ nscd · ×1
+- nsdtool · ×1
+- nsearch · ×1
+- nsec3map · ×1
+- nsec3walker · ×1
+- nsntrace · ×1
+- nsoq · ×1
+- ntds-decode · ×1
+- ntdsxtract · ×1
+- ntfs-file-extractor · ×1
+- ntfs-log-tracker · ×1
+- ntlm-challenger · ×1
+- ntlm-scanner · ×1
+- ntlm-theft · ×1
+- ntlmrecon · ×1
+- ntlmv1-multi · ×1
+- ntp-fingerprint · ×1
+- ntp-ip-enum · ×1
+- ntpdos · ×1
+- nuclei-templates · ×1
+- nullinux · ×1
+- nullscan · ×1
+- nxcrypt · ×1
+- nzyme · ×1
+- o-saft · ×1
+- o365enum · ×1
+- o365spray · ×1
+- oat · ×1
+- obevilion · ×1
+- obexstress · ×1
+- obfs4proxy · ×1
+- objdump2shellcode · ×1
+- objection · ×1
+- obsidian $ · ×1
+- oclgausscrack · ×1
+- oclhashcat · ×1
+- ocs · ×1
+- octopwnweb · ×1
+- odat $ · ×1
+- odbc-mdbtools · ×1
+- office-dde-payloads · ×1
+- official Kali Linux · ×1
+- official OWASP ZAP · ×1
+- official WPScan · ×1
+- offsec-awae · ×1
+- offsec-awae-python2 · ×1
+- offsec-courses · ×1
+- offsec-exp100 · ×1
+- offsec-exp301 · ×1
+- offsec-pen300 · ×1
+- offsec-pwk · ×1
+- ofp-sniffer · ×1
+- ohrwurm · ×1
+- ohrwurm $ · ×1
+- okadminfinder · ×1
+- oledump · ×1
+- oletools · ×1
+- oletools $ ezhexviewer · ×1
+- ollydbg · ×1
+- ollydbg $ · ×1
+- omen · ×1
+- omnibus · ×1
+- omnihash · ×1
+- one-lin3r · ×1
+- onesixtyone · ×1
+- onesixtyone $ · ×1
+- onetwopunch · ×1
+- onioff · ×1
+- oniongrok · ×1
+- onionscan · ×1
+- onionsearch · ×1
+- opendoor · ×1
+- openocd $ · ×1
+- openpuff · ×1
+- openrisk · ×1
+- openssh · ×1
+- openssh-client · ×1
+- openssh-client-ssh1 · ×1
+- openssh-client-udeb · ×1
+- openssh-common · ×1
+- openssh-server · ×1
+- openssh-server $ sshd · ×1
+- openssh-server-udeb · ×1
+- openssh-sftp-server · ×1
+- openssh-ssh1 · ×1
+- openssh-tests · ×1
+- openssl · ×1
+- openssl $ openssl · ×1
+- openssl libcrypto3-udeb · ×1
+- openssl-provider-fips · ×1
+- openssl-provider-legacy · ×1
+- openstego · ×1
+- opensvp · ×1
+- opentaxii · ×1
+- opentaxii-doc · ×1
+- openvpn $ · ×1
+- openwebrx · ×1
+- operative · ×1
+- ophcrack-cli · ×1
+- orakelcrackert · ×1
+- oregano · ×1
+- origami · ×1
+- orjail · ×1
+- oscanner · ×1
+- oscanner $ · ×1
+- osert · ×1
+- osfooler-ng · ×1
+- osi.ig · ×1
+- osint-spy · ×1
+- osinterator · ×1
+- osintgram · ×1
+- osrframework · ×1
+- osslsigncode · ×1
+- ostinato · ×1
+- osueta · ×1
+- otori · ×1
+- outguess · ×1
+- outlook-webapp-brute · ×1
+- owabf · ×1
+- owasp-bywaf · ×1
+- owasp-mantra-ff $ · ×1
+- owasp-zsc · ×1
+- owl $ · ×1
+- owtf · ×1
+- p0f $ · ×1
+- pack · ×1
+- pack $ dictstat · ×1
+- pack2 · ×1
+- pack2 $ pack2 · ×1
+- packerid · ×1
+- packet-o-matic · ×1
+- packetq · ×1
+- packetsender · ×1
+- packit · ×1
+- pacu · ×1
+- pacu $ · ×1
+- pacumen · ×1
+- padbuster · ×1
+- padbuster $ · ×1
+- padoracle · ×1
+- padre · ×1
+- pafish · ×1
+- pagodo · ×1
+- paketto · ×1
+- panhunt · ×1
+- panoptic · ×1
+- pappy-proxy · ×1
+- parameth · ×1
+- parampampam · ×1
+- paramspider · ×1
+- paranoic · ×1
+- paros · ×1
+- paros $ · ×1
+- parse-evtx · ×1
+- parsero · ×1
+- parsero $ · ×1
+- parted · ×1
+- parted $ parted · ×1
+- parted libparted-dev · ×1
+- parted-doc · ×1
+- parted-udeb · ×1
+- pasco · ×1
+- pasco $ · ×1
+- pass-station · ×1
+- passdetective · ×1
+- passe-partout · ×1
+- passgan · ×1
+- passhunt · ×1
+- passing-the-hash · ×1
+- passivedns · ×1
+- pastejacker · ×1
+- pastemonitor · ×1
+- pasv-agrsv · ×1
+- patator · ×1
+- patator $ · ×1
+- patchkit · ×1
+- patchleaks · ×1
+- pathzuzu · ×1
+- pax-oracle · ×1
+- payloadmask · ×1
+- payloadsallthethings · ×1
+- payloadsallthethings $ · ×1
+- pblind · ×1
+- pbscan · ×1
+- pcapfex · ×1
+- pcapfix · ×1
+- pcapsipdump · ×1
+- pcapteller · ×1
+- pcapxray · ×1
+- pcileech · ×1
+- pcode2code · ×1
+- pcredz · ×1
+- pdblaster · ×1
+- pdf-parser · ×1
+- pdf-parser $ · ×1
+- pdfbook-analyzer · ×1
+- pdfcrack $ · ×1
+- pdfgrab · ×1
+- pdfid · ×1
+- pdfid $ · ×1
+- pdfresurrect · ×1
+- pdfwalker · ×1
+- pdgmail · ×1
+- pe-bear · ×1
+- pe-sieve · ×1
+- peCloakCapstone · ×1
+- peach · ×1
+- peach-fuzz · ×1
+- peass · ×1
+- peass-ng · ×1
+- peda · ×1
+- peepdf · ×1
+- peepingtom · ×1
+- peframe · ×1
+- peirates $ · ×1
+- pemcrack · ×1
+- pemcracker · ×1
+- penbox · ×1
+- pencode · ×1
+- penelope $ · ×1
+- pentbox · ×1
+- pentest · ×1
+- pentestgpt · ×1
+- pentestly · ×1
+- pentestswarm · ×1
+- pentmenu · ×1
+- pepe · ×1
+- pepper · ×1
+- periscope · ×1
+- perl-cisco-copyconfig · ×1
+- persistencesniper · ×1
+- petools · ×1
+- pev · ×1
+- pextractor · ×1
+- pftriage · ×1
+- pgdbf · ×1
+- phantap · ×1
+- phantom-evasion · ×1
+- phantomcollect · ×1
+- phemail · ×1
+- phishery · ×1
+- phishery $ · ×1
+- phishingkithunter · ×1
+- phoneinfoga · ×1
+- phonesploit · ×1
+- phonia · ×1
+- phoss · ×1
+- photon · ×1
+- photon $ · ×1
+- photorec · ×1
+- php · ×1
+- php-all-dev · ×1
+- php-bcmath · ×1
+- php-bz2 · ×1
+- php-cgi · ×1
+- php-cli · ×1
+- php-cli $ phar.default · ×1
+- php-common · ×1
+- php-common $ phpdismod · ×1
+- php-curl · ×1
+- php-defaults · ×1
+- php-dev · ×1
+- php-enchant · ×1
+- php-findsock-shell · ×1
+- php-fpm · ×1
+- php-gd · ×1
+- php-gmp · ×1
+- php-interbase · ×1
+- php-intl · ×1
+- php-json · ×1
+- php-ldap · ×1
+- php-litespeed · ×1
+- php-malware-finder · ×1
+- php-mbstring · ×1
+- php-mt-seed · ×1
+- php-mysql · ×1
+- php-odbc · ×1
+- php-pgsql · ×1
+- php-phpdbg · ×1
+- php-readline · ×1
+- php-rfi-payload-decoder · ×1
+- php-snmp · ×1
+- php-soap · ×1
+- php-sqlite3 · ×1
+- php-sybase · ×1
+- php-tidy · ×1
+- php-xml · ×1
+- php-zip · ×1
+- phpggc · ×1
+- phpggc $ · ×1
+- phpsploit · ×1
+- phpsploit $ · ×1
+- phpstan · ×1
+- phpstress · ×1
+- phrasendrescher · ×1
+- pidense · ×1
+- pig · ×1
+- pin · ×1
+- pingcastle · ×1
+- pinkerton · ×1
+- pintool · ×1
+- pintool2 · ×1
+- pip3line · ×1
+- pipal · ×1
+- pipal $ · ×1
+- pipeline · ×1
+- pipx · ×1
+- pirana · ×1
+- pius-pi · ×1
+- pivotsuite · ×1
+- pixd · ×1
+- pixiewps $ · ×1
+- pixload · ×1
+- pkcrack · ×1
+- pkinittools · ×1
+- pkt2flow · ×1
+- plasma · ×1
+- plasma-disasm · ×1
+- plaso · ×1
+- plaso plaso · ×1
+- platypus · ×1
+- plcscan · ×1
+- plecost · ×1
+- plocate · ×1
+- plocate $ plocate · ×1
+- plown · ×1
+- plumber.py · ×1
+- plutil · ×1
+- pmacct · ×1
+- pmap · ×1
+- pmapper · ×1
+- pmcma · ×1
+- pmdump · ×1
+- pngcheck · ×1
+- pnscan · ×1
+- pnscan $ pnscan · ×1
+- pocsuite · ×1
+- pocsuite3 · ×1
+- pocsuite3 $ poc-console · ×1
+- poison · ×1
+- polenum $ · ×1
+- poly · ×1
+- polyswarm · ×1
+- pompem · ×1
+- pompem $ · ×1
+- poracle · ×1
+- portia · ×1
+- portmanteau · ×1
+- portspoof · ×1
+- portspoof $ portspoof · ×1
+- poshc2 · ×1
+- poshc2 $ _posh-common · ×1
+- postenum · ×1
+- posttester · ×1
+- powercat $ · ×1
+- powercloud · ×1
+- powerfuzzer · ×1
+- powerlessshell · ×1
+- powermft · ×1
+- powerops · ×1
+- powershdll · ×1
+- powershell · ×1
+- powershell $ pwsh · ×1
+- powerstager · ×1
+- pown · ×1
+- ppee · ×1
+- ppfuzz · ×1
+- ppmap · ×1
+- ppscan · ×1
+- pr0cks · ×1
+- prads · ×1
+- praeda · ×1
+- pre2k · ×1
+- preeny · ×1
+- pret · ×1
+- princeprocessor · ×1
+- princeprocessor $ · ×1
+- procdump · ×1
+- procps · ×1
+- procps $ free · ×1
+- procps libproc2-1 · ×1
+- procscope · ×1
+- proctal · ×1
+- procyon · ×1
+- profuzz · ×1
+- prometheus-firewall · ×1
+- promiscdetect · ×1
+- promptfoo · ×1
+- protos-sip · ×1
+- protos-sip $ · ×1
+- protosint · ×1
+- prowler · ×1
+- proxenet · ×1
+- proxify · ×1
+- proxify $ mitmrelay · ×1
+- proximoth $ · ×1
+- proxmark3 · ×1
+- proxmark3-common · ×1
+- proxmark3-common $ pm3 · ×1
+- proxmark3-doc · ×1
+- proxmark3-firmwares · ×1
+- proxybroker2 · ×1
+- proxychains-ng · ×1
+- proxychains4 · ×1
+- proxycheck · ×1
+- proxyp · ×1
+- proxyscan · ×1
+- proxytrack · ×1
+- proxytrack $ proxytrack · ×1
+- proxytunnel $ · ×1
+- ps1encode · ×1
+- pscan · ×1
+- pshitt · ×1
+- pskracker · ×1
+- pskracker-data · ×1
+- pspy · ×1
+- pspy $ pspy · ×1
+- pst-utils · ×1
+- pst-utils $ lspst · ×1
+- pstoreview · ×1
+- ptf · ×1
+- pth-toolkit · ×1
+- ptunnel $ · ×1
+- pulledpork · ×1
+- punk · ×1
+- punter · ×1
+- pupy · ×1
+- pureblood · ×1
+- puredns · ×1
+- pwcrack · ×1
+- pwd-hash · ×1
+- pwdlogy · ×1
+- pwdlyser · ×1
+- pwdump · ×1
+- pwfuzz-rs · ×1
+- pwnagotchi · ×1
+- pwnat · ×1
+- pwnat $ · ×1
+- pwncat · ×1
+- pwncat $ · ×1
+- pwncat-caleb · ×1
+- pwndbg · ×1
+- pwndora · ×1
+- pwndrop · ×1
+- pwned · ×1
+- pwned-search · ×1
+- pwnedornot · ×1
+- pwnedpasswords · ×1
+- pwnloris · ×1
+- pyadrecon · ×1
+- pyaxmlparser · ×1
+- pybozocrack · ×1
+- pydictor · ×1
+- pyersinia · ×1
+- pyew · ×1
+- pyexfil · ×1
+- pyfiscan · ×1
+- pyfuscation · ×1
+- pygpoabuse · ×1
+- pyinstaller · ×1
+- pyinstxtractor · ×1
+- pyinstxtractor $ · ×1
+- pyjfuzz · ×1
+- pykek · ×1
+- pymeta · ×1
+- pyminifakedns · ×1
+- pyrasite · ×1
+- pyrdp · ×1
+- pyrit · ×1
+- pyssltest · ×1
+- pytacle · ×1
+- pytbull · ×1
+- pythem · ×1
+- python-all · ×1
+- python-all-dbg · ×1
+- python-all-dev · ×1
+- python-api-dnsdumpster · ×1
+- python-cymruwhois · ×1
+- python-defaults · ×1
+- python-dev-is-python3 · ×1
+- python-donut-doc · ×1
+- python-faraday · ×1
+- python-flow.record · ×1
+- python-frida · ×1
+- python-frida-tools · ×1
+- python-is-python3 · ×1
+- python-ivre · ×1
+- python-keylogger · ×1
+- python-ldapdomaindump · ×1
+- python-lief · ×1
+- python-mmbot · ×1
+- python-oletools · ×1
+- python-pcodedmp · ×1
+- python-peid · ×1
+- python-pip · ×1
+- python-pipx · ×1
+- python-pipx pipx $ pipx · ×1
+- python-requests-doc · ×1
+- python-ssh-mitm · ×1
+- python-trackerjacker · ×1
+- python-uncompyle6 · ×1
+- python-virtualenv · ×1
+- python-witnessme · ×1
+- python-wsgidav-doc · ×1
+- python2 · ×1
+- python2 $ pdb2 · ×1
+- python2-api-dnsdumpster · ×1
+- python2-capstone · ×1
+- python2-cymruwhois · ×1
+- python2-darts.util.lru · ×1
+- python2-dbg · ×1
+- python2-dev · ×1
+- python2-doc · ×1
+- python2-exrex · ×1
+- python2-frida · ×1
+- python2-frida-tools · ×1
+- python2-hpfeeds · ×1
+- python2-ivre · ×1
+- python2-jsbeautifier · ×1
+- python2-ldapdomaindump · ×1
+- python2-minidump · ×1
+- python2-minikerberos · ×1
+- python2-minimal · ×1
+- python2-oletools · ×1
+- python2-pcodedmp · ×1
+- python2-peepdf · ×1
+- python2-ropgadget · ×1
+- python2-shodan · ×1
+- python2-utidylib · ×1
+- python3-artifacts · ×1
+- python3-atomic-operator · ×1
+- python3-binwalk · ×1
+- python3-capstone · ×1
+- python3-ciphey · ×1
+- python3-clang · ×1
+- python3-dfdatetime · ×1
+- python3-dfvfs · ×1
+- python3-dfwinreg · ×1
+- python3-distorm3 · ×1
+- python3-donut · ×1
+- python3-dploot · ×1
+- python3-hivex · ×1
+- python3-impacket · ×1
+- python3-ldapdomaindump · ×1
+- python3-ldb · ×1
+- python3-libewf · ×1
+- python3-lldb · ×1
+- python3-pip · ×1
+- python3-pip-whl · ×1
+- python3-plaso · ×1
+- python3-pyinstaller · ×1
+- python3-pyregfi · ×1
+- python3-requests · ×1
+- python3-samba · ×1
+- python3-scapy · ×1
+- python3-smbus · ×1
+- python3-subversion · ×1
+- python3-talloc · ×1
+- python3-tdb · ×1
+- python3-uhd · ×1
+- python3-virtualenv · ×1
+- python3-wsgidav · ×1
+- qark · ×1
+- qbdi · ×1
+- qemu · ×1
+- qemu qemu-block-extra · ×1
+- qemu-block-extra · ×1
+- qemu-guest-agent · ×1
+- qemu-system · ×1
+- qemu-system-arm · ×1
+- qemu-system-common · ×1
+- qemu-system-data · ×1
+- qemu-system-gui · ×1
+- qemu-system-mips · ×1
+- qemu-system-misc · ×1
+- qemu-system-ppc · ×1
+- qemu-system-riscv · ×1
+- qemu-system-s390x · ×1
+- qemu-system-sparc · ×1
+- qemu-system-x86 · ×1
+- qemu-system-x86 $ kvm · ×1
+- qemu-system-xen · ×1
+- qemu-user · ×1
+- qemu-user-binfmt · ×1
+- qemu-utils · ×1
+- qemu-utils $ qemu-img · ×1
+- qphotorec · ×1
+- qphotorec $ qphotorec · ×1
+- qradiolink · ×1
+- qrgen · ×1
+- qrljacker · ×1
+- qsreplace · ×1
+- qsreplace $ · ×1
+- qsslcaudit $ · ×1
+- quark-engine · ×1
+- quickrecon · ×1
+- quicksand-lite · ×1
+- quickscope · ×1
+- rVMI · ×1
+- rabid · ×1
+- raccoon · ×1
+- radare2 · ×1
+- radare2 $ r2 · ×1
+- radare2-keystone · ×1
+- radare2-unicorn · ×1
+- radiography · ×1
+- rainbowcrack · ×1
+- rainbowcrack $ rcrack · ×1
+- rake $ · ×1
+- ranger-scanner · ×1
+- rapidscan · ×1
+- rarcrack $ · ×1
+- rasenum · ×1
+- ratproxy · ×1
+- rats · ×1
+- raven · ×1
+- raven $ · ×1
+- rawr · ×1
+- rawsec-cli · ×1
+- rbac-lookup · ×1
+- rbasefind · ×1
+- rbkb · ×1
+- rbndr · ×1
+- rcracki-mt · ×1
+- rcracki-mt $ rcracki_mt · ×1
+- rcrdcarver · ×1
+- rdesktop · ×1
+- rdesktop $ rdesktop · ×1
+- rdesktop-brute · ×1
+- rdp-cipher-checker · ×1
+- rdp-sec-check · ×1
+- rdpassspray · ×1
+- rdwatool · ×1
+- readpe · ×1
+- readpe $ ofs2rva · ×1
+- readpe libpe-dev · ×1
+- reaver $ reaver · ×1
+- rebind · ×1
+- rebind $ dns-rebind · ×1
+- recaf · ×1
+- recentfilecache-parser · ×1
+- recollapse · ×1
+- recomposer · ×1
+- recon-ng $ recon-cli · ×1
+- reconnoitre · ×1
+- reconscan · ×1
+- reconspider $ · ×1
+- recordmydesktop $ · ×1
+- recoverdm · ×1
+- recoverdm $ mergebad · ×1
+- recoverjpeg · ×1
+- recsech · ×1
+- recuperabit · ×1
+- recursebuster · ×1
+- red-hawk · ×1
+- redasm · ×1
+- redeye · ×1
+- redfang · ×1
+- redfang $ fang · ×1
+- redirectpoison · ×1
+- redpoint · ×1
+- redress · ×1
+- redsnarf · ×1
+- redsnarf $ · ×1
+- redsocks · ×1
+- redsocks $ · ×1
+- reelphish · ×1
+- regeorg · ×1
+- regipy · ×1
+- registry-tools · ×1
+- reglookup · ×1
+- reglookup $ reglookup · ×1
+- reglookup libregfi-dev · ×1
+- reglookup-doc · ×1
+- regreport · ×1
+- regripper · ×1
+- regripper $ · ×1
+- regrippy · ×1
+- regview · ×1
+- rej · ×1
+- rekall · ×1
+- rekono $ · ×1
+- relay-scanner · ×1
+- remot3d · ×1
+- remote-method-guesser · ×1
+- rephrase $ · ×1
+- replayproxy · ×1
+- reptor · ×1
+- requests · ×1
+- resourcehacker · ×1
+- responder $ responder · ×1
+- restler-fuzzer · ×1
+- retdec · ×1
+- retire · ×1
+- rev-proxy-grapher $ · ×1
+- reverseip · ×1
+- revipd · ×1
+- revsh · ×1
+- rex · ×1
+- rext · ×1
+- rfcat · ×1
+- rfcat $ rfcat · ×1
+- rfcrack · ×1
+- rfdump $ · ×1
+- rfidiot · ×1
+- rfidtool · ×1
+- rfkill · ×1
+- rfkill $ rfkill · ×1
+- rhodiola · ×1
+- richsploit · ×1
+- rickshell · ×1
+- ridenum · ×1
+- ridenum $ · ×1
+- ridrelay · ×1
+- rifiuti $ · ×1
+- rifiuti2 · ×1
+- rinetd · ×1
+- ripdc · ×1
+- rita · ×1
+- riwifshell · ×1
+- rizin · ×1
+- rizin $ rizin · ×1
+- rizin librizin-common · ×1
+- rizin-cutter · ×1
+- rizin-cutter $ cutter · ×1
+- rkhunter $ · ×1
+- rling · ×1
+- rling $ dedupe · ×1
+- rlogin-scanner · ×1
+- rmiscout · ×1
+- roadlib · ×1
+- roadoidc · ×1
+- roadrecon · ×1
+- roadtx · ×1
+- robotstxt · ×1
+- rogue-mysql-server · ×1
+- roguehostapd · ×1
+- rombuster · ×1
+- rookie · ×1
+- rootbrute · ×1
+- ropeadope · ×1
+- ropeme · ×1
+- ropper $ · ×1
+- roputils · ×1
+- routerhunter · ×1
+- routerkeygenpc · ×1
+- routersploit · ×1
+- rp · ×1
+- rpak · ×1
+- rpcsniffer · ×1
+- rpctools · ×1
+- rpdscan · ×1
+- rpivot · ×1
+- rr · ×1
+- rrs · ×1
+- rsactftool · ×1
+- rsakeyfind · ×1
+- rsakeyfind $ · ×1
+- rsatool · ×1
+- rshack · ×1
+- rshijack · ×1
+- rsmangler · ×1
+- rsmangler $ · ×1
+- rspet · ×1
+- rtfm · ×1
+- rtl · ×1
+- rtl-wmbus · ×1
+- rtl8814au-dkms-git · ×1
+- rtlamr · ×1
+- rtlizer · ×1
+- rtlsdr-scanner · ×1
+- rtp-flood · ×1
+- rtpbreak · ×1
+- rtpbreak $ · ×1
+- rtpflood $ · ×1
+- rtpinsertsound $ · ×1
+- rtpmixsound $ · ×1
+- rubilyn · ×1
+- ruby-hivex · ×1
+- ruby-pedump · ×1
+- ruby-svn · ×1
+- ruler · ×1
+- rulesfinder · ×1
+- rupture · ×1
+- rustbuster · ×1
+- rustcat · ×1
+- rusthound · ×1
+- rusthound-ce · ×1
+- rustpad · ×1
+- rustscan $ · ×1
+- rvi-capture · ×1
+- rww-attack · ×1
+- rz-ghidra · ×1
+- s3-fuzzer · ×1
+- s3enum · ×1
+- s3scanner · ×1
+- s3scanner $ · ×1
+- s7scan · ×1
+- safecopy · ×1
+- safecopy $ · ×1
+- sagan · ×1
+- sakis3g · ×1
+- sakis3g $ · ×1
+- saleae-logic · ×1
+- samba · ×1
+- samba $ eventlogadm · ×1
+- samba ctdb $ ctdb · ×1
+- samba-ad-dc · ×1
+- samba-ad-dc $ samba · ×1
+- samba-ad-provision · ×1
+- samba-common · ×1
+- samba-common-bin · ×1
+- samba-dev · ×1
+- samba-dsdb-modules · ×1
+- samba-libs · ×1
+- samba-testsuite · ×1
+- samba-vfs-ceph · ×1
+- samba-vfs-glusterfs · ×1
+- samba-vfs-modules · ×1
+- sambascan · ×1
+- samdump2 · ×1
+- samdump2 $ · ×1
+- samesame · ×1
+- samplicator · ×1
+- samydeluxe · ×1
+- sandcastle · ×1
+- sandmap · ×1
+- sandsifter · ×1
+- sandy · ×1
+- sara $ · ×1
+- saruman · ×1
+- sasm · ×1
+- savvycan · ×1
+- sawef · ×1
+- sb0x · ×1
+- sbd · ×1
+- sbd $ · ×1
+- sc-make · ×1
+- scalpel · ×1
+- scalpel $ · ×1
+- scamper · ×1
+- scanless · ×1
+- scannerl · ×1
+- scanqli · ×1
+- scansploit · ×1
+- scanssh · ×1
+- scap-security-guide · ×1
+- scap-workbench · ×1
+- scapy · ×1
+- scavenger · ×1
+- sccmhunter · ×1
+- schnappi-dhcp · ×1
+- scout2 · ×1
+- scoutsuite · ×1
+- scrape-dns · ×1
+- scrappy · ×1
+- scrappy $ scrappy · ×1
+- scratchabit · ×1
+- screamer · ×1
+- screen · ×1
+- screen screen $ screen · ×1
+- screen-udeb · ×1
+- scrounge-ntfs · ×1
+- scrounge-ntfs $ · ×1
+- scrying · ×1
+- sctpscan · ×1
+- sctpscan $ · ×1
+- sdn-toolkit · ×1
+- sdnpwn · ×1
+- sdrangel · ×1
+- sdrangel $ sdrangel · ×1
+- sdrpp · ×1
+- sdrsharp · ×1
+- sdrtrunk · ×1
+- sea · ×1
+- search1337 · ×1
+- seat · ×1
+- seccomp-tools · ×1
+- seclists · ×1
+- seclists $ · ×1
+- second-order · ×1
+- secretfinder · ×1
+- secscan · ×1
+- secure-delete · ×1
+- secure-socket-funneling · ×1
+- secure2csv · ×1
+- security · ×1
+- see-surf · ×1
+- seeker · ×1
+- seekr · ×1
+- sees · ×1
+- semgrep · ×1
+- sendemail · ×1
+- sensepost-xrdp · ×1
+- sentrypeer · ×1
+- sentrypeer $ · ×1
+- sergio-proxy · ×1
+- serialbrute · ×1
+- serializationdumper · ×1
+- server-status-pwn · ×1
+- sessionlist · ×1
+- set · ×1
+- set $ se-toolkit · ×1
+- seth · ×1
+- setowner · ×1
+- sfuzz · ×1
+- sfuzz $ sfo · ×1
+- sgn · ×1
+- sh00t · ×1
+- sha1collisiondetection · ×1
+- shad0w · ×1
+- shadowexplorer · ×1
+- shadowfinder · ×1
+- shard · ×1
+- shareenum · ×1
+- sharesniffer · ×1
+- sharpfuzz · ×1
+- sharphound $ · ×1
+- sharpshooter $ · ×1
+- shed · ×1
+- shed $ · ×1
+- shell-gpt · ×1
+- shell-gpt $ sgpt · ×1
+- shellcode-compiler · ×1
+- shellcode-factory · ×1
+- shellcodecs · ×1
+- shellen · ×1
+- shellerator · ×1
+- shellfire $ · ×1
+- shellinabox · ×1
+- shelling · ×1
+- shellme · ×1
+- shellnoob · ×1
+- shellnoob $ · ×1
+- shellpop · ×1
+- shellsploit · ×1
+- shellsploit-framework · ×1
+- shellter · ×1
+- shellter $ · ×1
+- shellz · ×1
+- sherlock · ×1
+- sherlock $ · ×1
+- sherlocked · ×1
+- shhgit · ×1
+- shitflood · ×1
+- shocker · ×1
+- shodanhat · ×1
+- shootback · ×1
+- shortfuzzy · ×1
+- shortscan · ×1
+- shosubgo · ×1
+- shreder · ×1
+- shuffledns · ×1
+- shuji · ×1
+- sickle · ×1
+- sickle-pdk $ · ×1
+- sidguesser · ×1
+- sidguesser $ sidguess · ×1
+- siege · ×1
+- siege $ bombardment · ×1
+- sigma · ×1
+- sigma-cli $ · ×1
+- sign · ×1
+- sigploit · ×1
+- sigspotter · ×1
+- sigthief · ×1
+- silenteye · ×1
+- silenttrinity · ×1
+- silenttrinity $ · ×1
+- silk · ×1
+- simple-ducky · ×1
+- simple-lan-scan · ×1
+- simple-lan-scan3 · ×1
+- simpleemailspoofer · ×1
+- simplify · ×1
+- simplyemail · ×1
+- simtrace2 · ×1
+- sinfp · ×1
+- siparmyknife · ×1
+- siparmyknife $ · ×1
+- sipbrute · ×1
+- sipcrack · ×1
+- sipcrack $ sipcrack · ×1
+- sipffer · ×1
+- sipi · ×1
+- sipp · ×1
+- sipp $ · ×1
+- sippts · ×1
+- sippts $ sippts · ×1
+- sipsak · ×1
+- sipsak $ · ×1
+- sipscan · ×1
+- sipshock · ×1
+- sipvicious · ×1
+- sipvicious $ svcrack · ×1
+- sireprat · ×1
+- sitadel · ×1
+- sitediff · ×1
+- sj · ×1
+- sjet · ×1
+- skiptracer · ×1
+- skul · ×1
+- skydive · ×1
+- skyjack · ×1
+- skype-dump · ×1
+- skypefreak · ×1
+- slackpirate · ×1
+- sleuthkit · ×1
+- sleuthkit $ blkcalc · ×1
+- sleuthql · ×1
+- slimtoolkit · ×1
+- slipit · ×1
+- slither · ×1
+- sliver $ sliver-client · ×1
+- sloth-fuzzer · ×1
+- slowhttptest $ · ×1
+- slowloris · ×1
+- slowloris-py · ×1
+- slurp-scanner · ×1
+- smali-cfgs · ×1
+- smalisca · ×1
+- smap · ×1
+- smap-scanner · ×1
+- smbbf · ×1
+- smbclient · ×1
+- smbclient $ cifsdd · ×1
+- smbclient-ng · ×1
+- smbcrunch · ×1
+- smbexec · ×1
+- smbmap · ×1
+- smbmap $ · ×1
+- smbrelay · ×1
+- smbspider · ×1
+- smbsr · ×1
+- smod · ×1
+- smplshllctrlr · ×1
+- smtp-fuzz · ×1
+- smtp-test · ×1
+- smtp-user-enum · ×1
+- smtp-user-enum $ · ×1
+- smtp-vrfy · ×1
+- smtpmap · ×1
+- smtpscan · ×1
+- smtptester · ×1
+- smtptx · ×1
+- smuggler · ×1
+- smuggler-py · ×1
+- sn00p · ×1
+- sn0int · ×1
+- sn0int $ · ×1
+- sn1per · ×1
+- snaffler-ng · ×1
+- snaffler-ng $ snaffler · ×1
+- snallygaster · ×1
+- snapception · ×1
+- snare · ×1
+- snarf-mitm · ×1
+- sniff-probe-req · ×1
+- sniffer · ×1
+- sniffglue · ×1
+- sniffjoke · ×1
+- sniffles · ×1
+- snitch · ×1
+- snmp · ×1
+- snmp $ agentxtrap · ×1
+- snmp-brute · ×1
+- snmp-fuzzer · ×1
+- snmpattack · ×1
+- snmpcheck · ×1
+- snmpcheck $ snmp-check · ×1
+- snmpd · ×1
+- snmpenum · ×1
+- snmpenum $ · ×1
+- snmpscan · ×1
+- snmptrapd · ×1
+- snmptrapd $ snmptrapd · ×1
+- snoopbrute · ×1
+- snoopy-ng · ×1
+- snort · ×1
+- snort-common · ×1
+- snort-common-libraries · ×1
+- snort-doc · ×1
+- snort-rules-default · ×1
+- snow · ×1
+- snowdrop · ×1
+- snowdrop $ sd-c · ×1
+- snowman · ×1
+- snscan · ×1
+- snscrape · ×1
+- snuck · ×1
+- snyk · ×1
+- soapui · ×1
+- sobelow · ×1
+- socat · ×1
+- socat $ filan · ×1
+- social-analyzer · ×1
+- social-mapper · ×1
+- social-vuln-scanner · ×1
+- socialfish · ×1
+- socialpwned · ×1
+- socialscan · ×1
+- socketfuzz · ×1
+- sockstat · ×1
+- sonar-scanner · ×1
+- soot · ×1
+- sooty · ×1
+- sourcemapper · ×1
+- spade · ×1
+- spaf · ×1
+- sparrow-wifi · ×1
+- sparta · ×1
+- spartan · ×1
+- sparty · ×1
+- spectools · ×1
+- speedpwn · ×1
+- spektrum · ×1
+- spf · ×1
+- spfmap · ×1
+- spiderfoot · ×1
+- spiderfoot $ spiderfoot · ×1
+- spiderpig-pdffuzzer · ×1
+- spiga · ×1
+- spike · ×1
+- spike $ citrix · ×1
+- spike-fuzzer · ×1
+- spike-proxy · ×1
+- spipscan · ×1
+- spire · ×1
+- spire $ spire-agent · ×1
+- sploitctl · ×1
+- sploitego · ×1
+- sploitscan $ · ×1
+- spoofcheck · ×1
+- spooftooph · ×1
+- spooftooph $ · ×1
+- spoofy · ×1
+- spookflare · ×1
+- spotbugs · ×1
+- spray $ · ×1
+- spray365 · ×1
+- spraycharles · ×1
+- sprayhound · ×1
+- sprayhound $ · ×1
+- sprayingtoolkit · ×1
+- spraykatz · ×1
+- spraykatz $ · ×1
+- sps · ×1
+- spyse · ×1
+- sqid · ×1
+- sqlbrute · ×1
+- sqldict · ×1
+- sqldict $ · ×1
+- sqlitebrowser $ · ×1
+- sqlivulscan · ×1
+- sqlmap $ sqlmap · ×1
+- sqlmc $ · ×1
+- sqlninja · ×1
+- sqlninja $ · ×1
+- sqlpat · ×1
+- sqlping · ×1
+- sqlpowerinjector · ×1
+- sqlsus · ×1
+- sqlsus $ · ×1
+- sr · ×1
+- ssdeep · ×1
+- ssdeep $ ssdeep · ×1
+- ssdeep libfuzzy-dev · ×1
+- ssdp-scanner · ×1
+- ssh · ×1
+- ssh-askpass-gnome · ×1
+- ssh-honeypot · ×1
+- ssh-mitm · ×1
+- ssh-privkey-crack · ×1
+- ssh-user-enum · ×1
+- sshatter · ×1
+- sshfuzz · ×1
+- sshprank · ×1
+- sshscan · ×1
+- sshtrix · ×1
+- sshuttle $ · ×1
+- ssl-hostname-resolver · ×1
+- sslcaudit · ×1
+- ssldump · ×1
+- ssldump $ · ×1
+- sslh · ×1
+- sslh $ sslh · ×1
+- ssllabs-scan · ×1
+- sslmap · ×1
+- sslnuke · ×1
+- sslscan $ · ×1
+- sslscan2 · ×1
+- sslsniff · ×1
+- sslsniff $ · ×1
+- sslsplit $ · ×1
+- sslstrip · ×1
+- sslstrip $ · ×1
+- sslstrip2 · ×1
+- sslyze · ×1
+- sslyze $ · ×1
+- ssma · ×1
+- ssrf-proxy · ×1
+- ssrf-sheriff · ×1
+- ssrfmap · ×1
+- sstimap · ×1
+- sstimap $ · ×1
+- stackflow · ×1
+- stacoan · ×1
+- stacs · ×1
+- staekka · ×1
+- stardox · ×1
+- starkiller · ×1
+- starttls-mitm · ×1
+- statsprocessor · ×1
+- statsprocessor $ sp32 · ×1
+- stegcracker · ×1
+- stegcracker $ · ×1
+- stegdetect · ×1
+- steghide · ×1
+- steghide-doc · ×1
+- stegolego · ×1
+- stegosip · ×1
+- stegosuite $ · ×1
+- stegseek · ×1
+- stegsnow $ · ×1
+- stegsolve · ×1
+- stenographer · ×1
+- stepic · ×1
+- stews · ×1
+- sticky-keys-hunter · ×1
+- stig-viewer · ×1
+- stompy · ×1
+- stoq · ×1
+- storm-ring · ×1
+- stowaway · ×1
+- stratoshark · ×1
+- stratoshark $ strato · ×1
+- streamfinder · ×1
+- striker · ×1
+- stringsifter · ×1
+- striptls · ×1
+- strutscan · ×1
+- stunnel · ×1
+- stunnel4 · ×1
+- stunnel4 $ stunnel4 · ×1
+- stunner · ×1
+- sub7 · ×1
+- subbrute · ×1
+- subdomainer · ×1
+- subjack · ×1
+- subjack $ · ×1
+- subjs · ×1
+- sublert · ×1
+- sublist3r · ×1
+- sublist3r $ · ×1
+- subover · ×1
+- subscraper · ×1
+- subterfuge · ×1
+- subversion · ×1
+- subversion $ svn · ×1
+- subversion-tools · ×1
+- subzy · ×1
+- sucrack · ×1
+- sucrack $ · ×1
+- sudo · ×1
+- sudo $ cvtsudoers · ×1
+- sudo libnss-sudo · ×1
+- sudo-ldap · ×1
+- suid3num · ×1
+- sulley · ×1
+- superscan · ×1
+- surfraw · ×1
+- suricata · ×1
+- suricata-verify · ×1
+- svn-extractor · ×1
+- swaks $ · ×1
+- swamp · ×1
+- swap-digger · ×1
+- swarm · ×1
+- swfintruder · ×1
+- syborg · ×1
+- syft $ · ×1
+- sylkie · ×1
+- syms2elf · ×1
+- synflood · ×1
+- synner · ×1
+- synscan · ×1
+- syringe · ×1
+- sysinternals-suite · ×1
+- t50 · ×1
+- t50 $ · ×1
+- tabi · ×1
+- tachyon-scanner · ×1
+- tactical-exploitation · ×1
+- tailscale · ×1
+- tailscale $ tailscale · ×1
+- taipan · ×1
+- takeover · ×1
+- talon · ×1
+- taof · ×1
+- targetedkerberoast · ×1
+- tbear · ×1
+- tcgetkey · ×1
+- tchunt-ng · ×1
+- tcl-expect · ×1
+- tcl-expect-dev · ×1
+- tcpcat · ×1
+- tcpcontrol-fuzzer · ×1
+- tcpcopy · ×1
+- tcpdstat · ×1
+- tcpdump/libpcap · ×1
+- tcpextract · ×1
+- tcpflow · ×1
+- tcpflow-nox · ×1
+- tcpflow-nox $ tcpflow · ×1
+- tcpick $ · ×1
+- tcpjunk · ×1
+- tcpreplay · ×1
+- tcpreplay $ tcpbridge · ×1
+- tcptrace · ×1
+- tcptraceroute · ×1
+- tcpwatch · ×1
+- tcpxtract · ×1
+- tdb-tools · ×1
+- teamsploit $ · ×1
+- teamsuserenum · ×1
+- teardown · ×1
+- tekdefense-automater · ×1
+- tell-me-your-secrets · ×1
+- tempomail · ×1
+- termineter · ×1
+- termineter $ · ×1
+- terraform $ · ×1
+- testdisk · ×1
+- testdisk $ testdisk · ×1
+- testssl.sh · ×1
+- testssl.sh $ testssl · ×1
+- tetragon · ×1
+- tetragon $ tetra · ×1
+- tfsec · ×1
+- tftp-bruteforce · ×1
+- tftp-fuzz · ×1
+- tftp-hpa · ×1
+- tftp-proxy · ×1
+- tftpd-hpa · ×1
+- tftpd-hpa $ in.tftpd · ×1
+- tftpd32 $ · ×1
+- tgcd · ×1
+- thc-ipv6 · ×1
+- thc-keyfinder · ×1
+- thc-pptp-bruter · ×1
+- thc-pptp-bruter $ · ×1
+- thc-smartbrute · ×1
+- thc-ssl-dos · ×1
+- thc-ssl-dos $ · ×1
+- thcrut · ×1
+- thedorkbox · ×1
+- thefatrat · ×1
+- thefuzz · ×1
+- themole · ×1
+- thezoo · ×1
+- threat-dragon · ×1
+- threat-finder · ×1
+- threatspec · ×1
+- thumbcacheviewer · ×1
+- thunar-gtkhash · ×1
+- tidos-framework · ×1
+- tiger · ×1
+- tiger tiger $ tiger · ×1
+- tiger-otheros · ×1
+- tightvnc · ×1
+- tightvncpasswd · ×1
+- tightvncserver · ×1
+- tilt · ×1
+- timegen · ×1
+- timeverter · ×1
+- tinfoleak · ×1
+- tinfoleak2 · ×1
+- tinja · ×1
+- tinja $ · ×1
+- titus · ×1
+- tkmib · ×1
+- tkmib $ tkmib · ×1
+- tls-attacker · ×1
+- tls-fingerprinting · ×1
+- tls-map · ×1
+- tls-prober · ×1
+- tls_prober · ×1
+- tlsenum · ×1
+- tlsfuzzer · ×1
+- tlshelpers · ×1
+- tlspretense · ×1
+- tlssled · ×1
+- tlssled $ · ×1
+- tlsx · ×1
+- tmux $ · ×1
+- tnftp · ×1
+- tnftp $ tnftp · ×1
+- tnftp ftp · ×1
+- tnscmd · ×1
+- tnscmd10g $ · ×1
+- token-hunter · ×1
+- token-reverser · ×1
+- tomcatwardeployer · ×1
+- tookie-osint $ · ×1
+- topera · ×1
+- tor-autocircuit · ×1
+- tor-browser · ×1
+- tor-router · ×1
+- torcrawl · ×1
+- torctl · ×1
+- torpy · ×1
+- torshammer · ×1
+- tpcat · ×1
+- tplmap · ×1
+- traceroute · ×1
+- traceroute $ lft.db · ×1
+- trape · ×1
+- travis.yml · ×1
+- traxss · ×1
+- treasure · ×1
+- tree $ · ×1
+- trevorproxy · ×1
+- trevorspray · ×1
+- trid · ×1
+- trinity · ×1
+- triton · ×1
+- trivy $ · ×1
+- trixd00r · ×1
+- truecrack · ×1
+- truecrack $ · ×1
+- truegaze · ×1
+- truehunter · ×1
+- trufflehog · ×1
+- trufflehog $ · ×1
+- trusttrees · ×1
+- tsh · ×1
+- tsh-sctp · ×1
+- tshark · ×1
+- tshark $ tshark · ×1
+- ttpassgen · ×1
+- tundeep $ · ×1
+- tunna · ×1
+- turner · ×1
+- tweets-analyzer · ×1
+- tweetshell · ×1
+- twint · ×1
+- twofi · ×1
+- twofi $ · ×1
+- typo3scan · ×1
+- tyton · ×1
+- tzdata · ×1
+- tzdata tzdata · ×1
+- tzdata-legacy · ×1
+- u3-pwn · ×1
+- uacme · ×1
+- uatester · ×1
+- uberfile · ×1
+- ubertooth · ×1
+- ubertooth-firmware · ×1
+- ubiquiti-probing · ×1
+- ubitack · ×1
+- udis86 · ×1
+- udork · ×1
+- udp-hunter · ×1
+- udpastcp · ×1
+- udptunnel · ×1
+- udptunnel $ · ×1
+- udsim · ×1
+- uefi-firmware-parser · ×1
+- uff · ×1
+- ufo-wardriving · ×1
+- ufonet · ×1
+- uhd · ×1
+- uhd libuhd-dev · ×1
+- uhd-doc · ×1
+- uhd-host · ×1
+- uhd-images · ×1
+- uhd-rfnoc-dev · ×1
+- uhoh365 · ×1
+- umap · ×1
+- umit · ×1
+- unar · ×1
+- unar $ lsar · ×1
+- unblob · ×1
+- unblob $ · ×1
+- uncaptcha2 · ×1
+- uncover · ×1
+- undbx · ×1
+- undbx $ · ×1
+- unfurl · ×1
+- unhide · ×1
+- unhide unhide $ unhide · ×1
+- unhide-gui · ×1
+- unhide-gui $ unhide-gui · ×1
+- unhide.rb $ · ×1
+- unibrute · ×1
+- unicorn-magic $ · ×1
+- unicorn-powershell · ×1
+- unicornscan · ×1
+- unicornscan $ fantaip · ×1
+- unifuzzer · ×1
+- uniofuzz · ×1
+- uniscan · ×1
+- uniscan $ uniscan · ×1
+- unisec · ×1
+- unix-privesc-check · ×1
+- unix-privesc-check $ · ×1
+- unrar · ×1
+- unrar $ unrar-nonfree · ×1
+- unrar-nonfree · ×1
+- unsecure · ×1
+- unstrip · ×1
+- untwister · ×1
+- upnp-pentest-toolkit · ×1
+- upnpscan · ×1
+- uppwn · ×1
+- uptux · ×1
+- upx-ucl $ · ×1
+- urlcrazy · ×1
+- urlcrazy $ · ×1
+- urldigger · ×1
+- urlextractor · ×1
+- urlview · ×1
+- uro $ · ×1
+- urx · ×1
+- usb-canary · ×1
+- usbrip · ×1
+- user-scanner · ×1
+- username-anarchy · ×1
+- usernamer · ×1
+- userrecon · ×1
+- userrecon-py · ×1
+- usnjrnl2csv · ×1
+- usnparser · ×1
+- util-linux · ×1
+- util-linux $ agetty · ×1
+- util-linux-extra · ×1
+- util-linux-locales · ×1
+- util-linux-udeb · ×1
+- uuid-dev · ×1
+- uuid-runtime · ×1
+- uuid-runtime $ uuidd · ×1
+- uw-loveimap · ×1
+- uw-offish · ×1
+- uw-udpscan · ×1
+- uw-zone · ×1
+- v3n0m · ×1
+- valhalla-api · ×1
+- vane · ×1
+- vanguard · ×1
+- vault-scanner · ×1
+- vba2graph · ×1
+- vboot-kernel-utils · ×1
+- vboot-utils · ×1
+- vboot-utils cgpt $ cgpt · ×1
+- vbrute · ×1
+- vbscan · ×1
+- vbsmin · ×1
+- vcsmap · ×1
+- veil · ×1
+- veil $ · ×1
+- veles · ×1
+- venom · ×1
+- verinice · ×1
+- vfeed · ×1
+- vhostscan · ×1
+- videosnarf · ×1
+- villain · ×1
+- villain $ · ×1
+- vim · ×1
+- vim vim $ vim.basic · ×1
+- vim-common · ×1
+- vim-common $ helpztags · ×1
+- vim-doc · ×1
+- vim-gtk3 · ×1
+- vim-gtk3 $ vim.gtk3 · ×1
+- vim-gui-common · ×1
+- vim-motif · ×1
+- vim-motif $ vim.motif · ×1
+- vim-nox · ×1
+- vim-nox $ vim.nox · ×1
+- vim-runtime · ×1
+- vim-runtime $ vimtutor · ×1
+- vim-tiny · ×1
+- vim-tiny $ vim.tiny · ×1
+- vinetto · ×1
+- vinetto $ · ×1
+- viper · ×1
+- vipermonkey · ×1
+- viproy-voipkit · ×1
+- virtualenv · ×1
+- virustotal · ×1
+- visql · ×1
+- visualize-logs · ×1
+- vivisect · ×1
+- vlan · ×1
+- vlan $ vconfig · ×1
+- vlan-hopping · ×1
+- vlany · ×1
+- vmap · ×1
+- vmcloak · ×1
+- vnak · ×1
+- vnc-bypauth · ×1
+- vncrack · ×1
+- voiper · ×1
+- voiphopper · ×1
+- voiphopper $ · ×1
+- voipong · ×1
+- volafox · ×1
+- volana · ×1
+- volatility-extra · ×1
+- voltron · ×1
+- vopono $ · ×1
+- vpnc · ×1
+- vpnc $ cisco-decrypt · ×1
+- vpnpivot · ×1
+- vsaudit · ×1
+- vscan · ×1
+- vstt · ×1
+- vsvbp · ×1
+- vt-cli · ×1
+- vulmap · ×1
+- vulnerabilities-spider · ×1
+- vulnx · ×1
+- vuls · ×1
+- vulture-black · ×1
+- vwifi-dkms · ×1
+- vwifi-dkms vwifi-dkms · ×1
+- vwifi-tool · ×1
+- vwifi-tool $ vwifi-tool · ×1
+- w13scan · ×1
+- wafninja · ×1
+- wafp · ×1
+- wafpass · ×1
+- wafw00f · ×1
+- wafw00f $ · ×1
+- waidps · ×1
+- waldo · ×1
+- wapiti $ wapiti · ×1
+- wascan · ×1
+- watobo $ · ×1
+- waybackpack · ×1
+- waybackpy $ · ×1
+- waybackurls · ×1
+- waymore · ×1
+- wayparam · ×1
+- wcc · ×1
+- wce · ×1
+- wce $ · ×1
+- wcvs · ×1
+- wdict · ×1
+- wePWNise · ×1
+- web-soul · ×1
+- web2ldap · ×1
+- webacoo · ×1
+- webacoo $ · ×1
+- webanalyze · ×1
+- webborer · ×1
+- webenum · ×1
+- webexploitationtool · ×1
+- webfixy · ×1
+- webhandler · ×1
+- webhttrack · ×1
+- webhttrack $ htsserver · ×1
+- webhttrack-common · ×1
+- webhunter · ×1
+- webkiller · ×1
+- webpwn3r · ×1
+- webrute · ×1
+- webscarab · ×1
+- webscarab $ · ×1
+- webscreenshot · ×1
+- websearch · ×1
+- webshag · ×1
+- webshells · ×1
+- webshells $ · ×1
+- webslayer · ×1
+- websockify · ×1
+- webspa · ×1
+- websploit · ×1
+- websploit $ · ×1
+- webtech · ×1
+- webxploiter · ×1
+- weebdns · ×1
+- weeman · ×1
+- weevely · ×1
+- weevely $ · ×1
+- weevely3 · ×1
+- weirdaal · ×1
+- wepbuster · ×1
+- wesng · ×1
+- wget · ×1
+- wget wget $ wget · ×1
+- wget-udeb · ×1
+- wgetpaste $ · ×1
+- whapa · ×1
+- what-is-python · ×1
+- whatbreach · ×1
+- whatmask $ · ×1
+- whatportis · ×1
+- whatsmyname · ×1
+- whatwaf · ×1
+- whatweb · ×1
+- whatweb $ · ×1
+- whichcdn · ×1
+- whispers · ×1
+- whitewidow · ×1
+- whois · ×1
+- whois $ mkpasswd · ×1
+- whoxyrm · ×1
+- wifi-arsenal · ×1
+- wifi-autopwner · ×1
+- wifi-honey · ×1
+- wifi-honey $ · ×1
+- wifi-monitor · ×1
+- wifi-pumpkin · ×1
+- wifibroot · ×1
+- wifichannelmonitor · ×1
+- wificurse · ×1
+- wifijammer · ×1
+- wifiphisher · ×1
+- wifiphisher $ · ×1
+- wifipumpkin3 · ×1
+- wifiscanmap · ×1
+- wifitap · ×1
+- wig · ×1
+- wig $ · ×1
+- wig-ng · ×1
+- wig-ng $ wig-ng · ×1
+- wikigen · ×1
+- wildpwn · ×1
+- winbind · ×1
+- winbind $ ntlm_auth · ×1
+- windapsearch · ×1
+- windivert · ×1
+- windows-binaries · ×1
+- windows-prefetch-parser · ×1
+- windows-privesc-check · ×1
+- windows-privesc-check $ · ×1
+- windowsspyblocker · ×1
+- winexe · ×1
+- winfo · ×1
+- winhex · ×1
+- winpr-hash3 · ×1
+- winpr-utils · ×1
+- winpr3-utils · ×1
+- winpwn · ×1
+- winregfs · ×1
+- winrelay · ×1
+- wireless-ids · ×1
+- wireshark $ wireshark · ×1
+- wireshark-common · ×1
+- wireshark-dev · ×1
+- wireshark-dev $ asn2deb · ×1
+- wireshark-doc · ×1
+- wirouter-keyrec · ×1
+- witchxtool · ×1
+- witnessme · ×1
+- witnessme $ witnessme · ×1
+- wixl · ×1
+- wixl $ wixl · ×1
+- wixl-data · ×1
+- wlan2eth · ×1
+- wmat · ×1
+- wmbusmeters · ×1
+- wmd · ×1
+- wmi · ×1
+- wmi wmi-client $ wmic · ×1
+- wmi-client · ×1
+- wmi-forensics · ×1
+- wnmap · ×1
+- wol-e · ×1
+- wolpertinger · ×1
+- wondershaper · ×1
+- wordbrutepress · ×1
+- wordlistctl · ×1
+- wordlister · ×1
+- wordlistraider $ · ×1
+- wordlists $ · ×1
+- wordpot · ×1
+- wordpresscan · ×1
+- wotmate $ · ×1
+- wpa-bruteforcer · ×1
+- wpa-sycophant · ×1
+- wpbf · ×1
+- wpbrute-rpc · ×1
+- wpbullet · ×1
+- wpforce · ×1
+- wpintel · ×1
+- wpprobe · ×1
+- wpprobe $ · ×1
+- wpscan $ · ×1
+- wpseku · ×1
+- wpsik · ×1
+- wpsweep · ×1
+- wreckuests · ×1
+- ws-attacker · ×1
+- wscript · ×1
+- wsfuzzer · ×1
+- wsgidav · ×1
+- wssip · ×1
+- wsuspect-proxy · ×1
+- wups · ×1
+- wuzz · ×1
+- wxHexEditor · ×1
+- wxhexeditor · ×1
+- wyd · ×1
+- x-rsa · ×1
+- x-scan · ×1
+- x64_dbg · ×1
+- x64dbg · ×1
+- x8 · ×1
+- xcat · ×1
+- xcavator · ×1
+- xclip · ×1
+- xclip $ xclip · ×1
+- xcname · ×1
+- xerosploit · ×1
+- xfltreat · ×1
+- xmlrpc-bruteforcer · ×1
+- xmount $ · ×1
+- xorbruteforcer · ×1
+- xorsearch · ×1
+- xpl-search · ×1
+- xplico · ×1
+- xplico $ mfbc · ×1
+- xprobe2 · ×1
+- xray · ×1
+- xrop · ×1
+- xspear · ×1
+- xspy · ×1
+- xspy $ · ×1
+- xsrfprobe · ×1
+- xsrfprobe $ · ×1
+- xss-freak · ×1
+- xsscon · ×1
+- xsscrapy · ×1
+- xsser · ×1
+- xsser $ · ×1
+- xssless · ×1
+- xsspy · ×1
+- xsss · ×1
+- xssscan · ×1
+- xsssniper · ×1
+- xsstracer · ×1
+- xsstrike · ×1
+- xsstrike $ · ×1
+- xssya · ×1
+- xtightvncviewer · ×1
+- xwaf · ×1
+- xxd · ×1
+- xxd $ xxd · ×1
+- xxeinjector · ×1
+- xxeserv · ×1
+- xxexploiter · ×1
+- xxxpwn · ×1
+- xxxpwn-smart · ×1
+- yaaf · ×1
+- yaf · ×1
+- yara · ×1
+- yara $ yara · ×1
+- yara libyara-dev · ×1
+- yara-doc · ×1
+- yasat · ×1
+- yasca · ×1
+- yasuo · ×1
+- yate-bts · ×1
+- yawast · ×1
+- yay · ×1
+- ycrawler · ×1
+- yersinia · ×1
+- yersinia $ · ×1
+- yeti · ×1
+- yinjector · ×1
+- ysoserial · ×1
+- zackattack · ×1
+- zaproxy · ×1
+- zaproxy $ owasp-zap · ×1
+- zarn · ×1
+- zarp · ×1
+- zdns · ×1
+- zeditor $ · ×1
+- zeek · ×1
+- zeek-aux · ×1
+- zelos · ×1
+- zenmap · ×1
+- zenmap $ zenmap · ×1
+- zeratool · ×1
+- zerofree $ · ×1
+- zerowine · ×1
+- zeus · ×1
+- zeus-scanner · ×1
+- zgrab · ×1
+- zgrab2 · ×1
+- zim $ · ×1
+- zipdump · ×1
+- zipexec · ×1
+- zirikatu · ×1
+- zizzania · ×1
+- zond · ×1
+- zonedb · ×1
+- zonedb $ zonedb · ×1
+- zsh · ×1
+- zsh zsh $ rzsh · ×1
+- zsh-autosuggestions · ×1
+- zsh-common · ×1
+- zsh-dev · ×1
+- zsh-doc · ×1
+- zsh-static · ×1
+- zsh-static $ zsh-static · ×1
+- zsh-syntax-highlighting · ×1
+- zsteg · ×1
+- zulu · ×1
+- zulucrypt · ×1
+- zykeys · ×1
+

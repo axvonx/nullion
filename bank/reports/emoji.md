@@ -1086,3 +1086,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 5 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): splatter 🫟 (🫟 splatter is Unicode 16 (2024) emoji; I recall it, but with no source evidence I can't be certain, so rejected.); orca 🫍 (🫍 orca is Unicode 17 (2025) emoji; I recall it as real, but with no source evidence I'm unsure, and 🫍 glyph attribution is unverified.))
+
+- Accepted into their suggested tiers as (auto), no source names them (40): one o'clock, pleading face 🥺, saluting face 🫡, shaking face 🫨, face with bags under eyes 🫩, technologist 🧑‍💻, fingerprint 🫆, rightwards pushing hand 🫸, leafless tree 🪾, root vegetable 🫜, video game 🎮, ringed planet 🪐, world map 🗺️, playground slide 🛝, wheel 🛞, shovel 🪏, harp 🪉, trombone 🪊, radioactive ☢️, yin yang ☯️, wavy dash 〰️, transgender symbol ⚧️, pirate flag 🏴‍☠️, rainbow flag 🏳️‍🌈, flag: European Union, flag: United Nations, flag: Scotland, flag: Wales, flag: Antarctica, transgender flag, flag: Sark, flag: Åland Islands, flag: Bouvet Island, flag: Clipperton Island, flag: Diego Garcia, flag: Ascension Island, flag: Tristan da Cunha, flag: Ceuta & Melilla, flag: Canary Islands, flag: Svalbard & Jan Mayen.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/emoji.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

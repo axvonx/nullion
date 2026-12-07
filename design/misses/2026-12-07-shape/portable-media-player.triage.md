@@ -1,0 +1,149 @@
+# Missed-guess triage: portable-media-player.md (2026-12-07)
+
+## portable-media-player · Name a portable media player
+
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A list of letters, not a portable media player.
+- Aakash (×1): not an answer: A low-cost Indian tablet computer, not a portable media player line.
+- Acer Inc (×1): not an answer: A company, not a product line.
+- Agptek Rocker / Benjie T6 (×1): **to the Inbox** as Agptek Rocker (race): Agptek Rocker is a line of pocket MP3 players; Benjie T6 is an individual model.
+- Anbernic RG Nano / Funkey-S (×1): not an answer: Handheld game consoles/emulators, which are excluded.
+- Apple Inc (×1): not an answer: A company, not a product line.
+- Asian Music (×1): not an answer: A music genre or category, not a player.
+- BPL Group (×1): not an answer: A company, not a player product line.
+- BlackBerry Porsche Design P'9981 (×1): not an answer: A phone model, which is excluded.
+- Comparison of Google Nexus tablets (×1): not an answer: A Wikipedia-style page title, not a player.
+- Creative Technology (×1): not an answer: A company, not a product line.
+- CreativeZENXFiStyle (×1): not an answer: An individual Zen X-Fi Style model, not a product line.
+- CreativeZenTouch (×1): not an answer: An individual Zen Touch model, not a product line.
+- CreativeZenV (×1): not an answer: An individual Zen V model, not a product line.
+- Current status of stable targets (×1): not an answer: Rockbox wiki page text.
+- DM270 (×1): **to the Inbox** (judge unsure) as DM270 (heisenbug): Unrecognised model number; even if real it would be an individual model.
+- DawidFerenczy (×1): not an answer: A personal name or username, not a player.
+- DellDJPort (×1): the model's name 'Dell DJ' is already in the bank: Dell DJ was a product line of portable music players; the trailing 'Port' is ambiguous.
+- Diamond Multimedia (×1): not an answer: A company that made the Rio players, not a product line.
+- Digital Audio Tape (×1): not an answer: A tape storage format, not a player.
+- Digital audio players (×1): not an answer: A generic category, not a named product line.
+- Doesn't differentiate between charging and data transfer (×1): not an answer: A sentence, not a player.
+- FS#8745 (×1): not an answer: A Rockbox bug tracker item number.
+- Final release for most archos targets was 3.15 (×1): not an answer: Rockbox page text.
+- GigabeatMEGInfo (×1): the model's name 'Gigabeat' is already in the bank: Gigabeat is a Toshiba product line of portable media players; the rest reads like a Rockbox wiki page title.
+- GigabeatUInfo (×1): not an answer: Reads as a wiki or info-page identifier, not a product line name.
+- GoGearSA5245/SA5285 (×1): not an answer: Names individual Philips GoGear models, which the prompt excludes; the GoGear line itself would qualify.
+- HiBy R1 (×1): not an answer: A single HiBy model, which the prompt excludes.
+- IHIFI 760/960 (×1): **to the Inbox** (judge unsure) as iHiFi 760/960 (heisenbug): Individual model numbers of a player brand I cannot verify, so a reviewer should check.
+- IHIFI 770 (×1): **to the Inbox** (judge unsure) as iHiFi 770 (heisenbug): Individual model of a player brand I cannot verify, so a reviewer should check.
+- IHIFI 770C (×1): **to the Inbox** (judge unsure) as iHiFi 770C (heisenbug): Individual model of a player brand I cannot verify, so a reviewer should check.
+- IHIFI 800 (×1): **to the Inbox** (judge unsure) as iHiFi 800 (heisenbug): Individual model of a player brand I cannot verify, so a reviewer should check.
+- IPad (×1): not an answer: A tablet computer, not a pocket-sized media player.
+- IRC (×1): not an answer: Internet Relay Chat protocol, not a media player.
+- IRC log (×1): not an answer: Chat transcript, not a media player.
+- IaudioU3Info (×1): not an answer: Info-page identifier for a single iAudio U3 model, not a product line.
+- Introduction (×1): not an answer: Generic page text, not a player.
+- IpodNano3GPort (×1): not an answer: Port-page identifier for one iPod nano generation, not a product line.
+- IpodNano4GPort (×1): not an answer: Port-page identifier for one iPod nano generation, not a product line.
+- IriverClix2Info (×1): not an answer: Info-page identifier for a single Iriver Clix model.
+- IriverE10Info (×1): not an answer: Info-page identifier for a single Iriver E10 model.
+- IriverEseries (×1): **to the Inbox** as Iriver E-series (race): A named Iriver line of pocket-sized digital audio players.
+- IriverIfpPort (×1): not an answer: Port-page identifier for the iFP hardware family, not a product line name.
+- IriverS10 (×1): not an answer: A single Iriver S10 model, which the prompt excludes.
+- IriverT60Port (×1): not an answer: Port-page identifier for a single Iriver T60 model.
+- IriverX20Port (×1): not an answer: Port-page identifier for a single Iriver X20 model.
+- JVC (×1): not an answer: A company name, not a named product line.
+- JVCKenwood (×1): not an answer: A company name, not a named product line.
+- JoergBierstedt (×1): not an answer: A person's name, not a player.
+- Kingston Technology (×1): not an answer: A company name, not a named player product line.
+- KingstonKPEX (×1): **to the Inbox** (judge unsure) as KingstonKPEX (heisenbug): Unrecognised Kingston model code; cannot confirm whether it is a named portable player line.
+- LG Electronics (×1): not an answer: A manufacturer, not a named product line.
+- MPIO HD200 (×1): not an answer: An individual model; the MPIO product line itself would be accepted.
+- MPIO HD300 (×1): not an answer: An individual model; the MPIO product line itself would be accepted.
+- Majority Audio (×1): **to the Inbox** (judge unsure) as Majority Audio (heisenbug): Unrecognised name; cannot tell whether it is a player product line or a company.
+- ManuelDejonghe (×1): not an answer: A personal name, not a player.
+- Micro-Star International (×1): not an answer: A hardware company (MSI), not a player product line.
+- Mini2440 (×1): not an answer: An ARM development board, not a portable media player.
+- MobibluPort (×1): **to the Inbox** (judge unsure) as MobibluPort (leak): Mobiblu is a brand of MP3 players, but I cannot confirm this exact product-line name.
+- NOVO7 (×1): not an answer: A tablet line (Ainol Novo7), not a portable media player.
+- Neuros Technology (×1): not an answer: A company name, not a product line.
+- New Platforms Currently Under Development (×1): not an answer: Page text, not a named product.
+- OndaVX767 (×1): not an answer: An individual Onda model (tablet-class device), not a product line.
+- Palm (×1): not an answer: A company whose products were PDAs, not a player product line.
+- Panasonic (×1): not an answer: A company name, not a product line.
+- Personal stereo (×1): not an answer: A generic category, not a named product line.
+- Portable audio player (×1): not an answer: A generic category, not a named product line.
+- Portable audio player manufacturers (×1): not an answer: Page text, not a named product.
+- Portable audio players (×1): not an answer: A generic category, not a named product line.
+- Portable media player (×1): not an answer: Restates the prompt; not a named product line.
+- PortalPlayer (×1): not an answer: A chip designer, not a player product line.
+- Qi Hardware (×1): not an answer: An open-hardware company, not a player product line.
+- RCALyraM4604 (×1): not an answer: An individual model (RCA Lyra M4604), not a product line.
+- RioKarmaPort (×1): **to the Inbox** (judge unsure) as RioKarmaPort (race): Resembles the Rio Karma player line, but the exact name is unclear and may be a model or a typo.
+- S1mp3.org (×1): **to the Inbox** (judge unsure) as S1mp3.org (heisenbug): A website domain; unclear whether it names a player firmware or product.
+- Samsung Electronics (×1): not an answer: Company name, not a player product line.
+- Samsung Pebble (×1): not an answer: Samsung's Pebble was a mobile phone, not a portable media player.
+- Samsung Telecommunications (×1): not an answer: Company name, not a player product line.
+- SamsungK5Port (×1): not an answer: Device port identifier for an individual Samsung model, not a product line.
+- SamsungP2Port (×1): not an answer: Device port identifier for an individual Samsung model, not a product line.
+- SamsungQ3 (×1): not an answer: Individual Samsung model code, not a product line.
+- SamsungSA58 (×1): not an answer: Individual model or device identifier, not a product line.
+- SamsungT9Port (×1): not an answer: Device port identifier for an individual Samsung model, not a product line.
+- SamsungYHJX0 (×1): not an answer: Individual model code, not a product line.
+- SamsungYPT10 (×1): not an answer: Individual model (YP-T10), not a product line.
+- SamsungYPT7 (×1): not an answer: Individual model (YP-T7), not a product line.
+- SamsungYV150Port (×1): not an answer: Device port identifier for an individual model (YV-150), not a product line.
+- SansaExpress (×1): **to the Inbox** as Sansa Express (race): Named Sansa flash-player series from SanDisk, a product line of portable music players.
+- SansaView (×1): **to the Inbox** as Sansa View (race): Named Sansa player product line from SanDisk built for music and video playback.
+- Sharp Corporation (×1): not an answer: Company name, not a player product line.
+- SigmaTel36XX (×1): not an answer: SigmaTel chip family used in players, not a player product line or firmware.
+- SolomonPeachy (×1): not an answer: A person's name, not a player or firmware.
+- SonyNWAPort (×1): not an answer: Device port identifier for an individual Walkman model, not a product line.
+- SonyNWZE440 (×1): not an answer: Individual Walkman model (NW-E440), not a product line.
+- SonyNWZS540 (×1): not an answer: Individual Walkman model (NW-ZS540), not a product line.
+- Sound Burger (×1): not an answer: Desktop audio app for Mac, excluded by the prompt.
+- Sûrtab (×1): **to the Inbox** (judge unsure) as Sûrtab (heisenbug): Not recognised as a known portable media player or firmware.
+- TEA5767 (×1): not an answer: NXP FM radio chip, not a player product line or firmware.
+- TEAC Corporation (×1): not an answer: Company name, not a player product line.
+- TECO Electric and Machinery (×1): not an answer: Company name, not a player product line.
+- Talkgirl (×1): **to the Inbox** (judge unsure) as Talkgirl (heisenbug): Unsure whether this is a named portable player line or a different talking toy or handheld.
+- TargetClassifications (×1): not an answer: Not a portable media player line.
+- Technicolor SA (×1): not an answer: A company, not a named portable media player product line.
+- Telechips (×1): not an answer: A chipmaker, not a named portable media player product line.
+- TerraTec (×1): not an answer: A company known for sound cards, not a named portable media player product line.
+- TerraTecM3Po (×1): not an answer: Not a recognised product line.
+- TexasInstrumentsTMS320 (×1): not an answer: A DSP chip family, not a portable media player.
+- Their adapted Linux kernel source (×1): not an answer: Page text, not a product.
+- This list may not reflect recent changes (×1): not an answer: Page text, not a product.
+- Tosbiba Gigabeat players (×1): the model's name 'Toshiba Gigabeat' is already in the bank: Misspelled Toshiba Gigabeat, a real named portable media player line.
+- Towada Audio (×1): **to the Inbox** (judge unsure) as Towada Audio (heisenbug): Unrecognised name; cannot tell whether it is a portable player line.
+- Transcend Information (×1): not an answer: A company name, not a named portable media player product line.
+- TrekStor (×1): not an answer: A company name; its player lines such as Vibez would count, but the company does not.
+- Vinyl killer (×1): not an answer: Not a recognised portable media player line.
+- XclefInfo (×1): not an answer: Page text, not a product.
+- XclefMT500 (×1): not an answer: An individual model, which the prompt excludes.
+- bugs (×1): not an answer: Page text, not a product.
+- build your own firmware (×1): not an answer: Page text, not a product.
+- category (×1): not an answer: Page text, not a product.
+- consumer electronic devices (×1): not an answer: A generic category, not a named product line.
+- dev builds (×1): not an answer: Page text, not a product.
+- dev guide (×1): not an answer: Page text, not a product.
+- device status (×1): not an answer: Page text, not a product.
+- extras (×1): not an answer: Page text, not a product.
+- ferenczy.coex.cz/mt-500 (×1): not an answer: A URL, not a product.
+- forum (×1): not an answer: A generic word for a discussion board, not a named portable media player.
+- forums (×1): not an answer: A generic word for discussion boards, not a named portable media player.
+- here (×1): not an answer: A link word from page text, not a player name.
+- http://neuros-firmware.sourceforge.net/ (×1): not an answer: A web address for a project page, not a name of a player product line or firmware.
+- http://open.neurosaudio.com/ (×1): not an answer: A web address for a company site, not a name of a player product line or firmware.
+- http://openjukebox.free.fr/ (×1): **to the Inbox** (judge unsure) as http://openjukebox.free.fr/ (race): A web address for a jukebox firmware project I cannot confirm as a named player firmware.
+- iriver H10 Jr. port page (×1): not an answer: Page text about a single device port, not a product line or firmware name.
+- mailing lists (×1): not an answer: A generic term for project communication, not a player.
+- manual (×1): not an answer: A generic document type, not a player.
+- patches (×1): not an answer: A generic term for code changes, not a player.
+- player's page (×1): not an answer: Generic page text, not a named player.
+- portable audio player (×1): not an answer: A generic category description, not a named product line or firmware.
+- release (×1): not an answer: A generic software term, not a player.
+- source code of their Linux firmware (×1): not an answer: A descriptive phrase, not a named player or firmware.
+- stable (×1): not an answer: A generic release-status word, not a player.
+- themes (×1): not an answer: A generic term for skins, not a player.
+- translations (×1): not an answer: A generic term for localisation, not a player.
+- unstable (×1): not an answer: A generic release-status word, not a player.
+- unusable (×1): not an answer: An adjective, not a player.
+- wiki (×1): not an answer: A generic type of website, not a player.

@@ -1,0 +1,12 @@
+# Rejected from the documentation-generator Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- docs.rs (suggested: leak) — docs.rs is a hosting site for Rust docs, excluded as host.
+
+## 2026-12-07
+
+- awesome-docgen (suggested: leak) — A curated list of tools, not a generator.
+- pengqun (suggested: heisenbug) — A GitHub username, not a tool.

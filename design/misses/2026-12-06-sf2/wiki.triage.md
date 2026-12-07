@@ -1,0 +1,476 @@
+# Missed-guess triage: wiki.md (2026-12-06)
+
+## wiki · Name a wiki
+
+- #1Lib1Ref (×1): not an answer: A library editathon campaign run on Wikipedia, not a wiki.
+- ACLs (×1): not an answer: Access control lists, a security concept, not a wiki.
+- AboutUs (×1): not an answer: A commercial company-profile website, not a wiki.
+- Academic studies (×1): not an answer: Generic phrase, not a wiki.
+- Administrators (×1): not an answer: A wiki user role, not a wiki.
+- Affero GPL v3 (×1): not an answer: A software license, not a wiki.
+- AfroCrowd (×1): not an answer: A Wikimedia-related editing project, not a wiki engine or host.
+- Alan MacMasters hoax (×1): not an answer: A Wikipedia hoax article, not a wiki.
+- Allura (×1): not an answer: Apache Allura is a software forge with wiki tools, too unclear to count as a wiki engine.
+- Altova MetaTeam (×1): not an answer: A commercial software product, not a wiki.
+- American politics (×1): not an answer: A Wikipedia article topic, not a wiki.
+- Annie Rauwerda (×1): not an answer: A person known for Wikipedia-related content, not a wiki.
+- Apache (×1): not an answer: The Apache web server, not a wiki.
+- Apache Cocoon (×1): not an answer: An XML publishing framework, not a wiki.
+- Apache Velocity (×1): not an answer: A Java template engine, not a wiki.
+- Apple Inc (×1): not an answer: A technology company, not a wiki.
+- Apps (×1): not an answer: Generic term, not a wiki.
+- Arabic (×1): not an answer: A language, not a wiki.
+- Arbitration Committee (×1): not an answer: A Wikipedia dispute body, not a wiki.
+- Arno Hollosi (×1): not an answer: A person associated with Wikipedia research, not a wiki.
+- Art+Feminism (×1): not an answer: A Wikipedia editathon campaign, not a wiki.
+- Artificial intelligence (×1): not an answer: A field of computing, not a wiki.
+- Astro-Databank (×1): not an answer: An astrology birth-data database, not a general wiki engine or host.
+- Astrological (×1): not an answer: An adjective, not a wiki.
+- AtisWiki (×1): not an answer: Appears to be a single-topic wiki, which is excluded.
+- Atlassian (×1): not an answer: Atlassian is a software company; its wiki product is Confluence, not the company itself.
+- Atom (×1): not an answer: Atom is a text editor, not a wiki.
+- Ballotpedia (×1): **to the Inbox** as Ballotpedia (race): Ballotpedia is a well-known wiki-based encyclopedia of U.S. elections and politics.
+- Base de datos (×1): not an answer: Spanish for 'database', not a wiki.
+- Belarus (×1): not an answer: A country.
+- Bernadette Meehan (×1): not an answer: A person's name, not a wiki.
+- Biases gender (×1): not an answer: Refers to gender bias in Wikipedia, not a wiki itself.
+- Bibliography (×1): not an answer: A list of references, not a wiki.
+- Biology (×1): not an answer: A science, not a wiki.
+- Bloodhound (×1): not an answer: Unsure whether it qualifies as a wiki engine or host; Apache Bloodhound is a Trac-based project tool, and the name is more often a dog.
+- Bomis (×1): not an answer: A web company co-founded by Jimmy Wales, not a wiki.
+- Bomis Nupedia (×1): not an answer: Nupedia was a peer-reviewed encyclopedia project, not a wiki, and the guess combines two names.
+- Bots (×1): not an answer: Bots are excluded by the rules.
+- Bots Lsjbot (×1): not an answer: Lsjbot is a bot, which is excluded by the rules.
+- Brazilian aardvark (×1): not an answer: A joke answer.
+- Brilliant (×1): not an answer: Brilliant.org is a learning platform, not a wiki.
+- Business directory (×1): not an answer: A generic type of listing, not a wiki.
+- C# language (×1): not an answer: A programming language, not a wiki.
+- CAPTCHAs (×1): not an answer: Bot-detection tests, not a wiki.
+- CLiki Common Lisp (×1): the model's name 'CLiki' is already in the bank: CLiki is a real wiki engine written in Common Lisp, and the trailing words are not part of its name.
+- CLiki2 (×1): not an answer: Unsure whether a wiki engine by this exact name is recognised.
+- COVID-19 pandemic (×1): not an answer: A health event, not a wiki.
+- Canada (×1): not an answer: A country.
+- Catawiki (×1): not an answer: An online auction house for collectibles, not a wiki despite the name.
+- Category (×1): not an answer: A Wikipedia feature for grouping pages, not a wiki.
+- Censorship (×1): not an answer: A concept, not a wiki.
+- Central Desktop (×1): not an answer: A work-management platform with wiki-like features, not a wiki engine or named wiki site.
+- Chalo Chatu (×1): not an answer: Not recognised as a wiki.
+- CheckUser (×1): not an answer: A MediaWiki extension feature, which counts as a plugin, not a wiki.
+- Chemistry (×1): not an answer: A science subject, not a wiki.
+- Chinese (×1): not an answer: A language, not a wiki.
+- Citation needed (×1): not an answer: A wiki template or markup tag, not a wiki.
+- Code Co-op (×1): not an answer: Not recognised as a wiki.
+- CoffeeScript (×1): not an answer: A programming language, not a wiki.
+- Colnect (×1): not an answer: A collectibles catalogue site, not a wiki.
+- Common Lisp (×1): not an answer: A programming language, not a wiki.
+- Community (×1): not an answer: A generic word, not a named wiki.
+- Comparison (×1): not an answer: A generic word, not a wiki.
+- Components (×1): not an answer: A generic word, not a wiki.
+- Composer (×1): not an answer: A PHP dependency manager, not a wiki.
+- Computer programming (×1): not an answer: A field of study, not a wiki.
+- Concursive (×1): not an answer: Not recognised as a wiki.
+- Content use (×1): not an answer: A generic phrase, not a wiki.
+- Controversies (×1): not an answer: A generic word, not a wiki.
+- Conway's Game of Life (×1): not an answer: A cellular automaton, not a wiki.
+- Copyright (×1): not an answer: A legal concept, not a wiki.
+- Copyright Evidence (×1): not an answer: Not a wiki.
+- Coverage (×1): not an answer: A generic word, not a wiki.
+- Creative Commons (×1): not an answer: A licensing organisation, not a wiki.
+- Creole (×1): not an answer: Wiki Creole is a markup standard, which is excluded.
+- Criticism (×1): not an answer: Not a wiki engine, tool, host or famous wiki site.
+- Criticism of Islam (×1): not an answer: A topic-specific wiki on some host, which the prompt excludes.
+- Cultural (×1): not an answer: Not a wiki.
+- Cunningham & Cunningham (×1): not an answer: The publisher of the original wiki site, not a wiki by its own name.
+- DBpedia (×1): not an answer: A knowledge base extracted from Wikipedia, not a wiki.
+- Darcs (×1): not an answer: A version control system, not a wiki.
+- Dariusz Jemielniak (×1): not an answer: A person, not a wiki.
+- Data backend (×1): not an answer: Not a named wiki.
+- David Gerard (×1): not an answer: A person, not a wiki.
+- Davis (×1): not an answer: Not a recognised named wiki.
+- DavisWiki (×1): not an answer: A local single-topic wiki, not a famous wiki or engine.
+- Death (×1): not an answer: Not a wiki.
+- Deletion of articles (×1): not an answer: A wiki policy concept, not a wiki.
+- Delphi (×1): not an answer: A programming IDE, not a wiki.
+- Denny Vrandečić (×1): not an answer: A person, not a wiki.
+- Depths of Wikipedia (×1): not an answer: A satirical site about Wikipedia, not a wiki engine, tool or host.
+- Diplomacy (×1): not an answer: Not a wiki.
+- Diplopedia (×1): not an answer: An internal government wiki, not a famous wiki site.
+- Disputes (×1): not an answer: Not a wiki.
+- Django (×1): not an answer: A web framework, not a wiki.
+- Donald Trump (×1): not an answer: A person, not a wiki.
+- Doopedia (×1): not an answer: Not a recognised named wiki.
+- Doosan Donga (×1): not an answer: A Korean encyclopedia or newspaper, not a wiki.
+- Douglas Engelbart (×1): not an answer: A person, not a wiki.
+- Drag-and-drop (×1): not an answer: A UI interaction, not a wiki.
+- Drupal (×1): not an answer: Drupal is a content management system, not a wiki engine.
+- Earth (×1): not an answer: A planet, not a wiki.
+- EcuRed (×1): **to the Inbox** as EcuRed (race): A real Cuban wiki-based encyclopedia that players would rarely think of.
+- Edit count (×1): not an answer: A wiki statistic, not a named wiki.
+- Edit wars (×1): not an answer: A wiki phenomenon, not a named wiki.
+- Edit-a-thon (×1): not an answer: A wiki editing event, not a named wiki.
+- Electronic media (×1): not an answer: A broad media category, not a wiki.
+- Encyclopedia (×1): not an answer: A generic reference category, not a named wiki.
+- Encyclopedic (×1): not an answer: An adjective, not a named wiki.
+- English (×1): not an answer: A language, not a wiki.
+- English Wikipedia (×1): **to the Inbox** as English Wikipedia (npe): The English-language edition of the well-known Wikipedia wiki site.
+- Enterprise wiki (×1): not an answer: A generic category of wiki, not a named instance.
+- Erik Möller (×1): not an answer: A person, not a wiki.
+- Esra'a Al Shafei (×1): not an answer: A activist and founder, not a wiki.
+- Essjay controversy (×1): not an answer: A Wikipedia incident, not a wiki.
+- Events (×1): not an answer: A generic term, not a wiki.
+- FCKeditor (×1): not an answer: A rich-text editor component, not a wiki.
+- Fact-checking (×1): not an answer: An activity, not a wiki.
+- Fallout Wiki (×1): not an answer: A single-topic wiki on a hosting service, which is excluded.
+- Fallout series (×1): not an answer: A video game franchise, not a wiki.
+- Fan (×1): not an answer: A generic term, not a wiki.
+- Fan list (×1): not an answer: A generic term, not a wiki.
+- Fanlore (×1): not an answer: A fandom-focused topic wiki, which falls under the single-topic exclusion.
+- File system (×1): not an answer: An operating-system concept, not a wiki.
+- Films (×1): not an answer: A generic media category, not a wiki.
+- First edit (×1): not an answer: A wiki term for an early revision, not a wiki.
+- Flat-file (×1): not an answer: A storage format, not a wiki.
+- Flat-file database (×1): not an answer: A storage concept, not a wiki.
+- FlexWiki (×1): **to the Inbox** as FlexWiki (race): A real .NET wiki engine originally developed at Microsoft.
+- Florence Devouard (×1): not an answer: A person, not a wiki.
+- Folklore (×1): not an answer: A subject area, not a wiki.
+- Foodista.com (×1): **to the Inbox** as Foodista (race): A real wiki-based cooking site that was a known wiki host.
+- French (×1): not an answer: A language, not a wiki.
+- Fringe (×1): not an answer: A TV show, not a wiki.
+- Fringepedia (×1): not an answer: A single-topic wiki on a host, which is excluded.
+- GCTools (×1): not an answer: Uncertain whether it is a named wiki tool.
+- GCpedia (×1): **to the Inbox** as GCpedia (race): A real Government of Canada wiki platform.
+- GCwiki (×1): not an answer: Unsure whether this is a distinct named wiki or just an alias.
+- GPLv2 (×1): not an answer: A software license, not a wiki.
+- GPLv3 (×1): not an answer: A software license, not a wiki.
+- Gardenology.org (×1): not an answer: Unsure whether this is a named wiki site.
+- Gene Wiki (×1): not an answer: A single-topic Wikipedia project, which is excluded.
+- Genealogy (×1): not an answer: A subject area, not a wiki.
+- General Public License (×1): not an answer: A software license, not a wiki.
+- Geo-Wiki (×1): not an answer: A crowdsourcing project, not clearly a wiki engine or site.
+- GeoNames (×1): not an answer: A geographical database, not a wiki.
+- German (×1): not an answer: A language, not a wiki.
+- Giant Bomb (×1): **to the Inbox** as Giant Bomb (race): A real video game site built on a wiki-driven database.
+- Git (×1): not an answer: A version control system, not a wiki.
+- GitHub (×1): not an answer: A code hosting platform, not primarily a wiki host.
+- GitLab (×1): not an answer: GitLab is a DevOps platform whose wiki is one feature, not a wiki host or wiki tool in its own right.
+- GitLab wikis (×1): not an answer: This is a feature of GitLab, not a named wiki instance or wiki engine.
+- Glottopedia (×1): not an answer: It is a linguistics-focused topic wiki, so it falls under the excluded single-topic category.
+- Go (×1): not an answer: Go is a programming language, not a wiki.
+- Google and Wikipedia (×1): not an answer: This names two things at once and is not a single wiki.
+- GraphViz (×1): not an answer: GraphViz is a graph-visualisation tool, not a wiki.
+- Gynopedia (×1): not an answer: It is a single-topic medical wiki, which is excluded.
+- HTML editors (×1): not an answer: This is a category of software, not a named wiki.
+- Handwiki (×1): not an answer: It is a topic-focused wiki, and I am unsure it qualifies as a general wiki engine, host, or famous site.
+- Haskell (×1): not an answer: Haskell is a programming language, not a wiki.
+- Health information (×1): not an answer: This is a generic subject, not a wiki.
+- Henryk Batuta hoax (×1): not an answer: This is a hoax or joke, not a wiki.
+- Heroes (×1): not an answer: Heroes is a TV series or game title, not a wiki.
+- Heroes Wiki (×1): not an answer: This is a single-topic wiki on a host, which is excluded.
+- Hidden Palace (×1): not an answer: It is a video game preservation site, not a wiki.
+- Himalayan Buddhism (×1): not an answer: This is a religious subject, not a wiki.
+- History of wikis (×1): not an answer: This is a topic about wikis, not a named wiki.
+- Honors (×1): not an answer: This is a generic word, not a wiki.
+- IBM Connections (×1): not an answer: It is an enterprise social suite with a wiki component, not primarily a named wiki tool.
+- ICANNWiki (×1): not an answer: It is a single-topic wiki on internet governance, which is excluded.
+- ICE List (×1): not an answer: This is not a wiki.
+- Ignore all rules (×1): not an answer: This is a Wikipedia essay title, not a wiki.
+- Infinite canvas (×1): not an answer: This is a UI concept, not a wiki.
+- Intelligence (×1): not an answer: This is a generic word, not a wiki.
+- Intellipedia (×1): **to the Inbox** as Intellipedia (race): Intellipedia is a named MediaWiki-based wiki used by the US intelligence community.
+- Internet Governance (×1): not an answer: A policy topic, not a wiki.
+- Internet memes (×1): not an answer: A cultural phenomenon, not a wiki.
+- Islam (×1): not an answer: A religion, not a wiki.
+- J.R.R. Tolkien (×1): not an answer: An author, not a wiki.
+- James Heilman (×1): not an answer: A person, not a wiki.
+- Jar'Edo Wens hoax (×1): not an answer: A hoax about a fictional person, not a wiki.
+- Jason Moore (×1): not an answer: A person, not a wiki.
+- Java (×1): not an answer: A programming language, not a wiki.
+- JavaScript (×1): not an answer: A programming language, not a wiki.
+- Jimmy Wales (×1): not an answer: A person, not a wiki.
+- Jive (×1): not an answer: Unclear whether this is a wiki product; not a recognised wiki.
+- Jive Software (×1): not an answer: A software company, not a wiki.
+- Joplin (×1): not an answer: A note-taking app, not a wiki.
+- JosWiki (×1): not an answer: Not a recognised wiki engine or host.
+- Journler (×1): not an answer: A journaling app, not a wiki.
+- JurisPedia (×1): not an answer: A topic-specific legal wiki, which is excluded.
+- Kallithea (×1): not an answer: A repository management tool, not a wiki.
+- Karlsruhe (×1): not an answer: A city, not a wiki.
+- Katherine Maher (×1): not an answer: A person, not a wiki.
+- Kiwix (×1): not an answer: An offline reader for wiki archives, not a wiki itself.
+- Knight Foundation (×1): not an answer: A funder, not a wiki.
+- Know Your Meme (×1): not an answer: A meme reference database, not clearly a wiki.
+- La Frikipedia (×1): **to the Inbox** as La Frikipedia (race): A real Spanish-language parody wiki of Wikipedia.
+- LaTeX (×1): not an answer: A markup system, which is excluded.
+- Larry Sanger (×1): not an answer: A person, not a wiki.
+- Law (×1): not an answer: A generic word, not a wiki, engine, host, or famous wiki site.
+- Lee Daniel Crocker (×1): not an answer: A person (a Wikipedia-era developer), not a wiki.
+- LifeWiki (×1): not an answer: I can't confirm it as a known named wiki, and it reads as a topic-specific guess.
+- Liferay (×1): not an answer: An enterprise portal platform; it has a wiki module but is not a wiki engine.
+- Lifewire (×1): not an answer: A tech and how-to website, not a wiki.
+- Lila Tretikov (×1): not an answer: A person (former Wikimedia Foundation executive director), not a wiki.
+- Linux (×1): not an answer: An operating system kernel, not a wiki.
+- Lisa Seitz-Gruwell (×1): not an answer: A person (Wikimedia staff), not a wiki.
+- List (×1): not an answer: A generic data structure, not a wiki.
+- List Category (×1): not an answer: A wiki markup or template concept, not a wiki.
+- List History (×1): not an answer: Not a wiki; it is a page-history concept.
+- List of Wikipedias (×1): not an answer: A Wikipedia article listing language editions, not a wiki itself.
+- List of largest wikis (×1): not an answer: A list article, not a wiki.
+- List of wiki software (×1): not an answer: A Wikipedia list article, not a wiki engine.
+- List of wikis (×1): not an answer: A Wikipedia list article, not a wiki.
+- Listen to Wikipedia (×1): not an answer: A sonification project, not a wiki.
+- LocalWiki list (×1): not an answer: A generic phrase, not a named wiki.
+- Logo (×1): not an answer: An educational programming language, not a wiki.
+- Lost (×1): not an answer: A TV series, not a wiki.
+- Lost Media Wiki (×1): not an answer: A single-topic wiki on a host (Fandom), which the rules exclude.
+- Lost media (×1): not an answer: A topic, not a wiki.
+- Lsjbot (×1): not an answer: A bot that generated Wikipedia articles, and bots are excluded.
+- LyricWiki (×1): not an answer: A single-topic lyrics wiki hosted on Wikia, which the rules exclude.
+- Lyrics (×1): not an answer: A generic word, not a wiki.
+- MS SQL Server (×1): not an answer: A database product, not a wiki.
+- Mac OS X Server (×1): not an answer: An operating system server, not a wiki.
+- Magna Carta (×1): not an answer: A historical charter, not a wiki.
+- Magnus Manske (×1): not an answer: A person, not a wiki.
+- Map (×1): not an answer: A generic term, not a wiki.
+- Maps (×1): not an answer: A generic term, not a wiki.
+- MariaDB (×1): not an answer: A database server, not a wiki.
+- Mark Guzdial (×1): not an answer: A person, not a wiki.
+- Markdown (×1): not an answer: A markup language, which the prompt excludes.
+- Maryana Iskander (×1): not an answer: A person, not a wiki.
+- María Sefidari (×1): not an answer: A person, not a wiki.
+- Mascots (×1): not an answer: A generic term, not a wiki.
+- MathJax (×1): not an answer: A JavaScript math rendering library, not a wiki.
+- MathML (×1): not an answer: A markup language, which the prompt excludes.
+- Mathematics (×1): not an answer: A subject, not a wiki.
+- Medical (×1): not an answer: A generic term, not a wiki.
+- Mercurial (×1): not an answer: A version control system, not a wiki.
+- MicroWiki (×1): not an answer: Not a recognised named wiki engine or site; unsure.
+- Microsoft (×1): not an answer: A company, not a wiki.
+- Microsoft Office (×1): not an answer: An office suite, not a wiki.
+- Microsoft OneNote (×1): not an answer: A note-taking app, not a wiki.
+- Microsoft SQL Server (×1): not an answer: A database server, not a wiki.
+- Microsoft SharePoint (×1): not an answer: A collaboration platform with wiki features, not a wiki itself; unsure.
+- Midgard Wiki (×1): not an answer: Not a recognised named wiki; unsure.
+- Mind maps (×1): not an answer: A diagramming technique, not a wiki.
+- MindTouch (×1): **to the Inbox** as MindTouch (race): MindTouch (formerly Deki Wiki) is a wiki platform, though fewer players would think of it.
+- Miscellaneous (×1): not an answer: A generic word, not a wiki.
+- Mobile (×1): not an answer: A generic word, not a wiki.
+- Molly White (×1): not an answer: A person, not a wiki.
+- Mono (×1): not an answer: A runtime or generic word, not a wiki.
+- Monoskop (×1): not an answer: A real media-art wiki, but not a famous wiki site.
+- Monuments (×1): not an answer: A generic word, not a wiki.
+- Morten Pahle (×1): not an answer: A person, not a wiki.
+- Music (×1): not an answer: A generic word, not a wiki.
+- MyInfo (×1): not an answer: Not a known wiki.
+- MySQL (×1): not an answer: A database, not a wiki.
+- MyWikiBiz (×1): not an answer: Unsure it is a recognised wiki product.
+- Name (×1): not an answer: A generic word, not a wiki.
+- News (×1): not an answer: A generic word, not a wiki.
+- Nginx (×1): not an answer: A web server, not a wiki.
+- Node.js (×1): not an answer: A runtime, not a wiki.
+- Notable (×1): not an answer: A generic word, not a wiki.
+- Nupedia (×1): not an answer: An encyclopedia project, not a wiki.
+- On-Line System (×1): not an answer: Engelbart's hypertext system, not a wiki.
+- Online Community (×1): not an answer: A generic phrase, not a wiki.
+- Online communities (×1): not an answer: A generic phrase, not a wiki.
+- OpenDocument (×1): not an answer: A file format, not a wiki.
+- OpenStreetMap (×1): not an answer: A map project, not a wiki.
+- OpenWetWare (×1): not an answer: A real biology wiki, but not a famous wiki site.
+- Operation Orangemoody (×1): not an answer: Not a wiki.
+- Oracle (×1): not an answer: A database company, not a wiki.
+- Org-mode (×1): not an answer: An Emacs outliner and markup format, not a wiki.
+- Other languages (×1): not an answer: Not a named wiki or tool.
+- Outliner (×1): not an answer: A generic category of tool, not a named wiki.
+- Overview (×1): not an answer: Not a named wiki or tool.
+- PC games (×1): not an answer: A topic, not a wiki.
+- PCGamingWiki (×1): **to the Inbox** as PCGamingWiki (leak): A famous general wiki site for PC games, known by its own name, not a single-topic wiki.
+- Pandoc (×1): not an answer: A document converter, not a wiki.
+- Parody (×1): not an answer: Not a named wiki or tool.
+- Parody-themed (×1): not an answer: Not a named wiki or tool.
+- People (×1): not an answer: Not a named wiki or tool.
+- Perennial sources list (×1): not an answer: A Wikipedia page, not a wiki.
+- Perl (×1): not an answer: A programming language, not a wiki.
+- Persian (×1): not an answer: Not a named wiki or tool.
+- Personal (×1): not an answer: Not a named wiki or tool.
+- Personal wikis (×1): not an answer: A category of wiki, not a named instance.
+- Peter Thoeny (×1): not an answer: A person who created TWiki, not a wiki.
+- Plagiarism (×1): not an answer: Not a named wiki or tool.
+- PlanetMath (×1): not an answer: A collaborative math encyclopedia, not clearly a wiki, so unsure.
+- PostgreSQL (×1): not an answer: A database, not a wiki.
+- Pound (×1): not an answer: Not a named wiki or tool.
+- Pride (×1): not an answer: Not a named wiki or tool.
+- Primary sources (×1): not an answer: A concept, not a wiki.
+- Print Wikipedia (×1): not an answer: A printed-book project, not a named wiki engine or site.
+- Proprietary (×1): not an answer: Not a named wiki or tool.
+- Python (×1): not an answer: A programming language, not a wiki.
+- QRpedia (×1): not an answer: QRpedia is a project that puts Wikipedia articles on QR codes, not a wiki engine, tool, host, or wiki site.
+- Qiuwen Baike (×1): **to the Inbox** as Qiuwen Baike (heisenbug): Qiuwen Baike is a real Chinese wiki encyclopedia site.
+- Quotations (×1): not an answer: Not a named wiki; the related wiki is Wikiquote, which was not typed.
+- Rack (×1): not an answer: Rack is a Ruby web server interface, not a wiki.
+- Raju Narisetti (×1): not an answer: A person, not a wiki.
+- Rangjung Yeshe Wiki (×1): not an answer: A single-topic wiki on Buddhism hosted on a site, which the rules exclude.
+- Rebecca MacKinnon (×1): not an answer: A person, not a wiki.
+- Redmine (×1): not an answer: Redmine is a project management tool that includes a wiki feature, not a wiki itself.
+- References and analysis (×1): not an answer: Not a wiki name.
+- Regular Expressions (×1): not an answer: A text-matching concept, not a wiki.
+- Related (×1): not an answer: Not a wiki name.
+- Reliability (×1): not an answer: A concept, not a wiki.
+- Repository (×1): not an answer: A generic term, not a named wiki.
+- Resistance Manual (×1): not an answer: A single-topic wiki on resistance and survival, which the rules exclude.
+- Richmond & Schoentrup (×1): not an answer: Not a wiki; a surname pair.
+- Ruby (×1): not an answer: A programming language, not a wiki.
+- Ruby on Rails (×1): not an answer: A web framework, not a wiki.
+- Russo-Ukrainian war (×1): not an answer: A historical conflict, not a wiki.
+- SCP Foundation (×1): **to the Inbox** as SCP Foundation (leak): The SCP Foundation is a famous wiki site known by its own name.
+- SKYbrary (×1): **to the Inbox** as SKYbrary (heisenbug): SKYbrary is a real aviation safety wiki site.
+- SNPedia (×1): **to the Inbox** as SNPedia (heisenbug): SNPedia is a real wiki about genetic variants.
+- SQLite (×1): not an answer: A database engine, not a wiki.
+- SQLite3 (×1): not an answer: A database engine, not a wiki.
+- Science (×1): not an answer: A general field, not a wiki.
+- Science fiction (×1): not an answer: A literary genre, not a wiki.
+- Science information (×1): not an answer: Not a wiki; it's a generic phrase.
+- Scientology (×1): not an answer: A belief system, not a wiki.
+- Seedfeeder (×1): not an answer: Not a wiki engine, tool, or wiki site.
+- Semantic (×1): not an answer: A generic adjective, not a named wiki.
+- Semantic MediaWiki (×1): not an answer: A MediaWiki extension, which counts as a plugin and is excluded.
+- Semantic Web (×1): not an answer: A web standards concept, not a wiki.
+- Sergei Chekanov (×1): not an answer: A person, not a wiki.
+- SharePoint (×1): not an answer: A collaboration platform with wiki pages, not primarily a wiki engine or wiki-style tool; unsure.
+- SharePoint Foundation (×1): not an answer: A SharePoint product edition, not a wiki; unsure.
+- SharePoint Server (×1): not an answer: A SharePoint product edition, not a wiki; unsure.
+- Shi'a (×1): not an answer: A branch of Islam, not a wiki.
+- Signs of AI writing (×1): not an answer: A Wikipedia guideline page title, not a wiki.
+- Social Networking (×1): not an answer: A general category, not a wiki.
+- Social networking (×1): not an answer: A general category, not a wiki.
+- Software (×1): not an answer: A generic term, not a wiki.
+- Software comparison (×1): not an answer: A generic term, not a wiki.
+- Spam (×1): not an answer: Not a wiki.
+- Spanish (×1): not an answer: A language or nationality, not a wiki.
+- Spanish language (×1): not an answer: A language, not a wiki.
+- Sqlite (×1): not an answer: A database engine, not a wiki.
+- Squeak (×1): not an answer: A Smalltalk environment, not a wiki.
+- Squid (×1): not an answer: A caching proxy, not a wiki.
+- Stadtwiki Karlsruhe (×1): not an answer: A single-city topic wiki, which the rules exclude; unsure.
+- Star Trek (×1): not an answer: A franchise; its fan wikis are single-topic wikis, which are excluded.
+- Star Wars (×1): not an answer: A franchise; its fan wikis are single-topic wikis, which are excluded.
+- Steven Pruitt (×1): not an answer: He is a prolific Wikipedia editor, a person rather than a wiki.
+- Subversion (×1): not an answer: It is a version control system, not a wiki.
+- Sue Gardner (×1): not an answer: She is a former Wikimedia Foundation executive, a person rather than a wiki.
+- Supernatural (×1): not an answer: It is a TV show.
+- Supernatural Wiki (×1): not an answer: It is a single-topic wiki on a host, which the rules exclude.
+- TV Tropes (×1): **to the Inbox** as TV Tropes (leak): It is a famous wiki site known by its own name.
+- TWiki.org (×1): the model's name 'TWiki' is already in the bank: TWiki is a real wiki engine, and TWiki.org is its project site.
+- Telligent (×1): not an answer: It is a company whose product includes wiki features, so it is not clearly a wiki engine or host.
+- TermWiki (×1): **to the Inbox** as TermWiki (heisenbug): It was a real collaborative terminology wiki site.
+- The Cutting Room Floor (×1): not an answer: It is a single-topic wiki about video game content.
+- The Elder Scrolls (×1): not an answer: It is a video game series.
+- The Hidden Wiki (×1): **to the Inbox** as The Hidden Wiki (leak): It is a famous named wiki on the Tor network.
+- The Iraq War (×1): not an answer: It is a historical conflict.
+- The Signpost (×1): not an answer: It is a newspaper-style newsletter within Wikipedia, not a wiki.
+- Tibetan Dictionary (×1): not an answer: It is a reference book, not a wiki.
+- TipiWiki (×1): not an answer: Unsure whether it is a real named wiki instance.
+- Tolkien Gateway (×1): not an answer: It is a single-topic wiki on its own host, which the rules exclude.
+- Travel (×1): not an answer: It is a general word, not a wiki.
+- Travel guide (×1): not an answer: It is a general term, not a wiki.
+- Travellerspoint (×1): not an answer: It is a travel community site, not a wiki.
+- Triplestores (×1): not an answer: They are a kind of database, not a wiki.
+- Types (×1): not an answer: It is a programming concept, not a wiki.
+- UK LGBT History Project (×1): not an answer: It is a project website, not a wiki.
+- USB flash drives (×1): not an answer: They are hardware, not a wiki.
+- United Kingdom (×1): not an answer: It is a country.
+- United States (×1): not an answer: A country, not a wiki.
+- University of Glasgow (×1): not an answer: A university, not a wiki.
+- Unix (×1): not an answer: An operating system, not a wiki.
+- Unsolved problems (×1): not an answer: A general phrase, not a wiki.
+- VMWare (×1): not an answer: A misspelling of VMware, which is a virtualization product, not a wiki.
+- VMware (×1): not an answer: A virtualization product, not a wiki.
+- Vandalism (×1): not an answer: A wiki problem, not a wiki.
+- Verint Systems (×1): not an answer: A software company, not a wiki.
+- Vienna (×1): not an answer: A city, not a wiki.
+- Vienna History Wiki (×1): not an answer: A single-topic wiki on a host, which is excluded.
+- Vim (×1): not an answer: A text editor, not a wiki.
+- Viola angustifolia (×1): not an answer: A plant species, not a wiki.
+- VisualEditor (×1): not an answer: A MediaWiki extension, which is a plugin and excluded.
+- WYSIWYG editing (×1): not an answer: An editing paradigm, not a wiki.
+- Wapedia (×1): not an answer: A mobile Wikipedia reader, not a wiki engine or famous wiki site, and unsure.
+- Warcraft (×1): not an answer: A video game franchise, not a wiki.
+- Ward Cunningham (×1): not an answer: A person who created the first wiki, not a wiki.
+- Web directory (×1): not an answer: A category of website, not a named wiki.
+- Web feeds (×1): not an answer: A web technology, not a wiki.
+- Weintraub controversy (×1): not an answer: Not a wiki.
+- WhizFolders (×1): not an answer: Not a recognized wiki, and unsure.
+- Whizfolders (×1): not an answer: Not a recognized wiki, and unsure.
+- WikEM (×1): not an answer: A single-topic wiki for emergency medicine, which is excluded.
+- Wikenigma (×1): not an answer: A niche wiki about mysteries, not a famous wiki, and unsure.
+- Wiki Indaba (×1): not an answer: Obscure, and unsure it qualifies.
+- Wiki Loves (×1): not an answer: Wiki Loves is a photo contest campaign, not a wiki engine, tool, host, or wiki site.
+- Wiki Server (×1): not an answer: This is a generic description, not a named wiki instance.
+- Wiki Workers United (×1): not an answer: No known wiki by this name exists.
+- Wiki farms (×1): not an answer: This is a generic category of wiki hosting, not a named instance.
+- Wiki hosting service (×1): not an answer: This is a generic description, not a named instance.
+- Wiki rabbit hole (×1): not an answer: This is a joke phrase, not a wiki.
+- Wiki software (×1): not an answer: This is a generic description, not a named instance.
+- Wiki survey (×1): not an answer: This is a generic term, not a named wiki or tool.
+- WikiAnswers (×1): **to the Inbox** as WikiAnswers (leak): WikiAnswers was a wiki-style community Q&A site, known by its own name.
+- WikiApiary (×1): **to the Inbox** as WikiApiary (race): WikiApiary is a wiki site that tracks MediaWiki installations, known by its own name.
+- WikiArt (×1): not an answer: WikiArt is an online art encyclopedia and database, not a wiki engine, tool, or host.
+- WikiBase (×1): **to the Inbox** as Wikibase (leak): Wikibase is a Wikimedia wiki platform for structured data, known by its own name.
+- WikiConference India (×1): not an answer: This is a conference event, not a wiki.
+- WikiIslam (×1): not an answer: WikiIslam is a single-topic wiki, which is excluded.
+- WikiMedia (×1): **to the Inbox** as Wikimedia (npe): Wikimedia is the foundation that hosts Wikipedia and other wikis, a famous wiki host; this is a casing variant.
+- WikiProject (×1): not an answer: A WikiProject is a Wikipedia editorial group, not a wiki engine, tool, or host.
+- WikiReader (×1): not an answer: WikiReader is an offline Wikipedia hardware device, not a wiki engine, tool, or host.
+- WikiShia (×1): not an answer: WikiShia is a single-topic wiki, which is excluded.
+- WikiStats (×1): not an answer: WikiStats is a statistics tool or site, not a wiki.
+- WikiTree (×1): not an answer: WikiTree is a genealogy-focused wiki, which is too close to a single-topic wiki to accept.
+- Wikigacha (×1): not an answer: No known wiki by this name exists.
+- Wikiloc (×1): not an answer: Wikiloc is a GPS trail-sharing site, not a wiki.
+- Wikimania (×1): not an answer: Wikimania is a conference, not a wiki.
+- Wikimapia (×1): **to the Inbox** as Wikimapia (race): Wikimapia is a collaborative wiki-style mapping site, known by its own name.
+- Wikimedia (×1): already added to the Inbox earlier in this run: Wikimedia is the foundation that hosts Wikipedia and other wikis, a famous wiki host.
+- Wikimedia Foundation (×1): not an answer: It is the nonprofit that hosts Wikipedia, not a wiki.
+- Wikimedia News (×1): not an answer: It is a news publication about the Wikimedia movement, not a wiki.
+- Wikimedia movement (×1): not an answer: It is the volunteer community and projects, not a wiki.
+- Wikimedia project (×1): not an answer: It is a generic term for Wikimedia sites, not a named wiki.
+- Wikimedian of the Year (×1): not an answer: It is an award title, not a wiki.
+- Wikipedia Monument (×1): not an answer: It is a physical monument, not a wiki.
+- Wikipedia Zero (×1): not an answer: It was a mobile data access program, not a wiki.
+- Wikipedia in India (×1): not an answer: It is a topic about a regional Wikipedia community, not a separate wiki.
+- Wikipedia list (×1): not an answer: It is a generic term for a list article, not a wiki.
+- Wikipedian in residence (×1): not an answer: It is a role at an institution, not a wiki.
+- Wikipediocracy (×1): not an answer: It is a critical forum about Wikipedia, not a wiki engine or wiki host.
+- Wikiracing (×1): not an answer: It is a game of navigating links between articles, not a wiki.
+- Wikis (×1): not an answer: It is a generic plural, not a named wiki.
+- Wikis and education (×1): not an answer: It is a topic about wikis in teaching, not a named wiki.
+- Wikitext (×1): not an answer: It is a markup language, which the prompt excludes.
+- Wikiwand (×1): not an answer: It is a reader interface for Wikipedia, not a wiki itself.
+- Wiktionary list (×1): not an answer: It is a generic term for a list page, not a named wiki.
+- Windows (×1): not an answer: It is an operating system, not a wiki.
+- WoWWiki (×1): not an answer: It is a single-topic wiki about World of Warcraft, which the prompt excludes.
+- Women in Red (×1): not an answer: It is a Wikimedia editing campaign, not a wiki.
+- Wowpedia (×1): not an answer: It is a single-topic World of Warcraft wiki, which the prompt excludes.
+- Wowpedia / WoWWiki (×1): not an answer: It refers to single-topic World of Warcraft wikis, which the prompt excludes.
+- YukiWiki (×1): **to the Inbox** as YukiWiki (race): It is a real Japanese wiki engine, though fairly obscure outside Japan.
+- Zhemao hoaxes (×1): not an answer: It refers to hoaxes, not a wiki.
+- books (×1): not an answer: It is a generic word, not a wiki.
+- conservative Christian (×1): not an answer: A political or religious viewpoint, not a wiki.
+- fork (×1): not an answer: A generic term for a copy of a codebase, not a named wiki.
+- git (×1): not an answer: A version control system, not a wiki; wikis built on it are not named git.
+- i18n (×1): not an answer: An abbreviation for internationalization, not a wiki.
+- ja (×1): not an answer: A language code, not a named wiki.
+- list (×1): not an answer: A generic data structure or word, not a wiki.
+- mw:Hosting services (×1): not an answer: An interwiki link to a MediaWiki.org page, not a wiki name.
+- nLab (×1): not an answer: A single-topic wiki on its own host (n-category theory), which the prompt excludes.
+- news (×1): not an answer: A generic word, not a wiki.
+- pandoc (×1): not an answer: A document converter, not a wiki.
+- portal (×1): not an answer: A generic word; a Wikipedia portal is a page, not a wiki.
+- reCAPTCHA (×1): not an answer: A Google bot-detection service, not a wiki.
+- relate (×1): not an answer: A generic verb, not a wiki.
+- removed (×1): not an answer: A generic word, not a wiki.
+- scholar (×1): not an answer: Google Scholar is a search engine, not a wiki.
+- shell (×1): not an answer: A command interpreter or generic term, not a wiki.
+- smasi App (×1): not an answer: Not a recognized wiki.
+- syncs (×1): not an answer: A generic word, not a wiki.
+- umanle S.R.L (×1): not an answer: Not a recognized wiki.
+- weblog (×1): not an answer: A blog, not a wiki.
+- wiki (×1): not an answer: A generic term, not a named instance.
+- wikis (×1): not an answer: A plural generic term, not a named instance.

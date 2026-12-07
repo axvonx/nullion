@@ -1,0 +1,128 @@
+# Missed-guess triage: display-technology.md (2026-12-07)
+
+## display-technology · Name a display technology
+
+- 14-segment (×1): **to the Inbox** as 14-segment (leak): A 14-segment display is a segmented display technology used for alphanumeric characters.
+- 1440p (×1): not an answer: 1440p is a display resolution, not a display technology.
+- 16-segment (×1): **to the Inbox** as 16-segment (leak): A 16-segment display is a segmented display technology for alphanumeric characters.
+- 2-dimensional (×1): not an answer: 2-dimensional is a geometric property, not a display technology.
+- 7-segment (×1): **to the Inbox** as 7-segment (npe): A 7-segment display is a widely used segmented display technology for numerals.
+- 9-segment (×1): **to the Inbox** as 9-segment (race): A 9-segment display is a specialized segmented display technology.
+- Amate (×1): not an answer: Amate is a traditional Mexican bark paper, not a display technology.
+- Autostereoscopic (×1): **to the Inbox** as Autostereoscopic (race): Autostereoscopic displays produce 3D images without requiring glasses.
+- Betula (×1): not an answer: Betula is the birch tree genus, not a display technology.
+- Book (×1): not an answer: A book is a physical medium for printed text, not a screen or display technology.
+- Cathodoluminescence (×1): **to the Inbox** as Cathodoluminescence (race): Cathodoluminescence is the phosphor light-emission mechanism used in CRT and FED displays.
+- Codex (×1): not an answer: A codex is a bound manuscript format, not a display technology.
+- EDID CEA-861 (×1): not an answer: EDID CEA-861 is a display metadata and interface standard, not a display technology.
+- Electroluminescence (×1): **to the Inbox** as Electroluminescence (race): Electroluminescence is the light-emission technology used in electroluminescent displays.
+- Electroluminescent (×1): **to the Inbox** as Electroluminescent (leak): Electroluminescent displays (ELDs) generate images using electroluminescent materials.
+- Electromechanical (×1): **to the Inbox** as Electromechanical (race): Electromechanical displays, such as flip-dot and split-flap boards, form images mechanically.
+- Example (×1): not an answer: Example is not a display technology.
+- Gu (×1): not an answer: Gu is not a recognized display technology.
+- ISO 13406-2 (×1): not an answer: ISO 13406-2 is an ergonomic standard for flat-panel displays, not a display technology.
+- ITU-R BT.1886 (×1): not an answer: ITU-R BT.1886 is a reference gamma/EOTF standard, not a display technology.
+- Ink (×1): not an answer: Plain ink is a printing medium rather than a screen or display technology.
+- PEDOT:PSS (×1): not an answer: PEDOT:PSS is a conductive polymer material used in electronics, not a display technology itself.
+- Paper (×1): not an answer: Paper is a physical writing and printing medium, not a display technology.
+- Papyrus (×1): not an answer: Papyrus is an ancient writing material, not a display technology.
+- PenTile (×1): **to the Inbox** as PenTile (race): PenTile is a subpixel matrix layout technology used in OLED and LCD screens.
+- Photographophone (×1): not an answer: An early optical sound-on-film recording device, not a display technology.
+- Photoluminescence (×1): not an answer: A physical light-emission phenomenon rather than a display technology itself.
+- Screen (×1): not an answer: A generic term for a display surface, not a specific technology.
+- Screensaver (×1): not an answer: Software that animates or blanks an idle screen, not a display technology.
+- Scroll (×1): not an answer: A physical writing medium or UI action, not a display technology.
+- Sign (×1): not an answer: A generic object or indicator, not a display technology.
+- Slate (×1): not an answer: A writing surface or tablet form factor, not a display technology.
+- Stone (×1): not an answer: A physical carving medium, not a display technology.
+- TFT IPS (×1): **to the Inbox** as TFT IPS (leak): Thin-film transistor In-Plane Switching is a widely used LCD panel technology.
+- Vellum (×1): not an answer: A fine parchment writing material, not a display technology.
+- Widescreen (×1): not an answer: An aspect ratio or form factor, not a display technology.
+- Writing (×1): not an answer: A communication medium or activity, not a display technology.
+- additive mixing (×1): not an answer: A color-mixing principle rather than a display technology.
+- alphanumeric (×1): not an answer: A character set or display capability, not a display technology.
+- backlight (×1): not an answer: An illumination component used inside LCDs rather than a display technology on its own.
+- books (×1): not an answer: A physical print medium, not a display technology.
+- cathode ray tubes (×1): the model's name 'CRT' is already in the bank: Cathode-ray tubes are a classic, widely known display technology.
+- computer monitor (×1): not an answer: A hardware device category rather than a display technology.
+- computer monitors (×1): not an answer: A hardware device category rather than a display technology.
+- create (×1): not an answer: A verb, not a display technology.
+- curved display (×1): not an answer: A screen form factor rather than an underlying display technology.
+- digital signage (×1): not an answer: An application of displays rather than a display technology itself.
+- digital watches (×1): not an answer: Consumer devices rather than a display technology.
+- digits (×1): not an answer: Numerical characters, not a display technology.
+- discuss (×1): not an answer: A verb, not a display technology.
+- display device (×1): not an answer: A generic umbrella term for any screen or monitor rather than a specific image-forming technology.
+- dubious (×1): not an answer: An editorial/wiki maintenance word, not a display technology.
+- edit source (×1): not an answer: A wiki interface action, not a display technology.
+- electrical signal (×1): not an answer: A general physics and engineering concept rather than a display technology.
+- electro-acousto-optically (×1): not an answer: An adverbial description of a modulation mechanism rather than a named display technology.
+- electronic display (×1): not an answer: A broad category of displays rather than a specific technology used to form an image.
+- emitting light (×1): not an answer: A physical process phrase rather than a named display technology.
+- flap display (×1): the model's name 'Split-flap display' is already in the bank: An electromechanical display technology that flips hinged flaps to show characters or numbers.
+- flat-panel displays (×1): not an answer: A broad form-factor category covering multiple technologies like LCD, OLED, and plasma.
+- flip-disk display (×1): the model's name 'Flip-disc display' is already in the bank: An electromechanical display technology using small discs flipped between two colored sides.
+- fourteen-segment displays (×1): the model's name 'Fourteen-segment display' is **in the Inbox only: still rejected in play**: A segmented display technology capable of rendering alphanumeric characters.
+- general references (×1): not an answer: Wiki citation boilerplate, not a display technology.
+- glyph (×1): not an answer: A typographic symbol or character shape, not a display technology.
+- head-mounted display (×1): not an answer: A wearable device form factor rather than an image-forming display technology.
+- images (×1): not an answer: A generic noun, not a display technology.
+- improve (×1): not an answer: Wiki maintenance text, not a display technology.
+- improve it (×1): not an answer: Wiki maintenance text, not a display technology.
+- improve this article (×1): not an answer: Wiki maintenance text, not a display technology.
+- information (×1): not an answer: A generic noun, not a display technology.
+- information appliances (×1): not an answer: A category of computing devices, not a display technology.
+- inline citations (×1): not an answer: Wiki citation boilerplate, not a display technology.
+- introducing (×1): not an answer: A common verb, not a display technology.
+- lenticular (×1): **to the Inbox** as Lenticular display (race): A display technology using lenticular lenses to produce autostereoscopic 3D or animated images.
+- liquid crystals (×1): not an answer: The underlying material used in LCDs rather than the display technology itself.
+- list of references (×1): not an answer: A document section heading, not a display technology.
+- magnification (×1): not an answer: Optical property rather than a display technology.
+- may be better presented (×1): not an answer: Wikipedia cleanup template text, not a display technology.
+- mirror (×1): not an answer: Optical component rather than an image-forming display technology.
+- mobile computing (×1): not an answer: A computing paradigm rather than a display technology.
+- mobile devices (×1): not an answer: A device category rather than a display technology.
+- monocrystalline silicon (×1): not an answer: A semiconductor material rather than a display technology.
+- more citations (×1): not an answer: Wikipedia cleanup template text, not a display technology.
+- multiplexed display (×1): not an answer: A display driving/addressing technique rather than an image-forming technology.
+- navbox (×1): not an answer: A Wikipedia navigation template, not a display technology.
+- news (×1): not an answer: Not a display technology.
+- newspapers (×1): not an answer: A print medium rather than a display technology.
+- next page (×1): not an answer: A navigation concept, not a display technology.
+- original research (×1): not an answer: Wikipedia policy/template text, not a display technology.
+- oscilloscope (×1): not an answer: A test instrument rather than a display technology.
+- output device (×1): not an answer: A general hardware category rather than a specific display technology.
+- overhead projector (×1): not an answer: A projection device rather than a screen or display technology.
+- parameter (×1): not an answer: Not a display technology.
+- pocket calculators (×1): not an answer: A device category rather than a display technology.
+- polycrystalline silicon (×1): not an answer: A semiconductor material used in backplanes rather than a display technology itself.
+- primary colors (×1): not an answer: A color theory concept rather than a display technology.
+- prose (×1): not an answer: Wikipedia style/template text, not a display technology.
+- pulse-width modulation (×1): not an answer: A dimming and control technique rather than a display technology.
+- radar display (×1): not an answer: A specialized display system/application rather than an underlying display technology.
+- rectangle (×1): not an answer: A geometric shape, not a display technology.
+- reflection (×1): not an answer: An optical phenomenon rather than a display technology.
+- related reading (×1): not an answer: A Wikipedia section heading, not a display technology.
+- removed (×1): not an answer: A generic word rather than a display technology.
+- retinal projection (×1): **to the Inbox** as Retinal projection (race): Virtual retinal displays project images directly onto the viewer's retina.
+- scholar (×1): not an answer: Not a display technology.
+- seven-segment displays (×1): the model's name 'Seven-segment display' is already in the bank: A classic numeric display technology using seven individually lit segments.
+- sixteen-segment displays (×1): the model's name 'Sixteen-segment display' is **in the Inbox only: still rejected in play**: An alphanumeric display technology using sixteen segments per character.
+- smartphones (×1): not an answer: A device category rather than a display technology.
+- spatial mixing (×1): not an answer: A color-mixing principle, not a display technology.
+- subtractive mixing (×1): not an answer: A color-mixing model, not a display technology.
+- table with the collapsible attribute (×1): not an answer: Wiki or HTML markup, not a display technology.
+- tablet computers (×1): not an answer: A device category rather than a display technology.
+- tactile (×1): not an answer: Too vague; an adjective rather than a named display technology.
+- tactile electronic displays (×1): **to the Inbox** as Tactile electronic display (heisenbug): Electronic displays that render information through physical actuation, such as refreshable Braille displays.
+- talk page (×1): not an answer: A Wikipedia page type, not a display technology.
+- television sets (×1): not an answer: A consumer device category rather than a display technology.
+- text (×1): not an answer: A content type rather than a display technology.
+- thin-film transistors (×1): **to the Inbox** as Thin-film transistor (npe): The active-matrix semiconductor technology used to drive TFT-LCD panels.
+- touchscreens (×1): not an answer: An input-sensing technology rather than a technology used to form an image.
+- verifying (×1): not an answer: A generic verb rather than a display technology.
+- video (×1): not an answer: A media format or signal, not a display technology.
+- video projector (×1): **to the Inbox** as Video projector (npe): An optical display technology that projects video images onto a surface.
+- virtual reality (×1): not an answer: An immersive computing medium rather than a specific display technology.
+- visual (×1): not an answer: A generic adjective rather than a display technology.
+- writing material (×1): not an answer: Physical stationery, not an electronic display technology.

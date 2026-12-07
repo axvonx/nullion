@@ -1,0 +1,534 @@
+# Missed-guess triage: monitoring-system.md (2026-12-07)
+
+## monitoring-system · Name a monitoring system
+
+- OSSMON 2 (×1): **in the Inbox only: still rejected in play until promoted**
+- PA Server Monitor (×1): already in the bank
+- adagios (×1): **in the Inbox only: still rejected in play until promoted**
+- + Submit a List (×1): not an answer: Page text, not a monitoring system.
+- 12happy (×1): not an answer: Not a monitoring system or a recognised name.
+- 2020</small (×1): not an answer: HTML fragment, not a software name.
+- 7-Minute IT Manager's Guide to Network Visibility (×1): not an answer: A guide title, not a named system.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: Alphabet string, not a system.
+- ACE Live VoIP Monitoring (×1): **to the Inbox** (judge unsure) as ACE Live VoIP Monitoring (heisenbug): Possibly a VoIP monitoring product, but I cannot confirm it is a named instance.
+- ACPI (×1): not an answer: Advanced Configuration and Power Interface, a power-management standard, not monitoring software.
+- AGPL (×1): not an answer: A software licence, not a monitoring system.
+- AIX Toolbox for Linux Applications (×1): not an answer: An IBM collection of open-source packages, not monitoring.
+- ANL Web100 Network Configuration Tester (×1): **to the Inbox** (judge unsure) as ANL Web100 Network Configuration Tester (heisenbug): A real Web100 diagnostic tool, but it tests TCP configuration rather than alerting on host health, so the fit is unclear.
+- ANL Web100 based Network Configuration Tester (×1): the model's name 'ANL Web100 Network Configuration Tester' is **in the Inbox only: still rejected in play**: Same Web100 diagnostic tool; the fit to monitoring is unclear.
+- API Status Check (×1): **to the Inbox** (judge unsure) as API Status Check (race): Reads like a generic description, and I cannot tell whether it names a specific product.
+- ATEN International (×1): not an answer: A hardware company, not a monitoring system.
+- Abstract IP Geolocation API (×1): not an answer: An IP geolocation service, not monitoring.
+- Actions CI/CD and automation (×1): not an answer: A CI/CD automation feature, not a monitoring system.
+- AdventNet ManageEngine JMX Studio (×1): **to the Inbox** (judge unsure) as AdventNet ManageEngine JMX Studio (race): A real ManageEngine JMX tool, but I am unsure whether it counts as a monitoring system.
+- Aggregate Network Manager (×1): **to the Inbox** (judge unsure) as Aggregate Network Manager (heisenbug): Could be a real network management product, but I do not recognise it.
+- Akamai Monitor Entertprise Threats (×1): not an answer: A garbled reference to Akamai's threat protection product, which is security, not monitoring.
+- All-in-one Netflow Analyzer PRTG (×1): the model's name 'PRTG Network Monitor' is **in the Inbox only: still rejected in play**: Paessler's PRTG Network Monitor is a well-known monitoring system with NetFlow analysis and alerting.
+- All-in-one netflow analyzer (×1): **to the Inbox** (judge unsure) as All-in-one netflow analyzer (race): Probably a description of PRTG's NetFlow feature, but it is not a clear named instance.
+- Allegro Network Multimeters (×1): **to the Inbox** (judge unsure) as Allegro Network Multimeter (heisenbug): Possibly a real network monitoring product, but I cannot confirm it.
+- Analyzer/Sniffer (×1): **to the Inbox** (judge unsure) as Analyzer/Sniffer (race): A generic label for Sniffer-type analysers, which may or may not count as monitoring.
+- Analyzer/Sniffers (×1): **to the Inbox** (judge unsure) as Analyzer/Sniffers (race): Same generic label; unclear whether it names a monitoring system.
+- Android app for Visual traceroute (×1): not an answer: A description of a traceroute app, not a named monitoring system.
+- Anue Network Emulators aquired by Ixia 2012 (×1): not an answer: Network emulation and test equipment, not monitoring.
+- Anue Systems acquired by Ixia 2012 (×1): not an answer: Page text about an acquisition, not a monitoring system name.
+- Anue acquired by Ixia 2012 (×1): not an answer: Page text about an acquisition, not a monitoring system name.
+- Apple's Identifier for Advertisers (×1): not an answer: An advertising identifier, not monitoring software.
+- Application performance management (×1): not an answer: A product category, not a named system.
+- Application service automation (×1): not an answer: A generic category, not a named system.
+- Application service management (×1): not an answer: A generic category, not a named system.
+- Application/Services monitoring (×1): not an answer: A generic category, not a named system.
+- Application/Services/Systems monitoring (×1): not an answer: A generic category, not a named system.
+- Aqualogic Monitoring System (×1): **to the Inbox** (judge unsure) as AquaLogic Monitoring System (race): Possibly a BEA AquaLogic component, but I cannot confirm it as a named monitoring product.
+- AthTek NetWalk Enterprise Edition (×1): **to the Inbox** as AthTek NetWalk Enterprise Edition (race): A commercial network management product from AthTek with monitoring features.
+- Automatic server discovery (×1): not an answer: A feature description, not a named system.
+- Awesome Performance Engineering (×1): not an answer: A curated resource list, not monitoring software.
+- BP (×1): not an answer: Too ambiguous to name any monitoring system.
+- BP Nagios Monitoring Addons BP (×1): not an answer: Garbled and not a clear named system.
+- BP github (×1): not an answer: A repository location, not a named system.
+- BP github Nagios Monitoring Addons BP source code (×1): not an answer: A description of source code, not a named system.
+- BSD (×1): not an answer: An operating system family, not monitoring software.
+- Bandwidth Estimation Tools (×1): not an answer: A generic category of tools, not a named system.
+- Bandwidth from various international sites (×1): not an answer: A description of a method, not a named system.
+- Bandwidth test to my host choose method (×1): not an answer: A description of a method, not a named system.
+- Bandwidth*Delay calculator (×1): not an answer: A calculator for network math, not a monitoring system.
+- Bastard Operator From Hell (×1): not an answer: A joke or sysadmin humour site, not a monitoring system.
+- Beginner-oriented Guide to making one's first web site (×1): not an answer: A guide title, not monitoring software.
+- Best Anti-Virus Software (×1): not an answer: A product category phrase, not a monitoring system.
+- Best Cisco Network Monitoring Tools (×1): not an answer: A search-style phrase, not a named system.
+- Best Domain Hosting Canada (×1): not an answer: Hosting advertisement page text, not a monitoring system.
+- Best Intrusion Prevention Systems (×1): not an answer: Generic listicle heading naming no specific product.
+- Best Network Monitoring Software (×1): not an answer: Generic listicle heading naming no specific product.
+- Best Site Performance & Monitoring Tools (×1): not an answer: Generic listicle heading naming no specific product.
+- Best VPN Services for Wordpress Users (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best VPN Services for Wordpress users (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best VPN Services in the Industry 2 (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best VPS Hosting Providers (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best Web Hosting Services (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best Web Hosting in India (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best Web Hosting site Canada (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best Web and Cloud Hosting Services (×1): not an answer: Generic listicle heading, not a monitoring system.
+- Best Website Monitoring Services (×1): not an answer: Generic phrase naming no specific service.
+- Best commercial ip geolocation APIs (×1): not an answer: Generic phrase about geolocation APIs, not a monitoring system.
+- Best website monitoring services (×1): not an answer: Generic phrase naming no specific service.
+- Best website monitoring services for Wordpress users (×1): not an answer: Generic phrase naming no specific service.
+- Best website monitoring tools (×1): not an answer: Generic phrase naming no specific tool.
+- Blue–green deployment (×1): not an answer: A release technique, not a named monitoring system.
+- Bosun Alerting Time Series Alerting Framework (×1): the model's name 'Bosun' is already in the bank: Bosun is an open-source Go alerting system from Stack Overflow that evaluates time-series metrics and sends alerts.
+- Bosun github (×1): the model's name 'Bosun' is already in the bank: Bosun is an open-source Go alerting system that evaluates time-series metrics and sends alerts.
+- Bosun github Alerting Bosun written in Go (×1): the model's name 'Bosun' is already in the bank: Bosun is an open-source Go alerting system that evaluates time-series metrics and sends alerts.
+- Bro intrusion detection system (×1): **to the Inbox** as Zeek (race): Zeek, formerly named Bro, is a network security monitor that logs activity and raises alerts.
+- Bruce Perens' Open Source Series (×1): not an answer: A book series, not a monitoring system.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Generic CI/CD phrase, not a monitoring system.
+- Build Build with Copilot (×1): not an answer: Product marketing text, not a monitoring system.
+- Build with Copilot (×1): not an answer: Describes a GitHub Copilot feature, not a monitoring system.
+- Business insights (×1): not an answer: Generic phrase, not a named monitoring product.
+- Business transaction management (×1): not an answer: Names a practice category, not a specific named product.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not software.
+- By Industry Healthcare (×1): not an answer: Page text, not software.
+- By Network Monitor from PRTG (×1): the model's name 'PRTG Network Monitor' is **in the Inbox only: still rejected in play**: Paessler's PRTG Network Monitor collects network metrics and sends alerts on device and service health.
+- By device rrom Netequalizer (×1): not an answer: Page text; Equalizer is a load balancer, not a monitoring system.
+- By firewall from SonicWall (×1): not an answer: Page text, not a monitoring system.
+- C++ (×1): not an answer: A programming language.
+- CAIDA Measurement Tool Taxonomy (×1): not an answer: A taxonomy document about measurement tools, not monitoring software.
+- CERT NetSA Security Suite (×1): **to the Inbox** as CERT NetSA Security Suite (race): CERT's open-source NetSA suite (SiLK, YAF and related tools) monitors network flow data for security situational awareness.
+- CMU SNMP (×1): **to the Inbox** (judge unsure) as CMU SNMP (heisenbug): A historical Carnegie Mellon SNMP toolkit; unclear whether it counts as a monitoring system.
+- CPU-Z (×1): not an answer: A hardware information utility that does not alert on host health.
+- CYPHERIX (×1): **to the Inbox** (judge unsure) as Cypherix (heisenbug): Not recognised as a known monitoring product.
+- Calculate Web browser uptime (×1): not an answer: Page text, not a named product.
+- Calculate web browser uptime (×1): not an answer: Page text, not a named product.
+- Calculate web browser uptime . DNS Resolution test , (×1): not an answer: Page text, not a named product.
+- Cascade Pilot Personal Edition (×1): **to the Inbox** (judge unsure) as Cascade Pilot Personal Edition (race): Riverbed's packet and traffic analysis tool; unclear whether it qualifies as monitoring with alerts.
+- Check my Round Trip Times (×1): not an answer: Page text, not software.
+- Chrome browser extension for checking links (×1): not an answer: Generic description, not a named monitoring system.
+- Code Quality Quality analysis (×1): not an answer: Page text about code analysis, not monitoring.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text about code security, not monitoring.
+- Codespaces Cloud development environments (×1): not an answer: GitHub Codespaces is a development environment, not a monitoring system.
+- Commercial Monitoring Tools (×1): not an answer: Generic category, not a named product.
+- Compare Web Hosting Services (×1): not an answer: Page text, not software.
+- Compare Web Hosting Services"> (×1): not an answer: Page text, not a monitoring system.
+- Compare web Hosting Services (×1): not an answer: Page text, not a monitoring system.
+- Comparison of NMPs from Wikipedia (×1): not an answer: A Wikipedia page title, not a named software system.
+- Comparison of network monitoring systems (×1): not an answer: A generic page title, not a named software system.
+- Computer access control (×1): not an answer: A generic security concept, not a named monitoring system.
+- Computer configuration (×1): not an answer: A generic concept, not a named monitoring system.
+- Computer performance (×1): not an answer: A generic concept, not a named monitoring system.
+- Computing Vendors Online (×1): not an answer: A website or directory name, not a monitoring system.
+- Consumer Guide to Internet Speed (×1): not an answer: A guide title, not a named monitoring system.
+- Context Awesome (×1): not an answer: A directory of open-source projects, not a monitoring system.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Page text about an AI assistant, not a monitoring system.
+- Customer Stories (×1): not an answer: Page text, not a monitoring system.
+- Customer support (×1): not an answer: A generic concept, not a monitoring system.
+- Customize Copilot (×1): not an answer: Page text about an AI assistant, not a monitoring system.
+- Cybersecurity Industry Resources (×1): not an answer: A resource title, not a monitoring system.
+- Cybersecurity industry resources (×1): not an answer: A resource title, not a monitoring system.
+- Cymphonix Network Composer (×1): **to the Inbox** as Cymphonix Network Composer (heisenbug): A commercial network management product from Cymphonix, used for network monitoring and control.
+- Data Center Manageability Interface (×1): not an answer: A hardware management specification, not a named monitoring software system.
+- Datvero Automation Status (×1): not an answer: Page text, not a monitoring system.
+- Developer articles (×1): not an answer: A generic page title, not a monitoring system.
+- Developers Learn Documentation (×1): not an answer: Page text, not a monitoring system.
+- Discover who is hosting any website (×1): not an answer: A generic description, not a monitoring system.
+- Distinct Network Monitor (×1): **to the Inbox** (judge unsure) as Distinct Network Monitor (race): Possibly a real network monitoring tool, but I cannot confirm it.
+- Do not share my personal information (×1): not an answer: Page text, not a monitoring system.
+- Dynamic software updating (×1): not an answer: A generic technique, not a monitoring system.
+- EMCO Remote Installer (×1): not an answer: Remote software deployment tool, not a monitoring system.
+- Electrical device control software (×1): not an answer: Generic description, not a named monitoring system.
+- End-user lockdowns (×1): not an answer: Not a named software product, and not monitoring.
+- Enterprise WordPress Hosting (×1): not an answer: Web hosting service, not a monitoring system.
+- Environment Modules (×1): not an answer: Shell environment management tool, not a monitoring system.
+- Estimate Internet speed needs based on devices in household (×1): not an answer: Task description, not a named monitoring system.
+- Ethereal/Wireshark (×1): not an answer: Packet capture and analysis tool, not a metrics or health-alerting monitoring system.
+- Ethernet Packet Bombadier (×1): not an answer: Misspelled or joking name, not a real monitoring system.
+- Etherpeek/Omnipeek (×1): not an answer: Network protocol analyzer, not a metrics or health-alerting monitoring system.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a monitoring system.
+- Events & webinars (×1): not an answer: Page text, not a monitoring system.
+- Explore Trending repos (×1): not an answer: Page text, not a monitoring system.
+- Fast and accurate broadband speed test from the UK (×1): not an answer: Page text for a speed test, not a monitoring system.
+- Fast and accurate broadband test UK (×1): not an answer: Page text for a speed test, not a monitoring system.
+- Filesystem Hierarchy Standard (×1): not an answer: Directory layout specification, not a monitoring system.
+- Financial services (×1): not an answer: Industry category, not a monitoring system.
+- Find AS name given AS number (×1): not an answer: Task description, not a named monitoring system.
+- Find AS number given host name/address 2 (×1): not an answer: Task description, not a named monitoring system.
+- Find AS number given host name/address 2 , (×1): not an answer: Task description, not a named monitoring system.
+- Find DNS records for a domain name (×1): not an answer: Task description, not a named monitoring system.
+- Find Lat/Long of a site, (×1): not an answer: Task description, not a named monitoring system.
+- Find the best WiFi channel (×1): not an answer: Task description, not a named monitoring system.
+- FlexNet Publisher (×1): not an answer: Software license management product, not a host or service health monitoring system.
+- Floating licensing (×1): not an answer: Licensing model, not a monitoring system.
+- Free Network Traceroute test (×1): not an answer: Generic test description, not a named monitoring system.
+- Free tools for network Traffic Monitoring and IPFIX/Netflow (×1): not an answer: Page or article title describing a category, not a named software product.
+- Fully Automatic Installation (×1): not an answer: Generic phrase, not a named product.
+- GFI Network Server Monitor (×1): **to the Inbox** as GFI Network Server Monitor (race): Named GFI product that monitors servers and services and alerts on them.
+- GFI Network Services Monitor (×1): **to the Inbox** (judge unsure) as GFI Network Services Monitor (race): Possibly a misremembered version of GFI Network Server Monitor; not confirmed as a product.
+- GNU Core Utilities (×1): not an answer: General command-line utilities, not a monitoring system.
+- GNU GPL (×1): not an answer: A software license, not a monitoring system.
+- GPL (×1): not an answer: A software license, not a monitoring system.
+- Ganglia core github (×1): the model's name 'Ganglia' is already in the bank: Ganglia is a distributed cluster monitoring system; the suffix only points to its GitHub repository.
+- Ganglia core github Ganglia Ganglia written in C (×1): not an answer: Copied page text rather than a clean name.
+- Ganglia github (×1): the model's name 'Ganglia' is already in the bank: Ganglia is a distributed cluster monitoring system; the suffix only points to its GitHub repository.
+- Ganglia github Ganglia Related source code (×1): not an answer: Copied page text rather than a clean name.
+- Garland Technology network TAPs (×1): not an answer: Hardware network taps for traffic capture, not monitoring software that alerts on host or service health.
+- Gartner IT Infrastructure Monitoring Tools reviews (×1): not an answer: Report or review page title, not a named monitoring system.
+- Gartner Market Guide for IT Infrastructure Monitoring Tools (×1): not an answer: Analyst report title, not a named monitoring system.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Code security product, not a monitoring system.
+- GitHub Repository hosting (×1): not an answer: Code hosting service, not a monitoring system.
+- Given a lat/long find it on a map, (×1): not an answer: Prompt-style text, not a named product.
+- Global Internet map from TeleGeography (×1): not an answer: Network map visualisation, not a monitoring system that alerts on health.
+- Google Pagespeed Insights (×1): not an answer: Measures web page performance, not host or service health with alerting.
+- Goverlan Systems Management (×1): **to the Inbox** (judge unsure) as Goverlan Systems Management (race): Goverlan is a real Windows management vendor, but unclear whether this product collects metrics and alerts on health.
+- Graphical Network Monitor (×1): **to the Inbox** (judge unsure) as Graphical Network Monitor (race): Could be a named network monitoring tool, but I cannot confirm it.
+- Graphical Network monitor (×1): already added to the Inbox earlier in this run: Could be a named network monitoring tool, but I cannot confirm it.
+- Guide to Access VPN in China (×1): not an answer: Article title, not a monitoring system.
+- Guide to Protect Your Children on Their Smartphone (×1): not an answer: Article title, not a monitoring system.
+- HPE Integrated Lights-Out (×1): **to the Inbox** as HPE Integrated Lights-Out (leak): HPE iLO is server out-of-band management that monitors hardware health and raises alerts.
+- HPE Network Node Manager (×1): **to the Inbox** as HPE Network Node Manager i (NNMi) (race): Real HPE enterprise network fault and performance monitoring product.
+- HPE Systems Insight Manager (×1): **to the Inbox** as HPE Systems Insight Manager (race): Real HPE tool for monitoring and managing server health across hosts.
+- Headless computer (×1): not an answer: A type of machine without a display, not a monitoring system.
+- HertzBeat (×1): **to the Inbox** as HertzBeat (heisenbug): Apache HertzBeat is an open-source monitoring system for hosts, services and alerts.
+- Hexadecimal Website monitoring and status page service (×1): not an answer: Descriptive page text rather than a named monitoring product.
+- High availability (×1): not an answer: A design property of systems, not a named monitoring system.
+- Home and small business networks (×1): not an answer: Page text describing a market, not a named monitoring system.
+- Honest Product Reviews to Best VPNs (×1): not an answer: Website headline, not a monitoring system.
+- Host based network monitoring tools (×1): not an answer: A generic product category, not a named instance.
+- Hosted/Managed Monitoring Services (×1): not an answer: A generic service category, not a named instance.
+- Hosted/managed monitoring services (×1): not an answer: A generic service category, not a named instance.
+- How much privacy do you have online (×1): not an answer: Page text, not a monitoring system.
+- How to Purchase a Domain Name and Hosting (×1): not an answer: Page text, not a monitoring system.
+- How to avoid ISP Throttling (×1): not an answer: Page text, not a monitoring system.
+- How to monitor your website's uptime (×1): not an answer: A how-to heading, not a named software.
+- INS 1997 Survey Results on Network Performance Management (×1): not an answer: A survey title, not a named monitoring system.
+- INS Net Perf Mgmt survey (×1): not an answer: A survey reference, not a named monitoring system.
+- INTERNAP Flow Control Platform (×1): **to the Inbox** (judge unsure) as INTERNAP Flow Control Platform (heisenbug): A real Internap product, but I cannot confirm it is a monitoring system rather than route optimisation.
+- IP Address/Asset Management (×1): not an answer: A product category description, not a named monitoring system.
+- IP Geolocation API with Threat Intelligence (×1): not an answer: Product description text, not a named monitoring system.
+- IP Geolocation with Threat Intelligence (×1): not an answer: Product description text, not a named monitoring system.
+- IP Service Level Agreement (×1): not an answer: A contract concept, not a named monitoring system.
+- InfoVista Network Performance Management (×1): **to the Inbox** as InfoVista (heisenbug): InfoVista is a real vendor of network performance monitoring software.
+- Information on my IP address (×1): not an answer: Page text, not a monitoring system.
+- Installation instructions → (×1): not an answer: Page text, not a monitoring system.
+- Intel Active Management Technology (×1): not an answer: Firmware for out-of-band hardware management, not a named monitoring system.
+- Intelligent Platform Management Interface (×1): **to the Inbox** (judge unsure) as Intelligent Platform Management Interface (leak): IPMI is a hardware health-monitoring specification rather than named software, so its status is borderline.
+- Intellipool Network Monitor (×1): **to the Inbox** (judge unsure) as Intellipool Network Monitor (race): Possibly a real network monitoring product, but I cannot confirm it.
+- Interactive submarine cable map (×1): not an answer: A cable map resource, not monitoring software.
+- Interface Traffic Indicator (×1): **to the Inbox** (judge unsure) as Interface Traffic Indicator (race): Not a name I recognise; it may be a generic description rather than a product.
+- Internet Archive Wayback site (×1): not an answer: Web archiving service, not a system that checks host or service health.
+- Intrusion detection system (×1): not an answer: A generic category, not a named instance of software.
+- Intrusion detection systems (×1): not an answer: A generic category, not a named instance of software.
+- JFF Network Management System (×1): **to the Inbox** as JFFNMS (race): Open-source PHP network monitoring system from Just For Fun, documented on GitHub as JFFNMS.
+- JSTOR (×1): not an answer: Academic journal archive, not monitoring software.
+- Jaeger Jaeger (×1): not an answer: Distributed tracing tool; it does not collect metrics or alert on host or service health.
+- Jaeger github (×1): not an answer: Distributed tracing tool; it does not collect metrics or alert on host or service health.
+- Jaeger github Jaeger Distributed Tracing System (×1): not an answer: Distributed tracing tool; it does not collect metrics or alert on host or service health.
+- Jiploo.com Website Monitoring (×1): **to the Inbox** (judge unsure) as Jiploo (race): Possibly a real website monitoring service, but I cannot confirm it.
+- Just For Fun Network Monitoring System (×1): the model's name 'JFFNMS' is **in the Inbox only: still rejected in play**: Open-source PHP network monitoring system from Just For Fun, documented on GitHub as JFFNMS.
+- KubeStellar Console (×1): **to the Inbox** (judge unsure) as KubeStellar Console (heisenbug): Possibly a multi-cluster Kubernetes dashboard, but I cannot confirm its scope.
+- LBNL's Network Research Group (×1): not an answer: A research group, not named software.
+- LGPL (×1): not an answer: A software license, not monitoring software.
+- LICENSE (×1): not an answer: A generic filename, not monitoring software.
+- LISA (×1): not an answer: A sysadmin conference, not monitoring software.
+- League of Professional System Administrators (×1): not an answer: A professional organisation, not software.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia page text, not an answer.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia page text, not an answer.
+- Link Quality at a Glance (×1): **to the Inbox** (judge unsure) as Link Quality at a Glance (heisenbug): Not a name I recognise; it may be a descriptive phrase rather than software.
+- Linux Network Administrator's Guide (×1): not an answer: A book, not monitoring software.
+- Linux administration (×1): not an answer: A field of work, not a named monitoring system.
+- List of Inferno applications (×1): not an answer: A Wikipedia list page, not a named monitoring system.
+- List of POSIX commands (×1): not an answer: A list page, not a named monitoring system.
+- List of Plan 9 applications (×1): not an answer: A list page, not a named monitoring system.
+- List of best 25 network monitoring tools (×1): not an answer: Page text, not a named monitoring system.
+- List of systems management systems (×1): not an answer: A list page, not a named monitoring system.
+- Locate and identify website visitors by IP address, (×1): not an answer: A description of a function, not a named system.
+- Log management knowledge base (×1): not an answer: A generic knowledge base, not a named monitoring system.
+- M23 software distribution system (×1): **to the Inbox** (judge unsure) as M23 software distribution system (off-by-one): I do not recognise it, and software distribution is not monitoring, so a reviewer should check.
+- MIB (×1): not an answer: Management Information Base is an SNMP data schema, not a monitoring system.
+- MLab Internet measurement tools Estimate bandwidth (×1): not an answer: M-Lab is a measurement platform that does not alert on host or service health.
+- MS SQL (×1): not an answer: Microsoft SQL Server is a database, not a monitoring system.
+- MTD Netwiork Monioring Software (×1): **to the Inbox** (judge unsure) as MTD Netwiork Monioring Software (off-by-one): Likely a misspelling of an MTD network monitoring product I cannot verify, so a reviewer should check.
+- MTD Network Monitring Software (×1): **to the Inbox** (judge unsure) as MTD Network Monitring Software (off-by-one): Likely a misspelling of an MTD network monitoring product I cannot verify, so a reviewer should check.
+- Mac OS (×1): not an answer: An operating system, not a monitoring system.
+- MacOS administration (×1): not an answer: A field of work, not a named monitoring system.
+- Macintosh backup software (×1): not an answer: Backup software does not collect health metrics or alert on them.
+- Magento Payments Security (×1): not an answer: A payments security feature, not a monitoring system.
+- Maintenance Operations Protocol (×1): not an answer: A DEC remote maintenance protocol, not a monitoring system.
+- Malware and Phishing Check (×1): not an answer: A generic description, not a named monitoring system.
+- MeterWare for Windows 95/NT & UNIX from Technically Elite (×1): **to the Inbox** as MeterWare (race): MeterWare is a real Technically Elite performance-monitoring product for Windows NT and UNIX.
+- Metrica Network Performance Reporting (×1): **to the Inbox** as Metrica NPR (race): Metrica NPR is a real network performance monitoring and reporting product.
+- Microsoft Configuration Manager (×1): **to the Inbox** as Microsoft Configuration Manager (npe): Configuration Manager (SCCM) collects client health and status data and raises alerts.
+- Microsoft Intune (×1): **to the Inbox** (judge unsure) as Microsoft Intune (off-by-one): Primarily device management, with compliance reporting that only borderline counts as monitoring; a reviewer should check.
+- Microsoft Management Console (×1): not an answer: A console host for admin snap-ins, not a monitoring system itself.
+- Microsoft Network Monitor (×1): **to the Inbox** as Microsoft Network Monitor (race): Microsoft's Network Monitor (Netmon) is a real named tool that collects network traffic metrics, though it is mainly a packet-capture analyser with little alerting.
+- Middleware Observability Platform (×1): **to the Inbox** (judge unsure) as Middleware (race): Likely refers to the Middleware.io observability platform, but the wording is generic and I cannot confirm the product fits.
+- Middlewaree Observability (×1): the model's name 'Middleware' is **in the Inbox only: still rejected in play**: A misspelling of the same unclear Middleware observability entry, so it needs the same review.
+- Monitor your VoIP and RTC traffic Real time (×1): not an answer: This is marketing slogan text, not a named monitoring system.
+- Monitor your VoIP and RTC traffic Reatime (×1): not an answer: This is a misspelled marketing slogan, not a named monitoring system.
+- Monitoring Infrastructures (×1): not an answer: This is a generic phrase, not a named software product.
+- Monitoring Tools Integrated with NMP (×1): not an answer: This is page text describing a category, not a named product.
+- Multiseat configuration (×1): not an answer: This refers to a desktop hardware setup, not monitoring software.
+- NET (×1): not an answer: This is a bare framework or term with no named monitoring product behind it.
+- NETCONF (×1): not an answer: NETCONF is a network configuration protocol, not a monitoring system.
+- NLANR Advanced Applications Database (×1): not an answer: This is a research-data resource, not a monitoring system that collects and alerts.
+- Nagios Nagios Blog (×1): the model's name 'Nagios' is already in the bank: Nagios is the well-known open-source host and service monitoring and alerting system; the trailing words are a blog reference.
+- NetFlow Traffic Analyzer (×1): **to the Inbox** as SolarWinds NetFlow Traffic Analyzer (leak): SolarWinds sold a product under this name for collecting and analysing NetFlow traffic metrics.
+- NetFort SPAN Port Configurator (×1): **to the Inbox** (judge unsure) as NetFort SPAN Port Configurator (heisenbug): A NetFort tool exists, but it is a SPAN port configuration aid and I cannot confirm it is a monitoring system.
+- NetQoS Performance Center 2 (×1): **to the Inbox** as NetQoS Performance Center (heisenbug): NetQoS Performance Center was a real network performance monitoring product.
+- NetVizura NetFlow Analyzer (×1): **to the Inbox** as NetVizura NetFlow Analyzer (leak): NetVizura NetFlow Analyzer is a real commercial product for monitoring network flows and bandwidth.
+- NetVizura NetFlow Analyzer 4 (×1): the model's name 'NetVizura NetFlow Analyzer' is **in the Inbox only: still rejected in play**: This is the NetVizura NetFlow Analyzer product with a version number added.
+- Network Diagram and Mapping Topology (×1): not an answer: This is a generic description of a feature, not a named product.
+- Network Management Tutorial (×1): not an answer: This is a tutorial title, not a named monitoring system.
+- Network Management tools (×1): not an answer: This is a generic category, not a named product.
+- Network Mom Availability (×1): not an answer: This is a garbled phrase that does not name a real monitoring system.
+- Network Mon ACL Analyzer (×1): not an answer: This does not match any named monitoring system I know; it reads as an ACL checker rather than a monitor.
+- Network Monitor Software (×1): not an answer: This is a generic category, not a named product.
+- Network Monitoring Platforms (×1): not an answer: This is a generic category, not a named product.
+- Network Monitoring Tools (×1): not an answer: This is a generic category, not a named product.
+- Network Monitoring Tools Comparison Table (×1): not an answer: Generic page heading for a comparison article, not a named monitoring system.
+- Network Monitoring Tools Comparison table (×1): not an answer: Generic page heading for a comparison article, not a named monitoring system.
+- Network Path & Application Daemon (×1): not an answer: Garbled expansion of NPAD, which is a TCP diagnostic tool rather than a monitoring and alerting system.
+- Network Performance Advisor (×1): **to the Inbox** (judge unsure) as Network Performance Advisor (heisenbug): I do not recognise this product name, so a reviewer should check it.
+- Network Performance Daily (×1): **to the Inbox** (judge unsure) as Network Performance Daily (heisenbug): I do not recognise this product name and it may be generic, so a reviewer should check it.
+- Network Performance Measurement Tools (×1): not an answer: Generic category description, not a named system.
+- Network Security Monitoring Tools (×1): not an answer: Generic category description, not a named system.
+- Network Security Software (×1): not an answer: Generic category description, not a named system.
+- Network Traffic Analysis (×1): not an answer: Generic category description, not a named system.
+- Network Virtualization 1 (×1): not an answer: Page text or a numbered heading about virtualization, not a monitoring system.
+- Network cards for wireless (×1): not an answer: Hardware description, not a monitoring system.
+- Network management (×1): not an answer: Generic category description, not a named system.
+- Network security software (×1): not an answer: Generic category description, not a named system.
+- Network-Automation (×1): not an answer: Generic category description, not a named monitoring system.
+- NetworkActive Port Scanner (×1): **to the Inbox** (judge unsure) as NetworkActiv Port Scanner (heisenbug): A real NetworkActiv product, but it is mainly a port scanner, so whether it counts as monitoring needs review.
+- NetworkManagementSoftware (×1): not an answer: Generic category name, not a named product.
+- Nightlamp Health Recipes (×1): not an answer: Not a recognised monitoring system; reads as a joke or page text.
+- OPENXTRA (×1): **to the Inbox** (judge unsure) as OpenXtra (heisenbug): I do not recognise this name as a monitoring system, so a reviewer should check it.
+- OPNET's AppResponse Xpert (×1): **to the Inbox** as OPNET AppResponse Xpert (heisenbug): A real OPNET (later Riverbed) application performance monitoring appliance.
+- Oh Dear (×1): **to the Inbox** as Oh Dear (leak): A real hosted uptime and website monitoring service that alerts on failures.
+- Omnipeek/Etherpeek (×1): **to the Inbox** as Omnipeek (race): A real network traffic monitoring and analysis product, formerly sold as EtherPeek.
+- Open Platform Management Architecture (×1): not an answer: An architecture or specification description rather than a named monitoring system.
+- Open Source Privacy Tools (×1): not an answer: Generic category description, not a monitoring system.
+- Oracle Enterprise Manager Ops Center (×1): **to the Inbox** as Oracle Enterprise Manager Ops Center (race): A real Oracle systems management product that monitors and alerts on hosts.
+- Out-of-band management (×1): not an answer: Generic concept, not a named system.
+- Overseer Network Monitor (×1): **to the Inbox** (judge unsure) as Overseer Network Monitor (race): I don't recognise this as a known monitoring product, so it needs review.
+- PC and Network downloads (×1): not an answer: This is page text, not a monitoring system.
+- PHP (×1): not an answer: PHP is a programming language, not a monitoring system.
+- POSIX (×1): not an answer: POSIX is an OS interface standard, not a monitoring system.
+- PRTG (×1): the model's name 'PRTG Network Monitor' is **in the Inbox only: still rejected in play**: PRTG Network Monitor is Paessler's commercial network monitoring software that alerts on sensor thresholds.
+- Packet Capture/Analysis Tools (×1): not an answer: This is a generic category of tools, not a named monitoring system.
+- Packet capture/analysis tools (×1): not an answer: This is a generic category of tools, not a named monitoring system.
+- Pandora the Free Monitoring System (×1): the model's name 'Pandora FMS' is already in the bank: Pandora FMS is an open-source monitoring system that collects metrics and raises alerts.
+- Parents Guide to Teaching your Teen Online Safety (×1): not an answer: This is page text about online safety, not a monitoring system.
+- Password cracking (×1): not an answer: Password cracking is an attack technique, not a monitoring system.
+- Patch management (×1): not an answer: Patch management is a practice category, not a named monitoring system.
+- Percona Server for MySQL (×1): not an answer: This is a MySQL-compatible database server, not a monitoring system.
+- Ping from multiple sites to a target (×1): not an answer: This describes a technique, not a named monitoring system.
+- Ping from multiple sites to a target plus show traceroutes (×1): not an answer: This describes a technique, not a named monitoring system.
+- Ping from/to matrix of sites (×1): not an answer: This describes a technique, not a named monitoring system.
+- PingER Internet Performance (×1): the model's name 'PingER' is **in the Inbox only: still rejected in play**: PingER is a SLAC/ICFA network-performance monitoring project that measures host reachability and latency across sites.
+- PingER Internet monitoring (×1): the model's name 'PingER' is **in the Inbox only: still rejected in play**: PingER is a SLAC/ICFA network-performance monitoring project that measures host reachability and latency across sites.
+- PingER Tools from the ICFA-NTF WG on Monitoring (×1): the model's name 'PingER' is **in the Inbox only: still rejected in play**: PingER is the ICFA-NTF monitoring working group's ping-based network measurement system.
+- Plenet Network Management (×1): **to the Inbox** (judge unsure) as Plenet Network Management (heisenbug): I don't recognise this as a known monitoring product, so it needs review.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is marketing page text about support, not a monitoring system.
+- Procom+ ISDN/Modem monitoring (×1): **to the Inbox** (judge unsure) as Procom+ ISDN/Modem monitoring (heisenbug): I don't recognise this as a known monitoring product, so it needs review.
+- Public Domain Network Monitoring Tools (×1): not an answer: This is a generic category of tools, not a named monitoring system.
+- Public Domain Tools for Network Management (×1): not an answer: This is a generic category of tools, not a named monitoring system.
+- Pull requests 16 (×1): not an answer: This is GitHub page text, not a monitoring system.
+- README (×1): not an answer: README is a documentation file name, not a monitoring system.
+- RTT & bandwidth test from OOkla, (×1): not an answer: This describes Ookla's speed-test service, which measures connection speed on demand and does not monitor hosts or services over time.
+- Real-time adaptive security (×1): not an answer: This is a generic security category, not a named monitoring system.
+- Reliable Event Logging Protocol (×1): not an answer: This is a message-delivery protocol for logging events, not a named monitoring system that checks health and alerts.
+- Remote administration (×1): not an answer: This is a generic activity, not a named system.
+- Remote administration software (×1): not an answer: This is a generic software category, not a named product.
+- Remote monitoring management software (×1): not an answer: This is a generic category (RMM), not a named product.
+- Report repository (×1): not an answer: This is a generic term with no named monitoring system behind it.
+- Reprise License Manager (×1): not an answer: This is software-license management, which tracks license use rather than monitoring host or service health.
+- Resources Learn & Connect Documentation (×1): not an answer: This is website navigation text, not a monitoring system.
+- ResponseNetworks (×1): **to the Inbox** (judge unsure) as ResponseNetworks (heisenbug): I do not recognise this as a named monitoring product or company, so a reviewer should check it.
+- SAF-TE (×1): not an answer: This is a hardware enclosure-management protocol, not monitoring software for hosts or services.
+- SAGE-AU (×1): not an answer: This is the Australian sysadmin community mailing list, not a monitoring system.
+- SCSI Enclosure Services (×1): not an answer: This is a storage-hardware standard, not named monitoring software.
+- SNMP (×1): **to the Inbox** (judge unsure) as SNMP (npe): This is a monitoring protocol used by many tools rather than named software itself, so a reviewer should decide whether it counts.
+- SQL (×1): not an answer: This is a query language, not a monitoring system.
+- SSL Certificate Monitor (×1): **to the Inbox** (judge unsure) as SSL Certificate Monitor (leak): This may be a product name, but it also reads as a generic description of a certificate checker, so a reviewer should check it.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is page marketing text, not a monitoring system.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is page marketing text, not a monitoring system.
+- Security and phone risks and staying safe (×1): not an answer: This is page text, not a monitoring system.
+- Security and quality (×1): not an answer: This is page text, not a monitoring system.
+- See all industries (×1): not an answer: This is website navigation text, not a monitoring system.
+- Seitendiff Watcher (×1): **to the Inbox** (judge unsure) as Seitendiff Watcher (heisenbug): I do not recognise this as a named monitoring tool, so a reviewer should check whether it is a real page-change watcher.
+- Sematext Synthetics (×1): **to the Inbox** as Sematext Synthetics (race): Sematext Synthetics is a real uptime and synthetic-monitoring product from the Sematext monitoring suite.
+- Server Nanny Network Monitor (×1): **to the Inbox** (judge unsure) as Server Nanny Network Monitor (heisenbug): I am not certain this is a real named network monitor, so a reviewer should check it.
+- Sign up (×1): not an answer: This is a website button label, not a monitoring system.
+- Simple Infrastructure Capacity Monitor (×1): **to the Inbox** (judge unsure) as Simple Infrastructure Capacity Monitor (heisenbug): I don't recognise this name, so a reviewer should check it.
+- Simple Network Management Protocol (×1): not an answer: SNMP is a protocol, not named monitoring software.
+- SimpleServerMonitor (×1): **to the Inbox** (judge unsure) as SimpleServerMonitor (heisenbug): I don't recognise this name, so a reviewer should check it.
+- Skip to main content (×1): not an answer: This is page navigation text.
+- Small and medium teams (×1): not an answer: This is page text, not software.
+- Software deployment (×1): not an answer: This is a generic activity, not a named monitoring system.
+- Software license manager (×1): not an answer: This is a category of licensing software, not a monitoring system.
+- Software metering (×1): not an answer: This is a generic concept, not a named monitoring system.
+- SolarWinds Free network tools (×1): **to the Inbox** (judge unsure) as SolarWinds Free Network Tools (leak): This is a SolarWinds free tool suite, and I'm unsure it counts as a monitoring system.
+- SolarWinds Netflow Analyzer (×1): the model's name 'SolarWinds NetFlow Traffic Analyzer' is **in the Inbox only: still rejected in play**: A commercial SolarWinds product that collects NetFlow metrics and alerts on network traffic.
+- SolarWinds Network Performance Monitor (×1): **to the Inbox** as SolarWinds Network Performance Monitor (leak): A commercial SolarWinds product that monitors network device health and performance and alerts on them.
+- Solarwinds Netflow Traffic Analyzer (×1): already added to the Inbox earlier in this run: A commercial SolarWinds product that collects NetFlow metrics and alerts on network traffic.
+- Solarwinds Server & Applications Performance Monitor (×1): **to the Inbox** as SolarWinds Server & Application Monitor (leak): A commercial SolarWinds product that monitors server and application health and alerts on it.
+- Some Systems Operational (×1): not an answer: This is status page text.
+- Some Tools used for Testing Network Behaviour (×1): not an answer: This is a generic description, not a named monitoring system.
+- Speed Test from Absolute Futurity (×1): not an answer: This is a web speed test page, not a named monitoring system.
+- Standard operating environment (×1): not an answer: This is a generic IT concept, not a named monitoring system.
+- Streaming Media Server Test (×1): not an answer: This is a test page name, not a named monitoring system.
+- Streaming Media Server Test , (×1): not an answer: This is a test page name, not a named monitoring system.
+- Suggesting Additions/Corrections etc (×1): not an answer: This is page text.
+- Support Customer support (×1): not an answer: This is page text.
+- Swiss Army Knife Internet Tool from RobTex (×1): not an answer: This is a DNS and lookup website, not a monitoring system.
+- Sysload Software (×1): **to the Inbox** (judge unsure) as Sysload Software (heisenbug): This is a company name, and I'm unsure whether it names a specific monitoring product.
+- System Administrator Appreciation Day (×1): not an answer: This is an observance day, not software.
+- System Center Advisor (×1): **to the Inbox** as Microsoft System Center Advisor (race): A Microsoft cloud service that checked the health and configuration of servers.
+- System administration (×1): not an answer: A generic practice, not named software.
+- System administrator (×1): not an answer: A job role, not software.
+- System and Network Monitor (×1): **to the Inbox** (judge unsure) as System and Network Monitor (heisenbug): I don't recognise this as a named monitoring product.
+- Systems Management Architecture for Server Hardware (×1): not an answer: This is a DMTF specification (SMASH), not a named monitoring software.
+- Systems management (×1): not an answer: A generic practice, not a named product.
+- TeamQuest Corporation (×1): not an answer: A company name, not a named software product.
+- Terena Guide to network resource Tools (×1): not an answer: A document title, not software.
+- The 10 Best Web Hosting For Indian Websites (×1): not an answer: Page text, not software.
+- The Best Website Monitoring Services (×1): not an answer: Page text, not a named product.
+- The X Consortium's Anonymous FTP Archive (×1): not an answer: Page text describing an archive, not monitoring software.
+- This list may not reflect recent changes (×1): not an answer: Page text, not software.
+- Tools lists for monitoring (×1): not an answer: A generic phrase, not a named product.
+- Top 10 Best Web Hosting Company in India (×1): not an answer: Page text about hosting companies.
+- Top 10 Intrusion Detection Tools (×1): not an answer: A list title, not a named product.
+- Top 10 best "Web hosting" companies in India (×1): not an answer: Page text about hosting companies.
+- Top 15 Network Monitoring Tools Reviewed (×1): not an answer: A review headline, not a named product.
+- Top 7 Intrusion Prevention Systems (×1): not an answer: A list title, not a named product.
+- Top hosting providers from HRANK (×1): not an answer: Page text about hosting providers.
+- Topology/Mapping/Traceroute (×1): not an answer: A category of techniques, not one named product.
+- Topology/Mapping/Traceroute based tools (×1): not an answer: A generic category, not a named product.
+- Traceroute-nanog (×1): not an answer: A NANOG mailing-list archive page, not monitoring software.
+- Traceroute-online (×1): not an answer: An online traceroute utility, not a monitoring system.
+- Trisul Network Analytics (×1): **to the Inbox** as Trisul Network Analytics (race): A commercial network traffic monitoring and analytics product with alerting.
+- Tutorial on Internet Monitoring & PingER (×1): not an answer: A tutorial title, not a named product.
+- UCD SNMP public domain tools (×1): **to the Inbox** as UCD-SNMP (leak): The former name of Net-SNMP, an SNMP toolkit used to collect metrics and monitor hosts.
+- UK broadband Speed Tester (×1): not an answer: Generic description of a speed-test page, not a named monitoring system.
+- UK broadband speed tester, (×1): not an answer: Generic description of a speed-test page, not a named monitoring system.
+- USENIX (×1): not an answer: A computing association and conference, not software.
+- UWIN (×1): not an answer: A Unix-compatibility environment for Windows, not a monitoring system.
+- Uptrends Website Monitoring (×1): the model's name 'Uptrends' is **in the Inbox only: still rejected in play**: Uptrends is a commercial website and service monitoring product that alerts on downtime.
+- Uptrends web perfomance monitoring (×1): the model's name 'Uptrends' is **in the Inbox only: still rejected in play**: Uptrends is a commercial website and service monitoring product (guess misspells 'performance').
+- Usable Privacy and Security (×1): not an answer: A research field or group, not software.
+- Useful utilities and Demos (×1): not an answer: Page text, not a named monitoring system.
+- User environment management (×1): not an answer: Generic phrase, not a named monitoring system.
+- Using pathchar to estimate Inernet link characteristics (×1): not an answer: Paper or page title; pathchar estimates link properties and does not alert on health.
+- VPS Provider Network Report (×1): not an answer: Page text, not a named monitoring system.
+- View the full list on GitHub → (×1): not an answer: Interface text, not a monitoring system.
+- Visual Performance Manager (×1): **to the Inbox** (judge unsure) as Visual Performance Manager (heisenbug): I cannot identify a known monitoring product by this name.
+- WAN throughput calculator (×1): not an answer: Generic calculator description, not a named monitoring system.
+- WHSR Host Uptime Monitor (×1): **to the Inbox** (judge unsure) as WHSR Host Uptime Monitor (race): Likely a web-hosting review site's uptime tool, but I cannot confirm it is a named monitoring product.
+- WWW Resources for Communications & Networking Technologies (×1): not an answer: Page title, not a monitoring system.
+- WWW performance monitoring (×1): not an answer: Generic phrase, not a named monitoring system.
+- Web Page load speed test (×1): not an answer: Generic description, not a named monitoring system.
+- Web Server Performance Test (×1): not an answer: Generic description, not a named monitoring system.
+- Web app (×1): not an answer: Generic term, not a named monitoring system.
+- Web hosting live uptime tracking tool (×1): not an answer: Generic description, not a named monitoring system.
+- Web hosting server location (×1): not an answer: Generic phrase, not a named monitoring system.
+- Website Uptime/Downtime Calculator (×1): not an answer: Generic calculator description, not a named monitoring system.
+- Website monitoring and status page service (×1): not an answer: Generic description, not a named product.
+- What is Web Hosting & Its Types Explained (×1): not an answer: Article title, not a monitoring system.
+- What is a VPN and how does it work (×1): not an answer: A question, not the name of any monitoring system.
+- What is my IP address/traceroute? (×1): not an answer: A question about IP addressing, not a monitoring system.
+- What is my IPv4 address? (×1): not an answer: A question, not a monitoring system.
+- What is my IPv4 or IPv6 address (×1): not an answer: A question, not a monitoring system.
+- What is the speed of your Internet connection (×1): not an answer: A question, not a monitoring system.
+- Wikipedia administrators (×1): not an answer: Refers to website user roles, not software.
+- Windows Admin Center (×1): **to the Inbox** as Windows Admin Center (race): Microsoft's management console that includes host health, performance monitoring and alerts.
+- Windows Management Instrumentation (×1): not an answer: A management infrastructure and interface, not a monitoring system with alerting of its own.
+- Windows administration (×1): not an answer: A generic activity, not a named product.
+- WindowsNetworking.com (×1): not an answer: A website, not monitoring software.
+- Wired for Management (×1): not an answer: An Intel hardware management specification, not a monitoring system.
+- Wireless Network Monitor (×1): not an answer: A generic descriptive phrase rather than a specific named product.
+- Wireless specific tools Web Tools (×1): not an answer: Page text, not a monitoring system.
+- Wireless tools [Contents] (×1): not an answer: Page text, not a monitoring system.
+- WordPress Web Hosting Guide (×1): not an answer: A guide, not monitoring software.
+- Wordpress Hosting Experts (×1): not an answer: A hosting company or page title, not monitoring software.
+- Wordpress hosting experts (×1): not an answer: A hosting company or page title, not monitoring software.
+- Your IP address information (×1): not an answer: Page text, not a monitoring system.
+- ZODB (×1): not an answer: An object database for Python, not a monitoring system.
+- Zoho Corp ManageEngine OpManager (×1): **to the Inbox** as ManageEngine OpManager (leak): Commercial network and server monitoring product from Zoho's ManageEngine that alerts on device health.
+- adagios github (×1): the model's name 'Adagios' is **in the Inbox only: still rejected in play**: Open-source web interface for Nagios-based monitoring, found on GitHub.
+- adagios github Nagios Monitoring Addons Adagios source code (×1): the model's name 'Adagios' is **in the Inbox only: still rejected in play**: Open-source web interface for Nagios-based monitoring, with source code on GitHub.
+- advice if the article is about you (×1): not an answer: Page text, not a monitoring system.
+- alertmanager github (×1): **to the Inbox** as Prometheus Alertmanager (leak): Open-source alert routing component of the Prometheus monitoring stack, on GitHub.
+- arguspy (×1): **to the Inbox** (judge unsure) as arguspy (heisenbug): Possibly a wrapper or client related to the Argus monitoring system, but I cannot verify it.
+- arguspy docs (×1): not an answer: Page text from a documentation page, not a monitoring system.
+- arguspy docs Nagios Monitoring Plugins Document for arguspy (×1): not an answer: Page text, not the name of a monitoring system.
+- arping 2 (×1): not an answer: arping is an ARP ping utility for probing hosts, not a monitoring system that alerts.
+- arpwatch (×1): **to the Inbox** as arpwatch (race): Network monitoring daemon that tracks ARP pairings and alerts on changes.
+- aslookup (×1): not an answer: A utility for looking up autonomous system information, not a monitoring system.
+- awesome (×1): not an answer: A term for curated lists, not named monitoring software.
+- awesome-awesomeness (×1): not an answer: A meta curated list, not monitoring software.
+- awesome-monitoring (×1): not an answer: A curated list of monitoring tools, not a monitoring system itself.
+- beats github (×1): not an answer: Page text attached to a name; the name alone is not a clean guess.
+- books (×1): not an answer: Generic word, not a monitoring system.
+- category (×1): not an answer: Generic word, not a monitoring system.
+- chronograf github (×1): **to the Inbox** as Chronograf (leak): InfluxData's dashboard and alerting component of the TICK monitoring stack; trailing text is page residue.
+- chronograf github Dashboard TICK stack (×1): the model's name 'Chronograf' is **in the Inbox only: still rejected in play**: InfluxData's dashboard and alerting component of the TICK monitoring stack; trailing text is page residue.
+- collectd Collector The system statistics collection daemon (×1): the model's name 'collectd' is already in the bank: A system statistics collection daemon that gathers host metrics; trailing text is page residue.
+- commercial capture tools (×1): not an answer: A vague category, not a named monitoring system.
+- commercial traceroute products (×1): not an answer: A vague category, not a named monitoring system.
+- deleted (×1): not an answer: Placeholder text, not a monitoring system.
+- dish (×1): not an answer: Generic word, not a known monitoring system.
+- dpad (×1): **to the Inbox** (judge unsure) as dpad (race): I do not recognise this as a named monitoring system, so it goes to review.
+- gen_send/gen_recv* (×1): not an answer: Function-name fragments, not a monitoring system.
+- general notability guideline (×1): not an answer: A Wikipedia policy, not monitoring software.
+- general references (×1): not an answer: A section heading, not monitoring software.
+- ghostscript (×1): not an answer: A PostScript and PDF interpreter, not a monitoring system.
+- github.com/ crazy-canux/awesome-monitoring ↗ (×1): not an answer: A link to a curated list, not a monitoring system.
+- go-devops github (×1): **to the Inbox** (judge unsure) as go-devops (race): I do not recognise this as a named monitoring system, so it goes to review.
+- go-devops github go-devops (×1): not an answer: Repeated text with no named monitoring system behind it.
+- harpia (×1): **to the Inbox** (judge unsure) as Harpia (race): I don't recognise a monitoring system by this name, so it needs review.
+- host-tracker (×1): not an answer: A generic descriptive phrase, not a named monitoring product.
+- https://vpnvanguard.com/ (×1): not an answer: A URL for a VPN service, not a monitoring system.
+- https://www.leapwork.com/">Leapwork (×1): not an answer: Leapwork is a test-automation company, and the text is an HTML fragment.
+- iGLASS Network Monitoring Services (×1): **to the Inbox** (judge unsure) as iGLASS (race): I can't confirm a product called iGLASS, so it needs review.
+- iPhone app for Visual traceroute (×1): not an answer: A traceroute diagnostic app that does not collect metrics or alert, and the phrasing is descriptive.
+- improve it (×1): not an answer: Wikipedia page text, not an answer.
+- improve this article (×1): not an answer: Wikipedia page text, not an answer.
+- inline citations (×1): not an answer: Wikipedia page text, not an answer.
+- ipforensics (×1): not an answer: An IP lookup and forensics tool, not a monitoring system.
+- ixchariot (×1): **to the Inbox** (judge unsure) as IxChariot (race): A real network performance testing tool, but it is more a test tool than a monitor that alerts, so it needs review.
+- libcap for windows (×1): not an answer: libcap is a Linux capabilities library and is not a monitoring system.
+- listed sources (×1): not an answer: Wikipedia page text, not an answer.
+- man page (×1): not an answer: Documentation, not a monitoring system.
+- man pages (×1): not an answer: Documentation, not a monitoring system.
+- merged (×1): not an answer: Generic VCS or page text, not an answer.
+- mon.it.us (×1): **to the Inbox** (judge unsure) as mon.it.us (race): Possibly a domain for the mon monitoring daemon, but unconfirmed, so it needs review.
+- moon (×1): **to the Inbox** (judge unsure) as Moon (race): I don't recognise a monitoring system named Moon, so it needs review.
+- mrtg-ping-probe 2 (×1): **to the Inbox** as mrtg-ping-probe (heisenbug): A real ping-latency probe that extends MRTG, a named traffic and metrics monitoring tool.
+- mturoute (×1): not an answer: A garbled form of mtr, a traceroute and ping diagnostic that does not alert.
+- netrounds (×1): **to the Inbox** as Netrounds (heisenbug): A real commercial network service testing and monitoring platform.
+- network monitoring systems (×1): not an answer: A generic category, not a named system.
+- neutral point of view (×1): not an answer: Wikipedia policy text, not an answer.
+- news (×1): not an answer: A generic word, not a monitoring system.
+- notable (×1): not an answer: A Wikipedia-style word, not software.
+- nslookup (×1): not an answer: A DNS query tool, not a monitoring system.
+- opentelementry github (×1): **to the Inbox** as OpenTelemetry (leak): Misspelled OpenTelemetry, an open-source observability framework that collects metrics and traces; the 'github' suffix is noise.
+- opentelementry github OpenTelementry (×1): the model's name 'OpenTelemetry' is **in the Inbox only: still rejected in play**: Misspelled OpenTelemetry, an open-source observability framework that collects metrics and traces; the extra text is noise.
+- pingometer (×1): **to the Inbox** (judge unsure) as pingometer (heisenbug): I cannot confirm a monitoring tool by this name.
+- pinpoint github (×1): the model's name 'Pinpoint' is already in the bank: Pinpoint is Naver's open-source APM tool for metrics and distributed tracing; the 'github' suffix is noise.
+- presentation (×1): not an answer: A generic word, not software.
+- promotional content (×1): not an answer: Page text, not software.
+- promotional language (×1): not an answer: Page text, not software.
+- prt (×1): not an answer: A fragment that is not a recognised monitoring system.
+- prtraceroute (×1): not an answer: A route-tracing diagnostic, not a monitoring system.
+- public domain capture tools (×1): not an answer: Page text, not software.
+- reliable secondary sources (×1): not an answer: Wikipedia page text, not software.
+- remstats (×1): **to the Inbox** (judge unsure) as remstats (heisenbug): I do not recognise a monitoring tool by this name.
+- scam warning (×1): not an answer: Page text, not software.
+- scholar (×1): not an answer: Refers to Google Scholar or a person, not a monitoring system.
+- skipole-monitor 1 (×1): **to the Inbox** (judge unsure) as skipole-monitor 1 (heisenbug): I do not recognise a monitoring tool by this name.
+- source (×1): not an answer: A generic word, not software.
+- talk page (×1): not an answer: Wikipedia page text, not software.
+- tcpdpriv (×1): not an answer: A trace-anonymisation tool, not a monitoring system.
+- tcpillust (×1): not an answer: Refers to the TCP/IP Illustrated book or similar, not a monitoring system.
+- tcpillust* (×1): not an answer: Refers to the TCP/IP Illustrated book or similar, not a monitoring system.
+- tcpspray (×1): not an answer: A packet-generation tool, not a monitoring system.
+- thrulay 2 (×1): not an answer: A throughput benchmark tool that does not monitor or alert.
+- traceroute servers (×1): not an answer: Describes a class of diagnostic endpoints, not a monitoring system.
+- trafshow (×1): **to the Inbox** as trafshow (race): A real Unix command-line tool that collects and displays per-connection network traffic metrics on a host.
+- uptime software (×1): not an answer: A generic descriptive phrase, not a named monitoring system.

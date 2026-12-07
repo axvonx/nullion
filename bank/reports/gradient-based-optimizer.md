@@ -125,3 +125,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (2): AdamaxW -> Adamax, NAdamW -> NAdam.
 - Rejected to design/inbox-rejected/gradient-based-optimizer.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 4/6; flagged (stayed in the Inbox): Noisy SGD (Optax's noisy_sgd is a gradient transform (SGD with injected gradient noise, Neelakantan et al.), but no source line or article shows it as a named kind; it's a library function symbol, not a recognized optimizer name. Unsure it counts.); ProximalGradientDescentOptimizer (This is the TF class-name symbol for proximal gradient descent, a framework API symbol; the kind itself is proximal gradient descent, which is a different entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): AdagradDA, AddSign, PowerSign, Proximal Adagrad.
+- Folded into an existing answer as an alias (2): FtrlOptimizer -> FTRL, GradientDescentOptimizer -> SGD.
+- Rejected to design/inbox-rejected/gradient-based-optimizer.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:30 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Noisy SGD (No source line; optax.noisy_sgd is a gradient transformation (adds noise), an API symbol rather than a widely named optimizer; from memory, unsure it is a named kind.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Optimistic Gradient Descent, DoWG, Mechanic, MoMo-Adam, DP-SGD, Schedule-Free SGD.
+- Folded into an existing answer as an alias (4): ProximalGradientDescentOptimizer -> proximal gradient descent, Centered RMSProp -> RMSProp, MomentumOptimizer -> SGD, Simplified AdEMAMix -> AdEMAMix.
+- Rejected to design/inbox-rejected/gradient-based-optimizer.md: 7.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

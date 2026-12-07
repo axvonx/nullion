@@ -1,0 +1,116 @@
+# Head-recall probe: fictional-hacker (Name a fictional hacker or programmer)
+
+Head (31 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 77% playable, bar 80%. All depths: 67 of 72 real probe answers are playable (93%); 4 only in the Inbox; 1 new ones added to the Inbox; 27 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- TV hackers: Wade Load, Cisco, Romero
+- anime and manga hackers: Kenji Koiso, Kazuma Ikezawa
+- book hackers: Lawrence Waterhouse, James Halliday, Mr. Slippery, Manuel O'Kelly Davis, Mikael Blomkvist
+- employed programmers: Dilbert, Michael Bolton, Lily Chan, Gordon Clark HCF, Wally
+- film hackers: Lex Murphy, Razor and Blade, Benjamin Engel, Lyle, Carl Arbogast
+- video-game hackers: Clara Lille, The Hacker, Sitara Dhawan, Josh Sauchak, T-Bone Grady, Horatio Carlin, Defalt, Rebecca Crane, Rebecca Lansing, Frank Pritchard, Dokkaebi, Charlie Cole
+
+## Inbox only (rejected in play until promoted)
+- Lex Murphy
+- Lawrence Waterhouse
+- James Halliday
+- Kenji Koiso
+
+## Judged
+- Razor and Blade (×1): not an answer: A pair of names, not a single known fictional hacker or programmer in the listed media.
+- Benjamin Engel (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Lyle (×1): not an answer: Too generic to identify a specific fictional hacker or programmer.
+- Carl Arbogast (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Wade Load (×1): not an answer: Not a recognised name; the closest real character, Wade Watts, is not defined by hacking.
+- Cisco (×1): not an answer: Cisco Ramon from The Flash is a tech-savvy engineer, not a character defined by hacking or coding.
+- Romero (×1): not an answer: Too generic, and the best-known Romero is a real game developer.
+- Mr. Slippery (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Manuel O'Kelly Davis (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Mikael Blomkvist (×1): not an answer: The Millennium series journalist is not defined by hacking; the hacker is Lisbeth Salander.
+- Clara Lille (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- The Hacker (×1): not an answer: A generic description, not a named character.
+- Sitara Dhawan (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Josh Sauchak (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- T-Bone Grady (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Horatio Carlin (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Defalt (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Rebecca Crane (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Rebecca Lansing (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Frank Pritchard (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Dokkaebi (×1): not an answer: A Korean folklore goblin, not a hacker or programmer character.
+- Charlie Cole (×1): not an answer: The Infamous protagonist is a superpowered character, not a hacker or programmer.
+- Kazuma Ikezawa (×1): not an answer: I can't identify a fictional hacker or programmer by this name.
+- Dilbert (×1): not an answer: Comic-strip character, outside the listed media, and an engineer rather than a character defined by coding.
+- Michael Bolton (×1): **to the Inbox** as Michael Bolton (race): The Office Space character is a Initech programmer, distinct from the real singer.
+- Lily Chan (×1): not an answer: No fictional or real hacker or programmer by this name that I can cite.
+- Gordon Clark HCF (×1): not an answer: No fictional or real hacker or programmer by this name that I can cite.
+- Wally (×1): not an answer: Too generic to identify a specific fictional hacker or programmer, and I cannot cite one.
+
+## Covered
+- Neo
+- Zero Cool
+- Acid Burn
+- David Lightman
+- Trinity
+- Kevin Flynn
+- Dennis Nedry
+- Lord Nikon
+- Cereal Killer
+- Phantom Phreak
+- The Plague
+- Angela Bennett
+- Stanley Jobson
+- Martin Bishop
+- Matt Farrell
+- Luther Stickell
+- Joey Pardella
+- Alan Bradley
+- Milo Hoffman
+- Nicholas Hathaway
+- Whistler
+- Elliot Alderson
+- Felicity Smoak
+- Penelope Garcia
+- Darlene Alderson
+- Frohike
+- Langly
+- Byers
+- Chloe O'Brian
+- Willow Rosenberg
+- Alec Hardison
+- Root
+- Timothy McGee
+- Cameron Howe
+- Gordon Clark
+- Mobley
+- Trenton
+- Jenny Calendar
+- Harold Finch
+- Lisbeth Salander
+- Hiro Protagonist
+- Case
+- Marcus Yallow
+- Randy Waterhouse
+- Bobby Newmark
+- Matthew Sobol
+- Aiden Pearce
+- Marcus Holloway
+- Wrench
+- Sombra
+- Otacon
+- Futaba Sakura
+- Lain Iwakura
+- Ed
+- Motoko Kusanagi
+- Itaru Hashida
+- Lucy
+- The Laughing Man
+- Jeremie Belpois
+- Gilfoyle
+- Richard Hendricks
+- Maurice Moss
+- Dinesh Chugtai
+- Roy Trenneman
+- Peter Gibbons
+- Samir Nagheenanajar
+- Jian-Yang

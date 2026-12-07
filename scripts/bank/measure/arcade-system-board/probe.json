@@ -1,30 +1,29 @@
 [
  {
+  "name": "Sega Model 2",
+  "aliases": [
+   "Model 2",
+   "Sega Model2",
+   "Model 2A"
+  ],
+  "sub_kind": "Sega boards",
+  "depth": "common"
+ },
+ {
   "name": "NAOMI",
   "aliases": [
    "Sega NAOMI",
+   "Naomi 1",
    "New Arcade Operation Machine Idea"
   ],
   "sub_kind": "Sega boards",
   "depth": "common"
  },
  {
-  "name": "Sega Model 2",
+  "name": "Sega System 16",
   "aliases": [
-   "Model 2",
-   "Model 2A",
-   "Model 2B",
-   "Model 2C"
-  ],
-  "sub_kind": "Sega boards",
-  "depth": "common"
- },
- {
-  "name": "System 16",
-  "aliases": [
-   "Sega System 16",
-   "System 16A",
-   "System 16B"
+   "System 16",
+   "System16"
   ],
   "sub_kind": "Sega boards",
   "depth": "common"
@@ -32,41 +31,44 @@
  {
   "name": "Sega Model 3",
   "aliases": [
-   "Model 3"
+   "Model 3",
+   "Sega Model3"
   ],
   "sub_kind": "Sega boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "Sega System 32",
   "aliases": [
    "System 32",
-   "System 32 Multi"
+   "System32"
   ],
   "sub_kind": "Sega boards",
-  "depth": "mid"
- },
- {
-  "name": "Sega System 18",
-  "aliases": [
-   "System 18"
-  ],
-  "sub_kind": "Sega boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "Sega Model 1",
   "aliases": [
-   "Model 1"
+   "Model 1",
+   "Sega Model1"
   ],
   "sub_kind": "Sega boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
-  "name": "Triforce",
+  "name": "NAOMI 2",
   "aliases": [
-   "Sega Triforce",
-   "Nintendo Triforce"
+   "Sega NAOMI 2",
+   "Naomi2"
+  ],
+  "sub_kind": "Sega boards",
+  "depth": "common"
+ },
+ {
+  "name": "Sega Triforce",
+  "aliases": [
+   "Triforce",
+   "Tri-Force"
   ],
   "sub_kind": "Sega boards",
   "depth": "mid"
@@ -80,38 +82,31 @@
   "depth": "mid"
  },
  {
-  "name": "NAOMI 2",
+  "name": "Sega System 18",
   "aliases": [
-   "Sega NAOMI 2",
-   "Naomi2"
+   "System 18",
+   "System18"
   ],
   "sub_kind": "Sega boards",
   "depth": "mid"
  },
  {
-  "name": "RingEdge",
+  "name": "Sega RingEdge",
   "aliases": [
-   "Sega RingEdge",
-   "RingEdge 2",
-   "Ring Edge"
+   "RingEdge",
+   "Ring Edge",
+   "RingEdge 2"
   ],
   "sub_kind": "Sega boards",
-  "depth": "deep"
- },
- {
-  "name": "Sega Chihiro",
-  "aliases": [
-   "Chihiro"
-  ],
-  "sub_kind": "Sega boards",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Sega ST-V",
   "aliases": [
    "ST-V",
-   "Titan Video",
-   "Sega Titan Video"
+   "STV",
+   "Sega Titan Video",
+   "Titan Video"
   ],
   "sub_kind": "Sega boards",
   "depth": "deep"
@@ -119,7 +114,26 @@
  {
   "name": "Sega System 24",
   "aliases": [
-   "System 24"
+   "System 24",
+   "System24"
+  ],
+  "sub_kind": "Sega boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Sega X Board",
+  "aliases": [
+   "X Board",
+   "X-Board"
+  ],
+  "sub_kind": "Sega boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Sega Y Board",
+  "aliases": [
+   "Y Board",
+   "Y-Board"
   ],
   "sub_kind": "Sega boards",
   "depth": "deep"
@@ -137,7 +151,8 @@
   "aliases": [
    "CPS2",
    "Capcom Play System 2",
-   "CP System II"
+   "CP System II",
+   "CPS 2"
   ],
   "sub_kind": "Capcom boards",
   "depth": "common"
@@ -148,37 +163,38 @@
    "CPS1",
    "Capcom Play System",
    "Capcom Play System 1",
-   "CP System"
+   "CPS 1"
   ],
   "sub_kind": "Capcom boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "CPS-3",
   "aliases": [
    "CPS3",
    "Capcom Play System 3",
-   "CP System III"
+   "CPS 3"
   ],
   "sub_kind": "Capcom boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
-  "name": "CPS Changer",
+  "name": "Capcom ZN-2",
   "aliases": [
-   "CP System Changer",
-   "CPS-Changer"
+   "ZN-2",
+   "ZN2",
+   "Sony ZN-2"
   ],
   "sub_kind": "Capcom boards",
   "depth": "deep"
  },
  {
-  "name": "Neo Geo",
+  "name": "Neo Geo MVS",
   "aliases": [
-   "Neo Geo MVS",
+   "Neo Geo",
+   "NeoGeo",
    "MVS",
    "Neo-Geo",
-   "NeoGeo",
    "Neo Geo Multi Video System"
   ],
   "sub_kind": "SNK boards",
@@ -188,32 +204,35 @@
   "name": "Hyper Neo Geo 64",
   "aliases": [
    "HNG64",
-   "Hyper NeoGeo 64",
-   "Hyper Neo-Geo 64"
+   "Hyper Neo-Geo 64",
+   "Hyper 64"
   ],
   "sub_kind": "SNK boards",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Namco System 22",
   "aliases": [
-   "System 22"
+   "System 22",
+   "System22"
   ],
   "sub_kind": "Namco boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "Namco System 12",
   "aliases": [
-   "System 12"
+   "System 12",
+   "System12"
   ],
   "sub_kind": "Namco boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
-  "name": "Namco System 11",
+  "name": "Namco System 10",
   "aliases": [
-   "System 11"
+   "System 10",
+   "System10"
   ],
   "sub_kind": "Namco boards",
   "depth": "mid"
@@ -221,7 +240,26 @@
  {
   "name": "Namco System 246",
   "aliases": [
-   "System 246"
+   "System 246",
+   "System246"
+  ],
+  "sub_kind": "Namco boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Namco System 256",
+  "aliases": [
+   "System 256",
+   "System256"
+  ],
+  "sub_kind": "Namco boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Namco System 1",
+  "aliases": [
+   "System 1 Namco",
+   "Namco System1"
   ],
   "sub_kind": "Namco boards",
   "depth": "mid"
@@ -230,32 +268,7 @@
   "name": "Namco NA-1",
   "aliases": [
    "NA-1",
-   "NA1",
-   "Namco NA1"
-  ],
-  "sub_kind": "Namco boards",
-  "depth": "deep"
- },
- {
-  "name": "Namco System 1",
-  "aliases": [
-   "System 1"
-  ],
-  "sub_kind": "Namco boards",
-  "depth": "deep"
- },
- {
-  "name": "Namco System 10",
-  "aliases": [
-   "System 10"
-  ],
-  "sub_kind": "Namco boards",
-  "depth": "deep"
- },
- {
-  "name": "Namco System 256",
-  "aliases": [
-   "System 256"
+   "NA1"
   ],
   "sub_kind": "Namco boards",
   "depth": "deep"
@@ -263,38 +276,39 @@
  {
   "name": "Namco System 21",
   "aliases": [
-   "System 21"
+   "System 21",
+   "System21"
   ],
   "sub_kind": "Namco boards",
   "depth": "deep"
  },
  {
-  "name": "Namco System 23",
+  "name": "Namco Super System 22",
   "aliases": [
-   "System 23",
-   "Super System 23"
+   "Super System 22",
+   "Super System22"
   ],
   "sub_kind": "Namco boards",
   "depth": "deep"
  },
  {
-  "name": "Taito F3",
+  "name": "Namco System 2",
   "aliases": [
+   "System 2 Namco",
+   "Namco System2"
+  ],
+  "sub_kind": "Namco boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Taito F3 System",
+  "aliases": [
+   "Taito F3",
    "F3 System",
-   "Taito F3 System",
    "F3"
   ],
   "sub_kind": "Taito boards",
-  "depth": "mid"
- },
- {
-  "name": "Taito Type X",
-  "aliases": [
-   "Type X",
-   "TypeX"
-  ],
-  "sub_kind": "Taito boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "Taito F2 System",
@@ -303,16 +317,27 @@
    "F2 System"
   ],
   "sub_kind": "Taito boards",
-  "depth": "deep"
+  "depth": "mid"
+ },
+ {
+  "name": "Taito Type X",
+  "aliases": [
+   "Type X",
+   "Type-X",
+   "TypeX"
+  ],
+  "sub_kind": "Taito boards",
+  "depth": "mid"
  },
  {
   "name": "Taito Type X2",
   "aliases": [
    "Type X2",
+   "Type-X2",
    "TypeX2"
   ],
   "sub_kind": "Taito boards",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Taito Wolf System",
@@ -333,6 +358,24 @@
   "depth": "deep"
  },
  {
+  "name": "Taito B System",
+  "aliases": [
+   "B System",
+   "Taito B"
+  ],
+  "sub_kind": "Taito boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Taito L System",
+  "aliases": [
+   "L System",
+   "Taito L"
+  ],
+  "sub_kind": "Taito boards",
+  "depth": "deep"
+ },
+ {
   "name": "Konami GX",
   "aliases": [
    "GX System",
@@ -342,9 +385,27 @@
   "depth": "mid"
  },
  {
+  "name": "Irem M72",
+  "aliases": [
+   "M72",
+   "M-72"
+  ],
+  "sub_kind": "Konami, Irem, Midway and Atari boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Irem M92",
+  "aliases": [
+   "M92",
+   "M-92"
+  ],
+  "sub_kind": "Konami, Irem, Midway and Atari boards",
+  "depth": "mid"
+ },
+ {
   "name": "Atari System 1",
   "aliases": [
-   "System 1 Atari"
+   "Atari System1"
   ],
   "sub_kind": "Konami, Irem, Midway and Atari boards",
   "depth": "mid"
@@ -356,30 +417,39 @@
    "Y Unit"
   ],
   "sub_kind": "Konami, Irem, Midway and Atari boards",
-  "depth": "mid"
- },
- {
-  "name": "Irem M72",
-  "aliases": [
-   "M72",
-   "Irem M-72"
-  ],
-  "sub_kind": "Konami, Irem, Midway and Atari boards",
-  "depth": "deep"
- },
- {
-  "name": "Irem M92",
-  "aliases": [
-   "M92",
-   "Irem M-92"
-  ],
-  "sub_kind": "Konami, Irem, Midway and Atari boards",
   "depth": "deep"
  },
  {
   "name": "Atari System 2",
   "aliases": [
-   "System 2 Atari"
+   "Atari System2"
+  ],
+  "sub_kind": "Konami, Irem, Midway and Atari boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Irem M107",
+  "aliases": [
+   "M107",
+   "M-107"
+  ],
+  "sub_kind": "Konami, Irem, Midway and Atari boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Konami Hornet",
+  "aliases": [
+   "Hornet",
+   "Konami Hornet System"
+  ],
+  "sub_kind": "Konami, Irem, Midway and Atari boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Konami Viper",
+  "aliases": [
+   "Viper",
+   "Konami M2 Viper"
   ],
   "sub_kind": "Konami, Irem, Midway and Atari boards",
   "depth": "deep"
@@ -394,23 +464,33 @@
   "depth": "deep"
  },
  {
+  "name": "Midway Seattle",
+  "aliases": [
+   "Seattle hardware",
+   "Midway Seattle Hardware"
+  ],
+  "sub_kind": "Konami, Irem, Midway and Atari boards",
+  "depth": "deep"
+ },
+ {
   "name": "PlayChoice-10",
   "aliases": [
    "PlayChoice 10",
-   "PC-10",
-   "PlayChoice10"
+   "PlayChoice10",
+   "PC10",
+   "PC-10"
   ],
   "sub_kind": "Nintendo boards",
-  "depth": "mid"
+  "depth": "common"
  },
  {
   "name": "VS. System",
   "aliases": [
-   "Vs. System",
+   "Nintendo VS. System",
    "VS System",
-   "Nintendo VS System",
-   "Vs. Unisystem",
-   "VS UniSystem"
+   "Vs. UniSystem",
+   "Nintendo Vs.",
+   "Vs. Dual System"
   ],
   "sub_kind": "Nintendo boards",
   "depth": "mid"
@@ -430,8 +510,33 @@
    "ZN-1",
    "ZN1",
    "Capcom ZN-1",
-   "Sony ZN1",
-   "Sony ZiNc"
+   "Sony ZN"
+  ],
+  "sub_kind": "Console-chipset and PC-based arcade platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Sega Chihiro",
+  "aliases": [
+   "Chihiro"
+  ],
+  "sub_kind": "Console-chipset and PC-based arcade platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Namco System 11",
+  "aliases": [
+   "System 11",
+   "System11"
+  ],
+  "sub_kind": "Console-chipset and PC-based arcade platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "Namco System ES1",
+  "aliases": [
+   "System ES1",
+   "ES1"
   ],
   "sub_kind": "Console-chipset and PC-based arcade platforms",
   "depth": "deep"
@@ -440,16 +545,17 @@
   "name": "Konami System 573",
   "aliases": [
    "System 573",
+   "Bemani System 573",
    "Konami 573"
   ],
   "sub_kind": "Console-chipset and PC-based arcade platforms",
   "depth": "deep"
  },
  {
-  "name": "Namco System ES1",
+  "name": "Konami GV System",
   "aliases": [
-   "System ES1",
-   "ES1"
+   "Konami GV",
+   "GV System"
   ],
   "sub_kind": "Console-chipset and PC-based arcade platforms",
   "depth": "deep"

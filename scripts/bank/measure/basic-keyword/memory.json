@@ -1,0 +1,533 @@
+{
+ "subkinds": [
+  {
+   "name": "statements and control flow",
+   "answers": [
+    {
+     "name": "PRINT",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "GOTO",
+     "aliases": [
+      "GO TO"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "IF",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "FOR",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "LET",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "NEXT",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "GOSUB",
+     "aliases": [
+      "GO SUB"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "INPUT",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "REM",
+     "aliases": [
+      "REMARK"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "DIM",
+     "aliases": [
+      "DIMENSION"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "END",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "DATA",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "READ",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "WHILE",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "STOP",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "RESTORE",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "WEND",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "DEF FN",
+     "aliases": [
+      "DEF",
+      "DEFFN"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SWAP",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "RANDOMIZE",
+     "aliases": [
+      "RANDOMISE"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_BASIC_keywords",
+     "why": "keyword list with statements by dialect"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:BASIC programming language family",
+     "why": "BASIC dialect articles"
+    }
+   ]
+  },
+  {
+   "name": "clause words",
+   "answers": [
+    {
+     "name": "THEN",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "ELSE",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "TO",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "STEP",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "AND",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "OR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "NOT",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "XOR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "MOD",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "EQV",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_BASIC_keywords",
+     "why": "includes operators and clause words"
+    }
+   ]
+  },
+  {
+   "name": "immediate-mode commands",
+   "answers": [
+    {
+     "name": "RUN",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "LIST",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "NEW",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "LOAD",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "SAVE",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "CONT",
+     "aliases": [
+      "CONTINUE"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RENUM",
+     "aliases": [
+      "RENUMBER"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TRON",
+     "aliases": [
+      "TROFF"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_BASIC_keywords",
+     "why": "commands section"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:BASIC interpreters",
+     "why": "interpreters with command sets"
+    }
+   ]
+  },
+  {
+   "name": "built-in functions",
+   "answers": [
+    {
+     "name": "LEN",
+     "aliases": [
+      "LENGTH"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "RND",
+     "aliases": [
+      "RANDOM"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "CHR$",
+     "aliases": [
+      "CHR"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "LEFT$",
+     "aliases": [
+      "LEFT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "MID$",
+     "aliases": [
+      "MID"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RIGHT$",
+     "aliases": [
+      "RIGHT"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "INT",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "ASC",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "VAL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "INSTR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SGN",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ATN",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_BASIC_keywords",
+     "why": "function lists by dialect"
+    }
+   ]
+  },
+  {
+   "name": "machine and memory access",
+   "answers": [
+    {
+     "name": "POKE",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "PEEK",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "SYS",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "USR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BLOAD",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BSAVE",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "WAIT",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "VARPTR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "DEF SEG",
+     "aliases": [
+      "DEFSEG"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_BASIC_keywords",
+     "why": "memory and machine words"
+    }
+   ]
+  },
+  {
+   "name": "screen, sound and graphics words",
+   "answers": [
+    {
+     "name": "SCREEN",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "CLS",
+     "aliases": [
+      "CLEAR SCREEN"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LOCATE",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "COLOR",
+     "aliases": [
+      "COLOUR"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PLOT",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SOUND",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "BEEP",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "HGR",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "HPLOT",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "PSET",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "GCOL",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "VDU",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_BASIC_keywords",
+     "why": "graphics and sound words"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:BASIC programming language family",
+     "why": "dialect articles with command lists"
+    }
+   ]
+  },
+  {
+   "name": "QBasic structure words",
+   "answers": [
+    {
+     "name": "SUB",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "DO",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "LOOP",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "FUNCTION",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "SELECT CASE",
+     "aliases": [
+      "SELECT"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DECLARE",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_BASIC_keywords",
+     "why": "QBasic keywords included"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:BASIC programming language family",
+     "why": "QBasic family articles"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

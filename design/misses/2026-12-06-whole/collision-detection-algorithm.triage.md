@@ -1,0 +1,121 @@
+# Missed-guess triage: collision-detection-algorithm.md (2026-12-06)
+
+## collision-detection-algorithm · Name a collision detection algorithm
+
+- Actions per minute (×1): not an answer: A gaming metric, not a collision detection algorithm.
+- Advance and secure (×1): not an answer: A game mode, not a collision detection algorithm.
+- Artificial Intelligence (×1): not an answer: A broad field, not a collision detection algorithm.
+- Axis-Align Bounding Boxes (×1): **to the Inbox** as Axis-Aligned Bounding Box (npe): The AABB overlap test is a named, common method for testing intersection between boxes, a standard collision check for polygonal shapes.
+- Bentley–Ottmann algorithm (×1): not an answer: It finds all intersections among a set of line segments, not intersections between two convex or polygonal shapes or meshes.
+- Boolean operations on polygons (×1): not an answer: A category of polygon clipping operations, not a named collision detection algorithm.
+- Bounding boxes and their usage (×1): not an answer: A general technique description, not a named algorithm.
+- Capture the flag (×1): not an answer: A game mode, not a collision detection algorithm.
+- Capture the flag Advance and secure (×1): not an answer: A game mode phrase, not a collision detection algorithm.
+- Carrier-sense multiple access with collision detection (×1): not an answer: A networking protocol, unrelated to geometric collision detection.
+- Centroidal Voronoi tessellation (×1): not an answer: A tessellation method, not a collision detection algorithm.
+- Character class Healer (×1): not an answer: A game role, not a collision detection algorithm.
+- Character creation (×1): not an answer: A game feature, not a collision detection algorithm.
+- Chazelle polyhedron (×1): not an answer: A specific non-convex polyhedron from geometry, not an algorithm.
+- Cheating Wallhacking (×1): not an answer: A cheating practice, not a collision detection algorithm.
+- Closest pair of points problem (×1): not an answer: Finds distances among a set of points, not between two convex or polygonal shapes.
+- Collision detection (×1): not an answer: The general problem, not a named algorithm.
+- Collision detection in CSS animations (×1): not an answer: A web animation technique, not a named collision detection algorithm.
+- Collision response (×1): not an answer: Handles what happens after a collision, not detection.
+- Computer graphics algorithms (×1): not an answer: A broad category, not a named algorithm.
+- Damage over time (×1): not an answer: A game mechanic, not a collision detection algorithm.
+- Damage per second (×1): not an answer: A game metric, not a collision detection algorithm.
+- Deathmatch Gun Game (×1): not an answer: A game mode, not a collision detection algorithm.
+- Delaunay tessellation field estimator (×1): not an answer: A density estimation method, not a collision detection algorithm.
+- Destructible environment (×1): not an answer: A game design feature, not a collision detection algorithm.
+- Difficulty level (×1): not an answer: A game-design concept, not an algorithm.
+- Dynamic difficulty (×1): not an answer: A game-design concept, not an algorithm.
+- Experience point (×1): not an answer: A game mechanic, not an algorithm.
+- Fixed-radius near neighbors (×1): not an answer: A point-proximity search problem, not an intersection test between shapes or meshes.
+- Geographic information systems (×1): not an answer: A category of software systems, not an algorithm.
+- Gilbert-Johnson-Keerthi distance algorithm (×1): **to the Inbox** as Gilbert–Johnson–Keerthi distance algorithm (leak): GJK computes the distance and intersection between convex shapes, a named algorithm in collision detection.
+- Gilbert–Johnson–Keerthi distance algorithm (×1): already added to the Inbox earlier in this run: GJK computes the distance and intersection between convex shapes, a named algorithm in collision detection.
+- Gilbert–Pollak conjecture (×1): not an answer: A conjecture about Steiner minimal trees, unrelated to collision.
+- Godot Physics Collision (×1): not an answer: A physics module within an engine, not a named algorithm.
+- Gradient pattern analysis (×1): not an answer: A generic image-analysis term, not a collision algorithm.
+- Greedy geometric spanner (×1): not an answer: A graph-construction algorithm, not a collision test.
+- How to Avoid a Collision (×1): not an answer: A phrase, not a named algorithm.
+- Instance dungeon (×1): not an answer: A game-design term, not an algorithm.
+- Katchalski-Katzir algorithm (×1): not an answer: A molecular shape-matching method for docking, not a polygon or mesh intersection test.
+- King of the hill (×1): not an answer: A game mode, not an algorithm.
+- Kingmaker scenario (×1): not an answer: A game-theory term, not an algorithm.
+- Kiting Crowd control (×1): not an answer: A gameplay tactic, not an algorithm.
+- Last man standing (×1): not an answer: A game mode, not an algorithm.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance boilerplate, not an answer.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not an answer.
+- Line-cylinder intersection (×1): not an answer: A descriptive geometric test, not a named algorithm for convex polygonal shapes or meshes.
+- Line–sphere intersection (×1): not an answer: A descriptive geometric test, not a named algorithm for convex polygonal shapes or meshes.
+- List of numerical computational geometry topics (×1): not an answer: A Wikipedia list title, not an algorithm.
+- Lubachevsky–Stillinger algorithm (×1): not an answer: A sphere-packing simulation method, not a collision test.
+- Midpoint circle algorithm (×1): not an answer: A circle rasterization algorithm, not a collision test.
+- Mini-map Automap (×1): not an answer: A game HUD feature, not a collision algorithm.
+- Minimum bounding box algorithms (×1): not an answer: A generic category of geometric computations, not a specific named collision algorithm.
+- Minimum bounding rectangle (×1): not an answer: A geometric concept, not a named intersection or distance test.
+- Minimum-diameter spanning tree (×1): not an answer: A graph problem with no connection to shape collision.
+- Monster infighting (×1): not an answer: A game AI behaviour, not a collision algorithm.
+- Multiplayer Hotseat (×1): not an answer: A game mode, not a collision algorithm.
+- Multiple line segment intersection (×1): not an answer: A descriptive problem name rather than a named algorithm (the known algorithm is Bentley–Ottmann).
+- Möller–Trumbore intersection algorithm (×1): **to the Inbox** as Möller–Trumbore intersection algorithm (leak): A named ray–triangle intersection test used for polygonal meshes in collision and ray casting.
+- Non-player character (×1): not an answer: A game entity concept, not a collision algorithm.
+- Non-player character Artificial Intelligence (×1): not an answer: A game AI topic, not a collision algorithm.
+- Nonlinear gameplay (×1): not an answer: A game design term, not a collision algorithm.
+- Open Dynamics Engine (×1): not an answer: A physics engine library that includes collision detection, not a named algorithm.
+- Oriented Bounding Boxes (×1): **to the Inbox** as Oriented bounding box (npe): The OBB overlap test (and OBB-tree method) is a named technique for detecting intersections between polygonal meshes.
+- Persistent world (×1): not an answer: A game design concept, not a collision algorithm.
+- Planar straight-line graph (×1): not an answer: A geometric graph structure, not a collision algorithm.
+- Plane–plane intersection (×1): not an answer: A basic geometric computation, not a named collision algorithm for convex or polygonal shapes.
+- Player character (×1): not an answer: A game concept, not a collision algorithm.
+- Point of no return (×1): not an answer: A game design term, not a collision algorithm.
+- Probability of kill (×1): not an answer: A game combat metric, not a collision algorithm.
+- Progressive-iterative approximation method (×1): not an answer: A curve and surface fitting method, not a collision algorithm.
+- Q_COLLIDE (×1): not an answer: No known collision algorithm by this name.
+- Quick time event (×1): not an answer: A game input mechanic, not a collision algorithm.
+- Ramer–Douglas–Peucker algorithm (×1): not an answer: A polyline simplification algorithm, not a collision test.
+- Random encounter (×1): not an answer: A game design mechanic, not a collision algorithm.
+- Rectilinear Steiner tree (×1): not an answer: A network optimisation problem, not a collision algorithm.
+- Researchers in geometric algorithms (×1): not an answer: A phrase about people, not a named algorithm.
+- SODA'98 (×1): not an answer: A conference, not an algorithm.
+- Saved game Quicksaving (×1): not an answer: A gameplay feature, not an algorithm.
+- Sequence breaking (×1): not an answer: A speedrunning term, not an algorithm.
+- Six degrees of freedom (×1): not an answer: A concept describing pose, not an algorithm.
+- Spawning Spawn point (×1): not an answer: A game-design term, not an algorithm.
+- Strafing bunny hop (×1): not an answer: A movement technique, not an algorithm.
+- Surface-to-surface intersection problem (×1): not an answer: A general problem in CAD, not a named algorithm for convex or polygonal shapes.
+- This list may not reflect recent changes (×1): not an answer: A Wikipedia boilerplate notice, not an algorithm.
+- Time trial Time attack (×1): not an answer: A game mode, not an algorithm.
+- Timekeeping Real-time (×1): not an answer: A timing concept, not an algorithm.
+- Tool-assisted speedrun (×1): not an answer: A speedrunning category, not an algorithm.
+- Unity 3D Collision (×1): not an answer: A product feature of an engine, not a named algorithm.
+- Vertex enumeration problem (×1): not an answer: A computational geometry problem, not a collision algorithm.
+- Virtual economy Gold sink (×1): not an answer: A game-economy concept, not an algorithm.
+- Visvalingam–Whyatt algorithm (×1): not an answer: A line-simplification algorithm, not a collision test.
+- Warp Fast travel (×1): not an answer: A game mechanic, not an algorithm.
+- Weighted Voronoi diagram (×1): not an answer: A spatial partition structure, not a collision algorithm.
+- Wolfram Demonstrations Project (×1): not an answer: An online project, not an algorithm.
+- a posteriori (×1): not an answer: A Latin phrase, not an algorithm.
+- a priori (×1): not an answer: A Latin phrase, not an algorithm.
+- adding citations to reliable sources (×1): not an answer: A Wikipedia editing guideline, not an algorithm.
+- axis-aligned bounding boxes (×1): **to the Inbox** as Axis-aligned bounding box (AABB) overlap test (off-by-one): The AABB overlap test is a standard named method for quickly checking intersection between shapes.
+- bottomless pit (×1): not an answer: A level-design hazard, not an algorithm.
+- bounding volume (×1): not an answer: A generic concept, not a named algorithm.
+- bunny hop (×1): not an answer: A movement trick, not a collision detection algorithm.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not an algorithm.
+- data structure (×1): not an answer: A generic category, not a named algorithm.
+- fighting game (×1): not an answer: A game genre, not an algorithm.
+- game design (×1): not an answer: A discipline, not an algorithm.
+- game mechanics (×1): not an answer: A general game-design concept, not an algorithm.
+- game studies (×1): not an answer: An academic field, not an algorithm.
+- guide to writing better articles (×1): not an answer: A Wikipedia essay title, not an algorithm.
+- help improve it (×1): not an answer: A Wikipedia prompt phrase, not an algorithm.
+- improve it (×1): not an answer: A Wikipedia prompt phrase, not an algorithm.
+- make it understandable to non-experts (×1): not an answer: A Wikipedia maintenance tag, not an algorithm.
+- roll back (×1): not an answer: A version-control or undo action, not a collision algorithm.
+- root finder (×1): not an answer: A numerical method for zeros of functions, not collision detection.
+- scene graph (×1): not an answer: A scene-organization data structure, not a collision algorithm.
+- separating planes theorem (×1): the model's name 'Separating Axis Theorem' is already in the bank: A near-miss name for the Separating Axis Theorem (SAT), a standard convex-polygon collision test.
+- talk page (×1): not an answer: A Wikipedia discussion page, not an algorithm.
+- video games (×1): not an answer: A broad medium, not an algorithm.

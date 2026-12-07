@@ -1,0 +1,75 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## elf-section · Name an ELF section
+- Anubis · ×1
+- CELPHASE · ×1
+- Don't click me · ×1
+- Dynamic Section · ×1
+- Hash Table · ×1
+- Initialization and Termination Routines · ×1
+- Move Section · ×1
+- Name · ×1
+- Next · ×1
+- Note Section · ×1
+- Previous · ×1
+- Program Header · ×1
+- Program Header Name Section · ×1
+- Relocation · ×1
+- SHF_ALLOC · ×1
+- SHF_EXECINSTR · ×1
+- SHF_MASKOS · ×1
+- SHF_MASKPROC · ×1
+- SHF_WRITE · ×1
+- SHN_ABS · ×1
+- SHN_COMMON · ×1
+- SHN_HIOS · ×1
+- SHN_HIPROC · ×1
+- SHN_HIRESERVE · ×1
+- SHN_LOOS · ×1
+- SHN_LOPROC · ×1
+- SHN_LORESERVE · ×1
+- SHN_UNDEF · ×1
+- SHT_DYNAMIC · ×1
+- SHT_DYNSYM · ×1
+- SHT_HASH · ×1
+- SHT_HIOS · ×1
+- SHT_HIPROC · ×1
+- SHT_HIUSER · ×1
+- SHT_LOOS · ×1
+- SHT_LOPROC · ×1
+- SHT_LOUSER · ×1
+- SHT_NOBITS · ×1
+- SHT_NOTE · ×1
+- SHT_NULL · ×1
+- SHT_PROGBITS · ×1
+- SHT_REL · ×1
+- SHT_REL SHT_RELA · ×1
+- SHT_RELA · ×1
+- SHT_SHLIB · ×1
+- SHT_STRTAB · ×1
+- SHT_SYMTAB · ×1
+- SHT_SYMTAB SHT_DYNSYM · ×1
+- SUNW_ancillary · ×1
+- SUNW_ancillary_strtab · ×1
+- SUNW_bss · ×1
+- SUNW_cap · ×1
+- SUNW_capchain · ×1
+- SUNW_capinfo · ×1
+- SUNW_ctf · ×1
+- SUNW_dynsymnsort · ×1
+- SUNW_dynsymsort · ×1
+- SUNW_dyntlssort · ×1
+- SUNW_heap · ×1
+- SUNW_ldynsym · ×1
+- SUNW_move · ×1
+- SUNW_phname · ×1
+- SUNW_reloc · ×1
+- SUNW_syminfo · ×1
+- SUNW_symtabnsort · ×1
+- SUNW_symtabsort · ×1
+- SUNW_symtlssort · ×1
+- SUNW_version · ×1
+- Techaro · ×1
+- rel name · ×1
+- rela name · ×1
+

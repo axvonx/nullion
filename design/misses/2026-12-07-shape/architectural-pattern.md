@@ -1,0 +1,222 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## architectural-pattern · Name an architectural pattern
+- 10.1109/EDOC.2006.54 · ×1
+- 10.1109/MS.2003.1231144 · ×1
+- 10.1109/MS.2005.26 · ×1
+- 2003ISoft..20e..11F · ×1
+- 2005ISoft..22b..28G · ×1
+- 3rd party registration · ×1
+- 4+1 architectural view model · ×1
+- AI agent orchestration patterns · ×1
+- ASD · ×1
+- ATAM · ×1
+- ATDD · ×1
+- About · ×1
+- Adopt · ×1
+- Agile · ×1
+- Ambassador · ×1
+- Antipatterns for cloud applications · ×1
+- Articles · ×1
+- Asynchronous Request-Reply · ×1
+- BDD · ×1
+- Batch request · ×1
+- Bibcode · ×1
+- Blog · ×1
+- Bulkhead · ×1
+- C# · ×1
+- C++ · ×1
+- C4 Model · ×1
+- C4 model · ×1
+- CCO · ×1
+- CD · ×1
+- CI · ×1
+- CI/CD · ×1
+- CMMI · ×1
+- CPU · ×1
+- Cache-Aside · ×1
+- Carnegie Mellon · ×1
+- Choreography · ×1
+- Circuit Breaker · ×1
+- Commons · ×1
+- Compensating Transaction · ×1
+- Component versioning is simple · ×1
+- Compute Resource Consolidation · ×1
+- Contribute · ×1
+- Conway's Law · ×1
+- DAD · ×1
+- DDD · ×1
+- DSDM · ×1
+- Dark · ×1
+- Data model · ×1
+- Data modeling · ×1
+- David Garlan · ×1
+- David Parnas · ×1
+- Design · ×1
+- Design patterns to support the Cost Optimization pillar · ×1
+- Design patterns to support the Operational Excellence pillar · ×1
+- Design patterns to support the Performance Efficiency pillar · ×1
+- Design patterns to support the Reliability pillar · ×1
+- Design patterns to support the Security pillar · ×1
+- DevOps · ×1
+- ER model · ×1
+- EUP · ×1
+- Edsger Dijkstra · ×1
+- Executable UML · ×1
+- External Configuration Store · ×1
+- FDD · ×1
+- Fields · ×1
+- Formal methods · ×1
+- Fred Brooks · ×1
+- Function model · ×1
+- GND · ×1
+- GUI builder · ×1
+- Gatekeeper · ×1
+- Geode · ×1
+- Health Endpoint Monitoring · ×1
+- IDE · ×1
+- IDEF · ×1
+- IEEE 1471 · ×1
+- IEEE Software · ×1
+- IEEE standards · ×1
+- IID · ×1
+- IREB · ×1
+- ISBN · ×1
+- ISO 9001 · ×1
+- ISO/IEC 12207 · ×1
+- ISO/IEC 15288 · ×1
+- ISO/IEC 25010 · ×1
+- ISO/IEC/IEEE 42010:2011 · ×1
+- ITIL · ×1
+- Israel · ×1
+- Iterative model · ×1
+- Java · ×1
+- Kanban · ×1
+- Kramer · ×1
+- Last updated on 2026-06-03 · ×1
+- LeSS · ×1
+- Lean SD · ×1
+- Light · ×1
+- MDE · ×1
+- MSF · ×1
+- Mary Shaw · ×1
+- Melvin Conway · ×1
+- Messaging · ×1
+- Models · ×1
+- O'Reilly Media · ×1
+- OMG · ×1
+- Object model · ×1
+- Observability implementation can be delayed · ×1
+- Other · ×1
+- PMBOK · ×1
+- PP · ×1
+- PSP · ×1
+- Pattern · ×1
+- Patterns · ×1
+- Perl · ×1
+- Presentations · ×1
+- Privacy · ×1
+- Prototype model · ×1
+- Publisher-Subscriber · ×1
+- Python · ×1
+- Quarantine · ×1
+- Queue-Based Load Leveling · ×1
+- RAD · ×1
+- RUP · ×1
+- Rate limiting · ×1
+- Refactoring · ×1
+- Related fields · ×1
+- Retry · ×1
+- Risk management · ×1
+- Roy Fielding · ×1
+- Rust · ×1
+- S2CID · ×1
+- SAFe · ×1
+- SBE · ×1
+- SDLC · ×1
+- SEMAT · ×1
+- SPICE · ×1
+- SWEBOK · ×1
+- Saga · ×1
+- Saga pattern · ×1
+- Scheduler Agent Supervisor · ×1
+- Scrum · ×1
+- Sharding · ×1
+- Sidecar · ×1
+- Software design · ×1
+- Software system · ×1
+- SoftwareArchitecturePortal.org · ×1
+- SoftwareArchitectures.com · ×1
+- Spiral · ×1
+- Spiral model · ×1
+- SysML · ×1
+- System design · ×1
+- Systems design · ×1
+- Systems model · ×1
+- TDD · ×1
+- TOGAF · ×1
+- TSP · ×1
+- Testing · ×1
+- There's one administrator · ×1
+- Throttling · ×1
+- Tools · ×1
+- Trademarks · ×1
+- UML · ×1
+- UML modeling · ×1
+- UP · ×1
+- USL · ×1
+- User experience · ×1
+- V model · ×1
+- V-model · ×1
+- View model · ×1
+- Waterfall model · ×1
+- Wayback Machine · ×1
+- XP · ×1
+- Yale LUX · ×1
+- abstraction · ×1
+- agile software development · ×1
+- arXiv · ×1
+- architectural characteristics · ×1
+- architectural design decisions · ×1
+- architecture description languages · ×1
+- architecture documentation · ×1
+- architecture pattern · ×1
+- budget overruns · ×1
+- bus · ×1
+- changing directories · ×1
+- comprehensive workshops · ×1
+- consulting engagements · ×1
+- cost reduction · ×1
+- data structures · ×1
+- dead link · ×1
+- design · ×1
+- design patterns · ×1
+- distributed architecture · ×1
+- doi · ×1
+- fallacies of distributed computing · ×1
+- formal methods · ×1
+- ilities · ×1
+- memory · ×1
+- mergers and acquisitions · ×1
+- microservices google group · ×1
+- non functional requirements · ×1
+- non-functional requirements · ×1
+- pattern · ×1
+- pattern language · ×1
+- premium.microservices.io · ×1
+- problem space · ×1
+- signing in · ×1
+- software application design · ×1
+- software architecture definitions · ×1
+- software design · ×1
+- software design patterns · ×1
+- software engineering · ×1
+- software system · ×1
+- solution space · ×1
+- systems · ×1
+- the design of the software · ×1
+- the original · ×1
+- this form · ×1
+- training workshops · ×1
+- two hour · ×1
+

@@ -1,0 +1,673 @@
+# Missed-guess triage: clustering-algorithm.md (2026-12-06)
+
+## clustering-algorithm · Name a clustering algorithm
+
+- 1- & 2-tails (×1): not an answer: Statistical hypothesis-test terminology, not a clustering algorithm.
+- 1-way (×1): not an answer: Not a named clustering algorithm.
+- 15.ai (×1): not an answer: A text-to-speech web tool, not a clustering algorithm.
+- 2-way (×1): not an answer: Not a named clustering algorithm.
+- 2.1. Gaussian mixture models (×1): the model's name 'Gaussian mixture model' is already in the bank: Probabilistic clustering method (GMM), with the leading section number from the scikit-learn docs.
+- 2.3.2.2. Mini Batch K-Means (×1): the model's name 'Mini-batch K-means' is already in the bank: Scalable variant of K-means clustering, with the scikit-learn section number included.
+- 2.3.3. Affinity Propagation (×1): the model's name 'Affinity Propagation' is already in the bank: Message-passing clustering algorithm, with the scikit-learn section number included.
+- 2.3.4. Mean Shift (×1): the model's name 'Mean Shift' is already in the bank: Mode-seeking clustering algorithm, with the scikit-learn section number included.
+- 2.3.5. Spectral clustering (×1): the model's name 'Spectral clustering' is already in the bank: Graph-Laplacian-based clustering method, with the scikit-learn section number included.
+- 2.3.5.2. Spectral Clustering Graphs (×1): not an answer: A subsection heading of spectral clustering, not a distinct named algorithm.
+- 2.3.6. Hierarchical clustering (×1): the model's name 'Hierarchical clustering' is already in the bank: Family of clustering algorithms building nested groups, with the scikit-learn section number included.
+- 2.3.6.5. Bisecting K-Means (×1): the model's name 'Bisecting K-means' is already in the bank: Divisive hierarchical variant of K-means, with the scikit-learn section number included.
+- 2.3.8. HDBSCAN 2.3.8.1. Mutual Reachability Graph (×1): not an answer: Combines HDBSCAN with a subsection heading, so it is not a single named algorithm.
+- 2.3.8.2. Hierarchical Clustering (×1): the model's name 'Hierarchical clustering' is already in the bank: Names hierarchical clustering, as used in the HDBSCAN section of the scikit-learn docs.
+- AI Cold War (×1): not an answer: A geopolitical rivalry term, not a clustering algorithm.
+- AI agent (×1): not an answer: A general AI concept, not a clustering algorithm.
+- AI bubble (×1): not an answer: An economic term, not a clustering algorithm.
+- AI data center (×1): not an answer: Infrastructure, not a clustering algorithm.
+- AI effect (×1): not an answer: A concept about how AI achievements are perceived, not a clustering algorithm.
+- AI in government (×1): not an answer: A policy topic, not a clustering algorithm.
+- AI infrastructure (×1): not an answer: A general technology concept, not a clustering algorithm.
+- AI literacy (×1): not an answer: An education concept, not a clustering algorithm.
+- AI safety (×1): not an answer: A research field, not a clustering algorithm.
+- AI takeover (×1): not an answer: A speculative scenario, not a clustering algorithm.
+- AI warfare (×1): not an answer: A military topic, not a clustering algorithm.
+- AI winter (×1): not an answer: A period of reduced AI funding and interest, not a clustering algorithm.
+- AIC (×1): not an answer: Akaike information criterion is a model-selection score, not a clustering method.
+- ARIMA model (×1): not an answer: A time-series forecasting model, not a clustering algorithm.
+- ARMA model (×1): not an answer: A time-series forecasting model, not a clustering algorithm.
+- AUC (×1): not an answer: Area under the ROC curve is a classifier evaluation metric, not a clustering algorithm.
+- About this course (×1): not an answer: A course page title, not an algorithm.
+- Accelerated Hierarchical Density Based Clustering (×1): the model's name 'HDBSCAN' is already in the bank: The title of McInnes and Healy's 2017 paper introducing HDBSCAN, a density-based hierarchical clustering algorithm.
+- Accelerated failure time (×1): not an answer: A survival-analysis regression model, not a clustering algorithm.
+- Action selection (×1): not an answer: A reinforcement learning or robotics concept, not a clustering algorithm.
+- Activation (×1): not an answer: A neural-network term for a unit's output function, not a clustering algorithm.
+- Actuarial science (×1): not an answer: A field of risk assessment, not a clustering algorithm.
+- Adaptive clinical trial (×1): not an answer: A medical study design, not a clustering algorithm.
+- Adaptive designs (×1): not an answer: A general statistical experiment-design term, not a clustering algorithm.
+- Advanced courses (×1): not an answer: A generic course-catalogue label, not an algorithm.
+- Advanced courses Home (×1): not an answer: A website navigation label, not an algorithm.
+- Agglomerative clustering with different metrics (×1): not an answer: A descriptive phrase for a demo, not a named algorithm; plain "Agglomerative clustering" would count.
+- Algorithms (×1): not an answer: A generic category word, not a named algorithm.
+- Alignment (×1): not an answer: A sequence or AI-safety term, not a clustering algorithm.
+- An example of K-Means++ initialization (×1): not an answer: A descriptive phrase about an example, not a named algorithm; plain "K-Means++" would count.
+- Analysis of variance (×1): not an answer: ANOVA is a statistical hypothesis test, not a clustering algorithm.
+- Anscombe transform (×1): not an answer: A variance-stabilising data transform, not a clustering algorithm.
+- Anti-AI movement (×1): not an answer: A social movement, not a clustering algorithm.
+- Apache 2.0 License (×1): not an answer: A software licence, not a clustering algorithm.
+- Apple Inc (×1): not an answer: A company, not a clustering algorithm.
+- Applications (×1): not an answer: A generic word, not a named algorithm.
+- Arithmetic (×1): not an answer: A branch of mathematics, not a clustering algorithm.
+- Arms race (×1): not an answer: A competitive dynamic, not a computing algorithm.
+- Artificial general intelligence (×1): not an answer: A broad goal in AI, not a clustering algorithm.
+- Artificial intelligence (×1): not an answer: A broad field of study, not a clustering algorithm.
+- Asymptotics (×1): not an answer: A mathematical analysis concept, not a clustering algorithm.
+- Audio–visual (×1): not an answer: A media category, not a clustering algorithm.
+- Augmentation (×1): not an answer: A general technique term, not a named clustering algorithm.
+- Autocorrelation (×1): not an answer: A statistical measure of self-similarity over time, not a clustering algorithm.
+- Autoregressive conditional heteroskedasticity (×1): not an answer: A time-series volatility model, not a clustering algorithm.
+- Autoregressive model (×1): not an answer: A time-series forecasting model, not a clustering algorithm.
+- Average absolute deviation (×1): not an answer: A dispersion statistic, not a clustering algorithm.
+- BIC (×1): not an answer: The Bayesian information criterion is a model-selection score, not a clustering algorithm.
+- Bar chart (×1): not an answer: A visualization type, not a clustering algorithm.
+- Batchnorm (×1): not an answer: A neural network normalization layer, not a clustering algorithm.
+- Bayes factor (×1): not an answer: A statistical hypothesis-testing ratio, not a clustering algorithm.
+- Bayes net (×1): not an answer: A probabilistic graphical model, not a clustering algorithm.
+- Bayesian estimator (×1): not an answer: A generic estimation approach, not a named clustering algorithm.
+- Bayesian estimator Maximum posterior estimator (×1): not an answer: A parameter estimation method, not a clustering algorithm.
+- Bayesian inference (×1): not an answer: A general statistical framework, not a clustering algorithm.
+- Bayesian probability (×1): not an answer: An interpretation of probability, not a clustering algorithm.
+- Bayesian probability prior (×1): not an answer: A concept in Bayesian statistics, not a clustering algorithm.
+- Bayesian regression (×1): not an answer: A supervised regression approach, not a clustering algorithm.
+- Big data (×1): not an answer: A broad term for large datasets, not a clustering algorithm.
+- Binomial (×1): not an answer: A probability distribution, not a clustering algorithm.
+- Bioinformatics (×1): not an answer: A field of study, not a clustering algorithm.
+- Biostatistics (×1): not an answer: A field of statistics, not a clustering algorithm.
+- Blocking (×1): not an answer: An experimental-design technique, not a clustering algorithm.
+- Boltzmann machine (×1): not an answer: A stochastic neural network model, not a clustering algorithm.
+- Bootstrap (×1): not an answer: A resampling method for estimating uncertainty, not a clustering algorithm.
+- Box plot (×1): not an answer: A data visualization, not a clustering algorithm.
+- Box–Cox transformation (×1): not an answer: A variable transformation for normalizing data, not a clustering algorithm.
+- Breusch–Godfrey (×1): not an answer: A statistical test for serial correlation, not a clustering algorithm.
+- Business (×1): not an answer: Not a clustering algorithm.
+- Canonical correlation (×1): not an answer: A method for relating two sets of variables, not for grouping data points.
+- Cartography (×1): not an answer: The science of map-making, not a clustering algorithm.
+- Categorical (×1): not an answer: A data type, not a clustering algorithm.
+- Categorical / multivariate / time-series / survival analysis (×1): not an answer: A list of statistical analysis fields, not a clustering algorithm.
+- Category (×1): not an answer: A generic term, not a clustering algorithm.
+- Category Mathematics portal Commons WikiProject (×1): not an answer: Wikipedia navigation text, not a clustering algorithm.
+- Central limit theorem (×1): not an answer: A probability theorem, not a clustering algorithm.
+- Chemometrics (×1): not an answer: A field of chemical data analysis, not a clustering algorithm.
+- Chi-squared (×1): not an answer: A statistical distribution and test, not a clustering algorithm.
+- Clinical trials (×1): not an answer: A medical research process, not a clustering algorithm.
+- Clinical trials / studies (×1): not an answer: A medical research process, not a clustering algorithm.
+- Cluster analysis (×1): not an answer: The general task or field, not a specific named algorithm.
+- Cluster analysis algorithms (×1): not an answer: A generic category with no specific named algorithm.
+- Clustering algorithms (×1): not an answer: A generic category with no specific named algorithm.
+- Clustering review (×1): not an answer: A document type, not a named algorithm.
+- Clustering workflow (×1): not an answer: A process description, not a named algorithm.
+- Cochran–Mantel–Haenszel statistics (×1): not an answer: A family of statistical tests for stratified data, not a clustering algorithm.
+- Coefficient of variation (×1): not an answer: A dispersion statistic, not a clustering algorithm.
+- Cognitive architectures (×1): not an answer: A cognitive-science modelling framework, not a clustering algorithm.
+- Cohen's kappa (×1): not an answer: An inter-rater agreement statistic, not a clustering algorithm.
+- Cohort study (×1): not an answer: An epidemiological study design, not a clustering algorithm.
+- Cointegration (×1): not an answer: A time-series econometrics concept, not a clustering algorithm.
+- Competition (×1): not an answer: Not a named clustering algorithm.
+- Completeness (×1): not an answer: A logic or data-quality property, not a clustering algorithm.
+- Computational Biology (×1): not an answer: A research field, not a clustering algorithm.
+- Computer vision (×1): not an answer: A research field, not a clustering algorithm.
+- Concepts (×1): not an answer: Not a named clustering algorithm.
+- Confidence interval (×1): not an answer: A statistical estimation concept, not a clustering algorithm.
+- Confounding variable (×1): not an answer: A study-design concept, not a clustering algorithm.
+- Contingency table (×1): not an answer: A frequency-table structure, not a clustering algorithm.
+- Continuous data (×1): not an answer: A data type, not a clustering algorithm.
+- Contraharmonic (×1): not an answer: A mean type, not a clustering algorithm.
+- Control chart (×1): not an answer: A statistical process-control tool, not a clustering algorithm.
+- Controlled experiments (×1): not an answer: An experimental-design category, not a clustering algorithm.
+- Convolutional neural network (×1): not an answer: A supervised neural network architecture, not a clustering algorithm.
+- Correlation (×1): not an answer: A statistical measure of association, not a clustering algorithm.
+- Correlation Regression analysis (×1): not an answer: A statistical modelling technique, not a clustering algorithm.
+- Correlogram (×1): not an answer: A plot of autocorrelation or correlation matrices, not a clustering algorithm.
+- Count data (×1): not an answer: A data type, not a clustering algorithm.
+- Credible interval (×1): not an answer: A Bayesian estimation concept, not a clustering algorithm.
+- Crime analysis (×1): not an answer: An application field, not a clustering algorithm.
+- Crime statistics (×1): not an answer: A data domain, not a clustering algorithm.
+- Cross validation (×1): not an answer: A model evaluation technique, not a clustering algorithm.
+- Cross-sectional study (×1): not an answer: A research design, not a clustering algorithm.
+- Data collection (×1): not an answer: A general data-gathering activity, not a clustering algorithm.
+- Data preparation (×1): not an answer: A general preprocessing step, not a clustering algorithm.
+- Data reduction (×1): not an answer: A general concept, not a named clustering algorithm.
+- Data transformation (×1): not an answer: A general preprocessing concept, not a clustering algorithm.
+- Datasets (×1): not an answer: A generic term for collections of data, not an algorithm.
+- Davies–Bouldin index (×1): not an answer: A cluster validity metric, not a clustering algorithm.
+- Decision Forests (×1): not an answer: A supervised learning method, not a clustering algorithm.
+- Decisional (×1): not an answer: Not a recognised named algorithm.
+- Decomposition (×1): not an answer: A general family of techniques, not a named clustering algorithm.
+- Degrees of freedom (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Demo of DBSCAN clustering algorithm (×1): the model's name 'DBSCAN' is already in the bank: Density-based spatial clustering of applications with noise, a widely known clustering algorithm.
+- Demo of HDBSCAN clustering algorithm (×1): the model's name 'HDBSCAN' is already in the bank: Hierarchical density-based clustering algorithm, fairly rare outside specialist circles.
+- Demo of OPTICS clustering algorithm (×1): the model's name 'OPTICS' is already in the bank: Ordering points to identify the clustering structure, a rarely recalled density-based algorithm.
+- Demo of affinity propagation clustering algorithm (×1): the model's name 'Affinity propagation' is already in the bank: Message-passing clustering algorithm, fairly rare among general players.
+- Demography (×1): not an answer: The statistical study of populations, not a clustering algorithm.
+- Density-based clustering with DBSCAN (×1): the model's name 'DBSCAN' is already in the bank: Names DBSCAN, a common density-based clustering algorithm.
+- Dependence (×1): not an answer: A general statistical concept, not a clustering algorithm.
+- Descriptive statistics (×1): not an answer: A summary-statistics concept, not a clustering algorithm.
+- Detrending (×1): not an answer: A time-series preprocessing technique, not a clustering algorithm.
+- Dice index (×1): not an answer: A set-similarity coefficient, not a clustering algorithm.
+- Dickey–Fuller (×1): not an answer: A unit-root statistical test, not a clustering algorithm.
+- Differencing (×1): not an answer: A time-series transformation, not a clustering algorithm.
+- Discriminant analysis (×1): not an answer: A supervised classification method, not a clustering algorithm.
+- Dispersion (×1): not an answer: A statistical measure of spread, not a clustering algorithm.
+- Dream Machine (×1): not an answer: A text-to-video generative model, unrelated to clustering.
+- Dunn index (×1): not an answer: A cluster validity metric for evaluating clusterings, not an algorithm that groups data.
+- Durbin–Watson (×1): not an answer: A regression residual autocorrelation test, not a clustering method.
+- ECDF plot (×1): not an answer: A plot of an empirical cumulative distribution, not a clustering algorithm.
+- EU AI Act (×1): not an answer: A piece of EU legislation, not an algorithm.
+- Earth Sciences (×1): not an answer: An academic field, not an algorithm.
+- Echo state network (×1): not an answer: A recurrent neural network architecture for sequence modelling, not a clustering algorithm.
+- Econometrics (×1): not an answer: An academic discipline, not an algorithm.
+- Economics (×1): not an answer: An academic discipline, not an algorithm.
+- Educational data mining (×1): not an answer: A research field, not a specific clustering algorithm.
+- Effect size (×1): not an answer: A statistical measure of magnitude, not a clustering algorithm.
+- Efficiency (×1): not an answer: A general property, not a named algorithm.
+- Elections (×1): not an answer: A political process, not an algorithm.
+- Elliptical distributions (×1): not an answer: A family of probability distributions, not a clustering algorithm.
+- Empirical distribution (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Empirical distribution Density estimation (×1): not an answer: A statistical estimation concept, not a clustering algorithm.
+- Engage Google AI Forum (×1): not an answer: An event name, not an algorithm.
+- Engineering statistics (×1): not an answer: A field of applied statistics, not an algorithm.
+- Ensembles (×1): not an answer: A generic term for combining models, not a single named clustering algorithm.
+- Environmental impact (×1): not an answer: A general concept, not an algorithm.
+- Environmental statistics (×1): not an answer: A field of statistics, not an algorithm.
+- Epidemiology (×1): not an answer: A medical science discipline, not an algorithm.
+- Errors and residuals (×1): not an answer: A general statistical concept, not a clustering algorithm.
+- Estimating equations (×1): not an answer: A statistical estimation framework, not a clustering algorithm.
+- Estimating equations Maximum likelihood (×1): not an answer: A statistical estimation method, not a clustering algorithm.
+- Ethics of AI (×1): not an answer: A field of study, not an algorithm.
+- Euclidean distance (×1): not an answer: A distance metric used by clustering algorithms, not an algorithm itself.
+- Evaluating results (×1): not an answer: A generic activity, not a named algorithm.
+- Explainable AI (×1): not an answer: A research area, not a clustering algorithm.
+- Exponential families (×1): not an answer: A family of probability distributions, not a clustering algorithm.
+- Exponential family (×1): not an answer: A family of probability distributions, not a clustering algorithm.
+- Exponential smoothing (×1): not an answer: A time-series forecasting method, not a clustering algorithm.
+- F-measure (×1): not an answer: An evaluation score, not a clustering algorithm.
+- Factorial experiment (×1): not an answer: An experimental design, not a clustering algorithm.
+- Fan chart (×1): not an answer: A visualization type, not a clustering algorithm.
+- Feature scaling (×1): not an answer: A preprocessing technique, not a clustering algorithm.
+- First hitting time (×1): not an answer: A stochastic process concept, not a clustering algorithm.
+- Fisher transformation (×1): not an answer: A statistical transformation, not a clustering algorithm.
+- Forest plot (×1): not an answer: A chart type for meta-analysis, not a clustering algorithm.
+- Foundational courses (×1): not an answer: Educational courses, not an algorithm.
+- Fourier analysis (×1): not an answer: A signal-processing mathematical method, not a clustering algorithm.
+- Fowlkes–Mallows index (×1): not an answer: A score for comparing clusterings, not a clustering algorithm.
+- Frequency distribution (×1): not an answer: A statistical summary, not a clustering algorithm.
+- Frequency domain (×1): not an answer: A signal-analysis concept, not a clustering algorithm.
+- Frequentist inference (×1): not an answer: A statistical philosophy, not a clustering algorithm.
+- G-measure (×1): not an answer: An evaluation measure, not a clustering algorithm.
+- Gated recurrent unit (×1): not an answer: A neural network cell, not a clustering algorithm.
+- Gaussian distributions (×1): not an answer: A probability distribution, not a clustering algorithm.
+- Gaussian mixtures (×1): the model's name 'Gaussian mixture model' is already in the bank: Gaussian mixture models fitted by EM are a widely used soft clustering method.
+- General linear model (×1): not an answer: A statistical modelling framework for regression, not a clustering algorithm.
+- Generalized linear model (×1): not an answer: A regression framework, not a clustering algorithm.
+- Generative adversarial network (×1): not an answer: A neural network architecture for generating data, not a clustering method.
+- Generative engine optimization (×1): not an answer: A marketing practice, not a clustering algorithm.
+- Geochemistry (×1): not an answer: An earth science field, not an algorithm.
+- Geographic information system (×1): not an answer: Software for mapping and spatial data, not a clustering algorithm.
+- Geometric (×1): not an answer: An adjective, not a named clustering algorithm.
+- Geostatistics (×1): not an answer: A branch of statistics for spatial data, not a clustering algorithm.
+- Goodness of fit (×1): not an answer: A statistical concept for testing model fit, not a clustering algorithm.
+- Google AI Studio (×1): not an answer: A Google web tool for prototyping AI models, not a clustering algorithm.
+- Google Antigravity (×1): not an answer: A Google developer product, not a clustering algorithm.
+- Google Cloud & NVIDIA (×1): not an answer: A partnership between two companies, not a clustering algorithm.
+- Google Cloud Platform (×1): not an answer: A cloud computing platform, not a clustering algorithm.
+- Google Developer Groups (×1): not an answer: A community programme, not a clustering algorithm.
+- Gradient descent (×1): not an answer: An optimization method, not a clustering algorithm.
+- Granger causality (×1): not an answer: A time-series causality test, not a clustering algorithm.
+- Graph neural network (×1): not an answer: A neural network class for graph data, not a clustering algorithm.
+- Graphical model (×1): not an answer: A probabilistic modelling framework, not a specific clustering algorithm.
+- Graphical models (×1): not an answer: A probabilistic modelling framework, not a specific clustering algorithm.
+- Graphics (×1): not an answer: A broad field of computing, not a clustering algorithm.
+- Grouped data (×1): not an answer: A statistical data format, not an algorithm.
+- HCS clustering algorithm (×1): **to the Inbox** as HCS clustering algorithm (race): Highly Connected Subgraphs, a real graph-based clustering algorithm from Hartuv and Shamir (2000), mainly known in bioinformatics.
+- Harmonic (×1): not an answer: A general term, not a named clustering algorithm.
+- Hazard function (×1): not an answer: A survival analysis concept, not a clustering algorithm.
+- Heronian (×1): not an answer: Relates to Heron's formula or Heronian means, not a clustering algorithm.
+- Hierarchical clustering with and without structure (×1): the model's name 'Hierarchical clustering' is already in the bank: Hierarchical clustering is a standard family of algorithms that groups data by similarity, with the extra phrase ignored.
+- Highway network (×1): not an answer: It is a neural network architecture, not a clustering algorithm.
+- Hinneburg and Keim (×1): not an answer: These are the authors of DENCLUE, not the name of an algorithm.
+- Histogram (×1): not an answer: A histogram is a data visualization and binning method, not a clustering algorithm.
+- Hodges–Lehmann estimator (×1): not an answer: It is a robust statistical estimator, not a clustering method.
+- Homoscedasticity and Heteroscedasticity (×1): not an answer: These are statistical properties of variance, not clustering algorithms.
+- Hopkins statistic (×1): not an answer: It tests clustering tendency and is not itself a clustering algorithm.
+- Human genetic clustering (×1): not an answer: This is an application area, not a named algorithm.
+- Hyperparameter (×1): not an answer: A hyperparameter is a model configuration setting, not a clustering algorithm.
+- IBM Watson (×1): not an answer: It is an AI platform, not a clustering algorithm.
+- IBM Watsonx (×1): not an answer: It is an AI platform, not a clustering algorithm.
+- Image segmentation (×1): not an answer: It is a task, not a named clustering algorithm.
+- Implementations (×1): not an answer: This is not a named algorithm.
+- In architecture (×1): not an answer: This is not a named algorithm.
+- In education (×1): not an answer: This is not a named algorithm.
+- In fiction (×1): not an answer: This is not a named algorithm.
+- In healthcare (×1): not an answer: This is not a named algorithm.
+- In healthcare psychosis (×1): not an answer: This is not a named algorithm.
+- In marketing (×1): not an answer: This is not a named algorithm.
+- In video games (×1): not an answer: This is not a named algorithm.
+- In visual art (×1): not an answer: This is not a named algorithm.
+- In-context learning (×1): not an answer: It is a language model prompting behavior, not a clustering algorithm.
+- Independent Component Analysis (×1): not an answer: ICA is a blind source separation method, not a clustering algorithm.
+- Index of dispersion (×1): not an answer: It is a statistical measure of variability, not a clustering algorithm.
+- Informedness (×1): not an answer: It is an evaluation metric, not a clustering algorithm.
+- Intelligent agent (×1): not an answer: An AI-systems concept, not a clustering algorithm.
+- Interaction (×1): not an answer: A generic term, not a clustering algorithm.
+- Interquartile range (×1): not an answer: A dispersion statistic, not a clustering algorithm.
+- Interval estimation (×1): not an answer: A statistical inference method, not a clustering algorithm.
+- Isotonic (×1): not an answer: Isotonic regression is a regression method, not clustering.
+- Jaccard index (×1): not an answer: A similarity measure, not a clustering algorithm.
+- Jackknife (×1): not an answer: A resampling method, not a clustering algorithm.
+- Jarque–Bera (×1): not an answer: A normality test, not a clustering algorithm.
+- Johansen (×1): not an answer: A cointegration test, not a clustering algorithm.
+- Joseph Zubin (×1): not an answer: A psychologist's name, not a clustering algorithm.
+- Jurimetrics (×1): not an answer: Quantitative legal analysis, not a clustering algorithm.
+- Kaplan–Meier estimator (×1): not an answer: A survival-analysis estimator, not a clustering algorithm.
+- Kendall's τ (×1): not an answer: A rank correlation coefficient, not a clustering algorithm.
+- Knowledge bases (×1): not an answer: An AI data store concept, not a clustering algorithm.
+- Krishnapuram and Keller (×1): the model's name 'Possibilistic c-means' is already in the bank: The guess names the authors of possibilistic c-means, a real clustering algorithm.
+- Kurtosis (×1): not an answer: A distribution-shape statistic, not a clustering algorithm.
+- L p space (×1): not an answer: A functional analysis space, not a clustering algorithm.
+- L-moments (×1): not an answer: A statistical descriptor, not a clustering algorithm.
+- LSTM (×1): not an answer: A recurrent neural network, not a clustering algorithm.
+- Language model (×1): not an answer: A general model class, not a clustering algorithm.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a clustering algorithm.
+- Least-squares spectral analysis (×1): not an answer: A spectral analysis method, not a clustering algorithm.
+- Lehmann–Scheffé theorem (×1): not an answer: A statistical theorem, not a clustering algorithm.
+- Likelihood (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Likelihood interval (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Likelihood-ratio G -test (×1): not an answer: A statistical hypothesis test, not a clustering algorithm.
+- Lilliefors (×1): not an answer: A normality test, not a clustering algorithm.
+- Line chart (×1): not an answer: A data visualization type, not a clustering algorithm.
+- List of datasets for machine-learning research (×1): not an answer: A Wikipedia list of datasets, not an algorithm.
+- List of datasets in computer vision and image processing (×1): not an answer: A Wikipedia list of datasets, not an algorithm.
+- Location–scale family (×1): not an answer: A family of probability distributions, not a clustering algorithm.
+- Log transformation (×1): not an answer: A data preprocessing operation, not a clustering algorithm.
+- Log-linear model (×1): not an answer: A statistical model for categorical data, not a clustering algorithm.
+- Log-rank test (×1): not an answer: A survival-analysis test, not a clustering algorithm.
+- Logistic (×1): not an answer: Refers to logistic regression or function, not a clustering algorithm.
+- Long short-term memory (×1): not an answer: A recurrent neural network architecture, not a clustering algorithm.
+- M-estimator (×1): not an answer: A robust statistical estimator, not a clustering algorithm.
+- MANOVA (×1): not an answer: A multivariate statistical test, not a clustering algorithm.
+- MRI (×1): not an answer: Magnetic resonance imaging, not a clustering algorithm.
+- Machine Learning (×1): not an answer: A field of study, not a specific clustering algorithm.
+- Machine learning (×1): not an answer: A field of study, not a specific clustering algorithm.
+- Machine learning and data mining (×1): not an answer: A field or topic area, not a clustering algorithm.
+- Markedness (×1): not an answer: A linguistics concept, not a clustering algorithm.
+- Market research (×1): not an answer: A business discipline, not a clustering algorithm.
+- Markov chain Monte Carlo methods (×1): not an answer: A family of sampling methods, not a clustering algorithm.
+- Mathematical chemistry (×1): not an answer: A field of chemistry, not a clustering algorithm.
+- Mathematics portal (×1): not an answer: A Wikipedia portal page, not a clustering algorithm.
+- Matthews Correlation (×1): not an answer: A classification metric, not a clustering algorithm.
+- Maximum likelihood (×1): not an answer: An estimation principle, not a clustering algorithm.
+- Maximum posterior estimator (×1): not an answer: A Bayesian estimation method (MAP), not a clustering algorithm.
+- McNemar's test (×1): not an answer: A statistical hypothesis test for paired categorical data, not a clustering algorithm.
+- Mean Arithmetic (×1): not an answer: The arithmetic mean is a summary statistic, not a clustering algorithm.
+- Mean-unbiased minimum-variance (×1): not an answer: A property of statistical estimators, not a clustering algorithm.
+- Median unbiased (×1): not an answer: A property of statistical estimators, not a clustering algorithm.
+- Medical imaging (×1): not an answer: An application domain, not a clustering algorithm.
+- Medical statistics (×1): not an answer: A field of study, not a clustering algorithm.
+- Method of moments (×1): not an answer: A parameter estimation technique, not a clustering algorithm.
+- Methods engineering (×1): not an answer: An industrial engineering discipline, not a clustering algorithm.
+- Military applications (×1): not an answer: An application domain, not a clustering algorithm.
+- Military applications AI warfare (×1): not an answer: An application domain, not a clustering algorithm.
+- Minimum distance (×1): not an answer: A generic concept of distance-based decision rules, not a specific named clustering algorithm.
+- Min–max normalization (×1): not an answer: A feature scaling preprocessing step, not a clustering algorithm.
+- Missing data (×1): not an answer: A data quality problem, not a clustering algorithm.
+- Mixed effects models (×1): not an answer: A family of statistical regression models, not a clustering algorithm.
+- Model selection (×1): not an answer: A general modeling process, not a clustering algorithm.
+- Model selection Cross validation (×1): not an answer: A model evaluation technique, not a clustering algorithm.
+- Model specification (×1): not an answer: A statistical modeling concept, not a clustering algorithm.
+- Moments Kurtosis (×1): not an answer: A descriptive statistic of distribution shape, not a clustering algorithm.
+- Multi-agent (×1): not an answer: A broad paradigm of systems, not a named clustering algorithm.
+- Multilayer perceptron (×1): not an answer: A feedforward neural network used for classification and regression, not clustering.
+- Multiple comparisons (×1): not an answer: A statistical testing problem, not a clustering algorithm.
+- Multivariate (×1): not an answer: A general adjective, not a named clustering algorithm.
+- Multivariate adaptive regression splines (×1): not an answer: MARS is a regression technique, not a clustering algorithm.
+- Multivariate distributions (×1): not an answer: A probability concept, not a clustering algorithm.
+- Multivariate distributions Elliptical distributions Normal (×1): not an answer: A probability distribution concept, not a clustering algorithm.
+- Music generation (×1): not an answer: A generative task, not a clustering algorithm.
+- Mutual information (×1): not an answer: An information-theoretic measure, not a clustering algorithm.
+- National accounts (×1): not an answer: An economic statistics framework, not a clustering algorithm.
+- Nationalism (×1): not an answer: A political ideology, not a computing method.
+- Natural experiment (×1): not an answer: A study design in statistics, not a clustering algorithm.
+- Natural language processing (×1): not an answer: A field of study, not a clustering algorithm.
+- Nelson–Aalen estimator (×1): not an answer: A survival-analysis estimator, not a clustering algorithm.
+- Neural field (×1): not an answer: A neural representation model, not a clustering algorithm.
+- Neural network architectures (×1): not an answer: A general category of models, not a named clustering algorithm.
+- Neural networks (×1): not an answer: A general model family, not a clustering algorithm.
+- Neural radiance field (×1): not an answer: A 3D scene representation, not a clustering algorithm.
+- Non-standard predictors (×1): not an answer: A generic statistics term, not a clustering algorithm.
+- Nonlinear regression (×1): not an answer: A supervised regression technique, not a clustering algorithm.
+- Nonparametric (×1): not an answer: A broad statistical category, not a named clustering algorithm.
+- Nonparametric anova 1-way (×1): not an answer: A hypothesis test, not a clustering algorithm.
+- Normality (×1): not an answer: A statistical property or test concept, not a clustering algorithm.
+- Normalization (×1): not an answer: A preprocessing step, not a clustering algorithm.
+- Normalized mutual information (×1): not an answer: A metric for evaluating clusterings, not a clustering algorithm.
+- Observational studies (×1): not an answer: A study design category, not a clustering algorithm.
+- Official statistics (×1): not an answer: A government data domain, not a clustering algorithm.
+- Open-source (×1): not an answer: A software licensing and development model, not a clustering algorithm.
+- Opinion poll (×1): not an answer: A survey method, not a clustering algorithm.
+- Opposition to AI data centers (×1): not an answer: A social movement or position, not a clustering algorithm.
+- Optimal decision (×1): not an answer: A generic decision-theory concept, not a clustering algorithm.
+- Optimal decision loss function (×1): not an answer: A decision-theory concept, not a clustering algorithm.
+- Optimal design (×1): not an answer: Experimental design concept in statistics, not a clustering algorithm.
+- Order statistic (×1): not an answer: Statistical quantity based on sorted sample values, not a clustering algorithm.
+- Ordered alternative (×1): not an answer: Hypothesis-testing term, not a clustering algorithm.
+- Ordinary least squares (×1): not an answer: Regression estimation method, not a clustering algorithm.
+- Outline Index (×1): not an answer: Not a recognised clustering algorithm.
+- PET scans (×1): not an answer: Medical imaging technique, not a clustering algorithm.
+- Parameter (×1): not an answer: Generic statistical term, not a named clustering algorithm.
+- Parameter location (×1): not an answer: Statistical concept, not a clustering algorithm.
+- Parametric (×1): not an answer: Generic adjective for statistical methods, not a named clustering algorithm.
+- Parametric family (×1): not an answer: Probability-distribution concept, not a clustering algorithm.
+- Parametric family Likelihood (×1): not an answer: Statistical concept, not a clustering algorithm.
+- Parametric tests (×1): not an answer: Category of hypothesis tests, not a clustering algorithm.
+- Part of a series on (×1): not an answer: Wikipedia navbox boilerplate, not an algorithm.
+- Partial correlation (×1): not an answer: Correlation measure, not a clustering algorithm.
+- Partition of variance (×1): not an answer: ANOVA concept, not a clustering algorithm.
+- Pearson product-moment (×1): not an answer: Correlation coefficient, not a clustering algorithm.
+- Pearson product-moment correlation (×1): not an answer: Correlation coefficient, not a clustering algorithm.
+- Percentile (×1): not an answer: Descriptive statistic, not a clustering algorithm.
+- Permutation test (×1): not an answer: Hypothesis-testing method, not a clustering algorithm.
+- Permutation test Randomization test (×1): not an answer: Hypothesis-testing method, not a clustering algorithm.
+- Petroleum Geology (×1): not an answer: Earth-science field, not a clustering algorithm.
+- Pew Research Center (×1): not an answer: Polling organisation, not a clustering algorithm.
+- Pie chart (×1): not an answer: Data visualisation, not a clustering algorithm.
+- Point estimation (×1): not an answer: Statistical inference concept, not a clustering algorithm.
+- Poisson regressions (×1): not an answer: Regression model family, not a clustering algorithm.
+- Political (×1): not an answer: A general adjective, not a clustering algorithm.
+- Population (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Population statistics (×1): not an answer: A field of statistics, not a clustering algorithm.
+- Power Uniformly most powerful test (×1): not an answer: A hypothesis-testing concept, not a clustering algorithm.
+- Power transform (×1): not an answer: A data transformation, not a clustering algorithm.
+- Power transform Box–Cox transformation (×1): not an answer: A data transformation, not a clustering algorithm.
+- Precautionary principle (×1): not an answer: A policy principle, not a clustering algorithm.
+- Prediction interval (×1): not an answer: A statistical interval, not a clustering algorithm.
+- Principal components (×1): not an answer: PCA is a dimensionality-reduction method, not a clustering algorithm.
+- Probabilistic design (×1): not an answer: An engineering design approach, not a clustering algorithm.
+- Probability distribution (×1): not an answer: A statistical concept, not a clustering algorithm.
+- Process / quality control (×1): not an answer: A quality-management practice, not a clustering algorithm.
+- Propaganda (×1): not an answer: A communication concept, not a clustering algorithm.
+- Proportional hazards models (×1): not an answer: Survival-analysis regression models, not clustering algorithms.
+- Psychometrics (×1): not an answer: A field of measurement science, not a clustering algorithm.
+- Q-statistic (×1): not an answer: A statistical test statistic, not a clustering algorithm.
+- Questionnaire (×1): not an answer: A survey instrument, not a clustering algorithm.
+- Q–Q plot (×1): not an answer: A diagnostic plot, not a clustering algorithm.
+- R-CNN (×1): not an answer: An object-detection model, not a clustering algorithm.
+- Radar chart (×1): not an answer: A visualization type, not a clustering algorithm.
+- Rand index (×1): not an answer: A cluster-comparison metric, not a clustering algorithm.
+- Random assignment (×1): not an answer: An experimental design procedure, not a clustering algorithm.
+- Randomization test (×1): not an answer: A statistical significance test, not a clustering algorithm.
+- Randomized controlled trial (×1): not an answer: A clinical study design, not a clustering algorithm.
+- Randomized experiment (×1): not an answer: An experimental design, not a clustering algorithm.
+- Rank correlation (×1): not an answer: A family of statistical measures of association, not a clustering algorithm.
+- Rank correlation Kendall's τ (×1): not an answer: Kendall's τ is a rank correlation coefficient, not a clustering algorithm.
+- Rank statistics (×1): not an answer: A general statistical category, not a clustering algorithm.
+- Rank sum (×1): not an answer: Refers to rank-sum tests such as Wilcoxon's, which are not clustering algorithms.
+- Reasoning systems (×1): not an answer: A generic AI topic, not a named clustering algorithm.
+- Recommender Systems (×1): not an answer: An application class of systems, not a clustering algorithm.
+- Recurrent neural network (×1): not an answer: A neural network architecture for sequences, not a clustering algorithm.
+- Regression analysis (×1): not an answer: A supervised modelling technique, not a clustering algorithm.
+- Regression validation (×1): not an answer: A software or model testing concept, not a clustering algorithm.
+- Regulation of AI (×1): not an answer: A policy topic, not a clustering algorithm.
+- Regulation of AI US (×1): not an answer: A policy topic, not a clustering algorithm.
+- Reliability (×1): not an answer: A general engineering property, not a clustering algorithm.
+- Replication (×1): not an answer: A general concept in data and systems, not a clustering algorithm.
+- Resampling (×1): not an answer: A general statistical technique family, not a clustering algorithm.
+- Resampling Bootstrap (×1): not an answer: Bootstrap resampling is a statistical method, not a clustering algorithm.
+- Residual neural network (×1): not an answer: A deep learning architecture (ResNet), not a clustering algorithm.
+- Restricted (×1): not an answer: An incomplete term that does not name a clustering algorithm.
+- Riffusion (×1): not an answer: A music-generation model, not a clustering algorithm.
+- Robert Tryon (×1): not an answer: A person who helped pioneer cluster analysis, not a named algorithm.
+- Robustness (×1): not an answer: A general property of systems, not a clustering algorithm.
+- Run chart (×1): not an answer: A simple data visualisation, not a clustering algorithm.
+- SGD (×1): not an answer: Stochastic gradient descent is an optimiser, not a clustering algorithm.
+- Sample median (×1): not an answer: A descriptive statistic, not a clustering algorithm.
+- Sample size determination (×1): not an answer: A study design procedure, not a clustering algorithm.
+- Sampling (×1): not an answer: A general data-selection concept, not a clustering algorithm.
+- Sampling Cluster (×1): not an answer: Cluster sampling is a survey sampling design, not a clustering algorithm.
+- Sampling distribution (×1): not an answer: A statistical concept describing the distribution of a statistic, not a clustering algorithm.
+- Sampling distribution Order statistic (×1): not an answer: A statistics concept about ordered sample values, not a clustering algorithm.
+- Scaling and normalization (×1): not an answer: A data preprocessing technique, not a named clustering algorithm.
+- Scatter Plot Matrix (×1): not an answer: A data visualization, not a clustering algorithm.
+- Scatter plot (×1): not an answer: A data visualization, not a clustering algorithm.
+- Scientific control (×1): not an answer: An experimental design concept, not a clustering algorithm.
+- Score/Lagrange multiplier (×1): not an answer: A statistical hypothesis testing framework, not a clustering algorithm.
+- Seasonal adjustment (×1): not an answer: A time-series adjustment technique, not a clustering algorithm.
+- Self-play (×1): not an answer: A reinforcement learning training method, not a clustering algorithm.
+- Semiparametric (×1): not an answer: A broad class of statistical models, not a named clustering algorithm.
+- Sensitivity analysis (×1): not an answer: A method for assessing how outputs respond to inputs, not a clustering algorithm.
+- Sequence analysis (×1): not an answer: A general family of methods for ordered data, not a named clustering algorithm.
+- Sequence analysis in social sciences (×1): not an answer: A general methodology for life-course sequences, not a named clustering algorithm.
+- Sign Sample median (×1): not an answer: A nonparametric statistics estimator, not a clustering algorithm.
+- Signed rank (×1): not an answer: Refers to the Wilcoxon signed-rank test, a hypothesis test, not a clustering algorithm.
+- Silhouette coefficient (×1): not an answer: A cluster validation metric, not a clustering algorithm.
+- Simple linear regression (×1): not an answer: A supervised regression method, not a clustering algorithm.
+- Simultaneous equations models (×1): not an answer: An econometric modeling framework, not a clustering algorithm.
+- Skewness (×1): not an answer: A descriptive statistic of distribution asymmetry, not a clustering algorithm.
+- Slippy Map Optimization (×1): not an answer: Not a recognised clustering algorithm; appears to be a made-up or joke term.
+- Social Network (×1): not an answer: A graph or network structure, not a named clustering algorithm.
+- Social Sciences (×1): not an answer: An academic field, not a clustering algorithm.
+- Social and economic (×1): not an answer: Too vague to be a named clustering algorithm.
+- Social statistics (×1): not an answer: A broad field of statistics, not a clustering algorithm.
+- Spatial statistics (×1): not an answer: A broad statistics field, not a clustering algorithm.
+- Spearman's ρ (×1): not an answer: A rank correlation coefficient, not a clustering algorithm.
+- Specific tests (×1): not an answer: Vague and not a clustering algorithm.
+- Spectral clustering for image segmentation (×1): the model's name 'Spectral clustering' is already in the bank: Names spectral clustering, a real clustering algorithm, applied to image segmentation.
+- Spectral density estimation (×1): not an answer: A signal-processing estimation technique, not a clustering algorithm.
+- Speech recognition (×1): not an answer: A speech-processing task, not a clustering algorithm.
+- Speech synthesis (×1): not an answer: A speech-generation task, not a clustering algorithm.
+- Standard deviation (×1): not an answer: A dispersion measure, not a clustering algorithm.
+- Standard error (×1): not an answer: A statistical measure of estimator variability, not a clustering algorithm.
+- Standardization (×1): not an answer: A data preprocessing step, not a clustering algorithm.
+- Stationarity (×1): not an answer: A time-series property, not a clustering algorithm.
+- Stationarity transformation (×1): not an answer: A time-series preprocessing step, not a clustering algorithm.
+- Statistic (×1): not an answer: A generic term for a summary value, not a clustering algorithm.
+- Statistical data processing (×1): not an answer: A broad field, not a clustering algorithm.
+- Statistical distance (×1): not an answer: A general class of measures between distributions, not a clustering algorithm.
+- Statistical distance divergence (×1): not an answer: A general class of measures between distributions, not a clustering algorithm.
+- Statistical functional (×1): not an answer: A mathematical concept, not a clustering algorithm.
+- Statistical functional Bootstrap (×1): not an answer: A resampling method, not a clustering algorithm.
+- Statistical inference (×1): not an answer: A broad field, not a clustering algorithm.
+- Statistical model (×1): not an answer: A general modelling concept, not a clustering algorithm.
+- Statistical model Model specification (×1): not an answer: A general modelling concept, not a clustering algorithm.
+- Statistical power (×1): not an answer: A hypothesis-testing concept, not a clustering algorithm.
+- Statistical theory (×1): not an answer: A broad field, not a clustering algorithm.
+- Statistics (×1): not an answer: A broad field, not a clustering algorithm.
+- Stem-and-leaf display (×1): not an answer: A data-visualization method, not a clustering algorithm.
+- Stochastic approximation (×1): not an answer: A stochastic optimization method, not a clustering algorithm.
+- Stratified (×1): not an answer: A sampling design term, not a clustering algorithm.
+- Structural break (×1): not an answer: A time-series concept, not a clustering algorithm.
+- Structural equation model (×1): not an answer: A statistical modelling framework, not a clustering algorithm.
+- Structural equation model Factor analysis (×1): not an answer: A statistical modelling framework combined with a dimensionality-reduction method, not a clustering algorithm.
+- Student's t -test (×1): not an answer: A hypothesis test, not a clustering algorithm.
+- Study design (×1): not an answer: A research methodology concept, not a clustering algorithm.
+- Subspace clustering (×1): **to the Inbox** as Subspace clustering (race): A named clustering family (e.g., CLIQUE) that groups high-dimensional points by similarity within feature subspaces.
+- Sufficiency (×1): not an answer: A statistical estimation property, not a clustering algorithm.
+- Summary tables (×1): not an answer: A data presentation format, not a clustering algorithm.
+- Survey methodology (×1): not an answer: A research methods field, not a clustering algorithm.
+- Survival (×1): not an answer: A survival analysis topic, not a clustering algorithm.
+- Survival function (×1): not an answer: A statistical function, not a clustering algorithm.
+- System identification (×1): not an answer: A control-theory modelling technique, not a clustering algorithm.
+- Template:Least squares and regression analysis (×1): not an answer: A wiki template title, not a clustering algorithm.
+- Testing hypotheses (×1): not an answer: A statistical inference activity, not a clustering algorithm.
+- Text-to-image models (×1): not an answer: A generative model category, not a clustering algorithm.
+- Text-to-video models (×1): not an answer: A generative model category, not a clustering algorithm.
+- Time domain (×1): not an answer: A signal-analysis perspective, not a clustering algorithm.
+- Time-series (×1): not an answer: A data type, not a clustering algorithm.
+- Time-series preprocessing (×1): not an answer: A data preparation step, not a clustering algorithm.
+- Tolerance interval (×1): not an answer: A statistical interval concept, not a clustering algorithm.
+- Transcriptomics (×1): not an answer: A biology field, not a clustering algorithm.
+- Transformations (×1): not an answer: A generic data operation, not a named clustering algorithm.
+- Transformer (×1): not an answer: A neural network architecture, not a clustering algorithm.
+- Transformer Vision transformer (×1): not an answer: A neural network architecture for sequence and vision tasks, not a clustering algorithm.
+- Truncation (×1): not an answer: A generic term for shortening values or data, not a clustering algorithm.
+- US (×1): not an answer: An abbreviation for the United States, not a computing or clustering term.
+- Unbiased estimators (×1): not an answer: A statistical concept for estimators, not a clustering algorithm.
+- Uniformly most powerful test (×1): not an answer: A hypothesis-testing concept from statistics, not a clustering algorithm.
+- Unit vector normalization (×1): not an answer: A preprocessing operation on vectors, not a clustering algorithm.
+- Up-and-down designs (×1): not an answer: An experimental design method from biostatistics, not a clustering algorithm.
+- Van der Waerden test (×1): not an answer: A nonparametric rank-based statistical test, not a clustering algorithm.
+- Variance (×1): not an answer: A statistical measure of spread, not a clustering algorithm.
+- Variance-stabilizing transformation (×1): not an answer: A statistical data transformation, not a clustering algorithm.
+- Variational autoencoder (×1): not an answer: A generative neural network model, not a clustering algorithm.
+- Vector autoregression (×1): not an answer: A time-series forecasting model, not a clustering algorithm.
+- Violin plot (×1): not an answer: A data visualization chart, not a clustering algorithm.
+- Virtual politician (×1): not an answer: Not a computing or clustering term.
+- Vision transformer (×1): not an answer: A neural network architecture for image recognition, not a clustering algorithm.
+- Voronoi diagram (×1): not an answer: A geometric partitioning structure, not a clustering algorithm itself.
+- Wald Z -test (×1): not an answer: A statistical hypothesis test, not a clustering algorithm.
+- What is clustering? (×1): not an answer: A question about the concept, not a named algorithm.
+- Whittle likelihood (×1): not an answer: A spectral-analysis approximation to likelihood, not a clustering algorithm.
+- WikiProject (×1): not an answer: A Wikipedia collaboration group, not a clustering algorithm.
+- Winsorizing (×1): not an answer: A method for trimming outliers in data, not a clustering algorithm.
+- Workplace impact (×1): not an answer: Not a computing or clustering term.
+- World models (×1): not an answer: A reinforcement learning approach to learning environment dynamics, not a clustering algorithm.
+- Yeo–Johnson transformation (×1): not an answer: A statistical power transformation for normalizing data, not a clustering algorithm.
+- a series (×1): not an answer: Not a named clustering algorithm.
+- adding citations to reliable sources (×1): not an answer: A Wikipedia editing phrase, not an algorithm.
+- adjusted Rand index (×1): not an answer: A cluster-evaluation metric, not a clustering algorithm.
+- algorithm (×1): not an answer: Generic word, not a named algorithm.
+- algorithmic bias (×1): not an answer: A fairness concept, not an algorithm.
+- anomalies (×1): not an answer: A kind of data point, not an algorithm.
+- another algorithm introduced this name (×1): not an answer: Not a recognizable algorithm name.
+- anova (×1): not an answer: A statistical test, not a clustering algorithm.
+- apple (×1): not an answer: Not a clustering algorithm.
+- balance theory (×1): not an answer: A social-psychology theory, not an algorithm.
+- belief propagation (×1): not an answer: A message-passing inference method, not a clustering algorithm.
+- bioinformatics (×1): not an answer: A field of study, not an algorithm.
+- centroid (×1): not an answer: A concept used by k-means, not an algorithm itself.
+- chemical compounds (×1): not an answer: Not an algorithm.
+- chi-squared statistic (×1): not an answer: A statistical test, not a clustering algorithm.
+- citation needed (×1): not an answer: A Wikipedia template phrase, not an algorithm.
+- climate (×1): not an answer: Not an algorithm.
+- clustering algorithms for high-dimensional data (×1): not an answer: A category description, not a single named algorithm.
+- co-regulated genes (×1): not an answer: A biological concept, not an algorithm.
+- communities (×1): not an answer: A generic term, not a named algorithm.
+- computer graphics (×1): not an answer: A field of study, not an algorithm.
+- computer science (×1): not an answer: A field of study, not an algorithm.
+- computer vision (×1): not an answer: A field of study, not an algorithm.
+- consumers (×1): not an answer: Not an algorithm.
+- correlation (×1): not an answer: A statistical measure, not a clustering algorithm.
+- correlation and dependence (×1): not an answer: A statistical topic, not a clustering algorithm.
+- correlation clustering (×1): **to the Inbox** as Correlation clustering (race): A named graph-based clustering formulation and algorithm family that groups points using signed pairwise similarity.
+- credit risk (×1): not an answer: A finance concept, not a clustering algorithm.
+- cycle (×1): not an answer: A generic graph term, not a clustering algorithm.
+- data analysis (×1): not an answer: A broad field, not a named algorithm.
+- data compression (×1): not an answer: A different task, not a clustering algorithm.
+- data mining (×1): not an answer: A broad field, not a named algorithm.
+- data preprocessing (×1): not an answer: A pipeline step, not a clustering algorithm.
+- data set (×1): not an answer: The input data, not an algorithm.
+- dendrogram (×1): not an answer: A tree visualization of hierarchical clustering output, not an algorithm.
+- deterministic (×1): not an answer: A property of algorithms, not a named algorithm.
+- disparate impact (×1): not an answer: A fairness concept, not a clustering algorithm.
+- distance based (×1): not an answer: A generic category description, not a named algorithm.
+- distance function (×1): not an answer: A component used by clustering, not an algorithm.
+- distances (×1): not an answer: A measure concept, not a named algorithm.
+- distribution models (×1): not an answer: A generic category name, not a specific named algorithm.
+- divergence (×1): not an answer: A mathematical measure, not a clustering algorithm.
+- document clustering (×1): not an answer: An application of clustering, not a named algorithm.
+- eigenvalue decomposition (×1): not an answer: A linear algebra technique used inside spectral clustering, not a clustering algorithm itself.
+- embedding (×1): not an answer: A representation concept, not a clustering algorithm.
+- enzymes (×1): not an answer: A biology term, not a computing concept.
+- evolutionary biology (×1): not an answer: A biology field, not a clustering algorithm.
+- exploratory data analysis (×1): not an answer: A general analysis approach, not a named algorithm.
+- expression (×1): not an answer: A generic term, not a clustering algorithm.
+- facility location problem (×1): not an answer: An optimization problem related to k-median and k-center, not itself a clustering algorithm.
+- false negatives (×1): not an answer: A classification-error concept, not a clustering algorithm.
+- false positives (×1): not an answer: A classification-error term from evaluation metrics, not a clustering algorithm.
+- feature extraction (×1): not an answer: A general preprocessing step, not a named clustering algorithm.
+- fraud detection (×1): not an answer: An application domain, not a clustering algorithm.
+- gene families (×1): not an answer: A biological concept, not a clustering algorithm.
+- genes (×1): not an answer: A biological concept, not a clustering algorithm.
+- genomic epidemiology (×1): not an answer: A field of study, not a clustering algorithm.
+- gold standard (×1): not an answer: An evaluation reference concept, not a clustering algorithm.
+- graph (×1): not an answer: A data structure, not a named clustering algorithm.
+- heterogeneous (×1): not an answer: An adjective, not a clustering algorithm.
+- high-dimensional data (×1): not an answer: A description of data, not a clustering algorithm.
+- histopathology (×1): not an answer: A medical field, not a clustering algorithm.
+- image analysis (×1): not an answer: An application domain, not a clustering algorithm.
+- improve this section (×1): not an answer: A Wikipedia edit prompt, not a clustering algorithm.
+- information theoretic (×1): not an answer: An adjective describing approaches, not a named clustering algorithm.
+- intrusion detection (×1): not an answer: An application domain, not a clustering algorithm.
+- k-means algorithm (×1): the model's name 'k-means' is already in the bank: k-means is a named algorithm that partitions unlabeled points into k groups by similarity.
+- kernel density estimation (×1): not an answer: A density estimation technique, not a clustering algorithm.
+- knowledge discovery (×1): not an answer: A broad process, not a clustering algorithm.
+- lexical ambiguity (×1): not an answer: A linguistics concept, not a clustering algorithm.
+- list of statistics algorithms (×1): not an answer: A Wikipedia list page, not a clustering algorithm.
+- local optimum (×1): not an answer: An optimization concept, not a clustering algorithm.
+- location (×1): not an answer: A generic noun, not a clustering algorithm.
+- loss function (×1): not an answer: A training objective concept, not a clustering algorithm.
+- machine learning (×1): not an answer: A broad field, not a clustering algorithm.
+- machine learning's (×1): not an answer: A possessive form of a broad field, not a clustering algorithm.
+- market research (×1): not an answer: A business discipline, not a clustering algorithm.
+- market segments (×1): not an answer: Marketing groups, not a named clustering algorithm.
+- medians (×1): not an answer: A statistic; k-medians is named, but the bare word is not a named algorithm.
+- medical imaging (×1): not an answer: An application domain, not a clustering algorithm.
+- metabolic pathway (×1): not an answer: A biochemical concept, not a clustering algorithm.
+- meteorologists (×1): not an answer: People who study weather, not an algorithm.
+- more citations (×1): not an answer: Not an algorithm name.
+- multi-objective optimization (×1): not an answer: A broad optimization field, not a clustering algorithm.
+- multimodality (×1): not an answer: A general term for multiple data modes, not a clustering algorithm.
+- multivariate (×1): not an answer: An adjective describing data, not a clustering algorithm.
+- multivariate normal distributions (×1): not an answer: A probability distribution, not a clustering algorithm.
+- mutual information (×1): not an answer: An information-theoretic measure, not a clustering algorithm.
+- natural sciences (×1): not an answer: A broad academic field, not an algorithm.
+- neural network (×1): not an answer: A generic model class; no specific named clustering algorithm.
+- number of clusters (×1): not an answer: A parameter of clustering, not an algorithm.
+- numerical taxonomy (×1): not an answer: A methodological field rather than a specific named algorithm, so unsure.
+- object detection (×1): not an answer: A computer vision task, not a clustering algorithm.
+- outliers (×1): not an answer: Anomalous data points, not an algorithm.
+- partial (×1): not an answer: Not an algorithm name.
+- path (×1): not an answer: Not an algorithm name.
+- personality psychology (×1): not an answer: A psychology subfield, not an algorithm.
+- phylogenies (×1): not an answer: Evolutionary trees, not a clustering algorithm.
+- plant systematics (×1): not an answer: A botany field, not an algorithm.
+- population genetics (×1): not an answer: A biology field, not an algorithm.
+- portfolio (×1): not an answer: A finance term, not a clustering algorithm.
+- posterior (×1): not an answer: A Bayesian probability term, not a clustering algorithm.
+- precision (×1): not an answer: A classification evaluation metric, not a clustering algorithm.
+- precision medicine (×1): not an answer: A medical treatment approach, not a clustering algorithm.
+- predictive policing (×1): not an answer: A law-enforcement practice, not a clustering algorithm.
+- prior (×1): not an answer: A Bayesian statistics concept, not a clustering algorithm.
+- product positioning (×1): not an answer: A marketing concept, not a clustering algorithm.
+- proteins (×1): not an answer: Biological molecules, not a clustering algorithm.
+- proxy variables (×1): not an answer: A statistical modelling concept, not a clustering algorithm.
+- psychosis (×1): not an answer: A psychiatric condition, not a clustering algorithm.
+- quality control (×1): not an answer: A process-management practice, not a clustering algorithm.
+- ranking algorithm (×1): not an answer: A generic category of algorithm for ordering items, not a named clustering algorithm.
+- recall (×1): not an answer: A classification evaluation metric, not a clustering algorithm.
+- removed (×1): not an answer: Not an algorithm name; a plain English word.
+- risk management (×1): not an answer: A business discipline, not a clustering algorithm.
+- satellite imaging (×1): not an answer: A remote-sensing technique, not a clustering algorithm.
+- scale (×1): not an answer: A generic word or measurement concept, not a clustering algorithm.
+- search engines (×1): not an answer: A category of software systems, not a clustering algorithm.
+- shape (×1): not an answer: A generic geometric term, not a clustering algorithm.
+- sign (×1): not an answer: A generic word, not a clustering algorithm.
+- signed graph (×1): not an answer: A graph data structure; signed-graph clustering is a method class, not a named algorithm.
+- similarity (×1): not an answer: A generic concept used in clustering, not a named algorithm.
+- situational awareness (×1): not an answer: A general cognitive or military concept, not a clustering algorithm.
+- social networks (×1): not an answer: A category of data or systems, not a clustering algorithm.
+- statistical (×1): not an answer: A generic adjective, not a clustering algorithm.
+- statistical distributions (×1): not an answer: A general statistics concept, not a clustering algorithm.
+- statistical physics (×1): not an answer: A field of physics, not a clustering algorithm.
+- studies (×1): not an answer: Generic word, not a clustering algorithm.
+- subspace clustering (×1): already added to the Inbox earlier in this run: A named family of clustering methods (e.g., CLIQUE) that groups points by similarity within feature subspaces.
+- surveys (×1): not an answer: Generic word, not a clustering algorithm.
+- survival analysis (×1): not an answer: A statistical method for time-to-event data, not a clustering algorithm.
+- systemic biases (×1): not an answer: A concept about errors in data or models, not a clustering algorithm.
+- time-series (×1): not an answer: A data type, not a clustering algorithm.
+- timeline (×1): not an answer: Generic word, not a clustering algorithm.
+- tissue (×1): not an answer: Biological term, not a clustering algorithm.
+- topological indices (×1): not an answer: Chemical graph descriptors, not clustering algorithms.
+- true negatives (×1): not an answer: A classification-evaluation term, not a clustering algorithm.
+- true positives (×1): not an answer: A classification-evaluation term, not a clustering algorithm.
+- unsupervised (×1): not an answer: A learning paradigm, not a specific named algorithm.
+- variation of information (×1): not an answer: A metric for comparing clusterings, not a clustering algorithm.
+- vector space (×1): not an answer: A mathematical structure, not a clustering algorithm.
+- verification needed (×1): not an answer: Not a algorithm name; a phrase with no clustering meaning.
+- weather (×1): not an answer: Generic word, not a clustering algorithm.
+- weather regimes (×1): not an answer: A climate-science concept; clustering may be applied to it, but it is not a named algorithm.
+- word embeddings (×1): not an answer: A representation technique in NLP, not a clustering algorithm.

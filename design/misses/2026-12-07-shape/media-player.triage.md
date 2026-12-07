@@ -1,0 +1,80 @@
+# Missed-guess triage: media-player.md (2026-12-07)
+
+## media-player · Name a media player
+
+- Jellyfin (×1): **in the Inbox only: still rejected in play until promoted**
+- Sayonara Player (×1): already in the bank
+- 10-foot user interface (×1): not an answer: A TV interface design concept, not a player application.
+- ABC iview (×1): not an answer: A broadcaster's streaming service, which the prompt excludes.
+- Audio player software that uses GTK (×1): not an answer: A generic description, not a named player.
+- Audio player software that uses Qt (×1): not an answer: A generic description, not a named player.
+- Audio players (×1): not an answer: A generic category, not a named instance.
+- BBC Player (×1): not an answer: A broadcaster's streaming service, which the prompt excludes.
+- BBC Sounds (×1): not an answer: A broadcaster's streaming audio service, which the prompt excludes.
+- BBC Store (×1): not an answer: A BBC retail store, not a player.
+- BBC iPlayer (×1): not an answer: A broadcaster's streaming service, which the prompt excludes.
+- BTR Amp (×1): **to the Inbox** (judge unsure) as BTR Amp (heisenbug): I do not recognise this as a named audio player, so a reviewer should check it.
+- Comparison of DVR software packages (×1): not an answer: A Wikipedia list page title, not a player.
+- Comparison of audio player software (×1): not an answer: A Wikipedia list page title, not a player.
+- Comparison of digital media players (×1): not an answer: A Wikipedia list page title, not a player.
+- Comparison of free software for audio#Players (×1): not an answer: A Wikipedia page section link, not a player.
+- Comparison of video player software (×1): not an answer: A Wikipedia list page title, not a player.
+- File:Winamp1.006.PNG (×1): not an answer: A wiki image file name, not a player.
+- File:Winamp2.PNG (×1): not an answer: A wiki image file name, not a player.
+- File:Winamp5.png (×1): not an answer: A wiki image file name, not a player.
+- Firmware/software (×1): not an answer: A generic category, not a player.
+- GPL-2.0-or-later (×1): not an answer: A software license identifier, not a player.
+- GPL-3.0-or-later (×1): not an answer: A software license identifier, not a player.
+- HD DVD (×1): not an answer: A disc format, not a player application.
+- IPod software (×1): not an answer: A generic category, not a named player.
+- JPEG 2000 (×1): not an answer: An image compression standard, not a player.
+- JW Player (×1): **to the Inbox** as JW Player (leak): A named web video player, documented by its maker JW Player.
+- Juice Box (×1): **to the Inbox** (judge unsure) as Juice Box (heisenbug): I don't recognise this as a named media player, so it needs reviewer checking.
+- LGPL-2.1-or-later (×1): not an answer: This is a software license identifier, not a player.
+- Linux kernel (×1): not an answer: This is an operating system kernel, not a media player.
+- List of Linux audio software (×1): not an answer: This is a Wikipedia list page title, not a player.
+- List of smart TV platforms (×1): not an answer: This is a Wikipedia list page title, not a player.
+- List of software based on Kodi and XBMC (×1): not an answer: This is a Wikipedia list page title, not a player.
+- Media players (×1): not an answer: This is a generic category, not a named instance.
+- MyTuner Radio (×1): not an answer: This is a streaming radio service, which is excluded.
+- No cost (×1): not an answer: This is a phrase, not a player.
+- RTÉ Player (×1): not an answer: This is a streaming service, which is excluded.
+- Roku OS (×1): not an answer: This is an operating system for streaming hardware, not a media player application.
+- SBS On Demand (×1): not an answer: This is a streaming service, which is excluded.
+- SMPTE-TT (×1): not an answer: This is a subtitle file format standard, not a player.
+- STV Player (×1): not an answer: This is a streaming service, which is excluded.
+- TV gateway (×1): not an answer: This is a generic term, not a named player.
+- This list may not reflect recent changes (×1): not an answer: This is Wikipedia boilerplate text, not a player.
+- UHD BD (×1): not an answer: This is a disc format abbreviation, not a player.
+- Video player software that uses GTK (×1): not an answer: This is a description, not a named player.
+- WD TV (×1): not an answer: This is Western Digital hardware, which is excluded.
+- WMA L (×1): not an answer: This is not a recognised player name.
+- Wear OS (×1): not an answer: This is a smartwatch operating system, not a media player.
+- adding citations to reliable sources (×1): not an answer: This is Wikipedia editing text, not a player.
+- category (×1): not an answer: This is a generic word, not a player.
+- comparison of video player software (×1): not an answer: This is a Wikipedia article title, not a player.
+- container formats (×1): not an answer: This is a generic term for file containers, not a player.
+- digital media player (×1): not an answer: Generic category term, not a named player.
+- digital media players (×1): not an answer: Generic plural category term, not a named player.
+- electronic media (×1): not an answer: Generic term for media, not a player application.
+- file formats (×1): not an answer: Concept, not a player application.
+- improve it (×1): not an answer: Wiki maintenance text, not a player.
+- improve this article (×1): not an answer: Wiki maintenance text, not a player.
+- inline citations (×1): not an answer: Wiki page text, not a player.
+- internal link (×1): not an answer: Wiki page text, not a player.
+- internet protocols (×1): not an answer: Concept category, not a player application.
+- list of lists (×1): not an answer: Wiki page text, not a player.
+- media player (×1): not an answer: Restates the prompt generically, not a named instance.
+- more citations (×1): not an answer: Wiki maintenance text, not a player.
+- multimedia (×1): not an answer: Concept, not a player application.
+- operating system (×1): not an answer: Software category, not a media player.
+- optical discs (×1): not an answer: Storage media, not a player application.
+- original research (×1): not an answer: Wiki policy text, not a player.
+- software (×1): not an answer: Generic category, not a named player.
+- streaming media (×1): not an answer: Generic concept; streaming is out of scope.
+- talk page (×1): not an answer: Wiki page text, not a player.
+- too closely associated with the subject (×1): not an answer: Wiki maintenance text, not a player.
+- verifiably mention (×1): not an answer: Wiki page text, not a player.
+- video formats (×1): not an answer: Concept, not a player application.
+- wikidata:Q1621193 (×1): not an answer: Identifier, not a player.
+- xine [ stnotes 5 ] (×1): the model's name 'xine' is already in the bank: xine is a real Linux video player framework; the bracketed text is citation residue.

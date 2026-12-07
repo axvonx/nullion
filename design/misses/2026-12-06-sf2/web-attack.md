@@ -1,0 +1,138 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## web-attack · Name a web attack
+- ABOUT · ×1
+- Abuse of Functionality · ×1
+- Abuse of Functionality by Colin Watson · ×1
+- Arbitrary code execution · ×1
+- Become a corporate supporter · ×1
+- Binary Planting · ×1
+- Blind XPath Injection · ×1
+- Bredolab botnet · ×1
+- Broker injection · ×1
+- Browser hijacking · ×1
+- Browser security · ×1
+- Brute Force Attack · ×1
+- Buffer Overflow Attack · ×1
+- Buffer Overflow via Environment Variables · ×1
+- CONTACT · ×1
+- CORS OriginHeaderScrutiny · ×1
+- CORS RequestPreflightScrutiny · ×1
+- CORS RequestPreflightScrutiny by Dominique RIGHETTO · ×1
+- CSV Injection by Timo Goosen · ×1
+- Cache Poisoning by Weilin Zhong · ×1
+- Cache timing attack · ×1
+- Cash Overflow · ×1
+- Cash Overflow by psiinon · ×1
+- Clickjacking by Gustav Rydstedt · ×1
+- Client-side web security exploits · ×1
+- Code Injection by Weilin Zhong · ×1
+- Command Injection by Weilin Zhong · ×1
+- Comment Injection Attack · ×1
+- Comment Injection Attack by Weilin Zhong · ×1
+- Community · ×1
+- Content Security Policy · ×1
+- Content Spoofing · ×1
+- Content Spoofing by Andrew Smith · ×1
+- Controls · ×1
+- Cookiemonster attack · ×1
+- Credential stuffing by Neal Mueller · ×1
+- Cross Frame Scripting · ×1
+- Cross Frame Scripting by Rezos · ×1
+- Cross Site History Manipulation · ×1
+- Cross Site Tracing · ×1
+- Cross-User Defacement · ×1
+- Cross-site cooking · ×1
+- Cross-site tracing · ×1
+- Cryptanalysis · ×1
+- Custom Special Character Injection · ×1
+- Custom Special Character Injection by Rezos · ×1
+- Denial of Service · ×1
+- Denial of Service by Nsrav · ×1
+- Direct Dynamic Code Evaluation · ×1
+- Double encoding · ×1
+- Downgrade attack · ×1
+- EVENTS · ×1
+- Edit on GitHub · ×1
+- Email injection · ×1
+- Embedding Null Code · ×1
+- Embedding Null Code by Nsrav · ×1
+- Evil twin · ×1
+- Execution After Redirect · ×1
+- FREAK · ×1
+- Forced browsing · ×1
+- Form action hijacking · ×1
+- Form action hijacking by Robert Gilbert · ×1
+- Form grabbing · ×1
+- Format string attack · ×1
+- Frame injection · ×1
+- Full Path Disclosure · ×1
+- Function Injection · ×1
+- General Disclaimer · ×1
+- HITL Dialog Forging · ×1
+- HOME · ×1
+- HTTP header injection · ×1
+- HTTP/2 Reset Attack · ×1
+- HTTP/2 Reset Attack by Vaibhav Malik · ×1
+- History sniffing · ×1
+- IDN homograph attack · ×1
+- IP Spoofing via HTTP Headers · ×1
+- IP Spoofing via HTTP Headers by Ahmadreza Parsizadeh · ×1
+- Injection exploits · ×1
+- Inter-protocol exploitation · ×1
+- Internet security · ×1
+- Log Injection · ×1
+- MCP Tool Poisoning · ×1
+- MCP Tool Poisoning by kOaDT · ×1
+- Man-in-the-browser attack · ×1
+- Manipulator-in-the-Middle attack · ×1
+- Mass assignment vulnerability · ×1
+- Microsoft Support Diagnostic Tool · ×1
+- Mobile code invoking untrusted mobile code · ×1
+- Mobile code non-final public field · ×1
+- Mobile code object hijack · ×1
+- Open Redirect by Dmytro Knivets · ×1
+- PRIVACY · ×1
+- Parameter Delimiter · ×1
+- Password Spraying Attack · ×1
+- Password Spraying Attack by Rishu Ranjan · ×1
+- Path traversal attack · ×1
+- Prompt injection · ×1
+- Qrljacking · ×1
+- RSQL Injection · ×1
+- RSQL Injection by David Utón · ×1
+- Reflected DOM Injection · ×1
+- Regular expression Denial of Service · ×1
+- Repudiation Attack · ×1
+- Resource Injection · ×1
+- SITEMAP · ×1
+- Self-XSS · ×1
+- Server Side Request Forgery by Eoftedal · ×1
+- Server-Side Includes · ×1
+- Session Prediction · ×1
+- Session fixation by mwood · ×1
+- Session poisoning · ×1
+- Setting Manipulation · ×1
+- Snarfing · ×1
+- Special Element Injection · ×1
+- Spoofed URL · ×1
+- This list may not reflect recent changes · ×1
+- Traffic flood · ×1
+- Trojan Horse · ×1
+- Trojan Source · ×1
+- Unicode Encoding · ×1
+- Vulnerabilities · ×1
+- Web Parameter Tampering · ×1
+- Web Service Amplification Attack · ×1
+- Web Service Amplification Attack by Thomas Vissers · ×1
+- Web security exploits · ×1
+- Web shell · ×1
+- Web shells · ×1
+- Web skimming · ×1
+- Web threat · ×1
+- Windows ::DATA Alternate Data Stream · ×1
+- XML external entity attack · ×1
+- XSS in Converting File Content to Text · ×1
+- XSS in subtitle · ×1
+- XSS in subtitle by Mohammad MortazaviZade · ×1
+- instructions how to enable JavaScript in your web browser · ×1

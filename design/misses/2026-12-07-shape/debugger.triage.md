@@ -1,0 +1,257 @@
+# Missed-guess triage: debugger.md (2026-12-07)
+
+## debugger · Name a debugger
+
+- Dynamic debugging technique (×1): already in the bank
+- Undo LiveRecorder (×1): already in the bank
+- ARM Development Studio 5 (×1): **to the Inbox** as ARM Development Studio 5 (leak): ARM DS-5 is a commercial IDE with a debugger for ARM targets, supporting breakpoints, stepping, and variable inspection.
+- ARM architecture (×1): not an answer: This is a processor architecture, not a debugger.
+- AddressSanitizer (×1): not an answer: It detects memory errors but offers no breakpoints, stepping, or variable inspection.
+- Agile (×1): not an answer: This is a software development methodology, not a debugger.
+- Artificial intelligence (×1): not an answer: This is a field of study, not a debugger.
+- Automatic Reference Counting (×1): not an answer: This is a memory management technique, not a debugger.
+- Automatic memory management (×1): not an answer: This is a general concept, not a debugger.
+- Automatic variable (×1): not an answer: This is a programming language concept, not a debugger.
+- BEAM (×1): not an answer: This is the Erlang virtual machine, not a debugger, although it has separate debugging tools.
+- Boehm garbage collector (×1): not an answer: This is a garbage collector, not a debugger.
+- Buffer over-read (×1): not an answer: This is a type of software vulnerability, not a debugger.
+- Build automation (×1): not an answer: This is a general practice, not a debugger.
+- C dynamic memory allocation (×1): not an answer: This is a programming concept, not a debugger.
+- CA/EZTEST (×1): **to the Inbox** (judge unsure) as CA/EZTEST (heisenbug): I am not certain this is a debugger; it may be a CA test tool, so it goes to review.
+- CPython and PyPy (×1): not an answer: These are Python interpreter implementations, not debuggers.
+- Cheney's algorithm (×1): not an answer: This is a garbage collection algorithm, not a debugger.
+- Cleanroom (×1): not an answer: This is a software development methodology, not a debugger.
+- Common Language Runtime (×1): not an answer: This is the .NET execution engine, not a debugger.
+- Comparison of Free Memory Checkers (×1): not an answer: This is a page title, not a named debugger.
+- Comparison of debuggers (×1): not an answer: This is a page title, not a named debugger.
+- Compilation strategies (×1): not an answer: This is a general concept, not a debugger.
+- Compile and go system (×1): not an answer: This is a development workflow concept, not a debugger.
+- Compiler (×1): not an answer: This is a general category of tool, not a named debugger.
+- Computer programming (×1): not an answer: This is a general field, not a debugger.
+- Computer programming portal (×1): not an answer: This is a Wikipedia portal page, not a debugger.
+- Computer science (×1): not an answer: A academic field, not a program.
+- Concurrent mark sweep collector (×1): not an answer: A garbage-collection algorithm, not a debugger.
+- Configuration management (×1): not an answer: A practice, not a debugger.
+- Construction (×1): not an answer: A generic word, not a debugger.
+- Crackme (×1): not an answer: A reverse-engineering challenge program, not a debugger.
+- Cray (×1): not an answer: A computer manufacturer, not a named debugger.
+- Dangling pointer (×1): not an answer: A bug type, not a debugger.
+- Debugger (×1): not an answer: A generic category, not a named instance.
+- Debugger front-ends (×1): not an answer: A generic category, not a named instance.
+- Debugging (×1): not an answer: An activity, not a named program.
+- Debugging Tools for Windows (×1): **to the Inbox** as Debugging Tools for Windows (leak): Microsoft's named debugger suite (WinDbg, KD, NTSD) that inspects and controls programs.
+- Deployment (×1): not an answer: A process, not a debugger.
+- Deployment management (×1): not an answer: A process, not a debugger.
+- Design (×1): not an answer: A generic word, not a debugger.
+- DevOps (×1): not an answer: A practice, not a debugger.
+- Documentation (×1): not an answer: Text, not a debugger.
+- DynamoRIO § Dr. Memory (×1): **to the Inbox** as Dr. Memory (heisenbug): A memory debugger built on DynamoRIO that instruments and inspects running programs for memory errors.
+- Electrical and electronics engineering (×1): not an answer: An academic field, not a debugger.
+- Engineering (×1): not an answer: A generic field, not a debugger.
+- Execution Runtime system (×1): not an answer: A generic category, not a named debugger.
+- FASTMM4 (×1): not an answer: A memory manager library, not a debugger.
+- FreeBSD (×1): not an answer: An operating system, not a debugger.
+- GCC (×1): not an answer: A compiler, not a debugger.
+- GNU Compiler Collection (×1): not an answer: A compiler suite, not a debugger.
+- GNU GPL (×1): not an answer: A software licence, not a debugger.
+- GNU LGPL (×1): not an answer: A software license, not a debugger.
+- Garbage collection (×1): not an answer: A memory-management concept, not a program.
+- Garbage-first collector (×1): not an answer: A garbage collector in the JVM, not a debugger.
+- General concepts (×1): not an answer: Not a named program.
+- Glasgow Haskell Compiler (×1): **to the Inbox** as Glasgow Haskell Compiler (leak): GHC's interactive environment GHCi has breakpoints, stepping and variable inspection.
+- Hunting Memory Bugs (×1): **to the Inbox** (judge unsure) as Hunting Memory Bugs (leak): Unrecognised title, possibly a article or chapter rather than a debugger.
+- Hunting Memory Bugs " by Ivan Skytte Jørgensen (×1): **to the Inbox** (judge unsure) as Hunting Memory Bugs " by Ivan Skytte Jørgensen (leak): Unrecognised titled work with an author, not clearly a debugger program.
+- IBM Rational Purify (×1): **to the Inbox** (judge unsure) as IBM Rational Purify (leak): A memory-error checker that instruments programs, but it is unclear it offers breakpoints or stepping.
+- ISBN (×1): not an answer: A book identifier standard, not a debugger.
+- ISO 9001 (×1): not an answer: A quality-management standard, not a debugger.
+- ISO/IEC standards (×1): not an answer: A category of standards, not a debugger.
+- If not (×1): not an answer: Not a debugger; it is a fragment of text.
+- In-system programming (×1): not an answer: A programming technique, not a program.
+- Incremental (×1): not an answer: An adjective, not a debugger.
+- Infrastructure as code (×1): not an answer: A practice, not a debugger.
+- Input–output memory management unit (×1): not an answer: A hardware component, not a debugger.
+- Intel (×1): not an answer: A company name, not a named debugger.
+- Interactive Disassembler (×1): **to the Inbox** as IDA Pro (leak): IDA Pro is a disassembler that includes a debugger with breakpoints and stepping.
+- Intermediate representation (×1): not an answer: A compiler concept, not a program.
+- JSTOR (×1): not an answer: A digital library, not a debugger.
+- Java (×1): not an answer: A programming language, not a debugger.
+- Java Platform Debugger Architecture (×1): **to the Inbox** (judge unsure) as Java Platform Debugger Architecture (leak): A debugging architecture (JPDA) implemented by tools such as jdb; unclear whether it counts as a named program.
+- Java virtual machine (×1): not an answer: A runtime, not a debugger.
+- JavaScript (×1): not an answer: A programming language, not a debugger.
+- John Wiley & Sons (×1): not an answer: A publisher, not a debugger.
+- Kanban (×1): not an answer: Kanban is a workflow method, not a program that runs or inspects other programs.
+- LLVM (×1): not an answer: LLVM is a compiler infrastructure; its debugger, LLDB, is a separate named program.
+- LeSS (×1): not an answer: LeSS is a scaling framework for Scrum, not a debugger.
+- Lean SD (×1): not an answer: Lean software development is a methodology, not a debugger.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance page text, not a debugger.
+- License (×1): not an answer: A license is a legal term, not a debugger.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a debugger.
+- List of debuggers (×1): not an answer: This is a Wikipedia list title, not a named debugger.
+- List of performance analysis tools (×1): not an answer: This is a Wikipedia list title, not a named debugger.
+- List of tools for static code analysis (×1): not an answer: This is a Wikipedia list title, not a named debugger.
+- MSVC (×1): not an answer: MSVC is Microsoft's C/C++ compiler, not a debugger.
+- Maintenance (×1): not an answer: Maintenance is a software lifecycle activity, not a debugger.
+- Managed (×1): not an answer: Managed is a generic adjective, not a debugger.
+- Mark–compact algorithm (×1): not an answer: This is a garbage collection algorithm, not a debugger.
+- Memory debugger (×1): not an answer: This is a generic category, not a named program.
+- Memory management (×1): not an answer: Memory management is a general concept, not a debugger.
+- Memory management algorithms (×1): not an answer: This is a general concept, not a debugger.
+- Memory management as a function of an operating system (×1): not an answer: This is an OS concept, not a debugger.
+- Memory management software (×1): not an answer: This is a generic category, not a named debugger.
+- Memory management unit (×1): not an answer: An MMU is a hardware component, not a debugger.
+- Memory protection (×1): not an answer: Memory protection is a general concept, not a debugger.
+- Methodologies (×1): not an answer: This is a generic plural noun, not a debugger.
+- Microsoft Visual Studio (×1): **to the Inbox** as Microsoft Visual Studio (npe): Visual Studio's built-in debugger supports breakpoints, stepping, and variable inspection.
+- Name (×1): not an answer: A bare word, not a named debugger.
+- NetBSD (×1): not an answer: NetBSD is an operating system, not a debugger.
+- Nexus (×1): **to the Inbox** (judge unsure) as Nexus (heisenbug): I don't recognise this as a debugger; it needs a reviewer's check.
+- Notable compilers and toolchains (×1): not an answer: This is a Wikipedia section heading, not a named debugger.
+- Notable runtimes (×1): not an answer: This is page text, not a named debugger.
+- OLIVER (×1): **to the Inbox** (judge unsure) as OLIVER (heisenbug): I don't recognise this as a debugger; it needs a reviewer's check.
+- OS X (×1): not an answer: This is an operating system, not a debugger.
+- Objective-C and Swift 's (×1): not an answer: This is a fragment of page text, not a debugger.
+- Octal Debugging Technique (×1): not an answer: This is a generic phrase, not a named debugger program.
+- OpenRCE (×1): not an answer: OpenRCE is a reverse-engineering community site, not a debugger program.
+- Optimizing compiler (×1): not an answer: This is a generic compiler category, not a debugger.
+- Oracle Solaris Studio (×1): **to the Inbox** as Oracle Solaris Studio (race): This suite bundles the dbx debugger, which runs and inspects programs.
+- Part of a series on (×1): not an answer: This is page text, not a debugger.
+- Perl (×1): not an answer: Perl is a programming language; its debugger is perl5db, which the guess does not name.
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP (×1): not an answer: This is a list of software practices and page text, not a debugger.
+- Processes (×1): not an answer: This is a generic operating-system concept, not a debugger.
+- Profiler (×1): not an answer: This is a generic tool category, not a named debugger.
+- Profiling (×1): not an answer: This is a generic technique, not a named debugger.
+- Program animation (×1): not an answer: This is a generic concept, not a named debugger.
+- Program execution (×1): not an answer: This is a generic concept, not a named debugger.
+- Programming languages (×1): not an answer: This is a generic category, not a debugger.
+- Programming languages C (×1): not an answer: This is a generic category with a fragment, not a debugger.
+- Project management (×1): not an answer: This is an unrelated topic, not a debugger.
+- Prototyping (×1): not an answer: This is a generic development method, not a debugger.
+- Python (×1): not an answer: Python is a programming language; its debugger is pdb, which the guess does not name.
+- Quality assurance (×1): not an answer: This is a generic discipline, not a debugger.
+- Record and replay debugging (×1): not an answer: This is a technique, not a named debugger program.
+- Reference counting (×1): not an answer: A memory management technique, not a debugger.
+- Region-based memory management (×1): not an answer: A memory management technique, not a debugger.
+- Release automation (×1): not an answer: A general practice, not a debugger.
+- Requirements (×1): not an answer: A software engineering concept, not a debugger.
+- Rubber duck debugging (×1): not an answer: A debugging method with no program that runs or inspects code.
+- Runtime error detection (×1): not an answer: A generic category, not a named program.
+- Rust (×1): not an answer: A programming language, not a debugger.
+- SAFe (×1): not an answer: An agile scaling framework, not a debugger.
+- Scrum (×1): not an answer: An agile process framework, not a debugger.
+- Software development (×1): not an answer: A general field, not a debugger.
+- Software engineering (×1): not an answer: A general field, not a debugger.
+- Software testing (×1): not an answer: A general activity, not a debugger.
+- Solaris (×1): not an answer: An operating system, not a debugger.
+- Source code Object code Bytecode Machine code Microcode (×1): not an answer: A list of code representations, not a debugger.
+- Spiral (×1): not an answer: A software development process model, not a debugger.
+- Spy-Bi-Wire (×1): not an answer: A two-wire debug interface protocol for TI microcontrollers, not a program that debugs.
+- Stand-up (×1): not an answer: An agile meeting, not a debugger.
+- Static memory allocation (×1): not an answer: A memory allocation technique, not a debugger.
+- Strong reference (×1): not an answer: A memory management concept, not a debugger.
+- Testing (×1): not an answer: A general activity, not a named debugger.
+- Time travel debugging (×1): not an answer: A debugging technique, not a named program.
+- Tools (×1): not an answer: A generic term, not a named debugger.
+- Tracing garbage collection (×1): not an answer: A memory management technique, not a debugger.
+- Tracing just-in-time (×1): not an answer: A compilation technique, not a debugger.
+- Transcompilation (×1): not an answer: A source-to-source compilation technique, not a debugger.
+- Translation Compiler (×1): not an answer: A translation tool, not a program that runs or inspects another program with breakpoints or stepping.
+- Translation lookaside buffer (×1): not an answer: A CPU hardware cache for address translation, not a debugger.
+- Unix (×1): not an answer: An operating system family, not a debugger.
+- Unreachable memory (×1): not an answer: A memory-management concept, not a named program.
+- V model (×1): not an answer: A software development lifecycle model, not a debugger.
+- V8 (×1): **to the Inbox** as V8 (heisenbug): Google's JavaScript engine, whose V8 Inspector protocol provides breakpoints, stepping and variable inspection.
+- Valgrind § Memcheck (×1): **to the Inbox** as Valgrind (race): Valgrind's built-in gdbserver (vgdb) supports breakpoints and inspection; Memcheck is one of its tools.
+- Virtual 8086 mode (×1): not an answer: An x86 CPU operating mode, not a debugger.
+- Virtual memory compression (×1): not an answer: An operating system memory technique, not a debugger.
+- Visual Studio Debugger (×1): **to the Inbox** as Visual Studio Debugger (npe): The debugger component of Microsoft's Visual Studio IDE, with breakpoints, stepping and variable inspection.
+- Waterfall (×1): not an answer: A sequential software development model, not a debugger.
+- Windows (×1): not an answer: An operating system family, not a debugger.
+- adding citations to reliable sources (×1): not an answer: A Wikipedia editing instruction, not a debugger.
+- assembly language (×1): not an answer: A low-level programming language category, not a named debugger.
+- books (×1): not an answer: Not a debugger.
+- breakpoint (×1): not an answer: A debugging concept, not a named program.
+- breakpoints (×1): not an answer: A debugging concept, not a named program.
+- buffer overflow (×1): not an answer: A memory-safety vulnerability, not a debugger.
+- buffer overflows (×1): not an answer: A memory-safety vulnerability, not a debugger.
+- bugs (×1): not an answer: Software defects, not a debugger.
+- category (×1): not an answer: A generic term, not a debugger.
+- citation needed (×1): not an answer: A Wikipedia template or joke, not a debugger.
+- command line interfaces (×1): not an answer: A user interface category, not a named debugger.
+- computer program (×1): not an answer: A generic term, not a named debugger.
+- computer programs (×1): not an answer: A generic term, not a named debugger.
+- copy protection (×1): not an answer: A technique for preventing software copying, not a program that debugs.
+- crt0 (×1): not an answer: Startup code that runs before main(), not a debugger.
+- debugWIRE (×1): not an answer: An on-chip debug protocol and interface, not a named program that debugs another program.
+- debugger (×1): not an answer: A generic term, not a named instance.
+- debuggers (×1): not an answer: A generic plural term, not a named instance.
+- device driver (×1): not an answer: A category of software that controls hardware, not a debugger.
+- digital rights management (×1): not an answer: A content-protection concept, not a debugger.
+- disassembly (×1): not an answer: A process of converting machine code to assembly, not a named debugger.
+- dlmalloc (×1): not an answer: A memory allocator library, not a debugger.
+- dmalloc (×1): not an answer: A debug memory allocation library for leak detection, not a program that sets breakpoints or steps through code.
+- dynamic memory (×1): not an answer: A general memory concept, not a debugger.
+- embedded systems (×1): not an answer: A category of computer systems, not a debugger.
+- exception (×1): not an answer: A programming concept, not a debugger.
+- executing (×1): not an answer: A generic verb, not a named program.
+- fault coverage (×1): not an answer: A testing metric, not a debugger.
+- full citation needed (×1): not an answer: Wikipedia page text, not a debugger.
+- garbage collection (×1): not an answer: A memory management technique, not a debugger.
+- graphical user interface (×1): not an answer: A category of user interface, not a debugger.
+- heisenbugs (×1): not an answer: A type of bug, not a debugger.
+- iOS (×1): not an answer: Apple's mobile operating system, not a debugger.
+- improve it (×1): not an answer: Wikipedia page text, not a debugger.
+- improve this article (×1): not an answer: Wikipedia page text, not a debugger.
+- in-circuit debugger (×1): not an answer: A generic hardware category, not a specific named program.
+- inline citations (×1): not an answer: Wikipedia page text, not a debugger.
+- instruction path lengths (×1): not an answer: A performance metric, not a debugger.
+- instruction set simulator (×1): not an answer: A generic category of tool, not a named debugger.
+- jemalloc (×1): not an answer: A memory allocator, not a program that runs or inspects another with breakpoints, stepping, or variable inspection.
+- libcwd (×1): not an answer: A C++ debugging library for memory and debug output, not a debugger with breakpoints or stepping.
+- libumem (×1): not an answer: A user-level memory allocator with debugging hooks, not a debugger with breakpoints or stepping.
+- macOS (×1): not an answer: An operating system, not a debugger.
+- machine code (×1): not an answer: Executable instructions, not a program.
+- mainframe (×1): not an answer: A class of computer, not a debugger.
+- malloc (×1): not an answer: A memory allocation function, not a debugger.
+- managed code (×1): not an answer: A programming concept, not a debugger.
+- memory debugger (×1): not an answer: A generic category, not a named program.
+- memory leaks (×1): not an answer: A bug type, not a debugger.
+- mimalloc (×1): not an answer: A memory allocator, not a debugger.
+- more citations (×1): not an answer: Page text, not a debugger.
+- mtrace (×1): not an answer: A glibc tool that logs malloc calls, without breakpoints, stepping, or variable inspection.
+- new and delete (×1): not an answer: C++ memory operators, not a debugger.
+- news (×1): not an answer: Not a debugger.
+- newspapers (×1): not an answer: Not a debugger.
+- original research (×1): not an answer: Not a debugger.
+- page fault (×1): not an answer: A memory event, not a debugger.
+- performance analyser (×1): not an answer: A generic category, not a named debugger.
+- portability (×1): not an answer: A software quality, not a debugger.
+- profiler (×1): not an answer: A generic category that measures performance, not a named debugger.
+- program animation (×1): not an answer: A generic visualization concept, not a named debugger.
+- programming (×1): not an answer: A general activity, not a debugger.
+- programming bug (×1): not an answer: A defect, not a debugger.
+- ptmalloc (×1): not an answer: A glibc heap allocator, not a program that runs or inspects other programs.
+- removed (×1): not an answer: A plain word, not a named program.
+- running (×1): not an answer: A plain word, not a named program.
+- runtimes (×1): not an answer: A generic category, not a named program.
+- scholar (×1): not an answer: Not a debugger; at most a search service.
+- software (×1): not an answer: Too generic to name a debugger.
+- software aging (×1): not an answer: A reliability concept, not a debugger.
+- software anomalies (×1): not an answer: A generic concept, not a debugger.
+- software cracking (×1): not an answer: An activity, not a named debugger.
+- source code (×1): not an answer: A generic artifact, not a debugger.
+- static analysis tools (×1): not an answer: A category of tools, not a named debugger, and static analysis does not run programs.
+- static code analysis (×1): not an answer: A technique, not a named debugger.
+- stepping (×1): not an answer: A debugger feature, not a named debugger.
+- storage violations (×1): not an answer: A generic error category, not a debugger.
+- synthesis (×1): not an answer: A generic word, not a debugger.
+- talk page (×1): not an answer: A wiki discussion page, not a debugger.
+- time travel debugger (×1): **to the Inbox** as Time Travel Debugging (TTD) (race): Microsoft's WinDbg includes a named Time Travel Debugging feature that records and replays execution.
+- time travel debugging (×1): the model's name 'Time Travel Debugging (TTD)' is **in the Inbox only: still rejected in play**: Microsoft's WinDbg includes a named Time Travel Debugging feature that records and replays execution.
+- tools (×1): not an answer: Too generic to name a debugger.
+- transaction processing (×1): not an answer: A database concept, not a debugger.
+- trap flag (×1): not an answer: The x86 TF CPU flag used for single-stepping, not a named debugger.
+- user experience (×1): not an answer: A design concept, not a debugger.
+- verifiably mention (×1): not an answer: Not a recognizable name or debugger.
+- verifying (×1): not an answer: A plain word, not a named program.
+- x86 memory segmentation (×1): not an answer: A CPU memory architecture feature, not a debugger.
+- z/OS (×1): not an answer: z/OS is IBM's mainframe operating system, not a program that runs or inspects another program; its debugger is Debug Tool, which is a separate product.

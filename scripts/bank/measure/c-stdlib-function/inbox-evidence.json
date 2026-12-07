@@ -1,0 +1,122 @@
+{
+ "atomic_load": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "csqrt": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "fgetwc": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "free_sized": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "gets": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "longjmp": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "setjmp": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "signal": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "towupper": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "va_arg": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "va_copy": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "va_end": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "va_start": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "wcscpy": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "wcslen": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

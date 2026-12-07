@@ -1,0 +1,171 @@
+# Missed-guess triage: lock.md (2026-12-06)
+
+## lock · Name a type of lock
+
+- Acquiring a Mutex (×1): not an answer: A how-to heading about an operation on a mutex, not a lock type.
+- Acquiring a Read Lock (×1): not an answer: A how-to heading about an operation, not a named lock type.
+- Acquiring a Spin Lock (×1): not an answer: A how-to heading about an operation, not a named lock type.
+- Acquiring a Write Lock (×1): not an answer: A how-to heading about an operation, not a named lock type.
+- Asynchronous I/O (×1): not an answer: An I/O model, not a locking or mutual-exclusion scheme.
+- Asynchronous Signals (×1): not an answer: Refers to signal handling, not a locking primitive.
+- Attribute Object (×1): not an answer: A configuration object for threads or mutexes, not a lock.
+- Avoiding Deadlock (×1): not an answer: A goal or technique, not a type of lock.
+- Building Your Own Stack (×1): not an answer: Refers to stack construction, unrelated to locking.
+- Cancellation Points (×1): not an answer: A thread-cancellation concept, not a lock.
+- Cancelling a Thread (×1): not an answer: A thread operation, not a lock.
+- Choosing the Right Fork (×1): not an answer: Refers to process forking, not a lock.
+- Comparing Primitives (×1): not an answer: A comparison topic, not a named lock.
+- Comparing Thread IDs (×1): not an answer: Refers to thread identity comparison, not a lock.
+- Completion Semantics (×1): not an answer: An I/O or operation concept, not a lock.
+- Continuation Semantics (×1): not an answer: A control-flow concept, not a lock.
+- Creating a Thread (×1): not an answer: A thread operation, not a lock.
+- Destroying Attributes (×1): not an answer: An object-cleanup operation, not a lock.
+- Destroying a Mutex (×1): not an answer: A cleanup operation on a mutex, not a lock type.
+- Destroying a Spin Lock (×1): not an answer: A cleanup operation on a spin lock, not a lock type.
+- Detaching a Thread (×1): not an answer: A thread operation, not a lock.
+- Document Information (×1): not an answer: A documentation heading, not a lock.
+- Documentation Home (×1): not an answer: A documentation heading, not a lock.
+- Fair Share Scheduling (×1): not an answer: A CPU scheduling algorithm, not a locking scheme.
+- Finding Deadlocks (×1): not an answer: A debugging task, not a type of lock.
+- Get the Thread Priority (×1): not an answer: This is a thread-scheduling operation, not a lock or mutual-exclusion primitive.
+- Getting the Scope (×1): not an answer: This is a thread-attribute query, not a locking mechanism.
+- Getting the Stack Size (×1): not an answer: This is a thread-attribute query, not a locking mechanism.
+- Increment a Semaphore (×1): not an answer: This describes an operation on a semaphore, not a named lock primitive.
+- Initialize a Mutex (×1): not an answer: This describes an initialization operation, not a named lock primitive.
+- Initialize a Semaphore (×1): not an answer: This describes an initialization operation, not a named lock primitive.
+- Initializing Attributes (×1): not an answer: This is a generic setup task, not a named locking primitive.
+- Initializing a Mutex (×1): not an answer: This describes an initialization operation, not a named lock primitive.
+- Invariants and Locks (×1): not an answer: This is a general programming topic, not a specific lock.
+- Lifecycle of a Thread (×1): not an answer: This describes thread states, not a locking mechanism.
+- Locking Guidelines (×1): not an answer: These are usage guidelines, not a named lock.
+- Lost Wake-Up Problem (×1): not an answer: This is a concurrency bug pattern, not a lock.
+- Major API Differences (×1): not an answer: This is a documentation topic, not a locking mechanism.
+- Multithreading Concepts (×1): not an answer: This is a broad topic, not a specific lock.
+- Multithreading Terms (×1): not an answer: This is a broad topic, not a specific lock.
+- Operations on Signals (×1): not an answer: This describes operations, not a named locking primitive.
+- Process Creation (×1): not an answer: This is an OS process operation, not a locking mechanism.
+- Realtime Scheduling (×1): not an answer: This is a CPU scheduling policy, not a locking mechanism.
+- Reentrant Function (×1): not an answer: This is a function property, not a lock.
+- Releasing a Mutex (×1): not an answer: This describes an operation, not a named lock primitive.
+- Set the Thread Priority (×1): not an answer: This is a thread-scheduling operation, not a lock.
+- Setting Detach State (×1): not an answer: This is a thread-attribute setting, not a locking mechanism.
+- Setting the Scope (×1): not an answer: This is a thread-attribute setting, not a locking mechanism.
+- Setting the Stack Size (×1): not an answer: This is a thread-attribute setting, not a locking mechanism.
+- Simple Threads Example (×1): not an answer: This is a code example topic, not a locking mechanism.
+- Synchronizing Threads (×1): not an answer: A generic description of a goal, not a named locking primitive, algorithm or scheme.
+- Synchronous Signals (×1): not an answer: Refers to a signal-handling concept, not a locking or mutual-exclusion mechanism.
+- Tamed Asynchrony (×1): not an answer: Not a recognised named locking or synchronization scheme.
+- Terminate a Thread (×1): not an answer: An action on threads, not a lock type.
+- Terminating a Thread (×1): not an answer: An action on threads, not a lock type.
+- The Pthreads Library (×1): not an answer: A threading library; it provides locks but is not itself a lock type.
+- Thread Cancellation (×1): not an answer: A thread-control mechanism, not a locking primitive.
+- Thread Pool Functions (×1): not an answer: Concerns managing worker threads, not locking.
+- Thread Scheduling (×1): not an answer: Concerns CPU allocation to threads, not mutual exclusion.
+- Thread Synchronization (×1): not an answer: A general category rather than a specific named lock, algorithm or scheme.
+- Thread-Directed Signals (×1): not an answer: A signal-delivery concept, not a locking mechanism.
+- Timeshare Scheduling (×1): not an answer: A CPU scheduling policy, not a locking mechanism.
+- Unblock All Threads (×1): not an answer: An action, not a named lock type.
+- Unblock One Thread (×1): not an answer: An action, not a named lock type.
+- Unblocking All Threads (×1): not an answer: An action, not a named lock type.
+- Unblocking One Thread (×1): not an answer: An action, not a named lock type.
+- Underlying Architecture (×1): not an answer: Refers to hardware or system design, not a locking primitive.
+- Unlocking a Mutex (×1): not an answer: Describes an operation on a mutex rather than naming a type of lock.
+- Unlocking a Spin Lock (×1): not an answer: Describes an operation on a spinlock rather than naming a type of lock.
+- Unsafe Libraries (×1): not an answer: Refers to thread-unsafe code, not a locking mechanism.
+- User-Level Threads (×1): not an answer: A threading model, not a locking primitive.
+- Using Read-Write Locks (×1): the model's name 'Read-Write Lock' is already in the bank: A read-write lock is a real locking primitive that allows concurrent readers or one writer.
+- Using Spin Locks (×1): the model's name 'Spinlock' is already in the bank: A spinlock is a real locking primitive where a thread busy-waits until the lock is free.
+- Virtual Forks???vfork (×1): not an answer: vfork is a process-creation system call, not a locking primitive.
+- Waiting for a Condition (×1): not an answer: Describes an action on a condition variable, which is not itself a mutual-exclusion primitive.
+- What is a Thread Pool? (×1): not an answer: A thread pool is a concurrency scheme for reusing threads, not a lock.
+- Yield Thread Execution (×1): not an answer: Yielding the CPU is scheduling behaviour, not a locking primitive.
+- completions (×1): not an answer: Linux completions signal finished work and are not mutual-exclusion locks.
+- cond_broadcast Syntax (×1): not an answer: This is a manual-page heading for a condition-variable call, not a named lock.
+- cond_destroy Syntax (×1): not an answer: This is a manual-page heading for a condition-variable call, not a named lock.
+- cond_init Return Values (×1): not an answer: This is a manual-page heading, not a named lock.
+- cond_init Syntax (×1): not an answer: This is a manual-page heading, not a named lock.
+- cond_signal Syntax (×1): not an answer: This is a manual-page heading for a condition-variable call, not a named lock.
+- cond_timedwait Syntax (×1): not an answer: This is a manual-page heading for a condition-variable call, not a named lock.
+- cond_wait Return Values (×1): not an answer: This is a manual-page heading, not a named lock.
+- cond_wait Syntax (×1): not an answer: This is a manual-page heading, not a named lock.
+- condvar (×1): not an answer: A condition variable is a coordination primitive, not a lock or mutual-exclusion primitive.
+- cv_wait (×1): not an answer: This is a wait call on a condition variable, not a named lock.
+- include/linux/rtmutex.h (×1): not an answer: This is a header file path, not a named lock.
+- include/linux/rwsem.h (×1): not an answer: This is a header file path, not a named lock.
+- local_lock_t (×1): **to the Inbox** as local_lock_t (heisenbug): It is the Linux kernel's per-CPU local lock type, a real locking primitive that few players would recall.
+- lock (×1): not an answer: This is the generic concept, not a named type of lock.
+- msleep (×1): not an answer: This is a Linux sleep function, not a lock.
+- mutex_destroy Syntax (×1): not an answer: This is a manual-page heading, not a named lock.
+- mutex_lock Syntax (×1): not an answer: This is a manual-page heading, not a named lock.
+- mutex_trylock Syntax (×1): not an answer: This is a manual-page heading, not a named lock.
+- mutex_unlock Syntax (×1): not an answer: This is a manual-page heading, not a named lock.
+- pause (×1): not an answer: This is the pause(2) system call, not a lock.
+- preemption (×1): not an answer: Preemption is a scheduling concept, not a lock.
+- pthread_atfork Syntax (×1): not an answer: This is a manual-page heading, not a named lock.
+- pthread_cancel Syntax (×1): not an answer: This is a thread-cancellation function's syntax entry, not a lock.
+- pthread_create Syntax (×1): not an answer: This is a thread-creation function's syntax entry, not a lock.
+- pthread_detach Syntax (×1): not an answer: This is a thread-detachment function's syntax entry, not a lock.
+- pthread_equal Syntax (×1): not an answer: This is a thread-comparison function's syntax entry, not a lock.
+- pthread_exit Syntax (×1): not an answer: This is a thread-termination function's syntax entry, not a lock.
+- pthread_join Syntax (×1): not an answer: This is a thread-joining function's syntax entry, not a lock.
+- pthread_kill Syntax (×1): not an answer: This is a thread-signalling function's syntax entry, not a lock.
+- pthread_once Syntax (×1): not an answer: This is a one-time initialisation function's syntax entry, not a lock.
+- pthread_self Syntax (×1): not an answer: This is a thread-identity function's syntax entry, not a lock.
+- pthread_sigmask Syntax (×1): not an answer: This is a signal-mask function's syntax entry, not a lock.
+- raw_spinlock_t (×1): **to the Inbox** as raw_spinlock_t (race): It is the Linux kernel's non-preemptible spinlock type, documented in the kernel locking docs.
+- readers (×1): not an answer: It is an unnamed role rather than a specific lock; it only hints at a readers-writer lock.
+- rw_rdlock Return Values (×1): not an answer: This is a return-value section for a read-lock function, not a lock type.
+- rw_rdlock Syntax (×1): not an answer: This is a syntax entry for a read-lock function, not a lock type.
+- rw_tryrdlock Syntax (×1): not an answer: This is a syntax entry for a try-read-lock function, not a lock type.
+- rw_trywrlock Syntax (×1): not an answer: This is a syntax entry for a try-write-lock function, not a lock type.
+- rw_unlock Return Values (×1): not an answer: This is a return-value section for an unlock function, not a lock type.
+- rw_unlock Syntax (×1): not an answer: This is a syntax entry for an unlock function, not a lock type.
+- rw_wrlock Return Values (×1): not an answer: This is a return-value section for a write-lock function, not a lock type.
+- rw_wrlock Syntax (×1): not an answer: This is a syntax entry for a write-lock function, not a lock type.
+- rwlock_destroy Syntax (×1): not an answer: This is a syntax entry for a lock-destruction function, not a lock type.
+- rwlock_init Syntax (×1): not an answer: This is a syntax entry for a lock-initialisation function, not a lock type.
+- rwlock_t (×1): **to the Inbox** as rwlock_t (race): It is a real read-write lock type in Solaris threads and the Linux kernel.
+- sched_yield Syntax (×1): not an answer: This is a CPU-yield function's syntax entry, not a lock.
+- sem_destroy Syntax (×1): not an answer: This is a semaphore-destruction function's syntax entry, not a lock type.
+- sem_init Return Values (×1): not an answer: A man-page section header for a semaphore function, not a named lock type.
+- sem_post Return Values (×1): not an answer: A man-page section header for a semaphore operation, not a named lock type.
+- sem_trywait Syntax (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sem_wait Return Values (×1): not an answer: A man-page section header for a semaphore operation, not a named lock type.
+- sema (×1): the model's name 'Semaphore' is already in the bank: Common abbreviation of semaphore, a classic mutual-exclusion primitive.
+- sema_init Return Values (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sema_init Syntax (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sema_post Return Values (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sema_post Syntax (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sema_trywait Syntax (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sema_wait Return Values (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sema_wait Syntax (×1): not an answer: A man-page section header for a function, not a named lock type.
+- sleep (×1): not an answer: Blocks for a duration and is not a locking or mutual-exclusion mechanism.
+- spl (×1): not an answer: Refers to interrupt priority-level calls, which are not a named lock type; unsure.
+- subsystems (×1): not an answer: A generic word for system components, not a lock.
+- sx (×1): the model's name 'sx lock' is already in the bank: FreeBSD's shared/exclusive (sx) lock is a real kernel locking primitive, but very obscure.
+- testing (×1): not an answer: A generic activity, not a lock.
+- thr_continue Syntax (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_create Syntax (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_exit Return Values (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_getprio Syntax (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_getspecific Syntax (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_join Return Values (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_keycreate Syntax (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_kill Return Values (×1): not an answer: A man-page section header for a Solaris thread function, not a lock type.
+- thr_min_stack Syntax (×1): not an answer: A Solaris thread-library call that reports minimum stack size, not a lock.
+- thr_self Return Values (×1): not an answer: A Solaris call returning the calling thread's ID, not a lock.
+- thr_setprio Syntax (×1): not an answer: A Solaris call that sets thread priority, not a lock.
+- thr_setspecific Syntax (×1): not an answer: A Solaris call for thread-specific data, not a lock.
+- thr_sigsetmask Syntax (×1): not an answer: A Solaris call that sets a thread's signal mask, not a lock.
+- thr_suspend Syntax (×1): not an answer: A Solaris call that suspends a thread, not a lock.
+- thr_yield Return Values (×1): not an answer: A Solaris call that yields the processor, not a lock.
+- thr_yield Syntax (×1): not an answer: A Solaris call that yields the processor, not a lock.
+- timeout (×1): not an answer: A generic concept or timer mechanism, not a named lock.
+- tracker (×1): not an answer: Not a named locking primitive.
+- trixie (×1): not an answer: A Debian release codename, not a lock.
+- tsleep (×1): not an answer: A BSD kernel sleep primitive, not a lock type.
+- ubuntu.com/real-time (×1): not an answer: A website URL for Ubuntu's real-time kernel, not a lock.
+- vnode (×1): not an answer: A kernel file-system object; it has locks but is not a lock type.
+- wakeup (×1): not an answer: A BSD kernel call that wakes sleeping threads, not a lock.
+- witness (×1): not an answer: FreeBSD's lock-order checking debugger, not a lock.
+- writer (×1): not an answer: Only a role in reader-writer locks, not a named lock.

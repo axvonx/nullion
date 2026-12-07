@@ -133,11 +133,12 @@ id: bug · domain: languages-tools · status: approved
 - Sorcerer's Apprentice syndrome (auto)
 - Japanese calendar era bug (auto)
 - catastrophic cancellation (auto)
+- phase-of-the-moon bug (auto)
 
 ## Bit Flip
 - moth | the moth
   note: 1947: the Harvard Mark II logbook, "first actual case of bug being found".
 
 ## Inbox
-- phase-of-the-moon bug (suggested: heisenbug)
 - thundering herd (suggested: race)
+- Freeze (suggested: npe)

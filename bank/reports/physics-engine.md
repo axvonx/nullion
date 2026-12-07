@@ -117,47 +117,6 @@ Bit Flip:
 
 19/20 sampled answers are members (95%); 19/20 also have an acceptable tier. Not members: OE-Cake! (Unsure this physics engine exists under this name, and no source is in the batch, so per the strict rule it is false. Heisenbug would fit if it is real.).
 
-## Pipeline report
-
-Generated 2026-11-29 02:14 UTC by scripts/bank/pipeline.py. Status stays `draft`: approval is the owner's call.
-
-Needs a human look:
-- scripts/bank/plans/physics-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
-- Bit Flip / Works on my machine PINNED BY AN LLM (Digital Molecular Matter; Chipmunk, Open Dynamics Engine, Newton Game Dynamics): the owner vets them
-- scripts/bank/obvious-draft/physics-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
-
-### Gates
-
-| gate | result | detail |
-|---|---|---|
-| filter kept | PASS | pass A kept 21, pass B kept 20 of 306 harvested lines |
-| obvious coverage | PASS | 9/9 obvious answers accepted |
-| head recall | PASS | 54/57 real probe answers playable (95%); 3 Inbox-only, 0 added to the Inbox; misses: DiffTaichi, RBDL, Pinocchio (design/recall/physics-engine-probe.md) |
-| duplicates | PASS | 0 likely duplicate pairs |
-| link coverage | WARN | 25/62 answers have a verified link (40%); prompt link yes |
-| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
-| answer count | PASS | 62 tiered answers (roadmap admission test: at least 40) |
-| picks (owner) | PASS | 1 Bit Flip, 3 Works on my machine in the file; approval needs exactly 1 and at least 1: choose from the shortlists below |
-
-### Tiers
-
-| tier | answers | unconfirmed (auto) |
-|---|---|---|
-| Off-by-one | 3 | 3 |
-| Works on my machine | 3 | 0 |
-| Null pointer exception | 6 | 6 |
-| Memory leak | 4 | 4 |
-| Race condition | 25 | 25 |
-| Heisenbug | 20 | 20 |
-| Bit Flip | 1 | 0 |
-
-Inbox (never accepted in play): 3.
-
-### Bit Flip / Works on my machine shortlists
-
-Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
-
-```
 ## physics-engine
 _Name a physics engine_
 
@@ -205,3 +164,105 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/physics-engine.md: 2.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:28 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): DiffTaichi (DiffTaichi is a differentiable programming language/framework for physics simulators (a paper and set of simulators built on Taichi), not a standalone engine under its own name; no source lists it. Unsure it counts, so false.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): AGX Multiphysics, Ipion Virtual Physics, MathEngine, Phun, Siconos, nphysics.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/physics-engine.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:07 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): DiffTaichi.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/physics-engine.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:45 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): CryPhysics, SOFA, Cyclone Physics.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/physics-engine.md: 10.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## Pipeline report
+
+Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned)). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py physics-engine` exited 1: physics-engine: FAILED: haiku exited 1: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · reset**
+
+Needs a human look:
+- scripts/bank/plans/physics-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- Bit Flip / Works on my machine PINNED BY AN LLM (Digital Molecular Matter; Chipmunk, Open Dynamics Engine, Newton Game Dynamics): the owner vets them
+- scripts/bank/obvious-draft/physics-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| filter kept | PASS | pass A kept 21, pass B kept 20 of 306 harvested lines |
+| obvious coverage | PASS | 9/9 obvious answers accepted |
+| head recall | PASS | 54/57 real probe answers playable (95%); 3 Inbox-only, 0 added to the Inbox; misses: DiffTaichi, RBDL, Pinocchio (design/recall/physics-engine-probe.md) |
+| duplicates | PASS | 0 likely duplicate pairs |
+| link coverage | WARN | 25/62 answers have a verified link (40%); prompt link yes |
+| precision | PASS | 19/20 sampled answers are members (95%), 19/20 with acceptable tier |
+| answer count | PASS | 68 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | common-password: 8/68 (12%) already score there, e.g. bullet, chipmunk, genesis, rapier, chaos |
+| picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 0 | 0 |
+| Null pointer exception | 7 | 7 |
+| Memory leak | 6 | 6 |
+| Race condition | 11 | 11 |
+| Heisenbug | 41 | 41 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 2.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## physics-engine
+_Name a physics engine_
+
+Works on my machine:
+- [ ] Chipmunk
+- [ ] Open Dynamics Engine
+- [ ] Endorphin
+- [ ] Newton Game Dynamics
+- [ ] Godot Physics
+- [ ] other: 
+
+Bit Flip:
+- [ ] Digital Molecular Matter
+- [ ] Meqon
+- [ ] Phyz
+- [ ] OE-Cake!
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 25 |
+| harvest | done | 3 |
+| filter | done | 55 |
+| compare | done | 0 |
+| escalate | done | 17 |
+| merge | done | 10 |
+| aliases | failed | 1 |
+| recall | done | 0 |
+| links | pending |  |
+| precision | done | 26 |
+| search | pending |  |
+| report | done | 0 |

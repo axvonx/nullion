@@ -14,6 +14,15 @@ id: personal-computer-1970s · domain: hardware-security-history · status: draf
 - Commodore PET | PET 2001 | PET | CBM PET | Commodore PET 2001 (auto)
 - TRS-80 | TRS-80 Model I | Radio Shack TRS-80 | Trash-80 | TRS-80 Model 1 (auto)
 
+## Memory leak
+- NEC PC-8001 (auto)
+
+## Race condition
+- Altair 680 (auto)
+- Poly-88 | Polymorphic Systems Poly-88 (auto)
+- OSI Superboard II | Superboard II (auto)
+- Vector 1 | Vector Graphic 1 (auto)
+
 ## Heisenbug
 - Mark-8 (auto)
 - SWTPC 6800 | SWTPC | Southwest Technical Products 6800 (auto)
@@ -35,7 +44,7 @@ id: personal-computer-1970s · domain: hardware-security-history · status: draf
 - Elektor TV Games Computer (auto)
 - MYCRO-1 | Mycron MYCRO-1 (auto)
 - TK-80 | NEC TK-80 (auto)
-- APF Imagination Machine (auto)
+- APF Imagination Machine | APF MP-1000 (auto)
 - Nascom 2 (auto)
 - Intel SDK-85 | SDK-85 (auto)
 - Interact Home Computer | Interact (auto)
@@ -65,7 +74,10 @@ id: personal-computer-1970s · domain: hardware-security-history · status: draf
 - SCELBI | Scelbi-8H (auto)
 - North Star Horizon | Horizon (auto)
 - VideoBrain Family Computer | VideoBrain (auto)
-- TRS-80 Model II (auto)
+- TRS-80 Model II | Model II (auto)
+- Dyna-micro (auto)
+- Signetics Instructor 50 (auto)
+- Hitachi Basic Master | Hitachi MB-6880 | MB-6880 (auto)
 
 ## Bit Flip
 - Micral N | Micral
@@ -73,17 +85,9 @@ id: personal-computer-1970s · domain: hardware-security-history · status: draf
 ## Inbox
 - Q1 | Q1 Corp Q1 (suggested: heisenbug)
 - The Digital Group | Digital Group (suggested: heisenbug)
-- Altair 680 (suggested: race)
-- Poly-88 (suggested: race)
-- Dyna-micro (suggested: heisenbug)
-- Signetics Instructor 50 (suggested: heisenbug)
 - Heathkit ET-3400 (suggested: heisenbug)
 - Jolt (suggested: heisenbug)
-- NEC PC-8001 (suggested: leak)
-- OSI Superboard II (suggested: race)
-- Hitachi Basic Master (suggested: heisenbug)
 - Sord M200 (suggested: heisenbug)
 - Interact Model One (suggested: heisenbug)
 - Sharp MZ-40K (suggested: heisenbug)
-- Vector 1 (suggested: race)
 - Intertec Superbrain (suggested: race)

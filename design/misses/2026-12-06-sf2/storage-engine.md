@@ -1,0 +1,94 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## storage-engine · Name a storage engine
+- About · ×1
+- Actions · ×1
+- Architecture · ×1
+- Array · ×1
+- Basics · ×1
+- Blog · ×1
+- CAP theorem · ×1
+- Cache · ×1
+- Candidate key · ×1
+- Cloud · ×1
+- Codd's 12 rules · ×1
+- Code · ×1
+- Common models · ×1
+- Connectors · ×1
+- Contact · ×1
+- Cursor · ×1
+- Data analysis · ×1
+- Data dictionary · ×1
+- Database models · ×1
+- Decision time · ×1
+- Derby · ×1
+- Docs · ×1
+- Documentation · ×1
+- DuckDB · ×1
+- Duckdb · ×1
+- Flat · ×1
+- Flat file · ×1
+- Foreign key · ×1
+- Galera · ×1
+- Graph · ×1
+- Immudb · ×1
+- In-memory list · ×1
+- Issues · ×1
+- Ken Thompson · ×1
+- Key–value pair · ×1
+- Key–value store · ×1
+- Leadership · ×1
+- Legal · ×1
+- MERGE · ×1
+- MapDB · ×1
+- Name · ×1
+- Name–value pair · ×1
+- Network · ×1
+- NewSQL · ×1
+- Newsroom · ×1
+- NoSQL · ×1
+- Null · ×1
+- Objects · ×1
+- Other models · ×1
+- Outline · ×1
+- PalDB · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Query language · ×1
+- Query optimizer · ×1
+- Query plan · ×1
+- QuestDB · ×1
+- Readme · ×1
+- Redis · ×1
+- Reference · ×1
+- Related topics · ×1
+- Relation table · ×1
+- Relational list · ×1
+- Reload · ×1
+- Resources · ×1
+- Riak · ×1
+- Scaling · ×1
+- Security · ×1
+- Sequence · ×1
+- Server · ×1
+- SphinxSE · ×1
+- Star schema · ×1
+- Status · ×1
+- Surrogate key · ×1
+- SwayDB · ×1
+- Tables · ×1
+- Tags · ×1
+- Terms · ×1
+- TideSQL · ×1
+- Transaction log · ×1
+- Trigger · ×1
+- Tuple space · ×1
+- Types · ×1
+- Unique key · ×1
+- Valid time · ×1
+- View · ×1
+- Views · ×1
+- Webinars · ×1
+- XML data store · ×1
+- XML database · ×1
+- Xodus · ×1

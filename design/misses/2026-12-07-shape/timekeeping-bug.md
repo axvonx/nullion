@@ -1,0 +1,366 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## timekeeping-bug · Name a timekeeping bug
+- 32-bit signed integer · ×1
+- 86-DOS 0.42 · ×1
+- Actions · ×1
+- Acura · ×1
+- Addshore · ×1
+- Agabi10 · ×1
+- Akihito · ×1
+- Aklapper · ×1
+- Allow time values more precise than day on Wikidata · ×1
+- Apr 17 2019 · ×1
+- Apr 2 2016 · ×1
+- Apr 20 2018 · ×1
+- Apr 23 2025 · ×1
+- Apr 29 2016 · ×1
+- Apr 4 2016 · ×1
+- Apr 7 2016 · ×1
+- Arduino · ×1
+- Arian_Bozorg · ×1
+- Aug 12 2016 · ×1
+- Aug 17 2016 · ×1
+- Aug 25 2016 · ×1
+- Aug 3 2016 · ×1
+- Aug 4 2021 · ×1
+- Aug 5 2016 · ×1
+- BC · ×1
+- BC dates in Primary Sources tool · ×1
+- Bell Bay · ×1
+- Bitcoin · ×1
+- Bodhisattwa · ×1
+- Bugreporter · ×1
+- Bugs related to time datatype · ×1
+- CC-BY-SA · ×1
+- Close As Duplicate · ×1
+- Code of Conduct · ×1
+- Conny · ×1
+- Create Subtask · ×1
+- Create Task · ×1
+- Credits · ×1
+- DOS 7.0 · ×1
+- Danny_B · ×1
+- Date 0s for the decade is shown as 0 CE instead of 0s CE · ×1
+- Datepicker should support non-english month names · ×1
+- Dec 14 2022 · ×1
+- Dec 22 2022 · ×1
+- Dec 27 2022 · ×1
+- Dec 6 2017 · ×1
+- Dec 8 2022 · ×1
+- Decimal or BCD storage related · ×1
+- Disclaimer · ×1
+- Documentation of year 0 and negative years · ×1
+- Domain/OS · ×1
+- Duplication of dates due to different encode · ×1
+- Earth · ×1
+- Eclipse · ×1
+- Edit Commits · ×1
+- Edit Mocks · ×1
+- Edit Parent Tasks · ×1
+- Edit Related Objects · ×1
+- Edit Related Tasks · ×1
+- Edit Subtasks · ×1
+- Edit Task · ×1
+- Epoch · ×1
+- Esc3300 · ×1
+- Excel · ×1
+- Feb 18 2016 · ×1
+- Feb 20 2023 · ×1
+- February 29 · ×1
+- Freescale · ×1
+- GPL · ×1
+- Gmail · ×1
+- Gregorian · ×1
+- HP 3000 · ×1
+- Have a calendar converter for input dates at wikidata · ×1
+- Heisenbug · ×1
+- Hexadecimal storage related · ×1
+- Hirohito · ×1
+- Hjfocs · ×1
+- Home Phabricator · ×1
+- Honda · ×1
+- IBM Z · ×1
+- INT 21h · ×1
+- ISO 9660 · ×1
+- ISO date format has leading and trailing zeros · ×1
+- Illegal dates in date type · ×1
+- In Wikibase 31 07 2009 can be parsed but 31/07/2009 can not · ×1
+- Incorrect default month and day for WbTime · ×1
+- Izno · ×1
+- Jan 11 2016 · ×1
+- Jan 13 2025 · ×1
+- Jan 16 2019 · ×1
+- Jan 17 2016 · ×1
+- Jan 27 2020 · ×1
+- Jan 28 2015 · ×1
+- Jan 5 2017 · ×1
+- Jan 9 2020 · ×1
+- JanZerebecki · ×1
+- JavaScript · ×1
+- Jc3s5h · ×1
+- Jul 16 2016 · ×1
+- Jul 26 2017 · ×1
+- Jul 4 2017 · ×1
+- Jul 5 2024 · ×1
+- Jul 6 2016 · ×1
+- Jul 6 2024 · ×1
+- Jul 7 2016 · ×1
+- JulesWinnfield-hu · ×1
+- Julian calendar § Leap year error · ×1
+- Jun 22 2022 · ×1
+- Jun 22 2024 · ×1
+- Jun 28 2017 · ×1
+- Jun 5 2023 · ×1
+- Juno · ×1
+- Kodak · ×1
+- Leap year § Gregorian calendar · ×1
+- Limit leap seconds to [0..61] · ×1
+- Liuxinyu970226 · ×1
+- Localization of dates BCE on repo depends on precision · ×1
+- Log In to Comment · ×1
+- Lokal_Profil · ×1
+- Lotus 1-2-3 · ×1
+- Ltrlg · ×1
+- Lucas_Werkmeister_WMDE · ×1
+- Lucie · ×1
+- Luo123n · ×1
+- Lydia_Pintscher · ×1
+- Mac · ×1
+- Make TimeValue represent an interval always · ×1
+- Make low year numbers less ambiguous · ×1
+- Make use of before and after in Time datatype · ×1
+- Maniphest · ×1
+- Mar 1 2023 · ×1
+- Mar 15 2017 · ×1
+- Mar 20 2018 · ×1
+- Mar 21 2025 · ×1
+- Mar 28 2024 · ×1
+- Mar 3 2024 · ×1
+- May 13 2020 · ×1
+- May 2 2019 · ×1
+- May 21 2024 · ×1
+- May 23 2018 · ×1
+- May 28 2018 · ×1
+- May 3 2023 · ×1
+- May 30 2016 · ×1
+- May 30 2018 · ×1
+- May 8 2026 · ×1
+- Meade · ×1
+- Mentions · ×1
+- Merge Duplicates In · ×1
+- Michael · ×1
+- Microsoft Azure · ×1
+- Microsoft Excel · ×1
+- Mike_Peel · ×1
+- More flexible parsing of centuries and other date precisions · ×1
+- Mute Notifications · ×1
+- Nantes · ×1
+- Naruhito · ×1
+- Nikki · ×1
+- Nokia · ×1
+- Non standard calandar model breaks JS UI · ×1
+- Norway · ×1
+- Nov 16 2015 · ×1
+- Nov 18 2020 · ×1
+- Nov 3 2015 · ×1
+- Numerals for years are not converted in date statements · ×1
+- Oct 15 2018 · ×1
+- Oct 18 2015 · ×1
+- Oct 19 2017 · ×1
+- Oct 21 2017 · ×1
+- Oct 23 2017 · ×1
+- Oct 27 2024 · ×1
+- Oct 4 2016 · ×1
+- Oct 6 2019 · ×1
+- Oct 7 2016 · ×1
+- Office Open XML · ×1
+- OpenSSH · ×1
+- Oracle · ×1
+- PC DOS · ×1
+- Page Menu · ×1
+- Page Menu Home Phabricator Search Configure Global Search · ×1
+- Palm OS · ×1
+- Parkeon · ×1
+- Pixpro · ×1
+- PlayStation 3 · ×1
+- PlayStation 3 § Leap year bug · ×1
+- Please provide human readable timestamps in api response · ×1
+- PokestarFan · ×1
+- ProDOS · ×1
+- Protect as security issue · ×1
+- Public · ×1
+- Punith.nyk · ×1
+- Python · ×1
+- RISC OS · ×1
+- RPI2026F1 · ×1
+- Reiwa · ×1
+- Remove time conversion logic from JavaScript code · ×1
+- Remove wrong "Gregorian" display from diff views · ×1
+- Rename TimeParser · ×1
+- Rical · ×1
+- Rust · ×1
+- SAP S/4HANA · ×1
+- Sannita · ×1
+- Search · ×1
+- Sep 13 2016 · ×1
+- Sep 17 2016 · ×1
+- Sep 18 2018 · ×1
+- Sep 21 2019 · ×1
+- Sep 21 2021 · ×1
+- Sep 22 2016 · ×1
+- Sep 4 2018 · ×1
+- Sep 5 2016 · ×1
+- Sep 5 2017 · ×1
+- Show Older Changes · ×1
+- Signatur · ×1
+- Snaterlicious · ×1
+- Some date inputs without a day are parsed as having a day · ×1
+- Subscribe · ×1
+- Sun · ×1
+- Support dates with unknown year but known month/day · ×1
+- Suunto · ×1
+- T.seppelt · ×1
+- T104749 · ×1
+- T104750 · ×1
+- T106922 · ×1
+- T123888 · ×1
+- T131593 · ×1
+- T131625 · ×1
+- T142852 · ×1
+- T145898 · ×1
+- T148280 · ×1
+- T206973 · ×1
+- T225912 · ×1
+- T289939 · ×1
+- T310981 · ×1
+- T351060 · ×1
+- T364553 · ×1
+- T367637 · ×1
+- T368197 · ×1
+- T425766 · ×1
+- T59704 · ×1
+- T95532 · ×1
+- Taiwan · ×1
+- Task Graph · ×1
+- Terms of Use · ×1
+- Time computing problems Epoch · ×1
+- Time formatting and storage bugs · ×1
+- Time-Parser should detect most likely calendar · ×1
+- Tiwai Point · ×1
+- Tobi_WMDE_SW · ×1
+- TomTom · ×1
+- Tracking-Neverending · ×1
+- UI broken for Julian calendar model dates · ×1
+- UTC · ×1
+- Unix · ×1
+- Unix-like · ×1
+- Use existing $dateFormats to format dates on Wikidata · ×1
+- ValueView:Make precision values for time input translatable · ×1
+- View All 12 Subscribers · ×1
+- View Herald Transcript · ×1
+- View Standalone Graph · ×1
+- Vy · ×1
+- WMDE-leszek · ×1
+- WWE 2K20 · ×1
+- WbTime comparison is incorrect · ×1
+- Wikidata · ×1
+- Wikidata does not accept dates with the year first · ×1
+- Wikidata parses dates incorrectly · ×1
+- Wikidata time DataType should emit HTML <time> · ×1
+- Wikimedia Foundation · ×1
+- Windows · ×1
+- Windows C++ · ×1
+- Wrong parsing of centuries and millennia · ×1
+- Wrong time parsing of ISO dates with day 00 · ×1
+- Xqt · ×1
+- Yamaha5 · ×1
+- Year 2000 problem § On 29 February and 1 March 2000 · ×1
+- Years 32,768 and 65,536 problems · ×1
+- Years are not in Persian in Wikidata · ×1
+- Zune 30 · ×1
+- abdicated · ×1
+- adding citations to reliable sources · ×1
+- aluminum smelting · ×1
+- application software · ×1
+- ar · ×1
+- arithmetic overflow · ×1
+- backward compatibility · ×1
+- bit · ×1
+- calendar conversion of dates · ×1
+- cash registers · ×1
+- citation needed · ×1
+- cite · ×1
+- clarification needed · ×1
+- computer science · ×1
+- crashed · ×1
+- creation date stamp · ×1
+- daniel · ×1
+- data type · ×1
+- date in claim diff formatted as timestamp · ×1
+- digital · ×1
+- directory entry · ×1
+- driver · ×1
+- email client · ×1
+- endless loops · ×1
+- epoch · ×1
+- era names · ×1
+- eranroz · ×1
+- exception · ×1
+- ext4 · ×1
+- far in the future · ×1
+- figure out and fix current state of time storage and display · ×1
+- file deletion date stamp · ×1
+- file system · ×1
+- firmware · ×1
+- freeze · ×1
+- hoo · ×1
+- improve this section · ×1
+- kaldari · ×1
+- karapayneWMDE · ×1
+- last access date stamp · ×1
+- last modification date stamp · ×1
+- leap second · ×1
+- leap year · ×1
+- leap years · ×1
+- lifetime of the universe · ×1
+- localize display of time values · ×1
+- malware-scanning · ×1
+- matej_suchanek · ×1
+- metadata · ×1
+- nanoseconds · ×1
+- needs update · ×1
+- nibble · ×1
+- off-by-one problems · ×1
+- optical disc · ×1
+- optical-disc · ×1
+- overflow · ×1
+- pandas · ×1
+- people over 100 years old · ×1
+- point-in-time formatting for Croatian · ×1
+- potlines · ×1
+- program error · ×1
+- purposely implemented · ×1
+- real-time clocks · ×1
+- removed · ×1
+- rogue value · ×1
+- runtime libraries · ×1
+- scp · ×1
+- signed · ×1
+- software bugs · ×1
+- sources · ×1
+- spec of how timevalue works and is supposed to work · ×1
+- string · ×1
+- strptime · ×1
+- support for additional calendar models · ×1
+- thiemowmde · ×1
+- tidal acceleration · ×1
+- time and date · ×1
+- unable to handle the leap year · ×1
+- uninitialized variables · ×1
+- unsigned · ×1
+- virtual machines · ×1
+- year 1900 problem · ×1
+- • Jonas · ×1
+- • Manuel · ×1
+

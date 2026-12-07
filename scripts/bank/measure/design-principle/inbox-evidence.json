@@ -1,0 +1,334 @@
+{
+ "Abstraction principle": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "Abstraction principle",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Abstraction principle",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Abstraction principle",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Avoid premature optimization": [
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Avoid Premature Optimization",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Boy Scout Rule": [
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Boy-Scout Rule",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Coupling and Cohesion": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Coupling And Cohesion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Coupling And Cohesion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DRY": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Once And Only Once",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Once And Only Once",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DRY (Don't Repeat Yourself)": [
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Keep things DRY",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Deutsch limit": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "Deutsch limit",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Do One Thing and Do It Well": [
+  {
+   "source": "https://github.com/joeytwiddle/cheatsheets/blob/master/software_laws_and_principles.md",
+   "text": "Each program should do one thing and do it well",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Do The Simplest Thing That Could Possibly Work": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Do The Simplest Thing That Could Possibly Work",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Do The Simplest Thing That Could Possibly Work",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Encapsulate What Varies": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Encapsulate What Varies",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Encapsulate What Varies",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Everything is a file": [
+  {
+   "source": "https://github.com/joeytwiddle/cheatsheets/blob/master/software_laws_and_principles.md",
+   "text": "Everything is a file",
+   "via": "authority-finds.py (design-principle.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Favor composition over inheritance": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Favor Composition Over Inheritance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Favor Composition Over Inheritance",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GRASP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "GRASP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/joeytwiddle/cheatsheets/blob/master/software_laws_and_principles.md",
+   "text": "GRASP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 719",
+   "text": "GRASP (object-oriented design)",
+   "under": "Wikipedia Category:Design (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Handle text streams": [
+  {
+   "source": "https://github.com/joeytwiddle/cheatsheets/blob/master/software_laws_and_principles.md",
+   "text": "Handle text streams",
+   "via": "authority-finds.py (design-principle.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "High cohesion": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Cohesion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Cohesion",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Local-first software": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_development_philosophies",
+   "text": "Local-first software",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Loose Coupling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "Loose coupling",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_development_philosophies",
+   "text": "Loose coupling",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Low Coupling": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Coupling",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Coupling",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-01.txt line 395",
+   "text": "Coupling (computer programming)",
+   "under": "Wikipedia Category:Object-oriented programming (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Make it work, make it right, make it fast": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Make It Work Make It Right Make It Fast",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Make It Work Make It Right Make It Fast",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Minimize the accessibility of classes and members": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Minimize accessibility of classes and members",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Minimize accessibility of classes and members",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Offensive programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "Offensive programming",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rule of Three": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "Rule of three",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Rule of three",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Rule of three",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Secure by design": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Separation of mechanism and policy": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "Separation of mechanism and policy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_development_philosophies",
+   "text": "Separation of mechanism and policy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tesler's law": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_development_philosophies",
+   "text": "Law of conservation of complexity",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "The Zen of Python": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Programming_principles",
+   "text": "Zen of Python",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tolerant Reader": [
+  {
+   "source": "https://github.com/iluwatar/programming-principles",
+   "text": "Tolerant Reader",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://java-design-patterns.com/principles",
+   "text": "Tolerant Reader",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

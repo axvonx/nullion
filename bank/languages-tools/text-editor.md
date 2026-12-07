@@ -84,6 +84,8 @@ id: text-editor · domain: languages-tools · status: approved
 - Edlin | MS-DOS Edlin | DOS Edlin (auto)
 - KWrite (auto)
 - MicroEMACS | uemacs (auto)
+- Leo (auto)
+- VSCodium (auto)
 
 ## Heisenbug
 - Diakonos (auto)
@@ -219,16 +221,22 @@ id: text-editor · domain: languages-tools · status: approved
 - VimR (auto)
 - SciTECO (auto)
   note: A modern revival of TECO, the editor language Emacs began as macros for, built on Scintilla.
+- Roscoe (auto)
 
 ## Bit Flip
 - QED | QED (text editor)
   note: Ken Thompson's QED for CTSS was one of the first programs to implement regular-expression search, described in his 1968 CACM paper 'Regular Expression Search Algorithm', and it led to ed, grep and sed.
 
 ## Inbox
-- iA Writer (suggested: leak)
-- Kile (suggested: race)
-- Leo (suggested: race)
-- TeXnicCenter (suggested: leak)
-- TeXShop (suggested: leak)
 - E (PC DOS) (suggested: heisenbug)
 - EDT (Univac) (suggested: heisenbug)
+- Ace (suggested: race)
+- Coda (suggested: leak)
+- JotterPad (suggested: race)
+- PimNote (suggested: heisenbug)
+- RPED (suggested: heisenbug)
+- S5-DOS/MT (suggested: heisenbug)
+- SPMOL-II (suggested: heisenbug)
+- croft A VSCode-style TUI text editor (suggested: race)
+- emeraldian (suggested: heisenbug)
+- ttt-editor (suggested: heisenbug)

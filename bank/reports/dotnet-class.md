@@ -425,3 +425,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): SpanLineEnumerator, Unsafe, RuntimeHelpers, BitOperations, ConditionalWeakTable, AssemblyLoadContext, ConcurrentDictionary, FrozenDictionary, Utf8JsonReader, SocketsHttpHandler, MemoryMappedFile, Barrier, ReadOnlySequence, MemoryPool, SearchValues.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/dotnet-class.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

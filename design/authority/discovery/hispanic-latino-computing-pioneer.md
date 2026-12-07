@@ -1,0 +1,11 @@
+# Authority discovery: hispanic-latino-computing-pioneer (Name a Hispanic or Latino computing pioneer)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Category:Hispanic_and_Latino_American_scientists: head 5/11, bank 4/43, 98 list items. Wikipedia category of Hispanic and Latino American scientists (about 44 pages plus subcategories). Has computer scientists like Richard Tapia; filter the member
+  - new to the bank (examples): United States portal, Joseph M. Acaba, Sylvia Acevedo, Walter C. Alvarez, Arturo Álvarez-Buylla, Dan Arvizu, Serena Auñón-Chancellor, Francisco J. Ayala, Albert Baez, John C. Baez, Natasha Batalha, Baruj Benacerraf, Claudia Benitez-Nelson, Magdalena Bezanilla, Daniela Blanco, Adriana Briscoe, Carlos Bustamante, Elsa Salazar Cade, Fernando Caldeiro, Nuria Calvet
+- · https://en.wikipedia.org/wiki/Category:Mexican_computer_scientists: head 4/11, bank 6/43, 23 list items. Wikipedia category of Mexican computer scientists. Sibling categories under Category:Computer_scientists_by_nationality (Spanish, Uruguayan, etc.) list the rest
+- · https://en.wikipedia.org/wiki/List_of_Hispanic_and_Latino_Americans: head 3/11, bank 2/43, 1496 list items. Wikipedia list of notable US Hispanic and Latino people, grouped by field. Its science, technology and engineering sections include computing figures like Luis 
+- · https://en.wikipedia.org/wiki/Category:Hispanic_and_Latino_American_women_scientists: head 1/11, bank 1/43, 48 list items. Wikipedia subcategory of Hispanic and Latino American women scientists (about 31 pages), including Ellen Ochoa
+- · https://en.wikipedia.org/wiki/List_of_Puerto_Rican_scientists_and_inventors: head 0/11, bank 0/43, 915 list items. Wikipedia list of Puerto Rican scientists and inventors, including computer scientists and engineers
+- · https://en.wikipedia.org/wiki/Category:Computer_scientists_by_nationality: head 0/11, bank 0/43, 95 list items. Index of computer-scientist categories by nationality. A script can crawl the Latin American and Spanish subcategories from here

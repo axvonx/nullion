@@ -1,0 +1,149 @@
+{
+ "True": {
+  "score": 7.0
+ },
+ "False": {
+  "score": 7.0
+ },
+ "None": {
+  "score": 7.0
+ },
+ "object": {
+  "score": 5.0
+ },
+ "super": {
+  "score": 5.0
+ },
+ "property": {
+  "score": 4.0
+ },
+ "repr": {
+  "score": 3.0
+ },
+ "complex": {
+  "score": 3.0
+ },
+ "getattr": {
+  "score": 4.0
+ },
+ "hasattr": {
+  "score": 3.0
+ },
+ "format": {
+  "score": 5.0
+ },
+ "locals": {
+  "score": 3.0
+ },
+ "pow": {
+  "score": 3.0
+ },
+ "ord": {
+  "score": 3.0
+ },
+ "chr": {
+  "score": 3.0
+ },
+ "ascii": {
+  "score": 2.0
+ },
+ "id": {
+  "score": 4.0
+ },
+ "hash": {
+  "score": 3.0
+ },
+ "ValueError": {
+  "score": 5.0
+ },
+ "IndexError": {
+  "score": 5.0
+ },
+ "AttributeError": {
+  "score": 5.0
+ },
+ "NameError": {
+  "score": 4.0
+ },
+ "ZeroDivisionError": {
+  "score": 4.0
+ },
+ "AssertionError": {
+  "score": 4.0
+ },
+ "RuntimeError": {
+  "score": 3.0
+ },
+ "SyntaxError": {
+  "score": 3.0
+ },
+ "ImportError": {
+  "score": 3.0
+ },
+ "ModuleNotFoundError": {
+  "score": 3.0
+ },
+ "OSError": {
+  "score": 3.0
+ },
+ "MemoryError": {
+  "score": 2.0
+ },
+ "KeyboardInterrupt": {
+  "score": 3.0
+ },
+ "all": {
+  "score": 5.0
+ },
+ "slice": {
+  "score": 2.0
+ },
+ "classmethod": {
+  "score": 3.0
+ },
+ "vars": {
+  "score": 3.0
+ },
+ "globals": {
+  "score": 3.0
+ },
+ "exec": {
+  "score": 4.0
+ },
+ "bin": {
+  "score": 3.0
+ },
+ "KeyError": {
+  "score": 5.0
+ },
+ "FileNotFoundError": {
+  "score": 4.0
+ },
+ "TimeoutError": {
+  "score": 2.0
+ },
+ "UnicodeEncodeError": {
+  "score": 1.0
+ },
+ "Warning": {
+  "score": 2.0
+ },
+ "ReferenceError": {
+  "score": 1.0
+ },
+ "reversed": {
+  "score": 3.0
+ },
+ "ConnectionRefusedError": {
+  "score": 1.0
+ },
+ "IsADirectoryError": {
+  "score": 1.0
+ },
+ "IndentationError": {
+  "score": 2.0
+ },
+ "breakpoint": {
+  "score": 2.0
+ }
+}

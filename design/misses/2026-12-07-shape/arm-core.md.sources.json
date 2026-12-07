@@ -1,0 +1,4888 @@
+{
+ "arm-core": {
+  "/ arch": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/ arch"
+   }
+  ],
+  "/ arm64": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/ arm64"
+   }
+  ],
+  "/ asm": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/ asm"
+   }
+  ],
+  "/ include": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/ include"
+   }
+  ],
+  "26-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "26-bit"
+   }
+  ],
+  "32-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32-bit"
+   }
+  ],
+  "4i": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4i"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4i"
+   }
+  ],
+  "64-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64-bit"
+   }
+  ],
+  "7c": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7c"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7c"
+   }
+  ],
+  "910's": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "910's"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "910's"
+   }
+  ],
+  "A12X/A12Z": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A12X/A12Z"
+   }
+  ],
+  "AMD Opteron A1100-series": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Opteron A1100-series"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Opteron A1100-series"
+   }
+  ],
+  "ARM Ltd": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM Ltd"
+   }
+  ],
+  "ARM S32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM S32"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM S32"
+   }
+  ],
+  "ARM architecture family": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM architecture family"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM architecture family"
+   }
+  ],
+  "ARM-based chips Application ARM-based chips Arm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM-based chips Application ARM-based chips Arm"
+   }
+  ],
+  "ARMv2a compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv2a compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv2a compatible"
+   }
+  ],
+  "ARMv4 compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv4 compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv4 compatible"
+   }
+  ],
+  "ARMv5TE compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv5TE compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv5TE compatible"
+   }
+  ],
+  "ARMv7-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv7-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv7-A compatible"
+   }
+  ],
+  "ARMv8-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8-A compatible"
+   }
+  ],
+  "ARMv8-M Baseline": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8-M Baseline"
+   }
+  ],
+  "ARMv8-M Mainline": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8-M Mainline"
+   }
+  ],
+  "ARMv8.1-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.1-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.1-A compatible"
+   }
+  ],
+  "ARMv8.1-M Mainline": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.1-M Mainline"
+   }
+  ],
+  "ARMv8.2-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.2-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.2-A compatible"
+   }
+  ],
+  "ARMv8.3-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.3-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.3-A compatible"
+   }
+  ],
+  "ARMv8.4-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.4-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.4-A compatible"
+   }
+  ],
+  "ARMv8.5-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.5-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.5-A compatible"
+   }
+  ],
+  "ARMv8.6-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.6-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.6-A compatible"
+   }
+  ],
+  "ARMv8.7-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.7-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv8.7-A compatible"
+   }
+  ],
+  "ARMv9.2-A compatible": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv9.2-A compatible"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARMv9.2-A compatible"
+   }
+  ],
+  "ASR 8661": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASR 8661"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASR 8661"
+   }
+  ],
+  "AT91CAP7": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AT91CAP7"
+   }
+  ],
+  "AT91CAP9": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AT91CAP9"
+   }
+  ],
+  "About": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   },
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   }
+  ],
+  "Actel SmartFusion": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actel SmartFusion"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actel SmartFusion"
+   }
+  ],
+  "Actions": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions"
+   }
+  ],
+  "Actions ATM702 x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions ATM702 x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions ATM702 x"
+   }
+  ],
+  "Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions CI/CD and automation"
+   }
+  ],
+  "Alibaba YiTian 710": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alibaba YiTian 710"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alibaba YiTian 710"
+   }
+  ],
+  "Alif Semiconductor Ensemble": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alif Semiconductor Ensemble"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alif Semiconductor Ensemble"
+   }
+  ],
+  "All Features": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All Features"
+   }
+  ],
+  "Altera Cyclone V": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Altera Cyclone V"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Altera Cyclone V"
+   }
+  ],
+  "Altera Stratix 10": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Altera Stratix 10"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Altera Stratix 10"
+   }
+  ],
+  "Amlogic S9 Family": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Amlogic S9 Family"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Amlogic S9 Family"
+   }
+  ],
+  "Ampere Computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ampere Computing"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ampere Computing"
+   }
+  ],
+  "Ampere Computing AmpereOne": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ampere Computing AmpereOne"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ampere Computing AmpereOne"
+   }
+  ],
+  "Analog Devices ADUCM4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Analog Devices ADUCM4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Analog Devices ADUCM4"
+   }
+  ],
+  "Analog Devices ADuCM300": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Analog Devices ADuCM300"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Analog Devices ADuCM300"
+   }
+  ],
+  "Apple M1/M1 Pro/M1 Max/M1 Ultra": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apple M1/M1 Pro/M1 Max/M1 Ultra"
+   }
+  ],
+  "Apple M2/M2 Pro/M2 Max/M2 Ultra": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apple M2/M2 Pro/M2 Max/M2 Ultra"
+   }
+  ],
+  "Application ARM-based chips": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Application ARM-based chips"
+   }
+  ],
+  "Application processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Application processors"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Application processors"
+   }
+  ],
+  "Applied Micro X-Gene": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Applied Micro X-Gene"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Applied Micro X-Gene"
+   }
+  ],
+  "Avalanche and Blizzard": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Avalanche and Blizzard"
+   }
+  ],
+  "Blame": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blame"
+   }
+  ],
+  "Blog": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   }
+  ],
+  "Branch prediction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Branch prediction"
+   }
+  ],
+  "Broadcom BCM21xxx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM21xxx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM21xxx"
+   }
+  ],
+  "Broadcom BCM2711": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2711"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2711"
+   }
+  ],
+  "Broadcom BCM2835": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2835"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2835"
+   }
+  ],
+  "Broadcom BCM2836": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2836"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2836"
+   }
+  ],
+  "Broadcom BCM2837": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2837"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom BCM2837"
+   }
+  ],
+  "Broadcom Brahma-B15": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom Brahma-B15"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Broadcom Brahma-B15"
+   }
+  ],
+  "Build & Ship Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build & Ship Actions CI/CD and automation"
+   }
+  ],
+  "Build Build with Copilot": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build Build with Copilot"
+   }
+  ],
+  "Build with Copilot": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build with Copilot"
+   }
+  ],
+  "Business insights": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Business insights"
+   }
+  ],
+  "Businesses By Stage Enterprises": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Businesses By Stage Enterprises"
+   }
+  ],
+  "By Industry Healthcare": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "By Industry Healthcare"
+   }
+  ],
+  "Cavium ThunderX2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cavium ThunderX2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cavium ThunderX2"
+   }
+  ],
+  "Certifications": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Certifications"
+   }
+  ],
+  "Changelog": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Changelog"
+   }
+  ],
+  "Cirrus Logic EP9xxx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cirrus Logic EP9xxx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cirrus Logic EP9xxx"
+   }
+  ],
+  "Cirrus Logic PS7xxx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cirrus Logic PS7xxx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cirrus Logic PS7xxx"
+   }
+  ],
+  "Classic processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Classic processors"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Classic processors"
+   }
+  ],
+  "Code": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code"
+   }
+  ],
+  "Code Quality Quality analysis": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Quality Quality analysis"
+   }
+  ],
+  "Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "Codespaces Cloud development environments": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codespaces Cloud development environments"
+   }
+  ],
+  "Community": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community"
+   }
+  ],
+  "Community Forum": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community Forum"
+   }
+  ],
+  "Company About": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Company About"
+   }
+  ],
+  "Comparison of ARM processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comparison of ARM processors"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comparison of ARM processors"
+   }
+  ],
+  "Contact": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contact"
+   }
+  ],
+  "Copilot for business Enterprise-grade AI features": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copilot for business Enterprise-grade AI features"
+   }
+  ],
+  "Cortex-A34 [ 18 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A34 [ 18 ]"
+   }
+  ],
+  "Cortex-A35 [ 19 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A35 [ 19 ]"
+   }
+  ],
+  "Cortex-A53 [ 22 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A53 [ 22 ]"
+   }
+  ],
+  "Cortex-A55 [ 24 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A55 [ 24 ]"
+   }
+  ],
+  "Cortex-A57 [ 27 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A57 [ 27 ]"
+   }
+  ],
+  "Cortex-A65 [ 29 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A65 [ 29 ]"
+   }
+  ],
+  "Cortex-A65AE [ 30 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A65AE [ 30 ]"
+   }
+  ],
+  "Cortex-A72 [ 31 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A72 [ 31 ]"
+   }
+  ],
+  "Cortex-A73 [ 33 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A73 [ 33 ]"
+   }
+  ],
+  "Cortex-A75 [ 24 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A75 [ 24 ]"
+   }
+  ],
+  "Cortex-A76 [ 34 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A76 [ 34 ]"
+   }
+  ],
+  "Cortex-A76AE [ 35 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A76AE [ 35 ]"
+   }
+  ],
+  "Cortex-A77 [ 36 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A77 [ 36 ]"
+   }
+  ],
+  "Cortex-A78 [ 38 ] [ 39 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-A78 [ 38 ] [ 39 ]"
+   }
+  ],
+  "Cortex-X1 [ 40 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cortex-X1 [ 40 ]"
+   }
+  ],
+  "Customer Stories": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer Stories"
+   }
+  ],
+  "Customer support": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer support"
+   }
+  ],
+  "Customize Copilot": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customize Copilot"
+   }
+  ],
+  "Cypress PSoC 4000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cypress PSoC 4000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cypress PSoC 4000"
+   }
+  ],
+  "Cypress PSoC 4000S": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cypress PSoC 4000S"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cypress PSoC 4000S"
+   }
+  ],
+  "Cypress PSoC 5000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cypress PSoC 5000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cypress PSoC 5000"
+   }
+  ],
+  "DEBSOURCES": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEBSOURCES"
+   }
+  ],
+  "DEC/Intel StrongARM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEC/Intel StrongARM"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEC/Intel StrongARM"
+   }
+  ],
+  "Developer articles": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developer articles"
+   }
+  ],
+  "Developers Learn Documentation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developers Learn Documentation"
+   }
+  ],
+  "Dimensity 9000/9000+": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dimensity 9000/9000+"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dimensity 9000/9000+"
+   }
+  ],
+  "Dimensity 9600 Pro": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dimensity 9600 Pro"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dimensity 9600 Pro"
+   }
+  ],
+  "Do not share my personal information": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do not share my personal information"
+   }
+  ],
+  "Docs": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Docs"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   },
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "EZchip TILE-Mx100": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EZchip TILE-Mx100"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EZchip TILE-Mx100"
+   }
+  ],
+  "Electronics portal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Electronics portal"
+   }
+  ],
+  "Embedded microcontrollers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Embedded microcontrollers"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Embedded microcontrollers"
+   }
+  ],
+  "Enterprises": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Enterprises"
+   }
+  ],
+  "Evaluate GitHub Why GitHub": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Evaluate GitHub Why GitHub"
+   }
+  ],
+  "Events & webinars": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Events & webinars"
+   }
+  ],
+  "Everest and Sawtooth": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Everest and Sawtooth"
+   }
+  ],
+  "Explore Trending repos": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explore Trending repos"
+   }
+  ],
+  "Falkor [ 80 ] [ 81 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Falkor [ 80 ] [ 81 ]"
+   }
+  ],
+  "Faraday Technology": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Faraday Technology"
+   }
+  ],
+  "Financial services": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Financial services"
+   }
+  ],
+  "Firestorm and Icestorm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firestorm and Icestorm"
+   }
+  ],
+  "Freescale i.MX1x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Freescale i.MX1x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Freescale i.MX1x"
+   }
+  ],
+  "Freescale i.MX3x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Freescale i.MX3x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Freescale i.MX3x"
+   }
+  ],
+  "GNU AGPLv3+": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU AGPLv3+"
+   }
+  ],
+  "GigaDevice CD32E2xx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GigaDevice CD32E2xx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GigaDevice CD32E2xx"
+   }
+  ],
+  "GigaDevice GD32E5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GigaDevice GD32E5"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GigaDevice GD32E5"
+   }
+  ],
+  "Git": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Git"
+   }
+  ],
+  "GitHub Advanced Security Enterprise-grade code security": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Advanced Security Enterprise-grade code security"
+   }
+  ],
+  "GitHub Repository hosting": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Repository hosting"
+   }
+  ],
+  "GitHub Sponsors": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Sponsors"
+   }
+  ],
+  "GitHub Status": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Status"
+   }
+  ],
+  "Google Tensor G2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G2"
+   }
+  ],
+  "Google Tensor G3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G3"
+   }
+  ],
+  "Google Tensor G4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G4"
+   }
+  ],
+  "Google Tensor G5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G5"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G5"
+   }
+  ],
+  "Google Tensor G6": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G6"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google Tensor G6"
+   }
+  ],
+  "Government": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Government"
+   }
+  ],
+  "Have it": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Have it"
+   }
+  ],
+  "Healthcare": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Healthcare"
+   }
+  ],
+  "HiSilicon Kirin 620": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 620"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 620"
+   }
+  ],
+  "HiSilicon Kirin 710": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 710"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 710"
+   }
+  ],
+  "HiSilicon Kirin 8000A": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 8000A"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 8000A"
+   }
+  ],
+  "HiSilicon Kirin 810": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 810"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 810"
+   }
+  ],
+  "HiSilicon Kirin 9010S": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 9010S"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 9010S"
+   }
+  ],
+  "HiSilicon Kirin 950": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 950"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin 950"
+   }
+  ],
+  "HiSilicon Kirin Hi1610 and Hi1612": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin Hi1610 and Hi1612"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon Kirin Hi1610 and Hi1612"
+   }
+  ],
+  "HiSilicon TaiShan v110": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon TaiShan v110"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HiSilicon TaiShan v110"
+   }
+  ],
+  "Holtek HT32F52000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Holtek HT32F52000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Holtek HT32F52000"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "Hurricane and Zephyr": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hurricane and Zephyr"
+   }
+  ],
+  "Infineon PSoC Edge": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infineon PSoC Edge"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infineon PSoC Edge"
+   }
+  ],
+  "Infineon XMC1000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infineon XMC1000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infineon XMC1000"
+   }
+  ],
+  "Infineon XMC4000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infineon XMC4000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infineon XMC4000"
+   }
+  ],
+  "Infotmic IMAPX210/220": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infotmic IMAPX210/220"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infotmic IMAPX210/220"
+   }
+  ],
+  "Insights": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insights"
+   }
+  ],
+  "Integrations": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Integrations"
+   }
+  ],
+  "Intel/Marvell XScale": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel/Marvell XScale"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel/Marvell XScale"
+   }
+  ],
+  "Kirin Hi1610 and Hi1612": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kirin Hi1610 and Hi1612"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kirin Hi1610 and Hi1612"
+   }
+  ],
+  "Learn how and when to remove this message": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Learn how and when to remove this message"
+   }
+  ],
+  "Lightning and Thunder": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lightning and Thunder"
+   }
+  ],
+  "List of ARM Cortex-M development tools": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of ARM Cortex-M development tools"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of ARM Cortex-M development tools"
+   }
+  ],
+  "List of ARM cores": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of ARM cores"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of ARM cores"
+   }
+  ],
+  "List of ARM processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of ARM processors"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of ARM processors"
+   }
+  ],
+  "List of books about ARM Cortex-M": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of books about ARM Cortex-M"
+   }
+  ],
+  "List of products using ARM processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of products using ARM processors"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of products using ARM processors"
+   }
+  ],
+  "M2 [ 83 ] [ 84 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "M2 [ 83 ] [ 84 ]"
+   }
+  ],
+  "M3 [ 85 ] [ 88 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "M3 [ 85 ] [ 88 ]"
+   }
+  ],
+  "M4 [ 89 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "M4 [ 89 ]"
+   }
+  ],
+  "M5 [ 90 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "M5 [ 90 ]"
+   }
+  ],
+  "MT673 x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT673 x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT673 x"
+   }
+  ],
+  "MT675 x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT675 x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT675 x"
+   }
+  ],
+  "MT6769H/T/V/Z": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT6769H/T/V/Z"
+   }
+  ],
+  "MT6771/V": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT6771/V"
+   }
+  ],
+  "MT6797/D/T/X": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT6797/D/T/X"
+   }
+  ],
+  "MT6833V/P": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT6833V/P"
+   }
+  ],
+  "MT8135/V": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MT8135/V"
+   }
+  ],
+  "Manage cookies": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manage cookies"
+   }
+  ],
+  "Manufacturing": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manufacturing"
+   }
+  ],
+  "Marvell Armada 1500 mini": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell Armada 1500 mini"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell Armada 1500 mini"
+   }
+  ],
+  "Marvell Armada 1500 mini plus": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell Armada 1500 mini plus"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell Armada 1500 mini plus"
+   }
+  ],
+  "Marvell Armada PXA1928": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell Armada PXA1928"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell Armada PXA1928"
+   }
+  ],
+  "Marvell ThunderX3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell ThunderX3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Marvell ThunderX3"
+   }
+  ],
+  "MediaTek Dimensity 1000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 1000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 1000"
+   }
+  ],
+  "MediaTek Dimensity 7500": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 7500"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 7500"
+   }
+  ],
+  "MediaTek Dimensity 9000/9000+": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9000/9000+"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9000/9000+"
+   }
+  ],
+  "MediaTek Dimensity 9200": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9200"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9200"
+   }
+  ],
+  "MediaTek Dimensity 9300": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9300"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9300"
+   }
+  ],
+  "MediaTek Dimensity 9400": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9400"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9400"
+   }
+  ],
+  "MediaTek Dimensity 9500": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9500"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9500"
+   }
+  ],
+  "MediaTek Dimensity 9600 Pro": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9600 Pro"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek Dimensity 9600 Pro"
+   }
+  ],
+  "MediaTek MT6769H/T/V/Z": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT6769H/T/V/Z"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT6769H/T/V/Z"
+   }
+  ],
+  "MediaTek MT6771/V": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT6771/V"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT6771/V"
+   }
+  ],
+  "MediaTek MT6797/D/T/X": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT6797/D/T/X"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT6797/D/T/X"
+   }
+  ],
+  "MediaTek MT8135/V": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT8135/V"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaTek MT8135/V"
+   }
+  ],
+  "Microarchitecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microarchitecture"
+   }
+  ],
+  "Microchip CEC1302": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microchip CEC1302"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microchip CEC1302"
+   }
+  ],
+  "Microsoft Azure Cobalt 100": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Azure Cobalt 100"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Azure Cobalt 100"
+   }
+  ],
+  "Microsoft Azure Cobalt 200": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Azure Cobalt 200"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Azure Cobalt 200"
+   }
+  ],
+  "Mindspeed Comcerto 1000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mindspeed Comcerto 1000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mindspeed Comcerto 1000"
+   }
+  ],
+  "Monsoon and Mistral": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Monsoon and Mistral"
+   }
+  ],
+  "NXP ARM S32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP ARM S32"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP ARM S32"
+   }
+  ],
+  "NXP LPC1100": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC1100"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC1100"
+   }
+  ],
+  "NXP LPC1300": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC1300"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC1300"
+   }
+  ],
+  "NXP LPC2100": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC2100"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC2100"
+   }
+  ],
+  "NXP LPC2900": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC2900"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC2900"
+   }
+  ],
+  "NXP LPC4000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC4000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC4000"
+   }
+  ],
+  "NXP LPC5500": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC5500"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC5500"
+   }
+  ],
+  "NXP LPC800": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC800"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP LPC800"
+   }
+  ],
+  "NXP QorIQ LS20xx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP QorIQ LS20xx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP QorIQ LS20xx"
+   }
+  ],
+  "NXP S32Z": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP S32Z"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXP S32Z"
+   }
+  ],
+  "Nexperia PNX4008": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nexperia PNX4008"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nexperia PNX4008"
+   }
+  ],
+  "Nonprofits": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nonprofits"
+   }
+  ],
+  "Nufront NuSmart 2816M": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nufront NuSmart 2816M"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nufront NuSmart 2816M"
+   }
+  ],
+  "Nuvoton M23xx family": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nuvoton M23xx family"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nuvoton M23xx family"
+   }
+  ],
+  "Nvidia GB10 Superchip": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nvidia GB10 Superchip"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nvidia GB10 Superchip"
+   }
+  ],
+  "Nvidia Tegra APX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nvidia Tegra APX"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nvidia Tegra APX"
+   }
+  ],
+  "Nvidia Tegra Xavier": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nvidia Tegra Xavier"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nvidia Tegra Xavier"
+   }
+  ],
+  "OMAP 1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 1"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 1"
+   }
+  ],
+  "OMAP 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 2"
+   }
+  ],
+  "OMAP 3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 3"
+   }
+  ],
+  "OMAP 4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 4"
+   }
+  ],
+  "OMAP 5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 5"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OMAP 5"
+   }
+  ],
+  "ON RSL15": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ON RSL15"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ON RSL15"
+   }
+  ],
+  "ON Semiconductor Q32M210": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ON Semiconductor Q32M210"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ON Semiconductor Q32M210"
+   }
+  ],
+  "Opteron A1100-series": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Opteron A1100-series"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Opteron A1100-series"
+   }
+  ],
+  "Out-of-order execution": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Out-of-order execution"
+   }
+  ],
+  "PTS": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PTS"
+   }
+  ],
+  "Partners": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Partners"
+   }
+  ],
+  "Philips Nexperia PNX4008": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Philips Nexperia PNX4008"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Philips Nexperia PNX4008"
+   }
+  ],
+  "Premium Support Enterprise-grade 24/7 support": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Premium Support Enterprise-grade 24/7 support"
+   }
+  ],
+  "Pricing": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pricing"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "Process technology": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process technology"
+   }
+  ],
+  "Projects": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Projects"
+   }
+  ],
+  "Qualcomm Krait [ 13 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Krait [ 13 ]"
+   }
+  ],
+  "Qualcomm MSM7000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm MSM7000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm MSM7000"
+   }
+  ],
+  "Qualcomm Scorpion": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Scorpion"
+   }
+  ],
+  "Qualcomm Snapdragon 200": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 200"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 200"
+   }
+  ],
+  "Qualcomm Snapdragon 650": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 650"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 650"
+   }
+  ],
+  "Qualcomm Snapdragon 670": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 670"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 670"
+   }
+  ],
+  "Qualcomm Snapdragon 690": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 690"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 690"
+   }
+  ],
+  "Qualcomm Snapdragon 7 Gen 3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 7 Gen 3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 7 Gen 3"
+   }
+  ],
+  "Qualcomm Snapdragon 7+ Gen 3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 7+ Gen 3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 7+ Gen 3"
+   }
+  ],
+  "Qualcomm Snapdragon 7s/7+ Gen 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 7s/7+ Gen 2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 7s/7+ Gen 2"
+   }
+  ],
+  "Qualcomm Snapdragon 8 Gen 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 8 Gen 2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 8 Gen 2"
+   }
+  ],
+  "Qualcomm Snapdragon 808 and 810": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 808 and 810"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 808 and 810"
+   }
+  ],
+  "Qualcomm Snapdragon 888": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 888"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon 888"
+   }
+  ],
+  "Qualcomm Snapdragon S4 Play": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon S4 Play"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualcomm Snapdragon S4 Play"
+   }
+  ],
+  "RDA RDA8810PL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RDA RDA8810PL"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RDA RDA8810PL"
+   }
+  ],
+  "RK292 x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RK292 x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RK292 x"
+   }
+  ],
+  "Raspberry Pi RP2040": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Raspberry Pi RP2040"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Raspberry Pi RP2040"
+   }
+  ],
+  "Raw": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Raw"
+   }
+  ],
+  "Real-time microprocessors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Real-time microprocessors"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Real-time microprocessors"
+   }
+  ],
+  "Reload": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reload"
+   }
+  ],
+  "Renesas EMMA EV2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas EMMA EV2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas EMMA EV2"
+   }
+  ],
+  "Renesas R-Car H2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas R-Car H2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas R-Car H2"
+   }
+  ],
+  "Renesas Synergy S1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas Synergy S1"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas Synergy S1"
+   }
+  ],
+  "Renesas Synergy S3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas Synergy S3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Renesas Synergy S3"
+   }
+  ],
+  "Resource center": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resource center"
+   }
+  ],
+  "Resources Learn & Connect Documentation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resources Learn & Connect Documentation"
+   }
+  ],
+  "Rockchip RK292 x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rockchip RK292 x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rockchip RK292 x"
+   }
+  ],
+  "S4 Play": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "S4 Play"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "S4 Play"
+   }
+  ],
+  "SC9863/A": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SC9863/A"
+   }
+  ],
+  "ST STM32 C5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST STM32 C5"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST STM32 C5"
+   }
+  ],
+  "ST STM32 N6": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST STM32 N6"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST STM32 N6"
+   }
+  ],
+  "ST STM32 V8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST STM32 V8"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST STM32 V8"
+   }
+  ],
+  "ST-Ericsson NovaThor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST-Ericsson NovaThor"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST-Ericsson NovaThor"
+   }
+  ],
+  "ST-NXP Wireless Nomadik STn882x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST-NXP Wireless Nomadik STn882x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ST-NXP Wireless Nomadik STn882x"
+   }
+  ],
+  "STMicroelectronics Nomadik STn881x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics Nomadik STn881x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics Nomadik STn881x"
+   }
+  ],
+  "STMicroelectronics ST33K": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics ST33K"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics ST33K"
+   }
+  ],
+  "STMicroelectronics STM32 F0": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F0"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F0"
+   }
+  ],
+  "STMicroelectronics STM32 F1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F1"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F1"
+   }
+  ],
+  "STMicroelectronics STM32 F3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F3"
+   }
+  ],
+  "STMicroelectronics STM32 F7": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F7"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 F7"
+   }
+  ],
+  "STMicroelectronics STM32 L0": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 L0"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STM32 L0"
+   }
+  ],
+  "STMicroelectronics STR7": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STR7"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STR7"
+   }
+  ],
+  "STMicroelectronics STR9": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STR9"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics STR9"
+   }
+  ],
+  "STMicroelectronics Stellar G": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics Stellar G"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics Stellar G"
+   }
+  ],
+  "Samsung Exynos 1080": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 1080"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 1080"
+   }
+  ],
+  "Samsung Exynos 1580": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 1580"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 1580"
+   }
+  ],
+  "Samsung Exynos 2100": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2100"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2100"
+   }
+  ],
+  "Samsung Exynos 2200": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2200"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2200"
+   }
+  ],
+  "Samsung Exynos 2400": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2400"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2400"
+   }
+  ],
+  "Samsung Exynos 2500": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2500"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2500"
+   }
+  ],
+  "Samsung Exynos 2600": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2600"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 2600"
+   }
+  ],
+  "Samsung Exynos 3110": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 3110"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 3110"
+   }
+  ],
+  "Samsung Exynos 4 421 x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 4 421 x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 4 421 x"
+   }
+  ],
+  "Samsung Exynos 5 52 xx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 5 52 xx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 5 52 xx"
+   }
+  ],
+  "Samsung Exynos 7 5433": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 7 5433"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 7 5433"
+   }
+  ],
+  "Samsung Exynos 7570": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 7570"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 7570"
+   }
+  ],
+  "Samsung Exynos 7872": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 7872"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 7872"
+   }
+  ],
+  "Samsung Exynos 850": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 850"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 850"
+   }
+  ],
+  "Samsung Exynos 880": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 880"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 880"
+   }
+  ],
+  "Samsung Exynos 9820": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 9820"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 9820"
+   }
+  ],
+  "Samsung Exynos 990": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 990"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos 990"
+   }
+  ],
+  "Samsung Exynos M1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos M1"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos M1"
+   }
+  ],
+  "Samsung Exynos M3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos M3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samsung Exynos M3"
+   }
+  ],
+  "Search": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Search"
+   }
+  ],
+  "Secret Protection Secret scanning and leak prevention": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secret Protection Secret scanning and leak prevention"
+   }
+  ],
+  "Secure Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secure Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "Security": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security"
+   }
+  ],
+  "Security and quality": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security and quality"
+   }
+  ],
+  "See all industries": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "See all industries"
+   }
+  ],
+  "Sign up": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sign up"
+   }
+  ],
+  "Silicon Labs Precision32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Silicon Labs Precision32"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Silicon Labs Precision32"
+   }
+  ],
+  "Silicon Labs Wireless Gecko Series 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Silicon Labs Wireless Gecko Series 2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Silicon Labs Wireless Gecko Series 2"
+   }
+  ],
+  "Skip Quicknav": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Quicknav"
+   }
+  ],
+  "Skip to content": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to content"
+   }
+  ],
+  "Small and medium teams": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Small and medium teams"
+   }
+  ],
+  "Snapdragon 4 Gen 1/4/5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 4 Gen 1/4/5"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 4 Gen 1/4/5"
+   }
+  ],
+  "Snapdragon 6 Gen 4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 6 Gen 4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 6 Gen 4"
+   }
+  ],
+  "Snapdragon 7 Gen 1/3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7 Gen 1/3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7 Gen 1/3"
+   }
+  ],
+  "Snapdragon 7 Gen 3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7 Gen 3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7 Gen 3"
+   }
+  ],
+  "Snapdragon 7+ Gen 3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7+ Gen 3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7+ Gen 3"
+   }
+  ],
+  "Snapdragon 7s/7+ Gen 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7s/7+ Gen 2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 7s/7+ Gen 2"
+   }
+  ],
+  "Snapdragon 8 Gen 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 8 Gen 2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 8 Gen 2"
+   }
+  ],
+  "Snapdragon 808 and 810": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 808 and 810"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapdragon 808 and 810"
+   }
+  ],
+  "Startups": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Startups"
+   }
+  ],
+  "Stats": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stats"
+   }
+  ],
+  "Status": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Status"
+   }
+  ],
+  "Support Customer support": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Support Customer support"
+   }
+  ],
+  "Tegra 4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tegra 4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tegra 4"
+   }
+  ],
+  "Telechips TCC70xx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC70xx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC70xx"
+   }
+  ],
+  "Telechips TCC8803": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC8803"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC8803"
+   }
+  ],
+  "Telechips TCC8902": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC8902"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC8902"
+   }
+  ],
+  "Telechips TCC892x": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC892x"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telechips TCC892x"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "Texas Instruments": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments"
+   }
+  ],
+  "Texas Instruments F28": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments F28"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments F28"
+   }
+  ],
+  "Texas Instruments LM4F/TM4C": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments LM4F/TM4C"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments LM4F/TM4C"
+   }
+  ],
+  "Texas Instruments OMAP 1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 1"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 1"
+   }
+  ],
+  "Texas Instruments OMAP 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 2"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 2"
+   }
+  ],
+  "Texas Instruments OMAP 3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 3"
+   }
+  ],
+  "Texas Instruments OMAP 4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 4"
+   }
+  ],
+  "Texas Instruments OMAP 5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 5"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments OMAP 5"
+   }
+  ],
+  "Texas Instruments RM4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments RM4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments RM4"
+   }
+  ],
+  "Texas Instruments RM57": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments RM57"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments RM57"
+   }
+  ],
+  "Texas Instruments Sitara AM6xxx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments Sitara AM6xxx"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments Sitara AM6xxx"
+   }
+  ],
+  "The Debsources developers": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Debsources developers"
+   }
+  ],
+  "Training": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Training"
+   }
+  ],
+  "Trending repos": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trending repos"
+   }
+  ],
+  "Trust Center": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trust Center"
+   }
+  ],
+  "UNISOC S715": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC S715"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC S715"
+   }
+  ],
+  "UNISOC SC7731": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC SC7731"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC SC7731"
+   }
+  ],
+  "UNISOC SC9820E": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC SC9820E"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC SC9820E"
+   }
+  ],
+  "UNISOC SC9863/A": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC SC9863/A"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNISOC SC9863/A"
+   }
+  ],
+  "VCS": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VCS"
+   }
+  ],
+  "VIA WonderMedia WM8505/8650": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA WonderMedia WM8505/8650"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA WonderMedia WM8505/8650"
+   }
+  ],
+  "VIA WonderMedia WM87x0": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA WonderMedia WM87x0"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA WonderMedia WM87x0"
+   }
+  ],
+  "VIA WonderMedia WM88x0": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA WonderMedia WM88x0"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA WonderMedia WM88x0"
+   }
+  ],
+  "Vortex and Tempest": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vortex and Tempest"
+   }
+  ],
+  "WM8505/8650": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WM8505/8650"
+   }
+  ],
+  "Why GitHub": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why GitHub"
+   }
+  ],
+  "Xilinx FPGAs Spartan-3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xilinx FPGAs Spartan-3"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xilinx FPGAs Spartan-3"
+   }
+  ],
+  "Xilinx Zynq-7000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xilinx Zynq-7000"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xilinx Zynq-7000"
+   }
+  ],
+  "adding citations to reliable sources": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding citations to reliable sources"
+   }
+  ],
+  "adding missing items": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding missing items"
+   }
+  ],
+  "addressing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "addressing"
+   }
+  ],
+  "arch": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arch"
+   },
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arch"
+   }
+  ],
+  "area": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "area"
+   }
+  ],
+  "arm": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arm"
+   }
+  ],
+  "arm64": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arm64"
+   }
+  ],
+  "asm": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "asm"
+   },
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "asm"
+   }
+  ],
+  "binary translated": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "binary translated"
+   }
+  ],
+  "books": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "books"
+   }
+  ],
+  "by page": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "by page"
+   }
+  ],
+  "central processing units": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "central processing units"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "central processing units"
+   }
+  ],
+  "coprocessors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "coprocessors"
+   }
+  ],
+  "copyright and licenses": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "copyright and licenses"
+   }
+  ],
+  "download": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "download"
+   }
+  ],
+  "duplicates": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "duplicates"
+   }
+  ],
+  "file content": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file content"
+   }
+  ],
+  "floating-point unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "floating-point unit"
+   }
+  ],
+  "improve this article": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve this article"
+   }
+  ],
+  "in suites": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "in suites"
+   }
+  ],
+  "include": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include"
+   },
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include"
+   }
+  ],
+  "incomplete": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "incomplete"
+   }
+  ],
+  "instruction set architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "instruction set architecture"
+   }
+  ],
+  "instruction sets": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "instruction sets"
+   }
+  ],
+  "interrupt controller": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "interrupt controller"
+   }
+  ],
+  "lib-": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib-"
+   }
+  ],
+  "lib1": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib1"
+   }
+  ],
+  "lib2": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib2"
+   }
+  ],
+  "lib3": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib3"
+   }
+  ],
+  "lib6": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib6"
+   }
+  ],
+  "liba": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "liba"
+   }
+  ],
+  "libb": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libb"
+   }
+  ],
+  "libc": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libc"
+   }
+  ],
+  "libd": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libd"
+   }
+  ],
+  "libe": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libe"
+   }
+  ],
+  "libf": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libf"
+   }
+  ],
+  "libg": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libg"
+   }
+  ],
+  "libh": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libh"
+   }
+  ],
+  "libi": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libi"
+   }
+  ],
+  "libj": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libj"
+   }
+  ],
+  "libk": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libk"
+   }
+  ],
+  "libl": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libl"
+   }
+  ],
+  "libm": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libm"
+   }
+  ],
+  "libn": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libn"
+   }
+  ],
+  "libo": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libo"
+   }
+  ],
+  "libp": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libp"
+   }
+  ],
+  "libq": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libq"
+   }
+  ],
+  "libr": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libr"
+   }
+  ],
+  "libs": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libs"
+   }
+  ],
+  "libt": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libt"
+   }
+  ],
+  "libu": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libu"
+   }
+  ],
+  "libv": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libv"
+   }
+  ],
+  "libw": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libw"
+   }
+  ],
+  "libx": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libx"
+   }
+  ],
+  "liby": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "liby"
+   }
+  ],
+  "libz": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libz"
+   }
+  ],
+  "links": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "links"
+   }
+  ],
+  "linux": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux"
+   },
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux"
+   }
+  ],
+  "lockstep": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lockstep"
+   }
+  ],
+  "microcontrollers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "microcontrollers"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "microcontrollers"
+   }
+  ],
+  "more citations": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "more citations"
+   }
+  ],
+  "news": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "news"
+   }
+  ],
+  "newspapers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "newspapers"
+   }
+  ],
+  "nm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nm"
+   }
+  ],
+  "out-of-order": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "out-of-order"
+   }
+  ],
+  "parent folder": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "parent folder"
+   }
+  ],
+  "qa-debsources@lists.alioth.debian.org": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "qa-debsources@lists.alioth.debian.org"
+   }
+  ],
+  "register renaming": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "register renaming"
+   }
+  ],
+  "removed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "removed"
+   }
+  ],
+  "scholar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scholar"
+   }
+  ],
+  "size": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "size"
+   }
+  ],
+  "sources": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sources"
+   }
+  ],
+  "speculative issue": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "speculative issue"
+   }
+  ],
+  "superscalar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "superscalar"
+   }
+  ],
+  "talk page": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "talk page"
+   }
+  ],
+  "torvalds": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "torvalds"
+   }
+  ],
+  "unaligned memory access": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unaligned memory access"
+   }
+  ],
+  "view license information": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+    "via": "authority-finds.py (arm-core.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "view license information"
+   }
+  ]
+ }
+}

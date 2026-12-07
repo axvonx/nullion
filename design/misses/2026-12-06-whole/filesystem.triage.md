@@ -1,0 +1,601 @@
+# Missed-guess triage: filesystem.md (2026-12-06)
+
+## filesystem · Name a filesystem
+
+- 32-bit (×1): not an answer: A word describing architecture width, not a filesystem.
+- 3FS (×1): **to the Inbox** as 3FS (heisenbug): Fire-Flyer File System, a distributed filesystem released by DeepSeek on GitHub.
+- 4.2BSD (×1): not an answer: An OS release; the Fast File System it introduced is not itself named 4.2BSD.
+- 4.4BSD (×1): not an answer: An OS release, not a filesystem.
+- 64-bit (×1): not an answer: A word describing architecture width, not a filesystem.
+- 86-DOS (×1): not an answer: An operating system, not a filesystem.
+- A speed comparison of filesystems on Linux 2.4.5 (×1): not an answer: A benchmark article, not a filesystem.
+- AIX (×1): not an answer: An operating system; its filesystem is JFS, not AIX.
+- ASCII (×1): not an answer: A character encoding, not a filesystem.
+- ASPICE (×1): not an answer: Automotive SPICE, a process assessment standard, not a filesystem.
+- Access control (×1): not an answer: A security concept, not a filesystem.
+- Access control list (×1): not an answer: A permissions mechanism, not a filesystem.
+- Access control lists (×1): not an answer: A permissions mechanism, not a filesystem.
+- Access methods (×1): not an answer: A generic term for data-access techniques, not a named filesystem.
+- Access token manager (×1): not an answer: An authentication component, not a filesystem.
+- Acorn (×1): not an answer: A company name; its filesystems are named DFS or ADFS, not Acorn.
+- Acorn BBC Micro (×1): not an answer: A computer, not a filesystem.
+- Acorn Computers Ltd (×1): not an answer: A company, not a filesystem.
+- Acorn Electron (×1): not an answer: A computer, not a filesystem.
+- Alluxio (×1): **to the Inbox** as Alluxio (race): A real distributed virtual file system project, open-source on GitHub.
+- Alternate data streams/ forks (×1): not an answer: Features of NTFS and HFS, not standalone filesystems.
+- Amiga (×1): not an answer: A computer platform; its filesystems are OFS and FFS.
+- Amiga OS (×1): not an answer: An operating system, not a filesystem.
+- Amiga OS 1.3 (×1): not an answer: An operating system release, not a filesystem.
+- AmigaOS (×1): not an answer: An operating system, not a filesystem.
+- AmigaOS 4.1 (×1): not an answer: An operating system version, not a filesystem.
+- Andrew S. Tanenbaum (×1): not an answer: A person, not a filesystem.
+- Android (×1): not an answer: A mobile operating system, not a filesystem.
+- Apache Kafka (×1): not an answer: A message-streaming platform, not a filesystem.
+- Apache License (×1): not an answer: A software license, not a filesystem.
+- Apache Software Foundation (×1): not an answer: An organisation, not a filesystem.
+- Apple (×1): not an answer: A company, not a filesystem.
+- Apple DOS (×1): **to the Inbox** as Apple DOS (leak): The historic on-disk file system of Apple II DOS 3.x.
+- Apple II (×1): not an answer: A computer model, not a filesystem.
+- Apple Inc (×1): not an answer: A company, not a filesystem.
+- Apple Newton Platform (×1): not an answer: A hardware and software platform, not a filesystem.
+- Apple SOS (×1): **to the Inbox** as Apple SOS (heisenbug): The historic SOS file system used by Apple III's operating system.
+- Archived (×1): not an answer: Not a filesystem; it is a status word.
+- Arthur/RISC OS (×1): not an answer: An operating system, not a filesystem.
+- Atari (×1): not an answer: A company, not a filesystem.
+- Atari 8-bit (×1): not an answer: A computer family, not a filesystem.
+- Atari DOS (×1): **to the Inbox** as Atari DOS (leak): The historic disk file system of Atari 8-bit DOS.
+- Atari TOS (×1): not an answer: An operating system; its disk format is FAT via GEMDOS, not a named filesystem.
+- AtheOS (×1): not an answer: An operating system, not a filesystem.
+- Aufs (×1): **to the Inbox** as AUFS (leak): A real union filesystem for Linux, also known as Another Union File System.
+- Avere Systems (×1): not an answer: A company, not a filesystem.
+- B-Trees (×1): not an answer: A data structure, not a filesystem.
+- BFS Be File System (×1): the model's name 'BFS' is already in the bank: The Be File System used by BeOS, with a driver in the Linux kernel.
+- BSD (×1): not an answer: An operating system family, not a single filesystem.
+- BSD 3-Clause (×1): not an answer: A software license, not a filesystem.
+- Barracuda (×1): not an answer: Barracuda is a Seagate drive line, not a filesystem.
+- Basic Partitioned Access Method (×1): not an answer: BPAM is an IBM z/OS data set access method, not a named filesystem.
+- Basic Sequential Access Method (×1): not an answer: BSAM is an IBM z/OS data set access method, not a named filesystem.
+- Be Inc (×1): not an answer: Be Inc. was a company, not a filesystem.
+- BeOS (×1): not an answer: BeOS is an operating system; its filesystem is BFS, which was not guessed.
+- BeeGFS (×1): **to the Inbox** as BeeGFS (leak): BeeGFS is a real parallel distributed filesystem listed among distributed file systems.
+- Bell Labs (×1): not an answer: Bell Labs is a research organization, not a filesystem.
+- Berkeley Sprite (×1): not an answer: Sprite is a research operating system, not a named filesystem implementation.
+- Block allocation strategies of various filesystems (×1): not an answer: This is a general concept, not a named filesystem.
+- Block journaling (×1): not an answer: Block journaling is a technique, not a named filesystem.
+- Block suballocation (×1): not an answer: Block suballocation is a technique, not a named filesystem.
+- Blue Whale Clustered file system (×1): not an answer: I cannot confirm this as a recognized named filesystem, so I judge it false.
+- Btrfs [ 58 ] (×1): the model's name 'Btrfs' is already in the bank: Btrfs is a widely known Linux copy-on-write filesystem; the bracketed citation is stray text.
+- CASL (×1): not an answer: CASL is not a filesystem.
+- CBM DOS (×1): not an answer: CBM DOS is a disk operating system for Commodore drives, not a clearly named filesystem, so I am unsure.
+- CD-ROM (×1): not an answer: CD-ROM is a storage medium; its filesystem is ISO 9660, not named here.
+- CFS (×1): not an answer: The acronym is ambiguous (e.g., Blaze's Cryptographic File System), so I am unsure.
+- CP/M (×1): not an answer: CP/M is an operating system, not a named filesystem.
+- CP/M 2.2 (×1): not an answer: CP/M 2.2 is an operating system version, not a named filesystem.
+- CRCs (×1): not an answer: CRCs are checksums, not filesystems.
+- CXFS (×1): **to the Inbox** as CXFS (race): CXFS is SGI's real clustered shared-disk filesystem.
+- Carnegie Mellon University (×1): not an answer: This is a university, not a filesystem.
+- Case-preserving (×1): not an answer: This describes a filename property, not a filesystem.
+- Case-sensitive (×1): not an answer: This describes a filename property, not a filesystem.
+- Chord (×1): not an answer: Chord is a distributed hash table protocol, not a filesystem.
+- Classic (×1): not an answer: Too generic to name a specific filesystem; it refers to Classic Mac OS, which is an operating system.
+- Classic Mac OS (×1): not an answer: This is an operating system, not a filesystem; its filesystem was HFS.
+- CloudStore (×1): **to the Inbox** as CloudStore (race): A distributed file system, formerly the Kosmos File System (KFS), listed among distributed filesystems.
+- Cloudian (×1): not an answer: This is an S3-compatible object storage product and company, not a filesystem.
+- Cluster File Systems (×1): not an answer: A generic category, and the name of a company that developed Lustre, not a named filesystem.
+- Clustered (×1): not an answer: An adjective describing a category of filesystems, not a named implementation.
+- Clustered file system (×1): not an answer: A generic category of filesystems, not a specific named implementation.
+- Commodore (×1): not an answer: A computer company; its filesystem (CBM DOS) would need to be named instead.
+- Commodore BASIC (×1): not an answer: A programming language, not a filesystem.
+- Compaq (×1): not an answer: A computer company, not a filesystem.
+- Compaq MS-DOS 3.31 (×1): not an answer: An operating system version, not a filesystem.
+- Comparison of archive formats (×1): not an answer: A Wikipedia article title, not a filesystem.
+- Comparison of distributed file systems (×1): not an answer: A Wikipedia article title, not a named filesystem.
+- Comparison of file archivers (×1): not an answer: A Wikipedia article title, not a filesystem.
+- Comparison of file systems distributed Unix filesystem (×1): not an answer: A garbled mix of a Wikipedia article title and an unclear name, so it cannot be matched to a specific filesystem.
+- Compression (×1): not an answer: A data feature some filesystems support, not a filesystem.
+- Conversational Monitor System (×1): not an answer: This is IBM's CMS operating system; the name does not identify a filesystem.
+- Copy on write (×1): not an answer: A technique used by some filesystems, not a filesystem.
+- Core Technology (×1): not an answer: Not a recognized filesystem name.
+- Cross-platform (×1): not an answer: A generic adjective, not a filesystem.
+- D. Giampaolo (×1): not an answer: A person's name; he designed BFS, but the name itself is not a filesystem.
+- DASD (×1): not an answer: A hardware storage device category (Direct Access Storage Device), not a filesystem.
+- DCE (×1): not an answer: Stands for Distributed Computing Environment, which is not itself a filesystem.
+- DCE Distributed File System (×1): **to the Inbox** as DCE Distributed File System (race): The DFS distributed filesystem from OSF's DCE, listed among distributed filesystems.
+- DEC (×1): not an answer: Digital Equipment Corporation, a company, not a filesystem.
+- DECnet (×1): not an answer: DECnet is a network protocol suite, not a filesystem.
+- DECtape (×1): **to the Inbox** as DECtape (race): DECtape was a DEC tape medium with its own file structure used by TOPS-10 and DOS-8.
+- DECtape [ 8 ] (×1): the model's name 'DECtape' is **in the Inbox only: still rejected in play**: Same as DECtape; the bracketed citation artifact is ignored.
+- DESY (×1): not an answer: DESY is the Deutsches Elektronen-Synchrotron research lab, not a filesystem.
+- DFS (×1): **to the Inbox** as DFS (leak): DFS is the Acorn Disk Filing System used on the BBC Micro.
+- DOS (×1): not an answer: DOS is a family of operating systems, and the bare name does not identify one specific filesystem.
+- DOS 3.x (×1): not an answer: A version range of an operating system family, not a specific named filesystem.
+- DVD-ROM (×1): not an answer: DVD-ROM is an optical medium; the filesystem on it would be ISO 9660 or UDF.
+- Data Access Protocol (×1): not an answer: A network access protocol from DECnet, not a filesystem.
+- Data ONTAP (×1): not an answer: NetApp's operating system; its filesystem is WAFL, not Data ONTAP itself.
+- Data set (×1): not an answer: A generic term for a collection of data, not a named filesystem.
+- DataPlow (×1): not an answer: Not a recognised named filesystem.
+- Deduplication (×1): not an answer: A storage technique, not a filesystem.
+- DeepSeek (×1): not an answer: An AI company, not a filesystem.
+- Dell (×1): not an answer: A hardware company, not a filesystem.
+- Dell Fluid File System (×1): **to the Inbox** as Dell Fluid File System (heisenbug): Dell's FluidFS is a real NAS filesystem product.
+- Digital Equipment Corporation (×1): not an answer: A company, not a filesystem.
+- Digital Research (×1): not an answer: A software company, not a filesystem.
+- Digital Unix (×1): not an answer: An operating system whose filesystem is AdvFS, not Digital Unix itself.
+- Disk (×1): not an answer: A generic hardware term, not a named filesystem.
+- Disk Operating System (×1): not an answer: A generic expansion of DOS, not a specific named filesystem.
+- Disk and non-rotating (×1): not an answer: Not a filesystem name.
+- DiskInternals NTFS Reader (×1): not an answer: A third-party software product for reading NTFS, not a filesystem.
+- Distributed (×1): not an answer: A generic adjective, not a named filesystem.
+- Distributed File System (×1): not an answer: A generic category rather than a single named implementation.
+- Distributed file systems (×1): not an answer: A generic category, not a named file system implementation.
+- Distributed parallel (×1): not an answer: A vague phrase that names no specific file system.
+- Docker (×1): not an answer: A container platform that uses file system drivers rather than being one.
+- DragonFly BSD (×1): not an answer: An operating system; its file systems (HAMMER, HAMMER2) are the answer, not the OS.
+- DragonFly BSD 2.0 (×1): not an answer: A release of an operating system, not a file system.
+- DragonFly BSD 5.0 (×1): not an answer: A release of an operating system, not a file system.
+- DriveSpace 3 (×1): not an answer: A disk-compression utility layered over FAT, not a standalone file system implementation.
+- EB (×1): not an answer: An abbreviation for the exabyte unit, not a file system.
+- ECC (×1): not an answer: Error-correcting code, a memory and data technique rather than a file system.
+- ECMA (×1): not an answer: A standards body; its file system standards are not themselves named implementations.
+- EMC (×1): not an answer: A storage company, not a file system.
+- EMC Celerra HighRoad (×1): not an answer: Uncertain whether this is a recognized named file system rather than a protocol or feature.
+- EMC Corporation (×1): not an answer: A company, not a file system.
+- Ecma International (×1): not an answer: A standards organization, not a file system.
+- EiB (×1): not an answer: An abbreviation for the exbibyte unit, not a file system.
+- Elektronika BK (×1): not an answer: A Soviet home computer, not a file system.
+- Elektronika BK tape format (×1): not an answer: A tape storage format for a computer, not a named file system implementation.
+- EncFS (×1): **to the Inbox** as EncFS (race): A real FUSE-based encrypted file system for Linux and macOS, though fairly niche.
+- Encrypted (×1): not an answer: A property, not a named file system.
+- Encrypted file system (×1): not an answer: A generic category, not a named implementation.
+- Encrypting File System (×1): not an answer: Microsoft's EFS is a file-level encryption feature of NTFS, not a file system in its own right.
+- Encryption (×1): not an answer: A technique, not a file system.
+- Extended attributes (×1): not an answer: A file metadata feature, not a file system.
+- Extended file attributes (×1): not an answer: A file metadata feature, not a file system.
+- Extents (×1): not an answer: A block-allocation concept used by file systems, not a named file system.
+- F2FS [ 50 ] (×1): the model's name 'F2FS' is already in the bank: Flash-Friendly File System, a Linux kernel filesystem for NAND flash storage.
+- FAT12 / FAT16 (×1): the model's name 'FAT12' is already in the bank: FAT12 is a real FAT variant from the Microsoft FAT family, and FAT16 is also a member.
+- FAT16B (×1): not an answer: Unsure whether it is a distinct named implementation rather than a FAT16 variant.
+- FAT16B / FAT16X (×1): not an answer: Two unclear variant names combined, not a single recognised filesystem.
+- FAT16X (×1): not an answer: Not a recognised named filesystem.
+- FAT32 / FAT32X (×1): the model's name 'FAT32' is already in the bank: FAT32 is a real, widely known FAT filesystem.
+- FAT32X (×1): not an answer: Unsure whether it is a distinct named implementation.
+- FFS2 (×1): the model's name 'FFS' is already in the bank: Berkeley Fast File System, later UFS2 in BSD, sometimes labelled FFS2.
+- Features (×1): not an answer: Not a filesystem name.
+- File Access Listener (×1): not an answer: Not a filesystem.
+- File attribute (×1): not an answer: A file property, not a filesystem.
+- File system (×1): not an answer: Generic term, not a named implementation.
+- File system API (×1): not an answer: An interface, not a filesystem.
+- Files-11 ODS-1 (×1): **to the Inbox** as Files-11 ODS-1 (race): On-disk structure version of the VMS Files-11 filesystem.
+- Files-11 ODS-1 [ 15 ] (×1): the model's name 'Files-11 ODS-1' is **in the Inbox only: still rejected in play**: On-disk structure version of the VMS Files-11 filesystem.
+- Files-11 ODS-2 (×1): **to the Inbox** as Files-11 ODS-2 (race): On-disk structure version of the VMS Files-11 filesystem.
+- Files-11 ODS-2 [ 16 ] (×1): the model's name 'Files-11 ODS-2' is **in the Inbox only: still rejected in play**: On-disk structure version of the VMS Files-11 filesystem.
+- Files-11 ODS-5 (×1): **to the Inbox** as Files-11 ODS-5 (race): On-disk structure version of the VMS Files-11 filesystem.
+- Flash file system (×1): not an answer: Generic category, not a named implementation.
+- Flash memory (×1): not an answer: Storage hardware, not a filesystem.
+- Flash memory and SSD (×1): not an answer: Storage hardware, not a filesystem.
+- Flex machine (×1): not an answer: Not a filesystem.
+- FlexOS (×1): not an answer: An operating system, not a filesystem.
+- Fraunhofer Society (×1): not an answer: A research organisation, not a filesystem.
+- FreeBSD (×1): not an answer: An operating system, not a filesystem.
+- FreeBSD 5.0 (×1): not an answer: This is an operating system release, not a filesystem.
+- GB (×1): not an answer: This is a unit of data size, not a filesystem.
+- GDLM (×1): not an answer: This is a distributed lock manager, not a filesystem.
+- GEC (×1): not an answer: This is a computer manufacturer, not a filesystem.
+- GEC 4000 series (×1): not an answer: This is a family of computers, not a filesystem.
+- GEC DOS (×1): not an answer: Not confident this is a named filesystem, so treated as a non-member.
+- GEC DOS filing system extended (×1): not an answer: Not confident this is a named filesystem, so treated as a non-member.
+- GEMDOS (×1): **to the Inbox** as GEMDOS (race): GEMDOS is the FAT-derived file system used by the Atari ST's TOS, listed on Wikipedia's comparison list.
+- GNU General Public License (×1): not an answer: This is a software license, not a filesystem.
+- GPL (×1): not an answer: This is a software license, not a filesystem.
+- GULM (×1): not an answer: This is a lock manager, not a filesystem.
+- Gary Kildall (×1): not an answer: This is a person, not a filesystem.
+- George 3 (×1): not an answer: This is an operating system, and not confident it has a named filesystem, so treated as a non-member.
+- Gfarm file system (×1): **to the Inbox** as Gfarm (heisenbug): Gfarm is a real distributed file system listed on Wikipedia's comparison list.
+- GiB (×1): not an answer: This is a unit of data size, not a filesystem.
+- Global (×1): not an answer: This is too generic to name a specific filesystem.
+- Google (×1): not an answer: This is a company, not a filesystem.
+- Google File System (×1): **to the Inbox** as Google File System (npe): Google File System (GFS) is a real distributed file system listed on Wikipedia's comparison list.
+- HAMMER /ANVIL by Matt Dillon (×1): the model's name 'HAMMER' is already in the bank: HAMMER is a real filesystem by Matt Dillon for DragonFly BSD, though ANVIL is not a filesystem.
+- HP (×1): not an answer: This is a company, not a filesystem.
+- HP-UX (×1): not an answer: This is an operating system, not a filesystem.
+- HPC (×1): not an answer: This is a generic acronym, not a named filesystem.
+- HTTP (×1): not an answer: This is a network protocol, not a filesystem.
+- Hadoop Distributed File System (×1): **to the Inbox** as Hadoop Distributed File System (npe): HDFS is a real distributed file system listed on Wikipedia's comparison list.
+- Haiku (×1): not an answer: Haiku is an operating system, not a filesystem; its filesystem is BFS.
+- Hard (×1): not an answer: Generic word, not a filesystem.
+- Hard links (×1): not an answer: A filesystem concept (directory entries pointing to inodes), not a named implementation.
+- HarmonyOS (×1): not an answer: An operating system, not a filesystem.
+- HarmonyOS NEXT (×1): not an answer: An operating system, not a filesystem.
+- High Sierra (×1): not an answer: A macOS release; it introduced APFS but is not itself a filesystem.
+- Highroad (×1): not an answer: Not a known filesystem.
+- Huawei (×1): not an answer: A company, not a filesystem.
+- Hurd (×1): not an answer: GNU Hurd is a kernel/OS project, not a filesystem.
+- Hyperion Entertainment (×1): not an answer: A company (AmigaOS developer), not a filesystem.
+- IBM (×1): not an answer: A company; it is not itself a named filesystem.
+- IBM Cloud Object Storage (×1): not an answer: An object storage service, not a file system.
+- IBM DevOps Code ClearCase (×1): not an answer: A version control system, not a filesystem.
+- IBM SFS (×1): **to the Inbox** as IBM SFS (heisenbug): The CMS Shared File System (SFS) on IBM VM/CMS is a historic on-disk file system.
+- IBRIX (×1): **to the Inbox** as IBRIX Fusion (race): IBRIX Fusion was a clustered parallel file system, later acquired by HP.
+- IBRIX Fusion (×1): already added to the Inbox earlier in this run: A clustered parallel file system from IBRIX, later acquired by HP.
+- ICL (×1): not an answer: A computer company, not a filesystem.
+- ICT (×1): not an answer: A computer company (ICT 1900 series), not a filesystem.
+- IEEE (×1): not an answer: A standards body, not a filesystem.
+- IIgs (×1): not an answer: The Apple IIGS computer, not a filesystem.
+- IRIX (×1): not an answer: An operating system, not a filesystem.
+- ISO (×1): not an answer: A standards organisation; the related filesystem is ISO 9660, which is not what was typed.
+- ISO 8859-1 (×1): not an answer: A character encoding standard, not a filesystem.
+- Inferno (×1): not an answer: A distributed operating system from Bell Labs, not a filesystem.
+- Inktank Storage (×1): not an answer: The company behind Ceph, not a filesystem.
+- Inline data (×1): not an answer: A filesystem feature (storing data in inodes), not a named filesystem.
+- Installable File System (×1): not an answer: IFS is an OS/2 framework or interface for pluggable filesystems, not a named filesystem implementation.
+- InterMezzo (×1): **to the Inbox** as InterMezzo (race): InterMezzo was a distributed filesystem in the Linux kernel sources, now removed.
+- InterPlanetary File System (×1): **to the Inbox** as InterPlanetary File System (leak): IPFS is a named distributed, content-addressed file system.
+- Interfaces (×1): not an answer: A generic word, not a named filesystem.
+- Isilon (×1): not an answer: Isilon is a storage hardware brand; its filesystem is OneFS.
+- JFS [ 54 ] (×1): the model's name 'JFS' is already in the bank: JFS is IBM's Journaled File System, widely known and in Linux kernel sources.
+- JFS1 (×1): **to the Inbox** as JFS1 (race): JFS1 is the original version of IBM's Journaled File System used on AIX and OS/2.
+- JXFS (×1): **to the Inbox** as JXFS (heisenbug): JXFS was a Hitachi journaling filesystem listed in filesystem comparisons.
+- JesFS (×1): not an answer: I am unsure this is a real named filesystem.
+- Joliet (×1): **to the Inbox** as Joliet (leak): Joliet is Microsoft's extension to the ISO 9660 CD-ROM filesystem, supported in Linux's isofs.
+- Journaling file system (×1): not an answer: A generic category of filesystem, not a named instance.
+- JuiceFS (×1): **to the Inbox** as JuiceFS (race): JuiceFS is a named open-source distributed file system.
+- KB (×1): not an answer: A unit of data size, not a filesystem.
+- Kerberos (×1): not an answer: Kerberos is an authentication protocol, not a filesystem.
+- KiB (×1): not an answer: A unit of data size, not a filesystem.
+- Kirk McKusick (×1): not an answer: A person, not a filesystem; he designed FFS.
+- Kosmix (×1): not an answer: Kosmix was a company, not a named filesystem.
+- LGPL (×1): not an answer: A software license, not a filesystem.
+- LSFS (×1): not an answer: I am unsure this is a real named filesystem.
+- LVM (×1): not an answer: LVM is a logical volume manager, not a filesystem.
+- Layouts (×1): not an answer: A generic word, not a named filesystem.
+- Level-D (×1): not an answer: I cannot identify a real filesystem by this name.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a filesystem.
+- Linux / Unix (×1): not an answer: Operating system families, not a filesystem.
+- Linux kernel (×1): not an answer: A kernel, not a filesystem.
+- List of archive formats (×1): not an answer: A list page title, not a file system.
+- List of file systems (×1): not an answer: A list page title, not a named file system.
+- Lists (×1): not an answer: A generic word, not a file system.
+- LittleFS (×1): **to the Inbox** as LittleFS (race): A real flash-oriented file system for embedded devices, from Arm Mbed.
+- LizardFS (×1): **to the Inbox** as LizardFS (heisenbug): A real distributed file system forked from MooseFS.
+- Log-structured file system (×1): not an answer: A design category, not a named implementation.
+- Lustre [ 51 ] (×1): the model's name 'Lustre' is already in the bank: A real parallel distributed file system used in HPC, with a stray citation marker.
+- MAC (×1): not an answer: An acronym for an access-control concept or address, not a file system.
+- MB (×1): not an answer: A unit of storage, not a file system.
+- MFS Macintosh File System (×1): the model's name 'MFS' is already in the bank: The original 1984 Macintosh File System, a real historic file system.
+- MINIX 1.0 (×1): not an answer: An OS version string, not a named file system.
+- MINIX 2.0 (×1): not an answer: An OS version string, not a named file system.
+- MINIX 3 (×1): not an answer: An OS name and version, not a named file system.
+- MOS (×1): not an answer: Not a known file system.
+- MS-DOS (×1): not an answer: An operating system whose disk format is FAT, not a file system itself.
+- MS-DOS 3.0 (×1): not an answer: An OS version, not a named file system.
+- MS-DOS 7.0 (×1): not an answer: An OS version, not a named file system.
+- MS-DOS 7.1 (×1): not an answer: An OS version, not a named file system.
+- MSCDEX (×1): not an answer: A CD-ROM driver extension, not a file system.
+- MVS (×1): not an answer: An operating system, not a file system.
+- MVS/ESA (×1): not an answer: An operating system, not a file system.
+- MVS/ESA OpenEdition (×1): not an answer: An operating system environment, not a file system.
+- Mac OS (×1): not an answer: An operating system, not a file system.
+- Mac OS 8.1 (×1): not an answer: An OS version; HFS Plus arrived with it but the guess names the OS.
+- MapR (×1): **to the Inbox** as MapR-FS (heisenbug): MapR's real distributed file system, a product name rather than the company.
+- Marc McDonald (×1): not an answer: A person, not a file system.
+- Margo Seltzer (×1): not an answer: A person, not a file system.
+- Matt Dillon (×1): not an answer: A person, not a file system.
+- Matthew Dillon (×1): not an answer: A person, not a file system.
+- Metacomco (×1): not an answer: A software company, not a file system.
+- Metadata-only journaling (×1): not an answer: A journaling mode, not a named file system.
+- MiB (×1): not an answer: A unit of data, not a file system.
+- Michigan Terminal System (×1): not an answer: An operating system, not a file system.
+- MicroDOS file system (×1): not an answer: Unsure whether this is a real named file system.
+- Microsoft (×1): not an answer: A company, not a file system.
+- Microsoft Office Groove (×1): not an answer: A collaboration application, not a file system.
+- Microsoft Standalone Disk BASIC-80 (×1): **to the Inbox** as Microsoft Standalone Disk BASIC-80 (heisenbug): A named disk file system from an early Microsoft BASIC, listed in file system references.
+- Microsoft Standalone Disk BASIC-86 (×1): **to the Inbox** as Microsoft Standalone Disk BASIC-86 (heisenbug): A named disk file system from the 16-bit Microsoft BASIC, listed in file system references.
+- Microsoft Windows (×1): not an answer: An operating system, not a file system.
+- Minix V1 (×1): **to the Inbox** as MINIX V1 FS (leak): The original MINIX file system, included in the Linux kernel's minix driver.
+- Minix V1 FS (×1): already added to the Inbox earlier in this run: The original MINIX file system, included in the Linux kernel's minix driver.
+- Minix V2 (×1): **to the Inbox** as MINIX V2 FS (leak): The second MINIX file system version, supported by the Linux kernel's minix driver.
+- Minix V2 FS (×1): already added to the Inbox earlier in this run: The second MINIX file system version, supported by the Linux kernel's minix driver.
+- Minix V3 (×1): **to the Inbox** as MINIX V3 FS (race): The third MINIX file system version, which is less commonly known.
+- Minix V3 FS (×1): already added to the Inbox earlier in this run: The third MINIX file system version, which is less commonly known.
+- Modes (×1): not an answer: Not a file system name.
+- Mojette (×1): not an answer: Mojette is a mathematical transform, and I am unsure of any file system by this name.
+- MongoDB (×1): not an answer: A document database, not a file system.
+- Moose File System (×1): **to the Inbox** as MooseFS (leak): A real distributed file system whose usual spelling is MooseFS.
+- MooseFS (×1): already added to the Inbox earlier in this run: A real distributed file system, fairly rare among players.
+- Multiple Devices (×1): not an answer: Linux's md is a RAID/device-mapping layer, not a filesystem.
+- NAND (×1): not an answer: NAND is a flash memory technology, not a filesystem.
+- NAS (×1): not an answer: Network-attached storage is a storage category, not a filesystem.
+- NCR (×1): not an answer: NCR is a company, not a filesystem.
+- NILFS NILFS2 (×1): the model's name 'NILFS2' is already in the bank: NILFS2 is a log-structured filesystem in the Linux kernel.
+- NILFS [ 59 ] (×1): the model's name 'NILFS2' is already in the bank: NILFS2 is a log-structured filesystem in the Linux kernel.
+- NOR flash (×1): not an answer: NOR flash is a memory technology, not a filesystem.
+- NPO Tsukuba OSS Technical Support Center (×1): not an answer: This is an organization, not a filesystem.
+- NTFS [ 55 ] (×1): the model's name 'NTFS' is already in the bank: NTFS is Microsoft's standard Windows filesystem, widely listed on Wikipedia.
+- NTFS-3G (×1): **to the Inbox** as NTFS-3G (race): NTFS-3G is a named userspace implementation of the NTFS filesystem.
+- NTT (×1): not an answer: NTT is a telecommunications company, not a filesystem.
+- NUL (×1): not an answer: NUL is a null device or character, not a filesystem.
+- NWFS (×1): **to the Inbox** as NWFS (heisenbug): NWFS (NetWare File System) is Novell's filesystem listed on Wikipedia's list of file systems.
+- Namesys (×1): not an answer: Namesys is a company that developed ReiserFS, not a filesystem.
+- Nasuni (×1): not an answer: Nasuni is a cloud storage company, not a filesystem.
+- NeXTcube (×1): not an answer: NeXTcube is a computer hardware model, not a filesystem.
+- NeXTstation (×1): not an answer: NeXTstation is a computer hardware model, not a filesystem.
+- NetApp (×1): not an answer: NetApp is a company, not a filesystem.
+- NetBSD (×1): not an answer: NetBSD is an operating system, not a filesystem.
+- NetWare (×1): not an answer: NetWare is an operating system, not a filesystem.
+- NetWare 286 (×1): not an answer: NetWare 286 is an operating system version, not a filesystem.
+- NetWare 5 (×1): not an answer: NetWare 5 is an operating system version, not a filesystem.
+- NetWare Core Protocol (×1): not an answer: NCP is a network protocol, not a filesystem.
+- Nexfs (×1): not an answer: I am unsure this is a real filesystem.
+- Nimble Storage (×1): not an answer: Nimble Storage is a company and product line, not a filesystem.
+- Novell (×1): not an answer: Novell is a vendor; its NetWare file systems are not named as "Novell".
+- OEM (×1): not an answer: OEM is a business term, not a file system.
+- OS-9 (×1): not an answer: OS-9 is an operating system, not a named file system.
+- OS/2 (×1): not an answer: OS/2 is an operating system; its file system is HPFS, which was not the guess.
+- OS/2 1.2 (×1): not an answer: OS/2 1.2 is an operating system release, not a file system.
+- OS/2 Warp (×1): not an answer: OS/2 Warp is an operating system, not a file system.
+- OS/360 (×1): not an answer: OS/360 is an operating system, not a named file system.
+- OS/390 (×1): not an answer: OS/390 is an operating system, not a named file system.
+- OS/3x0 FS (×1): not an answer: This is not a recognized named file system.
+- OS4000 (×1): not an answer: OS4000 is an operating system, not a file system.
+- OSTA (×1): not an answer: OSTA is an industry association, not a file system.
+- ObjectiveFS (×1): **to the Inbox** as ObjectiveFS (race): ObjectiveFS is a commercial, S3-backed POSIX file system.
+- OneFS (×1): **to the Inbox** as OneFS (leak): OneFS is Dell EMC Isilon's distributed scale-out file system.
+- OneFS distributed file system (×1): the model's name 'OneFS' is **in the Inbox only: still rejected in play**: This describes Dell EMC Isilon's OneFS distributed file system.
+- OpenAFS (×1): **to the Inbox** as OpenAFS (race): OpenAFS is an open-source implementation of the Andrew File System.
+- OpenHarmony (×1): not an answer: OpenHarmony is an operating system, not a file system.
+- OpenIO (×1): not an answer: OpenIO is an object storage company and product, not a file system.
+- OpenIO SDS (×1): not an answer: OpenIO SDS is an object storage system, not a named file system.
+- OpenSolaris (×1): not an answer: OpenSolaris is an operating system, not a file system.
+- OpenVMS (×1): not an answer: OpenVMS is an operating system; its file systems are ODS-2 and ODS-5.
+- Optical disc (×1): not an answer: An optical disc is a storage medium, not a file system.
+- Oracle (×1): not an answer: Oracle is a company; its file systems, such as OCFS, are not named simply Oracle.
+- Oracle Corporation (×1): not an answer: Oracle Corporation is a company, not a file system.
+- Oracle Enterprise Linux (×1): not an answer: Oracle Enterprise Linux is an operating system distribution, not a file system.
+- PB (×1): not an answer: PB is an abbreviation for petabyte, not a file system.
+- PC DOS 1.0 (×1): not an answer: An operating system version, not a filesystem.
+- PC DOS 3.0 (×1): not an answer: An operating system version, not a filesystem.
+- PDP-11 (×1): not an answer: A computer architecture, not a filesystem.
+- PNFS (×1): **to the Inbox** as pNFS (race): Parallel NFS, a named NFS extension with a client in the Linux kernel sources.
+- POSIX (×1): not an answer: A family of standards, not a filesystem.
+- PUFFS (×1): **to the Inbox** as PUFFS (heisenbug): Userspace Filesystem framework in NetBSD kernel sources.
+- PVFS (×1): **to the Inbox** as PVFS (race): Parallel Virtual File System, a named distributed filesystem (later OrangeFS).
+- Palm (×1): not an answer: A vendor and platform name, not a filesystem.
+- Palm OS Garnet (×1): not an answer: An operating system version, not a filesystem.
+- PanFS [ 28 ] (×1): **to the Inbox** as PanFS (race): PanFS is the Panasas parallel filesystem; the bracketed citation is stray text.
+- Panasas (×1): not an answer: A company name; its filesystem is PanFS.
+- Paragon NTFS (×1): not an answer: A commercial NTFS driver product, not a distinct filesystem.
+- Paragon NTFS for Win98 (×1): not an answer: A commercial NTFS driver product, not a distinct filesystem.
+- Parallel Optimized Host Message Exchange Layered File System (×1): **to the Inbox** as POHMELFS (heisenbug): Expansion of POHMELFS, a filesystem in the Linux kernel sources.
+- Parallel Virtual File System (×1): the model's name 'PVFS' is **in the Inbox only: still rejected in play**: Full name of the PVFS parallel filesystem.
+- Paxos (×1): not an answer: A consensus algorithm, not a filesystem.
+- Permissions (×1): not an answer: A filesystem concept, not a named implementation.
+- Persistent Cache (×1): not an answer: A generic term, not a named filesystem.
+- PiB (×1): not an answer: A unit of data size, not a filesystem.
+- Pick Operating System (×1): not an answer: An operating system, not a named filesystem.
+- Plan 9 (×1): not an answer: An operating system; its filesystems are separate named programs.
+- Plan 9 from Bell Labs (×1): not an answer: An operating system, not a filesystem.
+- PolyServe File System (×1): **to the Inbox** as PolyServe File System (heisenbug): A named clustered filesystem from PolyServe (later HP).
+- PostgreSQL (×1): not an answer: A database system, not a filesystem.
+- ProDOS (×1): **to the Inbox** as ProDOS (leak): Apple's ProDOS filesystem, listed on Wikipedia's comparison of file systems.
+- ProDOS 8 (×1): the model's name 'ProDOS' is **in the Inbox only: still rejected in play**: Apple II's ProDOS file system, a named historic filesystem listed in comparison lists.
+- Proprietary (×1): not an answer: A generic adjective, not a named filesystem.
+- Pseudo (×1): not an answer: A generic category term (pseudo file systems), not a named implementation.
+- Pseudo and virtual (×1): not an answer: A generic category description, not a named implementation.
+- QDOS (×1): **to the Inbox** as QDOS (heisenbug): Sinclair QL's QDOS includes a named file system, and it appears in historic filesystem lists.
+- QNX (×1): **to the Inbox** as QNX (leak): QNX4 and QNX6 are named filesystems shipped in Linux kernel sources.
+- QiB (×1): not an answer: Not a filesystem; it is a unit of data.
+- Quantcast File System (×1): **to the Inbox** as Quantcast File System (race): A named distributed filesystem (QFS) listed among distributed file systems.
+- Quantum (×1): not an answer: A company or brand name, not a named filesystem.
+- Queued Sequential Access Method (×1): not an answer: A data access method on IBM mainframes, not a filesystem implementation.
+- Quobyte (×1): **to the Inbox** as Quobyte DCFS (race): Quobyte's distributed filesystem, DCFS, is a named filesystem.
+- Quobyte DCFS (×1): already added to the Inbox earlier in this run: Quobyte's distributed filesystem, DCFS, is a named filesystem.
+- RAID (×1): not an answer: A disk redundancy and virtualization scheme, not a filesystem.
+- RAID-DP (×1): not an answer: A NetApp RAID scheme, not a filesystem.
+- RDMA (×1): not an answer: A networking and memory-access protocol, not a filesystem.
+- RSX-11 (×1): not an answer: An operating system, not a filesystem; its file system is Files-11.
+- RT-11 (×1): **to the Inbox** as RT-11 (leak): The RT-11 file system is a named historic PDP-11 filesystem.
+- RT-11 [ 9 ] (×1): the model's name 'RT-11' is **in the Inbox only: still rejected in play**: The RT-11 file system is a named historic PDP-11 filesystem; the bracketed reference is a citation artifact.
+- RT-11 file system (×1): the model's name 'RT-11' is **in the Inbox only: still rejected in play**: The RT-11 file system is a named historic PDP-11 filesystem.
+- RTEMS (×1): not an answer: A real-time operating system, not a named filesystem.
+- RTOS (×1): not an answer: A category of operating system, not a filesystem.
+- Read more (×1): not an answer: Not a filesystem; it is interface text.
+- Red Hat (×1): not an answer: A company, not a filesystem.
+- Red Hat Enterprise Linux (×1): not an answer: An operating system distribution, not a filesystem.
+- Redis (×1): not an answer: An in-memory data store, not a filesystem.
+- Reed–Solomon (×1): not an answer: Reed–Solomon is an error-correcting code, not a filesystem.
+- Reiser4 [ 57 ] (×1): the model's name 'Reiser4' is already in the bank: Reiser4 is a real named filesystem listed on Wikipedia's comparison list; the bracketed citation is not part of the name.
+- ReiserFS [ 56 ] (×1): the model's name 'ReiserFS' is already in the bank: ReiserFS is a well-known Linux filesystem in the kernel sources; the bracketed citation is not part of the name.
+- Reliance Assure (×1): not an answer: I cannot confirm this as a named filesystem implementation.
+- Reliance Edge (×1): **to the Inbox** as Reliance Edge (leak): Reliance Edge is Datalight's open-source flash filesystem, listed on Wikipedia's comparison list.
+- Reliance Velocity (×1): not an answer: I cannot confirm this as a named filesystem implementation.
+- RiB (×1): not an answer: I know of no filesystem by this name.
+- Rock Ridge (×1): not an answer: Rock Ridge is an extension to ISO 9660 rather than a standalone filesystem implementation.
+- RozoFS (×1): **to the Inbox** as RozoFS (race): RozoFS is a real open-source distributed filesystem listed in Wikipedia's comparison list.
+- Rémy Card (×1): not an answer: Rémy Card is a person (a developer of ext2), not a filesystem.
+- SAN File System (×1): **to the Inbox** as SAN File System (race): IBM SAN File System is a real named shared-disk filesystem.
+- SAN file system (×1): already added to the Inbox earlier in this run: IBM SAN File System is a real named shared-disk filesystem; this is a casing variant of the same name.
+- SCO OpenServer (×1): not an answer: SCO OpenServer is an operating system, not a filesystem.
+- SGI (×1): not an answer: SGI is a company, not a filesystem.
+- SIXBIT bytes (×1): not an answer: SIXBIT is a character encoding, not a filesystem.
+- SNFS (×1): **to the Inbox** as StorNext File System (race): SNFS is commonly used for the StorNext File System, a real shared filesystem.
+- SPIFFS (×1): **to the Inbox** as SPIFFS (leak): SPIFFS (SPI Flash File System) is a real flash filesystem used in embedded systems.
+- SSD (×1): not an answer: An SSD is a storage device, not a filesystem.
+- SSHFS (×1): **to the Inbox** as SSHFS (leak): SSHFS is a real FUSE-based filesystem that mounts remote directories over SSH.
+- SSL (×1): not an answer: SSL is a cryptographic protocol, not a filesystem.
+- SVR4.0 (×1): not an answer: SVR4.0 is a release of the System V operating system, not a filesystem.
+- Samsung (×1): not an answer: Samsung is a company, not a filesystem.
+- Samsung Electronics (×1): not an answer: Samsung Electronics is a company, not a filesystem.
+- Scality (×1): not an answer: Scality is a company whose products are storage systems, not a named filesystem.
+- ScoutFS (×1): **to the Inbox** as ScoutFS (race): ScoutFS is a real open-source scale-out filesystem from Versity for Linux.
+- Seattle Computer Products (×1): not an answer: A hardware and software company, not a filesystem.
+- SeaweedFS (×1): **to the Inbox** as SeaweedFS (race): A real distributed file system listed on Wikipedia's comparison page.
+- Secure Shell File System (×1): the model's name 'SSHFS' is **in the Inbox only: still rejected in play**: A real FUSE filesystem that mounts remote directories over SSH.
+- Segger Microcontroller Systems (×1): not an answer: A company name; its emFile product is a filesystem, but the company is not one.
+- Self-certifying File System (×1): **to the Inbox** as SFS (Self-certifying File System) (race): A real research distributed filesystem by Mazières et al. with self-certifying pathnames.
+- Silicon Graphics (×1): not an answer: A hardware company; it developed XFS but is not itself a filesystem.
+- Sistina (×1): not an answer: A company that developed GFS, not a filesystem.
+- Sitronics (×1): not an answer: A Russian electronics company, not a filesystem.
+- SkyOS (×1): not an answer: An operating system, not a filesystem.
+- Software:Comparison of distributed file systems (×1): not an answer: A Wikipedia page title, not a filesystem.
+- Solaris (×1): not an answer: An operating system; its filesystems are ZFS and UFS, not Solaris itself.
+- SpadFS (×1): not an answer: Unsure whether this is a real named filesystem, so not counted.
+- Sparse files (×1): not an answer: A file layout concept, not a named filesystem.
+- Specialized (×1): not an answer: An ordinary word, not a filesystem.
+- Split-brain (×1): not an answer: A distributed-systems failure concept, not a filesystem.
+- Stacker 3 (×1): not an answer: Stac's disk-compression software, not a filesystem.
+- StarWind Software (×1): not an answer: A company name, not a filesystem.
+- Stephen Tweedie (×1): not an answer: A person who developed ext3, not a filesystem.
+- StorNext File System (×1): already added to the Inbox earlier in this run: A real shared filesystem from Quantum, listed on Wikipedia's comparison page.
+- Sun (×1): not an answer: A company name, not a filesystem.
+- Sun Microsystems (×1): not an answer: A company, not a filesystem.
+- Swiss Vault (×1): not an answer: Unsure whether this is a real named filesystem, so not counted.
+- Syllable (×1): not an answer: An operating system project, not a filesystem.
+- Symantec (×1): not an answer: A company, not a filesystem.
+- Symbolic links (×1): not an answer: A filesystem feature, not a named filesystem.
+- System 1 (×1): not an answer: Not a filesystem.
+- System 2.1 (×1): not an answer: Not a filesystem.
+- TB (×1): not an answer: A unit of storage size, not a filesystem.
+- TOPS-10 (×1): not an answer: An operating system, not a named filesystem.
+- TRIM (×1): not an answer: An ATA/SSD command, not a filesystem.
+- Tahoe-LAFS (×1): **to the Inbox** as Tahoe-LAFS (race): A named distributed filesystem (Least-Authority File System) listed in Wikipedia's comparison list.
+- Tail packing (×1): not an answer: A storage technique used in ReiserFS, not a filesystem.
+- TexFAT (×1): the model's name 'exFAT' is already in the bank: A misspelling of exFAT, a named flash-friendly filesystem from Microsoft.
+- ThinkParQ (×1): not an answer: A company behind BeeGFS, not a filesystem.
+- TiB (×1): not an answer: A unit of storage size, not a filesystem.
+- TiVo (×1): not an answer: A consumer product brand, not a named filesystem.
+- Tim Paterson (×1): not an answer: A person, not a filesystem.
+- Tom Miller (×1): not an answer: A person, not a filesystem.
+- Top-500 (×1): not an answer: A supercomputer ranking, not a filesystem.
+- Transarc (×1): not an answer: A company, not a named filesystem.
+- Trim (×1): not an answer: An ATA/SSD command, not a filesystem.
+- Tru64 UNIX (×1): not an answer: An operating system, not a named filesystem.
+- Tuxera (×1): not an answer: A company, not a filesystem.
+- Types (×1): not an answer: A programming concept, not a filesystem.
+- UC (×1): not an answer: An abbreviation, not a filesystem.
+- UC Berkeley (×1): not an answer: A university, not a filesystem.
+- UCS-2 (×1): not an answer: A character encoding, not a filesystem.
+- UCSD (×1): not an answer: A university, not a filesystem.
+- UCSD p-System (×1): not an answer: A portable operating system, not a named filesystem.
+- UFS soft updates (×1): not an answer: A metadata-update technique for UFS, not a filesystem itself.
+- UFS/UFS2 soft updates (×1): the model's name 'UFS2' is already in the bank: UFS2 is the FreeBSD filesystem; soft updates is a metadata-ordering technique used with it, not a separate filesystem.
+- UFS2 [ 61 ] (×1): the model's name 'UFS2' is already in the bank: UFS2 is the FreeBSD filesystem; the bracketed citation marker is stray text.
+- UNIX (×1): not an answer: UNIX is an operating system, not a filesystem.
+- UTF-16 (×1): not an answer: UTF-16 is a character encoding, not a filesystem.
+- UniFS (×1): not an answer: Unsure whether this is a real named filesystem implementation.
+- Unicode (×1): not an answer: Unicode is a character standard, not a filesystem.
+- Unicode 9.0 (×1): not an answer: Unicode 9.0 is a version of a character standard, not a filesystem.
+- University of California (×1): not an answer: A university is not a filesystem.
+- University of Szeged (×1): not an answer: A university is not a filesystem.
+- Unix (×1): not an answer: Unix is an operating system, not a filesystem.
+- UnixWare (×1): not an answer: UnixWare is an operating system, not a filesystem.
+- VDURA (×1): not an answer: VDURA is a storage company and product line, not a named filesystem implementation.
+- VERITAS (×1): the model's name 'VERITAS File System' is already in the bank: VERITAS File System (VxFS) is a real journaling filesystem, though the guess names the vendor.
+- VFS (×1): not an answer: VFS is an abstraction layer in kernels, not a concrete filesystem implementation.
+- VM (×1): not an answer: VM is a virtual machine concept or IBM operating system, not a filesystem.
+- VM/370 (×1): not an answer: VM/370 is an operating system, not a filesystem.
+- VMFS5 (×1): the model's name 'VMFS' is already in the bank: VMFS is VMware's cluster filesystem; the guess adds a version number.
+- VMSclusters (×1): not an answer: VMScluster is a clustering technology for VMS, not a filesystem.
+- VMware (×1): not an answer: VMware is a company, not a filesystem.
+- VMware ESX Server (×1): not an answer: ESX Server is a hypervisor product, not a filesystem.
+- VMware ESX Server 2.0 (×1): not an answer: ESX Server 2.0 is a hypervisor product version, not a filesystem.
+- VMware ESX Server 3.0 (×1): not an answer: ESX Server 3.0 is a hypervisor product version, not a filesystem.
+- VTOC (×1): not an answer: VTOC is a disk volume table of contents structure, not a named filesystem.
+- VaultFS (×1): not an answer: Unsure whether this is a real named filesystem implementation.
+- Veritas (×1): the model's name 'VERITAS File System' is already in the bank: VERITAS File System (VxFS) is a real journaling filesystem, though the guess names the vendor.
+- Veritas Storage Foundation (×1): not an answer: It is a storage management product suite, not a file system; the file system it bundles is VxFS.
+- Version 6 Unix (×1): not an answer: It is an operating system release, not a file system.
+- Version 6 Unix file system (×1): **to the Inbox** as Version 6 Unix file system (leak): The historic V6 Unix file system is a named early Unix on-disk file system.
+- Version 7 Unix (×1): not an answer: It is an operating system release, not a file system.
+- Version 7 Unix file system (×1): **to the Inbox** as Version 7 Unix file system (leak): The historic V7 Unix file system is a named early Unix on-disk file system, supported by Linux's sysv driver.
+- Versity (×1): not an answer: It is a company name; its filesystem product is ScoutFS, not Versity.
+- Vilnius Basic (×1): not an answer: It is not a recognised file system.
+- Virtual Storage Access Method (×1): not an answer: VSAM is a dataset access method on IBM mainframes, and I am unsure it counts as a file system.
+- Volume Shadow Copy Service (×1): not an answer: It is a Windows snapshot service, not a file system.
+- VxWorks (×1): not an answer: It is a real-time operating system, not a file system.
+- WBFS (×1): **to the Inbox** as WBFS (race): WBFS (Wii Backup File System) is a named file system used for Wii disc images.
+- WSL2 (×1): not an answer: It is a Windows Subsystem for Linux virtualisation architecture, not a file system.
+- Wayback Machine (×1): not an answer: It is an internet web archive service, not a file system.
+- WebDAV (×1): not an answer: It is an HTTP extension protocol, not a file system.
+- Win32 (×1): not an answer: It is a Windows API, not a file system.
+- Wind River (×1): not an answer: It is a company name, not a file system.
+- Windows (×1): not an answer: It is an operating system family, not a file system.
+- Windows 95 (×1): not an answer: It is an operating system, not a file system.
+- Windows 95 OSR2 (×1): not an answer: It is an operating system release, not a file system, though it introduced FAT32 support.
+- Windows 9x (×1): not an answer: It is an operating system family, not a file system.
+- Windows CE 6.0 (×1): not an answer: It is an operating system release, not a file system.
+- Windows NT (×1): not an answer: It is an operating system, not a file system.
+- Windows NT 3.1 (×1): not an answer: It is an operating system release, not a file system.
+- Windows Server 2012 (×1): not an answer: It is an operating system release, not a file system.
+- X.509 (×1): not an answer: It is a certificate standard, not a file system.
+- X11 License (×1): not an answer: A software license, not a filesystem.
+- XCFiles (×1): not an answer: Unable to confirm it as a named filesystem, so treated as non-member.
+- XFS [ 52 ] (×1): the model's name 'XFS' is already in the bank: SGI's XFS is a well-known journaling filesystem in the Linux kernel; the bracketed citation is stripped.
+- XIP (×1): not an answer: Execute-in-place is a memory technique, not a filesystem.
+- Xbox (×1): not an answer: A game console brand, not a filesystem.
+- XtreemFS (×1): **to the Inbox** as XtreemFS (race): A real distributed filesystem listed on Wikipedia's comparison list.
+- YB (×1): not an answer: A unit of data size (yottabyte), not a filesystem.
+- Yes (×1): not an answer: Not a filesystem.
+- YiB (×1): not an answer: A unit of data size (yobibyte), not a filesystem.
+- ZB (×1): not an answer: A unit of data size (zettabyte), not a filesystem.
+- Zhongke Blue Whale (×1): not an answer: Unable to confirm it as a filesystem, so treated as non-member.
+- ZiB (×1): not an answer: A unit of data size (zebibyte), not a filesystem.
+- asymmetric (×1): not an answer: An adjective, not a filesystem.
+- aufs (×1): already added to the Inbox earlier in this run: Another Union File System, a historic union filesystem once in the Linux kernel tree and on Wikipedia's list.
+- bcache (×1): not an answer: A Linux block-layer cache, not a filesystem.
+- bytes (×1): not an answer: A unit of data, not a filesystem.
+- cache (×1): not an answer: A generic concept, not a named filesystem.
+- checksum (×1): not an answer: A data-integrity value, not a filesystem.
+- classic" Mac OS (×1): not an answer: An operating system, not a filesystem; its filesystem was HFS.
+- cluster (×1): not an answer: A generic term, not a named filesystem.
+- codepoints (×1): not an answer: A character-encoding concept, not a filesystem.
+- creation (×1): not an answer: Not a filesystem.
+- cross-platform (×1): not an answer: An adjective, not a filesystem.
+- cryptsetup (×1): not an answer: A disk-encryption tool, not a filesystem.
+- dCache (×1): not an answer: A distributed storage system, not clearly a named filesystem, so treated as non-member.
+- databases (×1): not an answer: A generic term for data stores, not a filesystem.
+- deterministic (×1): not an answer: An adjective describing behaviour, not a filesystem.
+- discuss (×1): not an answer: A verb, not a filesystem.
+- distributed (×1): not an answer: An adjective; not a named filesystem by itself.
+- dubious (×1): not an answer: An adjective, not a filesystem.
+- eMMC (×1): not an answer: A flash storage hardware standard, not a filesystem.
+- exFAT [ dn ] (×1): the model's name 'exFAT' is already in the bank: Microsoft's Extended File Allocation Table, a named filesystem listed on Wikipedia.
+- ext2fsx (×1): **to the Inbox** as ext2fsx (heisenbug): A named macOS driver implementing the ext2 filesystem, listed in filesystem references.
+- extents (×1): not an answer: A generic allocation concept, not a named filesystem.
+- failover (×1): not an answer: A reliability concept, not a filesystem.
+- fault-tolerance (×1): not an answer: A general property, not a named filesystem.
+- fault-tolerant (×1): not an answer: An adjective, not a named filesystem.
+- filename (×1): not an answer: A name for a file, not a filesystem.
+- filesystem (×1): not an answer: The generic category itself, not a named instance.
+- iOS 10.3 (×1): not an answer: A mobile OS release, not a filesystem.
+- incomplete (×1): not an answer: An adjective, not a filesystem.
+- journaled (×1): not an answer: A generic term; the named filesystem is JFS, not 'journaled' alone.
+- macOS (×1): not an answer: An operating system, not a filesystem.
+- macOS High Sierra (×1): not an answer: An operating system release, not a filesystem.
+- mainframe (×1): not an answer: A class of computer, not a filesystem.
+- metadata (×1): not an answer: Data about data, not a named filesystem.
+- minicomputer (×1): not an answer: A class of computer, not a filesystem.
+- multi-tenancy (×1): not an answer: A hosting concept, not a filesystem.
+- ntfs-3g (×1): already added to the Inbox earlier in this run: A named open-source FUSE implementation of the NTFS filesystem.
+- offline (×1): not an answer: A state adjective, not a filesystem.
+- open-source (×1): not an answer: A licensing model, not a named filesystem.
+- openEuler (×1): not an answer: A Linux distribution, not a filesystem.
+- parallel (×1): not an answer: A generic adjective, not a named filesystem.
+- peer-to-peer (×1): not an answer: A network architecture, not a filesystem.
+- proprietary (×1): not an answer: A licensing term, not a named filesystem.
+- records (×1): not an answer: A generic noun, not a named filesystem.
+- replication (×1): not an answer: A data-protection technique, not a named filesystem.
+- scalability (×1): not an answer: A general property, not a named filesystem.
+- scale-out (×1): not an answer: A architectural concept, not a named filesystem.
+- striping (×1): not an answer: A data-layout technique, not a named filesystem.
+- symmetric (×1): not an answer: A generic adjective, not a named filesystem.
+- sysctl (×1): not an answer: A kernel parameter interface, not a filesystem.
+- sysctlfs (×1): not an answer: Not a known filesystem; the name is a misspelling of a kernel interface.
+- throughput (×1): not an answer: A performance metric, not a named filesystem.
+- ufs2tools (×1): not an answer: Not a recognised filesystem; the name suggests tooling for UFS2.
+- vSphere (×1): not an answer: A VMware virtualization platform, not a filesystem; its VMFS is the filesystem.
+- virtual (×1): not an answer: A generic adjective, not a named filesystem.
+- wiki (×1): not an answer: A generic term for a website type, not a filesystem.
+- wikifs (×1): not an answer: Not a recognised filesystem in kernel sources or the Wikipedia list.
+- z/OS (×1): not an answer: An operating system, not a filesystem.
+- z/VM (×1): not an answer: A hypervisor operating system, not a filesystem.
+- z/VSE (×1): not an answer: An operating system, not a filesystem.

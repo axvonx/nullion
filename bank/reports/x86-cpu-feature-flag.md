@@ -186,3 +186,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (23): ACPI, APIC, APX, AVX10, ABM, Hardware Duty Cycling, Extended 3DNow!, Instruction Based Sampling (IBS), LZCNT, Machine Check Exception, Machine Check Architecture, Memory Type Range Registers, Processor Serial Number, Intel Processor Trace, SHA, SM3, SM4, Enhanced SpeedStep, TSC, Thermal Monitor 2, Trailing Bit Manipulation, Virtual 8086 Mode Extensions, XSAVE.
+- Folded into an existing answer as an alias (2): Intel VT-x / AMD-V -> VMX, Nested Paging -> NPT.
+- Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 5/7; flagged (stayed in the Inbox): PTS (Source is cpufeatures.h where PTS is the Intel Package Thermal Status (X86_FEATURE_PTS, 'pts' flag); it is real, but the evidence line is just the bare 'PTS' and ambiguous; actually pts is a real cpuinfo flag, so it should be a member.); PTI (Page Table Isolation is a kernel mitigation (Meltdown), not a CPU-reported feature; 'pti' appears in cpuinfo only as a software-synthesized flag, but kernel doc section is about mitigation, and the name is an abbreviation/software feature rather than a hardware CPUID capability.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Time Stamp Counter, Control-flow Enforcement Technology, AMD Secure Memory Encryption, Intel Trust Domain Extensions, bus_lock_detect.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/x86-cpu-feature-flag.md: 2.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

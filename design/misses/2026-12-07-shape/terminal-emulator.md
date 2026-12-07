@@ -1,0 +1,780 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## terminal-emulator · Name a terminal emulator
+- AGPL-3 · ×1
+- API · ×1
+- AbsoluteTelnet/SSH · ×1
+- Actions CI/CD and automation · ×1
+- Android Debug Bridge · ×1
+- Archiving and compression · ×1
+- Backlight#Backlight utilities · ×1
+- Backlight#Color correction · ×1
+- Bluetooth#Front-ends · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Businesses By Stage Enterprises · ×1
+- C 7 · ×1
+- C# 1 · ×1
+- C++ 3 · ×1
+- CC BY-SA 4.0 · ×1
+- CUPS#GUI applications · ×1
+- Category:Git web interfaces · ×1
+- Category:Monitoring · ×1
+- Check completeness of transclusions · ×1
+- Classic & Minimal Emulators 8 · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Command Line Text Processing · ×1
+- Command-line shell · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Copying text from a terminal · ×1
+- Cutefish File Manager · ×1
+- Cutefish Terminal · ×1
+- Data Display Debugger · ×1
+- Debug adapter protocol · ×1
+- Debugging/Profiling · ×1
+- Deepin Boot Maker · ×1
+- Deepin File Manager · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- ECMA-48/ISO 6429/ANSI X3.64 · ×1
+- Electron & Web-Based Emulators 5 · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Fedora Media Writer · ×1
+- File recovery#List of utilities · ×1
+- File systems#Types of file systems · ×1
+- Fonts 7 · ×1
+- GNOME Disk Usage Analyzer · ×1
+- GNOME System Log · ×1
+- GPU-Accelerated Emulators 7 · ×1
+- GRUB/Tips and tricks#GUI configuration tools · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitLab also supports code reviews · ×1
+- IBM OS/2 · ×1
+- IBM Personal Communications · ×1
+- ICC profiles#Utilities · ×1
+- Java#Development tools · ×1
+- Keyboard shortcuts#Xorg · ×1
+- Language Server Protocol · ×1
+- Linux Desktop-Integrated Emulators 15 · ×1
+- Linux Hardware Database · ×1
+- List of applications/Other#Desktop environments · ×1
+- List of applications/Utilities#Terminal emulators · ×1
+- List of terminal emulators · ×1
+- Lua 2 · ×1
+- MATE Font Viewer · ×1
+- MATE Search Tool · ×1
+- MATE System Monitor · ×1
+- Midnight Commander · ×1
+- Nexus 3 · ×1
+- Nvidia System Monitor · ×1
+- OST · ×1
+- PHP#Development tools · ×1
+- Pacnew and Pacsave files#Managing .pac* files · ×1
+- Partitioning#Partitioning tools · ×1
+- PlantUML QEditor · ×1
+- Power management#Userspace tools · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Prompts & Prompt Engines 6 · ×1
+- Qt Process Manager · ×1
+- Remote & Web Terminals 5 · ×1
+- Resources Learn & Connect Documentation · ×1
+- Rust 1 · ×1
+- Rxvt-unicode/Tips and tricks · ×1
+- S.M.A.R.T.#GUI applications · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Securely wipe disk · ×1
+- Shell 9 · ×1
+- Shell Frameworks & Plugin Managers 8 · ×1
+- Sign up · ×1
+- Subpages of this template · ×1
+- Support Customer support · ×1
+- Synchronization and backup programs · ×1
+- Synchronization and backup programs#Data synchronization · ×1
+- Talk:List of applications/Utilities · ×1
+- Template:Navbox documentation · ×1
+- Template:Navbox/doc · ×1
+- Terminal emulator · ×1
+- The Elvish shell has built-in support for JSON · ×1
+- Time synchronization · ×1
+- Transclusion maintenance · ×1
+- Trash management#Tools · ×1
+- Visual Studio Code · ×1
+- Wikipedia:Comparison of backup software · ×1
+- Wikipedia:Comparison of command shells · ×1
+- Wikipedia:Comparison of file comparison tools · ×1
+- Wikipedia:Comparison of file managers · ×1
+- Wikipedia:Comparison of file synchronization software · ×1
+- Wikipedia:Comparison of hex editors · ×1
+- Wikipedia:Comparison of integrated development environments · ×1
+- Wikipedia:Comparison of revision control software · ×1
+- Wikipedia:Font management software · ×1
+- Wikipedia:Hex dump · ×1
+- Wikipedia:List of Unified Modeling Language tools · ×1
+- Wikipedia:List of build automation software · ×1
+- Wikipedia:List of game engines · ×1
+- Wikipedia:List of search engines#Desktop search engines · ×1
+- Wikipedia:List of terminal emulators · ×1
+- Wikipedia:List of tools for code review · ×1
+- Wikipedia:List of tools to create Live USB systems · ×1
+- Wikipedia:Literate programming · ×1
+- Wikipedia:Terminal multiplexer · ×1
+- Wikipedia:Terminal pager · ×1
+- Windows & macOS Emulators 12 · ×1
+- Working with the serial console#Graphical front-ends · ×1
+- Xrandr#Graphical front-ends · ×1
+- Z Shell · ×1
+- ZeroBrane Studio · ×1
+- ajaxterm 1 · ×1
+- anyterm 1 · ×1
+- awesome-oss-macos · ×1
+- awesome-terminals · ×1
+- categories · ×1
+- citation needed · ×1
+- command-line 1 · ×1
+- commandovm@fireeye.com · ×1
+- console 1 · ×1
+- contributions-welcome 1 · ×1
+- dead link · ×1
+- documentation · ×1
+- drop-down terminal · ×1
+- ecosyste.ms All services Data Packages · ×1
+- event-driven programming · ×1
+- face_recognition · ×1
+- fontpreview-ueberzug-git · ×1
+- framework 1 · ×1
+- full-text search · ×1
+- gnome-connection-manager-bin · ×1
+- good-first-issue 1 · ×1
+- graphical user interface · ×1
+- hacktoberfest-accepted 1 · ×1
+- howmanypeoplearearound · ×1
+- http://allthemusic.info · ×1
+- http://datasette.readthedocs.io/ · ×1
+- http://denilsonsa.github.io/prettyping · ×1
+- http://direnv.net · ×1
+- http://facebook.github.io/PathPicker/ · ×1
+- http://http-prompt.com · ×1
+- http://htty.github.io · ×1
+- http://kmkeen.com/jshon/ · ×1
+- http://mycli.net · ×1
+- http://nicolargo.github.io/glances/ · ×1
+- http://parall.ax/vtop · ×1
+- http://roland65.free.fr/xfe/ · ×1
+- http://rtail.org · ×1
+- http://terminolo.gy/) · ×1
+- http://wtfutil.com · ×1
+- http://wummel.github.io/linkchecker/ · ×1
+- http://www.afterstep.org/aterm.php · ×1
+- http://www.boomerangsworld.de/cms/worker/ · ×1
+- http://www.kroah.com/linux/usb/ · ×1
+- http://www.openalpr.com · ×1
+- http://www.rtop-monitor.org/ · ×1
+- http://www.umleditor.org/ · ×1
+- http://www.zstd.net · ×1
+- http://ytdl-org.github.io/youtube-dl/ · ×1
+- https://about.gitea.com/ · ×1
+- https://alpineapp.email/ · ×1
+- https://apps.gnome.org/Baobab/ · ×1
+- https://apps.gnome.org/Biblioteca/ · ×1
+- https://apps.gnome.org/Builder/ · ×1
+- https://apps.gnome.org/Characters/ · ×1
+- https://apps.gnome.org/Console/ · ×1
+- https://apps.gnome.org/DejaDup/ · ×1
+- https://apps.gnome.org/Elastic/ · ×1
+- https://apps.gnome.org/Emblem/ · ×1
+- https://apps.gnome.org/FontViewer/ · ×1
+- https://apps.gnome.org/Gaphor/ · ×1
+- https://apps.gnome.org/Hieroglyphic/ · ×1
+- https://apps.gnome.org/Impression/ · ×1
+- https://apps.gnome.org/Logs/ · ×1
+- https://apps.gnome.org/Manuals/ · ×1
+- https://apps.gnome.org/Nautilus/ · ×1
+- https://apps.gnome.org/PikaBackup/ · ×1
+- https://apps.gnome.org/Raider/ · ×1
+- https://apps.gnome.org/Resources/ · ×1
+- https://apps.gnome.org/SharePreview/ · ×1
+- https://apps.gnome.org/Sysprof/ · ×1
+- https://apps.gnome.org/SystemMonitor/ · ×1
+- https://apps.gnome.org/WebfontKitGenerator/ · ×1
+- https://apps.gnome.org/Workbench/ · ×1
+- https://apps.kde.org/accessibilityinspector/ · ×1
+- https://apps.kde.org/ark/ · ×1
+- https://apps.kde.org/dolphin/ · ×1
+- https://apps.kde.org/filelight/ · ×1
+- https://apps.kde.org/heaptrack/ · ×1
+- https://apps.kde.org/isoimagewriter/ · ×1
+- https://apps.kde.org/kbackup/ · ×1
+- https://apps.kde.org/kcachegrind/ · ×1
+- https://apps.kde.org/kcharselect/ · ×1
+- https://apps.kde.org/kcron/ · ×1
+- https://apps.kde.org/kdebugsettings/ · ×1
+- https://apps.kde.org/kdf/ · ×1
+- https://apps.kde.org/kdiff3/ · ×1
+- https://apps.kde.org/kfind/ · ×1
+- https://apps.kde.org/kimagemapeditor/ · ×1
+- https://apps.kde.org/kjournaldbrowser/ · ×1
+- https://apps.kde.org/kompare/ · ×1
+- https://apps.kde.org/konqueror/ · ×1
+- https://apps.kde.org/krename/ · ×1
+- https://apps.kde.org/ksystemlog/ · ×1
+- https://apps.kde.org/ktimer/ · ×1
+- https://apps.kde.org/kturtle/ · ×1
+- https://apps.kde.org/kuiviewer/ · ×1
+- https://apps.kde.org/kup/ · ×1
+- https://apps.kde.org/kwi/ · ×1
+- https://apps.kde.org/massif_visualizer/ · ×1
+- https://apps.kde.org/okteta/ · ×1
+- https://apps.kde.org/plasma-systemmonitor/ · ×1
+- https://apps.kde.org/qmlkonsole/ · ×1
+- https://apps.kde.org/sweeper/ · ×1
+- https://apps.kde.org/umbrello · ×1
+- https://apps.kde.org/yakuake/ · ×1
+- https://argouml-tigris-org.github.io/ · ×1
+- https://asciinema.org · ×1
+- https://asciinema.org/a/87129 · ×1
+- https://atuin.sh/ · ×1
+- https://bashhub.com · ×1
+- https://billw2.github.io/gkrellm/gkrellm.html · ×1
+- https://blink.sh · ×1
+- https://blog.alexellis.io/https-inlets-local-endpoints/ · ×1
+- https://blog.xibbon.com/welcome-to-la-terminal/ · ×1
+- https://bluefish.openoffice.nl/ · ×1
+- https://cartero.danirod.es/ · ×1
+- https://cges30901.github.io/hmtimer-website/ · ×1
+- https://claudiodangelis.com/qrcp · ×1
+- https://clementtsang.github.io/bottom/nightly/ · ×1
+- https://code.visualstudio.com/ · ×1
+- https://codeberg.org/dnkl/foot · ×1
+- https://codeberg.org/ideasman42/st-rs · ×1
+- https://codeberg.org/smxi/inxi · ×1
+- https://codeberg.org/sylphenix/sff · ×1
+- https://cointop.sh · ×1
+- https://collectl.sourceforge.net/ · ×1
+- https://community.kde.org/Baloo · ×1
+- https://cran.r-project.org/package=clisymbols · ×1
+- https://cubocore.gitlab.io/ · ×1
+- https://curlie.io/ · ×1
+- https://davrodpin.github.io/mole/ · ×1
+- https://db-mobile.github.io/resonance/ · ×1
+- https://dev.yorhel.nl/ncdu · ×1
+- https://developer.android.com/studio/index.html · ×1
+- https://difftastic.wilfred.me.uk · ×1
+- https://diffuse.sourceforge.net/ · ×1
+- https://dns.lookup.dog/ · ×1
+- https://doc.qt.io/qt-6/qtassistant-index.html · ×1
+- https://doc.qt.io/qt-6/qtdesigner-manual.html · ×1
+- https://docfetcher.sourceforge.io · ×1
+- https://docs.influxdata.com/telegraf/latest/ · ×1
+- https://docs.jj-vcs.dev/ · ×1
+- https://docs.pwntools.com/en/stable/commandline.html#pwn-phd · ×1
+- https://docs.xfce.org/apps/terminal/start · ×1
+- https://docs.xfce.org/xfce/thunar/bulk-renamer/start · ×1
+- https://docs.xfce.org/xfce/thunar/start · ×1
+- https://doublecmd.sourceforge.io/ · ×1
+- https://dtach.sourceforge.net/ · ×1
+- https://dupeguru.voltaicideas.net/ · ×1
+- https://dystroy.org/broot · ×1
+- https://eclipse.dev/papyrus/ · ×1
+- https://electerm.org/ · ×1
+- https://eric-ide.python-projects.org/ · ×1
+- https://etckeeper.branchable.com/ · ×1
+- https://extraterm.org · ×1
+- https://eza.rocks/ · ×1
+- https://ezix.org/project/wiki/HardwareLiSter · ×1
+- https://facebook.github.io/watchman/ · ×1
+- https://fbxkb.sourceforge.net/ · ×1
+- https://file-folder-ren.sourceforge.net · ×1
+- https://fontmanager.github.io/ · ×1
+- https://furius.ca/xxdiff/ · ×1
+- https://gambaswiki.org/website/en/main.html · ×1
+- https://gameoftrees.org/ · ×1
+- https://gdmap.sourceforge.net/ · ×1
+- https://geoff.greer.fm/ag/ · ×1
+- https://git-annex.branchable.com/ · ×1
+- https://git.enlightenment.org/enlightenment/evisum · ×1
+- https://git.io/gitgoodies · ×1
+- https://github.com/91861/wayst · ×1
+- https://github.com/Alexander-r/qtvkbd · ×1
+- https://github.com/ClementTsang/bottom · ×1
+- https://github.com/Codepoints/unidump · ×1
+- https://github.com/CyberShadow/aconfmgr · ×1
+- https://github.com/DoTheEvo/ANGRYsearch · ×1
+- https://github.com/Dundee/gdu · ×1
+- https://github.com/FedoraQt/MediaWriter · ×1
+- https://github.com/FireyFly/hexd · ×1
+- https://github.com/Genivia/ugrep · ×1
+- https://github.com/GiorgosXou/TUIFIManager · ×1
+- https://github.com/GustavoPeredo/font-downloader · ×1
+- https://github.com/HanabishiRecca/bin-cpuflags-x86 · ×1
+- https://github.com/HorlogeSkynet/archey4 · ×1
+- https://github.com/KDAB/hotspot · ×1
+- https://github.com/KittyKatt/screenFetch · ×1
+- https://github.com/KivApple/qvkbd · ×1
+- https://github.com/Komodo/KomodoEdit · ×1
+- https://github.com/LemonBoy/ldm · ×1
+- https://github.com/LibreSprite/LibreSprite · ×1
+- https://github.com/NationalSecurityAgency/ghidra · ×1
+- https://github.com/Nokse22/inspector · ×1
+- https://github.com/PaulJuliusMartinez/jless · ×1
+- https://github.com/SoptikHa2/desed · ×1
+- https://github.com/Swordfish90/cool-retro-term · ×1
+- https://github.com/ValdikSS/windows2usb · ×1
+- https://github.com/WoeUSB/WoeUSB · ×1
+- https://github.com/adrianlopezroche/fdupes · ×1
+- https://github.com/afify/sfm · ×1
+- https://github.com/afrantzis/bless · ×1
+- https://github.com/aksakalli/gtop · ×1
+- https://github.com/alacritty/alacritty · ×1
+- https://github.com/aleiepure/devtoolbox · ×1
+- https://github.com/andy5995/mesonfe/ · ×1
+- https://github.com/aristocratos/bashtop · ×1
+- https://github.com/aristocratos/bpytop · ×1
+- https://github.com/aristocratos/btop · ×1
+- https://github.com/artefact2/hitome · ×1
+- https://github.com/artemanufrij/imageburner · ×1
+- https://github.com/arunsivaramanneo/GPU-Viewer · ×1
+- https://github.com/ayoisaiah/f2 · ×1
+- https://github.com/bcpierce00/unison · ×1
+- https://github.com/benapetr/TuxManager · ×1
+- https://github.com/bootandy/dust · ×1
+- https://github.com/borco/plantumlqeditor · ×1
+- https://github.com/brndnmtthws/conky · ×1
+- https://github.com/brofi/rrandr · ×1
+- https://github.com/bulletmark/edir · ×1
+- https://github.com/cboxdoerfer/fsearch · ×1
+- https://github.com/cli/cli · ×1
+- https://github.com/congard/nvidia-system-monitor-qt · ×1
+- https://github.com/contour-terminal/contour · ×1
+- https://github.com/cutefishos/filemanager · ×1
+- https://github.com/cutefishos/terminal · ×1
+- https://github.com/cyring/CoreFreq · ×1
+- https://github.com/dakotac1994/Awesome-terminal · ×1
+- https://github.com/dandavison/delta · ×1
+- https://github.com/deadpixi/mtm · ×1
+- https://github.com/disels/qxkb · ×1
+- https://github.com/doomemacs · ×1
+- https://github.com/dylanaraps/fff · ×1
+- https://github.com/dylanaraps/neofetch · ×1
+- https://github.com/dylanaraps/pfetch · ×1
+- https://github.com/eepp/jome/ · ×1
+- https://github.com/elementary/files · ×1
+- https://github.com/elementary/iconbrowser · ×1
+- https://github.com/elementary/monitor · ×1
+- https://github.com/elementary/terminal · ×1
+- https://github.com/elmindreda/duff · ×1
+- https://github.com/endaaman/tym/ · ×1
+- https://github.com/euclio/fm · ×1
+- https://github.com/fastfetch-cli/fastfetch · ×1
+- https://github.com/fdw/rofimoji · ×1
+- https://github.com/fidian/hexmode · ×1
+- https://github.com/fortime/fcitx5-osk/ · ×1
+- https://github.com/gcala/pacmanlogviewer/ · ×1
+- https://github.com/getnf/embellish · ×1
+- https://github.com/gokcehan/lf · ×1
+- https://github.com/hykilpikonna/hyfetch · ×1
+- https://github.com/ib/xarchiver · ×1
+- https://github.com/jarun/nnn · ×1
+- https://github.com/jeremija/unipicker · ×1
+- https://github.com/jjsullivan5196/wvkbd/ · ×1
+- https://github.com/josephmawa/TextCompare · ×1
+- https://github.com/jpmens/jo · ×1
+- https://github.com/jpstotz/better-adb-sync · ×1
+- https://github.com/kamiyaa/joshuto · ×1
+- https://github.com/kiedtl/huxdemp · ×1
+- https://github.com/kmscon/kmscon · ×1
+- https://github.com/kovidgoyal/kitty · ×1
+- https://github.com/l3ib/fsniper · ×1
+- https://github.com/lanoxx/tilda/ · ×1
+- https://github.com/leo-arch/clifm · ×1
+- https://github.com/liamg/darktile · ×1
+- https://github.com/linuxdeepin/deepin-compressor · ×1
+- https://github.com/linuxhw/hw-probe · ×1
+- https://github.com/linuxmint/bulky · ×1
+- https://github.com/linuxmint/timeshift · ×1
+- https://github.com/lirios/files · ×1
+- https://github.com/lirios/terminal · ×1
+- https://github.com/loh-tar/auto-suspend · ×1
+- https://github.com/lucas-mior/brn2 · ×1
+- https://github.com/luebking/qarma · ×1
+- https://github.com/luleyleo/clapgrep · ×1
+- https://github.com/lxde/lxtask · ×1
+- https://github.com/lxde/lxterminal · ×1
+- https://github.com/lxde/pcmanfm · ×1
+- https://github.com/lxqt/lxqt-archiver · ×1
+- https://github.com/lxqt/pcmanfm-qt · ×1
+- https://github.com/lxqt/qps · ×1
+- https://github.com/lxqt/qterminal · ×1
+- https://github.com/marin-m/vmlinux-to-elf · ×1
+- https://github.com/mariostg/nffm · ×1
+- https://github.com/martyr-deepin/deepin-terminal-gtk · ×1
+- https://github.com/mate-desktop/caja · ×1
+- https://github.com/mate-desktop/engrampa · ×1
+- https://github.com/mate-desktop/mate-control-center · ×1
+- https://github.com/mate-desktop/mate-system-monitor · ×1
+- https://github.com/mate-desktop/mate-terminal · ×1
+- https://github.com/mate-desktop/mate-utils · ×1
+- https://github.com/mbusb/multibootusb/ · ×1
+- https://github.com/mdh34/quickDocs · ×1
+- https://github.com/mej/Eterm · ×1
+- https://github.com/mistakenelf/fm · ×1
+- https://github.com/mookid/diffr · ×1
+- https://github.com/mtkennerly/ludusavi/ · ×1
+- https://github.com/muriloventuroso/easyssh · ×1
+- https://github.com/ndd7xv/heh · ×1
+- https://github.com/netdata/netdata · ×1
+- https://github.com/nickbnf/glogg · ×1
+- https://github.com/nonstop/termit · ×1
+- https://github.com/openSUSE/hwinfo · ×1
+- https://github.com/openSUSE/imagewriter · ×1
+- https://github.com/orhun/kermit · ×1
+- https://github.com/orhun/kmon · ×1
+- https://github.com/orhun/zps · ×1
+- https://github.com/p7zip-project/p7zip · ×1
+- https://github.com/pauldreik/rdfind · ×1
+- https://github.com/paulirish/git-open · ×1
+- https://github.com/pentix/qjournalctl · ×1
+- https://github.com/pkolaczk/fclones · ×1
+- https://github.com/pop-os/cosmic-files · ×1
+- https://github.com/pop-os/cosmic-monitor · ×1
+- https://github.com/pop-os/cosmic-osk · ×1
+- https://github.com/pop-os/cosmic-term · ×1
+- https://github.com/pop-os/popsicle · ×1
+- https://github.com/qarmin/czkawka · ×1
+- https://github.com/qwfy/doc-browser · ×1
+- https://github.com/risujin/cellwriter · ×1
+- https://github.com/rohanrhu/gdb-frontend · ×1
+- https://github.com/rwpenney/cryptmount/ · ×1
+- https://github.com/sahib/rmlint · ×1
+- https://github.com/scanmem/scanmem · ×1
+- https://github.com/scottchiefbaker/dool · ×1
+- https://github.com/sdushantha/fontpreview · ×1
+- https://github.com/sedwards2009/extraterm · ×1
+- https://github.com/sharkdp/hexyl · ×1
+- https://github.com/shellinabox/shellinabox · ×1
+- https://github.com/shundhammer/qdirstat · ×1
+- https://github.com/simeji/jid · ×1
+- https://github.com/sitkevij/hex · ×1
+- https://github.com/so-fancy/diff-so-fancy · ×1
+- https://github.com/solemnwarning/rehex · ×1
+- https://github.com/spyder-ide/spyder · ×1
+- https://github.com/sweetbbak/hexxy · ×1
+- https://github.com/thestinger/termite · ×1
+- https://github.com/tom-james-watson/Emote · ×1
+- https://github.com/tomnomnom/gron · ×1
+- https://github.com/tsujan/Arqiver · ×1
+- https://github.com/uobikiemukot/yaft · ×1
+- https://github.com/util-linux/util-linux · ×1
+- https://github.com/v1cont/yad · ×1
+- https://github.com/variar/klogg · ×1
+- https://github.com/vercel/hyper · ×1
+- https://github.com/vicr123/ts-kbd · ×1
+- https://github.com/vifm/vifm · ×1
+- https://github.com/visualfc/liteide · ×1
+- https://github.com/walles/moor · ×1
+- https://github.com/walles/riff · ×1
+- https://github.com/westes/flex · ×1
+- https://github.com/wolfc01/procexp · ×1
+- https://github.com/xapp-project/superlight · ×1
+- https://github.com/xapp-project/unfold · ×1
+- https://github.com/xapp-project/velocitty · ×1
+- https://github.com/xitop/clex · ×1
+- https://github.com/xlucn/fontpreview-ueberzug · ×1
+- https://github.com/yaa110/nomino · ×1
+- https://github.com/ymattw/ydiff · ×1
+- https://github.com/ynikitenko/yarsync · ×1
+- https://github.com/zen-tools/gxkb · ×1
+- https://gitlab.com/BVollmerhaus/agesafetch · ×1
+- https://gitlab.com/ambrevar/hsync · ×1
+- https://gitlab.com/bytesweep/bytewalk · ×1
+- https://gitlab.com/bztsrc/usbimager · ×1
+- https://gitlab.com/cubocore/coreapps/corearchiver · ×1
+- https://gitlab.com/cubocore/coreapps/corefm · ×1
+- https://gitlab.com/cubocore/coreapps/corehunt · ×1
+- https://gitlab.com/cubocore/coreapps/corerenamer · ×1
+- https://gitlab.com/cubocore/coreapps/coreterminal · ×1
+- https://gitlab.com/cutecom/cutecom · ×1
+- https://gitlab.com/dphillips/paramano · ×1
+- https://gitlab.com/eang/diffpdf · ×1
+- https://gitlab.com/gitlab-org/cli · ×1
+- https://gitlab.com/gitlab-org/gitlab-foss · ×1
+- https://gitlab.com/mission-center-devs/mission-center · ×1
+- https://gitlab.com/zj/snippet · ×1
+- https://gitlab.gnome.org/Archive/devhelp · ×1
+- https://gitlab.gnome.org/Archive/gnome-search-tool · ×1
+- https://gitlab.gnome.org/Archive/gnome-system-log · ×1
+- https://gitlab.gnome.org/GNOME/zenity · ×1
+- https://gitlab.gnome.org/World/Phosh/squeekboard · ×1
+- https://gitlab.gnome.org/World/design/app-icon-preview · ×1
+- https://gitlab.gnome.org/World/design/icon-library · ×1
+- https://gitlab.gnome.org/World/design/symbolic-preview · ×1
+- https://gitlab.gnome.org/World/design/typography · ×1
+- https://gitlab.gnome.org/chergert/ptyxis · ×1
+- https://gitlab.gnome.org/jpu/cambalache · ×1
+- https://gitlab.gnome.org/raggesilver/blackbox · ×1
+- https://glade.gnome.org/ · ×1
+- https://gnome-terminator.org/ · ×1
+- https://gnome.pages.gitlab.gnome.org/gnome-commander/ · ×1
+- https://gnome.pages.gitlab.gnome.org/localsearch/ · ×1
+- https://gnunn1.github.io/tilix-web/ · ×1
+- https://goaccess.io · ×1
+- https://godotengine.org/ · ×1
+- https://gprename.sourceforge.net · ×1
+- https://gt5.sourceforge.net · ×1
+- https://gtk2fontsel.sourceforge.net/ · ×1
+- https://guake.github.io/ · ×1
+- https://hostyoself.com · ×1
+- https://httpie.org · ×1
+- https://hub.github.com/ · ×1
+- https://ignorantguru.github.io/spacefm/ · ×1
+- https://imhex.werwolv.net/ · ×1
+- https://inigo.katxi.org/devel/lfm/ · ×1
+- https://invent.kde.org/plasma/drkonqi · ×1
+- https://invent.kde.org/plasma/plasma-workspace · ×1
+- https://invent.kde.org/utilities/kdialog · ×1
+- https://invisible-island.net/byacc/ · ×1
+- https://invisible-island.net/ded/ · ×1
+- https://invisible-island.net/dialog/ · ×1
+- https://invisible-island.net/xterm/ · ×1
+- https://jakobdev.codeberg.page/work/app/jdSystemMonitor · ×1
+- https://jfrog.com/artifactory/ · ×1
+- https://kaku.fun · ×1
+- https://kde.org/plasma-desktop/ · ×1
+- https://konsole.kde.org/ · ×1
+- https://kshutdown.sourceforge.io/ · ×1
+- https://launchpad.net/catfish-search · ×1
+- https://launchpad.net/onboard · ×1
+- https://launchpad.net/zeitgeist-project · ×1
+- https://lib.rs/crates/dua-cli · ×1
+- https://maaslalani.com/slides/ · ×1
+- https://man.archlinux.org/man/vidir.1 · ×1
+- https://mauikit.org/apps/ · ×1
+- https://mauikit.org/apps/index/ · ×1
+- https://mauikit.org/apps/station/ · ×1
+- https://maven.apache.org/ · ×1
+- https://maxmcd.github.io/webtty/ · ×1
+- https://mesos.apache.org/ · ×1
+- https://metacpan.org/pod/Text::Diff · ×1
+- https://mhogomchungu.github.io/zuluCrypt/ · ×1
+- https://micro-editor.github.io/ · ×1
+- https://midnight-commander.org · ×1
+- https://midnight-commander.org/ · ×1
+- https://mkcert.dev · ×1
+- https://moro.js.org/ · ×1
+- https://murex.rocks · ×1
+- https://neatdecisions.com/products/detwinner-linux/ · ×1
+- https://netbeans.apache.org/front/main/index.html · ×1
+- https://nicolargo.github.io/glances/ · ×1
+- https://nmon.sourceforge.io/ · ×1
+- https://noborus.github.io/ov/ · ×1
+- https://nuweb.sourceforge.net/ · ×1
+- https://odytty.unfinished-works.com/ · ×1
+- https://onepilotapp.com · ×1
+- https://orama-interactive.itch.io/pixelorama · ×1
+- https://pandoc.org · ×1
+- https://peazip.github.io/peazip-linux.html · ×1
+- https://perfwiki.github.io/ · ×1
+- https://present.readthedocs.io/en/latest/ · ×1
+- https://projects.linuxmint.com/cinnamon/ · ×1
+- https://pypi.org/project/td-cli/ · ×1
+- https://ranger.github.io/ · ×1
+- https://regexxer.sourceforge.net/ · ×1
+- https://rox.sourceforge.net/ · ×1
+- https://roxterm.sourceforge.net/ · ×1
+- https://rsync.samba.org/ · ×1
+- https://rubygems.org/gems/hibp · ×1
+- https://salsa.debian.org/debian/fbterm · ×1
+- https://sampler.dev · ×1
+- https://sapling-scm.com/ · ×1
+- https://scratch.mit.edu/ · ×1
+- https://screego.net/ · ×1
+- https://search.cpan.org/~pederst/rename/ · ×1
+- https://sites.google.com/site/xavionsfcronq/ · ×1
+- https://smile.mijorus.it/ · ×1
+- https://software.schmorp.de/pkg/rxvt-unicode.html · ×1
+- https://sourceforge.net/projects/gentoo/ · ×1
+- https://sourceforge.net/projects/mlterm/ · ×1
+- https://sourceforge.net/projects/searchmonkey/ · ×1
+- https://sourceforge.net/projects/violet/ · ×1
+- https://sourceforge.net/projects/winshares/ · ×1
+- https://sourceforge.net/projects/xxkb/ · ×1
+- https://sourceware.org/binutils/docs/gprof/ · ×1
+- https://sqweek.net/code/9mount/ · ×1
+- https://sr.ht/~emersion/hut/ · ×1
+- https://starship.rs · ×1
+- https://stedolan.github.io/jq/ · ×1
+- https://studio.zerobrane.com/ · ×1
+- https://subversion.apache.org/ · ×1
+- https://sunflower-fm.org/ · ×1
+- https://synkron.sourceforge.net/ · ×1
+- https://sysstat.github.io/ · ×1
+- https://t-sato.in.coocan.jp/xvkbd/ · ×1
+- https://tabby.sh/ · ×1
+- https://termius.com · ×1
+- https://the.exa.website/ · ×1
+- https://thetumultuousunicornofdarkness.github.io/CPU-X/ · ×1
+- https://tldr.sh/ · ×1
+- https://tomscii.sig7.se/zutty/ · ×1
+- https://trac.edgewall.org/ · ×1
+- https://trizenx.blogspot.com/2012/08/alsi.html · ×1
+- https://tuxcmd.sourceforge.net/description.php · ×1
+- https://twtxt.readthedocs.io/en/stable/ · ×1
+- https://unetbootin.github.io/ · ×1
+- https://userbase.kde.org/KInfoCenter · ×1
+- https://vanitty.dev · ×1
+- https://vikdevelop.github.io/SaveDesktop/ · ×1
+- https://vorta.borgbase.com/ · ×1
+- https://vtm.netxs.online/ · ×1
+- https://wess.io/sinclair/ · ×1
+- https://wezfurlong.org/wezterm/ · ×1
+- https://wifiphisher.org · ×1
+- https://wiki.gnome.org/Apps/Accerciser · ×1
+- https://wiki.gnome.org/Apps/Anjuta · ×1
+- https://wiki.gnome.org/Apps/FileRoller · ×1
+- https://wiki.gnome.org/Apps/Ghex · ×1
+- https://wiki.gnome.org/Apps/Gucharmap · ×1
+- https://wiki.gnome.org/Apps/MultiWriter · ×1
+- https://wiki.gnome.org/Apps/Nemiver · ×1
+- https://wiki.gnome.org/Apps/Terminal · ×1
+- https://wiki.gnome.org/Apps/Usage · ×1
+- https://www.ansible.com/ · ×1
+- https://www.atoptool.nl/index.php · ×1
+- https://www.basher.it/ · ×1
+- https://www.bleachbit.org/ · ×1
+- https://www.borgbackup.org · ×1
+- https://www.brain-dump.org/projects/abduco/ · ×1
+- https://www.brain-dump.org/projects/dvtm/ · ×1
+- https://www.breezy-vcs.org/ · ×1
+- https://www.brow.sh/ · ×1
+- https://www.bugzilla.org · ×1
+- https://www.calno.com/evilvte/ · ×1
+- https://www.chiark.greenend.org.uk/~sgtatham/putty/ · ×1
+- https://www.colm.net/open-source/ragel/ · ×1
+- https://www.colordiff.org/ · ×1
+- https://www.cs.tufts.edu/~nr/noweb/ · ×1
+- https://www.deepin.org/en/original/dde-file-manager/ · ×1
+- https://www.deepin.org/en/original/deepin-boot-maker/ · ×1
+- https://www.deepin.org/en/original/deepin-font-manager/ · ×1
+- https://www.deepin.org/en/original/deepin-system-monitor/ · ×1
+- https://www.deepin.org/en/original/deepin-terminal/ · ×1
+- https://www.duplicati.com/ · ×1
+- https://www.eclipse.org/ · ×1
+- https://www.enlightenment.org/about-terminology · ×1
+- https://www.flyspray.org/ · ×1
+- https://www.fossil-scm.org/ · ×1
+- https://www.freefilesync.org/ · ×1
+- https://www.gerritcodereview.com/ · ×1
+- https://www.gnu.org/software/bison/ · ×1
+- https://www.gnu.org/software/coreutils/ · ×1
+- https://www.gnu.org/software/ddd/ · ×1
+- https://www.gnu.org/software/less/ · ×1
+- https://www.gnu.org/software/make/ · ×1
+- https://www.gnu.org/software/screen/ · ×1
+- https://www.gnustep.org/experience/GWorkspace.html · ×1
+- https://www.hardinfo2.org/ · ×1
+- https://www.imagination-land.org/tags/germinal.html · ×1
+- https://www.inf.puc-rio.br/~roberto/lpeg/ · ×1
+- https://www.jedsoft.org/most/ · ×1
+- https://www.jetbrains.com/clion/ · ×1
+- https://www.jetbrains.com/idea/ · ×1
+- https://www.jetbrains.com/phpstorm/ · ×1
+- https://www.jetbrains.com/pycharm/ · ×1
+- https://www.lazarus-ide.org/ · ×1
+- https://www.mantisbt.org/ · ×1
+- https://www.mapeditor.org/ · ×1
+- https://www.meilisearch.com/ · ×1
+- https://www.mercurial-scm.org/ · ×1
+- https://www.microchip.com/mplabx · ×1
+- https://www.modelio.org/ · ×1
+- https://www.mucommander.com/ · ×1
+- https://www.muppetlabs.com/~breadbox/software/chd.html · ×1
+- https://www.nongnu.org/dmidecode/ · ×1
+- https://www.nongnu.org/duplicity/ · ×1
+- https://www.nongnu.org/gap/stepsync/ · ×1
+- https://www.nongnu.org/gap/terminal/ · ×1
+- https://www.npmjs.com/package/readme-md-generator · ×1
+- https://www.opbyte.it/grsync/ · ×1
+- https://www.piumarta.com/software/peg/ · ×1
+- https://www.pleyades.net/david/projects/sakura · ×1
+- https://www.pogo.org.uk/~mark/xosview/ · ×1
+- https://www.postman.com/ · ×1
+- https://www.shellcheck.net/ · ×1
+- https://www.sonatype.com/nexus-repository-oss · ×1
+- https://www.sourceware.org/gdb/ · ×1
+- https://www.sparkleshare.org/ · ×1
+- https://www.syncany.org/ · ×1
+- https://www.tarsnap.com/ · ×1
+- https://www.unrealengine.com · ×1
+- https://www.usebruno.com/ · ×1
+- https://www.vim.org/download.php · ×1
+- https://www.wxhexeditor.org/ · ×1
+- https://www.zsh.org/ · ×1
+- https://xtermjs.org/ · ×1
+- https://xwmx.github.io/nb/ · ×1
+- https://yazi-rs.github.io/ · ×1
+- https://you-get.org/ · ×1
+- https://zaquestion.github.io/lab/ · ×1
+- https://zellij.dev/ · ×1
+- image-viewer 2 · ×1
+- imagemagick 2 · ×1
+- intellij-idea-ultimate-edition · ×1
+- iterm2 2 · ×1
+- its alternatives · ×1
+- jQuery Terminal Emulator · ×1
+- kernel mode setting · ×1
+- legacy systems · ×1
+- libadwaita 1 · ×1
+- lm_sensors#Graphical front-ends · ×1
+- man page#Reading local man pages · ×1
+- metamorphose2-python3-git · ×1
+- mobile web site · ×1
+- multiple frontends available · ×1
+- named pipe · ×1
+- navigational template · ×1
+- neovim 2 · ×1
+- neovim-colorscheme 2 · ×1
+- neovim-theme 2 · ×1
+- nvidia-system-monitor-qt · ×1
+- package-manager 1 · ×1
+- pacman tips#Utilities · ×1
+- parameter · ×1
+- plugin-framewoek 1 · ×1
+- plugin-manager 2 · ×1
+- prezto 1 · ×1
+- prompt 2 · ×1
+- pure bash bible · ×1
+- pycharm-community-edition · ×1
+- rxvt mrxvt · ×1
+- serial port · ×1
+- shell · ×1
+- sixel-graphics 2 · ×1
+- spaceship-prompt · ×1
+- standard article appendices · ×1
+- substituted · ×1
+- syntax-highlighting 2 · ×1
+- system-monitoring-center · ×1
+- systemd#GUI configuration tools · ×1
+- table with the collapsible attribute · ×1
+- terminal 15 · ×1
+- terminal emulator · ×1
+- terminal emulators · ×1
+- terminal-emulators · ×1
+- terminal-emulators 2 · ×1
+- terminal-graphics 2 · ×1
+- transcluded · ×1
+- udisks#Mount helpers · ×1
+- user · ×1
+- windows 1 · ×1
+- windows-console 1 · ×1
+- windows-terminal 1 · ×1
+- youtube-dl-interactive · ×1
+- zinit-annex 1 · ×1
+- zsh-autosuggestions · ×1
+- zsh-configuration 2 · ×1
+- zsh-plugin 1 · ×1
+- zsh-plugin-manager 1 · ×1
+- zsh-syntax-highlighting · ×1
+

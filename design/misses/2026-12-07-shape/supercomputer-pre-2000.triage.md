@@ -1,0 +1,433 @@
+# Missed-guess triage: supercomputer-pre-2000.md (2026-12-07)
+
+## supercomputer-pre-2000 · Name a supercomputer built before 2000
+
+- SX-3/44, (×1): already in the bank
+- 1600SW (×1): **to the Inbox** (judge unsure) as 1600SW (heisenbug): I do not recognise this as a named pre-2000 high-performance system.
+- 3PAR (×1): not an answer: 3PAR was a storage company, not a supercomputer.
+- 64-bit (×1): not an answer: A word size, not a named system.
+- ACM (×1): not an answer: Association for Computing Machinery, an organisation.
+- Abbey Silverstone (×1): not an answer: A person's name, not a computer system.
+- About (×1): not an answer: Page text, not a system.
+- About Call for Participation in the TOP500 / Green500 Lists (×1): not an answer: Page text, not a system.
+- Advanced Micro Devices (×1): not an answer: A chip company, not a system.
+- Air Force Research Laboratory (×1): not an answer: A government laboratory, not a system.
+- Air Force/Eglin Air Force Base (×1): not an answer: A military base, not a system.
+- Alliant Computer Systems (×1): not an answer: A manufacturer, not a specific system.
+- Appro International (×1): not an answer: A manufacturer, not a specific system.
+- Atmospheric Environment Service (×1): not an answer: A government agency, not a system.
+- CEO (×1): not an answer: A job title, not a system.
+- CERN (×1): not an answer: A research organisation, not a system.
+- CM-200/64k, (×1): **to the Inbox** as Connection Machine CM-200 (race): Thinking Machines' CM-200 was a named massively parallel system from the late 1980s.
+- CM-5/1056, (×1): **to the Inbox** as Connection Machine CM-5 (leak): Thinking Machines' CM-5 was a named parallel supercomputer from 1991.
+- CM-5/192, (×1): the model's name 'Connection Machine CM-5' is **in the Inbox only: still rejected in play**: Thinking Machines' CM-5 was a named parallel supercomputer from 1991.
+- CM-5/256, (×1): the model's name 'Connection Machine CM-5' is **in the Inbox only: still rejected in play**: Thinking Machines' CM-5 was a named parallel supercomputer from 1991.
+- CM-5/512, (×1): the model's name 'Connection Machine CM-5' is **in the Inbox only: still rejected in play**: Thinking Machines' CM-5 was a named parallel supercomputer from 1991.
+- CM-5/864, (×1): the model's name 'Connection Machine CM-5' is **in the Inbox only: still rejected in play**: Thinking Machines' CM-5 was a named parallel supercomputer from 1991.
+- CM-5/896, (×1): the model's name 'Connection Machine CM-5' is **in the Inbox only: still rejected in play**: Thinking Machines' CM-5 was a named parallel supercomputer from 1991.
+- CMOS (×1): not an answer: A chip technology, not a system.
+- Call for Participation in the TOP500 / Green500 Lists (×1): not an answer: Page text, not a system.
+- Caltech (×1): not an answer: A university, not a specific system.
+- Caltech/JPL (×1): not an answer: Names a research institution and its lab, not a specific computer system.
+- Colorado Springs (×1): not an answer: A city, not a computer system.
+- Colossus (×1): **to the Inbox** (judge unsure) as Colossus (leak): A real pre-2000 named computer, but a special-purpose codebreaking machine, so unclear whether it counts as high-performance.
+- Commissariat a l'Energie Atomique (×1): not an answer: An organisation (CEA), not a computer system.
+- Companies portal (×1): not an answer: A Wikipedia portal page, not a computer system.
+- Computer Speeds From Instruction Mixes (×1): not an answer: A paper title, not a computer system.
+- Computer architectures (×1): not an answer: A generic category, not a named system.
+- Contact (×1): not an answer: A generic web page label, not a computer system.
+- Control Data Corporation (×1): not an answer: A company, not a specific computer system.
+- Corporate aspects (×1): not an answer: Page text, not a computer system.
+- Cray Business Systems Division (×1): not an answer: A corporate division, not a computer system.
+- Cray Computer Corp (×1): not an answer: A company, not a computer system.
+- Cray Manuals Library @ Computing History (×1): not an answer: A documentation website, not a computer system.
+- Cray Manuals at bitsavers.org (×1): not an answer: A documentation archive, not a computer system.
+- Cray Research (×1): not an answer: A company, not a specific computer system.
+- Cray Research Superservers (×1): not an answer: A product line or subsidiary name, not a named supercomputer.
+- Cray Time Sharing System (×1): not an answer: An operating system, not a computer system.
+- Cray X1 (×1): not an answer: A real Cray supercomputer, but introduced in 2002, so after 2000.
+- Current List (×1): not an answer: Generic page text, not a computer system.
+- DKRZ (×1): not an answer: The German Climate Computing Center, an organisation, not a computer system.
+- DOE/Bettis Atomic Power Laboratory (×1): not an answer: A laboratory, not a computer system.
+- DOE/Knolls Atomic Power Laboratory (×1): not an answer: A laboratory, not a computer system.
+- DOE/SC/Oak Ridge National Laboratory (×1): not an answer: A laboratory, not a computer system.
+- Delta, (×1): the model's name 'Intel Touchstone Delta' is already in the bank: The Intel Touchstone Delta was a named 1991 supercomputer; the trailing comma is a typo.
+- Development over Time (×1): not an answer: Page text, not a computer system.
+- Digital Equipment Corporation (×1): not an answer: A manufacturer (company), not a named computer system.
+- ECMWF (×1): not an answer: The European Centre for Medium-Range Weather Forecasts is an organisation that operated supercomputers, not a system.
+- ERDC DSRC (×1): not an answer: A supercomputing facility (DoD Supercomputing Resource Center), not a single system.
+- EX (×1): not an answer: A bare fragment that does not name a known supercomputer.
+- Ecole Polytechnique Federale de Lausanne (×1): not an answer: A university, not a computer system.
+- Efficiency (×1): not an answer: A general concept, not a named system.
+- Electronics portal (×1): not an answer: Generic website or page text, not a system.
+- Engineering Research Associates (×1): not an answer: A company that built computers, not a named system.
+- Enterprise Security Products (×1): not an answer: A product category or vendor name, not a supercomputer.
+- Enterprise Security Products ArcSight (×1): not an answer: ArcSight is a security information management product, not a supercomputer.
+- Erich Strohmaier (×1): not an answer: A person (TOP500 co-founder), not a system.
+- FPGA (×1): not an answer: A type of programmable chip, not a named system.
+- Floating Point Systems (×1): not an answer: A company that made array processors, not a named system.
+- Footnotes [ 1 ] [ 2 ] [ 3 ] [ 4 ] [ 5 ] (×1): not an answer: Wikipedia-style page text, not a system.
+- Fortify Software (×1): not an answer: A software company, not a system.
+- Frequently Asked Questions (×1): not an answer: Page text, not a system.
+- Frontier (×1): not an answer: A real named supercomputer, but built in 2021-2022 (the Cray XT5 Frontier dates from 2009), so it fails the pre-2000 condition.
+- Fujitsu System Evaluation Center (×1): not an answer: A facility, not a single system.
+- GIO (×1): **to the Inbox** (judge unsure) as GIO (heisenbug): I do not recognise a supercomputer by this name, so it goes to review.
+- GPGPU (×1): not an answer: A computing technique (general-purpose GPU computing), not a system.
+- Geco-Prakla (×1): not an answer: A seismic services company, not a computer system.
+- General Dynamics (×1): not an answer: A defence company, not a system.
+- German Aerospace Laboratory (×1): not an answer: A research institution (DLR), not a system.
+- Government (×1): not an answer: A generic term, not a system.
+- Government Communications Headquarters (×1): not an answer: An intelligence agency (GCHQ), not a system.
+- Graphics hardware (×1): not an answer: A generic product category, not a named system.
+- Green500 (×1): not an answer: A ranking list of energy-efficient supercomputers, not a system.
+- Green500 November 2026 (×1): not an answer: A dated ranking list, not a system, and not pre-2000.
+- HIPPI (×1): not an answer: High-Performance Parallel Interface is a networking standard, not a computer system.
+- HP Inc (×1): not an answer: A company, not a computer system.
+- HP-UX (×1): not an answer: An operating system, not a computer system.
+- HPCG (×1): not an answer: A benchmark, not a computer system.
+- HPCG HPCG (×1): not an answer: A repeated benchmark name, not a computer system.
+- HPCG- June 2022 (×1): not an answer: A dated benchmark list entry, not a computer system and not pre-2000.
+- HPE Networking training (×1): not an answer: A training course, not a computer system.
+- Hans Werner Meuer (×1): not an answer: A person, not a computer system.
+- Helion CloudSystem (×1): not an answer: A cloud software platform from after 2000, not a pre-2000 supercomputer.
+- Hewlett Packard Enterprise (×1): not an answer: A company, not a computer system.
+- Hewlett Packard Labs (×1): not an answer: A research organisation, not a computer system.
+- Hewlett-Packard HP Inc (×1): not an answer: A company name, not a computer system.
+- Highlights (×1): not an answer: Page text, not a computer system.
+- History of supercomputing (×1): not an answer: A topic, not a named system.
+- Hitachi Ltd. Enterprise Server Division (×1): not an answer: A corporate division, not a computer system.
+- Home (×1): not an answer: Page text, not a computer system.
+- Home » (×1): not an answer: Page navigation text, not a computer system.
+- Horst Simon (×1): not an answer: A person, not a computer system.
+- IA-32 (×1): not an answer: A processor architecture, not a computer system.
+- IBM (×1): not an answer: A company, not a specific computer system.
+- IRIS (×1): **to the Inbox** (judge unsure) as SGI IRIS (leak): SGI IRIS was a line of high-performance graphics workstations; whether that counts as a supercomputer system needs a reviewer.
+- IRIS 4D (×1): **to the Inbox** (judge unsure) as SGI IRIS 4D (race): SGI IRIS 4D was a pre-2000 high-performance graphics workstation; whether it counts as a supercomputer needs a reviewer.
+- IRIS GL (×1): not an answer: It is a graphics library from Silicon Graphics, not a computer system.
+- IRIX (×1): not an answer: It is an operating system from Silicon Graphics, not a computer system.
+- ISBN (×1): not an answer: It is a book identifier standard, not a computer.
+- ISNI (×1): not an answer: It is an identifier standard for public identities, not a computer.
+- Imprint (×1): not an answer: It is a publishing term, not a computer system.
+- Institute for Materials Research (×1): not an answer: It is a research organisation, not a computer system.
+- Institute for Molecular Science (×1): not an answer: It is a research organisation, not a computer system.
+- Institute of Physical and Chemical Research (×1): not an answer: This is RIKEN, a research organisation, not a computer system.
+- Institute of Space & Astronautical Science (×1): not an answer: It is a research organisation, not a computer system.
+- Integrated Lights-Out (×1): not an answer: It is HP's remote management controller, not a supercomputer.
+- Integrity Servers (×1): not an answer: It is an HP server product line introduced in 2001, not a pre-2000 supercomputer.
+- Interactive Desktop (×1): not an answer: It is a generic interface term, not a named computer system.
+- Introduction and Objectives (×1): not an answer: It is a section heading from a document, not a computer.
+- JAMSTEC Earth Simulator Center (×1): not an answer: It is a facility, not a computer, and the Earth Simulator dates from 2002.
+- Jack Dongarra (×1): not an answer: He is a person, not a computer system.
+- Japan Atomic Energy Research Institute (×1): not an answer: It is a research organisation, not a computer system.
+- John Wiley & Sons (×1): not an answer: It is a publisher, not a computer system.
+- June 1993 (×1): not an answer: It is a date, not a computer system.
+- June 1994 (×1): not an answer: It is a date, not a computer system.
+- June 1995 (×1): not an answer: It is a date, not a computer system.
+- June 1995 » (×1): not an answer: It is a date with page-navigation text, not a computer system.
+- June 1996 (×1): not an answer: It is a date, not a computer system.
+- June 1997 (×1): not an answer: It is a date, not a computer system.
+- June 1998 (×1): not an answer: It is a date, not a computer system.
+- June 1999 (×1): not an answer: It is a date, not a computer system.
+- June 2000 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2001 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2002 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2003 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2004 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2005 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2005 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2006 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2006 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2007 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2007 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2008 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2008 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2009 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2009 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2010 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2010 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2011 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2011 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2012 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2012 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2013 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2013 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2014 (×1): not an answer: A dated TOP500 list edition, not a named computer system.
+- June 2014 Highlights (×1): not an answer: A TOP500 list highlights page, not a named computer system.
+- June 2015 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2015 Highlights (×1): not an answer: This is a TOP500 highlights page, not a computer system.
+- June 2016 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2016 Highlights (×1): not an answer: This is a TOP500 highlights page, not a computer system.
+- June 2017 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2017 Highlights (×1): not an answer: This is a TOP500 highlights page, not a computer system.
+- June 2018 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2018 Highlights (×1): not an answer: This is a TOP500 highlights page, not a computer system.
+- June 2019 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2020 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2020 Press Release (×1): not an answer: This is a press release about a TOP500 list, not a computer system.
+- June 2021 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2022 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2023 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2024 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2025 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- June 2026 (×1): not an answer: This is a date, and specifically a TOP500 list edition, not a computer system.
+- Juniper Networks (×1): not an answer: This is a networking hardware company, not a named computer system.
+- Juniper series EX (×1): not an answer: This is a line of network switches, not a supercomputer, and it dates from after 2000.
+- KISTI Supercomputing Center (×1): not an answer: This is a research center in Korea, not a computer system.
+- KTH (×1): not an answer: This is KTH Royal Institute of Technology, a university, not a computer system.
+- Kendall Square Research (×1): not an answer: This is a company, not a named computer system.
+- LANL (×1): not an answer: This is the Los Alamos National Laboratory, an institution, not a computer system.
+- LINPACK (×1): not an answer: This is a benchmark software package, not a computer system.
+- LLNL (×1): not an answer: This is the Lawrence Livermore National Laboratory, an institution, not a computer system.
+- LUMI (×1): not an answer: LUMI is a Finnish supercomputer that entered service in 2021-2022, so it was not built before 2000.
+- Lawrence Livermore National Laboratory (×1): not an answer: This is a laboratory, not a named computer system.
+- LineShine (×1): **to the Inbox** (judge unsure) as LineShine (heisenbug): I do not recognise this as a named supercomputer, so it goes to review.
+- List (×1): not an answer: This is page navigation text, not a system name.
+- List Statistics (×1): not an answer: This is page text, not a system name.
+- List of the top supercomputers in the United States (×1): not an answer: This is a page title, not a named system.
+- Lists (×1): not an answer: This is page navigation text, not a system name.
+- Lists TOP500 November 2026 (×1): not an answer: This is page text, and the list date is after 2000.
+- Lists » (×1): not an answer: This is page navigation text, not a system name.
+- Los Alamos National Laboratory (×1): not an answer: This is a laboratory, not a named computer system.
+- Los Alamos Scientific Laboratory (×1): not an answer: This is a laboratory, not a named computer system.
+- Lustre file system (×1): not an answer: Lustre is a parallel file system software, not a supercomputer.
+- MEDIA KIT (×1): not an answer: This is page text, not a system name.
+- MEX (×1): **to the Inbox** (judge unsure) as MEX (heisenbug): I do not recognise this as a named supercomputer, so it goes to review.
+- MIPS (×1): not an answer: MIPS is a processor architecture and company, not a supercomputer.
+- MIT Servomechanisms Laboratory (×1): not an answer: This is a laboratory, not a named computer system.
+- MITI (×1): not an answer: MITI was the Japanese Ministry of International Trade and Industry, not a computer.
+- MX (×1): **to the Inbox** (judge unsure) as MX (heisenbug): I do not recognise this as a named supercomputer, so it goes to review.
+- Martin Meuer (×1): not an answer: This is a person, the TOP500 co-founder, not a system.
+- Massachusetts Institute of Technology (×1): not an answer: This is a university, not a computer system.
+- Maui High-Performance Computing Center (×1): not an answer: This is a computing center, not a named system.
+- Meiko Scientific (×1): not an answer: This is a company name, not a named system.
+- Minnesota Supercomputer Center (×1): not an answer: This is a computing center, not a named system.
+- Moore School of Electrical Engineering (×1): not an answer: This is a school at the University of Pennsylvania, not a computer system.
+- NASA Ames Research Center (×1): not an answer: This is a research center, not a named computer system.
+- NASA/Ames Research Center/NAS (×1): not an answer: An organization that operates supercomputers, not a named computer system.
+- NCSA (×1): not an answer: The National Center for Supercomputing Applications is an organization, not a system.
+- NEC (×1): not an answer: A manufacturer, not a named system.
+- NERSC/LLNL (×1): not an answer: Two research institutions, not a named system.
+- NOAA (×1): not an answer: A government agency, not a computer system.
+- National Aerospace Laboratory of Japan (×1): not an answer: A research laboratory, not a named system.
+- National Center for Computational Sciences (×1): not an answer: An Oak Ridge facility, not a named system.
+- National Institute for Fusion Science (×1): not an answer: A research institute, not a computer system.
+- National Lab. for High Energy Physics (×1): not an answer: KEK is a research laboratory, not a named system.
+- National Oceanic and Atmospheric Administration (×1): not an answer: A government agency, not a computer system.
+- National Security Agency (×1): not an answer: A government agency, not a named system.
+- National Supercomputing Center in Guangzhou (×1): not an answer: A computing center, not a named system.
+- National Supercomputing Center in Shenzhen (×1): not an answer: A computing center, not a named system.
+- National Supercomputing Center in Tianjin (×1): not an answer: A computing center, not a named system.
+- National Supercomputing Center in Wuxi (×1): not an answer: A computing center, not a named system.
+- National University of Defense Technology (×1): not an answer: A university, not a named system.
+- Naval Oceanographic Office (×1): not an answer: A naval organization, not a computer system.
+- Naval Research Laboratory (×1): not an answer: A research laboratory, not a named system.
+- New York Institute of Technology Computer Graphics Lab (×1): not an answer: A research lab, not a named system.
+- News (×1): not an answer: Not a computer system; a generic word.
+- November 1993 (×1): not an answer: A date, not a system.
+- November 1994 (×1): not an answer: A date, not a system.
+- November 1995 (×1): not an answer: A date, not a system.
+- November 1996 (×1): not an answer: A date, not a system.
+- November 1997 (×1): not an answer: A date, not a system.
+- November 1998 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 1999 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2000 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2001 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2002 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2003 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2004 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2004 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2005 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2005 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2006 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2006 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2007 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2007 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2008 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2008 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2009 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2009 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2010 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2010 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2011 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2011 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2012 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2012 Highlights (×1): not an answer: A TOP500 list 'Highlights' page title, not a named computer system.
+- November 2013 (×1): not an answer: A TOP500 list edition date label, not a named computer system.
+- November 2013 Highlights (×1): not an answer: A date-based page heading, not a computer system.
+- November 2014 (×1): not an answer: A date, not a computer system.
+- November 2014 Highlights (×1): not an answer: A date-based page heading, not a computer system.
+- November 2015 (×1): not an answer: A date, not a computer system.
+- November 2016 (×1): not an answer: A date, not a computer system.
+- November 2016 Highlights (×1): not an answer: A date-based page heading, not a computer system.
+- November 2017 (×1): not an answer: A date, not a computer system.
+- November 2017 Highlights (×1): not an answer: A date-based page heading, not a computer system.
+- November 2018 (×1): not an answer: A date, not a computer system.
+- November 2019 (×1): not an answer: A date, not a computer system.
+- November 2020 (×1): not an answer: A date, not a computer system.
+- November 2021 (×1): not an answer: A date, not a computer system.
+- November 2022 (×1): not an answer: A date, not a computer system.
+- November 2022 Press Release (×1): not an answer: A press-release title, not a computer system.
+- November 2023 (×1): not an answer: A date, not a computer system.
+- November 2024 (×1): not an answer: A date, not a computer system.
+- November 2025 (×1): not an answer: A date, not a computer system.
+- November 2026 (×1): not an answer: A date, not a computer system.
+- Novermber 2015 (×1): not an answer: A misspelled date, not a computer system.
+- Novermber 2015 Highlights (×1): not an answer: A misspelled date-based page heading, not a computer system.
+- Number of employees (×1): not an answer: Page text about staffing, not a computer system.
+- O2 (×1): not an answer: SGI O2 was a graphics workstation, not a supercomputer.
+- Oak Ridge National Laboratories (×1): not an answer: A research laboratory, not a named computer system.
+- Oak Ridge National Laboratory (×1): not an answer: A research laboratory, not a named computer system.
+- Official website (×1): not an answer: Page text, not a computer system.
+- Operating income (×1): not an answer: A financial term, not a computer system.
+- Pennsylvania State University (×1): not an answer: A university, not a computer system.
+- Performance Development (×1): not an answer: A generic phrase, not a computer system.
+- Phillips Petroleum Company (×1): not an answer: A company, not a computer system.
+- Pittsburgh Supercomputing Center (×1): not an answer: An organisation that operated supercomputers, not a named system.
+- Post Office Research Station (×1): not an answer: The site where Colossus was built, not a system.
+- Press Release (×1): not an answer: A document type, not a computer system.
+- Pyramid Technology (×1): not an answer: A company that made minicomputers, not a named supercomputer.
+- RIKEN Advanced Institute for Computational Science (×1): not an answer: A research institute, not a system.
+- RIKEN Center for Computational Science (×1): not an answer: A research institute, not a system.
+- Rank (×1): not an answer: A generic word, not a computer system.
+- Reactor & Nuclear Fuel Development (×1): not an answer: A nuclear industry term, not a computer system.
+- Reality Coprocessor (×1): not an answer: The Nintendo 64 graphics chip, not a supercomputer.
+- Red Hat Enterprise Linux (×1): not an answer: An operating system, not a supercomputer.
+- Related technologies (×1): not an answer: A generic phrase, not a computer system.
+- Resources (×1): not an answer: A generic word, not a computer system.
+- Resources Submit Results (×1): not an answer: Page text, not a computer system.
+- Roadrunner (×1): not an answer: IBM Roadrunner is a real supercomputer but was built in 2008, after 2000.
+- S-3800/380, (×1): **to the Inbox** as Hitachi S-3800/380 (heisenbug): A real Hitachi S-3800 vector supercomputer model from the early 1990s.
+- S-3800/480, (×1): **to the Inbox** as Hitachi S-3800/480 (heisenbug): A real Hitachi S-3800 vector supercomputer model from the early 1990s.
+- SP2/160, (×1): **to the Inbox** as IBM SP2/160 (race): An IBM SP2 supercomputer configuration from the 1990s.
+- SP2/256, (×1): **to the Inbox** as IBM SP2/256 (race): An IBM SP2 supercomputer configuration from the 1990s.
+- SP2/400, (×1): **to the Inbox** as IBM SP2/400 (race): An IBM SP2 supercomputer configuration from the 1990s.
+- SP2/512, (×1): **to the Inbox** as IBM SP2/512 (race): An IBM SP2 supercomputer configuration from the 1990s.
+- SP2/55, (×1): **to the Inbox** as IBM SP2/55 (race): An IBM SP2 supercomputer configuration from the 1990s.
+- SP2/59, (×1): the model's name 'IBM SP2' is already in the bank: SP2/59 is a configuration of the IBM SP2, a 1990s scalable parallel supercomputer.
+- SP2/64, (×1): the model's name 'IBM SP2' is already in the bank: SP2/64 is a configuration of the IBM SP2, a 1990s scalable parallel supercomputer.
+- SP2/70, (×1): the model's name 'IBM SP2' is already in the bank: SP2/70 is a configuration of the IBM SP2, a 1990s scalable parallel supercomputer.
+- SPARC (×1): not an answer: SPARC is a processor architecture, not a named supercomputer system.
+- SUSE Linux Enterprise Server (×1): not an answer: This is an operating system, not a supercomputer.
+- SX-3/24R, (×1): the model's name 'NEC SX-3' is already in the bank: SX-3/24R is a configuration of the NEC SX-3 vector supercomputer, introduced in 1990.
+- SX-3/34R, (×1): the model's name 'NEC SX-3' is already in the bank: SX-3/34R is a configuration of the NEC SX-3 vector supercomputer, introduced in 1990.
+- SX-3/44R, (×1): the model's name 'NEC SX-3' is already in the bank: SX-3/44R is a configuration of the NEC SX-3 vector supercomputer, introduced in 1990.
+- Sandia National Laboratories (×1): not an answer: This is a research laboratory, not a computer system.
+- Service Activator (×1): not an answer: This is a service-provisioning product, not a supercomputer.
+- Sign up (×1): not an answer: This is page text, not a computer.
+- Silicon Graphics (×1): not an answer: This is a company name, not a named supercomputer system.
+- Silicon Graphics International (×1): not an answer: This is a company name, not a named supercomputer system.
+- Silver Peak Systems (×1): not an answer: This is a networking company, not a supercomputer.
+- Space and Naval Warfare Systems Center (×1): not an answer: This is a government organisation, not a computer.
+- Split from Hewlett-Packard in 2015 (×1): not an answer: This is a sentence about a company, not a computer.
+- Statistics (×1): not an answer: This is a generic field or page text, not a computer.
+- Statistics Sublist Generator (×1): not an answer: This is page text, not a supercomputer.
+- Statistics on Manufacturers and Continents (×1): not an answer: This is page text, not a supercomputer.
+- Sublist Generator (×1): not an answer: This is page text, not a supercomputer.
+- Submit Results (×1): not an answer: This is page text, not a computer.
+- Sun Enterprise 10000 (×1): **to the Inbox** as Sun Enterprise 10000 (race): The Sun Enterprise 10000 (Starfire) is a named Sun server introduced in 1997.
+- Sun Microsystems (×1): not an answer: This is a company name, not a named supercomputer system.
+- Swiss Scientific Computing Center (×1): not an answer: This is a computing centre, not a computer system.
+- Symbolics Graphics Division (×1): not an answer: This is a company division, not a supercomputer.
+- Systems Insight Manager (×1): not an answer: This is an HP management software product, not a computer system.
+- T3D MC1024-8, (×1): **to the Inbox** (judge unsure) as T3D MC1024-8, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D MC128-8, (×1): **to the Inbox** (judge unsure) as T3D MC128-8, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D MC256-8, (×1): **to the Inbox** (judge unsure) as T3D MC256-8, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D MC320-8, (×1): **to the Inbox** (judge unsure) as T3D MC320-8, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D MC512-8, (×1): **to the Inbox** (judge unsure) as T3D MC512-8, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D MCA128-2, (×1): **to the Inbox** (judge unsure) as T3D MCA128-2, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D MCA128-8, (×1): **to the Inbox** (judge unsure) as T3D MCA128-8, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D SC192-8/464, (×1): **to the Inbox** (judge unsure) as T3D SC192-8/464, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D SC256-8/264, (×1): **to the Inbox** (judge unsure) as T3D SC256-8/264, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D SC256-8/364, (×1): **to the Inbox** (judge unsure) as T3D SC256-8/364, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- T3D SC256-8/464, (×1): **to the Inbox** (judge unsure) as T3D SC256-8/464, (heisenbug): Cray T3D configuration designation I cannot verify as a named system instance.
+- TOP #1 Systems (×1): not an answer: This is a phrase from TOP500 page text, not a named computer system.
+- TOP500 (×1): not an answer: This is a ranking list of supercomputers, not a computer system.
+- TOP500 #1 systems since 1993 (×1): not an answer: This is descriptive page text, not a named computer system.
+- TOP500 Authors (×1): not an answer: This is a website section, not a computer system.
+- TOP500 Authors Hans Werner Meuer (×1): not an answer: This is a website author credit, not a computer system.
+- TOP500 Certificates (×1): not an answer: This is website page text, not a computer system.
+- TOP500 Description (×1): not an answer: This is website page text, not a computer system.
+- TOP500 List (×1): not an answer: This is a ranking list, not a computer system.
+- TOP500 Logo Usage (×1): not an answer: This is website page text, not a computer system.
+- TOP500 § Systems ranked No. 1 (×1): not an answer: This is a section heading fragment, not a computer system.
+- TOP500 » (×1): not an answer: This is a navigation symbol fragment, not a computer system.
+- TOP500Report (×1): not an answer: This is a report document, not a computer system.
+- TOP500Supercomputer Sites-June 1993 (×1): not an answer: This is the title of a ranking list document, not a computer system.
+- Tera Computer Company (×1): not an answer: A company name, not a named computer system.
+- The Angstrom Technology Partnership (×1): not an answer: An organisation or partnership, not a computer system.
+- The Linpack Benchmark (×1): not an answer: A benchmark program, not a computer system.
+- The List (×1): not an answer: Not a computer system; a generic term.
+- The Seymour Cray Era of Supercomputers (×1): not an answer: A period of history, not a specific system.
+- The TOP500 List (×1): not an answer: A ranking list, not a computer system.
+- Thinking Machines Corporation (×1): not an answer: A company that made supercomputers, not a named system.
+- Tianhe-1A (×1): not an answer: Built around 2010, after the year 2000.
+- Tianhe-2 (×1): not an answer: Built around 2013, after the year 2000.
+- Timeline (×1): not an answer: Not a computer system; a generic term.
+- Timeline of instructions per second (×1): not an answer: A Wikipedia-style article title, not a computer system.
+- Top500 (×1): not an answer: A ranking list, not a computer system.
+- Top500 » (×1): not an answer: Page navigation text, not a computer system.
+- Tree Maps (×1): not an answer: A visualisation technique, not a computer system.
+- Treemaps (×1): not an answer: A visualisation technique, not a computer system.
+- UCSD/San Diego Supercomputer Center (×1): not an answer: A research centre, not a named system.
+- UNIVAC (×1): not an answer: A manufacturer brand name, not a specific system.
+- United Kingdom Meteorological Office (×1): not an answer: An organisation, not a computer system.
+- United States Department of Energy (×1): not an answer: A government department, not a computer system.
+- United States Department of Energy national laboratories (×1): not an answer: Research institutions, not a computer system.
+- University of Illinois at Urbana–Champaign (×1): not an answer: A university, not a computer system.
+- University of Manchester (×1): not an answer: A university, not a computer system.
+- University of Pennsylvania (×1): not an answer: A university, not a computer system.
+- University of Tokyo/Institute for Solid State Physics (×1): not an answer: An institution, not a computer system.
+- VIAF (×1): not an answer: A library authority database, not a computer system.
+- VPP500/10, (×1): **to the Inbox** as Fujitsu VPP500/10 (heisenbug): Fujitsu VPP500 vector supercomputer family (1992) with a 10-PE configuration.
+- VPP500/16, (×1): **to the Inbox** as Fujitsu VPP500/16 (heisenbug): Fujitsu VPP500 vector supercomputer family (1992) with a 16-PE configuration.
+- VPP500/28, (×1): **to the Inbox** as Fujitsu VPP500/28 (heisenbug): Fujitsu VPP500 vector supercomputer family (1992) with a 28-PE configuration.
+- VPP500/30, (×1): **to the Inbox** as Fujitsu VPP500/30 (heisenbug): Fujitsu VPP500 vector supercomputer family (1992) with a 30-PE configuration.
+- VPP500/42, (×1): **to the Inbox** as Fujitsu VPP500/42 (heisenbug): Fujitsu VPP500 vector supercomputer family (1992) with a 42-PE configuration.
+- VPP500/7, (×1): **to the Inbox** as Fujitsu VPP500/7 (heisenbug): Fujitsu VPP500 vector supercomputer family (1992) with a 7-PE configuration.
+- VPP500/80, (×1): **to the Inbox** as Fujitsu VPP500/80 (heisenbug): Fujitsu VPP500 vector supercomputer family (1992) with an 80-PE configuration.
+- Very Large Scale Integration (×1): not an answer: A chip-design term (VLSI), not a named supercomputer.
+- Videos (×1): not an answer: Generic word for media, not a computer system.
+- Visual Workstation (×1): not an answer: SGI workstation line, not a high-performance computer system.
+- Wavefront Technologies (×1): not an answer: A 3D graphics software company, not a computer system.
+- Windows HPC Server 2008 (×1): not an answer: Operating system software released in 2008, not a pre-2000 system.
+- XFS (×1): not an answer: A filesystem, not a supercomputer.
+- XIO (×1): not an answer: An I/O subsystem/bus component, not a supercomputer.
+- XP (×1): not an answer: Ambiguous abbreviation (e.g. Windows XP), not a supercomputer.
+- XP/S-MP 14, (×1): **to the Inbox** as Intel Paragon XP/S-MP 14 (heisenbug): Intel Paragon XP/S-MP multiprocessor supercomputer family (1990s) with a 14-node configuration.
+- XP/S-MP 150, (×1): **to the Inbox** as Intel Paragon XP/S-MP 150 (heisenbug): Intel Paragon XP/S-MP multiprocessor supercomputer family (1990s) with a 150-node configuration.
+- XP/S-MP 41, (×1): **to the Inbox** as Intel Paragon XP/S-MP 41 (heisenbug): Intel Paragon XP/S-MP multiprocessor supercomputer family (1990s) with a 41-node configuration.
+- XP/S140, (×1): **to the Inbox** as Intel Paragon XP/S 140 (heisenbug): Intel Paragon XP/S supercomputer (1990s) in its 140-node configuration.
+- XP/S25, (×1): **to the Inbox** as Intel Paragon XP/S 25 (heisenbug): Intel Paragon XP/S supercomputer (1990s) in its 25-node configuration.
+- XP/S30, (×1): **to the Inbox** as Intel Paragon XP/S 30 (heisenbug): Intel Paragon XP/S supercomputer (1990s) in its 30-node configuration.
+- XP/S35, (×1): **to the Inbox** as Intel Paragon XP/S 35 (heisenbug): Intel Paragon XP/S supercomputer (1990s) in its 35-node configuration.
+- Y-MP C916/161024, (×1): **to the Inbox** as Cray Y-MP C916/1024 (heisenbug): Cray Y-MP C90 series model with 16 processors and 1024 MW memory (1990s).
+- Y-MP C916/16256, (×1): **to the Inbox** as Cray Y-MP C916/256 (heisenbug): Cray Y-MP C90 series model with 16 processors and 256 MW memory (1990s).
+- Y-MP C916/16512, (×1): **to the Inbox** as Cray Y-MP C916/512 (heisenbug): Cray Y-MP C90 series model with 16 processors and 512 MW memory (1990s).
+- ZIB/Konrad Zuse-Zentrum fuer Informationstechnik (×1): not an answer: This is a research institute, not a named supercomputer system.
+- Zuse Institute Berlin (×1): not an answer: This is a research institute, not a named supercomputer system.
+- adding missing items (×1): not an answer: This is page text, not a supercomputer.
+- bankruptcy (×1): not an answer: This is not a supercomputer.
+- blade server (×1): not an answer: This is a generic server form factor, not a named system.
+- central processing units (×1): not an answer: This is a generic component, not a named system.
+- complete list (×1): not an answer: This is page text, not a supercomputer.
+- computer bus (×1): not an answer: This is a generic hardware component, not a named system.
+- computers (×1): not an answer: This is a generic category, not a named system.
+- digital hardware (×1): not an answer: This is a generic category, not a named system.
+- file server (×1): not an answer: This is a generic server role, not a named system.
+- gallium arsenide (×1): not an answer: This is a semiconductor material, not a computer system.
+- hpe .com /us /en /compute /hpc /cray .html (×1): not an answer: This is a URL fragment, not a supercomputer.
+- incomplete (×1): not an answer: This is page text, not a supercomputer.
+- mainframes (×1): not an answer: This is a generic category, not a named system.
+- manycore processors (×1): not an answer: This is a generic processor design, not a named system.
+- massively parallel (×1): not an answer: This is an architecture term, not a named system.
+- minisupercomputers (×1): not an answer: This is a generic category, not a named system.
+- neckties (×1): not an answer: This is not a computer.
+- oil exploration (×1): not an answer: This is an application area, not a computer system.
+- petaflops (×1): not an answer: This is a performance unit, not a system.
+- semiconductors (×1): not an answer: This is a generic category of materials, not a system.
+- supercomputer (×1): not an answer: This is the generic term, not a named system.
+- supercomputers (×1): not an answer: This is the generic term, not a named system.
+- symmetric multiprocessing (×1): not an answer: This is an architecture technique, not a named system.
+- training (×1): not an answer: A generic word for learning or practice, not a named high-performance computer system.
+- vector processor (×1): not an answer: A general class of processor architecture, not a named supercomputer system.
+- x86-64 (×1): not an answer: An instruction set architecture, not a named supercomputer system.

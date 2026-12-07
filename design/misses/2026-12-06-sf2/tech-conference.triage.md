@@ -1,0 +1,417 @@
+# Missed-guess triage: tech-conference.md (2026-12-06)
+
+## tech-conference · Name a tech conference or trade show
+
+- 0SecCon (×1): **to the Inbox** as SECCON (race): Likely a misspelling of SECCON, a recurring Japanese security conference and CTF.
+- ACM (×1): not an answer: Refers to the Association for Computing Machinery, an organization rather than a conference series.
+- ACM International Conference on Design of Communication (×1): **to the Inbox** as ACM International Conference on Design of Communication (heisenbug): A real recurring ACM SIGDOC conference series.
+- ACM SIGCOMM Conference (×1): **to the Inbox** as ACM SIGCOMM Conference (race): A real, long-running networking conference series.
+- ACM SIGIR Conference (×1): **to the Inbox** as ACM SIGIR Conference (race): A real, recurring information retrieval conference series.
+- ACM SIGMOD Conference (×1): **to the Inbox** as ACM SIGMOD Conference (race): A real, recurring database conference series.
+- ALGO (×1): **to the Inbox** as ALGO (race): A real recurring European algorithms congress that bundles several conferences.
+- ALGO Conference (×1): the model's name 'ALGO' is **in the Inbox only: still rejected in play**: Same real recurring ALGO algorithms congress, written with a suffix.
+- ASWEC (×1): **to the Inbox** as ASWEC (heisenbug): The Australian Software Engineering Conference, a real recurring series.
+- Advanced persistent threat (×1): not an answer: A type of cyberattack, not a conference.
+- Adware (×1): not an answer: A category of software, not a conference.
+- Albany (×1): not an answer: A city, not a conference.
+- Algorithms and Data Structures Symposium (×1): **to the Inbox** as Algorithms and Data Structures Symposium (heisenbug): The real recurring WADS symposium series.
+- Amrita Vishwa Vidyapeetham (×1): not an answer: A university, not a conference.
+- Anomaly detection (×1): not an answer: A technique, not a conference.
+- Antivirus software (×1): not an answer: A category of software, not a conference.
+- Apple Inc. conferences (×1): not an answer: A generic category rather than a single named conference series.
+- Application security (×1): not an answer: A discipline, not a conference.
+- Application security Secure coding (×1): not an answer: A discipline, not a conference.
+- Arbitrary code execution (×1): not an answer: A vulnerability class, not a conference.
+- Arizona (×1): not an answer: A U.S. state, not a conference.
+- Artificial Intelligence (×1): not an answer: A field of study, not a conference.
+- Association for Computing Machinery (×1): not an answer: An organization, not a conference.
+- Authentication (×1): not an answer: A security concept, not a conference.
+- Authorization (×1): not an answer: A security concept, not a conference.
+- Automotive security (×1): not an answer: A generic topic, not a named conference series.
+- Backdoors (×1): not an answer: A security concept, not a conference.
+- Belgium (×1): not an answer: A country, not a conference.
+- Beyond HOPE (×1): **to the Inbox** as Beyond HOPE (heisenbug): A named hacker conference held in the HOPE tradition, though it is obscure and ran only a few times.
+- Black Hills (×1): not an answer: A place name and a security company, not a conference series.
+- Blackhoodie (×1): not an answer: Unsure whether this is a recognised named conference, so not accepted.
+- BlueHat (×1): **to the Inbox** as BlueHat (leak): Microsoft's recurring security conference series.
+- Bombs Fork (×1): not an answer: Not a conference; it reads as a joke or unrelated term.
+- Bordeaux (×1): not an answer: A city, not a conference.
+- Botnets (×1): not an answer: A type of malware network, not a conference.
+- Browser Helper Objects (×1): not an answer: An IE extension mechanism, not a conference.
+- Brucon (×1): **to the Inbox** as BruCON (race): A recurring Belgian security conference series.
+- Brussels (×1): not an answer: A city, not a conference.
+- CC (×1): not an answer: Too ambiguous; not a named conference on its own.
+- CC International Conference on Compiler Construction (×1): **to the Inbox** as CC (heisenbug): The recurring Compiler Construction conference series, usually held alongside ETAPS.
+- CCSC (×1): **to the Inbox** as CCSC (heisenbug): The Consortium for Computing Sciences in Colleges runs recurring regional conferences under this name.
+- CTF (×1): not an answer: A hacking competition format, not a conference series.
+- CactusCon (×1): **to the Inbox** as CactusCon (heisenbug): A recurring Arizona security conference.
+- CarolinaCon (×1): **to the Inbox** as CarolinaCon (heisenbug): A recurring North Carolina security conference.
+- Chaos Computer Club (×1): not an answer: A hacker club, not a conference; its congress is the conference.
+- Chicago (×1): not an answer: A city, not a conference.
+- Cleveland (×1): not an answer: A city, not a conference.
+- Cloud computing security (×1): not an answer: A generic topic, not a named conference series.
+- Code injection (×1): not an answer: A vulnerability class, not a conference.
+- Combinatorial Optimization (×1): not an answer: A research topic; no single named recurring conference series is meant.
+- Computational Intelligence (×1): not an answer: A research field, not a named conference series.
+- Computer Space forum (×1): not an answer: A forum or website, not a conference series.
+- Computer access control (×1): not an answer: A security topic, not a conference.
+- Computer architecture conferences (×1): not an answer: A generic category, not a named conference.
+- Computer conference stubs (×1): not an answer: Not a named conference; refers to Wikipedia stub articles.
+- Computer conferences (×1): not an answer: A generic category, not a named conference.
+- Computer fraud (×1): not an answer: A crime type, not a conference.
+- Computer graphics conferences (×1): not an answer: A generic category, not a named conference.
+- Computer science conferences (×1): not an answer: A generic category, not a named conference.
+- Computer security (×1): not an answer: A field of study, not a conference.
+- Computer security conference (×1): not an answer: A generic description, not a named conference series.
+- Computer security conferences (×1): not an answer: A generic category, not a named conference series.
+- Computer security software (×1): not an answer: Software, not a conference.
+- Computer security software Antivirus software (×1): not an answer: Software, not a conference.
+- Computer-related events (×1): not an answer: A generic category, not a named conference.
+- Computers (×1): not an answer: Too generic; not a conference.
+- Conference acronym index (×1): not an answer: A reference list, not a conference.
+- Conference on Knowledge Discovery and Data Mining (×1): the model's name 'KDD' is already in the bank: ACM SIGKDD's long-running, recurring data mining conference series.
+- Conference on Principles of Security and Trust (×1): **to the Inbox** as POST (heisenbug): A recurring security conference series affiliated with ETAPS.
+- Conference on Programming Language Design and Implementation (×1): the model's name 'PLDI' is already in the bank: ACM SIGPLAN's recurring programming languages conference series.
+- Conference on Web and Internet Economics (×1): **to the Inbox** as WINE (heisenbug): A recurring conference series on economics of the web and internet.
+- Congress on Evolutionary Computation (×1): the model's name 'CEC' is already in the bank: IEEE's recurring Congress on Evolutionary Computation series.
+- Conquest of the Desert (×1): not an answer: A historical event or game, not a conference.
+- Consortium for Computing Sciences in Colleges (×1): not an answer: An organization that runs conferences, not a named conference series itself.
+- Copy protection (×1): not an answer: A technique, not a conference.
+- Crimeware (×1): not an answer: A category of malware, not a named conference or trade show.
+- Cross-site leaks (×1): not an answer: A web security vulnerability class, not a conference.
+- Cross-site scripting (×1): not an answer: A web security vulnerability, not a conference.
+- Cryptography (×1): not an answer: A field of study, not a conference.
+- Cryptojacking (×1): not an answer: A type of attack, not a conference.
+- Cyber Security (×1): not an answer: A generic field name, not a named conference.
+- Cybercrime (×1): not an answer: A category of crime, not a conference.
+- Cybercrime Cybersex trafficking (×1): not an answer: A crime category, not a conference.
+- Cybergeddon (×1): not an answer: A term for a catastrophic cyber event, not a conference.
+- Cybersecurity (×1): not an answer: A generic field name, not a named conference.
+- Cybersecurity domains (×1): not an answer: A generic phrase, not a conference.
+- Cybersex trafficking (×1): not an answer: A crime, not a conference.
+- Cyberterrorism (×1): not an answer: A category of threat, not a conference.
+- Cyberwarfare (×1): not an answer: A category of conflict, not a conference.
+- CypherCon (×1): **to the Inbox** as CypherCon (leak): A real, recurring security conference series.
+- DBLP database with conferences and workshops (×1): not an answer: A bibliography database, not a conference.
+- DEVSEC Conf (×1): **to the Inbox** as DevSecCon (race): DevSecCon is a real, named DevSecOps conference series.
+- DOM clobbering (×1): not an answer: A web attack technique, not a conference.
+- Data breach (×1): not an answer: A security incident type, not a conference.
+- Data masking (×1): not an answer: A data protection technique, not a conference.
+- Data scraping (×1): not an answer: A technique, not a conference.
+- Data security (×1): not an answer: A generic field name, not a conference.
+- Data storage conferences (×1): not an answer: A generic phrase, not a named conference series.
+- Data-centric security (×1): not an answer: A security approach, not a conference.
+- Deadwood (×1): not an answer: A TV series and place name, not a conference.
+- DeepSec (×1): **to the Inbox** as DeepSec (race): DeepSec is a recurring Vienna security conference that is known mainly to security specialists.
+- DefCon Black Badge (×1): not an answer: Black Badge is a DEF CON competition award, not a separate conference series.
+- Defenses (×1): not an answer: This is a generic word, not a named conference.
+- Denial-of-service attack (×1): not an answer: This is an attack type, not a conference.
+- Department of Defense Cyber Crime Conference (×1): **to the Inbox** as DoD Cyber Crime Conference (race): The DoD Cyber Crime Conference is a recurring, named event run by the DoD Cyber Crime Center, though few players would know it.
+- Design (×1): not an answer: This is a generic word, not a named conference.
+- DevOps (×1): not an answer: DevOps is a practice or culture; the conference series is DevOpsDays, which is not what was typed.
+- Diana Initiative (×1): **to the Inbox** as Diana Initiative (heisenbug): The Diana Initiative was a recurring conference for women in security and technology.
+- Digital Overdose Con (×1): not an answer: I am unsure this is a real named conference series.
+- Digital forensics (×1): not an answer: This is a discipline, not a conference.
+- Digital rights management (×1): not an answer: This is a technology category, not a conference.
+- Drive-by download (×1): not an answer: This is a malware delivery method, not a conference.
+- EC-Council (×1): not an answer: EC-Council is a certification body; it is not a named conference series.
+- ECCB (×1): not an answer: ECCB usually means the European Conference on Computational Biology, a biology venue rather than a computing conference.
+- ECSS (×1): **to the Inbox** as European Computer Science Summit (heisenbug): ECSS is the recurring European Computer Science Summit run by Informatics Europe.
+- ER (×1): not an answer: This is an abbreviation with no conference meaning here.
+- Eavesdropping (×1): not an answer: This is an attack type, not a conference.
+- Electronic warfare (×1): not an answer: This is a military discipline, not a conference.
+- Email fraud (×1): not an answer: This is a type of crime, not a conference.
+- Email spoofing (×1): not an answer: This is an attack technique, not a conference.
+- Encryption (×1): not an answer: This is a technology, not a conference.
+- Energy-related events (×1): not an answer: This is a generic phrase, not a named conference.
+- Europe (×1): not an answer: This is a continent, not a conference.
+- European Chapter on Combinatorial Optimization (×1): **to the Inbox** as European Chapter on Combinatorial Optimization (heisenbug): ECCO is a recurring European conference series on combinatorial optimization, a field close to computer science.
+- European Computer Science Summit (×1): already added to the Inbox earlier in this run: The European Computer Science Summit is a recurring event run by Informatics Europe.
+- European Conference on Computational Biology (×1): **to the Inbox** as European Conference on Computational Biology (leak): ECCB is a recurring, named computational biology conference series held annually in Europe.
+- EvoStar or Evo* (×1): the model's name 'EvoStar' is already in the bank: EvoStar is a recurring umbrella of evolutionary computation conferences, including EuroGP and EvoCOP.
+- Evolutionary Computation (×1): not an answer: This names a research field and a journal, not a recurring conference.
+- Evolutionary computation (×1): not an answer: This names a research field and a journal, not a recurring conference.
+- Exploits (×1): not an answer: An exploit is a security technique, not a conference.
+- Extended (×1): not an answer: This is not a named conference.
+- FLoC (×1): not an answer: FLoC was a Chrome advertising proposal, not a conference.
+- FTP (×1): not an answer: FTP is a network protocol, not a conference.
+- Fast Software Encryption Workshop (×1): **to the Inbox** as Fast Software Encryption Workshop (race): FSE is a recurring IACR cryptography workshop series on symmetric-key cryptography.
+- Firewall (×1): not an answer: A firewall is a security device or software, not a conference.
+- Florida (×1): not an answer: Florida is a US state, not a conference.
+- Fork (×1): not an answer: A fork is a version-control or process concept, not a conference.
+- France (×1): not an answer: France is a country, not a conference.
+- Fraudulent dialers (×1): not an answer: Fraudulent dialers are a type of malware, not a conference.
+- Free-software conferences (×1): not an answer: This is a generic category, not a single named conference series.
+- Fri3d (×1): **to the Inbox** as Fri3d Camp (heisenbug): Fri3d Camp is a recurring Belgian hacker camp and electronics festival.
+- GD (×1): not an answer: GD is a graphics library, and the common conference abbreviation is GDC, not GD.
+- GI (×1): not an answer: GI is ambiguous and I am unsure which named conference, if any, is meant.
+- Galactic Hacker Party (×1): **to the Inbox** as Galactic Hacker Party (race): The Galactic Hacker Party was a Dutch hacker conference series, held in 1989 and 1997.
+- Games (×1): not an answer: This is a generic term, not a named conference.
+- Genetic Programming (×1): not an answer: Genetic programming is a research field, not a conference.
+- Germany (×1): not an answer: Germany is a country, not a conference.
+- Ghent (×1): not an answer: Ghent is a city, not a conference.
+- Glenn Greenwald (×1): not an answer: Glenn Greenwald is a journalist, not a conference.
+- Global Communications Conference (×1): **to the Inbox** as IEEE Global Communications Conference (GLOBECOM) (leak): GLOBECOM is a recurring, named IEEE telecommunications conference.
+- Governance (×1): not an answer: A management concept, not a conference.
+- Grand Rapids (×1): not an answer: A city, not a conference.
+- GreHack.fr (×1): **to the Inbox** as GreHack (race): GreHack is a recurring French security conference held in Grenoble since 2013.
+- Grenoble (×1): not an answer: A city, not a conference.
+- GrrCon (×1): **to the Inbox** as GrrCon (race): GrrCon is a recurring security conference in Grand Rapids, Michigan.
+- HAL2001 (×1): not an answer: Names a single 2001 edition rather than the recurring series, which the rules exclude.
+- HITBSecConf / Hack In The Box (×1): the model's name 'Hack In The Box' is **in the Inbox only: still rejected in play**: Hack In The Box (HITB) is a recurring security conference series held in several cities.
+- HOU.SEC.CON (×1): **to the Inbox** as HOU.SEC.CON (heisenbug): HOU.SEC.CON is a recurring Houston security conference.
+- HackMiami (×1): **to the Inbox** as HackMiami (race): HackMiami is a recurring hacker conference in Miami.
+- Hacker Convention Comparison (×1): not an answer: A comparison topic, not a named conference.
+- Hacker camps (×1): not an answer: A generic category of events, not a single named series.
+- Hackers 2 Hackers Conference (×1): **to the Inbox** as Hackers 2 Hackers Conference (race): Hackers 2 Hackers (H2HC) is a Brazilian security conference series, current or defunct.
+- Hackers Day (×1): not an answer: No recognised recurring computing conference by this name.
+- Hackers Idol (×1): not an answer: No recognised recurring computing conference by this name.
+- Hackers Next Door (×1): not an answer: No recognised recurring computing conference by this name.
+- Hackers Teaching Hackers (×1): not an answer: No recognised recurring computing conference by this name.
+- Hackers at Large (×1): **to the Inbox** as Hackers at Large (race): Hackers at Large (HAL) is a recurring Dutch hacker conference series.
+- Hackfest.ca (×1): **to the Inbox** as Hackfest (heisenbug): Hackfest is a recurring security conference in Quebec.
+- HackinParis (×1): **to the Inbox** as Hack In Paris (race): Hack In Paris is a recurring security conference in Paris.
+- Hacking In Progress (×1): not an answer: Not a recognised recurring computing conference I can confirm.
+- Hacking at the End of the Universe (×1): not an answer: Not a recognised recurring computing conference I can confirm.
+- Hacking in Progress (×1): not an answer: Not a recognised recurring computing conference I can confirm.
+- Hackito Ergo Sum (×1): **to the Inbox** as Hackito Ergo Sum (race): Hackito Ergo Sum is a recurring French security conference held in Paris.
+- Hacktivism (×1): not an answer: A movement or practice, not a conference.
+- Hardware Trojans (×1): not an answer: A hardware security concept, not a conference.
+- Hardware backdoors (×1): not an answer: A security concept, not a conference.
+- Heidelberg (×1): not an answer: A German city, not a named computing conference.
+- High Performance Computing (×1): not an answer: A general field, not a named conference series.
+- History sniffing (×1): not an answer: A browser attack technique, not a conference.
+- Host-based intrusion detection system (×1): not an answer: A security product category, not a conference.
+- ICISSP (×1): **to the Inbox** as ICISSP (race): International Conference on Information Systems Security and Privacy, a recurring named conference, though few players would know it.
+- IDSECCONF (×1): not an answer: Unsure whether this is a real recurring conference series.
+- IEEE Conference on Computer Vision and Pattern Recognition (×1): the model's name 'CVPR' is already in the bank: The IEEE Conference on Computer Vision and Pattern Recognition, a recurring named conference usually called CVPR.
+- IEEE Signal Processing Society (×1): not an answer: A professional society, not a conference.
+- INFOWARCON (×1): **to the Inbox** as INFOWARCON (heisenbug): A real, named information warfare conference series, known only to a small specialist audience.
+- IP EXPO Europe (×1): **to the Inbox** as IP EXPO Europe (heisenbug): A recurring London trade show for IT and telecoms, rarely thought of by general players.
+- ISCAS (×1): **to the Inbox** as ISCAS (heisenbug): The IEEE International Symposium on Circuits and Systems, a recurring named conference known mainly to specialists.
+- IT Leader Forum (×1): not an answer: Unsure whether this is a specific recurring conference series.
+- Identity and access management (×1): not an answer: A security discipline, not a conference.
+- India (×1): not an answer: A country, not a conference.
+- Indianapolis (×1): not an answer: A city, not a conference.
+- IndoCrypt (×1): **to the Inbox** as IndoCrypt (heisenbug): INDOCRYPT, a recurring cryptology conference held in India, known only to specialists.
+- InfoSec conferences (×1): not an answer: A generic plural, not a single named conference series.
+- Information risk management (×1): not an answer: A management discipline, not a conference.
+- Information security (×1): not an answer: A field of practice, not a conference.
+- Information security management (×1): not an answer: A management discipline, not a conference.
+- Information security management Information risk management (×1): not an answer: A run-together phrase of two concepts, not a conference.
+- Information warfare (×1): not an answer: A concept, not a conference.
+- Infostealer (×1): not an answer: A type of malware, not a conference.
+- Insecure direct object reference (×1): not an answer: A vulnerability class, not a conference.
+- International Conference on Big Data and Smart Computing (×1): **to the Inbox** as BigComp (heisenbug): IEEE's BigComp is a real, recurring conference series known by this name and acronym.
+- International Conference on Computer Graphics and Vision (×1): the model's name 'GraphiCon' is already in the bank: GraphiCon is a real, recurring conference series whose full name is this.
+- International Conference on Conceptual Modeling (×1): **to the Inbox** as ER (International Conference on Conceptual Modeling) (race): The ER conference is a real, recurring series on conceptual modeling.
+- International Conference on Cryptology in India (×1): the model's name 'Indocrypt' is **in the Inbox only: still rejected in play**: Indocrypt is a real, recurring cryptology conference series held in India.
+- International Conference on Developments in Language Theory (×1): **to the Inbox** as DLT (heisenbug): DLT is a real, recurring theoretical computer science conference series.
+- International Conference on Multimedia (×1): the model's name 'ACM Multimedia' is already in the bank: ACM Multimedia (ACM MM) is a real, long-running multimedia conference series.
+- International Conference on Parallel and Distributed Systems (×1): **to the Inbox** as ICPADS (heisenbug): ICPADS is a real, recurring IEEE conference series on parallel and distributed systems.
+- International Conference on Reachability Problems (×1): **to the Inbox** as RP (heisenbug): The RP conference is a real, recurring series on reachability problems in computing.
+- International Cybersecurity Challenge (×1): not an answer: It is a competition rather than a conference, expo, or trade show, and I am unsure of its status.
+- International Symposium on Circuits and Systems (×1): the model's name 'ISCAS' is **in the Inbox only: still rejected in play**: ISCAS is a real, recurring IEEE symposium series on circuits and systems.
+- Internet of Things (×1): not an answer: It is a technology concept, not a named conference series.
+- Internet security (×1): not an answer: It is a topic, not a named conference or trade show.
+- Intrusion detection system (×1): not an answer: It is a type of security system, not a conference.
+- IoT (×1): not an answer: It is an abbreviation for a technology concept, not a named conference series.
+- Kerala (×1): not an answer: It is an Indian state, not a computing conference.
+- Kernelcon (×1): **to the Inbox** as KernelCon (race): KernelCon is a real, named security conference.
+- Keystroke loggers (×1): not an answer: It is a type of software or hardware, not a conference.
+- Kiwicon (×1): **to the Inbox** as Kiwicon (race): Kiwicon was a real, named New Zealand security conference series, now defunct.
+- LNCS (×1): not an answer: Lecture Notes in Computer Science is a publication series, not a conference.
+- Las Vegas (×1): not an answer: It is a city, not a named conference series.
+- LayerOne (×1): **to the Inbox** as LayerOne (race): LayerOne is a real, named security conference held in Los Angeles.
+- LeHack (×1): **to the Inbox** as LeHack (race): LeHack is a real, recurring hacker conference held in Paris.
+- Linux conferences (×1): not an answer: It is a generic category, not a single named conference series.
+- List of computer science conference acronyms (×1): not an answer: It is a reference list, not a conference.
+- List of computer science conferences (×1): not an answer: It is a reference list, not a conference.
+- List of computer science conferences ranked by h-index (×1): not an answer: A ranking list, not a single named conference series.
+- List of computer science journals (×1): not an answer: A list of journals, not a conference or trade show.
+- List of distributed computing conferences (×1): not an answer: A generic list heading, not a named conference series.
+- List of french non-commercial IT sycurity event in 2019 (×1): not an answer: A descriptive list of events for one year, not a named recurring series.
+- Logic (×1): not an answer: A general field of study, not a conference.
+- Logic for Programming (×1): not an answer: Incomplete name; probably refers to LPAR, but not clearly a named series as typed.
+- Los Angeles CA (×1): not an answer: A city, not a conference.
+- Lucerne (×1): not an answer: A city, not a conference.
+- Lucknow (×1): not an answer: A city, not a conference.
+- Luxembourg (×1): not an answer: A country, not a conference.
+- MECO (×1): **to the Inbox** as MECO (heisenbug): Acronym for the Mediterranean Conference on Embedded Computing, a recurring IEEE conference series.
+- MENA ICT Forum (×1): **to the Inbox** as MENA ICT Forum (heisenbug): A recurring regional ICT trade forum for the Middle East and North Africa.
+- MM (×1): the model's name 'ACM Multimedia' is already in the bank: Abbreviated ACM MM, a long-running ACM conference series on multimedia computing.
+- Madrid (×1): not an answer: A city, not a conference.
+- Malware (×1): not an answer: A type of software, not a conference.
+- Malware analysis and reverse engineering (×1): not an answer: A subject area, not a named conference series.
+- Mediterranean Conference on Embedded Computing (×1): **to the Inbox** as Mediterranean Conference on Embedded Computing (heisenbug): The full name of the MECO conference series.
+- Miami (×1): not an answer: A city, not a conference.
+- Miami Beach (×1): not an answer: A city, not a conference.
+- Microsoft (×1): not an answer: A company, not a named conference series.
+- Microsoft conferences (×1): not an answer: A generic plural, not a named conference series.
+- Milwaukee (×1): not an answer: A city, not a conference.
+- Misuse case (×1): not an answer: A security modelling term, not a conference.
+- Mobile security (×1): not an answer: A subject area, not a named conference series.
+- Montreal (×1): not an answer: A city, not a conference.
+- Moscow (×1): not an answer: A city, not a conference or trade show.
+- Multi-factor authentication (×1): not an answer: A security concept, not a conference.
+- Nashville (×1): not an answer: A city, not a conference or trade show.
+- Network security (×1): not an answer: A security field, not a conference.
+- Nevada (×1): not an answer: A US state, not a conference.
+- New York (×1): not an answer: A place, not a conference.
+- New York City (×1): not an answer: A place, not a conference.
+- North Carolina (×1): not an answer: A US state, not a conference.
+- NorthSec (×1): **to the Inbox** as NorthSec (leak): A recurring Montreal security conference with a named series.
+- Notacon (×1): **to the Inbox** as Notacon (race): A recurring hacker conference held in Cleveland since 2003.
+- Nuit Du Hack (×1): **to the Inbox** as Nuit du Hack (race): A recurring security conference held in Paris.
+- OT/ICS security (×1): not an answer: A security field, not a conference.
+- Ohio (×1): not an answer: A US state, not a conference.
+- Omaha (×1): not an answer: A city, not a conference or trade show.
+- Open Angel Forum (×1): not an answer: Unsure it is a computing conference series.
+- Open Source Day (×1): not an answer: Unsure it is a recurring named computing conference series.
+- Open Web Application Security Project (×1): not an answer: Named for an organization (OWASP), not a conference series.
+- Outline of computer science (×1): not an answer: A Wikipedia article title, not a conference.
+- POST (×1): not an answer: Not a recognised computing conference series.
+- Paris (×1): not an answer: A city, not a conference or trade show.
+- Payload (×1): not an answer: Unsure it is a recognised recurring computing conference.
+- Penetration testing (×1): not an answer: A security practice, not a conference.
+- Philippines (×1): not an answer: A country, not a conference.
+- Phishing (×1): not an answer: An attack type, not a conference.
+- Phishing Voice (×1): not an answer: An attack type, not a conference.
+- Polymorphic engine (×1): not an answer: A malware technique, not a conference.
+- Privilege escalation (×1): not an answer: A security attack class, not a conference.
+- Providence (×1): not an answer: A city in Rhode Island, not a conference.
+- Pwn2Own (×1): not an answer: A hacking competition, not a conference, expo or trade show.
+- Quadrennial Dutch hacker convention (×1): the model's name 'Hacking at Random' is already in the bank: HAR is the Netherlands' quadrennial hacker convention, a named recurring event.
+- Quebec (×1): not an answer: A Canadian province, not a conference.
+- ROOTCON (×1): **to the Inbox** as ROOTCON (race): A recurring named Philippine security conference.
+- RP (×1): not an answer: No known computing conference by this name.
+- RSA Security Conference (×1): the model's name 'RSA Conference' is already in the bank: A long-running, named annual security conference, formerly RSA Security Conference.
+- Ransomware (×1): not an answer: A type of malware, not a conference.
+- Related security topics (×1): not an answer: A generic phrase, not a named event.
+- Remote access trojans (×1): not an answer: A type of malware, not a conference.
+- Rennes (×1): not an answer: A French city, not a conference.
+- Research Triangle (×1): not an answer: A North Carolina region, not a conference.
+- Rhode Island (×1): not an answer: A US state, not a conference.
+- Rogue security software (×1): not an answer: A type of malware, not a conference.
+- Rootkits (×1): not an answer: A type of malware, not a conference.
+- RuhrSec (×1): **to the Inbox** as RuhrSec (race): A recurring named IT security conference held in Bochum, Germany.
+- RuleML (×1): not an answer: Primarily a rule-markup standard and initiative; the conference is better identified as RuleML Symposium.
+- RuleML Symposium (×1): **to the Inbox** as RuleML Symposium (heisenbug): A recurring named academic symposium on rule-based computing.
+- Runtime application self-protection (×1): not an answer: A security technique, not a conference.
+- Russia (×1): not an answer: A country, not a conference.
+- S4:SCADA Security Scientific Symposium (×1): **to the Inbox** as S4 (SCADA Security Scientific Symposium) (heisenbug): A recurring named symposium on industrial control system security, held in Miami Beach.
+- SHIFT Business Festival (×1): not an answer: Unsure it is a computing conference, so not accepted.
+- SIN ACM (×1): **to the Inbox** as SIN (ACM Symposium on Information, Computer and Communications Security) (heisenbug): SIN is a recurring ACM-affiliated security conference series, though its exact name is uncertain.
+- SOURCE Conference (×1): **to the Inbox** as SOURCE Conference (leak): SOURCE is a recurring security conference series (Boston, Barcelona, Dublin).
+- SQL injection (×1): not an answer: A type of vulnerability, not a conference.
+- SSTIC (×1): **to the Inbox** as SSTIC (race): Recurring French security conference (Symposium sur la sécurité des technologies de l'information et des communications).
+- SWAT and WADS (×1): **to the Inbox** as SWAT and WADS (heisenbug): Alternating recurring algorithms conferences (SWAT and WADS) that are named series.
+- SWAT and WADS conferences (×1): the model's name 'SWAT and WADS' is **in the Inbox only: still rejected in play**: Alternating recurring algorithms conferences (SWAT and WADS) that are named series.
+- SYSDREAM (×1): not an answer: Unable to confirm it as a recurring named conference.
+- Scandinavian Symposium and Workshops on Algorithm Theory (×1): **to the Inbox** as Scandinavian Symposium and Workshops on Algorithm Theory (heisenbug): Full name of the recurring SWAT algorithms conference.
+- Scareware (×1): not an answer: A type of malware, not a conference.
+- Scrubber Center (×1): not an answer: Not a known computing conference.
+- Secure by default (×1): not an answer: A design principle, not a conference.
+- Secure by design (×1): not an answer: A design principle, not a conference.
+- Secure by design Misuse case (×1): not an answer: A design concept, not a conference.
+- Secure coding (×1): not an answer: A practice, not a conference.
+- Security architecture and engineering (×1): not an answer: A discipline or certification domain, not a conference.
+- Security information and event management (×1): not an answer: A product category, not a conference.
+- Security operations (×1): not an answer: A function, not a conference.
+- Security-focused operating system (×1): not an answer: A category of software, not a conference.
+- Selected Areas in Cryptography (×1): **to the Inbox** as Selected Areas in Cryptography (race): Recurring cryptography conference series (SAC).
+- ShellCon (×1): **to the Inbox** as ShellCon (heisenbug): Recurring hacker conference held in Columbus, Ohio.
+- Shellcode (×1): not an answer: A piece of exploit payload code, not a conference.
+- Site isolation (×1): not an answer: A browser security technique, not a conference.
+- SkyDogCon (×1): **to the Inbox** as SkyDogCon (heisenbug): Recurring hacker conference held in Nashville, Tennessee.
+- Social engineering (×1): not an answer: An attack technique, not a conference.
+- Software Engineering for Adaptive and Self-Managing Systems (×1): **to the Inbox** as Software Engineering for Adaptive and Self-Managing Systems (heisenbug): Full name of the recurring SEAMS symposium series.
+- Software bugs (×1): not an answer: Defects in software, not a conference.
+- Software development events (×1): not an answer: A generic category phrase, not a named conference series.
+- Software obfuscation (×1): not an answer: A programming technique, not a conference.
+- South by South Lawn (×1): not an answer: A joke on SXSW, not a real event.
+- South by Southwest London (×1): **to the Inbox** as SXSW London (leak): A recurring named festival and conference series in London, run by the SXSW organisers.
+- Spain (×1): not an answer: A country, not a conference.
+- Spamming (×1): not an answer: Unsolicited bulk messaging, not a conference.
+- Special Interest Group (×1): not an answer: A generic term for a group type, not a named conference.
+- Special Interest Group on Management of Data (×1): the model's name 'SIGMOD' is already in the bank: The ACM SIGMOD conference is a recurring, named database research conference.
+- Springer (×1): not an answer: A publisher, not a conference.
+- Spyware (×1): not an answer: A type of malware, not a conference.
+- Swiss Cyber Storm (×1): **to the Inbox** as Swiss Cyber Storm (race): A recurring Swiss cybersecurity conference held annually since the mid-2010s.
+- Symposium on High Performance Interconnects (×1): **to the Inbox** as HOTI (heisenbug): The IEEE Symposium on High-Performance Interconnects is a recurring, named networking conference.
+- Symposium on Operating Systems Design and Implementation (×1): the model's name 'OSDI' is already in the bank: OSDI is a recurring, named USENIX systems conference.
+- TPHOLs (×1): **to the Inbox** as TPHOLs (heisenbug): Theorem Proving in Higher Order Logics is a recurring, named conference series.
+- TROOPERS IT Security Conference (×1): the model's name 'TROOPERS' is **in the Inbox only: still rejected in play**: TROOPERS is a recurring, named IT security conference held in Heidelberg.
+- Tech Learning Collective (×1): not an answer: I cannot confirm it as a known, named recurring conference.
+- Technical Symposium on Computer Science Education (×1): the model's name 'SIGCSE Technical Symposium on Computer Science Education' is already in the bank: SIGCSE is a recurring, named ACM computing education conference.
+- Technology conferences (×1): not an answer: A generic category, not a named conference series.
+- Technology conventions (×1): not an answer: A generic category, not a named conference series.
+- Tennessee (×1): not an answer: A US state, not a conference.
+- Text (×1): not an answer: A generic word, not a conference.
+- The Hackers Conference (×1): **to the Inbox** as The Hackers Conference (race): A defunct but named recurring series of hacker conferences held in the 1980s and 1990s.
+- Theoretical computer science § Conferences (×1): not an answer: A Wikipedia section reference, not a conference name.
+- This list may not reflect recent changes (×1): not an answer: A Wikipedia disclaimer, not a conference.
+- Threat intelligence (×1): not an answer: A security discipline, not a conference.
+- Threats (×1): not an answer: A generic security term, not a conference.
+- Time (×1): not an answer: Not a conference or trade show.
+- Trojan horses (×1): not an answer: A type of malware, not a conference.
+- USENIX (×1): not an answer: The name of an organisation that runs conferences, not a specific named conference series.
+- United States (×1): not an answer: A country, not a conference.
+- VIS (×1): the model's name 'IEEE VIS' is already in the bank: IEEE VIS is a long-running, named annual visualization conference.
+- Vancouver (×1): not an answer: A city, not a conference.
+- Varaždin (×1): not an answer: A city in Croatia, not a conference.
+- Video game conferences (×1): not an answer: A general category, not a named conference series.
+- Vienna (×1): not an answer: A city, not a conference.
+- Virus Bulletin (×1): **to the Inbox** as Virus Bulletin (race): Virus Bulletin runs a named, recurring anti-malware conference.
+- Viruses (×1): not an answer: Malware in general, not a conference.
+- Voice (×1): not an answer: Not a conference or trade show.
+- Vulnerability (×1): not an answer: A security concept, not a conference.
+- Vulnerability management (×1): not an answer: A security practice, not a conference.
+- WABI (×1): **to the Inbox** as WABI (heisenbug): WABI is a named, recurring algorithms workshop in bioinformatics.
+- WADS (×1): **to the Inbox** as WADS (heisenbug): WADS is a named, recurring algorithms and data structures symposium.
+- WAE (×1): **to the Inbox** as WAE (heisenbug): WAE is a named, recurring Workshop on Algorithm Engineering.
+- WAOA (×1): **to the Inbox** as WAOA (heisenbug): WAOA is a named, recurring workshop on approximation and online algorithms.
+- WDAG (×1): **to the Inbox** as WDAG (heisenbug): WDAG is the named distributed algorithms symposium, later renamed DISC.
+- WINE (×1): already added to the Inbox earlier in this run: WINE is a named, recurring conference on internet and network economics.
+- Washington (×1): not an answer: A place name, not a conference.
+- Web shells (×1): not an answer: A type of attack tool, not a conference.
+- Web-related conferences (×1): not an answer: A general category, not a named conference series.
+- Wellington (×1): not an answer: A city, not a conference.
+- Wiper (×1): not an answer: A malware/utility name, not a computing conference or trade show.
+- Wireless networks (×1): not an answer: A technology topic, not a named conference or trade show.
+- Workshop on Algorithms Engineering (×1): the model's name 'WAE' is **in the Inbox only: still rejected in play**: Workshop on Algorithm Engineering (WAE) was a real named workshop series held 1997-2001, later merged into ALENEX.
+- Workshop on Algorithms in Bioinformatics (×1): the model's name 'WABI' is **in the Inbox only: still rejected in play**: WABI is a real, recurring annual workshop series on algorithms in bioinformatics, running since 2001.
+- Workshop on Approximation and Online Algorithms (×1): the model's name 'WAOA' is **in the Inbox only: still rejected in play**: WAOA is a real, recurring annual workshop series on approximation and online algorithms, held since 2003.
+- Workshop on Cryptographic Hardware and Embedded Systems (×1): **to the Inbox** as CHES (race): CHES is a real, long-running annual conference series on cryptographic hardware and embedded systems.
+- Workshop on Distributed Algorithms on Graphs (×1): not an answer: Not a workshop I can confirm exists under this name; the known WDAG series is 'Workshop on Distributed Algorithms'.
+- Workshop on Logic (×1): not an answer: Too generic to identify a specific named recurring event; unsure.
+- World Quantum Day (×1): not an answer: An awareness day, not a recurring computing conference, expo or trade show.
+- World Wide Web (×1): the model's name 'The Web Conference' is already in the bank: The series long called the International World Wide Web Conference (WWW) is a real, recurring named conference.
+- Worms (×1): not an answer: A malware category or game name, not a conference or trade show.
+- Z User Meeting (×1): **to the Inbox** as ZUM (heisenbug): ZUM (Z User Meeting) is a real, recurring conference series for users of the Z formal specification notation.
+- ZUM (×1): already added to the Inbox earlier in this run: ZUM is the acronym of the real, recurring Z User Meeting conference series.
+- Zip (×1): not an answer: A file archive format, not a conference or trade show.
+- Zombie (×1): not an answer: A process state or malware term, not a conference or trade show.
+- algorithms (×1): not an answer: A generic topic, not a named conference or trade show.
+- automata theory (×1): not an answer: A research field, not a named conference or trade show.
+- bioinformatics (×1): not an answer: A research field, not a named conference or trade show.
+- compilers (×1): not an answer: A generic topic, not a named conference or trade show.
+- computability (×1): not an answer: A research field, not a named conference or trade show.
+- computer vision (×1): not an answer: A research field, not a named conference or trade show.
+- concurrent (×1): not an answer: An adjective, not a named conference or trade show.
+- data mining (×1): not an answer: A research field, not a named conference or trade show.
+- data structures (×1): not an answer: A generic topic, not a named conference or trade show.
+- databases (×1): not an answer: A generic topic, not a named conference or trade show.
+- distributed (×1): not an answer: A general adjective for systems, not a named conference or trade show.
+- formal methods (×1): not an answer: A field of study, not a named conference series.
+- grid computing (×1): not an answer: A computing paradigm, not a named conference or trade show.
+- image analysis (×1): not an answer: A research topic, not a named conference or trade show.
+- multimedia (×1): not an answer: A general media category; the bare word names no conference series.
+- storage systems (×1): not an answer: A research topic, not a named conference or trade show.
+- ubiquitous (×1): not an answer: An adjective, not a named conference or trade show.
+- user interfaces (×1): not an answer: A research topic; the guess names no specific conference series.
+- § Computer graphics (×1): not an answer: A field of study; SIGGRAPH is named, but this guess is not.
+- § Computer networking (×1): not an answer: A field of study, not a named conference or trade show.
+- § Computer vision (×1): not an answer: A field of study; CVPR is named, but this guess is not.
+- § Concurrent (×1): not an answer: An adjective, not a named conference series.
+- § High-performance computing (×1): not an answer: A field of study; Supercomputing (SC) is named, but this guess is not.

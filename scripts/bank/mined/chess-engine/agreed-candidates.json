@@ -1,42 +1,61 @@
 {
  "chess-engine": [
   {
-   "name": "Chesmac",
-   "aliases": [],
-   "judge": "heisenbug"
+   "name": "Deep Blue",
+   "aliases": [
+    "Deep Blue (chess computer)",
+    "Deep Blue (chess machine)"
+   ],
+   "judge": "off-by-one"
   },
   {
-   "name": "Chess (Dietrich Prinz)",
+   "name": "Belle",
    "aliases": [
-    "Prinz's program",
-    "Dietrich Prinz's chess program"
+    "Belle (chess machine)"
    ],
-   "judge": "heisenbug"
+   "judge": "leak"
+  },
+  {
+   "name": "Deep Thought",
+   "aliases": [
+    "Deep Thought (chess computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [
+    "Hydra (chess)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mephisto",
+   "aliases": [
+    "Mephisto (chess computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ChipTest",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Cray Blitz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ChessMachine",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "Sargon",
    "aliases": [
     "Sargon II",
-    "Sargon V"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Chessmaster",
-   "aliases": [
-    "Chessmaster 2000",
-    "Chessmaster 3000",
-    "Chessmaster 4000",
-    "Chessmaster 5000",
-    "Chessmaster 6000",
-    "Chessmaster 7000",
-    "Chessmaster 8000",
-    "Chessmaster 9000",
-    "Chessmaster 10th Edition",
-    "Fidelity Chessmaster 2100",
-    "The Chessmaster",
-    "Chessmaster 4000 Turbo",
-    "The Fidelity Chessmaster 2100"
+    "Sargon II (video game)"
    ],
    "judge": "leak"
   }

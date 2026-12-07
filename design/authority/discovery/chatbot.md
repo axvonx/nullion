@@ -1,0 +1,13 @@
+# Authority discovery: chatbot (Name a chatbot or AI assistant)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/List_of_chatbots: head 34/42, bank 40/61, 443 list items. Main Wikipedia list of notable chatbots. It has a table of classic bots (ELIZA, PARRY, Racter, Dr. Sbaitso, Mark V Shaney) and modern LLM chatbots, with develop
+  - new to the bank (examples): List of AI-assisted software development tools, List of large language models, List of artificial intelligence companies, OpenRouter, Generative AI chatbots Arena, List of chatbots, List of LLMs, Deaths linked to chatbots, Alice AI, Ernie, HKChat, GLM, Fountain of Wisdom, Lumo, MiniMax, Mistral, Muse Spark, Perplexity, Poe * Qwen, Seed
+- ★ candidate https://de.wikipedia.org/wiki/Liste_von_Chatbots: head 28/42, bank 30/61, 145 list items. German Wikipedia's separately maintained list of chatbots. It may include historical and regional bots missing from the English list.
+  - new to the bank (examples): ↑ Try Apertus, ↑ Zabaware, Chatbot, AliGenie, Apertus, Assistant, Braina, CarynAI, Celia, DeepSeek-V3/R1, Hunyuan, Inkling, Internxt AI, Jasper Chat, Kimi-K3, Kolibri, LLaMA, Mixtral 8x7B, Lenny, Luminous
+- ★ candidate https://en.wikipedia.org/wiki/Category:Chatbots: head 26/42, bank 38/61, 98 list items. Wikipedia category of chatbot articles, which can catch members missing from the list page (for example SmarterChild and other IM bots). This URL follows Wikipe
+  - new to the bank (examples): Chatbot, List of chatbots, Virtual assistant, Agent Ruby, AI therapist, AI-induced psychosis, Albert One, Arena.ai, Boyfriend Maker, Braina, BuddhaBot, Celia, Chatterbox Challenge, Deaths linked to chatbots, Echoborg, Ed, Flok, Fountain of Wisdom, Fred, Fred the Webmate
+- · https://en.wikipedia.org/wiki/Category:Virtual_assistants: head 19/42, bank 17/61, 62 list items. Wikipedia category of virtual and voice assistant products. This URL follows Wikipedia's standard naming and did not come up in search.
+- · https://en.wikipedia.org/wiki/Virtual_assistant: head 18/42, bank 15/61, 377 list items. Wikipedia article whose 'Comparison of notable assistants' table lists voice and virtual assistants such as Siri, Alexa, Google Assistant, Cortana and Bixby, wi
+- · https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia: head 9/42, bank 6/61, 41 list items. MediaWiki list of open-source and closed-source voice assistants, including Google Assistant, Cortana and Bixby. It is marked as incomplete.

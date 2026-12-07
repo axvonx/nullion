@@ -424,3 +424,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:53 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (69): Dish Network, Tele-Communications Inc., PAETEC, One Communications, InterCon Systems Corporation, IBAHN, Fibernet Corp., ZAP Sherbrooke, Digitel Wireless, NDO, Trunk Networks, X-Stream Network, Vicnet, Tata Communications, Suddenlink, BellSouth, Breezeline, Ziply Fiber, Metronet, Ting Internet, Hotwire Communications, GoNetspeed, Nextlink Internet, Rise Broadband, Bluepeak, MSN, Blueyonder, MindSpring, Concentric Network, Metricom, Madasafish, Tiscali, NTT, Telus, Optus, iiNet, Telefónica, KPN, China Telecom, Singtel, Shaw Communications, Gigaclear, Community Fibre, Kabel Deutschland, Fastweb, Rostelecom, SK Broadband, StarHub, Ziggo, Proximus, Skymesh, Xplornet, Google Fi, US Cellular, Cricket Wireless, O2, Three, Digicel, TracFone, NTT Docomo, Safaricom, Nextel, Visible, Telcel, Lightpath, Integra Telecom, XO Communications, tw telecom, Cbeyond.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/isp.md: 0.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).

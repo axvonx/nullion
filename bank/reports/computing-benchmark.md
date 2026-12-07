@@ -274,3 +274,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): MemTest86+ -> MemTest86.
 - Rejected to design/inbox-rejected/computing-benchmark.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): ILSVRC.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computing-benchmark.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:04 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (76): AI-Benchmark, Artillery, BRL-CAD, BlazeMeter, COSBench, CacheBench, cassandra-stress, CoreMark-PRO, curl-loader, DEISA Benchmark Suite, DeepSparse Benchmark, FinanceBench, Gosbench, HPC Challenge RandomAccess, Ioblazer, Large Text Compression Benchmark, LoadNinja, LoadRunner, LoadView, MTEB, Mixbench, NeoLoad, OpenMessaging Benchmark Framework, PiFast, TorchBench, RadView WebLOAD, Renaissance Benchmark Suite, RepoBench, SWE-bench, TATP Benchmark, Tak, Taurus, The Grinder, V-Ray Benchmark, Yandex.Tank, ann-benchmarks, autocannon, benchdnn, benchyou, big-ann-benchmarks, boom, db-benchmark, drill, Fortio, go-wrk, Goad, gobench, Goose, gpu-burn, h2load, hitt, htstress, iCOMP, Molotov, nvbandwidth, OpenSearch Benchmark, Phantom, PHPBenchmarks, pyHPC-benchmarks, pywrkr, rewrk, rpc-perf, s3-benchmark, slapper, sockperf, tcpkali, warp, weighttp, Akamai CloudTest, HiBench, LLMPerf, NBomber, Netling, RedLine13, VBench, lambda-tensorflow-benchmark.
+- Folded into an existing answer as an alias (3): SPEC -> SPEC CPU, stress -> stress-ng, Grafana Cloud k6 -> k6.
+- Rejected to design/inbox-rejected/computing-benchmark.md: 0.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).

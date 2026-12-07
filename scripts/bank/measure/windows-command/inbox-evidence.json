@@ -1,0 +1,100 @@
+{
+ "bootrec": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "command.com": [
+  {
+   "source": "batch-00.txt line 932",
+   "text": "COMMAND.COM",
+   "under": "Wikipedia Category:Windows commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 939",
+   "text": "Command (computing)",
+   "under": "Wikipedia Category:Windows commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 1048",
+   "text": "COMMAND.COM",
+   "under": "Wikipedia Category:External DOS commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dosshell": [
+  {
+   "source": "model memory",
+   "under": "the filter kept it from memory",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dpath": [
+  {
+   "source": "batch-00.txt line 954",
+   "text": "Dpath",
+   "under": "Wikipedia Category:Windows commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 1056",
+   "text": "Dpath",
+   "under": "Wikipedia Category:External DOS commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "power": [
+  {
+   "source": "batch-00.txt line 1194",
+   "text": "POWER",
+   "under": "Wikipedia page: List of DOS commands (list entries)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sleep": [
+  {
+   "source": "batch-00.txt line 1014",
+   "text": "Sleep (command)",
+   "under": "Wikipedia Category:Windows commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "tee": [
+  {
+   "source": "batch-00.txt line 1023",
+   "text": "Tee (command)",
+   "under": "Wikipedia Category:Windows commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 1108",
+   "text": "Tee (command)",
+   "under": "Wikipedia Category:ReactOS commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "uptime": [
+  {
+   "source": "batch-00.txt line 1028",
+   "text": "Uptime",
+   "under": "Wikipedia Category:Windows commands (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

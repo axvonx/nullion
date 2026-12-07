@@ -195,3 +195,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:58 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): RC-5 (Philips RC-5 is an infrared remote-control protocol. Listed in the wireless category, but it is a device remote-control encoding, not a named wireless communication standard like IrDA. Borderline; excluded.))
+
+- Accepted into their suggested tiers as (auto), no source names them (24): TSMP, CT1, WREL, Microwave transmission, D-STAR, Digital mobile radio, NXDN, M17, PACTOR, IEEE 802.20, IEEE 802.15.6, RF4CE, EPC Gen2, ISO 14443, TransferJet, ISO 15693, ISO 18000, Ingenu RPMA, Telensa, Symphony Link, Wireless M-Bus, Visible light communication, Ki Cordless Kitchen, KNX RF.
+- Folded into an existing answer as an alias (1): Wibree -> Bluetooth Low Energy.
+- Rejected to design/inbox-rejected/wireless-technology.md: 0.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).

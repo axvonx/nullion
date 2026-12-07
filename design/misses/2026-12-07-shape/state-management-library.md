@@ -1,0 +1,414 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## state-management-library · Name a state management library
+- 59.2k star-icon · ×1
+- A note from our sponsor · ×1
+- AI · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Add a project · ×1
+- All Features · ×1
+- Analytics · ×1
+- Angular plus-icon · ×1
+- Animations · ×1
+- Apollo Link State · ×1
+- Become a sponsor → · ×1
+- Blog · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CI · ×1
+- CLI · ×1
+- CMS Platforms · ×1
+- CONTRIBUTING.md · ×1
+- CRDT · ×1
+- CSS · ×1
+- CSS Frameworks · ×1
+- CSV · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Review · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Component · ×1
+- Components · ×1
+- Contact · ×1
+- Contributing · ×1
+- Converter · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cybersecurity · ×1
+- Database plus-icon · ×1
+- Databases · ×1
+- Developer Surveys · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Devsecops · ×1
+- Devtools · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Dragonbinder · ×1
+- ES6 · ×1
+- Easy React State · ×1
+- Ecommerce · ×1
+- Edit details · ×1
+- Education · ×1
+- Electron · ×1
+- Encryption · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Extensions · ×1
+- Featured on SaaSHub · ×1
+- Feedback · ×1
+- Financial services · ×1
+- Find alternatives · ×1
+- Firebase · ×1
+- Fork 0 · ×1
+- Fork 17 · ×1
+- Fork 25 · ×1
+- Framework · ×1
+- Framework/Library · ×1
+- Frontend · ×1
+- Fullstack · ×1
+- Game Engine · ×1
+- Game development · ×1
+- Generator · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitHub-Mark-64px.png · ×1
+- Government · ×1
+- HTML · ×1
+- HacktoberFest · ×1
+- Hacktoberfest2020 · ×1
+- Hacktoberfest2021 · ×1
+- Healthcare · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues 2 · ×1
+- JS · ×1
+- JS Frameworks · ×1
+- JSON · ×1
+- JSX · ×1
+- JavaScript · ×1
+- JavaScript Devs · ×1
+- JavaScript Hall of Fame · ×1
+- JavaScript Newsletter · ×1
+- Learn more → · ×1
+- Linkedin · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Markdown · ×1
+- Material-UI · ×1
+- Module-Federation-MobX-Example · ×1
+- Mongoose · ×1
+- Monorepo · ×1
+- Monthly Rankings · ×1
+- NET · ×1
+- NLP · ×1
+- Name · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Obsidian · ×1
+- Opensource · ×1
+- Partners · ×1
+- Playwright · ×1
+- Popularity Index · ×1
+- Postgresql · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Pull requests · ×1
+- Pull requests 1 · ×1
+- Pushed 5 days ago 343 contributors Created 8 years ago · ×1
+- README · ×1
+- README.md · ×1
+- RSS · ×1
+- React Copy Write · ×1
+- React Native · ×1
+- React automata + setState · ×1
+- ReactStateMuseum · ×1
+- Reactive programming · ×1
+- Reactive programming plus-icon · ×1
+- Readme · ×1
+- Real-time plus-icon · ×1
+- Realtime · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources · ×1
+- Resources Learn & Connect Documentation · ×1
+- Responsive · ×1
+- RxAndroid Reactive Extensions for Android · ×1
+- SDK · ×1
+- SEO · ×1
+- SSH · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Site Generators · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Spin the Wheel of Names · ×1
+- Star 1 · ×1
+- Star 12 · ×1
+- Star 195 · ×1
+- Star 252 · ×1
+- Startpage · ×1
+- Startups · ×1
+- State machine plus-icon · ×1
+- State management · ×1
+- State management x-mark-icon · ×1
+- Static Analysis · ×1
+- Status · ×1
+- Storybook · ×1
+- Support Customer support · ×1
+- Svelte plus-icon · ×1
+- Tags · ×1
+- Tailwind · ×1
+- Tailwindcss · ×1
+- Take the survey · ×1
+- Template · ×1
+- Template engine · ×1
+- Terms · ×1
+- Terraform · ×1
+- Training · ×1
+- Trending · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- TypeScript · ×1
+- Typography · ×1
+- UI · ×1
+- UI Components · ×1
+- Userchrome · ×1
+- Validation · ×1
+- View all files · ×1
+- Webcomponents · ×1
+- Webdevelopment · ×1
+- Wepy-Redux 微信小程序wepy框架接入 Redux 状态管理 · ×1
+- When to Meet · ×1
+- Why GitHub · ×1
+- XML · ×1
+- YAML · ×1
+- agentic-workflow · ×1
+- akita 🚀 State Management Tailored-Made for JS Applications · ×1
+- alien-signals · ×1
+- awesome-react-state-management · ×1
+- chevron-left-icon Prev Next chevron-right-icon · ×1
+- chrome-extension · ×1
+- chrome-extensions · ×1
+- chromium-extension · ×1
+- claude-code-plugin · ×1
+- claude-code-skills · ×1
+- constate React Context + State · ×1
+- contributing guide · ×1
+- cycle-onionify · ×1
+- discord-icon GitHub · ×1
+- dob-react React bindings for dob · ×1
+- doux Simple reactivity system with composition API · ×1
+- easy The easiest state manager for Flutter · ×1
+- easy-peasy Vegetarian friendly state for React · ×1
+- effector The state manager ☄️ · ×1
+- extension-chrome · ×1
+- firefox-webextension · ×1
+- fish-redux An assembled flutter application framework · ×1
+- flutter-native-state · ×1
+- flux Application Architecture for Building User Interfaces · ×1
+- gemini-cli-extension · ×1
+- github-icon · ×1
+- github-icon GitHub · ×1
+- github.com/tnfe/awesome-state · ×1
+- good-first-issue · ×1
+- hacktoberfest-accepted · ×1
+- hacktoberfest2022 · ×1
+- home-icon · ×1
+- hox The next-generation state manager for React · ×1
+- html-css-javascript · ×1
+- https://dakpan.houf.io/usage.html · ×1
+- https://docs.prodo.dev/basics/devtools/ · ×1
+- https://docs.prodo.dev/basics/plugins/ · ×1
+- https://github.com/Autodesk/clearx · ×1
+- https://github.com/Autodesk/clearx#api · ×1
+- https://github.com/FormidableLabs/freactal · ×1
+- https://github.com/FormidableLabs/freactal#api-documentation · ×1
+- https://github.com/ForsakenHarmony/parket · ×1
+- https://github.com/IniZio/reim · ×1
+- https://github.com/KidkArolis/tiny-atom · ×1
+- https://github.com/MicheleBertoli/react-automata · ×1
+- https://github.com/MicheleBertoli/react-automata#api · ×1
+- https://github.com/Microsoft/satcheljs · ×1
+- https://github.com/Niryo/controllerim · ×1
+- https://github.com/Niryo/controllerim#api · ×1
+- https://github.com/algesten/refnux · ×1
+- https://github.com/apollographql/apollo-client-devtools · ×1
+- https://github.com/apollographql/apollo-link-state · ×1
+- https://github.com/artalar/reatom · ×1
+- https://github.com/avkonst/hookstate · ×1
+- https://github.com/avkonst/hookstate#plugins · ×1
+- https://github.com/aweary/react-copy-write · ×1
+- https://github.com/bcherny/undux · ×1
+- https://github.com/cerebral/overmind · ×1
+- https://github.com/cs01/stator · ×1
+- https://github.com/davidgilbertson/react-recollect · ×1
+- https://github.com/davidgilbertson/react-recollect#api · ×1
+- https://github.com/deamme/laco · ×1
+- https://github.com/deamme/laco#api · ×1
+- https://github.com/developit/stockroom · ×1
+- https://github.com/developit/stockroom#api · ×1
+- https://github.com/developit/unistore · ×1
+- https://github.com/developit/unistore#api · ×1
+- https://github.com/diegohaz/constate · ×1
+- https://github.com/diegohaz/constate#api · ×1
+- https://github.com/dobjs/dob · ×1
+- https://github.com/dobjs/dob-react-devtools · ×1
+- https://github.com/gunn/pure-store · ×1
+- https://github.com/houfio/dakpan · ×1
+- https://github.com/jamiebuilds/unstated · ×1
+- https://github.com/jamiebuilds/unstated-next · ×1
+- https://github.com/krausest/js-framework-benchmark · ×1
+- https://github.com/linq2js/hez · ×1
+- https://github.com/lostpebble/pullstate · ×1
+- https://github.com/lsm/alfa · ×1
+- https://github.com/madx/elfi · ×1
+- https://github.com/microstates/microstates.js/ · ×1
+- https://github.com/microstates/react · ×1
+- https://github.com/minhtc/react-recontext · ×1
+- https://github.com/minhtc/react-recontext#api · ×1
+- https://github.com/mobxjs/mobx · ×1
+- https://github.com/mobxjs/mobx-devtools · ×1
+- https://github.com/mobxjs/mobx-react · ×1
+- https://github.com/mobxjs/mobx-state-tree · ×1
+- https://github.com/mobxjs/mobx-state-tree#api-overview · ×1
+- https://github.com/pedronauck/reworm · ×1
+- https://github.com/philipp-spiess/react-recomponent · ×1
+- https://github.com/prodo-dev/prodo · ×1
+- https://github.com/redux-zero/redux-zero · ×1
+- https://github.com/redux-zero/redux-zero#middleware · ×1
+- https://github.com/redux-zero/redux-zero#typescript · ×1
+- https://github.com/reduxjs/react-redux · ×1
+- https://github.com/reduxjs/redux · ×1
+- https://github.com/reduxjs/redux-devtools · ×1
+- https://github.com/sindresorhus/unstated-debug · ×1
+- https://github.com/solkimicreb/react-easy-state · ×1
+- https://github.com/storeon/storeon · ×1
+- https://github.com/tzilist/Sunfish · ×1
+- https://github.com/tzilist/Sunfish#api · ×1
+- https://github.com/vesparny/statty · ×1
+- https://github.com/wix/remx · ×1
+- https://github.com/wix/remx#api · ×1
+- https://hookstate.netlify.com/performance-demo-large-table · ×1
+- https://kidkarolis.github.io/tiny-atom/api-reference/ · ×1
+- https://lsm.github.io/alfa/#/?id=api · ×1
+- https://mobx.js.org/refguide/api.html · ×1
+- https://redux.js.org/api/api-reference · ×1
+- https://redux.js.org/faq/performance · ×1
+- https://www.apollographql.com/docs/link/links/state/ · ×1
+- icestore 🌩 Simple and friendly state for React · ×1
+- index.css · ×1
+- index.html · ×1
+- jumpsuit · ×1
+- jwt-authentication · ×1
+- kea Production Ready State Management for React · ×1
+- linkstate Bind events to state. Works with Preact and React · ×1
+- local state · ×1
+- microstate · ×1
+- minii State management for Wechat Mini App · ×1
+- mobx Simple · ×1
+- mobx-angular MobX connector to Angular · ×1
+- mobx-miniprogram-bindings · ×1
+- mobx-miniprogram-bindings 小程序的 MobX 绑定辅助库 · ×1
+- mobx-react Official React bindings for Mobx · ×1
+- mobx-vue Vue bindings for Mobx · ×1
+- mobx-wxapp 在小程序中使用mobx · ×1
+- model-context-protocol · ×1
+- mp-store 轻量级的小程序状态管理库 · ×1
+- multiple-counters-flutter · ×1
+- news.ycombinator.com · ×1
+- ng-redux Angular bindings for Redux · ×1
+- ngxs 🚀 NGXS · ×1
+- olegrjumin / awesome-react-state-management · ×1
+- outstated Simple hooks-based state management for React · ×1
+- overmind Overmind · ×1
+- pinia The Vue Store that you will enjoy using · ×1
+- portfolio-website · ×1
+- prodo-dev · ×1
+- prodo-dev.github.io/state-management · ×1
+- prompt-injection · ×1
+- pure-store A tiny immutable store with type safety · ×1
+- react-3ducks Simple state management solution for React · ×1
+- react-automata A state machine abstraction for React · ×1
+- react-component-shell · ×1
+- react-connect-context · ×1
+- react-context-connector · ×1
+- react-context-global-state · ×1
+- react-contextual · ×1
+- react-copy-write · ×1
+- react-copy-write ✍️ Immutable state with a mutable API · ×1
+- react-create-context · ×1
+- react-easy-state · ×1
+- react-final-form · ×1
+- react-hooks-global-state · ×1
+- react-loadable-context · ×1
+- react-nano-state · ×1
+- react-redux Official React bindings for Redux · ×1
+- react-refetch · ×1
+- react-simplified · ×1
+- react-singleton-hook · ×1
+- react-storage-context · ×1
+- react-sweet-state · ×1
+- react-sweet-state Shared state management solution for React · ×1
+- reactObservableStore · ×1
+- recoil A state management library for React · ×1
+- redux Predictable state container for JavaScript apps · ×1
+- redux-lightweight · ×1
+- redux-observable · ×1
+- redux-react-hook · ×1
+- redux-rx RxJS utilities for Redux · ×1
+- remx Opinionated mobx · ×1
+- reworm 🍫 the simplest way to manage state · ×1
+- rex-state The simplest state management tool for React · ×1
+- safari-extension · ×1
+- spec-driven-development · ×1
+- stamen A React state management library based on Hooks · ×1
+- state-management · ×1
+- teaful Tiny · ×1
+- token-optimization · ×1
+- unstated State so simple · ×1
+- use-persisted-state · ×1
+- vanilla-javascript · ×1
+- vue-entity-adapter · ×1
+- vue-entity-adapter Package to maintain entities in Vuex · ×1
+- vue-reactive-store · ×1
+- vue-rx 👁️ RxJS integration for Vue.js · ×1
+- vuet 允许你定义飙车过程的集中式状态管理模式 · ×1
+- vuex Centralized State Management for Vue.js · ×1
+- vuex-redux Make Redux as simple as Vuex · ×1
+- weapp_expressTime · ×1
+- weapp_expressTime 微信小程序之物流状态时间轴简单模板样式 · ×1
+- westore 微信小程序解决方案 · ×1
+- wxMiniStore 一个基于微信小程序的mini全局状态管理库 · ×1
+- wxappStore 微信小程序全局状态管理，并提供Vuex的开发体验 · ×1
+- zustand 🐻 Bear necessities for state management in React · ×1
+

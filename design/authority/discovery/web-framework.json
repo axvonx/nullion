@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks",
+   "why": "Wikipedia comparison tables of notable back-end web frameworks, grouped by language (ASP.NET, C++, Java, JavaScript, Perl, PHP, Python, Ruby, Go, Rust and more), each row a named framework"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_web_frameworks",
+   "why": "Wikipedia set-index page linking to the front-end (JavaScript) and back-end framework comparison articles, so the client-side frameworks can be picked up too"
+  },
+  {
+   "url": "https://github.com/TechEmpower/FrameworkBenchmarks",
+   "why": "Maintained source tree whose frameworks/<Language>/<framework> folders cover hundreds of web frameworks and HTTP platforms in many languages; easy to harvest from the directory listing"
+  },
+  {
+   "url": "https://wiki.python.org/moin/WebFrameworks?action=raw",
+   "why": "Raw wiki text of the Python wiki's list of Python web frameworks (full-stack, non-full-stack, discontinued). The wiki was archived in Feb 2026, so the list may be out of date; an archived copy is at https://psf.github.io/wiki/python/web/WebFrameworks.html"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Python_(programming_language)_web_frameworks",
+   "why": "Wikipedia category of Python web framework articles (about 24 pages); the sibling per-language web-framework categories can be crawled the same way"
+  },
+  {
+   "url": "https://github.com/jonathanong/node-frameworks",
+   "why": "GitHub comparison list of Node.js web/HTTP frameworks"
+  }
+ ]
+}

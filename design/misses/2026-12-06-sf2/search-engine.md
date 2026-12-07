@@ -1,0 +1,608 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## search-engine · Name a search engine
+- A9.com · ×1
+- AOL · ×1
+- AT&T · ×1
+- About · ×1
+- Actions · ×1
+- Active · ×1
+- Activity · ×1
+- Ada Lovelace · ×1
+- Adele Goldstine · ×1
+- Adzuna · ×1
+- Alan Emtage · ×1
+- Alan Kay · ×1
+- Alan Turing · ×1
+- Alexa Internet · ×1
+- Alexandria · ×1
+- Algorithms · ×1
+- All Features · ×1
+- AlltheWeb · ×1
+- Alphabet Inc · ×1
+- Amatomu · ×1
+- Amazon EC2 · ×1
+- Andi · ×1
+- Andrew Koenig · ×1
+- Anoox · ×1
+- Apache License 2.0 · ×1
+- Apache Lucene · ×1
+- Apache Solr · ×1
+- Apple · ×1
+- April · ×1
+- Arkady Volozh · ×1
+- Audio search · ×1
+- August · ×1
+- BIGLOBE · ×1
+- BRS/Search · ×1
+- BSD · ×1
+- BTDigg · ×1
+- BackRub · ×1
+- Baidu Maps · ×1
+- Bangladesh · ×1
+- Becovi · ×1
+- Before 1950 · ×1
+- Bengali · ×1
+- Betty Holberton · ×1
+- Bill Gross · ×1
+- Binary prefixes · ×1
+- Bing Health · ×1
+- Bing Maps · ×1
+- Bing News · ×1
+- Bing Shopping · ×1
+- Bing Videos · ×1
+- Bioinformatic Harvester · ×1
+- BitTorrent protocol · ×1
+- Bixee.com · ×1
+- Blackle · ×1
+- Blekko · ×1
+- Blog · ×1
+- Bloglines · ×1
+- Bob Kahn · ×1
+- Bob Truel · ×1
+- Branches · ×1
+- Brave · ×1
+- Brian Kernighan · ×1
+- Btjunkie · ×1
+- Bulgaria · ×1
+- Business.com · ×1
+- By country · ×1
+- Caffeine · ×1
+- CareerBuilder · ×1
+- Category · ×1
+- Certifications · ×1
+- ChaCha Search · ×1
+- Changelog · ×1
+- Charles Babbage · ×1
+- China · ×1
+- Chinese · ×1
+- Chorki · ×1
+- ChunkIt! · ×1
+- Ciao! · ×1
+- CiteAb · ×1
+- Claude Shannon · ×1
+- Cloud · ×1
+- Code · ×1
+- CommonCrawl.md · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison · ×1
+- Comparison Full list · ×1
+- Computing · ×1
+- Contact · ×1
+- Contextual searching · ×1
+- Copernic · ×1
+- Copernic Desktop Search · ×1
+- Craigslist · ×1
+- Crawlson · ×1
+- Cross-language search · ×1
+- CrowdView · ×1
+- Cryptography · ×1
+- Czech · ×1
+- Czech Republic · ×1
+- Cốc Cốc Search · ×1
+- DOS family · ×1
+- Daily Stocks · ×1
+- Dailyhunt · ×1
+- Dark web · ×1
+- David Filo · ×1
+- Dead · ×1
+- December · ×1
+- Dedicated · ×1
+- DeepPeep · ×1
+- Defunct · ×1
+- Deja News · ×1
+- Delver · ×1
+- Dennis Ritchie · ×1
+- Desktop search · ×1
+- Dice.com · ×1
+- Digital library · ×1
+- Direct Hit Technologies · ×1
+- Disconnect · ×1
+- DiscreteSearch · ×1
+- Disney · ×1
+- DocFetcher · ×1
+- Docs · ×1
+- Document retrieval · ×1
+- Documentation · ×1
+- Donald Knuth · ×1
+- Douglas McIlroy · ×1
+- EB-eye · ×1
+- Eastern Bloc · ×1
+- Eclipse Public · ×1
+- Ecocho · ×1
+- Egerin · ×1
+- Elasticsearch · ×1
+- Empas · ×1
+- Engines · ×1
+- English · ×1
+- Enterprise search · ×1
+- Enterprises · ×1
+- EntireWeb · ×1
+- Entrez · ×1
+- Epic · ×1
+- Eric Mackrodt · ×1
+- Eric Schmidt · ×1
+- Eurekster · ×1
+- Evaluation measures · ×1
+- Everything · ×1
+- Evi · ×1
+- ExactSeek · ×1
+- Fabasoft · ×1
+- Facebook · ×1
+- Facebook Search · ×1
+- Fast Search & Transfer · ×1
+- Federated search · ×1
+- FindFace · ×1
+- FindSounds · ×1
+- Focused crawler · ×1
+- Footnotes · ×1
+- Forestle · ×1
+- Forums · ×1
+- Frances Spence · ×1
+- Full list · ×1
+- GNOME Storage · ×1
+- Gary Culliss · ×1
+- GenieKnows · ×1
+- George Boole · ×1
+- German · ×1
+- Germany · ×1
+- Gibiru · ×1
+- GitHub · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Glassdoor · ×1
+- GlobalSpec · ×1
+- Glossary.md · ×1
+- Go.com · ×1
+- GoPubMed · ×1
+- Google Answers · ×1
+- Google Dataset Search · ×1
+- Google Desktop · ×1
+- Google Groups · ×1
+- Google Instant · ×1
+- Google Labs · ×1
+- Google Maps · ×1
+- Google Panda · ×1
+- Google Penguin · ×1
+- Google Pigeon · ×1
+- Google Shopping · ×1
+- Google Suggest · ×1
+- Google+ · ×1
+- Gopher · ×1
+- Government · ×1
+- Grace Hopper · ×1
+- Grams · ×1
+- Grokker · ×1
+- Groovle · ×1
+- Grub · ×1
+- Gruble · ×1
+- Géoportail · ×1
+- HP Autonomy · ×1
+- Hardware · ×1
+- Healia · ×1
+- Healthcare · ×1
+- Healthline · ×1
+- Home · ×1
+- HotPads.com · ×1
+- Huawei · ×1
+- Human search engine · ×1
+- IAC · ×1
+- IBM · ×1
+- IBM Watson · ×1
+- ISYS Search Software · ×1
+- ISYS:Desktop · ×1
+- Ibibo · ×1
+- Iceland · ×1
+- Icelandic · ×1
+- Idealo · ×1
+- Ilya Segalovich · ×1
+- ImHalal · ×1
+- Image meta search · ×1
+- Image search · ×1
+- Indeed · ×1
+- Index / Web indexing · ×1
+- India · ×1
+- InfinitySearch · ×1
+- Insights · ×1
+- Integrations · ×1
+- Internet · ×1
+- Internet search · ×1
+- Iran · ×1
+- Isearch · ×1
+- Isohunt · ×1
+- Israel · ×1
+- Issues · ×1
+- January–March · ×1
+- Japan · ×1
+- Japanese · ×1
+- Jean Bartik · ×1
+- Jerry Yang · ×1
+- Job search engine · ×1
+- JobStreet.com · ×1
+- John Backus · ×1
+- John Cocke · ×1
+- Joseph Kruskal · ×1
+- Jubii · ×1
+- Jughead · ×1
+- July · ×1
+- July–September · ×1
+- June · ×1
+- Justdial · ×1
+- KDE Applications · ×1
+- KRunner · ×1
+- Kayak.com · ×1
+- Kelkoo · ×1
+- Ken Thompson · ×1
+- Knowledge Graph · ×1
+- Konrad Zuse · ×1
+- Korea · ×1
+- Korean · ×1
+- Kurdish · ×1
+- LGPL · ×1
+- Laptops · ×1
+- Larry Page · ×1
+- Larry Wall · ×1
+- LeapFish · ×1
+- Lexis · ×1
+- Lexxe · ×1
+- Library of Congress · ×1
+- Lilo · ×1
+- Linus Torvalds · ×1
+- Linux · ×1
+- List · ×1
+- List of web directories · ×1
+- List of wikis · ×1
+- Local search · ×1
+- Locate32 · ×1
+- Lois Haibt · ×1
+- LookSmart · ×1
+- Lookeen · ×1
+- Lotus Magellan · ×1
+- Lucene · ×1
+- Lukol · ×1
+- MIT license · ×1
+- Macroglossa · ×1
+- Main article · ×1
+- Malware · ×1
+- Mamma.com · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- MapQuest · ×1
+- MapmyIndia · ×1
+- March · ×1
+- Mark McCahill · ×1
+- Marketwire · ×1
+- Marlyn Meltzer · ×1
+- Martijn Koster · ×1
+- May · ×1
+- MetaLib · ×1
+- Metasearch · ×1
+- Metasearch engine · ×1
+- Microsoft · ×1
+- Mininova · ×1
+- Mobissimo · ×1
+- Mocavo.com · ×1
+- Modern concepts · ×1
+- Monster.com · ×1
+- MonsterCrawler · ×1
+- Montreal · ×1
+- Mozilla Public v1.1 · ×1
+- Ms. Dewey · ×1
+- Mullvad Leta · ×1
+- Multimedia search · ×1
+- Multisearch · ×1
+- Munax · ×1
+- Munax 's PlayAudioVideo · ×1
+- MySimon · ×1
+- MySpace · ×1
+- MySpace Search · ×1
+- Myriad Search · ×1
+- Mystery Seeker · ×1
+- Name · ×1
+- Nancy Leveson · ×1
+- Nate · ×1
+- Naukri.com · ×1
+- Nepomuk · ×1
+- Netscape · ×1
+- Nextbio · ×1
+- Niklaus Wirth · ×1
+- Nokia Maps · ×1
+- Nonprofits · ×1
+- Norway · ×1
+- Notable people · ×1
+- Notifications · ×1
+- November · ×1
+- Nutch · ×1
+- October · ×1
+- Online database · ×1
+- Online search · ×1
+- Open source · ×1
+- OpenAI · ×1
+- OpenSearch · ×1
+- OpenStreetMap · ×1
+- OpenText · ×1
+- Opensearch · ×1
+- Oracle · ×1
+- Oscobo · ×1
+- Otalo.com · ×1
+- Overture.com · ×1
+- PCH Search and Win · ×1
+- PageRank · ×1
+- Partners · ×1
+- Paul Vixie · ×1
+- Pay per click · ×1
+- PeekYou · ×1
+- People and self · ×1
+- Perl · ×1
+- Persian · ×1
+- Petal · ×1
+- Petal Maps · ×1
+- Phind · ×1
+- Pipilika · ×1
+- Pittsburgh · ×1
+- Plumbe.one · ×1
+- Poland · ×1
+- Portugal · ×1
+- Portuguese · ×1
+- Powerset · ×1
+- PriceGrabber · ×1
+- PriceRunner · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Priyo · ×1
+- Projects · ×1
+- Pronto.com · ×1
+- Proprietary · ×1
+- Protocols and standards · ×1
+- Proxy gateway · ×1
+- PubGene · ×1
+- Pull requests 4 · ×1
+- Q-Sensei · ×1
+- Quantum · ×1
+- Quicklaw · ×1
+- Qwant Maps · ×1
+- QwantJunior · ×1
+- README.md · ×1
+- RankDex · ×1
+- Readme · ×1
+- Realtor.com · ×1
+- RecipeBridge · ×1
+- Recoll · ×1
+- Redditle.com · ×1
+- Redfin · ×1
+- Rediff · ×1
+- Regator · ×1
+- Relevance feedback · ×1
+- Reload · ×1
+- Resource center · ×1
+- RetrievalWare · ×1
+- Rich Skrenta · ×1
+- Rightmove · ×1
+- Ripple · ×1
+- Robin Li · ×1
+- Rollyo · ×1
+- Romania · ×1
+- Russia · ×1
+- Russian · ×1
+- Ruth Teitelbaum · ×1
+- SAPO · ×1
+- SWISH-E · ×1
+- Schema.org · ×1
+- Scientific · ×1
+- Scott Hassan · ×1
+- Scroogle · ×1
+- Search · ×1
+- Search Engine · ×1
+- Search aggregator · ×1
+- Search appliance · ×1
+- Search by sound · ×1
+- Search engine · ×1
+- Search engine marketing · ×1
+- Search engine privacy · ×1
+- Search/Retrieve via URL · ×1
+- SearchEncrypt · ×1
+- SearchGPT · ×1
+- SearchMe · ×1
+- SearchMySite · ×1
+- Searchalot · ×1
+- Searchdaimon · ×1
+- Searchers · ×1
+- Searchmedica · ×1
+- Security · ×1
+- SeeqPod · ×1
+- Selection-based search · ×1
+- Semantic algorithm · ×1
+- Semantic search · ×1
+- Semyon Korsakov · ×1
+- Sepia Search · ×1
+- September · ×1
+- Sergey Brin · ×1
+- Server 2003 · ×1
+- Sesam · ×1
+- Shopping.com · ×1
+- Shopzilla · ×1
+- Singingfish · ×1
+- Skip to content · ×1
+- Slovenia · ×1
+- Slovenian · ×1
+- Snowflake · ×1
+- Social search · ×1
+- Software · ×1
+- Solaris · ×1
+- Songza · ×1
+- Soso · ×1
+- South America · ×1
+- Southeast Asia · ×1
+- Soviet Union · ×1
+- Speechbot · ×1
+- Sphere · ×1
+- Sphinx · ×1
+- Spider trap · ×1
+- Spokeo · ×1
+- Spotlight · ×1
+- Sputnik · ×1
+- Stanford's · ×1
+- Startpage.com · ×1
+- Startups · ×1
+- Status · ×1
+- Stephen Cook · ×1
+- Stephen Wolfram · ×1
+- Steve Wozniak · ×1
+- Strigi · ×1
+- StuRents.com · ×1
+- Sweden · ×1
+- Swiftype · ×1
+- Switzerland · ×1
+- TV Genius · ×1
+- Tafiti · ×1
+- Tags · ×1
+- Taptu · ×1
+- Teclis · ×1
+- Tencent · ×1
+- Tencent Maps · ×1
+- Tencent Video · ×1
+- TeraText · ×1
+- Terms · ×1
+- Terrier Search Engine · ×1
+- Text mining · ×1
+- The Pirate Bay · ×1
+- The Rest · ×1
+- Thomasnet · ×1
+- Thunderstone · ×1
+- Tibetan · ×1
+- TickX · ×1
+- Tickex · ×1
+- Tiger · ×1
+- Tim Berners-Lee · ×1
+- ToCategorize.md · ×1
+- Tony Hoare · ×1
+- Tools · ×1
+- Tor · ×1
+- TorrentSpy · ×1
+- Torrentz · ×1
+- Tracker · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trexy · ×1
+- Trom.tf · ×1
+- Tropes Zoom · ×1
+- Trulia · ×1
+- Trust Center · ×1
+- Twitter · ×1
+- Types · ×1
+- Ubuntu Desktop · ×1
+- United States · ×1
+- Unity Dash · ×1
+- Unix · ×1
+- Vertical search · ×1
+- Veveo · ×1
+- Video games · ×1
+- Video search engine · ×1
+- View all files · ×1
+- Viewzi · ×1
+- Vint Cerf · ×1
+- Virtual Library · ×1
+- Visual search engine · ×1
+- Vivisimo · ×1
+- Voice search · ×1
+- Volunia · ×1
+- Volunia [ 22 ] · ×1
+- WHOis · ×1
+- Walla! · ×1
+- Watson · ×1
+- Wazap · ×1
+- Web analytics · ×1
+- Web archiving · ×1
+- Web browsers · ×1
+- Web directory · ×1
+- Web indexing · ×1
+- Web query · ×1
+- Web search engine · ×1
+- WebCrawlers.md · ×1
+- WebMD · ×1
+- Wego.com · ×1
+- WestLaw · ×1
+- Whaleslide · ×1
+- Whitepages · ×1
+- Why GitHub · ×1
+- Wiby · ×1
+- Wiki.com · ×1
+- WikiMapia · ×1
+- Wikia · ×1
+- Wikia Search · ×1
+- Wikiloc · ×1
+- Wikiseek · ×1
+- Windows · ×1
+- Windows Desktop Search · ×1
+- Windows Search · ×1
+- Windows Vista · ×1
+- Windows XP · ×1
+- WiseNut · ×1
+- World Wide Web · ×1
+- World Wide Web Worm · ×1
+- X1 Desktop Search · ×1
+- Xapian · ×1
+- Yahoo Japan · ×1
+- Yahoo Slurp · ×1
+- Yahoo! HotJobs · ×1
+- Yahoo! Maps · ×1
+- Yahoo! News · ×1
+- Yahoo! Search Marketing · ×1
+- Yahoo! Video · ×1
+- Yandex Maps · ×1
+- Year · ×1
+- Yioop · ×1
+- Yongzin · ×1
+- Yooz · ×1
+- You · ×1
+- Youdao · ×1
+- Yugoslavia · ×1
+- Yummly · ×1
+- Z39.50 · ×1
+- Zabasearch.com · ×1
+- ZapMeta · ×1
+- Zettair · ×1
+- Zillow · ×1
+- ZoomInfo · ×1
+- Zoopla · ×1
+- blinkx · ×1
+- collaborative · ×1
+- common-crawl · ×1
+- davidshq · ×1
+- dtSearch Desktop · ×1
+- eTools · ×1
+- features · ×1
+- front-end · ×1
+- grep.app · ×1
+- ht://Dig · ×1
+- iWon · ×1
+- macOS · ×1
+- mnoGoSearch · ×1
+- mozDex · ×1
+- recipes · ×1
+- research · ×1
+- vector-search · ×1
+- web-archiving · ×1
+- x86-64 · ×1

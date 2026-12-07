@@ -1,0 +1,876 @@
+# Missed-guess triage: data-structure.md (2026-12-06)
+
+## data-structure · Name a data structure
+
+- 0-1 knapsack problem (×1): not an answer: An optimization problem, not a data structure.
+- 0-ary function (×1): not an answer: A function concept, not a data structure.
+- 0-based indexing (×1): not an answer: An indexing convention, not a data structure.
+- 1-based array (×1): not an answer: An indexing variant of the array, not a distinct named data structure.
+- 1-based indexing (×1): not an answer: An indexing convention, not a data structure.
+- 2-left scheme (×1): the model's name '2-left hashing' is **in the Inbox only: still rejected in play**: A hashing scheme with two-choice load balancing, described by Vöcking.
+- 2-way chaining (×1): **to the Inbox** as 2-way chaining (heisenbug): A hash table variant that places each key in the less-loaded of two chained buckets.
+- 2–3 heap [ 12 ] (×1): the model's name '2–3 heap' is already in the bank: A named priority-queue heap structure described by Takaoka.
+- Approximate Membership Query Filter Bloom filter (×1): the model's name 'Bloom filter' is already in the bank: A probabilistic set-membership data structure, well known in computing.
+- B-tree [ 4 ] (×1): the model's name 'B-tree' is already in the bank: A widely used self-balancing search tree for disk-based storage.
+- BDD (×1): the model's name 'Binary decision diagram' is already in the bank: A graph-based data structure for representing Boolean functions.
+- Big O notation (×1): not an answer: A complexity notation, not a data structure.
+- Binary (×1): not an answer: Ambiguous and not a specific named data structure.
+- Binary [ 5 ] (×1): not an answer: Ambiguous and not a specific named data structure.
+- Binomial [ 5 ] [ 9 ] (×1): not an answer: Ambiguous; could mean a binomial heap or tree, so not a specific named structure.
+- Bit data structures (×1): not an answer: A broad category, not a named data structure.
+- Block availability map (×1): not an answer: Not a recognized named data structure.
+- Bottom-up skew (×1): **to the Inbox** as Bottom-up skew heap (heisenbug): A bottom-up variant of the skew heap priority queue.
+- Bottom-up skew [ 6 ] (×1): the model's name 'Bottom-up skew heap' is **in the Inbox only: still rejected in play**: A bottom-up variant of the skew heap priority queue.
+- Brodal (×1): the model's name 'Brodal queue' is already in the bank: A priority queue with optimal worst-case bounds, devised by Gerth Brodal.
+- Brodal [ 19 ] [ e ] (×1): the model's name 'Brodal queue' is already in the bank: A priority queue with optimal worst-case bounds, devised by Gerth Brodal.
+- Compiler structures (×1): not an answer: A broad category, not a named data structure.
+- Control block (×1): not an answer: A generic bookkeeping record, not a named data structure.
+- DPDA (×1): not an answer: A deterministic pushdown automaton, which is a computational model rather than a data structure.
+- DRBG (×1): not an answer: A deterministic random bit generator, not a data structure.
+- DSW (×1): not an answer: No well-known named data structure goes by this abbreviation.
+- Data orientation (×1): not an answer: It is a programming design approach, not a named data structure.
+- ERCW (×1): not an answer: It is a PRAM memory-access model, not a data structure.
+- EREW (×1): not an answer: It is a PRAM memory-access model, not a data structure.
+- Easter date (×1): not an answer: It is a date-calculation algorithm (computus), not a data structure.
+- Euler tour (×1): the model's name 'Euler tour tree' is already in the bank: Euler tour trees are a named dynamic tree data structure, though the guess is shorthand for the technique.
+- Eulerian path (×1): not an answer: It is a graph-theory concept, not a data structure.
+- FFT (×1): not an answer: It is an algorithm, not a data structure.
+- Fibonacci [ 5 ] [ 17 ] (×1): not an answer: It is not a recognizable data structure name.
+- Fibonnaci heap (×1): the model's name 'Fibonacci heap' is already in the bank: Fibonacci heap is a named priority-queue data structure; the guess is a misspelling.
+- Find (×1): not an answer: It is an operation name, not a named data structure.
+- Ford-Bellman (×1): not an answer: It is a shortest-path algorithm, not a data structure.
+- GCD (×1): not an answer: It is an arithmetic function, not a data structure.
+- Galil-Giancarlo (×1): not an answer: I am unsure it names a specific data structure.
+- Galil-Seiferas (×1): not an answer: It is a string-matching algorithm, not a data structure.
+- Graph data structures (×1): not an answer: It is a broad category, not a single named instance.
+- Gray code (×1): not an answer: It is a binary encoding scheme, not a data structure.
+- HCF (×1): not an answer: It means highest common factor, which is arithmetic, not a data structure.
+- Heap Binary heap (×1): the model's name 'Binary heap' is already in the bank: Binary heap is a standard named data structure; the guess includes a redundant word.
+- Horner's rule (×1): not an answer: It is a polynomial evaluation method, not a data structure.
+- Horspool (×1): not an answer: It is a string-search algorithm, not a data structure.
+- Huffman coding (×1): not an answer: It is a compression technique, not a data structure.
+- Hufman encoding (×1): not an answer: It is a compression technique, not a data structure.
+- Implicit data structure (×1): not an answer: It is a general category, not a single named instance.
+- JSort (×1): not an answer: I do not recognize it as a data structure.
+- Jaro-Winkler (×1): not an answer: A string similarity measure, not a data structure.
+- Johnson-Trotter (×1): not an answer: A permutation generation algorithm, not a data structure.
+- KMP (×1): not an answer: Knuth-Morris-Pratt is a string matching algorithm, not a data structure.
+- KPM (×1): not an answer: Not a recognised name for anything.
+- KV diagram (×1): not an answer: A misspelling of Karnaugh map, which is a logic minimisation tool, not a data structure.
+- Karnaugh map (×1): not an answer: A Boolean logic minimisation diagram, not a data structure.
+- Karp reduction (×1): not an answer: A polynomial-time reduction in complexity theory, not a data structure.
+- Karp-Rabin (×1): not an answer: Karp-Rabin is a string matching algorithm, not a data structure.
+- Kinetic data structures (×1): **to the Inbox** as Kinetic data structures (heisenbug): A real named class of data structures for maintaining properties of moving objects.
+- KmpSkip Search (×1): not an answer: A string search algorithm, not a data structure.
+- L m distance (×1): not an answer: Not a recognised data structure or term.
+- LCFS (×1): not an answer: Last-come-first-served is a scheduling discipline, not a named data structure.
+- LCFS hashing (×1): **to the Inbox** as LCFS hashing (heisenbug): Last-come-first-served hashing is a real open-addressing hash table scheme.
+- LCM (×1): not an answer: Least common multiple, a number-theory concept.
+- LCS (×1): not an answer: Longest common subsequence is a problem and algorithm, not a data structure.
+- LEDA (×1): not an answer: A library of algorithms and data types, not itself a data structure.
+- LSH (×1): not an answer: Locality-sensitive hashing is primarily an algorithmic technique, so unsure.
+- LZW compression (×1): not an answer: A compression algorithm, not a data structure.
+- Landau symbol (×1): not an answer: Asymptotic notation, not a data structure.
+- Leftist (×1): the model's name 'Leftist heap' is already in the bank: Leftist heap is a real priority-queue data structure, though the guess is shortened.
+- Leftist [ 7 ] (×1): the model's name 'Leftist heap' is already in the bank: Leftist heap is a real priority-queue data structure; the bracketed reference is ignored.
+- Lempel-Ziv (×1): not an answer: A family of compression algorithms, not a data structure.
+- Linked list also known as a Singly linked list (×1): the model's name 'Linked list' is already in the bank: A singly linked list is a real and basic data structure.
+- Linked lists (×1): the model's name 'Linked list' is already in the bank: Linked list is a basic data structure, given here in plural form.
+- Lotka's law (×1): not an answer: A bibliometrics observation, not a data structure.
+- MBB (×1): not an answer: No well-known named data structure goes by this abbreviation.
+- MST (×1): not an answer: Ambiguous; usually means minimum spanning tree, which is a graph output, not a data structure.
+- Marlena (×1): not an answer: A personal name, not a data structure.
+- Master theorem (×1): not an answer: A tool for solving recurrences in algorithm analysis, not a data structure.
+- Maximal Shift (×1): not an answer: Not a recognized named data structure.
+- Mealy machine (×1): not an answer: A finite-state transducer model, not a data structure.
+- Miller-Rabin (×1): not an answer: A probabilistic primality test, not a data structure.
+- Moore machine (×1): not an answer: A finite-state machine model, not a data structure.
+- NFA (×1): not an answer: A computational automaton model rather than a data structure for storing data.
+- NFTA (×1): not an answer: A tree automaton model, not a data structure for storing data.
+- NIST (×1): not an answer: An organization, not a data structure.
+- NP (×1): not an answer: A complexity class, not a data structure.
+- NP-complete (×1): not an answer: A complexity class of problems, not a data structure.
+- NP-hard (×1): not an answer: A complexity class of problems, not a data structure.
+- NPC (×1): not an answer: Shorthand for NP-complete, a complexity class, not a data structure.
+- NYSIIS (×1): not an answer: A phonetic encoding algorithm, not a data structure.
+- Not So Naive (×1): not an answer: A string-search algorithm, not a data structure.
+- O notation (×1): not an answer: An asymptotic notation, not a data structure.
+- OBDD (×1): **to the Inbox** as Ordered Binary Decision Diagram (race): A real data structure for compactly representing Boolean functions, though fairly niche.
+- Oh notation (×1): not an answer: A misspelling of O notation, which is an asymptotic notation, not a data structure.
+- P-complete (×1): not an answer: A complexity class of problems, not a data structure.
+- PAM (×1): not an answer: Usually pulse-amplitude modulation, a signaling method, not a data structure.
+- PCP (×1): not an answer: Usually the probabilistically checkable proofs theorem or a protocol, not a data structure.
+- PD (×1): not an answer: Too ambiguous and not a recognized named data structure.
+- PDA (×1): not an answer: Pushdown automaton, a computational model rather than a data structure.
+- PRAM (×1): not an answer: Parallel Random Access Machine is a model of computation, not a data structure.
+- PRNG (×1): not an answer: Pseudorandom number generator is an algorithm, not a data structure.
+- Pairing (×1): not an answer: Incomplete name; it presumably means pairing heap, but as typed it is unclear.
+- Pairing [ 13 ] (×1): not an answer: Incomplete name with a citation marker; it presumably means pairing heap, but as typed it is unclear.
+- Partition refinement (×1): **to the Inbox** as Partition refinement (heisenbug): A named data structure for maintaining a partition by repeated splitting, used in DFA minimization.
+- Paul E. Black (×1): not an answer: A person, editor of the Dictionary of Algorithms and Data Structures, not a data structure.
+- Pearson's hash (×1): not an answer: Pearson hashing is a hash function, not a data structure.
+- Post machine (×1): not an answer: A computation model (Post–Turing machine family), not a data structure.
+- Postings list (×1): the model's name 'Posting list' is already in the bank: A list of document IDs per term used in inverted indexes for search.
+- Predecessor problem (×1): not an answer: A problem statement, not a data structure.
+- Prim-Jarník (×1): not an answer: Minimum spanning tree algorithm, not a data structure.
+- Priority queues (×1): the model's name 'Priority queue' is already in the bank: An abstract data type for storing elements by priority, commonly implemented with heaps.
+- R-tree R* tree (×1): the model's name 'R-tree' is already in the bank: A spatial index tree for bounding rectangles; the R*-tree is a named variant.
+- RBST (×1): the model's name 'Randomized binary search tree' is already in the bank: A binary search tree whose shape is randomized by random priorities.
+- RNG (×1): not an answer: Random number generator, an algorithm rather than a data structure.
+- RP (×1): not an answer: Ambiguous abbreviation with no clear data structure referent.
+- Rabin-Karp (×1): not an answer: A string-searching algorithm, not a data structure.
+- Raita (×1): not an answer: A string-matching algorithm, not a data structure.
+- Random- access list (×1): **to the Inbox** as Random-access list (heisenbug): A functional list structure supporting logarithmic random access, described by Okasaki.
+- Rank-pairing [ 16 ] (×1): **to the Inbox** as Rank-pairing heap (heisenbug): A heap variant combining rank and pairing ideas, with a citation marker in the guess.
+- Region (×1): not an answer: Too vague; no specific named data structure is identified.
+- Reverse Colussi (×1): not an answer: Colussi is a string-matching algorithm, not a data structure.
+- Reverse Factor (×1): not an answer: A string-matching algorithm, not a data structure.
+- Rice's method (×1): not an answer: Unsure what this refers to as a data structure.
+- SAM (×1): **to the Inbox** as Suffix automaton (heisenbug): A compact automaton indexing all substrings of a string, commonly abbreviated SAM.
+- SPMD (×1): not an answer: Single Program Multiple Data is a parallel programming model, not a data structure.
+- SST (×1): not an answer: Too ambiguous to identify a specific named data structure.
+- Search data structure (×1): not an answer: A generic category, not a named instance.
+- Select (×1): not an answer: An operation (as in rank/select), not a data structure.
+- Set intersection oracle (×1): not an answer: A query-answering abstraction, not a clearly named data structure.
+- Shell sort (×1): not an answer: A sorting algorithm, not a data structure.
+- Shift-Or (×1): not an answer: A bit-parallel string matching algorithm, not a data structure.
+- Simon algorithm (×1): not an answer: A quantum algorithm, not a data structure.
+- Skew (×1): not an answer: Too ambiguous; the named structures are skew heaps or skew binomial heaps.
+- Skew [ 6 ] (×1): not an answer: Bare name with a citation marker and no identifiable structure.
+- Skew binomial (×1): the model's name 'Skew binomial heap' is already in the bank: Skew-binomial heaps are a real purely functional heap from Okasaki's work.
+- Skew binomial [ 10 ] (×1): the model's name 'Skew binomial heap' is already in the bank: Refers to the skew-binomial heap, with a citation marker left in.
+- Smith algorithm (×1): not an answer: Not a data structure; Smith-Waterman is a sequence alignment method.
+- Steiner point (×1): not an answer: A geometric concept, not a data structure.
+- Steiner ratio (×1): not an answer: A geometric ratio, not a data structure.
+- Steiner tree (×1): not an answer: An optimization object (subgraph problem), not a storage or organizing structure.
+- Steiner vertex (×1): not an answer: A graph-theory concept, not a data structure.
+- Strict Fibonacci (×1): the model's name 'Strict Fibonacci heap' is already in the bank: Strict Fibonacci heaps are a real heap variant by Brodal, Lagogiannis and Tarjan.
+- String data structures (×1): not an answer: A generic category, not a named instance.
+- Succinct data structure (×1): **to the Inbox** as Succinct data structure (leak): A named, real family of space-efficient data structures.
+- TSP (×1): not an answer: Traveling salesman problem, an optimization problem, not a data structure.
+- TST (×1): the model's name 'Ternary search tree' is already in the bank: TST is the standard abbreviation for ternary search tree, a real data structure.
+- Term indexing (×1): not an answer: A technique in automated theorem proving that uses data structures, not one itself.
+- Trie Hash tree (×1): not an answer: Garbled; it is unclear which named structure is meant.
+- Trotter-Johnson (×1): not an answer: A permutation generation/ranking method, not a data structure.
+- Turbo-BM (×1): not an answer: Turbo Boyer-Moore is a string-search algorithm, not a data structure.
+- Turing machine (×1): not an answer: It is an abstract model of computation, not a data structure.
+- UB (×1): not an answer: Undefined behavior is a language-semantics concept, not a data structure.
+- UKP (×1): not an answer: The unbounded knapsack problem is an optimization problem, not a data structure.
+- UnShuffle sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- VRP (×1): not an answer: The vehicle routing problem is an optimization problem, not a data structure.
+- Vadim Okun (×1): not an answer: This is a person's name, not a data structure.
+- Veitch diagram (×1): not an answer: It is a logic-minimization diagram, not a data structure for storing data.
+- Venn diagram (×1): not an answer: It is a visualization of set relations, not a data structure.
+- Viterbi search (×1): not an answer: It is a dynamic-programming search algorithm, not a data structure.
+- WCET (×1): not an answer: Worst-case execution time is a timing measure, not a data structure.
+- ZPP (×1): not an answer: ZPP is a complexity class, not a data structure.
+- Zhu-Takaoka (×1): not an answer: Zhu-Takaoka is a string-matching algorithm, not a data structure.
+- Zipf's law (×1): not an answer: It is an empirical distribution law, not a data structure.
+- Zobrist hashing (×1): not an answer: It is a hashing technique rather than a named data structure, so I am unsure.
+- abstract data-type (×1): **to the Inbox** as Abstract data type (leak): An abstract data type specifies a data structure's operations and is a standard category of data organization.
+- acyclic digraph (×1): the model's name 'Directed acyclic graph' is already in the bank: A directed acyclic graph is a graph data structure, and this is an alias for it.
+- acyclic directed graph (×1): the model's name 'Directed acyclic graph' is already in the bank: A directed acyclic graph is a graph data structure, and this is its full name.
+- adding missing items (×1): not an answer: This is a phrase about an action, not a data structure.
+- adjacency-list representation (×1): the model's name 'Adjacency list' is already in the bank: An adjacency list is a standard data structure for representing graphs.
+- adjacency-matrix representation (×1): the model's name 'Adjacency matrix' is already in the bank: An adjacency matrix is a standard data structure for representing graphs.
+- all term pages (×1): not an answer: This is a phrase about web pages, not a data structure.
+- assoc list (×1): the model's name 'Association list' is already in the bank: An association list is a classic key-value data structure, common in Lisp.
+- average (×1): not an answer: This is a statistical measure, not a data structure.
+- balanced multiway tree (×1): the model's name 'B-tree' is already in the bank: A B-tree is the standard balanced multiway search tree.
+- binary priority queue (×1): not an answer: Not a standard named structure; it likely means a binary heap, which is too loose to accept.
+- bintree (×1): the model's name 'Binary tree' is already in the bank: Common informal shortening of binary tree, one of the most widely known data structures.
+- circular list (×1): the model's name 'Circular linked list' is already in the bank: A standard linked-list variant whose last node links back to the first.
+- citation examples and an explanation of credit (×1): not an answer: Not a data structure; it describes documentation content.
+- coalesced chaining (×1): the model's name 'Coalesced hashing' is already in the bank: A real hash table collision-resolution technique, though rarely recalled.
+- d-random scheme (×1): not an answer: Unsure whether this is a named data structure; it is more a hashing allocation scheme.
+- delete (×1): not an answer: An operation, not a data structure.
+- directory (×1): not an answer: A file-system concept rather than a named data structure, so unsure.
+- doomsday algorithm (×1): not an answer: An algorithm for computing the day of the week, not a data structure.
+- double-direction bubble sort (×1): not an answer: A sorting algorithm (cocktail shaker sort), not a data structure.
+- doubly-ended queue (×1): the model's name 'Deque' is already in the bank: The standard name for a double-ended queue, a common data structure.
+- dynamic hash table (×1): **to the Inbox** as Dynamic hash table (leak): A real hashing approach that resizes as data grows, covered in the dynamic hashing literature.
+- edge-weighted graph (×1): **to the Inbox** as Edge-weighted graph (leak): A named graph representation with weights on edges, standard in algorithms texts.
+- edit distance (×1): not an answer: A string metric and algorithm problem, not a data structure.
+- eight queens (×1): not an answer: A chess placement puzzle, not a data structure.
+- element (×1): not an answer: A generic term for an item in a structure, not a named data structure.
+- entries by area (×1): not an answer: Not a data structure; it is not a recognized term.
+- entries with links to implementations (×1): not an answer: Not a data structure; it describes a list of resources.
+- exact string matching (×1): not an answer: A string-search problem, not a data structure.
+- exchange sort (×1): not an answer: A family of sorting algorithms, not a data structure.
+- exclusive or (×1): not an answer: A logical operator, not a data structure.
+- expandable hashing (×1): the model's name 'Extendible hashing' is already in the bank: The dynamic hashing scheme that expands its directory as the table grows; an older name is expandable hashing.
+- exponentiation by repeated squaring (×1): not an answer: An algorithm for computing powers, not a data structure.
+- external node (×1): not an answer: A tree-related term for a leaf node, not a named data structure.
+- extrapolation search (×1): not an answer: A search algorithm, not a data structure.
+- factor (×1): not an answer: A mathematical operation or concept, not a data structure.
+- feasible region (×1): not an answer: An optimization concept, not a data structure.
+- feasible solution (×1): not an answer: An optimization concept, not a data structure.
+- feedback edge set (×1): not an answer: A graph-theory concept, not a data structure.
+- feedback vertex set (×1): not an answer: A graph-theory concept, not a data structure.
+- find k th least element (×1): not an answer: A selection problem, not a data structure.
+- finite automaton (×1): not an answer: An abstract computational model, not a data structure for storing data.
+- finite state automaton (×1): not an answer: An abstract computational model, not a data structure for storing data.
+- finite state machine (×1): not an answer: An abstract computational model, not a data structure for storing data.
+- finite state machine minimization (×1): not an answer: An algorithmic process on automata, not a data structure.
+- finite state transducer (×1): not an answer: An abstract computational model, not a data structure for storing data.
+- first child-next sibling binary tree (×1): the model's name 'left-child right-sibling binary tree' is already in the bank: A real representation that stores a general tree as a binary tree, usually called left-child right-sibling.
+- first come (×1): not an answer: Incomplete and ambiguous; not a named data structure.
+- first-in (×1): not an answer: Incomplete and ambiguous; not a named data structure.
+- fixed-grid method (×1): not an answer: Unsure whether this is a named data structure rather than a general technique.
+- flash sort (×1): not an answer: A sorting algorithm, not a data structure.
+- flow (×1): not an answer: A general concept, not a data structure.
+- flow conservation (×1): not an answer: A network-flow property, not a data structure.
+- flow function (×1): not an answer: A mathematical function in flow theory, not a data structure.
+- flow network (×1): not an answer: A graph model for flow problems, not a data structure.
+- forest (×1): **to the Inbox** as Forest (race): A forest is a collection of disjoint trees, used as a data structure such as the disjoint-set forest.
+- forest editing problem (×1): not an answer: A tree-comparison problem, not a data structure.
+- formal language (×1): not an answer: A theoretical concept, not a data structure.
+- formal methods (×1): not an answer: A discipline of software verification, not a data structure.
+- formal verification (×1): not an answer: A verification practice, not a data structure.
+- fractional solution (×1): not an answer: A linear-programming concept, not a data structure.
+- free edge (×1): not an answer: A graph-matching term, not a data structure.
+- free tree (×1): not an answer: An unrooted tree is a graph-theory concept rather than a distinct storage structure.
+- free vertex (×1): not an answer: A graph-matching term, not a data structure.
+- frequency count heuristic (×1): not an answer: A heuristic, not a data structure.
+- full array (×1): not an answer: Not an established named data structure.
+- full inverted index (×1): **to the Inbox** as Fully inverted index (race): A term from information retrieval for an inverted index that stores full positional postings.
+- fully dynamic graph problem (×1): not an answer: A class of algorithmic problems, not a data structure.
+- fully inverted index (×1): already added to the Inbox earlier in this run: A term from information retrieval for an inverted index that stores full positional postings.
+- fully persistent data structure (×1): not an answer: A general category of data structures, not a named instance.
+- function (×1): not an answer: A programming or mathematical concept, not a data structure.
+- gamma function (×1): not an answer: A mathematical function, not a data structure.
+- geometric optimization problem (×1): not an answer: A class of optimization problems, not a data structure.
+- global optimum (×1): not an answer: An optimization concept, not a data structure.
+- globally optimal (×1): not an answer: An optimization concept, not a data structure.
+- gnome sort (×1): not an answer: A sorting algorithm, not a data structure.
+- graph coloring (×1): not an answer: A graph problem, not a data structure.
+- graph concentration (×1): not an answer: Not an established named data structure.
+- graph drawing (×1): not an answer: A research field, not a data structure.
+- graph isomorphism (×1): not an answer: A graph problem, not a data structure.
+- graph partition (×1): not an answer: A graph problem, not a data structure.
+- greatest common denominator (×1): not an answer: A misnomer for the greatest common divisor, a number-theory concept rather than a data structure.
+- greatest common divisor (×1): not an answer: A number-theory concept, not a data structure.
+- grey code (×1): not an answer: A binary encoding scheme, not a data structure.
+- grid drawing (×1): not an answer: A graph-drawing concept, not a data structure.
+- halting problem (×1): not an answer: A decision problem in computability theory, not a data structure.
+- hash (×1): not an answer: Alone it is ambiguous, meaning a hash function or a hash table, so it is not a clearly named data structure.
+- hash function (×1): not an answer: A function that maps keys to values, not a data structure.
+- hash table delete (×1): not an answer: An operation on a hash table, not a data structure itself.
+- head (×1): not an answer: A pointer or node position within a linked list, not a named data structure.
+- heap condition (×1): not an answer: A property that heaps satisfy, not a data structure.
+- heap ordered (×1): not an answer: A property of heaps, not a data structure.
+- heap property (×1): not an answer: An ordering invariant of heaps, not a data structure.
+- heap sort (×1): not an answer: A sorting algorithm, not a data structure.
+- heapify (×1): not an answer: An operation that builds a heap, not a data structure.
+- heapsort (×1): not an answer: A sorting algorithm, not a data structure.
+- heaviest common subsequence (×1): not an answer: A string or sequence problem, not a data structure.
+- height (×1): not an answer: A property of a tree, not a data structure.
+- height-balanced binary search tree (×1): the model's name 'AVL tree' is already in the bank: This describes the AVL tree, a named self-balancing binary search tree.
+- highest common factor (×1): not an answer: Another name for the greatest common divisor, a number-theory concept.
+- histogram sort (×1): not an answer: A sorting algorithm, not a data structure.
+- homeomorphic (×1): not an answer: A topology and graph-theory term, not a data structure.
+- horizontal visibility map (×1): not an answer: A graph-based method for analysing time series, not a data structure.
+- hsadelta (×1): not an answer: Not a recognised data structure or term.
+- hueristic (×1): not an answer: A misspelling of heuristic, which is not a data structure.
+- hybrid algorithm (×1): not an answer: A generic category of algorithm, not a data structure.
+- hyperedge (×1): not an answer: A component of a hypergraph, not a named data structure.
+- ideal merge (×1): not an answer: Not a recognised data structure.
+- ideal random shuffle (×1): not an answer: A theoretical shuffling procedure, not a data structure.
+- implication (×1): not an answer: A logical connective, not a data structure.
+- implies (×1): not an answer: A logical connective, not a data structure.
+- improve it (×1): not an answer: Not a data structure; it is an instruction, not a name.
+- in-degree (×1): not an answer: A graph property (number of incoming edges), not a data structure.
+- in-order traversal (×1): not an answer: A tree traversal algorithm, not a data structure.
+- in-place sort (×1): not an answer: A category of sorting algorithms, not a data structure.
+- inclusion-exclusion principle (×1): not an answer: A counting principle from combinatorics, not a data structure.
+- inclusive or (×1): not an answer: A logical/bitwise operation, not a data structure.
+- incompressible string (×1): not an answer: A concept from Kolmogorov complexity, not a data structure.
+- independent set (×1): not an answer: A graph-theory concept, not a data structure.
+- infix traversal (×1): not an answer: Another name for in-order traversal, an algorithm rather than a data structure.
+- information theoretic bound (×1): not an answer: A lower-bound technique in complexity theory, not a data structure.
+- inline citations (×1): not an answer: Document referencing, not a data structure.
+- inorder traversal (×1): not an answer: A tree traversal algorithm, not a data structure.
+- insertion sort (×1): not an answer: A sorting algorithm, not a data structure.
+- integer linear program (×1): not an answer: An optimization problem formulation, not a data structure.
+- integer multi-commodity flow (×1): not an answer: A network flow problem, not a data structure.
+- integer polyhedron (×1): not an answer: A geometric object in optimization, not a data structure.
+- interactive proof system (×1): not an answer: A complexity-theory protocol, not a data structure.
+- interior node (×1): not an answer: A generic tree term for a non-leaf node, not a named data structure.
+- interior-based representation (×1): not an answer: Not a recognized named data structure.
+- internal node (×1): not an answer: A generic tree term for a non-leaf node, not a named data structure.
+- internal sort (×1): not an answer: A category of sorting algorithms, not a data structure.
+- interpolation sort (×1): not an answer: A sorting algorithm, not a data structure.
+- interpolation-sequential search (×1): not an answer: A search algorithm, not a data structure.
+- intersection (×1): not an answer: A set operation, not a data structure.
+- intractable (×1): not an answer: A complexity-class adjective, not a data structure.
+- intro sort (×1): not an answer: Introsort is a sorting algorithm, not a data structure.
+- introsort (×1): not an answer: A hybrid sorting algorithm, not a data structure.
+- introspection sort (×1): not an answer: Not a recognized term; the sorting algorithm is called introsort and is not a data structure.
+- introspective sort (×1): not an answer: Another name for introsort, a sorting algorithm, not a data structure.
+- inverted file (×1): the model's name 'Inverted index' is already in the bank: Inverted file is the standard alternate name for the inverted index, a data structure used in information retrieval.
+- inverted file index (×1): the model's name 'Inverted index' is already in the bank: Another name for the inverted index, a data structure mapping terms to their document locations.
+- irreflexive (×1): not an answer: A property of binary relations, not a data structure.
+- isomorphic (×1): not an answer: A mathematical property, not a data structure.
+- jelly fish structure (×1): not an answer: No recognized data structure by this name; unsure.
+- jellyfish data structure (×1): not an answer: No recognized data structure by this name; unsure.
+- jsort (×1): not an answer: Not a recognized data structure.
+- k th shortest path (×1): not an answer: A graph problem, not a data structure.
+- k th smallest element (×1): not an answer: A selection problem, not a data structure.
+- k-clustering (×1): not an answer: A clustering problem, not a data structure.
+- k-coloring (×1): not an answer: A graph coloring problem, not a data structure.
+- k-connected graph (×1): not an answer: A graph property; graphs are data structures but this names a property, not a specific structure.
+- k-dimensional (×1): not an answer: An incomplete term; the related k-d tree is not named by this alone.
+- k-way merge (×1): not an answer: A merging algorithm, not a data structure.
+- k-way merge sort (×1): not an answer: A sorting algorithm, not a data structure.
+- k-way tree (×1): **to the Inbox** as k-way tree (race): A generic multiway tree term, a family that includes k-ary trees and B-trees.
+- key (×1): not an answer: A generic term for a field used to index data, not a named data structure.
+- knight's tour (×1): not an answer: A chess puzzle, not a data structure.
+- kth shortest path (×1): not an answer: A graph problem, not a data structure.
+- l-reduction (×1): not an answer: A complexity-theory reduction, not a data structure.
+- labeled graph (×1): **to the Inbox** as Labeled graph (leak): A graph whose vertices or edges carry labels, a named graph variant used for storing and querying relational data.
+- language (×1): not an answer: A formal language is a set of strings, not a data structure.
+- last-in (×1): not an answer: An incomplete fragment of LIFO, not a named data structure.
+- lattice (×1): not an answer: A lattice is an algebraic ordering structure, not a data structure.
+- layered digraph (×1): not an answer: A generic description of a directed graph with layers, not an established named data structure.
+- layered graph (×1): not an answer: A generic description of a graph with layers, not an established named data structure.
+- least common multiple (×1): not an answer: A number-theory concept, not a data structure.
+- left rotation (×1): not an answer: A rearrangement operation on sequences or trees, not a data structure.
+- left single rotation (×1): not an answer: A tree-rebalancing operation used in AVL trees, not a data structure itself.
+- level (×1): not an answer: Too vague to name a data structure.
+- level-order traversal (×1): not an answer: A tree traversal algorithm, not a data structure.
+- lexicographical order (×1): not an answer: An ordering concept, not a data structure.
+- linear (×1): not an answer: Too vague to name a data structure.
+- linear congruential generator (×1): not an answer: A pseudorandom number generator algorithm, not a data structure.
+- linear hash (×1): the model's name 'Linear hashing' is already in the bank: Linear hashing is a named dynamic hash table scheme introduced by Litwin in 1980.
+- linear insertion sort (×1): not an answer: A sorting algorithm, not a data structure.
+- linear order (×1): not an answer: A mathematical ordering relation, not a data structure.
+- linear probing sort (×1): not an answer: Linear probing is a hash collision strategy, and no sorting method by that name exists.
+- linear product (×1): not an answer: Not a recognized data structure.
+- linear program (×1): not an answer: An optimization problem formulation, not a data structure.
+- linear search (×1): not an answer: A search algorithm, not a data structure.
+- link (×1): not an answer: Too vague; it is a fragment of linked list at most.
+- list contraction (×1): not an answer: A parallel algorithm technique, not a data structure.
+- little-o notation (×1): not an answer: An asymptotic notation, not a data structure.
+- load factor (×1): not an answer: A hash table metric, not a data structure.
+- local alignment (×1): not an answer: Sequence alignment is an algorithmic problem, not a data structure.
+- local optimum (×1): not an answer: A local optimum is an optimization concept, not a data structure.
+- locality-sensitive hashing (×1): not an answer: LSH is usually described as a hashing method or technique rather than a named data structure.
+- locally optimal (×1): not an answer: This is an adjective describing a solution, not a data structure.
+- logarithmic (×1): not an answer: Logarithmic is a complexity class, not a data structure.
+- longest common subsequence (×1): not an answer: This is a computational problem, not a data structure.
+- longest common substring (×1): not an answer: This is a computational problem, not a data structure.
+- lower bound (×1): not an answer: A lower bound is a complexity concept, not a data structure.
+- lowest common ancestor (×1): not an answer: This is a tree query problem, not a data structure.
+- lucksort (×1): not an answer: Not a real data structure; it is a joke or misspelling.
+- lucky sort (×1): not an answer: Not a real data structure; it is a joke.
+- luckysort (×1): not an answer: Not a real data structure; it is a joke.
+- main index (×1): not an answer: A generic database term, not a named data structure.
+- many-one reduction (×1): not an answer: This is a complexity-theory reduction, not a data structure.
+- marriage problem (×1): not an answer: This is a matching problem, not a data structure.
+- matched edge (×1): not an answer: A matched edge is a graph-theory term, not a data structure.
+- matched vertex (×1): not an answer: A matched vertex is a graph-theory term, not a data structure.
+- matching (×1): not an answer: A matching is a graph concept, not a data structure.
+- matrix multiplication (×1): not an answer: This is an operation, not a data structure.
+- matrix-chain multiplication problem (×1): not an answer: This is a dynamic programming problem, not a data structure.
+- max-heap property (×1): not an answer: This describes a property of a heap, not a data structure itself.
+- maximal independent set (×1): not an answer: This is a graph concept, not a data structure.
+- maximally connected component (×1): not an answer: This is a graph concept, not a data structure.
+- maximum bipartite matching (×1): not an answer: This is a graph problem, not a data structure.
+- maximum-flow problem (×1): not an answer: This is a network optimization problem, not a data structure.
+- maximum-heap property (×1): not an answer: A heap ordering property, not a named data structure.
+- mean (×1): not an answer: A statistical measure, not a data structure.
+- median (×1): not an answer: A statistical measure, not a data structure.
+- meld (×1): not an answer: An operation on mergeable heaps, not a data structure.
+- memoize (×1): not an answer: A caching technique, not a data structure.
+- merge (×1): not an answer: An operation or algorithm, not a data structure.
+- merge exchange sort (×1): not an answer: A sorting algorithm, not a data structure.
+- merge sort (×1): not an answer: A sorting algorithm, not a data structure.
+- mergesort (×1): not an answer: A sorting algorithm, not a data structure.
+- metaphone (×1): not an answer: A phonetic encoding algorithm, not a data structure.
+- midrange (×1): not an answer: A statistical measure, not a data structure.
+- min-heap property (×1): not an answer: A heap ordering property, not a named data structure.
+- minimal code spanning tree (×1): not an answer: Not a recognized name; the closest real term is minimum spanning tree, which is a graph output rather than a named structure.
+- minimal perfect hashing (×1): not an answer: A hashing technique, not a data structure.
+- minimax (×1): not an answer: A game-tree decision algorithm, not a data structure.
+- minimum bounding box (×1): not an answer: A geometric concept used inside spatial indexes, not a named data structure.
+- minimum cost spanning tree (×1): not an answer: A graph problem output, treated here as a concept rather than a named data structure.
+- minimum cut (×1): not an answer: A graph problem concept, not a data structure.
+- minimum spanning tree (×1): not an answer: A graph problem output, treated here as a concept rather than a named data structure.
+- minimum vertex cut (×1): not an answer: A graph problem concept, not a data structure.
+- minmax (×1): not an answer: A game-tree strategy, not a data structure.
+- mixed integer linear program (×1): not an answer: An optimization model, not a data structure.
+- mode (×1): not an answer: A statistical measure, not a data structure.
+- model checking (×1): not an answer: A verification technique, not a data structure.
+- model of computation (×1): not an answer: A theoretical concept, not a data structure.
+- moderately exponential (×1): not an answer: A complexity-class descriptor, not a data structure.
+- monotonically decreasing (×1): not an answer: A mathematical property of sequences, not a data structure.
+- monotonically increasing (×1): not an answer: A mathematical property of sequences, not a data structure.
+- move (×1): not an answer: A generic operation, not a named data structure.
+- move-to-front heuristic (×1): not an answer: A heuristic applied to lists, not a data structure in itself.
+- move-to-root heuristic (×1): not an answer: A heuristic used in self-adjusting trees, not a data structure in itself.
+- multi-commodity flow (×1): not an answer: An optimization problem, not a data structure.
+- multiplication method (×1): not an answer: A hashing technique, not a data structure.
+- multiplicative hashing (×1): not an answer: A hashing technique, not a data structure.
+- multiprefix (×1): not an answer: A parallel operation, not a data structure.
+- multiprocessor model (×1): not an answer: A computational model, not a data structure.
+- multiway decision (×1): not an answer: A control-flow construct, not a data structure.
+- multiway merge (×1): not an answer: A sorting algorithm, not a data structure.
+- n queens (×1): not an answer: A combinatorial puzzle, not a data structure.
+- n-ary function (×1): not an answer: A function arity concept, not a data structure.
+- naive string search (×1): not an answer: A string-matching algorithm, not a data structure.
+- nand (×1): not an answer: A logic gate, not a data structure.
+- nap sack (×1): not an answer: Misspelling of knapsack, which is an optimization problem, not a data structure.
+- napsack (×1): not an answer: Misspelling of knapsack, which is an optimization problem, not a data structure.
+- nearest neighbor (×1): not an answer: A search problem or algorithm class, not a data structure.
+- negation (×1): not an answer: A logical operation, not a data structure.
+- network flow (×1): not an answer: A graph optimization problem, not a data structure.
+- network flow problem (×1): not an answer: A graph optimization problem, not a data structure.
+- next state (×1): not an answer: A generic automaton concept, not a data structure.
+- node (×1): not an answer: A generic building block of data structures, not a named data structure.
+- nonbalanced merge (×1): not an answer: Describes a merge pattern in external sorting, not a data structure.
+- nonbalanced merge sort (×1): not an answer: A sorting algorithm, not a data structure.
+- nondeterministic finite automaton (×1): not an answer: A computational model from automata theory, not a data structure.
+- nondeterministic finite state machine (×1): not an answer: Another name for a computational model, not a data structure.
+- nondeterministic finite tree automaton (×1): not an answer: A computational model for trees, not a data structure.
+- nondeterministic polynomial time (×1): not an answer: A complexity class, not a data structure.
+- nondeterministic tree automaton (×1): not an answer: A computational model, not a data structure.
+- nonterminal node (×1): not an answer: A generic role of a node in a tree, not a named data structure.
+- nor (×1): not an answer: A logic gate, not a data structure.
+- not (×1): not an answer: A logic operator, not a data structure.
+- null tree (×1): not an answer: Not a recognised named data structure; unsure.
+- nullary function (×1): not an answer: A function with zero arguments, not a data structure.
+- o notation (×1): not an answer: An asymptotic notation, not a data structure.
+- objective function (×1): not an answer: An optimization concept, not a data structure.
+- oblivious algorithm (×1): not an answer: A class of algorithms, not a data structure.
+- oblivious binary decision diagram (×1): **to the Inbox** as oblivious binary decision diagram (heisenbug): A named variant of binary decision diagrams used to represent Boolean functions in the literature.
+- occurrence (×1): not an answer: A general word, not a data structure.
+- octtree (×1): the model's name 'octree' is already in the bank: A tree structure partitioning 3D space into eight children per node, widely used in graphics and games.
+- odd shaped array (×1): the model's name 'jagged array' is **in the Inbox only: still rejected in play**: An array whose rows can have different lengths, commonly called a jagged or ragged array.
+- off-line algorithm (×1): not an answer: A class of algorithms, not a data structure.
+- offset (×1): not an answer: A general position value, not a data structure.
+- omega (×1): not an answer: A Greek letter, used in asymptotic notation, not a data structure.
+- omicron (×1): not an answer: A Greek letter, not a data structure.
+- on-line algorithm (×1): not an answer: A class of algorithms, not a data structure.
+- one-based indexing (×1): not an answer: An indexing convention, not a data structure.
+- one-dimensional (×1): not an answer: A dimensionality description, not a named data structure.
+- open addressing (×1): not an answer: A hash collision-resolution technique, not a data structure.
+- optimal (×1): not an answer: An adjective, not a named data structure.
+- optimal cost (×1): not an answer: A quantity from optimization, not a data structure.
+- optimal hashing (×1): not an answer: A general concept, not a named data structure.
+- optimal merge (×1): not an answer: An algorithmic pattern, not a data structure.
+- optimal mismatch (×1): not an answer: Not a recognised data structure.
+- optimal polygon triangulation problem (×1): not an answer: A computational geometry problem, not a data structure.
+- optimal polyphase merge (×1): not an answer: A sorting/merging algorithm, not a data structure.
+- optimal polyphase merge sort (×1): not an answer: A sorting algorithm, not a data structure.
+- optimal solution (×1): not an answer: A generic optimization term, not a data structure.
+- optimal triangulation problem (×1): not an answer: A geometry problem, not a data structure.
+- optimal value (×1): not an answer: A generic optimization term, not a data structure.
+- optimization problem (×1): not an answer: A class of problems, not a data structure.
+- or (×1): not an answer: A logical operator, not a data structure.
+- oracle set (×1): not an answer: A complexity-theory concept, not a data structure.
+- oracle tape (×1): not an answer: A Turing machine concept, not a data structure.
+- order (×1): not an answer: A generic word, not a named data structure.
+- order-preserving hash (×1): not an answer: A hash function property, not a named data structure.
+- order-preserving minimal perfect hashing (×1): **to the Inbox** as Order-preserving minimal perfect hashing (heisenbug): A named minimal perfect hash function variant studied as a data structure in the literature.
+- ordered (×1): not an answer: An adjective, not a named data structure.
+- ordered binary decision diagram (×1): already added to the Inbox earlier in this run: A named canonical data structure for Boolean functions, a variant of BDDs.
+- oriented acyclic graph (×1): the model's name 'Directed acyclic graph' is already in the bank: This is the standard graph structure DAG, under its usual name.
+- oriented tree (×1): **to the Inbox** as Oriented tree (race): A named graph-theory structure: a tree with oriented edges, i.e. a directed tree.
+- original research (×1): not an answer: Not a data structure.
+- orthogonal drawing (×1): not an answer: A graph-drawing concept, not a data structure.
+- orthogonally convex rectilinear polygon (×1): not an answer: A geometric shape, not a data structure.
+- oscillating merge sort (×1): not an answer: A sorting algorithm, not a data structure.
+- out-degree (×1): not an answer: A graph property (number of outgoing edges), not a data structure.
+- p-way merge sort (×1): not an answer: A sorting algorithm, not a data structure.
+- packing (×1): not an answer: A general term for an arrangement or technique, not a named data structure.
+- padding argument (×1): not an answer: A proof technique in complexity theory, not a data structure.
+- parallel computation thesis (×1): not an answer: A hypothesis about parallel computation models, not a data structure.
+- parallel prefix computation (×1): not an answer: An algorithmic operation (prefix sums), not a data structure.
+- parallel random-access machine (×1): not an answer: A theoretical computational model, not a data structure.
+- parallel search (×1): not an answer: A general search approach, not a data structure.
+- parent (×1): not an answer: A relationship between tree nodes, not a data structure.
+- partial function (×1): not an answer: A mathematical concept, not a data structure.
+- partial order (×1): not an answer: A mathematical relation, not a data structure.
+- partial recursive function (×1): not an answer: A computability-theory concept, not a data structure.
+- partially decidable problem (×1): not an answer: A computability-theory concept, not a data structure.
+- partially dynamic graph problem (×1): not an answer: A class of algorithmic problems, not a data structure.
+- partially ordered set (×1): not an answer: A mathematical object (poset), not a data structure in the storage sense.
+- partially persistent data structure (×1): **to the Inbox** as partially persistent data structure (heisenbug): A named class of data structure that keeps access to past versions, from the persistence literature (Driscoll et al.).
+- partition (×1): not an answer: Too general here; it names a division of a set or an algorithmic step, not a specific data structure.
+- path (×1): not an answer: A graph concept (a sequence of edges), not a data structure.
+- path cover (×1): not an answer: A graph-theory concept, not a data structure.
+- path system problem (×1): not an answer: A computational problem, not a data structure.
+- pattern (×1): not an answer: Too general, not a named data structure.
+- pattern element (×1): not an answer: Not a named data structure.
+- perfect binary tree (×1): **to the Inbox** as perfect binary tree (npe): A standard named tree variant in which every internal node has two children and all leaves share the same depth.
+- perfect hashing (×1): **to the Inbox** as perfect hashing (race): A named hashing scheme, implemented as a perfect hash table, with no collisions for a fixed key set.
+- perfect k -ary tree (×1): **to the Inbox** as perfect k-ary tree (heisenbug): The k-ary generalization of the perfect binary tree, with all leaves at the same depth and every internal node having k children.
+- perfect match (×1): not an answer: A graph-theory term for a matching that covers every vertex, not a data structure.
+- perfect matching (×1): not an answer: A graph-theory concept, not a data structure.
+- perfect shuffle (×1): not an answer: A permutation operation on sequences, not a data structure.
+- performance guarantee (×1): not an answer: A generic algorithm-analysis term, not a data structure.
+- performance ratio (×1): not an answer: An approximation-analysis metric, not a data structure.
+- permutation (×1): not an answer: A mathematical arrangement of elements, not a named data structure.
+- permutation sort (×1): not an answer: A sorting algorithm, not a data structure.
+- permute (×1): not an answer: A verb for rearranging elements, not a data structure.
+- persistant data structure (×1): **to the Inbox** as persistent data structure (leak): Misspelling of persistent data structure, which preserves prior versions when modified.
+- persistent data structure (×1): already added to the Inbox earlier in this run: A data structure that preserves previous versions of itself when it is modified.
+- persistent data structure with confluence (×1): the model's name 'confluently persistent data structure' is **in the Inbox only: still rejected in play**: The named Driscoll et al. variant in which versions can be combined, not just branched.
+- phonetic coding (×1): not an answer: A name-matching algorithm family such as Soundex, not a data structure.
+- phonetic encoding (×1): not an answer: A string-matching algorithm, not a data structure.
+- phonetic matching (×1): not an answer: A string-matching technique, not a data structure.
+- phonetic string match (×1): not an answer: A string-matching technique, not a data structure.
+- pigeonhole sort (×1): not an answer: A sorting algorithm, not a data structure.
+- planar graph (×1): not an answer: A class of graphs defined by its drawability, not a named data structure.
+- planar straight-line graph (×1): not an answer: A geometric graph class, and I am unsure it is treated as a named data structure.
+- planarity (×1): not an answer: A graph property, not a data structure.
+- planarization (×1): not an answer: A graph-drawing technique, not a data structure.
+- point access method (×1): **to the Inbox** as point access method (heisenbug): A named class of spatial index structures for point data, such as kd-trees and grid files.
+- pointer jumping (×1): not an answer: A parallel algorithmic technique, not a data structure.
+- pointer machine (×1): not an answer: It is an abstract model of computation, not a data structure.
+- poissonization (×1): not an answer: It is a probabilistic analysis technique, not a data structure.
+- polychotomy (×1): not an answer: It is a general English word for division into many parts, not a computing term.
+- polyhedron (×1): not an answer: It is a geometric object, not a data structure.
+- polylogarithmic (×1): not an answer: It is a complexity-bound adjective, not a data structure.
+- polynomial (×1): not an answer: It is a mathematical expression, not a data structure.
+- polynomial hierarchy (×1): not an answer: It is a complexity-theory class hierarchy, not a data structure.
+- polynomial time (×1): not an answer: It is a running-time bound, not a data structure.
+- polynomial-time algorithm (×1): not an answer: It is a class of algorithms, not a data structure.
+- polynomial-time approximation scheme (×1): not an answer: It is an approximation-algorithm concept, not a data structure.
+- polynomial-time reduction (×1): not an answer: It is a complexity-theory proof technique, not a data structure.
+- polyphase merge (×1): not an answer: It is a sorting/merging technique, not a data structure.
+- polyphase merge sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- polytope (×1): not an answer: It is a geometric object, not a data structure.
+- poset (×1): not an answer: It is an abstract mathematical structure, not a named data structure in common use.
+- postfix traversal (×1): not an answer: It is a tree traversal order, not a data structure.
+- postman sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- postman's sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- postorder traversal (×1): not an answer: It is a tree traversal order, not a data structure.
+- potential function (×1): not an answer: It is an amortized-analysis technique, not a data structure.
+- predicate (×1): not an answer: It is a logical or boolean-valued function concept, not a data structure.
+- prefix (×1): not an answer: It is a notation term or string part, not a named data structure.
+- prefix code (×1): not an answer: It is an encoding scheme, not a data structure.
+- prefix sums (×1): not an answer: It is an algorithmic technique, not a named data structure.
+- prefix traversal (×1): not an answer: It is a tree traversal order, not a data structure.
+- preorder traversal (×1): not an answer: A method of visiting tree nodes, not a data structure.
+- primary clustering (×1): not an answer: A collision phenomenon in open-addressing hash tables, not a data structure.
+- primitive algorithm (×1): not an answer: Not a named data structure.
+- primitive recursive (×1): not an answer: A class of computable functions, not a data structure.
+- principle of optimality (×1): not an answer: A dynamic programming principle, not a data structure.
+- priority queue ordering (×1): not an answer: Describes an ordering property rather than naming a data structure.
+- prisoner's dilemma (×1): not an answer: A game-theory scenario, not a data structure.
+- probabilistic algorithm (×1): not an answer: A class of algorithms, not a data structure.
+- probabilistically checkable proof (×1): not an answer: A complexity-theory concept, not a data structure.
+- probe sequence (×1): not an answer: A hashing term for the order of probed slots, not a data structure.
+- procedure (×1): not an answer: A programming construct, not a data structure.
+- process algebra (×1): not an answer: A formal method for concurrent processes, not a data structure.
+- prop list (×1): the model's name 'property list' is **in the Inbox only: still rejected in play**: A Lisp-family structure of alternating keys and values, abbreviated here as 'prop list'.
+- proper (×1): not an answer: Not a named data structure.
+- proper coloring (×1): not an answer: A graph-theory concept, not a data structure.
+- proper subset (×1): not an answer: A set-theory relation, not a data structure.
+- pseudorandom number (×1): not an answer: A generated value, not a data structure.
+- purely functional language (×1): not an answer: A programming language category, not a data structure.
+- push-down store (×1): **to the Inbox** as pushdown store (race): Automata-theory term for a stack, a LIFO data structure.
+- pushdown (×1): the model's name 'pushdown store' is **in the Inbox only: still rejected in play**: Short for pushdown store, the automata-theory term for a stack.
+- pushdown automaton (×1): not an answer: An abstract machine, not a data structure.
+- pushdown transducer (×1): not an answer: An abstract machine, not a data structure.
+- qmsort (×1): not an answer: Not a recognized data structure or named sorting algorithm.
+- qsort (×1): not an answer: Quicksort is a sorting algorithm, not a data structure.
+- quadratic hashing (×1): not an answer: A collision-resolution probing scheme, not a data structure.
+- quadratic probing (×1): not an answer: It is a collision-resolution probing strategy for hash tables, not a data structure itself.
+- quadtree complexity theorem (×1): not an answer: No such named theorem exists; a quadtree is a data structure, but this is a theorem name.
+- quantum computation (×1): not an answer: A computing paradigm, not a data structure.
+- quick search (×1): not an answer: A generic search method, not a named data structure.
+- quick select (×1): not an answer: An algorithm for selecting the k-th element, not a data structure.
+- quick sort (×1): not an answer: A sorting algorithm, not a data structure.
+- quick-er sort (×1): not an answer: A joke name, not a real structure or algorithm.
+- quickselect (×1): not an answer: A selection algorithm, not a data structure.
+- quicksort (×1): not an answer: A sorting algorithm, not a data structure.
+- r.e. language (×1): not an answer: A formal language class from computability theory, not a data structure.
+- radix sort (×1): not an answer: A sorting algorithm, not a data structure.
+- random access machine (×1): not an answer: A theoretical computational model, not a data structure.
+- random number generator (×1): not an answer: Produces random values; it does not store or organize data.
+- random search (×1): not an answer: A search strategy, not a data structure.
+- randomized algorithm (×1): not an answer: A broad class of algorithms, not a data structure.
+- randomized complexity (×1): not an answer: A complexity-theory concept, not a data structure.
+- randomized polynomial time (×1): not an answer: A complexity class, not a data structure.
+- randomized rounding (×1): not an answer: An approximation technique, not a data structure.
+- range (×1): not an answer: Too generic; not a named data structure.
+- range sort (×1): not an answer: Not a recognized named sorting algorithm or data structure.
+- rank (×1): not an answer: A generic term (or a union-find heuristic), not a named data structure.
+- rapid sort (×1): not an answer: Not a recognized named sorting algorithm or data structure.
+- reachability (×1): not an answer: A graph property or query, not a data structure.
+- reachable (×1): not an answer: An adjective describing graph nodes, not a data structure.
+- rebalance (×1): not an answer: An operation performed on trees, not a data structure.
+- recognizer (×1): not an answer: A recognizer is an automaton or decision procedure, not a data structure.
+- rectilinear (×1): not an answer: Describes geometry (axis-aligned), not a data structure.
+- rectilinear distance (×1): not an answer: A distance metric, not a data structure.
+- recurrence equations (×1): not an answer: A mathematical concept used in algorithm analysis, not a data structure.
+- recurrence relation (×1): not an answer: A mathematical concept used in algorithm analysis, not a data structure.
+- recurrences (×1): not an answer: A mathematical concept, not a data structure.
+- recursion termination (×1): not an answer: A programming concept about base cases, not a data structure.
+- recursion tree (×1): not an answer: An analysis technique for recurrences, not a data structure in use.
+- recursive data structure (×1): not an answer: A general category, not a named instance of a data structure.
+- recursive doubling (×1): not an answer: An algorithmic technique, not a data structure.
+- recursive language (×1): not an answer: A formal-language class from computability theory, not a data structure.
+- recursively enumerable language (×1): not an answer: A formal-language class from computability theory, not a data structure.
+- recursively solvable (×1): not an answer: A computability property, not a data structure.
+- reduced basis (×1): not an answer: A lattice-reduction concept from mathematics, not a data structure.
+- reduced digraph (×1): not an answer: A graph-theory concept, not a named data structure.
+- reduced ordered binary decision diagram (×1): **to the Inbox** as Reduced Ordered Binary Decision Diagram (heisenbug): A canonical data structure for representing Boolean functions, though obscure outside formal methods and EDA.
+- reduction (×1): not an answer: A general technique or relation between problems, not a data structure.
+- reflexive (×1): not an answer: A property of relations, not a data structure.
+- regular decomposition (×1): not an answer: A spatial decomposition technique, not a named data structure.
+- rehashing (×1): not an answer: A technique for resizing hash tables, not a data structure itself.
+- relate (×1): not an answer: A verb, not a data structure.
+- relation (×1): not an answer: A mathematical or database concept, not a data structure by itself.
+- relative performance guarantee (×1): not an answer: An approximation-algorithm concept, not a data structure.
+- relaxation (×1): not an answer: An optimization or algorithmic technique, not a data structure.
+- relaxed balance (×1): not an answer: A property of balancing schemes, not a data structure by itself.
+- repeated squaring (×1): not an answer: It is an exponentiation technique, not a data structure.
+- rescalable (×1): not an answer: Not a recognized named data structure.
+- reservoir sampling (×1): not an answer: It is a sampling algorithm, not a data structure.
+- restricted universe sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- rho-approximation algorithm (×1): not an answer: It is an approximation algorithm, not a data structure.
+- right rotation (×1): not an answer: It is a tree-rebalancing operation, not a data structure.
+- right single rotation (×1): not an answer: It is a rebalancing operation used in AVL trees, not a data structure.
+- right-threaded tree (×1): **to the Inbox** as Right-threaded binary tree (leak): A threaded binary tree variant that stores right-child threads in null pointers, documented in standard algorithms texts.
+- robinhood hashing (×1): **to the Inbox** as Robin Hood hashing (leak): A named open-addressing hash table scheme that reduces probe-length variance, described in the literature.
+- robots (×1): not an answer: Not a data structure; it may refer to robots.txt, which is a file, not a structure.
+- root (×1): not an answer: A tree node concept, not a named data structure.
+- root balance (×1): not an answer: Not a recognized named data structure.
+- rooted tree (×1): **to the Inbox** as Rooted tree (npe): A tree with a designated root, a standard structure for organizing hierarchical data.
+- rotate left (×1): not an answer: It is a tree-rebalancing operation, not a data structure.
+- rotate right (×1): not an answer: It is a tree-rebalancing operation, not a data structure.
+- rotation (×1): not an answer: A generic operation, not a named data structure.
+- rough graph (×1): not an answer: Not a recognized named data structure.
+- run time (×1): not an answer: A measure of execution duration, not a data structure.
+- saturated edge (×1): not an answer: A flow-network concept, not a data structure.
+- scan (×1): not an answer: An operation for traversing data, not a data structure.
+- search (×1): not an answer: An operation, not a data structure.
+- search tree property (×1): not an answer: A property of search trees, not a data structure.
+- secant search (×1): not an answer: A root-finding method, not a data structure.
+- secondary clustering (×1): not an answer: A hashing phenomenon, not a data structure.
+- segment (×1): not an answer: Too generic; the named structure is the segment tree, and this does not name one.
+- select and partition (×1): not an answer: It names a selection algorithm, not a data structure.
+- select k th element (×1): not an answer: It names a selection algorithm or problem, not a data structure.
+- select mode (×1): not an answer: It describes a statistical operation, not a data structure.
+- selection problem (×1): not an answer: It names a computational problem, not a data structure.
+- selection sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- self-adjusting binary search tree (×1): the model's name 'Splay tree' is already in the bank: The phrase describes splay trees, a real self-adjusting binary search tree from Sleator and Tarjan.
+- self-loop (×1): not an answer: It is a graph edge concept, not a data structure.
+- self-organizing sequential search (×1): the model's name 'Self-organizing list' is already in the bank: The phrase refers to self-organizing lists, such as move-to-front and transpose lists, which are real data structures.
+- semidefinite programming (×1): not an answer: It is an optimization technique, not a data structure.
+- separation theorem (×1): not an answer: It is a mathematical result, not a data structure.
+- sequential search (×1): not an answer: It is a search algorithm, not a data structure.
+- set complement (×1): not an answer: It is a set operation, not a data structure.
+- set cover (×1): not an answer: It is an optimization problem, not a data structure.
+- set covering problem (×1): not an answer: It is an optimization problem, not a data structure.
+- set difference (×1): not an answer: It is a set operation, not a data structure.
+- set intersection (×1): not an answer: It is a set operation, not a data structure.
+- set packing (×1): not an answer: It is an optimization problem, not a data structure.
+- set union (×1): not an answer: It is a set operation; the related union-find is a data structure but this phrase alone is not.
+- shadow merge (×1): not an answer: It is not a recognized data structure or named term.
+- shadow merge insert (×1): not an answer: The real term is merge insertion, a sorting algorithm, not a data structure.
+- shaker sort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- shared memory (×1): not an answer: It is a memory-access concept, not a data structure.
+- shellsort (×1): not an answer: It is a sorting algorithm, not a data structure.
+- short cutting (×1): not an answer: It is not a recognized data structure or named term.
+- shortcutting (×1): not an answer: It names an operation such as path compression, not a data structure.
+- shortest common supersequence (×1): not an answer: A string problem, not a data structure.
+- shortest common superstring (×1): not an answer: A string problem, not a data structure.
+- shortest path (×1): not an answer: A graph problem, not a data structure.
+- shortest spanning tree (×1): not an answer: Not a standard name; the usual term is minimum spanning tree, which is an output of an algorithm rather than a named data structure.
+- shuffle (×1): not an answer: A generic operation, not a named data structure.
+- shuffle sort (×1): not an answer: Not a recognized named data structure or standard algorithm.
+- shuttle sort (×1): not an answer: A sorting algorithm variant, not a data structure.
+- sibling (×1): not an answer: A relationship between tree nodes, not a data structure.
+- signature (×1): not an answer: A generic term with no specific named data structure.
+- simple merge (×1): not an answer: A generic merge operation, not a data structure.
+- simple path (×1): not an answer: A graph concept, not a data structure.
+- simple tabulation hash function (×1): not an answer: A hash function, not a data structure.
+- simple uniform hashing (×1): not an answer: An analytical assumption about hashing, not a data structure.
+- simplex (×1): not an answer: Refers to the simplex method or a geometric shape, not a data structure.
+- simulated annealing (×1): not an answer: An optimization algorithm, not a data structure.
+- simulation theorem (×1): not an answer: A complexity-theory result, not a data structure.
+- single program multiple data (×1): not an answer: A parallel programming model, not a data structure.
+- single-destination shortest-path problem (×1): not an answer: A graph problem, not a data structure.
+- single-pair shortest-path problem (×1): not an answer: A graph problem, not a data structure.
+- single-source shortest-path problem (×1): not an answer: A graph problem, not a data structure.
+- singularity analysis (×1): not an answer: A mathematical technique, not a data structure.
+- sink (×1): not an answer: A flow-network vertex concept, not a data structure.
+- sink sort (×1): not an answer: Not a recognized named data structure or standard algorithm.
+- sinking sort (×1): not an answer: A informal name for bubble sort, which is an algorithm, not a data structure.
+- skd-tree (×1): not an answer: Not a recognized named data structure; the known name is kd-tree.
+- skew symmetry (×1): not an answer: A matrix property, not a data structure.
+- skip search (×1): not an answer: An operation on skip lists, not a data structure itself.
+- slope selection (×1): not an answer: A sorting algorithm, not a data structure.
+- smoothsort (×1): not an answer: A sorting algorithm, not a data structure.
+- solvable (×1): not an answer: Not a data structure.
+- sort (×1): not an answer: An operation, not a data structure.
+- sort in place (×1): not an answer: A property of sorting algorithms, not a data structure.
+- sort in-place (×1): not an answer: A property of sorting algorithms, not a data structure.
+- sorted-string table (×1): the model's name 'SSTable' is **in the Inbox only: still rejected in play**: A real on-disk sorted key-value structure used in LevelDB, RocksDB and Bigtable.
+- sorting algorithm (×1): not an answer: A category of algorithms, not a data structure.
+- soundex (×1): not an answer: A phonetic encoding algorithm, not a data structure.
+- source (×1): not an answer: Not a named data structure.
+- source-target directed acyclic graph (×1): the model's name 'Directed acyclic graph' is already in the bank: A DAG is a real graph data structure; the source and target are just a designated pair of vertices.
+- space ordering method (×1): not an answer: Not a recognised named data structure.
+- space-constructible function (×1): not an answer: A complexity-theory concept, not a data structure.
+- spanning tree (×1): not an answer: A subgraph concept produced by graph algorithms, not a named data structure.
+- sparse array (×1): **to the Inbox** as Sparse array (leak): A real structure for storing arrays with mostly empty entries, e.g. as hash-based or list-of-entries storage.
+- sparse graph (×1): not an answer: A description of graph density, not a specific data structure.
+- sparsity (×1): not an answer: A property of data, not a data structure.
+- spatial access method (×1): not an answer: A category of indexing structures, not a single named structure.
+- splaying (×1): not an answer: An operation used in splay trees, not a data structure.
+- square root (×1): not an answer: A mathematical operation, not a data structure.
+- stable (×1): not an answer: A property of sorting algorithms, not a data structure.
+- stack tree (×1): not an answer: Not a recognised named data structure.
+- star encoding (×1): not an answer: Not a recognised named data structure.
+- star-shaped polygon (×1): not an answer: A geometric shape, not a data structure.
+- start state (×1): not an answer: An automaton concept, not a data structure.
+- state (×1): not an answer: Too generic and not a data structure.
+- state machine (×1): not an answer: A computational model, not a data structure.
+- state transition (×1): not an answer: An automaton concept, not a data structure.
+- static (×1): not an answer: A keyword or qualifier, not a named data structure.
+- stooge sort (×1): not an answer: A sorting algorithm, not a data structure.
+- straight-line drawing (×1): not an answer: A graph drawing style, not a data structure.
+- strand sort (×1): not an answer: A sorting algorithm, not a data structure.
+- strictly decreasing (×1): not an answer: A property of a sequence, not a data structure.
+- strictly increasing (×1): not an answer: A property of a sequence, not a data structure.
+- string editing problem (×1): not an answer: A computational problem, not a data structure.
+- string matching on ordered alphabets (×1): not an answer: A string matching problem, not a data structure.
+- string matching with mismatches (×1): not an answer: A string matching problem, not a data structure.
+- string search (×1): not an answer: A generic task, not a data structure.
+- string searching (×1): not an answer: A generic task, not a data structure.
+- string similarity search (×1): not an answer: A search task, not a data structure.
+- strip packing (×1): not an answer: An optimization problem, not a data structure.
+- strongly connected component (×1): not an answer: A graph concept, not a data structure.
+- strongly connected graph (×1): not an answer: A graph property, not a data structure.
+- strsrch (×1): not an answer: Not a recognised named data structure.
+- stupid sort (×1): not an answer: A sorting algorithm, not a data structure.
+- subadditive ergodic theorem (×1): not an answer: A mathematical theorem, not a data structure.
+- subgraph (×1): not an answer: A graph concept, not a data structure.
+- subgraph isomorphism (×1): not an answer: A graph problem, not a data structure.
+- sublinear time algorithm (×1): not an answer: A class of algorithms, not a data structure.
+- subsequence (×1): not an answer: A sequence concept, not a data structure.
+- subset (×1): not an answer: A set relation, not a data structure.
+- subtree (×1): not an answer: A part of a tree, not a named data structure.
+- subword (×1): not an answer: A string concept, not a data structure.
+- suffix (×1): not an answer: Too generic; only named structures like suffix arrays or suffix trees count.
+- suffix automaton (×1): already added to the Inbox earlier in this run: A real string-indexing automaton (also called a DAWG) that stores all suffixes of a string.
+- superimposed code (×1): not an answer: A coding scheme used in indexing, not clearly a data structure.
+- superset (×1): not an answer: A set relation, not a data structure.
+- supersink (×1): not an answer: A flow-network construction term, not a data structure.
+- supersource (×1): not an answer: A flow-network construction term, not a data structure.
+- symmetric (×1): not an answer: An adjective, not a data structure.
+- symmetric set difference (×1): not an answer: A set operation, not a data structure.
+- symmetric traversal (×1): not an answer: A traversal method, not a data structure.
+- symmetrical traversal (×1): not an answer: A traversal method, not a data structure.
+- symmetrically linked list (×1): not an answer: Not confidently a standard named structure, so judged unsure.
+- tabulation hashing (×1): not an answer: A hash function scheme rather than a data structure itself.
+- taco sort (×1): not an answer: A joke name, not a real sorting algorithm or data structure.
+- tacosort (×1): not an answer: A joke name, not a real sorting algorithm or data structure.
+- tail (×1): not an answer: A generic term, not a named data structure.
+- talk page (×1): not an answer: A wiki discussion page, not a data structure.
+- target (×1): not an answer: A generic term, not a data structure.
+- taxi cab metric (×1): not an answer: A distance function, not a data structure.
+- temporal logic (×1): not an answer: A formal logic, not a data structure.
+- terminal (×1): not an answer: A generic term, not a named data structure.
+- terminal node (×1): not an answer: A leaf node is a component of a tree, not a named data structure.
+- text (×1): not an answer: Text is a generic kind of data, not a named data structure.
+- text match (×1): not an answer: This is an operation on text, not a data structure.
+- text searching (×1): not an answer: This is an activity, not a data structure.
+- theta (×1): not an answer: Theta is asymptotic notation, not a data structure.
+- those who contributed definitions (×1): not an answer: This is not a data structure.
+- threaded tree (×1): the model's name 'Threaded binary tree' is already in the bank: A threaded binary tree is a named binary tree variant whose null pointers link to in-order neighbours.
+- three-way merge sort (×1): not an answer: This is a sorting algorithm variant, not a data structure.
+- three-way radix quicksort (×1): not an answer: This is a sorting algorithm, not a data structure.
+- time complexities (×1): not an answer: This is an analysis concept, not a data structure.
+- time-constructible function (×1): not an answer: This is a complexity-theory concept, not a data structure.
+- time/space complexity (×1): not an answer: This is an analysis concept, not a data structure.
+- top sort (×1): not an answer: Topological sort is an algorithm, not a data structure.
+- top-down radix sort (×1): not an answer: This is a sorting algorithm, not a data structure.
+- top-down tree automaton (×1): not an answer: This is a formal computational model, not a data structure for storing data.
+- topological order (×1): not an answer: This is an ordering of graph vertices, not a data structure.
+- topological sort (×1): not an answer: This is an algorithm, not a data structure.
+- topology tree (×1): **to the Inbox** as Topology tree (heisenbug): A topology tree is a data structure for dynamic graph connectivity, introduced by Frederickson.
+- total function (×1): not an answer: This is a mathematical concept, not a data structure.
+- total order (×1): not an answer: This is a mathematical relation, not a data structure.
+- totally decidable language (×1): not an answer: This is a computability concept, not a data structure.
+- totally decidable problem (×1): not an answer: This is a computability concept, not a data structure.
+- totally undecidable problem (×1): not an answer: This is a computability concept, not a data structure.
+- tour (×1): not an answer: On its own this is not a named data structure.
+- tournament (×1): not an answer: Unqualified, this is ambiguous and not clearly a named data structure.
+- tournament sort (×1): not an answer: It is a sorting algorithm based on a tournament tree, not a data structure.
+- towers of Hanoi (×1): not an answer: It is a recursive puzzle, not a data structure.
+- tractable (×1): not an answer: It is an adjective describing problem complexity, not a data structure.
+- transition (×1): not an answer: It is a generic term from automata theory, not a data structure.
+- transition function (×1): not an answer: It is a function in automata theory, not a data structure.
+- transitive (×1): not an answer: It is an adjective describing relations, not a data structure.
+- transitive closure (×1): not an answer: It is a graph operation or concept, not a data structure.
+- transitive reduction (×1): not an answer: It is a graph operation or concept, not a data structure.
+- transpose sequential search (×1): not an answer: It is a self-organizing search heuristic, not a named data structure.
+- traveling salesman problem (×1): not an answer: It is an optimization problem, not a data structure.
+- travelling salesman problem (×1): not an answer: It is an optimization problem, not a data structure.
+- tree automaton (×1): not an answer: It is a formal computational model, not a data structure.
+- tree contraction (×1): not an answer: It is a parallel algorithm technique, not a data structure.
+- tree editing problem (×1): not an answer: It is a computational problem, not a data structure.
+- tree sort (×1): not an answer: It is a sorting algorithm that uses a binary search tree, not a data structure itself.
+- tree traversal (×1): not an answer: It is an operation on trees, not a data structure.
+- treesort (×1): not an answer: It is a sorting algorithm that uses a binary search tree, not a data structure itself.
+- triangle inequality (×1): not an answer: It is a mathematical property of metrics, not a data structure.
+- triconnected graph (×1): not an answer: It is a graph property, not a data structure.
+- trinary function (×1): not an answer: It is a function with three arguments, not a data structure.
+- tripartition (×1): not an answer: It is a partitioning concept, not a data structure.
+- twisted tabulation hashing (×1): not an answer: It is a hash function construction, not a data structure.
+- two-dimensional (×1): not an answer: It is an adjective, not a data structure.
+- two-terminal dag (×1): not an answer: It is a graph category, not a named data structure.
+- two-way linked list (×1): the model's name 'doubly linked list' is already in the bank: A two-way linked list is another name for a doubly linked list, a common data structure.
+- two-way list (×1): the model's name 'doubly linked list' is already in the bank: A two-way list is another name for a doubly linked list, a named linked-list structure.
+- two-way merge sort (×1): not an answer: This is a sorting algorithm variant, not a data structure.
+- unary function (×1): not an answer: This is a function concept, not a data structure.
+- unbiased coin flipping algorithm (×1): not an answer: This is a randomized algorithm, not a data structure.
+- unbounded knapsack problem (×1): not an answer: This is an optimization problem, not a data structure.
+- uncomputable function (×1): not an answer: This is a computability concept, not a data structure.
+- uncomputable problem (×1): not an answer: This is a computability concept, not a data structure.
+- undecidable language (×1): not an answer: This is a computability concept, not a data structure.
+- undecidable problem (×1): not an answer: This is a computability concept, not a data structure.
+- uniform circuit complexity (×1): not an answer: This is a complexity-theory concept, not a data structure.
+- uniform circuit family (×1): not an answer: This is a complexity-theory concept, not a data structure.
+- uniform greedy algorithm (×1): not an answer: This is an algorithm, not a data structure.
+- uniform hashing (×1): not an answer: This is an analytical assumption about hashing, not a data structure.
+- union of automata (×1): not an answer: This is an operation on automata, not a data structure.
+- universal hashing (×1): not an answer: This is a hashing technique used within hash tables, not a data structure itself.
+- universal state (×1): not an answer: This is a Turing-machine concept, not a data structure.
+- universe (×1): not an answer: This is a generic set-theory term, not a named data structure.
+- unranking (×1): not an answer: This is a combinatorial operation, not a data structure.
+- unsolvable problem (×1): not an answer: This is a computability concept, not a data structure.
+- unsorted list (×1): not an answer: This is a generic description of a state, not a named data structure.
+- values (×1): not an answer: This is a generic word, not a named data structure.
+- vehicle routing problem (×1): not an answer: This is an optimization problem, not a data structure.
+- verifiably mention (×1): not an answer: This is not a recognised term.
+- vertex (×1): not an answer: This is a graph element, not a data structure by itself.
+- vertex coloring (×1): not an answer: This is a graph problem, not a data structure.
+- vertex connectivity (×1): not an answer: A graph property, not a data structure.
+- vertex cover (×1): not an answer: A graph problem, not a data structure.
+- vertex covering problem (×1): not an answer: A graph optimization problem, not a data structure.
+- vertical visibility map (×1): not an answer: Not a recognized named data structure.
+- virtual hashing (×1): not an answer: Not a recognized named data structure.
+- visible (×1): not an answer: Not a data structure name.
+- walk (×1): not an answer: A graph traversal concept, not a data structure.
+- weak-heap sort (×1): not an answer: A sorting algorithm; the weak heap itself is the data structure.
+- weighted (×1): not an answer: An adjective, not a named data structure.
+- weighted digraph (×1): **to the Inbox** as weighted digraph (leak): A named graph variant, a real data structure for storing networks with weighted directed edges.
+- window (×1): not an answer: A sliding-window technique, not a data structure.
+- witness (×1): not an answer: A proof concept, not a data structure.
+- work (×1): not an answer: A cost measure, not a data structure.
+- work-depth model (×1): not an answer: A parallel computation model, not a data structure.
+- work-efficient (×1): not an answer: An algorithm property, not a data structure.
+- work-preserving (×1): not an answer: An algorithm property, not a data structure.
+- worst case (×1): not an answer: An analysis concept, not a data structure.
+- worst-case cost (×1): not an answer: An analysis measure, not a data structure.
+- worst-case execution time (×1): not an answer: A timing measure, not a data structure.
+- worst-case minimum access (×1): not an answer: An access-cost measure, not a named data structure.
+- zero error probability in polynomial time (×1): not an answer: A complexity class description (ZPP), not a data structure.
+- zero-based array (×1): not an answer: An indexing convention for arrays, not a distinct named structure.

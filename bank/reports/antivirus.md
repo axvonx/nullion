@@ -165,3 +165,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:02 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): VIPRE, Norman Virus Control, eTrust Antivirus, Emsisoft Anti-Malware, Baidu Antivirus, XProtect, ClamXAV, Clam Sentinel, Sophie, Linux Malware Detect, Moon Secure Antivirus, Central Point Anti-Virus, IBM AntiVirus, Vet, Virex, VirusChecker, VirusZ, HitmanPro, AdwCleaner, Kaspersky Virus Removal Tool, Dr.Web CureIt!, McAfee Stinger, Trend Micro HouseCall, Emsisoft Emergency Kit, Lookout, Avast Mobile Security, Kaspersky Mobile Security, CM Security, Norton Mobile Security, Dr.Web Light.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/antivirus.md: 0.
+- Left for you in the Inbox: 4 (3 unsure, 1 titles to name, 0 clash with a tiered name).

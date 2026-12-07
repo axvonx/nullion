@@ -1,0 +1,81 @@
+{
+ "Decisional Diffie–Hellman problem": [
+  {
+   "source": "https://nglaeser.github.io/crypto-glossary/assumptions",
+   "text": "DDH problem",
+   "via": "authority-finds.py (cryptographic-hardness-assumption.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Decisional linear assumption": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Diffie-Hellman problem": [
+  {
+   "source": "https://nglaeser.github.io/crypto-glossary/assumptions",
+   "text": "CDH problem",
+   "via": "authority-finds.py (cryptographic-hardness-assumption.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Diffie–Hellman assumption": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Knapsack problem": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NTRU": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Computational_hardness_assumption",
+   "text": "NTRU",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "One-way functions": [
+  {
+   "source": "https://nglaeser.github.io/crypto-glossary/assumptions",
+   "text": "one-way functions",
+   "via": "authority-finds.py (cryptographic-hardness-assumption.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Planted clique": [
+  {
+   "source": "batch-00.txt line 225",
+   "text": "Planted clique",
+   "under": "Wikipedia Category:Computational hardness assumptions (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XDH": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "co-DDH": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

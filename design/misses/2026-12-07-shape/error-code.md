@@ -1,0 +1,68 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## error-code · Name an error-detecting or error-correcting code
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- A Painless Guide to CRC Error Detection Algorithms · ×1
+- Acknowledgement · ×1
+- Altogether · ×1
+- Attested · ×1
+- BLAKE-256 · ×1
+- BLAKE-512 · ×1
+- BLAKE2b · ×1
+- BLAKE2s · ×1
+- Bernstein 's hash djb2 [ 2 ] · ×1
+- Buzhash · ×1
+- CRC RevEng · ×1
+- CRC width · ×1
+- Catalogue of parametrised CRC algorithms · ×1
+- Chipkill · ×1
+- Comparison of cryptographic hash functions · ×1
+- Cryptographic hash function · ×1
+- Disclaimer · ×1
+- Fowler–Noll–Vo hash function · ×1
+- GNU AWK · ×1
+- Grøstl · ×1
+- Hash function security summary · ×1
+- Home · ×1
+- Hypercorrection · ×1
+- ISO/IEC 7064 · ×1
+- Key derivation functions · ×1
+- LM hash · ×1
+- LSH [ 25 ] · ×1
+- Merkle–Damgård construction · ×1
+- Message authentication code · ×1
+- NIST hash function competition · ×1
+- Name · ×1
+- Non-cryptographic hash function · ×1
+- Paul Hsieh's SuperFastHash [ 1 ] · ×1
+- RIPEMD-128 · ×1
+- RIPEMD-160 · ×1
+- RIPEMD-256 · ×1
+- RIPEMD-320 · ×1
+- SDBM [ 2 ] [ 13 ] · ×1
+- SipHash · ×1
+- Skein · ×1
+- Snake-in-the-box · ×1
+- Snefru · ×1
+- Summary · ×1
+- Tiger · ×1
+- Top of page · ×1
+- Total · ×1
+- WHIRLPOOL · ×1
+- adding missing items · ×1
+- algebraic coding theory · ×1
+- category · ×1
+- cryptographic hash functions · ×1
+- cyclic redundancy checks · ×1
+- dhash [ 12 ] · ×1
+- extendable-output functions · ×1
+- https://reveng.sourceforge.io/crc-catalogue/ · ×1
+- komihash [ 15 ] · ×1
+- list · ×1
+- navigate · ×1
+- numeric hash · ×1
+- sponge function · ×1
+- tabulation hashing · ×1
+- universal one-way hash function · ×1
+- wifehash [ 20 ] · ×1
+

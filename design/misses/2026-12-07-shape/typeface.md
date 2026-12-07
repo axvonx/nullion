@@ -1,0 +1,1816 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## typeface · Name a font or typeface
+- Academy Engraved LET Plain:1.0 16.0d1e1 · ×1
+- Accessories · ×1
+- Adelle Sans Devanagari Bold 20.0d1e3 · ×1
+- Adelle Sans Devanagari Extrabold 20.0d1e3 · ×1
+- Adelle Sans Devanagari Heavy 20.0d1e3 · ×1
+- Adelle Sans Devanagari Light 20.0d1e3 · ×1
+- Adelle Sans Devanagari Regular 20.0d1e3 · ×1
+- Adelle Sans Devanagari Semibold 20.0d1e3 · ×1
+- Adelle Sans Devanagari Thin 20.0d1e3 · ×1
+- Advanced Typography with Mac OS X Tiger · ×1
+- AirPods · ×1
+- AkayaKanadaka 20.0d1e2 · ×1
+- AkayaTelivigala 20.0d1e2 · ×1
+- Al Bayan Bold 18.0d1e1 · ×1
+- Al Bayan Plain 18.0d1e1 · ×1
+- Al Firat Regular 13.0d2e10 · ×1
+- Al Khalil Bold 13.0d2e3 · ×1
+- Al Khalil Regular 13.0d2e3 · ×1
+- Al Nile 13.0d2e2 · ×1
+- Al Nile Bold 13.0d2e2 · ×1
+- Al Rafidain Al Fanni 18.0d1e1 · ×1
+- Al Rafidain Regular 13.0d2e1 · ×1
+- Al Tarikh Regular 13.0d2e1 · ×1
+- Alan Wood's list of common Mac OS X fonts · ×1
+- Algiers Regular 18.0d1e1 · ×1
+- American Typewriter 16.0d2e4 · ×1
+- American Typewriter Bold 16.0d2e4 · ×1
+- American Typewriter Condensed 16.0d2e4 · ×1
+- American Typewriter Condensed Bold 16.0d2e4 · ×1
+- American Typewriter Condensed Light 16.0d2e4 · ×1
+- American Typewriter Light 16.0d2e4 · ×1
+- American Typewriter Semibold 16.0d2e4 · ×1
+- Andale Mono Version 2.00x · ×1
+- Annai MN Regular 20.0d1e2 · ×1
+- Apple · ×1
+- Apple Braille 13.0d2e27 · ×1
+- Apple Braille Outline 6 Dot 13.0d2e27 · ×1
+- Apple Braille Outline 8 Dot 13.0d2e27 · ×1
+- Apple Braille Pinpoint 6 Dot 13.0d2e27 · ×1
+- Apple Braille Pinpoint 8 Dot 13.0d2e27 · ×1
+- Apple Chancery 13.0d1e5 · ×1
+- Apple Color Emoji 20.4d5e1 · ×1
+- Apple LiGothic Medium 13.0d2e6 · ×1
+- Apple LiSung Light 16.0d1e1 · ×1
+- Apple SD Gothic Neo Bold 21.0d1e6 · ×1
+- Apple SD Gothic Neo ExtraBold 21.0d1e6 · ×1
+- Apple SD Gothic Neo Heavy 21.0d1e6 · ×1
+- Apple SD Gothic Neo Light 21.0d1e6 · ×1
+- Apple SD Gothic Neo Medium 21.0d1e6 · ×1
+- Apple SD Gothic Neo Regular 21.0d1e6 · ×1
+- Apple SD Gothic Neo SemiBold 21.0d1e6 · ×1
+- Apple SD Gothic Neo Thin 21.0d1e6 · ×1
+- Apple SD Gothic Neo UltraLight 21.0d1e6 · ×1
+- Apple Symbols 17.0d1e2 · ×1
+- Apple's font list for 10.12 · ×1
+- Apple's font list for 10.13 · ×1
+- Apple's font list for 10.14 · ×1
+- Apple's font list for 10.3 · ×1
+- Apple's font list for 10.4 · ×1
+- Apple's font list for 10.5 · ×1
+- Apple's font list for 10.6 · ×1
+- Apple's font list for 10.7 · ×1
+- Apple's font list for 10.8 · ×1
+- Apple's font list for 10.9 · ×1
+- Apple's font list for 11 · ×1
+- AppleGothic Regular 13.0d1e3 · ×1
+- AppleMyungjo Regular 13.0d1e6 · ×1
+- Arabic Typesetting [ 6 ] · ×1
+- Arial Black Version 5.00.1x · ×1
+- Arial Bold Italic Version 5.00.2x · ×1
+- Arial Bold Version 5.01.2x · ×1
+- Arial Hebrew 13.0d1e1 · ×1
+- Arial Hebrew Bold 13.0d1e1 · ×1
+- Arial Hebrew Light 13.0d1e1 · ×1
+- Arial Hebrew Scholar 13.0d1e1 · ×1
+- Arial Hebrew Scholar Bold 13.0d1e1 · ×1
+- Arial Hebrew Scholar Light 13.0d1e1 · ×1
+- Arial Italic Version 5.00.2x · ×1
+- Arial Narrow Bold Italic Version 2.38.1x · ×1
+- Arial Narrow Bold Version 2.38.1x · ×1
+- Arial Narrow Italic Version 2.38.1x · ×1
+- Arial Narrow Version 2.38.1x · ×1
+- Arial Rounded MT Bold Version 1.51x · ×1
+- Arial Unicode MS Version 1.01x · ×1
+- Arial Version 5.01.2x · ×1
+- Arima Koshi 20.0d1e4 · ×1
+- Arima Koshi Black 20.0d1e4 · ×1
+- Arima Koshi Bold 20.0d1e4 · ×1
+- Arima Koshi ExtraBold 20.0d1e4 · ×1
+- Arima Koshi ExtraLight 20.0d1e4 · ×1
+- Arima Koshi Light 20.0d1e4 · ×1
+- Arima Koshi Medium 20.0d1e4 · ×1
+- Arima Koshi Thin 20.0d1e4 · ×1
+- Arima Madurai 20.0d1e3 · ×1
+- Arima Madurai Black 20.0d1e3 · ×1
+- Arima Madurai Bold 20.0d1e3 · ×1
+- Arima Madurai ExtraLight 20.0d1e3 · ×1
+- Arima Madurai Light 20.0d1e3 · ×1
+- Arima Madurai Medium 20.0d1e3 · ×1
+- Arima Madurai Semi Bold 20.0d1e3 · ×1
+- Arima Madurai Thin 20.0d1e3 · ×1
+- Asphalt Medium 13.1d1e1 · ×1
+- Athelas Bold 13.0d1e3 · ×1
+- Athelas Bold Italic 13.0d1e3 · ×1
+- Athelas Italic 13.0d1e3 · ×1
+- Athelas Regular 13.0d1e3 · ×1
+- Avenir Black 13.0d3e1 · ×1
+- Avenir Black Oblique 13.0d3e1 · ×1
+- Avenir Book 13.0d3e1 · ×1
+- Avenir Book Oblique 13.0d3e1 · ×1
+- Avenir Heavy 13.0d3e1 · ×1
+- Avenir Heavy Oblique 13.0d3e1 · ×1
+- Avenir Light 13.0d3e1 · ×1
+- Avenir Light Oblique 13.0d3e1 · ×1
+- Avenir Medium 13.0d3e1 · ×1
+- Avenir Medium Oblique 13.0d3e1 · ×1
+- Avenir Next Bold 13.0d1e10 · ×1
+- Avenir Next Bold Italic 13.0d1e10 · ×1
+- Avenir Next Condensed Bold 13.0d1e10 · ×1
+- Avenir Next Condensed Bold Italic 13.0d1e10 · ×1
+- Avenir Next Condensed Demi Bold 13.0d1e10 · ×1
+- Avenir Next Condensed Demi Bold Italic 13.0d1e10 · ×1
+- Avenir Next Condensed Heavy 13.0d1e10 · ×1
+- Avenir Next Condensed Heavy Italic 13.0d1e10 · ×1
+- Avenir Next Condensed Italic 13.0d1e10 · ×1
+- Avenir Next Condensed Medium 13.0d1e10 · ×1
+- Avenir Next Condensed Medium Italic 13.0d1e10 · ×1
+- Avenir Next Condensed Regular 13.0d1e10 · ×1
+- Avenir Next Condensed Ultra Light 13.0d1e10 · ×1
+- Avenir Next Condensed Ultra Light Italic 13.0d1e10 · ×1
+- Avenir Next Demi Bold 13.0d1e10 · ×1
+- Avenir Next Demi Bold Italic 13.0d1e10 · ×1
+- Avenir Next Heavy 13.0d1e10 · ×1
+- Avenir Next Heavy Italic 13.0d1e10 · ×1
+- Avenir Next Italic 13.0d1e10 · ×1
+- Avenir Next Medium 13.0d1e10 · ×1
+- Avenir Next Medium Italic 13.0d1e10 · ×1
+- Avenir Next Regular 13.0d1e10 · ×1
+- Avenir Next Ultra Light 13.0d1e10 · ×1
+- Avenir Next Ultra Light Italic 13.0d1e10 · ×1
+- Avenir Oblique 13.0d3e1 · ×1
+- Avenir Roman 13.0d3e1 · ×1
+- Ayuthaya 13.0d1e7 · ×1
+- BIZ UDGothic 18.0d1e2 · ×1
+- BIZ UDGothic Bold 18.0d1e2 · ×1
+- BIZ UDMincho 18.0d1e2 · ×1
+- BM DoHyeon OTF 14.0d1e6 · ×1
+- BM HANNA 11yrs old OTF 18.0d1e6 · ×1
+- BM HANNA Air OTF 18.0d1e6 · ×1
+- BM HANNA Pro OTF 18.0d1e6 · ×1
+- BM JUA OTF 18.0d1e6 · ×1
+- BM KIRANGHAERANG OTF 14.0d1e3 · ×1
+- BM YEONSUNG OTF 14.0d1e3 · ×1
+- Baghdad Regular 13.0d1e5 · ×1
+- Bai Jamjuree Bold Italic Version 1.000 · ×1
+- Bai Jamjuree Bold Version 1.000 · ×1
+- Bai Jamjuree ExtraLight Italic Version 1.000 · ×1
+- Bai Jamjuree ExtraLight Version 1.000 · ×1
+- Bai Jamjuree Italic Version 1.000 · ×1
+- Bai Jamjuree Light Italic Version 1.000 · ×1
+- Bai Jamjuree Light Version 1.000 · ×1
+- Bai Jamjuree Medium Italic Version 1.000 · ×1
+- Bai Jamjuree Medium Version 1.000 · ×1
+- Bai Jamjuree Regular Version 1.000 · ×1
+- Bai Jamjuree SemiBold Italic Version 1.000 · ×1
+- Bai Jamjuree SemiBold Version 1.000 · ×1
+- Balega Regular 13.0d1e4 · ×1
+- Baloo 2 Bold 20.0d1e2 · ×1
+- Baloo 2 ExtraBold 20.0d1e2 · ×1
+- Baloo 2 Medium 20.0d1e2 · ×1
+- Baloo 2 Regular 20.0d1e2 · ×1
+- Baloo 2 SemiBold 20.0d1e2 · ×1
+- Baloo Bhai 2 Bold 20.0d1e2 · ×1
+- Baloo Bhai 2 ExtraBold 20.0d1e2 · ×1
+- Baloo Bhai 2 Medium 20.0d1e2 · ×1
+- Baloo Bhai 2 Regular 20.0d1e2 · ×1
+- Baloo Bhai 2 SemiBold 20.0d1e2 · ×1
+- Baloo Bhaijaan Regular 20.0d1e2 · ×1
+- Baloo Bhaina 2 Bold 20.0d1e3 · ×1
+- Baloo Bhaina 2 ExtraBold 20.0d1e3 · ×1
+- Baloo Bhaina 2 Medium 20.0d1e3 · ×1
+- Baloo Bhaina 2 Regular 20.0d1e3 · ×1
+- Baloo Bhaina 2 SemiBold 20.0d1e3 · ×1
+- Baloo Chettan 2 Bold 20.0d1e2 · ×1
+- Baloo Chettan 2 ExtraBold 20.0d1e2 · ×1
+- Baloo Chettan 2 Medium 20.0d1e2 · ×1
+- Baloo Chettan 2 Regular 20.0d1e2 · ×1
+- Baloo Chettan 2 SemiBold 20.0d1e2 · ×1
+- Baloo Da 2 Bold 20.0d1e2 · ×1
+- Baloo Da 2 ExtraBold 20.0d1e2 · ×1
+- Baloo Da 2 Medium 20.0d1e2 · ×1
+- Baloo Da 2 Regular 20.0d1e2 · ×1
+- Baloo Da 2 SemiBold 20.0d1e2 · ×1
+- Baloo Paaji 2 Bold 20.0d1e3 · ×1
+- Baloo Paaji 2 ExtraBold 20.0d1e3 · ×1
+- Baloo Paaji 2 Medium 20.0d1e3 · ×1
+- Baloo Paaji 2 Regular 20.0d1e3 · ×1
+- Baloo Paaji 2 SemiBold 20.0d1e3 · ×1
+- Baloo Tamma 2 Bold 20.0d1e3 · ×1
+- Baloo Tamma 2 ExtraBold 20.0d1e3 · ×1
+- Baloo Tamma 2 Medium 20.0d1e3 · ×1
+- Baloo Tamma 2 Regular 20.0d1e3 · ×1
+- Baloo Tamma 2 SemiBold 20.0d1e3 · ×1
+- Baloo Tammudu 2 Bold 20.0d1e2 · ×1
+- Baloo Tammudu 2 ExtraBold 20.0d1e2 · ×1
+- Baloo Tammudu 2 Medium 20.0d1e2 · ×1
+- Baloo Tammudu 2 Regular 20.0d1e2 · ×1
+- Baloo Tammudu 2 SemiBold 20.0d1e2 · ×1
+- Baloo Thambi 2 Bold 20.0d1e2 · ×1
+- Baloo Thambi 2 ExtraBold 20.0d1e2 · ×1
+- Baloo Thambi 2 Medium 20.0d1e2 · ×1
+- Baloo Thambi 2 Regular 20.0d1e2 · ×1
+- Baloo Thambi 2 SemiBold 20.0d1e2 · ×1
+- Bangla MN 20.0d1e2 · ×1
+- Bangla MN Bold 20.0d1e2 · ×1
+- Bangla Sangam MN 20.0d1e2 · ×1
+- Bangla Sangam MN Bold 20.0d1e2 · ×1
+- Bank Gothic Light 13.0d1e3 · ×1
+- Bank Gothic Medium 13.0d1e3 · ×1
+- Baoli SC Regular 17.0d1e1 · ×1
+- Baoli TC Regular 17.0d1e1 · ×1
+- Baskerville 13.0d1e10 · ×1
+- Baskerville Bold 13.0d1e10 · ×1
+- Baskerville Bold Italic 13.0d1e10 · ×1
+- Baskerville Italic 13.0d1e10 · ×1
+- Baskerville SemiBold 13.0d1e10 · ×1
+- Baskerville SemiBold Italic 13.0d1e10 · ×1
+- Basra Bold 13.0d1e3 · ×1
+- Basra Regular 13.0d1e3 · ×1
+- Bebas Neue 13.0d1e1 · ×1
+- Beirut Regular 13.0d1e6 · ×1
+- BiauKaiHK Regular 14.0d1 · ×1
+- BiauKaiTC Regular 14.0d1 · ×1
+- Big Caslon Medium 13.0d1e11 · ×1
+- Bitstream Vera Sans Mono [ 2 ] · ×1
+- Blackmoor LET Plain:2.0 16.0d1e2 · ×1
+- BlairMdITC TT Medium 13.0d1e2 · ×1
+- Bodoni 72 Bold 13.0d2e1 · ×1
+- Bodoni 72 Book 13.0d2e1 · ×1
+- Bodoni 72 Book Italic 13.0d2e1 · ×1
+- Bodoni 72 Oldstyle Bold 13.0d2e1 · ×1
+- Bodoni 72 Oldstyle Book 13.0d2e1 · ×1
+- Bodoni 72 Oldstyle Book Italic 13.0d2e1 · ×1
+- Bodoni 72 Smallcaps Book 13.0d2e1 · ×1
+- Bodoni Ornaments 13.0d2e1 · ×1
+- Book Antiqua 13.0d1e2 · ×1
+- Book Antiqua Bold 13.0d1e2 · ×1
+- Book Antiqua Bold Italic 13.0d1e2 · ×1
+- Book Antiqua Italic 13.0d1e2 · ×1
+- Bookman Old Style 13.0d1e3 · ×1
+- Bookman Old Style Bold 13.0d1e3 · ×1
+- Bookman Old Style Bold Italic 13.0d1e3 · ×1
+- Bookman Old Style Italic 13.0d1e3 · ×1
+- Bordeaux Roman Bold LET Plain 13.0d3e2 · ×1
+- Bradley Hand Bold 14.0d0e1 · ×1
+- Braganza 13.0d1e3 · ×1
+- Brill Italic Bold Italic 20.1d1e1 · ×1
+- Brill Italic Italic 20.1d1e1 · ×1
+- Brill Italic Medium Italic 20.1d1e1 · ×1
+- Brill Italic Semibold Italic 20.1d1e1 · ×1
+- Brill Roman Bold 20.1d1e1 · ×1
+- Brill Roman Medium 20.1d1e1 · ×1
+- Brill Roman Regular 20.1d1e1 · ×1
+- Brill Roman Semibold 20.1d1e1 · ×1
+- Brush Script MT Italic Version 1.52x-1 · ×1
+- CJK · ×1
+- Cambay Devanagari Bold 20.0d1e2 · ×1
+- Cambay Devanagari Bold Oblique 20.0d1e2 · ×1
+- Cambay Devanagari Oblique 20.0d1e2 · ×1
+- Cambay Devanagari Regular 20.0d1e2 · ×1
+- Canela Bold 15.0d1e14 · ×1
+- Canela Bold Italic 15.0d1e14 · ×1
+- Canela Deck Bold 15.0d1e4 · ×1
+- Canela Deck Bold Italic 15.0d1e4 · ×1
+- Canela Deck Medium 15.0d1e4 · ×1
+- Canela Deck Medium Italic 15.0d1e4 · ×1
+- Canela Deck Regular 15.0d1e4 · ×1
+- Canela Deck Regular Italic 15.0d1e4 · ×1
+- Canela Regular 15.0d1e14 · ×1
+- Canela Regular Italic 15.0d1e14 · ×1
+- Canela Text Bold 15.0d1e5 · ×1
+- Canela Text Bold Italic 15.0d1e5 · ×1
+- Canela Text Medium 15.0d1e5 · ×1
+- Canela Text Medium Italic 15.0d1e5 · ×1
+- Canela Text Regular 15.0d1e5 · ×1
+- Canela Text Regular Italic 15.0d1e5 · ×1
+- Capitals 13.0d1e2 · ×1
+- Carlito Bold Italic Version 1.103 · ×1
+- Carlito Bold Version 1.103 · ×1
+- Carlito Italic Version 1.103 · ×1
+- Carlito Version 1.103 · ×1
+- Catamaran Black Version 1.100 · ×1
+- Catamaran Bold Version 1.100 · ×1
+- Catamaran ExtraBold Version 1.100 · ×1
+- Catamaran ExtraLight Version 1.100 · ×1
+- Catamaran Light Version 1.100 · ×1
+- Catamaran Medium Version 1.100 · ×1
+- Catamaran Regular Version 1.100 · ×1
+- Catamaran SemiBold Version 1.100 · ×1
+- Catamaran Thin Version 1.100 · ×1
+- Century Gothic 13.0d1e4 · ×1
+- Century Gothic Bold 13.0d1e4 · ×1
+- Century Gothic Bold Italic 13.0d1e4 · ×1
+- Century Gothic Italic 13.0d1e4 · ×1
+- Century Schoolbook 13.0d1e2 · ×1
+- Century Schoolbook Bold 13.0d1e2 · ×1
+- Century Schoolbook Bold Italic 13.0d1e2 · ×1
+- Century Schoolbook Italic 13.0d1e2 · ×1
+- Century Schoolbook Monospace · ×1
+- Chakra Petch Bold Italic Version 1.000 · ×1
+- Chakra Petch Bold Version 1.000 · ×1
+- Chakra Petch ExtraLight Italic Version 1.000 · ×1
+- Chakra Petch ExtraLight Version 1.000 · ×1
+- Chakra Petch Italic Version 1.000 · ×1
+- Chakra Petch Light Italic Version 1.000 · ×1
+- Chakra Petch Light Version 1.000 · ×1
+- Chakra Petch Medium Italic Version 1.000 · ×1
+- Chakra Petch Medium Version 1.000 · ×1
+- Chakra Petch Regular Version 1.000 · ×1
+- Chakra Petch SemiBold Italic Version 1.000 · ×1
+- Chakra Petch SemiBold Version 1.000 · ×1
+- Chalkboard 13.0d1e2 · ×1
+- Chalkboard Bold 13.0d1e2 · ×1
+- Chalkboard SE Bold 13.0d1e2 · ×1
+- Chalkboard SE Light 13.0d1e2 · ×1
+- Chalkboard SE Regular 13.0d1e2 · ×1
+- Chalkduster 13.0d2e1 · ×1
+- Charcoal CY 13.0d1e2 · ×1
+- Charm Bold Version 1.002 · ×1
+- Charm Regular Version 1.002 · ×1
+- Charmonman Bold Version 1.000 · ×1
+- Charmonman Regular Version 1.000 · ×1
+- Charter Black 14.0d2e1 · ×1
+- Charter Black Italic 14.0d2e1 · ×1
+- Charter Bold 14.0d2e1 · ×1
+- Charter Bold Italic 14.0d2e1 · ×1
+- Charter Italic 14.0d2e1 · ×1
+- Charter Roman 14.0d2e1 · ×1
+- Cochin 13.0d2e1 · ×1
+- Cochin Bold 13.0d2e1 · ×1
+- Cochin Bold Italic 13.0d2e1 · ×1
+- Cochin Italic 13.0d2e1 · ×1
+- Comic Sans MS Bold Version 5.00x · ×1
+- Comic Sans MS Version 5.00x · ×1
+- Computer Modern Mono/Typewriter [ 4 ] · ×1
+- Copperplate 13.0d1e2 · ×1
+- Copperplate Bold 13.0d1e2 · ×1
+- Copperplate Gothic [ 2 ] · ×1
+- Copperplate Light 13.0d1e2 · ×1
+- Corsiva Hebrew 19.0d1e1 · ×1
+- Corsiva Hebrew Bold 19.0d1e1 · ×1
+- Courier 19.0d1e1 · ×1
+- Courier Bold 19.0d1e1 · ×1
+- Courier Bold Oblique 19.0d1e1 · ×1
+- Courier New Bold Italic Version 5.00x · ×1
+- Courier New Bold Version 5.00.2x · ×1
+- Courier New Italic Version 5.00.1x · ×1
+- Courier New Version 5.00.2x · ×1
+- Courier Oblique 19.0d1e1 · ×1
+- DIN · ×1
+- DIN Alternate Bold 13.0d3e2 · ×1
+- DIN Condensed Bold 14.0d1e1 · ×1
+- Damascus Bold 20.0d1e2 · ×1
+- Damascus Light 20.0d1e2 · ×1
+- Damascus Medium 20.0d1e2 · ×1
+- Damascus Regular 20.0d1e2 · ×1
+- Damascus Semi Bold 20.0d1e2 · ×1
+- Dash Practice 20.0d3e1 · ×1
+- Dash Regular 20.0d3e1 · ×1
+- Dear Joe Four 13.0d2e4 · ×1
+- Dear Joe Four Small 13.0d2e4 · ×1
+- Dear Joe Four Small Semibold 13.0d2e4 · ×1
+- DecoType Naskh Regular 14.0d0e1 · ×1
+- Devanagari MT 20.0d1e2 · ×1
+- Devanagari MT Bold 20.0d1e2 · ×1
+- Devanagari Sangam MN 20.0d1e2 · ×1
+- Devanagari Sangam MN Bold 20.0d1e2 · ×1
+- Didot 13.0d1e3 · ×1
+- Didot Bold 13.0d1e3 · ×1
+- Didot Italic 13.0d1e3 · ×1
+- Dijla Regular 13.0d2e1 · ×1
+- Diwan Kufi Regular 13.0d2e1 · ×1
+- Diwan Thuluth Regular 13.0d1e5 · ×1
+- Document-support fonts · ×1
+- Domaine Display 14.0d1e3 · ×1
+- Domaine Display Bold 14.0d1e3 · ×1
+- Domaine Display Bold Italic 14.0d1e3 · ×1
+- Domaine Display Italic 14.0d1e3 · ×1
+- Domaine Display Medium 14.0d1e3 · ×1
+- Domaine Display Medium Italic 14.0d1e3 · ×1
+- Druk Bold 15.0d4e1 · ×1
+- Druk Bold Italic 15.0d4e1 · ×1
+- Druk Heavy 15.0d4e1 · ×1
+- Druk Heavy Italic 15.0d4e1 · ×1
+- Druk Medium 15.0d4e1 · ×1
+- Druk Medium Italic 15.0d4e1 · ×1
+- Druk Super 15.0d4e1 · ×1
+- Druk Super Italic 15.0d4e1 · ×1
+- Druk Text Bold 15.0d4e1 · ×1
+- Druk Wide Bold 15.0d4e1 · ×1
+- Druk Wide Bold Italic 15.0d4e1 · ×1
+- Druk Wide Medium 15.0d4e1 · ×1
+- Druk Wide Medium Italic 15.0d4e1 · ×1
+- East Asian Gothic typefaces · ×1
+- Entertainment · ×1
+- Euphemia UCAS 18.0d1e1 · ×1
+- Euphemia UCAS Bold 18.0d1e1 · ×1
+- Euphemia UCAS Italic 18.0d1e1 · ×1
+- Fahkwang Bold Italic Version 1.000 · ×1
+- Fahkwang Bold Version 1.000 · ×1
+- Fahkwang ExtraLight Italic Version 1.000 · ×1
+- Fahkwang ExtraLight Version 1.000 · ×1
+- Fahkwang Italic Version 1.000 · ×1
+- Fahkwang Light Italic Version 1.000 · ×1
+- Fahkwang Light Version 1.000 · ×1
+- Fahkwang Medium Italic Version 1.000 · ×1
+- Fahkwang Medium Version 1.000 · ×1
+- Fahkwang Regular Version 1.000 · ×1
+- Fahkwang SemiBold Italic Version 1.000 · ×1
+- Fahkwang SemiBold Version 1.000 · ×1
+- Fakt Slab Stencil Pro Medium 13.0d3e7 · ×1
+- Farah Regular 13.0d2e3 · ×1
+- Farisi Regular 13.0d1e3 · ×1
+- Fonts included with macOS Tahoe · ×1
+- Forgotten Futurist Bold 13.0d1e3 · ×1
+- Forgotten Futurist Bold Italic 13.0d1e3 · ×1
+- Forgotten Futurist Italic 13.0d1e3 · ×1
+- Forgotten Futurist Regular 13.0d1e3 · ×1
+- Forgotten Futurist Shadow 13.0d1e3 · ×1
+- Founders Grotesk 15.0d1e4 · ×1
+- Founders Grotesk Bold 15.0d1e4 · ×1
+- Founders Grotesk Bold Italic 15.0d1e4 · ×1
+- Founders Grotesk Condensed 15.0d1e3 · ×1
+- Founders Grotesk Condensed Bold 15.0d1e3 · ×1
+- Founders Grotesk Condensed Semibold 15.0d1e3 · ×1
+- Founders Grotesk Light 15.0d1e4 · ×1
+- Founders Grotesk Light Italic 15.0d1e4 · ×1
+- Founders Grotesk Medium 15.0d1e4 · ×1
+- Founders Grotesk Medium Italic 15.0d1e4 · ×1
+- Founders Grotesk Regular Italic 15.0d1e4 · ×1
+- Founders Grotesk Semibold 15.0d1e4 · ×1
+- Founders Grotesk Semibold Italic 15.0d1e4 · ×1
+- Founders Grotesk Text 15.0d1e2 · ×1
+- Founders Grotesk Text Bold 15.0d1e2 · ×1
+- Founders Grotesk Text Bold Italic 15.0d1e2 · ×1
+- Founders Grotesk Text Regular Italic 15.0d1e2 · ×1
+- Futura Bold 16.0d2e1 · ×1
+- Futura Condensed ExtraBold 16.0d2e1 · ×1
+- Futura Condensed Medium 16.0d2e1 · ×1
+- Futura Medium 16.0d2e1 · ×1
+- Futura Medium Italic 16.0d2e1 · ×1
+- GB18030 Bitmap 18.0d1e1 · ×1
+- Galvji 14.0d1e3 · ×1
+- Galvji Bold 14.0d1e3 · ×1
+- Galvji Bold Oblique 14.0d1e3 · ×1
+- Galvji Oblique 14.0d1e3 · ×1
+- Garamond 13.0d1e2 · ×1
+- Garamond Bold 13.0d1e2 · ×1
+- Garamond Bold Italic 13.0d1e2 · ×1
+- Garamond Italic 13.0d1e2 · ×1
+- Geeza Pro Bold 20.2d1e1 · ×1
+- Geeza Pro Regular 20.2d1e1 · ×1
+- Geneva 17.0d2e1 · ×1
+- Geneva CY 13.0d1e1 · ×1
+- Georgia Bold Italic Version 5.00x-4 · ×1
+- Georgia Bold Version 5.00x-4 · ×1
+- Georgia Italic Version 5.00x-4 · ×1
+- Georgia Version 5.00x-4 · ×1
+- Gill Sans 16.0d1e1 · ×1
+- Gill Sans Bold 16.0d1e1 · ×1
+- Gill Sans Bold Italic 16.0d1e1 · ×1
+- Gill Sans Italic 16.0d1e1 · ×1
+- Gill Sans Light 16.0d1e1 · ×1
+- Gill Sans Light Italic 16.0d1e1 · ×1
+- Gill Sans SemiBold 16.0d1e1 · ×1
+- Gill Sans SemiBold Italic 16.0d1e1 · ×1
+- Gill Sans UltraBold 16.0d1e1 · ×1
+- Gotu 20.0d1e2 · ×1
+- Grantha Sangam MN Black 20.0d1e6 · ×1
+- Grantha Sangam MN Bold 20.0d1e6 · ×1
+- Grantha Sangam MN DemiBold 20.0d1e6 · ×1
+- Grantha Sangam MN Light 20.0d1e6 · ×1
+- Grantha Sangam MN Medium 20.0d1e6 · ×1
+- Grantha Sangam MN Regular 20.0d1e6 · ×1
+- Graphik 15.0d2e1 · ×1
+- Graphik Bold 15.0d2e1 · ×1
+- Graphik Bold Italic 15.0d2e1 · ×1
+- Graphik Compact Bold 15.0d1e4 · ×1
+- Graphik Compact Bold Italic 15.0d1e4 · ×1
+- Graphik Compact Medium 15.0d1e4 · ×1
+- Graphik Compact Medium Italic 15.0d1e4 · ×1
+- Graphik Compact Regular 15.0d1e4 · ×1
+- Graphik Compact Regular Italic 15.0d1e4 · ×1
+- Graphik Compact Semibold 15.0d1e4 · ×1
+- Graphik Compact Semibold Italic 15.0d1e4 · ×1
+- Graphik Light 15.0d2e1 · ×1
+- Graphik Light Italic 15.0d2e1 · ×1
+- Graphik Medium 15.0d2e1 · ×1
+- Graphik Medium Italic 15.0d2e1 · ×1
+- Graphik Regular Italic 15.0d2e1 · ×1
+- Graphik Semibold 15.0d2e1 · ×1
+- Graphik Semibold Italic 15.0d2e1 · ×1
+- Gujarati MT 20.0d1e2 · ×1
+- Gujarati MT Bold 20.0d1e2 · ×1
+- Gujarati Sangam MN 20.0d1e2 · ×1
+- Gujarati Sangam MN Bold 20.0d1e2 · ×1
+- GungSeo Regular 13.0d1e3 · ×1
+- Gurmukhi MN 20.0d1e3 · ×1
+- Gurmukhi MN Bold 20.0d1e3 · ×1
+- Gurmukhi MT 20.0d1e2 · ×1
+- Gurmukhi Sangam MN 20.0d1e3 · ×1
+- Gurmukhi Sangam MN Bold 20.0d1e3 · ×1
+- Hannotate SC Bold 13.0d2e1 · ×1
+- Hannotate SC Regular 13.0d2e1 · ×1
+- Hannotate TC Bold 13.0d2e1 · ×1
+- Hannotate TC Regular 13.0d2e1 · ×1
+- HanziPen SC Bold 14.0d1e1 · ×1
+- HanziPen SC Regular 14.0d1e1 · ×1
+- HanziPen TC Bold 14.0d1e1 · ×1
+- HanziPen TC Regular 14.0d1e1 · ×1
+- HeadLineA Regular 13.0d3e1 · ×1
+- Hei Regular 13.0d1e4 · ×1
+- Heiti SC Light 17.0d1e2 · ×1
+- Heiti SC Medium 17.0d1e2 · ×1
+- Heiti TC Light 17.0d1e2 · ×1
+- Heiti TC Medium 17.0d1e2 · ×1
+- Helvetica 17.0d1e1 · ×1
+- Helvetica Bold 17.0d1e1 · ×1
+- Helvetica Bold Oblique 17.0d1e1 · ×1
+- Helvetica CY Bold 13.0d1e2 · ×1
+- Helvetica CY BoldOblique 13.0d1e2 · ×1
+- Helvetica CY Oblique 13.0d1e2 · ×1
+- Helvetica CY Plain 13.0d1e2 · ×1
+- Helvetica Light 17.0d1e1 · ×1
+- Helvetica Light Oblique 17.0d1e1 · ×1
+- Helvetica Neue 20.4d1e2 · ×1
+- Helvetica Neue Bold 20.4d1e2 · ×1
+- Helvetica Neue Bold Italic 20.4d1e2 · ×1
+- Helvetica Neue Condensed Black 20.4d1e2 · ×1
+- Helvetica Neue Condensed Bold 20.4d1e2 · ×1
+- Helvetica Neue Italic 20.4d1e2 · ×1
+- Helvetica Neue Light 20.4d1e2 · ×1
+- Helvetica Neue Light Italic 20.4d1e2 · ×1
+- Helvetica Neue Medium 20.4d1e2 · ×1
+- Helvetica Neue Medium Italic 20.4d1e2 · ×1
+- Helvetica Neue Thin 20.4d1e2 · ×1
+- Helvetica Neue Thin Italic 20.4d1e2 · ×1
+- Helvetica Neue UltraLight 20.4d1e2 · ×1
+- Helvetica Neue UltraLight Italic 20.4d1e2 · ×1
+- Helvetica Oblique 17.0d1e1 · ×1
+- Herculanum 13.0d1e2 · ×1
+- Hiragino Kaku Gothic Pro · ×1
+- Hiragino Kaku Gothic Pro W3 20.0d1e1 · ×1
+- Hiragino Kaku Gothic Pro W6 20.0d1e1 · ×1
+- Hiragino Kaku Gothic ProN · ×1
+- Hiragino Kaku Gothic ProN W3 20.0d1e1 · ×1
+- Hiragino Kaku Gothic ProN W6 20.0d1e1 · ×1
+- Hiragino Kaku Gothic Std · ×1
+- Hiragino Kaku Gothic Std W8 20.0d1e1 · ×1
+- Hiragino Kaku Gothic StdN · ×1
+- Hiragino Kaku Gothic StdN W8 · ×1
+- Hiragino Kaku Gothic StdN W8 20.0d1e1 · ×1
+- Hiragino Maru Gothic Pro · ×1
+- Hiragino Maru Gothic Pro W4 17.0d1e2 · ×1
+- Hiragino Maru Gothic ProN · ×1
+- Hiragino Maru Gothic ProN W4 17.0d1e2 · ×1
+- Hiragino Mincho Pro W3 17.0d1e2 · ×1
+- Hiragino Mincho Pro W6 17.0d1e2 · ×1
+- Hiragino Mincho ProN W3 17.0d1e2 · ×1
+- Hiragino Mincho ProN W6 17.0d1e2 · ×1
+- Hiragino Sans GB W3 21.0d1e1 · ×1
+- Hiragino Sans GB W6 21.0d1e1 · ×1
+- Hiragino Sans TC W3 20.0d1e1 · ×1
+- Hiragino Sans TC W6 20.0d1e1 · ×1
+- Hiragino Sans W0 20.0d1e1 · ×1
+- Hiragino Sans W1 20.0d1e1 · ×1
+- Hiragino Sans W2 20.0d1e1 · ×1
+- Hiragino Sans W3 20.0d1e1 · ×1
+- Hiragino Sans W4 20.0d1e1 · ×1
+- Hiragino Sans W5 20.0d1e1 · ×1
+- Hiragino Sans W6 20.0d1e1 · ×1
+- Hiragino Sans W7 20.0d1e1 · ×1
+- Hiragino Sans W8 20.0d1e1 · ×1
+- Hiragino Sans W9 20.0d1e1 · ×1
+- Hoefler Text 14.0d1e2 · ×1
+- Hoefler Text Black 14.0d1e2 · ×1
+- Hoefler Text Black Italic 14.0d1e2 · ×1
+- Hoefler Text Italic 14.0d1e2 · ×1
+- Hoefler Text Ornaments 14.0d1e2 · ×1
+- HoloLens MDL2 Assets [ 6 ] · ×1
+- Home · ×1
+- Hopper Script Regular 13.0d1e4 · ×1
+- Hubballi 20.0d1e2 · ×1
+- IBM MDA · ×1
+- ISBN · ×1
+- ITF Devanagari Bold 20.0d1e3 · ×1
+- ITF Devanagari Book 20.0d1e3 · ×1
+- ITF Devanagari Demi 20.0d1e3 · ×1
+- ITF Devanagari Light 20.0d1e3 · ×1
+- ITF Devanagari Marathi Bold 20.0d1e3 · ×1
+- ITF Devanagari Marathi Book 20.0d1e3 · ×1
+- ITF Devanagari Marathi Demi 20.0d1e3 · ×1
+- ITF Devanagari Marathi Light 20.0d1e3 · ×1
+- ITF Devanagari Marathi Medium 20.0d1e3 · ×1
+- ITF Devanagari Medium 20.0d1e3 · ×1
+- Impact Version 5.00x · ×1
+- InaiMathi 20.0d1e2 · ×1
+- InaiMathi Bold 20.0d1e2 · ×1
+- Installed or downloadable fonts · ×1
+- Iowan Old Style Black 14.0d1e1 · ×1
+- Iowan Old Style Black Italic 14.0d1e1 · ×1
+- Iowan Old Style Bold 14.0d1e1 · ×1
+- Iowan Old Style Bold Italic 14.0d1e1 · ×1
+- Iowan Old Style Italic 14.0d1e1 · ×1
+- Iowan Old Style Roman 14.0d1e1 · ×1
+- Iowan Old Style Titling 14.0d1e1 · ×1
+- Jaini 20.0d1e2 · ×1
+- Jaini Purva 20.0d1e2 · ×1
+- Jazz LET Plain:1.0 16.0d1e1 · ×1
+- Journal Sans New Inline 13.0d4e1 · ×1
+- K2D Bold Italic Version 1.000 · ×1
+- K2D Bold Version 1.000 · ×1
+- K2D ExtraBold Italic Version 1.000 · ×1
+- K2D ExtraBold Version 1.000 · ×1
+- K2D ExtraLight Italic Version 1.000 · ×1
+- K2D ExtraLight Version 1.000 · ×1
+- K2D Italic Version 1.000 · ×1
+- K2D Light Italic Version 1.000 · ×1
+- K2D Light Version 1.000 · ×1
+- K2D Medium Italic Version 1.000 · ×1
+- K2D Medium Version 1.000 · ×1
+- K2D Regular Version 1.000 · ×1
+- K2D SemiBold Italic Version 1.000 · ×1
+- K2D SemiBold Version 1.000 · ×1
+- K2D Thin Italic Version 1.000 · ×1
+- K2D Thin Version 1.000 · ×1
+- Kai Regular 13.0d1e2 · ×1
+- Kailasa Bold 16.0d1e1 · ×1
+- Kailasa Regular 16.0d1e1 · ×1
+- Kaiti SC Black 17.0d1e2 · ×1
+- Kaiti SC Bold 17.0d1e2 · ×1
+- Kaiti SC Regular 17.0d1e2 · ×1
+- Kaiti TC Black 17.0d1e2 · ×1
+- Kaiti TC Bold 17.0d1e2 · ×1
+- Kaiti TC Regular 17.0d1e2 · ×1
+- Kannada MN 20.0d1e2 · ×1
+- Kannada MN Bold 20.0d1e2 · ×1
+- Kannada Sangam MN 20.0d1e1 · ×1
+- Kannada Sangam MN Bold 20.0d1e1 · ×1
+- Katari Black 20.0d1e3 · ×1
+- Katari Black Italic 20.0d1e3 · ×1
+- Katari Bold 20.0d1e3 · ×1
+- Katari Bold Italic 20.0d1e3 · ×1
+- Katari Italic 20.0d1e3 · ×1
+- Katari Medium 20.0d1e3 · ×1
+- Katari Medium Italic 20.0d1e3 · ×1
+- Katari Regular 20.0d1e3 · ×1
+- Kavivanar 20.0d1e2 · ×1
+- Kefa III Regular Bold 21.0d1e3 · ×1
+- Kefa III Regular ExtraBold 21.0d1e3 · ×1
+- Kefa III Regular Light 21.0d1e3 · ×1
+- Kefa III Regular Regular 21.0d1e3 · ×1
+- Khmer MN 14.0d1e1 · ×1
+- Khmer MN Bold 14.0d1e1 · ×1
+- Khmer Sangam MN 14.0d1e9 · ×1
+- Kigelia Arabic Bold 18.0d1e3 · ×1
+- Kigelia Arabic Extrabold 18.0d1e3 · ×1
+- Kigelia Arabic Light 18.0d1e3 · ×1
+- Kigelia Arabic Regular 18.0d1e3 · ×1
+- Kigelia Arabic Semibold 18.0d1e3 · ×1
+- Kigelia Bold 18.0d1e5 · ×1
+- Kigelia Bold Italic 18.0d1e5 · ×1
+- Kigelia Extrabold 18.0d1e5 · ×1
+- Kigelia Extrabold Italic 18.0d1e5 · ×1
+- Kigelia Italic 18.0d1e5 · ×1
+- Kigelia Light 18.0d1e5 · ×1
+- Kigelia Light Italic 18.0d1e5 · ×1
+- Kigelia Regular 18.0d1e5 · ×1
+- Kigelia Semibold 18.0d1e5 · ×1
+- Kigelia Semibold Italic 18.0d1e5 · ×1
+- Klee Demibold 15.0d1e1 · ×1
+- Klee Medium 15.0d1e1 · ×1
+- KoHo Bold Italic Version 1.000 · ×1
+- KoHo Bold Version 1.000 · ×1
+- KoHo ExtraLight Italic Version 1.000 · ×1
+- KoHo ExtraLight Version 1.000 · ×1
+- KoHo Italic Version 1.000 · ×1
+- KoHo Light Italic Version 1.000 · ×1
+- KoHo Light Version 1.000 · ×1
+- KoHo Medium Italic Version 1.000 · ×1
+- KoHo Medium Version 1.000 · ×1
+- KoHo Regular Version 1.000 · ×1
+- KoHo SemiBold Italic Version 1.000 · ×1
+- KoHo SemiBold Version 1.000 · ×1
+- Kodchasan Bold Italic Version 1.000 · ×1
+- Kodchasan Bold Version 1.000 · ×1
+- Kodchasan ExtraLight Italic Version 1.000 · ×1
+- Kodchasan ExtraLight Version 1.000 · ×1
+- Kodchasan Italic Version 1.000 · ×1
+- Kodchasan Light Italic Version 1.000 · ×1
+- Kodchasan Light Version 1.000 · ×1
+- Kodchasan Medium Italic Version 1.000 · ×1
+- Kodchasan Medium Version 1.000 · ×1
+- Kodchasan Regular Version 1.000 · ×1
+- Kodchasan SemiBold Italic Version 1.000 · ×1
+- Kodchasan SemiBold Version 1.000 · ×1
+- Kohinoor Bangla 20.0d1e7 · ×1
+- Kohinoor Bangla Bold 20.0d1e7 · ×1
+- Kohinoor Bangla Light 20.0d1e7 · ×1
+- Kohinoor Bangla Medium 20.0d1e7 · ×1
+- Kohinoor Bangla Semibold 20.0d1e7 · ×1
+- Kohinoor Devanagari Bold 20.0d1e4 · ×1
+- Kohinoor Devanagari Light 20.0d1e4 · ×1
+- Kohinoor Devanagari Medium 20.0d1e4 · ×1
+- Kohinoor Devanagari Regular 20.0d1e4 · ×1
+- Kohinoor Devanagari Semibold 20.0d1e4 · ×1
+- Kohinoor Gujarati Bold 21.0d1e1 · ×1
+- Kohinoor Gujarati Light 21.0d1e1 · ×1
+- Kohinoor Gujarati Medium 21.0d1e1 · ×1
+- Kohinoor Gujarati Regular 21.0d1e1 · ×1
+- Kohinoor Gujarati Semibold 21.0d1e1 · ×1
+- Kohinoor Telugu 20.01d1e2 · ×1
+- Kohinoor Telugu Bold 20.01d1e2 · ×1
+- Kohinoor Telugu Light 20.01d1e2 · ×1
+- Kohinoor Telugu Medium 20.01d1e2 · ×1
+- Kohinoor Telugu Semibold 20.01d1e2 · ×1
+- Kokonor Regular 18.0d1e10 · ×1
+- Koufi Abjadi Regular 13.0d1e5 · ×1
+- Krub Bold Italic Version 1.000 · ×1
+- Krub Bold Version 1.000 · ×1
+- Krub ExtraLight Italic Version 1.000 · ×1
+- Krub ExtraLight Version 1.000 · ×1
+- Krub Italic Version 1.000 · ×1
+- Krub Light Italic Version 1.000 · ×1
+- Krub Light Version 1.000 · ×1
+- Krub Medium Italic Version 1.000 · ×1
+- Krub Medium Version 1.000 · ×1
+- Krub Regular Version 1.000 · ×1
+- Krub SemiBold Italic Version 1.000 · ×1
+- Krub SemiBold Version 1.000 · ×1
+- Krungthep 14.0d1e1 · ×1
+- KufiStandardGK Regular 13.0d1e11 · ×1
+- Lahore Gurmukhi Bold 20.0d1e2 · ×1
+- Lahore Gurmukhi Light 20.0d1e2 · ×1
+- Lahore Gurmukhi Medium 20.0d1e2 · ×1
+- Lahore Gurmukhi Regular 20.0d1e2 · ×1
+- Lahore Gurmukhi SemiBold 20.0d1e2 · ×1
+- Laimoon Regular 13.0d1e5 · ×1
+- Lantinghei SC Demibold 13.0d2e1 · ×1
+- Lantinghei SC Extralight 13.0d2e1 · ×1
+- Lantinghei SC Heavy 13.0d2e1 · ×1
+- Lantinghei TC Demibold 13.0d2e1 · ×1
+- Lantinghei TC Extralight 13.0d2e1 · ×1
+- Lantinghei TC Heavy 13.0d2e1 · ×1
+- Lao MN 14.0d1e9 · ×1
+- Lao MN Bold 14.0d1e9 · ×1
+- Lao Sangam MN 14.0d1e6 · ×1
+- Lao UI · ×1
+- Lava Devanagari Bold 20.0d1e2 · ×1
+- Lava Devanagari Heavy 20.0d1e2 · ×1
+- Lava Devanagari Medium 20.0d1e2 · ×1
+- Lava Devanagari Regular 20.0d1e2 · ×1
+- Lava Kannada Bold 20.0d1e2 · ×1
+- Lava Kannada Heavy 20.0d1e2 · ×1
+- Lava Kannada Medium 20.0d1e2 · ×1
+- Lava Kannada Regular 20.0d1e2 · ×1
+- Lava Telugu Bold 20.0d1e2 · ×1
+- Lava Telugu Heavy 20.0d1e2 · ×1
+- Lava Telugu Medium 20.0d1e2 · ×1
+- Lava Telugu Regular 20.0d1e2 · ×1
+- Learn how and when to remove this message · ×1
+- Learn more · ×1
+- LiHei Pro 17.0d1e2 · ×1
+- LiSong Pro 17.0d1e2 · ×1
+- Libian SC Regular 17.0d1e2 · ×1
+- Libian TC Regular 17.0d1e2 · ×1
+- LingWai SC Medium 13.0d1e3 · ×1
+- LingWai TC Medium 13.0d1e2 · ×1
+- List of display typefaces · ×1
+- List of sans serif typefaces · ×1
+- List of script typefaces · ×1
+- List of typefaces included with Microsoft Windows · ×1
+- List of typefaces included with macOS · ×1
+- Lucida Grande 15.0d1e1 · ×1
+- Lucida Grande Bold 15.0d1e1 · ×1
+- Lucida Handwriting [ 2 ] · ×1
+- Lucida Sans Unicode [ 6 ] · ×1
+- Luminari 13.0d1e2 · ×1
+- MV Boli · ×1
+- Mac · ×1
+- Maku Bold 20.0d1e2 · ×1
+- Maku Regular 20.0d1e2 · ×1
+- Malayalam MN 20.0d1e2 · ×1
+- Malayalam MN Bold 20.0d1e2 · ×1
+- Malayalam Sangam MN 20.0d1e2 · ×1
+- Malayalam Sangam MN Bold 20.0d1e2 · ×1
+- Mali Bold Italic Version 1.010 · ×1
+- Mali Bold Version 1.010 · ×1
+- Mali ExtraLight Italic Version 1.010 · ×1
+- Mali ExtraLight Version 1.010 · ×1
+- Mali Italic Version 1.010 · ×1
+- Mali Light Italic Version 1.010 · ×1
+- Mali Light Version 1.010 · ×1
+- Mali Medium Italic Version 1.010 · ×1
+- Mali Medium Version 1.010 · ×1
+- Mali Regular Version 1.010 · ×1
+- Mali SemiBold Italic Version 1.010 · ×1
+- Mali SemiBold Version 1.010 · ×1
+- Marion Bold 13.0d1e2 · ×1
+- Marion Italic 13.0d1e2 · ×1
+- Marion Regular 13.0d1e2 · ×1
+- Marker Felt Thin 13.0d1e11 · ×1
+- Marker Felt Wide 13.0d1e11 · ×1
+- Menlo Bold 17.0d1e1 · ×1
+- Menlo Bold Italic 17.0d1e1 · ×1
+- Menlo Italic 17.0d1e1 · ×1
+- Menlo Regular 17.0d1e1 · ×1
+- Microsoft Himalaya [ 6 ] · ×1
+- Microsoft JhengHei UI [ 6 ] · ×1
+- Microsoft JhengHei [ 6 ] · ×1
+- Microsoft New Tai Lue [ 6 ] · ×1
+- Microsoft Sans Serif Version 5.00.1x · ×1
+- Microsoft Sans Serif [ 6 ] · ×1
+- Microsoft Windows typefaces · ×1
+- Microsoft YaHei UI [ 6 ] · ×1
+- Microsoft Yi Baiti [ 6 ] · ×1
+- Microsoft's list of Mac OS X installed fonts · ×1
+- MingLiU_HKSCS-ExtB [ 6 ] · ×1
+- Mishafi Gold Regular 13.0d2e1 · ×1
+- Mishafi Regular 13.0d2e1 · ×1
+- Modak 20.0d1e2 · ×1
+- Mona Lisa Solid ITC TT 13.0d3e2 · ×1
+- Monaco 17.0d1e5 · ×1
+- Monotype Twentieth Century · ×1
+- Mshtakan 14.0d1e1 · ×1
+- Mshtakan Bold 14.0d1e1 · ×1
+- Mshtakan BoldOblique 14.0d1e1 · ×1
+- Mshtakan Oblique 14.0d1e1 · ×1
+- Mukta Bold 20.0d1e2 · ×1
+- Mukta ExtraBold 20.0d1e2 · ×1
+- Mukta ExtraLight 20.0d1e2 · ×1
+- Mukta Light 20.0d1e2 · ×1
+- Mukta Malar Bold 20.0d1e2 · ×1
+- Mukta Malar ExtraBold 20.0d1e2 · ×1
+- Mukta Malar ExtraLight 20.0d1e2 · ×1
+- Mukta Malar Light 20.0d1e2 · ×1
+- Mukta Malar Medium 20.0d1e2 · ×1
+- Mukta Malar Regular 20.0d1e2 · ×1
+- Mukta Malar SemiBold 20.0d1e2 · ×1
+- Mukta Medium 20.0d1e2 · ×1
+- Mukta Regular 20.0d1e2 · ×1
+- Mukta SemiBold 20.0d1e2 · ×1
+- Mukta Vaani Bold 20.0d1e2 · ×1
+- Mukta Vaani ExtraBold 20.0d1e2 · ×1
+- Mukta Vaani ExtraLight 20.0d1e2 · ×1
+- Mukta Vaani Light 20.0d1e2 · ×1
+- Mukta Vaani Medium 20.0d1e2 · ×1
+- Mukta Vaani Regular 20.0d1e2 · ×1
+- Mukta Vaani SemiBold 20.0d1e2 · ×1
+- MuktaMahee Bold 20.2d1e1 · ×1
+- MuktaMahee ExtraBold 20.2d1e1 · ×1
+- MuktaMahee ExtraLight 20.2d1e1 · ×1
+- MuktaMahee Light 20.2d1e1 · ×1
+- MuktaMahee Medium 20.2d1e1 · ×1
+- MuktaMahee Regular 20.2d1e1 · ×1
+- MuktaMahee SemiBold 20.2d1e1 · ×1
+- Muna Black 13.0d1e4 · ×1
+- Muna Bold 13.0d1e4 · ×1
+- Muna Regular 13.0d1e4 · ×1
+- Myanmar MN 14.0d1e2 · ×1
+- Myanmar MN Bold 14.0d1e2 · ×1
+- Myanmar Sangam MN 14.0d1e8 · ×1
+- Myanmar Sangam MN Bold 14.0d1e8 · ×1
+- Myriad Arabic 20.0d1e2 · ×1
+- Myriad Arabic Black 20.0d1e2 · ×1
+- Myriad Arabic Black Italic 20.0d1e2 · ×1
+- Myriad Arabic Bold 20.0d1e2 · ×1
+- Myriad Arabic Bold Italic 20.0d1e2 · ×1
+- Myriad Arabic Italic 20.0d1e2 · ×1
+- Myriad Arabic Light 20.0d1e2 · ×1
+- Myriad Arabic Light Italic 20.0d1e2 · ×1
+- Myriad Arabic Semibold 20.0d1e2 · ×1
+- Myriad Arabic Semibold Italic 20.0d1e2 · ×1
+- NISC GB18030 · ×1
+- Nadeem Regular 18.0d1e1 · ×1
+- Nanum Brush Script 13.0d1e3 · ×1
+- Nanum Pen Script 13.0d1e3 · ×1
+- NanumGothic 13.0d1e3 · ×1
+- NanumGothic Bold 13.0d1e3 · ×1
+- NanumGothic ExtraBold 13.0d1e3 · ×1
+- NanumMyeongjo 13.0d1e3 · ×1
+- NanumMyeongjo Bold 13.0d1e3 · ×1
+- NanumMyeongjo ExtraBold 13.0d1e3 · ×1
+- Neue Haas Grotesk Text Pro · ×1
+- New Peninim MT 13.0d1e4 · ×1
+- New Peninim MT Bold 13.0d1e4 · ×1
+- New Peninim MT Bold Inclined 13.0d1e4 · ×1
+- New Peninim MT Inclined 13.0d1e4 · ×1
+- Niramit Bold Italic Version 1.001 · ×1
+- Niramit Bold Version 1.001 · ×1
+- Niramit ExtraLight Italic Version 1.001 · ×1
+- Niramit ExtraLight Version 1.001 · ×1
+- Niramit Italic Version 1.001 · ×1
+- Niramit Light Italic Version 1.001 · ×1
+- Niramit Light Version 1.001 · ×1
+- Niramit Medium Italic Version 1.001 · ×1
+- Niramit Medium Version 1.001 · ×1
+- Niramit Regular Version 1.001 · ×1
+- Niramit SemiBold Italic Version 1.001 · ×1
+- Niramit SemiBold Version 1.001 · ×1
+- Nisan Regular 13.0d1e4 · ×1
+- Nom Na Tong 21.0d1e1 · ×1
+- Noteworthy Bold 17.0d1e1 · ×1
+- Noteworthy Light 17.0d1e1 · ×1
+- Noto Nastaliq Urdu 20.0d1e3 · ×1
+- Noto Nastaliq Urdu Bold 20.0d1e3 · ×1
+- Noto Sans Adlam Regular Version 3.000 · ×1
+- Noto Sans Armenian Black 15.0d1e2 · ×1
+- Noto Sans Armenian Bold 15.0d1e2 · ×1
+- Noto Sans Armenian ExtraBold 15.0d1e2 · ×1
+- Noto Sans Armenian ExtraLight 15.0d1e2 · ×1
+- Noto Sans Armenian Light 15.0d1e2 · ×1
+- Noto Sans Armenian Medium 15.0d1e2 · ×1
+- Noto Sans Armenian Regular 15.0d1e2 · ×1
+- Noto Sans Armenian SemiBold 15.0d1e2 · ×1
+- Noto Sans Armenian Thin 15.0d1e2 · ×1
+- Noto Sans Avestan Regular Version 2.000 · ×1
+- Noto Sans Bamum Regular Version 2.000 · ×1
+- Noto Sans Bassa Vah Regular Version 2.000 · ×1
+- Noto Sans Batak Regular Version 2.002 · ×1
+- Noto Sans Bhaiksuki Regular Version 2.000 · ×1
+- Noto Sans Brahmi Regular Version 2.000 · ×1
+- Noto Sans Buginese Regular Version 2.000 · ×1
+- Noto Sans Buhid Regular Version 2.000 · ×1
+- Noto Sans Canadian Aboriginal Regular Version 2.001 · ×1
+- Noto Sans Carian Regular Version 2.000 · ×1
+- Noto Sans Caucasian Albanian Regular Version 2.001 · ×1
+- Noto Sans Chakma Regular Version 2.001 · ×1
+- Noto Sans Cham Regular Version 2.000 · ×1
+- Noto Sans Coptic Regular Version 2.000 · ×1
+- Noto Sans Cuneiform Regular Version 2.000 · ×1
+- Noto Sans Cypriot Regular Version 2.000 · ×1
+- Noto Sans Duployan Regular Version 2.000 · ×1
+- Noto Sans Egyptian Hieroglyphs Regular Version 2.000 · ×1
+- Noto Sans Elbasan Regular Version 2.000 · ×1
+- Noto Sans Glagolitic Regular Version 2.000 · ×1
+- Noto Sans Gothic Regular Version 2.000 · ×1
+- Noto Sans Gunjala Gondi Regular Version 1.002 · ×1
+- Noto Sans Hanifi Rohingya Regular Version 2.002 · ×1
+- Noto Sans Hanunoo Regular Version 2.000 · ×1
+- Noto Sans Hatran Regular Version 2.000 · ×1
+- Noto Sans Imperial Aramaic Regular Version 2.000 · ×1
+- Noto Sans Inscriptional Pahlavi Regular Version 2.000 · ×1
+- Noto Sans Inscriptional Parthian Regular Version 2.000 · ×1
+- Noto Sans Javanese Regular Version 2.000 · ×1
+- Noto Sans Kaithi Regular Version 2.000 · ×1
+- Noto Sans Kannada Black 20.0d1e2 · ×1
+- Noto Sans Kannada Bold 20.0d1e2 · ×1
+- Noto Sans Kannada ExtraBold 20.0d1e2 · ×1
+- Noto Sans Kannada ExtraLight 20.0d1e2 · ×1
+- Noto Sans Kannada Light 20.0d1e2 · ×1
+- Noto Sans Kannada Medium 20.0d1e2 · ×1
+- Noto Sans Kannada Regular 20.0d1e2 · ×1
+- Noto Sans Kannada SemiBold 20.0d1e2 · ×1
+- Noto Sans Kannada Thin 20.0d1e2 · ×1
+- Noto Sans Kayah Li Regular Version 2.000 · ×1
+- Noto Sans Kharoshthi Regular Version 2.000 · ×1
+- Noto Sans Khojki Regular Version 2.001 · ×1
+- Noto Sans Khudawadi Regular Version 2.000 · ×1
+- Noto Sans Lepcha Regular Version 2.000 · ×1
+- Noto Sans Limbu Regular Version 2.000 · ×1
+- Noto Sans Linear A Regular Version 2.000 · ×1
+- Noto Sans Linear B Regular Version 2.000 · ×1
+- Noto Sans Lisu Regular Version 2.000 · ×1
+- Noto Sans Lycian Regular Version 2.000 · ×1
+- Noto Sans Lydian Regular Version 2.000 · ×1
+- Noto Sans Mahajani Regular Version 2.000 · ×1
+- Noto Sans Mandaic Regular Version 2.000 · ×1
+- Noto Sans Manichaean Regular Version 2.000 · ×1
+- Noto Sans Marchen Regular Version 2.000 · ×1
+- Noto Sans Masaram Gondi Regular Version 1.003 · ×1
+- Noto Sans Meetei Mayek Regular Version 2.000 · ×1
+- Noto Sans Mende Kikakui Regular Version 2.000 · ×1
+- Noto Sans Meroitic Regular Version 2.000 · ×1
+- Noto Sans Miao Regular Version 2.001 · ×1
+- Noto Sans Modi Regular Version 2.000 · ×1
+- Noto Sans Mongolian Regular Version 3.002 · ×1
+- Noto Sans Mro Regular Version 2.000 · ×1
+- Noto Sans Multani Regular Version 2.000 · ×1
+- Noto Sans Myanmar Black 17.0d1e2 · ×1
+- Noto Sans Myanmar Bold 17.0d1e2 · ×1
+- Noto Sans Myanmar ExtraBold 17.0d1e2 · ×1
+- Noto Sans Myanmar ExtraLight 17.0d1e2 · ×1
+- Noto Sans Myanmar Light 17.0d1e2 · ×1
+- Noto Sans Myanmar Medium 17.0d1e2 · ×1
+- Noto Sans Myanmar Regular 17.0d1e2 · ×1
+- Noto Sans Myanmar SemiBold 17.0d1e2 · ×1
+- Noto Sans Myanmar Thin 17.0d1e2 · ×1
+- Noto Sans NKo Regular Version 2.004 · ×1
+- Noto Sans Nabataean Regular Version 2.000 · ×1
+- Noto Sans Nag Mundari Regular Bold Version 1.001 · ×1
+- Noto Sans Nag Mundari Regular Medium Version 1.001 · ×1
+- Noto Sans Nag Mundari Regular Regular Version 1.001 · ×1
+- Noto Sans Nag Mundari Regular SemiBold Version 1.001 · ×1
+- Noto Sans New Tai Lue Regular Version 2.000 · ×1
+- Noto Sans Newa Regular Version 2.002 · ×1
+- Noto Sans Ol Chiki Regular Version 2.000 · ×1
+- Noto Sans Old Hungarian Regular Version 2.001 · ×1
+- Noto Sans Old Italic Regular Version 2.002 · ×1
+- Noto Sans Old North Arabian Regular Version 2.000 · ×1
+- Noto Sans Old Permic Regular Version 2.000 · ×1
+- Noto Sans Old Persian Regular Version 2.000 · ×1
+- Noto Sans Old South Arabian Regular Version 2.000 · ×1
+- Noto Sans Old Turkic Regular Version 2.000 · ×1
+- Noto Sans Oriya 20.0d1e2 · ×1
+- Noto Sans Oriya Bold 20.0d1e2 · ×1
+- Noto Sans Osage Regular Version 2.000 · ×1
+- Noto Sans Osmanya Regular Version 2.000 · ×1
+- Noto Sans Pahawh Hmong Regular Version 2.000 · ×1
+- Noto Sans Palmyrene Regular Version 2.000 · ×1
+- Noto Sans Pau Cin Hau Regular Version 2.000 · ×1
+- Noto Sans PhagsPa Regular Version 2.000 · ×1
+- Noto Sans Phoenician Regular Version 2.000 · ×1
+- Noto Sans Psalter Pahlavi Regular Version 2.000 · ×1
+- Noto Sans Rejang Regular Version 2.000 · ×1
+- Noto Sans Samaritan Regular Version 2.000 · ×1
+- Noto Sans Saurashtra Regular Version 2.000 · ×1
+- Noto Sans Sharada Regular Version 2.001 · ×1
+- Noto Sans Siddham Regular Version 2.001 · ×1
+- Noto Sans Sora Sompeng Regular Version 2.000 · ×1
+- Noto Sans Sundanese Regular Version 2.000 · ×1
+- Noto Sans Syloti Nagri Regular Version 2.001 · ×1
+- Noto Sans Syriac Regular Black Version 3.000 · ×1
+- Noto Sans Syriac Regular Bold Version 3.000 · ×1
+- Noto Sans Syriac Regular ExtraBold Version 3.000 · ×1
+- Noto Sans Syriac Regular ExtraLight Version 3.000 · ×1
+- Noto Sans Syriac Regular Light Version 3.000 · ×1
+- Noto Sans Syriac Regular Medium Version 3.000 · ×1
+- Noto Sans Syriac Regular Regular Version 3.000 · ×1
+- Noto Sans Syriac Regular SemiBold Version 3.000 · ×1
+- Noto Sans Syriac Regular Thin Version 3.000 · ×1
+- Noto Sans Tagalog Regular Version 2.002 · ×1
+- Noto Sans Tagbanwa Regular Version 2.000 · ×1
+- Noto Sans Tai Le Regular Version 2.000 · ×1
+- Noto Sans Tai Tham Version 1.04 uh · ×1
+- Noto Sans Tai Viet Regular Version 2.000 · ×1
+- Noto Sans Takri Regular Version 2.001 · ×1
+- Noto Sans Thaana Regular Version 2.000 · ×1
+- Noto Sans Tifinagh Regular Version 2.006 · ×1
+- Noto Sans Tirhuta Regular Version 2.001 · ×1
+- Noto Sans Ugaritic Regular Version 2.000 · ×1
+- Noto Sans Vai Regular Version 2.000 · ×1
+- Noto Sans Wancho Regular Version 2.000 · ×1
+- Noto Sans Warang Citi Regular Version 3.000 · ×1
+- Noto Sans Yi Regular Version 2.000 · ×1
+- Noto Sans Zawgyi Black 17.0d1e2 · ×1
+- Noto Sans Zawgyi Bold 17.0d1e2 · ×1
+- Noto Sans Zawgyi ExtraBold 17.0d1e2 · ×1
+- Noto Sans Zawgyi ExtraLight 17.0d1e2 · ×1
+- Noto Sans Zawgyi Light 17.0d1e2 · ×1
+- Noto Sans Zawgyi Medium 17.0d1e2 · ×1
+- Noto Sans Zawgyi Regular 17.0d1e2 · ×1
+- Noto Sans Zawgyi SemiBold 17.0d1e2 · ×1
+- Noto Sans Zawgyi Thin 17.0d1e2 · ×1
+- Noto Serif Ahom Regular Version 2.003 · ×1
+- Noto Serif Balinese Regular Version 2.000 · ×1
+- Noto Serif Hmong Nyiakeng Regular Version 1.000 · ×1
+- Noto Serif Kannada Black 20.0d1e2 · ×1
+- Noto Serif Kannada Bold 20.0d1e2 · ×1
+- Noto Serif Kannada ExtraBold 20.0d1e2 · ×1
+- Noto Serif Kannada ExtraLight 20.0d1e2 · ×1
+- Noto Serif Kannada Light 20.0d1e2 · ×1
+- Noto Serif Kannada Medium 20.0d1e2 · ×1
+- Noto Serif Kannada Regular 20.0d1e2 · ×1
+- Noto Serif Kannada SemiBold 20.0d1e2 · ×1
+- Noto Serif Kannada Thin 20.0d1e2 · ×1
+- Noto Serif Myanmar Black 14.0d1e5 · ×1
+- Noto Serif Myanmar Bold 14.0d1e5 · ×1
+- Noto Serif Myanmar ExtraBold 14.0d1e5 · ×1
+- Noto Serif Myanmar ExtraLight 14.0d1e5 · ×1
+- Noto Serif Myanmar Light 14.0d1e5 · ×1
+- Noto Serif Myanmar Medium 14.0d1e5 · ×1
+- Noto Serif Myanmar Regular 14.0d1e5 · ×1
+- Noto Serif Myanmar SemiBold 14.0d1e5 · ×1
+- Noto Serif Myanmar Thin 14.0d1e5 · ×1
+- Noto Serif Yezidi Regular Version 1.000 · ×1
+- November Bangla Traditional Regular Black 20.0d1e7 · ×1
+- November Bangla Traditional Regular Bold 20.0d1e7 · ×1
+- November Bangla Traditional Regular Compressed Bold 20.0d1e7 · ×1
+- November Bangla Traditional Regular Compressed Thin 20.0d1e7 · ×1
+- November Bangla Traditional Regular Condensed Black 20.0d1e7 · ×1
+- November Bangla Traditional Regular Condensed Bold 20.0d1e7 · ×1
+- November Bangla Traditional Regular Condensed Heavy 20.0d1e7 · ×1
+- November Bangla Traditional Regular Condensed Light 20.0d1e7 · ×1
+- November Bangla Traditional Regular Condensed Thin 20.0d1e7 · ×1
+- November Bangla Traditional Regular Extralight 20.0d1e7 · ×1
+- November Bangla Traditional Regular Hairline 20.0d1e7 · ×1
+- November Bangla Traditional Regular Heavy 20.0d1e7 · ×1
+- November Bangla Traditional Regular Light 20.0d1e7 · ×1
+- November Bangla Traditional Regular Medium 20.0d1e7 · ×1
+- November Bangla Traditional Regular Regular 20.0d1e7 · ×1
+- November Bangla Traditional Regular Thin 20.0d1e7 · ×1
+- October Compressed Devanagari Black 15.0d1e4 · ×1
+- October Compressed Devanagari Bold 15.0d1e4 · ×1
+- October Compressed Devanagari ExtraLight 15.0d1e4 · ×1
+- October Compressed Devanagari Hairline 15.0d1e4 · ×1
+- October Compressed Devanagari Heavy 15.0d1e4 · ×1
+- October Compressed Devanagari Light 15.0d1e4 · ×1
+- October Compressed Devanagari Medium 15.0d1e4 · ×1
+- October Compressed Devanagari Regular 15.0d1e4 · ×1
+- October Compressed Devanagari Thin 15.0d1e4 · ×1
+- October Compressed Gujarati Black 18.0d1e2 · ×1
+- October Compressed Gujarati Bold 18.0d1e2 · ×1
+- October Compressed Gujarati ExtraLight 18.0d1e2 · ×1
+- October Compressed Gujarati Hairline 18.0d1e2 · ×1
+- October Compressed Gujarati Heavy 18.0d1e2 · ×1
+- October Compressed Gujarati Light 18.0d1e2 · ×1
+- October Compressed Gujarati Medium 18.0d1e2 · ×1
+- October Compressed Gujarati Regular 18.0d1e2 · ×1
+- October Compressed Gujarati Thin 18.0d1e2 · ×1
+- October Compressed Gurmukhi Black 18.0d1e2 · ×1
+- October Compressed Gurmukhi Bold 18.0d1e2 · ×1
+- October Compressed Gurmukhi ExtraLight 18.0d1e2 · ×1
+- October Compressed Gurmukhi Hairline 18.0d1e2 · ×1
+- October Compressed Gurmukhi Heavy 18.0d1e2 · ×1
+- October Compressed Gurmukhi Light 18.0d1e2 · ×1
+- October Compressed Gurmukhi Medium 18.0d1e2 · ×1
+- October Compressed Gurmukhi Regular 18.0d1e2 · ×1
+- October Compressed Gurmukhi Thin 18.0d1e2 · ×1
+- October Compressed Kannada Black 18.0d1e2 · ×1
+- October Compressed Kannada Bold 18.0d1e2 · ×1
+- October Compressed Kannada ExtraLight 18.0d1e2 · ×1
+- October Compressed Kannada Hairline 18.0d1e2 · ×1
+- October Compressed Kannada Heavy 18.0d1e2 · ×1
+- October Compressed Kannada Light 18.0d1e2 · ×1
+- October Compressed Kannada Medium 18.0d1e2 · ×1
+- October Compressed Kannada Regular 18.0d1e2 · ×1
+- October Compressed Kannada Thin 18.0d1e2 · ×1
+- October Compressed Meetei Mayek Black 18.0d1e3 · ×1
+- October Compressed Meetei Mayek Bold 18.0d1e3 · ×1
+- October Compressed Meetei Mayek ExtraLight 18.0d1e3 · ×1
+- October Compressed Meetei Mayek Hairline 18.0d1e3 · ×1
+- October Compressed Meetei Mayek Heavy 18.0d1e3 · ×1
+- October Compressed Meetei Mayek Light 18.0d1e3 · ×1
+- October Compressed Meetei Mayek Medium 18.0d1e3 · ×1
+- October Compressed Meetei Mayek Regular 18.0d1e3 · ×1
+- October Compressed Meetei Mayek Thin 18.0d1e3 · ×1
+- October Compressed Odia Black 18.0d1e3 · ×1
+- October Compressed Odia Bold 18.0d1e3 · ×1
+- October Compressed Odia ExtraLight 18.0d1e3 · ×1
+- October Compressed Odia Hairline 18.0d1e3 · ×1
+- October Compressed Odia Heavy 18.0d1e3 · ×1
+- October Compressed Odia Light 18.0d1e3 · ×1
+- October Compressed Odia Medium 18.0d1e3 · ×1
+- October Compressed Odia Regular 18.0d1e3 · ×1
+- October Compressed Odia Thin 18.0d1e3 · ×1
+- October Compressed Ol Chiki Black 18.0d1e3 · ×1
+- October Compressed Ol Chiki Bold 18.0d1e3 · ×1
+- October Compressed Ol Chiki ExtraLight 18.0d1e3 · ×1
+- October Compressed Ol Chiki Hairline 18.0d1e3 · ×1
+- October Compressed Ol Chiki Heavy 18.0d1e3 · ×1
+- October Compressed Ol Chiki Light 18.0d1e3 · ×1
+- October Compressed Ol Chiki Medium 18.0d1e3 · ×1
+- October Compressed Ol Chiki Regular 18.0d1e3 · ×1
+- October Compressed Ol Chiki Thin 18.0d1e3 · ×1
+- October Compressed Tamil Black 15.0d1e6 · ×1
+- October Compressed Tamil Bold 15.0d1e6 · ×1
+- October Compressed Tamil ExtraLight 15.0d1e6 · ×1
+- October Compressed Tamil Hairline 15.0d1e6 · ×1
+- October Compressed Tamil Heavy 15.0d1e6 · ×1
+- October Compressed Tamil Light 15.0d1e6 · ×1
+- October Compressed Tamil Medium 15.0d1e6 · ×1
+- October Compressed Tamil Regular 15.0d1e6 · ×1
+- October Compressed Tamil Thin 15.0d1e6 · ×1
+- October Compressed Telugu Black 18.0d1e2 · ×1
+- October Compressed Telugu Bold 18.0d1e2 · ×1
+- October Compressed Telugu ExtraLight 18.0d1e2 · ×1
+- October Compressed Telugu Hairline 18.0d1e2 · ×1
+- October Compressed Telugu Heavy 18.0d1e2 · ×1
+- October Compressed Telugu Light 18.0d1e2 · ×1
+- October Compressed Telugu Medium 18.0d1e2 · ×1
+- October Compressed Telugu Regular 18.0d1e2 · ×1
+- October Compressed Telugu Thin 18.0d1e2 · ×1
+- October Condensed Devanagari Black 15.0d1e5 · ×1
+- October Condensed Devanagari Bold 15.0d1e5 · ×1
+- October Condensed Devanagari ExtraLight 15.0d1e5 · ×1
+- October Condensed Devanagari Hairline 15.0d1e5 · ×1
+- October Condensed Devanagari Heavy 15.0d1e5 · ×1
+- October Condensed Devanagari Light 15.0d1e5 · ×1
+- October Condensed Devanagari Medium 15.0d1e5 · ×1
+- October Condensed Devanagari Regular 15.0d1e5 · ×1
+- October Condensed Devanagari Thin 15.0d1e5 · ×1
+- October Condensed Gujarati Black 18.0d1e2 · ×1
+- October Condensed Gujarati Bold 18.0d1e2 · ×1
+- October Condensed Gujarati ExtraLight 18.0d1e2 · ×1
+- October Condensed Gujarati Hairline 18.0d1e2 · ×1
+- October Condensed Gujarati Heavy 18.0d1e2 · ×1
+- October Condensed Gujarati Light 18.0d1e2 · ×1
+- October Condensed Gujarati Medium 18.0d1e2 · ×1
+- October Condensed Gujarati Regular 18.0d1e2 · ×1
+- October Condensed Gujarati Thin 18.0d1e2 · ×1
+- October Condensed Gurmukhi Black 18.0d1e2 · ×1
+- October Condensed Gurmukhi Bold 18.0d1e2 · ×1
+- October Condensed Gurmukhi ExtraLight 18.0d1e2 · ×1
+- October Condensed Gurmukhi Hairline 18.0d1e2 · ×1
+- October Condensed Gurmukhi Heavy 18.0d1e2 · ×1
+- October Condensed Gurmukhi Light 18.0d1e2 · ×1
+- October Condensed Gurmukhi Medium 18.0d1e2 · ×1
+- October Condensed Gurmukhi Regular 18.0d1e2 · ×1
+- October Condensed Gurmukhi Thin 18.0d1e2 · ×1
+- October Condensed Kannada Black 18.0d1e2 · ×1
+- October Condensed Kannada Bold 18.0d1e2 · ×1
+- October Condensed Kannada ExtraLight 18.0d1e2 · ×1
+- October Condensed Kannada Hairline 18.0d1e2 · ×1
+- October Condensed Kannada Heavy 18.0d1e2 · ×1
+- October Condensed Kannada Light 18.0d1e2 · ×1
+- October Condensed Kannada Medium 18.0d1e2 · ×1
+- October Condensed Kannada Regular 18.0d1e2 · ×1
+- October Condensed Kannada Thin 18.0d1e2 · ×1
+- October Condensed Meetei Mayek Black 18.0d1e3 · ×1
+- October Condensed Meetei Mayek Bold 18.0d1e3 · ×1
+- October Condensed Meetei Mayek ExtraLight 18.0d1e3 · ×1
+- October Condensed Meetei Mayek Hairline 18.0d1e3 · ×1
+- October Condensed Meetei Mayek Heavy 18.0d1e3 · ×1
+- October Condensed Meetei Mayek Light 18.0d1e3 · ×1
+- October Condensed Meetei Mayek Medium 18.0d1e3 · ×1
+- October Condensed Meetei Mayek Regular 18.0d1e3 · ×1
+- October Condensed Meetei Mayek Thin 18.0d1e3 · ×1
+- October Condensed Odia Black 18.0d1e3 · ×1
+- October Condensed Odia Bold 18.0d1e3 · ×1
+- October Condensed Odia ExtraLight 18.0d1e3 · ×1
+- October Condensed Odia Hairline 18.0d1e3 · ×1
+- October Condensed Odia Heavy 18.0d1e3 · ×1
+- October Condensed Odia Light 18.0d1e3 · ×1
+- October Condensed Odia Medium 18.0d1e3 · ×1
+- October Condensed Odia Regular 18.0d1e3 · ×1
+- October Condensed Odia Thin 18.0d1e3 · ×1
+- October Condensed Ol Chiki Black 18.0d1e3 · ×1
+- October Condensed Ol Chiki Bold 18.0d1e3 · ×1
+- October Condensed Ol Chiki ExtraLight 18.0d1e3 · ×1
+- October Condensed Ol Chiki Hairline 18.0d1e3 · ×1
+- October Condensed Ol Chiki Heavy 18.0d1e3 · ×1
+- October Condensed Ol Chiki Light 18.0d1e3 · ×1
+- October Condensed Ol Chiki Medium 18.0d1e3 · ×1
+- October Condensed Ol Chiki Regular 18.0d1e3 · ×1
+- October Condensed Ol Chiki Thin 18.0d1e3 · ×1
+- October Condensed Tamil Black 15.0d1e4 · ×1
+- October Condensed Tamil Bold 15.0d1e4 · ×1
+- October Condensed Tamil ExtraLight 15.0d1e4 · ×1
+- October Condensed Tamil Hairline 15.0d1e4 · ×1
+- October Condensed Tamil Heavy 15.0d1e4 · ×1
+- October Condensed Tamil Light 15.0d1e4 · ×1
+- October Condensed Tamil Medium 15.0d1e4 · ×1
+- October Condensed Tamil Regular 15.0d1e4 · ×1
+- October Condensed Tamil Thin 15.0d1e4 · ×1
+- October Condensed Telugu Black 18.0d1e2 · ×1
+- October Condensed Telugu Bold 18.0d1e2 · ×1
+- October Condensed Telugu ExtraLight 18.0d1e2 · ×1
+- October Condensed Telugu Hairline 18.0d1e2 · ×1
+- October Condensed Telugu Heavy 18.0d1e2 · ×1
+- October Condensed Telugu Light 18.0d1e2 · ×1
+- October Condensed Telugu Medium 18.0d1e2 · ×1
+- October Condensed Telugu Regular 18.0d1e2 · ×1
+- October Condensed Telugu Thin 18.0d1e2 · ×1
+- October Devanagari Black 15.0d1e5 · ×1
+- October Devanagari Bold 15.0d1e5 · ×1
+- October Devanagari ExtraLight 15.0d1e5 · ×1
+- October Devanagari Hairline 15.0d1e5 · ×1
+- October Devanagari Heavy 15.0d1e5 · ×1
+- October Devanagari Light 15.0d1e5 · ×1
+- October Devanagari Medium 15.0d1e5 · ×1
+- October Devanagari Regular 15.0d1e5 · ×1
+- October Devanagari Thin 15.0d1e5 · ×1
+- October Gujarati Black 18.0d1e2 · ×1
+- October Gujarati Bold 18.0d1e2 · ×1
+- October Gujarati ExtraLight 18.0d1e2 · ×1
+- October Gujarati Hairline 18.0d1e2 · ×1
+- October Gujarati Heavy 18.0d1e2 · ×1
+- October Gujarati Light 18.0d1e2 · ×1
+- October Gujarati Medium 18.0d1e2 · ×1
+- October Gujarati Regular 18.0d1e2 · ×1
+- October Gujarati Thin 18.0d1e2 · ×1
+- October Gurmukhi Black 18.0d1e2 · ×1
+- October Gurmukhi Bold 18.0d1e2 · ×1
+- October Gurmukhi ExtraLight 18.0d1e2 · ×1
+- October Gurmukhi Hairline 18.0d1e2 · ×1
+- October Gurmukhi Heavy 18.0d1e2 · ×1
+- October Gurmukhi Light 18.0d1e2 · ×1
+- October Gurmukhi Medium 18.0d1e2 · ×1
+- October Gurmukhi Regular 18.0d1e2 · ×1
+- October Gurmukhi Thin 18.0d1e2 · ×1
+- October Kannada Black 18.0d1e2 · ×1
+- October Kannada Bold 18.0d1e2 · ×1
+- October Kannada ExtraLight 18.0d1e2 · ×1
+- October Kannada Hairline 18.0d1e2 · ×1
+- October Kannada Heavy 18.0d1e2 · ×1
+- October Kannada Light 18.0d1e2 · ×1
+- October Kannada Medium 18.0d1e2 · ×1
+- October Kannada Regular 18.0d1e2 · ×1
+- October Kannada Thin 18.0d1e2 · ×1
+- October Meetei Mayek Black 18.0d1e3 · ×1
+- October Meetei Mayek Bold 18.0d1e3 · ×1
+- October Meetei Mayek ExtraLight 18.0d1e3 · ×1
+- October Meetei Mayek Hairline 18.0d1e3 · ×1
+- October Meetei Mayek Heavy 18.0d1e3 · ×1
+- October Meetei Mayek Light 18.0d1e3 · ×1
+- October Meetei Mayek Medium 18.0d1e3 · ×1
+- October Meetei Mayek Regular 18.0d1e3 · ×1
+- October Meetei Mayek Thin 18.0d1e3 · ×1
+- October Odia Black 18.0d1e3 · ×1
+- October Odia Bold 18.0d1e3 · ×1
+- October Odia ExtraLight 18.0d1e3 · ×1
+- October Odia Hairline 18.0d1e3 · ×1
+- October Odia Heavy 18.0d1e3 · ×1
+- October Odia Light 18.0d1e3 · ×1
+- October Odia Medium 18.0d1e3 · ×1
+- October Odia Regular 18.0d1e3 · ×1
+- October Odia Thin 18.0d1e3 · ×1
+- October Ol Chiki Black 18.0d1e3 · ×1
+- October Ol Chiki Bold 18.0d1e3 · ×1
+- October Ol Chiki ExtraLight 18.0d1e3 · ×1
+- October Ol Chiki Hairline 18.0d1e3 · ×1
+- October Ol Chiki Heavy 18.0d1e3 · ×1
+- October Ol Chiki Light 18.0d1e3 · ×1
+- October Ol Chiki Medium 18.0d1e3 · ×1
+- October Ol Chiki Regular 18.0d1e3 · ×1
+- October Ol Chiki Thin 18.0d1e3 · ×1
+- October Tamil Black 15.0d1e7 · ×1
+- October Tamil Bold 15.0d1e7 · ×1
+- October Tamil ExtraLight 15.0d1e7 · ×1
+- October Tamil Hairline 15.0d1e7 · ×1
+- October Tamil Heavy 15.0d1e7 · ×1
+- October Tamil Light 15.0d1e7 · ×1
+- October Tamil Medium 15.0d1e7 · ×1
+- October Tamil Regular 15.0d1e7 · ×1
+- October Tamil Thin 15.0d1e7 · ×1
+- October Telugu Black 18.0d1e2 · ×1
+- October Telugu Bold 18.0d1e2 · ×1
+- October Telugu ExtraLight 18.0d1e2 · ×1
+- October Telugu Hairline 18.0d1e2 · ×1
+- October Telugu Heavy 18.0d1e2 · ×1
+- October Telugu Light 18.0d1e2 · ×1
+- October Telugu Medium 18.0d1e2 · ×1
+- October Telugu Regular 18.0d1e2 · ×1
+- October Telugu Thin 18.0d1e2 · ×1
+- Optima Bold 13.0d1e2 · ×1
+- Optima Bold Italic 13.0d1e2 · ×1
+- Optima ExtraBlack 13.0d1e2 · ×1
+- Optima Italic 13.0d1e2 · ×1
+- Optima Regular 13.0d1e2 · ×1
+- Oriya MN 20.0d1e3 · ×1
+- Oriya MN Bold 20.0d1e3 · ×1
+- Oriya Sangam MN 20.0d1e4 · ×1
+- Oriya Sangam MN Bold 20.0d1e4 · ×1
+- Osaka 16.0d1e2 · ×1
+- Osaka-Mono 16.0d1e2 · ×1
+- PCMyungjo Regular 13.0d2e1 · ×1
+- PSL Ornanong Pro 14.0d1e4 · ×1
+- PSL Ornanong Pro Bold 14.0d1e4 · ×1
+- PSL Ornanong Pro Bold Italic 14.0d1e4 · ×1
+- PSL Ornanong Pro Demibold 14.0d1e4 · ×1
+- PSL Ornanong Pro Demibold Italic 14.0d1e4 · ×1
+- PSL Ornanong Pro Italic 14.0d1e4 · ×1
+- PSL Ornanong Pro Light 14.0d1e4 · ×1
+- PSL Ornanong Pro Light Italic 14.0d1e4 · ×1
+- PT Mono 13.0d2e4 · ×1
+- PT Mono Bold 13.0d2e4 · ×1
+- PT Sans 13.0d3e2 · ×1
+- PT Sans Bold 13.0d3e2 · ×1
+- PT Sans Bold Italic 13.0d3e2 · ×1
+- PT Sans Caption 13.0d3e2 · ×1
+- PT Sans Caption Bold 13.0d3e2 · ×1
+- PT Sans Italic 13.0d3e2 · ×1
+- PT Sans Narrow 13.0d3e2 · ×1
+- PT Sans Narrow Bold 13.0d3e2 · ×1
+- PT Serif 13.0d2e1 · ×1
+- PT Serif Bold 13.0d2e1 · ×1
+- PT Serif Bold Italic 13.0d2e1 · ×1
+- PT Serif Caption 13.0d2e1 · ×1
+- PT Serif Caption Italic 13.0d2e1 · ×1
+- PT Serif Italic 13.0d2e1 · ×1
+- Padyakke Expanded One 20.0d1e2 · ×1
+- Palatino 18.0d1e19 · ×1
+- Palatino Bold 18.0d1e19 · ×1
+- Palatino Bold Italic 18.0d1e19 · ×1
+- Palatino Italic 18.0d1e19 · ×1
+- Papyrus 13.0d1e2 · ×1
+- Papyrus Condensed 13.0d1e2 · ×1
+- Party LET Plain 16.0d1e2 · ×1
+- Phosphate Inline 13.0d1e2 · ×1
+- Phosphate Solid 13.0d1e2 · ×1
+- PilGi Regular 13.0d2e6 · ×1
+- PingFang HK Light 21.0d1e1 · ×1
+- PingFang HK Medium 21.0d1e1 · ×1
+- PingFang HK Regular 21.0d1e1 · ×1
+- PingFang HK Semibold 21.0d1e1 · ×1
+- PingFang HK Thin 21.0d1e1 · ×1
+- PingFang HK Ultralight 21.0d1e1 · ×1
+- PingFang MO Light 21.0d1e1 · ×1
+- PingFang MO Medium 21.0d1e1 · ×1
+- PingFang MO Regular 21.0d1e1 · ×1
+- PingFang MO Semibold 21.0d1e1 · ×1
+- PingFang MO Thin 21.0d1e1 · ×1
+- PingFang MO Ultralight 21.0d1e1 · ×1
+- PingFang SC Light 21.0d1e1 · ×1
+- PingFang SC Medium 21.0d1e1 · ×1
+- PingFang SC Regular 21.0d1e1 · ×1
+- PingFang SC Semibold 21.0d1e1 · ×1
+- PingFang SC Thin 21.0d1e1 · ×1
+- PingFang SC Ultralight 21.0d1e1 · ×1
+- PingFang TC Light 21.0d1e1 · ×1
+- PingFang TC Medium 21.0d1e1 · ×1
+- PingFang TC Regular 21.0d1e1 · ×1
+- PingFang TC Semibold 21.0d1e1 · ×1
+- PingFang TC Thin 21.0d1e1 · ×1
+- PingFang TC Ultralight 21.0d1e1 · ×1
+- Plantagenet Cherokee 13.0d1e3 · ×1
+- Plantagenet Cherokee [ 6 ] · ×1
+- PortagoITC TT 13.0d1e4 · ×1
+- Princetown LET 13.0d1e2 · ×1
+- Produkt Extralight 15.0d1e7 · ×1
+- Produkt Extralight Italic 15.0d1e7 · ×1
+- Produkt Light 15.0d1e7 · ×1
+- Produkt Light Italic 15.0d1e7 · ×1
+- Produkt Medium 15.0d1e7 · ×1
+- Produkt Medium Italic 15.0d1e7 · ×1
+- Produkt Regular 15.0d1e7 · ×1
+- Produkt Regular Italic 15.0d1e7 · ×1
+- Proxima Nova 15.0d2e3 · ×1
+- Proxima Nova Bold 15.0d2e3 · ×1
+- Proxima Nova Bold It 15.0d2e3 · ×1
+- Proxima Nova Extrabold 15.0d2e3 · ×1
+- Proxima Nova Extrabold It 15.0d2e3 · ×1
+- Proxima Nova It 15.0d2e3 · ×1
+- Proxima Nova Light 15.0d2e3 · ×1
+- Proxima Nova Light It 15.0d2e3 · ×1
+- Proxima Nova Medium 15.0d2e3 · ×1
+- Proxima Nova Medium It 15.0d2e3 · ×1
+- Proxima Nova Semibold 15.0d2e3 · ×1
+- Proxima Nova Semibold It 15.0d2e3 · ×1
+- Publico Headline Black 15.0d1e6 · ×1
+- Publico Headline Black Italic 15.0d1e6 · ×1
+- Publico Headline Bold 15.0d1e6 · ×1
+- Publico Headline Bold Italic 15.0d1e6 · ×1
+- Publico Headline Italic 15.0d1e6 · ×1
+- Publico Headline Roman 15.0d1e6 · ×1
+- Publico Text Bold 15.0d1e2 · ×1
+- Publico Text Bold Italic 15.0d1e2 · ×1
+- Publico Text Italic 15.0d1e2 · ×1
+- Publico Text Roman 15.0d1e2 · ×1
+- Publico Text Semibold 15.0d1e2 · ×1
+- Publico Text Semibold Italic 15.0d1e2 · ×1
+- Quotes Caps Regular 15.0d1e2 · ×1
+- Quotes Script Regular 15.0d1e3 · ×1
+- Raanana 14.0d1e14 · ×1
+- Raanana Bold 14.0d1e14 · ×1
+- Raya Regular 13.0d1e4 · ×1
+- Rockwell 13.0d2e1 · ×1
+- Rockwell Bold 13.0d2e1 · ×1
+- Rockwell Bold Italic 13.0d2e1 · ×1
+- Rockwell Italic 13.0d2e1 · ×1
+- SST * · ×1
+- STFangsong 17.0d1e4 · ×1
+- STHeiti 17.0d1e1 · ×1
+- STIX Two Math Regular Version 2.13 b171 · ×1
+- STIX Two Text Bold Version 2.13 b171 · ×1
+- STIX Two Text Italic Bold Italic Version 2.13 b171 · ×1
+- STIX Two Text Italic Italic Version 2.13 b171 · ×1
+- STIX Two Text Italic Medium Italic Version 2.13 b171 · ×1
+- STIX Two Text Italic SemiBold Italic Version 2.13 b171 · ×1
+- STIX Two Text Medium Version 2.13 b171 · ×1
+- STIX Two Text Regular Version 2.13 b171 · ×1
+- STIX Two Text SemiBold Version 2.13 b171 · ×1
+- STIXGeneral-Bold Version 1.1.0 · ×1
+- STIXGeneral-BoldItalic Version 1.1.0 · ×1
+- STIXGeneral-Italic Version 1.1.0 · ×1
+- STIXGeneral-Regular Version 1.1.0 · ×1
+- STIXIntegralsD-Bold Version 1.1.0 · ×1
+- STIXIntegralsD-Regular Version 1.1.0 · ×1
+- STIXIntegralsSm-Bold Version 1.1.0 · ×1
+- STIXIntegralsSm-Regular Version 1.1.0 · ×1
+- STIXIntegralsUp-Bold Version 1.1.0 · ×1
+- STIXIntegralsUp-Regular Version 1.1.0 · ×1
+- STIXIntegralsUpD-Bold Version 1.1.0 · ×1
+- STIXIntegralsUpD-Regular Version 1.1.0 · ×1
+- STIXIntegralsUpSm-Bold Version 1.1.0 · ×1
+- STIXIntegralsUpSm-Regular Version 1.1.0 · ×1
+- STIXNonUnicode-Bold Version 1.1.0 · ×1
+- STIXNonUnicode-BoldItalic Version 1.1.0 · ×1
+- STIXNonUnicode-Italic Version 1.1.0 · ×1
+- STIXNonUnicode-Regular Version 1.1.0 · ×1
+- STIXSizeFiveSym-Regular Version 1.1.0 · ×1
+- STIXSizeFourSym-Bold Version 1.1.0 · ×1
+- STIXSizeFourSym-Regular Version 1.1.0 · ×1
+- STIXSizeOneSym-Bold Version 1.1.0 · ×1
+- STIXSizeOneSym-Regular Version 1.1.0 · ×1
+- STIXSizeThreeSym-Bold Version 1.1.0 · ×1
+- STIXSizeThreeSym-Regular Version 1.1.0 · ×1
+- STIXSizeTwoSym-Bold Version 1.1.0 · ×1
+- STIXSizeTwoSym-Regular Version 1.1.0 · ×1
+- STIXVariants-Bold Version 1.1.0 · ×1
+- STIXVariants-Regular Version 1.1.0 · ×1
+- STKaiti 17.0d1e2 · ×1
+- STSong 17.0d2e3 · ×1
+- STXihei 17.0d1e2 · ×1
+- Sales and Refunds · ×1
+- Sama Devanagari Bold 20.0d1e2 · ×1
+- Sama Devanagari Book 20.0d1e2 · ×1
+- Sama Devanagari ExtraBold 20.0d1e2 · ×1
+- Sama Devanagari Medium 20.0d1e2 · ×1
+- Sama Devanagari Regular 20.0d1e2 · ×1
+- Sama Devanagari SemiBold 20.0d1e2 · ×1
+- Sama Gujarati Bold 20.0d1e2 · ×1
+- Sama Gujarati Book 20.0d1e2 · ×1
+- Sama Gujarati ExtraBold 20.0d1e2 · ×1
+- Sama Gujarati Medium 20.0d1e2 · ×1
+- Sama Gujarati Regular 20.0d1e2 · ×1
+- Sama Gujarati SemiBold 20.0d1e2 · ×1
+- Sama Gurmukhi Bold 20.0d1e2 · ×1
+- Sama Gurmukhi Book 20.0d1e2 · ×1
+- Sama Gurmukhi ExtraBold 20.0d1e2 · ×1
+- Sama Gurmukhi Medium 20.0d1e2 · ×1
+- Sama Gurmukhi Regular 20.0d1e2 · ×1
+- Sama Gurmukhi SemiBold 20.0d1e2 · ×1
+- Sama Kannada Bold 20.0d1e2 · ×1
+- Sama Kannada Book 20.0d1e2 · ×1
+- Sama Kannada ExtraBold 20.0d1e2 · ×1
+- Sama Kannada Medium 20.0d1e2 · ×1
+- Sama Kannada Regular 20.0d1e2 · ×1
+- Sama Kannada SemiBold 20.0d1e2 · ×1
+- Sama Malayalam Bold 20.0d1e2 · ×1
+- Sama Malayalam Book 20.0d1e2 · ×1
+- Sama Malayalam ExtraBold 20.0d1e2 · ×1
+- Sama Malayalam Medium 20.0d1e2 · ×1
+- Sama Malayalam Regular 20.0d1e2 · ×1
+- Sama Malayalam SemiBold 20.0d1e2 · ×1
+- Sama Tamil Bold 20.0d1e2 · ×1
+- Sama Tamil Book 20.0d1e2 · ×1
+- Sama Tamil ExtraBold 20.0d1e2 · ×1
+- Sama Tamil Medium 20.0d1e2 · ×1
+- Sama Tamil Regular 20.0d1e2 · ×1
+- Sama Tamil SemiBold 20.0d1e2 · ×1
+- San Francisco UI / Display / Text · ×1
+- Sana Regular 13.0d1e4 · ×1
+- Santa Fe LET Plain:1.0 13.0d1e3 · ×1
+- Sarabun Bold Italic Version 1.000 · ×1
+- Sarabun Bold Version 1.000 · ×1
+- Sarabun ExtraBold Italic Version 1.000 · ×1
+- Sarabun ExtraBold Version 1.000 · ×1
+- Sarabun ExtraLight Italic Version 1.000 · ×1
+- Sarabun ExtraLight Version 1.000 · ×1
+- Sarabun Italic Version 1.000 · ×1
+- Sarabun Light Italic Version 1.000 · ×1
+- Sarabun Light Version 1.000 · ×1
+- Sarabun Medium Italic Version 1.000 · ×1
+- Sarabun Medium Version 1.000 · ×1
+- Sarabun Regular Version 1.000 · ×1
+- Sarabun SemiBold Italic Version 1.000 · ×1
+- Sarabun SemiBold Version 1.000 · ×1
+- Sarabun Thin Italic Version 1.000 · ×1
+- Sarabun Thin Version 1.000 · ×1
+- Sathu 14.0d1e1 · ×1
+- Sauber Script 15.0d1e3 · ×1
+- Savoye LET Plain:1.0 13.0d2e4 · ×1
+- Scheme-Bold 13.0d3e1 · ×1
+- SchoolHouse Cursive B 13.0d1e1 · ×1
+- SchoolHouse Printed A 13.0d1e1 · ×1
+- Seravek 13.0d3e2 · ×1
+- Seravek Bold 13.0d3e2 · ×1
+- Seravek Bold Italic 13.0d3e2 · ×1
+- Seravek ExtraLight 13.0d3e2 · ×1
+- Seravek ExtraLight Italic 13.0d3e2 · ×1
+- Seravek Italic 13.0d3e2 · ×1
+- Seravek Light 13.0d3e2 · ×1
+- Seravek Light Italic 13.0d3e2 · ×1
+- Seravek Medium 13.0d3e2 · ×1
+- Seravek Medium Italic 13.0d3e2 · ×1
+- Shobhika Bold 20.0d1e2 · ×1
+- Shobhika Regular 20.0d1e2 · ×1
+- Shree Devanagari 714 20.0d1e2 · ×1
+- Shree Devanagari 714 Bold 20.0d1e2 · ×1
+- Shree Devanagari 714 Bold Italic 20.0d1e2 · ×1
+- Shree Devanagari 714 Italic 20.0d1e2 · ×1
+- SignPainter-HouseScript 14.0d1e1 · ×1
+- SignPainter-HouseScript Semibold 14.0d1e1 · ×1
+- Silom 14.0d1e1 · ×1
+- SimSong Bold 16.0d3e1 · ×1
+- SimSong Regular 16.0d3e1 · ×1
+- Sinhala MN 14.0d1e1 · ×1
+- Sinhala MN Bold 14.0d1e1 · ×1
+- Sinhala Sangam MN 14.0d1e2 · ×1
+- Sinhala Sangam MN Bold 14.0d1e2 · ×1
+- Site Map · ×1
+- Skia Black 13.0d1e54 · ×1
+- Skia Black Condensed 13.0d1e54 · ×1
+- Skia Black Extended 13.0d1e54 · ×1
+- Skia Bold 13.0d1e54 · ×1
+- Skia Condensed 13.0d1e54 · ×1
+- Skia Extended 13.0d1e54 · ×1
+- Skia Light 13.0d1e54 · ×1
+- Skia Light Condensed 13.0d1e54 · ×1
+- Skia Light Extended 13.0d1e54 · ×1
+- Skia Regular 13.0d1e54 · ×1
+- Snell Roundhand 15.0d1e1 · ×1
+- Snell Roundhand Black 15.0d1e1 · ×1
+- Snell Roundhand Bold 15.0d1e1 · ×1
+- Somer Regular 13.0d1e4 · ×1
+- Songti SC Black 17.0d2e3 · ×1
+- Songti SC Bold 17.0d2e3 · ×1
+- Songti SC Light 17.0d2e3 · ×1
+- Songti SC Regular 17.0d2e3 · ×1
+- Songti TC Bold 17.0d2e3 · ×1
+- Songti TC Light 17.0d2e3 · ×1
+- Songti TC Regular 17.0d2e3 · ×1
+- Spot Mono Bold 16.0d2e2 · ×1
+- Spot Mono Medium 16.0d2e2 · ×1
+- Spot Mono Regular 16.0d2e2 · ×1
+- Srisakdi Bold Version 1.000 · ×1
+- Srisakdi Regular Version 1.000 · ×1
+- Stone Sans ITC TT Bold 16.0d1e1 · ×1
+- Stone Sans Sem ITC TT Semi 16.0d1e1 · ×1
+- Stone Sans Sem ITC TT SemiIta 16.0d1e1 · ×1
+- Store · ×1
+- Sukhumvit Set Bold 17.0d1e2 · ×1
+- Sukhumvit Set Light 17.0d1e2 · ×1
+- Sukhumvit Set Medium 17.0d1e2 · ×1
+- Sukhumvit Set Semi Bold 17.0d1e2 · ×1
+- Sukhumvit Set Text 17.0d1e2 · ×1
+- Sukhumvit Set Thin 17.0d1e2 · ×1
+- Superclarendon Black 13.0d1e4 · ×1
+- Superclarendon Black Italic 13.0d1e4 · ×1
+- Superclarendon Bold 13.0d1e4 · ×1
+- Superclarendon Bold Italic 13.0d1e4 · ×1
+- Superclarendon Italic 13.0d1e4 · ×1
+- Superclarendon Light 13.0d1e4 · ×1
+- Superclarendon Light Italic 13.0d1e4 · ×1
+- Superclarendon Regular 13.0d1e4 · ×1
+- Support · ×1
+- Symbol 13.0d2e2 · ×1
+- Synchro LET 13.0d4e1 · ×1
+- Tahoma Bold Version 5.01.1x · ×1
+- Tahoma Version 5.01.2x · ×1
+- Tai Le · ×1
+- Tamil MN 20.0d1e2 · ×1
+- Tamil MN Bold 20.0d1e2 · ×1
+- Tamil Sangam MN 20.0d1e6 · ×1
+- Tamil Sangam MN Black 20.0d1e6 · ×1
+- Tamil Sangam MN Bold 20.0d1e6 · ×1
+- Tamil Sangam MN Demibold 20.0d1e6 · ×1
+- Tamil Sangam MN Light 20.0d1e6 · ×1
+- Tamil Sangam MN Medium 20.0d1e6 · ×1
+- Telugu MN 20.0d1e2 · ×1
+- Telugu MN Bold 20.0d1e2 · ×1
+- Telugu Sangam MN 20.0d1e2 · ×1
+- Telugu Sangam MN Bold 20.0d1e2 · ×1
+- Terms of Use · ×1
+- The Hand Serif Semibold 13.1d1e1 · ×1
+- These images compare Roman fonts only · ×1
+- Thonburi 18.0d1e1 · ×1
+- Thonburi Bold 18.0d1e1 · ×1
+- Thonburi Light 18.0d1e1 · ×1
+- Times Bold 17.0d1e1 · ×1
+- Times Bold Italic 17.0d1e1 · ×1
+- Times Italic 17.0d1e1 · ×1
+- Times New Roman Bold Italic Version 5.00.3x · ×1
+- Times New Roman Bold Version 5.01.4x · ×1
+- Times New Roman Italic Version 5.00.3x · ×1
+- Times New Roman Version 5.01.4x · ×1
+- Times Roman 17.0d1e1 · ×1
+- Tiro Bangla 20.0d1e2 · ×1
+- Tiro Bangla Italic 20.0d1e2 · ×1
+- Tiro Devanagari Hindi 20.0d1e2 · ×1
+- Tiro Devanagari Hindi Italic 20.0d1e2 · ×1
+- Tiro Devanagari Marathi 20.0d1e2 · ×1
+- Tiro Devanagari Marathi Italic 20.0d1e2 · ×1
+- Tiro Devanagari Sanskrit 20.0d1e2 · ×1
+- Tiro Devanagari Sanskrit Italic 20.0d1e2 · ×1
+- Tiro Gurmukhi 20.0d1e2 · ×1
+- Tiro Gurmukhi Italic 20.0d1e2 · ×1
+- Tiro Kannada 20.0d1e2 · ×1
+- Tiro Kannada Italic 20.0d1e2 · ×1
+- Tiro Tamil 20.0d1e2 · ×1
+- Tiro Tamil Italic 20.0d1e2 · ×1
+- Tiro Telugu 20.0d1e2 · ×1
+- Tiro Telugu Italic 20.0d1e2 · ×1
+- Toppan Bunkyu Gothic Demibold 17.0d1e1 · ×1
+- Toppan Bunkyu Gothic Pr6N Regular / Demibold · ×1
+- Toppan Bunkyu Gothic Regular 17.0d1e1 · ×1
+- Toppan Bunkyu Midashi Gothic Extrabold 17.0d1e1 · ×1
+- Toppan Bunkyu Midashi Gothic StdN Extrabold · ×1
+- Toppan Bunkyu Midashi Mincho Extrabold 17.0d1e1 · ×1
+- Toppan Bunkyu Midashi Mincho StdN ExtraBold · ×1
+- Toppan Bunkyu Mincho Pr6N Regular · ×1
+- Toppan Bunkyu Mincho Regular 17.0d1e1 · ×1
+- Traditional Arabic [ 6 ] · ×1
+- Trattatello 13.0d2e2 · ×1
+- Trebuchet MS Bold Italic Version 5.00x · ×1
+- Trebuchet MS Bold Version 5.00x · ×1
+- Trebuchet MS Italic Version 5.00x · ×1
+- Trebuchet MS Version 5.00x · ×1
+- Tsukushi A Round Gothic Bold 15.0d1e1 · ×1
+- Tsukushi A Round Gothic Regular 15.0d1e1 · ×1
+- Tsukushi B Round Gothic Bold 15.0d1e2 · ×1
+- Tsukushi B Round Gothic Regular 15.0d1e2 · ×1
+- Tw Cen MT 13.0d1e2 · ×1
+- Tw Cen MT Bold 13.0d1e2 · ×1
+- Tw Cen MT Bold Italic 13.0d1e2 · ×1
+- Tw Cen MT Italic 13.0d1e2 · ×1
+- UD Digi Kyokasho N-B [ 6 ] · ×1
+- UD Digi Kyokasho N-R [ 6 ] · ×1
+- UD Digi Kyokasho NK-B [ 6 ] · ×1
+- UD Digi Kyokasho NK-R [ 6 ] · ×1
+- UD Digi Kyokasho NP-B [ 6 ] · ×1
+- UD Digi Kyokasho NP-R [ 6 ] · ×1
+- Unified Canadian Aboriginal Syllabics · ×1
+- United States · ×1
+- Verdana Bold Italic Version 5.01x · ×1
+- Verdana Bold Version 5.01x · ×1
+- Verdana Italic Version 5.01x · ×1
+- Verdana Version 5.01x · ×1
+- Vision · ×1
+- Waseem Light 13.0d1e2 · ×1
+- Waseem Regular 13.0d1e2 · ×1
+- Watch · ×1
+- Wawati SC Regular 13.0d1e2 · ×1
+- Wawati TC Regular 15.0d1e3 · ×1
+- Webdings Version 5.00x · ×1
+- Weibei SC Bold 13.0d2e2 · ×1
+- Weibei TC Bold 13.0d2e2 · ×1
+- Wingdings 2 Version 1.55x · ×1
+- Wingdings 3 Version 1.55x · ×1
+- Wingdings Version 5.00x · ×1
+- Xingkai SC Bold 17.0d1e3 · ×1
+- Xingkai SC Light 17.0d1e3 · ×1
+- Xingkai TC Bold 17.0d1e3 · ×1
+- Xingkai TC Light 17.0d1e3 · ×1
+- Yaziji Regular 13.0d1e4 · ×1
+- YuGothic Bold 17.0d1e1 · ×1
+- YuGothic Medium 17.0d1e1 · ×1
+- YuKyokasho Bold 17.0d1e1 · ×1
+- YuKyokasho Medium 17.0d1e1 · ×1
+- YuKyokasho Yoko Bold 17.0d1e1 · ×1
+- YuKyokasho Yoko Medium 17.0d1e1 · ×1
+- YuMincho +36p Kana Demibold 17.0d1e1 · ×1
+- YuMincho +36p Kana Extrabold 17.0d1e1 · ×1
+- YuMincho +36p Kana Medium 17.0d1e1 · ×1
+- YuMincho Demibold 17.0d1e1 · ×1
+- YuMincho Extrabold 17.0d1e1 · ×1
+- YuMincho Medium 17.0d1e1 · ×1
+- Yuanti SC Bold 17.0d1e4 · ×1
+- Yuanti SC Light 17.0d1e4 · ×1
+- Yuanti SC Regular 17.0d1e4 · ×1
+- Yuanti TC Bold 17.0d1e4 · ×1
+- Yuanti TC Light 17.0d1e4 · ×1
+- Yuanti TC Regular 17.0d1e4 · ×1
+- Yuppy SC Regular 13.0d1e1 · ×1
+- Yuppy TC Regular 13.0d1e1 · ×1
+- Zapf Dingbats 13.0d1e2 · ×1
+- Zapfino 18.0d1e2 · ×1
+- Zawra Bold 13.0d1e5 · ×1
+- Zawra Heavy 13.0d1e5 · ×1
+- bitmapped glyphs · ×1
+- bytes · ×1
+- changing directories · ×1
+- character repertoire · ×1
+- characters · ×1
+- code points · ×1
+- codepoint · ×1
+- computer · ×1
+- computer font · ×1
+- display · ×1
+- distributed · ×1
+- dynamic list · ×1
+- editing the page · ×1
+- fat face · ×1
+- first edition of Windows · ×1
+- font family · ×1
+- free/open source · ×1
+- freeware · ×1
+- general references · ×1
+- glyphs · ×1
+- iPad · ×1
+- iPhone · ×1
+- improve this article · ×1
+- inline citations · ×1
+- install and remove fonts · ×1
+- introducing · ×1
+- kerning pairs · ×1
+- link removed · ×1
+- list · ×1
+- minus sign · ×1
+- modular · ×1
+- monospaced · ×1
+- monospaced fonts · ×1
+- printing · ×1
+- reliable sources · ×1
+- reverse-contrast · ×1
+- runt · ×1
+- sans-serif · ×1
+- script · ×1
+- shareware · ×1
+- signing in · ×1
+- slab serif · ×1
+- text figures · ×1
+- traditional point-size names · ×1
+- typefaces · ×1
+- typesetting · ×1
+- unicode-5.1 · ×1
+- variable font · ×1
+- writing system · ×1
+- x-height · ×1
+-  Apple · ×1
+

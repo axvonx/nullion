@@ -1,0 +1,133 @@
+# Rejected from the device-jailbreak Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- 9.6.0-X (suggested: heisenbug) — Firmware version string, not a named exploit.
+- 9.7.0-X (suggested: heisenbug) — Firmware version string, not a named exploit.
+- AM IDisplayController ClearCaptureBuffer OOB (suggested: heisenbug) — Descriptive bug title, not a named exploit.
+- AM IDisplayController TakeScreenShotOfOwnLayer OOB (suggested: heisenbug) — Descriptive bug title, not a named exploit.
+- AM module APcert infoleak via 00000000.ctx files (suggested: heisenbug) — Descriptive flaw title, not a named exploit.
+- AM stack/.bss infoleak via AM:ReadTwlBackupInfo (suggested: heisenbug) — Descriptive flaw title, not a named exploit.
+- AM:ReadTwlBackupInfo (suggested: heisenbug) — API function name, not an exploit name.
+- AMPXI:ExportDSiWare (suggested: heisenbug) — Service function name, not an exploit name.
+- AMPXI:ExportDSiWare export path (suggested: heisenbug) — Descriptive flaw title, not a named exploit.
+- AMPXI:ValidateDSiWareSectionMAC (suggested: heisenbug) — Function name, not an exploit name.
+- AMPXI:ValidateDSiWareSectionMAC AES keyslot reuse (suggested: heisenbug) — Descriptive flaw title, not a named exploit.
+- CFG9_SYSPROT9 (suggested: heisenbug) — Hardware register name, not an exploit.
+- CFG9_SYSPROT9 bit1 not set by Kernel9 (suggested: heisenbug) — Descriptive flaw title, not a named exploit.
+- CRO0 (suggested: heisenbug) — File format/section name, not an exploit.
+- CROs (suggested: heisenbug) — File format name, not an exploit.
+- CRR0 (suggested: heisenbug) — File format name, not an exploit.
+- CSND (suggested: race) — Sysmodule name, not an exploit.
+- CSND sysmodule crash due to out of bounds parameters (suggested: race) — Descriptive crash flaw, not a named exploit.
+- CTCert (suggested: heisenbug) — Certificate name, not an exploit.
+- CTPK buffer overflow (suggested: race) — Generic bug description, not a named exploit.
+- CVE-2016-4622 (suggested: leak) — Bare CVE ID, not a named exploit.
+- CVE-2016-4657 (suggested: leak) — Bare CVE ID, not a named exploit.
+- CVE-2017-7005 (suggested: leak) — Bare CVE ID, not a named exploit.
+- CVE-2018-4441 (suggested: leak) — Bare CVE ID, not a named exploit.
+- DSi / 3DS-TWL key-generator (suggested: race) — Descriptive flaw title, not a named exploit.
+- DSiWare_Exports (suggested: leak) — Page/feature name, not a named exploit.
+- DSiWare_Exports CTCert verification (suggested: race) — Descriptive flaw title, not a named exploit.
+- Dazzozo (suggested: heisenbug) — Name of a hacker, not an exploit.
+- ENL (suggested: heisenbug) — Component abbreviation, not an exploit.
+- EncryptionType3 (suggested: heisenbug) — Encryption mode name, not an exploit.
+- FIRM launch doesn't check target FIRM version (suggested: leak) — Descriptive flaw sentence, not a named exploit.
+- FIRM partitions known-plaintext (suggested: heisenbug) — Descriptive flaw title, not a named exploit.
+- FSPXI OpenArchive SD permissions (suggested: heisenbug) — Descriptive flaw title, not a named exploit.
+- FUSE_DIS_PGM not written by package1 (suggested: heisenbug) — Flaw description, not a named exploit.
+- GMMU DMA attack (suggested: heisenbug) — Bug description, not a named exploit or tool.
+- Gamecard_Services_PXI unchecked REG_CTRCARDCNT transfer-size (suggested: heisenbug) — Flaw description, not a named exploit.
+- MP:SendDataFrame (suggested: heisenbug) — Service function name, not a named exploit.
+- MP:SendDataFrame missing input array index validation (suggested: heisenbug) — Bug description, not a named exploit.
+- MVD (suggested: heisenbug) — Bare 3DS module name, not an exploit name.
+- MVDSTD:SetupOutputBuffers (suggested: heisenbug) — Service function name, not a named exploit.
+- Memory Controller not properly secured (suggested: heisenbug) — Flaw description, not a named exploit.
+- Missed BPMP Exception Vector Writes (suggested: heisenbug) — Flaw description, not a named exploit.
+- Missing AES key clearing (suggested: heisenbug) — Flaw description, not a named exploit.
+- MulticastList (suggested: heisenbug) — Data structure or field name, not an exploit name.
+- Multiple KLinkedListNode SlabHeap use after free bugs (suggested: heisenbug) — Bug class description.
+- NEWSS (suggested: heisenbug) — Service name, not an exploit name.
+- NEWSS service command notificationID validation failure (suggested: heisenbug) — Flaw description.
+- NEWSS:SetNotificationHeader (suggested: heisenbug) — Service function name.
+- NFC module service command buf-overflows (suggested: heisenbug) — Bug class description.
+- NIMS:StartDownload (suggested: heisenbug) — Service function name.
+- NVGPU_GPU_IOCTL_WAIT_FOR_PAUSE (suggested: heisenbug) — ioctl name, not an exploit name.
+- NVMAP_IOC_ALLOC (suggested: heisenbug) — ioctl name, not an exploit name.
+- NVMAP_IOC_FREE (suggested: heisenbug) — ioctl name, not an exploit name.
+- NWMUDS:Bind (suggested: heisenbug) — Service function name.
+- NWMUDS:DecryptBeaconData (suggested: heisenbug) — Service function name.
+- NWMUDS:DecryptBeaconData heap buffer overflow (suggested: heisenbug) — Bug description.
+- NWMUDS:InitializeWithVersion (suggested: heisenbug) — Service function name.
+- NWMUDS:Unbind (suggested: heisenbug) — Service function name.
+- PS RSA (suggested: heisenbug) — Flaw description.
+- Pia (suggested: heisenbug) — Networking library, not an exploit.
+- Pia vulns (suggested: heisenbug) — Vulnerabilities in a library, not a named exploit.
+- RO (suggested: heisenbug) — Module name section heading, not a named exploit.
+- Rambo6Glaz (suggested: heisenbug) — Hacker's handle, not an exploit.
+- Reisyukaku (suggested: heisenbug) — Person's handle, not an exploit.
+- Resource limit use-after-free (suggested: race) — Bug description, not a named exploit.
+- Riley (suggested: heisenbug) — Person's name credited on flaw page.
+- SVC stack allocation overflows (suggested: race) — Bug description, not a name.
+- SVC table too small (suggested: race) — Bug description, not a name.
+- Single session services not really single session (suggested: race) — Bug description, not a name.
+- Syscall Infoleaks (suggested: race) — Generic bug class.
+- System modules vulnerable to selective downgrade attacks (suggested: race) — Descriptive bug class, not a name.
+- TSEC (suggested: race) — Hardware component name, not an exploit.
+- TSEC has access to the secure kernel carveout (suggested: heisenbug) — Bug description, not a name.
+- TWL_FIRM cmd-9 unchecked offset (suggested: heisenbug) — Bug description, not a name.
+- Tatsuko (suggested: heisenbug) — Person's name, not an exploit.
+- Thog (suggested: heisenbug) — Person's handle, not an exploit.
+- UDS (suggested: race) — Service acronym, not an exploit.
+- UDS beacon additional-data buffer overflow (suggested: heisenbug) — Bug description, not a name.
+- Vale (suggested: heisenbug) — Person's handle, not an exploit.
+- WebApplet (suggested: race) — System component, not a named exploit.
+- Yannik (suggested: heisenbug) — Person's name, not an exploit.
+- audctl GetTargetDeviceInfo infoleak (suggested: leak) — Bug description, not a name.
+- audio RequestUpdate IPC buffer sizes not properly validated (suggested: heisenbug) — Bug description, not a name.
+- audio RequestUpdate SplitterDestinationData unvalidated (suggested: heisenbug) — Bug description, not a name.
+- audio RequestUpdate SplitterInfo unvalidated (suggested: heisenbug) — Bug description, not a name.
+- audren UpdateMixes OOB mem-copy (suggested: heisenbug) — Bug description, not a name.
+- audren uncleared TransferMemory (suggested: heisenbug) — Bug description, not a name.
+- bluetooth BSA allowed ATT MTU is too large (suggested: heisenbug) — Bug description, not a name.
+- bluetooth BSA bsa_sv_av_cback stack buffer overflow (suggested: heisenbug) — Bug description, not a name.
+- bluetooth EventInfo infoleak (suggested: leak) — Bug description, not a name.
+- bluetooth stack buffer overflow with HID DATA packets (suggested: heisenbug) — Bug description, not a name.
+- bsdsocket SendMMsgNoMem/RecvMMsgNoMem OOB access (suggested: heisenbug) — Bug description, not a named exploit.
+- bsdsockets ioctl SIOCGIFCONF infoleak (suggested: leak) — Bug description, not a named exploit.
+- bsdsockets ioctl SIOCGIFMEDIA input can contain ptr (suggested: heisenbug) — Bug description, not a named exploit.
+- enl::TransportManager::updateReceiveBuffer_ (suggested: heisenbug) — Function name of a bug, not an exploit name.
+- hexkyz (suggested: heisenbug) — Hacker's handle, not an exploit.
+- hidbus (suggested: heisenbug) — Service name, not an exploit.
+- hidbus EnableJoyPollingReceiveMode infoleak (suggested: heisenbug) — Bug description, not a named exploit.
+- hidbus GetJoyPollingReceivedData buffer overflow (suggested: heisenbug) — Bug description, not a named exploit.
+- hthh (suggested: heisenbug) — Hacker's handle, not an exploit.
+- ldn (suggested: heisenbug) — Service name, not an exploit.
+- ldn SendActionFrame buffer overflow (suggested: heisenbug) — Bug description, not a named exploit.
+- loader-aslr-solver (suggested: heisenbug) — Describes an ASLR bypass helper, not a jailbreak exploit.
+- lp2p (suggested: heisenbug) — Service name, not an exploit.
+- lp2p DHCP server buffer overflow (suggested: heisenbug) — Bug description, not a named exploit.
+- nfc Initialize buffer overflow (suggested: race) — Bug description, not a named exploit.
+- nfc SendCommandByPassThrough buffer overflow (suggested: race) — Bug description, not a named exploit.
+- nv NVGPU_GPU_IOCTL_GET_CHARACTERISTICS Ioctl3 infoleak (suggested: leak) — Bug description, not a named exploit.
+- ovln:snd (suggested: race) — Service name, not an exploit.
+- ovln:snd OpenSender unvalidated count (suggested: race) — Bug description, not a named exploit.
+- package1ldr (suggested: race) — Module name, not an exploit.
+- pepsipu (suggested: heisenbug) — Hacker's handle, not an exploit.
+- pxips9 AES keyslot reuse (suggested: heisenbug) — Bug description, not a named exploit.
+- sasbus StartPeriodicReceiveMode infoleak (suggested: leak) — Bug description, not a typeable exploit name.
+- smcCpuSuspend (suggested: heisenbug) — SMC function name, not a named exploit.
+- smcReadWriteRegister (suggested: heisenbug) — SMC function name, not a named exploit.
+- svcBackdoor (suggested: heisenbug) — Kernel syscall, not a named exploit.
+- svcControlMemory MemoryOperation MAP memory-permissions (suggested: heisenbug) — Bug description, not a name.
+- svcGetThreadList process reference leak (suggested: leak) — Bug description, not a name.
+- svcKernelSetState op=3 could map the NULL page (suggested: heisenbug) — Bug description, not a name.
+- svcMapProcessMemory can map the NULL page (suggested: heisenbug) — Bug description, not a name.
+- svcUnbindInterrupt double free when irqId = 15 (suggested: heisenbug) — Bug description, not a name.
+- usbhs (suggested: heisenbug) — Service name, not a named exploit.
+- usbhs uninitialized IClientEpSession (suggested: heisenbug) — Bug description, not a name.
+- warmboot binary (suggested: heisenbug) — Generic component description, not an exploit name.
+- wlan SetMulticastList heap buffer overflow (suggested: heisenbug) — Bug description, not a name.
+- yellows8 (suggested: race) — A researcher's handle, not an exploit.

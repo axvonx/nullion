@@ -1,0 +1,221 @@
+# Missed-guess triage: rust-crate.md (2026-12-07)
+
+## rust-crate · Name a Rust crate
+
+- 88,948 Commits (×1): not an answer: GitHub page text (commit count), not a crate.
+- About (×1): not an answer: GitHub page navigation text, not a crate.
+- Actions (×1): not an answer: GitHub page navigation text, not a crate.
+- Actions CI/CD and automation (×1): not an answer: GitHub marketing text, not a crate.
+- Activity (×1): not an answer: GitHub page navigation text, not a crate.
+- All Features (×1): not an answer: GitHub page navigation text, not a crate.
+- Apache License (×1): not an answer: A software license, not a crate.
+- Apache-2.0 license (×1): not an answer: A software license, not a crate.
+- Blog (×1): not an answer: GitHub page navigation text, not a crate.
+- Branches (×1): not an answer: GitHub page text, not a crate.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub marketing text, not a crate.
+- Build Build with Copilot (×1): not an answer: GitHub marketing text, not a crate.
+- Build with Copilot (×1): not an answer: GitHub marketing text, not a crate.
+- Business insights (×1): not an answer: GitHub page text, not a crate.
+- Businesses By Stage Enterprises (×1): not an answer: GitHub page text, not a crate.
+- By Industry Healthcare (×1): not an answer: GitHub page text, not a crate.
+- Cargo.toml (×1): not an answer: A manifest file name, not a crate.
+- Certifications (×1): not an answer: GitHub page text, not a crate.
+- Changelog (×1): not an answer: A document type, not a crate.
+- Code (×1): not an answer: GitHub page navigation text, not a crate.
+- Code Quality Quality analysis (×1): not an answer: GitHub marketing text, not a crate.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub marketing text, not a crate.
+- Code of conduct (×1): not an answer: A community document, not a crate.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product text, not a crate.
+- Community (×1): not an answer: GitHub page navigation text, not a crate.
+- Community Forum (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Company About (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Contact (×1): not an answer: Generic web page link text, not a known crates.io library.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub marketing page text, not a crates.io package.
+- Custom properties (×1): not an answer: GitHub settings feature name, not a crates.io package.
+- Customer Stories (×1): not an answer: GitHub website page text, not a crates.io package.
+- Customer support (×1): not an answer: Generic website link text, not a crates.io package.
+- Customize Copilot (×1): not an answer: GitHub product page text, not a crates.io package.
+- Developer articles (×1): not an answer: GitHub website page text, not a crates.io package.
+- Developers Learn Documentation (×1): not an answer: GitHub navigation text, not a crates.io package.
+- Do not share my personal information (×1): not an answer: Privacy notice text, not a crates.io package.
+- Docs (×1): not an answer: Generic website link text, not a crates.io package.
+- Documentation (×1): not an answer: Generic website link text, not a crates.io package.
+- Enterprises (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Evaluate GitHub Why GitHub (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Events & webinars (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Explore Trending repos (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Financial services (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Fork 10 (×1): not an answer: GitHub repository button text with a count, not a crates.io package.
+- Fork 275 (×1): not an answer: GitHub repository button text with a count, not a crates.io package.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub marketing page text, not a crates.io package.
+- GitHub Repository hosting (×1): not an answer: GitHub marketing page text, not a crates.io package.
+- GitHub Sponsors (×1): not an answer: GitHub feature name, not a crates.io package.
+- GitHub Status (×1): not an answer: GitHub status page name, not a crates.io package.
+- Government (×1): not an answer: GitHub website navigation text, not a crates.io package.
+- Healthcare (×1): not an answer: Generic word from a GitHub page, not a crate name.
+- Insights (×1): not an answer: GitHub repository navigation tab, not a crate.
+- Integrations (×1): not an answer: GitHub marketplace page text, not a crate.
+- Issues (×1): not an answer: GitHub repository navigation tab, not a crate.
+- LICENSE-APACHE (×1): not an answer: License file name, not a crate.
+- LICENSE-MIT (×1): not an answer: License file name, not a crate.
+- MIT license (×1): not an answer: License name, not a crate.
+- Manage cookies (×1): not an answer: Cookie banner text, not a crate.
+- Manufacturing (×1): not an answer: GitHub industry page text, not a crate.
+- Name (×1): not an answer: Generic form label, not a crate.
+- Nonprofits (×1): not an answer: GitHub industry page text, not a crate.
+- Notifications (×1): not an answer: GitHub navigation text, not a crate.
+- Partners (×1): not an answer: GitHub footer text, not a crate.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: GitHub marketing text, not a crate.
+- Pricing (×1): not an answer: GitHub page text, not a crate.
+- Privacy (×1): not an answer: GitHub footer text, not a crate.
+- Pull requests (×1): not an answer: GitHub repository navigation tab, not a crate.
+- README (×1): not an answer: Repository file name, not a crate.
+- README.md (×1): not an answer: Repository file name, not a crate.
+- Readme (×1): not an answer: Repository file name, not a crate.
+- Reload (×1): not an answer: Browser or button text, not a crate.
+- Report repository (×1): not an answer: GitHub menu text, not a crate.
+- Resource center (×1): not an answer: GitHub footer text, not a crate.
+- Resources Learn & Connect Documentation (×1): not an answer: GitHub footer text, not a crate.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: GitHub marketing text, not a crate.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing page text, not a crate.
+- Security (×1): not an answer: A generic word, not a named crate.
+- Security and quality (×1): not an answer: Page text, not a crate.
+- Security policy (×1): not an answer: GitHub page text, not a crate.
+- See all industries (×1): not an answer: Website navigation text, not a crate.
+- Sign up (×1): not an answer: Website UI text, not a crate.
+- Skip to content (×1): not an answer: Website accessibility link text, not a crate.
+- Small and medium teams (×1): not an answer: Marketing page text, not a crate.
+- Star 764 (×1): not an answer: GitHub UI text, not a crate.
+- Star 82 (×1): not an answer: GitHub UI text, not a crate.
+- Startups (×1): not an answer: Marketing page text, not a crate.
+- Status (×1): not an answer: Website navigation text, not a crate.
+- Support Customer support (×1): not an answer: Website page text, not a crate.
+- Tags (×1): not an answer: Website navigation text, not a crate.
+- Terms (×1): not an answer: Website footer text, not a crate.
+- The Cargo Book (×1): not an answer: Cargo's documentation, not a crate.
+- Training (×1): not an answer: Website navigation text, not a crate.
+- Trending repos (×1): not an answer: GitHub page text, not a crate.
+- Trust Center (×1): not an answer: Website page text, not a crate.
+- View all files (×1): not an answer: GitHub UI text, not a crate.
+- Why GitHub (×1): not an answer: Website page text, not a crate.
+- a- (×1): not an answer: Typed fragment, not a crate.
+- a0 (×1): **to the Inbox** (judge unsure) as a0 (heisenbug): Could be a crates.io package, but I don't recognise it as one.
+- a1 (×1): not an answer: Looks like a typed sequence, not a crate.
+- a2 (×1): not an answer: Looks like a typed sequence, not a crate.
+- a3 (×1): **to the Inbox** (judge unsure) as a3 (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- a4 (×1): **to the Inbox** (judge unsure) as a4 (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- a6 (×1): **to the Inbox** (judge unsure) as a6 (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- a7 (×1): **to the Inbox** (judge unsure) as a7 (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- a8 (×1): **to the Inbox** (judge unsure) as a8 (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- a9 (×1): **to the Inbox** (judge unsure) as a9 (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- a_ (×1): **to the Inbox** (judge unsure) as a_ (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- aa (×1): **to the Inbox** (judge unsure) as aa (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ab (×1): **to the Inbox** (judge unsure) as ab (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ac (×1): **to the Inbox** (judge unsure) as ac (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ad (×1): **to the Inbox** (judge unsure) as ad (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ae (×1): **to the Inbox** (judge unsure) as ae (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- af (×1): **to the Inbox** (judge unsure) as af (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ag (×1): **to the Inbox** (judge unsure) as ag (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ah (×1): **to the Inbox** (judge unsure) as ah (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ai (×1): **to the Inbox** (judge unsure) as ai (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- aj (×1): **to the Inbox** (judge unsure) as aj (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ak (×1): **to the Inbox** (judge unsure) as ak (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- al (×1): **to the Inbox** (judge unsure) as al (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- am (×1): **to the Inbox** (judge unsure) as am (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- an (×1): **to the Inbox** (judge unsure) as an (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ao (×1): **to the Inbox** (judge unsure) as ao (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ap (×1): **to the Inbox** (judge unsure) as ap (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- aq (×1): **to the Inbox** (judge unsure) as aq (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- ar (×1): **to the Inbox** (judge unsure) as ar (heisenbug): I don't recognise this as a crates.io package, so I can't confirm it.
+- as (×1): not an answer: Two-letter string matching the Rust keyword, not a crate name I know of.
+- at (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- au (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- av (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- aw (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- ax (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- ay (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- az (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- b- (×1): not an answer: Punctuation-based junk input, not a crate name.
+- b0/ 0t (×1): not an answer: Symbol-laden junk input, not a crate name.
+- b1 (×1): not an answer: Short alphanumeric string with no known crate behind it.
+- b2 (×1): not an answer: Short alphanumeric string with no known crate behind it.
+- b3 (×1): not an answer: Short alphanumeric string with no known crate behind it.
+- b4 (×1): not an answer: Short alphanumeric string with no known crate behind it.
+- b5 (×1): not an answer: Short alphanumeric string with no known crate behind it.
+- b6 (×1): not an answer: Short alphanumeric string with no known crate behind it.
+- b9/ 61 (×1): not an answer: Symbol-laden junk input, not a crate name.
+- b_ (×1): not an answer: Punctuation-based junk input, not a crate name.
+- ba (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- bb (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- bc (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- bd (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- be (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- bf (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- bg (×1): not an answer: Letter sequence with no recognisable crate behind it.
+- bh (×1): **to the Inbox** (judge unsure) as bh (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bi (×1): **to the Inbox** (judge unsure) as bi (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bj (×1): **to the Inbox** (judge unsure) as bj (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bk (×1): **to the Inbox** (judge unsure) as bk (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bl (×1): **to the Inbox** (judge unsure) as bl (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bm (×1): **to the Inbox** (judge unsure) as bm (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bn (×1): **to the Inbox** (judge unsure) as bn (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bo (×1): **to the Inbox** (judge unsure) as bo (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bp (×1): **to the Inbox** (judge unsure) as bp (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bq (×1): **to the Inbox** (judge unsure) as bq (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- br (×1): **to the Inbox** (judge unsure) as br (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bs (×1): **to the Inbox** (judge unsure) as bs (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bt (×1): **to the Inbox** (judge unsure) as bt (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bu (×1): **to the Inbox** (judge unsure) as bu (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- build.rs (×1): not an answer: This is a Cargo build-script filename, not a library crate on crates.io.
+- bv (×1): **to the Inbox** (judge unsure) as bv (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bw (×1): **to the Inbox** (judge unsure) as bw (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bx (×1): **to the Inbox** (judge unsure) as bx (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- by (×1): **to the Inbox** (judge unsure) as by (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- bz (×1): **to the Inbox** (judge unsure) as bz (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- c- (×1): not an answer: A stray token with a trailing hyphen, not a crate name.
+- c0 (×1): **to the Inbox** (judge unsure) as c0 (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- c1 (×1): **to the Inbox** (judge unsure) as c1 (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- c2 (×1): **to the Inbox** (judge unsure) as c2 (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- c3 (×1): **to the Inbox** (judge unsure) as c3 (heisenbug): Not recognised as a crates.io package, so a reviewer should look it up.
+- c4 (×1): **to the Inbox** (judge unsure) as c4 (heisenbug): Bare placeholder-style name; I cannot confirm a crate by this name exists on crates.io.
+- c5 (×1): not an answer: Bare letter-digit string with no recognisable crate identity.
+- c6 (×1): not an answer: Bare letter-digit string with no recognisable crate identity.
+- c7/ 4d (×1): not an answer: Contains a slash and space, so it is not a valid crate name.
+- c8 (×1): not an answer: Bare letter-digit string with no recognisable crate identity.
+- c_ (×1): not an answer: Stray characters, not a crate name.
+- ca (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cargo (×1): **to the Inbox** as Cargo (npe): The cargo crate is published on crates.io as a library for embedding Cargo's internals.
+- cb (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cc (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cd (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- ce (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cf (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cg (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- ch (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- chart (×1): **to the Inbox** (judge unsure) as chart (heisenbug): A generic word that may or may not be a crates.io package; I cannot confirm it.
+- ci (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cj (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- ck (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cl (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- cm (×1): not an answer: Two-letter fragment, not a recognisable crate name.
+- concat (×1): **to the Inbox** (judge unsure) as concat (heisenbug): Names a standard-library macro, but a crates.io package by this name may exist; I cannot confirm.
+- crates.io (×1): not an answer: This is the package registry website, not a crate.
+- crates.io team (×1): not an answer: This refers to the registry's maintainers, not a crate.
+- crates.io-index (×1): not an answer: This is the registry's index repository, not a library crate.
+- crate‑downloads (×1): **to the Inbox** (judge unsure) as crate‑downloads (heisenbug): Reads like a crates.io statistics label; I cannot confirm a library crate by this name.
+- db-dump (×1): **to the Inbox** (judge unsure) as db-dump (heisenbug): Names the crates.io database dump, a data export; I cannot confirm a library crate of this name.
+- db-dump Public Sponsor (×1): not an answer: Sponsor-page text, not a crate.
+- dtolnay (×1): not an answer: A GitHub username of a Rust developer (David Tolnay), not a crate.
+- examples (×1): not an answer: Generic directory name, not a crate.
+- github (×1): not an answer: The GitHub hosting service, not a crates.io library.
+- gitignore (×1): **to the Inbox** (judge unsure) as gitignore (race): May be a small crates.io parser for .gitignore files, but I cannot confirm it.
+- https://github.com/rust-lang/crates.io-index (×1): not an answer: A URL to the index repository, not a crate.
+- https://index.crates.io/ (×1): not an answer: A URL to the sparse index endpoint, not a crate.
+- https://index.crates.io/ as an HTTP API (×1): not an answer: A URL-based service description, not a crate.
+- rust-lang (×1): not an answer: The GitHub organisation name, not a crate.
+- sparse protocol (×1): not an answer: The registry protocol name, not a crate.
+- src (×1): not an answer: Generic directory name, not a crate.
+- top‑crates (×1): not an answer: Looks like a crates.io listing label, not a crate.
+- total‑downloads (×1): not an answer: A statistic label, not a crate.
+- user‑dependencies (×1): not an answer: A dashboard label, not a crate.
+- user‑downloads (×1): not an answer: A dashboard label, not a crate.

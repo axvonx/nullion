@@ -1,0 +1,95 @@
+# Missed-guess triage: storage-engine.md (2026-12-06)
+
+## storage-engine · Name a storage engine
+
+- About (×1): not an answer: Generic web-page label, not a storage engine.
+- Actions (×1): not an answer: Generic term, not a storage engine.
+- Architecture (×1): not an answer: Generic design term, not a storage engine.
+- Array (×1): not an answer: Data structure, not a named storage engine.
+- Basics (×1): not an answer: Generic term, not a storage engine.
+- Blog (×1): not an answer: Website section, not a storage engine.
+- CAP theorem (×1): not an answer: Distributed-systems principle, not a storage engine.
+- Cache (×1): not an answer: Generic concept, not a named storage engine.
+- Candidate key (×1): not an answer: Relational-model concept, not a storage engine.
+- Cloud (×1): not an answer: Generic term, not a storage engine.
+- Codd's 12 rules (×1): not an answer: Relational-model principles, not a storage engine.
+- Code (×1): not an answer: Generic term, not a storage engine.
+- Common models (×1): not an answer: Generic term, not a storage engine.
+- Connectors (×1): not an answer: Generic term, not a storage engine.
+- Contact (×1): not an answer: Website page, not a storage engine.
+- Cursor (×1): not an answer: Editor or database cursor, not a storage engine.
+- Data analysis (×1): not an answer: Generic activity, not a storage engine.
+- Data dictionary (×1): not an answer: Metadata concept, not a storage engine.
+- Database models (×1): not an answer: Generic concept, not a named storage engine.
+- Decision time (×1): not an answer: Not a computing term for a storage engine.
+- Derby (×1): not an answer: Apache Derby is an embedded SQL database, not usually termed a storage engine; unsure.
+- Docs (×1): not an answer: Generic term, not a storage engine.
+- Documentation (×1): not an answer: Generic term, not a storage engine.
+- DuckDB (×1): **to the Inbox** as DuckDB (race): Named embedded analytical database with its own storage engine, though rarely thought of as one.
+- Duckdb (×1): already added to the Inbox earlier in this run: Same as DuckDB, with alternate capitalisation.
+- Flat (×1): not an answer: Generic adjective, not a named storage engine.
+- Flat file (×1): not an answer: Generic storage concept, not a named engine or project.
+- Foreign key (×1): not an answer: Relational constraint, not a storage engine.
+- Galera (×1): not an answer: Galera Cluster is a synchronous replication plugin, not a storage engine.
+- Graph (×1): not an answer: Generic data model, not a named storage engine.
+- Immudb (×1): **to the Inbox** as immudb (heisenbug): immudb is a named, standalone immutable key-value database with its own storage layer.
+- In-memory list (×1): not an answer: Generic data structure, not a named storage engine.
+- Issues (×1): not an answer: Not a storage engine.
+- Ken Thompson (×1): not an answer: A person, not a storage engine.
+- Key–value pair (×1): not an answer: Generic data concept, not a named engine.
+- Key–value store (×1): not an answer: Generic category, not a named storage engine.
+- Leadership (×1): not an answer: Not a storage engine.
+- Legal (×1): not an answer: Not a storage engine.
+- MERGE (×1): **to the Inbox** as MERGE (race): MySQL ships a MERGE storage engine (MRG_MyISAM) over identical MyISAM tables.
+- MapDB (×1): **to the Inbox** as MapDB (heisenbug): MapDB is a named embedded Java key-value storage engine.
+- Name (×1): not an answer: Generic word, not a storage engine.
+- Name–value pair (×1): not an answer: Generic data concept, not a named engine.
+- Network (×1): not an answer: Not a storage engine.
+- NewSQL (×1): not an answer: Database category, not a single named storage engine.
+- Newsroom (×1): not an answer: Not a storage engine.
+- NoSQL (×1): not an answer: Database category, not a named storage engine.
+- Null (×1): not an answer: Not a storage engine.
+- Objects (×1): not an answer: Generic concept, not a storage engine.
+- Other models (×1): not an answer: Not a named storage engine.
+- Outline (×1): not an answer: Not a storage engine.
+- PalDB (×1): **to the Inbox** as PalDB (leak): PalDB is LinkedIn's embedded Java key-value store, a standalone storage backend.
+- Pricing (×1): not an answer: Not a storage engine; it is a generic business or web-page term.
+- Privacy (×1): not an answer: Not a storage engine; it is a concept.
+- Query language (×1): not an answer: Not a storage engine; it is a database interface concept.
+- Query optimizer (×1): not an answer: Not a storage engine; it is a query-planning component.
+- Query plan (×1): not an answer: Not a storage engine; it is a query execution concept.
+- QuestDB (×1): not an answer: A time-series database server, not a storage engine or embedded backend.
+- Readme (×1): not an answer: Not a storage engine; it is a documentation file.
+- Redis (×1): not an answer: A standalone in-memory database server rather than an embedded storage engine.
+- Reference (×1): not an answer: Not a storage engine; it is a generic term.
+- Related topics (×1): not an answer: Not a storage engine; it is a navigation label.
+- Relation table (×1): not an answer: Not a storage engine; it is a generic data-modelling term.
+- Relational list (×1): not an answer: Not a storage engine; it is a generic data-structure term.
+- Reload (×1): not an answer: Not a storage engine; it is a generic action.
+- Resources (×1): not an answer: Not a storage engine; it is a generic term.
+- Riak (×1): not an answer: A distributed database that uses pluggable backends, not itself a storage engine.
+- Scaling (×1): not an answer: Not a storage engine; it is a generic concept.
+- Security (×1): not an answer: Not a storage engine; it is a generic concept.
+- Sequence (×1): not an answer: Not a storage engine; it is a generic term or database object.
+- Server (×1): not an answer: Not a storage engine; it is a generic term.
+- SphinxSE (×1): **to the Inbox** as SphinxSE (race): SphinxSE is the Sphinx pluggable storage engine for MySQL.
+- Star schema (×1): not an answer: Not a storage engine; it is a data-modelling pattern.
+- Status (×1): not an answer: Not a storage engine; it is a generic term.
+- Surrogate key (×1): not an answer: Not a storage engine; it is a database modelling concept.
+- SwayDB (×1): **to the Inbox** as SwayDB (heisenbug): SwayDB is an embedded key-value storage engine for Scala and the JVM.
+- Tables (×1): not an answer: A generic database concept, not a named storage engine.
+- Tags (×1): not an answer: A generic metadata concept, not a named storage engine.
+- Terms (×1): not an answer: Not a storage engine; the word is generic.
+- TideSQL (×1): **to the Inbox** as TideSQL (heisenbug): A niche MySQL/MariaDB pluggable storage engine project.
+- Transaction log (×1): not an answer: A generic concept, not a named storage engine.
+- Trigger (×1): not an answer: A database object type, not a storage engine.
+- Tuple space (×1): not an answer: A coordination model from Linda, not a storage engine.
+- Types (×1): not an answer: A generic programming concept, not a storage engine.
+- Unique key (×1): not an answer: A constraint concept, not a storage engine.
+- Valid time (×1): not an answer: A temporal database concept, not a storage engine.
+- View (×1): not an answer: A database object type, not a storage engine.
+- Views (×1): not an answer: A database object type, not a storage engine.
+- Webinars (×1): not an answer: Not a storage engine; unrelated to the prompt.
+- XML data store (×1): not an answer: A generic description, not a named storage engine.
+- XML database (×1): not an answer: A generic category, not a named storage engine.
+- Xodus (×1): **to the Inbox** as Xodus (race): JetBrains Xodus is a real embedded transactional key-value store.

@@ -1,0 +1,78 @@
+{
+ "bitflip": {
+  "name": "ARR",
+  "why": "oddity: ARR derives carry from bit 6 and overflow from bit 6 XOR bit 5 of its result, and it has its own odd decimal-mode behaviour, which makes it one of the hardest undocumented opcodes to emulate correctly."
+ },
+ "womm": [
+  {
+   "name": "JAM",
+   "kind": "joke",
+   "why": "Typing JAM signals knowing that the undocumented halt opcodes freeze the 6502 until reset, a deliberately funny name for a CPU that jams.",
+   "sceptic": "Strongest case against: it's an obscure undocumented opcode (also called KIL/HLT) that few would type sincerely, but that's exactly why it works as a show-off move; its reputation is nameable and widely known among retro hackers as the 6502's 'jam' or 'KIL' instruction that locks the CPU until reset, a famous quirk of the illegal opcodes, so it holds as a joke/insider pick."
+  }
+ ],
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "XAA",
+    "why": "oddity: XAA's result depends on an unstable 'magic constant' that varies between individual chips and even with temperature, so the same code can give different answers on different machines."
+   },
+   {
+    "name": "ROR",
+    "why": "first: ROR was missing from the earliest 6502 chips: parts shipped before about June 1976 lack a working ROR, and it was left out of the first documentation."
+   }
+  ],
+  "womm": [
+   {
+    "name": "LAX",
+    "kind": "insider",
+    "why": "Typing LAX shows you know the combined LDA/TAX undocumented opcode, but many retro programmers reach for it sincerely, so it may fail the sincere-for-nobody test."
+   },
+   {
+    "name": "XAA",
+    "kind": "insider",
+    "why": "Typing XAA shows you know its unstable magic-constant behaviour, but its reputation is less nameable than JAM's and it is more obscure than clever."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "Undocumented NMOS 6502 opcode ($6B) that ANDs the accumulator with an immediate value and then rotates it right; it is named in emulator and demoscene opcode tables.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "ARR sets its flags unlike any documented rotate: carry comes from bit 6 and overflow from bit 6 XOR bit 5 of the result, and in decimal mode it applies its own BCD-style fixup.",
+   "why": "Case against it: membership is solid, so the risk is the story. Its quirk is flag trivia that mostly emulator authors know, so it is close to merely obscure. It is rare, though: only players who know the illegal opcode tables would type it."
+  },
+  "contenders": [
+   {
+    "name": "ARR",
+    "member": true,
+    "member_why": "Undocumented NMOS 6502 opcode (AND then ROR).",
+    "kind": "oddity",
+    "famous_for": "ARR derives carry from bit 6 and overflow from bit 6 XOR bit 5 of its result, and it has its own odd decimal-mode behaviour, which makes it one of the hardest undocumented opcodes to emulate correctly.",
+    "why": "Only illegal-opcode specialists know it; ordinary players stop at the documented set."
+   },
+   {
+    "name": "XAA",
+    "member": true,
+    "member_why": "Undocumented NMOS 6502 opcode ($8B, also called ANE).",
+    "kind": "oddity",
+    "famous_for": "XAA's result depends on an unstable 'magic constant' that varies between individual chips and even with temperature, so the same code can give different answers on different machines.",
+    "why": "Undocumented and officially warned against, so almost nobody types it, yet its unpredictability is a well-known retold tale."
+   },
+   {
+    "name": "ROR",
+    "member": true,
+    "member_why": "Documented NMOS 6502 rotate-right instruction.",
+    "kind": "first",
+    "famous_for": "ROR was missing from the earliest 6502 chips: parts shipped before about June 1976 lack a working ROR, and it was left out of the first documentation.",
+    "why": "Players reach for LDA, STA and JMP before the rotates, though ROR is a documented instruction and less rare than the undocumented ones."
+   }
+  ],
+  "recommended": "ARR",
+  "tricky": true,
+  "tricky_why": "ARR passes, but its story is thin flag trivia. XAA's chip-and-temperature-dependent result is a stronger oddity that is just as rare, and ROR's absence from early 6502s is the best-known story but is a less rare answer. The owner should decide whether to keep ARR or switch to XAA."
+ },
+ "womm_dropped": []
+}

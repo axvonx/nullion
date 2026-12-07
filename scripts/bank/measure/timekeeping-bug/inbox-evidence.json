@@ -1,0 +1,150 @@
+{
+ "2015 leap second": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Boeing 787": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Boeing 787",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HFS+ 2040 date rollover": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "HFS+",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HP 3000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "HP 3000",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Lotus 1-2-3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "Lotus 1-2-3",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PlayStation 3 leap year bug": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "PlayStation 3 § Leap year bug",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Year 0 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Year 0 problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Year 1000 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Year 1000 problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Year 1582 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Year 1582 problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Year 1900 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Year 1900 problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "Year 1900 problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Year 2010 problem": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Year 2100 problem": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "Year 2100 problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "Year 2100 problem",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Years 32,768 and 65,536 problems": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "Years 32,768 and 65,536 problems",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zune leap-year freeze": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "Zune 30",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "leap second": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "leap second",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "leap year": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs",
+   "text": "leap year",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "leap years": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Leap_year_problem",
+   "text": "leap years",
+   "via": "authority-finds.py (timekeeping-bug.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

@@ -1,0 +1,544 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## arm-core · Name an ARM core
+- 40G · ×1
+- 6s 4G Gen 1/2 · ×1
+- 720G · ×1
+- 750G · ×1
+- 778G · ×1
+- 7s/7+ Gen 3 · ×1
+- A series · ×1
+- A10 · ×1
+- A10X · ×1
+- A12X/A12Z · ×1
+- A133 · ×1
+- A16 · ×1
+- A17 · ×1
+- A1x · ×1
+- A2x · ×1
+- A333 · ×1
+- A4 · ×1
+- A5 · ×1
+- A523 · ×1
+- A5X · ×1
+- A6 · ×1
+- A64FX · ×1
+- A6X · ×1
+- A7 · ×1
+- A733 · ×1
+- A8 · ×1
+- A80 · ×1
+- A8X · ×1
+- A9 · ×1
+- A9X · ×1
+- AArch32 · ×1
+- AArch64 · ×1
+- AM1x · ×1
+- AMD · ×1
+- AML8726 · ×1
+- ARM · ×1
+- ARM C-series · ×1
+- ARM Cortex-A · ×1
+- ARM Cortex-A12 · ×1
+- ARM Cortex-A15 · ×1
+- ARM Cortex-A17 · ×1
+- ARM Cortex-A5 · ×1
+- ARM Cortex-A7 · ×1
+- ARM Cortex-A8 · ×1
+- ARM Cortex-A9 · ×1
+- ARM Cortex-M · ×1
+- ARM Cortex-R · ×1
+- ARM Holdings · ×1
+- ARM family · ×1
+- ARM1-3 · ×1
+- ARM10 · ×1
+- ARM10E · ×1
+- ARM11 · ×1
+- ARM2aS · ×1
+- ARM600 · ×1
+- ARM610 · ×1
+- ARM710 · ×1
+- ARM710T · ×1
+- ARM710a · ×1
+- ARM7EJ · ×1
+- ARM7T · ×1
+- ARM8 · ×1
+- ARM966E-S · ×1
+- ARM968E-S · ×1
+- ARM996HS · ×1
+- ARM9E · ×1
+- ARM9T · ×1
+- ARMv4T · ×1
+- ARMv5TE · ×1
+- ARMv5TEJ · ×1
+- ARMv6 / ARMv7-A · ×1
+- ARMv6K · ×1
+- ARMv6T2 · ×1
+- ARMv6Z · ×1
+- ARMv7-A · ×1
+- ARMv7-M · ×1
+- ARMv7E-M · ×1
+- ARMv8-A · ×1
+- ARMv8-R · ×1
+- ARMv8.1-A · ×1
+- ARMv8.2-A · ×1
+- ARMv8.3-A · ×1
+- ARMv8.4-A · ×1
+- ARMv8.5-A · ×1
+- ARMv8.6-A · ×1
+- ARMv8.7-A · ×1
+- ARMv9-A · ×1
+- ARMv9.0-A · ×1
+- ARMv9.2-A · ×1
+- ARMv9.3-A · ×1
+- AT91CAP7 · ×1
+- AT91CAP9 · ×1
+- ATM702 x · ×1
+- AWS · ×1
+- AWS Graviton · ×1
+- AWS Graviton2 · ×1
+- AWS Graviton3 · ×1
+- AWS Graviton4 · ×1
+- AWS Graviton5 · ×1
+- Actel · ×1
+- Actions · ×1
+- Actions ATM702x · ×1
+- Actions GT7 · ×1
+- Alibaba · ×1
+- Allwinner · ×1
+- Allwinner A133 · ×1
+- Allwinner A1x · ×1
+- Allwinner A2x · ×1
+- Allwinner A333 · ×1
+- Allwinner A523 · ×1
+- Allwinner A733 · ×1
+- Allwinner A80 · ×1
+- Amber · ×1
+- Amlogic · ×1
+- Amlogic AML8726 · ×1
+- Amlogic M805 · ×1
+- Amlogic S922X · ×1
+- Ampere · ×1
+- Ampere Altra · ×1
+- Ampere eMAG · ×1
+- Apple · ×1
+- Apple A11 · ×1
+- Apple A12 · ×1
+- Apple A12X · ×1
+- Apple A12Z · ×1
+- Apple A13 · ×1
+- Apple A14 · ×1
+- Apple A15 · ×1
+- Apple A16 · ×1
+- Apple A17 Pro · ×1
+- Apple A18 · ×1
+- Apple A4 · ×1
+- Apple A5 · ×1
+- Apple A6 · ×1
+- Apple A7 · ×1
+- Apple M3 · ×1
+- Apple M4 · ×1
+- Application · ×1
+- Applied · ×1
+- Applied Micro · ×1
+- Arm · ×1
+- Arm Holdings · ×1
+- Aspeed AST2400 · ×1
+- Atmel SAMA5D3 · ×1
+- Avalanche · ×1
+- BCM21xxx · ×1
+- BCM2711 · ×1
+- BCM2835 · ×1
+- BCM2836 · ×1
+- BCM2837 · ×1
+- Broadcom · ×1
+- Bulverde · ×1
+- C1 · ×1
+- C2-Pro · ×1
+- Cache · ×1
+- Cavium · ×1
+- Cavium CNS3xxx · ×1
+- Cavium ThunderX · ×1
+- Clock rate · ×1
+- Company · ×1
+- Core · ×1
+- Cortex · ×1
+- Cortex-A · ×1
+- Cortex-A12 · ×1
+- Cortex-A17 · ×1
+- Cortex-A34 · ×1
+- Cortex-M · ×1
+- Cortex-M33F · ×1
+- Cortex-M4F · ×1
+- Cortex-M52 · ×1
+- Cortex-M55F · ×1
+- Cortex-M7F · ×1
+- Cortex-M85F · ×1
+- Cortex-R · ×1
+- Cortex-R4F · ×1
+- Cortex-R52+ · ×1
+- Cortex-R52+F · ×1
+- Cortex-R52F · ×1
+- Cortex-R5F · ×1
+- Cortex-R7F · ×1
+- Cortex-R82 · ×1
+- Cortex-X · ×1
+- Cypress 6200 · ×1
+- DM38x · ×1
+- DMIPS · ×1
+- DMIPS / MHz · ×1
+- DMIPS/ MHz · ×1
+- DMIPS/MHz · ×1
+- DaVinci · ×1
+- Data · ×1
+- Denver 2 · ×1
+- Denver 2 [ 59 ] · ×1
+- Denver2 · ×1
+- Dialog DA1469x · ×1
+- Digital · ×1
+- Dimensity 1000 · ×1
+- Dimensity 7200 · ×1
+- Dimensity 7500 · ×1
+- Dimensity 9200 · ×1
+- Dimensity 9300 · ×1
+- Dimensity 9400 · ×1
+- Dimensity 9500 · ×1
+- ECC · ×1
+- EFM32 · ×1
+- EFM32 Tiny · ×1
+- EZchip · ×1
+- Embedded · ×1
+- Everest · ×1
+- Exynos · ×1
+- Exynos 1080 · ×1
+- Exynos 1580 · ×1
+- Exynos 2100 · ×1
+- Exynos 2200 · ×1
+- Exynos 2400 · ×1
+- Exynos 2500 · ×1
+- Exynos 2600 · ×1
+- Exynos 3110 · ×1
+- Exynos 4 421 x · ×1
+- Exynos 5 52 xx · ×1
+- Exynos 7 5433 · ×1
+- Exynos 7570 · ×1
+- Exynos 7872 · ×1
+- Exynos 850 · ×1
+- Exynos 880 · ×1
+- Exynos 9820 · ×1
+- Exynos 990 · ×1
+- FA626 · ×1
+- FA626TE · ×1
+- FA726TE · ×1
+- FMP626TE · ×1
+- FPU · ×1
+- Fab · ×1
+- Falkor · ×1
+- Faraday · ×1
+- Faraday FA526 · ×1
+- Faraday FA606TE · ×1
+- Faraday [ 89 ] · ×1
+- Freescale · ×1
+- Freescale i.MX5 · ×1
+- Freescale i.MX6 · ×1
+- Fujitsu · ×1
+- Fujitsu A64FX · ×1
+- Fujitsu FM3 · ×1
+- G/H · ×1
+- GT7 · ×1
+- Google Axion · ×1
+- Google Tensor · ×1
+- Graviton · ×1
+- Graviton2 · ×1
+- Graviton3 · ×1
+- Graviton4 · ×1
+- Graviton5 · ×1
+- Helix · ×1
+- HiSilicon · ×1
+- HiSilicon K3V2 · ×1
+- HiSilicon K3V3 · ×1
+- Holtek HT32F · ×1
+- Hurricane · ×1
+- Infineon · ×1
+- InfoTM iMAPx820 · ×1
+- InfoTM iMAPx912 · ×1
+- Instr · ×1
+- Intel · ×1
+- JSTOR · ×1
+- Jazelle · ×1
+- Jolteon · ×1
+- K1 · ×1
+- K12 · ×1
+- K3V2 · ×1
+- K3V3 · ×1
+- KB · ×1
+- Keil · ×1
+- KiB · ×1
+- Kirin 620 · ×1
+- Kirin 710 · ×1
+- Kirin 8000A · ×1
+- Kirin 810 · ×1
+- Kirin 9010S · ×1
+- Kirin 950 · ×1
+- Kompanio 540 · ×1
+- Krait · ×1
+- Krait [ 91 ] · ×1
+- Kryo 200 · ×1
+- Kryo 300 · ×1
+- Kryo 400 · ×1
+- Kryo 500 · ×1
+- Kryo 600 · ×1
+- Kunpeng 916 · ×1
+- L0 cache · ×1
+- L1 cache · ×1
+- LC1810 · ×1
+- LC1813 · ×1
+- LPC1100 · ×1
+- LPC1300 · ×1
+- LPC2100 · ×1
+- LPC2900 · ×1
+- LPC3000 · ×1
+- LPC4000 · ×1
+- LPC5500 · ×1
+- LPC800 · ×1
+- Leadcore LC1810 · ×1
+- Leadcore LC1813 · ×1
+- Lightning · ×1
+- M series · ×1
+- M1 · ×1
+- M2 · ×1
+- M3 · ×1
+- M5 · ×1
+- M805 · ×1
+- MB · ×1
+- MEMC · ×1
+- MHz · ×1
+- MIPS · ×1
+- MMU · ×1
+- MMX · ×1
+- MPU · ×1
+- MSM7000 · ×1
+- MSP432 · ×1
+- MStar · ×1
+- MStar 6A928 · ×1
+- MStar 6A938 · ×1
+- MT6595 · ×1
+- MT6761V · ×1
+- MT6762 · ×1
+- MT6763T · ×1
+- MT6765 · ×1
+- MT6768 · ×1
+- MT6769H/T/V/Z · ×1
+- MT6771/V · ×1
+- MT6781 · ×1
+- MT6795 · ×1
+- MT6797/D/T/X · ×1
+- MT6799 · ×1
+- MT6833V/P · ×1
+- MT6873 · ×1
+- MT6877 · ×1
+- MT6879 · ×1
+- MT8135/V · ×1
+- MT8161 · ×1
+- MT8173 · ×1
+- MT8183 · ×1
+- MT8189 · ×1
+- MT8192 · ×1
+- MT8781 · ×1
+- Marvell · ×1
+- Marvell P4J · ×1
+- Marvell Sheeva · ×1
+- MediaTek · ×1
+- MediaTek MT6595 · ×1
+- MediaTek MT65xx · ×1
+- MediaTek MT6799 · ×1
+- Mediatek MT62xx · ×1
+- MiB · ×1
+- Micro · ×1
+- Microchip · ×1
+- Microcontroller · ×1
+- Microsemi · ×1
+- Microsoft Azure · ×1
+- Microsoft SQ1 · ×1
+- Mindspeed · ×1
+- Mistral · ×1
+- Monahans [ 90 ] · ×1
+- NEON · ×1
+- NXP · ×1
+- NXP i.MX7 · ×1
+- NXP i.MX8X · ×1
+- Neoverse · ×1
+- Nomadik STn881x · ×1
+- Nomadik STn882x · ×1
+- Nordic nRF51 · ×1
+- Nordic nRF52 · ×1
+- Nordic nRF91 · ×1
+- NovaThor · ×1
+- NuSmart 2816M · ×1
+- Nuvoton NUC900 · ×1
+- Nvidia · ×1
+- Nvidia Grace · ×1
+- Nvidia Tegra · ×1
+- Nvidia Tegra 4 · ×1
+- Nvidia Tegra K1 · ×1
+- Nvidia Tegra X1 · ×1
+- Nvidia Thor · ×1
+- Others · ×1
+- PJ1 · ×1
+- PSoC · ×1
+- Pipeline · ×1
+- Product family · ×1
+- QorIQ LS1028A · ×1
+- QorIQ LS1046A · ×1
+- QorIQ LS1088 · ×1
+- QorIQ LS10xx · ×1
+- QorIQ LS2088 · ×1
+- QorIQ LS20xx · ×1
+- QorIQ LX2160A · ×1
+- Qualcomm · ×1
+- Qualcomm Krait · ×1
+- Qualcomm Oryon · ×1
+- RK27xx · ×1
+- RK291x · ×1
+- RK3288 · ×1
+- RK3308 · ×1
+- RK3368 · ×1
+- RK3399 · ×1
+- RP2040 · ×1
+- Real-time · ×1
+- Renesas · ×1
+- Renesas RA4 · ×1
+- Renesas RA4W1 · ×1
+- Renesas RA8 · ×1
+- Renesas RZ/G2E · ×1
+- Renesas RZ/N2L · ×1
+- Renesas RZ/T1 · ×1
+- Renesas RZ/V2M · ×1
+- Renesas S1JA · ×1
+- Rockchip · ×1
+- Rockchip RK27xx · ×1
+- Rockchip RK291x · ×1
+- Rockchip RK3126 · ×1
+- Rockchip RK3288 · ×1
+- Rockchip RK3308 · ×1
+- Rockchip RK3328 · ×1
+- Rockchip RK3399 · ×1
+- Rockchip RK3566 · ×1
+- Rockchip RK3582 · ×1
+- S1 · ×1
+- S1P · ×1
+- S2 · ×1
+- S3 · ×1
+- S3C24xx · ×1
+- S3C64xx · ×1
+- S4 · ×1
+- S5 · ×1
+- S512 · ×1
+- S6 · ×1
+- S7 · ×1
+- S713 · ×1
+- S715 · ×1
+- S8 · ×1
+- S9 Family · ×1
+- S922X · ×1
+- SAM · ×1
+- SAM7L · ×1
+- SAM9G · ×1
+- SAMA5D3 · ×1
+- SC7731 · ×1
+- SC9820E · ×1
+- SC9832E · ×1
+- SC9863/A · ×1
+- SIMD · ×1
+- SMT · ×1
+- SQ1 · ×1
+- STM32 · ×1
+- Samsung · ×1
+- Samsung Exynos · ×1
+- Samsung S3C24xx · ×1
+- Samsung S3C64xx · ×1
+- Sawtooth · ×1
+- Scaleo OLEA · ×1
+- Scorpion · ×1
+- SecurCore · ×1
+- Sheeva · ×1
+- Silicon Labs · ×1
+- Simult. MT · ×1
+- Sitara AM3xxx · ×1
+- Sitara AM4xxx · ×1
+- Sitara AM5xxx · ×1
+- Sitara AM6xxx · ×1
+- SmartFusion · ×1
+- Snapdragon · ×1
+- Snapdragon 460 · ×1
+- Snapdragon 480 · ×1
+- Snapdragon 650 · ×1
+- Snapdragon 670 · ×1
+- Snapdragon 690 · ×1
+- Snapdragon 888 · ×1
+- Snapdragon S1 · ×1
+- SoCs · ×1
+- Sonix SN32F700 · ×1
+- SpeedStep · ×1
+- T740 · ×1
+- TCC8803 · ×1
+- TCC892x · ×1
+- Tegra · ×1
+- Tegra APX · ×1
+- Tegra K1 · ×1
+- Tegra X1 · ×1
+- Tegra X2 · ×1
+- Tegra Xavier · ×1
+- Telechips · ×1
+- Tempest · ×1
+- Thunder · ×1
+- ThunderX · ×1
+- ThunderX2 · ×1
+- ThunderX3 · ×1
+- Toshiba TX00 · ×1
+- Toshiba TX03 · ×1
+- Toshiba TX04 · ×1
+- TrustZone · ×1
+- Twister · ×1
+- Typhoon · ×1
+- VLIW · ×1
+- Versal · ×1
+- Vorago VA108x0 · ×1
+- Vortex · ×1
+- WM8505/8650 · ×1
+- WM87x0 · ×1
+- WM88x0 · ×1
+- X-Gene · ×1
+- X-Gene 2 · ×1
+- X-Gene 3 [ 76 ] · ×1
+- XMC1000 · ×1
+- XMC4000 · ×1
+- Xiaomi · ×1
+- Xiaomi Xring O1 · ×1
+- Xiaomi Xring O3 · ×1
+- Xilinx Versal · ×1
+- Xilinx ZynqMP · ×1
+- Year · ×1
+- ZMS-05 · ×1
+- ZMS-08 · ×1
+- ZMS-20 · ×1
+- Zephyr · ×1
+- ZiiLABS ZMS-05 · ×1
+- ZiiLABS ZMS-08 · ×1
+- ZiiLABS ZMS-20 · ×1
+- Zynq-7000 · ×1
+- ZynqMP · ×1
+- ZynqRF · ×1
+- big.LITTLE · ×1
+- i.MX1x · ×1
+- i.MX3x · ×1
+- i.MX5 · ×1
+- i.MX6 · ×1
+- i.MX6UL · ×1
+- i.MX7 · ×1
+- i.MX8 · ×1
+- i.MX8M · ×1
+- i.MX8X · ×1
+- iMAPx820 · ×1
+- iMAPx912 · ×1
+- nuvoTon NuMicro · ×1

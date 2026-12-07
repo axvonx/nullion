@@ -1,0 +1,223 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## programming-contest · Name a programming contest or online judge (not a national or regional olympiad)
+- 2006a · ×1
+- 2006b · ×1
+- A+ · ×1
+- A2 Online Judge · ×1
+- ACM-Kyrgyzstan Subregion · ×1
+- AI-assisted software development · ×1
+- About · ×1
+- AcDream · ×1
+- Actions · ×1
+- Activity · ×1
+- Adjule Online Judge · ×1
+- Advent · ×1
+- Algorithmic Puzzles · ×1
+- All Features · ×1
+- AlphaCode · ×1
+- Android Developer Challenge · ×1
+- BAPC · ×1
+- BOSS · ×1
+- Bangalore · ×1
+- Blog · ×1
+- Branches · ×1
+- British Informatics Olympiad · ×1
+- C · ×1
+- C++ Shell · ×1
+- CDOJ · ×1
+- CONTRIBUTING.md · ×1
+- Canadian Computing Competition · ×1
+- Carribean Online Judge · ×1
+- Category:Computer science competitions · ×1
+- Central European Olympiad in Informatics · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Clausthal University of Technology · ×1
+- CloudCoder · ×1
+- Code · ×1
+- Code Fights · ×1
+- Code Runner for Moodle · ×1
+- CodeChef [ 17 ] [ 18 ] · ×1
+- CodeEval · ×1
+- CodeFights · ×1
+- CodeHunt · ×1
+- CodeSkulptor · ×1
+- Codeanywhere · ×1
+- Codeboard · ×1
+- Codecademy · ×1
+- Codeforces [ 19 ] [ 17 ] · ×1
+- Codepad · ×1
+- Coding Ground · ×1
+- CodingBat · ×1
+- Codio · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Competitive programmers · ×1
+- Competitive programming · ×1
+- Contact · ×1
+- Contest Name · ×1
+- Contributing · ×1
+- Conversion report · ×1
+- Copyright · ×1
+- Core War · ×1
+- CrowdANALYTIX · ×1
+- DREAM Challenges · ×1
+- Data Science · ×1
+- Datathon · ×1
+- Deepmind · ×1
+- Docs · ×1
+- Documentation · ×1
+- Don Mills Online Judge · ×1
+- EI Judge · ×1
+- Embedded Security CTF · ×1
+- Enterprises · ×1
+- Facebook · ×1
+- FastCode · ×1
+- Feeling lucky? · ×1
+- Fuzhou University Online Judge · ×1
+- Game Off · ×1
+- Game jam · ×1
+- Games · ×1
+- Games Fleadh · ×1
+- Generative Design in Minecraft · ×1
+- Gennady Korotkevich · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google · ×1
+- Google Code-in · ×1
+- Google Highly Open Participation Contest · ×1
+- Google Inc · ×1
+- Google Summer of Code · ×1
+- Government · ×1
+- Gridwars · ×1
+- Hackathon · ×1
+- HackerEarth [ 17 ] · ×1
+- Healthcare · ×1
+- Herbert Online Judge · ×1
+- Hong Kong Olympiad in Informatics · ×1
+- ITMO University · ×1
+- Ideone · ×1
+- India · ×1
+- Indian Computing Olympiad · ×1
+- Indian Computing Olympiad Problems Archive · ×1
+- Insights · ×1
+- Integrations · ×1
+- Internet · ×1
+- Internet Problem Solving Contest · ×1
+- Issues · ×1
+- Jutge.org · ×1
+- L a T e XML · ×1
+- LICENSE.md · ×1
+- LYDSY · ×1
+- Leek Wars · ×1
+- LeetCode Online Judge · ×1
+- Les Trophées du Libre · ×1
+- List may be incomplete · ×1
+- MLcomp · ×1
+- Main · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Meta · ×1
+- Meta Platforms · ×1
+- Name · ×1
+- Name and URL address · ×1
+- Name of the competition [ 8 ] · ×1
+- National Taiwan University Online Judge · ×1
+- National Tsing Hua University Online Judge · ×1
+- National University of Computer and Emerging Sciences · ×1
+- Nonprofits · ×1
+- North University of China Online Judge · ×1
+- Notable competitions · ×1
+- Notifications · ×1
+- OOP · ×1
+- Online Compiler · ×1
+- Online Judge Plugin for Moodle · ×1
+- Online integrated development environment · ×1
+- OpenML · ×1
+- Optil.io · ×1
+- Owen Astrachan · ×1
+- P3G · ×1
+- Partners · ×1
+- Peking University Judge Online · ×1
+- Peter Norvig · ×1
+- Petr Mitrichev · ×1
+- Petrozavodsk State University · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Programming Grid · ×1
+- Programming contests · ×1
+- Programming games · ×1
+- Project Euler [ 18 ] · ×1
+- Projects · ×1
+- Pull requests 2 · ×1
+- Puzzles · ×1
+- Pwn2Own · ×1
+- Python Challenge · ×1
+- Qualified · ×1
+- RACSO · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Reload · ×1
+- Report an issue · ×1
+- Resource center · ×1
+- RoboWar · ×1
+- Roboforge · ×1
+- Romanian Olympiad in Informatics · ×1
+- SAPO Codebits · ×1
+- Security · ×1
+- Silicon Valley · ×1
+- Site · ×1
+- Skip to content · ×1
+- South African Computer Olympiad · ×1
+- Startups · ×1
+- Status · ×1
+- Syrian Collegiate Programming Contest · ×1
+- Szkopuł · ×1
+- TJU ACM-ICPC Online Judge · ×1
+- Tags · ×1
+- Teddy Online Judge · ×1
+- Terms · ×1
+- TestMyCode · ×1
+- The AI Games · ×1
+- The Code Room · ×1
+- The Computer Language Benchmarks Game · ×1
+- The Daily WTF · ×1
+- This list may not reflect recent changes · ×1
+- Timus Online Judge · ×1
+- TopCoder Competitive Programming · ×1
+- TopCoder Data Science · ×1
+- Topcoder [ 19 ] [ 17 ] · ×1
+- Traditional · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tsinghua Online Judge · ×1
+- TunedIT · ×1
+- Two Sigma · ×1
+- URI Online Judge · ×1
+- USA Computing Olympiad · ×1
+- UVa Online Judge [ 19 ] [ 17 ] · ×1
+- United States of America Computing Olympiad · ×1
+- Video game development competitions · ×1
+- View all files · ×1
+- View original on arXiv · ×1
+- Virtual programming lab · ×1
+- Web Compiler · ×1
+- Web-CAT · ×1
+- Why GitHub · ×1
+- Yandex · ×1
+- data set · ×1
+- data structures · ×1
+- devdraft · ×1
+- exercism.io · ×1
+- graph theory · ×1
+- lines of code · ×1
+- local network · ×1
+- mind sport · ×1
+- number theory · ×1
+- online judge · ×1
+- string analysis · ×1
+- xLx · ×1

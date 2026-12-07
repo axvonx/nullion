@@ -1,0 +1,290 @@
+## source: Wikipedia page: MOS Technology 6502 (list entries)
+Acorn Atom
+Acorn Electron
+Apple I
+Apple II
+Apple IIe
+Atari 2600
+Atari 5200
+Atari 7800
+Atari 800
+Atari Lynx
+BBC Master
+Baby! 1
+BBC Micro
+Commodore PET
+Commodore VIC-20
+Commodore 64
+Commodore 128
+Family Computer (Famicom)
+Nintendo Entertainment System
+Ohio Scientific Challenger 4P
+Orao
+Oric-1
+Oric Atmos
+TurboGrafx-16
+History and use
+Genesis at Motorola
+MOS Technology
+Moving to NMOS
+Design notes
+Introducing the 6501 and 6502
+Motorola lawsuit
+Computers and games
+Programmer's model
+15
+Main registers
+A
+Index registers
+X
+Y
+0
+Program counter
+PC
+Status register
+N
+Registers
+A = 8-bit accumulator
+P = 8-bit processor status, with 7 flags; bit 5 is unused and is forced to 1 when pushed to the stack.
+n = Negative
+v = Overflow
+b = Break (only in stack values, not in hardware)
+d = Decimal
+i = Interrupt disable
+z = Zero
+c = Carry
+PC = 16-bit program counter
+S = 8-bit stack pointer
+X = 8-bit index
+Y = 8-bit index
+Addressing
+BCD
+Instructions and opcodes
+Assembly language
+Instruction table
+Addressing modes: – accumulator, – immediate, – zero page, – absolute, – indirect, X – indexed by X register, Y – indexed by Y register, – relative
+High nibble
+1
+2
+3
+4
+5
+6
+7
+8
+9
+B
+C
+D
+E
+F
+Blank opcodes (e.g., F2) and all opcodes whose low nibbles are 3, 7, B and F are undefined in the 6502 instruction set.
+Example code
+IC hardware design
+Variations and derivatives
+Pin
+36
+37
+38
+39
+Company
+6502
+6502A
+6502B
+6502C
+SALLY, C014806, "6502C"
+MOS
+Ricoh
+WDC
+CSG, MOS
+Rockwell
+GTE
+CM630
+Hudson Soft
+VLSI
+16-bit derivatives
+Bugs and quirks
+## source: src/cc65/src/ca65/instr.c (registry lines)
+ADC
+ADD
+ALR
+ANC
+AND
+ANE
+ARR
+ASL
+ASR
+ASW
+AUG
+AXS
+BCC
+BCS
+BEQ
+BIT
+BMI
+BNC
+BNE
+BNZ
+BPL
+BRA
+BRK
+BRL
+BSR
+BVC
+BVS
+CLA
+CLC
+CLD
+CLE
+CLI
+CLT
+CLV
+CLX
+CLY
+CMP
+COM
+COP
+CPA
+CPR
+CPX
+CPY
+CPZ
+CSH
+CSL
+DCP
+DCR
+DEA
+DEC
+DEQ
+DEW
+DEX
+DEY
+DEZ
+EOM
+EOR
+FST
+INA
+INC
+INQ
+INR
+INW
+INX
+INY
+INZ
+ISC
+JAM
+JML
+JMP
+JSL
+JSR
+LAS
+LAX
+LDA
+LDD
+LDM
+LDQ
+LDX
+LDY
+LDZ
+LSR
+MAP
+MVN
+MVP
+NEG
+NOP
+ORA
+ORQ
+PEA
+PEI
+PER
+PHA
+PHB
+PHD
+PHK
+PHP
+PHW
+PHX
+PHY
+PHZ
+PLA
+PLB
+PLD
+PLP
+PLX
+PLY
+PLZ
+POP
+REP
+RLA
+ROL
+ROR
+ROW
+RRA
+RRF
+RTI
+RTL
+RTN
+RTS
+SAC
+SAX
+SAY
+SBC
+SEC
+SED
+SEE
+SEI
+SEP
+SET
+SHA
+SHX
+SHY
+SIR
+SLO
+SLW
+SRE
+STA
+STD
+STP
+STQ
+STX
+STY
+STZ
+SUB
+SWA
+SXY
+TAB
+TAD
+TAI
+TAM
+TAS
+TAX
+TAY
+TAZ
+TBA
+TCD
+TCS
+TDA
+TDC
+TDD
+TIA
+TII
+TIN
+TMA
+TRB
+TSA
+TSB
+TSC
+TST
+TSX
+TSY
+TXA
+TXS
+TXY
+TYA
+TYS
+TYX
+TZA
+WAI
+WDM
+XBA
+XCE

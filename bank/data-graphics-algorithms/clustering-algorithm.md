@@ -3,12 +3,12 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm that partitions or groups unlabeled data points by similarity.
 
 ## Off-by-one
-- k-means | Lloyd's algorithm | k-means clustering (auto)
+- k-means | Lloyd's algorithm | k-means clustering | Forgy's algorithm | Forgy (auto)
 
 ## Null pointer exception
 - agglomerative clustering | agglomerative hierarchical clustering | hierarchical agglomerative clustering | agglomerative (auto)
 - DBSCAN | Density-Based Spatial Clustering of Applications with Noise (auto)
-- spectral clustering | spectral (auto)
+- spectral clustering | spectral | Multiclass spectral clustering (auto)
 - hierarchical clustering | hierarchical (auto)
 - Gaussian mixture model | GMM | EM clustering | Gaussian mixture | Expectation-Maximization | EM (auto)
 - k-means++ (auto)
@@ -19,9 +19,14 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - OPTICS | Ordering Points To Identify the Clustering Structure | OPTICS algorithm (auto)
 - mean shift (auto)
   note: The go-to non-parametric mode-seeker everyone names right after k-means and DBSCAN.
+- Consensus clustering (auto)
 
 ## Race condition
 - self-organizing map | SOM | Kohonen map | Kohonen network (auto)
+- LEACH | Low-energy adaptive clustering hierarchy (auto)
+- HCS clustering algorithm (auto)
+- Correlation clustering (auto)
+- Web-scale k-means clustering (auto)
 
 ## Heisenbug
 - Elkan's k-means | Elkan k-means (auto)
@@ -55,7 +60,7 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - CURE | Clustering Using Representatives | CURE algorithm (auto)
 - X-means (auto)
 - G-means (auto)
-- Ward's method | Ward linkage | Ward clustering (auto)
+- Ward's method | Ward linkage | Ward clustering | Ward hierarchical clustering (auto)
 - growing neural gas (auto)
 - CHAMELEON (auto)
 - canopy clustering | Canopy | Canopy clustering algorithm (auto)
@@ -79,23 +84,17 @@ id: clustering-algorithm · domain: data-graphics-algorithms · status: approved
 - HCS clustering (auto)
 - latent class analysis (auto)
 - possibilistic c-means (auto)
+- Nearest-neighbor chain algorithm (auto)
+- Normalized cut | Normalized cuts and image segmentation (auto)
+- Genie (auto)
 
 ## Bit Flip
 - BIRCH | Balanced Iterative Reducing and Clustering using Hierarchies
   note: Balanced Iterative Reducing and Clustering using Hierarchies — builds a CF-tree in a single pass.
 
 ## Inbox
-- Consensus clustering (suggested: leak)
 - Sequence clustering (suggested: race)
 - Dendrite method | A Dendrite Method for Cluster Analysis (suggested: heisenbug)
 - Expectation–maximization algorithm (suggested: leak)
-- Grid-based clustering (suggested: race)
 - Information bottleneck method (suggested: race)
-- Linkage clustering | Linkage clustering examples (suggested: leak)
-- LEACH | Low-energy adaptive clustering hierarchy (suggested: race)
-- Model-Based Clustering (suggested: leak)
-- Multiclass spectral clustering (suggested: heisenbug)
-- Nearest-neighbor chain algorithm (suggested: heisenbug)
-- Normalized cut | Normalized cuts and image segmentation (suggested: heisenbug)
-- Web-scale k-means clustering (suggested: race)
-- Ward hierarchical clustering (suggested: leak)
+- Normalized cuts (suggested: race)

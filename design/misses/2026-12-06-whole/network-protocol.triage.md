@@ -1,0 +1,152 @@
+# Missed-guess triage: network-protocol.md (2026-12-06)
+
+## network-protocol · Name a network protocol
+
+- 10BASE2 (×1): **to the Inbox** as 10BASE2 (race): IEEE 802.3 physical-layer specification for thin-coax Ethernet, a named IEEE standard.
+- 10BASE5 (×1): **to the Inbox** as 10BASE5 (race): IEEE 802.3 physical-layer specification for thick-coax Ethernet, a named IEEE standard.
+- 4. Transport layer TCP UDP SCTP DCCP QUIC SPX more (×1): not an answer: A list of layer contents, not a single named protocol.
+- 6. Presentation layer MIME XDR ASN.1 ASCII TLS PGP more (×1): not an answer: A list of layer contents, not a single named protocol.
+- AFP Apple Filing Protocol [ citation needed ] (×1): the model's name 'AFP' is already in the bank: Apple Filing Protocol is a real file-sharing protocol documented by Apple.
+- ARCnet Attached Resource Computer NETwork (×1): the model's name 'ARCnet' is already in the bank: Token-passing LAN protocol from Datapoint, documented in ANSI/ATA standards.
+- ARP Address Resolution Protocol (×1): the model's name 'ARP' is already in the bank: Address Resolution Protocol, specified in RFC 826.
+- ATM Asynchronous Transfer Mode (×1): the model's name 'ATM' is already in the bank: Asynchronous Transfer Mode is a cell-switching network protocol specified by ITU-T.
+- Abstract Syntax Notation One (×1): not an answer: ASN.1 is a data description notation, not a communication protocol.
+- AppleTalk DDP (×1): **to the Inbox** as DDP (race): Datagram Delivery Protocol is the network layer of AppleTalk, documented by Apple.
+- Application Layer (×1): not an answer: An OSI layer, not a protocol.
+- Application layer (×1): not an answer: An OSI layer, not a protocol.
+- Automation (×1): not an answer: Not a network protocol.
+- BOOTP Bootstrap Protocol (×1): the model's name 'BOOTP' is already in the bank: Bootstrap Protocol, specified in RFC 951.
+- CDP Cisco Discovery Protocol (×1): the model's name 'CDP' is already in the bank: Cisco's vendor-documented link-layer discovery protocol.
+- CLNP Connectionless Networking Protocol (×1): the model's name 'CLNP' is already in the bank: Connectionless Network Protocol, specified in ISO 8473.
+- CSV (×1): not an answer: A file format, not a network protocol.
+- Consultative Committee for Space Data Systems (×1): not an answer: An standards organisation, not a protocol.
+- Controller Area Network (×1): **to the Inbox** as CAN (leak): Controller Area Network bus protocol specified in ISO 11898.
+- DCCP Datagram Congestion Control Protocol (×1): the model's name 'DCCP' is already in the bank: Datagram Congestion Control Protocol, specified in RFC 4340.
+- DHCP Dynamic Host Configuration Protocol (×1): the model's name 'DHCP' is already in the bank: Dynamic Host Configuration Protocol, specified in RFC 2131.
+- DNS Domain Name System (×1): the model's name 'DNS' is already in the bank: Domain Name System, specified in RFC 1034 and RFC 1035.
+- DTP Dynamic Trunking Protocol (×1): the model's name 'DTP' is already in the bank: Cisco's documented switch trunk-negotiation protocol.
+- Data link layer (×1): not an answer: An OSI layer, not a protocol.
+- Distributed System Security Architecture (×1): not an answer: A security architecture, not a network protocol.
+- E-carrier (×1): **to the Inbox** as E-carrier (race): A digital transmission hierarchy specified by ITU-T G.703/G.704, though it is closer to a transmission system than a protocol.
+- EIA (×1): not an answer: EIA is the Electronic Industries Alliance, an standards body, not a protocol.
+- EIA RS-232 (×1): **to the Inbox** as EIA RS-232 (npe): A named EIA serial communication interface standard, widely known.
+- EIA-422 (×1): **to the Inbox** as EIA-422 (race): A named EIA balanced serial communication standard (RS-422).
+- EIA-423 (×1): **to the Inbox** as EIA-423 (heisenbug): A named EIA unbalanced serial communication standard (RS-423).
+- ESP (×1): **to the Inbox** as ESP (leak): Encapsulating Security Payload, an IPsec protocol specified in RFC 4303.
+- ESP Encapsulating Security Payload over IP or IPSec (×1): the model's name 'ESP' is **in the Inbox only: still rejected in play**: Encapsulating Security Payload, an IPsec protocol specified in RFC 4303.
+- Ethernet physical layer (×1): not an answer: A layer within Ethernet (IEEE 802.3) rather than a distinct named protocol.
+- FCP Fibre Channel Protocol (×1): the model's name 'Fibre Channel Protocol' is already in the bank: The Fibre Channel Protocol, specified in INCITS/ANSI Fibre Channel standards and used to carry SCSI.
+- FDDI Fiber Distributed Data Interface (×1): the model's name 'FDDI' is already in the bank: Fiber Distributed Data Interface, a token-ring network standard from ANSI X3T9.5.
+- FO Fiber optics (×1): not an answer: Fiber optics is a transmission medium, not a protocol.
+- FTP File Transfer Protocol (×1): the model's name 'FTP' is already in the bank: File Transfer Protocol, specified in RFC 959.
+- G.9960 (×1): **to the Inbox** as G.9960 (heisenbug): ITU-T G.9960, the G.hn home networking standard.
+- H.245 Call Control Protocol for Multimedia Communications (×1): the model's name 'H.245' is already in the bank: ITU-T H.245, the call control protocol for multimedia communications.
+- HDLC High-Level Data Link Control (×1): the model's name 'HDLC' is already in the bank: High-Level Data Link Control, specified in ISO/IEC 13239.
+- HSRP Hot Standby Router protocol (×1): the model's name 'HSRP' is already in the bank: Hot Standby Router Protocol, a Cisco protocol documented in RFC 2281.
+- HTML (×1): not an answer: HTML is a markup language, not a communication protocol.
+- HTTP HyperText Transfer Protocol (×1): the model's name 'HTTP' is already in the bank: HyperText Transfer Protocol, specified in RFC 9110 and related RFCs.
+- HTTPS HyperText Transfer Protocol Secure (×1): the model's name 'HTTPS' is already in the bank: HTTP over TLS, specified in RFC 2818.
+- ICANN (×1): not an answer: ICANN is an organization, not a protocol.
+- ICMP Internet Control Message Protocol (×1): the model's name 'ICMP' is already in the bank: Internet Control Message Protocol, specified in RFC 792.
+- IEEE 1394 interfaces (×1): the model's name 'IEEE 1394' is **in the Inbox only: still rejected in play**: IEEE 1394, the serial bus standard known as FireWire.
+- IEEE 802.15.4 Low-rate wireless personal area network (×1): the model's name 'IEEE 802.15.4' is already in the bank: The IEEE standard for low-rate wireless personal area networks, underlying Zigbee and Thread.
+- IESG (×1): not an answer: The Internet Engineering Steering Group is an organization, not a protocol.
+- IMAP Internet Message Access Protocol (×1): the model's name 'IMAP' is already in the bank: Internet Message Access Protocol, specified in RFC 9051.
+- IP Internet Protocol (×1): the model's name 'Internet Protocol' is already in the bank: IP is the core network-layer protocol, specified in RFC 791.
+- IPSEC IPsec (×1): the model's name 'IPsec' is already in the bank: IPsec is a standardised IP security suite specified in RFC 4301.
+- IPX Internetwork Packet Exchange (×1): the model's name 'IPX' is already in the bank: IPX is Novell's documented historic network-layer protocol.
+- IRC Internet Relay Chat (×1): the model's name 'IRC' is already in the bank: IRC is a chat protocol specified in RFC 1459.
+- ISBN (×1): not an answer: ISBN is a book identifier numbering system, not a communication protocol.
+- ITU (×1): not an answer: ITU is an international standards body, not a protocol.
+- ITU-T (×1): not an answer: ITU-T is a sector of the ITU that publishes standards, not a protocol.
+- ITU-T G.hn (×1): the model's name 'G.hn' is already in the bank: G.hn is a home-networking standard published by ITU-T as G.9960.
+- ITU-T G.hn DLL (×1): not an answer: DLL is a sublayer of G.hn rather than a distinct named protocol, so I am unsure.
+- ITU-T G.hn PHY (×1): not an answer: PHY is a sublayer of G.hn rather than a distinct named protocol, so I am unsure.
+- ITU-T V-Series (×1): not an answer: V-Series is a group of ITU-T recommendations for data over telephone networks, not one named protocol.
+- Instant messaging (×1): not an answer: Instant messaging is a general category of service, not a named protocol.
+- Internet (×1): not an answer: The Internet is a global network, not a named protocol.
+- Internet Protocol Suite (×1): **to the Inbox** as Internet Protocol Suite (leak): The Internet Protocol Suite (TCP/IP) is a named protocol suite specified in RFC 1122 and RFC 1123.
+- Internet Storage Name Service (×1): the model's name 'iSNS' is already in the bank: iSNS is a storage discovery protocol specified in RFC 4171.
+- IrDA (×1): **to the Inbox** as IrDA (race): IrDA is the documented Infrared Data Association protocol stack for short-range wireless links.
+- JSTOR (×1): not an answer: JSTOR is a digital library service, not a protocol.
+- L2TP Layer 2 Tunneling Protocol (×1): the model's name 'L2TP' is already in the bank: L2TP is a tunnelling protocol specified in RFC 2661.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance boilerplate, not a protocol.
+- Link aggregation (×1): not an answer: Link aggregation is a technique for combining links, not a single named protocol.
+- List of automation protocols (×1): not an answer: This is a list title, not a single protocol.
+- List of network buses (×1): not an answer: This is a list title, not a single protocol.
+- List of network protocols" OSI model (×1): not an answer: This is a list title, not a single protocol.
+- Message Transfer Part (×1): **to the Inbox** as Message Transfer Part (heisenbug): The Message Transfer Part is the SS7 signalling protocol layer specified by ITU-T Q.701 to Q.707.
+- Mobile Industry Processor Interface (×1): not an answer: MIPI is a set of hardware interface specifications, not a network protocol.
+- Multi-link trunking (×1): not an answer: It is a link-aggregation technique, not a named protocol.
+- NAT (×1): not an answer: Network Address Translation is a function, not a protocol.
+- NFS Network File System (×1): the model's name 'NFS' is already in the bank: Network File System is a standard protocol specified in RFCs such as 1094 and 7530.
+- NNTP (×1): **to the Inbox** as NNTP (leak): Network News Transfer Protocol is specified in RFC 3977.
+- NTP Network Time Protocol (×1): the model's name 'NTP' is already in the bank: Network Time Protocol is specified in RFC 5905.
+- Named pipe (×1): not an answer: Named pipes are an inter-process communication mechanism rather than a network protocol.
+- NetBIOS NetBIOS (×1): the model's name 'NetBIOS' is already in the bank: NetBIOS over TCP/IP is specified in RFCs 1001 and 1002.
+- Network Layer (×1): not an answer: It is a layer of the OSI model, not a protocol.
+- Network Protocols Acronyms and Abbreviations (×1): not an answer: It is a reference document, not a protocol.
+- Network Protocols Handbook (×1): not an answer: It is a book, not a protocol.
+- Network layer (×1): not an answer: It is a layer of the OSI model, not a protocol.
+- OSI Reference Model (×1): not an answer: It is a conceptual model, not a protocol.
+- OSI model (×1): not an answer: It is a conceptual model, not a protocol.
+- OSI model by layer (×1): not an answer: It describes a model, not a protocol.
+- OSI protocol family (×1): not an answer: It refers to a family of protocols rather than a single named protocol.
+- OSI protocols (×1): not an answer: It refers to a collection of protocols rather than a single named protocol.
+- OSPF Open Shortest Path First (×1): the model's name 'OSPF' is already in the bank: Open Shortest Path First is a routing protocol specified in RFC 2328.
+- Open Systems Interconnection model (×1): not an answer: It is a conceptual model, not a protocol.
+- Outline of computing (×1): not an answer: It is an outline article, not a protocol.
+- PAP Printer Access Protocol (×1): the model's name 'PAP' is already in the bank: Printer Access Protocol is a historic AppleTalk protocol with documented specifications.
+- PDH (×1): not an answer: Plesiochronous Digital Hierarchy is a telecom multiplexing hierarchy, not a protocol.
+- POP3 Post Office Protocol (×1): the model's name 'POP3' is already in the bank: Post Office Protocol version 3 is specified in RFC 1939.
+- PPP Point-to-Point Protocol (×1): the model's name 'PPP' is already in the bank: Point-to-Point Protocol is specified in RFC 1661.
+- PPTP Point-to-Point Tunneling Protocol (×1): the model's name 'PPTP' is already in the bank: Point-to-Point Tunneling Protocol is specified in RFC 2637.
+- Physical layer (×1): not an answer: It is a layer of the OSI model, not a protocol.
+- Presentation Layer (×1): not an answer: An OSI layer, not a named protocol.
+- Presentation layer (×1): not an answer: An OSI layer, not a named protocol.
+- Protocol Encapsulation Chart (×1): not an answer: A diagram of how protocols nest, not a protocol.
+- Q.710 (×1): **to the Inbox** as Q.710 (race): ITU-T Q.710 specifies the simplified SS7 Message Transfer Part for small systems.
+- RS-232 (×1): **to the Inbox** as RS-232 (npe): EIA physical-layer serial communication standard.
+- RS-449 (×1): **to the Inbox** as RS-449 (race): EIA-449 is a serial interface standard that succeeded RS-232.
+- RS-485 (×1): **to the Inbox** as RS-485 (race): TIA/EIA-485 is a physical-layer multipoint serial signalling standard.
+- RTSP Real Time Streaming Protocol (×1): the model's name 'RTSP' is already in the bank: RFC 2326 (and RFC 7826) defines the Real-Time Streaming Protocol.
+- Routing Information Protocol (×1): **to the Inbox** as Routing Information Protocol (RIP) (npe): RFC 2453 defines RIP, a classic distance-vector routing protocol.
+- SCTP Stream Control Transmission Protocol (×1): the model's name 'SCTP' is already in the bank: RFC 4960 defines the Stream Control Transmission Protocol.
+- SLIP Serial Line Internet Protocol (×1): the model's name 'SLIP' is already in the bank: RFC 1055 documents the historic Serial Line Internet Protocol.
+- SMB Server Message Block (×1): the model's name 'SMB' is already in the bank: Microsoft's Server Message Block protocol is documented in its published specifications (MS-SMB2).
+- SMPP Short Message Peer-to-Peer (×1): the model's name 'SMPP' is already in the bank: SMPP is the SMS Forum's published protocol for messaging gateways.
+- SMTP Simple Mail Transfer Protocol (×1): the model's name 'SMTP' is already in the bank: RFC 5321 defines the Simple Mail Transfer Protocol.
+- SNMP Simple Network Management Protocol (×1): the model's name 'SNMP' is already in the bank: RFC 1157 defines SNMPv1, and later versions are also standardised.
+- SOCKS "SOCKetS (×1): the model's name 'SOCKS' is already in the bank: RFC 1928 defines the SOCKS proxy protocol.
+- SPX Sequenced Packet Exchange (×1): the model's name 'SPX' is already in the bank: Novell's SPX is a documented transport protocol paired with IPX.
+- SSH Secure Shell Protocol (×1): the model's name 'SSH' is already in the bank: RFC 4251 defines the Secure Shell protocol architecture.
+- SSL Secure Socket Tunneling [ citation needed ] (×1): the model's name 'SSL' is already in the bank: SSL is a real protocol (Secure Sockets Layer, RFC 6101); the expansion given is wrong but the acronym names it.
+- Session Layer (×1): not an answer: An OSI layer, not a named protocol.
+- Session layer (×1): not an answer: An OSI layer, not a named protocol.
+- Simple Service Discovery Protocol (×1): **to the Inbox** as SSDP (leak): SSDP is the discovery protocol specified in the UPnP architecture documents.
+- Split multi-link trunking (×1): not an answer: A vendor link-aggregation feature rather than a clearly named protocol, so unsure.
+- T-carrier (×1): not an answer: A telephony transmission carrier system, not a communication protocol.
+- TCP Transmission Control Protocol (×1): the model's name 'TCP' is already in the bank: RFC 793 defines the Transmission Control Protocol, a core internet protocol.
+- TCP/IP model (×1): not an answer: A conceptual reference model for layered architecture, not a named protocol.
+- TLS Transport Layer Security [ citation needed ] (×1): the model's name 'TLS' is already in the bank: Transport Layer Security is a standard cryptographic protocol specified in RFC 8446.
+- TXT (×1): not an answer: TXT is a DNS record type or a file extension, not a communication protocol.
+- Telnet Tele Communication Protocol (×1): the model's name 'Telnet' is already in the bank: Telnet is a remote terminal protocol specified in RFC 854, though the expansion given is wrong.
+- Transport Layer (×1): not an answer: A layer of the network stack, not a named protocol.
+- Transport layer (×1): not an answer: A layer of the network stack, not a named protocol.
+- UDP User Datagram Protocol (×1): the model's name 'UDP' is already in the bank: User Datagram Protocol is specified in RFC 768.
+- UPnP Universal Plug and Play (×1): the model's name 'UPnP' is already in the bank: Universal Plug and Play is a named networking protocol set published by the UPnP Forum as an industry standard.
+- USB (×1): not an answer: USB is a bus and interface standard, not a named network protocol.
+- VLAN (×1): not an answer: A virtual LAN is a network segmentation concept; the protocol is IEEE 802.1Q, not VLAN itself.
+- Virtual Extended Network (×1): not an answer: No known protocol by this name.
+- X.225 [ 1 ] (×1): the model's name 'X.225' is already in the bank: X.225 is the ITU-T session protocol specification, equivalent to ISO 8327.
+- XML (×1): not an answer: XML is a markup language, not a communication protocol.
+- dsp (×1): **to the Inbox** as DSP (heisenbug): Display Support Protocol is a historic protocol listed in the RFC 1700 assigned numbers.
+- mpm (×1): **to the Inbox** as MPM (heisenbug): MPM is a historic Message Processing Module protocol listed in RFC 1700.
+- mpm-snd (×1): **to the Inbox** as MPM-SND (heisenbug): MPM [default send] is a historic protocol listed in RFC 1700 on port 46.
+- msg-icp (×1): **to the Inbox** as MSG-ICP (heisenbug): MSG ICP is a historic protocol listed in RFC 1700 on port 29.
+- name (×1): **to the Inbox** as Host Name Server (heisenbug): The historic IEN 116 name server protocol, listed as port 42 in RFC 1700.
+- nicname (×1): the model's name 'WHOIS' is already in the bank: The historic NICNAME protocol (RFC 812) that became WHOIS, specified in RFC 3912.
+- nsw-fe (×1): **to the Inbox** as NSW-FE (heisenbug): NSW User System FE is a historic protocol listed in RFC 1700 on port 27.
+- rap (×1): **to the Inbox** as RAP (race): Route Access Protocol is a historic protocol specified in RFC 1476.
+- rlp (×1): **to the Inbox** as RLP (heisenbug): Resource Location Protocol is a historic protocol specified in RFC 887.
+- time (×1): **to the Inbox** as Time Protocol (race): The Time Protocol is specified in RFC 868 and runs on port 37.

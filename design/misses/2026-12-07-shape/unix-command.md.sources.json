@@ -1,0 +1,4380 @@
+{
+ "unix-command": {
+  "0BSD": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0BSD"
+   }
+  ],
+  "1. Introduction": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1. Introduction"
+   }
+  ],
+  "2. Shell Command Language": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2. Shell Command Language"
+   }
+  ],
+  "3. Utilities": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "3. Utilities"
+   }
+  ],
+  "<ESC>": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<ESC>"
+   }
+  ],
+  "<control>-D": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<control>-D"
+   }
+  ],
+  "<control>-H": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<control>-H"
+   }
+  ],
+  "<control>-T": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<control>-T"
+   }
+  ],
+  "<control>-U": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<control>-U"
+   }
+  ],
+  "<control>-V": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<control>-V"
+   }
+  ],
+  "<control>-W": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "<control>-W"
+   }
+  ],
+  "APPLICATION USAGE": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "APPLICATION USAGE"
+   }
+  ],
+  "ASYNCHRONOUS EVENTS": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASYNCHRONOUS EVENTS"
+   }
+  ],
+  "AUTHOR": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AUTHOR"
+   }
+  ],
+  "Abbreviate": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Abbreviate"
+   }
+  ],
+  "About Manpages": [
+   {
+    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Manpages"
+   }
+  ],
+  "Actions in lex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions in lex"
+   }
+  ],
+  "Addresses in ed": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Addresses in ed"
+   }
+  ],
+  "Addresses in sed": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Addresses in sed"
+   }
+  ],
+  "Addressing": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Addressing"
+   }
+  ],
+  "Addressing in ex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Addressing in ex"
+   }
+  ],
+  "Adjust Window": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Adjust Window"
+   }
+  ],
+  "Algorithms": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Algorithms"
+   }
+  ],
+  "An introduction to the GNU Core Utilities": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"An introduction to the GNU Core Utilities\""
+   }
+  ],
+  "Append Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Append Command"
+   }
+  ],
+  "Append at End-of-Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Append at End-of-Line"
+   }
+  ],
+  "Arbitrary-precision arithmetic": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arbitrary-precision arithmetic"
+   }
+  ],
+  "Arguments": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arguments"
+   }
+  ],
+  "Arithmetic Functions": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arithmetic Functions"
+   }
+  ],
+  "Asynchronous Events": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Asynchronous Events"
+   }
+  ],
+  "BSD": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BSD"
+   }
+  ],
+  "Batch job control": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Batch job control"
+   }
+  ],
+  "Benjamin Mako Hill": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Benjamin Mako Hill"
+   }
+  ],
+  "Bradley M. Kühn": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bradley M. Kühn"
+   }
+  ],
+  "Brian Fox": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brian Fox"
+   }
+  ],
+  "Build system": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   }
+  ],
+  "C-language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C-language"
+   }
+  ],
+  "CHANGE HISTORY": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHANGE HISTORY"
+   }
+  ],
+  "COLOPHON": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COLOPHON"
+   }
+  ],
+  "CONSEQUENCES OF ERRORS": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CONSEQUENCES OF ERRORS"
+   }
+  ],
+  "COPYRIGHT": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COPYRIGHT"
+   }
+  ],
+  "Categories Standard Unix programs": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Categories Standard Unix programs"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Categories Standard Unix programs"
+   }
+  ],
+  "Change Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Change Command"
+   }
+  ],
+  "Change Current Directory": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Change Current Directory"
+   }
+  ],
+  "Change Directory": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Change Directory"
+   }
+  ],
+  "Change Folder": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Change Folder"
+   }
+  ],
+  "Change to End-of-Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Change to End-of-Line"
+   }
+  ],
+  "Clear and Redisplay": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clear and Redisplay"
+   }
+  ],
+  "Code File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code File"
+   }
+  ],
+  "Combination Modes": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Combination Modes"
+   }
+  ],
+  "Command Descriptions in ex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command Descriptions in ex"
+   }
+  ],
+  "Command Descriptions in vi": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command Descriptions in vi"
+   }
+  ],
+  "Command Escapes in mailx": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command Escapes in mailx"
+   }
+  ],
+  "Command History List": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command History List"
+   }
+  ],
+  "Command Line Editing": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command Line Editing"
+   }
+  ],
+  "Command Line Parsing in ex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Command Line Parsing in ex"
+   }
+  ],
+  "Commands": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Commands"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Commands"
+   }
+  ],
+  "Commands in ed": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Commands in ed"
+   }
+  ],
+  "Commands in mailx": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Commands in mailx"
+   }
+  ],
+  "Completing the Program": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Completing the Program"
+   }
+  ],
+  "Concatenates": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Concatenates"
+   }
+  ],
+  "Conflicts": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Conflicts"
+   }
+  ],
+  "Conformance Project's list of task": [
+   {
+    "source": "https://people.freebsd.org/~schweikh/posix-utilities.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Conformance Project's list of task"
+   }
+  ],
+  "Contributors": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contributors"
+   }
+  ],
+  "Control Modes": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Control Modes"
+   }
+  ],
+  "Copy Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copy Command"
+   }
+  ],
+  "Copy Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copy Messages"
+   }
+  ],
+  "Current and Line Above": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Current and Line Above"
+   }
+  ],
+  "DESCRIPTION": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   },
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   }
+  ],
+  "Data Keywords": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Keywords"
+   }
+  ],
+  "Debugging the Parser": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging the Parser"
+   }
+  ],
+  "Declarations Section": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Declarations Section"
+   }
+  ],
+  "Declare Aliases": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Declare Aliases"
+   }
+  ],
+  "Declare Alternatives": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Declare Alternatives"
+   }
+  ],
+  "Default Rules": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Default Rules"
+   }
+  ],
+  "Defective by Design": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Defective by Design"
+   }
+  ],
+  "Definitions in lex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Definitions in lex"
+   }
+  ],
+  "Delete Aliases": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delete Aliases"
+   }
+  ],
+  "Delete Character Before Cursor": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delete Character Before Cursor"
+   }
+  ],
+  "Delete Character at Cursor": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delete Character at Cursor"
+   }
+  ],
+  "Delete Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delete Command"
+   }
+  ],
+  "Delete Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delete Messages"
+   }
+  ],
+  "Delete Messages and Display": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delete Messages and Display"
+   }
+  ],
+  "Delete to End-of-Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delete to End-of-Line"
+   }
+  ],
+  "Description File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Description File"
+   }
+  ],
+  "Developer": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developer"
+   }
+  ],
+  "Diff -c or -C Output Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diff -c or -C Output Format"
+   }
+  ],
+  "Diff -e Output Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diff -e Output Format"
+   }
+  ],
+  "Diff -f Output Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diff -f Output Format"
+   }
+  ],
+  "Diff -u or -U Output Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diff -u or -U Output Format"
+   }
+  ],
+  "Diff Binary Output Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diff Binary Output Format"
+   }
+  ],
+  "Diff Default Output Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diff Default Output Format"
+   }
+  ],
+  "Diff Directory Comparison Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diff Directory Comparison Format"
+   }
+  ],
+  "Direct Messages to mbox": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Direct Messages to mbox"
+   }
+  ],
+  "Discard Header Fields": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Discard Header Fields"
+   }
+  ],
+  "Discard and Refresh": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Discard and Refresh"
+   }
+  ],
+  "Display Beginning of Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Beginning of Messages"
+   }
+  ],
+  "Display Current Message Number": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Current Message Number"
+   }
+  ],
+  "Display Header Summaries": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Header Summaries"
+   }
+  ],
+  "Display Header Summary for Specified Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Header Summary for Specified Messages"
+   }
+  ],
+  "Display Information": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Information"
+   }
+  ],
+  "Display List of Folders": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display List of Folders"
+   }
+  ],
+  "Display Message": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Message"
+   }
+  ],
+  "Display Message Size": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Message Size"
+   }
+  ],
+  "Display Message with Header": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Message with Header"
+   }
+  ],
+  "Display Position": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Display Position"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "ENVIRONMENT VARIABLES": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ENVIRONMENT VARIABLES"
+   }
+  ],
+  "EXAMPLES": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXAMPLES"
+   }
+  ],
+  "EXIT STATUS": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXIT STATUS"
+   }
+  ],
+  "EXTENDED DESCRIPTION": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXTENDED DESCRIPTION"
+   }
+  ],
+  "Echo a String": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Echo a String"
+   }
+  ],
+  "Edit Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit Command"
+   }
+  ],
+  "Edit Message with Full-Screen Editor": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit Message with Full-Screen Editor"
+   }
+  ],
+  "Edit Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit Messages"
+   }
+  ],
+  "Edit Options in ex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit Options in ex"
+   }
+  ],
+  "Edit Without Checking Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit Without Checking Command"
+   }
+  ],
+  "Edit the Alternate File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit the Alternate File"
+   }
+  ],
+  "Editing Commands in sed": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Editing Commands in sed"
+   }
+  ],
+  "Enter ex Mode": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Enter ex Mode"
+   }
+  ],
+  "Error Handling": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Error Handling"
+   }
+  ],
+  "Examine New File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examine New File"
+   }
+  ],
+  "Examine Next File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examine Next File"
+   }
+  ],
+  "Examine Previous File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examine Previous File"
+   }
+  ],
+  "Examples": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Examples"
+   }
+  ],
+  "Execute Commands Conditionally": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Execute Commands Conditionally"
+   }
+  ],
+  "Execute an ex Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Execute an ex Command"
+   }
+  ],
+  "Exit Status": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Exit Status"
+   }
+  ],
+  "Expression Patterns": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Expression Patterns"
+   }
+  ],
+  "Expressions in awk": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Expressions in awk"
+   }
+  ],
+  "External Symbols": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "External Symbols"
+   }
+  ],
+  "FOSS": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FOSS"
+   }
+  ],
+  "FUTURE DIRECTIONS": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FUTURE DIRECTIONS"
+   }
+  ],
+  "Factors numbers": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Factors numbers"
+   }
+  ],
+  "Federico Heinz": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Federico Heinz"
+   }
+  ],
+  "File system": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "File system"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "File system"
+   }
+  ],
+  "Filename Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Filename Command"
+   }
+  ],
+  "Filename Determination": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Filename Determination"
+   }
+  ],
+  "Find Character in Current Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Find Character in Current Line"
+   }
+  ],
+  "Find Regular Expression": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Find Regular Expression"
+   }
+  ],
+  "Follow Up Specified Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Follow Up Specified Messages"
+   }
+  ],
+  "Free Software Foundation": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free Software Foundation"
+   }
+  ],
+  "Free Software Foundation Europe": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free Software Foundation Europe"
+   }
+  ],
+  "Free Software Foundation anti-Windows campaigns": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free Software Foundation anti-Windows campaigns"
+   }
+  ],
+  "Free and open-source software portal": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free and open-source software portal"
+   }
+  ],
+  "Functions": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Functions"
+   }
+  ],
+  "GCC": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GCC"
+   }
+  ],
+  "GDB": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GDB"
+   }
+  ],
+  "GID": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GID"
+   }
+  ],
+  "GIMP": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GIMP"
+   }
+  ],
+  "GMP": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GMP"
+   }
+  ],
+  "GNAT Modified General Public License": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNAT Modified General Public License"
+   }
+  ],
+  "GNOME Core Applications": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNOME Core Applications"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNOME Core Applications"
+   }
+  ],
+  "GNU": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU"
+   }
+  ],
+  "GNU Affero General Public License": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Affero General Public License"
+   }
+  ],
+  "GNU Archimedes": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Archimedes"
+   }
+  ],
+  "GNU Binutils": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Binutils"
+   }
+  ],
+  "GNU Chess": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Chess"
+   }
+  ],
+  "GNU Core Utilities": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Core Utilities"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Core Utilities"
+   }
+  ],
+  "GNU Coreutils": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"GNU Coreutils\""
+   }
+  ],
+  "GNU Electric": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Electric"
+   }
+  ],
+  "GNU Emacs": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Emacs"
+   }
+  ],
+  "GNU Free Documentation License": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Free Documentation License"
+   }
+  ],
+  "GNU General Public License": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU General Public License"
+   }
+  ],
+  "GNU General Public License linking exception": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU General Public License linking exception"
+   }
+  ],
+  "GNU Go": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Go"
+   }
+  ],
+  "GNU Health": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Health"
+   }
+  ],
+  "GNU Lesser General Public License": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Lesser General Public License"
+   }
+  ],
+  "GNU LilyPond": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU LilyPond"
+   }
+  ],
+  "GNU Manifesto": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Manifesto"
+   }
+  ],
+  "GNU Octave": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Octave"
+   }
+  ],
+  "GNU Privacy Guard": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Privacy Guard"
+   }
+  ],
+  "GNU Project": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Project"
+   }
+  ],
+  "GNU R": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU R"
+   }
+  ],
+  "GNU Taler": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Taler"
+   }
+  ],
+  "GNU TeXmacs": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU TeXmacs"
+   }
+  ],
+  "GNU/Linux naming controversy": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU/Linux naming controversy"
+   }
+  ],
+  "GPL 2.0": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL 2.0"
+   }
+  ],
+  "GPL 3.0": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL 3.0"
+   }
+  ],
+  "GPL-2.0-only": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL-2.0-only"
+   }
+  ],
+  "GPL-2.0-or-later": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL-2.0-or-later"
+   }
+  ],
+  "GPL-3.0-or-later": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL-3.0-or-later"
+   }
+  ],
+  "GRUB": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GRUB"
+   }
+  ],
+  "GSL": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GSL"
+   }
+  ],
+  "Global Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Global Command"
+   }
+  ],
+  "Global Non-Matched Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Global Non-Matched Command"
+   }
+  ],
+  "Gnuzilla": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gnuzilla"
+   }
+  ],
+  "Go to Beginning of File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Go to Beginning of File"
+   }
+  ],
+  "Go to End-of-File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Go to End-of-File"
+   }
+  ],
+  "Go to Tag": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Go to Tag"
+   }
+  ],
+  "Grammar Rules in yacc": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Grammar Rules in yacc"
+   }
+  ],
+  "Grammar for chmod": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Grammar for chmod"
+   }
+  ],
+  "Guide to UNIX": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guide to UNIX"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guide to UNIX"
+   }
+  ],
+  "Header File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Header File"
+   }
+  ],
+  "Header Search": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Header Search"
+   }
+  ],
+  "Help Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Help Command"
+   }
+  ],
+  "Help-Mode Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Help-Mode Command"
+   }
+  ],
+  "History of free software": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "History of free software"
+   }
+  ],
+  "Hold Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hold Messages"
+   }
+  ],
+  "IEEE Std 1003.1,2004 specifications": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEEE Std 1003.1,2004 specifications"
+   }
+  ],
+  "IEEE Std 1003.1,2008 specifications": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEEE Std 1003.1,2008 specifications"
+   }
+  ],
+  "IEEE Std 1003.1,2024 specifications": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEEE Std 1003.1,2024 specifications"
+   }
+  ],
+  "INPUT FILES": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INPUT FILES"
+   }
+  ],
+  "Identification Keywords": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Identification Keywords"
+   }
+  ],
+  "Identification as Integer or String": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Identification as Integer or String"
+   }
+  ],
+  "Include Lines": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Include Lines"
+   }
+  ],
+  "Inference Rules": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Inference Rules"
+   }
+  ],
+  "Informational Queries": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Informational Queries"
+   }
+  ],
+  "Initialization in ex and vi": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initialization in ex and vi"
+   }
+  ],
+  "Input Editing in ex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input Editing in ex"
+   }
+  ],
+  "Input Files": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input Files"
+   }
+  ],
+  "Input Grammar": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input Grammar"
+   }
+  ],
+  "Input Language": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input Language"
+   }
+  ],
+  "Input Mode Commands in vi": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input Mode Commands in vi"
+   }
+  ],
+  "Input Modes": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input Modes"
+   }
+  ],
+  "Input/Output and General Functions": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Input/Output and General Functions"
+   }
+  ],
+  "Insert Before Cursor": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insert Before Cursor"
+   }
+  ],
+  "Insert Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insert Command"
+   }
+  ],
+  "Insert Empty Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insert Empty Line"
+   }
+  ],
+  "Insert Empty Line Above": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insert Empty Line Above"
+   }
+  ],
+  "Insert Empty Line Below": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insert Empty Line Below"
+   }
+  ],
+  "Insert at Beginning of Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insert at Beginning of Line"
+   }
+  ],
+  "Interactive Global Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interactive Global Command"
+   }
+  ],
+  "Interactive Global Not-Matched Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interactive Global Not-Matched Command"
+   }
+  ],
+  "Interface to the Lexical Analyzer": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Interface to the Lexical Analyzer"
+   }
+  ],
+  "Internal Macros": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Internal Macros"
+   }
+  ],
+  "Internal Variables in mailx": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Internal Variables in mailx"
+   }
+  ],
+  "Invoke Editor": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Invoke Editor"
+   }
+  ],
+  "Invoke Shell Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Invoke Shell Command"
+   }
+  ],
+  "Invoke a Shell": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Invoke a Shell"
+   }
+  ],
+  "Issue 5": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Issue 5"
+   }
+  ],
+  "Issue 6": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Issue 6"
+   }
+  ],
+  "Issue 7": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Issue 7"
+   }
+  ],
+  "Issue 8": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Issue 8"
+   }
+  ],
+  "JSTOR": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JSTOR"
+   }
+  ],
+  "Jens Schweikhardt": [
+   {
+    "source": "https://people.freebsd.org/~schweikh/posix-utilities.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Jens Schweikhardt"
+   }
+  ],
+  "John Sullivan": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "John Sullivan"
+   }
+  ],
+  "Join Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Join Command"
+   }
+  ],
+  "Latin America": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Latin America"
+   }
+  ],
+  "Learn how and when to remove this message": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Learn how and when to remove this message"
+   }
+  ],
+  "Lexical Conventions": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lexical Conventions"
+   }
+  ],
+  "Lexical Conventions in bc": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lexical Conventions in bc"
+   }
+  ],
+  "Lexical Structure of the Grammar": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lexical Structure of the Grammar"
+   }
+  ],
+  "Libraries": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Libraries"
+   }
+  ],
+  "Licenses": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licenses"
+   }
+  ],
+  "Line Number Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Line Number Command"
+   }
+  ],
+  "Linux-libre": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux-libre"
+   }
+  ],
+  "Linux/UNIX system programming training": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux/UNIX system programming training"
+   }
+  ],
+  "List Available Commands": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List Available Commands"
+   }
+  ],
+  "List Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List Command"
+   }
+  ],
+  "List Mode Format Specifications": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List Mode Format Specifications"
+   }
+  ],
+  "List of GNU packages": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of GNU packages"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of GNU packages"
+   }
+  ],
+  "List of KDE applications": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of KDE applications"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of KDE applications"
+   }
+  ],
+  "List of POSIX commands": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of POSIX commands"
+   }
+  ],
+  "List of Unix daemons": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of Unix daemons"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of Unix daemons"
+   }
+  ],
+  "Local Modes": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Local Modes"
+   }
+  ],
+  "MANPAGES": [
+   {
+    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES"
+   }
+  ],
+  "MANPAGES Skip Quicknav Index": [
+   {
+    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES Skip Quicknav Index"
+   }
+  ],
+  "MD5": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MD5"
+   }
+  ],
+  "MIT License": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MIT License"
+   }
+  ],
+  "Mail a Message": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mail a Message"
+   }
+  ],
+  "Main Index": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Main Index"
+   }
+  ],
+  "Makefile Execution": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Makefile Execution"
+   }
+  ],
+  "Makefile Syntax": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Makefile Syntax"
+   }
+  ],
+  "Mark Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mark Command"
+   }
+  ],
+  "Mark Position": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mark Position"
+   }
+  ],
+  "Matching Expression": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Matching Expression"
+   }
+  ],
+  "Michael Kerrisk": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Michael Kerrisk"
+   }
+  ],
+  "Miscellaneous": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Miscellaneous"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Miscellaneous"
+   }
+  ],
+  "Move Back to Beginning of Sentence": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Back to Beginning of Sentence"
+   }
+  ],
+  "Move Back to Preceding Paragraph": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Back to Preceding Paragraph"
+   }
+  ],
+  "Move Backward to Preceding Bigword": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Backward to Preceding Bigword"
+   }
+  ],
+  "Move Backward to Preceding Word": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Backward to Preceding Word"
+   }
+  ],
+  "Move Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Command"
+   }
+  ],
+  "Move Cursor Backwards": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Cursor Backwards"
+   }
+  ],
+  "Move Cursor Forward": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Cursor Forward"
+   }
+  ],
+  "Move Cursor to After Character": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Cursor to After Character"
+   }
+  ],
+  "Move Cursor to Before Character": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Cursor to Before Character"
+   }
+  ],
+  "Move Cursor to End-of-Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Cursor to End-of-Line"
+   }
+  ],
+  "Move Down": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Down"
+   }
+  ],
+  "Move Forward to Beginning of Sentence": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Forward to Beginning of Sentence"
+   }
+  ],
+  "Move Forward to Next Paragraph": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Forward to Next Paragraph"
+   }
+  ],
+  "Move Up": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Up"
+   }
+  ],
+  "Move to Beginning of Bigword": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Beginning of Bigword"
+   }
+  ],
+  "Move to Beginning of Word": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Beginning of Word"
+   }
+  ],
+  "Move to Bottom of Screen": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Bottom of Screen"
+   }
+  ],
+  "Move to End-of-Bigword": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to End-of-Bigword"
+   }
+  ],
+  "Move to End-of-Word": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to End-of-Word"
+   }
+  ],
+  "Move to First Character in Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to First Character in Line"
+   }
+  ],
+  "Move to First Non-<blank> Position on Current Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to First Non-<blank> Position on Current Line"
+   }
+  ],
+  "Move to Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Line"
+   }
+  ],
+  "Move to Matching Character": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Matching Character"
+   }
+  ],
+  "Move to Middle of Screen": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Middle of Screen"
+   }
+  ],
+  "Move to Next Section": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Next Section"
+   }
+  ],
+  "Move to Specific Column Position": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Specific Column Position"
+   }
+  ],
+  "Move to Top of Screen": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move to Top of Screen"
+   }
+  ],
+  "NAME": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   },
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   }
+  ],
+  "NUL": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NUL"
+   }
+  ],
+  "Null Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Null Command"
+   }
+  ],
+  "Number Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Number Command"
+   }
+  ],
+  "OPERANDS": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OPERANDS"
+   }
+  ],
+  "OPTIONS": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OPTIONS"
+   }
+  ],
+  "OUTPUT FILES": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OUTPUT FILES"
+   }
+  ],
+  "Official website": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Official website"
+   }
+  ],
+  "Operating system": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operating system"
+   }
+  ],
+  "Operations in bc": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operations in bc"
+   }
+  ],
+  "Other topics": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other topics"
+   }
+  ],
+  "Output Modes": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Output Modes"
+   }
+  ],
+  "Output Statements": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Output Statements"
+   }
+  ],
+  "Overall Program Structure": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overall Program Structure"
+   }
+  ],
+  "POSIX": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "POSIX"
+   }
+  ],
+  "PWB shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PWB shell"
+   }
+  ],
+  "Page Backwards": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page Backwards"
+   }
+  ],
+  "Page Forward": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page Forward"
+   }
+  ],
+  "Patch Application": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Patch Application"
+   }
+  ],
+  "Patch File Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Patch File Format"
+   }
+  ],
+  "Pattern Ranges": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pattern Ranges"
+   }
+  ],
+  "Patterns": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Patterns"
+   }
+  ],
+  "Pipe Message": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipe Message"
+   }
+  ],
+  "Preserve": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Preserve"
+   }
+  ],
+  "Print Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Print Command"
+   }
+  ],
+  "Process Next Specified Message": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process Next Specified Message"
+   }
+  ],
+  "Processes": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processes"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processes"
+   }
+  ],
+  "Programming Environments": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Programming Environments"
+   }
+  ],
+  "Programs Section": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Programs Section"
+   }
+  ],
+  "Prompt Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Prompt Command"
+   }
+  ],
+  "Put from Buffer": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Put from Buffer"
+   }
+  ],
+  "Put from Buffer Before": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Put from Buffer Before"
+   }
+  ],
+  "Put from Buffer Following": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Put from Buffer Following"
+   }
+  ],
+  "Quit Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quit Command"
+   }
+  ],
+  "Quit Without Checking Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quit Without Checking Command"
+   }
+  ],
+  "RATIONALE": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RATIONALE"
+   }
+  ],
+  "REPORTING BUGS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "REPORTING BUGS"
+   }
+  ],
+  "Read Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read Command"
+   }
+  ],
+  "Read mailx Commands From a File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read mailx Commands From a File"
+   }
+  ],
+  "Readme": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"Readme\""
+   }
+  ],
+  "Receive Mode": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Receive Mode"
+   }
+  ],
+  "Redraw Screen": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Redraw Screen"
+   }
+  ],
+  "Redraw Window": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Redraw Window"
+   }
+  ],
+  "Refresh the Screen": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Refresh the Screen"
+   }
+  ],
+  "Regular Expressions": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Regular Expressions"
+   }
+  ],
+  "Regular Expressions in ed": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Regular Expressions in ed"
+   }
+  ],
+  "Regular Expressions in ex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Regular Expressions in ex"
+   }
+  ],
+  "Regular Expressions in lex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Regular Expressions in lex"
+   }
+  ],
+  "Regular Expressions in sed": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Regular Expressions in sed"
+   }
+  ],
+  "Repeat Find": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Repeat Find"
+   }
+  ],
+  "Repeat Regular Expression Find": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Repeat Regular Expression Find"
+   }
+  ],
+  "Repeat Search": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Repeat Search"
+   }
+  ],
+  "Repeat Search in Reverse": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Repeat Search in Reverse"
+   }
+  ],
+  "Repeat Substitution": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Repeat Substitution"
+   }
+  ],
+  "Replace Character": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Replace Character"
+   }
+  ],
+  "Replace Characters": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Replace Characters"
+   }
+  ],
+  "Replace Text with Results from Shell Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Replace Text with Results from Shell Command"
+   }
+  ],
+  "Replacement Strings in ex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Replacement Strings in ex"
+   }
+  ],
+  "Reply to a Message or a Message List": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reply to a Message or a Message List"
+   }
+  ],
+  "Repository": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Repository"
+   }
+  ],
+  "Retain Header Fields": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Retain Header Fields"
+   }
+  ],
+  "Return to Mark": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Return to Mark"
+   }
+  ],
+  "Return to Previous": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Return to Previous"
+   }
+  ],
+  "Return to Previous Context": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Return to Previous Context"
+   }
+  ],
+  "Return to Previous Context at Beginning of Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Return to Previous Context at Beginning of Line"
+   }
+  ],
+  "Return to Previous Position": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Return to Previous Position"
+   }
+  ],
+  "Return to Previous Section": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Return to Previous Section"
+   }
+  ],
+  "Reverse Case": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reverse Case"
+   }
+  ],
+  "Reverse Find Character": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reverse Find Character"
+   }
+  ],
+  "Revolution OS": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Revolution OS"
+   }
+  ],
+  "Richard M. Stallman": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Richard M. Stallman"
+   }
+  ],
+  "Rosetta Stone For *Nix": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"Rosetta Stone For *Nix\""
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rosetta Stone For *Nix"
+   }
+  ],
+  "Rules in lex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rules in lex"
+   }
+  ],
+  "SHA-1": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHA-1"
+   }
+  ],
+  "SHA-2": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHA-2"
+   }
+  ],
+  "STDERR": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STDERR"
+   }
+  ],
+  "STDIN": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STDIN"
+   }
+  ],
+  "STDOUT": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STDOUT"
+   }
+  ],
+  "SYNOPSIS": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   },
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   }
+  ],
+  "Save Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Save Messages"
+   }
+  ],
+  "Scan Backwards for Regular Expression": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scan Backwards for Regular Expression"
+   }
+  ],
+  "Scroll Backward": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Backward"
+   }
+  ],
+  "Scroll Backward One Half Screenful": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Backward One Half Screenful"
+   }
+  ],
+  "Scroll Backward One Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Backward One Line"
+   }
+  ],
+  "Scroll Backward One Screenful": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Backward One Screenful"
+   }
+  ],
+  "Scroll Backward by Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Backward by Line"
+   }
+  ],
+  "Scroll Forward": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Forward"
+   }
+  ],
+  "Scroll Forward One Half Screenful": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Forward One Half Screenful"
+   }
+  ],
+  "Scroll Forward One Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Forward One Line"
+   }
+  ],
+  "Scroll Forward One Screenful": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Forward One Screenful"
+   }
+  ],
+  "Scroll Forward by Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Forward by Line"
+   }
+  ],
+  "Scroll Header Display": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll Header Display"
+   }
+  ],
+  "Search Backward for Pattern": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Search Backward for Pattern"
+   }
+  ],
+  "Search Forward for Pattern": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Search Forward for Pattern"
+   }
+  ],
+  "Search for tagstring": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Search for tagstring"
+   }
+  ],
+  "Searching": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Searching"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Searching"
+   }
+  ],
+  "Send Mode": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Send Mode"
+   }
+  ],
+  "Service Information": [
+   {
+    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Service Information"
+   }
+  ],
+  "Set Variables": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Set Variables"
+   }
+  ],
+  "Shell Escape Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell Escape Command"
+   }
+  ],
+  "Shell builtins": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell builtins"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell builtins"
+   }
+  ],
+  "Shell utilities": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell utilities"
+   }
+  ],
+  "Shift Left": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shift Left"
+   }
+  ],
+  "Shift Left and Shift Right": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shift Left and Shift Right"
+   }
+  ],
+  "Shift Right": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shift Right"
+   }
+  ],
+  "Single UNIX Specification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single UNIX Specification"
+   }
+  ],
+  "Skip Forward One Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Forward One Line"
+   }
+  ],
+  "Skip Quicknav": [
+   {
+    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Quicknav"
+   }
+  ],
+  "Software": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software"
+   }
+  ],
+  "Software development": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software development"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software development"
+   }
+  ],
+  "Special Control Character Assignments": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Special Control Character Assignments"
+   }
+  ],
+  "Special Patterns": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Special Patterns"
+   }
+  ],
+  "Stable release": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stable release"
+   }
+  ],
+  "Standard Error": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Error"
+   }
+  ],
+  "Standard Input": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Input"
+   }
+  ],
+  "Standard Libraries": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Libraries"
+   }
+  ],
+  "Standard Unix programs": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Unix programs"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Unix programs"
+   }
+  ],
+  "Start-Up in mailx": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Start-Up in mailx"
+   }
+  ],
+  "Std": [
+   {
+    "source": "https://people.freebsd.org/~schweikh/posix-utilities.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Std"
+   }
+  ],
+  "String Functions": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "String Functions"
+   }
+  ],
+  "Substitute": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Substitute"
+   }
+  ],
+  "Substitute Character": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Substitute Character"
+   }
+  ],
+  "Substitute Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Substitute Command"
+   }
+  ],
+  "Substitute Lines": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Substitute Lines"
+   }
+  ],
+  "System Date and Time": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Date and Time"
+   }
+  ],
+  "System V": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System V"
+   }
+  ],
+  "Target Rules": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Target Rules"
+   }
+  ],
+  "Terminal Window Size": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terminal Window Size"
+   }
+  ],
+  "Terminate Command or Input Mode": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terminate Command or Input Mode"
+   }
+  ],
+  "Text processing": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Text processing"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Text processing"
+   }
+  ],
+  "Text utilities": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Text utilities"
+   }
+  ],
+  "The Heirloom Toolchest": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"The Heirloom Toolchest\""
+   }
+  ],
+  "The Linux Programming Interface": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Programming Interface"
+   }
+  ],
+  "The UNIX System Homepage": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"The UNIX System Homepage\""
+   }
+  ],
+  "The Unix Acronym List": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"The Unix Acronym List\""
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Unix Acronym List"
+   }
+  ],
+  "Thompson shell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thompson shell"
+   }
+  ],
+  "Touch Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Touch Messages"
+   }
+  ],
+  "UID": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UID"
+   }
+  ],
+  "UP SD XSI": [
+   {
+    "source": "https://people.freebsd.org/~schweikh/posix-utilities.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UP SD XSI"
+   }
+  ],
+  "UP XSI": [
+   {
+    "source": "https://people.freebsd.org/~schweikh/posix-utilities.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UP XSI"
+   }
+  ],
+  "Unabbreviate": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unabbreviate"
+   }
+  ],
+  "Undelete Messages": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Undelete Messages"
+   }
+  ],
+  "Undo Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Undo Command"
+   }
+  ],
+  "Undo Current Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Undo Current Line"
+   }
+  ],
+  "Unix SUS2008 utilities": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix SUS2008 utilities"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix SUS2008 utilities"
+   }
+  ],
+  "Unix philosophy": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix philosophy"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix philosophy"
+   }
+  ],
+  "Unix reference cards": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix reference cards"
+   }
+  ],
+  "Unix-like": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix-like"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix-like"
+   }
+  ],
+  "Unset Variables": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unset Variables"
+   }
+  ],
+  "User Subroutines in lex": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Subroutines in lex"
+   }
+  ],
+  "User environment": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User environment"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User environment"
+   }
+  ],
+  "User-Defined Functions": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User-Defined Functions"
+   }
+  ],
+  "Uutils Project": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Uutils Project"
+   }
+  ],
+  "Variables and Special Variables": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Variables and Special Variables"
+   }
+  ],
+  "Write Command": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write Command"
+   }
+  ],
+  "Write Line Number": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write Line Number"
+   }
+  ],
+  "Write Messages to a File": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write Messages to a File"
+   }
+  ],
+  "Write and Exit": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write and Exit"
+   }
+  ],
+  "Written in": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Written in"
+   }
+  ],
+  "XBD": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XBD"
+   }
+  ],
+  "XCU": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XCU"
+   }
+  ],
+  "XRAT": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XRAT"
+   }
+  ],
+  "XSH": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XSH"
+   }
+  ],
+  "Yacc Library": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Yacc Library"
+   }
+  ],
+  "Yank Current Line": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Yank Current Line"
+   }
+  ],
+  "adding citations to reliable sources": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding citations to reliable sources"
+   }
+  ],
+  "block or character special files": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "block or character special files"
+   }
+  ],
+  "call graph": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "call graph"
+   }
+  ],
+  "carriage-control": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "carriage-control"
+   }
+  ],
+  "cgit .git .savannah .gnu .org /cgit /coreutils .git": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cgit .git .savannah .gnu .org /cgit /coreutils .git"
+   }
+  ],
+  "citation needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "citation needed"
+   }
+  ],
+  "command-line interface": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "command-line interface"
+   }
+  ],
+  "cpio File Data": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cpio File Data"
+   }
+  ],
+  "cpio Filename": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cpio Filename"
+   }
+  ],
+  "cpio Header": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cpio Header"
+   }
+  ],
+  "cpio Interchange Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cpio Interchange Format"
+   }
+  ],
+  "cpio Special Entries": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cpio Special Entries"
+   }
+  ],
+  "current working directory": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "current working directory"
+   }
+  ],
+  "environment variables": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "environment variables"
+   }
+  ],
+  "file system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file system"
+   }
+  ],
+  "file system items": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file system items"
+   }
+  ],
+  "font exception": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "font exception"
+   }
+  ],
+  "fully qualified path": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fully qualified path"
+   }
+  ],
+  "here": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "here"
+   }
+  ],
+  "http://ftp.gnu.org/gnu/coreutils/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://ftp.gnu.org/gnu/coreutils/"
+   }
+  ],
+  "http://www.gnu.org/software/coreutils/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.gnu.org/software/coreutils/"
+   }
+  ],
+  "https://gnu.org/licenses/gpl.html": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://gnu.org/licenses/gpl.html"
+   }
+  ],
+  "https://translationproject.org/team/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://translationproject.org/team/"
+   }
+  ],
+  "https://www.gnu.org/gethelp/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.gnu.org/gethelp/"
+   }
+  ],
+  "https://www.gnu.org/software/coreutils/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.gnu.org/software/coreutils/"
+   }
+  ],
+  "https://www.gnu.org/software/coreutils/coreutils": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.gnu.org/software/coreutils/coreutils"
+   }
+  ],
+  "improve this article": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve this article"
+   }
+  ],
+  "jambit GmbH": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jambit GmbH"
+   }
+  ],
+  "lexical tasks": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lexical tasks"
+   }
+  ],
+  "linking exception": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linking exception"
+   }
+  ],
+  "long options": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "long options"
+   }
+  ],
+  "man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man-pages"
+   }
+  ],
+  "man7.org": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org"
+   }
+  ],
+  "man7.org > Linux > man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/coreutils.1.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org > Linux > man-pages"
+   }
+  ],
+  "more citations": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "more citations"
+   }
+  ],
+  "named pipes": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "named pipes"
+   }
+  ],
+  "object file": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "object file"
+   }
+  ],
+  "operating systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating systems"
+   }
+  ],
+  "pax Archive Character Set Encoding/Decoding": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pax Archive Character Set Encoding/Decoding"
+   }
+  ],
+  "pax Extended Header": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pax Extended Header"
+   }
+  ],
+  "pax Extended Header File Times": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pax Extended Header File Times"
+   }
+  ],
+  "pax Extended Header Keyword Precedence": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pax Extended Header Keyword Precedence"
+   }
+  ],
+  "pax Header Block": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pax Header Block"
+   }
+  ],
+  "pax Interchange Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pax Interchange Format"
+   }
+  ],
+  "permuted index": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "permuted index"
+   }
+  ],
+  "process IDs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process IDs"
+   }
+  ],
+  "regular file": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "regular file"
+   }
+  ],
+  "return to top of page": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "return to top of page"
+   }
+  ],
+  "shell builtins": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shell builtins"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shell builtins"
+   }
+  ],
+  "shell script": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shell script"
+   }
+  ],
+  "source code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "source code"
+   }
+  ],
+  "standard output": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "standard output"
+   }
+  ],
+  "symbolic link": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "symbolic link"
+   }
+  ],
+  "terminal-colors.d": [
+   {
+    "source": "https://manpages.debian.org/unstable/util-linux/index.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "terminal-colors.d"
+   }
+  ],
+  "the original": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the original"
+   }
+  ],
+  "time limit": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "time limit"
+   }
+  ],
+  "topological sort": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "topological sort"
+   }
+  ],
+  "true and false": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "true and false"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "true and false"
+   }
+  ],
+  "user interface": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_POSIX_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user interface"
+   }
+  ],
+  "ustar Interchange Format": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ustar Interchange Format"
+   }
+  ],
+  "uuencode Base64 Algorithm": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uuencode Base64 Algorithm"
+   }
+  ],
+  "uuencode Historical Algorithm": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uuencode Historical Algorithm"
+   }
+  ],
+  "vi Line Editing Command Mode": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vi Line Editing Command Mode"
+   }
+  ],
+  "vi Line Editing Insert Mode": [
+   {
+    "source": "https://pubs.opengroup.org/onlinepubs/9799919799/utilities/toc.html",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vi Line Editing Insert Mode"
+   }
+  ],
+  "www .gnu .org /software /coreutils /": [
+   {
+    "source": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands",
+    "via": "authority-finds.py (unix-command.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "www .gnu .org /software /coreutils /"
+   }
+  ]
+ }
+}

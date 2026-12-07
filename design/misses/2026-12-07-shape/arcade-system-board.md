@@ -1,0 +1,808 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## arcade-system-board · Name an arcade system board
+- 16-bit · ×1
+- 16-bit hardware [ 41 ] · ×1
+- 1970s portal · ×1
+- 1980s portal · ×1
+- 1990s portal · ×1
+- 2000-present · ×1
+- 2000s portal · ×1
+- 32-bit · ×1
+- 3D Sketchup Models · ×1
+- 3D polygon graphics · ×1
+- 68k-based arcade system boards · ×1
+- 720p · ×1
+- 8ing · ×1
+- 8ing/Raizing · ×1
+- ALL.Net · ×1
+- ALLS is a backronym for Amusement Linkage Live System · ×1
+- About Us · ×1
+- Acceptable Use · ×1
+- Acclaim · ×1
+- Ace Vending Corp · ×1
+- Action · ×1
+- Action Platformer · ×1
+- Action Soulslike · ×1
+- Action-adventure · ×1
+- Added Compu-Scene 3D graphics technology [ 82 ] · ×1
+- Advanced Game Search · ×1
+- Advanced Manufacturer Search · ×1
+- Alavus · ×1
+- All · ×1
+- All three run Windows Embedded Standard 2009 [ 173 ] · ×1
+- Allied Leisure Industries · ×1
+- Alpha Denshi · ×1
+- Alpha/SNK · ×1
+- Also called the Sega Z80-3D System. [ 17 ] · ×1
+- Also known as System 14 [ 67 ] · ×1
+- Amenip · ×1
+- American Amusement Machine Association · ×1
+- Amusement Industry · ×1
+- Amusement Journal · ×1
+- Amusement arcades · ×1
+- Anubis · ×1
+- Arabian · ×1
+- Arcade · ×1
+- Arcade Express · ×1
+- Arcade Game Magazine · ×1
+- Arcade Login · ×1
+- Arcade Machine Flyers · ×1
+- Arcade Map · ×1
+- Arcade games highest-grossing · ×1
+- Arcade video game · ×1
+- Arcade video games · ×1
+- Arcade's Greatest Hits · ×1
+- Arcadeshop Programmable Multigame PCB · ×1
+- Arcadia · ×1
+- Arcadia Systems · ×1
+- Arena · ×1
+- Arika/Capcom · ×1
+- Art · ×1
+- Artic · ×1
+- Artist · ×1
+- Asteroids Deluxe · ×1
+- Atari · ×1
+- Atari Coin Connection · ×1
+- Atari Games · ×1
+- Atlus · ×1
+- Atlus/Cave · ×1
+- Audio · ×1
+- Aurail · ×1
+- Automatic Age · ×1
+- Automatic World · ×1
+- Automatico Español · ×1
+- Bailey International Inc · ×1
+- Bally Midway · ×1
+- Bally Sente · ×1
+- Ban Presto · ×1
+- Bandai · ×1
+- Bandai Super Vision 8000 · ×1
+- Banpresto · ×1
+- Banpresto/Bandai · ×1
+- Based on Mega Drive/Genesis hardware [ 67 ] · ×1
+- Based on Xbox architecture [ 152 ] · ×1
+- Based on the System 16 [ 55 ] · ×1
+- Beat 'em up Hack and slash · ×1
+- Behavioral effects · ×1
+- Bemani · ×1
+- Berzerk · ×1
+- Best games Game of the Year · ×1
+- Best-selling games · ×1
+- Best-selling games franchises · ×1
+- Big Buck Hunter Pro · ×1
+- Bishōjo · ×1
+- Bloxeed · ×1
+- Board had a high cost during development [ 82 ] · ×1
+- Book Store · ×1
+- Brent Leisure Ltd · ×1
+- Broderbund/Psikyo · ×1
+- Browser · ×1
+- Buggy Boy Junior · ×1
+- Buy/Sell Center · ×1
+- C.O.C.A. Times · ×1
+- CAPCOM/CAVE · ×1
+- CELPHASE · ×1
+- CPUs · ×1
+- Canada · ×1
+- Canada Canadian Vending · ×1
+- Canadian Vending · ×1
+- Capable of displaying 60 frames per second [ 77 ] · ×1
+- Capable of performing real-time sprite rotation [ 48 ] · ×1
+- Capable of raster and vector graphics [ 14 ] · ×1
+- Capable of running Unreal Engine 4 -based games [ 188 ] · ×1
+- Capable of running at 60 frames per second [ 61 ] · ×1
+- Capable of software upgrade with CompactFlash [ 161 ] · ×1
+- Capcom · ×1
+- Capcom arcade system boards · ×1
+- Capcom/8ing/Raizing · ×1
+- Capcom/Incredible Technologies · ×1
+- Cardinal Amusement Products · ×1
+- Casual · ×1
+- Casual Hypercasual · ×1
+- Catalog · ×1
+- Cave · ×1
+- Celeron · ×1
+- Centuri · ×1
+- Champion Baseball · ×1
+- Championship Sprint · ×1
+- Chicago Coin Machine Co · ×1
+- Chihiro · ×1
+- Chuo Co. Ltd · ×1
+- Cinematronics · ×1
+- Clay Cowgill · ×1
+- Clone · ×1
+- Cloud · ×1
+- Co-op · ×1
+- Coin Machine Journal · ×1
+- Coin Machine Review · ×1
+- Coin Op. Journal · ×1
+- Coin Slot · ×1
+- Coin Slot Location · ×1
+- Coin-Op · ×1
+- Coleco · ×1
+- Collection of Cocktail Arcade Machines · ×1
+- Collections · ×1
+- Columns · ×1
+- Comad · ×1
+- Comad/New Japan System · ×1
+- Combat · ×1
+- Comedy · ×1
+- Computer Space · ×1
+- Computran · ×1
+- Console · ×1
+- Copyright · ×1
+- Country · ×1
+- Cozy · ×1
+- Creative Electronics And Software · ×1
+- Current Technology Inc · ×1
+- Custom modified version of NAOMI hardware [ 135 ] · ×1
+- Cyber Troopers Virtual-On Force · ×1
+- D.R.Korea · ×1
+- DMCA · ×1
+- Dance Dance Revolution · ×1
+- Data East · ×1
+- Datach · ×1
+- Dating · ×1
+- Deck-building Roguelike deck-building · ×1
+- Design · ×1
+- Design Level design · ×1
+- Design Master Senshi Mangajukuu · ×1
+- Developed in collaboration with GE Aerospace . [ 86 ] [ 82 ] · ×1
+- Developed in collaboration with Lockheed Martin [ 104 ] · ×1
+- Developer Designer · ×1
+- Digital Games Incorporated · ×1
+- Digital collectible card · ×1
+- Digital tabletop · ×1
+- Directory of Amusement Machines · ×1
+- Discrete video arcade games · ×1
+- Distributed in the United States by Belam [ 66 ] · ×1
+- Don't click me · ×1
+- Donkey King Jr · ×1
+- Dynamo · ×1
+- El Mundo Del Automatico · ×1
+- Elcon Industries · ×1
+- Electro-mechanical games · ×1
+- Electronic game Audio game · ×1
+- Electronic handheld · ×1
+- Engine · ×1
+- Epos · ×1
+- Eroge · ×1
+- Events Calendar · ×1
+- Excellent Systems · ×1
+- Exidy · ×1
+- Fabtek · ×1
+- Face · ×1
+- Falcon · ×1
+- Featured two Motorola 68000 processors. [ 40 ] · ×1
+- Fighting Platform fighter · ×1
+- Final board in the Super Scaler series [ 69 ] · ×1
+- Finland · ×1
+- First board in the Super Scaler series [ citation needed ] · ×1
+- Fishing · ×1
+- Fitness · ×1
+- Flicky · ×1
+- Flight · ×1
+- Flyers · ×1
+- Flyers The Arcade Flyer Archive · ×1
+- Fonz · ×1
+- For-Play · ×1
+- Fortrek · ×1
+- Fortune teller machine · ×1
+- Forums · ×1
+- Four J International · ×1
+- Four different versions of System 16 were made [ 42 ] · ×1
+- France · ×1
+- France La Revue de L'Automatique · ×1
+- Frogger · ×1
+- G80 [ 11 ] [ 12 ] · ×1
+- GAT · ×1
+- GL · ×1
+- Gacha · ×1
+- Gaelco · ×1
+- Game · ×1
+- Game Plan · ×1
+- Game console Home console · ×1
+- Game of the Year · ×1
+- Game-A-Tron · ×1
+- GameVision · ×1
+- Games & Machines · ×1
+- Games & Machines Main · ×1
+- Gayton Games · ×1
+- GeForce · ×1
+- Genres · ×1
+- Geolocation-based · ×1
+- Girls · ×1
+- Global Corporation Tokyo · ×1
+- Glossary of terms · ×1
+- God · ×1
+- Golden age of arcade video games · ×1
+- Gopher · ×1
+- Graphic adventure · ×1
+- Gremlin · ×1
+- Gulf and Western Industries · ×1
+- GunCon · ×1
+- Hall of Heroes · ×1
+- Handheld console · ×1
+- Hang-On · ×1
+- Hardware platforms · ×1
+- Hero · ×1
+- Hikaru · ×1
+- History of arcade games · ×1
+- History of arcade video games · ×1
+- Hoei · ×1
+- Home · ×1
+- Horror · ×1
+- Hung Hsi Enterprise TAIWAN · ×1
+- Hungry Sailor · ×1
+- I.G.S · ×1
+- ID Software/LBE Systems/Lazer-Tron · ×1
+- Incredible Technologies · ×1
+- Indie · ×1
+- Indie Doujin soft · ×1
+- Initial D Arcade Stage 4 · ×1
+- Initial D Arcade Stage 7 AA X · ×1
+- Intel Core i3 -3220 CPU [ 182 ] · ×1
+- Interactive fiction · ×1
+- Interactive film · ×1
+- Irem · ×1
+- JRW Electronics Inc · ×1
+- Jaleco · ×1
+- Japan · ×1
+- Japan Amusement Industry · ×1
+- Japan Amusement Machine and Marketing Association · ×1
+- Job · ×1
+- JogCon · ×1
+- Kaizo · ×1
+- Kaneko · ×1
+- Karateco · ×1
+- Kee Games · ×1
+- Konami · ×1
+- Konami arcade system boards · ×1
+- Kyoto · ×1
+- Kyugo · ×1
+- La Revue de L'Automatique · ×1
+- Learn how and when to remove this message · ×1
+- Leisure Play · ×1
+- Leland · ×1
+- Library · ×1
+- Licensed to other developers [ 93 ] · ×1
+- Life · ×1
+- Limited character RAM [ 62 ] · ×1
+- Limited to 128 sprites on screen at a time [ 42 ] · ×1
+- Linux · ×1
+- List by Genre · ×1
+- List by Legacy or Series · ×1
+- List by Manufacturers · ×1
+- List by Titles · ×1
+- List by Type of Machine · ×1
+- List by Type of Machine All · ×1
+- List by Years · ×1
+- List of Sega arcade system boards · ×1
+- List of Sega pinball machines · ×1
+- List of Sega video game consoles · ×1
+- List of arcade video games · ×1
+- List of best-selling video game franchises · ×1
+- List of machines · ×1
+- List of manufacturers · ×1
+- List of video game emulators § Arcade · ×1
+- List of video game genres · ×1
+- Lists · ×1
+- Lock-On · ×1
+- Looter · ×1
+- Lord of Vermilion · ×1
+- Love tester machine · ×1
+- MIdcoin · ×1
+- Mac · ×1
+- Magazine PDFs · ×1
+- Magic Electronics · ×1
+- Mahjong Fight Club · ×1
+- Mahjong Fight Club 3 · ×1
+- Maimai · ×1
+- Manuals · ×1
+- March · ×1
+- Mario · ×1
+- Marketplace · ×1
+- Maze · ×1
+- Meadows Games · ×1
+- Mechanical Memories Magazine · ×1
+- Mechanical games · ×1
+- Mega Play capable of playing up to four games [ 65 ] · ×1
+- Mega-Tech capable of playing up to eight games [ 65 ] · ×1
+- Member Contribution Leaderboard · ×1
+- Member Countries · ×1
+- Member Curated Lists · ×1
+- Member Photos · ×1
+- Member Search · ×1
+- Member States · ×1
+- Member Statistics · ×1
+- Members Map · ×1
+- Members/VAPS · ×1
+- Members/VAPS VAPS Home · ×1
+- Menacer · ×1
+- Merit Industries · ×1
+- Michael Jackson in Scramble Training · ×1
+- Michell Corp · ×1
+- Midway · ×1
+- Midway Arcade Treasures · ×1
+- Midway Games · ×1
+- Midway Manufacturing Co · ×1
+- Midway Manufacturing Co. WMS · ×1
+- Mini · ×1
+- Mobile · ×1
+- Mod · ×1
+- Model 2 sold over 130,000 arcade systems by 1996. [ 79 ] · ×1
+- Mold-A-Rama · ×1
+- More Support with $ · ×1
+- Mortal Kombat II · ×1
+- Most-played mobile games · ×1
+- Much more expensive than NAOMI [ 136 ] · ×1
+- Muggo · ×1
+- Multiplayer Co-op · ×1
+- Museum · ×1
+- Museum Of Obsolete Technology · ×1
+- Museum Totally Awesome! · ×1
+- Music · ×1
+- Music Industry · ×1
+- Music Trade Review · ×1
+- Mylstar · ×1
+- Namco · ×1
+- Namco arcade system boards · ×1
+- Named after the voltage-controlled oscillator · ×1
+- NeGcon · ×1
+- Nearly 40 titles released [ 42 ] · ×1
+- Negative reception · ×1
+- Neobitz · ×1
+- News · ×1
+- News & Updates · ×1
+- Next-generation successor to NAOMI. [ 140 ] · ×1
+- Nichibutsu · ×1
+- Nics · ×1
+- Nihon System · ×1
+- Nintendo · ×1
+- Nintendo Entertainment System · ×1
+- Nintendo arcade system boards · ×1
+- Nittoh · ×1
+- Noma · ×1
+- Nomad · ×1
+- Nonlinear Open world · ×1
+- Nova Games Ltd · ×1
+- Nutting Associates · ×1
+- Nvidia · ×1
+- Nvidia GeForce GTX 650 Ti graphics card · ×1
+- Nvidia GeForce GTX 750 Ti graphics card · ×1
+- Nvidia GeForce GTX 950 graphics card · ×1
+- O.N.G.E.K.I · ×1
+- Olympia · ×1
+- Omega Products · ×1
+- Omori Electric Co. Ltd · ×1
+- Online collection of Automatic Age trade journals · ×1
+- Online game Browser game · ×1
+- Orca · ×1
+- Other · ×1
+- Otome · ×1
+- OutRun · ×1
+- P&P Marketing · ×1
+- PCB Circuit Board Identifier · ×1
+- PMC · ×1
+- Pac-Man · ×1
+- Party · ×1
+- People · ×1
+- Personal computer · ×1
+- Philko · ×1
+- Photon · ×1
+- Pico · ×1
+- Pinball · ×1
+- Pinball Machine Flyers · ×1
+- Pinball Yearly Frequency Graphs · ×1
+- Pioneer · ×1
+- Platform fighter · ×1
+- Platformer Endless runner · ×1
+- Play Meter · ×1
+- Playdia · ×1
+- Pokémon Mezastar · ×1
+- Pokémon arcade games · ×1
+- Pole Position II · ×1
+- Police Trainer 2 · ×1
+- Pong · ×1
+- Popeye · ×1
+- Possessed the world's first color X-Y video system [ 14 ] · ×1
+- Power Balls · ×1
+- PowerPC · ×1
+- PowerVR · ×1
+- Presto · ×1
+- Programming Engine · ×1
+- Promat/Fuuki Co. Ltd · ×1
+- Proof of Work · ×1
+- Proyesel · ×1
+- Psikyo · ×1
+- Psy-Phi · ×1
+- Puzzle · ×1
+- Q*bert · ×1
+- Quartet · ×1
+- ROM Checksum Identifier · ×1
+- ROM Tech Info Database · ×1
+- Racing · ×1
+- Racing Kart racing · ×1
+- Raiden · ×1
+- Rail · ×1
+- Raizing/8ing · ×1
+- Ramtek · ×1
+- Raw Thrills · ×1
+- Recent · ×1
+- Recent For Sale Boards · ×1
+- Recent For Sale Games · ×1
+- Recent For Sale Parts · ×1
+- Recent Wanted Boards · ×1
+- Recent Wanted Games · ×1
+- Recent Wanted Parts · ×1
+- Refinement of VCO Object hardware [ 40 ] · ×1
+- Register · ×1
+- Related · ×1
+- Related Adaptations History Behavioral effects · ×1
+- Related technologies · ×1
+- Released in July 1983. [ 33 ] · ×1
+- Remake · ×1
+- Rene Pierre · ×1
+- Report Issue · ×1
+- Research and development began in 1988 [ 71 ] · ×1
+- Rhythm · ×1
+- RingEdge RingWide RingEdge 2 · ×1
+- RingWide uses a Celeron CPU [ 173 ] · ×1
+- Robot Volley · ×1
+- Rock-Ola Mfg. Corp · ×1
+- Roguelike deck-building · ×1
+- Role-playing Action · ×1
+- Romstar · ×1
+- SNK · ×1
+- SNK Playmore · ×1
+- SUBROC-3D · ×1
+- Sammy · ×1
+- Sammy USA Corporation · ×1
+- Sandbox · ×1
+- Sangokushi Taisen · ×1
+- Sangokushi Taisen 3 · ×1
+- Sanritsu · ×1
+- Saturn · ×1
+- Sci-fi · ×1
+- Secret Weapons Over Normandy · ×1
+- See-Fun · ×1
+- Sega · ×1
+- Sega Enterprises · ×1
+- Sega Network Casino Club · ×1
+- Sega Network Mahjong · ×1
+- Sega Network Mahjong MJ4 · ×1
+- Sega Network Mahjong MJ5 · ×1
+- Sega Networks Taisen Mahjong MJ · ×1
+- Sega Networks Taisen Mahjong MJ3 · ×1
+- Sega Networks Taisen Mahjong MJ4 · ×1
+- Sega Networks Taisen Mahjong MJ5 · ×1
+- Sega Rally Championship · ×1
+- Sega Technical Institute · ×1
+- Sega World Sega World Sydney · ×1
+- Sega/Gremlin · ×1
+- Sega/Nasco · ×1
+- Seibu Kaihatsu · ×1
+- Semicom · ×1
+- Serious · ×1
+- Seta · ×1
+- Sexual · ×1
+- Shinkai Inc · ×1
+- Shinobi · ×1
+- Shoot 'em up Bullet hell · ×1
+- Shooter · ×1
+- Shop/Buy/Sell · ×1
+- Shop/Buy/Sell Buy/Sell Center · ×1
+- Sidam · ×1
+- Simulation Sports · ×1
+- Slot Machine · ×1
+- Snake · ×1
+- Social · ×1
+- Social-network game · ×1
+- Sony · ×1
+- Sony PlayStation · ×1
+- Space · ×1
+- Spain · ×1
+- Spain Automatico Español · ×1
+- Sports · ×1
+- Sprint · ×1
+- Sprite · ×1
+- Stanford University · ×1
+- Star Blazer / Galaxy Ranger · ×1
+- Star Tech Journal · ×1
+- Star Wars Trilogy Arcade · ×1
+- StarHorse3 Season I · ×1
+- Statistics · ×1
+- Statistics 100 Highest Rated Games By Users · ×1
+- Status Game Corporation · ×1
+- Stealth · ×1
+- Stern · ×1
+- Stern Electronics · ×1
+- Strata · ×1
+- Strata/Incredible Technologies · ×1
+- Street Fighter II · ×1
+- Street Fighter clones · ×1
+- Stripped-down version of Master System hardware [ 40 ] · ×1
+- Subelectro · ×1
+- Success · ×1
+- SunA Electronics · ×1
+- Sunsoft · ×1
+- Super Nintendo Entertainment System · ×1
+- Support with $ · ×1
+- Support with Content · ×1
+- Survival Battle royale · ×1
+- TAD Corporation · ×1
+- TTL & CMOS Resources · ×1
+- Tactical Extraction · ×1
+- Tago Electronics · ×1
+- Taito · ×1
+- Taito Do Brazil · ×1
+- Taito arcade system boards · ×1
+- Taiyo System · ×1
+- Takumi · ×1
+- Tatsumi · ×1
+- Tech · ×1
+- Tech Center · ×1
+- Tech Tech Center · ×1
+- Techaro · ×1
+- Technology licensed to Bally Midway in 1983. [ 23 ] · ×1
+- Technos · ×1
+- Technosoft · ×1
+- Technōs · ×1
+- Techstar · ×1
+- Tecmo · ×1
+- Teenage Mutant Ninja Turtles · ×1
+- Tehkan · ×1
+- Tekken · ×1
+- Tekken Tag Tournament · ×1
+- Telco · ×1
+- Tempest · ×1
+- Terminator · ×1
+- Terms of Use · ×1
+- Testing · ×1
+- The Arcade Flyer Archive · ×1
+- The House of the Dead · ×1
+- The House of the Dead III · ×1
+- The King of Fighters '97 · ×1
+- The Museum of Soviet Arcade Games · ×1
+- The Video Arcade Preservation Society · ×1
+- Themes · ×1
+- This list may not reflect recent changes · ×1
+- Thomas Automatics Inc · ×1
+- Timeline of arcade video game history · ×1
+- Tips and Topics · ×1
+- Toaplan · ×1
+- Tokyo · ×1
+- Tong · ×1
+- Top 100 Coin-Op Videogames · ×1
+- Top 100 Rare Videogame Preservationists · ×1
+- Top Historical Auction Results · ×1
+- Totally Awesome! · ×1
+- Trade Stim · ×1
+- Tradewest · ×1
+- Trading · ×1
+- Trading For Sale · ×1
+- Train · ×1
+- Treasure · ×1
+- Tron · ×1
+- Turbo · ×1
+- Tuuri · ×1
+- Twitch · ×1
+- Type · ×1
+- Typing · ×1
+- UPL · ×1
+- US Billiards · ×1
+- US Games · ×1
+- Uchida · ×1
+- United Kingdom · ×1
+- United Kingdom Coin Slot Location · ×1
+- United States · ×1
+- United States Arcade Express · ×1
+- Universal · ×1
+- Universal Video Spiel GmbH · ×1
+- Unknown · ×1
+- Uses NEC V60 processor [ 70 ] · ×1
+- Uses Windows 10 IoT Enterprise LTSC for an operating system · ×1
+- Uses a Motorola 68000 and a Zilog Z80 as processors [ 44 ] · ×1
+- Uses a Zilog Z80 CPU. [ 17 ] · ×1
+- Uses scaling to create 3D effects. [ 19 ] · ×1
+- Uses the same NEC V60 processor as in the System 32 [ 70 ] · ×1
+- Uses two Hitachi SH-2 CPU processors. [ 102 ] · ×1
+- Utilizes a PowerPC processor for its CPU [ 106 ] · ×1
+- Utilizes the Intel i960 RISC processor for its CPU. [ 90 ] · ×1
+- V-System · ×1
+- VAPS History · ×1
+- VAPS Home · ×1
+- VAPS Member Stats · ×1
+- VAPS Members · ×1
+- Valadon Automation · ×1
+- Vectorbeam · ×1
+- Vehicle · ×1
+- Vehicular combat · ×1
+- Veljekset Keskinen · ×1
+- Vending · ×1
+- Venture Line · ×1
+- Venture Technology Incorporated · ×1
+- Vertically scrolling · ×1
+- Video · ×1
+- Video Game Cheats · ×1
+- Video Game Coinop Flyers · ×1
+- Video Play International · ×1
+- Video Pong · ×1
+- Video System Co. Ltd · ×1
+- Video game franchises List of games · ×1
+- Video game genres · ×1
+- Video games portal · ×1
+- Videogame · ×1
+- Videogame Yearly Frequency Graphs · ×1
+- Virtua Fighter 2 · ×1
+- Virtua Fighter 3 · ×1
+- Virtual reality game · ×1
+- Visiting Us · ×1
+- Vs. Super Mario Bros · ×1
+- Wangan Midnight Maximum Tune · ×1
+- Wangan Midnight Maximum Tune 2 · ×1
+- Wargame · ×1
+- Wargame Grand strategy · ×1
+- Western Coin News · ×1
+- Wheels / Wheels II · ×1
+- Williams Arcade's Greatest Hits · ×1
+- Williams Electronic Games · ×1
+- Williams Electronics · ×1
+- Williams Pinball Controller · ×1
+- Windows 10 IoT Enterprise LTSC · ×1
+- Windows Embedded 8 Standard · ×1
+- Windows Embedded Standard 2009 · ×1
+- Wing · ×1
+- Winners Don't Use Drugs · ×1
+- Wonder Boy in Monster Land · ×1
+- Woodplace Inc · ×1
+- World Club Champion Football · ×1
+- World Club Champion Football SERIE A 2001-2002 · ×1
+- World Games · ×1
+- World Vending · ×1
+- Xbox · ×1
+- Xevious · ×1
+- Yachiyo Electronics · ×1
+- Yukidaruma · ×1
+- Zaccaria · ×1
+- Zaxxon · ×1
+- action video game · ×1
+- adding citations to reliable sources · ×1
+- amusement arcades · ×1
+- amusement-park · ×1
+- arcade cabinet · ×1
+- arcade cabinets · ×1
+- arcade controller · ×1
+- arcade conversion · ×1
+- arcade game · ×1
+- arcade game boom · ×1
+- arcade hardware · ×1
+- arcade system boards · ×1
+- arcades · ×1
+- arms-race · ×1
+- backronym · ×1
+- beat 'em up · ×1
+- blockbusters · ×1
+- bullet hell · ×1
+- business · ×1
+- casual games · ×1
+- cathode-ray tube · ×1
+- citation needed · ×1
+- cleanup page · ×1
+- coin-operated · ×1
+- combat flight simulation games · ×1
+- computer graphics · ×1
+- console games · ×1
+- converted · ×1
+- dancing mats · ×1
+- developer · ×1
+- difficulty · ×1
+- discrete logic · ×1
+- dollars · ×1
+- dynamic list · ×1
+- eLibrary · ×1
+- eLibrary Magazine PDFs · ×1
+- early mainframe game · ×1
+- editing the page · ×1
+- electromechanical · ×1
+- electronics · ×1
+- emulators · ×1
+- fighting games · ×1
+- fillrate · ×1
+- fishing rods · ×1
+- flippers · ×1
+- floppy disk · ×1
+- force feedback · ×1
+- frames per second · ×1
+- franchises · ×1
+- gameplay · ×1
+- games of luck · ×1
+- golden age of arcade video games · ×1
+- graphics chips · ×1
+- hack and slash · ×1
+- hardware · ×1
+- highest-grossing · ×1
+- home video game consoles · ×1
+- improve this section · ×1
+- integrated circuits · ×1
+- ja · ×1
+- jukeboxes · ×1
+- killer application · ×1
+- learning curve · ×1
+- level · ×1
+- life · ×1
+- light gun · ×1
+- lightguns · ×1
+- mainframe computers · ×1
+- market saturation · ×1
+- megapixels · ×1
+- microprocessors · ×1
+- midway · ×1
+- mobile · ×1
+- moral panic · ×1
+- more citations · ×1
+- motion simulator · ×1
+- music games · ×1
+- one-way mirrors · ×1
+- particle effects · ×1
+- personal computers · ×1
+- physics engine · ×1
+- pinball · ×1
+- popular culture · ×1
+- prototypical · ×1
+- publisher · ×1
+- quarters · ×1
+- racing game · ×1
+- racing games · ×1
+- racing simulations · ×1
+- rail shooters · ×1
+- raster · ×1
+- raster graphics · ×1
+- real-time · ×1
+- reliable sources · ×1
+- removed · ×1
+- resolution · ×1
+- rhythm games · ×1
+- rubberband effect · ×1
+- shooters · ×1
+- sound · ×1
+- soundtracks · ×1
+- sprites · ×1
+- texture anti-aliasing · ×1
+- texture filtering · ×1
+- texture-mapped · ×1
+- tokens · ×1
+- trade association · ×1
+- transform · ×1
+- transistor–transistor logic · ×1
+- vector graphics · ×1
+- video footage · ×1
+- video game · ×1
+- video game consoles · ×1
+- video game industry · ×1
+- video-game industry · ×1
+- virtual reality · ×1
+- voltage-controlled oscillator · ×1
+- }},"i":0}}]}'> System C · ×1
+

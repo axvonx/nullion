@@ -1,0 +1,1811 @@
+# Missed-guess triage: microprocessor.md (2026-12-07)
+
+## microprocessor · Name a microprocessor
+
+- 80386SX (×1): **in the Inbox only: still rejected in play until promoted**
+- AMD K5 (×1): already in the bank
+- AMD K6 (×1): already in the bank
+- K5 (×1): already in the bank
+- K6 (×1): already in the bank
+- NEC V20 (×1): already in the bank
+- StrongARM (×1): already in the bank
+- 1,000 nm (×1): not an answer: A process-node dimension, not a processor name.
+- 1.3–1.2 V (×1): not an answer: A voltage range, not a processor name.
+- 1005G1 (×1): **to the Inbox** as Core i5-1005G1 (heisenbug): Intel Ice Lake mobile Core i5 SKU sold as a commercial CPU.
+- 100U (×1): **to the Inbox** as Core 3 100U (heisenbug): Intel Alder Lake-U mobile CPU SKU sold commercially.
+- 10100F (×1): **to the Inbox** as Core i3-10100F (heisenbug): Intel Comet Lake desktop Core i3 SKU sold commercially.
+- 10100T (×1): **to the Inbox** as Core i3-10100T (heisenbug): Intel Comet Lake low-power desktop Core i3 SKU sold commercially.
+- 10210U (×1): **to the Inbox** as Core i5-10210U (heisenbug): Intel Comet Lake mobile Core i5 SKU sold commercially.
+- 10300H [ 17 ] (×1): not an answer: Includes a stray footnote marker, so it is page text rather than a clean name.
+- 10300T (×1): **to the Inbox** (judge unsure) as Core i5-10300T (heisenbug): Plausibly an Intel Comet Lake T-series SKU, but I cannot confirm it exists.
+- 10400F (×1): **to the Inbox** as Core i5-10400F (race): Intel Comet Lake desktop Core i5 SKU sold commercially.
+- 10400T (×1): **to the Inbox** as Core i5-10400T (heisenbug): Intel Comet Lake low-power desktop Core i5 SKU sold commercially.
+- 10500T (×1): **to the Inbox** as Core i5-10500T (heisenbug): Intel Comet Lake low-power desktop Core i5 SKU sold commercially.
+- 10510U (×1): **to the Inbox** as Core i5-10510U (heisenbug): Intel Comet Lake mobile Core i5 SKU sold commercially.
+- 10510Y (×1): **to the Inbox** as Core i5-10510Y (heisenbug): Intel Amber Lake mobile Core i5 SKU sold commercially.
+- 105UL (×1): **to the Inbox** (judge unsure) as 105UL (heisenbug): Unfamiliar naming that may not match any Intel SKU.
+- 10600K (×1): **to the Inbox** as Core i5-10600K (race): Intel Comet Lake unlocked desktop Core i5 sold commercially.
+- 10600KF (×1): **to the Inbox** as Core i5-10600KF (race): Intel Comet Lake unlocked desktop Core i5 sold commercially.
+- 10600T (×1): **to the Inbox** as Core i5-10600T (heisenbug): Intel Comet Lake low-power desktop Core i5 SKU sold commercially.
+- 1060G7 (×1): **to the Inbox** as Core i7-1060G7 (heisenbug): Intel Ice Lake mobile Core i7 SKU sold commercially.
+- 10610U (×1): **to the Inbox** as Core i7-10610U (heisenbug): Intel Comet Lake mobile Core i7 SKU sold commercially.
+- 1065G7 (×1): **to the Inbox** as Core i7-1065G7 (heisenbug): Intel Ice Lake mobile Core i7 SKU sold commercially.
+- 10700F (×1): **to the Inbox** as Core i7-10700F (race): Intel Comet Lake desktop Core i7 SKU sold commercially.
+- 10700K (×1): **to the Inbox** as Core i7-10700K (race): Intel Comet Lake unlocked desktop Core i7 sold commercially.
+- 10700KF (×1): **to the Inbox** as Core i7-10700KF (race): Intel Comet Lake unlocked desktop Core i7 sold commercially.
+- 10700T (×1): **to the Inbox** as Core i7-10700T (heisenbug): Intel Comet Lake low-power desktop Core i7 SKU sold commercially.
+- 10710U (×1): **to the Inbox** as Intel Core i7-10710U (race): Real Intel Comet Lake mobile single-chip CPU sold commercially.
+- 10850K (×1): **to the Inbox** as Intel Core i9-10850K (race): Real Intel Comet Lake desktop single-chip CPU sold commercially.
+- 10900F (×1): **to the Inbox** as Intel Core i9-10900F (leak): Real Intel Comet Lake desktop CPU without integrated graphics.
+- 10900K (×1): **to the Inbox** as Intel Core i9-10900K (leak): Real, widely known Intel Comet Lake desktop CPU.
+- 10900KF (×1): **to the Inbox** as Intel Core i9-10900KF (race): Real Intel Comet Lake desktop CPU, unlocked without integrated graphics.
+- 10900T (×1): **to the Inbox** as Intel Core i9-10900T (race): Real Intel Comet Lake low-power desktop CPU.
+- 10th gen (×1): not an answer: A generation label covering many chips, not a single named CPU.
+- 1110G4 (×1): **to the Inbox** as Intel Core i3-1110G4 (race): Real Intel Tiger Lake mobile CPU.
+- 1115G4 (×1): **to the Inbox** as Intel Core i3-1115G4 (race): Real Intel Tiger Lake mobile CPU.
+- 1120G4 (×1): **to the Inbox** as Intel Core i3-1120G4 (race): Real Intel Tiger Lake mobile CPU.
+- 1125G4 (×1): **to the Inbox** as Intel Core i3-1125G4 (race): Real Intel Tiger Lake mobile CPU.
+- 11260H (×1): **to the Inbox** as Intel Core i5-11260H (race): Real Intel 11th-gen mobile H-series CPU.
+- 11300H (×1): **to the Inbox** as Intel Core i5-11300H (race): Real Intel Tiger Lake H-series mobile CPU.
+- 1130G7 (×1): **to the Inbox** as Intel Core i7-1130G7 (race): Real Intel Tiger Lake mobile CPU.
+- 11320H (×1): **to the Inbox** as Intel Core i5-11320H (race): Real Intel Tiger Lake H-series mobile CPU.
+- 1135G7 (×1): **to the Inbox** as Intel Core i7-1135G7 (leak): Real, fairly well-known Intel Tiger Lake mobile CPU.
+- 11370H (×1): **to the Inbox** as Intel Core i7-11370H (race): Real Intel Tiger Lake H-series mobile CPU.
+- 11375H (×1): **to the Inbox** as Intel Core i7-11375H (race): Real Intel Tiger Lake H-series mobile CPU.
+- 11390H (×1): **to the Inbox** as Intel Core i7-11390H (race): Real Intel Tiger Lake H-series mobile CPU.
+- 11400F (×1): **to the Inbox** as Intel Core i5-11400F (leak): Real Intel Rocket Lake desktop CPU without integrated graphics.
+- 11400H (×1): **to the Inbox** as Intel Core i5-11400H (race): Real Intel Tiger Lake H-series mobile CPU.
+- 11400T (×1): **to the Inbox** as Intel Core i5-11400T (race): Real Intel Rocket Lake low-power desktop CPU.
+- 1140G7 (×1): **to the Inbox** as Intel Core i7-1140G7 (race): Real Intel Tiger Lake mobile CPU.
+- 1145G7 (×1): **to the Inbox** as Intel Core i7-1145G7 (race): Real Intel Tiger Lake mobile CPU.
+- 11500H (×1): **to the Inbox** as Intel Core i5-11500H (race): Real Intel Tiger Lake H-series mobile CPU.
+- 11500T (×1): **to the Inbox** as Intel Core i5-11500T (race): Rocket Lake desktop low-power Core i5 model sold by Intel.
+- 1155G7 (×1): **to the Inbox** as Intel Core i5-1155G7 (leak): Tiger Lake mobile Core i5 model with Iris Xe graphics sold by Intel.
+- 115U (×1): **to the Inbox** (judge unsure) as 115U (heisenbug): I cannot confirm an Intel Core processor with this exact model designation.
+- 11600H (×1): **to the Inbox** (judge unsure) as 11600H (race): I cannot confirm that this exact Intel H-series model number was sold as a Core i5.
+- 11600K (×1): **to the Inbox** as Intel Core i5-11600K (npe): Rocket Lake unlocked desktop Core i5 sold by Intel.
+- 11600KF (×1): **to the Inbox** as Intel Core i5-11600KF (race): Rocket Lake unlocked desktop Core i5 without integrated graphics sold by Intel.
+- 11600T (×1): **to the Inbox** as Intel Core i5-11600T (race): Rocket Lake low-power desktop Core i5 sold by Intel.
+- 1160G7 (×1): **to the Inbox** as Intel Core i7-1160G7 (leak): Ice Lake mobile Core i7 model with Iris Xe graphics sold by Intel.
+- 1165G7 (×1): **to the Inbox** as Intel Core i7-1165G7 (leak): Tiger Lake mobile Core i7 model with Iris Xe graphics sold by Intel.
+- 11700F (×1): **to the Inbox** as Intel Core i7-11700F (race): Rocket Lake desktop Core i7 without integrated graphics sold by Intel.
+- 11700K (×1): **to the Inbox** as Intel Core i7-11700K (npe): Rocket Lake unlocked desktop Core i7 sold by Intel.
+- 11700KF (×1): **to the Inbox** as Intel Core i7-11700KF (race): Rocket Lake unlocked desktop Core i7 without integrated graphics sold by Intel.
+- 11700T (×1): **to the Inbox** as Intel Core i7-11700T (race): Rocket Lake low-power desktop Core i7 sold by Intel.
+- 11800H (×1): **to the Inbox** as Intel Core i7-11800H (race): Tiger Lake H-series mobile Core i7 sold by Intel.
+- 1180G7 (×1): **to the Inbox** as Intel Core i7-1180G7 (leak): Tiger Lake mobile Core i7 model with Iris Xe graphics sold by Intel.
+- 11850H (×1): **to the Inbox** as Intel Core i7-11850H (race): Tiger Lake H-series mobile Core i7 sold by Intel.
+- 11855M (×1): **to the Inbox** (judge unsure) as 11855M (heisenbug): I cannot confirm an Intel Core processor with this exact model designation.
+- 1185G7 (×1): **to the Inbox** as Intel Core i7-1185G7 (leak): Tiger Lake mobile Core i7 model with Iris Xe graphics sold by Intel.
+- 11900F (×1): **to the Inbox** as Intel Core i9-11900F (race): Rocket Lake desktop Core i9 without integrated graphics sold by Intel.
+- 11900H (×1): **to the Inbox** as Intel Core i9-11900H (race): Tiger Lake H-series mobile Core i9 sold by Intel.
+- 11900K (×1): **to the Inbox** as Intel Core i9-11900K (npe): Rocket Lake unlocked desktop Core i9 sold by Intel.
+- 11900KF (×1): **to the Inbox** as Intel Core i9-11900KF (race): Rocket Lake unlocked desktop Core i9 without integrated graphics sold by Intel.
+- 11900T (×1): **to the Inbox** as Intel Core i9-11900T (race): Rocket Lake low-power desktop Core i9 sold by Intel.
+- 11950H (×1): **to the Inbox** as Intel Core i9-11950H (heisenbug): Tiger Lake H-series mobile Core i9 sold by Intel.
+- 11955M (×1): **to the Inbox** (judge unsure) as 11955M (heisenbug): I cannot confirm an Intel Core processor with this exact model designation.
+- 1195G7 (×1): **to the Inbox** as Intel Core i7-1195G7 (heisenbug): Tiger Lake mobile Intel Core processor SKU sold commercially.
+- 11980HK (×1): **to the Inbox** as Intel Core i9-11980HK (heisenbug): Tiger Lake-H Intel Core processor SKU sold commercially.
+- 11th gen (×1): not an answer: A processor generation label, not a named individual chip.
+- 120U (×1): **to the Inbox** as Intel Core Ultra 5 120U (heisenbug): Meteor Lake-U Intel Core Ultra processor SKU sold commercially.
+- 12100F (×1): **to the Inbox** as Intel Core i3-12100F (race): Alder Lake Intel Core processor SKU sold commercially.
+- 12100T (×1): **to the Inbox** as Intel Core i3-12100T (heisenbug): Alder Lake Intel Core processor SKU sold commercially.
+- 1210U (×1): **to the Inbox** (judge unsure) as 1210U (heisenbug): Likely an Alder Lake-U Intel Core SKU, but the exact prefix is unclear to me.
+- 1215U (×1): **to the Inbox** as Intel Core i5-1215U (heisenbug): Alder Lake-U Intel Core processor SKU sold commercially.
+- 1220P (×1): **to the Inbox** as Intel Core i7-1220P (heisenbug): Alder Lake-P Intel Core processor SKU sold commercially.
+- 12300T (×1): **to the Inbox** as Intel Core i3-12300T (heisenbug): Alder Lake Intel Core processor SKU sold commercially.
+- 1230U (×1): **to the Inbox** as Intel Core i5-1230U (heisenbug): Alder Lake-U Intel Core processor SKU sold commercially.
+- 12400F (×1): **to the Inbox** as Intel Core i5-12400F (race): Alder Lake Intel Core processor SKU sold commercially.
+- 12400T (×1): **to the Inbox** as Intel Core i5-12400T (heisenbug): Alder Lake Intel Core processor SKU sold commercially.
+- 1240P (×1): **to the Inbox** as Intel Core i7-1240P (heisenbug): Alder Lake-P Intel Core processor SKU sold commercially.
+- 1240U (×1): **to the Inbox** as Intel Core i5-1240U (heisenbug): Alder Lake-U Intel Core processor SKU sold commercially.
+- 12450H (×1): **to the Inbox** as Intel Core i5-12450H (heisenbug): Alder Lake-H Intel Core processor SKU sold commercially.
+- 12450HX (×1): **to the Inbox** as Intel Core i5-12450HX (heisenbug): Alder Lake-HX Intel Core processor SKU sold commercially.
+- 1245U (×1): **to the Inbox** as Intel Core i5-1245U (heisenbug): Alder Lake-U Intel Core processor SKU sold commercially.
+- 12500H (×1): **to the Inbox** as Intel Core i7-12500H (heisenbug): Alder Lake-H Intel Core processor SKU sold commercially.
+- 12500T (×1): **to the Inbox** as Intel Core i5-12500T (heisenbug): Alder Lake Intel Core processor SKU sold commercially.
+- 1250P (×1): **to the Inbox** as Intel Core i5-1250P (heisenbug): Alder Lake-P Intel Core processor SKU sold commercially.
+- 1250U (×1): **to the Inbox** as Intel Core i5-1250U (heisenbug): Alder Lake-U Intel Core processor SKU sold commercially.
+- 1255U (×1): **to the Inbox** as Intel Core i5-1255U (heisenbug): Alder Lake-U Intel Core processor SKU sold commercially.
+- 125H (×1): **to the Inbox** as Intel Core Ultra 5 125H (heisenbug): Meteor Lake-H Intel Core Ultra processor SKU sold commercially.
+- 125HL (×1): **to the Inbox** (judge unsure) as 125HL (heisenbug): Possibly a Meteor Lake Intel Core Ultra SKU, but I do not recognise this name.
+- 125U (×1): **to the Inbox** as Intel Core Ultra 5 125U (race): A commercial Intel Meteor Lake mobile processor SKU.
+- 125UL (×1): **to the Inbox** (judge unsure) as 125UL (heisenbug): I do not recognise this suffix as a known Intel SKU.
+- 12600H (×1): **to the Inbox** as Intel Core i7-12600H (race): A commercial Intel Alder Lake mobile processor SKU.
+- 12600HX (×1): **to the Inbox** as Intel Core i7-12600HX (heisenbug): A commercial Intel Alder Lake HX mobile processor SKU.
+- 12600K (×1): **to the Inbox** as Intel Core i5-12600K (leak): A commercial Intel Alder Lake desktop processor.
+- 12600KF (×1): **to the Inbox** as Intel Core i5-12600KF (leak): A commercial Intel Alder Lake desktop processor without integrated graphics.
+- 12600T (×1): **to the Inbox** as Intel Core i5-12600T (heisenbug): A commercial Intel Alder Lake low-power desktop processor.
+- 1260P (×1): **to the Inbox** as Intel Core i5-1260P (race): A commercial Intel Alder Lake mobile processor SKU.
+- 1260U (×1): **to the Inbox** as Intel Core i5-1260U (race): A commercial Intel Alder Lake mobile processor SKU.
+- 12650H (×1): **to the Inbox** as Intel Core i7-12650H (heisenbug): A commercial Intel Alder Lake mobile processor SKU.
+- 12650HX (×1): **to the Inbox** as Intel Core i7-12650HX (heisenbug): A commercial Intel Alder Lake HX mobile processor SKU.
+- 1265U (×1): **to the Inbox** as Intel Core i7-1265U (race): A commercial Intel Alder Lake mobile processor SKU.
+- 12700F (×1): **to the Inbox** as Intel Core i7-12700F (leak): A commercial Intel Alder Lake desktop processor without integrated graphics.
+- 12700H (×1): **to the Inbox** as Intel Core i7-12700H (leak): A commercial Intel Alder Lake mobile processor SKU.
+- 12700K (×1): **to the Inbox** as Intel Core i7-12700K (npe): A widely sold Intel Alder Lake desktop processor.
+- 12700KF (×1): **to the Inbox** as Intel Core i7-12700KF (leak): A commercial Intel Alder Lake desktop processor without integrated graphics.
+- 12700T (×1): **to the Inbox** as Intel Core i7-12700T (heisenbug): A commercial Intel Alder Lake low-power desktop processor.
+- 1270P (×1): **to the Inbox** as Intel Core i7-1270P (race): A commercial Intel Alder Lake mobile processor SKU.
+- 12800H (×1): **to the Inbox** as Intel Core i7-12800H (heisenbug): A commercial Intel Alder Lake mobile processor SKU.
+- 12800HX (×1): **to the Inbox** as Intel Core i7-12800HX (heisenbug): A commercial Intel Alder Lake HX mobile processor SKU.
+- 1280P (×1): **to the Inbox** as Intel Core i7-1280P (race): A commercial Intel Alder Lake mobile processor SKU.
+- 12850HX (×1): **to the Inbox** as Intel Core i9-12850HX (heisenbug): A commercial Intel Alder Lake HX mobile processor SKU.
+- 12900F (×1): **to the Inbox** as Intel Core i9-12900F (leak): A commercial Intel Alder Lake desktop processor without integrated graphics.
+- 12900H (×1): **to the Inbox** as Intel Core i9-12900H (leak): A commercial Intel Alder Lake mobile processor SKU.
+- 12900HK (×1): **to the Inbox** as Intel Core i9-12900HK (race): A commercial Intel Alder Lake mobile processor SKU with unlocked multiplier.
+- 12900HX (×1): **to the Inbox** as Intel Core i9-12900HX (heisenbug): Real Alder Lake mobile Core i9 sold by Intel.
+- 12900K (×1): **to the Inbox** as Intel Core i9-12900K (leak): Real Alder Lake desktop Core i9 sold by Intel.
+- 12900KF (×1): **to the Inbox** as Intel Core i9-12900KF (race): Real Alder Lake desktop Core i9 without integrated graphics, sold by Intel.
+- 12900KS (×1): **to the Inbox** as Intel Core i9-12900KS (race): Real special-edition Alder Lake desktop Core i9 sold by Intel.
+- 12900T (×1): **to the Inbox** as Intel Core i9-12900T (heisenbug): Real low-power Alder Lake desktop Core i9 sold by Intel.
+- 12950HX (×1): **to the Inbox** as Intel Core i9-12950HX (heisenbug): Real Alder Lake HX mobile Core i9 sold by Intel.
+- 12th gen (×1): not an answer: A generation label, not a single named chip.
+- 1305U (×1): **to the Inbox** as Intel Core i3-1305U (heisenbug): Real Raptor Lake U-series Core i3 sold by Intel.
+- 13100F (×1): **to the Inbox** as Intel Core i3-13100F (race): Real Raptor Lake desktop Core i3 without integrated graphics, sold by Intel.
+- 13100T (×1): **to the Inbox** as Intel Core i3-13100T (heisenbug): Real low-power Raptor Lake desktop Core i3 sold by Intel.
+- 1315U (×1): **to the Inbox** as Intel Core i5-1315U (race): Real Raptor Lake U-series Core i5 sold by Intel.
+- 1334U (×1): **to the Inbox** (judge unsure) as 1334U (heisenbug): Unsure whether this Intel U-series model number exists.
+- 1335U (×1): **to the Inbox** as Intel Core i5-1335U (race): Real Raptor Lake U-series Core i5 sold by Intel.
+- 134,000 transistors at 1.5 μm (×1): not an answer: A spec description, not a name; it describes the Intel 80286 without naming it.
+- 13400F (×1): **to the Inbox** as Intel Core i5-13400F (race): Real Raptor Lake desktop Core i5 without integrated graphics, sold by Intel.
+- 13400T (×1): **to the Inbox** as Intel Core i5-13400T (heisenbug): Real low-power Raptor Lake desktop Core i5 sold by Intel.
+- 1340P (×1): **to the Inbox** as Intel Core i5-1340P (heisenbug): Real Raptor Lake P-series Core i5 sold by Intel.
+- 13420H (×1): **to the Inbox** as Intel Core i5-13420H (heisenbug): Real Raptor Lake H-series Core i5 sold by Intel.
+- 13450HX (×1): **to the Inbox** as Intel Core i5-13450HX (heisenbug): Real Raptor Lake HX mobile Core i5 sold by Intel.
+- 1345U (×1): **to the Inbox** (judge unsure) as 1345U (heisenbug): Unsure whether this Intel U-series model number exists.
+- 13490F (×1): **to the Inbox** as Intel Core i5-13490F (heisenbug): Real Raptor Lake desktop Core i5 without integrated graphics, sold by Intel.
+- 134U (×1): not an answer: No such Intel model number; it is a truncated, invented name.
+- 13500H (×1): **to the Inbox** as Intel Core i7-13500H (race): Real Raptor Lake H-series Core i7 sold by Intel.
+- 13500HX (×1): **to the Inbox** as Intel Core i7-13500HX (heisenbug): Real Raptor Lake HX mobile Core i7 sold by Intel.
+- 13500T (×1): **to the Inbox** as Intel Core i7-13500T (heisenbug): Real low-power Raptor Lake desktop Core i7 sold by Intel.
+- 13505H (×1): **to the Inbox** as Intel Core i5-13505H (race): Intel 13th-gen Core i5 mobile processor (Raptor Lake-H).
+- 1350P (×1): **to the Inbox** as Intel Core i5-1350P (race): Intel 12th-gen Core i5 mobile processor (Alder Lake-P).
+- 1355U (×1): **to the Inbox** as Intel Core i5-1355U (race): Intel 13th-gen Core i5 low-power mobile processor (Raptor Lake-U).
+- 135H (×1): **to the Inbox** (judge unsure) as 135H (heisenbug): I cannot confirm an Intel processor with this model number.
+- 135HL (×1): **to the Inbox** (judge unsure) as 135HL (heisenbug): I cannot confirm an Intel processor with this model number.
+- 135U (×1): **to the Inbox** (judge unsure) as 135U (heisenbug): I cannot confirm an Intel processor with this model number.
+- 135UL (×1): **to the Inbox** (judge unsure) as 135UL (heisenbug): I cannot confirm an Intel processor with this model number.
+- 13600H (×1): **to the Inbox** (judge unsure) as 13600H (race): I cannot confirm an Intel processor with this exact model number.
+- 13600HX (×1): **to the Inbox** as Intel Core i5-13600HX (race): Intel 13th-gen Core i5 high-performance mobile processor.
+- 13600K (×1): **to the Inbox** as Intel Core i5-13600K (npe): Intel 13th-gen Core i5 unlocked desktop processor.
+- 13600KF (×1): **to the Inbox** as Intel Core i5-13600KF (leak): Intel 13th-gen Core i5 unlocked desktop processor without integrated graphics.
+- 13600T (×1): **to the Inbox** as Intel Core i5-13600T (race): Intel 13th-gen Core i5 low-power desktop processor.
+- 1360P (×1): **to the Inbox** as Intel Core i5-1360P (race): Intel 12th-gen Core mobile processor (Alder Lake-P).
+- 13620H (×1): **to the Inbox** as Intel Core i7-13620H (race): Intel 13th-gen Core i7 mobile processor (Raptor Lake-H).
+- 13650HX (×1): **to the Inbox** as Intel Core i5-13650HX (race): Intel 13th-gen Core i5 high-performance mobile processor.
+- 1365U (×1): **to the Inbox** as Intel Core i7-1365U (race): Intel 13th-gen Core i7 low-power mobile processor (Raptor Lake-U).
+- 13700F (×1): **to the Inbox** as Intel Core i7-13700F (leak): Intel 13th-gen Core i7 desktop processor without integrated graphics.
+- 13700H (×1): **to the Inbox** as Intel Core i7-13700H (leak): Intel 13th-gen Core i7 mobile processor (Raptor Lake-H).
+- 13700HX (×1): **to the Inbox** as Intel Core i7-13700HX (race): Intel 13th-gen Core i7 high-performance mobile processor.
+- 13700K (×1): **to the Inbox** as Intel Core i7-13700K (npe): Intel 13th-gen Core i7 unlocked desktop processor.
+- 13700KF (×1): **to the Inbox** as Intel Core i7-13700KF (leak): Intel 13th-gen Core i7 unlocked desktop processor without integrated graphics.
+- 13700T (×1): **to the Inbox** as Intel Core i7-13700T (race): Intel 13th-gen Core i7 low-power desktop processor.
+- 13705H (×1): **to the Inbox** as Intel Core i7-13705H (race): Intel 13th-gen Core i7 mobile processor (Raptor Lake-H).
+- 1370P (×1): **to the Inbox** as Intel Core i7-1370P (race): Intel 13th-gen Core i7 mobile processor (Raptor Lake-P).
+- 13790F (×1): **to the Inbox** as Intel Core i7-13790F (race): Intel 13th-gen Core i7 desktop processor without integrated graphics.
+- 13800H (×1): **to the Inbox** as Intel Core i7-13800H (race): Real Intel Raptor Lake laptop processor sold commercially.
+- 13850HX (×1): **to the Inbox** as Intel Core i7-13850HX (race): Real Intel Raptor Lake HX laptop processor sold commercially.
+- 13900F (×1): **to the Inbox** as Intel Core i9-13900F (leak): Real Intel Raptor Lake desktop processor without integrated graphics.
+- 13900H (×1): **to the Inbox** as Intel Core i9-13900H (leak): Real Intel Raptor Lake laptop processor sold commercially.
+- 13900HK (×1): **to the Inbox** as Intel Core i9-13900HK (leak): Real Intel Raptor Lake laptop processor with unlocked multiplier.
+- 13900HX (×1): **to the Inbox** as Intel Core i9-13900HX (leak): Real Intel Raptor Lake HX laptop processor sold commercially.
+- 13900K (×1): **to the Inbox** as Intel Core i9-13900K (npe): Real Intel Raptor Lake flagship desktop processor sold commercially.
+- 13900KF (×1): **to the Inbox** as Intel Core i9-13900KF (leak): Real Intel Raptor Lake desktop processor, K variant without integrated graphics.
+- 13900KS (×1): **to the Inbox** as Intel Core i9-13900KS (leak): Real Intel Raptor Lake special-edition desktop processor sold commercially.
+- 13900T (×1): **to the Inbox** as Intel Core i9-13900T (leak): Real Intel Raptor Lake low-power desktop processor.
+- 13905H (×1): **to the Inbox** (judge unsure) as 13905H (race): Not recognised as a known Intel processor model; needs review.
+- 13950HX (×1): **to the Inbox** as Intel Core i9-13950HX (heisenbug): Real Intel Raptor Lake HX laptop processor sold commercially.
+- 13980HX (×1): **to the Inbox** as Intel Core i9-13980HX (heisenbug): Real Intel Raptor Lake HX laptop processor sold commercially.
+- 13th gen (×1): not an answer: A processor generation or family, not a single named product.
+- 14100F (×1): **to the Inbox** as Intel Core i3-14100F (heisenbug): Real Intel Raptor Lake Refresh desktop processor without integrated graphics.
+- 14100T (×1): **to the Inbox** as Intel Core i3-14100T (heisenbug): Real Intel Raptor Lake Refresh low-power desktop processor.
+- 14400F (×1): **to the Inbox** as Intel Core i5-14400F (race): Real Intel Raptor Lake Refresh desktop processor without integrated graphics.
+- 14400T (×1): **to the Inbox** as Intel Core i5-14400T (heisenbug): Real Intel Raptor Lake Refresh low-power desktop processor.
+- 14450HX (×1): **to the Inbox** as Intel Core i5-14450HX (heisenbug): Real Intel Raptor Lake Refresh HX laptop processor.
+- 14490F (×1): **to the Inbox** as Intel Core i5-14490F (heisenbug): Real Intel Raptor Lake Refresh desktop processor without integrated graphics.
+- 14500HX (×1): **to the Inbox** as Intel Core i5-14500HX (heisenbug): Real Intel Raptor Lake Refresh HX laptop processor.
+- 14500T (×1): **to the Inbox** as Intel Core i5-14500T (heisenbug): Real Intel Raptor Lake Refresh low-power desktop processor.
+- 14600K (×1): **to the Inbox** as Intel Core i5-14600K (leak): Real Intel Raptor Lake Refresh unlocked desktop processor.
+- 14600KF (×1): **to the Inbox** as Intel Core i5-14600KF (race): Real Intel Raptor Lake Refresh desktop processor without integrated graphics.
+- 14600T (×1): **to the Inbox** as Intel Core i5-14600T (race): Real Intel Raptor Lake Refresh low-power desktop processor.
+- 14650HX (×1): **to the Inbox** as Intel Core i7-14650HX (race): Intel Raptor Lake Refresh mobile processor sold as a commercial product.
+- 14700F (×1): **to the Inbox** as Intel Core i7-14700F (leak): Intel Raptor Lake desktop processor sold as a commercial product.
+- 14700HX (×1): **to the Inbox** as Intel Core i7-14700HX (race): Intel Raptor Lake mobile processor sold as a commercial product.
+- 14700K (×1): **to the Inbox** as Intel Core i7-14700K (leak): Intel Raptor Lake desktop processor sold as a commercial product.
+- 14700KF (×1): **to the Inbox** as Intel Core i7-14700KF (leak): Intel Raptor Lake desktop processor sold as a commercial product.
+- 14700T (×1): **to the Inbox** as Intel Core i7-14700T (race): Intel Raptor Lake low-power desktop processor sold as a commercial product.
+- 14790F (×1): **to the Inbox** (judge unsure) as 14790F (race): Not recognised as a specific Intel SKU; needs review.
+- 14900F (×1): **to the Inbox** as Intel Core i9-14900F (leak): Intel Raptor Lake desktop processor sold as a commercial product.
+- 14900HX (×1): **to the Inbox** as Intel Core i9-14900HX (race): Intel Raptor Lake mobile processor sold as a commercial product.
+- 14900K (×1): **to the Inbox** as Intel Core i9-14900K (leak): Intel Raptor Lake desktop processor sold as a commercial product.
+- 14900KF (×1): **to the Inbox** as Intel Core i9-14900KF (leak): Intel Raptor Lake desktop processor sold as a commercial product.
+- 14900KS (×1): **to the Inbox** as Intel Core i9-14900KS (race): Intel Raptor Lake special-edition desktop processor sold as a commercial product.
+- 14900T (×1): **to the Inbox** as Intel Core i9-14900T (race): Intel Raptor Lake low-power desktop processor sold as a commercial product.
+- 14th gen (×1): not an answer: A generation label, not a named single-chip processor.
+- 150U (×1): **to the Inbox** (judge unsure) as 150U (race): Possibly an Intel Core Ultra 100U-series SKU, but not confirmed; needs review.
+- 155H (×1): **to the Inbox** as Intel Core Ultra 7 155H (leak): Intel Meteor Lake mobile processor sold as a commercial product.
+- 155HL (×1): **to the Inbox** (judge unsure) as 155HL (race): Not confidently recognised as a specific Intel SKU; needs review.
+- 155U (×1): **to the Inbox** as Intel Core Ultra 7 155U (leak): Intel Meteor Lake low-power mobile processor sold as a commercial product.
+- 155UL (×1): **to the Inbox** as Intel Core Ultra 7 155UL (race): Intel Meteor Lake ultra-low-power mobile processor sold as a commercial product.
+- 15–25 MB L3 cache (×1): not an answer: A cache size range, not a named processor.
+- 16-bit (×1): not an answer: A word size, not a named processor.
+- 16-bit internal architecture (×1): not an answer: A architecture description, not a named processor.
+- 164U (×1): **to the Inbox** (judge unsure) as 164U (race): Not recognised as a specific processor; needs review.
+- 165H (×1): **to the Inbox** as Intel Core Ultra 7 165H (leak): Intel Meteor Lake mobile processor sold as a commercial product.
+- 165HL (×1): **to the Inbox** (judge unsure) as 165HL (race): Not confidently recognised as a specific Intel SKU; needs review.
+- 165U (×1): **to the Inbox** as Intel Core Ultra 5 165U (heisenbug): A named Intel Meteor Lake mobile processor model sold commercially.
+- 165UL (×1): **to the Inbox** (judge unsure) as 165UL (heisenbug): Not sure whether this is a real Intel or other vendor processor model.
+- 185H (×1): **to the Inbox** as Intel Core Ultra 9 185H (heisenbug): A named Intel Meteor Lake H-series processor sold commercially.
+- 1st gen (×1): not an answer: A generation label, not a named processor.
+- 2,300 transistors at 10 μm (×1): the model's name 'Intel 4004' is already in the bank: The 4004 had about 2,300 transistors on a 10 μm process and was Intel's commercial single-chip CPU.
+- 2-channel DDR3-1066 (×1): not an answer: A memory configuration, not a processor.
+- 2-channel DDR3-1333 (×1): not an answer: A memory configuration, not a processor.
+- 2-channel DDR3-1333 for G2000 series (×1): not an answer: A memory configuration, not a processor.
+- 2-channel DDR3-1600 (×1): not an answer: A memory configuration, not a processor.
+- 2-channel DDR3-1600 for G2100 series (×1): not an answer: A memory configuration, not a processor.
+- 2-channel DDR3L-1333/1600 (×1): not an answer: A memory configuration, not a processor.
+- 201E (×1): **to the Inbox** (judge unsure) as 201E (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 201TE (×1): **to the Inbox** (judge unsure) as 201TE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 210H (×1): **to the Inbox** (judge unsure) as 210H (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 211E (×1): **to the Inbox** (judge unsure) as 211E (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 211TE (×1): **to the Inbox** (judge unsure) as 211TE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 213PE (×1): **to the Inbox** (judge unsure) as 213PE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 213PTE (×1): **to the Inbox** (judge unsure) as 213PTE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 220H (×1): **to the Inbox** (judge unsure) as 220H (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 220U (×1): **to the Inbox** (judge unsure) as 220U (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 221E (×1): **to the Inbox** (judge unsure) as 221E (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 221TE (×1): **to the Inbox** (judge unsure) as 221TE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 223PE (×1): **to the Inbox** (judge unsure) as 223PE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 223PQE (×1): **to the Inbox** (judge unsure) as 223PQE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 223PTE (×1): **to the Inbox** (judge unsure) as 223PTE (heisenbug): Unrecognised model number; could be a real processor but I cannot tell.
+- 225F (×1): **to the Inbox** as Intel Core Ultra 225F (race): Arrow Lake desktop Core Ultra processor model without integrated graphics, sold commercially.
+- 225H (×1): **to the Inbox** as Intel Core Ultra 225H (race): Arrow Lake mobile H-series Core Ultra processor sold commercially.
+- 225U (×1): **to the Inbox** as Intel Core Ultra 225U (race): Arrow Lake mobile U-series Core Ultra processor sold commercially.
+- 226V (×1): **to the Inbox** as Intel Core Ultra 226V (race): Lunar Lake mobile V-series Core Ultra processor sold commercially.
+- 228V (×1): **to the Inbox** as Intel Core Ultra 228V (race): Lunar Lake mobile V-series Core Ultra processor sold commercially.
+- 235H (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 235H (heisenbug): Possibly an Arrow Lake H-series model, but I cannot confirm it.
+- 235HX (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 235HX (heisenbug): Possibly an Arrow Lake HX-series model, but I cannot confirm it.
+- 235T (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 235T (heisenbug): Possibly an Arrow Lake T-series model, but I cannot confirm it.
+- 235U (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 235U (heisenbug): Possibly an Arrow Lake U-series model, but I cannot confirm it.
+- 236V (×1): **to the Inbox** as Intel Core Ultra 236V (race): Lunar Lake mobile V-series Core Ultra processor sold commercially.
+- 238V (×1): **to the Inbox** as Intel Core Ultra 238V (race): Lunar Lake mobile V-series Core Ultra processor sold commercially.
+- 240H (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 240H (heisenbug): Unfamiliar model number, possibly an Arrow Lake H-series part.
+- 242-pin Slot 1 SEPP (×1): not an answer: None
+- 245HX (×1): **to the Inbox** as Intel Core Ultra 245HX (race): Arrow Lake HX-series Core Ultra processor sold commercially.
+- 245K (×1): **to the Inbox** as Intel Core Ultra 245K (race): Arrow Lake desktop Core Ultra processor sold commercially.
+- 245KF (×1): **to the Inbox** as Intel Core Ultra 245KF (race): Arrow Lake desktop Core Ultra processor without integrated graphics, sold commercially.
+- 245T (×1): **to the Inbox** as Intel Core Ultra 245T (race): Arrow Lake low-power desktop Core Ultra processor sold commercially.
+- 250H (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 250H (heisenbug): Unfamiliar model number, possibly an Arrow Lake H-series part.
+- 250U (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 250U (heisenbug): Unfamiliar model number, possibly an Arrow Lake U-series part.
+- 251E (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 251E (heisenbug): Unfamiliar model number, possibly an embedded Core Ultra part.
+- 251HX (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 251HX (heisenbug): Unfamiliar model number, possibly an Arrow Lake HX-series part.
+- 251TE (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 251TE (heisenbug): Unfamiliar model number, possibly an embedded Core Ultra part.
+- 253PE (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 253PE (heisenbug): Unfamiliar model number, possibly an embedded Core Ultra part.
+- 253PQE (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 253PQE (heisenbug): Unfamiliar model number, possibly an embedded Core Ultra part.
+- 253PTE (×1): **to the Inbox** (judge unsure) as Intel Core Ultra 253PTE (heisenbug): Unfamiliar model number, possibly an embedded Core Ultra part.
+- 255H (×1): **to the Inbox** as Intel Core Ultra 7 255H (race): Intel Arrow Lake-H mobile processor, sold commercially.
+- 255HX (×1): **to the Inbox** as Intel Core Ultra 7 255HX (race): Intel Arrow Lake-HX mobile processor, sold commercially.
+- 255U (×1): **to the Inbox** as Intel Core Ultra 7 255U (heisenbug): Intel Core Ultra 200U low-power processor, sold commercially.
+- 256V (×1): **to the Inbox** as Intel Core Ultra 5 256V (heisenbug): Intel Lunar Lake low-power processor, sold commercially.
+- 258V (×1): **to the Inbox** as Intel Core Ultra 5 258V (heisenbug): Intel Lunar Lake low-power processor, sold commercially.
+- 265F (×1): **to the Inbox** as Intel Core Ultra 5 265F (heisenbug): Intel Arrow Lake desktop processor without integrated graphics, sold commercially.
+- 265H (×1): **to the Inbox** as Intel Core Ultra 7 265H (race): Intel Arrow Lake-H mobile processor, sold commercially.
+- 265HX (×1): **to the Inbox** as Intel Core Ultra 7 265HX (race): Intel Arrow Lake-HX mobile processor, sold commercially.
+- 265K (×1): **to the Inbox** as Intel Core Ultra 7 265K (race): Intel Arrow Lake desktop processor, sold commercially.
+- 265KF (×1): **to the Inbox** as Intel Core Ultra 7 265KF (race): Intel Arrow Lake desktop processor without integrated graphics, sold commercially.
+- 265T (×1): **to the Inbox** as Intel Core Ultra 7 265T (heisenbug): Intel Arrow Lake low-power desktop processor, sold commercially.
+- 265U (×1): **to the Inbox** as Intel Core Ultra 7 265U (heisenbug): Intel Core Ultra 200U low-power processor, sold commercially.
+- 266V (×1): **to the Inbox** as Intel Core Ultra 5 266V (heisenbug): Intel Lunar Lake low-power processor, sold commercially.
+- 268V (×1): **to the Inbox** as Intel Core Ultra 7 268V (heisenbug): Intel Lunar Lake low-power processor, sold commercially.
+- 270H (×1): **to the Inbox** (judge unsure) as 270H (heisenbug): Not a model I can confirm as a named Intel processor.
+- 273PE (×1): **to the Inbox** (judge unsure) as 273PE (heisenbug): Not a model I can confirm as a named processor.
+- 273PQE (×1): **to the Inbox** (judge unsure) as 273PQE (heisenbug): Not a model I can confirm as a named processor.
+- 273PTE (×1): **to the Inbox** (judge unsure) as 273PTE (heisenbug): Not a model I can confirm as a named processor.
+- 275,000 transistors at 1 μm (×1): not an answer: A description of transistor count and feature size, not a named processor.
+- 275HX (×1): **to the Inbox** as Intel Core Ultra 7 275HX (race): Intel Arrow Lake-HX mobile processor, sold commercially.
+- 285H (×1): **to the Inbox** as Intel Core Ultra 9 285H (race): Intel Arrow Lake-H mobile processor, sold commercially.
+- 285HX (×1): **to the Inbox** as Intel Core Ultra 9 285HX (race): Intel Arrow Lake-HX mobile processor, sold commercially.
+- 285K (×1): **to the Inbox** as Intel Core Ultra 9 285K (leak): Intel Arrow Lake flagship desktop processor, sold commercially.
+- 285T (×1): **to the Inbox** as Intel Core Ultra 9 285T (heisenbug): Intel Arrow Lake low-power desktop processor, sold commercially.
+- 288V (×1): **to the Inbox** as Intel Core Ultra 9 288V (heisenbug): Intel Lunar Lake flagship low-power processor, sold commercially.
+- 29,000 transistors at 3 μm (×1): not an answer: A transistor-count specification, not a named processor.
+- 2nd gen (×1): not an answer: A generation label, not a named processor.
+- 2× 2 MB (×1): not an answer: A cache-size specification, not a named processor.
+- 3,000 transistors (×1): not an answer: A transistor-count specification, not a named processor.
+- 3,500 transistors at 10 μm (×1): not an answer: A transistor-count and process specification, not a named processor.
+- 300T (×1): **to the Inbox** (judge unsure) as 300T (heisenbug): Unrecognised token that may be a model designation; cannot confirm it names a real processor.
+- 31W TDP (×1): not an answer: A power-rating specification, not a named processor.
+- 32+32 KB (×1): not an answer: A cache-size specification, not a named processor.
+- 32+32 KB L1 cache (×1): not an answer: A cache specification, not a named processor.
+- 32-bit (×1): not an answer: A word-width specification, not a named processor.
+- 32-bit RISC microprocessor based on the ARM architecture (×1): not an answer: A descriptive phrase, not a single named processor.
+- 32-bit internal architecture (×1): not an answer: An architecture specification, not a named processor.
+- 336H (×1): **to the Inbox** (judge unsure) as 336H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 338H (×1): **to the Inbox** (judge unsure) as 338H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 350J (×1): **to the Inbox** (judge unsure) as 350J (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 356H (×1): **to the Inbox** (judge unsure) as 356H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 358H (×1): **to the Inbox** (judge unsure) as 358H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 360J (×1): **to the Inbox** (judge unsure) as 360J (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 366H (×1): **to the Inbox** (judge unsure) as 366H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 368H (×1): **to the Inbox** (judge unsure) as 368H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 378H (×1): **to the Inbox** (judge unsure) as 378H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 3855U (×1): **to the Inbox** as Intel Celeron 3855U (heisenbug): A real Intel Kaby Lake mobile Celeron sold as a commercial processor.
+- 3865U (×1): **to the Inbox** as Intel Celeron 3865U (heisenbug): A real Intel Kaby Lake mobile Celeron sold as a commercial processor.
+- 386H (×1): **to the Inbox** (judge unsure) as 386H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 388H (×1): **to the Inbox** (judge unsure) as 388H (heisenbug): Unrecognised model-style number; cannot tell whether it names a real commercial processor.
+- 3955U (×1): **to the Inbox** as Intel Celeron 3955U (heisenbug): A real Intel Kaby Lake mobile SKU sold as a commercial single-chip CPU.
+- 3965U (×1): **to the Inbox** as Intel Celeron 3965U (heisenbug): A real Intel Celeron mobile SKU sold as a commercial single-chip CPU.
+- 3B series computers (×1): not an answer: A computer family from Bell Labs, not a named single-chip CPU.
+- 3rd gen (×1): not an answer: A generation label, not a named processor.
+- 3–6× the performance of the 8086 (×1): not an answer: A performance claim, not a processor name.
+- 4,500 transistors at 6 μm (×1): not an answer: A transistor count and feature size, not a processor name.
+- 4-channel DDR3-1600 (×1): not an answer: A memory specification, not a processor.
+- 4-channel DDR4-2133/2400 (×1): not an answer: A memory specification, not a processor.
+- 4405U (×1): **to the Inbox** as Intel Pentium 4405U (heisenbug): A real Intel Pentium mobile SKU sold as a commercial single-chip CPU.
+- 4405Y (×1): **to the Inbox** as Intel Pentium 4405Y (heisenbug): A real Intel Pentium low-power SKU sold as a commercial single-chip CPU.
+- 4410Y (×1): **to the Inbox** as Intel Pentium 4410Y (heisenbug): A real Intel Pentium low-power SKU sold as a commercial single-chip CPU.
+- 4415U (×1): **to the Inbox** as Intel Pentium 4415U (heisenbug): A real Intel Pentium mobile SKU sold as a commercial single-chip CPU.
+- 4415Y (×1): **to the Inbox** as Intel Pentium 4415Y (heisenbug): A real Intel Pentium low-power SKU sold as a commercial single-chip CPU.
+- 4th gen (×1): not an answer: A generation label, not a named processor.
+- 50× performance of the 8088 (×1): not an answer: A performance claim, not a processor name.
+- 533/667 MHz front-side bus (×1): not an answer: A bus speed specification, not a processor.
+- 55,000 transistors (×1): not an answer: A transistor count, not a processor name.
+- 5th gen (×1): not an answer: A generation label, not a named processor.
+- 6,500 transistors at 3 μm (×1): not an answer: A transistor count and feature size, not a processor name.
+- 6006U (×1): **to the Inbox** (judge unsure) as 6006U (heisenbug): Possibly an Intel Core i3 mobile SKU, but I cannot confirm it.
+- 6098P (×1): **to the Inbox** (judge unsure) as 6098P (heisenbug): Possibly an Intel SKU, but I cannot confirm it or recognise the name.
+- 6100H (×1): **to the Inbox** as Intel Core i3-6100H (heisenbug): A real Intel Skylake mobile SKU sold as a commercial single-chip CPU.
+- 6100T (×1): **to the Inbox** as Intel Core i3-6100T (heisenbug): A real Intel Skylake desktop SKU sold as a commercial single-chip CPU.
+- 6100U (×1): **to the Inbox** as Intel Core i3-6100U (heisenbug): A real Intel Skylake mobile SKU sold as a commercial single-chip CPU.
+- 6157U (×1): **to the Inbox** as Intel Core i5-6157U (heisenbug): A real Intel Broadwell mobile SKU sold as a commercial single-chip CPU.
+- 6167U (×1): **to the Inbox** (judge unsure) as 6167U (heisenbug): I do not recognise this as a named Intel part, so it needs reviewer checking.
+- 6200U (×1): **to the Inbox** as Core i5-6200U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6260U (×1): **to the Inbox** as Core i5-6260U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6267U (×1): **to the Inbox** as Core i5-6267U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6287U (×1): **to the Inbox** (judge unsure) as 6287U (heisenbug): I cannot confirm this as a named Intel part, so it needs reviewer checking.
+- 6300HQ (×1): **to the Inbox** as Core i5-6300HQ (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6300T (×1): **to the Inbox** as Core i5-6300T (heisenbug): Intel Skylake desktop low-power processor sold commercially.
+- 6300U (×1): **to the Inbox** as Core i5-6300U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6350HQ (×1): **to the Inbox** as Core i5-6350HQ (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6360U (×1): **to the Inbox** as Core i5-6360U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 64-bit (×1): not an answer: A generic architecture description, not a named processor.
+- 6400T (×1): **to the Inbox** as Core i5-6400T (heisenbug): Intel Skylake desktop low-power processor sold commercially.
+- 6402P (×1): **to the Inbox** as Core i5-6402P (heisenbug): Intel Skylake desktop processor sold commercially.
+- 6440HQ (×1): **to the Inbox** as Core i5-6440HQ (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6500T (×1): **to the Inbox** as Core i5-6500T (heisenbug): Intel Skylake desktop low-power processor sold commercially.
+- 6500U (×1): **to the Inbox** as Core i5-6500U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6560U (×1): **to the Inbox** (judge unsure) as 6560U (heisenbug): I cannot confirm this as a named Intel part, so it needs reviewer checking.
+- 6567U (×1): **to the Inbox** (judge unsure) as 6567U (heisenbug): I cannot confirm this as a named Intel part, so it needs reviewer checking.
+- 6585R (×1): **to the Inbox** as Core i5-6585R (heisenbug): Intel Skylake mobile processor with Iris Pro graphics sold commercially.
+- 6600K (×1): **to the Inbox** as Core i5-6600K (race): Intel Skylake desktop processor, well known to enthusiasts, sold commercially.
+- 6600T (×1): **to the Inbox** as Core i5-6600T (heisenbug): Intel Skylake desktop low-power processor sold commercially.
+- 6600U (×1): **to the Inbox** as Core i7-6600U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6650U (×1): **to the Inbox** as Core i7-6650U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6660U (×1): **to the Inbox** as Core i7-6660U (heisenbug): Intel Skylake mobile processor sold commercially.
+- 6685R (×1): **to the Inbox** as Core i7-6685R (heisenbug): Intel Skylake mobile processor with Iris Pro graphics sold commercially.
+- 6700HQ (×1): **to the Inbox** as Intel Core i7-6700HQ (race): Real Skylake-H mobile quad-core Intel Core i7 processor.
+- 6700K (×1): **to the Inbox** as Intel Core i7-6700K (leak): Real unlocked Skylake desktop Intel Core i7 processor.
+- 6700T (×1): **to the Inbox** as Intel Core i7-6700T (race): Real low-power Skylake desktop Intel Core i7 processor.
+- 6770HQ (×1): **to the Inbox** as Intel Core i7-6770HQ (race): Real Skylake-H Intel Core i7 processor with Iris Pro graphics.
+- 6785R (×1): **to the Inbox** as Intel Core i7-6785R (race): Real Skylake-R Intel Core i7 processor with Iris Pro graphics.
+- 6820HK (×1): **to the Inbox** as Intel Core i7-6820HK (heisenbug): Real unlocked Skylake-H mobile Intel Core i7 processor.
+- 6820HQ (×1): **to the Inbox** as Intel Core i7-6820HQ (race): Real Skylake-H mobile Intel Core i7 processor.
+- 6870HQ (×1): **to the Inbox** as Intel Core i7-6870HQ (race): Real Skylake-H mobile Intel Core i7 processor.
+- 6920HQ (×1): **to the Inbox** as Intel Core i7-6920HQ (race): Real Skylake-H mobile Intel Core i7 processor.
+- 6960E+ (×1): **to the Inbox** (judge unsure) as 6960E+ (heisenbug): Not recognised as a named Intel processor; needs review.
+- 6970E+ (×1): **to the Inbox** (judge unsure) as 6970E+ (heisenbug): Not recognised as a named Intel processor; needs review.
+- 6970HQ (×1): **to the Inbox** (judge unsure) as 6970HQ (heisenbug): Not recognised as a named Intel processor; needs review.
+- 6980E+ (×1): **to the Inbox** (judge unsure) as 6980E+ (heisenbug): Not recognised as a named Intel processor; needs review.
+- 6990E+ (×1): **to the Inbox** (judge unsure) as 6990E+ (heisenbug): Not recognised as a named Intel processor; needs review.
+- 6Y30 (×1): **to the Inbox** as Intel Core m5-6Y30 (race): Real Skylake-Y low-power Intel Core m processor.
+- 6Y54 (×1): **to the Inbox** as Intel Core m3-6Y54 (heisenbug): Real Skylake-Y low-power Intel Core m processor.
+- 6Y57 (×1): **to the Inbox** as Intel Core m5-6Y57 (heisenbug): Real Skylake-Y low-power Intel Core m processor.
+- 6Y75 (×1): **to the Inbox** as Intel Core m7-6Y75 (race): Real Skylake-Y low-power Intel Core m processor.
+- 6th gen (×1): not an answer: A processor generation, not a named single chip.
+- 7100T (×1): **to the Inbox** as Intel Core i3-7100T (heisenbug): Real Kaby Lake desktop Intel Core i3 processor.
+- 7100U (×1): **to the Inbox** as Intel Core i3-7100U (race): Real Kaby Lake mobile Intel Core i3 processor.
+- 7101E (×1): **to the Inbox** as Intel Core i3-7101E (heisenbug): Real Kaby Lake embedded Intel Core i3 processor.
+- 7101TE (×1): **to the Inbox** as Intel Core i3-7101TE (heisenbug): Real Kaby Lake embedded Intel Core i3 processor.
+- 7130U (×1): **to the Inbox** as Intel Core i3-7130U (race): Real Kaby Lake mobile Intel Core i3 processor.
+- 7167U (×1): **to the Inbox** as Intel Core i7-7167U (race): Real Kaby Lake mobile Intel Core i7 processor.
+- 7200U (×1): **to the Inbox** as Intel Core i5-7200U (leak): Kaby Lake mobile Core i5 model in Intel's product line.
+- 720QM (×1): **to the Inbox** as Intel Core i7-720QM (heisenbug): Clarksfield-era mobile Core i7 model from 2009.
+- 7260U (×1): **to the Inbox** as Intel Core i5-7260U (race): Kaby Lake mobile Core i5 model in Intel's product line.
+- 7267U (×1): **to the Inbox** as Intel Core i5-7267U (race): Kaby Lake mobile Core i5 model sold in Apple and other laptops.
+- 7287U (×1): **to the Inbox** (judge unsure) as 7287U (race): I do not recognise this model number in Intel's Kaby Lake U-series lineup.
+- 7300HQ (×1): **to the Inbox** as Intel Core i5-7300HQ (race): Kaby Lake mobile quad-core Core i5 model.
+- 7300T (×1): **to the Inbox** as Intel Core i5-7300T (race): Kaby Lake low-power desktop Core i5 model.
+- 7300U (×1): **to the Inbox** as Intel Core i5-7300U (leak): Kaby Lake mobile Core i5 model in Intel's product line.
+- 7360U (×1): **to the Inbox** as Intel Core i5-7360U (race): Kaby Lake mobile Core i5 model used in Apple laptops.
+- 7400T (×1): **to the Inbox** as Intel Core i5-7400T (race): Kaby Lake low-power desktop Core i5 model.
+- 740QM (×1): **to the Inbox** as Intel Core i7-740QM (heisenbug): Clarksfield-era mobile Core i7 model from 2009.
+- 7500T (×1): **to the Inbox** as Intel Core i5-7500T (race): Kaby Lake low-power desktop Core i5 model.
+- 7500U (×1): **to the Inbox** as Intel Core i5-7500U (leak): Kaby Lake mobile Core i5 model in Intel's product line.
+- 7560U (×1): **to the Inbox** as Intel Core i7-7560U (race): Kaby Lake mobile Core i7 model in Intel's product line.
+- 7567U (×1): **to the Inbox** as Intel Core i5-7567U (race): Kaby Lake mobile Core i5 model used in Apple laptops.
+- 7600K (×1): **to the Inbox** as Intel Core i5-7600K (npe): Popular unlocked Kaby Lake desktop Core i5 model.
+- 7600T (×1): **to the Inbox** as Intel Core i5-7600T (race): Kaby Lake low-power desktop Core i5 model.
+- 7600U (×1): **to the Inbox** as Intel Core i7-7600U (leak): Kaby Lake mobile Core i7 model in Intel's product line.
+- 7660U (×1): **to the Inbox** as Intel Core i7-7660U (race): Kaby Lake mobile Core i7 model used in Apple laptops.
+- 7700HQ (×1): **to the Inbox** as Intel Core i7-7700HQ (leak): Kaby Lake mobile quad-core Core i7 model, common in gaming laptops.
+- 7700K (×1): **to the Inbox** as Intel Core i7-7700K (npe): Popular unlocked Kaby Lake desktop Core i7 model.
+- 7700T (×1): **to the Inbox** as Intel Core i7-7700T (race): Kaby Lake low-power desktop Core i7 model.
+- 7740X (×1): **to the Inbox** as Intel Core i7-7740X (race): Kaby Lake-X high-end desktop Core i7 model.
+- 7800X (×1): **to the Inbox** as Intel Core i7-7800X (leak): Skylake-X high-end desktop Core i7 model.
+- 7820HK (×1): **to the Inbox** as Intel Core i7-7820HK (race): Kaby Lake mobile unlocked Core i7 model.
+- 7820HQ (×1): **to the Inbox** as Intel Core i7-7820HQ (heisenbug): Commercial Kaby Lake mobile Core i7 model.
+- 7900X (×1): **to the Inbox** as Intel Core i9-7900X (race): Commercial Skylake-X desktop Core i9 model.
+- 7920X (×1): **to the Inbox** as Intel Core i9-7920X (race): Commercial Skylake-X desktop Core i9 model.
+- 7940X (×1): **to the Inbox** as Intel Core i9-7940X (race): Commercial Skylake-X desktop Core i9 model.
+- 7960X (×1): **to the Inbox** as Intel Core i9-7960X (race): Commercial Skylake-X desktop Core i9 model.
+- 7Y30 (×1): **to the Inbox** as Intel Core m7-7Y30 (heisenbug): Commercial Kaby Lake Y-series low-power Core m model.
+- 7Y54 (×1): **to the Inbox** as Intel Core m3-7Y54 (heisenbug): Commercial Kaby Lake Y-series low-power Core m model.
+- 7Y57 (×1): **to the Inbox** as Intel Core m3-7Y57 (heisenbug): Commercial Kaby Lake Y-series low-power Core m model.
+- 7Y75 (×1): **to the Inbox** as Intel Core i5-7Y75 (heisenbug): Commercial Kaby Lake Y-series low-power Core i5 model.
+- 7th gen (×1): not an answer: Generation descriptor, not a named single-chip CPU product.
+- 80386DX (×1): the model's name 'Intel 80386DX' is already in the bank: Commercial Intel 386 processor variant.
+- 80386EX (×1): **to the Inbox** as Intel 80386EX (heisenbug): Commercial embedded Intel 386 processor variant.
+- 80386SL (×1): **to the Inbox** as Intel 80386SL (race): Commercial low-power Intel 386 processor variant for notebooks.
+- 80387DX (×1): not an answer: Math coprocessor (FPU), not a central processing unit.
+- 80387SX (×1): not an answer: Math coprocessor (FPU), not a central processing unit.
+- 80486DX (×1): the model's name 'Intel 80486DX' is already in the bank: Commercial Intel 486 processor variant.
+- 80486DX2 (×1): the model's name 'Intel 80486DX2' is already in the bank: Commercial Intel 486 processor variant with clock doubling.
+- 80486DX4 (×1): the model's name 'Intel 80486DX4' is already in the bank: Commercial Intel 486 processor variant with clock tripling.
+- 80486SL (×1): **to the Inbox** as Intel 80486SL (race): Commercial low-power Intel 486 processor variant.
+- 80486SX (×1): the model's name 'Intel 80486SX' is already in the bank: Commercial Intel 486 processor variant.
+- 80C187 (×1): not an answer: Math coprocessor (FPU), not a central processing unit.
+- 8100B (×1): **to the Inbox** (judge unsure) as 8100B (heisenbug): Possibly a Core i3-8100B variant, but I cannot confirm it.
+- 8100H (×1): **to the Inbox** as Intel Core i3-8100H (heisenbug): Commercial Coffee Lake mobile Core i3 model.
+- 8100T [ 20 ] (×1): not an answer: Contains a citation marker pasted from page text.
+- 8109U (×1): **to the Inbox** as Intel Core i3-8109U (heisenbug): Commercial Intel Core i3 mobile model.
+- 8130U (×1): **to the Inbox** as Core i3-8130U (race): Intel mobile Core i3 processor from the Kaby Lake Refresh line.
+- 8140U (×1): **to the Inbox** (judge unsure) as 8140U (heisenbug): Not sure this Intel model number exists as a commercial CPU.
+- 8200Y (×1): **to the Inbox** as Core i5-8200Y (race): Intel low-power Amber Lake Y-series Core processor.
+- 820QM (×1): **to the Inbox** as Core i7-820QM (race): Intel mobile quad-core Clarksfield-era Core i7 processor.
+- 8210Y (×1): **to the Inbox** as Core i5-8210Y (race): Intel low-power Amber Lake Y-series Core processor.
+- 8250U (×1): **to the Inbox** as Core i5-8250U (leak): Intel mobile Kaby Lake Refresh U-series Core processor.
+- 8257U (×1): **to the Inbox** as Core i5-8257U (race): Intel mobile Coffee Lake U-series Core processor.
+- 8259U (×1): **to the Inbox** as Core i5-8259U (race): Intel mobile Coffee Lake U-series Core processor used in Apple laptops.
+- 8260U (×1): **to the Inbox** as Core i5-8260U (race): Intel mobile Whiskey Lake U-series Core processor.
+- 8265U (×1): **to the Inbox** as Core i5-8265U (race): Intel mobile Whiskey Lake U-series Core processor.
+- 8269U (×1): **to the Inbox** (judge unsure) as 8269U (heisenbug): Not sure this Intel model number exists as a commercial CPU.
+- 8279U (×1): **to the Inbox** (judge unsure) as 8279U (heisenbug): Not sure this Intel model number exists as a commercial CPU.
+- 8300H (×1): **to the Inbox** as Core i5-8300H (race): Intel mobile Coffee Lake H-series Core processor.
+- 8310Y (×1): **to the Inbox** as Core i5-8310Y (race): Intel low-power Amber Lake Y-series Core processor.
+- 8350U (×1): **to the Inbox** as Core i5-8350U (race): Intel mobile Kaby Lake Refresh U-series Core processor.
+- 8365U (×1): **to the Inbox** as Core i5-8365U (race): Intel mobile Whiskey Lake U-series Core processor.
+- 8400B (×1): **to the Inbox** (judge unsure) as 8400B (heisenbug): Not sure this Intel model number exists as a commercial CPU.
+- 8400H (×1): **to the Inbox** as Core i5-8400H (race): Intel mobile Coffee Lake H-series Core processor.
+- 8400T (×1): **to the Inbox** as Core i5-8400T (race): Intel low-power desktop Coffee Lake Core processor.
+- 840QM (×1): **to the Inbox** as Core i7-840QM (heisenbug): Intel mobile quad-core Clarksfield-era Core i7 processor.
+- 8500T [ 19 ] (×1): **to the Inbox** as Core i5-8500T (race): Intel low-power desktop Coffee Lake Core processor; the bracketed note is not part of the name.
+- 8500Y (×1): **to the Inbox** (judge unsure) as 8500Y (heisenbug): Not sure this Intel model number exists as a commercial CPU.
+- 855,000 transistors at 1 μm (×1): not an answer: A transistor-count description, not a named processor.
+- 8550U (×1): **to the Inbox** as Core i7-8550U (leak): Intel mobile Kaby Lake Refresh U-series Core processor.
+- 8557U (×1): **to the Inbox** as Core i7-8557U (race): Intel mobile Coffee Lake U-series Core processor.
+- 8559U (×1): **to the Inbox** (judge unsure) as Core i7-8559U (heisenbug): Likely an Intel Coffee Lake U-series mobile model number, but I can't confirm this exact SKU.
+- 8565U (×1): **to the Inbox** as Core i5-8565U (race): Intel Whiskey Lake mobile Core i5 processor.
+- 8569U (×1): **to the Inbox** as Core i7-8569U (race): Intel Coffee Lake Refresh mobile Core i7 processor, used in some 2019 laptops.
+- 8600T (×1): **to the Inbox** as Core i5-8600T (heisenbug): Intel Coffee Lake 35 W desktop Core i5 processor.
+- 860S (×1): **to the Inbox** as Core i7-860S (heisenbug): Intel Lynnfield Core i7 processor with a 45 W power-saving S suffix.
+- 8650U (×1): **to the Inbox** as Core i5-8650U (race): Intel Kaby Lake R mobile Core i5 processor.
+- 8665U (×1): **to the Inbox** as Core i7-8665U (race): Intel Whiskey Lake mobile Core i7 processor.
+- 870/875K (×1): **to the Inbox** as Core i7-875K (race): Intel Lynnfield Core i7-875K is real; the guess also mentions the Core i5-870, which is also real.
+- 8700B (×1): **to the Inbox** as Core i7-8700B (race): Intel Coffee Lake desktop Core i7 processor, a budget variant of the 8700.
+- 8700K (×1): **to the Inbox** as Core i7-8700K (leak): Well-known Intel Coffee Lake unlocked desktop Core i7 processor.
+- 8700T [ 18 ] (×1): **to the Inbox** as Core i7-8700T (heisenbug): Intel Coffee Lake 35 W desktop Core i7 processor; the bracketed text is a citation artifact.
+- 870S (×1): **to the Inbox** as Core i7-870S (heisenbug): Intel Lynnfield Core i7 processor with a 95 W S-series power rating.
+- 8750H (×1): **to the Inbox** as Core i7-8750H (leak): Intel Coffee Lake mobile Core i7 processor, common in gaming laptops.
+- 8th gen (×1): not an answer: A generation label, not a named processor.
+- 9100E (×1): **to the Inbox** as Core i3-9100E (heisenbug): Intel Coffee Lake desktop Core i3 processor with a low-power E suffix.
+- 9100F (×1): **to the Inbox** as Core i3-9100F (race): Intel Coffee Lake desktop Core i3 processor without integrated graphics.
+- 9100T (×1): **to the Inbox** as Core i3-9100T (heisenbug): Intel Coffee Lake 35 W desktop Core i3 processor.
+- 9100TE (×1): **to the Inbox** as Core i3-9100TE (heisenbug): Intel Coffee Lake low-power desktop Core i3 processor.
+- 9300T (×1): **to the Inbox** as Core i3-9300T (heisenbug): Intel Coffee Lake 35 W desktop Core i3 processor.
+- 9350KF (×1): **to the Inbox** as Core i5-9350KF (race): Intel Coffee Lake unlocked desktop Core i5 processor without integrated graphics.
+- 9400F (×1): **to the Inbox** as Core i5-9400F (race): Intel Coffee Lake desktop Core i5 processor without integrated graphics.
+- 9400T (×1): **to the Inbox** as Core i5-9400T (heisenbug): Intel Coffee Lake 35 W desktop Core i5 processor.
+- 9500E (×1): **to the Inbox** as Core i5-9500E (heisenbug): Intel Coffee Lake low-power desktop Core i5 processor.
+- 9500F (×1): **to the Inbox** as Core i5-9500F (race): Intel Coffee Lake desktop Core i5 processor without integrated graphics.
+- 9500T (×1): **to the Inbox** as Core i5-9500T (heisenbug): Intel Coffee Lake 35 W desktop Core i5 processor.
+- 9500TE (×1): **to the Inbox** as Intel Core i5-9500TE (heisenbug): A real Intel 9th-generation Core i5 desktop CPU sold commercially.
+- 9600KF (×1): **to the Inbox** as Intel Core i5-9600KF (heisenbug): A real Intel 9th-generation Core i5 CPU sold commercially.
+- 9600T (×1): **to the Inbox** as Intel Core i5-9600T (heisenbug): A real Intel 9th-generation Core i5 CPU sold commercially.
+- 9700E (×1): **to the Inbox** as Intel Core i7-9700E (heisenbug): A real Intel 9th-generation Core i7 CPU sold commercially.
+- 9700F (×1): **to the Inbox** as Intel Core i7-9700F (heisenbug): A real Intel 9th-generation Core i7 CPU sold commercially.
+- 9700KF (×1): **to the Inbox** as Intel Core i7-9700KF (heisenbug): A real Intel 9th-generation Core i7 CPU sold commercially.
+- 9700T (×1): **to the Inbox** as Intel Core i7-9700T (heisenbug): A real Intel 9th-generation Core i7 CPU sold commercially.
+- 9700TE (×1): **to the Inbox** as Intel Core i7-9700TE (heisenbug): A real Intel 9th-generation Core i7 CPU sold commercially.
+- 980X Extreme Edition (×1): **to the Inbox** as Intel Core i7-980X Extreme Edition (leak): A real Intel Gulftown-era six-core Core i7 CPU sold commercially in 2010.
+- 9900K (×1): **to the Inbox** as Intel Core i9-9900K (race): A real Intel 9th-generation Core i9 CPU sold commercially.
+- 9900T (×1): **to the Inbox** as Intel Core i9-9900T (heisenbug): A real Intel 9th-generation Core i9 CPU sold commercially.
+- 9th gen (×1): not an answer: A processor generation, not a single named chip.
+- A version of the 80186 with an 8-bit external data bus (×1): **to the Inbox** as Intel 80188 (race): The 80188 is the real Intel 80186 variant with an 8-bit external data bus.
+- A100/A110 (×1): **to the Inbox** (judge unsure) as A100/A110 (heisenbug): I do not recognise this as a named microprocessor, so it goes to review.
+- ACPI (×1): not an answer: ACPI is a power-management specification, not a microprocessor.
+- AMD (×1): not an answer: AMD is a company, not a named processor.
+- AMD 29000 (×1): the model's name 'AMD Am29000' is already in the bank: The Am29000 is a real AMD RISC microprocessor sold commercially.
+- AMD 29005 Above without (×1): not an answer: The trailing text is not part of any real processor name.
+- AMD 29027 FPU (×1): not an answer: The Am29027 is a floating-point coprocessor, not a standalone microprocessor.
+- AMD 29030 (×1): **to the Inbox** as AMD Am29030 (heisenbug): The Am29030 is a real AMD 29000-family microprocessor.
+- AMD 29050 with on-chip FPU (×1): **to the Inbox** as AMD Am29050 (heisenbug): The Am29050 is a real AMD RISC microprocessor with an on-chip FPU.
+- AMD 292xx embedded processor (×1): **to the Inbox** (judge unsure) as AMD Am292xx (heisenbug): I cannot confirm a specific named AMD 292xx embedded processor, so it goes to review.
+- AMD K6-2 (×1): **to the Inbox** as AMD K6-2 (leak): The AMD K6-2 is a real commercial x86 microprocessor.
+- AMD K6-2+ (×1): **to the Inbox** as AMD K6-2+ (heisenbug): The AMD K6-2+ is a real commercial x86 microprocessor.
+- AMD K6-2-P (×1): **to the Inbox** as AMD K6-2P (heisenbug): The AMD K6-2P is a real Socket 7 K6-2 variant sold commercially.
+- AMD K6-III (×1): **to the Inbox** as AMD K6-III (race): A real AMD x86 processor from 1999, sold as a single-chip CPU (Super Socket 7 era).
+- AMD K6-III+ (×1): **to the Inbox** as AMD K6-III+ (heisenbug): A real AMD mobile CPU variant of the K6-III, with a larger on-die L2 cache.
+- AMD K6-III-P (×1): **to the Inbox** (judge unsure) as AMD K6-III-P (heisenbug): I do not recognise this as an AMD product name, so it goes to a reviewer.
+- AMD Opteron A1100 series (×1): **to the Inbox** as AMD Opteron A1100 series (race): A real line of ARM-based Opteron server processors sold by AMD, based on the Seattle SoC.
+- AMD64 (×1): not an answer: This is an instruction set architecture name, not a named chip.
+- APM (×1): not an answer: This is an abbreviation for the company Applied Micro, not a named chip.
+- APU features table (×1): not an answer: This is page text describing a table, not a processor.
+- ARM architecture (×1): not an answer: This is an instruction set architecture family, not a single named chip.
+- ARM64 (×1): not an answer: This is an instruction set name (AArch64), not a named chip.
+- AT&T PC6300 / Olivetti M24 (×1): not an answer: These are complete personal computers, not microprocessors.
+- AVX (×1): not an answer: This is a SIMD instruction set extension, not a processor.
+- AVX-512 (×1): not an answer: This is a SIMD instruction set extension, not a processor.
+- AVX2 (×1): not an answer: This is a SIMD instruction set extension, not a processor.
+- Abstract machine (×1): not an answer: This is a theoretical computing model, not a physical chip.
+- Address generation unit (×1): not an answer: This is a generic functional unit inside CPUs, not a named microprocessor.
+- Addressable memory (×1): not an answer: This is a general concept, not a processor.
+- Addressable memory 16 KB (×1): not an answer: This is a memory quantity, not a processor.
+- Addressable memory 16 MB (×1): not an answer: This is a memory quantity, not a processor.
+- Addressable memory 4 GB (×1): not an answer: This is a memory quantity, not a processor.
+- Addressable memory 64 KB (×1): not an answer: This is a memory quantity, not a processor.
+- Addressable memory 640 bytes (×1): not an answer: This is a memory quantity, not a processor.
+- Addressing modes (×1): not an answer: This is a general architectural concept, not a processor.
+- Advanced Micro Devices (×1): not an answer: This is a company, not a microprocessor.
+- Advanced Programmable Interrupt Controller (×1): not an answer: This is an interrupt controller component, not a CPU.
+- Alchemist (×1): not an answer: This is an Intel Arc GPU microarchitecture, not a CPU.
+- All recalled and replaced by Itanium 2 (×1): not an answer: Page text, not a processor name.
+- All variants have 6 GPU execution units (×1): not an answer: Page text, not a processor name.
+- All variants have a peak TDP of 130 W (×1): not an answer: Page text, not a processor name.
+- All-Core (×1): not an answer: A boost mode term, not a named processor.
+- Allendale (×1): **to the Inbox** as Allendale (race): Intel's dual-core Core 2 Duo desktop processor die codename, sold commercially.
+- Alternating Turing machine (×1): not an answer: A theoretical computation model, not a CPU.
+- Am2902 Look-Ahead Carry Generator (×1): not an answer: A support chip, not a central processing unit.
+- Am2903 4-bit-slice ALU (×1): not an answer: A bit-slice ALU component, not a standalone CPU.
+- Am2904 Status and Shift Control Unit (×1): not an answer: A support chip, not a central processing unit.
+- Am2905 Bus Transceiver (×1): not an answer: A bus interface chip, not a central processing unit.
+- Am2906 Bus Transceiver with Parity (×1): not an answer: A bus interface chip, not a central processing unit.
+- Am2907 Bus Transceiver with Parity (×1): not an answer: A bus interface chip, not a central processing unit.
+- Am2908 Bus Transceiver with Parity (×1): not an answer: A bus interface chip, not a central processing unit.
+- Am2909 4-bit-slice address sequencer (×1): not an answer: A sequencer component, not a central processing unit.
+- Am2910 12-bit address sequencer (×1): not an answer: A microprogram sequencer, not a central processing unit.
+- Am2911 4-bit-slice address sequencer (×1): not an answer: A sequencer component, not a central processing unit.
+- Am2912 Bus Transceiver (×1): not an answer: A bus interface chip, not a central processing unit.
+- Am2913 Priority Interrupt Expander (×1): not an answer: An interrupt support chip, not a central processing unit.
+- Am2914 Priority Interrupt Controller (×1): not an answer: An interrupt support chip, not a central processing unit.
+- Application-specific (×1): not an answer: A generic category, not a named processor.
+- Arithmetic logic unit (×1): not an answer: A CPU component, not a microprocessor.
+- Arrandale (×1): **to the Inbox** as Arrandale (heisenbug): Intel's 32nm Westmere-based Core i3/i5/i7 processor codename, sold commercially.
+- Array processing (×1): not an answer: A computing technique, not a named processor.
+- Arrow Lake Refresh (×1): **to the Inbox** as Arrow Lake Refresh (race): Intel's refreshed Arrow Lake desktop processor family, sold commercially.
+- Arrow Lake-HX Refresh (×1): **to the Inbox** (judge unsure) as Arrow Lake-HX Refresh (heisenbug): Plausibly a refreshed Arrow Lake-HX mobile processor, but I cannot confirm it.
+- Arrow Lake-S Refresh (×1): **to the Inbox** as Intel Arrow Lake-S Refresh (race): Named Intel desktop CPU refresh family, though its packages are multi-tile rather than strictly single-chip.
+- Assembly language (×1): not an answer: A programming language, not a processor.
+- Assembly language downward compatible with 8008 (×1): not an answer: Descriptive page text about an instruction set, not a processor name.
+- Associative processing (×1): not an answer: A computing concept, not a commercial processor.
+- Atari 8-bit computers (×1): not an answer: A family of computers, not a microprocessor.
+- Athlon 7020 APU series (×1): **to the Inbox** as AMD Athlon 7020 APU series (race): Real AMD Mendocino-based Athlon APU series sold as commercial chips.
+- Athlon APU series (×1): **to the Inbox** as AMD Athlon APU series (leak): Real AMD Athlon APU product line sold commercially.
+- Atom CE (×1): **to the Inbox** as Intel Atom CE (race): Real Intel Atom CE consumer-electronics SoC line.
+- Auburndale (×1): **to the Inbox** as Intel Auburndale (heisenbug): Real Intel codename for a 2010 dual-core Core i3/i5 desktop processor.
+- BCD (×1): not an answer: An number encoding scheme, not a processor.
+- BGA 1296 (×1): not an answer: A package/socket designation, not a processor.
+- BGA 1356 (×1): not an answer: A package/socket designation, not a processor.
+- BGA 1377 (×1): not an answer: A package/socket designation, not a processor.
+- BGA 1440 (×1): not an answer: A package/socket designation, not a processor.
+- BGA 1515 (×1): not an answer: A package/socket designation, not a processor.
+- BGA 1526 (×1): not an answer: A package/socket designation, not a processor.
+- BGA 1528 (×1): not an answer: A package/socket designation, not a processor.
+- Banias -512 0.13 μm process technology Introduced March 2003 (×1): not an answer: Copied spec-table text, not a processor name.
+- Banias 0.13 μm process technology Introduced March 2003 (×1): not an answer: Copied spec-table text, not a processor name.
+- Barceló Ryzen 5000 series (×1): **to the Inbox** as AMD Barceló Ryzen 5000 series (race): Real AMD Barceló mobile APU family in the Ryzen 5000 line.
+- Barceló-R Ryzen 7030 series (×1): **to the Inbox** as AMD Barceló-R Ryzen 7030 series (heisenbug): Real AMD Barceló-R mobile APU family in the Ryzen 7030 line.
+- Baseband processor (×1): not an answer: A generic device category, not a named product.
+- Based on Yonah core (×1): not an answer: Descriptive phrase, not a processor name.
+- Battlemage (×1): not an answer: Intel's GPU architecture codename, not a microprocessor.
+- Bergamo Epyc 9704 series (×1): **to the Inbox** as AMD EPYC Bergamo (race): Real AMD EPYC Bergamo server processor family, though the 9704 number is not an established model.
+- Binary decoder Address decoder (×1): not an answer: A logic circuit, not a named commercial CPU.
+- Bloomfield (×1): **to the Inbox** as Intel Bloomfield (race): Codename for Intel's first Core i7 chips, a commercially sold single-chip CPU family.
+- Bobcat series APUs (×1): **to the Inbox** as AMD Bobcat (race): AMD's low-power Bobcat microarchitecture, sold in commercial APUs.
+- Bonnell Saltwell (×1): **to the Inbox** as Intel Bonnell / Saltwell (heisenbug): Intel's Bonnell and Saltwell Atom microarchitectures, both sold in commercial single-chip CPUs.
+- Branch prediction (×1): not an answer: A technique used inside CPUs, not a named processor.
+- Branch predictor (×1): not an answer: A CPU component, not a named processor.
+- Branch target predictor (×1): not an answer: A CPU component, not a named processor.
+- Branding (×1): not an answer: Not a processor at all.
+- Braswell (×1): **to the Inbox** as Intel Braswell (race): Intel's 14nm Braswell chips (Celeron/Pentium N-series) are commercially sold single-chip CPUs.
+- Broadway processor (×1): **to the Inbox** (judge unsure) as Broadway (race): Real named IBM-built CPU in the Nintendo Wii, but it was custom to the console and not sold as a standalone product.
+- Broadwell (×1): **to the Inbox** as Intel Broadwell (leak): Intel's fifth-generation Core microarchitecture, sold in commercial CPUs.
+- Broadwell-E (×1): **to the Inbox** as Intel Broadwell-E (race): High-end desktop Broadwell-E Core i7 CPUs, sold commercially.
+- Broadwell-EP (×1): **to the Inbox** as Intel Broadwell-EP (race): Broadwell-EP Xeon E5 v4 server CPUs, sold commercially.
+- Broadwell-Y (×1): **to the Inbox** as Intel Broadwell-Y (race): Low-power Broadwell-Y chips such as Core M, sold commercially.
+- Broadwell-based (×1): not an answer: A description of a family, not a single named processor.
+- Built from the Xeon's "Gallatin" core (×1): not an answer: A descriptive phrase, not a processor's name.
+- Bulldozer Series CPUs (×1): **to the Inbox** as AMD Bulldozer (npe): AMD's Bulldozer microarchitecture, used in commercially sold FX and Opteron CPUs.
+- CE (×1): not an answer: Not a processor name.
+- CISC (×1): not an answer: An instruction-set design category, not a named processor.
+- CMOS (×1): not an answer: A semiconductor fabrication technology, not a processor.
+- CPU (×1): not an answer: A generic term, not a named processor.
+- Cache Acceleration Software (×1): not an answer: Software, not a processor.
+- Cache performance metrics (×1): not an answer: Measurements, not a processor.
+- California Institute of Technology (×1): not an answer: A university, not a processor.
+- Cascades (×1): **to the Inbox** (judge unsure) as Cascades (race): Possibly a shorthand for Intel Cascade Lake Xeon CPUs, but the name is too ambiguous to confirm.
+- Castle Peak Ryzen Threadripper 3000 series (×1): not an answer: Threadripper 3000 is a multi-die package, not a single-chip processor.
+- Cedar Mill built on 0.065 μm (×1): the model's name 'Cedar Mill' is already in the bank: Intel 65 nm single-chip Pentium 4 and Celeron D processor codename.
+- Cedarview (×1): **to the Inbox** as Cedarview (heisenbug): Intel Atom single-chip processor codename (Cedar Trail family).
+- Cellular automaton (×1): not an answer: A computational model, not a microprocessor.
+- Central processing unit (×1): not an answer: A generic concept, not a named product.
+- Centrino (×1): not an answer: Intel's platform brand bundling CPU, chipset and wireless, not a microprocessor.
+- Cezanne Ryzen 5000 series (×1): **to the Inbox** as Cezanne (race): AMD Zen 3 single-die APU codename in the Ryzen 5000 series.
+- Chagall Ryzen Threadripper 5000 series (×1): not an answer: Threadripper processors are multi-die packages, not single-chip.
+- Chips and Technologies (×1): not an answer: A chipset company, not a processor.
+- Chipsets (×1): not an answer: A generic category of support chips, not a named processor.
+- Clarkdale (×1): not an answer: Intel Westmere package combines separate CPU and graphics dies, so not single-chip.
+- Clarksfield (×1): **to the Inbox** as Clarksfield (heisenbug): Intel single-die mobile quad-core Nehalem processor codename.
+- Classic RISC pipeline (×1): not an answer: A pipeline design concept, not a named processor.
+- Clearwater Forest (×1): not an answer: Intel Xeon uses multiple compute and base tiles in one package, not a single chip.
+- Clearwater Forest-AP (×1): not an answer: Multi-tile Clearwater Forest variant, not a single chip.
+- Client Initiated Remote Access (×1): not an answer: A remote access protocol, not a processor.
+- Clipper architecture (×1): the model's name 'Fairchild Clipper' is already in the bank: Fairchild's commercial Clipper RISC microprocessor family (C100, C300, C400).
+- Clock rate 2 MHz (×1): not an answer: A specification value, not a named processor.
+- Clock rate 3 MHz [ 27 ] (×1): not an answer: Page text with a citation marker, not a processor name.
+- Clock rate 500 kHz (×1): not an answer: A specification value, not a named processor.
+- Clock rate 740 kHz [ a ] (×1): not an answer: Page text with a footnote marker, not a processor name.
+- Clock rates 6 MHz (×1): not an answer: A specification value, not a named processor.
+- Clock speed was 740 kHz (×1): not an answer: A sentence about clock speed, not a processor name.
+- Clovertown (×1): not an answer: Intel Xeon 5300 is two dual-core dies on one package, not single-chip.
+- Cloverview (×1): **to the Inbox** (judge unsure) as Cloverview (heisenbug): Unrecognised name; possibly a variant of the Clover Trail Atom codename.
+- Code name Merced (×1): the model's name 'Merced' is already in the bank: Codename of the first Intel Itanium processor, a commercial single-chip CPU.
+- Codenames (×1): not an answer: Refers to codenames in general, not a specific CPU.
+- Coffee Lake Refresh (×1): not an answer: A microarchitecture family covering many chips, not one named CPU.
+- Colfax Ryzen Threadripper 2000 series (×1): not an answer: A product line of many CPUs, and Colfax is not a processor brand.
+- Comparison Addressing modes (×1): not an answer: A CPU architecture concept, not a processor.
+- Computer performance by orders of magnitude (×1): not an answer: A topic or page title, not a processor.
+- Conroe-CL (×1): **to the Inbox** as Conroe-CL (heisenbug): Intel codename for a Conroe-based Celeron die variant sold in commercial CPUs.
+- Conroe-L (×1): **to the Inbox** as Conroe-L (heisenbug): Intel codename for a Conroe-based Celeron die variant sold in commercial CPUs.
+- Contains 2× Cedar Mill dies in one package (×1): not an answer: A description of a dual-die package (Pentium D), not a processor name.
+- Contains 2× Prescott dies in one package (×1): not an answer: A description of a dual-die package, not a processor name.
+- Contains 2× Wolfdale dual-core dies in one package (×1): not an answer: A description of a multi-die package, not a processor name.
+- Convera Corporation (×1): not an answer: A software company, not a processor.
+- Coppermine (×1): **to the Inbox** as Coppermine (race): Intel Pentium III core, a commercially sold single-chip CPU.
+- Core 2 (×1): not an answer: A brand name covering many CPUs, not one named processor.
+- Core 2 Duo E4400 (×1): **to the Inbox** as Core 2 Duo E4400 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E4500 (×1): **to the Inbox** as Core 2 Duo E4500 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E4600 (×1): **to the Inbox** as Core 2 Duo E4600 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6300 (×1): **to the Inbox** as Core 2 Duo E6300 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6400 (×1): **to the Inbox** as Core 2 Duo E6400 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6420 (×1): **to the Inbox** as Core 2 Duo E6420 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6550 (×1): **to the Inbox** as Core 2 Duo E6550 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6600 (×1): **to the Inbox** as Core 2 Duo E6600 (leak): Well-known Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6700 (×1): **to the Inbox** as Core 2 Duo E6700 (leak): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6750 (×1): **to the Inbox** as Core 2 Duo E6750 (race): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E6800 (×1): **to the Inbox** as Core 2 Duo E6800 (leak): Intel desktop Core 2 Duo CPU sold commercially.
+- Core 2 Duo E7200 (×1): **to the Inbox** as Intel Core 2 Duo E7200 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E7300 (×1): **to the Inbox** as Intel Core 2 Duo E7300 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E7400 (×1): **to the Inbox** as Intel Core 2 Duo E7400 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E7500 (×1): **to the Inbox** as Intel Core 2 Duo E7500 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8135 (×1): **to the Inbox** as Intel Core 2 Duo E8135 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8200 (×1): **to the Inbox** as Intel Core 2 Duo E8200 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8235 (×1): **to the Inbox** as Intel Core 2 Duo E8235 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8300 (×1): **to the Inbox** as Intel Core 2 Duo E8300 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8335 (×1): **to the Inbox** as Intel Core 2 Duo E8335 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8400 (×1): **to the Inbox** as Intel Core 2 Duo E8400 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8435 (×1): **to the Inbox** as Intel Core 2 Duo E8435 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo E8500 (×1): **to the Inbox** as Intel Core 2 Duo E8500 (heisenbug): A real single-die dual-core desktop Core 2 Duo model sold by Intel.
+- Core 2 Duo T5200 (×1): **to the Inbox** as Intel Core 2 Duo T5200 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T5250 (×1): **to the Inbox** as Intel Core 2 Duo T5250 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T5270 (×1): **to the Inbox** as Intel Core 2 Duo T5270 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T5300 (×1): **to the Inbox** as Intel Core 2 Duo T5300 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T5450 (×1): **to the Inbox** as Intel Core 2 Duo T5450 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T5500 (×1): **to the Inbox** as Intel Core 2 Duo T5500 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T5550 (×1): **to the Inbox** as Intel Core 2 Duo T5550 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T7100 (×1): **to the Inbox** as Intel Core 2 Duo T7100 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T7200 (×1): **to the Inbox** as Intel Core 2 Duo T7200 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T7250 (×1): **to the Inbox** as Intel Core 2 Duo T7250 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T7300 (×1): **to the Inbox** as Intel Core 2 Duo T7300 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T7400 (×1): **to the Inbox** as Intel Core 2 Duo T7400 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T7500 (×1): **to the Inbox** as Intel Core 2 Duo T7500 (heisenbug): A real mobile Core 2 Duo model sold by Intel.
+- Core 2 Duo T7600 (×1): **to the Inbox** as Intel Core 2 Duo T7600 (race): Real Merom-based mobile single-chip CPU sold by Intel.
+- Core 2 Duo T7700 (×1): **to the Inbox** as Intel Core 2 Duo T7700 (race): Real Merom-based mobile single-chip CPU sold by Intel.
+- Core 2 Extreme QX9650 (×1): **to the Inbox** as Intel Core 2 Extreme QX9650 (race): Real Penryn-based quad-core single-chip CPU sold by Intel.
+- Core 2 Extreme X7800 2.60 GHz (×1): **to the Inbox** as Intel Core 2 Extreme X7800 (race): Real Merom-based Extreme Edition mobile CPU; the clock speed is extra text.
+- Core 2 Quad Q9650 (×1): **to the Inbox** as Intel Core 2 Quad Q9650 (race): Real Yorkfield-based quad-core single-chip CPU sold by Intel.
+- Core 2 Quad Q9700 (×1): **to the Inbox** as Intel Core 2 Quad Q9700 (race): Real Yorkfield-based quad-core single-chip CPU sold by Intel.
+- Core 2 Quad Q9705 (×1): **to the Inbox** (judge unsure) as Core 2 Quad Q9705 (heisenbug): Possibly a real Core 2 Quad model, but I cannot confirm it.
+- Core 3 (×1): **to the Inbox** (judge unsure) as Core 3 (race): Unclear whether this is a specific named Intel product or only a brand tier.
+- Core 5 (×1): **to the Inbox** (judge unsure) as Core 5 (race): Possibly a named Intel brand tier, but it is not clearly one specific chip.
+- Core 7 (×1): **to the Inbox** (judge unsure) as Core 7 (race): Possibly a named Intel brand tier, but it is not clearly one specific chip.
+- Core 9 (×1): **to the Inbox** (judge unsure) as Core 9 (race): Unclear whether this is a specific named Intel product or only a brand tier.
+- Core Series 2 Plus (×1): **to the Inbox** (judge unsure) as Core Series 2 Plus (heisenbug): I do not recognise this as a named processor.
+- Core Ultra 1st gen (×1): not an answer: A generation label, not one named single-chip processor.
+- Core i 14th generation (×1): not an answer: A generation label, not one named single-chip processor.
+- Core i 6th generation (×1): not an answer: A generation label, not one named single-chip processor.
+- Core i 8th generation (×1): not an answer: A generation label, not one named single-chip processor.
+- Core i3 (×1): **to the Inbox** as Intel Core i3 (npe): Named Intel processor line sold as commercial CPUs.
+- Core i5 (×1): **to the Inbox** as Intel Core i5 (npe): Named Intel processor line sold as commercial CPUs.
+- Core i7 (×1): **to the Inbox** as Intel Core i7 (npe): Named Intel processor line sold as commercial CPUs.
+- Core i9 (×1): **to the Inbox** as Intel Core i9 (leak): Named Intel processor line sold as commercial CPUs.
+- Core m3 (×1): **to the Inbox** as Intel Core m3 (race): Real Intel Core m-series low-power CPU sold commercially.
+- Core m5 (×1): **to the Inbox** as Intel Core m5 (race): Real Intel Core m-series low-power CPU sold commercially.
+- Core m7 (×1): **to the Inbox** as Intel Core m7 (race): Real Intel Core m-series low-power CPU sold commercially.
+- Core-based (×1): not an answer: A generic description, not a named processor.
+- Covington (×1): **to the Inbox** as Intel Celeron Covington (heisenbug): Codename for an early Intel Celeron core, sold as a commercial CPU.
+- Cranford (×1): **to the Inbox** (judge unsure) as Cranford (race): Possibly an Intel codename, but I can't confirm it names a commercial single-chip CPU.
+- Cranford Introduced April 2005 (×1): not an answer: Page text about an introduction date, not a processor name.
+- Cranford with 8 MB of L3 cache (×1): not an answer: Spec description, not a processor name.
+- Crestmont (×1): not an answer: Intel E-core microarchitecture, not a single commercial chip.
+- Current products (×1): not an answer: Page heading, not a processor name.
+- Cycles per instruction (×1): not an answer: Performance metric, not a processor.
+- D (×1): not an answer: A single letter, not a processor name.
+- DDR (×1): not an answer: Memory standard, not a processor.
+- DDR5 (×1): not an answer: Memory standard, not a processor.
+- DMA (×1): not an answer: Direct memory access technique, not a processor.
+- DMI (×1): not an answer: Intel chipset bus interface, not a processor.
+- DMI 3.0 (×1): not an answer: Chipset bus revision, not a processor.
+- DX2 (×1): the model's name 'Intel 486DX2' is already in the bank: Shorthand for the Intel 486DX2, a commercial single-chip CPU.
+- DX4 (×1): the model's name 'Intel 486DX4' is already in the bank: Shorthand for the Intel 486DX4, a commercial single-chip CPU.
+- Deeper sleep power 2.9 W (×1): not an answer: Spec text, not a processor name.
+- Depletion load NMOS logic (×1): not an answer: Circuit technique, not a processor.
+- Depletion-mode nMOS (×1): not an answer: Transistor technology, not a processor.
+- Deschutes (×1): **to the Inbox** as Deschutes (race): Codename for the Intel Pentium II core, a commercial single-chip CPU.
+- Desktop CPU quad-core (×1): not an answer: Category description, not a processor name.
+- Deterministic finite automaton (×1): not an answer: Computing model, not a processor.
+- Developed in tandem with 4004 (×1): not an answer: Page text, not a processor name.
+- Die shrink of Kentsfield (×1): not an answer: Manufacturing description, not a processor name.
+- Die shrink of Prescott-2M (×1): not an answer: Manufacturing description, not a processor name.
+- Digital electronics (×1): not an answer: Field of study, not a processor.
+- Digital signal processor (×1): not an answer: Processor category, not a named product.
+- Direct Media Interface (×1): not an answer: Intel's chipset-to-CPU bus link, not a microprocessor.
+- Discontinued (×1): not an answer: A product status, not a processor name.
+- Dothan -1024 90 nm process technology 64 KB L1 cache (×1): the model's name 'Dothan' is already in the bank: Dothan is a real Intel Pentium M core; the rest is page text.
+- Downward binary compatible with the 8080 (×1): not an answer: A description of a property, not a named chip.
+- Dragon Range Ryzen 7045 series (×1): **to the Inbox** as Ryzen 7045 series (race): Real AMD Ryzen 7045 mobile series, codenamed Dragon Range.
+- Dual-Core (×1): not an answer: A generic design description, not a named CPU.
+- Dual-core (×1): not an answer: A generic design description, not a named CPU.
+- Dual-core Xeon 5000 series (×1): **to the Inbox** as Xeon 5000 series (leak): Real Intel Xeon 5000 dual-core product line.
+- Dual-core Xeon 7000 series (×1): **to the Inbox** as Xeon 7000 series (leak): Real Intel Xeon 7000 dual-core product line (Paxville).
+- Dual-core Xeon 7100-series (×1): **to the Inbox** as Xeon 7100 series (race): Real Intel Xeon 7100 series (Tulsa).
+- Dual-core microprocessor (×1): not an answer: A generic category, not a named CPU.
+- Dunnington (×1): **to the Inbox** as Dunnington (race): Real Intel Xeon 7400-series codename for a six-core chip.
+- Dunnington-QC (×1): **to the Inbox** as Dunnington-QC (race): Real quad-core variant of Intel's Dunnington Xeon.
+- Dynamic frequency scaling (×1): not an answer: A power-management technique, not a CPU.
+- Dynamic video memory technology (×1): not an answer: Intel's graphics memory sharing feature, not a CPU.
+- Dynamic voltage scaling (×1): not an answer: A power-management technique, not a CPU.
+- E5506 (×1): **to the Inbox** as Xeon E5506 (heisenbug): Real Intel Xeon E5506 model number (Nehalem-EP).
+- EIST (×1): not an answer: Intel's Enhanced SpeedStep power feature, not a CPU.
+- EPIC (×1): not an answer: An instruction-set design paradigm, not a named chip.
+- EX (×1): **to the Inbox** (judge unsure) as EX (heisenbug): Too ambiguous to identify as a specific CPU.
+- EXL 100 (×1): **to the Inbox** (judge unsure) as EXL 100 (heisenbug): Unrecognised name; could be a real chip but I cannot confirm it.
+- Electronic Arrays 9002 (×1): **to the Inbox** (judge unsure) as Electronic Arrays 9002 (heisenbug): Unrecognised name; could be an early microprocessor but I cannot confirm it.
+- Electronics portal (×1): not an answer: A website type, not a processor.
+- Embedded CPUs Core i7-57nnEQ (×1): not an answer: A wildcard pattern standing for a family, not a named chip.
+- Enabled Hyper-Threading (×1): not an answer: A CPU feature, not a processor name.
+- Enhanced Intel SpeedStep Technology (×1): not an answer: SpeedStep is a power-management technology, not a processor.
+- Enhancement load NMOS logic (×1): not an answer: A logic circuit style, not a processor.
+- Enhancement load PMOS logic (×1): not an answer: A logic circuit style, not a processor.
+- Epiphany architecture (×1): **to the Inbox** as Epiphany (heisenbug): Adapteva's Epiphany is a manycore processor family, with commercial chips such as the E16G301.
+- Epyc 7001 series (×1): **to the Inbox** as AMD EPYC 7001 series (race): A commercially sold AMD server processor product line.
+- Epyc 7002 series (×1): **to the Inbox** as AMD EPYC 7002 series (race): A commercially sold AMD server processor product line.
+- Epyc 7003 series (×1): **to the Inbox** as AMD EPYC 7003 series (race): A commercially sold AMD server processor product line.
+- Epyc 7003X series (×1): **to the Inbox** as AMD EPYC 7003X series (race): A commercially sold AMD server processor product line with 3D V-Cache.
+- Epyc 8004 series (×1): **to the Inbox** as AMD EPYC 8004 series (heisenbug): A commercially sold AMD server processor product line (Siena).
+- Epyc 9004 series (×1): **to the Inbox** as AMD EPYC 9004 series (race): A commercially sold AMD server processor product line (Genoa).
+- Epyc 9004X series (×1): **to the Inbox** as AMD EPYC 9004X series (race): A commercially sold AMD server processor product line (Genoa-X).
+- Epyc 9704 series (×1): **to the Inbox** as AMD EPYC 9704 series (heisenbug): A commercially sold AMD server processor product line (Bergamo).
+- Espresso processor (×1): not an answer: The Wii U's custom CPU was never sold as a standalone commercial product.
+- Execute Disable Bit (×1): not an answer: A memory-protection feature bit, not a processor.
+- External address bus width (×1): not an answer: A property of a processor, not a named processor.
+- External bus width (×1): not an answer: A property of a processor, not a named processor.
+- External data bus width (×1): not an answer: A property of a processor, not a named processor.
+- Extreme Edition (×1): not an answer: An Intel marketing label applied to several processors, not a processor name.
+- FC-PGA (×1): not an answer: A chip package type, not a processor.
+- FC-PGA2 (×1): not an answer: A chip package type, not a processor.
+- FOCUS 32-bit stack architecture (×1): **to the Inbox** (judge unsure) as FOCUS (heisenbug): I do not recognise this stack-architecture name with confidence.
+- FPU (×1): not an answer: A floating-point unit component, not a named microprocessor.
+- FX (×1): **to the Inbox** as AMD FX (leak): AMD's FX line of commercially sold desktop processors.
+- FX "Bulldozer" Interlagos (×1): **to the Inbox** as AMD Interlagos (Bulldozer) (heisenbug): The Interlagos Bulldozer-based AMD server processor, sold commercially as Opteron 6200.
+- Family 15 Model 4 (×1): not an answer: A CPUID family/model designation, not a named product.
+- Family 15 model 1 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 15 model 2 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 4 model 1 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 4 model 2 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 4 model 3 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 4 model 4 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 4 model 8 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 5 model 1 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 5 model 2 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 Model E (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 1 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 10 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 11 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 13 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 3 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 5 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 6 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 7 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 8 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Family 6 model 9 (×1): not an answer: This is a CPUID family/model signature, not a named commercial CPU.
+- Finite-state machine (×1): not an answer: This is an abstract computing concept, not a named CPU product.
+- Finite-state machine with datapath (×1): not an answer: This is a design model, not a named commercial CPU product.
+- First x86 chip to handle 32-bit data sets (×1): not an answer: This is a descriptive phrase, not a name of a specific CPU.
+- Flexible Display Interface (×1): not an answer: This is a display interface standard, not a CPU.
+- FlightLinux (×1): not an answer: This is a Linux distribution for flight software, not a CPU.
+- Floating-point operations per second (×1): not an answer: A performance metric, not a processor.
+- Floating-point unit (×1): not an answer: A CPU component, not a standalone named single-chip processor.
+- Flynn's taxonomy (×1): not an answer: A classification scheme for architectures, not a processor.
+- Founders (×1): not an answer: Not a processor.
+- Front-side bus replaced with QuickPath up to 6.4 GT/s (×1): not an answer: Descriptive page text about an interconnect, not a processor name.
+- Functional units (×1): not an answer: A generic CPU component term, not a processor.
+- G2010 (×1): **to the Inbox** as Pentium G2010 (heisenbug): Intel Pentium G2010, a commercial Ivy Bridge-era single-chip CPU.
+- G2020 (×1): **to the Inbox** as Pentium G2020 (heisenbug): Intel Pentium G2020, a commercial Ivy Bridge-era single-chip CPU.
+- G2030 (×1): **to the Inbox** as Pentium G2030 (heisenbug): Intel Pentium G2030, a commercial Ivy Bridge-era single-chip CPU.
+- G2030T (×1): **to the Inbox** as Pentium G2030T (heisenbug): Intel Pentium G2030T, a low-power commercial Ivy Bridge-era CPU.
+- G2100T (×1): **to the Inbox** as Pentium G2100T (heisenbug): Intel Pentium G2100T, a low-power commercial Ivy Bridge-era CPU.
+- G2120 (×1): **to the Inbox** as Pentium G2120 (heisenbug): Intel Pentium G2120, a commercial Ivy Bridge-era single-chip CPU.
+- G2120T (×1): **to the Inbox** as Pentium G2120T (heisenbug): Intel Pentium G2120T, a low-power commercial Ivy Bridge-era CPU.
+- G2130 (×1): **to the Inbox** as Pentium G2130 (heisenbug): Intel Pentium G2130, a commercial Ivy Bridge-era single-chip CPU.
+- G2140 (×1): **to the Inbox** as Pentium G2140 (heisenbug): Intel Pentium G2140, a commercial Ivy Bridge-era single-chip CPU.
+- G3 (×1): not an answer: A bare series prefix, not a specific named processor.
+- G3 EXTREME (×1): **to the Inbox** (judge unsure) as G3 EXTREME (heisenbug): Not recognised as a named Intel SKU; may be a joke or an unlisted variant.
+- G3900 (×1): **to the Inbox** as Pentium G3900 (heisenbug): Intel Pentium G3900, a commercial Skylake-era single-chip CPU.
+- G3900E (×1): **to the Inbox** as Pentium G3900E (heisenbug): Intel Pentium G3900E, a low-power commercial Skylake-era CPU.
+- G3900T (×1): **to the Inbox** as Pentium G3900T (heisenbug): Intel Pentium G3900T, a low-power commercial Skylake-era CPU.
+- G3900TE (×1): **to the Inbox** as Pentium G3900TE (heisenbug): Intel Pentium G3900TE, a low-power commercial Skylake-era CPU.
+- G3902E (×1): **to the Inbox** (judge unsure) as G3902E (heisenbug): Not confidently recognised as a named Pentium SKU.
+- G3920 (×1): **to the Inbox** as Pentium G3920 (heisenbug): Intel Pentium G3920, a commercial Skylake-era single-chip CPU.
+- G3930 (×1): **to the Inbox** as Pentium G3930 (heisenbug): Intel Pentium G3930, a commercial Kaby Lake-era single-chip CPU.
+- G3930T (×1): **to the Inbox** as Pentium G3930T (heisenbug): Intel Pentium G3930T, a low-power commercial Kaby Lake-era CPU.
+- G4400 (×1): **to the Inbox** as Pentium G4400 (leak): Intel Pentium G4400 is a real Skylake-era single-chip desktop CPU.
+- G4400T (×1): **to the Inbox** as Pentium G4400T (heisenbug): Intel Pentium G4400T is a real low-power Skylake desktop CPU variant.
+- G4400TE (×1): **to the Inbox** as Pentium G4400TE (heisenbug): Intel Pentium G4400TE is a real low-power Skylake desktop CPU variant.
+- G4500 (×1): **to the Inbox** as Pentium G4500 (race): Intel Pentium G4500 is a real Skylake-era desktop CPU.
+- G4500T (×1): **to the Inbox** as Pentium G4500T (heisenbug): Intel Pentium G4500T is a real low-power Skylake desktop CPU variant.
+- G4520 (×1): **to the Inbox** as Pentium G4520 (race): Intel Pentium G4520 is a real Skylake-era desktop CPU.
+- G4560 (×1): **to the Inbox** as Pentium G4560 (race): Intel Pentium G4560 is a real Kaby Lake desktop CPU.
+- G4560T (×1): **to the Inbox** as Pentium G4560T (heisenbug): Intel Pentium G4560T is a real low-power Kaby Lake desktop CPU variant.
+- G460 (×1): **to the Inbox** (judge unsure) as G460 (heisenbug): Not confident whether a Pentium G460 was a sold commercial CPU.
+- G4600 (×1): **to the Inbox** as Pentium G4600 (leak): Intel Pentium G4600 is a real Kaby Lake desktop CPU.
+- G4600T (×1): **to the Inbox** as Pentium G4600T (heisenbug): Intel Pentium G4600T is a real low-power Kaby Lake desktop CPU variant.
+- G465 (×1): **to the Inbox** (judge unsure) as G465 (heisenbug): Not confident whether a Pentium G465 was a sold commercial CPU.
+- G470 (×1): **to the Inbox** (judge unsure) as G470 (heisenbug): Not confident whether a Pentium G470 was a sold commercial CPU.
+- G530 (×1): **to the Inbox** as Pentium G530 (race): Intel Pentium G530 is a real Sandy Bridge desktop CPU.
+- G530T (×1): **to the Inbox** as Pentium G530T (heisenbug): Intel Pentium G530T is a real low-power Sandy Bridge desktop CPU variant.
+- G540 (×1): **to the Inbox** as Pentium G540 (race): Intel Pentium G540 is a real Sandy Bridge desktop CPU.
+- G540T (×1): **to the Inbox** as Pentium G540T (heisenbug): Intel Pentium G540T is a real low-power Sandy Bridge desktop CPU variant.
+- G550 (×1): **to the Inbox** as Pentium G550 (race): Intel Pentium G550 is a real Sandy Bridge desktop CPU.
+- G550T (×1): **to the Inbox** as Pentium G550T (heisenbug): Intel Pentium G550T is a real low-power Sandy Bridge desktop CPU variant.
+- G555 (×1): **to the Inbox** as Pentium G555 (race): Intel Pentium G555 is a real Ivy Bridge-era desktop CPU.
+- G5900 (×1): **to the Inbox** as Pentium Gold G5900 (race): Intel Pentium Gold G5900 is a real Comet Lake desktop CPU.
+- G5900T (×1): **to the Inbox** as Pentium Gold G5900T (heisenbug): Intel Pentium Gold G5900T is a real low-power Comet Lake desktop CPU variant.
+- G5905 (×1): **to the Inbox** as Pentium Gold G5905 (heisenbug): Intel Pentium Gold G5905 is a real Comet Lake desktop CPU.
+- G5905T (×1): **to the Inbox** as Pentium Gold G5905T (heisenbug): Intel Pentium Gold G5905T is a real low-power Comet Lake desktop CPU variant.
+- G5920 (×1): **to the Inbox** as Pentium Gold G5920 (heisenbug): Intel Pentium Gold G5920 is a real Comet Lake desktop CPU.
+- G5925 (×1): **to the Inbox** as Intel Celeron G5925 (heisenbug): Intel Comet Lake Celeron sold as a single-chip CPU.
+- G620 (×1): **to the Inbox** as Intel Pentium G620 (leak): Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G622 (×1): **to the Inbox** as Intel Celeron G622 (race): Intel Sandy Bridge Celeron sold as a single-chip CPU.
+- G630 (×1): **to the Inbox** as Intel Pentium G630 (leak): Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G630T (×1): **to the Inbox** as Intel Pentium G630T (race): Low-power Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G632 (×1): **to the Inbox** as Intel Celeron G632 (race): Intel Sandy Bridge Celeron sold as a single-chip CPU.
+- G640 (×1): **to the Inbox** as Intel Celeron G640 (leak): Intel Sandy Bridge Celeron sold as a single-chip CPU.
+- G6400 (×1): **to the Inbox** as Intel Pentium Gold G6400 (leak): Intel Coffee Lake Pentium Gold sold as a single-chip CPU.
+- G6400T (×1): **to the Inbox** as Intel Pentium Gold G6400T (race): Low-power Intel Pentium Gold sold as a single-chip CPU.
+- G640T (×1): **to the Inbox** as Intel Celeron G640T (race): Low-power Intel Sandy Bridge Celeron sold as a single-chip CPU.
+- G645 (×1): **to the Inbox** as Intel Pentium G645 (race): Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G645T (×1): **to the Inbox** as Intel Pentium G645T (race): Low-power Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G6500 (×1): **to the Inbox** as Intel Pentium Gold G6500 (race): Intel Comet Lake Pentium Gold sold as a single-chip CPU.
+- G6500T (×1): **to the Inbox** as Intel Pentium Gold G6500T (race): Low-power Intel Pentium Gold sold as a single-chip CPU.
+- G6600 (×1): **to the Inbox** as Intel Pentium Gold G6600 (race): Intel Pentium Gold sold as a single-chip CPU.
+- G6900 (×1): **to the Inbox** as Intel Pentium Gold G6900 (race): Intel Pentium Gold sold as a single-chip CPU.
+- G6900T (×1): **to the Inbox** as Intel Pentium Gold G6900T (race): Low-power Intel Pentium Gold sold as a single-chip CPU.
+- G6960 (×1): **to the Inbox** (judge unsure) as G6960 (heisenbug): I cannot confirm an Intel G6960 model exists, so a reviewer should check.
+- G7400 (×1): **to the Inbox** as Intel Pentium Gold G7400 (race): Intel Alder Lake Pentium Gold sold as a single-chip CPU.
+- G7400T (×1): **to the Inbox** as Intel Pentium Gold G7400T (heisenbug): Low-power Intel Alder Lake Pentium Gold sold as a single-chip CPU.
+- G840 (×1): **to the Inbox** as Intel Pentium G840 (race): Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G850 (×1): **to the Inbox** as Intel Pentium G850 (race): Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G860 (×1): **to the Inbox** as Intel Pentium G860 (race): Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G860T (×1): **to the Inbox** as Intel Pentium G860T (heisenbug): Low-power Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- G870 (×1): **to the Inbox** as Intel Pentium G870 (race): Intel Sandy Bridge Pentium sold as a single-chip CPU.
+- GB (×1): not an answer: Abbreviation with no named CPU behind it; not a processor.
+- GMA (×1): not an answer: Intel's integrated graphics brand, not a CPU.
+- GPU (×1): not an answer: Graphics processor category, not a named CPU.
+- Gainestown (×1): **to the Inbox** as Gainestown (heisenbug): Intel codename for the Nehalem-EP Xeon 5500 server processors.
+- Gallatin (×1): **to the Inbox** as Gallatin (heisenbug): Intel codename for the 0.13 micron Pentium 4 Extreme Edition and Xeon MP processors.
+- General Instrument (×1): not an answer: A semiconductor company, not a processor.
+- Genoa Epyc 9004 series (×1): **to the Inbox** as AMD EPYC 9004 series (Genoa) (leak): AMD's commercial server CPU family codenamed Genoa.
+- Genoa-X Epyc 9004X series (×1): **to the Inbox** as AMD EPYC 9004X series (Genoa-X) (race): AMD's commercial 3D V-Cache variant of the EPYC 9004 server CPUs.
+- Golden Cove Raptor Cove (×1): not an answer: Intel microarchitecture names, not a named commercial CPU.
+- Goldmont (×1): not an answer: Intel microarchitecture name, not a named commercial CPU.
+- Gracemont (×1): not an answer: Intel efficiency-core microarchitecture, not a named commercial CPU.
+- Gracemont Crestmont (×1): not an answer: Two Intel microarchitecture names, not a named commercial CPU.
+- Granite Ridge Ryzen 9000 series (×1): **to the Inbox** as AMD Ryzen 9000 series (Granite Ridge) (leak): AMD's commercial desktop CPU family codenamed Granite Ridge.
+- Graphics (×1): not an answer: Generic term, not a named CPU.
+- Graphics processing unit (×1): not an answer: Generic device category, not a named CPU.
+- Gulftown (×1): **to the Inbox** as Gulftown (heisenbug): Intel codename for the six-core Westmere desktop and server processors such as the Core i7-980X.
+- HAL Computer Systems (×1): not an answer: A company that made SPARC64 processors, not a processor.
+- HD 2000 (×1): not an answer: Intel integrated graphics, not a CPU.
+- Hardware accelerators (×1): not an answer: Generic concept, not a named CPU.
+- Hardware security module (×1): not an answer: A security device category, not a CPU.
+- Hardware support for fault tolerance (×1): not an answer: Generic design concept, not a CPU.
+- Hardwired control unit (×1): not an answer: A CPU design component concept, not a named processor.
+- Harpertown (×1): **to the Inbox** as Harpertown (heisenbug): Intel codename for the 45nm quad-core Xeon 5400 server processors.
+- Harris Corporation (×1): not an answer: A company, not a processor.
+- Harvard architecture (×1): not an answer: A memory architecture concept, not a named CPU.
+- Harvard modified (×1): not an answer: Harvard is a computer architecture design, not a named single-chip processor.
+- Haswell Broadwell (×1): not an answer: Two Intel microarchitecture codenames paired together, not one named commercial chip.
+- Haswell-E (×1): **to the Inbox** as Haswell-E (race): Intel's high-end desktop processor line, sold as single-chip CPUs such as the Core i7-5960X.
+- Haswell-EN (×1): **to the Inbox** (judge unsure) as Haswell-EN (heisenbug): I recognise Haswell-EN as an Intel Xeon die variant but cannot confirm its product details.
+- Haswell-EP (×1): **to the Inbox** as Haswell-EP (heisenbug): Intel's Haswell-EP die is the basis of the Xeon E5-2600 v3 series of single-chip server CPUs.
+- Haswell-EX (×1): **to the Inbox** as Haswell-EX (heisenbug): Intel's Haswell-EX die is the basis of the Xeon E7 v3 series of server CPUs.
+- Haswell-H (×1): **to the Inbox** as Haswell-H (heisenbug): Intel's Haswell-H is a mobile high-performance die used in chips such as the Core i7-4950HQ.
+- Haswell-based (×1): not an answer: An adjective describing a design family, not a named chip.
+- Havendale (×1): **to the Inbox** as Havendale (heisenbug): Intel's 2009-2010 codename for a dual-core desktop Core i5/i7 processor die with integrated graphics.
+- Hawk Point Ryzen 8040/8045 series (×1): **to the Inbox** as AMD Ryzen 8040/8045 series (Hawk Point) (race): AMD's Hawk Point mobile APU series, sold as commercial single-chip CPUs.
+- Heart of the Intel mobile Centrino system (×1): not an answer: A descriptive phrase about a platform, not a named single-chip CPU.
+- Heterogeneous architecture (×1): not an answer: A general design concept, not a named processor.
+- High-Tech Employee Antitrust Litigation (×1): not an answer: A lawsuit, not a processor.
+- History of general-purpose CPUs (×1): not an answer: A topic or article title, not a processor.
+- History of the transistor (×1): not an answer: A topic or article title, not a processor.
+- Hyper-Threading (×1): not an answer: An Intel simultaneous multithreading feature, not a chip.
+- Hyper-Threading is included (×1): not an answer: A phrase about a feature, not a processor.
+- Hyper-Threading is included in some models (×1): not an answer: A phrase about a feature, not a processor.
+- Hypercomputation (×1): not an answer: A theoretical computing concept, not a processor.
+- Hypercube (×1): not an answer: A network topology or geometric shape, not a processor.
+- I/O Acceleration Technology (×1): not an answer: An Intel I/O feature, not a processor.
+- IA-32 (×1): not an answer: An instruction set architecture, not a single-chip product.
+- IA-32 Execution Layer (×1): not an answer: A software emulation layer for Itanium, not a processor.
+- IA-64 (×1): not an answer: An instruction set architecture, not a single-chip product.
+- IBM (×1): not an answer: A company, not a processor.
+- IBM PC (×1): not an answer: A complete personal computer, not a single-chip CPU.
+- IBM PC AT (×1): not an answer: A complete personal computer, not a single-chip CPU.
+- IBM Q processors (×1): not an answer: A generic family of quantum processors, not a named commercial single-chip CPU.
+- IBM z9 (×1): not an answer: A mainframe system generation built from multi-chip processor modules, not a single-chip CPU.
+- IGP (×1): not an answer: A generic abbreviation for integrated graphics processor, not a named CPU.
+- II (×1): not an answer: A bare numeral that does not name a microprocessor.
+- III (×1): not an answer: A bare numeral that does not name a microprocessor.
+- IM Flash Technologies (×1): not an answer: A company making NAND flash memory, not a processor.
+- INS (×1): not an answer: An abbreviation with no matching named microprocessor.
+- IXP1200 (×1): **to the Inbox** as IXP1200 (race): Intel's single-chip network processor sold as a commercial product.
+- Improved version of Paxville MP (×1): not an answer: A descriptive phrase copied from page text, not a product name.
+- Initial version 80860XR Introduced February 26 (×1): not an answer: Page text with a date and a misspelled model number, not a product name.
+- Inside Films Inside (×1): not an answer: Unrelated text that names no microprocessor.
+- Instruction cache (×1): not an answer: A generic CPU component, not a named product.
+- Instruction decoder (×1): not an answer: A generic CPU component, not a named product.
+- Instruction pipelining (×1): not an answer: A design technique, not a named product.
+- Instruction set architectures (×1): not an answer: A general concept, not a named product.
+- Instruction sets (×1): not an answer: A general concept, not a named product.
+- Instruction unit (×1): not an answer: A generic CPU component, not a named product.
+- Instructions per cycle (×1): not an answer: A performance metric, not a processor.
+- Instructions per second (×1): not an answer: A performance metric, not a processor.
+- Integrated GPU Intel HD Graphics 4000 (×1): not an answer: A graphics unit built into a CPU, not a standalone named microprocessor.
+- Integrated GPU Intel HD Graphics 530 (×1): not an answer: A graphics unit built into a CPU, not a standalone named microprocessor.
+- Integrated HD GPU (×1): not an answer: A generic description of integrated graphics, not a named microprocessor.
+- Integrated circuit (×1): not an answer: A general category of chip, not a named microprocessor.
+- Integrated circuit 3D (×1): not an answer: A generic packaging term, not a named CPU.
+- Integrated memory controller (×1): not an answer: A CPU feature, not a named processor.
+- Intel "Broadwell (×1): already added to the Inbox earlier in this run: Intel's 14nm microarchitecture codename, used by commercial Core chips.
+- Intel "Cannon Lake (×1): **to the Inbox** as Intel Cannon Lake (race): Intel's 10nm microarchitecture, sold in very few commercial chips.
+- Intel "Sandy Bridge (×1): **to the Inbox** as Intel Sandy Bridge (leak): Intel's 2nd-generation Core microarchitecture, used by many commercial chips.
+- Intel "Westmere (×1): **to the Inbox** as Intel Westmere (race): Intel's 32nm microarchitecture, used by commercial Core and Xeon chips.
+- Intel 3 (×1): not an answer: A process node name, not a CPU.
+- Intel Architecture Labs (×1): not an answer: An Intel research division, not a processor.
+- Intel Celeron 220 (×1): **to the Inbox** as Intel Celeron 220 (heisenbug): A real budget Celeron model sold commercially.
+- Intel Celeron 420 (×1): **to the Inbox** as Intel Celeron 420 (heisenbug): A real budget Celeron model sold commercially.
+- Intel Celeron 430 (×1): **to the Inbox** as Intel Celeron 430 (heisenbug): A real budget Celeron model sold commercially.
+- Intel Celeron 440 (×1): **to the Inbox** as Intel Celeron 440 (heisenbug): A real budget Celeron model sold commercially.
+- Intel Celeron E1200 (×1): **to the Inbox** as Intel Celeron E1200 (heisenbug): A real Celeron E-series model sold commercially.
+- Intel Celeron E1400 (×1): **to the Inbox** as Intel Celeron E1400 (heisenbug): A real Celeron E-series model sold commercially.
+- Intel Celeron E1500 (×1): **to the Inbox** as Intel Celeron E1500 (heisenbug): A real Celeron E-series model sold commercially.
+- Intel Celeron E3200 (×1): **to the Inbox** as Intel Celeron E3200 (heisenbug): A real Celeron E-series model sold commercially.
+- Intel Celeron E3300 (×1): **to the Inbox** as Intel Celeron E3300 (heisenbug): A real Celeron E-series model sold commercially.
+- Intel Celeron E3400 (×1): **to the Inbox** as Intel Celeron E3400 (heisenbug): A real Celeron E-series model sold commercially.
+- Intel Clear Video (×1): not an answer: A video decoding technology, not a CPU.
+- Intel Cluster Ready (×1): not an answer: A certification program, not a processor.
+- Intel Compute Stick (×1): not an answer: A small PC product, not a microprocessor.
+- Intel Core Duo L2300 1.5 GHz (×1): **to the Inbox** as Intel Core Duo L2300 (heisenbug): A real low-voltage Core Duo model sold commercially.
+- Intel Core Duo L2400 1.66 GHz (×1): **to the Inbox** as Intel Core Duo L2400 (heisenbug): A real low-voltage Core Duo model sold commercially.
+- Intel Core Duo L2500 1.83 GHz (×1): **to the Inbox** as Intel Core Duo L2500 (heisenbug): A real low-voltage Core Duo model sold commercially.
+- Intel Core Duo T2050 1.6 GHz (×1): **to the Inbox** as Intel Core Duo T2050 (heisenbug): A real Core Duo model sold commercially.
+- Intel Core Duo T2080 1.73 GHz (×1): **to the Inbox** as Intel Core Duo T2080 (heisenbug): A real Yonah-era dual-core mobile Core Duo SKU sold by Intel.
+- Intel Core Duo T2300 1.66 GHz (×1): **to the Inbox** as Intel Core Duo T2300 (heisenbug): A real Yonah-era mobile Core Duo SKU sold by Intel.
+- Intel Core Duo T2300e 1.66 GHz (×1): **to the Inbox** as Intel Core Duo T2300E (heisenbug): A real low-power variant of the Core Duo T2300 sold by Intel.
+- Intel Core Duo T2400 1.83 GHz (×1): **to the Inbox** as Intel Core Duo T2400 (heisenbug): A real Yonah-era mobile Core Duo SKU sold by Intel.
+- Intel Core Duo T2450 2 GHz (×1): **to the Inbox** as Intel Core Duo T2450 (heisenbug): A real Yonah-era mobile Core Duo SKU sold by Intel.
+- Intel Core Duo T2500 2 GHz (×1): **to the Inbox** as Intel Core Duo T2500 (heisenbug): A real Yonah-era mobile Core Duo SKU sold by Intel.
+- Intel Core Duo T2600 2.16 GHz (×1): **to the Inbox** as Intel Core Duo T2600 (heisenbug): A real Yonah-era mobile Core Duo SKU sold by Intel.
+- Intel Core Duo U2500 1.2 GHz (×1): **to the Inbox** as Intel Core Duo U2500 (heisenbug): A real ultra-low-voltage Core Duo SKU sold by Intel.
+- Intel Core Solo T1200 1.5 GHz [ 33 ] (×1): **to the Inbox** as Intel Core Solo T1200 (heisenbug): A real Yonah-era single-core mobile Core Solo SKU sold by Intel; the bracketed text is citation residue.
+- Intel Core Solo T1300 1.66 GHz (×1): **to the Inbox** as Intel Core Solo T1300 (heisenbug): A real Yonah-era single-core mobile Core Solo SKU sold by Intel.
+- Intel Core Solo T1350 1.86 GHz (×1): **to the Inbox** as Intel Core Solo T1350 (heisenbug): A real Yonah-era single-core mobile Core Solo SKU sold by Intel.
+- Intel Corp. v. Advanced Micro Devices (×1): not an answer: A legal case, not a processor.
+- Intel Corp. v. Hamidi (×1): not an answer: A legal case, not a processor.
+- Intel Corporation Inc. v CPM United Kingdom Ltd (×1): not an answer: A legal case, not a processor.
+- Intel Developer Forum (×1): not an answer: A conference, not a processor.
+- Intel Display Power Saving Technology (×1): not an answer: A display power feature, not a processor.
+- Intel Extended Memory 64 Technology (×1): not an answer: An instruction-set extension, not a single-chip processor sold as a product.
+- Intel Extreme Masters (×1): not an answer: An esports tournament series, not a processor.
+- Intel Foundation Achievement Award (×1): not an answer: An award, not a processor.
+- Intel International Science and Engineering Fair (×1): not an answer: A science competition, not a processor.
+- Intel Iris Xe graphics (×1): not an answer: A graphics architecture, not a CPU.
+- Intel Management Engine (×1): not an answer: An embedded firmware subsystem, not a CPU sold as a product.
+- Intel Management Engine introduced (×1): not an answer: Page text, not a processor name.
+- Intel Mobile Communications (×1): not an answer: A former Intel business unit, not a processor.
+- Intel Modular Server System (×1): not an answer: A server chassis product, not a processor.
+- Intel Outstanding Researcher Award (×1): not an answer: An award, not a processor.
+- Intel OverDrive processor (×1): not an answer: A generic upgrade-chip product line name, not a specific named chip.
+- Intel PRO/Wireless (×1): not an answer: A wireless network adapter brand, not a CPU.
+- Intel Pentium E2140 (×1): **to the Inbox** as Intel Pentium E2140 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E2160 (×1): **to the Inbox** as Intel Pentium E2160 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E2180 (×1): **to the Inbox** as Intel Pentium E2180 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E2200 (×1): **to the Inbox** as Intel Pentium E2200 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E2210 (×1): **to the Inbox** as Intel Pentium E2210 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E5200 (×1): **to the Inbox** as Intel Pentium E5200 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E5300 (×1): **to the Inbox** as Intel Pentium E5300 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E5400 (×1): **to the Inbox** as Intel Pentium E5400 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E5500 (×1): **to the Inbox** as Intel Pentium E5500 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E5700 (×1): **to the Inbox** as Intel Pentium E5700 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E5800 (×1): **to the Inbox** as Intel Pentium E5800 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E6300 (×1): **to the Inbox** as Intel Pentium E6300 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E6500 (×1): **to the Inbox** as Intel Pentium E6500 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E6600 (×1): **to the Inbox** as Intel Pentium E6600 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Pentium E6700 (×1): **to the Inbox** as Intel Pentium E6700 (heisenbug): A real dual-core Pentium E-series LGA775 processor model.
+- Intel Processors information (×1): not an answer: A web page or documentation title, not a processor.
+- Intel Quick Sync Video (×1): not an answer: A video encoding feature of integrated graphics, not a CPU.
+- Intel SHA extensions (×1): not an answer: An instruction set extension, not a processor.
+- Intel Tera-Scale (×1): not an answer: A research architecture initiative, not a commercially sold processor.
+- Intel Trusted Execution Technology (×1): not an answer: A security feature, not a processor.
+- Intel Turbo Boost Technology (×1): not an answer: A clock-speed feature, not a processor.
+- Intel Upgrade Service (×1): not an answer: A customer upgrade program, not a processor.
+- Intel processors (×1): not an answer: Generic plural for a product family, not a single named microprocessor.
+- Intel system development kit (×1): not an answer: A development kit or toolset, not a CPU.
+- Intel740 (×1): not an answer: The i740 was a graphics accelerator, not a central processing unit.
+- Interrupt features were available (×1): not an answer: Page text fragment, not a processor name.
+- Introduced 16 March 2010 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced 3rd quarter (×1): not an answer: Page text fragment, not a processor name.
+- Introduced April (×1): not an answer: Page text fragment, not a processor name.
+- Introduced April 1 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced April 10 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced April 22 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced April 5 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced August 1994 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced August 23 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced December 13 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced February 1 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced February 20 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced February 2004 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced January (×1): not an answer: Page text fragment, not a processor name.
+- Introduced January 16 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced January 2010 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced January 21 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced July 2002 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced July 27 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced June 1 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced June 16 (×1): not an answer: Page text fragment, not a processor name.
+- Introduced June 26 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced June 29 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced June 8 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced March 1976 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced March 22 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced March 29 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced March 3 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced March 7 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced May 7 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced November (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced November 1 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced November 17 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced November 9 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced October 15 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced October 17 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced Q2'13 (×1): not an answer: A quarter-year phrase from page text, not a microprocessor name.
+- Introduced Q2'15 (×1): not an answer: A quarter-year phrase from page text, not a microprocessor name.
+- Introduced Q2'16 (×1): not an answer: A quarter-year phrase from page text, not a microprocessor name.
+- Introduced Q3'15 (×1): not an answer: A quarter-year phrase from page text, not a microprocessor name.
+- Introduced September (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced September 2003 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced September 8 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Introduced in 1974 by Intel (×1): not an answer: A sentence from page text, not a microprocessor name.
+- Introduced on January 7 (×1): not an answer: A date phrase from page text, not a microprocessor name.
+- Iris Xe Graphics (×1): not an answer: Intel's integrated GPU family, not a single-chip central processing unit.
+- Irwindale (×1): **to the Inbox** as Irwindale (race): Intel Pentium 4 processor core (Irwindale), sold commercially in 2005.
+- Irwindale Introduced 2004 (×1): not an answer: Page text with a date annotation, not a processor name.
+- Italics indicates an upcoming architecture (×1): not an answer: Page text from a processor table, not a processor name.
+- Itanium "Montecito (×1): **to the Inbox** as Itanium 2 Montecito (race): Intel Itanium 2 processor with the Montecito core, sold commercially.
+- Itanium "Poulson (×1): **to the Inbox** as Itanium 9500 Poulson (race): Intel Itanium processor with the Poulson core, sold commercially.
+- Itanium "Tukwila (×1): **to the Inbox** as Itanium 9300 Tukwila (race): Intel Itanium processor with the Tukwila core, sold commercially.
+- Ivy Bridge-based (×1): not an answer: A description of a microarchitecture family, not a named single chip.
+- JSTOR (×1): not an answer: A digital journal archive, not a processor.
+- JTAG (×1): not an answer: A debugging and test-access standard, not a processor.
+- Jaguar series APUs (×1): not an answer: A family description of AMD APUs on the Jaguar microarchitecture, not a single named chip.
+- K10 (×1): not an answer: An AMD microarchitecture codename covering many chips, not a single named processor.
+- K12 (×1): not an answer: A planned AMD core that was never sold as a product.
+- K6-2 (×1): the model's name 'AMD K6-2' is **in the Inbox only: still rejected in play**: AMD x86 processor sold commercially in 1998.
+- K6-III (×1): the model's name 'AMD K6-III' is **in the Inbox only: still rejected in play**: AMD x86 processor sold commercially in 1999.
+- K8 (×1): not an answer: An AMD microarchitecture codename covering many chips, not a single named processor.
+- K9 (×1): not an answer: An AMD codename for a core that was never released as a product.
+- KB (×1): not an answer: Not a processor name; it is an abbreviation like keyboard or kilobyte.
+- Kentsfield (×1): **to the Inbox** as Kentsfield (race): Intel Core 2 Quad processor codename, sold commercially in 2006.
+- L2 cache was 256 KB Advanced Transfer cache (×1): not an answer: Page text describing a cache, not a processor name.
+- L5508 (×1): **to the Inbox** as Intel Xeon L5508 (heisenbug): Low-power Intel Xeon processor of the Nehalem-EP line, sold commercially.
+- LGA 1151 (×1): not an answer: A CPU socket type, not a processor.
+- LGA 1200 (×1): not an answer: A CPU socket type, not a processor.
+- LGA 1700 (×1): not an answer: A CPU socket type, not a processor.
+- LGA 2066 (×1): not an answer: A CPU socket type, not a processor.
+- LGA 771 (×1): not an answer: A CPU socket type, not a processor.
+- LGA 775 (×1): not an answer: This is a CPU socket, not a microprocessor.
+- LPDDR5X (×1): not an answer: This is a memory standard, not a processor.
+- Lakefield (×1): **to the Inbox** as Lakefield (race): Intel's Lakefield was a commercially sold hybrid processor family, released as a single package.
+- Larrabee (×1): not an answer: Intel's Larrabee was a cancelled project that was never sold as a commercial product.
+- Later renamed Intel386 DX (×1): not an answer: This is page text, not a processor name.
+- Later renamed Intel386 SX (×1): not an answer: This is page text, not a processor name.
+- Later renamed the iAPX 188 (×1): not an answer: This is page text, not a processor name.
+- Later renamed the iAPX 86 [ 29 ] (×1): not an answer: This is page text with a citation marker, not a processor name.
+- Later renamed the iAPX 88 [ 29 ] (×1): not an answer: This is page text with a citation marker, not a processor name.
+- Later renamed to iAPX 186 (×1): not an answer: This is page text, not a processor name.
+- LatticeMico32 32-bit (×1): **to the Inbox** (judge unsure) as LatticeMico32 (race): A real Lattice soft-core processor, but it was licensed as FPGA IP rather than sold as a single chip, so membership is unclear.
+- LatticeMico8 8-bit (×1): **to the Inbox** (judge unsure) as LatticeMico8 (heisenbug): A real Lattice 8-bit soft-core processor, but it was licensed as FPGA IP rather than sold as a single chip, so membership is unclear.
+- Learn how and when to remove these messages (×1): not an answer: This is Wikipedia maintenance text, not a processor name.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance text, not a processor name.
+- Level 1 cache of 8 KB on chip (×1): not an answer: This is a description of a cache, not a processor name.
+- Lincroft (×1): **to the Inbox** as Lincroft (heisenbug): Intel's Lincroft was an Atom processor sold commercially in the Moorestown platform.
+- List of AMD Athlon 64 processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD Athlon X2 processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD Athlon XP processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD Athlon processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD CPU microarchitectures (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD Duron processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD FX processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD K5 processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD Opteron processors (×1): not an answer: This is a list page title, not a single processor.
+- List of AMD Phenom processors (×1): not an answer: A list page title, not a single named processor.
+- List of AMD Ryzen processors (×1): not an answer: A list page title, not a single named processor.
+- List of AMD Sempron processors (×1): not an answer: A list page title, not a single named processor.
+- List of AMD Turion processors (×1): not an answer: A list page title, not a single named processor.
+- List of AMD accelerated processing units (×1): not an answer: A list page title, not a single named processor.
+- List of AMD chipsets (×1): not an answer: A list page title, and chipsets are not CPUs.
+- List of AMD mobile processors (×1): not an answer: A list page title, not a single named processor.
+- List of AMD processors (×1): not an answer: A list page title, not a single named processor.
+- List of AMD processors with 3D graphics (×1): not an answer: A list page title, not a single named processor.
+- List of Freescale products (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Atom processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel CPU microarchitectures (×1): not an answer: A list page title, and microarchitectures are not products.
+- List of Intel Celeron processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core 2 processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core M processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core desktop processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core embedded processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core i3 processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core i5 processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core i7 processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core i9 processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core mobile processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Core processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Itanium processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Pentium 4 processors (×1): not an answer: A list page title, not a single named processor.
+- List of Intel Pentium D processors (×1): not an answer: A list page, not a single processor.
+- List of Intel Pentium II processors (×1): not an answer: A list page, not a single processor.
+- List of Intel Pentium III processors (×1): not an answer: A list page, not a single processor.
+- List of Intel Pentium M processors (×1): not an answer: A list page, not a single processor.
+- List of Intel Pentium Pro processors (×1): not an answer: A list page, not a single processor.
+- List of Intel Pentium processors (×1): not an answer: A list page, not a single processor.
+- List of Intel Xeon processors (×1): not an answer: A list page, not a single processor.
+- List of Intel cores (×1): not an answer: A list page of core designs, not a single processor.
+- List of Intel graphics processing units (×1): not an answer: A list page, not a CPU.
+- List of Intel manufacturing sites (×1): not an answer: A list page about factories, not a CPU.
+- List of Intel microprocessors (×1): not an answer: A list page, not a single processor.
+- List of Intel processors (×1): not an answer: A list page, not a single processor.
+- List of NXP products (×1): not an answer: A list page covering many product types, not a single processor.
+- List of PowerPC processors (×1): not an answer: A list page, not a single processor.
+- List of VIA C3 microprocessors (×1): not an answer: A list page, not a single processor.
+- List of VIA C7 microprocessors (×1): not an answer: A list page, not a single processor.
+- List of VIA Eden microprocessors (×1): not an answer: A list page, not a single processor.
+- List of VIA microprocessors (×1): not an answer: A list page, not a single processor.
+- List of mergers and acquisitions by Intel (×1): not an answer: A corporate history list, not a CPU.
+- List of quantum processors (×1): not an answer: A list page, not a single classical CPU.
+- List of semiconductor fabrication plants (×1): not an answer: A list of factories, not a CPU.
+- Litigation (×1): not an answer: A legal term, not a processor.
+- Logic gate Quantum (×1): not an answer: A logic-gate concept, not a commercial CPU.
+- Lucienne Ryzen 5000 APU series (×1): **to the Inbox** as Lucienne (heisenbug): AMD Zen 2 mobile APU codename, a single chip sold in Ryzen 5000U laptops.
+- Lynnfield (×1): **to the Inbox** as Lynnfield (race): Intel Nehalem-based quad-core desktop processor codename (Core i5/i7 700 series).
+- MB (×1): not an answer: Not a recognised named microprocessor; a bare abbreviation.
+- MCS-151 (×1): **to the Inbox** as MCS-151 (race): Intel MCS-151 is a real single-chip 8051-family microcontroller.
+- MCS-251 (×1): **to the Inbox** as MCS-251 (race): Intel MCS-251 is a real single-chip 8051-compatible 16/32-bit microcontroller.
+- MCS-48 (×1): **to the Inbox** as MCS-48 (leak): Intel MCS-48 is the real 8048 single-chip microcontroller family.
+- MCS-51 (×1): **to the Inbox** as MCS-51 (npe): Intel MCS-51 is the real 8051 single-chip microcontroller family.
+- MCS-96 (×1): **to the Inbox** as MCS-96 (leak): Intel MCS-96 is the real 8096 16-bit single-chip microcontroller family.
+- MIPS (×1): **to the Inbox** as MIPS (npe): MIPS is a real processor family (e.g. R2000) sold as commercial chips.
+- MIPS Computer Systems (×1): not an answer: A company name, not a processor.
+- MIPS Technologies (×1): not an answer: A company name, not a processor.
+- MIPS32 (×1): not an answer: An instruction set architecture specification, not a named chip product.
+- MMX (×1): not an answer: An instruction set extension, not a CPU.
+- MP (×1): not an answer: Not a named processor; too vague to be one.
+- MP version of Nocona (×1): **to the Inbox** as Potomac (heisenbug): Potomac was Intel's MP (multiprocessor) Xeon variant of the Nocona core.
+- MP version of Presler (×1): **to the Inbox** (judge unsure) as MP version of Presler (heisenbug): Unsure whether a named MP-variant chip based on Presler was sold.
+- MP-capable version of Paxville DP (×1): the model's name 'Paxville MP' is **in the Inbox only: still rejected in play**: Paxville MP is the real multiprocessor Xeon variant of the Paxville dual-core design.
+- Mac transition to Intel processors (×1): not an answer: A product-transition event, not a chip.
+- Madison 1.67 GHz (×1): the model's name 'Itanium 2 (Madison)' is already in the bank: Madison is the real Itanium 2 codename for a 1.67 GHz variant.
+- Many variants identified by two-letter suffixes (×1): not an answer: A description, not a named processor.
+- Math coprocessor on chip (×1): not an answer: A feature description, not a named processor.
+- Matisse Ryzen 3000 series (×1): **to the Inbox** as Matisse (race): Matisse is the real codename for the Ryzen 3000 desktop CPUs.
+- McKinley (×1): **to the Inbox** as Itanium 2 (McKinley) (leak): McKinley is the real Itanium 2 codename.
+- McKinley 900 MHz 1.5 MB cache (×1): the model's name 'Itanium 2 (McKinley)' is **in the Inbox only: still rejected in play**: A real McKinley-based Itanium 2 variant with a 900 MHz clock and 1.5 MB cache.
+- Memory access NUMA (×1): not an answer: A memory architecture concept, not a processor.
+- Memory address register (×1): not an answer: A CPU register concept, not a named processor.
+- Memory dependence prediction (×1): not an answer: A technique, not a named processor.
+- Memory hierarchy (×1): not an answer: A memory-organisation concept, not a processor.
+- Memory hierarchy Virtual memory (×1): not an answer: A memory-organisation concept string, not a processor.
+- Memory management unit (×1): not an answer: A generic component category, not a named CPU.
+- Mendocino (×1): **to the Inbox** as Mendocino (race): AMD's Mendocino codename for Ryzen mobile APUs, a commercial single-chip CPU.
+- Merom-L 65 nm process technology 64 KB L1 cache (×1): not an answer: Spec text pasted from a table, not a clean processor name.
+- Merrifield (×1): **to the Inbox** as Merrifield (race): Intel's Merrifield codename for Atom Z34xx mobile SoCs.
+- Micro-FCBGA (×1): not an answer: A chip package type, not a processor.
+- Micro-FCPGA (×1): not an answer: A chip package type, not a processor.
+- MicroBlaze 32-bit (×1): the model's name 'MicroBlaze' is already in the bank: Xilinx MicroBlaze is a real soft-core processor, but it is FPGA IP rather than a standalone single chip, so the reviewer should decide.
+- MicroVax II 78032 (×1): the model's name 'MicroVAX 78032' is already in the bank: DEC's MicroVAX 78032 was a real single-chip VAX CPU.
+- Microarchitecture (×1): not an answer: A design concept, not a named processor.
+- Microarchitectures (×1): not an answer: A design concept, not a named processor.
+- Microcoded operating system primitives (×1): not an answer: A description of a technique, not a processor.
+- Microprocessor chronology (×1): not an answer: A page title, not a processor.
+- Microprocessor § History (×1): not an answer: Page section text, not a processor.
+- Microprocessor/Co-processor/Microcontroller families (×1): not an answer: A category heading, not a processor.
+- Milan Epyc 7003 series (×1): **to the Inbox** as AMD EPYC 7003 series (Milan) (leak): AMD's EPYC 7003 server CPU series, codenamed Milan, is a real commercial product line.
+- Milan-X Epyc 7003X series (×1): **to the Inbox** as AMD EPYC 7003X series (Milan-X) (race): AMD's 3D V-Cache EPYC 7003X series, codenamed Milan-X, is a real commercial product line.
+- Mobile Athlon 64 (×1): **to the Inbox** as AMD Mobile Athlon 64 (leak): A real AMD commercial laptop CPU line.
+- Mobile Athlon XP (×1): **to the Inbox** as AMD Mobile Athlon XP (leak): A real AMD commercial laptop CPU line.
+- Mobile CPUs Celeron 32nnU (×1): not an answer: A page-title fragment with placeholder notation, not a processor name.
+- Mobileye (×1): not an answer: A company name, not a processor.
+- Montecito (×1): **to the Inbox** as Montecito (race): Intel's Montecito codename for dual-core Itanium 2 9000-series CPUs.
+- Montvale (×1): **to the Inbox** as Montvale (heisenbug): Intel's Montvale codename for Itanium 9300-series CPUs.
+- Moorefield (×1): **to the Inbox** as Moorefield (race): Intel's Moorefield codename for Atom Z25xx-series smartphone SoCs.
+- Mostly compatible with AMD 's AMD64 architecture (×1): not an answer: This is descriptive page text, not the name of a CPU.
+- Motorola 68000 series (×1): the model's name 'Motorola 68000' is already in the bank: The Motorola 68000 is a well-known single-chip 16/32-bit microprocessor sold commercially.
+- Multi-chip module (×1): not an answer: This is a packaging category, not a named single-chip CPU.
+- Multichip Module (×1): not an answer: This is a packaging category, not a named single-chip CPU.
+- N100 (×1): **to the Inbox** as Intel N100 (race): The Intel N100 is a real single-chip processor from the Alder Lake-N line sold commercially.
+- N150 (×1): **to the Inbox** as Intel N150 (race): The Intel N150 is a real single-chip Twin Lake processor sold commercially.
+- N200 (×1): **to the Inbox** as Intel N200 (race): The Intel N200 is a real single-chip Twin Lake processor sold commercially.
+- N250 (×1): **to the Inbox** (judge unsure) as Intel N250 (race): I am not certain an Intel N250 exists as a named commercial chip.
+- N300 (×1): **to the Inbox** (judge unsure) as Intel N300 (race): I am not certain an Intel N300 exists as a named commercial chip.
+- N305 (×1): **to the Inbox** as Intel N305 (race): The Intel N305 is a real single-chip Alder Lake-N processor sold commercially.
+- N3350 (×1): **to the Inbox** as Intel Celeron N3350 (race): The Intel Celeron N3350 is a real single-chip Apollo Lake processor sold commercially.
+- N350 (×1): **to the Inbox** as Intel N350 (race): The Intel N350 is a real single-chip Twin Lake processor sold commercially.
+- N355 (×1): **to the Inbox** as Intel N355 (race): The Intel N355 is a real single-chip Twin Lake processor sold commercially.
+- N50 (×1): **to the Inbox** (judge unsure) as N50 (race): I do not recognise a named commercial single-chip CPU called N50.
+- N95 (×1): **to the Inbox** as Intel N95 (race): The Intel N95 is a real single-chip Jasper Lake processor sold commercially.
+- N97 (×1): **to the Inbox** as Intel N97 (race): The Intel N97 is a real single-chip Alder Lake-N processor sold commercially.
+- NEC V25 (×1): **to the Inbox** as NEC V25 (race): The NEC V25 is a real single-chip 16-bit microprocessor sold commercially.
+- NEC V40 (×1): **to the Inbox** as NEC V40 (race): The NEC V40 is a real single-chip 16-bit microprocessor sold commercially.
+- NEC V50 (×1): **to the Inbox** as NEC V50 (race): The NEC V50 is a real single-chip 16-bit microprocessor sold commercially.
+- NPU (×1): not an answer: A neural processing unit is a generic category, not a named CPU.
+- Naples Epyc 7001 series (×1): not an answer: This is a multi-die AMD server product line, not a single-chip CPU.
+- Narrower buses enable low-cost 32-bit processing (×1): not an answer: This is descriptive page text, not the name of a CPU.
+- National Semiconductor (×1): not an answer: This is a company name, not a named CPU.
+- National Semiconductor NS32000 (×1): **to the Inbox** as National Semiconductor NS32000 (heisenbug): The NS32000 is a real National Semiconductor single-chip microprocessor family sold commercially.
+- Nehalem Westmere (×1): not an answer: These are Intel microarchitecture codenames, not a single named commercial CPU.
+- Nehalem-based (×1): not an answer: Names a microarchitecture family, not a specific single-chip product.
+- NetBurst (×1): not an answer: Names a microarchitecture, not a specific chip.
+- NetBurst-based (×1): not an answer: Describes a microarchitecture family, not a specific chip.
+- Network on a chip (×1): not an answer: A design concept (NoC), not a named processor.
+- Network processor (×1): not an answer: A generic category of chip, not a named product.
+- New instruction set (×1): not an answer: Not a processor at all.
+- No Hyper-Threading (×1): not an answer: A negation, not a processor name.
+- No Integrated GPU (×1): not an answer: A negation, not a processor name.
+- No integrated GPU (×1): not an answer: A negation, not a processor name.
+- No math co-processor (×1): not an answer: A negation, not a processor name.
+- Nocona Introduced 2004 (×1): the model's name 'Nocona' is already in the bank: Nocona is Intel's 2004 Xeon codename for a real commercial CPU; the trailing text is extraneous.
+- Nondeterministic Turing machine (×1): not an answer: A theoretical model of computation, not a physical processor.
+- Northwood (×1): **to the Inbox** as Northwood (race): Northwood is the Intel Pentium 4 core/codename for a real commercial CPU.
+- Notes sandpile.org for x86 processor information (×1): not an answer: Reference-page text, not a processor name.
+- OPD Mini Processor (×1): **to the Inbox** (judge unsure) as OPD Mini Processor (heisenbug): Not recognised as a known commercial microprocessor; needs reviewer check.
+- OS (×1): not an answer: An operating system, not a processor.
+- OS/2 (×1): not an answer: An operating system, not a processor.
+- OTP (×1): not an answer: A memory/programming technology acronym, not a processor.
+- Object/capability architecture (×1): not an answer: A design approach, not a named chip.
+- Official designation now Xeon (×1): not an answer: Page text about a product line, not a specific chip name.
+- Officially named Intel486 DX (×1): the model's name 'Intel486 DX' is already in the bank: Intel486 DX is a real commercial single-chip CPU; the prefix is extraneous.
+- Officially named Intel486 DX2 (×1): the model's name 'Intel486 DX2' is already in the bank: Intel486 DX2 is a real commercial single-chip CPU; the prefix is extraneous.
+- Officially named Intel486 DX4 (×1): the model's name 'Intel486 DX4' is already in the bank: Intel486 DX4 is a real commercial single-chip CPU; the prefix is extraneous.
+- Officially named Intel486 SL (×1): **to the Inbox** as Intel486 SL (race): Intel486 SL is a real commercial single-chip CPU; the prefix is extraneous.
+- Officially named Intel486 SX (×1): the model's name 'Intel486 SX' is already in the bank: Intel486 SX is a real commercial single-chip CPU; the prefix is extraneous.
+- Omni-Path (×1): not an answer: Intel Omni-Path is a high-performance fabric interconnect, not a CPU.
+- On-chip peripherals (×1): not an answer: A generic architectural feature, not a named processor.
+- One terabyte virtual address space (×1): not an answer: A specification attribute, not a named processor.
+- Operand forwarding (×1): not an answer: A pipeline technique, not a named processor.
+- Opteron "Athens (×1): **to the Inbox** (judge unsure) as AMD Opteron Athens (heisenbug): I am not confident Athens is a recognised Opteron codename or a commercial single-chip product.
+- Opteron "Barcelona (×1): **to the Inbox** as AMD Opteron Barcelona (race): AMD's 2007 quad-core K10 Opteron, a commercially sold single-chip CPU.
+- Opteron "Istanbul (×1): **to the Inbox** as AMD Opteron Istanbul (race): AMD's six-core K10 Opteron, a commercially sold single-chip CPU.
+- Opteron "Magny-cours (×1): not an answer: Magny-Cours packages two six-core dies on one multi-chip module, so it is not a single-chip CPU.
+- Opteron "Shanghai (×1): **to the Inbox** as AMD Opteron Shanghai (race): AMD's 45nm quad-core K10 Opteron, a commercially sold single-chip CPU.
+- Organic Land Grid Array (×1): not an answer: A chip packaging technology, not a processor.
+- Originally designed to be used in Busicom calculator (×1): not an answer: A description of the Intel 4004, not a processor name.
+- Orthogonal instruction set (×1): not an answer: A design concept, not a named processor.
+- OverDrive (×1): **to the Inbox** (judge unsure) as OverDrive (leak): Intel's OverDrive is an upgrade-processor brand rather than a specific chip, so I cannot tell if it qualifies.
+- P5 (×1): **to the Inbox** as Intel P5 (race): Intel's codename for the original Pentium microarchitecture, used in commercially sold single-chip CPUs.
+- P54C (×1): **to the Inbox** as Intel P54C (heisenbug): Intel's 0.35-micron Pentium variant, a commercially sold single-chip CPU.
+- P54CS (×1): **to the Inbox** as Intel P54CS (heisenbug): Intel's 0.35-micron Pentium variant, a commercially sold single-chip CPU.
+- P55C (×1): **to the Inbox** as Intel P55C (race): Intel's Pentium MMX, a commercially sold single-chip CPU.
+- P6 (×1): **to the Inbox** as Intel P6 (race): Intel's P6 microarchitecture, used in the Pentium Pro and later commercially sold CPUs.
+- P6-based (×1): not an answer: A descriptive qualifier rather than a named processor.
+- PA-7000 PA-RISC Version 1.0 (×1): **to the Inbox** as HP PA-7000 (heisenbug): HP's PA-RISC processor, sold in HP 9000 workstations.
+- PA-7100 PA-RISC Version 1.1 (×1): **to the Inbox** as HP PA-7100 (heisenbug): HP's PA-RISC processor, sold in HP 9000 systems.
+- PA-8000 PA-RISC Version 2.0 (×1): **to the Inbox** as HP PA-8000 (heisenbug): HP's first 64-bit PA-RISC processor, sold commercially.
+- PII Xeon Variants 400 MHz introduced June 29 (×1): not an answer: Page text describing a product rather than naming one.
+- PIII Xeon Introduced October 25 (×1): not an answer: Page text describing a product rather than naming one.
+- PMOS (×1): not an answer: A transistor technology, not a processor.
+- POWER2 Super Chip (×1): **to the Inbox** as IBM POWER2 Super Chip (P2SC) (race): IBM's single-chip implementation of the POWER2 architecture, sold commercially.
+- PS/2 (×1): not an answer: IBM PS/2 is a line of computers, not a CPU.
+- Package dimensions 2.16 in × 2.16 in (×1): not an answer: Package specification text, not a processor name.
+- Package on a package (×1): not an answer: Packaging description, not a processor name.
+- Panther Lake High Power (×1): **to the Inbox** (judge unsure) as Panther Lake High Power (race): Panther Lake is a real Intel family, but the 'High Power' suffix and multi-tile design make it unclear.
+- Pascal MicroEngine (×1): **to the Inbox** as Western Digital Pascal MicroEngine (race): Western Digital's single-chip P-code microprocessor, sold commercially in the 1980s.
+- Penryn-3M (×1): **to the Inbox** as Intel Penryn-3M (race): Single-die Intel Penryn-family Core 2 variant with 3MB cache.
+- Penryn-L (×1): **to the Inbox** as Intel Penryn-L (race): Low-voltage single-die Intel Penryn-family Core 2 variant.
+- Penryn-QC (×1): **to the Inbox** (judge unsure) as Penryn-QC (race): Quad-core Penryn (Yorkfield) is a two-die package, so single-chip status is doubtful.
+- Pentium Dual-Core (×1): **to the Inbox** as Intel Pentium Dual-Core (npe): Intel's commercial Pentium-branded dual-core processors.
+- Pentium Extreme Edition (×1): **to the Inbox** as Intel Pentium Extreme Edition (leak): Intel's high-end Pentium 4 and Pentium D Extreme Edition processors.
+- Pentium Original i586 (×1): **to the Inbox** as Intel Pentium (P5, i586) (npe): The original Intel Pentium, also known as the P5 or i586.
+- Pentium Pro with MMX and improved 16-bit performance (×1): not an answer: Page-text description; the Pentium Pro had no MMX, so this is not a chip name.
+- Pentium with MMX Technology (×1): **to the Inbox** as Intel Pentium MMX (leak): Intel's Pentium MMX (P55C) processor, sold commercially.
+- Performance acceleration technology (×1): not an answer: Generic feature description, not a processor.
+- Performance increase of 60% over similarly clocked Prescott (×1): not an answer: Benchmark sentence, not a processor name.
+- Performance per watt (×1): not an answer: Metric, not a processor name.
+- Physics processing unit (×1): not an answer: Generic device category, not a named chip.
+- Pineview (×1): **to the Inbox** as Intel Pineview (race): Intel's Atom codename for the N450 and D510 family, sold commercially.
+- Pinnacle Ridge Ryzen 2000 series (×1): **to the Inbox** as AMD Pinnacle Ridge (Ryzen 2000 series) (race): AMD's Zen+ codename for the Ryzen 2000-series desktop processors.
+- Pipelined processing (×1): not an answer: Design technique, not a processor.
+- Pipelining Scalar (×1): not an answer: Architecture description, not a named processor.
+- Potomac Introduced April 2005 (×1): **to the Inbox** (judge unsure) as Potomac Introduced April 2005 (race): Potomac may be an Intel Xeon codename, but the appended date text makes the entry unclear.
+- Power <1 watt in battery optimized mode (×1): not an answer: Power specification text, not a processor name.
+- Power management (×1): not an answer: Feature category, not a processor name.
+- Precursor to Pentium II and III (×1): not an answer: Descriptive page text, not a named processor.
+- Predominantly used in embedded systems (×1): not an answer: Descriptive page text, not a named processor.
+- Prescott (×1): **to the Inbox** as Prescott (leak): Intel Pentium 4 core codename (90 nm), a named commercial CPU core.
+- Prescott-2M built on 0.09 μm (×1): **to the Inbox** as Prescott-2M (race): Real Intel Pentium 4 Prescott-2M core revision; the trailing process note is extra text.
+- Prestonia (×1): **to the Inbox** as Prestonia (heisenbug): Intel Xeon core codename (130 nm), a named commercial processor core.
+- Primarily used in server systems (×1): not an answer: Descriptive page text, not a named processor.
+- Probabilistic Turing machine (×1): not an answer: Theoretical computation model, not a physical microprocessor.
+- Processor Family (×1): not an answer: Generic term, not a named processor.
+- Processor branding (×1): not an answer: Generic marketing term, not a named processor.
+- Processor branding and model (×1): not an answer: Generic marketing term, not a named processor.
+- Processor design (×1): not an answer: Generic term, not a named processor.
+- Processor family (×1): not an answer: Generic term, not a named processor.
+- Processor package Organic Land Grid Array 603 (×1): not an answer: Packaging spec text, not a named processor.
+- Processor package Style was PGA423 (×1): not an answer: Packaging spec text, not a named processor.
+- Processor performance (×1): not an answer: Generic term, not a named processor.
+- Processor register (×1): not an answer: Hardware component, not a named processor.
+- Processor technologies (×1): not an answer: Generic term, not a named processor.
+- Processors (×1): not an answer: Generic plural, not a named processor.
+- Process–architecture–optimization model (×1): not an answer: Intel's development strategy model, not a processor.
+- Products (×1): not an answer: Generic term, not a named processor.
+- Program memory 4 KB (×1): not an answer: Specification text, not a named processor.
+- Programmable memory size (×1): not an answer: Generic term, not a named processor.
+- Programming Textfiles (×1): not an answer: Not a processor.
+- Puma series APUs (×1): **to the Inbox** as AMD Puma (race): AMD Puma is a named mobile APU/CPU core family (e.g., Beema, Mullins).
+- Quad-core (×1): not an answer: Core count descriptor, not a named processor.
+- Quantum cellular automaton (×1): not an answer: A computational model, not a microprocessor.
+- QuickPath (×1): not an answer: An interconnect technology, not a CPU.
+- QuickPath up to 6.4 GT/s (×1): not an answer: A bus interconnect specification, not a CPU.
+- RAM (×1): not an answer: A memory type, not a processor.
+- RCL/RCR/ROL/ROR/SHL/SHR/SAL/SAR reg (×1): not an answer: A list of instruction mnemonics, not a processor.
+- RDIMM (×1): not an answer: A memory module type, not a processor.
+- RISC (×1): not an answer: A design philosophy, not a named chip.
+- RISC -like 32-bit architecture (×1): not an answer: A generic description, not a named product.
+- RISC Single Chip (×1): **to the Inbox** as IBM RSC (heisenbug): IBM's RISC Single Chip (RSC) was a single-chip POWER-architecture CPU sold in RS/6000 systems.
+- ROM (×1): not an answer: A memory type, not a processor.
+- Radio Shack Model 100 portable (×1): not an answer: A portable computer, not a microprocessor.
+- Random-access stored program (×1): not an answer: A theoretical computational model, not a processor.
+- Rangeley (×1): **to the Inbox** as Intel Rangeley (race): Intel's codename for the Atom C2000 series SoC, sold commercially.
+- Raphael Ryzen 7000 series (×1): **to the Inbox** as AMD Raphael (race): AMD's codename for the Ryzen 7000 desktop CPU family.
+- RapidCAD (×1): not an answer: A CAD software product, not a processor.
+- Raptor Lake-H Re-Refresh (×1): **to the Inbox** (judge unsure) as Raptor Lake-H Re-Refresh (heisenbug): Not recognised as a named Intel product line; Raptor Lake-H Refresh exists but this variant is unconfirmed.
+- Raptor Lake-HX Refresh (×1): **to the Inbox** as Intel Raptor Lake-HX Refresh (race): Intel's mobile high-performance refresh of the Raptor Lake family, sold commercially.
+- Raptor Lake-S Refresh (×1): **to the Inbox** as Intel Raptor Lake-S Refresh (race): Intel's desktop refresh of the Raptor Lake family, sold commercially.
+- Raptor Lake-U Re-Refresh (×1): **to the Inbox** (judge unsure) as Raptor Lake-U Re-Refresh (heisenbug): Not recognised as a named Intel product line; the Raptor Lake-U Refresh is real but this variant is unconfirmed.
+- Raptor Lake-U Refresh (×1): **to the Inbox** as Intel Raptor Lake-U Refresh (race): Intel's low-power mobile refresh of the Raptor Lake family, sold commercially.
+- Re-Refreshes of Raptor Lake-H (×1): **to the Inbox** (judge unsure) as Re-Refreshes of Raptor Lake-H (heisenbug): A plural description of variants that is not recognised as a named product.
+- Re-Refreshes of Raptor Lake-U (×1): **to the Inbox** (judge unsure) as Re-Refreshes of Raptor Lake-U (heisenbug): A plural description of variants that is not recognised as a named product.
+- Recon Instruments (×1): not an answer: A company making wearable displays, not a processor.
+- Regeneron Science Talent Search (×1): not an answer: A science competition, not a processor.
+- Register machines (×1): not an answer: A theoretical computational model, not a processor.
+- Register machines Counter (×1): not an answer: A computing concept or description, not a named microprocessor.
+- Register renaming (×1): not an answer: A CPU technique, not a named microprocessor.
+- Released July 2002 (×1): not an answer: A release date, not a processor name.
+- Rembrandt Ryzen 6000 series (×1): **to the Inbox** as AMD Ryzen 6000 series (Rembrandt) (race): Rembrandt is the codename for AMD's Ryzen 6000 mobile APU line, a commercial single-chip CPU family.
+- Rembrandt-R Ryzen 7035 series (×1): **to the Inbox** as AMD Ryzen 7035 series (Rembrandt-R) (race): Rembrandt-R is the codename for AMD's Ryzen 7035 mobile APU line, a commercial single-chip CPU family.
+- Replaced by much more successful 80386EX from 1994 (×1): not an answer: A description of a predecessor, not a processor name.
+- Required two support chips versus 20 for the 8008 (×1): not an answer: A description of chip counts, not a processor name.
+- Reservation station (×1): not an answer: A CPU internal component, not a named microprocessor.
+- Revised data prefetch unit (×1): not an answer: A CPU internal component description, not a named microprocessor.
+- Rome Epyc 7002 series (×1): **to the Inbox** as AMD EPYC 7002 series (Rome) (race): Rome is the codename for AMD's EPYC 7002 server CPU line, a commercial processor family.
+- Runs at twice the speed of the external bus (×1): not an answer: A technical description, not a processor name.
+- Runs on 3.3 volts (×1): not an answer: A description of operating voltage, not a processor name.
+- Ryzen 1000 series (×1): **to the Inbox** as AMD Ryzen 1000 series (npe): A named commercial AMD CPU product line.
+- Ryzen 2000 series (×1): **to the Inbox** as AMD Ryzen 2000 series (npe): A named commercial AMD CPU product line.
+- Ryzen 3000 APU series (×1): **to the Inbox** as AMD Ryzen 3000 APU series (leak): A named commercial AMD APU product line, a single-chip CPU with integrated graphics.
+- Ryzen 3000 series (×1): **to the Inbox** as AMD Ryzen 3000 series (npe): A named commercial AMD CPU product line.
+- Ryzen 5000 APU series (×1): **to the Inbox** as AMD Ryzen 5000 APU series (leak): A named commercial AMD APU product line, a single-chip CPU with integrated graphics.
+- Ryzen 5000 series (×1): **to the Inbox** as AMD Ryzen 5000 series (npe): A named commercial AMD CPU product line.
+- Ryzen 6000 series (×1): **to the Inbox** as AMD Ryzen 6000 series (leak): A named commercial AMD CPU product line.
+- Ryzen 7000 series (×1): **to the Inbox** as AMD Ryzen 7000 series (npe): A named commercial AMD CPU product line.
+- Ryzen 7020 APU series (×1): **to the Inbox** as AMD Ryzen 7020 APU series (race): A named commercial AMD mobile APU product line, a single-chip CPU.
+- Ryzen 7030 series (×1): **to the Inbox** as AMD Ryzen 7030 series (race): A named commercial AMD mobile APU product line, a single-chip CPU.
+- Ryzen 7035 series (×1): **to the Inbox** as AMD Ryzen 7035 series (race): A named commercial AMD mobile APU product line, a single-chip CPU.
+- Ryzen 7040 series (×1): **to the Inbox** as AMD Ryzen 7040 series (leak): A named commercial AMD mobile APU product line, a single-chip CPU.
+- Ryzen 7045 series (×1): already added to the Inbox earlier in this run: A named commercial AMD mobile CPU product line.
+- Ryzen 8000 APU series (×1): **to the Inbox** as Ryzen 8000 APU series (race): AMD's Ryzen 8000-series APUs are real commercial single-chip CPUs with integrated graphics.
+- Ryzen 8040/8045 series (×1): **to the Inbox** as Ryzen 8040/8045 series (race): AMD's Ryzen 8040 and 8045 mobile processor series are real commercial single-chip CPUs.
+- Ryzen 9000 series (×1): **to the Inbox** as Ryzen 9000 series (leak): AMD's Zen 5-based Ryzen 9000 desktop processor series is a real commercial CPU line.
+- Ryzen AI 300 series (×1): **to the Inbox** as Ryzen AI 300 series (race): AMD's Ryzen AI 300 mobile processor series is a real commercial single-chip CPU line.
+- Ryzen Threadripper 1000 series (×1): **to the Inbox** as Ryzen Threadripper 1000 series (leak): AMD's first-generation Ryzen Threadripper high-end desktop processor series is real.
+- Ryzen Threadripper 2000 series (×1): **to the Inbox** as Ryzen Threadripper 2000 series (race): AMD's second-generation Ryzen Threadripper processor series is real.
+- Ryzen Threadripper 3000 series (×1): **to the Inbox** as Ryzen Threadripper 3000 series (race): AMD's third-generation Ryzen Threadripper processor series is real.
+- Ryzen Threadripper 5000 series (×1): **to the Inbox** as Ryzen Threadripper 5000 series (race): AMD's Ryzen Threadripper 5000 series (including the WX line) is a real commercial CPU series.
+- Ryzen Threadripper 7000 series (×1): **to the Inbox** as Ryzen Threadripper 7000 series (race): AMD's Ryzen Threadripper 7000 series is a real commercial CPU line.
+- SIMD (×1): not an answer: SIMD is a class of parallel instructions, not a named processor.
+- SIMD Array processing (×1): not an answer: This describes a processing technique, not a named processor.
+- SL (×1): **to the Inbox** (judge unsure) as SL (heisenbug): I do not recognise a microprocessor by this name, so it needs review.
+- SSE2 (×1): not an answer: SSE2 is an x86 SIMD instruction set extension, not a processor.
+- SSE2 SIMD Extensions (×1): not an answer: This is an instruction set extension, not a processor.
+- SSE2 SIMD instructions (×1): not an answer: This is an instruction set, not a processor.
+- SSE3 (×1): not an answer: SSE3 is an x86 instruction set extension, not a processor.
+- SSE3 SIMD instructions (×1): not an answer: This is an instruction set, not a processor.
+- SSE4 (×1): not an answer: SSE4 is an x86 instruction set extension, not a processor.
+- SSE4 SIMD instructions (×1): not an answer: This is an instruction set, not a processor.
+- SSSE3 (×1): not an answer: SSSE3 is an x86 instruction set extension, not a processor.
+- SSSE3 SIMD instructions (×1): not an answer: This is an instruction set, not a processor.
+- SW-1 / SW-2 / SW-3 / SW1600 (×1): **to the Inbox** as SW-1 / SW-2 / SW-3 / SW1600 (heisenbug): These are real Chinese Sunway/Shenwei processor models, though the guess lists several at once.
+- SW-1 / SW-2 / SW-3 / SW1600 / SW26010 (×1): **to the Inbox** as SW-1 / SW-2 / SW-3 / SW1600 / SW26010 (heisenbug): These are real Sunway processor models, including the SW26010 used in TaihuLight, though the guess lists several at once.
+- SX (×1): **to the Inbox** (judge unsure) as SX (heisenbug): SX may refer to NEC's SX vector processor series, but the name alone is too ambiguous to confirm.
+- Saltwell (×1): **to the Inbox** as Saltwell (race): Intel's Saltwell is a real Atom core design used in commercially sold single-chip CPUs.
+- Same features as Conroe (×1): not an answer: A phrase describing another chip, not a named processor.
+- Same features as Conroe but with 4 CPU cores (×1): not an answer: A descriptive sentence, not a named processor.
+- Same features as Prescott with the addition of (×1): not an answer: An incomplete descriptive phrase, not a named processor.
+- Same features as Prescott-2M (×1): not an answer: A descriptive phrase, not a named processor.
+- Same features as Wolfdale (×1): not an answer: A descriptive phrase, not a named processor.
+- Sandia National Laboratory (×1): not an answer: A research laboratory, not a processor.
+- Sandy Bridge Ivy Bridge (×1): not an answer: Two microarchitecture names run together, not a single named chip.
+- Sandy Bridge-EP-8 (×1): **to the Inbox** (judge unsure) as Sandy Bridge-EP-8 (heisenbug): Sandy Bridge-EP is a real Xeon platform, but the '-8' suffix is not a recognised product name.
+- Sandy Bridge-HE-4 (×1): **to the Inbox** (judge unsure) as Sandy Bridge-HE-4 (heisenbug): The '-HE' designation is unfamiliar and the '-4' suffix does not match a known product.
+- Sandy Bridge-based (×1): not an answer: A descriptive adjective phrase, not a named processor.
+- Santa Rosa platform (×1): not an answer: Intel's Santa Rosa was a laptop platform of several chips, not a single-chip CPU.
+- Saturn Nibble CPU (×1): **to the Inbox** (judge unsure) as Saturn Nibble CPU (heisenbug): Saturn was HP's 4-bit calculator processor, but 'Nibble CPU' is not a name I can confirm.
+- Scratchpad memory (×1): not an answer: A type of memory, not a named processor.
+- Secondary storage (×1): not an answer: A category of storage, not a processor.
+- Secure cryptoprocessor (×1): not an answer: A generic category, not a named processor.
+- See 1.4 and 1.5 chips for details (×1): not an answer: Page text, not a processor name.
+- See main entries Introduced April 2000 (×1): not an answer: Page text, not a processor name.
+- See the 1.4 and 1.5 chips for details (×1): not an answer: Page text, not a processor name.
+- Semiconductor device fabrication (×1): not an answer: A manufacturing process, not a processor.
+- Serial I/O units (×1): not an answer: Generic I/O hardware, not a named processor.
+- Server processors (×1): not an answer: A generic category, not a named processor.
+- Siena Epyc 8004 series (×1): **to the Inbox** as AMD EPYC 8004 Siena (race): A real AMD EPYC 8004 'Siena' series of commercial server CPUs.
+- Significantly more successful than the 80376 (×1): not an answer: A sentence fragment, not a processor name.
+- Silvaco Data Systems v. Intel Corp (×1): not an answer: A legal case name, not a processor.
+- Silvermont (×1): not an answer: Intel's Silvermont is a microarchitecture used across several chips, not a single named chip.
+- Silvermont Airmont (×1): not an answer: Two Intel microarchitecture codenames combined, not a single named chip.
+- Simple Firmware Interface (×1): not an answer: A firmware specification, not a processor.
+- Simultaneous Hyperthreading (×1): not an answer: A CPU technique, not a named chip.
+- Simultaneous and heterogenous (×1): not an answer: A phrase that names no processor.
+- Singapore Teleview (×1): not an answer: A Singapore videotex information service, not a processor.
+- Single accumulator Harvard architecture (×1): not an answer: A generic architecture description, not a named chip.
+- Single-chip Cloud Computer (×1): not an answer: Intel's SCC was a research prototype and was not sold as a commercial product.
+- Skylake Cannon Lake (×1): not an answer: Two Intel microarchitecture codenames combined, not a single named chip.
+- Skylake-X (×1): **to the Inbox** as Skylake-X (leak): Intel's Skylake-X is a named high-end desktop CPU line sold commercially.
+- Skylake-based (×1): not an answer: A descriptive phrase, not a processor name.
+- Slot 1 (×1): not an answer: Intel's Slot 1 is a physical connector for cartridge CPUs, not a processor.
+- Slot A (×1): not an answer: AMD's Slot A is a physical connector for cartridge CPUs, not a processor.
+- Smithfield (×1): **to the Inbox** as Smithfield (race): Intel's codename for the dual-core Pentium D 800-series desktop processors.
+- Socket 2011-v3 LGA (×1): not an answer: A CPU socket (interface), not a microprocessor.
+- Socket 3 168-pin PGA Package (×1): not an answer: A CPU socket/package, not a microprocessor.
+- Socket 4 273 pin PGA Package (×1): not an answer: A CPU socket/package, not a microprocessor.
+- Socket 7 296/321 pin PGA (×1): not an answer: A CPU socket/package, not a microprocessor.
+- Socket 8 processor package (×1): not an answer: A CPU socket/package, not a microprocessor.
+- Socket M / Socket P / 479-ball Micro-FCBGA (×1): not an answer: Sockets and a package type, not a microprocessor.
+- Soft microprocessor (×1): not an answer: A generic category of FPGA-implemented CPU cores, not a named instance.
+- Software Guard Extensions (×1): not an answer: An Intel CPU security extension set, not a processor.
+- Sossaman (×1): **to the Inbox** as Sossaman (heisenbug): Intel's codename for a low-voltage Xeon server processor line sold around 2006.
+- SpeedStep (×1): not an answer: Intel's power-management technology, not a processor.
+- Stable Image Platform Program (×1): not an answer: A graphics software program, not a processor.
+- Stanford University (×1): not an answer: A university, and its Stanford MIPS research chip was never sold commercially.
+- Stellarton (×1): not an answer: Stellarton is a town in Nova Scotia, not a processor.
+- Stored-program computer (×1): not an answer: This is a general architecture concept, not a named microprocessor.
+- Storm Peak Ryzen Threadripper 7000 series (×1): not an answer: Threadripper 7000 is a multi-chiplet product family, not a single-chip CPU.
+- Streaming SIMD Extensions (×1): not an answer: SSE is an instruction set extension, not a processor.
+- Strix Point Ryzen AI 300 series (×1): **to the Inbox** as AMD Ryzen AI 300 series (Strix Point) (race): A commercial AMD mobile APU family built on the single-die Strix Point design.
+- Subsidiaries (×1): not an answer: A business term with no connection to processors.
+- Sum-addressed decoder (×1): not an answer: This is a circuit component, not a microprocessor.
+- Summit Ridge Ryzen 1000 series (×1): **to the Inbox** as AMD Ryzen 1000 series (Summit Ridge) (race): A commercial AMD desktop CPU family using the Summit Ridge single-die design.
+- Sunny Cove Cypress Cove (×1): not an answer: These are Intel core microarchitecture names, not named commercial chips.
+- SuperH SH-1/SH-2 etc (×1): **to the Inbox** as Hitachi SuperH SH-1 / SH-2 (race): The SH-1 and SH-2 are commercial single-chip microprocessors from Hitachi's SuperH family.
+- Superscalar (×1): not an answer: Superscalar is a design technique, not a processor.
+- Superscalar architecture (×1): not an answer: Superscalar architecture is a design technique, not a processor.
+- Supervisor Mode Access Prevention (×1): not an answer: SMAP is a CPU security feature, not a processor.
+- Supports ACPI 2.0 and APM 1.2 System Power Management (×1): not an answer: This is a spec description, not a processor name.
+- Supports up to 1 GB of DDR 266 MHz memory (×1): not an answer: This is spec text, not a processor name.
+- Synaptic updates per second (×1): not an answer: This is a metric phrase, not a processor.
+- System Bus width (×1): not an answer: This is a hardware attribute, not a processor.
+- System bus clock rate 100 MHz (×1): not an answer: This is a spec value, not a processor name.
+- System bus clock rate 400 MHz (×1): not an answer: This is a spec value, not a processor name.
+- System bus clock rate 60 or 66 MHz (×1): not an answer: This is a spec value, not a processor name.
+- System bus clock rate 66 MHz (×1): not an answer: This is a spec value, not a processor name.
+- System in a package (×1): not an answer: This is a packaging concept, not a named processor.
+- System on a chip (×1): not an answer: This is a generic design category, not a named processor.
+- System/3x0 S/360 (×1): not an answer: IBM System/360 is a mainframe line, not a microprocessor.
+- TB (×1): not an answer: TB is an abbreviation for terabyte, not a processor.
+- TDP (×1): not an answer: Thermal Design Power is a cooling specification, not a processor.
+- TDP 130 W (×1): not an answer: A power rating, not a named processor.
+- TDP 55 W (×1): not an answer: A power rating, not a named processor.
+- TXT (×1): not an answer: Intel TXT is a security technology, not a processor.
+- Table of AMD processors (×1): not an answer: Page or list text, not a single named chip.
+- Tejas and Jayhawk (×1): not an answer: Intel's cancelled projects were never sold, and this is two names.
+- Tensor Processing Unit (×1): not an answer: Google's TPU is an AI accelerator, not a central processing unit.
+- Tensor processing unit (×1): not an answer: Google's TPU is an AI accelerator, not a central processing unit.
+- Teraflops Research Chip (×1): not an answer: Intel's 80-core Polaris prototype was a research chip and never sold.
+- Texas Instruments (×1): not an answer: A company, not a processor.
+- Texas Instruments TMS1000 (×1): **to the Inbox** as Texas Instruments TMS1000 (race): Commercial 4-bit single-chip microcontroller/CPU released by TI in 1974.
+- Texas Instruments TMS1100 (×1): **to the Inbox** as Texas Instruments TMS1100 (heisenbug): Commercial 4-bit single-chip TI microcontroller in the TMS1000 family.
+- Texas Instruments TMS320 (×1): **to the Inbox** (judge unsure) as Texas Instruments TMS320 (race): TMS320 is a family of DSP processors, not a single named CPU, so it is borderline.
+- Texas Instruments TMS3556 (×1): **to the Inbox** (judge unsure) as Texas Instruments TMS3556 (heisenbug): Not confidently recognised as a named TI single-chip processor.
+- Texas Instruments TMS7000 (×1): **to the Inbox** as Texas Instruments TMS7000 (race): Commercial 8-bit single-chip TI microcontroller family.
+- Texas Instruments TMS7020 (×1): **to the Inbox** (judge unsure) as Texas Instruments TMS7020 (heisenbug): Possibly a TMS7000-family variant, but not confidently recognised.
+- Texas Instruments TMS9900 (×1): **to the Inbox** as Texas Instruments TMS9900 (race): Commercial 16-bit single-chip CPU used in the TI-99/4A.
+- The 6xx series has 2 MB L2 cache and Intel 64 (×1): not an answer: A spec sentence, not a named processor.
+- The Beauty Inside (×1): not an answer: A film title, not a processor.
+- The Power Inside (×1): not an answer: Not a processor name.
+- The first x86 CPU (×1): not an answer: A description, not a name; the answer would be a specific chip.
+- The only Pentium to run on 5 Volts (×1): not an answer: A description, not a named chip.
+- Tigerton (×1): **to the Inbox** as Tigerton (heisenbug): Intel's codename for the Xeon 7300 series, sold commercially.
+- Tigerton-DC (×1): **to the Inbox** as Tigerton-DC (heisenbug): Intel's dual-core Tigerton variant, sold commercially as a Xeon 7100 series.
+- Tillamook (×1): **to the Inbox** (judge unsure) as Tillamook (heisenbug): Possibly an Intel codename, but not confidently recognised as a commercial CPU.
+- Timeline of Intel (×1): not an answer: A page or article title, not a processor.
+- Timeline of instructions per second (×1): not an answer: A page or article title, not a processor.
+- Timers/counters (×1): not an answer: Generic CPU peripheral components, not microprocessors.
+- Tomasulo's algorithm (×1): not an answer: A scheduling algorithm, not a chip.
+- Tomasulo's algorithm Reservation station (×1): not an answer: A microarchitecture mechanism, not a chip.
+- Transactions per second (×1): not an answer: A performance metric, not a processor.
+- Transistor count (×1): not an answer: A metric, not a processor.
+- Transistor count per chip (×1): not an answer: A metric, not a processor.
+- Translation lookaside buffer (×1): not an answer: A CPU cache component, not a microprocessor.
+- Transport-triggered (×1): not an answer: An architecture style, not a named chip.
+- Transputer T2/T4/T8 (×1): **to the Inbox** as Transputer T2/T4/T8 (race): Inmos Transputer single-chip microprocessor series (T2, T4 and T8 families).
+- Tri-gate transistor (×1): not an answer: A transistor structure, not a processor.
+- Tualatin (×1): **to the Inbox** as Tualatin (race): Intel Pentium III Tualatin, a commercial single-chip CPU.
+- Tualatin Celeron (×1): **to the Inbox** as Intel Celeron (Tualatin) (race): Intel Celeron processor based on the Tualatin core, a commercial single-chip CPU.
+- Turin Dense Epyc (×1): **to the Inbox** as AMD EPYC Turin Dense (heisenbug): AMD EPYC 9005 Turin Dense server processor variant, a commercial single-chip CPU.
+- Turin Epyc 9005 series (×1): **to the Inbox** as AMD EPYC 9005 series (Turin) (race): AMD EPYC 9005 server processor series, a commercial single-chip CPU family.
+- Turing machine Alternating Turing machine (×1): not an answer: A theoretical computation model, not a chip.
+- Two CPUs on one die (×1): not an answer: A description, not a named processor.
+- Two cores on one die (×1): not an answer: A description, not a named processor.
+- U300 (×1): **to the Inbox** (judge unsure) as U300 (heisenbug): Possibly a mobile baseband SoC, but I cannot confirm it is a commercial single-chip CPU.
+- UDIMM (×1): not an answer: A memory module type, not a processor.
+- UHD 630 (×1): not an answer: An integrated GPU, not a CPU.
+- UHD 710 (×1): not an answer: An integrated GPU, not a CPU.
+- UHD 730 (×1): not an answer: An integrated GPU, not a CPU.
+- UHD 750 (×1): not an answer: An integrated GPU, not a CPU.
+- UHD 770 (×1): not an answer: Intel UHD 770 is an integrated graphics unit, not a CPU.
+- UHD G4 (×1): not an answer: Intel UHD G4 is an integrated graphics unit, not a CPU.
+- ULV (×1): not an answer: ULV is a power-class abbreviation, not a named processor.
+- Ultra-low-voltage (×1): not an answer: A descriptive power category, not a named processor.
+- Up to 10× the performance of 8080 (×1): not an answer: Marketing text, not a processor name.
+- Up to 10× the performance of the 8008 (×1): not an answer: Marketing text, not a processor name.
+- Up to 20 MB L3 cache depending on model number (×1): not an answer: Specification text, not a processor name.
+- Upgradable with the Intel OverDrive processor (×1): not an answer: Descriptive sentence, not a processor name.
+- Used aboard several orbiting satellites and microsatellites (×1): not an answer: Usage description, not a processor name.
+- Used in IBM PC and PC-XT and compatibles (×1): not an answer: Usage description, not a processor name.
+- Used in NASA's FlightLinux project (×1): not an answer: Usage description, not a processor name.
+- Used in desktop computing and servers (×1): not an answer: Usage description, not a processor name.
+- Used in desktops (×1): not an answer: Usage description, not a processor name.
+- Used in desktops and entry-level workstations (×1): not an answer: Usage description, not a processor name.
+- Used in entry-level desktop and portable computing (×1): not an answer: Usage description, not a processor name.
+- Used in full-size and then light mobile PCs (×1): not an answer: Usage description, not a processor name.
+- Used in notebook computers (×1): not an answer: Usage description, not a processor name.
+- Used in the Intel iPSC/860 Hypercube parallel supercomputer (×1): not an answer: Usage description, not a processor name.
+- VAX DC520 "Rigel (×1): **to the Inbox** (judge unsure) as VAX DC520 Rigel (heisenbug): Possibly a DEC VAX single-chip CPU codenamed Rigel, but I cannot confirm it, so it goes to review.
+- VEGA Microprocessors (×1): not an answer: This is a chip company's name, not a named processor.
+- VISC architecture (×1): not an answer: VISC is a CPU architecture concept, not a named commercial chip.
+- Variant of 386SX intended for embedded systems (×1): not an answer: Descriptive text, not a processor name.
+- Variant of 80386SX intended for embedded systems (×1): not an answer: Descriptive text, not a processor name.
+- Variants (×1): not an answer: A generic word, not a processor name.
+- Variants 1.0 GHz (×1): not an answer: Clock speed and generic text, not a processor name.
+- Variants 1.60 GHz (×1): not an answer: A clock speed with no named processor.
+- Variants 1133 MHz (×1): not an answer: A clock speed with no named processor.
+- Variants 150 MHz (×1): not an answer: A clock speed with no named processor.
+- Variants 2.0 GHz (×1): not an answer: A clock speed with no named processor.
+- Variants 266 MHz introduced April 15 (×1): not an answer: Page text about a release date and clock speed, not a processor name.
+- Variants 333 MHz introduced January 26 (×1): not an answer: Page text about a release date and clock speed, not a processor name.
+- Variants 500 MHz (×1): not an answer: A clock speed with no named processor.
+- Variants 533 MHz (×1): not an answer: A clock speed with no named processor.
+- Variants 600 MHz (×1): not an answer: A clock speed with no named processor.
+- Variants 650/655K (×1): **to the Inbox** (judge unsure) as 650/655K (race): Looks like a model-number fragment of a Pentium 4 range; I cannot confirm a single named chip, so it goes to review.
+- Variants 900 MHz (×1): not an answer: A clock speed with no named processor.
+- Variants 990X Extreme Edition (×1): **to the Inbox** as Core i7-990X Extreme Edition (leak): A named Intel desktop processor sold commercially.
+- Variants Core 2 Duo E4700 (×1): **to the Inbox** as Core 2 Duo E4700 (leak): A named, commercially sold Intel Core 2 Duo processor model.
+- Variants Core 2 Duo E6850 (×1): **to the Inbox** as Core 2 Duo E6850 (leak): A named, commercially sold Intel Core 2 Duo processor model.
+- Variants Core 2 Duo E7600 (×1): **to the Inbox** as Core 2 Duo E7600 (race): A named, commercially sold Intel Core 2 Duo processor model.
+- Variants Core 2 Duo E8600 (×1): **to the Inbox** as Core 2 Duo E8600 (race): A named, commercially sold Intel Core 2 Duo processor model.
+- Variants Pentium 955 EE (×1): **to the Inbox** as Pentium Extreme Edition 955 (race): A named, commercially sold Intel Pentium processor.
+- Variants Pentium D 945 (×1): **to the Inbox** as Pentium D 945 (leak): A named, commercially sold Intel Pentium D processor.
+- Variants Xeon 5160 (×1): **to the Inbox** as Xeon 5160 (race): A named, commercially sold Intel Xeon processor.
+- Variants ending in 'P' and the i5-2550K have no GPU (×1): not an answer: Page text about GPUs, not a processor name.
+- Variants ending in 'T' have a peak TDP of 35 W (×1): not an answer: Page text about power draw, not a processor name.
+- Variants i3-2100T (×1): **to the Inbox** as Core i3-2100T (race): A named, commercially sold Intel Core i3 processor model.
+- Variants i3-3220T (×1): **to the Inbox** as Core i3-3220T (race): A named, commercially sold Intel Core i3 processor model.
+- Variants i3-4370 (×1): **to the Inbox** as Core i3-4370 (leak): A named, commercially sold Intel Core i3 processor model.
+- Variants i3-6098P (×1): **to the Inbox** as Core i3-6098P (heisenbug): A named, commercially sold Intel Core i3 desktop processor model.
+- Variants i5-4460 (×1): **to the Inbox** as Intel Core i5-4460 (race): A real Intel Haswell desktop CPU sold commercially; the 'Variants' prefix is page-text noise.
+- Variants i5-5575R (×1): **to the Inbox** as Intel Core i5-5575R (heisenbug): A real Intel Broadwell CPU with Iris Pro graphics, sold commercially.
+- Variants i5-6300HQ (×1): **to the Inbox** as Intel Core i5-6300HQ (race): A real Intel Skylake mobile CPU sold commercially.
+- Variants i7-2600S (×1): **to the Inbox** as Intel Core i7-2600S (race): A real Intel Sandy Bridge low-power desktop CPU sold commercially.
+- Variants i7-3770T (×1): **to the Inbox** as Intel Core i7-3770T (race): A real Intel Ivy Bridge low-power desktop CPU sold commercially.
+- Variants i7-5775C (×1): **to the Inbox** as Intel Core i7-5775C (heisenbug): A real Intel Broadwell CPU with Iris Pro graphics, sold commercially.
+- Variants i7-6700T (×1): the model's name 'Intel Core i7-6700T' is **in the Inbox only: still rejected in play**: A real Intel Skylake low-power desktop CPU sold commercially.
+- Vermeer Ryzen 5000 series (×1): not an answer: Vermeer is a die codename and the Ryzen 5000 series is a product line, not a single named chip.
+- Vikram 1601 [ 3 ] [ 4 ] (×1): **to the Inbox** (judge unsure) as Vikram 1601 [ 3 ] [ 4 ] (race): ISRO's Vikram 1601 is a real microprocessor, but I cannot confirm it was sold as a commercial product.
+- Virtual 8086 mode (×1): not an answer: A processor operating mode, not a named chip.
+- Virtual memory 64 TB (×1): not an answer: A memory-capacity figure, not a CPU.
+- Virtual memory 64 TB [ 30 ] (×1): not an answer: A memory-capacity figure with citation markers, not a CPU.
+- Virtutech (×1): not an answer: A simulation software company, not a processor.
+- Vision processing unit (×1): not an answer: A generic processor category, not a named chip.
+- Voltage identification pins (×1): not an answer: CPU interface pins, not a processor.
+- Western Design Center (×1): not an answer: A chip design company, not a processor.
+- Westmere (×1): not an answer: An Intel microarchitecture codename covering many chips, not a single named chip.
+- Westmere-EP (×1): not an answer: A server die codename covering several Xeon chips, not a single named chip.
+- Westmere-EX (×1): not an answer: A server die codename covering several Xeon chips, not a single named chip.
+- Whitehaven Ryzen Threadripper 1000 series (×1): not an answer: A die codename and product line, not a single named chip.
+- Widely used in IBM PC AT and AT clones contemporary to it (×1): not an answer: A description of a chip's usage, not a name.
+- Willamette (×1): not an answer: A Pentium 4 core codename covering several chips, not a single named chip.
+- Wind River Systems (×1): not an answer: A software company, not a processor.
+- Wolfdale (×1): not an answer: A Core 2 die codename covering several chips, not a single named chip.
+- Wolfdale-3M (×1): not an answer: A die variant codename covering several chips, not a single named chip.
+- Wolfdale-CL (×1): **to the Inbox** as Wolfdale-CL (race): Intel Core 2 Duo-era dual-core die variant with a 2 MB L2 cache, sold in Celeron/Pentium-class parts.
+- Wolfdale-DP (×1): **to the Inbox** as Wolfdale-DP (race): Intel Xeon dual-core server variant of the Wolfdale 45 nm die.
+- Woodcrest (×1): **to the Inbox** as Woodcrest (leak): Intel's 2006 dual-core Xeon 5100-series server processor.
+- X2 (×1): not an answer: A fragment of 'Athlon 64 X2', not a complete named processor.
+- X25-M (×1): not an answer: Intel X25-M is a solid-state drive, not a microprocessor.
+- XLS 200 series multicore processor (×1): the model's name 'XLS200 series' is **in the Inbox only: still rejected in play**: NetLogic's XLS200 series of MIPS-based multicore processors.
+- XP (×1): not an answer: Windows XP is an operating system, not a processor.
+- Xeon "Nehalem-EX (×1): **to the Inbox** as Xeon Nehalem-EX (race): Intel's high-end multi-socket Xeon 7500-series processor.
+- Xeon 2.0 GHz and up to 3.6 GHz Introduced September 25 (×1): not an answer: Page text describing specs, not a processor name.
+- Xeon 6+ (×1): **to the Inbox** as Xeon 6+ (race): Intel's Xeon 6+ series, the later Xeon 6 branded line.
+- Xeon E7 (×1): **to the Inbox** as Xeon E7 (leak): Intel's Xeon E7 multi-socket server processor family.
+- Xeon Nehalem-based (×1): **to the Inbox** (judge unsure) as Xeon Nehalem-based (race): Describes a class of Xeon chips built on the Nehalem architecture rather than one named product.
+- Xeon W (×1): **to the Inbox** as Xeon W (leak): Intel's Xeon W workstation processor line.
+- Yonah -1024 65 nm process technology 64 KB L1 cache (×1): not an answer: Page text with specs, not a processor name.
+- Yorkfield (×1): **to the Inbox** as Yorkfield (race): Intel's quad-core Core 2 Quad die codename.
+- Yorkfield-6M (×1): **to the Inbox** as Yorkfield-6M (race): A Yorkfield variant with 6 MB of L2 cache, used in Core 2 Quad parts.
+- Z80 architecture (×1): the model's name 'Zilog Z80' is already in the bank: The Zilog Z80 is a well-known 8-bit microprocessor sold commercially.
+- Zen 2 (×1): **to the Inbox** (judge unsure) as Zen 2 (leak): A microarchitecture used across many AMD Ryzen chips, not a single named product.
+- Zen 3 (×1): **to the Inbox** (judge unsure) as Zen 3 (leak): A microarchitecture used across many AMD Ryzen chips, not a single named product.
+- Zen 3+ (×1): **to the Inbox** (judge unsure) as Zen 3+ (heisenbug): A refined Zen 3 microarchitecture variant, not a single named product.
+- Zen 4 (×1): **to the Inbox** (judge unsure) as Zen 4 (leak): A microarchitecture used across many AMD Ryzen chips, not a single named product.
+- Zen 4C (×1): **to the Inbox** (judge unsure) as Zen 4c (heisenbug): A compact-core variant of Zen 4 used in AMD server and desktop chips, not a single product.
+- Zen 4c (×1): already added to the Inbox earlier in this run: A compact-core variant of Zen 4 used in AMD server and desktop chips, not a single product.
+- Zen 5 (×1): **to the Inbox** (judge unsure) as Zen 5 (leak): A microarchitecture used across many AMD Ryzen chips, not a single named product.
+- Zen 5c (×1): **to the Inbox** (judge unsure) as Zen 5c (heisenbug): A compact-core variant of Zen 5 used in AMD server chips, not a single product.
+- Zen 6 (×1): **to the Inbox** (judge unsure) as Zen 6 (race): Zen is AMD's microarchitecture family, and Zen 6 may name a microarchitecture or products rather than a single-chip CPU, so a reviewer should check.
+- accumulator (×1): not an answer: A register inside a CPU, not a named microprocessor.
+- adding citations to reliable sources (×1): not an answer: Page text from a Wikipedia maintenance tag, not a microprocessor.
+- adding to it (×1): not an answer: Not a microprocessor name.
+- architectural changes (×1): not an answer: A generic phrase, not a named microprocessor.
+- binary compatible (×1): not an answer: A property of processors, not a named one.
+- bit slice (×1): not an answer: A design technique, not a named single-chip CPU.
+- bit slicing (×1): not an answer: A design technique, not a named single-chip CPU.
+- bit-slice (×1): not an answer: A design technique, not a named single-chip CPU.
+- bit-slicing (×1): not an answer: A design technique, not a named single-chip CPU.
+- chiplets (×1): not an answer: A packaging concept, not a named microprocessor.
+- citation needed (×1): not an answer: Wikipedia page text, not a microprocessor.
+- clock rate (×1): not an answer: A specification, not a microprocessor.
+- coherence (×1): not an answer: A concept such as cache coherence, not a microprocessor.
+- cruise missile (×1): not an answer: A joke answer, not a microprocessor.
+- desktop (×1): not an answer: A computer form factor, not a microprocessor.
+- dual-CPU (×1): not an answer: A system configuration, not a named microprocessor.
+- dual-core (×1): not an answer: A design category, not a named microprocessor.
+- embedded (×1): not an answer: A category of use, not a named microprocessor.
+- embedded systems (×1): not an answer: A category of system, not a named microprocessor.
+- floating point units (×1): not an answer: A component type, not a named microprocessor.
+- front-side bus (×1): not an answer: A bus, not a microprocessor.
+- frontside bus (×1): not an answer: A bus, not a microprocessor.
+- hardware multiply (×1): not an answer: A feature, not a named microprocessor.
+- heat dissipation (×1): not an answer: A physical effect, not a microprocessor.
+- heatsink (×1): not an answer: A cooling component, not a CPU.
+- home computers (×1): not an answer: A category of machine, not a named microprocessor.
+- i3-2120T (×1): **to the Inbox** as Intel Core i3-2120T (heisenbug): A real Sandy Bridge Core i3 desktop CPU sold by Intel.
+- i3-3240T (×1): **to the Inbox** as Intel Core i3-3240T (heisenbug): A real Ivy Bridge Core i3 desktop CPU sold by Intel.
+- i3-6100T (×1): the model's name 'Intel Core i3-6100T' is **in the Inbox only: still rejected in play**: A real Skylake Core i3 desktop CPU sold by Intel.
+- i3-6300T (×1): **to the Inbox** as Intel Core i3-6300T (heisenbug): A real Skylake Core i3 desktop CPU sold by Intel.
+- i386 SX (×1): the model's name 'Intel 80386SX' is **in the Inbox only: still rejected in play**: A real single-chip Intel 386 variant sold commercially.
+- i486 SX (×1): the model's name 'Intel 80486SX' is already in the bank: A real single-chip Intel 486 variant sold commercially.
+- i5-2380P (×1): **to the Inbox** as Intel Core i5-2380P (heisenbug): A real Sandy Bridge Core i5 desktop CPU sold by Intel.
+- i5-2400S (×1): **to the Inbox** as Intel Core i5-2400S (heisenbug): A real Sandy Bridge Core i5 desktop CPU sold by Intel.
+- i5-2405S (×1): **to the Inbox** as Intel Core i5-2405S (heisenbug): A real Sandy Bridge Core i5 desktop CPU sold by Intel.
+- i5-2450P (×1): **to the Inbox** as Intel Core i5-2450P (heisenbug): A real Sandy Bridge Core i5 desktop CPU sold by Intel.
+- i5-2500K (×1): **to the Inbox** as Intel Core i5-2500K (race): A well-known real Sandy Bridge Core i5 enthusiast CPU sold by Intel.
+- i5-2500S (×1): **to the Inbox** as Intel Core i5-2500S (heisenbug): A real Sandy Bridge Core i5 desktop CPU sold by Intel.
+- i5-2500T (×1): **to the Inbox** as Intel Core i5-2500T (heisenbug): A real Sandy Bridge Core i5 desktop CPU sold by Intel.
+- i5-2550K (×1): **to the Inbox** as Intel Core i5-2550K (race): A real Sandy Bridge Core i5 enthusiast CPU sold by Intel.
+- i5-3330S (×1): **to the Inbox** as Intel Core i5-3330S (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-3350P (×1): **to the Inbox** as Intel Core i5-3350P (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-3450S (×1): **to the Inbox** as Intel Core i5-3450S (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-3470S (×1): **to the Inbox** as Intel Core i5-3470S (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-3475S (×1): **to the Inbox** as Intel Core i5-3475S (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-3550S (×1): **to the Inbox** as Intel Core i5-3550S (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-3570K (×1): **to the Inbox** as Intel Core i5-3570K (race): A real Ivy Bridge Core i5 enthusiast CPU sold by Intel.
+- i5-3570S (×1): **to the Inbox** as Intel Core i5-3570S (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-3570T (×1): **to the Inbox** as Intel Core i5-3570T (heisenbug): A real Ivy Bridge Core i5 desktop CPU sold by Intel.
+- i5-5675C (×1): **to the Inbox** as Intel Core i5-5675C (heisenbug): Real Broadwell-era Intel desktop processor with Iris Pro graphics, sold as a commercial single-chip CPU.
+- i5-5675R (×1): **to the Inbox** as Intel Core i5-5675R (heisenbug): Real Broadwell-era Intel desktop processor with Iris Pro graphics, sold as a commercial single-chip CPU.
+- i5-6400T (×1): **to the Inbox** as Intel Core i5-6400T (heisenbug): Real Skylake-generation Intel desktop processor, sold as a commercial single-chip CPU.
+- i5-6440hq (×1): **to the Inbox** as Intel Core i5-6440HQ (heisenbug): Real Skylake-generation Intel mobile processor, sold as a commercial single-chip CPU.
+- i5-6500T (×1): **to the Inbox** as Intel Core i5-6500T (heisenbug): Real Skylake-generation Intel desktop processor, sold as a commercial single-chip CPU.
+- i5-6600K (×1): **to the Inbox** as Intel Core i5-6600K (race): Real, widely sold Skylake-generation Intel desktop processor, a commercial single-chip CPU.
+- i5-6600T (×1): **to the Inbox** as Intel Core i5-6600T (heisenbug): Real Skylake-generation Intel desktop processor, sold as a commercial single-chip CPU.
+- i7-2600K (×1): **to the Inbox** as Intel Core i7-2600K (race): Real, well-known Sandy Bridge Intel desktop processor, a commercial single-chip CPU.
+- i7-2700K (×1): **to the Inbox** as Intel Core i7-2700K (race): Real Sandy Bridge Intel desktop processor, a commercial single-chip CPU.
+- i7-3770K (×1): **to the Inbox** as Intel Core i7-3770K (race): Real, well-known Ivy Bridge Intel desktop processor, a commercial single-chip CPU.
+- i7-3770S (×1): **to the Inbox** as Intel Core i7-3770S (heisenbug): Real Ivy Bridge Intel desktop processor, a commercial single-chip CPU.
+- i7-5775R (×1): **to the Inbox** as Intel Core i7-5775R (heisenbug): Real Broadwell-era Intel desktop processor with Iris Pro graphics, a commercial single-chip CPU.
+- i7-6700K (×1): the model's name 'Intel Core i7-6700K' is **in the Inbox only: still rejected in play**: Real, widely known Skylake-generation Intel desktop processor, a commercial single-chip CPU.
+- i860 a.k.a. 80860 (×1): the model's name 'Intel i860' is already in the bank: Real 1989 Intel RISC microprocessor, also marketed under the 80860 designation.
+- i960 a.k.a. 80960 (×1): the model's name 'Intel i960' is already in the bank: Real Intel embedded RISC microprocessor, also designated 80960.
+- improve it (×1): not an answer: Editing instruction, not a microprocessor.
+- improve this article (×1): not an answer: Wikipedia maintenance banner text, not a microprocessor.
+- instruction pipeline (×1): not an answer: A CPU design technique, not a named processor product.
+- interrupt controller (×1): not an answer: A generic component category, not a named processor.
+- laptop (×1): not an answer: A computer type, not a microprocessor.
+- list (×1): not an answer: A generic word, not a microprocessor.
+- list of AMD accelerated processing units (×1): not an answer: A page title describing a list, not a single named processor.
+- main entry (×1): not an answer: Dictionary/wiki page text, not a microprocessor.
+- mainframe (×1): not an answer: A computer class, not a single-chip microprocessor.
+- market reception (×1): not an answer: Wikipedia section heading, not a microprocessor.
+- memory management units (×1): not an answer: A generic component category, not a named single-chip CPU.
+- microNOVA mN601 and mN602 (×1): **to the Inbox** as microNOVA mN601 (heisenbug): Data General's mN601 was a commercially sold single-chip 16-bit microprocessor; the mN602 is a related part.
+- microcontroller (×1): not an answer: A generic device category, not a named CPU product.
+- microprocessor (×1): not an answer: The generic term itself, not a named instance.
+- microprocessors (×1): not an answer: The generic term in plural, not a named instance.
+- minicomputer (×1): not an answer: A computer class, not a single-chip CPU.
+- modified (×1): not an answer: Not a computing product or term.
+- more citations (×1): not an answer: Page text, not an answer.
+- multi-chip module (×1): not an answer: A packaging technique, not a single-chip CPU.
+- multi-core processor (×1): not an answer: A generic design category, not a named single-chip CPU.
+- newspapers (×1): not an answer: Not a computing item.
+- octo-CPU (×1): not an answer: A generic joke-style label, not a named commercial CPU.
+- others variable (×1): not an answer: Not a named processor; reads as stray text.
+- overclocking (×1): not an answer: A practice, not a processor.
+- paged virtual memory (×1): not an answer: A memory technique, not a processor.
+- parallel computing (×1): not an answer: A computing paradigm, not a processor.
+- photoresist (×1): not an answer: A fabrication material, not a processor.
+- processor (×1): not an answer: A generic term, not a named instance.
+- processors (×1): not an answer: A generic term in plural, not a named instance.
+- quad-CPU (×1): not an answer: A generic configuration label, not a named commercial CPU.
+- reduced instruction set computer (×1): not an answer: An architecture philosophy, not a named CPU.
+- replacement policies (×1): not an answer: A cache concept, not a processor.
+- sandpile.org (×1): not an answer: A website, not a processor.
+- segment registers (×1): not an answer: A component within CPUs, not a CPU itself.
+- semiconductor manufacturing process (×1): not an answer: A fabrication process, not a processor.
+- semiconductor masking (×1): not an answer: A fabrication process, not a microprocessor.
+- silicon gates (×1): not an answer: A transistor construction concept, not a named processor.
+- soft processor (×1): not an answer: A generic category of FPGA-implemented CPU core, not a named single-chip product.
+- sq. ftP (×1): not an answer: Not a recognisable processor name.
+- stack architecture (×1): not an answer: A generic design category, not a named chip.
+- steppers (×1): not an answer: Lithography equipment, not a processor.
+- talk page (×1): not an answer: Wikipedia page text, not a processor.
+- traffic light (×1): not an answer: Not a processor.
+- transistor (×1): not an answer: A single component, not a microprocessor.
+- transistor-transistor logic (×1): not an answer: A logic family, not a processor.
+- transistors (×1): not an answer: Components, not a microprocessor.
+- tri-gate transistor (×1): not an answer: A transistor structure, not a processor.
+- v t e Intel processors (×1): not an answer: Wikipedia navbox template text, not a processor.
+- variable (×1): not an answer: A programming concept, not a processor.
+- with datapath (×1): not an answer: A fragment of a design phrase, not a processor.
+- word lengths (×1): not an answer: A property of processors, not a named chip.
+- workstations (×1): not an answer: A class of computer, not a microprocessor.
+- x86 (×1): **to the Inbox** (judge unsure) as x86 (npe): An instruction set architecture family rather than a single named chip, so a reviewer should judge it.
+- x86 ULV (×1): **to the Inbox** (judge unsure) as x86 ULV (leak): An Intel ultra-low-voltage designation covering a series of chips rather than one named part, so a reviewer should judge it.
+- x86-64 (×1): **to the Inbox** (judge unsure) as x86-64 (npe): A 64-bit extension of the x86 instruction set rather than a single named chip, so a reviewer should judge it.
+- x86-64 desktop (×1): not an answer: A generic market category, not a named chip.
+- x86-64 low-power (×1): not an answer: A generic market category, not a named chip.
+- § Pentium II Xeon and Pentium III Xeon (×1): not an answer: A Wikipedia section heading, not a single processor name.
+- μPD7720/μPD77C25 (×1): **to the Inbox** as μPD7720/μPD77C25 (heisenbug): Both are real NEC single-chip DSP microprocessors sold commercially.
+- μPD780C/μPD780C-1 (×1): **to the Inbox** as μPD780C/μPD780C-1 (race): Real NEC single-chip Z80-compatible microprocessors sold commercially.

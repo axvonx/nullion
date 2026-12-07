@@ -1,0 +1,55 @@
+# Missed-guess triage: game-of-life-pattern.md (2026-12-06)
+
+## game-of-life-pattern · Name a Game of Life pattern
+
+- 10-engine Cordership (×1): **to the Inbox** as 10-engine Cordership (heisenbug): LifeWiki names this specific Cordership spaceship (N-engine Cordership family member).
+- 13-engine Cordership (×1): not an answer: Unsure whether LifeWiki recognises this size as a named Cordership.
+- 135-degree LWSS-to-G (×1): not an answer: Not a recognised LifeWiki pattern name.
+- 135-degree MWSS-to-G (×1): not an answer: Not a recognised LifeWiki pattern name.
+- 1×N quadratic growth (×1): not an answer: A description of a growth behaviour, not a named pattern.
+- 2-engine Cordership (×1): **to the Inbox** as 2-engine Cordership (leak): LifeWiki names this specific Cordership spaceship.
+- 22P4.3 on 56P27 (×1): not an answer: Invented combination, not a named pattern.
+- 24P10 on 30P25 (×1): not an answer: Invented combination, not a named pattern.
+- 258P3 on Achim's p11 (×1): not an answer: Invented combination, not a named pattern.
+- 3-engine Cordership (×1): **to the Inbox** as 3-engine Cordership (race): LifeWiki names this specific Cordership spaceship.
+- 30P3 on Rob's p16 (×1): not an answer: Invented combination, not a named pattern.
+- 34P14 shuttle (×1): not an answer: Unsure this shuttle designation exists in LifeWiki.
+- 4-engine Cordership (×1): **to the Inbox** as 4-engine Cordership (race): LifeWiki names this specific Cordership spaceship.
+- 4-in-a-row Cordership (×1): not an answer: Not a LifeWiki name.
+- 45-degree MWSS-to-G (×1): not an answer: Not a recognised LifeWiki pattern name.
+- 48P9 on 30P25 (×1): not an answer: Invented combination, not a named pattern.
+- 5-engine Cordership (×1): **to the Inbox** as 5-engine Cordership (heisenbug): LifeWiki names this specific Cordership spaceship.
+- 6-engine Cordership (×1): **to the Inbox** as 6-engine Cordership (heisenbug): LifeWiki names this specific Cordership spaceship.
+- 6-engine Cordership gun (×1): **to the Inbox** as 6-engine Cordership gun (heisenbug): LifeWiki names this specific Cordership gun.
+- 6-in-a-row Cordership (×1): not an answer: Not a LifeWiki name.
+- Agars (×1): not an answer: Agar is a pattern class/type term, not a named pattern.
+- Caber tossers (×1): **to the Inbox** as Caber tosser (heisenbug): LifeWiki names the caber tosser pattern.
+- Category tools (×1): not an answer: Not a Game of Life pattern.
+- Eaters (×1): the model's name 'Eater' is **in the Inbox only: still rejected in play**: Eater is a LifeWiki named stabilising object; plural refers to that family.
+- Fuses (×1): not an answer: Not a recognised named Life pattern.
+- Gardens of Eden (×1): not an answer: Garden of Eden is a pattern class, not a named pattern.
+- Growing spaceships (×1): not an answer: A category of spaceship-related patterns, not a named pattern.
+- Guns (×1): not an answer: A pattern class; only specific guns such as the Gosper glider gun are named patterns.
+- Important patterns (×1): not an answer: A LifeWiki list heading, not a pattern.
+- Induction coils (×1): **to the Inbox** as Induction coil (heisenbug): LifeWiki names this specific pattern, though it is obscure.
+- Infinite growth (×1): not an answer: A concept describing pattern behaviour, not a named pattern.
+- Lists of oscillators (×1): not an answer: A LifeWiki index page, not a pattern.
+- Lists of patterns (×1): not an answer: A LifeWiki index page, not a pattern.
+- Major categories (×1): not an answer: A classification heading, not a pattern.
+- Memory cells (×1): not an answer: A general concept, not a named pattern.
+- Minor categories (×1): not an answer: A classification heading, not a pattern.
+- Patterns found by (×1): not an answer: A LifeWiki index heading, not a pattern.
+- Patterns found in (×1): not an answer: A LifeWiki index heading, not a pattern.
+- Patterns with (×1): not an answer: An incomplete phrase, not a pattern.
+- Pseudo still lifes (×1): not an answer: A pattern class, not a named pattern.
+- Puffer engines (×1): not an answer: A pattern class, not a named pattern.
+- Puffers (×1): not an answer: A pattern class; individual puffers are named but this word alone is not.
+- Pure glider generators (×1): not an answer: A pattern class, not a named pattern.
+- Quadratic growth (×1): not an answer: A growth-rate description, not a named pattern.
+- Rakes (×1): not an answer: A pattern class, not a named pattern.
+- Sparks (×1): not an answer: Not confidently a named LifeWiki pattern.
+- Still lifes (×1): not an answer: A pattern class, not a named pattern.
+- Switch engine (×1): not an answer: A pattern class, not a named pattern.
+- Unit cells (×1): not an answer: A concept about cell structure, not a named pattern.
+- Waves (×1): not an answer: A general concept, not a named pattern.
+- Wicks (×1): not an answer: I can't identify a Game of Life pattern named Wicks in LifeWiki, so I'm unsure and mark it false.

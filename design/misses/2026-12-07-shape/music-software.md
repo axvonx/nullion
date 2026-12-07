@@ -1,0 +1,58 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## music-software · Name a music-making program
+- Audio editing software Free and open-source Ardour · ×1
+- Comparison of MIDI editors and sequencers · ×1
+- Comparison of digital audio editors · ×1
+- Comparison of free software for audio · ×1
+- GNU GPL · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- Learn how and when to remove this message · ×1
+- List of Linux audio software · ×1
+- No cost · ×1
+- OS X · ×1
+- RISC OS · ×1
+- algorithmic composition · ×1
+- arpeggios · ×1
+- audio plug-ins · ×1
+- basslines · ×1
+- chiptune · ×1
+- chord progressions · ×1
+- circuit bending · ×1
+- digital audio editors · ×1
+- digital audio workstation · ×1
+- editors · ×1
+- foobar2000 · ×1
+- formal grammars · ×1
+- freemium · ×1
+- guitar tablature · ×1
+- improve it · ×1
+- inactive · ×1
+- inline citations · ×1
+- list of guitar tablature software · ×1
+- mensural notation · ×1
+- multitrack recording · ×1
+- music education software · ×1
+- music notation computer programs · ×1
+- music notation programs · ×1
+- original research · ×1
+- percussions · ×1
+- piano roll · ×1
+- programming languages · ×1
+- proprietary · ×1
+- recording studio · ×1
+- relate · ×1
+- sequencers · ×1
+- sound production · ×1
+- sound synthesis · ×1
+- standalone program · ×1
+- streaming services · ×1
+- synthesis · ×1
+- tablature · ×1
+- talk page · ×1
+- trackers · ×1
+- unit generators · ×1
+- verifiably mention · ×1
+- verifying · ×1
+

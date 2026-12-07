@@ -1,0 +1,2832 @@
+{
+ "3GPP HAL+JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "3gppHal+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3GPP HAL-FORMS+JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "3gppHalForms+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "3MF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "3mf",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "A2L": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "A2L",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AMLX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "automationml-amlx+zip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ANSI X12": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "EDI-X12",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ASAM A2L": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/A2L",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASAM ATF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/ATF",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASAM ATFX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/ATFX",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASAM CDFX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/CDFX+XML",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASAM MDF 4": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/MF4",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASiC-E": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.etsi.asic-e+zip",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ASiC-S": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.etsi.asic-s+zip",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ATFX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "ATFX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ActivityStreams 2.0 (JSON)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/activity+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Amazon KF8 (MOBI 8)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.amazon.mobi8-ebook",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Andrew Inset": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/andrew-inset",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apache Arrow IPC File": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.apache.arrow.file",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apache Arrow IPC File Format": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.apache.arrow.file",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Apache Arrow IPC Stream": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.apache.arrow.stream",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apache Arrow IPC Stream Format": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.apache.arrow.stream",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Apache Thrift (JSON protocol)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.apache.thrift.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Apache Thrift Binary Protocol": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.apache.thrift.binary",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apache Thrift Compact Protocol": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.apache.thrift.compact",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Atom": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/atom+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Atom Syndication Format": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC 4287",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AutomationML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "AML",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AutomationML AML (XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/automationml-aml+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AutomationML AMLX (ZIP)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/automationml-amlx+zip",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BUFR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "bufr",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Base64": [
+  {
+   "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
+   "text": "https://doi.org/10.17487/RFC4648",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BinHex": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "mac-binhex40",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Binary HTTP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "bhttp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Binary HTTP (bhttp)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "message/bhttp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Binson": [
+  {
+   "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
+   "text": "https://github.com/alialavia/binson",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BioPAX (RDF/XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.biopax.rdf+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Blink IDB value wrapper": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.blink-idb-value-wrapper",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bluetooth Extended Pairing OOB data": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.bluetooth.ep.oob",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Bluetooth LE OOB data": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.bluetooth.le.oob",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CALS-1840": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "CALS-1840",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CAR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.ipld.car",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CBOR Encoded Certificate": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC-ietf-cose-cbor-encoded-cert-20",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CBOR Sequence": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cbor-seq",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CBOR Sequences": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/cbor-seq",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CBOR Web Token (CWT)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cwt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CDA": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/cda+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CDFX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "CDFX+XML",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CDISC ODM": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "odm+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CDXML (ChemDraw XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.chemdraw+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CLUE XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "clue+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CLUE info XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "clue_info+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CMS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cms",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "COLLADA": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.collada+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "COSE": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cose",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "COSE Key": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cose-key",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "COSE Key Set": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cose-key-set",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CSTA (XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "csta+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CSTA data+XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "CSTAdata+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CellML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/cellml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ChemDraw XML (CDXML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.chemdraw+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Citation Style Language (CSL)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.citationstyles.style+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CityJSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/city+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CityJSON Text Sequences": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "city+json-seq",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CloudEvents JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cloudevents+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CloudEvents batch JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "cloudevents-batch+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CoAP group JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "coap-group+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CoRE Link Format": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "link-format",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Collection+JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.collection+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CycloneDX JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.cyclonedx+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CycloneDX XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.cyclonedx+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DAG-CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.ipld.dag-cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DAG-JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.ipld.dag-json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DBF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.dbf",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DEP-5": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/vnd.debian.copyright",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DICOM": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "dicom",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DICOM JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/dicom+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DICOM XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/dicom+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DOCX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.openxmlformats-officedocument.wordprocessingml.document",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DOT": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/vnd.graphviz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Data Package JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.datapackage+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Debian binary package (.deb)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.debian.binary-package",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DrawingML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.openxmlformats-officedocument.drawing+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "E57": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "e57",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EDHOC (CBOR sequence)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/edhoc+cbor-seq",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EDHOC CID (CBOR sequence)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/cid-edhoc+cbor-seq",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EDI": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EMMA": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/emma+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EPrints XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.eprints.data+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EXI": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "exi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FDF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "fdf",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FDT": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/fdt+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FHIR": [
+  {
+   "source": "batch-00.txt line 54",
+   "text": "Fast Healthcare Interoperability Resources",
+   "under": "Wikipedia Category:Data serialization formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 255",
+   "text": "FHIR",
+   "under": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 258",
+   "text": "Fast Healthcare Interoperability Resources",
+   "under": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FHIR JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/fhir+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FHIR XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/fhir+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FITS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "fits",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FIX": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FlexBuffers": [
+  {
+   "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
+   "text": "FlexBuffers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Frictionless Data Resource JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.dataresource+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FutoIn CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.futoin+cbor",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FutoIn JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.futoin+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GEDCOM": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.familysearch.gedcom",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GEDCOM (zipped)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.familysearch.gedcom+zip",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GFF3": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "gff3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GLB": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "gltf-binary",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/gml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GRIB": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "grib",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GeoJSON Text Sequence": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "geo+json-seq",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Godot binary resource": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.godot.resource.binary",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Godot binary resource (.res)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.godot.resource.binary",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Godot binary scene format (SCN)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.godot.scene.binary",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Godot text resource (.tres)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.godot.resource.text",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Godot text scene format (TSCN)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.godot.scene.text",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HAL": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.hal+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HAL+JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.hal+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HAL+XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.hal+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HDF4": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.hdfgroup.hdf4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HL7": [
+  {
+   "source": "batch-00.txt line 269",
+   "text": "Health Level 7",
+   "under": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HL7 v2": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "hl7v2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HL7 v2 XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/hl7v2+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HandHeld Entertainment eXML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.HandHeld-Entertainment+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IGES": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "iges",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IPFIX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "ipfix",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IPNS Record": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.ipfs.ipns-record",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IPTC G2 CatalogItem (NewsML-G2)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iptc.g2.catalogitem+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPTC G2 ConceptItem (NewsML-G2)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iptc.g2.conceptitem+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPTC G2 KnowledgeItem (NewsML-G2)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iptc.g2.knowledgeitem+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPTC G2 NewsItem (NewsML-G2)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iptc.g2.newsitem+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPTC G2 NewsMessage (NewsML-G2)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iptc.g2.newsmessage+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPTC G2 PackageItem (NewsML-G2)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iptc.g2.packageitem+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IPTC G2 PlanningItem (NewsML-G2)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iptc.g2.planningitem+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ISO 11783-10 Task Data": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.iso11783-10+zip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ISO 11783-10 task data (ISOBUS)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.iso11783-10+zip",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "InkML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/inkml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JCAMP-DX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.jupiter.jdx+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JF2": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jf2feed+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSCalendar": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jscalendar+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSContact": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jscontact+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSON": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "ECMA-404",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON Merge Patch": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/merge-patch+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON Patch": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "json-patch+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 79",
+   "text": "JSON Patch",
+   "under": "Wikipedia Category:Data serialization formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSON Resource Descriptor": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jrd+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSON Text Sequences": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/json-seq",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSON Web Key": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC 7517",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON Web Key (JWK)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jwk+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSON Web Key Set (JWK Set)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jwk-set+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JSON Web Signature": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC 7515",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON Web Token": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC 7519",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSON:API": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.api+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JUMBF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jumbf",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JWK Set": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/jwk-set+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JWS voucher": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC-ietf-anima-jws-voucher-16",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JWT": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "jwt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KDE KChart (.chart)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.kde.kchart",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KDE Karbon (.karbon)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.kde.karbon",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KDL": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.kdl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "KML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.google-earth.kml+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "KMZ": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.google-earth.kmz",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kryo": [
+  {
+   "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
+   "text": "https://github.com/EsotericSoftware/kryo",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LAS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.las",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LAS JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.las.las+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LAS XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.las.las+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LAZ": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.laszip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Linkset": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "linkset",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Linkset (JSON)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "linkset+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Lottie": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "lottie+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 97",
+   "text": "Lottie (file format)",
+   "under": "Wikipedia Category:Data serialization formats (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LuaJIT Serializer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "LuaJIT Serializer from the String Buffer standard library",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LwM2M TLV encoding": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.oma.lwm2m+tlv",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MARC": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "marc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MARCXML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/marcxml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MCAP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.mcap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MDF4": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "MF4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MDL Molfile": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.mdl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "METS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/mets+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MFER": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.MFER",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MHEG-5": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.etsi.mheg5",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MIF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.mif",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MIME": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "MIME",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 292",
+   "text": "MIME",
+   "under": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MODS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/mods+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MTOM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "MTOM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mapbox Vector Tile": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.mapbox-vector-tile",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mason": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.mason+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MathML Content": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/mathml-content+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MathML Presentation": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/mathml-presentation+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MaxMind DB": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.maxmind.maxmind-db",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Metalink 4": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/metalink4+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microsoft Bond": [
+  {
+   "source": "https://ar5iv.labs.arxiv.org/html/2201.02089",
+   "text": "Microsoft Bond",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MiniSEED": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.fdsn.mseed",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MoML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.moml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MusicXML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.recordare.musicxml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "N-Quads": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "n-quads",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "N-Triples": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "n-triples",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "N3": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "n3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NIFF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.music-niff",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NITF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/vnd.IPTC.NITF",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NLSML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/nlsml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NewsML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/vnd.IPTC.NewsML",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Notation3": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/n3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OBJ": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "obj",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ODX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "ODX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OMA LwM2M CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.oma.lwm2m+cbor",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OMA LwM2M JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.oma.lwm2m+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OMA LwM2M TLV": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.oma.lwm2m+tlv",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OPC Relationships Part (Office Open XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.openxmlformats-package.relationships+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OPC UA NodeSet": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "opc-nodeset+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenGEX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.opengex",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenPGP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pgp-keys",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenPrintTag": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.openprinttag",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenStep": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "OpenStep",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenStreetMap XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.openstreetmap.data+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenStreetMap XML data (OSM XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.openstreetmap.data+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenTimestamps proof": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.opentimestamps.ots",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PEM": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "pem-certificate-chain",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PGN": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.chess-pgn",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PGN (Portable Game Notation)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.chess-pgn",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PIDF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pidf+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PKCS #10": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pkcs10",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PKCS #12": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pkcs12",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PKCS #7": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pkcs7-mime",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PKCS #8": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pkcs8",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PKCS #8 (encrypted)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pkcs8-encrypted",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PKIX CRL (X.509 DER)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "pkix-crl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PKIX certificate (X.509 DER)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "pkix-cert",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PLS": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pls+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PMTiles": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.pmtiles",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PROV-N": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "provenance-notation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PROV-XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "provenance+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Parasolid XT (binary)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.parasolid.transmit.binary",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Parasolid XT (text)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.parasolid.transmit.text",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Parasolid transmit format (binary X_B)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.parasolid.transmit.binary",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Parasolid transmit format (text X_T)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.parasolid.transmit.text",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pickle (protocol 4)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "PEP 3154",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Problem Details (RFC 9457)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC 9457",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Protocol Buffers (JSON mapping)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "protobuf+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Protocol Buffers (proto2)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "proto2 specification",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Protocol Buffers (proto3)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "proto3 specification",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pyon": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.pyon+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QBO": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.intu.qbo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QFX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.intu.qfx",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QuarkXPress project file format": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.Quark.QuarkXPress",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RDF/XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/rdf+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "REPUTON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/reputon+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RFC 8366bis voucher artifact": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC-ietf-anima-rfc8366bis-39",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RPKI CCR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC-ietf-sidrops-rpki-ccr-11",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RelPipe": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.relpipe",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rosette Annotated Data Model": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.rosette.annotated-data-model",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SARIF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/sarif+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SARIF (JSON)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sarif+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SBML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/sbml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SCIP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "scip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SD-JWT": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sd-jwt",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SDP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sdp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SEED": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.fdsn.seed",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SFD": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.font-fontforge-sfd",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SMPTE 336M": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "smpte336m",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SOAP 1.1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "SOAP/1.1",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SOAP 1.2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "SOAP/1.2",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SOSI": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/vnd.sosi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SPARQL Query Results XML Format": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/sparql-results+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SPARQL Results XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sparql-results+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SPDX 3.0 JSON-LD": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/spdx3+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SPDX JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/spdx+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ST2110-41": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "ST2110-41",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "STEP Part 21": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/p21",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "STEP Part 21 (zipped)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/p21+zip",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "STIX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/stix+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SUIT manifest": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC-ietf-suit-manifest-34",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SUIT report": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC-ietf-suit-report-19",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SWID CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/swid+cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SWID XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/swid+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SenML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/senml+cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SenML (Sensor Measurement Lists)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC 8428",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SenML+CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "senml+cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SenML+JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "senml+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SenML+XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "senml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SenML-ETCH+CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "senml-etch+cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SenML-ETCH+JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "senml-etch+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SenML-EXI": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "senml-exi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SensML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/sensml+cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SensML (EXI)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sensml-exi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SensML (JSON)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sensml+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SensML (XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sensml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SensML+CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sensml+cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Shapefile": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.shp",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Simple Binary Encoding": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "sbe",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Siren": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.siren+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "StationXML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.fdsn.stationxml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SyncML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.syncml+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TNEF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.ms-tnef",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TTML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.dece.ttml+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TZif": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "tzif",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TimeStampedData": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/timestamped-data",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Token Status List": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC-ietf-oauth-status-list-21",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TriG": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "trig",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tripos Mol2": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.sybyl.mol2",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Trusted Service List (DER)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.etsi.tsl.der",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Trusted Service List (XML)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.etsi.tsl+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UIC DOSIPAS v1": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.uic.dosipas.v1",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UIC DOSIPAS v2": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.uic.dosipas.v2",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UN/EDIFACT": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/EDIFACT",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "URI list": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "uri-list",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "URL-encoded form data": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "x-www-form-urlencoded",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "USD": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "usd-iana&pixar.com",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "USDA": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "model/vnd.usda",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "USP Msg (TR-369)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.bbf.usp.msg",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "USP Msg JSON (TR-369)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.bbf.usp.msg+json",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "VML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.openxmlformats-officedocument.vmlDrawing",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WAP Service Indication": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/vnd.wap.si",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WAP Service Loading": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/vnd.wap.sl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WBXML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.wap.wbxml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WMLC": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.wap.wmlc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "X.509": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pkix-cert",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "X.509 CRL": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/pkix-crl",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XFDF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "xfdf",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XLIFF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/xliff+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XLSB": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.ms-excel.sheet.binary.macroEnabled.12",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XLSX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XMI": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.xmi+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XMI (XML Metadata Interchange)": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.xmi+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XML": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats",
+   "text": "STD 67",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XML Data Container": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.gov.sk.xmldatacontainer+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "XML-RPC": [
+  {
+   "source": "batch-00.txt line 354",
+   "text": "XML-RPC",
+   "under": "refs/wikipedia-lists/Comparison_of_data-serialization_formats.links.txt (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XOP": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "xop+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YANG data in CBOR": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "yang-data+cbor",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YANG data in JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "yang-data+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YANG data in XML": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "yang-data+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YIN": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/yin+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "application/CALS-1840": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/CALS-1840",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/LXF": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/LXF",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/ODA": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/ODA",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/PDX": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/PDX",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/vnd.openeye.oeb": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.openeye.oeb",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/vnd.uic.tlb-fcb": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.uic.tlb-fcb",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "application/x-www-form-urlencoded": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/x-www-form-urlencoded",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "eCall MSD": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "EmergencyCallData.eCall.MSD",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "eSzigno3": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.eszigno3+xml",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "glTF JSON": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "gltf+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "iCalendar": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "text/calendar",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "jCal": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "calendar+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "jCard": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vcard+json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "khmer Countgraph": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vnd.oxli.countgraph",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mbox": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "mbox",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "multipart/appledouble": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "multipart/appledouble",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "multipart/form-data": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "multipart/form-data",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "pcap": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.tcpdump.pcap",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "text/directory": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "RFC 2425",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "vCard": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vcard",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "vnd.publishare-delta-tree": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "vnd.publishare-delta-tree",
+   "via": "authority-finds.py (serialization-format.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "xCal": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "calendar+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "xCard": [
+  {
+   "source": "https://www.iana.org/assignments/media-types/media-types.xhtml",
+   "text": "application/vcard+xml",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

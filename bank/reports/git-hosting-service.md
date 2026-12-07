@@ -197,3 +197,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/git-hosting-service.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): Upsource (JetBrains Upsource is a code review and repository browsing tool; it does not host repositories (like a read-only viewer). Memory-only evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Stash, Azure DevOps, CloudForge, Fedora Hosted, NotABug, Perforce TeamHub, RocketGit, SourceForge.JP.
+- Folded into an existing answer as an alias (2): GNU Savannah -> Savannah, git.savannah.gnu.org -> Savannah.
+- Rejected to design/inbox-rejected/git-hosting-service.md: 1.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 7/9; flagged (stayed in the Inbox): Mozdev.org (Mozdev.org hosts Mozilla-related projects, mainly CVS/SVN; listed on the Wikipedia comparison page but git is not its named role.); Codehaus (Codehaus hosted open-source projects mainly via SVN and later some git, but it is listed on the Wikipedia comparison page; however git hosting was not its named job and it is unsure; rejected as not a clear git host.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): GitGud, CollabNet, Freedesktop.org, GerritForge, kernel.org, Perforce Helix, Codesion.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/git-hosting-service.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:15 UTC (Sonnet; precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): Mozdev.org (Mozdev.org hosted Mozilla-related projects mainly with CVS/SVN; listed in comparison page but git role is not established.); Codehaus (Codehaus was a project hosting community (Subversion, later some git mirrors); listed in comparison page, but its git role is weak/uncertain. Primarily SVN/JIRA hosting. Rejecting as not clearly a git host.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): git.debian.org, git.kernel.org, OSDN, OW2, Visual Studio Team Services, git.postgresql.org, java.net, repositoryhosting.com, Salsa.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/git-hosting-service.md: 3.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

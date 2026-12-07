@@ -1,0 +1,97 @@
+{
+ "1/f noise": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gradient noise (Gonzalez)": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Inigo Quilez derivative noise": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Matérn random field": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PCG hash noise": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Perlin noise": [
+  {
+   "source": "https://docs.godotengine.org/en/stable/classes/class_fastnoiselite.html",
+   "text": "TYPE_PERLIN",
+   "via": "authority-finds.py (procedural-noise-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Simplex noise (Gustavson)": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Smooth Voronoi noise": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wavelet turbulence": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ridged multifractal": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "simplex noise": [
+  {
+   "source": "https://docs.godotengine.org/en/stable/classes/class_fastnoiselite.html",
+   "text": "TYPE_SIMPLEX",
+   "via": "authority-finds.py (procedural-noise-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "value noise": [
+  {
+   "source": "https://docs.godotengine.org/en/stable/classes/class_fastnoiselite.html",
+   "text": "TYPE_VALUE",
+   "via": "authority-finds.py (procedural-noise-function.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

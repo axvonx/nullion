@@ -1,0 +1,49 @@
+# Missed-guess triage: concurrency-control-protocol.md (2026-12-07)
+
+## concurrency-control-protocol · Name a concurrency control protocol
+
+- ACID (×1): not an answer: ACID is a set of transaction properties, not a concurrency control protocol.
+- Banker's algorithm (×1): not an answer: It is a deadlock-avoidance method for resource allocation, not a protocol for serializing database transactions.
+- Barrier (×1): not an answer: A generic thread synchronization primitive, not a named transaction protocol.
+- Busy waiting (×1): not an answer: A waiting technique (spinning), not a named protocol.
+- Compare-and-swap (×1): not an answer: A hardware atomic primitive, not a transaction concurrency protocol.
+- Date (×1): not an answer: A calendar date, not a concurrency protocol.
+- Dekker's algorithm (×1): not an answer: A mutual exclusion algorithm for two processes, not a transaction serialization protocol.
+- E-LOTOS (×1): not an answer: A formal specification language, not a concurrency control protocol.
+- Ease (×1): not an answer: Not a concurrency control protocol.
+- Event (×1): not an answer: A generic signalling construct, not a named transaction protocol.
+- Fetch-and-add (×1): not an answer: A hardware atomic primitive, not a transaction concurrency protocol.
+- Funnel (×1): not an answer: Not a recognised concurrency control protocol.
+- Futex (×1): not an answer: A Linux kernel locking primitive, not a database or transaction protocol.
+- Giant lock (×1): **to the Inbox** (judge unsure) as Giant lock (race): A coarse single global lock strategy; it is not clearly a named transaction protocol in the database literature.
+- Index locking (×1): **to the Inbox** (judge unsure) as Index locking (race): Locking applied to index structures, possibly a named technique in database literature but unclear as a protocol name.
+- Lease (×1): not an answer: A time-bounded lock mechanism from distributed systems, not a transaction serialization protocol.
+- Linearizability (×1): not an answer: A correctness condition for concurrent objects, not a concurrency control protocol.
+- Load-link/store-conditional (×1): not an answer: A hardware atomic primitive, not a transaction concurrency protocol.
+- Lock (×1): not an answer: A generic mechanism, not a named protocol.
+- Lock convoy (×1): not an answer: A performance pathology, not a protocol.
+- Maekawa's algorithm (×1): not an answer: A distributed mutual exclusion algorithm, not a transaction serialization protocol.
+- Monitor (×1): not an answer: A synchronization construct, not a transaction concurrency protocol.
+- Mutex (×1): not an answer: A generic mutual exclusion primitive, not a named transaction protocol.
+- Naimi–Trehel algorithm (×1): not an answer: A distributed token-based mutual exclusion algorithm, not a transaction serialization protocol.
+- Non-blocking algorithm (×1): not an answer: A broad category of algorithms, not a single named protocol.
+- Overlapped I/O (×1): not an answer: A Windows asynchronous I/O mechanism, not a protocol for serializing transactions.
+- Path expression (×1): not an answer: A process-synchronization notation, not a transaction serialization protocol.
+- Peterson's algorithm (×1): not an answer: A two-process mutual exclusion algorithm, not a transaction concurrency control protocol.
+- Raymond's algorithm (×1): not an answer: A token-based distributed mutual exclusion algorithm, not a transaction protocol.
+- Read-copy-update (×1): not an answer: A kernel synchronization mechanism, not a protocol for serializing database transactions.
+- Read–modify–write (×1): not an answer: A generic atomic operation pattern, not a named concurrency control protocol.
+- Record locking (×1): not an answer: A lock granularity technique rather than a named serialization protocol.
+- Reentrant mutex (×1): not an answer: A lock primitive, not a transaction concurrency control protocol.
+- Safe semantics (×1): not an answer: A Lamport register consistency model, not a transaction serialization protocol.
+- Semaphore (×1): not an answer: A synchronization primitive, not a transaction concurrency control protocol.
+- Seqlock (×1): not an answer: A synchronization primitive for readers and writers, not a transaction protocol.
+- Spinlock (×1): not an answer: A busy-waiting lock primitive, not a transaction concurrency control protocol.
+- Stride scheduling (×1): not an answer: A CPU scheduling algorithm, unrelated to serializing transactions.
+- Szymański's algorithm (×1): not an answer: A mutual exclusion algorithm for processes, not a transaction protocol.
+- Test-and-set (×1): not an answer: A hardware atomic instruction, not a transaction concurrency control protocol.
+- Ticket lock (×1): not an answer: A spin lock primitive, not a transaction concurrency control protocol.
+- Timestamping (×1): the model's name 'Timestamp ordering' is already in the bank: Timestamp ordering is a named textbook concurrency control protocol for serializing transactions (Bernstein and Goodman).
+- Volatile (×1): not an answer: A language keyword for memory visibility, not a transaction concurrency control protocol.
+- Wait-for graph (×1): not an answer: A deadlock detection data structure, not a serialization protocol.
+- category (×1): not an answer: Not a concurrency control protocol or any named instance of one.

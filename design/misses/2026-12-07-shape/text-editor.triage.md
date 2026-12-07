@@ -1,0 +1,206 @@
+# Missed-guess triage: text-editor.md (2026-12-07)
+
+## text-editor · Name a text editor
+
+- A-Z (×1): not an answer: A range or label, not a text editor.
+- AGPL-3.0-or-later (×1): not an answer: A software license identifier, not a text editor.
+- AI Coding Agents (×1): not an answer: A product category, not a named text editor.
+- API 17 (×1): not an answer: An Android API level, not a text editor.
+- About (×1): not an answer: Generic website page text, not a program.
+- Advent (×1): not an answer: Not a text editor.
+- Advent Calendar (×1): not an answer: Not a text editor.
+- Advertise (×1): not an answer: Website page text, not a program.
+- Application Development 79 Text Editors 79 (×1): not an answer: Page text with a category label, not a program.
+- Artificial Intelligence 6 (×1): not an answer: Not a text editor.
+- Asia 79 (×1): not an answer: Not a text editor.
+- Bare Bones Software | BBEdit Comparison Chart (×1): not an answer: Page title from a vendor comparison page, not a program.
+- Bare Bones Software | Features (×1): not an answer: Page title from a vendor website, not a program.
+- Bare Bones Software | TextWrangler Features (×1): not an answer: Page title from a vendor website, not a program.
+- Bare Bones Software | TextWrangler Tour (×1): not an answer: Page title from a vendor website, not a program.
+- Blog (×1): not an answer: Generic website page text, not a program.
+- Brief Editor Keymap Emulation (×1): not an answer: A keymap emulation feature, not a standalone named editor.
+- Business Software Advertising (×1): not an answer: Page text, not a program.
+- Categories (×1): not an answer: Generic website page text, not a program.
+- Category of text editor features (×1): not an answer: A category description, not a named program.
+- Compare AI Coding Agents (×1): not an answer: Page text, not a program.
+- Compare Business Software (×1): not an answer: Page text, not a program.
+- Compare Terminals (×1): not an answer: Page text, not a text editor.
+- Comparison of HTML editors (×1): not an answer: A list title, not a named program.
+- Comparison of TeX editors (×1): not an answer: A list title, not a named program.
+- Comparison of hex editors (×1): not an answer: A Wikipedia list article, not a named text editor.
+- Comparison of integrated development environments (×1): not an answer: A Wikipedia list article, not a named text editor.
+- Comparison of note-taking software (×1): not an answer: A Wikipedia list article, not a named text editor.
+- Comparison of wiki software (×1): not an answer: A Wikipedia list article, not a named text editor.
+- Comparison of word processor programs (×1): not an answer: A Wikipedia list article, not a named text editor.
+- Configurable through settings (×1): not an answer: Generic page text, not a program name.
+- DR DOS 3.31 (×1): not an answer: An operating system, not a text editor.
+- DR DOS 6.0 (×1): not an answer: An operating system, not a text editor.
+- DR-DOS 7.02 (×1): not an answer: An operating system, not a text editor.
+- Development (×1): not an answer: A generic word, not a program name.
+- Does Emacs have problems with large files? (×1): not an answer: A FAQ question, not a program name.
+- Embedded Software Development 2 (×1): not an answer: Looks like a course or book title, not a text editor.
+- Explore (×1): not an answer: A generic verb or the Windows file browser, not a text editor.
+- Formatting / Table Editing 18 (×1): not an answer: Looks like a page or section heading, not a program name.
+- GNU Emacs 23.2 NEWS -- history of user-visible changes (×1): not an answer: A changelog file title, not a text editor name.
+- GPL-2.0-or-later (×1): not an answer: A software license identifier, not a text editor.
+- GPL-3.0-or-later (×1): not an answer: A software license identifier, not a text editor.
+- Gedit File Search Plugin (×1): not an answer: A plugin for the gedit editor, not a standalone text editor.
+- Gedit/Plugins/ColumnMode (×1): not an answer: A repository path for a gedit plugin, not a text editor.
+- HTTP is supported natively (×1): not an answer: Feature description text, not a program name.
+- IBM 3270 (×1): not an answer: A terminal hardware line and protocol, not a text editor.
+- IBM CUA (×1): not an answer: Common User Access is a UI standard, not a text editor.
+- IDE (×1): not an answer: A generic category term, not a named text editor.
+- IDE 9 (×1): not an answer: Not a recognised named text editor.
+- ISO-8859 (×1): not an answer: A character encoding standard, not a text editor.
+- LPL-1.02 (×1): not an answer: A software license identifier (Lucent Public License 1.02), not a text editor.
+- Language Server Protocol (×1): not an answer: A protocol for editor tooling, not a program for editing text files.
+- Large Files open slowly due to futile Syntax-Highlighting (×1): not an answer: A sentence of page text, not a program name.
+- Legal 1 (×1): not an answer: Not a text editor; it reads as a font or document label.
+- List (×1): not an answer: A generic word, not a named program.
+- List of personal information managers (×1): not an answer: Wikipedia-style page text, not a program name.
+- MS-DOS 5.0 (×1): not an answer: An operating system version, not a text editor.
+- MS-DOS 6.22 (×1): not an answer: An operating system version, not a text editor.
+- Mac 47 (×1): not an answer: Not a recognised text editor or program.
+- Metapad language plugins (×1): not an answer: A feature phrase; Metapad is a real editor but this guess is not a name for one.
+- Microsoft Software License Terms (×1): not an answer: Licensing page text, not a program name.
+- More... Categories filters (×1): not an answer: Website UI text, not a program name.
+- More... Organization Size filters (×1): not an answer: Website UI text, not a program name.
+- More... Organization Type filters (×1): not an answer: Website UI text, not a program name.
+- More... Text Editors Features filters (×1): not an answer: Website UI text, not a program name.
+- More... Training filters (×1): not an answer: Website UI text, not a program name.
+- Multi-Monitor Editing 17 (×1): not an answer: A feature description with a number, not a program name.
+- New (×1): not an answer: A generic menu word, not a named program.
+- New Features in Epsilon 13 (×1): not an answer: Release-notes page text; Epsilon is a real editor but this is not its name.
+- Opt Out (×1): not an answer: A UI phrase, not a program name.
+- PC DOS 2000 (×1): not an answer: An operating system name with a wrong version, not a text editor.
+- PC DOS 7 (×1): not an answer: An operating system version, not a text editor.
+- Recent (×1): not an answer: A generic UI word, not a named program.
+- Rectangular block selection (×1): not an answer: An editing feature, not a program name.
+- S5-DOS/MT (×1): **to the Inbox** (judge unsure) as S5-DOS/MT (heisenbug): I do not recognise this as a text editor; it may be Siemens PLC programming software.
+- SPMOL-II (×1): **to the Inbox** (judge unsure) as SPMOL-II (heisenbug): I don't recognise this as a text editor, so it needs reviewer checking.
+- See an example update (×1): not an answer: Page text, not an editor name.
+- Software Development Life Cycle (×1): not an answer: A process model, not a text editor.
+- Software Documentation 2 (×1): not an answer: Page text, not a text editor.
+- Source Code Management 1 (×1): not an answer: A category of tooling, not a named text editor.
+- Stars (×1): not an answer: Not a text editor.
+- Submit a Tool (×1): not an answer: Page text, not a text editor.
+- Subscribe to our Newsletter (×1): not an answer: Page text, not a text editor.
+- Support EBCDIC encodings · Issue #49891 · microsoft/vscode (×1): not an answer: A GitHub issue title, not a text editor name.
+- Terminal Trove (×1): not an answer: A website listing terminal apps, not a text editor.
+- Terminals (×1): not an answer: A generic category, not a named text editor.
+- The best parts of Visual Studio Code are proprietary (×1): not an answer: A sentence, not a text editor name.
+- Tool of The Week (×1): not an answer: Page text, not a text editor.
+- UK 79 (×1): not an answer: Not a text editor.
+- USA 79 (×1): not an answer: Not a text editor.
+- University of Washington (×1): not an answer: An institution, not a text editor.
+- View Software for Apache NetBeans (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for BBEdit (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for Brackets (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for Code::Blocks (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for CodeLobster IDE (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for CryptPad (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for Dev-C++ (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for EditPlus (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for EmEditor (×1): not an answer: Page heading text, not a bare editor name.
+- View Software for IntelliJ IDEA (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Komodo IDE (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Neovim (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for NoteTab (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Notepad++ (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Obsidian (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Overleaf (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for PimNote (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Pinegrow (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Quiver (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for SeaMonkey (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Sublime Text (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for TextMate (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for UltraEdit (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for VSCodium (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- View Software for Visual Studio Code (×1): not an answer: Page-title text wrapped around a name, not a text editor name.
+- Vim distribution optimized for writing (×1): **to the Inbox** (judge unsure) as Vim distribution optimized for writing (race): A description rather than a name; it may point to a writing-focused Vim distribution that I cannot identify.
+- Virtual space for rectangular selections (×1): not an answer: Describes a editing feature (Vim's virtualedit), not a named editor.
+- WYSIWYG 8 (×1): not an answer: Suggests a formatted word processor rather than a plain-text editor.
+- XEmacs 21.4.25 "Too Much Mozart" is released (×1): not an answer: A release headline, not a name of an editor.
+- ad An adaptable text editor (×1): not an answer: Generic description with a stray prefix, not a named program.
+- advertise (×1): not an answer: Not a text editor.
+- ai coding agents (×1): not an answer: A category of tools, not a text editor.
+- amp A complete text editor for your terminal (×1): the model's name 'amp' is already in the bank: amp is a terminal text editor; the trailing description is extra text.
+- archive.today (×1): not an answer: A web archiving service, not a text editor.
+- atom-macros (×1): not an answer: An Atom plugin package, not a standalone program whose main purpose is editing text files.
+- been obsolete (×1): not an answer: Not a program name; it is a phrase.
+- bidirectional (×1): not an answer: A general term, not a named program.
+- categories (×1): not an answer: A generic word, not a named program.
+- category (×1): not an answer: A generic word, not a named program.
+- character encodings (×1): not an answer: A concept, not a named program.
+- citation needed (×1): not an answer: Wikipedia page text, not a program.
+- command line interface (×1): not an answer: A concept, not a named text editor.
+- command-line interface (×1): not an answer: A concept, not a named text editor.
+- commercial (×1): not an answer: A generic word, not a named program.
+- croft A VSCode-style TUI text editor (×1): **to the Inbox** (judge unsure) as croft A VSCode-style TUI text editor (race): I do not recognise a text editor named croft, so it needs a reviewer.
+- dte A small (×1): the model's name 'dte' is already in the bank: dte is a real small terminal text editor.
+- edit A TUI editor inspired by MS-DOS for Windows (×1): the model's name 'MS-DOS Editor' is already in the bank: The MS-DOS Editor (edit.com), also shipped with later Windows versions, is a real text editor.
+- editor wars (×1): not an answer: A historical rivalry, not a named program.
+- emeraldian (×1): **to the Inbox** (judge unsure) as emeraldian (heisenbug): I do not recognise an editor by this name, so it needs a reviewer.
+- euporie Jupyter notebooks in the terminal (×1): not an answer: euporie is a real terminal Jupyter notebook client, not a plain text editor.
+- examples provided by the user (×1): not an answer: Page text, not a program.
+- flowcontrol (×1): not an answer: Not a text editor.
+- flowcontrol Flow Control (×1): not an answer: Not a text editor.
+- free software (×1): not an answer: A concept, not a named program.
+- graphical user interface (×1): not an answer: A concept, not a named program.
+- helix A post-modern text editor (×1): the model's name 'Helix' is already in the bank: Helix is a real modal terminal text editor.
+- https://microsoft.github.io/debug-adapter-protocol/ (×1): not an answer: A URL to a protocol spec, not a program.
+- iPad 7 (×1): not an answer: A hardware model, not a text editor.
+- integrated development environment (×1): not an answer: A category of software, not a named program.
+- kakoune A modern selection-based modal text editor (×1): the model's name 'Kakoune' is already in the bank: Kakoune is a real modal, selection-based terminal text editor.
+- line editor (×1): not an answer: A generic category of editor, not a named program.
+- micro A modern and intuitive terminal-based text editor (×1): the model's name 'Micro' is already in the bank: Micro is a real terminal-based text editor written in Go.
+- moe A command line Nim based editor inspired by Vim (×1): the model's name 'moe' is already in the bank: moe is a real command-line editor written in Nim and inspired by Vim.
+- multiple simultaneous edits (×1): not an answer: A concept, not a named program.
+- multiple-document interface (×1): not an answer: A UI paradigm, not a named program.
+- neovim Hyperextensible Vim-based text editor (×1): the model's name 'Neovim' is already in the bank: Neovim is a real, widely known Vim-based text editor.
+- operating systems (×1): not an answer: A category of software, not a text editor.
+- orbiton A terminal-based text editor and a minimalistic IDE (×1): the model's name 'Orbiton' is already in the bank: Orbiton is a real terminal-based editor written in Go.
+- ox A Rust text editor that runs in your terminal! (×1): the model's name 'ox' is already in the bank: ox is a real terminal text editor written in Rust.
+- plug ‑ in (×1): not an answer: A software extension concept, not a text editor.
+- programmer (×1): not an answer: A person, not a program.
+- proprietary (×1): not an answer: A licensing adjective, not a program.
+- rat-commander (×1): not an answer: Described as a file manager, whose main purpose is not editing text.
+- rat-commander The all-in-one advanced terminal file manager (×1): not an answer: Described as a file manager, whose main purpose is not editing text.
+- right-to-left (×1): not an answer: A text direction concept, not a program.
+- selection (×1): not an answer: An editing operation, not a program.
+- single-document interface (×1): not an answer: A UI paradigm, not a named program.
+- source code editor (×1): not an answer: A category of editor, not a named program.
+- syntax highlighting (×1): not an answer: A feature, not a program.
+- tabbed document interface (×1): not an answer: A UI paradigm, not a named program.
+- terminals (×1): not an answer: A category of interface, not a text editor.
+- text editor (×1): not an answer: The generic category itself, not a named instance.
+- text editors (×1): not an answer: The generic category itself, not a named instance.
+- text-based user interface (×1): not an answer: A UI style, not a named program.
+- the original (×1): not an answer: A phrase, not the name of any text editor.
+- tool of the week ★ (×1): not an answer: A decorative phrase, not a named program.
+- ttt-editor (×1): **to the Inbox** (judge unsure) as ttt-editor (heisenbug): I do not recognise this as a named text editor, so it needs review.
+- ttt-editor A terminal IDE with LSP (×1): the model's name 'ttt-editor' is **in the Inbox only: still rejected in play**: I do not recognise this as a named editor; the trailing description is not part of the name.
+- vi [ 9 ] [ 10 ] [ 30 ] (×1): the model's name 'vi' is already in the bank: vi is the classic Unix modal text editor, and the bracketed numbers are citation markers.
+- vim The ubiquitous text editor (×1): the model's name 'Vim' is already in the bank: Vim is a widely used terminal text editor.
+- vim [ 12 ] (×1): the model's name 'Vim' is already in the bank: Vim is a widely used terminal text editor; the bracketed number is a citation marker.
+- vim [ 9 ] [ 10 ] [ 11 ] [ 12 ] (×1): the model's name 'Vim' is already in the bank: Vim is a widely used terminal text editor; the bracketed numbers are citation markers.
+- wordgrinder (×1): not an answer: WordGrinder is a terminal word processor that uses its own document format, not a plain text editor.
+- wordgrinder A cross-platform word processor for the terminal (×1): not an answer: WordGrinder is a terminal word processor that uses its own document format, not a plain text editor.
+- ws-mode.el (×1): not an answer: This is an Emacs Lisp file name, not a standalone text editor program.
+- ↑ "Bare Bones Software | Features" . www.barebones.com (×1): not an answer: This is a reference citation, not the name of a text editor.
+- ↑ "Configurable through settings (×1): not an answer: This is a fragment of citation page text, not a program name.
+- ↑ "Does Emacs have problems with large files? (×1): not an answer: This is a citation page title or question, not a program name.
+- ↑ "GNU Emacs 23.2 NEWS -- history of user-visible changes (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "Gedit File Search Plugin" . oliver.github.io (×1): not an answer: This is a citation for a plugin page, not a text editor name.
+- ↑ "Localised SciTE" . scintilla.org (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "Metapad language plugins" . liquidninja.com (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "New Features in Epsilon 13" . www.lugaru.com (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "TSE-Pro Files" . www.semware.com (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "Text limit" . Community . January 16 (×1): not an answer: This is a citation fragment, not a program name.
+- ↑ "The best parts of Visual Studio Code are proprietary (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "Usenet" . www.megalextoria.com (×1): not an answer: This is a citation page title, not a text editor name.
+- ↑ "Virtual space" . 28 March 2012 (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "XEmacs 21.4.25 "Too Much Mozart" is released (×1): not an answer: This is a citation page title, not a program name.
+- ↑ "atom-macros" . Atom . 8 June 2022 (×1): not an answer: This is copied reference-page text (a citation with a date), not the name of a text editor.
+- ↑ https://microsoft.github.io/debug-adapter-protocol/ (×1): not an answer: This is a URL to the Debug Adapter Protocol spec, which is not a text editor.

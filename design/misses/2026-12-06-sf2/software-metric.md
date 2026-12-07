@@ -1,0 +1,143 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## software-metric · Name a software metric
+- A conditional access · ×1
+- A framework for source code metrics · ×1
+- A goto statement · ×1
+- ASD · ×1
+- ATDD · ×1
+- AUTOSAR · ×1
+- Advanced Security · ×1
+- Advanced security · ×1
+- Agentic capabilities · ×1
+- An and/or pattern · ×1
+- Analyzing source code · ×1
+- Architecture analysis · ×1
+- Artificial intelligence · ×1
+- BDD · ×1
+- Balanced scorecard · ×1
+- Bauhaus Project · ×1
+- Bugs per line of code · ×1
+- Build automation · ×1
+- C# · ×1
+- C++ · ×1
+- CCO · ×1
+- CD · ×1
+- CI · ×1
+- CMMI · ×1
+- Changing instance modes · ×1
+- Cockburn Scale · ×1
+- Comment density [ 3 ] · ×1
+- Computer programming · ×1
+- Computer science · ×1
+- Configuration management · ×1
+- Connascent software components · ×1
+- Constructive Cost Model · ×1
+- Corrective Commit Probability [ 7 ] · ×1
+- Cycle time · ×1
+- Cyclomatic complexity density [ 4 ] [ 5 ] · ×1
+- D ≥ 20% to < 50% · ×1
+- DAD · ×1
+- DDD · ×1
+- DSDM · ×1
+- Data modeling · ×1
+- Defect removal rate · ×1
+- Deployment management · ×1
+- Design predicates · ×1
+- Duplicate code · ×1
+- Electrical and electronics engineering · ×1
+- FDD · ×1
+- First pass yield · ×1
+- GQM · ×1
+- GUI builder · ×1
+- GitBook's documentation · ×1
+- Goal Question-Metric · ×1
+- HIS Source Code Metrics · ×1
+- HIS Source Code Metrics version 1.3.1 01.04.2008 · ×1
+- Halstead Complexity · ×1
+- IDE · ×1
+- IEEE standards · ×1
+- IID · ×1
+- IREB · ×1
+- ISO/IEC standards · ×1
+- ITIL · ×1
+- Imagix 4D · ×1
+- Infrastructure as code · ×1
+- Instance administration · ×1
+- Instruction path length · ×1
+- Keyboard shortcuts · ×1
+- List of tools for static code analysis · ×1
+- MDE · ×1
+- MSF · ×1
+- Managing your account · ×1
+- Managing your tokens · ×1
+- Metrics of Object Oriented Software · ×1
+- Monitoring code metrics · ×1
+- Monitoring metrics · ×1
+- New code definitions · ×1
+- Next Monitoring metrics · ×1
+- Number of lines of code · ×1
+- OMG · ×1
+- Object Management Group · ×1
+- One of these statements · ×1
+- Open Hub · ×1
+- Orthogonal defect classification · ×1
+- PMBOK · ×1
+- PP · ×1
+- PSP · ×1
+- Part of a series on · ×1
+- Portfolio dashboards · ×1
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP · ×1
+- Previous Introduction · ×1
+- Program execution time · ×1
+- Program load time · ×1
+- Program size · ×1
+- Programming complexity · ×1
+- Programming languages · ×1
+- Programming languages C · ×1
+- Project administration · ×1
+- Project dashboards · ×1
+- Project management · ×1
+- Quality assurance · ×1
+- Quickstart guides · ×1
+- RAD · ×1
+- RUP · ×1
+- Related online learning · ×1
+- Release automation · ×1
+- Reuse metrics · ×1
+- Ripple effect · ×1
+- SBE · ×1
+- SEMAT · ×1
+- SWEBOK · ×1
+- Security-related rules · ×1
+- Software Metrics · ×1
+- Software Metrics Metamodel · ×1
+- Software defect indicator · ×1
+- Software development · ×1
+- Software development effort estimation · ×1
+- Software engineering · ×1
+- Software map · ×1
+- Software measurement · ×1
+- Software metric · ×1
+- Software package metrics · ×1
+- Software parametric models · ×1
+- Software quality · ×1
+- Software sizing · ×1
+- Software visualization · ×1
+- SonarQube Metric Definitions · ×1
+- SonarQube Server · ×1
+- SonarQube glossary · ×1
+- TDD · ×1
+- TSP · ×1
+- The && and || operators · ×1
+- The ? ternary operator · ×1
+- The Simple Function Point method · ×1
+- This list may not reflect recent changes · ×1
+- UML modeling · ×1
+- UP · ×1
+- User experience · ×1
+- Using a project badge · ×1
+- Using applications · ×1
+- Viewing projects · ×1
+- WEAVE score · ×1
+- XP · ×1

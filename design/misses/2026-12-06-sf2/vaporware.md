@@ -1,0 +1,155 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## vaporware · Name a piece of vaporware
+- 1C Company · ×1
+- AOU Show · ×1
+- Abandonware · ×1
+- Adware · ×1
+- Afeela 1 · ×1
+- Airis VH-286 · ×1
+- Akella · ×1
+- Atomic Games · ×1
+- Bethesda Softworks · ×1
+- Beyond Good and Evil · ×1
+- Bluetooth · ×1
+- Brochureware · ×1
+- Capcom · ×1
+- Captain Blood · ×1
+- Careware · ×1
+- Cell software development · ×1
+- Classic Mac OS · ×1
+- Commander Keen · ×1
+- Commercial software · ×1
+- Compensation models · ×1
+- Conduit 2 · ×1
+- Connie Talbot · ×1
+- Consortium · ×1
+- Copy protection · ×1
+- Crippleware · ×1
+- Crowdfunding · ×1
+- Delivery methods · ×1
+- Development hell · ×1
+- Digital distribution · ×1
+- Donationware · ×1
+- Doom · ×1
+- Eidos · ×1
+- File sharing · ×1
+- Floating licensing · ×1
+- Free license · ×1
+- Free software · ×1
+- Free-software license · ×1
+- Freedom Planet 2 · ×1
+- Freemium · ×1
+- Freeware · ×1
+- Gathering of Developers · ×1
+- Greenware · ×1
+- Grimoire · ×1
+- Half-Life · ×1
+- Half-Life 2 · ×1
+- High Voltage Software · ×1
+- Highwire Games · ×1
+- Indiegogo · ×1
+- Infinium Labs · ×1
+- Infostealer · ×1
+- Internet Video Coding · ×1
+- Ion Storm · ×1
+- John Romero · ×1
+- Kadokawa Games · ×1
+- Kerbal Space Program 2 · ×1
+- Kickstarter · ×1
+- Konami · ×1
+- License-free software · ×1
+- Licenses · ×1
+- List of vaporware · ×1
+- Lockitron · ×1
+- Long-term support · ×1
+- Mac OS X · ×1
+- Malware · ×1
+- Malware Infostealer · ×1
+- Metroid Dread · ×1
+- Michel Ancel · ×1
+- Microsoft Windows · ×1
+- NIS America · ×1
+- Nintendo · ×1
+- Nintendo 3DS · ×1
+- Nintendo DSi · ×1
+- Nintendo Direct · ×1
+- Nintendo Switch · ×1
+- On-premises · ×1
+- Open-core model · ×1
+- Open-source license · ×1
+- Open-source software · ×1
+- Ovation · ×1
+- Ovation Technologies · ×1
+- Pay what you want · ×1
+- Pikmin 4 · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- Playlogic Entertainment · ×1
+- Pre-installed · ×1
+- Product activation · ×1
+- Product bundling · ×1
+- Product key · ×1
+- Proprietary software · ×1
+- Public-domain software · ×1
+- Quake II engine · ×1
+- Rafael Sabatini · ×1
+- Rainbow storage · ×1
+- Ransomware · ×1
+- Retail software · ×1
+- Retro Studios · ×1
+- Rodea the Sky Soldier · ×1
+- Saber Interactive · ×1
+- Saygus · ×1
+- Scareware · ×1
+- Shareware · ×1
+- Shovelware · ×1
+- Sneakernet · ×1
+- Software as a service · ×1
+- Software copyright · ×1
+- Software distribution · ×1
+- Software license server · ×1
+- Software maintainer · ×1
+- Software maintenance · ×1
+- Software patent · ×1
+- Software publisher · ×1
+- Source Engine · ×1
+- Spotify Lossless Audio · ×1
+- Spyware · ×1
+- Squadron 42 · ×1
+- Star Citizen · ×1
+- Star Fox · ×1
+- Steam · ×1
+- T1 Phone · ×1
+- Take-Two Interactive · ×1
+- Taligent · ×1
+- The Audience Engine · ×1
+- The Conduit · ×1
+- The Grinder · ×1
+- The Lord of the Rings · ×1
+- The New York Times · ×1
+- The Trump Organization · ×1
+- This list may not reflect recent changes · ×1
+- Tom Hall · ×1
+- Torrent poisoning · ×1
+- Trojan horse · ×1
+- Ubisoft · ×1
+- Uncompleted Microsoft initiatives · ×1
+- Vaporware · ×1
+- Vaporware list · ×1
+- Vaporware video game consoles · ×1
+- Vaporware video games · ×1
+- Wii · ×1
+- Wired · ×1
+- Wired News · ×1
+- Wired magazine · ×1
+- Wizardry 7 · ×1
+- Wolfenstein 3D · ×1
+- Worm · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox One · ×1
+- Xbox Series X/S · ×1
+- id Software · ×1
+- original Quake engine · ×1

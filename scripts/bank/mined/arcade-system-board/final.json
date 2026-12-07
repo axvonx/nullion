@@ -1,129 +1,17 @@
 {
  "arcade-system-board": [
   {
-   "name": "Atomiswave",
+   "name": "Data Carddass",
    "aliases": [
-    "Sammy Atomiswave"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Bubble System",
-   "aliases": [
-    "Konami Bubble System"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "CPS-1",
-   "aliases": [
-    "CP System",
-    "Capcom Play System"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "CPS-2",
-   "aliases": [
-    "CP System II"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "CPS-3",
-   "aliases": [
-    "CP System III"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "DECO Cassette System",
-   "aliases": [
-    "Data East Cassette System",
-    "Data East DECO Cassette System",
-    "DECO Cassette"
-   ],
-   "judge": "race",
-   "pin": "bitflip"
-  },
-  {
-   "name": "ExA-Arcadia",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Hyper Neo Geo 64",
-   "aliases": [
-    "HNG64"
+    "Carddass"
    ],
    "judge": "heisenbug"
-  },
-  {
-   "name": "NESYS",
-   "aliases": [
-    "Taito NESYS"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "NESiCAxLive",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Neo Geo MVS",
-   "aliases": [
-    "Neo Geo",
-    "MVS"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Nintendo VS. System",
-   "aliases": [
-    "VS. System",
-    "Vs. UniSystem"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "PolyGame Master",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "System 573",
-   "aliases": [
-    "Konami System 573",
-    "Konami Python"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "TIA-MC-1",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Taito Type X",
-   "aliases": [
-    "Type X"
-   ],
-   "judge": "leak"
   }
  ],
  "_samename": {
   "folded": {},
   "joined": [],
-  "decisions": [
-   {
-    "a": "Hyper Neo Geo 64",
-    "b": "Neo Geo MVS",
-    "score": 0.97,
-    "vetted": null,
-    "same": false
-   }
-  ]
+  "decisions": []
  },
  "_context": {
   "arcade-system-board": [

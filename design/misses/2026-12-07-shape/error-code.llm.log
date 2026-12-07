@@ -1,0 +1,40 @@
+--- gemini call, 16s, exit 0, prompt 1548 chars, stdout 4668 chars
+ code or check scheme."},
+  {"guess": "Fowler–Noll–Vo hash function", "member": false, "name": "Fowler–Noll–Vo hash function", "tier": "off-by-one", "why": "A non-cryptographic hash function, not an error-detecting or error-correcting code."},
+  {"guess": "GNU AWK", "member": false, "name": "GNU AWK", "tier": "off-by-one", "why": "A text-processing programming language and tool, not a code or check scheme."},
+  {"guess": "Grøstl", "member": false, "name": "Grøstl", "tier": "off-by-one", "why": "A cryptographic hash function, not an error-detecting or error-correcting code."},
+  {"guess": "Hash function security summary", "member": false, "name": "Hash function security summary", "tier": "off-by-one", "why": "A reference summary title, not an error-detecting or error-correcting code."},
+  {"guess": "Home", "member": false, "name": "Home", "tier": "off-by-one", "why": "An English word, not a named code or check scheme."},
+  {"guess": "Hypercorrection", "member": false, "name": "Hypercorrection", "tier": "off-by-one", "why": "A linguistic phenomenon, not an error-correcting code."},
+  {"guess": "ISO/IEC 7064", "member": true, "name": "ISO/IEC 7064", "tier": "heisenbug", "why": "An international standard defining check character systems for error detection in data."},
+  {"guess": "Key derivation functions", "member": false, "name": "Key derivation functions", "tier": "off-by-one", "why": "A category of cryptographic functions, not an error-detecting or error-correcting code."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1430 chars, stdout 4626 chars
+ray code designed for single-bit error detection."},
+  {"guess": "Snefru", "member": false, "name": "Snefru", "tier": "heisenbug", "why": "It is a cryptographic hash function, not an error-detecting or error-correcting code."},
+  {"guess": "Summary", "member": false, "name": "Summary", "tier": "heisenbug", "why": "This is a generic word or page section heading, not a code."},
+  {"guess": "Tiger", "member": false, "name": "Tiger", "tier": "heisenbug", "why": "It is a cryptographic hash function, not an error-detecting or error-correcting code."},
+  {"guess": "Top of page", "member": false, "name": "Top of page", "tier": "heisenbug", "why": "This is a page navigation label, not a code."},
+  {"guess": "Total", "member": false, "name": "Total", "tier": "heisenbug", "why": "This is a generic word or table label, not a code."},
+  {"guess": "WHIRLPOOL", "member": false, "name": "WHIRLPOOL", "tier": "heisenbug", "why": "It is a cryptographic hash function, not an error-detecting or error-correcting code."},
+  {"guess": "adding missing items", "member": false, "name": "adding missing items", "tier": "heisenbug", "why": "This is a descriptive phrase, not a code."},
+  {"guess": "algebraic coding theory", "member": false, "name": "algebraic coding theory", "tier": "heisenbug", "why": "It is a mathematical subfield of coding theory rather than a named code."},
+  {"guess": "category", "member": false, "name": "category", "tier": "heisenbug", "why": "This is a generic word, not a code."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1300 chars, stdout 2613 chars
+ck scheme."},
+  {"guess": "komihash [ 15 ]", "member": false, "name": "komihash [ 15 ]", "tier": null, "why": "komihash is a fast non-cryptographic hash function, not an error-detecting or error-correcting code."},
+  {"guess": "list", "member": false, "name": "list", "tier": null, "why": "Not a named error-detecting or error-correcting code."},
+  {"guess": "navigate", "member": false, "name": "navigate", "tier": null, "why": "Not a named error-detecting or error-correcting code."},
+  {"guess": "numeric hash", "member": false, "name": "numeric hash", "tier": null, "why": "A generic phrase rather than a specific named error-detecting or error-correcting code."},
+  {"guess": "sponge function", "member": false, "name": "sponge function", "tier": null, "why": "A sponge function is a cryptographic construction used for hashing, not an error-detecting or error-correcting code."},
+  {"guess": "tabulation hashing", "member": false, "name": "tabulation hashing", "tier": null, "why": "Tabulation hashing is a hash-table hashing technique, not an error-detecting or error-correcting code."},
+  {"guess": "universal one-way hash function", "member": false, "name": "universal one-way hash function", "tier": null, "why": "A universal one-way hash function is a cryptographic primitive, not an error-detecting or error-correcting code."},
+  {"guess": "wifehash [ 20 ]", "member": false, "name": "wifehash [ 20 ]", "tier": null, "why": "Not a real named error-detecting or error-correcting code."}
+]
+
+

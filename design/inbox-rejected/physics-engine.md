@@ -6,3 +6,21 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - RBDL (suggested: heisenbug) — RBDL is a rigid body dynamics algorithms library, not a stepping physics engine.
 - Pinocchio (suggested: race) — Pinocchio is a rigid-body dynamics algorithms library, not a simulation engine.
+
+## 2026-12-07
+
+- mujoco-py (suggested: leak) — Python binding for MuJoCo, out as language plus engine wrapper.
+- Pymunk (suggested: leak) — Pymunk is a Python binding of Chipmunk, excluded as language-plus-engine wrapper.
+
+## 2026-12-07
+
+- CollisionDetect-List (suggested: heisenbug) — A list of collision detection libraries, not an engine; collision-only.
+- GeometryProcess (suggested: heisenbug) — Geometry processing list/library, not a physics engine.
+- MPPMU (suggested: heisenbug) — Not a known physics engine; unrelated physics software listing.
+- Mzu-3D-Solar-System--Interactive-Solar-System-Simulator (suggested: heisenbug) — Solar system visualization project, a scene/demo, not an engine.
+- OpenFLUME (suggested: race) — Not a rigid/soft-body physics engine; hydrology/other simulation tool.
+- PhotonCalc (suggested: race) — Optics calculator, not a physics engine.
+- Position Based Dynamics (suggested: race) — A technique (position-based dynamics), out of scope; the library is a separate name.
+- Solid State Simulations (suggested: heisenbug) — Generic solid-state physics simulations, not a physics engine.
+- TFG (suggested: heisenbug) — Not a physics engine; ambiguous acronym.
+- WERR (suggested: heisenbug) — Not a physics engine; unrelated namesake.

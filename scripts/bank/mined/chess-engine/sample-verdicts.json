@@ -1,0 +1,102 @@
+{
+ "Junior": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Chess engines lists Junior (chess program); multiple-time world computer champion, leak plausible."
+ },
+ "Cluster Toga": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; real Toga variant, deep-obscure heisenbug fine."
+ },
+ "Zappa": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Chess engines lists Zappa (chess); 2005 world champion, leak ok."
+ },
+ "Leonidas": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; obscure engine."
+ },
+ "Little Goliath": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; old obscure program."
+ },
+ "SharpChess": {
+  "member": true,
+  "tier_ok": true,
+  "why": "CPW lists it as #Chess (SharpChess); open-source C# engine, race plausible."
+ },
+ "Defenchess": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; CCRL-rated engine, obscure."
+ },
+ "Deep Thought": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia article Deep Thought (chess computer); scope example, race tier in spec though npe is close; acceptable."
+ },
+ "Mephisto Atlanta": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; specific Mephisto dedicated machine, race plausible."
+ },
+ "Fidelity Excel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec names Fidelity Excel as a dedicated hardware example; memory-sourced but real."
+ },
+ "Tzunami": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; obscure engine."
+ },
+ "Ga Tech CP": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; historical Georgia Tech program, obscure."
+ },
+ "Deep Blue": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Deep Blue (chess computer); scope example, everyone names it."
+ },
+ "Ethereal": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Well-known open-source engine, scope example at leak tier; real from knowledge."
+ },
+ "Fire": {
+  "member": true,
+  "tier_ok": false,
+  "why": "CPW lists Fire engine (Norman Schmidt), real; but it is a niche engine known mainly to computer chess people, so null pointer exception is too common; race fits better."
+ },
+ "Brutus": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real engine by Chrilly Donninger (Hydra predecessor), known to specialists; no source but I know it exists."
+ },
+ "Toledo Nanochess": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on Wikipedia List of chess software; Oscar Toledo's IOCCC engine with CPW page, race plausible."
+ },
+ "Eman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on CPW Engines page; CCRL-rated engine, obscure."
+ },
+ "Fruit": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Fruit (software); scope npe example; aliases are variants of it."
+ },
+ "Socrates II": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed on Wikipedia List of chess software; historical ICCA/ACM champion program, race plausible."
+ }
+}

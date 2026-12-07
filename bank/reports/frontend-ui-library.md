@@ -160,3 +160,21 @@ Bit Flip:
 | links | done | 29 |
 | precision | done | 37 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (27): Analog, Apache Royale, Blaze, Closure Library, Elm, Enyo, Framework7, Glow, JavaScriptMVC, Lively Kernel, MochiKit, OpenLaszlo, OpenUI5, qooxdoo, Qwik, SproutCore, Spry, Vaadin, WebSharper, Webix, WinJS, jQWidgets, jQuery Mobile, ng-admin, React-Admin, UIkit, uiw.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/frontend-ui-library.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:19 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): JointJS, Meteor, AJAX.OOP, ASP.NET AJAX, Echo, Google Web Toolkit, Google Closure Library, Quasar.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/frontend-ui-library.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

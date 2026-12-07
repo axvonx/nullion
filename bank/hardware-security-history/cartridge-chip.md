@@ -14,6 +14,16 @@ id: cartridge-chip · domain: hardware-security-history · status: draft
 - MMC3 | TxSROM | Nintendo MMC3 | TxROM | TLROM | TSROM (auto)
 - MBC1 | Memory Bank Controller 1 (auto)
 
+## Memory leak
+- MBC5 (auto)
+- MBC2 (auto)
+- SVP | Sega Virtua Processor (auto)
+
+## Race condition
+- BNROM (auto)
+- MBC7 (auto)
+- DPC | Display Processor Chip (auto)
+
 ## Heisenbug
 - ST010 | ST011 (auto)
 - MMC6 | HKROM (auto)
@@ -29,12 +39,12 @@ id: cartridge-chip · domain: hardware-security-history · status: draft
 - Cx4 | hitachidsp | Hitachi HG51B | Capcom CX4 | Cx4 chip (auto)
 - CNROM | CNROM board (auto)
 - VRC6 | Konami VRC6 (auto)
-- MBC3 | Memory Bank Controller 3 (auto)
+- MBC3 | Memory Bank Controller 3 | MBC30 (auto)
 - S-DD1 (auto)
 - AxROM | AOROM | ANROM (auto)
 - MMC2 (auto)
 - NROM (auto)
-- Namco 163 (auto)
+- Namco 163 | N163 | Namco N163 (auto)
 - SPC7110 (auto)
 - OBC-1 (auto)
 - DSP-2 (auto)
@@ -48,28 +58,21 @@ id: cartridge-chip · domain: hardware-security-history · status: draft
 - VRC7 | Konami VRC7 (auto)
 - Namco 109 | Namcot 109 (auto)
 - Sunsoft 5B (auto)
+- Taito TC0190 | TC0190FMC (auto)
+- Taito X1-005 | X1-005 (auto)
+- Bandai LZ93D50 | LZ93D50 (auto)
+- Irem G-101 (auto)
+- Irem H-3001 (auto)
+- Camerica BF9093 | BF9093 (auto)
+- HuC-1 (auto)
+- HuC-3 (auto)
+- MMM01 (auto)
+- MBC6 (auto)
+- TAMA5 | Bandai TAMA5 (auto)
 
 ## Bit Flip
 - ST018 | armdsp
 
 ## Inbox
-- BNROM (suggested: race)
-- Taito TC0190 (suggested: heisenbug)
-- Taito X1-005 (suggested: heisenbug)
-- Bandai LZ93D50 (suggested: heisenbug)
-- Irem G-101 (suggested: heisenbug)
-- Irem H-3001 (suggested: heisenbug)
-- Camerica BF9093 (suggested: heisenbug)
-- MBC5 (suggested: leak)
-- MBC2 (suggested: leak)
-- MBC7 (suggested: race)
-- HuC-1 (suggested: heisenbug)
-- HuC-3 (suggested: heisenbug)
-- MMM01 (suggested: heisenbug)
-- MBC6 (suggested: heisenbug)
-- MBC30 (suggested: heisenbug)
-- TAMA5 (suggested: heisenbug)
 - Sega mapper (suggested: race)
 - Realtec mapper (suggested: heisenbug)
-- SVP (suggested: leak)
-- DPC (suggested: race)

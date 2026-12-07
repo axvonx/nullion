@@ -1,0 +1,422 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## matrix-factorization · Name a matrix factorization
+- A · ×1
+- ACM832 · ×1
+- ACM887 · ×1
+- ACM933 · ×1
+- AH12 · ×1
+- AH16_1 · ×1
+- AH16_2 · ×1
+- AH16_3 · ×1
+- AH16_4 · ×1
+- AH16_5 · ×1
+- AH16_6 · ×1
+- AHR13 · ×1
+- ARM · ×1
+- Affine and projective · ×1
+- Affine coordinate system · ×1
+- Affine geometry · ×1
+- Affine group · ×1
+- Affine space · ×1
+- Affine transformation · ×1
+- Ahead of Time Compilation · ×1
+- Antihermitian matrix · ×1
+- Applicable to · ×1
+- Arrays with custom indices · ×1
+- Asynchronous Programming · ×1
+- B96 · ×1
+- BH83 · ×1
+- BLAS · ×1
+- BLAS character arguments · ×1
+- Basic Linear Algebra Subprograms · ×1
+- Basis transformation matrix · ×1
+- Binary distributions · ×1
+- Biosciences · ×1
+- Block matrix · ×1
+- Building Julia Building Julia · ×1
+- C · ×1
+- C Standard Library · ×1
+- Calling C and Fortran Code · ×1
+- Calling Conventions · ×1
+- Cartesian coordinate system · ×1
+- Category of vector spaces · ×1
+- Cauchy–Binet formula · ×1
+- Cayley–Hamilton theorem · ×1
+- Change of basis · ×1
+- Characteristic polynomial · ×1
+- Circulant matrix · ×1
+- Clifford algebra · ×1
+- Code Formatting Guidelines · ×1
+- Collections and Data Structures · ×1
+- Command-line Interface · ×1
+- CompanionMatrix · ×1
+- Comparison of linear algebra libraries · ×1
+- Complex and Rational Numbers · ×1
+- Component-free treatment of tensors · ×1
+- Contributing to patch releases · ×1
+- Contributor's Guide Code changes · ×1
+- Conversion and Promotion · ×1
+- CoreNilpotentDecomposition · ×1
+- Cramer's rule · ×1
+- Custom LLVM Passes · ×1
+- Cyclic subspace · ×1
+- Demonstrations · ×1
+- Dense Symmetric/Hermitian · ×1
+- Developer Documentation · ×1
+- Diagonal matrix · ×1
+- DiagonalMatrix · ×1
+- Dimension theorem for vector spaces · ×1
+- Distributed Computing · ×1
+- Dot product · ×1
+- Dual space · ×1
+- Eigensystem · ×1
+- Eigenvalues · ×1
+- Eigenvectors · ×1
+- Elementary operations · ×1
+- Elementary row operations · ×1
+- Environment Variables · ×1
+- Euclidean group · ×1
+- Euclidean space · ×1
+- Eval of Julia code · ×1
+- Examples of vector spaces · ×1
+- Exterior algebra · ×1
+- External Profiler Support · ×1
+- F.D · ×1
+- F.L · ×1
+- F.P · ×1
+- F.Q · ×1
+- F.R · ×1
+- F.U · ×1
+- Facebook · ×1
+- Fixing precompilation hangs due to open tasks or IO · ×1
+- Floating-point arithmetic · ×1
+- Frequently Asked Questions · ×1
+- FrobeniusDecomposition · ×1
+- FrobeniusReduce · ×1
+- Functions · ×1
+- GC Debug Build Tools · ×1
+- Galilean group · ×1
+- Gamas's theorem · ×1
+- Garbage Collection in Julia · ×1
+- Gaussian elimination · ×1
+- Gauss–Jordan elimination · ×1
+- General non-square · ×1
+- Generalized Schur decomposition · ×1
+- Generalized spectral decomposition · ×1
+- Geometric algebra · ×1
+- Git workflow recommendations · ×1
+- Gram–Schmidt process · ×1
+- H05 · ×1
+- H87 · ×1
+- Hamel basis · ×1
+- Hamel dimension · ×1
+- Handling Operating System Variation · ×1
+- Hankel matrix · ×1
+- Haynsworth inertia additivity formula · ×1
+- Healthcare · ×1
+- HermiteDecomposition · ×1
+- HermiteReduce · ×1
+- Hermitian matrices · ×1
+- Hermitian matrix · ×1
+- Hessenberg matrix · ×1
+- Hessian matrix · ×1
+- High-level Overview of the Native-Code Generation Process · ×1
+- Higher-order singular value decomposition · ×1
+- Householder transformation · ×1
+- I · ×1
+- Improper rotation · ×1
+- Improving documentation · ×1
+- Indefinite orthogonal group · ×1
+- Initialization of the Julia runtime · ×1
+- Inner product space · ×1
+- Instrumenting Julia with DTrace · ×1
+- Integers and Floating-Point Numbers · ×1
+- Interactive Utilities · ×1
+- Iteration utilities · ×1
+- JIT Design and Implementation · ×1
+- JordanDecomposition · ×1
+- JordanMatrix · ×1
+- JordanReduce · ×1
+- Julia Documentation · ×1
+- Julia Programming Language · ×1
+- Julia SSA-form IR · ×1
+- Julia Syntax Highlighting · ×1
+- KY88 · ×1
+- KarhunenLoeveDecomposition · ×1
+- L · ×1
+- LAPACK · ×1
+- LAPACK functions · ×1
+- LDL · ×1
+- LQ · ×1
+- LU · ×1
+- LU reduction · ×1
+- LatticeReduce · ×1
+- Least squares · ×1
+- Level 1 BLAS functions · ×1
+- Level 2 BLAS functions · ×1
+- Level 3 BLAS functions · ×1
+- Linear Algebra Special matrices · ×1
+- Linear algebra · ×1
+- Linear combination · ×1
+- Linear equation · ×1
+- Linear equations · ×1
+- Linear functional · ×1
+- Linear independence · ×1
+- Linear least squares · ×1
+- Linear map · ×1
+- Linear span · ×1
+- Linear subspace · ×1
+- LinkedIn · ×1
+- List of matrices · ×1
+- Low-level matrix operations · ×1
+- LowerTriangularMatrix · ×1
+- M · ×1
+- Manual Getting Started · ×1
+- MathWorld · ×1
+- Mathematica · ×1
+- Mathematical Operations and Elementary Functions · ×1
+- Matrices with special symmetries and structures · ×1
+- Matrix Analysis and Applied Linear Algebra · ×1
+- Matrix addition · ×1
+- Matrix congruence · ×1
+- Matrix consimilarity · ×1
+- Matrix decomposition · ×1
+- Matrix decompositions · ×1
+- Matrix equivalence · ×1
+- Matrix factorizations · ×1
+- Matrix multiplication · ×1
+- Matrix similarity · ×1
+- Matrix splitting · ×1
+- Memory Management and Garbage Collection · ×1
+- Memory layout of Julia Objects · ×1
+- Memory-mapped I/O · ×1
+- Modes of variation · ×1
+- More about types · ×1
+- Multi-processing and Distributed Computing · ×1
+- Multilinear algebra · ×1
+- Multiplication order · ×1
+- N · ×1
+- Networking and Streams · ×1
+- Normed vector space · ×1
+- Noteworthy Differences from other Languages · ×1
+- Null space · ×1
+- Null vector · ×1
+- Nullity theorem · ×1
+- Numerical linear algebra · ×1
+- Numerical stability · ×1
+- Online Matrix Calculator · ×1
+- OrderedSchurDecomposition · ×1
+- Orthogonal complement · ×1
+- Orthogonal group · ×1
+- Orthogonal matrices · ×1
+- Orthogonal matrix · ×1
+- Orthogonal projection · ×1
+- OrthogonalMatrix · ×1
+- Outer product · ×1
+- Outline Glossary Template:Matrix classes · ×1
+- Overcompleteness · ×1
+- Parallel Computing · ×1
+- Performance Tips · ×1
+- Perron–Frobenius theorem · ×1
+- Pivoting Strategies · ×1
+- Poincaré group · ×1
+- Polynomial matrix spectral factorization · ×1
+- PolynomialHermiteDecomposition · ×1
+- PolynomialHermiteReduce · ×1
+- PolynomialSmithDecomposition · ×1
+- PolynomialSmithReduce · ×1
+- PopovDecomposition · ×1
+- Principal component analysis · ×1
+- PrincipalComponents · ×1
+- Proc. R. Soc. A · ×1
+- Products · ×1
+- Projective geometry · ×1
+- Projective linear group · ×1
+- Projective space · ×1
+- Projective transformation · ×1
+- Proper maintenance and care of multi-threading locks · ×1
+- Pseudo-Euclidean space · ×1
+- Q is a N-by-N orthogonal matrix, · ×1
+- QR · ×1
+- R · ×1
+- RISC-V · ×1
+- RankDecomposition · ×1
+- Rank–nullity theorem · ×1
+- Reducing subspace · ×1
+- Reflection and introspection · ×1
+- Relations and computations · ×1
+- Reporting and analyzing crashes · ×1
+- Robust principal component analysis · ×1
+- Row and column spaces · ×1
+- Row equivalence · ×1
+- Running External Programs · ×1
+- S · ×1
+- S03 · ×1
+- S84 · ×1
+- SHA · ×1
+- Sanitizer support · ×1
+- Schur complement · ×1
+- Scope of Variables · ×1
+- Shear mapping · ×1
+- Single- and multi-dimensional Arrays · ×1
+- SingularValueList · ×1
+- Sinkhorn's theorem · ×1
+- Skew-symmetric matrix · ×1
+- SmithDecomposition · ×1
+- SmithReduce · ×1
+- Sorting and Related Functions · ×1
+- Sparse Symmetric/Hermitian · ×1
+- Sparse matrix · ×1
+- Spatial Analysis of Principal Components · ×1
+- Special matrices · ×1
+- Spectral theorem · ×1
+- Springer Encyclopaedia of Mathematics » Matrix factorization · ×1
+- Square root of a matrix · ×1
+- Squeeze mapping · ×1
+- Standard Library · ×1
+- Standard Library ArgTools · ×1
+- Standard functions · ×1
+- Static analyzer annotations for GC correctness in C code · ×1
+- Stochastic matrix · ×1
+- Strassen algorithm · ×1
+- Supported function · ×1
+- Symbolic Cholesky decomposition · ×1
+- Symmetric algebra · ×1
+- Symmetric matrix · ×1
+- Symmetric real tridiagonal · ×1
+- Symplectic structure · ×1
+- System Image Building · ×1
+- System of linear equations · ×1
+- T · ×1
+- TOML · ×1
+- Talking to the compiler · ×1
+- TargetStructure · ×1
+- Task scheduler wakeups · ×1
+- Template:Matrix classes · ×1
+- Tensor algebra · ×1
+- The World Age mechanism · ×1
+- The uniform scaling operator · ×1
+- This list may not reflect recent changes · ×1
+- Toeplitz matrix · ×1
+- Topological vector space · ×1
+- Transposition operation · ×1
+- Triangle referencing · ×1
+- Triangular matrix · ×1
+- Tridiagonal matrix · ×1
+- U · ×1
+- U is a M-by-M orthogonal matrix, · ×1
+- Uniform scaling operator · ×1
+- Unitary matrix · ×1
+- UnitaryMatrix · ×1
+- UpperTriangularMatrix · ×1
+- Using AI agents to work on Julia · ×1
+- Using Valgrind with Julia · ×1
+- V · ×1
+- V is a P-by-P orthogonal matrix, · ×1
+- Vandermonde matrix · ×1
+- Vector space · ×1
+- Vector spaces · ×1
+- WSTPServer · ×1
+- Wayback Machine · ×1
+- WolframAlpha.com · ×1
+- WolframCloud.com · ×1
+- Wolfram|Alpha · ×1
+- Wolfram|One · ×1
+- Woodbury matrix identity · ×1
+- Working with LLVM · ×1
+- Writing jldoctests · ×1
+- abs · ×1
+- adjoint · ×1
+- alg = DivideAndConquer · ×1
+- alg = QRIteration · ×1
+- algebraic multiplicity · ×1
+- back substitution · ×1
+- block upper triangular · ×1
+- cbrt · ×1
+- cispi · ×1
+- collaborative filtering · ×1
+- complex conjugate · ×1
+- compute the Moore–Penrose pseudoinverse · ×1
+- conjugate transpose · ×1
+- convert · ×1
+- copy · ×1
+- copyto! · ×1
+- det · ×1
+- diag · ×1
+- diagind · ×1
+- diagm · ×1
+- dot · ×1
+- doubly stochastic · ×1
+- eigen · ×1
+- eigenvalue equation · ×1
+- eigmax · ×1
+- eigmin · ×1
+- eigvals · ×1
+- eigvecs · ×1
+- eltype · ×1
+- eps · ×1
+- exp · ×1
+- gemm! · ×1
+- geometric multiplicity · ×1
+- givens · ×1
+- if pivot == ColumnNorm · ×1
+- integral operator · ×1
+- inv · ×1
+- isbits Union Optimizations · ×1
+- isdiag · ×1
+- iszero · ×1
+- kron · ×1
+- ldiv! · ×1
+- ldlt · ×1
+- linearly independent · ×1
+- lmul! · ×1
+- log · ×1
+- logdet · ×1
+- lower triangular · ×1
+- lower triangular matrix · ×1
+- lq · ×1
+- lu · ×1
+- lu! · ×1
+- matrix transpose · ×1
+- mul! · ×1
+- muladd · ×1
+- norm · ×1
+- numerical analysis · ×1
+- numerically stable · ×1
+- oneunit · ×1
+- opnorm · ×1
+- orthogonal matrices · ×1
+- orthogonal matrix · ×1
+- otherwise F is a QR object · ×1
+- permutation matrix · ×1
+- pinv · ×1
+- positive definite · ×1
+- positive semidefinite · ×1
+- pr1387 · ×1
+- printf · ×1
+- qr · ×1
+- rank · ×1
+- rdiv! · ×1
+- rmul! · ×1
+- row echelon form · ×1
+- schur · ×1
+- side · ×1
+- sign · ×1
+- sincos · ×1
+- size · ×1
+- sqrt · ×1
+- svdvals · ×1
+- symmetric matrix · ×1
+- symplectic matrix · ×1
+- tr · ×1
+- trans · ×1
+- triangular matrix · ×1
+- tril · ×1
+- triu · ×1
+- ul · ×1
+- unitary matrices · ×1
+- uplo · ×1
+- upper triangular · ×1
+- upper triangular matrix · ×1
+- url · ×1

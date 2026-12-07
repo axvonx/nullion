@@ -1,0 +1,1256 @@
+# Missed-guess triage: video-game-console-1990s.md (2026-12-06)
+
+## video-game-console-1990s · Name a video game console from the 1990s
+
+- 10-bit PWM (×1): not an answer: A signal modulation technique, not a console.
+- 16‑bit PCM sampling (×1): not an answer: An audio sampling method, not a console.
+- 16‑bit audio and 44.1 kHz sampling rate on all channels (×1): not an answer: A description of audio specs, not a console.
+- 2-channel stereo streaming CD-DA (×1): not an answer: A description of an audio format, not a console.
+- 2A03 (×1): not an answer: The NES's CPU chip, not a console.
+- 2D (×1): not an answer: A graphics category, not a console.
+- 2× Hitachi SH-2 (×1): not an answer: CPU hardware, not a named console.
+- 2× Hitachi SH-2 7604 (×1): not an answer: CPU hardware, not a named console.
+- 32X (×1): not an answer: A Mega Drive add-on that needs the base console, not a standalone home console.
+- 32X add-on (×1): not an answer: A Mega Drive add-on that needs the base console, not a standalone home console.
+- 3D (×1): not an answer: A graphics category, not a console.
+- 3D capable (×1): not an answer: A feature description, not a console.
+- 3D computer graphics (×1): not an answer: A graphics field, not a console.
+- 3D controller (×1): not an answer: A controller type, not a console.
+- 3D polygon (×1): not an answer: A graphics primitive, not a console.
+- 3D polygon graphics (×1): not an answer: A graphics technique, not a console.
+- 3D polygon graphics with texture mapping (×1): not an answer: A graphics technique, not a console.
+- 4X (×1): not an answer: A strategy game genre, not a console.
+- 64DD (×1): not an answer: A Nintendo 64 disk drive peripheral, not a standalone console.
+- A built-in DAC for each channel (×1): not an answer: A hardware feature description, not a console.
+- A$ (×1): not an answer: A currency symbol, not a console.
+- AAA (×1): not an answer: A game-budget term, not a console.
+- ADPCM (×1): not an answer: An audio compression method, not a console.
+- AM (×1): not an answer: A radio modulation term, not a console.
+- AMD (×1): not an answer: A chip company, not a console.
+- AMD Ryzen (×1): not an answer: A line of CPUs, not a video game console.
+- APF (×1): not an answer: A company name, not a console, and its APF Imagination Machine dates from 1979.
+- APF Imagination Machine (×1): not an answer: Released in 1979, so not a 1990s console.
+- ARM architecture (×1): not an answer: A processor design, not a video game console.
+- ARM11 (×1): not an answer: A processor core, not a video game console.
+- ARM60 (×1): not an answer: A processor, not a video game console.
+- ASIC (×1): not an answer: A type of integrated circuit, not a console.
+- AU (×1): not an answer: Not a recognised console name.
+- Accessories (×1): not an answer: A generic term for peripherals, not a console.
+- Action (×1): not an answer: A generic word, not a named console.
+- Action Max (×1): not an answer: A VCR-based console from 1982-83, not a 1990s console.
+- Action Soulslike (×1): not an answer: A game genre, not a console.
+- Activision (×1): not an answer: A video game publisher, not a console.
+- Advanced Pico Beena (×1): not an answer: An educational console from the early 2000s, not the 1990s.
+- Adventure (×1): not an answer: A game genre, not a console.
+- Adventure Vision (×1): not an answer: A console from 1982, not the 1990s.
+- Advergame (×1): not an answer: A type of promotional game, not a console.
+- Africa (×1): not an answer: A continent, not a console.
+- Alien vs Predator (×1): not an answer: A video game title (1994 on Atari Jaguar), not a console.
+- Americas (×1): not an answer: A continent region, not a console.
+- Amico (×1): not an answer: Commodore's planned console was cancelled and never released.
+- Amiga (×1): not an answer: A line of home computers; its console, the CD32, is not named Amiga.
+- Amlogic (×1): not an answer: A semiconductor company, not a console.
+- Amstrad (×1): not an answer: A company name; its GX4000 console is not named Amstrad.
+- Analog Joystick (×1): not an answer: A controller accessory, not a console.
+- Analog controllers (×1): not an answer: A controller type, not a console.
+- Analogue (×1): not an answer: A company name, not a console.
+- Analogue Pocket (×1): not an answer: A handheld released in 2021, not the 1990s.
+- Anbernic (×1): not an answer: A manufacturer of handheld devices, not a console.
+- Android (×1): not an answer: A mobile operating system, not a console.
+- Android -based [ 72 ] (×1): not an answer: Not a recognisable name; a stray citation fragment.
+- Apple (×1): not an answer: A company, not a console.
+- Apple Bandai Pippin (×1): the model's name 'Apple Pippin' is already in the bank: A home console co-developed by Apple and Bandai and released in 1996.
+- Apple IIGS (×1): not an answer: A personal computer, not a console.
+- Apple Inc (×1): not an answer: A company, not a console.
+- Arcade (×1): not an answer: Refers to arcade machines, not a home or handheld console.
+- Arcade Card (×1): not an answer: A CD-ROM add-on for the PC Engine, not a standalone console.
+- Arcade Duo Card (×1): not an answer: A PC Engine add-on, not a standalone console.
+- Arcade Golden age (×1): not an answer: A historical era, not a console.
+- Arcade Pro Card (×1): not an answer: Not a recognised console or known add-on.
+- Arcade Stick (×1): not an answer: A controller type, not a console.
+- Arcade video games (×1): not an answer: A category of games, not a console.
+- Arcadia (×1): not an answer: Refers to the Emerson Arcadia 2001 line, which dates from 1982, outside the 1990s.
+- Arcadia 2001 (×1): not an answer: A console first released in 1982, not in the 1990s.
+- Arcadia 2001 and its variants and clones (×1): not an answer: Its original release was in 1982, outside the 1990s.
+- Arduboy (×1): not an answer: An open-source handheld released in the 2010s, not the 1990s.
+- Arena (×1): not an answer: Not a console.
+- Art (×1): not an answer: Not a console.
+- ArtePiazza (×1): not an answer: A company, not a console.
+- Artillery (×1): not an answer: A game title or weapon type, not a console.
+- Asia (×1): not an answer: Asia is a continent, not a console.
+- Astrocade (×1): not an answer: The Bally Astrocade was released in 1977, before the 1990s.
+- Asus (×1): not an answer: Asus is a hardware company, not a console.
+- Asus ROG Ally (×1): not an answer: The ROG Ally is a 2023 handheld PC, not a 1990s console.
+- Atari (×1): not an answer: Atari is a company name and does not identify a specific console.
+- Atari 2600 (×1): not an answer: The Atari 2600 was released in 1977.
+- Atari 2600 / Video Computer System (×1): not an answer: The Atari 2600 (Video Computer System) was released in 1977.
+- Atari 2700 (×1): not an answer: The Atari 2700 was a proposed console that was never released.
+- Atari 5200 (×1): not an answer: The Atari 5200 was released in 1982.
+- Atari 7800 (×1): not an answer: The Atari 7800 was released in 1986.
+- Atari Corporation (×1): not an answer: Atari Corporation is a company, not a console.
+- Atari Inc (×1): not an answer: Atari Inc is a company, not a console.
+- Atari Jaguar CD (×1): not an answer: The Jaguar CD was a 1995 add-on peripheral for the Jaguar, not a standalone console.
+- Atari Lynx (×1): not an answer: The Atari Lynx first launched in 1989, before the 1990s range.
+- Atari Panther (×1): not an answer: The Atari Panther was a cancelled prototype that was never released.
+- Atari SALLY (×1): not an answer: SALLY was an internal chip name, not a released console.
+- Atari ST (×1): not an answer: The Atari ST is a 1985 home computer, not a console.
+- Atari VCS (×1): not an answer: The Atari VCS is a 2021 PC-style console, not a 1990s console.
+- Atari XEGS (×1): not an answer: The Atari XE Game System was released in 1987.
+- Audio (×1): not an answer: Audio is a general term, not a console.
+- Audiosonic (×1): not an answer: Audiosonic is an obscure clone maker, and I am unsure of a 1990s console by this name.
+- Australia (×1): not an answer: Australia is a country, not a console.
+- Auto battler (×1): not an answer: An auto battler is a game genre, not a console.
+- Ayaneo (×1): not an answer: Ayaneo is a handheld hardware maker, not a specific 1990s console.
+- Ayaneo 2 (×1): not an answer: The Ayaneo 2 is a 2020s handheld PC, not a 1990s console.
+- Ayn Odin (×1): not an answer: Modern handheld PC from the 2020s, not a 1990s console.
+- BBC (×1): not an answer: Broadcaster; the BBC Micro is a computer, not a console.
+- Background (×1): not an answer: Generic term, not a console.
+- Backgrounds with pseudo-3D scaling and rotation (×1): not an answer: Graphics technique, not a console.
+- Backward compatibility (×1): not an answer: Design property, not a console.
+- Bally Astrocade (×1): not an answer: Released in 1982, not in the 1990s.
+- Bandai (×1): not an answer: Company, not a console.
+- Bandai Super Vision 8000 (×1): not an answer: Released in 1979, not in the 1990s.
+- Bangladesh (×1): not an answer: Country, not a console.
+- Banjo-Kazooie (×1): not an answer: Video game, not a console.
+- Barcode Battler (×1): **to the Inbox** as Barcode Battler (race): Epoch's 1991 handheld battle device that played by scanning barcodes, arguably a game console.
+- Battery life (×1): not an answer: Hardware attribute, not a console.
+- Battle royale (×1): not an answer: Game genre, not a console.
+- Beat 'em up (×1): not an answer: Game genre, not a console.
+- Beat 'em up Hack and slash (×1): not an answer: Game genres, not a console.
+- Belgium (×1): not an answer: Country, not a console.
+- Best-selling game (×1): not an answer: Category, not a console.
+- Best-selling games (×1): not an answer: Category, not a console.
+- Big-endian (×1): not an answer: Byte-order concept, not a console.
+- Bishōjo (×1): not an answer: Genre term for art depicting attractive young female characters, not a console.
+- Bit Corporation (×1): not an answer: Company name; its Gamate is a console but the guess is not one.
+- Block breaker (×1): not an answer: Game genre, not a console.
+- Bluetooth (×1): not an answer: Wireless standard, not a console.
+- Bonk (×1): not an answer: Video game character, not a console.
+- Bonk's Adventure (×1): not an answer: Game for the PC Engine, not a console.
+- Brazil (×1): not an answer: A country, not a video game console.
+- Bridge Companion (×1): not an answer: A bridge card-game program, not a console.
+- Broadway (×1): not an answer: A theatre district or musical, not a console.
+- Browser (×1): not an answer: A type of software, not a console.
+- Bullet hell (×1): not an answer: A shoot-'em-up subgenre, not a console.
+- Business (×1): not an answer: A generic word, not a console.
+- By console generation (×1): not an answer: A category phrase, not a specific console.
+- By decade (×1): not an answer: A category phrase, not a specific console.
+- By platform (×1): not an answer: A category phrase, not a specific console.
+- CD (×1): not an answer: A storage medium, not a console.
+- CD BackUp Ram Carts (×1): not an answer: A Sega CD accessory, not a console.
+- CD add-on (×1): not an answer: A generic peripheral category, not a specific console.
+- CD-DA (×1): not an answer: A audio disc format, not a console.
+- CD-ROM (×1): not an answer: A storage medium, not a console.
+- CD-ROM drive (×1): not an answer: A hardware component, not a console.
+- CD-ROMs (×1): not an answer: A storage medium, not a console.
+- CD-i Intelligent Discman IVO Released in 1991 (×1): the model's name 'Philips CD-i' is already in the bank: Philips' CD-i home console was released in 1991.
+- CDTV (×1): the model's name 'Commodore CDTV' is already in the bank: Commodore's CD-based home entertainment console was released in 1991.
+- CDs (×1): not an answer: A storage medium, not a console.
+- CISC (×1): not an answer: A processor architecture, not a console.
+- CMS (×1): not an answer: Not a recognised video game console.
+- CP System II (×1): not an answer: A Capcom arcade board, not a console.
+- CPS Changer (×1): not an answer: A Capcom arcade board, not a console.
+- CPU (×1): not an answer: A processor, not a console.
+- CT510 (×1): not an answer: Not a recognised video game console.
+- Caanoo (×1): not an answer: The GP2X Caanoo is a handheld released in 2010, not in the 1990s.
+- Canada (×1): not an answer: Canada is a country, not a video game console.
+- Capcom (×1): not an answer: Capcom is a game company, not a console.
+- Capcom CPS Changer (×1): not an answer: CPS Changer is Capcom's arcade board hardware, not a home console.
+- Capcom Cx4 (×1): not an answer: The CX4 is a coprocessor chip inside certain SNES cartridges, not a console.
+- Capcom Power System Changer (×1): not an answer: Power System Changer is Capcom's arcade hardware, not a home console.
+- Cartridge (×1): not an answer: Cartridge is a generic media format term, not a console.
+- Casio (×1): not an answer: Casio is a company; its Loopy console is a real 1995 system, but the bare name is not one.
+- Cassette Vision (×1): not an answer: Epoch's Cassette Vision was released in 1981, outside the 1990s.
+- Castlevania (×1): not an answer: Castlevania is a game series, not a console.
+- Casual (×1): not an answer: Casual is a game genre descriptor, not a console.
+- Casual Hypercasual (×1): not an answer: Casual and hypercasual are game genre descriptors, not a console.
+- Category (×1): not an answer: Category is a general classification term, not a console.
+- Chameleon (×1): not an answer: No known 1990s video game console goes by this name.
+- Champion 2711 (×1): not an answer: Unsure whether this is a real 1990s console, so not counted.
+- Channel F (×1): not an answer: Fairchild's Channel F was released in 1976, outside the 1990s.
+- China (×1): not an answer: China is a country, not a video game console.
+- Christian (×1): not an answer: Christian is a religious descriptor, not a console.
+- Christmas shopping season (×1): not an answer: This is a retail period, not a console.
+- Chrono Trigger (×1): not an answer: Chrono Trigger is a 1995 role-playing game, not a console.
+- Chronology of video games (×1): not an answer: This is a historical overview topic, not a console.
+- City-building (×1): not an answer: City-building is a game genre, not a console.
+- Clamshell design (×1): not an answer: Clamshell is a form-factor design style, not a specific console.
+- ClickStart (×1): **to the Inbox** as VTech ClickStart (race): VTech ClickStart was a late-1990s children's learning console from VTech.
+- Climate change (×1): not an answer: Climate change is a environmental topic, not a console.
+- Clone (×1): not an answer: A generic term for cloned hardware, not a named console.
+- Cloud (×1): not an answer: A generic computing term, not a console.
+- Co-op (×1): not an answer: A play mode, not a console.
+- Coleco (×1): not an answer: A company name, not a specific console.
+- Coleco Telstar Arcade (×1): not an answer: Released in 1977, not in the 1990s.
+- ColecoVision (×1): not an answer: Released in 1982, not in the 1990s.
+- Colombia (×1): not an answer: A country, not a console.
+- Color (×1): not an answer: A generic word, not a console.
+- Color depth (×1): not an answer: A display concept, not a console.
+- Color depth up to 16,777,216 colors (×1): not an answer: A display specification, not a console.
+- Color palette (×1): not an answer: A display concept, not a console.
+- Colors (×1): not an answer: A generic word, not a console.
+- Colors on screen (×1): not an answer: A display concept, not a console.
+- Combat (×1): not an answer: An Atari 2600 cartridge, not a console.
+- Comedy (×1): not an answer: A genre or generic word, not a console.
+- Commodore (×1): not an answer: A company name, not a specific console.
+- Commodore CDTV Released in 1991 (×1): the model's name 'Commodore CDTV' is already in the bank: A 1991 CD-based home multimedia player that ran some games; the trailing text is extra.
+- Compact Vision TV Boy (×1): not an answer: Released in the mid-1980s, not in the 1990s.
+- Comparison of handheld game consoles (×1): not an answer: A Wikipedia article title, not a console.
+- Compilation of Final Fantasy VII (×1): not an answer: A game compilation, not a console.
+- Connor Electronics (×1): not an answer: Not a known console or a recognised named console.
+- Console (×1): not an answer: A generic term, not a specific console.
+- Console Crash of 1983 (×1): not an answer: A historical event, not a console.
+- Console war (×1): not an answer: A rivalry between manufacturers, not a console.
+- Consoles (×1): not an answer: A generic plural term, not a specific console.
+- Control-Vision (×1): not an answer: Not a console I can confirm as a 1990s home or handheld release.
+- Controller Pak (×1): not an answer: A Nintendo 64 accessory, not a console.
+- Core Design (×1): not an answer: A game developer, not a console.
+- Cozy (×1): not an answer: Not a video game console.
+- Crash (×1): not an answer: Refers to a game franchise, not a console.
+- Crash Bandicoot (×1): not an answer: A video game, not a console.
+- Crash of 1983 (×1): not an answer: A historical event, not a console.
+- CreatiVision (×1): not an answer: A real console, but released in 1981, not the 1990s.
+- Creative (×1): not an answer: A company name, not a console.
+- Cybiko (×1): not an answer: A handheld wireless messaging device, not primarily a video game console.
+- Cybiko Xtreme (×1): not an answer: A device released in 2001, outside the 1990s and not a game console.
+- Czech Republic (×1): not an answer: A country, not a console.
+- DAC (×1): not an answer: A digital-to-analog converter, not a console.
+- DACs (×1): not an answer: Plural of digital-to-analog converters, not a console.
+- DISCover (×1): not an answer: Not a recognised 1990s video game console.
+- DRAM (×1): not an answer: A computer memory type, not a console.
+- DSP (×1): not an answer: A digital signal processor, not a console.
+- DSi (×1): not an answer: Nintendo DSi was released in 2008, not the 1990s.
+- DVD player (×1): not an answer: A media playback device, not a video game console.
+- DVDs (×1): not an answer: A storage medium, not a console.
+- Daewoo Electronics (×1): not an answer: A company, not a console.
+- Dance pad (×1): not an answer: A controller accessory, not a console.
+- Data card (×1): not an answer: A generic hardware or data item, not a console.
+- Dating (×1): not an answer: Not a console.
+- Deck-building (×1): not an answer: A game genre, not a console.
+- Deck-building Roguelike deck-building (×1): not an answer: A game genre, not a console.
+- Dedicated console (×1): not an answer: A generic category, not a named console.
+- Dedicated video game consoles (×1): not an answer: A generic category, not a named console.
+- Design (×1): not an answer: Not a console.
+- Design Master Senshi (×1): not an answer: Not a known video game console.
+- Developer (×1): not an answer: A role, not a console.
+- Didj (×1): not an answer: A LeapFrog learning device released in 2008, not a 1990s console.
+- Digi Casse (×1): not an answer: Not a known video game console.
+- Digital Pictures (×1): not an answer: A game developer and publisher, not a console.
+- Digital collectible card (×1): not an answer: A game type, not a console.
+- Digital tabletop (×1): not an answer: A game type, not a console.
+- Dingoo (×1): not an answer: A handheld from 2009, outside the 1990s window.
+- Dingoo A320 (×1): not an answer: A handheld from 2009, outside the 1990s window.
+- DirectLink (×1): not an answer: A link or connectivity feature, not a console.
+- Discontinued (×1): not an answer: Not a console.
+- Display (×1): not an answer: Not a console.
+- Display resolutions (×1): not an answer: A technical topic, not a console.
+- Display resolutions from 480i / 480p to 576i (×1): not an answer: A technical topic, not a console.
+- Dolby Surround (×1): not an answer: An audio technology, not a console.
+- Donkey Kong Country (×1): not an answer: A 1994 game for the SNES, not a console.
+- Doom (×1): not an answer: A video game, not a console.
+- Doujin soft (×1): not an answer: A category of independent software, not a console.
+- Dragon Warrior VII (×1): not an answer: A game released for the PlayStation in 2000, not a console.
+- Dual 8-bit DACs (×1): not an answer: A hardware component, not a console.
+- Dual Analog Controller (×1): not an answer: A controller accessory, not a console.
+- DualShock (×1): not an answer: A Sony controller line, not a console.
+- Dungeon crawl (×1): not an answer: A game genre, not a console.
+- Duron (×1): not an answer: An AMD processor, not a console.
+- EA Sports (×1): not an answer: A game label from Electronic Arts, not a console.
+- EU (×1): not an answer: An abbreviation for European Union, not a console.
+- EVO Smart Console (×1): not an answer: Not a console first released in the 1990s.
+- Early history (×1): not an answer: A topic heading, not a console.
+- Early history of video games (×1): not an answer: A topic, not a console.
+- Early mainframe games (×1): not an answer: A category of games, not a console.
+- Early units (×1): not an answer: Not a console.
+- Early units List (×1): not an answer: Not a console.
+- Educational (×1): not an answer: A game category, not a console.
+- Eidos Interactive (×1): not an answer: A publisher, not a console.
+- Eighth (×1): not an answer: An ordinal word, not a console.
+- Electronic Arts (×1): not an answer: A publisher, not a console.
+- Emergent (×1): not an answer: An adjective, not a console.
+- Emerson Radio (×1): not an answer: A company, not a 1990s console.
+- Emotion Engine (×1): not an answer: The PlayStation 2 CPU, not a console.
+- Emulator (×1): not an answer: Software that runs other systems, not a console.
+- Emulator Game Services History List Manufacturer (×1): not an answer: Not a console name.
+- Endless runner (×1): not an answer: A game genre, not a console.
+- Enhancement chips (×1): not an answer: Hardware add-ons, not a console.
+- Enix (×1): not an answer: A former game publisher, not a console.
+- Entertainment Software Rating Board (×1): not an answer: A ratings body, not a console.
+- Entex (×1): not an answer: A company with no notable 1990s console.
+- Entex Adventure Vision (×1): not an answer: A tabletop-style console first released in 1982, not in the 1990s.
+- Entex Select-A-Game (×1): not an answer: A 1980s tabletop game device, not a 1990s console.
+- Epic Games Store (×1): not an answer: A PC digital storefront, not a video game console.
+- Epoch (×1): not an answer: A company whose consoles (such as the Super Cassette Vision) date from the 1980s, not a 1990s console.
+- Eroge (×1): not an answer: A genre term for adult-oriented games, not a console.
+- Escape room (×1): not an answer: A physical puzzle experience, not a console.
+- Espresso (×1): not an answer: A coffee drink, not a console.
+- Europe (×1): not an answer: A continent or region, not a console.
+- Evercade (×1): not an answer: A handheld released in 2019, not in the 1990s.
+- Evercade VS (×1): not an answer: A home console released in 2021, not in the 1990s.
+- Expansion Pak (×1): not an answer: A memory accessory for the Nintendo 64, not a console.
+- Extended Play Productions (×1): not an answer: A music and video company, not a console.
+- Extraction (×1): not an answer: A film or general term, not a console.
+- F-Zero (×1): not an answer: A racing video game series, not a console.
+- FIFA International Soccer (×1): not an answer: A soccer video game, not a console.
+- FIFO (×1): not an answer: A data structure ordering policy, not a console.
+- FM synthesis (×1): not an answer: A sound synthesis technique, not a console.
+- FM synthesis on all 32 SCSP channels (×1): not an answer: A sound technique description, not a console.
+- FMV (×1): not an answer: Full-motion video, a game technique, not a console.
+- FPM DRAM (×1): not an answer: A memory type, not a console.
+- FPS (×1): not an answer: A genre abbreviation, not a console.
+- FZ-EM256 save memory backup unit (×1): not an answer: A storage accessory, not a console.
+- Fairchild (×1): not an answer: A semiconductor company, not a specific 1990s console.
+- Fairchild Channel F (×1): not an answer: A console first released in 1976, not in the 1990s.
+- Fairchild F8 (×1): not an answer: A microprocessor, not a console.
+- Falling-sand (×1): not an answer: A cellular-automaton simulation genre, not a console.
+- Famicom Titler (×1): not an answer: A character-titling peripheral for the Famicom, not a console.
+- Family Computer (×1): not an answer: The Famicom, a real console, but first released in 1983, not the 1990s.
+- Family Computer Disk System (×1): not an answer: A Famicom add-on released in 1986, not a 1990s console.
+- Family Computer Disk System [ c ] (×1): not an answer: A Famicom add-on released in 1986, not a 1990s console.
+- Family Computer/Nintendo Entertainment System (×1): not an answer: The Famicom/NES, a real console first released in 1983, not the 1990s.
+- Fan game (×1): not an answer: A type of unofficial game, not a console.
+- Farm life (×1): not an answer: A game theme or genre, not a console.
+- Fifth (×1): not an answer: An ordinal with no console meaning.
+- Fifth generation (×1): not an answer: A console-generation label, not a specific console.
+- Fifth generation → (×1): not an answer: A console-generation label, not a specific console.
+- Fighting (×1): not an answer: A game genre, not a console.
+- Fighting Platform fighter (×1): not an answer: Game genres, not a console.
+- Final Fantasy (×1): not an answer: A game series, not a console.
+- Final Fantasy IV (×1): not an answer: A game, not a console.
+- Final Fantasy VI (×1): not an answer: A game, not a console.
+- Final Fantasy VII (×1): not an answer: A game, not a console.
+- Finland (×1): not an answer: A country, not a console.
+- First (×1): not an answer: An ordinal with no console meaning.
+- Fishing (×1): not an answer: A game theme, not a console.
+- Fishing reel controllers (×1): not an answer: A peripheral type, not a console.
+- Fitness (×1): not an answer: A game genre or theme, not a console.
+- Five wave channels (×1): not an answer: An NES audio feature, not a console.
+- Flashback (×1): not an answer: A 1992 game, not a console.
+- Flat-shaded (×1): not an answer: A 3D rendering technique, not a console.
+- Flat-shaded 3D polygon graphics (×1): not an answer: A rendering technique, not a console.
+- Flight (×1): not an answer: A genre or action, not a console.
+- Flight Combat (×1): not an answer: A video game title, not a console.
+- Focus groups (×1): not an answer: A market research method, not a console.
+- Form factor (×1): not an answer: A hardware design term, not a specific console.
+- Four square wave channels (×1): not an answer: A sound chip feature, not a console.
+- Fourth (×1): not an answer: Not a console name.
+- Fourth generation (×1): not an answer: A console generation label, not a specific console.
+- France (×1): not an answer: A country, not a console.
+- Friendslop (×1): not an answer: A informal genre term, not a console.
+- Fujitsu (×1): not an answer: A company name alone, not a specific console.
+- Full motion video (×1): not an answer: A video technology, not a console.
+- Functionality (×1): not an answer: A general term, not a console.
+- Funtech (×1): not an answer: Not a recognised console name.
+- GBA competitor (×1): not an answer: A description, not a named console.
+- GBP (×1): not an answer: A currency code, not a console.
+- GCW Zero (×1): not an answer: A handheld released in 2014, outside the 1990s.
+- GFLOPS (×1): not an answer: A performance unit, not a console.
+- GHz (×1): not an answer: A frequency unit, not a console.
+- GP2X Wiz (×1): not an answer: A handheld released in 2009, outside the 1990s.
+- GPD Win 2 (×1): not an answer: A handheld released in 2018, outside the 1990s.
+- GPD Win 3 (×1): not an answer: A handheld released after 2020, outside the 1990s.
+- GPD Win Max (×1): not an answer: A handheld released in 2020, outside the 1990s.
+- GPU (×1): not an answer: A graphics processor type, not a console.
+- GTA clone (×1): not an answer: A genre of games, not a console.
+- Gacha (×1): not an answer: A gacha is a game monetization mechanic, not a console.
+- Gakken (×1): not an answer: Gakken is a Japanese publisher and toy company, not a console.
+- Gakken Compact Vision TV Boy (×1): not an answer: A real console, but it was first released in 1984, outside the 1990–1999 window.
+- Gamate Released in 1991 [ 104 ] (×1): the model's name 'Gamate' is already in the bank: Bandai's Gamate is a real handheld first released in 1991 (the bracketed citation is noise).
+- Game (×1): not an answer: Too generic to name a specific console.
+- Game Boy (×1): not an answer: First released in 1989, before the 1990–1999 window.
+- Game Boy Advance (×1): not an answer: First released in 2001.
+- Game Boy Advance SP (×1): not an answer: First released in 2003.
+- Game Boy Color Game Pak (×1): not an answer: A cartridge format, not a console.
+- Game Boy Game Pak (×1): not an answer: A cartridge format, not a console.
+- Game Boy Light (×1): not an answer: A Japan-only model first released in 2001.
+- Game Boy Light JP (×1): not an answer: A Japan-only model first released in 2001.
+- Game Boy Micro (×1): not an answer: First released in 2005.
+- Game Boy Pocket (×1): **to the Inbox** as Game Boy Pocket (npe): Nintendo's slimmer Game Boy, first released in 1996.
+- Game Boy Pocket JP (×1): the model's name 'Game Boy Pocket' is **in the Inbox only: still rejected in play**: The Japanese release of the 1996 Game Boy Pocket, a regional variant of a real handheld.
+- Game Boy line (×1): not an answer: A product family, not a single named console.
+- Game Brain (×1): not an answer: Not confidently a known 1990s console.
+- Game Gadget (×1): not an answer: Not confidently a known 1990s console.
+- Game Master (×1): not an answer: Too ambiguous to confirm a specific 1990s console.
+- Game Pak (×1): not an answer: A cartridge term, not a console.
+- Game Pak cartridge (×1): not an answer: A cartridge, not a console.
+- Game Park (×1): not an answer: The GP32 handheld was first released in 2001.
+- Game Pocket Computer (×1): not an answer: Epoch's handheld was first released in 1984.
+- Game Wave (×1): not an answer: Not confidently a known 1990s console under this name.
+- Game Wave Family Entertainment System (×1): not an answer: Not confidently verified as a 1990s console.
+- Game.com . Released in 1997 (×1): the model's name 'Game.com' is already in the bank: Tiger Electronics' handheld, first released in 1997.
+- GameCube (×1): not an answer: Nintendo's console was first released in 2001.
+- GameKing (×1): **to the Inbox** as GameKing (heisenbug): Timetop's handheld, released in 1997 mainly in Asia.
+- GamePark Holdings (×1): not an answer: A company, not a console.
+- GameRankings (×1): not an answer: A review aggregation website, not a console.
+- Gamegun (×1): not an answer: Not a recognised 1990s console.
+- Garou (×1): not an answer: A fighting game title, not a console.
+- Gekko (×1): not an answer: An internal codename for the GameCube, not a 1990s console.
+- General Instrument CP1610 (×1): not an answer: A CPU chip used in the Intellivision, not a 1990s console.
+- Generations (×1): not an answer: Not a video game console.
+- Genesis (×1): not an answer: Sega's console was first released in 1988 (Mega Drive) and 1989 in North America, before 1990.
+- Genesis Nomad (×1): **to the Inbox** as Sega Genesis Nomad (race): Sega's handheld version of the Genesis, released in 1995.
+- Genres (×1): not an answer: Not a video game console.
+- Germany (×1): not an answer: A country, not a console.
+- Gex (×1): not an answer: A video game franchise, not a console.
+- Ghana (×1): not an answer: A country, not a console.
+- Girls (×1): not an answer: Not a video game console.
+- Gizmondo (×1): not an answer: A handheld first released in 2005, outside the 1990s.
+- Go (×1): not an answer: A board game or programming language, not a console.
+- God (×1): not an answer: Not a video game console.
+- GoldStar (×1): not an answer: A Korean electronics company, not a console.
+- Golden age (×1): not an answer: A period, not a console.
+- Golden age of arcade video games (×1): not an answer: A period of arcade history, not a console.
+- GoldenEye 007 (×1): not an answer: A game for the Nintendo 64, not a console.
+- Goldstar (×1): not an answer: A Korean electronics company, not a console.
+- Google Play (×1): not an answer: Google's app and game storefront, not a video game console.
+- Gouraud Shading (×1): not an answer: A 3D shading technique, not a console.
+- Gouraud shading (×1): not an answer: A 3D shading technique, not a console.
+- Government (×1): not an answer: A generic word, not a console.
+- Gran Turismo (×1): not an answer: A racing game series, not a console.
+- Grand strategy (×1): not an answer: A game genre, not a console.
+- Graphic adventure (×1): not an answer: A game genre, not a console.
+- Greece (×1): not an answer: A country, not a console.
+- Guinness World Records (×1): not an answer: A record-keeping publication, not a console.
+- GunCon (×1): not an answer: A light gun peripheral, not a console.
+- Gunpei Yokoi (×1): not an answer: A person (Game Boy designer), not a console.
+- Gunstar Heroes (×1): not an answer: A Mega Drive game, not a console.
+- Hack and slash (×1): not an answer: A game genre, not a console.
+- Handheld (×1): not an answer: A generic category, not a specific console.
+- Handheld game console (×1): not an answer: A generic category, not a specific console.
+- Handheld game consoles (×1): not an answer: A generic category, not a specific console.
+- Hardware platforms (×1): not an answer: A generic category, not a specific console.
+- Has 7 inch (×1): not an answer: A fragment of a product description, not a console.
+- Has 7-inch IPS (×1): not an answer: A fragment of a product description, not a console.
+- Has a 3.5" 1600x1440 (×1): not an answer: A display spec fragment, not a console.
+- Hasbro (×1): not an answer: A toy company, not a console.
+- Hasbro Interactive (×1): not an answer: A video game publisher, not a console.
+- Heartbeat (×1): not an answer: A generic word, not a console.
+- Hero (×1): not an answer: A generic word, not a console.
+- Hidden object (×1): not an answer: A game genre, not a console.
+- History of Eastern role-playing video games (×1): not an answer: This is a topic about a game genre, not a console.
+- History of Western role-playing video games (×1): not an answer: This is a topic about a game genre, not a console.
+- History of arcade video games (×1): not an answer: This is a topic about arcade games, not a console.
+- History of browser games (×1): not an answer: This is a topic about browser games, not a console.
+- History of cloud gaming (×1): not an answer: This is a topic about cloud gaming, not a console.
+- History of emulation (×1): not an answer: This is a topic about emulation, not a console.
+- History of massively multiplayer online games (×1): not an answer: This is a topic about a game genre, not a console.
+- History of mobile games (×1): not an answer: This is a topic about mobile games, not a console.
+- History of multiplayer video games (×1): not an answer: This is a topic about multiplayer games, not a console.
+- History of online games (×1): not an answer: This is a topic about online games, not a console.
+- History of personal computer games (×1): not an answer: This is a topic about PC games, not a console.
+- History of real-time strategy games (×1): not an answer: This is a topic about a game genre, not a console.
+- History of single-player video games (×1): not an answer: This is a topic about game modes, not a console.
+- History of tactical role-playing games (×1): not an answer: This is a topic about a game genre, not a console.
+- History of video game consoles (×1): not an answer: This is a topic about consoles in general, not a specific named console.
+- History of video games (×1): not an answer: This is a topic about video games in general, not a console.
+- History of virtual reality games (×1): not an answer: This is a topic about VR games, not a console.
+- Hitachi (×1): not an answer: Hitachi is a company and did not release a notable 1990s video game console.
+- Hitachi SH-1 (×1): not an answer: The SH-1 is a microcontroller chip, not a video game console.
+- Hitachi SH-2 (×1): not an answer: The SH-2 is a CPU, used inside the Sega Saturn but not itself a console.
+- Home (×1): not an answer: This is a generic word, not a named console.
+- Home video game console (×1): not an answer: This is a generic category, not a named console.
+- Home video game console Microconsole (×1): not an answer: This is a generic category, not a named console.
+- Home video game console generations (×1): not an answer: This is a generic topic, not a named console.
+- Home video game consoles (×1): not an answer: This is a generic category, not a named console.
+- Home video game consoles Microconsoles (×1): not an answer: This is a category label for small retro consoles, not a named console released in the 1990s.
+- Horror (×1): not an answer: This is a game genre, not a console.
+- HuC6270 (×1): not an answer: This is a video display controller chip, not a console.
+- HuC6271 (×1): not an answer: This is a Hudson Soft chip, not a console.
+- HuC6280A (×1): not an answer: This is a CPU chip used inside the PC Engine, not a console itself.
+- HuCard (×1): not an answer: This is a cartridge format for the PC Engine, not a console.
+- Hudson Soft (×1): not an answer: This is a company, not a console.
+- Hudson Soft HuC6202 Video Priority Controller (×1): not an answer: This is a chip, not a console.
+- Hudson Soft HuC6260 Video Color Encoder (×1): not an answer: This is a chip, not a console.
+- Hudson Soft HuC6270 (×1): not an answer: This is a chip, not a console.
+- Hudson Soft HuC6270 A Video Display Controller (×1): not an answer: This is a chip, not a console.
+- Hudson Soft HuC6280 (×1): not an answer: This is a chip, not a console.
+- Hudson Soft HuC6280A PSG (×1): not an answer: This is a sound chip, not a console.
+- Hybrid video game console (×1): not an answer: This is a category, not a named console.
+- HyperScan (×1): not an answer: This is a Mattel console released in 2006, outside the 1990s.
+- Hypercasual (×1): not an answer: This is a mobile game genre, not a console.
+- Hyperscan (×1): not an answer: This is a Mattel console released in 2006, outside the 1990s.
+- IBM (×1): not an answer: This is a company, not a console.
+- IBM PC compatibles (×1): not an answer: This is a class of personal computers, not a console.
+- IQue Player (×1): not an answer: This is a console released in 2003, outside the 1990s.
+- Image (×1): not an answer: This is not a console.
+- Immersive sim (×1): not an answer: This is a game genre, not a console.
+- Impact of COVID-19 (×1): not an answer: This is a topic, not a console.
+- In development (×1): not an answer: This is a status phrase, not a console.
+- Incremental (×1): not an answer: This is a game genre, not a console.
+- India (×1): not an answer: A country, not a console.
+- Indie (×1): not an answer: A game genre or label, not a console.
+- Indie Doujin soft (×1): not an answer: A game category, not a console.
+- Indonesia (×1): not an answer: A country, not a console.
+- Indrema (×1): not an answer: The Indrema console was announced around 2000 and never released.
+- Indrema Entertainment System/L600 (×1): not an answer: A cancelled console that was never released, so not from the 1990s.
+- Intel 80286 (×1): not an answer: A CPU, not a video game console.
+- Intel 8048 (×1): not an answer: A microcontroller, not a video game console.
+- Intel 8086 (×1): not an answer: A CPU, not a video game console.
+- Intellivision (×1): not an answer: Released in 1979, not in the 1990s.
+- Intellivision Entertainment (×1): not an answer: A company name, not a console released in the 1990s.
+- Intellivision Sprint (×1): not an answer: A game title, not a console.
+- Interactive Digital Software Association (×1): not an answer: A trade organization, not a console.
+- Interactive fiction (×1): not an answer: A genre of games, not a console.
+- Interactive film (×1): not an answer: A genre of games, not a console.
+- International Superstar Soccer (×1): not an answer: A video game title, not a console.
+- Interplay (×1): not an answer: A video game publisher, not a console.
+- Interton (×1): not an answer: A German electronics company, not a console.
+- Interton VC 4000 (×1): not an answer: Released around 1979, not in the 1990s.
+- Interton VC 4000 / 1292 Advanced Programmable Video System (×1): not an answer: Released around 1979, not in the 1990s.
+- Iran (×1): not an answer: A country, not a console.
+- Ireland (×1): not an answer: A country, not a console.
+- Italy (×1): not an answer: A country, not a console.
+- Its predecessor (×1): not an answer: A phrase, not a named console.
+- JP (×1): not an answer: An abbreviation with no matching 1990s console.
+- JP¥ (×1): not an answer: A currency symbol, not a console.
+- JTS Corporation (×1): not an answer: A company that acquired Atari, not a console.
+- Jaguar CD (×1): not an answer: A CD add-on peripheral for the Atari Jaguar, not a standalone console.
+- Jaguar JagLink Interface (×1): not an answer: A link-cable peripheral for the Atari Jaguar, not a console.
+- Jaguar MemoryTrack Cartridge (×1): not an answer: A save-data accessory for the Atari Jaguar, not a console.
+- Jaguar Pro Controller (×1): not an answer: A controller accessory, not a console.
+- Jaguar TeamTap (×1): not an answer: A multitap accessory, not a console.
+- Japan (×1): not an answer: A country, not a console.
+- Jerry (×1): not an answer: The Jerry chip is a component, not a console.
+- Jerry chip (×1): not an answer: A DSP chip inside the Atari Jaguar, not a console.
+- Job (×1): not an answer: Not a console.
+- Jogcon (×1): not an answer: A force-feedback controller for the PlayStation, not a console.
+- John Madden Football (×1): not an answer: A video game, not a console.
+- Joy-Con (×1): not an answer: A Nintendo Switch controller released in 2017, not a 1990s console.
+- Jungle (×1): not an answer: Not a console.
+- Kaizo (×1): not an answer: A ROM-hacking difficulty term, not a console.
+- Kart racing (×1): not an answer: A game genre, not a console.
+- Keith Courage in Alpha Zones (×1): not an answer: A video game for the TurboGrafx-16, not a console.
+- Kenya (×1): not an answer: A country, not a console.
+- Keyboard (×1): not an answer: An input device, not a console.
+- Kickstarter (×1): not an answer: A crowdfunding platform, not a console.
+- Kirby (×1): not an answer: A video game character and series, not a console.
+- Koei (×1): not an answer: A game company, not a console.
+- Konami (×1): not an answer: A game company, not a console.
+- Konami Computer Entertainment Tokyo (×1): not an answer: A game developer studio, not a console.
+- Konami Justifier (×1): not an answer: A light-gun peripheral, not a console.
+- Konix (×1): not an answer: A British company, not a console.
+- Konix Multisystem (×1): not an answer: Announced in 1989 and cancelled before any commercial release, so it was never released in the 1990s.
+- Krokha [ 34 ] "}},"i":0}}]}'> [ h ] (×1): not an answer: Not a recognisable console name.
+- LAN (×1): not an answer: A network type, not a console.
+- LCD screen (×1): not an answer: A display component, not a console.
+- LFO [ 73 ] or FM on 2 channels (×1): not an answer: A sound-synthesis description, not a console.
+- LJN (×1): not an answer: A video game publisher, not a console.
+- LSI LR333x0 (×1): not an answer: A chip designation, not a console.
+- Lara Croft (×1): not an answer: A fictional character, not a console.
+- LaserActive by Pioneer Released in 1993 (×1): the model's name 'Pioneer LaserActive' is already in the bank: A home console for the NEC/Pioneer LaserActive system, released in 1993.
+- Latin America (×1): not an answer: A region, not a console.
+- Latin America Brazil (×1): not an answer: A region, not a console.
+- Launch price (×1): not an answer: A pricing concept, not a console.
+- Launch prices (×1): not an answer: A pricing concept, not a console.
+- LeapFrog (×1): not an answer: A company, not a console.
+- LeapTV (×1): not an answer: A 2012 device, outside the 1990s.
+- Leapster (×1): not an answer: A 2003 learning handheld, outside the 1990s.
+- Leapster Explorer (×1): not an answer: A 2009 device, outside the 1990s.
+- Leapster TV (×1): not an answer: A later LeapFrog device, outside the 1990s.
+- Lenovo Legion Go (×1): not an answer: A 2023 handheld PC, outside the 1990s.
+- Licensed (×1): not an answer: A licensing term, not a console.
+- Life (×1): not an answer: Not a console.
+- Light gun (×1): not an answer: A peripheral, not a console.
+- Light guns (×1): not an answer: Peripherals, not a console.
+- Link Cable (×1): not an answer: It is an accessory for linking consoles, not a console.
+- Linux (×1): not an answer: It is an operating system, not a video game console.
+- Linux based handheld (×1): not an answer: It is a generic description, not a named console, and the Linux-based handhelds I know of were released after 1999.
+- List (×1): not an answer: It is a generic word, not a console.
+- List of best-selling game consoles (×1): not an answer: It is a list article, not a console.
+- List of dedicated video game consoles (×1): not an answer: It is a list article, not a console.
+- List of game controllers (×1): not an answer: It is a list article, not a console.
+- List of handheld game consoles (×1): not an answer: It is a list article, not a console.
+- List of microconsoles (×1): not an answer: It is a list article, not a console.
+- List of retro style video game consoles (×1): not an answer: It is a list article, not a console.
+- List of video game console emulators (×1): not an answer: It is a list article, not a console.
+- List of video game genres (×1): not an answer: It is a list article, not a console.
+- List of video games in development (×1): not an answer: It is a list article, not a console.
+- Lists (×1): not an answer: It is a generic word, not a console.
+- Lists List of video games in development (×1): not an answer: It is a malformed phrase, not a console.
+- Lists of video game consoles (×1): not an answer: It is a list article, not a console.
+- Lists of video games (×1): not an answer: It is a list article, not a console.
+- Lite (×1): not an answer: It is a generic word, and the Lite-branded handhelds I know of were released after 1999.
+- Lithuania (×1): not an answer: It is a country, not a console.
+- Logitech G Cloud (×1): not an answer: It is a handheld released in 2022, outside the 1990s.
+- Logo (×1): not an answer: It is a programming language or a logo, not a console.
+- Looter (×1): not an answer: It is a generic term for a game type, not a console.
+- Los Angeles (×1): not an answer: It is a city, not a console.
+- Lunar Lander (×1): not an answer: It is an arcade game, not a console.
+- Lynx (×1): not an answer: The Atari Lynx is a handheld console, but it was first released in 1989, outside the 1990–1999 window.
+- M2 (×1): not an answer: Panasonic's M2 was a 3DO-based console project that was never widely released, so it is not a confirmed 1990s console.
+- MB (×1): not an answer: MB is an abbreviation for megabyte or for Milton Bradley, and the Microvision it relates to dates from 1979.
+- MDK (×1): not an answer: MDK is a 1997 PC game title, not a console.
+- MHz (×1): not an answer: MHz is a unit of frequency.
+- MIDI (×1): not an answer: MIDI is a music interface standard.
+- MIPS (×1): not an answer: MIPS is a processor architecture and a performance unit, not a console.
+- MIPS R3051 (×1): not an answer: This is a MIPS CPU part, not a console.
+- MIPS R4000 (×1): not an answer: This is a MIPS CPU, not a console; the Nintendo 64 used a related R4300i.
+- MMO oriented handheld (×1): not an answer: This is a generic description, not a named console.
+- MMORPG (×1): not an answer: MMORPG is a game genre.
+- MOBA (×1): not an answer: MOBA is a game genre.
+- MOS Technology 6502 (×1): not an answer: This is a microprocessor, not a console.
+- MOS Technology 6502C (×1): not an answer: This is a microprocessor, not a console.
+- MOS Technology 6507 (×1): not an answer: This is a microprocessor used in the 1977 Atari 2600, not a 1990s console.
+- MOS Technology 8500 (×1): not an answer: This is a microprocessor used in the Commodore 128 computer, not a console.
+- MP3 (×1): not an answer: MP3 is an audio file format.
+- MPEG (×1): not an answer: MPEG is a family of video and audio compression standards.
+- MPEG cards (×1): not an answer: This is a generic hardware category, not a named console.
+- MSRP (×1): not an answer: MSRP is a pricing term.
+- MSX (×1): not an answer: MSX is a 1983 home computer standard, not a 1990s console.
+- MUD (×1): not an answer: MUD is a type of text-based multiplayer game.
+- Mac (×1): not an answer: Mac refers to Apple's personal computers, not a console.
+- Magnavox (×1): not an answer: Magnavox is a company name, not a specific console.
+- Magnavox Odyssey (×1): not an answer: The Magnavox Odyssey was released in 1972, not in the 1990s.
+- Mainframe (×1): not an answer: A mainframe is a class of large computer, not a console.
+- Majesco (×1): not an answer: A publisher, not a console.
+- Malaysia (×1): not an answer: A country, not a console.
+- Manufacturer (×1): not an answer: A generic word, not a console.
+- Mario (×1): not an answer: A franchise character, not a console.
+- Mario Kart 64 (×1): not an answer: A game, not a console.
+- Mario's Tennis (×1): not an answer: A game, not a console.
+- Masocore (×1): not an answer: Not a real console; a joke or made-up term.
+- Masocore Kaizo (×1): not an answer: Not a real console; a joke or made-up term.
+- Master System (×1): not an answer: Sega Master System first released in 1985, before the 1990s.
+- Match-three (×1): not an answer: A puzzle genre, not a console.
+- Math co-processor (×1): not an answer: A hardware component, not a console.
+- Mattel (×1): not an answer: A company, not a console.
+- Mattel Electronics (×1): not an answer: A company, not a console.
+- Max (×1): not an answer: No recognisable 1990s console by this name.
+- Maze (×1): not an answer: A game type, not a console.
+- Media (×1): not an answer: A generic word, not a console.
+- Mega CD / Sega CD (×1): not an answer: A peripheral add-on for the Mega Drive, not a standalone console.
+- Mega Drive (×1): not an answer: First released in 1988 in Japan, before the 1990s.
+- Mega Drive/ Genesis (×1): not an answer: First released in 1988 in Japan, before the 1990s.
+- Mega Drive/Genesis (×1): not an answer: First released in 1988 in Japan, before the 1990s.
+- Mega Drive/Genesis Sega CD (×1): not an answer: A combined setup, and the Mega Drive first released in 1988.
+- Mega Duck/Cougar Boy (×1): the model's name 'Mega Duck' is already in the bank: A real handheld console released in 1993, also sold as Cougar Boy.
+- Mega Duck/Cougar Boy Released in 1993 (×1): the model's name 'Mega Duck' is already in the bank: A real handheld console released in 1993, also sold as Cougar Boy.
+- Mega-CD/Sega CD (×1): not an answer: A peripheral add-on for the Mega Drive, not a standalone console.
+- Megadrive peripherals supported (×1): not an answer: A phrase about accessories, not a console.
+- Memorex (×1): not an answer: Memorex is a media brand; its Video Information System console dates from 1983, not the 1990s.
+- Memory (×1): not an answer: Memory is a generic hardware component, not a console.
+- Memory Expansion Pak (×1): not an answer: It is an add-on accessory for the Nintendo 64, not a console.
+- Memory card (×1): not an answer: A memory card is a storage accessory, not a console.
+- Menacer (×1): not an answer: Menacer is a light gun accessory for the Sega Genesis, not a console.
+- Metacritic (×1): not an answer: Metacritic is a review aggregation website.
+- Metroidvania (×1): not an answer: Metroidvania is a game genre, not a console.
+- Micro (×1): not an answer: Too vague to name a specific console.
+- Microconsole (×1): not an answer: Microconsole is a generic term, not a named console.
+- Microconsoles (×1): not an answer: Microconsoles is a generic plural, not a named console.
+- Microsoft (×1): not an answer: Microsoft is a company, not a console.
+- Microsoft Windows (×1): not an answer: Windows is an operating system, not a video game console.
+- Microvision (×1): not an answer: The Microvision handheld was released in 1979, not the 1990s.
+- Midway (×1): not an answer: Midway is a game company, not a console.
+- Midway Games (×1): not an answer: Midway Games is a game company, not a console.
+- Milton Bradley Company (×1): not an answer: Milton Bradley is a toy and game company, not a console.
+- Mini (×1): not an answer: Too vague to name a specific console.
+- Minigame (×1): not an answer: A minigame is a short game within a larger game, not a console.
+- MoMA Eve (×1): not an answer: Not a known video game console.
+- Mobile (×1): not an answer: Too vague to name a specific console.
+- Mod (×1): not an answer: A mod is a user modification, not a console.
+- Monochrome display (×1): not an answer: A monochrome display is a hardware component, not a console.
+- Monster-taming (×1): not an answer: Monster-taming is a game genre, not a console.
+- Mortal Kombat (×1): not an answer: Mortal Kombat is a fighting game franchise, not a console.
+- Mortal Kombat II (×1): not an answer: Mortal Kombat II is a fighting game, not a console.
+- Motorola (×1): not an answer: A chipmaker company, not a console.
+- Motorola 6800 (×1): not an answer: A microprocessor, not a console.
+- Motorola 68000 (×1): not an answer: A microprocessor, not a console.
+- Motorola 68EC000 (×1): not an answer: A microprocessor, not a console.
+- Motorola 68EC020 (×1): not an answer: A microprocessor, not a console.
+- Motorola MC6801 (×1): not an answer: A microcontroller, not a console.
+- Motorola MC68A09 (×1): not an answer: A microprocessor, not a console.
+- Mouse (×1): not an answer: An input device, not a console.
+- Multi-button game controllers with many buttons (×1): not an answer: A category of controller, not a console.
+- MultiMediaCards (×1): not an answer: A storage card format, not a console.
+- Multiplayer (×1): not an answer: A game mode, not a console.
+- Multiplayer Co-op (×1): not an answer: A game mode, not a console.
+- Multitap (×1): not an answer: A controller accessory, not a console.
+- Music (×1): not an answer: A general term, not a console.
+- Music Rhythm (×1): not an answer: A game genre, not a console.
+- My Vision (×1): not an answer: Unsure it is a real named console.
+- N-Gage (×1): not an answer: A Nokia handheld first released in 2003, outside the 1990s.
+- N-Gage QD (×1): not an answer: A 2004 revision of the N-Gage, outside the 1990s.
+- NA (×1): not an answer: Not a recognisable console name.
+- NEC (×1): not an answer: A company, not a console.
+- NEC Home Electronics (×1): not an answer: A company, not a console.
+- NEC PC Engine LT (×1): **to the Inbox** as PC Engine LT (race): A portable LCD variant of the PC Engine (TurboGrafx-16) released in Japan in 1991.
+- NEC VR4300 (×1): not an answer: A MIPS-based CPU, not a console.
+- NEC μPD77C25 (×1): not an answer: A DSP chip used in some cartridges, not a console.
+- NES (×1): not an answer: A real console, but first released in 1983, before the 1990s.
+- NES/Family Computer (×1): not an answer: A real console, but first released in 1983 (Famicom) and 1985 (NES), not in the 1990s.
+- NHLPA Hockey '93 (×1): not an answer: A video game, not a console.
+- NTSC (×1): not an answer: A television broadcast standard, not a console.
+- Namco (×1): not an answer: A game company, not a console.
+- Name (×1): not an answer: Not a console.
+- Naughty Dog (×1): not an answer: A game developer, not a console.
+- NeGcon (×1): not an answer: A PlayStation controller, not a console.
+- Neo Geo CD [ d ] (×1): the model's name 'Neo Geo CD' is already in the bank: A home console from SNK first released in 1994, though fairly obscure.
+- Neo Geo Controller Pro (×1): not an answer: A controller accessory, not a console.
+- Neo Geo MVS to AES Converter (×1): not an answer: An adapter accessory, not a console.
+- Neo Geo Memory Card (×1): not an answer: A storage accessory, not a console.
+- Neo Geo X (×1): not an answer: A handheld first released in 2012, not in the 1990s.
+- Neo Geo line (×1): not an answer: A product family rather than one specific console.
+- Neptune (×1): not an answer: A cancelled Sega console that was never released, or a planet.
+- NetLink (×1): not an answer: A modem add-on for the Sega Genesis, not a console.
+- Netherlands (×1): not an answer: A country, not a console.
+- Neversoft (×1): not an answer: A game developer, not a console.
+- New 2DS XL (×1): not an answer: A handheld first released in 2017, not in the 1990s.
+- New Nintendo 3DS (×1): not an answer: A handheld first released in 2014, not in the 1990s.
+- New York City (×1): not an answer: A city, not a console.
+- New Zealand (×1): not an answer: A country, not a console.
+- News (×1): not an answer: Not a console.
+- Nex Playground (×1): not an answer: A console first released in 2025, not in the 1990s.
+- Nichibutsu (×1): not an answer: An arcade game company, not a console.
+- Nigeria (×1): not an answer: A country, not a console.
+- Night Trap (×1): not an answer: A Sega CD game, not a console.
+- Nights into Dreams (×1): not an answer: A Sega Saturn game, not a console.
+- Nintendo (×1): not an answer: A company, not a console.
+- Nintendo 2DS (×1): not an answer: Released in 2013, not the 1990s.
+- Nintendo 3DS (×1): not an answer: Released in 2011, not the 1990s.
+- Nintendo 3DS XL (×1): not an answer: A 2012 revision of the 3DS, not the 1990s.
+- Nintendo 3DS line (×1): not an answer: A product line from the 2010s, not a single 1990s console.
+- Nintendo 64 Mouse (×1): not an answer: A controller peripheral, not a console.
+- Nintendo 64DD (×1): not an answer: An add-on disk drive for the N64, not a standalone console.
+- Nintendo DS (×1): not an answer: Released in 2004, not the 1990s.
+- Nintendo DS Lite (×1): not an answer: Released in 2006, not the 1990s.
+- Nintendo DSi (×1): not an answer: Released in 2008, not the 1990s.
+- Nintendo DSi XL (×1): not an answer: Released in 2009, not the 1990s.
+- Nintendo Entertainment Analysis & Development (×1): not an answer: A Nintendo development division, not a console.
+- Nintendo Entertainment System (×1): not an answer: Released in 1985 (Japan) and 1986-87 (US), not the 1990s.
+- Nintendo Research & Development 1 (×1): not an answer: A Nintendo development division, not a console.
+- Nintendo Switch (×1): not an answer: Released in 2017, not the 1990s.
+- Nintendo Switch 2 (×1): not an answer: Released in 2025, not the 1990s.
+- Nintendo Switch Lite (×1): not an answer: Released in 2019, not the 1990s.
+- Nintendo Switch [ f ] (×1): not an answer: Not a recognised console name.
+- Nintendo Television (×1): not an answer: Not a home or handheld console.
+- Nintendo custom 65C816 10.74 MHz (×1): not an answer: A custom CPU chip, not a console.
+- Ninth (×1): not an answer: Not a video game console.
+- Nokia (×1): not an answer: A company; its N-Gage handheld dates from 2003.
+- Non-game (×1): not an answer: Not a video game console.
+- Nonlinear (×1): not an answer: A game design term, not a console.
+- Nonlinear Open world (×1): not an answer: A game design description, not a console.
+- Nonviolent (×1): not an answer: An adjective, not a console.
+- North America (×1): not an answer: A continent, not a console.
+- North Korea (×1): not an answer: A country, not a console.
+- Norway (×1): not an answer: A country, not a console.
+- Number of channels dependent on software (×1): not an answer: A technical description, not a console.
+- Nuon (×1): not an answer: VM Labs' Nuon platform first shipped in 2000, not in the 1990s.
+- Nvidia Shield Portable (×1): not an answer: A handheld released in 2013, not in the 1990s.
+- Oceania (×1): not an answer: A region, not a console.
+- Odyssey 2 (×1): not an answer: Magnavox Odyssey 2 was released around 1978 to 1981, not in the 1990s.
+- Oki MSM5205 (×1): not an answer: A sound chip, not a console.
+- One noise channel (×1): not an answer: A hardware description, not a console.
+- One programmable waveform channel (×1): not an answer: A hardware description, not a console.
+- One waveform channel (×1): not an answer: A hardware description, not a console.
+- One white noise generator (×1): not an answer: A hardware description, not a console.
+- Online services (×1): not an answer: A generic service category, not a console.
+- Open source hardware (×1): not an answer: A category of hardware, not a specific console.
+- Open world (×1): not an answer: A game design term, not a console.
+- OpenGL (×1): not an answer: A graphics API, not a console.
+- Optical disc (×1): not an answer: A storage medium, not a console.
+- Optional Dolby Surround support (×1): not an answer: A feature description, not a console.
+- Optional streaming of samples (×1): not an answer: A feature description, not a console.
+- Optional streaming of samples through any channel (×1): not an answer: A feature description, not a console.
+- Other (×1): not an answer: A placeholder, not a console.
+- Other genres (×1): not an answer: A video game genre category, not a console.
+- Others (×1): not an answer: A vague placeholder, not a named console.
+- Otome (×1): not an answer: A video game genre, not a console.
+- PAL (×1): not an answer: A television video encoding standard, not a console.
+- PC (×1): not an answer: A personal computer, not a video game console.
+- PC Engine (×1): not an answer: Real console, but first released in 1987, outside the 1990-1999 window.
+- PC Engine CD-ROM² (×1): not an answer: CD add-on for the PC Engine, released in 1988, and an accessory rather than a console.
+- PC Engine CoreGrafx II (×1): **to the Inbox** as PC Engine CoreGrafx II (race): A PC Engine revision console released in 1991.
+- PC Engine Duo/TurboDuo (×1): the model's name 'PC Engine Duo' is already in the bank: A CD-ROM-integrated PC Engine console first released in 1991.
+- PC Engine GT TurboExpress PC Engine LT (×1): **to the Inbox** as PC Engine GT (race): Lists real handhelds, PC Engine GT (1990) and PC Engine LT (1991), though the string is garbled.
+- PC Engine GT/TurboExpress JP (×1): the model's name 'PC Engine GT' is **in the Inbox only: still rejected in play**: The Japanese handheld PC Engine GT, released in December 1990.
+- PC Engine LT (×1): already added to the Inbox earlier in this run: An LCD handheld PC Engine variant released in 1991.
+- PC Engine SuperGrafx (×1): not an answer: Real console, but first released in 1989, outside the window.
+- PC Engine/TurboGrafx-16 (×1): not an answer: Real console, but first released in 1987, outside the window.
+- PC Engine2/SuperGrafx (×1): not an answer: Not a recognised console name; the SuperGrafx itself dates from 1989.
+- PC-Engine/ TurboGrafx-16 (×1): not an answer: Real console, but first released in 1987, outside the window.
+- PC-FX Mouse (×1): not an answer: A peripheral for the PC-FX, not a console.
+- PC-FX SCSI Adapter (×1): not an answer: A peripheral for the PC-FX, not a console.
+- PCM (×1): not an answer: Pulse-code modulation, an audio encoding method.
+- PDAs (×1): not an answer: Personal digital assistants, not video game consoles.
+- PSG (×1): not an answer: Programmable sound generator, a sound chip rather than a console.
+- PSOne (×1): not an answer: Real console, but first released in 2000, outside the window.
+- PSRAM (×1): not an answer: Pseudo-static RAM, a memory type.
+- PSone (×1): not an answer: Real console, but first released in 2000, outside the window.
+- PV-1000 (×1): not an answer: Real Casio console, but first released in 1983, outside the window.
+- PVP (×1): not an answer: An abbreviation for player versus player, not a console.
+- Pack-in game (×1): not an answer: A bundled-game term, not a console.
+- Pakistan (×1): not an answer: A country.
+- Panasonic (×1): not an answer: A company name, not a console.
+- Panasonic Q (×1): not an answer: A GameCube-based DVD player from 2003, not a 1990s console.
+- Pandora (×1): not an answer: A handheld from the 2000s that was never widely released, not a 1990s console.
+- Panic (×1): not an answer: A common word, not a console.
+- Panther (×1): not an answer: The Atari Panther was cancelled and never released.
+- Panzer Dragoon Saga (×1): not an answer: A game for the Sega Saturn, not a console.
+- Parallax scrolling (×1): not an answer: A graphics technique, not a console.
+- Parallax scrolling of multi-layer tilemap backgrounds (×1): not an answer: A graphics technique, not a console.
+- Park Place Productions (×1): not an answer: An Atari-related company name, not a console.
+- Part of a series on the (×1): not an answer: A phrase fragment, not a console.
+- Party (×1): not an answer: A common word, not a console.
+- Personal computer (×1): not an answer: A general category, not a specific console.
+- Personalized (×1): not an answer: An adjective, not a console.
+- Persuasive (×1): not an answer: An adjective, not a console.
+- Phantasy Star II (×1): not an answer: A Sega Genesis game, not a console.
+- Phantom (×1): not an answer: The Phantom console was cancelled and never released, and it is not from the 1990s.
+- Philippines (×1): not an answer: A country.
+- Philips (×1): not an answer: The company behind the CD-i, not a console name.
+- Philips SCC68070 (×1): not an answer: A microprocessor, not a console.
+- Photography (×1): not an answer: A general subject, not a console.
+- Picno (×1): not an answer: Not a confirmed 1990s console.
+- Pinball (×1): not an answer: A game type, not a console.
+- Pioneer (×1): not an answer: A company name, not a console. Pioneer's LaserActive is a 1993 console, but the bare name doesn't identify it.
+- Pioneer Corporation (×1): not an answer: A company, not a console.
+- Pixter (×1): not an answer: Unsure of any 1990s console by this name.
+- Platform (×1): not an answer: A generic term for a type of game or hardware, not a named console.
+- Platform fighter (×1): not an answer: A game genre, not a console.
+- Platformer (×1): not an answer: A game genre, not a console.
+- Platformer Endless runner (×1): not an answer: Game genres, not a console.
+- PlayStation 2 (×1): not an answer: Released in 2000, outside the 1990s.
+- PlayStation 3 (×1): not an answer: Released in 2006, outside the 1990s.
+- PlayStation 4 (×1): not an answer: Released in 2013, outside the 1990s.
+- PlayStation 5 (×1): not an answer: Released in 2020, outside the 1990s.
+- PlayStation Mouse (×1): not an answer: A peripheral, not a console.
+- PlayStation Multitap (×1): not an answer: A peripheral, not a console.
+- PlayStation Portable (×1): not an answer: Released in 2004, outside the 1990s.
+- PlayStation Vita (×1): not an answer: Released in 2011, outside the 1990s.
+- PlayStation's lead in the market (×1): not an answer: A phrase about market share, not a console.
+- Playdate (×1): not an answer: A handheld released in 2022, outside the 1990s.
+- Player modes (×1): not an answer: A game feature, not a console.
+- Plays (×1): not an answer: Not a console name.
+- Plays MultiMediaCards (×1): not an answer: A description of a feature, not a console.
+- Plays SD cards . [ 48 ] (×1): not an answer: A citation fragment describing a feature, not a console.
+- PocketStation (×1): **to the Inbox** as PocketStation (race): Sony's 1999 handheld-style memory card peripheral for the PlayStation, often described as a handheld console.
+- PocketStation . Released in 1999 in Japan only (×1): the model's name 'PocketStation' is **in the Inbox only: still rejected in play**: Sony's 1999 handheld-style memory card peripheral for the PlayStation, often described as a handheld console.
+- Pokémon (×1): not an answer: A franchise, not a console.
+- Pokémon Gold and Silver (×1): not an answer: Games for the Game Boy Color, not a console.
+- Pokémon Mini (×1): not an answer: Real handheld, but released in 2001, outside the 1990s.
+- Pokémon Red (×1): not an answer: A game title, not a console.
+- Pokémon Red and Blue (×1): not an answer: A game title, not a console.
+- Poland (×1): not an answer: A country, not a console.
+- Polygons (×1): not an answer: A graphics primitive, not a console.
+- Polymega (×1): not an answer: Real console, but released in 2019, not the 1990s.
+- Pong (×1): not an answer: A game, and its home console versions date from the 1970s.
+- Power Base Converter (×1): not an answer: A Sega Genesis accessory, not a standalone console.
+- PowerPC (×1): not an answer: A CPU architecture, not a console.
+- PowerPC 602 (×1): not an answer: A CPU model, not a console.
+- PowerPC 603 (×1): not an answer: A CPU model, not a console.
+- PowerPC 750 (×1): not an answer: A CPU model, not a console.
+- Production (×1): not an answer: Not a console.
+- Programming (×1): not an answer: Not a console.
+- Proprietary magnetic disk (×1): not an answer: A storage medium type, not a console.
+- Psygnosis (×1): not an answer: A games developer, not a console.
+- Pulse-code modulation (×1): not an answer: A signal encoding method, not a console.
+- Puzzle (×1): not an answer: A game genre, not a console.
+- Pyuuta Jr (×1): **to the Inbox** as Pyuuta Jr. (race): Bandai's Japanese handheld from the late 1990s, though its exact release details are uncertain.
+- QDSP-5 (×1): not an answer: A Qualcomm DSP chip, not a console.
+- Quake (×1): not an answer: A game, not a console.
+- R3000 (×1): not an answer: A MIPS CPU, not a console.
+- RAM (×1): not an answer: A memory type, not a console.
+- RAM expansion cartridges (×1): not an answer: Accessories, not a console.
+- RCA (×1): not an answer: A company; its console, the Studio II, dates from 1977.
+- RCA Nuon (×1): not an answer: Nuon was a DVD-player-based platform that shipped around 2000, and I can't confirm an RCA-branded 1990s console by this name.
+- RCA Studio II (×1): not an answer: The Studio II was an RCA console from 1977, outside the 1990s.
+- RDI Halcyon (×1): **to the Inbox** as RDI Halcyon (race): A laserdisc-based home interactive game system from RDI Video Systems, released around 1990.
+- RDI Halcyon [ g ] (×1): not an answer: The bracketed "[ g ]" is a footnote-style artifact, not a valid name.
+- RDI Video Systems (×1): not an answer: This is the company that made the Halcyon, not a console.
+- RDRAM (×1): not an answer: RDRAM is a memory technology, not a console.
+- RF5c164 (×1): not an answer: The RF5C164 is a Ricoh sound chip used in consoles like the Sega CD, not a console.
+- RISC (×1): not an answer: RISC is a processor architecture, not a console.
+- ROG Ally (×1): not an answer: The ROG Ally is a 2023 handheld PC, not a 1990s console.
+- ROG Xbox Ally (×1): not an answer: The ROG Xbox Ally is a 2025 handheld, not a 1990s console.
+- ROM (×1): not an answer: ROM is a type of memory, not a console.
+- ROM cartridge (×1): not an answer: A ROM cartridge is a storage format, not a console.
+- ROM cartridges (×1): not an answer: ROM cartridges are a storage format, not a console.
+- ROM hack (×1): not an answer: A ROM hack is a modified game image, not a console.
+- RPGs (×1): not an answer: RPG is a game genre, not a console.
+- RTS (×1): not an answer: RTS is a game genre, not a console.
+- RTT (×1): not an answer: RTT is not a console.
+- RX-78 (×1): not an answer: The RX-78 is a Gundam mecha, not a console.
+- Racing (×1): not an answer: Racing is a game genre, not a console.
+- Racing Kart racing (×1): not an answer: This is a genre description, not a console.
+- Radeon 680M (×1): not an answer: The Radeon 680M is a GPU, not a console.
+- Rail (×1): not an answer: Rail is not a console.
+- Ralph H. Baer (×1): not an answer: Ralph H. Baer is a person, the inventor of the Magnavox Odyssey, not a console.
+- Randnet (×1): not an answer: I can't confirm Randnet as a 1990s home or handheld console.
+- Rare (×1): not an answer: Rare is a game developer, not a console.
+- Rayman (×1): not an answer: Rayman is a video game franchise, not a console.
+- Real-time (×1): not an answer: Real-time is a generic term, not a console.
+- Reality Co-Processor (×1): not an answer: The Reality Co-Processor is a chip inside the Nintendo 64, not a console itself.
+- Reality Signal Processor (×1): not an answer: The Reality Signal Processor is a component of the Nintendo 64, not a console itself.
+- Red Jade (×1): not an answer: Red Jade is not a known video game console.
+- Regional lockout (×1): not an answer: Regional lockout is a copy-protection concept, not a console.
+- Related (×1): not an answer: Related is a generic word, not a console.
+- Related technologies (×1): not an answer: Related technologies is a generic phrase, not a console.
+- Release date (×1): not an answer: Release date is a generic concept, not a console.
+- Release dates (×1): not an answer: Release dates is a generic concept, not a console.
+- Remake (×1): not an answer: Remake is a game category, not a console.
+- Resident Evil (×1): not an answer: Resident Evil is a video game franchise, not a console.
+- Resolution (×1): not an answer: Resolution is a display term, not a console.
+- Resolutions (×1): not an answer: Resolutions is a display term, not a console.
+- Retro style console (×1): not an answer: This is a generic description, not a named console.
+- Retro style video game consoles (×1): not an answer: This is a generic description, not a named console.
+- Retroid Pocket 2 (×1): not an answer: The Retroid Pocket 2 is an emulation handheld released in 2020, not a 1990s console.
+- Rhythm (×1): not an answer: Rhythm is a game genre term, not a console.
+- Ricoh (×1): not an answer: Ricoh is a company, not a console.
+- Ricoh 5A22 (×1): not an answer: The Ricoh 5A22 is the SNES CPU chip, not a console.
+- Ricoh PPU1 (×1): not an answer: The Ricoh PPU1 is an SNES graphics chip, not a console.
+- Ricoh PPU2 (×1): not an answer: The Ricoh PPU2 is an SNES graphics chip, not a console.
+- Ricoh RF5c164 (×1): not an answer: The RF5C164 is a sound chip used in the Sega CD, not a console.
+- RoadBlasters (×1): not an answer: RoadBlasters is an arcade and console video game, not a console.
+- Rockwell 6502 (×1): not an answer: The Rockwell 6502 is a microprocessor clone, not a console.
+- Roguelike (×1): not an answer: A game genre, not a console.
+- Roguelike deck-building (×1): not an answer: A game genre, not a console.
+- Role-playing (×1): not an answer: A game genre, not a console.
+- Romtec Colorvision (×1): not an answer: Not a recognised 1990s console; unsure.
+- Rumble Pak (×1): not an answer: A controller accessory, not a console.
+- Russia (×1): not an answer: A country, not a console.
+- SA-1 enhancement chip (×1): not an answer: A coprocessor chip inside SNES cartridges, not a console.
+- SCU (×1): not an answer: A component (System Control Unit) of the Sega Saturn, not a console.
+- SD cards (×1): not an answer: Storage media, not a console.
+- SDRAM (×1): not an answer: Memory type, not a console.
+- SG-1000 (×1): not an answer: A real Sega console, but first released in 1983, not the 1990s.
+- SH-1 (×1): not an answer: A Hitachi SuperH CPU family member, not a console.
+- SH-2 (×1): not an answer: A CPU used in the Sega Saturn, not a console.
+- SKB Kontor (×1): not an answer: Not a recognised video game console; unsure.
+- SN76489 (×1): not an answer: A sound chip, not a console.
+- SN76496 (×1): not an answer: A sound chip, not a console.
+- SNES-CD (×1): not an answer: A cancelled, never-released add-on, not a console.
+- SNK (×1): not an answer: A company, not a console.
+- SNK Neo Geo (×1): **to the Inbox** as Neo Geo (npe): The Neo Geo AES home console, first released in 1990.
+- SNK Neo Geo Pocket (×1): the model's name 'Neo Geo Pocket' is already in the bank: A handheld console first released in 1998.
+- SNK Playmore (×1): not an answer: A company, not a console.
+- SRAM (×1): not an answer: Memory type, not a console.
+- SVP chip (×1): not an answer: A cartridge enhancement chip, not a console.
+- Samsung (×1): not an answer: A company, not a console.
+- Samurai Shodown (×1): not an answer: A video game, not a console.
+- Samurai Shodown V Special (×1): not an answer: This is a fighting game, not a console.
+- Sandbox (×1): not an answer: This is a game genre or mode, not a console.
+- Sanyo (×1): not an answer: This is a company, and no 1990s Sanyo home console is well known.
+- Satellaview (×1): not an answer: This is a satellite add-on for the Super Famicom, not a standalone console.
+- Saturn digital gamepad (×1): not an answer: This is a controller, not a console.
+- Scaling (×1): not an answer: This is a graphics technique, not a console.
+- Sci-fi (×1): not an answer: This is a genre, not a console.
+- Second (×1): not an answer: This is not a console.
+- Second model Genesis and Sega CD (×1): not an answer: This describes a hardware revision and an add-on, not a single console first released in the 1990s.
+- Secret of Mana (×1): not an answer: This is a game, not a console.
+- Sega (×1): not an answer: This is a company, not a specific console.
+- Sega 32X (×1): not an answer: This is a 1994 add-on for the Genesis, not a standalone console.
+- Sega 32x VDP (×1): not an answer: This is a video chip, not a console.
+- Sega AM2 (×1): not an answer: This is a Sega development division, not a console.
+- Sega AM7 (×1): not an answer: This is a Sega development division, not a console.
+- Sega ASIC coprocessor (×1): not an answer: This is a chip, not a console.
+- Sega Activator (×1): not an answer: This is a controller, not a console.
+- Sega CD Backup Ram carts (×1): not an answer: These are storage accessories, not a console.
+- Sega CD/Mega-CD (×1): not an answer: This is a 1991 add-on for the Genesis and Mega Drive, not a standalone console.
+- Sega Channel (×1): not an answer: This is a cable download service, not a console.
+- Sega Consumer Development Division 2 (×1): not an answer: This is a Sega division, not a console.
+- Sega Genesis (×1): not an answer: This is a real console, but it was first released in 1988, outside the 1990 to 1999 range.
+- Sega Genesis/Mega Drive (×1): not an answer: This is a real console, but it was first released in 1988, outside the 1990 to 1999 range.
+- Sega Mark III/Master System (×1): not an answer: These consoles were first released in 1985 and 1986, outside the 1990 to 1999 range.
+- Sega Mega Drive/Genesis (×1): not an answer: This is a real console, but it was first released in 1988, outside the 1990 to 1999 range.
+- Sega Meganet (×1): not an answer: Sega Meganet was a Mega Drive modem network service, not a console.
+- Sega Neptune (×1): not an answer: Sega Neptune was a cancelled prototype that was never released.
+- Sega Net Link (×1): not an answer: Sega NetLink was a Saturn modem accessory, not a console.
+- Sega NetLink (×1): not an answer: Sega NetLink was a Saturn modem accessory, not a console.
+- Sega Pico Released in 1993 (×1): the model's name 'Sega Pico' is already in the bank: Sega Pico is a 1993 educational home console from Sega.
+- Sega Rally Championship (×1): not an answer: Sega Rally Championship is a racing game, not a console.
+- Sega VDP1 (×1): not an answer: VDP1 is the Saturn's graphics chip, not a console.
+- Sega VDP2 (×1): not an answer: VDP2 is the Saturn's graphics chip, not a console.
+- SegaNet (×1): not an answer: SegaNet was an online service for the Dreamcast, not a console.
+- Select-A-Game (×1): not an answer: Unsure whether this is a real 1990s console.
+- Series S (×1): not an answer: Xbox Series S was released in 2020.
+- Series X (×1): not an answer: Xbox Series X was released in 2020.
+- Serious (×1): not an answer: Not a console name.
+- Serious Art (×1): not an answer: Not a console name.
+- Services (×1): not an answer: Not a console name.
+- Seventh (×1): not an answer: Not a console name.
+- Sexual (×1): not an answer: Not a console name.
+- Sexual Eroge (×1): not an answer: Not a console name.
+- SharkWire Online (×1): not an answer: SharkWire Online was an online service, not a console.
+- Sharp (×1): not an answer: Sharp is a company name, not a console.
+- Shiny Entertainment (×1): not an answer: Shiny Entertainment is a developer, not a console.
+- Shoot 'em up (×1): not an answer: Shoot 'em up is a genre, not a console.
+- Shoot 'em up Bullet hell (×1): not an answer: This is a genre description, not a console.
+- Shooter (×1): not an answer: Shooter is a genre, not a console.
+- Side-scrolling (×1): not an answer: Side-scrolling is a game design term, not a console.
+- Signetics 2650 (×1): not an answer: It is a microprocessor family, not a video game console.
+- Signetics 2650A (×1): not an answer: It is a microprocessor variant, not a video game console.
+- Signetics 2650AI (×1): not an answer: It is a microprocessor variant, not a video game console.
+- Sim racing (×1): not an answer: It is a game genre, not a console.
+- Simulation (×1): not an answer: It is a game genre, not a console.
+- Sine wave (×1): not an answer: It is a waveform, not a console.
+- Sine wave LFO (×1): not an answer: It is a synthesizer component, not a console.
+- Single-player (×1): not an answer: It is a game mode, not a console.
+- Six programmable waveform channels (×1): not an answer: It is a sound hardware feature, not a console.
+- Sixth (×1): not an answer: It is an ordinal, not a console.
+- Sixth generation → (×1): not an answer: It is a console generation label, not a specific console.
+- SmartMedia (×1): not an answer: It is a flash memory card format, not a console.
+- Snake (×1): not an answer: It is a video game, not a console.
+- Social (×1): not an answer: It is a general word, not a console.
+- Social network (×1): not an answer: It is an online service type, not a console.
+- Socrates (×1): not an answer: Unsure whether it is a 1990s home console, so not accepted.
+- Sokoban-like (×1): not an answer: It is a puzzle game genre, not a console.
+- Sonic Team (×1): not an answer: It is a game developer, not a console.
+- Sonic the Hedgehog (×1): not an answer: It is a video game, not a console.
+- Sonic the Hedgehog 2 (×1): not an answer: It is a video game, not a console.
+- Sony (×1): not an answer: It is a company, not a console.
+- Sony Computer Entertainment (×1): not an answer: It is a company, not a console.
+- Sony GPU (×1): not an answer: It is a graphics chip, not a console.
+- Sony GPU [ 59 ] (×1): not an answer: It is a graphics chip with a citation artifact, not a console.
+- Sony SPU (×1): not an answer: It is a sound chip, not a console.
+- Soulslike (×1): not an answer: A game genre, not a console.
+- Sound chip (×1): not an answer: A hardware component, not a console.
+- South Africa (×1): not an answer: A country, not a console.
+- South Korea (×1): not an answer: A country, not a console.
+- Space (×1): not an answer: A concept, not a console.
+- Space Shuttle (×1): not an answer: A spacecraft, not a console.
+- Spain (×1): not an answer: A country, not a console.
+- Sports (×1): not an answer: A game genre, not a console.
+- Sprite/tilemap scaling & rotation (×1): not an answer: A graphics technique, not a console.
+- Sprites (×1): not an answer: A graphics concept, not a console.
+- Sprites / textures (×1): not an answer: Graphics concepts, not a console.
+- Sprites that can individually be scaled and rotated (×1): not an answer: A graphics feature description, not a console.
+- Square (×1): not an answer: A game company, not a console.
+- Square Product Development Division 1 (×1): not an answer: A internal game-development unit, not a console.
+- Star Fox (×1): not an answer: A video game franchise, not a console.
+- Star Fox 64 (×1): not an answer: A video game, not a console.
+- Stealth (×1): not an answer: A game genre or mechanic, not a console.
+- Steam (×1): not an answer: A digital storefront launched in 2003, not a 1990s console.
+- Steam Deck (×1): not an answer: A handheld released in 2022, not in the 1990s.
+- Steam Machine (×1): not an answer: A Valve console from the 2010s-2020s, not the 1990s.
+- Steam Machines (×1): not an answer: Valve's consoles from the 2010s-2020s, not the 1990s.
+- Stereo (×1): not an answer: An audio term, not a console.
+- Stereoscopic (×1): not an answer: A display technique term, not a console.
+- Stereoscopic LED display (×1): not an answer: A display technology description, not a console.
+- Strategy (×1): not an answer: A game genre, not a console.
+- Streaming CD-DA audio (×1): not an answer: A CD audio format, not a console.
+- Street Fighter II (×1): not an answer: A video game, not a console.
+- Streets of Rage 2 (×1): not an answer: A video game, not a console.
+- Submarine (×1): not an answer: Not a video game console.
+- Successor to the GP32 (×1): not an answer: A description, not a named console.
+- Super A'Can Released in Taiwan on October 25 (×1): the model's name "Super A'Can" is already in the bank: Taiwanese console by Funtech, released in 1996 (within the 1990s).
+- Super Advantage (×1): not an answer: An arcade-style adapter for the NES, not a console.
+- Super Cassette Vision (×1): not an answer: Epoch's console from 1984, outside the 1990s.
+- Super FX (×1): not an answer: A Super NES cartridge chip, not a console.
+- Super FX 2 (×1): not an answer: A Super NES cartridge chip, not a console.
+- Super Famicom Naizou TV SF1 (×1): not an answer: Unsure whether this is a distinct console rather than a TV variant.
+- Super Famicom/ Super NES (×1): **to the Inbox** as Super Famicom/Super NES (off-by-one): Japanese and North American names of the 1990 Nintendo console.
+- Super Famicom/Super NES (×1): already added to the Inbox earlier in this run: Japanese and North American names of the 1990 Nintendo console.
+- Super Game Boy (×1): not an answer: A Super NES accessory, not a standalone console.
+- Super Mario (×1): not an answer: A video game franchise, not a console.
+- Super Mario 64 (×1): not an answer: A video game, not a console.
+- Super Mario Bros. 3 (×1): not an answer: A video game, not a console.
+- Super Mario Kart (×1): not an answer: A video game, not a console.
+- Super Mario RPG (×1): not an answer: A video game, not a console.
+- Super Mario World (×1): not an answer: A video game, not a console.
+- Super Mario World 2 (×1): not an answer: A video game, not a console.
+- Super Metroid (×1): not an answer: A video game, not a console.
+- Super Micro (×1): not an answer: A hardware company, not a console.
+- Super Monaco GP (×1): not an answer: A video game, not a console.
+- Super Multitap (×1): not an answer: A controller accessory, not a console.
+- Super NES Mouse (×1): not an answer: A Super Nintendo accessory, not a console.
+- Super NES/Super Famicom (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: The SNES, released in 1990 in Japan as the Super Famicom and in 1991 in North America.
+- Super Nintendo Entertainment System SNS-101 (×1): the model's name 'Super Nintendo Entertainment System' is already in the bank: The SNES, released in 1990 in Japan, with SNS-101 as its model number.
+- Super Scope (×1): not an answer: A light-gun accessory for the SNES, not a console.
+- Super Smash Bros (×1): not an answer: A video game series, not a console.
+- Super System Card (×1): not an answer: An add-on for the PC Engine CD, not a console in its own right.
+- Super Vision 8000 (×1): **to the Inbox** as Super Vision 8000 (heisenbug): A Famicom-style clone console from the 1990s, though it is obscure.
+- Surround sound (×1): not an answer: An audio technique, not a console.
+- Surround sound support (×1): not an answer: A feature, not a console.
+- Survival (×1): not an answer: A game genre, not a console.
+- Survival Battle royale (×1): not an answer: A game genre, not a console.
+- Survival horror (×1): not an answer: A game genre, not a console.
+- SwanCrystal (×1): not an answer: A real handheld, but released in 2002, not the 1990s.
+- Sweden (×1): not an answer: A country, not a console.
+- Switch (×1): not an answer: Nintendo Switch was released in 2017, not the 1990s.
+- Switch 2 (×1): not an answer: Nintendo Switch 2 was released in 2025, not the 1990s.
+- Switch Lite (×1): not an answer: Nintendo Switch Lite was released in 2019, not the 1990s.
+- Switzerland (×1): not an answer: A country, not a console.
+- Synthesis (×1): not an answer: A general term, not a console.
+- System (×1): not an answer: Too generic to name a specific console.
+- System Card (×1): not an answer: An add-on for the PC Engine CD, not a console in its own right.
+- System control coprocessor (×1): not an answer: A chip component, not a console.
+- TBS (×1): not an answer: Not a recognised video game console.
+- TBT (×1): not an answer: Not a recognised video game console.
+- TBT Artillery (×1): not an answer: Not a recognised video game console.
+- TECNO Pocket Go (×1): not an answer: It is a TECNO phone, not a video game console.
+- TMS9995 (×1): not an answer: It is a Texas Instruments microprocessor, not a console.
+- TPS (×1): not an answer: It is an abbreviation with no matching console.
+- Tactical (×1): not an answer: It is a generic word or game genre, not a console.
+- Tactical Extraction (×1): not an answer: It is a game developer, not a console.
+- Tactical RPG (×1): not an answer: It is a game genre, not a console.
+- Taito (×1): not an answer: It is a game company that did not release a 1990s console.
+- Taiwan (×1): not an answer: It is a country, not a console.
+- Tampere (×1): not an answer: It is a Finnish city, not a console.
+- Tandy (×1): not an answer: It is a company, and its consoles were not first released in the 1990s.
+- Tandy Corp (×1): not an answer: It is a company, not a console.
+- Tapwave Zodiac (×1): not an answer: It is a handheld first released in 2003, outside the 1990s.
+- Team Andromeda (×1): not an answer: It is a game developer, not a console.
+- TecToy (×1): not an answer: It is a Brazilian company, not a console.
+- Tecno Mobile (×1): not an answer: It is a phone maker, not a console.
+- Tekken 2 (×1): not an answer: It is a video game, not a console.
+- Tekken 3 (×1): not an answer: It is a video game, not a console.
+- Tetris (×1): not an answer: It is a video game, not a console.
+- Text-based (×1): not an answer: It is a description of interface style, not a console.
+- Thailand (×1): not an answer: It is a country, not a console.
+- The 3DO Company (×1): not an answer: It is a company, not a console; its 3DO console is not the company itself.
+- The Designers Republic (×1): not an answer: It is a design studio, not a console.
+- The Finnish Museum of Games (×1): not an answer: It is a museum, not a console.
+- The House of the Dead (×1): not an answer: It is a video game, not a console.
+- The Legend of Zelda (×1): not an answer: It is a video game franchise, not a console.
+- Themes (×1): not an answer: A game-design concept, not a console.
+- Third (×1): not an answer: Not a console or any recognisable named thing.
+- Three square wave channels (×1): not an answer: Describes a sound-chip feature, not a console.
+- Thumby (×1): not an answer: A handheld released in 2021, outside the 1990s.
+- Tiger (×1): not an answer: Ambiguous; not a clearly named 1990s console.
+- Tiger Electronics (×1): not an answer: A toy company, not a console.
+- Tiger Telematics (×1): not an answer: A company, not a console.
+- Tile-matching (×1): not an answer: A game genre, not a console.
+- Tilemap (×1): not an answer: A graphics technique, not a console.
+- Tilemaps (×1): not an answer: A graphics technique, not a console.
+- Time Crisis (×1): not an answer: A game title, not a console.
+- Time management (×1): not an answer: A game genre or mechanic, not a console.
+- Timeline (×1): not an answer: Not a console.
+- Timeline of arcade video game history (×1): not an answer: An article title, not a console.
+- Tom chip (×1): not an answer: Unclear and not a recognised console.
+- Tomb Raider (×1): not an answer: A game franchise, not a console.
+- Tommo (×1): not an answer: Not a recognised 1990s console; unsure.
+- Tomy (×1): not an answer: A toy company, not a console.
+- Tony Hawk's Pro Skater 2 (×1): not an answer: A game title, not a console.
+- Toshiba (×1): not an answer: A company, not a console.
+- Toshiba TLCS900H (×1): not an answer: A CPU core, not a console.
+- Tower defense (×1): not an answer: A game genre, not a console.
+- Toys-to-life (×1): not an answer: A game genre, not a console.
+- Train (×1): not an answer: Not a console.
+- Transfer Pak (×1): not an answer: A Nintendo 64 accessory, not a console.
+- Treasure (×1): not an answer: Treasure is a Japanese game developer, not a console.
+- Turbo CD (×1): not an answer: Turbo CD is the Japanese name of an add-on for the PC Engine, not a standalone console.
+- TurboBooster (×1): not an answer: Not a recognised console; I cannot confirm it as a named console.
+- TurboBooster Plus (×1): not an answer: Not a recognised console; I cannot confirm it as a named console.
+- TurboGrafx-16 (×1): not an answer: A real console, but it was released in 1989, outside the 1990-1999 range.
+- TurboGrafx-CD (×1): not an answer: A CD-ROM add-on for the TurboGrafx-16, not a standalone console.
+- TurboStick (×1): not an answer: A joystick accessory for the TurboGrafx-16, not a console.
+- TurboTap (×1): not an answer: A multitap accessory for the TurboGrafx-16, not a console.
+- Turkey (×1): not an answer: A country, not a video game console.
+- Turn-based (×1): not an answer: A game design style, not a console.
+- Twin Famicom (×1): not an answer: A Famicom with a built-in Disk System released in 1986, outside the 1990-1999 range.
+- Twin-stick (×1): not an answer: A control scheme, not a console.
+- Twitch (×1): not an answer: A streaming platform, not a console.
+- Two square wave channels (×1): not an answer: A sound-hardware description, not a console.
+- Typing (×1): not an answer: An activity, not a console.
+- U.S. Congressional (×1): not an answer: Not a video game console.
+- US (×1): not an answer: A country abbreviation, not a console.
+- US$ (×1): not an answer: A currency, not a console.
+- Ubisoft (×1): not an answer: A game publisher, not a console.
+- Ukraine (×1): not an answer: A country, not a console.
+- Unisonic (×1): not an answer: A company name, not a console.
+- United Kingdom (×1): not an answer: A country, not a console.
+- United States (×1): not an answer: A country, not a console.
+- Units sold (×1): not an answer: A sales metric, not a console.
+- Universal Media Discs (×1): not an answer: The optical media format for the PSP, not a console.
+- V.Flash (×1): not an answer: VTech's V.Flash is a 2003-era learning system, not a 1990s console.
+- V.Smile (×1): not an answer: VTech's V.Smile was released in the early 2000s, outside the 1990s window.
+- V.Smile Baby Infant Development System (×1): not an answer: This VTech educational device was released in the 2000s, outside the 1990s window.
+- V.Smile Pocket (×1): not an answer: This VTech handheld learning device was released in the mid-2000s, outside the 1990s window.
+- V810 (×1): not an answer: The V810 is a NEC CPU core, not a console.
+- VCS (×1): not an answer: The Atari VCS name belongs to the 1977 Atari 2600 and the 2021 Atari VCS, neither first released in the 1990s.
+- VR4300 (×1): not an answer: The VR4300 is a MIPS CPU used in the Nintendo 64, not a console.
+- VRAM (×1): not an answer: VRAM is a type of video memory, not a console.
+- VTech (×1): not an answer: VTech is a company, not a console.
+- VTech CreatiVision (×1): not an answer: The CreatiVision was released in 1981, outside the 1990s window.
+- VTech Socrates (×1): not an answer: The Socrates was a late-1980s educational console, outside the 1990s window.
+- Valve Corporation (×1): not an answer: Valve is a game developer and publisher, not a console.
+- Variable number of channels (×1): not an answer: This is a description of an audio or hardware feature, not a console.
+- Vector math unit (×1): not an answer: A vector math unit is a processor component, not a console.
+- Vectrex (×1): not an answer: The Vectrex was released in 1982, outside the 1990s window.
+- Vehicle (×1): not an answer: A vehicle is not a video game console.
+- Vehicular combat (×1): not an answer: Vehicular combat is a game genre, not a console.
+- Venezuela (×1): not an answer: Venezuela is a country, not a console.
+- Vertically scrolling (×1): not an answer: Vertical scrolling is a graphics technique, not a console.
+- Video (×1): not an answer: This is too generic to name a specific console.
+- Video Arcade System (×1): not an answer: I cannot identify a real 1990s console by this name.
+- Video Art (×1): not an answer: Video art is an artistic medium, not a console.
+- Video Challenger (×1): not an answer: I cannot confidently identify a 1990s console by this name.
+- Video Driver (×1): not an answer: A video driver is software for graphics hardware, not a console.
+- Video Information System by Tandy Released in 1992 (×1): the model's name 'Tandy Video Information System' is **in the Inbox only: still rejected in play**: Tandy's VIS was a CD-based home console first released in 1992.
+- Video game console (×1): not an answer: A generic category, not a named console.
+- Video game consoles (×1): not an answer: A generic category, not a named console.
+- Video game crash of 1983 (×1): not an answer: A historical event, not a console.
+- Video game genres (×1): not an answer: A category of games, not a console.
+- Video game history by platform (×1): not an answer: An article title, not a console.
+- Video games portal (×1): not an answer: A Wikipedia portal page, not a console.
+- VideoNow XP (×1): not an answer: A handheld video player released in 2004, outside the 1990s.
+- Videopac+ G7400 (×1): not an answer: A Philips console first released in 1983, outside the 1990s.
+- Videopac+ G7400 [ b ] (×1): not an answer: Citation artifact of a console first released in 1983, outside the 1990s.
+- Videosmarts (×1): not an answer: An educational learning system, not a 1990s video game console.
+- Videosmarts [ 3 ] (×1): not an answer: Citation artifact of an educational learning system, not a 1990s video game console.
+- View-Master (×1): not an answer: A stereoscope toy brand, not a video game console.
+- Virtua Cop (×1): not an answer: A light-gun game, not a console.
+- Virtua Fighter (×1): not an answer: A fighting game, not a console.
+- Virtua Fighter 2 (×1): not an answer: A fighting game, not a console.
+- Virtua Racing (×1): not an answer: A racing game, not a console.
+- Virtual Boy AC Adapter (×1): not an answer: An accessory for a console, not a console.
+- Virtual Boy Stereo Headphones (×1): not an answer: An accessory for a console, not a console.
+- Virtual pet (×1): not an answer: A category of handheld toys, not a console.
+- Virtual reality (×1): not an answer: A technology concept, not a console.
+- Visual novel (×1): not an answer: A game genre, not a console.
+- Voice Recognition Unit (×1): not an answer: A peripheral, not a console.
+- WOWOW (×1): not an answer: A Japanese pay-TV broadcaster, not a console.
+- WW (×1): not an answer: Not a recognizable console name.
+- Walking sim (×1): not an answer: A game genre, not a console.
+- Wargame (×1): not an answer: A type of game, not a console.
+- Wargame Grand strategy (×1): not an answer: A genre phrase, not a console.
+- Warner Communications (×1): not an answer: A company, not a console.
+- Watara Supervision Released in 1992 (×1): the model's name 'Watara Supervision' is already in the bank: A handheld console from Watara first released in 1992.
+- Wavetable (×1): not an answer: A sound-synthesis technique, not a console.
+- White noise (×1): not an answer: An audio signal, not a console.
+- White noise generation (×1): not an answer: A technique, not a console.
+- White noise generation on 2 channels (×1): not an answer: A sound-chip feature, not a console.
+- Wii (×1): not an answer: Released in 2006.
+- Windows 11 (×1): not an answer: An operating system, not a console.
+- Wipeout (×1): not an answer: A racing game series, not a console.
+- WonderSwan Color (×1): not an answer: A real handheld, but first released in 2000.
+- Worlds of Wonder (×1): not an answer: A toy company, not a console.
+- X86 based handheld (×1): not an answer: A description, not a named console.
+- XEGS (×1): not an answer: The Atari XE Game System, first released in 1987.
+- Xavix (×1): **to the Inbox** as XaviX (race): A video game console line whose original system dates to the late 1990s.
+- Xavix PORT (×1): not an answer: The XaviX Port was released in 2004.
+- Xbox (×1): not an answer: Released in 2001.
+- Xbox 360 (×1): not an answer: Released in 2005.
+- Xbox 360 controller (×1): not an answer: A controller, not a console.
+- Xbox One (×1): not an answer: Released in 2013.
+- Xbox Series X/S (×1): not an answer: Released in 2020.
+- Xenon (×1): not an answer: A gas or a game, not a console.
+- Xperia Play (×1): not an answer: A smartphone released in 2011.
+- Yamaha (×1): not an answer: A company, not a console.
+- Yamaha FH1 (×1): not an answer: Not a known video game console; no matching 1990s console is recognized under this name.
+- Yamaha VDP PSG (×1): not an answer: A sound/video chip designation, not a console.
+- Yamaha YM2610 (×1): not an answer: An FM sound chip used in the Neo Geo, not a console.
+- Yamaha YM2612 (×1): not an answer: An FM sound chip used in the Sega Mega Drive, not a console.
+- Yamaha YM7101 VDP (×1): not an answer: A video display processor chip, not a console.
+- Yamaha YMF292 SCSP (×1): not an answer: A sound chip used in the Sega Saturn, not a console.
+- Yamaha YMF292 SCSP [ 61 ] (×1): not an answer: The same sound chip with a citation artifact, not a console.
+- Z-buffering (×1): not an answer: A rendering technique, not a console.
+- Z80A (×1): not an answer: A CPU, not a console.
+- ZAPiT (×1): not an answer: A 2000s-era family entertainment system, not a 1990s console.
+- Zeebo (×1): not an answer: A Brazilian console released in 2009, outside the 1990s.
+- Zelda II (×1): not an answer: A video game, not a console.
+- Zemmix (×1): not an answer: Unsure whether this is a real 1990s console.
+- Zilog Z80 (×1): not an answer: A CPU, not a console.
+- Zilog Z80A (×1): not an answer: A CPU, not a console.
+- an abortive CD add-on for the SNES (×1): not an answer: A cancelled add-on peripheral, not a standalone console.
+- home version of Pong (×1): not an answer: A 1970s home game system, not a 1990s console.
+- id Software (×1): not an answer: A game developer, not a console.
+- pseudo-3D (×1): not an answer: A graphics technique, not a console.
+- six 5-Bit sample Channels (×1): not an answer: A hardware feature description, not a console.
+- stereoscopic 3D (×1): not an answer: A display technique, not a console.
+- the Atari name (×1): not an answer: A brand name, not a specific console.
+- two ADPCM Channels (×1): not an answer: A hardware feature description, not a console.
+- uPlay (×1): not an answer: A Ubisoft PC platform, not a console.
+- video RAM (×1): not an answer: A memory type, not a console.
+- ← Fourth generation (×1): not an answer: Describes a console generation (roughly 1987–1996), not a specific console.
+- ← Third generation (×1): not an answer: Describes a console generation (roughly 1983–1992), not a specific console.

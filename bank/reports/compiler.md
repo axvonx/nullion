@@ -229,3 +229,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/compiler.md: 0.
 - Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): Tandem Ada, Tandem C, Cray C/C++, g++, ACK, AOCC, Acorn C, Algol68toC, C++Builder, CodeWarrior, Delphi Prism, FutureBASIC, GDC, HP-C, Intel C++ Compiler Classic, Intel Fortran Compiler Classic, Intel oneAPI DPC++/C++ Compiler, IronScheme, LispWorks, Megamax C, Oracle Developer Studio, PGI, PathScale, RealView Compilation Tools, SAS/C, Synergy DBL, VAX BASIC, Watcom C, GCJ, GPC.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 6.
+- Left for you in the Inbox: 41 (41 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): JRuby (JRuby is mainly a Ruby implementation, an interpreter on the JVM that includes a JIT; it's listed on Wikipedia, but the spec excludes interpreters and runtime JIT tiers, so it does not fit as a compiler.))
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Persistent S-algol, High Level Assembly, Mercury, Xojo, Digital Mars C/C++, Oracle C++ Compiler, EDG C++ Front End, EiffelStudio, GFA BASIC, gc, IronPython, IronRuby, MCP COBOL, MIT/GNU Scheme, OS 2200 COBOL, Odra ALGOL 68, Oracle C, SCM, Silverfrost, Tandem C++, XPL.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 0.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:01 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Liberty BASIC, PyPy, mruby, JRuby, MinGW, STklos, ciforth.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler.md: 0.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name).

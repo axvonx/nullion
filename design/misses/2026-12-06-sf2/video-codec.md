@@ -1,0 +1,920 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## video-codec · Name a video codec
+- 3GP and 3G2 · ×1
+- 3GPP · ×1
+- 3rd Generation Partnership Project · ×1
+- 3rd Generation Partnership Project 2 · ×1
+- 8BPS Codec · ×1
+- A-law · ×1
+- AAC · ×1
+- AAC-LD · ×1
+- ABR · ×1
+- AC-3 · ×1
+- AC-4 · ×1
+- ACELP · ×1
+- ADC codec · ×1
+- ADPCM · ×1
+- AHX · ×1
+- AIFF · ×1
+- AITISA standards · ×1
+- ALAC · ×1
+- AMBE · ×1
+- AMR · ×1
+- AMR-NB · ×1
+- AMR-WB · ×1
+- AMR-WB+ · ×1
+- AMV · ×1
+- APCO · ×1
+- APNG · ×1
+- ASF · ×1
+- ASV1 · ×1
+- AT&T Perceptual Audio Coder · ×1
+- ATRAC · ×1
+- ATRAC Advanced Lossless · ×1
+- ATRAC9 · ×1
+- AU · ×1
+- AV1 libaom · ×1
+- AV2 · ×1
+- AVC-Intra · ×1
+- AVC-Intra x264 · ×1
+- AVC-Ultra · ×1
+- AVI · ×1
+- AVIF · ×1
+- AVIzlib LCL · ×1
+- AVS1-P7 · ×1
+- AVS2-P2 · ×1
+- Adaptive · ×1
+- Adaptive Multi-Rate · ×1
+- Adaptive Transform Acoustic Coding · ×1
+- Adaptive coding · ×1
+- Adaptive differential pulse-code modulation · ×1
+- Advanced Audio Coding · ×1
+- Algebraic code-excited linear prediction · ×1
+- Alliance for Open Media · ×1
+- Alliance for Open Media AV1 · ×1
+- Alparysoft Lossless Video Codec · ×1
+- Android 13 · ×1
+- Android Oreo · ×1
+- Animated JPEG XL · ×1
+- Animation · ×1
+- Apple Animation · ×1
+- Apple Graphics · ×1
+- Apple Intermediate Codec FFmpeg · ×1
+- Apple Lossless Audio Codec · ×1
+- Apple Music · ×1
+- Apple Music [ 2 ] · ×1
+- Apple Pixlet FFmpeg · ×1
+- Apple ProRes 422/4444 · ×1
+- Apple ProRes 422/4444 FFmpeg · ×1
+- Apple Video · ×1
+- ArithYuv · ×1
+- Arithmetic · ×1
+- Arri · ×1
+- ArriRaw · ×1
+- Asao · ×1
+- Association of Radio Industries and Businesses · ×1
+- Asymmetric numeral systems · ×1
+- Audio · ×1
+- Audio Lossless Coding · ×1
+- Audio Vivid · ×1
+- Audio coding format · ×1
+- Audio compression · ×1
+- Autodesk Animator · ×1
+- Autodesk Animator Codec · ×1
+- BBC · ×1
+- BBC Dirac Codec · ×1
+- BMP · ×1
+- BPG · ×1
+- BWT · ×1
+- BiM · ×1
+- Bink Audio · ×1
+- Bink Smacker · ×1
+- Bit rate · ×1
+- Bit rate ABR · ×1
+- Blackbird · ×1
+- Blackbird FORscene video codec · ×1
+- Blackmagic · ×1
+- Blu-ray · ×1
+- BlueDroid · ×1
+- BlueZ · ×1
+- Bluetooth SIG · ×1
+- Bluetooth Special Interest Group · ×1
+- Brotli · ×1
+- Byte-pair encoding · ×1
+- CAI Format · ×1
+- CBR · ×1
+- CCITT Group 4 · ×1
+- CD+EG · ×1
+- CD+G · ×1
+- CD-DA · ×1
+- CDXL codec FFmpeg · ×1
+- CELP · ×1
+- CELT · ×1
+- CM · ×1
+- CRAM · ×1
+- CRI · ×1
+- CRI ADX ADPCM vgmstream · ×1
+- CSR · ×1
+- CTW · ×1
+- CU-SeeMe · ×1
+- CU-SeeMe video codec · ×1
+- CVSD · ×1
+- CVSD 8 kHz · ×1
+- CamStudio GZIP/LZO FFmpeg · ×1
+- Canonical · ×1
+- Canopus · ×1
+- Chain code · ×1
+- China Blue High-definition Disc · ×1
+- Chinese Standard · ×1
+- Chroma subsampling · ×1
+- CineForm HD CineForm-SDK · ×1
+- Cineform RAW · ×1
+- Cinema Craft Encoder · ×1
+- CinemaDNG · ×1
+- Cinepak [ 90 ] · ×1
+- Cintel · ×1
+- Cisco · ×1
+- Code-excited linear prediction · ×1
+- Codec · ×1
+- Codec parts · ×1
+- Codec2 · ×1
+- Codec2 libcodec2 · ×1
+- Coding tree unit · ×1
+- Collaborations · ×1
+- Color space · ×1
+- Community · ×1
+- Companding · ×1
+- Comparison of audio coding formats · ×1
+- Comparison of graphics file formats · ×1
+- Comparison of video codecs · ×1
+- Comparison of video container formats · ×1
+- Comparison of video player software · ×1
+- Compensation · ×1
+- Composite Video Baseband Signal · ×1
+- Compressed data structures · ×1
+- Compressed data structures Compressed suffix array · ×1
+- Compressed suffix array · ×1
+- Compression artifact · ×1
+- Compression methods · ×1
+- Compression ratio · ×1
+- Compression software · ×1
+- Concepts · ×1
+- Containers · ×1
+- Continuous Media Markup Language · ×1
+- Convolution · ×1
+- Cook Codec · ×1
+- CoreAVC · ×1
+- CorePNG · ×1
+- CorePNG [ de ] · ×1
+- D-2 · ×1
+- D-3 · ×1
+- D-STAR · ×1
+- DARPA · ×1
+- DCT · ×1
+- DEFLATE · ×1
+- DIV3 · ×1
+- DM · ×1
+- DMC · ×1
+- DOSBox · ×1
+- DPCM · ×1
+- DRA · ×1
+- DSPINI SPR Robust · ×1
+- DST · ×1
+- DTS · ×1
+- DTS Coherent Acoustics · ×1
+- DTS-HD Master Audio · ×1
+- DVD-Audio · ×1
+- DVI · ×1
+- DWT · ×1
+- DXA ScummVM Tools · ×1
+- DXV Codec Resolume DXV Codec · ×1
+- Data compression · ×1
+- Daubechies · ×1
+- David A. Huffman · ×1
+- Deblocking filter · ×1
+- Deep Render codec [ 70 ] [ 71 ] · ×1
+- Deflate · ×1
+- Delta · ×1
+- Delta Incremental · ×1
+- Dialogic ADPCM · ×1
+- Dictionary · ×1
+- Digital AMPS · ×1
+- Digital Betacam · ×1
+- Digital Compact Cassette · ×1
+- Digital Speech Standard · ×1
+- Digital Speech Standard / Quality Play · ×1
+- Digital Subband Video 2 · ×1
+- Digital Video Interactive · ×1
+- Direct Stream Digital · ×1
+- Direct Stream Transfer · ×1
+- DirectPlay · ×1
+- Discrete cosine transform · ×1
+- Discrete cosine transform DCT · ×1
+- Display resolution · ×1
+- DivX Media Format · ×1
+- DjVu · ×1
+- Dolby AC-4 · ×1
+- Dolby Digital · ×1
+- Dolby Digital Plus · ×1
+- Dolby E FFmpeg · ×1
+- Dolby TrueHD · ×1
+- Dxtory FFmpeg · ×1
+- Dynamic range · ×1
+- ETSI · ×1
+- ETSI LC3plus · ×1
+- EVO · ×1
+- EVRC · ×1
+- EVRC-B · ×1
+- EVS · ×1
+- EXR · ×1
+- EZW · ×1
+- Enhanced Full Rate · ×1
+- Enhanced G-PCC · ×1
+- Enhanced Variable Rate Codec · ×1
+- Enhanced Variable Rate Codec B · ×1
+- Enhanced Voice Services · ×1
+- Entropy · ×1
+- Entropy Arithmetic · ×1
+- Estimation · ×1
+- European Telecommunications Standards Institute · ×1
+- ExAC · ×1
+- Exp-Golomb · ×1
+- FAAC · ×1
+- FAAD · ×1
+- FAAD2 · ×1
+- FFT · ×1
+- FFmpeg · ×1
+- FLAC · ×1
+- FLIF · ×1
+- FM Screen Capture Codec FFmpeg · ×1
+- FM-index · ×1
+- FMOD · ×1
+- FMOD FADPCM [ 41 ] vgmstream · ×1
+- FS-1015 · ×1
+- FS-1016 · ×1
+- FS-1023 · ×1
+- FT · ×1
+- FXpansion · ×1
+- Facebook · ×1
+- Facebook EnCodec · ×1
+- FastCodec · ×1
+- FastStream · ×1
+- Fibonacci · ×1
+- Firebird · ×1
+- Firebird [ 65 ] Original FORscene video codec · ×1
+- Flash Screen Video v1/v2 [ 51 ] FFmpeg · ×1
+- Flash Video · ×1
+- Fluoride Bluetooth stack · ×1
+- FourCC · ×1
+- Fractal · ×1
+- Frame · ×1
+- Frame rate · ×1
+- Frame types · ×1
+- Fraps codec · ×1
+- Fraunhofer FDK AAC · ×1
+- Free Lossless Audio Codec · ×1
+- Free and open-source software portal · ×1
+- Full Rate · ×1
+- G.711 · ×1
+- G.711 A-law · ×1
+- G.711.0 · ×1
+- G.711.1 · ×1
+- G.718 · ×1
+- G.718B · ×1
+- G.719 · ×1
+- G.721 · ×1
+- G.722 · ×1
+- G.722 FFmpeg · ×1
+- G.722.1 · ×1
+- G.722.2 · ×1
+- G.722B · ×1
+- G.723 · ×1
+- G.723.1 · ×1
+- G.726 · ×1
+- G.727 · ×1
+- G.728 · ×1
+- G.729 · ×1
+- G.729.1 · ×1
+- G.729a · ×1
+- G.729ab · ×1
+- G.729b · ×1
+- G.729d · ×1
+- G.729e · ×1
+- GB · ×1
+- GDI · ×1
+- GIF · ×1
+- GSM · ×1
+- GSM-EFR · ×1
+- GSM-FR · ×1
+- GSM-HR · ×1
+- GXF · ×1
+- GameCube · ×1
+- Gamma · ×1
+- Global IP Solutions · ×1
+- GoPro · ×1
+- GoToMeeting · ×1
+- GoToMeeting codec FFmpeg · ×1
+- Golomb · ×1
+- Google · ×1
+- Google Duo · ×1
+- Google internet Speech Audio Codec · ×1
+- Grammar · ×1
+- Grammar Re-Pair · ×1
+- Graphics · ×1
+- Grass Valley · ×1
+- Grass Valley HQ/HQA/HQX Grass Valley Codec Option · ×1
+- Grass Valley Lossless Grass Valley Codec Option · ×1
+- Guobiao standards · ×1
+- H.120 · ×1
+- H.222.0 · ×1
+- H.262/MPEG-2 Part 2 · ×1
+- H.263 FFmpeg H.263 · ×1
+- H.265 lossless [ 43 ] x265 · ×1
+- H.267 / Enhanced Compression Model · ×1
+- HCADecoder · ×1
+- HD Radio · ×1
+- HD-AAC · ×1
+- HDX4 · ×1
+- HE-AAC · ×1
+- HEIF · ×1
+- HWA Alliance/Savitech LHDC [ 18 ] HWA encoder/decoder · ×1
+- Half Rate · ×1
+- Hands-Free Profile · ×1
+- Hap/Hap Alpha/Hap Q VIDVOX hap codec · ×1
+- Harmonic and Individual Lines and Noise · ×1
+- HiBy Ultra Audio Transmission · ×1
+- Huawei · ×1
+- Huawei FreeBuds · ×1
+- Huawei FreeBuds [ 4 ] · ×1
+- Huffman · ×1
+- Huffman Adaptive · ×1
+- Hutter Prize · ×1
+- Hybrid · ×1
+- Hybrid Digital Coding · ×1
+- I420 · ×1
+- I422 · ×1
+- I444 · ×1
+- ICER · ×1
+- IEC · ×1
+- IEEE · ×1
+- IETF · ×1
+- IETF Internet Draft SILK · ×1
+- IFF · ×1
+- IMBE · ×1
+- IS-127 · ×1
+- IS-641 · ×1
+- IS-733 · ×1
+- ISO · ×1
+- ISO/IEC base media file format · ×1
+- ITU · ×1
+- ITU standards · ×1
+- ITU-T · ×1
+- ITU-T/ISO/IEC standards · ×1
+- IV31 · ×1
+- IYUV · ×1
+- IgCodec · ×1
+- Image · ×1
+- Image compression · ×1
+- Image resolution · ×1
+- Impala · ×1
+- Impala Blackbird audio codec · ×1
+- Incremental · ×1
+- Indeo 3 [ 66 ] /4/5 [ 67 ] FFmpeg · ×1
+- Information theory · ×1
+- Information theory Timeline · ×1
+- Ingenient MJPEG · ×1
+- Inmarsat · ×1
+- Inmarsat INMARSAT-M IMBE · ×1
+- Inmarsat Mini-M AMBE · ×1
+- Input/output · ×1
+- Instagram · ×1
+- Intel Indeo 3 · ×1
+- Intel Indeo Video · ×1
+- Intel RLE · ×1
+- InterVideo · ×1
+- InterVideo Video Decoder · ×1
+- Interlace · ×1
+- Internet Draft · ×1
+- Internet Low Bit Rate Codec · ×1
+- Internet Video Coding · ×1
+- JBIG · ×1
+- JBIG2 · ×1
+- JPEG · ×1
+- JPEG XS lossless FastTICO-XS · ×1
+- JPEG-LS · ×1
+- KLT · ×1
+- Kolmogorov complexity · ×1
+- L2HC · ×1
+- LAME · ×1
+- LAR · ×1
+- LC3 · ×1
+- LCL Codecs · ×1
+- LDAC · ×1
+- LDCT · ×1
+- LHA/LZH · ×1
+- LHDC · ×1
+- LLAC · ×1
+- LLAC [ 19 ] HWA encoder/decoder · ×1
+- LP · ×1
+- LPC · ×1
+- LPEC · ×1
+- LSP · ×1
+- LZ · ×1
+- LZ4 · ×1
+- LZ77 + Huffman + ANS Zstandard · ×1
+- LZ77 + Huffman + context Brotli · ×1
+- LZ77 + Huffman Deflate · ×1
+- LZ77 + Range LZMA · ×1
+- LZFSE · ×1
+- LZJB · ×1
+- LZMA · ×1
+- LZO · ×1
+- LZRW · ×1
+- LZS · ×1
+- LZSS · ×1
+- LZSS + Huffman LHA/LZH · ×1
+- LZW · ×1
+- LZWL · ×1
+- LZX · ×1
+- Lapped transform · ×1
+- LaserDisc · ×1
+- LaserDisc RF signal ld-decode · ×1
+- Latency · ×1
+- Lawrence Berkeley National Laboratory · ×1
+- Lempel–Ziv · ×1
+- Lempel–Ziv 842 · ×1
+- Levenshtein · ×1
+- LibRaw · ×1
+- Linear predictive coding · ×1
+- Linear pulse-code modulation · ×1
+- List of codecs · ×1
+- List of data compression algorithms · ×1
+- List of open-source codecs · ×1
+- Lists · ×1
+- Lossless · ×1
+- Lossless Predictive Audio Compression · ×1
+- Lossless Transform Audio Compression · ×1
+- Lossless data compression · ×1
+- Lossless type · ×1
+- Lossy · ×1
+- Lossy data compression § Audio · ×1
+- Lossy type · ×1
+- Low Complexity Subband Coding · ×1
+- Lyra · ×1
+- M2TS · ×1
+- M4S2 · ×1
+- MDCT · ×1
+- MELP · ×1
+- MLP · ×1
+- MNG · ×1
+- MOD and TOD · ×1
+- MP1 · ×1
+- MP2 · ×1
+- MP3 · ×1
+- MP4S · ×1
+- MPEG · ×1
+- MPEG Surround · ×1
+- MPEG media transport · ×1
+- MPEG-1 Layer I · ×1
+- MPEG-1 Layer II · ×1
+- MPEG-1 Layer II Multichannel · ×1
+- MPEG-1 Layer III · ×1
+- MPEG-2 Part 7 · ×1
+- MPEG-21 Part 9 · ×1
+- MPEG-4 · ×1
+- MPEG-4 AAC reference software · ×1
+- MPEG-4 Audio · ×1
+- MPEG-4 Audio MPEG-4 CELP · ×1
+- MPEG-4 Part 14 · ×1
+- MPEG-4 Part 17 · ×1
+- MPEG-4 Part 2 / ASP · ×1
+- MPEG-4 Part 3 · ×1
+- MPEG-4 SStP · ×1
+- MPEG-4 Web Video Coding · ×1
+- MPEG-5 Part 1 / EVC · ×1
+- MPEG-D · ×1
+- MPEG-ES · ×1
+- MPEG-H · ×1
+- MPEG-H 3D Audio · ×1
+- MPEG-H MPEG-H 3D Audio · ×1
+- MPEG-H Part 2 / HEVC · ×1
+- MPEG-I · ×1
+- MPEG-I Part 3 / VVC · ×1
+- MPEG-PS · ×1
+- MPEG-TS · ×1
+- MPG1 · ×1
+- MQA · ×1
+- MQA MQair · ×1
+- MS GSM Windows Media Player · ×1
+- MS-ADPCM Windows Media Player · ×1
+- MSS1 · ×1
+- MSS2 · ×1
+- MSU · ×1
+- MSU Lossless · ×1
+- MSU Lossless Video Codec · ×1
+- MSU Screen Capture Lossless · ×1
+- MSZH · ×1
+- MT9 · ×1
+- MTF · ×1
+- MXF · ×1
+- Macroblock · ×1
+- MagicYUV [ 55 ] MagicYUV SDK · ×1
+- MainConcept · ×1
+- MainConcept M-JPEG · ×1
+- MainConcept MPEG-1 · ×1
+- MainConcept MPEG-2 · ×1
+- Mark Adler · ×1
+- Matroska · ×1
+- Matroska WebM · ×1
+- Meridian Lossless Packing · ×1
+- Messenger · ×1
+- Meta · ×1
+- Methods · ×1
+- Micronas · ×1
+- Microsoft H.263 · ×1
+- Microsoft Live Communication Server · ×1
+- Microsoft Office 97 · ×1
+- Microsoft RLE · ×1
+- Microsoft Teams · ×1
+- Microsoft Video 1 · ×1
+- Microsoft Windows · ×1
+- MiniDisc · ×1
+- Mobiclip · ×1
+- Modified · ×1
+- Modified discrete cosine transform · ×1
+- Monkey's Audio · ×1
+- Morgan Multimedia M-JPEG [ 73 ] · ×1
+- Morgan Multimedia M-JPEG2000 [ 74 ] · ×1
+- Morgan Multimedia dcpPlayer · ×1
+- Motion Compensation · ×1
+- Motion JPEG 2000 · ×1
+- Motion JPEG 2000 lossless libopenjpeg · ×1
+- Motion JPEG FFmpeg · ×1
+- Motion JPEG XR · ×1
+- MotionPixels · ×1
+- Multichannel · ×1
+- Multimedia · ×1
+- Multiview Video Coding · ×1
+- Musepack · ×1
+- NETVC · ×1
+- NICAM · ×1
+- NTSC · ×1
+- NTSC broadcast signal gr-ntsc · ×1
+- NTT TwinVQ Encoder · ×1
+- NTT TwinVQ FFmpeg · ×1
+- NVDEC · ×1
+- NVENC · ×1
+- NearLink · ×1
+- Nellymoser Asao Codec · ×1
+- Nellymoser Asao Codec FFmpeg · ×1
+- Nero AAC Codec · ×1
+- Nero Digital · ×1
+- Network Device Interface · ×1
+- NewTek · ×1
+- NewTek NT25 · ×1
+- Nintendo · ×1
+- Nintendo 3DS · ×1
+- Nintendo European Research & Development · ×1
+- Nintendo Mobiclip video codec FFmpeg · ×1
+- Non-compression · ×1
+- NotchLC FFmpeg · ×1
+- Nyquist–Shannon theorem · ×1
+- OMS Video · ×1
+- OSQ · ×1
+- Ogg · ×1
+- On2 · ×1
+- On2 Technologies · ×1
+- Open Media Commons · ×1
+- Open Media Commons standards · ×1
+- OptimFROG · ×1
+- Opus · ×1
+- Original Sound Quality · ×1
+- Other · ×1
+- Others · ×1
+- PAL · ×1
+- PAL broadcast signal Pyctools-PAL · ×1
+- PAQ · ×1
+- PCM · ×1
+- PCM A-law · ×1
+- PDC · ×1
+- PDC-EFR · ×1
+- PDC-EFR ACELP 6.7 kbit/s · ×1
+- PDC-EFR CS-ACELP 8 kbit/s · ×1
+- PDC-FR · ×1
+- PDC-HR · ×1
+- PGF · ×1
+- PNG · ×1
+- PPM · ×1
+- PS4 · ×1
+- PSNR · ×1
+- Packed PCM · ×1
+- Part 1 / EVC · ×1
+- Part 10 / AVC · ×1
+- Part 2 / ASP · ×1
+- Part 2 / HEVC · ×1
+- Part 2 / LCEVC · ×1
+- Part 3 / VVC · ×1
+- Part 33 / IVC · ×1
+- Pegasus PICVideo M-JPEG · ×1
+- People · ×1
+- Perceptual Audio Coder · ×1
+- Phil Katz · ×1
+- Photo CD · ×1
+- Photo CD codec FFmpeg · ×1
+- PictureTel · ×1
+- PictureTel PT716 · ×1
+- PictureTel PT724 · ×1
+- PipeWire · ×1
+- PipeWire 's bluetooth stack [ 15 ] · ×1
+- Pixel · ×1
+- Pixlet · ×1
+- Polycom · ×1
+- Precision Adaptive Subband Coding · ×1
+- Predictive · ×1
+- Prefix code · ×1
+- ProCoder · ×1
+- ProRes 422 · ×1
+- Project 25 · ×1
+- Psychoacoustic · ×1
+- Psychoacoustic model · ×1
+- Pulse-amplitude modulation · ×1
+- Pulse-density modulation · ×1
+- PulseAudio · ×1
+- PyroWave · ×1
+- Q-Team's QPEG · ×1
+- QCELP · ×1
+- QDesign · ×1
+- QOI · ×1
+- QPEG · ×1
+- QTVR · ×1
+- Quantization · ×1
+- QuickTime · ×1
+- QuickTime Animation · ×1
+- QuickTime File Format · ×1
+- QuickTime H.264 · ×1
+- RCELP · ×1
+- RED cameras · ×1
+- RFB protocol · ×1
+- RIFF · ×1
+- RL-CELP · ×1
+- RLE · ×1
+- RLE + BWT + MTF + Huffman bzip2 · ×1
+- RPZA · ×1
+- RTAudio · ×1
+- RTP · ×1
+- RTP payload formats · ×1
+- RTP playload type · ×1
+- RTVideo · ×1
+- RadioShack · ×1
+- Range · ×1
+- RatDVD · ×1
+- Rate–distortion · ×1
+- Re-Pair · ×1
+- RealAudio · ×1
+- RealAudio 2 · ×1
+- RealAudio Lossless RealPlayer · ×1
+- RealMedia · ×1
+- RealMedia HD · ×1
+- RealMedia HD SDK · ×1
+- RealNetworks · ×1
+- RealVideo 1 · ×1
+- Redundancy · ×1
+- Remote Desktop Protocol · ×1
+- RemoteFX · ×1
+- RivaTuner · ×1
+- RivaTuner video codec · ×1
+- S-VHS · ×1
+- SBC · ×1
+- SBC XQ PulseAudio 's bluetooth stack [ 14 ] · ×1
+- SCTE · ×1
+- SD2 · ×1
+- SHN · ×1
+- SILK · ×1
+- SMC · ×1
+- SMPTE · ×1
+- SMPTE 302M FFmpeg · ×1
+- SMV · ×1
+- SP5x · ×1
+- SPIHT · ×1
+- SVAC · ×1
+- SVOPC · ×1
+- Sampling · ×1
+- Samsung Samsung HD/UHQ-BT codec · ×1
+- Samsung Scalable codec · ×1
+- Samsung Seamless codec · ×1
+- Sanyo · ×1
+- Satin · ×1
+- Scalable Lossless Coding · ×1
+- ScreenPresso · ×1
+- ScummVM · ×1
+- Selectable Mode Vocoder · ×1
+- Sequitur · ×1
+- Serial digital interface · ×1
+- Shannon · ×1
+- Shannon–Fano · ×1
+- SheerVideo · ×1
+- SheerVideo FFmpeg · ×1
+- Shorten · ×1
+- Silence compression · ×1
+- Silicon Imaging · ×1
+- Siren · ×1
+- Siren 14 libg722_1 · ×1
+- Siren 22 · ×1
+- Skype · ×1
+- Skyphone MPLP · ×1
+- Smacker · ×1
+- Smacker Audio · ×1
+- Smacker video · ×1
+- Smallest grammar problem · ×1
+- Snappy · ×1
+- Snow · ×1
+- Snow Wavelet Codec · ×1
+- Snow lossless FFmpeg · ×1
+- SoX · ×1
+- Sofdec · ×1
+- Solaris · ×1
+- Sony · ×1
+- Sony LPEC · ×1
+- Sony X-OCN · ×1
+- Sorenson AVC Pro codec · ×1
+- Sorenson Video/Spark · ×1
+- Sound quality · ×1
+- Speech coding · ×1
+- Speex · ×1
+- Spirit DSP · ×1
+- Spirit DSP RALCWI · ×1
+- Standard test image · ×1
+- Sub-band coding · ×1
+- Sun Microsystems · ×1
+- Super Audio CD · ×1
+- Symmetry · ×1
+- T.802 · ×1
+- TETRAPOL RPCELP 6 kbit/s · ×1
+- TIFF · ×1
+- TIFF/EP · ×1
+- TIFF/IT · ×1
+- TMPGEnc · ×1
+- TSCC · ×1
+- TTA True Audio · ×1
+- TWELP Robust · ×1
+- Telecommunications Industry Association · ×1
+- Texas Instruments · ×1
+- Texture compression · ×1
+- Theora Codec · ×1
+- Theory · ×1
+- Thor · ×1
+- Timeline · ×1
+- Tom's verlustfreier Audiokompressor · ×1
+- Toponoky · ×1
+- Transform · ×1
+- Transforms · ×1
+- Transforms DCT · ×1
+- Tremor · ×1
+- True Audio · ×1
+- TrueHD · ×1
+- TrueMotion · ×1
+- TrueMotion S · ×1
+- TrueMotion and AOMedia · ×1
+- Truespeech · ×1
+- Truespeech Windows Media Player · ×1
+- Tunstall · ×1
+- TwinVQ · ×1
+- TwinVQ MPEG-4 reference software · ×1
+- U-matic · ×1
+- U.S. Department of Defense · ×1
+- UHDcode · ×1
+- ULTI · ×1
+- UYVY · ×1
+- Unary · ×1
+- Unified Speech and Audio Coding · ×1
+- United States Military Standard · ×1
+- Universal · ×1
+- Universal Exp-Golomb · ×1
+- Universal Scene Description · ×1
+- Ut · ×1
+- Ut Video Codec Suite · ×1
+- Ut Video Codec Suite [ 58 ] [ 59 ] libutvideo · ×1
+- V-Nova LCEVC SDK · ×1
+- VBLE [ 60 ] FFmpeg · ×1
+- VBR · ×1
+- VC-2 · ×1
+- VC-3 · ×1
+- VC-3 SMPTE standard · ×1
+- VC-5 · ×1
+- VC-6 · ×1
+- VC-6 SMPTE standard · ×1
+- VCEG · ×1
+- VESA Display Compression-M · ×1
+- VESA Display Stream Compression · ×1
+- VGAudio · ×1
+- VHS · ×1
+- VHS / S-VHS / U-matic RF signal VHS-Decode · ×1
+- VLC · ×1
+- VMR-WB · ×1
+- VMware Workstation · ×1
+- VNC · ×1
+- VOB · ×1
+- VP10 · ×1
+- VP3 · ×1
+- VP3 Format · ×1
+- VP31 · ×1
+- VP5 · ×1
+- VP6 · ×1
+- VP6 Overview · ×1
+- VP60 · ×1
+- VP7 · ×1
+- VP7 Overview · ×1
+- VP70 · ×1
+- VP9 by Google [ 61 ] libvpx · ×1
+- VRML · ×1
+- VSELP · ×1
+- Variable Multi Rate · ×1
+- Vector · ×1
+- Video · ×1
+- Video Coding for Browsers · ×1
+- Video characteristics · ×1
+- Video codec · ×1
+- Video coding format · ×1
+- Video compression · ×1
+- Video quality · ×1
+- VisualOn · ×1
+- VisualOn AAC Encoder · ×1
+- VisualOn AMR-WB encoder · ×1
+- Vorbis · ×1
+- Vorbis aoTuV · ×1
+- Voxware MetaVoice Windows Media Player · ×1
+- Vulkan · ×1
+- W3C · ×1
+- WAV · ×1
+- WBMP · ×1
+- WLPC · ×1
+- WMA · ×1
+- WMV1 · ×1
+- WMV2 · ×1
+- WMV3 · ×1
+- WMVA · ×1
+- WMVP · ×1
+- WVC1 · ×1
+- WVP2 · ×1
+- WavPack · ×1
+- WavTokenizer [ 11 ] · ×1
+- WaveLab · ×1
+- Wavelet · ×1
+- Wavelet Daubechies · ×1
+- WebM · ×1
+- WebP · ×1
+- WhatsApp · ×1
+- Wii · ×1
+- Windows Media Audio · ×1
+- Windows Media Audio Lossless · ×1
+- Windows Media Encoder · ×1
+- XAVC · ×1
+- XAVC-I · ×1
+- XEB · ×1
+- Xbox 360 · ×1
+- Xbox ADPCM vgmstream · ×1
+- Xerox PARC · ×1
+- Xiph.Org Foundation · ×1
+- Xiph.Org Foundation Speex · ×1
+- Xxan · ×1
+- YULS · ×1
+- YUY2 · ×1
+- YV12 · ×1
+- YVU9 · ×1
+- YVYU · ×1
+- ZMBV · ×1
+- ZRLE · ×1
+- ZeroCodec FFmpeg · ×1
+- Zstandard · ×1
+- a-law · ×1
+- aoTuV · ×1
+- aptX · ×1
+- aptX Adaptive · ×1
+- aptX HD Qualcomm libaptXHD [ 16 ] · ×1
+- aptX Low Latency · ×1
+- bzip2 · ×1
+- codecs · ×1
+- de · ×1
+- glTF · ×1
+- iLBC · ×1
+- iSAC · ×1
+- iTunes · ×1
+- innoHeim/Rsupport Screen Capture Codec FFmpeg · ×1
+- internet Speech Audio Codec · ×1
+- ja · ×1
+- liba52 · ×1
+- libalac · ×1
+- libcgss · ×1
+- libdca · ×1
+- libgav1 · ×1
+- libgsm · ×1
+- libvpx · ×1
+- mp3HD · ×1
+- tooLame · ×1
+- ttyrec · ×1
+- twoLame · ×1
+- uavs3d · ×1
+- xavs2 · ×1
+- µ-law · ×1
+- μ-law · ×1

@@ -1,0 +1,266 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## intel-microarchitecture · Name an Intel microarchitecture
+- 16-bit · ×1
+- 32-bit · ×1
+- 4-bit · ×1
+- 64-bit · ×1
+- 8-bit · ×1
+- 80387DX · ×1
+- 80387SX · ×1
+- 80C187 · ×1
+- AES-NI · ×1
+- AI · ×1
+- AMX · ×1
+- ARM · ×1
+- AVX · ×1
+- AVX-512 · ×1
+- AVX2 · ×1
+- Amber Lake · ×1
+- Apollo Lake · ×1
+- Arc · ×1
+- Arctic Wolf · ×1
+- Arrandale · ×1
+- Arrow Lake · ×1
+- Arrow Lake-U · ×1
+- Atom · ×1
+- Atom Examples · ×1
+- Atom SoC · ×1
+- BCD · ×1
+- BCD oriented · ×1
+- Beckton · ×1
+- Berryville · ×1
+- Bloomfield · ×1
+- Broadwell-E · ×1
+- Broadwell-based · ×1
+- CE · ×1
+- CISC · ×1
+- CPU · ×1
+- CPU code name · ×1
+- Cedar Mill · ×1
+- Cedarmill · ×1
+- Cedarview · ×1
+- Celeron · ×1
+- Celeron D · ×1
+- Centerton · ×1
+- Chipsets · ×1
+- Clarkdale · ×1
+- Clarksfield · ×1
+- Clovertown · ×1
+- Cloverview · ×1
+- Codenames · ×1
+- Comet Lake-W · ×1
+- Core · ×1
+- Core 10th gen · ×1
+- Core Penryn · ×1
+- Core Ultra · ×1
+- Core desktop · ×1
+- Core i3-40xx · ×1
+- Core i3-41xx · ×1
+- Core i3-43xx · ×1
+- Core i5-32xx · ×1
+- Core i5-33xx · ×1
+- Core i5-42xx · ×1
+- Core i5-43xx · ×1
+- Core i5-44xx · ×1
+- Core i5-45xx · ×1
+- Core i5-46xx · ×1
+- Core i7-35xx · ×1
+- Core i7-37xx · ×1
+- Core i7-45xx · ×1
+- Core i7-46xx · ×1
+- Core i7-47xx · ×1
+- Core i7-48xx · ×1
+- Core i7-49xx · ×1
+- Core-based · ×1
+- Cougar Cove · ×1
+- Coyote Cove · ×1
+- D · ×1
+- DDR3 · ×1
+- DDR4 · ×1
+- DMA · ×1
+- DX2 · ×1
+- DX4 · ×1
+- Darkmont · ×1
+- Dempsey · ×1
+- Desktop · ×1
+- Devil's Canyon · ×1
+- Diamond Rapids · ×1
+- Diamondville · ×1
+- Discontinued · ×1
+- Dual-Core · ×1
+- Dunnington · ×1
+- E-21xx · ×1
+- E3-12xx v5 · ×1
+- E3-12xx v6 · ×1
+- E3-15xx v5 · ×1
+- EPIC · ×1
+- EX · ×1
+- Early x86 · ×1
+- Elkhart Lake · ×1
+- Emerald Rapids · ×1
+- Entry · ×1
+- Extreme Edition · ×1
+- FMA · ×1
+- FPUs · ×1
+- FSB · ×1
+- GMA · ×1
+- Gainestown · ×1
+- Gemini Lake · ×1
+- Goldmont [ 63 ] · ×1
+- Granite Rapids · ×1
+- Griffin Cove · ×1
+- Groveland · ×1
+- Gulftown · ×1
+- HT · ×1
+- Harpertown · ×1
+- Haswell-based · ×1
+- IA-32 · ×1
+- IA-64 · ×1
+- ICHs · ×1
+- II · ×1
+- III · ×1
+- Intel · ×1
+- Intel 18A · ×1
+- Intel 4 [ 19 ] · ×1
+- Intel Core · ×1
+- Intel Core 2 · ×1
+- Intel GPUs · ×1
+- Intel GPUs GMA · ×1
+- Intel HD · ×1
+- Introduction · ×1
+- IoT · ×1
+- Itanium · ×1
+- Itanium 2 · ×1
+- Ivy Bridge-M · ×1
+- Jasper Lake · ×1
+- Kaby Lake-X · ×1
+- Kentsfield · ×1
+- Kittson · ×1
+- Lakefield · ×1
+- Lincroft · ×1
+- Lists · ×1
+- Lynnfield · ×1
+- MC · ×1
+- MIC · ×1
+- MID · ×1
+- Mainstream · ×1
+- Microarch · ×1
+- Mobile · ×1
+- Motorola · ×1
+- NPU · ×1
+- NX · ×1
+- Nehalem-EP · ×1
+- Nehalem-EX · ×1
+- Nehalem-based · ×1
+- NetBurst-based · ×1
+- Note · ×1
+- Original i586 · ×1
+- Other · ×1
+- OverDrive · ×1
+- P6 P6 variant · ×1
+- P6 variant · ×1
+- P6-based · ×1
+- PCHs · ×1
+- PIIXs · ×1
+- Palm Cove · ×1
+- Panther Cove · ×1
+- Panther Cove X · ×1
+- Pentium · ×1
+- Pentium 4 · ×1
+- Pentium D · ×1
+- Pentium G3xxx · ×1
+- Pentium II · ×1
+- Pentium II Xeon · ×1
+- Pentium III · ×1
+- Pentium M · ×1
+- Penwell · ×1
+- Pineview · ×1
+- Prescott‑2M · ×1
+- Presler · ×1
+- Presler-XE · ×1
+- Pro · ×1
+- Processors · ×1
+- Processors Atom · ×1
+- Quark · ×1
+- RISC · ×1
+- RapidCAD · ×1
+- Raptor Cove · ×1
+- Related · ×1
+- Rocket Lake-W · ×1
+- SCHs · ×1
+- SHA · ×1
+- SIMD · ×1
+- SL · ×1
+- SSE4.1 · ×1
+- SSE4.2 · ×1
+- SX · ×1
+- Saltwell · ×1
+- Sandy Bridge-E · ×1
+- Sandy Bridge-EN · ×1
+- Sandy Bridge-EP · ×1
+- Sandy Bridge-M · ×1
+- Sapphire Rapids · ×1
+- Server · ×1
+- Show article · ×1
+- Sierra Forest · ×1
+- Silverthorne · ×1
+- Skylake [ a ] · ×1
+- Skylake-X · ×1
+- Skylake-based · ×1
+- Smithfield · ×1
+- Smithfield-XE · ×1
+- SoC · ×1
+- Sodaville · ×1
+- Sossaman · ×1
+- SpeedStep · ×1
+- Stratix · ×1
+- StrongARM · ×1
+- TBA · ×1
+- Tick–tock model · ×1
+- Tigerton · ×1
+- Tolapai · ×1
+- Tukwila · ×1
+- Tulsa · ×1
+- Tunnel Creek · ×1
+- UEFI · ×1
+- ULV · ×1
+- Werner Fischer · ×1
+- Westmere-EP · ×1
+- Westmere-EX · ×1
+- Whiskey Lake U · ×1
+- Wildcat Lake · ×1
+- Wolfdale · ×1
+- Wolfdale DP · ×1
+- Woodcrest · ×1
+- XScale · ×1
+- Xe · ×1
+- Xeon · ×1
+- Xeon E3-12xx · ×1
+- Xeon E3-12xx v2 · ×1
+- Xeon E3-12xx v3 · ×1
+- Xeon E5-16xx v2 · ×1
+- Xeon E5-26xx v2 · ×1
+- Xeon E5-26xx v3 · ×1
+- Xeon P6-based · ×1
+- Xeon Phi · ×1
+- Year · ×1
+- Yorkfield · ×1
+- Z80 · ×1
+- Zilog · ×1
+- chiplet · ×1
+- desktop · ×1
+- i3-8121U · ×1
+- i386 · ×1
+- i5-9600K · ×1
+- i7-9700K · ×1
+- i860 · ×1
+- i9-9900K · ×1
+- i960 · ×1
+- iAPX 432 · ×1
+- mobile · ×1
+- pre-x86 · ×1
+- x86 · ×1
+- x86-64 · ×1
+- x87 · ×1
+- μop · ×1

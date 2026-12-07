@@ -1,0 +1,93 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## web-server · Name a web server
+- About · ×1
+- Apache server · ×1
+- Applications that run on WSGI · ×1
+- Architectures · ×1
+- Archives · ×1
+- Bugs · ×1
+- Bugs 104 · ×1
+- CC-BY-SA-4.0 · ×1
+- CERN server · ×1
+- Contact · ×1
+- Features · ×1
+- Forums · ×1
+- Frameworks that run on WSGI · ×1
+- Free and open-source software portal · ×1
+- Gentoo Name and Logo Usage Guidelines · ×1
+- Get Gentoo! · ×1
+- HTTP for VM · ×1
+- HTTPS for Windows/NT · ×1
+- Home · ×1
+- Infra Status · ×1
+- John Mallery · ×1
+- List of Gateways available · ×1
+- M.I.T. Artificial Intelligence Laboratory · ×1
+- Maintainers · ×1
+- Mod qos · ×1
+- Mod ssl · ×1
+- NCSA server · ×1
+- Navigation index · ×1
+- Other servers and Gateways · ×1
+- Outdated 3 · ×1
+- Packages · ×1
+- Perl server · ×1
+- Phttpd server · ×1
+- Planet · ×1
+- Pull requests 3 · ×1
+- Purveyor · ×1
+- R.M.Troth · ×1
+- REXX for VM · ×1
+- Security 20 · ×1
+- Servers which support WSGI · ×1
+- Show Source · ×1
+- Sources · ×1
+- Stabilization 2 · ×1
+- Style Guide for Online Hypertext · ×1
+- This list may not reflect recent changes · ×1
+- Tools for information providers · ×1
+- USE flags · ×1
+- User's Guide · ×1
+- VAX/VMS server · ×1
+- Virtuoso Universal Server · ×1
+- WN · ×1
+- WSGI.org » · ×1
+- Web Developer's Virtual Library · ×1
+- Webmaster · ×1
+- Wiki · ×1
+- Windows httpd 1.4 · ×1
+- World Wide Web · ×1
+- Writing a server as a script · ×1
+- Writing a server in C · ×1
+- daemon · ×1
+- eventlet · ×1
+- eventlet.wsgi · ×1
+- free software · ×1
+- free software license · ×1
+- gentoo.org sites · ×1
+- gevent · ×1
+- gevent.pywsgi · ×1
+- improve it · ×1
+- inline citations · ×1
+- kernel space · ×1
+- list of sites · ×1
+- mod_wsgi · ×1
+- netius · ×1
+- next · ×1
+- next | · ×1
+- open source software · ×1
+- original research · ×1
+- perl · ×1
+- previous · ×1
+- previous | · ×1
+- source code · ×1
+- talk page · ×1
+- twisted.web · ×1
+- verifiably mention · ×1
+- web server · ×1
+- web servers · ×1
+- web software category · ×1
+- werkzeug.serving · ×1
+- wsgiref · ×1
+

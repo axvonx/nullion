@@ -1,0 +1,964 @@
+# Missed-guess triage: database.md (2026-12-06)
+
+## database · Name a database
+
+- /rdb (×1): not an answer: Not a clearly named database system; the slash-prefixed form is unclear.
+- 1010data (×1): not an answer: Unsure whether this is a named database product or only a company name.
+- AGPLv3 (×1): not an answer: A software license, not a database system.
+- AIX (×1): not an answer: An operating system, not a database system.
+- API (×1): not an answer: A generic interface concept, not a database system.
+- Actian (×1): not an answer: A company name; its products are the named databases, not Actian itself.
+- Altibase [ 158 ] (×1): the model's name 'Altibase' is already in the bank: A real hybrid in-memory relational database management system.
+- AmigaOS (×1): not an answer: An operating system, not a database system.
+- Android (×1): not an answer: A mobile operating system, not a database system.
+- AnzoGraph DB (×1): **to the Inbox** as AnzoGraph DB (race): A real massively parallel graph database from Cambridge Semantics.
+- Apache (×1): not an answer: A foundation or web server name, not a specific database system.
+- Apache License (×1): not an answer: A software license, not a database system.
+- Apache License 2.0 (×1): not an answer: A software license, not a database system.
+- Arango (×1): the model's name 'ArangoDB' is already in the bank: A real multi-model database; the guess is a shortened form of ArangoDB.
+- Aria (×1): not an answer: A crash-safe storage engine for MariaDB, not a standalone database system.
+- Attribute-based access control (×1): not an answer: A security access model, not a database system.
+- B+ tree (×1): not an answer: A data structure, not a database system.
+- B- (×1): not an answer: Not a recognisable database system.
+- BSD (×1): not an answer: An operating system family and license, not a database system.
+- BigchainDB [ 35 ] (×1): the model's name 'BigchainDB' is **in the Inbox only: still rejected in play**: A real blockchain database system.
+- Binary (×1): not an answer: A number system or file format, not a database system.
+- Bitmap (×1): not an answer: An index type, not a database system.
+- Blobs (×1): not an answer: A data type, not a database system.
+- Boolean (×1): not an answer: A data type, not a database system.
+- Brute-force protection (×1): not an answer: A security technique, not a database system.
+- CORAL (×1): not an answer: No DBMS named Coral is known; Coral is a SQL translation library, not a database.
+- CQL++ (×1): not an answer: Not a known DBMS; CQL is Cassandra's query language, not a database.
+- CQLite (×1): not an answer: Not confidently a known DBMS.
+- CSQL (×1): not an answer: CSQL is CUBRID's command-line shell, a client tool rather than a DBMS.
+- CSV Comp DB (×1): not an answer: Not a known named database management system.
+- CUBRID [ 160 ] (×1): the model's name 'CUBRID' is already in the bank: CUBRID is a real open-source relational DBMS; the bracketed suffix is noise.
+- Carnegie Mellon Database Group (×1): not an answer: A research group that builds databases, not a database itself.
+- Cedalio (×1): not an answer: Not a known DBMS.
+- CedarDB (×1): **to the Inbox** as CedarDB (race): Real PostgreSQL-compatible analytical DBMS from the Umbra team.
+- ChaiSQL (×1): **to the Inbox** as ChaiSQL (heisenbug): Real pure-Go embedded SQL database, formerly Genji.
+- Cheetah (×1): not an answer: Not a known DBMS; Cheetah is best known as a Python template engine.
+- CheetahDB (×1): not an answer: Not a known DBMS.
+- ChromoDB (×1): **to the Inbox** as ChromaDB (leak): Misspelling of ChromaDB, a real open-source vector database.
+- Chronicle Map (×1): **to the Inbox** as Chronicle Map (race): Real off-heap key-value store from Open HFT in Java.
+- Chronix (×1): **to the Inbox** as Chronix (heisenbug): Real open-source time series storage system (Chronix Storage/Server).
+- ChronoVec (×1): not an answer: Not a known DBMS.
+- ClearDB (×1): **to the Inbox** as ClearDB (race): Real managed MySQL database service.
+- ClickHouse Cloud (×1): **to the Inbox** as ClickHouse Cloud (leak): Managed cloud service for the real ClickHouse DBMS.
+- CloseVector (×1): not an answer: Not a known DBMS.
+- Cloud BigTable (×1): **to the Inbox** as Cloud Bigtable (leak): Google's managed wide-column database service, Bigtable.
+- Cloud Memorystore (×1): **to the Inbox** as Cloud Memorystore (race): Google's managed in-memory data store service for Redis and Memcached.
+- Cloud SQL (×1): **to the Inbox** as Cloud SQL (leak): Google's managed relational database service.
+- CloudSearch (×1): not an answer: A managed search service, not a database management system.
+- Cloudant (×1): **to the Inbox** as Cloudant (race): IBM's managed CouchDB-compatible database service.
+- Cloudberry (×1): **to the Inbox** as Cloudberry (heisenbug): Real open-source MPP database (Apache Cloudberry), a Greenplum fork.
+- CloverDB (×1): **to the Inbox** as CloverDB (race): CloverDB is a real embeddable Java document database.
+- Clustrix DB (×1): the model's name 'Clustrix' is already in the bank: Clustrix was a real distributed SQL database, later acquired by MariaDB.
+- Clustrix DB [ 159 ] (×1): not an answer: The stray citation marker makes this an unclean version of a real name, so it is not counted.
+- CoGaDB (×1): **to the Inbox** as CoGaDB (heisenbug): CoGaDB is a real GPU-accelerated column-oriented DBMS research project.
+- CodernityDB (×1): **to the Inbox** as CodernityDB (race): CodernityDB is a real pure-Python NoSQL database.
+- CogDB (×1): **to the Inbox** as CogDB (heisenbug): CogDB is a real Python graph database library.
+- Coherence (×1): **to the Inbox** as Oracle Coherence (race): Oracle Coherence is a real commercial in-memory data grid with database-style storage.
+- Column (×1): not an answer: A generic term for a storage layout, not a named database system.
+- Common table expressions (×1): not an answer: This is an SQL feature, not a database management system.
+- Compass (×1): not an answer: Compass is a MongoDB GUI tool, not a database management system.
+- CompleteDB (×1): not an answer: No known database system by this name.
+- ComposeDB (×1): **to the Inbox** as ComposeDB (heisenbug): ComposeDB is a real decentralized database built on the Ceramic network.
+- ComputeDB (×1): **to the Inbox** as ComputeDB (heisenbug): ComputeDB is a real product name for the SnappyData distributed database.
+- ConceptBase.cc (×1): **to the Inbox** as ConceptBase (heisenbug): ConceptBase is a real deductive object-oriented database system; the .cc is a website suffix.
+- Concourse (×1): **to the Inbox** as Concourse (heisenbug): Concourse is a real document-oriented database by Cinchapi.
+- Condensation (×1): not an answer: No known database system by this name.
+- ConfluxDB (×1): not an answer: No known database system by this name.
+- Consus (×1): not an answer: Not confident this is a named database management system.
+- Contact (×1): not an answer: A generic word, not a database management system.
+- CoreObject (×1): not an answer: Not confident this is a named database management system.
+- CozoDB (×1): **to the Inbox** as CozoDB (heisenbug): CozoDB is a real embeddable Rust database combining relational, graph, and vector features.
+- Crescando (×1): **to the Inbox** as Crescando (heisenbug): Crescando is a real main-memory research storage system from ETH Zurich.
+- CrossDB (×1): not an answer: Not confident this is a named database management system.
+- CrowdDB (×1): **to the Inbox** as CrowdDB (heisenbug): CrowdDB is a real crowdsourcing-enabled database research system from Berkeley.
+- CruzDB (×1): **to the Inbox** as CruzDB (heisenbug): CruzDB is a real research database built over a shared log at UC Santa Cruz.
+- Cubrick (×1): **to the Inbox** as Cubrick (race): Open-source distributed in-memory OLAP DBMS originally developed at Facebook (Meta).
+- CurioDB (×1): **to the Inbox** as CurioDB (heisenbug): Redis-compatible database project with persistent storage.
+- CursusDB (×1): **to the Inbox** as CursusDB (heisenbug): Open-source distributed document database project.
+- D. Richard Hipp (×1): not an answer: A person, the creator of SQLite, not a database management system.
+- DATAllegro (×1): **to the Inbox** as DATAllegro (race): Commercial data warehouse appliance vendor, later acquired by Microsoft.
+- DB-Engines Ranking of Relational DBMS (×1): not an answer: A popularity ranking web page, not a database management system.
+- DB4IoT (×1): not an answer: Not a recognised named database management system.
+- DB5 (×1): not an answer: Not a recognised named database management system.
+- DB9 (×1): not an answer: Not a recognised named database management system.
+- DBIX (×1): not an answer: DBIx::Class is a Perl ORM library, not a database management system.
+- DBMS-20 (×1): **to the Inbox** as DBMS-20 (heisenbug): DEC's database management system for the TOPS-20 operating system.
+- DBMaker (×1): **to the Inbox** as DBMaker (heisenbug): Commercial relational DBMS from Taiwan's Synpower.
+- DBreeze (×1): **to the Inbox** as DBreeze (heisenbug): Embedded .NET NoSQL key-value database on GitHub.
+- DBx1000 (×1): **to the Inbox** as DBx1000 (heisenbug): In-memory OLTP DBMS research testbed from CMU.
+- DDL (×1): not an answer: Data Definition Language, a SQL sublanguage rather than a DBMS.
+- DIRECT (×1): not an answer: Not a recognised named database management system.
+- DMBS comparison by SQL Workbench (×1): not an answer: A comparison web page, not a database management system.
+- DMSII (×1): **to the Inbox** as DMSII (race): Unisys database management system for the MCP operating system.
+- Daffodil DB (×1): **to the Inbox** as Daffodil DB (heisenbug): Open-source embedded SQL database written in Java.
+- DalmatinerDB (×1): **to the Inbox** as DalmatinerDB (heisenbug): Open-source time-series database from Project-FiFo.
+- Dare-DB (×1): not an answer: Not a recognised named database management system.
+- Data domain (×1): not an answer: Dell EMC Data Domain is a deduplication storage appliance, not a DBMS.
+- DataBlitz (×1): **to the Inbox** as DataBlitz (heisenbug): Real-time main-memory DBMS originally developed at Bell Labs.
+- DataFusion (×1): not an answer: Apache DataFusion is an in-process query engine, not a full database management system.
+- DataScript (×1): **to the Inbox** as DataScript (heisenbug): In-memory database library for ClojureScript, modelled on Datomic.
+- DataStax (×1): not an answer: A vendor name; it is a company, not a specific database system.
+- Database Name (×1): not an answer: A generic phrase, not a named database.
+- Datacom (×1): **to the Inbox** as Datacom (heisenbug): Datacom/DB is a real CA Technologies mainframe DBMS.
+- Datahike (×1): **to the Inbox** as Datahike (heisenbug): Datahike is a real open-source Clojure temporal database.
+- Datalevin (×1): **to the Inbox** as Datalevin (heisenbug): Datalevin is a real open-source Clojure database.
+- Datascope (×1): not an answer: Not a known database management system.
+- Dataupia (×1): **to the Inbox** as Dataupia (heisenbug): Dataupia Satori was a real commercial database appliance product.
+- DeepDB (×1): not an answer: Unsure; it is mainly a research system rather than a recognised DBMS.
+- DefraDB (×1): **to the Inbox** as DefraDB (heisenbug): DefraDB is a real open-source decentralized document database.
+- DegDB (×1): not an answer: Not a known database management system.
+- Delta Lake (×1): not an answer: A storage layer and table format rather than a database management system.
+- DensoDB (×1): not an answer: Not a known database management system.
+- DeveelDB (×1): **to the Inbox** as DeveelDB (heisenbug): DeveelDB is a real open-source Java SQL database.
+- DeviceSQL (×1): not an answer: Unsure whether this is a recognised database product.
+- DiceDB (×1): **to the Inbox** as DiceDB (heisenbug): DiceDB is a real open-source Redis-compatible in-memory database.
+- DiggyDB (×1): not an answer: Not a known database management system.
+- DittoBitto (×1): not an answer: A joke, not a database.
+- Djondb (×1): **to the Inbox** as djonDB (heisenbug): djonDB is a real NoSQL document database.
+- Dnaerys (×1): not an answer: A joke on a fictional name, not a database.
+- DocumentDB (×1): the model's name 'Amazon DocumentDB' is already in the bank: Amazon DocumentDB is a real managed document database on AWS.
+- Doxa (×1): not an answer: Not a known database management system.
+- Dqlite (×1): **to the Inbox** as Dqlite (race): Dqlite is a real distributed SQLite-based database from Canonical.
+- Dragonfly (×1): **to the Inbox** as Dragonfly (race): Dragonfly is a real in-memory data store compatible with Redis.
+- Dremio (×1): not an answer: A query engine and lakehouse platform rather than a database management system.
+- DriftDB (×1): **to the Inbox** as DriftDB (heisenbug): DriftDB is a real open-source append-only SQL database written in Rust.
+- Drill (×1): the model's name 'Apache Drill' is **in the Inbox only: still rejected in play**: Apache Drill is a schema-free distributed SQL query engine that works over NoSQL stores and files.
+- DruideDB (×1): not an answer: No known database by this name.
+- DuctileDB (×1): not an answer: No known database by this name.
+- DyBASE (×1): not an answer: No known database by this name.
+- DynomiteDB (×1): not an answer: Netflix's Dynomite is a proxy layer over Redis, not a standalone DBMS, and this spelling is not its name.
+- ENEA AB (×1): not an answer: Enea AB is a software company, not a database; its database product is Polyhedra.
+- EPL (×1): not an answer: Not a database; EPL usually stands for a licence or language.
+- EVCache (×1): not an answer: Netflix's EVCache is a distributed caching layer built on memcached, not a DBMS.
+- EXASOL AG (×1): the model's name 'Exasol' is already in the bank: Exasol is a commercial in-memory analytic relational database made by Exasol AG.
+- Earthstar (×1): **to the Inbox** as Earthstar (race): Earthstar is a local-first, peer-to-peer replicated database project.
+- EaseDB (×1): not an answer: No known database by this name.
+- EasyDB (×1): not an answer: Generic name with no known database product.
+- EchoDB (×1): not an answer: No known database by this name.
+- EcoDB (×1): not an answer: No known database by this name.
+- Edis (×1): not an answer: Not confidently a known database.
+- EffiProz (×1): not an answer: Not confidently a known database.
+- Egres (×1): not an answer: Not confidently a known database.
+- EiB (×1): not an answer: No known database by this name.
+- EinsteinDB (×1): **to the Inbox** as EinsteinDB (race): EinsteinDB is a distributed key-value store built on the TiKV architecture.
+- ElaSQL (×1): not an answer: Not confidently a known database.
+- Elara DB (×1): not an answer: Not confidently a known database.
+- ElephantDB (×1): **to the Inbox** as ElephantDB (race): ElephantDB is a Clojure key-value store for indexes built on Hadoop.
+- Elevator (×1): not an answer: Not a database.
+- EliasDB (×1): **to the Inbox** as EliasDB (race): EliasDB is an open-source graph database written in Go.
+- Embarcadero Technologies (×1): not an answer: Embarcadero is a tools vendor, not a database; its products are database tooling.
+- EmbedDB (×1): **to the Inbox** as EmbedDB (heisenbug): An academic embedded time-series database for flash-based sensor nodes.
+- Encompass (×1): not an answer: Encompass is a commercial mortgage-lending platform, not a database.
+- Endatabas (×1): **to the Inbox** as Endatabas (heisenbug): An open-source document database with a SQL-like query language.
+- Endeca (×1): **to the Inbox** as Endeca (race): Oracle's Endeca Server was a named analytical data store and search engine.
+- Endee (×1): **to the Inbox** as Endee (heisenbug): An open-source vector database.
+- Engram (×1): not an answer: Engram is a memory-tool name, not a known database.
+- Engula (×1): **to the Inbox** as Engula (heisenbug): An open-source Rust cloud-native storage engine and database.
+- EnnoDB (×1): not an answer: No known database by this name.
+- Epsilla (×1): **to the Inbox** as Epsilla (heisenbug): An open-source vector database.
+- EraDB (×1): not an answer: No known database by this name.
+- Espresso (×1): **to the Inbox** as Espresso (race): LinkedIn's distributed document-oriented database.
+- Essentia (×1): not an answer: Essentia is an audio analysis library, not a database.
+- EuclidOLAP (×1): not an answer: No known database by this name.
+- EuclidesDB (×1): not an answer: No known database by this name I can confidently cite.
+- Eva (×1): **to the Inbox** as Eva (heisenbug): EVA is an academic video-analytics database from Georgia Tech.
+- EventQL (×1): **to the Inbox** as EventQL (heisenbug): An open-source SQL database for event data.
+- EventSourcingDB (×1): **to the Inbox** as EventSourcingDB (heisenbug): A purpose-built event-sourcing database from thenativeweb.
+- EvolvSQL (×1): not an answer: No known database by this name.
+- Except (×1): not an answer: Except is a SQL keyword, not a database.
+- Express (×1): not an answer: Express is a web framework, not a database.
+- Expression (×1): not an answer: Expression is a generic term, not a database.
+- ExtendDB (×1): not an answer: No known database by this name.
+- EyeDB (×1): **to the Inbox** as EyeDB (heisenbug): An open-source object database management system.
+- FASTER (×1): **to the Inbox** as FASTER (race): Microsoft's FASTER is a named high-performance key-value store.
+- FBase (×1): **to the Inbox** as FBase (heisenbug): A named distributed NewSQL database.
+- Falcon (×1): not an answer: Falcon was a MySQL storage engine, not a standalone named database management system.
+- Fallen-8 (×1): not an answer: No known database management system by this name.
+- FastDB (×1): **to the Inbox** as FastDB (leak): FastDB is a real in-memory object database library by Konstantin Knizhnik.
+- FastObjects (×1): **to the Inbox** as FastObjects (race): FastObjects is a real commercial object database from Poet Software.
+- FatDB (×1): not an answer: No known database management system by this name.
+- FathomDB (×1): not an answer: No known database management system by this name.
+- FaunaDB (×1): **to the Inbox** as FaunaDB (leak): FaunaDB is a real cloud-native database, now branded Fauna.
+- FeatureForm (×1): not an answer: It is a feature store platform, not a database management system.
+- FerresDB (×1): not an answer: No known database management system by this name.
+- FerretDB (×1): **to the Inbox** as FerretDB (race): FerretDB is a real open-source MongoDB-compatible database proxy backed by PostgreSQL or SQLite.
+- Ferrite (×1): not an answer: Not confidently a known database management system.
+- FileDB (×1): not an answer: Generic term with no clearly identifiable named database system.
+- FileDb (×1): not an answer: Generic term with no clearly identifiable named database system.
+- FileMaker [ 161 ] (×1): the model's name 'FileMaker' is **in the Inbox only: still rejected in play**: FileMaker is a real commercial relational database platform from Claris.
+- FiloDB (×1): **to the Inbox** as FiloDB (heisenbug): FiloDB is a real distributed time-series database built on Apache Cassandra and Spark.
+- FinchDB (×1): not an answer: No known database management system by this name.
+- FineDB (×1): not an answer: No known database management system by this name.
+- Firebase (×1): **to the Inbox** as Firebase (npe): Firebase is a real Google platform with Realtime Database and Firestore.
+- Firebird [ 162 ] (×1): the model's name 'Firebird' is already in the bank: Firebird is a real open-source relational database management system.
+- Fireproof (×1): **to the Inbox** as Fireproof (heisenbug): Fireproof is a real embedded JavaScript document database for web apps.
+- FirstSQL/J (×1): **to the Inbox** as FirstSQL/J (heisenbug): FirstSQL/J is a real object-relational database engine written for Java.
+- Fjall (×1): **to the Inbox** as Fjall (heisenbug): Fjall is a real embedded LSM-tree key-value storage engine written in Rust.
+- FlashDB (×1): **to the Inbox** as FlashDB (heisenbug): FlashDB is a real embedded key-value database for microcontroller flash memory.
+- FlashFiler (×1): **to the Inbox** as FlashFiler (heisenbug): FlashFiler was a real embedded database engine for Delphi applications.
+- FleetDB (×1): **to the Inbox** as FleetDB (heisenbug): FleetDB is a real schema-free database written in Clojure by Mark Feeney.
+- Floating point (×1): not an answer: A number representation, not a database.
+- Floe (×1): not an answer: No database by this name is known to me.
+- Fongo (×1): not an answer: An in-memory MongoDB mock library, not a database management system.
+- ForestDB (×1): **to the Inbox** as ForestDB (race): Couchbase's key-value storage engine, documented on GitHub.
+- FramerD (×1): **to the Inbox** as FramerD (heisenbug): Object-oriented database from the Framer/Textbase project.
+- Freeware (×1): not an answer: A software licensing category, not a database.
+- Frigatebird (×1): not an answer: No database by this name is known to me.
+- FrostDB (×1): **to the Inbox** as FrostDB (heisenbug): Polar Signals' columnar in-memory database written in Go.
+- FuelDB (×1): not an answer: No database by this name is known to me.
+- Full-text (×1): not an answer: A search technique, not a database.
+- Function (×1): not an answer: A programming construct, not a database.
+- FusionDB (×1): not an answer: No database by this name is known to me.
+- GDBM (×1): **to the Inbox** as GDBM (leak): GNU DBM, a widely used key-value database library.
+- GIN (×1): not an answer: A PostgreSQL index type, not a database.
+- GIS Federal (×1): not an answer: A company name, not a database.
+- GNU SQL Server (×1): not an answer: No database by this name is known to me.
+- GOLD STAR (×1): not an answer: Not a database.
+- GOODS (×1): not an answer: Google's dataset discovery system, not a database management system.
+- GPL (×1): not an answer: A software license, not a database.
+- GRACE (×1): not an answer: A hash join algorithm, not a database.
+- GUI (×1): not an answer: A user interface type, not a database.
+- Gadfly (×1): **to the Inbox** as Gadfly (heisenbug): A SQL database engine for Python.
+- Gaffer (×1): **to the Inbox** as Gaffer (race): GCHQ's open-source graph database.
+- Gaia (×1): not an answer: Not confidently identified as a database management system.
+- Gamma (×1): **to the Inbox** as Gamma (heisenbug): A parallel database machine from University of Wisconsin research.
+- Garnet (×1): **to the Inbox** as Garnet (race): Microsoft Research's open-source key-value store and cache server.
+- Gel (×1): **to the Inbox** as Gel (race): Open-source database built on PostgreSQL, formerly known as EdgeDB.
+- Genesis DB (×1): not an answer: Not a recognised named database management system.
+- GenieDB (×1): not an answer: Not a recognised named database management system.
+- GenomicsDB (×1): **to the Inbox** as GenomicsDB (heisenbug): Open-source database for genomic variant data, developed with the Broad Institute and Intel.
+- GenosDB (×1): **to the Inbox** as GenosDB (heisenbug): Open-source JavaScript database project on GitHub.
+- GeoSpock DB (×1): **to the Inbox** as GeoSpock DB (heisenbug): Commercial cloud database for spatio-temporal data from GeoSpock.
+- Geode (×1): the model's name 'Apache Geode' is **in the Inbox only: still rejected in play**: Apache in-memory data grid, formerly known as GemFire.
+- GhostDB (×1): not an answer: Not a recognised named database management system.
+- GiB (×1): not an answer: A gibibyte is a unit of data size, not a database.
+- GiST (×1): not an answer: Generalized Search Tree is an index framework, not a database management system.
+- GigaBASE (×1): **to the Inbox** as GigaBASE (heisenbug): Embedded object-oriented database management system from McObject.
+- GitDB (×1): not an answer: A Python library for git object storage, not a database management system.
+- GitHub (×1): not an answer: A code hosting platform, not a database management system.
+- GlareDB (×1): **to the Inbox** as GlareDB (heisenbug): Open-source SQL database and federated query engine written in Rust.
+- GlobalsDB (×1): **to the Inbox** as GlobalsDB (heisenbug): InterSystems' multi-model database built on the Globals engine.
+- Glowdust (×1): not an answer: Not a recognised named database management system.
+- Gnocchi (×1): **to the Inbox** as Gnocchi (heisenbug): Time-series database service from the OpenStack project.
+- GoatDB (×1): not an answer: Not a recognised named database management system.
+- GoldenDB (×1): **to the Inbox** as GoldenDB (heisenbug): Chinese distributed relational database system.
+- Goldilocks (×1): **to the Inbox** as Goldilocks (heisenbug): Open-source relational database management system from SUNJESOFT in Korea.
+- Google (×1): not an answer: A company, not a database management system.
+- Google F1 (×1): **to the Inbox** as Google F1 (race): Google's distributed relational database, described in a 2012 paper.
+- Google Trends (×1): not an answer: A search-interest analytics tool, not a database management system.
+- GoshawkDB (×1): **to the Inbox** as GoshawkDB (heisenbug): Open-source distributed transactional database project.
+- Grafeo (×1): **to the Inbox** as Grafeo (heisenbug): Embedded graph database project (Rust), though obscure and I'm not fully certain of its details.
+- GraphLite (×1): **to the Inbox** as GraphLite (heisenbug): Small embedded graph database implementing the GQL standard, known mainly to niche developers.
+- GrapheekDB (×1): not an answer: No known database by this name.
+- GrapheneDB (×1): **to the Inbox** as GrapheneDB (race): Hosted Neo4j graph database service, formerly a Heroku add-on; a named database service rather than a standalone DBMS.
+- Graphik (×1): not an answer: No known database by this name.
+- Graviton (×1): not an answer: No known database by this name; Graviton is mainly an AWS processor family.
+- GreatSQL (×1): **to the Inbox** as GreatSQL (race): MySQL-compatible database fork maintained by the GreatSQL community, rare among general players.
+- Groonga (×1): **to the Inbox** as Groonga (race): Open-source columnar database and full-text search engine, known mainly to specialists.
+- H-Store (×1): **to the Inbox** as H-Store (heisenbug): Academic in-memory OLTP database research system, the precursor of VoltDB.
+- HAWQ (×1): **to the Inbox** as HAWQ (race): Apache HAWQ, an MPP SQL engine on Hadoop, fairly niche.
+- HCL Technologies (×1): not an answer: An IT services company, not a database.
+- HPE NonStop SQL (×1): **to the Inbox** as HPE NonStop SQL (race): Relational database for HPE NonStop fault-tolerant systems, known mainly in enterprise circles.
+- HSQLDB [ 163 ] (×1): the model's name 'HSQLDB' is already in the bank: Java relational database; the bracketed citation marker is not part of the name.
+- HStreamDB (×1): **to the Inbox** as HStreamDB (heisenbug): Open-source streaming database from EMQ, very niche.
+- HTTP (×1): not an answer: A network protocol, not a database.
+- Hadapt (×1): **to the Inbox** as Hadapt (heisenbug): Former SQL-on-Hadoop analytical database company and product, later acquired by Teradata.
+- Hadoop (×1): not an answer: A distributed storage and processing framework, not a database management system.
+- HailDB (×1): **to the Inbox** as HailDB (heisenbug): Embedded database library derived from InnoDB, very obscure.
+- Haixun (×1): not an answer: A person's name associated with research, not a database.
+- HaloDB (×1): **to the Inbox** as HaloDB (heisenbug): Embedded Java key-value store from Yahoo Japan, very niche.
+- HaloDB Revive (×1): not an answer: No known database by this name.
+- HampusDB (×1): not an answer: No known database by this name.
+- HanoiDB (×1): **to the Inbox** as HanoiDB (heisenbug): Erlang LSM-tree storage engine, very niche.
+- HarperDB (×1): **to the Inbox** as HarperDB (race): Distributed database platform from Harper Systems, known mainly to developers.
+- Hash (×1): not an answer: A data structure or function term, not a database.
+- HaystackDB (×1): not an answer: Unsure it is an established, named database system.
+- HeavyDB (×1): **to the Inbox** as HeavyDB (race): GPU-accelerated analytics DBMS, formerly OmniSci, renamed HeavyDB.
+- Hekaton (×1): not an answer: Codename for SQL Server's in-memory OLTP engine, a component rather than a standalone DBMS.
+- HelinDB (×1): not an answer: No known database by this name.
+- HelixDB (×1): **to the Inbox** as HelixDB (heisenbug): Open-source graph-vector database written in Rust.
+- HerdDB (×1): **to the Inbox** as HerdDB (heisenbug): Apache HerdDB, a distributed Java database.
+- Hewlett Packard Enterprise (×1): not an answer: A company, not a database.
+- HexaDB (×1): not an answer: Unsure it is an established, named database system.
+- HexxlaDB (×1): not an answer: No known database by this name.
+- HiRDB (×1): **to the Inbox** as HiRDB (heisenbug): Hitachi's relational database management system.
+- HighContext (×1): not an answer: No known database by this name.
+- Histore (×1): not an answer: No known database by this name.
+- Hive (×1): the model's name 'Apache Hive' is **in the Inbox only: still rejected in play**: Data warehouse system providing SQL-style querying over Hadoop data.
+- HollowDB (×1): not an answer: Unsure it is a named database; Netflix Hollow is a dataset distribution library.
+- HoraeDB (×1): **to the Inbox** as HoraeDB (heisenbug): Cloud-native time-series database, also known as Apache HoraeDB.
+- HorizonDB (×1): not an answer: Unsure it is an established, named database system.
+- HugeGraph (×1): **to the Inbox** as HugeGraph (heisenbug): Apache HugeGraph, a distributed graph database.
+- Husky (×1): not an answer: No known database by this name.
+- HyPer (×1): **to the Inbox** as HyPer (heisenbug): Research in-memory hybrid OLTP/OLAP DBMS from TU Munich, later acquired by Tableau.
+- HydrAIDE (×1): not an answer: Unsure it is an established, named database system.
+- Hydra (×1): not an answer: Too generic; no clear database by this name.
+- HydraDB (×1): not an answer: Unsure it is an established, named database system.
+- HyperDB (×1): not an answer: A WordPress database abstraction drop-in, not a DBMS.
+- HyperDex (×1): **to the Inbox** as HyperDex (heisenbug): Distributed key-value store from Cornell University.
+- HyperbyteDB (×1): not an answer: No known database by this name.
+- Hyrise (×1): **to the Inbox** as Hyrise (race): Real in-memory research DBMS from HPI, known mainly in academic circles.
+- IQ (×1): not an answer: Not a database; an abbreviation for intelligence quotient.
+- IQrypt (×1): not an answer: Not a recognised database; unsure it exists.
+- IRIS (×1): the model's name 'InterSystems IRIS' is **in the Inbox only: still rejected in play**: Commercial multi-model DBMS from InterSystems, fairly well known.
+- ISO/IEC 9075-9 (×1): not an answer: A SQL standard part (SQL/MED), not a named database system.
+- IceFireDB (×1): not an answer: Unsure it is a recognised database system.
+- Icecoal (×1): not an answer: Not a known database; appears to be a misspelling of nothing.
+- Illustra (×1): **to the Inbox** as Illustra (heisenbug): Commercial Postgres-based object-relational DBMS from the 1990s, acquired by Informix.
+- ImmortalDB (×1): **to the Inbox** as ImmortalDB (heisenbug): Microsoft research project adding transaction-time versioning to SQL Server.
+- Immutable (×1): not an answer: An adjective or a library name, not a named database system.
+- Impala (×1): the model's name 'Apache Impala' is **in the Inbox only: still rejected in play**: Open-source massively parallel SQL query engine on Hadoop, fairly well known.
+- InMemory.Net (×1): not an answer: Not a recognised database system.
+- Indeed (×1): not an answer: An English word and a job site, not a database.
+- IndraDB (×1): **to the Inbox** as IndraDB (heisenbug): Open-source graph database written in Rust.
+- InfiniSQL (×1): **to the Inbox** as InfiniSQL (heisenbug): Open-source NewSQL distributed relational database project.
+- Infinity (×1): **to the Inbox** as Infinity (heisenbug): Open-source AI-oriented database from Infiniflow, used for retrieval workloads.
+- Infino (×1): **to the Inbox** as Infino (heisenbug): Open-source observability data store for logs and metrics.
+- InfoFrame (×1): not an answer: Not a recognised database system.
+- InfoGrid (×1): **to the Inbox** as InfoGrid (heisenbug): Early Java graph/net-based data store from the infogrid project.
+- Informix Dynamic Server [ 164 ] (×1): the model's name 'Informix Dynamic Server' is already in the bank: IBM's commercial relational DBMS, long established and fairly well known.
+- Ingres [ 165 ] (×1): the model's name 'Ingres' is already in the bank: Pioneering relational DBMS from Berkeley, widely cited in database history.
+- Inner joins (×1): not an answer: A SQL query operation, not a database system.
+- InnoDB (×1): **to the Inbox** as InnoDB (leak): Default transactional storage engine for MySQL and MariaDB.
+- Instant (×1): not an answer: An English word, not a database system.
+- InstantDB (×1): **to the Inbox** as InstantDB (race): Open-source client-side reactive database for web apps, relatively new.
+- Integer (×1): not an answer: A data type, not a database management system.
+- InterSystems IRIS Data Platform (×1): the model's name 'InterSystems IRIS' is **in the Inbox only: still rejected in play**: InterSystems IRIS is a commercial multi-model DBMS, though it is not widely known.
+- Intersect (×1): not an answer: I cannot identify a database by this name.
+- IonDB (×1): **to the Inbox** as IonDB (heisenbug): IonDB is an open-source embedded key-value database library for microcontrollers.
+- Irmin (×1): **to the Inbox** as Irmin (heisenbug): Irmin is an OCaml library implementing a Git-like versioned key-value store.
+- IssunDB (×1): not an answer: I cannot identify a database by this name.
+- JSDB (×1): not an answer: I cannot identify a database by this name.
+- JSON (×1): not an answer: JSON is a data interchange format, not a database management system.
+- JSONBin.io (×1): not an answer: A hosted JSON storage bin, not a named database management system.
+- JSqlDb (×1): not an answer: I cannot identify a database by this name.
+- JabrDB (×1): not an answer: I cannot identify a database by this name.
+- Jackrabbit (×1): not an answer: Apache Jackrabbit is a content repository, not usually classed as a database management system.
+- JameSQL (×1): not an answer: I cannot identify a database by this name.
+- Jazz (×1): not an answer: Unsure whether this is a database management system.
+- Jena (×1): the model's name 'Apache Jena' is **in the Inbox only: still rejected in play**: Apache Jena includes TDB, a named RDF triple-store database.
+- JinDB (×1): not an answer: I cannot identify a database by this name.
+- Joedb (×1): not an answer: I cannot confidently identify a database by this name.
+- JoinBase (×1): not an answer: I cannot identify a database by this name.
+- JuliaDB (×1): **to the Inbox** as JuliaDB (heisenbug): JuliaDB.jl is a Julia package for persistent, distributed tabular data, though it is borderline as a DBMS.
+- JunoDB (×1): not an answer: I cannot identify a database by this name.
+- Just Logic/SQL (×1): not an answer: I cannot identify a database by this name.
+- JustOneDB (×1): not an answer: Unsure whether this is a real database management system.
+- JustinDB (×1): not an answer: I cannot identify a database by this name.
+- KVDB (×1): **to the Inbox** as KVdb (heisenbug): KVdb (kvdb.io) is a named hosted key-value database service.
+- KVdb (×1): already added to the Inbox earlier in this run: KVdb (kvdb.io) is a named hosted key-value database service.
+- KahaDB (×1): **to the Inbox** as KahaDB (race): Apache ActiveMQ's embedded persistence store, a named database engine, though not a general-purpose DBMS.
+- Kai (×1): not an answer: No known named database management system by this name.
+- KantoDB (×1): not an answer: No known named database management system by this name.
+- Kappa (×1): not an answer: No known named database management system by this name.
+- KarelDB (×1): not an answer: No known named database management system by this name.
+- KekeDB (×1): not an answer: No known named database management system by this name.
+- KektorDB (×1): **to the Inbox** as KektorDB (race): An open-source in-memory vector and graph database written in Go.
+- KenobiDB (×1): not an answer: No known named database management system by this name; it reads as a Star Wars joke.
+- Kerf (×1): not an answer: Known as a CAD and array-language product, not a recognized database management system.
+- KeyVal (×1): not an answer: A generic term for key-value storage, not a specific named database.
+- KingDB (×1): not an answer: Not confident it is a recognized named database, so treated as unsure.
+- Kinto (×1): **to the Inbox** as Kinto (race): Mozilla's open-source JSON storage and sync service with a named project and documentation.
+- KirbyBase (×1): **to the Inbox** as KirbyBase (race): A pure-Ruby flat-file database library with a documented, named project.
+- KitaroDB (×1): not an answer: Not confident it is a recognized named database, so treated as unsure.
+- KiviDB (×1): not an answer: No known named database management system by this name.
+- Kognitio (×1): **to the Inbox** as Kognitio (race): A commercial analytical SQL database platform (Kognitio WX2).
+- Krati (×1): **to the Inbox** as Krati (race): LinkedIn's open-source persistent Java key-value store.
+- Kronicler (×1): not an answer: No known named database management system by this name.
+- Kronotop (×1): **to the Inbox** as Kronotop (race): An open-source distributed document database built on FoundationDB.
+- Kubl (×1): not an answer: Not confident it is a recognized named database, so treated as unsure.
+- Kudu (×1): **to the Inbox** as Apache Kudu (leak): A widely known open-source columnar storage engine in the Hadoop ecosystem.
+- Kunlun (×1): not an answer: Not confident it is a recognized named database, so treated as unsure.
+- Kvrocks (×1): **to the Inbox** as Kvrocks (race): Apache Kvrocks, a Redis-compatible key-value store built on RocksDB.
+- Kyoto Cabinet (×1): **to the Inbox** as Kyoto Cabinet (leak): A well-known embedded key-value database library by Mikio Hirabayashi.
+- Kyuubi (×1): not an answer: Apache Kyuubi is a SQL gateway, not a database management system.
+- LEAP (×1): not an answer: No database by this name is known.
+- LGPL (×1): not an answer: A software license, not a database.
+- LINCKS (×1): not an answer: No database by this name is known.
+- LadybugDB (×1): **to the Inbox** as LadybugDB (heisenbug): Embedded graph database, a community fork of Kuzu, though I am not fully certain of it.
+- LanceDB (×1): **to the Inbox** as LanceDB (race): Open-source vector and multimodal database built on the Lance format.
+- Lazer (×1): not an answer: No database by this name is known.
+- LazyDB (×1): not an answer: No database by this name is known.
+- Lealone (×1): **to the Inbox** as Lealone (heisenbug): Open-source distributed SQL database from China.
+- LeanStore (×1): **to the Inbox** as LeanStore (heisenbug): Research storage engine and system from TU Munich with published papers.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text, not a database.
+- LesbianDB (×1): not an answer: A joke, not a real database.
+- LightCloud (×1): **to the Inbox** as LightCloud (heisenbug): Distributed key-value store built by Plurk on top of Tokyo Tyrant.
+- LightDB (×1): not an answer: Unsure whether this is a recognised named database.
+- LinDB (×1): **to the Inbox** as LinDB (heisenbug): Open-source time-series database from eleme (Ele.me).
+- LineairDB (×1): **to the Inbox** as LineairDB (heisenbug): Research in-memory transactional database with a public repository.
+- LingoDB (×1): **to the Inbox** as LingoDB (heisenbug): Research database system and query compiler from TU Munich.
+- LinkedIn (×1): not an answer: A company and social network, not a database.
+- LintDB (×1): not an answer: No database by this name is known.
+- Linter SQL RDBMS 10 (×1): not an answer: Unsure whether this is a recognised product name.
+- Linux (×1): not an answer: An operating system kernel, not a database.
+- Linux on IBM Z (×1): not an answer: A Linux platform on IBM mainframes, not a database.
+- List of NoSQL software and tools (×1): not an answer: A Wikipedia article title, not a database.
+- List of relational database management systems (×1): not an answer: A Wikipedia article title, not a database.
+- LittleD (×1): not an answer: No database by this name is known.
+- LlamaDB (×1): not an answer: No database by this name is known.
+- LocalSQL (×1): not an answer: No well-known named database by this name.
+- LocustDB (×1): **to the Inbox** as LocustDB (race): Real open-source columnar analytics database written in Rust.
+- LogicBlox (×1): **to the Inbox** as LogicBlox (race): Real commercial Datalog-based database platform.
+- LogosDB (×1): not an answer: No known named database by this name.
+- LokiVector (×1): not an answer: No known named database by this name.
+- LonaDB (×1): not an answer: No known named database by this name.
+- LotusDB (×1): not an answer: Unsure whether this is a recognised named database.
+- LowDB (×1): **to the Inbox** as lowdb (leak): Real small JSON-file database for Node.js, known to JavaScript developers.
+- Lucene (×1): not an answer: Apache Lucene is a search library, not a database management system.
+- LungoDB (×1): **to the Inbox** as Lungo (heisenbug): Real embedded MongoDB-compatible database for Node.js (Lungo.js).
+- MDBM (×1): **to the Inbox** as MDBM (heisenbug): Real memory-mapped key-value database library from Yahoo.
+- MDBMS (×1): not an answer: Generic abbreviation, not a specific named database.
+- MLDB (×1): **to the Inbox** as MLDB (heisenbug): Real machine-learning database from Datacratic.
+- MMAP (×1): not an answer: mmap is a memory-mapping system call, not a database.
+- MMKV (×1): **to the Inbox** as MMKV (heisenbug): Real mmap-based key-value store from Tencent.
+- MPL (×1): not an answer: Not a database; a programming language or licence abbreviation.
+- MUFFIN (×1): not an answer: No known named database by this name.
+- Machbase (×1): **to the Inbox** as Machbase (heisenbug): Real time-series database management system from Korea.
+- Magma (×1): not an answer: Unsure whether this is a recognised named database.
+- MammothDB (×1): not an answer: Unsure whether this is a recognised named database.
+- MangoDB (×1): the model's name 'FerretDB' is **in the Inbox only: still rejected in play**: MangoDB was the former name of FerretDB, a real MongoDB-compatible database.
+- Manhattan (×1): **to the Inbox** as Manhattan (race): Real distributed key-value store used internally at Twitter.
+- MapR-DB (×1): **to the Inbox** as MapR-DB (race): Real HBase-compatible NoSQL database from MapR.
+- MarcelloDB (×1): not an answer: Unsure whether this is a recognised named database.
+- MariaDB Community (×1): the model's name 'MariaDB' is already in the bank: Real open-source relational database, a fork of MySQL.
+- MariaDB Corporation (×1): not an answer: This is the company behind MariaDB, not a database system.
+- MariaDB [ 166 ] (×1): the model's name 'MariaDB' is already in the bank: A widely used open-source relational DBMS and MySQL fork; the bracketed citation is noise.
+- Mariposa (×1): **to the Inbox** as Mariposa (race): A 1990s Berkeley distributed DBMS research project by Stonebraker and colleagues.
+- Materialize (×1): **to the Inbox** as Materialize (leak): A streaming SQL database built on incremental view maintenance.
+- Materialized view (×1): not an answer: This is a database concept, not a named database system.
+- Matisse (×1): **to the Inbox** as Matisse (heisenbug): An object database management system from Matisse Software in the 1990s and 2000s.
+- Mckoi SQL Database (×1): **to the Inbox** as McKoi SQL Database (heisenbug): An embedded Java SQL database engine.
+- MemCP (×1): not an answer: Unsure whether this is a recognized named database system.
+- Memstate (×1): **to the Inbox** as Memstate (heisenbug): An in-memory event-sourced data store for .NET.
+- Mentat (×1): **to the Inbox** as Mentat (heisenbug): Mozilla's embedded Datalog-based knowledge store project for Firefox.
+- MenteDB (×1): not an answer: Unsure whether this is a recognized named database system.
+- Merge joins (×1): not an answer: This is a join algorithm, not a database system.
+- MetalBase (×1): not an answer: Unsure whether this is a recognized named database system.
+- Microsoft (×1): not an answer: This is a company, not a database system.
+- Microsoft Access Access Database Engine (×1): the model's name 'Microsoft Access' is already in the bank: Microsoft's widely known desktop DBMS, built on the Access Database Engine.
+- Microsoft Azure Cosmos DB (×1): the model's name 'Azure Cosmos DB' is already in the bank: Microsoft's globally distributed multi-model cloud database service.
+- Microsoft Azure SQL Database (×1): the model's name 'Azure SQL Database' is already in the bank: Microsoft's managed cloud relational database service built on SQL Server.
+- Microsoft SQL Server Compact (×1): the model's name 'SQL Server Compact' is already in the bank: Microsoft's embedded edition of SQL Server, now deprecated.
+- Microsoft SQL Server [ 167 ] (×1): the model's name 'Microsoft SQL Server' is already in the bank: Microsoft's major relational DBMS; the bracketed citation is noise.
+- MillenniumDB (×1): **to the Inbox** as MillenniumDB (race): An open-source graph database developed at the Universidad de Chile.
+- Mimir (×1): not an answer: Grafana's Prometheus long-term metrics storage backend, not a general database system.
+- Mobile (×1): not an answer: This is not a database system.
+- MobyDB (×1): not an answer: Unsure whether this is a recognized named database system.
+- Mondrian (×1): not an answer: An OLAP server component rather than a general database management system.
+- MongoDB Atlas (×1): **to the Inbox** as MongoDB Atlas (leak): MongoDB's managed cloud database service.
+- Mongrel (×1): not an answer: Mongrel is a Ruby web server, not a database.
+- MonographDB (×1): not an answer: I can't identify a real database by this name.
+- Monotone (×1): not an answer: Monotone is a version control system, not a database.
+- MorphOS (×1): not an answer: MorphOS is an operating system.
+- MotherDuck (×1): **to the Inbox** as MotherDuck (race): MotherDuck is a cloud service built on the DuckDB database engine.
+- Multigres (×1): **to the Inbox** as Multigres (heisenbug): Multigres is a Vitess-inspired scaling and sharding system for PostgreSQL.
+- Multiversion concurrency control (×1): not an answer: MVCC is a concurrency technique, not a named database.
+- MuopDB (×1): not an answer: I can't identify a real database by this name.
+- Mussel (×1): not an answer: I can't identify a real database by this name.
+- MyISAM (×1): not an answer: MyISAM is a storage engine for MySQL, not a standalone database system.
+- MySQL Workbench (×1): not an answer: MySQL Workbench is a GUI tool for working with databases, not a database.
+- MySQL [ 159 ] (×1): not an answer: This looks like a joke or a MySQL prompt, not a database name.
+- MyScaleDB (×1): **to the Inbox** as MyScaleDB (heisenbug): MyScaleDB is a vector database built on ClickHouse.
+- NDB Cluster (×1): **to the Inbox** as NDB Cluster (race): MySQL NDB Cluster is a named distributed database product.
+- NDatabase (×1): not an answer: I can't confidently identify a real database by this name.
+- NEO (×1): **to the Inbox** as NEO (heisenbug): NEO is a distributed object storage database from Nexedi, designed for ZODB.
+- NamiDB (×1): not an answer: I can't identify a real database by this name.
+- Nanolat (×1): not an answer: I can't identify a real database by this name.
+- Napa (×1): **to the Inbox** as Napa (heisenbug): Napa is Google's planet-scale data management system for views and ingestion.
+- NarayanaDB (×1): not an answer: I can't identify a real database by this name; Narayana is a transaction manager.
+- NavDB (×1): not an answer: I can't identify a real database by this name.
+- NeDB (×1): **to the Inbox** as NeDB (race): NeDB is an embedded JavaScript database for Node.js.
+- NeoDatis ODB (×1): **to the Inbox** as NeoDatis ODB (heisenbug): NeoDatis ODB is a Java object database.
+- Neon (×1): **to the Inbox** as Neon (leak): Neon is a serverless PostgreSQL database service.
+- Neoview (×1): **to the Inbox** as Neoview (heisenbug): HP Neoview was a commercial data warehouse database product.
+- Neptune (×1): the model's name 'Amazon Neptune' is already in the bank: Amazon's managed graph database service, widely known.
+- Netlify Database (×1): **to the Inbox** as Netlify Database (race): Netlify's managed Postgres offering, launched in 2025.
+- Neug (×1): not an answer: Not confidently identified as a named database system.
+- NeuroDB (×1): not an answer: Not confidently identified as a named database system.
+- Newts (×1): not an answer: Not a database system.
+- Nexir (×1): not an answer: Not confidently identified as a named database system.
+- Nile (×1): **to the Inbox** as Nile (race): Multi-tenant serverless Postgres database service.
+- Ninja Database (×1): not an answer: Not a recognized named database system.
+- Nitrite (×1): **to the Inbox** as Nitrite (heisenbug): Embedded NoSQL document database for Java.
+- NoKV (×1): **to the Inbox** as NoKV (heisenbug): Open-source Go key-value storage engine on GitHub.
+- NoSQL Object Database (×1): not an answer: A generic category description, not a named system.
+- NodeDB (×1): not an answer: Not confidently identified as a named database system.
+- NoisePage (×1): **to the Inbox** as NoisePage (heisenbug): Carnegie Mellon's self-driving research DBMS, formerly PennDB-style project.
+- Noms (×1): **to the Inbox** as Noms (heisenbug): Versioned, content-addressed database from Attic Labs.
+- NornicDB (×1): not an answer: Not confidently identified as a named database system.
+- Note (×1): not an answer: Not a database system.
+- NuDB (×1): **to the Inbox** as NuDB (heisenbug): C++ append-only key-value database by Vinnie Falco.
+- NucliaDB (×1): **to the Inbox** as NucliaDB (race): Open-source vector and knowledge database from Nuclia.
+- Numstore (×1): not an answer: Not confidently identified as a named database system.
+- NunDB (×1): not an answer: Not confidently identified as a named database system.
+- NutsDB (×1): **to the Inbox** as NutsDB (heisenbug): Embedded key-value database written in Go.
+- O2 (×1): not an answer: Not a database system.
+- OasysDB (×1): not an answer: Not confidently identified as a named database system.
+- Object database (×1): not an answer: A generic category, not a named system.
+- ObsessionDB (×1): not an answer: Not a recognized named database system.
+- OceanBase [ 18 ] (×1): the model's name 'OceanBase' is already in the bank: Alibaba's distributed relational database management system, documented on its official site and Wikipedia.
+- Ocelot (×1): not an answer: No DBMS of this name is known to me.
+- Ochi (×1): not an answer: No DBMS of this name is known to me.
+- OctaneDB (×1): not an answer: No DBMS of this name is known to me.
+- OctoSQL (×1): not an answer: A SQL query tool across data sources, not a database management system.
+- OctopusDB (×1): not an answer: An academic architecture concept, not a named DBMS product.
+- Official website (×1): not an answer: Not a database name.
+- OlegDB (×1): not an answer: Unsure whether this is a real, named database project.
+- OliverDB (×1): not an answer: No DBMS of this name is known to me.
+- Omnigraph (×1): not an answer: Unsure whether this is a real, named database system.
+- OnceDB (×1): not an answer: No DBMS of this name is known to me.
+- OneDB (×1): not an answer: Unsure whether this is a real, named database system.
+- OpenBase SQL (×1): **to the Inbox** as OpenBase SQL (leak): A real commercial relational DBMS from OpenBase International.
+- OpenLink Virtuoso Universal Server (×1): the model's name 'OpenLink Virtuoso' is already in the bank: A real multi-model universal server with a database engine, documented by OpenLink Software.
+- OpenLink Virtuoso [ 169 ] (×1): the model's name 'OpenLink Virtuoso' is already in the bank: A real multi-model universal server with a database engine, documented by OpenLink Software.
+- OpenOffice.org Base HSQLDB (×1): the model's name 'HSQLDB' is already in the bank: The HSQLDB Java relational database is the engine behind OpenOffice.org Base.
+- OpenViking (×1): not an answer: Unsure whether this is a real, named database system.
+- Opteryx (×1): not an answer: A SQL query engine for data lakes, not a database management system.
+- Optimistic locking (×1): not an answer: A concurrency control technique, not a database.
+- Oracle Corporation (×1): not an answer: A company, not a database.
+- Oracle NoSQL (×1): the model's name 'Oracle NoSQL Database' is already in the bank: Oracle's distributed key-value NoSQL database, documented by Oracle.
+- Oracle RAC (×1): not an answer: Real Application Clusters is a clustering option for Oracle Database, not a separate DBMS.
+- Oracle [ 170 ] (×1): the model's name 'Oracle Database' is already in the bank: Oracle's relational database management system, the most widely known commercial DBMS.
+- OrbitDB (×1): **to the Inbox** as OrbitDB (leak): A real peer-to-peer database built on IPFS, documented on its GitHub project.
+- OrioleDB (×1): **to the Inbox** as OrioleDB (heisenbug): A real PostgreSQL storage engine project, documented on its GitHub page.
+- Outer joins (×1): not an answer: An SQL query operation, not a database management system.
+- Ovrimos (×1): **to the Inbox** as Ovrimos (heisenbug): Ovrimos SQL Server is a real, named relational DBMS from Ovrimos Ltd.
+- Oxia (×1): **to the Inbox** as Oxia (heisenbug): Oxia is a real, scalable key-value metadata store from StreamNative, documented in its project repo.
+- OxidSQL (×1): not an answer: No known database by this name.
+- Oxigraph (×1): **to the Inbox** as Oxigraph (heisenbug): Oxigraph is a real Rust-based RDF/SPARQL graph database.
+- Oxla (×1): **to the Inbox** as Oxla (heisenbug): Oxla is a real PostgreSQL-compatible analytical (OLAP) database.
+- P*TIME (×1): **to the Inbox** as P*TIME (race): P*TIME is a real in-memory relational DBMS from Ptime.
+- PL/SQL (×1): not an answer: Oracle's procedural extension language, not a database management system.
+- PNUTS (×1): **to the Inbox** as PNUTS (race): PNUTS is Yahoo!'s real distributed hosted database, described in a 2008 VLDB paper.
+- PRISMA (×1): **to the Inbox** as PRISMA/DB (heisenbug): PRISMA/DB was a real parallel relational DBMS research project at the University of Amsterdam.
+- Pail (×1): not an answer: A Hadoop data-storage library, not a database management system.
+- PalDB (×1): **to the Inbox** as PalDB (heisenbug): PalDB is a real embedded, write-once key-value store library for Java.
+- PancakeDB (×1): not an answer: No known database by this name.
+- Paper (×1): not an answer: Not a database management system; it is a Minecraft server.
+- ParAccel (×1): **to the Inbox** as ParAccel (race): ParAccel was a real parallel analytic DBMS and the basis for Amazon Redshift.
+- ParStream (×1): **to the Inbox** as ParStream (heisenbug): ParStream was a real parallel column-store analytics database, later acquired by Cisco.
+- ParadeDB (×1): **to the Inbox** as ParadeDB (heisenbug): ParadeDB is a real PostgreSQL-based search and analytics database.
+- Paradise (×1): not an answer: No confident match to a named database management system.
+- Partial (×1): not an answer: A generic word, not a database management system.
+- PearlDB (×1): not an answer: No known database by this name.
+- Pebble (×1): **to the Inbox** as Pebble (heisenbug): Pebble is a real embedded key-value store used by CockroachDB.
+- Percona (×1): the model's name 'Percona Server' is already in the bank: Percona Server is a real MySQL-compatible DBMS fork from Percona, and players typing the name likely mean it.
+- Pervasive PSQL (×1): **to the Inbox** as Pervasive PSQL (heisenbug): Pervasive PSQL is a real embedded relational DBMS from Pervasive Software, now Actian Zen.
+- Peterlee Relational Test Vehicle (×1): **to the Inbox** as Peterlee Relational Test Vehicle (heisenbug): The Peterlee Relational Test Vehicle was a real early IBM relational DBMS research prototype.
+- PhotonDB (×1): not an answer: No confident match to a named database management system.
+- PicoDB (×1): not an answer: Not a database I can confirm exists.
+- Picodata (×1): **to the Inbox** as Picodata (race): Open-source distributed SQL DBMS written in Rust.
+- Pika (×1): **to the Inbox** as Pika (race): Redis-compatible persistent storage DB from Qihoo 360.
+- Pilosa (×1): **to the Inbox** as Pilosa (heisenbug): Open-source distributed bitmap index database, later renamed FeatureBase.
+- Pincaster (×1): not an answer: Not a database I can confirm exists.
+- PinusDB (×1): not an answer: Not a database I can confirm exists.
+- Pixeltable (×1): not an answer: Unsure whether it is a DBMS rather than an AI data library.
+- PocketBase (×1): **to the Inbox** as PocketBase (leak): Open-source backend with an embedded SQLite database.
+- Pogocache (×1): not an answer: A caching server, not a database management system.
+- Pogreb (×1): **to the Inbox** as Pogreb (heisenbug): Embedded key-value store written in Go.
+- PolarDB (×1): **to the Inbox** as PolarDB (leak): Alibaba Cloud's relational database service, MySQL- and PostgreSQL-compatible.
+- Polars (×1): not an answer: A DataFrame library, not a database.
+- PoloDB (×1): **to the Inbox** as PoloDB (heisenbug): Embedded MongoDB-like document database written in Rust.
+- PolyDB (×1): not an answer: Not a database I can confirm exists.
+- Polybase (×1): not an answer: A SQL Server query feature, not a standalone database.
+- Polyhedra [ 172 ] (×1): the model's name 'Polyhedra' is already in the bank: Commercial real-time in-memory database, Polyhedra IMDB.
+- Polypheny (×1): **to the Inbox** as Polypheny (heisenbug): Open-source polystore DBMS spanning multiple data models.
+- PosDB (×1): not an answer: Unsure it is a known named database.
+- PostgreSQL [ 173 ] (×1): the model's name 'PostgreSQL' is already in the bank: Open-source relational DBMS; bracketed number is noise.
+- PostgreSQL [ 80 ] (×1): the model's name 'PostgreSQL' is already in the bank: Open-source relational DBMS; bracketed number is noise.
+- Postgres License (×1): not an answer: A software license, not a database.
+- PranaDB (×1): **to the Inbox** as PranaDB (heisenbug): Open-source streaming SQL database from Square.
+- Predator (×1): not an answer: Not a database; a generic or unrelated term.
+- PrestoDB (×1): not an answer: A distributed SQL query engine, not a database management system.
+- PrimeBase (×1): not an answer: Unsure it is a known named database.
+- Prisma (×1): not an answer: Prisma is an ORM and database toolkit, not a database management system.
+- Procedure (×1): not an answer: A generic term for stored code, not a named database system.
+- ProfaneDB (×1): not an answer: Appears to be a joke name, not a real database.
+- Progress Software Corporation (×1): not an answer: This is a company name; its database product is OpenEdge, not the company itself.
+- Proteus (×1): not an answer: No database management system by this name that I can confirm.
+- Proton (×1): not an answer: No database management system by this name that I can confirm.
+- ProtonBase (×1): not an answer: I cannot confirm a database management system by this name.
+- ProvenDB (×1): **to the Inbox** as ProvenDB (heisenbug): A commercial MongoDB-based database with blockchain-style verifiable history.
+- Public domain (×1): not an answer: A licensing term, not a database.
+- PuffinDB (×1): not an answer: No database management system by this name that I can confirm.
+- PumpkinDB (×1): **to the Inbox** as PumpkinDB (heisenbug): A small embeddable event-sourced database project on GitHub.
+- PupDB (×1): **to the Inbox** as PupDB (heisenbug): A small Python key-value/document database on PyPI.
+- PysonDB (×1): **to the Inbox** as PysonDB (heisenbug): A lightweight JSON-file database for Python on PyPI.
+- QLDB (×1): **to the Inbox** as QLDB (race): Amazon Quantum Ledger Database, a managed ledger database service.
+- QUEL (×1): not an answer: A query language used by Ingres, not a database system.
+- Qizx (×1): **to the Inbox** as Qizx (heisenbug): An XML/XQuery database product from Axyana.
+- Qserv (×1): **to the Inbox** as Qserv (heisenbug): A distributed database built for LSST astronomy data.
+- Quadcap Embeddable Database (×1): not an answer: I cannot confirm a database by this name.
+- Quadrable (×1): not an answer: Not confident it is a named database management system.
+- Quickbase (×1): **to the Inbox** as Quickbase (race): A commercial cloud database-building platform from Quick Base Inc.
+- Quickstep (×1): **to the Inbox** as Quickstep (heisenbug): A research in-memory database system from the University of Wisconsin.
+- Quickwit (×1): not an answer: A log and search engine, not a database management system.
+- QuineDB (×1): not an answer: No database management system by this name that I can confirm.
+- Quokka (×1): not an answer: No database management system by this name that I can confirm.
+- R+ tree (×1): not an answer: A spatial index data structure, not a database system.
+- R- (×1): not an answer: Not a database; a letter, and not a known DBMS.
+- RBAC (×1): not an answer: Role-based access control, a security model rather than a database.
+- RDBMS (×1): not an answer: A generic category, not a named database system.
+- ROMA (×1): not an answer: No known database by this name.
+- RadonDB (×1): **to the Inbox** as RadonDB (race): Open-source distributed MySQL-compatible database from QingCloud.
+- RageDB (×1): not an answer: No known database by this name.
+- RaimaDB (×1): **to the Inbox** as RaimaDB (race): Commercial embedded database management system from Raima.
+- RainStor (×1): **to the Inbox** as RainStor (heisenbug): Commercial big-data retention database product, later Teradata-associated.
+- RamSQL (×1): **to the Inbox** as RamSQL (heisenbug): Open-source in-memory SQL engine written in Go, used for testing.
+- Raphtory (×1): not an answer: Temporal graph analytics framework, not clearly a database management system.
+- RapidsDB (×1): not an answer: No known database by this name.
+- Rapto (×1): not an answer: No known database by this name.
+- RawTree (×1): not an answer: No known database by this name.
+- Rdb/VMS (×1): **to the Inbox** as Rdb/VMS (race): Relational database for OpenVMS, originally from Digital Equipment Corporation.
+- ReadySet (×1): **to the Inbox** as ReadySet (heisenbug): SQL caching and database product that sits in front of MySQL and Postgres.
+- Reality (×1): not an answer: Not clearly a named database system.
+- Red Brick (×1): **to the Inbox** as Red Brick (heisenbug): Red Brick Warehouse, a historical data warehouse DBMS.
+- RedDatabase (×1): not an answer: No known database by this name.
+- Redcon (×1): not an answer: A Redis-protocol server framework, not a database.
+- Redgate (×1): not an answer: A software company that makes database tools, not a database.
+- RediSQL (×1): **to the Inbox** as RediSQL (heisenbug): Redis module that adds a SQLite-based SQL database.
+- Redict (×1): **to the Inbox** as Redict (race): Open-source community fork of Redis, a key-value database.
+- RedisGraph (×1): **to the Inbox** as RedisGraph (race): Graph database module for Redis, now deprecated.
+- RedixDB (×1): not an answer: No known database by this name.
+- RedoxQL (×1): not an answer: No known database by this name.
+- Redwood (×1): not an answer: No well-known database by this name; Redwood is mainly a JavaScript framework (RedwoodJS).
+- RefineDB (×1): not an answer: No database by this name that I can cite.
+- RegattaDB (×1): not an answer: No database by this name that I can cite.
+- ReifyDB (×1): not an answer: Unable to confirm a database by this name.
+- Rel (×1): not an answer: Rel is a relational programming language, not a named database management system.
+- Relate (×1): not an answer: No database by this name that I can cite.
+- Relational Database Service (×1): **to the Inbox** as Amazon RDS (npe): This is the full name of Amazon's managed relational database service, RDS.
+- Relational database management system (×1): not an answer: This is a generic category, not a named instance.
+- RelationalAI (×1): **to the Inbox** as RelationalAI (race): A commercial knowledge-graph and database platform that uses the Rel language.
+- RelationalCloud (×1): **to the Inbox** as RelationalCloud (heisenbug): A database-as-a-service research prototype from MIT (Curino et al., 2011).
+- RelativeDB (×1): not an answer: No database by this name that I can cite.
+- Relatude.DB (×1): **to the Inbox** as Relatude.DB (heisenbug): A real embedded document database for .NET.
+- Relaxo (×1): not an answer: Unable to confirm a database by this name.
+- ResilientDB (×1): **to the Inbox** as ResilientDB (heisenbug): A permissioned blockchain database research system from UC Davis.
+- RetractorDB (×1): not an answer: No database by this name that I can cite.
+- Reverse (×1): not an answer: A generic word, not a database.
+- RexDB (×1): not an answer: No database by this name that I can cite.
+- RhizomeDB (×1): not an answer: No database by this name that I can cite.
+- Riffle (×1): not an answer: Riffle is an anonymity system, not a database.
+- RisingLight (×1): **to the Inbox** as RisingLight (heisenbug): An open-source OLAP database written in Rust by the RisingWave team.
+- Rockall-DB (×1): not an answer: No database by this name that I can cite.
+- RonDB (×1): **to the Inbox** as RonDB (race): A key-value store derived from MySQL Cluster NDB, developed by Hopsworks.
+- RoseDB (×1): not an answer: Rose::DB is a Perl ORM layer, not a named database system.
+- Rosebase (×1): not an answer: No database by this name that I can cite.
+- RubatoDB (×1): **to the Inbox** as RubatoDB (heisenbug): A research staged-grid database server described in the literature as Rubato DB.
+- RudraDB (×1): not an answer: Unsure it is a known, named database system.
+- RushDB (×1): **to the Inbox** as RushDB (race): A schemaless graph database built on Neo4j.
+- RxDB (×1): **to the Inbox** as RxDB (leak): A real reactive client-side JavaScript database library.
+- Rya (×1): **to the Inbox** as Apache Rya (race): An RDF triple store that runs on Apache Accumulo.
+- SAP AG (×1): not an answer: This is a company, not a database.
+- SAP Adaptive Server (×1): **to the Inbox** as SAP Adaptive Server Enterprise (race): Current name of the Sybase Adaptive Server Enterprise DBMS.
+- SAP Adaptive Server Enterprise (×1): already added to the Inbox earlier in this run: A commercial relational DBMS, formerly Sybase ASE.
+- SDB (×1): not an answer: Unsure it is a specific named database system.
+- SDD-1 (×1): **to the Inbox** as SDD-1 (heisenbug): A 1970s–80s distributed database system from Computer Corporation of America.
+- SKDB (×1): not an answer: Unsure it is a known, named database system.
+- SKSQL (×1): not an answer: Not a known database system.
+- SQL (×1): not an answer: This is a query language, not a named database system.
+- SQL Anywhere [ 83 ] (×1): the model's name 'SQL Anywhere' is already in the bank: A commercial embedded and enterprise relational DBMS from SAP, formerly Adaptive Server Anywhere.
+- SQL dialects reference (×1): not an answer: This is a document topic, not a database.
+- SQL/DS (×1): **to the Inbox** as SQL/DS (race): IBM's early relational DBMS, a predecessor of DB2.
+- SQLflex (×1): not an answer: Not a known database system.
+- SQLite [ 174 ] (×1): the model's name 'SQLite' is already in the bank: A widely used embedded open-source relational database.
+- SQLite.Cloud (×1): **to the Inbox** as SQLite Cloud (race): A commercial hosted service built on SQLite.
+- SQream (×1): **to the Inbox** as SQream (race): A GPU-accelerated analytical database, branded SQream DB.
+- SQream DB [ 175 ] (×1): the model's name 'SQream DB' is already in the bank: A GPU-accelerated analytical database system.
+- SRCH² (×1): not an answer: Not a database system.
+- SSDB (×1): **to the Inbox** as SSDB (race): An open-source key-value store with a Redis-compatible interface.
+- SableDb (×1): not an answer: Unsure it is a known, named database system.
+- Salvobase (×1): not an answer: Not a known database system.
+- Sanakirja (×1): **to the Inbox** as Sanakirja (heisenbug): A Rust embedded key-value store library used by the Pijul project.
+- SapphireDb (×1): not an answer: Not a database I can confirm as a named product.
+- Satori (×1): not an answer: Not a database I can confirm; the name is used for unrelated things.
+- ScalarDB (×1): **to the Inbox** as ScalarDB (race): Open-source universal transaction manager and database layer from Scalar, Inc.
+- ScaleBase (×1): **to the Inbox** as ScaleBase (heisenbug): Commercial MySQL sharding and scaling database product from the 2010s.
+- ScaleDB (×1): **to the Inbox** as ScaleDB (race): Commercial MySQL clustering database product from around 2008.
+- ScalienDB (×1): **to the Inbox** as ScalienDB (heisenbug): Hungarian distributed key-value database from Scalien, formerly named ScalienDB.
+- SchemaJS (×1): not an answer: Not a database I can confirm; it reads as a JavaScript schema library.
+- SchemafreeSQL (×1): not an answer: Not a recognised database; the name looks invented.
+- SchoonerSQL (×1): **to the Inbox** as SchoonerSQL (heisenbug): MySQL-compatible database from Schooner Information Technology.
+- ScimoreDB (×1): not an answer: Not a database I can confirm.
+- ScopeDB (×1): not an answer: Not a database I can confirm.
+- ScramDB (×1): not an answer: Not a database I can confirm; it reads as a joke or misspelling.
+- ScratchDB (×1): not an answer: Not a database I can confirm.
+- Scuba (×1): **to the Inbox** as Scuba (race): Facebook's in-memory real-time analytics database, described in a 2013 VLDB paper.
+- Scylla (×1): the model's name 'ScyllaDB' is already in the bank: Cassandra-compatible NoSQL database usually called ScyllaDB.
+- Seafowl (×1): **to the Inbox** as Seafowl (race): Open-source analytical SQL database written in Rust by Splitgraph.
+- SedonaDB (×1): **to the Inbox** as SedonaDB (race): Spatial analytics database engine from the Apache Sedona ecosystem.
+- SeekDB (×1): not an answer: Not a database I can confirm with enough certainty.
+- Sequins (×1): not an answer: Not a database; it is a word for a decorative spangle.
+- SereneDB (×1): not an answer: Not a database I can confirm.
+- Serenity (×1): not an answer: Not a database; it is a name used for other software and fiction.
+- Sesame (×1): **to the Inbox** as Sesame (race): RDF triple store and framework, now called RDF4J, formerly Sesame.
+- ShannonBase (×1): not an answer: Not a database I can confirm with enough certainty.
+- ShardingSphere (×1): **to the Inbox** as ShardingSphere (race): Apache ShardingSphere, an open-source distributed database ecosystem.
+- ShareBase (×1): not an answer: Not a database I can confirm.
+- SharedDB (×1): not an answer: No DBMS by this name that I can confidently cite.
+- Shore (×1): **to the Inbox** as Shore (race): Shore is a research storage manager from the University of Wisconsin, the base of the Shore-MT line.
+- Shore-MT (×1): **to the Inbox** as Shore-MT (heisenbug): Shore-MT is a multithreaded storage manager from CMU and EPFL, cited in database research papers.
+- SignalDB (×1): not an answer: No DBMS by this name that I can confidently cite.
+- Silo (×1): **to the Inbox** as Silo (race): Silo is an MIT research in-memory OLTP database described in a 2013 SOSP paper.
+- SimpleDB (×1): **to the Inbox** as SimpleDB (leak): SimpleDB is a teaching database used in Edward Sciore's MIT course and book.
+- Siodb (×1): **to the Inbox** as Siodb (heisenbug): Siodb is an open-source SQL database project.
+- Sir.DB (×1): not an answer: No DBMS by this name that I can confidently cite.
+- Sirius (×1): not an answer: No DBMS by this name that I can confidently cite.
+- SirixDB (×1): **to the Inbox** as SirixDB (heisenbug): SirixDB is a temporal, versioned JSON and XML database from the University of Konstanz.
+- Skeg (×1): not an answer: No DBMS by this name that I can confidently cite.
+- SkeletonDB (×1): not an answer: No DBMS by this name that I can confidently cite.
+- Sklad (×1): not an answer: Sklad is the Russian word for warehouse, not a named DBMS.
+- SkyDB (×1): not an answer: No DBMS by this name that I can confidently cite.
+- Skyrise (×1): not an answer: No DBMS by this name that I can confidently cite.
+- SlateDB (×1): **to the Inbox** as SlateDB (heisenbug): SlateDB is an open-source embedded LSM-tree database built on object storage.
+- Sled (×1): **to the Inbox** as sled (race): sled is an embedded key-value database written in Rust.
+- SleekDB (×1): **to the Inbox** as SleekDB (heisenbug): SleekDB is a flat-file NoSQL database written in PHP.
+- SlicingDice (×1): **to the Inbox** as SlicingDice (heisenbug): SlicingDice is a commercial analytics database service.
+- SlopDB (×1): not an answer: A joke name, not a real DBMS.
+- SlothDB (×1): not an answer: No DBMS by this name that I can confidently cite.
+- Slumber DB (×1): not an answer: A joke name, not a real DBMS.
+- SlyceIO (×1): not an answer: No DBMS by this name that I can confidently cite.
+- SmithDB (×1): not an answer: No DBMS by this name that I can confidently cite.
+- Sneller (×1): **to the Inbox** as Sneller (heisenbug): Sneller is an open-source SQL query engine for data stored in S3.
+- Snowflake Cloud Data Warehouse (×1): the model's name 'Snowflake' is already in the bank: Snowflake is a commercial cloud data warehouse DBMS, widely known in the industry.
+- SochDB (×1): not an answer: Not a database I can confidently identify.
+- Software AG (×1): not an answer: A software company, not a database; its products like Adabas are the databases.
+- SolarSystemDB (×1): not an answer: Not a database I can identify.
+- Solaris (×1): not an answer: An operating system, not a database.
+- SoloDB (×1): not an answer: Not a database I can confidently identify.
+- Sonnerie (×1): not an answer: Not confidently identified as a named database.
+- Sophia (×1): **to the Inbox** as Sophia (race): Sophia is a real embedded ACID key-value storage engine.
+- Spark SQL (×1): not an answer: A SQL query engine module of Apache Spark, not a database management system.
+- Sparkey (×1): **to the Inbox** as Sparkey (race): Sparkey is Spotify's open-source embedded key-value store.
+- SparrowDB (×1): **to the Inbox** as SparrowDB (heisenbug): SparrowDB is an embedded graph database written in Rust.
+- Spatial (×1): not an answer: A generic term, not a named database.
+- Speedy (×1): not an answer: Not a database I can identify.
+- SpiceDB (×1): **to the Inbox** as SpiceDB (race): SpiceDB is Authzed's open-source Zanzibar-inspired authorization database.
+- SpiralDB (×1): **to the Inbox** as SpiralDB (heisenbug): SpiralDB is a database company building a Vortex-based data platform.
+- SplinterDB (×1): **to the Inbox** as SplinterDB (heisenbug): SplinterDB is a VMware Research embedded key-value store.
+- SpreadsheetDB (×1): not an answer: Not a database I can identify.
+- Sqrrl (×1): **to the Inbox** as Sqrrl (heisenbug): Sqrrl was a graph database company whose Sqrrl Enterprise product was acquired by Amazon.
+- Squirreling (×1): not an answer: Not a database I can identify.
+- Stack Overflow (×1): not an answer: A Q&A website, not a database.
+- StarRocks [ 25 ] (×1): the model's name 'StarRocks' is already in the bank: StarRocks is an open-source analytical (OLAP) database; the bracketed text is a citation artifact.
+- Starskey (×1): not an answer: Not confidently identified as a named database.
+- StellarSQL (×1): not an answer: Not confidently identified as a named database.
+- StereoDB (×1): not an answer: Not a database I can identify.
+- Stig (×1): not an answer: Not a database I can identify.
+- StoneDB (×1): **to the Inbox** as StoneDB (race): StoneAtom's HTAP database, a real named DBMS that is MySQL-compatible.
+- Stoolap (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- StormDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- StormiDB (×1): not an answer: Not a real named database; appears to be a misspelling of nothing known.
+- Streambase (×1): not an answer: StreamBase is a complex-event-processing streaming platform, not a database management system.
+- String (×1): not an answer: A data type, not a database.
+- StrixDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- StromaDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- Suggest System (×1): not an answer: Not a database; a generic phrase.
+- SummitDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- Supabase (×1): **to the Inbox** as Supabase (npe): Open-source Postgres-based backend platform widely known as a database service.
+- Superbase NG (×1): not an answer: Misspelling of Supabase with a made-up suffix; no such database.
+- Supra Server SQL (×1): **to the Inbox** as SUPRA Server (race): Cincom's SUPRA Server, a real named commercial DBMS.
+- Swarm64 (×1): not an answer: A company making PostgreSQL accelerator hardware/software, not a database.
+- SwarnDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- SwellDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- Swytch (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- SylvaDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- SylvieJS (×1): not an answer: A JavaScript name, not a database.
+- SynapCores (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- SynnoDB (×1): not an answer: Not a database I can confirm as a real named DBMS.
+- System 1022 (×1): not an answer: Not a database I can identify.
+- System G (×1): not an answer: IBM's graph computing toolkit, not a database management system.
+- System R (×1): **to the Inbox** as System R (leak): IBM's pioneering relational DBMS research prototype from the 1970s.
+- System-versioned tables (×1): not an answer: A SQL:2011 temporal table feature, not a database.
+- TDSQL (×1): **to the Inbox** as TDSQL (race): Tencent's distributed MySQL-compatible database, known mainly in Chinese enterprise circles.
+- TDbf (×1): not an answer: A dBase-file access component library for Delphi/Lazarus, not a database management system.
+- TDengine [ 16 ] (×1): the model's name 'TDengine' is already in the bank: An open-source time-series database from Taos Data; the bracketed citation marker is not part of the name.
+- TIMBER (×1): not an answer: No database by this name is known to me.
+- TOTAL (×1): **to the Inbox** as TOTAL (race): Cincom's TOTAL, a long-standing mainframe network database system.
+- TabDB (×1): not an answer: No database by this name is known to me.
+- Tablespace (×1): not an answer: A storage concept in databases such as Oracle and PostgreSQL, not a database system itself.
+- TaffyDB (×1): **to the Inbox** as TaffyDB (heisenbug): A JavaScript in-browser database library with a query-style API.
+- Tajo (×1): the model's name 'Apache Tajo' is **in the Inbox only: still rejected in play**: An Apache project providing a distributed SQL data warehouse system on Hadoop.
+- TalaDB (×1): not an answer: No database by this name is known to me.
+- Tamino (×1): **to the Inbox** as Tamino (heisenbug): Software AG's XML-native database server.
+- Tantivy (×1): not an answer: A Rust full-text search engine library, not a database management system.
+- Tanzu GemFire (×1): **to the Inbox** as Tanzu GemFire (race): VMware's in-memory data grid, formerly Pivotal GemFire.
+- TayzGrid (×1): not an answer: A JavaScript data-grid UI component, not a database.
+- Tdbengine (×1): the model's name 'TDengine' is already in the bank: A case and spelling variant of the time-series database TDengine.
+- Tendis (×1): **to the Inbox** as Tendis (race): Tencent's open-source Redis-compatible database with persistent storage.
+- TensorBase (×1): **to the Inbox** as TensorBase (heisenbug): An open-source analytics database written in Rust.
+- Tera (×1): **to the Inbox** as Tera (heisenbug): Baidu's open-source distributed table storage system.
+- Terrastore (×1): **to the Inbox** as Terrastore (heisenbug): An open-source Java document and key-value store built on Terracotta.
+- Tesora (×1): **to the Inbox** as Tesora (heisenbug): A database-as-a-service product and engine built around OpenStack Trove.
+- The SQL92 standard (×1): not an answer: A language specification, not a named database management system.
+- Theseus (×1): not an answer: No database by this name is known to me.
+- ThinkSQL (×1): **to the Inbox** as ThinkSQL (heisenbug): A Delphi-based SQL database server.
+- ThreadDB (×1): not an answer: No database by this name is known to me.
+- ThruDB (×1): **to the Inbox** as Thrudb (heisenbug): An open-source set of Thrift-based services including a document store.
+- TiKV (×1): **to the Inbox** as TiKV (leak): TiKV is a distributed transactional key-value database, the storage layer under TiDB.
+- TidesDB (×1): **to the Inbox** as TidesDB (heisenbug): TidesDB is an embedded LSM-tree key-value storage engine written in C.
+- TieredMemDB (×1): not an answer: I am unsure this is a real named database, so I do not accept it.
+- TigerBeetle (×1): **to the Inbox** as TigerBeetle (race): TigerBeetle is a distributed financial transactions database.
+- Tigris (×1): **to the Inbox** as Tigris (race): Tigris is a named data platform offering a database and object storage.
+- Tigris [ 45 ] (×1): not an answer: The bracketed citation marker is not part of any database name.
+- Tile38 (×1): **to the Inbox** as Tile38 (leak): Tile38 is an in-memory geospatial database with a Redis-style interface.
+- TileDB (×1): **to the Inbox** as TileDB (leak): TileDB is a database engine for multi-dimensional array data.
+- Timbala (×1): not an answer: I know of no database by this name.
+- Timestream (×1): the model's name 'Amazon Timestream' is **in the Inbox only: still rejected in play**: Amazon Timestream is AWS's managed time-series database.
+- TingoDB (×1): **to the Inbox** as TingoDB (heisenbug): TingoDB is an embedded document database for Node.js with a MongoDB-like API.
+- TinyBase (×1): **to the Inbox** as TinyBase (heisenbug): TinyBase is a reactive, tabular in-memory data store for JavaScript apps.
+- TinyDB (×1): **to the Inbox** as TinyDB (race): TinyDB is a lightweight document database written in Python.
+- Tinybird (×1): **to the Inbox** as Tinybird (race): Tinybird is a real-time analytics database platform built on ClickHouse.
+- Titan (×1): **to the Inbox** as Titan (race): Titan was a distributed graph database, later part of JanusGraph's lineage.
+- TokuDB (×1): **to the Inbox** as TokuDB (leak): TokuDB was a high-performance MySQL and MariaDB storage engine using fractal trees.
+- TokuMX (×1): **to the Inbox** as TokuMX (heisenbug): TokuMX was a MongoDB-compatible database fork by Tokutek.
+- Tokyo Cabinet (×1): **to the Inbox** as Tokyo Cabinet (race): Tokyo Cabinet is a key-value database library by Mikio Hirabayashi.
+- TomP2P (×1): **to the Inbox** as TomP2P (heisenbug): TomP2P is a Java peer-to-peer key-value storage library based on a DHT.
+- Tonbo (×1): **to the Inbox** as Tonbo (heisenbug): Tonbo is an embedded LSM-based database written in Rust.
+- TonicDB (×1): not an answer: I know of no database by this name.
+- TopK (×1): **to the Inbox** as TopK (heisenbug): TopK is a search and retrieval database service.
+- ToplingDB (×1): **to the Inbox** as ToplingDB (heisenbug): ToplingDB is a high-performance fork of RocksDB by Topling.
+- ToroDB (×1): **to the Inbox** as ToroDB (heisenbug): ToroDB is a MongoDB-compatible document layer on top of PostgreSQL.
+- TrailDB (×1): **to the Inbox** as TrailDB (heisenbug): TrailDB is an open-source database library for storing event trails.
+- Transactions (×1): not an answer: A database concept (transaction), not a named database system.
+- Transwarp ArgoDB (×1): **to the Inbox** as Transwarp ArgoDB (heisenbug): A named HTAP database product from Transwarp, a Chinese data-software vendor.
+- Transwarp Hippo (×1): **to the Inbox** as Transwarp Hippo (heisenbug): A named distributed relational database product from Transwarp.
+- Transwarp KunDB (×1): **to the Inbox** as Transwarp KunDB (heisenbug): A named distributed database product from Transwarp.
+- Transwarp StellarDB (×1): **to the Inbox** as Transwarp StellarDB (heisenbug): A named graph database product from Transwarp.
+- Traverse (×1): not an answer: Not a known named database system; it is a generic word or unrelated tool.
+- TreodeDB (×1): **to the Inbox** as TreodeDB (heisenbug): A named open-source distributed database from Treode, written in Scala.
+- Trousseau (×1): not an answer: Not a known database system.
+- TuGraph (×1): **to the Inbox** as TuGraph (race): A named graph database developed by Ant Group and open-sourced.
+- TukDB (×1): not an answer: Not a known database system.
+- TurboImage (×1): **to the Inbox** as TurboIMAGE (race): HP's named hierarchical network database management system on MPE.
+- Turso (×1): **to the Inbox** as Turso (leak): A named SQLite-compatible database built on libSQL.
+- Twig (×1): not an answer: A PHP template engine, not a database.
+- Type inference (×1): not an answer: A programming language concept, not a database.
+- Type system (×1): not an answer: A programming language concept, not a database.
+- Typhon (×1): not an answer: Not a known database system I can confidently cite.
+- Typhoon (×1): not an answer: A weather phenomenon or unrelated name, not a known database.
+- UDS/SQL (×1): **to the Inbox** as UDS/SQL (heisenbug): Unisys's named DBMS for its MCP systems, with SQL access.
+- UNICOM Global (×1): not an answer: Not a known database system; it is not confidently identifiable as one.
+- UNIX (×1): not an answer: An operating system, not a database.
+- Ultralite (×1): **to the Inbox** as UltraLite (race): SAP's named embedded SQL database, part of the SQL Anywhere family.
+- UnQLite (×1): **to the Inbox** as UnQLite (race): A named embedded NoSQL database library by Symisc.
+- Unbounded (×1): not an answer: A generic adjective, not a database.
+- UniSQL (×1): **to the Inbox** as UniSQL (heisenbug): A named object-oriented database management system from the UniSQL project.
+- Unicode (×1): not an answer: A character encoding standard, not a database.
+- Unify (×1): **to the Inbox** as Unify (race): Unify Corporation sold the Unify DataServer and VISION database products.
+- Union (×1): not an answer: UNION is an SQL set operator, not a database management system.
+- UnisonDB (×1): **to the Inbox** as UnisonDB (heisenbug): UnisonDB is an open-source log-based replicated key-value database on GitHub.
+- UnumDB (×1): not an answer: Unknown; no known database by this name.
+- Upscaledb (×1): **to the Inbox** as upscaledb (heisenbug): upscaledb is an open-source embedded key-value database library.
+- VAST Database (×1): **to the Inbox** as VAST Database (race): VAST Data's VAST DB is a commercial database built on its disaggregated storage platform.
+- Valentina Database (×1): **to the Inbox** as Valentina DB (race): Valentina DB is a commercial object-relational database from Paradigma Software.
+- Valthree (×1): not an answer: Unknown; no known database by this name.
+- VanillaDB (×1): **to the Inbox** as VanillaDB (heisenbug): VanillaDB is an open-source educational Java database system.
+- Vearch (×1): **to the Inbox** as Vearch (race): Vearch is an open-source distributed vector search database.
+- Vector (×1): not an answer: Vector is a data pipeline tool and a general term, not a database management system.
+- VectorDB (×1): not an answer: VectorDB is a generic term for vector databases, not a specific named system.
+- VectorSQL (×1): not an answer: Unsure whether this is a named, documented database system.
+- Vedis (×1): **to the Inbox** as Vedis (heisenbug): Vedis is an embedded database engine from Symisc, the makers of UnQLite.
+- VelarixDB (×1): not an answer: Unknown; no known database by this name.
+- VeloDB (×1): **to the Inbox** as VeloDB (race): VeloDB is a commercial analytical database built on StarRocks.
+- VelocityDB (×1): **to the Inbox** as VelocityDB (heisenbug): VelocityDB is a commercial object database for .NET.
+- Velox (×1): not an answer: Velox is Meta's query execution engine library, not a database management system.
+- VeloxDB (×1): **to the Inbox** as VeloxDB (heisenbug): VeloxDB is a commercial in-memory database for .NET.
+- Venice (×1): **to the Inbox** as Venice (heisenbug): Venice is LinkedIn's open-source derived data storage platform.
+- VennDB (×1): not an answer: Unknown; no known database by this name.
+- Versioning (×1): not an answer: Versioning is a general concept, not a database management system.
+- VertexDB (×1): not an answer: Unknown; no known database by this name.
+- VillageSQL (×1): not an answer: Unsure whether this is a named, documented database system.
+- Vitesse DB (×1): not an answer: Unsure; Vitess is a MySQL sharding system, and no confident match for this name.
+- ViyaDB (×1): not an answer: No known database by this name; SAS Viya is an analytics platform, not a DBMS.
+- VulcanDB (×1): not an answer: No known database by this name.
+- WarehousePG (×1): **to the Inbox** as WarehousePG (leak): Open-source MPP data warehouse database derived from Greenplum, named in its own docs.
+- WhiteDB (×1): **to the Inbox** as WhiteDB (race): Open-source lightweight in-memory NoSQL database with its own documentation.
+- Windowing functions (×1): not an answer: A SQL feature, not a named database.
+- Windows (×1): not an answer: An operating system, not a database.
+- WiredTiger (×1): **to the Inbox** as WiredTiger (race): Embedded transactional key-value database engine, documented as such and used as MongoDB's storage engine.
+- WonderDB (×1): not an answer: Not confident this is a real named database.
+- XAP (×1): not an answer: GigaSpaces XAP is an in-memory data grid and application platform, not clearly a DBMS; unsure.
+- XDB Enterprise Server (×1): not an answer: Not confident this is a real named database product.
+- XPRS (×1): **to the Inbox** as XPRS (heisenbug): Berkeley's eXtended Postgres Research System, a parallel database system described in published papers.
+- Xata (×1): **to the Inbox** as Xata (leak): Serverless database platform built on PostgreSQL, a named commercial product.
+- Xodus (×1): **to the Inbox** as Xodus (race): JetBrains Xodus, an embedded transactional key-value database written in Java.
+- Yaacomo (×1): not an answer: No known database by this name.
+- YantrikDB (×1): not an answer: No known database by this name.
+- Yanza (×1): not an answer: No known database by this name.
+- YaraDB (×1): not an answer: No known database by this name.
+- YouTrackDB (×1): **to the Inbox** as YouTrackDB (heisenbug): Open-source graph database forked from OrientDB; a named project, though obscure.
+- Zentropy (×1): not an answer: No known database by this name.
+- ZeptoDB (×1): **to the Inbox** as ZeptoDB (heisenbug): In-memory columnar time-series database, a named project from Korea.
+- ZeroDB (×1): not an answer: Not confident this is a real named database.
+- ZippyDB (×1): **to the Inbox** as ZippyDB (race): Meta's distributed key-value store, described in its published engineering material.
+- ZooDB (×1): not an answer: Not a known database; the object database is ZODB (Zope Object Database).
+- Zookeeper (×1): not an answer: Apache ZooKeeper is a coordination service, not a database management system.
+- Zu (×1): not an answer: No known database by this name.
+- Zvec (×1): **to the Inbox** as Zvec (race): Zvec is an open-source embedded vector database from Alibaba.
+- average (×1): not an answer: A statistical term, not a database.
+- bugfruit (×1): not an answer: Not a known database.
+- chaozzDB (×1): not an answer: Not a known database.
+- chromem-go (×1): **to the Inbox** as chromem-go (heisenbug): chromem-go is an embeddable vector database written in Go.
+- cubeSQL (×1): **to the Inbox** as cubeSQL (heisenbug): cubeSQL is a commercial SQL database server.
+- dashDB (×1): **to the Inbox** as dashDB (leak): dashDB was IBM's cloud data warehouse database service.
+- dbeel (×1): not an answer: Not a known database.
+- discodb (×1): **to the Inbox** as discodb (heisenbug): discodb is an indexed key-value database library from the Disco project.
+- e6data (×1): not an answer: Marketed as a distributed query compute engine, not a database management system.
+- ekoDB (×1): **to the Inbox** as ekoDB (heisenbug): ekoDB is a real database product.
+- evitaDB (×1): **to the Inbox** as evitaDB (heisenbug): evitaDB is an open-source Java database for e-commerce product catalogs.
+- eyros (×1): **to the Inbox** as eyros (heisenbug): eyros is a Rust multi-dimensional interval database.
+- hipsterDB (×1): not an answer: A joke name, not a real database.
+- hss.db (×1): not an answer: Not a known database.
+- iOS (×1): not an answer: An operating system, not a database.
+- jasonisnthappy (×1): **to the Inbox** as jasonisnthappy (heisenbug): jasonisnthappy is an embedded document database written in Rust.
+- jsonstore.io (×1): not an answer: A hosted JSON storage API service, not a database management system.
+- k4 (×1): not an answer: A programming language from KX, not a database.
+- ksqlDB (×1): **to the Inbox** as ksqlDB (leak): ksqlDB is Confluent's streaming database built on Kafka.
+- lakeql (×1): not an answer: Not a known database.
+- libSQL (×1): **to the Inbox** as libSQL (leak): libSQL is Turso's open-source fork of SQLite.
+- libmdbx (×1): **to the Inbox** as libmdbx (race): libmdbx is an embedded key-value database derived from LMDB.
+- lnx (×1): not an answer: A search engine rather than a database management system.
+- macOS (×1): not an answer: An operating system, not a database.
+- madIS (×1): **to the Inbox** as MadIS (race): MadIS is a named SQLite-based data analysis database system.
+- mcdb (×1): **to the Inbox** as MCDB (heisenbug): MCDB is a named research Monte Carlo database system from academic work.
+- mkdb (×1): not an answer: Not confidently identified as a named database system.
+- mnestic (×1): not an answer: Not a recognised named database system.
+- mutable (×1): not an answer: A generic word, not a named database system.
+- mvBase (×1): **to the Inbox** as mvBase (leak): mvBase is a named commercial MultiValue database from Rocket Software.
+- nessDB (×1): **to the Inbox** as nessDB (heisenbug): nessDB is a named open-source key-value storage engine.
+- nubmq (×1): not an answer: Not a recognised database system.
+- open-gpdb (×1): the model's name 'Greenplum' is already in the bank: Open GPDB is the open-source community edition of the Greenplum database.
+- pickleDB (×1): **to the Inbox** as pickleDB (race): pickleDB is a named lightweight key-value store for Python.
+- picoSQL (×1): not an answer: Not confidently identified as a named database system.
+- piladb (×1): not an answer: Not a recognised named database system.
+- pocketSQL (×1): not an answer: Not a recognised named database system.
+- qikkDB (×1): **to the Inbox** as QikkDB (heisenbug): QikkDB is a named open-source GPU-accelerated column database.
+- ql (×1): not an answer: A generic query language abbreviation, not a named database system.
+- qlever (×1): **to the Inbox** as QLever (heisenbug): QLever is a named open-source SPARQL engine and triple store.
+- redb (×1): **to the Inbox** as redb (race): redb is a named embedded key-value database written in Rust.
+- rqlite (×1): **to the Inbox** as rqlite (race): rqlite is a named distributed SQLite-based database system.
+- sboxdb (×1): not an answer: Not confidently identified as a named database system.
+- shsql (×1): not an answer: Not a recognised named database system.
+- sones GraphDB (×1): **to the Inbox** as sones GraphDB (heisenbug): sones GraphDB is a named commercial graph database system.
+- tiedot (×1): **to the Inbox** as tiedot (heisenbug): tiedot is a named document database written in Go.
+- tinySQL (×1): **to the Inbox** as TinySQL (heisenbug): TinySQL is a named educational SQL database project from PingCAP.
+- toyDB (×1): **to the Inbox** as toyDB (heisenbug): toyDB is a named educational distributed SQL database written in Go.
+- ts-sql (×1): not an answer: Not a recognised named database system.
+- tsink (×1): **to the Inbox** as tsink (race): tsink is an embedded time-series database with public source code and documentation.
+- turbopuffer (×1): **to the Inbox** as turbopuffer (leak): turbopuffer is a serverless vector and full-text search database with public documentation.
+- upscaledb (×1): already added to the Inbox earlier in this run: upscaledb is an open-source embedded key-value database library with a public codebase.
+- vFabric SQLFire (×1): **to the Inbox** as vFabric SQLFire (heisenbug): vFabric SQLFire was VMware's distributed in-memory SQL database, documented in its product literature.
+- vecdb (×1): not an answer: No well-known named database by this name that I can cite.
+- voidDB (×1): not an answer: I cannot confirm a named database by this name.
+- vsql (×1): not an answer: vsql is Vertica's command-line client, not a database management system.
+- vyhodb (×1): not an answer: I cannot confirm a named database by this name.
+- z/OS (×1): not an answer: z/OS is an operating system, not a database management system.
+- zeeSQL (×1): not an answer: zeeSQL is a database access library, not a database management system I can confirm.

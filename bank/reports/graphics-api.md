@@ -163,3 +163,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/graphics-api.md: 1.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): BRender, CyberGraphX, MiniGL, MiniGLX, Quartz 2D, QuickDraw 3D, raylib, RenderWare, Skia, Three.js, Warp3D.
+- Folded into an existing answer as an alias (1): OpenGL SC -> OpenGL.
+- Rejected to design/inbox-rejected/graphics-api.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): DirectFB, WebCL, ANGLE, bgfx, Borland Graphics Interface, Direct Rendering Infrastructure, GNMX, GSK, Canvas 2D API, IRIS GL, Java 2D, JavaFX, KAMUI, LWJGL, Open Inventor, PHIGS, PSGL, QuickDraw GX, RenderMan, SDL, SFML, Thor Vector Graphics, Utah GLX, WPF 3D, WPF, Magnum.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/graphics-api.md: 0.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).

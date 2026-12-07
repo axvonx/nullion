@@ -29,3 +29,60 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-11-30
 
 - Virtools 2.5 (suggested: heisenbug) — Virtools version string; scope excludes engine versions. Virtools itself is the engine.
+
+## 2026-12-07
+
+- Chipmunk2D | Chipmunk (suggested: race) — Chipmunk2D is a physics library, which is out of scope.
+- Euphoria (suggested: leak) — Euphoria is animation middleware, which is out of scope.
+- Matali Physics (suggested: heisenbug) — Matali Physics is a physics engine, out as physics middleware.
+- Matter.js (suggested: leak) — Matter.js is a 2D physics library, out of scope.
+- OpenFL (suggested: race) — OpenFL is a framework/library, not a game engine proper.
+- Papervision3D (suggested: race) — Papervision3D is a 3D library for Flash, not an engine.
+- PixiJS | Pixi (suggested: leak) — PixiJS is a rendering library, not a game engine.
+- PlayN (suggested: heisenbug) — PlayN is a cross-platform game library/framework.
+- Quake (suggested: npe) — Quake is a game; engine is id Tech 2 and individual games are out.
+- RedGL (suggested: heisenbug) — RedGL is a WebGL library, not a full game engine.
+- Ruby2D (suggested: race) — Ruby 2D is a Ruby gem library, not an engine.
+- ScummVM (suggested: leak) — ScummVM is an interpreter; scope excludes it.
+- Starling (suggested: race) — Starling is a framework on Flash/Stage3D, not an engine.
+- Three.js (suggested: npe) — Three.js is a 3D graphics library, not a game engine.
+- Tilengine (suggested: heisenbug) — Tilengine is a tile-based 2D graphics library rather than a full engine.
+- iMUSE (suggested: race) — iMUSE is an interactive music system, not a game engine.
+- Bullet Physics (suggested: race) — Bullet is a physics library, out of scope.
+
+## 2026-12-07
+
+- Cute Framework (suggested: race) — Framework/library, out of scope.
+- Diligent Engine (suggested: race) — Graphics rendering library, not a game engine.
+- Ejecta (suggested: heisenbug) — Canvas/JS runtime library for iOS, not a game engine.
+- FNA (suggested: race) — XNA reimplementation library.
+- Filament (suggested: leak) — Rendering library.
+- GemRB (suggested: heisenbug) — Open reimplementation of Infinity Engine, interpreter-style.
+- Geometric Tools Engine | Geometric Tools (suggested: heisenbug) — Math/graphics library.
+- INSANE (suggested: race) — LucasArts video codec/cutscene tech, not a game engine.
+- Irrlicht (suggested: leak) — 3D graphics library, like Ogre.
+- Kha (suggested: race) — Low-level framework.
+- Lime (suggested: heisenbug) — Framework/library.
+- Macroquad (suggested: heisenbug) — Rust game library.
+- Nez (suggested: heisenbug) — Framework on top of FNA/MonoGame.
+- Phaser (suggested: npe) — HTML5 game framework, library-like.
+- XNA (suggested: npe) — Microsoft framework, not a runtime engine.
+- XNA Game Studio | XNA Game Studio Archive (suggested: npe) — Development toolset for XNA, not an engine.
+- ThingJS (suggested: heisenbug) — 3D IoT visualization platform, not a game engine.
+- B3D Framework (suggested: heisenbug) — Framework, out of scope.
+- JNGL (suggested: heisenbug) — 2D game library.
+
+## 2026-12-07
+
+- Bare Mettle Entertainment (suggested: heisenbug) — Studio name, not an engine
+- Intermediate Graphics Library (suggested: race) — Intermediate Graphics Library is a graphics library, not an engine
+- OGRE (suggested: npe) — OGRE is a rendering library, out of scope
+- Paradox Development Studio (suggested: leak) — Paradox Development Studio is a studio, not an engine
+- boraty14 (suggested: heisenbug) — A GitHub username, not an engine
+- FMOD (suggested: race) — FMOD is audio middleware, out of scope
+- osu!framework (suggested: heisenbug) — osu!framework is a game framework library, not an engine; out of scope.
+- p2.js (suggested: heisenbug) — p2.js is a 2D physics library; physics middleware is out of scope.
+- sfxia (suggested: heisenbug) — sfxia is a sound effect generator tool, not an engine.
+- stevinz (suggested: heisenbug) — stevinz is a GitHub username, not an engine.
+- vg-renderer (suggested: heisenbug) — vg-renderer is a vector graphics renderer library, not an engine.
+- 🎉 h5 (suggested: race) — Emoji-prefixed list heading, not an engine name.

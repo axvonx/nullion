@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://learn.microsoft.com/windows/win32/apiindex/windows-api-list",
+   "why": "Microsoft's official Win32 API index. It is grouped by technology area and links to the reference pages for each function."
+  },
+  {
+   "url": "https://msdn.microsoft.com/de-de/library/aa383688.aspx",
+   "why": "Legacy MSDN 'Functions in Alphabetical Order' page (2010). It is a flat A\u2013Z list of documented Windows API functions and is easy to harvest."
+  },
+  {
+   "url": "https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm",
+   "why": "Master table of all 2,500+ NTDLL exports (native API: Nt/Zw/Rtl/Ldr and others), with documentation status and version history."
+  },
+  {
+   "url": "https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in",
+   "why": "mingw-w64 import-library .def file. It is a plain export list of ntdll.dll names, and the same lib-common folder has .def files for kernel32, user32, gdi32, advapi32 and others."
+  },
+  {
+   "url": "https://source.winehq.org/WineAPI/kernel32.html",
+   "why": "WineHQ API reference listing all kernel32.dll exports (about 1,536 total). The same site has pages for other system DLLs, such as kernelbase.html."
+  },
+  {
+   "url": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec",
+   "why": "Wine's kernel32.spec source table. Each line is one exported function name with its ordinal, calling convention and target; the matching dlls/<dll>/<dll>.spec files cover the other system DLLs."
+  }
+ ]
+}

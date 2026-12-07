@@ -1,0 +1,60 @@
+{
+ "bitflip": {
+  "name": "ENVELOPE",
+  "why": "oddity: ENVELOPE takes 14 parameters, and the BBC Micro's SN76489 chip has no envelope hardware, so the operating system shapes the sound in software."
+ },
+ "womm": [],
+ "womm_none": "PEEK is the textbook memory-access statement that an ordinary tech-literate player would type sincerely, so it fails the sincere-answer test. No other proposed name shows a clear show-off intent.",
+ "contenders": {
+  "bitflip": [
+   {
+    "name": "WAIT",
+    "why": "other: In early Commodore PET BASIC, typing WAIT 6502,1 printed \"MICROSOFT!\", an easter egg Bill Gates hid to prove Microsoft's authorship of the code."
+   }
+  ],
+  "womm": [
+   {
+    "name": "PEEK",
+    "kind": "insider",
+    "why": "Typing PEEK signals hands-on 8-bit memory poking, but it is too textbook for the sincere-answer test."
+   },
+   {
+    "name": "CALL",
+    "kind": "insider",
+    "why": "The Apple II trope of typing CALL -151 to drop into the monitor is a known insider in-joke, though CALL is common enough to be typed sincerely."
+   }
+  ]
+ },
+ "bitflip_judge": {
+  "current": {
+   "member": true,
+   "member_why": "A BBC BASIC statement that defines a pitch and amplitude envelope for the SOUND command on the BBC Micro, so it is a classic-dialect keyword.",
+   "verdict": "pass",
+   "kind": "oddity",
+   "famous_for": "ENVELOPE takes 14 numeric parameters, among the most of any BBC BASIC keyword, and its envelopes are generated in software by the MOS because the BBC Micro's SN76489 sound chip has no envelope hardware.",
+   "why": "Against it: it is dialect-only, and its story is a quirk of parameter count rather than a famous event. For it: it is a true BBC BASIC keyword, and almost nobody outside BBC Micro owners would name it, while those owners remember the dreaded 14-number line."
+  },
+  "contenders": [
+   {
+    "name": "ENVELOPE",
+    "member": true,
+    "member_why": "BBC BASIC sound statement, a classic 8-bit dialect keyword.",
+    "kind": "oddity",
+    "famous_for": "ENVELOPE takes 14 parameters, and the BBC Micro's SN76489 chip has no envelope hardware, so the operating system shapes the sound in software.",
+    "why": "It exists only in BBC BASIC and is a sound-programming word few players would think of."
+   },
+   {
+    "name": "WAIT",
+    "member": true,
+    "member_why": "A Microsoft 6502 BASIC statement (Commodore PET) that pauses until a memory location matches a bit mask.",
+    "kind": "other",
+    "famous_for": "In early Commodore PET BASIC, typing WAIT 6502,1 printed \"MICROSOFT!\", an easter egg Bill Gates hid to prove Microsoft's authorship of the code.",
+    "why": "WAIT is a rarely used memory-polling statement that players do not reach for, but the Gates easter egg is a well-retold story."
+   }
+  ],
+  "recommended": "ENVELOPE",
+  "tricky": true,
+  "tricky_why": "ENVELOPE passes and is the confirmed pick, but WAIT's hidden \"MICROSOFT!\" easter egg, planted by Bill Gates, is arguably the stronger and more widely retold story. Should ENVELOPE stay as the Bit Flip?"
+ },
+ "womm_dropped": []
+}

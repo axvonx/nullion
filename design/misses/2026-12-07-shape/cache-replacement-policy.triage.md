@@ -1,0 +1,399 @@
+# Missed-guess triage: cache-replacement-policy.md (2026-12-07)
+
+## cache-replacement-policy · Name a cache replacement policy
+
+- --consider-obj-metadata=true (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --hashpower=16 (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --ignore-obj-size=true (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --num-req=1000000 (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --num-thread=4 (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --print-head-req=false (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --use-ttl=false (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --verbose=0 (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- --warmup-sec=3600 (×1): not an answer: This is a command-line flag, not a cache replacement policy.
+- -o my-output (×1): not an answer: This is a command-line flag for an output path, not a cache replacement policy.
+- / doc (×1): not an answer: This is a path or documentation label, not a cache replacement policy.
+- 1,048 Commits (×1): not an answer: This is a repository commit count, not a cache replacement policy.
+- 1-58113-083-X (×1): not an answer: This is an ISBN, not a cache replacement policy.
+- 1-880446-09-X (×1): not an answer: This is an ISBN, not a cache replacement policy.
+- 10.1109/EMSCNT.1997.658446 (×1): not an answer: This is a DOI identifier, not a cache replacement policy.
+- 10.1109/MNET.2006.1580916 (×1): not an answer: This is a DOI identifier, not a cache replacement policy.
+- 1a1a11a (×1): not an answer: This is a hex string or commit hash, not a cache replacement policy.
+- 24214243M (×1): not an answer: This is an arbitrary alphanumeric string, not a cache replacement policy.
+- 2q.md (×1): not an answer: This is a markdown filename rather than the 2Q policy itself.
+- 3LCache 3lcache (×1): **to the Inbox** as 3LCache (heisenbug): 3LCache is a named cache replacement algorithm.
+- API reference (×1): not an answer: This is a documentation section label, not a cache replacement policy.
+- ARM processors (×1): not an answer: This refers to a processor family, not a cache replacement policy.
+- ARMv8 (×1): not an answer: This is a CPU architecture, not a cache replacement policy.
+- About (×1): not an answer: This is a generic navigation label, not a cache replacement policy.
+- About docs.rs (×1): not an answer: This is a website navigation label, not a cache replacement policy.
+- Actions (×1): not an answer: GitHub Actions UI label, not a cache replacement policy.
+- Actions CI/CD and automation (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- AdaptSize adaptSize (×1): the model's name 'AdaptSize' is already in the bank: AdaptSize is a named adaptive cache admission and replacement policy for variable-sized objects (NSDI 2017, implemented in libCacheSim).
+- Adaptive page replacement based on memory reference behavior (×1): not an answer: A descriptive phrase or paper title rather than a named cache replacement policy.
+- Add an algorithm or trace format to libCacheSim (×1): not an answer: Documentation heading from libCacheSim, not a cache replacement policy.
+- All Features (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- Analyze a trace (×1): not an answer: Documentation heading, not a cache replacement policy.
+- Apache License 2.0 (×1): not an answer: A software license, not a cache replacement policy.
+- Apache-2.0 license (×1): not an answer: A software license, not a cache replacement policy.
+- Archived (×1): not an answer: Repository status label, not a cache replacement policy.
+- Argument (×1): not an answer: A generic programming term, not a cache replacement policy.
+- Badges (×1): not an answer: README badge section label, not a cache replacement policy.
+- Blame (×1): not an answer: Git/GitHub UI action, not a cache replacement policy.
+- Blog (×1): not an answer: Website navigation link, not a cache replacement policy.
+- Bloom filter (×1): not an answer: A probabilistic data structure, not a cache replacement policy.
+- Bloom filter bloomFilter (×1): not an answer: A probabilistic data structure, not a cache replacement policy.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- Build Build with Copilot (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- Build libCacheSim (×1): not an answer: Documentation heading, not a cache replacement policy.
+- Build miss ratio curves quickly (×1): not an answer: Documentation description, not a cache replacement policy.
+- Build miss ratio curves quickly on very large traces (×1): not an answer: Documentation description, not a cache replacement policy.
+- Build my own simulator in C/C++ (×1): not an answer: Documentation heading, not a cache replacement policy.
+- Build queue (×1): not an answer: A CI/CD concept, not a cache replacement policy.
+- Build with Copilot (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- Builds (×1): not an answer: A CI/CD UI label, not a cache replacement policy.
+- Business insights (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a cache replacement policy.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Bélády's (×1): **to the Inbox** as Bélády's algorithm (race): Theoretical optimal cache replacement policy that evicts the item needed farthest in the future.
+- Bélády's anomaly (×1): not an answer: A phenomenon where increasing cache size increases page faults under FIFO, not a replacement policy itself.
+- CODE_OF_CONDUCT.md (×1): not an answer: A repository documentation filename, not a cache replacement policy.
+- CPU cache (×1): not an answer: A hardware component rather than a cache replacement policy.
+- CPU caches (×1): not an answer: Hardware components rather than a cache replacement policy.
+- Cache algorithms (×1): not an answer: A general category name rather than a specific cache replacement policy.
+- Cacheus cacheus (×1): not an answer: A duplicated/malformed string rather than the standard name of the CACHEUS algorithm.
+- Cao (×1): not an answer: Not a recognized named cache replacement policy.
+- Certifications (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Changelog (×1): not an answer: A software release log, not a cache replacement policy.
+- Clippy Documentation (×1): not an answer: Documentation for the Rust linter, not a cache replacement policy.
+- Code (×1): not an answer: A general computing term and navigation label, not a cache replacement policy.
+- Code Quality Quality analysis (×1): not an answer: Website marketing text, not a cache replacement policy.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Website marketing text, not a cache replacement policy.
+- Code of Conduct (×1): not an answer: A community guidelines document, not a cache replacement policy.
+- Code of conduct (×1): not an answer: A community guidelines document, not a cache replacement policy.
+- Codespaces Cloud development environments (×1): not an answer: A product description for GitHub Codespaces, not a cache replacement policy.
+- Community (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Community Forum (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Company About (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Contact (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A product description for GitHub Copilot, not a cache replacement policy.
+- Crate (×1): not an answer: A Rust package, not a cache replacement policy.
+- Customer Stories (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Customer support (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Customize Copilot (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Dennis Shasha (×1): not an answer: A computer scientist (co-author of 2Q), not a cache replacement policy itself.
+- Developer articles (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Discussions (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Do not share my personal information (×1): not an answer: Website footer text, not a cache replacement policy.
+- Docs (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Docs.rs (×1): not an answer: A Rust documentation hosting site, not a cache replacement policy.
+- Documentation (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Download (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Enterprises (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Events & webinars (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a cache replacement policy.
+- FIFO queue (×1): not an answer: A data structure rather than the name of the cache replacement policy (FIFO).
+- FIFO-Merge fifo-merge (×1): the model's name 'FIFO-Merge' is already in the bank: A named FIFO-based cache replacement policy.
+- Feature flags (×1): not an answer: A software deployment technique, not a cache replacement policy.
+- Fernando J. Corbató (×1): not an answer: A computer scientist (creator of the Clock algorithm), not a cache replacement policy itself.
+- Financial services (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Fork 127 (×1): not an answer: GitHub UI text, not a cache replacement policy.
+- FreeBSD (×1): not an answer: An operating system, not a cache replacement policy.
+- GDSF gdsf (×1): the model's name 'GDSF' is already in the bank: Greedy Dual-Size Frequency, a named web/proxy cache replacement policy.
+- GLCache glcache (×1): the model's name 'GL-Cache' is already in the bank: GL-Cache is a group-level learned cache eviction policy introduced at FAST '23.
+- Gerhard Weikum (×1): not an answer: Gerhard Weikum is a computer scientist, not a cache replacement policy.
+- Get a miss ratio curve for a huge trace (×1): not an answer: This is a descriptive phrase rather than a named cache replacement policy.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: This is GitHub navigation text, not a cache replacement policy.
+- GitHub Repository hosting (×1): not an answer: This is GitHub navigation text, not a cache replacement policy.
+- GitHub Sponsors (×1): not an answer: This is GitHub navigation text, not a cache replacement policy.
+- GitHub Status (×1): not an answer: This is GitHub navigation text, not a cache replacement policy.
+- Government (×1): not an answer: Government is a sector or organization type, not a cache replacement policy.
+- Healthcare (×1): not an answer: Healthcare is an industry, not a cache replacement policy.
+- Hide files (×1): not an answer: This is a UI action label, not a cache replacement policy.
+- Hyperbolic hyperbolic (×1): **to the Inbox** as Hyperbolic (heisenbug): Hyperbolic caching is a web cache eviction policy introduced at USENIX ATC '17.
+- I want to (×1): not an answer: This is a sentence fragment, not a cache replacement policy.
+- Insights (×1): not an answer: This is a generic UI tab label, not a cache replacement policy.
+- Integrations (×1): not an answer: This is a generic UI label, not a cache replacement policy.
+- Intel i860 (×1): not an answer: The Intel i860 is a microprocessor, not a cache replacement policy.
+- Issues 11 (×1): not an answer: This is GitHub issue counter text, not a cache replacement policy.
+- Jun 2023 (×1): not an answer: This is a date, not a cache replacement policy.
+- Key (×1): not an answer: Key is a generic term, not a named cache replacement policy.
+- LFU lfu (×1): the model's name 'LFU' is already in the bank: Least Frequently Used (LFU) is one of the foundational cache replacement policies.
+- LFU with dynamic aging (×1): **to the Inbox** as LFU with dynamic aging (race): LFU with dynamic aging (LFU-DA) is a well-known variant of LFU that prevents cache pollution.
+- LHD lhd (×1): the model's name 'LHD' is already in the bank: Least Hit Density (LHD) is a cache replacement policy introduced at NSDI '18.
+- LRB lrb (×1): the model's name 'LRB' is already in the bank: Learning Relaxed Belady (LRB) is a learned CDN cache replacement policy from NSDI '20.
+- LRU-K lru-k (×1): the model's name 'LRU-K' is already in the bank: LRU-K is a classic database and page cache replacement policy that tracks the last K references.
+- LeCaR lecar (×1): the model's name 'LeCaR' is already in the bank: LeCaR is a machine-learning-based cache replacement policy that blends LRU and LFU.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance template text, not a cache replacement policy.
+- Linux (×1): not an answer: Linux is an operating system, not a cache replacement policy.
+- Linux kernel (×1): not an answer: The Linux kernel is an OS kernel, not a cache replacement policy.
+- Locality of reference (×1): not an answer: Locality of reference is a memory-access principle, not a cache replacement policy.
+- MRC profiling (×1): not an answer: Miss ratio curve profiling measures cache performance rather than deciding which item to evict.
+- Manage cookies (×1): not an answer: This is web interface text, not a cache replacement policy.
+- Manufacturing (×1): not an answer: Manufacturing is an unrelated industry term, not a cache replacement policy.
+- Merlin merlin (×1): not an answer: This is not a known cache replacement policy.
+- Metadata (×1): not an answer: Metadata is data describing other data, not a cache replacement policy.
+- Mithril Mithril (×1): not an answer: This is not a known cache replacement policy.
+- Modern Operating Systems (×1): not an answer: Modern Operating Systems is a textbook title, not a cache replacement policy.
+- Nonprofits (×1): not an answer: Nonprofits is an unrelated term, not a cache replacement policy.
+- OBL OBL (×1): not an answer: OBL is not a named cache replacement policy.
+- OpenVMS (×1): not an answer: OpenVMS is an operating system, not a cache replacement policy.
+- Operating Systems (×1): not an answer: Operating Systems is a broad computing category, not a cache replacement policy.
+- Option (×1): not an answer: Option is a generic word, not a cache replacement policy.
+- PG PG (×1): not an answer: This is not a known cache replacement policy.
+- Page Replacement Algorithms (×1): not an answer: This is a category name rather than a specific named replacement policy.
+- Page table (×1): not an answer: A page table is a virtual memory data structure, not a cache replacement policy.
+- Partners (×1): not an answer: Partners is an unrelated word, not a cache replacement policy.
+- Platform (×1): not an answer: Platform is a generic term, not a cache replacement policy.
+- Platform x86_64-unknown-linux-gnu (×1): not an answer: This is a compiler target triple, not a cache replacement policy.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is marketing text, not a cache replacement policy.
+- Preview (×1): not an answer: Preview is a generic UI term, not a cache replacement policy.
+- Pricing (×1): not an answer: Pricing is an unrelated web term, not a cache replacement policy.
+- Principles of Optimal Page Replacement (×1): not an answer: This is a paper or topic title rather than a specific named cache replacement policy.
+- Privacy (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Probabilistic prob (×1): not an answer: Too vague to be a specific named cache replacement policy.
+- Projects (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- Pull requests 5 (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- Python (×1): not an answer: A programming language, not a cache replacement policy.
+- Python's struct module (×1): not an answer: A Python standard library module, not a cache replacement policy.
+- QD-LP qdlp (×1): the model's name 'QD-LP' is already in the bank: QD-LP (Quickly Demote, Lazy Promote) is a cache replacement policy implemented in libCacheSim.
+- README (×1): not an answer: A documentation file, not a cache replacement policy.
+- README.md (×1): not an answer: A documentation file, not a cache replacement policy.
+- Raw (×1): not an answer: GitHub UI button text, not a cache replacement policy.
+- Reload (×1): not an answer: A browser/UI action, not a cache replacement policy.
+- Report repository (×1): not an answer: GitHub UI text, not a cache replacement policy.
+- Resource center (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Rust (×1): not an answer: A programming language, not a cache replacement policy.
+- Rust Rust website (×1): not an answer: Website text, not a cache replacement policy.
+- Rust by Example (×1): not an answer: A Rust programming book, not a cache replacement policy.
+- Rust website (×1): not an answer: Website text, not a cache replacement policy.
+- Rustdoc JSON (×1): not an answer: A documentation output format, not a cache replacement policy.
+- S3-FIFO s3fifo (×1): the model's name 'S3-FIFO' is already in the bank: S3-FIFO is a FIFO-based cache replacement algorithm introduced at SOSP 2023.
+- S4-FIFO s4fifo (×1): the model's name 'S4-FIFO' is already in the bank: S4-FIFO is a multi-queue FIFO cache replacement policy.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: GitHub UI text, not a cache replacement policy.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: GitHub UI text, not a cache replacement policy.
+- Security (×1): not an answer: GitHub UI navigation text, not a cache replacement policy.
+- Security and quality (×1): not an answer: GitHub UI text, not a cache replacement policy.
+- Security policy (×1): not an answer: A security policy governs access control or permissions, not cache eviction.
+- See all industries (×1): not an answer: Website navigation or marketing copy, not a cache replacement policy.
+- Shared memory acquired through shm_open (×1): not an answer: Describes POSIX shared memory IPC rather than a cache eviction algorithm.
+- Shorthand URLs (×1): not an answer: A URL formatting concept, not a cache replacement policy.
+- Sieve sieve (×1): the model's name 'SIEVE' is already in the bank: SIEVE is a turn-key FIFO-based cache eviction algorithm introduced in NSDI 2024.
+- Sign up (×1): not an answer: Website UI text, not a cache replacement policy.
+- Simulate a cache on a trace and compare algorithms (×1): not an answer: Describes running a cache simulator rather than a named eviction policy.
+- Simulate an LLM prefix (×1): not an answer: Describes a simulation task rather than a cache replacement policy.
+- Size size (×1): the model's name 'Size' is already in the bank: Size is a classic web-cache replacement policy that evicts the largest object first.
+- SizeProbabilistic (×1): **to the Inbox** as SizeProbabilistic (heisenbug): SizeProbabilistic is a size-based probabilistic cache eviction policy implemented in cache simulators like libCacheSim.
+- SizeProbabilistic sizeProbabilistic (×1): the model's name 'SizeProbabilistic' is **in the Inbox only: still rejected in play**: SizeProbabilistic is a size-based probabilistic cache eviction policy implemented in cache simulators like libCacheSim.
+- Skip to content (×1): not an answer: Web accessibility navigation link text, not a cache replacement policy.
+- Small and medium teams (×1): not an answer: Marketing copy, not a cache replacement policy.
+- Solaris (×1): not an answer: Solaris is an operating system, not a cache replacement policy.
+- Source (×1): not an answer: A generic term or UI label, not a cache replacement policy.
+- Standard Library API Reference (×1): not an answer: Documentation link text, not a cache replacement policy.
+- Star 367 (×1): not an answer: GitHub UI text showing a star count, not a cache replacement policy.
+- Startups (×1): not an answer: Marketing or navigation text, not a cache replacement policy.
+- Static analysis (×1): not an answer: A program analysis technique, not a cache replacement policy.
+- Status (×1): not an answer: A generic word or UI label, not a cache replacement policy.
+- Support Customer support (×1): not an answer: Website navigation text, not a cache replacement policy.
+- Technical Report 1338 (×1): not an answer: A document identifier rather than a named cache replacement policy.
+- Terms (×1): not an answer: Website legal/UI text, not a cache replacement policy.
+- Test with a generated uniform or Zipf workload (×1): not an answer: Describes a benchmark workload rather than a cache replacement policy.
+- The Book (×1): not an answer: A generic title or documentation link, not a cache replacement policy.
+- The Cargo Guide (×1): not an answer: Documentation title, not a cache replacement policy.
+- Training (×1): not an answer: Generic term, not a cache replacement policy.
+- Trending repos (×1): not an answer: GitHub UI label, not a cache replacement policy.
+- Trust Center (×1): not an answer: Security portal name, not a cache replacement policy.
+- Try my own eviction algorithm without touching libCacheSim (×1): not an answer: Documentation heading from libCacheSim, not a named policy.
+- Try your own algorithm (×1): not an answer: Documentation phrase, not a named cache replacement policy.
+- Type (×1): not an answer: Generic computing term, not a cache replacement policy.
+- Understand what a trace looks like (×1): not an answer: Documentation heading, not a cache replacement policy.
+- Using your own trace (×1): not an answer: Documentation heading, not a cache replacement policy.
+- View all files (×1): not an answer: GitHub UI button text, not a cache replacement policy.
+- Virtual memory (×1): not an answer: OS memory management abstraction, not a cache replacement policy.
+- WTinyLFU wtinylfu (×1): the model's name 'W-TinyLFU' is already in the bank: Window TinyLFU is a well-known cache eviction/admission policy used in Caffeine.
+- Why GitHub (×1): not an answer: GitHub navigation link, not a cache replacement policy.
+- Working set (×1): not an answer: A program locality model rather than a specific cache eviction policy.
+- a family of caching algorithms (×1): not an answer: Descriptive phrase, not a named cache replacement policy.
+- add one to the library (×1): not an answer: Documentation phrase, not a cache replacement policy.
+- algorithm (×1): not an answer: Generic term, not a named cache replacement policy.
+- algorithms (×1): not an answer: Generic term, not a named cache replacement policy.
+- amortized analysis (×1): not an answer: Complexity analysis technique, not a cache replacement policy.
+- antichains (×1): not an answer: Order-theory concept, not a cache replacement policy.
+- arc.md (×1): not an answer: A markdown filename rather than the ARC policy name itself.
+- associativity (×1): not an answer: Hardware cache organization property, not a replacement policy.
+- available on Hugging Face (×1): not an answer: Descriptive phrase, not a cache replacement policy.
+- benchmark (×1): not an answer: Evaluation term, not a cache replacement policy.
+- binary (×1): not an answer: Generic computing term, not a cache replacement policy.
+- binary decision diagrams (×1): not an answer: A data structure for representing Boolean functions, not a cache replacement policy.
+- binary tree (×1): not an answer: A general-purpose tree data structure, not a cache replacement policy.
+- block devices (×1): not an answer: An OS storage abstraction, not a cache replacement policy.
+- brk (×1): not an answer: A Unix system call for adjusting the heap break, not a cache replacement policy.
+- build dependencies (×1): not an answer: A software build concept, not a cache replacement policy.
+- cache (×1): not an answer: The caching mechanism itself rather than a replacement policy.
+- cache coherence (×1): not an answer: A consistency property/protocol for shared-memory caches, not an eviction policy.
+- cache datasets (×1): not an answer: A generic phrase for cached data collections, not a replacement policy.
+- cache lines (×1): not an answer: The fixed-size blocks of data in a cache, not a replacement policy.
+- cache pollution (×1): not an answer: A phenomenon where low-value items displace useful ones, not a replacement policy.
+- cache size (×1): not an answer: A cache configuration parameter, not a replacement policy.
+- cache thrashing (×1): not an answer: A performance degradation phenomenon, not a replacement policy.
+- cache-simulation (×1): not an answer: The act or tool of simulating caches, not a replacement policy.
+- cache-simulator (×1): not an answer: A tool for simulating cache behavior, not a replacement policy.
+- cacheMon/cache_dataset (×1): not an answer: A repository or dataset identifier, not a cache replacement policy.
+- cache_dataset (×1): not an answer: A dataset identifier, not a cache replacement policy.
+- cachebench (×1): not an answer: A cache benchmarking tool, not a replacement policy.
+- cachekit-0.7.0 (×1): not an answer: A software package release, not a cache replacement policy.
+- cachelib (×1): not an answer: Meta's C++ caching library, not a specific replacement policy.
+- cachesim (×1): not an answer: A cache simulator tool, not a replacement policy.
+- cachesim guide (×1): not an answer: Documentation for a cache simulator, not a replacement policy.
+- car.md (×1): not an answer: A Markdown filename rather than the name of a cache replacement policy.
+- citation needed (×1): not an answer: An editorial tag, not a cache replacement policy.
+- clairvoyant (×1): **to the Inbox** as Clairvoyant (race): Another name for Belady's optimal replacement policy, which evicts the item needed farthest in the future.
+- clang-format (×1): not an answer: A code formatting tool, not a cache replacement policy.
+- clang-tidy (×1): not an answer: clang-tidy is a C++ linter tool, not a cache replacement policy.
+- clang-tidy-ignore (×1): not an answer: clang-tidy-ignore is a linter configuration/ignore file, not a cache replacement policy.
+- clarification needed (×1): not an answer: This is a review or issue label, not a cache replacement policy.
+- clarify the section (×1): not an answer: This is a documentation/review phrase, not a cache replacement policy.
+- clock-pro.md (×1): not an answer: clock-pro.md is a markdown filename rather than the name of the CLOCK-Pro policy.
+- clock.md (×1): not an answer: clock.md is a markdown filename rather than the name of the CLOCK policy.
+- complexity classes (×1): not an answer: Complexity classes are a theoretical computer science concept, not a cache replacement policy.
+- computational complexity theory (×1): not an answer: Computational complexity theory is a subfield of computer science, not a cache replacement policy.
+- computer (×1): not an answer: A computer is a machine, not a cache replacement policy.
+- computer program (×1): not an answer: A computer program is a general software term, not a cache replacement policy.
+- computing (×1): not an answer: Computing is a general field, not a cache replacement policy.
+- confusing or unclear (×1): not an answer: This is a feedback phrase, not a cache replacement policy.
+- content delivery networks (×1): not an answer: Content delivery networks are distributed caching architectures, not a cache replacement policy.
+- context switch (×1): not an answer: A context switch is an OS process-switching mechanism, not a cache replacement policy.
+- csv (×1): not an answer: CSV is a data file format, not a cache replacement policy.
+- data structure (×1): not an answer: A data structure is a general programming concept, not a cache replacement policy.
+- data/ (×1): not an answer: data/ is a directory path, not a cache replacement policy.
+- datasets (×1): not an answer: Datasets are collections of data, not a cache replacement policy.
+- debugging guide (×1): not an answer: A debugging guide is a document, not a cache replacement policy.
+- delimiter (×1): not an answer: A delimiter is a separator character or token, not a cache replacement policy.
+- deterministic algorithm (×1): not an answer: A deterministic algorithm is a general class of algorithms, not a cache replacement policy.
+- dirty bits (×1): not an answer: Dirty bits are metadata flags indicating modified cache/page state, not a replacement policy itself.
+- doc (×1): not an answer: doc is a file or directory name for documentation, not a cache replacement policy.
+- doc/adoption.md (×1): not an answer: doc/adoption.md is a file path, not a cache replacement policy.
+- dockerfile (×1): not an answer: A Dockerfile is a container build script, not a cache replacement policy.
+- docs.rs (×1): not an answer: docs.rs is the Rust crate documentation host, not a cache replacement policy.
+- docs.rs About docs.rs (×1): not an answer: This is a documentation page title rather than a cache replacement policy.
+- documentation index (×1): not an answer: A documentation index is a navigation page, not a cache replacement policy.
+- doi (×1): not an answer: DOI stands for Digital Object Identifier, not a cache replacement policy.
+- editorconfig (×1): not an answer: EditorConfig is a file format for defining coding styles, not a cache replacement policy.
+- examples (×1): not an answer: Examples is a generic documentation section, not a cache replacement policy.
+- extending libCacheSim (×1): not an answer: This is a guide or section title for the libCacheSim simulator, not a cache replacement policy.
+- fifo.md (×1): not an answer: fifo.md is a Markdown documentation filename rather than the name of a cache replacement policy.
+- file system (×1): not an answer: A file system is a storage organization layer, not a cache replacement policy.
+- full duplex (×1): not an answer: Full duplex is a bidirectional communication mode, not a cache replacement policy.
+- full list (×1): not an answer: Full list is a generic heading, not a cache replacement policy.
+- garbage collection (×1): not an answer: Garbage collection is an automatic memory management mechanism, not a cache replacement policy.
+- gitignore (×1): not an answer: gitignore is a Git configuration file for untracked files, not a cache replacement policy.
+- has-header (×1): not an answer: has-header is a UI or markup identifier, not a cache replacement policy.
+- hash tables (×1): not an answer: Hash tables are a data structure, not a cache replacement policy.
+- heap (×1): not an answer: A heap is a data structure or memory region, not a cache replacement policy.
+- heap-lfu.md (×1): not an answer: heap-lfu.md is a Markdown documentation filename rather than a named cache replacement policy.
+- information-centric networking (×1): not an answer: Information-centric networking is a network architecture paradigm, not a cache replacement policy.
+- install guide (×1): not an answer: An install guide is documentation, not a cache replacement policy.
+- journaling (×1): not an answer: Journaling is a file system or database crash-recovery technique, not a cache replacement policy.
+- kernel (×1): not an answer: A kernel is the core component of an operating system, not a cache replacement policy.
+- latency (×1): not an answer: Latency is a performance metric, not a cache replacement policy.
+- lcp (×1): not an answer: LCP typically refers to Largest Contentful Paint or Longest Common Prefix, not a cache replacement policy.
+- lcp format (×1): not an answer: lcp format is not a recognized cache replacement policy.
+- lcs (×1): not an answer: LCS typically refers to Longest Common Subsequence, not a cache replacement policy.
+- lfu.md (×1): not an answer: This is a Markdown filename rather than a named cache replacement policy.
+- libCacheSim (×1): not an answer: libCacheSim is a cache simulation library, not a replacement policy.
+- libCacheSim-node (×1): not an answer: This is a Node.js binding package for libCacheSim, not a replacement policy.
+- libCacheSim-python README (×1): not an answer: This is a documentation file for libCacheSim's Python bindings, not a replacement policy.
+- libCacheSim.cmake.in (×1): not an answer: This is a CMake configuration template file, not a replacement policy.
+- libCacheSim.pc.in (×1): not an answer: This is a pkg-config template file, not a replacement policy.
+- libcachesim.com (×1): not an answer: This is a website domain, not a cache replacement policy.
+- library guide (×1): not an answer: This is a generic documentation phrase, not a named cache replacement policy.
+- lifo.md (×1): not an answer: This is a Markdown filename rather than a named cache replacement policy.
+- linked list (×1): not an answer: A linked list is a data structure, not a cache replacement policy.
+- locality (×1): not an answer: Locality is a memory access property, not a cache replacement policy.
+- lru-k.md (×1): not an answer: This is a Markdown filename rather than a named cache replacement policy.
+- lru.md (×1): not an answer: This is a Markdown filename rather than a named cache replacement policy.
+- machine learning (×1): not an answer: Machine learning is a broad field, not a specific named cache replacement policy.
+- management (×1): not an answer: Management is a generic term, not a named cache replacement policy.
+- markov chains (×1): not an answer: Markov chains are a mathematical model, not a named cache replacement policy.
+- medium-term scheduler (×1): not an answer: A medium-term scheduler is an OS process scheduler, not a cache replacement policy.
+- memcached (×1): not an answer: Memcached is a distributed caching system, not a replacement policy.
+- memory partition (×1): not an answer: Memory partitioning is a memory allocation concept, not a cache replacement policy.
+- mfu.md (×1): not an answer: This is a Markdown filename rather than a named cache replacement policy.
+- miss (×1): not an answer: A cache miss is a lookup outcome, not a cache replacement policy.
+- mmap ed (×1): not an answer: This refers to memory-mapped I/O (mmap), not a cache replacement policy.
+- mru.md (×1): not an answer: This is a Markdown filename rather than a named cache replacement policy.
+- multi-pass compiler (×1): not an answer: A multi-pass compiler is a compiler architecture, not a cache replacement policy.
+- node (×1): not an answer: Node is a generic data structure or runtime term, not a cache replacement policy.
+- nru.md (×1): not an answer: A documentation filename rather than the NRU policy itself.
+- null pointer (×1): not an answer: A programming concept/error, not a cache replacement policy.
+- obj-id-col (×1): not an answer: A trace/simulator configuration flag, not a cache replacement policy.
+- obj-id-is-num (×1): not an answer: A trace/simulator configuration flag, not a cache replacement policy.
+- obj-size-col (×1): not an answer: A trace/simulator configuration flag, not a cache replacement policy.
+- online algorithms (×1): not an answer: A broad class of algorithms rather than a specific cache replacement policy.
+- online problem (×1): not an answer: A theoretical problem formulation, not a cache replacement policy.
+- operating system (×1): not an answer: System software, not a cache replacement policy.
+- operating systems (×1): not an answer: System software, not a cache replacement policy.
+- optimizing (×1): not an answer: A general activity, not a cache replacement policy.
+- optional build flag (×1): not an answer: A build configuration concept, not a cache replacement policy.
+- oracle traces and zero-size requests (×1): not an answer: A benchmarking/trace topic, not a cache replacement policy.
+- oracleGeneral (×1): not an answer: A trace format name, not a cache replacement policy.
+- our paper (×1): not an answer: A generic phrase, not a cache replacement policy.
+- overhead (×1): not an answer: A performance metric, not a cache replacement policy.
+- page cache (×1): not an answer: An OS caching subsystem, not a replacement policy.
+- page fault (×1): not an answer: A memory management exception, not a cache replacement policy.
+- page table (×1): not an answer: A virtual memory data structure, not a cache replacement policy.
+- paging (×1): not an answer: A memory management scheme, not a specific cache replacement policy.
+- perceptrons (×1): not an answer: A general machine learning model, not a named cache replacement policy.
+- performance (×1): not an answer: A general system metric, not a cache replacement policy.
+- physical address (×1): not an answer: A memory addressing concept, not a cache replacement policy.
+- pipes (×1): not an answer: An inter-process communication mechanism, not a cache replacement policy.
+- plugin guide (×1): not an answer: A documentation section, not a cache replacement policy.
+- random access (×1): not an answer: A memory access pattern, not a cache replacement policy.
+- random.md (×1): not an answer: A documentation filename rather than a cache replacement policy.
+- readthedocs.yaml (×1): not an answer: A Read the Docs configuration file, not a cache replacement policy.
+- reference count (×1): not an answer: A memory management technique for tracking object references, not a cache eviction policy.
+- references.md (×1): not an answer: A documentation filename rather than a cache replacement policy.
+- replacement algorithm (×1): not an answer: A generic category description rather than a specific named policy.
+- requirements.txt (×1): not an answer: A Python package dependency file, not a cache replacement policy.
+- roadmap (×1): not an answer: A project planning document, not a cache replacement policy.
+- s3-fifo.md (×1): not an answer: A documentation filename rather than the S3-FIFO policy itself.
+- scripts/ (×1): not an answer: A directory path, not a cache replacement policy.
+- scripts/debug.sh (×1): not an answer: A shell script path, not a cache replacement policy.
+- scripts/traceAnalysis/ (×1): not an answer: A directory path, not a cache replacement policy.
+- self-tuning (×1): not an answer: A generic property of adaptive algorithms rather than a named cache replacement policy.
+- shm_open (×1): not an answer: A POSIX function for opening shared memory objects, not a cache replacement policy.
+- sieve-cache (×1): the model's name 'SIEVE' is already in the bank: SIEVE is a modern cache eviction algorithm (NSDI 2024) using a moving hand over a FIFO queue.
+- simulation (×1): not an answer: An evaluation method rather than a cache replacement policy.
+- slru.md (×1): not an answer: A documentation filename rather than the SLRU policy itself.
+- sshyncignore (×1): not an answer: An ignore-pattern file, not a cache replacement policy.
+- stable storage (×1): not an answer: A fault-tolerance storage abstraction, not a cache replacement policy.
+- stack (×1): not an answer: A general data structure, not a named cache replacement policy.
+- stochastic (×1): not an answer: A generic adjective rather than a named cache replacement policy.
+- streaming (×1): not an answer: A data access pattern rather than a cache replacement policy.
+- syn (×1): not an answer: A TCP packet flag, not a cache replacement policy.
+- synthetic traces (×1): not an answer: Artificial workload data used for benchmarking, not a cache replacement policy.
+- temporal difference learning (×1): not an answer: A reinforcement learning method, not a named cache replacement policy.
+- the clairvoyant algorithm (×1): **to the Inbox** as Clairvoyant algorithm (race): Another name for Belady's optimal (MIN) page replacement algorithm, which evicts the item used furthest in the future.
+- the talk page (×1): not an answer: Refers to a wiki discussion page, not a cache replacement policy.
+- time-col (×1): not an answer: Not a recognized cache replacement policy.
+- tmpfs (×1): not an answer: A temporary in-memory filesystem, not a cache replacement policy.
+- trace analysis (×1): not an answer: A performance or debugging technique, not a cache replacement policy.
+- trace path (×1): not an answer: Not a cache replacement policy.
+- trace type (×1): not an answer: Not a cache replacement policy.
+- trace utilities (×1): not an answer: Refers to tracing tools rather than a cache replacement policy.
+- traceConv (×1): not an answer: A trace conversion utility, not a cache replacement policy.
+- trees (×1): not an answer: A generic data structure category, not a named cache replacement policy.
+- txt (×1): not an answer: A plain-text file extension, not a cache replacement policy.
+- user-space (×1): not an answer: An OS privilege/memory region, not a cache replacement policy.
+- version.txt (×1): not an answer: A filename, not a cache replacement policy.
+- virtual address space (×1): not an answer: A memory addressing concept, not a cache replacement policy.
+- virtual memory (×1): not an answer: An OS memory management mechanism, not a specific cache replacement policy.
+- vscsi (×1): not an answer: Virtual SCSI storage interface, not a cache replacement policy.
+- working set (×1): **to the Inbox** as Working Set (leak): Denning's classic OS page replacement policy that evicts pages outside the active working set.
+- worst-case execution time (×1): not an answer: A real-time systems timing metric (WCET), not a cache replacement policy.
+- x86 (×1): not an answer: A CPU instruction set architecture, not a cache replacement policy.
+- x86-64 (×1): not an answer: A 64-bit CPU architecture, not a cache replacement policy.
+- x86_64-unknown-linux-gnu (×1): not an answer: A compiler target triple, not a cache replacement policy.

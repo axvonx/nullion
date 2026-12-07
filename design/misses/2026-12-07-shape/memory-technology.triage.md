@@ -1,0 +1,143 @@
+# Missed-guess triage: memory-technology.md (2026-12-07)
+
+## memory-technology · Name a computer memory technology
+
+- Compact Disc Digital Audio (×1): **in the Inbox only: still rejected in play until promoted**
+- Content-addressable memory (×1): already in the bank
+- DNA digital data storage (×1): **in the Inbox only: still rejected in play until promoted**
+- EDO DRAM (×1): **in the Inbox only: still rejected in play until promoted**
+- Electronic quantum holography (×1): **in the Inbox only: still rejected in play until promoted**
+- Holographic Versatile Disc (×1): **in the Inbox only: still rejected in play until promoted**
+- Holographic data storage (×1): **in the Inbox only: still rejected in play until promoted**
+- LaserDisc (×1): **in the Inbox only: still rejected in play until promoted**
+- MOS memory floating-gate (×1): **in the Inbox only: still rejected in play until promoted**
+- NVDIMM (×1): already in the bank
+- NvSRAM (×1): **in the Inbox only: still rejected in play until promoted**
+- PROM EPROM (×1): **in the Inbox only: still rejected in play until promoted**
+- Programmable metallization cell (×1): already in the bank
+- Resistive random-access memory (×1): **in the Inbox only: still rejected in play until promoted**
+- Solid-state hybrid drive (×1): **in the Inbox only: still rejected in play until promoted**
+- Storage area network (×1): **in the Inbox only: still rejected in play until promoted**
+- SxS (×1): **in the Inbox only: still rejected in play until promoted**
+- Vision Electronic Recording Apparatus (×1): **in the Inbox only: still rejected in play until promoted**
+- XDR DRAM (×1): already in the bank
+- flip-flop (×1): **in the Inbox only: still rejected in play until promoted**
+- /doc (×1): not an answer: A slash-prefixed path or command fragment, not a memory technology.
+- 2025–present global memory supply shortage (×1): not an answer: A market event, not a named storage technology.
+- 3D optical data storage Optical disc (×1): not an answer: Two page headings merged together; 3D optical data storage is a category, not a single named technology.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: Alphabet page text, not a technology.
+- Antiquity (×1): not an answer: A word meaning ancient times, not a storage technology.
+- BD-R XL (×1): **to the Inbox** as BD-R XL (race): Blu-ray Disc recordable XL, a real write-once optical storage format.
+- BD-RE XL (×1): **to the Inbox** as BD-RE XL (race): Blu-ray Disc rewritable XL, a real rewritable optical storage format.
+- Byte (×1): not an answer: A unit of data size, not a memory technology.
+- Cache (×1): **to the Inbox** as Cache (off-by-one): Cache memory is a widely known fast memory technology used to store data in a computer.
+- Computer memory and data storage types (×1): not an answer: A generic article title, not a named technology.
+- DRAM SDRAM DDR SDRAM DDR (×1): not an answer: A run-together list of several real technologies, not a single named instance.
+- DVD+R DL (×1): **to the Inbox** as DVD+R DL (race): DVD+R Dual Layer, a real recordable optical disc format.
+- DVD-R DL (×1): **to the Inbox** as DVD-R DL (race): DVD-R Dual Layer, a real recordable optical disc format.
+- Data compression (×1): not an answer: A data-processing technique, not a storage technology.
+- Data validation and reconciliation (×1): not an answer: A data-quality process, not a storage technology.
+- DataPlay (×1): **to the Inbox** as DataPlay (heisenbug): DataPlay was a real small optical disc format from the early 2000s.
+- Digital rights management (×1): not an answer: An access-control concept, not a storage technology.
+- Discontinued (×1): not an answer: A status word, not a technology.
+- Distributed file system for cloud (×1): not an answer: A generic category description, not a named technology.
+- Dual-ported RAM Video RAM (×1): not an answer: Two real memory types run together into one string, so it is not a single named instance.
+- Early-stage NVRAM FeRAM ReRAM FeFET memory (×1): not an answer: A run-together list of emerging memory types, not a single named instance.
+- Edge-notched card (×1): not an answer: A manual punched-card style filing medium, not a computer memory technology.
+- Encryption (×1): not an answer: A security technique, not a storage technology.
+- Floptical (×1): **to the Inbox** as Floptical (race): Floptical was a real hybrid floppy-optical disk format from the 1990s.
+- Fundamental storage technologies (×1): not an answer: A generic section heading, not a named technology.
+- Gen-Z (×1): not an answer: Gen-Z is a memory-semantic interconnect standard, not a data storage technology.
+- HD DVD (×1): **to the Inbox** as HD DVD (npe): HD DVD was a high-definition optical disc storage format developed by Toshiba and NEC.
+- Hardware cache CPU cache (×1): the model's name 'CPU cache' is already in the bank: CPU cache is a named, fast memory technology inside processors; the guess merges a generic phrase with it.
+- Holographic data storage Electronic quantum holography (×1): the model's name 'Holographic data storage' is **in the Inbox only: still rejected in play**: Holographic data storage is a real optical storage technology; electronic quantum holography is a microscopy technique, not storage.
+- IBM 602 (×1): not an answer: The IBM 602 was a calculating punch machine, not a memory technology.
+- MD Data (×1): **to the Inbox** as MD Data (heisenbug): MD Data was a Sony MiniDisc-based data storage format.
+- MO disc (×1): **to the Inbox** as Magneto-optical disc (leak): Magneto-optical discs are a real rewritable storage medium, commonly abbreviated MO.
+- Magnetic recording Magnetic storage (×1): the model's name 'Magnetic recording' is **in the Inbox only: still rejected in play**: Magnetic recording is a named data storage technique; the trailing phrase is a generic category.
+- Magnetic storage (×1): not an answer: This is a generic category rather than a named technology.
+- Magnetic storage media (×1): not an answer: This is a generic category of media rather than a named technology.
+- Magnetic-tape data storage (×1): **to the Inbox** as Magnetic-tape data storage (npe): Magnetic tape is a real, long-established data storage technology.
+- Magneto-optic Kerr effect (×1): not an answer: The Kerr effect is a physical phenomenon used to read magneto-optical media, not a storage technology.
+- Memory card Memory Stick (×1): the model's name 'Memory Stick' is **in the Inbox only: still rejected in play**: Memory Stick is a real Sony flash memory card format; the leading phrase is generic.
+- Microform (×1): **to the Inbox** as Microform (race): Microform (microfilm and microfiche) is a real photographic data storage medium.
+- MiniDisc (×1): **to the Inbox** as MiniDisc (npe): MiniDisc is a real Sony magneto-optical data storage format.
+- Nano-RAM (×1): the model's name 'NRAM' is already in the bank: NRAM (Nano-RAM) is a real nanotube-based non-volatile memory technology developed by Nantero.
+- Network-attached storage (×1): not an answer: NAS is a storage architecture rather than a memory technology.
+- Network-attached storage Storage area network (×1): not an answer: NAS and SAN are storage architectures rather than memory technologies.
+- Networked storage (×1): not an answer: This is a generic architecture category rather than a named technology.
+- NoRMA (×1): **to the Inbox** (judge unsure) as NoRMA (heisenbug): I do not recognise this as a named memory or storage technology, so a reviewer should check it.
+- Non-RAID drive architectures (×1): not an answer: This is a generic category of drive configurations rather than a named technology.
+- Non-volatile random-access memory (×1): the model's name 'NVRAM' is already in the bank: NVRAM is a recognised class of memory technology that retains data without power.
+- Offset (×1): not an answer: Offset is a general addressing concept, not a memory technology.
+- Optical mark recognition (×1): not an answer: Optical mark recognition is a data input method for reading marks, not a storage technology.
+- Paper data storage (×1): not an answer: This is a generic category; specific paper formats such as punched cards would be named instances.
+- Persistent data structure (×1): not an answer: A programming concept for immutable data, not a named memory technology.
+- Phison (×1): not an answer: A company that makes SSD controllers, not a storage technology.
+- Professional Disc (×1): **to the Inbox** as Professional Disc (leak): Sony's optical disc format (XDCAM-era) used to store data.
+- Pumping (×1): not an answer: A generic electronics term, not a named memory technology.
+- Racetrack (×1): the model's name 'Racetrack memory' is already in the bank: IBM's experimental magnetic domain-wall memory, proposed by Stuart Parkin.
+- Read–modify–write (×1): not an answer: A memory access operation, not a technology.
+- Related technologies (×1): not an answer: Wiki page section text, not a technology.
+- Robotics (×1): not an answer: A field of engineering, unrelated to memory.
+- SRAM 1T-SRAM (×1): the model's name '1T-SRAM' is already in the bank: MoSys's single-transistor SRAM-like embedded memory technology.
+- Semiconductor memory (×1): not an answer: A general category, not a named technology.
+- Subpages of this template (×1): not an answer: Wiki page navigation text.
+- Template:Memory types/doc (×1): not an answer: A wiki template page title, not a technology.
+- Ternary (×1): not an answer: A number system; not a named memory technology on its own.
+- This list may not reflect recent changes (×1): not an answer: Wiki page notice text.
+- Track (×1): not an answer: A generic storage unit, not a named technology.
+- Tryte (×1): not an answer: A unit of ternary data, not a storage technology.
+- Uncommon storage technologies (×1): not an answer: A section heading, not a technology.
+- Writing on papyrus (×1): not an answer: Ancient writing, not a computer memory technology.
+- as of? (×1): not an answer: Page text fragment, not a technology.
+- battery (×1): not an answer: A power source, not a memory technology by itself.
+- benchmarks (×1): not an answer: Performance tests, not a storage technology.
+- bit (×1): not an answer: A unit of data, not a technology.
+- bytes (×1): not an answer: A unit of data, not a technology.
+- capacitors (×1): not an answer: A component, not a named memory technology.
+- cards (×1): **to the Inbox** (judge unsure) as cards (leak): Possibly punched cards, but the guess is too vague to confirm.
+- category (×1): not an answer: A taxonomy word, not a named memory technology.
+- chip (×1): not an answer: A generic hardware term, not a named memory technology.
+- components (×1): not an answer: A generic hardware term, not a named memory technology.
+- computer (×1): not an answer: Refers to the whole machine, not a memory technology.
+- create (×1): not an answer: A verb, not a memory technology.
+- crystalline (×1): not an answer: An adjective; it names no specific memory technology on its own.
+- data storage (×1): not an answer: A generic category, not a named technology.
+- debuggers (×1): not an answer: Software tools, not memory technologies.
+- dielectric (×1): not an answer: A material property term, not a named memory technology.
+- disk storage (×1): not an answer: A generic category of storage, not a specific named technology.
+- documentation (×1): not an answer: Not a memory technology.
+- ferroelectric (×1): the model's name 'FeRAM' is already in the bank: Partial name for ferroelectric RAM (FeRAM/FRAM), a named non-volatile memory technology.
+- floating-gate (×1): **to the Inbox** as Floating-gate transistor (leak): Floating-gate transistors are the storage cell in EPROM, EEPROM and flash memory.
+- floating-gate transistors (×1): the model's name 'Floating-gate transistor' is **in the Inbox only: still rejected in play**: Floating-gate transistors are the storage cell in EPROM, EEPROM and flash memory.
+- httperf (×1): not an answer: httperf is an HTTP benchmarking tool, not a memory technology.
+- instructions (×1): not an answer: Instructions are what a CPU executes, not a storage technology.
+- magnetic tunnel junctions (×1): **to the Inbox** as Magnetic tunnel junction (race): Magnetic tunnel junctions are the storage element in MRAM.
+- memory (×1): not an answer: Too generic; it names the category, not a specific technology.
+- mercury (×1): **to the Inbox** as Mercury delay line memory (race): Mercury delay line memory was an early acoustic storage technology used in 1940s–50s computers.
+- metal–oxide–semiconductor (×1): the model's name 'MOS memory' is **in the Inbox only: still rejected in play**: MOS memory is the transistor-based technology family behind SRAM and DRAM.
+- metal–oxide–semiconductor field-effect transistors (×1): not an answer: MOSFETs are a general transistor type, not a named memory technology.
+- mirror (×1): not an answer: Mirroring is a redundancy scheme, not a named memory technology.
+- non-volatile (×1): not an answer: Non-volatile is a property of memory, not a named technology.
+- paměť (×1): not an answer: Czech word for 'memory', not a named technology.
+- papyrus (×1): not an answer: Papyrus is an ancient writing medium, not a computer memory technology.
+- printed (×1): not an answer: An ordinary English word, not a memory technology.
+- purge (×1): not an answer: A cache or data-removal operation, not a named memory technology.
+- rebooted (×1): not an answer: A verb describing a system restart, not a memory technology.
+- removed (×1): not an answer: An ordinary English word, not a memory technology.
+- roll-to-roll (×1): not an answer: A manufacturing or processing method term, not a named memory technology.
+- semiconductor (×1): not an answer: A broad material category, not a specific named memory technology.
+- silicon-gate (×1): not an answer: A chip fabrication process term, not a named memory technology.
+- solid-state (×1): not an answer: A generic category adjective, not a specific named technology.
+- storage (×1): not an answer: A generic word, not a named technology.
+- swapfile (×1): not an answer: A paging file used by the OS for virtual memory, not a memory storage technology.
+- switches (×1): not an answer: A plural English word, not a memory technology.
+- thrashing (×1): not an answer: A performance problem from excessive paging, not a memory technology.
+- transcluded (×1): not an answer: A wiki markup term for embedding content, not a memory technology.
+- transducers (×1): not an answer: A generic device category, not a named memory technology.
+- view (×1): not an answer: An ordinary English word or database concept, not a memory technology.
+- vkernel (×1): not an answer: A virtual kernel concept (e.g. DragonFly BSD), not a memory storage technology.
+- volatile (×1): not an answer: A generic adjective for memory type, not a named technology.
+- x86 (×1): not an answer: A processor architecture family, not a memory technology.
+- { { Optical storage media } } (×1): not an answer: Unrendered template markup and a generic category, not a named memory technology.

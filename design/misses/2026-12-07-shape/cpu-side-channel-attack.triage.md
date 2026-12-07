@@ -1,0 +1,615 @@
+# Missed-guess triage: cpu-side-channel-attack.md (2026-12-07)
+
+## cpu-side-channel-attack · Name a CPU side-channel attack
+
+- 0.9.8s (×1): not an answer: A version-style string, not a named CPU side-channel attack.
+- 1.0.2q (×1): not an answer: An OpenSSL version string, not an attack name.
+- 1.1.0i (×1): not an answer: An OpenSSL version string, not an attack name.
+- 1.1.1b (×1): not an answer: An OpenSSL version string, not an attack name.
+- 2a (×1): not an answer: A bare label with no attack name.
+- 2b (×1): not an answer: A bare label with no attack name.
+- 2c (×1): not an answer: A bare label with no attack name.
+- 5a (×1): not an answer: A bare label with no attack name.
+- 5b (×1): not an answer: A bare label with no attack name.
+- A fourth variant (×1): not an answer: A phrase from a text, not an attack name.
+- AES (×1): not an answer: A cipher, not a named side-channel attack.
+- AMD said (×1): not an answer: Page text, not an attack name.
+- About (×1): not an answer: Website navigation text.
+- About AdChoices (×1): not an answer: Website navigation text.
+- About Red Hat (×1): not an answer: Website navigation text.
+- About Symposium Organizers (×1): not an answer: Website navigation text.
+- About Us (×1): not an answer: Website navigation text.
+- Abrishamchi et al (×1): not an answer: A paper citation fragment, not an attack name.
+- Abstract (×1): not an answer: Paper section heading, not an attack name.
+- Accessibility (×1): not an answer: Website navigation text.
+- Aciiçmez (×1): not an answer: A researcher's surname, not an attack name.
+- Activities (×1): not an answer: Website navigation text.
+- Aga et al (×1): not an answer: A paper citation fragment, not an attack name.
+- Agrawal et al (×1): not an answer: A paper citation fragment, not an attack name.
+- Agredo et al (×1): not an answer: A paper citation fragment, not an attack name.
+- Ahmad et al (×1): not an answer: A paper citation, not a named attack.
+- Ahmed et al (×1): not an answer: A paper citation, not a named attack.
+- Alahmadi et al (×1): not an answer: A paper citation, not a named attack.
+- Ali and Khan (×1): not an answer: A paper citation, not a named attack.
+- Ali et al (×1): not an answer: A paper citation, not a named attack.
+- Aljuffri et al (×1): not an answer: A paper citation, not a named attack.
+- All Product Docs (×1): not an answer: Website navigation text, not an attack.
+- All Products (×1): not an answer: Website navigation text, not an attack.
+- All policies and guidelines (×1): not an answer: Website navigation text, not an attack.
+- Anwar et al (×1): not an answer: A paper citation, not a named attack.
+- Application Security (×1): not an answer: A general field, not a named attack.
+- Artificial Intelligence (×1): not an answer: A general field, not a named attack.
+- Assumpção et al (×1): not an answer: A paper citation, not a named attack.
+- Asymmetric Crypto (×1): not an answer: A general cryptography category, not a named attack.
+- Asymmetric Cryptography (×1): not an answer: A general cryptography category, not a named attack.
+- Attack (×1): not an answer: A generic word, not a named attack.
+- Attend (×1): not an answer: Website text, not an attack.
+- Attend Registration Information (×1): not an answer: Website text, not an attack.
+- Awards and Recognition (×1): not an answer: Website text, not an attack.
+- BLISS (×1): not an answer: The name of a lattice signature scheme that was a target, not an attack name.
+- Back to Abstract (×1): not an answer: Website navigation text, not an attack.
+- Back to USENIX (×1): not an answer: Website navigation text, not an attack.
+- Backporting Policies (×1): not an answer: Website text, not an attack.
+- Banegas and Villanueva-Polanco (×1): not an answer: A paper citation, not a named attack.
+- Banegas et al (×1): not an answer: A paper citation, not a named attack.
+- Barham et al (×1): **to the Inbox** (judge unsure) as Barham et al (heisenbug): Author citation with no identifiable side-channel attack.
+- Barresi et al (×1): **to the Inbox** (judge unsure) as Barresi et al (heisenbug): Author citation with no identifiable side-channel attack.
+- Base (×1): not an answer: A generic word, not an attack.
+- Batina et al (×1): **to the Inbox** (judge unsure) as Batina et al (heisenbug): Author citation; cannot tie it to a specific named attack.
+- Battering RAM (×1): not an answer: A real attack, but a physical memory-bus fault-injection attack rather than a CPU microarchitectural side channel.
+- Baviskar et al (×1): **to the Inbox** (judge unsure) as Baviskar et al (heisenbug): Unrecognised author citation.
+- Bazm et al (×1): **to the Inbox** (judge unsure) as Bazm et al (heisenbug): Unrecognised author citation.
+- Bechtel and Yun (×1): **to the Inbox** (judge unsure) as Bechtel and Yun (heisenbug): Unrecognised author citation.
+- Bechtel et al (×1): **to the Inbox** (judge unsure) as Bechtel et al (heisenbug): Unrecognised author citation.
+- Bekaert et al (×1): **to the Inbox** (judge unsure) as Bekaert et al (heisenbug): Unrecognised author citation.
+- Benelhaouare et al (×1): **to the Inbox** (judge unsure) as Benelhaouare et al (heisenbug): Unrecognised author citation.
+- Bernstein (×1): **to the Inbox** as Bernstein (leak): Daniel J. Bernstein's 2005 cache-timing attack on AES, described in his paper.
+- Bhattacharya and Mukhopadhyay (×1): **to the Inbox** (judge unsure) as Bhattacharya and Mukhopadhyay (heisenbug): Unrecognised author citation.
+- Bhattacharya et al (×1): **to the Inbox** (judge unsure) as Bhattacharya et al (heisenbug): Unrecognised author citation.
+- Bhattacharyya et al (×1): **to the Inbox** (judge unsure) as Bhattacharyya et al (heisenbug): Unrecognised author citation.
+- Birds-of-a-Feather Sessions (×1): not an answer: An IETF meeting format, not an attack.
+- Bosman et al (×1): **to the Inbox** as Dedup Est Machina (race): Bosman et al. 2016 paper introducing Dedup Est Machina, a memory-deduplication timing side channel.
+- Branch (×1): not an answer: A generic term, not a named attack.
+- Branchless montgomery ladder (×1): not an answer: A constant-time countermeasure, not an attack.
+- Brasser et al (×1): **to the Inbox** as Software Grand Exposure (race): Brasser et al. 2017 paper on practical cache attacks against SGX enclaves.
+- Brier et al (×1): **to the Inbox** (judge unsure) as Brier et al (heisenbug): Unrecognised author citation.
+- Briongos et al (×1): **to the Inbox** (judge unsure) as Briongos et al (heisenbug): Possibly a cache-based attack paper, but I cannot confirm the named attack.
+- Bronchain et al (×1): **to the Inbox** (judge unsure) as Bronchain et al (heisenbug): Unrecognised author citation.
+- Brotzman et al (×1): **to the Inbox** (judge unsure) as Brotzman et al (heisenbug): Unrecognised author citation.
+- Browser Support Policy (×1): not an answer: A web-development policy document, not an attack.
+- Buffer Overflow (×1): not an answer: A memory-safety bug class, not a side-channel attack.
+- Bus Monitoring (×1): not an answer: A generic technique with no specific named attack behind it.
+- Business Continuity (×1): not an answer: A business management term, not a security attack.
+- Business Operations (×1): not an answer: A business term, not a security attack.
+- Butterworth et al (×1): **to the Inbox** (judge unsure) as Butterworth et al (heisenbug): An author citation; I cannot tell which paper or attack it refers to.
+- Buyer’s Guides (×1): not an answer: Shopping content, not an attack.
+- CBC-MAC-PAD (×1): not an answer: A cryptographic MAC construction, not a side-channel attack.
+- CLEFIA (×1): not an answer: A block cipher, not an attack.
+- CPU Side Channel Attack Index Page (×1): not an answer: Page title text, not a named attack.
+- CVE-2017-5715 (×1): **to the Inbox** as Spectre (CVE-2017-5715, variant 2) (leak): Spectre variant 2 (branch target injection), a cache-timing side-channel disclosed in 2018.
+- CVE-2017-5753 (×1): **to the Inbox** as Spectre (CVE-2017-5753, variant 1) (leak): Spectre variant 1 (bounds check bypass), a cache-timing side-channel.
+- CVE-2017-5754 (×1): **to the Inbox** as Meltdown (CVE-2017-5754) (npe): Meltdown, a transient-execution attack that leaks kernel memory through cache timing.
+- CVE-2018-12126 (×1): **to the Inbox** as Fallout (CVE-2018-12126) (heisenbug): Fallout (MSBDS), a microarchitectural store-buffer data sampling leak.
+- CVE-2018-12127 (×1): **to the Inbox** as RIDL (CVE-2018-12127) (heisenbug): RIDL (MLPDS), a microarchitectural load-port data sampling leak.
+- CVE-2018-12130 (×1): **to the Inbox** as ZombieLoad (CVE-2018-12130) (heisenbug): ZombieLoad (MFBDS), a fill-buffer data sampling leak.
+- CVE-2018-12207 (×1): not an answer: A machine-check denial-of-service bug, not an information-leaking side channel.
+- CVE-2018-15572 (×1): **to the Inbox** as SpectreRSB (CVE-2018-15572) (heisenbug): SpectreRSB, a Spectre-style attack that abuses the return stack buffer.
+- CVE-2018-3620 (×1): **to the Inbox** as L1 Terminal Fault (CVE-2018-3620) (leak): L1TF/Foreshadow-NG (OS/SMM variant), a speculative cache side-channel.
+- CVE-2018-3639 (×1): **to the Inbox** as Speculative Store Bypass (CVE-2018-3639) (leak): Spectre-NG, a speculative side-channel via store-to-load forwarding.
+- CVE-2018-3646 (×1): **to the Inbox** as L1 Terminal Fault VMM (CVE-2018-3646) (leak): Foreshadow-NG (VMM variant of L1TF), a speculative cache side-channel.
+- CVE-2018-3665 (×1): **to the Inbox** as LazyFP (CVE-2018-3665) (heisenbug): LazyFP, which leaks FPU state through lazy context switching.
+- CVE-2018-3693 (×1): **to the Inbox** as Bounds Check Bypass Store (CVE-2018-3693) (heisenbug): BCBS, a Spectre-style speculative side-channel variant.
+- CVE-2018-5390 (×1): not an answer: A network denial-of-service attack, not a microarchitectural side channel.
+- CVE-2018-5391 (×1): not an answer: A network denial-of-service attack, not a microarchitectural side channel.
+- CVE-2018-5407 (×1): **to the Inbox** as PortSmash (CVE-2018-5407) (heisenbug): PortSmash, a timing side-channel on SMT port contention.
+- CVE-2018-9056 (×1): **to the Inbox** (judge unsure) as CVE-2018-9056 (race): I cannot identify this CVE as a named microarchitectural side-channel attack, so it goes to review.
+- CVE-2019-11091 (×1): **to the Inbox** as MDSUM (CVE-2019-11091) (race): Microarchitectural Data Sampling Uncacheable Memory, a documented Intel side-channel attack disclosed in 2019.
+- CVE-2019-11135 (×1): **to the Inbox** as TSX Asynchronous Abort (TAA) (leak): Named transient-execution side channel (TAA) tied to CVE-2019-11135, disclosed by Intel.
+- CVE-2019-1125 (×1): the model's name 'SWAPGS attack' is already in the bank: Named Spectre-style speculative execution attack on the SWAPGS instruction, tied to CVE-2019-1125.
+- CVE-2019-7308 (×1): not an answer: This is a Linux kernel eBPF verifier flaw, not a CPU microarchitectural side channel.
+- Cache (×1): not an answer: A generic hardware component, not a named attack.
+- Cache Analysis (×1): not an answer: A generic technique category, not a named attack.
+- Cache Isolation Policies (×1): not an answer: A defensive design concept, not an attack.
+- Cache Partitioning (×1): not an answer: A mitigation technique, not an attack.
+- Cache Protections (×1): not an answer: A generic defence concept, not a named attack.
+- Cache Randomization (×1): not an answer: A mitigation technique, not an attack.
+- Cache Remapping (×1): not an answer: A mitigation technique, not a named attack.
+- Cache Timing Detection (×1): not an answer: A generic description of a class of attacks, not a named attack.
+- Cache bank (×1): not an answer: A hardware component, not a named attack.
+- Cache line (×1): not an answer: A hardware unit of cache storage, not an attack.
+- Call for Papers (×1): not an answer: Conference page text, not an attack.
+- Canella PDF (×1): not an answer: A document reference, not a named attack.
+- Canella et al (×1): not an answer: A citation of authors, not a named attack.
+- Carnà et al (×1): not an answer: A citation of authors, not a named attack.
+- Category (×1): not an answer: A generic label, not an attack.
+- Certification Index (×1): not an answer: Not an attack; unrelated to CPU side channels.
+- Chacon et al (×1): not an answer: A citation of authors, not a named attack.
+- Chawla et al (×1): not an answer: A citation of authors, not a named attack.
+- Chen (×1): not an answer: A surname only, not a named attack.
+- Chen et al (×1): not an answer: A citation of authors, not a named attack.
+- Cheng et al (×1): not an answer: A citation to authors, not a named side-channel attack.
+- Chiappetta et al (×1): **to the Inbox** (judge unsure) as Chiappetta et al (race): Looks like a citation to a paper I cannot place, so it may name an attack.
+- Chowdhuryy & Yao (×1): not an answer: A citation to authors, not a named side-channel attack.
+- Chowdhuryy and Yao (×1): not an answer: A citation to authors, not a named side-channel attack.
+- Chowdhuryy et al (×1): not an answer: A citation to authors, not a named side-channel attack.
+- Cimato et al (×1): not an answer: A citation to authors, not a named side-channel attack.
+- Cloosters et al (×1): **to the Inbox** (judge unsure) as Cloosters et al (race): Looks like a citation to a paper I cannot place, so it may name an attack.
+- Cloud Security (×1): not an answer: A security topic, not a named attack.
+- Code Execution (×1): not an answer: A generic category, not a named side-channel attack.
+- Code of Conduct (×1): not an answer: Page text, not an attack.
+- Cohen et al (×1): not an answer: A citation to authors, not a named side-channel attack.
+- Commercial Content (×1): not an answer: Page text, not an attack.
+- Community Discussions (×1): not an answer: Page text, not an attack.
+- Conference Policies (×1): not an answer: Page text, not an attack.
+- Conferences (×1): not an answer: Page text, not an attack.
+- Constant-Time Primitives (×1): not an answer: A defensive coding concept, not an attack.
+- Constant-Time RSA (×1): not an answer: An implementation countermeasure, not an attack.
+- Contact (×1): not an answer: Page text, not an attack.
+- Contact Red Hat (×1): not an answer: Page text, not an attack.
+- Contact Red Hat Support (×1): not an answer: Page text, not an attack.
+- Contribute to CSO (×1): not an answer: Page text, not an attack.
+- Conversion report (×1): not an answer: Not an attack.
+- Cookie Policy (×1): not an answer: Page text, not an attack.
+- Cool Stuff Store (×1): not an answer: Page text, not an attack.
+- Copyright (×1): not an answer: Page text, not an attack.
+- Copyright Notice (×1): not an answer: A legal notice, not a CPU side-channel attack.
+- Core Pinning (×1): not an answer: A CPU affinity or scheduling technique, not an attack.
+- Counter Detection (×1): not an answer: A generic defensive concept, not a named attack.
+- Counts (×1): not an answer: Not an attack name.
+- Course Index (×1): not an answer: Not an attack name.
+- Crane et al (×1): not an answer: An author citation without a named attack.
+- Critical Infrastructure (×1): not an answer: Not an attack name.
+- Cronin et al (×1): not an answer: An author citation without a named attack.
+- Crypto Protocol (×1): not an answer: A generic category, not a named attack.
+- Cryptographic Protocol (×1): not an answer: A generic category, not a named attack.
+- Cui et al (×1): not an answer: An author citation without a named attack.
+- Customer Portal Community (×1): not an answer: Not an attack name.
+- Customer Portal FAQ (×1): not an answer: Not an attack name.
+- Customer Portal Labs (×1): not an answer: Not an attack name.
+- Customer Service (×1): not an answer: Not an attack name.
+- DES (×1): not an answer: The Data Encryption Standard is a cipher, not an attack.
+- DRAM bank row (×1): not an answer: A memory-structure term, not a named attack.
+- Dai et al (×1): not an answer: An author citation without a named attack.
+- Dall et al (×1): not an answer: An author citation without a named attack.
+- Danial et al (×1): not an answer: An author citation without a named attack.
+- Das and Sen (×1): not an answer: Author names without a named attack.
+- Das et al (×1): not an answer: An author citation without a named attack.
+- Date (×1): not an answer: Not an attack name.
+- Deep Learning (×1): not an answer: A general technique, not a named attack.
+- Deep Learning Detection (×1): not an answer: A generic technique, not a named attack.
+- Defense Technique (×1): not an answer: A general defensive approach, not a named side-channel attack.
+- Deng et al (×1): **to the Inbox** (judge unsure) as Deng et al (heisenbug): Author citation with no title or attack name, so it cannot be checked against a specific paper.
+- Denial of Service (×1): not an answer: A generic availability attack, not a side channel.
+- Dessouky et al (×1): **to the Inbox** (judge unsure) as Dessouky et al (heisenbug): Author citation only; the cited work could not be identified as a CPU side-channel attack.
+- Deutsch et al (×1): **to the Inbox** (judge unsure) as Deutsch et al (heisenbug): Author citation only; the cited work could not be identified.
+- Digital accessibility (×1): not an answer: Unrelated to security or CPU attacks.
+- Dione et al (×1): **to the Inbox** (judge unsure) as Dione et al (heisenbug): Author citation only; the cited work could not be identified.
+- Disselkoen et al (×1): **to the Inbox** (judge unsure) as Disselkoen et al (heisenbug): Author citation that may refer to a cache side-channel paper, but no attack name is given.
+- Domnitser et al (×1): **to the Inbox** (judge unsure) as Domnitser et al (heisenbug): Author citation; the associated cache side-channel work is a mitigation paper rather than a named attack.
+- Dong et al (×1): **to the Inbox** (judge unsure) as Dong et al (heisenbug): Author citation only; the cited work could not be identified.
+- Download (×1): not an answer: A generic action, not an attack.
+- Download PDF (×1): not an answer: Page text, not an attack.
+- Doychev and Köpf (×1): **to the Inbox** (judge unsure) as Doychev and Köpf (heisenbug): Author pair citation; their work on cache and side-channel analysis could not be pinned to a named attack.
+- Doychev et al (×1): **to the Inbox** (judge unsure) as Doychev et al (heisenbug): Author citation; the associated work is an analysis tool rather than a named attack, so the answer is unclear.
+- Duration (×1): not an answer: A generic measurement term, not a named attack.
+- Dutta et al (×1): **to the Inbox** (judge unsure) as Dutta et al (heisenbug): Author citation only; the cited work could not be identified.
+- Dynamic Cache Allocation (×1): not an answer: A cache partitioning technique, usually a defence, not an attack.
+- Dziembowski and Pietrzak (×1): not an answer: Known for leakage-resilient cryptography theory, not a named CPU side-channel attack.
+- ECDH (×1): not an answer: A key-agreement algorithm that is a target of side-channel attacks, not an attack itself.
+- ECDSA (×1): not an answer: A signature algorithm that is a target of side-channel attacks, not an attack itself.
+- EdDSA (×1): not an answer: A signature scheme, not an attack.
+- Editorial ethics policy (×1): not an answer: Unrelated to computing attacks.
+- ElGamal (×1): not an answer: A public-key cryptosystem, not an attack.
+- Encrypted Memory (×1): not an answer: A memory protection feature, not an attack.
+- Event Monitoring (×1): not an answer: A generic monitoring concept, not a named attack.
+- Evtyushkin et al (×1): **to the Inbox** (judge unsure) as Evtyushkin et al (race): An author citation, not an attack name; it may map to a BranchScope-style branch-predictor side channel by these authors.
+- Exhibitor Services (×1): not an answer: Not a CPU side-channel attack.
+- Facebook (×1): not an answer: A company, not an attack.
+- Failure Rate Reduction (×1): not an answer: A generic phrase, not an attack.
+- Fall Accepted Papers (×1): not an answer: Conference-listing page text, not an attack.
+- Fault Defense Intro (×1): not an answer: Page text about defences, not a named attack.
+- Feeling lucky? (×1): not an answer: A joke or search-page text, not an attack.
+- Ferguson et al (×1): **to the Inbox** (judge unsure) as Ferguson et al (heisenbug): An author citation I cannot map to a specific named CPU side-channel attack.
+- Ferracci (×1): **to the Inbox** (judge unsure) as Ferracci (heisenbug): A surname I cannot map to a named CPU side-channel attack.
+- Fixed window (×1): not an answer: A scalar-multiplication method that is a timing-attack target, not itself a named attack.
+- Flip Feng Shui (×1): not an answer: A Rowhammer-based fault attack on memory deduplication, not a microarchitectural side channel that infers secrets.
+- Floating point (×1): not an answer: A general concept, not a named attack.
+- Foundry Careers (×1): not an answer: A careers page, not an attack.
+- Fournaris et al (×1): **to the Inbox** (judge unsure) as Fournaris et al (heisenbug): An author citation; I cannot tell which named side-channel attack, if any, it refers to.
+- Frieslaar & Irwin (×1): **to the Inbox** (judge unsure) as Frieslaar & Irwin (heisenbug): Author names I do not recognise as a named CPU side-channel attack.
+- Frieslaar and Irwin (×1): **to the Inbox** (judge unsure) as Frieslaar and Irwin (heisenbug): Author names I do not recognise as a named CPU side-channel attack.
+- Frigo et al (×1): **to the Inbox** (judge unsure) as Frigo et al (race): An author citation that may map to GPU-accelerated microarchitectural attack work such as Grand Pwning Unit.
+- Frisk (×1): not an answer: A character name, not an attack.
+- Frisk et al (×1): not an answer: Not a recognised named attack.
+- GPU Timing Protection (×1): not an answer: A defence concept, not a named attack.
+- Generative AI (×1): not an answer: Unrelated to CPU side-channel attacks.
+- Geng et al (×1): **to the Inbox** (judge unsure) as Geng et al (race): An author citation that may map to the ring-interconnect side-channel work known as Lord of the Rings.
+- Genkin et al (×1): **to the Inbox** (judge unsure) as Genkin et al (race): An author citation; these authors wrote several side-channel papers, so the intended attack is unclear.
+- Gentry (×1): not an answer: Known for homomorphic encryption, not a CPU side-channel attack.
+- Get Support (×1): not an answer: A support-page link, not an attack.
+- Giner et al (×1): **to the Inbox** (judge unsure) as Giner et al (heisenbug): Author citation; I cannot confirm which side-channel paper it refers to.
+- Godfrey and Zulkernine (×1): **to the Inbox** (judge unsure) as Godfrey and Zulkernine (heisenbug): Author citation; the Godfrey and Zulkernine cache-attack work I recall is a defence paper, so I cannot confirm an attack.
+- Google News (×1): not an answer: A news product, not a CPU side-channel attack.
+- Goubin (×1): **to the Inbox** as Goubin (race): Goubin's refined power-analysis attack on elliptic curve cryptosystems (2001) is a known named side-channel attack.
+- Gras et al (×1): **to the Inbox** as Gras et al (race): Gras et al. published practical cache and TLB side-channel attacks such as ASLR on the Line and Translation Leak-aside Buffer.
+- Gruss et al (×1): **to the Inbox** as Gruss et al (race): Gruss et al. published cache side-channel attacks such as Flush+Flush and cache template attacks.
+- Guan et al (×1): **to the Inbox** (judge unsure) as Guan et al (heisenbug): Author citation I do not recognise well enough to confirm a microarchitectural side-channel attack.
+- Guo et al (×1): **to the Inbox** (judge unsure) as Guo et al (heisenbug): Author citation too generic to identify a specific side-channel attack.
+- HC-256 (×1): not an answer: A stream cipher, not an attack.
+- Halderman et al (×1): not an answer: Halderman et al.'s cold boot attack exploits DRAM remanence, not CPU microarchitectural behaviour.
+- Heyszl et al (×1): **to the Inbox** (judge unsure) as Heyszl et al (heisenbug): Author citation; I believe they wrote electromagnetic side-channel work but cannot confirm a named attack.
+- Homomorphic Encryption (×1): not an answer: A cryptographic scheme, not an attack.
+- How SSBD Works (×1): not an answer: A page or article title, not an attack name.
+- Hund et al (×1): **to the Inbox** as Hund et al (race): Hund, Willems and Holz's timing side-channel attack against kernel ASLR is a known paper-named attack.
+- Hutter & Schmidt (×1): **to the Inbox** (judge unsure) as Hutter and Schmidt (race): Hutter and Schmidt wrote on the temperature side channel, a physical channel that may not fit the microarchitectural criterion.
+- Hutter and Schmidt (×1): already added to the Inbox earlier in this run: Hutter and Schmidt wrote on the temperature side channel, a physical channel that may not fit the microarchitectural criterion.
+- ID (×1): not an answer: Too generic to be a named attack.
+- IT Leadership (×1): not an answer: A management topic, not an attack.
+- IT Management (×1): not an answer: A management topic, not an attack.
+- Ignatius et al (×1): **to the Inbox** (judge unsure) as Ignatius et al (heisenbug): Author citation I do not recognise, so I cannot confirm a side-channel attack.
+- In-Memory Security (×1): not an answer: A generic topic phrase, not a named attack.
+- Inclusion at Red Hat (×1): not an answer: A corporate page title, not an attack.
+- Instruction (×1): not an answer: A generic word, not a named attack.
+- Instructions for Presenters (×1): not an answer: A document title, not an attack.
+- Intel Corporation (×1): not an answer: A company, not an attack.
+- Irazoqui (×1): **to the Inbox** as Irazoqui et al. (leak): Refers to Irazoqui et al.'s cache-timing (FLUSH+RELOAD) attacks on AES across VMs.
+- Irazoqui et al (×1): already added to the Inbox earlier in this run: Refers to Irazoqui et al.'s cache-timing (FLUSH+RELOAD) attacks on AES across VMs.
+- Islam et al (×1): **to the Inbox** (judge unsure) as Islam et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Isolation Mechanisms (×1): not an answer: A generic concept (isolation mechanisms), not a named attack.
+- Jacob et al (×1): **to the Inbox** (judge unsure) as Jacob et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Jattke et al (×1): not an answer: Jattke et al. work (ZenHammer, Blacksmith) is Rowhammer fault injection, not a side channel.
+- Jiang et al (×1): **to the Inbox** (judge unsure) as Jiang et al (heisenbug): Common author citation; I cannot tell which side-channel attack is meant.
+- Jin et al (×1): **to the Inbox** (judge unsure) as Jin et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Joye and Yen (×1): not an answer: Joye and Yen's Montgomery powering ladder is a side-channel countermeasure, not an attack.
+- Karimi et al (×1): **to the Inbox** (judge unsure) as Karimi et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Kemerlis et al (×1): not an answer: Kemerlis et al.'s known work (ret2dir) is a kernel exploitation technique, not a side channel.
+- Khasawneh et al (×1): **to the Inbox** (judge unsure) as Khasawneh et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Kholoosi et al (×1): **to the Inbox** (judge unsure) as Kholoosi et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Kim & Shin (×1): **to the Inbox** (judge unsure) as Kim & Shin (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Kim and Shin (×1): **to the Inbox** (judge unsure) as Kim and Shin (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Kim et al (×1): **to the Inbox** (judge unsure) as Kim et al (heisenbug): Very common author citation; could be Rowhammer (a fault attack) or another paper, so I cannot tell.
+- Kinugawa et al (×1): **to the Inbox** (judge unsure) as Kinugawa et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Kiriansky and Waldspurger (×1): **to the Inbox** as Speculative buffer overflows (leak): Kiriansky and Waldspurger's paper describes speculative-execution attacks that leak data via cache side channels.
+- Kiriansky et al (×1): **to the Inbox** (judge unsure) as Kiriansky et al (heisenbug): Kiriansky et al. include DAWG, a cache defense, so I cannot tell which attack is meant.
+- Knowledge Red Hat Knowledge Center Knowledgebase Solutions (×1): not an answer: Page text, not an attack name.
+- Knowledgebase Articles (×1): not an answer: Page text, not an attack name.
+- Knowledgebase Solutions (×1): not an answer: Page text, not an attack name.
+- Kocher (×1): **to the Inbox** as Kocher timing attack (leak): Paul Kocher pioneered timing attacks (1996) and differential power analysis (1999).
+- Kocher et al (×1): the model's name 'Spectre' is already in the bank: Kocher et al. authored the Spectre paper on speculative-execution side channels.
+- Kong et al (×1): **to the Inbox** (judge unsure) as Kong et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Koruyeh et al (×1): **to the Inbox** (judge unsure) as Koruyeh et al (leak): Author citation for the SpectreRSB paper; a citation is not itself a named attack.
+- Koschel et al (×1): **to the Inbox** (judge unsure) as Koschel et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Kwong et al (×1): **to the Inbox** (judge unsure) as Kwong et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- L A T E xml (×1): not an answer: A LaTeX-to-XML tool, not a CPU side-channel attack.
+- L a T e XML (×1): not an answer: A LaTeX-to-XML tool, not a CPU side-channel attack.
+- LFSR (×1): not an answer: Linear feedback shift register, a circuit construct rather than an attack.
+- Lee (×1): not an answer: A bare surname, not a named attack.
+- Lee et al (×1): **to the Inbox** (judge unsure) as Lee et al (leak): Author citation that may point to the branch shadowing SGX paper; a citation is not an attack name.
+- Lehman et al (×1): **to the Inbox** (judge unsure) as Lehman et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Level (×1): not an answer: A generic word, not an attack.
+- Li et al (×1): **to the Inbox** (judge unsure) as Li et al (heisenbug): Too generic an author citation to identify an attack.
+- Liao et al (×1): **to the Inbox** (judge unsure) as Liao et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- License (×1): not an answer: A software licence term, not an attack.
+- Lin et al (×1): **to the Inbox** (judge unsure) as Lin et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Lindemann and Fischer (×1): **to the Inbox** (judge unsure) as Lindemann and Fischer (heisenbug): Author pair I cannot match to a specific side-channel attack.
+- Lindemann et al (×1): **to the Inbox** (judge unsure) as Lindemann et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Lipp et al (×1): **to the Inbox** (judge unsure) as Lipp et al (leak): Author citation for the Meltdown paper; a citation is not itself an attack name.
+- Litchfield and Shahzad (×1): **to the Inbox** (judge unsure) as Litchfield and Shahzad (heisenbug): Author pair I cannot match to a specific side-channel attack.
+- Liu et al (×1): **to the Inbox** (judge unsure) as Liu et al (heisenbug): Author citation that may point to a last-level cache attack paper; a citation is not an attack name.
+- Log-in Assistance (×1): not an answer: A login or support feature, not an attack.
+- Lou et al (×1): **to the Inbox** (judge unsure) as Lou et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Lucian Constantin (×1): not an answer: A journalist's name, not an attack.
+- Lungu et al (×1): **to the Inbox** (judge unsure) as Lungu et al (heisenbug): Author citation I cannot match to a specific side-channel attack.
+- Lyu and Mishra (×1): **to the Inbox** (judge unsure) as Lyu and Mishra (heisenbug): Author pair I cannot match to a specific side-channel attack.
+- MDS attacks (×1): **to the Inbox** as MDS attacks (leak): Microarchitectural Data Sampling is a named class of CPU side-channel attacks (RIDL, ZombieLoad, Fallout).
+- Machine Check Error on Page Size Change (×1): not an answer: This is an Intel erratum (CVE-2018-12207) causing a denial of service, not a side-channel attack.
+- Maisuradze and Rossow (×1): the model's name 'ret2spec' is already in the bank: Maisuradze and Rossow's 2018 CCS paper describes ret2spec, a speculative-execution attack on the return stack buffer that leaks data through microarchitectural state.
+- Mangard et al (×1): **to the Inbox** (judge unsure) as Mangard et al (race): Mangard is a power-analysis researcher, but I cannot tell which named attack this citation refers to.
+- Marazzi et al (×1): **to the Inbox** (judge unsure) as Marazzi et al (heisenbug): I do not recognise this author set or a named attack linked to it.
+- Markettos et al (×1): not an answer: Markettos et al. wrote Thunderclap, a DMA attack on IOMMU protection, which is not a CPU side channel.
+- Masked window (×1): not an answer: This is not a named CPU side-channel attack.
+- Matsuo et al (×1): **to the Inbox** (judge unsure) as Matsuo et al (race): I do not recognise this author set or a named attack linked to it.
+- Maurice (×1): **to the Inbox** (judge unsure) as Maurice (race): Clémentine Maurice co-authored many cache-attack papers, but a bare surname does not identify a named attack.
+- Mcilroy et al (×1): not an answer: The McIlroy et al. paper 'Spectre is here to stay' is an analysis of side channels, not a named attack.
+- Meltdown and Spectre (×1): **to the Inbox** as Meltdown and Spectre (off-by-one): These are two named CPU side-channel attacks from the 2018 disclosure, Meltdown and Spectre, which exploit speculative execution and cache timing.
+- Meltdown variant 3 (×1): the model's name 'Meltdown' is already in the bank: Google Project Zero's Variant 3 (rogue data cache load) is Meltdown, which leaks kernel memory through cache timing.
+- Mem Corruption (×1): not an answer: Memory corruption is a bug class, not a named side-channel attack.
+- Member Preferences (×1): not an answer: This is not a computing attack.
+- Memory Encryption (×1): not an answer: This is a general defence technique, not a named side-channel attack.
+- Memory Obfuscation (×1): not an answer: This is a generic technique, not a named side-channel attack.
+- Memory Page (×1): not an answer: This is a generic memory concept, not a named attack.
+- Memory Tagging (×1): not an answer: Memory Tagging Extension is a hardware defence against memory-safety bugs, not a side-channel attack.
+- Message Randomization (×1): not an answer: This is not a named CPU side-channel attack.
+- Micro-operation (×1): not an answer: This is a CPU term, not a named attack.
+- Microarchitecture (×1): not an answer: This is a CPU design concept, not a named attack.
+- Modular Exponentiation & Scalar Multiplication (×1): not an answer: These are cryptographic operations often targeted by timing attacks, not named attacks.
+- Modular Inverse (×1): not an answer: This is a mathematical operation, not a named attack.
+- Modular exponentiation (×1): not an answer: This is a mathematical operation, not a named attack.
+- Modular inversion (×1): not an answer: This is a mathematical operation, not a named attack.
+- Modular multiplication (×1): not an answer: This is a mathematical operation, not a named attack.
+- Modulo (×1): not an answer: Modulo is an arithmetic operation, not a named CPU side-channel attack.
+- Moghimi et al (×1): **to the Inbox** (judge unsure) as Moghimi et al (leak): Author-only reference; Moghimi wrote several CPU side-channel papers (e.g. CacheZoom, Downfall), so the intended attack is unclear.
+- Montgomery ladder (×1): not an answer: A scalar multiplication algorithm that is often a side-channel target, not an attack itself.
+- Morel et al (×1): **to the Inbox** (judge unsure) as Morel et al (heisenbug): I do not recognise a CPU side-channel paper or attack under this author name.
+- Murdock et al (×1): **to the Inbox** (judge unsure) as Murdock et al (leak): Murdock et al wrote Plundervolt, a fault-injection attack, which may not fit the side-channel criterion; intended paper unclear.
+- Mustafa et al (×1): **to the Inbox** (judge unsure) as Mustafa et al (heisenbug): I do not recognise a CPU side-channel paper or attack under this author name.
+- Mutlu and Kim (×1): **to the Inbox** (judge unsure) as Mutlu and Kim (leak): Mutlu's co-authored work is mostly DRAM fault research such as RowHammer; no clear CPU side-channel attack is identifiable.
+- Mutlu et al (×1): **to the Inbox** (judge unsure) as Mutlu et al (leak): Mutlu's co-authored work is mostly DRAM fault research such as RowHammer; no clear CPU side-channel attack is identifiable.
+- Méndez Real and Salvador (×1): **to the Inbox** (judge unsure) as Méndez Real and Salvador (heisenbug): I do not recognise a CPU side-channel attack under these author names.
+- Naghibijouybari et al (×1): not an answer: Their known work, Rendered Insecure, targets GPU side channels rather than CPU microarchitecture.
+- Native BHI (×1): **to the Inbox** (judge unsure) as Native BHI (heisenbug): Likely a variant of the Branch History Injection (BHI) Spectre-family attack, but I cannot confirm the term.
+- Network (×1): not an answer: A generic networking term, not an attack.
+- Network Security (×1): not an answer: A field of study, not a named attack.
+- Network World (×1): not an answer: A publication, not an attack.
+- No CVE (×1): not an answer: A phrase meaning no CVE assigned, not an attack.
+- Non-Monopolizable Caches (×1): not an answer: A cache side-channel mitigation design, not an attack.
+- Notselwyn (×1): not an answer: A researcher's handle, not a named CPU side-channel attack.
+- OS updates (×1): not an answer: A maintenance activity, not an attack.
+- Obfuscation Engines (×1): not an answer: A software-protection concept, not an attack.
+- Oleksenko et al (×1): **to the Inbox** (judge unsure) as Oleksenko et al (heisenbug): Author-only reference; I cannot pin down which CPU side-channel attack is meant.
+- Olmos et al (×1): **to the Inbox** (judge unsure) as Olmos et al (heisenbug): I do not recognise a CPU side-channel attack under this author name.
+- Operational Status (×1): not an answer: A status label, not an attack.
+- Oren et al (×1): **to the Inbox** (judge unsure) as Oren et al (leak): Oren et al wrote The Spy in the Sandbox, a JavaScript cache attack paper; the intended named attack is ambiguous.
+- Orenbach et al (×1): **to the Inbox** (judge unsure) as Orenbach et al (heisenbug): I do not recognise a CPU side-channel attack under this author name.
+- Osvik et al (×1): **to the Inbox** as Osvik-Shamir-Tromer attack (leak): Osvik, Shamir and Tromer's 2006 paper on cache attacks against AES (Evict+Time and Prime+Probe) is a known CPU cache side-channel attack.
+- O’Flynn & d’Eon (×1): not an answer: Author names of a paper, not a named side-channel attack.
+- O’Flynn and d’Eon (×1): not an answer: Author names of a paper, not a named side-channel attack.
+- Paccagnella et al (×1): not an answer: A citation of authors, not the name of an attack.
+- Padding data initialization (×1): not an answer: Not a named attack; it describes a generic programming practice.
+- Page Table Randomization (×1): not an answer: A defense technique, not an attack.
+- Palit et al (×1): not an answer: A citation of authors, not the name of an attack.
+- Parida and Das (×1): not an answer: A citation of authors, not the name of an attack.
+- Participate (×1): not an answer: Conference website navigation text.
+- Participate Call for Papers (×1): not an answer: Conference website page text.
+- Past Symposia (×1): not an answer: Conference website page text.
+- Physical (×1): not an answer: Too generic to name any specific attack.
+- Physical Security (×1): not an answer: A general security field, not a named attack.
+- Post Quantum Cryptography (×1): not an answer: A field of cryptography, not a CPU side-channel attack.
+- Poster Session and Happy Hour (×1): not an answer: Conference event text, not an attack.
+- Prefetch Noise Injection (×1): not an answer: A defense technique, not an attack.
+- Privacy (×1): not an answer: A general concept, not a named attack.
+- Privacy Settings (×1): not an answer: Website UI text, not an attack.
+- Privacy statement (×1): not an answer: Website legal text, not an attack.
+- Privilege Restriction (×1): not an answer: A mitigation concept, not an attack.
+- Product Compliance (×1): not an answer: Corporate website text, not an attack.
+- Product Documentation (×1): not an answer: Website navigation text, not an attack.
+- Product Life Cycles (×1): not an answer: Website navigation text, not an attack.
+- Products Top Products Red Hat Enterprise Linux (×1): not an answer: Website navigation text, not an attack.
+- Program (×1): not an answer: Conference website text, not an attack.
+- Program Program at a Glance (×1): not an answer: Conference website page text, not an attack.
+- Program at a Glance (×1): not an answer: Page heading text, not a CPU side-channel attack.
+- Pulkit et al (×1): not an answer: Author citation fragment, not a named attack.
+- Questions (×1): not an answer: Page text, not an attack.
+- Qureshi (×1): not an answer: Surname of a researcher, not a named attack.
+- RSA (×1): not an answer: A cryptosystem, not an attack.
+- RSA-PAD (×1): **to the Inbox** (judge unsure) as RSA-PAD (heisenbug): Not recognised as a named CPU side-channel attack; needs review.
+- Ragab et al (×1): not an answer: Author citation for a paper, not a named attack.
+- Raj and Dharanipragada (×1): **to the Inbox** (judge unsure) as Raj and Dharanipragada (heisenbug): Author pair citation; not recognised as a named attack, needs review.
+- Rane et al (×1): not an answer: Author citation, not a named attack.
+- Read full bio (×1): not an answer: Page text, not an attack.
+- Read the announcement (×1): not an answer: Page text, not an attack.
+- Real-Time Detection (×1): not an answer: Generic phrase, not a named attack.
+- Red Hat 3scale API Management (×1): not an answer: Red Hat product, not an attack.
+- Red Hat AMQ (×1): not an answer: Red Hat product, not an attack.
+- Red Hat Accelerator Program (×1): not an answer: Red Hat programme, not an attack.
+- Red Hat Advanced Cluster Management for Kubernetes (×1): not an answer: Red Hat product, not an attack.
+- Red Hat Advanced Cluster Security for Kubernetes (×1): not an answer: Red Hat product, not an attack.
+- Red Hat Ansible Automation Platform (×1): not an answer: Red Hat product, not an attack.
+- Red Hat Application Foundations (×1): not an answer: Red Hat product line, not an attack.
+- Red Hat Blog (×1): not an answer: Website section, not an attack.
+- Red Hat CVE Database (×1): not an answer: Vulnerability database, not an attack.
+- Red Hat Ceph Storage (×1): not an answer: Red Hat product, not an attack.
+- Red Hat Community Support (×1): not an answer: Support offering, not an attack.
+- Red Hat Console (×1): not an answer: Red Hat product, not an attack.
+- Red Hat Data Grid (×1): not an answer: Red Hat product, not an attack.
+- Red Hat Enterprise Linux (×1): not an answer: A Linux operating system product, not a CPU side-channel attack.
+- Red Hat Fuse (×1): not an answer: An integration middleware product, not a CPU side-channel attack.
+- Red Hat Gluster Storage (×1): not an answer: A distributed storage product, not a CPU side-channel attack.
+- Red Hat Hyperconverged Infrastructure (×1): not an answer: An infrastructure product, not a CPU side-channel attack.
+- Red Hat JBoss Enterprise Application Platform (×1): not an answer: A Java application server product, not a CPU side-channel attack.
+- Red Hat JBoss Supported Configurations (×1): not an answer: A support documentation resource, not a CPU side-channel attack.
+- Red Hat JBoss Web Server (×1): not an answer: A web server product, not a CPU side-channel attack.
+- Red Hat Knowledge Center (×1): not an answer: A documentation portal, not a CPU side-channel attack.
+- Red Hat Lightspeed (×1): not an answer: A Red Hat management and advisory service, not a CPU side-channel attack.
+- Red Hat OpenShift (×1): not an answer: A Kubernetes platform product, not a CPU side-channel attack.
+- Red Hat OpenShift AI (×1): not an answer: An AI platform product, not a CPU side-channel attack.
+- Red Hat OpenShift Data Foundation (×1): not an answer: A storage product, not a CPU side-channel attack.
+- Red Hat OpenShift Dedicated (×1): not an answer: A managed Kubernetes service, not a CPU side-channel attack.
+- Red Hat OpenShift Dev Spaces (×1): not an answer: A developer environment product, not a CPU side-channel attack.
+- Red Hat OpenShift Service on AWS (×1): not an answer: A managed cloud service, not a CPU side-channel attack.
+- Red Hat OpenStack Platform (×1): not an answer: A cloud infrastructure product, not a CPU side-channel attack.
+- Red Hat Product Security Center (×1): not an answer: A security advisory web resource, not a CPU side-channel attack.
+- Red Hat Quay (×1): not an answer: A container registry product, not a CPU side-channel attack.
+- Red Hat Runtimes (×1): not an answer: A set of application runtime products, not a CPU side-channel attack.
+- Red Hat Satellite (×1): not an answer: A systems management product, not a CPU side-channel attack.
+- Red Hat Subscription Management (×1): not an answer: A subscription management service, not a CPU side-channel attack.
+- Red Hat Summit (×1): not an answer: A company conference, not a CPU side-channel attack.
+- Red Hat Support (×1): not an answer: A customer support service, not a CPU side-channel attack.
+- Red Hat build of Keycloak (×1): not an answer: An identity and access management product, not a CPU side-channel attack.
+- Red Hat build of Node.js (×1): not an answer: A JavaScript runtime product, not a CPU side-channel attack.
+- Red Hat build of Quarkus (×1): not an answer: A Java framework product, not an attack.
+- Red Hat support for Spring Boot (×1): not an answer: A vendor support offering, not an attack.
+- Registration Discounts (×1): not an answer: Page text about pricing, not an attack.
+- Registration Information (×1): not an answer: Page text, not an attack.
+- Rejection sampling (×1): not an answer: A sampling technique, not an attack.
+- Report an issue (×1): not an answer: Page text, not an attack.
+- Ring Oscillator (×1): not an answer: A circuit element, not a named attack.
+- Risk Management (×1): not an answer: A general management discipline, not an attack.
+- Ristenpart et al (×1): not an answer: A citation to authors, not a named attack.
+- Row Refresh Mechanism (×1): not an answer: A DRAM mechanism, not an attack.
+- Rowhammer Defense (×1): not an answer: A defence, not an attack.
+- Roy et al (×1): not an answer: A citation to authors, not a named attack.
+- SGX Randomization (×1): not an answer: A defence technique, not an attack.
+- SNOW 3G (×1): not an answer: A stream cipher, not a side-channel attack.
+- Sangeetha and Sumathi (×1): not an answer: A citation to authors, not a named attack.
+- Savino et al (×1): not an answer: A citation to authors, not a named attack.
+- Sayakkara et al (×1): not an answer: A citation to authors, not a named attack.
+- Scalar multiplication (×1): not an answer: A cryptographic operation, not a named attack.
+- Scatter-Gather Defense (×1): not an answer: A defence, not an attack.
+- Schwarz et al (×1): not an answer: A citation to authors, not a named attack.
+- Schwarzl et al (×1): not an answer: A citation to authors, not a named attack.
+- Security Advisories (×1): not an answer: Page text, not an attack.
+- Security Blog (×1): not an answer: Page text, not an attack.
+- Security Bulletins (×1): not an answer: Page text, not an attack.
+- Security Data (×1): not an answer: Page text, not an attack.
+- Security Infrastructure (×1): not an answer: Generic phrase, not a named CPU side-channel attack.
+- Security Labs (×1): not an answer: Organisation or page text, not an attack.
+- Security Red Hat Product Security Center Security Updates (×1): not an answer: Page text from a vendor website, not an attack.
+- Security Updates (×1): not an answer: Generic phrase, not an attack.
+- Self-Reducibility (×1): not an answer: A complexity-theory property, not a side-channel attack.
+- Sensitive Data Protection (×1): not an answer: Generic phrase, not an attack.
+- Services (×1): not an answer: Generic word, not an attack.
+- Severity Ratings (×1): not an answer: Vulnerability scoring concept, not an attack.
+- Shahzad et al (×1): not an answer: Author citation, not a named attack.
+- Shen et al (×1): not an answer: Author citation, not a named attack.
+- Shift register (×1): not an answer: Hardware circuit component, not an attack.
+- Shih et al (×1): not an answer: Author citation, not a named attack.
+- Shusterman et al (×1): not an answer: Author citation, not a named attack.
+- Side channel (×1): not an answer: Generic category, not a named attack.
+- Side et al (×1): not an answer: Malformed citation, not a named attack.
+- Signal Control (×1): not an answer: Generic phrase, not an attack.
+- Skill Assessment (×1): not an answer: Generic phrase, not an attack.
+- Skip to main content (×1): not an answer: Web page text, not an attack.
+- Skip to navigation (×1): not an answer: Web page text, not an attack.
+- Sliding window (×1): not an answer: A generic algorithmic technique, not a named side-channel attack.
+- Software Development (×1): not an answer: Generic phrase, not an attack.
+- Software Evaluation (×1): not an answer: Generic phrase, not an attack.
+- Song et al (×1): not an answer: Author citation, not a named attack.
+- Spectre variant 1 (×1): **to the Inbox** as Spectre variant 1 (leak): Spectre variant 1 (bounds check bypass) is a named speculative-execution attack that leaks data through cache timing.
+- Spectre variant 2 (×1): **to the Inbox** as Spectre variant 2 (leak): Spectre variant 2 (branch target injection) is a named speculative-execution attack that leaks data through cache timing.
+- Spectre-PHT-CA-OP (×1): **to the Inbox** (judge unsure) as Spectre-PHT-CA-OP (heisenbug): Spectre PHT (v1) is real, but I do not recognise the CA-OP suffix as a named variant.
+- Speculative Bypass (×1): the model's name 'Speculative Store Bypass' is already in the bank: Speculative Store Bypass (Spectre v4, CVE-2018-3639) is a named speculative-execution side channel.
+- Speculative Exec (×1): not an answer: Speculative execution is a general mechanism, not a single named attack.
+- Sponsors (×1): not an answer: This is conference-website page text, not an attack.
+- Sponsors Exhibitor Services (×1): not an answer: This is conference-website page text, not an attack.
+- Sprabery et al (×1): **to the Inbox** (judge unsure) as Sprabery et al (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Square-and-Multiply-always & ‘Double-and-Add-always (×1): not an answer: These are exponentiation algorithms and their countermeasures, not named attacks.
+- Sridhara et al (×1): **to the Inbox** (judge unsure) as Sridhara et al (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Srivastava et al (×1): **to the Inbox** (judge unsure) as Srivastava et al (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Strackx and Piessens (×1): **to the Inbox** (judge unsure) as Strackx and Piessens (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Su and Zeng (×1): **to the Inbox** (judge unsure) as Su and Zeng (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Submission Policies and Instructions (×1): not an answer: This is conference-website page text, not an attack.
+- Subscribe (×1): not an answer: This is website page text, not an attack.
+- Substitution-Permutation (×1): not an answer: This is a cipher design structure, not an attack.
+- Support Cases (×1): not an answer: This is vendor-website page text, not an attack.
+- Support Red Hat Support Support Cases (×1): not an answer: This is vendor-website page text, not an attack.
+- Support USENIX (×1): not an answer: This is conference-website page text, not an attack.
+- Suzaki et al (×1): **to the Inbox** (judge unsure) as Suzaki et al (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Symmetric Cryptography (×1): not an answer: This is a category of cryptography, not an attack.
+- Symposium Organizers (×1): not an answer: This is conference-website page text, not an attack.
+- Szefer (×1): not an answer: This is a researcher's surname, not a named attack.
+- TLS (×1): not an answer: TLS is a protocol, not a named side-channel attack.
+- Tan et al (×1): **to the Inbox** (judge unsure) as Tan et al (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Tatar et al (×1): **to the Inbox** (judge unsure) as Tatar et al (heisenbug): This is an author citation, and I cannot tell which attack paper it refers to.
+- Technical Sessions (×1): not an answer: This is conference-website page text, not an attack.
+- Terms of Service (×1): not an answer: Legal document, not a CPU attack.
+- Terms of use (×1): not an answer: Legal document, not a CPU attack.
+- Timer-Free L3 Cache (×1): **to the Inbox** (judge unsure) as Timer-Free L3 Cache (race): Could be a timer-free cache attack technique, but I cannot confirm it is a named attack.
+- Timing Framework (×1): not an answer: Generic term, not a named attack.
+- Timing Obfuscation (×1): not an answer: A defence technique, not an attack.
+- Timing Repair (×1): not an answer: Not a named attack.
+- Trace Analysis (×1): not an answer: Generic term, not a named attack.
+- Training and Certification (×1): not an answer: Not a CPU attack.
+- Transactional Memory (×1): not an answer: CPU feature, not an attack by itself.
+- Trujillo et al (×1): **to the Inbox** (judge unsure) as Trujillo et al (heisenbug): Author citation only; I cannot map it to a specific attack.
+- Trust Red Hat (×1): not an answer: Not a CPU attack.
+- Tsoupidi et al (×1): **to the Inbox** (judge unsure) as Tsoupidi et al (heisenbug): Author citation only; I cannot map it to a specific attack.
+- Twitter (×1): not an answer: Company and website, not an attack.
+- Type (×1): not an answer: Not an attack name.
+- United Kingdom (×1): not an answer: Country, not an attack.
+- United States (×1): not an answer: Country, not an attack.
+- Unterluggauer and Mangard (×1): **to the Inbox** (judge unsure) as Unterluggauer and Mangard (heisenbug): Author pair only; I cannot map it to a specific attack.
+- Unterluggauer et al (×1): **to the Inbox** (judge unsure) as Unterluggauer et al (heisenbug): Author citation only; I cannot map it to a specific attack.
+- Van Bulck (×1): **to the Inbox** (judge unsure) as Van Bulck (race): Author surname only; several Van Bulck papers describe side-channel attacks, so the intended one is unclear.
+- Van Bulck et al (×1): **to the Inbox** (judge unsure) as Van Bulck et al (race): Author citation; several Van Bulck et al papers describe side-channel attacks, so the intended one is unclear.
+- Van Der Veen et al (×1): **to the Inbox** (judge unsure) as Van Der Veen et al (heisenbug): Author citation only; I cannot map it to a specific CPU side-channel attack.
+- Van Goethem et al (×1): **to the Inbox** (judge unsure) as Van Goethem et al (heisenbug): Author citation only; I cannot map it to a specific attack.
+- Van Schaik et al (×1): **to the Inbox** (judge unsure) as Van Schaik et al (race): Author citation; van Schaik et al. may map to RIDL, but the intended attack is unclear.
+- Van der Veen et al (×1): already added to the Inbox earlier in this run: Author citation only; I cannot map it to a specific CPU side-channel attack.
+- Vanó-Garcıa and Marco-Gisbert (×1): **to the Inbox** (judge unsure) as Vanó-Garcıa and Marco-Gisbert (heisenbug): Author pair only; I cannot map it to a specific attack.
+- Varadarajan et al (×1): **to the Inbox** (judge unsure) as Varadarajan et al (race): Author-only citation; I cannot tell which named attack, if any, this paper describes.
+- Venue (×1): not an answer: Page navigation text, not an attack.
+- View original on arXiv (×1): not an answer: Page text, not an attack.
+- View the slides (×1): not an answer: Page text, not an attack.
+- Villanueva et al (×1): **to the Inbox** (judge unsure) as Villanueva et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Villanueva-Polanco (×1): **to the Inbox** (judge unsure) as Villanueva-Polanco (race): Author surname only; I cannot tell which named attack, if any, this refers to.
+- Vulnerability Analysis (×1): not an answer: Generic phrase, not a named attack.
+- Wang and Lee (×1): **to the Inbox** (judge unsure) as Wang and Lee (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Wang et al (×1): **to the Inbox** (judge unsure) as Wang et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Werner et al (×1): **to the Inbox** (judge unsure) as Werner et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Wetzels (×1): **to the Inbox** (judge unsure) as Wetzels (race): Author surname only; I cannot tell which named attack, if any, this refers to.
+- Wetzels et al (×1): **to the Inbox** (judge unsure) as Wetzels et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Why HTML? (×1): not an answer: Page text, not an attack.
+- Wichelmann et al (×1): **to the Inbox** (judge unsure) as Wichelmann et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Wicherski and Radocea (×1): **to the Inbox** (judge unsure) as Wicherski and Radocea (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Wikner & Razavi (×1): the model's name 'Retbleed' is already in the bank: Johannes Wikner and Kaveh Razavi published Retbleed, a speculative-execution side-channel attack via return instructions.
+- Wikner and Razavi (×1): the model's name 'Retbleed' is already in the bank: Johannes Wikner and Kaveh Razavi published Retbleed, a speculative-execution side-channel attack via return instructions.
+- Won et al (×1): **to the Inbox** (judge unsure) as Won et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Wu et al (×1): **to the Inbox** (judge unsure) as Wu et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- XIAOXUAN001@e.ntu.edu.sg (×1): not an answer: An email address, not an attack.
+- XML Encryption (×1): not an answer: A W3C data-encryption standard, not a CPU side-channel attack.
+- Xiao & Ainsworth (×1): **to the Inbox** (judge unsure) as Xiao & Ainsworth (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Xiao and Ainsworth (×1): **to the Inbox** (judge unsure) as Xiao and Ainsworth (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Xu et al (×1): **to the Inbox** (judge unsure) as Xu et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Yan et al (×1): **to the Inbox** (judge unsure) as Yan et al (race): Author-only citation; I cannot tell which named attack, if any, this refers to.
+- Yarom & Falkner (×1): not an answer: Author names of a paper on FLUSH+RELOAD, not an attack name.
+- Yarom and Falkner (×1): not an answer: Author names of a paper on FLUSH+RELOAD, not an attack name.
+- Yarom et al (×1): not an answer: Citation of a paper's authors, not an attack name.
+- Yoshioka and Akiyama (×1): **to the Inbox** (judge unsure) as Yoshioka and Akiyama (heisenbug): Unrecognised author citation; cannot tell whether it names an attack.
+- Yoshioka et al (×1): **to the Inbox** (judge unsure) as Yoshioka et al (heisenbug): Unrecognised author citation; cannot tell whether it names an attack.
+- Younis et al (×1): **to the Inbox** (judge unsure) as Younis et al (heisenbug): Unrecognised author citation; cannot tell whether it names an attack.
+- Youtube (×1): not an answer: A video website, not an attack.
+- Yu et al (×1): **to the Inbox** (judge unsure) as Yu et al (heisenbug): Unrecognised author citation; cannot tell whether it names an attack.
+- ZHAO (×1): **to the Inbox** (judge unsure) as ZHAO (heisenbug): Unrecognised name; cannot tell whether it refers to an attack.
+- Zhang (×1): not an answer: A bare surname with no attack name attached.
+- Zhang and Reiter (×1): **to the Inbox** (judge unsure) as Zhang and Reiter (heisenbug): Author citation; cannot tell whether it names an attack.
+- Zhang et al (×1): **to the Inbox** (judge unsure) as Zhang et al (heisenbug): Author citation; cannot tell whether it names an attack.
+- Zheng et al (×1): **to the Inbox** (judge unsure) as Zheng et al (heisenbug): Unrecognised author citation; cannot tell whether it names an attack.
+- Zhou et al (×1): **to the Inbox** (judge unsure) as Zhou et al (heisenbug): Unrecognised author citation; cannot tell whether it names an attack.
+- Zimerman et al (×1): **to the Inbox** (judge unsure) as Zimerman et al (heisenbug): Unrecognised author citation; cannot tell whether it names an attack.
+- \multirow 2* Literature (×1): not an answer: LaTeX table markup, not an attack.
+- a research paper (×1): not an answer: A generic phrase, not a named attack.
+- a security bulletin (×1): not an answer: A generic phrase, not a named attack.
+- adding missing information (×1): not an answer: Page text, not an attack.
+- browser support policy (×1): not an answer: Page text, not an attack.
+- cache (×1): not an answer: A generic hardware component, not a named attack.
+- cloud.redhat.com (×1): not an answer: A website address, not an attack.
+- cls-1{fill:none;} (×1): not an answer: CSS code, not an attack.
+- combined CPU vulnerability detection script (×1): not an answer: A description of a tool, not a named attack.
+- computer security (×1): not an answer: A general field, not a named attack.
+- connect.redhat.com (×1): not an answer: A website domain, not a named CPU side-channel attack.
+- cpu_vulnerabilities--2020-01-10-1742.sh (×1): not an answer: A script filename, not an attack name.
+- cpu_vulnerabilities--2020-01-10-1742.sh.asc (×1): not an answer: A GPG signature filename, not an attack name.
+- de Assumpção et al (×1): not an answer: A citation author fragment, not the name of an attack.
+- detached GPG signature (×1): not an answer: A cryptographic file type, not an attack.
+- developer contributions (×1): not an answer: Page text, not an attack.
+- developers.redhat.com (×1): not an answer: A website domain, not an attack.
+- found a design flaw (×1): not an answer: Generic phrase, not an attack name.
+- guidance (×1): not an answer: Generic word, not an attack name.
+- http://www.openssl.org/~bodo/tls-cbc.txt (×1): not an answer: A URL to a document, not a named attack.
+- https://cve.mitre.org/ (×1): not an answer: A URL for the CVE database, not an attack.
+- https://doi.org/10.4271/11-01-01-0001 (×1): not an answer: A DOI link, not an attack name.
+- https://nvd.nist.gov/ (×1): not an answer: A URL for the NVD database, not an attack.
+- https://nvd.nist.gov/vuln-metrics/cvss/v2-calculator (×1): not an answer: A URL to a CVSS calculator, not an attack.
+- https://pwning.tech/nftables/ (×1): not an answer: A URL about nftables, not an attack name.
+- https://www.podigee.com/en/about/privacy (×1): not an answer: A privacy-policy URL, not an attack.
+- jiangcj@pathsec.org (×1): not an answer: An email address, not an attack.
+- major funders (×1): not an answer: Page text, not an attack.
+- mdhassan@augusta.edu (×1): not an answer: An email address, not an attack.
+- member institutions (×1): not an answer: Page text, not an attack.
+- memory cells (×1): not an answer: A hardware component, not an attack.
+- patched in July 2013 (×1): not an answer: A phrase about a patch date, not an attack.
+- podigee.com (×1): not an answer: A website domain, not an attack.
+- redhat.com (×1): not an answer: A website domain, not an attack.
+- rrahaeimehr@augusta.edu (×1): not an answer: An email address, not an attack.
+- side-channel attack (×1): not an answer: This is the general category, not a named attack.
+- side-channel attacks (×1): not an answer: This is the general category in plural, not a named attack.
+- sroy10@uh.edu (×1): not an answer: This is an email address, not an attack.
+- stub (×1): not an answer: This is a programming term for a placeholder, not an attack.
+- the following issues (×1): not an answer: This is page text, not an attack.
+- tianwei.zhang@ntu.edu.sg (×1): not an answer: This is an email address, not an attack.
+- troubleshoot an issue (×1): not an answer: This is a phrase of page text, not an attack.
+- view the build logs (×1): not an answer: This is a UI instruction, not an attack.
+- yinqianz@acm.org (×1): not an answer: This is an email address, not an attack.
+- © 2026 FoundryCo (×1): not an answer: This is a copyright notice, not an attack.
+- ▲ \blacktriangle (×1): not an answer: This is a LaTeX symbol, not an attack.

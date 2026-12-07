@@ -1,0 +1,195 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## code-smell · Name a code smell
+- AGENTS.md · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Adapter · ×1
+- Afraid To Fail · ×1
+- All Features · ×1
+- Astro 5 · ×1
+- Author · ×1
+- Bloaters · ×1
+- Blog · ×1
+- Branches · ×1
+- Bridge · ×1
+- Browse the full catalog → · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Builder · ×1
+- Businesses By Stage Enterprises · ×1
+- C# · ×1
+- C++ · ×1
+- CLAUDE.md · ×1
+- Catalog · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Clever Code · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Command · ×1
+- Comments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Composite · ×1
+- Computer programming portal · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Copy and paste programming · ×1
+- Couplers · ×1
+- Decorator · ×1
+- DevOps · ×1
+- Developers Learn Documentation · ×1
+- Discord · ×1
+- Discussions · ×1
+- Dispensables · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- English · ×1
+- Enterprises · ×1
+- Español · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Facade · ×1
+- Flyweight · ×1
+- Fork 25 · ×1
+- Français · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go · ×1
+- Government · ×1
+- Healthcare · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues 2 · ×1
+- Iterator · ×1
+- Java · ×1
+- LICENSE · ×1
+- List of software architecture styles and patterns · ×1
+- Luzkan · ×1
+- MIT license · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Master's thesis · ×1
+- Mediator · ×1
+- Memento · ×1
+- Name · ×1
+- Nano Stores · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Observer · ×1
+- Obstruction · ×1
+- Occurrence · ×1
+- PHP · ×1
+- Partners · ×1
+- Polski · ×1
+- Preact · ×1
+- Preact for interactive islands · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Preprint · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Programming by permutation · ×1
+- Projects · ×1
+- Prototype · ×1
+- Proxy · ×1
+- Python · ×1
+- README · ×1
+- README.md · ×1
+- Readme · ×1
+- Refactoring · ×1
+- Refactoring.Guru · ×1
+- Refactorings · ×1
+- Reinventing the square wheel · ×1
+- Reload · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby · ×1
+- Rust · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Sign up · ×1
+- Singleton · ×1
+- Skip to content · ×1
+- Springer Nature publication · ×1
+- Springer Paper · ×1
+- Star 295 · ×1
+- Startups · ×1
+- State · ×1
+- Status · ×1
+- Strategy · ×1
+- Support Customer support · ×1
+- Swift · ×1
+- Tags · ×1
+- Tailwind CSS v4 · ×1
+- Tailwind CSS v4 for styling · ×1
+- Terms · ×1
+- Tester-driven development · ×1
+- Thesis · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- TypeScript · ×1
+- View all files · ×1
+- Visitor · ×1
+- Why GitHub · ×1
+- astro.config.mjs · ×1
+- catalog · ×1
+- code-smell · ×1
+- code-smell-detection · ×1
+- code-smells · ×1
+- codesmells.org · ×1
+- computer programming · ×1
+- configuration management · ×1
+- content/ smells · ×1
+- content/smells/ · ×1
+- cursor/ rules · ×1
+- data_scraper · ×1
+- docs · ×1
+- env.example · ×1
+- eslint.config.mjs · ×1
+- github · ×1
+- gitignore · ×1
+- https://doi.org/10.1007/978-3-031-25695-0_24 · ×1
+- information · ×1
+- introduce links · ×1
+- issue · ×1
+- learn-to-code · ×1
+- learning-resources · ×1
+- link to it · ×1
+- markdownlint.json · ×1
+- nvmrc · ×1
+- object-oriented programming · ×1
+- orphan · ×1
+- package.json · ×1
+- playwright.config.ts · ×1
+- pnpm-lock.yaml · ×1
+- prettierignore · ×1
+- prettierrc · ×1
+- public · ×1
+- pull request · ×1
+- refactoring · ×1
+- related articles · ×1
+- resource · ×1
+- scripts · ×1
+- size-limit.json · ×1
+- smells · ×1
+- software design · ×1
+- software design patterns · ×1
+- software engineering · ×1
+- src · ×1
+- tests · ×1
+- tsconfig.json · ×1
+- vercel.json · ×1
+- vitest.build-output.config.mjs · ×1
+- vitest.config.mjs · ×1
+- webpage · ×1
+

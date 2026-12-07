@@ -112,3 +112,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/3d-model-file-format.md: 0.
 - Left for you in the Inbox: 3 (2 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): RFA (Revit Family file is a BIM component/family format from Autodesk Revit; it is not primarily a 3D model interchange format, though it holds parametric geometry. Evidence is only a disambiguation page, so I'm unsure it counts as a named 3D model format.); LightWave (LightWave is the software; its formats are LWO (object) and LWS (scene), and LWO is already a scope example. The Wikipedia article is about the program, so this is a program name, not a format.); WINGS 3D (Wings3D is a modelling program, out of scope; its native format is .wings, and the answer names the software, not the format.))
+
+- Accepted into their suggested tiers as (auto), no source names them (52): 3DMF, 3DXML, Blockbench BBMODEL, Bryce BR3, CATPart, CGR, DFF, DUF, FCStd, OpenFlight, Inventor Assembly (IAM), Open Inventor (IV), J3O, LXO, M3G, MDD, MDX, Metasequoia MQO, NIF, NSBTA, OGF, PSA, PSK, PSKX, S3O, SH3D, SKP, SLDASM, SLDPRT, SVF, T3D, TMD, VMD, VOX, VRM, W3D, DirectX XOF, Parasolid X_T, Ogre Mesh, Nexus, LXF, BRRES, CATProduct, OpenCTM, Cal3D, Caligari Object, LDraw, Parasolid, QuickDraw 3D Metafile, RWX, Universal 3D, XVL.
+- Folded into an existing answer as an alias (3): dotXSI -> XSI, VRML97 -> VRML, ASCII Drawing Interchange file format -> DXF.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 5.
+- Left for you in the Inbox: 71 (68 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:02 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (12): BIP, LDR, NWD, PC2, RBXM, TSCN, Generative Modelling Language, BAM, EGG, MD5CAMERA, Browser Extensible Display Format, Panda3D EGG.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/3d-model-file-format.md: 28.
+- Left for you in the Inbox: 75 (72 unsure, 3 titles to name, 0 clash with a tiered name).

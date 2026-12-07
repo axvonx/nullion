@@ -1,0 +1,2195 @@
+# Missed-guess triage: image-file-format.md (2026-12-06)
+
+## image-file-format · Name an image file format
+
+- 0x0100 (×1): not an answer: A hex number, not an image format.
+- 2D images (×1): not an answer: A generic description, not a named format.
+- 2D vector graphics (×1): not an answer: A generic category, not a named format.
+- 32kadpcm (×1): not an answer: An audio codec, not an image format.
+- 3DF [ 15 ] (×1): not an answer: A 3D model format with a stray citation marker, not an image format.
+- 3DM [ 16 ] (×1): not an answer: The Rhino 3D model format, not an image format, with a stray citation marker.
+- 3DXML (×1): not an answer: A 3D CAD exchange format, not an image format.
+- 3GPP (×1): not an answer: A multimedia container format, excluded as a video container.
+- 3gpp (×1): not an answer: A multimedia container format, excluded as a video container.
+- 3gpp-ims+xml (×1): not an answer: A MIME type for IMS signalling, not an image format.
+- 3gpp-tt (×1): not an answer: A MIME type for timed text, not an image format.
+- 3gpp2 (×1): not an answer: A multimedia container format, excluded as a video container.
+- 3mf (×1): not an answer: A 3D manufacturing format, not an image format.
+- 8BIM (×1): not an answer: A Photoshop resource block identifier, not a file format.
+- 8BIMTEXT (×1): not an answer: A Photoshop-related text marker, not a file format.
+- <embed> (×1): not an answer: An HTML tag, not an image format.
+- <link> (×1): not an answer: An HTML tag, not an image format.
+- A2L (×1): not an answer: An automotive calibration description format, not an image format.
+- AFPhoto (×1): **to the Inbox** as AFPhoto (race): The native document format of Affinity Photo, a layered raster image format.
+- AMF (×1): not an answer: The Additive Manufacturing Format, a 3D format, not an image format.
+- AML (×1): not an answer: Not a known image format.
+- AMR (×1): not an answer: An audio codec, not an image format.
+- AMR-WB (×1): not an answer: An audio codec, not an image format.
+- ANI (×1): **to the Inbox** as ANI (race): The Windows animated cursor and icon format, a RIFF-based raster image format.
+- ANIM (×1): **to the Inbox** as ANIM (race): The Amiga animated raster image format, a sequence of ILBM-style frames.
+- AOL (×1): not an answer: AOL is a company, not an image format.
+- APP1 (×1): not an answer: APP1 is a JPEG marker segment, not a file format.
+- APP1JPEG (×1): not an answer: Not a recognised format or term.
+- ARW (×1): **to the Inbox** as ARW (race): Sony's raw camera image format, a raster format.
+- ASAM (×1): not an answer: ASAM is an automotive standards body, not an image format.
+- ASCII (×1): not an answer: ASCII is a character encoding, not an image format.
+- ASCII art (×1): not an answer: ASCII art is a style of text-based imagery, not a file format.
+- ASHLAR (×1): not an answer: Not a recognised image file format.
+- ATF (×1): not an answer: Adobe's texture container is not a standard image file format, and the match is unsure.
+- ATFX (×1): not an answer: Not a recognised format or term.
+- ATRAC-X (×1): not an answer: ATRAC-X is an audio codec, not an image format.
+- ATRAC3 (×1): not an answer: ATRAC3 is an audio codec, not an image format.
+- ATXML (×1): not an answer: Not a recognised image format.
+- AV1 (×1): not an answer: AV1 is a video codec, not an image file format.
+- AV1 Bitstream & Decoding Process Specification (×1): not an answer: This is a specification document title, not an image format.
+- AVCI (×1): not an answer: AVCI is a video codec, not an image file format.
+- AVI (×1): not an answer: AVI is a video container, which is out of scope.
+- AVIF WebP Comparison (×1): not an answer: This is an article title, not a format.
+- About (×1): not an answer: A generic web page label, not an image format.
+- Adam7 (×1): not an answer: Adam7 is an interlacing method used in PNG, not a file format.
+- Adding captions and subtitles to HTML video (×1): not an answer: This is a tutorial title, not a format.
+- Adobe (×1): not an answer: Adobe is a company, not an image format.
+- Adobe Illustrator Artwork (×1): **to the Inbox** as Adobe Illustrator Artwork (npe): The AI file format is Adobe Illustrator's native vector format.
+- Adobe Systems (×1): not an answer: Adobe Systems is a company, not an image format.
+- Advertise with us (×1): not an answer: This is a web page link, not an image format.
+- Affinity Designer (×1): not an answer: Affinity Designer is a software application, not a file format.
+- Affinity Photo (×1): not an answer: Affinity Photo is a software application, not a file format.
+- Alliance for Open Media (×1): not an answer: The Alliance for Open Media is an industry consortium, not a file format.
+- Alliance for open media (×1): not an answer: The Alliance for Open Media is an industry consortium, not a file format.
+- Alpha channel support (×1): not an answer: Alpha channel support is a feature, not a named file format.
+- Amiga (×1): not an answer: Amiga is a computer platform, not a file format.
+- Anima-tion (×1): not an answer: This is a misspelling of a generic term, not a named image format.
+- Animation (×1): not an answer: Animation is a generic concept, not a specific image file format.
+- Apple Inc (×1): not an answer: Apple Inc is a company, not a file format.
+- Audio and video delivery (×1): not an answer: This is a generic phrase about media, not an image file format.
+- Audio and video manipulation (×1): not an answer: This is a generic phrase about media, not an image file format.
+- AutoCAD DXF (×1): **to the Inbox** as DXF (leak): DXF is a vector drawing interchange format from AutoCAD, though most players would not think of it as an image format.
+- Autodesk (×1): not an answer: Autodesk is a company, not a file format.
+- Autoplay guide for media and Web Audio APIs (×1): not an answer: This is a web documentation title, not an image file format.
+- BAY (×1): not an answer: BAY is not a recognised image file format.
+- BAYER (×1): not an answer: Bayer is a sensor colour filter pattern, not a file format.
+- BMP file format (×1): the model's name 'BMP' is already in the bank: BMP (Bitmap) is a widely known raster image file format.
+- BMPEG (×1): not an answer: BMPEG is a joke blend of BMP and MPEG, not a real format.
+- BRF (×1): not an answer: BRF is a Braille text format, not an image file format.
+- BRICKS (×1): not an answer: BRICKS is not an image file format.
+- BSAVE (×1): not an answer: BSAVE is a BASIC binary save command, not a named image file format.
+- BT656 (×1): not an answer: BT.656 is a video interface standard, not an image file format.
+- BV16 (×1): not an answer: BV16 is not a recognised image file format.
+- BV32 (×1): not an answer: BV32 is not a recognised image file format.
+- Beihang (×1): not an answer: Beihang is a university, not a file format.
+- Bilevel (×1): not an answer: A 1-bit image type, not a named file format.
+- Bits (×1): not an answer: A unit of data, not an image format.
+- Blog (×1): not an answer: A website type, not an image format.
+- Border-image generator (×1): not an answer: A CSS tool, not an image format.
+- Border-radius generator (×1): not an answer: A CSS tool, not an image format.
+- Box-shadow generator (×1): not an answer: A CSS tool, not an image format.
+- BrightSide Technologies (×1): not an answer: A company, not an image format.
+- Browser compatibility (×1): not an answer: A web concept, not an image format.
+- C2PA (×1): not an answer: A content provenance metadata standard, not an image format.
+- CABAC (×1): not an answer: A video entropy coding method, not an image format.
+- CAD/CAM (×1): not an answer: A manufacturing discipline, not an image format.
+- CAL (×1): not an answer: Not a recognised image file format when unsure.
+- CALS (×1): **to the Inbox** as CALS (race): CALS Type 1 is a raster image format from the US military CALS standards.
+- CANVAS (×1): not an answer: An HTML drawing element, not a file format.
+- CAPTION (×1): not an answer: Not an image file format.
+- CD5 (×1): not an answer: Not a recognised image file format.
+- CDF (×1): not an answer: NASA's Common Data Format is for scientific data, not images.
+- CDISC (×1): not an answer: A clinical data standards body, not an image format.
+- CDR—proprietary format for CorelDRAW vector graphics editor (×1): the model's name 'CDR' is already in the bank: CDR is CorelDRAW's proprietary vector graphics file format.
+- CEA (×1): not an answer: An industry body and CEA-708 is captioning, not an image format.
+- CHECKERBOARD (×1): not an answer: A pattern, not an image file format.
+- CIN (×1): **to the Inbox** as CIN (race): CIN is Kodak's Cineon raster image format for film scans.
+- CIRCLES (×1): not an answer: A shape, not an image file format.
+- CLIP (×1): **to the Inbox** as CLIP (race): CLIP is Clip Studio Paint's proprietary image file format.
+- CLIPBOARD (×1): not an answer: A system buffer, not an image file format.
+- CMYK (×1): not an answer: CMYK is a color model, not an image file format.
+- CMYKA (×1): not an answer: No such image file format; it is not a recognized format name.
+- CN (×1): not an answer: Not a recognized image file format.
+- COLLADA (×1): not an answer: COLLADA is a 3D asset interchange format, not an image format.
+- CPC (×1): not an answer: Not a recognized image file format; I am unsure of any such format.
+- CPIM (×1): not an answer: Not a recognized image file format.
+- CPT (×1): **to the Inbox** as CPT (heisenbug): CPT is the native raster image format of Corel PHOTO-PAINT.
+- CR2 (×1): **to the Inbox** as CR2 (leak): CR2 is Canon's raw digital camera image format, a raster format.
+- CROSSHATCH (×1): not an answer: A drawing technique, not an image file format.
+- CROSSHATCH30 (×1): not an answer: Not a recognized image file format.
+- CROSSHATCH45 (×1): not an answer: Not a recognized image file format.
+- CRT (×1): not an answer: CRT refers to a display technology, not an image file format.
+- CRW (×1): **to the Inbox** as CRW (race): CRW is Canon's older raw digital camera image format, a raster format.
+- CSS color syntax (×1): not an answer: A web styling specification, not an image file format.
+- CSS layout module (×1): not an answer: A web styling specification, not an image file format.
+- CSS styling basics module (×1): not an answer: A web styling specification, not an image file format.
+- CSV (×1): not an answer: CSV is a plain-text tabular data format, not an image format.
+- CUBE (×1): not an answer: CUBE is a color lookup table format, not an image file format.
+- CUR (×1): **to the Inbox** as CUR (leak): CUR is the Windows cursor image format, a raster format like ICO.
+- Camera & Imaging Products Association (×1): not an answer: An industry organization, not an image file format.
+- Canon (×1): not an answer: A camera company, not an image file format.
+- Casio (×1): not an answer: An electronics company, not an image file format.
+- Category (×1): not an answer: Not an image file format.
+- Centering an element (×1): not an answer: A CSS layout task, not an image file format.
+- Chasys Draw (×1): not an answer: Chasys Draw is an image editor, not a file format.
+- Check out the video course from Scrimba (×1): not an answer: A course promotion, not an image format.
+- Choosing an image format (×1): not an answer: A generic phrase about selecting a format, not a named format.
+- Classic Mac OS (×1): not an answer: An operating system, not an image format.
+- Codecs in common media types (×1): not an answer: A generic phrase about codecs, not an image format.
+- Codecs used by WebRTC (×1): not an answer: Real-time communication codecs, not image formats.
+- Color (×1): not an answer: A concept, not a named image format.
+- Color depth (×1): not an answer: An image property, not a file format.
+- Color format converter (×1): not an answer: A type of tool, not a format.
+- Color manage-ment (×1): not an answer: A misspelling of a concept, not a format.
+- Color management (×1): not an answer: A process concept, not a file format.
+- Colors (×1): not an answer: A generic word, not a file format.
+- Commodore (×1): not an answer: A computer company, not an image format.
+- Common image file types (×1): not an answer: A generic category, not a single named format.
+- Community Participation Guidelines (×1): not an answer: A policy document, not an image format.
+- Community resources (×1): not an answer: A generic phrase, not an image format.
+- Comparison (×1): not an answer: A generic word, not a named format.
+- Comparison of graphics file formats § Technical details (×1): not an answer: A section heading from a comparison article, not a format.
+- Comparison • Category (×1): not an answer: A navigation label, not an image format.
+- Compound (×1): not an answer: A generic word, not a named image format.
+- Compression algorithm (×1): not an answer: A general technique, not a file format.
+- CompuServe (×1): not an answer: A company that created GIF, but not itself an image format.
+- Configuring servers for Ogg media (×1): not an answer: A server configuration topic, not an image format.
+- Control flow & error handling (×1): not an answer: A programming topic, not an image format.
+- Corel Corporation (×1): not an answer: A software company, not an image format.
+- Creating a cross-browser video player (×1): not an answer: A web development tutorial topic, not an image format.
+- Creative Commons Attribution-ShareAlike license (×1): not an answer: A license, not an image file format.
+- Cross-browser audio basics (×1): not an answer: A topic about web audio, not an image file format.
+- DAT12 (×1): not an answer: Not a recognised image file format.
+- DCD (×1): not an answer: Not a recognised image file format.
+- DCM (×1): **to the Inbox** as DCM (heisenbug): The usual file extension for DICOM medical image files.
+- DCR (×1): **to the Inbox** as DCR (heisenbug): Kodak's raw digital camera image format.
+- DCS (×1): **to the Inbox** as DCS (heisenbug): Kodak Desktop Color Separation image format.
+- DCT (×1): not an answer: The discrete cosine transform, an algorithm rather than a file format.
+- DCX (×1): **to the Inbox** as DCX (heisenbug): Multi-page raster container format built on PCX.
+- DEBUG (×1): not an answer: A debugger command, not an image file format.
+- DEC (×1): not an answer: A company name, not an image file format.
+- DEEP— IFF -style format used by TVPaint (×1): **to the Inbox** as DEEP (heisenbug): IFF-style raster format used by TVPaint and Deep Paint.
+- DGN (×1): not an answer: A MicroStation CAD design format, not an image file format.
+- DICOM (×1): **to the Inbox** as DICOM (race): Standard medical imaging format storing raster images.
+- DICONDE (×1): **to the Inbox** as DICONDE (heisenbug): ASTM DICOM extension for digital imaging in nondestructive evaluation.
+- DII (×1): not an answer: Not a recognised image file format.
+- DIT (×1): not an answer: Not a recognised image file format.
+- DJVU (×1): **to the Inbox** as DjVu (race): Raster format for scanned documents and images.
+- DMR (×1): not an answer: Not a recognised image file format.
+- DOT (×1): not an answer: A graph description language, not an image file format.
+- DRF (×1): not an answer: Not a recognised image file format.
+- DRW (×1): not an answer: Not reliably recognised as an image file format.
+- DV (×1): not an answer: A digital video container, which is out of scope.
+- DVI4 (×1): not an answer: An RTP audio payload type, not an image file format.
+- DWT (×1): not an answer: An AutoCAD drawing template, not an image file format.
+- DXF (×1): already added to the Inbox earlier in this run: Autodesk's Drawing Exchange Format is a vector drawing format, though many players would think of it as CAD rather than image.
+- Dark (×1): not an answer: Not an image file format.
+- Date & time formats (×1): not an answer: A category of data representation, not an image format.
+- Deflate (×1): not an answer: A compression algorithm, not an image file format.
+- Deutsch (×1): not an answer: A language, not an image file format.
+- Digital audio concepts (×1): not an answer: A topic, not an image file format.
+- Digital video concepts (×1): not an answer: A topic, not an image file format.
+- Disk image (×1): not an answer: A generic term for disk copies (ISO, DMG), not a raster or vector image file format.
+- Display aspect ratio (×1): not an answer: A display property, not an image file format.
+- Display resolution (×1): not an answer: A display property, not an image file format.
+- Display resolution standards (×1): not an answer: A category of display standards, not an image file format.
+- DjVu (×1): already added to the Inbox earlier in this run: A wavelet-based raster image format designed for scanned documents.
+- Dolby Laboratories (×1): not an answer: A company, not an image file format.
+- DrawingML —used in Office Open XML documents (×1): **to the Inbox** as DrawingML (race): Office Open XML's vector graphics markup language, specified in ECMA-376.
+- Dynamic scripting with JavaScript module (×1): not an answer: A scripting concept, not an image file format.
+- ECW (×1): **to the Inbox** as ECW (race): Enhanced Compression Wavelet, a raster image format from ERDAS.
+- EDI-X12 (×1): not an answer: A business data interchange standard, not an image format.
+- EDIFACT (×1): not an answer: A business data interchange standard, not an image format.
+- EMF+ (×1): **to the Inbox** as EMF+ (race): An extension to the Enhanced Metafile vector format, specified in Microsoft's MS-EMFPLUS documentation.
+- EPDF (×1): not an answer: No such image file format; the real format is PDF.
+- EPI (×1): not an answer: Not confidently a recognised image file format.
+- EPS2 (×1): not an answer: Not a recognised image file format.
+- EPS3 (×1): not an answer: Not a recognised image file format.
+- EPSF (×1): the model's name 'EPS' is already in the bank: EPSF (Encapsulated PostScript File) is the common name and extension for the EPS vector format.
+- EPSI (×1): **to the Inbox** as EPSI (race): Encapsulated PostScript Interchange, an EPS variant with a bitmap preview.
+- ERCIM (×1): not an answer: ERCIM is a European research consortium, not an image format.
+- ERF (×1): **to the Inbox** as ERF (race): ERF is Epson's raw camera image format, a raster image format that few players would recall.
+- ETSI (×1): not an answer: ETSI is a standards body, not an image format.
+- EVA (×1): not an answer: EVA is not a recognised raster or vector image file format.
+- EVRC (×1): not an answer: EVRC is a speech codec, not an image format.
+- EVRC0 (×1): not an answer: EVRC0 is a speech codec variant, not an image format.
+- EVRC1 (×1): not an answer: EVRC1 is a speech codec variant, not an image format.
+- EVRCB (×1): not an answer: EVRCB is a speech codec, not an image format.
+- EVRCB0 (×1): not an answer: EVRCB0 is a speech codec variant, not an image format.
+- EVRCB1 (×1): not an answer: EVRCB1 is a speech codec variant, not an image format.
+- EVRCNW (×1): not an answer: EVRCNW is a speech codec, not an image format.
+- EVRCNW0 (×1): not an answer: EVRCNW0 is a speech codec variant, not an image format.
+- EVRCNW1 (×1): not an answer: EVRCNW1 is a speech codec variant, not an image format.
+- EVRCWB (×1): not an answer: EVRCWB is a speech codec, not an image format.
+- EVRCWB0 (×1): not an answer: EVRCWB0 is a speech codec variant, not an image format.
+- EVRCWB1 (×1): not an answer: EVRCWB1 is a speech codec variant, not an image format.
+- EVS (×1): not an answer: EVS is a speech codec (Enhanced Voice Services), not an image format.
+- Electronic Arts (×1): not an answer: Electronic Arts is a video game company, not an image format.
+- English (×1): not an answer: English is a natural language, not an image format.
+- Exchangeable image file format (×1): **to the Inbox** as Exif (npe): Exif is the standard image file format for metadata-tagged JPEG and TIFF images, and most players would know it.
+- Exif (×1): already added to the Inbox earlier in this run: Exif is the standard image file format for metadata-tagged JPEG and TIFF images, and most players would know it.
+- Expressions & operators (×1): not an answer: Expressions and operators are programming language concepts, not an image format.
+- Extensible Metadata Platform (×1): not an answer: XMP is a metadata standard rather than an image file format.
+- FAX (×1): not an answer: FAX is a telecommunication transmission method, not an image file format.
+- FFV1 (×1): not an answer: FFV1 is a lossless video codec, and video formats are excluded.
+- FIG (×1): **to the Inbox** as FIG (leak): Xfig's native .fig vector drawing format, a real named image format.
+- FISHSCALES (×1): not an answer: Not a known image file format.
+- FL32 (×1): not an answer: Not a known image file format.
+- FLIC (×1): **to the Inbox** as FLIC (race): Autodesk Animator's FLI/FLC raster animation format.
+- FRACTAL (×1): not an answer: Not a known image file format.
+- FTXT (×1): not an answer: Not a known image file format.
+- FUIF (×1): **to the Inbox** as FUIF (heisenbug): Free Universal Image Format, an experimental Cloudinary/Sneyers image codec that preceded JPEG XL.
+- FVRML (×1): not an answer: VRML is a 3D scene format, not an image format, and FVRML is not a known format.
+- File extension (×1): not an answer: A naming convention, not a format.
+- File format (×1): not an answer: A generic term, not a named format.
+- Firefox 113 and later support animated images (×1): not an answer: A browser capability statement, not a format.
+- Flexbox (×1): not an answer: A CSS layout model, not an image format.
+- Format (×1): not an answer: A generic term, not a named format.
+- Fujifilm (×1): not an answer: A company name, not a format.
+- G711-0 (×1): not an answer: An audio codec standard, not an image format.
+- G719 (×1): not an answer: An audio codec, not an image format.
+- G722 (×1): not an answer: An audio codec, not an image format.
+- G7221 (×1): not an answer: An audio codec, not an image format.
+- G723 (×1): not an answer: An audio codec, not an image format.
+- G726-16 (×1): not an answer: An audio codec, not an image format.
+- G726-24 (×1): not an answer: An audio codec, not an image format.
+- G726-32 (×1): not an answer: An audio codec, not an image format.
+- G726-40 (×1): not an answer: An audio codec, not an image format.
+- G728 (×1): not an answer: An audio codec, not an image format.
+- G729 (×1): not an answer: An audio codec, not an image format.
+- G7291 (×1): not an answer: G729 is a speech codec, not an image format.
+- G729D (×1): not an answer: G729D is an audio codec annex, not an image format.
+- G729E (×1): not an answer: G729E is an audio codec annex, not an image format.
+- GIF § Metadata (×1): not an answer: A section heading within the GIF article, not a separate format.
+- GIF87a specification (×1): not an answer: A specification document, not a distinct format; GIF itself is the format.
+- GIF89a specification (×1): not an answer: A specification document, not a distinct format; GIF itself is the format.
+- GIMP (×1): not an answer: GIMP is image editing software; its native format is XCF.
+- GLE (×1): not an answer: Graphics Layout Engine is a plotting language, not an image format.
+- GPLT (×1): not an answer: GPLT is a GNU Plotutils or plotting-related name, not an image format.
+- GRADIENT (×1): not an answer: A generic term for a colour transition, not a file format.
+- GRANITE (×1): not an answer: Not an image file format.
+- GRAY (×1): not an answer: A colour mode or name, not a standalone image file format.
+- GRAY0 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY10 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY100 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY15 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY20 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY25 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY30 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY35 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY40 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY45 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY5 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY50 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY55 (×1): not an answer: A grey-level name, not an image file format.
+- GRAY60 (×1): not an answer: Not a recognised image file format.
+- GRAY65 (×1): not an answer: Not a recognised image file format.
+- GRAY70 (×1): not an answer: Not a recognised image file format.
+- GRAY75 (×1): not an answer: Not a recognised image file format.
+- GRAY80 (×1): not an answer: Not a recognised image file format.
+- GRAY85 (×1): not an answer: Not a recognised image file format.
+- GRAY90 (×1): not an answer: Not a recognised image file format.
+- GRAY95 (×1): not an answer: Not a recognised image file format.
+- GRAYA (×1): not an answer: A pixel layout name in some libraries, not a file format.
+- GROUP4 (×1): not an answer: CCITT Group 4 is a compression scheme used inside TIFF, not a standalone image file format.
+- GSM (×1): not an answer: An audio codec, not an image format.
+- GSM-EFR (×1): not an answer: An audio codec, not an image format.
+- Gecko 1.9 (×1): not an answer: A browser engine version, not an image format.
+- Gerber (×1): **to the Inbox** as Gerber (race): Gerber (RS-274X) is a real vector file format for PCB artwork.
+- Gerber Format (×1): the model's name 'Gerber' is **in the Inbox only: still rejected in play**: Gerber (RS-274X) is a real vector file format for PCB artwork.
+- Gerber format (×1): the model's name 'Gerber' is **in the Inbox only: still rejected in play**: Gerber (RS-274X) is a real vector file format for PCB artwork.
+- Getting started modules (×1): not an answer: Not an image file format.
+- Global attributes (×1): not an answer: A metadata concept in scientific data formats, not an image format.
+- Google (×1): not an answer: A company, not an image file format.
+- Graphics Environment Manager (×1): not an answer: GEM is a GUI environment; its image format is not this name.
+- Graphics Layout Engine (×1): not an answer: A plotting language, not an image file format.
+- Graphics file formats (×1): not an answer: A generic category, not a specific format.
+- Graphics file formats Raster ANI (×1): not an answer: A garbled phrase, not a specific format.
+- Greyscale support (×1): not an answer: A feature description, not a file format.
+- Greyscale with alpha (×1): not an answer: A PNG colour type, not a file format.
+- Guide to media types and formats (×1): not an answer: A generic reference guide, not an image file format.
+- Guide to video codecs used on the web (×1): not an answer: A guide about video codecs, not an image file format.
+- Guides (×1): not an answer: Too generic to name any image file format.
+- H224 (×1): not an answer: An ITU protocol for low-level data in videoconferencing, not an image format.
+- H261 (×1): not an answer: A video codec, not an image format.
+- H263 (×1): not an answer: A video codec, not an image format.
+- H264 (×1): not an answer: A video codec (AVC), not an image format.
+- H265 (×1): not an answer: A video codec (HEVC), not an image format.
+- H266 (×1): not an answer: A video codec (VVC), not an image format.
+- HALD (×1): not an answer: A Hald CLUT is a colour lookup technique stored as an image, not a standalone image file format.
+- HD Photo / JPEG XR (×1): the model's name 'JPEG XR' is already in the bank: JPEG XR (formerly HD Photo) is a raster image file format, but few players would recall it.
+- HDR (×1): not an answer: HDR is a dynamic range concept, not a specific image file format.
+- HDR format (×1): not an answer: Too generic; it does not name a specific image file format.
+- HDRi (×1): not an answer: HDRI is an image type or technique, not a specific file format.
+- HEVC (×1): not an answer: A video codec, not an image file format.
+- HEXAGONS (×1): not an answer: Not an image file format.
+- HISTOGRAM (×1): not an answer: A chart type for image data, not an image file format.
+- HL7 (×1): not an answer: A healthcare data messaging standard, not an image format.
+- HORIZONTAL (×1): not an answer: Not an image file format.
+- HORIZONTAL2 (×1): not an answer: Not an image file format.
+- HORIZONTAL3 (×1): not an answer: Not an image file format.
+- HORIZONTALSAW (×1): not an answer: Not an image file format.
+- HP-GL (×1): **to the Inbox** as HP-GL (race): HP-GL is a vector plotter graphics language and file format, but few players would recall it.
+- HPGL (×1): already added to the Inbox earlier in this run: HPGL is the common name for HP-GL, a vector graphics format, but few players would recall it.
+- HSF [ 11 ] (×1): not an answer: No recognised image file format matches this guess.
+- HS_BDIAGONAL (×1): not an answer: A Windows GDI hatch-style constant, not an image file format.
+- HS_CROSS (×1): not an answer: A Windows GDI hatch-style constant, not an image file format.
+- HS_DIAGCROSS (×1): not an answer: A Windows GDI hatch-style constant, not an image file format.
+- HS_FDIAGONAL (×1): not an answer: A Windows GDI hatch-style constant, not an image file format.
+- HS_HORIZONTAL (×1): not an answer: A Windows GDI hatch-style constant, not an image file format.
+- HS_VERTICAL (×1): not an answer: A Windows GDI hatch-style constant, not an image file format.
+- HTML (×1): not an answer: A markup language for documents, not an image file format.
+- HTTP (×1): not an answer: A network protocol, not an image file format.
+- HTTP Observatory (×1): not an answer: A web security scanning tool, not an image file format.
+- HTTP compression (×1): not an answer: A web transfer technique, not an image file format.
+- HVIF (×1): **to the Inbox** as HVIF (heisenbug): Haiku Vector Icon Format, a compact vector icon format used by the Haiku OS.
+- Haiku Vector Icon Format (×1): the model's name 'HVIF' is **in the Inbox only: still rejected in play**: The expansion of HVIF, a compact vector icon format used by the Haiku OS.
+- Handling unsupported media (×1): not an answer: A general concept or heading, not an image file format.
+- High Efficiency Image File Format (×1): the model's name 'HEIF' is already in the bank: HEIF is a standard image container format used for photos, such as on iPhones.
+- Home (×1): not an answer: Not an image file format.
+- Huffman (×1): not an answer: A coding algorithm, not an image file format.
+- IBM (×1): not an answer: A company name, not an image file format.
+- IBM Lotus Freelance Graphics (×1): not an answer: A presentation program, not an image file format.
+- IBM PC (×1): not an answer: A computer platform, not an image file format.
+- ICANN (×1): not an answer: An internet naming organization, not an image file format.
+- ICC (×1): not an answer: The International Color Consortium, not an image file format.
+- ICC profile (×1): not an answer: A color metadata profile embedded in images, not an image file format.
+- ICC profile support (×1): not an answer: A color management feature, not an image file format.
+- ICC profiles (×1): not an answer: Color metadata embedded in images, not an image file format.
+- ICER (×1): not an answer: A wavelet compression method used for Mars rover imagery, not a confirmed named image file format.
+- ICO/CUR (×1): the model's name 'ICO' is already in the bank: ICO is the Windows icon image format; CUR, its cursor variant, shares the same container.
+- ICS (×1): not an answer: ICS is the iCalendar file format for calendar data, not an image format.
+- IEEE (×1): not an answer: IEEE is a standards body, not an image file format.
+- IETF (×1): not an answer: IETF is a standards body, not an image file format.
+- IFF (×1): not an answer: IFF is a generic container format; ILBM is an image format built on it, but IFF itself is not one.
+- IGES (×1): not an answer: IGES is a CAD geometry exchange format, not an image file format.
+- ILM (×1): not an answer: ILM is not a recognised image file format.
+- INFO (×1): not an answer: INFO is not a named image file format.
+- INLINE (×1): not an answer: Inline is a placement or content concept, not an image file format.
+- IOTP (×1): not an answer: IOTP is an internet payment protocol, not an image file format.
+- IPTC (×1): not an answer: IPTC is a metadata standard for images, not an image file format.
+- IPTCTEXT (×1): not an answer: IPTCTEXT is not an image file format; it is at most an IPTC-related text label.
+- ISO base media file format (×1): not an answer: ISO base media file format (ISOBMFF) is a container for video and media, which is excluded.
+- ISO/IEC (×1): not an answer: ISO/IEC is a standards body prefix, not an image file format.
+- ISOBRL (×1): not an answer: ISOBRL is not an image file format.
+- ISOBRL6 (×1): not an answer: ISOBRL6 is not an image file format.
+- ISUP (×1): not an answer: ISUP is a telephony signalling protocol, not an image file format.
+- Image (×1): not an answer: Image is a generic term, not a named image file format.
+- Image file type and format guide (×1): not an answer: This is a description of a document, not a named image file format.
+- Image file type details (×1): not an answer: This is a generic phrase, not a named image file format.
+- Image sensor format (×1): not an answer: Image sensor format describes camera sensor sizes, not an image file format.
+- ImageMagick (×1): not an answer: ImageMagick is an image-processing software suite, not a file format.
+- Indexed color (×1): not an answer: Indexed color is a colour mode, not an image file format.
+- Install (×1): not an answer: Install is a software action, not an image file format.
+- Inter- (×1): not an answer: Inter- is an incomplete prefix, not an image file format.
+- Interlacing (×1): not an answer: Interlacing is a scan technique, not an image file format.
+- Internet Explorer (×1): not an answer: Internet Explorer is a web browser, not an image format.
+- J2C (×1): **to the Inbox** as J2C (heisenbug): J2C is a file extension for a JPEG 2000 codestream, a raster image format.
+- J2K (×1): **to the Inbox** as J2K (race): J2K is a file extension for JPEG 2000 codestreams, a raster image format.
+- JFIF (×1): **to the Inbox** as JFIF (leak): JFIF (JPEG File Interchange Format) is the file format underlying most JPEG images.
+- JNG (×1): **to the Inbox** as JNG (heisenbug): JNG (JPEG Network Graphics) is a raster image format from the MNG family.
+- JPC (×1): **to the Inbox** as JPC (heisenbug): JPC is a file extension for a JPEG 2000 codestream, a raster image format.
+- JPEG LS (×1): **to the Inbox** as JPEG-LS (leak): JPEG-LS is the ISO/IEC 14495-1 lossless and near-lossless image format, a variant of the spelling given.
+- JPEG Stereo (×1): **to the Inbox** as JPEG Stereo (heisenbug): JPEG Stereo (JPS) is a JPEG-based format for stereoscopic image pairs.
+- JPEG XR / HD Photo (×1): the model's name 'JPEG XR' is already in the bank: JPEG XR, also known as HD Photo, is a standardized raster image format.
+- JPEG XR —JPEG standard based on Microsoft HD Photo (×1): the model's name 'JPEG XR' is already in the bank: JPEG XR is the standardized version of Microsoft's HD Photo raster image format.
+- JPEG XS (×1): **to the Inbox** as JPEG XS (heisenbug): JPEG XS (ISO/IEC 21122) is a low-latency lightweight image codec and format.
+- JPEG-LS (×1): already added to the Inbox earlier in this run: JPEG-LS is the ISO/IEC 14495-1 lossless and near-lossless image format.
+- JPL (×1): not an answer: JPL is the Jet Propulsion Laboratory, and I am not aware of an image format by this name.
+- JPT (×1): not an answer: I am not aware of a known image file format called JPT.
+- JSON (×1): not an answer: JSON is a text-based data interchange format, not an image format.
+- JT (×1): not an answer: JT is a 3D CAD model format, not an image format.
+- Joint Bi-level Image Experts Group (×1): the model's name 'JBIG' is already in the bank: This is the expansion of JBIG, the bi-level image compression format and its standards group.
+- K25 (×1): not an answer: I am not aware of a known image file format called K25.
+- KDC (×1): **to the Inbox** as KDC (heisenbug): KDC is Kodak's proprietary raw camera image file format.
+- KERNEL (×1): not an answer: KERNEL is the core of an operating system, not an image format.
+- KRA (×1): **to the Inbox** as KRA (heisenbug): KRA is Krita's native raster document file format.
+- Keio (×1): not an answer: Keio is a Japanese university, not an image format.
+- KiB (×1): not an answer: KiB is the kibibyte unit of digital information, not an image format.
+- Kodak (×1): not an answer: Kodak is a company name, and it does not name a specific image file format.
+- L16 (×1): not an answer: L16 is a 16-bit grayscale pixel format, not an image file format.
+- L20 (×1): not an answer: No known image file format by this name.
+- L24 (×1): not an answer: No known image file format by this name.
+- L8 (×1): not an answer: L8 is a pixel or channel format, not a file format.
+- LABEL (×1): not an answer: A generic word, not an image file format.
+- LEFT30 (×1): not an answer: No known image file format by this name.
+- LEFT45 (×1): not an answer: No known image file format by this name.
+- LEFTSHINGLE (×1): not an answer: A roofing product name, not an image file format.
+- LOGO (×1): not an answer: LOGO is a programming language, not an image file format.
+- LPC (×1): not an answer: LPC is a speech/audio coding method, not an image format.
+- LXF (×1): not an answer: No known image file format by this name.
+- LZW (×1): not an answer: LZW is a compression algorithm, not an image file format, though TIFF and GIF use it.
+- Learn how and when to remove this message (×1): not an answer: A Wikipedia maintenance banner, not an image file format.
+- Learn web development (×1): not an answer: A web-development topic, not an image file format.
+- Legal (×1): not an answer: A generic word, not an image file format.
+- LibTIFF (×1): not an answer: LibTIFF is a software library for TIFF, not a file format itself.
+- Light (×1): not an answer: A generic word, not an image file format.
+- List of codecs (×1): not an answer: A list page title, not a named image file format.
+- List of common display resolutions (×1): not an answer: A list page title, not a named image file format.
+- List of file formats § Graphics (×1): not an answer: A section reference, not a named image file format.
+- List of file formats#Computer-aided design (×1): not an answer: A section reference, not a named image file format.
+- Livestreaming web audio and video (×1): not an answer: A streaming topic, not an image file format.
+- Logluv TIFF (×1): **to the Inbox** as LogLuv TIFF (heisenbug): LogLuv TIFF is a real TIFF variant for high-dynamic-range images, though very obscure.
+- Loops and iteration (×1): not an answer: A programming concept, not an image file format.
+- Lossless compression (×1): not an answer: A compression concept, not a named image file format.
+- Lossy (×1): not an answer: Lossy describes a compression type, not an image file format.
+- Lottie (×1): not an answer: Lottie is a JSON animation format, not an image file format.
+- Lottie —format for vector graphics animation (×1): not an answer: Lottie is a JSON animation format, not an image file format.
+- M2V (×1): not an answer: M2V is an MPEG-2 video stream, not an image format.
+- MA (×1): not an answer: No image file format by this name is known.
+- MAN (×1): not an answer: No image file format by this name is known.
+- MAP (×1): not an answer: MAP is not a known image file format.
+- MASK (×1): not an answer: MASK is an image-editing concept, not a file format.
+- MAT (×1): not an answer: MAT is a MATLAB data file, not an image format.
+- MATTE (×1): not an answer: A matte is a compositing concept, not a file format.
+- MB (×1): not an answer: MB is a unit of size, not a file format.
+- MDN contributors (×1): not an answer: This refers to people, not a file format.
+- MDP (×1): not an answer: MDP is not a known image file format.
+- MELP (×1): not an answer: MELP is a speech codec, not an image format.
+- MELP600 (×1): not an answer: MELP600 is a speech codec, not an image format.
+- MF4 (×1): not an answer: MF4 is a measurement data format, not an image format.
+- MIME (×1): not an answer: MIME is an internet media-type standard, not an image file format.
+- MIT (×1): not an answer: MIT is a university or licence, not an image file format.
+- MNG (×1): **to the Inbox** as MNG (race): Multiple-image Network Graphics is a raster animation format derived from PNG.
+- MODCA (×1): not an answer: MODCA is a document architecture, not an image file format.
+- MONO (×1): not an answer: MONO is a colour-depth term, not a file format.
+- MP1S (×1): not an answer: MP1S is an MPEG-1 video container, which is out of scope.
+- MP2P (×1): not an answer: MP2P is an MPEG-2 program stream, a video container.
+- MP2T (×1): not an answer: MP2T is an MPEG-2 transport stream, a video container.
+- MP4V-ES (×1): not an answer: MP4V-ES is an MPEG-4 video elementary stream, not an image format.
+- MPA (×1): not an answer: MPA is an MPEG audio format, not an image format.
+- MPC (×1): not an answer: MPC (Musepack) is an audio format, not an image format.
+- MPEG (×1): not an answer: MPEG is a family of video and audio compression standards, not an image format.
+- MPO (×1): **to the Inbox** as MPO (race): MPO (Multi Picture Object) is a CIPA stereoscopic image format used by camera makers.
+- MPR (×1): not an answer: MPR is not a recognised image file format.
+- MPV (×1): not an answer: MPV is a video player and media format, not an image format.
+- MRW (×1): **to the Inbox** as MRW (heisenbug): MRW is Minolta's raw camera image format.
+- MSL (×1): not an answer: MSL is ImageMagick's Magick Scripting Language, not an image format.
+- MVG (×1): **to the Inbox** as MVG (heisenbug): MVG (Magick Vector Graphics) is ImageMagick's vector drawing format.
+- Mars Rovers (×1): not an answer: Mars Rovers are spacecraft, not an image format.
+- MathML (×1): not an answer: MathML is an XML markup language for mathematics, not an image format.
+- Maximum dimensions (×1): not an answer: This is a property of images, not a named image format.
+- Media (×1): not an answer: Media is a general category, not a named image format.
+- Media container formats (×1): not an answer: This is a category of container formats, and containers are excluded.
+- Media formats Codecs in common media types (×1): not an answer: This is a general category, not a named image format.
+- Media types and formats for image (×1): not an answer: This is a general category, not a named image format.
+- Meta- (×1): not an answer: Meta- is a prefix, not an image format.
+- Metadata (×1): not an answer: Metadata is data about data, not an image format.
+- Metafile (×1): not an answer: Metafile is a generic category; the named formats are WMF and EMF.
+- Microsoft (×1): not an answer: Microsoft is a company, not an image format.
+- Microsoft Office (×1): not an answer: Microsoft Office is an application suite, not an image format.
+- Microsoft Open Specification Promise (×1): not an answer: This is a patent pledge, not an image format.
+- Microsoft Windows (×1): not an answer: Microsoft Windows is an operating system, not an image format.
+- Minolta (×1): not an answer: Minolta is a camera company, not an image format.
+- Mozilla (×1): not an answer: Mozilla is a software organisation, not an image format.
+- Multi Picture Object (×1): the model's name 'MPO' is **in the Inbox only: still rejected in play**: CIPA's JPEG-based multi-image format used for 3D and multi-view photos, such as on Fujifilm cameras and the Nintendo 3DS.
+- NAPLPS (×1): **to the Inbox** as NAPLPS (heisenbug): ANSI-standard vector graphics encoding used in videotex services, such as ANSI X3.110.
+- NASA (×1): not an answer: An agency, not an image format.
+- NEF (×1): **to the Inbox** as NEF (leak): Nikon Electronic Format, Nikon's proprietary raw image format.
+- NETSCAPE (×1): not an answer: A browser company, not an image format.
+- NRRD (×1): **to the Inbox** as NRRD (heisenbug): Nearly Raw Raster Data, a scientific format for n-dimensional raster images.
+- NULL (×1): not an answer: A null value or pointer concept, not an image format.
+- Name (×1): not an answer: Not an image format.
+- National Electrical Manufacturers Association (×1): not an answer: A standards body, not an image format.
+- Netpbm family (×1): the model's name 'Netpbm' is already in the bank: The Netpbm family of raster formats (PBM, PGM, PPM, PAM).
+- Netpbm format (×1): the model's name 'Netpbm' is already in the bank: The Netpbm family of raster formats (PBM, PGM, PPM, PAM).
+- Netscape (×1): not an answer: A browser company, not an image format.
+- News (×1): not an answer: Not an image format.
+- Nikon (×1): not an answer: A camera manufacturer, not an image format.
+- Nrrd (×1): already added to the Inbox earlier in this run: Nearly Raw Raster Data, a scientific format for n-dimensional raster images.
+- OASIS (×1): not an answer: A standards consortium, not an image format.
+- OBJ Wavefront (×1): not an answer: A 3D geometry format, not an image format.
+- OCR (×1): not an answer: Optical character recognition, not an image format.
+- OCTAGONS (×1): not an answer: Not an image format.
+- ODA (×1): not an answer: Office Document Architecture, a document standard rather than an image format.
+- ODG (×1): **to the Inbox** as ODG (heisenbug): OpenDocument Graphics, LibreOffice's vector drawing file format.
+- ODX (×1): not an answer: A diagnostics data format, not an image format.
+- OPEN (×1): not an answer: Not an image format.
+- ORF (×1): **to the Inbox** as ORF (leak): Olympus Raw Format, Olympus's proprietary raw image format.
+- OTB (×1): not an answer: Not a recognised image format.
+- Office Open XML documents (×1): not an answer: This is a document format family, not an image format.
+- Olympus (×1): not an answer: Olympus is a camera manufacturer, not an image file format.
+- Open Mobile Alliance (×1): not an answer: This is a standards body, not an image file format.
+- Open XML Paper Specification (×1): not an answer: XPS is a page/document format, not an image format.
+- OpenDocument Graphics (×1): **to the Inbox** as OpenDocument Graphics (race): ODG is the OpenDocument vector drawing format used by LibreOffice Draw.
+- OpenGEX (×1): not an answer: OpenGEX is a 3D scene exchange format, not an image format.
+- Opera (×1): not an answer: Opera is a web browser and has no image file format.
+- OsiriX (×1): not an answer: OsiriX is medical imaging software that uses DICOM, not its own image format.
+- P7 (×1): the model's name 'PAM' is already in the bank: P7 is the Netpbm magic number for the PAM (Portable Arbitrary Map) raster format.
+- PALM (×1): **to the Inbox** as Palm Pixmap (race): ImageMagick lists PALM as the Palm Pixmap raster format.
+- PANGO (×1): not an answer: Pango is a text layout library, not an image format.
+- PCDS (×1): not an answer: I know of no image format by this name.
+- PCL (×1): not an answer: PCL is a printer page description language, not an image file format.
+- PCMA (×1): not an answer: PCMA is an audio codec.
+- PCMA-WB (×1): not an answer: This is an audio codec, not an image format.
+- PCMU (×1): not an answer: PCMU is an audio codec.
+- PCMU-WB (×1): not an answer: This is an audio codec, not an image format.
+- PCPaint (×1): not an answer: PCPaint is a paint program, not an image file format.
+- PDB (×1): not an answer: PDB is the Protein Data Bank or Palm database format, not a standard image format.
+- PDF (×1): not an answer: PDF is a document format, not primarily an image format.
+- PDN (×1): **to the Inbox** as PDN (heisenbug): PDN is the native layered image format of Paint.NET.
+- PDX (×1): not an answer: I know of no image format by this name.
+- PEF (×1): **to the Inbox** as PEF (heisenbug): PEF is Pentax's raw camera image format.
+- PES (×1): not an answer: PES is an embroidery design format, not an image format.
+- PFA (×1): not an answer: PFA is a PostScript font format, not an image format.
+- PFB (×1): not an answer: PostScript Type 1 font format, not an image format.
+- PFM (×1): not an answer: Windows Type 1 font metrics format, not an image format.
+- PGML (×1): **to the Inbox** as PGML (heisenbug): Precision Graphics Markup Language, a 1998 W3C-submitted XML vector graphics format.
+- PHM (×1): not an answer: No recognised image format by this name.
+- PICON (×1): not an answer: Usenet personal-icon naming convention, not a distinct image file format.
+- PICtor (×1): the model's name 'PICT' is already in the bank: Misspelling of PICT, Apple's QuickDraw picture image format.
+- PIK (×1): **to the Inbox** as PIK (race): Pik, an experimental lossless image codec from the JPEG XL effort.
+- PIX (×1): **to the Inbox** as PIX (race): Alias PIX, a raster image format from Alias|Wavefront.
+- PLASMA (×1): not an answer: A visual effect, not a file format.
+- PLD (×1): not an answer: No recognised image format by this name.
+- PLTE (×1): not an answer: A PNG chunk for palette data, not a file format.
+- PLY (×1): not an answer: Polygon File Format for 3D meshes, not an image format.
+- PNG APNG (×1): the model's name 'APNG' is already in the bank: Animated PNG, a real raster format extending PNG.
+- POCKETMOD (×1): not an answer: A tracker music format, not an image format.
+- POV-Ray (×1): not an answer: A ray tracer, not an image file format.
+- POV-Ray scene description language (×1): not an answer: A scene description language, not an image file format.
+- PRC (×1): not an answer: A 3D model format, not an image format.
+- PREVIEW (×1): not an answer: The macOS Preview app, not a file format.
+- PRINT (×1): not an answer: Not a recognised image format.
+- PS (×1): not an answer: PostScript is a page description language, not an image file format.
+- PS2 (×1): not an answer: PlayStation 2, not an image format.
+- PS3 (×1): not an answer: PlayStation 3, not an image format.
+- PSB (×1): **to the Inbox** as PSB (race): Photoshop Large Document Format, a raster image format from Adobe.
+- PSD and PSB (×1): the model's name 'PSD' is already in the bank: Adobe Photoshop's native raster format, with PSB as its large-document variant.
+- PSD/PSB (×1): the model's name 'PSD' is already in the bank: Adobe Photoshop's native raster format, with PSB as its large-document variant.
+- PSP (×1): **to the Inbox** as PSP (leak): PSP is the native raster format of Paint Shop Pro.
+- PTIF (×1): **to the Inbox** as PTIF (heisenbug): PTIF is the pyramidal TIFF variant used by libvips and libtiff for tiled, multi-resolution images.
+- PWP (×1): not an answer: No image file format by this name is known to me.
+- Page description language (×1): not an answer: This describes a category of languages, not a named image format.
+- Paint Shop Pro (×1): not an answer: This is an image editor, not a file format.
+- Photographic (×1): not an answer: This is an adjective, not a named format.
+- Planar (×1): not an answer: Planar describes a pixel layout, not a named image file format.
+- Portable Document Format (×1): not an answer: PDF is a document format, not an image file format.
+- PostScript (×1): not an answer: PostScript is a page description language, not an image file format.
+- Precision Graphics Markup Language (×1): the model's name 'PGML' is **in the Inbox only: still rejected in play**: PGML is a named XML-based vector graphics format proposed by Adobe and Netscape.
+- Printed Circuit Board (×1): not an answer: This is electronics hardware, not a file format.
+- Privacy (×1): not an answer: This is not a file format.
+- Progressive web apps (×1): not an answer: This is a web application pattern, not an image format.
+- Project (×1): not an answer: This is not a file format.
+- Providing icons for different usage contexts (×1): not an answer: This is a description of a purpose, not a format.
+- Providing image fallbacks (×1): not an answer: This is a description of a purpose, not a format.
+- QCELP (×1): not an answer: QCELP is an audio codec, not an image format.
+- QSIG (×1): not an answer: QSIG is a telephony signalling protocol, not an image format.
+- QTVR (×1): not an answer: QTVR is a QuickTime-based VR media format, not clearly an image file format.
+- RAD (×1): not an answer: No image file format by this name is known to me.
+- RADIAL_GRADIENT (×1): not an answer: This is a gradient concept, not a file format.
+- RAF (×1): **to the Inbox** as RAF (leak): RAF is Fujifilm's camera raw image file format.
+- RAS (×1): **to the Inbox** as RAS (race): RAS is the Sun Raster bitmap image file format.
+- RAW (×1): not an answer: RAW is a general category of camera image data, not a single named format.
+- RED (×1): not an answer: RED is a camera video format, not an image file format.
+- RGB (×1): not an answer: RGB is a color model, not a file format.
+- RGB565 (×1): not an answer: RGB565 is a 16-bit pixel layout, not a file format.
+- RGBA (×1): not an answer: RGBA is a color model with alpha, not a file format.
+- RGBE Logluv TIFF (×1): the model's name 'LogLuv TIFF' is **in the Inbox only: still rejected in play**: LogLuv TIFF is a real TIFF variant using Greg Ward's LogLuv high-dynamic-range encoding.
+- RGF (×1): not an answer: No known image file format by this name.
+- RIFF (×1): not an answer: RIFF is a generic container format, which is out of scope.
+- RIFF Container Specification (×1): not an answer: RIFF is a generic container specification, which is out of scope.
+- RIGHT30 (×1): not an answer: Not a recognized image file format.
+- RIGHT45 (×1): not an answer: Not a recognized image file format.
+- RIGHTSHINGLE (×1): not an answer: Not a recognized image file format.
+- RISC-OS (×1): not an answer: RISC OS is an operating system, not an image file format.
+- RLE (×1): **to the Inbox** as RLE (leak): RLE names the Utah Raster Toolkit's RLE raster image file format.
+- ROSE (×1): not an answer: No known image file format by this name.
+- Radiance (×1): **to the Inbox** as Radiance HDR (leak): Radiance HDR (.hdr/.pic) is a real high-dynamic-range image format using RGBE encoding.
+- Raster (×1): not an answer: Raster is a general concept, not a named file format.
+- Raster graphics (×1): not an answer: Raster graphics is a general concept, not a named file format.
+- Raw (×1): not an answer: Raw is a generic term for camera raw data, not one named format.
+- ReGIS (×1): not an answer: ReGIS is a terminal graphics command set, not an image file format.
+- Remote imaging protocol (×1): not an answer: A remote imaging protocol is a transport protocol, not a file format.
+- Responsive images (×1): not an answer: Responsive images is an HTML technique, not a file format.
+- SAI (×1): **to the Inbox** as SAI (race): SAI is the native image file format of PaintTool SAI.
+- SCAN (×1): not an answer: SCAN is a generic word, not a named image file format.
+- SCANX (×1): not an answer: Not a recognized image file format.
+- SCREENSHOT (×1): not an answer: A screenshot is an action or output, not a named file format.
+- SCT (×1): the model's name 'Scitex CT' is already in the bank: Scitex CT (.sct) is a real continuous-tone raster image format from Scitex.
+- SF3 (×1): not an answer: No known image file format goes by this name.
+- SFW (×1): not an answer: SFW means 'safe for work', not an image format.
+- SGML (×1): not an answer: SGML is a markup meta-language, not an image format.
+- SHTML (×1): not an answer: SHTML is server-parsed HTML, not an image format.
+- SID (×1): not an answer: SID is a Commodore 64 sound-chip music format, not an image format.
+- SIGMA (×1): not an answer: Sigma is a camera maker; its raw format is X3F, not SIGMA.
+- SKP (×1): not an answer: SKP is a SketchUp 3D model format, not an image format.
+- SMALLFISHSCALES (×1): not an answer: This is a joke answer, not a real format.
+- SMIL (×1): not an answer: SMIL is a multimedia timing markup language, not an image format.
+- SMPTE (×1): not an answer: SMPTE is a standards body, and its timecode formats are not image formats.
+- SMV (×1): not an answer: SMV is a video container, which the prompt excludes.
+- SMV-QCP (×1): not an answer: This is a speech/audio codec name, not an image format.
+- SMV0 (×1): not an answer: This is an audio codec variant, not an image format.
+- SPARSE-COLOR (×1): not an answer: This is an ImageMagick operator, not a file format.
+- SRF (×1): not an answer: No well-known image format uses this name.
+- STEGANO (×1): not an answer: Steganography is a technique, not an image format.
+- STEP (×1): not an answer: STEP is a 3D CAD exchange format, not an image format.
+- STL (×1): not an answer: STL is a 3D mesh format, not an image format.
+- STRIMG (×1): not an answer: No known image format uses this name.
+- SUN (×1): the model's name 'Sun Raster' is already in the bank: Sun Raster (.sun, .ras) is a real raster bitmap image format from Sun Microsystems.
+- SWF (×1): not an answer: SWF is mainly a multimedia and animation container rather than a plain image format, so I'm unsure it qualifies.
+- Service worker API (×1): not an answer: This is a browser API, not an image format.
+- Setting up adaptive streaming media sources (×1): not an answer: This is a how-to topic, not an image format.
+- Sharp Corporation (×1): not an answer: This is a company, not an image format.
+- Skip to main content (×1): not an answer: This is a web accessibility link phrase, not an image format.
+- Skip to main content Skip to search MDN (×1): not an answer: This is web-page navigation text, not an image file format.
+- Sony (×1): not an answer: Sony is a company, not an image file format.
+- Source (×1): not an answer: This is a generic word, not an image file format.
+- Standard built-in objects (×1): not an answer: This is a JavaScript documentation heading, not an image file format.
+- Statements & declarations (×1): not an answer: This is a programming-language documentation heading, not an image file format.
+- Steganography (×1): not an answer: This is a technique for hiding data, not an image file format.
+- Streaming audio and video (×1): not an answer: This is a media delivery topic, not an image file format.
+- Structuring content with HTML module (×1): not an answer: This is a web-learning module title, not an image file format.
+- Sun Microsystems (×1): not an answer: Sun Microsystems is a company, not an image file format.
+- Sun Raster —obsolete (×1): the model's name 'Sun Raster' is already in the bank: Sun Raster (.ras) is a real but obsolete raster image format from Sun Microsystems.
+- Supported color modes (×1): not an answer: This is a feature description, not an image file format.
+- TEXT (×1): not an answer: Plain text is not an image file format.
+- TIFF TIFF/EP (×1): the model's name 'TIFF' is already in the bank: TIFF is a well-known raster image file format, and the guess includes it.
+- TIFF/EP (×1): **to the Inbox** as TIFF/EP (race): TIFF/EP is a standardized profile of TIFF for electronic photography (ISO 12234-2).
+- TIFF/IT (×1): **to the Inbox** as TIFF/IT (race): TIFF/IT is a standardized profile of TIFF for prepress imaging (ISO 12639).
+- TILE (×1): not an answer: TILE is not a recognized image file format.
+- TIM (×1): **to the Inbox** as TIM (heisenbug): TIM is a real raster texture image format used on Sony PlayStation.
+- TSVCIS (×1): not an answer: TSVCIS is not a recognized image file format.
+- TTF (×1): not an answer: TTF is TrueType Font, a font format, not an image format.
+- TVPaint (×1): not an answer: TVPaint is a software product, not an image file format.
+- TXT (×1): not an answer: TXT is plain text, not an image file format.
+- Tag (×1): not an answer: This is a generic word, not an image file format.
+- Tag Image File Format (×1): the model's name 'TIFF' is already in the bank: Tag Image File Format is the full name of TIFF, a raster image file format.
+- TeX (×1): not an answer: TeX is a typesetting system, not an image file format.
+- Telemetry Settings (×1): not an answer: This is a settings label, not an image file format.
+- The CSS background-image property (×1): not an answer: This is a CSS property, not an image file format.
+- The HTML <img> and <picture> elements (×1): not an answer: These are HTML elements, not image file formats.
+- TopoL (×1): not an answer: No image file format by this name is known to me.
+- Trans-parency (×1): not an answer: A concept (transparency), not a file format.
+- Transparency (×1): not an answer: A concept (transparency), not a file format.
+- True color with alpha (×1): not an answer: A color-depth concept, not a named file format.
+- U3D (×1): not an answer: Universal 3D is a 3D model format, not an image format.
+- UBRL (×1): not an answer: No image file format by this name is known to me.
+- UEMCLIP (×1): not an answer: No image file format by this name is known to me.
+- UFO (×1): not an answer: UFO is not a known image file format.
+- UFO/UFP (×1): not an answer: Not a known image file format.
+- UHDR (×1): the model's name 'Ultra HDR' is already in the bank: Ultra HDR is a JPEG-based HDR image format (libuhdr), usually abbreviated UHDR.
+- UIL (×1): not an answer: No image file format by this name is known to me.
+- UNIQUE (×1): not an answer: Not a known image file format.
+- URI (×1): not an answer: A resource identifier, not an image file format.
+- UYVY (×1): not an answer: A YUV 4:2:2 pixel packing (FourCC) for raw video, not an image file format.
+- Ucamco (×1): not an answer: A company; its Gerber format is the relevant one, not the company name.
+- Unisys (×1): not an answer: A company, not an image file format.
+- Using images in HTML (×1): not an answer: A tutorial topic, not a file format.
+- Using the Fetch API (×1): not an answer: A web API topic, not an image file format.
+- Using the Web animation API (×1): not an answer: A web API topic, not an image file format.
+- Using the Web speech API (×1): not an answer: A web API topic, not an image file format.
+- Using web workers (×1): not an answer: A web platform topic, not an image file format.
+- VDVI (×1): not an answer: No image file format by this name is known to me.
+- VERTICAL (×1): not an answer: Not an image file format.
+- VERTICAL2 (×1): not an answer: Not a named image file format.
+- VERTICAL3 (×1): not an answer: Not a named image file format.
+- VERTICALBRICKS (×1): not an answer: Not a named image file format.
+- VERTICALSAW (×1): not an answer: Not a named image file format.
+- VID (×1): not an answer: A video file extension, not an image format.
+- VIDEO (×1): not an answer: A generic term for video, not an image format.
+- VMR-WB (×1): not an answer: A speech codec, not an image format.
+- VP8 (×1): not an answer: A video codec, not an image format.
+- VP9 (×1): not an answer: A video codec, not an image format.
+- VRML (×1): not an answer: A 3D scene description language, not an image format.
+- Values (×1): not an answer: Not a named image file format.
+- Vector (×1): not an answer: A generic category, not a named image file format.
+- Vector graphics (×1): not an answer: A general category, not a named image file format.
+- Video player styling basics (×1): not an answer: A tutorial topic, not an image file format.
+- W3C (×1): not an answer: A standards organization, not an image file format.
+- W3C PNG Specification (×1): not an answer: A specification document for PNG, not a format of its own.
+- WAP (×1): not an answer: A wireless protocol suite, not an image file format.
+- WDP (×1): **to the Inbox** as WDP (Windows Media Photo) (race): Microsoft's Windows Media Photo, the .wdp format later standardized as JPEG XR, is a raster image format.
+- WHATWG (×1): not an answer: A standards body, not an image file format.
+- WIN (×1): not an answer: Not a named image file format.
+- WIZARD (×1): not an answer: Not a named image file format.
+- WMF / EMF (×1): **to the Inbox** as WMF / EMF (leak): Windows Metafile and Enhanced Metafile are named vector image formats.
+- Web (×1): not an answer: A generic term, not a named image file format.
+- Web audio codec guide (×1): not an answer: An audio topic guide, not an image file format.
+- Web audio playbackRate explained (×1): not an answer: An audio API explanation, not an image file format.
+- Web media technologies (×1): not an answer: A broad topic area, not an image format.
+- Web technologies (×1): not an answer: A broad topic area, not an image format.
+- Web video codec guide (×1): not an answer: A documentation page about video codecs, not an image format.
+- WebP Lossless Bitstream Specification (×1): the model's name 'WebP' is already in the bank: This specification describes the lossless bitstream of the WebP image format.
+- Website Privacy Notice (×1): not an answer: A legal document, not an image format.
+- Working with objects (×1): not an answer: A documentation heading, not an image format.
+- Working with the History API (×1): not an answer: A web API topic, not an image format.
+- World Wide Web Consortium (×1): not an answer: A standards organisation, not an image format.
+- Writing guidelines (×1): not an answer: A documentation topic, not an image format.
+- X3D (×1): not an answer: An XML-based 3D scene format, not an image file format.
+- X3F (×1): **to the Inbox** as X3F (leak): Sigma's raw image file format used by Foveon sensor cameras.
+- XAML (×1): not an answer: A UI markup language, not an image format.
+- XAR (×1): **to the Inbox** as XAR (race): Xara's native vector graphics file format.
+- XC (×1): not an answer: Not a real image file format; it is only a pseudo-format for constant-colour canvases.
+- XGL [ 14 ] (×1): not an answer: A graphics API rather than an image format, and the bracketed citation marker is not part of any name.
+- XISF (×1): **to the Inbox** as XISF (race): Extensible Image Serialization Format, a raster image format used by PixInsight.
+- XML (×1): not an answer: A general markup language; SVG is built on it, but XML is not an image format.
+- XMP (×1): not an answer: A metadata standard embedded in images, not an image format.
+- XVL (×1): not an answer: A 3D visualisation format, not an image format.
+- Xar (×1): already added to the Inbox earlier in this run: Xara's native vector graphics file format.
+- Xar —format used in vector applications from Xara (×1): the model's name 'XAR' is **in the Inbox only: still rejected in play**: Xara's native vector graphics file format.
+- Xara (×1): not an answer: A company name, not an image format.
+- Xara Photo & Graphic Designer (×1): not an answer: A software product, not an image format.
+- YAML (×1): not an answer: A data serialisation language, not an image format.
+- YUV (×1): not an answer: A colour encoding scheme rather than a named image file format.
+- ZIP (×1): not an answer: ZIP is a generic archive format, which the prompt excludes.
+- ZSoft Corporation (×1): not an answer: A company, not an image file format; its PCX format would have been a valid answer.
+- a Creative Commons license (×1): not an answer: A copyright license, not a file format.
+- aac (×1): not an answer: An audio coding format, not an image format.
+- aas+zip (×1): not an answer: Not a recognised image format; it reads as a MIME-style suffix.
+- ac&qualcomm.com (×1): not an answer: An email-style address, not a file format.
+- ac3 (×1): not an answer: Dolby Digital audio format, not an image format.
+- ace+cbor (×1): not an answer: A MIME-style suffix, not an image format.
+- ace+json (×1): not an answer: A MIME-style suffix, not an image format.
+- ace-trl+cbor (×1): not an answer: A MIME-style suffix, not an image format.
+- aces (×1): not an answer: ACES is a colour encoding system, not a named image file format.
+- activemessage (×1): not an answer: A MIME message type, not an image format.
+- activity+json (×1): not an answer: A MIME-style suffix, not an image format.
+- adubov&ea.com (×1): not an answer: An email-style address, not a file format.
+- age&filippo.io (×1): not an answer: An email-style address, not a file format.
+- aif+cbor (×1): not an answer: A MIME-style suffix, not an image format.
+- aif+json (×1): not an answer: A MIME-style suffix, not an image format.
+- alternative (×1): not an answer: A MIME multipart subtype, not an image format.
+- alto-cdni+json (×1): not an answer: A MIME-style suffix, not an image format.
+- alto-error+json (×1): not an answer: A MIME-style suffix, not an image format.
+- alto-tips+json (×1): not an answer: A MIME-style suffix, not an image format.
+- amilan&wmo.int (×1): not an answer: An email-style address, not a file format.
+- amr-wb+ (×1): not an answer: An audio codec, not an image format.
+- andrew-inset (×1): not an answer: A MIME application subtype, not an image format.
+- anton&medv.io (×1): not an answer: An email-style address, not a file format.
+- api&heroku.com (×1): not an answer: It is a web domain, not an image file format.
+- appledouble (×1): not an answer: AppleDouble stores macOS file metadata and is not an image format.
+- applefile (×1): not an answer: Apple file-storage metadata, not an image format.
+- application (×1): not an answer: A generic term, not a specific image file format.
+- application/cfw (×1): not an answer: A MIME type for a non-image format.
+- application/cid (×1): not an answer: A MIME type for a non-image format.
+- application/clr (×1): not an answer: A MIME type for a non-image format.
+- application/cms (×1): not an answer: A MIME type for a non-image format; CMS is a cryptographic message syntax.
+- application/cwl (×1): not an answer: A MIME type for a non-image format.
+- application/cwt (×1): not an answer: A MIME type for a non-image format.
+- application/did (×1): not an answer: A MIME type for a non-image format.
+- application/dns (×1): not an answer: A MIME type for DNS messages, not an image format.
+- application/efi (×1): not an answer: A MIME type for a non-image format.
+- application/exi (×1): not an answer: Efficient XML Interchange, a binary XML format, not an image format.
+- application/fdf (×1): not an answer: Forms Data Format for PDF form data, not an image format.
+- application/ipp (×1): not an answer: The Internet Printing Protocol MIME type, not an image format.
+- application/jwt (×1): not an answer: JSON Web Token, not an image format.
+- application/mp4 (×1): not an answer: MP4 is a video container, which the prompt excludes.
+- application/mxf (×1): not an answer: MXF is a media container format, which the prompt excludes.
+- application/nss (×1): not an answer: A MIME type for a non-image format.
+- application/ogg (×1): not an answer: Ogg is a multimedia container, which the prompt excludes.
+- application/p21 (×1): not an answer: STEP ISO 10303-21 exchange files, not an image format.
+- application/pdf (×1): not an answer: PDF is a document format, not an image file format.
+- application/rtf (×1): not an answer: Rich Text Format is a document format, not an image format.
+- application/rtx (×1): not an answer: A MIME type for rich text, not an image format.
+- application/sbe (×1): not an answer: SBE is a binary message encoding format, not an image format.
+- application/sdp (×1): not an answer: SDP is a session description protocol, not an image format.
+- application/sql (×1): not an answer: SQL is a database query language, not an image format.
+- application/v3c (×1): not an answer: V3C is an MPEG volumetric video format, not an image format.
+- application/vc (×1): not an answer: This is a generic MIME label with no image format behind it.
+- application/vp (×1): not an answer: VP refers to video codecs such as VP8 and VP9, not image formats.
+- application/xml (×1): not an answer: XML is a generic markup format; it is not an image format (SVG is an XML-based image format, but the bare type is not).
+- application/zip (×1): not an answer: ZIP is a generic archive format, which is out of scope.
+- aptx (×1): not an answer: aptX is an audio codec, not an image format.
+- asc (×1): not an answer: The .asc extension is used for PGP ASCII-armored text, not images.
+- ashimura&w3.org (×1): not an answer: This is an email-like string and not an image format.
+- asyncapi+json (×1): not an answer: AsyncAPI is a messaging API description format, not an image format.
+- asyncapi+yaml (×1): not an answer: AsyncAPI is a messaging API description format, not an image format.
+- at+jwt (×1): not an answer: This is an OAuth access token MIME type, not an image format.
+- atom+xml (×1): not an answer: Atom is a web feed format, not an image format.
+- atomcat+xml (×1): not an answer: This is an Atom Publishing Protocol category document type, not an image format.
+- atomdeleted+xml (×1): not an answer: This is an Atom tombstone feed type, not an image format.
+- atomicmail (×1): not an answer: Atomicmail is a MIME type for an interactive mail application, not an image format.
+- atomsvc+xml (×1): not an answer: This is an Atom Publishing Protocol service document type, not an image format.
+- atsc-dwd+xml (×1): not an answer: This is an ATSC broadcast signaling MIME type, not an image format.
+- atsc-held+xml (×1): not an answer: This is an ATSC broadcast signaling MIME type, not an image format.
+- atsc-rdt+json (×1): not an answer: This is an ATSC broadcast signaling MIME type, not an image format.
+- atsc-rsat+xml (×1): not an answer: This is an ATSC broadcast signaling MIME type, not an image format.
+- audio (×1): not an answer: This is a generic word for sound, not an image format.
+- audio/32kadpcm (×1): not an answer: This is a 32 kbit/s ADPCM audio MIME type, not an image format.
+- audio/3gpp (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/3gpp2 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/aac (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/ac3 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/amr-wb+ (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/aptx (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/asc (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/basic (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/clearmode (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/dls (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/eac3 (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/encaprtp (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/example (×1): not an answer: This is an audio MIME type placeholder, not an image file format.
+- audio/flac (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/flexfec (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/fwdred (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/matroska (×1): not an answer: This is an audio MIME type for a media container, which is out of scope and not an image format.
+- audio/mhas (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/midi-clip (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/mp4 (×1): not an answer: This is an audio MIME type for a media container, not an image format.
+- audio/mpeg (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/ogg (×1): not an answer: This is an audio MIME type for a media container, not an image format.
+- audio/opus (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/parityfec (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/prs.aaud (×1): not an answer: This is an audio MIME type, not an image file format.
+- audio/prs.sid (×1): not an answer: An audio MIME type for PRS SID music, not an image format.
+- audio/raptorfec (×1): not an answer: An audio MIME type for a Raptor forward-error-correction scheme, not an image format.
+- audio/rtp-midi (×1): not an answer: An audio MIME type for MIDI over RTP, not an image format.
+- audio/rtx (×1): not an answer: An RTP retransmission MIME type for audio, not an image format.
+- audio/scip (×1): not an answer: An audio MIME type for SCIP, not an image format.
+- audio/sofa (×1): not an answer: SOFA is a spatial audio data format, not an image format.
+- audio/soundfont (×1): not an answer: A sample-bank audio format, not an image format.
+- audio/sp-midi (×1): not an answer: A Scalable Polyphony MIDI audio MIME type, not an image format.
+- audio/speex (×1): not an answer: The Speex speech codec, an audio format, not an image format.
+- audio/t140c (×1): not an answer: A real-time text MIME type, not an image format.
+- audio/t38 (×1): not an answer: T.38 is a fax-over-IP protocol, not an image file format.
+- audio/tone (×1): not an answer: An audio MIME type for DTMF tones, not an image format.
+- audio/ulpfec (×1): not an answer: An audio MIME type for ULP forward error correction, not an image format.
+- audio/usac (×1): not an answer: An audio MIME type for Unified Speech and Audio Coding, not an image format.
+- audio/vnd.dra (×1): not an answer: An audio MIME type for DRA audio, not an image format.
+- audio/vnd.dts (×1): not an answer: An audio MIME type for DTS audio, not an image format.
+- audio/vnd.qcelp (×1): not an answer: An audio MIME type for QCELP speech, not an image format.
+- audio/vnd.rip (×1): not an answer: An audio MIME type for the Hit'n'Mix RIP format, not an image format.
+- audio/vorbis (×1): not an answer: Vorbis is an audio codec, not an image format.
+- auth-policy+xml (×1): not an answer: An XML MIME type for authorization policy documents, not an image format.
+- avci (×1): **to the Inbox** as AVCI (heisenbug): AVCI is the HEIF brand for still images coded with intra-only H.264 (AVC).
+- avcs (×1): not an answer: The AVC image-sequence brand is for video-like sequences, which the prompt excludes.
+- bacnet-xdd+zip (×1): not an answer: A BACnet XML device description MIME type, not an image format.
+- basic (×1): not an answer: Refers to the BASIC language or the audio/basic μ-law MIME type, not an image format.
+- bat&us.ibm.com (×1): not an answer: This looks like an email address or domain, not an image format.
+- beep+xml (×1): not an answer: A MIME subtype for the BEEP protocol's XML payloads, not an image format.
+- ben&bengo.co (×1): not an answer: An email-style address, not an image format.
+- ben&xarin.com (×1): not an answer: An email-style address, not an image format.
+- bhttp (×1): not an answer: Binary HTTP, a message encoding rather than an image format.
+- bue&sevencs.com (×1): not an answer: An email-style address, not an image format.
+- bufr (×1): not an answer: BUFR is a binary meteorological data format, not an image format.
+- buis&us.ibm.com (×1): not an answer: An email-style address, not an image format.
+- byteranges (×1): not an answer: An HTTP range-request concept, not an image format.
+- c2pa (×1): not an answer: C2PA is a content provenance manifest standard, not an image format, though it can be embedded in images.
+- ca&deezer.com (×1): not an answer: An email-style address, not an image format.
+- cache-manifest (×1): not an answer: An HTML5 offline-cache manifest type, not an image format.
+- cadman&gte.net (×1): not an answer: An email-style address, not an image format.
+- calendar (×1): not an answer: A MIME type for iCalendar data, not an image format.
+- calendar+json (×1): not an answer: A MIME type for JSON calendar data, not an image format.
+- calendar+xml (×1): not an answer: A MIME type for XML calendar data, not an image format.
+- call-completion (×1): not an answer: A SIP/telephony-related MIME subtype, not an image format.
+- captive+json (×1): not an answer: A MIME type for captive-portal JSON data, not an image format.
+- cbor (×1): not an answer: CBOR is a binary data serialization format, not an image format.
+- cbor-seq (×1): not an answer: A CBOR sequence data type, not an image format.
+- cccex (×1): not an answer: Not a recognised image format or named instance of one.
+- ccmp+xml (×1): not an answer: A MIME type for XML conference-control messages, not an image format.
+- ccxml+xml (×1): not an answer: A MIME type for CCXML call-control XML, not an image format.
+- cda+xml (×1): not an answer: A MIME type for Clinical Document Architecture XML, not an image format.
+- cdmi-capability (×1): not an answer: A CDMI cloud-storage MIME type, not an image format.
+- cdmi-container (×1): not an answer: A CDMI cloud-storage MIME type, not an image format.
+- cdmi-domain (×1): not an answer: CDMI is a cloud storage management interface, not an image format.
+- cdmi-object (×1): not an answer: CDMI is a cloud storage management interface, not an image format.
+- cdmi-queue (×1): not an answer: CDMI is a cloud storage management interface, not an image format.
+- cdni (×1): not an answer: CDNI is content delivery network interconnection, not an image format.
+- ce+cbor (×1): not an answer: A CBOR-based media type for CoAP-style data, not an image format.
+- cea-2018+xml (×1): not an answer: CEA-2018 is a subtitle/caption standard, not an image format.
+- cellml+xml (×1): not an answer: CellML is a biological modelling markup language, not an image format.
+- cfw (×1): not an answer: No known image format by this name.
+- cid (×1): not an answer: CID is a content identifier scheme, not an image format.
+- city+json (×1): not an answer: CityJSON is a 3D city model format, not a raster or vector image format.
+- city+json-seq (×1): not an answer: CityJSON sequence is a 3D city model format, not an image format.
+- ck&nanorix.io (×1): not an answer: Not a real image format; appears to be a domain-like string.
+- clearmode (×1): not an answer: CLEARMODE is a MIME subtype for text conferencing, not an image format.
+- clr (×1): not an answer: CLR is the .NET Common Language Runtime, not an image format.
+- clue+xml (×1): not an answer: A MIME type for call-level information, not an image format.
+- clue_info+xml (×1): not an answer: A MIME type for call-level information, not an image format.
+- cmcd (×1): not an answer: CMCD is Common Media Client Data for streaming, not an image format.
+- cms (×1): not an answer: CMS is Cryptographic Message Syntax, not an image format.
+- cmw+cbor (×1): not an answer: A CBOR-encoded CMW media type, not an image format.
+- cmw+cose (×1): not an answer: A COSE-signed CMW media type, not an image format.
+- cmw+json (×1): not an answer: A JSON CMW media type, not an image format.
+- cmw+jws (×1): not an answer: A JWS-signed CMW media type, not an image format.
+- cnrp+xml (×1): not an answer: A MIME type for call notification data, not an image format.
+- coap-eap (×1): not an answer: A CoAP authentication media type, not an image format.
+- coap-group+json (×1): not an answer: A CoAP group-management JSON media type, not an image format.
+- coap-payload (×1): not an answer: A CoAP payload media type, not an image format.
+- collection (×1): not an answer: A generic word, not an image format.
+- commonground (×1): not an answer: Not an image format; it is not a recognised format name.
+- contact&oipf.tv (×1): not an answer: Not an image format; it looks like a malformed media type.
+- cose (×1): not an answer: CBOR Object Signing and Encryption, a security standard rather than an image format.
+- cose-c509+cbor (×1): not an answer: A COSE certificate media type, not an image format.
+- cose-key (×1): not an answer: A COSE key media type, not an image format.
+- cose-key-set (×1): not an answer: A COSE key set media type, not an image format.
+- cose-x509 (×1): not an answer: A COSE X.509 media type, not an image format.
+- cpl+xml (×1): not an answer: A content pipeline list media type, not an image format.
+- cql (×1): not an answer: Contextual Query Language, a search query language rather than an image format.
+- cql-expression (×1): not an answer: A CQL-related media type, not an image format.
+- cql-identifier (×1): not an answer: A CQL-related media type, not an image format.
+- csolc&adobe.com (×1): not an answer: Not an image format; it looks like a malformed vendor media type.
+- csrattrs (×1): not an answer: A certificate-request attributes media type, not an image format.
+- css (×1): not an answer: Cascading Style Sheets, a styling language rather than an image format.
+- csta+xml (×1): not an answer: A telephony protocol media type, not an image format.
+- csv (×1): not an answer: Comma-separated values, a plain-text data format rather than an image format.
+- csv-schema (×1): not an answer: A CSV schema media type, not an image format.
+- csvm+json (×1): not an answer: A CSV metadata media type, not an image format.
+- cwl (×1): not an answer: Common Workflow Language, a workflow format rather than an image format.
+- cwl+json (×1): not an answer: A CWL workflow media type, not an image format.
+- cwl+yaml (×1): not an answer: A CWL workflow media type, not an image format.
+- cwt (×1): not an answer: CBOR Web Token, a security token format rather than an image format.
+- cybercash (×1): not an answer: A historical electronic payment system, not an image format.
+- d&liwa.li (×1): not an answer: Not an image file format; it is a garbled domain-like string.
+- dan&dantom.com (×1): not an answer: Not an image file format; it is a garbled domain-like string.
+- dash+xml (×1): not an answer: A MIME type for streaming manifests, not an image format.
+- dash-patch+xml (×1): not an answer: A MIME type for DASH patch documents, not an image format.
+- dashdelta (×1): not an answer: Not a recognised image file format.
+- david&xara.com (×1): not an answer: Not an image file format; it is a garbled domain-like string.
+- davmount+xml (×1): not an answer: A WebDAV mount MIME type, not an image format.
+- dca-rft (×1): not an answer: A text document content format (DCA-RFT), not an image format.
+- dec-dx (×1): not an answer: Not a recognised image file format.
+- delivery-status (×1): not an answer: A MIME type for email delivery status reports, not an image format.
+- dev&maxmind.com (×1): not an answer: Not an image file format; it is a garbled domain-like string.
+- dialog-info+xml (×1): not an answer: A SIP dialog-state MIME type, not an image format.
+- dicom (×1): already added to the Inbox earlier in this run: A medical imaging standard whose files store raster image data, widely described as an image file format.
+- dicom+json (×1): not an answer: A JSON encoding media type for DICOM data, not an image file format.
+- dicom+xml (×1): not an answer: An XML encoding media type for DICOM data, not an image file format.
+- dicom-rle (×1): not an answer: A DICOM compression transfer syntax, not a standalone image file format.
+- did (×1): not an answer: Decentralized Identifier, a identity concept, not an image format.
+- digest (×1): not an answer: A generic term for a hash summary, not an image format.
+- directory (×1): not an answer: A filesystem concept, not an image format.
+- dls (×1): not an answer: Downloadable Sounds is an audio format, not an image format.
+- dmk&dmk.com (×1): not an answer: Not an image file format; it is a garbled domain-like string.
+- dns (×1): not an answer: A network protocol, not an image format.
+- dns+json (×1): not an answer: A JSON media type for DNS data, not an image format.
+- dns-message (×1): not an answer: A MIME type for DNS messages, not an image format.
+- don&lexmark.com (×1): not an answer: Not an image file format; it is a garbled domain-like string.
+- dots+cbor (×1): not an answer: A CBOR-based media type for DOTS signaling, not an image format.
+- dpop+jwt (×1): not an answer: A JWT media type for DPoP proofs, not an image format.
+- dskpp+xml (×1): not an answer: An XML media type for the Dynamic Symmetric Key Provisioning Protocol, not an image format.
+- dsr-es201108 (×1): not an answer: An ETSI distributed speech recognition standard, not an image format.
+- dsr-es202050 (×1): not an answer: An ETSI distributed speech recognition standard, not an image format.
+- dsr-es202211 (×1): not an answer: An ETSI distributed speech recognition standard, not an image format.
+- dsr-es202212 (×1): not an answer: An ETSI distributed speech recognition standard, not an image format.
+- dssc+der (×1): not an answer: A DER media type for the Digital Signature Service Core protocol, not an image format.
+- dssc+xml (×1): not an answer: An XML media type for the Digital Signature Service Core protocol, not an image format.
+- dubs&dvb.org (×1): not an answer: Not a recognized image format or any named computing format.
+- dvcs (×1): not an answer: The Data Validation and Certification Server protocol, not an image format.
+- e57 (×1): not an answer: ASTM E57 is a 3D point-cloud format, not a raster or vector image format.
+- eDrawings [ 10 ] (×1): not an answer: Not a recognized format name; the bracketed text is noise.
+- eXperimental Computing Facility (×1): not an answer: Not an image format; it is not a file format at all.
+- eac3 (×1): not an answer: Enhanced AC-3, an audio codec, not an image format.
+- eat+cwt (×1): not an answer: An Entity Attestation Token media type, not an image format.
+- eat+jwt (×1): not an answer: An Entity Attestation Token media type, not an image format.
+- eat-bun+cbor (×1): not an answer: An Entity Attestation Token media type, not an image format.
+- eat-bun+json (×1): not an answer: An Entity Attestation Token media type, not an image format.
+- eat-ucs+cbor (×1): not an answer: An Entity Attestation Token media type, not an image format.
+- eat-ucs+json (×1): not an answer: An Entity Attestation Token media type, not an image format.
+- ecmascript (×1): not an answer: The ECMAScript language standard, not an image format.
+- edhoc+cbor-seq (×1): not an answer: An EDHOC protocol media type, not an image format.
+- efi (×1): not an answer: EFI is a firmware interface, not an image file format.
+- elm+json (×1): not an answer: A JSON media type associated with the Elm language, not an image format.
+- elm+xml (×1): not an answer: Not an image format; it is a MIME subtype for an Elm-related XML type, not a raster or vector format.
+- emma+xml (×1): not an answer: Not an image format; EMMA is an XML annotation format for multimodal input.
+- emotionml+xml (×1): not an answer: Not an image format; EmotionML is an XML markup language for emotions.
+- encaprtp (×1): not an answer: Not an image format; it is an RTP encapsulation media type.
+- encrypted (×1): not an answer: Not an image format; it is a generic term, not a named image file type.
+- enjouh&ciedi.jp (×1): not an answer: Not a recognisable format name; it looks like an email address or garbage input.
+- enriched (×1): not an answer: Not an image format; text/enriched is a rich-text MIME type.
+- epp+xml (×1): not an answer: Not an image format; EPP is the Extensible Provisioning Protocol for domain registration.
+- epub+zip (×1): not an answer: Not an image format; EPUB is an e-book format and a zip-based container.
+- erich&hheld.com (×1): not an answer: Not a recognisable format name; it looks like an email address or garbage input.
+- eshop (×1): not an answer: Not an image format; it is a shop or e-commerce term.
+- evc (×1): not an answer: Not an image format; EVC is an audio codec (Enhanced Variable Rate Codec).
+- example (×1): not an answer: Not an image format; it is a generic placeholder word.
+- exi (×1): not an answer: Not an image format; Efficient XML Interchange is a binary XML encoding.
+- express (×1): not an answer: Not an image format; it is a generic word, not a named image file type.
+- external-body (×1): not an answer: Not an image format; message/external-body is an email MIME type.
+- fastinfoset (×1): not an answer: Not an image format; Fast Infoset is a binary XML encoding.
+- fastsoap (×1): not an answer: Not an image format; it is a binary SOAP encoding.
+- faure&kde.org (×1): not an answer: Not a recognisable format name; it looks like an email address or garbage input.
+- favicon (×1): not an answer: Not a distinct image format; a favicon is a site icon usually stored in ICO or PNG.
+- fdf (×1): not an answer: Not an image format; Forms Data Format is a PDF-related data format.
+- fdt+xml (×1): not an answer: Not an image format; it is a File Delivery Table XML type for FLUTE.
+- feedback-report (×1): not an answer: Not an image format; it is a generic report type.
+- fhir+json (×1): not an answer: Not an image format; FHIR is a healthcare data exchange standard.
+- fhir+xml (×1): not an answer: Not an image format; FHIR is a healthcare data exchange standard.
+- fhirpath (×1): not an answer: FHIRPath is a healthcare query language, not an image format.
+- flac (×1): not an answer: FLAC is a lossless audio format, not an image format.
+- flexfec (×1): not an answer: FlexFEC is an RTP forward error correction scheme, not an image format.
+- font (×1): not an answer: A generic term for typefaces, not an image format.
+- font-sfnt (×1): not an answer: A font media type, not an image format.
+- font-tdpfr (×1): not an answer: A font media type for downloadable soft fonts, not an image format.
+- font-woff (×1): not an answer: A font media type, not an image format.
+- font/collection (×1): not an answer: A font media type, not an image format.
+- font/otf (×1): not an answer: A font media type, not an image format.
+- font/sfnt (×1): not an answer: A font media type, not an image format.
+- font/ttf (×1): not an answer: A font media type, not an image format.
+- font/woff (×1): not an answer: A font media type, not an image format.
+- font/woff2 (×1): not an answer: A font media type, not an image format.
+- form-data (×1): not an answer: A multipart HTTP form encoding, not an image format.
+- fp&contact.de (×1): not an answer: Not a recognised image format; looks like an email address.
+- fwdred (×1): not an answer: Not a recognised image format.
+- g3fax (×1): **to the Inbox** as G3 fax (race): image/g3fax is a registered image media type for ITU-T T.4 fax encoding, a rare pick.
+- gasadi&me.com (×1): not an answer: Not a recognised image format; looks like an email address.
+- gbrammer&gmx.de (×1): not an answer: Not a recognised image format; looks like an email address.
+- gdt&gdt.id.au (×1): not an answer: Not a recognised image format; looks like an email address.
+- geo+json (×1): not an answer: A GeoJSON media type for geographic data, not an image format.
+- geo+json-seq (×1): not an answer: A GeoJSON sequence media type for geographic data, not an image format.
+- geofeed+csv (×1): not an answer: A geofeed IP geolocation data format, not an image format.
+- geopose+json (×1): not an answer: An OGC GeoPose JSON media type, not an image format.
+- geoxacml+json (×1): not an answer: A GeoXACML JSON access-control media type, not an image format.
+- geoxacml+xml (×1): not an answer: GeoXACML is an XML access-control policy format, not an image format.
+- gff3 (×1): not an answer: GFF3 is a genomic feature annotation format, not an image format.
+- glTF (×1): not an answer: glTF is a 3D model format, not an image format.
+- glennw&ndg.com (×1): not an answer: Not a recognised image format.
+- global (×1): not an answer: Not a recognised image format.
+- global-headers (×1): not an answer: Not a recognised image format.
+- gltf+json (×1): not an answer: glTF JSON media type denotes a 3D model format, not an image format.
+- gltf-binary (×1): not an answer: GLB is the binary form of glTF, a 3D model format, not an image format.
+- gltf-buffer (×1): not an answer: A glTF buffer is 3D model data, not an image format.
+- gml+xml (×1): not an answer: GML is an XML geographic markup language, not an image format.
+- grib (×1): not an answer: GRIB is a meteorological data format, not an image format.
+- gww&silcom.com (×1): not an answer: Not a recognised image format.
+- gzip (×1): not an answer: gzip is a compression format, not an image format.
+- haptics (×1): not an answer: Haptics refers to touch feedback, not an image format.
+- haptics/hjif (×1): not an answer: Haptics media type for touch data, not an image format.
+- haptics/hmpg (×1): not an answer: Haptics media type for touch data, not an image format.
+- haptics/ivs (×1): not an answer: Haptics media type for touch data, not an image format.
+- hck&gslf.it (×1): not an answer: Not a recognised image format.
+- hdh&cwi.nl (×1): not an answer: Not a recognised image format.
+- header-set (×1): not an answer: Not a recognised image format.
+- heic-sequence (×1): **to the Inbox** as HEIC sequence (heisenbug): Image/heic-sequence is the registered MIME type for HEIF image sequences, a rarely used variant of HEIC.
+- heif-sequence (×1): **to the Inbox** as HEIF sequence (heisenbug): Image/heif-sequence is the registered MIME type for HEIF image sequences, a rarely used variant of HEIF.
+- hej2k (×1): **to the Inbox** as HEJ2K (heisenbug): HEJ2K is a high-throughput JPEG 2000 raster image format standardised as ISO/IEC 15444-15.
+- held+xml (×1): not an answer: HELD is an XML location-data format, not an image format.
+- helin&pv.com (×1): not an answer: Not a recognised image format.
+- hess&vidsoft.de (×1): not an answer: Email-like string, not an image format.
+- hi&that.world (×1): not an answer: Email-like string, not an image format.
+- hjif (×1): not an answer: Not a recognised image format; too uncertain to match to JFIF.
+- hl7v2 (×1): not an answer: HL7 v2 is a healthcare messaging standard, not an image format.
+- hl7v2+xml (×1): not an answer: HL7 v2 XML encoding, a healthcare messaging format, not an image format.
+- hlukk&smpte.org (×1): not an answer: Email-like string, not an image format.
+- hmpg (×1): not an answer: Not a recognised image format.
+- hsj2 (×1): **to the Inbox** as HTJ2K (heisenbug): hsj2 is the ISO brand identifier for High-Throughput JPEG 2000 (HTJ2K) image files.
+- html (×1): not an answer: A markup language for web pages, not an image format.
+- http (×1): not an answer: A network protocol, not an image format.
+- http://3mf.io (×1): not an answer: URL for the 3MF namespace; 3MF is a 3D printing model format, not an image format.
+- hyperstudio (×1): not an answer: A hypermedia authoring application, not an image format.
+- hytka&602.cz (×1): not an answer: Email-like string, not an image format.
+- i&hanxv.com (×1): not an answer: Email-like string, not an image format.
+- iana&cynthia.re (×1): not an answer: Email-like string, not an image format.
+- iana&zkat.tech (×1): not an answer: Email-like string, not an image format.
+- iana@iana.org (×1): not an answer: Email address, not an image format.
+- ibe-pp-data (×1): not an answer: IBE public parameter data for identity-based encryption, not an image format.
+- ief (×1): **to the Inbox** as IEF (race): Image Exchange Format, defined in RFC 1314 and registered as the image/ief MIME type.
+- ietf&ietf.org (×1): not an answer: Email-like string, not an image format.
+- iges (×1): not an answer: IGES is a CAD geometry exchange format, not an image format.
+- image (×1): not an answer: A generic word, not a named image file format.
+- image/aces (×1): **to the Inbox** as ACES (heisenbug): image/aces is the MIME type for ACES OpenEXR image files (SMPTE ST 2065-4).
+- image/apng (×1): the model's name 'APNG' is already in the bank: Animated PNG, a PNG extension for animated raster images, registered as image/apng.
+- image/avci (×1): the model's name 'AVCI' is **in the Inbox only: still rejected in play**: AVC intra-coded image in a HEIF container, registered as image/avci.
+- image/avcs (×1): **to the Inbox** as AVCS (heisenbug): IANA-registered MIME type for AVC (H.264) still-image coding, a raster format.
+- image/avif (×1): the model's name 'AVIF' is already in the bank: AV1-based raster image format widely supported on the web.
+- image/bmp (×1): the model's name 'BMP' is already in the bank: Windows Bitmap, a classic raster image file format.
+- image/cgm (×1): the model's name 'CGM' is already in the bank: Computer Graphics Metafile, an ISO vector graphics format.
+- image/dicom-rle (×1): not an answer: A run-length encoding transfer syntax inside DICOM, not a standalone image file format; unsure.
+- image/dpx (×1): the model's name 'DPX' is already in the bank: Digital Picture Exchange, an SMPTE raster format for film scans.
+- image/emf (×1): the model's name 'EMF' is already in the bank: Windows Enhanced Metafile, a vector/graphics metafile format.
+- image/example (×1): not an answer: A placeholder MIME type from RFC 4288 for documentation, not a real format.
+- image/fits (×1): the model's name 'FITS' is already in the bank: Flexible Image Transport System, a raster format used in astronomy.
+- image/g3fax (×1): the model's name 'G3 Fax' is **in the Inbox only: still rejected in play**: ITU T.4 Group 3 fax image encoding, registered as a MIME type in RFC 1494.
+- image/gif (×1): the model's name 'GIF' is already in the bank: Graphics Interchange Format, a ubiquitous raster image format.
+- image/heic (×1): the model's name 'HEIC' is already in the bank: High Efficiency Image Container, the HEVC-based image format used by Apple devices.
+- image/heif (×1): the model's name 'HEIF' is already in the bank: High Efficiency Image File Format, an MPEG container standard for still images.
+- image/hej2k (×1): the model's name 'HEJ2K' is **in the Inbox only: still rejected in play**: High-throughput JPEG 2000 (HTJ2K) image format from ITU-T T.814 / ISO 15444-15.
+- image/hsj2 (×1): the model's name 'HSJ2' is **in the Inbox only: still rejected in play**: Brand for HTJ2K-coded JPEG 2000 image files in ISO 15444-15 family.
+- image/ief (×1): the model's name 'IEF' is **in the Inbox only: still rejected in play**: Image Exchange Format, an early raster format defined in RFC 1314.
+- image/j2c (×1): the model's name 'J2C' is **in the Inbox only: still rejected in play**: Raw JPEG 2000 codestream format, the bare J2K image data.
+- image/jaii (×1): not an answer: Unsure of this as a named image file format.
+- image/jais (×1): not an answer: Unsure of this as a named image file format.
+- image/jls (×1): the model's name 'JPEG-LS' is **in the Inbox only: still rejected in play**: JPEG-LS, the lossless JPEG image coding standard ISO/IEC 14495-1.
+- image/jp2 (×1): the model's name 'JP2' is already in the bank: JPEG 2000 Part 1 JP2 file format for JPEG 2000 images.
+- image/jpeg (×1): the model's name 'JPEG' is already in the bank: Joint Photographic Experts Group format, the most common lossy raster image format.
+- image/jph (×1): **to the Inbox** as JPH (heisenbug): HTJ2K file format (.jph) defined in ISO/IEC 15444-15.
+- image/jphc (×1): not an answer: Unsure of this as a named image file format.
+- image/jpm (×1): **to the Inbox** as JPM (heisenbug): JPEG 2000 Part 6 (JPM) file format for compound/multi-layer documents.
+- image/jpx (×1): the model's name 'JPEG 2000' is already in the bank: JPX is the JPEG 2000 Part 1 file format, a real raster format.
+- image/jxl (×1): the model's name 'JPEG XL' is already in the bank: JPEG XL is a real raster image format standardized as ISO/IEC 18181.
+- image/jxr (×1): the model's name 'JPEG XR' is already in the bank: JPEG XR is a real raster image format standardized as ISO/IEC 29199.
+- image/jxs (×1): the model's name 'JPEG XS' is **in the Inbox only: still rejected in play**: JPEG XS is a real low-latency image codec standardized as ISO/IEC 21122.
+- image/jxsc (×1): the model's name 'JPEG XS' is **in the Inbox only: still rejected in play**: The JPEG XS codestream type is a registered variant of the JPEG XS image format.
+- image/jxsi (×1): the model's name 'JPEG XS' is **in the Inbox only: still rejected in play**: The JPEG XS image-in-ISOBMFF type is a registered variant of the JPEG XS format.
+- image/jxss (×1): the model's name 'JPEG XS' is **in the Inbox only: still rejected in play**: The JPEG XS sequence type is a registered variant of the JPEG XS format.
+- image/ktx (×1): **to the Inbox** as KTX (race): KTX is the Khronos Texture container format for raster GPU textures.
+- image/ktx2 (×1): **to the Inbox** as KTX2 (race): KTX2 is the Khronos Texture container format version 2 for raster GPU textures.
+- image/naplps (×1): the model's name 'NAPLPS' is **in the Inbox only: still rejected in play**: NAPLPS is a real videotex graphics format for vector-style images.
+- image/png (×1): the model's name 'PNG' is already in the bank: PNG is a well-known raster image file format.
+- image/prs.aimg (×1): not an answer: Unsure whether this is a real named image format.
+- image/prs.btif (×1): **to the Inbox** as BTIF (heisenbug): BTIF (Binary Tagged Image File Format) is a real registered image format.
+- image/prs.pti (×1): not an answer: Unsure whether this is a real named image format.
+- image/svg+xml (×1): the model's name 'SVG' is already in the bank: SVG is a well-known vector image file format.
+- image/t38 (×1): not an answer: T.38 is a fax-over-IP protocol, not an image file format.
+- image/tiff (×1): the model's name 'TIFF' is already in the bank: TIFF is a well-known raster image file format.
+- image/tiff-fx (×1): **to the Inbox** as TIFF-FX (race): TIFF-FX (RFC 2301) is a real named profile of TIFF for fax imaging.
+- image/vnd.clip (×1): **to the Inbox** as Clip Studio Paint (race): The CLIP format is the native raster file format of Clip Studio Paint.
+- image/vnd.djvu (×1): the model's name 'DjVu' is **in the Inbox only: still rejected in play**: DjVu is a real raster image and document format.
+- image/vnd.dwg (×1): **to the Inbox** as DWG (race): DWG is AutoCAD's native drawing format, storing vector geometry.
+- image/vnd.dxf (×1): the model's name 'DXF' is **in the Inbox only: still rejected in play**: DXF is AutoCAD's drawing interchange format, storing vector geometry.
+- image/vnd.fpx (×1): the model's name 'FlashPix' is already in the bank: FlashPix (FPX) is a real multi-resolution raster image format.
+- image/vnd.fst (×1): not an answer: Unsure whether this is a real named image format.
+- image/vnd.mix (×1): not an answer: Unsure whether this is a real named image format.
+- image/vnd.sld (×1): not an answer: Not a recognised image format name; it is not a known image format.
+- image/vnd.svf (×1): not an answer: Autodesk SVF is a viewer model format, not a general image format, and I am unsure it fits.
+- image/vnd.xiff (×1): not an answer: I am unsure of a recognised image format by this name.
+- image/webp (×1): the model's name 'WebP' is already in the bank: WebP is a real raster image format from Google, common but less immediate than PNG or JPEG.
+- image/wmf (×1): the model's name 'WMF' is already in the bank: Windows Metafile is a real vector and metafile image format, fairly rare as an answer.
+- image/x-emf (×1): the model's name 'EMF' is already in the bank: Enhanced Metafile is a real Windows vector image format, fairly rare as an answer.
+- image/x-wmf (×1): the model's name 'WMF' is already in the bank: The x- MIME form of Windows Metafile, a real vector image format, fairly rare as an answer.
+- imdn+xml (×1): not an answer: It is a MIME type for instant message disposition notifications, not an image format.
+- index.cmd (×1): not an answer: Not an image format; it is a filename fragment.
+- index.obj (×1): not an answer: Not an image format; OBJ is a 3D model format and this is a filename fragment.
+- index.response (×1): not an answer: Not an image format; it is a filename fragment.
+- index.vnd (×1): not an answer: Not an image format; it is a filename fragment.
+- info&3gpp.org (×1): not an answer: Not an image format; it is a URL fragment.
+- info&asam.net (×1): not an answer: Not an image format; it is a URL fragment.
+- info&ga4gh.org (×1): not an answer: Not an image format; it is a URL fragment.
+- info&idtwin.org (×1): not an answer: Not an image format; it is a URL fragment.
+- info&lukuid.com (×1): not an answer: Not an image format; it is a URL fragment.
+- info&medcalc.be (×1): not an answer: Not an image format; it is a URL fragment.
+- info&midi.org (×1): not an answer: Not an image format; it is a URL fragment.
+- info&pdfa.org (×1): not an answer: Not an image format; it is a URL fragment.
+- info&uic.org (×1): not an answer: Not an image format; it is a URL fragment.
+- inkml+xml (×1): not an answer: InkML is a MIME type for digital ink markup, not an image file format.
+- ip-mr_v2.5 (×1): not an answer: Not a recognised image format.
+- ipfix (×1): not an answer: IPFIX is a network flow export protocol, not an image format.
+- ipp (×1): not an answer: IPP is the Internet Printing Protocol, not an image format.
+- ipp&pwg.org (×1): not an answer: Garbled text with no matching image format.
+- iso.segment (×1): not an answer: Not a known image file format.
+- its+xml (×1): not an answer: A MIME suffix for Internationalization Tag Set XML, not an image format.
+- ivan&w3.org (×1): not an answer: Garbled text with no matching image format.
+- ivs (×1): not an answer: No image file format by this name that I can confirm.
+- j2c (×1): already added to the Inbox earlier in this run: J2C is the raw JPEG 2000 codestream extension, a real raster image format, but it is obscure.
+- jaan&fut.ee (×1): not an answer: Garbled text with no matching image format.
+- jaii (×1): not an answer: Not a known image file format.
+- jais (×1): not an answer: JAIS is a language model, not an image format.
+- jan&sundahus.se (×1): not an answer: Garbled text with no matching image format.
+- java-archive (×1): not an answer: JAR is a Java archive, not an image format.
+- javascript (×1): not an answer: A programming language, not an image format.
+- jcr-cnd (×1): not an answer: A Jackrabbit node type definition format, not an image format.
+- jdx&jupiter.ar (×1): not an answer: Garbled text with no matching image format.
+- jess&zoo.dev (×1): not an answer: Garbled text with no matching image format.
+- jf2feed+json (×1): not an answer: A JSON feed format for microformats, not an image format.
+- jii&oz.com (×1): not an answer: Garbled text with no matching image format.
+- jlawson&ud.com (×1): not an answer: Garbled text with no matching image format.
+- jls (×1): the model's name 'JPEG-LS' is **in the Inbox only: still rejected in play**: JLS is the file extension for JPEG-LS, a real lossless raster image format, but the abbreviation is rare.
+- jmg&flyidea.com (×1): not an answer: Garbled text with no matching image format.
+- joda&joost.com (×1): not an answer: Garbled text with no matching image format.
+- joe&prevo.com (×1): not an answer: Garbled text with no matching image format.
+- jose (×1): not an answer: JOSE is a JSON signing and encryption standard, not an image format.
+- jose+json (×1): not an answer: A JSON-based signing and encryption media type, not an image format.
+- jpeg2000-scl (×1): not an answer: No distinct image format by this name that I can confirm.
+- jph (×1): already added to the Inbox earlier in this run: HTJ2K (High-Throughput JPEG 2000) still-image file format, ITU-T T.814 and IANA image/jph.
+- jphc (×1): **to the Inbox** as JPHC (heisenbug): IANA-registered JPEG 2000 Part 15 (HTJ2K) image subtype.
+- jpm (×1): already added to the Inbox earlier in this run: JPEG 2000 Part 6 compound image file format (ITU-T T.800 Part 6).
+- jpx (×1): **to the Inbox** as JPX (race): JPEG 2000 Part 2 extended image file format (ITU-T T.800 Part 2).
+- jrd+json (×1): not an answer: JSON Resource Descriptor media type, not an image format.
+- jscalendar+json (×1): not an answer: JSCalendar data format, not an image format.
+- jscontact+json (×1): not an answer: JSContact data format, not an image format.
+- json (×1): not an answer: A general data interchange format, not an image format.
+- json-patch+json (×1): not an answer: JSON Patch data format, not an image format.
+- json-seq (×1): not an answer: JSON Text Sequences data format, not an image format.
+- jsonpath (×1): not an answer: A JSON query syntax, not an image format.
+- jtian&wi-fi.org (×1): not an answer: Not a recognised format; looks like a malformed string.
+- jumbf (×1): not an answer: JPEG Universal Metadata Box Format is a metadata box structure, not an image format.
+- jwk+json (×1): not an answer: JSON Web Key media type, not an image format.
+- jwk-set+json (×1): not an answer: JSON Web Key Set media type, not an image format.
+- jwk-set+jwt (×1): not an answer: JWT-wrapped key set media type, not an image format.
+- jwt (×1): not an answer: JSON Web Token, not an image format.
+- jxs (×1): the model's name 'JPEG XS' is **in the Inbox only: still rejected in play**: ISO/IEC 21122 JPEG XS low-latency image format, registered as image/jxs.
+- jxsc (×1): **to the Inbox** as JXSC (heisenbug): IANA-registered JPEG XS codestream image subtype (ISO/IEC 21122-3).
+- jxsi (×1): **to the Inbox** as JXSI (heisenbug): IANA-registered JPEG XS still image in ISO base media file format.
+- jxss (×1): **to the Inbox** as JXSS (heisenbug): IANA-registered JPEG XS still image subtype (ISO/IEC 21122).
+- jxsv (×1): not an answer: Appears to be a JPEG XS video/sequence subtype, which is out of scope as a video container; unsure.
+- jz&vesvault.com (×1): not an answer: Not a recognised format; looks like a malformed string.
+- kb+jwt (×1): not an answer: Key Binding JWT media type, not an image format.
+- kbl+xml (×1): not an answer: Knowledge-base XML media type, not an image format.
+- ken&kenjij.com (×1): not an answer: Not a recognised image file format; it looks like a domain-style string.
+- kevin&amiga.com (×1): not an answer: Not a recognised image file format; it looks like a domain-style string.
+- kontakt&ldev.pl (×1): not an answer: Not a recognised image file format; it looks like a domain-style string.
+- kswami&hns.com (×1): not an answer: Not a recognised image file format; it looks like a domain-style string.
+- ktx (×1): already added to the Inbox earlier in this run: Khronos Texture container for raster GPU texture images, so it counts as an image format.
+- ktx2 (×1): already added to the Inbox earlier in this run: Khronos Texture 2.0 container for raster GPU texture images, so it counts as an image format.
+- ld+json (×1): not an answer: JSON-LD is a linked-data format, not an image format.
+- lgr+xml (×1): not an answer: Not a recognised image file format.
+- linda&intel.com (×1): not an answer: Not a recognised image file format; it looks like a domain-style string.
+- link-format (×1): not an answer: CoRE Link Format is a resource-description format, not an image format.
+- linkset (×1): not an answer: Linkset is a web linking format, not an image format.
+- linkset+json (×1): not an answer: Linkset JSON is a web linking format, not an image format.
+- logout+jwt (×1): not an answer: Not an image format; it refers to an authentication logout token.
+- lost+xml (×1): not an answer: LoST is a location-to-service XML format, not an image format.
+- lostsync+xml (×1): not an answer: LoSTSync is a location-service XML format, not an image format.
+- lottie+json (×1): not an answer: Lottie is a JSON vector animation format, not a still image format.
+- lpf+zip (×1): not an answer: Not a recognised image file format; it appears to be a zipped archive type.
+- mac-binhex40 (×1): not an answer: BinHex 4.0 is a file-encoding format, not an image format.
+- macOS (×1): not an answer: macOS is an operating system, not an image format.
+- macwriteii (×1): not an answer: MacWrite II is a word processor, not an image format.
+- mads+xml (×1): not an answer: MADS is a metadata schema, not an image format.
+- manifest+json (×1): not an answer: A web app manifest is a metadata file, not an image format.
+- marc (×1): not an answer: MARC is a library bibliographic record format, not an image format.
+- marc&hl7.org (×1): not an answer: Not a recognised image file format; it looks like a domain-style string.
+- marc&keyman.com (×1): not an answer: Not a recognised image file format; it looks like a domain-style string.
+- marcxml+xml (×1): not an answer: MARC XML is a library bibliographic record format, not an image format.
+- markdown (×1): not an answer: Markdown is a plain-text markup format, not an image format.
+- mathematica (×1): not an answer: Mathematica is a computation environment whose notebook files are not image formats.
+- mathml+xml (×1): not an answer: MathML is an XML markup language for mathematical notation, not an image format.
+- matroska (×1): not an answer: Matroska is a video container, which the prompt excludes.
+- matroska-3d (×1): not an answer: Matroska-3D is a video container variant, which the prompt excludes.
+- max&bacoux.com (×1): not an answer: This is not a recognised file format.
+- mbms-msk+xml (×1): not an answer: This is a MIME type for MBMS key management messages, not an image format.
+- mbox (×1): not an answer: Mbox is a mail storage format, not an image format.
+- mcw&dolby.com (×1): not an answer: This is not a recognised file format.
+- me&eligrey.com (×1): not an answer: This is not a recognised file format.
+- mesh (×1): not an answer: Mesh is a 3D geometry format, not an image format.
+- message (×1): not an answer: Message is a generic MIME top-level type, not an image format.
+- message/bhttp (×1): not an answer: This is a MIME type for binary HTTP messages, not an image format.
+- message/example (×1): not an answer: This is a placeholder MIME type, not an image format.
+- message/global (×1): not an answer: This is a MIME type for internationalised email messages, not an image format.
+- message/http (×1): not an answer: This is a MIME type for HTTP messages, not an image format.
+- message/mls (×1): not an answer: This is a MIME type for Messaging Layer Security messages, not an image format.
+- message/news (×1): not an answer: This is a MIME type for Usenet news messages, not an image format.
+- message/partial (×1): not an answer: This is a MIME type for fragmented messages, not an image format.
+- message/rfc822 (×1): not an answer: This is a MIME type for email messages, not an image format.
+- message/s-http (×1): not an answer: This is an obsolete MIME type for secure HTTP messages, not an image format.
+- message/sip (×1): not an answer: This is a MIME type for SIP messages, not an image format.
+- message/sipfrag (×1): not an answer: This is a MIME type for SIP response fragments, not an image format.
+- metalink4+xml (×1): not an answer: Metalink 4 is an XML download metadata format, not an image format.
+- mets+xml (×1): not an answer: METS is a metadata standard, not an image format.
+- mfox&nuera.com (×1): not an answer: Not a recognizable format name; it looks like a malformed MIME-style string.
+- mhas (×1): not an answer: MHAS is an MPEG-H audio stream format, not an image format.
+- midi-clip (×1): not an answer: A MIDI clip is a musical data format, not an image format.
+- mike&navi.cx (×1): not an answer: Not a recognizable format name; it looks like a malformed MIME-style string.
+- mikey (×1): not an answer: MIKEY is a key-management protocol, not an image format.
+- mime&20000.org (×1): not an answer: Not a recognizable format name; it looks like a malformed MIME-style string.
+- mime&nokia.com (×1): not an answer: Not a recognizable format name; it looks like a malformed MIME-style string.
+- mipc (×1): not an answer: No known image file format by this name.
+- mixed (×1): not an answer: This is a MIME subtype (multipart/mixed), not an image format.
+- mizar (×1): not an answer: Mizar is a proof-checking language, not an image format.
+- mj2 (×1): not an answer: Motion JPEG 2000 (.mj2) is a video container, which the rules exclude.
+- mls (×1): not an answer: MLS is a messaging security protocol, not an image format.
+- mmt-aei+xml (×1): not an answer: A MIME type for MPEG Media Transport metadata, not an image format.
+- mmt-usd+xml (×1): not an answer: A MIME type for MPEG Media Transport metadata, not an image format.
+- mobile-xmf (×1): not an answer: Mobile XMF is an audio format, not an image format.
+- model (×1): not an answer: Too generic to name a specific image format.
+- model/3mf (×1): not an answer: 3MF is a 3D manufacturing format, not an image format.
+- model/e57 (×1): not an answer: E57 is a 3D point-cloud format, not an image format.
+- model/example (×1): not an answer: A placeholder MIME type, not a real image format.
+- model/gltf+json (×1): not an answer: glTF is a 3D model format, not an image format.
+- model/iges (×1): not an answer: IGES is a CAD 3D model format, not an image format.
+- model/mesh (×1): not an answer: A generic 3D mesh MIME type, not an image format.
+- model/mtl (×1): not an answer: MTL is a 3D material library format, not an image format.
+- model/obj (×1): not an answer: OBJ is a 3D geometry format, not an image format.
+- model/prc (×1): not an answer: PRC is a 3D model/CAD format, not an image format.
+- model/step (×1): not an answer: STEP is a 3D CAD exchange format, not an image format.
+- model/step+xml (×1): not an answer: This is a MIME type for STEP 3D CAD data, not an image format.
+- model/step+zip (×1): not an answer: This is a MIME type for zipped STEP 3D CAD data, not an image format.
+- model/stl (×1): not an answer: STL is a 3D mesh format, not an image format.
+- model/u3d (×1): not an answer: U3D is a 3D model format, not an image format.
+- model/vnd.bary (×1): not an answer: No recognized image format by this name; it is not a known image format.
+- model/vnd.cld (×1): not an answer: This is a 3D model MIME type, not an image format.
+- model/vnd.dwf (×1): not an answer: DWF is an Autodesk CAD/design publishing format, not a general image format.
+- model/vnd.gdl (×1): not an answer: GDL is a 3D geometry description language for ArchiCAD objects, not an image format.
+- model/vnd.gtw (×1): not an answer: This is a 3D model MIME type, not an image format.
+- model/vnd.mts (×1): not an answer: This is a 3D model MIME type, not an image format.
+- model/vnd.usda (×1): not an answer: USDA is the ASCII form of Universal Scene Description, a 3D scene format, not an image format.
+- model/vnd.vtu (×1): not an answer: VTU is a VTK scientific mesh data format, not an image format.
+- model/vrml (×1): not an answer: VRML is a 3D scene description format, not an image format.
+- model/x3d+xml (×1): not an answer: X3D is a 3D scene format, not an image format.
+- model/x3d-vrml (×1): not an answer: This is a 3D scene MIME type for VRML-encoded X3D, not an image format.
+- mods+xml (×1): not an answer: MODS is a bibliographic metadata schema, not an image format.
+- moss-keys (×1): not an answer: Not a recognized image format.
+- moss-signature (×1): not an answer: Not a recognized image format.
+- mosskey-data (×1): not an answer: Not a recognized image format.
+- mosskey-request (×1): not an answer: Not a recognized image format.
+- mp21 (×1): not an answer: MPEG-21 is a multimedia framework and container, not an image format.
+- mp4 (×1): not an answer: MP4 is a video container, which the prompt excludes.
+- mpa-robust (×1): not an answer: This is an MPEG-related MIME type, not an image format.
+- mpeg (×1): not an answer: MPEG is a video and audio compression family, not an image format.
+- mpeg4-generic (×1): not an answer: It is an RTP payload format for MPEG-4 streams, not an image format.
+- mpeg4-iod (×1): not an answer: It is an MPEG-4 object descriptor media type, not an image format.
+- mpeg4-iod-xmt (×1): not an answer: It is an MPEG-4 XMT object descriptor media type, not an image format.
+- mrb-publish+xml (×1): not an answer: It is a SIP event XML media type, not an image format.
+- msc-ivr+xml (×1): not an answer: It is a media server control XML media type, not an image format.
+- msc-mixer+xml (×1): not an answer: It is a media server control XML media type, not an image format.
+- msword (×1): not an answer: It is the Microsoft Word document media type, not an image format.
+- mtl (×1): not an answer: The Material Template Library is a text format for 3D materials, not an image format.
+- mud+json (×1): not an answer: It is a Manufacturer Usage Description JSON media type, not an image format.
+- multilingual (×1): not an answer: It is an ordinary adjective, not a named image format.
+- multipart (×1): not an answer: It is a MIME message container family, not an image format.
+- multipart-core (×1): not an answer: It is a MIME multipart media type, not an image format.
+- multipart/mixed (×1): not an answer: It is a MIME multipart media type, not an image format.
+- mxf (×1): not an answer: MXF is a professional video container format, which the prompt excludes.
+- n-quads (×1): not an answer: It is an RDF serialization format, not an image format.
+- n-triples (×1): not an answer: It is an RDF serialization format, not an image format.
+- n3 (×1): not an answer: Notation3 is an RDF syntax, not an image format.
+- naplps (×1): already added to the Inbox earlier in this run: NAPLPS is a vector graphics encoding standard used for videotex pages, so it counts as a vector image format.
+- nas&ant.co.uk (×1): not an answer: It is a domain-like string, not an image format.
+- nasdata (×1): not an answer: It is not a recognized image format.
+- ndr&realvnc.com (×1): not an answer: It is a domain-like string, not an image format.
+- news (×1): not an answer: It is the Usenet news media type, not an image format.
+- news-groupinfo (×1): not an answer: It is a Usenet newsgroup info media type, not an image format.
+- nlsml+xml (×1): not an answer: It is a speech markup XML media type, not an image format.
+- node (×1): not an answer: Node is a JavaScript runtime, not an image format.
+- nss (×1): not an answer: NSS is a security library, not an image format.
+- nv (×1): not an answer: Not a recognised image format.
+- obj (×1): not an answer: OBJ is a 3D geometry format, not an image format.
+- ocsp-request (×1): not an answer: An OCSP request is a certificate-status protocol message, not an image format.
+- ocsp-response (×1): not an answer: An OCSP response is a certificate-status protocol message, not an image format.
+- octet-stream (×1): not an answer: application/octet-stream is a generic binary MIME type, not an image format.
+- odm+xml (×1): not an answer: ODM+XML is a clinical data XML format, not an image format.
+- office&deut.li (×1): not an answer: Not a real image format; appears to be junk input.
+- ogg (×1): not an answer: Ogg is a multimedia container, which the prompt excludes.
+- ohttp-keys (×1): not an answer: Oblivious HTTP key configuration, not an image format.
+- ohttp-req (×1): not an answer: Oblivious HTTP request, not an image format.
+- ohttp-res (×1): not an answer: Oblivious HTTP response, not an image format.
+- opc-nodeset+xml (×1): not an answer: OPC UA nodeset XML, not an image format.
+- opus (×1): not an answer: Opus is an audio codec, not an image format.
+- org (×1): not an answer: Not an image format; a top-level domain or Emacs Org mode file type.
+- oscore (×1): not an answer: OSCORE is a CoAP security protocol, not an image format.
+- otala&adobe.com (×1): not an answer: Not a real image format; appears to be junk input.
+- otf (×1): not an answer: OpenType is a font format, not an image format.
+- oxps (×1): not an answer: OpenXPS is a document format, not an image format.
+- p21 (×1): not an answer: ISO 10303-21 is a STEP data-exchange format, not an image format.
+- p21+zip (×1): not an answer: Zipped STEP data-exchange format, not an image format.
+- p2p-overlay+xml (×1): not an answer: P2P overlay XML for peer-to-peer signalling, not an image format.
+- paf&nada.kth.se (×1): not an answer: Not a real image format; appears to be junk input.
+- parallel (×1): not an answer: Not an image format; a general computing term.
+- parameters (×1): not an answer: Not an image format; it is a MIME-style parameter label, not a file format.
+- parityfec (×1): not an answer: An RTP forward-error-correction payload type, not an image format.
+- partial (×1): not an answer: A generic MIME message-fragment type, not an image format.
+- passport (×1): not an answer: A travel document, not an image file format.
+- pdf (×1): not an answer: A document and page-description format, not classed as an image file format.
+- pgp-encrypted (×1): not an answer: A PGP encrypted-message type, not an image format.
+- pgp-keys (×1): not an answer: A PGP key-data type, not an image format.
+- pgp-signature (×1): not an answer: A PGP signature type, not an image format.
+- pidf+xml (×1): not an answer: A presence-information XML format, not an image format.
+- pidf-diff+xml (×1): not an answer: A presence-information diff XML format, not an image format.
+- pkcs10 (×1): not an answer: A certificate signing request standard, not an image format.
+- pkcs12 (×1): not an answer: A key and certificate container standard, not an image format.
+- pkcs7-mime (×1): not an answer: A cryptographic message syntax type, not an image format.
+- pkcs7-signature (×1): not an answer: A cryptographic signature syntax type, not an image format.
+- pkcs8 (×1): not an answer: A private-key information standard, not an image format.
+- pkcs8-encrypted (×1): not an answer: An encrypted private-key standard, not an image format.
+- pkix-attr-cert (×1): not an answer: A PKIX attribute certificate type, not an image format.
+- pkix-cert (×1): not an answer: A PKIX certificate type, not an image format.
+- pkix-crl (×1): not an answer: A PKIX certificate revocation list type, not an image format.
+- pkix-pkipath (×1): not an answer: A PKIX certification path type, not an image format.
+- pkixcmp (×1): not an answer: A PKIX certificate management protocol type, not an image format.
+- plain (×1): not an answer: A generic plain-text type, not an image format.
+- pls+xml (×1): not an answer: A playlist XML format, not an image format.
+- pmo&jcp.org (×1): not an answer: Not a recognisable format or name; it matches no image format.
+- pointer (×1): not an answer: A generic programming concept, not an image file format.
+- postscript (×1): not an answer: PostScript is a page description language, not an image file format (EPS is a related format, but the guess is not that).
+- prc (×1): not an answer: PRC is a 3D product-representation format, not an image format.
+- problem+json (×1): not an answer: This is a media type for HTTP problem details, not an image format.
+- problem+xml (×1): not an answer: This is a media type for XML problem details, not an image format.
+- protobuf (×1): not an answer: Protocol Buffers is a serialization format, not an image format.
+- protobuf+json (×1): not an answer: This is a serialization media type, not an image format.
+- provenance+xml (×1): not an answer: This is an XML provenance data format, not an image format.
+- prs.aaud (×1): not an answer: This is an obscure IANA-style vendor media type that is not a known image format.
+- prs.aimg (×1): not an answer: I cannot confirm this as a named image format, so I am not certain it is one.
+- prs.avid (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.btif (×1): the model's name 'BTIF' is **in the Inbox only: still rejected in play**: BTIF (Binary Tagged Image Format) is a registered IANA image media type, image/prs.btif.
+- prs.bwtc32key (×1): not an answer: This looks like a key or token identifier, not an image format.
+- prs.cww (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.cyn (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.elupon-eua (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.hpub+zip (×1): not an answer: This is a zipped publication container, not an image format.
+- prs.ktb+zip (×1): not an answer: This is a zipped archive type, not an image format.
+- prs.lines.tag (×1): not an answer: This is a tagging or data media type, not an image format.
+- prs.mayfile (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.mtsv (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.nprend (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.plucker (×1): not an answer: Plucker is an eBook format, not an image format.
+- prs.prop.logic (×1): not an answer: This is a logic or data media type, not an image format.
+- prs.pti (×1): not an answer: I cannot confirm this as a named image format, so I am not certain it is one.
+- prs.rowih (×1): not an answer: This is an obscure vendor media type that I cannot confirm as an image format.
+- prs.sclt (×1): not an answer: A MIME subtype for a non-image data type, not an image format.
+- prs.sid (×1): not an answer: Not a recognised image format, and I am unsure of its meaning.
+- prs.texi (×1): not an answer: A TeXinfo-related MIME subtype, not an image format.
+- prs.vcfbzip2 (×1): not an answer: A compressed vCard-type identifier, not an image format.
+- prs.xsf+xml (×1): not an answer: An XML-based service format, not an image format.
+- prs.zbook (×1): not an answer: Not an image format.
+- pskc+xml (×1): not an answer: The XML format for key container data, not an image format.
+- pvd+json (×1): not an answer: A JSON-based provisioning format, not an image format.
+- pwg-raster (×1): **to the Inbox** as PWG Raster (heisenbug): A real raster image format used by IPP printing, registered as image/pwg-raster.
+- qml (×1): not an answer: Qt Modeling Language for UI, not an image format.
+- quicktime (×1): not an answer: A video container format, which the rules exclude.
+- r&bdr.sh (×1): not an answer: Not a recognised image format.
+- raptorfec (×1): not an answer: A forward error correction scheme, not an image format.
+- raw (×1): not an answer: Camera raw is a generic category, not one named image format.
+- ray&cnation.com (×1): not an answer: Not a recognised image format.
+- rdap+json (×1): not an answer: A JSON format for registration data, not an image format.
+- rdf+xml (×1): not an answer: An XML serialisation for RDF data, not an image format.
+- reagle&w3.org (×1): not an answer: Not a recognised image format.
+- reginfo+xml (×1): not an answer: An XML registration-info format, not an image format.
+- related (×1): not an answer: A MIME multipart subtype, not an image format.
+- remote-printing (×1): not an answer: A printing protocol concept, not an image format.
+- report (×1): not an answer: A MIME type for reports, not an image format.
+- reputon+json (×1): not an answer: A JSON reputation format, not an image format.
+- rfc+xml (×1): not an answer: An XML document format, not an image format.
+- rfc822 (×1): not an answer: The email message format standard, not an image format.
+- rfc822-headers (×1): not an answer: An RFC 822 email-header format, not an image format.
+- richtext (×1): not an answer: A MIME text markup type, not an image format.
+- riscos (×1): not an answer: The RISC OS operating system, not an image file format.
+- rlmi+xml (×1): not an answer: A MIME type for resource lists, not an image format.
+- robert&gp3.app (×1): not an answer: Not a recognised format or name.
+- robin&w3.org (×1): not an answer: Not a recognised format or name.
+- rogans&nga.mil (×1): not an answer: Not a recognised format or name.
+- route-apd+xml (×1): not an answer: A MIME type for routing data, not an image format.
+- route-usd+xml (×1): not an answer: A MIME type for routing data, not an image format.
+- rpki-ccr (×1): not an answer: An RPKI content type for certificate data, not an image format.
+- rpki-ccr+gzip (×1): not an answer: An RPKI content type for compressed certificate data, not an image format.
+- rpki-checklist (×1): not an answer: An RPKI content type, not an image format.
+- rpki-manifest (×1): not an answer: An RPKI content type, not an image format.
+- rpki-roa (×1): not an answer: An RPKI content type for route origin authorisations, not an image format.
+- rpki-signed-tal (×1): not an answer: An RPKI content type, not an image format.
+- rpki-updown (×1): not an answer: An RPKI content type, not an image format.
+- rs-metadata+xml (×1): not an answer: A MIME type for resource metadata, not an image format.
+- rtf (×1): not an answer: Rich Text Format is a document format, not an image format.
+- rtp-midi (×1): not an answer: MIDI transported over RTP, not an image format.
+- rtploopback (×1): not an answer: An RTP loopback MIME type, not an image format.
+- rtx (×1): not an answer: A legacy MIME text type, not an image format.
+- s-http (×1): not an answer: The S-HTTP protocol, not an image format.
+- sarif+json (×1): not an answer: The SARIF static-analysis results format, not an image format.
+- sbe (×1): not an answer: Simple Binary Encoding, a serialisation format, not an image format.
+- sbml+xml (×1): not an answer: Systems Biology Markup Language, not an image format.
+- scaip+xml (×1): not an answer: A SCAIP XML media type for telecom call-control messages, not an image format.
+- scim+json (×1): not an answer: A SCIM identity-management JSON media type, not an image format.
+- scip (×1): not an answer: SCIP is a mathematical optimization solver file format, not an image format.
+- scottb&bxwa.com (×1): not an answer: Not a recognized file format; it looks like a domain name or joke entry.
+- scvp-cv-request (×1): not an answer: An SCVP certificate-validation request media type, not an image format.
+- scvp-vp-request (×1): not an answer: An SCVP validation-policy request media type, not an image format.
+- sd-jwt (×1): not an answer: A selective-disclosure JSON Web Token format for credentials, not an image format.
+- sd-jwt+json (×1): not an answer: A selective-disclosure JWT media type for credentials, not an image format.
+- sdf+json (×1): not an answer: A Semantic Definition Format JSON media type for IoT data models, not an image format.
+- sdp (×1): not an answer: SDP (Session Description Protocol) describes multimedia sessions and is not an image format.
+- secevent+jwt (×1): not an answer: A Security Event Token JWT media type, not an image format.
+- senml+cbor (×1): not an answer: A SenML sensor-measurement CBOR media type, not an image format.
+- senml+json (×1): not an answer: A SenML sensor-measurement JSON media type, not an image format.
+- senml+xml (×1): not an answer: A SenML sensor-measurement XML media type, not an image format.
+- senml-etch+cbor (×1): not an answer: A SenML-ETCH sensor-data CBOR media type, not an image format.
+- senml-etch+json (×1): not an answer: A SenML-ETCH sensor-data JSON media type, not an image format.
+- senml-exi (×1): not an answer: A SenML sensor-data EXI media type, not an image format.
+- sensml+cbor (×1): not an answer: A SensML sensor-data CBOR media type, not an image format.
+- sensml+json (×1): not an answer: A SensML sensor-data JSON media type, not an image format.
+- sensml+xml (×1): not an answer: A SensML sensor-data XML media type, not an image format.
+- sensml-exi (×1): not an answer: A SensML sensor-data EXI media type, not an image format.
+- sep+xml (×1): not an answer: A SEP XML media type for secure element provisioning, not an image format.
+- sep-exi (×1): not an answer: A SEP EXI media type for secure element provisioning, not an image format.
+- session-info (×1): not an answer: Not an image file format; it is a generic session or metadata label.
+- set-payment (×1): not an answer: A Secure Electronic Transaction payment media type, not an image format.
+- sfnt (×1): not an answer: SFNT is a font container format, not an image format.
+- shaclc (×1): not an answer: SHACL Compact Syntax is an RDF validation language, not an image format.
+- shex (×1): not an answer: ShEx is a schema language for RDF, not an image format.
+- shf+xml (×1): not an answer: Not a recognised image format; it is a MIME-style string with no image meaning.
+- shuji&mri.co.jp (×1): not an answer: Looks like an email address, not an image format.
+- shume&cdisc.org (×1): not an answer: Looks like an email address, not an image format.
+- siebert&dvb.org (×1): not an answer: Looks like an email address, not an image format.
+- sieve (×1): not an answer: Sieve is an email filtering language, not an image format.
+- signed (×1): not an answer: Not an image format; it is a generic term.
+- sip (×1): not an answer: SIP is a telephony signalling protocol, not an image format.
+- sipc (×1): not an answer: Not a recognised image format.
+- sipfrag (×1): not an answer: SIP fragment MIME type for call transfer, not an image format.
+- skatz&eshop.com (×1): not an answer: Looks like an email address, not an image format.
+- skikstra&66.com (×1): not an answer: Looks like an email address, not an image format.
+- sl&pushcoin.com (×1): not an answer: Looks like an email address, not an image format.
+- sla&ucolick.org (×1): not an answer: Looks like an email address, not an image format.
+- slate (×1): not an answer: Not an image format.
+- smil (×1): not an answer: SMIL is a multimedia presentation language, not an image format.
+- smil+xml (×1): not an answer: SMIL is a multimedia presentation language, not an image format.
+- smpte291 (×1): not an answer: SMPTE 291M is an ancillary data standard for video, not an image format.
+- smpte336m (×1): not an answer: SMPTE 336M is a data encoding standard, not an image format.
+- soap+xml (×1): not an answer: SOAP is a web services messaging protocol, not an image format.
+- sofa (×1): not an answer: Not an image format; it is a furniture term.
+- soundfont (×1): not an answer: SoundFont is an audio sample bank format, not an image format.
+- sp-midi (×1): not an answer: Standard MIDI-file-based audio format, not an image format.
+- sparql-query (×1): not an answer: SPARQL is an RDF query language, not an image format.
+- spdx (×1): not an answer: SPDX is a software package license and bill-of-materials format, not an image format.
+- spdx+json (×1): not an answer: SPDX JSON is a software bill-of-materials format, not an image format.
+- spdx3+json (×1): not an answer: SPDX 3 JSON is a software bill-of-materials format, not an image format.
+- speex (×1): not an answer: Speex is a speech audio codec, not an image format.
+- sql (×1): not an answer: SQL is a database query language, not an image format.
+- srgs (×1): not an answer: SRGS is a speech recognition grammar format, not an image format.
+- srgs+xml (×1): not an answer: SRGS XML is a speech recognition grammar format, not an image format.
+- sru+xml (×1): not an answer: SRU is a search protocol with XML responses, not an image format.
+- sslkeylogfile (×1): not an answer: SSLKEYLOGFILE is an environment variable for TLS key logging, not an image format.
+- ssml+xml (×1): not an answer: SSML is a speech synthesis markup language, not an image format.
+- statuslist+cwt (×1): not an answer: Token status list in CBOR Web Token form is an identity specification, not an image format.
+- statuslist+jwt (×1): not an answer: Token status list in JWT form is an identity specification, not an image format.
+- step (×1): not an answer: STEP (ISO 10303) is a CAD data exchange format, not an image format.
+- step+xml (×1): not an answer: STEP XML is a CAD data exchange format, not an image format.
+- step+zip (×1): not an answer: Zipped STEP is a CAD data exchange format, not an image format.
+- step-xml+zip (×1): not an answer: Zipped STEP XML is a CAD data exchange format, not an image format.
+- steve&erayd.net (×1): not an answer: This is an email-style address, not an image file format.
+- steve&wynde.com (×1): not an answer: This is an email-style address, not an image file format.
+- stevek&osa.com (×1): not an answer: This is an email-style address, not an image file format.
+- stix+json (×1): not an answer: STIX is a threat intelligence data format, not an image format.
+- stl (×1): not an answer: STL is a 3D mesh format, not a raster or vector image format.
+- stratum (×1): not an answer: Stratum is a mining communication protocol, not an image format.
+- strings (×1): not an answer: strings is a command-line tool for extracting text from binaries, not an image format.
+- suriyawa&tcd.ie (×1): not an answer: This is an email-style address, not an image file format.
+- svg+xml (×1): the model's name 'SVG' is already in the bank: Its MIME type is image/svg+xml, denoting the W3C vector image format SVG.
+- swid+cbor (×1): not an answer: A software identification tag MIME type, not an image format.
+- swid+xml (×1): not an answer: A software identification tag MIME type, not an image format.
+- syslog-msg (×1): not an answer: A logging message MIME type, not an image format.
+- t140 (×1): not an answer: A real-time text MIME type (ITU-T T.140), not an image format.
+- t140c (×1): not an answer: A real-time text MIME type (ITU-T T.140), not an image format.
+- t38 (×1): not an answer: A fax-over-IP protocol, not an image file format.
+- tamp-error (×1): not an answer: A Trust Anchor Management Protocol message type, not an image format.
+- tamp-update (×1): not an answer: A Trust Anchor Management Protocol message type, not an image format.
+- taxii+json (×1): not an answer: A threat-intelligence exchange MIME type, not an image format.
+- td+json (×1): not an answer: A W3C Web of Things Thing Description MIME type, not an image format.
+- team&faf.one (×1): not an answer: Not a recognised image format.
+- tech&wi-fi.org (×1): not an answer: Not a recognised image format.
+- teep+cbor (×1): not an answer: A Trusted Execution Environment Provisioning MIME type, not an image format.
+- tei+xml (×1): not an answer: The Text Encoding Initiative XML text markup format, not an image format.
+- telephone-event (×1): not an answer: An RTP telephony event payload type, not an image format.
+- texinfo (×1): not an answer: The GNU documentation markup format, not an image format.
+- text (×1): not an answer: Plain text, not an image format.
+- text/calendar (×1): not an answer: An iCalendar MIME type, not an image format.
+- text/cql (×1): not an answer: A query language MIME type, not an image format.
+- text/css (×1): not an answer: A stylesheet MIME type, not an image format.
+- text/csv (×1): not an answer: A tabular data MIME type, not an image format.
+- text/csv-schema (×1): not an answer: A CSV schema MIME type, not an image format.
+- text/directory (×1): not an answer: A directory listing MIME type, not an image format.
+- text/dns (×1): not an answer: A DNS record MIME type, not an image format.
+- text/ecmascript (×1): not an answer: A text MIME type for JavaScript source, not an image format.
+- text/encaprtp (×1): not an answer: A text MIME type for RTP encapsulation, not an image format.
+- text/enriched (×1): not an answer: A text MIME type for rich-text markup, not an image format.
+- text/example (×1): not an answer: A placeholder text MIME type used in documentation, not an image format.
+- text/fhirpath (×1): not an answer: A text MIME type for FHIRPath expressions, not an image format.
+- text/flexfec (×1): not an answer: A text MIME type for FlexFEC forward error correction, not an image format.
+- text/fwdred (×1): not an answer: A text MIME type for forward-redundancy RTP payloads, not an image format.
+- text/gff3 (×1): not an answer: A text MIME type for the GFF3 genomic annotation format, not an image format.
+- text/hl7v2 (×1): not an answer: A text MIME type for HL7 v2 healthcare messages, not an image format.
+- text/html (×1): not an answer: A text MIME type for HTML documents, not an image format.
+- text/javascript (×1): not an answer: A text MIME type for JavaScript source, not an image format.
+- text/jcr-cnd (×1): not an answer: A text MIME type for JCR compact node definitions, not an image format.
+- text/markdown (×1): not an answer: A text MIME type for Markdown documents, not an image format.
+- text/mizar (×1): not an answer: A text MIME type for Mizar proof-language source, not an image format.
+- text/n3 (×1): not an answer: A text MIME type for Notation3 RDF syntax, not an image format.
+- text/org (×1): not an answer: A text MIME type for Emacs Org-mode documents, not an image format.
+- text/parameters (×1): not an answer: A text MIME type for parameter lists, not an image format.
+- text/parityfec (×1): not an answer: A text MIME type for parity forward error correction, not an image format.
+- text/plain (×1): not an answer: A text MIME type for plain text, not an image format.
+- text/prs.mtsv (×1): not an answer: A text MIME type for a vendor-specific tabular format, not an image format.
+- text/prs.rowih (×1): not an answer: A text MIME type for a vendor-specific format, not an image format.
+- text/prs.texi (×1): not an answer: A text MIME type for Texinfo-style documents, not an image format.
+- text/qml (×1): not an answer: A text MIME type for QML source, not an image format.
+- text/raptorfec (×1): not an answer: A text MIME type for RaptorFEC forward error correction, not an image format.
+- text/richtext (×1): not an answer: A text MIME type for simple rich text, not an image format.
+- text/rtf (×1): not an answer: RTF is a document format for formatted text, not an image format.
+- text/rtx (×1): not an answer: Obsolete MIME type for RichText, a text markup format, not an image format.
+- text/shaclc (×1): not an answer: SHACL Compact Syntax is an RDF validation language, not an image format.
+- text/shex (×1): not an answer: ShEx is an RDF shape-description language, not an image format.
+- text/spdx (×1): not an answer: SPDX is a software-package license and metadata format, not an image format.
+- text/strings (×1): not an answer: Not a recognised image format or registered type.
+- text/t140 (×1): not an answer: T.140 is a real-time text conversation protocol, not an image format.
+- text/troff (×1): not an answer: troff is a typesetting markup language, not an image format.
+- text/turtle (×1): not an answer: Turtle is an RDF serialization format, not an image format.
+- text/ulpfec (×1): not an answer: ULPFEC is a forward-error-correction RTP payload type, not an image format.
+- text/uri-list (×1): not an answer: A plain-text list of URIs, not an image format.
+- text/vcard (×1): not an answer: vCard is a contact-information format, not an image format.
+- text/vnd.a (×1): not an answer: Not a recognised image format or registered type.
+- text/vnd.abc (×1): not an answer: ABC is a text-based music notation format, not an image format.
+- text/vnd.bovnar (×1): not an answer: Not a recognised image format or registered type.
+- text/vnd.curl (×1): not an answer: Curl is a programming language for web content, not an image format.
+- text/vnd.fly (×1): not an answer: Fly is a text-based markup language for web content, not an image format.
+- text/vnd.geml (×1): not an answer: Not a recognised image format or registered type.
+- text/vnd.gml (×1): not an answer: GML is an XML markup language for geographic data, not an image format.
+- text/vnd.hans (×1): not an answer: Not a recognised image format or registered type.
+- text/vnd.hekaya (×1): not an answer: Not a recognised image format or registered type.
+- text/vnd.hgl (×1): not an answer: HP-GL is a plotter command language; this MIME name is not a recognised image format, so unsure.
+- text/vnd.sosi (×1): not an answer: SOSI is a Norwegian geographic data exchange format, not an image format.
+- text/vnd.tps (×1): not an answer: Not a recognised image format or registered type.
+- text/vnd.typst (×1): not an answer: Typst is a typesetting markup language, not an image format.
+- text/vnd.vcf (×1): not an answer: vCard is a contact-card format, not an image format.
+- text/vnd.vri (×1): not an answer: Not a recognised image format, and I am unsure what it refers to.
+- text/vnd.wap.si (×1): not an answer: WAP Service Indication is a WAP push message type, not an image format.
+- text/vnd.wap.sl (×1): not an answer: WAP Service Loading is a WAP push message type, not an image format.
+- text/vtt (×1): not an answer: WebVTT is a subtitle and caption format, not an image format.
+- text/wgsl (×1): not an answer: WGSL is the WebGPU shading language, not an image format.
+- text/xml (×1): not an answer: XML is a generic markup format, not an image format.
+- thomas&ipv.no (×1): not an answer: This is an email-style address, not an image format.
+- thomas&vinga.se (×1): not an answer: This is an email-style address, not an image format.
+- thraud+xml (×1): not an answer: Thraud is an XML-based MIME type for a non-image document format.
+- tiff-fx (×1): already added to the Inbox earlier in this run: TIFF-FX (RFC 3949) is a fax profile of TIFF, a real raster image format.
+- timestamp-query (×1): not an answer: This is a WebGPU timestamp query type, not an image format.
+- timestamp-reply (×1): not an answer: This is a timestamp protocol reply, not an image format.
+- tlsrpt+gzip (×1): not an answer: TLS reporting data compressed with gzip, not an image format.
+- tlsrpt+json (×1): not an answer: TLS reporting data in JSON, not an image format.
+- tm+json (×1): not an answer: This is a JSON-based MIME type for a non-image format.
+- tnauthlist (×1): not an answer: TN Authorization List is a telephony certificate format, not an image format.
+- toc+cbor (×1): not an answer: This is a CBOR-encoded table-of-contents type, not an image format.
+- toml (×1): not an answer: TOML is a configuration file format, not an image format.
+- tone (×1): not an answer: No image format by this name.
+- tor&lila.io (×1): not an answer: This is an email-style address, not an image format.
+- tracking-status (×1): not an answer: This is a tracking-status type, not an image format.
+- triad&df.lth.se (×1): not an answer: This is an email-style address, not an image format.
+- trig (×1): not an answer: TriG is an RDF serialisation format, not an image format.
+- troff (×1): not an answer: troff is a typesetting language, not an image format.
+- troys&visio.com (×1): not an answer: Garbled address-like string, not an image format.
+- trust-mark+jwt (×1): not an answer: Trust-mark JWT media type, not an image format.
+- tsb&itu.int (×1): not an answer: Garbled address-like string, not an image format.
+- tsc&nodejs.org (×1): not an answer: Garbled address-like string, not an image format.
+- ttf (×1): not an answer: TrueType is a font format, not an image format.
+- ttml+xml (×1): not an answer: Timed Text Markup Language is for subtitles, not images.
+- tupper&peda.com (×1): not an answer: Garbled address-like string, not an image format.
+- turtle (×1): not an answer: Turtle is an RDF serialization format, not an image format.
+- tve-trigger (×1): not an answer: TV-Anytime trigger media type, not an image format.
+- tzif (×1): not an answer: Time Zone Information Format is a timezone data file, not an image.
+- tzif-leap (×1): not an answer: Time zone leap-second data type, not an image format.
+- u3d (×1): not an answer: Universal 3D is a 3D model format, not a raster or vector image.
+- uccs+cbor (×1): not an answer: CBOR-encoded UCCS token format, not an image format.
+- ujcs+json (×1): not an answer: JSON-encoded UJCS token format, not an image format.
+- ulpfec (×1): not an answer: Uneven level protection forward error correction, not an image format.
+- unst&uefi.org (×1): not an answer: Garbled address-like string, not an image format.
+- uri-list (×1): not an answer: A list of URIs, not an image format.
+- usac (×1): not an answer: Unified speech and audio coding, not an image format.
+- user&unknown.nu (×1): not an answer: Garbled address-like string, not an image format.
+- v3c (×1): not an answer: Volumetric video coding, not an image format.
+- vc (×1): not an answer: Too ambiguous to be a named image format.
+- vc+cose (×1): not an answer: Verifiable credential COSE type, not an image format.
+- vc+jwt (×1): not an answer: Verifiable credential JWT type, not an image format.
+- vc+sd-jwt (×1): not an answer: Verifiable credential SD-JWT type, not an image format.
+- vc1 (×1): not an answer: VC-1 is a video codec, not an image format.
+- vc2 (×1): not an answer: VC-2 is a video codec standard, not a still image format.
+- vcard (×1): not an answer: vCard is a contact-card data format, not an image format.
+- vcard+json (×1): not an answer: This is a contact-data format (jCard), not an image format.
+- vcard+xml (×1): not an answer: This is a contact-data format (xCard), not an image format.
+- vec+xml (×1): not an answer: Not a recognised image format.
+- vec-package+zip (×1): not an answer: This is an archive-style package type, not an image format.
+- vemmi (×1): not an answer: VEMMI is a videotex messaging protocol, not an image format.
+- video (×1): not an answer: A generic media category, not a specific image format.
+- video/3gpp (×1): not an answer: A video container format, which is out of scope.
+- video/3gpp-tt (×1): not an answer: A timed-text subtitle type for video, not an image format.
+- video/3gpp2 (×1): not an answer: A video container format, which is out of scope.
+- video/encaprtp (×1): not an answer: An RTP encapsulation type for video streams, not an image format.
+- video/evc (×1): not an answer: An MPEG-5 EVC video codec type, not an image format.
+- video/example (×1): not an answer: A placeholder MIME example, not a real format.
+- video/flexfec (×1): not an answer: A forward-error-correction type for RTP video, not an image format.
+- video/jpeg2000 (×1): not an answer: This is the video MIME type for Motion JPEG 2000, not the still image format.
+- video/jxsv (×1): not an answer: An RTP video payload type for JPEG XS, not a still image format.
+- video/matroska (×1): not an answer: A video container format, which is out of scope.
+- video/mj2 (×1): not an answer: The Motion JPEG 2000 video type, which is a video format, not a still image.
+- video/mp4 (×1): not an answer: A video container format, which is out of scope.
+- video/mpeg (×1): not an answer: A video format type, not an image format.
+- video/nv (×1): not an answer: An obsolete network video codec type, not an image format.
+- video/ogg (×1): not an answer: A video container format, which is out of scope.
+- video/parityfec (×1): not an answer: A parity forward-error-correction type for RTP, not an image format.
+- video/pointer (×1): not an answer: A pointer-data stream type for video, not an image format.
+- video/prs.avid (×1): not an answer: Video MIME subtype, not an image file format.
+- video/quicktime (×1): not an answer: QuickTime is a video container, which the question excludes.
+- video/raptorfec (×1): not an answer: RaptorFEC is a forward-error-correction scheme, not an image format.
+- video/raw (×1): not an answer: Raw video MIME type, not an image file format.
+- video/rtx (×1): not an answer: RTP retransmission payload type, not an image file format.
+- video/scip (×1): not an answer: Video MIME subtype, not an image file format.
+- video/smpte291 (×1): not an answer: SMPTE 291 is ancillary data for video, not an image format.
+- video/ulpfec (×1): not an answer: ULPFEC is a forward-error-correction payload type, not an image format.
+- video/vc1 (×1): not an answer: VC-1 is a video codec, not an image file format.
+- video/vc2 (×1): not an answer: VC-2 is a video codec, not an image file format.
+- video/vnd.fvt (×1): not an answer: Video MIME subtype, not an image file format.
+- video/vnd.vivo (×1): not an answer: Video MIME subtype for Vivo video, not an image file format.
+- vk&logipipe.com (×1): not an answer: Not a recognised format; resembles a website fragment.
+- vnd.1ob (×1): not an answer: Not a recognised image file format.
+- vnd.3gpp.5gnas (×1): not an answer: 3GPP 5G NAS signalling MIME type, not an image format.
+- vnd.3gpp.5gsa2x (×1): not an answer: 3GPP 5G V2X MIME type, not an image format.
+- vnd.3gpp.5gsv2x (×1): not an answer: 3GPP 5G sidelink V2X MIME type, not an image format.
+- vnd.3gpp.gtpc (×1): not an answer: 3GPP GTP-C protocol MIME type, not an image format.
+- vnd.3gpp.iufp (×1): not an answer: 3GPP Iu user-plane MIME type, not an image format.
+- vnd.3gpp.lpp (×1): not an answer: 3GPP LTE positioning protocol MIME type, not an image format.
+- vnd.3gpp.ngap (×1): not an answer: 3GPP NG Application Protocol MIME type, not an image format.
+- vnd.3gpp.pfcp (×1): not an answer: 3GPP PFCP protocol MIME type, not an image format.
+- vnd.3gpp.s1ap (×1): not an answer: 3GPP S1 Application Protocol MIME type, not an image format.
+- vnd.3gpp.sms (×1): not an answer: 3GPP SMS MIME type, not an image file format.
+- vnd.3gpp.v2x (×1): not an answer: 3GPP V2X MIME type, not an image file format.
+- vnd.3gpp2.sms (×1): not an answer: A MIME type for SMS messaging, not an image format.
+- vnd.3gpp2.tcap (×1): not an answer: A MIME type for telephony capability signalling, not an image format.
+- vnd.a (×1): not an answer: An unnamed vendor MIME subtype with no known image format behind it.
+- vnd.abc (×1): not an answer: A MIME type for ABC music notation, not an image format.
+- vnd.acucobol (×1): not an answer: A MIME type for Acucobol program files, not an image format.
+- vnd.acucorp (×1): not an answer: A MIME type for Acucorp application files, not an image format.
+- vnd.adobe.fxp (×1): not an answer: A MIME type for Adobe Flex project files, not an image format.
+- vnd.aep+zip (×1): not an answer: A zipped After Effects project type, not an image format.
+- vnd.aether.imp (×1): not an answer: A MIME type for Aether imp data, not an image format.
+- vnd.afpc.modca (×1): not an answer: An IBM MO:DCA document-container type, not an image file format.
+- vnd.age (×1): not an answer: A MIME type for Age encryption, not an image format.
+- vnd.ah-barcode (×1): not an answer: A MIME type for barcode data, not an image file format.
+- vnd.ahead.space (×1): not an answer: A MIME type for Ahead Software's space data, not an image format.
+- vnd.aia (×1): not an answer: A MIME type for App Inventor packages, not an image format.
+- vnd.amiga.ami (×1): not an answer: An Amiga-related MIME type for AmigaVision data, not a standard image format.
+- vnd.android.ota (×1): not an answer: A MIME type for Android over-the-air updates, not an image format.
+- vnd.anki (×1): not an answer: A MIME type for Anki flashcard data, not an image format.
+- vnd.apexlang (×1): not an answer: A MIME type for Apex language source, not an image format.
+- vnd.api+json (×1): not an answer: A JSON:API document media type, not an image format.
+- vnd.apple.pages (×1): not an answer: Apple Pages is a word-processing document format, not an image format.
+- vnd.artsquare (×1): not an answer: A MIME type for Artsquare data, not a recognised image file format.
+- vnd.ascii-art (×1): not an answer: ASCII art is text-based, not an image file format.
+- vnd.audiograph (×1): not an answer: A MIME type for audio graph data, not an image format.
+- vnd.audiokoz (×1): not an answer: A MIME type for audio data, not an image format.
+- vnd.aumtrix.aum (×1): not an answer: A MIME type for Aumtrix data, not an image format.
+- vnd.autopackage (×1): not an answer: Autopackage is a Linux software package format, not an image format.
+- vnd.avalon+json (×1): not an answer: A JSON-based data type, not an image format.
+- vnd.avistar+xml (×1): not an answer: An XML-based communications format, not an image format.
+- vnd.bary (×1): not an answer: No recognisable image format by this name.
+- vnd.bbf.usp.msg (×1): not an answer: A Broadband Forum TR-369 messaging format, not an image format.
+- vnd.bmi (×1): not an answer: Not a recognised image format; unsure.
+- vnd.bovnar (×1): not an answer: No recognisable image format by this name.
+- vnd.bpf (×1): not an answer: Not an image format; BPF usually means Berkeley Packet Filter.
+- vnd.bpf3 (×1): not an answer: Not an image format; no recognisable image format by this name.
+- vnd.bzip3 (×1): not an answer: A compression format, not an image format.
+- vnd.cab-jscript (×1): not an answer: A Microsoft cabinet/JScript type, not an image format.
+- vnd.canon-cpdl (×1): not an answer: A Canon printer page description language, not an image format.
+- vnd.canon-lips (×1): not an answer: A Canon printer language, not an image format.
+- vnd.cel (×1): not an answer: Unsure whether this is a recognised image format, so not counted.
+- vnd.chess-pgn (×1): not an answer: A chess game notation format, not an image format.
+- vnd.ciedi (×1): not an answer: A colour-difference data type, not an image file format.
+- vnd.cinderella (×1): not an answer: The Cinderella dynamic geometry software's format, not an image format.
+- vnd.cisco.nse (×1): not an answer: Not an image format; unsure what it refers to.
+- vnd.claymore (×1): not an answer: Not a recognised image format.
+- vnd.cld (×1): not an answer: No recognisable image format by this name.
+- vnd.clip (×1): not an answer: Unsure whether this is a recognised image format, so not counted.
+- vnd.cloanto.rp9 (×1): not an answer: A Cloanto player-related format, not clearly an image format; unsure.
+- vnd.cns.anp1 (×1): not an answer: No recognisable image format by this name.
+- vnd.cns.inf1 (×1): not an answer: No recognisable image format by this name.
+- vnd.cns.inf2 (×1): not an answer: No recognisable image format by this name.
+- vnd.collada+xml (×1): not an answer: COLLADA is a 3D asset interchange format, not an image format.
+- vnd.commonspace (×1): not an answer: Not a recognised image file format.
+- vnd.cosmocaller (×1): not an answer: Not a recognised image file format.
+- vnd.ctc-posml (×1): not an answer: POSML is a point-of-sale markup format, not an image format.
+- vnd.ctct.ws+xml (×1): not an answer: A Constant Contact web service XML type, not an image format.
+- vnd.cups-pdf (×1): not an answer: A CUPS PDF print-job type; PDF is a document format, not an image format here.
+- vnd.cups-ppd (×1): not an answer: PPD is a printer description file, not an image format.
+- vnd.cups-raster (×1): **to the Inbox** as CUPS Raster (race): CUPS Raster is a named raster page-image format used for printer output.
+- vnd.cups-raw (×1): not an answer: Raw printer data, not an image format.
+- vnd.curl (×1): not an answer: The curl MIME type for Curl language code, not an image format.
+- vnd.cxtf (×1): not an answer: Not a recognised image file format.
+- vnd.cxzip (×1): not an answer: Not a recognised image file format.
+- vnd.cybank (×1): not an answer: Not a recognised image file format.
+- vnd.d3m-dataset (×1): not an answer: A machine-learning dataset type, not an image format.
+- vnd.d3m-problem (×1): not an answer: A machine-learning problem-description type, not an image format.
+- vnd.dai (×1): not an answer: Not a recognised image file format.
+- vnd.dart (×1): not an answer: The Dart programming language, not an image format.
+- vnd.datalog (×1): not an answer: Datalog is a logic programming language, not an image format.
+- vnd.dbf (×1): not an answer: dBase/DBF is a database table format, not an image format.
+- vnd.dcmp+xml (×1): not an answer: A DCMP XML type, not an image format.
+- vnd.dece.audio (×1): not an answer: An audio type from DECE, not an image format.
+- vnd.dece.data (×1): not an answer: A generic DECE data type, not an image format.
+- vnd.dece.hd (×1): not an answer: An HD video type from DECE, not an image format.
+- vnd.dece.mobile (×1): not an answer: A mobile video type from DECE, not an image format.
+- vnd.dece.mp4 (×1): not an answer: An MP4 video container type, which is out of scope.
+- vnd.dece.pd (×1): not an answer: This is a DECE (UltraViolet) media type for a PD container, not an image format.
+- vnd.dece.sd (×1): not an answer: This is a DECE (UltraViolet) media type for a SD container, not an image format.
+- vnd.dece.video (×1): not an answer: This is a DECE video media type, not an image format.
+- vnd.dece.zip (×1): not an answer: This is a DECE archive media type, not an image format.
+- vnd.deut+json (×1): not an answer: This is a JSON-based vendor media type for a non-image data format.
+- vnd.dgl (×1): not an answer: This is a vendor media type for a non-image data format.
+- vnd.djvu (×1): the model's name 'DjVu' is **in the Inbox only: still rejected in play**: DjVu is a raster image format for scanned documents, registered as image/vnd.djvu.
+- vnd.dlna.adts (×1): not an answer: This is an audio stream media type, not an image format.
+- vnd.dna (×1): not an answer: This is a vendor media type for DNA sequence data, not an image format.
+- vnd.dolby.mlp (×1): not an answer: This is a Dolby audio media type, not an image format.
+- vnd.dolby.mps (×1): not an answer: This is a Dolby audio media type, not an image format.
+- vnd.dolby.pl2 (×1): not an answer: This is a Dolby audio media type, not an image format.
+- vnd.dolby.pl2x (×1): not an answer: This is a Dolby audio media type, not an image format.
+- vnd.dolby.pl2z (×1): not an answer: This is a Dolby audio media type, not an image format.
+- vnd.dpgraph (×1): not an answer: This is a vendor media type for a non-image data format.
+- vnd.dra (×1): not an answer: This is an audio media type, not an image format.
+- vnd.drive+json (×1): not an answer: This is a JSON-based vendor media type for a non-image data format.
+- vnd.dtg.local (×1): not an answer: This is a vendor media type for a non-image data format.
+- vnd.dts (×1): not an answer: This is an audio media type, not an image format.
+- vnd.dts.hd (×1): not an answer: This is an audio media type, not an image format.
+- vnd.dts.uhd (×1): not an answer: This is an audio media type, not an image format.
+- vnd.dvb.ait (×1): not an answer: This is a DVB broadcast media type, not an image format.
+- vnd.dvb.dvbj (×1): not an answer: This is a DVB broadcast media type, not an image format.
+- vnd.dvb.file (×1): not an answer: This is a DVB broadcast media type, not an image format.
+- vnd.dvb.pfr (×1): not an answer: This is a DVB font media type, not an image format.
+- vnd.dvb.service (×1): not an answer: DVB service information for broadcast TV, not an image format.
+- vnd.dwf (×1): **to the Inbox** as DWF (race): Autodesk Design Web Format is a vector CAD and drawing format, though rarely thought of as an image format.
+- vnd.dwg (×1): the model's name 'DWG' is **in the Inbox only: still rejected in play**: AutoCAD drawing format built on vector geometry, though usually filed under CAD rather than images.
+- vnd.dxf (×1): the model's name 'DXF' is **in the Inbox only: still rejected in play**: AutoCAD DXF is a vector drawing exchange format, though usually filed under CAD rather than images.
+- vnd.dxr (×1): not an answer: Macromedia Director protected movie file, not an image format.
+- vnd.dynageo (×1): not an answer: DynaGeo dynamic geometry construction file, not an image format.
+- vnd.dzr (×1): not an answer: Not a recognised image format; unsure of any named instance.
+- vnd.ecip.rlp (×1): not an answer: Not an image format.
+- vnd.efi.img (×1): not an answer: EFI disk image, a disk container rather than an image format.
+- vnd.efi.iso (×1): not an answer: ISO disk image, an archive or disk container rather than an image format.
+- vnd.eln+zip (×1): not an answer: Electronic lab notebook archive, not an image format.
+- vnd.enliven (×1): not an answer: Enliven viewer content format, not a recognised image format.
+- vnd.epson.esf (×1): not an answer: Epson proprietary data format, not a recognised image format.
+- vnd.epson.msf (×1): not an answer: Epson proprietary data format, not a recognised image format.
+- vnd.epson.salt (×1): not an answer: Epson proprietary data format, not a recognised image format.
+- vnd.epson.ssf (×1): not an answer: Epson proprietary data format, not a recognised image format.
+- vnd.erofs (×1): not an answer: EROFS read-only filesystem, not an image format.
+- vnd.etsi.mheg5 (×1): not an answer: MHEG-5 interactive TV application format, not an image format.
+- vnd.eudora.data (×1): not an answer: Eudora email data, not an image format.
+- vnd.everad.plj (×1): not an answer: Not a recognised image format.
+- vnd.ezpix-album (×1): not an answer: EZPix photo album container, not an image format.
+- vnd.faf+yaml (×1): not an answer: Not an image format.
+- vnd.fafa+yaml (×1): not an answer: Not an image format.
+- vnd.fafm+yaml (×1): not an answer: Not an image format.
+- vnd.fdsn.mseed (×1): not an answer: miniSEED seismic waveform data, not an image format.
+- vnd.fdsn.seed (×1): not an answer: SEED is a seismic data format, not an image format.
+- vnd.ffsns (×1): not an answer: Not a recognised image format.
+- vnd.fgb (×1): not an answer: FlatGeobuf is a geodata vector format, not an image format.
+- vnd.ficlab.flt (×1): not an answer: Not a recognised image format.
+- vnd.filmit.zfc (×1): not an answer: Not a recognised image format.
+- vnd.fints (×1): not an answer: FinTS is a banking protocol, not an image format.
+- vnd.fly (×1): not an answer: Not a recognised image format.
+- vnd.fpx (×1): the model's name 'FlashPix' is already in the bank: FlashPix (FPX) is a real multi-resolution raster image format from the 1990s.
+- vnd.framemaker (×1): not an answer: FrameMaker is a document/publishing format, not an image format.
+- vnd.frogans.fnc (×1): not an answer: Frogans is a web-addressing technology, not an image format.
+- vnd.frogans.ltf (×1): not an answer: Frogans is a web-addressing technology, not an image format.
+- vnd.fst (×1): not an answer: Not a recognised image format.
+- vnd.fut-misnet (×1): not an answer: FutureMisnet is not an image format.
+- vnd.futoin+cbor (×1): not an answer: FutoIn is an RPC/interface specification, not an image format.
+- vnd.futoin+json (×1): not an answer: FutoIn is an RPC/interface specification, not an image format.
+- vnd.fuzzysheet (×1): not an answer: Not a recognised image format.
+- vnd.fvt (×1): not an answer: Not a recognised image format.
+- vnd.g3pix.g3fc (×1): not an answer: Not a recognised image format.
+- vnd.gdl (×1): not an answer: GDL is a geometric description language for CAD, not an image format.
+- vnd.geml (×1): not an answer: Not a recognised image format.
+- vnd.genozip (×1): not an answer: Genozip is a genomic data compression format, not an image format.
+- vnd.gentoo.gpkg (×1): not an answer: Gentoo binary package format, not an image format.
+- vnd.gentoo.xpak (×1): not an answer: Gentoo package metadata format, not an image format.
+- vnd.geocube+xml (×1): not an answer: Not a recognised image format.
+- vnd.geonext (×1): not an answer: GEONExT is geometry software, not an image format.
+- vnd.geoplan (×1): not an answer: A MIME subtype for a geometry application, not an image file format.
+- vnd.geospace (×1): not an answer: A MIME subtype for geospatial data, not an image file format.
+- vnd.gerber (×1): the model's name 'Gerber' is **in the Inbox only: still rejected in play**: Gerber (RS-274X) is a vector image format for describing PCB layers to photoplotters.
+- vnd.gist.mx (×1): not an answer: Not a recognised image file format.
+- vnd.gml (×1): not an answer: GML is an XML markup language for geographic data, not an image file format.
+- vnd.gmx (×1): not an answer: Not a recognised image file format.
+- vnd.gp3 (×1): not an answer: Not a recognised image file format.
+- vnd.grafeq (×1): not an answer: GrafEq is a graphing calculator application, not an image file format.
+- vnd.graphviz (×1): not an answer: Graphviz is a graph description language and toolset, not an image file format.
+- vnd.gridmp (×1): not an answer: Not a recognised image file format.
+- vnd.groove-help (×1): not an answer: Help-file format for Groove software, not an image file format.
+- vnd.gs-gdl (×1): not an answer: Not confidently a recognised image file format.
+- vnd.gtw (×1): not an answer: Not a recognised image file format.
+- vnd.hal+json (×1): not an answer: HAL is a hypermedia JSON format, not an image file format.
+- vnd.hal+xml (×1): not an answer: HAL is a hypermedia XML format, not an image file format.
+- vnd.hans (×1): not an answer: Not a recognised image file format.
+- vnd.hbci (×1): not an answer: HBCI is a banking protocol, not an image file format.
+- vnd.hc+json (×1): not an answer: Not a recognised image file format.
+- vnd.hdt (×1): not an answer: HDT is an RDF data format, not an image file format.
+- vnd.hekaya (×1): not an answer: Not a recognised image file format.
+- vnd.heroku+json (×1): not an answer: Heroku's API media type, not an image file format.
+- vnd.hgl (×1): the model's name 'HPGL' is **in the Inbox only: still rejected in play**: HPGL (HP Graphics Language) is a vector plotter file format, so it counts as a vector image format.
+- vnd.hns.audio (×1): not an answer: An audio format, not an image file format.
+- vnd.hns.video (×1): not an answer: A video format, not an image file format.
+- vnd.hp-hpid (×1): not an answer: Not confidently a recognised image file format.
+- vnd.hp-hps (×1): not an answer: Not an image format; it is a vendor MIME subtype for HP printing data.
+- vnd.hp-jlyt (×1): not an answer: Not an image format; it is a vendor MIME subtype for HP printing layout data.
+- vnd.hsl (×1): not an answer: Not an image format; it is an unrecognised vendor MIME subtype.
+- vnd.httphone (×1): not an answer: Not an image format; it is a vendor MIME subtype for a telephony-related type.
+- vnd.hyper+json (×1): not an answer: Not an image format; it is a JSON-based data type.
+- vnd.ibus+json (×1): not an answer: Not an image format; it is a JSON-based data type.
+- vnd.iccprofile (×1): not an answer: Not an image format; an ICC profile is colour metadata, not a standalone image format.
+- vnd.idop+zip (×1): not an answer: Not an image format; it is a zip-based archive type.
+- vnd.ieee.1905 (×1): not an answer: Not an image format; it is an IEEE 1905 networking type.
+- vnd.igloader (×1): not an answer: Not an image format; it is a vendor MIME subtype for an application installer.
+- vnd.in3d.3dml (×1): not an answer: Not an image format; 3DML is a 3D markup language.
+- vnd.in3d.spot (×1): not an answer: Not an image format; it is a 3D-related vendor type.
+- vnd.insors.igm (×1): not an answer: Not an image format; it is a vendor type for an engineering or CAD data file.
+- vnd.intergeo (×1): not an answer: Not an image format; it is a geometry data format for education.
+- vnd.intu.qbo (×1): not an answer: Not an image format; it is a Quicken financial data format.
+- vnd.intu.qfx (×1): not an answer: Not an image format; it is a Quicken financial data format.
+- vnd.ipld.car (×1): not an answer: Not an image format; CAR is an IPLD content archive container.
+- vnd.ipld.raw (×1): not an answer: Not an image format; it is an IPLD raw data type.
+- vnd.is-xpr (×1): not an answer: Not an image format; it is an unrecognised vendor MIME subtype.
+- vnd.isac.fcs (×1): not an answer: Not an image format; it is a vendor type for a non-image file.
+- vnd.jam (×1): not an answer: Not an image format; it is a vendor type for Jam music files.
+- vnd.jisp (×1): not an answer: Not an image format; it is an unrecognised vendor MIME subtype.
+- vnd.jupyter (×1): not an answer: Not an image format; it is the Jupyter notebook type.
+- vnd.kahootz (×1): not an answer: Not an image format; it is a vendor type for a collaboration tool's files.
+- vnd.kde.karbon (×1): **to the Inbox** as Karbon (race): Karbon is KDE's vector graphics application, and its native .karbon files are vector image documents.
+- vnd.kde.kchart (×1): not an answer: KDE chart document format, not an image format.
+- vnd.kde.kivio (×1): not an answer: KOffice flowchart document format, not an image format.
+- vnd.kde.kontour (×1): not an answer: KOffice vector drawing document format; not confidently an image file format.
+- vnd.kde.kspread (×1): not an answer: KOffice spreadsheet format, not an image format.
+- vnd.kde.kword (×1): not an answer: KOffice word processor format, not an image format.
+- vnd.kdl (×1): not an answer: KDL is a configuration document language, not an image format.
+- vnd.kenameaapp (×1): not an answer: Not a recognised image file format.
+- vnd.keyman.kmx (×1): not an answer: Keyman compiled keyboard format, not an image format.
+- vnd.klypix+zip (×1): not an answer: Not confidently a recognised image file format.
+- vnd.koan (×1): not an answer: Koan is a generative music format, not an image format.
+- vnd.las (×1): not an answer: LAS is a lidar point cloud format, not an image format.
+- vnd.las.las+xml (×1): not an answer: XML encoding of LAS lidar point cloud data, not an image format.
+- vnd.laszip (×1): not an answer: LASzip compressed lidar point cloud format, not an image format.
+- vnd.latex-z (×1): not an answer: Compressed LaTeX document format, not an image format.
+- vnd.leap+json (×1): not an answer: Not a recognised image file format.
+- vnd.longform (×1): not an answer: Not a recognised image file format.
+- vnd.loom (×1): not an answer: Not a recognised image file format.
+- vnd.lotus-1-2-3 (×1): not an answer: Lotus 1-2-3 spreadsheet format, not an image format.
+- vnd.lotus-notes (×1): not an answer: Lotus Notes mail/database format, not an image format.
+- vnd.maml (×1): not an answer: MAML is a markup language, not an image format.
+- vnd.mason+json (×1): not an answer: Mason is a hypermedia JSON format, not an image format.
+- vnd.mcap (×1): not an answer: MCAP is a robotics log container, not an image format.
+- vnd.mcd (×1): not an answer: Mathcad document format, not an image format.
+- vnd.mdl (×1): not an answer: MDL is a chemical/molecular structure format, not an image format.
+- vnd.mdl-mbsdf (×1): not an answer: MBSDF is a material scattering data format, not an image format.
+- vnd.medcalcdata (×1): not an answer: MedCalc data file MIME type for statistics data, not an image format.
+- vnd.mermaid (×1): not an answer: Mermaid diagram-definition text format, not an image format.
+- vnd.mfmp (×1): not an answer: Not a recognised image format.
+- vnd.micro+json (×1): not an answer: Generic JSON-based MIME subtype, not an image format.
+- vnd.miele+json (×1): not an answer: Appliance-data JSON MIME subtype, not an image format.
+- vnd.mif (×1): not an answer: Adobe FrameMaker document interchange format, not an image format.
+- vnd.mix (×1): not an answer: Not a recognised image format.
+- vnd.modl (×1): not an answer: Not a recognised image format.
+- vnd.mohnetic (×1): not an answer: Not a recognised image format.
+- vnd.moml+xml (×1): not an answer: Modeling Markup Language XML, not an image format.
+- vnd.mpegurl (×1): not an answer: M3U playlist MIME type, not an image format.
+- vnd.ms-artgalry (×1): not an answer: Microsoft Clip Art Gallery catalogue (.cil), not clearly a raster or vector image format, so unsure.
+- vnd.ms-asf (×1): not an answer: Advanced Systems Format is a video/media container, which is excluded.
+- vnd.ms-excel (×1): not an answer: Excel spreadsheet format, not an image format.
+- vnd.ms-htmlhelp (×1): not an answer: Compiled HTML help format, not an image format.
+- vnd.ms-ims (×1): not an answer: Not a recognised image format.
+- vnd.ms-lrm (×1): not an answer: Not a recognised image format.
+- vnd.ms-modi (×1): **to the Inbox** as Microsoft Office Document Imaging (MDI) (heisenbug): MDI is a TIFF-based multi-page image format used by Microsoft Office Document Imaging.
+- vnd.ms-project (×1): not an answer: Microsoft Project file format, not an image format.
+- vnd.ms-tnef (×1): not an answer: Transport Neutral Encapsulation Format for email attachments, not an image format.
+- vnd.ms-works (×1): not an answer: Microsoft Works document format, not an image format.
+- vnd.ms-wpl (×1): not an answer: Windows Media Player playlist format, not an image format.
+- vnd.mseq (×1): not an answer: MPEG sequence MIME type, not an image format.
+- vnd.msgpack (×1): not an answer: MessagePack serialisation format, not an image format.
+- vnd.msign (×1): not an answer: Not a recognised image format.
+- vnd.mts (×1): not an answer: MTS is an AVCHD video container, not an image format.
+- vnd.music-niff (×1): not an answer: NIFF is a music notation format, not an image format.
+- vnd.musician (×1): not an answer: Musician is a music-notation format, not an image format.
+- vnd.muvee.style (×1): not an answer: A video editing style file, not an image format.
+- vnd.mynfc (×1): not an answer: Not a recognised image format.
+- vnd.ncd.control (×1): not an answer: A control or data type, not an image format.
+- vnd.nervana (×1): not an answer: Not a recognised image format.
+- vnd.net-fpx (×1): the model's name 'FlashPix' is already in the bank: FlashPix (FPX), Kodak's multi-resolution image format, is registered as image/vnd.net-fpx.
+- vnd.netfpx (×1): the model's name 'FlashPix' is already in the bank: Alternate spelling of the FlashPix (FPX) image MIME type image/vnd.net-fpx.
+- vnd.nimn (×1): not an answer: Not a recognised image format.
+- vnd.nitf (×1): **to the Inbox** as NITF (race): National Imagery Transmission Format is a real raster imagery file format used by NGA.
+- vnd.nokia.mp4vr (×1): not an answer: MP4 video, not an image format.
+- vnd.nokia.ncd (×1): not an answer: Not a recognised image format.
+- vnd.nomos+json (×1): not an answer: A JSON-based data type, not an image format.
+- vnd.nortel.vbk (×1): not an answer: Not a recognised image format.
+- vnd.objectvideo (×1): not an answer: A video type, not an image format.
+- vnd.obn (×1): not an answer: Not a recognised image format.
+- vnd.ocf+cbor (×1): not an answer: A CBOR-based data type, not an image format.
+- vnd.octel.sbc (×1): not an answer: A voice audio type, not an image format.
+- vnd.olpc-sugar (×1): not an answer: An OLPC Sugar activity bundle type, not an image format.
+- vnd.oma.dcd (×1): not an answer: An OMA device-management type, not an image format.
+- vnd.oma.dcdc (×1): not an answer: An OMA device-management type, not an image format.
+- vnd.oma.dd2+xml (×1): not an answer: An OMA download descriptor, not an image format.
+- vnd.oma.pal+xml (×1): not an answer: An OMA presentation type, not an image format.
+- vnd.oma.push (×1): not an answer: An OMA push-messaging type, not an image format.
+- vnd.onepager (×1): not an answer: Not a known image format; the vnd. prefix marks a vendor MIME type, and none is registered for an image format here.
+- vnd.onepagertat (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.openeye.oeb (×1): not an answer: OpenEye OEB is a molecular-structure data format, not an image format.
+- vnd.opengex (×1): not an answer: OpenGEX is a 3D scene-graph interchange format, not an image format.
+- vnd.opennbs.nbs (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.osgi.bundle (×1): not an answer: OSGi bundles are Java software packages, not image formats.
+- vnd.osgi.dp (×1): not an answer: OSGi deployment packages are software packaging, not image formats.
+- vnd.palm (×1): not an answer: Palm's vendor MIME type covers Palm OS application and database data, not image formats.
+- vnd.panoply (×1): not an answer: Panoply is a data-visualisation tool, and this is not an image format.
+- vnd.paos.xml (×1): not an answer: PAOS is an XML messaging protocol, not an image format.
+- vnd.patentdive (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.pawaafile (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.pco.b16 (×1): not an answer: Uncertain; not a widely documented image format, so not claimed as a member.
+- vnd.pcos (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.pg.format (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.pg.osasli (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.phbk+xml (×1): not an answer: Phonebook (contact list) XML data, not an image format.
+- vnd.picsel (×1): not an answer: Picsel's MIME type covers document-viewer content, not image formats.
+- vnd.planar (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.pmi.widget (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.pmtiles (×1): not an answer: PMTiles is a map-tile archive container, and containers and archives are excluded.
+- vnd.pocketlearn (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.preminet (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.prismatic (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.prml+yaml (×1): not an answer: Not a known image format and not a recognised name.
+- vnd.psfs (×1): not an answer: PSFS is a file-system or data format, not an image format.
+- vnd.pvi.ptid1 (×1): not an answer: PTID1 is not a recognised image format.
+- vnd.pyon+json (×1): not an answer: PYON is a JSON-based data serialisation, not an image format.
+- vnd.pytha.pyox (×1): not an answer: Pytha PYOX is a proprietary document or CAD-related format, not an image format.
+- vnd.qcelp (×1): not an answer: QCELP is an audio codec, not an image format.
+- vnd.radiance (×1): the model's name 'Radiance HDR' is **in the Inbox only: still rejected in play**: Radiance RGBE (.hdr/.pic) is a raster high-dynamic-range image format.
+- vnd.rapid (×1): not an answer: No recognised image format matches this name.
+- vnd.rar (×1): not an answer: RAR is a generic archive format, which the prompt excludes.
+- vnd.realvnc.bed (×1): not an answer: RealVNC BED is a remote-access or bitmap-exchange type, not a standard image format.
+- vnd.rego (×1): not an answer: Rego is a policy language, not an image format.
+- vnd.relpipe (×1): not an answer: Relpipe is a data-stream format, not an image format.
+- vnd.rip (×1): **to the Inbox** as RIPscrip (heisenbug): RIPscrip (Remote Imaging Protocol) is a vector graphics language used for BBS graphics.
+- vnd.rs-274x (×1): **to the Inbox** as Gerber RS-274X (race): RS-274X is the Gerber vector format for PCB artwork.
+- vnd.s3sms (×1): not an answer: S3SMS is a messaging or multimedia type, not an image format.
+- vnd.sap.vds (×1): not an answer: SAP VDS is a business-data or document type, not an image format.
+- vnd.sar (×1): not an answer: SAR is not a recognised image format.
+- vnd.sbm.cid (×1): not an answer: SBM CID is not an image format.
+- vnd.sbm.mid2 (×1): not an answer: MID2 is a music format, not an image format.
+- vnd.scribus (×1): not an answer: Scribus is a desktop-publishing document format, not an image format.
+- vnd.sdf3d.s3d (×1): not an answer: S3D is a 3D or stereo data type, not an image format.
+- vnd.sealed.3df (×1): not an answer: Sealed 3DF is a 3D-related type, not an image format.
+- vnd.sealed.csf (×1): not an answer: Sealed CSF is not an image format.
+- vnd.sealed.doc (×1): not an answer: Sealed DOC is a document type, not an image format.
+- vnd.sealed.eml (×1): not an answer: Sealed EML is an email type, not an image format.
+- vnd.sealed.mht (×1): not an answer: Sealed MHT is a web-archive type, not an image format.
+- vnd.sealed.net (×1): not an answer: Sealed Media vendor type for a secure networking wrapper, not an image format.
+- vnd.sealed.png (×1): not an answer: Encrypted DRM wrapper around PNG rather than a standalone image format.
+- vnd.sealed.ppt (×1): not an answer: Sealed wrapper for a PowerPoint presentation, not an image format.
+- vnd.sealed.swf (×1): not an answer: Sealed wrapper for Flash content, not an image format.
+- vnd.sealed.tiff (×1): not an answer: Encrypted DRM wrapper around TIFF rather than a standalone image format.
+- vnd.sealed.xls (×1): not an answer: Sealed wrapper for an Excel spreadsheet, not an image format.
+- vnd.seemail (×1): not an answer: Vendor type for an email format, not an image format.
+- vnd.seis+json (×1): not an answer: JSON-based seismic data format, not an image format.
+- vnd.sema (×1): not an answer: Vendor type for a non-image data format.
+- vnd.semd (×1): not an answer: Vendor type for a non-image data format.
+- vnd.semf (×1): not an answer: Vendor type for a non-image data format.
+- vnd.shp (×1): not an answer: Shapefile is vector GIS geodata, not an image format.
+- vnd.shx (×1): not an answer: Shapefile index file, a geodata companion format, not an image format.
+- vnd.si.simp (×1): not an answer: Vendor type for a non-image data format.
+- vnd.siren+json (×1): not an answer: Siren hypermedia JSON format, not an image format.
+- vnd.sirtx.vmv0 (×1): not an answer: Vendor type for a non-image data format.
+- vnd.sld (×1): not an answer: SLD is a map styling XML format, not an image format.
+- vnd.smaf (×1): not an answer: SMAF is an audio format for mobile music, not an image format.
+- vnd.sosi (×1): not an answer: SOSI is a Norwegian vector geodata format, not an image format.
+- vnd.sqlite3 (×1): not an answer: SQLite is a database file format, not an image format.
+- vnd.sri (×1): not an answer: Vendor type for a non-image data format.
+- vnd.sss-cod (×1): not an answer: Vendor type for a non-image data format.
+- vnd.sss-dtf (×1): not an answer: Vendor type for a non-image data format.
+- vnd.sss-ntf (×1): not an answer: Vendor type for a non-image data format.
+- vnd.svd (×1): not an answer: Vendor type for a non-image data format; not a known image format.
+- vnd.svf (×1): not an answer: Vendor MIME subtype for Autodesk's 3D viewing format, not an image format.
+- vnd.sybyl.mol2 (×1): not an answer: Vendor MIME subtype for the Tripos Mol2 molecular structure format, not an image format.
+- vnd.sycle+xml (×1): not an answer: Vendor MIME subtype for a non-image XML document format.
+- vnd.syft+json (×1): not an answer: Vendor MIME subtype for a software bill-of-materials data format, not an image format.
+- vnd.syncml+xml (×1): not an answer: Vendor MIME subtype for the SyncML data synchronisation protocol, not an image format.
+- vnd.tencent.tap (×1): not an answer: Vendor MIME subtype not associated with an image format.
+- vnd.tml (×1): not an answer: Vendor MIME subtype not associated with an image format.
+- vnd.tps (×1): not an answer: Vendor MIME subtype not associated with an image format.
+- vnd.trid.tpt (×1): not an answer: Vendor MIME subtype for a file-identification definition, not an image format.
+- vnd.trueapp (×1): not an answer: Vendor MIME subtype not associated with an image format.
+- vnd.truedoc (×1): not an answer: Vendor MIME subtype for a document/font format, not an image format.
+- vnd.typst (×1): not an answer: Vendor MIME subtype for the Typst markup document format, not an image format.
+- vnd.ufdl (×1): not an answer: Vendor MIME subtype for the UFDL electronic forms format, not an image format.
+- vnd.uic.tlb-fcb (×1): not an answer: Vendor MIME subtype not associated with an image format.
+- vnd.uiq.theme (×1): not an answer: Vendor MIME subtype for a phone theme package, not an image format.
+- vnd.umajin (×1): not an answer: Vendor MIME subtype for the Umajin multimedia application format, not an image format.
+- vnd.unity (×1): not an answer: Vendor MIME subtype for the Unity web player package, not an image format.
+- vnd.uoml+xml (×1): not an answer: Vendor MIME subtype for a non-image XML markup format.
+- vnd.uri-map (×1): not an answer: Vendor MIME subtype for URI mapping data, not an image format.
+- vnd.usda (×1): not an answer: Vendor MIME subtype for Pixar's ASCII USD 3D scene format, not an image format.
+- vnd.usdz+zip (×1): not an answer: Vendor MIME subtype for the USDZ 3D/AR package format, not an image format.
+- vnd.uvvu.mp4 (×1): not an answer: Vendor MIME subtype for an MP4 video container, which the prompt excludes.
+- vnd.vcf (×1): not an answer: Vendor MIME subtype not associated with an image format.
+- vnd.vcx (×1): not an answer: Vendor MIME subtype not associated with an image format.
+- vnd.vd-study (×1): not an answer: Vendor MIME subtype for a non-image study data format.
+- vnd.vectorworks (×1): not an answer: Vectorworks is a CAD/design application whose native format is not an image file format.
+- vnd.vel+json (×1): not an answer: A JSON-based vendor MIME type for non-image data, not an image format.
+- vnd.vimina.vma (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.visio (×1): not an answer: Visio is a diagramming application's format, not a standard image file format.
+- vnd.visionary (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.vivo (×1): not an answer: Vivo is a video container format, which is out of scope.
+- vnd.vmx.cvsd (×1): not an answer: CVSD is a speech codec, not an image format.
+- vnd.vri (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.vsf (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.vtu (×1): not an answer: VTU is a mesh/unstructured-grid data format, not an image format.
+- vnd.vuq (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.wantverse (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.wap.si (×1): not an answer: WAP Service Indication is a messaging format, not an image format.
+- vnd.wap.sic (×1): not an answer: WAP Service Indication is a messaging format, not an image format.
+- vnd.wap.sl (×1): not an answer: WAP Service Loading is a messaging format, not an image format.
+- vnd.wap.slc (×1): not an answer: WAP Service Loading is a messaging format, not an image format.
+- vnd.wap.wbmp (×1): the model's name 'WBMP' is already in the bank: WBMP (Wireless Bitmap) is a monochrome raster image format for early mobile devices.
+- vnd.wap.wbxml (×1): not an answer: WBXML is a binary XML encoding, not an image format.
+- vnd.wap.wml (×1): not an answer: WML is a markup language for WAP pages, not an image format.
+- vnd.wap.wmlc (×1): not an answer: Compiled WML is a markup format, not an image format.
+- vnd.webturbo (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.wfa.dpp (×1): not an answer: A Wi-Fi Alliance vendor MIME type, not an image format.
+- vnd.wfa.p2p (×1): not an answer: A Wi-Fi Alliance vendor MIME type, not an image format.
+- vnd.wfa.wsc (×1): not an answer: A Wi-Fi Alliance vendor MIME type, not an image format.
+- vnd.wmap (×1): not an answer: A vendor MIME type for non-image data, not an image format.
+- vnd.wmc (×1): not an answer: Windows Media Center media format, not an image format.
+- vnd.wordlift (×1): not an answer: Not a real image format; it is a WordLift semantic-data type.
+- vnd.wordperfect (×1): not an answer: WordPerfect is a word-processing document format, not an image format.
+- vnd.wqd (×1): not an answer: Not an image format; unsure of its purpose, so not counted.
+- vnd.wt.stf (×1): not an answer: Worldtalk STF is a secure-transfer format, not an image format.
+- vnd.wv.csp+xml (×1): not an answer: WAP client provisioning XML, not an image format.
+- vnd.wv.ssp+xml (×1): not an answer: WAP server provisioning XML, not an image format.
+- vnd.xacml+json (×1): not an answer: XACML access-control policy format, not an image format.
+- vnd.xara (×1): **to the Inbox** as Xara (race): Xara (.xar) is a real vector graphics file format used by Xara design software.
+- vnd.xarin.cpj (×1): not an answer: Xarin CPJ is not an image format.
+- vnd.xcdn (×1): not an answer: Not a recognised image format.
+- vnd.xfdl (×1): not an answer: XFDL is an XML forms-description language, not an image format.
+- vnd.xiff (×1): not an answer: Unsure whether this is an image format, so not counted.
+- vnd.xmi+xml (×1): not an answer: XMI is a model-interchange XML format, not an image format.
+- vnd.xmpie.cpkg (×1): not an answer: XMPie print-automation package, not an image format.
+- vnd.xmpie.dpkg (×1): not an answer: XMPie print-automation package, not an image format.
+- vnd.xmpie.plan (×1): not an answer: XMPie print-automation plan, not an image format.
+- vnd.xmpie.ppkg (×1): not an answer: XMPie print-automation package, not an image format.
+- vnd.xmpie.xlim (×1): not an answer: XMPie print-automation format, not an image format.
+- vnd.yaoweme (×1): not an answer: Yaoweme is a video format, which the prompt excludes.
+- vnd.youtube.yt (×1): not an answer: YouTube-specific type, not an image format.
+- vnd.zbrush.pcx (×1): **to the Inbox** as ZBrush PCX (heisenbug): ZBrush PCX is a PCX-based image format used by the ZBrush sculpting software.
+- vnd.zoo.kcl (×1): not an answer: Not an image format.
+- vnd.zul (×1): not an answer: Not an image format.
+- voc&c3voc.de (×1): not an answer: A CCC video-team website, not an image format.
+- voice-message (×1): not an answer: A generic term for recorded speech, not an image file format.
+- voicexml+xml (×1): not an answer: A MIME type for VoiceXML, a voice-dialogue markup language, not an image format.
+- vondrous&602.cz (×1): not an answer: Not a recognised file format; it looks like an email-style address.
+- vorbis (×1): not an answer: Ogg Vorbis is an audio codec, not an image format.
+- vorbis-config (×1): not an answer: Not a named image format; it is a Vorbis-related configuration term.
+- vp (×1): not an answer: VP8 and VP9 are video codecs, and video containers are excluded.
+- vp+cose (×1): not an answer: A MIME-style identifier for verifiable presentations, not an image format.
+- vp+jwt (×1): not an answer: A MIME-style identifier for JWT verifiable presentations, not an image format.
+- vp+sd-jwt (×1): not an answer: A MIME-style identifier for SD-JWT verifiable presentations, not an image format.
+- vq-rtcpxr (×1): not an answer: An RTCP XR voice-quality reporting format, not an image format.
+- vrml (×1): not an answer: VRML is a 3D scene description language, not an image format.
+- vtt (×1): not an answer: WebVTT is a subtitle text format, not an image format.
+- wask&omg.org (×1): not an answer: Not a recognised file format; it looks like an email-style address.
+- wasm (×1): not an answer: WebAssembly is a binary code format, not an image format.
+- watcherinfo+xml (×1): not an answer: A MIME type for presence watcher information, not an image format.
+- wgsl (×1): not an answer: WebGPU Shading Language is a shader language, not an image format.
+- whoispp-query (×1): not an answer: A Whois++ protocol query format, not an image format.
+- widget (×1): not an answer: A generic UI or app term, not an image format.
+- wita (×1): not an answer: Not a recognised image file format.
+- woff (×1): not an answer: Web Open Font Format is a font format, not an image format.
+- woff2 (×1): not an answer: WOFF2 is a web font format, not an image format.
+- wohler&newt.com (×1): not an answer: Not a recognised file format; it looks like an email-style address.
+- wordperfect5.1 (×1): not an answer: WordPerfect is a word-processing document format, not an image format.
+- wsdl+xml (×1): not an answer: A MIME type for WSDL web service descriptions, not an image format.
+- wspolicy+xml (×1): not an answer: A MIME type for WS-Policy documents, not an image format.
+- x-emf (×1): the model's name 'EMF' is already in the bank: Enhanced Metafile is a Windows vector/metafile image format.
+- x-mixed-replace (×1): not an answer: It is a multipart HTTP content type used for streamed motion JPEG, not an image file format.
+- x-pki-message (×1): not an answer: It is a PKI/certificate message MIME type, not an image format.
+- x-wmf (×1): the model's name 'WMF' is already in the bank: Windows Metafile is a vector/metafile image format.
+- x-x509-ca-cert (×1): not an answer: It is a certificate MIME type, not an image format.
+- x3d+fastinfoset (×1): not an answer: X3D is a 3D scene format, not an image format.
+- x3d+xml (×1): not an answer: X3D XML is a 3D scene format, not an image format.
+- x3d-vrml (×1): not an answer: X3D with VRML encoding is a 3D scene format, not an image format.
+- x400-bp (×1): not an answer: It is an X.400 messaging body part type, not an image format.
+- xVRML (×1): not an answer: VRML is a 3D scene format, not an image format.
+- xacml+xml (×1): not an answer: XACML is an access-control policy format, not an image format.
+- xcap-att+xml (×1): not an answer: It is an XCAP telephony/SIP document type, not an image format.
+- xcap-caps+xml (×1): not an answer: It is an XCAP capabilities document type, not an image format.
+- xcap-diff+xml (×1): not an answer: It is an XCAP document-diff type, not an image format.
+- xcap-el+xml (×1): not an answer: It is an XCAP element-list document type, not an image format.
+- xcap-error+xml (×1): not an answer: It is an XCAP error document type, not an image format.
+- xcap-ns+xml (×1): not an answer: It is an XCAP namespace document type, not an image format.
+- xenc+xml (×1): not an answer: XML Encryption is a security markup format, not an image format.
+- xfdf (×1): not an answer: XFDF is a PDF form-data format, not an image format.
+- xhtml+xml (×1): not an answer: XHTML is a markup document format, not an image format.
+- xliff+xml (×1): not an answer: XLIFF is a localization exchange format, not an image format.
+- xml (×1): not an answer: XML is a generic markup format, not an image format.
+- xml-dtd (×1): not an answer: A DTD is an XML schema definition, not an image format.
+- xml-patch+xml (×1): not an answer: It is an XML patch document type, not an image format.
+- xmpp+xml (×1): not an answer: XMPP is a messaging protocol format, not an image format.
+- xop+xml (×1): not an answer: XOP+XML is an XML-based packaging media type for binary data in SOAP messages, not an image format.
+- xslt+xml (×1): not an answer: XSLT+XML is the media type for XSL transformation stylesheets, not an image format.
+- xv+xml (×1): not an answer: No image file format by this name is known; it is not a recognised image format.
+- yaml (×1): not an answer: YAML is a data serialization language, not an image format.
+- yang (×1): not an answer: YANG is a data modeling language for network configuration, not an image format.
+- yang-data+cbor (×1): not an answer: This is a YANG data media type for CBOR-encoded network configuration data, not an image format.
+- yang-data+json (×1): not an answer: This is a YANG data media type for JSON-encoded network configuration data, not an image format.
+- yang-data+xml (×1): not an answer: This is a YANG data media type for XML-encoded network configuration data, not an image format.
+- yang-patch+json (×1): not an answer: This is a YANG patch media type for JSON, used for network configuration changes, not an image format.
+- yang-patch+xml (×1): not an answer: This is a YANG patch media type for XML, used for network configuration changes, not an image format.
+- yang-sid+json (×1): not an answer: This is a YANG schema identifier media type for JSON, not an image format.
+- yin+xml (×1): not an answer: YIN is an XML representation of YANG data models, not an image format.
+- z&2y.nz (×1): not an answer: This is not a recognised file format or any known named thing.
+- zip (×1): not an answer: ZIP is a generic archive container, which the prompt excludes.
+- zlib (×1): not an answer: zlib is a compression library and data format, not an image format.
+- zstd (×1): not an answer: Zstandard is a general-purpose compression format, not an image format.

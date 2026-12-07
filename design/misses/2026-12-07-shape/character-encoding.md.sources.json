@@ -1,0 +1,4796 @@
+{
+ "character-encoding": {
+  "7-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7-bit"
+   }
+  ],
+  "8-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "8-bit"
+   }
+  ],
+  "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A B C D E F G H I J K L M N O P Q R S T U V W X Y Z"
+   }
+  ],
+  "ANSI": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ANSI"
+   }
+  ],
+  "ARPA Registry": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARPA Registry"
+   }
+  ],
+  "ASCII byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII byte"
+   }
+  ],
+  "ASCII case-insensitive": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII case-insensitive"
+   }
+  ],
+  "ASCII code point": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII code point"
+   }
+  ],
+  "ASCII lowercased": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII lowercased"
+   }
+  ],
+  "ASCII whitespace": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII whitespace"
+   }
+  ],
+  "ASCII-lowercasing": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASCII-lowercasing"
+   }
+  ],
+  "About Us": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Us"
+   }
+  ],
+  "Abuse Information": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Abuse Information"
+   }
+  ],
+  "Adobe PS": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Adobe PS"
+   }
+  ],
+  "Aivosto": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Aivosto"
+   }
+  ],
+  "Aivosto Oy": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Aivosto Oy"
+   }
+  ],
+  "Alexander Uskov": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alexander Uskov"
+   }
+  ],
+  "Alexei Veremeev": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alexei Veremeev"
+   }
+  ],
+  "Alexey.Veremeev&oracle.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alexey.Veremeev&oracle.com"
+   }
+  ],
+  "AllowSharedBufferSource": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AllowSharedBufferSource"
+   }
+  ],
+  "Anne van Kesteren": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Anne van Kesteren"
+   }
+  ],
+  "Appendix H Code Pages": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Appendix H Code Pages"
+   }
+  ],
+  "Apple": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apple"
+   }
+  ],
+  "Articles": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Articles"
+   }
+  ],
+  "Availability": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Availability"
+   }
+  ],
+  "BOM": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM"
+   }
+  ],
+  "BOM seen": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM seen"
+   }
+  ],
+  "BOM sniff": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM sniff"
+   }
+  ],
+  "BOM sniffing": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM sniffing"
+   }
+  ],
+  "BOM_BE": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM_BE"
+   }
+  ],
+  "BOM_LE": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM_LE"
+   }
+  ],
+  "BOM_UTF16": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM_UTF16"
+   }
+  ],
+  "BOM_UTF16_BE": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM_UTF16_BE"
+   }
+  ],
+  "BOM_UTF16_LE": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BOM_UTF16_LE"
+   }
+  ],
+  "BSD 3-Clause License": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BSD 3-Clause License"
+   }
+  ],
+  "Big5 decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Big5 decoder"
+   }
+  ],
+  "Big5 encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Big5 encoder"
+   }
+  ],
+  "Big5 leading": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Big5 leading"
+   }
+  ],
+  "Binary Data Services": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Binary Data Services"
+   }
+  ],
+  "Binary Data Services »": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Binary Data Services »"
+   }
+  ],
+  "Binary Transforms": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Binary Transforms"
+   }
+  ],
+  "Borgendale": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Borgendale"
+   }
+  ],
+  "Browser UI": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Browser UI"
+   }
+  ],
+  "CCITT": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CCITT"
+   }
+  ],
+  "Category:Encodings": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Category:Encodings"
+   }
+  ],
+  "Character sets": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Character sets"
+   }
+  ],
+  "Chat on Matrix": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chat on Matrix"
+   }
+  ],
+  "Chris Wendt": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chris Wendt"
+   }
+  ],
+  "Code Pages": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Pages"
+   }
+  ],
+  "Code page identifiers": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code page identifiers"
+   }
+  ],
+  "Codec": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codec"
+   }
+  ],
+  "Codec Base Classes": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codec Base Classes"
+   }
+  ],
+  "Codec Interface": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codec Interface"
+   }
+  ],
+  "CodecInfo": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CodecInfo"
+   }
+  ],
+  "Coded character set identifiers": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coded character set identifiers"
+   }
+  ],
+  "Copyright": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copyright"
+   }
+  ],
+  "Creative Commons Attribution 4.0 International License": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Creative Commons Attribution 4.0 International License"
+   }
+  ],
+  "DEC": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEC"
+   }
+  ],
+  "Data Types": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Types"
+   }
+  ],
+  "Domain Names": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Domain Names"
+   }
+  ],
+  "ECMA": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ECMA"
+   }
+  ],
+  "ECMAScript Language Specification": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ECMAScript Language Specification"
+   }
+  ],
+  "EUC-JP decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUC-JP decoder"
+   }
+  ],
+  "EUC-JP encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUC-JP encoder"
+   }
+  ],
+  "EUC-JP jis0212": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUC-JP jis0212"
+   }
+  ],
+  "EUC-JP leading": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUC-JP leading"
+   }
+  ],
+  "EUC-KR decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUC-KR decoder"
+   }
+  ],
+  "EUC-KR encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUC-KR encoder"
+   }
+  ],
+  "EUC-KR leading": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUC-KR leading"
+   }
+  ],
+  "Encodings and Unicode": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Encodings and Unicode"
+   }
+  ],
+  "Error Handlers": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Error Handlers"
+   }
+  ],
+  "Expert Review": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Expert Review"
+   }
+  ],
+  "Extensible Markup Language": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extensible Markup Language"
+   }
+  ],
+  "Florian Weimer": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Florian Weimer"
+   }
+  ],
+  "Font X": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Font X"
+   }
+  ],
+  "For each": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "For each"
+   }
+  ],
+  "Found a bug": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Found a bug"
+   }
+  ],
+  "GBK decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GBK decoder"
+   }
+  ],
+  "GBK encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GBK encoder"
+   }
+  ],
+  "GOST": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GOST"
+   }
+  ],
+  "GenericTransformStream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GenericTransformStream"
+   }
+  ],
+  "GitHub whatwg/encoding": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub whatwg/encoding"
+   }
+  ],
+  "GitHub whatwg/encoding/commits": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub whatwg/encoding/commits"
+   }
+  ],
+  "HP": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HP"
+   }
+  ],
+  "HTML Standard": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HTML Standard"
+   }
+  ],
+  "Hank Nussbacher": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hank Nussbacher"
+   }
+  ],
+  "History and License": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "History and License"
+   }
+  ],
+  "Hybrix": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hybrix"
+   }
+  ],
+  "I/O queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I/O queue"
+   }
+  ],
+  "I/O queues": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I/O queues"
+   }
+  ],
+  "IANA Character Sets registry": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IANA Character Sets registry"
+   }
+  ],
+  "IANA-CHARSET-MIB": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IANA-CHARSET-MIB"
+   }
+  ],
+  "IBM": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IBM"
+   }
+  ],
+  "IBM i Globalization": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IBM i Globalization"
+   }
+  ],
+  "IDL Index": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IDL Index"
+   }
+  ],
+  "IDN Repository": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IDN Repository"
+   }
+  ],
+  "INT Registry": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INT Registry"
+   }
+  ],
+  "ISO registry": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO registry"
+   }
+  ],
+  "ISO-2022-JP decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder"
+   }
+  ],
+  "ISO-2022-JP decoder ASCII": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder ASCII"
+   }
+  ],
+  "ISO-2022-JP decoder Roman": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder Roman"
+   }
+  ],
+  "ISO-2022-JP decoder escape": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder escape"
+   }
+  ],
+  "ISO-2022-JP decoder escape start": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder escape start"
+   }
+  ],
+  "ISO-2022-JP decoder katakana": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder katakana"
+   }
+  ],
+  "ISO-2022-JP decoder leading byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder leading byte"
+   }
+  ],
+  "ISO-2022-JP decoder output state": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder output state"
+   }
+  ],
+  "ISO-2022-JP decoder state": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder state"
+   }
+  ],
+  "ISO-2022-JP decoder trailing byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP decoder trailing byte"
+   }
+  ],
+  "ISO-2022-JP encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP encoder"
+   }
+  ],
+  "ISO-2022-JP encoder ASCII": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP encoder ASCII"
+   }
+  ],
+  "ISO-2022-JP encoder Roman": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP encoder Roman"
+   }
+  ],
+  "ISO-2022-JP encoder jis0208": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP encoder jis0208"
+   }
+  ],
+  "ISO-2022-JP encoder state": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP encoder state"
+   }
+  ],
+  "ISO-2022-JP leading": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP leading"
+   }
+  ],
+  "ISO-2022-JP output": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO-2022-JP output"
+   }
+  ],
+  "Implementation considerations": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implementation considerations"
+   }
+  ],
+  "Improve this page": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Improve this page"
+   }
+  ],
+  "Incremental Encoding and Decoding": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Incremental Encoding and Decoding"
+   }
+  ],
+  "Incremental Encoding and Decoding IncrementalEncoder Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Incremental Encoding and Decoding IncrementalEncoder Objects"
+   }
+  ],
+  "IncrementalDecoder": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IncrementalDecoder"
+   }
+  ],
+  "IncrementalDecoder Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IncrementalDecoder Objects"
+   }
+  ],
+  "IncrementalEncoder": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IncrementalEncoder"
+   }
+  ],
+  "IncrementalEncoder Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IncrementalEncoder Objects"
+   }
+  ],
+  "Index gb18030": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index gb18030"
+   }
+  ],
+  "Index gb18030 ranges": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index gb18030 ranges"
+   }
+  ],
+  "Index single-byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Index single-byte"
+   }
+  ],
+  "IndexError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IndexError"
+   }
+  ],
+  "Infra Standard": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Infra Standard"
+   }
+  ],
+  "Intellectual property rights": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intellectual property rights"
+   }
+  ],
+  "Internet Assigned Numbers Authority": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Internet Assigned Numbers Authority"
+   }
+  ],
+  "Jun Murai": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Jun Murai"
+   }
+  ],
+  "Katya Lazhintseva": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Katya Lazhintseva"
+   }
+  ],
+  "Keld Simonsen": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Keld Simonsen"
+   }
+  ],
+  "Keld.Simonsen&rap.dk": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Keld.Simonsen&rap.dk"
+   }
+  ],
+  "Kreative": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kreative"
+   }
+  ],
+  "Kuppuswamy Kalyanasundaram": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kuppuswamy Kalyanasundaram"
+   }
+  ],
+  "Legacy miscellaneous encodings": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legacy miscellaneous encodings"
+   }
+  ],
+  "Legacy multi-byte Chinese": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legacy multi-byte Chinese"
+   }
+  ],
+  "Legacy multi-byte Japanese encodings": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legacy multi-byte Japanese encodings"
+   }
+  ],
+  "Legacy multi-byte Korean encodings": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legacy multi-byte Korean encodings"
+   }
+  ],
+  "Legacy single-byte encodings": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legacy single-byte encodings"
+   }
+  ],
+  "Lib/codecs.py": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lib/codecs.py"
+   }
+  ],
+  "Licensing Terms": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing Terms"
+   }
+  ],
+  "Lietuvybė": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lietuvybė"
+   }
+  ],
+  "Likit": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Likit"
+   }
+  ],
+  "Living Standard Review Draft": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Living Standard Review Draft"
+   }
+  ],
+  "LookupError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LookupError"
+   }
+  ],
+  "Mac OS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mac OS"
+   }
+  ],
+  "Mailing list interface": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mailing list interface"
+   }
+  ],
+  "Maltese/Esperanto": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maltese/Esperanto"
+   }
+  ],
+  "Mark Davis": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mark Davis"
+   }
+  ],
+  "Markus Scherer": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Markus Scherer"
+   }
+  ],
+  "Martin Dürst": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Martin Dürst"
+   }
+  ],
+  "Masataka Ohta": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Masataka Ohta"
+   }
+  ],
+  "Nicky Yick": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nicky Yick"
+   }
+  ],
+  "Non-Normative References": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Non-Normative References"
+   }
+  ],
+  "Normative References": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Normative References"
+   }
+  ],
+  "Number Registries": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Number Registries"
+   }
+  ],
+  "Number Resources": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Number Resources"
+   }
+  ],
+  "PCL 5 Comparison Guide": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PCL 5 Comparison Guide"
+   }
+  ],
+  "PDF": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PDF"
+   }
+  ],
+  "PEP 383": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PEP 383"
+   }
+  ],
+  "PEP 393": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PEP 393"
+   }
+  ],
+  "Plain text version": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Plain text version"
+   }
+  ],
+  "Please donate": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Please donate"
+   }
+  ],
+  "Preferred MIME Name": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Preferred MIME Name"
+   }
+  ],
+  "Process a queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Process a queue"
+   }
+  ],
+  "Protocol Registries": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Protocol Registries"
+   }
+  ],
+  "Public Technical Identifiers": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Public Technical Identifiers"
+   }
+  ],
+  "Python": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python"
+   }
+  ],
+  "Python Specific Encodings": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python Specific Encodings"
+   }
+  ],
+  "Python Specific Encodings Text Encodings": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python Specific Encodings Text Encodings"
+   }
+  ],
+  "Python »": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python »"
+   }
+  ],
+  "RFC 1489": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1489"
+   }
+  ],
+  "RFC 2319": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2319"
+   }
+  ],
+  "RFC 3490": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3490"
+   }
+  ],
+  "RFC 3491": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3491"
+   }
+  ],
+  "RFC 3492": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3492"
+   }
+  ],
+  "RFC 5891": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5891"
+   }
+  ],
+  "RFC 5895": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5895"
+   }
+  ],
+  "RIR Allocation Data": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RIR Allocation Data"
+   }
+  ],
+  "Range": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Range"
+   }
+  ],
+  "RedTitan": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RedTitan"
+   }
+  ],
+  "Report a bug": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Report a bug"
+   }
+  ],
+  "Reuel Robrigado": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reuel Robrigado"
+   }
+  ],
+  "Rick Pond": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rick Pond"
+   }
+  ],
+  "Root Zone Registry": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Root Zone Registry"
+   }
+  ],
+  "Sairan M. Kikkarin": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sairan M. Kikkarin"
+   }
+  ],
+  "Samuel Thibault": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Samuel Thibault"
+   }
+  ],
+  "Sanders": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sanders"
+   }
+  ],
+  "Section 5.1.3 of RFC 3501": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Section 5.1.3 of RFC 3501"
+   }
+  ],
+  "Set up": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Set up"
+   }
+  ],
+  "Set up a text decoder stream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Set up a text decoder stream"
+   }
+  ],
+  "Shawn Steele": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shawn Steele"
+   }
+  ],
+  "Shawn.Steele&microsoft.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shawn.Steele&microsoft.com"
+   }
+  ],
+  "Shift_JIS decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shift_JIS decoder"
+   }
+  ],
+  "Shift_JIS encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shift_JIS encoder"
+   }
+  ],
+  "Shift_JIS leading": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shift_JIS leading"
+   }
+  ],
+  "Shift_JIS visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shift_JIS visualization"
+   }
+  ],
+  "Show source": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show source"
+   }
+  ],
+  "Single-byte encodings": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single-byte encodings"
+   }
+  ],
+  "Site map": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Site map"
+   }
+  ],
+  "Snapshot as of this commit": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snapshot as of this commit"
+   }
+  ],
+  "Sphinx": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx"
+   }
+  ],
+  "Standalone Codec Functions": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standalone Codec Functions"
+   }
+  ],
+  "Standard Encodings": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Encodings"
+   }
+  ],
+  "Stateless Encoding and Decoding": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stateless Encoding and Decoding"
+   }
+  ],
+  "Stream Encoding and Decoding": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stream Encoding and Decoding"
+   }
+  ],
+  "Stream Encoding and Decoding StreamWriter Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stream Encoding and Decoding StreamWriter Objects"
+   }
+  ],
+  "StreamReader": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamReader"
+   }
+  ],
+  "StreamReader Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamReader Objects"
+   }
+  ],
+  "StreamReaderWriter": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamReaderWriter"
+   }
+  ],
+  "StreamReaderWriter Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamReaderWriter Objects"
+   }
+  ],
+  "StreamRecoder": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamRecoder"
+   }
+  ],
+  "StreamRecoder Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamRecoder Objects"
+   }
+  ],
+  "StreamWriter": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamWriter"
+   }
+  ],
+  "StreamWriter Objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StreamWriter Objects"
+   }
+  ],
+  "Streams Standard": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Streams Standard"
+   }
+  ],
+  "Table of Contents": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table of Contents"
+   }
+  ],
+  "Tachyon": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tachyon"
+   }
+  ],
+  "Tamer Mahdi": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tamer Mahdi"
+   }
+  ],
+  "Terms defined by reference": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms defined by reference"
+   }
+  ],
+  "Terms defined by this specification": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms defined by this specification"
+   }
+  ],
+  "Terms of Service": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms of Service"
+   }
+  ],
+  "Text Encodings": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Text Encodings"
+   }
+  ],
+  "Text Transforms": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Text Transforms"
+   }
+  ],
+  "TextDecodeOptions": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TextDecodeOptions"
+   }
+  ],
+  "TextDecoderCommon": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TextDecoderCommon"
+   }
+  ],
+  "TextDecoderOptions": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TextDecoderOptions"
+   }
+  ],
+  "TextDecoderStream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TextDecoderStream"
+   }
+  ],
+  "TextEncoderCommon": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TextEncoderCommon"
+   }
+  ],
+  "TextEncoderEncodeIntoResult": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TextEncoderEncodeIntoResult"
+   }
+  ],
+  "TextEncoderStream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TextEncoderStream"
+   }
+  ],
+  "The Encoding": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Encoding"
+   }
+  ],
+  "The Organization": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Organization"
+   }
+  ],
+  "The Python standard library": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Python standard library"
+   }
+  ],
+  "The Python standard library »": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Python standard library »"
+   }
+  ],
+  "The Unicode Standard": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Unicode Standard"
+   }
+  ],
+  "Theme Auto Light Dark |": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Theme Auto Light Dark |"
+   }
+  ],
+  "Time Zone Database": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Time Zone Database"
+   }
+  ],
+  "Toby Phipps": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Toby Phipps"
+   }
+  ],
+  "Trin Tantsetthi": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trin Tantsetthi"
+   }
+  ],
+  "TypeError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TypeError"
+   }
+  ],
+  "U-00000000 … U-0000007F": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "U-00000000 … U-0000007F"
+   }
+  ],
+  "U-00000080 … U-000007FF": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "U-00000080 … U-000007FF"
+   }
+  ],
+  "U-00000800 … U-0000FFFF": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "U-00000800 … U-0000FFFF"
+   }
+  ],
+  "U-00010000 … U-0010FFFF": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "U-00010000 … U-0010FFFF"
+   }
+  ],
+  "URL Standard": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "URL Standard"
+   }
+  ],
+  "UTF-16 leading byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-16 leading byte"
+   }
+  ],
+  "UTF-16 leading surrogate": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-16 leading surrogate"
+   }
+  ],
+  "UTF-16BE decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-16BE decoder"
+   }
+  ],
+  "UTF-16LE decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-16LE decoder"
+   }
+  ],
+  "UTF-8 bytes needed": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 bytes needed"
+   }
+  ],
+  "UTF-8 bytes seen": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 bytes seen"
+   }
+  ],
+  "UTF-8 code point": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 code point"
+   }
+  ],
+  "UTF-8 decode": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 decode"
+   }
+  ],
+  "UTF-8 decode without BOM": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 decode without BOM"
+   }
+  ],
+  "UTF-8 decode without BOM or fail": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 decode without BOM or fail"
+   }
+  ],
+  "UTF-8 decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 decoder"
+   }
+  ],
+  "UTF-8 encode": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 encode"
+   }
+  ],
+  "UTF-8 encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 encoder"
+   }
+  ],
+  "UTF-8 lower boundary": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 lower boundary"
+   }
+  ],
+  "UTF-8 upper boundary": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UTF-8 upper boundary"
+   }
+  ],
+  "UnicodeDecodeError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UnicodeDecodeError"
+   }
+  ],
+  "UnicodeEncodeError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UnicodeEncodeError"
+   }
+  ],
+  "UnicodeError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UnicodeError"
+   }
+  ],
+  "UnicodeTranslateError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UnicodeTranslateError"
+   }
+  ],
+  "VT100": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VT100"
+   }
+  ],
+  "Value": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Value"
+   }
+  ],
+  "ValueError": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ValueError"
+   }
+  ],
+  "Ventura": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ventura"
+   }
+  ],
+  "Vladas Tumasonis": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vladas Tumasonis"
+   }
+  ],
+  "Web IDL Standard": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Web IDL Standard"
+   }
+  ],
+  "Wikipedia": [
+   {
+    "source": "https://www.aivosto.com/articles/charsets-codepages.html",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wikipedia"
+   }
+  ],
+  "Woohyong Choi": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Woohyong Choi"
+   }
+  ],
+  "Yui Naruse": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Yui Naruse"
+   }
+  ],
+  "a number of code pages": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "a number of code pages"
+   }
+  ],
+  "according to whom?": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "according to whom?"
+   }
+  ],
+  "adding missing items": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adding missing items"
+   }
+  ],
+  "an IBM EBCDIC code page": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "an IBM EBCDIC code page"
+   }
+  ],
+  "an IBM PC code page": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "an IBM PC code page"
+   }
+  ],
+  "an ISO 8859 codeset": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "an ISO 8859 codeset"
+   }
+  ],
+  "annevk@annevk.nl": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "annevk@annevk.nl"
+   }
+  ],
+  "apocryphal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "apocryphal"
+   }
+  ],
+  "attribute for TextDecoderCommon": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "attribute for TextDecoderCommon"
+   }
+  ],
+  "attribute for TextEncoderCommon": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "attribute for TextEncoderCommon"
+   }
+  ],
+  "auskov&idc.kz": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "auskov&idc.kz"
+   }
+  ],
+  "background": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "background"
+   }
+  ],
+  "backslashreplace": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "'backslashreplace'"
+   }
+  ],
+  "backslashreplace_errors": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "backslashreplace_errors"
+   }
+  ],
+  "base64.decodebytes": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "base64.decodebytes"
+   }
+  ],
+  "base64.encodebytes": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "base64.encodebytes"
+   }
+  ],
+  "base64_codec [ 1 ]": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "base64_codec [ 1 ]"
+   }
+  ],
+  "big-endian": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "big-endian"
+   }
+  ],
+  "binascii.a2b_hex": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "binascii.a2b_hex"
+   }
+  ],
+  "binascii.b2a_hex": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "binascii.b2a_hex"
+   }
+  ],
+  "buffer-compatible object": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "buffer-compatible object"
+   }
+  ],
+  "byte length": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "byte length"
+   }
+  ],
+  "byte sequence": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "byte sequence"
+   }
+  ],
+  "bytes-like object": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bytes-like object"
+   }
+  ],
+  "bytes-like objects": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bytes-like objects"
+   }
+  ],
+  "category": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "category"
+   }
+  ],
+  "character encoding": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "character encoding"
+   }
+  ],
+  "character encodings": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "character encodings"
+   }
+  ],
+  "characters": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "characters"
+   }
+  ],
+  "christw&microsoft.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "christw&microsoft.com"
+   }
+  ],
+  "clarification needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "clarification needed"
+   }
+  ],
+  "cliac&itsd.gcn.gov.hk": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cliac&itsd.gcn.gov.hk"
+   }
+  ],
+  "code pages": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code pages"
+   }
+  ],
+  "code point": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code point"
+   }
+  ],
+  "code unit": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code unit"
+   }
+  ],
+  "code units": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code units"
+   }
+  ],
+  "codecs.CodecInfo": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "codecs.CodecInfo"
+   }
+  ],
+  "computer science": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computer science"
+   }
+  ],
+  "computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computing"
+   }
+  ],
+  "constructor for TextDecoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "constructor for TextDecoder"
+   }
+  ],
+  "constructor for TextDecoderStream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "constructor for TextDecoderStream"
+   }
+  ],
+  "constructor for TextEncoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "constructor for TextEncoder"
+   }
+  ],
+  "constructor for TextEncoderStream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "constructor for TextEncoderStream"
+   }
+  ],
+  "convert code unit to scalar value": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "convert code unit to scalar value"
+   }
+  ],
+  "copy of": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "copy of"
+   }
+  ],
+  "create a Uint8Array object": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "create a Uint8Array object"
+   }
+  ],
+  "creating a Uint8Array object": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "creating a Uint8Array object"
+   }
+  ],
+  "decode and enqueue a chunk": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "decode and enqueue a chunk"
+   }
+  ],
+  "definition of": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "definition of"
+   }
+  ],
+  "dfn for I/O queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dfn for I/O queue"
+   }
+  ],
+  "dfn for TextDecoderCommon": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dfn for TextDecoderCommon"
+   }
+  ],
+  "dfn for TextEncoderStream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dfn for TextEncoderStream"
+   }
+  ],
+  "dfn for from I/O queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dfn for from I/O queue"
+   }
+  ],
+  "dfn for to I/O queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dfn for to I/O queue"
+   }
+  ],
+  "dict-member for TextDecoderOptions": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dict-member for TextDecoderOptions"
+   }
+  ],
+  "dict-member for TextEncoderEncodeIntoResult": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dict-member for TextEncoderEncodeIntoResult"
+   }
+  ],
+  "do not flush": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "do not flush"
+   }
+  ],
+  "encode and enqueue a chunk": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encode and enqueue a chunk"
+   }
+  ],
+  "encode and flush": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encode and flush"
+   }
+  ],
+  "encode or fail": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encode or fail"
+   }
+  ],
+  "encodings.utf_8_sig": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encodings.utf_8_sig"
+   }
+  ],
+  "error mode": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "error mode"
+   }
+  ],
+  "escape start": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "escape start"
+   }
+  ],
+  "euro": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "euro"
+   }
+  ],
+  "event loop": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "event loop"
+   }
+  ],
+  "flush and enqueue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "flush and enqueue"
+   }
+  ],
+  "fw&deneb.enyo.de": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fw&deneb.enyo.de"
+   }
+  ],
+  "gb18030 decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gb18030 decoder"
+   }
+  ],
+  "gb18030 encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gb18030 encoder"
+   }
+  ],
+  "gb18030 first": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gb18030 first"
+   }
+  ],
+  "gb18030 second": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gb18030 second"
+   }
+  ],
+  "gb18030 third": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gb18030 third"
+   }
+  ],
+  "get an encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "get an encoder"
+   }
+  ],
+  "get an encoding": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "get an encoding"
+   }
+  ],
+  "get an output encoding": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "get an output encoding"
+   }
+  ],
+  "getting an encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getting an encoder"
+   }
+  ],
+  "getting an encoding": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getting an encoding"
+   }
+  ],
+  "hank&vm.tau.ac.il": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hank&vm.tau.ac.il"
+   }
+  ],
+  "http://www.amiga.ultranet.ru/Amiga-1251.html": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.amiga.ultranet.ru/Amiga-1251.html"
+   }
+  ],
+  "http://www.unicode.org/notes/tn6/": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.unicode.org/notes/tn6/"
+   }
+  ],
+  "http://www.unicode.org/unicode/reports/tr19/": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.unicode.org/unicode/reports/tr19/"
+   }
+  ],
+  "http://www.unicode.org/unicode/reports/tr26": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.unicode.org/unicode/reports/tr26"
+   }
+  ],
+  "https://html.spec.whatwg.org/multipage/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://html.spec.whatwg.org/multipage/"
+   }
+  ],
+  "https://infra.spec.whatwg.org/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://infra.spec.whatwg.org/"
+   }
+  ],
+  "https://streams.spec.whatwg.org/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://streams.spec.whatwg.org/"
+   }
+  ],
+  "https://tc39.es/ecma262/multipage/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://tc39.es/ecma262/multipage/"
+   }
+  ],
+  "https://url.spec.whatwg.org/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://url.spec.whatwg.org/"
+   }
+  ],
+  "https://webidl.spec.whatwg.org/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://webidl.spec.whatwg.org/"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/BRF": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/BRF"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/Big5-HKSCS": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/Big5-HKSCS"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/CP50220": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/CP50220"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/CP51932": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/CP51932"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/GB18030": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/GB18030"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/GBK": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/GBK"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM00858": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM00858"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM00924": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM00924"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01140": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01140"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01141": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01141"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01142": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01142"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01143": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01143"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01144": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01144"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01145": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01145"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01146": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01146"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01147": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01147"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01148": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01148"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/IBM01149": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/IBM01149"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/ISO-11548-1": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/ISO-11548-1"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/ISO-8859-13": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/ISO-8859-13"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/ISO-8859-14": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/ISO-8859-14"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/ISO-8859-15": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/ISO-8859-15"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/KOI7-switched": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/KOI7-switched"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/KZ-1048": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/KZ-1048"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/PTCP154": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/PTCP154"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/SCSU": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/SCSU"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/TSCII": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/TSCII"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1250": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1250"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1251": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1251"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1252": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1252"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1253": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1253"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1254": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1254"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1255": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1255"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1256": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1256"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1257": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1257"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-1258": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-1258"
+   }
+  ],
+  "https://www.iana.org/assignments/charset-reg/windows-874": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iana.org/assignments/charset-reg/windows-874"
+   }
+  ],
+  "https://www.iso.org/standard/28245.html": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iso.org/standard/28245.html"
+   }
+  ],
+  "https://www.iso.org/standard/4777.html": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.iso.org/standard/4777.html"
+   }
+  ],
+  "https://www.unicode.org/versions/latest/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.unicode.org/versions/latest/"
+   }
+  ],
+  "https://www.w3.org/TR/xml/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.w3.org/TR/xml/"
+   }
+  ],
+  "iana&iana.org": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iana&iana.org"
+   }
+  ],
+  "ignore BOM": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ignore BOM"
+   }
+  ],
+  "in parallel": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "in parallel"
+   }
+  ],
+  "incomplete": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "incomplete"
+   }
+  ],
+  "index Big5": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index Big5"
+   }
+  ],
+  "index Big5 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index Big5 BMP coverage"
+   }
+  ],
+  "index Big5 pointer": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index Big5 pointer"
+   }
+  ],
+  "index Big5 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index Big5 visualization"
+   }
+  ],
+  "index EUC-KR": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index EUC-KR"
+   }
+  ],
+  "index EUC-KR BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index EUC-KR BMP coverage"
+   }
+  ],
+  "index EUC-KR visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index EUC-KR visualization"
+   }
+  ],
+  "index IBM866 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index IBM866 BMP coverage"
+   }
+  ],
+  "index IBM866 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index IBM866 visualization"
+   }
+  ],
+  "index ISO-2022-JP katakana": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-2022-JP katakana"
+   }
+  ],
+  "index ISO-8859-10 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-10 BMP coverage"
+   }
+  ],
+  "index ISO-8859-10 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-10 visualization"
+   }
+  ],
+  "index ISO-8859-13 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-13 BMP coverage"
+   }
+  ],
+  "index ISO-8859-13 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-13 visualization"
+   }
+  ],
+  "index ISO-8859-14 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-14 BMP coverage"
+   }
+  ],
+  "index ISO-8859-14 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-14 visualization"
+   }
+  ],
+  "index ISO-8859-15 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-15 BMP coverage"
+   }
+  ],
+  "index ISO-8859-15 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-15 visualization"
+   }
+  ],
+  "index ISO-8859-16 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-16 BMP coverage"
+   }
+  ],
+  "index ISO-8859-16 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-16 visualization"
+   }
+  ],
+  "index ISO-8859-2 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-2 BMP coverage"
+   }
+  ],
+  "index ISO-8859-2 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-2 visualization"
+   }
+  ],
+  "index ISO-8859-3 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-3 BMP coverage"
+   }
+  ],
+  "index ISO-8859-3 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-3 visualization"
+   }
+  ],
+  "index ISO-8859-4 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-4 BMP coverage"
+   }
+  ],
+  "index ISO-8859-4 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-4 visualization"
+   }
+  ],
+  "index ISO-8859-5 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-5 BMP coverage"
+   }
+  ],
+  "index ISO-8859-5 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-5 visualization"
+   }
+  ],
+  "index ISO-8859-6 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-6 BMP coverage"
+   }
+  ],
+  "index ISO-8859-6 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-6 visualization"
+   }
+  ],
+  "index ISO-8859-7 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-7 BMP coverage"
+   }
+  ],
+  "index ISO-8859-7 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-7 visualization"
+   }
+  ],
+  "index ISO-8859-8 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-8 BMP coverage"
+   }
+  ],
+  "index ISO-8859-8 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index ISO-8859-8 visualization"
+   }
+  ],
+  "index KOI8-R BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index KOI8-R BMP coverage"
+   }
+  ],
+  "index KOI8-R visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index KOI8-R visualization"
+   }
+  ],
+  "index KOI8-U BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index KOI8-U BMP coverage"
+   }
+  ],
+  "index KOI8-U visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index KOI8-U visualization"
+   }
+  ],
+  "index Shift_JIS pointer": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index Shift_JIS pointer"
+   }
+  ],
+  "index code point": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index code point"
+   }
+  ],
+  "index gb18030": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index gb18030"
+   }
+  ],
+  "index gb18030 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index gb18030 BMP coverage"
+   }
+  ],
+  "index gb18030 ranges": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index gb18030 ranges"
+   }
+  ],
+  "index gb18030 ranges code point": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index gb18030 ranges code point"
+   }
+  ],
+  "index gb18030 ranges pointer": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index gb18030 ranges pointer"
+   }
+  ],
+  "index gb18030 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index gb18030 visualization"
+   }
+  ],
+  "index jis0208": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index jis0208"
+   }
+  ],
+  "index jis0208 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index jis0208 BMP coverage"
+   }
+  ],
+  "index jis0208 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index jis0208 visualization"
+   }
+  ],
+  "index jis0212": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index jis0212"
+   }
+  ],
+  "index jis0212 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index jis0212 BMP coverage"
+   }
+  ],
+  "index jis0212 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index jis0212 visualization"
+   }
+  ],
+  "index macintosh BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index macintosh BMP coverage"
+   }
+  ],
+  "index macintosh visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index macintosh visualization"
+   }
+  ],
+  "index pointer": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index pointer"
+   }
+  ],
+  "index single-byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index single-byte"
+   }
+  ],
+  "index windows-1250 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1250 BMP coverage"
+   }
+  ],
+  "index windows-1250 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1250 visualization"
+   }
+  ],
+  "index windows-1251 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1251 BMP coverage"
+   }
+  ],
+  "index windows-1251 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1251 visualization"
+   }
+  ],
+  "index windows-1252 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1252 BMP coverage"
+   }
+  ],
+  "index windows-1252 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1252 visualization"
+   }
+  ],
+  "index windows-1253 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1253 BMP coverage"
+   }
+  ],
+  "index windows-1253 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1253 visualization"
+   }
+  ],
+  "index windows-1254 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1254 BMP coverage"
+   }
+  ],
+  "index windows-1254 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1254 visualization"
+   }
+  ],
+  "index windows-1255 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1255 BMP coverage"
+   }
+  ],
+  "index windows-1255 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1255 visualization"
+   }
+  ],
+  "index windows-1256 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1256 BMP coverage"
+   }
+  ],
+  "index windows-1256 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1256 visualization"
+   }
+  ],
+  "index windows-1257 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1257 BMP coverage"
+   }
+  ],
+  "index windows-1257 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1257 visualization"
+   }
+  ],
+  "index windows-1258 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1258 BMP coverage"
+   }
+  ],
+  "index windows-1258 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-1258 visualization"
+   }
+  ],
+  "index windows-874 BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-874 BMP coverage"
+   }
+  ],
+  "index windows-874 visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index windows-874 visualization"
+   }
+  ],
+  "index x-mac-cyrillic BMP coverage": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index x-mac-cyrillic BMP coverage"
+   }
+  ],
+  "index x-mac-cyrillic visualization": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index x-mac-cyrillic visualization"
+   }
+  ],
+  "index-euc-kr.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-euc-kr.txt"
+   }
+  ],
+  "index-gb18030-ranges.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-gb18030-ranges.txt"
+   }
+  ],
+  "index-gb18030.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-gb18030.txt"
+   }
+  ],
+  "index-ibm866.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-ibm866.txt"
+   }
+  ],
+  "index-iso-2022-jp-katakana.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-2022-jp-katakana.txt"
+   }
+  ],
+  "index-iso-8859-10.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-10.txt"
+   }
+  ],
+  "index-iso-8859-13.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-13.txt"
+   }
+  ],
+  "index-iso-8859-14.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-14.txt"
+   }
+  ],
+  "index-iso-8859-15.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-15.txt"
+   }
+  ],
+  "index-iso-8859-16.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-16.txt"
+   }
+  ],
+  "index-iso-8859-2.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-2.txt"
+   }
+  ],
+  "index-iso-8859-3.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-3.txt"
+   }
+  ],
+  "index-iso-8859-4.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-4.txt"
+   }
+  ],
+  "index-iso-8859-5.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-5.txt"
+   }
+  ],
+  "index-iso-8859-6.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-6.txt"
+   }
+  ],
+  "index-iso-8859-7.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-7.txt"
+   }
+  ],
+  "index-iso-8859-8.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-iso-8859-8.txt"
+   }
+  ],
+  "index-jis0208.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-jis0208.txt"
+   }
+  ],
+  "index-jis0212.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-jis0212.txt"
+   }
+  ],
+  "index-koi8-r.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-koi8-r.txt"
+   }
+  ],
+  "index-koi8-u.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-koi8-u.txt"
+   }
+  ],
+  "index-macintosh.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-macintosh.txt"
+   }
+  ],
+  "index-windows-1250.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1250.txt"
+   }
+  ],
+  "index-windows-1251.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1251.txt"
+   }
+  ],
+  "index-windows-1252.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1252.txt"
+   }
+  ],
+  "index-windows-1253.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1253.txt"
+   }
+  ],
+  "index-windows-1254.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1254.txt"
+   }
+  ],
+  "index-windows-1255.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1255.txt"
+   }
+  ],
+  "index-windows-1256.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1256.txt"
+   }
+  ],
+  "index-windows-1257.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1257.txt"
+   }
+  ],
+  "index-windows-1258.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-1258.txt"
+   }
+  ],
+  "index-windows-874.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-windows-874.txt"
+   }
+  ],
+  "index-x-mac-cyrillic.txt": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index-x-mac-cyrillic.txt"
+   }
+  ],
+  "is GBK": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "is GBK"
+   }
+  ],
+  "is UTF-16BE decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "is UTF-16BE decoder"
+   }
+  ],
+  "is empty": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "is empty"
+   }
+  ],
+  "is not empty": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "is not empty"
+   }
+  ],
+  "isomorphic decoding": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "isomorphic decoding"
+   }
+  ],
+  "jun&wide.ad.jp": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jun&wide.ad.jp"
+   }
+  ],
+  "kalyan.geo&yahoo.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kalyan.geo&yahoo.com"
+   }
+  ],
+  "katyal&microsoft.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "katyal&microsoft.com"
+   }
+  ],
+  "leading byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "leading byte"
+   }
+  ],
+  "leading surrogate": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "leading surrogate"
+   }
+  ],
+  "little-endian": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "little-endian"
+   }
+  ],
+  "mailto:ietf-charsets-join@iana.org": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mailto:ietf-charsets-join@iana.org"
+   }
+  ],
+  "mainframe computers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mainframe computers"
+   }
+  ],
+  "mark&unicode.org": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mark&unicode.org"
+   }
+  ],
+  "markus.scherer&jtcsv.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "markus.scherer&jtcsv.com"
+   }
+  ],
+  "modules |": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "modules |"
+   }
+  ],
+  "mohta&cc.titech.ac.jp": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mohta&cc.titech.ac.jp"
+   }
+  ],
+  "namereplace_errors": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "namereplace_errors"
+   }
+  ],
+  "naruse&airemix.jp": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "naruse&airemix.jp"
+   }
+  ],
+  "new issue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "new issue"
+   }
+  ],
+  "next page": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Character_sets",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "next page"
+   }
+  ],
+  "next |": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "next |"
+   }
+  ],
+  "non-printable": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "non-printable"
+   }
+  ],
+  "normalize_encoding": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "normalize_encoding"
+   }
+  ],
+  "ongoing work": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ongoing work"
+   }
+  ],
+  "open issues": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "open issues"
+   }
+  ],
+  "original equipment manufacturers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "original equipment manufacturers"
+   }
+  ],
+  "previous |": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "previous |"
+   }
+  ],
+  "process a queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process a queue"
+   }
+  ],
+  "process an item": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process an item"
+   }
+  ],
+  "processing a queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "processing a queue"
+   }
+  ],
+  "processing an item": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "processing an item"
+   }
+  ],
+  "raw_unicode_escape": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "raw_unicode_escape"
+   }
+  ],
+  "readable stream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "readable stream"
+   }
+  ],
+  "relevant realm": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "relevant realm"
+   }
+  ],
+  "replacement decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "replacement decoder"
+   }
+  ],
+  "replacement error returned": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "replacement error returned"
+   }
+  ],
+  "reuelr&ca.ibm.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reuelr&ca.ibm.com"
+   }
+  ],
+  "rickpond&vnet.ibm.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rickpond&vnet.ibm.com"
+   }
+  ],
+  "sairan&sci.kz": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sairan&sci.kz"
+   }
+  ],
+  "samuel.thibault&ens-lyon.org": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "samuel.thibault&ens-lyon.org"
+   }
+  ],
+  "scalar value": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scalar value"
+   }
+  ],
+  "scalar value from surrogates": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scalar value from surrogates"
+   }
+  ],
+  "scalar value string": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scalar value string"
+   }
+  ],
+  "scalar values": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scalar values"
+   }
+  ],
+  "section 1.4 of Unicode Technical Standard #22": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "section 1.4 of Unicode Technical Standard #22"
+   }
+  ],
+  "section 3.1 of RFC 3490": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "section 3.1 of RFC 3490"
+   }
+  ],
+  "serialize I/O queue": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "serialize I/O queue"
+   }
+  ],
+  "set up a text decoder stream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "set up a text decoder stream"
+   }
+  ],
+  "sets": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sets"
+   }
+  ],
+  "shared UTF-16 decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shared UTF-16 decoder"
+   }
+  ],
+  "single-byte decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "single-byte decoder"
+   }
+  ],
+  "single-byte encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "single-byte encoder"
+   }
+  ],
+  "single-byte encoding": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "single-byte encoding"
+   }
+  ],
+  "single-byte encodings": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "single-byte encodings"
+   }
+  ],
+  "starts with": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "starts with"
+   }
+  ],
+  "surrogateescape": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "'surrogateescape'"
+   }
+  ],
+  "tamer&ca.ibm.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tamer&ca.ibm.com"
+   }
+  ],
+  "terminate-and-stay-resident": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "terminate-and-stay-resident"
+   }
+  ],
+  "text encoding": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "text encoding"
+   }
+  ],
+  "text encodings": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "text encodings"
+   }
+  ],
+  "the range": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the range"
+   }
+  ],
+  "tphipps&peoplesoft.com": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tphipps&peoplesoft.com"
+   }
+  ],
+  "trademark symbol": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Code_page",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trademark symbol"
+   }
+  ],
+  "trailing byte": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trailing byte"
+   }
+  ],
+  "trailing surrogate": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trailing surrogate"
+   }
+  ],
+  "transformAlgorithm": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "transformAlgorithm"
+   }
+  ],
+  "trin&mozart.inet.co.th": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trin&mozart.inet.co.th"
+   }
+  ],
+  "unsigned long long": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unsigned long long"
+   }
+  ],
+  "vladas.tumasonis&maf.vu.lt": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vladas.tumasonis&maf.vu.lt"
+   }
+  ],
+  "warning for SharedArrayBuffer objects": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "warning for SharedArrayBuffer objects"
+   }
+  ],
+  "web-platform-tests encoding/": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "web-platform-tests encoding/"
+   }
+  ],
+  "whatwg/infra issue #319": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "whatwg/infra issue #319"
+   }
+  ],
+  "whchoi&cosmos.kaist.ac.kr": [
+   {
+    "source": "https://www.iana.org/assignments/character-sets/character-sets.xhtml",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "whchoi&cosmos.kaist.ac.kr"
+   }
+  ],
+  "writable stream": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "writable stream"
+   }
+  ],
+  "x-user-defined decoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x-user-defined decoder"
+   }
+  ],
+  "x-user-defined encoder": [
+   {
+    "source": "https://encoding.spec.whatwg.org/",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x-user-defined encoder"
+   }
+  ],
+  "xmlcharrefreplace": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "'xmlcharrefreplace'"
+   }
+  ],
+  "xmlcharrefreplace_errors": [
+   {
+    "source": "https://docs.python.org/3/library/codecs.html#standard-encodings",
+    "via": "authority-finds.py (character-encoding.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "xmlcharrefreplace_errors"
+   }
+  ]
+ }
+}

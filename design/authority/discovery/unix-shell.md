@@ -1,0 +1,16 @@
+# Authority discovery: unix-shell (Name a Unix shell)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://github.com/oils-for-unix/oils/wiki/Alternative-Shells: head 33/45, bank 25/48, 338 list items. A large, maintained list of non-POSIX/alternative Unix shells (fish, Elvish, NGS, nushell, Oils, xonsh, etc.) with links
+  - new to the bank (examples): Training, Certifications, Integrations, GitHub Sponsors, Startups, Nonprofits, Manufacturing, Government, Trust Center, Resource center, Blog, Community Forum, GitHub Status, Company About, Partners, Changelog, Pricing, Code, Issues 563, Discussions
+- ★ candidate https://wiki.archlinux.org/title/Command-line_shell: head 33/45, bank 20/48, 90 list items. Arch Wiki list of shells, split into POSIX-compliant and alternative, with package names
+  - new to the bank (examples): Core utilities, dotfiles, Closh, terminal.sexy, Hyperpolyglot, Wikipedia, POSIX compliant, nsh-git, shed-sh, shellcheck, closh, https://elv.sh, tutorial, manual, ion-git, oh-git, 9base, https://xon.sh/, systemd-homed, sudo
+- ★ candidate https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f: head 29/45, bank 19/48, 84 list items. Gist snapshot of the big alternative-shells list, a backup copy of the Oils wiki list
+  - new to the bank (examples): Star 0, Fork 0, Terms, Privacy, Status, Docs, Contact, Sign up, Reload, zygm0nt, Code, Raw, Nash, Marcel, Atom, Tcl, Janet, Yori, Gash
+- ★ candidate https://en.wikipedia.org/wiki/Unix_shell: head 28/45, bank 19/48, 250 list items. Overview of Unix shell history, listing the Bourne-family and C-shell-family shells and other shells such as rc and es
+  - new to the bank (examples): wish, Comparison of command shells, List of POSIX commands, Read–eval–print loop, Restricted shell, Shell account, Shell script, Shell shoveling, Unix shells Almquist, Hamilton, Qshell, Thompson, Wish, Filesystem, Philosophy, Security, Shell, 386BSD FreeBSD, NetBSD, OpenBSD
+- ★ candidate https://en.wikipedia.org/wiki/Comparison_of_command_shells: head 26/45, bank 17/48, 229 list items. Comparison tables with one row per shell: sh, bash, ksh, csh, tcsh, zsh, ash, dash, fish, rc, es, scsh, nushell, etc.
+  - new to the bank (examples): Hamilton, Qshell, Thompson, Wish, Shell, BeanShell, POSIX shell, Windows CMD.EXE, relate, removed, news, books, scholar, shells, Unicode, Stream, 7th Ed. UNIX, fds, Linux, macOS
+- ★ candidate https://en.wikipedia.org/wiki/List_of_command-line_interpreters: head 24/45, bank 14/48, 141 list items. Wikipedia list of command-line interpreters, with a section for Unix-like shells (Bourne, C shell and other families, including historic and niche ones)
+  - new to the bank (examples): Bourne shell sh, C shell csh, Ch shell ch, Emacs shell eshell, Friendly interactive shell fish, KornShell ksh, PowerShell pwsh, rc shell rc, Stand-alone shell sash, Scheme Shell scsh, TENEX C shell tcsh, Z shell zsh, Recovery Console, Hamilton C shell, Apple DOS / Apple ProDOS, Macintosh Programmer's Workshop, ZCPR for the Z-System, Main article, Qshell, Junos

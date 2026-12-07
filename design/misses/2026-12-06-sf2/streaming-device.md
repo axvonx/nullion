@@ -1,0 +1,391 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## streaming-device · Name a TV streaming box or media player device
+- 4K resolution · ×1
+- ARM architecture · ×1
+- AT&T U-verse · ×1
+- ATI Theater Cards · ×1
+- AV receiver · ×1
+- Amarok · ×1
+- Amazon · ×1
+- Amazon UK · ×1
+- Amazon Video · ×1
+- Amazon.com · ×1
+- Android · ×1
+- Android TV · ×1
+- Apple · ×1
+- Apple Pippin · ×1
+- ArcSoft · ×1
+- ArcSoft TotalMedia Theatre · ×1
+- Archived · ×1
+- Arctic · ×1
+- Arris · ×1
+- Asus · ×1
+- Asus Cube · ×1
+- Audacious · ×1
+- Audio players · ×1
+- AudioFi Reviews of wireless players · ×1
+- BCE Inc · ×1
+- BT Group · ×1
+- Baudline · ×1
+- BeoutQ · ×1
+- Beyond TV · ×1
+- Bloomberg · ×1
+- Blu-ray · ×1
+- Blu-ray disc · ×1
+- Blue Ridge · ×1
+- Bluetooth · ×1
+- Broadband · ×1
+- CD Player · ×1
+- CDs · ×1
+- CNET Editors' Best Network Music Players · ×1
+- Canadian copyright law · ×1
+- Canal Digital · ×1
+- Category:Media players · ×1
+- Category:Video storage players · ×1
+- Charter Spectrum · ×1
+- Chumby · ×1
+- Cisco Systems · ×1
+- Clementine · ×1
+- Cogeco · ×1
+- Cogeco [ 28 ] · ×1
+- Comcast Xfinity · ×1
+- Commercial · ×1
+- Commercial skipping · ×1
+- Comparison of USB TV tuner sticks · ×1
+- Comparison of audio player software · ×1
+- Comparison of digital media players · ×1
+- Comparison of streaming media software · ×1
+- Comparison of video player software · ×1
+- Connect Player · ×1
+- Connected media player · ×1
+- Copyright · ×1
+- Cord-cutting · ×1
+- Core Pocket Media Player · ×1
+- Crackle · ×1
+- Cross-platform · ×1
+- DBox2 · ×1
+- DVB Dream · ×1
+- DVBViewer · ×1
+- DVD Player · ×1
+- DVD players · ×1
+- Dazzle · ×1
+- DeaDBeeF · ×1
+- Dell MediaDirect · ×1
+- Digital Living Network Alliance · ×1
+- Digital audio receiver · ×1
+- Digital media adapter · ×1
+- Digital media connect · ×1
+- Digital media extender · ×1
+- Digital media hub · ×1
+- Digital media player · ×1
+- Digital media players · ×1
+- Digital media receiver · ×1
+- Digital media renderer · ×1
+- Digital media streamer · ×1
+- Digital video receiver · ×1
+- Digital video recorder · ×1
+- Digital video recorders · ×1
+- Digital video streamer · ×1
+- DirecTV · ×1
+- Dish Network · ×1
+- Disney Channel · ×1
+- DivX Player · ×1
+- Dolby Atmos · ×1
+- Dolby Vision · ×1
+- Edge · ×1
+- Electric Jukebox · ×1
+- Elgato · ×1
+- Emby · ×1
+- Encore Play · ×1
+- Energy Star · ×1
+- Ethernet · ×1
+- European Court of Justice · ×1
+- Exaile · ×1
+- EyeTV · ×1
+- FX Now · ×1
+- Fast Ethernet · ×1
+- Federal Communications Commission · ×1
+- Federal Court of Appeal · ×1
+- Federation Against Copyright Theft · ×1
+- Firefox OS · ×1
+- Flixster · ×1
+- Fox Now · ×1
+- Free software · ×1
+- Free software audio players · ×1
+- Freebox · ×1
+- Freesat+ · ×1
+- Freeware · ×1
+- Front Row · ×1
+- GNOME Videos · ×1
+- GOM Player · ×1
+- GeeXboX · ×1
+- Google · ×1
+- Google Assistant · ×1
+- Google Chromecast /Nexus Player · ×1
+- Google Play · ×1
+- Google TV · ×1
+- Google TV 2010–2014 · ×1
+- Grande · ×1
+- Grande [ 26 ] · ×1
+- Groove Music · ×1
+- Guayadeque · ×1
+- HBO GO · ×1
+- HBO Max · ×1
+- HD Media Player · ×1
+- HDD media player · ×1
+- HDHomeRun · ×1
+- HarmonyOS · ×1
+- Hauppauge Computer Works WinTV PVR Cards · ×1
+- Helix · ×1
+- HiFi · ×1
+- High Court of Justice · ×1
+- History Channel · ×1
+- Home cinema · ×1
+- Home theater PC · ×1
+- HomeRF · ×1
+- Hopper · ×1
+- Hours · ×1
+- Hours HD · ×1
+- Hours HD/SD · ×1
+- Hughes · ×1
+- Hulu · ×1
+- Humax · ×1
+- Hybrid Broadcast Broadband TV · ×1
+- IEEE 802.11a · ×1
+- ISO images · ×1
+- IceTV · ×1
+- InstantTV · ×1
+- Intel Developer Forum · ×1
+- InterActual Player · ×1
+- JRiver Media Center · ×1
+- Jellyfin · ×1
+- JuK · ×1
+- KMPlayer · ×1
+- Kaffeine · ×1
+- Kodi · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- LibreELEC · ×1
+- Lifetime · ×1
+- Linux · ×1
+- LinuxMCE · ×1
+- List of microconsoles · ×1
+- List of smart TV platforms · ×1
+- Lists · ×1
+- Little Smart Box · ×1
+- Livestreamed news · ×1
+- Logitech · ×1
+- M-Card · ×1
+- MPEG-4 Part 2 · ×1
+- MPSoC · ×1
+- MPlayer · ×1
+- MPlayer / mpv · ×1
+- Mac Mini · ×1
+- Maker · ×1
+- Manbang · ×1
+- Manufacturer · ×1
+- Media Extender · ×1
+- Media Go · ×1
+- Media Player Classic · ×1
+- Media Regulator · ×1
+- Media center applications · ×1
+- Media player software · ×1
+- Media server · ×1
+- MediaMonkey · ×1
+- MediaPortal · ×1
+- Mediaroom · ×1
+- Microsoft · ×1
+- Microsoft Movies & TV · ×1
+- Microsoft Xbox · ×1
+- Miro · ×1
+- MoCA · ×1
+- Mobile · ×1
+- Mod4Win · ×1
+- Model · ×1
+- Monsoon HAVA · ×1
+- Motion JPEG · ×1
+- Motorola · ×1
+- Movies Anywhere · ×1
+- Mpg123 · ×1
+- Muine · ×1
+- Music · ×1
+- Music Player Daemon · ×1
+- Music on Console · ×1
+- MusicBee · ×1
+- Musicolet · ×1
+- MusikCube · ×1
+- MythTV · ×1
+- Mythbuntu · ×1
+- NAND Flash · ×1
+- Nano-ITX · ×1
+- NanoTech Nuvola · ×1
+- Netflix · ×1
+- Network media player · ×1
+- Network video recorder · ×1
+- Network-connected media player · ×1
+- Networked Digital Video Disc · ×1
+- Networked entertainment gateway · ×1
+- NextPVR · ×1
+- Nintendo · ×1
+- Noise · ×1
+- Nvidia · ×1
+- OEMs · ×1
+- OTT player · ×1
+- Ogg · ×1
+- Ogle DVD Player · ×1
+- OpenELEC · ×1
+- Over The Top · ×1
+- Over-the-Top player · ×1
+- PC Magazine Media Hub & Receiver Finder · ×1
+- PC World's Future Gear · ×1
+- Pandora · ×1
+- Parole · ×1
+- Peel · ×1
+- Personal video recorders · ×1
+- Philips · ×1
+- Photos · ×1
+- Pioneer · ×1
+- Plasma Bigscreen · ×1
+- Play video games · ×1
+- PlayStation · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- Plex · ×1
+- Portable media player · ×1
+- Portable media players · ×1
+- PotPlayer · ×1
+- PowerDVD · ×1
+- PowerPC · ×1
+- Premier League · ×1
+- Qatar diplomatic crisis · ×1
+- QuickTime · ×1
+- Quiet PC · ×1
+- Quod Libet · ×1
+- ROXi · ×1
+- RealPlayer · ×1
+- Related articles · ×1
+- Related hardware · ×1
+- Rhythmbox · ×1
+- Rio Receiver · ×1
+- Roamio · ×1
+- Roamio Plus · ×1
+- Roamio Pro · ×1
+- Rogers Communications · ×1
+- Roku OS · ×1
+- Roku Streaming Player · ×1
+- S-video · ×1
+- SHIELD Console · ×1
+- SMPlayer · ×1
+- SageTV · ×1
+- Samsung · ×1
+- Second screen · ×1
+- Serviio · ×1
+- Set-top boxes · ×1
+- Set-top boxes / digital media players · ×1
+- Showtime · ×1
+- Siri Remote · ×1
+- Sky plc · ×1
+- Sky+ · ×1
+- SliMP3 · ×1
+- Sling TV · ×1
+- Smart TV · ×1
+- Smart Television media player · ×1
+- Smart Television player · ×1
+- SnapStream · ×1
+- SoC · ×1
+- Songbird · ×1
+- Sony · ×1
+- Sony PlayStation · ×1
+- Sony SVR-2000 · ×1
+- Spotify · ×1
+- Starz Play · ×1
+- Stick PC · ×1
+- Streaming media · ×1
+- Streaming media box · ×1
+- Streaming media player · ×1
+- Streaming television · ×1
+- Streaming video player · ×1
+- Streamium · ×1
+- SyFy · ×1
+- System on a chip · ×1
+- TV Guide Plus · ×1
+- TV gateway · ×1
+- TV-Anytime · ×1
+- TalkTalk · ×1
+- Tekpix · ×1
+- Televisa · ×1
+- Television portal · ×1
+- Telly · ×1
+- This list may not reflect recent changes · ×1
+- Thomson · ×1
+- Thomson DTI 6300-16 · ×1
+- TivoWeb · ×1
+- Tivoization · ×1
+- Tizen · ×1
+- Toshiba · ×1
+- Turtle Beach AudioTron · ×1
+- Tvheadend · ×1
+- Type · ×1
+- UPnP · ×1
+- USB 2.0 · ×1
+- USB 3.0 · ×1
+- USB drives · ×1
+- Ubuntu TV · ×1
+- Unibox · ×1
+- Universal Media Server · ×1
+- Universal remote codes · ×1
+- VBox Home TV Gateway · ×1
+- Verizon FiOS · ×1
+- Vevo · ×1
+- Video Disk Recorder · ×1
+- Video conference · ×1
+- Video players · ×1
+- Videotron · ×1
+- View digital pictures · ×1
+- Vimeo · ×1
+- Virgin Media · ×1
+- Vizio · ×1
+- Vizio OS · ×1
+- Vu+ · ×1
+- Vudu · ×1
+- WWE Network · ×1
+- Watch ABC · ×1
+- Watch ESPN · ×1
+- Wayback Machine · ×1
+- Western Digital · ×1
+- Western Digital WD TV · ×1
+- Wi-Fi · ×1
+- WiFi · ×1
+- Wii U · ×1
+- WinDVD · ×1
+- Winamp · ×1
+- Windows · ×1
+- Windows Media Center · ×1
+- Windows Media Center Extender · ×1
+- Windows Media Player · ×1
+- Windows Media Player Legacy · ×1
+- Wireless Media Adapter · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox One · ×1
+- Xbox Series X/S · ×1
+- Xine · ×1
+- Xtreamer · ×1
+- YouTube · ×1
+- YouTube Player Support · ×1
+- Zune · ×1
+- beIN Sports · ×1
+- doubleTwist · ×1
+- eBay · ×1
+- home theater PC · ×1
+- iOS · ×1
+- iOS devices · ×1
+- iTunes · ×1
+- iTunes Store · ×1
+- jetAudio · ×1
+- macOS · ×1
+- smart TVs · ×1
+- tvOS · ×1
+- webOS · ×1

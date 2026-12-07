@@ -1,0 +1,921 @@
+# Missed-guess triage: video-codec.md (2026-12-06)
+
+## video-codec · Name a video codec
+
+- 3GP and 3G2 (×1): not an answer: These are multimedia container formats, not video codecs.
+- 3GPP (×1): not an answer: This is a standards body, not a codec.
+- 3rd Generation Partnership Project (×1): not an answer: This is a standards body, not a codec.
+- 3rd Generation Partnership Project 2 (×1): not an answer: This is a standards body, not a codec.
+- 8BPS Codec (×1): the model's name '8BPS' is already in the bank: 8BPS is a historical QuickTime video codec for planar RGB data.
+- A-law (×1): not an answer: This is an audio companding scheme, not a video codec.
+- AAC (×1): not an answer: This is an audio codec, not a video codec.
+- AAC-LD (×1): not an answer: This is an audio codec, not a video codec.
+- ABR (×1): not an answer: Adaptive bitrate is a streaming technique, not a codec.
+- AC-3 (×1): not an answer: This is an audio codec (Dolby Digital), not a video codec.
+- AC-4 (×1): not an answer: This is an audio codec, not a video codec.
+- ACELP (×1): not an answer: This is a speech coding algorithm, not a video codec.
+- ADC codec (×1): not an answer: ADC means analog-to-digital converter, not a named video codec.
+- ADPCM (×1): not an answer: This is an audio coding method, not a video codec.
+- AHX (×1): not an answer: This is an Amiga music tracker format, not a video codec.
+- AIFF (×1): not an answer: This is an audio file format, not a video codec.
+- AITISA standards (×1): not an answer: I am unsure what this refers to and cannot confirm it is a video codec.
+- ALAC (×1): not an answer: This is an audio codec (Apple Lossless), not a video codec.
+- AMBE (×1): not an answer: This is a speech codec, not a video codec.
+- AMR (×1): not an answer: This is an audio speech codec, not a video codec.
+- AMR-NB (×1): not an answer: This is an audio speech codec, not a video codec.
+- AMR-WB (×1): not an answer: This is an audio speech codec, not a video codec.
+- AMR-WB+ (×1): not an answer: This is an audio codec, not a video codec.
+- AMV (×1): **to the Inbox** as AMV (race): AMV is a proprietary video format and codec, a modified MJPEG variant used in some portable players.
+- APCO (×1): not an answer: APCO is an organization, and the related APCO-25 standard uses speech vocoders, not a video codec.
+- APNG (×1): not an answer: Animated PNG is an image format, not a video codec.
+- ASF (×1): not an answer: Advanced Systems Format is a container, not a codec.
+- ASV1 (×1): **to the Inbox** as ASV1 (heisenbug): ASUS Video 1 is a real lossy video codec, supported by FFmpeg.
+- AT&T Perceptual Audio Coder (×1): not an answer: It is an audio codec, not a video codec.
+- ATRAC (×1): not an answer: ATRAC is an audio codec, not a video codec.
+- ATRAC Advanced Lossless (×1): not an answer: It is an audio codec, not a video codec.
+- ATRAC9 (×1): not an answer: ATRAC9 is an audio codec, not a video codec.
+- AU (×1): not an answer: AU is an audio container format, not a video codec.
+- AV1 libaom (×1): the model's name 'libaom' is already in the bank: libaom is the reference AV1 video codec implementation.
+- AV2 (×1): **to the Inbox** as AV2 (race): AV2 is the Alliance for Open Media's successor to AV1, a named video codec.
+- AVC-Intra (×1): **to the Inbox** as AVC-Intra (race): AVC-Intra is Panasonic's intra-only H.264 video codec profile.
+- AVC-Intra x264 (×1): not an answer: Not a distinct named codec; it mashes Panasonic's AVC-Intra with the x264 encoder.
+- AVC-Ultra (×1): **to the Inbox** as AVC-Ultra (heisenbug): AVC-Ultra is Panasonic's H.264-based video codec family.
+- AVI (×1): not an answer: AVI is a container format, not a codec.
+- AVIF (×1): not an answer: AVIF is an image format, not a video codec.
+- AVIzlib LCL (×1): not an answer: Not confident this is a recognised codec name.
+- AVS1-P7 (×1): **to the Inbox** as AVS1-P7 (heisenbug): AVS1-P7 is the mobile video part of the Chinese AVS1 standard.
+- AVS2-P2 (×1): **to the Inbox** as AVS2-P2 (heisenbug): AVS2-P2 is the video part of the Chinese AVS2 standard.
+- Adaptive (×1): not an answer: Too vague to name a specific codec.
+- Adaptive Multi-Rate (×1): not an answer: AMR is a speech audio codec, not a video codec.
+- Adaptive Transform Acoustic Coding (×1): not an answer: This is ATRAC, an audio codec, not a video codec.
+- Adaptive coding (×1): not an answer: Too generic to name a specific codec.
+- Adaptive differential pulse-code modulation (×1): not an answer: ADPCM is an audio technique, not a video codec.
+- Advanced Audio Coding (×1): not an answer: AAC is an audio codec, not a video codec.
+- Algebraic code-excited linear prediction (×1): not an answer: ACELP is a speech audio technique, not a video codec.
+- Alliance for Open Media (×1): not an answer: It is the consortium that develops AV1, not a codec itself.
+- Alliance for Open Media AV1 (×1): the model's name 'AV1' is already in the bank: AV1 is an open, royalty-free video codec developed by the Alliance for Open Media.
+- Alparysoft Lossless Video Codec (×1): **to the Inbox** as Alparysoft Lossless Video Codec (heisenbug): It is a real lossless video codec by Alparysoft, documented on its vendor site and in FFmpeg-related references.
+- Android 13 (×1): not an answer: It is an operating system version, not a video codec.
+- Android Oreo (×1): not an answer: It is an operating system version, not a video codec.
+- Animated JPEG XL (×1): not an answer: It is an animation feature of the JPEG XL image format, not a distinct video codec.
+- Animation (×1): **to the Inbox** as QuickTime Animation (race): It is Apple's QuickTime Animation (RLE) video codec, though the bare word is generic.
+- Apple Animation (×1): the model's name 'QuickTime Animation' is **in the Inbox only: still rejected in play**: It is Apple's QuickTime Animation (RLE) video codec.
+- Apple Graphics (×1): **to the Inbox** as Apple Graphics (heisenbug): It is the historical QuickTime Graphics (SMC) video codec from Apple.
+- Apple Intermediate Codec FFmpeg (×1): the model's name 'Apple Intermediate Codec' is already in the bank: It is Apple's Intermediate Codec (AIC), a real video codec supported by FFmpeg.
+- Apple Lossless Audio Codec (×1): not an answer: ALAC is an audio codec, not a video codec.
+- Apple Music (×1): not an answer: It is a music streaming service, not a video codec.
+- Apple Music [ 2 ] (×1): not an answer: It is not a video codec and is not a recognised name.
+- Apple Pixlet FFmpeg (×1): **to the Inbox** as Apple Pixlet (race): Pixlet is Apple's wavelet-based video codec, supported by FFmpeg.
+- Apple ProRes 422/4444 (×1): the model's name 'Apple ProRes' is already in the bank: ProRes is Apple's widely used professional video codec; 422 and 4444 are its profiles.
+- Apple ProRes 422/4444 FFmpeg (×1): the model's name 'Apple ProRes' is already in the bank: ProRes is Apple's widely used professional video codec, implemented in FFmpeg.
+- Apple Video (×1): **to the Inbox** as Apple Video (race): It is Apple's historical RPZA video codec used in QuickTime.
+- ArithYuv (×1): not an answer: I cannot confirm this as a named video codec.
+- Arithmetic (×1): not an answer: It is a generic term, not a named video codec.
+- Arri (×1): not an answer: ARRI is a camera manufacturer, not a video codec.
+- ArriRaw (×1): not an answer: ARRIRAW is a camera raw recording format rather than a named video codec.
+- Asao (×1): not an answer: I cannot confirm this as a named video codec.
+- Association of Radio Industries and Businesses (×1): not an answer: It is a standards body (ARIB), not a codec.
+- Asymmetric numeral systems (×1): not an answer: It is an entropy coding method, not a named video codec.
+- Audio (×1): not an answer: It is a generic term, not a named video codec.
+- Audio Lossless Coding (×1): not an answer: ALC is an MPEG-4 audio codec, not a video codec.
+- Audio Vivid (×1): not an answer: Audio Vivid is an audio codec, not a video codec.
+- Audio coding format (×1): not an answer: This is a generic category, not a named codec.
+- Audio compression (×1): not an answer: This is a general concept, not a named codec.
+- Autodesk Animator (×1): **to the Inbox** as Autodesk Animator (heisenbug): Autodesk Animator's RLE-based video codec (FourCC AASC) is a real, obscure historical codec.
+- Autodesk Animator Codec (×1): the model's name 'Autodesk Animator' is **in the Inbox only: still rejected in play**: Autodesk Animator's RLE-based video codec (FourCC AASC) is a real, obscure historical codec.
+- BBC (×1): not an answer: BBC is a broadcaster, not a codec.
+- BBC Dirac Codec (×1): the model's name 'Dirac' is already in the bank: Dirac is an open-source wavelet video codec developed by the BBC.
+- BMP (×1): not an answer: BMP is an image file format, not a video codec.
+- BPG (×1): not an answer: BPG is an image format, not a video codec.
+- BWT (×1): not an answer: The Burrows-Wheeler Transform is a general data transform, not a video codec.
+- BiM (×1): not an answer: I cannot identify this as a known video codec.
+- Bink Audio (×1): not an answer: Bink Audio is an audio codec, not a video codec.
+- Bink Smacker (×1): not an answer: This merges two separate codecs, Bink and Smacker, into one name that is not a single codec.
+- Bit rate (×1): not an answer: Bit rate is a measurement concept, not a named codec.
+- Bit rate ABR (×1): not an answer: Average bitrate (ABR) is a rate-control concept, not a named codec.
+- Blackbird (×1): not an answer: I am unsure this is a recognised video codec.
+- Blackbird FORscene video codec (×1): not an answer: I am unsure this is a recognised video codec.
+- Blackmagic (×1): not an answer: Blackmagic is a company name, and the codec is Blackmagic RAW, so the guess alone is not a codec.
+- Blu-ray (×1): not an answer: Blu-ray is an optical disc format, not a video codec.
+- BlueDroid (×1): not an answer: BlueDroid is Android's Bluetooth stack, not a video codec.
+- BlueZ (×1): not an answer: BlueZ is the Linux Bluetooth stack, not a video codec.
+- Bluetooth SIG (×1): not an answer: The Bluetooth SIG is a standards body, not a codec.
+- Bluetooth Special Interest Group (×1): not an answer: The Bluetooth SIG is a standards body, not a codec.
+- Brotli (×1): not an answer: Brotli is a general-purpose lossless compression algorithm, not a video codec.
+- Byte-pair encoding (×1): not an answer: A text compression and tokenization algorithm, not a video codec.
+- CAI Format (×1): not an answer: Not a recognized video codec; unsure.
+- CBR (×1): not an answer: Constant bitrate is a rate-control mode, not a codec.
+- CCITT Group 4 (×1): not an answer: A bilevel fax image compression standard, not a video codec.
+- CD+EG (×1): not an answer: A CD subcode graphics format for karaoke, not a video codec.
+- CD+G (×1): not an answer: A CD subcode graphics format for karaoke, not a video codec.
+- CD-DA (×1): not an answer: The Red Book audio format for CDs, not a video codec.
+- CDXL codec FFmpeg (×1): the model's name 'CDXL' is already in the bank: Commodore Amiga CDXL is a real video format with an FFmpeg decoder.
+- CELP (×1): not an answer: A speech audio coding technique, not a video codec.
+- CELT (×1): not an answer: An audio codec, not a video codec.
+- CM (×1): not an answer: Context modeling is a general technique, not a video codec.
+- CRAM (×1): not an answer: A genomic sequence compression format, not a video codec.
+- CRI (×1): not an answer: CRI is a company name, not a codec.
+- CRI ADX ADPCM vgmstream (×1): not an answer: An audio ADPCM format from CRI, not a video codec.
+- CSR (×1): not an answer: Not a recognized video codec.
+- CTW (×1): not an answer: Context tree weighting is a general compression method, not a video codec.
+- CU-SeeMe (×1): not an answer: A videoconferencing application, not a named video codec.
+- CU-SeeMe video codec (×1): not an answer: CU-SeeMe is a videoconferencing application, not a named video codec; unsure.
+- CVSD (×1): not an answer: A speech delta modulation scheme, not a video codec.
+- CVSD 8 kHz (×1): not an answer: A speech delta modulation scheme, not a video codec.
+- CamStudio GZIP/LZO FFmpeg (×1): **to the Inbox** as CamStudio (race): The CamStudio (CSCD) lossless screen capture video codec is real and supported by FFmpeg.
+- Canonical (×1): not an answer: A company behind Ubuntu, not a video codec.
+- Canopus (×1): the model's name 'Canopus HQ' is already in the bank: Canopus HQ/HQA is a real video codec from Canopus, with an FFmpeg decoder.
+- Chain code (×1): not an answer: A contour representation for shapes in image analysis, not a video codec.
+- China Blue High-definition Disc (×1): not an answer: A disc format, not a video codec.
+- Chinese Standard (×1): not an answer: Describes a national standard family rather than naming a specific codec.
+- Chroma subsampling (×1): not an answer: A signal-processing technique, not a named codec.
+- CineForm HD CineForm-SDK (×1): the model's name 'CineForm' is already in the bank: CineForm is a real intermediate video codec, though the guess also names an SDK and is rarely recalled.
+- Cineform RAW (×1): **to the Inbox** as CineForm RAW (heisenbug): CineForm RAW is a real raw-video variant of the CineForm codec, very rarely recalled.
+- Cinema Craft Encoder (×1): not an answer: An encoder software product, not a codec.
+- CinemaDNG (×1): not an answer: A sequence-of-images file format, not a compression codec.
+- Cinepak [ 90 ] (×1): the model's name 'Cinepak' is already in the bank: Cinepak is a real early video codec from the 1990s, recalled by fewer players; the citation marker is stripped.
+- Cintel (×1): not an answer: A film scanner company, not a codec.
+- Cisco (×1): not an answer: A company; it publishes OpenH264 but is not itself a codec.
+- Code-excited linear prediction (×1): not an answer: A speech audio coding technique (CELP), not a video codec.
+- Codec (×1): not an answer: A generic term, not a named codec.
+- Codec parts (×1): not an answer: Not a named codec.
+- Codec2 (×1): not an answer: Codec 2 is a speech audio codec, not a video codec.
+- Codec2 libcodec2 (×1): not an answer: Codec 2 is a speech audio codec, and libcodec2 is its library, not a video codec.
+- Coding tree unit (×1): not an answer: A block structure concept within HEVC, not a codec.
+- Collaborations (×1): not an answer: Not a codec.
+- Color space (×1): not an answer: A color model concept, not a codec.
+- Community (×1): not an answer: Not a codec.
+- Companding (×1): not an answer: A signal compression technique, not a named video codec.
+- Comparison of audio coding formats (×1): not an answer: A reference article title, not a codec.
+- Comparison of graphics file formats (×1): not an answer: A reference article title, not a codec.
+- Comparison of video codecs (×1): not an answer: A reference article title, not a codec.
+- Comparison of video container formats (×1): not an answer: A reference article title, not a codec.
+- Comparison of video player software (×1): not an answer: A reference article title, not a codec.
+- Compensation (×1): not an answer: A generic term (e.g., motion compensation), not a named codec.
+- Composite Video Baseband Signal (×1): not an answer: A analog video signal standard, not a codec.
+- Compressed data structures (×1): not an answer: A general concept, not a named video codec.
+- Compressed data structures Compressed suffix array (×1): not an answer: A string of unrelated data-structure terms, not a codec.
+- Compressed suffix array (×1): not an answer: A data structure from string indexing, not a video codec.
+- Compression artifact (×1): not an answer: A generic term for compression side effects, not a codec.
+- Compression methods (×1): not an answer: A generic category, not a named codec.
+- Compression ratio (×1): not an answer: A metric, not a codec.
+- Compression software (×1): not an answer: A generic category, not a named codec.
+- Concepts (×1): not an answer: Not a codec.
+- Containers (×1): not an answer: Container formats hold streams; they are not codecs.
+- Continuous Media Markup Language (×1): not an answer: A markup language for annotating media, not a video codec.
+- Convolution (×1): not an answer: A mathematical operation, not a codec.
+- Cook Codec (×1): not an answer: An audio codec used in RealAudio, not a video codec.
+- CoreAVC (×1): **to the Inbox** as CoreAVC (race): A proprietary third-party H.264 video decoder, known mainly to enthusiasts.
+- CorePNG (×1): **to the Inbox** as CorePNG (heisenbug): A lossless PNG-based video codec, obscure even among codec buffs.
+- CorePNG [ de ] (×1): not an answer: The name with a language-link suffix; not a distinct codec name.
+- D-2 (×1): not an answer: A videotape recording format, not a codec.
+- D-3 (×1): not an answer: A videotape recording format, not a codec.
+- D-STAR (×1): not an answer: An amateur radio digital voice protocol, not a codec.
+- DARPA (×1): not an answer: A US defense research agency, not a codec.
+- DCT (×1): not an answer: The discrete cosine transform, a building block of codecs rather than a codec itself.
+- DEFLATE (×1): not an answer: A general lossless data compression algorithm, not a video codec.
+- DIV3 (×1): **to the Inbox** as DIV3 (heisenbug): A FourCC for an early MS-MPEG-4 v3 based video codec used by DivX 3 files.
+- DM (×1): not an answer: Too ambiguous to identify as a named video codec.
+- DMC (×1): not an answer: Not a recognised video codec; likely refers to a general data compression method.
+- DOSBox (×1): not an answer: An x86 DOS emulator, not a video codec.
+- DPCM (×1): not an answer: A generic differential signal-coding technique, not a named video codec.
+- DRA (×1): not an answer: An audio codec, not a video codec.
+- DSPINI SPR Robust (×1): not an answer: Not a recognised codec or format.
+- DST (×1): not an answer: The Discrete Sine Transform, a math transform rather than a codec.
+- DTS (×1): not an answer: An audio codec family, not a video codec.
+- DTS Coherent Acoustics (×1): not an answer: An audio codec, not a video codec.
+- DTS-HD Master Audio (×1): not an answer: A lossless audio codec, not a video codec.
+- DVD-Audio (×1): not an answer: An audio disc format, not a video codec.
+- DVI (×1): **to the Inbox** as DVI (leak): Intel's Digital Video Interactive, a historical video compression technology.
+- DWT (×1): not an answer: The Discrete Wavelet Transform, a technique used inside codecs rather than a codec itself.
+- DXA ScummVM Tools (×1): not an answer: Not a video codec; ScummVM tools are unrelated to video compression.
+- DXV Codec Resolume DXV Codec (×1): the model's name 'Resolume DXV' is already in the bank: Resolume's DXV is a real GPU-friendly video codec, though the guess has extra text.
+- Data compression (×1): not an answer: A general field, not a named codec.
+- Daubechies (×1): not an answer: A surname, referring to wavelet families, not a codec.
+- David A. Huffman (×1): not an answer: A person, the inventor of Huffman coding, not a codec.
+- Deblocking filter (×1): not an answer: A filter stage inside codecs, not a codec.
+- Deep Render codec [ 70 ] [ 71 ] (×1): **to the Inbox** as Deep Render (race): Deep Render is a real AI-based video codec, though the guess includes citation markers.
+- Deflate (×1): not an answer: A general lossless compression algorithm, not a video codec.
+- Delta (×1): not an answer: Too generic; delta encoding is a technique, not a named codec.
+- Delta Incremental (×1): not an answer: Not a named video codec.
+- Dialogic ADPCM (×1): not an answer: An audio codec, not a video codec.
+- Dictionary (×1): not an answer: A generic concept, not a codec.
+- Digital AMPS (×1): not an answer: A cellular telephony standard, not a video codec.
+- Digital Betacam (×1): not an answer: A videotape format; unsure whether it counts as a named video codec.
+- Digital Compact Cassette (×1): not an answer: Audio tape format, not a video codec.
+- Digital Speech Standard (×1): not an answer: Audio codec for dictation, not video.
+- Digital Speech Standard / Quality Play (×1): not an answer: Audio codec for dictation, not video.
+- Digital Subband Video 2 (×1): not an answer: Unable to confirm this as a named video codec.
+- Digital Video Interactive (×1): **to the Inbox** as Digital Video Interactive (leak): Historical Intel/IBM video compression codec (DVI, RTV/Indeo lineage).
+- Direct Stream Digital (×1): not an answer: Audio encoding (DSD), not a video codec.
+- Direct Stream Transfer (×1): not an answer: Lossless audio compression for DSD, not video.
+- DirectPlay (×1): not an answer: Microsoft networking API, not a codec.
+- Discrete cosine transform (×1): not an answer: A mathematical transform used inside codecs, not a named codec.
+- Discrete cosine transform DCT (×1): not an answer: A mathematical transform used inside codecs, not a named codec.
+- Display resolution (×1): not an answer: A display property, not a codec.
+- DivX Media Format (×1): not an answer: A container format name; the DivX codec is the video codec, not this.
+- DjVu (×1): not an answer: Document and image format, not a video codec.
+- Dolby AC-4 (×1): not an answer: Audio codec, not video.
+- Dolby Digital (×1): not an answer: Audio codec (AC-3), not video.
+- Dolby Digital Plus (×1): not an answer: Audio codec (E-AC-3), not video.
+- Dolby E FFmpeg (×1): not an answer: Dolby E is an audio codec and FFmpeg is a tool, not a video codec.
+- Dolby TrueHD (×1): not an answer: Lossless audio codec, not video.
+- Dxtory FFmpeg (×1): not an answer: Dxtory is capture software and FFmpeg is a tool; not a named video codec.
+- Dynamic range (×1): not an answer: An audio or image property, not a codec.
+- ETSI (×1): not an answer: A standards body, not a codec.
+- ETSI LC3plus (×1): not an answer: Audio codec, not video.
+- EVO (×1): not an answer: Enhanced Video Object is a container format, not a codec.
+- EVRC (×1): not an answer: Speech audio codec, not video.
+- EVRC-B (×1): not an answer: Speech audio codec, not video.
+- EVS (×1): not an answer: Enhanced Voice Services is an audio speech codec, not a video codec.
+- EXR (×1): not an answer: OpenEXR is an image file format, not a video codec.
+- EZW (×1): not an answer: Embedded Zerotree Wavelet is an image coding algorithm, not a video codec.
+- Enhanced Full Rate (×1): not an answer: Enhanced Full Rate is a mobile speech codec, not a video codec.
+- Enhanced G-PCC (×1): not an answer: G-PCC is a point cloud geometry and attribute codec, not a video codec.
+- Enhanced Variable Rate Codec (×1): not an answer: EVRC is a speech codec, not a video codec.
+- Enhanced Variable Rate Codec B (×1): not an answer: EVRC-B is a speech codec, not a video codec.
+- Enhanced Voice Services (×1): not an answer: Enhanced Voice Services is an audio speech codec, not a video codec.
+- Entropy (×1): not an answer: Entropy is a measure of information, not a named codec.
+- Entropy Arithmetic (×1): not an answer: Arithmetic coding is an entropy coding technique, not a named video codec.
+- Estimation (×1): not an answer: Motion estimation is a technique used within codecs, not a named codec.
+- European Telecommunications Standards Institute (×1): not an answer: ETSI is a standards organization, not a codec.
+- ExAC (×1): not an answer: ExAC is a genomics aggregation database, not a video codec.
+- Exp-Golomb (×1): not an answer: Exponential-Golomb is a universal entropy code used within codecs, not a named video codec.
+- FAAC (×1): not an answer: FAAC is an AAC audio encoder, not a video codec.
+- FAAD (×1): not an answer: FAAD is an AAC audio decoder, not a video codec.
+- FAAD2 (×1): not an answer: FAAD2 is an AAC audio decoder, not a video codec.
+- FFT (×1): not an answer: The Fast Fourier Transform is a mathematical algorithm, not a codec.
+- FFmpeg (×1): not an answer: FFmpeg is a multimedia framework that contains many codecs, not a single codec.
+- FLAC (×1): not an answer: FLAC is a lossless audio codec, not a video codec.
+- FLIF (×1): not an answer: FLIF is a lossless image format, not a video codec.
+- FM Screen Capture Codec FFmpeg (×1): the model's name 'FM Screen Capture Codec' is already in the bank: FM Screen Capture Codec is a real screen-capture video codec implemented in FFmpeg's libavcodec.
+- FM-index (×1): not an answer: The FM-index is a compressed full-text index data structure, not a video codec.
+- FMOD (×1): not an answer: FMOD is an audio middleware engine, not a video codec.
+- FMOD FADPCM [ 41 ] vgmstream (×1): not an answer: FADPCM is an audio codec used in FMOD and vgmstream, not a video codec.
+- FS-1015 (×1): not an answer: Not a recognised named video codec; the identifier is unclear.
+- FS-1016 (×1): not an answer: Federal Standard 1016 is a speech (audio) codec, not a video codec.
+- FS-1023 (×1): not an answer: Federal Standard 1023 is a speech (audio) codec, not a video codec.
+- FT (×1): not an answer: Too ambiguous to identify as a named video codec.
+- FXpansion (×1): not an answer: A company making audio plugins, not a codec.
+- Facebook (×1): not an answer: A company and social network, not a codec.
+- Facebook EnCodec (×1): not an answer: EnCodec is Meta's neural audio codec, not a video codec.
+- FastCodec (×1): not an answer: Generic name, not a known named video codec.
+- FastStream (×1): not an answer: Not a video codec.
+- Fibonacci (×1): not an answer: A number sequence; Fibonacci coding is not a video codec.
+- Firebird (×1): not an answer: Primarily a database system; the video codec link is too unclear to accept.
+- Firebird [ 65 ] Original FORscene video codec (×1): not an answer: Garbled citation text; the codec identity is too unclear to accept.
+- Flash Screen Video v1/v2 [ 51 ] FFmpeg (×1): the model's name 'Flash Screen Video' is already in the bank: A real lossless screen-capture video codec from Macromedia/Adobe, used in Flash; the citation debris is ignored.
+- Flash Video (×1): not an answer: FLV is a container format, not a codec, though it carries codecs.
+- Fluoride Bluetooth stack (×1): not an answer: A Bluetooth software stack, not a codec.
+- FourCC (×1): not an answer: A four-character identifier scheme for codecs, not a codec itself.
+- Fractal (×1): not an answer: Not a recognised named video codec.
+- Frame (×1): not an answer: A generic term, not a codec.
+- Frame rate (×1): not an answer: A video property, not a codec.
+- Frame types (×1): not an answer: A video concept (I, P, B frames), not a codec.
+- Fraps codec (×1): not an answer: Fraps is screen-capture software; its codec is not clearly a named standalone codec.
+- Fraunhofer FDK AAC (×1): not an answer: An audio codec, not a video codec.
+- Free Lossless Audio Codec (×1): not an answer: An audio codec, not a video codec.
+- Free and open-source software portal (×1): not an answer: A Wikipedia portal page, not a codec.
+- Full Rate (×1): not an answer: GSM full-rate is a speech (audio) codec, not a video codec.
+- G.711 (×1): not an answer: G.711 is an ITU-T audio codec for telephony, not a video codec.
+- G.711 A-law (×1): not an answer: A-law is a companding variant of the G.711 audio codec, not a video codec.
+- G.711.0 (×1): not an answer: G.711.0 is a lossless audio compression recommendation, not a video codec.
+- G.711.1 (×1): not an answer: G.711.1 is an ITU-T wideband audio codec, not a video codec.
+- G.718 (×1): not an answer: G.718 is an ITU-T speech audio codec, not a video codec.
+- G.718B (×1): not an answer: G.718B is an ITU-T speech audio codec extension, not a video codec.
+- G.719 (×1): not an answer: G.719 is an ITU-T full-band audio codec, not a video codec.
+- G.721 (×1): not an answer: G.721 is an ITU-T ADPCM audio codec, not a video codec.
+- G.722 (×1): not an answer: G.722 is an ITU-T wideband audio codec, not a video codec.
+- G.722 FFmpeg (×1): not an answer: This is an FFmpeg implementation of the G.722 audio codec, not a video codec.
+- G.722.1 (×1): not an answer: G.722.1 is an ITU-T audio codec for low-bitrate speech and music, not a video codec.
+- G.722.2 (×1): not an answer: G.722.2 is the ITU-T designation for AMR-WB, an audio codec, not a video codec.
+- G.722B (×1): not an answer: G.722B is not a recognized video codec and is not a standard codec name.
+- G.723 (×1): not an answer: G.723 is an ITU-T speech audio codec family, not a video codec.
+- G.723.1 (×1): not an answer: G.723.1 is an ITU-T low-bitrate speech audio codec, not a video codec.
+- G.726 (×1): not an answer: G.726 is an ITU-T ADPCM audio codec, not a video codec.
+- G.727 (×1): not an answer: G.727 is an ITU-T embedded ADPCM audio codec, not a video codec.
+- G.728 (×1): not an answer: G.728 is an ITU-T low-delay speech audio codec, not a video codec.
+- G.729 (×1): not an answer: G.729 is an ITU-T speech audio codec, not a video codec.
+- G.729.1 (×1): not an answer: G.729.1 is an ITU-T embedded speech and audio codec, not a video codec.
+- G.729a (×1): not an answer: G.729a is a reduced-complexity variant of the G.729 audio codec, not a video codec.
+- G.729ab (×1): not an answer: G.729ab is not a recognized video codec; it is a G.729 audio variant designation.
+- G.729b (×1): not an answer: G.729b is a VAD/DTX variant of the G.729 audio codec, not a video codec.
+- G.729d (×1): not an answer: G.729d is an annex variant of the G.729 audio codec, not a video codec.
+- G.729e (×1): not an answer: G.729e is an annex variant of the G.729 audio codec, not a video codec.
+- GB (×1): not an answer: Not a video codec; GB is an abbreviation for gigabyte, a storage unit.
+- GDI (×1): not an answer: Graphics Device Interface is a Windows graphics API, not a video codec.
+- GIF (×1): not an answer: GIF is an image format, not a video compression codec.
+- GSM (×1): not an answer: GSM is an audio speech codec, not a video codec.
+- GSM-EFR (×1): not an answer: GSM-EFR is an audio speech codec, not a video codec.
+- GSM-FR (×1): not an answer: GSM-FR is an audio speech codec, not a video codec.
+- GSM-HR (×1): not an answer: GSM-HR is an audio speech codec, not a video codec.
+- GXF (×1): not an answer: GXF is a container/exchange format, not a video compression codec.
+- GameCube (×1): not an answer: GameCube is a video game console.
+- Gamma (×1): not an answer: Gamma is a display tone-response concept, not a codec.
+- Global IP Solutions (×1): not an answer: Global IP Solutions was a company that developed audio codecs, not a named video codec.
+- GoPro (×1): not an answer: GoPro is a camera company, not a named codec.
+- GoToMeeting (×1): not an answer: GoToMeeting is a conferencing software product, not a codec.
+- GoToMeeting codec FFmpeg (×1): not an answer: This refers to a software product and a library, not a named video codec.
+- Golomb (×1): not an answer: Golomb coding is an entropy coding technique, not a named video codec.
+- Google (×1): not an answer: Google is a company, not a codec.
+- Google Duo (×1): not an answer: Google Duo is a video calling app, not a codec.
+- Google internet Speech Audio Codec (×1): not an answer: This is an audio codec (iSAC), not a video codec.
+- Grammar (×1): not an answer: Grammar is not a video codec.
+- Grammar Re-Pair (×1): not an answer: Re-Pair is a grammar-based lossless compression algorithm, not a video codec.
+- Graphics (×1): not an answer: Graphics is a general term, not a named video codec.
+- Grass Valley (×1): not an answer: Grass Valley is a broadcast equipment company, not a single named codec.
+- Grass Valley HQ/HQA/HQX Grass Valley Codec Option (×1): **to the Inbox** as Grass Valley HQ/HQA/HQX (race): HQ, HQA and HQX are real intermediate video codecs from Canopus, later Grass Valley.
+- Grass Valley Lossless Grass Valley Codec Option (×1): **to the Inbox** as Grass Valley Lossless (heisenbug): Canopus Lossless is a real video codec in the Grass Valley/Canopus ecosystem, though very obscure.
+- Guobiao standards (×1): not an answer: Guobiao standards are a category of Chinese national standards, not one named codec.
+- H.120 (×1): **to the Inbox** as H.120 (race): ITU-T's 1984 video conferencing codec, an early historical standard.
+- H.222.0 (×1): not an answer: It is the MPEG-2 Systems (transport and program stream) specification, not a video codec.
+- H.262/MPEG-2 Part 2 (×1): **to the Inbox** as MPEG-2 Part 2 (H.262) (npe): The standard video codec behind DVD and broadcast digital TV.
+- H.263 FFmpeg H.263 (×1): the model's name 'H.263' is already in the bank: An ITU-T video conferencing codec, and FFmpeg includes an implementation of it.
+- H.265 lossless [ 43 ] x265 (×1): **to the Inbox** as H.265/HEVC (npe): The High Efficiency Video Coding standard, with x265 as its popular encoder.
+- H.267 / Enhanced Compression Model (×1): **to the Inbox** as Enhanced Compression Model (ECM) (heisenbug): A JVET reference software model for next-generation video coding, tied to the H.267 successor project.
+- HCADecoder (×1): not an answer: HCA is an audio codec, and this is a decoder tool for it, not a video codec.
+- HD Radio (×1): not an answer: A digital radio broadcast system, not a video codec.
+- HD-AAC (×1): not an answer: An audio codec, not a video codec.
+- HDX4 (×1): not an answer: Not a recognised video codec.
+- HE-AAC (×1): not an answer: An audio codec, not a video codec.
+- HEIF (×1): not an answer: An image container format, not a video codec.
+- HWA Alliance/Savitech LHDC [ 18 ] HWA encoder/decoder (×1): not an answer: A Bluetooth audio codec, not a video codec.
+- Half Rate (×1): not an answer: A GSM speech codec, audio only.
+- Hands-Free Profile (×1): not an answer: A Bluetooth profile, not a codec.
+- Hap/Hap Alpha/Hap Q VIDVOX hap codec (×1): the model's name 'Hap' is already in the bank: A GPU-accelerated video codec by Vidvox, with Hap Alpha and Hap Q variants.
+- Harmonic and Individual Lines and Noise (×1): not an answer: An MPEG-4 parametric audio coder, not a video codec.
+- HiBy Ultra Audio Transmission (×1): not an answer: A HiBy audio transmission feature, not a video codec.
+- Huawei (×1): not an answer: A company, not a codec.
+- Huawei FreeBuds (×1): not an answer: A product line of earbuds, not a codec.
+- Huawei FreeBuds [ 4 ] (×1): not an answer: A product line of earbuds, not a codec.
+- Huffman (×1): not an answer: A general entropy coding method, not a named video codec.
+- Huffman Adaptive (×1): not an answer: A general entropy coding method, not a named video codec.
+- Hutter Prize (×1): not an answer: A compression contest, not a codec.
+- Hybrid (×1): not an answer: A generic term, not a named video codec.
+- Hybrid Digital Coding (×1): not an answer: Not a recognized named video codec; it reads as a generic description of hybrid coding schemes.
+- I420 (×1): not an answer: A raw YUV 4:2:0 planar pixel format, not a compression codec.
+- I422 (×1): not an answer: A raw YUV 4:2:2 chroma-subsampling pixel format, not a codec.
+- I444 (×1): not an answer: A raw YUV 4:4:4 chroma-subsampling pixel format, not a codec.
+- ICER (×1): not an answer: A wavelet image compressor used for still images, not a video codec.
+- IEC (×1): not an answer: A standards organization, not a codec.
+- IEEE (×1): not an answer: A standards organization, not a codec.
+- IETF (×1): not an answer: A standards organization, not a codec.
+- IETF Internet Draft SILK (×1): not an answer: SILK is a speech/audio codec, not a video codec.
+- IFF (×1): not an answer: Interchange File Format is a container format, not a video codec.
+- IMBE (×1): not an answer: A speech codec for audio, not video.
+- IS-127 (×1): not an answer: EVRC, a speech codec for audio, not video.
+- IS-641 (×1): not an answer: A speech codec for audio, not video.
+- IS-733 (×1): not an answer: QCELP, a speech codec for audio, not video.
+- ISO (×1): not an answer: A standards organization, not a codec.
+- ISO/IEC base media file format (×1): not an answer: ISO base media file format is a container specification, not a codec.
+- ITU (×1): not an answer: A standards organization, not a codec.
+- ITU standards (×1): not an answer: A generic reference to standards, not a named codec.
+- ITU-T (×1): not an answer: A standards sector of the ITU, not a codec.
+- ITU-T/ISO/IEC standards (×1): not an answer: A generic reference to standards bodies, not a named codec.
+- IV31 (×1): **to the Inbox** as Indeo Video 3.1 (heisenbug): IV31 is the FourCC for Intel's Indeo Video 3.1 video codec.
+- IYUV (×1): not an answer: A FourCC label for raw YUV 4:2:0 data, not a compression codec.
+- IgCodec (×1): not an answer: Not a recognized named video codec.
+- Image (×1): not an answer: A generic term, not a named codec.
+- Image compression (×1): not an answer: A generic technique, not a named video codec.
+- Image resolution (×1): not an answer: A property of images, not a codec.
+- Impala (×1): not an answer: Cloudera's SQL query engine, not a codec.
+- Impala Blackbird audio codec (×1): not an answer: Unverified, and an audio codec rather than a video one.
+- Incremental (×1): not an answer: A general term, not a codec.
+- Indeo 3 [ 66 ] /4/5 [ 67 ] FFmpeg (×1): the model's name 'Indeo 3' is already in the bank: Intel's historical video codec family; the citation markers and FFmpeg are noise, and Indeo 4 and 5 are also real codecs.
+- Information theory (×1): not an answer: A mathematical field, not a codec.
+- Information theory Timeline (×1): not an answer: A history article about a field, not a codec.
+- Ingenient MJPEG (×1): not an answer: Vendor-prefixed Motion JPEG implementation rather than a named codec.
+- Inmarsat (×1): not an answer: A satellite communications operator.
+- Inmarsat INMARSAT-M IMBE (×1): not an answer: IMBE is a speech codec, not a video codec.
+- Inmarsat Mini-M AMBE (×1): not an answer: AMBE is a speech codec, not a video codec.
+- Input/output (×1): not an answer: A general computing concept, not a codec.
+- Instagram (×1): not an answer: A social media app, not a codec.
+- Intel Indeo 3 (×1): the model's name 'Indeo 3' is already in the bank: Intel's historical video codec, Indeo 3.
+- Intel Indeo Video (×1): **to the Inbox** as Indeo Video (leak): Intel's Indeo Video family of historical video codecs.
+- Intel RLE (×1): not an answer: Unsure whether this is a named video codec.
+- InterVideo (×1): not an answer: A software company, not a codec.
+- InterVideo Video Decoder (×1): not an answer: A decoder product, not a named codec.
+- Interlace (×1): not an answer: A scan format, not a codec.
+- Internet Draft (×1): not an answer: An IETF document type, not a codec.
+- Internet Low Bit Rate Codec (×1): not an answer: iLBC is an audio speech codec, not a video codec.
+- Internet Video Coding (×1): **to the Inbox** as Internet Video Coding (race): ISO/IEC 14496-33 (IVC), a standardized video codec.
+- JBIG (×1): not an answer: A bilevel image codec, not a video codec.
+- JBIG2 (×1): not an answer: A bilevel image codec, not a video codec.
+- JPEG (×1): not an answer: An image codec; Motion JPEG is video but plain JPEG is not.
+- JPEG XS lossless FastTICO-XS (×1): not an answer: JPEG XS is a real video codec, but the trailing 'lossless FastTICO-XS' is not a recognised part of its name, so the entry is unclear.
+- JPEG-LS (×1): not an answer: JPEG-LS is a lossless image codec, not a video codec.
+- KLT (×1): not an answer: The Karhunen-Loève transform is a mathematical technique, not a named codec.
+- Kolmogorov complexity (×1): not an answer: Kolmogorov complexity is a theoretical concept, not a codec.
+- L2HC (×1): not an answer: L2HC is an audio codec I cannot confirm as a video codec.
+- LAME (×1): not an answer: LAME is an MP3 audio encoder, not a video codec.
+- LAR (×1): not an answer: Log-area ratios are a speech-coding parameter, not a codec.
+- LC3 (×1): not an answer: LC3 is a Bluetooth audio codec, not a video codec.
+- LCL Codecs (×1): not an answer: I cannot identify a named video codec matching this entry.
+- LDAC (×1): not an answer: LDAC is a Sony Bluetooth audio codec, not a video codec.
+- LDCT (×1): not an answer: LDCT refers to a transform technique (lapped DCT), not a named video codec.
+- LHA/LZH (×1): not an answer: LHA/LZH is a file archiver format, not a video codec.
+- LHDC (×1): not an answer: LHDC is a high-resolution Bluetooth audio codec, not a video codec.
+- LLAC (×1): not an answer: LLAC is a lossless audio codec, not a video codec.
+- LLAC [ 19 ] HWA encoder/decoder (×1): not an answer: This is an audio codec implementation, not a video codec.
+- LP (×1): not an answer: LP usually denotes linear prediction, a technique rather than a named codec.
+- LPC (×1): not an answer: Linear predictive coding is a speech-analysis technique, not a video codec.
+- LPEC (×1): not an answer: I cannot identify a named video codec matching this entry.
+- LSP (×1): not an answer: Line spectral pairs are a speech-coding parameter, not a codec.
+- LZ (×1): not an answer: LZ names a family of lossless compression algorithms, not a video codec.
+- LZ4 (×1): not an answer: LZ4 is a general-purpose lossless compressor, not a video codec.
+- LZ77 + Huffman + ANS Zstandard (×1): not an answer: Zstandard is a general-purpose compressor, not a video codec.
+- LZ77 + Huffman + context Brotli (×1): not an answer: Brotli is a general-purpose compressor, not a video codec.
+- LZ77 + Huffman Deflate (×1): not an answer: Deflate is a general-purpose compression format, not a video codec.
+- LZ77 + Range LZMA (×1): not an answer: LZMA is a general-purpose compressor, not a video codec.
+- LZFSE (×1): not an answer: Apple's general-purpose lossless data compressor, not a video codec.
+- LZJB (×1): not an answer: A general-purpose Lempel-Ziv compression algorithm used in ZFS, not a video codec.
+- LZMA (×1): not an answer: A general-purpose lossless compression algorithm, not a video codec.
+- LZO (×1): not an answer: A fast general-purpose data compression algorithm, not a video codec.
+- LZRW (×1): not an answer: A general-purpose data compression algorithm family, not a video codec.
+- LZS (×1): not an answer: A general-purpose lossless data compression algorithm, not a video codec.
+- LZSS (×1): not an answer: A general-purpose LZ77 variant for data compression, not a video codec.
+- LZSS + Huffman LHA/LZH (×1): not an answer: An archiver compression scheme for files, not a video codec.
+- LZW (×1): not an answer: A general-purpose data compression algorithm used in formats like GIF, not a video codec.
+- LZWL (×1): not an answer: Not a recognised video codec; no known named instance.
+- LZX (×1): not an answer: A Microsoft data compression algorithm for archives, not a video codec.
+- Lapped transform (×1): not an answer: A general signal-transform technique, not a named codec.
+- LaserDisc (×1): not an answer: An analog optical video storage format, not a video compression codec.
+- LaserDisc RF signal ld-decode (×1): not an answer: A decoder for analog LaserDisc RF captures, not a named video codec.
+- Latency (×1): not an answer: A general networking and computing concept, not a codec.
+- Lawrence Berkeley National Laboratory (×1): not an answer: A research institution, not a video codec.
+- Lempel–Ziv (×1): not an answer: A family of general-purpose compression algorithms, not a named video codec.
+- Lempel–Ziv 842 (×1): not an answer: A general-purpose data compression algorithm, not a video codec.
+- Levenshtein (×1): not an answer: An edit-distance metric for strings, not a codec.
+- LibRaw (×1): not an answer: A library for decoding camera raw still images, not a video codec.
+- Linear predictive coding (×1): not an answer: A speech and audio coding technique, not a video codec.
+- Linear pulse-code modulation (×1): not an answer: A digital audio sampling method, not a video codec.
+- List of codecs (×1): not an answer: A reference list article, not a codec.
+- List of data compression algorithms (×1): not an answer: A reference list article, not a codec.
+- List of open-source codecs (×1): not an answer: A reference list article, not a codec.
+- Lists (×1): not an answer: A generic data-structure term, not a video codec.
+- Lossless (×1): not an answer: A property of compression, not a named codec.
+- Lossless Predictive Audio Compression (×1): not an answer: LPAC is an audio codec, not a video codec.
+- Lossless Transform Audio Compression (×1): not an answer: LTAC is an audio codec, not a video codec.
+- Lossless data compression (×1): not an answer: A general concept, not a named codec.
+- Lossless type (×1): not an answer: Not a named codec.
+- Lossy (×1): not an answer: A property of compression, not a named codec.
+- Lossy data compression § Audio (×1): not an answer: A section heading from a reference article, not a codec.
+- Lossy type (×1): not an answer: Not a named codec.
+- Low Complexity Subband Coding (×1): not an answer: SBC is a Bluetooth audio codec, not a video codec.
+- Lyra (×1): not an answer: Google's speech/audio codec, not a video codec.
+- M2TS (×1): not an answer: A container format (MPEG-2 transport stream), not a codec.
+- M4S2 (×1): not an answer: A FourCC identifier, not a recognised codec name; unsure.
+- MDCT (×1): not an answer: A transform used inside codecs, not a codec itself.
+- MELP (×1): not an answer: A speech codec, not a video codec.
+- MLP (×1): not an answer: Meridian Lossless Packing is an audio codec, not a video codec.
+- MNG (×1): not an answer: Multiple-image Network Graphics is an animation image format, not a video codec.
+- MOD and TOD (×1): not an answer: Camcorder file formats (containers), not codecs.
+- MP1 (×1): not an answer: MPEG-1 Audio Layer I, an audio codec, not a video codec.
+- MP2 (×1): not an answer: MPEG-1 Audio Layer II, an audio codec, not a video codec.
+- MP3 (×1): not an answer: An audio codec, not a video codec.
+- MP4S (×1): not an answer: Not a recognised video codec name.
+- MPEG (×1): not an answer: An standards group and family, not a single named codec.
+- MPEG Surround (×1): not an answer: A spatial audio coding tool, not a video codec.
+- MPEG media transport (×1): not an answer: MMT is a transport standard, not a video codec.
+- MPEG-1 Layer I (×1): not an answer: Audio codec (MP1), not a video codec.
+- MPEG-1 Layer II (×1): not an answer: Audio codec (MP2), not a video codec.
+- MPEG-1 Layer II Multichannel (×1): not an answer: Audio codec extension, not a video codec.
+- MPEG-1 Layer III (×1): not an answer: Audio codec (MP3), not a video codec.
+- MPEG-2 Part 7 (×1): not an answer: Advanced Audio Coding (AAC) audio standard, not video.
+- MPEG-21 Part 9 (×1): not an answer: MPEG-21 Part 9 is a file format specification, not a codec.
+- MPEG-4 (×1): the model's name 'MPEG-4 Part 2' is already in the bank: The name usually refers to MPEG-4 Part 2 visual, the codec behind DivX and Xvid.
+- MPEG-4 AAC reference software (×1): not an answer: Reference software for an audio codec, not a video codec.
+- MPEG-4 Audio (×1): not an answer: Audio coding framework, not a video codec.
+- MPEG-4 Audio MPEG-4 CELP (×1): not an answer: Speech audio coding tool, not a video codec.
+- MPEG-4 Part 14 (×1): not an answer: MP4 container format, not a codec.
+- MPEG-4 Part 17 (×1): not an answer: Timed text (subtitle) format, not a video codec.
+- MPEG-4 Part 2 / ASP (×1): the model's name 'MPEG-4 Part 2' is already in the bank: Advanced Simple Profile is the MPEG-4 Part 2 video codec used by DivX and Xvid.
+- MPEG-4 Part 3 (×1): not an answer: Audio part of MPEG-4, not a video codec.
+- MPEG-4 SStP (×1): not an answer: A profile within MPEG-4 Part 2, not a distinct named codec.
+- MPEG-4 Web Video Coding (×1): **to the Inbox** as MPEG-4 Web Video Coding (heisenbug): MPEG-4 Part 29 Web Video Coding is a real, but obscure, video codec standard.
+- MPEG-5 Part 1 / EVC (×1): the model's name 'MPEG-5 EVC' is already in the bank: Essential Video Coding is a real MPEG video codec standard, less widely known than AVC or HEVC.
+- MPEG-D (×1): not an answer: A family of audio technologies, not a video codec.
+- MPEG-ES (×1): not an answer: Elementary stream format, not a codec.
+- MPEG-H (×1): not an answer: Umbrella standard family, not a specific video codec.
+- MPEG-H 3D Audio (×1): not an answer: Audio codec, not a video codec.
+- MPEG-H MPEG-H 3D Audio (×1): not an answer: Audio codec, not a video codec.
+- MPEG-H Part 2 / HEVC (×1): the model's name 'HEVC' is already in the bank: High Efficiency Video Coding (H.265) is a widely known video codec.
+- MPEG-I (×1): not an answer: Umbrella family for immersive media, not a specific codec.
+- MPEG-I Part 3 / VVC (×1): the model's name 'VVC' is already in the bank: Versatile Video Coding (H.266) is a real video codec, less common than HEVC.
+- MPEG-PS (×1): not an answer: MPEG Program Stream is a container format, not a video compression codec.
+- MPEG-TS (×1): not an answer: MPEG Transport Stream is a container format, not a video compression codec.
+- MPG1 (×1): not an answer: It is an informal abbreviation rather than a recognised named codec, so membership is uncertain.
+- MQA (×1): not an answer: Master Quality Authenticated is an audio codec, not a video codec.
+- MQA MQair (×1): not an answer: MQA and MQair are audio codec names, not video codecs.
+- MS GSM Windows Media Player (×1): not an answer: GSM is an audio codec and this combined string does not name a single video codec.
+- MS-ADPCM Windows Media Player (×1): not an answer: MS-ADPCM is an audio codec, not a video codec.
+- MSS1 (×1): **to the Inbox** as MSS1 (heisenbug): MSS1 is Microsoft's Windows Media screen video codec, identified by its FourCC.
+- MSS2 (×1): **to the Inbox** as MSS2 (heisenbug): MSS2 is Microsoft's Windows Media Video 9 Screen video codec, identified by its FourCC.
+- MSU (×1): **to the Inbox** as MSU Lossless Video Codec (heisenbug): MSU refers to the lossless video codec family from Moscow State University's graphics group.
+- MSU Lossless (×1): the model's name 'MSU Lossless Video Codec' is **in the Inbox only: still rejected in play**: This is the Moscow State University lossless video codec under a shortened name.
+- MSU Lossless Video Codec (×1): already added to the Inbox earlier in this run: This is the Moscow State University lossless video codec by its full name.
+- MSU Screen Capture Lossless (×1): **to the Inbox** as MSU Screen Capture Lossless Codec (heisenbug): This is a lossless screen-capture video codec from Moscow State University.
+- MSZH (×1): **to the Inbox** as MSZH (heisenbug): MSZH is a lossless video codec from the Lossless Codec Library, identified by its FourCC.
+- MT9 (×1): not an answer: I do not recognise MT9 as a named video codec.
+- MTF (×1): not an answer: I do not recognise MTF as a named video codec.
+- MXF (×1): not an answer: Material Exchange Format is a container format, not a compression codec.
+- Macroblock (×1): not an answer: A macroblock is a coding unit within codecs, not a codec itself.
+- MagicYUV [ 55 ] MagicYUV SDK (×1): the model's name 'MagicYUV' is already in the bank: MagicYUV is a real lossless video codec, and the bracketed citation and SDK text are noise.
+- MainConcept (×1): not an answer: MainConcept is a software company, not a codec.
+- MainConcept M-JPEG (×1): **to the Inbox** as MainConcept M-JPEG (heisenbug): MainConcept shipped an M-JPEG video codec implementation.
+- MainConcept MPEG-1 (×1): **to the Inbox** as MainConcept MPEG-1 (heisenbug): MainConcept shipped a named MPEG-1 video encoder and decoder product.
+- MainConcept MPEG-2 (×1): **to the Inbox** as MainConcept MPEG-2 (heisenbug): MainConcept shipped a named MPEG-2 video encoder and decoder product.
+- Mark Adler (×1): not an answer: Mark Adler is a person, co-author of zlib, not a codec.
+- Matroska (×1): not an answer: Matroska is a container format, not a compression codec.
+- Matroska WebM (×1): not an answer: Matroska and WebM are container formats, not video codecs.
+- Meridian Lossless Packing (×1): not an answer: MLP is a lossless audio codec, not a video codec.
+- Messenger (×1): not an answer: Messenger is a chat application, not a codec.
+- Meta (×1): not an answer: Meta is a company, not a codec.
+- Methods (×1): not an answer: Not a codec.
+- Micronas (×1): not an answer: Micronas is a chip company, not a codec.
+- Microsoft H.263 (×1): **to the Inbox** as Microsoft H.263 (race): Microsoft shipped its own H.263 video decoder/encoder in Windows.
+- Microsoft Live Communication Server (×1): not an answer: A server product, not a codec.
+- Microsoft Office 97 (×1): not an answer: An office suite, not a codec.
+- Microsoft RLE (×1): **to the Inbox** as Microsoft RLE (race): Microsoft RLE is a run-length video codec used in AVI files.
+- Microsoft Teams (×1): not an answer: A collaboration app, not a codec.
+- Microsoft Video 1 (×1): **to the Inbox** as Microsoft Video 1 (race): Microsoft Video 1 (MSVC) is an early Windows AVI video codec.
+- Microsoft Windows (×1): not an answer: An operating system, not a codec.
+- MiniDisc (×1): not an answer: A storage/audio format, not a video codec.
+- Mobiclip (×1): **to the Inbox** as Mobiclip (heisenbug): Mobiclip is a proprietary mobile video codec from the company of the same name.
+- Modified (×1): not an answer: Not a codec.
+- Modified discrete cosine transform (×1): not an answer: MDCT is a transform used inside codecs, not a codec itself.
+- Monkey's Audio (×1): not an answer: A lossless audio codec, not a video codec.
+- Morgan Multimedia M-JPEG [ 73 ] (×1): **to the Inbox** as Morgan Multimedia M-JPEG (heisenbug): Morgan Multimedia's M-JPEG is a listed Motion JPEG video codec implementation.
+- Morgan Multimedia M-JPEG2000 [ 74 ] (×1): **to the Inbox** as Morgan Multimedia M-JPEG2000 (heisenbug): Morgan Multimedia's M-JPEG2000 is a listed Motion JPEG 2000 video codec implementation.
+- Morgan Multimedia dcpPlayer (×1): not an answer: dcpPlayer is a digital cinema player application, not a codec.
+- Motion Compensation (×1): not an answer: A prediction technique used in codecs, not a codec.
+- Motion JPEG 2000 (×1): **to the Inbox** as Motion JPEG 2000 (leak): Motion JPEG 2000 (ISO/IEC 15444-3) is a real video codec format.
+- Motion JPEG 2000 lossless libopenjpeg (×1): not an answer: A library-specific encoder configuration of Motion JPEG 2000, not a distinct codec.
+- Motion JPEG FFmpeg (×1): not an answer: An FFmpeg implementation of Motion JPEG, not a distinct codec.
+- Motion JPEG XR (×1): not an answer: JPEG XR is an image format, and I can't confirm a named Motion JPEG XR video codec.
+- MotionPixels (×1): **to the Inbox** as MotionPixels (race): A historical video codec with a decoder in FFmpeg.
+- Multichannel (×1): not an answer: A generic audio term, not a video codec.
+- Multimedia (×1): not an answer: A broad category, not a named codec.
+- Multiview Video Coding (×1): **to the Inbox** as Multiview Video Coding (leak): MVC is a standardized H.264 extension for multi-view video.
+- Musepack (×1): not an answer: An audio codec, not a video codec.
+- NETVC (×1): **to the Inbox** as NETVC (race): The IETF Internet Video Coding project, which led to AV1 work.
+- NICAM (×1): not an answer: An audio broadcast system for analog TV, not a video codec.
+- NTSC (×1): not an answer: A broadcast signal and color standard, not a compression codec.
+- NTSC broadcast signal gr-ntsc (×1): not an answer: A GNU Radio NTSC decoder, not a codec.
+- NTT TwinVQ Encoder (×1): not an answer: TwinVQ is an audio codec.
+- NTT TwinVQ FFmpeg (×1): not an answer: TwinVQ is an audio codec.
+- NVDEC (×1): not an answer: NVIDIA's hardware decoding interface, not a codec.
+- NVENC (×1): not an answer: NVIDIA's hardware encoder engine, not a named codec.
+- NearLink (×1): not an answer: A short-range wireless communication standard.
+- Nellymoser Asao Codec (×1): not an answer: An audio codec.
+- Nellymoser Asao Codec FFmpeg (×1): not an answer: An audio codec.
+- Nero AAC Codec (×1): not an answer: An audio codec.
+- Nero Digital (×1): **to the Inbox** as Nero Digital (race): A named MPEG-4-based video codec family from Nero.
+- Network Device Interface (×1): not an answer: NDI is a video-over-IP protocol, not a codec.
+- NewTek (×1): not an answer: A company name, not a codec.
+- NewTek NT25 (×1): not an answer: I can't confirm this as a named video codec.
+- Nintendo (×1): not an answer: A company name, not a codec.
+- Nintendo 3DS (×1): not an answer: A games console, not a codec.
+- Nintendo European Research & Development (×1): not an answer: A company name, not a codec.
+- Nintendo Mobiclip video codec FFmpeg (×1): **to the Inbox** as Nintendo Mobiclip (leak): Nintendo's proprietary video codec, supported by an FFmpeg decoder.
+- Non-compression (×1): not an answer: A description of an absence of compression, not a codec.
+- NotchLC FFmpeg (×1): **to the Inbox** as NotchLC (race): Real lossless-style video codec created by Notch, with an FFmpeg decoder.
+- Nyquist–Shannon theorem (×1): not an answer: A sampling theorem from signal theory, not a codec.
+- OMS Video (×1): not an answer: Not confidently identifiable as a named video codec.
+- OSQ (×1): not an answer: Original Sound Quality is an audio codec, not a video codec.
+- Ogg (×1): not an answer: A container format, not a video codec; its video codec is Theora.
+- On2 (×1): not an answer: Name of a company, not a codec.
+- On2 Technologies (×1): not an answer: A company, not a codec.
+- Open Media Commons (×1): not an answer: An organisation, not a codec.
+- Open Media Commons standards (×1): not an answer: Refers to standards bodies, not a named codec.
+- OptimFROG (×1): not an answer: A lossless audio codec, not a video codec.
+- Opus (×1): not an answer: An audio codec, not a video codec.
+- Original Sound Quality (×1): not an answer: An audio codec, not a video codec.
+- Other (×1): not an answer: Not a named codec.
+- Others (×1): not an answer: Not a named codec.
+- PAL (×1): not an answer: An analogue colour television system, not a codec.
+- PAL broadcast signal Pyctools-PAL (×1): not an answer: A broadcast signal format and a tool, not a codec.
+- PAQ (×1): not an answer: A general-purpose data compressor family, not a video codec.
+- PCM (×1): not an answer: Pulse-code modulation is an audio encoding, not a video codec.
+- PCM A-law (×1): not an answer: An audio companding scheme, not a video codec.
+- PDC (×1): not an answer: A cellular network standard, not a video codec.
+- PDC-EFR (×1): not an answer: A speech codec, not a video codec.
+- PDC-EFR ACELP 6.7 kbit/s (×1): not an answer: A speech codec mode, not a video codec.
+- PDC-EFR CS-ACELP 8 kbit/s (×1): not an answer: A speech codec mode, not a video codec.
+- PDC-FR (×1): not an answer: Not a video codec I can confirm; unsure, so rejected.
+- PDC-HR (×1): not an answer: Not a video codec I can confirm; unsure, so rejected.
+- PGF (×1): not an answer: Progressive Graphics File is an image format, not a video codec.
+- PNG (×1): not an answer: Portable Network Graphics is a still-image format, not a video codec.
+- PPM (×1): not an answer: Portable Pixmap is a still-image format, not a video codec.
+- PS4 (×1): not an answer: PlayStation 4 is a games console, not a video codec.
+- PSNR (×1): not an answer: Peak signal-to-noise ratio is a quality metric, not a codec.
+- Packed PCM (×1): not an answer: A raw audio sample layout, not a video codec.
+- Part 1 / EVC (×1): the model's name 'MPEG-5 EVC' is already in the bank: MPEG-5 Essential Video Coding (ISO/IEC 23094-1) is a real standardized video codec.
+- Part 10 / AVC (×1): **to the Inbox** as H.264/AVC (off-by-one): H.264 (MPEG-4 Part 10, AVC) is the most widely known video codec.
+- Part 2 / ASP (×1): **to the Inbox** as MPEG-4 Part 2 (ASP) (leak): Advanced Simple Profile of MPEG-4 Part 2, used by DivX and Xvid.
+- Part 2 / HEVC (×1): the model's name 'H.265/HEVC' is **in the Inbox only: still rejected in play**: High Efficiency Video Coding (H.265, MPEG-H Part 2) is a common video codec.
+- Part 2 / LCEVC (×1): the model's name 'MPEG-5 LCEVC' is already in the bank: Low Complexity Enhancement Video Coding (MPEG-5 Part 2) is a real, fairly obscure video codec.
+- Part 3 / VVC (×1): **to the Inbox** as H.266/VVC (leak): Versatile Video Coding (H.266, MPEG-I Part 3) is a real standardized video codec.
+- Part 33 / IVC (×1): **to the Inbox** as MPEG-4 Part 33 IVC (race): Internet Video Coding (ISO/IEC 14496-33) is a real but rarely known video codec.
+- Pegasus PICVideo M-JPEG (×1): **to the Inbox** as Pegasus PICVideo M-JPEG (heisenbug): PICVideo M-JPEG is a real Motion JPEG video codec from Pegasus Imaging.
+- People (×1): not an answer: Not a video codec.
+- Perceptual Audio Coder (×1): not an answer: An audio codec, not a video codec.
+- Phil Katz (×1): not an answer: A person (creator of PKZIP), not a codec.
+- Photo CD (×1): not an answer: Kodak's still-image format, not a video codec.
+- Photo CD codec FFmpeg (×1): not an answer: Refers to an image format decoder, not a video codec.
+- PictureTel (×1): not an answer: A videoconferencing company, not a codec.
+- PictureTel PT716 (×1): not an answer: A videoconferencing hardware product, not a codec.
+- PictureTel PT724 (×1): not an answer: A videoconferencing hardware product, not a codec.
+- PipeWire (×1): not an answer: A Linux multimedia server, not a codec.
+- PipeWire 's bluetooth stack [ 15 ] (×1): not an answer: A Linux audio subsystem component, not a video codec.
+- Pixel (×1): not an answer: A Google phone line, not a video codec.
+- Pixlet (×1): **to the Inbox** as Pixlet (heisenbug): Apple's wavelet-based video codec used in its professional video tools.
+- Polycom (×1): not an answer: A company name, not a video codec.
+- Precision Adaptive Subband Coding (×1): not an answer: Philips' audio coding scheme (PASC), not a video codec.
+- Predictive (×1): not an answer: A generic adjective, not a named codec.
+- Prefix code (×1): not an answer: A general entropy-coding concept, not a named codec.
+- ProCoder (×1): not an answer: Not a recognised video codec; unsure.
+- ProRes 422 (×1): **to the Inbox** as ProRes 422 (leak): Apple's ProRes family, with the 422 variant, is a named video codec.
+- Project 25 (×1): not an answer: A public-safety radio standard, not a video codec.
+- Psychoacoustic (×1): not an answer: A concept in audio perception, not a named codec.
+- Psychoacoustic model (×1): not an answer: A concept used in audio encoders, not a named codec.
+- Pulse-amplitude modulation (×1): not an answer: A modulation technique, not a video codec.
+- Pulse-density modulation (×1): not an answer: A modulation technique, not a video codec.
+- PulseAudio (×1): not an answer: A sound server, not a video codec.
+- PyroWave (×1): not an answer: Unsure whether this is a real named video codec.
+- Q-Team's QPEG (×1): **to the Inbox** as QPEG (heisenbug): QPEG is a historical Windows video codec from Q-Team.
+- QCELP (×1): not an answer: Qualcomm's speech audio codec, not a video codec.
+- QDesign (×1): not an answer: A music audio codec company/codec, not a video codec.
+- QOI (×1): not an answer: The Quite OK Image format, an image format rather than a video codec.
+- QPEG (×1): already added to the Inbox earlier in this run: QPEG is a historical Windows video codec from Q-Team.
+- QTVR (×1): not an answer: QuickTime VR, a panoramic media format rather than a video codec.
+- Quantization (×1): not an answer: A general compression step, not a named codec.
+- QuickTime (×1): not an answer: Apple's multimedia framework and container, not a codec itself.
+- QuickTime Animation (×1): already added to the Inbox earlier in this run: Apple's run-length 'Animation' video codec in QuickTime.
+- QuickTime File Format (×1): not an answer: QuickTime is a container format, not a video codec.
+- QuickTime H.264 (×1): the model's name 'H.264' is already in the bank: QuickTime's implementation of H.264 (AVC), a standardized video codec.
+- RCELP (×1): not an answer: RCELP is a speech (audio) codec, not a video codec.
+- RED cameras (×1): not an answer: RED is a camera manufacturer, not a named codec.
+- RFB protocol (×1): not an answer: RFB is a remote desktop protocol, not a codec.
+- RIFF (×1): not an answer: RIFF is a container format used by AVI, not a codec.
+- RL-CELP (×1): not an answer: Not a recognised video codec; CELP-family coders are speech codecs.
+- RLE (×1): **to the Inbox** as RLE (leak): Microsoft RLE is a named video codec used in AVI files.
+- RLE + BWT + MTF + Huffman bzip2 (×1): not an answer: This describes bzip2's general-purpose pipeline, not a video codec.
+- RPZA (×1): **to the Inbox** as RPZA (race): RPZA is Apple's historical QuickTime video codec.
+- RTAudio (×1): not an answer: RtAudio is an audio I/O library, not a codec.
+- RTP (×1): not an answer: RTP is a transport protocol, not a codec.
+- RTP payload formats (×1): not an answer: RTP payload formats are transport specifications, not a codec.
+- RTP playload type (×1): not an answer: A field in RTP headers, not a codec.
+- RTVideo (×1): **to the Inbox** as RTVideo (heisenbug): RTVideo was RealNetworks' proprietary video codec.
+- RadioShack (×1): not an answer: RadioShack is a retailer, not a codec.
+- Range (×1): not an answer: Range coding is an entropy coding method, not a named video codec.
+- RatDVD (×1): not an answer: Not a recognised codec or product.
+- Rate–distortion (×1): not an answer: A rate-distortion trade-off concept, not a codec.
+- Re-Pair (×1): not an answer: Re-Pair is a grammar-based compression algorithm, not a video codec.
+- RealAudio (×1): not an answer: RealAudio is an audio codec family, not a video codec.
+- RealAudio 2 (×1): not an answer: RealAudio 2 is an audio codec, not a video codec.
+- RealAudio Lossless RealPlayer (×1): not an answer: RealAudio Lossless is an audio codec, not a video codec.
+- RealMedia (×1): not an answer: RealMedia is a multimedia container format, not a codec.
+- RealMedia HD (×1): not an answer: Not a recognised codec; RealMedia is a container format.
+- RealMedia HD SDK (×1): not an answer: It is an SDK for building RealNetworks media software, not a named video codec.
+- RealNetworks (×1): not an answer: It is a company, not a codec.
+- RealVideo 1 (×1): **to the Inbox** as RealVideo 1 (race): RealVideo 1 (RV10) is an early RealNetworks video codec.
+- Redundancy (×1): not an answer: It is a general concept, not a named codec.
+- Remote Desktop Protocol (×1): not an answer: It is a remote-access protocol, not a video codec.
+- RemoteFX (×1): **to the Inbox** as RemoteFX (leak): RemoteFX is Microsoft's named video/graphics codec for Remote Desktop.
+- RivaTuner (×1): not an answer: It is a GPU tuning utility, not a codec.
+- RivaTuner video codec (×1): not an answer: No video codec by this name is associated with RivaTuner.
+- S-VHS (×1): not an answer: It is an analog videotape format, not a digital codec.
+- SBC (×1): not an answer: SBC is a Bluetooth audio codec, not a video codec.
+- SBC XQ PulseAudio 's bluetooth stack [ 14 ] (×1): not an answer: It is a garbled audio-related phrase, not a video codec.
+- SCTE (×1): not an answer: It is a standards body, not a codec.
+- SD2 (×1): not an answer: I am unsure of any video codec by this name.
+- SHN (×1): not an answer: SHN (Shorten) is a lossless audio codec.
+- SILK (×1): not an answer: SILK is a speech audio codec, not a video codec.
+- SMC (×1): **to the Inbox** as SMC (heisenbug): SMC is Apple's QuickTime Graphics video codec (FourCC 'smc ').
+- SMPTE (×1): not an answer: It is a standards body, not a codec.
+- SMPTE 302M FFmpeg (×1): not an answer: SMPTE 302M is an audio transport standard, not a video codec.
+- SMV (×1): not an answer: SMV is a speech audio codec, not a video codec.
+- SP5x (×1): not an answer: SP5x is a chip family name, not a video codec.
+- SPIHT (×1): not an answer: SPIHT is an image coding algorithm, not a named video codec.
+- SVAC (×1): **to the Inbox** as SVAC (race): SVAC (Surveillance Video and Audio Coding, GB/T 25724) is a standardized Chinese video codec.
+- SVOPC (×1): not an answer: I am unsure of any video codec by this name.
+- Sampling (×1): not an answer: It is a signal-processing concept, not a codec.
+- Samsung Samsung HD/UHQ-BT codec (×1): not an answer: Samsung HD/UHQ-BT is a Bluetooth audio codec, not a video codec.
+- Samsung Scalable codec (×1): not an answer: Not a codec I can verify as a named video codec.
+- Samsung Seamless codec (×1): not an answer: Not a codec I can verify as a named video codec.
+- Sanyo (×1): not an answer: A company name, not a video codec.
+- Satin (×1): not an answer: Not a video codec.
+- Scalable Lossless Coding (×1): not an answer: An MPEG-4 audio coding tool, not a video codec.
+- ScreenPresso (×1): not an answer: Screen-capture software, not a codec.
+- ScummVM (×1): not an answer: A game engine, not a codec.
+- Selectable Mode Vocoder (×1): not an answer: A speech codec, not a video codec.
+- Sequitur (×1): not an answer: A grammar-based compression algorithm for text, not video.
+- Serial digital interface (×1): not an answer: A video transmission interface standard, not a codec.
+- Shannon (×1): not an answer: Refers to information-theory coding, not a video codec.
+- Shannon–Fano (×1): not an answer: An entropy coding method, not a video codec.
+- SheerVideo (×1): **to the Inbox** as SheerVideo (race): A real, named high-quality video codec from BitJazz/Digital Anarchy, known mainly to specialists.
+- SheerVideo FFmpeg (×1): not an answer: Not a distinct codec; it is a variant reference to SheerVideo.
+- Shorten (×1): not an answer: A lossless audio codec, not video.
+- Silence compression (×1): not an answer: A general technique, not a named codec.
+- Silicon Imaging (×1): not an answer: A camera company, not a codec.
+- Siren (×1): not an answer: An audio codec, not video.
+- Siren 14 libg722_1 (×1): not an answer: An audio codec implementation, not video.
+- Siren 22 (×1): not an answer: An audio codec, not video.
+- Skype (×1): not an answer: A communication application, not a codec.
+- Skyphone MPLP (×1): not an answer: Not a recognised video codec.
+- Smacker (×1): **to the Inbox** as Smacker (leak): A real video codec by RAD Game Tools, familiar to some game developers.
+- Smacker Audio (×1): not an answer: The audio track codec within Smacker files, not a video codec.
+- Smacker video (×1): the model's name 'Smacker' is **in the Inbox only: still rejected in play**: The Smacker video codec, the same codec as the plain Smacker entry.
+- Smallest grammar problem (×1): not an answer: A compression-theory problem, not a codec.
+- Snappy (×1): not an answer: A general-purpose compression library, not a video codec.
+- Snow (×1): **to the Inbox** as Snow (race): An experimental wavelet video codec in FFmpeg.
+- Snow Wavelet Codec (×1): the model's name 'Snow' is **in the Inbox only: still rejected in play**: The full name of FFmpeg's wavelet video codec Snow.
+- Snow lossless FFmpeg (×1): the model's name 'Snow' is **in the Inbox only: still rejected in play**: Snow's lossless mode, as implemented in FFmpeg.
+- SoX (×1): not an answer: An audio processing tool, not a video codec.
+- Sofdec (×1): **to the Inbox** as Sofdec (heisenbug): CRI's video compression format used in games.
+- Solaris (×1): not an answer: An operating system, not a codec.
+- Sony (×1): not an answer: A company, not a codec.
+- Sony LPEC (×1): not an answer: Sony's audio codec, not a video codec.
+- Sony X-OCN (×1): **to the Inbox** as Sony X-OCN (heisenbug): Sony's compressed RAW video codec used in its cinema cameras.
+- Sorenson AVC Pro codec (×1): **to the Inbox** as Sorenson AVC Pro (race): Sorenson's H.264/AVC video codec implementation.
+- Sorenson Video/Spark (×1): the model's name 'Sorenson Video' is already in the bank: Sorenson Video is a historical codec, and Sorenson Spark is its H.263 variant used in Flash.
+- Sound quality (×1): not an answer: A general audio concept, not a codec.
+- Speech coding (×1): not an answer: A general technique category, not a named codec.
+- Speex (×1): not an answer: A speech codec for audio, not video.
+- Spirit DSP (×1): not an answer: An audio codec vendor, not a video codec.
+- Spirit DSP RALCWI (×1): not an answer: An audio codec, not a video codec.
+- Standard test image (×1): not an answer: A test image, not a codec.
+- Sub-band coding (×1): not an answer: A general technique, not a named codec.
+- Sun Microsystems (×1): not an answer: A company, not a codec.
+- Super Audio CD (×1): not an answer: An audio disc format, not a video codec.
+- Symmetry (×1): not an answer: Not a recognised video codec.
+- T.802 (×1): the model's name 'Motion JPEG 2000' is **in the Inbox only: still rejected in play**: ITU-T T.802 is the JPEG 2000 Part 3 standard for Motion JPEG 2000 video.
+- TETRAPOL RPCELP 6 kbit/s (×1): not an answer: A speech codec for radio, not video.
+- TIFF (×1): not an answer: TIFF is an image file format, not a video codec.
+- TIFF/EP (×1): not an answer: TIFF/EP is an ISO profile for electronic still photography, not a video codec.
+- TIFF/IT (×1): not an answer: TIFF/IT is a print-industry image format, not a video codec.
+- TMPGEnc (×1): not an answer: TMPGEnc is an encoding software product, not a codec itself.
+- TSCC (×1): **to the Inbox** as TSCC (race): TSCC (TechSmith Screen Capture Codec) is a real lossless screen-recording video codec.
+- TTA True Audio (×1): not an answer: TTA is a lossless audio codec, not a video codec.
+- TWELP Robust (×1): not an answer: Unable to confirm this as a named video codec.
+- Telecommunications Industry Association (×1): not an answer: This is a standards trade association, not a codec.
+- Texas Instruments (×1): not an answer: This is a semiconductor company, not a codec.
+- Texture compression (×1): not an answer: Texture compression is a general technique for GPU textures, not a named video codec.
+- Theora Codec (×1): the model's name 'Theora' is already in the bank: Theora is a real, royalty-free video codec from Xiph.Org.
+- Theory (×1): not an answer: Theory is not a codec.
+- Thor (×1): **to the Inbox** as Thor (race): Thor is an experimental royalty-free video codec developed by Cisco.
+- Timeline (×1): not an answer: Timeline is not a codec.
+- Tom's verlustfreier Audiokompressor (×1): not an answer: This is the German name for the TTA lossless audio codec, not a video codec.
+- Toponoky (×1): not an answer: Toponoky is not a known codec.
+- Transform (×1): not an answer: A transform is a mathematical operation, not a named codec.
+- Transforms (×1): not an answer: Transforms are mathematical operations, not a named codec.
+- Transforms DCT (×1): not an answer: The DCT is a transform used inside codecs, not a codec itself.
+- Tremor (×1): not an answer: Tremor is a fixed-point Vorbis audio decoder, not a video codec.
+- True Audio (×1): not an answer: True Audio is a lossless audio codec, not a video codec.
+- TrueHD (×1): not an answer: Dolby TrueHD is a lossless audio codec, not a video codec.
+- TrueMotion (×1): **to the Inbox** as TrueMotion (race): TrueMotion is a real video codec family from Duck Corporation.
+- TrueMotion S (×1): **to the Inbox** as TrueMotion S (heisenbug): TrueMotion S is a real video codec from Duck Corporation.
+- TrueMotion and AOMedia (×1): not an answer: This combines two unrelated things and does not name a single codec.
+- Truespeech (×1): not an answer: Truespeech is an audio speech codec, not a video codec.
+- Truespeech Windows Media Player (×1): not an answer: Truespeech is an audio speech codec, not a video codec.
+- Tunstall (×1): not an answer: Tunstall coding is a lossless entropy coding technique, not a video codec.
+- TwinVQ (×1): not an answer: TwinVQ is an audio codec, not a video codec.
+- TwinVQ MPEG-4 reference software (×1): not an answer: TwinVQ is an audio codec, not a video codec.
+- U-matic (×1): not an answer: U-matic is a videotape cassette format, not a codec.
+- U.S. Department of Defense (×1): not an answer: A government department, not a codec.
+- UHDcode (×1): not an answer: Not a recognised video codec name.
+- ULTI (×1): **to the Inbox** as Ultimotion (heisenbug): Ultimotion (IBM/Intel, FourCC ULTI) is an early video codec, decoded by FFmpeg.
+- UYVY (×1): not an answer: UYVY is a packed YUV 4:2:2 pixel format, not a codec.
+- Unary (×1): not an answer: Unary is a simple integer coding scheme, not a video codec.
+- Unified Speech and Audio Coding (×1): not an answer: USAC is an audio codec, not a video codec.
+- United States Military Standard (×1): not an answer: A standards category, not a named video codec.
+- Universal (×1): not an answer: Too generic to name a video codec.
+- Universal Exp-Golomb (×1): not an answer: Exp-Golomb is an integer coding scheme, not a video codec.
+- Universal Scene Description (×1): not an answer: USD is a 3D scene description format, not a video codec.
+- Ut (×1): the model's name 'Ut Video' is already in the bank: Ut Video is a lossless video codec by Takashi Hashimoto, documented on its project page and in FFmpeg.
+- Ut Video Codec Suite (×1): the model's name 'Ut Video' is already in the bank: Ut Video Codec Suite is a lossless video codec, implemented in libutvideo and FFmpeg.
+- Ut Video Codec Suite [ 58 ] [ 59 ] libutvideo (×1): the model's name 'Ut Video' is already in the bank: Ut Video Codec Suite (libutvideo) is a lossless video codec; the citation markers are noise.
+- V-Nova LCEVC SDK (×1): the model's name 'LCEVC' is already in the bank: LCEVC (MPEG-5 Part 2) is a video enhancement codec, and V-Nova ships its SDK.
+- VBLE [ 60 ] FFmpeg (×1): **to the Inbox** as VBLE (heisenbug): VBLE is a lossless video codec with a decoder in FFmpeg; the citation marker is noise.
+- VBR (×1): not an answer: VBR means variable bitrate, a encoding mode, not a codec.
+- VC-2 (×1): **to the Inbox** as VC-2 (race): VC-2 (SMPTE ST 2042-1, from Dirac Pro) is a video codec.
+- VC-3 (×1): **to the Inbox** as VC-3 (race): VC-3 (SMPTE ST 2019, Avid DNxHD) is a video codec.
+- VC-3 SMPTE standard (×1): the model's name 'VC-3' is **in the Inbox only: still rejected in play**: VC-3 is the SMPTE-standardised video codec, also known as DNxHD.
+- VC-5 (×1): **to the Inbox** as VC-5 (race): SMPTE ST 2073 intermediate video codec, also known as DNxHR-family lineage, rarely recalled.
+- VC-6 (×1): **to the Inbox** as VC-6 (race): SMPTE ST 2117 video codec, a standardized intermediate format.
+- VC-6 SMPTE standard (×1): the model's name 'VC-6' is **in the Inbox only: still rejected in play**: Same SMPTE ST 2117 VC-6 codec, described with its standard body.
+- VCEG (×1): not an answer: The Video Coding Experts Group is an ITU-T standards body, not a codec.
+- VESA Display Compression-M (×1): **to the Inbox** as VESA Display Compression-M (VDC-M) (heisenbug): A VESA display stream compression codec, very rarely recalled.
+- VESA Display Stream Compression (×1): **to the Inbox** as VESA Display Stream Compression (DSC) (race): A VESA codec for visually lossless display link compression.
+- VGAudio (×1): not an answer: A library for parsing game audio formats, not a video codec.
+- VHS (×1): not an answer: VHS is an analog videotape format, not a compression codec.
+- VHS / S-VHS / U-matic RF signal VHS-Decode (×1): not an answer: VHS-Decode is a software project for decoding tape RF signals, not a codec.
+- VLC (×1): not an answer: VLC is a media player application, not a codec.
+- VMR-WB (×1): not an answer: VMR-WB is a speech audio codec, not a video codec.
+- VMware Workstation (×1): not an answer: VMware Workstation is a virtualization product, not a codec.
+- VNC (×1): not an answer: VNC is a remote desktop protocol, not a video codec.
+- VOB (×1): not an answer: VOB is a DVD container format, not a codec.
+- VP10 (×1): not an answer: VP10 was a planned successor name that was never released; the successor became AV1.
+- VP3 (×1): **to the Inbox** as VP3 (leak): On2's VP3 video codec, open-sourced and the basis of Theora.
+- VP3 Format (×1): the model's name 'VP3' is **in the Inbox only: still rejected in play**: Same On2 VP3 video codec, described as a format.
+- VP31 (×1): not an answer: Not a clearly named distinct codec; unsure.
+- VP5 (×1): **to the Inbox** as VP5 (race): On2's VP5 video codec, a predecessor to VP6.
+- VP6 (×1): **to the Inbox** as VP6 (leak): On2's VP6 video codec, used in Flash video.
+- VP6 Overview (×1): the model's name 'VP6' is **in the Inbox only: still rejected in play**: Same On2 VP6 video codec, described as an overview.
+- VP60 (×1): not an answer: Not a clearly named distinct codec; unsure.
+- VP7 (×1): **to the Inbox** as VP7 (race): On2's VP7 video codec, used in some Flash and Skype contexts.
+- VP7 Overview (×1): the model's name 'VP7' is **in the Inbox only: still rejected in play**: Same On2 VP7 video codec, described as an overview.
+- VP70 (×1): not an answer: Not a clearly named distinct codec; unsure.
+- VP9 by Google [ 61 ] libvpx (×1): the model's name 'VP9' is already in the bank: VP9 is Google's open royalty-free video codec, and the guess names it despite the extra citation and library text.
+- VRML (×1): not an answer: VRML is a 3D scene description language, not a codec.
+- VSELP (×1): not an answer: VSELP is a speech codec for audio, not video.
+- Variable Multi Rate (×1): not an answer: This is not a named video codec; it resembles speech codec terminology.
+- Vector (×1): not an answer: A generic term, not a codec.
+- Video (×1): not an answer: A generic term, not a named codec.
+- Video Coding for Browsers (×1): not an answer: This is a working-group or initiative name, not a codec.
+- Video characteristics (×1): not an answer: A generic phrase, not a codec.
+- Video codec (×1): not an answer: Restates the prompt without naming a codec.
+- Video coding format (×1): not an answer: Restates the prompt without naming a codec.
+- Video compression (×1): not an answer: A general concept, not a named codec.
+- Video quality (×1): not an answer: A general concept, not a codec.
+- VisualOn (×1): not an answer: VisualOn is a company that made codecs, not a codec itself.
+- VisualOn AAC Encoder (×1): not an answer: This is an audio encoder, not a video codec.
+- VisualOn AMR-WB encoder (×1): not an answer: This is a speech audio encoder, not a video codec.
+- Vorbis (×1): not an answer: Vorbis is an audio codec, not a video codec.
+- Vorbis aoTuV (×1): not an answer: This is a tuned build of the Vorbis audio codec, not a video codec.
+- Voxware MetaVoice Windows Media Player (×1): not an answer: This is a speech audio codec bundled with a player, not a video codec.
+- Vulkan (×1): not an answer: Vulkan is a graphics API, not a codec.
+- W3C (×1): not an answer: W3C is a standards body, not a codec.
+- WAV (×1): not an answer: WAV is an audio container format, not a video codec.
+- WBMP (×1): not an answer: WBMP is a bitmap image format, not a video codec.
+- WLPC (×1): not an answer: WLPC is a speech coding technique, not a video codec.
+- WMA (×1): not an answer: WMA is Windows Media Audio, an audio codec, not a video codec.
+- WMV1 (×1): **to the Inbox** as WMV1 (race): WMV1 is Microsoft's Windows Media Video 7 video codec, a rare historical name.
+- WMV2 (×1): **to the Inbox** as WMV2 (leak): Windows Media Video 8 codec, a named Microsoft video codec from the WMV family.
+- WMV3 (×1): **to the Inbox** as WMV3 (leak): Windows Media Video 9, the basis of SMPTE VC-1's simple and main profiles.
+- WMVA (×1): **to the Inbox** as WMVA (heisenbug): FourCC identifier for the VC-1 advanced-profile variant of Windows Media Video.
+- WMVP (×1): **to the Inbox** as WMVP (heisenbug): FourCC identifier for an interlaced Windows Media Video 9 advanced-profile variant (VC-1).
+- WVC1 (×1): **to the Inbox** as WVC1 (heisenbug): FourCC identifier for SMPTE VC-1, Microsoft's standardized video codec.
+- WVP2 (×1): **to the Inbox** as WVP2 (heisenbug): FourCC identifier for an interlaced Windows Media Video 9 advanced-profile variant (VC-1).
+- WavPack (×1): not an answer: Lossless audio codec, not video.
+- WavTokenizer [ 11 ] (×1): not an answer: Neural audio tokenizer, not a video codec.
+- WaveLab (×1): not an answer: Audio editing software, not a codec.
+- Wavelet (×1): not an answer: Generic mathematical technique, not a named codec.
+- Wavelet Daubechies (×1): not an answer: A wavelet family, not a named video codec.
+- WebM (×1): not an answer: Container format, not a compression codec.
+- WebP (×1): not an answer: Image format, not a video codec.
+- WhatsApp (×1): not an answer: Messaging app, not a codec.
+- Wii (×1): not an answer: Nintendo console, not a codec.
+- Windows Media Audio (×1): not an answer: Audio codec, not video.
+- Windows Media Audio Lossless (×1): not an answer: Audio codec, not video.
+- Windows Media Encoder (×1): not an answer: Encoding software, not a codec.
+- XAVC (×1): **to the Inbox** as XAVC (race): Sony's XAVC video codec family, based on H.264/AVC.
+- XAVC-I (×1): **to the Inbox** as XAVC-I (heisenbug): Sony's XAVC Intra variant, an intra-frame profile of XAVC.
+- XEB (×1): not an answer: No known video codec by this name.
+- Xbox 360 (×1): not an answer: Game console, not a codec.
+- Xbox ADPCM vgmstream (×1): not an answer: Audio ADPCM variant with a playback library name, not a video codec.
+- Xerox PARC (×1): not an answer: Research laboratory, not a codec.
+- Xiph.Org Foundation (×1): not an answer: Organization behind Ogg and Theora, not a codec.
+- Xiph.Org Foundation Speex (×1): not an answer: Speex is an audio codec, not a video codec.
+- Xxan (×1): not an answer: Not a known codec.
+- YULS (×1): not an answer: Not a recognised video codec.
+- YUY2 (×1): not an answer: A raw YUV pixel layout, not a compression codec.
+- YV12 (×1): not an answer: A raw planar YUV pixel format, not a compression codec.
+- YVU9 (×1): not an answer: A raw planar YUV pixel format, not a compression codec.
+- YVYU (×1): not an answer: A raw packed YUV pixel layout, not a compression codec.
+- ZMBV (×1): **to the Inbox** as ZMBV (heisenbug): DOSBox's Zip Motion Block Video codec, a real lossless screen-capture video codec.
+- ZRLE (×1): not an answer: A VNC screen-update encoding, not a video codec.
+- ZeroCodec FFmpeg (×1): **to the Inbox** as ZeroCodec (heisenbug): ZeroCodec is a real lossless video codec, included in FFmpeg; the 'FFmpeg' suffix is not part of the name.
+- Zstandard (×1): not an answer: A general-purpose compressor, not a video codec.
+- a-law (×1): not an answer: An audio companding scheme, not a video codec.
+- aoTuV (×1): not an answer: A tuned Vorbis audio encoder, not a video codec.
+- aptX (×1): not an answer: A Bluetooth audio codec, not a video codec.
+- aptX Adaptive (×1): not an answer: A Bluetooth audio codec, not a video codec.
+- aptX HD Qualcomm libaptXHD [ 16 ] (×1): not an answer: An audio codec, not a video codec.
+- aptX Low Latency (×1): not an answer: A Bluetooth audio codec, not a video codec.
+- bzip2 (×1): not an answer: A general-purpose file compressor, not a video codec.
+- codecs (×1): not an answer: A generic plural term, not a named codec.
+- de (×1): not an answer: Not a codec or any recognisable term.
+- glTF (×1): not an answer: A 3D model file format, not a video codec.
+- iLBC (×1): not an answer: A speech audio codec, not a video codec.
+- iSAC (×1): not an answer: An audio codec, not a video codec.
+- iTunes (×1): not an answer: A media application, not a codec.
+- innoHeim/Rsupport Screen Capture Codec FFmpeg (×1): **to the Inbox** as innoHeim/Rsupport Screen Capture Codec (heisenbug): A real screen-capture video codec (RSCC), listed in FFmpeg; the 'FFmpeg' suffix is not part of the name.
+- internet Speech Audio Codec (×1): not an answer: iSAC is a real codec, but it is an audio codec, not a video codec.
+- ja (×1): not an answer: Not a codec; 'ja' is a two-letter string with no codec meaning.
+- liba52 (×1): not an answer: liba52 is an AC-3 audio decoder library, not a video codec.
+- libalac (×1): not an answer: libalac is an Apple Lossless audio codec library, not a video codec.
+- libcgss (×1): not an answer: No known video codec by this name.
+- libdca (×1): not an answer: libdca is a DTS audio decoder library, not a video codec.
+- libgav1 (×1): **to the Inbox** as libgav1 (heisenbug): libgav1 is Google's open-source AV1 video decoder library.
+- libgsm (×1): not an answer: libgsm is a GSM audio codec library, not a video codec.
+- libvpx (×1): **to the Inbox** as libvpx (race): libvpx is the reference open-source library implementing the VP8 and VP9 video codecs.
+- mp3HD (×1): not an answer: Not a real video codec; it is a joke or made-up name.
+- tooLame (×1): not an answer: tooLame is an MP2 audio encoder, not a video codec.
+- ttyrec (×1): not an answer: ttyrec records terminal sessions and is not a video codec.
+- twoLame (×1): not an answer: TwoLAME is an MPEG-2 audio encoder, not a video codec.
+- uavs3d (×1): **to the Inbox** as uavs3d (heisenbug): uavs3d is an open-source decoder for the AVS3 video coding standard.
+- xavs2 (×1): **to the Inbox** as xavs2 (heisenbug): xavs2 is an open-source encoder for the AVS2 video coding standard.
+- µ-law (×1): not an answer: µ-law is an audio companding scheme, not a video codec.
+- μ-law (×1): not an answer: μ-law is an audio companding scheme, not a video codec.

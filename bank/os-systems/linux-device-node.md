@@ -26,7 +26,7 @@ id: linux-device-node · domain: os-systems · status: approved
 - /dev/zero | zero (auto)
 - /dev/random | random (auto)
 - /dev/urandom | urandom (auto)
-- /dev/tty (auto)
+- /dev/tty | tty | The “tty” name (auto)
 - /dev/kvm (auto)
 - /dev/fuse (auto)
 - /dev/mmcblk0 | /dev/mmcblk0p1 | /dev/mmcblk1 | mmcblk0 (auto)
@@ -40,6 +40,9 @@ id: linux-device-node · domain: os-systems · status: approved
 
 ## Memory leak
 - /dev/uinput | uinput | /dev/input/uinput (auto)
+
+## Race condition
+- /dev/i2o/ctl | /dev/i2o* (auto)
 
 ## Heisenbug
 - /dev/crash (auto)
@@ -130,3 +133,6 @@ id: linux-device-node · domain: os-systems · status: approved
 ## Bit Flip
 - /dev/scanners/cuecat
   note: devices.txt's misc minor 206, reserved for the CueCat, a free barcode wand from 2000.
+
+## Inbox
+- /dev/X0R (suggested: heisenbug)

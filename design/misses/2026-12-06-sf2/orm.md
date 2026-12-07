@@ -1,0 +1,201 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## orm · Name an ORM
+- About · ×1
+- ActionScript 2 · ×1
+- Advertise · ×1
+- Advisories · ×1
+- Alpha 24 · ×1
+- Analogue ORM · ×1
+- Apache License · ×1
+- Apple · ×1
+- Archives · ×1
+- Ardent · ×1
+- Articles · ×1
+- Artistic License · ×1
+- AutoMapper · ×1
+- Awesome · ×1
+- BSD licenses · ×1
+- Beta 36 · ×1
+- Blog · ×1
+- Bookshelf · ×1
+- Build Tools 2 · ×1
+- Business 3 · ×1
+- CakePHP · ×1
+- Canonical Ltd · ×1
+- Case Studies · ×1
+- Chinese · ×1
+- ChromeOS 61 · ×1
+- Clear Filters · ×1
+- CodeIgniter · ×1
+- Commits · ×1
+- Compilers 1 · ×1
+- Contact · ×1
+- Create · ×1
+- Cross-platform · ×1
+- DBIx::Class · ×1
+- DBvolution · ×1
+- Dashboards · ×1
+- Database 50 · ×1
+- Debuggers 1 · ×1
+- Delphi/Kylix 1 · ×1
+- Dependabot · ×1
+- Design 1 · ×1
+- Diff · ×1
+- Digest · ×1
+- Django · ×1
+- Docker · ×1
+- Drizzle ORM · ×1
+- Eclipse Public License · ×1
+- Ecosyste.ms · ×1
+- Education 1 · ×1
+- English 57 · ×1
+- Enterprise JavaBeans · ×1
+- Enterprise Objects · ×1
+- Flex 1 · ×1
+- For Vendors · ×1
+- Frameworks 46 · ×1
+- Free Pascal 1 · ×1
+- FreeSql · ×1
+- French 10 · ×1
+- FuelPHP · ×1
+- Funds · ×1
+- GPL · ×1
+- German 5 · ×1
+- GitHub · ×1
+- Go 11 · ×1
+- Groovy 2 · ×1
+- Habanero · ×1
+- Haskell 1 · ×1
+- Home · ×1
+- Inactive 2 · ×1
+- Internet 7 · ×1
+- Issues · ×1
+- Italian 3 · ×1
+- JPA · ×1
+- Japanese 4 · ×1
+- Java · ×1
+- Java 92 · ×1
+- Java Persistence API · ×1
+- JavaScript 18 · ×1
+- Join · ×1
+- Join/Login · ×1
+- Kode Monkey · ×1
+- Kodo · ×1
+- Korean 1 · ×1
+- Kotlin 1 · ×1
+- LGPL · ×1
+- LINQ · ×1
+- Laminas · ×1
+- Laravel · ×1
+- Last Updated · ×1
+- Lazarus 2 · ×1
+- Libraries 27 · ×1
+- Linux 170 · ×1
+- Login · ×1
+- MIT License · ×1
+- Mac 160 · ×1
+- Mac OS X · ×1
+- Mature 6 · ×1
+- Mobile 1 · ×1
+- Most Popular · ×1
+- MssCF · ×1
+- MyBatis · ×1
+- MyBatis / iBATIS · ×1
+- NET · ×1
+- Name · ×1
+- Next · ×1
+- Norwegian 1 · ×1
+- ORM frameworks · ×1
+- Obfuscators 1 · ×1
+- Object Pascal 1 · ×1
+- Odoo · ×1
+- Open Source · ×1
+- Open source · ×1
+- OpenRecord · ×1
+- Opt Out · ×1
+- Orator · ×1
+- Other License 5 · ×1
+- Packages · ×1
+- Papers · ×1
+- Pascal 1 · ×1
+- Planning 17 · ×1
+- Portuguese 3 · ×1
+- Pre-Alpha 26 · ×1
+- Previous · ×1
+- Privacy · ×1
+- Proprietary software · ×1
+- Public Domain 2 · ×1
+- Python · ×1
+- Python 12 · ×1
+- QA Automation 1 · ×1
+- Qcodo · ×1
+- Rating · ×1
+- RedBeanPHP · ×1
+- Redbean · ×1
+- Repositories · ×1
+- Ruby · ×1
+- Ruby 1 · ×1
+- Runtimes 1 · ×1
+- Russian 9 · ×1
+- Rust 1 · ×1
+- Scala 3 · ×1
+- See Project · ×1
+- Site Status · ×1
+- Skipper · ×1
+- Software · ×1
+- Spanish 6 · ×1
+- Sponsors · ×1
+- Status · ×1
+- Summary · ×1
+- Support · ×1
+- Support Request · ×1
+- Swift 1 · ×1
+- Team · ×1
+- Terms · ×1
+- Text Editors 1 · ×1
+- Timeline · ×1
+- TopLink by Oracle · ×1
+- Tryton · ×1
+- Turkish 1 · ×1
+- TypeScript 3 · ×1
+- User Interface · ×1
+- WebObjects · ×1
+- Windows 182 · ×1
+- Yii · ×1
+- awesome · ×1
+- beego · ×1
+- beeorm · ×1
+- bob · ×1
+- d-tsuji · ×1
+- db · ×1
+- dbtpl · ×1
+- django-cacheops · ×1
+- ecosyste.ms · ×1
+- fmgVen · ×1
+- go · ×1
+- go.mod · ×1
+- go.sum · ×1
+- gormt · ×1
+- gorp · ×1
+- iBATIS · ×1
+- iOS · ×1
+- jOOQ · ×1
+- jet · ×1
+- lore · ×1
+- main.go · ×1
+- marlow · ×1
+- orm · ×1
+- orms · ×1
+- pg · ×1
+- pggen · ×1
+- pop · ×1
+- qbs · ×1
+- ranking · ×1
+- reform · ×1
+- rel · ×1
+- sqlc · ×1
+- sqlx · ×1
+- stars · ×1
+- xUtils3 · ×1
+- zoom · ×1

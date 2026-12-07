@@ -1,0 +1,1113 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## software-license · Name a software license
+- #ACDL · ×1
+- #AGPL · ×1
+- #CC0 · ×1
+- #CDDL · ×1
+- #CPAL · ×1
+- #DOR · ×1
+- #ECL2.0 · ×1
+- #EPL · ×1
+- #EPL2 · ×1
+- #FDL · ×1
+- #GNUGPL · ×1
+- #GPL-PA · ×1
+- #HESSLA · ×1
+- #HPND · ×1
+- #IBMPL · ×1
+- #ISC · ×1
+- #JSON · ×1
+- #LGPL · ×1
+- #MPL · ×1
+- #NASA · ×1
+- #NCSA · ×1
+- #NOSL · ×1
+- #NPL · ×1
+- #OSL · ×1
+- #PINE · ×1
+- #PPL · ×1
+- #QPL · ×1
+- #RAIL · ×1
+- #RPL · ×1
+- #RPSL · ×1
+- #SFL · ×1
+- #SILOFL · ×1
+- #SISSL · ×1
+- #SML · ×1
+- #SPL · ×1
+- #UPL · ×1
+- #W3C · ×1
+- #WTFPL · ×1
+- 1-clause BSD License · ×1
+- 3dfx Glide License · ×1
+- AI Policy & Regulation · ×1
+- AI Pubs Open Rail-M license · ×1
+- AI Pubs Open Rail-S license · ×1
+- AT&T Public License · ×1
+- Aaron Swartz · ×1
+- About · ×1
+- Academic Free License [ 11 ] · ×1
+- Access · ×1
+- Access to Knowledge movement · ×1
+- Activists · ×1
+- Adobe Systems Incorporated Source Code License Agreement · ×1
+- Advocacy · ×1
+- Affero General Public License · ×1
+- Affero General Public License v1.0 · ×1
+- Affero General Public License version 1 · ×1
+- Affiliate Organizations · ×1
+- Alexandra Elbakyan · ×1
+- All rights reversed · ×1
+- Alternative compensation system · ×1
+- Alternative terms for free software · ×1
+- Android apps · ×1
+- Anna's Archive · ×1
+- Anonymous · ×1
+- Anti-996 License · ×1
+- Anti-Capitalist Software License · ×1
+- Anti-copyright · ×1
+- Anti-copyright notice · ×1
+- Apache 1 license · ×1
+- Apache License 1.x · ×1
+- Apache Software Foundation · ×1
+- Apache Software License · ×1
+- Apple Computer · ×1
+- Apple Public Source License 1.x · ×1
+- Apple's Common Documentation License · ×1
+- Artificial scarcity · ×1
+- Audio · ×1
+- Australian Screen Association · ×1
+- BSD 1-Clause License · ×1
+- BSD 2-Clause FreeBSD License · ×1
+- BSD 2-Clause NetBSD License · ×1
+- BSD 3-Clause Sun Microsystems · ×1
+- BSD 4.3 RENO License · ×1
+- BSD 4.3 TAHOE License · ×1
+- BSD License · ×1
+- BSD license · ×1
+- BSD with attribution · ×1
+- Berkeley Database License · ×1
+- BigScience Open RAIL-M License · ×1
+- Bioinformatics · ×1
+- Biopiracy · ×1
+- Biopiracy Bioprospecting · ×1
+- Bioprospecting · ×1
+- Blog · ×1
+- Board Minutes · ×1
+- Board of Directors · ×1
+- Books · ×1
+- Brian Gladman 2-Clause License · ×1
+- Brian Gladman 3-Clause License · ×1
+- Business models for open-source software · ×1
+- Bylaws · ×1
+- CC0 1.0 Universal · ×1
+- CEA · ×1
+- CMU License · ×1
+- CNRI Digital Object Repository License Agreement · ×1
+- CNRI Python Open Source GPL Compatible License Agreement · ×1
+- CNRS · ×1
+- CUA Office Public License · ×1
+- Category · ×1
+- CeCILL version 2 · ×1
+- CeCILL-B version 1 · ×1
+- CeCILL-C version 1 · ×1
+- Cea Cnrs Inria Logiciel Libre License · ×1
+- Censorship by copyright · ×1
+- Challenges · ×1
+- Chokepoint Capitalism · ×1
+- Citizen journalism · ×1
+- Citizen media · ×1
+- Citizen media Citizen journalism and Wiki journalism · ×1
+- Citizen science · ×1
+- Code Project Open License · ×1
+- Code and Other Laws of Cyberspace · ×1
+- Codecs · ×1
+- Collaborative writing · ×1
+- Commercial · ×1
+- Commercial use of copyleft works · ×1
+- Common Attack Pattern Enumeration and Classification License · ×1
+- Common Lisp LOOP License · ×1
+- Common Public Attribution License Version 1.0 · ×1
+- Common Public License Version 1.0 · ×1
+- Commons-based peer production · ×1
+- Communication and learning · ×1
+- Community · ×1
+- Comparison of licenses · ×1
+- Comparison of open-source and closed-source software · ×1
+- Comparison of source-code-hosting facilities · ×1
+- Compatible with GPL · ×1
+- Computer Associates Trusted Open Source License 1.1 · ×1
+- Concepts · ×1
+- Concepts and practices · ×1
+- Condor Public License · ×1
+- Configuration management · ×1
+- Content · ×1
+- Contribute · ×1
+- Contributor License Agreement · ×1
+- Copyleft · ×1
+- Copylefted · ×1
+- Copyright Alliance · ×1
+- Copyright Infringement Notification · ×1
+- Copyright infringement · ×1
+- Copyright troll · ×1
+- Cory Doctorow · ×1
+- Creative Commons · ×1
+- Creative Commons Attribution 4.0 International License · ×1
+- Creative Commons Attribution 4.0 license · ×1
+- Creative Commons Attribution No Derivatives 1.0 Generic · ×1
+- Creative Commons Attribution No Derivatives 2.0 Generic · ×1
+- Creative Commons Attribution No Derivatives 2.5 Generic · ×1
+- Creative Commons Attribution No Derivatives 3.0 Germany · ×1
+- Creative Commons Attribution No Derivatives 3.0 Unported · ×1
+- Creative Commons Attribution Non Commercial 1.0 Generic · ×1
+- Creative Commons Attribution Non Commercial 2.0 Generic · ×1
+- Creative Commons Attribution Non Commercial 2.5 Generic · ×1
+- Creative Commons Attribution Non Commercial 3.0 Germany · ×1
+- Creative Commons Attribution Non Commercial 3.0 IGO · ×1
+- Creative Commons Attribution Non Commercial 3.0 Unported · ×1
+- Creative Commons Attribution Share Alike 1.0 Generic · ×1
+- Creative Commons Attribution Share Alike 2.0 Generic · ×1
+- Creative Commons Attribution Share Alike 2.5 Generic · ×1
+- Creative Commons Attribution Share Alike 3.0 Austria · ×1
+- Creative Commons Attribution Share Alike 3.0 Germany · ×1
+- Creative Commons Attribution Share Alike 3.0 Unported · ×1
+- Creative Commons Attribution Share Alike 4.0 International · ×1
+- Creative Commons Attribution-Sharealike 4.0 license · ×1
+- Creative Commons BY-SA 4.0 · ×1
+- Creative Commons Noderivatives · ×1
+- Creative Commons NonCommercial · ×1
+- Creative Commons Public Domain Dedication and Certification · ×1
+- Creative Commons licenses · ×1
+- Crowdsourcing · ×1
+- Cryptix General License · ×1
+- Cultural environmentalism · ×1
+- Cybersecurity Policy & Regulation · ×1
+- DISTROS · ×1
+- DIYbio · ×1
+- DOCS · ×1
+- DSDP License · ×1
+- Data · ×1
+- David M. Gay dtoa License · ×1
+- Debian · ×1
+- Debian Free Software Guidelines · ×1
+- Debian Project · ×1
+- Definition docs Free Cultural Works · ×1
+- Definition of Free Cultural Works · ×1
+- Democratic media · ×1
+- Design Science License · ×1
+- Detection Rule License 1.0 · ×1
+- Detection Rule License 1.1 · ×1
+- Digital rights management · ×1
+- Distribution · ×1
+- Do What The F*ck You Want To Public License · ×1
+- DocBook Stylesheet License · ×1
+- DocBook XML License · ×1
+- Documentaries · ×1
+- Dotseqn License · ×1
+- Douglas Rushkoff · ×1
+- Drivers Graphics · ×1
+- E-commerce · ×1
+- EPICS Open License · ×1
+- EU DataGrid Software License · ×1
+- Eclipse Foundation · ×1
+- Eclipse Public License -v 1.0 · ×1
+- Eclipse Public License 1.0 · ×1
+- Eclipse Public License Version 1.0 · ×1
+- Eclipse Public License Version 2.0 · ×1
+- Eclipse Public License version 2.0 · ×1
+- Economic principles · ×1
+- Education · ×1
+- Educational Community License 2.0 · ×1
+- Educational Community License v1.0 · ×1
+- Educational Community License v2.0 · ×1
+- Eiffel Forum License 2 · ×1
+- Eiffel Forum License v1.0 · ×1
+- Eiffel Forum License v2.0 · ×1
+- Elastic License 2.0 · ×1
+- Electronic Frontier Foundation · ×1
+- Electronic sell-through · ×1
+- Enlightenment License · ×1
+- Entessa Public License Version. 1.0 · ×1
+- Entessa Public License v1.0 · ×1
+- Erlang Public License v1.1 · ×1
+- Etalab Open License 2.0 · ×1
+- European Commission · ×1
+- European Union Public License · ×1
+- European Union Public License 1.0 · ×1
+- European Union Public License 1.1 · ×1
+- European Union Public License 1.2 · ×1
+- Eurosym License · ×1
+- Events · ×1
+- Expat License · ×1
+- Expat No Attribution License · ×1
+- Expat license · ×1
+- Expat-style License · ×1
+- Explanation of fields · ×1
+- Explanation of fields used on the SPDX License List · ×1
+- FOSS · ×1
+- FSF · ×1
+- FSF All Permissive License · ×1
+- FSF Unlimited License · ×1
+- FUN · ×1
+- Fair License · ×1
+- Fair use · ×1
+- Fan labor · ×1
+- Fan labor art · ×1
+- Federation Against Copyright Theft · ×1
+- Fedora · ×1
+- Fedora Project · ×1
+- Ferguson Twofish License · ×1
+- Financials & Annual Reports · ×1
+- Forking · ×1
+- Formerly open-source · ×1
+- Formerly proprietary · ×1
+- Founders & Executives · ×1
+- Frameworx License 1.0 · ×1
+- Frameworx Open License 1.0 · ×1
+- Fraunhofer FDK AAC Codec Library · ×1
+- Fraunhofer FDK AAC license · ×1
+- Fraunhofer FDK MPEG-H Software · ×1
+- Free Cultural Works · ×1
+- Free Culture · ×1
+- Free Documentation Licenses · ×1
+- Free Software · ×1
+- Free Software Definition · ×1
+- Free Software Directory · ×1
+- Free Software Foundation · ×1
+- Free Software Foundation GNU GPL · ×1
+- Free Software Movement of India · ×1
+- Free and open-source software · ×1
+- Free and open-source software portal · ×1
+- Free content · ×1
+- Free culture · ×1
+- Free license · ×1
+- Free software · ×1
+- Free software movement · ×1
+- Free software project directories · ×1
+- Free-culture movement · ×1
+- Free-software license · ×1
+- Free/libre software · ×1
+- FreeBSD · ×1
+- FreeBSD Documentation License · ×1
+- FreeImage Public License v1.0 · ×1
+- Freedom of information · ×1
+- Freedom of information laws by country · ×1
+- Furuseth License · ×1
+- Future of Music Coalition · ×1
+- Fuzzy Bitmap License · ×1
+- GD License · ×1
+- GL2PS License · ×1
+- GLWTS License · ×1
+- GLWTS License [ 30 ] · ×1
+- GNU AGPL · ×1
+- GNU Affero General Public License v3.0 · ×1
+- GNU Affero General Public License version 3 · ×1
+- GNU All-Permissive License · ×1
+- GNU Free Documentation License v1.1 · ×1
+- GNU Free Documentation License v1.1 only · ×1
+- GNU Free Documentation License v1.1 or later · ×1
+- GNU Free Documentation License v1.2 · ×1
+- GNU Free Documentation License v1.2 only · ×1
+- GNU Free Documentation License v1.2 or later · ×1
+- GNU Free Documentation License v1.3 · ×1
+- GNU Free Documentation License v1.3 only · ×1
+- GNU Free Documentation License v1.3 or later · ×1
+- GNU GPL · ×1
+- GNU General Public License v1.0 only · ×1
+- GNU General Public License v1.0 or later · ×1
+- GNU General Public License v2 · ×1
+- GNU General Public License v2.0 only · ×1
+- GNU General Public License v2.0 or later · ×1
+- GNU General Public License v2.0 w/Autoconf exception · ×1
+- GNU General Public License v2.0 w/Bison exception · ×1
+- GNU General Public License v2.0 w/Classpath exception · ×1
+- GNU General Public License v2.0 w/Font exception · ×1
+- GNU General Public License v3 · ×1
+- GNU General Public License v3.0 only · ×1
+- GNU General Public License v3.0 or later · ×1
+- GNU General Public License v3.0 w/Autoconf exception · ×1
+- GNU General Public License version 2 · ×1
+- GNU General Public License version 3 · ×1
+- GNU LGPL · ×1
+- GNU Lesser GPL 2.0 · ×1
+- GNU Lesser General Public License v2.1 only · ×1
+- GNU Lesser General Public License v2.1 or later · ×1
+- GNU Lesser General Public License v3.0 only · ×1
+- GNU Lesser General Public License v3.0 or later · ×1
+- GNU Lesser General Public License version 2.1 · ×1
+- GNU Lesser General Public License version 3 · ×1
+- GNU Library General Public License v2 only · ×1
+- GNU Library General Public License v2 or later · ×1
+- GNU Library General Public License version 2 · ×1
+- GNU Manifesto · ×1
+- GNU Operating System · ×1
+- GNU Verbatim Copying License · ×1
+- GPL for Computer Programs of the Public Administration · ×1
+- GPL-Compatible Free Software Licenses · ×1
+- GPL-Incompatible Free Software Licenses · ×1
+- Game Programming Gems License · ×1
+- General · ×1
+- Generic XTS License · ×1
+- Get Involved · ×1
+- Get involved · ×1
+- Gift economy · ×1
+- Giftware License · ×1
+- Glulxe License · ×1
+- Gnome GCR Documentation License · ×1
+- Gnuplot license · ×1
+- Good Copy Bad Copy · ×1
+- Graphics · ×1
+- Graphics Gems License · ×1
+- Gripe site · ×1
+- Gutmann License · ×1
+- HDF5 License · ×1
+- HIDAPI License · ×1
+- HPND sell variant with MIT disclaimer · ×1
+- HPND with US Government export control and 2 disclaimers · ×1
+- HPND with US Government export control warning · ×1
+- HTML Tidy License · ×1
+- Hacktivismo Enhanced-Source Software License Agreement · ×1
+- Haskell Language Report License · ×1
+- Health · ×1
+- Hewlett-Packard 1986 License · ×1
+- Hewlett-Packard 1989 License · ×1
+- Hippocratic License 2.1 · ×1
+- Hippocratic License 3.0 · ×1
+- Home · ×1
+- Hosted by Pressable · ×1
+- How to choose a license for your own work · ×1
+- IBM · ×1
+- IBM PowerPC Initialization and Boot Software · ×1
+- IBM Public License Version 1.0 · ×1
+- IBM Public License v1.0 · ×1
+- ICU License · ×1
+- IEC Code Components End-user licence agreement · ×1
+- INRIA · ×1
+- ISC Veillard variant · ×1
+- ISO permission notice · ×1
+- ImageMagick License · ×1
+- Imlib2 License · ×1
+- Independent JPEG Group License · ×1
+- Indiana University · ×1
+- Info-ZIP License · ×1
+- Informal license · ×1
+- Informatica License · ×1
+- Inner Net License v2.0 · ×1
+- Inno Setup License · ×1
+- Intel ACPI Software License Agreement · ×1
+- Intel Corporation · ×1
+- Intel Open Source License · ×1
+- Intellectual property · ×1
+- Interbase Public License v1.0 · ×1
+- Internet Systems Consortium · ×1
+- Issues · ×1
+- It permits use only in “normal circumstances · ×1
+- It requires notifying AT&T if you distribute a patch · ×1
+- Its permissions lapse after 50 years · ×1
+- JAM License · ×1
+- JOIN · ×1
+- JPL Image Use Policy · ×1
+- Jabber Open Source License · ×1
+- Jack Valenti · ×1
+- Jahia Community Source License · ×1
+- Jam License · ×1
+- Japan Network Information Center License · ×1
+- JasPer License · ×1
+- Jean-Loup Gailly · ×1
+- John Wilbanks · ×1
+- Journalism · ×1
+- Jove License · ×1
+- Kastrup License · ×1
+- Kazlib License · ×1
+- Key concepts · ×1
+- Knowledge commons · ×1
+- Knuth CTAN License · ×1
+- LPD Documentation License · ×1
+- LZMA SDK License · ×1
+- LaTeX Project Public License 1.2 · ×1
+- LaTeX Project Public License 1.3a · ×1
+- LaTeX Project Public License v1.0 · ×1
+- LaTeX Project Public License v1.1 · ×1
+- LaTeX Project Public License v1.2 · ×1
+- LaTeX Project Public License v1.3a · ×1
+- LaTeX Project Public License v1.3c · ×1
+- Larry Wall · ×1
+- Latex2e License · ×1
+- Latex2e with translated notice permission · ×1
+- Lawrence Berkeley National Labs BSD Variant License · ×1
+- Lawrence Berkeley National Labs BSD variant license · ×1
+- Lawrence E. Rosen · ×1
+- Lawrence Lessig · ×1
+- Lawyers & Legal · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Legacy · ×1
+- Legal aspects of file sharing · ×1
+- Leptonica License · ×1
+- Lesser General Public License For Linguistic Resources · ×1
+- Libertarian positions · ×1
+- Library Genesis · ×1
+- Licence Art Libre 1.2 · ×1
+- Licence Art Libre 1.3 · ×1
+- Licence Libre du Québec · ×1
+- License · ×1
+- License API · ×1
+- License Exceptions · ×1
+- License Expression · ×1
+- License Expressions · ×1
+- License Name · ×1
+- License Review Process · ×1
+- License and version · ×1
+- License inclusion principles · ×1
+- License of Lha · ×1
+- License of PINE · ×1
+- License of Perl 5 and below · ×1
+- License of Python 1.6a2 and earlier versions · ×1
+- License of Python 1.6b1 through 2.0 and 2.1 · ×1
+- License of Python 2.0.1 · ×1
+- License of Ruby · ×1
+- License of Vim · ×1
+- License of WebM · ×1
+- License of ZLib · ×1
+- License of imlib2 · ×1
+- License of the ec fonts for LaTeX · ×1
+- License of the iMatix Standard Function Library · ×1
+- License of xinetd · ×1
+- License proliferation · ×1
+- Licenses · ×1
+- Licenses Creative Commons · ×1
+- Licenses For Documentation · ×1
+- Licenses For Documentation Free Documentation Licenses · ×1
+- Licenses for Designs for Physical Objects · ×1
+- Licenses for Fonts · ×1
+- Licenses for Other Works · ×1
+- Licensing Education · ×1
+- Linux Foundation Collaborative Projects · ×1
+- Linux Kernel Variant of OpenIB.org license · ×1
+- Linux man-pages · ×1
+- Linux man-pages Copyleft Variant · ×1
+- List of free and open-source software organizations · ×1
+- List of free and open-source software packages · ×1
+- List of free-content licenses · ×1
+- List of open universities · ×1
+- List of open-source hardware projects · ×1
+- List of open-source programming languages · ×1
+- List of open-source video games · ×1
+- List of public domain projects · ×1
+- Logo & Trademark · ×1
+- Long-term support · ×1
+- Los Alamos National Labs BSD-3 Variant · ×1
+- Lucent Public License Version 1.0 · ×1
+- Lucent Public License Version 1.02 · ×1
+- Lucent Public License v1.02 · ×1
+- Lucida Bitmap Fonts License · ×1
+- MALWARE · ×1
+- MIPS License · ×1
+- MIT +no-false-attribs license · ×1
+- MIT Click License · ×1
+- MIT Festival Variant · ×1
+- MIT Khronos · ×1
+- MIT License Modern Variant · ×1
+- MIT No Attribution License · ×1
+- MIT Open Group variant · ×1
+- MIT Tom Wu Variant · ×1
+- MIT license / X11 license · ×1
+- MIT testregex Variant · ×1
+- MIT-STK License · ×1
+- MITRE Collaborative Virtual Workspace License · ×1
+- MMIXware License · ×1
+- MPEG Software Simulation · ×1
+- MVT License 1.1 · ×1
+- Machine readable data files for the SPDX License List · ×1
+- Mackerras 3-Clause License · ×1
+- Maintainers & Developers · ×1
+- MakeIndex License · ×1
+- Manage options · ×1
+- Manage services · ×1
+- Manage {vendor_count} vendors · ×1
+- Mark Adler · ×1
+- Martin Birgmeier License · ×1
+- Mashup · ×1
+- Mashup digital · ×1
+- Mathematics · ×1
+- Matrix Template Library License · ×1
+- McPhee Slideshow License · ×1
+- Media · ×1
+- Michigan/Merit Networks License · ×1
+- Microsoft · ×1
+- Microsoft Open Specification Promise · ×1
+- Microsoft's Shared Source CLI · ×1
+- Minecraft Mod Public License v1.0.1 · ×1
+- Minpack License · ×1
+- MirOS Licence · ×1
+- Mission & History · ×1
+- Modification · ×1
+- Modified BSD license · ×1
+- MongoDB · ×1
+- Monopolies of knowledge · ×1
+- More explanation · ×1
+- Motion Picture Association · ×1
+- Motosoto License · ×1
+- Motosoto Open Source License · ×1
+- Movements · ×1
+- Mozilla Foundation · ×1
+- Mozilla Public License 1.0 · ×1
+- Mozilla Public License 1.1 · ×1
+- Mozilla software rebranding · ×1
+- Mulan Permissive Software License v2 · ×1
+- Multics License · ×1
+- Mup License · ×1
+- Music piracy · ×1
+- NASA Open Source Agreement 1.3 · ×1
+- NASA Open Source Agreement v1.3 · ×1
+- NAUMEN Public License · ×1
+- NCBI Public Domain Notice · ×1
+- NCL Source Code License · ×1
+- NCSA/University of Illinois Open Source License · ×1
+- NICTA Public Software License · ×1
+- NIST Public Domain Notice · ×1
+- NIST Public Domain Notice TNT variant · ×1
+- NIST Public Domain Notice with license fallback · ×1
+- NIST Software License · ×1
+- NRL License · ×1
+- NTIA Public Domain Notice · ×1
+- NTP No Attribution · ×1
+- Nara Institute of Science and Technology License · ×1
+- Naumen Public License · ×1
+- Net Boolean Public License v1 · ×1
+- Net-SNMP License · ×1
+- NetCDF license · ×1
+- Nethack General Public License · ×1
+- Netscape · ×1
+- Netscape Public License v1.0 · ×1
+- Netscape Public License v1.1 · ×1
+- News · ×1
+- Newsletr License · ×1
+- No Limit Public License · ×1
+- No license · ×1
+- Nokia Open Source License Version 1.0a · ×1
+- Non-Commercial Government Licence · ×1
+- Non-Profit Open Software License 3.0 · ×1
+- Non-Profit Open Software License version 3.0 · ×1
+- Nonfree Documentation Licenses · ×1
+- Nonfree Software Licenses · ×1
+- Nonprofits & Academia · ×1
+- Norwegian Licence for Open Government Data · ×1
+- Notebook science · ×1
+- Noweb License · ×1
+- Nunit License · ×1
+- OAR License · ×1
+- OCLC Research Public License 2.0 · ×1
+- OFFIS License · ×1
+- OGC Software License · ×1
+- OHL · ×1
+- OSC License 1.0 · ×1
+- OSET Public License version 2.1 · ×1
+- OSI · ×1
+- OSI Europe Foundation · ×1
+- OSSP License · ×1
+- OTR Network · ×1
+- OTR Symposium · ×1
+- Oculus Rift SDK License · ×1
+- Office suites · ×1
+- Old OpenLDAP License · ×1
+- Old Plan 9 license · ×1
+- Old Squeak license · ×1
+- Old license of ksh93 · ×1
+- Open · ×1
+- Open Architecture Network · ×1
+- Open CASCADE Technology Public License · ×1
+- Open Content License · ×1
+- Open Data Commons Attribution License v1.0 · ×1
+- Open Data Commons Open Database License v1.0 · ×1
+- Open Data Commons Public Domain Dedication & License 1.0 · ×1
+- Open Data Indices · ×1
+- Open Government Licence · ×1
+- Open Government Licence v1.0 · ×1
+- Open Government Licence v2.0 · ×1
+- Open Government Licence v3.0 · ×1
+- Open Group Test Suite License · ×1
+- Open Knowledge Foundation · ×1
+- Open LDAP Public License 2.2.2 · ×1
+- Open LDAP Public License v1.1 · ×1
+- Open LDAP Public License v1.2 · ×1
+- Open LDAP Public License v1.3 · ×1
+- Open LDAP Public License v1.4 · ×1
+- Open LDAP Public License v2.0 · ×1
+- Open LDAP Public License v2.0.1 · ×1
+- Open LDAP Public License v2.1 · ×1
+- Open LDAP Public License v2.2 · ×1
+- Open LDAP Public License v2.2.1 · ×1
+- Open LDAP Public License v2.3 · ×1
+- Open LDAP Public License v2.4 · ×1
+- Open LDAP Public License v2.5 · ×1
+- Open LDAP Public License v2.6 · ×1
+- Open LDAP Public License v2.7 · ×1
+- Open LDAP Public License v2.8 · ×1
+- Open Logistics Foundation License Version 1.3 · ×1
+- Open Logistics Foundation License v1.3 · ×1
+- Open Market License · ×1
+- Open Policy Alliance · ×1
+- Open Public License · ×1
+- Open Public License v1.0 · ×1
+- Open Publication License v1.0 · ×1
+- Open Rights Group · ×1
+- Open Software License 1.0 · ×1
+- Open Software License 1.1 · ×1
+- Open Software License 2.0 · ×1
+- Open Software License 2.1 · ×1
+- Open Software License 3.0 · ×1
+- Open Software License [ 11 ] · ×1
+- Open Source · ×1
+- Open Source AI · ×1
+- Open Source AI Fellowship · ×1
+- Open Source AI Salons · ×1
+- Open Source Congress · ×1
+- Open Source Definition · ×1
+- Open Source Ecology · ×1
+- Open Source Initiative · ×1
+- Open Source Licensing 101 · ×1
+- Open Source Licensing 201 · ×1
+- Open Standards Requirement · ×1
+- Open Use of Data Agreement v1.0 · ×1
+- Open Watcom · ×1
+- Open Web Foundation · ×1
+- Open Web movement · ×1
+- Open Weights · ×1
+- Open collaboration · ×1
+- Open communication · ×1
+- Open content · ×1
+- Open education · ×1
+- Open education educational resources · ×1
+- Open educational resources · ×1
+- Open gaming · ×1
+- Open government · ×1
+- Open innovation · ×1
+- Open knowledge · ×1
+- Open knowledge Content · ×1
+- Open music model · ×1
+- Open patent · ×1
+- Open publishing · ×1
+- Open science · ×1
+- Open science Access · ×1
+- Open science movement · ×1
+- Open source · ×1
+- Open source hardware · ×1
+- Open standard · ×1
+- Open weights · ×1
+- Open-core model · ×1
+- Open-design movement · ×1
+- Open-design movement Robotics · ×1
+- Open-source architecture · ×1
+- Open-source governance · ×1
+- Open-source hardware · ×1
+- Open-source journalism · ×1
+- Open-source license · ×1
+- Open-source software · ×1
+- Open-source software development · ×1
+- Open-source software movement · ×1
+- Open-source-software movement · ×1
+- OpenCores · ×1
+- OpenLDAP License · ×1
+- OpenLDAP Public License Version 2.8 · ×1
+- OpenMDW License Agreement v1.0 · ×1
+- OpenPBS v2.3 Software License · ×1
+- OpenVision License · ×1
+- OpenWetWare · ×1
+- Openmod Initiative · ×1
+- Openness · ×1
+- Operating systems · ×1
+- Organisations · ×1
+- Organization for Transformative Works · ×1
+- Organizations · ×1
+- Original BSD license · ×1
+- Orphan works · ×1
+- Other/Miscellaneous · ×1
+- Outline · ×1
+- PADL License · ×1
+- PHP License 3.0 · ×1
+- PHP License 3.01 · ×1
+- PHP License [ 41 ] · ×1
+- PHP License v3.0 · ×1
+- PHP License v3.01 · ×1
+- PLOS · ×1
+- PNG Reference Library version 2 · ×1
+- Pamela Samuelson · ×1
+- ParaType Free Font Licensing Agreement v1.3 · ×1
+- Participatory culture · ×1
+- Participatory media · ×1
+- Patents · ×1
+- Patents biological · ×1
+- Peer Production License · ×1
+- Peer review · ×1
+- Peer-Production License · ×1
+- People · ×1
+- Permissive · ×1
+- Permissive software license · ×1
+- Personal Public License Version 3a · ×1
+- Peter Murray-Rust · ×1
+- Peter Suber · ×1
+- Peter Sunde · ×1
+- Phorum License · ×1
+- Piratbyrån · ×1
+- Pirate Party · ×1
+- Pixar License · ×1
+- Plexus Classworlds License · ×1
+- Policy & Standards · ×1
+- Policymakers & Government · ×1
+- Politics and governance · ×1
+- PolyForm Noncommercial License 1.0.0 · ×1
+- PolyForm Small Business License 1.0.0 · ×1
+- Popular / Strong Community · ×1
+- Portal · ×1
+- Portal Category · ×1
+- Poul-Henning Kamp · ×1
+- Press Mentions · ×1
+- Prizes instead of patents · ×1
+- Prizes instead of patents contests · ×1
+- Pro-copyleft · ×1
+- Pro-copyright · ×1
+- Process · ×1
+- Products · ×1
+- Projects and movements · ×1
+- Proprietary device drivers · ×1
+- Proprietary firmware · ×1
+- Proprietary software · ×1
+- Proudly powered by WordPress · ×1
+- Public Domain · ×1
+- Public Knowledge · ×1
+- Public domain · ×1
+- Python · ×1
+- Python License · ×1
+- Python License 2.0 · ×1
+- Python License 2.0.1 · ×1
+- Python Software Foundation License 2.0 · ×1
+- Python Software Foundation License 2.0.1 · ×1
+- Python ldap License · ×1
+- Q Public License 1.0 · ×1
+- Qhull License · ×1
+- RSA Message-Digest License · ×1
+- Rdisc License · ×1
+- Read more · ×1
+- Read more about these purposes · ×1
+- RealNetworks · ×1
+- RealNetworks Public Source License Version 1.0 · ×1
+- RealNetworks Public Source License v1.0 · ×1
+- Reciprocal Public License 1.1 · ×1
+- Reciprocal Public License 1.5 · ×1
+- Recording Industry Association of America · ×1
+- Red Hat eCos Public License v1.1 · ×1
+- Redundant with more popular · ×1
+- Regents of the University of California · ×1
+- Related topics · ×1
+- Research · ×1
+- Research & Education · ×1
+- Research and science · ×1
+- Responsible AI END USER LICENSE AGREEMENT · ×1
+- Responsible AI Licenses · ×1
+- Responsible AI SOURCE CODE License · ×1
+- Revised BSD license · ×1
+- Revolution OS · ×1
+- RiP! · ×1
+- Richard Stallman · ×1
+- Richard Stallman discusses this · ×1
+- Rick Falkvinge · ×1
+- Robotics · ×1
+- Routing · ×1
+- Ruby pty extension license · ×1
+- SCEA Shared Source License · ×1
+- SCO/Linux controversies · ×1
+- SGI Free Software License B v1.0 · ×1
+- SGI Free Software License B v1.1 · ×1
+- SGI Free Software License B v2.0 · ×1
+- SGI OpenGL License · ×1
+- SGMLUG Parser Materials License · ×1
+- SGP4 Permission Notice · ×1
+- SHOP · ×1
+- SIL Open Font License 1.0 · ×1
+- SIL Open Font License 1.0 with Reserved Font Name · ×1
+- SIL Open Font License 1.0 with no Reserved Font Name · ×1
+- SIL Open Font License 1.1 · ×1
+- SIL Open Font License 1.1 with Reserved Font Name · ×1
+- SIL Open Font License 1.1 with no Reserved Font Name · ×1
+- SITEMAP · ×1
+- SL License · ×1
+- SMAIL General Public License · ×1
+- SNIA Public License 1.1 · ×1
+- SOFA Software License · ×1
+- SPARC · ×1
+- SPDX identifier · ×1
+- SSH OpenSSH license · ×1
+- SSH short notice · ×1
+- SSLeay License · ×1
+- Sam Hocevar · ×1
+- Sax Public Domain Notice · ×1
+- Sax Public Domain Notice 2.0 · ×1
+- Saxpath License · ×1
+- Scheme Language Report License · ×1
+- Scheme Widget Library · ×1
+- Sci-Hub · ×1
+- Science data · ×1
+- Scilab license · ×1
+- Scratch 1.4 license · ×1
+- Secure Messaging Protocol Public License · ×1
+- See that entry · ×1
+- Sendmail License · ×1
+- Sendmail License 8.23 · ×1
+- Sendmail Open Source License v1.1 · ×1
+- Set language · ×1
+- Shadow library · ×1
+- Share-alike · ×1
+- Shared Source Initiative · ×1
+- Sharing economy · ×1
+- Sharism · ×1
+- Simple Machines License · ×1
+- Simple Public License 2.0 · ×1
+- Simplified BSD license · ×1
+- Site navigation · ×1
+- Skip to main text · ×1
+- Sleepycat Software · ×1
+- Software Licenses · ×1
+- Software Licenses GPL-Compatible Free Software Licenses · ×1
+- Software Package Data Exchange · ×1
+- Software packages · ×1
+- Software patents · ×1
+- Software security · ×1
+- Solderpad Hardware License v0.5 · ×1
+- Some versions of the license require you to provide support · ×1
+- Sound recording copyright · ×1
+- Soundex License · ×1
+- Source First License · ×1
+- Source-available software · ×1
+- Special Purpose · ×1
+- Spencer License 86 · ×1
+- Spencer License 94 · ×1
+- Spencer License 99 · ×1
+- Standard ML of New Jersey Copyright License · ×1
+- Standard ML of New Jersey License · ×1
+- Steal This Film · ×1
+- Students for Free Culture · ×1
+- SugarCRM Public License v1.1.3 · ×1
+- Sun Community Source License · ×1
+- Sun Industry Standards Source License 1.1 · ×1
+- Sun Industry Standards Source License v1.1 · ×1
+- Sun Industry Standards Source License v1.2 · ×1
+- Sun Microsystems · ×1
+- Sun PPP License · ×1
+- Sun Public License v1.0 · ×1
+- SunPro License · ×1
+- Sustainable Use License v1.0 · ×1
+- Sybase Open Watcom Public License 1.0 · ×1
+- Sybase Open Watcom Public License version 1.0 · ×1
+- Symlinks License · ×1
+- SystemC “Open Source” License · ×1
+- TAPR Open Hardware License v1.0 · ×1
+- TCP Wrappers License · ×1
+- THOR Public License 1.0 · ×1
+- TM · ×1
+- TMate Open Source License · ×1
+- TORQUE v2.5+ Software License v1.1 · ×1
+- TPB AFK · ×1
+- TTYP0 License · ×1
+- Taiwan Open Government Data License · ×1
+- Team · ×1
+- Technische Universitaet Berlin License 1.0 · ×1
+- Technische Universitaet Berlin License 2.0 · ×1
+- TekHVC License · ×1
+- Television · ×1
+- TermReadKey License · ×1
+- Text-Tabs+Wrap License · ×1
+- The 2-Clause BSD License · ×1
+- The 3-Clause BSD License · ×1
+- The Anarchist Library · ×1
+- The CNRI portion of the multi-part Python License · ×1
+- The Cathedral and the Bazaar · ×1
+- The Clear BSD License · ×1
+- The European Union Public License · ×1
+- The Free Software Definition · ×1
+- The FreeBSD project · ×1
+- The Hippocratic License 1.1 · ×1
+- The Internet's Own Boy · ×1
+- The JSON License · ×1
+- The MIT License · ×1
+- The MirOS Licence · ×1
+- The Nethack General Public License · ×1
+- The OCLC Research Public License 2.0 License · ×1
+- The Open Software License 3.0 · ×1
+- The Open Source Definition · ×1
+- The Parity Public License 6.0.0 · ×1
+- The Parity Public License 7.0.0 · ×1
+- The Pirate Bay · ×1
+- The PostgreSQL License · ×1
+- The Q Public License Version · ×1
+- The Ricoh Source Code Public License · ×1
+- The Sleepycat License · ×1
+- The Sybase Open Source Licence · ×1
+- The Universal Permissive License Version 1.0 · ×1
+- The University of Illinois/NCSA Open Source License · ×1
+- The Vovida Software License v. 1.0 · ×1
+- The W3C® Software and Document license · ×1
+- The X.Net · ×1
+- The wxWindows Library Licence · ×1
+- The zlib/libpng License · ×1
+- ThirdEye License · ×1
+- Tim Berners-Lee · ×1
+- Time::ParseDate License · ×1
+- Timeline · ×1
+- Tivoization · ×1
+- Tools · ×1
+- Transitive Grace Period Public Licence 1.0 · ×1
+- Trolltech · ×1
+- Truecrypt license 3.0 · ×1
+- Trusster Open Source License · ×1
+- Trusted Computing · ×1
+- TrustedQSL License · ×1
+- Types and standards · ×1
+- UCAR License · ×1
+- UNICODE LICENSE V3 · ×1
+- Ubuntu Font Licence v1.0 · ×1
+- UnRAR License · ×1
+- Unicode · ×1
+- Unicode License Agreement · ×1
+- Unicode License v3 · ×1
+- Unicode Terms of Use · ×1
+- United Kingdom Open Parliament Licence v3.0 · ×1
+- Universal Permissive License v1.0 · ×1
+- University of Utah Research Foundation Public License · ×1
+- UnixCrypt License · ×1
+- Upstream Compatibility License v1.0 · ×1
+- Use is allowed only with their product · ×1
+- Utah Raster Toolkit Run Length Encoded License · ×1
+- VOSTROM Public License for Open Source · ×1
+- Version 2.0 of the APSL · ×1
+- Version 2.0 of the Zope Public License · ×1
+- Video games · ×1
+- Video on demand · ×1
+- View All Licenses · ×1
+- View preferences · ×1
+- Vixie Cron License · ×1
+- Voluntarily retired · ×1
+- Vovida Software License v1.0 · ×1
+- W3C Software Notice and Document License · ×1
+- WWL License · ×1
+- We urge you not to use the NPL · ×1
+- Web applications · ×1
+- Web applications E-commerce · ×1
+- Whether it causes any particular practical problems · ×1
+- Whether it is a copyleft license · ×1
+- Whether it qualifies as a free software license · ×1
+- Why programs must not limit the freedom to run them · ×1
+- Widget Workshop License · ×1
+- Wiki journalism · ×1
+- Wireless · ×1
+- WordNet License · ×1
+- Wsuipa License · ×1
+- WxWidgets Library license · ×1
+- X.Net License · ×1
+- X11 License Distribution Modification Variant · ×1
+- X11 no permit persons clause · ×1
+- X11 swapped final paragraphs · ×1
+- XCore Open Source License · ×1
+- XFree86 1.1 License · ×1
+- XFree86 License 1.1 · ×1
+- XMOS · ×1
+- XPP License · ×1
+- XSkat License · ×1
+- Xdebug License v 1.03 · ×1
+- Xerox License · ×1
+- Xfig License · ×1
+- YaST License · ×1
+- Yahoo! Public License 1.1 · ×1
+- Yahoo! Public License v1.0 · ×1
+- Yahoo! Public License v1.1 · ×1
+- You cannot sell copies of the software · ×1
+- Yukihiro Matsumoto · ×1
+- Z-Library · ×1
+- Zed License · ×1
+- Zeeff License · ×1
+- Zend License · ×1
+- Zend License v2.0 · ×1
+- Zero-Clause BSD License · ×1
+- Zero-clause BSD license · ×1
+- Zimbra Public License 1.3 · ×1
+- Zimbra Public License v1.3 · ×1
+- Zimbra Public License v1.4 · ×1
+- Zope Foundation · ×1
+- Zope Public License 1.0 · ×1
+- Zope Public License 1.1 · ×1
+- Zope Public License 2.0 · ×1
+- Zope Public License 2.1 · ×1
+- Zope Public License version 1 · ×1
+- art · ×1
+- basic CeCILL · ×1
+- bzip2 and libbzip2 License v1.0.5 · ×1
+- compatible with the GNU GPL · ×1
+- cosplay · ×1
+- digital · ×1
+- dvipdfm License · ×1
+- eCos License version 2.0 · ×1
+- eCos Public License · ×1
+- eCos is available · ×1
+- eCos license version 2.0 · ×1
+- eGenix.com Public License 1.1.0 · ×1
+- enna License · ×1
+- feh License · ×1
+- fiction · ×1
+- films · ×1
+- further license change in 2003 made Plan 9 free software · ×1
+- fwlw License · ×1
+- gSOAP Public License v1.3b · ×1
+- games · ×1
+- gnuplot License · ×1
+- gtkbook License · ×1
+- hdparm License · ×1
+- hyphen-bulgarian License · ×1
+- iMatix Standard Function Library Agreement · ×1
+- iOS apps · ×1
+- libpng License · ×1
+- library · ×1
+- libtiff License · ×1
+- libutil David Nugent License · ×1
+- license · ×1
+- license exception · ×1
+- linking · ×1
+- lsof License · ×1
+- magaz License · ×1
+- mailprio License · ×1
+- man2html License · ×1
+- matching guidelines · ×1
+- metamail License · ×1
+- modified BSD license · ×1
+- mpi Permissive License · ×1
+- mpich2 License · ×1
+- mplus Font License · ×1
+- music · ×1
+- ngrep License · ×1
+- novel · ×1
+- original BSD license · ×1
+- pkgconf License · ×1
+- pnmstitch License · ×1
+- psfrag License · ×1
+- psutils License · ×1
+- radvd License · ×1
+- relate · ×1
+- see our FAQ · ×1
+- snprintf License · ×1
+- softSurfer License · ×1
+- ssh-keyscan License · ×1
+- swrule License · ×1
+- the LaTeX Project Public License 1.2 · ×1
+- the disjunctive license of Perl · ×1
+- the latest version of the LGPL · ×1
+- threeparttable License · ×1
+- ulem License · ×1
+- vidding · ×1
+- videos · ×1
+- w3m License · ×1
+- wxWindows Library License · ×1
+- xinetd License · ×1
+- xkeyboard-config Zinoviev License · ×1
+- xlock License · ×1
+- xzoom License · ×1
+- zlib/libpng License with Acknowledgement · ×1

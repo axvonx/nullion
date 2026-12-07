@@ -1,0 +1,82 @@
+# Missed-guess triage: post-quantum-signature-scheme.md (2026-12-06)
+
+## post-quantum-signature-scheme · Name a post-quantum signature scheme
+
+- AES (×1): not an answer: AES is a symmetric block cipher, not a digital signature scheme, and it is not post-quantum.
+- About (×1): not an answer: This is a website page label, not a cryptographic scheme.
+- Actions (×1): not an answer: This is a CI/CD term (e.g. GitHub Actions), not a signature scheme.
+- Algorithms (×1): not an answer: This is a generic category word, not a named scheme.
+- Anthropic (×1): not an answer: This is an AI company, not a signature scheme.
+- Awards (×1): not an answer: This is a generic word unrelated to cryptography.
+- Blog (×1): not an answer: This is a generic web term, not a scheme.
+- Blogs (×1): not an answer: This is a generic web term, not a scheme.
+- Boneh–Lynn–Shacham|BLS (×1): not an answer: BLS is a pairing-based signature scheme that is not designed to resist quantum attacks.
+- CI.md (×1): not an answer: This is a documentation filename, not a scheme.
+- CMake (×1): not an answer: This is a build-system tool, not a signature scheme.
+- Careers (×1): not an answer: This is a generic web page label, not a scheme.
+- Code (×1): not an answer: This is a generic word, not a named scheme.
+- Code-based (×1): not an answer: This names a family of post-quantum cryptography, not a specific named signature scheme.
+- Contact (×1): not an answer: This is a generic web page label, not a scheme.
+- Cryptography (×1): not an answer: This is a broad field, not a named scheme.
+- Data (×1): not an answer: This is a generic word, not a scheme.
+- Docs (×1): not an answer: This is a generic web page label, not a scheme.
+- ECDH (×1): not an answer: ECDH is a key-agreement protocol, not a signature scheme, and it is not post-quantum.
+- Ed25519 (×1): not an answer: Ed25519 is a classical elliptic-curve signature scheme that is not post-quantum.
+- EdDSA (×1): not an answer: EdDSA is a classical elliptic-curve signature family that is not post-quantum.
+- ElGamal (×1): not an answer: ElGamal is a classical discrete-log scheme that is not designed to resist quantum attacks.
+- Email (×1): not an answer: This is a generic word, not a scheme.
+- Energy (×1): not an answer: This is a generic word unrelated to cryptography.
+- Events (×1): not an answer: This is a generic web page label, not a scheme.
+- FOIA (×1): not an answer: FOIA is the Freedom of Information Act, not a signature scheme.
+- Fire (×1): not an answer: Fire is not a digital signature scheme.
+- General (×1): not an answer: General is not a named signature scheme.
+- Giphy (×1): not an answer: Giphy is a GIF search service, not a signature scheme.
+- HAWK* (×1): the model's name 'HAWK' is already in the bank: HAWK is a lattice-based post-quantum signature candidate in NIST's additional signatures process.
+- HQC-KEM (×1): not an answer: HQC-KEM is a key encapsulation mechanism, not a signature scheme.
+- Hash-based (×1): not an answer: Hash-based is a general category of signatures, not a named scheme.
+- Health (×1): not an answer: Health is not a signature scheme.
+- Home (×1): not an answer: Home is not a signature scheme.
+- IRTF (×1): not an answer: IRTF is the Internet Research Task Force, an organisation, not a signature scheme.
+- ISO (×1): not an answer: ISO is a standards body, not a signature scheme.
+- KEM (×1): not an answer: KEM is a category of primitive, not a named signature scheme.
+- LWE (×1): not an answer: LWE is a hardness assumption, not a signature scheme.
+- Lattice/SVP/CVP (×1): not an answer: These are mathematical problems, not a named signature scheme.
+- License (×1): not an answer: License is not a signature scheme.
+- ML-KEM (×1): not an answer: ML-KEM is a key encapsulation mechanism, not a signature scheme.
+- MPC-in-the-Head (×1): not an answer: MPC-in-the-Head is a design paradigm, not a single named signature scheme.
+- Mathematics (×1): not an answer: Mathematics is a field, not a signature scheme.
+- Multivariate (×1): not an answer: Multivariate is a category of cryptography, not a named scheme.
+- NIST (×1): not an answer: NIST is a standards body, not a signature scheme.
+- NTS- (×1): not an answer: The guess is incomplete and does not name a signature scheme.
+- NTT (×1): not an answer: NTT is the number theoretic transform, an algorithm, not a signature scheme.
+- Name (×1): not an answer: Name is not a signature scheme.
+- News (×1): not an answer: News is not a signature scheme.
+- Other (×1): not an answer: Other is not a named signature scheme.
+- Others (×1): not an answer: A generic word, not a signature scheme.
+- Physics (×1): not an answer: A field of science, not a signature scheme.
+- Pricing (×1): not an answer: A generic word, not a signature scheme.
+- Privacy (×1): not an answer: A general concept, not a signature scheme.
+- README (×1): not an answer: A documentation file convention, not a signature scheme.
+- Readme (×1): not an answer: A documentation file convention, not a signature scheme.
+- Reload (×1): not an answer: A browser or UI action, not a signature scheme.
+- SIS (×1): not an answer: Short Integer Solution is a lattice hardness problem, not a named signature scheme.
+- SSH (×1): not an answer: A network protocol, not a signature scheme.
+- Standardization (×1): not an answer: A general process term, not a signature scheme.
+- Status (×1): not an answer: A generic word, not a signature scheme.
+- Symmetric-based (×1): not an answer: A broad category, not a named signature scheme.
+- TLS (×1): not an answer: A transport security protocol, not a signature scheme.
+- Tags (×1): not an answer: A generic word, not a signature scheme.
+- Team (×1): not an answer: A generic word, not a signature scheme.
+- Terms (×1): not an answer: A generic word, not a signature scheme.
+- Theory (×1): not an answer: A generic word, not a signature scheme.
+- Topics (×1): not an answer: A generic word, not a signature scheme.
+- UPDATES (×1): not an answer: A generic word, not a signature scheme.
+- USA.gov (×1): not an answer: A government website, not a signature scheme.
+- Visit (×1): not an answer: A generic word, not a signature scheme.
+- Wiki (×1): not an answer: A type of website, not a signature scheme.
+- Windows (×1): not an answer: An operating system, not a signature scheme.
+- X.509 (×1): not an answer: A certificate format standard, not a post-quantum signature scheme.
+- X.com (×1): not an answer: A website, not a signature scheme.
+- X25519 (×1): not an answer: X25519 is an elliptic-curve Diffie-Hellman key-agreement function, not a signature scheme, and it is not post-quantum.
+- YouTube (×1): not an answer: YouTube is a video platform, not a digital signature scheme.
+- pqNTRUSign (×1): **to the Inbox** as pqNTRUSign (race): pqNTRUSign is a lattice-based post-quantum signature scheme from the NTRU family, submitted to the NIST PQC process.

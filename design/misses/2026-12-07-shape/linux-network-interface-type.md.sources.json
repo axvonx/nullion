@@ -1,0 +1,2932 @@
+{
+ "linux-network-interface-type": {
+  "/listing/core/iproute2/": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/listing/core/iproute2/"
+   }
+  ],
+  "AMT Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMT Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMT Type Support"
+   }
+  ],
+  "AUTHOR": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AUTHOR"
+   }
+  ],
+  "About Manpages": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Manpages"
+   }
+  ],
+  "Alabaster 0.7.16": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   }
+  ],
+  "All development-process docs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   }
+  ],
+  "Arch Linux": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arch Linux"
+   }
+  ],
+  "Arch Linux Home": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arch Linux Home"
+   }
+  ],
+  "Attribute sets": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Attribute sets"
+   }
+  ],
+  "Attribute sets link-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Attribute sets link-attrs"
+   }
+  ],
+  "BRIDGE Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BRIDGE Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BRIDGE Type Support"
+   }
+  ],
+  "Bareudp Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bareudp Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bareudp Type Support"
+   }
+  ],
+  "Bonding Slave Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bonding Slave Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bonding Slave Support"
+   }
+  ],
+  "Bridge Slave Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bridge Slave Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bridge Slave Support"
+   }
+  ],
+  "Build system": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   }
+  ],
+  "COLOPHON": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COLOPHON"
+   }
+  ],
+  "CPU architectures": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   }
+  ],
+  "Code of conduct": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   }
+  ],
+  "Converted to HTML:": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Converted to HTML:"
+   }
+  ],
+  "Core API": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   }
+  ],
+  "Core subsystems": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core subsystems"
+   }
+  ],
+  "DESCRIPTION": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   },
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   }
+  ],
+  "DSA user port support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DSA user port support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DSA user port support"
+   }
+  ],
+  "Definitions ifinfo-flags": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Definitions ifinfo-flags"
+   }
+  ],
+  "Development process": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   }
+  ],
+  "Development tools": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   }
+  ],
+  "Download": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download"
+   }
+  ],
+  "Driver APIs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   }
+  ],
+  "ERSPAN Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ERSPAN Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ERSPAN Type Support"
+   }
+  ],
+  "EXAMPLES": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXAMPLES"
+   },
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXAMPLES"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXAMPLES"
+   }
+  ],
+  "Family rt-link netlink specification": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Family rt-link netlink specification"
+   }
+  ],
+  "Family rt-link netlink specification Summary": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Family rt-link netlink specification Summary"
+   }
+  ],
+  "Fault injection": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   }
+  ],
+  "Firmware and Devicetree": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   }
+  ],
+  "Forums": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forums"
+   }
+  ],
+  "GENEVE Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GENEVE Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GENEVE Type Support"
+   }
+  ],
+  "GRE Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GRE Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GRE Type Support"
+   }
+  ],
+  "GTP Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GTP Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GTP Type Support"
+   }
+  ],
+  "GitLab": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitLab"
+   }
+  ],
+  "Gitiles": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gitiles"
+   }
+  ],
+  "Hacking guide": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "Human interfaces": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Human interfaces"
+   }
+  ],
+  "IPoIB Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPoIB Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPoIB Type Support"
+   }
+  ],
+  "Licensing rules": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   }
+  ],
+  "Linux/UNIX system programming training": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux/UNIX system programming training"
+   }
+  ],
+  "Locking": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   }
+  ],
+  "MACsec Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MACsec Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MACsec Type Support"
+   }
+  ],
+  "MANPAGES": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES"
+   }
+  ],
+  "MHI": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MHI"
+   }
+  ],
+  "Maintainer handbook": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   }
+  ],
+  "Michael Kerrisk": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Michael Kerrisk"
+   }
+  ],
+  "Multicast groups": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multicast groups"
+   }
+  ],
+  "NAME": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   }
+  ],
+  "Networking interfaces": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Networking interfaces"
+   }
+  ],
+  "Networking interfaces Networking": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Networking interfaces Networking"
+   }
+  ],
+  "OVPN Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OVPN Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OVPN Type Support"
+   }
+  ],
+  "Operations newlink": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operations newlink"
+   }
+  ],
+  "Other subsystems": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other subsystems"
+   }
+  ],
+  "PFCP Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PFCP Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PFCP Type Support"
+   }
+  ],
+  "Packages": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packages"
+   }
+  ],
+  "Page source": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "RMNET Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RMNET Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RMNET Type Support"
+   }
+  ],
+  "Reporting issues": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "SYNOPSIS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   },
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   }
+  ],
+  "Scroll to navigation": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll to navigation"
+   }
+  ],
+  "Security": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security"
+   }
+  ],
+  "Service Information": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Service Information"
+   }
+  ],
+  "Show Source": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   }
+  ],
+  "Skip Quicknav": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Quicknav"
+   }
+  ],
+  "Source file:": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source file:"
+   }
+  ],
+  "Source last updated:": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source last updated:"
+   }
+  ],
+  "Sphinx 5.3.0": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   }
+  ],
+  "Storage interfaces": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Storage interfaces"
+   }
+  ],
+  "Sub-messages linkinfo-data-msg": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sub-messages linkinfo-data-msg"
+   }
+  ],
+  "Submitting patches": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   }
+  ],
+  "Subsystems Core subsystems": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems Core subsystems"
+   }
+  ],
+  "Summary": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Summary"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "Testing guide": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   }
+  ],
+  "The Linux Kernel": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   }
+  ],
+  "The Linux Programming Interface": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Programming Interface"
+   }
+  ],
+  "Tracing": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   }
+  ],
+  "Unsorted documentation": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   }
+  ],
+  "Userspace API": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   }
+  ],
+  "Userspace tools": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   }
+  ],
+  "VLAN Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VLAN Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VLAN Type Support"
+   }
+  ],
+  "VRF Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VRF Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VRF Type Support"
+   }
+  ],
+  "VXLAN Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VXLAN Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VXLAN Type Support"
+   }
+  ],
+  "Wiki": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wiki"
+   }
+  ],
+  "Writing documentation": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   }
+  ],
+  "XFRM Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XFRM Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XFRM Type Support"
+   }
+  ],
+  "address LLADDRESS": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "address LLADDRESS"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "address LLADDRESS"
+   }
+  ],
+  "addrgenmode eui64|none|stable_secret|random": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "addrgenmode eui64|none|stable_secret|random"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "addrgenmode eui64|none|stable_secret|random"
+   }
+  ],
+  "af-spec-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "af-spec-attrs"
+   }
+  ],
+  "alias NAME": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "alias NAME"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "alias NAME"
+   }
+  ],
+  "allmulticast on or allmulticast off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "allmulticast on or allmulticast off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "allmulticast on or allmulticast off"
+   }
+  ],
+  "archmanweb": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "archmanweb"
+   }
+  ],
+  "arp on or arp off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arp on or arp off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arp on or arp off"
+   }
+  ],
+  "auto": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "auto"
+   }
+  ],
+  "bond attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bond attribute-set"
+   }
+  ],
+  "bond-ad-info-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bond-ad-info-attrs"
+   }
+  ],
+  "bond-slave-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bond-slave-attrs"
+   }
+  ],
+  "br-boolopt-multi": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "br-boolopt-multi"
+   }
+  ],
+  "br-stp-mode": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "br-stp-mode"
+   }
+  ],
+  "brd LLADDRESS": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "brd LLADDRESS"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "brd LLADDRESS"
+   }
+  ],
+  "bridge attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bridge attribute-set"
+   }
+  ],
+  "bridge-binding": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bridge-binding"
+   }
+  ],
+  "broadcast LLADDRESS": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "broadcast LLADDRESS"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "broadcast LLADDRESS"
+   }
+  ],
+  "brvlan": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "brvlan"
+   }
+  ],
+  "brvlan-compressed": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "brvlan-compressed"
+   }
+  ],
+  "cfm-config": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cfm-config"
+   }
+  ],
+  "cfm-status": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cfm-status"
+   }
+  ],
+  "core/iproute2": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "core/iproute2"
+   }
+  ],
+  "dellink": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dellink"
+   }
+  ],
+  "dev DEVICE": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dev DEVICE"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dev DEVICE"
+   }
+  ],
+  "dev NAME": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dev NAME"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dev NAME"
+   }
+  ],
+  "disable": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "disable"
+   }
+  ],
+  "down": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "down"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "down"
+   }
+  ],
+  "dynamic on or dynamic off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamic on or dynamic off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamic on or dynamic off"
+   }
+  ],
+  "enable": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "enable"
+   }
+  ],
+  "erspan attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "erspan attribute-set"
+   }
+  ],
+  "ethtool": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ethtool"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ethtool"
+   }
+  ],
+  "file": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file"
+   }
+  ],
+  "geneve attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "geneve attribute-set"
+   }
+  ],
+  "getlink": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getlink"
+   }
+  ],
+  "getstats": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getstats"
+   }
+  ],
+  "gre attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gre attribute-set"
+   }
+  ],
+  "gretap attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gretap attribute-set"
+   }
+  ],
+  "gro_ipv4_max_size BYTES": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gro_ipv4_max_size BYTES"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gro_ipv4_max_size BYTES"
+   }
+  ],
+  "gro_max_size BYTES": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gro_max_size BYTES"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gro_max_size BYTES"
+   }
+  ],
+  "group GROUP": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "group GROUP"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "group GROUP"
+   }
+  ],
+  "gso_ipv4_max_size BYTES": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gso_ipv4_max_size BYTES"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gso_ipv4_max_size BYTES"
+   }
+  ],
+  "gso_max_segs SEGMENTS": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gso_max_segs SEGMENTS"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gso_max_segs SEGMENTS"
+   }
+  ],
+  "gso_max_size BYTES": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gso_max_size BYTES"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gso_max_size BYTES"
+   }
+  ],
+  "gvrp": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gvrp"
+   }
+  ],
+  "hsr attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hsr attribute-set"
+   }
+  ],
+  "https://git.kernel.org/pub/scm/network/iproute2/iproute2.git": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://git.kernel.org/pub/scm/network/iproute2/iproute2.git"
+   },
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://git.kernel.org/pub/scm/network/iproute2/iproute2.git"
+   }
+  ],
+  "hw-s-info-one": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hw-s-info-one"
+   }
+  ],
+  "if-stats-msg": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "if-stats-msg"
+   }
+  ],
+  "ifconfig": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifconfig"
+   }
+  ],
+  "ifinfo-flags": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifinfo-flags"
+   }
+  ],
+  "ifinfomsg": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifinfomsg"
+   }
+  ],
+  "ifla-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-attrs"
+   }
+  ],
+  "ifla-bridge-id": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-bridge-id"
+   }
+  ],
+  "ifla-cacheinfo": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-cacheinfo"
+   }
+  ],
+  "ifla-geneve-port-range": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-geneve-port-range"
+   }
+  ],
+  "ifla-icmp6-stats": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-icmp6-stats"
+   }
+  ],
+  "ifla-inet6-stats": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-inet6-stats"
+   }
+  ],
+  "ifla-vf-guid": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-guid"
+   }
+  ],
+  "ifla-vf-link-state": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-link-state"
+   }
+  ],
+  "ifla-vf-link-state-enum": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-link-state-enum"
+   }
+  ],
+  "ifla-vf-mac": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-mac"
+   }
+  ],
+  "ifla-vf-rate": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-rate"
+   }
+  ],
+  "ifla-vf-rss-query-en": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-rss-query-en"
+   }
+  ],
+  "ifla-vf-spoofchk": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-spoofchk"
+   }
+  ],
+  "ifla-vf-trust": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-trust"
+   }
+  ],
+  "ifla-vf-tx-rate": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-tx-rate"
+   }
+  ],
+  "ifla-vf-vlan": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-vlan"
+   }
+  ],
+  "ifla-vf-vlan-info": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vf-vlan-info"
+   }
+  ],
+  "ifla-vlan-flags": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vlan-flags"
+   }
+  ],
+  "ifla-vlan-qos": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vlan-qos"
+   }
+  ],
+  "ifla-vlan-qos-mapping": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla-vlan-qos-mapping"
+   }
+  ],
+  "ifla6-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ifla6-attrs"
+   }
+  ],
+  "index IDX": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index IDX"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "index IDX"
+   }
+  ],
+  "inet": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inet"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "inet"
+   }
+  ],
+  "ip": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip"
+   }
+  ],
+  "ip link add": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip link add"
+   }
+  ],
+  "ip link afstats": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip link afstats"
+   }
+  ],
+  "ip link delete": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip link delete"
+   }
+  ],
+  "ip link help": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip link help"
+   }
+  ],
+  "ip link set": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip link set"
+   }
+  ],
+  "ip link show": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip link show"
+   }
+  ],
+  "ip link xstats": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip link xstats"
+   }
+  ],
+  "ip-macsec": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-macsec"
+   }
+  ],
+  "ip-netns": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-netns"
+   },
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-netns"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-netns"
+   }
+  ],
+  "ip-nexthop": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-nexthop"
+   },
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-nexthop"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-nexthop"
+   }
+  ],
+  "ip-stats": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip-stats"
+   }
+  ],
+  "ip6gre attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip6gre attribute-set"
+   }
+  ],
+  "ip6tnl attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ip6tnl attribute-set"
+   }
+  ],
+  "ipip attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ipip attribute-set"
+   }
+  ],
+  "iproute2": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iproute2"
+   },
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iproute2"
+   }
+  ],
+  "iproute2 7.3.0-1": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iproute2 7.3.0-1"
+   }
+  ],
+  "iptables": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iptables"
+   },
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iptables"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iptables"
+   }
+  ],
+  "ipv4-devconf": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ipv4-devconf"
+   }
+  ],
+  "ipv6-devconf": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ipv6-devconf"
+   }
+  ],
+  "jambit GmbH": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jambit GmbH"
+   }
+  ],
+  "json": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "json"
+   }
+  ],
+  "kernel": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel"
+   }
+  ],
+  "language-indep link": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "language-indep link"
+   }
+  ],
+  "link DEVICE": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link DEVICE"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link DEVICE"
+   }
+  ],
+  "link-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link-attrs"
+   }
+  ],
+  "link-dpll-pin-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link-dpll-pin-attrs"
+   }
+  ],
+  "link-netnsid": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link-netnsid"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link-netnsid"
+   }
+  ],
+  "link-offload-xstats": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link-offload-xstats"
+   }
+  ],
+  "linkinfo-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-attrs"
+   }
+  ],
+  "linkinfo-bond-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-bond-attrs"
+   }
+  ],
+  "linkinfo-bridge-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-bridge-attrs"
+   }
+  ],
+  "linkinfo-brport-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-brport-attrs"
+   }
+  ],
+  "linkinfo-data-msg": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-data-msg"
+   }
+  ],
+  "linkinfo-geneve-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-geneve-attrs"
+   }
+  ],
+  "linkinfo-gre-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-gre-attrs"
+   }
+  ],
+  "linkinfo-gre6-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-gre6-attrs"
+   }
+  ],
+  "linkinfo-hsr-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-hsr-attrs"
+   }
+  ],
+  "linkinfo-ip6tnl-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-ip6tnl-attrs"
+   }
+  ],
+  "linkinfo-iptun-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-iptun-attrs"
+   }
+  ],
+  "linkinfo-member-data-msg": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-member-data-msg"
+   }
+  ],
+  "linkinfo-netkit-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-netkit-attrs"
+   }
+  ],
+  "linkinfo-ovpn-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-ovpn-attrs"
+   }
+  ],
+  "linkinfo-tun-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-tun-attrs"
+   }
+  ],
+  "linkinfo-vlan-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-vlan-attrs"
+   }
+  ],
+  "linkinfo-vrf-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-vrf-attrs"
+   }
+  ],
+  "linkinfo-vti-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-vti-attrs"
+   }
+  ],
+  "linkinfo-vti6-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkinfo-vti6-attrs"
+   }
+  ],
+  "loose-binding": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "loose-binding"
+   }
+  ],
+  "man": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man"
+   }
+  ],
+  "man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man-pages"
+   }
+  ],
+  "man7.org": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org"
+   }
+  ],
+  "man7.org > Linux > man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org > Linux > man-pages"
+   }
+  ],
+  "man8": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man8"
+   }
+  ],
+  "mandoc": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mandoc"
+   }
+  ],
+  "manifest_repos": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "manifest_repos"
+   }
+  ],
+  "master DEVICE": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "master DEVICE"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "master DEVICE"
+   }
+  ],
+  "mctp-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mctp-attrs"
+   }
+  ],
+  "mp": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mp"
+   }
+  ],
+  "mrp": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mrp"
+   }
+  ],
+  "mst": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mst"
+   }
+  ],
+  "mtu NUMBER": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mtu NUMBER"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mtu NUMBER"
+   }
+  ],
+  "multicast on or multicast off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "multicast on or multicast off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "multicast on or multicast off"
+   }
+  ],
+  "mvrp": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mvrp"
+   }
+  ],
+  "name NAME": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "name NAME"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "name NAME"
+   }
+  ],
+  "nest-open-source": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nest-open-source"
+   }
+  ],
+  "netkit Type Support": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netkit Type Support"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netkit Type Support"
+   }
+  ],
+  "netkit attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netkit attribute-set"
+   }
+  ],
+  "netkit-mode": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netkit-mode"
+   }
+  ],
+  "netkit-pairing": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netkit-pairing"
+   }
+  ],
+  "netkit-policy": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netkit-policy"
+   }
+  ],
+  "netkit-scrub": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netkit-scrub"
+   }
+  ],
+  "netns": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netns"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netns"
+   }
+  ],
+  "netshaper": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netshaper"
+   }
+  ],
+  "network_namespaces": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "network_namespaces"
+   }
+  ],
+  "newlink": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "newlink"
+   }
+  ],
+  "newlink-ntf": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "newlink-ntf"
+   }
+  ],
+  "nomaster": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nomaster"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nomaster"
+   }
+  ],
+  "novf": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "novf"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "novf"
+   }
+  ],
+  "numrxqueues QUEUE_COUNT": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "numrxqueues QUEUE_COUNT"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "numrxqueues QUEUE_COUNT"
+   }
+  ],
+  "numtxqueues QUEUE_COUNT": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "numtxqueues QUEUE_COUNT"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "numtxqueues QUEUE_COUNT"
+   }
+  ],
+  "ovpn attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ovpn attribute-set"
+   }
+  ],
+  "ovpn-mode": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ovpn-mode"
+   }
+  ],
+  "p2p": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "p2p"
+   }
+  ],
+  "package tracker": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "package tracker"
+   }
+  ],
+  "peer LLADDRESS": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "peer LLADDRESS"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "peer LLADDRESS"
+   }
+  ],
+  "port-self-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "port-self-attrs"
+   }
+  ],
+  "promisc on or promisc off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "promisc on or promisc off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "promisc on or promisc off"
+   }
+  ],
+  "prop-list-link-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "prop-list-link-attrs"
+   }
+  ],
+  "protodown on or protodown off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "protodown on or protodown off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "protodown on or protodown off"
+   }
+  ],
+  "raw": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "raw"
+   }
+  ],
+  "raw man page": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "raw man page"
+   }
+  ],
+  "refs/heads/main": [
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "refs/heads/main"
+   }
+  ],
+  "reorder-hdr": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reorder-hdr"
+   }
+  ],
+  "rtext-filter": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtext-filter"
+   }
+  ],
+  "rtgenmsg": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtgenmsg"
+   }
+  ],
+  "rtnl-link-ifmap": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtnl-link-ifmap"
+   }
+  ],
+  "rtnl-link-stats": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtnl-link-stats"
+   }
+  ],
+  "rtnl-link-stats64": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtnl-link-stats64"
+   }
+  ],
+  "rtnlgrp-link": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtnlgrp-link"
+   }
+  ],
+  "rtnlgrp-stats": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtnlgrp-stats"
+   }
+  ],
+  "setlink": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setlink"
+   }
+  ],
+  "sit attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sit attribute-set"
+   }
+  ],
+  "skip-stats": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "skip-stats"
+   }
+  ],
+  "stats-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stats-attrs"
+   }
+  ],
+  "testing": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "testing"
+   }
+  ],
+  "testing 7.3.0-1": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "testing 7.3.0-1"
+   }
+  ],
+  "trailers on or trailers off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trailers on or trailers off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trailers on or trailers off"
+   }
+  ],
+  "trixie": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trixie"
+   }
+  ],
+  "trixie 6.15.0-1": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trixie 6.15.0-1"
+   }
+  ],
+  "tun attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tun attribute-set"
+   }
+  ],
+  "txqlen NUMBER": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txqlen NUMBER"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txqlen NUMBER"
+   }
+  ],
+  "txqueuelen NUMBER": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txqueuelen NUMBER"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txqueuelen NUMBER"
+   }
+  ],
+  "txt": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txt"
+   },
+   {
+    "source": "https://nest-open-source.googlesource.com/manifest_repos/iproute2/+/refs/heads/main/man/man8/ip-link.8.in",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txt"
+   }
+  ],
+  "type ETYPE TYPE_ARGS": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "type ETYPE TYPE_ARGS"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "type ETYPE TYPE_ARGS"
+   }
+  ],
+  "type TYPE": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "type TYPE"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "type TYPE"
+   }
+  ],
+  "unstable": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unstable"
+   }
+  ],
+  "unstable 7.3.0-1": [
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unstable 7.3.0-1"
+   }
+  ],
+  "up": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "up"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "up"
+   }
+  ],
+  "up and down": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "up and down"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "up and down"
+   }
+  ],
+  "user": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user"
+   }
+  ],
+  "vf": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vf"
+   }
+  ],
+  "vf NUM": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vf NUM"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vf NUM"
+   }
+  ],
+  "vf-ports-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vf-ports-attrs"
+   }
+  ],
+  "vf-stats-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vf-stats-attrs"
+   }
+  ],
+  "vf-vlan-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vf-vlan-attrs"
+   }
+  ],
+  "vfinfo-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vfinfo-attrs"
+   }
+  ],
+  "vfinfo-list-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vfinfo-list-attrs"
+   }
+  ],
+  "vlan attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vlan attribute-set"
+   }
+  ],
+  "vlan-flags": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vlan-flags"
+   }
+  ],
+  "vlan-protocols": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vlan-protocols"
+   }
+  ],
+  "vrf NAME": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vrf NAME"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vrf NAME"
+   }
+  ],
+  "vrf attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vrf attribute-set"
+   }
+  ],
+  "vti attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vti attribute-set"
+   }
+  ],
+  "vti6 attribute-set": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vti6 attribute-set"
+   }
+  ],
+  "wg-quick": [
+   {
+    "source": "https://man7.org/linux/man-pages/man8/ip-link.8.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wg-quick"
+   }
+  ],
+  "xdp object | pinned | off": [
+   {
+    "source": "https://man.archlinux.org/man/ip-link.8.en",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "xdp object | pinned | off"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "xdp object | pinned | off"
+   }
+  ],
+  "xdp-attrs": [
+   {
+    "source": "https://www.kernel.org/doc/html/v7.3-rc7/netlink/specs/rt-link.html",
+    "via": "authority-finds.py (linux-network-interface-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "xdp-attrs"
+   }
+  ]
+ }
+}

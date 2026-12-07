@@ -1,0 +1,2383 @@
+# Missed-guess triage: 3d-model-file-format.md (2026-12-07)
+
+## 3d-model-file-format · Name a 3D model file format
+
+- Universal 3D (×1): already in the bank
+- --> Get the SDK (×1): not an answer: Page text for an SDK download, not a 3D file format.
+- 16-bit (×1): not an answer: A bit-width term, not a 3D file format.
+- 3-D Textures (×1): not an answer: A rendering concept, not a file format.
+- 3D Audio (×1): not an answer: An audio technique, not a 3D geometry or scene format.
+- 3D modeling (×1): not an answer: A general activity, not a file format.
+- A Panda3D Hello World Tutorial (×1): not an answer: Documentation page title, not a file format.
+- A Panda3D Hello World Tutorial Starting Panda3D (×1): not an answer: Documentation page text, not a file format.
+- AI Repositories (×1): not an answer: Generic phrase, not a file format.
+- AI-side Created Objects (×1): not an answer: Descriptive phrase from Panda3D docs, not a file format.
+- AIBehaviors (×1): not an answer: A Panda3D AI class, not a 3D file format.
+- AICharacter (×1): not an answer: A Panda3D AI class, not a 3D file format.
+- AINode (×1): not an answer: A Panda3D scene graph class, not a file format.
+- AIWorld (×1): not an answer: A Panda3D AI class, not a file format.
+- ANIMSET_INGAME (×1): **to the Inbox** (judge unsure) as ANIMSET_INGAME (race): Unrecognised name that may be a game-specific animation asset format; needs review.
+- API Reference (×1): not an answer: Documentation heading, not a file format.
+- API Reference panda3d panda3d._rplight GPUCommand (×1): not an answer: Documentation page text with a Python module path, not a file format.
+- APPLESCRIPT (×1): not an answer: A scripting language, not a 3D file format.
+- APPREF-MS (×1): not an answer: A Windows application reference shortcut format, not a 3D format.
+- AREXPORT (×1): **to the Inbox** (judge unsure) as AREXPORT (race): Unrecognised name that may be an export format; needs review.
+- ARMA 2 (×1): not an answer: A video game title, not a file format.
+- ARPROJPKG (×1): **to the Inbox** (judge unsure) as ARPROJPKG (heisenbug): Unrecognised name that may be a project package format; needs review.
+- ARToolKit (×1): not an answer: An augmented reality software library, not a file format.
+- About (×1): not an answer: A generic UI label, not a file format.
+- Accessing Config Vars in a Program (×1): not an answer: Documentation page title, not a file format.
+- Actor Animations (×1): not an answer: Documentation topic phrase, not a file format.
+- Actor Intervals (×1): not an answer: A Panda3D manual topic about animating actors, not a 3D file format.
+- ActorNode (×1): not an answer: A Panda3D scene-graph node class, not a 3D file format.
+- AdaptiveLru (×1): not an answer: A Panda3D memory-cache class, not a 3D file format.
+- AdaptiveLruPage (×1): not an answer: A Panda3D memory-cache page class, not a 3D file format.
+- Advanced FSM Tidbits (×1): not an answer: A Panda3D manual section title about finite state machines, not a 3D file format.
+- Advanced Loading Techniques (×1): not an answer: A Panda3D manual section title about asset loading, not a 3D file format.
+- Advanced Loading Techniques Panda Filename Syntax (×1): not an answer: A Panda3D manual heading about filename syntax, not a named 3D file format.
+- Advanced operations with internal structures (×1): not an answer: A generic phrase, not a named 3D file format.
+- Alpha Testing (×1): not an answer: A rendering technique, not a 3D file format.
+- AlphaTestAttrib (×1): not an answer: A Panda3D render-state attribute class, not a 3D file format.
+- AmbientLight (×1): not an answer: A lighting class in Panda3D and other engines, not a 3D file format.
+- AnalogNode (×1): not an answer: A Panda3D input-device node class, not a 3D file format.
+- AngularEulerIntegrator (×1): not an answer: A Panda3D physics integrator class, not a 3D file format.
+- AngularForce (×1): not an answer: A Panda3D physics force class, not a 3D file format.
+- AngularIntegrator (×1): not an answer: A Panda3D physics integrator class, not a 3D file format.
+- AngularVectorForce (×1): not an answer: A Panda3D physics force class, not a 3D file format.
+- AnimBundle (×1): not an answer: A Panda3D animation data class, not a file format.
+- AnimBundleNode (×1): not an answer: A Panda3D scene-graph node class for animation bundles, not a file format.
+- AnimChannelACMatrixSwitchType (×1): not an answer: A Panda3D animation-channel class, not a 3D file format.
+- AnimChannelACScalarSwitchType (×1): not an answer: A Panda3D animation-channel class, not a 3D file format.
+- AnimChannelBase (×1): not an answer: A Panda3D animation-channel base class, not a 3D file format.
+- AnimChannelMatrix (×1): not an answer: A Panda3D animation-channel class, not a 3D file format.
+- AnimChannelMatrixDynamic (×1): not an answer: A Panda3D animation-channel class, not a 3D file format.
+- AnimChannelMatrixXfmTable (×1): not an answer: A Panda3D animation-channel class, not a 3D file format.
+- AnimChannelScalar (×1): not an answer: A Panda3D animation-channel class, not a 3D file format.
+- AnimChannelScalarDynamic (×1): not an answer: A Panda3D animation class, not a file format.
+- AnimChannelScalarTable (×1): not an answer: A Panda3D animation class, not a file format.
+- AnimChannel_ACMatrixSwitchType (×1): not an answer: An internal Panda3D animation identifier, not a file format.
+- AnimChannel_ACScalarSwitchType (×1): not an answer: An internal Panda3D animation identifier, not a file format.
+- AnimControl (×1): not an answer: A Panda3D animation class, not a file format.
+- AnimControlCollection (×1): not an answer: A Panda3D animation class, not a file format.
+- AnimGroup (×1): not an answer: A Panda3D animation class, not a file format.
+- AnimInterface (×1): not an answer: A generic interface name, not a file format.
+- AnimPreloadTable (×1): not an answer: A Panda3D class, not a file format.
+- AnimateVerticesRequest (×1): not an answer: A Panda3D class, not a file format.
+- Animated Models (×1): not an answer: A Panda3D documentation page title, not a file format.
+- Animated Models Loading Actors and Animations (×1): not an answer: Documentation page text, not a file format.
+- Animation (×1): not an answer: A generic concept, not a named file format.
+- AntialiasAttrib (×1): not an answer: A Panda3D render attribute class, not a file format.
+- Antialiasing (×1): not an answer: A rendering technique, not a file format.
+- Applying physics to a node (×1): not an answer: Documentation page text, not a file format.
+- ArcEmitter (×1): not an answer: A Panda3D particle emitter class, not a file format.
+- Asset Pipeline (×1): not an answer: A general workflow concept, not a file format.
+- Asset Pipeline Supported Model Formats (×1): not an answer: A documentation page title, not a single named format.
+- Assimp Plug-In (×1): not an answer: A loader plugin for the Assimp library, not a file format.
+- AsyncFuture (×1): not an answer: A Panda3D async class, not a file format.
+- AsyncTask (×1): not an answer: A Panda3D async class, not a file format.
+- AsyncTaskChain (×1): not an answer: A Panda3D async class, not a file format.
+- AsyncTaskCollection (×1): not an answer: A Panda3D async class, not a file format.
+- AsyncTaskManager (×1): not an answer: A Panda3D async class, not a file format.
+- AsyncTaskPause (×1): not an answer: A Panda3D task class, not a file format.
+- AsyncTaskSequence (×1): not an answer: A Panda3D task class, not a file format.
+- Asynchronous Loading (×1): not an answer: A loading technique, not a file format.
+- Attaching Bodies using Joints (×1): not an answer: A tutorial heading, not a file format.
+- Attaching an Object to a Joint (×1): not an answer: A tutorial heading, not a file format.
+- AttribNodeRegistry (×1): not an answer: A Panda3D internal class, not a file format.
+- Audio Managers (×1): not an answer: A generic software component, not a file format.
+- AudioLoadRequest (×1): not an answer: A Panda3D audio class, not a file format.
+- AudioManager (×1): not an answer: A generic software component, not a file format.
+- AudioSound (×1): not an answer: A Panda3D audio class, not a file format.
+- AudioVolumeAttrib (×1): not an answer: A Panda3D render attribute, not a file format.
+- AutoCAD DXF (×1): **to the Inbox** as AutoCAD DXF (leak): Autodesk's Drawing Exchange Format, which stores 3D geometry as well as 2D drawings.
+- Automatic Texture Animation (×1): not an answer: A rendering technique, not a file format.
+- Automatic Texture Coordinates (×1): not an answer: An OpenGL texture-generation concept, not a file format.
+- AuxBitplaneAttrib (×1): not an answer: A Panda3D render attribute, not a file format.
+- AuxSceneData (×1): not an answer: A Panda3D internal class, not a file format.
+- Auxiliary Bitplane Control (×1): not an answer: A rendering concept, not a file format.
+- BAM Format (×1): **to the Inbox** as BAM (race): Panda3D's binary format for scene graphs, models and animations.
+- BASIC-PLUS (×1): not an answer: A programming language, not a file format.
+- BBKEYMAP (×1): not an answer: A Blackbox window manager config file, not a 3D format.
+- BBSETTINGS (×1): not an answer: A Blackbox window manager config file, not a 3D format.
+- BLOCK.GBX (×1): not an answer: A specific filename, not a named 3D model format.
+- BUILD.EXE (×1): not an answer: An executable filename, not a file format.
+- Backface Culling and Frontface Culling (×1): not an answer: A rendering technique, not a file format.
+- BamCache (×1): not an answer: A Windows execution-cache artifact, not a 3D file format.
+- BamCacheRecord (×1): not an answer: Panda3D internal class for the BAM cache, not a file format.
+- BamEnums (×1): not an answer: Panda3D enumeration header for BAM serialization, not a file format.
+- BamFile (×1): not an answer: Panda3D class that reads and writes BAM files; the format itself is BAM, but this is a class name.
+- BamReader (×1): not an answer: Panda3D class for reading BAM data, not a file format.
+- BamWriter (×1): not an answer: Panda3D class for writing BAM data, not a file format.
+- BaseForce (×1): not an answer: Panda3D particle-system physics base class, not a file format.
+- BaseIntegrator (×1): not an answer: Panda3D particle-system integrator base class, not a file format.
+- BaseParticleEmitter (×1): not an answer: Panda3D particle-system emitter base class, not a file format.
+- BaseParticleFactory (×1): not an answer: Panda3D particle-system factory base class, not a file format.
+- BaseParticleRenderer (×1): not an answer: Panda3D particle-system renderer base class, not a file format.
+- Basic Performance Diagnostics (×1): not an answer: A generic phrase about profiling, not a 3D file format.
+- Basic Profiling (×1): not an answer: A generic phrase about profiling, not a 3D file format.
+- Basic materials (×1): not an answer: A generic phrase about materials, not a named file format.
+- Basic textures (×1): not an answer: A generic phrase about textures, not a named file format.
+- BasicSkel (×1): **to the Inbox** (judge unsure) as BasicSkel (heisenbug): I do not recognise this as a named skeleton or model file format.
+- Billboard Effects (×1): not an answer: A generic rendering term, not a file format.
+- BillboardEffect (×1): not an answer: Panda3D render-effect class for billboarding, not a file format.
+- BindAnimRequest (×1): not an answer: Panda3D animation-loading request class, not a file format.
+- BitArray (×1): not an answer: A general-purpose data structure, not a 3D file format.
+- BitMask16 (×1): not an answer: Panda3D bitmask template type, not a file format.
+- BitMask32 (×1): not an answer: Panda3D bitmask template type, not a file format.
+- BitMask64 (×1): not an answer: Panda3D bitmask template type, not a file format.
+- BitMaskUint16T16 (×1): not an answer: Panda3D bitmask template type, not a file format.
+- BitMaskUint32T32 (×1): not an answer: Panda3D bitmask template type, not a file format.
+- BitMaskUint64T64 (×1): not an answer: Panda3D bitmask template type, not a file format.
+- BitMask_uint16_t_16 (×1): not an answer: A C++ bitmask type name, not a file format.
+- BitMask_uint32_t_32 (×1): not an answer: A C++ bitmask type name, not a file format.
+- BitMask_uint64_t_64 (×1): not an answer: A C++ bitmask type name, not a file format.
+- Bitmask Example (×1): not an answer: A generic example label, not a file format.
+- Blender Data System (×1): not an answer: Not a named format; Blender's 3D file format is .blend and its internal data layer is DNA/SDNA.
+- Blog (×1): not an answer: A website genre, not a file format.
+- BoundingBox (×1): not an answer: A geometric primitive, not a file format.
+- BoundingHexahedron (×1): not an answer: A geometric primitive, not a file format.
+- BoundingLine (×1): not an answer: Not a file format.
+- BoundingPlane (×1): not an answer: A geometric primitive, not a file format.
+- BoundingSphere (×1): not an answer: A geometric primitive, not a file format.
+- BoundingVolume (×1): not an answer: A general concept, not a file format.
+- BoxEmitter (×1): not an answer: A particle emitter shape, not a file format.
+- Browse (×1): not an answer: A generic action, not a file format.
+- Buffer (×1): not an answer: A generic data structure, not a file format.
+- BufferContext (×1): not an answer: A generic programming concept, not a file format.
+- BufferedDatagramConnection (×1): not an answer: A networking concept, not a file format.
+- Buffered_DatagramConnection (×1): not an answer: A networking concept, not a file format.
+- Building Binaries (×1): not an answer: A build process, not a file format.
+- Building for Android (×1): not an answer: A build process, not a file format.
+- Built-in Global Variables (×1): not an answer: A programming concept, not a file format.
+- Bullet Character Controller (×1): not an answer: A physics engine component, not a file format.
+- Bullet Collision Filtering (×1): not an answer: A physics engine feature, not a file format.
+- Bullet Collision Shapes (×1): not an answer: A physics engine feature, not a file format.
+- Bullet Config Options (×1): not an answer: A physics engine configuration topic, not a file format.
+- Bullet Constraints (×1): not an answer: This is a Bullet Physics API topic about joints and constraints, not a 3D model file format.
+- Bullet Continuous Collision Detection (×1): not an answer: This is a Bullet Physics collision feature, not a 3D model file format.
+- Bullet Debug Renderer (×1): not an answer: This is a Bullet Physics debugging tool for drawing collision shapes, not a 3D model file format.
+- Bullet FAQ (×1): not an answer: This is a Bullet Physics documentation page, not a 3D model file format.
+- Bullet Ghosts (×1): not an answer: This is a Bullet Physics ghost object concept for overlap detection, not a 3D model file format.
+- Bullet Hello World (×1): not an answer: This is a Bullet Physics tutorial sample, not a 3D model file format.
+- Bullet Queries (×1): not an answer: This is a Bullet Physics collision query feature, not a 3D model file format.
+- Bullet Samples (×1): not an answer: This is the Bullet Physics demo collection, not a 3D model file format.
+- Bullet Softbodies (×1): not an answer: This is a Bullet Physics soft body simulation feature, not a 3D model file format.
+- Bullet Softbody Config (×1): not an answer: This is a Bullet Physics soft body configuration topic, not a 3D model file format.
+- Bullet Softbody Patch (×1): not an answer: This is a Bullet Physics soft body sample, not a 3D model file format.
+- Bullet Softbody Rope (×1): not an answer: This is a Bullet Physics soft body sample, not a 3D model file format.
+- Bullet Softbody Tetrahedron (×1): not an answer: This is a Bullet Physics soft body sample, not a 3D model file format.
+- Bullet Softbody Triangles (×1): not an answer: This is a Bullet Physics soft body sample, not a 3D model file format.
+- Bullet Vehicles (×1): not an answer: This is a Bullet Physics vehicle simulation topic, not a 3D model file format.
+- BulletAllHitsRayResult (×1): not an answer: This is a Bullet Physics C++ class for ray test results, not a 3D model file format.
+- BulletBaseCharacterControllerNode (×1): not an answer: This is a DART or Bullet-related character controller class name, not a 3D model file format.
+- BulletBodyNode (×1): not an answer: This is a DART physics engine body node class, not a 3D model file format.
+- BulletBoxShape (×1): not an answer: This is a Bullet Physics box collision shape class, not a 3D model file format.
+- BulletCapsuleShape (×1): not an answer: This is a Bullet Physics capsule collision shape class, not a 3D model file format.
+- BulletCharacterControllerNode (×1): not an answer: This is a physics engine character controller class name, not a 3D model file format.
+- BulletClosestHitRayResult (×1): not an answer: This is a Bullet Physics C++ class for closest-hit ray results, not a 3D model file format.
+- BulletClosestHitSweepResult (×1): not an answer: This is a Bullet Physics C++ class for closest-hit sweep results, not a 3D model file format.
+- BulletConeShape (×1): not an answer: This is a Bullet Physics cone collision shape class, not a 3D model file format.
+- BulletConeTwistConstraint (×1): not an answer: This is a Bullet Physics cone-twist joint constraint class, not a 3D model file format.
+- BulletConstraint (×1): not an answer: A Bullet Physics SDK class name, not a 3D file format.
+- BulletContact (×1): not an answer: A Bullet Physics SDK class name, not a 3D file format.
+- BulletContactCallbackData (×1): not an answer: A Bullet Physics SDK struct name, not a 3D file format.
+- BulletContactResult (×1): not an answer: A Bullet Physics SDK class name, not a 3D file format.
+- BulletConvexHullShape (×1): not an answer: A Bullet Physics collision shape class, not a 3D file format.
+- BulletConvexPointCloudShape (×1): not an answer: A Bullet Physics collision shape class, not a 3D file format.
+- BulletCylinderShape (×1): not an answer: A Bullet Physics collision shape class, not a 3D file format.
+- BulletDebugNode (×1): not an answer: A Panda3D/Bullet integration node class, not a 3D file format.
+- BulletFilterCallbackData (×1): not an answer: A Bullet Physics SDK struct name, not a 3D file format.
+- BulletGenericConstraint (×1): not an answer: A Bullet Physics SDK constraint class, not a 3D file format.
+- BulletGhostNode (×1): not an answer: A Panda3D/Bullet integration node class, not a 3D file format.
+- BulletHeightfieldShape (×1): not an answer: A Bullet Physics collision shape class, not a 3D file format.
+- BulletHelper (×1): not an answer: A helper class name in a physics integration, not a 3D file format.
+- BulletHingeConstraint (×1): not an answer: A Bullet Physics SDK constraint class, not a 3D file format.
+- BulletManifoldPoint (×1): not an answer: A Bullet Physics SDK class name, not a 3D file format.
+- BulletMinkowskiSumShape (×1): not an answer: A Bullet Physics collision shape class, not a 3D file format.
+- BulletMultiSphereShape (×1): not an answer: A Bullet Physics collision shape class, not a 3D file format.
+- BulletPersistentManifold (×1): not an answer: A Bullet Physics SDK class name, not a 3D file format.
+- BulletPlaneShape (×1): not an answer: A Bullet Physics collision shape class, not a 3D file format.
+- BulletRayHit (×1): not an answer: A Bullet Physics SDK class name, not a 3D file format.
+- BulletRigidBodyNode (×1): not an answer: A Panda3D/Bullet integration node class, not a 3D file format.
+- BulletRotationalLimitMotor (×1): not an answer: A Bullet Physics SDK constraint motor class, not a 3D file format.
+- BulletShape (×1): not an answer: A Bullet Physics SDK base shape class name, not a 3D file format.
+- BulletSliderConstraint (×1): not an answer: A Bullet Physics SDK constraint class, not a 3D file format.
+- BulletSoftBodyConfig (×1): not an answer: A Bullet Physics soft-body configuration class, not a 3D file format.
+- BulletSoftBodyControl (×1): not an answer: A Panda3D Bullet physics class for soft-body control, not a file format.
+- BulletSoftBodyMaterial (×1): not an answer: A Panda3D Bullet physics class for soft-body materials, not a file format.
+- BulletSoftBodyNode (×1): not an answer: A Panda3D Bullet scene-graph node class, not a file format.
+- BulletSoftBodyNodeElement (×1): not an answer: A Panda3D Bullet soft-body node element class, not a file format.
+- BulletSoftBodyShape (×1): not an answer: A Panda3D Bullet collision shape class, not a file format.
+- BulletSoftBodyWorldInfo (×1): not an answer: A Panda3D Bullet soft-body world configuration class, not a file format.
+- BulletSphereShape (×1): not an answer: A Panda3D Bullet sphere collision shape class, not a file format.
+- BulletSphericalConstraint (×1): not an answer: A Panda3D Bullet ball-joint constraint class, not a file format.
+- BulletTickCallbackData (×1): not an answer: A Panda3D Bullet simulation tick callback class, not a file format.
+- BulletTranslationalLimitMotor (×1): not an answer: A Panda3D Bullet constraint motor class, not a file format.
+- BulletTriangleMesh (×1): not an answer: A Panda3D Bullet triangle mesh collision class, not a file format.
+- BulletTriangleMeshShape (×1): not an answer: A Panda3D Bullet triangle mesh collision shape class, not a file format.
+- BulletVehicle (×1): not an answer: A Panda3D Bullet vehicle physics class, not a file format.
+- BulletVehicleTuning (×1): not an answer: A Panda3D Bullet vehicle tuning settings class, not a file format.
+- BulletWheel (×1): not an answer: A Panda3D Bullet vehicle wheel class, not a file format.
+- BulletWheelRaycastInfo (×1): not an answer: A Panda3D Bullet vehicle wheel raycast data class, not a file format.
+- BulletWorld (×1): not an answer: A Panda3D Bullet physics world class, not a file format.
+- ButtonEvent (×1): not an answer: A Panda3D input event class, not a file format.
+- ButtonEventList (×1): not an answer: A Panda3D input event container class, not a file format.
+- ButtonHandle (×1): not an answer: A Panda3D input button handle class, not a file format.
+- ButtonMap (×1): not an answer: A Panda3D input button mapping class, not a file format.
+- ButtonNode (×1): not an answer: A Panda3D input button scene-graph node class, not a file format.
+- ButtonRegistry (×1): not an answer: A Panda3D input button registry class, not a file format.
+- ButtonThrower (×1): not an answer: A Panda3D input event thrower class, not a file format.
+- CConnectionRepository (×1): not an answer: A Panda3D distributed networking class, not a file format.
+- CConstrainHprInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CConstrainPosHprInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CConstrainPosInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CConstrainTransformInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CConstraintInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CDistributedSmoothNodeBase (×1): not an answer: This is a Panda3D/Toontown networking class name, not a file format.
+- CHALLENGE.GBX (×1): not an answer: GBX is Nadeo's game-data container for Trackmania challenges, not a 3D model format.
+- CHRPARAMS (×1): not an answer: This looks like a code identifier or parameter struct, not a named 3D file format.
+- CInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CIntervalManager (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CLIP STUDIO PAINT (×1): not an answer: This is a 2D painting application; its native format is .clip, not a 3D format.
+- CLerpAnimEffectInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CLerpInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CLerpNodePathInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CMetaInterval (×1): not an answer: This is a Panda3D animation-interval class name, not a file format.
+- CMotionTrail (×1): not an answer: This is a rendering or effect class name, not a named 3D file format.
+- CONTROLSTYLE.GBX (×1): not an answer: GBX is Nadeo's game-data container, not a 3D model format.
+- CPTADouble (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTAFloat (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTAInt (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTALMatrix3 (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTALMatrix3d (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTALMatrix3f (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTALMatrix4 (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTALMatrix4d (×1): not an answer: This is a Panda3D pointer-to-array type name, not a file format.
+- CPTALMatrix4f (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase2 (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase2d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase2f (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase2i (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase3 (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase3d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase3f (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase3i (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase4 (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase4d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase4f (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTALVecBase4i (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAMat3 (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAMat3d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAMat4 (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAMat4d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAStdfloat (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAUchar (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAUshort (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAVecBase2d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAVecBase2f (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAVecBase3d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAVecBase3f (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAVecBase4d (×1): not an answer: Panda3D C++ pointer-to-array template instance, not a 3D model file format.
+- CPTAVecBase4f (×1): not an answer: A Panda3D C++ type-name fragment (ConstPointerToArray of vector bases), not a 3D file format.
+- CPTA_LMatrix3 (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of matrices, not a 3D file format.
+- CPTA_LMatrix3d (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of matrices, not a 3D file format.
+- CPTA_LMatrix3f (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of matrices, not a 3D file format.
+- CPTA_LMatrix4 (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of matrices, not a 3D file format.
+- CPTA_LMatrix4d (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of matrices, not a 3D file format.
+- CPTA_LMatrix4f (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of matrices, not a 3D file format.
+- CPTA_LVecBase2 (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase2d (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase2f (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase2i (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase3 (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase3d (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase3f (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase3i (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase4 (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase4d (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase4f (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_LVecBase4i (×1): not an answer: A Panda3D C++ template type for a const pointer to an array of vectors, not a 3D file format.
+- CPTA_double (×1): not an answer: A Panda3D C++ type for a const pointer to an array of doubles, not a 3D file format.
+- CPTA_float (×1): not an answer: A Panda3D C++ type for a const pointer to an array of floats, not a 3D file format.
+- CPTA_int (×1): not an answer: A Panda3D C++ type for a const pointer to an array of ints, not a 3D file format.
+- CPTA_stdfloat (×1): not an answer: A Panda3D C++ type for a const pointer to an array of stdfloats, not a 3D file format.
+- CPTA_uchar (×1): not an answer: A Panda3D C++ type for a const pointer to an array of unsigned chars, not a 3D file format.
+- CPTA_ushort (×1): not an answer: A Panda3D C++ type for a const pointer to an array of unsigned shorts, not a 3D file format.
+- CachedTypedWritableReferenceCount (×1): not an answer: Internal Panda3D engine class name, not a file format.
+- CallbackData (×1): not an answer: Internal Panda3D engine class name, not a file format.
+- CallbackGraphicsWindow (×1): not an answer: Internal Panda3D engine class name, not a file format.
+- CallbackNode (×1): not an answer: Internal Panda3D engine class name, not a file format.
+- CallbackObject (×1): not an answer: Internal Panda3D engine class name, not a file format.
+- Camera (×1): not an answer: A scene object or concept, not a file format.
+- Camera Control (×1): not an answer: A concept or topic, not a file format.
+- Camera Control The Default Camera Driver (×1): not an answer: Documentation page title, not a file format.
+- CardMaker (×1): not an answer: Panda3D engine class for generating quads, not a file format.
+- Category CAD file formats (×1): not an answer: A category heading, not a single named format.
+- Category Graphics file formats (×1): not an answer: A category heading, not a single named format.
+- Character (×1): not an answer: A generic term or engine concept, not a file format.
+- CharacterJoint (×1): not an answer: Panda3D engine class for skeletal joints, not a file format.
+- CharacterJointBundle (×1): not an answer: Panda3D engine class for animation joints, not a file format.
+- CharacterJointEffect (×1): not an answer: Panda3D engine class for joint effects, not a file format.
+- CharacterSlider (×1): not an answer: Panda3D engine class, not a file format.
+- CharacterVertexSlider (×1): not an answer: Panda3D engine class, not a file format.
+- Cheat Sheets (×1): not an answer: Documentation page text, not a file format.
+- Choosing a Texture Size (×1): not an answer: Documentation page text, not a file format.
+- Clearing Display Regions (×1): not an answer: Documentation page text, not a file format.
+- Clicking on 3D Objects (×1): not an answer: Documentation page text, not a file format.
+- Client Repositories (×1): not an answer: Documentation page text, not a file format.
+- Client-Server Connection (×1): not an answer: A networking concept, not a file format.
+- Client-Side Created Objects (×1): not an answer: Documentation page text, not a file format.
+- ClientBase (×1): not an answer: Internal Panda3D engine class, not a file format.
+- Clients (×1): not an answer: A generic word for network or software clients, not a 3D file format.
+- Clip Planes (×1): not an answer: Clip planes are a rendering concept for culling geometry, not a file format.
+- ClipPlaneAttrib (×1): not an answer: A Panda3D render-state attribute class, not a file format.
+- ClockObject (×1): not an answer: A Panda3D timing class, not a file format.
+- CollideMask (×1): not an answer: A Panda3D collision bitmask type, not a file format.
+- Collision Bitmasks (×1): not an answer: A collision-filtering technique, not a file format.
+- Collision Detection (×1): not an answer: A general computational-geometry topic, not a file format.
+- Collision Detection Collision Solids (×1): not an answer: A phrase combining collision concepts, not a file format.
+- Collision Detection with ODE (×1): not an answer: Refers to collision detection in the ODE physics engine, not a file format.
+- Collision Entries (×1): not an answer: Panda3D collision event records, not a file format.
+- Collision Handlers (×1): not an answer: Panda3D collision-response objects, not a file format.
+- Collision Solids (×1): not an answer: Collision shape primitives in Panda3D, not a file format.
+- Collision System Misuse (×1): not an answer: A phrase about misusing a collision system, not a file format.
+- Collision Traversers (×1): not an answer: Panda3D objects that walk the scene graph for collisions, not a file format.
+- Collision shapes (×1): not an answer: A general physics concept for collision geometry, not a file format.
+- CollisionBox (×1): not an answer: A collision primitive class, not a file format.
+- CollisionCapsule (×1): not an answer: A collision primitive class, not a file format.
+- CollisionEntry (×1): not an answer: A Panda3D collision-record class, not a file format.
+- CollisionFloorMesh (×1): not an answer: A Panda3D collision-mesh class, not a file format.
+- CollisionHandler (×1): not an answer: A Panda3D collision-response class, not a file format.
+- CollisionHandlerEvent (×1): not an answer: A Panda3D event-based collision handler class, not a file format.
+- CollisionHandlerFloor (×1): not an answer: A Panda3D floor-following collision handler class, not a file format.
+- CollisionHandlerFluidPusher (×1): not an answer: A Panda3D collision handler class, not a file format.
+- CollisionHandlerGravity (×1): not an answer: A Panda3D gravity-based collision handler class, not a file format.
+- CollisionHandlerHighestEvent (×1): not an answer: A Panda3D collision handler class, not a file format.
+- CollisionHandlerPhysical (×1): not an answer: It is a Panda3D collision handler class, not a 3D model file format.
+- CollisionHandlerPusher (×1): not an answer: It is a Panda3D collision handler class, not a 3D model file format.
+- CollisionHandlerQueue (×1): not an answer: It is a Panda3D collision handler class, not a 3D model file format.
+- CollisionHeightfield (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionInvSphere (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionLine (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionNode (×1): not an answer: It is a Panda3D scene graph node class, not a 3D model file format.
+- CollisionParabola (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionPlane (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionPolygon (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionRay (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionRecorder (×1): not an answer: It is a Panda3D collision utility class, not a 3D model file format.
+- CollisionSegment (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionSolid (×1): not an answer: It is a Panda3D collision base class, not a 3D model file format.
+- CollisionSphere (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- CollisionTraverser (×1): not an answer: It is a Panda3D collision traversal class, not a 3D model file format.
+- CollisionTube (×1): not an answer: It is a Panda3D collision shape class, not a 3D model file format.
+- Color Write Masks (×1): not an answer: It is a GPU rendering state concept, not a 3D model file format.
+- ColorAttrib (×1): not an answer: It is a Panda3D render attribute class, not a 3D model file format.
+- ColorBlendAttrib (×1): not an answer: It is a Panda3D render attribute class, not a 3D model file format.
+- ColorInterpolationFunctionConstant (×1): not an answer: It is a Panda3D color interpolation class, not a 3D model file format.
+- ColorInterpolationFunctionLinear (×1): not an answer: It is a Panda3D color interpolation class, not a 3D model file format.
+- ColorInterpolationFunctionSinusoid (×1): not an answer: It is a Panda3D color interpolation class, not a 3D model file format.
+- ColorInterpolationFunctionStepwave (×1): not an answer: It is a Panda3D color interpolation class, not a 3D model file format.
+- ColorInterpolationManager (×1): not an answer: It is a Panda3D color interpolation class, not a 3D model file format.
+- ColorInterpolationSegment (×1): not an answer: A Panda3D-style engine class name, not a 3D file format.
+- ColorScaleAttrib (×1): not an answer: A Panda3D render-state attribute class, not a 3D file format.
+- ColorWriteAttrib (×1): not an answer: A Panda3D render-state attribute class, not a 3D file format.
+- Common Image Filters (×1): not an answer: Documentation page text, not a file format.
+- Common Performance Issues (×1): not an answer: Documentation page text, not a file format.
+- Common Performance Issues Too Many Meshes (×1): not an answer: Documentation page text, not a file format.
+- Common State Changes (×1): not an answer: Documentation page text, not a file format.
+- Community (×1): not an answer: Not a file format.
+- Compass Effects (×1): not an answer: Documentation page text, not a file format.
+- CompassEffect (×1): not an answer: A Panda3D-style scene graph effect class, not a 3D file format.
+- Compute Shaders (×1): not an answer: A GPU programming concept, not a file format.
+- ComputeNode (×1): not an answer: A Panda3D-style scene graph node class, not a 3D file format.
+- Computer-aided design and manufacturing (×1): not an answer: A field of practice, not a file format.
+- ConditionVar (×1): not an answer: A threading synchronisation class, not a 3D file format.
+- ConditionVarDirect (×1): not an answer: A threading synchronisation class, not a 3D file format.
+- ConditionVarFull (×1): not an answer: A threading synchronisation class, not a 3D file format.
+- ConfigDeclaration (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigFlags (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigPage (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigPageManager (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigVariable (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigVariableBase (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigVariableBool (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigVariableColor (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigVariableCore (×1): not an answer: A configuration-system class, not a 3D file format.
+- ConfigVariableDouble (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- ConfigVariableFilename (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- ConfigVariableInt (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- ConfigVariableInt64 (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- ConfigVariableList (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- ConfigVariableManager (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- ConfigVariableSearchPath (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- ConfigVariableString (×1): not an answer: A Panda3D configuration class, not a 3D model file format.
+- Configuring Panda3D (×1): not an answer: A documentation title or phrase, not a 3D model file format.
+- Connection (×1): not an answer: A generic networking term, not a 3D model file format.
+- ConnectionListener (×1): not an answer: A Panda3D networking class, not a 3D model file format.
+- ConnectionManager (×1): not an answer: A Panda3D networking class, not a 3D model file format.
+- ConnectionReader (×1): not an answer: A Panda3D networking class, not a 3D model file format.
+- ConnectionWriter (×1): not an answer: A Panda3D networking class, not a 3D model file format.
+- ConstPointerToArrayDouble (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayFloat (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayInt (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLMatrix3d (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLMatrix3f (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLVecBase2d (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLVecBase2f (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLVecBase2i (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLVecBase3d (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLVecBase3f (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayLVecBase3i (×1): not an answer: A Panda3D internal template type, not a 3D model file format.
+- ConstPointerToArrayUnalignedLMatrix4d (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArrayUnalignedLMatrix4f (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArrayUnalignedLVecBase4d (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArrayUnalignedLVecBase4f (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArrayUnalignedLVecBase4i (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArrayUnsignedChar (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArrayUnsignedShortInt (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LMatrix3d (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LMatrix3f (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LVecBase2d (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LVecBase2f (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LVecBase2i (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LVecBase3d (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LVecBase3f (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_LVecBase3i (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_UnalignedLMatrix4d (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_UnalignedLMatrix4f (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_UnalignedLVecBase4d (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_UnalignedLVecBase4f (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_UnalignedLVecBase4i (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_double (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_float (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_int (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_unsigned_char (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- ConstPointerToArray_unsigned_short_int (×1): not an answer: Panda3D C++ container type name, not a 3D file format.
+- Contact (×1): not an answer: A generic word for a collision or contact concept, not a named 3D model file format.
+- Controlling a Joint Procedurally (×1): not an answer: A Panda3D manual page title about animation control, not a file format.
+- Controlling the Camera (×1): not an answer: A Panda3D manual page title about camera control, not a file format.
+- Converting Egg to Bam (×1): not an answer: A Panda3D manual page title about converting between formats; it names no format itself.
+- Converting from 3ds Max (×1): not an answer: A Panda3D manual page title about an import workflow, not a file format.
+- Converting from Autodesk Maya (×1): not an answer: A Panda3D manual page title about an import workflow, not a file format.
+- Converting from Blender (×1): not an answer: A Panda3D manual page title about an import workflow, not a file format.
+- Converting to Egg (×1): not an answer: A Panda3D manual page title about a conversion workflow, not a file format.
+- CopyOnWriteObject (×1): not an answer: A Panda3D internal class name, not a file format.
+- Coroutines (×1): not an answer: A programming control-flow concept, not a file format.
+- Creating New MouseWatchers for Display Regions (×1): not an answer: A Panda3D manual page title about input setup, not a file format.
+- Creating New Textures from Scratch (×1): not an answer: A Panda3D manual page title about texture creation, not a file format.
+- Creating Windows and Buffers (×1): not an answer: A Panda3D manual page title about rendering setup, not a file format.
+- Creating and filling a GeomVertexData (×1): not an answer: A Panda3D manual page title about an in-memory geometry API, not a file format.
+- Creating the GeomPrimitive objects (×1): not an answer: A Panda3D manual page title about an in-memory geometry API, not a file format.
+- Cube Maps (×1): not an answer: A texture technique, not a 3D model file format.
+- CubicCurveseg (×1): not an answer: A Panda3D curve-segment class, not a file format.
+- CullBinAttrib (×1): not an answer: A Panda3D render-attribute class, not a file format.
+- CullBinEnums (×1): not an answer: A Panda3D enumeration header, not a file format.
+- CullBinManager (×1): not an answer: A Panda3D render-bin manager class, not a file format.
+- CullFaceAttrib (×1): not an answer: A Panda3D render-attribute class, not a file format.
+- CullResult (×1): not an answer: A Panda3D culling class, not a file format.
+- CullTraverser (×1): not an answer: A Panda3D scene-graph traversal class, not a file format.
+- CullTraverserData (×1): not an answer: A Panda3D culling data class, not a file format.
+- CurveFitter (×1): not an answer: A Panda3D curve-fitting utility class, not a file format.
+- Custom object tags (×1): not an answer: A generic phrase for tagging objects, not a 3D file format.
+- Customizing the UI (×1): not an answer: A UI task description, not a file format.
+- CylindricalLens (×1): not an answer: A rendering or optics concept, not a 3D file format.
+- DCArrayParameter (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCAtomicField (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCClass (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCClassParameter (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCDeclaration (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCField (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCFile (×1): not an answer: A Panda3D class for distributed-class definitions, not a 3D model format.
+- DCKeyword (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCKeywordList (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCMolecularField (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCPackData (×1): not an answer: A Panda3D distributed-class packing type, not a 3D file format.
+- DCPacker (×1): not an answer: A Panda3D distributed-class packing class, not a 3D file format.
+- DCPackerInterface (×1): not an answer: A Panda3D distributed-class packing interface, not a 3D file format.
+- DCParameter (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCSimpleParameter (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCSwitch (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCSwitchParameter (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DCTypedef (×1): not an answer: A Panda3D distributed-class parser type, not a 3D file format.
+- DSP Effects (×1): not an answer: Audio signal processing, not a 3D file format.
+- DSearchPath (×1): not an answer: A Panda3D file search path class, not a 3D file format.
+- Daniel K. Schneider (×1): not an answer: A person's name, not a file format.
+- DataGraphTraverser (×1): not an answer: A Panda3D scene-graph traversal class, not a 3D file format.
+- DataNode (×1): not an answer: Panda3D scene-graph class, not a 3D model file format.
+- Datagram (×1): not an answer: Generic networking term and Panda3D class, not a file format.
+- Datagram Protocol (×1): not an answer: Network transport protocol concept, not a 3D file format.
+- DatagramBuffer (×1): not an answer: Panda3D networking class, not a file format.
+- DatagramGenerator (×1): not an answer: Panda3D networking class, not a file format.
+- DatagramGeneratorNet (×1): not an answer: Panda3D networking class, not a file format.
+- DatagramInputFile (×1): not an answer: Panda3D stream I/O class, not a file format.
+- DatagramIterator (×1): not an answer: Panda3D networking class, not a file format.
+- DatagramOutputFile (×1): not an answer: Panda3D stream I/O class, not a file format.
+- DatagramSink (×1): not an answer: Panda3D networking class, not a file format.
+- DatagramSinkNet (×1): not an answer: Panda3D networking class, not a file format.
+- Debugging (×1): not an answer: General activity, not a file format.
+- Debugging Log Messages (×1): not an answer: Documentation topic, not a file format.
+- DecalEffect (×1): not an answer: Panda3D rendering effect class, not a file format.
+- Decompressor (×1): not an answer: Generic software component, not a 3D file format.
+- Defining your own GeomVertexFormat (×1): not an answer: Documentation page title, not a file format.
+- Depth Test and Depth Write (×1): not an answer: Rendering state concept, not a file format.
+- DepthBiasAttrib (×1): not an answer: Panda3D render attribute class, not a file format.
+- DepthOffsetAttrib (×1): not an answer: Panda3D render attribute class, not a file format.
+- DepthTestAttrib (×1): not an answer: Panda3D render attribute class, not a file format.
+- DepthWriteAttrib (×1): not an answer: Panda3D render attribute class, not a file format.
+- DialNode (×1): not an answer: Not a 3D model file format.
+- DirectButton (×1): not an answer: Panda3D DirectGUI widget, not a file format.
+- DirectCheckButton (×1): not an answer: Panda3D DirectGUI widget, not a file format.
+- DirectDialog (×1): not an answer: Panda3D DirectGUI widget, not a file format.
+- DirectEntry (×1): not an answer: A Panda3D GUI text-entry widget class, not a file format.
+- DirectFrame (×1): not an answer: A Panda3D GUI container widget class, not a file format.
+- DirectGUI (×1): not an answer: The Panda3D GUI widget library, not a file format.
+- DirectGUI DirectButton (×1): not an answer: A Panda3D GUI button widget class, not a file format.
+- DirectLabel (×1): not an answer: A Panda3D GUI label widget class, not a file format.
+- DirectOptionMenu (×1): not an answer: A Panda3D GUI dropdown widget class, not a file format.
+- DirectRadioButton (×1): not an answer: A Panda3D GUI radio button widget class, not a file format.
+- DirectScrollBar (×1): not an answer: A Panda3D GUI scrollbar widget class, not a file format.
+- DirectScrolledFrame (×1): not an answer: A Panda3D GUI scrollable frame widget class, not a file format.
+- DirectScrolledList (×1): not an answer: A Panda3D GUI scrollable list widget class, not a file format.
+- DirectSlider (×1): not an answer: A Panda3D GUI slider widget class, not a file format.
+- DirectWaitBar (×1): not an answer: A Panda3D GUI progress bar widget class, not a file format.
+- DirectionalLight (×1): not an answer: A scene light type in many engines, not a file format.
+- Directory/folder (×1): not an answer: A filesystem concept, not a file format.
+- DiscEmitter (×1): not an answer: A Panda3D particle emitter class, not a file format.
+- Display Regions (×1): not an answer: A Panda3D rendering concept for screen subdivisions, not a file format.
+- DisplayInformation (×1): not an answer: A display-query class in Panda3D or similar APIs, not a file format.
+- DisplayMode (×1): not an answer: A display configuration setting, not a file format.
+- DisplayRegion (×1): not an answer: A Panda3D rendering-target class, not a file format.
+- DisplayRegionCullCallbackData (×1): not an answer: A Panda3D callback data class, not a file format.
+- DisplayRegionDrawCallbackData (×1): not an answer: A Panda3D callback data class, not a file format.
+- DisplaySearchParameters (×1): not an answer: A display-query parameter class in Panda3D, not a file format.
+- Distributed Class Definition (×1): not an answer: Panda3D's .dc format defines networked class protocols, not 3D geometry, scenes, or animation.
+- Distributed Networking (×1): not an answer: A networking concept in Panda3D, not a file format.
+- Distributed Networking Servers (×1): not an answer: A server infrastructure concept, not a file format.
+- Distributed Node (×1): not an answer: A Panda3D networking class, not a 3D file format.
+- Distributed Objects (×1): not an answer: A general distributed-computing concept, not a 3D file format.
+- Distributed Smooth Node (×1): not an answer: A Panda3D networking class, not a 3D file format.
+- Distributing Panda3D Applications (×1): not an answer: A Panda3D documentation page title, not a file format.
+- Distributing Panda3D Applications Building Binaries (×1): not an answer: A Panda3D documentation page title, not a file format.
+- DocumentSpec (×1): **to the Inbox** (judge unsure) as DocumentSpec (race): I don't recognise this as a 3D file format and can't confirm it is one.
+- Doom 3 (×1): not an answer: A video game, not a file format, though it used the MD5 model format.
+- DoubleBitMaskBitMaskNative (×1): not an answer: A Panda3D bitmask class name, not a file format.
+- DoubleBitMaskDoubleBitMaskNative (×1): not an answer: A Panda3D bitmask class name, not a file format.
+- DoubleBitMaskNative (×1): not an answer: A Panda3D bitmask class name, not a file format.
+- DoubleBitMask_BitMaskNative (×1): not an answer: A Panda3D bitmask class name, not a file format.
+- DoubleBitMask_DoubleBitMaskNative (×1): not an answer: A Panda3D bitmask class name, not a file format.
+- DownloadDb (×1): not an answer: A Panda3D download-management class, not a file format.
+- Downloading a File (×1): not an answer: A generic action description, not a file format.
+- DrawMask (×1): not an answer: A Panda3D rendering class, not a file format.
+- DrawableRegion (×1): not an answer: A Panda3D rendering class, not a file format.
+- DriveInterface (×1): not an answer: A generic storage-interface term, not a 3D file format.
+- DxBody (×1): not an answer: An Open Dynamics Engine physics body type, not a file format.
+- DxGeom (×1): not an answer: An Open Dynamics Engine collision geometry type, not a file format.
+- DxJoint (×1): not an answer: An Open Dynamics Engine joint type, not a file format.
+- DxJointGroup (×1): not an answer: An Open Dynamics Engine joint container, not a file format.
+- DxSpace (×1): not an answer: An Open Dynamics Engine collision space type, not a file format.
+- DxTriMeshData (×1): not an answer: An Open Dynamics Engine triangle-mesh data type, not a file format.
+- DxWorld (×1): not an answer: An Open Dynamics Engine simulation world type, not a file format.
+- Dynamic Cube Maps (×1): not an answer: A rendering technique, not a 3D file format.
+- Dynamic Obstacles (×1): not an answer: A navigation/gameplay concept, not a file format.
+- DynamicTextFont (×1): not an answer: A Panda3D runtime class name, not a file format.
+- DynamicTextGlyph (×1): not an answer: A Panda3D runtime class name, not a file format.
+- DynamicTextPage (×1): not an answer: A Panda3D runtime class name, not a file format.
+- EXCELLON (×1): not an answer: A 2D PCB drill-data format, not a 3D model format.
+- EaseInBlendType (×1): not an answer: An animation blend-type setting, not a file format.
+- EaseInOutBlendType (×1): not an answer: An animation blend-type setting, not a file format.
+- EaseOutBlendType (×1): not an answer: An animation blend-type setting, not a file format.
+- Edit on GitHub (×1): not an answer: Web UI link text, not a file format.
+- Egg Files (×1): **to the Inbox** as EGG (race): EGG is Panda3D's text-based format for 3D models, scenes and animation.
+- Egg Files Converting to Egg (×1): not an answer: A documentation page title about converting to EGG, not a format itself.
+- Egg Format (×1): the model's name 'EGG' is **in the Inbox only: still rejected in play**: EGG is Panda3D's text-based format for 3D models, scenes and animation.
+- Egg Syntax (×1): not an answer: A documentation topic describing EGG syntax, not a distinct format name.
+- EggAnimData (×1): not an answer: An element type within the EGG format, not a format itself.
+- EggAnimPreload (×1): not an answer: An element type within the EGG format, not a format itself.
+- EggAttributes (×1): not an answer: An attribute element within the EGG format, not a format itself.
+- EggBin (×1): not an answer: A Panda3D tool/class name, not a file format.
+- EggBinMaker (×1): not an answer: A Panda3D tool/class name, not a file format.
+- EggComment (×1): not an answer: A comment element within the EGG format, not a format itself.
+- EggCompositePrimitive (×1): not an answer: A Panda3D class name, not a file format.
+- EggCoordinateSystem (×1): not an answer: A coordinate-system element within the EGG format, not a format itself.
+- EggCurve (×1): not an answer: A curve element within the EGG format, not a format itself.
+- EggData (×1): not an answer: A Panda3D class name, not a file format.
+- EggExternalReference (×1): not an answer: A reference element within the EGG format, not a format itself.
+- EggFilenameNode (×1): not an answer: A Panda3D class name, not a file format.
+- EggGroup (×1): not an answer: Panda3D's internal C++ class for the Egg library, not a file format.
+- EggGroupNode (×1): not an answer: Panda3D's internal C++ class in the Egg library, not a file format.
+- EggGroupUniquifier (×1): not an answer: Panda3D's internal pandatool helper class, not a file format.
+- EggLine (×1): not an answer: Panda3D's internal C++ primitive class in the Egg library, not a file format.
+- EggMaterial (×1): not an answer: Panda3D's internal C++ class for materials in the Egg library, not a file format.
+- EggMaterialCollection (×1): not an answer: Panda3D's internal C++ container class in the Egg library, not a file format.
+- EggNameUniquifier (×1): not an answer: Panda3D's internal pandatool helper class, not a file format.
+- EggNamedObject (×1): not an answer: Panda3D's internal C++ base class in the Egg library, not a file format.
+- EggNode (×1): not an answer: Panda3D's internal C++ base class in the Egg library, not a file format.
+- EggNurbsCurve (×1): not an answer: Panda3D's internal C++ class for NURBS curves in the Egg library, not a file format.
+- EggNurbsSurface (×1): not an answer: Panda3D's internal C++ class for NURBS surfaces in the Egg library, not a file format.
+- EggObject (×1): not an answer: Panda3D's internal C++ base class in the Egg library, not a file format.
+- EggPatch (×1): not an answer: Panda3D's internal C++ class for patches in the Egg library, not a file format.
+- EggPoint (×1): not an answer: Panda3D's internal C++ primitive class in the Egg library, not a file format.
+- EggPolygon (×1): not an answer: Panda3D's internal C++ primitive class in the Egg library, not a file format.
+- EggPolysetMaker (×1): not an answer: Panda3D's internal pandatool helper class, not a file format.
+- EggPoolUniquifier (×1): not an answer: Panda3D's internal pandatool helper class, not a file format.
+- EggPrimitive (×1): not an answer: Panda3D's internal C++ base class in the Egg library, not a file format.
+- EggRenderMode (×1): not an answer: Panda3D's internal C++ class for render state in the Egg library, not a file format.
+- EggSAnimData (×1): not an answer: Panda3D's internal C++ class for animation data in the Egg library, not a file format.
+- EggSurface (×1): not an answer: Panda3D's internal C++ class for surfaces in the Egg library, not a file format.
+- EggSwitchCondition (×1): not an answer: Panda3D's internal C++ class for switch nodes in the Egg library, not a file format.
+- EggSwitchConditionDistance (×1): not an answer: Panda3D's internal C++ class for distance-based switching in the Egg library, not a file format.
+- EggTable (×1): not an answer: Panda3D's internal C++ class for animation tables in the Egg library, not a file format.
+- EggTexture (×1): not an answer: Panda3D's internal C++ class for textures in the Egg library, not a file format.
+- EggTextureCollection (×1): not an answer: Element type inside the Egg (Panda3D) format, not a file format itself.
+- EggTransform (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- EggTriangleFan (×1): not an answer: Primitive type inside the Egg format, not a file format itself.
+- EggTriangleStrip (×1): not an answer: Primitive type inside the Egg format, not a file format itself.
+- EggUserData (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- EggVertex (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- EggVertexAux (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- EggVertexPool (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- EggVertexUV (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- EggXfmAnimData (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- EggXfmSAnim (×1): not an answer: Element type inside the Egg format, not a file format itself.
+- Embedded Text Properties (×1): not an answer: A phrase about properties, not a named 3D file format.
+- Emission maps (×1): not an answer: A material texture concept, not a file format.
+- Enabling physics on a node (×1): not an answer: A how-to instruction, not a file format.
+- Enhanced Mouse Navigation (×1): not an answer: A UI navigation feature, not a file format.
+- Environment Mapping with Cube Maps (×1): not an answer: A rendering technique, not a file format.
+- Evade (×1): not an answer: A game AI behaviour term, not a file format.
+- Event (×1): not an answer: A generic programming concept, not a file format.
+- Event Example (×1): not an answer: Generic wording for an example, not a file format.
+- Event Handlers (×1): not an answer: A programming concept, not a file format.
+- EventHandler (×1): not an answer: A programming construct, not a file format.
+- EventParameter (×1): not an answer: A programming construct, not a file format.
+- EventQueue (×1): not an answer: A data structure, not a file format.
+- Excessive Fill (×1): not an answer: A rendering performance issue, not a file format.
+- ExecutionEnvironment (×1): not an answer: A runtime concept, not a file format.
+- Extension (×1): not an answer: A filename suffix or general concept, not a named 3D model file format.
+- External references (×1): not an answer: A general concept in scene files, not a named file format.
+- ExternalThread (×1): not an answer: A threading concept, not a 3D file format.
+- Extractor (×1): not an answer: A generic tool type, not a 3D file format.
+- FACEFX_INGAME (×1): the model's name 'FaceFX' is **in the Inbox only: still rejected in play**: Possibly related to FaceFX facial-animation data, but the exact name is unfamiliar and may be a build or export option.
+- FLIPCHART (×1): not an answer: A presentation whiteboard, not a 3D file format.
+- FSM Introduction (×1): not an answer: Page text about finite state machines, not a file format.
+- FSM with input (×1): not an answer: A finite state machine concept, not a file format.
+- FadeLODNode (×1): not an answer: A scene-graph node type, not a file format.
+- Failure to Garbage Collect (×1): not an answer: A memory-management bug, not a file format.
+- Features (×1): not an answer: A generic word, not a file format.
+- File Types (×1): not an answer: A generic category, not a named file format.
+- FileReference (×1): not an answer: A programming reference type, not a file format.
+- FileStream (×1): not an answer: An I/O class, not a 3D file format.
+- Filename (×1): not an answer: A generic term, not a file format.
+- FilterProperties (×1): not an answer: A property setting, not a file format.
+- Finite State Machines (×1): not an answer: A computing concept, not a file format.
+- Finite State Machines FSM Introduction (×1): not an answer: Page text about finite state machines, not a file format.
+- FiniteBoundingVolume (×1): not an answer: A geometry concept, not a file format.
+- FisheyeLens (×1): not an answer: A camera lens type, not a file format.
+- FisheyeMaker (×1): not an answer: Not a 3D model file format.
+- FlacAudio (×1): not an answer: FLAC is an audio format, not a 3D model format.
+- FlacAudioCursor (×1): not an answer: A FLAC audio class, not a 3D model format.
+- Flee (×1): not an answer: A steering behaviour, not a file format.
+- Flock (×1): not an answer: A flocking algorithm, not a file format.
+- Fog (×1): not an answer: Fog is a rendering effect, and Panda3D's Fog class is a scene-graph attribute, not a file format.
+- FogAttrib (×1): not an answer: FogAttrib is a Panda3D render-state attribute class, not a file format.
+- FontPool (×1): not an answer: FontPool is a Panda3D font-caching class, not a 3D model file format.
+- ForceNode (×1): not an answer: ForceNode is a Panda3D physics node type, not a file format.
+- FrameBufferProperties (×1): not an answer: FrameBufferProperties describes graphics framebuffer configuration, not a file format.
+- FrameRateMeter (×1): not an answer: FrameRateMeter is a performance-display utility, not a file format.
+- FreetypeFont (×1): not an answer: FreetypeFont is a font-loading class built on FreeType, and fonts are not 3D model formats.
+- Frequently Asked Questions (×1): not an answer: This is a documentation section title, not a file format.
+- Frustum (×1): not an answer: A frustum is a view-volume geometry concept, not a file format.
+- FrustumD (×1): not an answer: FrustumD is a frustum-related identifier, not a file format.
+- FrustumF (×1): not an answer: FrustumF is a frustum-related identifier, not a file format.
+- Function Intervals (×1): not an answer: Function Intervals are Panda3D animation-sequencing objects, not a file format.
+- GPU Timing (×1): not an answer: GPU Timing is a performance-measurement concept, not a file format.
+- GPUCommand (×1): not an answer: GPUCommand is a low-level graphics command, not a file format.
+- GPUCommandList (×1): not an answer: GPUCommandList is a graphics command buffer, not a file format.
+- GUI (×1): not an answer: GUI is a user-interface paradigm, not a file format.
+- GUI Rendering Text (×1): not an answer: This is a generic phrase about text rendering in interfaces, not a file format.
+- GamepadButton (×1): not an answer: GamepadButton is an input-handling identifier, not a file format.
+- General Preparation (×1): not an answer: This is a generic phrase with no connection to 3D file formats.
+- Generalized Image Filters (×1): not an answer: Image filtering is a pixel-processing concept, not a 3D model file format.
+- GeoMipTerrain (×1): not an answer: GeoMipTerrain is a Panda3D terrain-LOD class, not a file format.
+- Geom (×1): not an answer: Geom is a Panda3D geometry-container class, not a file format.
+- GeomCacheManager (×1): not an answer: GeomCacheManager is a Panda3D internal geometry-caching class, not a file format.
+- GeomContext (×1): not an answer: GeomContext is a Panda3D graphics-context class, not a file format.
+- GeomDrawCallbackData (×1): not an answer: GeomDrawCallbackData is a Panda3D draw-callback data class, not a file format.
+- GeomEnums (×1): not an answer: A Panda3D engine class for geometry enum constants, not a file format.
+- GeomLines (×1): not an answer: A Panda3D engine class for line primitives, not a file format.
+- GeomLinesAdjacency (×1): not an answer: A Panda3D engine class for adjacency line primitives, not a file format.
+- GeomLinestrips (×1): not an answer: A Panda3D engine class for linestrip primitives, not a file format.
+- GeomLinestripsAdjacency (×1): not an answer: A Panda3D engine class for adjacency linestrip primitives, not a file format.
+- GeomNode (×1): not an answer: A Panda3D scene graph node class, not a file format.
+- GeomParticleRenderer (×1): not an answer: A Panda3D particle rendering class, not a file format.
+- GeomPatches (×1): not an answer: A Panda3D engine class for patch primitives, not a file format.
+- GeomPoints (×1): not an answer: A Panda3D engine class for point primitives, not a file format.
+- GeomPrimitive (×1): not an answer: A Panda3D engine base class for primitives, not a file format.
+- GeomTextGlyph (×1): not an answer: A Panda3D engine class for text glyph geometry, not a file format.
+- GeomTriangles (×1): not an answer: A Panda3D engine class for triangle primitives, not a file format.
+- GeomTrianglesAdjacency (×1): not an answer: A Panda3D engine class for adjacency triangle primitives, not a file format.
+- GeomTrifans (×1): not an answer: A Panda3D engine class for triangle fan primitives, not a file format.
+- GeomTristrips (×1): not an answer: A Panda3D engine class for triangle strip primitives, not a file format.
+- GeomTristripsAdjacency (×1): not an answer: A Panda3D engine class for adjacency triangle strip primitives, not a file format.
+- GeomVertexAnimationSpec (×1): not an answer: A Panda3D engine class for vertex animation settings, not a file format.
+- GeomVertexArrayData (×1): not an answer: A Panda3D engine class for vertex array storage, not a file format.
+- GeomVertexArrayDataHandle (×1): not an answer: A Panda3D engine class for accessing vertex array data, not a file format.
+- GeomVertexArrayFormat (×1): not an answer: A Panda3D engine class describing a vertex array layout, not a file format.
+- GeomVertexColumn (×1): not an answer: A Panda3D engine class describing one vertex data column, not a file format.
+- GeomVertexData (×1): not an answer: A Panda3D engine class for vertex data storage, not a file format.
+- GeomVertexFormat (×1): not an answer: A Panda3D engine class describing vertex layout, not a file format.
+- GeomVertexReader (×1): not an answer: A Panda3D engine class for reading vertex data, not a file format.
+- GeomVertexRewriter (×1): not an answer: A Panda3D engine class for writing vertex data, not a file format.
+- GeomVertexWriter (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GeometricBoundingVolume (×1): not an answer: A Panda3D bounding-volume class, not a 3D file format.
+- Geometrical MipMapping (×1): not an answer: A texture or level-of-detail technique, not a file format.
+- Geometry (×1): not an answer: A generic word, not a named file format.
+- Getting Started (×1): not an answer: Documentation page text, not a file format.
+- GlobPattern (×1): not an answer: A filename-matching pattern, not a 3D file format.
+- Gloss maps (×1): not an answer: A shading texture type, not a file format.
+- Glossary (×1): not an answer: A list of terms, not a file format.
+- Graph Types (×1): not an answer: A generic phrase, not a 3D file format.
+- GraphicsBuffer (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsDevice (×1): not an answer: A generic graphics hardware term, not a file format.
+- GraphicsEngine (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsOutput (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsOutputBase (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsPipe (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsPipeSelection (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsStateGuardian (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsStateGuardianBase (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsThreadingModel (×1): not an answer: A Panda3D rendering class, not a 3D file format.
+- GraphicsWindow (×1): not an answer: A Panda3D windowing class, not a 3D file format.
+- GraphicsWindowInputDevice (×1): not an answer: A Panda3D input class, not a 3D file format.
+- GraphicsWindowProcCallbackData (×1): not an answer: A Panda3D windowing callback class, not a 3D file format.
+- HD DVD (×1): not an answer: An optical disc video format, not a 3D file format.
+- HTTPChannel (×1): not an answer: A Panda3D networking class, not a 3D file format.
+- HTTPClient (×1): not an answer: A Panda3D networking class, not a 3D file format.
+- HTTPCookie (×1): not an answer: A Panda3D networking class for HTTP cookies, not a 3D file format.
+- HTTPDate (×1): not an answer: An HTTP date-header helper class, not a 3D file format.
+- HTTPEntityTag (×1): not an answer: An HTTP entity-tag class, not a 3D file format.
+- HTTPEnum (×1): not an answer: An HTTP enumeration type, not a 3D file format.
+- Hardware Support (×1): not an answer: A generic phrase, not a 3D file format.
+- Hardware Support Keyboard Support (×1): not an answer: Text from a documentation page, not a 3D file format.
+- HashVal (×1): not an answer: A hash-value utility class, not a 3D file format.
+- Height/parallax maps (×1): not an answer: Texture techniques, not a 3D model file format.
+- HeightfieldTesselator (×1): not an answer: A Panda3D terrain-tessellation class, not a file format.
+- Help Center (×1): not an answer: A support-page name, not a 3D file format.
+- HermiteCurve (×1): not an answer: A curve class in Panda3D, not a file format.
+- HideInterval (×1): not an answer: A Panda3D animation-interval class, not a file format.
+- Higher-order polygons (×1): not an answer: A geometry concept, not a named file format.
+- Home (×1): not an answer: A navigation label, not a 3D file format.
+- How Panda3D Stores Vertices and Geometry (×1): not an answer: A documentation page title, not a file format name.
+- How to Control Render Order (×1): not an answer: A documentation page title, not a file format name.
+- IDecompressStream (×1): not an answer: A Panda3D stream-class name, not a file format.
+- IDecryptStream (×1): not an answer: A Panda3D stream-class name, not a file format.
+- IESDataset (×1): not an answer: IES is a photometric lighting-data format, not a 3D model format.
+- IFileStream (×1): not an answer: A Panda3D file-stream class, not a file format.
+- IMOVIEMOBILE (×1): not an answer: Looks like an iMovie video-editing token, not a 3D format.
+- IMOVIEPROJ (×1): not an answer: Looks like an iMovie project-file token, not a 3D format.
+- IQBLOCKS (×1): **to the Inbox** (judge unsure) as IQBLOCKS (heisenbug): I do not recognise this name as a 3D model format, so it needs review.
+- ISocketStream (×1): not an answer: A Panda3D socket-stream class, not a file format.
+- IStreamWrapper (×1): not an answer: A stream-wrapper class in C++ libraries, not a 3D file format.
+- ISubStream (×1): not an answer: A Panda3D stream class, not a 3D model file format.
+- ITEM.GBX (×1): not an answer: A Trackmania item filename; GBX is a general game data container, and this names a single file rather than a format.
+- IndexBufferContext (×1): not an answer: A Panda3D graphics-driver class, not a file format.
+- InkblotVideo (×1): **to the Inbox** (judge unsure) as InkblotVideo (heisenbug): I don't recognise this as a 3D model format and it may be a Panda3D class or an unrelated name.
+- InkblotVideoCursor (×1): **to the Inbox** (judge unsure) as InkblotVideoCursor (heisenbug): I don't recognise this as a 3D model format and it may be a Panda3D class or an unrelated name.
+- InputDevice (×1): not an answer: A Panda3D input class, not a file format.
+- InputDeviceManager (×1): not an answer: A Panda3D input class, not a file format.
+- InputDeviceNode (×1): not an answer: A Panda3D input class, not a file format.
+- InputDeviceSet (×1): not an answer: A Panda3D input class, not a file format.
+- Inspection Tools (×1): not an answer: Panda3D documentation page title, not a file format.
+- Inspection Tools The Scene Graph Browser (×1): not an answer: Panda3D documentation page text, not a file format.
+- Installing Panda3D in Linux (×1): not an answer: Panda3D documentation page title, not a file format.
+- Installing Panda3D in Windows (×1): not an answer: Panda3D documentation page title, not a file format.
+- InstanceList (×1): not an answer: A Panda3D internal class, not a file format.
+- InstancedNode (×1): not an answer: A Panda3D scene graph node class, not a file format.
+- Instancing (×1): not an answer: A rendering technique, not a file format.
+- InternalLightManager (×1): not an answer: A Panda3D internal class, not a file format.
+- InternalName (×1): not an answer: A Panda3D internal class, not a file format.
+- InternalNameCollection (×1): not an answer: A Panda3D internal class, not a file format.
+- IntersectionBoundingVolume (×1): not an answer: A Panda3D bounding volume class, not a file format.
+- Intervals (×1): not an answer: A Panda3D animation interval class, not a file format.
+- Intervals Lerp Intervals (×1): not an answer: Panda3D documentation text, not a file format.
+- Introducing Graphics Classes (×1): not an answer: Panda3D documentation page title, not a file format.
+- Introduction to Panda3D (×1): not an answer: Panda3D documentation page title, not a file format.
+- Introduction to Panda3D Installing Panda3D in Windows (×1): not an answer: Concatenated Panda3D documentation page titles, not a file format.
+- JPEG XL (×1): not an answer: JPEG XL is a raster image format, not a 3D format.
+- JPEG XR (×1): not an answer: JPEG XR is a raster image format, not a 3D format.
+- JPEG XS (×1): not an answer: JPEG XS is a low-latency image and video codec, not a 3D format.
+- JPEG XT (×1): not an answer: JPEG XT is an extension of the JPEG image format, not a 3D format.
+- JointVertexTransform (×1): not an answer: This reads as a runtime class or concept name, not a stored file format.
+- Joystick Support (×1): not an answer: This is a feature description, not a file format.
+- KDENLIVE (×1): not an answer: Kdenlive is a video editor, not a 3D file format.
+- Keyboard Support (×1): not an answer: This is a feature description, not a file format.
+- KeyboardButton (×1): not an answer: This is a UI or input class name, not a file format.
+- Known Shader Bugs and Limitations (×1): not an answer: This is documentation page text, not a file format.
+- LAWRENCE (×1): **to the Inbox** (judge unsure) as LAWRENCE (heisenbug): I do not recognise this as a 3D file format and cannot tell whether it is one.
+- LColor (×1): not an answer: This is a Panda3D color class, not a file format.
+- LColord (×1): not an answer: This is a Panda3D double-precision color class, not a file format.
+- LColorf (×1): not an answer: This is a Panda3D single-precision color class, not a file format.
+- LFrustum (×1): not an answer: This is a Panda3D view-frustum class, not a file format.
+- LFrustumd (×1): not an answer: This is a Panda3D double-precision view-frustum class, not a file format.
+- LFrustumf (×1): not an answer: This is a Panda3D single-precision view-frustum class, not a file format.
+- LMatrix3 (×1): not an answer: This is a Panda3D 3x3 matrix class, not a file format.
+- LMatrix3d (×1): not an answer: This is a Panda3D double-precision 3x3 matrix class, not a file format.
+- LMatrix3f (×1): not an answer: This is a Panda3D single-precision 3x3 matrix class, not a file format.
+- LMatrix4 (×1): not an answer: This is a Panda3D 4x4 matrix class, not a file format.
+- LMatrix4d (×1): not an answer: This is a Panda3D double-precision 4x4 matrix class, not a file format.
+- LMatrix4f (×1): not an answer: This is a Panda3D single-precision 4x4 matrix class, not a file format.
+- LNormal (×1): not an answer: This is a Panda3D normal-vector class, not a file format.
+- LNormald (×1): not an answer: This is a Panda3D double-precision normal-vector class, not a file format.
+- LNormalf (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LODNode (×1): not an answer: Panda3D scene-graph node class, not a 3D model file format.
+- LOrientation (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LOrientationd (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LOrientationf (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LParabola (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LParabolad (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LParabolaf (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPlane (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPlaned (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPlanef (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint2 (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint2d (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint2f (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint2i (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint3 (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint3d (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint3f (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint3i (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint4 (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint4d (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint4f (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LPoint4i (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LQuaternion (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LQuaterniond (×1): not an answer: Panda3D linear-math type, not a 3D model file format.
+- LQuaternionf (×1): not an answer: Panda3D quaternion math class, not a file format.
+- LRGBColor (×1): not an answer: Panda3D color class, not a file format.
+- LRGBColord (×1): not an answer: Panda3D double-precision color class, not a file format.
+- LRGBColorf (×1): not an answer: Panda3D float color class, not a file format.
+- LRotation (×1): not an answer: Panda3D rotation math class, not a file format.
+- LRotationd (×1): not an answer: Panda3D double-precision rotation math class, not a file format.
+- LRotationf (×1): not an answer: Panda3D float rotation math class, not a file format.
+- LTexCoord (×1): not an answer: Panda3D texture coordinate class, not a file format.
+- LTexCoord3 (×1): not an answer: Panda3D 3D texture coordinate class, not a file format.
+- LTexCoord3d (×1): not an answer: Panda3D double-precision 3D texture coordinate class, not a file format.
+- LTexCoord3f (×1): not an answer: Panda3D float 3D texture coordinate class, not a file format.
+- LTexCoordd (×1): not an answer: Panda3D double-precision texture coordinate class, not a file format.
+- LTexCoordf (×1): not an answer: Panda3D float texture coordinate class, not a file format.
+- LVecBase2 (×1): not an answer: Panda3D 2D vector class, not a file format.
+- LVecBase2d (×1): not an answer: Panda3D double-precision 2D vector class, not a file format.
+- LVecBase2f (×1): not an answer: Panda3D float 2D vector class, not a file format.
+- LVecBase2i (×1): not an answer: Panda3D integer 2D vector class, not a file format.
+- LVecBase3 (×1): not an answer: Panda3D 3D vector class, not a file format.
+- LVecBase3d (×1): not an answer: Panda3D double-precision 3D vector class, not a file format.
+- LVecBase3f (×1): not an answer: Panda3D float 3D vector class, not a file format.
+- LVecBase3i (×1): not an answer: Panda3D integer 3D vector class, not a file format.
+- LVecBase4 (×1): not an answer: Panda3D 4D vector class, not a file format.
+- LVecBase4d (×1): not an answer: Panda3D double-precision 4D vector class, not a file format.
+- LVecBase4f (×1): not an answer: Panda3D float 4D vector class, not a file format.
+- LVecBase4i (×1): not an answer: Panda3D integer 4D vector class, not a file format.
+- LVector2 (×1): not an answer: A Panda3D 2D vector math class, not a 3D model file format.
+- LVector2d (×1): not an answer: A Panda3D double-precision 2D vector math class, not a file format.
+- LVector2f (×1): not an answer: A Panda3D float 2D vector math class, not a file format.
+- LVector2i (×1): not an answer: A Panda3D integer 2D vector math class, not a file format.
+- LVector3 (×1): not an answer: A Panda3D 3D vector math class, not a file format.
+- LVector3d (×1): not an answer: A Panda3D double-precision 3D vector math class, not a file format.
+- LVector3f (×1): not an answer: A Panda3D float 3D vector math class, not a file format.
+- LVector3i (×1): not an answer: A Panda3D integer 3D vector math class, not a file format.
+- LVector4 (×1): not an answer: A Panda3D 4D vector math class, not a file format.
+- LVector4d (×1): not an answer: A Panda3D double-precision 4D vector math class, not a file format.
+- LVector4f (×1): not an answer: A Panda3D float 4D vector math class, not a file format.
+- LVector4i (×1): not an answer: A Panda3D integer 4D vector math class, not a file format.
+- LVertex (×1): not an answer: A Panda3D vertex data class, not a file format.
+- LVertexd (×1): not an answer: A double-precision vertex data type in Panda3D, not a file format.
+- LVertexf (×1): not an answer: A float vertex data type in Panda3D, not a file format.
+- LZMA/LZMA2 (×1): not an answer: A general-purpose compression algorithm, not a 3D model format.
+- Lens (×1): not an answer: A Panda3D camera lens class, not a file format.
+- LensNode (×1): not an answer: A Panda3D scene graph node for cameras, not a file format.
+- Lenses and Field of View (×1): not an answer: A documentation topic about camera optics, not a file format.
+- Lerp Intervals (×1): not an answer: A Panda3D animation interpolation concept, not a file format.
+- LerpBlendType (×1): not an answer: A Panda3D enum for interpolation blending, not a file format.
+- Level of Detail (×1): not an answer: A rendering technique concept, not a file format.
+- Level of detail (×1): not an answer: A rendering technique concept, not a file format.
+- Light (×1): not an answer: A scene object type for illumination, not a file format.
+- Light Ramps (×1): not an answer: A lighting or shading concept, not a file format.
+- Light sources (×1): not an answer: A generic lighting concept, not a named 3D file format.
+- LightAttrib (×1): not an answer: A Panda3D render-state class, not a 3D file format.
+- LightLensNode (×1): not an answer: A Panda3D scene-graph node class, not a 3D file format.
+- LightMutex (×1): not an answer: A Panda3D threading class, not a 3D file format.
+- LightMutexDirect (×1): not an answer: A Panda3D threading class, not a 3D file format.
+- LightNode (×1): not an answer: A Panda3D scene-graph node class, not a 3D file format.
+- LightRampAttrib (×1): not an answer: A Panda3D render-state class, not a 3D file format.
+- LightReMutex (×1): not an answer: A Panda3D threading class, not a 3D file format.
+- LightReMutexDirect (×1): not an answer: A Panda3D threading class, not a 3D file format.
+- Lighting (×1): not an answer: A generic rendering concept, not a 3D file format.
+- LineEmitter (×1): not an answer: A Panda3D particle-system class, not a 3D file format.
+- LineParticleRenderer (×1): not an answer: A Panda3D particle-system class, not a 3D file format.
+- LineSegs (×1): not an answer: A Panda3D class for drawing line geometry, not a 3D file format.
+- LineStream (×1): not an answer: A stream utility class, not a 3D file format.
+- LinearControlForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearCylinderVortexForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearDistanceForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearEulerIntegrator (×1): not an answer: A Panda3D physics-integrator class, not a 3D file format.
+- LinearForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearFrictionForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearIntegrator (×1): not an answer: A Panda3D physics-integrator class, not a 3D file format.
+- LinearJitterForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearNoiseForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearRandomForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearSinkForce (×1): not an answer: A Panda3D physics-force class, not a 3D file format.
+- LinearSourceForce (×1): not an answer: A Panda3D physics class, not a file format.
+- LinearUserDefinedForce (×1): not an answer: A Panda3D physics class, not a file format.
+- LinearVectorForce (×1): not an answer: A Panda3D physics class, not a file format.
+- Lines and segments (×1): not an answer: A Panda3D documentation page title, not a file format.
+- LinuxJoystickDevice (×1): not an answer: A Panda3D input device class, not a file format.
+- List of All Attributes (×1): not an answer: A Panda3D documentation page, not a file format.
+- List of All Config Variables (×1): not an answer: A Panda3D documentation page, not a file format.
+- List of Build Options (×1): not an answer: A Panda3D documentation page, not a file format.
+- List of GLSL Shader Inputs (×1): not an answer: A Panda3D documentation page, not a file format.
+- List of Possible Cg Shader Inputs (×1): not an answer: A Panda3D documentation page, not a file format.
+- Loader (×1): not an answer: A Panda3D class for loading assets, not a file format.
+- LoaderFileType (×1): not an answer: A Panda3D loader class, not a file format.
+- LoaderFileTypeRegistry (×1): not an answer: A Panda3D registry class, not a file format.
+- LoaderOptions (×1): not an answer: A Panda3D class for load settings, not a file format.
+- Loading Actors and Animations (×1): not an answer: A Panda3D tutorial page title, not a file format.
+- Loading Particle Systems (×1): not an answer: A Panda3D documentation page title, not a file format.
+- Loading Resources from Memory (×1): not an answer: A Panda3D documentation page title, not a file format.
+- Loading and Animating the Panda Model (×1): not an answer: A Panda3D tutorial page title, not a file format.
+- Loading and Playing Sounds and Music (×1): not an answer: A Panda3D tutorial page title, not a file format.
+- Loading the Grassy Scenery (×1): not an answer: A Panda3D tutorial page title, not a file format.
+- Log Messages (×1): not an answer: A Panda3D documentation page title, not a file format.
+- LogicOpAttrib (×1): not an answer: A Panda3D render attribute class, not a file format.
+- Low-Level Render to Texture (×1): not an answer: A Panda3D documentation page title, not a file format.
+- MAKERBOT (×1): **to the Inbox** (judge unsure) as MakerBot (leak): MakerBot is a 3D printer brand, though a .makerbot print-file extension exists, so it is unclear whether it counts.
+- MCFUNCTION (×1): not an answer: A Minecraft command function file, not a 3D model format.
+- MCTEMPLATE (×1): **to the Inbox** (judge unsure) as MCTEMPLATE (heisenbug): I don't recognise this as a 3D format; it may be a game-specific template file.
+- MD5CAMERA (×1): **to the Inbox** as MD5CAMERA (race): id Tech 4 (Doom 3 era) used .md5camera files to store camera animation paths alongside the MD5 model formats.
+- MELWORLD (×1): **to the Inbox** (judge unsure) as MELWORLD (heisenbug): I don't recognise this as a named 3D file format.
+- MIFRAMES (×1): **to the Inbox** (judge unsure) as MIFRAMES (heisenbug): I don't recognise this as a named 3D file format.
+- MILANGUAGE (×1): not an answer: Not a known 3D file format; it reads like a made-up or joke name.
+- MIME#Content-Type (×1): not an answer: A MIME header field, not a 3D file format.
+- MIOBJECT (×1): **to the Inbox** (judge unsure) as MIOBJECT (heisenbug): I don't recognise this as a named 3D file format.
+- MIPARTICLE (×1): **to the Inbox** (judge unsure) as MIPARTICLE (heisenbug): I don't recognise this as a named 3D file format.
+- MPEG-4 ASP (×1): not an answer: MPEG-4 Advanced Simple Profile is a video codec profile, not a 3D format.
+- Main Loop (×1): not an answer: A programming concept, not a file format.
+- MainThread (×1): not an answer: A threading concept, not a file format.
+- Manipulating Sounds (×1): not an answer: Page text or a topic title, not a file format.
+- Manipulating a Piece of a Model (×1): not an answer: Page text or a topic title, not a file format.
+- Manual (×1): not an answer: A generic word, not a file format.
+- Mat3 (×1): not an answer: A 3x3 matrix type, not a file format.
+- Mat3D (×1): not an answer: A 3D matrix type name, not a file format.
+- Mat3F (×1): not an answer: A 3x3 float matrix type, not a file format.
+- Mat4 (×1): not an answer: A 4x4 matrix type, not a file format.
+- Mat4D (×1): not an answer: A 4x4 double matrix type, not a file format.
+- Mat4F (×1): not an answer: A 4x4 float matrix type, not a file format.
+- Material (×1): not an answer: A generic concept; material definitions live in formats like MTL, but the word itself is not a format.
+- MaterialAttrib (×1): not an answer: A material attribute identifier, not a file format.
+- MaterialCollection (×1): not an answer: A generic data-structure name, not a file format.
+- MaterialPool (×1): not an answer: A generic resource-pool name, not a file format.
+- Materials (×1): not an answer: A generic plural word, not a file format.
+- Materials and Textures (×1): not an answer: A general topic for 3D content, not a named file format.
+- MathNumbers (×1): not an answer: Not a 3D file format.
+- Matrix Representation (×1): not an answer: A mathematical concept, not a file format.
+- MatrixLens (×1): not an answer: Not a 3D file format.
+- Measuring Performance with PStats (×1): not an answer: A Panda3D profiling tool, not a file format.
+- Measuring Performance with PStats Basic Profiling (×1): not an answer: A Panda3D profiling tutorial title, not a file format.
+- Media-type (×1): not an answer: A MIME/IANA concept, not a 3D file format.
+- Memory Full (×1): not an answer: A condition, not a file format.
+- MemoryUsage (×1): not an answer: Not a 3D file format.
+- MemoryUsagePointers (×1): not an answer: A Panda3D class, not a file format.
+- Mersenne (×1): not an answer: Refers to the Mersenne Twister or primes, not a 3D file format.
+- Mesh Generation (×1): not an answer: A process, not a file format.
+- MeshDrawer (×1): not an answer: A Panda3D class, not a file format.
+- MeshDrawer2D (×1): not an answer: A Panda3D class, not a file format.
+- Meshlab can import/export several formats (×1): not an answer: A sentence, not a named file format.
+- MicrophoneAudio (×1): not an answer: Not a 3D file format.
+- Miscellaneous (×1): not an answer: A category label, not a file format.
+- Model Files (×1): not an answer: Too generic; names no specific format.
+- ModelFlattenRequest (×1): not an answer: A Panda3D class, not a file format.
+- ModelLoadRequest (×1): not an answer: A Panda3D class, not a file format.
+- ModelNode (×1): not an answer: A Panda3D class, not a file format.
+- ModelPool (×1): not an answer: A Panda3D class, not a file format.
+- ModelRoot (×1): not an answer: A Panda3D class, not a file format.
+- ModelSaveRequest (×1): not an answer: A Panda3D class, not a file format.
+- ModifierButtons (×1): not an answer: Not a 3D file format.
+- Modifying existing geometry data (×1): not an answer: A phrase describing an operation on geometry, not a named file format.
+- More Panda3D Resources (×1): not an answer: Documentation page title, not a file format.
+- More Panda3D Resources Frequently Asked Questions (×1): not an answer: Documentation page title, not a file format.
+- Morph targets (×1): not an answer: An animation technique (blend shapes), not a file format.
+- Motherboard Integrated Video (×1): not an answer: Describes integrated graphics hardware, not a file format.
+- Motion Paths (×1): not an answer: A concept for animating along a path, not a file format.
+- Mouse Support (×1): not an answer: A generic input feature, not a file format.
+- MouseAndKeyboard (×1): not an answer: Panda3D input-related class name, not a file format.
+- MouseButton (×1): not an answer: Panda3D input button identifier, not a file format.
+- MouseInterfaceNode (×1): not an answer: Panda3D input node class, not a file format.
+- MouseRecorder (×1): not an answer: Panda3D input recording class, not a file format.
+- MouseSubregion (×1): not an answer: Panda3D input region class, not a file format.
+- MouseWatcher (×1): not an answer: Panda3D input-monitoring class, not a file format.
+- MouseWatcherBase (×1): not an answer: Panda3D input-monitoring base class, not a file format.
+- MouseWatcherGroup (×1): not an answer: Panda3D input-monitoring class, not a file format.
+- MouseWatcherParameter (×1): not an answer: Panda3D input-monitoring class, not a file format.
+- MouseWatcherRegion (×1): not an answer: Panda3D input-monitoring class, not a file format.
+- MovieAudio (×1): not an answer: Panda3D audio-stream class, not a 3D file format.
+- MovieAudioCursor (×1): not an answer: Panda3D audio-stream class, not a 3D file format.
+- MovieTexture (×1): not an answer: Panda3D video-texture class, not a 3D file format.
+- MovieVideo (×1): not an answer: Panda3D video class, not a 3D file format.
+- MovieVideoCursor (×1): not an answer: Panda3D video-stream class, not a 3D file format.
+- MovingPartACMatrixSwitchType (×1): not an answer: Panda3D animation-related class name, not a file format.
+- MovingPartACScalarSwitchType (×1): not an answer: Panda3D animation-related class name, not a file format.
+- MovingPartBase (×1): not an answer: Panda3D animation base class, not a file format.
+- MovingPartMatrix (×1): not an answer: Panda3D animation class, not a 3D file format.
+- MovingPartScalar (×1): not an answer: Panda3D animation class, not a 3D file format.
+- MovingPart_ACMatrixSwitchType (×1): not an answer: Panda3D animation-control type, not a 3D file format.
+- MovingPart_ACScalarSwitchType (×1): not an answer: Panda3D animation-control type, not a 3D file format.
+- Multi-Channel (×1): not an answer: Generic signal or audio term, not a 3D file format.
+- Multi-Part Actors (×1): not an answer: Rendering or animation concept, not a file format.
+- Multi-Pass Rendering (×1): not an answer: Rendering technique, not a file format.
+- Multifile (×1): not an answer: Panda3D archive container for general assets, not 3D geometry, scene, or animation data.
+- Multifiles (×1): not an answer: Panda3D archive container for general assets, not 3D geometry, scene, or animation data.
+- Multiple Texture Coordinate Sets (×1): not an answer: Mesh data concept, not a named file format.
+- MultiplexStream (×1): not an answer: Panda3D stream class, not a 3D file format.
+- MultitexReducer (×1): not an answer: Panda3D scene-graph optimizer class, not a file format.
+- Multitexture Introduction (×1): not an answer: Documentation or page title, not a file format.
+- Multithreaded Render Pipeline (×1): not an answer: Rendering architecture, not a file format.
+- Multiview Textures (×1): not an answer: Texture concept, not a file format.
+- Mutex (×1): not an answer: Concurrency primitive, not a file format.
+- MutexDirect (×1): not an answer: Panda3D threading class, not a file format.
+- NURBS curves (×1): not an answer: Mathematical curve concept, not a file format.
+- Namable (×1): not an answer: Panda3D base class, not a file format.
+- NativeWindowHandle (×1): not an answer: Windowing-system handle, not a file format.
+- NetAddress (×1): not an answer: Networking class, not a file format.
+- NetDatagram (×1): not an answer: Networking class, not a file format.
+- Networking (×1): not an answer: General topic, not a file format.
+- Networking Datagram Protocol Client-Server Connection (×1): not an answer: Networking concept, not a file format.
+- NeverFreeMemory (×1): not an answer: Memory-management concept, not a 3D file format.
+- Next (×1): not an answer: Not a 3D file format; it is a generic word.
+- NoBlendType (×1): not an answer: A rendering or blend-mode identifier, not a file format.
+- Node hierarchy (×1): not an answer: A scene-graph concept, not a named file format.
+- NodeCachedReferenceCount (×1): not an answer: A scene-graph internal identifier, not a file format.
+- NodeCullCallbackData (×1): not an answer: A scene-graph callback data type, not a file format.
+- NodePath (×1): not an answer: A Panda3D scene-graph class, not a file format.
+- NodePathCollection (×1): not an answer: A Panda3D scene-graph class, not a file format.
+- NodeReferenceCount (×1): not an answer: A scene-graph internal identifier, not a file format.
+- NodeVertexTransform (×1): not an answer: A scene-graph transform identifier, not a file format.
+- NonlinearImager (×1): not an answer: Not a 3D file format.
+- Normal maps (×1): not an answer: A texturing technique, not a file format.
+- Notes and caveats (×1): not an answer: Page text, not a file format.
+- Notify (×1): not an answer: Not a 3D file format.
+- NotifyCategory (×1): not an answer: A Panda3D logging class, not a file format.
+- NurbsCurve (×1): not an answer: A geometry primitive type, not a named file format.
+- NurbsCurveEvaluator (×1): not an answer: A geometry evaluation class, not a file format.
+- NurbsCurveInterface (×1): not an answer: A geometry interface class, not a file format.
+- NurbsCurveResult (×1): not an answer: A geometry result type, not a file format.
+- NurbsSurfaceEvaluator (×1): not an answer: A geometry evaluation class, not a file format.
+- NurbsSurfaceResult (×1): not an answer: A geometry result type, not a file format.
+- OCompressStream (×1): not an answer: A Panda3D stream class, not a file format.
+- OEncryptStream (×1): not an answer: A Panda3D stream class, not a file format.
+- OFileStream (×1): not an answer: A stream class, not a file format.
+- OSocketStream (×1): not an answer: A stream class, not a file format.
+- OSphereLens (×1): not an answer: A Panda3D camera lens class, not a file format.
+- OStreamWrapper (×1): not an answer: A C++ stream wrapper class, not a 3D file format.
+- OSubStream (×1): not an answer: A stream-handling class from the OLE/compound-file area, not a 3D file format.
+- Object Management (×1): not an answer: A generic software-design term, not a file format.
+- Object Management Subclassing (×1): not an answer: A generic programming concept, not a file format.
+- Object animations (×1): not an answer: A general animation concept, not a named file format.
+- Obstacle Avoidance (×1): not an answer: A pathfinding and AI technique, not a file format.
+- OccluderEffect (×1): not an answer: A rendering-engine class name, not a file format.
+- OccluderNode (×1): not an answer: A scene-graph node class, not a file format.
+- Occlusion Culling (×1): not an answer: A rendering optimisation technique, not a file format.
+- Occlusion Culling Polygon Occluder Culling (×1): not an answer: A rendering technique description, not a file format.
+- OdeAMotorJoint (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeBallJoint (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeBody (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeBoxGeom (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeCappedCylinderGeom (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeCollisionEntry (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeContact (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeContactGeom (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeContactJoint (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeCylinderGeom (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeFixedJoint (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeGeom (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeHashSpace (×1): not an answer: A collision-space class from the Open Dynamics Engine, not a file format.
+- OdeHinge2Joint (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeHingeJoint (×1): not an answer: A class from the Open Dynamics Engine physics API, not a file format.
+- OdeJoint (×1): not an answer: Class name from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeJointCollection (×1): not an answer: Class name from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeJointFeedback (×1): not an answer: Struct name from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeJointGroup (×1): not an answer: Class name from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeLMotorJoint (×1): not an answer: Joint type from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeMass (×1): not an answer: Struct from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeNullJoint (×1): not an answer: Class name from the Open Dynamics Engine physics API, not a 3D file format.
+- OdePlane2dJoint (×1): not an answer: Joint type from the Open Dynamics Engine physics API, not a 3D file format.
+- OdePlaneGeom (×1): not an answer: Geometry class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeQuadTreeSpace (×1): not an answer: Collision space class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeRayGeom (×1): not an answer: Geometry class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeSimpleSpace (×1): not an answer: Collision space class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeSliderJoint (×1): not an answer: Joint type from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeSpace (×1): not an answer: Collision space class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeSphereGeom (×1): not an answer: Geometry class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeSurfaceParameters (×1): not an answer: Struct from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeTriMeshData (×1): not an answer: Class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeTriMeshGeom (×1): not an answer: Geometry class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeUniversalJoint (×1): not an answer: Joint type from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeUtil (×1): not an answer: Utility class from the Open Dynamics Engine physics API, not a 3D file format.
+- OdeWorld (×1): not an answer: Dynamics world class from the Open Dynamics Engine physics API, not a 3D file format.
+- OmniBoundingVolume (×1): not an answer: A bounding-volume class name from a software API, not a named 3D file format.
+- Online 3D Model Converter (×1): not an answer: A web tool for converting models, not a file format.
+- OpenSSLWrapper (×1): not an answer: A software wrapper class, not a 3D file format.
+- Operation:Flashpoint (×1): not an answer: A video game title, not a 3D file format.
+- OpusAudio (×1): not an answer: Opus is an audio codec, not a 3D model format.
+- OpusAudioCursor (×1): not an answer: An audio-related identifier, not a 3D model format.
+- Orthographic Lenses (×1): not an answer: A camera projection concept, not a file format.
+- OrthographicLens (×1): not an answer: A Panda3D camera lens class, not a file format.
+- Other (×1): not an answer: A generic placeholder, not a named format.
+- Other Formats (×1): not an answer: A generic placeholder, not a named format.
+- Other Vertex and Model Manipulation (×1): not an answer: A description of operations, not a file format.
+- Other extensions (×1): not an answer: A generic placeholder, not a named format.
+- Owner View (×1): not an answer: A UI or access concept, not a file format.
+- PCONTACT (×1): not an answer: Not a recognised 3D model file format.
+- PGButton (×1): not an answer: A Panda3D GUI class, not a file format.
+- PGEntry (×1): not an answer: A Panda3D GUI class, not a file format.
+- PGFrameStyle (×1): not an answer: A Panda3D GUI class, not a file format.
+- PGItem (×1): not an answer: A Panda3D GUI class, not a file format.
+- PGMouseWatcherBackground (×1): not an answer: A Panda3D input class, not a file format.
+- PGMouseWatcherParameter (×1): not an answer: A Panda3D input class, not a file format.
+- PGScrollFrame (×1): not an answer: A Panda3D GUI class, not a file format.
+- PGSliderBar (×1): not an answer: A Panda3D GUI class, not a file format.
+- PGTop (×1): not an answer: A Panda3D GUI node, not a file format.
+- PGVirtualFrame (×1): not an answer: A Panda3D GUI class, not a file format.
+- PGWaitBar (×1): not an answer: A Panda3D GUI class, not a file format.
+- PNMBrush (×1): not an answer: A Panda3D image-related class, not a 3D file format.
+- PNMFileType (×1): not an answer: A Panda3D image-type class; PNM is a 2D image format, not 3D.
+- PNMFileTypeRegistry (×1): not an answer: A Panda3D image registry class, not a 3D file format.
+- PNMImage (×1): not an answer: A Panda3D 2D image class; PNM is an image format, not 3D.
+- PNMImageHeader (×1): not an answer: Panda3D C++ class for image headers, not a 3D model file format.
+- PNMPainter (×1): not an answer: Panda3D image-processing class, not a 3D model file format.
+- PNMTextGlyph (×1): not an answer: Panda3D text-rendering class, not a 3D model file format.
+- PNMTextMaker (×1): not an answer: Panda3D text-generation class, not a 3D model file format.
+- PRIMITIVES (×1): **to the Inbox** (judge unsure) as PRIMITIVES (heisenbug): Unrecognised name, likely a label or identifier rather than a 3D file format.
+- PRIMITIVES_PROCESSED (×1): **to the Inbox** (judge unsure) as PRIMITIVES_PROCESSED (heisenbug): Unrecognised name, likely a label or identifier rather than a 3D file format.
+- PROFILE.GBX (×1): not an answer: GBX is Nadeo's game-data format for Trackmania, not a 3D model format; this is a profile file.
+- PROTONDOC (×1): not an answer: Not a 3D model file format; it reads as a documentation or page-text label.
+- PSSMCameraRig (×1): not an answer: Panda3D shadow-mapping camera class, not a 3D model file format.
+- PSphereLens (×1): not an answer: Panda3D camera lens class, not a 3D model file format.
+- PStatClient (×1): not an answer: Panda3D performance-monitoring class, not a 3D model file format.
+- PStatCollector (×1): not an answer: Panda3D performance-monitoring class, not a 3D model file format.
+- PStatCollectorForward (×1): not an answer: Panda3D performance-monitoring class, not a 3D model file format.
+- PStatCollectorForwardBase (×1): not an answer: Panda3D performance-monitoring class, not a 3D model file format.
+- PStatThread (×1): not an answer: Panda3D performance-monitoring class, not a 3D model file format.
+- PStats Internals (×1): not an answer: Panda3D performance-monitoring topic, not a 3D model file format.
+- PTADouble (×1): not an answer: Panda3D typed-array class, not a 3D model file format.
+- PTAFloat (×1): not an answer: Panda3D typed-array class, not a 3D model file format.
+- PTAInt (×1): not an answer: Panda3D typed-array class, not a 3D model file format.
+- PTALMatrix3 (×1): not an answer: Panda3D typed-array matrix class, not a 3D model file format.
+- PTALMatrix3d (×1): not an answer: Panda3D typed-array matrix class, not a 3D model file format.
+- PTALMatrix3f (×1): not an answer: Panda3D typed-array matrix class, not a 3D model file format.
+- PTALMatrix4 (×1): not an answer: Panda3D typed-array matrix class, not a 3D model file format.
+- PTALMatrix4d (×1): not an answer: Panda3D typed-array matrix class, not a 3D model file format.
+- PTALMatrix4f (×1): not an answer: Panda3D typed-array matrix class, not a 3D model file format.
+- PTALVecBase2 (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase2d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase2f (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase2i (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase3 (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase3d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase3f (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase3i (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase4 (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase4d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase4f (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTALVecBase4i (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAMat3 (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAMat3d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAMat4 (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAMat4d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAStdfloat (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAUchar (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAUshort (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAVecBase2d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAVecBase2f (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAVecBase3d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAVecBase3f (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAVecBase4d (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTAVecBase4f (×1): not an answer: Panda3D C++ pointer-to-array container type, not a 3D model file format.
+- PTA_LMatrix3 (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LMatrix3d (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LMatrix3f (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LMatrix4 (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LMatrix4d (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LMatrix4f (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase2 (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase2d (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase2f (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase2i (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase3 (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase3d (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase3f (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase3i (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase4 (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase4d (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase4f (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_LVecBase4i (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_double (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_float (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_int (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_stdfloat (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_uchar (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- PTA_ushort (×1): not an answer: Panda3D in-memory pointer-to-array type, not a file format.
+- Packaging Binaries (×1): not an answer: A general software-distribution activity, not a named 3D model file format.
+- Panda Filename Syntax (×1): not an answer: Panda3D's virtual filename documentation concept, not a 3D file format.
+- Panda3D (×1): not an answer: A game engine, not a 3D file format.
+- Panda3D Physics Engine (×1): not an answer: A physics module of the Panda3D engine, not a file format.
+- Panda3D Rendering Process (×1): not an answer: A rendering pipeline concept in Panda3D, not a file format.
+- Panda3D Rendering Process Multithreaded Render Pipeline (×1): not an answer: A Panda3D rendering architecture concept, not a file format.
+- PandaNode (×1): not an answer: A Panda3D scene graph node class, not a file format.
+- PandaSystem (×1): not an answer: A Panda3D engine class for system information, not a file format.
+- ParamBytes (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamMatrix3 (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamMatrix3d (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamMatrix3f (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamMatrix4 (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamMatrix4d (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamMatrix4f (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamNodePath (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamTextureImage (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamTextureSampler (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamTypedRefCount (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamValueBase (×1): not an answer: A Panda3D shader parameter base class, not a file format.
+- ParamValueLMatrix3d (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamValueLMatrix3f (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamValueLMatrix4d (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamValueLMatrix4f (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamValueLVecBase2d (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamValueLVecBase2f (×1): not an answer: A Panda3D shader parameter class, not a file format.
+- ParamValueLVecBase2i (×1): not an answer: A Panda3D C++ parameter-value class name, not a 3D model file format.
+- ParamValueLVecBase3d (×1): not an answer: A Panda3D C++ parameter-value class name, not a 3D model file format.
+- ParamValueLVecBase3f (×1): not an answer: A Panda3D C++ parameter-value class name, not a 3D model file format.
+- ParamValueLVecBase3i (×1): not an answer: A Panda3D C++ parameter-value class name, not a 3D model file format.
+- ParamValueLVecBase4d (×1): not an answer: A Panda3D C++ parameter-value class name, not a 3D model file format.
+- ParamValueLVecBase4f (×1): not an answer: A Panda3D C++ parameter-value class name, not a 3D model file format.
+- ParamValueLVecBase4i (×1): not an answer: A Panda3D C++ parameter-value class name, not a 3D model file format.
+- ParamValueVectorUchar (×1): not an answer: A Panda3D C++ parameter-value class name for a byte vector, not a 3D model file format.
+- ParamValue_LMatrix3d (×1): not an answer: A Panda3D C++ template-style parameter name for a matrix, not a 3D model file format.
+- ParamValue_LMatrix3f (×1): not an answer: A Panda3D C++ template-style parameter name for a matrix, not a 3D model file format.
+- ParamValue_LMatrix4d (×1): not an answer: A Panda3D C++ template-style parameter name for a matrix, not a 3D model file format.
+- ParamValue_LMatrix4f (×1): not an answer: A Panda3D C++ template-style parameter name for a matrix, not a 3D model file format.
+- ParamValue_LVecBase2d (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase2f (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase2i (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase3d (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase3f (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase3i (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase4d (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase4f (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_LVecBase4i (×1): not an answer: A Panda3D C++ template-style parameter name for a vector, not a 3D model file format.
+- ParamValue_vector_uchar (×1): not an answer: A Panda3D C++ template-style parameter name for a byte vector, not a 3D model file format.
+- ParamVecBase2 (×1): not an answer: A Panda3D C++ parameter vector class name, not a 3D model file format.
+- ParamVecBase2d (×1): not an answer: A Panda3D C++ parameter vector class name, not a 3D model file format.
+- ParamVecBase2f (×1): not an answer: A Panda3D C++ parameter vector class name, not a 3D model file format.
+- ParamVecBase2i (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase3 (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase3d (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase3f (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase3i (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase4 (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase4d (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase4f (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParamVecBase4i (×1): not an answer: Panda3D C++ vector template class name, not a file format.
+- ParametricCurve (×1): not an answer: A mathematical curve concept, not a file format for storing 3D data.
+- ParametricCurveCollection (×1): not an answer: A Panda3D-style collection class for curves, not a file format.
+- ParasiteBuffer (×1): not an answer: Panda3D rendering-buffer class, not a file format.
+- Parsing and Generating Egg Files (×1): not an answer: A documentation page title about the Egg format, not a format name.
+- PartBundle (×1): not an answer: Panda3D animation skeleton class, not a file format.
+- PartBundleHandle (×1): not an answer: Panda3D animation class handle, not a file format.
+- PartBundleNode (×1): not an answer: Panda3D scene-graph node class, not a file format.
+- PartGroup (×1): not an answer: Panda3D scene-graph grouping class, not a file format.
+- PartSubset (×1): not an answer: Panda3D animation subset class, not a file format.
+- Particle Effect Basic Parameters (×1): not an answer: A documentation section title about particle effects, not a file format.
+- Particle Effects (×1): not an answer: A general topic about particle systems, not a file format.
+- Particle Effects Using the Particle Panel (×1): not an answer: A documentation page title, not a file format.
+- Particle Emitters (×1): not an answer: A particle-system component, not a file format.
+- Particle Factories (×1): not an answer: A particle-system component, not a file format.
+- Particle Intervals (×1): not an answer: A particle-system or animation-interval concept, not a file format.
+- Particle Renderers (×1): not an answer: A particle-system component, not a file format.
+- ParticleSystem (×1): not an answer: A Panda3D particle effect class, not a file format.
+- ParticleSystemManager (×1): not an answer: A Panda3D runtime manager class, not a file format.
+- Patcher (×1): not an answer: A generic word for a tool that applies patches, not a 3D format.
+- Patchfile (×1): not an answer: Refers to a generic patch file, not a 3D geometry or scene format.
+- Patching (×1): not an answer: A process term, not a file format.
+- Path Follow (×1): not an answer: A movement or AI behaviour term, not a file format.
+- Pathfinding (×1): not an answer: An algorithmic concept, not a file format.
+- Pathfinding Mesh Generation (×1): not an answer: A process from Panda3D docs, not a file format.
+- Pathfinding using PandAI (×1): not an answer: A Panda3D documentation topic, not a file format.
+- Pathfinding using PandAI Getting Started (×1): not an answer: A tutorial page title, not a file format.
+- Performance Optimization (×1): not an answer: A general topic, not a file format.
+- Performance Optimization Basic Performance Diagnostics (×1): not an answer: Page text from documentation, not a file format.
+- PerlinNoise (×1): not an answer: A noise generation algorithm, not a file format.
+- PerlinNoise2 (×1): not an answer: A Panda3D noise class, not a file format.
+- PerlinNoise3 (×1): not an answer: A Panda3D noise class, not a file format.
+- PerspectiveLens (×1): not an answer: A Panda3D camera lens class, not a file format.
+- PfmFile (×1): **to the Inbox** as PFM (race): Panda3D's Portable Float Map format stores 3D point or heightfield data, though it is more terrain data than a model format.
+- PfmVizzer (×1): not an answer: A Panda3D viewer tool for PFM files, not a format itself.
+- Pfstream (×1): not an answer: A Panda3D stream helper, not a 3D file format.
+- Physical (×1): not an answer: A generic adjective, not a file format.
+- PhysicalNode (×1): not an answer: A Panda3D scene graph node class, not a file format.
+- Physics (×1): not an answer: A general subject, not a file format.
+- Physics Panda3D Physics Engine Enabling physics on a node (×1): not an answer: Documentation page text, not a file format.
+- PhysicsCollisionHandler (×1): not an answer: A Panda3D collision class, not a file format.
+- PhysicsManager (×1): not an answer: A Panda3D physics class, not a file format.
+- PhysicsObject (×1): not an answer: A programming class or concept name, not a 3D model file format.
+- PhysicsObjectCollection (×1): not an answer: A programming class or collection name, not a 3D model file format.
+- PiecewiseCurve (×1): not an answer: A mathematical curve concept, not a 3D model file format.
+- Pifstream (×1): not an answer: A stream class name, not a 3D model file format.
+- PipeOcclusionCullTraverser (×1): not an answer: A rendering traverser class name, not a 3D model file format.
+- Pipeline Tips (×1): not an answer: Page text or advice, not a 3D model file format.
+- Pixel (×1): not an answer: A 2D picture element, not a 3D model file format.
+- Plane (×1): not an answer: A geometric primitive, not a 3D model file format.
+- PlaneD (×1): not an answer: A programming class name for a plane type, not a 3D model file format.
+- PlaneF (×1): not an answer: A programming class name for a plane type, not a 3D model file format.
+- PlaneNode (×1): not an answer: A scene graph node class name, not a 3D model file format.
+- Playing MPG and AVI files (×1): not an answer: Describes video playback of MPG and AVI, which are video formats, not 3D model formats.
+- Pofstream (×1): not an answer: A stream class name, not a 3D model file format.
+- Point2 (×1): not an answer: A 2D coordinate type, not a 3D model file format.
+- Point2D (×1): not an answer: A 2D coordinate type, not a 3D model file format.
+- Point2F (×1): not an answer: A 2D coordinate type, not a 3D model file format.
+- Point3 (×1): not an answer: A 3D coordinate type, not a file format.
+- Point3D (×1): not an answer: A 3D coordinate type, not a file format.
+- Point3F (×1): not an answer: A 3D coordinate type, not a file format.
+- Point4 (×1): not an answer: A 4D coordinate type, not a file format.
+- Point4D (×1): not an answer: A 4D coordinate type, not a file format.
+- Point4F (×1): not an answer: A 4D coordinate type, not a file format.
+- PointEmitter (×1): not an answer: A particle emitter class name, not a 3D model file format.
+- PointLight (×1): not an answer: A lighting class or object name, not a 3D model file format.
+- PointParticleFactory (×1): not an answer: A particle factory class name, not a 3D model file format.
+- PointParticleRenderer (×1): not an answer: A particle-rendering class name from Panda3D's physics module, not a 3D file format.
+- PointerData (×1): not an answer: A generic data-structure or pointer-data term, not a 3D model file format.
+- PointerEventList (×1): not an answer: An input-event container class name, not a 3D model file format.
+- PointerToArrayBaseDouble (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseFloat (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseInt (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLMatrix3d (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLMatrix3f (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLVecBase2d (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLVecBase2f (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLVecBase2i (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLVecBase3d (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLVecBase3f (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseLVecBase3i (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseUnalignedLMatrix4d (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseUnalignedLMatrix4f (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseUnalignedLVecBase4d (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseUnalignedLVecBase4f (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseUnalignedLVecBase4i (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseUnsignedChar (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBaseUnsignedShortInt (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBase_LMatrix3d (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBase_LMatrix3f (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBase_LVecBase2d (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBase_LVecBase2f (×1): not an answer: A Panda3D C++ template-class name for array pointers, not a 3D file format.
+- PointerToArrayBase_LVecBase2i (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_LVecBase3d (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_LVecBase3f (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_LVecBase3i (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_UnalignedLMatrix4d (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_UnalignedLMatrix4f (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_UnalignedLVecBase4d (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_UnalignedLVecBase4f (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_UnalignedLVecBase4i (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_double (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_float (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_int (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_unsigned_char (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayBase_unsigned_short_int (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayDouble (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayFloat (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayInt (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLMatrix3d (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLMatrix3f (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLVecBase2d (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLVecBase2f (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLVecBase2i (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLVecBase3d (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLVecBase3f (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayLVecBase3i (×1): not an answer: A Panda3D C++ template instantiation, not a 3D model file format.
+- PointerToArrayUnalignedLMatrix4d (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArrayUnalignedLMatrix4f (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArrayUnalignedLVecBase4d (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArrayUnalignedLVecBase4f (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArrayUnalignedLVecBase4i (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArrayUnsignedChar (×1): not an answer: A C++ pointer-to-array type name, not a 3D file format.
+- PointerToArrayUnsignedShortInt (×1): not an answer: A C++ pointer-to-array type name, not a 3D file format.
+- PointerToArray_LMatrix3d (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_LMatrix3f (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_LVecBase2d (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_LVecBase2f (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_LVecBase2i (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_LVecBase3d (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_LVecBase3f (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_LVecBase3i (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_UnalignedLMatrix4d (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_UnalignedLMatrix4f (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_UnalignedLVecBase4d (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_UnalignedLVecBase4f (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_UnalignedLVecBase4i (×1): not an answer: A Panda3D C++ template type name, not a 3D file format.
+- PointerToArray_double (×1): not an answer: A C++ pointer-to-array type name, not a 3D file format.
+- PointerToArray_float (×1): not an answer: A C++ pointer-to-array type name, not a 3D file format.
+- PointerToArray_int (×1): not an answer: A C++ pointer-to-array type name, not a 3D file format.
+- PointerToArray_unsigned_char (×1): not an answer: A C++ pointer-to-array type name, not a 3D file format.
+- PointerToArray_unsigned_short_int (×1): not an answer: A C++ pointer-to-array type name, not a 3D file format.
+- PointerToBaseConnection (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorDouble (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorFloat (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorInt (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLMatrix3d (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLMatrix3f (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLVecBase2d (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLVecBase2f (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLVecBase2i (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLVecBase3d (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLVecBase3f (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorLVecBase3i (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorUnalignedLMatrix4d (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorUnalignedLMatrix4f (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorUnalignedLVecBase4d (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorUnalignedLVecBase4f (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorUnalignedLVecBase4i (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorUnsignedChar (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseReferenceCountedVectorUnsignedShortInt (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBaseVirtualFileMount (×1): not an answer: A C++ class-style name, not a 3D file format.
+- PointerToBase_Connection (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBase_ReferenceCountedVector_LMatrix3d (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBase_ReferenceCountedVector_LMatrix3f (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBase_ReferenceCountedVector_LVecBase2d (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBase_ReferenceCountedVector_LVecBase2f (×1): not an answer: A C++ template-style type name, not a 3D file format.
+- PointerToBase_ReferenceCountedVector_LVecBase2i (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_LVecBase3d (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_LVecBase3f (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_LVecBase3i (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_UnalignedLMatrix4d (×1): not an answer: A C++ template type name for a reference-counted matrix vector, not a file format.
+- PointerToBase_ReferenceCountedVector_UnalignedLMatrix4f (×1): not an answer: A C++ template type name for a reference-counted matrix vector, not a file format.
+- PointerToBase_ReferenceCountedVector_UnalignedLVecBase4d (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_UnalignedLVecBase4f (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_UnalignedLVecBase4i (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_double (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_float (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_int (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_unsigned_char (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_ReferenceCountedVector_unsigned_short_int (×1): not an answer: A C++ template type name for a reference-counted vector, not a file format.
+- PointerToBase_VirtualFileMount (×1): not an answer: A C++ pointer type name for a virtual file mount, not a 3D file format.
+- PointerToConnection (×1): not an answer: A C++ pointer type name for a network connection, not a 3D file format.
+- PointerToVirtualFileMount (×1): not an answer: A C++ pointer type name for a virtual file mount, not a 3D file format.
+- PointerToVoid (×1): not an answer: A generic C-style pointer type name, not a file format.
+- PointerTo_Connection (×1): not an answer: A C++ pointer type name for a network connection, not a 3D file format.
+- PointerTo_VirtualFileMount (×1): not an answer: A C++ pointer type name for a virtual file mount, not a 3D file format.
+- PointerType (×1): not an answer: A generic programming concept name, not a file format.
+- Polygon Occluder Culling (×1): not an answer: A rendering optimization technique, not a file format.
+- PolylightEffect (×1): not an answer: An effect or rendering feature name, not a 3D file format.
+- PolylightNode (×1): not an answer: A scene-graph node name, not a 3D file format.
+- Portal Culling (×1): not an answer: A rendering optimization technique, not a file format.
+- PortalMask (×1): not an answer: A Panda3D scene-graph class, not a 3D file format.
+- PortalNode (×1): not an answer: A Panda3D scene-graph class, not a 3D file format.
+- Pre-defined vertex formats (×1): not an answer: A Panda3D documentation topic about vertex layouts, not a file format.
+- PreparedGraphicsObjects (×1): not an answer: A Panda3D rendering class, not a file format.
+- Previewing Models in pview (×1): not an answer: A Panda3D documentation page title, not a file format.
+- Previous (×1): not an answer: Navigation page text, not a file format.
+- Princeton Shape Retrieval and Analysis Group (×1): not an answer: A research group that maintains a shape benchmark, not a file format.
+- Privacy and Cookie Settings (×1): not an answer: Website UI text, not a file format.
+- Procedurally Generating 3D Models (×1): not an answer: A technique or documentation title, not a file format.
+- Programming with Panda3D (×1): not an answer: A Panda3D documentation title, not a file format.
+- Programming with Panda3D The Scene Graph Model Files (×1): not an answer: A Panda3D documentation page title, not a single file format.
+- Projected Textures (×1): not an answer: A rendering technique, not a file format.
+- Projectile Intervals (×1): not an answer: A Panda3D animation interval class, not a file format.
+- ProjectionScreen (×1): not an answer: A Panda3D projection class, not a file format.
+- Pursue (×1): not an answer: A steering behaviour in AI, not a file format.
+- Pusher Example (×1): not an answer: A Panda3D sample program, not a file format.
+- Putting your new geometry in the scene graph (×1): not an answer: A documentation heading, not a file format.
+- Python (×1): not an answer: A programming language, not a 3D file format.
+- Python Calculation (×1): not an answer: Not a file format.
+- PythonCallbackObject (×1): not an answer: A Panda3D Python-binding class, not a file format.
+- PythonTask (×1): not an answer: A Panda3D task class, not a file format.
+- PythonThread (×1): not an answer: A Panda3D threading class, not a file format.
+- QuadBitMaskNative (×1): not an answer: An internal code-level name, not a 3D file format.
+- Quake 4 (×1): not an answer: A video game; its models use MD5 formats, but the game itself is not a format.
+- Quat (×1): not an answer: A quaternion math type, not a file format.
+- QuatD (×1): not an answer: A quaternion data type name, not a 3D file format.
+- QuatF (×1): not an answer: A quaternion data type name, not a 3D file format.
+- QueuedConnectionListener (×1): not an answer: A networking class name, not a file format.
+- QueuedConnectionManager (×1): not an answer: A networking class name, not a file format.
+- QueuedConnectionReader (×1): not an answer: A networking class name, not a file format.
+- QueuedReturnConnectionListenerData (×1): not an answer: A code identifier for a networking type, not a file format.
+- QueuedReturnDatagram (×1): not an answer: A networking code identifier, not a file format.
+- QueuedReturnNetDatagram (×1): not an answer: A networking code identifier, not a file format.
+- QueuedReturnPointerToConnection (×1): not an answer: A networking code identifier, not a file format.
+- QueuedReturn_ConnectionListenerData (×1): not an answer: A networking code identifier, not a file format.
+- QueuedReturn_Datagram (×1): not an answer: A networking code identifier, not a file format.
+- QueuedReturn_NetDatagram (×1): not an answer: A networking code identifier, not a file format.
+- QueuedReturn_PointerTo_Connection (×1): not an answer: A networking code identifier, not a file format.
+- REAPEAKS (×1): not an answer: Not a 3D file format; appears to be a misspelling or gibberish.
+- RESOURCES (×1): not an answer: A generic word, not a 3D file format.
+- RPLight (×1): not an answer: A rendering light class name, not a file format.
+- RPPointLight (×1): not an answer: A rendering light class name, not a file format.
+- RPSpotLight (×1): not an answer: A rendering light class name, not a file format.
+- Ramfile (×1): not an answer: Not a recognised 3D file format.
+- Random Extension (×1): not an answer: Not a 3D file format; a generic phrase.
+- Randomizer (×1): not an answer: Not a 3D file format; a generic term.
+- Rapidly-Moving Objects (×1): not an answer: A descriptive phrase, not a file format.
+- Raster Graphic (×1): not an answer: Describes 2D bitmap images, not 3D geometry or scene data.
+- ReMutex (×1): not an answer: A synchronization primitive name, not a file format.
+- ReMutexDirect (×1): not an answer: A synchronization primitive name, not a file format.
+- ReStructuredText (×1): not an answer: A plain-text markup language for documentation, not a 3D file format.
+- Read the Docs (×1): not an answer: A documentation hosting service, not a 3D file format.
+- Reading existing geometry data (×1): not an answer: A descriptive phrase, not a named file format.
+- RecentConnectionReader (×1): not an answer: Looks like a code class name, not a named 3D file format.
+- RecorderBase (×1): not an answer: Looks like a code class name, not a 3D file format.
+- RecorderController (×1): not an answer: Looks like a code class name, not a 3D file format.
+- RectangleEmitter (×1): not an answer: A particle emitter class name, not a 3D file format.
+- RectangleLight (×1): not an answer: A lighting class or object type, not a 3D file format.
+- Red Hat (×1): not an answer: A Linux company and brand, not a 3D file format.
+- Reference Counting (×1): not an answer: A memory management technique, not a 3D file format.
+- ReferenceCount (×1): not an answer: A memory management concept, not a 3D file format.
+- Related Object Manager (×1): not an answer: A Django ORM concept, not a 3D file format.
+- Removing Custom Class Instances (×1): not an answer: A descriptive phrase, not a named file format.
+- Render Attributes (×1): not an answer: A rendering-state concept, not a 3D file format.
+- Render Attributes List of All Attributes (×1): not an answer: Documentation page text, not a 3D file format.
+- Render Effects (×1): not an answer: A rendering concept, not a 3D file format.
+- Render Effects Billboard Effects (×1): not an answer: Documentation page text, not a 3D file format.
+- Render-to-Texture and Image Postprocessing (×1): not an answer: A rendering technique description, not a 3D file format.
+- RenderAttrib (×1): not an answer: A Panda3D rendering-state class, not a 3D file format.
+- RenderAttribRegistry (×1): not an answer: A Panda3D internal registry class, not a 3D file format.
+- RenderEffect (×1): not an answer: A rendering effect class, not a 3D file format.
+- RenderEffects (×1): not an answer: A rendering effects concept, not a 3D file format.
+- RenderModeAttrib (×1): not an answer: A Panda3D render-state attribute class, not a 3D file format.
+- RenderState (×1): not an answer: A Panda3D render-state class, not a 3D file format.
+- Rendering Images (×1): not an answer: A descriptive phrase, not a named file format.
+- Rendering Text (×1): not an answer: Describes an activity, not a 3D file format.
+- RescaleNormalAttrib (×1): not an answer: Panda3D render-state class, not a file format.
+- RigidBodyCombiner (×1): not an answer: Panda3D scene-graph node type, not a file format.
+- RingEmitter (×1): not an answer: Panda3D particle emitter class, not a file format.
+- RopeNode (×1): not an answer: Panda3D rope-rendering node class, not a file format.
+- Roughness/metal maps (×1): not an answer: Texture maps used in PBR materials, not a file format.
+- Running Panda3D under the C++ Debugger (×1): not an answer: Documentation page title, not a file format.
+- Running your Program (×1): not an answer: Generic instruction phrase, not a file format.
+- SC4MODEL (×1): **to the Inbox** (judge unsure) as SC4Model (race): Possibly a SimCity 4 model file format, but I cannot confirm it from memory.
+- SCORES.GBX (×1): not an answer: A Trackmania-style data file name, not a 3D geometry or scene format.
+- SOLID.GBX (×1): not an answer: Appears to be a game data file name, not a named 3D format.
+- SOLITAIRETHEME8 (×1): not an answer: Solitaire theme identifier, not a 3D file format.
+- SSReader (×1): not an answer: Not a recognised 3D file format.
+- SSWriter (×1): not an answer: Not a recognised 3D file format.
+- SYSTEMCONFIG.GBX (×1): not an answer: A configuration file name, not a 3D geometry or scene format.
+- Sample Programs (×1): not an answer: Generic phrase, not a file format.
+- Sample Programs in the Distribution (×1): not an answer: Generic phrase, not a file format.
+- SamplerState (×1): not an answer: Shader/GPU sampling state concept, not a file format.
+- SavedContext (×1): not an answer: Programming concept or class name, not a file format.
+- SceneGraphAnalyzer (×1): not an answer: Panda3D utility class, not a file format.
+- SceneGraphAnalyzerMeter (×1): not an answer: Panda3D on-screen meter class, not a file format.
+- SceneGraphReducer (×1): not an answer: Panda3D scene-graph optimisation class, not a file format.
+- SceneSetup (×1): not an answer: Generic term for scene configuration, not a file format.
+- ScissorAttrib (×1): not an answer: Panda3D render-state class, not a file format.
+- ScissorEffect (×1): not an answer: Panda3D render-effect class, not a file format.
+- ScreenshotRequest (×1): not an answer: A Panda3D-style engine API term, not a 3D file format.
+- Sculptris (×1): not an answer: A 3D sculpting application, not a file format.
+- Searching the Scene Graph (×1): not an answer: A documentation page title about scene graph traversal, not a file format.
+- Seek (×1): not an answer: A generic word or seek operation, not a 3D file format.
+- SelectiveChildNode (×1): not an answer: A scene graph node class in engine code, not a file format.
+- Semaphore (×1): not an answer: A concurrency primitive, not a 3D file format.
+- SequenceNode (×1): not an answer: An animation sequencing node class in engine code, not a file format.
+- Sequences and Parallels (×1): not an answer: A documentation topic on animation interval composition, not a file format.
+- Server Repositories (×1): not an answer: A software hosting concept, not a 3D file format.
+- Servers (×1): not an answer: A generic term for computers providing services, not a 3D file format.
+- ShadeModelAttrib (×1): not an answer: A render-state attribute class in engine code, not a file format.
+- Shader (×1): not an answer: A GPU program for rendering, not a 3D file format.
+- Shader Basics (×1): not an answer: A documentation topic on shaders, not a file format.
+- ShaderAttrib (×1): not an answer: A render-state attribute class in engine code, not a file format.
+- ShaderBuffer (×1): not an answer: A GPU buffer object in graphics APIs, not a file format.
+- ShaderContext (×1): not an answer: A runtime shader state class in engine code, not a file format.
+- ShaderGenerator (×1): not an answer: A shader-generation component in engine code, not a file format.
+- ShaderInput (×1): not an answer: A shader parameter class in engine code, not a file format.
+- ShaderPool (×1): not an answer: A shader caching or management class, not a file format.
+- ShaderTerrainMesh (×1): not an answer: A terrain rendering class in engine code, not a file format.
+- Shaders (×1): not an answer: A general graphics concept, not a 3D file format.
+- Shaders Shader Basics (×1): not an answer: A duplicated documentation phrase about shaders, not a file format.
+- Shaders and Coordinate Spaces (×1): not an answer: A documentation topic on shaders and transforms, not a file format.
+- ShadowAtlas (×1): not an answer: A shadow-map texture technique, not a file format.
+- ShadowManager (×1): not an answer: A shadow management component in rendering code, not a file format.
+- SheetNode (×1): not an answer: A node or class name, not a 3D model file format.
+- ShowBoundsEffect (×1): not an answer: An effect or class name, not a file format.
+- ShowInterval (×1): not an answer: An animation or timing term, not a file format.
+- Simple Environment Mapping (×1): not an answer: A rendering technique, not a file format.
+- Simple FSM Usage (×1): not an answer: A programming topic, not a file format.
+- Simple Texture Replacement (×1): not an answer: A texturing technique, not a file format.
+- Simple Texturing (×1): not an answer: A texturing topic, not a file format.
+- SimpleAllocator (×1): not an answer: A memory allocator class name, not a file format.
+- SimpleAllocatorBlock (×1): not an answer: A memory allocator class name, not a file format.
+- SimpleLru (×1): not an answer: A cache class name, not a file format.
+- SimpleLruPage (×1): not an answer: A cache page class name, not a file format.
+- Simulating the Physics World (×1): not an answer: A physics simulation topic, not a file format.
+- Skeletal animations (×1): not an answer: An animation concept, not a named file format.
+- Skip to main content (×1): not an answer: Web page navigation text, not a file format.
+- SliderTable (×1): not an answer: A UI or table component name, not a file format.
+- SmoothMover (×1): not an answer: A movement or class name, not a file format.
+- SocketAddress (×1): not an answer: A networking type, not a file format.
+- SocketFdset (×1): not an answer: A networking type, not a file format.
+- SocketIP (×1): not an answer: A networking class name, not a file format.
+- SocketStream (×1): not an answer: A networking class name, not a file format.
+- SocketStreamRecorder (×1): not an answer: A networking class name, not a file format.
+- SocketTCP (×1): not an answer: A networking class name, not a file format.
+- SocketTCPListen (×1): not an answer: A networking class name, not a file format.
+- SocketUDP (×1): not an answer: A networking class name, not a file format.
+- SocketUDPIncoming (×1): not an answer: A networking class name, not a file format.
+- SocketUDPOutgoing (×1): not an answer: A network socket identifier, not a 3D file format.
+- Socket_Address (×1): not an answer: A networking API term, not a 3D file format.
+- Socket_IP (×1): not an answer: A networking API term, not a 3D file format.
+- Socket_TCP (×1): not an answer: A networking API term, not a 3D file format.
+- Socket_TCP_Listen (×1): not an answer: A networking API term, not a 3D file format.
+- Socket_UDP (×1): not an answer: A networking API term, not a 3D file format.
+- Socket_UDP_Incoming (×1): not an answer: A networking API term, not a 3D file format.
+- Socket_UDP_Outgoing (×1): not an answer: A networking API term, not a 3D file format.
+- Socket_fdset (×1): not an answer: A socket descriptor set type, not a 3D file format.
+- Software (×1): not an answer: Too generic and not a 3D file format.
+- Sound (×1): not an answer: An audio concept, not a 3D file format.
+- Sound Intervals (×1): not an answer: A music theory concept, not a 3D file format.
+- Sound Loading and Playing Sounds and Music (×1): not an answer: Tutorial page text, not a 3D file format.
+- Source Codes (×1): not an answer: Refers to source code, not a 3D file format.
+- SparkleParticleRenderer (×1): not an answer: A particle renderer class, not a 3D file format.
+- SparseArray (×1): not an answer: A data structure, not a 3D file format.
+- SphereLight (×1): not an answer: A light type in rendering, not a 3D file format.
+- SphereSurfaceEmitter (×1): not an answer: A particle emitter shape, not a 3D file format.
+- SphereVolumeEmitter (×1): not an answer: A particle emitter shape, not a 3D file format.
+- Sphinx (×1): not an answer: Known as a speech recognition toolkit, not a 3D file format.
+- Split animation files (×1): not an answer: A generic description, not a named 3D file format.
+- Spotlight (×1): not an answer: A light type in rendering, not a 3D file format.
+- SpriteAnim (×1): not an answer: A 2D sprite animation concept, not a 3D file format.
+- SpriteParticleRenderer (×1): not an answer: A particle renderer class, not a 3D file format.
+- StackedPerlinNoise2 (×1): not an answer: A procedural noise function, not a 3D file format.
+- StackedPerlinNoise3 (×1): not an answer: A Panda3D noise-generation class, not a file format.
+- Starting Panda3D (×1): not an answer: A tutorial or documentation page title, not a file format.
+- Static Obstacles (×1): not an answer: A game-AI pathfinding concept, not a file format.
+- StaticTextFont (×1): not an answer: A Panda3D text-rendering class, not a file format.
+- Steering Behaviors (×1): not an answer: A game-AI movement concept, not a file format.
+- Steering Behaviors Seek (×1): not an answer: A game-AI steering behavior, not a file format.
+- Stencil Attribute (×1): not an answer: A rendering state attribute, not a file format.
+- StencilAttrib (×1): not an answer: A Panda3D rendering-state class, not a file format.
+- Stereo Display Regions (×1): not an answer: A Panda3D display concept, not a file format.
+- StereoDisplayRegion (×1): not an answer: A Panda3D display-region class, not a file format.
+- StreamReader (×1): not an answer: A .NET I/O class, not a file format.
+- StreamWrapper (×1): not an answer: A C++ stream utility class, not a file format.
+- StreamWrapperBase (×1): not an answer: A C++ stream base class, not a file format.
+- StreamWriter (×1): not an answer: A .NET I/O class, not a file format.
+- StringStream (×1): not an answer: A C++ standard-library stream class, not a file format.
+- SubStream (×1): not an answer: A stream-handling concept, not a 3D file format.
+- Subclassing (×1): not an answer: An object-oriented programming concept, not a file format.
+- SubfileInfo (×1): not an answer: Not a recognised 3D file format; it reads as a programming identifier.
+- Supported Feature Table (×1): not an answer: A documentation table heading, not a file format.
+- Supported Model Formats (×1): not an answer: A documentation section title, not a single named file format.
+- SwitchNode (×1): not an answer: A scene-graph node class, not a file format.
+- T-FLEX CAD (×1): not an answer: A CAD software product, not a 3D file format.
+- TMEDCLASSIC.GBX (×1): not an answer: A specific Trackmania file name, not a named file format.
+- TRACKMANIAVEHICLE.GBX (×1): not an answer: A specific Trackmania file name, not a named file format.
+- Table of features supported per graphic renderer (×1): not an answer: A documentation table description, not a file format.
+- TagStateManager (×1): not an answer: A Panda3D rendering-state class, not a file format.
+- TangentRingEmitter (×1): not an answer: A Panda3D particle emitter class, not a file format.
+- Task Chains (×1): not an answer: A Panda3D task-scheduling concept, not a file format.
+- Tasks (×1): not an answer: A generic word for units of work, not a file format.
+- Tasks and Event Handling (×1): not an answer: A Panda3D manual section title, not a file format.
+- Tasks and Event Handling Tasks (×1): not an answer: Garbled manual heading, not a file format.
+- TemporaryFile (×1): not an answer: A Python tempfile helper, not a 3D file format.
+- Terms of Use (×1): not an answer: A legal document, not a file format.
+- Terrain (×1): not an answer: A 3D landscape concept, not a named file format.
+- Terrain The Heightfield Tesselator (×1): not an answer: A Panda3D manual page title, not a file format.
+- TexGenAttrib (×1): not an answer: A Panda3D texture-coordinate generation attribute, not a file format.
+- TexMatrixAttrib (×1): not an answer: A Panda3D texture-matrix render attribute, not a file format.
+- TexProjectorEffect (×1): not an answer: A Panda3D texture-projection effect, not a file format.
+- Texcoord transforms (×1): not an answer: A texture-coordinate operation, not a file format.
+- Text Fonts (×1): not an answer: A general topic about typefaces, not a 3D file format.
+- TextAssembler (×1): not an answer: A Panda3D text-layout class, not a file format.
+- TextEncoder (×1): not an answer: A text-encoding API, not a 3D file format.
+- TextFont (×1): not an answer: A Panda3D font class, not a 3D file format.
+- TextGlyph (×1): not an answer: A single character shape in a font, not a 3D file format.
+- TextGraphic (×1): not an answer: A text-rendering graphic element, not a 3D file format.
+- TextNode (×1): not an answer: A Panda3D scene-graph text node, not a file format.
+- TextProperties (×1): not an answer: A Panda3D text-styling class, not a file format.
+- TextPropertiesManager (×1): not an answer: A Panda3D text-styling manager class, not a file format.
+- Texture (×1): not an answer: An image applied to surfaces, not a 3D file format.
+- Texture Combine Modes (×1): not an answer: A texture-blending setting, not a 3D file format.
+- Texture Compression (×1): not an answer: A texture-memory technique, not a 3D model file format.
+- Texture Filter Types (×1): not an answer: Texture sampling settings, not a 3D model file format.
+- Texture Management (×1): not an answer: A general rendering topic, not a 3D model file format.
+- Texture Modes (×1): not an answer: A generic rendering concept, not a 3D model file format.
+- Texture Order (×1): not an answer: A rendering ordering concept, not a 3D model file format.
+- Texture Transforms (×1): not an answer: A UV transformation concept, not a 3D model file format.
+- Texture Wrap Modes (×1): not an answer: A texture addressing setting, not a 3D model file format.
+- Texture blending (×1): not an answer: A rendering technique, not a 3D model file format.
+- TextureAttrib (×1): not an answer: A Panda3D render-state class, not a file format.
+- TextureCollection (×1): not an answer: A Panda3D container class, not a file format.
+- TextureContext (×1): not an answer: A Panda3D graphics-driver class, not a file format.
+- TexturePeeker (×1): not an answer: A Panda3D texture-access class, not a file format.
+- TexturePool (×1): not an answer: A Panda3D texture-cache class, not a file format.
+- TexturePoolFilter (×1): not an answer: A Panda3D texture-loading filter class, not a file format.
+- TextureReloadRequest (×1): not an answer: A Panda3D asset-reload class, not a file format.
+- TextureStage (×1): not an answer: A Panda3D multitexture-stage class, not a file format.
+- TextureStageCollection (×1): not an answer: A Panda3D container class, not a file format.
+- TextureStagePool (×1): not an answer: A Panda3D internal pool class, not a file format.
+- Texturing (×1): not an answer: A general rendering topic, not a 3D model file format.
+- Texturing Simple Texturing (×1): not an answer: A Panda3D documentation section title, not a file format.
+- The 2D Display Region (×1): not an answer: A Panda3D documentation section title, not a file format.
+- The Configuration File (×1): not an answer: A Panda3D documentation section title, not a file format.
+- The Configuration File Configuring Panda3D (×1): not an answer: A Panda3D documentation section title, not a file format.
+- The Default Camera Driver (×1): not an answer: A Panda3D documentation section title, not a file format.
+- The Graphics Pipe (×1): not an answer: A Panda3D documentation term for a display backend, not a file format.
+- The Heightfield Tesselator (×1): not an answer: A tessellation tool or routine, not a 3D file format.
+- The Python Debugger (×1): not an answer: A Python debugging tool, not a 3D file format.
+- The Rigid Body Combiner (×1): not an answer: A physics or modelling operation, not a file format.
+- The Scene Graph (×1): not an answer: A scene data structure, not a named file format.
+- The Scene Graph Browser (×1): not an answer: A tool for inspecting scene graphs, not a file format.
+- The Shader Generator (×1): not an answer: A shader-generation component, not a file format.
+- The Virtual File System (×1): not an answer: A general filesystem abstraction, not a 3D file format.
+- Theme Light Dark High Contrast Font Size 18 Reset (×1): not an answer: A list of UI settings, not a file format.
+- Third-party dependencies and license info (×1): not an answer: A documentation or legal section heading, not a file format.
+- Thread (×1): not an answer: A concurrency primitive, not a 3D file format.
+- Thread Profiling (×1): not an answer: A performance analysis activity, not a file format.
+- Threading (×1): not an answer: A concurrency concept, not a 3D file format.
+- Time Manager (×1): not an answer: A system timing component, not a file format.
+- TimeVal (×1): not an answer: A C time structure, not a 3D file format.
+- Tinting and Recoloring (×1): not an answer: An image or colour operation, not a file format.
+- Too Many Meshes (×1): not an answer: An error message phrase, not a file format.
+- Too Many Polygons (×1): not an answer: An error message phrase, not a file format.
+- Too Many Shader Instructions (×1): not an answer: An error message phrase, not a file format.
+- Too Many State Changes (×1): not an answer: An error message phrase, not a file format.
+- Too Many Text Updates (×1): not an answer: An error message phrase, not a file format.
+- Tools support (×1): not an answer: A feature description, not a file format.
+- TouchInfo (×1): not an answer: An input or touch data structure, not a 3D file format.
+- Trackball (×1): not an answer: A camera or rotation control, not a file format.
+- TrackerData (×1): not an answer: An internal data structure, not a named 3D file format.
+- TrackerNode (×1): not an answer: A node or data structure, not a named 3D file format.
+- Transform2SG (×1): not an answer: Panda3D scene-graph class name, not a file format.
+- TransformBlend (×1): not an answer: Panda3D class name, not a file format.
+- TransformBlendTable (×1): not an answer: Panda3D class name, not a file format.
+- TransformState (×1): not an answer: Panda3D class name, not a file format.
+- TransformTable (×1): not an answer: Panda3D class name, not a file format.
+- Transmitting Data (×1): not an answer: Documentation heading, not a file format.
+- Transparency and Blending (×1): not an answer: Documentation heading about rendering, not a file format.
+- TransparencyAttrib (×1): not an answer: Panda3D render attribute class, not a file format.
+- Triangle meshes (×1): not an answer: A geometry concept, not a named file format.
+- Triangulator (×1): not an answer: A geometry algorithm or class, not a file format.
+- Triangulator3 (×1): not an answer: Not a recognised file format.
+- Troubleshooting (×1): not an answer: Generic documentation heading, not a file format.
+- TrueClock (×1): not an answer: Panda3D clock class, not a file format.
+- Tutorial End (×1): not an answer: Page text, not a file format.
+- TypeHandle (×1): not an answer: Panda3D runtime type class, not a file format.
+- TypeRegistry (×1): not an answer: Panda3D runtime type class, not a file format.
+- TypedObject (×1): not an answer: Panda3D base class, not a file format.
+- TypedReferenceCount (×1): not an answer: Panda3D base class, not a file format.
+- TypedSkel (×1): not an answer: Not a file format; a class-like name.
+- TypedWritable (×1): not an answer: Panda3D serialization base class, not a file format.
+- TypedWritableReferenceCount (×1): not an answer: Panda3D base class, not a file format.
+- Types of forces (×1): not an answer: Physics topic, not a file format.
+- URLSpec (×1): not an answer: Panda3D URL class, not a file format.
+- USGS DEM (×1): **to the Inbox** (judge unsure) as USGS DEM (race): USGS DEM is a named elevation-grid terrain format, borderline for the 3D geometry criterion.
+- Uber DOGs (×1): not an answer: Distributed-object class name from a game codebase, not a file format.
+- UnalignedLMatrix4 (×1): not an answer: A Panda3D matrix class, not a 3D file format.
+- UnalignedLMatrix4d (×1): not an answer: A Panda3D double-precision matrix class, not a 3D file format.
+- UnalignedLMatrix4f (×1): not an answer: A Panda3D float matrix class, not a 3D file format.
+- UnalignedLVecBase4 (×1): not an answer: A Panda3D vector class, not a 3D file format.
+- UnalignedLVecBase4d (×1): not an answer: A Panda3D double-precision vector class, not a 3D file format.
+- UnalignedLVecBase4f (×1): not an answer: A Panda3D float vector class, not a 3D file format.
+- UnalignedLVecBase4i (×1): not an answer: A Panda3D integer vector class, not a 3D file format.
+- Uneven Terrain (×1): not an answer: A terrain concept, not a file format.
+- UnionBoundingVolume (×1): not an answer: A Panda3D bounding-volume class, not a file format.
+- UniqueIdAllocator (×1): not an answer: A Panda3D ID-allocation class, not a file format.
+- UpdateSeq (×1): not an answer: A Panda3D update-sequence counter class, not a file format.
+- User Contributed Tutorials and Examples (×1): not an answer: A documentation section title, not a file format.
+- User-Defined Collectors (×1): not an answer: A programming concept, not a file format.
+- UserDataAudio (×1): not an answer: A Panda3D audio class, not a file format.
+- UserDataAudioCursor (×1): not an answer: A Panda3D audio cursor class, not a file format.
+- UserVertexSlider (×1): not an answer: A Panda3D animation-related class, not a file format.
+- UserVertexTransform (×1): not an answer: A Panda3D vertex transform class, not a file format.
+- Using Bullet with Panda3D (×1): not an answer: A documentation page title, not a file format.
+- Using Bullet with Panda3D Bullet Hello World (×1): not an answer: A tutorial title, not a file format.
+- Using Intervals to move the Panda (×1): not an answer: A tutorial title, not a file format.
+- Using ODE with Panda3D (×1): not an answer: A documentation page title, not a file format.
+- Using ODE with Panda3D Worlds (×1): not an answer: A documentation page title, not a file format.
+- Using memoryviews (×1): not an answer: A Python programming topic, not a file format.
+- Using the Particle Panel (×1): not an answer: A documentation page title, not a file format.
+- Utility Functions (×1): not an answer: A documentation section title, not a file format.
+- UvScrollNode (×1): not an answer: A shader or node name, not a 3D file format.
+- VBOX-EXTPACK (×1): not an answer: This is a VirtualBox extension pack, not a 3D file format.
+- VBase2 (×1): **to the Inbox** (judge unsure) as VBase2 (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase2D (×1): **to the Inbox** (judge unsure) as VBase2D (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase2F (×1): **to the Inbox** (judge unsure) as VBase2F (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase3 (×1): **to the Inbox** (judge unsure) as VBase3 (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase3D (×1): **to the Inbox** (judge unsure) as VBase3D (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase3F (×1): **to the Inbox** (judge unsure) as VBase3F (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase4 (×1): **to the Inbox** (judge unsure) as VBase4 (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase4D (×1): **to the Inbox** (judge unsure) as VBase4D (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VBase4F (×1): **to the Inbox** (judge unsure) as VBase4F (heisenbug): I don't recognise this as a 3D file format and it looks like a type name.
+- VEHICLETUNINGS.GBX (×1): not an answer: This is a specific TrackMania-style data file name, not a named 3D model format.
+- VISUAL_PROCESSED (×1): not an answer: This is a generic file or flag name, not a 3D file format.
+- Variable name (×1): not an answer: A programming concept, not a file format.
+- Vec2 (×1): not an answer: A vector data type, not a file format.
+- Vec2D (×1): not an answer: A vector data type, not a file format.
+- Vec2F (×1): not an answer: A vector data type, not a file format.
+- Vec3 (×1): not an answer: A vector data type, not a file format.
+- Vec3D (×1): not an answer: A vector data type, not a file format.
+- Vec3F (×1): not an answer: A vector data type, not a file format.
+- Vec4 (×1): not an answer: A vector data type, not a file format.
+- Vec4D (×1): not an answer: A vector data type, not a file format.
+- Vec4F (×1): not an answer: A vector data type, not a file format.
+- Vector Graphic (×1): not an answer: Vector graphics such as SVG are 2D, not 3D model formats.
+- Vertex colors (×1): not an answer: A mesh attribute concept, not a file format.
+- VertexBufferContext (×1): **to the Inbox** (judge unsure) as VertexBufferContext (heisenbug): Not a recognised 3D file format; it looks like an internal class or API name that I cannot place.
+- VertexDataBlock (×1): **to the Inbox** (judge unsure) as VertexDataBlock (heisenbug): Not a recognised 3D file format; it looks like an internal data-structure name that I cannot place.
+- VertexDataBook (×1): **to the Inbox** (judge unsure) as VertexDataBook (heisenbug): Not a recognised 3D file format; I cannot place this name.
+- VertexDataPage (×1): **to the Inbox** (judge unsure) as VertexDataPage (heisenbug): Not a recognised 3D file format; I cannot place this name.
+- VertexDataSaveFile (×1): **to the Inbox** (judge unsure) as VertexDataSaveFile (heisenbug): Not a recognised 3D file format; it reads like a generic class name that I cannot place.
+- VertexSlider (×1): not an answer: A UI or modelling control concept, not a named 3D file format.
+- VertexTransform (×1): not an answer: A geometry operation or concept, not a named 3D file format.
+- Video Lectures (×1): not an answer: Page text or a phrase, not a 3D file format.
+- VideoTexture (×1): not an answer: A texture source concept, not a 3D file format.
+- VirtualFile (×1): not an answer: A generic file-system abstraction, not a 3D file format.
+- VirtualFileComposite (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileHTTP (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileList (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileMount (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileMountHTTP (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileMountMultifile (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileMountRamdisk (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileMountSystem (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileMountZip (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileSimple (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualFileSystem (×1): not an answer: A Panda3D virtual file system class, not a 3D file format.
+- VirtualMouse (×1): not an answer: An input-device abstraction, not a 3D file format.
+- VisualBoyAdvance (×1): not an answer: A Game Boy Advance emulator, not a 3D file format.
+- VorbisAudio (×1): not an answer: Ogg Vorbis is an audio codec, not a 3D file format.
+- VorbisAudioCursor (×1): not an answer: A Panda3D audio class, not a 3D file format.
+- VrpnClient (×1): not an answer: A VRPN peripheral-network client class, not a 3D model file format.
+- WEBARCHIVE (×1): not an answer: A macOS web page archive format, not a 3D geometry format.
+- WaitInterval (×1): not an answer: Not a file format.
+- Wander (×1): not an answer: Not a file format.
+- WavAudio (×1): not an answer: An audio format, not a 3D model format.
+- WavAudioCursor (×1): not an answer: A WAV audio reading class, not a 3D model format.
+- WeakNodePath (×1): not an answer: A scene-graph handle class, not a file format.
+- WeakPointerToVoid (×1): not an answer: A C++ pointer concept, not a file format.
+- WebcamVideo (×1): not an answer: A video capture concept, not a 3D model format.
+- Wii U (×1): not an answer: A game console, not a file format.
+- Wikipedia (×1): not an answer: A website, not a file format.
+- WindowHandle (×1): not an answer: An OS window reference, not a file format.
+- WindowProperties (×1): not an answer: A window configuration class, not a file format.
+- WorkingNodePath (×1): not an answer: A scene-graph handle class, not a file format.
+- Worlds (×1): not an answer: Not a 3D model file format.
+- WritableConfigurable (×1): not an answer: Not a file format.
+- Writing 3D Models out to Disk (×1): not an answer: A phrase describing a process, not a file format.
+- Xel (×1): **to the Inbox** (judge unsure) as Xel (heisenbug): I do not recognise this as a 3D model file format, so it needs reviewer checking.
+- ZSpinParticleFactory (×1): not an answer: A particle-effects factory class, not a file format.
+- ZipArchive (×1): not an answer: A generic archive container, not a 3D model format.
+- a.out (×1): not an answer: A Unix executable and object file format, not a 3D model format.
+- ace (×1): not an answer: An archive format, not a 3D model format.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editing advice, not a file format.
+- alpha channel (×1): not an answer: An image transparency concept, not a 3D model format.
+- animation poses (×1): not an answer: A concept in animation, not a file format.
+- architecture (×1): not an answer: A general word for building design, not a file format.
+- assimp-calc-tangent-space (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-collapse-dummy-root-node (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-fix-infacing-normals (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-flip-winding-order (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-gen-normals (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-improve-cache-locality (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-join-identical-vertices (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-optimize-graph (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-optimize-meshes (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-remove-redundant-materials (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- assimp-smooth-normal-angle (×1): not an answer: This is an Assimp post-processing flag, not a file format.
+- audio file format (×1): not an answer: Audio formats store sound, not 3D data.
+- back up (×1): not an answer: A verb phrase, not a file format.
+- backronym (×1): not an answer: A word-formation term, not a file format.
+- binary (×1): not an answer: Too generic to name a specific 3D file format.
+- binary space partitioning (×1): not an answer: A spatial data structure technique, not a file format.
+- bitmap (×1): not an answer: Bitmap is a 2D raster image concept, not a 3D file format.
+- bitmap images (×1): not an answer: Bitmap images are 2D raster data, not 3D file formats.
+- bookmarks (×1): not an answer: Browser bookmarks are not a 3D file format.
+- books (×1): not an answer: Not a file format.
+- browser extensible display format (×1): **to the Inbox** (judge unsure) as Browser Extensible Display Format (heisenbug): I do not recognise this as a named 3D file format, so it goes to review.
+- bytecode (×1): not an answer: Bytecode is a compiled instruction form, not a 3D file format.
+- bzip2 (×1): not an answer: A general compression tool and format, not a 3D model format.
+- category (×1): not an answer: A general classification term, not a file format.
+- cell phones (×1): not an answer: Consumer devices, not a 3D model file format.
+- certificate revocation lists (×1): not an answer: A PKI certificate format, not a 3D model format.
+- chemical file format (×1): not an answer: A generic category, not a named 3D model format.
+- chromatogram (×1): not an answer: A chemistry analysis output, not a 3D file format.
+- circuit elements (×1): not an answer: Electronics components, not a file format.
+- citation (×1): not an answer: A reference, not a 3D file format.
+- citation needed (×1): not an answer: Wikipedia page text, not a 3D file format.
+- clarification needed (×1): not an answer: Wikipedia page text, not a 3D file format.
+- cleanup (×1): not an answer: Wikipedia page text, not a 3D file format.
+- comma-separated values (×1): not an answer: CSV is a plain-text tabular format, not a 3D model format.
+- compiler (×1): not an answer: A software tool, not a file format.
+- compress (×1): not an answer: A verb or generic operation, not a 3D file format.
+- compressed (×1): not an answer: An adjective, not a named 3D file format.
+- compression (×1): not an answer: A generic concept, not a 3D file format.
+- computer file (×1): not an answer: Too generic to be a named 3D model format.
+- configuration file (×1): not an answer: A generic category, not a named 3D model format.
+- convert models to the Egg format (×1): not an answer: A sentence about converting, not a format name; Egg itself is a real 3D format.
+- converting models to the Egg format (×1): not an answer: A sentence about converting, not a format name; Egg itself is a real 3D format.
+- data (×1): not an answer: Too generic to be a named 3D model format.
+- database management systems (×1): not an answer: Software category, not a 3D file format.
+- definition needed (×1): not an answer: Wikipedia page text, not a 3D file format.
+- diff (×1): not an answer: A text-comparison tool, not a 3D file format.
+- digital (×1): not an answer: An adjective, not a named 3D file format.
+- digital camera (×1): not an answer: A device, not a 3D model file format.
+- direct (×1): not an answer: An incomplete fragment, not a named 3D file format.
+- direct direct.actor direct.actor.Actor (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.actor (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.actor.Actor (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.actor.DistributedActor (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.cluster (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.cluster direct.cluster.ClusterClient (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.cluster.ClusterClient (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.cluster.ClusterConfig (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.cluster.ClusterMsgs (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.cluster.ClusterServer (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.controls direct.controls.BattleWalker (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.controls.BattleWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.ControlManager (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.DevWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.GhostWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.GravityWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.InputState (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.NonPhysicsWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.ObserverWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.PhysicsWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.SwimWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.controls.TwoDWalker (×1): not an answer: Panda3D Python class path, not a 3D file format.
+- direct.directbase (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.directbase direct.directbase.DirectStart (×1): not an answer: Panda3D Python module path, not a 3D file format.
+- direct.directbase.DirectStart (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directdevices (×1): not an answer: This is a Panda3D Python package path, not a 3D file format.
+- direct.directdevices.DirectDeviceManager (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directnotify (×1): not an answer: This is a Panda3D Python package path, not a 3D file format.
+- direct.directnotify direct.directnotify.DirectNotify (×1): not an answer: This is a pair of Panda3D Python module paths, not a 3D file format.
+- direct.directnotify.DirectNotify (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directnotify.DirectNotifyGlobal (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directnotify.Logger (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directnotify.LoggerGlobal (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directnotify.Notifier (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directnotify.RotatingLog (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directtools (×1): not an answer: This is a Panda3D Python package path, not a 3D file format.
+- direct.directtools direct.directtools.DirectCameraControl (×1): not an answer: This is a pair of Panda3D Python module paths, not a 3D file format.
+- direct.directtools.DirectCameraControl (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directtools.DirectGeometry (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directtools.DirectGlobals (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directtools.DirectGrid (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directtools.DirectLights (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directtools.DirectManipulation (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directtools.DirectSelection (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directtools.DirectUtil (×1): not an answer: This is a Panda3D Python module path, not a 3D file format.
+- direct.directutil (×1): not an answer: This is a Panda3D Python package path, not a 3D file format.
+- direct.directutil direct.directutil.DeltaProfiler (×1): not an answer: This is a pair of Panda3D Python module paths, not a 3D file format.
+- direct.directutil.DeltaProfiler (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directutil.DistributedLargeBlobSender (×1): not an answer: This is a Panda3D Python class path, not a 3D file format.
+- direct.directutil.DistributedLargeBlobSenderAI (×1): not an answer: A Panda3D Python module path for networking code, not a 3D file format.
+- direct.directutil.LargeBlobSenderConsts (×1): not an answer: A Panda3D Python module path holding constants, not a 3D file format.
+- direct.directutil.Mopath (×1): not an answer: A Panda3D Python module path for motion paths, not a 3D file format.
+- direct.directutil.Verify (×1): not an answer: A Panda3D Python module path for verification utilities, not a 3D file format.
+- direct.directutil.WeightedChoice (×1): not an answer: A Panda3D Python module path for random selection, not a 3D file format.
+- direct.dist (×1): not an answer: A Panda3D Python package path used for freezing and distribution, not a 3D file format.
+- direct.dist direct.dist.FreezeTool (×1): not an answer: Two Panda3D Python module paths pasted together, not a 3D file format.
+- direct.dist.FreezeTool (×1): not an answer: A Panda3D Python module for packaging executables, not a 3D file format.
+- direct.dist._proto (×1): not an answer: A private Panda3D Python module path, not a 3D file format.
+- direct.dist.icon (×1): not an answer: A Panda3D Python module path for application icons, not a 3D file format.
+- direct.dist.pefile (×1): not an answer: A Panda3D module for Windows PE executables, not a 3D model file format.
+- direct.distributed (×1): not an answer: A Panda3D Python package path for networking, not a 3D file format.
+- direct.distributed direct.distributed.AsyncRequest (×1): not an answer: Two Panda3D Python module paths pasted together, not a 3D file format.
+- direct.distributed.AsyncRequest (×1): not an answer: A Panda3D Python networking class, not a 3D file format.
+- direct.distributed.CRCache (×1): not an answer: A Panda3D Python caching class, not a 3D file format.
+- direct.distributed.CRDataCache (×1): not an answer: A Panda3D Python data caching class, not a 3D file format.
+- direct.distributed.CachedDOData (×1): not an answer: A Panda3D Python class for cached distributed object data, not a 3D file format.
+- direct.distributed.CartesianGridBase (×1): not an answer: A Panda3D Python base class for grid zones, not a 3D file format.
+- direct.distributed.ClientRepository (×1): not an answer: A Panda3D Python networking class for clients, not a 3D file format.
+- direct.distributed.ClientRepositoryBase (×1): not an answer: A Panda3D Python base networking class, not a 3D file format.
+- direct.distributed.ClockDelta (×1): not an answer: A Panda3D Python module for clock synchronization, not a 3D file format.
+- direct.distributed.ConnectionRepository (×1): not an answer: A Panda3D Python networking base class, not a 3D file format.
+- direct.distributed.DistributedCamera (×1): not an answer: A Panda3D Python networked camera class, not a 3D file format.
+- direct.distributed.DistributedCameraAI (×1): not an answer: A Panda3D Python server-side camera class, not a 3D file format.
+- direct.distributed.DistributedCameraOV (×1): not an answer: A Panda3D Python networked camera class, not a 3D file format.
+- direct.distributed.DistributedCartesianGrid (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedCartesianGridAI (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedNode (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedNodeAI (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedNodeUD (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObject (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObjectAI (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObjectBase (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObjectGlobal (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObjectGlobalAI (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObjectGlobalUD (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObjectOV (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedObjectUD (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedSmoothNode (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedSmoothNodeAI (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DistributedSmoothNodeBase (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DoCollectionManager (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DoHierarchy (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.DoInterestManager (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.GridChild (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.GridParent (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.InterestWatcher (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.MsgTypes (×1): not an answer: This is a Python module in Panda3D's networking code, not a 3D file format.
+- direct.distributed.MsgTypesCMU (×1): not an answer: This is a Python module in Panda3D's networking code, not a 3D file format.
+- direct.distributed.NetMessenger (×1): not an answer: This is a Python class in Panda3D's networking module, not a 3D file format.
+- direct.distributed.ParentMgr (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.PyDatagram (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.PyDatagramIterator (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.RelatedObjectMgr (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.SampleObject (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.ServerRepository (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.StagedObject (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.TimeManager (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.distributed.TimeManagerAI (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.extensions_native (×1): not an answer: A Panda3D Python package path, not a 3D file format.
+- direct.extensions_native.CInterval_extensions (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.extensions_native.HTTPChannel_extensions (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.extensions_native.Mat3_extensions (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.extensions_native.NodePath_extensions (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.extensions_native.VBase3_extensions (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.extensions_native.VBase4_extensions (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.extensions_native.extension_native_helpers (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.filter (×1): not an answer: A Panda3D Python package path, not a 3D file format.
+- direct.filter direct.filter.CommonFilters (×1): not an answer: A Panda3D Python module path pair, not a 3D file format.
+- direct.filter.CommonFilters (×1): not an answer: A Panda3D Python class path, not a 3D file format.
+- direct.filter.FilterManager (×1): not an answer: A Panda3D Python class path, not a 3D file format.
+- direct.fsm (×1): not an answer: A Panda3D Python package path, not a 3D file format.
+- direct.fsm direct.fsm.ClassicFSM (×1): not an answer: A Panda3D Python module path pair, not a 3D file format.
+- direct.fsm.ClassicFSM (×1): not an answer: A Panda3D Python class path, not a 3D file format.
+- direct.fsm.FSM (×1): not an answer: A Panda3D Python class path, not a 3D file format.
+- direct.fsm.FourState (×1): not an answer: A Panda3D Python class in the direct.fsm module, not a 3D file format.
+- direct.fsm.FourStateAI (×1): not an answer: A Panda3D Python class in the direct.fsm module, not a 3D file format.
+- direct.fsm.SampleFSM (×1): not an answer: A Panda3D sample state-machine module, not a 3D file format.
+- direct.fsm.State (×1): not an answer: A Panda3D Python class in the direct.fsm module, not a 3D file format.
+- direct.fsm.StateData (×1): not an answer: A Panda3D Python class in the direct.fsm module, not a 3D file format.
+- direct.fsm.StatePush (×1): not an answer: A Panda3D Python class in the direct.fsm module, not a 3D file format.
+- direct.gui (×1): not an answer: A Panda3D Python package for GUI widgets, not a 3D file format.
+- direct.gui direct.gui.DirectButton (×1): not an answer: Two Panda3D module paths pasted together, not a 3D file format.
+- direct.gui.DirectButton (×1): not an answer: A Panda3D GUI button class, not a 3D file format.
+- direct.gui.DirectCheckBox (×1): not an answer: A Panda3D GUI checkbox class, not a 3D file format.
+- direct.gui.DirectCheckButton (×1): not an answer: A Panda3D GUI check button class, not a 3D file format.
+- direct.gui.DirectDialog (×1): not an answer: A Panda3D GUI dialog class, not a 3D file format.
+- direct.gui.DirectEntry (×1): not an answer: A Panda3D GUI text-entry class, not a 3D file format.
+- direct.gui.DirectEntryScroll (×1): not an answer: A Panda3D GUI scrolling text-entry class, not a 3D file format.
+- direct.gui.DirectFrame (×1): not an answer: A Panda3D GUI frame class, not a 3D file format.
+- direct.gui.DirectGui (×1): not an answer: A Panda3D GUI module, not a 3D file format.
+- direct.gui.DirectGuiBase (×1): not an answer: A Panda3D GUI base class, not a 3D file format.
+- direct.gui.DirectGuiGlobals (×1): not an answer: A Panda3D GUI globals module, not a 3D file format.
+- direct.gui.DirectLabel (×1): not an answer: A Panda3D GUI label class, not a 3D file format.
+- direct.gui.DirectOptionMenu (×1): not an answer: A Panda3D GUI option-menu class, not a 3D file format.
+- direct.gui.DirectRadioButton (×1): not an answer: A Panda3D GUI radio-button class, not a 3D file format.
+- direct.gui.DirectScrollBar (×1): not an answer: A Panda3D GUI scrollbar class, not a 3D file format.
+- direct.gui.DirectScrolledFrame (×1): not an answer: A Panda3D GUI scrolled-frame class, not a 3D file format.
+- direct.gui.DirectScrolledList (×1): not an answer: A Panda3D GUI scrolled-list class, not a 3D file format.
+- direct.gui.DirectSlider (×1): not an answer: A Panda3D GUI slider class, not a 3D file format.
+- direct.gui.DirectWaitBar (×1): not an answer: Panda3D GUI widget class, not a 3D model file format.
+- direct.gui.OnscreenGeom (×1): not an answer: Panda3D GUI helper class for placing geometry on screen, not a 3D model file format.
+- direct.gui.OnscreenImage (×1): not an answer: Panda3D GUI helper class for 2D images, not a 3D model file format.
+- direct.gui.OnscreenText (×1): not an answer: Panda3D GUI helper class for on-screen text, not a 3D model file format.
+- direct.interval (×1): not an answer: Panda3D Python package for animation sequencing, not a 3D model file format.
+- direct.interval direct.interval.ActorInterval (×1): not an answer: Two Panda3D module paths pasted together, not a 3D model file format.
+- direct.interval.ActorInterval (×1): not an answer: Panda3D animation interval class, not a 3D model file format.
+- direct.interval.AnimControlInterval (×1): not an answer: Panda3D animation interval class, not a 3D model file format.
+- direct.interval.FunctionInterval (×1): not an answer: Panda3D interval class that calls a function, not a 3D model file format.
+- direct.interval.IndirectInterval (×1): not an answer: Panda3D interval wrapper class, not a 3D model file format.
+- direct.interval.Interval (×1): not an answer: Base Panda3D interval class, not a 3D model file format.
+- direct.interval.IntervalGlobal (×1): not an answer: Panda3D module for global interval helpers, not a 3D model file format.
+- direct.interval.IntervalManager (×1): not an answer: Panda3D class that manages running intervals, not a 3D model file format.
+- direct.interval.LerpBlendHelpers (×1): not an answer: Panda3D helper module for lerp blending, not a 3D model file format.
+- direct.interval.LerpInterval (×1): not an answer: Panda3D interpolation interval class, not a 3D model file format.
+- direct.interval.MetaInterval (×1): not an answer: Panda3D class that groups intervals, not a 3D model file format.
+- direct.interval.MopathInterval (×1): not an answer: Panda3D interval class for motion paths, not a 3D model file format.
+- direct.interval.ParticleInterval (×1): not an answer: Panda3D interval class for particle effects, not a 3D model file format.
+- direct.interval.ProjectileInterval (×1): not an answer: Panda3D interval class for projectile motion, not a 3D model file format.
+- direct.interval.ProjectileIntervalTest (×1): not an answer: Panda3D test module for projectile intervals, not a 3D model file format.
+- direct.interval.SoundInterval (×1): not an answer: Panda3D interval class for sound playback, not a 3D model file format.
+- direct.interval.TestInterval (×1): not an answer: Panda3D test module for intervals, not a 3D model file format.
+- direct.motiontrail (×1): not an answer: Panda3D Python package for motion trail effects, not a 3D model file format.
+- direct.motiontrail direct.motiontrail.MotionTrail (×1): not an answer: Two Panda3D module paths pasted together, not a 3D model file format.
+- direct.motiontrail.MotionTrail (×1): not an answer: Panda3D motion trail class, not a 3D model file format.
+- direct.particles (×1): not an answer: Panda3D Python module path, not a file format.
+- direct.particles direct.particles.ForceGroup (×1): not an answer: Two Panda3D Python module paths, not a file format.
+- direct.particles.ForceGroup (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.particles.GlobalForceGroup (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.particles.ParticleEffect (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.particles.ParticleManagerGlobal (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.particles.Particles (×1): not an answer: Panda3D Python module path, not a file format.
+- direct.particles.SpriteParticleRendererExt (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase (×1): not an answer: Panda3D Python module path, not a file format.
+- direct.showbase direct.showbase.AppRunnerGlobal (×1): not an answer: Two Panda3D Python module paths, not a file format.
+- direct.showbase.AppRunnerGlobal (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.Audio3DManager (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.BufferViewer (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.BulletinBoard (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.BulletinBoardGlobal (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.BulletinBoardWatcher (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.ContainerLeakDetector (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.ContainerReport (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.CountedResource (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.DConfig (×1): not an answer: Panda3D Python module path, not a file format.
+- direct.showbase.DirectObject (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.DistancePhasedNode (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.EventGroup (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.EventManager (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.EventManagerGlobal (×1): not an answer: Panda3D Python class path, not a file format.
+- direct.showbase.ExceptionVarDump (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.Factory (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.Finder (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.GarbageReport (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.GarbageReportScheduler (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.InputStateGlobal (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.Job (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.JobManager (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.JobManagerGlobal (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.LeakDetectors (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.Loader (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.Messenger (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.MessengerGlobal (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.MessengerLeakDetector (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.MirrorDemo (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.ObjectPool (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.ObjectReport (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.OnScreenDebug (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.PhasedObject (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.PhysicsManagerGlobal (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.Pool (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.ProfileSession (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.PythonUtil (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.RandomNumGen (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.ReferrerSearch (×1): not an answer: A Panda3D Python module path, not a 3D file format.
+- direct.showbase.SfxPlayer (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.ShadowDemo (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.ShadowPlacer (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.ShowBase (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.ShowBaseGlobal (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.TaskThreaded (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.ThreeUpShow (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.TkGlobal (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.Transitions (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.VFSImporter (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showbase.WxGlobal (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showutil (×1): not an answer: Panda3D Python package path, not a 3D model file format.
+- direct.showutil direct.showutil.BuildGeometry (×1): not an answer: Panda3D Python module paths, not a 3D model file format.
+- direct.showutil.BuildGeometry (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showutil.Effects (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showutil.Rope (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showutil.TexMemWatcher (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.showutil.TexViewer (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.stdpy (×1): not an answer: Panda3D Python package path, not a 3D model file format.
+- direct.stdpy direct.stdpy.file (×1): not an answer: Panda3D Python module paths, not a 3D model file format.
+- direct.stdpy.file (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.stdpy.glob (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.stdpy.pickle (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.stdpy.thread (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.stdpy.threading (×1): not an answer: Panda3D Python module path, not a 3D model file format.
+- direct.stdpy.threading2 (×1): not an answer: A Panda3D Python module path, not a 3D model file format.
+- direct.task (×1): not an answer: A Panda3D Python package name, not a 3D model file format.
+- direct.task direct.task.FrameProfiler (×1): not an answer: Two Panda3D Python module paths joined together, not a 3D model file format.
+- direct.task.FrameProfiler (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.task.MiniTask (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.task.Task (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.task.TaskManagerGlobal (×1): not an answer: A Panda3D Python module path, not a 3D model file format.
+- direct.task.TaskProfiler (×1): not an answer: A Panda3D Python module path, not a 3D model file format.
+- direct.task.Timer (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels (×1): not an answer: A Panda3D Python package name, not a 3D model file format.
+- direct.tkpanels direct.tkpanels.AnimPanel (×1): not an answer: Two Panda3D Python module paths joined together, not a 3D model file format.
+- direct.tkpanels.AnimPanel (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.DirectSessionPanel (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.FSMInspector (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.Inspector (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.MopathRecorder (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.NotifyPanel (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.ParticlePanel (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.Placer (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkpanels.TaskManagerPanel (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkwidgets (×1): not an answer: A Panda3D Python package name, not a 3D model file format.
+- direct.tkwidgets direct.tkwidgets.AppShell (×1): not an answer: Two Panda3D Python module paths joined together, not a 3D model file format.
+- direct.tkwidgets.AppShell (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkwidgets.Dial (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkwidgets.EntryScale (×1): not an answer: A Panda3D Python class path, not a 3D model file format.
+- direct.tkwidgets.Floater (×1): not an answer: Panda3D GUI widget class, not a 3D file format.
+- direct.tkwidgets.MemoryExplorer (×1): not an answer: Panda3D debugging widget class, not a 3D file format.
+- direct.tkwidgets.ProgressBar (×1): not an answer: Panda3D GUI widget class, not a 3D file format.
+- direct.tkwidgets.SceneGraphExplorer (×1): not an answer: Panda3D scene-inspection widget class, not a file format.
+- direct.tkwidgets.Slider (×1): not an answer: Panda3D GUI widget class, not a 3D file format.
+- direct.tkwidgets.Tree (×1): not an answer: Panda3D GUI widget class, not a 3D file format.
+- direct.tkwidgets.Valuator (×1): not an answer: Panda3D GUI widget class, not a 3D file format.
+- direct.tkwidgets.VectorWidgets (×1): not an answer: Panda3D GUI widget module, not a 3D file format.
+- direct.tkwidgets.WidgetPropertiesDialog (×1): not an answer: Panda3D GUI dialog class, not a 3D file format.
+- direct.wxwidgets (×1): not an answer: Panda3D wxWidgets integration module, not a 3D file format.
+- disk storage (×1): not an answer: A general storage concept, not a named file format.
+- do not (×1): not an answer: Not a file format; page text or a joke.
+- document processing system (×1): not an answer: A generic category of software, not a 3D file format.
+- dxBody (×1): not an answer: An Open Dynamics Engine physics body structure, not a file format.
+- dxGeom (×1): not an answer: An Open Dynamics Engine collision geometry type, not a file format.
+- dxJoint (×1): not an answer: An Open Dynamics Engine constraint type, not a file format.
+- dxJointGroup (×1): not an answer: An Open Dynamics Engine joint container type, not a file format.
+- dxSpace (×1): not an answer: An Open Dynamics Engine collision space type, not a file format.
+- dxTriMeshData (×1): not an answer: An Open Dynamics Engine triangle mesh data type, not a file format.
+- dxWorld (×1): not an answer: An Open Dynamics Engine simulation world type, not a file format.
+- dynamic list (×1): not an answer: A generic data structure, not a 3D file format.
+- econometric (×1): not an answer: An economics adjective, not a file format.
+- editing the page (×1): not an answer: A phrase describing an action, not a file format.
+- editors (×1): not an answer: A generic category of software, not a 3D file format.
+- egg2bam (×1): not an answer: A Panda3D command-line converter tool, not a file format itself.
+- element (×1): not an answer: An HTML/XML markup element, not a 3D model file format.
+- emulator (×1): not an answer: Software that imitates hardware, not a file format.
+- encrypted (×1): not an answer: A property of data, not a named format.
+- enterprise applications (×1): not an answer: A category of software, not a file format.
+- exe (×1): not an answer: A generic Windows executable extension, not a 3D model format.
+- executable (×1): not an answer: A generic term for runnable programs, not a 3D model format.
+- executable file (×1): not an answer: A generic term for runnable programs, not a 3D model format.
+- favicon (×1): not an answer: A website icon, not a 3D model format.
+- file name extension (×1): not an answer: A naming convention, not a file format.
+- file shortcut (×1): not an answer: An OS link to a file, not a 3D model format.
+- file system (×1): not an answer: A way of organising storage, not a 3D model format.
+- fileformats.archiveteam.org (×1): not an answer: A website cataloguing formats, not a format itself.
+- floppy disks (×1): not an answer: Physical storage media, not a 3D model format.
+- formats (×1): not an answer: Too generic to name a specific format.
+- formatted text (×1): not an answer: A generic text concept, not a 3D model format.
+- fragment shader (×1): not an answer: A GPU program stage, not a file format.
+- function (×1): not an answer: A programming construct, not a file format.
+- gate (×1): not an answer: A logic circuit element, not a 3D model format.
+- gene (×1): not an answer: A biology term, not a 3D model format.
+- genealogy (×1): not an answer: A field of family history, not a 3D model format.
+- genealogy software (×1): not an answer: Family-history software, not a 3D model format.
+- genes (×1): not an answer: A biology term, not a 3D model format.
+- glTF Files (×1): the model's name 'glTF' is already in the bank: glTF is the Khronos Group's 3D model and scene file format.
+- glTF Plug-In (×1): not an answer: A software plug-in that supports glTF, not a file format itself.
+- glTF format (×1): the model's name 'glTF' is already in the bank: glTF is the Khronos Group's 3D model and scene file format.
+- gnumeric (×1): not an answer: Gnumeric is a spreadsheet application, not a 3D geometry, scene, or animation format.
+- graphing calculators (×1): not an answer: Graphing calculators are hardware devices, not file formats.
+- gzip (×1): not an answer: gzip is a general-purpose compression tool and format, not a 3D data format.
+- gziped (×1): not an answer: A misspelling of gzip, which is itself not a 3D format.
+- hard disk (×1): not an answer: A hard disk is a storage device, not a file format.
+- header file (×1): not an answer: A header file is a generic source-code concept, not a 3D model format.
+- htaccess (×1): not an answer: htaccess is an Apache per-directory configuration file, not a 3D format.
+- human-readable (×1): not an answer: Human-readable is a property of data, not a named file format.
+- icons (×1): not an answer: Icons are small images in general, not a named 3D model format.
+- improve it (×1): not an answer: This is page text, not an answer.
+- improve this article (×1): not an answer: This is page text, not an answer.
+- ini (×1): not an answer: INI is a plain-text configuration file format, not a 3D format.
+- interpreter (×1): not an answer: An interpreter is a program that executes code, not a file format.
+- layout (×1): not an answer: Layout is a general design term, not a named 3D file format.
+- lex (×1): not an answer: lex is a lexical analyzer generator, not a 3D format.
+- lightsabers (×1): not an answer: This is a joke answer from a film prop, not a file format.
+- linked data (×1): not an answer: Linked data is a web data concept, not a named 3D format.
+- logfiles (×1): not an answer: Log files are a general category of text output, not a 3D format.
+- lzip (×1): not an answer: lzip is a compression format, not a 3D data format.
+- lzma (×1): not an answer: LZMA is a compression algorithm, not a 3D data format.
+- lzo (×1): not an answer: LZO is a compression library and format, not a 3D data format.
+- m4 (×1): not an answer: m4 is a macro processor, not a 3D format.
+- machining (×1): not an answer: Machining is a manufacturing process, not a file format.
+- make (×1): not an answer: make is a build automation tool, not a 3D format.
+- memory dumps (×1): not an answer: Memory dumps are a diagnostic concept, not a named 3D format.
+- meta (×1): not an answer: A generic word, not a named 3D file format.
+- mobile phones (×1): not an answer: Hardware devices, not a file format.
+- model (×1): not an answer: A generic word for a 3D model, not a named format.
+- more citations (×1): not an answer: Not a file format at all.
+- multiple sequence alignments (×1): not an answer: A bioinformatics concept, not a 3D file format.
+- netlist (×1): not an answer: A circuit description format, not for 3D data.
+- news (×1): not an answer: Not a file format.
+- newspapers (×1): not an answer: Not a file format.
+- notify-level-assimp (×1): not an answer: Looks like a logging or config identifier, not a 3D file format.
+- nucleotide (×1): not an answer: A biochemical term, not a file format.
+- numbers (×1): not an answer: Apple Numbers is a spreadsheet format, not for 3D data.
+- object file (×1): **to the Inbox** (judge unsure) as object file (off-by-one): Could mean Wavefront OBJ, but also means compiled object files, so a reviewer should check.
+- open standard (×1): not an answer: A licensing concept, not a file format.
+- operating system (×1): not an answer: Software category, not a file format.
+- panda3d (×1): not an answer: Panda3D is a game engine, not a file format.
+- panda3d-gltf (×1): not an answer: A Python loader library for glTF, not a file format itself.
+- panda3d._rplight (×1): not an answer: An internal Panda3D module name, not a file format.
+- panda3d.ai (×1): not an answer: A Panda3D Python module, not a file format.
+- panda3d.ai AIBehaviors (×1): not an answer: A Panda3D AI class, not a file format.
+- panda3d.bullet (×1): not an answer: A Panda3D physics module, not a file format.
+- panda3d.bullet BulletAllHitsRayResult (×1): not an answer: A Panda3D physics class, not a file format.
+- panda3d.core (×1): not an answer: A Panda3D core module, not a file format.
+- panda3d.core AdaptiveLru (×1): not an answer: A Panda3D caching class, not a file format.
+- panda3d.direct (×1): not an answer: A Panda3D module, not a file format.
+- panda3d.direct CConnectionRepository (×1): not an answer: A Panda3D networking class, not a file format.
+- panda3d.egg (×1): **to the Inbox** as Panda3D EGG (race): EGG is Panda3D's text-based 3D scene and model format (.egg).
+- panda3d.egg EggAnimData (×1): not an answer: EggAnimData is a Panda3D class, not a file format.
+- panda3d.fx (×1): not an answer: panda3d.fx is a Panda3D Python module for rendering effects, not a file format.
+- panda3d.fx CylindricalLens (×1): not an answer: CylindricalLens is a Panda3D effect class, not a file format.
+- panda3d.net (×1): not an answer: panda3d.net is a Panda3D Python networking module, not a file format.
+- panda3d.net BufferedDatagramConnection (×1): not an answer: BufferedDatagramConnection is a Panda3D networking class, not a file format.
+- panda3d.ode (×1): not an answer: panda3d.ode is a Panda3D physics binding module, not a file format.
+- panda3d.ode DxBody (×1): not an answer: DxBody is an ODE physics body class, not a file format.
+- panda3d.physics (×1): not an answer: panda3d.physics is a Panda3D Python module, not a file format.
+- panda3d.physics ActorNode (×1): not an answer: ActorNode is a Panda3D physics class, not a file format.
+- panda3d.skel (×1): not an answer: panda3d.skel is a Panda3D Python module for skeletal animation, not a file format.
+- panda3d.skel BasicSkel (×1): not an answer: BasicSkel is a Panda3D skeleton class, not a file format.
+- panda3d.vision (×1): not an answer: panda3d.vision is a Panda3D Python module, not a file format.
+- panda3d.vision ARToolKit (×1): not an answer: ARToolKit is a Panda3D vision class and library, not a file format.
+- panda3d.vrpn (×1): not an answer: panda3d.vrpn is a Panda3D Python module for VRPN device input, not a file format.
+- panda3d.vrpn VrpnClient (×1): not an answer: VrpnClient is a Panda3D VRPN class, not a file format.
+- patch (×1): not an answer: A patch is a text diff file, not a 3D geometry format.
+- peptide sequences (×1): not an answer: Peptide sequences are biological data, not a 3D model format.
+- pfstream (×1): **to the Inbox** (judge unsure) as pfstream (heisenbug): I do not recognise pfstream as a 3D model format, so a reviewer should check it.
+- phoneme (×1): not an answer: A phoneme is a unit of speech sound, not a file format.
+- phylogenetic trees (×1): not an answer: Phylogenetic trees are biological diagrams, not a 3D model format.
+- pifstream (×1): not an answer: pifstream is a stream class name, not a 3D model format.
+- pixel (×1): not an answer: A pixel is a picture element, not a 3D model format.
+- pixels (×1): not an answer: Pixels are picture elements, not a 3D model format.
+- plain text (×1): not an answer: Plain text is not a 3D geometry, scene, or animation format.
+- playlist (×1): not an answer: A playlist is a list of media items, not a 3D file format.
+- plist (×1): not an answer: Apple property lists store settings and metadata, not 3D geometry, scenes, or animation.
+- png (×1): not an answer: PNG is a 2D raster image format and does not store 3D geometry.
+- pofstream (×1): not an answer: Misspelling of ofstream, a C++ stream class, not a file format.
+- point of interest (×1): not an answer: A general term for a location, not a file format.
+- private key (×1): not an answer: A cryptographic secret, not a 3D file format.
+- procreate (×1): not an answer: Procreate is an iPad painting app; its .procreate files are for 2D art, not 3D models.
+- programming languages (×1): not an answer: A general category, not a file format.
+- protein (×1): not an answer: A biological molecule; the related format is PDB, but 'protein' itself is not one.
+- public key (×1): not an answer: A cryptographic value, not a 3D file format.
+- quality standards (×1): not an answer: A general concept, not a file format.
+- read-only memory (×1): not an answer: A hardware memory type, not a file format.
+- readme (×1): not an answer: A plain documentation file, not a 3D file format.
+- relationship (×1): not an answer: A general concept, including database relationships, not a file format.
+- reliable sources (×1): not an answer: A general concept, not a file format.
+- removed (×1): not an answer: A word, not a file format.
+- run-length encoding (×1): not an answer: A compression technique, not a 3D file format.
+- schematics (×1): not an answer: Diagrams in general; circuit schematic files are not 3D model formats.
+- scholar (×1): not an answer: A person or the Google Scholar service, not a file format.
+- scripting (×1): not an answer: A general activity, not a file format.
+- second life (×1): not an answer: Second Life is a virtual world platform, not a file format.
+- sequence assembly (×1): not an answer: A bioinformatics process, not a file format.
+- shapefile (×1): **to the Inbox** as Shapefile (race): Esri Shapefile is a named geometry format that supports 3D (Z) coordinate types, though it is mainly used for GIS data.
+- shared library (×1): not an answer: A compiled code library, not a 3D file format.
+- shared object (×1): not an answer: A compiled ELF binary such as a .so file, not a 3D file format.
+- simulation (×1): not an answer: A general concept, not a named 3D file format.
+- source code (×1): not an answer: A general concept, not a named 3D file format.
+- sparse matrices (×1): not an answer: A mathematical data structure, not a 3D file format.
+- split (×1): not an answer: A common word or command, not a 3D file format.
+- spreadsheet (×1): not an answer: A document type, not a named 3D file format.
+- spreadsheets (×1): not an answer: A document type, not a named 3D file format.
+- ssh-keygen (×1): not an answer: An OpenSSH key-generation tool, not a 3D file format.
+- static library (×1): not an answer: A compiled code archive, not a 3D file format.
+- subtitles (×1): not an answer: Text captions, not a 3D file format.
+- synthesis (×1): not an answer: A general concept, not a named 3D file format.
+- system-on-a-chip (×1): not an answer: A hardware category, not a 3D file format.
+- tab (×1): not an answer: A keyboard key or UI element, not a 3D file format.
+- tab-separated values (×1): not an answer: TSV is a plain-text tabular format, not a 3D format.
+- talk page (×1): not an answer: A wiki discussion page, not a 3D file format.
+- temporary file (×1): not an answer: A general concept, not a named 3D file format.
+- text file (×1): not an answer: A general category, not a named 3D file format.
+- theme (×1): not an answer: A UI styling concept, not a 3D file format.
+- this list (×1): not an answer: Page text, not a 3D file format.
+- var VARIATION = "cpp (×1): not an answer: A code fragment, not a 3D file format.
+- video file format (×1): not an answer: A generic category of video formats, not a named 3D file format.
+- wave (×1): not an answer: Usually means WAV audio; not a 3D format by this name.
+- waveform (×1): not an answer: A signal-shape concept, not a 3D file format.
+- web browsers (×1): not an answer: Software category, not a 3D file format.
+- write_bam_file (×1): not an answer: A function name, not a format name; the format it writes is BAM.
+- xel (×1): already added to the Inbox earlier in this run: I don't recognise this as a named 3D file format, so a reviewer should check.
+- yacc (×1): not an answer: Yacc is a parser generator (Yet Another Compiler-Compiler), not a 3D model file format.
+- zip (×1): not an answer: ZIP is a general-purpose archive container, not a named format for 3D geometry, scenes, or animation.
+- © 2026 Sharpened Productions (×1): not an answer: This is copyright page text, not a file format.

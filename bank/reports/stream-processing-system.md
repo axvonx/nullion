@@ -154,3 +154,21 @@ Bit Flip:
 | links | done | 18 |
 | precision | done | 36 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:16 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (33): Apache Edgent, Apache SAMOA, ArkFlow, AthenaX, Benthos, CapyMOA, FS2, FastStream, Fluvio, HStreamDB, LaminarDB, Maki Nage, NVIDIA DeepStream SDK, NebulaStream, Numaflow, Nussknacker, Onyx, PySAD, Quix Streams, SABER, SensorBee, Squall, StormCV, Streamparse, Streamz, Summingbird, Swave, Tigon, WindFlow, eKuiper, MUPD8, StreamDM, Teknek.
+- Folded into an existing answer as an alias (2): Apache Spark Streaming -> Spark Structured Streaming, Heron -> Apache Heron.
+- Rejected to design/inbox-rejected/stream-processing-system.md: 7.
+- Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Apache StreamPipes, Redpanda Connect, Trident-ML, Wingfoil, RaftLib, RapidMind, IBM Streams (SPL), BrookGPU, Streamiz.Kafka.Net, Samza-Luwak.
+- Folded into an existing answer as an alias (1): Microsoft Azure Stream Analytics -> Azure Stream Analytics.
+- Rejected to design/inbox-rejected/stream-processing-system.md: 5.
+- Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name).

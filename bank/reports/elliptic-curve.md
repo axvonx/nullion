@@ -152,3 +152,21 @@ Bit Flip:
 | links | done | 21 |
 | precision | done | 15 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:09 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): ANSSI FRP256v1, E-222, M-511, NIST P-224.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/elliptic-curve.md: 2.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:02 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): sect163r1, secp160k1, secp160r1, secp160r2, GC256A, GC256B, GC256C, GC256D, GC512A, GC512B, GC512C.
+- Folded into an existing answer as an alias (6): brainpoolP256r1tls13 -> brainpoolP256r1, brainpoolP384r1tls13 -> brainpoolP384r1, x25519 -> Curve25519, x448 -> Curve448, curveSM2 -> SM2, Ed448-Goldilocks -> Curve448.
+- Rejected to design/inbox-rejected/elliptic-curve.md: 97.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,462 @@
+[
+ {
+  "name": "Baby Pac-Man",
+  "a": {
+   "name": "Baby Pac-Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Baby Pac-Man (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pac & Pal",
+  "a": {
+   "name": "Pac & Pal",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pac & Pal (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Galaga '88",
+  "a": {
+   "name": "Galaga '88",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Galaga '88 (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": {
+   "name": "Galaga '88",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Galaga '88 (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Gaplus",
+  "a": {
+   "name": "Gaplus",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gaplus (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dig Dug II",
+  "a": {
+   "name": "Dig Dug II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dig Dug II (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Asteroids Deluxe",
+  "a": {
+   "name": "Asteroids Deluxe",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Asteroids Deluxe (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Space Wars",
+  "a": {
+   "name": "Space Wars",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Space Wars (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Red Baron",
+  "a": {
+   "name": "Red Baron",
+   "aliases": [
+    "Red Baron (1981 video game)"
+   ],
+   "judge": "race",
+   "evidence": "Red Baron (1981 video game) (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Major Havoc",
+  "a": {
+   "name": "Major Havoc",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Major Havoc (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Millipede",
+  "a": {
+   "name": "Millipede",
+   "aliases": [
+    "Millipede (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Millipede (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Pole Position II",
+  "a": {
+   "name": "Pole Position II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pole Position II (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Virtua Fighter 2",
+  "a": {
+   "name": "Virtua Fighter 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virtua Fighter 2 (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dance Dance Revolution",
+  "a": {
+   "name": "Dance Dance Revolution",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Dance Dance Revolution (2013 video game) (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beatmania III",
+  "a": {
+   "name": "Beatmania III",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beatmania III (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Choplifter",
+  "a": {
+   "name": "Choplifter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Choplifter (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Space Harrier",
+  "a": {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Harrier (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "b": {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Space Harrier (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sega Rally Championship",
+  "a": {
+   "name": "Sega Rally Championship",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sega Rally Championship (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dragon Buster",
+  "a": {
+   "name": "Dragon Buster",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dragon Buster (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ordyne",
+  "a": {
+   "name": "Ordyne",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ordyne (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Splatterhouse",
+  "a": {
+   "name": "Splatterhouse",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Splatterhouse (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wonder Boy",
+  "a": {
+   "name": "Wonder Boy",
+   "aliases": [
+    "Wonder Boy (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Wonder Boy (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zero Wing",
+  "a": {
+   "name": "Zero Wing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Zero Wing (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Time Pilot '84",
+  "a": {
+   "name": "Time Pilot '84",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Time Pilot '84 (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crazy Kong",
+  "a": {
+   "name": "Crazy Kong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Crazy Kong (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Star Castle",
+  "a": null,
+  "b": {
+   "name": "Star Castle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Star Castle (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Virtua Racing",
+  "a": null,
+  "b": {
+   "name": "Virtua Racing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virtua Racing (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Crazy Taxi",
+  "a": null,
+  "b": {
+   "name": "Crazy Taxi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crazy Taxi (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tekken 3",
+  "a": null,
+  "b": {
+   "name": "Tekken 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tekken 3 (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Dance Dance Revolution A",
+  "a": null,
+  "b": {
+   "name": "Dance Dance Revolution A",
+   "aliases": [
+    "DDR A"
+   ],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution A (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Beatmania IIDX",
+  "a": null,
+  "b": {
+   "name": "Beatmania IIDX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beatmania IIDX (video game) (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Golden Axe: The Duel",
+  "a": null,
+  "b": {
+   "name": "Golden Axe: The Duel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golden Axe: The Duel (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Super Hang-On",
+  "a": null,
+  "b": {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Hang-On (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Sega Rally 2",
+  "a": null,
+  "b": {
+   "name": "Sega Rally 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sega Rally 2 (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Final Lap",
+  "a": null,
+  "b": {
+   "name": "Final Lap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Final Lap 2 (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Spy Hunter II",
+  "a": null,
+  "b": {
+   "name": "Spy Hunter II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spy Hunter II (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Super Sprint",
+  "a": null,
+  "b": {
+   "name": "Super Sprint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Sprint (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Space Fury",
+  "a": null,
+  "b": {
+   "name": "Space Fury",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Fury (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Speed Freak",
+  "a": null,
+  "b": {
+   "name": "Speed Freak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speed Freak (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Thunder Blade",
+  "a": null,
+  "b": {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thunder Blade (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Tower of Druaga",
+  "a": null,
+  "b": {
+   "name": "Tower of Druaga",
+   "aliases": [
+    "The Tower of Druaga"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Tower of Druaga (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

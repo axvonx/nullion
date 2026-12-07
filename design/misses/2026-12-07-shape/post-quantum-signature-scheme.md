@@ -1,0 +1,566 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## post-quantum-signature-scheme · Name a post-quantum signature scheme
+- -DBUILD_SHARED_LIBS=ON · ×1
+- 0rlych1kk4/round3@3965b56 · ×1
+- 1,852 Commits · ×1
+- 3WISE by Daniel Smith-Tone [ 90 ] · ×1
+- AIMer [ 101 ] · ×1
+- ALGORITHMS.md · ×1
+- ALTEQ [ 103 ] · ×1
+- About CSRC Expand or Collapse · ×1
+- About NIST About Us Leadership · ×1
+- About Us · ×1
+- About our project · ×1
+- About our project News · ×1
+- Accessibility · ×1
+- Acknowledgements · ×1
+- Actions CI/CD and automation · ×1
+- Actively maintained · ×1
+- Activities & Products · ×1
+- Activity · ×1
+- Advanced Encryption Standard process · ×1
+- Advanced communications · ×1
+- Algorithm family · ×1
+- Algorithms · ×1
+- Algorithms BIKE · ×1
+- All Features · ×1
+- All Public Drafts · ×1
+- All Topics · ×1
+- Anthropic · ×1
+- Applications · ×1
+- Applications and protocols · ×1
+- Applications and protocols TLS · ×1
+- Applied Cybersecurity Division · ×1
+- Authenticated encryption · ×1
+- Authentication protocol · ×1
+- BIG QUAKE · ×1
+- BIKE [ 46 ] · ×1
+- Benchmarking · ×1
+- Bioscience · ×1
+- Biscuit [ 91 ] · ×1
+- Biscuit by Charles Bouillaguet [ 113 ] · ×1
+- Block cipher · ×1
+- Books · ×1
+- Braid group · ×1
+- Branches · ×1
+- Budget & Planning · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Buildings and construction · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C API documentation · ×1
+- C example code · ×1
+- C example code Encapsulation and decapsulation · ×1
+- CAESAR Competition · ×1
+- CHIPS for America Initiative · ×1
+- CMS and S/MIME · ×1
+- CMake Tools · ×1
+- CMake/CMakeDependentOption.cmake · ×1
+- CMakeLists.txt · ×1
+- CNST NanoFab · ×1
+- CODE_OF_CONDUCT.md · ×1
+- CONFIGURE.md · ×1
+- CONTRIBUTING.md · ×1
+- CONTRIBUTORS · ×1
+- CROSS [ 79 ] · ×1
+- CROSS-signature/CROSS-lib-oqs@ce9933c · ×1
+- CRYPTOGAMS license · ×1
+- CRYSTALS-Dilithium [ 39 ] · ×1
+- CRYSTALS-Kyber [ 39 ] · ×1
+- CSRC MENU · ×1
+- CSWP · ×1
+- Calibration Services · ×1
+- Call for Proposals · ×1
+- Careers Student programs · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Chemistry · ×1
+- Chemistry WebBook · ×1
+- Classic McEliece · ×1
+- Classic McEliece + NTS- KEM · ×1
+- Classical cipher · ×1
+- Claude Mythos · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Commerce.gov · ×1
+- Communications Technology Laboratory · ×1
+- Community · ×1
+- Community Forum · ×1
+- Compact LWE · ×1
+- Company About · ×1
+- Computer Security Division · ×1
+- Computer Security Resource Center · ×1
+- Conference Papers · ×1
+- Congressionally Identified Project Program · ×1
+- Contributing · ×1
+- Contributing Guide · ×1
+- Contributors to liboqs · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Copyright & Disclaimers · ×1
+- Copyrights · ×1
+- Cross compilation · ×1
+- Cryptographic Technology · ×1
+- Cryptographic Technology Group · ×1
+- Cryptographic hash function · ×1
+- Cryptographic nonce · ×1
+- Cryptographic primitive · ×1
+- Cryptographic protocol · ×1
+- Cryptographic protocol Authentication protocol · ×1
+- Cryptographically secure pseudorandom number generator · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cybersecurity and Privacy · ×1
+- Cybersecurity and Privacy Applications · ×1
+- DAGS by Elise Barelli and Alain Couvreur [ 30 ] · ×1
+- DRS by Yang Yu and Léo Ducas [ 29 ] · ×1
+- Daniel J. Bernstein · ×1
+- Data Chemistry WebBook · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Digital signature · ×1
+- Ding Key Exchange · ×1
+- Discrete logarithm · ×1
+- Discrete logarithm cryptography · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Documentation · ×1
+- Drafts for Public Comment · ×1
+- ECDH X25519 · ×1
+- EHTv3 and EHTv4 · ×1
+- EMBLEM and R.EMBLEM · ×1
+- EagleSign by Mehdi Tibouchi [ 104 ] · ×1
+- EdDSA Ed25519 · ×1
+- Edon-K by Matthieu Lequesne and Jean-Pierre Tillich [ 31 ] · ×1
+- Educational Resources · ×1
+- ElGamal signature scheme · ×1
+- Electronics · ×1
+- Elliptic-curve cryptography · ×1
+- Email List · ×1
+- Encapsulation and decapsulation · ×1
+- End-to-end encryption · ×1
+- Engineering Laboratory · ×1
+- Enhanced pqsigRM · ×1
+- Enterprises · ×1
+- Environment · ×1
+- Environmental Policy · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events · ×1
+- Events & webinars · ×1
+- Example Files · ×1
+- Explore Trending repos · ×1
+- External users of OQS · ×1
+- FAEST HAWK* MAYO · ×1
+- FAEST [ 102 ] · ×1
+- FALCON [ 45 ] · ×1
+- FIPS · ×1
+- FOIA · ×1
+- Facebook · ×1
+- Feature Stories · ×1
+- Feedback · ×1
+- Fiat–Shamir heuristic · ×1
+- Final Pubs · ×1
+- Financial services · ×1
+- Forensic science · ×1
+- Fork 829 · ×1
+- FrodoKEM · ×1
+- FrodoKEM [ 40 ] · ×1
+- FuLeeca [ 80 ] · ×1
+- FuLeeca by Felicitas Hörmann and Wessel van Woerden [ 115 ] · ×1
+- GOVERNANCE.md · ×1
+- Garlic routing · ×1
+- GeMSS [ 53 ] · ×1
+- Getting started · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Glossary · ×1
+- Government · ×1
+- Guess Again · ×1
+- Guess Again by Lorenz Panny [ 22 ] · ×1
+- HAETAE [ 73 ] · ×1
+- HAWK [ 74 ] · ×1
+- HK17 by Daniel J. Bernstein and Tanja Lange [ 25 ] · ×1
+- HQC [ 47 ] · ×1
+- Hardware Security Group · ×1
+- Harvest now · ×1
+- Hash function · ×1
+- Hash function Cryptographic hash function · ×1
+- Hash-Based Signatures · ×1
+- Hash-based cryptography · ×1
+- Healthcare · ×1
+- History NIST Digital Archives · ×1
+- History of cryptography · ×1
+- HuFu [ 75 ] · ×1
+- HuFu by Markku-Juhani O. Saarinen [ 123 ] · ×1
+- IEEE P1363 · ×1
+- IR · ×1
+- ITL Bulletins · ×1
+- Identity-based cryptography · ×1
+- Image Gallery · ×1
+- Information Quality Standards · ×1
+- Information Technology Laboratory · ×1
+- Information technology · ×1
+- Information-theoretic security · ×1
+- Infrastructure · ×1
+- Insecure channel · ×1
+- Insights · ×1
+- Instagram · ×1
+- Integer factorization · ×1
+- Integrations · ×1
+- Issues 110 · ×1
+- Journal Articles · ×1
+- Just the Docs · ×1
+- Key derivation function · ×1
+- Key encapsulation mechanisms · ×1
+- Key exchange · ×1
+- Key generator · ×1
+- Key schedule · ×1
+- Key size · ×1
+- Key stretching · ×1
+- Key-based routing · ×1
+- LESS [ 81 ] · ×1
+- LESS by the LESS team · ×1
+- LICENSE.txt · ×1
+- LUOV [ 54 ] · ×1
+- Laboratories · ×1
+- Laboratory Accreditation · ×1
+- Laboratory Programs · ×1
+- Language wrappers · ×1
+- Lattice-based cryptography · ×1
+- Lattice/SVP/CVP / LWE / SIS · ×1
+- Laws & Regulations · ×1
+- Leadership · ×1
+- Learning with errors · ×1
+- License & Patents · ×1
+- Limitations and Security · ×1
+- Limitations and Security Platform limitations · ×1
+- LinkedIn · ×1
+- Linkedin · ×1
+- Linux Foundation · ×1
+- Linux and Mac · ×1
+- MAYO [ 93 ] · ×1
+- MEDS [ 82 ] · ×1
+- MIRA [ 84 ] · ×1
+- MQDSS [ 55 ] · ×1
+- MQOM [ 86 ] · ×1
+- Mailing List · ×1
+- Major Programs · ×1
+- Major Programs CHIPS for America Initiative · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Manufacturing Extension Partnership · ×1
+- Manufacturing USA · ×1
+- Material Measurement Laboratory · ×1
+- Materials · ×1
+- Mathematics and statistics · ×1
+- Measurements and Standards · ×1
+- Media Contacts · ×1
+- Message authentication code · ×1
+- Metrology · ×1
+- MiRitH [ 85 ] · ×1
+- Migration to Post-Quantum Cryptography | NCCoE · ×1
+- Mix network · ×1
+- NIST Center for Neutron Research · ×1
+- NIST Digital Archives · ×1
+- NIST Headquarters · ×1
+- NIST IR 8610 · ×1
+- NIST In Focus · ×1
+- NIST Internal Report · ×1
+- NIST Museum · ×1
+- NIST Research Library · ×1
+- NIST and the Nobel · ×1
+- NIST hash function competition · ×1
+- NIST's official Website on the standardization process · ×1
+- NSA Suite B · ×1
+- NTRU Prime · ×1
+- NTRU Prime [ 42 ] · ×1
+- NTRU-Prime · ×1
+- NTRUEncrypt [ 15 ] · ×1
+- NTS-KEM [ 50 ] · ×1
+- Naccache–Stern knapsack cryptosystem · ×1
+- Nanotechnology · ×1
+- National Cybersecurity Center of Excellence · ×1
+- National Initiative for Cybersecurity Education · ×1
+- National Vulnerability Database · ×1
+- Neutron research · ×1
+- NewHope [ 41 ] · ×1
+- News & Events News · ×1
+- News & Updates · ×1
+- No Fear Act Policy · ×1
+- No active maintenance · ×1
+- Non-commutative cryptography · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OQS tier · ×1
+- OQS_ALGS_ENABLED · ×1
+- Odd Manhattan · ×1
+- Office of Advanced Manufacturing · ×1
+- Office of Weights and Measures · ×1
+- Onion routing · ×1
+- Open Quantum Safe · ×1
+- OpenPGP card · ×1
+- OpenSSL 3 Provider · ×1
+- Organization Structure · ×1
+- Our Other Offices · ×1
+- Outline of cryptography · ×1
+- Overview · ×1
+- PERK [ 87 ] · ×1
+- PLATFORMS.md · ×1
+- PQC Standardization · ×1
+- PQCLAB-SNOVA/S@9b29c1e · ×1
+- PQCMayo/MAYO-C@74de637 · ×1
+- PQClean/PQClean@1eacfda · ×1
+- PQClean/PQClean@4c9e5a3 · ×1
+- PROV [ 94 ] · ×1
+- Partners · ×1
+- Performance excellence · ×1
+- Physical Measurement Laboratory · ×1
+- Physical Reference Data · ×1
+- Picnic [ 57 ] · ×1
+- Platform limitations · ×1
+- Post-Quantum Cryptography · ×1
+- Post-Quantum Cryptography Alliance · ×1
+- Post-Quantum Cryptography Standardization · ×1
+- Post-quantum cryptography · ×1
+- Post-quantum cryptography website · ×1
+- Post-quantum cryptography website by djb · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Privacy Program · ×1
+- Project Descriptions · ×1
+- Projects · ×1
+- Pseudorandom noise · ×1
+- Public safety · ×1
+- Public-key cryptography · ×1
+- Publications · ×1
+- Publications Expand or Collapse · ×1
+- Pull requests 48 · ×1
+- QC-MDPC KEM · ×1
+- QR-UOV [ 95 ] · ×1
+- Quality System · ×1
+- Quantum cryptography · ×1
+- Quantum information science · ×1
+- Quantum key distribution · ×1
+- Quickstart · ×1
+- Quickstart Linux and Mac · ×1
+- README.md · ×1
+- RELEASE.md · ×1
+- RQC [ 51 ] · ×1
+- RSA problem · ×1
+- RSS Feed · ×1
+- RVB by Lorenz Panny [ 23 ] · ×1
+- RYDE [ 88 ] · ×1
+- Raccoon [ 76 ] [ 77 ] · ×1
+- Random number generation · ×1
+- Random numbers · ×1
+- Report repository · ×1
+- Research · ×1
+- Research Projects · ×1
+- Research Test Beds · ×1
+- Resilience · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Rick Doble · ×1
+- Round 1 Additional Signatures · ×1
+- Round 2 Additional Signatures · ×1
+- Round 3 Additional Signatures · ×1
+- Round 3 candidates · ×1
+- SABER [ 43 ] · ×1
+- SDitH [ 89 ] · ×1
+- SECURITY.md · ×1
+- SIKE [ 56 ] · ×1
+- SNOVA [ 132 ] · ×1
+- SNOVA [ 96 ] · ×1
+- SNOVA by Yasuhiko Ikematsu and Rika Akiyama [ 128 ] · ×1
+- SPHINCS+ [ 52 ] · ×1
+- SQIsign [ 100 ] · ×1
+- SQUIRRELS [ 78 ] · ×1
+- SRTPI by Bo-Yin Yang [ 26 ] · ×1
+- Satirical submission · ×1
+- Science.gov · ×1
+- Scientific Integrity · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Sectors · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Secure Hash Algorithms · ×1
+- Secure channel · ×1
+- Security · ×1
+- Security & Privacy · ×1
+- Security Engineering and Risk Management · ×1
+- Security and quality 12 · ×1
+- Security policy · ×1
+- See all industries · ×1
+- Share ia Email · ×1
+- Share to Facebook · ×1
+- Share to LinkedIn · ×1
+- Share to X · ×1
+- Shared secret · ×1
+- Short integer solution problem · ×1
+- Sign up · ×1
+- Signature schemes · ×1
+- Signing and verification · ×1
+- Site Privacy · ×1
+- Skip to content · ×1
+- Skip to main content · ×1
+- Small and medium teams · ×1
+- Software · ×1
+- Software Security Group · ×1
+- Special Publications · ×1
+- Sponsors · ×1
+- Standard Reference Data · ×1
+- Standard Reference Instruments · ×1
+- Standard Reference Materials · ×1
+- Standardization of Additional Digital Signature Schemes · ×1
+- Standards · ×1
+- Standards.gov · ×1
+- Star 3.2k · ×1
+- Startups · ×1
+- Stateful signature schemes · ×1
+- Status Supported Algorithms Key encapsulation mechanisms · ×1
+- Storefront · ×1
+- Stream cipher · ×1
+- Student programs · ×1
+- Subliminal channel · ×1
+- Subscribe · ×1
+- Super intelligence · ×1
+- Supersingular elliptic curve isogeny · ×1
+- Support Customer support · ×1
+- Support limitations · ×1
+- Supported Algorithms · ×1
+- Symmetric-key algorithm · ×1
+- TUOV [ 97 ] · ×1
+- Tanja Lange · ×1
+- Technologies · ×1
+- Technology Partnerships Office · ×1
+- Three Bears · ×1
+- Three Bears [ 44 ] · ×1
+- Three-pass protocol · ×1
+- Time Services · ×1
+- Tools & Instruments · ×1
+- Topics Expand or Collapse · ×1
+- Training · ×1
+- Transportation · ×1
+- Trapdoor function · ×1
+- Trending repos · ×1
+- Tropical cryptography · ×1
+- Trust Center · ×1
+- Trusted timestamping · ×1
+- UOV [ 98 ] · ×1
+- USA.gov · ×1
+- Upstream maintenance · ×1
+- User Facilities · ×1
+- User Facilities NIST Center for Neutron Research · ×1
+- VOX [ 99 ] · ×1
+- VOX by Hiroki Furue and Yasuhiko Ikematsu [ 126 ] · ×1
+- Video Gallery · ×1
+- View all files · ×1
+- Vote.gov · ×1
+- Vulnerability Disclosure · ×1
+- WalnutDSA by Ward Beullens and Simon R. Blackburn [ 27 ] · ×1
+- Wave [ 83 ] · ×1
+- Web of trust · ×1
+- Webmaster · ×1
+- What We Do All Topics · ×1
+- Why GitHub · ×1
+- Work with NIST · ×1
+- Workshops and Timeline · ×1
+- X · ×1
+- XMSS/xmss-reference · ×1
+- Xifrat1-Sign.I by Lorenz Panny [ 107 ] · ×1
+- Zero-knowledge proofs · ×1
+- a common API for these algorithms · ×1
+- a test harness and benchmarking routines · ×1
+- additional digital signature proposals · ×1
+- awslabs/bike-kem · ×1
+- below · ×1
+- bhess/the-sqisign@bf37fc8 · ×1
+- by Matvei Kotov · ×1
+- cisco/hash-sigs · ×1
+- clang-format · ×1
+- clang-format-ignore · ×1
+- cpp · ×1
+- cryptography · ×1
+- digital signatures · ×1
+- djb · ×1
+- docs · ×1
+- docs/algorithms · ×1
+- documentation files for each algorithm · ×1
+- documented in CONFIGURE.md · ×1
+- eMLE-Sig 2.0 · ×1
+- facebook · ×1
+- faest-sign/faest-ref@6edd814 · ×1
+- first algorithms to be standardized · ×1
+- flake.lock · ×1
+- flake.nix · ×1
+- gitattributes · ×1
+- githooks · ×1
+- github · ×1
+- gitignore · ×1
+- govdelivery · ×1
+- https://csrc.nist.gov · ×1
+- https://lfprojects.org · ×1
+- in the Wiki · ×1
+- instagram · ×1
+- key encapsulation mechanisms · ×1
+- key-exchange-algorithms · ×1
+- lattice-based schemes · ×1
+- lattice-based-crypto · ×1
+- liboqs · ×1
+- liboqs Getting started · ×1
+- liboqs Overview · ×1
+- linkedin · ×1
+- microsoft/PQCrypto-LWEKE@a2f9dec · ×1
+- mqom/mqom-v3@df26239 · ×1
+- ninja uninstall can be run to remove all installation files · ×1
+- open-quantum-safe · ×1
+- openquantumsafe.org · ×1
+- openquantumsafe.org/ · ×1
+- openssh/openssh-portable · ×1
+- post-quantum cryptography · ×1
+- post-quantum-cryptography · ×1
+- post-quantum-enabled demos · ×1
+- pq RSA [ 20 ] [ 21 ] · ×1
+- pq-code-package/mldsa-native@834a90d · ×1
+- pq-code-package/mlkem-native@d1b2fe7 · ×1
+- pq-code-package/slhdsa-c@4745143 · ×1
+- pq-crystals/kyber@441c051 · ×1
+- pqNTRUSign [ 15 ] · ×1
+- pqc-hqc/hqc@06567cc · ×1
+- pqov/pqov@fac2ec1 · ×1
+- qTESLA [ 17 ] [ 18 ] · ×1
+- quantum-secure · ×1
+- requirements-linter.txt · ×1
+- requirements.in · ×1
+- requirements.txt · ×1
+- rss · ×1
+- rumdl.toml · ×1
+- scripts · ×1
+- sdith/sdith@ce7adf0 · ×1
+- see below · ×1
+- signature scheme · ×1
+- src · ×1
+- src/common/crypto/aes/aes*_ni.c · ×1
+- src/common/crypto/sha2/sha2_c.c · ×1
+- src/common/rand/rand_nist.c · ×1
+- src/kem/bike/additional · ×1
+- src/kem/classic_mceliece/pqclean_* · ×1
+- src/kem/ntru/pqclean_* · ×1
+- src/kem/ntruprime/sntrup761_openssh · ×1
+- src/sig/falcon/pqclean_*_aarch64 · ×1
+- src/sig/mayo/* · ×1
+- test_sig · ×1
+- tests · ×1
+- v t e Cryptography · ×1
+- v t e Public-key cryptography · ×1
+- wiki · ×1
+- youtube · ×1
+- zephyr · ×1
+

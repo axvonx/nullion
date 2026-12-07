@@ -1,0 +1,1205 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## mobile-operating-system · Name a smartphone or mobile operating system
+- /e/OS · ×1
+- 0G · ×1
+- 0xFFFF · ×1
+- 1G · ×1
+- 2-in-1 PCs · ×1
+- 2020-Q3 · ×1
+- 2020-Q4 · ×1
+- 2G · ×1
+- 2nd generation Apple TV · ×1
+- 3.5G · ×1
+- 3D Touch · ×1
+- 3D phone · ×1
+- 3G · ×1
+- 3G adoption · ×1
+- 4.5G · ×1
+- 4G · ×1
+- 5G · ×1
+- 64-bit · ×1
+- 6G · ×1
+- 7th generation iPad · ×1
+- A1210 · ×1
+- A1600 · ×1
+- A760 · ×1
+- AC-3 · ×1
+- AC-4 · ×1
+- API · ×1
+- APIs · ×1
+- ARC · ×1
+- ARChon · ×1
+- ARM · ×1
+- ARMv8-A · ×1
+- ASUS Nexus 7 · ×1
+- AT&T · ×1
+- Aakash · ×1
+- About · ×1
+- Access Co · ×1
+- Accessibility · ×1
+- Accessories · ×1
+- Acer Aspire One · ×1
+- Active · ×1
+- ActiveSync · ×1
+- Ad blockers · ×1
+- Adam · ×1
+- Addresses links to maps · ×1
+- Agenda VR3 · ×1
+- AirDrop · ×1
+- AirPlay · ×1
+- AirPrint · ×1
+- Alcatel · ×1
+- Alcatel Mobile · ×1
+- Alcatel One Touch Fire · ×1
+- Alishams Hassam · ×1
+- Alpine Linux · ×1
+- Amazfit OS Zepp OS · ×1
+- Amazon Appstore · ×1
+- Amazon Kindle · ×1
+- Amazon.com · ×1
+- Analogue : · ×1
+- Anbernic RG531 · ×1
+- Anbox · ×1
+- Android 3.0 · ×1
+- Android 4.0 · ×1
+- Android 5.0 "Lollipop · ×1
+- Android 7.0 "Nougat · ×1
+- Android 8.0 "Oreo · ×1
+- Android Go · ×1
+- Android devices · ×1
+- Android devices rooting · ×1
+- Android kernel · ×1
+- Android version history · ×1
+- AndroidChroot · ×1
+- Apache 2.0 · ×1
+- App · ×1
+- App Store · ×1
+- App groups · ×1
+- AppGallery · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Apple Pay · ×1
+- Apple TV · ×1
+- Apple TV 4th generation · ×1
+- Apple Watch · ×1
+- Apple Watch Series 3 · ×1
+- Apple Watch Series 4 · ×1
+- Apple Watch Series 5 · ×1
+- Apps · ×1
+- Arch Linux · ×1
+- Arch Linux ARM · ×1
+- Architectures · ×1
+- Archos PMA400 · ×1
+- Arduino · ×1
+- Arduino Uno Q · ×1
+- ArkTS · ×1
+- Ars Technica · ×1
+- AsteroidOS · ×1
+- Asus Routers · ×1
+- Asus Tinker Board · ×1
+- Atari VCS · ×1
+- Atom · ×1
+- Attachments · ×1
+- Audio playback · ×1
+- Averatec Buddy · ×1
+- B2G OS · ×1
+- BQ · ×1
+- BQ Aquaris E4.5 · ×1
+- BRICS · ×1
+- BSD 3-clause · ×1
+- BSD 3-clause license · ×1
+- BT Home Hub · ×1
+- Baidu · ×1
+- Baidu Yi · ×1
+- Banking · ×1
+- Bar · ×1
+- BeagleBoard · ×1
+- Being mainlined · ×1
+- Ben NanoNote · ×1
+- Beta · ×1
+- Bing · ×1
+- Bixby Vision · ×1
+- BlackBerry · ×1
+- BlackBerry Classic · ×1
+- BlackBerry Priv · ×1
+- BlackBerry thumb · ×1
+- Blink · ×1
+- Blogging · ×1
+- Blue Systems · ×1
+- Bluetooth · ×1
+- Bluetooth keyboard · ×1
+- Boot loader · ×1
+- Box breaking · ×1
+- Browser Reader Mode · ×1
+- Browser extensions · ×1
+- Browser file upload · ×1
+- Browser find on page · ×1
+- Browser form navigation · ×1
+- Browser save any file · ×1
+- Browser save page · ×1
+- Browser undo close tab · ×1
+- Browser–email save PDFs · ×1
+- Buffalo AirStation · ×1
+- Buffalo LinkStation · ×1
+- Build systems · ×1
+- Bus error · ×1
+- C · ×1
+- C++ · ×1
+- CAANOO · ×1
+- CE Workgroup · ×1
+- CPU · ×1
+- CRAS · ×1
+- Call log duration · ×1
+- Call recorder · ×1
+- Camera phone · ×1
+- Canonical · ×1
+- Canonical Ltd · ×1
+- Capyloon · ×1
+- Car phone · ×1
+- Carrier IQ · ×1
+- Category · ×1
+- CategoryPhone · ×1
+- Chai · ×1
+- Channel capacity · ×1
+- Charms · ×1
+- Cherry Mobile · ×1
+- Cherry OS · ×1
+- Cherrypal · ×1
+- ChromeOS · ×1
+- ChromeOS ChromeOS Flex · ×1
+- ChromeOS Flex · ×1
+- ChromiumOS · ×1
+- ChrootOnAndroid · ×1
+- Chumby · ×1
+- Classmate PC · ×1
+- Clockwork OS · ×1
+- Cloud computing · ×1
+- CloudBook · ×1
+- ColorOS · ×1
+- Comics · ×1
+- Command-line interface · ×1
+- Comments · ×1
+- Commerce · ×1
+- Comparison · ×1
+- Compilers · ×1
+- Components · ×1
+- Computer network · ×1
+- Computers · ×1
+- Consoles · ×1
+- Contact · ×1
+- Contact groups · ×1
+- Content · ×1
+- Context switch · ×1
+- Contributions · ×1
+- Control Center · ×1
+- Control block · ×1
+- Cooperative · ×1
+- Cordia · ×1
+- Core data missing sync · ×1
+- Culture · ×1
+- Current version · ×1
+- Custom SMS/MMS tones · ×1
+- Custom ringtones · ×1
+- Cut · ×1
+- DBox2 · ×1
+- DLNA · ×1
+- DRM · ×1
+- DRM -free [ 26 ] · ×1
+- Danger · ×1
+- Danger Hiptop · ×1
+- Danny Colin · ×1
+- Darwin · ×1
+- Datalight ROM-DOS · ×1
+- Dates links to calendar · ×1
+- Dating · ×1
+- David Derby · ×1
+- DebConf · ×1
+- DebConf12 BoF · ×1
+- DebConf17 BoF · ×1
+- DebConf18 BoF · ×1
+- DebiaN900 · ×1
+- Debian · ×1
+- Debian GNU/Linux · ×1
+- Debian Kit · ×1
+- DeforaOS · ×1
+- Defragmentation · ×1
+- Defunct · ×1
+- Dell · ×1
+- Desktop sync · ×1
+- Developed by · ×1
+- Development · ×1
+- Development version · ×1
+- Device driver · ×1
+- Device file · ×1
+- Devices · ×1
+- Devuan · ×1
+- Didier Raboud · ×1
+- Digital : · ×1
+- Dingoo A320 · ×1
+- Discontinued · ×1
+- Disk · ×1
+- Distributed · ×1
+- Distribution · ×1
+- Do not disturb mode · ×1
+- Doel · ×1
+- DragonBox Pyra · ×1
+- Dragonbox Pyra · ×1
+- Dreambox · ×1
+- Driving safety · ×1
+- Drobo · ×1
+- Droid · ×1
+- Droid 4 XT894 · ×1
+- DuckDuckGo · ×1
+- E-TEN · ×1
+- E17 · ×1
+- E680i · ×1
+- EMUI · ×1
+- EPOC32 · ×1
+- EXP · ×1
+- Ecosia · ×1
+- Edit template data · ×1
+- Eee Box · ×1
+- Eee PC · ×1
+- Electronic waste · ×1
+- Elonex ONE · ×1
+- Elonex ONE / ONEt · ×1
+- Email · ×1
+- Embedded · ×1
+- Emdebian · ×1
+- Emoji · ×1
+- Emoji support · ×1
+- EncroChat · ×1
+- End-to-end encrypted · ×1
+- Enlightenment · ×1
+- Environment and health · ×1
+- Ericsson · ×1
+- Ericsson R380 · ×1
+- European Union · ×1
+- Eva Ramon · ×1
+- Events · ×1
+- Evercade · ×1
+- Evercade EXP · ×1
+- Evercade VS · ×1
+- Exif · ×1
+- Exokernel · ×1
+- ExpidusOS · ×1
+- External power supply · ×1
+- F-Droid · ×1
+- FIC · ×1
+- FLAC · ×1
+- FSO · ×1
+- FaceTime · ×1
+- Facebook · ×1
+- FairPlay · ×1
+- Fairphone · ×1
+- Fairphone 2 · ×1
+- Fairphone 3 · ×1
+- Fairphone 3+ · ×1
+- Fairphone 4 · ×1
+- Fairphone 5 · ×1
+- Fairphone 6 · ×1
+- Fall Creators Update · ×1
+- Fastboot · ×1
+- Feature · ×1
+- Feature phone · ×1
+- Features · ×1
+- February · ×1
+- Fedora · ×1
+- Fedora Mobility · ×1
+- File attribute · ×1
+- File manager · ×1
+- File system · ×1
+- File system Virtual · ×1
+- FindPage · ×1
+- Fira OS · ×1
+- Firefox OS B2G OS · ×1
+- Flip · ×1
+- Fold · ×1
+- Forensic engineering · ×1
+- Form factors · ×1
+- Foxconn · ×1
+- Free and open-source · ×1
+- FreeBSD · ×1
+- FreeRTOS · ×1
+- FreeRunner · ×1
+- Frequencies · ×1
+- FrontPage · ×1
+- FuriPhone FLX1 · ×1
+- FydeOS · ×1
+- GCW Zero · ×1
+- GNOME · ×1
+- GNOME Software · ×1
+- GNU · ×1
+- GNU / Linux · ×1
+- GO Corp · ×1
+- GP2X · ×1
+- GP2X Wiz · ×1
+- GPD Pocket · ×1
+- GPE · ×1
+- GPE Palmtop Environment · ×1
+- GPL · ×1
+- GPLv2 · ×1
+- GPLv3 · ×1
+- GPU · ×1
+- GPU accelerated GUI · ×1
+- GSM · ×1
+- GSM isolated · ×1
+- GSM services · ×1
+- GStreamer · ×1
+- GTA04 · ×1
+- GTK · ×1
+- GUI · ×1
+- Gaia · ×1
+- Galaxy S · ×1
+- Gambling · ×1
+- Game Gadget · ×1
+- Gaming · ×1
+- GeeksPhone · ×1
+- GeeksPhone Keon · ×1
+- GeeksPhone Peak · ×1
+- GeeksPhone Peak+ · ×1
+- GeeksPhone Revolution · ×1
+- Geeksphone Peak · ×1
+- Gemini · ×1
+- Gemini PDA · ×1
+- General · ×1
+- General Magic · ×1
+- General operation · ×1
+- Generations · ×1
+- Gentoo · ×1
+- Geoworks · ×1
+- GerdaOS · ×1
+- Gesture text input · ×1
+- Gigabyte M912 · ×1
+- Glacier · ×1
+- Go · ×1
+- Google · ×1
+- Google Assistant · ×1
+- Google Cast · ×1
+- Google Chrome · ×1
+- Google Cloud Print · ×1
+- Google I/O · ×1
+- Google Lens · ×1
+- Google Maps · ×1
+- Google Messages · ×1
+- Google Pixel 3a · ×1
+- Google Play · ×1
+- Google Play Services · ×1
+- Google Play Store · ×1
+- Google Wallet · ×1
+- Google accounts · ×1
+- Googlebook OS · ×1
+- Greenphone · ×1
+- Groups · ×1
+- Guest mode · ×1
+- Guided Access · ×1
+- Guido Günther · ×1
+- Gumstix · ×1
+- H.263 · ×1
+- H.264 · ×1
+- HAL · ×1
+- HDR · ×1
+- HDR photos option · ×1
+- HERE Maps · ×1
+- HMD Global · ×1
+- HP · ×1
+- HP Dev One · ×1
+- HP Mini 1000 · ×1
+- HP Mini 1000 / 2133 · ×1
+- HP Pre 3 · ×1
+- HTC · ×1
+- HTC Dream · ×1
+- HTC Nexus One · ×1
+- HTC Sense · ×1
+- HTML5 · ×1
+- HTTP Live Streaming · ×1
+- Halium · ×1
+- Handheld consoles · ×1
+- Handhelds · ×1
+- HarmonyOS NEXT · ×1
+- HarmonyOS Next · ×1
+- Hauppauge MediaMVP · ×1
+- Health · ×1
+- Heimdall · ×1
+- HelpContents · ×1
+- Here WeGo · ×1
+- HiOS · ×1
+- Hildon · ×1
+- Hobbyist · ×1
+- Home screen · ×1
+- HongMeng Kernel · ×1
+- Honor · ×1
+- Howto · ×1
+- Huawei · ×1
+- Huawei Band OS · ×1
+- Hybrid · ×1
+- HyperOS · ×1
+- IBM LinuxONE · ×1
+- IBM Simon · ×1
+- ILiad · ×1
+- IMAP · ×1
+- IOS 10 · ×1
+- IOS 11 · ×1
+- IOS 12 · ×1
+- IOS 13 · ×1
+- IOS 14 · ×1
+- IOS 15 · ×1
+- IOS 16 · ×1
+- IOS 17 · ×1
+- IOS 18 · ×1
+- IOS 26 · ×1
+- IOS 27 · ×1
+- IOS 4 · ×1
+- IOS 5 · ×1
+- IOS 6 · ×1
+- IOS 7 · ×1
+- IOS 8 · ×1
+- IOS 9 · ×1
+- IOS version history · ×1
+- IPadOS 13 · ×1
+- IPadOS 14 · ×1
+- IPadOS 15 · ×1
+- IPadOS 16 · ×1
+- IPadOS 17 · ×1
+- IPadOS 18 · ×1
+- IPadOS 26 · ×1
+- IPadOS 27 · ×1
+- IPhone OS 1 · ×1
+- IPhone OS 2 · ×1
+- IPhone OS 3 · ×1
+- Ida Boustead · ×1
+- In-Vehicle Infotainment · ×1
+- Indus Appstore · ×1
+- Inferno · ×1
+- Info · ×1
+- Information appliance · ×1
+- Inode · ×1
+- Inspiron Mini · ×1
+- Instant messaging · ×1
+- Intel · ×1
+- Intel Management Engine · ×1
+- Intellivision Amico · ×1
+- Internet tablets · ×1
+- Interrupt · ×1
+- Itel Mobile · ×1
+- JS · ×1
+- Japanese culture · ×1
+- Java · ×1
+- Java 2 Micro Edition · ×1
+- JavaScript · ×1
+- JingOS · ×1
+- Jolla · ×1
+- Jolla Phone · ×1
+- Jolla smartphone · ×1
+- JonasSmedegaard · ×1
+- JooJoo · ×1
+- Journal · ×1
+- June · ×1
+- Junxion Box · ×1
+- Just enough · ×1
+- KDE · ×1
+- KDE Kirigami UI · ×1
+- KDE Neon · ×1
+- KDE Plasma 5 · ×1
+- KDE Plasma Mobile · ×1
+- KDE neon · ×1
+- KaiOS Smart Feature OS · ×1
+- Kernel · ×1
+- Killer NIC · ×1
+- Kin · ×1
+- Kindle Fire · ×1
+- Kindle firmware · ×1
+- Kotlin · ×1
+- Kyocera QCP-3035 · ×1
+- LG · ×1
+- LG Electronics · ×1
+- LG Nexus 4 · ×1
+- LG Watch Urbane · ×1
+- LK · ×1
+- LTE · ×1
+- LXC · ×1
+- Law · ×1
+- LeapFrog Didj · ×1
+- LeapPad Explorer · ×1
+- Leapster Explorer · ×1
+- Learning · ×1
+- Lemote · ×1
+- Lenovo · ×1
+- Lenovo RTOS · ×1
+- Letux 2804 · ×1
+- LiMo Foundation · ×1
+- Librem · ×1
+- Librem 5 · ×1
+- Librem5 · ×1
+- License · ×1
+- Lil Debi · ×1
+- Lima · ×1
+- Linaro · ×1
+- LineageOS /e/ · ×1
+- Linksys NSLU2 · ×1
+- Linksys WRT54G series · ×1
+- Linutop · ×1
+- Linux · ×1
+- Linux Foundation · ×1
+- Linux MontaVista · ×1
+- Linux distribution · ×1
+- Linux kernel · ×1
+- Linux portal · ×1
+- Linux-powered devices · ×1
+- List · ×1
+- List of Windows phones · ×1
+- List of iPhone models · ×1
+- LiteOS · ×1
+- Live CD · ×1
+- Live USB · ×1
+- Loadable kernel module · ×1
+- Local full backup · ×1
+- Lock screen widgets · ×1
+- Login · ×1
+- Lukas Maerdian · ×1
+- Lumia 650 · ×1
+- MAPI · ×1
+- MIT license · ×1
+- MIT licenses · ×1
+- MIUI · ×1
+- MIUI Band OS · ×1
+- MIUI for POCO · ×1
+- MMS · ×1
+- MOTO · ×1
+- MSI Wind · ×1
+- Magic Link · ×1
+- Magic OS · ×1
+- MagicOS · ×1
+- Main website · ×1
+- Management · ×1
+- Manjaro · ×1
+- Manjaro ARM · ×1
+- Manjaro Linux · ×1
+- Manufacturers · ×1
+- Market share [ 2 ] · ×1
+- Marketing · ×1
+- Marketing advertising · ×1
+- Martin · ×1
+- MaruOS · ×1
+- Matchbox · ×1
+- Meetings · ×1
+- Meizu · ×1
+- Memory · ×1
+- Mer/Nemo Mobile · ×1
+- Metro Design Language · ×1
+- Microkernel · ×1
+- Microsoft · ×1
+- Microsoft Mobile · ×1
+- Microsoft Windows · ×1
+- Minix 3 · ×1
+- Miracast · ×1
+- MixRadio · ×1
+- Mobile · ×1
+- Mobile Internet devices · ×1
+- Mobile Linux · ×1
+- Mobile World Congress · ×1
+- Mobile app development · ×1
+- Mobile applications · ×1
+- Mobile device · ×1
+- Mobile devices · ×1
+- Mobile networks · ×1
+- Mobile operating system · ×1
+- Mobile phones · ×1
+- Mobile phones in prison · ×1
+- MobileApps · ×1
+- MoinMoin · ×1
+- Moksha · ×1
+- Monaural output · ×1
+- Monolithic · ×1
+- MontaVista · ×1
+- MontaVista MotoMagx · ×1
+- Motoblur · ×1
+- Motorola · ×1
+- Motorola A1200 · ×1
+- Motorola A760 · ×1
+- Motorola Droid · ×1
+- Motorola Mobility · ×1
+- Motorola Moto X · ×1
+- Mozilla · ×1
+- Mozilla Foundation · ×1
+- Mozilla Public License · ×1
+- Multi-Device clipboard · ×1
+- Multi-band · ×1
+- Multi-user · ×1
+- Multikernel · ×1
+- Multimedia · ×1
+- Multitasking · ×1
+- Music · ×1
+- N770 · ×1
+- N800 · ×1
+- N810 · ×1
+- N9 · ×1
+- N9 Easy Boot · ×1
+- N900 · ×1
+- N950 · ×1
+- NEC · ×1
+- NES Classic Edition · ×1
+- NET · ×1
+- NFC · ×1
+- NFC payment software · ×1
+- NITDroid · ×1
+- Name · ×1
+- NanoBook · ×1
+- Necuno · ×1
+- Necunos NC_1 · ×1
+- Nemo · ×1
+- Neo 1973 · ×1
+- Neo FreeRunner · ×1
+- Neo Geo X · ×1
+- Neo1973 · ×1
+- Neo900 · ×1
+- NetBSD · ×1
+- Netbooks · ×1
+- Netgear DG834G · ×1
+- Nettops · ×1
+- Network · ×1
+- Network operator · ×1
+- Network operator list · ×1
+- Networking · ×1
+- Neuros OSD · ×1
+- News · ×1
+- News local · ×1
+- Newton · ×1
+- Nexus 5 · ×1
+- Nexus One · ×1
+- Nintendo · ×1
+- Nintendo Switch · ×1
+- Nintendo Switch Lite · ×1
+- NixOS · ×1
+- Noahpad · ×1
+- Nokia · ×1
+- Nokia 5800 XpressMusic · ×1
+- Nokia 7110 · ×1
+- Nokia 7650 · ×1
+- Nokia 770 · ×1
+- Nokia 808 PureView · ×1
+- Nokia 9000 Communicator · ×1
+- Nokia 9210 Communicator · ×1
+- Nokia N8 · ×1
+- Nokia N9 · ×1
+- Nokia N900 · ×1
+- Nokia N950 · ×1
+- Nokia S40 · ×1
+- Nokia X family · ×1
+- Nokia Xpress · ×1
+- Nokia platforms · ×1
+- Nokia's own app store · ×1
+- Notes · ×1
+- Nothing OS · ×1
+- Notification center · ×1
+- Notifications · ×1
+- Novels · ×1
+- November · ×1
+- NuttX · ×1
+- Nvidia Drive · ×1
+- Nvidia Jetson · ×1
+- OLPC · ×1
+- ONEt · ×1
+- OS family · ×1
+- Object-oriented · ×1
+- Objective-C · ×1
+- Odyssey · ×1
+- Official SDK platform · ×1
+- Official app store · ×1
+- Offline maps · ×1
+- Offline voice commands · ×1
+- Offline web apps · ×1
+- On device picture info · ×1
+- On-device encryption · ×1
+- One A110 · ×1
+- One UI · ×1
+- One UI 2.0 · ×1
+- OneDrive · ×1
+- OnePlus · ×1
+- OnePlus 6 · ×1
+- OnePlus 6T · ×1
+- OnePlus One · ×1
+- Open Handset Alliance · ×1
+- Open Mobile Alliance · ×1
+- OpenBook · ×1
+- OpenDocument · ×1
+- OpenELEC · ×1
+- OpenEZX · ×1
+- OpenEmbedded · ×1
+- OpenEmbedded Ångström · ×1
+- OpenFIMG · ×1
+- OpenJailbreak · ×1
+- OpenSGN · ×1
+- OpenVPN · ×1
+- Operating system · ×1
+- Operating systems · ×1
+- Optimus UI · ×1
+- Opus · ×1
+- OsmocomBB · ×1
+- Other · ×1
+- Others · ×1
+- Outlook · ×1
+- OxygenOS · ×1
+- PDA · ×1
+- PDAs · ×1
+- PEAP · ×1
+- PEBL · ×1
+- POP3 · ×1
+- Packaged · ×1
+- Paging · ×1
+- Palm · ×1
+- Palm Centro · ×1
+- Palm Foleo · ×1
+- Palm Pixi · ×1
+- Palm Pre · ×1
+- Palm Treo · ×1
+- PalmDOS · ×1
+- Panasonic Mobile · ×1
+- Pandora · ×1
+- ParallelDroid · ×1
+- Parameter · ×1
+- Parental controls · ×1
+- Partition · ×1
+- Paul Wise · ×1
+- Payments · ×1
+- Payments contactless · ×1
+- Peak · ×1
+- People · ×1
+- Pepper Pad · ×1
+- Per-app Internet access · ×1
+- Per-app camera access · ×1
+- Per-app identity access · ×1
+- Per-app location access · ×1
+- Per-app notifications · ×1
+- Phablet · ×1
+- PhilHands · ×1
+- Philipp Hug · ×1
+- Phones ✝ · ×1
+- Phosh · ×1
+- Photo red-eye reduction · ×1
+- Photo rotation · ×1
+- Photography and the law · ×1
+- Picotux · ×1
+- Picture crop · ×1
+- Pilot 1000 · ×1
+- Pine64 · ×1
+- PinePhone · ×1
+- PinePhone Pro · ×1
+- PinePhonePro · ×1
+- PineTab · ×1
+- Pinebook · ×1
+- PlayBook · ×1
+- PlayStation TV · ×1
+- PlayStation Vita · ×1
+- Pocket PC · ×1
+- Pocophone F1 · ×1
+- Podcasts · ×1
+- Polymega · ×1
+- PowerVR · ×1
+- Pre · ×1
+- Pre 2 · ×1
+- Pre 3 · ×1
+- Preemptive · ×1
+- Printer support · ×1
+- Pro · ×1
+- Process · ×1
+- Programmed in · ×1
+- Projector phone · ×1
+- Proprietary · ×1
+- Protection · ×1
+- Protection ring · ×1
+- Proxy server · ×1
+- Psion · ×1
+- Psion Series 5 · ×1
+- Public issues list · ×1
+- Puerto Rico · ×1
+- PureOS · ×1
+- Purism · ×1
+- Push notifications · ×1
+- PyNeo · ×1
+- Pyra · ×1
+- Pyra Phone · ×1
+- Python · ×1
+- Q10 · ×1
+- QML · ×1
+- QNAP · ×1
+- QNX · ×1
+- QNX Neutrino · ×1
+- Qi · ×1
+- Qt WebEngine · ×1
+- QtMoko · ×1
+- Qualcomm · ×1
+- QuantumSTEP · ×1
+- Quick Share · ×1
+- Quick app switching · ×1
+- Quick settings toggles · ×1
+- Qwant · ×1
+- RAM · ×1
+- RAZR2 · ×1
+- RCS · ×1
+- REX · ×1
+- RFB · ×1
+- RFP · ×1
+- RG531 · ×1
+- RG532 · ×1
+- ROKR · ×1
+- Radiation and health · ×1
+- Raspberry Pi · ×1
+- Real-time · ×1
+- Realme UI · ×1
+- RecentChanges · ×1
+- Recycling · ×1
+- Reduced Animations · ×1
+- References: · ×1
+- Related · ×1
+- Release date · ×1
+- Research In Motion · ×1
+- Ringtones · ×1
+- Ringtones silent mode · ×1
+- Roaming · ×1
+- Round-robin · ×1
+- Rump kernel · ×1
+- Russell Coker · ×1
+- Rust · ×1
+- S30 · ×1
+- S30+ · ×1
+- S60 5th edition · ×1
+- S80 · ×1
+- S90 · ×1
+- SD card · ×1
+- SDK · ×1
+- SHIFT · ×1
+- SHIFTphone 8 · ×1
+- SIM card · ×1
+- SIM card dual SIM · ×1
+- SIM lock · ×1
+- SIP · ×1
+- SMS · ×1
+- SNES Classic Edition · ×1
+- SPURV · ×1
+- SSH Client · ×1
+- Safari · ×1
+- Safe driving mode · ×1
+- Safestrap · ×1
+- Sailfish Alliance · ×1
+- Samsung · ×1
+- Samsung Bada · ×1
+- Samsung Experience · ×1
+- Samsung Experience 9.0 · ×1
+- Samsung Experience UI · ×1
+- Samsung Galaxy S8 · ×1
+- Samsung Nexus S · ×1
+- Samsung Pay · ×1
+- Samsung S8500 · ×1
+- Samsung SM-Z9005 Z · ×1
+- Samsung Vodafone 360 H1 · ×1
+- Samsung Wave S8500 · ×1
+- Samsung Z1 · ×1
+- Satellite phone · ×1
+- Scheduling · ×1
+- Screen orientation lock · ×1
+- Screen share · ×1
+- Screencast · ×1
+- Screencast on device · ×1
+- Screencast over USB · ×1
+- Screenshot · ×1
+- Seadot · ×1
+- Searx · ×1
+- Security · ×1
+- Security phone cloning · ×1
+- Sega Genesis Mini · ×1
+- Segmentation fault · ×1
+- Selfie · ×1
+- September · ×1
+- Series 60 · ×1
+- Servo · ×1
+- Settings search · ×1
+- Shashlik · ×1
+- SheevaPlug · ×1
+- Shell · ×1
+- Shiftphone · ×1
+- Shortest job next · ×1
+- Sicelo Mhlongo · ×1
+- Signal · ×1
+- Simputer · ×1
+- Siri · ×1
+- Skype · ×1
+- Skytone Alpha-400 · ×1
+- Slate · ×1
+- Slider · ×1
+- Smart Feature OS · ×1
+- Smarterphone · ×1
+- Smartisan OS · ×1
+- Smartphone · ×1
+- Smartphones · ×1
+- Smartwatch · ×1
+- Snapdragon 410/412 · ×1
+- Social · ×1
+- Social address book · ×1
+- Software · ×1
+- Software agent · ×1
+- Sonos · ×1
+- Sony · ×1
+- Sony Ericsson · ×1
+- Sony Ericsson P800 · ×1
+- Sony Reader · ×1
+- Sound recorder · ×1
+- Sound trim · ×1
+- Source code · ×1
+- Spam · ×1
+- Split-screen app usage · ×1
+- Standards comparison · ×1
+- Stanley · ×1
+- StatCounter · ×1
+- State · ×1
+- Steam · ×1
+- Steam Deck · ×1
+- Steam Machine · ×1
+- Steam Machine 2015 · ×1
+- Steam Machines · ×1
+- SteamOS · ×1
+- Steffen Möller · ×1
+- Storage · ×1
+- Storage Scopes · ×1
+- SunShine · ×1
+- Super Pocket · ×1
+- Supercomputer · ×1
+- Swift · ×1
+- SwiftKey · ×1
+- SwiftShader · ×1
+- Sxmo · ×1
+- Symbian Foundation · ×1
+- Symbian Ltd · ×1
+- Symbian^3 · ×1
+- Synology Inc · ×1
+- System resource · ×1
+- T9 · ×1
+- TBC · ×1
+- TCL · ×1
+- Tablet computer · ×1
+- Tablets · ×1
+- Tap to snooze [ 363 ] · ×1
+- Technology portal · ×1
+- Telephone tapping · ×1
+- Telephones portal · ×1
+- Telephony · ×1
+- Telephony airplane mode · ×1
+- Television · ×1
+- Tethering · ×1
+- Text messaging · ×1
+- Text messaging SMS · ×1
+- Texting while driving · ×1
+- The Librem 5 · ×1
+- The Linux Foundation · ×1
+- ThinCan · ×1
+- Thread · ×1
+- Thread Control block · ×1
+- ThreadX · ×1
+- TiVo · ×1
+- Tianhua GX-1C · ×1
+- Ticketing · ×1
+- Time-sharing · ×1
+- Timeline · ×1
+- Timo Jyrinki · ×1
+- TinkerPhones · ×1
+- TinyGLES · ×1
+- Tizen Association · ×1
+- Tizen UI · ×1
+- Tomas Caram · ×1
+- Tools · ×1
+- TouchPad · ×1
+- TouchWiz · ×1
+- Tracking · ×1
+- Trolltech · ×1
+- Turn off shutter sound · ×1
+- Turn-by-turn navigation · ×1
+- Txt-spk · ×1
+- UBports · ×1
+- UBports Foundation · ×1
+- UIQ · ×1
+- USB On-The-Go · ×1
+- USB keyboard · ×1
+- Ubiboot · ×1
+- Ubports · ×1
+- Ubuntu · ×1
+- Ubuntu Touch UBports · ×1
+- Uhuru Mobile · ×1
+- Undo · ×1
+- Unified Inbox · ×1
+- Unikernel · ×1
+- Unrestricted Screenshot · ×1
+- Usage share · ×1
+- User interface · ×1
+- VLC media player · ×1
+- VNC · ×1
+- VOIP · ×1
+- VPN · ×1
+- Vala · ×1
+- Valve · ×1
+- Variants · ×1
+- Veer · ×1
+- Video playback · ×1
+- Video trim · ×1
+- Virtual · ×1
+- Virtual tape library · ×1
+- Visual voicemail · ×1
+- VoIP · ×1
+- Vodafone 360 M1 · ×1
+- Voice commands · ×1
+- Voice over IP · ×1
+- Voice recognition · ×1
+- Vu+ · ×1
+- WAP · ×1
+- WD My Book · ×1
+- WP Internals · ×1
+- WPA · ×1
+- Wallpaper · ×1
+- Wave 3 S8600 · ×1
+- Wave 525 · ×1
+- Wave 575 · ×1
+- Wave II S8530 · ×1
+- Wave Y · ×1
+- Wayland · ×1
+- WeTab · ×1
+- Wear OS · ×1
+- Web browsing · ×1
+- WebKit · ×1
+- WebRTC · ×1
+- Wi-Fi · ×1
+- Wi-Fi Direct · ×1
+- WiFi · ×1
+- Widevine · ×1
+- Wiki · ×1
+- Wikipedia · ×1
+- Wileyfox · ×1
+- Wileyfox Storm · ×1
+- Wileyfox Swift · ×1
+- Windows 10 · ×1
+- Windows 11 · ×1
+- Windows 8 · ×1
+- Windows 8 Windows 8.1 · ×1
+- Windows 8.1 · ×1
+- Windows NT · ×1
+- Windows Phone devices · ×1
+- Wired video out · ×1
+- Wireless system updates · ×1
+- Wiz · ×1
+- XDA info · ×1
+- XNU · ×1
+- XOS · ×1
+- Xbox Live · ×1
+- Xbox Music · ×1
+- Xbox Video · ×1
+- Xiaomi · ×1
+- Xiaomi HyperOS · ×1
+- Xiaomi Mi Band · ×1
+- Xiaomi Redmi Note 8 · ×1
+- Xoom · ×1
+- YU Televentures · ×1
+- YU Yureka · ×1
+- Yahoo! Search · ×1
+- Yandex · ×1
+- Year · ×1
+- Z10 · ×1
+- Z2 · ×1
+- Z3 · ×1
+- Z4 · ×1
+- ZINE · ×1
+- ZTE · ×1
+- ZTE Open · ×1
+- Zaurus · ×1
+- Zero Phone · ×1
+- Zipit · ×1
+- Zircon · ×1
+- Zonbu · ×1
+- Zuk Z1 · ×1
+- Zune · ×1
+- alpha · ×1
+- banking · ×1
+- blob · ×1
+- bridgeOS · ×1
+- bundled · ×1
+- cloud · ×1
+- create · ×1
+- dahliaOS · ×1
+- dual SIM · ×1
+- eSIM · ×1
+- email · ×1
+- end · ×1
+- family · ×1
+- fit-PC · ×1
+- iCalendar · ×1
+- iCalendar import · ×1
+- iCloud · ×1
+- iMessage · ×1
+- iOS 10 · ×1
+- iOS 11 · ×1
+- iOS 12 · ×1
+- iOS 13 · ×1
+- iOS 4 · ×1
+- iOS 5 · ×1
+- iOS 6 · ×1
+- iOS 7 · ×1
+- iOS 8 · ×1
+- iOS 9 · ×1
+- iOS SDK · ×1
+- iOS iPadOS · ×1
+- iOS jailbreaking · ×1
+- iOS version history · ×1
+- iPad · ×1
+- iPad Mini 4 · ×1
+- iPad Pro · ×1
+- iPhone · ×1
+- iPhone 11 · ×1
+- iPhone 3G · ×1
+- iPhone 3GS · ×1
+- iPhone 4 · ×1
+- iPhone 4S · ×1
+- iPhone 5 · ×1
+- iPhone 5C · ×1
+- iPhone 5S · ×1
+- iPhone 6 and 6 Plus · ×1
+- iPhone 6/6 Plus · ×1
+- iPhone 6S and 6S Plus · ×1
+- iPhone 7 and 7 Plus · ×1
+- iPhone 8 and 8 Plus · ×1
+- iPhone OS 2 · ×1
+- iPhone OS 3 · ×1
+- iPhone X · ×1
+- iPhone XS and XS Max · ×1
+- iPhone iOS jailbreaking · ×1
+- iPod Touch · ×1
+- laptops · ×1
+- list · ×1
+- local · ×1
+- macOS · ×1
+- microG · ×1
+- mirror · ×1
+- mylo · ×1
+- navbox · ×1
+- oFono · ×1
+- ownCloud · ×1
+- pdQ · ×1
+- phab:T124168 · ×1
+- phones · ×1
+- purge · ×1
+- pyNeo · ×1
+- rooting · ×1
+- sidebar · ×1
+- tablets · ×1
+- tvOS · ×1
+- uConsole · ×1
+- view · ×1
+- vkernel · ×1
+- watchOS · ×1
+- watchOS 2 · ×1
+- watchOS 3 · ×1
+- watchOS 4 · ×1
+- watchOS 5 · ×1
+- watchOS 6 · ×1
+- watchOS bridgeOS · ×1
+- webOS OSE · ×1
+- x86 · ×1
+- x86-64 · ×1
+- Ångström · ×1

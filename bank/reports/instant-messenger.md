@@ -161,6 +161,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/instant-messenger.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:25 UTC (Sonnet; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): BitchX (BitchX is an IRC client (Wikipedia Category:IRC clients, comparison page). IRC clients count as messenger clients, so it is in scope; but tier race is too deep? Reconsidered: real chat client, member true.); Salut à Toi (Former name of Libervia, an alias of another entry, so not a new answer.); Ferdium (Ferdium is a multi-service app aggregator (Franz/Rambox fork) that wraps other messengers, not a messenger or protocol itself; no source evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (66): Franz, AQQ, Azoth, BBM Enterprise, Baidu Hi, BeagleIM, BiP, Bitchat, Bitmessage, Bombus, CGI:IRC, ChatSecure, ChatZilla, Circuit, Cisco Jabber, Coccinella, Converse.js, DingTalk, Dino, ERC, Flock, Fractal, Gitter, Google Chat, GroupMe, HexChat, imo, JAJC, JSXC, Jackline, Jami, Jappix, JioChat, Jitsi, Kaidan, Kontalk, Libervia, Libon, MSNP, MTProto, MAX, Messenger, Messenger Kids, Monal IM, Movim, Palringo, Pinger, Psi+, RetroShare, RingCentral Glip, Rocket.Chat, SiskinIM, Stoat, Surespot, TOC, TOC2, TextFree, VK Messenger, Yaxim, Zalo, iGap, qutIM, Hall.com, Jongla, Shmoose, Squawk.
+- Folded into an existing answer as an alias (3): Facebook Chat -> Facebook Messenger, HCL Sametime -> IBM Sametime, YMSG -> Yahoo! Messenger.
+- Rejected to design/inbox-rejected/instant-messenger.md: 15.
+- Left for you in the Inbox: 44 (44 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:05 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): OSCAR TOC (TOC is a simplified AIM wire protocol, an alternative to OSCAR; it is listed on the IM protocol comparison, so it counts as a protocol, but the name 'OSCAR TOC' blends two protocols. Treat as a variant of OSCAR/TOC, not a separate entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): BombusMod, Keet, Lark, Salut à Toi, AstraChat, GNU Freetalk, Instagram Direct, SIP/SIMPLE, naim.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/instant-messenger.md: 22.
+- Left for you in the Inbox: 53 (53 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## instant-messenger
 _Name an instant messenger_
 

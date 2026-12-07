@@ -1,0 +1,141 @@
+# Head-recall probe: http-header (Name an HTTP header)
+
+Head (26 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 107 of 121 real probe answers are playable (88%); 0 only in the Inbox; 14 new ones added to the Inbox; 3 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Authentication and cookies: Authentication-Info, Proxy-Authentication-Info, Set-Cookie2, Cookie2, DPoP
+- CORS and fetch metadata: Access-Control-Allow-Private-Network
+- Caching and conditionals: Cache-Status, CDN-Cache-Control, Surrogate-Control, Vary-Cookie
+- General and representation headers: Digest, DAV, Depth, Destination, Overwrite
+- Proxy and forwarding headers: Proxy-Status
+- Redirects and responses: Last-Event-ID
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Digest (×1): not an answer: Digest is an authentication scheme name (and a Digest header in RFC 3230 is obsolete in practice); not listed by MDN as a header, so unsure.
+- DAV (×1): **to the Inbox** as DAV (race): WebDAV compliance-class header registered with IANA and explicitly listed in scope.
+- Depth (×1): **to the Inbox** as Depth (race): WebDAV request header registered with IANA and listed in scope.
+- Destination (×1): **to the Inbox** as Destination (race): WebDAV COPY/MOVE request header registered with IANA and listed in scope.
+- Overwrite (×1): **to the Inbox** as Overwrite (race): WebDAV request header registered with IANA and listed in scope.
+- Authentication-Info (×1): **to the Inbox** as Authentication-Info (race): Response header from RFC 7615, registered with IANA and documented by MDN.
+- Proxy-Authentication-Info (×1): **to the Inbox** as Proxy-Authentication-Info (heisenbug): RFC 7615 response header registered with IANA.
+- Set-Cookie2 (×1): **to the Inbox** as Set-Cookie2 (heisenbug): Obsolete RFC 2965 header still in the IANA registry.
+- Cookie2 (×1): **to the Inbox** as Cookie2 (heisenbug): Obsolete RFC 2965 request header still in the IANA registry.
+- DPoP (×1): **to the Inbox** as DPoP (heisenbug): RFC 9449 request header registered with IANA.
+- Cache-Status (×1): **to the Inbox** as Cache-Status (heisenbug): RFC 9211 response header registered with IANA.
+- CDN-Cache-Control (×1): **to the Inbox** as CDN-Cache-Control (heisenbug): RFC 9213 targeted cache control header registered with IANA and documented by MDN.
+- Surrogate-Control (×1): not an answer: Vendor/CDN-specific (Akamai, Fastly, Varnish) header not in IANA registry or MDN, so excluded.
+- Vary-Cookie (×1): not an answer: Not a real header; Vary: Cookie is a header with a value.
+- Last-Event-ID (×1): **to the Inbox** as Last-Event-ID (heisenbug): Server-Sent Events request header, registered with IANA and documented by MDN.
+- Access-Control-Allow-Private-Network (×1): **to the Inbox** as Access-Control-Allow-Private-Network (heisenbug): Private Network Access CORS response header, documented by MDN and IANA provisional.
+- Proxy-Status (×1): **to the Inbox** as Proxy-Status (heisenbug): RFC 9209 response header registered with IANA.
+
+## Covered
+- Content-Type
+- Date
+- Content-Length
+- Content-Encoding
+- Content-Disposition
+- Content-Language
+- Via
+- Transfer-Encoding
+- Content-Location
+- Trailer
+- Content-Digest
+- Repr-Digest
+- Host
+- Accept
+- User-Agent
+- Referer
+- Origin
+- Accept-Language
+- Accept-Encoding
+- Accept-Charset
+- DNT
+- From
+- Save-Data
+- Sec-CH-UA
+- Priority
+- Sec-GPC
+- Device-Memory
+- Authorization
+- Cookie
+- Set-Cookie
+- WWW-Authenticate
+- Proxy-Authorization
+- Proxy-Authenticate
+- Clear-Site-Data
+- Cache-Control
+- ETag
+- Expires
+- Last-Modified
+- If-None-Match
+- If-Modified-Since
+- Vary
+- Age
+- Pragma
+- If-Match
+- If-Unmodified-Since
+- Warning
+- Location
+- Server
+- Allow
+- Retry-After
+- Link
+- Server-Timing
+- Refresh
+- SourceMap
+- Accept-Patch
+- Accept-Post
+- Timing-Allow-Origin
+- Content-Security-Policy-Report-Only
+- Access-Control-Allow-Origin
+- Access-Control-Allow-Methods
+- Access-Control-Allow-Headers
+- Access-Control-Allow-Credentials
+- Sec-Fetch-Site
+- Access-Control-Max-Age
+- Access-Control-Expose-Headers
+- Access-Control-Request-Method
+- Access-Control-Request-Headers
+- Sec-Fetch-Mode
+- Sec-Fetch-Dest
+- Sec-Fetch-User
+- Content-Security-Policy
+- Strict-Transport-Security
+- X-Frame-Options
+- X-Content-Type-Options
+- Permissions-Policy
+- Referrer-Policy
+- X-XSS-Protection
+- Cross-Origin-Opener-Policy
+- Cross-Origin-Embedder-Policy
+- Cross-Origin-Resource-Policy
+- Public-Key-Pins
+- Expect-CT
+- NEL
+- Report-To
+- X-DNS-Prefetch-Control
+- X-Permitted-Cross-Domain-Policies
+- X-Forwarded-For
+- Forwarded
+- X-Forwarded-Proto
+- X-Forwarded-Host
+- Max-Forwards
+- Connection
+- Keep-Alive
+- Range
+- Content-Range
+- Accept-Ranges
+- Upgrade
+- Expect
+- Upgrade-Insecure-Requests
+- If-Range
+- Alt-Svc
+- TE
+- Early-Data
+- HTTP2-Settings
+- Sec-WebSocket-Key
+- Sec-WebSocket-Accept
+- Accept-CH

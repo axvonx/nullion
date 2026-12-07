@@ -33,3 +33,10 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 ## 2026-12-01
 
 - Rocky Mountain BASIC (suggested: heisenbug) — Rocky Mountain BASIC is an interpreted BASIC dialect.
+
+## 2026-12-07
+
+- GNU Assembler (suggested: leak) — GNU Assembler is an assembler, excluded by scope.
+- Petite Chez Scheme (suggested: heisenbug) — Petite Chez is the interpreter-only runtime without the compiler.
+- Phoenix | Phoenix optimization and analysis framework by Microsoft (suggested: heisenbug) — Phoenix is a compiler framework or infrastructure, which is out of scope.
+- RyuJIT (suggested: leak) — RyuJIT is a JIT tier inside the .NET runtime.

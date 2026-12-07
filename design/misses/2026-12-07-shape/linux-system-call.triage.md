@@ -1,0 +1,94 @@
+# Missed-guess triage: linux-system-call.md (2026-12-07)
+
+## linux-system-call · Name a Linux system call
+
+- /listing/core/man-pages/ (×1): not an answer: A URL path from the man-pages site, not a system call.
+- ARM_breakpoint (×1): **to the Inbox** as ARM_breakpoint (heisenbug): ARM private system call (__ARM_NR_breakpoint) listed among the ARM-specific syscalls.
+- ARM_cacheflush (×1): **to the Inbox** as ARM_cacheflush (heisenbug): ARM private system call (__ARM_NR_cacheflush) in the kernel's ARM syscall set.
+- ARM_get_tls (×1): **to the Inbox** as ARM_get_tls (heisenbug): ARM private system call (__ARM_NR_get_tls) for reading the thread-local storage pointer.
+- ARM_set_tls (×1): **to the Inbox** as ARM_set_tls (heisenbug): ARM private system call (__ARM_NR_set_tls) for setting the thread-local storage pointer.
+- ARM_usr26 (×1): **to the Inbox** as ARM_usr26 (heisenbug): Historical ARM private system call (__ARM_NR_usr26) for 26-bit user mode.
+- ARM_usr32 (×1): **to the Inbox** as ARM_usr32 (heisenbug): Historical ARM private system call (__ARM_NR_usr32) for 32-bit user mode.
+- AUR (×1): not an answer: Arch User Repository, a package repository, not a system call.
+- AVR32 (×1): not an answer: A CPU architecture, not a system call.
+- About Manpages (×1): not an answer: Website page text, not a system call.
+- Arch Linux (×1): not an answer: A Linux distribution, not a system call.
+- Arch Linux Home (×1): not an answer: Website navigation text, not a system call.
+- Architecture-specific details (×1): not an answer: Man-page section heading, not a system call.
+- BSD License (×1): not an answer: A software license, not a system call.
+- Blackfin (×1): not an answer: A CPU architecture, not a system call.
+- COLOPHON (×1): not an answer: A man-page section heading, not a system call.
+- Calling Conventions (×1): not an answer: A man-page section heading, not a system call.
+- Chromium (×1): not an answer: A browser project, not a system call.
+- Chromium Blog (×1): not an answer: A blog, not a system call.
+- ChromiumOS (×1): not an answer: An operating system, not a system call.
+- ChromiumOS > Reference (×1): not an answer: Website breadcrumb text, not a system call.
+- Converted to HTML: (×1): not an answer: Page boilerplate text, not a system call.
+- Creative Commons Attribution 2.5 license (×1): not an answer: A license, not a system call.
+- Cross-arch Numbers (×1): not an answer: A heading about syscall number tables, not a system call.
+- DESCRIPTION (×1): not an answer: A man-page section heading, not a system call.
+- Deutsch (×1): not an answer: A language name from page navigation, not a system call.
+- Discuss (×1): not an answer: Page navigation text, not a system call.
+- English (×1): not an answer: A language name from page navigation, not a system call.
+- Forums (×1): not an answer: Page navigation text, not a system call.
+- GPL-3.0 (×1): not an answer: A software license, not a system call.
+- GitLab (×1): not an answer: A software forge, not a system call.
+- Gitiles (×1): not an answer: A Git web viewer, not a system call.
+- Google Chrome Extensions (×1): not an answer: A browser feature, not a system call.
+- Home (×1): not an answer: Page navigation text, not a system call.
+- Kernel Implementations (×1): not an answer: Page heading text, not a system call.
+- Linux 5.4.0 headers (×1): not an answer: Kernel header files, not a system call.
+- Linux/UNIX system programming training (×1): not an answer: A training course, not a system call.
+- MANPAGES (×1): not an answer: The name of the man-pages project, not a system call.
+- MANPAGES Skip Quicknav Index (×1): not an answer: Page navigation text, not a system call.
+- Metag (×1): not an answer: A processor architecture, not a system call.
+- Michael Kerrisk (×1): not an answer: A person, the man-pages maintainer, not a system call.
+- NAME (×1): not an answer: A man-page section heading, not a system call.
+- NAME | SYNOPSIS | DESCRIPTION | NOTES | SEE ALSO | COLOPHON (×1): not an answer: A list of man-page section headings, not a system call.
+- NOTES (×1): not an answer: A man-page section heading, not a system call.
+- NR (×1): not an answer: A syscall-table column header for numbers, not a system call.
+- Privacy (×1): not an answer: Page footer text, not a system call.
+- Random Names (×1): not an answer: Page navigation text, not a system call.
+- Report bugs (×1): not an answer: Page footer text, not a system call.
+- SYNOPSIS (×1): not an answer: A man-page section heading, not a system call.
+- Scroll to navigation (×1): not an answer: Page navigation text, not a system call.
+- Service Information (×1): not an answer: A page heading or label, not a Linux system call.
+- Skip Quicknav (×1): not an answer: Website navigation text, not a system call.
+- Source file: (×1): not an answer: Page label, not a system call.
+- Source last updated: (×1): not an answer: Page label, not a system call.
+- Syscall Availability (×1): not an answer: A section heading about syscalls, not a named syscall.
+- System call (×1): not an answer: The generic term itself, not a named instance.
+- System call list (×1): not an answer: A generic reference to a list, not a named syscall.
+- System calls and library wrapper functions (×1): not an answer: A man-page section title, not a named syscall.
+- System calls on removed ports (×1): not an answer: A table or page heading, not a named syscall.
+- Tables (×1): not an answer: Generic page text, not a system call.
+- Tables x86_64 (×1): not an answer: Page text naming a table, not a system call.
+- Terms (×1): not an answer: Generic page text, not a system call.
+- The Chromium Projects (×1): not an answer: A website or project name, not a system call.
+- The Linux Programming Interface (×1): not an answer: A book title, not a system call.
+- The seccomp filter forces ENOSYS for the syscall (×1): not an answer: A sentence from documentation, not a system call name.
+- Tile (×1): not an answer: Not a Linux system call.
+- Wiki (×1): not an answer: A generic word, not a system call.
+- android (×1): not an answer: An operating system, not a system call.
+- arch (×1): not an answer: Not a system call; arch_prctl is a call but this is not its name.
+- arm (×1): not an answer: A CPU architecture, not a system call.
+- common (×1): not an answer: A generic word, not a system call.
+- fdd64084e4055 (×1): not an answer: A hash-like string, not a system call.
+- file (×1): not an answer: A generic word; the syscalls are open/read/write, not file.
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ (×1): not an answer: A URL, not a system call.
+- https://www.kernel.org/doc/man-pages/ (×1): not an answer: A URL, not a system call.
+- jambit GmbH (×1): not an answer: A German software company, not a system call.
+- json (×1): not an answer: A data format, not a system call.
+- kernel (×1): not an answer: The kernel as a whole, not a single system call.
+- language-indep link (×1): not an answer: A link label from man-pages page text, not a system call.
+- man7.org > Linux > man-pages (×1): not an answer: A website breadcrumb, not a system call.
+- manpages-dev 6.9.1-1 (×1): not an answer: A Debian package name and version, not a system call.
+- package tracker (×1): not an answer: A generic term for a package-tracking service, not a system call.
+- raw man page (×1): not an answer: A generic description of a document format, not a system call.
+- sched_rr_get_interval_time64 (×1): **to the Inbox** as sched_rr_get_interval_time64 (heisenbug): The 64-bit time variant of sched_rr_get_interval, added in Linux 5.1 for 32-bit architectures.
+- syscall name (×1): not an answer: A generic phrase, not a specific system call.
+- testing 6.20-2 (×1): not an answer: A Debian suite and version string, not a system call.
+- tools (×1): not an answer: A generic word, not a system call.
+- trixie 6.9.1-1 (×1): not an answer: A Debian release name and version, not a system call.
+- txt (×1): not an answer: A file extension, not a system call.
+- unstable 6.20-2 (×1): not an answer: A Debian suite and version string, not a system call.

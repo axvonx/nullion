@@ -1,0 +1,713 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## acpi-table · Name an ACPI table
+- - MPST Platform Communication Channel Identifier · ×1
+- - Memory Power Node Count · ×1
+- - Memory Power Node Structure [Memory Power Node Count] · ×1
+- - Memory Power State Characteristics Count · ×1
+- - Memory Power State Characteristics Structure [m] · ×1
+- - Number of PCC descriptors · ×1
+- - Number of RAS2 Parameter Blocks · ×1
+- - RAS2 Platform Communication Channel · ×1
+- - RASF Platform Communication Channel Identifier · ×1
+- - Set RAS Capabilities Status · ×1
+- 0x7F-Functional Fixed Hardware · ×1
+- 10. Power Source and Power Meter Devices · ×1
+- 12. ACPI Embedded Controller Interface Specification · ×1
+- 13. ACPI System Management Bus Interface Specification · ×1
+- 14. Platform Communications Channel · ×1
+- 15. System Address Map Interfaces · ×1
+- 17. Non-Uniform Memory Access · ×1
+- 18. ACPI Platform Error Interfaces · ×1
+- 19. ACPI Source Language · ×1
+- 2-PCI Configuration Space · ×1
+- 20. ACPI Machine Language · ×1
+- 21. ACPI Data Tables and Table Definition Language · ×1
+- 4. ACPI Hardware Specification · ×1
+- 5. ACPI Software Programming Model · ×1
+- 5.1. Overview of the System Description Table Architecture · ×1
+- 5.1.1. Address Space Translation · ×1
+- 5.2. ACPI System Description Tables · ×1
+- 5.2.1. Reserved Bits and Fields · ×1
+- 5.2.1.1. Reserved Bits and Software Components · ×1
+- 5.2.1.2. Reserved Values and Software Components · ×1
+- 5.2.1.3. Reserved Hardware Bits and Software Components · ×1
+- 5.2.1.4. Ignored Hardware Bits and Software Components · ×1
+- 5.2.10. Firmware ACPI Control Structure · ×1
+- 5.2.11. Definition Blocks · ×1
+- 5.2.11.1. Differentiated System Description Table · ×1
+- 5.2.11.2. Secondary System Description Table · ×1
+- 5.2.11.3. Persistent System Description Table · ×1
+- 5.2.12. Multiple APIC Description Table · ×1
+- 5.2.12.10. Local SAPIC Structure · ×1
+- 5.2.12.11. Platform Interrupt Source Structure · ×1
+- 5.2.12.12. Processor Local x2APIC Structure · ×1
+- 5.2.12.13. Local x2APIC NMI Structure · ×1
+- 5.2.12.14. GIC CPU Interface · ×1
+- 5.2.12.15. GIC Distributor · ×1
+- 5.2.12.16. GIC MSI Frame Structure · ×1
+- 5.2.12.17. GIC Redistributor · ×1
+- 5.2.12.18. GIC Interrupt Translation Service · ×1
+- 5.2.12.19. Multiprocessor Wakeup Structure · ×1
+- 5.2.12.2. Processor Local APIC Structure · ×1
+- 5.2.12.3. I/O APIC Structure · ×1
+- 5.2.12.4. Platforms with APIC and Dual 8259 Support · ×1
+- 5.2.12.5. Interrupt Source Override Structure · ×1
+- 5.2.12.6. Non-Maskable Interrupt · ×1
+- 5.2.12.7. Local APIC NMI Structure · ×1
+- 5.2.12.8. Local APIC Address Override Structure · ×1
+- 5.2.12.9. I/O SAPIC Structure · ×1
+- 5.2.13. Global System Interrupts · ×1
+- 5.2.14. Smart Battery Table · ×1
+- 5.2.15. Embedded Controller Boot Resources Table · ×1
+- 5.2.16. System Resource Affinity Table · ×1
+- 5.2.16.1. Processor Local APIC/SAPIC Affinity Structure · ×1
+- 5.2.16.2. Memory Affinity Structure · ×1
+- 5.2.16.3. Processor Local x2APIC Affinity Structure · ×1
+- 5.2.16.4. GICC Affinity Structure · ×1
+- 5.2.16.6. Generic Initiator Affinity Structure · ×1
+- 5.2.16.7. Generic Port Affinity Structure · ×1
+- 5.2.17. System Locality Information Table · ×1
+- 5.2.18. Corrected Platform Error Polling Table · ×1
+- 5.2.19. Maximum System Characteristics Table · ×1
+- 5.2.19.1. Maximum Proximity Domain Information Structure · ×1
+- 5.2.20. ACPI RAS Feature Table · ×1
+- 5.2.20.1. RASF PCC Sub Channel Identifier · ×1
+- 5.2.20.2. Using PCC registers · ×1
+- 5.2.20.3. RASF Communication Channel · ×1
+- 5.2.20.4. Platform RAS Capabilities · ×1
+- 5.2.20.5. Parameter Block · ×1
+- 5.2.21. ACPI RAS2 Feature Table · ×1
+- 5.2.21.1. Common Definitions · ×1
+- 5.2.21.2. Memory RAS Features · ×1
+- 5.2.22. Memory Power State Table · ×1
+- 5.2.22.1. MPST PCC Sub Channel · ×1
+- 5.2.22.10. Interaction with Memory Hot Plug · ×1
+- 5.2.22.11. OS Memory Allocation Considerations · ×1
+- 5.2.22.12. Platform Memory Topology Table · ×1
+- 5.2.22.2. Memory Power State · ×1
+- 5.2.22.3. Action Sequence · ×1
+- 5.2.22.4. Memory Power Node · ×1
+- 5.2.22.5. Memory Power State Structure · ×1
+- 5.2.22.6. Memory Power State Characteristics structure · ×1
+- 5.2.22.7. Autonomous Memory Power Management · ×1
+- 5.2.22.8. Handling BIOS Reserved Memory · ×1
+- 5.2.23. Boot Graphics Resource Table · ×1
+- 5.2.24. Firmware Performance Data Table · ×1
+- 5.2.24.1. Performance Record Format · ×1
+- 5.2.24.2. FPDT Performance Record Types · ×1
+- 5.2.24.3. Runtime Performance Record Types · ×1
+- 5.2.24.5. S3 Performance Table Pointer Record · ×1
+- 5.2.24.6. Firmware Basic Boot Performance Table · ×1
+- 5.2.24.7. Firmware Basic Boot Performance Data Record · ×1
+- 5.2.24.8. S3 Performance Table · ×1
+- 5.2.25. Generic Timer Description Table · ×1
+- 5.2.25.1. GT Block Structure · ×1
+- 5.2.25.2. Arm Generic Watchdog Structure · ×1
+- 5.2.26. NVDIMM Firmware Interface Table · ×1
+- 5.2.26.10. NVDIMM Representation Format · ×1
+- 5.2.26.2. System Physical Address · ×1
+- 5.2.26.3. NVDIMM Region Mapping Structure · ×1
+- 5.2.26.4. Interleave Structure · ×1
+- 5.2.26.5. SMBIOS Management Information Structure · ×1
+- 5.2.26.6. NVDIMM Control Region Structure · ×1
+- 5.2.26.7. NVDIMM Block Data Window Region Structure · ×1
+- 5.2.26.8. Flush Hint Address Structure · ×1
+- 5.2.26.9. Platform Capabilities Structure · ×1
+- 5.2.27.1. Secure Device Structures · ×1
+- 5.2.28. Heterogeneous Memory Attribute Table · ×1
+- 5.2.28.2. Memory Side Cache Overview · ×1
+- 5.2.28.3. Memory Proximity Domain Attributes Structure · ×1
+- 5.2.28.5. Memory Side Cache Information Structure · ×1
+- 5.2.29. Platform Debug Trigger Table · ×1
+- 5.2.29.1. PDTT PCC Sub Channel · ×1
+- 5.2.29.2. PDTT PCC Trigger Order · ×1
+- 5.2.3. Address Format 5.2.3.1. Functional Fixed Hardware · ×1
+- 5.2.3.1. Functional Fixed Hardware · ×1
+- 5.2.3.2. Generic Address Structure · ×1
+- 5.2.30. Processor Properties Topology Table · ×1
+- 5.2.30.1. Processor hierarchy node structure · ×1
+- 5.2.30.2. Cache Type Structure · ×1
+- 5.2.31. Platform Health Assessment Table · ×1
+- 5.2.31.1. Platform Health Assessment Record Format · ×1
+- 5.2.31.2. Platform Health Assessment Record Type Format · ×1
+- 5.2.31.3. Firmware Version Data Record Structure · ×1
+- 5.2.31.4. Firmware Health Data Record Structure · ×1
+- 5.2.31.5. Reset Reason Health Record · ×1
+- 5.2.32. Virtual I/O Translation · ×1
+- 5.2.32.1. Virtual I/O Translation · ×1
+- 5.2.32.2. VIOT Node Structures · ×1
+- 5.2.32.3. PCI Range Node Structure · ×1
+- 5.2.32.4. Single MMIO Endpoint Node Structure · ×1
+- 5.2.32.5. virtio-iommu based on virtio-pci Node Structure · ×1
+- 5.2.32.6. virtio-iommu based on virtio-mmioNode Structure · ×1
+- 5.2.33. Miscellaneous GUIDed Table Entries · ×1
+- 5.2.34. CC Event Log ACPI Table · ×1
+- 5.2.35. Storage Volume Key Location Table · ×1
+- 5.2.4. Universally Unique Identifiers · ×1
+- 5.2.5. Root System Description Pointer · ×1
+- 5.2.5.1. Finding the RSDP on IA-PC Systems · ×1
+- 5.2.5.2. Finding the RSDP on UEFI Enabled Systems · ×1
+- 5.2.5.3. Root System Description Pointer · ×1
+- 5.2.6. System Description Table Header · ×1
+- 5.2.7. Root System Description Table · ×1
+- 5.2.8. Extended System Description Table · ×1
+- 5.2.9. Fixed ACPI Description Table · ×1
+- 5.2.9.1. Preferred PM Profile System Types · ×1
+- 5.2.9.2. System Type Attributes · ×1
+- 5.2.9.3. IA-PC Boot Architecture Flags · ×1
+- 5.2.9.4. ARM Architecture Boot Flags · ×1
+- 5.3. ACPI Namespace 5.3.1. Predefined Root Namespaces · ×1
+- 5.3.1. Predefined Root Namespaces · ×1
+- 5.4. Definition Block Encoding · ×1
+- 5.4. Definition Block Encoding 5.4.1. AML Encoding · ×1
+- 5.4.2. Definition Block Loading · ×1
+- 5.5. Control Methods and the ACPI Source Language · ×1
+- 5.5.2. Control Method Execution · ×1
+- 5.5.2. Control Method Execution 5.5.2.1. Arguments · ×1
+- 5.5.2.2. Method Calling Convention · ×1
+- 5.5.2.3. Local Variables and Locally Created Data Objects · ×1
+- 5.5.2.4. Access to Operation Regions · ×1
+- 5.6. ACPI Event Programming Model · ×1
+- 5.6.1. ACPI Event Programming Model Components · ×1
+- 5.6.10. Managing a Wake Event Using Device _PRW Objects · ×1
+- 5.6.2. Types of ACPI Events · ×1
+- 5.6.3. Fixed Event Handling · ×1
+- 5.6.4. General-Purpose Event Handling · ×1
+- 5.6.4.2. GPE Wake Events · ×1
+- 5.6.5. GPIO-signaled ACPI Events · ×1
+- 5.6.5.1. Declaring GPIO Controller Devices · ×1
+- 5.6.5.2. _AEI Object for GPIO-signaled Events · ×1
+- 5.6.6. Device Object Notifications · ×1
+- 5.6.7. Device Class-Specific Objects · ×1
+- 5.6.9. Interrupt-signaled ACPI events · ×1
+- 5.6.9.1. Declaring Generic Event Device · ×1
+- 5.6.9.2. _CRS Object for Interrupt-signaled Events · ×1
+- 5.6.9.4. GED Wake Events · ×1
+- 5.7. Predefined Objects 5.7.1. \_GL · ×1
+- 5.8. System Configuration Objects · ×1
+- 5.8. System Configuration Objects 5.8.1. \_PIC Method · ×1
+- 7. Power and Performance Management · ×1
+- 8. Processor Configuration and Control · ×1
+- 9. ACPI-Defined Devices and Device-Specific Objects · ×1
+- ACPI AML code general-purpose event model · ×1
+- ACPI Embedded Controller event model · ×1
+- ACPI Hardware Specification · ×1
+- ACPI Processor UID String · ×1
+- ACPI Processor UID Value · ×1
+- ACPI Specification 6.5 List of Tables · ×1
+- ACPI device-specific model events · ×1
+- APIC · ×1
+- ASL Root and Secondary Terms · ×1
+- AccessType must be set to BufferAcc · ×1
+- AccessType must be set to ByteAcc · ×1
+- Address Range Memory Mapping Attribute · ×1
+- Address Translation Command · ×1
+- All names are a fixed 32 bits · ×1
+- Architectural transactions · ×1
+- Average Power Consumed in MPS0 state · ×1
+- BDAT · ×1
+- Beginning address of first block in Block Accessible Memory · ×1
+- Bits 2:0 Function Number · ×1
+- Block Accessible Memory Capacity · ×1
+- Block Data Window Start Offset · ×1
+- CCEL · ×1
+- CENTURY · ×1
+- CPEP Processor Structure[n] · ×1
+- CST_CNT · ×1
+- CntControlBase Physical Address · ×1
+- CntReadBase Physical Address · ×1
+- Command Register Offset in Block Control Window · ×1
+- Common Memory Device Header · ×1
+- Configure Scrub Parameters · ×1
+- Control Method Power Button · ×1
+- DBGP · ×1
+- DCK_CAP · ×1
+- DESCRIPTION_HEADER Fields · ×1
+- DRTM · ×1
+- DTPR · ×1
+- Declaring and Using a GenericSerialBus Data Buffer · ×1
+- Declaring message fields within a PCC OperationRegion · ×1
+- Definition Block Encoding · ×1
+- Description Table Structures · ×1
+- Device Identifier Length · ×1
+- Device Identifier Offset · ×1
+- Device-specific Data Offset · ×1
+- Disables the interrupt source · ×1
+- Discovery Range Base Address · ×1
+- EC_DATA · ×1
+- EC_ID · ×1
+- ETDT · ×1
+- Embedded Controller Boot Resources Table · ×1
+- Enable bits must be read/write · ×1
+- Enables the interrupt source · ×1
+- Entry[0][Number of System Localities-1] · ×1
+- Entry[0][Number of Target Proximity Domains -1] · ×1
+- Entry[1][Number of Target Proximity Domains -1] · ×1
+- Extended Address Space Descriptor · ×1
+- FIX_RTC · ×1
+- Finding the RSDP on IA-PC Systems · ×1
+- Finding the RSDP on UEFI Enabled Systems · ×1
+- FreeBSD” <FeatureGroupString> · ×1
+- GICH · ×1
+- GICV · ×1
+- GPE register blocks defined in GPE block devices · ×1
+- GPE0_BLK and GPE1_BLK register blocks · ×1
+- GPE_BIT · ×1
+- GPEx_STS and GPEx_EN fixed registers · ×1
+- GPIO-signaled ACPI Events · ×1
+- GT Block Physical address · ×1
+- GT Block Timer Structure[] · ×1
+- GTx Physical Timer Flags · ×1
+- General-Purpose Event Register Blocks · ×1
+- Generic Address Structure · ×1
+- Generic Communications Channel Status Field · ×1
+- GenericSerialBus Connection Descriptors · ×1
+- Global System Interrupt Base · ×1
+- Global System Interrupts · ×1
+- HMAT Table Structures[n] · ×1
+- HP-UX” <FeatureGroupString> · ×1
+- Hardware Identifier Length · ×1
+- Hardware Identifier Offset · ×1
+- Hardware Revision Present · ×1
+- Highest Valid Capability · ×1
+- Hypervisor Vendor Identity · ×1
+- IBFT · ×1
+- IERS · ×1
+- Identical Implementation · ×1
+- Ignore all reserved bits that are read · ×1
+- Initiator Proximity Domain List[0] · ×1
+- Initiator Proximity Domain List[1] · ×1
+- Initiator Proximity Domain List[s-1] · ×1
+- Interaction with Memory Hot Plug · ×1
+- Interleave Structure Index · ×1
+- Interrupt Controller Structure[n] · ×1
+- Interrupt-signaled ACPI events · ×1
+- KEYP · ×1
+- Latency / bandwith values · ×1
+- Links to ACPI-Related Documents · ×1
+- Linux” <FeatureGroupString> · ×1
+- Local Interrupt Controller Address · ×1
+- MCHI · ×1
+- MHSP · ×1
+- MISC · ×1
+- MPIDR · ×1
+- Manufacturing Date byte 0 · ×1
+- Manufacturing Date byte 1 · ×1
+- Manufacturing Location byte · ×1
+- Maximum Number of Clock Domains · ×1
+- Maximum Number of Proximity Domains · ×1
+- Maximum Physical Address · ×1
+- Maximum Processor Capacity · ×1
+- Memory Controller Identifier · ×1
+- Memory Device Structure [n] · ×1
+- Memory Power State Characteristics · ×1
+- Memory Power State Structure [n] · ×1
+- NBFT · ×1
+- NVDIMM Control Region Flag · ×1
+- NVDIMM Control Region Structure Index · ×1
+- NVDIMM Physical Address Region Base · ×1
+- Non-Secure EL1 Timer Flags · ×1
+- Non-Secure EL1 Timer GSIV · ×1
+- Number of Block Control Windows · ×1
+- Number of Block Data Windows · ×1
+- Number of Flush Hint Addresses in this structure · ×1
+- Number of Initiator Proximity Domains · ×1
+- Number of Lines Described · ×1
+- Number of Memory Devices · ×1
+- Number of Physical Components · ×1
+- Number of RASF Parameter blocks · ×1
+- Number of SMBIOS handles · ×1
+- Number of System Localities · ×1
+- Number of Target Proximity Domains · ×1
+- Number of private resources · ×1
+- OEMID · ×1
+- OS Loader LoadImage Start · ×1
+- OS Loader StartImage Start · ×1
+- OSPM · ×1
+- OSPM rings the door bell by writing to Doorbell register · ×1
+- Offset is ignored for the GeneralPurposeIO RegionSpace · ×1
+- Only ACPI 1 is supported · ×1
+- OpenVMS” <FeatureGroupString> · ×1
+- Operating System Vendor String Prefix · ×1
+- PCI-Compatible Base-Class · ×1
+- PCI-Compatible Programming Interface · ×1
+- PCI-Compatible Sub-Class · ×1
+- PDTT PCC Identifiers [0] · ×1
+- PDTT PCC Identifiers [1] · ×1
+- PDTT PCC Identifiers [2] · ×1
+- PDTT PCC Identifiers [3] · ×1
+- PDTT PCC Sub Channel Identifier · ×1
+- PDTT Platform Communication Channel Identifiers [] · ×1
+- PM1x_STS and PM1x_EN fixed registers · ×1
+- PNP0A05 · ×1
+- PNP0A06 · ×1
+- PNP0C08 · ×1
+- PNP0C09 · ×1
+- PNP0C0A · ×1
+- PNP0C0B · ×1
+- PNP0C0C · ×1
+- PNP0C0D · ×1
+- PNP0C0E · ×1
+- PNP0C0F · ×1
+- PNP0C80 · ×1
+- PRMT · ×1
+- PROC_C1 · ×1
+- Parking Protocol Version · ×1
+- Performance Interrupt GSIV · ×1
+- Performance Interrupt Mode · ×1
+- Physical Component Identifier m · ×1
+- Physical Component Identifier1 · ×1
+- Platform Health Assessment Record Type · ×1
+- Platform Interrupt Source Flags · ×1
+- Platform Memory Topology Table · ×1
+- Platform Returns Actual Address Range and Flags · ×1
+- Platform Telemetry Records · ×1
+- Platform Timer Structure[] · ×1
+- Power State Information Index · ×1
+- Power State Structure ID · ×1
+- Power management timer carry bit set · ×1
+- Processor Aggregator Device · ×1
+- Processor Power Efficiency Class · ×1
+- Processor topology structure[N] · ×1
+- Proximity Domain for the Attached Initiator · ×1
+- Proximity Domain for the Memory · ×1
+- RTC_S4 · ×1
+- RefreshFrame Physical Address · ×1
+- Region Format Interface Code · ×1
+- RegionSpace must be set to PCC · ×1
+- Relative Power Saving to MPS0 state · ×1
+- Root System Description Pointer and Table · ×1
+- Root System Description Table Fields · ×1
+- Runtime Performance Record Type · ×1
+- SBST · ×1
+- SCI_INT · ×1
+- SDEI · ×1
+- SMI_CMD · ×1
+- SPA Range Structure Index · ×1
+- STAO · ×1
+- SVKL · ×1
+- SWFT · ×1
+- Secure Access Components Length · ×1
+- Secure Access Components Offset · ×1
+- Secure Device Structures [] · ×1
+- Set RAS Capabilities Status · ×1
+- Size of Block Control Window · ×1
+- Size of Block Data Window · ×1
+- Size of Command Register in Block Control Windows · ×1
+- Size of Status Register in Block Control Windows · ×1
+- Static Resource Allocation Structure[n] · ×1
+- Status Register Offset in Block Control Window · ×1
+- Status bits must be latching · ×1
+- Subsystem Identifier Length · ×1
+- Subsystem Identifier Offset · ×1
+- System Description Table Header · ×1
+- System Physical Address Range Base · ×1
+- System Physical Address Range Length · ×1
+- System bus master request · ×1
+- TCPA · ×1
+- Target Proximity Domain List[0] · ×1
+- Target Proximity Domain List[1] · ×1
+- Target Proximity Domain List[t-1] · ×1
+- The BIOS read-only memory space between 0E0000h and 0FFFFFh · ×1
+- The _OSI method is implemented within the operating system · ×1
+- The concept of the ACPI Namespace is discussed · ×1
+- Timer Interrupt polarity · ×1
+- Trigger Identifier Array Offset · ×1
+- UID · ×1
+- VGIC Maintenance Interrupt Mode Flags · ×1
+- VGIC Maintenance interrupt · ×1
+- Vendor Specific Reset Reason Entry[n] · ×1
+- Vendor specific data Length · ×1
+- Vendor specific data Offset · ×1
+- Vendor-specific data Length · ×1
+- Vendor-specific data Offset · ×1
+- WBINVD · ×1
+- WDDT · ×1
+- WatchdogControlFrame Physical Address · ×1
+- Wikipedia entry for UUIDs · ×1
+- Windows” <FeatureGroupString> · ×1
+- Write the command into the CMD field · ×1
+- Write zeros to reserved bits in write-only data items · ×1
+- X Firmware Waking Vector · ×1
+- XENV · ×1
+- X_DSDT · ×1
+- \_GL · ×1
+- \_GPE · ×1
+- \_OS · ×1
+- \_OSI · ×1
+- \_PR · ×1
+- \_REV · ×1
+- \_SB · ×1
+- \_SI · ×1
+- \_TZ · ×1
+- _ADR · ×1
+- _AEI · ×1
+- _ALC · ×1
+- _ALI · ×1
+- _ALN · ×1
+- _ALP · ×1
+- _ALR · ×1
+- _ALT · ×1
+- _ART · ×1
+- _ASI · ×1
+- _ASZ · ×1
+- _ATT · ×1
+- _BAS · ×1
+- _BBN · ×1
+- _BCL · ×1
+- _BCM · ×1
+- _BCT · ×1
+- _BDN · ×1
+- _BIF · ×1
+- _BIX · ×1
+- _BLT · ×1
+- _BM · ×1
+- _BMA · ×1
+- _BMC · ×1
+- _BMD · ×1
+- _BMS · ×1
+- _BPC · ×1
+- _BPS · ×1
+- _BPT · ×1
+- _BQC · ×1
+- _BST · ×1
+- _BTH · ×1
+- _BTM · ×1
+- _BTP · ×1
+- _CBA · ×1
+- _CBR · ×1
+- _CCA · ×1
+- _CDM · ×1
+- _CID · ×1
+- _CLS · ×1
+- _CPC · ×1
+- _CRS · ×1
+- _CRT · ×1
+- _CSD · ×1
+- _CST · ×1
+- _CWS · ×1
+- _DBT · ×1
+- _DCK · ×1
+- _DCS · ×1
+- _DDC · ×1
+- _DDN · ×1
+- _DEC · ×1
+- _DEP · ×1
+- _DGS · ×1
+- _DIS · ×1
+- _DLM · ×1
+- _DMA · ×1
+- _DOD · ×1
+- _DOS · ×1
+- _DPL · ×1
+- _DRS · ×1
+- _DSD · ×1
+- _DSM · ×1
+- _DSS · ×1
+- _DSW · ×1
+- _DTI · ×1
+- _EC · ×1
+- _EDL · ×1
+- _EJD · ×1
+- _END · ×1
+- _EVT · ×1
+- _FDE · ×1
+- _FDI · ×1
+- _FDM · ×1
+- _FIF · ×1
+- _FIT · ×1
+- _FIX · ×1
+- _FLC · ×1
+- _FPS · ×1
+- _FSL · ×1
+- _FST · ×1
+- _GAI · ×1
+- _GCP · ×1
+- _GHL · ×1
+- _GL · ×1
+- _GLK · ×1
+- _GPD · ×1
+- _GPE · ×1
+- _GRA · ×1
+- _GRT · ×1
+- _GSB · ×1
+- _GTF · ×1
+- _GTM · ×1
+- _GWS · ×1
+- _HE · ×1
+- _HID · ×1
+- _HMA · ×1
+- _HOT · ×1
+- _HPP · ×1
+- _HPX · ×1
+- _HRV · ×1
+- _IFT · ×1
+- _INI · ×1
+- _INT · ×1
+- _IOR · ×1
+- _IRC · ×1
+- _LCK · ×1
+- _LEN · ×1
+- _LID · ×1
+- _LIN · ×1
+- _LL · ×1
+- _LPI · ×1
+- _LSI · ×1
+- _LSR · ×1
+- _LSW · ×1
+- _MAF · ×1
+- _MAX · ×1
+- _MBM · ×1
+- _MEM · ×1
+- _MIF · ×1
+- _MIN · ×1
+- _MLS · ×1
+- _MOD · ×1
+- _MSG · ×1
+- _MSM · ×1
+- _MTL · ×1
+- _MTP · ×1
+- _NTT · ×1
+- _OFF · ×1
+- _ON · ×1
+- _OS · ×1
+- _OSC · ×1
+- _OSI · ×1
+- _OST · ×1
+- _PAI · ×1
+- _PAR · ×1
+- _PCL · ×1
+- _PCT · ×1
+- _PDC · ×1
+- _PDL · ×1
+- _PHA · ×1
+- _PIC · ×1
+- _PIF · ×1
+- _PIN · ×1
+- _PLD · ×1
+- _PMC · ×1
+- _PMD · ×1
+- _PMM · ×1
+- _POL · ×1
+- _PPC · ×1
+- _PPE · ×1
+- _PPI · ×1
+- _PR · ×1
+- _PR0 · ×1
+- _PR1 · ×1
+- _PR2 · ×1
+- _PR3 · ×1
+- _PRE · ×1
+- _PRL · ×1
+- _PRR · ×1
+- _PRS · ×1
+- _PRT · ×1
+- _PRW · ×1
+- _PS0 · ×1
+- _PS1 · ×1
+- _PS2 · ×1
+- _PS3 · ×1
+- _PSC · ×1
+- _PSD · ×1
+- _PSE · ×1
+- _PSL · ×1
+- _PSR · ×1
+- _PSS · ×1
+- _PSV · ×1
+- _PSW · ×1
+- _PTC · ×1
+- _PTP · ×1
+- _PTS · ×1
+- _PUR · ×1
+- _PXM · ×1
+- _RBO · ×1
+- _RBW · ×1
+- _RDI · ×1
+- _REG · ×1
+- _REV · ×1
+- _RMV · ×1
+- _RNG · ×1
+- _ROM · ×1
+- _RST · ×1
+- _RT · ×1
+- _RTV · ×1
+- _RW · ×1
+- _RXL · ×1
+- _S0 · ×1
+- _S0W · ×1
+- _S1 · ×1
+- _S1D · ×1
+- _S1W · ×1
+- _S2 · ×1
+- _S2D · ×1
+- _S2W · ×1
+- _S3 · ×1
+- _S3D · ×1
+- _S3W · ×1
+- _S4 · ×1
+- _S4D · ×1
+- _S4W · ×1
+- _S5 · ×1
+- _SB · ×1
+- _SBS · ×1
+- _SCP · ×1
+- _SDD · ×1
+- _SEG · ×1
+- _SHL · ×1
+- _SHR · ×1
+- _SI · ×1
+- _SIZ · ×1
+- _SLI · ×1
+- _SLV · ×1
+- _SPD · ×1
+- _SPE · ×1
+- _SRS · ×1
+- _SRT · ×1
+- _SRV · ×1
+- _SST · ×1
+- _STA · ×1
+- _STB · ×1
+- _STM · ×1
+- _STP · ×1
+- _STR · ×1
+- _STV · ×1
+- _SUB · ×1
+- _SUN · ×1
+- _SWS · ×1
+- _TC1 · ×1
+- _TC2 · ×1
+- _TDL · ×1
+- _TFP · ×1
+- _TIP · ×1
+- _TIV · ×1
+- _TMP · ×1
+- _TPC · ×1
+- _TPT · ×1
+- _TRA · ×1
+- _TRS · ×1
+- _TRT · ×1
+- _TSD · ×1
+- _TSF · ×1
+- _TSN · ×1
+- _TSP · ×1
+- _TSS · ×1
+- _TST · ×1
+- _TTP · ×1
+- _TTS · ×1
+- _TXL · ×1
+- _TYP · ×1
+- _TZ · ×1
+- _TZD · ×1
+- _TZM · ×1
+- _TZP · ×1
+- _UID · ×1
+- _UPC · ×1
+- _UPD · ×1
+- _UPP · ×1
+- _VEN · ×1
+- _VPO · ×1
+- _WAK · ×1
+- _WPC · ×1
+- _WPP · ×1
+- the PC-AT-compatible dual 8259 interrupt controller, · ×1

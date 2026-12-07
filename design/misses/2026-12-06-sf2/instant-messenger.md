@@ -1,0 +1,934 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## instant-messenger · Name an instant messenger
+- 3G · ×1
+- 3G-324M · ×1
+- 3GPP · ×1
+- 3GPP standards · ×1
+- @Bluesky · ×1
+- @LinkedIn · ×1
+- @Mastodon · ×1
+- @Movim · ×1
+- @Reddit · ×1
+- @Youtube · ×1
+- AGPL-3.0-only · ×1
+- AGPLv3 · ×1
+- AIDA · ×1
+- AOL · ×1
+- AQQ · ×1
+- ARP · ×1
+- AT Protocol · ×1
+- AXMPP · ×1
+- About · ×1
+- Academia.edu · ×1
+- Actiance · ×1
+- Active · ×1
+- Activity stream · ×1
+- ActivityPub · ×1
+- Ad Council · ×1
+- Adobe Acrobat · ×1
+- Adobe Connect · ×1
+- Advanced email Waves · ×1
+- Aggregators · ×1
+- American conservatives · ×1
+- AmigaOS · ×1
+- Amikumu · ×1
+- Amino · ×1
+- An accompanying chat · ×1
+- Analysis software · ×1
+- Android · ×1
+- Announcements · ×1
+- Anonymous · ×1
+- AnyEvent::XMPP · ×1
+- Apache Wave · ×1
+- Apache-2.0 · ×1
+- App.net · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Application layer · ×1
+- Applications · ×1
+- Are.na · ×1
+- AsianAve · ×1
+- Ask.fm · ×1
+- AstraChat · ×1
+- Attention inequality · ×1
+- Automattic · ×1
+- Avatars United · ×1
+- Azoth · ×1
+- BBM Enterprise · ×1
+- BGP · ×1
+- BNC · ×1
+- BSD · ×1
+- BSD-3-Clause · ×1
+- Babbler · ×1
+- Backchannel · ×1
+- Background blurring · ×1
+- Badoo · ×1
+- Baidu Hi · ×1
+- Band · ×1
+- Bartering · ×1
+- BeBee · ×1
+- BeReal · ×1
+- BeagleIM · ×1
+- BeagleIM [ 23 ] · ×1
+- BeagleIM [ 3 ] · ×1
+- Bebo · ×1
+- Behance · ×1
+- Bengaluru · ×1
+- Berlin · ×1
+- Bersirc · ×1
+- BharatMatrimony · ×1
+- BiP · ×1
+- BitchX · ×1
+- Bitchat · ×1
+- BitlBee [ 24 ] · ×1
+- Bitmessage · ×1
+- BlackBerry · ×1
+- BlackBerry OS · ×1
+- Blackberry · ×1
+- Blacksky · ×1
+- Blather · ×1
+- Blind · ×1
+- Blog · ×1
+- BlueJabb · ×1
+- Bluemix · ×1
+- Bluesky · ×1
+- Bluetooth · ×1
+- Bolt · ×1
+- Bombus · ×1
+- Bombus [ 25 ] · ×1
+- BombusMod · ×1
+- Bondee · ×1
+- Bonjour · ×1
+- Bot · ×1
+- Box · ×1
+- Brainly · ×1
+- BranchOut · ×1
+- Brand page · ×1
+- Brightkite · ×1
+- Buddycloud · ×1
+- CGI:IRC · ×1
+- COVID-19 pandemic · ×1
+- CTCP · ×1
+- Calendar · ×1
+- California · ×1
+- Canadian · ×1
+- Capazoo · ×1
+- Cara · ×1
+- Category · ×1
+- CertWatch · ×1
+- Chat · ×1
+- Chat log · ×1
+- Chat/Logs · ×1
+- ChatSecure · ×1
+- ChatZilla · ×1
+- Chatbot · ×1
+- China · ×1
+- Chrome · ×1
+- ChromeOS · ×1
+- Circuit · ×1
+- Cisco Jabber · ×1
+- Citadel · ×1
+- Clapper · ×1
+- Client · ×1
+- Client / XEP · ×1
+- Client software · ×1
+- Clients · ×1
+- Cloob · ×1
+- Closed · ×1
+- Clubhouse · ×1
+- Coccinella · ×1
+- Cohost · ×1
+- Common terms · ×1
+- Communiqué · ×1
+- Community · ×1
+- Comparison of clients · ×1
+- Components · ×1
+- Comunes Collective · ×1
+- Concepts · ×1
+- Confessions page · ×1
+- Contact · ×1
+- Contact list · ×1
+- Contacts · ×1
+- Content adaptation · ×1
+- Continuity · ×1
+- Converse.js · ×1
+- Crashlytics · ×1
+- Cross-platform · ×1
+- Culver City · ×1
+- Currents · ×1
+- Customizable themes · ×1
+- Cyworld · ×1
+- DALnet · ×1
+- DCC · ×1
+- DCCP · ×1
+- DDP · ×1
+- DHCP · ×1
+- DHT · ×1
+- DJabberd · ×1
+- DNS · ×1
+- DOAP · ×1
+- Deferred · ×1
+- Defunct · ×1
+- Delhi · ×1
+- Desktop · ×1
+- Diaspora · ×1
+- Digital AMPS · ×1
+- DingTalk · ×1
+- Dino · ×1
+- Dino [ 8 ] · ×1
+- DoS attack · ×1
+- Dogolachan · ×1
+- Douban · ×1
+- Douglas Adams · ×1
+- Douyin · ×1
+- Draugiem.lv · ×1
+- Dresden · ×1
+- Drive · ×1
+- Dropbox · ×1
+- Dubai · ×1
+- Dvach · ×1
+- E2EE · ×1
+- ECN · ×1
+- EFnet · ×1
+- ERC · ×1
+- Echo · ×1
+- Edmodo · ×1
+- Eggdrop · ×1
+- Eiffel · ×1
+- Ello · ×1
+- Email address · ×1
+- Email notifications · ×1
+- Emojli · ×1
+- Emoticon · ×1
+- Encryption · ×1
+- End-to-end encryption · ×1
+- Escalus · ×1
+- Events · ×1
+- Experimental · ×1
+- Extreme Memory Profile · ×1
+- Eyegroove · ×1
+- FTP · ×1
+- FaceTime · ×1
+- Facebook · ×1
+- Facebook Chat · ×1
+- Facebook apps · ×1
+- Facebook profile · ×1
+- Federated · ×1
+- Fediverse · ×1
+- Fedora · ×1
+- File sharing · ×1
+- Final · ×1
+- Finder · ×1
+- Fire · ×1
+- Firefox · ×1
+- FirstClass · ×1
+- FitFinder · ×1
+- Flock · ×1
+- Flood · ×1
+- Fluxer · ×1
+- Foursquare · ×1
+- Foursquare City Guide · ×1
+- Fractal · ×1
+- Free Culture · ×1
+- FreeUniBG · ×1
+- Freenode · ×1
+- Friedhelm Hillebrand · ×1
+- FriendFeed · ×1
+- Friendica · ×1
+- Friends Reunited · ×1
+- Friendster · ×1
+- Fuze Box · ×1
+- GCM · ×1
+- GIF · ×1
+- GIFs · ×1
+- GNOME desktop · ×1
+- GNU social · ×1
+- GPL · ×1
+- GPL-3.0 · ×1
+- GPL-3.0-only · ×1
+- GSM · ×1
+- GSMA · ×1
+- Gab · ×1
+- Gajim [ 37 ] · ×1
+- Game platform · ×1
+- GameSurge · ×1
+- Gapo · ×1
+- Gas · ×1
+- Geni.com · ×1
+- Gettr · ×1
+- GitHub · ×1
+- Gitter · ×1
+- Gmail · ×1
+- Google · ×1
+- Google Buzz · ×1
+- Google Calendar · ×1
+- Google Chat · ×1
+- Google Chrome · ×1
+- Google Classroom · ×1
+- Google Contacts · ×1
+- Google Currents · ×1
+- Google Docs · ×1
+- Google Docs suite · ×1
+- Google Drive · ×1
+- Google Duo · ×1
+- Google Groups · ×1
+- Google Meet · ×1
+- Google Messages · ×1
+- Google Play Store · ×1
+- Google Summer of Code · ×1
+- Google Voice · ×1
+- Google Workspace · ×1
+- Google account · ×1
+- Google+ · ×1
+- Gowalla · ×1
+- GreenJab · ×1
+- Grono.net · ×1
+- Group Blogs · ×1
+- Group Calendar · ×1
+- Group Tasks · ×1
+- Group threads · ×1
+- GroupMe · ×1
+- Groups · ×1
+- Growlr · ×1
+- H.323 · ×1
+- HCL Connections · ×1
+- HCL Sametime · ×1
+- HTTP · ×1
+- HTTP/3 · ×1
+- HTTPS · ×1
+- Hall.com · ×1
+- Hashtag · ×1
+- Heello · ×1
+- Hello · ×1
+- Heroku · ×1
+- HexChat · ×1
+- Hi5 · ×1
+- Highlight · ×1
+- Hive Social · ×1
+- Home · ×1
+- Homer · ×1
+- Hostname · ×1
+- Hotmail · ×1
+- Houseparty · ×1
+- Hubski · ×1
+- Huddles · ×1
+- HybridIRC · ×1
+- Hyves · ×1
+- IBM · ×1
+- ICMP · ×1
+- IETF · ×1
+- IGMP · ×1
+- IGTV · ×1
+- IMAP · ×1
+- IMPP · ×1
+- IMVU · ×1
+- IOS · ×1
+- IP · ×1
+- IP address · ×1
+- IP addresses · ×1
+- IP telephony · ×1
+- IP v4 v6 ICMP · ×1
+- IPP · ×1
+- IPTV · ×1
+- IPsec · ×1
+- IPv4 · ×1
+- IPv6 · ×1
+- IRC Cloud · ×1
+- IRC-Galleria · ×1
+- IRCX · ×1
+- IRCd · ×1
+- IRCnet · ×1
+- ISP · ×1
+- IceWarp · ×1
+- IdeaPlane · ×1
+- Ident · ×1
+- Idka · ×1
+- Ii · ×1
+- Illumos · ×1
+- Imo · ×1
+- Implications · ×1
+- Individual · ×1
+- Infobot · ×1
+- Instagram · ×1
+- Instant messaging · ×1
+- Internet · ×1
+- Internet Protocol · ×1
+- Internet domain · ×1
+- Internet layer · ×1
+- Internet of Things · ×1
+- Internet protocol suite · ×1
+- Ircle · ×1
+- Iris · ×1
+- Irssi · ×1
+- Issues · ×1
+- JAJC · ×1
+- JAXL · ×1
+- JMAP · ×1
+- JSJaC · ×1
+- JSXC · ×1
+- Jabber ID · ×1
+- JabberCat · ×1
+- JabberLib · ×1
+- Jackline · ×1
+- Jaiku · ×1
+- Jamboard · ×1
+- Jami · ×1
+- Jappix · ×1
+- Jarkko Oikarinen · ×1
+- JavaME · ×1
+- JavaScript · ×1
+- Jeremie Miller · ×1
+- Jingle · ×1
+- JioChat · ×1
+- Jitsi · ×1
+- Jobs · ×1
+- Jongla · ×1
+- Jreen · ×1
+- K-pop · ×1
+- KDE · ×1
+- KVIrc · ×1
+- Kaidan · ×1
+- Kaidan [ 12 ] · ×1
+- Kaidan [ 39 ] · ×1
+- Kakao · ×1
+- Kavin Bharti Mittal · ×1
+- Keek · ×1
+- Keet · ×1
+- Kerberos · ×1
+- Kontalk · ×1
+- Konversation · ×1
+- Koo · ×1
+- Kopete [ 40 ] · ×1
+- Kuaishou · ×1
+- Kumu · ×1
+- Kune · ×1
+- L4S · ×1
+- LAN messenger · ×1
+- LDAP · ×1
+- LTE · ×1
+- LY Corporation · ×1
+- Lark · ×1
+- LeafChat · ×1
+- Lemon8 · ×1
+- Letterboxd · ×1
+- Libera Chat · ×1
+- Libervia · ×1
+- Libon · ×1
+- Libraries · ×1
+- Library · ×1
+- Library and plug-ins · ×1
+- License · ×1
+- Lifeknot · ×1
+- Like button · ×1
+- Likee · ×1
+- Line Corporation · ×1
+- Link layer · ×1
+- LinkedIn · ×1
+- Linkinus · ×1
+- Linphone · ×1
+- Linux · ×1
+- List of SIP software · ×1
+- List of commands · ×1
+- LiveJournal · ×1
+- London Underground · ×1
+- Loops · ×1
+- Loudmouth · ×1
+- LunarStorm · ×1
+- M virtual assistant · ×1
+- MAC · ×1
+- MGCP · ×1
+- MIT · ×1
+- MIT license · ×1
+- MLS · ×1
+- MMS · ×1
+- MPL-2.0 · ×1
+- MQTT · ×1
+- MSN Chat · ×1
+- MSNP · ×1
+- MTProto · ×1
+- MX TakaTak · ×1
+- Mac · ×1
+- Mac OS X · ×1
+- Mac OS X 10.6.6 · ×1
+- Mac OS X 10.7 "Lion · ×1
+- Mac OS X 10.9.2 · ×1
+- Mac OS X Lion · ×1
+- Macintosh · ×1
+- Macromedia · ×1
+- Macs · ×1
+- Mail.Ru · ×1
+- Makeoutclub.com · ×1
+- Maps · ×1
+- Marco Polo · ×1
+- Mark Spencer · ×1
+- Mashable · ×1
+- Mastodon · ×1
+- Matrix ID · ×1
+- Max · ×1
+- Me2day · ×1
+- MeWe · ×1
+- Meerkat · ×1
+- Meet · ×1
+- Meetup · ×1
+- Membership · ×1
+- Messages · ×1
+- Messages app · ×1
+- Messaging apps · ×1
+- Messenger · ×1
+- Messenger Kids · ×1
+- Meta Platforms · ×1
+- Miaopai · ×1
+- Mibbit · ×1
+- Micropub · ×1
+- Microsoft · ×1
+- Microsoft 365 · ×1
+- Microsoft Comic Chat · ×1
+- Microsoft Corporation · ×1
+- Microsoft Phone Link · ×1
+- Microsoft Windows · ×1
+- Microsoft account · ×1
+- Miiverse · ×1
+- Minds · ×1
+- Misskey · ×1
+- MixBit · ×1
+- Mixi · ×1
+- Mobile · ×1
+- Mobile marketing · ×1
+- Mobilizon · ×1
+- Mobli · ×1
+- Moments · ×1
+- Monal IM · ×1
+- Monal IM [ 14 ] · ×1
+- Monal IM [ 42 ] · ×1
+- Monogatary.com · ×1
+- Monthly active users · ×1
+- Moodle · ×1
+- Mountain View · ×1
+- Movim · ×1
+- Movim [ 43 ] · ×1
+- Mozilla Thunderbird · ×1
+- Mugshot · ×1
+- Multi-IM · ×1
+- Multi-protocol · ×1
+- Multiply · ×1
+- Mumble · ×1
+- Mumble [ 33 ] · ×1
+- Musical.ly · ×1
+- My World@Mail.Ru · ×1
+- Myspace · ×1
+- N/A · ×1
+- NDP · ×1
+- NET Framework · ×1
+- NK.pl · ×1
+- NLnet Foundation · ×1
+- NNTP · ×1
+- NTP · ×1
+- Name · ×1
+- Natter · ×1
+- Naver Corporation · ×1
+- Netlog · ×1
+- Netsplit · ×1
+- Nettalk · ×1
+- Network · ×1
+- Networks · ×1
+- New Hope · ×1
+- News · ×1
+- Nexopia · ×1
+- Nextdoor · ×1
+- Nickname · ×1
+- Ning · ×1
+- Nokia Asha · ×1
+- Nostr · ×1
+- Not Safe For Work · ×1
+- Notification Center · ×1
+- OFTC · ×1
+- ONC/RPC · ×1
+- OS X Mountain Lion · ×1
+- OS X Yosemite · ×1
+- OSPF · ×1
+- OStatus · ×1
+- ObjXMPP · ×1
+- Odnoklassniki · ×1
+- Office 365 · ×1
+- OkCupid · ×1
+- Online chat · ×1
+- Online community · ×1
+- Online dating · ×1
+- Online identity · ×1
+- Online petitions · ×1
+- Open · ×1
+- Open Mobile Alliance · ×1
+- Open Standard · ×1
+- Open source · ×1
+- Open standard · ×1
+- OpenDomain.org · ×1
+- OpenSocial · ×1
+- Operator · ×1
+- Orkut · ×1
+- Otter.ai · ×1
+- Overview · ×1
+- P2P · ×1
+- PCMag · ×1
+- PIRCH · ×1
+- PJIRC · ×1
+- POP · ×1
+- POP3 · ×1
+- PPP · ×1
+- PTP · ×1
+- Palringo · ×1
+- Parler · ×1
+- Path · ×1
+- Peach · ×1
+- Peeple · ×1
+- Peer-to-peer · ×1
+- Periscope · ×1
+- Personal · ×1
+- Pheed · ×1
+- Philadelphia · ×1
+- Phone number · ×1
+- Photo · ×1
+- PhotoDNA · ×1
+- Piczo · ×1
+- Pidgin Finch · ×1
+- Pidgin [ 44 ] · ×1
+- Pillowfort · ×1
+- Pincong · ×1
+- Pinger · ×1
+- Pinterest · ×1
+- Pixelfed · ×1
+- Pixnet · ×1
+- PlanetAll · ×1
+- PlentyofFish · ×1
+- Pleroma · ×1
+- Plugins · ×1
+- Plurk · ×1
+- Polling · ×1
+- Polls · ×1
+- Poparazzi · ×1
+- Posterous · ×1
+- Pownce · ×1
+- Presedia · ×1
+- Presence information · ×1
+- Preview · ×1
+- Privacy concerns · ×1
+- Professional · ×1
+- Promo.com · ×1
+- Proprietary · ×1
+- Protocol · ×1
+- Protocols · ×1
+- Psi+ · ×1
+- Psi+ [ 15 ] · ×1
+- Psi+ [ 47 ] · ×1
+- Publications · ×1
+- Pump.io · ×1
+- QQ Music · ×1
+- QR codes · ×1
+- QUIC · ×1
+- QXmpp · ×1
+- Qaiku · ×1
+- QuakeNet · ×1
+- Quassel IRC · ×1
+- Qzone · ×1
+- RCS · ×1
+- RIP · ×1
+- RSS · ×1
+- RSVP · ×1
+- RTP · ×1
+- RTSP · ×1
+- RVP · ×1
+- Rakuten · ×1
+- Readgeek · ×1
+- Reblogging · ×1
+- RedNote · ×1
+- Reddit · ×1
+- Related · ×1
+- Related protocols · ×1
+- Renren · ×1
+- ResearchGate · ×1
+- RetroShare · ×1
+- Retroshare · ×1
+- RingCentral Glip · ×1
+- Rizon · ×1
+- Rocket.Chat · ×1
+- Runscope · ×1
+- RusNet · ×1
+- SASL · ×1
+- SCTP · ×1
+- SDCC · ×1
+- SIP · ×1
+- SMS · ×1
+- SMS language · ×1
+- SMTP · ×1
+- SNMP · ×1
+- SSH · ×1
+- Safari · ×1
+- Salut à Toi · ×1
+- San Francisco · ×1
+- Sandes · ×1
+- Savoir-faire Linux · ×1
+- Scholia · ×1
+- Script · ×1
+- Seeking.com · ×1
+- Serval Project · ×1
+- Server · ×1
+- Servers · ×1
+- Services · ×1
+- Shaadi.com · ×1
+- ShareChat · ×1
+- Shareaza · ×1
+- Sharp.Xmpp · ×1
+- Shmoose · ×1
+- Short Message Service · ×1
+- Signal Foundation · ×1
+- Signal Messenger LLC · ×1
+- Signal Protocol · ×1
+- Single protocol · ×1
+- SiskinIM · ×1
+- SiskinIM [ 16 ] · ×1
+- SiskinIM [ 49 ] · ×1
+- SixDegrees.com · ×1
+- Skates · ×1
+- Skype Technologies · ×1
+- Skyrock · ×1
+- SlashNET · ×1
+- Small-world experiment · ×1
+- Small-world network · ×1
+- Smuxi · ×1
+- Snak · ×1
+- Snap Inc · ×1
+- Snapchat · ×1
+- Snapcodes · ×1
+- Snoonet · ×1
+- Snow · ×1
+- So.cl · ×1
+- Social · ×1
+- Social network · ×1
+- Social networking · ×1
+- Social profiling · ×1
+- Software · ×1
+- Solaris · ×1
+- South Korea · ×1
+- South Korean · ×1
+- Spaces · ×1
+- Spam · ×1
+- Spark [ 50 ] · ×1
+- Specifications · ×1
+- Sponsors · ×1
+- Spotify Live · ×1
+- Spoutible · ×1
+- Spring.me · ×1
+- Squawk · ×1
+- Stable · ×1
+- StanzaJS · ×1
+- Status message · ×1
+- Steam Friends · ×1
+- Steve Jobs · ×1
+- Steven Johnson · ×1
+- Stickers · ×1
+- Stoat · ×1
+- Story · ×1
+- Streetlife · ×1
+- StudiVZ · ×1
+- Subculture · ×1
+- Subscription · ×1
+- Surespot · ×1
+- Surfbook · ×1
+- Swarm · ×1
+- Swift · ×1
+- TCP · ×1
+- TLS · ×1
+- TLS/SSL · ×1
+- TOC · ×1
+- TOC2 · ×1
+- Tagged · ×1
+- Taimi · ×1
+- Takeover · ×1
+- Tal Canal · ×1
+- Talkbits · ×1
+- Tango Live · ×1
+- Taringa! · ×1
+- Tastebuds.fm · ×1
+- Tea · ×1
+- Tea Party Community · ×1
+- TeaOnHer · ×1
+- TeamNote · ×1
+- TeamSpeak · ×1
+- Technology · ×1
+- Technology portal · ×1
+- Telecommunications Act · ×1
+- Telepathy · ×1
+- Tellonym · ×1
+- Telnet · ×1
+- Tencent · ×1
+- Tencent Holdings · ×1
+- Textfree · ×1
+- The Meet Group · ×1
+- The New York Times · ×1
+- The Palace · ×1
+- Themes · ×1
+- Third Voice · ×1
+- Thirst trap · ×1
+- Threads · ×1
+- Thunderbird · ×1
+- Tigase Swift · ×1
+- TikTok · ×1
+- Time · ×1
+- Time Warner · ×1
+- Tkabber [ 51 ] · ×1
+- Tokyo · ×1
+- Tool · ×1
+- Tools · ×1
+- Tor network · ×1
+- Tout · ×1
+- TradingView · ×1
+- Traditional Chinese · ×1
+- Transport layer · ×1
+- Trello · ×1
+- Triller · ×1
+- Trust Café · ×1
+- Truth Social · ×1
+- Tuenti · ×1
+- Tumblr · ×1
+- Tunnels · ×1
+- Tuzki · ×1
+- Twitter · ×1
+- U-Report · ×1
+- UDP · ×1
+- UIN · ×1
+- UNICEF · ×1
+- US$ · ×1
+- Uber · ×1
+- Ubuntu · ×1
+- Undernet · ×1
+- Unix-like · ×1
+- UnrealIRCd · ×1
+- Untappd · ×1
+- UpScrolled · ×1
+- Use in investigations · ×1
+- Use in politics · ×1
+- User interface · ×1
+- User profile · ×1
+- User sex differences · ×1
+- Username · ×1
+- Username URL · ×1
+- Uses · ×1
+- VK · ×1
+- VK Messenger · ×1
+- VSTalk · ×1
+- Valve · ×1
+- Vayusphere · ×1
+- Vero · ×1
+- Verse · ×1
+- Version · ×1
+- ViLTE · ×1
+- Viadeo · ×1
+- Video calls · ×1
+- Videotelephony · ×1
+- Vine · ×1
+- Vines · ×1
+- Virtual community · ×1
+- Virtual community list · ×1
+- Visual IRC · ×1
+- Viva Engage · ×1
+- VoIP · ×1
+- Voice · ×1
+- Voice over IP · ×1
+- Voxt.ai · ×1
+- WAP · ×1
+- WOLF · ×1
+- WTW · ×1
+- Walkie-talkie · ×1
+- Wall.fm · ×1
+- Web · ×1
+- Web 2.0 Suicide Machine · ×1
+- Web browser components · ×1
+- Web-based · ×1
+- WebRTC · ×1
+- Webcam · ×1
+- WeeChat · ×1
+- Weibo · ×1
+- Whisper · ×1
+- White-label services · ×1
+- Wi-Fi · ×1
+- WiFi · ×1
+- Wikipedia · ×1
+- Wikis · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows Live Spaces · ×1
+- Windows Phone · ×1
+- Wire Swiss · ×1
+- Wokkel · ×1
+- WordPress · ×1
+- Workday · ×1
+- Wretch · ×1
+- X · ×1
+- XAMPP · ×1
+- XChat · ×1
+- XDCC · ×1
+- XING · ×1
+- XML · ×1
+- XMPP Jingle · ×1
+- XMPP protocol · ×1
+- XMPP4R · ×1
+- XMPPFramework · ×1
+- XMPPHP · ×1
+- XSF · ×1
+- Xanga · ×1
+- Xbox One · ×1
+- YMSG · ×1
+- Yahoo! · ×1
+- Yahoo! 360° · ×1
+- Yahoo! Kickstart · ×1
+- Yahoo! Mash · ×1
+- Yahoo! Meme · ×1
+- Yammer · ×1
+- YateClient · ×1
+- Yaxim · ×1
+- Yaxim [ 52 ] · ×1
+- Yo · ×1
+- Z-XMPP · ×1
+- ZNC · ×1
+- Zalo · ×1
+- Zapier · ×1
+- Zendesk · ×1
+- Zoom · ×1
+- ZunZuneo · ×1
+- Zune Social · ×1
+- aioxmpp · ×1
+- cl-xmpp · ×1
+- dxmpp · ×1
+- eBay · ×1
+- eConozco · ×1
+- eWorld · ×1
+- eyeCU · ×1
+- gloox · ×1
+- iGap · ×1
+- iOS · ×1
+- iOS device · ×1
+- iPad · ×1
+- iPadOS · ×1
+- iPhone · ×1
+- iPhone 4 · ×1
+- iPhone OS 3 · ×1
+- iPhones · ×1
+- iPod Touch · ×1
+- iTunes Ping · ×1
+- iWiW · ×1
+- ircII · ×1
+- jackal · ×1
+- jj · ×1
+- macOS · ×1
+- macOS Mojave · ×1
+- net::XMPP · ×1
+- psyced · ×1
+- pyxmpp2 · ×1
+- qutIM · ×1
+- sj · ×1
+- suite of Google apps · ×1
+- txxmmp · ×1
+- voice over IP · ×1
+- watchOS · ×1
+- xmppc · ×1
+- xmppcd · ×1

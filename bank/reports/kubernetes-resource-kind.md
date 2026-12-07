@@ -111,3 +111,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/kubernetes-resource-kind.md: 0.
 - Left for you in the Inbox: 0.
+
+### 2026-12-07 05:10 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): LocalSubjectAccessReview, SelfSubjectAccessReview, SelfSubjectReview, SelfSubjectRulesReview, SubjectAccessReview, TokenReview.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/kubernetes-resource-kind.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/kubernetes-resource-kind.md: 2.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

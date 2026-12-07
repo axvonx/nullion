@@ -139,11 +139,152 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## vaporware
+_Name a piece of vaporware_
+
+Works on my machine:
+- [ ] Project Xanadu
+- [ ] Copland
+- [ ] Phantom
+- [ ] Windows Cairo
+- [ ] other: 
+
+Bit Flip:
+- [ ] iLoo
+- [ ] Amiga Walker
+- [ ] Microsoft Talisman
+- [ ] Konix Multisystem
+- [ ] ILoo
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 15 |
+| harvest | done | 0 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 12 |
+| merge | done | 31 |
+| aliases | done | 16 |
+| recall | failed | 13 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Re-source report
+
+2026-12-06 23:52 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 103 -> 103 (0 added). Scope: existing.
+- Head recall (probe of 44): 23 -> 23 playable. Still missed (no source names them; add by hand if they belong): WinFS, Pink, IBM Workplace OS, Project Monterey, Windows Neptune, Sega Neptune, Atari Jaguar II, Commodore Hombre, Amiga AAA, Commodore 65, Acorn Phoebe, EarthBound 64, Warcraft Adventures: Lord of the Clans, Ultima X: Odyssey, Dinosaur Planet, Super Mario 128, Sonic Xtreme, Shenmue III, Ultima IX: Ascension, Netscape 6, Chandler.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 5,867 tokens in, 19,301 out; 85 s wall (memory 83s, sources 2s).
+
+### Added, by tier
+
+## vaporware
+_Name a piece of vaporware_
+
+Works on my machine:
+- [ ] Project Xanadu
+- [ ] Copland
+- [ ] Phantom
+- [ ] Windows Cairo
+- [ ] other: 
+
+Bit Flip:
+- [ ] iLoo
+- [ ] Amiga Walker
+- [ ] Microsoft Talisman
+- [ ] Konix Multisystem
+- [ ] ILoo
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 15 |
+| harvest | done | 0 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 12 |
+| merge | done | 31 |
+| aliases | done | 16 |
+| recall | failed | 164 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## vaporware
+_Name a piece of vaporware_
+
+Works on my machine:
+- [ ] Project Xanadu
+- [ ] Copland
+- [ ] Phantom
+- [ ] Windows Cairo
+- [ ] other: 
+
+Bit Flip:
+- [ ] iLoo
+- [ ] Amiga Walker
+- [ ] Microsoft Talisman
+- [ ] Konix Multisystem
+- [ ] ILoo
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 15 |
+| harvest | done | 0 |
+| filter | done | 26 |
+| compare | done | 0 |
+| escalate | done | 12 |
+| merge | done | 31 |
+| aliases | done | 16 |
+| recall | failed | 24 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:23 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (43): Windows Blackcomb, Netscape Navigator 5, IBM Workplace OS, Project Monterey, Microsoft Hailstorm, Palm Foleo, Intel Larrabee, HP The Machine, Commodore 65, Amiga Hombre, Intel Tejas, Project Offset, Agent, Earthbound 64, Sonic Xtreme, Fallout Van Buren, Star Wars: Battlefront III, Warcraft Adventures: Lord of the Clans, Torn, Aliens: Crucible, Propeller Arena, Rainbow Six: Patriots, Stonekeep, Battlecruiser 3000AD, S.T.A.L.K.E.R.: Shadow of Chernobyl, Ultima IX: Ascension, Chandler, Lotus 1-2-3 Release 3, Apple Pink, Windows Neptune, IBM Future Systems project, Windows Nashville, Voodoo 5 6000, 3dfx Rampage, Intel Timna, Ultima X: Odyssey, Beyond Good & Evil 2, Freedom Planet 2, Half-Life 2, Kerbal Space Program 2, Saygus V2, Squadron 42, Star Citizen.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/vaporware.md: 1.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): S.T.A.L.K.E.R. 2: Heart of Chornobyl (Vaporware list names S.T.A.L.K.E.R. (the cancelled 2009-era sequel project), but the listed title here is the game that shipped in Nov 2024 after years of delay and a cancellation, which is a different product framing; the alias 'S.T.A.L.K.E.R' is the original game that shipped in 2007. Not clearly a notorious-delay-then-shipped entry as named, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Sinclair Pandora, Dinosaur Planet, Ultima Worlds Online: Origin, Tiberium.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/vaporware.md: 0.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Pipeline report
 
-Generated 2026-12-06 08:29 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 16/31 well-known probe answers playable (52%, bar 80% for claude-sonnet-5-5); all depths 32/69 (46%); 36 Inbox-only, 1 added to the Inbox; misses: Windows Blackcomb, Netscape Navigator 5, IBM Workplace OS, Project Monterey, Microsoft Hailstorm, Microsoft Project Green,**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 20/27 well-known probe answers playable (74%, bar 80% for claude-sonnet-5-5); all depths 54/58 (93%); 4 Inbox-only, 0 added to the Inbox; misses: Perfect Dark, Metroid Prime 4, Vampire: The Masquerade – Bloodlines 2, Nintendo 64DD (design/recall/vaporware-probe.md): be**
 
 Needs a human look:
 - scripts/bank/plans/vaporware.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -155,8 +296,8 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 79, pass B kept 79 of 223 harvested lines |
 | obvious coverage | PASS | 26/26 obvious answers accepted |
-| head recall | FAIL | head 16/31 well-known probe answers playable (52%, bar 80% for claude-sonnet-5-5); all depths 32/69 (46%); 36 Inbox-only, 1 added to the Inbox; misses: Windows Blackcomb, Netscape Navigator 5, IBM Workplace OS, Project Monterey, Microsoft Hailstorm, Microsoft Project Green, Palm Foleo, Intel Larrabee, HP The Machine, Commodore 65, Sinclair Pandora, Amiga Hombre ... (design/recall/vaporware-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 103 tiered answers (roadmap admission test: at least 40) |
+| head recall | FAIL | head 20/27 well-known probe answers playable (74%, bar 80% for claude-sonnet-5-5); all depths 54/58 (93%); 4 Inbox-only, 0 added to the Inbox; misses: Perfect Dark, Metroid Prime 4, Vampire: The Masquerade – Bloodlines 2, Nintendo 64DD (design/recall/vaporware-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | PASS | 146 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
@@ -164,17 +305,17 @@ Needs a human look:
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 1 | 1 |
+| Off-by-one | 3 | 3 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 22 | 22 |
-| Memory leak | 7 | 7 |
-| Race condition | 20 | 20 |
-| Heisenbug | 52 | 52 |
+| Null pointer exception | 16 | 16 |
+| Memory leak | 6 | 6 |
+| Race condition | 23 | 23 |
+| Heisenbug | 97 | 97 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 37.
+Inbox (never accepted in play): 12.
 
-Source gaps (report only, adopting a source is the owner's call): 43 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/vaporware.md).
+Source gaps (report only, adopting a source is the owner's call): 11 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/vaporware.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -223,8 +364,8 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 12 |
 | merge | done | 31 |
-| aliases | done | 16 |
-| recall | failed | 13 |
+| aliases | done | 32 |
+| recall | failed | 21 |
 | links | pending |  |
 | precision | pending |  |
 | search | pending |  |

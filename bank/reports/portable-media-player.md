@@ -228,3 +228,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:12 UTC (Sonnet; precision check 7/10, second sample 7/10; flagged (stayed in the Inbox): iBasso (iBasso is a brand (maker of DAPs and amps) and not a named product line. The spec rejects bare brand names with no distinct product line. It is also unsourced, from memory only.); Lotoo (Lotoo is a brand (the Paw line of DAPs is its product line). The bare brand name is not a product line, and the evidence is unsourced memory only.); Creative Zen Stone (Zen Stone is a model within the Creative Zen line, which is already the product-line entry. The scope spec accepts names of lines and not individual models, and the only evidence is the Creative Zen article. It is a model or sub-line of Zen, not a separate line.); Cayin (Cayin is a manufacturer brand; its players are N-series models (N3, N6). Brand alone with no named line is out.); Creative Zen X-Fi (X-Fi is a model/variant of the Creative Zen line (Zen X-Fi, X-Fi2, X-Fi3), a specific model rather than a distinct line; alias of Creative Zen.); Hidizs (Hidizs is a brand/manufacturer, not a product line; its players are models like AP80, so the bare brand is out.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (14): Sony Walkman Professional -> Walkman, Sony MZ-R series -> Walkman, Creative Zen Xtreme -> Creative Zen, Creative Zen Micro -> Creative Zen, Apple iPod video -> iPod, Samsung YP-P series -> Samsung Yepp, Sony Walkman NW-A series -> Walkman, Sony Walkman NW-ZX series -> Walkman, Pioneer XDP series -> Pioneer XDP, Hiby R-series -> HiBy, Shanling M-series -> Shanling, Cowon X9 -> Cowon iAudio, SanDisk Sansa Clip -> Sansa, SanDisk Sansa Fuze -> Sansa.
+- Rejected to design/inbox-rejected/portable-media-player.md: 3.
+- Left for you in the Inbox: 28 (28 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Jewel Pod, Philips Expanium, Apple iPod OS, Cowon JetAudio, IXI, Aiwa CassetteBoy, Sansa Clip, VAIO Pocket, Neuros, Creative Zen X-Fi, iBasso, Cayin, Lotoo, Hidizs, theBit Opus, HiBy OS, HipZip, OpenNeo, Sûrtab, Talkgirl.
+- Folded into an existing answer as an alias (3): Creative Zen Stone -> Creative Zen, Sansa Express -> Sansa, Sansa View -> Sansa.
+- Rejected to design/inbox-rejected/portable-media-player.md: 1.
+- Left for you in the Inbox: 22 (22 unsure, 0 titles to name, 0 clash with a tiered name).

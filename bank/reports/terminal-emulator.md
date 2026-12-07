@@ -215,3 +215,21 @@ Bit Flip:
 | links | done | 31 |
 | precision | done | 41 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:11 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): AbsoluteTelnet, Blink Shell, ConsoleZ, Darktile, Electerm, Extraterm, Fyne Terminal, Kermit 95, Liri Terminal, MacTerm, MacTerminal, Red Ryder, SyncTERM, TN3270 Plus, Termite, Termux, TotalTerminal, Wave Terminal, Wayst, a-Shell, Cutefish Terminal, eDEX-UI, evilvte, mtm, Shell In A Box, tn3270, tn5250, Velocitty, WeTTY, wsltty, AnderShell 3000, PComm, ProTERM, QMLKonsole.
+- Folded into an existing answer as an alias (1): https://crt.no/ -> cool-retro-term.
+- Rejected to design/inbox-rejected/terminal-emulator.md: 2.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:25 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Deepin Terminal (GTK) (Variant of Deepin Terminal (the older GTK version); a version/toolkit variant of the Deepin Terminal entry rather than a distinct name, and the Deepin Terminal name is the canonical answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): CuteCom, Kermit, IBM Personal Communications, Ajaxterm, Anyterm, Lirios Terminal, CoreTerminal, Maui Station, Termius, VTM, jQuery Terminal.
+- Folded into an existing answer as an alias (2): st-rs-git -> st, st-rs -> st.
+- Rejected to design/inbox-rejected/terminal-emulator.md: 17.
+- Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -10,6 +10,32 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Null pointer exception
 - quantum Fourier transform | QFT (auto)
+- Hamiltonian simulation (auto)
+
+## Memory leak
+- Boson Sampling (auto)
+- Hadamard test (auto)
+- Hidden subgroup problem | Hidden subgroup (auto)
+- Quantum walk (auto)
+- Solovay–Kitaev algorithm | Solovay–Kitaev (auto)
+- Quantum Convolutional Neural Network | quantum convolutional (auto)
+- Adiabatic quantum optimization (auto)
+
+## Race condition
+- Adiabatic quantum computation (auto)
+- Element distinctness | Element distinctness problem (auto)
+- HOMFLY polynomial estimation | HOMFLY polynomials (auto)
+- Hidden linear function problem (auto)
+- Hidden matching (auto)
+- Jones polynomial approximation | Jones polynomials (auto)
+- QGAN | Quantum Generative Adversarial Networks (auto)
+- Swap test (auto)
+- Triangle finding algorithm | Triangle finding problem (auto)
+- Hidden shift problem (auto)
+- Quantum Gradient Estimation | Gradient Estimation (auto)
+- Linear Combination of Unitaries (LCU) | LCU Linear Combination of Unitaries (auto)
+- Quantum Imaginary-Time Evolution | QITE Q. Imaginary-Time Evolution (auto)
+- Quantum Semi-Definite Programming | QSDP Q. Semi-Definite Programming (auto)
 
 ## Heisenbug
 - Ambainis element distinctness algorithm (auto)
@@ -60,7 +86,7 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Continuous-time quantum walk | CTQW (auto)
 - quantum period finding (auto)
 - iterative phase estimation | IPE (auto)
-- Trotter-based simulation | Trotterization (auto)
+- Trotter-based simulation | Trotterization | Trotterized Hamiltonian simulation (auto)
 - BBHT algorithm | Boyer–Brassard–Høyer–Tapp algorithm | Boyer–Brassard–Hoyer–Tapp algorithm (auto)
 - iterative amplitude estimation | IAE (auto)
 - maximum likelihood amplitude estimation | MLAE (auto)
@@ -68,9 +94,29 @@ id: quantum-algorithm · domain: data-graphics-algorithms · status: approved
 - Jordan's gradient algorithm | Jordan's gradient estimation (auto)
 - linear combination of unitaries | LCU (auto)
 - quantum sort (auto)
+- Hidden shift algorithm (auto)
+- DQC1 (auto)
+- Quantum Singular-Value Decomposition | QSVD Q. Singular-Value Decomposition (auto)
+- Grochow-Qiao group isomorphism algorithm | group isomorphism (auto)
 
 ## Bit Flip
 - Aharonov–Jones–Landau algorithm | AJL algorithm
 
 ## Inbox
-- Hidden shift algorithm (suggested: heisenbug)
+- Algorithmic cooling (suggested: race)
+- Qubitization / Quantum Signal Processing (suggested: heisenbug)
+- Random Circuit Sampling (suggested: leak)
+- Abelian Hidden Subgroup (suggested: race)
+- Abelian hidden subgroup problem (suggested: race)
+- Adiabatic Algorithms (suggested: race)
+- Class Group (suggested: race)
+- Gaussian Boson Sampling | GBS Gaussian Boson Sampling (suggested: race)
+- Gradient Estimation and Learning Polynomials (suggested: heisenbug)
+- Hidden Nonlinear Structures (suggested: heisenbug)
+- Lattice Problems by Filtering (suggested: heisenbug)
+- Quantum Adiabatic Algorithm | QA Q. Adiabatic (suggested: leak)
+- exponential sum (suggested: heisenbug)
+- graph collision (suggested: race)
+- graph sparsification (suggested: heisenbug)
+- Principal ideal problem | principal ideal (suggested: race)
+- van Dam and Sasaki (suggested: heisenbug)

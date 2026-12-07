@@ -1,0 +1,528 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## hypervisor · Name a hypervisor
+- 32b · ×1
+- 86Box · ×1
+- A Performance Comparison of Hypervisors · ×1
+- ABI · ×1
+- AGPLv3 · ×1
+- AI-assisted virtualization software · ×1
+- AIGLX · ×1
+- AIX · ×1
+- AMD-V · ×1
+- AMD-V and Intel-VT-x · ×1
+- ARM · ×1
+- ARM Cortex-A15 MPCore · ×1
+- AUTOSAR · ×1
+- Altair 8800 · ×1
+- Amazon ECS · ×1
+- Amazon Machine Image · ×1
+- Android · ×1
+- Apache 2.0 · ×1
+- AppScale · ×1
+- Application · ×1
+- Application containers · ×1
+- Apptainer · ×1
+- BSD · ×1
+- Basilisk II · ×1
+- BeOS · ×1
+- Blue Pill · ×1
+- Blue Pill malware · ×1
+- BlueStacks · ×1
+- Bochs · ×1
+- Bochs [ 22 ] · ×1
+- BrandZ · ×1
+- CDDL · ×1
+- CHARON · ×1
+- CHIP-8 · ×1
+- CP/CMS · ×1
+- CTSS · ×1
+- Cambridge Scientific Center · ×1
+- Cameyo · ×1
+- Canonical Ltd · ×1
+- Ceedo · ×1
+- CentOS · ×1
+- Ceph · ×1
+- Cgroups · ×1
+- CherryOS · ×1
+- Chroot · ×1
+- Citrix Systems · ×1
+- Citrix Virtual Apps · ×1
+- Citrix Virtual Desktops · ×1
+- Client hypervisor · ×1
+- Cloud-native network function · ×1
+- CoWare · ×1
+- CoWare Virtual Platform · ×1
+- Cobbler · ×1
+- Command CICS · ×1
+- Comparison of OS emulation or virtualization apps on Android · ×1
+- Comparison of application virtualization software · ×1
+- Comparison of platform virtualization software · ×1
+- Connectix · ×1
+- Connectix Virtual PC · ×1
+- Containerization software · ×1
+- Containers · ×1
+- Cooperative Linux · ×1
+- DOS · ×1
+- DOS/360 · ×1
+- DOS/VS · ×1
+- DOSBox · ×1
+- DOSEMU · ×1
+- Dalvik · ×1
+- Dan Aloni · ×1
+- Darwin · ×1
+- Data General · ×1
+- DbDOS · ×1
+- Desktop · ×1
+- Digital Equipment Corporation · ×1
+- DirectX · ×1
+- Distributed Overlay Virtual Ethernet · ×1
+- Distrobox · ×1
+- Docker · ×1
+- DosBox · ×1
+- DragonFly BSD · ×1
+- Eclipse · ×1
+- Embedded hypervisors · ×1
+- Emulation software · ×1
+- Ericom Software · ×1
+- Ethernet VPN · ×1
+- Eucalyptus · ×1
+- Extreme · ×1
+- Fabrice Bellard · ×1
+- Flatpak · ×1
+- Free virtualization software · ×1
+- FreeBSD · ×1
+- FreeBSD Jail · ×1
+- FreeBSD jail · ×1
+- FreeNAS · ×1
+- GNU GPLv2 · ×1
+- GPL · ×1
+- GPL version 2 · ×1
+- GPL version 3 · ×1
+- GPLv2 · ×1
+- GXemul · ×1
+- Ganeti · ×1
+- Ganeti Web Manager · ×1
+- General Dynamics Corporation · ×1
+- Generic Network Virtualization Encapsulation · ×1
+- GlusterFS · ×1
+- Green Hills Software · ×1
+- HP · ×1
+- HP Integrity Virtual Machines · ×1
+- HP Virtual Connect · ×1
+- HP-UX · ×1
+- Haiku · ×1
+- Hardware · ×1
+- Hardware virtualization · ×1
+- Hercules · ×1
+- Hewlett-Packard · ×1
+- HiperSocket · ×1
+- Honeywell · ×1
+- Hooksafe · ×1
+- Hosted · ×1
+- Hyper-V Server 2008 R2 · ×1
+- Hyper-converged infrastructure · ×1
+- Hyper-converged infrastructures · ×1
+- Hyperjacking · ×1
+- Hypervisor · ×1
+- I/O virtualization · ×1
+- IA-64 · ×1
+- IBM · ×1
+- IBM System/360-67 · ×1
+- ISO · ×1
+- ITRON · ×1
+- ITS · ×1
+- IUCV · ×1
+- IaaS · ×1
+- Illumos · ×1
+- Ilwaco · ×1
+- Independent · ×1
+- InfraKit · ×1
+- InstallFree · ×1
+- Integrity Virtual Machines · ×1
+- Intel · ×1
+- Intel VMX · ×1
+- Intel VT-x · ×1
+- InterMezzo · ×1
+- Interdata · ×1
+- Itanium · ×1
+- JPC · ×1
+- JSTOR · ×1
+- Java Virtual Machine · ×1
+- Jeff Dike · ×1
+- KVM oVirt · ×1
+- Kimchi · ×1
+- Kubernetes · ×1
+- L4 · ×1
+- L4Linux · ×1
+- LDoms / Oracle VM Server for SPARC · ×1
+- LGP-30 · ×1
+- LGPL · ×1
+- LPARs · ×1
+- LXC · ×1
+- Learn how and when to remove this message · ×1
+- Libguestfs · ×1
+- Libquantum · ×1
+- Libvirt · ×1
+- Linux · ×1
+- Linux distributions · ×1
+- Linux on IBM Z · ×1
+- Linux-VServer · ×1
+- List of computer system emulators · ×1
+- List of emulators · ×1
+- List of portable application creators · ×1
+- Live Partition Mobility · ×1
+- Lmctfy · ×1
+- Logical partition · ×1
+- LynuxWorks · ×1
+- LynxOS · ×1
+- M68k · ×1
+- MIPS · ×1
+- MITS · ×1
+- MVS · ×1
+- Mac OS 9 · ×1
+- Mach · ×1
+- Maemo · ×1
+- Marionnet · ×1
+- Matthew Dillon · ×1
+- MeP · ×1
+- Merge · ×1
+- Microcode · ×1
+- Microsoft · ×1
+- Microsoft App-V · ×1
+- Microsoft Hyper-V Server · ×1
+- Microsoft Hyper-V Server 2008 R2 · ×1
+- Microsoft Hyper-V Server 2008 R2 [ 50 ] · ×1
+- Microsoft Hyper-V Server 2012 R2 · ×1
+- Microsoft Hyper-V Server 2012 [ 52 ] · ×1
+- Microsoft Hyper-V Server 2016 [ 54 ] · ×1
+- Microsoft Virtual Server 2005 R2 · ×1
+- Microsoft Windows · ×1
+- MojoPac · ×1
+- MorphOS · ×1
+- Motorola 88000 · ×1
+- Multi-core · ×1
+- NVGRE · ×1
+- Name · ×1
+- Native · ×1
+- Native virtualization · ×1
+- NetBSD · ×1
+- Network · ×1
+- Nimbus · ×1
+- North Carolina State University · ×1
+- Novell ZENworks Application VIrtualization · ×1
+- Nucleus · ×1
+- OS containers · ×1
+- OS virtualization and emulation on Android · ×1
+- OS-level virtualization · ×1
+- OS/2 · ×1
+- OS/360 · ×1
+- OSE · ×1
+- OSEK · ×1
+- OSx86 · ×1
+- OVPsim · ×1
+- OVirt · ×1
+- Omnissa Horizon · ×1
+- Open vSwitch · ×1
+- OpenBSD · ×1
+- OpenNebula · ×1
+- OpenNebula Systems · ×1
+- OpenQRM · ×1
+- OpenSAF · ×1
+- OpenShift · ×1
+- OpenSolaris · ×1
+- OpenSolaris for System z · ×1
+- OpenStack · ×1
+- OpenVMS · ×1
+- OpenVNet · ×1
+- OpenVZ · ×1
+- Operating system · ×1
+- Operating system-level virtualization · ×1
+- Oracle Corporation · ×1
+- Oracle Enterprise Manager Ops Center · ×1
+- Oracle Linux · ×1
+- Oracle VM Server for SPARC · ×1
+- Oracle VM Server for x86 · ×1
+- Orchestration · ×1
+- PA-RISC · ×1
+- PC · ×1
+- PCem · ×1
+- PDP-1 · ×1
+- PDP-10 · ×1
+- PDP-11 · ×1
+- PDP-15 · ×1
+- PDP-4 · ×1
+- PDP-7 · ×1
+- PDP-8 · ×1
+- PDP-9 · ×1
+- POWER4 · ×1
+- POWER5 · ×1
+- POWER6 · ×1
+- POWER7 · ×1
+- POWER8 · ×1
+- POWER9 · ×1
+- PR/SM · ×1
+- Pano Logic · ×1
+- Parallel Virtual Machine · ×1
+- Parallels RAS · ×1
+- Parallels Server for Mac · ×1
+- Parallels Workstation Extreme · ×1
+- Paravirtualized · ×1
+- PearPC · ×1
+- Perkin-Elmer · ×1
+- Platform virtualization software · ×1
+- Player · ×1
+- Podman · ×1
+- Popek and Goldberg virtualization requirements · ×1
+- Porting · ×1
+- Poul-Henning Kamp · ×1
+- Power · ×1
+- Power10 · ×1
+- PowerPC · ×1
+- Proprietary · ×1
+- Proxmox · ×1
+- Proxmox VE · ×1
+- Puppet · ×1
+- Q · ×1
+- QCOW · ×1
+- QCOW2 · ×1
+- QEMU w/ kqemu module · ×1
+- QEMU w/ qvm86 module · ×1
+- QNX · ×1
+- QPL · ×1
+- QuickTransit · ×1
+- Qumranet · ×1
+- R2 · ×1
+- RDP · ×1
+- RHEL · ×1
+- RISC-V · ×1
+- RTEMS · ×1
+- RTS · ×1
+- RTS Hypervisor · ×1
+- Rawdisk · ×1
+- Real-Time Systems GmbH · ×1
+- Red Hat Enterprise Linux · ×1
+- Related kernel features · ×1
+- Remote Desktop Services · ×1
+- Remote Graphics Software · ×1
+- RemoteFX · ×1
+- Renesas · ×1
+- RingCube vDesk · ×1
+- Robert P. Goldberg · ×1
+- Royal McBee · ×1
+- Rudder · ×1
+- Rump kernel · ×1
+- S/390 · ×1
+- SGI · ×1
+- SIMH · ×1
+- SIMMON · ×1
+- SIMNET · ×1
+- SMP · ×1
+- SPARC · ×1
+- SPARC T series · ×1
+- SPECvirt · ×1
+- SUSE · ×1
+- SVISTA · ×1
+- SWsoft · ×1
+- SYSGO · ×1
+- Salt · ×1
+- Scientific Data Systems · ×1
+- Sebastian Biallas · ×1
+- Serenity Systems International · ×1
+- SheepShaver · ×1
+- Simics · ×1
+- Simple Protocol for Independent Computing Environments · ×1
+- SmartOS · ×1
+- Snapshots · ×1
+- Solaris · ×1
+- Solaris 10 · ×1
+- Solaris Containers · ×1
+- Specialized · ×1
+- Sprite · ×1
+- Storage virtualization · ×1
+- Stratoscale · ×1
+- Stromasys · ×1
+- SubOS · ×1
+- SubVirt · ×1
+- Sun Microsystems · ×1
+- SuperH · ×1
+- Superdome · ×1
+- Supervisor Call instruction · ×1
+- Symantec Workspace Virtualization · ×1
+- Symbian · ×1
+- Synnefo · ×1
+- Synopsys · ×1
+- Sysjail · ×1
+- Systancia · ×1
+- System Center Virtual Machine Manager · ×1
+- System z · ×1
+- System/3 · ×1
+- System/360 · ×1
+- System/370 · ×1
+- System/390 · ×1
+- TMS320C64xx · ×1
+- TOPS-10 · ×1
+- TOPS-20 · ×1
+- TRANGO · ×1
+- TRANGO Virtual Processors · ×1
+- TSS/360 · ×1
+- TSS/370 · ×1
+- Tahoe-LAFS · ×1
+- Tensilica · ×1
+- Teradici · ×1
+- Texas Instruments · ×1
+- This list may not reflect recent changes · ×1
+- TinyOS · ×1
+- Tools · ×1
+- Toshiba · ×1
+- Transitive Corp · ×1
+- Turbo · ×1
+- Turbonomic · ×1
+- UTM · ×1
+- UltraSPARC T1 · ×1
+- UltraSPARC T2 · ×1
+- Ultrix · ×1
+- Univention Corporate Server · ×1
+- University of Michigan · ×1
+- University of Oxford · ×1
+- University of Washington · ×1
+- Unix · ×1
+- Unix-like · ×1
+- User Mode Linux · ×1
+- User-mode Linux · ×1
+- VAX · ×1
+- VAX/VMS · ×1
+- VDI · ×1
+- VHD · ×1
+- VM · ×1
+- VM family · ×1
+- VM/CMS · ×1
+- VM/XA · ×1
+- VMDK · ×1
+- VMGL · ×1
+- VMI · ×1
+- VMM · ×1
+- VMmark · ×1
+- VMware · ×1
+- VMware ESX Server 2.5.3 · ×1
+- VMware ESX Server 3.0 · ×1
+- VMware ESX Server 3.0 atp · ×1
+- VMware ESX Server 4.0 · ×1
+- VMware ESXi Server · ×1
+- VMware ESXi Server 5.5 · ×1
+- VMware ESXi VMware vSphere · ×1
+- VMware Fusion 2.0 · ×1
+- VMware Infrastructure · ×1
+- VMware Player 15.0 [ 42 ] · ×1
+- VMware ThinApp · ×1
+- VMware VMFS · ×1
+- VMware Workstation 5.5 · ×1
+- VMware Workstation 6.0 · ×1
+- VMware Workstation 7.0 and 8.0 · ×1
+- VMware vSphere · ×1
+- Vagrant · ×1
+- Virt-manager · ×1
+- Virtual DOS machine · ×1
+- Virtual Extensible LAN · ×1
+- Virtual Iron 3.1 · ×1
+- Virtual Iron 4.2 · ×1
+- Virtual Machine · ×1
+- Virtual Machine Manager · ×1
+- Virtual PC 2007 · ×1
+- Virtual PC 7 for Mac · ×1
+- Virtual Platform · ×1
+- Virtual Server 2005 R2 · ×1
+- Virtual kernel architectures · ×1
+- Virtual machine · ×1
+- Virtual machines · ×1
+- Virtual memory · ×1
+- Virtual security switch · ×1
+- VirtualLogix VLX · ×1
+- VirtualPC 7 for Mac · ×1
+- Virtualization · ×1
+- Virtualization software · ×1
+- Virtualization software for Linux · ×1
+- Virtualization software that uses GTK · ×1
+- Virtuozzo · ×1
+- Virtuozzo Inc · ×1
+- Virtutech · ×1
+- Vkernel · ×1
+- Vx32 · ×1
+- VxWorks · ×1
+- VyOS · ×1
+- Vyatta · ×1
+- Wanova · ×1
+- Win4Lin · ×1
+- Wind River · ×1
+- Wind River Hypervisor · ×1
+- Wind River VxWorks MILS Platform · ×1
+- Wind River hypervisor · ×1
+- Windows · ×1
+- Windows 2000 · ×1
+- Windows 2003 · ×1
+- Windows 2008 · ×1
+- Windows 8 · ×1
+- Windows NT · ×1
+- Windows Server 2008 · ×1
+- Windows Server 2012 · ×1
+- Windows Subsystem for Linux · ×1
+- Windows Vista · ×1
+- Windows XP · ×1
+- Windows on Windows · ×1
+- Windows on Windows Virtual DOS machine · ×1
+- WindowsCE · ×1
+- Workload Partitions · ×1
+- X11 · ×1
+- XScale · ×1
+- Xen XCP-ng XenServer [ 55 ] [ 56 ] [ 57 ] [ 58 ] · ×1
+- Xen XenServer · ×1
+- XenClient · ×1
+- Xensource · ×1
+- XorMon · ×1
+- Z80 · ×1
+- ZeroVM · ×1
+- ^ Requires patches/recompiling · ×1
+- beta · ×1
+- books · ×1
+- cgroups · ×1
+- chroot · ×1
+- classic Mac OS · ×1
+- cluster · ×1
+- drivers · ×1
+- eBPF · ×1
+- eComStation · ×1
+- eCos · ×1
+- floppy · ×1
+- folders · ×1
+- gVisor · ×1
+- hyper- · ×1
+- illumos · ×1
+- kernel · ×1
+- lmctfy · ×1
+- macOS · ×1
+- malware · ×1
+- nPar · ×1
+- news · ×1
+- oVirt · ×1
+- pSeries · ×1
+- pfSense · ×1
+- porting · ×1
+- process · ×1
+- qvm86 · ×1
+- relate · ×1
+- removed · ×1
+- rkt · ×1
+- scholar · ×1
+- seccomp · ×1
+- super- · ×1
+- sysjail · ×1
+- vCloud · ×1
+- vkernel · ×1
+- x86 · ×1
+- z/Architecture · ×1
+- z/OS · ×1
+- z/TPF · ×1
+- z/VSE · ×1
+- zSeries · ×1
+- μC/OS-II · ×1
+- μITRON · ×1

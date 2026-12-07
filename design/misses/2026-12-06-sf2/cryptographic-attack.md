@@ -1,0 +1,253 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## cryptographic-attack · Name a cryptographic attack
+- Adaptive · ×1
+- Adaptive chosen-ciphertext attack · ×1
+- Adversary · ×1
+- Aircrack-ng · ×1
+- Argon2 · ×1
+- Attack model · ×1
+- Attack models · ×1
+- Attacks · ×1
+- Attacks on public-key cryptosystems · ×1
+- Attacks-iSec · ×1
+- Authenticated encryption · ×1
+- Authenticated encryption modes · ×1
+- Authentication protocol · ×1
+- Avalanche effect · ×1
+- Balloon · ×1
+- Bell telephone · ×1
+- BhargavanDFPS14 · ×1
+- Blinding · ×1
+- Block cipher · ×1
+- Brumley03 · ×1
+- CAESAR Competition · ×1
+- CBC-Attack · ×1
+- COSADE Workshop · ×1
+- CVE · ×1
+- Category · ×1
+- Category:Computer security exploits · ×1
+- Catena · ×1
+- ChaCha20-Poly1305 · ×1
+- Chosen-ciphertext Adaptive · ×1
+- Chosen-plaintext Adaptive · ×1
+- Chosen-plaintext attacks · ×1
+- Ciphertext · ×1
+- Classical cipher · ×1
+- Clock drift · ×1
+- Codetext · ×1
+- Common functions · ×1
+- Comparison · ×1
+- Computer and network surveillance · ×1
+- Contact analysis · ×1
+- Covert channel · ×1
+- Cross-Protocol · ×1
+- Cryptanalysis · ×1
+- Cryptanalytic computer · ×1
+- Cryptanalytic software · ×1
+- CryptoLocker · ×1
+- Cryptocurrency · ×1
+- Cryptographic Side-Channels from Low-power Cache Memory · ×1
+- Cryptographic attack · ×1
+- Cryptographic hash function · ×1
+- Cryptographic hash functions · ×1
+- Cryptographic nonce · ×1
+- Cryptographic primitive · ×1
+- Cryptographic protocol · ×1
+- Cryptographic protocol Authentication protocol · ×1
+- Cryptographically secure pseudorandom number generator · ×1
+- Cryptography · ×1
+- Cryptosystem · ×1
+- Cryptovirology · ×1
+- CubeHash · ×1
+- Custom hardware attack · ×1
+- Data remanence · ×1
+- Decryption · ×1
+- Delignat14 · ×1
+- Design · ×1
+- Differential equations of addition · ×1
+- Digital signature · ×1
+- Distinguishing attack · ×1
+- Distributed.net · ×1
+- ElcomSoft · ×1
+- Electromagnetic attack · ×1
+- Encryption · ×1
+- End-to-end encryption · ×1
+- Fredkin gates · ×1
+- Fugue · ×1
+- Garlic routing · ×1
+- General · ×1
+- General purpose key derivation functions · ×1
+- Georgiev2012 · ×1
+- Grøstl · ×1
+- HAIFA construction · ×1
+- Hamming weight · ×1
+- Hardware backdoor · ×1
+- Harvest now · ×1
+- Hash collision · ×1
+- Hash function · ×1
+- Hash function Cryptographic hash function · ×1
+- Hash-based cryptography · ×1
+- History of cryptography · ×1
+- Index of coincidence · ×1
+- Indiana University · ×1
+- Information-theoretic security · ×1
+- Insecure channel · ×1
+- Intel SGX · ×1
+- John Herivel · ×1
+- Kademlia · ×1
+- Kappa test · ×1
+- Keccak · ×1
+- Key · ×1
+- Key derivation function · ×1
+- Key exchange · ×1
+- Key generator · ×1
+- Key schedule · ×1
+- Key stretching · ×1
+- Key-based routing · ×1
+- Key-recovery attack · ×1
+- Keygen · ×1
+- Keylogger · ×1
+- Kleptography · ×1
+- Known attacks · ×1
+- Known-key · ×1
+- Kupyna · ×1
+- Lane · ×1
+- List · ×1
+- List Comparison Known attacks · ×1
+- LogicLocker · ×1
+- Lunchtime · ×1
+- Lyra2 · ×1
+- MAC functions · ×1
+- MD5CRK · ×1
+- Machines · ×1
+- Makwa · ×1
+- Man-in-the-middle attack · ×1
+- Mathematics · ×1
+- Merkle tree · ×1
+- Merkle–Damgård construction · ×1
+- Message authentication · ×1
+- Message authentication code · ×1
+- Message forgery · ×1
+- Metasploit · ×1
+- Microsoft Office password protection · ×1
+- Microsoft Research · ×1
+- Military Cryptanalytics · ×1
+- Mix network · ×1
+- N-hash · ×1
+- NIST hash function competition · ×1
+- NSA Suite B · ×1
+- Nadi · ×1
+- New side channel attack techniques · ×1
+- Nist.gov · ×1
+- Onion routing · ×1
+- Open key models Related-key · ×1
+- Other functions · ×1
+- Outline of cryptography · ×1
+- Passive attack · ×1
+- Password Hashing Competition · ×1
+- Password cracking · ×1
+- Password cracking software · ×1
+- Password hashing/ key stretching functions · ×1
+- Pepper · ×1
+- Peter Wright · ×1
+- Piling-up lemma · ×1
+- Plaintext · ×1
+- Poly1305 · ×1
+- Post-quantum cryptography · ×1
+- Power Analysis Attacks · ×1
+- Power-monitoring attack · ×1
+- Proof of work · ×1
+- Pseudorandom noise · ×1
+- Public-key cryptography · ×1
+- Quantum cryptography · ×1
+- Quantum key distribution · ×1
+- RC4 · ×1
+- RC4-Attack-AlF · ×1
+- RC4-Attack-FMS · ×1
+- RC4-Attack-Man · ×1
+- RC4-Attack-Pau · ×1
+- RFC4347 · ×1
+- RFC5246 · ×1
+- RFC5288 · ×1
+- RFC5705 · ×1
+- RFC5746 · ×1
+- RFC5929 · ×1
+- RFC6347 · ×1
+- RFC6797 · ×1
+- RFC6989 · ×1
+- RFC7258 · ×1
+- RFC7366 · ×1
+- ROCA vulnerability · ×1
+- RadioGatún · ×1
+- Random number generation · ×1
+- Random numbers · ×1
+- Ransomware · ×1
+- Red Button · ×1
+- Related-key · ×1
+- Replay attack · ×1
+- Riverbank Publications · ×1
+- SHA-3 finalists · ×1
+- SSL-Stripping · ×1
+- Salt · ×1
+- SciEngines GmbH · ×1
+- Secure Hash Algorithms · ×1
+- Secure channel · ×1
+- Selectric · ×1
+- Self-service password reset · ×1
+- Shabal · ×1
+- Shamir · ×1
+- Shared secret · ×1
+- Side effect · ×1
+- Side-channel · ×1
+- Side-channel attacks · ×1
+- Sinkov statistic · ×1
+- SipHash · ×1
+- Skein · ×1
+- Snefru · ×1
+- Soviet · ×1
+- Sponge function · ×1
+- Standardization · ×1
+- Steganalysis · ×1
+- Steganography · ×1
+- Stream cipher · ×1
+- Stream cipher attacks · ×1
+- Streebog · ×1
+- Subliminal channel · ×1
+- Supply chain attack · ×1
+- Symmetric-key algorithm · ×1
+- TIME · ×1
+- Table of costs of operations in elliptic curves · ×1
+- Tel Aviv University · ×1
+- TeslaCrypt · ×1
+- This list may not reflect recent changes · ×1
+- Tiger · ×1
+- Timing attacks · ×1
+- Traffic analysis · ×1
+- Trapdoor function · ×1
+- Trusted execution environments · ×1
+- Trusted timestamping · ×1
+- Unicity distance · ×1
+- Utilization · ×1
+- Van Eck phreaking · ×1
+- Watermarking attack · ×1
+- Weak key · ×1
+- Whirlpool · ×1
+- Whitelist · ×1
+- WiFi · ×1
+- Wire data · ×1
+- Zendian problem · ×1
+- Zygalski sheets · ×1
+- acoustic emissions · ×1
+- asynchronous CPUs · ×1
+- computer security · ×1
+- constant-weight code · ×1
+- cryptographic key · ×1
+- key derivation functions · ×1
+- key stretching · ×1
+- machine learning · ×1
+- message authentication codes · ×1
+- radio waves · ×1
+- social engineering · ×1
+- table lookups · ×1
+- v t e Cryptography · ×1

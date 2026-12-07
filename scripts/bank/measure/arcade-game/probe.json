@@ -1,0 +1,627 @@
+[
+ {
+  "name": "Pac-Man",
+  "aliases": [
+   "Pacman",
+   "Puck Man",
+   "Pac Man"
+  ],
+  "sub_kind": "maze and dot-eating games",
+  "depth": "common"
+ },
+ {
+  "name": "Ms. Pac-Man",
+  "aliases": [
+   "Ms Pac-Man",
+   "Ms Pacman",
+   "Miss Pac-Man"
+  ],
+  "sub_kind": "maze and dot-eating games",
+  "depth": "common"
+ },
+ {
+  "name": "Dig Dug",
+  "aliases": [
+   "DigDug"
+  ],
+  "sub_kind": "maze and dot-eating games",
+  "depth": "common"
+ },
+ {
+  "name": "Lady Bug",
+  "aliases": [
+   "Ladybug"
+  ],
+  "sub_kind": "maze and dot-eating games",
+  "depth": "mid"
+ },
+ {
+  "name": "Pengo",
+  "aliases": [],
+  "sub_kind": "maze and dot-eating games",
+  "depth": "mid"
+ },
+ {
+  "name": "Rally-X",
+  "aliases": [
+   "Rally X",
+   "RallyX"
+  ],
+  "sub_kind": "maze and dot-eating games",
+  "depth": "deep"
+ },
+ {
+  "name": "Space Invaders",
+  "aliases": [
+   "Space Invader"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "common"
+ },
+ {
+  "name": "Galaga",
+  "aliases": [
+   "Galaga '88",
+   "Galaga 88"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "common"
+ },
+ {
+  "name": "Asteroids",
+  "aliases": [
+   "Asteroid"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "common"
+ },
+ {
+  "name": "Defender",
+  "aliases": [],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "common"
+ },
+ {
+  "name": "Galaxian",
+  "aliases": [
+   "Galaxians"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "common"
+ },
+ {
+  "name": "Centipede",
+  "aliases": [],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "common"
+ },
+ {
+  "name": "Missile Command",
+  "aliases": [],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "common"
+ },
+ {
+  "name": "Xevious",
+  "aliases": [],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "mid"
+ },
+ {
+  "name": "Gradius",
+  "aliases": [
+   "Nemesis"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "mid"
+ },
+ {
+  "name": "R-Type",
+  "aliases": [
+   "R Type",
+   "RType"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "mid"
+ },
+ {
+  "name": "Robotron: 2084",
+  "aliases": [
+   "Robotron",
+   "Robotron 2084"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "mid"
+ },
+ {
+  "name": "Tempest",
+  "aliases": [],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "mid"
+ },
+ {
+  "name": "Sinistar",
+  "aliases": [],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "deep"
+ },
+ {
+  "name": "Bosconian",
+  "aliases": [],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "deep"
+ },
+ {
+  "name": "Warp Warp",
+  "aliases": [
+   "WarpWarp"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "deep"
+ },
+ {
+  "name": "Radar Scope",
+  "aliases": [
+   "Radarscope"
+  ],
+  "sub_kind": "fixed and scrolling shooters",
+  "depth": "deep"
+ },
+ {
+  "name": "Metal Slug",
+  "aliases": [
+   "Metal Slug 2",
+   "Metal Slug X"
+  ],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "common"
+ },
+ {
+  "name": "Contra",
+  "aliases": [
+   "Gryzor"
+  ],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "common"
+ },
+ {
+  "name": "Gauntlet",
+  "aliases": [],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "common"
+ },
+ {
+  "name": "Double Dragon",
+  "aliases": [],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "common"
+ },
+ {
+  "name": "Teenage Mutant Ninja Turtles",
+  "aliases": [
+   "TMNT",
+   "Ninja Turtles"
+  ],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "mid"
+ },
+ {
+  "name": "Final Fight",
+  "aliases": [],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "mid"
+ },
+ {
+  "name": "Golden Axe",
+  "aliases": [],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "mid"
+ },
+ {
+  "name": "Ikari Warriors",
+  "aliases": [
+   "Ikari"
+  ],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "deep"
+ },
+ {
+  "name": "Captain Commando",
+  "aliases": [],
+  "sub_kind": "run-and-gun and beat 'em ups",
+  "depth": "deep"
+ },
+ {
+  "name": "Donkey Kong",
+  "aliases": [
+   "DK"
+  ],
+  "sub_kind": "platformers and climbers",
+  "depth": "common"
+ },
+ {
+  "name": "Mario Bros.",
+  "aliases": [
+   "Mario Bros",
+   "Mario Brothers"
+  ],
+  "sub_kind": "platformers and climbers",
+  "depth": "common"
+ },
+ {
+  "name": "Bubble Bobble",
+  "aliases": [],
+  "sub_kind": "platformers and climbers",
+  "depth": "common"
+ },
+ {
+  "name": "Frogger",
+  "aliases": [],
+  "sub_kind": "platformers and climbers",
+  "depth": "common"
+ },
+ {
+  "name": "Rampage",
+  "aliases": [],
+  "sub_kind": "platformers and climbers",
+  "depth": "common"
+ },
+ {
+  "name": "Donkey Kong Jr.",
+  "aliases": [
+   "Donkey Kong Junior",
+   "DK Jr"
+  ],
+  "sub_kind": "platformers and climbers",
+  "depth": "mid"
+ },
+ {
+  "name": "Joust",
+  "aliases": [],
+  "sub_kind": "platformers and climbers",
+  "depth": "mid"
+ },
+ {
+  "name": "Burger Time",
+  "aliases": [
+   "BurgerTime",
+   "Hamburger"
+  ],
+  "sub_kind": "platformers and climbers",
+  "depth": "deep"
+ },
+ {
+  "name": "Crazy Climber",
+  "aliases": [],
+  "sub_kind": "platformers and climbers",
+  "depth": "deep"
+ },
+ {
+  "name": "Street Fighter II",
+  "aliases": [
+   "Street Fighter 2",
+   "SF2",
+   "Street Fighter II Turbo"
+  ],
+  "sub_kind": "fighting games",
+  "depth": "common"
+ },
+ {
+  "name": "Mortal Kombat",
+  "aliases": [
+   "MK",
+   "Mortal Kombat II"
+  ],
+  "sub_kind": "fighting games",
+  "depth": "common"
+ },
+ {
+  "name": "Tekken",
+  "aliases": [
+   "Tekken 3"
+  ],
+  "sub_kind": "fighting games",
+  "depth": "common"
+ },
+ {
+  "name": "Virtua Fighter",
+  "aliases": [
+   "VF"
+  ],
+  "sub_kind": "fighting games",
+  "depth": "common"
+ },
+ {
+  "name": "Killer Instinct",
+  "aliases": [],
+  "sub_kind": "fighting games",
+  "depth": "mid"
+ },
+ {
+  "name": "Samurai Shodown",
+  "aliases": [
+   "Samurai Spirits"
+  ],
+  "sub_kind": "fighting games",
+  "depth": "mid"
+ },
+ {
+  "name": "Karate Champ",
+  "aliases": [],
+  "sub_kind": "fighting games",
+  "depth": "deep"
+ },
+ {
+  "name": "Garou: Mark of the Wolves",
+  "aliases": [
+   "Garou",
+   "Mark of the Wolves"
+  ],
+  "sub_kind": "fighting games",
+  "depth": "deep"
+ },
+ {
+  "name": "Yie Ar Kung-Fu",
+  "aliases": [
+   "Yie Ar Kung Fu"
+  ],
+  "sub_kind": "fighting games",
+  "depth": "deep"
+ },
+ {
+  "name": "OutRun",
+  "aliases": [
+   "Out Run"
+  ],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "common"
+ },
+ {
+  "name": "Pole Position",
+  "aliases": [],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "common"
+ },
+ {
+  "name": "Ridge Racer",
+  "aliases": [],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "mid"
+ },
+ {
+  "name": "Daytona USA",
+  "aliases": [
+   "Daytona"
+  ],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "mid"
+ },
+ {
+  "name": "Hard Drivin'",
+  "aliases": [
+   "Hard Drivin",
+   "Hard Driving"
+  ],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "mid"
+ },
+ {
+  "name": "Night Driver",
+  "aliases": [],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "deep"
+ },
+ {
+  "name": "Gran Trak 10",
+  "aliases": [
+   "Trak 10"
+  ],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "deep"
+ },
+ {
+  "name": "Initial D Arcade Stage",
+  "aliases": [
+   "Initial D"
+  ],
+  "sub_kind": "racing and driving cabinets",
+  "depth": "deep"
+ },
+ {
+  "name": "Time Crisis",
+  "aliases": [],
+  "sub_kind": "light-gun games",
+  "depth": "common"
+ },
+ {
+  "name": "House of the Dead",
+  "aliases": [
+   "HOTD",
+   "The House of the Dead"
+  ],
+  "sub_kind": "light-gun games",
+  "depth": "common"
+ },
+ {
+  "name": "Operation Wolf",
+  "aliases": [],
+  "sub_kind": "light-gun games",
+  "depth": "mid"
+ },
+ {
+  "name": "Virtua Cop",
+  "aliases": [],
+  "sub_kind": "light-gun games",
+  "depth": "mid"
+ },
+ {
+  "name": "Lethal Enforcers",
+  "aliases": [],
+  "sub_kind": "light-gun games",
+  "depth": "deep"
+ },
+ {
+  "name": "Dance Dance Revolution",
+  "aliases": [
+   "DDR"
+  ],
+  "sub_kind": "rhythm and dance cabinets with a video display",
+  "depth": "common"
+ },
+ {
+  "name": "Beatmania",
+  "aliases": [
+   "Beat Mania",
+   "beatmania IIDX"
+  ],
+  "sub_kind": "rhythm and dance cabinets with a video display",
+  "depth": "mid"
+ },
+ {
+  "name": "Pop'n Music",
+  "aliases": [
+   "Popn Music",
+   "Pop n Music"
+  ],
+  "sub_kind": "rhythm and dance cabinets with a video display",
+  "depth": "mid"
+ },
+ {
+  "name": "Guitar Freaks",
+  "aliases": [
+   "GuitarFreaks"
+  ],
+  "sub_kind": "rhythm and dance cabinets with a video display",
+  "depth": "deep"
+ },
+ {
+  "name": "DrumMania",
+  "aliases": [
+   "Drum Mania"
+  ],
+  "sub_kind": "rhythm and dance cabinets with a video display",
+  "depth": "deep"
+ },
+ {
+  "name": "Sound Voltex",
+  "aliases": [
+   "SDVX"
+  ],
+  "sub_kind": "rhythm and dance cabinets with a video display",
+  "depth": "deep"
+ },
+ {
+  "name": "Pong",
+  "aliases": [],
+  "sub_kind": "early coin-op video games",
+  "depth": "common"
+ },
+ {
+  "name": "Breakout",
+  "aliases": [],
+  "sub_kind": "early coin-op video games",
+  "depth": "common"
+ },
+ {
+  "name": "Space Wars",
+  "aliases": [
+   "Spacewar",
+   "Spacewar!"
+  ],
+  "sub_kind": "early coin-op video games",
+  "depth": "mid"
+ },
+ {
+  "name": "Computer Space",
+  "aliases": [],
+  "sub_kind": "early coin-op video games",
+  "depth": "mid"
+ },
+ {
+  "name": "Gun Fight",
+  "aliases": [
+   "Gunfight"
+  ],
+  "sub_kind": "early coin-op video games",
+  "depth": "deep"
+ },
+ {
+  "name": "Gotcha",
+  "aliases": [],
+  "sub_kind": "early coin-op video games",
+  "depth": "deep"
+ },
+ {
+  "name": "Speed Race",
+  "aliases": [],
+  "sub_kind": "early coin-op video games",
+  "depth": "deep"
+ },
+ {
+  "name": "Q*bert",
+  "aliases": [
+   "Qbert",
+   "Q-bert"
+  ],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "common"
+ },
+ {
+  "name": "NBA Jam",
+  "aliases": [],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "common"
+ },
+ {
+  "name": "Dragon's Lair",
+  "aliases": [
+   "Dragons Lair"
+  ],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "common"
+ },
+ {
+  "name": "Punch-Out!!",
+  "aliases": [
+   "Punch Out",
+   "Punch-Out"
+  ],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "mid"
+ },
+ {
+  "name": "Puzzle Bobble",
+  "aliases": [
+   "Bust-a-Move",
+   "Bust a Move"
+  ],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "mid"
+ },
+ {
+  "name": "Marble Madness",
+  "aliases": [],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "mid"
+ },
+ {
+  "name": "Paperboy",
+  "aliases": [],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "mid"
+ },
+ {
+  "name": "Puyo Puyo",
+  "aliases": [
+   "Puyo Puyo Tsu"
+  ],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "deep"
+ },
+ {
+  "name": "Space Ace",
+  "aliases": [],
+  "sub_kind": "sports, puzzle and other arcade-first games",
+  "depth": "deep"
+ }
+]

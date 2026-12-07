@@ -1,0 +1,258 @@
+[
+ {
+  "name": "AND",
+  "a": {
+   "name": "AND",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "History and use (Wikipedia page: MOS Technology 6502 (list entries))"
+  },
+  "b": {
+   "name": "AND",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "History and use (Wikipedia page: MOS Technology 6502 (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ASL",
+  "a": {
+   "name": "ASL",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ASL (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "ASL",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ASL (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEC",
+  "a": {
+   "name": "DEC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DEC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "DEC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DEC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEX",
+  "a": {
+   "name": "DEX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DEX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "DEX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DEX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "DEY",
+  "a": {
+   "name": "DEY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "DEY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "DEY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "DEY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "INC",
+  "a": {
+   "name": "INC",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "INC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "INC",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "INC (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "INY",
+  "a": {
+   "name": "INY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "INY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "INY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "INY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "ORA",
+  "a": {
+   "name": "ORA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ORA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "ORA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "ORA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TAX",
+  "a": {
+   "name": "TAX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TAX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "TAX",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TAX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TAY",
+  "a": {
+   "name": "TAY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TAY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "TAY",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TAY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TXA",
+  "a": {
+   "name": "TXA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TXA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "TXA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TXA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "TYA",
+  "a": {
+   "name": "TYA",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TYA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "TYA",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "TYA (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PHX",
+  "a": {
+   "name": "PHX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PHX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "PHX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PHX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PHY",
+  "a": {
+   "name": "PHY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PHY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "PHY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PHY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PLX",
+  "a": {
+   "name": "PLX",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PLX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "PLX",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PLX (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "PLY",
+  "a": {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PLY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "b": {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PLY (src/cc65/src/ca65/instr.c (registry lines))"
+  },
+  "batch": "batch-00.txt"
+ }
+]

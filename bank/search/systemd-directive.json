@@ -503,5 +503,6 @@
  "KeepAlive": "systemd KeepAlive socket unit directive",
  "Tags": "systemd Tags unit file directive",
  "SmackLabelIPOut": "systemd SmackLabelIPOut Smack label directive",
+ "MountImage": "systemd MountImage unit file directive",
  "RemoveIPC": "systemd RemoveIPC unit directive"
 }

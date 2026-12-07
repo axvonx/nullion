@@ -1,0 +1,126 @@
+[
+ {
+  "name": "Sega Chihiro",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Namco System 246",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Taito Wolf System",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CPS-1",
+  "aliases": [
+   "CP System",
+   "Capcom Play System"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "ST-V",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "NAOMI",
+  "aliases": [
+   "Sega NAOMI",
+   "New Arcade Operation Machine Idea"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Taito B System",
+  "aliases": [
+   "Taito B"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "TIA-MC-1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Namco NA-1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sega MegaPlay",
+  "aliases": [
+   "Mega Play [ 65 ]"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Jaleco Mega System 1",
+  "aliases": [
+   "Mega System 1"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PlayChoice-10",
+  "aliases": [
+   "PC10"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Sega Mega-Tech",
+  "aliases": [
+   "Mega-Tech Arcade System"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "System 573",
+  "aliases": [
+   "Konami System 573",
+   "Konami Python"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "RingEdge",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "PolyGame Master",
+  "aliases": [
+   "PGM"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sega X Board",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Konami GX",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Midway Y-Unit",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CPS-2",
+  "aliases": [
+   "CP System II",
+   "Capcom Play System 2"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

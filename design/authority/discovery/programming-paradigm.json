@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Programming_paradigm",
+   "why": "Main Wikipedia article on programming paradigms. Its overview and 'Further paradigms' sections list many named paradigms, with links to each one's article."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Programming_paradigms",
+   "why": "Maintained Wikipedia category with about 107 paradigm pages, such as procedural, structured, stream processing, prototype-based and probabilistic programming. Good for harvesting by script."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_multi-paradigm_programming_languages",
+   "why": "Has a 'Paradigm summaries' section with each paradigm named and defined, plus a table that marks which paradigms each language supports in its column headers."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Template:Programming_paradigms",
+   "why": "Wikipedia navbox listing the named paradigms in a tree: imperative, declarative, and their subtypes such as functional, logic, dataflow, reactive and concurrent."
+  },
+  {
+   "url": "https://www.info.ucl.ac.be/~pvr/paradigms.html",
+   "why": "Peter Van Roy's 'Classification of the principal programming paradigms', a diagram of about 27 named paradigms grouped by kernel language. It is an authoritative source from the literature."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_programming_paradigms",
+   "why": "Compares the main paradigm families (imperative, declarative, object-oriented, functional, logic and others) and links each paradigm by name."
+  }
+ ]
+}

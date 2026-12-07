@@ -1,0 +1,206 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## text-editor · Name a text editor
+- A-Z · ×1
+- AGPL-3.0-or-later · ×1
+- AI Coding Agents · ×1
+- API 17 · ×1
+- About · ×1
+- Advent · ×1
+- Advent Calendar · ×1
+- Advertise · ×1
+- Application Development 79 Text Editors 79 · ×1
+- Artificial Intelligence 6 · ×1
+- Asia 79 · ×1
+- Bare Bones Software | BBEdit Comparison Chart · ×1
+- Bare Bones Software | Features · ×1
+- Bare Bones Software | TextWrangler Features · ×1
+- Bare Bones Software | TextWrangler Tour · ×1
+- Blog · ×1
+- Brief Editor Keymap Emulation · ×1
+- Business Software Advertising · ×1
+- Categories · ×1
+- Category of text editor features · ×1
+- Compare AI Coding Agents · ×1
+- Compare Business Software · ×1
+- Compare Terminals · ×1
+- Comparison of HTML editors · ×1
+- Comparison of TeX editors · ×1
+- Comparison of hex editors · ×1
+- Comparison of integrated development environments · ×1
+- Comparison of note-taking software · ×1
+- Comparison of wiki software · ×1
+- Comparison of word processor programs · ×1
+- Configurable through settings · ×1
+- DR DOS 3.31 · ×1
+- DR DOS 6.0 · ×1
+- DR-DOS 7.02 · ×1
+- Development · ×1
+- Does Emacs have problems with large files? · ×1
+- Embedded Software Development 2 · ×1
+- Explore · ×1
+- Formatting / Table Editing 18 · ×1
+- GNU Emacs 23.2 NEWS -- history of user-visible changes · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- Gedit File Search Plugin · ×1
+- Gedit/Plugins/ColumnMode · ×1
+- HTTP is supported natively · ×1
+- IBM 3270 · ×1
+- IBM CUA · ×1
+- IDE · ×1
+- IDE 9 · ×1
+- ISO-8859 · ×1
+- LPL-1.02 · ×1
+- Language Server Protocol · ×1
+- Large Files open slowly due to futile Syntax-Highlighting · ×1
+- Legal 1 · ×1
+- List · ×1
+- List of personal information managers · ×1
+- MS-DOS 5.0 · ×1
+- MS-DOS 6.22 · ×1
+- Mac 47 · ×1
+- Metapad language plugins · ×1
+- Microsoft Software License Terms · ×1
+- More... Categories filters · ×1
+- More... Organization Size filters · ×1
+- More... Organization Type filters · ×1
+- More... Text Editors Features filters · ×1
+- More... Training filters · ×1
+- Multi-Monitor Editing 17 · ×1
+- New · ×1
+- New Features in Epsilon 13 · ×1
+- Opt Out · ×1
+- PC DOS 2000 · ×1
+- PC DOS 7 · ×1
+- Recent · ×1
+- Rectangular block selection · ×1
+- S5-DOS/MT · ×1
+- SPMOL-II · ×1
+- See an example update · ×1
+- Software Development Life Cycle · ×1
+- Software Documentation 2 · ×1
+- Source Code Management 1 · ×1
+- Stars · ×1
+- Submit a Tool · ×1
+- Subscribe to our Newsletter · ×1
+- Support EBCDIC encodings · Issue #49891 · microsoft/vscode · ×1
+- Terminal Trove · ×1
+- Terminals · ×1
+- The best parts of Visual Studio Code are proprietary · ×1
+- Tool of The Week · ×1
+- UK 79 · ×1
+- USA 79 · ×1
+- University of Washington · ×1
+- View Software for Apache NetBeans · ×1
+- View Software for BBEdit · ×1
+- View Software for Brackets · ×1
+- View Software for Code::Blocks · ×1
+- View Software for CodeLobster IDE · ×1
+- View Software for CryptPad · ×1
+- View Software for Dev-C++ · ×1
+- View Software for EditPlus · ×1
+- View Software for EmEditor · ×1
+- View Software for IntelliJ IDEA · ×1
+- View Software for Komodo IDE · ×1
+- View Software for Neovim · ×1
+- View Software for NoteTab · ×1
+- View Software for Notepad++ · ×1
+- View Software for Obsidian · ×1
+- View Software for Overleaf · ×1
+- View Software for PimNote · ×1
+- View Software for Pinegrow · ×1
+- View Software for Quiver · ×1
+- View Software for SeaMonkey · ×1
+- View Software for Sublime Text · ×1
+- View Software for TextMate · ×1
+- View Software for UltraEdit · ×1
+- View Software for VSCodium · ×1
+- View Software for Visual Studio Code · ×1
+- Vim distribution optimized for writing · ×1
+- Virtual space for rectangular selections · ×1
+- WYSIWYG 8 · ×1
+- XEmacs 21.4.25 "Too Much Mozart" is released · ×1
+- ad An adaptable text editor · ×1
+- advertise · ×1
+- ai coding agents · ×1
+- amp A complete text editor for your terminal · ×1
+- archive.today · ×1
+- atom-macros · ×1
+- been obsolete · ×1
+- bidirectional · ×1
+- categories · ×1
+- category · ×1
+- character encodings · ×1
+- citation needed · ×1
+- command line interface · ×1
+- command-line interface · ×1
+- commercial · ×1
+- croft A VSCode-style TUI text editor · ×1
+- dte A small · ×1
+- edit A TUI editor inspired by MS-DOS for Windows · ×1
+- editor wars · ×1
+- emeraldian · ×1
+- euporie Jupyter notebooks in the terminal · ×1
+- examples provided by the user · ×1
+- flowcontrol · ×1
+- flowcontrol Flow Control · ×1
+- free software · ×1
+- graphical user interface · ×1
+- helix A post-modern text editor · ×1
+- https://microsoft.github.io/debug-adapter-protocol/ · ×1
+- iPad 7 · ×1
+- integrated development environment · ×1
+- kakoune A modern selection-based modal text editor · ×1
+- line editor · ×1
+- micro A modern and intuitive terminal-based text editor · ×1
+- moe A command line Nim based editor inspired by Vim · ×1
+- multiple simultaneous edits · ×1
+- multiple-document interface · ×1
+- neovim Hyperextensible Vim-based text editor · ×1
+- operating systems · ×1
+- orbiton A terminal-based text editor and a minimalistic IDE · ×1
+- ox A Rust text editor that runs in your terminal! · ×1
+- plug ‑ in · ×1
+- programmer · ×1
+- proprietary · ×1
+- rat-commander · ×1
+- rat-commander The all-in-one advanced terminal file manager · ×1
+- right-to-left · ×1
+- selection · ×1
+- single-document interface · ×1
+- source code editor · ×1
+- syntax highlighting · ×1
+- tabbed document interface · ×1
+- terminals · ×1
+- text editor · ×1
+- text editors · ×1
+- text-based user interface · ×1
+- the original · ×1
+- tool of the week ★ · ×1
+- ttt-editor · ×1
+- ttt-editor A terminal IDE with LSP · ×1
+- vi [ 9 ] [ 10 ] [ 30 ] · ×1
+- vim The ubiquitous text editor · ×1
+- vim [ 12 ] · ×1
+- vim [ 9 ] [ 10 ] [ 11 ] [ 12 ] · ×1
+- wordgrinder · ×1
+- wordgrinder A cross-platform word processor for the terminal · ×1
+- ws-mode.el · ×1
+- ↑ "Bare Bones Software | Features" . www.barebones.com · ×1
+- ↑ "Configurable through settings · ×1
+- ↑ "Does Emacs have problems with large files? · ×1
+- ↑ "GNU Emacs 23.2 NEWS -- history of user-visible changes · ×1
+- ↑ "Gedit File Search Plugin" . oliver.github.io · ×1
+- ↑ "Localised SciTE" . scintilla.org · ×1
+- ↑ "Metapad language plugins" . liquidninja.com · ×1
+- ↑ "New Features in Epsilon 13" . www.lugaru.com · ×1
+- ↑ "TSE-Pro Files" . www.semware.com · ×1
+- ↑ "Text limit" . Community . January 16 · ×1
+- ↑ "The best parts of Visual Studio Code are proprietary · ×1
+- ↑ "Usenet" . www.megalextoria.com · ×1
+- ↑ "Virtual space" . 28 March 2012 · ×1
+- ↑ "XEmacs 21.4.25 "Too Much Mozart" is released · ×1
+- ↑ "atom-macros" . Atom . 8 June 2022 · ×1
+- ↑ https://microsoft.github.io/debug-adapter-protocol/ · ×1
+

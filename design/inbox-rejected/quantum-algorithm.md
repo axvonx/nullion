@@ -1,0 +1,32 @@
+# Rejected from the quantum-algorithm Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- PQC Pro (suggested: heisenbug) — PQC Pro looks like a product name, not an algorithm.
+- Popular Primitives (suggested: heisenbug) — Popular Primitives is a survey section heading, not an algorithm.
+- entanglement-assisted (suggested: race) — A generic adjective fragment, not an algorithm name.
+- http://dx.doi.org/10.1142/S0219749921500398 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- http://dx.doi.org/10.1145/3498331 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- http://dx.doi.org/10.1515/spma-2020-0132 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- http://dx.doi.org/10.26421/QIC12.1-2 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- http://dx.doi.org/10.26421/QIC12.11-12 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- http://dx.doi.org/10.3389/fphy.2014.00005 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- http://www.jstor.org/stable/2033649 (suggested: heisenbug) — A JSTOR URL, not an algorithm name.
+- https://api.semanticscholar.org/CorpusID:102352512 (suggested: heisenbug) — A Semantic Scholar URL, not an algorithm name.
+- https://api.semanticscholar.org/CorpusID:2700333 (suggested: heisenbug) — A Semantic Scholar URL, not an algorithm name.
+- https://api.semanticscholar.org/CorpusID:4614529 (suggested: heisenbug) — A Semantic Scholar URL, not an algorithm name.
+- https://doi.org/10.1007%2F978-3-662-53008-5_8 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1007%2Fbfb0055105 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1007%2Fs00220-006-0150-x (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1007/BF02650179 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1021/jz501649m (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038%2Fnature23474 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038%2Fnphoton.2013.112 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038%2Fnphys3029 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038%2Fs41534-019-0130-6 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038%2Fs41567-019-0704-4 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038%2Fs41567-023-02133-0 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038%2Fs41586-023-06095-4 (suggested: heisenbug) — A DOI URL, not an algorithm name.
+- https://doi.org/10.1038/ncomms10138 (suggested: heisenbug) — A DOI URL, not an algorithm name.

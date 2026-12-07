@@ -7,15 +7,14 @@
      "name": "Amazon",
      "aliases": [
       "Amazon.com",
-      "Amazon marketplace"
+      "amzn"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "eBay",
      "aliases": [
-      "ebay.com",
-      "e-bay"
+      "ebay.com"
      ],
      "depth": "off-by-one"
     },
@@ -42,30 +41,6 @@
      "depth": "npe"
     },
     {
-     "name": "Facebook Marketplace",
-     "aliases": [
-      "FB Marketplace",
-      "Meta Marketplace"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Wish",
-     "aliases": [
-      "wish.com",
-      "ContextLogic"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "TikTok Shop",
-     "aliases": [
-      "TikTokShop",
-      "TikTok marketplace"
-     ],
-     "depth": "npe"
-    },
-    {
      "name": "Mercari",
      "aliases": [
       "mercari.com"
@@ -73,10 +48,17 @@
      "depth": "mid"
     },
     {
+     "name": "Facebook Marketplace",
+     "aliases": [
+      "FB Marketplace",
+      "Meta Marketplace"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "Poshmark",
      "aliases": [
-      "Posh mark",
-      "poshmark.com"
+      "Posh"
      ],
      "depth": "mid"
     },
@@ -90,15 +72,50 @@
     {
      "name": "Discogs",
      "aliases": [
-      "discogs.com",
-      "Discogs marketplace"
+      "discogs.com"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "TikTok Shop",
+     "aliases": [
+      "TikTokShop",
+      "Tik Tok Shop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Redbubble",
+     "aliases": [
+      "Red Bubble"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "StockX",
+     "aliases": [
+      "Stock X"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Bonanza",
      "aliases": [
       "bonanza.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Reverb",
+     "aliases": [
+      "reverb.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Grailed",
+     "aliases": [
+      "grailed.com"
      ],
      "depth": "deep"
     },
@@ -110,10 +127,31 @@
      "depth": "deep"
     },
     {
-     "name": "Reverb",
+     "name": "Society6",
      "aliases": [
-      "reverb.com",
-      "Reverb.com"
+      "Society 6"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Whatnot",
+     "aliases": [
+      "whatnot.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ruby Lane",
+     "aliases": [
+      "rubylane.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TheRealReal",
+     "aliases": [
+      "The RealReal",
+      "The Real Real"
      ],
      "depth": "deep"
     }
@@ -122,20 +160,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Online marketplaces of the United States",
-     "path": "",
-     "why": "US general marketplaces"
+     "why": "US online marketplaces"
     },
     {
      "kind": "wiki",
      "ref": "Category:Online retailers of the United States",
-     "path": "",
-     "why": "US online-only retailers"
+     "why": "US online retailers incl. marketplaces"
     },
     {
      "kind": "wiki",
      "ref": "Category:Online marketplaces",
-     "path": "",
-     "why": "worldwide marketplaces"
+     "why": "general online marketplaces worldwide"
     }
    ]
   },
@@ -146,7 +181,7 @@
      "name": "Rakuten",
      "aliases": [
       "Rakuten Ichiba",
-      "rakuten.co.jp"
+      "Rakuten.com"
      ],
      "depth": "npe"
     },
@@ -158,26 +193,24 @@
      "depth": "npe"
     },
     {
-     "name": "Taobao",
+     "name": "Zalando",
      "aliases": [
-      "taobao.com"
+      "zalando.com"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "JD.com",
-     "aliases": [
-      "JD",
-      "Jingdong",
-      "Jing Dong"
-     ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Mercado Libre",
      "aliases": [
       "MercadoLibre",
       "Mercado Livre"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Taobao",
+     "aliases": [
+      "taobao.com"
      ],
      "depth": "mid"
     },
@@ -189,16 +222,10 @@
      "depth": "mid"
     },
     {
-     "name": "Zalando",
+     "name": "JD.com",
      "aliases": [
-      "zalando.com"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Shopee",
-     "aliases": [
-      "shopee.com"
+      "JD",
+      "Jingdong"
      ],
      "depth": "mid"
     },
@@ -211,9 +238,67 @@
      "depth": "mid"
     },
     {
+     "name": "Shopee",
+     "aliases": [
+      "shopee.com"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "Lazada",
      "aliases": [
       "lazada.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pinduoduo",
+     "aliases": [
+      "PDD",
+      "Pin Duo Duo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Allegro",
+     "aliases": [
+      "allegro.pl"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Otto",
+     "aliases": [
+      "otto.de",
+      "OTTO Group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jumia",
+     "aliases": [
+      "jumia.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Trendyol",
+     "aliases": [
+      "trendyol.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Myntra",
+     "aliases": [
+      "myntra.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Snapdeal",
+     "aliases": [
+      "snapdeal.com"
      ],
      "depth": "deep"
     },
@@ -225,9 +310,52 @@
      "depth": "deep"
     },
     {
-     "name": "Allegro",
+     "name": "Ozon",
      "aliases": [
-      "allegro.pl"
+      "ozon.ru"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wildberries",
+     "aliases": [
+      "wildberries.ru"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cdiscount",
+     "aliases": [
+      "cdiscount.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Bol.com",
+     "aliases": [
+      "bol",
+      "bol.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Takealot",
+     "aliases": [
+      "takealot.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Meesho",
+     "aliases": [
+      "meesho.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Noon",
+     "aliases": [
+      "noon.com"
      ],
      "depth": "deep"
     }
@@ -235,21 +363,18 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Online retailers of China",
-     "path": "",
-     "why": "Chinese e-commerce giants"
+     "ref": "Category:Online retailers of India",
+     "why": "Indian online shops"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Online retailers of India",
-     "path": "",
-     "why": "Indian e-commerce sites"
+     "ref": "Category:Online retailers of China",
+     "why": "Chinese online shops"
     },
     {
      "kind": "wiki",
      "ref": "Category:Online retailers of the United Kingdom",
-     "path": "",
-     "why": "UK online retailers"
+     "why": "UK online shops"
     }
    ]
   },
@@ -282,8 +407,7 @@
     {
      "name": "Costco",
      "aliases": [
-      "Costco.com",
-      "Costco Wholesale"
+      "Costco.com"
      ],
      "depth": "npe"
     },
@@ -292,7 +416,7 @@
      "aliases": [
       "ikea.com"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Home Depot",
@@ -300,7 +424,7 @@
       "The Home Depot",
       "homedepot.com"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Lowe's",
@@ -319,31 +443,76 @@
      "depth": "mid"
     },
     {
+     "name": "Staples",
+     "aliases": [
+      "staples.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Kohl's",
+     "aliases": [
+      "Kohls",
+      "kohls.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nordstrom",
+     "aliases": [
+      "nordstrom.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sam's Club",
+     "aliases": [
+      "Sams Club",
+      "samsclub.com"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "Tesco",
      "aliases": [
       "tesco.com"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "Argos",
      "aliases": [
       "argos.co.uk"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
-     "name": "Menards",
+     "name": "Office Depot",
      "aliases": [
-      "menards.com"
+      "OfficeMax",
+      "officedepot.com"
      ],
      "depth": "deep"
     },
     {
-     "name": "John Lewis",
+     "name": "Sears",
      "aliases": [
-      "johnlewis.com",
-      "John Lewis and Partners"
+      "sears.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Walgreens",
+     "aliases": [
+      "walgreens.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CVS",
+     "aliases": [
+      "CVS Pharmacy",
+      "cvs.com"
      ],
      "depth": "deep"
     }
@@ -352,20 +521,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Superstores in the United States",
-     "path": "",
-     "why": "big US chains"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Department stores of the United States",
-     "path": "",
-     "why": "department store chains"
+     "why": "big-box chains with online stores"
     },
     {
      "kind": "wiki",
      "ref": "Category:Discount stores of the United States",
-     "path": "",
-     "why": "discount chains"
+     "why": "discount chains with online storefronts"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Department stores of the United States",
+     "why": "department store chains"
     }
    ]
   },
@@ -376,6 +542,13 @@
      "name": "Newegg",
      "aliases": [
       "newegg.com"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Shein",
+     "aliases": [
+      "shein.com"
      ],
      "depth": "npe"
     },
@@ -391,22 +564,7 @@
      "aliases": [
       "wayfair.com"
      ],
-     "depth": "npe"
-    },
-    {
-     "name": "Shein",
-     "aliases": [
-      "shein.com",
-      "SheIn"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Zappos",
-     "aliases": [
-      "zappos.com"
-     ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "Digi-Key",
@@ -434,26 +592,107 @@
      "depth": "mid"
     },
     {
-     "name": "ASOS",
-     "aliases": [
-      "asos.com",
-      "As Seen On Screen"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "Adafruit",
      "aliases": [
-      "Adafruit Industries",
-      "adafruit.com"
+      "Adafruit Industries"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "SparkFun",
      "aliases": [
       "Sparkfun Electronics",
-      "sparkfun.com"
+      "Spark Fun"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Micro Center",
+     "aliases": [
+      "Microcenter",
+      "MicroCenter"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Zappos",
+     "aliases": [
+      "zappos.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Overstock",
+     "aliases": [
+      "Overstock.com",
+      "Bed Bath & Beyond Online"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sephora",
+     "aliases": [
+      "sephora.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "REI",
+     "aliases": [
+      "REI Co-op",
+      "rei.com"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adorama",
+     "aliases": [
+      "adorama.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Crutchfield",
+     "aliases": [
+      "crutchfield.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sweetwater",
+     "aliases": [
+      "Sweetwater Sound",
+      "sweetwater.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Newark",
+     "aliases": [
+      "Newark element14",
+      "element14"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "RS Components",
+     "aliases": [
+      "RS",
+      "RS Online"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Farnell",
+     "aliases": [
+      "farnell.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Banggood",
+     "aliases": [
+      "banggood.com"
      ],
      "depth": "deep"
     },
@@ -474,10 +713,16 @@
      "depth": "deep"
     },
     {
-     "name": "Farnell",
+     "name": "Allied Electronics",
      "aliases": [
-      "element14",
-      "Newark element14"
+      "Allied Electronics & Automation"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Backcountry",
+     "aliases": [
+      "backcountry.com"
      ],
      "depth": "deep"
     }
@@ -486,20 +731,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Consumer electronics retailers of the United States",
-     "path": "",
      "why": "tech retailers"
     },
     {
      "kind": "wiki",
      "ref": "Category:Toy retailers of the United States",
-     "path": "",
      "why": "specialty toy shops"
     },
     {
      "kind": "wiki",
      "ref": "Category:Online retailers of the United States",
-     "path": "",
-     "why": "online-only specialty shops"
+     "why": "specialty online shops"
     }
    ]
   },
@@ -510,7 +752,7 @@
      "name": "Craigslist",
      "aliases": [
       "craigslist.org",
-      "Craig's List"
+      "CL"
      ],
      "depth": "npe"
     },
@@ -545,10 +787,9 @@
     {
      "name": "OfferUp",
      "aliases": [
-      "Offer Up",
-      "offerup.com"
+      "Offer Up"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Leboncoin",
@@ -566,10 +807,61 @@
      "depth": "deep"
     },
     {
+     "name": "Avito",
+     "aliases": [
+      "avito.ru"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "Trade Me",
      "aliases": [
       "TradeMe",
       "trademe.co.nz"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Shpock",
+     "aliases": [
+      "shpock.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kleinanzeigen",
+     "aliases": [
+      "eBay Kleinanzeigen",
+      "Ebay Classifieds"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Carousell",
+     "aliases": [
+      "carousell.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Letgo",
+     "aliases": [
+      "let go",
+      "letgo.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Subito",
+     "aliases": [
+      "subito.it"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Milanuncios",
+     "aliases": [
+      "milanuncios.com"
      ],
      "depth": "deep"
     }
@@ -578,14 +870,7 @@
     {
      "kind": "wiki",
      "ref": "Category:Classified advertising websites",
-     "path": "",
-     "why": "classifieds sites"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Online marketplaces",
-     "path": "",
-     "why": "peer-to-peer marketplaces"
+     "why": "classified ad sites"
     }
    ]
   },
@@ -595,8 +880,7 @@
     {
      "name": "Alibaba",
      "aliases": [
-      "Alibaba.com",
-      "Alibaba Group"
+      "Alibaba.com"
      ],
      "depth": "npe"
     },
@@ -624,18 +908,57 @@
      "depth": "deep"
     },
     {
-     "name": "Made-in-China",
+     "name": "Made-in-China.com",
      "aliases": [
       "Made in China",
-      "made-in-china.com"
+      "madeinchina.com"
      ],
      "depth": "deep"
     },
     {
-     "name": "1688",
+     "name": "1688.com",
      "aliases": [
-      "1688.com",
-      "Alibaba 1688"
+      "1688",
+      "Alibaba China"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ThomasNet",
+     "aliases": [
+      "Thomas Net",
+      "Thomas Register"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "TradeIndia",
+     "aliases": [
+      "Trade India",
+      "tradeindia.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Faire",
+     "aliases": [
+      "faire.com",
+      "Faire Wholesale"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amazon Business",
+     "aliases": [
+      "AmazonSupply",
+      "Amazon Supply"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "EC21",
+     "aliases": [
+      "ec21.com"
      ],
      "depth": "deep"
     }
@@ -644,14 +967,7 @@
     {
      "kind": "wiki",
      "ref": "Category:Online marketplaces",
-     "path": "",
      "why": "includes B2B marketplaces"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Online retailers of China",
-     "path": "",
-     "why": "Chinese wholesale sites"
     }
    ]
   },
@@ -662,17 +978,7 @@
      "name": "Steam",
      "aliases": [
       "Steam Store",
-      "Valve Steam",
-      "steampowered.com"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Google Play",
-     "aliases": [
-      "Google Play Store",
-      "Play Store",
-      "Android Market"
+      "Steampowered"
      ],
      "depth": "npe"
     },
@@ -682,16 +988,15 @@
       "Apple App Store",
       "iOS App Store"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
-     "name": "Epic Games Store",
+     "name": "Google Play",
      "aliases": [
-      "Epic Store",
-      "EGS",
-      "Epic Games"
+      "Google Play Store",
+      "Play Store"
      ],
-     "depth": "npe"
+     "depth": "mid"
     },
     {
      "name": "GOG",
@@ -702,18 +1007,18 @@
      "depth": "mid"
     },
     {
-     "name": "Microsoft Store",
+     "name": "Epic Games Store",
      "aliases": [
-      "Windows Store",
-      "Microsoft Windows Store"
+      "Epic Store",
+      "EGS"
      ],
      "depth": "mid"
     },
     {
-     "name": "itch.io",
+     "name": "Microsoft Store",
      "aliases": [
-      "itch",
-      "itchio"
+      "Windows Store",
+      "Xbox Store"
      ],
      "depth": "mid"
     },
@@ -726,26 +1031,80 @@
      "depth": "mid"
     },
     {
+     "name": "itch.io",
+     "aliases": [
+      "itch",
+      "itchio"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "PlayStation Store",
      "aliases": [
       "PSN Store",
       "PS Store"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Nintendo eShop",
      "aliases": [
       "eShop",
-      "Nintendo Switch Online Store"
+      "Nintendo Switch eShop"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "iTunes Store",
+     "aliases": [
+      "iTunes",
+      "iTunes Music Store"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Bandcamp",
+     "aliases": [
+      "bandcamp.com"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Origin",
      "aliases": [
       "EA Origin",
-      "Origin Store"
+      "EA app"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Battle.net",
+     "aliases": [
+      "Battlenet",
+      "Blizzard Shop"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Ubisoft Connect",
+     "aliases": [
+      "Uplay",
+      "Ubisoft Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Amazon Appstore",
+     "aliases": [
+      "Amazon App Store"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Samsung Galaxy Store",
+     "aliases": [
+      "Galaxy Store",
+      "Samsung Apps"
      ],
      "depth": "deep"
     },
@@ -755,26 +1114,40 @@
       "desura.com"
      ],
      "depth": "deep"
+    },
+    {
+     "name": "Impulse",
+     "aliases": [
+      "Stardock Impulse"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Direct2Drive",
+     "aliases": [
+      "D2D",
+      "Direct 2 Drive"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Beatport",
+     "aliases": [
+      "beatport.com"
+     ],
+     "depth": "deep"
     }
    ],
    "sources": [
     {
      "kind": "wiki",
      "ref": "Category:Software distribution platforms",
-     "path": "",
-     "why": "digital storefronts"
+     "why": "digital storefront platforms"
     },
     {
      "kind": "wiki",
      "ref": "Category:Video game distribution platforms",
-     "path": "",
      "why": "game stores"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:Mobile software distribution platforms",
-     "path": "",
-     "why": "app stores"
     }
    ]
   },
@@ -782,18 +1155,17 @@
    "name": "defunct online shops",
    "answers": [
     {
+     "name": "Webvan",
+     "aliases": [
+      "webvan.com"
+     ],
+     "depth": "mid"
+    },
+    {
      "name": "Pets.com",
      "aliases": [
       "Pets dot com",
-      "Sock Puppet"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Webvan",
-     "aliases": [
-      "Web van",
-      "webvan.com"
+      "Petscom"
      ],
      "depth": "mid"
     },
@@ -809,25 +1181,24 @@
      "name": "Boo.com",
      "aliases": [
       "Boo",
-      "boo dot com"
+      "boo.com"
      ],
      "depth": "mid"
     },
     {
      "name": "Kozmo.com",
      "aliases": [
-      "Kozmo",
-      "Kozmo dot com"
+      "Kozmo"
      ],
      "depth": "mid"
     },
     {
-     "name": "Jet.com",
+     "name": "Buy.com",
      "aliases": [
-      "Jet",
-      "jet dot com"
+      "Buy dot com",
+      "SuperShops"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
      "name": "Egghead.com",
@@ -838,18 +1209,17 @@
      "depth": "deep"
     },
     {
-     "name": "Value America",
+     "name": "CDnow",
      "aliases": [
-      "ValueAmerica",
-      "valueamerica.com"
+      "CDNow.com",
+      "CD Now"
      ],
      "depth": "deep"
     },
     {
-     "name": "Cyberian Outpost",
+     "name": "Value America",
      "aliases": [
-      "Outpost.com",
-      "cyberianoutpost.com"
+      "valueamerica.com"
      ],
      "depth": "deep"
     },
@@ -867,20 +1237,119 @@
       "fogdog.com"
      ],
      "depth": "deep"
+    },
+    {
+     "name": "HomeGrocer",
+     "aliases": [
+      "HomeGrocer.com",
+      "Home Grocer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Urbanfetch",
+     "aliases": [
+      "Urban Fetch"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mothernature.com",
+     "aliases": [
+      "Mother Nature",
+      "mothernature"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cyberian Outpost",
+     "aliases": [
+      "Outpost.com",
+      "Cyberian Outpost Inc"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Fab.com",
+     "aliases": [
+      "Fab",
+      "fab.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gilt Groupe",
+     "aliases": [
+      "Gilt",
+      "gilt.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ThinkGeek",
+     "aliases": [
+      "Think Geek",
+      "thinkgeek.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jet.com",
+     "aliases": [
+      "Jet",
+      "jet.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Diapers.com",
+     "aliases": [
+      "Diapers dot com",
+      "Quidsi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Boxed",
+     "aliases": [
+      "Boxed.com",
+      "Boxed Wholesale"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "CafePress",
+     "aliases": [
+      "Cafe Press",
+      "cafepress.com"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Streamline.com",
+     "aliases": [
+      "Streamline"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Living.com",
+     "aliases": [
+      "Living dot com"
+     ],
+     "depth": "deep"
     }
    ],
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Dot-com bubble",
-     "path": "",
-     "why": "dot-com era companies"
+     "ref": "Category:Defunct websites",
+     "why": "shut-down websites incl. shops"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Defunct websites",
-     "path": "",
-     "why": "closed sites"
+     "ref": "Category:Dot-com bubble",
+     "why": "dot-com era shops"
     }
    ]
   }

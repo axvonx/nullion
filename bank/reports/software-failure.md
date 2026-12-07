@@ -130,6 +130,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/software-failure.md: 0.
 - Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Year 2038 problem, 2018 Hawaii false missile alert, Post Office Horizon scandal, Healthcare.gov launch failure, 2010 Flash Crash, Northeast blackout of 2003, 1983 Soviet nuclear false alarm incident, Debian OpenSSL weak key bug, Corrupted Blood incident, Dhahran Patriot failure, F-22 Raptors date line failure, Knight Capital Group, London Ambulance Service CAD system failure, Minus World, MissingNo., Schiaparelli Mars lander, USS Yorktown smart ship incident, Toyota unintended acceleration, Vancouver Stock Exchange index rounding error, Red Ring of Death.
+- Folded into an existing answer as an alias (1): Mars Pathfinder -> Mars Pathfinder priority inversion.
+- Rejected to design/inbox-rejected/software-failure.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 8/10, second sample 10/10; flagged (stayed in the Inbox): Universal Credit (Listed as a failed software project, but the name is of a UK welfare benefit program itself, not a named failure; ambiguous namesake, so reject as not a specific failure name.); Moth in the machine (Refers to the Grace Hopper first-computer-bug anecdote; it is a story/phrase, not a software failure with its own name, and the listed phrase is a prose fragment.))
+
+- Accepted into their suggested tiers as (auto), no source names them (22): Robodebt, CryoSat-1, Mars Global Surveyor, Boeing 737 MAX, Cover Oregon, Customer Account Data Engine, Digital Media Initiative, Expeditionary Combat Support System, HealthCare.gov, INCIS, LASCAD, NHS Connecting for Health, Queensland Health Payroll System, Oko early-warning false alarm, TAURUS, The DAO, The Surrey Integrated Reporting Enterprise Network, Wessex Health Authority, e-Borders, eHealth Ontario, goto fail, Sudden unintended acceleration.
+- Folded into an existing answer as an alias (1): Dhahran Patriot missile failure -> Patriot missile Dhahran failure.
+- Rejected to design/inbox-rejected/software-failure.md: 3.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## software-failure
 _Name a software failure_
 

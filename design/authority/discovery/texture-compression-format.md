@@ -1,0 +1,15 @@
+# Authority discovery: texture-compression-format (Name a texture compression format)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html: head 12/13, bank 23/37, 1109 list items. Khronos Data Format Specification v1.4: has a chapter for each compressed family (S3TC BC1–BC3, RGTC BC4/BC5, BPTC BC6H/BC7, ETC1/ETC1S, ETC2, ASTC) plus later 
+  - new to the bank (examples): sRGB, LDR, R, RL0, GL0, BL0, AL0, LL0, Byte, Coords, Plane, Y′, $k=L_W, OETF, BT.601, Value, Black, BLACK, Mode, NS
+- ★ candidate https://skia.googlesource.com/external/github.com/BinomialLLC/basis_universal/+/6c51561349bc56dad17701aa6be7a3dd986c48a9: head 12/13, bank 19/37, 119 list items. Basis Universal source and spec: lists the transcodable formats (ETC1S, UASTC) and every GPU target format the transcoder outputs (BC1–BC7, ETC, ASTC, PVRTC1/2,
+  - new to the bank (examples): contrib/, transcoder/, gitignore, travis.yml, apg_bmp.c, apg_bmp.h, appveyor.yml, basisu.sln, basisu.vcxproj, basisu_bc7enc.h, basisu_comp.cpp, basisu_comp.h, basisu_enc.cpp, basisu_enc.h, basisu_etc.cpp, basisu_etc.h, basisu_miniz.h, basisu_ssim.cpp, basisu_ssim.h, basisu_tool.cpp
+- ★ candidate https://docs.vulkan.org/spec/latest/appendices/compressedtex.html: head 11/13, bank 15/37, 215 list items. Vulkan spec appendix on compressed image formats: lists every compressed format family Vulkan supports (BC, ETC2/EAC, ASTC LDR/HDR/3D, PVRTC) and points to its 
+- ★ candidate https://docs.unity.com/en-us/engine/6000.7/manual/materials-and-shaders/textures/textures-getting-started/texture-compression-formats/texture-formats-reference: head 10/13, bank 14/37, 128 list items. Unity GPU texture formats reference: table of the engine's compressed formats (DXT/BCn, ETC/ETC2, EAC, ASTC, PVRTC, Crunch) by platform
+  - new to the bank (examples): XR, RGB
+- ★ candidate https://docs.imgtec.com/tools-manuals/pvrtextool-manual/html/topics/introduction/compressed-texture-formats.html: head 9/13, bank 10/37, 40 list items. PVRTexTool manual: full table of supported compressed formats (PVRTC1/2, ETC1/2, EAC, BC1–BC7, ASTC, and others)
+  - new to the bank (examples): BC/DXT, YUV
+- ★ candidate https://en.wikipedia.org/wiki/Texture_compression: head 7/13, bank 6/37, 236 list items. Wikipedia 'Texture compression' article: lists the named formats (S3TC, 3Dc, FXT1, ETC, PVRTC, ASTC, BPTC, ATC, and others). Not returned by the searches; URL i
+  - new to the bank (examples): Computer-aided design, Virtual engineering, Virtual cinematography, Computer-generated imagery, Animation computer, Wire-frame model, Crowd simulation, Global illumination, Volume rendering, Vector quantization, Color Cell Compression, Asymmetric numeral systems, Huffman Adaptive, Universal Exp-Golomb, Byte-pair encoding, LZ4, LZJB, LZO, LZRW, LZSS

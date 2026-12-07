@@ -129,3 +129,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/memory-technology.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (36): memristor, Delay-line memory, RDRAM, Selectron tube, XDR DRAM, Content-addressable memory, NVDIMM, Charge trap flash, Racetrack memory, Thin-film memory, Z-RAM, Dual-port RAM, eDRAM, ECRAM, Programmable metallization cell, QDR SRAM, T-RAM, XDR2 DRAM, FCRAM, Regenerative capacitor memory, NRAM, 1T-SRAM, MCDRAM, RLDRAM, Computational RAM, Diode matrix ROM, Pipelined burst SRAM, SONOS, Hybrid Memory Cube, Transfluxor, Trace cache, Multi-level cell, SIMM, Antifuse, UltraRAM, DIMM.
+- Folded into an existing answer as an alias (1): GDDR6 SDRAM -> GDDR.
+- Rejected to design/inbox-rejected/memory-technology.md: 0.
+- Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 11:35 UTC (Sonnet; precision check 8/10, second sample 9/10; flagged (stayed in the Inbox): Registered memory (A module buffering design (RDIMM), not a cell/device memory technology; it is a module feature, closer to a DIMM variant, and out of the scope sub-kinds.); Boot ROM (A use of ROM (firmware role) rather than a distinct memory technology; it is just ROM holding boot code, so an instance/application of ROM.); Transformer ROM (No evidence; not a recognised named technology (transformer read-only store is a vague description, e.g. core rope/transformer matrix ROM). Unsure it exists as a name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (27): GDDR4 SDRAM, GDDR7 SDRAM, Storage tube, GDDR3 SDRAM, Fully Buffered DIMM, FAMOS, SIPP, AGP Inline Memory Module, HyperCloud Memory, CBRAM, Dekatron, Diode matrix, EAROM, EDO DRAM, FeFET memory, Flying-spot store, Mask ROM, Memistor, Millipede memory, Plated-wire memory, Read-mostly memory, Rod memory, SGRAM, STT-RAM, Scratchpad memory, Twistor memory, nvSRAM.
+- Folded into an existing answer as an alias (9): Core rope memory -> core rope, Domain-wall memory -> Racetrack memory, Dual-ported RAM -> Dual-port RAM, Electrochemical RAM -> ECRAM, Ferrite core memory -> core memory, Williams–Kilburn tube -> Williams tube, Resistive random-access memory -> ReRAM, Cache -> cache memory, Mercury delay line memory -> Delay-line memory.
+- Rejected to design/inbox-rejected/memory-technology.md: 119.
+- Left for you in the Inbox: 41 (41 unsure, 0 titles to name, 0 clash with a tiered name).

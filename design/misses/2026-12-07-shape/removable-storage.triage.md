@@ -1,0 +1,108 @@
+# Missed-guess triage: removable-storage.md (2026-12-07)
+
+## removable-storage · Name an optical disc or removable storage format
+
+- 100MB (×1): not an answer: A capacity figure, not a named format; the Zip 100 it may imply is not what was typed.
+- 3-mode (×1): **to the Inbox** (judge unsure) as 3-mode (race): Possibly a three-mode Japanese floppy drive, which is a drive rather than a medium format; needs review.
+- 32-bit (×1): not an answer: A word size, not a storage format.
+- 3mode (×1): already added to the Inbox earlier in this run: Same as "3-mode": possibly a three-mode floppy drive, not a medium format; needs review.
+- 8 inch floppy disks (×1): the model's name '8-inch floppy disk' is already in the bank: A real removable floppy medium format, introduced by IBM and Shugart in the 1970s.
+- 8-bit (×1): not an answer: A word size or computer class, not a storage format.
+- <bolo@cs.wisc.edu> (×1): not an answer: An email address, not a storage format.
+- Acorn (×1): not an answer: A computer company, not a storage format.
+- Agat (×1): not an answer: A Soviet Apple II clone computer, not a storage format.
+- Amiga (×1): not an answer: A computer platform, not a storage format.
+- Amstrad CPC / PCW (×1): not an answer: Computer families, not storage formats.
+- Amstrad PCW8512/9512 (×1): not an answer: Computer model numbers, not storage formats.
+- Apple Lisa 2/ Macintosh XL (×1): not an answer: Computer models, not storage formats.
+- Atari ST /TT/Falcon (×1): not an answer: Computer models, not storage formats.
+- Bolo's Computer Notes (×1): not an answer: Page or site text, not a storage format.
+- Bolo's Home Page (×1): not an answer: Page text, not a storage format.
+- CE-1600F (×1): **to the Inbox** (judge unsure) as CE-1600F (race): A model number I cannot confidently identify as a storage format; needs review.
+- CE-1650F (×1): **to the Inbox** (judge unsure) as CE-1650F (race): A model number I cannot confidently identify as a storage format; needs review.
+- Comparison (×1): not an answer: A generic word, not a storage format.
+- DEC RX01 (×1): **to the Inbox** as DEC RX01 (race): A real DEC 8-inch floppy disk format used with PDP-8 and PDP-11 systems.
+- DEC RX02 (×1): **to the Inbox** as DEC RX02 (race): A real DEC 8-inch double-density floppy disk format.
+- DEC RX50 (×1): **to the Inbox** as DEC RX50 (race): A real DEC 5.25-inch single-sided floppy disk format.
+- Double (×1): not an answer: A generic word, not a storage format.
+- Drive (×1): not an answer: A generic word for a device, not a storage format.
+- Dual (×1): not an answer: A generic word, not a storage format.
+- EH [ 10 ] (×1): not an answer: Looks like page text with a citation marker, not a format name.
+- FAT FAT12 (×1): not an answer: FAT12 is a filesystem, not an optical disc or removable medium format.
+- Floppy Disk Drive Help (×1): not an answer: Help-page text, not a named format.
+- Floppy Disk Formats (×1): not an answer: A generic topic heading, not a specific named format.
+- Floppy Disk Formats at the Museum of Obsolete Media (×1): not an answer: Page title, not a format.
+- Floppy disk variants (×1): not an answer: A generic category, not a specific named format.
+- HD DVD-R (×1): **to the Inbox** as HD DVD-R (race): Real write-once optical disc format from the HD DVD family.
+- HD DVD-RAM (×1): **to the Inbox** as HD DVD-RAM (race): Real rewritable optical disc format from the HD DVD family.
+- HD DVD-RW (×1): **to the Inbox** as HD DVD-RW (race): Real rewritable optical disc format from the HD DVD family.
+- HD [ 13 ] (×1): not an answer: Page text with a citation marker, not a format.
+- HP 110 (×1): not an answer: Names a computer model, not a storage medium format.
+- HP 80 9800 1000 and 3000 (×1): not an answer: Names HP computer models, not storage formats.
+- HP 86 (×1): not an answer: Names a computer model, not a storage medium format.
+- High (×1): not an answer: Not a format name.
+- IBM 33FD (×1): **to the Inbox** as IBM 33FD (race): Real 8-inch floppy disk format used with IBM drives.
+- IBM 43FD (×1): **to the Inbox** as IBM 43FD (race): Real 8-inch floppy disk format used with IBM drives.
+- IBM 53FD (×1): **to the Inbox** as IBM 53FD (race): Real 8-inch floppy disk format used with IBM drives.
+- IBM PC (×1): not an answer: Names a computer system, not a storage medium format.
+- IBM PC Compatible (×1): not an answer: Names a class of computers, not a storage format.
+- IBM PC compatibles [ 26 ] (×1): not an answer: Page text with a citation marker, not a format.
+- Interactivity (×1): not an answer: Not a format name.
+- LOW END (×1): not an answer: Not a format name.
+- LS-120/LS-240 (×1): **to the Inbox** as LS-120/LS-240 (leak): Real removable floppy format (SuperDisk family), accepted as a removable medium.
+- List of Ecma standards (×1): not an answer: Page title, not a format.
+- MOS-6502 (×1): not an answer: A CPU, not a storage format.
+- Magneto-optic Kerr effect (×1): not an answer: A physical magneto-optical effect, not a storage format.
+- Magneto-optical drive (×1): the model's name 'Magneto-optical disk' is already in the bank: Names the removable MO disk format (MO) that the drive reads and writes.
+- Mb (×1): not an answer: An abbreviation for megabit or megabyte, not a format.
+- Media related to Floppy disk at Wikimedia Commons (×1): not an answer: Page text from a Wikimedia link, not an answer.
+- NEC PC-88 VA3 (×1): not an answer: A computer model, not a storage format.
+- NEC PC-98 (×1): not an answer: A computer family, not a storage format.
+- Osborne 1 [ 29 ] (×1): not an answer: A computer model with a citation marker, not a storage format.
+- PC Card (×1): **to the Inbox** (judge unsure) as PC Card (leak): A removable card form factor, but its flash variants may fall under the excluded memory chip technologies.
+- PDP-11/23 (×1): not an answer: A computer model, not a storage format.
+- PowerDVD (×1): not an answer: A media player software product, not a storage format.
+- Promoter (×1): not an answer: Not a storage format.
+- Quad (×1): not an answer: Not a named storage format.
+- RISC OS (×1): not an answer: An operating system, not a storage format.
+- RX02 8 inch Floppy Drive Information (×1): not an answer: Page title text, though it refers to the real RX02 floppy drive.
+- Risc PC (×1): not an answer: A computer model, not a storage format.
+- SHARP CE-1600F (×1): not an answer: A Sharp computer model, not a storage format.
+- SHARP X68000 (×1): not an answer: A computer model, not a storage format.
+- Sega (×1): not an answer: A company, not a storage format.
+- Size (×1): not an answer: A generic word, not a storage format.
+- The IBM Diskette General Information Manual (×1): not an answer: A document title, not a storage format.
+- Thomson (×1): not an answer: A company name, not a storage format.
+- Triple (×1): not an answer: Not a named storage format.
+- Victor 9000 / ACT Sirius 1 [ 34 ] (×1): not an answer: Computer models with a citation marker, not a storage format.
+- Vtech Laser210/VZ200 (×1): not an answer: Computer models, not a storage format.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not a storage format.
+- autoloader (×1): not an answer: An autoloader is a device that feeds media into a drive, not a storage format.
+- books (×1): not an answer: Books are not a computing storage format.
+- components (×1): not an answer: Components is a generic term, not a named format.
+- computer (×1): not an answer: A computer is not a storage format.
+- coprocessors (×1): not an answer: Coprocessors are processing hardware, not storage.
+- dd (×1): not an answer: dd is a Unix copy utility, not a storage format.
+- demi (×1): not an answer: No named storage format matches 'demi'.
+- double-sided (×1): not an answer: Double-sided describes a disk property, not a named format.
+- driver (×1): not an answer: A driver is software, not a storage format.
+- fields (×1): not an answer: Fields is a generic term, not a storage format.
+- flippable (×1): not an answer: Flippable describes a property, not a named format.
+- floppy controllers (×1): not an answer: Floppy controllers are hardware interfaces, not media formats.
+- four common generations of floppy disks (×1): not an answer: This names a group of formats rather than a single named instance.
+- hu (×1): not an answer: No storage format is named 'hu'.
+- image filing systems (×1): not an answer: Image filing systems are not a named storage format.
+- improve this article (×1): not an answer: This is Wikipedia page text, not an answer.
+- industry standard 8-inch disk (×1): the model's name '8-inch floppy disk' is already in the bank: The 8-inch floppy disk is a named removable storage format, though less familiar than 3.5-inch.
+- interlaced (×1): not an answer: Interlaced describes a video scanning method, not a storage format.
+- kB (×1): not an answer: kB is a unit of data size, not a format.
+- kiB (×1): not an answer: kiB is a unit of data size, not a format.
+- news (×1): not an answer: News is not a storage format.
+- newspapers (×1): not an answer: Newspapers are not a storage format.
+- pocket computers (×1): not an answer: Pocket computers are devices, not storage formats.
+- proprietary (×1): not an answer: Proprietary describes a licensing type, not a format.
+- removed (×1): not an answer: Removed is a generic word, not a storage format.
+- scholar (×1): not an answer: Not an optical disc or removable storage format.
+- still video cameras (×1): not an answer: A device category, not a disc or removable storage format.
+- turnable (×1): not an answer: Not a storage format; it describes a turntable-like quality, not a medium.
+- zone bit recording (×1): not an answer: A disk recording technique used mainly in fixed hard drives, not a removable medium format.

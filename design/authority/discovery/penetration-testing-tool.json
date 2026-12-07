@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.kali.org/tools/all-tools",
+   "why": "Kali Linux's official index of every security and penetration testing tool it packages"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/BlackArch/blackarch-site/master/data/tools",
+   "why": "Plain-text data file behind blackarch.org/tools.html, listing BlackArch's roughly 2,800+ pentest tools with descriptions and groups. Easiest of these to parse."
+  },
+  {
+   "url": "https://blackarch.org/tools.html",
+   "why": "BlackArch Linux's official full tool table (name, version, category, description)"
+  },
+  {
+   "url": "https://www.kali.org/docs/tools/removed-tools/",
+   "why": "Kali's official list of tools that were removed from the distro; adds older and legacy pentest tools"
+  },
+  {
+   "url": "https://github.com/fabacab/awesome-pentest",
+   "why": "Widely cited community-maintained awesome-pentest list of tools, grouped by category (scanners, exploitation, cracking, OSINT, etc.)"
+  },
+  {
+   "url": "https://github.com/Muhammd/Awesome-Pentest",
+   "why": "Another awesome-pentest list of tools, grouped by category (vulnerability scanners, network, wireless, web exploitation, crackers)"
+  }
+ ]
+}

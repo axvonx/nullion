@@ -1,0 +1,429 @@
+# Missed-guess triage: unix-shell.md (2026-12-06)
+
+## unix-shell · Name a Unix shell
+
+- 386BSD FreeBSD (×1): not an answer: These are Unix-like operating systems, not shells.
+- 72-page thesis (×1): not an answer: This is not a shell.
+- 7th Ed. UNIX (×1): not an answer: This is an operating system release, not a shell.
+- 9base (×1): not an answer: 9base is a collection of Plan 9 tools ported to Unix, not a named shell, though it bundles rc.
+- ABS Language (×1): not an answer: This refers to a scripting guide, not a shell.
+- About (×1): not an answer: This is not a shell.
+- Actions (×1): not an answer: This is not a shell.
+- All Features (×1): not an answer: This is not a shell.
+- Alternation (×1): not an answer: This is a regex concept, not a shell.
+- Amber (×1): not an answer: I am unsure of a Unix shell by this name.
+- Ancient UNIX (×1): not an answer: This is a family of early Unix operating systems, not a shell.
+- Android (×1): not an answer: This is a mobile operating system, not a Unix shell.
+- Apple DOS (×1): not an answer: This is not a Unix system or shell.
+- Apple DOS / Apple ProDOS (×1): not an answer: These are not Unix systems or shells.
+- Apple ProDOS (×1): not an answer: This is not a Unix system or shell.
+- Apple TV Software (×1): not an answer: This is not a shell.
+- ArcaOS (×1): not an answer: This is an OS/2-based operating system, not a shell.
+- Arch (×1): not an answer: This is a Linux distribution, not a shell.
+- Architecture (×1): not an answer: This is not a shell.
+- Architecture Filesystem History Philosophy Security Shell (×1): not an answer: This is a list of topics, not a shell.
+- Archived (×1): not an answer: This is not a shell.
+- Arithmetic (×1): not an answer: This is not a shell.
+- Article (×1): not an answer: This is not a shell.
+- Atari TOS shell (×1): not an answer: Atari TOS is not a Unix-like system.
+- Atom (×1): not an answer: This is a text editor, not a shell.
+- Autocomplete (×1): not an answer: A terminal feature, not a named shell.
+- BSD Unix (×1): not an answer: An operating system family, not a command interpreter.
+- Batsh (×1): not an answer: A compiler from a higher-level language to Bash, Batch, and PowerShell, not a shell.
+- BeanShell (×1): not an answer: A Java scripting interpreter, not a Unix shell.
+- Bell Labs (×1): not an answer: A research organisation, not a shell.
+- Bill Joy (×1): not an answer: A person, not a shell.
+- Bish (×1): not an answer: Not confidently identifiable as a named Unix shell.
+- BlackBerry 10 (×1): not an answer: A mobile operating system, not a shell.
+- Blog (×1): not an answer: A web publishing format, not a shell.
+- Bourne shell sh (×1): the model's name 'Bourne shell' is already in the bank: The classic Unix shell, invoked as sh, and the ancestor of most later shells.
+- Brace expansion (×1): not an answer: A shell feature, not a shell.
+- BusyBox (×1): not an answer: A multi-call utility suite that bundles a shell, not a shell itself.
+- Busybox (×1): not an answer: A multi-call utility suite that bundles a shell, not a shell itself.
+- Bytecode (×1): not an answer: A compiled intermediate code format, not a shell.
+- C programming language (×1): not an answer: A programming language, not a shell.
+- C shell csh (×1): the model's name 'C shell' is already in the bank: The classic Unix shell, invoked as csh, with C-like syntax.
+- CSTR Proposal (×1): not an answer: A research document, not a shell.
+- Capers (×1): not an answer: Not a shell.
+- Carrots (×1): not an answer: A vegetable, not a shell.
+- Catalina (×1): not an answer: A macOS release, not a shell.
+- Category (×1): not an answer: A generic term, not a shell.
+- Certifications (×1): not an answer: Credentials, not a shell.
+- Ch shell (×1): not an answer: Ch is a C/C++ interpreter, not a Unix shell.
+- Ch shell ch (×1): not an answer: Ch is a C/C++ interpreter, not a Unix shell.
+- Changelog (×1): not an answer: A project history document, not a shell.
+- Chez Scheme (×1): not an answer: A Scheme implementation with a REPL, not a command shell.
+- ChromeOS (×1): not an answer: An operating system, not a shell.
+- Cisco IOS (×1): not an answer: A network device OS, not a Unix shell.
+- Classic Mac OS (×1): not an answer: A non-Unix operating system, not a shell.
+- Closh (×1): **to the Inbox** as Closh (race): A Common Lisp-based shell that runs on Unix-like systems.
+- Code (×1): not an answer: Too generic and not a shell.
+- Coherent (×1): not an answer: A Unix-like OS, and I am unsure it names a distinct shell.
+- Command history (×1): not an answer: A shell feature, not a named shell.
+- Common Lisp Interface Manager (×1): not an answer: A GUI toolkit, not a shell.
+- Commons (×1): not an answer: Not a shell.
+- Community (×1): not an answer: Not a shell.
+- Community Forum (×1): not an answer: A website section, not a shell.
+- Company About (×1): not an answer: A web page label, not a shell.
+- Comparison of command shells (×1): not an answer: A reference article, not a shell.
+- Compatibility layers (×1): not an answer: A general category, not a shell.
+- Concurrent DOS (×1): not an answer: A DOS-family OS, not a Unix shell.
+- Config Dialect (×1): not an answer: Not a shell.
+- Configuration file (×1): not an answer: A file type, not a shell.
+- Console Command Processor (×1): not an answer: CP/M's command processor, not a Unix shell.
+- Contact (×1): not an answer: Not a shell.
+- Contributing (×1): not an answer: Not a shell.
+- Control Language (×1): not an answer: IBM job control language, not a Unix shell.
+- Conversational Monitor System (×1): not an answer: IBM VM/CMS interface, not a Unix shell.
+- Core utilities (×1): not an answer: A set of commands, not a shell.
+- Cygwin (×1): not an answer: A Unix-like environment layer for Windows, not itself a shell.
+- DIGITAL Command Language (×1): not an answer: DCL is the command interpreter for VMS, which is not a Unix-like system.
+- DOS Plus (×1): not an answer: DOS Plus is a DOS-family OS with no Unix-like shell.
+- DOS Wedge (×1): not an answer: DOS Wedge is a DOS utility, not a Unix shell.
+- Darling (×1): not an answer: Darling is a macOS compatibility layer for Linux, not a shell.
+- Darwin (×1): not an answer: Darwin is the core operating system kernel and userland, not a shell.
+- Darwin Apple TV Software (×1): not an answer: This is an operating system or software platform, not a command interpreter.
+- Data General RDOS and AOS CLI (×1): not an answer: These are Data General operating system CLIs, not Unix-like shells.
+- David Korn (×1): not an answer: David Korn is a person, the author of the Korn shell, not a shell.
+- Debian (×1): not an answer: Debian is a Linux distribution, not a shell.
+- Deepin (×1): not an answer: Deepin is a Linux distribution, not a shell.
+- Dev Guide (×1): not an answer: This is a generic documentation phrase, not a named shell.
+- Discussions (×1): not an answer: This is a generic word, not a named shell.
+- Docs (×1): not an answer: This is a generic word, not a named shell.
+- Documentation (×1): not an answer: This is a generic word, not a named shell.
+- Domain/OS (×1): not an answer: Domain/OS is an Apollo operating system, not a Unix-like shell.
+- DragonFly BSD (×1): not an answer: DragonFly BSD is an operating system, not a shell.
+- Dune (×1): not an answer: Dune is an OCaml build system, not a shell.
+- Emacs (×1): not an answer: Emacs is a text editor, not a command interpreter.
+- Emacs shell eshell (×1): **to the Inbox** as Eshell (leak): Eshell is a shell written in Emacs Lisp that runs within Emacs on Unix-like systems.
+- Enterprises (×1): not an answer: This is a generic word, not a named shell.
+- Ergonomica (×1): **to the Inbox** as Ergonomica (heisenbug): Ergonomica is a niche, experimental shell written in Python with a Lisp-like syntax.
+- Eunice (×1): not an answer: Eunice is a Unix-emulation environment for VMS, not a shell.
+- Fedora (×1): not an answer: Fedora is a Linux distribution, not a shell.
+- Filesystem (×1): not an answer: This is a generic term, not a named shell.
+- Floating point (×1): not an answer: This is a numeric representation, not a shell.
+- Fork 0 (×1): not an answer: Not a shell; no such command interpreter exists.
+- FreeBSD (×1): not an answer: An operating system, not a command interpreter.
+- Friendly interactive shell fish (×1): the model's name 'fish' is already in the bank: fish, the Friendly Interactive SHell, is a well-known Unix shell with its own documentation.
+- Functions (×1): not an answer: A programming construct, not a shell.
+- GNU Hurd (×1): not an answer: A kernel project, not a shell.
+- GNU Project (×1): not an answer: A software project, not a shell.
+- Gash (×1): not an answer: Unsure whether a recognised shell by this name exists.
+- Gentoo (×1): not an answer: A Linux distribution, not a shell.
+- GhostBSD (×1): not an answer: A BSD-based desktop distribution, not a shell.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a shell.
+- GitHub Status (×1): not an answer: A GitHub service status page, not a shell.
+- GitTips (×1): not an answer: Not a shell.
+- Github (×1): not an answer: A code hosting service, not a shell.
+- Glenda Schroeder (×1): not an answer: Not a shell; not a recognised instance of one.
+- GoboLinux (×1): not an answer: A Linux distribution, not a shell.
+- Google Shell (×1): not an answer: No recognised Unix shell by this name exists.
+- Government (×1): not an answer: Not a shell.
+- GregsWiki (×1): not an answer: A wiki site, not a shell.
+- Grml (×1): not an answer: A Debian-based Linux distribution, not a shell.
+- HN Comments (×1): not an answer: Hacker News comments, not a shell.
+- HN comments (×1): not an answer: Hacker News comments, not a shell.
+- Haiku (×1): not an answer: An operating system, not a shell.
+- Hamilton (×1): not an answer: A surname or partial name, not a shell.
+- Hamilton C shell (×1): **to the Inbox** as Hamilton C shell (heisenbug): A csh-compatible command interpreter by Nicole Hamilton, known mainly from DOS/Windows and ported to Unix-like systems, so very few players would recall it.
+- Haskell (×1): not an answer: A programming language, not a shell.
+- Hay (×1): not an answer: Not a command interpreter; no such Unix shell is known.
+- Headless Mode (×1): not an answer: A display or operating mode, not a shell.
+- Healthcare (×1): not an answer: Unrelated to shells or computing.
+- HeliOS (×1): not an answer: An embedded operating system, not a command interpreter.
+- Here Documents (×1): not an answer: A shell input-redirection feature, not a shell.
+- Home (×1): not an answer: Not a shell; a generic word.
+- HomeView Software (×1): not an answer: A company name, not a shell.
+- How To Test OSH (×1): not an answer: A document title, not a shell.
+- Hurd (×1): not an answer: A kernel project, not a command interpreter.
+- Hyperpolyglot (×1): not an answer: A cross-language reference website, not a shell.
+- I/O Redirection (×1): not an answer: A shell mechanism, not a shell.
+- IBM i (×1): not an answer: An operating system, not a shell.
+- IPython (×1): **to the Inbox** as IPython (leak): An interactive command interpreter for Python sessions that runs on Unix-like systems, though it is not a Unix shell in the strict sense.
+- Illumos (×1): not an answer: An operating system kernel, not a shell.
+- Incompatible Timesharing System (×1): not an answer: An operating system, not a shell.
+- Insights (×1): not an answer: Not a shell; a generic word.
+- Integrations (×1): not an answer: Not a shell; a generic word.
+- Interactive Ruby Shell (×1): **to the Inbox** as irb (leak): The standard interactive Ruby shell, run as a command interpreter on Unix-like systems.
+- Interix (×1): not an answer: A Microsoft POSIX subsystem for Windows, not a shell.
+- Interpreter directive (×1): not an answer: The shebang line, not a shell.
+- Issues 563 (×1): not an answer: Not a shell; an issue reference.
+- Italics indicate discontinued systems. Category (×1): not an answer: A wiki-page fragment, not a shell.
+- Italics indicate discontinued systems. Category Commons (×1): not an answer: A wiki-page fragment, not a shell.
+- JP Software (×1): not an answer: A company making Windows shells such as 4NT and Take Command, not a Unix shell.
+- Janet (×1): not an answer: A Lisp-like programming language, not a shell.
+- Janet Shell (×1): not an answer: Janet is a Lisp-like language with a REPL, not a named Unix shell.
+- Java (×1): not an answer: Java is a programming language, not a shell.
+- Job Control Language (×1): not an answer: JCL is IBM's mainframe job scripting language, not a Unix shell.
+- John Mashey (×1): not an answer: John Mashey is a person, not a shell.
+- Julia (×1): not an answer: Julia is a programming language, not a shell.
+- Jump to bottom (×1): not an answer: This is a phrase, not a named shell.
+- Junos (×1): not an answer: Junos is Juniper's network operating system, not a Unix shell.
+- Jython (×1): not an answer: Jython is a Python implementation on the JVM, not a shell.
+- Kali (×1): not an answer: Kali is a Linux distribution, not a shell.
+- Kali Linux (×1): not an answer: Kali Linux is a Linux distribution, not a shell.
+- Ken Thompson (×1): not an answer: Ken Thompson is a person, though he wrote the original Unix shell, not a shell himself.
+- Koi (×1): not an answer: I am not aware of a notable Unix shell named Koi.
+- KornShell ksh (×1): the model's name 'KornShell' is already in the bank: KornShell (ksh), written by David Korn at Bell Labs, is a well-known Unix shell.
+- Linear arrays (×1): not an answer: Linear arrays are a data structure, not a shell.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a shell.
+- Linux Magazine (×1): not an answer: Linux Magazine is a publication, not a shell.
+- Linux distributions (×1): not an answer: This is a category of operating systems, not a named shell.
+- Lisp (×1): not an answer: Lisp is a programming language family, not a named shell.
+- List of POSIX commands (×1): not an answer: This is a list of commands, not a shell.
+- List of compilers (×1): not an answer: This is a list of compilers, not a shell.
+- Louis Pouzin (×1): not an answer: Louis Pouzin is a person, though he designed an early command interpreter, not a shell.
+- LynxOS (×1): not an answer: LynxOS is a real-time operating system, not a shell.
+- MIT License (×1): not an answer: The MIT License is a software license, not a shell.
+- MKS Toolkit (×1): not an answer: MKS Toolkit is a collection of Unix utilities, not a single named shell.
+- Mac OS X (×1): not an answer: Mac OS X is an operating system, not a shell.
+- Mac OS X Leopard (×1): not an answer: It is an operating system release, not a shell.
+- MachTen (×1): not an answer: It is a Unix-like environment for classic Mac OS, not a named command interpreter.
+- Macintosh Programmer's Workshop (×1): not an answer: MPW has a shell, but the environment runs on classic Mac OS, not a Unix-like system.
+- Magritte (×1): not an answer: It is not a shell.
+- Main article (×1): not an answer: This is a wiki navigation phrase, not a shell.
+- Manage cookies (×1): not an answer: This is a web browser UI label, not a shell.
+- Manufacturing (×1): not an answer: It is an unrelated word, not a shell.
+- Marcel (×1): **to the Inbox** as Marcel (heisenbug): Marcel is a real Python-based object shell for Unix-like systems, though very obscure.
+- Markdown Tables (×1): not an answer: This is a markup syntax feature, not a shell.
+- Mash Shell (×1): not an answer: I am unsure this named shell exists, so it is not confirmed.
+- Metaprogramming (×1): not an answer: It is a programming technique, not a shell.
+- Microsoft BASIC (×1): not an answer: It is a programming language family, not a shell.
+- Microsoft POSIX subsystem (×1): not an answer: It is a compatibility subsystem for Windows, not a command interpreter.
+- Migration Guide (×1): not an answer: This is a documentation title, not a shell.
+- Minix (×1): not an answer: Minix is an operating system, not a shell.
+- MirOS BSD (×1): not an answer: MirOS BSD is an operating system, not a shell.
+- Multics (×1): not an answer: Multics is an operating system, though it had a command language.
+- Multiuser DOS (×1): not an answer: It is a DOS-based operating system, not a shell.
+- NET Framework (×1): not an answer: It is a Microsoft software framework, not a shell.
+- NYoSh (×1): not an answer: I cannot confirm this shell exists.
+- Nash (×1): **to the Inbox** as Nash (race): Nash is a real, niche Unix shell project written in Go.
+- NeXTSTEP (×1): not an answer: NeXTSTEP is an operating system, not a shell.
+- NetBSD (×1): not an answer: NetBSD is an operating system, not a shell.
+- Network router (×1): not an answer: It is networking hardware, not a shell.
+- Neugram (×1): not an answer: Neugram is a scripting language, not a shell.
+- New page (×1): not an answer: A generic web page label, not a shell.
+- Nonprofits (×1): not an answer: Organizations, not a shell.
+- OSH Builtins (×1): not an answer: A documentation topic about builtins in OSH, not a shell itself.
+- OSH Parser (×1): not an answer: A component of the OSH shell, not a shell.
+- OSH versus Oil (×1): not an answer: A comparison document about Oils projects, not a shell.
+- Oh Shell (×1): not an answer: Not a recognized shell name; a loose phrase or joke.
+- Oil Deployments (×1): not an answer: A deployment topic for Oils, not a shell.
+- Oil Dev Tips (×1): not an answer: Developer notes for Oils, not a shell.
+- Oil Ninja Build (×1): not an answer: A build-system detail for Oils, not a shell.
+- Oil for Windows (×1): not an answer: Not a separate shell; a platform note about Oil, which is Unix-focused.
+- Oilshell Usage (×1): not an answer: A usage document for Oils, not a shell.
+- OpenBSD (×1): not an answer: An operating system, not a shell.
+- OpenServer (×1): not an answer: An operating system from SCO, not a shell.
+- OpenSolaris (×1): not an answer: An operating system, not a shell.
+- OpenVMS (×1): not an answer: An operating system, not a shell.
+- Operating systems (×1): not an answer: A category, not a named shell.
+- Other (×1): not an answer: A placeholder, not a shell.
+- Other distributions (×1): not an answer: A category of Linux distributions, not a shell.
+- PDF Book (×1): not an answer: A document format or book, not a shell.
+- PHPsh (×1): **to the Inbox** as phpsh (heisenbug): A niche interactive shell (REPL) for PHP, though it targets PHP rather than the system shell.
+- PIN codes (×1): not an answer: Authentication numbers, not a shell.
+- PLASH Shell (×1): not an answer: Not a recognized shell; unsure of any such named interpreter.
+- POSIX C library (×1): not an answer: A standard C library interface, not a shell.
+- POSIX compliant (×1): not an answer: A property or standard, not a named shell.
+- POSIX shell (×1): not an answer: A generic specification, not a named shell instance.
+- PWB shell (×1): **to the Inbox** as PWB shell (heisenbug): The Programmer's Workbench shell was a historic Unix shell variant used in PWB/UNIX, which few players would recall.
+- Partners (×1): not an answer: Not a shell; it is not a computing term for a command interpreter.
+- Path completion (×1): not an answer: A shell feature, not a named shell.
+- Perl (×1): not an answer: A programming language and scripting interpreter, not usually considered a Unix shell.
+- Philosophy (×1): not an answer: Not a shell; unrelated to command interpreters.
+- Pipes (×1): not an answer: A shell mechanism for connecting commands, not a shell.
+- Plan 9 from Bell Labs (×1): not an answer: An operating system whose shell is rc; the OS itself is not a shell.
+- PowerShell pwsh (×1): the model's name 'PowerShell' is already in the bank: PowerShell is a named shell that runs on Unix-like systems, launched as pwsh there.
+- Pricing (×1): not an answer: Not a shell; unrelated to command interpreters.
+- Privacy (×1): not an answer: Not a shell; unrelated to command interpreters.
+- Programmer's Workbench UNIX (×1): not an answer: The name of an operating system variant, not a shell.
+- Project Goals (×1): not an answer: Not a shell; unrelated to command interpreters.
+- Projects (×1): not an answer: Not a shell; unrelated to command interpreters.
+- Prolog (×1): not an answer: A logic programming language, not a Unix shell.
+- Proprietary (×1): not an answer: A licensing category, not a shell.
+- Public domain (×1): not an answer: A licensing category, not a shell.
+- Python (×1): not an answer: A programming language with a REPL, not usually considered a Unix shell.
+- QNX BlackBerry 10 (×1): not an answer: An operating system, not a shell.
+- Qshell (×1): not an answer: IBM i's Qshell is not clearly a Unix-like system shell, so membership is uncertain.
+- Raw (×1): not an answer: Not a shell; unrelated to command interpreters.
+- Read–eval–print loop (×1): not an answer: A generic interactive programming concept, not a named shell.
+- Recovery Console (×1): not an answer: A Windows recovery environment, not a Unix shell.
+- Red (×1): not an answer: A programming language, not a Unix shell.
+- Red Hat (×1): not an answer: A company and Linux distribution, not a shell.
+- Redox (×1): not an answer: A Unix-like operating system; its shell is ion, not Redox itself.
+- Reload (×1): not an answer: A web-browser action, not a shell.
+- Research Unix (×1): not an answer: A family of Bell Labs Unix versions, not a command interpreter.
+- Resource center (×1): not an answer: A generic phrase, not a shell.
+- Restricted shell (×1): not an answer: A generic description of a mode; the named forms are rbash and rsh.
+- Ruby (×1): not an answer: A programming language, not a Unix shell.
+- Scala (×1): not an answer: A programming language, not a Unix shell.
+- Scheme (×1): not an answer: A programming language; the Scheme-based shell is scsh, listed separately.
+- Scheme Shell scsh (×1): the model's name 'scsh' is already in the bank: The Scheme Shell, a Unix shell embedding Scheme, documented in the scsh manual and the Scheme Shell paper.
+- Scripting language (×1): not an answer: A generic category, not a named shell.
+- Secure (×1): not an answer: A generic adjective, not a shell.
+- Secure Shell (×1): not an answer: A network protocol; the client that implements it is ssh, which is not a command interpreter.
+- Security (×1): not an answer: A generic concept, not a shell.
+- SerenityOS (×1): not an answer: A hobby operating system, not a shell.
+- Shareware (×1): not an answer: A software distribution model, not a shell.
+- Shell (×1): not an answer: A generic word for the concept, not a named instance.
+- Shell WTFs (×1): not an answer: A joke or community resource, not a shell.
+- Shell account (×1): not an answer: A hosting or login arrangement, not a shell.
+- Shell script (×1): not an answer: A script file, not an interpreter.
+- Shell shoveling (×1): not an answer: Not a recognised shell or term.
+- Shell++ (×1): not an answer: Not a recognised named Unix shell.
+- Shill (×1): not an answer: The name of a security-oriented scripting language, not a recognised shell; unsure.
+- Sign up (×1): not an answer: A registration action, not a shell.
+- Singularity (×1): not an answer: A research operating system, not a shell.
+- Skip to content (×1): not an answer: A web accessibility link, not a shell.
+- Slackware (×1): not an answer: A Linux distribution, not a shell.
+- Slogans (×1): not an answer: Not a shell.
+- Smalltalk (×1): not an answer: A programming language, not a shell.
+- Smoosh (×1): **to the Inbox** as Smoosh (heisenbug): A formally specified POSIX shell from academic research (Greenberg and Blatt, 2015).
+- Soil (×1): not an answer: Not a shell.
+- Solaris (×1): not an answer: An operating system, not a shell.
+- Solaris OpenSolaris (×1): not an answer: Operating systems, not a shell.
+- Spec Tests (×1): not an answer: Not a shell.
+- Stand-alone shell sash (×1): the model's name 'sash' is already in the bank: Sash is a standalone Unix shell for system recovery, written by David I. Bell.
+- Standard ML (×1): not an answer: A programming language, not a shell.
+- Star 0 (×1): not an answer: Not a shell.
+- Startups (×1): not an answer: Not a shell.
+- Status (×1): not an answer: At most a shell builtin name, not a named shell.
+- Stephen Bourne (×1): not an answer: A person who created the Bourne shell, not a shell.
+- Stream (×1): not an answer: Not a shell.
+- SunOS (×1): not an answer: An operating system, not a shell.
+- SymShell (×1): not an answer: No known Unix shell by this name.
+- System Manager (×1): not an answer: Not a shell.
+- System V (×1): not an answer: A Unix release family, not a shell.
+- TENEX C shell tcsh (×1): the model's name 'tcsh' is already in the bank: tcsh is a widely used enhanced C shell, descended from the TENEX csh.
+- TSV2 Proposal (×1): not an answer: Not a shell.
+- Take Command (×1): not an answer: A Windows console product, not a Unix-like shell.
+- Take Command Console (×1): not an answer: A Windows console product, not a Unix-like shell.
+- Tandem Application Control Language (×1): not an answer: TACL is a command interpreter on HP NonStop, which is not Unix-like.
+- Tcl (×1): not an answer: Primarily a scripting language, not a named shell.
+- Tcl/Tk (×1): not an answer: A GUI toolkit and language, not a shell.
+- Tclreadline (×1): not an answer: It is a readline extension for Tcl, not a command interpreter.
+- Tclsh (×1): **to the Inbox** as Tclsh (race): Tclsh is the Tcl command shell, which runs scripts and interactive sessions on Unix-like systems.
+- Terms (×1): not an answer: It is not a shell.
+- The Open Group (×1): not an answer: It is a standards organisation, not a shell.
+- Thompson (×1): the model's name 'Thompson shell' is already in the bank: The Thompson shell (sh) was Ken Thompson's original Unix command interpreter.
+- Time Sharing Option (×1): not an answer: TSO is an IBM mainframe facility, not a Unix shell.
+- Toil (×1): not an answer: It is not a shell.
+- Tom Duff (×1): not an answer: He is a person, not a shell.
+- Training (×1): not an answer: It is not a shell.
+- Trending repos (×1): not an answer: It is not a shell.
+- Tru64 UNIX (×1): not an answer: It is an operating system, not a shell.
+- Trust Center (×1): not an answer: It is not a shell.
+- UNIX System Services (×1): not an answer: It is an z/OS Unix environment, not a named shell.
+- Ubuntu (×1): not an answer: It is a Linux distribution, not a shell.
+- Ultrix (×1): not an answer: It is an operating system, not a shell.
+- Unicode (×1): not an answer: It is a character encoding standard, not a shell.
+- University of California (×1): not an answer: It is an institution, not a shell.
+- Unix (×1): not an answer: It is the operating system itself, not a shell.
+- Unix C shell (×1): the model's name 'C shell' is already in the bank: The C shell (csh) is a named Unix command interpreter.
+- Unix Tools (×1): not an answer: It is a generic category, not a named shell.
+- Unix shell (×1): not an answer: It is the generic category itself, not a named instance.
+- Unix shells (×1): not an answer: It is a plural generic category, not a named instance.
+- Unix shells Almquist (×1): the model's name 'Almquist shell' is already in the bank: The Almquist shell (ash, and its Debian derivative dash) is a named Unix shell, despite the garbled spelling.
+- Unix-like (×1): not an answer: It is an adjective describing systems, not a shell.
+- UnixWare (×1): not an answer: It is an operating system, not a shell.
+- UserLAnd Technologies (×1): not an answer: A company name, not a shell.
+- Version 10 Unix (×1): not an answer: A Unix operating system release, not a shell.
+- Version 6 Unix (×1): not an answer: A Unix operating system release, not a shell.
+- WASM Build (×1): not an answer: A build target, not a named shell.
+- Website (×1): not an answer: A generic term, not a shell.
+- Why GitHub (×1): not an answer: Not a shell; no such named shell is known.
+- Why Use Oil? (×1): not an answer: A page heading, not the name of a shell; unsure.
+- Wiki (×1): not an answer: A type of website software, not a shell.
+- Wikipedia (×1): not an answer: An encyclopedia, not a shell.
+- Win32 (×1): not an answer: A Windows API, not a shell.
+- Windows (×1): not an answer: An operating system, not a Unix-like shell.
+- Windows 95 (×1): not an answer: An operating system release, not a shell.
+- Windows 9x (×1): not an answer: An operating system family, not a shell.
+- Windows CMD.EXE (×1): not an answer: A Windows-only command interpreter, not on a Unix-like system.
+- Windows Script Host (×1): not an answer: A Windows scripting host, not a Unix shell.
+- Windows Services for UNIX (×1): not an answer: A Windows add-on suite, not itself a shell.
+- Windows Subsystem for Linux (×1): not an answer: A compatibility layer, not a shell.
+- Wish (×1): **to the Inbox** as Wish (race): A Tcl/Tk windowing shell that runs on Unix-like systems.
+- Wolfram Mathematica (×1): not an answer: A mathematics application, not a shell.
+- X/Open (×1): not an answer: A standards consortium, not a shell.
+- Xenix (×1): not an answer: A Microsoft Unix operating system, not a shell.
+- Yori (×1): not an answer: A Windows shell, not a Unix-like one.
+- YouOS shell (×1): not an answer: Not a recognised named shell; unsure.
+- Z shell zsh (×1): the model's name 'Zsh' is already in the bank: Zsh is a widely used Unix shell and macOS default.
+- Z-System (×1): not an answer: A CP/M-family system, not a Unix-like shell.
+- ZCPR for the Z-System (×1): not an answer: ZCPR is a CP/M command processor for the Z-System, which is not a Unix-like system.
+- Zrc (×1): not an answer: Unsure of any Unix shell by this name.
+- Zuo (×1): not an answer: Unsure of any Unix shell by this name.
+- abs-lang.org (×1): not an answer: ABS is a scripting language, not a named Unix shell, and I am unsure of its status.
+- aliases (×1): not an answer: Shell aliases are a feature, not a shell.
+- audioOS (×1): not an answer: audioOS is an Apple operating system, not a shell.
+- books (×1): not an answer: Not a shell.
+- bridgeOS (×1): not an answer: bridgeOS is an Apple firmware OS, not a shell.
+- cash (×1): not an answer: Unsure whether a Unix shell by this name exists.
+- cdpath (×1): not an answer: CDPATH is a shell variable, not a shell.
+- ch (×1): not an answer: Ch is a C/C++ interpreter, not a Unix shell.
+- closh (×1): already added to the Inbox earlier in this run: closh is a Unix shell written in Clojure that runs scripts and interactive sessions.
+- cotowali (×1): **to the Inbox** as cotowali (heisenbug): Cotowali is a shell-like scripting language and interactive shell written in Go.
+- daudin (×1): not an answer: Unsure of any Unix shell by this name.
+- default (×1): not an answer: Not a shell.
+- dgsh (×1): **to the Inbox** as dgsh (race): dgsh (Directed Graph Shell) is a research Unix shell by Diomidis Spinellis that extends sh with pipe graphs.
+- dotfiles (×1): not an answer: Dotfiles are configuration files, not a shell.
+- eComStation (×1): not an answer: eComStation is an OS/2-derived system, not Unix-like.
+- editing (×1): not an answer: Not a shell.
+- execline (×1): **to the Inbox** as execline (race): execline is a non-interactive scripting language by Laurent Bercot that runs scripts on Unix-like systems.
+- execve (×1): not an answer: execve is a system call, not a shell.
+- fds (×1): not an answer: Not a shell.
+- high-level (×1): not an answer: Not a shell.
+- https://elv.sh (×1): the model's name 'Elvish' is already in the bank: Elvish is a modern interactive Unix shell written in Go.
+- https://xon.sh/ (×1): the model's name 'xonsh' is already in the bank: xonsh is a Python-based shell that runs scripts and interactive sessions on Unix-like systems.
+- iOS (×1): not an answer: iOS is a mobile operating system, not a shell.
+- iPadOS (×1): not an answer: iPadOS is a tablet operating system, not a shell.
+- ion-git (×1): the model's name 'Ion' is already in the bank: Ion is a real Rust-based shell, and ion-git is its git-tracked development version.
+- lists (×1): not an answer: Lists are a data structure, not a shell.
+- macOS (×1): not an answer: macOS is an operating system, not a shell.
+- manual (×1): not an answer: A manual is documentation, not a shell.
+- modernish (×1): not an answer: Modernish is a library for writing POSIX sh scripts, not a shell itself.
+- moreutils (×1): not an answer: Moreutils is a collection of Unix utilities, not a shell.
+- mycpp draft (×1): not an answer: mycpp is a Python-to-C++ translator used by Oil, not a shell.
+- named (×1): not an answer: Not a recognised shell; not a shell name.
+- nested (×1): not an answer: Nested is a programming concept, not a shell.
+- news (×1): not an answer: News is not a shell.
+- nsh-git (×1): not an answer: NuttX's nsh runs on an RTOS rather than a Unix-like system, and I am unsure this variant qualifies.
+- oh-git (×1): the model's name 'Oil shell' is already in the bank: Oil is a real Unix shell whose binary is named oh, and oh-git refers to its git version.
+- passwd (×1): not an answer: passwd is a Unix command for changing passwords, not a shell.
+- pipelines (×1): not an answer: Pipelines are a shell feature, not a shell.
+- powscript (×1): not an answer: Not a recognised shell.
+- rc shell rc (×1): the model's name 'rc' is already in the bank: rc is a real historic Unix shell from Bell Labs, originally written for Plan 9.
+- redirection (×1): not an answer: Redirection is a shell feature, not a shell.
+- relate (×1): not an answer: Relate is not a shell.
+- removed (×1): not an answer: Removed is not a shell.
+- scholar (×1): not an answer: Scholar is not a shell.
+- sed (×1): not an answer: sed is a stream editor, not a shell.
+- shed-sh (×1): not an answer: Not a recognised shell.
+- shell (×1): not an answer: This is the generic word, not a named shell.
+- shellcheck (×1): not an answer: It is a static analysis linter for shell scripts, not a shell.
+- shells (×1): not an answer: It is a generic plural, not a named shell.
+- shok (×1): not an answer: I am unsure it is a named Unix shell.
+- sponge (×1): not an answer: It is a moreutils tool for soaking up stdin, not a shell.
+- stderr (×1): not an answer: It is a standard error output stream, not a shell.
+- stty (×1): not an answer: It is a command for setting terminal line settings, not a shell.
+- su (×1): not an answer: It is a user-switching command, not a command interpreter.
+- sudo (×1): not an answer: It is a privilege-escalation command, not a shell.
+- systemd-homed (×1): not an answer: It is a home directory management service, not a shell.
+- tako (×1): not an answer: I am unsure it is a named Unix shell.
+- telnet (×1): not an answer: It is a remote terminal client protocol tool, not a shell.
+- terminal.sexy (×1): not an answer: It is a web-based terminal colour scheme designer, not a shell.
+- text editor (×1): not an answer: It is a category of program, not a shell.
+- the C shell (×1): the model's name 'C shell' is already in the bank: csh is a well-documented historic Unix shell written by Bill Joy, with BSD manual pages.
+- tkcon shell and IDE for Tcl/Tk (×1): not an answer: tkcon is a console front end for Tcl/Tk, not a Unix command interpreter itself.
+- toysh (×1): **to the Inbox** as toysh (race): It is the shell built into the Toybox command suite, documented in its codebase.
+- tutorial (×1): not an answer: It is a learning resource, not a shell.
+- tvOS (×1): not an answer: It is Apple's television operating system, not a shell.
+- v6 shell (×1): the model's name 'Thompson shell' is already in the bank: It is the original Unix shell shipped with Version 6 Unix, documented in its historic manual.
+- visionOS (×1): not an answer: It is Apple's spatial computing operating system, not a shell.
+- watchOS (×1): not an answer: It is Apple's watch operating system, not a shell.
+- wish (×1): already added to the Inbox earlier in this run: It is the Tcl/Tk windowing shell that runs scripts, documented in the Tk reference manual.
+- xiki (×1): not an answer: I am unsure it is a named Unix shell.
+- xsh (×1): not an answer: I am unsure it is a named Unix shell.
+- zygm0nt (×1): not an answer: It is a joke or unrecognised name, not a shell.

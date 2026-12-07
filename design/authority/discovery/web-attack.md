@@ -1,0 +1,11 @@
+# Authority discovery: web-attack (Name a web attack)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://owasp.org/www-community/attacks/: head 25/46, bank 22/86, 130 list items. OWASP Community attacks index: a maintained list of named web attack techniques (SQL injection, XSS, CSRF, clickjacking, HTTP response splitting, cache poisonin
+  - new to the bank (examples): SITEMAP, Abuse of Functionality by Colin Watson, Binary Planting, Blind XPath Injection, Brute Force Attack, Buffer Overflow via Environment Variables, Buffer Overflow Attack, CORS OriginHeaderScrutiny, CORS RequestPreflightScrutiny by Dominique RIGHETTO, CSV Injection by Timo Goosen, Cache Poisoning by Weilin Zhong, Cash Overflow by psiinon, Clickjacking by Gustav Rydstedt, Code Injection by Weilin Zhong, Command Injection by Weilin Zhong, Comment Injection Attack by Weilin Zhong, Content Spoofing by Andrew Smith, Credential stuffing by Neal Mueller, Cross-User Defacement, Cross Frame Scripting by Rezos
+- · https://en.wikipedia.org/wiki/Category:Web_security_exploits: head 19/46, bank 18/86, 49 list items. Wikipedia category of named web security exploits and attack classes (about 43 pages plus subcategories)
+- · https://en.wikipedia.org/wiki/Category:Injection_exploits: head 9/46, bank 9/86, 24 list items. Wikipedia subcategory listing injection attack classes (SQL, LDAP, XPath, code and header injection, and others)
+- · https://capec.mitre.org/data/definitions/333.html: head 0/46, bank 0/86, 0 list items. CAPEC view mapping the WASC Threat Classification 2.0 web attack classes to CAPEC attack patterns
+- · https://capec.mitre.org/data/definitions/659.html: head 0/46, bank 0/86, 0 list items. CAPEC view of attack patterns mapped to OWASP attacks, mostly web application attack techniques
+- · https://cwe.mitre.org/documents/sources/WASCThreatClassificationTaxonomyGraphic.pdf: head 0/46, bank 0/86, 0 list items. WASC Threat Classification taxonomy listing the named web attacks (for example HTTP request smuggling, session fixation, XML external entities)

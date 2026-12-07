@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Parsing_algorithms",
+   "why": "Wikipedia category for parsing algorithms (about 26 articles), e.g. Earley, CYK, LL, LR, LALR, SLR, GLR, packrat, recursive descent, precedence parsers. Not fetched: a mirror showed the count and the URL follows Wikipedia's pattern."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Template:Parsers",
+   "why": "Wikipedia navigation box of parsing algorithms, grouped into top-down (Earley, LL, recursive descent, etc.), bottom-up (precedence, LR, CYK, etc.) and mixed or other, plus related topics like PEG and LALR. Not fetched: seen on a mirror, URL follows Wikipedia's pattern."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Bottom-up_parsing",
+   "why": "Lists bottom-up parser types: shift-reduce, the LR family (LR, LALR, SLR, canonical LR), precedence parsers (operator, simple) and CYK"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Top-down_parsing",
+   "why": "Lists top-down parser types: recursive descent, LL, Earley, packrat and other examples"
+  },
+  {
+   "url": "https://dev.to/stereobooster/an-overview-of-parsing-algorithms-3lo2",
+   "why": "Overview article that sorts many named parsing algorithms by the Chomsky hierarchy (CYK, Earley, GLR, GLL, LL, LR, PEG/packrat and more)"
+  },
+  {
+   "url": "https://www.wikipedia.org/wiki/List_of_parser_generators",
+   "why": "Comparison of parser generators with a parsing-algorithm column (LALR, LL(*), GLR, PEG, Earley, etc.), useful for extra algorithm names"
+  }
+ ]
+}

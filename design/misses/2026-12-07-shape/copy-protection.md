@@ -1,0 +1,152 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## copy-protection · Name a DRM or copy-protection scheme
+- 3× DVD · ×1
+- ATRAC CD · ×1
+- Against DRM license · ×1
+- AudioLock · ×1
+- Broadcast encryption · ×1
+- Bus encryption · ×1
+- CD Case · ×1
+- CD rot · ×1
+- CEG TEK International · ×1
+- Code Morphing · ×1
+- Conditional access · ×1
+- DEF CON · ×1
+- DIVX · ×1
+- DIY Kindle Scanner · ×1
+- DVD rot · ×1
+- DVD+R DL · ×1
+- DVD+R DS · ×1
+- DVD-R DL · ×1
+- DVD-R DS · ×1
+- Defective by Design · ×1
+- Digital distribution · ×1
+- Digital watermarking · ×1
+- EA App · ×1
+- Floppy Disk · ×1
+- GNU AGPL · ×1
+- GNU GPL · ×1
+- GNU LGPL · ×1
+- Gold CD · ×1
+- HD DVD · ×1
+- Hardware restrictions · ×1
+- Hardware/software/content · ×1
+- ISO 13490 · ×1
+- ISO 9660 · ×1
+- ML DVD · ×1
+- MP3 CD · ×1
+- Mac OS · ×1
+- Media Key Block · ×1
+- Mini CD · ×1
+- NTSC-C · ×1
+- Open Music Initiative · ×1
+- Open Rights Group · ×1
+- Orange-Book-Standard · ×1
+- Perpetual access · ×1
+- Product Activation · ×1
+- Product key · ×1
+- Rightscorp · ×1
+- S-63 · ×1
+- Secure cryptoprocessor · ×1
+- Smart cow problem · ×1
+- TPB AFK · ×1
+- Television encryption · ×1
+- The Right to Read · ×1
+- Trace vector decoder · ×1
+- Traitor Tracing · ×1
+- Trusted computing · ×1
+- Trymedia · ×1
+- WIPO Copyright Treaty · ×1
+- a security vulnerability · ×1
+- acts prescribed by regulation · ×1
+- adding citations to reliable sources · ×1
+- analog · ×1
+- art · ×1
+- artistic controls · ×1
+- assistive technologies · ×1
+- attaches itself to the files served · ×1
+- biological · ×1
+- books · ×1
+- category · ×1
+- checksum · ×1
+- chromatography · ×1
+- code obfuscation · ×1
+- coffeemakers · ×1
+- content management · ×1
+- contests · ×1
+- copy protection · ×1
+- copyright infringement · ×1
+- copyrighted · ×1
+- cosplay · ×1
+- cracking · ×1
+- crowdfunding · ×1
+- digital · ×1
+- digital audio player · ×1
+- digital rights management · ×1
+- disabling access to private information · ×1
+- e-books · ×1
+- e-publishers · ×1
+- electronic books · ×1
+- enabling interoperability with copyrighted software · ×1
+- encryption · ×1
+- encryption algorithm · ×1
+- encryption research · ×1
+- entertainment industry · ×1
+- fiction · ×1
+- file-sharing · ×1
+- films · ×1
+- free-to-view · ×1
+- games · ×1
+- hardware · ×1
+- improve this article · ×1
+- improve this section · ×1
+- injunction · ×1
+- intellectual property · ×1
+- keygen · ×1
+- lead-out · ×1
+- library acquisition decisions · ×1
+- library.nu · ×1
+- licensing agreements · ×1
+- list · ×1
+- malware · ×1
+- metadata · ×1
+- monitor · ×1
+- music · ×1
+- national security or law enforcement · ×1
+- news · ×1
+- newspapers · ×1
+- novel · ×1
+- ombudsmen · ×1
+- online · ×1
+- personal property · ×1
+- pre-order · ×1
+- private property · ×1
+- proprietary hardware · ×1
+- public relations disaster · ×1
+- removed · ×1
+- repairs · ×1
+- rip · ×1
+- rootkit · ×1
+- scholar · ×1
+- secure electronic delivery service · ×1
+- security testing · ×1
+- self-protecting digital content · ×1
+- social networking service · ×1
+- software · ×1
+- software patent debate · ×1
+- steganographically · ×1
+- stifling innovation and competition · ×1
+- streaming services · ×1
+- subscription · ×1
+- superdistribution · ×1
+- table of contents · ×1
+- time-shifting · ×1
+- torrents · ×1
+- tractors · ×1
+- trolling · ×1
+- vidding · ×1
+- videos · ×1
+- webcomic · ×1
+- zlib · ×1
+

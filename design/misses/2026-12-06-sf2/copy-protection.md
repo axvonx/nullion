@@ -1,0 +1,874 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## copy-protection · Name a DRM or copy-protection scheme
+- 4ch CD-DA · ×1
+- A Semantic Web Approach to Digital Rights Management · ×1
+- ADEPT · ×1
+- AFL · ×1
+- AGC · ×1
+- APSL · ×1
+- ARIA Streaming Tracks Chart · ×1
+- Aaron Swartz · ×1
+- Abandonware · ×1
+- Access to Knowledge movement · ×1
+- Active Directory Rights Management Services · ×1
+- Adobe · ×1
+- Advanced Systems Format · ×1
+- Advanced persistent threat · ×1
+- Advocacy · ×1
+- Adware · ×1
+- Aladdin Knowledge Systems · ×1
+- Alexandra Elbakyan · ×1
+- All rights reversed · ×1
+- AllVid · ×1
+- Alternative compensation system · ×1
+- Alternative terms for free software · ×1
+- Always-on DRM · ×1
+- Amazon · ×1
+- Amazon Kindles · ×1
+- Analog hole · ×1
+- Analogue broadcast · ×1
+- Analogue broadcast encoding · ×1
+- Anamorphic DVD · ×1
+- Andrew Gowers · ×1
+- Android · ×1
+- Android apps · ×1
+- Animal Farm · ×1
+- Anna's Archive · ×1
+- Anomaly detection · ×1
+- Anti-copyright · ×1
+- Anti-copyright notice · ×1
+- Anti-tamper software · ×1
+- Antivirus software · ×1
+- Apache · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Application security · ×1
+- Application security Secure coding · ×1
+- Arbitrary code execution · ×1
+- Archived · ×1
+- Artificial scarcity · ×1
+- Artistic · ×1
+- Arun Sundararajan · ×1
+- Assassin's Creed · ×1
+- Assassin's Creed II · ×1
+- Association for Computing Machinery · ×1
+- Asus · ×1
+- Atari · ×1
+- Audible Magic · ×1
+- Audio · ×1
+- Audio Home Recording Act · ×1
+- Australian Screen Association · ×1
+- Authentication · ×1
+- Authorization · ×1
+- Authorized domain · ×1
+- Automotive security · ×1
+- Axmedis · ×1
+- B-CAS · ×1
+- B-MAC · ×1
+- BBC News Technology · ×1
+- BD5 · ×1
+- BD9 · ×1
+- BSD · ×1
+- Backdoors · ×1
+- Baen Books · ×1
+- Barnes & Noble · ×1
+- Basic Books · ×1
+- Beerware · ×1
+- Big Brother · ×1
+- Bill Gates · ×1
+- BioShock · ×1
+- Bioinformatics · ×1
+- Biopiracy · ×1
+- Biopiracy Bioprospecting · ×1
+- Bioprospecting · ×1
+- Blizzard Entertainment · ×1
+- Blu-ray · ×1
+- Blu-ray Discs · ×1
+- Bohemia Interactive · ×1
+- Bombs Fork · ×1
+- BookFinder · ×1
+- Books · ×1
+- Botnets · ×1
+- British Library · ×1
+- Broadcast encryption · ×1
+- Browser Helper Objects · ×1
+- Bruce Schneier · ×1
+- Buch- und online Publikationen · ×1
+- Burst Cutting Area · ×1
+- Business models for open-source software · ×1
+- C2 error · ×1
+- CD · ×1
+- CD Projekt Red · ×1
+- CD Video · ×1
+- CD Video Video Single Disc · ×1
+- CD and DVD copy protection · ×1
+- CD authoring · ×1
+- CD bronzing · ×1
+- CD burning · ×1
+- CD copy protection · ×1
+- CD copy protection schemes · ×1
+- CD drive · ×1
+- CD emulation · ×1
+- CD manufacturing · ×1
+- CD player · ×1
+- CD player Portable CD player · ×1
+- CD player manufacturers · ×1
+- CD players · ×1
+- CD recorder · ×1
+- CD ripper · ×1
+- CD ripping · ×1
+- CD rot CD bronzing · ×1
+- CD single · ×1
+- CD single Mini CD single · ×1
+- CD subcode · ×1
+- CD+ · ×1
+- CD+ Blue Book · ×1
+- CD+EG · ×1
+- CD+G · ×1
+- CD-DA · ×1
+- CD-DA Red Book · ×1
+- CD-MO · ×1
+- CD-MRW · ×1
+- CD-R · ×1
+- CD-R Orange Book · ×1
+- CD-ROM · ×1
+- CD-ROM Yellow Book · ×1
+- CD-ROMs · ×1
+- CD-RW · ×1
+- CD-Text · ×1
+- CD-i · ×1
+- CD-i Green Book · ×1
+- CD-i Ready · ×1
+- CDDL · ×1
+- CES · ×1
+- CLEFIA · ×1
+- CSA · ×1
+- Cable television · ×1
+- Call of Duty 4 · ×1
+- Card sharing · ×1
+- Careware · ×1
+- Category · ×1
+- Category Commons Wiktionary · ×1
+- Censorship by copyright · ×1
+- Certificate-based encryption · ×1
+- Challenges · ×1
+- Chaos Computer Club · ×1
+- China's copyright law was revised in 2001 · ×1
+- Chokepoint Capitalism · ×1
+- Cisco Videoscape · ×1
+- Cisco Videoscape VideoGuard · ×1
+- Class action lawsuits · ×1
+- Closed platform · ×1
+- Cloud computing security · ×1
+- Code and Other Laws of Cyberspace · ×1
+- Code injection · ×1
+- Codecs · ×1
+- Comixology · ×1
+- Commercial · ×1
+- Commercial software · ×1
+- Commercial software Retail software · ×1
+- Commercial use of copyleft works · ×1
+- Common Interface · ×1
+- Commons · ×1
+- Commons-based peer production · ×1
+- Community · ×1
+- Compact disc · ×1
+- Compact disc VCD · ×1
+- Compact discs · ×1
+- Comparison of licenses · ×1
+- Comparison of open-source and closed-source software · ×1
+- Comparison of source-code-hosting facilities · ×1
+- Compensation models · ×1
+- Compliance and Robustness · ×1
+- Computer access control · ×1
+- Computer fraud · ×1
+- Computer security · ×1
+- Computer security software · ×1
+- Computer security software Antivirus software · ×1
+- Concepts · ×1
+- Conditional access · ×1
+- Conditional access system · ×1
+- Conditional-access module · ×1
+- Conditional-access television broadcasting · ×1
+- Configuration management · ×1
+- Consumer Broadband and Digital Television Promotion Act · ×1
+- Consumer's Guide to DRM · ×1
+- Content ID · ×1
+- Contributor License Agreement · ×1
+- Controlled digital lending · ×1
+- Copy Control Information · ×1
+- Copy protection · ×1
+- Copyleft · ×1
+- Copyright Act · ×1
+- Copyright Alliance · ×1
+- Copyright infringement · ×1
+- Copyright law of the European Union · ×1
+- Copyright troll · ×1
+- Copyright vs Community in the Age of Computer Networks · ×1
+- Cory Doctorow · ×1
+- Court cases · ×1
+- Creative Commons · ×1
+- Crimeware · ×1
+- Crippleware · ×1
+- Cross-site leaks · ×1
+- Cross-site scripting · ×1
+- Croteam · ×1
+- Crowdfunding · ×1
+- Cryptography · ×1
+- Cryptojacking · ×1
+- Crysis Warhead · ×1
+- Cultural environmentalism · ×1
+- Cybercrime · ×1
+- Cybercrime Cybersex trafficking · ×1
+- Cybergeddon · ×1
+- Cybersecurity · ×1
+- Cybersecurity domains · ×1
+- Cybersex trafficking · ×1
+- Cyberterrorism · ×1
+- Cyberwarfare · ×1
+- DADVSI · ×1
+- DCS Copy Protection · ×1
+- DD-CD · ×1
+- DD-CD Purple Book · ×1
+- DDoS attack · ×1
+- DMCA · ×1
+- DOM clobbering · ×1
+- DRM · ×1
+- DRM is Like Paying for Ice · ×1
+- DRM.info · ×1
+- DVB · ×1
+- DVD · ×1
+- DVD CCA v Bunner · ×1
+- DVD CCA v Kaleidescape · ×1
+- DVD Copy Control Association · ×1
+- DVD Forum · ×1
+- DVD Multi · ×1
+- DVD Video OBject · ×1
+- DVD authoring · ×1
+- DVD authoring software · ×1
+- DVD burning · ×1
+- DVD card · ×1
+- DVD case · ×1
+- DVD copy protection · ×1
+- DVD copy protection schemes · ×1
+- DVD documentary · ×1
+- DVD drive · ×1
+- DVD emulation · ×1
+- DVD game · ×1
+- DVD magazine · ×1
+- DVD manufacturers · ×1
+- DVD player · ×1
+- DVD player Portable DVD player · ×1
+- DVD recordable · ×1
+- DVD recordable manufacturers · ×1
+- DVD recorder · ×1
+- DVD region code · ×1
+- DVD remote · ×1
+- DVD ripper · ×1
+- DVD ripping · ×1
+- DVD screensaver · ×1
+- DVD single · ×1
+- DVD writing speed · ×1
+- DVD+R · ×1
+- DVD+RW · ×1
+- DVD+RW Alliance · ×1
+- DVD+VR · ×1
+- DVD-Audio · ×1
+- DVD-Cops · ×1
+- DVD-D · ×1
+- DVD-R · ×1
+- DVD-RAM · ×1
+- DVD-ROM · ×1
+- DVD-RW · ×1
+- DVD-VR · ×1
+- DVD-Video · ×1
+- DVD±R · ×1
+- Data breach · ×1
+- Data masking · ×1
+- Data scraping · ×1
+- Data security · ×1
+- Data-centric security · ×1
+- DeCSS · ×1
+- Dean Baker · ×1
+- Debian Free Software Guidelines · ×1
+- Deceptive and/or illicit · ×1
+- Defective by Design · ×1
+- Defective by design · ×1
+- Defenses · ×1
+- Definition of Free Cultural Works · ×1
+- Delivery methods · ×1
+- Denial-of-service attack · ×1
+- Denuvo DRM · ×1
+- Diablo III · ×1
+- Diesel Sweeties · ×1
+- Digicipher · ×1
+- Digital Entertainment Content Ecosystem · ×1
+- Digital Millennium Copyright Act · ×1
+- Digital Rights Management · ×1
+- Digital Video Broadcasting Project · ×1
+- Digital Video Express · ×1
+- Digital asset management · ×1
+- Digital copy · ×1
+- Digital distribution · ×1
+- Digital distributor · ×1
+- Digital forensics · ×1
+- Digital locker · ×1
+- Digital rights management · ×1
+- Digital rights management circumvention software · ×1
+- Digital rights management for Windows · ×1
+- Digital rights management for macOS · ×1
+- Digital rights management standards · ×1
+- Digital rights management systems · ×1
+- Digital rights management</span>"}]]}'> United States · ×1
+- Digital video disc · ×1
+- Digital video fingerprinting · ×1
+- Digital watermarks · ×1
+- Discs · ×1
+- Dmitry Sklyarov · ×1
+- Documentaries · ×1
+- Donationware · ×1
+- Double Fine · ×1
+- Double Fine Adventure · ×1
+- Dreamcast · ×1
+- Drive-by download · ×1
+- Drivers Graphics · ×1
+- DualDisc · ×1
+- Dynamite Entertainment · ×1
+- E-commerce · ×1
+- EFF · ×1
+- EMI · ×1
+- EPL · ×1
+- ETSI · ×1
+- EU Court of Justice · ×1
+- EULA · ×1
+- EULAs · ×1
+- EVD · ×1
+- Eavesdropping · ×1
+- El Torito · ×1
+- Electronic Arts · ×1
+- Electronic Frontier Foundation · ×1
+- Electronic sell-through · ×1
+- Electronic warfare · ×1
+- Email fraud · ×1
+- Email spoofing · ×1
+- Empress · ×1
+- EncryptEase · ×1
+- Encryption · ×1
+- European Committee for Standardization · ×1
+- European Union · ×1
+- Events · ×1
+- Exploits · ×1
+- External DVD · ×1
+- FTA · ×1
+- FTV · ×1
+- FVD · ×1
+- Fair use · ×1
+- FairUse4WM · ×1
+- Fan labor · ×1
+- Fan labor art · ×1
+- Federal Communications Commission · ×1
+- Federal Trade Commission · ×1
+- Federation Against Copyright Theft · ×1
+- File sharing · ×1
+- Final Fantasy XV · ×1
+- Firewall · ×1
+- FlashCP · ×1
+- Floating licensing · ×1
+- Forbrukerrådet · ×1
+- Fork · ×1
+- Forking · ×1
+- Formerly open-source · ×1
+- Formerly proprietary · ×1
+- Foundation for a Free Information Infrastructure · ×1
+- Francis Muguet · ×1
+- Fraudulent dialers · ×1
+- Free Culture · ×1
+- Free Software Foundation · ×1
+- Free Software Foundation Europe · ×1
+- Free Software Foundation GNU GPL · ×1
+- Free Software Movement of India · ×1
+- Free and open-source software · ×1
+- Free content · ×1
+- Free license · ×1
+- Free software · ×1
+- Free software movement · ×1
+- Free software project directories · ×1
+- Free-culture movement · ×1
+- Free-software license · ×1
+- FreeCulture.org · ×1
+- Freely redistributable software · ×1
+- Freemium · ×1
+- Freeware · ×1
+- Future of Music Coalition · ×1
+- GD-ROM · ×1
+- GND · ×1
+- GNU General Public License · ×1
+- GNU Manifesto · ×1
+- GOG.com · ×1
+- Gabe Newell · ×1
+- Game Developers Conference · ×1
+- Games for Windows · ×1
+- General · ×1
+- George Orwell · ×1
+- GoDigital Media Group · ×1
+- Good Copy Bad Copy · ×1
+- Google Play Integrity · ×1
+- Governance · ×1
+- Graphics · ×1
+- Green Book · ×1
+- Greenware · ×1
+- Gripe site · ×1
+- Groups · ×1
+- HD/DVD · ×1
+- HDCD · ×1
+- HTML video · ×1
+- HVD · ×1
+- Hachette v. Internet Archive · ×1
+- Hacktivism · ×1
+- Hardware Trojans · ×1
+- Hardware backdoors · ×1
+- Hardware functionality scan · ×1
+- Hardware/ Software/ Content · ×1
+- Health · ×1
+- History sniffing · ×1
+- Host-based intrusion detection system · ×1
+- Hybrid DVD-Audio · ×1
+- Hybrid SACD · ×1
+- Hybrid SACD Scarlet Book · ×1
+- IEEE Spectrum · ×1
+- IP address · ×1
+- ISC · ×1
+- ISDB#Copy-protection technology · ×1
+- ISO 9660 Joliet · ×1
+- ISO image · ×1
+- Identity and access management · ×1
+- Image Comics · ×1
+- Information Rights Management · ×1
+- Information Society Directive · ×1
+- Information rights management · ×1
+- Information risk management · ×1
+- Information security · ×1
+- Information security management · ×1
+- Information security management Information risk management · ×1
+- Information warfare · ×1
+- Infostealer · ×1
+- Inkjet printable DVD · ×1
+- Insecure direct object reference · ×1
+- Institute of Electrical and Electronics Engineers · ×1
+- Intel · ×1
+- Intel Management Engine#Design · ×1
+- Intellectual property · ×1
+- International · ×1
+- Internet · ×1
+- Internet filter · ×1
+- Internet security · ×1
+- Intertrust · ×1
+- Intertrust Technologies Corporation · ×1
+- Intrusion detection system · ×1
+- Irdeto Cryptoworks · ×1
+- Israel · ×1
+- Issues · ×1
+- JSTOR · ×1
+- Jack Valenti · ×1
+- Jeff Bezos · ×1
+- Jeff Raikes · ×1
+- John Deere · ×1
+- John Walker · ×1
+- John Wiley & Sons · ×1
+- Joliet · ×1
+- Jon Lech Johansen · ×1
+- Kaleidescape · ×1
+- Keurig · ×1
+- Key selection vector · ×1
+- KeyFly · ×1
+- Keyfile · ×1
+- Keystroke loggers · ×1
+- Kickstarter · ×1
+- Kno · ×1
+- LaserDisc · ×1
+- Latvia · ×1
+- Lawrence Lessig · ×1
+- Learn how and when to remove this message · ×1
+- Legal aspects of file sharing · ×1
+- Leitch · ×1
+- Lektz · ×1
+- Libertarian positions · ×1
+- Library Genesis · ×1
+- License manager · ×1
+- License proliferation · ×1
+- License-free software · ×1
+- Licenses · ×1
+- Linux · ×1
+- List of CD and DVD copy protection schemes · ×1
+- List of Compact Disc and DVD copy protection schemes · ×1
+- List of Copy Protection Schemes · ×1
+- List of copy protection schemes · ×1
+- Lists · ×1
+- Live at the Beacon Theater · ×1
+- Logic · ×1
+- Long-term support · ×1
+- Louis C.K · ×1
+- MIT · ×1
+- MP3 Newswire · ×1
+- MPAA · ×1
+- MPEG · ×1
+- MPEG-21 · ×1
+- MPL · ×1
+- Major League Baseball · ×1
+- Malware · ×1
+- Malware Infostealer · ×1
+- Malware analysis and reverse engineering · ×1
+- Mashup · ×1
+- Mashup digital · ×1
+- Mass Effect · ×1
+- Mathematics · ×1
+- Microsoft Open Specification Promise · ×1
+- Microsoft Research DRM talk · ×1
+- Microsoft Windows · ×1
+- Mini CD single · ×1
+- MiniDVD · ×1
+- MiniDisc · ×1
+- Mininova · ×1
+- Misuse case · ×1
+- Mixed Mode CD · ×1
+- Mobile security · ×1
+- Mobipocket · ×1
+- Monopolies of knowledge · ×1
+- Morgan Stanley · ×1
+- Motion Picture Association · ×1
+- Movements · ×1
+- MovieCD · ×1
+- Movies Anywhere · ×1
+- Mozilla software rebranding · ×1
+- Multi-factor authentication · ×1
+- Music piracy · ×1
+- NTSC · ×1
+- National · ×1
+- Network security · ×1
+- Niels Ferguson · ×1
+- Nineteen Eighty-Four · ×1
+- Nintendo · ×1
+- Nintendo Entertainment System · ×1
+- Nintendo discs · ×1
+- Nokia 6810 · ×1
+- O'Reilly Media · ×1
+- ODRL · ×1
+- OT/ICS security · ×1
+- Oak Orion · ×1
+- Office suites · ×1
+- On-premises · ×1
+- Online pass · ×1
+- Open Library · ×1
+- Open Media Commons · ×1
+- Open Rights Group · ×1
+- Open content · ×1
+- Open music model · ×1
+- Open patent · ×1
+- Open source · ×1
+- Open source hardware · ×1
+- Open-core model · ×1
+- Open-design movement · ×1
+- Open-source hardware · ×1
+- Open-source license · ×1
+- Open-source software · ×1
+- Open-source software development · ×1
+- Open-source-software movement · ×1
+- Operating systems · ×1
+- Operation Flashpoint · ×1
+- Optical disc authoring software · ×1
+- Organisations · ×1
+- Organization for Transformative Works · ×1
+- Organizations · ×1
+- Orphan works · ×1
+- Orwellian · ×1
+- Other · ×1
+- Outline · ×1
+- PAL · ×1
+- PC · ×1
+- PC Game Piracy Examined · ×1
+- PC Gamer · ×1
+- PC games · ×1
+- PC1 cipher · ×1
+- PDB · ×1
+- PMCD · ×1
+- PSP · ×1
+- Pamela Samuelson · ×1
+- Patents · ×1
+- Patents biological · ×1
+- Pay what you want · ×1
+- Pay what you want Careware · ×1
+- Payload · ×1
+- Penetration testing · ×1
+- People · ×1
+- Permissive software license · ×1
+- Peter Suber · ×1
+- Peter Sunde · ×1
+- Philips · ×1
+- Phishing · ×1
+- Phishing Voice · ×1
+- Photo CD · ×1
+- Photo CD Beige Book · ×1
+- Picture CD · ×1
+- Piratbyrån · ×1
+- Pirate Party · ×1
+- Pirate decryption · ×1
+- Play Integrity API · ×1
+- PlayStation · ×1
+- PlayStation 2 · ×1
+- Polymorphic engine · ×1
+- Portable CD player · ×1
+- Portable DVD player · ×1
+- Portal · ×1
+- Portal Category · ×1
+- Potentially unwanted program · ×1
+- Pre-installed · ×1
+- President · ×1
+- Privilege escalation · ×1
+- Prizes instead of patents · ×1
+- Prizes instead of patents contests · ×1
+- Pro-copyleft · ×1
+- Pro-copyright · ×1
+- Product activation · ×1
+- Product bundling · ×1
+- Product key · ×1
+- Proprietary device drivers · ×1
+- Proprietary firmware · ×1
+- Proprietary software · ×1
+- Public Knowledge · ×1
+- Public domain · ×1
+- Public-domain software · ×1
+- Python · ×1
+- Python Software Foundation License · ×1
+- RAS · ×1
+- Rainbow Books · ×1
+- Ransomware · ×1
+- Real vs DVD CCA · ×1
+- RealNetworks · ×1
+- Recording Industry Association of America · ×1
+- Red Book · ×1
+- Regional Playback Control · ×1
+- Related security topics · ×1
+- Related topics · ×1
+- Remote access trojans · ×1
+- Renewable security · ×1
+- Retail software · ×1
+- Revolution OS · ×1
+- RiP! · ×1
+- Richard Stallman · ×1
+- Rick Falkvinge · ×1
+- Right to repair · ×1
+- Rights Expression Language · ×1
+- Rock Ridge · ×1
+- Rogue security software · ×1
+- Romeo · ×1
+- Rootkits · ×1
+- Ross Anderson · ×1
+- Routing · ×1
+- Rpmsg · ×1
+- Runtime application self-protection · ×1
+- SACD · ×1
+- SCO/Linux controversies · ×1
+- SECA Mediaguard · ×1
+- SQL injection · ×1
+- SVCD · ×1
+- SafetyNet · ×1
+- Scareware · ×1
+- Sci-Hub · ×1
+- Scrubber Center · ×1
+- Secure Digital Container · ×1
+- Secure Digital Music Initiative · ×1
+- Secure by default · ×1
+- Secure by design · ×1
+- Secure by design Misuse case · ×1
+- Secure coding · ×1
+- Security architecture and engineering · ×1
+- Security information and event management · ×1
+- Security operations · ×1
+- Security-focused operating system · ×1
+- See also free-to-view and pay television · ×1
+- Selectable Output Control · ×1
+- Self-Protecting Digital Content · ×1
+- Serious Sam 3 · ×1
+- Shadow library · ×1
+- Share-alike · ×1
+- Shared Source Initiative · ×1
+- Shareware · ×1
+- Shellcode · ×1
+- Shovelware · ×1
+- Silent Hunter 5 · ×1
+- SimCity · ×1
+- Site isolation · ×1
+- Sleepycat · ×1
+- Smart cards · ×1
+- Smart cards and encryption · ×1
+- Sneakernet · ×1
+- Social engineering · ×1
+- Software as a service · ×1
+- Software based on their license · ×1
+- Software bugs · ×1
+- Software copyright · ×1
+- Software distribution · ×1
+- Software license manager · ×1
+- Software license server · ×1
+- Software maintainer · ×1
+- Software maintenance · ×1
+- Software metering · ×1
+- Software obfuscation · ×1
+- Software packages · ×1
+- Software patent · ×1
+- Software patents · ×1
+- Software publisher · ×1
+- Software release life cycle · ×1
+- Software security · ×1
+- Sony ARccOS Protection · ×1
+- Sony BMG · ×1
+- Sony BMG copy protection rootkit scandal · ×1
+- Sound recording copyright · ×1
+- Source-available software · ×1
+- Spamming · ×1
+- Spore · ×1
+- Spyware · ×1
+- Stanford University · ×1
+- Stardock Central · ×1
+- Steal This Film · ×1
+- Steam · ×1
+- Stop Killing Games · ×1
+- Straight to DVD · ×1
+- Students for Free Culture · ×1
+- Syndication · ×1
+- Technology · ×1
+- Television · ×1
+- Television encryption · ×1
+- The Anarchist Library · ×1
+- The Cathedral and the Bazaar · ×1
+- The Crew · ×1
+- The Free Software Definition · ×1
+- The Internet's Own Boy · ×1
+- The Open Source Definition · ×1
+- The Pig and the Box · ×1
+- The Pirate Bay · ×1
+- The Settlers 7 · ×1
+- The Sims 3 · ×1
+- This list may not reflect recent changes · ×1
+- Threat intelligence · ×1
+- Threats · ×1
+- Thrillbent · ×1
+- Time · ×1
+- Timeline · ×1
+- Tivoization · ×1
+- Top Shelf Productions · ×1
+- Tor Books · ×1
+- Torrent poisoning · ×1
+- TorrentFreak · ×1
+- Tribunal de grande instance de Paris · ×1
+- Triton · ×1
+- Trojan horse · ×1
+- Trojan horses · ×1
+- Trusted Computing · ×1
+- Trusted Platform Module#Uses · ×1
+- Types and standards · ×1
+- UDF · ×1
+- UMD · ×1
+- USB-Cops · ×1
+- Ubisoft · ×1
+- Ubisoft Connect · ×1
+- United States · ×1
+- United States courts of appeals · ×1
+- Universal Media Disc · ×1
+- Universal v. Reimerdes · ×1
+- Unlicense · ×1
+- Uplay · ×1
+- User operation prohibition · ×1
+- VCD · ×1
+- VCD White Book · ×1
+- VCR/DVD combo · ×1
+- Valve · ×1
+- Vaporware · ×1
+- Vaporware list · ×1
+- Variants · ×1
+- Variants based on CD · ×1
+- Video Single Disc · ×1
+- Video games · ×1
+- Video on demand · ×1
+- VideoNow · ×1
+- Vimeo on Demand · ×1
+- VinylDisc · ×1
+- Viruses · ×1
+- Voice · ×1
+- Vulnerability · ×1
+- Vulnerability management · ×1
+- WIPO Copyright Treaty · ×1
+- WIPO Performances and Phonograms Treaty · ×1
+- WORM · ×1
+- WTFPL · ×1
+- Wayback Machine · ×1
+- Web Environment Integrity · ×1
+- Web applications · ×1
+- Web applications E-commerce · ×1
+- Web shells · ×1
+- White Book · ×1
+- Wiktionary · ×1
+- Windows · ×1
+- Windows Media DRM FAQ · ×1
+- Windows Media Video · ×1
+- Windows Vista · ×1
+- Wiper · ×1
+- Wireless · ×1
+- World Intellectual Property Organization · ×1
+- World Intellectual Property Organization Copyright Treaty · ×1
+- World Wide Web Consortium · ×1
+- Worm · ×1
+- Worms · ×1
+- XRCD · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- XrML · ×1
+- Yale LUX · ×1
+- Z-Library · ×1
+- Zenescope Entertainment · ×1
+- Zip · ×1
+- Zombie · ×1
+- Zune · ×1
+- access control · ×1
+- analog hole · ×1
+- burden of proof · ×1
+- business card CD · ×1
+- cDVD · ×1
+- citation needed · ×1
+- concert film · ×1
+- copy generation · ×1
+- copy protection · ×1
+- copyright law · ×1
+- digital content · ×1
+- digital media · ×1
+- digital piracy · ×1
+- fair use · ×1
+- free download in PDF format · ×1
+- free market · ×1
+- graphics card · ×1
+- iBooks · ×1
+- iOS · ×1
+- iOS apps · ×1
+- iPad · ×1
+- iTunes · ×1
+- illegal numbers · ×1
+- light bulbs · ×1
+- mobile device · ×1
+- more citations · ×1
+- pay television · ×1
+- power chargers · ×1
+- product key · ×1
+- public domain · ×1
+- safe harbor · ×1
+- screen readers · ×1
+- set-top boxes · ×1
+- shaped CD · ×1
+- shaped CD business card CD · ×1
+- social media · ×1
+- talk page · ×1
+- the original · ×1
+- trade barrier · ×1
+- video formats · ×1
+- video games · ×1
+- worldwide view · ×1

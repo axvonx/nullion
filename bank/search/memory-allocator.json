@@ -19,6 +19,8 @@
  "SLUB allocator": "SLUB Linux kernel slab allocator",
  "bitmap allocator": "bitmap memory allocator",
  "jemalloc": "jemalloc memory allocator",
+ "Buddy system": "buddy system memory allocator",
+ "Worst fit": "worst fit memory allocation algorithm",
  "talloc": "talloc Samba hierarchical memory allocator",
  "hardened_malloc": "hardened_malloc GrapheneOS memory allocator",
  "snmalloc": "snmalloc memory allocator",
@@ -52,5 +54,6 @@
  "pymalloc": "pymalloc Python memory allocator",
  "DieHarder": "DieHarder randomized memory allocator",
  "Scudo": "Scudo hardened memory allocator",
+ "Memory Pool System": "Memory Pool System Ravenbrook memory allocator",
  "Mesh": "Mesh memory allocator compaction"
 }

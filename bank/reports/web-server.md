@@ -234,3 +234,21 @@ Bit Flip:
 | links | done | 32 |
 | precision | done | 20 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (22): BusyBox httpd, Caudium, GlassFish, Granian, HFS, Helicon Ape, JEUS, JOnAS, Jexus, Navisoft, NetDynamics Application Server, Netscape Application Server, OpenBSD httpd, Orion Application Server, SAP NetWeaver Application Server, WebLogic Server, WebSphere Application Server, WildFly, Zope, Kore, Plexus, pshs.
+- Folded into an existing answer as an alias (2): IIS Express -> IIS, Tengine -> nginx.
+- Rejected to design/inbox-rejected/web-server.md: 5.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): IBM WebSphere Application Server, IBM WebSphere Application Server Community Edition, Oracle WebLogic Server, HTTP for VM, phttpd, Purveyor, WN, Windows httpd, Twisted Web.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/web-server.md: 5.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).

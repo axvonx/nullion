@@ -1,0 +1,120 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## cad-software · Name a CAD program
+- 123D Circuits by Autodesk · ×1
+- 3D BIM · ×1
+- 3D PDF · ×1
+- 4D BIM · ×1
+- 4M S.A · ×1
+- 5D BIM · ×1
+- 6D BIM · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- A Short History of Electronic Data Formats · ×1
+- Advanced Design System by Keysight EEsof EDA · ×1
+- Application and developer · ×1
+- Asia and South Pacific Design Automation Conference · ×1
+- Astree/Foucault2 · ×1
+- ChromeOS as a Web application · ×1
+- CircuitLogix by Logic Design · ×1
+- Comparison of EDA software · ×1
+- Comparison of instruction set architectures · ×1
+- Computer-aided engineering · ×1
+- Design Automation Conference · ×1
+- Design Automation and Test in Europe · ×1
+- DesignSpark PCB by RS Components · ×1
+- EAGLE by Autodesk / CadSoft Computer · ×1
+- Electrical Transient Analyzer Program · ×1
+- Electromagnetic simulation software · ×1
+- Electronic design automation · ×1
+- Electronic system-level design and verification · ×1
+- Free and Open Source Silicon Foundation · ×1
+- Free and open-source software · ×1
+- Free electronics circuit simulators · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- HPGL/PLT · ×1
+- Hardware description language · ×1
+- IBM AIX · ×1
+- IFC/IFCXML · ×1
+- IGS/IGES · ×1
+- Inkscape#Ink/Stitch · ×1
+- Integrated circuit layout · ×1
+- International Conference on Computer-Aided Design · ×1
+- LGPL-2.0-or-later · ×1
+- LGPL-2.1-or-later · ×1
+- LTspice by Analog Devices · ×1
+- Learn how and when to remove this message · ×1
+- List of computer-aided engineering software · ×1
+- List of electrical engineering software [ 8 ] [ 9 ] · ×1
+- List of finite element software packages · ×1
+- List of free and open-source EDA software · ×1
+- List of free electronics circuit simulators · ×1
+- List of numerical analysis software · ×1
+- List of semiconductor occupations · ×1
+- List of software engineering topics · ×1
+- Lists of engineering software · ×1
+- NI Ultiboard and Multisim by National Instruments · ×1
+- National Instruments Electronics Workbench Group · ×1
+- Open-source EDA software · ×1
+- PCB Design Industry Timeline · ×1
+- Pentium FDIV floating-point unit bug · ×1
+- Power engineering software · ×1
+- Power system simulator for engineering · ×1
+- Projects and communities · ×1
+- Proteus by Labcenter Electronics Ltd · ×1
+- Quite Universal Circuit Simulator · ×1
+- SDLPTR/SDLASM · ×1
+- SLDPTR/SLDASM · ×1
+- STEP 3D · ×1
+- STP/STEP · ×1
+- TIF/TIFF · ×1
+- VDA 6.1 · ×1
+- VRML/VRL · ×1
+- Verilog-to-Routing · ×1
+- analog circuit · ×1
+- building information modelling · ×1
+- catproduct · ×1
+- citation needed · ×1
+- computer-aided design · ×1
+- constructive solid geometry · ×1
+- documentation · ×1
+- electronic design automation · ×1
+- field-programmable gate arrays · ×1
+- floor plans · ×1
+- full-wave electromagnetic simulation · ×1
+- hardware description · ×1
+- hyper-threaded · ×1
+- improve it · ×1
+- inline citations · ×1
+- integrated circuit · ×1
+- integrated circuit layout · ×1
+- integrated circuits · ×1
+- mask set · ×1
+- non disclosure agreements · ×1
+- open-source · ×1
+- original research · ×1
+- physical design · ×1
+- polygonal · ×1
+- prerequisite · ×1
+- printed circuit board · ×1
+- printed circuit boards · ×1
+- process design kit · ×1
+- simulation · ×1
+- simulator · ×1
+- software · ×1
+- solid modeling · ×1
+- steel detailing · ×1
+- synthesis · ×1
+- talk page · ×1
+- technology nodes · ×1
+- timing violation · ×1
+- transcluded · ×1
+- transistors · ×1
+- trial and error · ×1
+- tscircuit · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- very-large-scale integration · ×1
+- x b · ×1
+- x t · ×1
+

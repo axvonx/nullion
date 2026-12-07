@@ -16,6 +16,7 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Azure Repos (auto)
 - Forgejo (auto)
 - Codeberg (auto)
+- Azure DevOps (auto)
 
 ## Memory leak
 - AWS CodeCommit | CodeCommit (auto)
@@ -39,17 +40,38 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - SCM-Manager (auto)
 - Gitorious (auto)
 - SourceHut | sr.ht (auto)
+- Stash (auto)
+- Fedora Hosted (auto)
+- Perforce TeamHub (auto)
+- Freedesktop.org (auto)
+- kernel.org (auto)
+- Perforce Helix (auto)
+- git.kernel.org (auto)
+- Visual Studio Team Services (auto)
+- java.net (auto)
+- Salsa | salsa.debian.org (auto)
 
 ## Race condition
 - Kallithea (auto)
 - GitBucket (auto)
 - ProjectLocker (auto)
-- Savannah | savannah.gnu.org (auto)
+- Savannah | savannah.gnu.org | GNU Savannah | git.savannah.gnu.org | git.sv.gnu.org (auto)
 - Soft Serve (auto)
 - Gitee | gitee.com (auto)
 - OneDev (auto)
 - Phorge (auto)
 - repo.or.cz (auto)
+- CloudForge (auto)
+- NotABug (auto)
+- RocketGit (auto)
+- SourceForge.JP (auto)
+- GitGud (auto)
+- CollabNet (auto)
+- GerritForge (auto)
+- git.debian.org (auto)
+- OSDN (auto)
+- git.postgresql.org | http://git.postgresql.org/ (auto)
+- repositoryhosting.com (auto)
 
 ## Heisenbug
 - Apache Allura | Allura (auto)
@@ -68,11 +90,18 @@ id: git-hosting-service · domain: languages-tools · status: approved
 - Alioth | alioth.debian.org (auto)
 - Coding.net (auto)
 - Codebase | Codebase HQ (auto)
+- Codesion (auto)
+- OW2 (auto)
 
 ## Bit Flip
 - GForge
 
 ## Inbox
 - Upsource (suggested: heisenbug)
-- GitGud (suggested: race)
-- Stash (suggested: leak)
+- Codehaus (suggested: leak)
+- Mozdev.org (suggested: heisenbug)
+- I-MATH GitLab Server | 2.4. I-MATH GitLab Server (suggested: heisenbug)
+- UZH GitLab Server | 2.5. UZH GitLab Server (suggested: heisenbug)
+- SEUL (suggested: heisenbug)
+- Disroot (suggested: race)
+- gitweb.freedesktop.org (suggested: heisenbug)

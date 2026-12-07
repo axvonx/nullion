@@ -1,0 +1,172 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## language-feature · Name a programming language feature
+- Access modifiers · ×1
+- Advice · ×1
+- Append · ×1
+- Arithmetic shift · ×1
+- Assembly · ×1
+- Assignment · ×1
+- Autoload · ×1
+- Block · ×1
+- Boolean function · ×1
+- Boxing · ×1
+- Branch · ×1
+- Branch table · ×1
+- Bridging · ×1
+- Carbon · ×1
+- Class · ×1
+- Classic REXX · ×1
+- Colon · ×1
+- Common Lisp · ×1
+- Conditional constructs · ×1
+- Constant · ×1
+- Constructor · ×1
+- Continuation · ×1
+- Continuations · ×1
+- Continue · ×1
+- Continue statement · ×1
+- Control flow · ×1
+- Control table · ×1
+- Critical section · ×1
+- Dead store · ×1
+- Declaration · ×1
+- Delimited continuation · ×1
+- Delimiter · ×1
+- Docstring · ×1
+- ECMAScript standard · ×1
+- Engine · ×1
+- Entry point · ×1
+- Eval · ×1
+- Event loop · ×1
+- Exception safety · ×1
+- Execution method · ×1
+- Expression · ×1
+- Factory · ×1
+- Fexpr · ×1
+- Fiber · ×1
+- First-class citizen · ×1
+- Fixed-point combinator · ×1
+- Flow-sensitive typing · ×1
+- Fold · ×1
+- Format · ×1
+- Forward declaration · ×1
+- Function · ×1
+- Functional programming · ×1
+- Garbage collection/No · ×1
+- Garbage collection/Yes · ×1
+- Graceful exit · ×1
+- Hardware register · ×1
+- Haskell 2010 Report · ×1
+- Haskell 98 Report · ×1
+- Higher-order function · ×1
+- Hooking · ×1
+- Identifier · ×1
+- Imperative programming · ×1
+- Include directive · ×1
+- Index register · ×1
+- Indirect branch · ×1
+- Indirection · ×1
+- Infinite loop · ×1
+- Initialization · ×1
+- Inline expansion · ×1
+- Inner loop · ×1
+- Instance · ×1
+- J operator · ×1
+- Java SE Specifications · ×1
+- Join point · ×1
+- Keyword · ×1
+- L-value · ×1
+- Label · ×1
+- Lambda calculus · ×1
+- Lambda lifting · ×1
+- Language construct · ×1
+- Lazy initialization · ×1
+- Left recursion · ×1
+- Linked Data · ×1
+- Literal · ×1
+- Lock · ×1
+- Loop · ×1
+- Loop invariant · ×1
+- Loop variant · ×1
+- Loop-and-a-half · ×1
+- Map · ×1
+- Metatable · ×1
+- Mixin · ×1
+- Monitor · ×1
+- Newline · ×1
+- Object Pascal · ×1
+- Operator · ×1
+- Operators · ×1
+- Option type · ×1
+- Parameter Passing · ×1
+- Parameter passing · ×1
+- Parameterized macro · ×1
+- Phantom reference · ×1
+- Plain English · ×1
+- Português Puro · ×1
+- Postcondition · ×1
+- Precondition · ×1
+- Predeclared · ×1
+- Program counter · ×1
+- Program status word · ×1
+- Program structure tree · ×1
+- Programming constructs · ×1
+- Programming paradigm · ×1
+- Programming style · ×1
+- Property · ×1
+- R-value · ×1
+- Range · ×1
+- Recursion · ×1
+- Reference · ×1
+- Reflective programming · ×1
+- Regular expression · ×1
+- Repeat loop · ×1
+- Report Preface · ×1
+- Resource management · ×1
+- Rosetta Code · ×1
+- Scope · ×1
+- Sea of nodes · ×1
+- Setcontext · ×1
+- Setjmp.h · ×1
+- Signal · ×1
+- Specification pattern · ×1
+- Spinlock · ×1
+- Stack register · ×1
+- Standard ML · ×1
+- Statement · ×1
+- Status register · ×1
+- Subroutines · ×1
+- Symbol · ×1
+- Symbolic language · ×1
+- Tacit programming · ×1
+- Tombstone · ×1
+- Type aliasing · ×1
+- Type class · ×1
+- Type compatibility · ×1
+- Type introspection · ×1
+- Type safety · ×1
+- Type strength · ×1
+- Type variable · ×1
+- Type variance · ×1
+- Typed Racket · ×1
+- User exit · ×1
+- Value · ×1
+- Variable · ×1
+- Variable shadowing · ×1
+- Variable-length array · ×1
+- Variadic function · ×1
+- Visitor pattern · ×1
+- Visual Basic · ×1
+- Visual Basic .NET · ×1
+- WebAssembly · ×1
+- Wild branch · ×1
+- Windows PowerShell · ×1
+- XML data binding · ×1
+- Zahn's construct · ×1
+- external tools · ×1
+- formerly Perl 6 · ×1
+- goal directed · ×1
+- online syntax · ×1
+- string scanning · ×1
+- the manual · ×1

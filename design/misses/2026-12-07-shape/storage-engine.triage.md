@@ -1,0 +1,238 @@
+# Missed-guess triage: storage-engine.md (2026-12-07)
+
+## storage-engine · Name a storage engine
+
+- ACID (×1): not an answer: ACID is a set of transaction properties, not a storage engine.
+- AI Tools (×1): not an answer: Page text, not a storage engine.
+- About MariaDB (×1): not an answer: Page text about a database, not a storage engine.
+- Actions CI/CD and automation (×1): not an answer: Page text, not a storage engine.
+- Activity (×1): not an answer: Generic word, not a storage engine.
+- Administration (×1): not an answer: Generic word, not a storage engine.
+- All Features (×1): not an answer: Page text, not a storage engine.
+- Alphabetical List (×1): not an answer: Page text, not a storage engine.
+- Analytical Engine (×1): not an answer: Babbage's historical mechanical computer design, not a storage engine.
+- ArangoDB (×1): not an answer: A multi-model database system, not a standalone storage engine.
+- Armstrong's axioms (×1): not an answer: Functional dependency inference rules from database theory, not a storage engine.
+- Backup & Restore (×1): not an answer: Page text, not a storage engine.
+- Blockchain-based database (×1): not an answer: A category description, not a named storage engine.
+- Branches (×1): not an answer: Version control term, not a storage engine.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text, not a storage engine.
+- Build Build with Copilot (×1): not an answer: Page text, not a storage engine.
+- Build with Copilot (×1): not an answer: Page text, not a storage engine.
+- Business insights (×1): not an answer: Page text, not a storage engine.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a storage engine.
+- By Industry Healthcare (×1): not an answer: Page text, not a storage engine.
+- CRUD (×1): not an answer: Acronym for database operations, not a storage engine.
+- Category (×1): not an answer: Generic word, not a storage engine.
+- Category Outline (×1): not an answer: Page text, not a storage engine.
+- Certifications (×1): not an answer: Generic word, not a storage engine.
+- Changelog (×1): not an answer: Software release log, not a storage engine.
+- Choosing the Right Storage Engine (×1): not an answer: Page heading from MySQL docs, not a named storage engine.
+- Clients & Utilities (×1): not an answer: Navigation text, not a storage engine.
+- Code Quality Quality analysis (×1): not an answer: GitHub page text, not a storage engine.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub page text, not a storage engine.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product description, not a storage engine.
+- Column-oriented (×1): not an answer: Describes a storage layout, not a named engine.
+- Column-oriented list (×1): not an answer: Describes a storage layout, not a named engine.
+- Community (×1): not an answer: Generic word, not a storage engine.
+- Community Forum (×1): not an answer: Website page text, not a storage engine.
+- Community Server (×1): not an answer: Server product name with no storage engine behind it, not a storage engine.
+- Company About (×1): not an answer: Website navigation text, not a storage engine.
+- Components (×1): not an answer: Generic word, not a storage engine.
+- Compression / Archive (×1): not an answer: Engine category heading, not a single named engine.
+- Concepts (×1): not an answer: Generic word, not a storage engine.
+- Concurrency control (×1): not an answer: Database concept, not a named storage engine.
+- Connecting to Other Data Sources (×1): not an answer: Documentation heading, not a storage engine.
+- Converting Tables from MyISAM to InnoDB (×1): not an answer: MySQL docs page title, not a storage engine.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub page text, not a storage engine.
+- Customer Login (×1): not an answer: Website navigation text, not a storage engine.
+- Customer Stories (×1): not an answer: Website navigation text, not a storage engine.
+- Customer support (×1): not an answer: Website navigation text, not a storage engine.
+- Customize Copilot (×1): not an answer: GitHub page text, not a storage engine.
+- Data orientation (×1): not an answer: Describes a storage layout, not a named engine.
+- Database (×1): not an answer: Generic category, not a named storage engine.
+- Database management systems (×1): not an answer: Generic category, not a named storage engine.
+- Database normalization (×1): not an answer: A schema design technique, not a storage engine.
+- Database storage (×1): not an answer: A generic phrase, not a named storage engine.
+- Deductive (×1): not an answer: An adjective, not a storage engine.
+- Developer Hub (×1): not an answer: Website navigation text, not a storage engine.
+- Developer articles (×1): not an answer: Website navigation text, not a storage engine.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a storage engine.
+- Dimensional (×1): not an answer: A modelling term (dimensional modelling), not a named storage engine.
+- Distributed database (×1): not an answer: A generic category, not a named storage engine.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a storage engine.
+- Document-oriented (×1): not an answer: A data-model paradigm, not a named storage engine.
+- Document-oriented database (×1): not an answer: A generic category, not a named storage engine.
+- Documentation (×1): not an answer: Website navigation text, not a storage engine.
+- Download MariaDB (×1): not an answer: Website call-to-action text, not a storage engine.
+- Editions & Compatibility (×1): not an answer: Website page text, not a storage engine.
+- Enhanced (×1): not an answer: An adjective, not a storage engine.
+- Enterprise Platform (×1): not an answer: Website marketing text, not a storage engine.
+- Enterprises (×1): not an answer: Website navigation text, not a storage engine.
+- Entity–attribute–value (×1): not an answer: A data modelling pattern, not a storage engine.
+- Entity–relationship (×1): not an answer: A data modelling technique, not a storage engine.
+- Entity–relationship Enhanced (×1): not an answer: A data modelling technique, not a storage engine.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a storage engine.
+- Events & webinars (×1): not an answer: Website navigation text, not a storage engine.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a storage engine.
+- FEDERATED Storage Engine (×1): **to the Inbox** as FEDERATED (leak): A named MySQL/MariaDB pluggable storage engine that lets a server query remote tables.
+- Federated database system (×1): not an answer: A generic architecture category, not a named storage engine.
+- Financial services (×1): not an answer: Industry sector, not a storage engine.
+- Fork 1 (×1): not an answer: Page text, not a storage engine.
+- Functions (×1): not an answer: Generic word, not a storage engine.
+- General Purpose (×1): not an answer: Page text or a generic label, not a storage engine.
+- Get Started (×1): not an answer: Page text, not a storage engine.
+- GitBook's documentation (×1): not an answer: Documentation site, not a storage engine.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub marketing text, not a storage engine.
+- GitHub Repository hosting (×1): not an answer: Service description, not a storage engine.
+- GitHub Sponsors (×1): not an answer: GitHub feature, not a storage engine.
+- GitHub Status (×1): not an answer: GitHub status page, not a storage engine.
+- Government (×1): not an answer: Sector label, not a storage engine.
+- H2 (×1): **to the Inbox** (judge unsure) as H2 (npe): H2 is mainly known as a Java database, but its MVStore is an embedded key-value storage backend, so the reviewer should decide.
+- HA & Performance (×1): not an answer: Page text, not a storage engine.
+- Healthcare (×1): not an answer: Industry sector, not a storage engine.
+- Hierarchical (×1): not an answer: Generic adjective, not a named storage engine.
+- Implementations (×1): not an answer: Generic word, not a storage engine.
+- In-memory (×1): not an answer: Generic concept, not a named storage engine.
+- InfluxDB (×1): not an answer: A time-series database product, not a storage engine.
+- Insights (×1): not an answer: Page text, not a storage engine.
+- Integrations (×1): not an answer: Page text, not a storage engine.
+- JDBC (×1): not an answer: Java database connectivity API, not a storage engine.
+- Key–value (×1): not an answer: Generic category, not a named storage engine.
+- List of SQL software and tools (×1): not an answer: Wikipedia list title, not a storage engine.
+- Litestream (×1): not an answer: SQLite replication tool, not a storage engine.
+- Machine Learning with MindsDB (×1): not an answer: ML platform description, not a storage engine.
+- Manage cookies (×1): not an answer: A web UI phrase, not a storage engine.
+- Manufacturing (×1): not an answer: A general industry term, not a storage engine.
+- MariaDB Blog (×1): not an answer: A website page, not a storage engine.
+- MariaDB Careers (×1): not an answer: A website page, not a storage engine.
+- MariaDB Events (×1): not an answer: A website page, not a storage engine.
+- MariaDB Platform (×1): not an answer: A database product, not a specific storage engine.
+- MariaDB Server Documentation (×1): not an answer: A documentation page, not a storage engine.
+- Memcached (×1): **to the Inbox** (judge unsure) as Memcached (npe): A named in-memory key-value caching daemon, but it is standalone rather than embedded, so eligibility is unclear.
+- Multi-dimensional (×1): not an answer: A generic data-modelling adjective, not a named engine.
+- Multi-model (×1): not an answer: A database category, not a named storage engine.
+- Multi-model comparison (×1): not an answer: A comparison topic, not a storage engine.
+- Multi-model database (×1): not an answer: A database category, not a named storage engine.
+- Next ARCHIVE (×1): not an answer: Page navigation text, not a storage engine.
+- Next Storage Engines Overview (×1): not an answer: Page navigation text, not a storage engine.
+- Nonprofits (×1): not an answer: An unrelated word, not a storage engine.
+- Notifications (×1): not an answer: A general UI concept, not a storage engine.
+- ODBC (×1): not an answer: A database connectivity API standard, not a storage engine.
+- Object-oriented (×1): not an answer: A programming paradigm, not a storage engine.
+- Object-oriented comparison (×1): not an answer: A comparison topic, not a storage engine.
+- Object–relational (×1): not an answer: A database paradigm, not a named storage engine.
+- Object–relational database (×1): not an answer: A database category, not a named storage engine.
+- Ordered Key-Value Store (×1): not an answer: A generic category description, not a named engine.
+- Ordered key–value store (×1): not an answer: A generic category description, not a named engine.
+- Other Specialized Storage Engines (×1): not an answer: A page heading, not a specific engine.
+- PACELC design principle (×1): not an answer: A distributed-systems trade-off principle, not a storage engine.
+- PERFORMANCE_SCHEMA (×1): not an answer: MySQL's performance_schema is a monitoring feature, not a storage engine.
+- Partition (×1): not an answer: A generic term for a table-splitting feature, not a named storage engine.
+- Partitioning Tables (×1): not an answer: A database feature or documentation heading, not a storage engine.
+- Partners (×1): not an answer: Website navigation text, not a storage engine.
+- Powered by GitBook (×1): not an answer: Page footer text, not a storage engine.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text about support plans, not a storage engine.
+- Previous DBMS_OUTPUT (×1): not an answer: Page navigation text; DBMS_OUTPUT is an Oracle package, not a storage engine.
+- Previous Storage Engines Overview (×1): not an answer: Page navigation text, not a storage engine.
+- Professional Services (×1): not an answer: Website navigation text, not a storage engine.
+- Projects (×1): not an answer: Generic word for repository or project listings, not a storage engine.
+- Pull requests (×1): not an answer: A GitHub feature, not a storage engine.
+- Query optimization (×1): not an answer: A database concept, not a storage engine.
+- Query rewriting system (×1): not an answer: A database component concept, not a named storage engine.
+- Quickstart Guides (×1): not an answer: Documentation navigation text, not a storage engine.
+- README (×1): not an answer: A documentation file name, not a storage engine.
+- README.md (×1): not an answer: A documentation file name, not a storage engine.
+- Referential integrity (×1): not an answer: A relational database concept, not a storage engine.
+- Relation (×1): not an answer: A relational model term, not a storage engine.
+- Relational (×1): not an answer: An adjective describing a database model, not a storage engine.
+- Relational algebra (×1): not an answer: A formal query theory, not a storage engine.
+- Relational calculus (×1): not an answer: A formal query theory, not a storage engine.
+- Relational model (×1): not an answer: A data model concept, not a storage engine.
+- Release Notes (×1): not an answer: Documentation text, not a storage engine.
+- Remote DBA (×1): not an answer: A support service, not a storage engine.
+- Replication (×1): not an answer: A database feature for copying data, not a storage engine.
+- Report repository (×1): not an answer: Page text, not a storage engine.
+- Resource center (×1): not an answer: Page text, not a storage engine.
+- Resources Learn & Connect Documentation (×1): not an answer: Page navigation text, not a storage engine.
+- S3 Storage Engine (×1): not an answer: Amazon S3 is a cloud object storage service, not a storage engine.
+- SEQUENCE Storage Engine (×1): **to the Inbox** as SEQUENCE (race): MariaDB includes a SEQUENCE pluggable storage engine for sequence objects.
+- Search Optimized (×1): not an answer: Page text, not a storage engine.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Page text, not a storage engine.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Page text, not a storage engine.
+- Security (×1): not an answer: Generic term, not a storage engine.
+- Security and quality (×1): not an answer: Page text, not a storage engine.
+- See all industries (×1): not an answer: Page text, not a storage engine.
+- Semantic (×1): not an answer: Generic word, not a storage engine.
+- Server Management (×1): not an answer: Generic admin term, not a storage engine.
+- Server Usage (×1): not an answer: Generic term, not a storage engine.
+- Server Usage Basics (×1): not an answer: Generic term, not a storage engine.
+- Sharding (×1): not an answer: A data partitioning technique, not a storage engine.
+- Sign up (×1): not an answer: Page text, not a storage engine.
+- Skip to content (×1): not an answer: Page text, not a storage engine.
+- Small and medium teams (×1): not an answer: Page text, not a storage engine.
+- Star 18 (×1): not an answer: Page text, not a storage engine.
+- Startups (×1): not an answer: Page text, not a storage engine.
+- Storage Engines (×1): not an answer: A generic category name, not a named engine.
+- Storage Engines Overview (×1): not an answer: Page heading, not a named engine.
+- Storage Engines Storage Engines Overview (×1): not an answer: Page heading duplicate, not a named engine.
+- Stored Routines (×1): not an answer: A database feature for procedures, not a storage engine.
+- Stored procedure (×1): not an answer: A database programming construct, not a storage engine.
+- Superkey (×1): not an answer: A relational-model concept, not a storage engine.
+- Support Customer support (×1): not an answer: Customer-service text, not a storage engine.
+- Technical Support (×1): not an answer: Generic support term, not a storage engine.
+- Temporal (×1): not an answer: Temporal is a workflow orchestration platform, not a storage engine.
+- Temporal Valid time (×1): not an answer: A temporal-database concept, not a storage engine.
+- TimescaleDB (×1): not an answer: A PostgreSQL extension for time-series data, not a pluggable storage engine.
+- Topic List (×1): not an answer: A GitHub page label, not a storage engine.
+- Training (×1): not an answer: Generic term, not a storage engine.
+- Transaction (×1): not an answer: A database concept, not a storage engine.
+- Transaction processing (×1): not an answer: A database concept, not a storage engine.
+- Transaction time (×1): not an answer: A temporal-database concept, not a storage engine.
+- Trending repos (×1): not an answer: A GitHub page section, not a storage engine.
+- Triggers & Events (×1): not an answer: A database feature, not a storage engine.
+- Triplestore (×1): not an answer: A category of database, not a named storage engine.
+- Trust Center (×1): not an answer: A corporate web page, not a storage engine.
+- User-Defined Functions (×1): not an answer: A database feature, not a storage engine.
+- VIDEX Storage Engine (×1): **to the Inbox** (judge unsure) as VIDEX Storage Engine (heisenbug): Possibly a real Alibaba-linked storage engine, but I cannot verify it, so a reviewer should check.
+- View all files (×1): not an answer: GitHub interface text, not a storage engine.
+- Why GitHub (×1): not an answer: GitHub marketing text, not a storage engine.
+- Wide-column store (×1): not an answer: A category of database, not a named storage engine.
+- XQJ (×1): not an answer: A Java XQuery API, not a storage engine.
+- associative arrays (×1): not an answer: A programming data structure, not a storage engine.
+- awesome-db (×1): not an answer: A curated list of databases, not a storage engine.
+- big data (×1): not an answer: A general concept, not a storage engine.
+- cloud computing (×1): not an answer: A computing model, not a storage engine.
+- collection (×1): not an answer: A generic data term, not a named storage engine.
+- column (×1): not an answer: A generic term for columnar storage, not a named engine.
+- comparison (×1): not an answer: Not a storage engine.
+- consistency spectrum (×1): not an answer: A concept in distributed systems, not a storage engine.
+- data structure (×1): not an answer: A generic concept, not a storage engine.
+- data types (×1): not an answer: Not a storage engine.
+- database (×1): not an answer: A generic category, not a specific storage engine.
+- dbm (×1): **to the Inbox** as DBM (npe): The DBM family (dbm, ndbm, gdbm) is a classic embedded key-value storage library.
+- distributed (×1): not an answer: An adjective, not a storage engine.
+- document databases (×1): not an answer: A generic category, not a named engine.
+- eventually consistent (×1): not an answer: A consistency model, not a storage engine.
+- fields (×1): not an answer: Not a storage engine.
+- graph databases (×1): not an answer: A generic category, not a named engine.
+- hash (×1): not an answer: A generic data structure concept, not a named engine.
+- in memory (×1): not an answer: A generic descriptor, not a named engine.
+- list (×1): not an answer: Not a storage engine.
+- lists (×1): not an answer: Not a storage engine.
+- llms.txt (×1): not an answer: A website convention file, not a storage engine.
+- lmdbjava (×1): **to the Inbox** (judge unsure) as lmdbjava (race): A real Java binding to LMDB; borderline whether a client binding counts as a backend.
+- objects (×1): not an answer: Not a storage engine.
+- pditommaso (×1): not an answer: A username, not a storage engine.
+- pointers (×1): not an answer: A programming concept, not a storage engine.
+- records (×1): not an answer: A generic data term, not a named engine.
+- referential integrity (×1): not an answer: A database constraint concept, not a storage engine.
+- relational databases (×1): not an answer: A category of database, not a named storage engine.
+- replication (×1): not an answer: A data-distribution technique, not a storage engine.
+- rotating disks (×1): not an answer: A hardware type, not a named storage engine.
+- row (×1): not an answer: A generic data-layout term, not a named storage engine.
+- serializable (×1): not an answer: An isolation level, not a storage engine.
+- solid-state drives (×1): not an answer: A hardware type, not a named storage engine.
+- table (×1): not an answer: A generic database-structure term, not a named storage engine.
+- verneuil (×1): **to the Inbox** (judge unsure) as Verneuil (race): Possibly a real SQLite-related replication project, but I cannot confirm it is a storage engine.
+- whippet-db (×1): **to the Inbox** (judge unsure) as whippet-db (heisenbug): I do not recognise this name and cannot tell whether it is a real storage engine or a joke.

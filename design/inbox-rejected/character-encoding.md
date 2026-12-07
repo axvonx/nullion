@@ -1,0 +1,106 @@
+# Rejected from the character-encoding Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Borgendale (suggested: heisenbug) — Person's name (IBM CDRA author), not an encoding.
+- GOST (suggested: heisenbug) — Standards body name alone; specific GOST encodings are the answers.
+- Index single-byte (suggested: race) — Section heading of the WHATWG spec, not an encoding.
+- Kreative (suggested: heisenbug) — Software vendor/site name, not an encoding.
+- Likit (suggested: heisenbug) — Site/source name, not an encoding.
+- RedTitan (suggested: heisenbug) — Company name, not an encoding.
+- https://www.iso.org/standard/28245.html (suggested: heisenbug) — URL, not an encoding name.
+- https://www.iso.org/standard/4777.html (suggested: heisenbug) — URL, not an encoding name.
+- index gb18030 (suggested: race) — Spec index label, not a typeable encoding name.
+- index-iso-8859-5.txt (suggested: race) — Index file name, not an encoding name.
+- index-iso-8859-6.txt (suggested: race) — Index file name, not an encoding name.
+- index-iso-8859-7.txt (suggested: race) — Index file name, not an encoding name.
+- index-iso-8859-8.txt (suggested: race) — Index file name, not an encoding name.
+- index-jis0208.txt (suggested: race) — Index file name, not an encoding name.
+- index-jis0212.txt (suggested: heisenbug) — Index file name, not an encoding name.
+- index-koi8-r.txt (suggested: leak) — Index file name, not an encoding name.
+- index-koi8-u.txt (suggested: leak) — Index file name, not an encoding name.
+- index-macintosh.txt (suggested: leak) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1250.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1251.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1252.txt (suggested: npe) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1253.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1254.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1255.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1256.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1257.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-1258.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-windows-874.txt (suggested: race) — A data file name from the WHATWG spec, not an encoding name.
+- index-x-mac-cyrillic.txt (suggested: heisenbug) — A data file name from the WHATWG spec, not an encoding name.
+- is UTF-16BE decoder (suggested: leak) — A spec algorithm fragment, not an encoding name.
+- replacement decoder (suggested: race) — A decoder algorithm phrase, not a named character encoding.
+- 10000 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10001 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10002 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10003 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10004 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10005 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10006 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10007 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10008 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1001 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10010 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 10017 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1002 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1003 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1004 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1005 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1006 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1007 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1008 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1009 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1010 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1011 (suggested: heisenbug) — A bare code page number, not a typable encoding name.
+- 1068 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1069 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1070 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1071 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1072 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1073 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1074 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1075 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1076 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1077 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1078 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1079 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1080 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1081 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1082 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 1083 (suggested: heisenbug) — Bare number, a Windows language ID, not a named encoding
+- 137 (suggested: heisenbug) — Bare number fragment from a table, not a named encoding.
+- 139 (suggested: heisenbug) — Bare number fragment from a table, not a named encoding.
+- 14 (suggested: heisenbug) — Fragment of ISO 8859-14, not a standalone name.
+- 203 (suggested: heisenbug) — Bare number fragment from a table, not a named encoding.
+- 204 (suggested: heisenbug) — Bare number fragment from a table, not a named encoding.
+- 205 (suggested: heisenbug) — Bare number fragment from a table, not a named encoding.
+- 206 (suggested: heisenbug) — Bare number fragment from a table, not a named encoding.
+- 207 (suggested: heisenbug) — Bare number fragment from a table, not a named encoding.
+- 208 (suggested: heisenbug) — Bare number, not a typable encoding name.
+- 209 (suggested: heisenbug) — Bare number; iso-ir-209 is a different, unnamed form.
+- 21 (suggested: heisenbug) — Bare number, not an encoding name.
+- 210 (suggested: heisenbug) — Bare number, not an encoding name.
+- 264 (suggested: race) — Bare number, not an encoding name.
+- 276 (suggested: heisenbug) — Bare number, not an encoding name.
+- 279 (suggested: heisenbug) — Bare number, not an encoding name.
+- 283 (suggested: heisenbug) — Bare number, not an encoding name.
+- 39 (suggested: heisenbug) — Code 39 is a barcode symbology, not a character encoding.
+- 47 (suggested: heisenbug) — Bare small number; no encoding by this name.
+- 49 (suggested: heisenbug) — Bare small number; no encoding by this name.
+- 50 (suggested: heisenbug) — Fragment of Radix-50 or T.50, not a name.
+- 51 (suggested: heisenbug) — Fragment of T.51 / ISO 6937, not a name.
+- 57 (suggested: heisenbug) — Bare small number; no encoding by this name.
+- 70 (suggested: heisenbug) — Bare small number; no encoding by this name.
+- 71 (suggested: heisenbug) — Bare small number; no encoding by this name.
+- 72 (suggested: heisenbug) — Bare small number; no encoding by this name.
+- 84 (suggested: heisenbug) — Bare two-digit number, not a code page; disambiguation namesake
+- 85 (suggested: heisenbug) — Bare two-digit number, not a code page; disambiguation namesake
+- 86 (suggested: heisenbug) — Bare two-digit number, not a code page; disambiguation namesake
+- 88 (suggested: heisenbug) — Bare two-digit number; Video Trek 88 is unrelated
+- 89 (suggested: heisenbug) — Bare two-digit number, not a code page; disambiguation namesake
+- 94 (suggested: heisenbug) — 94 is a charset size, not an encoding.

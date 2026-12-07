@@ -195,3 +195,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Multiplicative congruential generator -> Lehmer generator.
 - Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:12 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Middle Square Weyl Sequence RNG, Wichmann–Hill generator.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (19): Naor–Reingold pseudorandom function, Complementary multiply-with-carry, Rule 30, Coveyou, Fishman18, Fishman20, Fishman2x, GFSR4, Knuth ran, Knuth ran2, Knuth ran2002, L'Ecuyer21, ranf, SLATEC, transputer, TT800, Waterman14, ZUF, xorshiftr+.
+- Folded into an existing answer as an alias (9): Mersenne Twister (MT19937) -> Mersenne Twister, gsl_rng_mrg -> MRG32k3a, RANLUX389 -> RANLUX, RANLUX-D1 -> RANLUX, RANLUX-D2 -> RANLUX, RANLUX-S0 -> RANLUX, RANLUX-S1 -> RANLUX, RANLUX-S2 -> RANLUX, taus2 -> Tausworthe generator.
+- Rejected to design/inbox-rejected/pseudorandom-number-generator.md: 4.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

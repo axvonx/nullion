@@ -1,0 +1,84 @@
+--- gemini call, 16s, exit 0, prompt 1560 chars, stdout 4417 chars
+ "name": "DVD+R DS", "tier": "", "why": "DVD+R DS is a recordable optical disc format, not a DRM scheme."},
+  {"guess": "DVD-R DL", "member": false, "name": "DVD-R DL", "tier": "", "why": "DVD-R DL is a recordable optical disc format, not a DRM scheme."},
+  {"guess": "DVD-R DS", "member": false, "name": "DVD-R DS", "tier": "", "why": "DVD-R DS is a recordable optical disc format, not a DRM scheme."},
+  {"guess": "Defective by Design", "member": false, "name": "Defective by Design", "tier": "", "why": "Defective by Design is an anti-DRM advocacy campaign by the Free Software Foundation, not a DRM scheme."},
+  {"guess": "Digital distribution", "member": false, "name": "Digital distribution", "tier": "", "why": "Digital distribution is a delivery model, not a DRM or copy-protection scheme."},
+  {"guess": "Digital watermarking", "member": false, "name": "Digital watermarking", "tier": "", "why": "Digital watermarking is a general forensic technique rather than a named DRM or copy-protection scheme."},
+  {"guess": "EA App", "member": false, "name": "EA App", "tier": "", "why": "EA App is a digital storefront and game launcher rather than a DRM scheme itself."},
+  {"guess": "Floppy Disk", "member": false, "name": "Floppy Disk", "tier": "", "why": "A floppy disk is a storage medium, not a DRM or copy-protection scheme."},
+  {"guess": "GNU AGPL", "member": false, "name": "GNU AGPL", "tier": "", "why": "The GNU AGPL is a free software license, not a DRM or copy-protection scheme."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1567 chars, stdout 4109 chars
+rdable and rewritable CDs, not a DRM scheme."},
+  {"guess": "Perpetual access", "member": false, "name": "Perpetual access", "why": "A licensing or purchasing model term, not a DRM or copy-protection scheme."},
+  {"guess": "Product Activation", "member": true, "name": "Product activation", "tier": "npe", "why": "A widely used software copy-protection mechanism requiring online or phone verification of a license."},
+  {"guess": "Product key", "member": true, "name": "Product key", "tier": "off-by-one", "why": "An alphanumeric code used to verify a software license and prevent unauthorized copying."},
+  {"guess": "Rightscorp", "member": false, "name": "Rightscorp", "why": "A copyright-enforcement and anti-piracy tracking company, not a DRM or copy-protection technology."},
+  {"guess": "S-63", "member": true, "name": "S-63", "tier": "heisenbug", "why": "The International Hydrographic Organization's data protection and copy-protection standard for Electronic Navigational Charts."},
+  {"guess": "Secure cryptoprocessor", "member": false, "name": "Secure cryptoprocessor", "why": "General-purpose security hardware for cryptographic operations rather than a DRM scheme itself."},
+  {"guess": "Smart cow problem", "member": false, "name": "Smart cow problem", "why": "A humorous internet adage about unproductive debates, not a DRM scheme."},
+  {"guess": "TPB AFK", "member": false, "name": "TPB AFK", "why": "A documentary film about The Pirate Bay, not a DRM or copy-protection scheme."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1672 chars, stdout 4326 chars
+ false, "name": "biological", "tier": null, "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "books", "member": false, "name": "books", "tier": null, "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "category", "member": false, "name": "category", "tier": null, "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "checksum", "member": false, "name": "checksum", "tier": null, "why": "A general data-integrity mechanism rather than a DRM or copy-protection scheme."},
+  {"guess": "chromatography", "member": false, "name": "chromatography", "tier": null, "why": "A chemical separation technique, not a DRM or copy-protection scheme."},
+  {"guess": "code obfuscation", "member": false, "name": "code obfuscation", "tier": null, "why": "A general reverse-engineering deterrence technique rather than a named DRM or copy-protection scheme."},
+  {"guess": "coffeemakers", "member": false, "name": "coffeemakers", "tier": null, "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "content management", "member": false, "name": "content management", "tier": null, "why": "A generic term for managing digital content, not a named DRM or copy-protection scheme."},
+  {"guess": "contests", "member": false, "name": "contests", "tier": null, "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "copy protection", "member": false, "name": "copy protection", "tier": null, "why": "The generic concept asked for by the prompt rather than a specific named scheme."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1664 chars, stdout 4110 chars
+enbug", "why": "A research activity/exemption, not a DRM or copy-protection scheme."},
+  {"guess": "entertainment industry", "member": false, "name": "entertainment industry", "tier": "heisenbug", "why": "An industry sector, not a DRM or copy-protection scheme."},
+  {"guess": "fiction", "member": false, "name": "fiction", "tier": "heisenbug", "why": "A literary/media genre, not a DRM scheme."},
+  {"guess": "file-sharing", "member": false, "name": "file-sharing", "tier": "heisenbug", "why": "A distribution method, not a DRM or copy-protection scheme."},
+  {"guess": "films", "member": false, "name": "films", "tier": "heisenbug", "why": "A media format, not a DRM or copy-protection scheme."},
+  {"guess": "free-to-view", "member": false, "name": "free-to-view", "tier": "heisenbug", "why": "An access/broadcasting model, not a DRM or copy-protection scheme."},
+  {"guess": "games", "member": false, "name": "games", "tier": "heisenbug", "why": "A software/media category, not a DRM or copy-protection scheme."},
+  {"guess": "hardware", "member": false, "name": "hardware", "tier": "heisenbug", "why": "A generic computing category, not a named DRM scheme."},
+  {"guess": "improve this article", "member": false, "name": "improve this article", "tier": "heisenbug", "why": "Wiki maintenance boilerplate, not a DRM scheme."},
+  {"guess": "improve this section", "member": false, "name": "improve this section", "tier": "heisenbug", "why": "Wiki maintenance boilerplate, not a DRM scheme."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1573 chars, stdout 4037 chars
+pe of media, not a DRM or copy-protection scheme."},
+  {"guess": "ombudsmen", "member": false, "name": "ombudsmen", "tier": "off-by-one", "why": "An organizational role, not a DRM or copy-protection scheme."},
+  {"guess": "online", "member": false, "name": "online", "tier": "off-by-one", "why": "A generic adjective, not a named DRM or copy-protection scheme."},
+  {"guess": "personal property", "member": false, "name": "personal property", "tier": "off-by-one", "why": "A legal concept, not a DRM or copy-protection scheme."},
+  {"guess": "pre-order", "member": false, "name": "pre-order", "tier": "off-by-one", "why": "A purchasing model, not a DRM or copy-protection scheme."},
+  {"guess": "private property", "member": false, "name": "private property", "tier": "off-by-one", "why": "A legal concept, not a DRM or copy-protection scheme."},
+  {"guess": "proprietary hardware", "member": false, "name": "proprietary hardware", "tier": "off-by-one", "why": "A generic hardware category rather than a named DRM or copy-protection scheme."},
+  {"guess": "public relations disaster", "member": false, "name": "public relations disaster", "tier": "off-by-one", "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "removed", "member": false, "name": "removed", "tier": "off-by-one", "why": "A generic word, not a DRM or copy-protection scheme."},
+  {"guess": "repairs", "member": false, "name": "repairs", "tier": "off-by-one", "why": "A generic word, not a DRM or copy-protection scheme."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1559 chars, stdout 3779 chars
+r": "off-by-one", "why": "A content distribution concept rather than a specific named DRM or copy-protection scheme."},
+  {"guess": "table of contents", "member": false, "name": "table of contents", "tier": "off-by-one", "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "time-shifting", "member": false, "name": "time-shifting", "tier": "off-by-one", "why": "Time-shifting is a recording practice, not a DRM or copy-protection scheme."},
+  {"guess": "torrents", "member": false, "name": "torrents", "tier": "off-by-one", "why": "Torrents are a file-sharing protocol/format, not a DRM or copy-protection scheme."},
+  {"guess": "tractors", "member": false, "name": "tractors", "tier": "off-by-one", "why": "Tractors are farm machinery, not a DRM or copy-protection scheme."},
+  {"guess": "trolling", "member": false, "name": "trolling", "tier": "off-by-one", "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "vidding", "member": false, "name": "vidding", "tier": "off-by-one", "why": "Vidding is a fan-video practice, not a DRM or copy-protection scheme."},
+  {"guess": "videos", "member": false, "name": "videos", "tier": "off-by-one", "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "webcomic", "member": false, "name": "webcomic", "tier": "off-by-one", "why": "Not a DRM or copy-protection scheme."},
+  {"guess": "zlib", "member": false, "name": "zlib", "tier": "off-by-one", "why": "zlib is a data compression library, not a DRM or copy-protection scheme."}
+]
+```
+
+

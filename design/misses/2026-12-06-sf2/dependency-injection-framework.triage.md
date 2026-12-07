@@ -1,0 +1,494 @@
+# Missed-guess triage: dependency-injection-framework.md (2026-12-06)
+
+## dependency-injection-framework · Name a dependency injection framework
+
+- @Named (×1): not an answer: A JSR-330 annotation, not a DI framework itself.
+- @Qualifier (×1): not an answer: A JSR-330 annotation, not a DI framework itself.
+- @Scope (×1): not an answer: A JSR-330 annotation, not a DI framework itself.
+- About (×1): not an answer: Not a DI framework.
+- Active object (×1): not an answer: A concurrency design pattern, not a DI framework.
+- Active record (×1): not an answer: A data-access design pattern, not a DI framework.
+- Adam Salvo (×1): not an answer: A person's name, not a framework.
+- Adapter (×1): not an answer: A structural design pattern, not a DI framework.
+- Adrian Anttila (×1): not an answer: A person's name, not a framework.
+- Andrew McVeigh (×1): not an answer: A person's name, not a framework.
+- Angular (×1): **to the Inbox** as Angular (npe): Google's web framework, which includes a hierarchical dependency injector as a core feature.
+- Anti-pattern (×1): not an answer: A category of bad design practice, not a DI framework.
+- Archived (×1): not an answer: Not a DI framework.
+- Arturas (×1): not an answer: A person's name, not a framework.
+- Balking (×1): not an answer: A concurrency design pattern, not a DI framework.
+- Behavioral (×1): not an answer: A category of design patterns, not a DI framework.
+- Blackboard (×1): not an answer: An architectural pattern, not a DI framework.
+- BlueSky (×1): not an answer: A social network protocol, not a DI framework.
+- Books (×1): not an answer: Not a DI framework.
+- Brad Wilson (×1): not an answer: A person's name, not a framework.
+- Bridge (×1): not an answer: A structural design pattern, not a DI framework.
+- Broker (×1): not an answer: An architectural pattern, not a DI framework.
+- Builder (×1): not an answer: A creational design pattern, not a DI framework.
+- Chris (×1): not an answer: A person's name, not a framework.
+- Chris Tavares (×1): not an answer: A person's name, not a framework.
+- Command (×1): not an answer: Command is a design pattern, not a DI framework.
+- Communities (×1): not an answer: Not a software library or framework.
+- Composite (×1): not an answer: Composite is a design pattern, not a DI framework.
+- Creational (×1): not an answer: Creational is a pattern category, not a DI framework.
+- Currently 1.1 (×1): not an answer: Not a recognisable software name.
+- Damien Guard (×1): not an answer: A person's name, not a framework.
+- Decorator (×1): not an answer: Decorator is a design pattern, not a DI framework.
+- Delegation (×1): not an answer: Delegation is a general concept, not a named DI framework.
+- Design Patterns (×1): not an answer: Refers to a book or concept, not a DI framework.
+- Dev Tool List (×1): not an answer: A generic list, not a DI framework.
+- Document (×1): not an answer: A generic term, not a DI framework.
+- Douglas Schmidt (×1): not an answer: A person's name, not a framework.
+- Erich Gamma (×1): not an answer: A person's name, not a framework.
+- Facade (×1): not an answer: Facade is a design pattern, not a DI framework.
+- Factory method (×1): not an answer: Factory method is a design pattern, not a DI framework.
+- Factory pattern (×1): not an answer: Factory pattern is a design pattern, not a DI framework.
+- Flyweight (×1): not an answer: Flyweight is a design pattern, not a DI framework.
+- Germán Schuager (×1): not an answer: A person's name, not a framework.
+- Grady Booch (×1): not an answer: A person's name, not a framework.
+- Greatest Hits (×1): not an answer: Not a software library or framework.
+- Guard clause (×1): not an answer: A coding idiom, not a DI framework.
+- Hanselminutes (×1): not an answer: A podcast, not a DI framework.
+- Identity map (×1): not an answer: Identity map is a design pattern, not a DI framework.
+- Interceptor (×1): not an answer: Interceptor is a generic pattern or concept, not a named DI framework.
+- Interpreter (×1): not an answer: Interpreter is a design pattern, not a DI framework.
+- Iterator (×1): not an answer: A design pattern, not a dependency injection framework.
+- Jakarta EE (×1): not an answer: An enterprise platform whose injection support comes from CDI, not a DI framework in itself.
+- James Kovacs (×1): not an answer: A person's name, not a framework.
+- Java (×1): not an answer: A programming language, not a DI framework.
+- Java's Seasar2 (×1): **to the Inbox** as Seasar2 (heisenbug): Seasar2 is a Japanese Java framework with a DI container (S2Container).
+- Jesse Johnston (×1): not an answer: A person's name, not a framework.
+- Jim Coplien (×1): not an answer: A person's name, not a framework.
+- Joe (×1): not an answer: Not a named DI framework.
+- John Vlissides (×1): not an answer: A person's name, not a framework.
+- Join (×1): not an answer: A SQL or relational operation, not a DI framework.
+- Ken Egozi (×1): not an answer: A person's name, not a framework.
+- Kent Beck (×1): not an answer: A person's name, not a framework.
+- Lazy loading (×1): not an answer: A programming pattern, not a DI framework.
+- Learning .NET (×1): not an answer: A learning resource, not a DI framework.
+- LinFu (×1): **to the Inbox** as LinFu (heisenbug): LinFu is a Java library providing dependency injection and AOP features.
+- Linda Rising (×1): not an answer: A person's name, not a framework.
+- Lock (×1): not an answer: A synchronization primitive, not a DI framework.
+- MS PnP group (×1): not an answer: A Microsoft team that produced DI tooling, not a named framework itself.
+- Mark Pollack (×1): not an answer: A person's name, not a framework.
+- Martin Fowler (×1): not an answer: A person's name, not a framework.
+- Mats Helander (×1): not an answer: A person's name, not a framework.
+- Mediator (×1): not an answer: A design pattern, not a DI framework.
+- Memento (×1): not an answer: A design pattern, not a DI framework.
+- Method chaining (×1): not an answer: A coding style, not a DI framework.
+- Mock object (×1): not an answer: A testing technique, not a DI framework.
+- Mock trainwreck (×1): not an answer: Refers to a testing anti-pattern, not a dependency injection framework.
+- Monitor (×1): not an answer: A synchronization or hardware concept, not a dependency injection framework.
+- Naked objects (×1): not an answer: A UI-generation framework pattern, not a dependency injection framework.
+- Nate Kohari (×1): not an answer: A person (creator of Ninject), not a framework.
+- Newsletter (×1): not an answer: Not a software framework.
+- Null object (×1): not an answer: A design pattern, not a dependency injection framework.
+- Object pool (×1): not an answer: A design pattern, not a dependency injection framework.
+- ObjectBuilder (×1): **to the Inbox** as ObjectBuilder (race): Microsoft Patterns & Practices .NET framework that wires dependencies, used in CAB and Unity.
+- Observer (×1): not an answer: A design pattern, not a dependency injection framework.
+- Other patterns (×1): not an answer: A generic phrase, not a dependency injection framework.
+- P of EAA (×1): not an answer: Refers to a book (Patterns of Enterprise Application Architecture), not a framework.
+- Parameter (×1): not an answer: A programming term, not a dependency injection framework.
+- Paul Cowan (×1): not an answer: A person, not a framework.
+- People (×1): not an answer: Not a software framework.
+- Permalink (×1): not an answer: A web URL concept, not a dependency injection framework.
+- Philip Laureano (×1): not an answer: A person, not a framework.
+- Plug-in (×1): not an answer: A generic extensibility concept, not a dependency injection framework.
+- Plugins (×1): not an answer: A generic extensibility concept, not a dependency injection framework.
+- Proactor (×1): not an answer: An asynchronous I/O design pattern, not a dependency injection framework.
+- Programming (×1): not an answer: Too generic to be a dependency injection framework.
+- Prototype (×1): not an answer: A design pattern, not a dependency injection framework.
+- Proxy (×1): not an answer: A design pattern, not a dependency injection framework.
+- Puzzle.NFactory (×1): **to the Inbox** as Puzzle.NFactory (heisenbug): A .NET inversion-of-control container that performs dependency injection.
+- Quaject (×1): not an answer: An operating-system concept from Synthesis, not a dependency injection framework.
+- Ralph Johnson (×1): not an answer: A person (Gang of Four co-author), not a framework.
+- Reactor (×1): not an answer: Reactor is a reactive-streams library, not a dependency injection framework.
+- Read–write lock (×1): not an answer: A concurrency primitive, not a dependency injection framework.
+- Rhysc (×1): not an answer: A personal handle, not a named DI framework.
+- RichB (×1): not an answer: A personal handle, not a named DI framework.
+- Rinat Abdullin (×1): not an answer: A person, not a DI framework.
+- Rob Mills (×1): not an answer: A person, not a DI framework.
+- Robert Martin (×1): not an answer: A person (Uncle Bob), not a DI framework.
+- Roger Alsing (×1): not an answer: A person, not a DI framework.
+- Ruben Bartelink (×1): not an answer: A person, not a DI framework.
+- Rust (×1): not an answer: A programming language, not a DI framework.
+- Ryan Lanciaux (×1): not an answer: A person, not a DI framework.
+- S2Container.NET (×1): **to the Inbox** as S2Container.NET (race): A real .NET dependency injection container, a port of Seasar2's S2Container.
+- Scheduler (×1): not an answer: A generic scheduling concept, not a DI framework.
+- Scott Densmore (×1): not an answer: A person, not a DI framework.
+- Scott Hanselman (×1): not an answer: A person, not a DI framework.
+- Semaphore (×1): not an answer: A concurrency primitive, not a DI framework.
+- Servant (×1): not an answer: A Haskell web framework, not a DI framework.
+- Service locator (×1): not an answer: A design pattern, not a named DI framework.
+- Simone (×1): not an answer: No known DI framework by this name.
+- Singleton (×1): not an answer: A design pattern, not a named DI framework.
+- Speaking/Videos (×1): not an answer: Not a DI framework; it reads as a web page section.
+- Specification (×1): not an answer: A design pattern, not a named DI framework.
+- State (×1): not an answer: A design pattern, not a named DI framework.
+- Strategy (×1): not an answer: A design pattern, not a named DI framework.
+- Structural (×1): not an answer: A design-pattern category word, not a DI framework.
+- Template method (×1): not an answer: A behavioural design pattern, not a dependency injection framework.
+- Thread pool (×1): not an answer: A concurrency concept, not a dependency injection framework.
+- Twin (×1): not an answer: Not a known dependency injection framework.
+- Type tunnel (×1): not an answer: Not a known dependency injection framework.
+- Visitor (×1): not an answer: A design pattern, not a dependency injection framework.
+- Ward Cunningham (×1): not an answer: A person (wiki and design pattern pioneer), not a framework.
+- Was quiet (×1): not an answer: Not a computing term or framework.
+- Wayback Machine (×1): not an answer: An Internet Archive web service, not a dependency injection framework.
+- Well documented (×1): not an answer: A description, not a framework name.
+- aiohttp (×1): not an answer: An asynchronous HTTP client/server library for Python, not dependency injection.
+- airframe (×1): **to the Inbox** as Airframe (heisenbug): A Scala library by Wvlet whose airframe-di module provides dependency injection.
+- airspec (×1): not an answer: A Scala testing framework from the Wvlet project, not dependency injection.
+- algolia-instantsearch (×1): not an answer: A search UI library, not dependency injection.
+- aliyun (×1): not an answer: Alibaba Cloud platform, not a dependency injection framework.
+- alpinejs (×1): not an answer: A lightweight JavaScript frontend framework, not dependency injection.
+- amqp (×1): not an answer: A messaging protocol, not dependency injection.
+- android (×1): not an answer: A mobile operating system, not a dependency injection framework.
+- android-library (×1): not an answer: A generic term for Android library modules, not a dependency injection framework.
+- android-lifecycle (×1): not an answer: An Android component lifecycle concept, not dependency injection.
+- android-testing (×1): not an answer: A generic term for testing Android apps, not a dependency injection framework.
+- android-viewmodel (×1): not an answer: An Android UI state holder class, not dependency injection.
+- androidx (×1): not an answer: Google's Android support library namespace, not a dependency injection framework.
+- annotation (×1): not an answer: A language metadata feature, not a dependency injection framework.
+- aop (×1): not an answer: A programming paradigm, not a dependency injection framework.
+- api (×1): not an answer: A generic interface term, not a dependency injection framework.
+- apk (×1): not an answer: An Android package file format, not a dependency injection framework.
+- apk-dependency-graph (×1): not an answer: A tool for visualising Android APK dependencies, not a dependency injection framework.
+- apollo (×1): not an answer: Apollo is a GraphQL client and configuration system, not a dependency injection framework.
+- apollo-server (×1): not an answer: A GraphQL server library, not a dependency injection framework.
+- app-framework (×1): not an answer: A generic phrase, not a named dependency injection framework.
+- architecture (×1): not an answer: A general design concept, not a named dependency injection framework.
+- asp-net-core (×1): **to the Inbox** as ASP.NET Core (npe): Its built-in Microsoft.Extensions.DependencyInjection container wires dependencies by injection for C#.
+- assembly-scanning (×1): not an answer: A technique used by some containers, not a named framework.
+- async (×1): not an answer: A programming concurrency concept, not a dependency injection framework.
+- async-await (×1): not an answer: A language feature for asynchronous code, not a dependency injection framework.
+- asyncio (×1): not an answer: Python's standard library for asynchronous I/O, not a dependency injection framework.
+- attributes (×1): not an answer: A generic language construct, not a named dependency injection framework.
+- auth (×1): not an answer: A generic term for authentication, not a dependency injection framework.
+- authentication (×1): not an answer: A security concept, not a dependency injection framework.
+- authorization (×1): not an answer: A security concept, not a dependency injection framework.
+- auto-configuration (×1): not an answer: A Spring Boot feature rather than a named dependency injection framework.
+- automapper (×1): not an answer: An object-to-object mapping library for .NET, not a dependency injection framework.
+- aws (×1): not an answer: Amazon Web Services, a cloud platform rather than a dependency injection framework.
+- backend (×1): not an answer: A generic term for server-side code, not a dependency injection framework.
+- background-jobs (×1): not an answer: A generic concept for deferred work, not a dependency injection framework.
+- bff (×1): not an answer: Backend-for-frontend, an architecture pattern rather than a dependency injection framework.
+- binding (×1): not an answer: A generic term, not a named dependency injection framework.
+- boilerplate (×1): not an answer: A generic term for repetitive code, not a dependency injection framework.
+- boilerplate-template (×1): not an answer: A generic project template concept, not a dependency injection framework.
+- bootique (×1): not an answer: A Java application bootstrapping framework, and unsure whether it is primarily a dependency injection framework.
+- c-sharp (×1): not an answer: A programming language, not a dependency injection framework.
+- carthage (×1): not an answer: A dependency manager for Swift and Objective-C that fetches binaries, not a framework that injects dependencies.
+- circuit-breaker (×1): not an answer: A resilience design pattern, not a dependency injection framework.
+- class (×1): not an answer: A generic programming construct, not a named framework.
+- clean-architecture (×1): not an answer: A software architecture style, not a dependency injection framework.
+- clean-code (×1): not an answer: A coding-style concept from a book, not a dependency injection framework.
+- cli (×1): not an answer: A generic term for command-line interfaces, not a dependency injection framework.
+- clustering (×1): not an answer: A concept about grouping machines or data, unrelated to dependency injection.
+- code-generation (×1): not an answer: A general technique, not a named dependency injection framework.
+- codegen (×1): not an answer: An abbreviation for code generation, not a named dependency injection framework.
+- command-line-parser (×1): not an answer: A category of argument-parsing libraries, unrelated to dependency injection.
+- compiler-plugin (×1): not an answer: A generic category of compiler extension, not a named dependency injection framework.
+- component (×1): not an answer: A generic term; Dagger's @Component is an annotation, not a framework.
+- componentization (×1): not an answer: A software design concept, not a dependency injection framework.
+- composition (×1): not an answer: The composition root is a pattern, not a named dependency injection framework.
+- concurrency (×1): not an answer: A general computing concept, unrelated to dependency injection.
+- config (×1): not an answer: A generic term for configuration, not a named dependency injection framework.
+- constructor-injection (×1): not an answer: A dependency injection technique, not a named framework.
+- consul-connect (×1): not an answer: HashiCorp Consul's service mesh feature, not a dependency injection framework.
+- container (×1): not an answer: A generic term; DI containers exist, but 'container' alone names no specific framework.
+- container-interop (×1): not an answer: A PHP interface standard for containers, not a framework that wires dependencies itself.
+- contribution (×1): not an answer: A generic term, not a named dependency injection framework.
+- convention-registration (×1): not an answer: A registration style used in some containers, not a named framework.
+- conventions (×1): not an answer: A generic term, not a named dependency injection framework.
+- coordinator-pattern (×1): not an answer: A navigation design pattern, not a dependency injection framework.
+- coordinators (×1): not an answer: A generic architectural term, not a named DI framework.
+- coroutine (×1): not an answer: A concurrency construct, not a dependency injection framework.
+- coroutines (×1): not an answer: A concurrency construct, not a dependency injection framework.
+- coroutines-android (×1): not an answer: A Kotlin concurrency library, not a dependency injection framework.
+- cors (×1): not an answer: A web security mechanism, unrelated to dependency injection.
+- csharp (×1): not an answer: A programming language, not a dependency injection framework.
+- dagger-hilt (×1): **to the Inbox** as Dagger Hilt (leak): Hilt is a named Android dependency injection library built on Dagger, documented by Google and the Dagger project.
+- dart (×1): not an answer: A programming language, not a dependency injection framework.
+- data-binding (×1): not an answer: A UI binding technique, not dependency injection.
+- databinding (×1): not an answer: A UI binding technique, not dependency injection.
+- ddd (×1): not an answer: Domain-driven design, a software design approach rather than a DI framework.
+- debug (×1): not an answer: A generic activity, not a dependency injection framework.
+- decompile (×1): not an answer: A reverse-engineering activity, not a dependency injection framework.
+- decoration (×1): not an answer: A generic pattern term, not a named dependency injection framework.
+- decoration-extensions (×1): not an answer: Not a named dependency injection framework.
+- decorators (×1): not an answer: A language feature or pattern, not a dependency injection framework.
+- deepkit (×1): **to the Inbox** as Deepkit (heisenbug): Deepkit is a named TypeScript framework whose built-in dependency injection container is documented in its official docs.
+- dependency (×1): not an answer: A generic term, not a named dependency injection framework.
+- dependency-graph (×1): not an answer: A generic concept, not a named dependency injection framework.
+- dependency-injection (×1): not an answer: The general concept itself, not a named framework.
+- dependency-management (×1): not an answer: A generic concept, not a named dependency injection framework.
+- design-patterns (×1): not an answer: A generic topic, not a named dependency injection framework.
+- di (×1): not an answer: An abbreviation for the general concept, not a named framework.
+- di-container (×1): not an answer: A generic term for a concept, not a named framework.
+- di-framework (×1): not an answer: A generic term, not a named framework.
+- di-ioc-container (×1): not an answer: A generic description of the pattern, not a named framework.
+- dio (×1): not an answer: Dio is a Dart HTTP client, not a dependency injection framework.
+- dto (×1): not an answer: A data transfer object is a design pattern, not a framework.
+- echo-framework (×1): not an answer: Echo is a Go web framework without built-in dependency injection.
+- ecosyste.ms (×1): not an answer: A package and project metadata service, not a DI framework.
+- effect (×1): not an answer: Too generic as typed to identify a specific named DI framework with confidence.
+- encryption-decryption (×1): not an answer: A cryptographic concept, not a framework.
+- enterprise (×1): not an answer: A generic word, not a named framework.
+- error-handling (×1): not an answer: A programming concept, not a framework.
+- event-bus (×1): not an answer: A messaging pattern, not a dependency injection framework.
+- example (×1): not an answer: Not a named framework.
+- express (×1): not an answer: Express.js is a web framework with no built-in dependency injection.
+- faas (×1): not an answer: Function as a service is a cloud model, not a DI framework.
+- factories (×1): not an answer: A design pattern, not a named framework.
+- flask (×1): not an answer: Flask is a Python microframework with no built-in dependency injection.
+- flask-application (×1): not an answer: A generic term for an app built with Flask, not a DI framework.
+- flask-restful (×1): not an answer: A Flask extension for REST APIs, not a dependency injection framework.
+- flow (×1): not an answer: Too generic and not a DI framework.
+- flutter (×1): not an answer: Flutter is a UI toolkit, not a dependency injection framework.
+- flutter-boilerplate (×1): not an answer: A project template, not a DI framework.
+- foal (×1): **to the Inbox** as FoalTS (heisenbug): FoalTS is a TypeScript Node framework with built-in dependency injection via services.
+- foalts (×1): already added to the Inbox earlier in this run: FoalTS is a TypeScript Node framework with built-in dependency injection via services.
+- foalts-cli (×1): not an answer: The FoalTS command-line tool scaffolds projects and does not itself wire dependencies.
+- framework (×1): not an answer: A generic word, not a named framework.
+- framework-agnostic (×1): not an answer: A design property, not a named framework.
+- framework-javascript (×1): not an answer: Generic phrase, not a named DI framework.
+- fx (×1): **to the Inbox** as Fx (leak): Uber's Fx (uber-go/fx) is a Go dependency injection framework.
+- game (×1): not an answer: Generic word, not a DI framework.
+- game-dev (×1): not an answer: Generic term, not a DI framework.
+- game-development (×1): not an answer: Generic term, not a DI framework.
+- gamedev (×1): not an answer: Generic term, not a DI framework.
+- generate (×1): not an answer: Generic verb, not a DI framework.
+- get (×1): not an answer: Generic word; the named library is GetX, not plain get.
+- getx (×1): **to the Inbox** as GetX (heisenbug): GetX is a Flutter/Dart package whose Get.put and Get.find provide service-style dependency injection.
+- go (×1): not an answer: Names a language, not a DI framework.
+- golang (×1): not an answer: Names a language, not a DI framework.
+- gradle-plugin (×1): not an answer: A build-tool plugin type, not a named DI framework.
+- graph (×1): not an answer: Generic data structure, not a DI framework.
+- graph-generation (×1): not an answer: Generic concept, not a DI framework.
+- graphql (×1): not an answer: Query language, not a DI framework.
+- graphql-server (×1): not an answer: Generic kind of server, not a DI framework.
+- graphviz (×1): not an answer: Graph visualization tool, not a DI framework.
+- grpc (×1): not an answer: RPC framework, not a DI framework.
+- grpc-gateway (×1): not an answer: API proxy tool, not a DI framework.
+- grpc-server (×1): not an answer: Generic kind of server, not a DI framework.
+- hacktoberfest (×1): not an answer: An event, not a DI framework.
+- high-performance (×1): not an answer: Generic phrase, not a DI framework.
+- hilt-android (×1): **to the Inbox** as Hilt (npe): Dagger Hilt is an Android dependency injection library built on Dagger.
+- http (×1): not an answer: Network protocol, not a DI framework.
+- http-server (×1): not an answer: Generic kind of server, not a DI framework.
+- http2 (×1): not an answer: HTTP/2 is a network protocol, not a dependency injection framework.
+- hyperf (×1): **to the Inbox** as Hyperf (leak): Hyperf is a PHP coroutine framework with a built-in DI container (hyperf/di).
+- initialization (×1): not an answer: A general programming concept, not a named framework.
+- inject (×1): not an answer: Too generic to name a specific DI framework.
+- injection (×1): not an answer: A general pattern term, not a named framework.
+- injection-container (×1): not an answer: A generic category of tool, not a named framework.
+- intellij-plugin (×1): not an answer: A plugin type for an IDE, not a DI framework.
+- interception (×1): not an answer: A general concept, not a named DI framework.
+- interceptor (×1): not an answer: A general pattern term, not a named DI framework.
+- interface-oriented (×1): not an answer: A design style, not a named framework.
+- internationalization (×1): not an answer: Localization concept, unrelated to dependency injection.
+- inversion-of-control (×1): not an answer: A design principle, not a named framework.
+- ioc (×1): not an answer: An abbreviation for a principle, not a specific named framework.
+- ioc-container (×1): not an answer: A generic category, not a named framework.
+- ios (×1): not an answer: Apple's mobile operating system, not a DI framework.
+- iris (×1): not an answer: Iris is a Go web framework with no dependency injection focus.
+- jakarta-inject (×1): **to the Inbox** as Jakarta Inject (leak): Jakarta Dependency Injection is the standard Java DI API, the successor to JSR 330.
+- java (×1): not an answer: A programming language, not a DI framework.
+- javascript (×1): not an answer: A programming language, not a DI framework.
+- javax-inject (×1): **to the Inbox** as javax.inject (race): javax.inject is the original Java DI API from JSR 330, now the legacy name for Jakarta Inject.
+- jetpack-compose (×1): not an answer: A UI toolkit, not a DI framework.
+- jmx (×1): not an answer: Java Management Extensions for monitoring, not dependency injection.
+- json (×1): not an answer: A data format, not a DI framework.
+- json-rpc (×1): not an answer: A remote procedure call protocol, not a DI framework.
+- jsr-330 (×1): **to the Inbox** as JSR 330 (race): JSR 330 is the Java specification for dependency injection annotations.
+- jwt (×1): not an answer: JWT is a token standard for authentication, not a dependency injection framework.
+- koa (×1): not an answer: Koa is a Node.js web framework and does not provide dependency injection.
+- kotlin (×1): not an answer: Kotlin is a programming language, not a dependency injection framework.
+- kotlin-android (×1): not an answer: Kotlin for Android is a language and platform combination, not a dependency injection framework.
+- kotlin-multiplatform (×1): not an answer: Kotlin Multiplatform is a language feature for cross-platform code, not a dependency injection framework.
+- ktor (×1): not an answer: Ktor is a Kotlin web framework, and its dependency injection comes from integrations such as Koin rather than Ktor itself.
+- kubernetes (×1): not an answer: Kubernetes is a container orchestration system, not a dependency injection framework.
+- laravel (×1): **to the Inbox** as Laravel (leak): Laravel's service container is a documented PHP dependency injection container that performs constructor injection.
+- library (×1): not an answer: A library is a generic category of code, not a named dependency injection framework.
+- lifecycle-hooks (×1): not an answer: Lifecycle hooks are a general programming concept, not a named dependency injection framework.
+- lifetime-management (×1): not an answer: Lifetime management is a general concept, not a named dependency injection framework.
+- livedata (×1): not an answer: LiveData is an Android observable data holder class, not a dependency injection framework.
+- logger (×1): not an answer: A logger is a generic logging component, not a dependency injection framework.
+- logging (×1): not an answer: Logging is a general concept, not a dependency injection framework.
+- loopback (×1): **to the Inbox** as LoopBack (heisenbug): LoopBack 4, a Node.js framework, includes a built-in IoC container with @inject-based dependency injection as documented.
+- loose-coupling (×1): not an answer: Loose coupling is a design principle, not a named dependency injection framework.
+- material-components (×1): not an answer: Material Components is a UI component library, not a dependency injection framework.
+- material-design (×1): not an answer: Material Design is a visual design system, not a dependency injection framework.
+- mcp (×1): not an answer: MCP is the Model Context Protocol for connecting AI models to tools, not a dependency injection framework.
+- mcp-server (×1): not an answer: An MCP server is a Model Context Protocol component, not a dependency injection framework.
+- metrics (×1): not an answer: Metrics is a general monitoring concept, not a dependency injection framework.
+- microapp (×1): not an answer: A microapp is a general architectural term, not a dependency injection framework.
+- microservice (×1): not an answer: A microservice is an architectural style, not a dependency injection framework.
+- microservices (×1): not an answer: Microservices is an architectural style, not a dependency injection framework.
+- microsoft-extensions (×1): the model's name 'Microsoft.Extensions.DependencyInjection' is already in the bank: Microsoft.Extensions.DependencyInjection is Microsoft's documented built-in dependency injection library for .NET.
+- microsoft-practices (×1): not an answer: Names an organisation (Microsoft patterns & practices) rather than a specific DI framework, though it produced Unity.
+- middleware (×1): not an answer: A general category of software, not a dependency injection framework.
+- miniprofiler (×1): not an answer: A performance profiler for web requests, not a dependency injection framework.
+- mobile (×1): not an answer: A general category, not a dependency injection framework.
+- mobx (×1): not an answer: A reactive state management library, not a dependency injection framework.
+- mock (×1): not an answer: A test-double concept or mocking library, not a dependency injection framework.
+- modular (×1): not an answer: An adjective describing a design style, not a named framework.
+- modularization (×1): not an answer: A design practice, not a named dependency injection framework.
+- module (×1): not an answer: A generic term; Guice's modules are configuration units, not a named framework.
+- modulith (×1): not an answer: An architectural style (modular monolith); Spring Modulith is not a dependency injection framework.
+- mongodb (×1): not an answer: A document database, not a dependency injection framework.
+- monitoring (×1): not an answer: A general practice, not a dependency injection framework.
+- monkey (×1): not an answer: Not a dependency injection framework.
+- msgpack (×1): not an answer: A binary serialization format, not a dependency injection framework.
+- multer (×1): not an answer: A Node.js multipart upload middleware, not a dependency injection framework.
+- mvc (×1): not an answer: An architectural pattern, not a dependency injection framework.
+- mvvm (×1): not an answer: An architectural pattern, not a dependency injection framework.
+- mvvm-android (×1): not an answer: An architectural pattern applied to Android, not a dependency injection framework.
+- mvvm-architecture (×1): not an answer: An architectural pattern, not a dependency injection framework.
+- mvvm-c (×1): not an answer: An architectural pattern combining MVVM with coordinators, not a dependency injection framework.
+- mvvm-coordinator (×1): not an answer: An architectural pattern, not a dependency injection framework.
+- mvvm-pattern (×1): not an answer: An architectural pattern, not a dependency injection framework.
+- mysql (×1): not an answer: A relational database, not a dependency injection framework.
+- navigation (×1): not an answer: A general concept or UI component, not a dependency injection framework.
+- net7 (×1): not an answer: Refers to .NET 7, a runtime version, not a dependency injection framework.
+- netcore (×1): not an answer: .NET Core is a general runtime, not a named DI framework, though it ships a built-in DI container.
+- netcore-vue (×1): not an answer: Not a named DI framework; it is a combination of .NET Core and Vue.js.
+- netcore-webapi (×1): not an answer: Not a named DI framework; it refers to a web API project template on .NET Core.
+- netstandard (×1): not an answer: .NET Standard is an API specification, not a DI framework.
+- nette (×1): **to the Inbox** as Nette DI (race): Nette is a PHP framework whose DI container wires dependencies by injection, though few players would know it.
+- nette-framework (×1): the model's name 'Nette DI' is **in the Inbox only: still rejected in play**: The Nette Framework's DI component is a named PHP dependency injection container.
+- node (×1): not an answer: Node.js is a JavaScript runtime, not a DI framework.
+- nodejs (×1): not an answer: Node.js is a JavaScript runtime, not a DI framework.
+- nodejs-api (×1): not an answer: Refers to the Node.js API, which is not a DI framework.
+- nodejs-framework (×1): not an answer: Too generic to name a specific DI framework; Node.js itself is a runtime.
+- nomad (×1): not an answer: HashiCorp Nomad is a workload scheduler, not a DI framework.
+- object-oriented (×1): not an answer: A programming paradigm, not a named DI framework.
+- observability (×1): not an answer: A concept about monitoring systems, not a DI framework.
+- oop (×1): not an answer: Object-oriented programming is a paradigm, not a DI framework.
+- open-source (×1): not an answer: A software licensing concept, not a DI framework.
+- open-telemetry (×1): not an answer: OpenTelemetry is an observability toolkit, not a DI framework.
+- openapi (×1): not an answer: OpenAPI is an API description specification, not a DI framework.
+- opentelemetry (×1): not an answer: OpenTelemetry is an observability toolkit, not a DI framework.
+- opentracing (×1): not an answer: OpenTracing is a distributed tracing API, not a DI framework.
+- orm (×1): not an answer: Object-relational mapping is a database technique, not a DI framework.
+- out-of-box-experience (×1): not an answer: A UX concept, not a DI framework.
+- package (×1): not an answer: A generic software unit, not a named DI framework.
+- paging-library (×1): not an answer: A generic category of UI or data library, not a named DI framework.
+- performance (×1): not an answer: A general quality attribute, not a DI framework.
+- php (×1): not an answer: PHP is a programming language, not a DI framework.
+- platform (×1): not an answer: A generic word, not a named DI framework.
+- platform-independent (×1): not an answer: A generic adjective, not a named DI framework.
+- postgresql (×1): not an answer: A database, not a DI framework.
+- prism (×1): not an answer: Primarily an MVVM application framework, not a DI framework.
+- prometheus (×1): not an answer: A monitoring system, not a DI framework.
+- protobuf (×1): not an answer: A serialization format, not a DI framework.
+- protocol-oriented (×1): not an answer: A programming paradigm, not a named DI framework.
+- provider (×1): **to the Inbox** as Provider (leak): The Flutter provider package is documented as a dependency injection wrapper around InheritedWidget.
+- psr-11 (×1): not an answer: A PHP container interface standard, not a named framework that wires dependencies.
+- psr-14 (×1): not an answer: A PHP event dispatcher standard, not a DI framework.
+- psr-15 (×1): not an answer: A PHP HTTP middleware standard, not a DI framework.
+- psr-7 (×1): not an answer: A PHP HTTP message interface standard, not a DI framework.
+- python (×1): not an answer: A programming language, not a DI framework.
+- python-2 (×1): not an answer: A programming language version, not a DI framework.
+- python-3 (×1): not an answer: A programming language version, not a DI framework.
+- python3 (×1): not an answer: A programming language version, not a DI framework.
+- quartz-net (×1): not an answer: A job scheduling library, not a DI framework.
+- rabbitmq (×1): not an answer: A message broker, not a DI framework.
+- rbac (×1): not an answer: An access control model, not a DI framework.
+- rbac-roles (×1): not an answer: An access control concept, not a DI framework.
+- react (×1): not an answer: A UI library, not a DI framework.
+- reactive (×1): not an answer: A programming paradigm, not a named DI framework.
+- redis (×1): not an answer: A data store, not a DI framework.
+- repository (×1): not an answer: A design pattern, not a named DI framework.
+- rest (×1): not an answer: An architectural style, not a DI framework.
+- rest-api (×1): not an answer: A style of web API, not a dependency injection framework.
+- retrofit2 (×1): not an answer: Retrofit is an HTTP client library, not a dependency injection framework.
+- room (×1): not an answer: Android Room is a persistence library for SQLite.
+- roslyn (×1): not an answer: Roslyn is the .NET compiler platform, not a dependency injection framework.
+- roslyn-generator (×1): not an answer: Not a named dependency injection framework.
+- router (×1): not an answer: A generic networking or routing component, not a dependency injection framework.
+- routes (×1): not an answer: A generic term for URL routes, not a dependency injection framework.
+- rpc (×1): not an answer: Remote procedure call is a communication pattern, not a dependency injection framework.
+- rpc-framework (×1): not an answer: A generic category of remote call frameworks, not a dependency injection framework.
+- runnable-jar (×1): not an answer: A Java packaging format, not a dependency injection framework.
+- rxjs (×1): not an answer: RxJS is a reactive programming library, not a dependency injection framework.
+- rxswift (×1): not an answer: RxSwift is a reactive programming library, not a dependency injection framework.
+- scala (×1): not an answer: Scala is a programming language, not a dependency injection framework.
+- scalajs (×1): not an answer: Scala.js is a compiler to JavaScript, not a dependency injection framework.
+- scanning (×1): not an answer: A generic term, not a named dependency injection framework.
+- schema (×1): not an answer: A generic term for data structure definitions, not a dependency injection framework.
+- scrutor (×1): **to the Inbox** as Scrutor (race): Scrutor is a .NET library that extends Microsoft's dependency injection container with assembly scanning and registration.
+- sdk (×1): not an answer: A generic software development kit term, not a dependency injection framework.
+- security (×1): not an answer: A generic concept, not a dependency injection framework.
+- sembast (×1): not an answer: Sembast is a NoSQL database for Dart and Flutter, not a dependency injection framework.
+- separation-of-concerns (×1): not an answer: A design principle, not a dependency injection framework.
+- serialization (×1): not an answer: A generic data conversion process, not a dependency injection framework.
+- serializer (×1): not an answer: A generic data conversion component, not a dependency injection framework.
+- serilog (×1): not an answer: Serilog is a .NET logging library, not a dependency injection framework.
+- serverless (×1): not an answer: A generic cloud computing model, not a dependency injection framework.
+- serverless-framework (×1): not an answer: A serverless deployment tool, not a dependency injection framework.
+- service (×1): not an answer: A generic word, not a named DI framework.
+- service-locator (×1): not an answer: A design pattern, not a named framework.
+- service-locator-pattern (×1): not an answer: A design pattern, not a named framework.
+- service-proxy (×1): not an answer: A generic networking or proxy term, not a DI framework.
+- sessions (×1): not an answer: A web session concept, not a DI framework.
+- silex (×1): not an answer: A PHP microframework whose DI comes from Pimple; unsure it qualifies as a DI framework itself.
+- simplicity (×1): not an answer: A generic word, not a DI framework.
+- singleton (×1): not an answer: A design pattern, not a named framework.
+- singleton-service (×1): not an answer: A generic pattern-like term, not a named framework.
+- skydoves (×1): not an answer: A developer's GitHub handle, not a DI framework.
+- smali (×1): not an answer: A bytecode assembler for Android, not a DI framework.
+- socket-io (×1): not an answer: A real-time communication library, not a DI framework.
+- solid (×1): not an answer: Refers to SOLID principles or a generic word, not a DI framework.
+- solid-principles (×1): not an answer: Design principles, not a named DI framework.
+- source-generators (×1): not an answer: A compiler feature, not a DI framework.
+- spring-boot (×1): **to the Inbox** as Spring Boot (npe): A Java framework built on the Spring IoC container, which wires dependencies by injection.
+- sql (×1): not an answer: A query language, not a DI framework.
+- sqlc (×1): not an answer: A SQL-to-code generator, not a DI framework.
+- sqlsugar (×1): not an answer: A .NET ORM, not a DI framework.
+- sqlsugarcore (×1): not an answer: A .NET ORM, not a DI framework.
+- stamps (×1): not an answer: A generic word, not a DI framework.
+- state-management (×1): not an answer: A generic concept, not a DI framework.
+- strongloop (×1): not an answer: A Node.js API company and framework (LoopBack), not a DI framework.
+- swagger (×1): not an answer: An API documentation tool, not a DI framework.
+- swagger-ui (×1): not an answer: API documentation UI, not a dependency injection framework.
+- swift (×1): not an answer: A programming language, not a dependency injection framework.
+- swiftui (×1): not an answer: Apple's declarative UI framework, not a dependency injection framework.
+- swoole (×1): not an answer: A PHP coroutine and async networking extension, not a dependency injection framework.
+- swow (×1): not an answer: A PHP coroutine runtime library, not a dependency injection framework.
+- symfony (×1): **to the Inbox** as Symfony (leak): Symfony's DependencyInjection component is a well-known PHP dependency injection container.
+- t4 (×1): not an answer: Text Template Transformation Toolkit for code generation, not a dependency injection framework.
+- tag (×1): not an answer: Too generic to name any dependency injection framework.
+- template (×1): not an answer: A generic term, not a named dependency injection framework.
+- tencent-cloud (×1): not an answer: A cloud services provider, not a dependency injection framework.
+- terraform (×1): not an answer: An infrastructure-as-code tool, not a dependency injection framework.
+- testing (×1): not an answer: A generic term, not a named dependency injection framework.
+- testing-framework (×1): not an answer: A generic category of software, not a named dependency injection framework.
+- therouter (×1): not an answer: Not a known dependency injection framework.
+- threadlocal (×1): not an answer: A Java thread-local storage class, not a dependency injection framework.
+- timber (×1): not an answer: An Android logging library, not a dependency injection framework.
+- trace (×1): not an answer: A generic term, not a named dependency injection framework.
+- travis (×1): not an answer: A continuous integration service, not a dependency injection framework.
+- tutorial (×1): not an answer: A generic term, not a named dependency injection framework.
+- typeorm (×1): not an answer: An object-relational mapper, not a dependency injection framework.
+- typescript (×1): not an answer: A programming language, not a dependency injection framework.
+- typescript-framework (×1): not an answer: A generic category, not a named dependency injection framework.
+- unit-testing (×1): not an answer: A testing practice, not a dependency injection framework.
+- unity3d (×1): not an answer: A game engine, not a dependency injection framework.
+- unity3d-plugin (×1): not an answer: A generic category, not a named dependency injection framework.
+- user-notifications (×1): not an answer: Not a dependency injection framework.
+- validator (×1): not an answer: Generic term, not a named dependency injection framework.
+- vecel (×1): not an answer: Misspelling of Vercel, which is a hosting platform, not a dependency injection framework.
+- viewbinding (×1): not an answer: Android view-access feature, not a dependency injection framework.
+- vue (×1): not an answer: Vue.js is a UI framework; it has provide/inject but is not a DI framework.
+- web (×1): not an answer: Too generic to be a named dependency injection framework.
+- web-framework (×1): not an answer: Generic category, not a named dependency injection framework.
+- websocket (×1): not an answer: Communication protocol, not a dependency injection framework.
+- worker-pool (×1): not an answer: Concurrency pattern, not a dependency injection framework.
+- workflows (×1): not an answer: Generic term, not a named dependency injection framework.
+- xamarin (×1): not an answer: Cross-platform mobile framework, not a dependency injection framework.
+- xcode (×1): not an answer: Apple IDE, not a dependency injection framework.
+- xxtea (×1): not an answer: Encryption cipher, not a dependency injection framework.
+- yokai (×1): not an answer: Japanese folklore creatures, not a dependency injection framework.
+- zenject (×1): **to the Inbox** as Zenject (leak): Zenject (now Extenject) is a dependency injection framework for Unity C# projects.

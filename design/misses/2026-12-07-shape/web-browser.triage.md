@@ -1,0 +1,134 @@
+# Missed-guess triage: web-browser.md (2026-12-07)
+
+## web-browser · Name a web browser
+
+- < System (×1): not an answer: Not a browser; a stray symbol and a generic word.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A string of letters, not a browser name.
+- Browser Extensions (×1): not an answer: Extensions are explicitly excluded.
+- BrowserChoice.eu (×1): not an answer: A website about the EU browser choice screen, not a browser.
+- CSS (×1): not an answer: A styling language, not a browser.
+- Chirp Internet (×1): **to the Inbox** (judge unsure) as Chirp Internet (heisenbug): I do not recognise this as a browser, so it needs review.
+- Client/server split web browsers (×1): not an answer: A architectural concept, not a named browser.
+- Comparison of web browsers (×1): not an answer: An article title, not a browser.
+- Content Management (×1): not an answer: A category of software, not a browser.
+- Cross-browser compatibility (×1): not an answer: A concept, not a browser.
+- Cross-platform web browsers (×1): not an answer: A category, not a named browser.
+- DOM 1 (×1): not an answer: A W3C specification level, not a browser.
+- DOM 2 (×1): not an answer: A W3C specification level, not a browser.
+- DOM 3 (×1): not an answer: A W3C specification level, not a browser.
+- Data Collection (×1): not an answer: A generic term, not a browser.
+- Download Managers (×1): not an answer: A category of software, not a browser.
+- DuckDuckGo Private Browser (×1): **to the Inbox** as DuckDuckGo Private Browser (race): A real privacy browser app published by DuckDuckGo.
+- GPL-2.0-or-later (×1): not an answer: A software license identifier, not a browser.
+- GPL-3.0-or-later (×1): not an answer: A software license identifier, not a browser.
+- HTML (×1): not an answer: A markup language, not a browser.
+- HTML 3 (×1): not an answer: A markup language version, not a browser.
+- IBM OS/2 (×1): not an answer: An operating system, not a browser.
+- Indexing Tools (×1): not an answer: A generic category, not a browser.
+- JPEG 2000 (×1): not an answer: An image format, not a browser.
+- JPEG XR (×1): not an answer: An image format, not a browser.
+- JavaScript (×1): not an answer: A programming language, not a web browser.
+- LGPL-2.1-or-later (×1): not an answer: A software license identifier, not a browser.
+- Link Checking Utilities (×1): not an answer: A section heading from a list page, not a browser.
+- List of augmented browsing software (×1): not an answer: A Wikipedia page title, not a browser.
+- List of pop-up blocking software (×1): not an answer: A Wikipedia page title, not a browser.
+- List of web browser performance tests (×1): not an answer: A Wikipedia page title about browser benchmarks, not a browser.
+- MSN TV (×1): **to the Inbox** (judge unsure) as MSN TV (race): A Microsoft web-access service and device line (formerly WebTV), which is borderline as a browser product.
+- Media Players (×1): not an answer: A generic software category, not a browser.
+- NPAPI (×1): not an answer: A browser plugin API, not a browser.
+- NT 3.5 (×1): not an answer: A Windows NT version, not a browser.
+- NT 4.0 (×1): not an answer: A Windows NT version, not a browser.
+- Other Resources (×1): not an answer: A page section heading, not a browser.
+- PHP (×1): not an answer: A server-side programming language, not a browser.
+- Phoenix/Firebird/Firefox (×1): the model's name 'Firefox' is already in the bank: A slash-joined string of Firefox's successive product names, all of which were the same browser.
+- Post your comment or question (×1): not an answer: Page text, not a browser.
+- Privacy & Cookies (×1): not an answer: Page text, not a browser.
+- RISC OS (×1): not an answer: An operating system, not a browser.
+- RSS/Atom Aggregators (×1): not an answer: A category of feed-reading software, not a browser.
+- SQL (×1): not an answer: A database query language, not a browser.
+- Screenshots of web browsers (×1): not an answer: A page heading about images, not a browser.
+- Search Engine Spiders (×1): not an answer: A category of web crawlers, not a browser.
+- Server Platforms (×1): not an answer: A generic category, not a browser.
+- Server Software (×1): not an answer: A generic category, not a browser.
+- Site Monitoring Services (×1): not an answer: A generic category of services, not a browser.
+- Software Components (×1): not an answer: A generic category, not a browser.
+- Spambots? (×1): not an answer: Spambots are bots that send spam, not a web browser.
+- SysAdmin (×1): not an answer: A system administrator is a job role, not a web browser.
+- This list may not reflect recent changes (×1): not an answer: This is page text, not a browser name.
+- URI (×1): not an answer: A URI is an identifier format, not a web browser.
+- Unclassified (×1): not an answer: This is a category label, not a web browser.
+- Usage share of web browsers (×1): not an answer: This is page text about statistics, not a browser name.
+- Validation Tools (×1): not an answer: This is a section heading, not a web browser.
+- Web Browsers (×1): not an answer: This is a generic category name, not a specific browser.
+- Web Proxy Auto-Discovery Protocol (×1): not an answer: This is a network protocol, not a web browser.
+- Web browsers by operating system (×1): not an answer: This is a Wikipedia-style page title, not a browser name.
+- artax.karlin.mff.cuni.cz/~mikulas/links/ (×1): the model's name 'Links' is already in the bank: This is the homepage URL for Links, the text-mode web browser by Mikulas Patocka.
+- audio player (×1): not an answer: An audio player is a media application type, not a web browser.
+- autism spectrum (×1): not an answer: This is a medical or psychological term, not a web browser.
+- browser wars (×1): not an answer: This is a historical rivalry concept, not a specific browser.
+- built nightly (×1): not an answer: This is a build-process phrase, not a web browser.
+- category (×1): not an answer: This is a generic word, not a web browser.
+- citation needed (×1): not an answer: This is Wikipedia page text, not a web browser.
+- dreamcastbrowsers.cjb.net/ (×1): not an answer: This is a site listing Dreamcast browsers, not a named browser itself.
+- dynamic lists (×1): not an answer: This is a generic data-structure phrase, not a web browser.
+- earth.google.com/ (×1): not an answer: This is the Google Earth site, which is a mapping application, not a web browser.
+- editing the page (×1): not an answer: This is a generic phrase or page text, not a web browser.
+- electronic literature (×1): not an answer: This is a literary genre, not a web browser.
+- elinks.or.cz/ (×1): the model's name 'ELinks' is already in the bank: This is the homepage for ELinks, a text-mode web browser and fork of Links.
+- failed verification (×1): not an answer: This is page text, not a web browser.
+- galeon.sourceforge.net/ (×1): the model's name 'Galeon' is already in the bank: This is the SourceForge page for Galeon, a GNOME web browser based on Mozilla Gecko.
+- graphical user interface (×1): not an answer: A generic UI concept, not a named browser.
+- helper application (×1): not an answer: A generic term for external programs, not a named browser.
+- improve it (×1): not an answer: Ordinary phrase, not a computing term or browser.
+- inline citations (×1): not an answer: A Wikipedia editing concept, not a browser.
+- internet suite (×1): not an answer: A generic category of software, not a specific browser product name.
+- killer application (×1): not an answer: A general term for a must-have program, not a browser.
+- kmeleon.sourceforge.net/ (×1): not an answer: A URL for K-Meleon's project site, not its product name.
+- layout engine (×1): not an answer: A browser component (engine), not a browser.
+- listed sources (×1): not an answer: Generic phrase from Wikipedia-style text, not a browser.
+- lynx.browser.org/ (×1): not an answer: A URL, not the product name Lynx.
+- open sourcing (×1): not an answer: A generic practice, not a browser.
+- operating system (×1): not an answer: A category of software, not a browser.
+- operating systems (×1): not an answer: A category of software, not a browser.
+- original research (×1): not an answer: A Wikipedia policy term, not a browser.
+- ostermiller.org/tulipchain/ (×1): not an answer: A URL for a non-browser project page, not a browser name.
+- reliable sources (×1): not an answer: A Wikipedia policy term, not a browser.
+- rendering engine (×1): not an answer: A browser component (engine), not a browser.
+- skip to content (×1): not an answer: Page text from a website's navigation link, not a browser.
+- software application (×1): not an answer: A generic category of software, not a named browser.
+- talk page (×1): not an answer: A wiki page type, not a browser.
+- user agents (×1): not an answer: A generic term for clients like browsers, not a named browser.
+- verifiably mention (×1): not an answer: Not a recognisable term or browser name.
+- w3m.sourceforge.net/ (×1): not an answer: A URL for w3m's project site, not its product name.
+- web browser (×1): not an answer: The generic category itself, not a named browser.
+- web browsers (×1): not an answer: The plural generic category, not a named browser.
+- web feed (×1): not an answer: A generic term for a syndication format, not a browser.
+- web page (×1): not an answer: A document, not a browser.
+- web server (×1): not an answer: Server software, not a browser.
+- web standards (×1): not an answer: Specifications, not a browser.
+- wii.nintendo.com/ (×1): **to the Inbox** as Wii Internet Channel (race): The built-in web browser on the Nintendo Wii console.
+- www.apple.com/safari/ (×1): the model's name 'Safari' is already in the bank: Apple's web browser.
+- www.dillo.org/ (×1): the model's name 'Dillo' is already in the bank: A lightweight open-source web browser.
+- www.gnome.org/projects/epiphany/ (×1): the model's name 'Epiphany' is already in the bank: The GNOME web browser, now called GNOME Web.
+- www.google.com/chrome (×1): the model's name 'Google Chrome' is already in the bank: Google's web browser.
+- www.konqueror.org/ (×1): the model's name 'Konqueror' is already in the bank: The KDE file manager and web browser.
+- www.lunascape.tv/ (×1): the model's name 'Lunascape' is already in the bank: A Windows browser that wraps several rendering engines.
+- www.microsoft.com/windows/ie/ (×1): the model's name 'Internet Explorer' is already in the bank: Microsoft's web browser.
+- www.moo.ca/moozilla (×1): **to the Inbox** (judge unsure) as Moozilla (heisenbug): I believe this was a Mac Mozilla-based browser, but I can't confirm it.
+- www.mozilla.com/firefox/ (×1): the model's name 'Firefox' is already in the bank: Mozilla's web browser.
+- www.mozilla.org/ (×1): the model's name 'Mozilla' is **in the Inbox only: still rejected in play**: This is the Mozilla organization's homepage, though 'Mozilla' was also an early browser suite name.
+- www.mozilla.org/products/firefox/ (×1): the model's name 'Firefox' is already in the bank: Mozilla's web browser.
+- www.mozilla.org/projects/bonecho/ (×1): **to the Inbox** as Bon Echo (heisenbug): The codename for an early Firefox 2 alpha.
+- www.mozilla.org/projects/camino/ (×1): the model's name 'Camino' is already in the bank: A macOS web browser based on Mozilla's Gecko engine.
+- www.mozilla.org/projects/firebird/ (×1): **to the Inbox** as Firebird (race): The early name for what became Firefox.
+- www.mozilla.org/projects/minefield/ (×1): **to the Inbox** as Minefield (race): The nightly build name for Firefox pre-releases.
+- www.netscape.com/ (×1): the model's name 'Netscape' is already in the bank: Netscape Navigator/Communicator, a historical web browser.
+- www.omnigroup.com/applications/omniweb/ (×1): the model's name 'OmniWeb' is already in the bank: A macOS web browser by The Omni Group.
+- www.openwave.com/us/ (×1): not an answer: A company name, not a browser product.
+- www.opera.com/ (×1): the model's name 'Opera' is already in the bank: A web browser by Opera Software.
+- www.playstation.com/ (×1): not an answer: A console brand, not a browser.
+- www.smartfox.org/ (×1): not an answer: A URL for SmartFoxServer, a multiplayer game server, not a web browser.
+- www.vapor.com/products/?prod=voyager (×1): not an answer: A URL with a query string, not a browser product name.
+- www.vigay.com/inet/frescospec.html (×1): not an answer: A URL to a spec page, not a browser product name.
+- www.webtv.com/ (×1): **to the Inbox** as WebTV (leak): WebTV was a historical browser and set-top internet service by Microsoft, though the guess is typed as a URL.
+- © Copyright 2026 (×1): not an answer: Page footer text, not a browser.

@@ -1,0 +1,219 @@
+# Missed-guess triage: time-series-database.md (2026-12-07)
+
+## time-series-database · Name a time-series database
+
+- @apavlo (×1): not an answer: A social-media handle for Andy Pavlo, a person, not a database.
+- Actions CI/CD and automation (×1): not an answer: Web page navigation text, not a database.
+- All Features (×1): not an answer: Web page navigation text, not a database.
+- Apache License 2.0 (×1): not an answer: A software license, not a database.
+- Apache Pinot (×1): not an answer: A real-time OLAP datastore for analytics, not designed primarily for timestamped measurements.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Web page navigation text, not a database.
+- Build Build with Copilot (×1): not an answer: Web page navigation text, not a database.
+- Build with Copilot (×1): not an answer: Web page navigation text, not a database.
+- Business insights (×1): not an answer: Web page navigation text, not a database.
+- Businesses By Stage Enterprises (×1): not an answer: Web page navigation text, not a database.
+- By Industry Healthcare (×1): not an answer: Web page navigation text, not a database.
+- CMU DB (×1): not an answer: The Carnegie Mellon database research group, not a database.
+- Code Quality Quality analysis (×1): not an answer: Web page navigation text, not a database.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Web page navigation text, not a database.
+- Code of conduct (×1): not an answer: Web page link text, not a database.
+- Codespaces Cloud development environments (×1): not an answer: Web page navigation text, not a database.
+- Community Forum (×1): not an answer: Web page navigation text, not a database.
+- Company About (×1): not an answer: Web page navigation text, not a database.
+- Content License (×1): not an answer: Web page link text, not a database.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Web page navigation text, not a database.
+- Creative Commons Attribution 4.0 International License (×1): not an answer: A content license, not a database.
+- Custom properties (×1): not an answer: Web page navigation text, not a database.
+- Customer Stories (×1): not an answer: Web page navigation text, not a database.
+- Customer support (×1): not an answer: Web page navigation text, not a database.
+- Customize Copilot (×1): not an answer: Web page navigation text, not a database.
+- Delta encoding Differential backup (×1): not an answer: Backup and compression techniques, not a database or storage system.
+- Developer articles (×1): not an answer: Website page text, not a database.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a database.
+- Differential backup (×1): not an answer: A backup method, not a database or storage system.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a database.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a database.
+- Events & webinars (×1): not an answer: Website page text, not a database.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a database.
+- Feeling Responsive (×1): not an answer: Not a database; likely a web or UI phrase.
+- Financial services (×1): not an answer: An industry category, not a database.
+- Fork 81 (×1): not an answer: GitHub UI counter text, not a database.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Product marketing text, not a database.
+- GitHub Repository hosting (×1): not an answer: Describes a service category, not a database.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a database.
+- GitHub Status (×1): not an answer: A status page, not a database.
+- Github topic (×1): not an answer: A GitHub navigation label, not a database.
+- Icons by Daniel Bruce (×1): not an answer: Icon attribution text, not a database.
+- Informix TimeSeries (×1): **to the Inbox** as Informix TimeSeries (race): IBM Informix's built-in time-series data feature for timestamped measurements.
+- Issues 22 (×1): not an answer: GitHub UI counter text, not a database.
+- Jekyll Compress HTML (×1): not an answer: A Jekyll plugin for HTML compression, not a database.
+- Kx kdb+ (×1): the model's name 'kdb+' is already in the bank: KX Systems' kdb+ is a column-oriented time-series database widely used in finance.
+- List of Time Series Databases (×1): not an answer: A list page, not a database.
+- List of Time Series Databases by Preetam Jinka (×1): not an answer: A list page, not a database.
+- M3 (×1): **to the Inbox** as M3 (race): M3, Uber's open-source metrics platform with the M3DB time-series database.
+- Manage cookies (×1): not an answer: Cookie settings UI text, not a database.
+- NoSQL Wide Column Stores (×1): not an answer: This is a category heading, not a named database.
+- OnDataEngineering (×1): not an answer: This is a website or blog name, not a time-series database.
+- Open Source Time Series DB Comparison (×1): not an answer: This is a page title describing a comparison, not a database.
+- Operational historian (×1): not an answer: This is a generic product category, not a named instance.
+- Pinglei Guo (×1): not an answer: This is a person's name.
+- Preetam Jinka (×1): not an answer: This is a person's name.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is website page text about support plans.
+- Privacy and Cookie Policy (×1): not an answer: This is website page text.
+- Pull requests 10 (×1): not an answer: This is GitHub UI text.
+- README (×1): not an answer: This is a file name, not a database.
+- RSS (×1): not an answer: This is a feed format, not a database.
+- Report repository (×1): not an answer: This is UI text, not a named system.
+- Resource center (×1): not an answer: This is website navigation text.
+- Resources Learn & Connect Documentation (×1): not an answer: This is website navigation text.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is website feature text.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is website feature text.
+- Security and quality (×1): not an answer: This is website navigation text.
+- See all industries (×1): not an answer: This is website UI text.
+- Server Side Public License (×1): not an answer: This is a software license, not a database.
+- Sign up (×1): not an answer: This is website UI text.
+- Site Info (×1): not an answer: This is website UI text.
+- Skip to content (×1): not an answer: This is website accessibility text.
+- Small and medium teams (×1): not an answer: This is website page text.
+- Star 888 (×1): not an answer: This is GitHub UI text.
+- Support Customer support (×1): not an answer: This is website navigation text.
+- Tech Categories (×1): not an answer: Page navigation text, not a database.
+- Tech Vendors (×1): not an answer: Page navigation text, not a database.
+- Trending repos (×1): not an answer: GitHub page text, not a database.
+- Trust Center (×1): not an answer: Page navigation text, not a database.
+- Ultimate-TSDB-Comparison (×1): not an answer: A comparison document or repo name, not a database.
+- View all files (×1): not an answer: GitHub page text, not a database.
+- Why GitHub (×1): not an answer: GitHub page text, not a database.
+- action.yml (×1): not an answer: A GitHub Actions file name, not a database.
+- anomaly detection (×1): not an answer: A technique, not a named storage system.
+- awesome (×1): not an answer: A generic word for curated lists, not a database.
+- awesome big data (×1): not an answer: A curated list, not a database.
+- awesome db (×1): not an answer: A curated list, not a database.
+- awesome-list (×1): not an answer: A generic term for curated lists, not a database.
+- awesome-time-series-database (×1): not an answer: A curated list of time-series databases, not a database itself.
+- compression algorithms (×1): not an answer: A category of techniques, not a named system.
+- data (×1): not an answer: Too generic to name a specific database.
+- data historians (×1): not an answer: A category of industrial systems, not a single named instance.
+- data retention (×1): not an answer: A policy concept, not a database.
+- data science (×1): not an answer: A field of study, not a database.
+- database (×1): not an answer: Generic term, not a named instance.
+- database engine (×1): not an answer: Generic term, not a named instance.
+- dbdb.io (×1): not an answer: A reference website cataloguing databases, not a database.
+- deep learning (×1): not an answer: A machine learning field, not a database.
+- delta encoding (×1): not an answer: A compression technique, not a named system.
+- docs (×1): not an answer: Generic word for documentation, not a database.
+- editorconfig (×1): not an answer: An editor-settings file format, not a database.
+- eslintrc.js (×1): not an answer: A linter config file, not a database.
+- github (×1): not an answer: A code hosting platform, not a time-series database.
+- gitignore (×1): not an answer: A Git ignore file, not a database.
+- hack (×1): not an answer: A programming language or slang, not a time-series database.
+- here (×1): not an answer: Not a database; a word, not a named system.
+- http://akumuli.org/ (×1): the model's name 'Akumuli' is already in the bank: Akumuli is a named time-series database built for timestamped metrics.
+- http://basho.com/products/riak-ts/ (×1): the model's name 'Riak TS' is already in the bank: Riak TS is Basho's time-series variant of the Riak database.
+- http://blueflood.io/ (×1): the model's name 'Blueflood' is already in the bank: Blueflood is a named, distributed time-series storage system for metrics.
+- http://gnocchi.xyz/ (×1): the model's name 'Gnocchi' is already in the bank: Gnocchi is an OpenStack time-series database for metrics.
+- http://opennms.github.io/newts/ (×1): **to the Inbox** as Newts (heisenbug): Newts is a Cassandra-based time-series data store from OpenNMS.
+- http://siridb.net/ (×1): the model's name 'SiriDB' is already in the bank: SiriDB is a named time-series database designed for sensor data.
+- http://www.chronix.io/ (×1): the model's name 'Chronix' is already in the bank: Chronix is a named time-series database and storage project.
+- http://www.hawkular.org/ (×1): the model's name 'Hawkular Metrics' is already in the bank: Hawkular Metrics is a named time-series metrics storage component.
+- http://www.infiniflux.com/machbase/ (×1): **to the Inbox** as Machbase (heisenbug): Machbase is a named time-series DBMS from Infiniflux.
+- http://www.sitewhere.com/ (×1): not an answer: SiteWhere is an IoT application platform, not primarily a time-series database.
+- http://www.sitewhere.org/ (×1): not an answer: SiteWhere is an IoT application platform, not primarily a time-series database.
+- http://www.warp10.io/ (×1): the model's name 'Warp 10' is already in the bank: Warp 10 is a named time-series platform for sensor and geo data.
+- https://aws.amazon.com/cloudwatch/ (×1): **to the Inbox** as CloudWatch (leak): Amazon CloudWatch is a named AWS service that stores timestamped metrics.
+- https://axibase.com/ (×1): **to the Inbox** as Axibase Time Series Database (heisenbug): Axibase Time Series Database is a named time-series DBMS.
+- https://dalmatiner.io/ (×1): the model's name 'Dalmatiner DB' is already in the bank: Dalmatiner DB is a named time-series database for metrics.
+- https://db-engines.com/en/ranking/time+series+dbms (×1): not an answer: A ranking website listing databases, not a database itself.
+- https://github.com/BTrDB/btrdb-server (×1): the model's name 'BTrDB' is already in the bank: BTrDB is a named time-series database from Berkeley, the server repo for it.
+- https://github.com/ChronixDB/chronix.server (×1): the model's name 'Chronix' is already in the bank: Chronix Server is the server component of the Chronix time-series database.
+- https://github.com/Cistern/catena (×1): the model's name 'Catena' is already in the bank: Catena is a named Go time-series database project.
+- https://github.com/ClickHouse/ClickHouse (×1): not an answer: A real column-oriented analytics DBMS, but it is designed primarily for OLAP rather than timestamped measurements.
+- https://github.com/NationalSecurityAgency/timely (×1): the model's name 'Timely' is already in the bank: NSA's time-series database built on Apache Accumulo.
+- https://github.com/Netflix/atlas (×1): the model's name 'Netflix Atlas' is already in the bank: Netflix's in-memory dimensional time-series database.
+- https://github.com/Netflix/atlas/wiki/Overview (×1): the model's name 'Netflix Atlas' is already in the bank: Wiki overview page for Netflix's Atlas time-series database.
+- https://github.com/OpenNMS/newts/ (×1): the model's name 'Newts' is **in the Inbox only: still rejected in play**: OpenNMS's Cassandra-based time-series data store.
+- https://github.com/OpenTSDB/opentsdb (×1): the model's name 'OpenTSDB' is already in the bank: Well-known distributed time-series database built on HBase.
+- https://github.com/SiriDB/siridb-server (×1): the model's name 'SiriDB' is already in the bank: A time-series database server with its own query language.
+- https://github.com/VictoriaMetrics/VictoriaMetrics (×1): the model's name 'VictoriaMetrics' is already in the bank: Popular time-series database for metrics, Prometheus-compatible.
+- https://github.com/afcowie/vaultaire (×1): the model's name 'Vaultaire' is already in the bank: Haskell-based time-series data store by Andrew Cowie.
+- https://github.com/akumuli/Akumuli (×1): the model's name 'Akumuli' is already in the bank: Standalone time-series database for metrics and events.
+- https://github.com/apache/incubator-iotdb (×1): the model's name 'Apache IoTDB' is already in the bank: Apache time-series database designed for IoT data.
+- https://github.com/apache/incubator-pinot (×1): not an answer: Real-time OLAP datastore for user-facing analytics, not primarily a time-series database.
+- https://github.com/citusdata/citus (×1): not an answer: Distributed PostgreSQL extension, not designed primarily for timestamped measurements.
+- https://github.com/cortexproject/cortex (×1): the model's name 'Cortex' is already in the bank: Horizontally scalable long-term storage for Prometheus time-series metrics.
+- https://github.com/crate/crate (×1): not an answer: Distributed SQL database, not designed primarily for timestamped measurements.
+- https://github.com/criteo/biggraphite (×1): the model's name 'BigGraphite' is already in the bank: Criteo's Graphite-compatible time-series storage backed by Cassandra.
+- https://github.com/dalmatinerdb/dalmatinerdb (×1): the model's name 'DalmatinerDB' is already in the bank: Metrics time-series database built on ZFS-style storage ideas.
+- https://github.com/digitalocean/vulcan (×1): **to the Inbox** as Vulcan (heisenbug): DigitalOcean's Graphite-compatible metrics storage on Cassandra.
+- https://github.com/dustin/seriesly (×1): **to the Inbox** as Seriesly (heisenbug): Time-series database built on CouchDB by Dustin Sallings.
+- https://github.com/facebookarchive/beringei (×1): the model's name 'Beringei' is already in the bank: Facebook's in-memory time-series store, now archived.
+- https://github.com/facebookincubator/beringei (×1): the model's name 'Beringei' is already in the bank: Facebook's in-memory time-series store, moved to the incubator org.
+- https://github.com/filodb/FiloDB (×1): the model's name 'FiloDB' is already in the bank: Distributed time-series and event database on Cassandra and Spark.
+- https://github.com/gnocchixyz/gnocchi (×1): the model's name 'Gnocchi' is already in the bank: OpenStack time-series database service for storing metrics.
+- https://github.com/grafana/metrictank (×1): the model's name 'Metrictank' is already in the bank: Grafana's multi-tenant time-series store for Graphite data.
+- https://github.com/griddb/griddb (×1): the model's name 'GridDB' is already in the bank: Toshiba's in-memory database with a time-series container for IoT data.
+- https://github.com/hawkular/hawkular-metrics (×1): the model's name 'Hawkular Metrics' is already in the bank: Hawkular Metrics is a Cassandra-backed time-series metrics storage engine from the Hawkular project.
+- https://github.com/influxdata/influxdb (×1): the model's name 'InfluxDB' is already in the bank: InfluxDB is a widely used time-series database built for timestamped metrics and events.
+- https://github.com/kairosdb/kairosdb (×1): the model's name 'KairosDB' is already in the bank: KairosDB is a time-series database that runs on Cassandra and H2.
+- https://github.com/khronus/khronus (×1): the model's name 'Khronus' is already in the bank: Khronus is a time-series storage and aggregation service released by Mercado Libre.
+- https://github.com/lindb/lindb (×1): the model's name 'LinDB' is already in the bank: LinDB is an open-source time-series database for large-scale metrics.
+- https://github.com/m3db/m3 (×1): the model's name 'M3DB' is already in the bank: M3DB is Uber's distributed time-series database, part of the M3 metrics platform.
+- https://github.com/man-group/arctic (×1): the model's name 'Arctic' is already in the bank: Arctic is a high-performance time-series and tick data store built on MongoDB.
+- https://github.com/mattbostock/timbala (×1): **to the Inbox** (judge unsure) as https://github.com/mattbostock/timbala (heisenbug): I am not certain of this project, though it appears to be a Prometheus-compatible remote storage for time series.
+- https://github.com/mixer/uts (×1): **to the Inbox** (judge unsure) as https://github.com/mixer/uts (heisenbug): I do not recognise this project and cannot confirm it is a time-series store.
+- https://github.com/pinusdb/pinusdb (×1): **to the Inbox** (judge unsure) as https://github.com/pinusdb/pinusdb (heisenbug): I do not recognise this project and cannot confirm it is a time-series store.
+- https://github.com/pipelinedb/pipelinedb (×1): **to the Inbox** as PipelineDB (race): PipelineDB is a PostgreSQL-based streaming database originally focused on time-series aggregation.
+- https://github.com/prometheus/prometheus (×1): the model's name 'Prometheus' is already in the bank: Prometheus is a monitoring system with a built-in time-series database for timestamped metrics.
+- https://github.com/questdb/questdb (×1): the model's name 'QuestDB' is already in the bank: QuestDB is an open-source time-series database with SQL support.
+- https://github.com/rackerlabs/blueflood (×1): the model's name 'Blueflood' is already in the bank: Blueflood is Rackspace's multi-tenant time-series metrics storage system built on Cassandra.
+- https://github.com/richardartoul/tsdb-layer (×1): **to the Inbox** (judge unsure) as https://github.com/richardartoul/tsdb-layer (heisenbug): I am not certain of this repository, so it goes to review.
+- https://github.com/salesforce/Argus (×1): the model's name 'Argus' is **in the Inbox only: still rejected in play**: Argus is Salesforce's time-series monitoring and alerting platform.
+- https://github.com/senx/warp10-platform (×1): the model's name 'Warp 10' is already in the bank: Warp 10 is a geo-temporal time-series database and platform from SenX.
+- https://github.com/spotify/heroic (×1): the model's name 'Heroic' is already in the bank: Heroic is Spotify's scalable time-series database built on Cassandra and Elasticsearch.
+- https://github.com/srotya/sidewinder (×1): the model's name 'Sidewinder' is already in the bank: Sidewinder is an open-source time-series database from Srotya.
+- https://github.com/taosdata/TDengine (×1): the model's name 'TDengine' is already in the bank: TDengine is a time-series database designed for IoT and industrial measurements.
+- https://github.com/tgres/tgres (×1): the model's name 'Tgres' is already in the bank: Tgres is a Graphite-compatible time-series server written in Go.
+- https://github.com/thanos-io/thanos (×1): the model's name 'Thanos' is **in the Inbox only: still rejected in play**: Thanos is a set of components that provides long-term, scalable storage for Prometheus metrics.
+- https://github.com/timescale/timescaledb (×1): the model's name 'TimescaleDB' is already in the bank: TimescaleDB is a PostgreSQL extension designed for time-series data.
+- https://github.com/traildb/traildb (×1): **to the Inbox** (judge unsure) as https://github.com/traildb/traildb (heisenbug): TrailDB is a real system, but it stores user event trails rather than measurements, so it goes to review.
+- https://github.com/twosigma/flint (×1): not an answer: Flint is a Spark library for time-series analysis, not a database or storage system.
+- https://github.com/xephonhq/xephon-k (×1): the model's name 'Xephon-K' is already in the bank: Xephon-K is an open-source time-series database from Xephon HQ.
+- https://graphiteapp.org/ (×1): the model's name 'Graphite' is already in the bank: Graphite is a long-standing open-source time-series metrics database and graphing system.
+- https://iotdb.apache.org/ (×1): the model's name 'Apache IoTDB' is already in the bank: Apache IoTDB is an Apache project time-series database for IoT data.
+- https://kairosdb.github.io/ (×1): the model's name 'KairosDB' is already in the bank: KairosDB is an open-source time-series database built on Cassandra and other stores.
+- https://kx.com/discover/#time-series-database (×1): the model's name 'kdb+' is already in the bank: kdb+ from KX is a commercial time-series database widely used in finance.
+- https://my-netdata.io/ (×1): **to the Inbox** as Netdata (leak): Netdata is a real-time monitoring system built around its own time-series storage.
+- https://oss.oetiker.ch/rrdtool/ (×1): the model's name 'RRDtool' is already in the bank: RRDtool is a round-robin database for time-series data, by Tobias Oetiker.
+- https://oss.redislabs.com/redistimeseries (×1): **to the Inbox** as RedisTimeSeries (race): RedisTimeSeries is a Redis module for storing and querying time-series data.
+- https://prometheus.io/ (×1): the model's name 'Prometheus' is already in the bank: Prometheus is an open-source monitoring system with a dedicated time-series database.
+- https://signalfx.com (×1): **to the Inbox** (judge unsure) as SignalFx (race): SignalFx is a metrics monitoring company; unclear whether a named storage system is meant.
+- https://www.circonus.com (×1): **to the Inbox** (judge unsure) as Circonus (heisenbug): Circonus is a monitoring company whose time-series product (IRONdb) is named separately; the company page is not a named database.
+- https://www.circonus.com/solutions/time-series-database/ (×1): the model's name 'Circonus' is **in the Inbox only: still rejected in play**: Company solutions page for Circonus; the named time-series product would be IRONdb, not this page.
+- https://www.datadoghq.com/ (×1): not an answer: Datadog is a monitoring SaaS platform, not a named time-series database.
+- https://www.icinga.com/ (×1): not an answer: Icinga is a monitoring system, not primarily a time-series database.
+- https://www.librato.com/ (×1): **to the Inbox** (judge unsure) as Librato (race): Librato is a metrics SaaS company; unclear whether a named storage system is meant.
+- https://www.outlyer.com/ (×1): **to the Inbox** (judge unsure) as Outlyer (heisenbug): Outlyer appears to be a monitoring SaaS; I cannot tell if it names a time-series store.
+- https://www.serverdensity.com/ (×1): not an answer: Server Density is a server monitoring service, not a named time-series database.
+- https://www.tempoiq.com/ (×1): **to the Inbox** as TempoIQ (heisenbug): TempoIQ was a named time-series database and analytics service for sensor data.
+- https://www.timescale.com/ (×1): the model's name 'TimescaleDB' is already in the bank: TimescaleDB is a PostgreSQL extension for time-series data, from Timescale.
+- https://www.vividcortex.com/ (×1): not an answer: VividCortex is a database performance monitoring product, not a time-series database.
+- https://www.wavefront.com/ (×1): **to the Inbox** (judge unsure) as Wavefront (race): Wavefront was a metrics platform; the guess is a company page, not a clearly named database.
+- internet of things (×1): not an answer: A technology category, not a time-series database.
+- missing-value recovery (×1): not an answer: A data-processing concept, not a named database.
+- name (×1): not an answer: A generic word, not a database.
+- package.json (×1): not an answer: A Node.js project file, not a database.
+- pattern matching (×1): not an answer: A programming technique, not a database or storage system.
+- relational databases (×1): not an answer: A category of database, not a named instance.
+- tech categories (×1): not an answer: A generic phrase, not a named system.
+- time series (×1): not an answer: A data concept, not a named database.
+- time series databases (×1): not an answer: A category of database, not a named instance.
+- time-series (×1): not an answer: A data concept, not a named database.
+- timeseries-database (×1): not an answer: A generic category label, not a named system.
+- travis.yml (×1): not an answer: A CI configuration file, not a database.
+- tsdb (×1): **to the Inbox** as TSDB (npe): Prometheus's storage engine is named the TSDB, a storage system built for timestamped measurements.
+- tsdb-layer (×1): not an answer: A generic architectural layer, not a named database.
+- view (×1): not an answer: A database view or UI term, not a time-series store.
+- xephonhq (×1): **to the Inbox** (judge unsure) as XephonHQ (race): Appears to be a GitHub organisation behind time-series projects; unclear whether it names a database itself.
+- xephonhq.github.io/awesome-time-series-database/ (×1): not an answer: A URL to a curated list page, not a database.
+- yarn.lock (×1): not an answer: A package manager lockfile, not a database.
+- μts (×1): **to the Inbox** (judge unsure) as μts (heisenbug): Possibly a small time-series project, but I cannot verify it as a named database.

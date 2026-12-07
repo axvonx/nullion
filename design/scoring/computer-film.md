@@ -1,0 +1,35 @@
+# Scoring: computer-film (Name a film or TV series about computers or hackers)
+
+160 answers (Bit Flip and Works on my machine left out); 22 routed to Haiku (Jev confidence < 0.4). Head: familiarity >= {'off-by-one': 4.4, 'npe': 2.0}. Tail by evidence: strong (5000, 30, None), some (1500, 10, 20) (clicks/month, Stack Exchange questions, distro families); Hacker News people {'strong': 99, 'some': 18}.
+
+| tier | new | bank today | of the new, confirmed lines that disagree |
+|---|---|---|---|
+| off-by-one | 9 (6%) | 4 | 0 |
+| npe | 52 (32%) | 23 | 0 |
+| leak | 44 (28%) | 46 | 0 |
+| race | 25 (16%) | 59 | 0 |
+| heisenbug | 30 (19%) | 28 | 0 |
+
+Same tier as today: 65/160 (41%).
+
+## Off-by-one (9)
+
+The Matrix 6.1 [118312c 0q 1f 0s 0p], The Social Network 5.1 [219619c 2146q 0f 0s 0p], Tron 5.1 [525c 0q 1f 0s 0p], Mr. Robot 5.0 [49151c 0q 0f 0s 0p], 2001: A Space Odyssey 5.0* [128327c 0q 0f 0s 0p], Hackers 4.9 [24565c 0q 0f 0s 0p], Silicon Valley 4.8 [43968c 0q 0f 0s 0p], WarGames 4.8 [31551c 0q 1f 82s 0p], The Imitation Game 4.6 [98c 0q 0f 0s 0p]
+
+## Null pointer exception (52)
+
+The IT Crowd 4.3 [34367c 0q 0f 0s 0p], Ready Player One 4.3 [54965c 0q 0f 0s 0p], I, Robot 4.0* [335798c 0q 0f 0s 0p], Westworld 4.0* [64495c 0q 0f 0s 0p], Ghost in the Shell 4.0* [24965c 0q 1f 0s 0p], Swordfish 3.0 [13337c 0q 1f 0s 0p], A.I. Artificial Intelligence 3.0* [64770c 0q 0f 0s 0p], Ex Machina 3.0* [61850c 0q 0f 0s 0p], The Net 3.0* [878c 0q 0f 0s 0p], Devs 2.9 [33041c 0q 1f 0s 0p], Scorpion 2.8 [17880c 0q 0f 0s 0p], Blackhat 2.7 [13268c 0q 1f 0s 0p], Cyberpunk: Edgerunners 2.7 [205466c 0q 0f 0s 0p], Upload 2.6 [24124c 0q 3f 0s 0p], Her 2.5 [56864c 0q 0f 0s 0p], The Mitchells vs. the Machines 2.5 [18127c 0q 0f 0s 0p], The Animatrix 2.5 [18936c 0q 0f 0s 0p], Johnny Mnemonic 2.5 [18075c 0q 0f 0s 0p], Free Guy 2.4 [37074c 0q 0f 0s 0p], Weird Science 2.4 [22619c 0q 0f 0s 0p], Upgrade 2.4 [22470c 0q 1f 0s 0p], Sword Art Online 2.4 [6463c 0q 0f 0s 0p], Who Am I 2.3 [3686c 16q 1f 0s 0p], Transcendence 2.3 [21270c 0q 0f 0s 0p], M3GAN 2.2 [48232c 0q 0f 0s 0p], eXistenZ 2.2 [0c 0q 0f 0s 0p], Disclosure 2.1 [16402c 0q 0f 0s 0p], The Circle 2.1 [16061c 0q 0f 0s 0p], ReBoot 2.1 [0c 2229q 0f 0s 0p], Untraceable 2.1 [5705c 0q 0f 0s 0p], Hidden Figures 2.0 [68661c 0q 0f 0s 0p], Short Circuit 2.0 [19254c 0q 1f 0s 0p], Person of Interest 2.0* [115565c 0q 0f 0s 0p], Halt and Catch Fire 2.0* [29774c 0q 0f 0s 0p], Steve Jobs 2.0* [29757c 0q 0f 0s 0p], Enemy of the State 2.0* [24229c 0q 0f 0s 0p], Chappie 2.0 [19873c 0q 0f 0s 0p], Live Free or Die Hard 2.0* [19653c 0q 0f 0s 0p], Snowden 2.0* [18431c 0q 0f 0s 0p], Sneakers 2.0* [12194c 24q 0f 0s 0p], Jobs 2.0* [8623c 3041q 0f 0s 0p], Pirates of Silicon Valley 2.0* [7707c 0q 0f 0s 0p], Firewall 2.0 [4005c 0q 1f 0s 0p], Tetris 2.0 [33384c 287q 0f 0s 0p]^, The Creator 1.8 [30026c 0q 0f 0s 0p]^, Bicentennial Man 1.8 [43668c 0q 0f 0s 0p]^, Companion 0.9 [81410c 0q 2f 0s 0p]^, Enthiran 0.7 [65260c 0q 0f 0s 0p]^, Subservience 0.7 [35194c 0q 0f 0s 0p]^, Klara and the Sun 0.6 [309759c 0q 0f 0s 0p]^, Artificial 0.4 [194979c 0q 0f 0s 0p]^, Mercy 0.2 [35587c 0q 0f 0s 0p]^
+
+## Memory leak (44)
+
+Eagle Eye 2.0 [16012c 0q 0f 0s 0p], Summer Wars 1.9 [6247c 0q 0f 0s 0p], The Peripheral 1.8 [20193c 0q 0f 0s 0p], Strange Days 1.8 [22320c 0q 0f 0s 0p], The Lawnmower Man 1.8 [20196c 0q 0f 0s 0p], Max Headroom 1.8 [7873c 0q 0f 0s 0p], Colossus: The Forbin Project 1.7 [15165c 0q 3f 0s 0p], CSI: Cyber 1.7 [5624c 0q 0f 0s 0p], Anon 1.7 [6187c 0q 0f 0s 0p], I.T. 1.7 [5178c 0q 0f 0s 0p], Blade Runner 1.7 [149972c 0q 0f 0s 0p], Kimi 1.7 [11749c 0q 2f 0s 0p], Humans 1.7 [18972c 0q 1f 0s 0p], Ron's Gone Wrong 1.7 [13263c 0q 0f 0s 0p], I Am Mother 1.6 [13723c 0q 0f 0s 0p], Psycho-Pass 1.5 [15908c 0q 0f 0s 0p], Electric Dreams 1.5 [9694c 0q 0f 0s 0p], The Zero Theorem 1.4 [7360c 0q 0f 0s 0p], Code Lyoko 1.4 [11122c 0q 0f 0s 0p], Surrogates 1.4 [9620c 0q 0f 0s 0p], Stealth 1.4 [10081c 0q 1f 0s 0p], Simone 1.3 [7245c 0q 0f 0s 0p], Smart House 1.3 [6926c 0q 0f 0s 0p], Atlas 1.3 [8590c 0q 0f 0s 0p], Archive 1.2 [7020c 0q 1f 0s 0p], Autómata 1.2 [6042c 700q 0f 0s 0p], Ergo Proxy 1.1 [10602c 0q 0f 0s 0p], CTRL 1.1 [5103c 309q 0f 0s 0p], The Computer Wore Tennis Shoes 1.1 [5440c 0q 0f 0s 0p], Finch 1.1 [11584c 0q 0f 0s 0p], Demon Seed 1.0 [9144c 0q 0f 0s 0p], Ralph Breaks the Internet 1.0* [25624c 0q 0f 0s 0p], The Internship 1.0* [18246c 0q 0f 0s 0p], Morgan 1.0 [5925c 0q 1f 0s 0p], Superintelligence 1.0 [5806c 0q 0f 0s 0p], Ra.One 1.0 [27924c 0q 0f 0s 0p], After Yang 0.9 [9257c 0q 0f 0s 0p], Deadly Friend 0.9 [9704c 0q 0f 0s 0p], Y2K 0.9 [13098c 0q 0f 0s 0p], D.A.R.Y.L. 0.9 [6589c 0q 0f 0s 0p], Alphaville 0.9 [6543c 0q 0f 0s 0p], Afraid 0.7 [8154c 0q 0f 0s 0p], Soulm8te 0.3 [109948c 0q 1f 0s 0p], Mother/Android 0.0* [5094c 0q 0f 0s 0p]
+
+## Race condition (25)
+
+Antitrust 1.9 [3377c 0q 0f 0s 0p], Ghost in the Machine 1.5 [2898c 0q 0f 0s 0p], Virtuosity 1.5 [2976c 0q 0f 0s 0p], The Machine 1.3 [2466c 0q 0f 0s 0p], Echelon Conspiracy 1.2 [4229c 0q 0f 0s 0p], Kill Command 1.2 [1800c 0q 0f 0s 0p], Jexi 1.1 [2491c 0q 0f 0s 0p], Tau 1.1 [2782c 0q 0f 0s 0p], Bigbug 1.1 [2398c 0q 0f 0s 0p], Jung E 1.0 [3422c 0q 0f 0s 0p], Hacker 1.0* [1861c 0q 0f 0s 0p], Open Windows 0.9 [2290c 0q 0f 0s 0p], Whiz Kids 0.8 [1877c 0q 0f 0s 0p], Track Down 0.8 [1533c 0q 0f 0s 0p], Robot & Frank 0.8 [4567c 0q 0f 0s 0p], The Artifice Girl 0.8 [2747c 0q 0f 0s 0p], Desk Set 0.8 [2203c 0q 0f 0s 0p], Wisdom of the Crowd 0.7 [1694c 0q 0f 0s 0p], The Questor Tapes 0.7 [2847c 0q 0f 0s 0p], Mars Express 0.7 [4296c 0q 0f 0s 0p], R.U.R. 0.6 [3444c 0q 0f 0s 0p], Simulant 0.6 [3880c 0q 0f 0s 0p], Love Me 0.4 [3934c 0q 0f 0s 0p], I'm Here 0.3 [1620c 0q 0f 0s 0p], Vice 0.0* [1093c 0q 31f 0s 0p]
+
+## Heisenbug (30)
+
+Dark Web: Cicada 3301 2.0 [0c 0q 0f 0s 0p], The Net 2.0 1.8 [684c 0q 0f 0s 0p], Knight Rider 1.8 [0c 0q 0f 0s 0p], Avalon 1.7 [0c 0q 0f 0s 0p], Nirvana 1.6 [1361c 0q 1f 0s 0p], Automan 1.2 [0c 0q 0f 0s 0p], Betas 1.2 [1025c 0q 0f 0s 0p], FeardotCom 1.2 [0c 0q 0f 0s 0p], Computer Chess 1.2 [796c 0q 0f 0s 0p], Cyber Heist 1.1 [0c 0q 0f 0s 0p], Sleep Dealer 1.1 [1152c 0q 0f 0s 0p], Runaway 1.1 [0c 0q 1f 0s 0p], Scooby-Doo and the Cyber Chase 1.1 [0c 0q 0f 0s 0p], Mrs. Davis 1.0 [0c 0q 0f 0s 0p], Paprika 1.0 [0c 0q 0f 0s 0p], I'm Your Man 1.0 [205c 0q 0f 0s 0p], A.I. Rising 0.9 [1309c 0q 0f 0s 0p], Brainstorm 0.9 [0c 0q 1f 0s 0p], The Singularity 0.8 [216c 0q 0f 0s 0p], Zoe 0.7 [0c 0q 0f 0s 0p], Cilada.com 0.7 [0c 0q 0f 0s 0p], Natural City 0.7 [233c 0q 0f 0s 0p], Eve of Destruction 0.7 [909c 0q 0f 0s 0p], Kamen Rider Zero-One 0.6 [0c 0q 0f 0s 0p], Circuitry Man 0.6 [655c 0q 0f 0s 0p], My Holo Love 0.6 [0c 0q 0f 0s 0p], Humans in the Loop 0.5 [1433c 0q 0f 0s 0p], The Creation of the Humanoids 0.3 [1218c 0q 0f 0s 0p], Gundam Build Divers 0.3 [0c 0q 0f 0s 0p], Bedwin Hacker 0.0* [37c 0q 0f 0s 0p]
+
+`*` = Haiku's level (Jev's confidence was low); `^` = lifted into Null pointer exception by evidence {'clicks': 30000, 'se': 1000, 'stars': 20000}. [clicks/month, Stack Exchange questions, distro families, GitHub stars, Hacker News people]

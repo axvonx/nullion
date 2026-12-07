@@ -11,6 +11,11 @@ A fictional human (or human-like) character whose hacking or programming defines
 - anime and manga hackers: Lain Iwakura (Serial Experiments Lain), Ed (Cowboy Bebop), Motoko Kusanagi where her hacking defines her
 - employed programmers: Gilfoyle, Richard Hendricks, Moss, Roy Trenneman where coding or IT defines them
 
+## Main sources
+- Fictional hackers: core list of fictional hacker characters across media (106 names new to the bank)
+- Fictional programmers: covers film characters defined by programming (55 names new to the bank)
+- Hackers in video games: video-game characters who hack (6 names new to the bank)
+
 ## In
 - Intruders, crackers, phreakers and employed programmers, as long as hacking or coding is what defines the character.
 - Video-game and anime characters alongside film, TV and book ones: Aiden Pearce and Lain count.

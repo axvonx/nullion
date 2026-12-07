@@ -1,0 +1,223 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## css-framework · Name a CSS framework
+- 7.css · ×1
+- 98.css · ×1
+- AI Interfaces · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Almond.CSS · ×1
+- Ant Design · ×1
+- Awesome CSS Frameworks · ×1
+- BSD · ×1
+- Bahunya · ×1
+- BareCSS · ×1
+- Barrel.css · ×1
+- Base / Reset / Normalize · ×1
+- Basic.css · ×1
+- Blades · ×1
+- Blaze UI · ×1
+- Blog · ×1
+- Blueprint · ×1
+- Bojler · ×1
+- Bolt.css · ×1
+- Bourbon · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CSS Remedy · ×1
+- CSS box model · ×1
+- CSS framework · ×1
+- CSS frameworks · ×1
+- Carbon Components · ×1
+- Certifications · ×1
+- Chakra UI · ×1
+- Changelog · ×1
+- ChimeraCSS · ×1
+- Cirrus · ×1
+- Class-less · ×1
+- Class-light · ×1
+- Classless · ×1
+- Classless CSS · ×1
+- Classless.css · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Components · ×1
+- Concise CSS · ×1
+- Contact · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Demo · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Downstyler · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Float Label CSS · ×1
+- Fluent UI · ×1
+- Fork 500 · ×1
+- Fylgja · ×1
+- General Purpose · ×1
+- GeneralPurpose · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Grid · ×1
+- Gutenberg · ×1
+- Headless UI · ×1
+- Healthcare · ×1
+- HiQ · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues · ×1
+- Issues 1 · ×1
+- Issues 3 · ×1
+- JQuery UI · ×1
+- JSTOR · ×1
+- JavaScript · ×1
+- LatexCSS · ×1
+- Less · ×1
+- License · ×1
+- Lightbox · ×1
+- Lightweight · ×1
+- MIT license · ×1
+- Makefile · ×1
+- Manage cookies · ×1
+- Mantine · ×1
+- Manufacturing · ×1
+- Markdown CSS · ×1
+- Marx · ×1
+- Material Components Web · ×1
+- Material Design · ×1
+- Material Design for Bootstrap v5 & v4 · ×1
+- Material-UI / MUI Core · ×1
+- MaterialDesign · ×1
+- Materialize Original · ×1
+- MercuryCSS · ×1
+- Name · ×1
+- Natural Selection · ×1
+- NextUI · ×1
+- No Longer Maintained · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Official Site · ×1
+- Open Props · ×1
+- Orbit · ×1
+- Partners · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Pull requests · ×1
+- Pull requests 2 · ×1
+- Pull requests 3 · ×1
+- README.md · ×1
+- README.md.njk · ×1
+- React-Bootstrap · ×1
+- ReactAdmin · ×1
+- Readme · ×1
+- Reload · ×1
+- Repo · ×1
+- Report repository · ×1
+- Repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Responsive Boilerplate · ×1
+- Return to Categories · ×1
+- Sass · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Shields · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Specialized · ×1
+- Stacks · ×1
+- Stalled Development · ×1
+- Star 160 · ×1
+- Star 2.4k · ×1
+- Star 9.6k · ×1
+- Startups · ×1
+- Status · ×1
+- Stylize.css · ×1
+- Support Customer support · ×1
+- System.css · ×1
+- Tags · ×1
+- Terms · ×1
+- The Big Ones · ×1
+- Tiny.css · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tufte CSS · ×1
+- TuiCss · ×1
+- U.S. Web Design System · ×1
+- UI Component Libraries · ×1
+- Unsplash · ×1
+- Utility-based · ×1
+- Very Lightweight · ×1
+- View all files · ×1
+- W3C Core Styles · ×1
+- Website · ×1
+- Why GitHub · ×1
+- Wing · ×1
+- Writ · ×1
+- XP.css · ×1
+- YUI Library · ×1
+- YoRHa · ×1
+- attriCSS · ×1
+- awesome · ×1
+- awsm.css · ×1
+- axist · ×1
+- bullframe.css · ×1
+- classless · ×1
+- classless-css · ×1
+- classless-theme · ×1
+- css · ×1
+- daisyUI · ×1
+- data · ×1
+- dbohdan · ×1
+- dev.css · ×1
+- github · ×1
+- gitignore · ×1
+- holiday.css · ×1
+- list · ×1
+- magick.css · ×1
+- matcha.css · ×1
+- mi.css · ×1
+- mono · ×1
+- nimble.css · ×1
+- no-class.css · ×1
+- package.json · ×1
+- ress · ×1
+- ridge.css · ×1
+- screenshot · ×1
+- scss · ×1
+- style.css · ×1
+- thumbnail · ×1
+- troxler · ×1
+- tty.css · ×1

@@ -248,3 +248,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/fuzzer.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): CATS (Only a model-memory suggestion and a disambiguation page; not a known fuzzer, can't confirm it exists as one.))
+
+- Accepted into their suggested tiers as (auto), no source names them (60): ChatAFL, Choronzon, CodeAlchemist, CollAFL, DIFUZE, DifuzzRTL, DeepGo, Drifuzz, Driller, EnFuzz, Fluffy, FuzzFactory, FuzzJIT, FuzzUSB, Fuzzinator, GreyOne, Grizzly, Hawkeye, Hoedur, HyperPill, IJON, IMF, InsTrim, IvySyn, Jackalope, KRACE, KernelFuzzer, Learn&Fuzz, MC², MEUZZ, Matryoshka, MiniFuzz, Mutiny, PGFUZZ, ParmeSan, QuickFuzz, RESTler, Razzer, ResolverFuzz, SDFuzz, SGFuzz, SQLRight, SAVIOR, SharpFuzz, Skyfire, SpecFuzz, SyzDirect, SyzGen, SyzTrust, T-Fuzz, Transynther, Unicorefuzz, WINNIE, Weizz-Fuzzer, WuppieFuzz, AFL-DynamoRIO, AFL-Dyninst, AFL-Pin, AFL-Unicorn, Gramfuzz.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/fuzzer.md: 5.
+- Left for you in the Inbox: 6 (5 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): CATS (No source lists it, only a disambiguation page. CATS is a REST API fuzzer from Endava, but I'm unsure of it and the evidence is just a model's memory, so I can't confirm it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (16): FuzzGen, ACTOR, DARWIN, EL3XIR, FANS, FREEDOM, FUZZUER, Fuzzotron, G2FUZZ, Janus, KextFuzz, LOKI, MALintent, MINER, ManuFuzzer, RVISmith.
+- Folded into an existing answer as an alias (1): AFL-QEMU -> AFL.
+- Rejected to design/inbox-rejected/fuzzer.md: 1.
+- Left for you in the Inbox: 15 (14 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Kelinci, Failure Observation Engine, MTF-Storm, autofz.
+- Folded into an existing answer as an alias (14): afl_random_favored -> AFL, AFLplusplus Frida mode -> AFL++, AFLplusplus QEMU mode -> AFL++, aflplusplus_um_parallel -> AFL++, aflplusplus_um_prioritize -> AFL++, aflplusplus_um_prioritize_75 -> AFL++, aflplusplus_um_random -> AFL++, aflplusplus_um_random_75 -> AFL++, aflpp_random_default -> AFL++, aflpp_random_no_favs -> AFL++, aflpp_random_wrs -> AFL++, aflpp_random_wrs_rf -> AFL++, aflpp_random_wrs_rf_rp -> AFL++, aflpp_random_wrs_rp -> AFL++.
+- Rejected to design/inbox-rejected/fuzzer.md: 3.
+- Left for you in the Inbox: 24 (20 unsure, 4 titles to name, 0 clash with a tiered name).

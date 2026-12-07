@@ -162,3 +162,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Max-register.
+- Folded into an existing answer as an alias (8): CmRDT G-Set -> G-Set, CmRDT OR-Set -> OR-Set, CmRDT RGA -> RGA, CmRDT 2P-Set -> 2P-Set, CvRDT G-Set -> G-Set, CvRDT OR-Set -> OR-Set, CvRDT RGA -> RGA, CvRDT 2P-Set -> 2P-Set.
+- Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 4.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:16 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): LWW -> LWW-Register.
+- Rejected to design/inbox-rejected/conflict-free-replicated-data-type.md: 61.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

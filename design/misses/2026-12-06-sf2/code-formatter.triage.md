@@ -1,0 +1,669 @@
+# Missed-guess triage: code-formatter.md (2026-12-06)
+
+## code-formatter · Name a code formatter
+
+- --autofix (×1): not an answer: A command-line flag, not a code formatter.
+- 2to3 (×1): not an answer: Converts Python 2 code to Python 3 syntax; it does not canonicalise layout.
+- @rishirdua (×1): not an answer: A username, not a tool.
+- About (×1): not an answer: A GitHub page section, not a tool.
+- Actions (×1): not an answer: A GitHub feature, not a formatter.
+- Activity (×1): not an answer: A GitHub page section, not a tool.
+- Ada/SPARK (×1): not an answer: A programming language, not a tool.
+- All Features (×1): not an answer: A GitHub navigation label, not a tool.
+- Angular (×1): not an answer: A web framework, not a formatter.
+- Artistic Styler (×1): the model's name 'Artistic Style' is already in the bank: AStyle is a real source reformatter for C, C++, C# and Java.
+- Assembly (×1): not an answer: A family of low-level languages, not a tool.
+- Atom-Beautify (×1): **to the Inbox** as Atom Beautify (race): An Atom editor package that reformats code across many languages.
+- Autotools (×1): not an answer: A build-system toolchain, not a formatter.
+- Awk (×1): not an answer: A text-processing language, not a source formatter.
+- BibTeX (×1): not an answer: Formats bibliographies, not source code layout.
+- Blog (×1): not an answer: A GitHub page section, not a tool.
+- Branches (×1): not an answer: A version-control concept, not a formatter.
+- Build with Copilot (×1): not an answer: A GitHub feature label, not a formatter.
+- Business insights (×1): not an answer: Not a tool.
+- By Industry Healthcare (×1): not an answer: A GitHub page label, not a tool.
+- CMake (×1): not an answer: A build-system generator, not a formatter.
+- CONTRIBUTING.md (×1): not an answer: A documentation file, not a tool.
+- Cabal (×1): not an answer: A Haskell build and packaging tool, not a formatter.
+- Certifications (×1): not an answer: Not a tool.
+- Changelog (×1): not an answer: A documentation file, not a tool.
+- Cobol Beautifier (×1): not an answer: No well-known named COBOL formatter goes by this name, so I can't confirm it.
+- Code (×1): not an answer: A generic word, not a named formatter.
+- Community (×1): not an answer: A GitHub navigation label, not a formatter.
+- Community Forum (×1): not an answer: A website section, not a formatter.
+- Company About (×1): not an answer: A website page label, not a formatter.
+- Contact (×1): not an answer: A website page label, not a formatter.
+- Contributing (×1): not an answer: A documentation topic, not a formatter.
+- Crystal (×1): not an answer: A bare language name; the formatter is a subcommand, so the guess is ambiguous.
+- Cuda (×1): not an answer: A bare platform name; NVIDIA's platform has no formatter of this name.
+- Customer Stories (×1): not an answer: A website section, not a formatter.
+- Customer support (×1): not an answer: A website section, not a formatter.
+- Customize Copilot (×1): not an answer: A product feature, not a formatter.
+- Dart (×1): not an answer: A bare language name; the formatter is a subcommand (dart format), so the guess is ambiguous.
+- Developer articles (×1): not an answer: A website section, not a formatter.
+- Dhall (×1): not an answer: A bare language name; the formatter is a subcommand (dhall format), so the guess is ambiguous.
+- Dockerfile (×1): not an answer: A file format, not a formatter.
+- Docs (×1): not an answer: A generic word, not a formatter.
+- Documentation (×1): not an answer: A generic word, not a formatter.
+- Elixir (×1): not an answer: A bare language name; the formatter is a subcommand (mix format), so the guess is ambiguous.
+- Elm (×1): not an answer: A bare language name; the formatter is a separate tool (elm-format), so the guess is ambiguous.
+- Enterprises (×1): not an answer: A website section, not a formatter.
+- Erb (×1): not an answer: A templating language, not a named formatter I can confirm.
+- Erlang (×1): not an answer: A bare language name; the formatter is a separate tool (erlfmt), so the guess is ambiguous.
+- Events & webinars (×1): not an answer: A website section, not a formatter.
+- Explore Trending repos (×1): not an answer: A website navigation label, not a formatter.
+- Financial services (×1): not an answer: Not a code formatter; it's a business sector.
+- GDScript (×1): not an answer: A scripting language used by Godot, not a formatter.
+- General Purpose (×1): not an answer: A generic phrase, not a named formatter.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a formatter.
+- GitHub Status (×1): not an answer: A GitHub service-status page, not a formatter.
+- Gleam (×1): not an answer: Names the language; its formatter is the separate command gleam format.
+- Go (×1): not an answer: Names the language; its formatter is the separate tool gofmt.
+- Government (×1): not an answer: Not a code formatter.
+- GraphQL (×1): not an answer: A query language, not a formatter.
+- GreatCode (×1): not an answer: No known code formatter by this name.
+- Healthcare (×1): not an answer: Not a code formatter.
+- Hyprlang (×1): not an answer: A configuration language used by Hyprland, not a formatter.
+- Insights (×1): not an answer: Not a code formatter.
+- Integrations (×1): not an answer: Not a code formatter.
+- Java (×1): not an answer: Names the language; formatters for it like google-java-format are separate tools.
+- JavaScript (×1): not an answer: Names the language, not a formatter.
+- Jsonnet (×1): not an answer: Names the language; its formatter is the separate tool jsonnetfmt.
+- Kotlin (×1): not an answer: Names the language; formatters like ktlint are separate tools.
+- Kubernetes (×1): not an answer: A container orchestration system, not a formatter.
+- LaTeX (×1): not an answer: A typesetting system; its formatter latexindent is a separate tool.
+- Language (×1): not an answer: A generic word, not a named formatter.
+- Language Specific (×1): not an answer: A generic phrase, not a named formatter.
+- Language Specific C/C++ (×1): not an answer: A generic phrase, not a named formatter.
+- Ledger (×1): not an answer: A plain-text accounting tool, not a code formatter.
+- License (×1): not an answer: Not a code formatter.
+- Lua (×1): not an answer: Lua is a programming language, not a code formatter.
+- Makefile (×1): not an answer: A Makefile is a build script file, not a formatting tool.
+- Manage cookies (×1): not an answer: This is a browser or web feature, not a code formatter.
+- Manufacturing (×1): not an answer: This is not a computing tool.
+- Markdown (×1): not an answer: Markdown is a markup language, not a code formatter.
+- NArrange (×1): **to the Inbox** as NArrange (heisenbug): NArrange is a .NET source code formatter that rewrites C# code into a consistent layout.
+- Name (×1): not an answer: This is a generic word, not a named code formatter.
+- Nginx (×1): not an answer: Nginx is a web server, not a code formatter.
+- Nix (×1): not an answer: Nix is a package manager and language, not a code formatter itself.
+- Nonprofits (×1): not an answer: This is an organization type, not a computing tool.
+- Notifications (×1): not an answer: This is a generic feature, not a code formatter.
+- OCaml (×1): not an answer: OCaml is a programming language, not a code formatter.
+- OmniSharp (×1): not an answer: OmniSharp is a language server for .NET, not primarily a code formatter.
+- PHP_Beautifier (×1): **to the Inbox** as PHP_Beautifier (race): PHP_Beautifier is a PHP code formatter that rewrites source into a consistent layout.
+- Partners (×1): not an answer: This is a generic business term, not a code formatter.
+- Perl (×1): not an answer: Perl is a programming language, not a code formatter.
+- Pl/Sql tidy (×1): not an answer: I am unsure this is a recognised named PL/SQL formatter, so I cannot confirm it.
+- PowerShell (×1): not an answer: PowerShell is a shell and scripting language, not a code formatter.
+- Pricing (×1): not an answer: This is a business concept, not a computing tool.
+- Privacy (×1): not an answer: This is a general concept, not a code formatter.
+- Projects (×1): not an answer: This is a generic term, not a code formatter.
+- Pull requests 7 (×1): not an answer: This is not a code formatter.
+- PureScript (×1): not an answer: PureScript is a programming language, not a code formatter.
+- Python (×1): not an answer: Python is a programming language, not a code formatter.
+- Racket (×1): not an answer: Racket is a programming language, not a code formatter.
+- ReScript (×1): not an answer: A programming language; its built-in formatter is a command, not a named formatter.
+- Readme (×1): not an answer: A documentation file convention, not a code formatter.
+- Readme.md (×1): not an answer: A documentation file, not a code formatter.
+- Reason (×1): not an answer: A language syntax for OCaml; its formatter is refmt, so the bare name is not a formatter.
+- Reload (×1): not an answer: A generic UI or development action, not a code formatter.
+- Report repository (×1): not an answer: A GitHub page link, not a code formatter.
+- Resource center (×1): not an answer: A website navigation element, not a code formatter.
+- Ruby (×1): not an answer: A programming language, not a formatter.
+- Ruby Script Beautifier (×1): not an answer: Not a tool I can confidently identify as a named Ruby formatter.
+- Rust (×1): not an answer: A programming language; its formatter is rustfmt, so the bare name is not a formatter.
+- Scala (×1): not an answer: A programming language, not a formatter.
+- Security (×1): not an answer: A generic website section label, not a code formatter.
+- Security and quality (×1): not an answer: A generic website section label, not a code formatter.
+- See all industries (×1): not an answer: A website navigation link, not a code formatter.
+- ShellIndent (×1): not an answer: Not a tool I can confidently identify as a named shell formatter.
+- Skip to content (×1): not an answer: A website accessibility link, not a code formatter.
+- Small and medium teams (×1): not an answer: A marketing audience label, not a code formatter.
+- Solidity (×1): not an answer: A programming language, not a formatter.
+- Star 293 (×1): not an answer: A GitHub star count, not a code formatter.
+- Startups (×1): not an answer: A marketing audience label, not a code formatter.
+- Status (×1): not an answer: A generic website or service label, not a code formatter.
+- Svelte (×1): not an answer: A UI framework and language, not a formatter.
+- Swift (×1): not an answer: A programming language; its formatter is swift-format, so the bare name is not a formatter.
+- SystemVerilog (×1): not an answer: A hardware description language, not a formatter.
+- Tags (×1): not an answer: A generic website navigation label, not a code formatter.
+- Terms (×1): not an answer: Not a code formatter; it is a common word for legal conditions.
+- Terraform (×1): not an answer: Infrastructure-as-code tool; its built-in fmt command is a subcommand, not the tool's purpose.
+- Training (×1): not an answer: Not a named code formatter.
+- Trending repos (×1): not an answer: A GitHub web page, not a code formatter.
+- Trust Center (×1): not an answer: A Microsoft Office settings area, not a code formatter.
+- TypeScript (×1): not an answer: A programming language, not a formatting tool.
+- Unibeautify (×1): **to the Inbox** as Unibeautify (race): A universal code beautifier that unifies multiple language formatters behind one interface.
+- VBSBeautifier (×1): not an answer: Unsure whether this is a named, documented VBScript formatter.
+- Verilog (×1): not an answer: A hardware description language, not a formatter.
+- View all files (×1): not an answer: A generic UI phrase, not a code formatter.
+- Vimscript (×1): not an answer: The scripting language of Vim, not a formatter.
+- Vue (×1): not an answer: A JavaScript framework, not a formatter.
+- WebAssembly (×1): not an answer: A binary instruction format, not a formatter.
+- Why GitHub (×1): not an answer: A marketing phrase, not a code formatter.
+- XML Indent (×1): not an answer: Unsure whether this is a named, standalone formatter; the generic term does not clearly name one.
+- Zig (×1): not an answer: A programming language; its fmt command is a subcommand, not the language itself.
+- action-validator (×1): not an answer: A validator for GitHub Actions schemas, not a formatter.
+- action.yml (×1): not an answer: A metadata filename for GitHub Actions, not a tool.
+- actionlint (×1): not an answer: A static checker (linter) for GitHub Actions workflows, not a formatter.
+- admin (×1): not an answer: A generic term, not a code formatter.
+- air:format (×1): not an answer: Not a recognised named code formatter.
+- alex (×1): not an answer: A linter for insensitive writing, not a code formatter.
+- ameba (×1): not an answer: A static analysis linter for Crystal, not a formatter.
+- ansible-lint (×1): not an answer: A linter for Ansible content, not a formatter.
+- api-linter (×1): not an answer: A linter for API design rules, not a formatter.
+- atlas (×1): not an answer: Atlas is a schema-management tool, not a code formatter.
+- atlas:fmt (×1): **to the Inbox** as Atlas fmt (heisenbug): The Ariga Atlas CLI's fmt command canonically reformats its HCL schema files.
+- atlas:lint (×1): not an answer: Linting checks code but does not rewrite it into a canonical layout.
+- atom-beautify (×1): already added to the Inbox earlier in this run: Atom Beautify is a well-known Atom package that reformats code in many languages.
+- atsfmt (×1): not an answer: Unsure whether this is a real named formatter.
+- auctex (×1): not an answer: AUCTeX is an Emacs LaTeX editing environment, not a formatter.
+- auto-optional (×1): not an answer: Unsure whether this is a real formatter; it is not a known one.
+- auto-walrus (×1): not an answer: It is a refactoring tool that changes code idioms, not a canonical formatter.
+- autocorrect (×1): not an answer: It normalises CJK spacing in prose and Markdown, not source code layout.
+- autoflake (×1): not an answer: It removes unused imports and variables, which is not canonical layout formatting.
+- autotransform (×1): not an answer: Unsure whether this is a real named formatter.
+- awesome (×1): not an answer: Awesome is a window manager, not a code formatter.
+- awesome-list (×1): not an answer: Awesome lists are curated link collections, not code tools.
+- bashate (×1): not an answer: bashate is a Bash style checker that reports issues rather than rewriting code.
+- beancount-black (×1): **to the Inbox** as beancount-black (heisenbug): beancount-black is a real Black-style formatter for Beancount ledger files.
+- beautifier.io (×1): **to the Inbox** as beautifier.io (leak): beautifier.io is a real online beautifier for JavaScript, HTML and CSS.
+- bicep (×1): not an answer: Bicep is an Azure infrastructure language; the bare name does not name a formatter.
+- bicep format (×1): **to the Inbox** as bicep format (heisenbug): The Bicep CLI's format command canonically reformats Bicep files.
+- bicep:format (×1): already added to the Inbox earlier in this run: The Bicep CLI's format command canonically reformats Bicep files.
+- biome:check (×1): **to the Inbox** as Biome check (leak): Biome's check command applies its formatter along with linting to JavaScript, TypeScript and related files.
+- biome:check:unsafe (×1): the model's name 'Biome check' is **in the Inbox only: still rejected in play**: Biome's check command with unsafe fixes still applies Biome's formatting, though the unsafe fixes can change meaning.
+- biome:format (×1): **to the Inbox** as Biome format (race): Biome's format command is a real formatter for JavaScript, TypeScript, JSON and CSS.
+- biome:lint (×1): not an answer: Linting reports problems and does not rewrite code into a canonical layout.
+- biome:lint:unsafe (×1): not an answer: Linting with unsafe fixes is not a canonical layout formatter.
+- black-macchiato (×1): not an answer: Unsure whether this is a real named formatter.
+- blacken-docs (×1): **to the Inbox** as blacken-docs (race): Reformats Python code blocks in documentation files to Black style.
+- blue (×1): **to the Inbox** as blue (heisenbug): A Black-derived opinionated Python code formatter.
+- bowler (×1): not an answer: Bowler is a Python refactoring and codemod tool, not a formatter.
+- brunette (×1): **to the Inbox** as brunette (heisenbug): A Python code formatter that is a fork of Black.
+- bslint (×1): not an answer: bslint is a BrightScript linter, not a formatter.
+- bsrefmt (×1): **to the Inbox** as bsrefmt (race): BuckleScript's ReasonML formatter, a wrapper around refmt.
+- buf (×1): **to the Inbox** as buf (leak): The Buf CLI includes a buf format command for Protocol Buffers files.
+- buf:format (×1): the model's name 'buf' is **in the Inbox only: still rejected in play**: The buf format subcommand formats Protocol Buffers files.
+- buf:lint (×1): not an answer: buf lint is a linter, not a formatter.
+- c3fmt (×1): **to the Inbox** as c3fmt (heisenbug): The formatter for the C3 programming language.
+- cabal (×1): not an answer: Cabal is Haskell's build system and package manager, not a formatter.
+- cabal-gild (×1): **to the Inbox** as cabal-gild (heisenbug): A formatter for Haskell .cabal files.
+- cabal-prettify (×1): **to the Inbox** as cabal-prettify (heisenbug): A Haskell tool that prettifies .cabal files.
+- cabal:format (×1): the model's name 'cabal-fmt' is already in the bank: cabal-fmt is the Haskell formatter for .cabal files.
+- caddy (×1): **to the Inbox** as Caddy (race): Caddy's caddy fmt subcommand formats Caddyfile configuration files.
+- caddy-fmt (×1): **to the Inbox** as caddy fmt (race): The caddy fmt subcommand formats Caddyfiles.
+- caddy:fmt (×1): already added to the Inbox earlier in this run: The caddy fmt subcommand formats Caddyfiles.
+- caramel (×1): not an answer: Not a known code formatter.
+- cedar (×1): not an answer: Cedar is a policy language, and the bare name does not name a formatter.
+- cedar:format (×1): **to the Inbox** as Cedar (race): The Cedar policy language has a formatter, exposed as cedar format.
+- cfn-lint (×1): not an answer: cfn-lint is a CloudFormation linter, not a formatter.
+- checkmake (×1): not an answer: checkmake is a Makefile linter, not a formatter.
+- clang (×1): not an answer: Clang is a compiler; its formatter is the separate clang-format.
+- clang-tidy (×1): not an answer: clang-tidy is a linter and fixer, not a formatter.
+- cli (×1): not an answer: Too generic to name any specific formatter.
+- clj-kondo (×1): not an answer: It is a Clojure linter, not a formatter.
+- cljfmt-bin (×1): not an answer: Not a recognised named tool; cljfmt itself is a real formatter, but this name is unsure.
+- cljfmt:fix (×1): not an answer: A task-style reference rather than a tool name.
+- cljstyle-bin (×1): not an answer: Not a recognised named tool; cljstyle is a real formatter, but this name is unsure.
+- cmake-lint (×1): not an answer: It is a CMake linter, not a formatter.
+- code-formatter (×1): not an answer: A generic phrase, not a named tool.
+- codeblocks (×1): not an answer: Codeblocks is an IDE, not a formatter.
+- codecov.yml (×1): not an answer: A configuration file for Codecov, not a tool.
+- codeformatter (×1): not an answer: A generic word, not a named tool.
+- codegen (×1): not an answer: A generic term for code generation, not a formatter.
+- codeql (×1): not an answer: CodeQL is a static analysis engine, not a formatter.
+- codeql:query:format (×1): **to the Inbox** as CodeQL query format (heisenbug): The CodeQL CLI has a real subcommand that formats QL query source files.
+- codespell (×1): not an answer: It is a spell checker, not a formatter.
+- coffeelint (×1): not an answer: It is a CoffeeScript linter, not a formatter.
+- com2ann (×1): not an answer: It converts type comments to annotations and does not reformat code.
+- comby (×1): not an answer: It is a structural search and replace tool, not a canonical-layout formatter.
+- command-line (×1): not an answer: A generic phrase, not a named tool.
+- conform.nvim (×1): **to the Inbox** as conform.nvim (leak): It is a Neovim plugin that runs configured code formatters on buffers.
+- cppcheck (×1): not an answer: It is a static analyzer for C and C++, not a formatter.
+- cpplint (×1): not an answer: It is a style linter for C++, not a formatter.
+- crystal (×1): not an answer: Crystal is a programming language, not a formatter.
+- crystal:format (×1): **to the Inbox** as crystal tool format (race): The Crystal compiler has a real subcommand that formats Crystal source files.
+- csscomb (×1): **to the Inbox** as CSScomb (race): It is a real CSS formatter that sorts and reformats stylesheet properties.
+- csslint (×1): not an answer: It is a CSS linter, not a formatter.
+- cue (×1): not an answer: CUE is a configuration language; its fmt command is not the tool's name.
+- cue:fmt (×1): **to the Inbox** as cue fmt (race): CUE's `cue fmt` subcommand rewrites CUE files into canonical layout.
+- cueimports (×1): not an answer: Not a formatter I can confidently identify; unsure, so marked false.
+- curlylint (×1): not an answer: A linter for Jinja and HTML templates, not a code formatter.
+- d2 (×1): not an answer: Bare name for the D2 diagram language and tool; the formatter is `d2 fmt`.
+- d2:fmt (×1): **to the Inbox** as d2 fmt (race): D2's `d2 fmt` subcommand formats D2 diagram source files.
+- dart (×1): not an answer: Bare name for the Dart language and SDK; the formatter is `dart format`.
+- dart format (×1): **to the Inbox** as dart format (leak): The Dart SDK's `dart format` command rewrites Dart source into canonical style.
+- dart-format (×1): already added to the Inbox earlier in this run: Hyphenated spelling of the Dart SDK's `dart format` formatter.
+- dart:fix (×1): not an answer: `dart fix` applies automated lint fixes, which is not formatting.
+- dart:format (×1): already added to the Inbox earlier in this run: Colon spelling of the Dart SDK's `dart format` formatter.
+- dartfmt (×1): **to the Inbox** as dartfmt (race): dartfmt was the original standalone Dart source formatter.
+- dcm (×1): not an answer: Dart Code Metrics is primarily an analyzer and metrics tool, not a formatter by name.
+- dcm:fix (×1): not an answer: A fix or lint-correction command, not formatting.
+- dcm:format (×1): not an answer: Unsure whether this is a real DCM formatting command, so marked false.
+- deadnix (×1): not an answer: Removes dead code from Nix files; it does not format layout.
+- decrapify (×1): not an answer: Not a recognised formatter or named tool.
+- deno (×1): not an answer: Bare name for the Deno runtime; the formatter is `deno fmt`.
+- deno fmt (×1): **to the Inbox** as deno fmt (leak): Deno's built-in `deno fmt` subcommand formats JavaScript, TypeScript, and other files.
+- deno:fmt (×1): already added to the Inbox earlier in this run: Colon spelling of Deno's built-in `deno fmt` formatter.
+- deno:lint (×1): not an answer: `deno lint` is a linter, not a formatter.
+- dhall (×1): not an answer: Bare name for the Dhall language; the formatter is `dhall format`.
+- dhall format (×1): **to the Inbox** as dhall format (race): Dhall's `dhall format` command rewrites Dhall expressions into canonical form.
+- dhall:format (×1): already added to the Inbox earlier in this run: Colon spelling of Dhall's `dhall format` formatter.
+- dhall:lint (×1): not an answer: `dhall lint` simplifies code but is not a layout formatter, so it is marked false.
+- dist-workspace.toml (×1): not an answer: A cargo-dist configuration file, not a formatter.
+- djade (×1): **to the Inbox** as djade (heisenbug): A Django template formatter that rewrites HTML templates to a consistent layout.
+- django-codemod (×1): not an answer: A codemod tool for Django migrations, not a layout formatter.
+- django-upgrade (×1): not an answer: Rewrites code to newer Django idioms, which changes code patterns rather than only layout.
+- dockfmt (×1): **to the Inbox** as dockfmt (race): A Dockerfile formatter that rewrites files into a canonical layout.
+- docs (×1): not an answer: Not a formatter; a generic word for documentation.
+- doctoc (×1): not an answer: Generates tables of contents for Markdown, not a code formatter.
+- documentation (×1): not an answer: Not a named tool; a generic word.
+- dotenv-linter (×1): not an answer: A linter for .env files; it checks rather than reformats.
+- dotenv-linter:fix (×1): **to the Inbox** as dotenv-linter fix (heisenbug): Its fix mode rewrites .env files into a canonical form, such as sorted keys and normalized spacing.
+- dprint:fmt (×1): the model's name 'dprint' is already in the bank: dprint is a pluggable code formatter, and its fmt command rewrites files.
+- dscanner (×1): not an answer: A D static analyzer and linter, not a formatter (dfmt is the D formatter).
+- dscanner:fix (×1): not an answer: DScanner does not provide a formatting fix mode.
+- dscanner:lint (×1): not an answer: Linting only reports issues and does not rewrite layout.
+- dune (×1): not an answer: An OCaml build system, not a formatter by itself.
+- dune fmt (×1): **to the Inbox** as dune fmt (race): The dune fmt command runs ocamlformat and formats OCaml and dune files.
+- dune:format-dune-file (×1): **to the Inbox** as dune format-dune-file (heisenbug): A dune subcommand that rewrites dune files into a canonical layout.
+- duster (×1): **to the Inbox** as Duster (heisenbug): A PHP tool that fixes code style by wrapping fixers such as PHP-CS-Fixer.
+- duster:fix (×1): **to the Inbox** as Duster fix (heisenbug): Duster's fix mode rewrites PHP code to match the configured style.
+- duster:lint (×1): not an answer: The lint mode only reports style violations and does not rewrite code.
+- dx (×1): not an answer: Not a known code formatter; the Android dexer is unrelated.
+- dx:fmt (×1): not an answer: No known formatter by this name.
+- elixir (×1): not an answer: A programming language; the formatter is mix format.
+- elm-format-bin (×1): the model's name 'elm-format' is already in the bank: elm-format is the official Elm source formatter, and this is a binary wrapper for it.
+- eradicate (×1): not an answer: Removes commented-out code; it is not a layout formatter.
+- erb-formatter (×1): **to the Inbox** as erb-formatter (heisenbug): A formatter for ERB templates that rewrites them into a consistent layout.
+- erg (×1): not an answer: Erg is a programming language, not a code formatter.
+- erg:lint (×1): not an answer: Not a named formatter, and it describes linting rather than formatting.
+- erlfmt-git (×1): the model's name 'erlfmt' is already in the bank: erlfmt is a real Erlang code formatter; this guess names a git-installed build of it.
+- eslint (×1): not an answer: ESLint is primarily a linter, and its rule-based fixes are not a canonical formatter.
+- fantomas-bin (×1): the model's name 'Fantomas' is already in the bank: Fantomas is a real F# code formatter; this guess names its binary distribution.
+- fatou (×1): not an answer: Unable to confirm it as a known code formatter.
+- fatou:format (×1): not an answer: Unable to confirm a named formatter by this name.
+- fatou:lint (×1): not an answer: Describes linting and is not a named formatter.
+- fatou:lint:fix (×1): not an answer: Describes linting with fixes and is not a named formatter.
+- fish (×1): not an answer: fish is a shell; its indentation tool fish_indent is not named by this guess.
+- fissix (×1): not an answer: fissix is a lib2to3 fork for Python refactoring, not a formatter.
+- fix8 (×1): not an answer: Unable to identify it as a code formatter.
+- floskell (×1): **to the Inbox** as Floskell (race): Floskell is a real Haskell source code pretty-printer.
+- flynt (×1): not an answer: Flynt is a refactoring tool for converting string formatting to f-strings, not a canonical formatter.
+- forge (×1): not an answer: Forge is a build tool; only its fmt subcommand formats code, so the bare name is not a formatter.
+- forge:fmt (×1): **to the Inbox** as forge fmt (heisenbug): forge fmt is Foundry's Solidity code formatter.
+- format-all.el (×1): **to the Inbox** as format-all (heisenbug): format-all is a real Emacs package that formats code across many languages.
+- formate (×1): not an answer: Unable to identify it as a known code formatter.
+- formate-black (×1): not an answer: Not a recognised formatter name; it appears to be a garbled reference to Black.
+- formatter (×1): not an answer: A generic word, not a named tool.
+- formatting (×1): not an answer: A generic word, not a named tool.
+- fortitude (×1): not an answer: Fortitude is a Fortran linter, and I am unsure it is a formatter.
+- fortitude:check (×1): not an answer: Describes linting, not formatting.
+- fortitude:check:fix (×1): not an answer: Describes linting with fixes, and I am unsure it is a formatter.
+- fortran-linter (×1): not an answer: A linter, not a formatter, and not a named tool.
+- futhark (×1): not an answer: Names the Futhark language, not a formatter.
+- futhark:fmt (×1): **to the Inbox** as futhark fmt (heisenbug): The futhark fmt subcommand formats Futhark source code.
+- fvm (×1): not an answer: Flutter version manager, not a formatter.
+- fvm:dart:fix (×1): not an answer: Runs dart fix, an automated fixer rather than a formatter.
+- fvm:dart:format (×1): the model's name 'dart format' is **in the Inbox only: still rejected in play**: fvm wraps Dart's built-in formatter, dart format.
+- gawk (×1): not an answer: GNU awk is an interpreter, not a formatter.
+- gci (×1): **to the Inbox** as gci (heisenbug): Go tool that formats and deterministically orders imports.
+- gdlint (×1): not an answer: GDScript linter, not a formatter.
+- gdscript-formatter-bin (×1): the model's name 'GDScript-formatter' is already in the bank: Packaged binary of the GDScript-formatter tool.
+- gdtoolkit (×1): **to the Inbox** as Gdtoolkit (heisenbug): GDScript toolkit whose gdformat rewrites GDScript layout.
+- ghokin:check (×1): the model's name 'ghokin' is already in the bank: ghokin's check subcommand verifies Gherkin formatting.
+- ghokin:fmt (×1): the model's name 'ghokin' is already in the bank: ghokin fmt formats Gherkin feature files.
+- gitattributes (×1): not an answer: A Git configuration file, not a tool.
+- github (×1): not an answer: A hosting platform, not a formatter.
+- github-action (×1): not an answer: A CI workflow component, not a formatter.
+- gitignore (×1): not an answer: A Git ignore file, not a tool.
+- gleam (×1): not an answer: Names the Gleam language, not a formatter.
+- gleam format (×1): **to the Inbox** as gleam format (race): Gleam's built-in formatting subcommand.
+- gleam:format (×1): already added to the Inbox earlier in this run: Gleam's built-in formatting subcommand.
+- gluon (×1): not an answer: Gluon is a functional language with no known formatter.
+- go (×1): not an answer: Names the Go language, not a formatter.
+- goimports-reviser (×1): **to the Inbox** as goimports-reviser (heisenbug): Go tool that rewrites and groups imports into a canonical layout.
+- golangci-lint (×1): not an answer: Primarily a linter aggregator.
+- golangci-lint:fmt (×1): **to the Inbox** as golangci-lint fmt (heisenbug): The v2 fmt subcommand runs formatters such as gofmt and goimports.
+- golangci-lint:run (×1): not an answer: The run subcommand lints; it does not format.
+- golangci-lint:run:fix (×1): not an answer: golangci-lint is a linter aggregator; its --fix flag applies lint fixes rather than acting as a code formatter.
+- gospel (×1): not an answer: Gospel is a specification language for OCaml, not a code formatter.
+- grafbase (×1): not an answer: Grafbase is a GraphQL backend platform, not a code formatter.
+- grafbase:lint (×1): not an answer: A lint command for the Grafbase platform, not a code formatter.
+- grain (×1): **to the Inbox** as Grain (race): Grain is a programming language whose CLI includes a built-in source formatter (grain format).
+- grain:format (×1): the model's name 'Grain' is **in the Inbox only: still rejected in play**: The grain format subcommand of the Grain language's CLI rewrites Grain source into a canonical layout.
+- gray (×1): not an answer: Unsure of a formatter by this exact name, so not counted.
+- hacktoberfest (×1): not an answer: Hacktoberfest is an annual open-source event, not a tool.
+- hadolint (×1): not an answer: Hadolint is a Dockerfile linter, not a formatter.
+- haml-lint (×1): not an answer: haml-lint is a linter for HAML templates, not a formatter.
+- haskell-fourmolu (×1): the model's name 'Fourmolu' is already in the bank: Fourmolu is a Haskell source code formatter forked from Ormolu.
+- haskell-ormolu (×1): the model's name 'Ormolu' is already in the bank: Ormolu is a Haskell source code formatter with a fixed, opinionated output layout.
+- haxe-formatter (×1): **to the Inbox** as haxe-formatter (heisenbug): haxe-formatter is a code formatter for the Haxe language.
+- hclfmt (×1): **to the Inbox** as hclfmt (heisenbug): hclfmt is a formatter for HashiCorp Configuration Language (HCL) files.
+- hfmt (×1): **to the Inbox** as hfmt (heisenbug): hfmt is an early Haskell source code formatter.
+- hlint (×1): not an answer: HLint is a Haskell linter that suggests refactorings, not a formatter.
+- hongdown (×1): not an answer: Unsure of a formatter by this name, so not counted.
+- hougesen (×1): not an answer: Not a recognised code formatter.
+- htmlhint (×1): not an answer: HTMLHint is a linter for HTML, not a formatter.
+- iStyle (×1): not an answer: Unsure of a formatter by this name, so not counted.
+- imba (×1): not an answer: Imba is a programming language, not a formatter.
+- importlab (×1): not an answer: Importlab is Google's Python import dependency analyzer, not a formatter.
+- inko (×1): **to the Inbox** as Inko (race): Inko is a programming language whose CLI includes a built-in formatter (inko fmt).
+- inko:fmt (×1): the model's name 'Inko' is **in the Inbox only: still rejected in play**: The inko fmt command of the Inko language's CLI rewrites source into a canonical layout.
+- isort (×1): **to the Inbox** as isort (leak): isort rewrites Python import statements into a canonical, consistent layout without changing behaviour.
+- janet-spork-git (×1): not an answer: Not a formatter I can confidently identify; spork is a Janet utility library, not a code formatter.
+- joker (×1): **to the Inbox** as Joker (race): Joker is a Clojure linter with a built-in fmt subcommand that rewrites code into a canonical layout.
+- joker-bin (×1): not an answer: A packaging name for the Joker binary, not a distinct formatter.
+- jqfmt (×1): not an answer: Unsure whether a jq formatter by this name exists.
+- jqlang (×1): not an answer: Name of the jq project's organisation, not a formatter.
+- json (×1): not an answer: A data format, not a named formatter tool.
+- json5format (×1): **to the Inbox** as json5format (heisenbug): json5format is a Rust crate that reformats JSON5 documents while preserving comments.
+- json_repair (×1): not an answer: Repairs malformed JSON rather than rewriting valid code into a canonical layout.
+- jsona (×1): **to the Inbox** as JSONA (heisenbug): JSONA is a JSON-superset language whose official toolchain includes a formatter.
+- jsona:format (×1): the model's name 'JSONA' is **in the Inbox only: still rejected in play**: The format subcommand of the JSONA toolchain, which canonically reformats JSONA files.
+- jsona:lint (×1): not an answer: The lint subcommand checks rather than rewrites code.
+- jsonlint (×1): not an answer: A JSON validator and linter, not a formatter.
+- jsonlint:sort (×1): not an answer: A key-sorting option of a validator, not a formatter tool.
+- jsonnet-lint (×1): not an answer: A linter, not a formatter; the formatter is jsonnetfmt.
+- jsonpp (×1): **to the Inbox** as jsonpp (leak): jsonpp is a JSON pretty-printer, which canonically reformats JSON layout.
+- juliaformatter.jl (×1): **to the Inbox** as JuliaFormatter.jl (leak): JuliaFormatter.jl is a Julia package that formats Julia source code.
+- just (×1): not an answer: Just is primarily a command runner; the formatting feature is a flag, not the tool's identity.
+- just --fmt (×1): **to the Inbox** as just --fmt (leak): The --fmt flag of the just tool reformats justfiles into a canonical layout.
+- jwiegley (×1): not an answer: A GitHub username, not a formatter.
+- kcl (×1): **to the Inbox** as KCL (race): KCL is a configuration language whose CLI includes a fmt command for canonical formatting.
+- kcl:fmt (×1): the model's name 'KCL' is **in the Inbox only: still rejected in play**: The fmt subcommand of the KCL CLI, which reformats KCL source code.
+- kcl:lint (×1): not an answer: The lint subcommand checks code rather than rewriting it.
+- kdlfmt:v1 (×1): the model's name 'kdlfmt' is already in the bank: kdlfmt is a formatter for KDL documents, with a v1 release line.
+- kdlfmt:v2 (×1): the model's name 'kdlfmt' is already in the bank: kdlfmt is a formatter for KDL documents, with a v2 release line.
+- kdoc-formatter (×1): not an answer: Unsure whether a KDoc formatter by this name exists.
+- keep-sorted (×1): not an answer: It sorts marked line ranges rather than rewriting whole source files into a canonical layout.
+- kube-linter (×1): not an answer: It is a linter for Kubernetes manifests and does not rewrite code.
+- kube-linter:lint (×1): not an answer: It is a linter for Kubernetes manifests and does not rewrite code.
+- kulala-fmt:check (×1): not an answer: The check mode only verifies formatting and does not rewrite the source.
+- kulala-fmt:format (×1): the model's name 'kulala-fmt' is already in the bank: kulala-fmt is the formatter for .http request files in the Kulala HTTP client, and this is its format command.
+- ledger-mode (×1): not an answer: It is an Emacs major mode for editing ledger files, not a formatter tool.
+- lib2to3 (×1): not an answer: It is a Python 2-to-3 conversion library, not a canonical code formatter.
+- libcst (×1): not an answer: It is a concrete syntax tree library for codemods, not a formatting tool on its own.
+- life4 (×1): not an answer: It is not a known code formatter.
+- luacheck (×1): not an answer: It is a static linter for Lua and does not rewrite code.
+- luau-analyze (×1): not an answer: It is the Luau type checker and analyzer, not a formatter.
+- mado (×1): not an answer: It is a Markdown linter and I am not confident it formats code.
+- mado:check (×1): not an answer: It is a Markdown linter check command and does not rewrite code.
+- mago (×1): **to the Inbox** as Mago (race): Mago is a PHP toolchain whose formatter rewrites PHP into a canonical layout.
+- mago:analyze (×1): not an answer: This is Mago's static analysis command, not a formatting command.
+- mago:analyze:fix (×1): not an answer: This is an analysis auto-fix command, not canonical layout formatting.
+- mago:analyze:fix:unsafe (×1): not an answer: This is an unsafe analysis auto-fix command, not canonical layout formatting.
+- mago:format (×1): the model's name 'Mago' is **in the Inbox only: still rejected in play**: Mago is a PHP toolchain, and this is its format command that rewrites PHP into a canonical layout.
+- mago:lint (×1): not an answer: This is Mago's linting command, not formatting.
+- mago:lint:fix (×1): not an answer: This is a lint auto-fix command, not canonical layout formatting.
+- mago:lint:fix:unsafe (×1): not an answer: This is an unsafe lint auto-fix command, not canonical layout formatting.
+- markdown (×1): not an answer: Markdown is a markup language, and the name alone does not identify a formatting tool.
+- markdownlint (×1): not an answer: It is a Markdown linter and does not act as a canonical formatter.
+- markdownlint-cli2 (×1): not an answer: It is a Markdown linter CLI and does not act as a canonical formatter.
+- markuplint (×1): not an answer: It is an HTML linter and does not rewrite code into a canonical layout.
+- massedit (×1): not an answer: It is a Python bulk-edit tool that runs find-and-replace style changes, not a canonical formatter.
+- mbake (×1): **to the Inbox** as mbake (heisenbug): It is a Makefile formatter and linter that rewrites Makefiles into a consistent layout.
+- mbake:format (×1): the model's name 'mbake' is **in the Inbox only: still rejected in play**: It is the format subcommand of the mbake Makefile formatter.
+- mbake:validate (×1): not an answer: Validate is a check-only subcommand that reports problems rather than rewriting code.
+- md (×1): not an answer: It is too generic to name a specific code formatter.
+- md-padding (×1): not an answer: I cannot confirm it as a known code formatter.
+- mdsf-vscode (×1): the model's name 'MDSF' is already in the bank: It is the VS Code extension for MDSF, a tool that runs formatters over code blocks in Markdown.
+- mdsf.json (×1): not an answer: It is a configuration file name, not a formatter.
+- mdsf.mhouge.dk/ (×1): the model's name 'MDSF' is already in the bank: It is the project website for MDSF, a tool that formats embedded source code.
+- mdsf:format (×1): the model's name 'MDSF' is already in the bank: It is the format command of MDSF, which rewrites embedded code blocks.
+- mdsf:verify (×1): not an answer: Verify is a check-only mode and I am unsure it rewrites code.
+- meson (×1): not an answer: Meson is a build system, not a code formatter.
+- meson format (×1): not an answer: I am unsure whether Meson provides a formatting command.
+- meson:fmt (×1): not an answer: I am unsure whether Meson provides a formatting command.
+- mh_lint (×1): not an answer: I cannot confirm it as a known code formatter.
+- mh_style (×1): not an answer: I cannot confirm it as a known code formatter.
+- mise (×1): not an answer: It is a development tool and version manager, not a code formatter.
+- mise.toml (×1): not an answer: It is a configuration file, not a formatter.
+- mise:fmt (×1): not an answer: Mise itself is not a formatter, and this is not a formatter's name.
+- misspell (×1): not an answer: It corrects spelling mistakes rather than normalizing code layout.
+- mix (×1): not an answer: Mix is Elixir's build tool, and the bare name is not a formatter.
+- mix format (×1): **to the Inbox** as mix format (leak): It is the built-in Elixir formatter invoked through Mix.
+- mix:format (×1): already added to the Inbox earlier in this run: It is the built-in Elixir formatter invoked through Mix.
+- mojo (×1): not an answer: It is a programming language, and the bare name is not a formatter.
+- mojo format (×1): **to the Inbox** as mojo format (race): It is the built-in formatting command of the Mojo language toolchain.
+- mojo-git (×1): not an answer: No known Mojo formatter by this name; Mojo's formatter is invoked as a subcommand.
+- mojo:format (×1): already added to the Inbox earlier in this run: The Mojo toolchain includes a `mojo format` subcommand that rewrites Mojo source.
+- muon (×1): **to the Inbox** as muon (leak): The muon Meson-compatible build tool includes a `muon fmt` command for formatting meson.build files.
+- muon:fmt (×1): **to the Inbox** as muon fmt (leak): Muon's `fmt` subcommand reformats meson build files.
+- muon:lint (×1): not an answer: Muon's known subcommands do not include a lint command that rewrites code.
+- mypy (×1): not an answer: mypy is a static type checker, not a formatter.
+- nasmfmt (×1): **to the Inbox** as nasmfmt (heisenbug): nasmfmt is a formatter for NASM assembly source.
+- nginx-config-formatter (×1): **to the Inbox** as nginx-config-formatter (heisenbug): nginx-config-formatter is a published tool that reformats nginx configuration files.
+- nginxbeautifier (×1): **to the Inbox** as nginxbeautifier (heisenbug): nginxbeautifier is a tool that beautifies nginx configuration files.
+- nickel (×1): **to the Inbox** as Nickel (leak): The Nickel configuration language's CLI includes a `format` command that rewrites Nickel source.
+- nickel:format (×1): **to the Inbox** as nickel format (leak): The `nickel format` subcommand reformats Nickel source files.
+- nim (×1): not an answer: Nim is a programming language; its formatter is the separate nimpretty tool.
+- nix (×1): not an answer: Nix is a package manager; `nix fmt` only delegates to a configured formatter.
+- no-optional (×1): not an answer: Not a known formatter or tool name.
+- node-cljfmt (×1): not an answer: Not a recognised formatter; cljfmt is the Clojure formatter itself.
+- nomad (×1): **to the Inbox** as Nomad (leak): HashiCorp Nomad's CLI includes a `fmt` command that canonicalises HCL job files.
+- nomad:fmt (×1): **to the Inbox** as nomad fmt (leak): The `nomad fmt` subcommand rewrites Nomad HCL files into canonical layout.
+- nph-bin (×1): the model's name 'nph' is already in the bank: nph is a Nim source code formatter, and nph-bin is its binary distribution.
+- npm (×1): not an answer: npm is a package manager and does not format source code.
+- npm-groovy-lint (×1): **to the Inbox** as npm-groovy-lint (heisenbug): npm-groovy-lint is a Groovy linter that also includes a formatting option.
+- npm/npx (×1): not an answer: npm and npx are package-runner tools, not code formatters.
+- numft (×1): not an answer: Not a known formatter or tool name.
+- nushell (×1): not an answer: Nushell is a shell, not a code formatter.
+- oelint-adv (×1): not an answer: oelint-adv is a linter for BitBake recipes, not primarily a formatter.
+- opa (×1): **to the Inbox** as OPA (leak): Open Policy Agent's CLI includes `opa fmt`, which formats Rego policy files.
+- opa:fmt (×1): **to the Inbox** as opa fmt (leak): Open Policy Agent's `opa fmt` subcommand canonically formats Rego policy files.
+- oxlint (×1): not an answer: oxlint is a linter, not a formatter.
+- packer (×1): not an answer: HashiCorp Packer is an image-build tool; the bare name is not a formatter.
+- packer:fix (×1): not an answer: `packer fix` upgrades old template syntax rather than formatting layout.
+- packer:fmt (×1): **to the Inbox** as packer fmt (leak): HashiCorp Packer's `packer fmt` subcommand rewrites HCL2 templates into canonical style.
+- packer:validate (×1): not an answer: `packer validate` checks templates and does not rewrite them.
+- panache:format (×1): the model's name 'Panache' is already in the bank: Panache is a Rust formatter and linter for Pandoc-flavoured Markdown, with a `format` command.
+- panache:lint (×1): the model's name 'Panache' is already in the bank: Panache is a Markdown formatter, so the tool qualifies even though this subcommand only lints.
+- perflint (×1): not an answer: perflint is a Python linter for performance anti-patterns, not a formatter.
+- php-cs-fixer:fix (×1): the model's name 'PHP-CS-Fixer' is already in the bank: PHP-CS-Fixer is a widely used tool that automatically reformats PHP code to a coding standard.
+- phpStylist (×1): not an answer: Unsure whether this is a real, named PHP formatter, so not accepted.
+- phpinsights (×1): not an answer: PHP Insights is primarily a code-quality analyser, not a formatter.
+- phpinsights:fix (×1): not an answer: PHP Insights' fix mode is a side feature of a code-quality analyser, not a formatter.
+- pindent (×1): **to the Inbox** as pindent (heisenbug): pindent is a real Python script that re-indents source code and adjusts END comments.
+- pint (×1): the model's name 'Laravel Pint' is already in the bank: Laravel Pint is a PHP code style fixer that automatically reformats code.
+- pkl (×1): not an answer: Pkl is a configuration language; the bare name does not name a formatter.
+- pkl format (×1): **to the Inbox** as pkl format (heisenbug): Apple's Pkl CLI has a `pkl format` command that rewrites Pkl source into a canonical layout.
+- pkl:format (×1): already added to the Inbox earlier in this run: Apple's Pkl CLI has a `pkl format` command that rewrites Pkl source into a canonical layout.
+- pre-commit (×1): not an answer: pre-commit is a git-hook framework that runs tools, not a formatter itself.
+- pre-commit-hooks.yaml (×1): not an answer: This is a configuration file name, not a named tool.
+- prettier plugin (×1): not an answer: This is a generic category of extension, not a named instance.
+- prettierignore (×1): not an answer: This is a Prettier ignore-file name, not a formatter.
+- prettierrc (×1): not an answer: This is a Prettier config-file name, not a formatter.
+- pretty-printer (×1): not an answer: This is a generic term, not a specific named tool.
+- prisma (×1): **to the Inbox** as Prisma (leak): Prisma's `prisma format` command canonically formats schema.prisma files.
+- prisma:format (×1): **to the Inbox** as prisma format (race): Prisma's CLI subcommand that rewrites schema.prisma files into canonical layout.
+- proselint (×1): not an answer: A prose linter that checks writing style and does not rewrite code.
+- protolint (×1): not an answer: A Protocol Buffers linter, not primarily a formatter.
+- ptop (×1): not an answer: A process monitor, not a code tool.
+- pug-lint (×1): not an answer: A linter for Pug templates, not a formatter.
+- puppet-lint (×1): not an answer: A Puppet linter, not a formatter.
+- purescript-tidy (×1): the model's name 'purs-tidy' is already in the bank: The official PureScript source formatter, published as purescript-tidy with binary purs-tidy.
+- purty (×1): **to the Inbox** as purty (heisenbug): An older PureScript code pretty-printer, superseded by purs-tidy.
+- pyall (×1): not an answer: No known code formatter by this name.
+- pybetter (×1): not an answer: Applies automated code improvements rather than a canonical-layout formatter.
+- pycln (×1): not an answer: Removes unused imports; not a formatter.
+- pycodestyle (×1): not an answer: A PEP 8 style checker that reports issues without rewriting code.
+- pydocformatter (×1): not an answer: No tool by this exact name; the real docstring formatter is docformatter.
+- pydoclint (×1): not an answer: A docstring linter that checks rather than rewrites.
+- pydocstringformatter (×1): **to the Inbox** as pydocstringformatter (heisenbug): A real tool that rewrites Python docstrings into a consistent format.
+- pydocstyle (×1): not an answer: A docstring style checker, not a formatter.
+- pyflakes (×1): not an answer: A linter for detecting errors, not a formatter.
+- pyformat (×1): not an answer: Not a well-known formatter; unsure it exists as a named tool.
+- pylint (×1): not an answer: A Python linter that reports issues and does not rewrite code.
+- pymarkdownlnt (×1): **to the Inbox** as pymarkdownlnt (heisenbug): A Markdown linter whose fix mode rewrites files into a canonical layout.
+- pymarkdownlnt:fix (×1): the model's name 'pymarkdownlnt' is **in the Inbox only: still rejected in play**: The fix subcommand of pymarkdownlnt, which reformats Markdown files.
+- pyment (×1): not an answer: Generates or converts docstrings, not a formatter.
+- pyrefly (×1): not an answer: A Python type checker, not a formatter.
+- python (×1): not an answer: The Python interpreter, not a formatter.
+- python-black (×1): the model's name 'Black' is already in the bank: Black is the widely used opinionated Python code formatter.
+- python-gdtoolkit (×1): the model's name 'gdtoolkit' is **in the Inbox only: still rejected in play**: GDToolkit's gdformat rewrites GDScript into a canonical layout.
+- python-gersemi (×1): the model's name 'gersemi' is already in the bank: gersemi is a Python CMake formatter that rewrites CMakeLists files into a consistent style.
+- python-sqlparse (×1): **to the Inbox** as sqlparse (race): sqlparse is a Python SQL library whose format() function reindents and reformats SQL.
+- python-xmlformatter (×1): the model's name 'xmlformatter' is already in the bank: xmlformatter is a Python tool that reindents XML into a canonical layout.
+- python3 (×1): not an answer: It is the Python interpreter, not a formatter.
+- pythonic (×1): not an answer: It is not a known named code formatter.
+- pyupgrade (×1): not an answer: It rewrites Python to newer syntax idioms rather than enforcing a canonical layout.
+- qa (×1): not an answer: It is not a named code formatter.
+- qmlfmt (×1): **to the Inbox** as qmlfmt (race): qmlfmt is a community formatter for QML source files.
+- qmllint (×1): not an answer: It is a QML linter, not a formatter.
+- qt5-declarative (×1): not an answer: It is a Qt package name, not a formatter.
+- quick-lint-js (×1): not an answer: It is a JavaScript linter, not a formatter.
+- r-air-bin (×1): the model's name 'Air' is already in the bank: Air is Posit's R formatter that rewrites R code into a consistent style.
+- r-formatr (×1): **to the Inbox** as formatR (race): formatR is an R package that reformats R code.
+- r-styler (×1): the model's name 'styler' is already in the bank: styler is an R package that restyles R code to a canonical layout.
+- raco (×1): not an answer: It is the general Racket command-line tool, not a formatter on its own.
+- raco fmt (×1): **to the Inbox** as raco fmt (race): raco fmt is Racket's built-in code formatter subcommand.
+- raco:fmt (×1): already added to the Inbox earlier in this run: raco:fmt refers to Racket's raco fmt formatter under another spelling.
+- reek (×1): not an answer: It is a Ruby code smell detector, not a formatter.
+- refactor (×1): not an answer: It is a generic term, not a named tool.
+- refmt (×1): **to the Inbox** as refmt (leak): refmt is the ReasonML formatter that rewrites Reason and OCaml code into a canonical style.
+- refurb (×1): not an answer: It is a Python refactoring tool that modernizes idioms, not a canonical-layout formatter.
+- regal (×1): not an answer: It is a Rego linter whose fixes are not a canonical-layout formatter.
+- regal:fix (×1): not an answer: It applies lint auto-fixes rather than canonical formatting.
+- regal:lint (×1): not an answer: It is a linter, not a formatter.
+- removestar (×1): not an answer: Removes wildcard imports; it does not reformat source into a canonical layout.
+- reorder-python-imports (×1): **to the Inbox** as reorder-python-imports (heisenbug): A Python tool that rewrites import statements into a canonical order without changing behaviour.
+- rescript (×1): not an answer: Names the ReScript language and build toolchain, not a formatter on its own.
+- rescript format (×1): **to the Inbox** as ReScript format (race): ReScript's built-in `rescript format` command rewrites code into its canonical style.
+- rescript:format (×1): already added to the Inbox earlier in this run: A script alias for ReScript's built-in formatter.
+- revive (×1): not an answer: A Go linter, not a code formatter.
+- rishirdua (×1): not an answer: Not a recognised tool name.
+- roc (×1): not an answer: Names the Roc language and compiler, not a formatter on its own.
+- roc fmt (×1): **to the Inbox** as roc fmt (race): Roc's built-in `roc format` command rewrites code into its canonical layout.
+- roc-nightly-bin (×1): not an answer: A packaging name for a nightly Roc binary, not a formatter.
+- roc:format (×1): the model's name 'roc fmt' is **in the Inbox only: still rejected in play**: A script alias for Roc's built-in formatter.
+- rope (×1): not an answer: A Python refactoring library, not a layout formatter.
+- rubocop (×1): **to the Inbox** as RuboCop (leak): A Ruby linter whose auto-correct mode rewrites code layout and style without changing meaning.
+- ruff (×1): **to the Inbox** as Ruff (npe): A Python tool whose `ruff format` subcommand rewrites code into a canonical layout.
+- ruff:check (×1): not an answer: Refers to Ruff's linting command, not its formatter.
+- ruff:format (×1): the model's name 'Ruff' is **in the Inbox only: still rejected in play**: Refers to Ruff's `format` subcommand, which rewrites code into a canonical layout.
+- rumdl (×1): **to the Inbox** as rumdl (heisenbug): A Rust Markdown linter that also includes a formatter for canonical layout.
+- rumdl:check (×1): not an answer: Refers to rumdl's lint-check step, not formatting.
+- rumdl:check:fix (×1): not an answer: A lint-check with autofix, not a named formatter.
+- rumdl:fmt (×1): the model's name 'rumdl' is **in the Inbox only: still rejected in play**: Refers to rumdl's formatting subcommand, which rewrites Markdown into a canonical layout.
+- rune (×1): not an answer: Names the Rune language and toolchain, not a formatter on its own.
+- rune:fmt (×1): **to the Inbox** as rune fmt (heisenbug): Refers to Rune's built-in `rune fmt` command, which rewrites code into a canonical layout.
+- rust (×1): not an answer: Names a language, not a formatter.
+- rust-toolchain.toml (×1): not an answer: A toolchain configuration file, not a formatter.
+- rustfmt.toml (×1): not an answer: A configuration file for rustfmt, not the formatter itself.
+- rustfmt:2015 (×1): the model's name 'rustfmt' is already in the bank: The official Rust code formatter; the edition suffix is just a variant label.
+- rustfmt:2018 (×1): the model's name 'rustfmt' is already in the bank: The official Rust code formatter; the edition suffix is just a variant label.
+- rustfmt:2021 (×1): the model's name 'rustfmt' is already in the bank: The official Rust code formatter; the edition suffix is just a variant label.
+- rustfmt:2024 (×1): the model's name 'rustfmt' is already in the bank: The official Rust code formatter; the edition suffix is just a variant label.
+- rustywind (×1): **to the Inbox** as rustywind (race): Rewrites Tailwind CSS class lists into a canonical order without changing their effect.
+- salt-lint (×1): not an answer: A linter for Salt states; it reports problems rather than rewriting code.
+- scala (×1): not an answer: A programming language, not a formatter; the formatter is scalafmt.
+- schemas (×1): not an answer: Not a named tool, just a generic word.
+- selene (×1): not an answer: A Lua linter, not a formatter.
+- semgrep (×1): not an answer: A static-analysis and pattern-matching tool, not a formatter.
+- semistandard (×1): **to the Inbox** as semistandard (race): A JavaScript style tool that auto-fixes code to Standard style with semicolons.
+- shed (×1): not an answer: Unsure whether this is a real named code formatter.
+- shellcheck (×1): not an answer: A shell script linter that reports issues rather than reformatting code.
+- shellharden (×1): not an answer: A shell script quoting and hardening tool, not a layout formatter.
+- slim-lint (×1): not an answer: A linter for Slim templates, not a formatter.
+- solhint (×1): not an answer: A Solidity linter, not a formatter.
+- sphinx-lint (×1): not an answer: A linter for reStructuredText and Sphinx docs, not a formatter.
+- spork (×1): not an answer: Not a code formatter.
+- sqlfluff:fix (×1): the model's name 'SQLFluff' is already in the bank: SQL linter and formatter whose fix mode rewrites SQL to a consistent layout.
+- sqlfluff:format (×1): the model's name 'SQLFluff' is already in the bank: SQL linter and formatter whose format mode rewrites SQL to a consistent layout.
+- sqlfluff:lint (×1): the model's name 'SQLFluff' is already in the bank: Names SQLFluff, a real SQL formatter, though this mode only reports issues.
+- sqlfmt-bin (×1): the model's name 'sqlfmt' is already in the bank: Binary name for sqlfmt, a real SQL formatter.
+- sqlformat (×1): **to the Inbox** as sqlformat (race): Command-line SQL formatter from the sqlparse Python package.
+- sqlint (×1): not an answer: A SQL linter, not a formatter.
+- sqlparse (×1): already added to the Inbox earlier in this run: A Python SQL parsing library that also provides SQL formatting.
+- sqruff-bin (×1): the model's name 'sqruff' is already in the bank: Sqruff is a Rust SQL linter and formatter, and sqruff-bin is its binary packaging name.
+- squawk (×1): not an answer: Squawk is a PostgreSQL migration linter, not a formatter.
+- ssort (×1): not an answer: Unsure: ssort reorders Python definitions by dependency rather than applying a canonical layout formatter.
+- standard (×1): **to the Inbox** as StandardJS (race): The npm package 'standard' is the JavaScript Standard Style tool, which auto-fixes code to a canonical style.
+- standardjs (×1): already added to the Inbox earlier in this run: StandardJS is a JavaScript style guide with an automatic code fixer that rewrites code to a canonical layout.
+- standardrb (×1): **to the Inbox** as StandardRB (race): StandardRB is the Ruby counterpart of StandardJS, with an auto-fix mode that rewrites code to a canonical style.
+- statix (×1): not an answer: Statix is a Nix linter that applies lint fixes, not a canonical formatter.
+- statix:check (×1): not an answer: This is statix's lint-check mode, which is linting rather than formatting.
+- statix:fix (×1): not an answer: This is statix's lint-fix mode, which applies lint fixes rather than reformatting layout.
+- stree (×1): the model's name 'SyntaxTree' is already in the bank: The SyntaxTree Ruby gem provides the stree format command, which canonically reformats Ruby code.
+- stylefmt (×1): **to the Inbox** as stylefmt (race): Stylefmt is a CSS formatter that rewrites stylesheets into a consistent layout.
+- styleguide (×1): not an answer: Not a specific named formatter; it is a generic term for a style guide.
+- stylelint (×1): not an answer: Stylelint is primarily a CSS linter, and its autofix is not a canonical formatter.
+- superhtml (×1): **to the Inbox** as SuperHTML (heisenbug): SuperHTML is an HTML language server and tool whose fmt command reformats HTML.
+- superhtml:check (×1): not an answer: This is SuperHTML's validation/check mode, which is not formatting.
+- superhtml:fmt (×1): the model's name 'SuperHTML' is **in the Inbox only: still rejected in play**: SuperHTML's fmt subcommand rewrites HTML into a canonical layout.
+- svlint (×1): not an answer: Svlint is a SystemVerilog linter, not a formatter.
+- swiftlint (×1): not an answer: SwiftLint is a linter; its Swift formatters are swift-format and SwiftFormat.
+- taplo fmt (×1): the model's name 'Taplo' is already in the bank: Taplo is a TOML toolkit whose fmt subcommand reformats TOML files.
+- taplo-cli (×1): the model's name 'Taplo' is already in the bank: taplo-cli is the command-line package for Taplo, which includes its TOML formatter.
+- tclint (×1): not an answer: Unsure whether tclint is a formatter rather than a linter.
+- templ (×1): **to the Inbox** as templ (race): Templ is a Go templating language whose toolchain includes a templ fmt formatter.
+- templ:fmt (×1): the model's name 'templ' is **in the Inbox only: still rejected in play**: templ:fmt is the formatting subcommand of the Templ toolchain.
+- terraform (×1): **to the Inbox** as Terraform (leak): Terraform's terraform fmt command rewrites configuration files into the canonical HCL style.
+- terragrunt (×1): **to the Inbox** as Terragrunt (heisenbug): Terragrunt's hclfmt command reformats HCL configuration files into a canonical layout.
+- terragrunt:hclfmt (×1): **to the Inbox** as Terragrunt hclfmt (leak): Terragrunt's hclfmt subcommand rewrites HCL files into canonical formatting.
+- texlive-binextra (×1): not an answer: It is a TeX Live packaging component of helper binaries, not a code formatter.
+- textlint (×1): not an answer: It is a linter for prose text, not a source-code formatter.
+- textlint:fix (×1): not an answer: It is a prose linter's auto-fix mode, not a source-code formatter.
+- teyit (×1): not an answer: It is a Turkish fact-checking site, not a computing tool.
+- tidy (×1): **to the Inbox** as HTML Tidy (npe): HTML Tidy rewrites and reindents HTML/XML markup into a clean, consistent layout.
+- tlint (×1): not an answer: Unsure of a well-known tool by this name that formats code.
+- tlint:format (×1): not an answer: Unsure of a well-known tool by this name that formats code.
+- tofu (×1): not an answer: OpenTofu is an infrastructure-as-code tool, not a formatter by itself.
+- tofu:fmt (×1): **to the Inbox** as OpenTofu fmt (leak): The tofu fmt subcommand rewrites OpenTofu configuration files into canonical HCL style.
+- tombi:format (×1): the model's name 'Tombi' is already in the bank: Tombi is a TOML toolkit whose format command rewrites TOML into a canonical layout.
+- tombi:lint (×1): the model's name 'Tombi' is already in the bank: Tombi is a TOML formatter, so this refers to that tool even though the subcommand lints.
+- toml-sort (×1): **to the Inbox** as toml-sort (race): toml-sort rewrites TOML files into a consistently sorted, canonical layout without changing their meaning.
+- tools (×1): not an answer: It is a generic word, not a named formatter.
+- topiary (×1): **to the Inbox** as Topiary (race): Topiary is a tree-sitter-based code formatter from Tweag supporting multiple languages.
+- tryceratops (×1): not an answer: It is a Python linter for exception-handling patterns, not a formatter.
+- ts-standard (×1): **to the Inbox** as ts-standard (heisenbug): ts-standard wraps JavaScript Standard Style for TypeScript and auto-fixes code layout.
+- tsp (×1): **to the Inbox** as TypeSpec (heisenbug): The tsp CLI of TypeSpec includes a format command that canonicalises .tsp files.
+- tsp:format (×1): the model's name 'TypeSpec' is **in the Inbox only: still rejected in play**: TypeSpec's tsp format command rewrites .tsp files into a canonical layout.
+- tsqllint (×1): not an answer: It is a T-SQL linter that reports issues rather than reformatting code.
+- twig-cs-fixer:check (×1): the model's name 'twig-cs-fixer' is already in the bank: twig-cs-fixer auto-fixes Twig template coding-standard layout, and this is its check mode.
+- twig-cs-fixer:fix (×1): the model's name 'twig-cs-fixer' is already in the bank: twig-cs-fixer's fix command rewrites Twig templates to match coding standards.
+- twig-cs-fixer:lint (×1): the model's name 'twig-cs-fixer' is already in the bank: twig-cs-fixer is a Twig style fixer, so this refers to that tool.
+- twigcs (×1): not an answer: It is a Twig coding-standards checker that reports violations without reformatting.
+- ty (×1): not an answer: It is Astral's Python type checker, not a formatter.
+- typescript (×1): not an answer: TypeScript is a language, and its compiler does not work as a formatter.
+- typos (×1): not an answer: typos is a spell checker for source code and does not rewrite layout.
+- uiua (×1): not an answer: Uiua is a programming language; its formatter is the separate fmt subcommand.
+- uiua:fmt (×1): **to the Inbox** as uiua fmt (heisenbug): The Uiua interpreter's fmt subcommand rewrites Uiua source into canonical layout.
+- unify (×1): not an answer: Unable to confirm it as a canonical-layout formatter.
+- unimport (×1): not an answer: unimport removes unused imports rather than reformatting code layout.
+- usort (×1): **to the Inbox** as usort (heisenbug): usort is a Python tool whose format command rewrites imports into a canonical sorted order.
+- v fmt (×1): **to the Inbox** as v fmt (heisenbug): The V language toolchain's fmt command rewrites V source into canonical layout.
+- v:fmt (×1): already added to the Inbox earlier in this run: The V language toolchain's fmt command rewrites V source into canonical layout.
+- vacuum (×1): not an answer: vacuum is an OpenAPI linter, not a formatter.
+- vacuum:lint (×1): not an answer: vacuum is an OpenAPI linter, and lint does not rewrite source into canonical layout.
+- verusfmt (×1): **to the Inbox** as verusfmt (heisenbug): verusfmt is a formatter for Verus, a Rust-based verification language.
+- veryl (×1): not an answer: Veryl is a hardware description language, and its formatter is the separate fmt command.
+- veryl:fmt (×1): **to the Inbox** as veryl fmt (heisenbug): The Veryl toolchain's fmt command rewrites Veryl source into canonical layout.
+- vhdl-style-guide (×1): **to the Inbox** as vhdl-style-guide (heisenbug): VSG (VHDL Style Guide) is a VHDL linter whose --fix option rewrites code to a style.
+- vint (×1): not an answer: vint is a Vim script linter and does not rewrite code.
+- vint:neovim (×1): not an answer: vint is a Vim script linter and does not rewrite code.
+- vlang (×1): not an answer: vlang is the V programming language; its formatter is the separate fmt command.
+- wa (×1): not an answer: No known code formatter by this name.
+- wa:fmt (×1): not an answer: No known code formatter by this name.
+- wfindent (×1): not an answer: No known code formatter by this name.
+- write-good (×1): not an answer: write-good is a linter for English prose, not source code.
+- xmllint (×1): **to the Inbox** as xmllint (leak): xmllint from libxml2 has a --format option that reindents XML into canonical layout.
+- xo (×1): not an answer: xo is a JavaScript linter whose auto-fix is secondary to its linting role.
+- xq (×1): not an answer: xq is primarily a query tool for XML and YAML, not a formatter.
+- xq:html (×1): not an answer: Not a recognised formatter name; the xq tool is a jq-style XML/JSON processor.
+- yamllint (×1): not an answer: A YAML linter that reports problems but does not rewrite source.
+- yard-lint (×1): not an answer: A linter for YARD documentation comments, not a code formatter.
+- yq (×1): not an answer: Primarily a YAML query tool; not clearly a named canonical code formatter.
+- zig (×1): not an answer: The name of a programming language, not a formatter tool.
+- zig fmt (×1): **to the Inbox** as zig fmt (leak): The built-in Zig compiler subcommand that rewrites Zig source into the canonical layout.
+- zig:fmt (×1): not an answer: Not a named tool; it is a task-style notation rather than a distinct formatter.
+- ziggy (×1): not an answer: Not a known code formatter.
+- ziggy:check (×1): not an answer: Not a named tool; not a known formatter.
+- ziggy:fmt (×1): not an answer: Not a named tool; not a known formatter.
+- zprint-bin (×1): not an answer: A packaging name for zprint, not a distinct named formatter; unsure.
+- zsweep (×1): not an answer: Not a recognised code formatter.
+- zuban (×1): not an answer: A Python type checker, not a formatter.
+- zuban:check (×1): not an answer: Refers to zuban's type-checking mode, which is not formatting.
+- zuban:mypy (×1): not an answer: Refers to a mypy-compatible type checker, not a code formatter.

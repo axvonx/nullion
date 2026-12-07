@@ -1,0 +1,120 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## cheat-code · Name a video game cheat code
+- Acid Ammo · ×1
+- Addict 2006 · ×1
+- Amiga · ×1
+- Arcade · ×1
+- Azure Haights · ×1
+- B.C. Kid · ×1
+- Batman Returns · ×1
+- Battle Garegga · ×1
+- Beatmania GB · ×1
+- Boktai · ×1
+- CZeke · ×1
+- Capcom · ×1
+- Contra · ×1
+- Cydebot · ×1
+- Deadly Arts · ×1
+- Death · ×1
+- Electronic Arts · ×1
+- Ewok · ×1
+- Famicom · ×1
+- Final Fight 2 · ×1
+- French · ×1
+- Friday · ×1
+- Frogger · ×1
+- Galaga · ×1
+- Game Arts · ×1
+- Game Boy Color · ×1
+- Gish · ×1
+- Gradius · ×1
+- Gradius Gaiden · ×1
+- Gradius II · ×1
+- Gradius III · ×1
+- Gradius V · ×1
+- Grandia · ×1
+- Gs68 · ×1
+- Gyruss · ×1
+- Half-Life 2 · ×1
+- Heli Attack 3 · ×1
+- Hot Coffee mod · ×1
+- Hudson Soft · ×1
+- In The Groove · ×1
+- Jackal · ×1
+- Jh51681 · ×1
+- Kaleb.G · ×1
+- Kitsune Sniper · ×1
+- Koweja · ×1
+- Life Force · ×1
+- Lucas Arts · ×1
+- Make a donation · ×1
+- Measure · ×1
+- Microsoft Xbox · ×1
+- Midway · ×1
+- Mortal Kombat 3 · ×1
+- Ms. Pac-Man · ×1
+- Ned Scott · ×1
+- Nemesis · ×1
+- Nintendo 64 · ×1
+- Operation C · ×1
+- Orbulon · ×1
+- PC Engine · ×1
+- Pac-Man · ×1
+- PeaceNT · ×1
+- Pikawil · ×1
+- PlayStation 2 · ×1
+- Pop'n Twinbee · ×1
+- PopCap · ×1
+- Rholton · ×1
+- Roxor Games · ×1
+- Ryan Roos · ×1
+- SEGA Saturn · ×1
+- STBot · ×1
+- SYSS Mouse · ×1
+- Sandbox Mode · ×1
+- Sega · ×1
+- Sega Game Gear · ×1
+- Sega Saturn · ×1
+- Silent Hill 3 · ×1
+- Sonic Chaos · ×1
+- Sony · ×1
+- Spanish · ×1
+- Square Enix · ×1
+- Star Ocean · ×1
+- Star Wars · ×1
+- Tengen · ×1
+- Tetris · ×1
+- That Guy · ×1
+- Tom and Jerry · ×1
+- TonicBH · ×1
+- Trogdor · ×1
+- Twinbee · ×1
+- Ubisoft · ×1
+- Valve · ×1
+- Wmahan · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Zombie Nation · ×1
+- age of empires · ×1
+- diablo · ×1
+- doom · ×1
+- duke nukem · ×1
+- gaming · ×1
+- goldeneye 007 · ×1
+- gta · ×1
+- id Software · ×1
+- lara croft · ×1
+- list · ×1
+- metroid · ×1
+- mojo · ×1
+- mortal kombat · ×1
+- po-BR · ×1
+- punch out · ×1
+- sonic · ×1
+- star wars · ×1
+- the sims · ×1
+- tomb raider · ×1
+- tony hawk · ×1
+- watch mojo · ×1
+- zelda · ×1

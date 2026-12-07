@@ -185,3 +185,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/intel-microarchitecture.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (16): Meteor Lake, Lunar Lake, Amber Lake, Arrow Lake, Cougar Cove, Coyote Cove, Darkmont, Diamond Rapids, Emerald Rapids, Granite Rapids, Palm Cove, Panther Cove, Quark, Raptor Cove, Saltwell, Tukwila.
+- Folded into an existing answer as an alias (3): Broadwell-E -> Broadwell, Comet Lake-W -> Comet Lake, Skylake-X -> Skylake.
+- Rejected to design/inbox-rejected/intel-microarchitecture.md: 4.
+- Left for you in the Inbox: 43 (43 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Cedar Mill, Kittson, Presler, Sapphire Rapids, Sierra Forest, Silverthorne, Smithfield, Wildcat Lake, iAPX 432, Core.
+- Folded into an existing answer as an alias (3): Bonnell Saltwell -> Bonnell, Coffee Lake Refresh -> Coffee Lake, Gemini Lake Refresh -> Goldmont Plus.
+- Rejected to design/inbox-rejected/intel-microarchitecture.md: 0.
+- Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).

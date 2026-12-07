@@ -1,0 +1,117 @@
+# Missed-guess triage: linux-capability.md (2026-12-06)
+
+## linux-capability · Name a Linux capability
+
+- DESCRIPTION (×1): not an answer: It is a man-page section heading, not a capability.
+- F (×1): not an answer: It is not a capability name.
+- MANPAGES (×1): not an answer: It is a man-page section heading, not a capability.
+- NAME (×1): not an answer: It is a man-page section heading, not a capability.
+- NOTES (×1): not an answer: It is a man-page section heading, not a capability.
+- P (×1): not an answer: It is not a capability name.
+- SECBIT_KEEP_CAPS (×1): not an answer: It is a securebits flag described in capabilities(7), not a CAP_ capability name.
+- SECBIT_NOROOT (×1): not an answer: It is a securebits flag described in capabilities(7), not a CAP_ capability name.
+- SECBIT_NO_SETUID_FIXUP (×1): not an answer: It is a securebits flag described in capabilities(7), not a CAP_ capability name.
+- STANDARDS (×1): not an answer: It is a man-page section heading, not a capability.
+- VFS_CAP_REVISION_1 (×1): not an answer: It is a file-capability xattr format constant, not a CAP_ capability name.
+- VFS_CAP_REVISION_2 (×1): not an answer: It is a file-capability xattr format constant, not a CAP_ capability name.
+- VFS_CAP_REVISION_3 (×1): not an answer: It is a file-capability xattr format constant, not a CAP_ capability name.
+- accept (×1): not an answer: It is a socket system call, not a capability.
+- acct (×1): not an answer: It is a system call or process-accounting command, not a capability.
+- arp (×1): not an answer: It is a networking tool, not a capability.
+- bdflush (×1): not an answer: It is an obsolete kernel interface, not a capability.
+- bpf (×1): the model's name 'CAP_BPF' is already in the bank: It is the short form of CAP_BPF, which capabilities(7) defines for loading BPF programs.
+- cap_iab (×1): not an answer: It is a libcap function or tool, not a CAP_ capability name.
+- capget (×1): not an answer: It is a system call, not a capability.
+- capgetp (×1): not an answer: It is a libcap function, not a capability.
+- capset (×1): not an answer: It is a system call, not a capability.
+- capsetp (×1): not an answer: It is a libcap function, not a capability.
+- capsh (×1): not an answer: It is a shell utility for capabilities, not a capability.
+- captest (×1): not an answer: It is a test utility for capabilities, not a capability.
+- captree (×1): not an answer: A libcap utility that prints capability trees, not a capability.
+- cciss (×1): not an answer: A Linux block driver for HP Smart Array controllers, not a capability.
+- chmod (×1): not an answer: A shell command and syscall for file permissions, not a capability.
+- chroot (×1): not an answer: A syscall and command for changing the root directory, not a capability.
+- clone (×1): not an answer: A process-creation syscall, not a capability.
+- clone3 (×1): not an answer: A process-creation syscall, not a capability.
+- core (×1): not an answer: Not a Linux capability; it is a generic word, or a core dump concept.
+- ddp (×1): not an answer: An AppleTalk networking protocol module, not a capability.
+- epoll (×1): not an answer: An I/O event notification syscall family, not a capability.
+- español (×1): not an answer: The Spanish word for Spanish, not a Linux capability.
+- execve (×1): not an answer: A syscall for executing programs, not a capability.
+- fcntl (×1): not an answer: A syscall for file descriptor control, not a capability.
+- filecap (×1): not an answer: A libcap utility for listing file capabilities, not a capability.
+- fork (×1): not an answer: A process-creation syscall, not a capability.
+- getcap (×1): not an answer: A libcap utility for reading file capabilities, not a capability.
+- getenv (×1): not an answer: A C library function for reading environment variables, not a capability.
+- here (×1): not an answer: Not a Linux capability; it is a common English word or a shell here-doc term.
+- homectl (×1): not an answer: A systemd command for managing home directories, not a capability.
+- hpsa (×1): not an answer: A Linux driver for HP Smart Array controllers, not a capability.
+- intro (×1): not an answer: A man-page section name, not a capability.
+- ioctl (×1): not an answer: A device control syscall, not a capability.
+- ioperm (×1): not an answer: A syscall for port access; it relates to CAP_SYS_RAWIO but is not a capability name.
+- iopl (×1): not an answer: A syscall for I/O privilege level; it relates to CAP_SYS_RAWIO but is not a capability name.
+- ip (×1): not an answer: An iproute2 networking command, not a capability.
+- ip-vrf (×1): not an answer: A VRF concept and ip subcommand, not a capability.
+- kcmp (×1): not an answer: kcmp is a system call, not a CAP_ capability name.
+- keyctl (×1): not an answer: keyctl is a system call and command, not a capability.
+- killpg (×1): not an answer: killpg is a C library and system call function, not a capability.
+- ld.so (×1): not an answer: ld.so is the dynamic linker, not a capability.
+- libcap (×1): not an answer: libcap is a library for manipulating capabilities, not a capability itself.
+- linkat (×1): not an answer: linkat is a system call, not a capability.
+- madvise (×1): not an answer: madvise is a system call, not a capability.
+- mbind (×1): not an answer: mbind is a NUMA system call, not a capability.
+- mlock (×1): not an answer: mlock is a system call; the related capability is CAP_IPC_LOCK, not mlock.
+- mmap (×1): not an answer: mmap is a system call, not a capability.
+- mount (×1): not an answer: mount is a command and system call; mount privileges fall under CAP_SYS_ADMIN.
+- msgctl (×1): not an answer: msgctl is a System V message queue system call, not a capability.
+- msgget (×1): not an answer: msgget is a System V message queue system call, not a capability.
+- msgop (×1): not an answer: msgop is not a recognised Linux capability or interface name.
+- msr (×1): not an answer: msr refers to x86 model-specific registers, not a capability.
+- netcap (×1): not an answer: netcap is not a Linux capability name; the real ones are CAP_NET_* names.
+- netlink (×1): not an answer: netlink is a socket address family, not a capability.
+- nice (×1): not an answer: nice is a command and system call; the capability is CAP_SYS_NICE, not nice.
+- open (×1): not an answer: open is a system call, not a capability.
+- packet (×1): not an answer: packet names the AF_PACKET socket family, not a capability.
+- pipe (×1): not an answer: pipe is a system call and IPC mechanism, not a capability.
+- polski (×1): not an answer: polski is the Polish word for Polish, not a capability.
+- prctl (×1): not an answer: prctl is a system call, not a capability.
+- proc (×1): not an answer: proc refers to the /proc filesystem, not a capability.
+- ps (×1): not an answer: ps is a process-listing command, not a capability.
+- pscap (×1): not an answer: A libcap command that lists process capabilities, not a capability name.
+- ptrace (×1): not an answer: A system call; it relates to CAP_SYS_PTRACE but is not a CAP_ name.
+- random (×1): not an answer: Not a Linux capability; it names a device or generic term.
+- raw (×1): not an answer: A fragment of CAP_NET_RAW, not a full CAP_ name.
+- reboot (×1): not an answer: A system call and command; it relates to CAP_SYS_BOOT but is not a CAP_ name.
+- română (×1): not an answer: The Romanian word for Romanian; not a Linux capability.
+- sched (×1): not an answer: A scheduler subsystem name, not a CAP_ name.
+- seccomp (×1): not an answer: A kernel filtering facility and system call, not a CAP_ name.
+- semctl (×1): not an answer: A System V semaphore system call, not a capability.
+- semget (×1): not an answer: A System V semaphore system call, not a capability.
+- semop (×1): not an answer: A System V semaphore system call, not a capability.
+- setcap (×1): not an answer: A command-line tool for setting file capabilities, not a capability name.
+- seteuid (×1): not an answer: A system call for setting the effective user ID, not a CAP_ name.
+- setns (×1): not an answer: A system call for joining namespaces, not a capability name.
+- setpriv (×1): not an answer: A util-linux command for running with altered privileges, not a capability.
+- shmctl (×1): not an answer: A System V shared memory system call, not a capability.
+- shmget (×1): not an answer: A System V shared memory system call, not a capability.
+- shmop (×1): not an answer: Not a real name; the shared memory calls are shmat and shmdt, not a capability.
+- socket (×1): not an answer: A system call and generic networking term, not a CAP_ name.
+- spu_run (×1): not an answer: A spufs system call for Cell SPU execution, not a capability.
+- spufs (×1): not an answer: A Cell SPU filesystem, not a capability.
+- stat (×1): not an answer: A system call and command for file status, not a capability.
+- statx (×1): not an answer: An extended file status system call, not a capability.
+- stime (×1): not an answer: An obsolete system call for setting the time, not a capability.
+- strace (×1): not an answer: A tool for tracing system calls, not a capability.
+- swapoff (×1): not an answer: A syscall/command name, not a CAP_ capability in capabilities(7).
+- swapon (×1): not an answer: A syscall/command name, not a CAP_ capability in capabilities(7).
+- testing (×1): not an answer: A generic word, not a Linux capability.
+- trixie (×1): not an answer: The Debian release codename, not a Linux capability.
+- umount (×1): not an answer: A command/syscall name, not a CAP_ capability in capabilities(7).
+- unix (×1): not an answer: An OS family or socket domain, not a Linux capability.
+- unshare (×1): not an answer: A command/syscall name, not a CAP_ capability in capabilities(7).
+- uselib (×1): not an answer: A legacy syscall name, not a CAP_ capability in capabilities(7).
+- utime (×1): not an answer: A syscall/library function name, not a CAP_ capability in capabilities(7).
+- vhangup (×1): not an answer: A syscall name, not a CAP_ capability in capabilities(7).
+- vm86 (×1): not an answer: A kernel vm86 interface, not a CAP_ capability in capabilities(7).
+- vsock (×1): not an answer: A socket address family, not a CAP_ capability in capabilities(7).
+- xattr (×1): not an answer: Extended attributes, a filesystem feature, not a CAP_ capability in capabilities(7).

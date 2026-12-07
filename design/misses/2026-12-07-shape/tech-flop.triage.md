@@ -1,0 +1,422 @@
+# Missed-guess triage: tech-flop.md (2026-12-07)
+
+## tech-flop · Name a tech product flop
+
+- Apple (×1): already in the bank
+- 20th century (×1): not an answer: A time period, not a tech product.
+- 21st century (×1): not an answer: A time period, not a tech product.
+- 3Com’s Audrey. Image courtesy of Retro Thing (×1): the model's name '3Com Audrey' is already in the bank: Real 1999 internet appliance widely seen as a commercial failure; the image caption is page text.
+- 64-bit (×1): not an answer: A word size, not a product.
+- 6502A (×1): not an answer: A real CPU variant, but not a commercial failure.
+- AMD64 (×1): not an answer: An instruction set architecture, not a flop.
+- AT&T (×1): not an answer: A company, not a product.
+- About (×1): not an answer: Website navigation text.
+- About AdChoices (×1): not an answer: Page text.
+- About Us (×1): not an answer: Page text.
+- Actions (×1): not an answer: A generic word or GitHub feature, not a flop.
+- Actions CI/CD and automation (×1): not an answer: Page text.
+- Add Computerworld as a Preferred Source in Google Search (×1): not an answer: Page text.
+- Advertise (×1): not an answer: Page text.
+- All Features (×1): not an answer: Page text.
+- Analytics (×1): not an answer: A generic category, not a named flop.
+- Android (×1): not an answer: A widely successful operating system, not a flop.
+- Apple Lisa. Image courtesy of Stan Sieler (×1): the model's name 'Apple Lisa' is already in the bank: 1983 Apple computer widely regarded as a commercial failure; the image caption is page text.
+- Apple Newton. Image courtesy of Retro Thing (×1): the model's name 'Apple Newton' is already in the bank: The prompt's own example of a flop; the image caption is page text.
+- Artificial Intelligence (×1): not an answer: A field, not a product.
+- Augmented Reality (×1): not an answer: A technology category, not a product.
+- Australia (×1): not an answer: A country.
+- BASIC (×1): not an answer: A programming language, not a flop.
+- Blame (×1): not an answer: A generic word, not a product.
+- Blog (×1): not an answer: A generic word, not a product.
+- Blogs (×1): not an answer: Site navigation text, not a product.
+- Book Excerpt (×1): not an answer: Page text, not a product.
+- BrandPosts (×1): not an answer: Page text for sponsored content, not a product.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Navigation text, not a product flop.
+- Build Build with Copilot (×1): not an answer: Navigation text, not a product flop.
+- Build with Copilot (×1): not an answer: Navigation text, not a product flop.
+- Business insights (×1): not an answer: Page text, not a product.
+- Businesses By Stage Enterprises (×1): not an answer: Navigation text, not a product.
+- Buyer’s Guides (×1): not an answer: Page text, not a product.
+- By Industry Healthcare (×1): not an answer: Navigation text, not a product.
+- CC ShareAlike (×1): not an answer: A license term, not a product.
+- CIO (×1): not an answer: A job title and magazine, not a product flop.
+- COPY (×1): not an answer: A command or word, not a product.
+- CP/M (×1): not an answer: A 1974 operating system that was widely used and then superseded, not widely called a flop.
+- CSO (×1): not an answer: A job title, not a product.
+- Careers (×1): not an answer: Page text, not a product.
+- Certifications (×1): not an answer: Page text, not a product.
+- Changelog (×1): not an answer: A document type, not a product.
+- Cloud Computing (×1): not an answer: A general technology category, not a product.
+- Code (×1): not an answer: Too generic, not a product.
+- Code Quality Quality analysis (×1): not an answer: Navigation text, not a product flop.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Navigation text, not a product flop.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product not widely called a commercial failure.
+- ColecoVision (×1): not an answer: A 1982 console with decent sales, whose famous flop was the Coleco Adam rather than the console itself.
+- Collaboration Software (×1): not an answer: A generic category, not a named product.
+- Commercial Content (×1): not an answer: Website page text, not a product.
+- Community (×1): not an answer: Generic word for a section of a site, not a named product.
+- Community Forum (×1): not an answer: Generic website page text, not a product.
+- Company About (×1): not an answer: Website navigation text, not a product.
+- Compute! for the PC and PCjr (×1): not an answer: Page title for a magazine, not a commercial-failure product.
+- Computers and Peripherals (×1): not an answer: Product category, not a named product.
+- Consumer Electronics Show (×1): not an answer: A trade event, not a product.
+- Contact (×1): not an answer: Website page text, not a product.
+- Continuum (×1): not an answer: A niche Windows 10 Mobile feature, not widely called a commercial failure.
+- Cookie Policy (×1): not an answer: Website page text, not a product.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Marketing page text, not a named flop.
+- Copyright Notice (×1): not an answer: Website page text, not a product.
+- Customer Stories (×1): not an answer: Website page text, not a product.
+- Customer support (×1): not an answer: A generic service function, not a product.
+- Customize Copilot (×1): not an answer: UI or page text, not a product.
+- Data Center (×1): not an answer: A generic facility type, not a product.
+- David Haskin (×1): not an answer: A person's name, not a product.
+- Developer articles (×1): not an answer: Website page text, not a product.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a product.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a product.
+- Docs (×1): not an answer: Generic website text, not a product.
+- Documentation (×1): not an answer: Generic website text, not a product.
+- E-commerce Software (×1): not an answer: A product category, not a named product.
+- E3 2017 (×1): not an answer: A trade event, not a product.
+- E3 2018 (×1): not an answer: A trade event, not a product.
+- Editorial Ethics Policy (×1): not an answer: Page text from a website, not a tech product.
+- Emerging Technology (×1): not an answer: Generic category name, not a specific product.
+- Engadget (×1): not an answer: A technology news website, not a commercial flop.
+- Enterprise Applications (×1): not an answer: Generic category, not a named product.
+- Enterprise Buyer’s Guides (×1): not an answer: Website section title, not a product.
+- Enterprise Technology Flops (×1): not an answer: A page or article title about flops, not a named product.
+- Enterprises (×1): not an answer: Generic plural noun, not a product.
+- Evaluate GitHub Why GitHub (×1): not an answer: Marketing page text, not a product flop.
+- Events (×1): not an answer: Generic website section name.
+- Events & webinars (×1): not an answer: Website navigation text, not a product.
+- Explore Trending repos (×1): not an answer: GitHub navigation text, not a product.
+- Facebook (×1): not an answer: A widely successful service, not usually called a flop.
+- Features (×1): not an answer: Generic word, not a product.
+- Federal Communications Commission (×1): not an answer: A US government agency, not a product.
+- Financial services (×1): not an answer: Generic industry category, not a product.
+- Foundry Careers (×1): not an answer: Website page text about jobs, not a product.
+- Frank Hayes (×1): not an answer: A person's name (a tech columnist), not a product.
+- GB (×1): not an answer: A unit of data, not a product.
+- GFDL (×1): not an answer: The GNU Free Documentation License, a licence rather than a flopped product.
+- Generative AI (×1): not an answer: A technology category, not a specific product.
+- Germany (×1): not an answer: A country, not a product.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Marketing page text, not a product flop.
+- GitHub Repository hosting (×1): not an answer: Generic service description, not a flop.
+- GitHub Sponsors (×1): not an answer: A real GitHub feature, not usually called a commercial failure.
+- GitHub Status (×1): not an answer: A status page for outages, which the question excludes.
+- Google News (×1): not an answer: A widely used Google news aggregator service, not a commercial failure.
+- Government (×1): not an answer: A sector, not a tech product.
+- Healthcare (×1): not an answer: An industry sector, not a tech product.
+- Hewlett-Packard (×1): not an answer: A company, not a specific product.
+- Home (×1): not an answer: Generic page or navigation text, not a product.
+- How-To (×1): not an answer: Generic section label, not a product.
+- Hybrid and Remote Work (×1): not an answer: A topic heading, not a product.
+- IA-64 (×1): **to the Inbox** as Itanium (race): IA-64 is the architecture of Intel's Itanium processor, widely regarded as a commercial failure.
+- IBM (×1): not an answer: A company, not a specific product.
+- IBM PC (×1): not an answer: The original IBM PC was a commercial success, not a flop.
+- IDC (×1): not an answer: A market research firm, not a tech product.
+- ISBN (×1): not an answer: A book identifier standard, not a product.
+- IT Leadership (×1): not an answer: A topic heading, not a product.
+- IT Management (×1): not an answer: A topic heading, not a product.
+- IT Operations (×1): not an answer: A topic heading, not a product.
+- In the beginning (×1): not an answer: A phrase, not a product.
+- India (×1): not an answer: A country, not a product.
+- Industry (×1): not an answer: Generic word, not a product.
+- InfoWorld (×1): not an answer: A tech publication, not a commercial flop.
+- Insights (×1): not an answer: Generic page text, not a product.
+- Integrations (×1): not an answer: Generic page text, not a product.
+- International Data Group (×1): not an answer: A company, not a product.
+- Issues 11 (×1): not an answer: Not a product; page text.
+- KB (×1): not an answer: A unit of data, not a product.
+- Korea (×1): not an answer: A country, not a product.
+- LCD (×1): not an answer: A generic display technology, not a named product or service.
+- Latest (×1): not an answer: A generic word, not a named product.
+- LinkedIn (×1): not an answer: A successful online service, not a commercial failure.
+- List of commercial failures in video games (×1): not an answer: A Wikipedia list page, not a product.
+- Lotus Development Corporation (×1): not an answer: A company, not a product or service.
+- MB (×1): not an answer: A unit of measure, not a product.
+- MS-DOS (×1): not an answer: A successful operating system, not a commercial failure.
+- MSN TV (×1): **to the Inbox** (judge unsure) as MSN TV (race): A real Microsoft set-top box service (formerly WebTV), but whether it is widely called a commercial failure is unclear.
+- Macintosh (×1): not an answer: A successful product line, not a commercial failure.
+- Macworld (×1): not an answer: A trade show and magazine, not a product.
+- Manage cookies (×1): not an answer: Interface text, not a product.
+- Manufacturing (×1): not an answer: A generic word, not a product.
+- Member Preferences (×1): not an answer: Page text, not a product.
+- Microsoft (×1): not an answer: A company, not a product or service.
+- Mobile (×1): not an answer: A generic word, not a named product.
+- NBC (×1): not an answer: A broadcaster, not a product or service.
+- Netherlands (×1): not an answer: A country, not a product.
+- Network World (×1): not an answer: A publication, not a product.
+- Networking (×1): not an answer: A generic concept, not a product.
+- New Zealand (×1): not an answer: A country, not a product.
+- News (×1): not an answer: A generic word, not a product.
+- Newsletters (×1): not an answer: A generic category, not a product.
+- Nonprofits (×1): not an answer: A generic category, not a product.
+- Office Suites (×1): not an answer: A product category, not a named instance.
+- Open Source (×1): not an answer: A concept, not a product.
+- OpenContent License (×1): not an answer: A content licence, not a tech product or a commercial failure.
+- Operating Systems (×1): not an answer: A generic category, not a named product.
+- Opinion (×1): not an answer: Not a tech product.
+- Osborne Computer Corporation (×1): not an answer: A company name, not a product; the flop would be a product such as the Osborne 1.
+- PA-RISC (×1): not an answer: A processor architecture that was not a commercial failure.
+- PC AT (×1): not an answer: The IBM PC AT was a commercial success.
+- PC DOS 2.1 (×1): not an answer: An operating system version that was not a commercial failure.
+- PC Data (×1): not an answer: A market research company, not a product flop.
+- PC XT (×1): not an answer: The IBM PC XT was a commercial success.
+- PIM (×1): not an answer: A generic category (personal information manager), not a named product.
+- Partners (×1): not an answer: Generic page text, not a product.
+- Podcasts (×1): not an answer: A generic media category, not a named product.
+- Poland (×1): not an answer: A country, not a tech product.
+- PowerBook (×1): not an answer: A successful laptop line, not a commercial failure.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text, not a product.
+- Pricing (×1): not an answer: Page text, not a product.
+- Privacy (×1): not an answer: Page text, not a product.
+- Privacy Settings (×1): not an answer: Page text, not a product.
+- Productivity Software (×1): not an answer: A generic category, not a named product.
+- Projects (×1): not an answer: Generic page text, not a product.
+- Pull requests 4 (×1): not an answer: Page text, not a product.
+- QNX (×1): not an answer: A real-time operating system that was not a commercial failure.
+- RAM (×1): not an answer: A generic hardware component, not a named product.
+- RFI (×1): not an answer: An acronym for a generic term (request for information or radio frequency interference), not a product.
+- RadioShack (×1): not an answer: A retailer name, not a tech product flop.
+- Raw (×1): not an answer: Single word with no product named; not a tech product.
+- Read full bio (×1): not an answer: Website page text, not a product.
+- Reload (×1): not an answer: Browser or UI action, not a product.
+- Reprints (×1): not an answer: Generic word, not a product.
+- Resource center (×1): not an answer: Website navigation text, not a product.
+- Resources (×1): not an answer: Website navigation text, not a product.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a product.
+- Retro Thing (×1): not an answer: Image credit source named in page text, not a product.
+- SCSI (×1): not an answer: Real hardware interface standard, but not widely called a commercial failure.
+- Search (×1): not an answer: Generic word, not a product.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing page text, not a product.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing page text, not a product.
+- Security (×1): not an answer: Generic word, not a product.
+- Security and quality (×1): not an answer: Generic phrase, not a product.
+- See all industries (×1): not an answer: Website navigation text, not a product.
+- Shark Bait (×1): **to the Inbox** (judge unsure) as Shark Bait (heisenbug): Not recognised as a named tech product; sent to reviewer.
+- Show external content from podigee.com (×1): not an answer: Website UI text, not a product.
+- Sign up (×1): not an answer: Website UI text, not a product.
+- Skip to content (×1): not an answer: Website UI text, not a product.
+- Small and Medium Business (×1): not an answer: Market segment, not a product.
+- Small and medium teams (×1): not an answer: Market segment, not a product.
+- Smartphones (×1): not an answer: Product category, not a named instance.
+- Sony DAT player. Image courtesy of Retro Thing (×1): not an answer: Image caption, not a product name.
+- Sony Reader (×1): **to the Inbox** as Sony Reader (leak): Named Sony e-reader line that lost to Kindle and was discontinued, widely seen as a commercial failure.
+- Sony Reader. Image courtesy of Sony (×1): not an answer: Image caption, not a product name.
+- Spain (×1): not an answer: A country, not a tech product.
+- Stan Sieler (×1): not an answer: A person, not a tech product.
+- Startups (×1): not an answer: A category of companies, not a product.
+- Status (×1): not an answer: A generic word, not a named product.
+- Support Customer support (×1): not an answer: A generic service function, not a named product.
+- Sweden (×1): not an answer: A country, not a tech product.
+- Synertek (×1): not an answer: A chip company, not a product flop.
+- TI-99/4 (×1): **to the Inbox** (judge unsure) as TI-99/4 (race): A real early Texas Instruments home computer, but I cannot tell whether it is usually called a flop, as opposed to its 4A successor.
+- TI-99/4A (×1): **to the Inbox** as TI-99/4A (leak): Texas Instruments home computer widely cited as a commercial failure after its price war losses.
+- TI-990 (×1): not an answer: A Texas Instruments minicomputer line not usually called a commercial flop.
+- TMS9900 (×1): not an answer: A CPU chip, not a commercial flop.
+- TechCrunch (×1): not an answer: A tech news publication, not a product.
+- Terms (×1): not an answer: A generic word, not a named product.
+- Terms of Service (×1): not an answer: A legal document type, not a product.
+- The Myth of the Paperless Office (×1): not an answer: A book, not a product.
+- The Pets.com spokespuppet (×1): not an answer: A mascot, not a product; the company Pets.com is the flop.
+- Training (×1): not an answer: A generic word, not a named product.
+- Trending repos (×1): not an answer: A generic GitHub page feature, not a flop.
+- Trust Center (×1): not an answer: A generic web page, not a product.
+- URL (×1): not an answer: A web address standard, not a flop.
+- USB (×1): not an answer: A successful interface standard, not a flop.
+- United Kingdom (×1): not an answer: A country, not a tech product.
+- United States (×1): not an answer: A country, not a tech product.
+- Universal Windows Platform (×1): **to the Inbox** (judge unsure) as Universal Windows Platform (race): A real Microsoft software platform that was later deprecated, but I cannot tell whether it is commonly called a commercial flop.
+- University of California (×1): not an answer: A university, not a tech product.
+- Vendors and Providers (×1): not an answer: Page text, not a product.
+- Videos (×1): not an answer: Generic word, not a product.
+- View remainder of file in raw view (×1): not an answer: Page text, not a product.
+- Vintage hype from the PointCast Network (×1): not an answer: Article headline, not a product.
+- When Cable Went Qubist (×1): not an answer: Article headline, not a product.
+- Why GitHub (×1): not an answer: Page text or title, not a product.
+- Wikipedia entry for e-books (×1): not an answer: Page text, not a product.
+- Windows (×1): not an answer: Product family named without a specific flop version.
+- Wired News backtracked (×1): not an answer: Headline phrase, not a product.
+- YouTube (×1): not an answer: Successful service, not a flop.
+- Your California Privacy Rights (×1): not an answer: Page text, not a product.
+- Your Votes Tallied (×1): not an answer: Page text, not a product.
+- acrylic glass (×1): not an answer: Material, not a tech product.
+- action adventure (×1): not an answer: Game genre, not a product.
+- action role-playing game (×1): not an answer: Game genre, not a product.
+- action-adventure (×1): not an answer: Game genre, not a product.
+- action-adventure game (×1): not an answer: Game genre, not a product.
+- active matrix (×1): not an answer: Display technology, not a flop product.
+- adding missing items (×1): not an answer: Phrase, not a product.
+- adventure game (×1): not an answer: Game genre, not a product.
+- backward compatible with (×1): not an answer: Phrase, not a product.
+- barcode reader (×1): not an answer: Device category, not a flop product.
+- barcodes (×1): not an answer: Technology category, not a flop product.
+- battery of consumer complaints (×1): not an answer: Phrase, not a product.
+- beat 'em up (×1): not an answer: Game genre, not a product.
+- bit-slice (×1): not an answer: Bit-slicing is a processor design technique, not a named product.
+- break even (×1): not an answer: A business concept, not a product.
+- cannibalizing (×1): not an answer: A market-effect concept, not a product.
+- capacitive touch (×1): not an answer: An input technology, not a product.
+- cassette tape (×1): not an answer: A storage medium category, not a named commercial flop.
+- chic (×1): not an answer: An adjective, not a product.
+- chiclet keyboard (×1): not an answer: A keyboard design style, not a named product flop.
+- citation needed (×1): not an answer: Wiki page text, not a product.
+- cite book (×1): not an answer: A citation template name, not a product.
+- clipboard (×1): not an answer: A general OS concept, not a product flop.
+- cloud computing (×1): not an answer: A computing paradigm, not a named product.
+- codyogden (×1): not an answer: A person's handle, not a product.
+- command-line interface (×1): not an answer: An interface type, not a named product.
+- commercial disappointments (×1): not an answer: A generic phrase, not a named product.
+- commercial failures (×1): not an answer: A generic phrase, not a named product.
+- compatibility with the IBM PC (×1): not an answer: A property of machines, not a named product.
+- copy protection (×1): not an answer: A technique category, not a product.
+- copy-and-paste (×1): not an answer: A UI operation, not a product.
+- cover story (×1): not an answer: A general phrase, not a product.
+- crunch time (×1): not an answer: A development-schedule term, not a product.
+- cult following (×1): not an answer: A general phrase, not a product.
+- cult games (×1): not an answer: A game category, not a named product.
+- cutting and pasting (×1): not an answer: A UI operation, not a product.
+- daisy-chained (×1): not an answer: A wiring/topology term, not a product.
+- daisy-chaining (×1): not an answer: A wiring/topology term, not a product.
+- daisy-wheel printer (×1): not an answer: A printer type, not a named product that flopped.
+- data cassettes (×1): not an answer: A storage media category, not a named product.
+- david_haskin (×1): not an answer: Not a product; looks like a username or a misspelling.
+- dedicated to the video display (×1): not an answer: A descriptive phrase, not a product.
+- design language (×1): not an answer: A design concept, not a product.
+- development hell (×1): not an answer: A slang term for troubled development, not a product.
+- digital collectible card game (×1): not an answer: A game genre, not a specific product.
+- dot-com bubble (×1): not an answer: A historical economic event, not a product.
+- double-density (×1): not an answer: A floppy disk format descriptor, not a product.
+- double-sided (×1): not an answer: A descriptive adjective, not a product.
+- endless runner (×1): not an answer: A game genre, not a specific product.
+- esports (×1): not an answer: A competitive gaming concept, not a product.
+- extraction shooter (×1): not an answer: A game genre, not a specific product.
+- fairy tale (×1): not an answer: A story genre, not a tech product.
+- feature phones (×1): not an answer: A device category, not a specific failed product.
+- fighting game (×1): not an answer: A game genre, not a specific product.
+- fighting games (×1): not an answer: A game genre, not a specific product.
+- file servers (×1): not an answer: A server category, not a specific failed product.
+- fire sale (×1): not an answer: A business event, not a product.
+- first-person shooter (×1): not an answer: A game genre, not a specific product.
+- flame wars (×1): not an answer: An online behaviour, not a product.
+- floppy drives (×1): not an answer: A hardware category, not a specific failed product.
+- free to play (×1): not an answer: A business model, not a product.
+- free-to-play (×1): not an answer: A business model, not a product.
+- gamers (×1): not an answer: A group of people, not a product.
+- general managers (×1): not an answer: A job title, not a tech product.
+- graphic violence (×1): not an answer: A content concept, not a product.
+- graphical user interface (×1): not an answer: A general category of interface, not a specific product.
+- handheld (×1): not an answer: A generic device category, not a named product.
+- hardware (×1): not an answer: A general term, not a named product.
+- heavy metal music (×1): not an answer: A music genre, not a tech product.
+- hero shooter (×1): not an answer: A video game genre, not a specific product.
+- https://www.podigee.com/en/about/privacy (×1): not an answer: A URL to a privacy page, not a product.
+- iMac G3 (×1): not an answer: A commercially successful Apple computer, not a flop.
+- iMac G4 (×1): not an answer: A well-selling Apple computer known for its design, not a flop.
+- iPad 2 (×1): not an answer: A commercially successful tablet, not a flop.
+- immersive sim (×1): not an answer: A video game genre, not a specific product.
+- impairment loss (×1): not an answer: An accounting term, not a tech product.
+- in a 2005 article (×1): not an answer: A page-text fragment, not a product.
+- incomplete (×1): not an answer: An ordinary adjective, not a product.
+- infrared (×1): not an answer: A type of radiation or port technology, not a named product.
+- instruction set architecture (×1): not an answer: A computing concept, not a product.
+- introduce links (×1): not an answer: A phrase, not a product.
+- joystick ports (×1): not an answer: A hardware interface type, not a named flop product.
+- killedbygoogle (×1): not an answer: A website tracking discontinued Google products, not a product itself.
+- killer application (×1): not an answer: A general concept, not a specific product.
+- lead-acid batteries (×1): not an answer: A battery technology, not a named product flop.
+- levels (×1): not an answer: An ordinary word, not a product.
+- link (×1): not an answer: A generic term, not a named product.
+- link to it (×1): not an answer: A phrase, not a product.
+- lithium-ion battery (×1): not an answer: A battery technology category, not a named tech product or flop.
+- live service (×1): not an answer: A business model and genre, not a specific product.
+- live service game (×1): not an answer: A genre description, not a named product.
+- live service games (×1): not an answer: A genre description, not a named product.
+- live-service game (×1): not an answer: A genre description, not a named product.
+- local area network (×1): not an answer: A networking category, not a named product or flop.
+- manga series (×1): not an answer: A comics format, not a tech product.
+- megapixel (×1): not an answer: A unit of image resolution, not a product.
+- memory (×1): not an answer: A generic hardware component category, not a named product.
+- menu bar (×1): not an answer: A generic UI element, not a product.
+- microprocessors (×1): not an answer: A hardware category, not a named product.
+- microtransactions (×1): not an answer: A monetisation practice, not a product.
+- minicomputers (×1): not an answer: A hardware class, not a named product.
+- mobile operating system (×1): not an answer: A software category, not a named product.
+- modems (×1): not an answer: A device category, not a named product.
+- movie of the same name (×1): not an answer: Not a tech product; it is a joke or page text.
+- multiplayer online game (×1): not an answer: A genre description, not a named product.
+- multitasking (×1): not an answer: A computing concept, not a product.
+- near-field communication (×1): not an answer: A wireless technology standard, not a named product.
+- netbook (×1): not an answer: A device category, not a specific named product.
+- network interface controllers (×1): not an answer: A hardware category, not a named product.
+- non-game (×1): not an answer: A vague descriptor, not a product.
+- oendan (×1): not an answer: A Japanese term for a cheering squad, not a tech product.
+- off-color humor (×1): not an answer: Not a tech product; it is a joke or page text.
+- one of the worst video games of all time (×1): not an answer: A phrase or joke, not a named product.
+- ongoing video game crash (×1): not an answer: This describes a market event, not a named product or service.
+- orphan (×1): not an answer: This is a generic term for an orphaned process or page, not a product.
+- out of print (×1): not an answer: This is a publishing status phrase, not a product.
+- part of the frenzy (×1): not an answer: This is a phrase, not a product.
+- personal digital assistants (×1): not an answer: This is a product category, not a named instance.
+- phablets (×1): not an answer: This is a product category, not a named instance.
+- phosphor (×1): not an answer: This is a material, not a product.
+- pixels (×1): not an answer: This is a display unit, not a product.
+- platform (×1): not an answer: This is a generic term, not a named product.
+- podigee.com (×1): not an answer: This is a podcast hosting website that is not widely cited as a commercial failure.
+- portable computer (×1): not an answer: This is a product category, not a named instance.
+- poster child (×1): not an answer: This is an idiom, not a product.
+- preemptive multitasking (×1): not an answer: This is a concept, not a product.
+- printed circuit boards (×1): not an answer: This is a hardware component type, not a named product.
+- profanity (×1): not an answer: This is a concept, not a product.
+- pull-down menus (×1): not an answer: This is a UI feature, not a product.
+- pulp magazines (×1): not an answer: These are non-tech print publications.
+- puzzle video game (×1): not an answer: This is a genre, not a named product.
+- raid (×1): not an answer: This refers to a storage technique or a game mechanic, not a flopped product.
+- random number generation (×1): not an answer: This is a concept, not a product.
+- real time strategy (×1): not an answer: This is a genre, not a named product.
+- real-time (×1): not an answer: This is a generic term, not a product.
+- real-time strategy (×1): not an answer: This is a genre, not a named product.
+- real-time strategy game (×1): not an answer: This is a genre, not a named product.
+- region free (×1): not an answer: This is a property of DVD and Blu-ray media, not a product.
+- related articles (×1): not an answer: A generic web page feature, not a named tech product.
+- remade (×1): not an answer: A verb describing remakes, not a product.
+- restructuring (×1): not an answer: A business process, not a product.
+- reviews Taking the Droid on the road Nov 13 (×1): not an answer: Page text, not a product name.
+- rhythm game (×1): not an answer: A genre, not a named product.
+- rotoscoped (×1): not an answer: An animation technique, not a product.
+- sequel (×1): not an answer: A generic term for a follow-up work, not a named product.
+- short-circuit (×1): not an answer: An electrical fault, not a product.
+- side-scrolling (×1): not an answer: A game camera style, not a product.
+- sidecars (×1): not an answer: Motorcycle attachments, not a tech product.
+- smartphones (×1): not an answer: A product category, not a named flop.
+- soft launched (×1): not an answer: A release method, not a product.
+- software (×1): not an answer: A broad category, not a named product.
+- speech balloons (×1): not an answer: A comics convention, not a tech product.
+- spiritual successor (×1): not an answer: A generic phrase, not a named product.
+- spreadsheet (×1): not an answer: A software category, not a named flop.
+- static random-access memory (×1): not an answer: A memory technology, not a product flop.
+- stealth (×1): not an answer: A game genre or tactic, not a product.
+- tablet computer (×1): not an answer: A device category, not a named flop.
+- tethering (×1): not an answer: A networking feature, not a product.
+- the ill-fated ocean liner (×1): not an answer: Refers to the Titanic, which is not a tech product.
+- thermal runaway (×1): not an answer: A failure phenomenon in batteries, not a product.
+- third title (×1): not an answer: A generic phrase, not a named product.
+- third-person (×1): not an answer: A camera perspective, not a product.
+- three-dimensional graphics (×1): not an answer: A graphics technique, not a product.
+- trackball (×1): not an answer: A generic pointing-device category, not a named commercial flop.
+- turn-based tactics (×1): not an answer: A game genre, not a named product.
+- tweeted (×1): not an answer: A verb form, not a product.
+- urban legend (×1): not an answer: A phrase meaning a folk story, not a product.
+- vector game (×1): not an answer: A generic game type, not a named product.
+- video game (×1): not an answer: A generic product category, not a named flop.
+- video game crash of 1983 (×1): not an answer: A market event, not a product, device or service.
+- video game industry (×1): not an answer: An industry, not a product.
+- virtual assistant (×1): not an answer: A generic product category, not a named flop.
+- virtually all major appliance vendors (×1): not an answer: A phrase about companies, not a product.
+- vote on the next page (×1): not an answer: Page text, not a product.
+- vote on which is the biggest tech flop (×1): not an answer: Page text or a meta-comment, not a product.
+- web page (×1): not an answer: A generic document type, not a named product.
+- woke (×1): not an answer: A word or slang term, not a product.
+- word processor (×1): not an answer: A generic software category, not a named flop.
+- x86 (×1): not an answer: A processor architecture family, not a flopped product.
+- © 2026 FoundryCo (×1): not an answer: Copyright page text, not a product.

@@ -1,0 +1,705 @@
+# Missed-guess triage: dec-computer.md (2026-12-06)
+
+## dec-computer · Name a Digital Equipment Corporation computer
+
+- 0891-155X (×1): not an answer: This is an ISSN-style serial number, not a computer model.
+- 1000A (×1): **to the Inbox** as AlphaServer 1000A (leak): DEC sold the AlphaServer 1000A, a real Alpha-based server model.
+- 2000A (×1): not an answer: I am unsure whether a DEC model with this exact designation existed, so I do not count it.
+- 200LX (×1): not an answer: The HP 200LX is a Hewlett-Packard palmtop, not a DEC computer.
+- 2100A (×1): **to the Inbox** as AlphaServer 2100A (race): DEC sold the AlphaServer 2100A, a real Alpha-based server model.
+- 21064A (×1): not an answer: This is a DEC Alpha processor chip, not a computer model.
+- 21164A (×1): not an answer: This is a DEC Alpha processor chip, not a computer model.
+- 21264A (×1): not an answer: This is a DEC Alpha processor chip, not a computer model.
+- 21264C (×1): not an answer: This is a DEC Alpha processor chip, not a computer model.
+- 2BSD (×1): not an answer: This is a 2.x BSD Unix release, not a computer model.
+- 300LX (×1): not an answer: This is not a DEC computer model; it is not a known DEC designation.
+- 3Com (×1): not an answer: This is a networking company, not a DEC computer model.
+- 3DA (×1): not an answer: This is not a DEC computer model.
+- 3PAR (×1): not an answer: This is an HPE storage product line, not a DEC computer.
+- 620LX (×1): not an answer: This is an HP palmtop designation, not a DEC computer.
+- 660LX (×1): not an answer: I know of no DEC computer model with this designation.
+- 7100LC (×1): not an answer: This is a Hewlett-Packard PA-RISC processor, not a DEC computer.
+- 95LX (×1): not an answer: The HP 95LX is a Hewlett-Packard palmtop, not a DEC computer.
+- AGP (×1): not an answer: This is a graphics bus standard, not a computer model.
+- AMD (×1): not an answer: This is a chipmaker, not a DEC computer model.
+- ANDOS (×1): not an answer: This is not a DEC computer model.
+- ARC (×1): not an answer: The Advanced RISC Computing spec is a firmware standard, not a computer model.
+- ARPANET (×1): not an answer: This is an early computer network, not a DEC computer.
+- ASCII (×1): not an answer: This is a character encoding, not a computer model.
+- ASIC (×1): not an answer: This is a generic class of integrated circuit, not a computer model.
+- ATE (×1): not an answer: ATE is not a Digital Equipment Corporation computer model.
+- Acquisitions (×1): not an answer: Acquisitions is not a computer model.
+- Aero (×1): not an answer: No DEC computer model named Aero is known.
+- Alcatel-Lucent (×1): not an answer: Alcatel-Lucent is a telecom company, not a DEC computer.
+- Alpha (×1): **to the Inbox** as DEC Alpha (npe): DEC Alpha was a 64-bit RISC line used in DEC Alpha workstations and servers.
+- AlphaServer * (×1): the model's name 'AlphaServer' is already in the bank: AlphaServer was a DEC server line based on the Alpha processor.
+- AlphaStation * (×1): the model's name 'AlphaStation' is already in the bank: AlphaStation was a DEC workstation line based on the Alpha processor.
+- AltaVista (×1): not an answer: AltaVista was a DEC web search engine, not a computer.
+- Am2901 (×1): not an answer: The Am2901 is an AMD bit-slice chip, not a DEC computer.
+- Apollo Computer (×1): not an answer: Apollo Computer was a rival workstation maker, not DEC.
+- Apollo/Domain (×1): not an answer: Apollo/Domain was an Apollo Computer product line, not DEC.
+- Apple Lisa (×1): not an answer: The Lisa was an Apple computer, not a DEC one.
+- ArcSight (×1): not an answer: ArcSight is a security software company, not a DEC computer.
+- ArcSight † (×1): not an answer: ArcSight is a security software company, not a DEC computer.
+- Architectures (×1): not an answer: Architectures is a generic term, not a computer model.
+- Archived (×1): not an answer: Archived is not a computer model.
+- Armada (×1): **to the Inbox** as DEC Armada (leak): The Armada was a DEC laptop line.
+- Aruba Networks (×1): not an answer: Aruba Networks is a networking company, not a DEC computer.
+- Assets (×1): not an answer: Assets is not a computer model.
+- At archive.org (×1): not an answer: This is a website reference, not a computer model.
+- Atari ST (×1): not an answer: The Atari ST was an Atari computer, not a DEC one.
+- Atmel (×1): not an answer: Atmel is a chipmaker, not a DEC computer.
+- Autonomy (×1): not an answer: Autonomy was a software company, not a DEC computer.
+- Autonomy † (×1): not an answer: Autonomy was a software company, not a DEC computer.
+- BATCH-11/DOS-11 (×1): not an answer: These are DEC operating systems, not computer models.
+- BSD (×1): not an answer: BSD is a Unix operating system family, not a DEC computer model.
+- BYTE (×1): not an answer: BYTE is a computing magazine, not a computer.
+- Bandwidth: (×1): not an answer: This is a generic networking term, not a computer model.
+- Ben Rosen (×1): not an answer: Ben Rosen is a person, not a computer.
+- Bill Hewlett (×1): not an answer: Bill Hewlett is a person (HP co-founder), not a computer.
+- Bill Murto (×1): not an answer: Not a computer, and not a known DEC computer.
+- Blackbird 002 (×1): not an answer: Not a known DEC computer model.
+- Brio (×1): not an answer: Not a known DEC computer model.
+- Bromium (×1): not an answer: Bromium is a security software company, not a computer.
+- Bucharest (×1): not an answer: Bucharest is a city, not a computer.
+- Bug reports (×1): not an answer: Bug reports are documents, not computers.
+- Bulgaria (×1): not an answer: Bulgaria is a country, not a computer.
+- Bus details: (×1): not an answer: This is a generic hardware term, not a computer model.
+- Bus protocol: (×1): not an answer: This is a generic hardware term, not a computer model.
+- Business (×1): not an answer: Business is a generic word, not a computer.
+- C series (×1): not an answer: Not a known DEC computer model.
+- C.mmp (×1): not an answer: C.mmp was a Carnegie Mellon multiprocessor, not a DEC product.
+- CAPS-11 (×1): not an answer: CAPS-11 is a PDP-11 software environment, not a computer model.
+- CEOs (×1): not an answer: CEOs are people, not computers.
+- CERN (×1): not an answer: CERN is a research organization, not a DEC computer.
+- CP/M (×1): not an answer: CP/M is an operating system, not a DEC computer.
+- CPU (×1): not an answer: A CPU is a generic component, not a computer model.
+- CR11 (×1): not an answer: The CR11 was a DEC card reader peripheral, not a computer.
+- CSI-DOS (×1): not an answer: CSI-DOS is an operating system, not a DEC computer model.
+- Calculators (×1): not an answer: Calculators are a general device category, not a DEC computer model.
+- Capacity: (×1): not an answer: A generic word ending in a colon, not a DEC computer.
+- Capricorn (×1): not an answer: Not a known DEC computer model.
+- Carly Fiorina (×1): not an answer: A person, the former HP CEO, not a computer.
+- Category (×1): not an answer: A generic word, not a computer model.
+- Cloud (×1): not an answer: A generic term, not a DEC computer model.
+- CloudSystem (×1): not an answer: Not a recognised DEC computer model.
+- CloudSystem * (×1): not an answer: Not a recognised DEC computer model.
+- Color Recovery (×1): not an answer: Not a computer model.
+- Commodore Amiga (×1): not an answer: Made by Commodore, not DEC.
+- Commons (×1): not an answer: Not a computer model.
+- Community (×1): not an answer: Not a computer model.
+- Compaq (×1): not an answer: A rival company, not a DEC computer model.
+- Compaq series (×1): not an answer: Made by Compaq, not DEC.
+- Computer buses (×1): not an answer: A generic concept, not a computer model.
+- Concerto (×1): not an answer: Not a recognised DEC computer model.
+- Consumer (×1): not an answer: A generic word, not a computer model.
+- Contura (×1): not an answer: The Contura notebook line was a Compaq product, not DEC.
+- Contura Aero (×1): not an answer: A Compaq notebook, not DEC.
+- ConvergedSystem (×1): not an answer: Not a recognised DEC computer model.
+- Convex Computer (×1): not an answer: Convex Computer Corporation was a separate company, not DEC.
+- Cross-reference (×1): not an answer: A concept, not a computer model.
+- DAF-2020 (×1): not an answer: Not a recognised DEC computer model.
+- DC100 (×1): not an answer: Not a recognised DEC computer model; uncertain, so treated as non-member.
+- DEC (×1): not an answer: An abbreviation for the company, not a computer model.
+- DEC "Fonz-11 (×1): not an answer: A joke or garbled reference, not a real DEC computer.
+- DEC "Jaws-11 (×1): not an answer: No DEC computer by this name exists; it reads as a joke.
+- DEC Alpha (×1): already added to the Inbox earlier in this run: The Alpha line of 64-bit RISC workstations and servers, though strictly a processor architecture.
+- DEC Alpha * (×1): the model's name 'DEC Alpha' is **in the Inbox only: still rejected in play**: The Alpha line of workstations and servers; the trailing asterisk is extra noise.
+- DEC hardware (×1): not an answer: A generic category, not a named computer model.
+- DECpc (×1): **to the Inbox** as DECpc (leak): DEC's line of PC-compatible desktop computers.
+- DECpc AXP 150 (×1): **to the Inbox** as DECpc AXP 150 (race): DEC's Alpha-based DECpc workstation, known as Jensen.
+- DECset (×1): not an answer: A software development toolset, not a computer.
+- DECtape (×1): not an answer: A magnetic tape storage medium, not a computer.
+- DECwriter (×1): not an answer: A line of terminal printers, not a computer model.
+- DEIMOS (×1): not an answer: Not a DEC computer; no such model is known.
+- DEMOS (×1): not an answer: An operating system, not a DEC computer model.
+- DL11 (×1): not an answer: A serial line interface card, not a computer.
+- DS10 (×1): **to the Inbox** as DS10 (race): The AlphaServer DS10, an Alpha-based DEC workstation and server.
+- DS10L (×1): **to the Inbox** as DS10L (heisenbug): The AlphaServer DS10L, a compact 1U Alpha server from DEC.
+- DS15 (×1): **to the Inbox** as DS15 (heisenbug): The AlphaServer DS15, a DEC Alpha server model.
+- DS20 (×1): **to the Inbox** as DS20 (race): The AlphaServer DS20, a DEC Alpha server model.
+- DS20E (×1): **to the Inbox** as DS20E (heisenbug): The AlphaServer DS20E, an enhanced DS20 Alpha server from DEC.
+- DS20L (×1): **to the Inbox** as DS20L (heisenbug): The AlphaServer DS20L, a compact DEC Alpha server model.
+- DS25 (×1): **to the Inbox** as DS25 (heisenbug): The AlphaServer DS25, a DEC Alpha server model.
+- DSM-11 (×1): not an answer: A MUMPS-based operating environment, not a computer.
+- DVK (×1): not an answer: A Soviet-made PDP-11 clone, not a DEC computer.
+- DXC Technology (×1): not an answer: An IT services company, not a DEC computer.
+- Dagger (×1): not an answer: Not a DEC computer; no such model is known.
+- Data General (×1): not an answer: A competing computer company, not a DEC computer.
+- Datalogics (×1): not an answer: A software company, not a DEC computer.
+- Datamation (×1): not an answer: Datamation was a trade magazine, not a computer model.
+- Datanet (×1): not an answer: Datanet was a Honeywell communications line, not a DEC computer.
+- David Packard (×1): not an answer: A person, co-founder of Hewlett-Packard, not a computer.
+- DeskJet (×1): not an answer: An HP printer line, not a DEC computer.
+- Deskpro (×1): **to the Inbox** as Deskpro (leak): DEC's Deskpro was a line of business PCs.
+- Deskpro 386 (×1): **to the Inbox** as Deskpro 386 (leak): A DEC business PC model based on the Intel 386.
+- Desktops (×1): not an answer: A generic term, not a specific model.
+- Developer (×1): not an answer: A generic role, not a computer model.
+- Developers (×1): not an answer: A generic role, not a computer model.
+- Dimensions: (×1): not an answer: A spec-sheet label, not a computer model.
+- Directors (×1): not an answer: A generic role, not a computer model.
+- Disclaimer (×1): not an answer: A legal notice, not a computer model.
+- Discontinued (×1): not an answer: A status word, not a computer model.
+- Documentation (×1): not an answer: A generic term, not a computer model.
+- Documentation: (×1): not an answer: A section label, not a computer model.
+- Domain/OS (×1): not an answer: Apollo Computer's operating system, not a DEC computer.
+- Drive bays: (×1): not an answer: A spec-sheet label, not a computer model.
+- Duress (×1): not an answer: A word meaning coercion, not a computer model.
+- EEsof (×1): not an answer: EDA software from EEsof, not a DEC computer.
+- EISA (×1): not an answer: A PC expansion bus standard, not a computer model.
+- ES40 (×1): **to the Inbox** as AlphaServer ES40 (race): A DEC AlphaServer model.
+- ES45 (×1): **to the Inbox** as AlphaServer ES45 (race): A DEC AlphaServer model.
+- ES47 [ 20 ] (×1): **to the Inbox** as AlphaServer ES47 (heisenbug): A Compaq/DEC AlphaServer model, with the citation marker stripped.
+- ES80 [ 20 ] (×1): **to the Inbox** as AlphaServer ES80 (heisenbug): A Compaq/DEC AlphaServer model, with the citation marker stripped.
+- EV7z (×1): not an answer: An Alpha processor variant, not a computer model.
+- East Germany (×1): not an answer: A country, not a computer model.
+- Eastern Bloc (×1): not an answer: A geopolitical term, not a computer model.
+- Electronika 60 (×1): not an answer: A Soviet-made computer, not made by DEC.
+- Electronika 85 (×1): not an answer: A Soviet-made computer, not made by DEC.
+- Electronika BK (×1): not an answer: A Soviet-made computer, not made by DEC.
+- Elite (×1): not an answer: A video game or generic word, not a DEC computer.
+- Elite x3 (×1): not an answer: An HP product line, not made by DEC.
+- EliteBook (×1): not an answer: An HP laptop line, not made by DEC.
+- EliteDesk (×1): not an answer: An HP desktop line, not made by DEC.
+- Enclosure: (×1): not an answer: A hardware term, not a computer model.
+- Enclosures (×1): not an answer: A hardware term, not a computer model.
+- Enclosures: (×1): not an answer: A hardware term, not a computer model.
+- Encompass (×1): not an answer: An HP product name, not a DEC computer.
+- Envy (×1): not an answer: An HP laptop line, not made by DEC.
+- Essential (×1): not an answer: A generic word, not a DEC computer.
+- Evo (×1): not an answer: A laptop or product line from other vendors, not DEC.
+- Exstream (×1): not an answer: An OpenText software product, not a DEC computer.
+- Exstream † (×1): not an answer: An OpenText software product, not a DEC computer.
+- FAQ & HOWTOs (×1): not an answer: A documentation section, not a computer model.
+- FPU (×1): not an answer: A hardware component, not a computer model.
+- Firefly (×1): **to the Inbox** as Firefly (heisenbug): DEC Systems Research Center's experimental multiprocessor workstation, described in Thacker et al. (1988).
+- Floating point (×1): not an answer: A numeric concept, not a computer model.
+- Focus (×1): not an answer: A Ford car model or generic word, not a DEC computer.
+- Forth (×1): not an answer: A programming language, not a computer model.
+- Founders (×1): not an answer: A generic word, not a DEC computer.
+- FreeBSD (×1): not an answer: An open-source Unix-like operating system, not a DEC computer model.
+- Frequencies: (×1): not an answer: Not a computer model.
+- GAMMA-11 (×1): not an answer: Unsure whether a DEC computer model by this name exists.
+- GAMMA-11 [ 41 ] (×1): not an answer: Citation artifact on an unverified name.
+- GS1280 [ 20 ] (×1): not an answer: Citation artifact; the GS1280 AlphaServer was a Compaq-era product, not a DEC model.
+- GS140 (×1): not an answer: AlphaServer GS-series line; unsure whether it was made under DEC rather than Compaq.
+- GS160 (×1): not an answer: AlphaServer GS-series line; unsure whether it was made under DEC rather than Compaq.
+- GS320 (×1): not an answer: AlphaServer GS-series line; made under Compaq, not DEC.
+- GS60 (×1): not an answer: AlphaServer GS-series line; unsure whether it was made under DEC rather than Compaq.
+- GS60E (×1): not an answer: AlphaServer GS-series line; unsure whether it was made under DEC rather than Compaq.
+- GS80 (×1): not an answer: AlphaServer GS-series line; unsure whether it was made under DEC rather than Compaq.
+- GSC (×1): not an answer: No recognised DEC computer model by this name.
+- GT40 (×1): **to the Inbox** as GT40 (race): DEC's PDP-11-based GT40 graphics terminal, famous for running Spacewar.
+- GT44 (×1): **to the Inbox** as GT44 (heisenbug): DEC's GT44 graphics terminal, a successor to the GT40.
+- Gordon Bell (×1): not an answer: A person, not a computer model.
+- H11 (×1): **to the Inbox** as H11 (heisenbug): DEC's H11 was a PDP-11 processor module built on a single board.
+- HP (×1): not an answer: A company, Hewlett-Packard, not a DEC computer model.
+- HP 12c Platinum (×1): not an answer: A Hewlett-Packard calculator, not a DEC computer.
+- HP 17bII+ (×1): not an answer: A Hewlett-Packard calculator, not a DEC computer.
+- HP Compaq (×1): not an answer: A company name, not a DEC computer model.
+- HP Compaq ** (×1): not an answer: A company name with stray markup, not a DEC computer model.
+- HP Garage (×1): not an answer: Not a DEC computer model.
+- HP calculators (×1): not an answer: A product category from Hewlett-Packard, not a DEC computer model.
+- HP software (×1): not an answer: Not a DEC computer model.
+- HP-HIL (×1): not an answer: A Hewlett-Packard interface bus, not a DEC computer model.
+- HP-IB (×1): not an answer: HP-IB is Hewlett-Packard's instrumentation bus, not a DEC computer.
+- HP-IL (×1): not an answer: HP-IL is a Hewlett-Packard interface loop, not a DEC computer.
+- HP-Interex (×1): not an answer: HP-Interex is a Hewlett-Packard user group, not a computer.
+- HP-UX (×1): not an answer: HP-UX is Hewlett-Packard's Unix operating system, not a DEC computer.
+- Hardware (×1): not an answer: Hardware is a generic term, not a named DEC computer model.
+- Heathkit (×1): not an answer: Heathkit is a kit-electronics company, not a DEC computer maker or model.
+- Heathkit H11 (×1): not an answer: The H11 was a Heathkit PDP-11 clone built by Heath, not made by DEC.
+- Helion (×1): not an answer: Helion is a publisher and unrelated name, not a DEC computer.
+- Helion * (×1): not an answer: The asterisk does not make it a DEC computer; Helion is not one.
+- Hewlett-Packard (×1): not an answer: Hewlett-Packard is a different company, not DEC.
+- HiNote (×1): not an answer: HiNote is not a known DEC computer model.
+- Hungary (×1): not an answer: Hungary is a country, not a computer.
+- HyperX (×1): not an answer: HyperX is a Kingston memory and gaming brand, not a DEC computer.
+- IAS (×1): not an answer: IAS is a DEC operating system, not a computer model.
+- ICE Felix (×1): not an answer: ICE Felix is not a known DEC computer model.
+- II (×1): not an answer: II alone is not a DEC model; Apple II is a different company's machine.
+- III (×1): not an answer: III alone is not a DEC computer model.
+- IRIS (×1): not an answer: IRIS is a Silicon Graphics workstation line, not DEC.
+- ISBN (×1): not an answer: ISBN is a book identifier standard, not a computer.
+- ISSN (×1): not an answer: ISSN is a serial publication identifier standard, not a computer.
+- IZOT-1016 (×1): not an answer: IZOT-1016 is not a known DEC computer model.
+- Indigo (×1): not an answer: Indigo is a Silicon Graphics workstation, not DEC.
+- Integral PC (×1): not an answer: Integral PC is a different company's computer, not DEC.
+- Intel (×1): not an answer: Intel is a chipmaker, not a DEC computer.
+- Intel 80386 (×1): not an answer: The 80386 is an Intel processor, not a DEC computer.
+- Intel 8088 (×1): not an answer: Intel microprocessor, not a DEC computer.
+- Interface cards (×1): not an answer: Generic hardware category, not a named computer model.
+- Interface: (×1): not an answer: Stray label fragment, not a computer model.
+- Interfaces: (×1): not an answer: Stray label fragment, not a computer model.
+- Introduced: (×1): not an answer: Stray label fragment, not a computer model.
+- Israel (×1): not an answer: Country, not a computer model.
+- Itanium (×1): not an answer: Intel processor family, not made by DEC.
+- J-11 (×1): not an answer: DEC CPU chip set, not a complete computer model.
+- J/ψ meson (×1): not an answer: Particle physics term, not a computer.
+- Jaws-11 (×1): not an answer: Joke name, not a DEC computer.
+- JetDirect (×1): not an answer: HP print server product, not a DEC computer.
+- Jim Harris (×1): not an answer: Person, not a computer model.
+- John A. Young (×1): not an answer: Person (HP executive), not a computer model.
+- Jornada (×1): not an answer: Hewlett-Packard handheld line, not DEC.
+- Jornada 560 (×1): not an answer: Hewlett-Packard handheld model, not DEC.
+- Jupiter project (×1): not an answer: Not a named computer model.
+- KB (×1): not an answer: Abbreviation for a DEC keyboard or option, not a named computer model.
+- Kayak (×1): **to the Inbox** as DEC Kayak (leak): DEC Kayak was a 1990s workstation line.
+- Ken Olsen (×1): not an answer: Person (DEC co-founder), not a computer model.
+- Kittyhawk (×1): not an answer: Not a DEC computer model.
+- LA30/LA36 (×1): not an answer: DECwriter printing terminals, not computers.
+- LINC (×1): **to the Inbox** as LINC (leak): LINC was a DEC-produced laboratory computer from the early 1960s.
+- LINC LINC-8 (×1): **to the Inbox** as LINC-8 (race): LINC-8 was a DEC-built variant of the LINC computer.
+- LINC-8 (×1): already added to the Inbox earlier in this run: LINC-8 was a DEC-built variant of the LINC computer.
+- LP11 (×1): not an answer: DEC line printer interface, not a computer model.
+- LTE (×1): not an answer: LTE is a cellular telecom standard, not a DEC computer.
+- Laptops (×1): not an answer: A generic category, not a named DEC computer model.
+- LaserJet (×1): not an answer: An HP printer line, not a DEC computer.
+- LaserJet 4 (×1): not an answer: An HP printer model, not a DEC computer.
+- Last updated: (×1): not an answer: A page label, not a computer.
+- Lewis E. Platt (×1): not an answer: A person, the former HP CEO, not a computer.
+- Lifespan (×1): not an answer: A generic term, not a DEC computer.
+- LightScribe (×1): not an answer: An optical disc labelling technology, not a DEC computer.
+- Linux (×1): not an answer: An operating system kernel, not a DEC computer.
+- Lite (×1): not an answer: A generic word, not a DEC computer model.
+- Léo Apotheker (×1): not an answer: A person, the former HP CEO, not a computer.
+- M407 (×1): not an answer: No DEC computer by this name that I can cite.
+- MACRO-11 (×1): not an answer: An assembler language for PDP-11 machines, not a computer.
+- MASSBUSes (×1): not an answer: A DEC storage bus, not a computer model.
+- MAX (×1): not an answer: A generic term, not a DEC computer.
+- MB (×1): not an answer: A unit abbreviation (megabyte), not a computer.
+- MCP-1600 (×1): not an answer: A DEC PDP-11 processor chipset rather than a computer model, so unsure.
+- MEDITECH (×1): not an answer: A healthcare software company, not a DEC computer.
+- MERT (×1): not an answer: A Bell Labs real-time operating system, not a DEC computer.
+- MERT [ 41 ] (×1): not an answer: A citation-marked form of MERT, not a DEC computer.
+- MINC-11 (×1): **to the Inbox** as MINC-11 (race): A DEC laboratory computer model from the 1970s, built around the PDP-11.
+- MIPS (×1): not an answer: A CPU architecture from MIPS Computer Systems, not a DEC computer.
+- MK-DOS (×1): not an answer: No DEC computer by this name that I can cite.
+- MONECS (×1): not an answer: No DEC computer by this name that I can cite.
+- MOSFET (×1): not an answer: A transistor type, not a computer.
+- MS-DOS (×1): not an answer: An operating system from Microsoft, not a DEC computer.
+- MSN Companion (×1): not an answer: A Microsoft web device, not a DEC computer.
+- MTS (×1): not an answer: Michigan Terminal System, which ran on IBM mainframes, not a DEC computer.
+- MUMPS (×1): not an answer: A programming language and database environment, not a computer model.
+- MUSS-11 (×1): not an answer: Not a recognised DEC computer model; unsure.
+- Macintosh (×1): not an answer: An Apple computer, not a DEC computer.
+- MagCloud (×1): not an answer: An HP print-on-demand service, not a computer.
+- MagCloud † (×1): not an answer: Same as MagCloud, a print service, not a computer.
+- Mailing lists (×1): not an answer: A generic concept, not a computer.
+- Main article (×1): not an answer: A Wikipedia navigation phrase, not a computer.
+- Manual pages (×1): not an answer: Unix documentation, not a computer.
+- Mark Hurd (×1): not an answer: A person (former HP CEO), not a computer.
+- Massbus (×1): not an answer: A DEC peripheral bus, not a computer model.
+- Max power: (×1): not an answer: Not a computer name; a fragment of text.
+- Media Vault (×1): not an answer: A storage product not made by DEC.
+- Meg Whitman (×1): not an answer: A person (former HP CEO), not a computer.
+- Mem module: (×1): not an answer: A fragment of text, not a computer name.
+- Memory Spot (×1): not an answer: Not a DEC computer.
+- Mentec Inc (×1): not an answer: A company name, not a computer model.
+- Mentec M1 (×1): not an answer: Made by Mentec, not DEC; unsure.
+- Mentec M100 (×1): not an answer: Made by Mentec, not DEC.
+- Mentec M11 (×1): not an answer: A PDP-11 compatible board by Mentec, not made by DEC.
+- MicroPDP-11/53 (×1): **to the Inbox** as MicroPDP-11/53 (race): A real DEC MicroPDP-11 model, though obscure.
+- MicroPDP-11/73 (×1): **to the Inbox** as MicroPDP-11/73 (race): A real DEC MicroPDP-11 model, though obscure.
+- MicroPDP-11/93 (×1): **to the Inbox** as MicroPDP-11/93 (heisenbug): A real DEC MicroPDP-11 model, very obscure.
+- MicroVAX 2000 (×1): **to the Inbox** as MicroVAX 2000 (race): A real DEC MicroVAX model from the late 1980s.
+- MicroVAX 3300 (×1): **to the Inbox** as MicroVAX 3300 (heisenbug): A real DEC MicroVAX 3000-series model.
+- MicroVAX 3400 (×1): **to the Inbox** as MicroVAX 3400 (heisenbug): A real DEC MicroVAX 3000-series model.
+- MicroVAX 3500 (×1): **to the Inbox** as MicroVAX 3500 (heisenbug): A real DEC MicroVAX 3000-series model.
+- MicroVAX 3600 (×1): **to the Inbox** as MicroVAX 3600 (heisenbug): A real DEC MicroVAX 3000-series model.
+- MicroVAX 3800 (×1): **to the Inbox** as MicroVAX 3800 (heisenbug): A real DEC MicroVAX 3000-series model.
+- MicroVAX 3900 (×1): **to the Inbox** as MicroVAX 3900 (heisenbug): A real DEC MicroVAX 3000-series model.
+- MicroVAX I (×1): **to the Inbox** as MicroVAX I (race): A real DEC MicroVAX model, the first in the line.
+- MicroVAX III (×1): **to the Inbox** as MicroVAX III (race): A real DEC MicroVAX model from the mid-1980s.
+- MicroVAX III+ (×1): not an answer: Unsure this model designation exists.
+- MicroVAX-I (×1): already added to the Inbox earlier in this run: A hyphenated spelling of the real DEC MicroVAX I.
+- MicroVAXes (×1): not an answer: A plural form, not a named model.
+- Microcom (×1): not an answer: A modem company, not a DEC computer.
+- Microprocessors (×1): not an answer: A generic category, not a named model.
+- Microprogrammed (×1): not an answer: An adjective, not a computer model.
+- Microsoft (×1): not an answer: A software company, not a DEC computer.
+- Mini (×1): not an answer: A generic term, not a named model.
+- MiniMINC (×1): not an answer: Unsure this is a real DEC model.
+- Minicomputer (×1): not an answer: A product category, not a named model.
+- Mission (×1): not an answer: Not a computer model.
+- Mobile devices (×1): not an answer: A product category, not a DEC computer.
+- Model (×1): not an answer: A generic word, not a named model.
+- Monitors (×1): not an answer: Display devices, not a DEC computer.
+- Moonlander (×1): not an answer: A video game, not a computer model.
+- Motorola 68000 (×1): not an answer: A Motorola processor, not a DEC computer.
+- Nanoprocessor (×1): not an answer: A generic term for a tiny processor, not a DEC computer.
+- National (×1): not an answer: A company-name fragment (National Semiconductor), not a DEC computer model.
+- Neoware (×1): not an answer: A thin-client vendor, not a DEC computer.
+- NetBSD (×1): not an answer: An operating system, not a DEC computer.
+- NetBSD blog (×1): not an answer: A website, not a DEC computer.
+- NetServer (×1): not an answer: An HP server line, not a DEC computer.
+- NetWorth (×1): not an answer: Not a computer model.
+- Nickname: (×1): not an answer: A form label, not a computer.
+- Nobel Prize (×1): not an answer: An award, not a computer.
+- NonStop (×1): not an answer: A Tandem (later HP) fault-tolerant line, not DEC.
+- NonStop * (×1): not an answer: A Tandem (later HP) product reference, not DEC.
+- OEM (×1): not an answer: A business term, not a computer.
+- OEMs (×1): not an answer: A business term, not a computer.
+- Omen (×1): not an answer: An HP gaming line, not a DEC computer.
+- OmniBook (×1): not an answer: An HP notebook line, not a DEC computer.
+- On LSI-11 (×1): the model's name 'LSI-11' is already in the bank: The text names the DEC LSI-11 microcomputer, a PDP-11 implementation; the leading "On" is not part of the name.
+- OpenBSD (×1): not an answer: An operating system, not a DEC computer.
+- OpenVMS (×1): not an answer: An operating system, not a computer model.
+- Opsware (×1): not an answer: A data-center automation software product, not a computer.
+- Opsware † (×1): not an answer: A data-center automation software product, not a computer.
+- Order number: (×1): not an answer: A form label, not a computer.
+- Other (×1): not an answer: A generic category, not a computer.
+- Other hardware (×1): not an answer: A generic category, not a computer.
+- Other topics (×1): not an answer: A generic category, not a computer.
+- P/OS (×1): not an answer: A Pick-family operating system, not a DEC computer.
+- P3000 (×1): not an answer: Hewlett-Packard 3000 series, not a DEC model.
+- PA-RISC (×1): not an answer: HP processor architecture, not a DEC computer.
+- PA-RISC 7100 (×1): not an answer: HP processor, not a DEC computer.
+- PC LOAD LETTER (×1): not an answer: Printer error message joke, not a computer.
+- PC11 (×1): not an answer: DEC paper tape reader/punch peripheral, not a computer model.
+- PCI (×1): not an answer: Bus standard, not a DEC computer.
+- PCI-X (×1): not an answer: Bus standard, not a DEC computer.
+- PDP (×1): **to the Inbox** as PDP (off-by-one): DEC's PDP product family of minicomputers, which most players would name.
+- PDP-11/94 (×1): **to the Inbox** as PDP-11/94 (leak): Real DEC PDP-11 model from the 1980s.
+- PDP-14 (×1): not an answer: No DEC computer by this name that I can confirm.
+- PDP-16 (×1): **to the Inbox** as PDP-16 (heisenbug): DEC modular register-transfer-module computer family from the early 1970s.
+- PDP-8 PDP-8/e (×1): the model's name 'PDP-8/E' is already in the bank: PDP-8/E is a real DEC minicomputer model; the PDP-8 part is the family.
+- PDT-11/110 (×1): **to the Inbox** as PDT-11/110 (race): Real DEC PDT-11 personal desktop computer model.
+- PDT-11/130 (×1): **to the Inbox** as PDT-11/130 (race): Real DEC PDT-11 personal desktop computer model.
+- PDT-11/150 (×1): **to the Inbox** as PDT-11/150 (race): Real DEC PDT-11 personal desktop computer model.
+- PL-11 (×1): not an answer: Not a DEC computer model.
+- PRO-325 (×1): **to the Inbox** as PRO-325 (race): Real DEC Professional series microcomputer model.
+- PRO-380 (×1): **to the Inbox** as PRO-380 (race): Real DEC Professional series microcomputer model.
+- Packages (×1): not an answer: Generic term, not a computer model.
+- Palm (×1): not an answer: Palm Inc. handheld brand, not DEC.
+- Pavilion (×1): not an answer: HP line, not DEC.
+- Pavilion dv2z (×1): not an answer: HP laptop model, not DEC.
+- Photosmart (×1): not an answer: HP product line, not DEC.
+- Photosmart M407 (×1): not an answer: HP camera model, not DEC.
+- Pilkington (×1): not an answer: Glass manufacturer, not a computer.
+- Plantronics (×1): not an answer: Headset maker, not a DEC computer.
+- Platform (×1): not an answer: Generic word, not a model name.
+- Plus (×1): not an answer: Generic suffix, not a DEC model.
+- Poland (×1): not an answer: Country, not a computer.
+- Portable (×1): not an answer: Generic word, not a DEC model.
+- Power supply: (×1): not an answer: Hardware component label, not a computer.
+- Precision (×1): not an answer: Generic word; the Precision Architecture was HP's, not a DEC model.
+- Prentice-Hall (×1): not an answer: Publisher, not a computer.
+- Presario (×1): not an answer: Compaq consumer PC line, not DEC.
+- Presario * (×1): not an answer: Compaq consumer PC line, not DEC.
+- Presario * 1200 (×1): not an answer: Compaq model, not DEC.
+- Presentations (×1): not an answer: Software category, not a computer.
+- Prime (×1): not an answer: Prime Computer's line, not DEC.
+- Pro (×1): **to the Inbox** as DECpro (leak): Short for the DECpro (PRO-300 series) line, made by DEC.
+- ProBook (×1): not an answer: HP laptop line, not DEC.
+- ProCurve (×1): not an answer: HP networking line, not DEC.
+- ProDesk (×1): not an answer: HP desktop line, not DEC.
+- ProLiant (×1): not an answer: HP/Compaq server line, not DEC.
+- ProLiant * (×1): not an answer: HP/Compaq server line, not DEC.
+- ProLinea (×1): not an answer: Olivetti PC line, not DEC.
+- ProSignia (×1): not an answer: Compaq server line, not DEC.
+- Product family (×1): not an answer: Generic phrase, not a model.
+- Products (×1): not an answer: Generic word, not a model.
+- Projects list (×1): not an answer: Generic phrase, not a computer.
+- Q-Bus (×1): not an answer: DEC bus architecture, not a computer model.
+- Quadrics (×1): not an answer: Quadrics is a supercomputer company, not a DEC computer model.
+- R3000 (×1): not an answer: The R3000 is a MIPS processor, not a DEC computer model.
+- R3000 ** (×1): not an answer: The R3000 is a MIPS processor, not a DEC computer model.
+- R607 (×1): not an answer: No DEC computer model by this name is known.
+- RA (×1): not an answer: RA is a DEC disk drive series, not a computer model.
+- RK series (×1): not an answer: The RK series is DEC disk drives, not computers.
+- RL01/RL02 (×1): not an answer: RL01/RL02 are DEC disk drives, not computers.
+- RM (×1): not an answer: RM refers to DEC disk drives, not a computer model.
+- RS-232 (×1): not an answer: RS-232 is a serial communication standard, not a computer.
+- RSTS/E (×1): not an answer: RSTS/E is a DEC operating system, not a computer.
+- RSX-11 (×1): not an answer: RSX-11 is a DEC operating system, not a computer.
+- RSX-11M (×1): not an answer: RSX-11M is a DEC operating system, not a computer.
+- RT-11 (×1): not an answer: RT-11 is a DEC operating system, not a computer.
+- RTL/2 (×1): not an answer: RTL/2 is a programming language, not a computer.
+- RX01/RX02 (×1): not an answer: RX01/RX02 are DEC floppy drives, not computers.
+- RX50/RX33 (×1): not an answer: RX50/RX33 are floppy drives, not computers.
+- Rack (×1): not an answer: A rack is an equipment cabinet, not a computer model.
+- Raspberry Pi (×1): not an answer: The Raspberry Pi is not a DEC product.
+- Red Hat Linux (×1): not an answer: Red Hat Linux is an operating system, not a DEC computer.
+- Related (×1): not an answer: Not a computer model or DEC product.
+- Released (×1): not an answer: Not a computer model or DEC product.
+- Resolution: (×1): not an answer: Not a computer model or DEC product.
+- Rod Canion (×1): not an answer: Rod Canion is a Compaq cofounder, not a computer.
+- Romania (×1): not an answer: Romania is a country, not a computer.
+- Runway (×1): not an answer: Runway is an AI video company, not a DEC computer.
+- SC20 68/833 (×1): not an answer: No DEC computer model by this designation is known; it reads as a part or product number from another vendor.
+- SC40 67/667 (×1): not an answer: No DEC computer model by this designation is known.
+- SC40 68/833 (×1): not an answer: No DEC computer model by this designation is known.
+- SC45 68/1250 (×1): not an answer: No DEC computer model by this designation is known.
+- SHAREeleven (×1): not an answer: SHARE is an IBM user group and SHARE Eleven is not a DEC computer.
+- SIMH (×1): not an answer: SIMH is a multi-system emulator project, not a DEC computer model.
+- SLT (×1): not an answer: SLT (Solid Logic Technology) is an IBM packaging technology, not a DEC computer.
+- SM-1420 (×1): not an answer: No DEC computer model by this designation is known.
+- SM-1600 (×1): not an answer: No DEC computer model by this designation is known.
+- SM-1620 (×1): not an answer: No DEC computer model by this designation is known.
+- SM-4 (×1): not an answer: SM-4 is a Soviet-built computer, not a DEC model.
+- SM-4/20 (×1): not an answer: SM-4/20 is a Soviet PDP-11 clone, not a DEC model.
+- SNA (×1): not an answer: SNA is IBM's Systems Network Architecture, not a computer model.
+- SPaM (×1): not an answer: No DEC computer model by this name is known.
+- SVR1 (×1): not an answer: No DEC computer model by this name is known.
+- Saturn (×1): not an answer: Saturn is a Hewlett-Packard calculator processor family, not a DEC computer.
+- ScanJet (×1): not an answer: ScanJet is an HP scanner product line, not a computer.
+- Scitex (×1): not an answer: Scitex is a printing company, not a DEC computer.
+- Scitex Vision (×1): not an answer: Scitex Vision is a digital printing system, not a DEC computer.
+- Security (×1): not an answer: Not a DEC computer model; it is a generic term.
+- Server (×1): not an answer: Not a named DEC computer model; it is a generic term.
+- Servers (×1): not an answer: Not a named DEC computer model; it is a generic plural term.
+- Services (×1): not an answer: Not a named DEC computer model; it is a generic term.
+- Silicon Cowboys (×1): not an answer: Silicon Cowboys is a book about the Texas chip industry, not a DEC computer.
+- Slate (×1): not an answer: No DEC computer model by this name is known.
+- Slate 500 (×1): not an answer: Not a Digital Equipment Corporation computer model.
+- Snapfish (×1): not an answer: A photo-sharing service, not a DEC computer.
+- Software (×1): not an answer: A generic term, not a specific DEC computer model.
+- Soviet Union (×1): not an answer: A country, not a computer.
+- Specification: (×1): not an answer: Not a computer model name.
+- Specmark89: (×1): not an answer: Not a computer model name.
+- Spectre (×1): not an answer: A non-DEC name, not a DEC computer model.
+- Speechbot (×1): not an answer: Not a DEC computer model.
+- Sphere (×1): not an answer: Not a DEC computer model.
+- Spin-offs (×1): not an answer: A generic term, not a computer model.
+- Sprout (×1): not an answer: Not a DEC computer model.
+- Spying scandal (×1): not an answer: An event, not a computer.
+- Star Wars (×1): not an answer: A film franchise, not a computer.
+- Storage devices (×1): not an answer: A generic category, not a specific DEC computer model.
+- Stratavia (×1): not an answer: A software company, not a DEC computer model.
+- Stream (×1): not an answer: Not a DEC computer model.
+- Successor (×1): not an answer: A generic term, not a computer model.
+- Sun-1 (×1): not an answer: A Sun Microsystems workstation, not a DEC computer.
+- SunOS (×1): not an answer: A Sun Microsystems operating system, not a DEC computer.
+- SystemPro (×1): not an answer: A Compaq server line, not a DEC computer.
+- SystemPro XL (×1): not an answer: A Compaq server line, not a DEC computer.
+- T-11 (×1): not an answer: A DEC PDP-11 processor chip, not a complete computer model.
+- TACL (×1): not an answer: A Tandem command language, not a DEC computer.
+- TOWER Software (×1): not an answer: Not a DEC computer model.
+- TRAX (×1): not an answer: Not a DEC computer model.
+- TRIPOS (×1): not an answer: Tripos is a molecular modelling software company, not a DEC computer.
+- TRS-80 Model 16 (×1): not an answer: The TRS-80 Model 16 was made by Tandy/Radio Shack, not DEC.
+- TSX-Plus (×1): not an answer: TSX-Plus is a multi-user operating system for PDP-11s from S&H Systems, not a DEC computer model.
+- TU10 (×1): not an answer: The TU10 is a DEC magnetic tape drive, not a computer.
+- TU56 (×1): not an answer: The TU56 is a DECtape drive, not a computer.
+- Teradici (×1): not an answer: Teradici is a remote-desktop technology company, not a DEC computer.
+- Teradyne (×1): not an answer: Teradyne is a test-equipment manufacturer, not a DEC computer.
+- Teramac (×1): not an answer: The Teramac was a custom reconfigurable computer built at HP Labs, not DEC.
+- The Guide (×1): not an answer: The Guide was a hypertext system, not a DEC computer model.
+- The HP Way (×1): not an answer: The HP Way is Hewlett-Packard's management philosophy, not a computer.
+- Therac-25 (×1): not an answer: The Therac-25 is a radiation therapy machine made by AECL, not a DEC computer.
+- Thomas-Conrad (×1): not an answer: Thomas-Conrad made network adapters, not DEC computers.
+- Timișoara (×1): not an answer: Timișoara is a city in Romania, not a computer.
+- TopShot (×1): not an answer: TopShot is not a DEC computer model.
+- TouchPad (×1): not an answer: The TouchPad is an HP tablet, not a DEC computer.
+- TouchSmart (×1): not an answer: The TouchSmart is an HP all-in-one PC, not a DEC computer.
+- Tru64 UNIX (×1): not an answer: Tru64 UNIX is a DEC operating system, not a computer model.
+- Turbochannel (×1): not an answer: TURBOchannel is a DEC expansion bus, not a computer model.
+- Type (×1): not an answer: "Type" is not a named DEC computer model.
+- UCSD Pascal (×1): not an answer: UCSD Pascal is a programming system, not a DEC computer.
+- UCSD System (×1): not an answer: The UCSD System is a software environment, not a DEC computer.
+- UKNC (×1): not an answer: The UKNC is a Soviet PDP-11-compatible machine, not made by DEC.
+- UNIBUSes (×1): not an answer: UNIBUS is a DEC bus, and this plural is not a computer model.
+- UNIX System III (×1): not an answer: UNIX System III is an AT&T operating system, not a DEC computer.
+- Ultrix (×1): not an answer: Ultrix is a DEC operating system, not a computer model.
+- Ultrix -11 (×1): not an answer: Ultrix-11 is DEC's Unix-derived operating system for PDP-11 machines, not a computer model.
+- Unibus (×1): not an answer: Unibus is a DEC system bus, not a computer model.
+- Unimation (×1): not an answer: Unimation was a robotics company, not a DEC product.
+- United States (×1): not an answer: A country, not a computer.
+- Units sold (×1): not an answer: A sales metric, not a computer.
+- Unix (×1): not an answer: An operating system, not a DEC computer model.
+- Used in: (×1): not an answer: A field label, not a computer.
+- VAX 10610 (×1): **to the Inbox** as VAX 10000 Model 610 (race): Misspelling of the VAX 10000 Model 610, a DEC mainframe-class VAX from the late 1980s.
+- VAX 10620 (×1): **to the Inbox** as VAX 10000 Model 620 (race): Misspelling of the VAX 10000 Model 620 in the DEC VAX 10000 series.
+- VAX 10630 (×1): **to the Inbox** as VAX 10000 Model 630 (race): Misspelling of the VAX 10000 Model 630 in the DEC VAX 10000 series.
+- VAX 10640 (×1): **to the Inbox** as VAX 10000 Model 640 (race): Misspelling of the VAX 10000 Model 640 in the DEC VAX 10000 series.
+- VAX 10650 (×1): **to the Inbox** as VAX 10000 Model 650 (race): Misspelling of the VAX 10000 Model 650 in the DEC VAX 10000 series.
+- VAX 10660 (×1): **to the Inbox** as VAX 10000 Model 660 (race): Misspelling of the VAX 10000 Model 660 in the DEC VAX 10000 series.
+- VAX 11/725 (×1): **to the Inbox** as VAX-11/725 (race): DEC's VAX-11/725 was a real mid-range VAX model from 1983.
+- VAX 11/780s (×1): the model's name 'VAX-11/780' is already in the bank: Trailing-s misspelling of the VAX-11/780, DEC's best-known VAX model.
+- VAX 11/782 (×1): **to the Inbox** as VAX-11/782 (race): DEC's VAX-11/782 was a real dual-processor variant of the 11/780.
+- VAX 11/784 (×1): **to the Inbox** as VAX-11/784 (race): DEC's VAX-11/784 was a real quad-processor variant of the 11/780.
+- VAX 11/785s (×1): the model's name 'VAX-11/785' is already in the bank: Trailing-s misspelling of the VAX-11/785, a real DEC VAX model.
+- VAX 11/787 (×1): **to the Inbox** as VAX-11/787 (race): DEC's VAX-11/787 was a real VAX model in the 11/780 family.
+- VAX 4000 M100 (×1): **to the Inbox** as VAX 4000 Model 100 (race): DEC's VAX 4000 Model 100 was a real MicroVAX-based system.
+- VAX 4000 M100A (×1): **to the Inbox** as VAX 4000 Model 100A (race): DEC's VAX 4000 Model 100A was a real variant in the VAX 4000 series.
+- VAX 4000 M105A (×1): **to the Inbox** as VAX 4000 Model 105A (heisenbug): DEC's VAX 4000 Model 105A was a real but obscure VAX 4000 variant.
+- VAX 4000 M106A (×1): **to the Inbox** as VAX 4000 Model 106A (heisenbug): DEC's VAX 4000 Model 106A was a real but obscure VAX 4000 variant.
+- VAX 4000 M108 (×1): **to the Inbox** as VAX 4000 Model 108 (heisenbug): DEC's VAX 4000 Model 108 was a real but obscure VAX 4000 variant.
+- VAX 4000 M200 (×1): **to the Inbox** as VAX 4000 Model 200 (race): DEC's VAX 4000 Model 200 was a real VAX 4000 series system.
+- VAX 4000 M215 (×1): not an answer: I can't confirm a DEC model with this designation, so I'm treating it as unknown.
+- VAX 4000 M300 (×1): **to the Inbox** as VAX 4000 Model 300 (leak): The VAX 4000 Model 300 is a real DEC VAX system in the 4000 series.
+- VAX 4000 M400 (×1): **to the Inbox** as VAX 4000 Model 400 (race): The VAX 4000 Model 400 is a real DEC VAX system in the 4000 series.
+- VAX 4000 M430 (×1): not an answer: I can't confirm a DEC model with this designation, so I'm treating it as unknown.
+- VAX 4000 M500 (×1): **to the Inbox** as VAX 4000 Model 500 (race): The VAX 4000 Model 500 is a real DEC VAX system in the 4000 series.
+- VAX 4000 M500A (×1): **to the Inbox** as VAX 4000 Model 500A (race): The VAX 4000 Model 500A is a real DEC VAX system in the 4000 series.
+- VAX 4000 M505A (×1): **to the Inbox** as VAX 4000 Model 505A (heisenbug): The VAX 4000 Model 505A is a real DEC VAX system in the 4000 series.
+- VAX 4000 M600 (×1): **to the Inbox** as VAX 4000 Model 600 (race): The VAX 4000 Model 600 is a real DEC VAX system in the 4000 series.
+- VAX 4000 M600A (×1): **to the Inbox** as VAX 4000 Model 600A (heisenbug): The VAX 4000 Model 600A is a real DEC VAX system in the 4000 series.
+- VAX 4000 M700A (×1): **to the Inbox** as VAX 4000 Model 700A (heisenbug): The VAX 4000 Model 700A is a real DEC VAX system in the 4000 series.
+- VAX 4000 M705A (×1): **to the Inbox** as VAX 4000 Model 705A (heisenbug): The VAX 4000 Model 705A is a real DEC VAX system in the 4000 series.
+- VAX 4000 series (×1): not an answer: This names a product family rather than a single computer model.
+- VAX 4000/300 (×1): the model's name 'VAX 4000 Model 300' is **in the Inbox only: still rejected in play**: This is the common slash notation for the real VAX 4000 Model 300.
+- VAX 6000 (×1): not an answer: This names the 6000 family rather than a single computer model.
+- VAX 6000 series (×1): not an answer: This names a product family rather than a single computer model.
+- VAX 6210 (×1): **to the Inbox** as VAX 6210 (race): The VAX 6210 is a real DEC VAX 6000-series model.
+- VAX 6220 (×1): **to the Inbox** as VAX 6220 (race): The VAX 6220 is a real DEC VAX 6000-series model.
+- VAX 6230 (×1): **to the Inbox** as VAX 6230 (race): The VAX 6230 is a real DEC VAX 6000-series model.
+- VAX 6240 (×1): **to the Inbox** as VAX 6240 (race): The VAX 6240 is a real DEC VAX 6000-series model.
+- VAX 6310 (×1): **to the Inbox** as VAX 6310 (leak): The VAX 6310 is a real DEC VAX 6000-series model.
+- VAX 6320 (×1): **to the Inbox** as VAX 6320 (leak): The VAX 6320 is a real DEC VAX 6000-series model.
+- VAX 6330 (×1): **to the Inbox** as VAX 6330 (race): The VAX 6330 is a real DEC VAX 6000-series model.
+- VAX 6333 (×1): not an answer: I can't confirm a DEC model with this designation, so I'm treating it as unknown.
+- VAX 6340 (×1): **to the Inbox** as VAX 6340 (race): The VAX 6340 is a real DEC VAX 6000-series model.
+- VAX 6350 (×1): **to the Inbox** as VAX 6350 (race): The VAX 6350 is a real DEC VAX 6000-series model.
+- VAX 6360 (×1): **to the Inbox** as VAX 6360 (leak): A real DEC VAX 6000-series model in the 6300 range.
+- VAX 6410 (×1): **to the Inbox** as VAX 6410 (race): A real DEC VAX 6000-series model from the 6400 range.
+- VAX 6420 (×1): **to the Inbox** as VAX 6420 (race): A real DEC VAX 6000-series model from the 6400 range.
+- VAX 6430 (×1): **to the Inbox** as VAX 6430 (race): A real DEC VAX 6000-series model from the 6400 range.
+- VAX 6440 (×1): **to the Inbox** as VAX 6440 (race): A real DEC VAX 6000-series model from the 6400 range.
+- VAX 6450 (×1): **to the Inbox** as VAX 6450 (race): A real DEC VAX 6000-series model from the 6400 range.
+- VAX 6460 (×1): **to the Inbox** as VAX 6460 (race): A real DEC VAX 6000-series model from the 6400 range.
+- VAX 6510 (×1): **to the Inbox** as VAX 6510 (race): A real DEC VAX 6000-series model from the 6500 range.
+- VAX 6520 (×1): **to the Inbox** as VAX 6520 (race): A real DEC VAX 6000-series model from the 6500 range.
+- VAX 6530 (×1): **to the Inbox** as VAX 6530 (race): A real DEC VAX 6000-series model from the 6500 range.
+- VAX 6540 (×1): **to the Inbox** as VAX 6540 (race): A real DEC VAX 6000-series model from the 6500 range.
+- VAX 6550 (×1): **to the Inbox** as VAX 6550 (race): A real DEC VAX 6000-series model from the 6500 range.
+- VAX 6560 (×1): **to the Inbox** as VAX 6560 (race): A real DEC VAX 6000-series model from the 6500 range.
+- VAX 6610 (×1): **to the Inbox** as VAX 6610 (race): A real DEC VAX 6000-series model from the 6600 range.
+- VAX 6620 (×1): **to the Inbox** as VAX 6620 (race): A real DEC VAX 6000-series model from the 6600 range.
+- VAX 6630 (×1): **to the Inbox** as VAX 6630 (race): A real DEC VAX 6000-series model from the 6600 range.
+- VAX 6640 (×1): **to the Inbox** as VAX 6640 (race): A real DEC VAX 6000-series model from the 6600 range.
+- VAX 6650 (×1): **to the Inbox** as VAX 6650 (race): A real DEC VAX 6000-series model from the 6600 range.
+- VAX 6660 (×1): **to the Inbox** as VAX 6660 (race): A real DEC VAX 6000-series model from the 6600 range.
+- VAX 700 series (×1): **to the Inbox** as VAX-11/700 series (heisenbug): DEC's VAX-11/700 family (11/730, 11/750, 11/780) is a real product line, though the short form is loose.
+- VAX 7000 series (×1): **to the Inbox** as VAX 7000 series (leak): A real DEC VAX product family, the high-end 7000 line.
+- VAX 7000/10000 (×1): **to the Inbox** as VAX 7000/10000 (race): A real DEC VAX family name covering the 7000 and 10000 series systems.
+- VAX 7610 (×1): **to the Inbox** as VAX 7610 (heisenbug): A real DEC VAX 7000-series model in the 7600 range.
+- VAX 7620 (×1): **to the Inbox** as VAX 7620 (heisenbug): A real DEC VAX 7000-series model in the 7600 range.
+- VAX 7630 (×1): **to the Inbox** as VAX 7630 (heisenbug): A real DEC VAX 7000-series model in the 7600 range.
+- VAX 7640 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7650 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7660 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7710 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7720 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7730 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7740 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7750 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7760 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7810 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7820 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7830 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7840 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7850 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 7860 (×1): not an answer: Not a model I can confidently verify as a named DEC VAX computer.
+- VAX 8000 (×1): **to the Inbox** as VAX 8000 (leak): Names the VAX 8000 family of DEC mainframe-class systems, though it is a series rather than a single model.
+- VAX 8000 series (×1): **to the Inbox** as VAX 8000 series (leak): The VAX 8000 series is a named DEC product family of VAX systems.
+- VAX 8250 (×1): **to the Inbox** as VAX 8250 (race): A named DEC VAX 8000-family model.
+- VAX 8300 (×1): **to the Inbox** as VAX 8300 (race): A named DEC VAX 8000-family model.
+- VAX 8350 (×1): **to the Inbox** as VAX 8350 (race): A named DEC VAX 8000-family model.
+- VAX 8500 (×1): **to the Inbox** as VAX 8500 (leak): A named DEC VAX 8000-family model.
+- VAX 8530 (×1): **to the Inbox** as VAX 8530 (race): A named DEC VAX 8000-family model.
+- VAX 8550 (×1): **to the Inbox** as VAX 8550 (race): A named DEC VAX 8000-family model.
+- VAX 8700 (×1): **to the Inbox** as VAX 8700 (leak): A named DEC VAX 8000-family model.
+- VAX 8700s (×1): not an answer: No such model is known; it appears to be a malformed form of VAX 8700.
+- VAX 8810 (×1): **to the Inbox** as VAX 8810 (race): A real model in DEC's VAX 8800 family of multiprocessor systems.
+- VAX 8820 (×1): **to the Inbox** as VAX 8820 (race): A real model in DEC's VAX 8800 family.
+- VAX 8820s (×1): not an answer: Not a recognised DEC model designation; the suffix is unsupported.
+- VAX 8830 (×1): **to the Inbox** as VAX 8830 (heisenbug): A real model in DEC's VAX 8800 family.
+- VAX 8840 (×1): **to the Inbox** as VAX 8840 (heisenbug): A real model in DEC's VAX 8800 family.
+- VAX 8842 (×1): **to the Inbox** as VAX 8842 (heisenbug): A real later model in the VAX 8800 family.
+- VAX 8974 (×1): not an answer: Not a recognised DEC computer model.
+- VAX 8978 (×1): not an answer: Not a recognised DEC computer model.
+- VAX 8x00 (×1): not an answer: A wildcard pattern, not a named model.
+- VAX 9000 M110 (×1): **to the Inbox** as VAX 9000 M110 (heisenbug): A real model in the VAX 9000 family.
+- VAX 9000 M210 (×1): **to the Inbox** as VAX 9000 M210 (heisenbug): A real model in the VAX 9000 family.
+- VAX 9000 M310 (×1): **to the Inbox** as VAX 9000 M310 (heisenbug): A real model in the VAX 9000 family.
+- VAX 9000 M410 (×1): **to the Inbox** as VAX 9000 M410 (heisenbug): A real model in the VAX 9000 family.
+- VAX 9000 M420 (×1): **to the Inbox** as VAX 9000 M420 (heisenbug): A real model in the VAX 9000 family.
+- VAX 9000 M430 (×1): **to the Inbox** as VAX 9000 M430 (heisenbug): A real model in the VAX 9000 family.
+- VAX 9000 M440 (×1): **to the Inbox** as VAX 9000 M440 (heisenbug): A real model in the VAX 9000 family.
+- VAX-11/725 (×1): already added to the Inbox earlier in this run: A real model in DEC's VAX-11 line.
+- VAX-11/751 (×1): **to the Inbox** as VAX-11/751 (heisenbug): A real model in DEC's VAX-11 line.
+- VAX-11/782 (×1): already added to the Inbox earlier in this run: A real dual-processor model in DEC's VAX-11 line.
+- VAX-11/784 (×1): already added to the Inbox earlier in this run: A real model in DEC's VAX-11 line.
+- VAX-11/787 (×1): already added to the Inbox earlier in this run: A real model in DEC's VAX-11 line.
+- VAX-11/788 (×1): **to the Inbox** as VAX-11/788 (heisenbug): A real model in DEC's VAX-11 line.
+- VAXBI Bus (×1): not an answer: A bus architecture, not a computer model.
+- VAXft (×1): **to the Inbox** as VAXft (race): DEC's fault-tolerant VAX computer product line.
+- VAXft 110 (×1): **to the Inbox** as VAXft 110 (heisenbug): An entry model in DEC's fault-tolerant VAXft line.
+- VAXft 3000 (×1): **to the Inbox** as VAXft 3000 (race): DEC's fault-tolerant VAXft 3000 family line, sold in several models.
+- VAXft 310 (×1): **to the Inbox** as VAXft 310 (heisenbug): A real DEC VAXft fault-tolerant model (Model 310).
+- VAXft 410 (×1): **to the Inbox** as VAXft 410 (heisenbug): A real DEC VAXft fault-tolerant model (Model 410).
+- VAXft 520 (×1): not an answer: I cannot confirm a DEC VAXft 520 model exists.
+- VAXft 610 (×1): **to the Inbox** as VAXft 610 (heisenbug): A real DEC VAXft fault-tolerant model (Model 610).
+- VAXft 612 (×1): **to the Inbox** as VAXft 612 (heisenbug): A real DEC VAXft fault-tolerant model (Model 612).
+- VAXft 810 (×1): **to the Inbox** as VAXft 810 (heisenbug): A real DEC VAXft fault-tolerant model (Model 810).
+- VAXft Model 110 (×1): **to the Inbox** as VAXft Model 110 (heisenbug): A real DEC VAXft fault-tolerant model (Model 110).
+- VAXft Model 310 (×1): **to the Inbox** as VAXft Model 310 (heisenbug): Same real DEC VAXft Model 310 as the short form.
+- VAXft Model 410 (×1): **to the Inbox** as VAXft Model 410 (heisenbug): Same real DEC VAXft Model 410 as the short form.
+- VAXft Model 610 (×1): **to the Inbox** as VAXft Model 610 (heisenbug): Same real DEC VAXft Model 610 as the short form.
+- VAXft Model 612 (×1): **to the Inbox** as VAXft Model 612 (heisenbug): Same real DEC VAXft Model 612 as the short form.
+- VAXft Model 810 (×1): **to the Inbox** as VAXft Model 810 (heisenbug): Same real DEC VAXft Model 810 as the short form.
+- VAXmate (×1): **to the Inbox** as VAXmate (leak): A real DEC PC-compatible desktop computer from the 1980s.
+- VAXserver (×1): **to the Inbox** as VAXserver (npe): DEC's VAXserver product line of server computers.
+- VAXserver 3100 (×1): **to the Inbox** as VAXserver 3100 (race): A real DEC VAXserver model.
+- VAXserver 3300 (×1): **to the Inbox** as VAXserver 3300 (race): A real DEC VAXserver model.
+- VAXserver 3400 (×1): **to the Inbox** as VAXserver 3400 (heisenbug): A real DEC VAXserver model.
+- VAXserver 3500 (×1): **to the Inbox** as VAXserver 3500 (heisenbug): A real DEC VAXserver model.
+- VAXserver 3600 (×1): **to the Inbox** as VAXserver 3600 (heisenbug): A real DEC VAXserver model.
+- VAXserver 3602 (×1): **to the Inbox** as VAXserver 3602 (heisenbug): A real DEC VAXserver model.
+- VAXserver 3800 (×1): **to the Inbox** as VAXserver 3800 (heisenbug): A real DEC VAXserver model.
+- VAXserver 3900 (×1): **to the Inbox** as VAXserver 3900 (heisenbug): A real DEC VAXserver model.
+- VAXservers (×1): not an answer: Plural of the VAXserver product line, not a distinct named model.
+- VAXstation 2000 (×1): **to the Inbox** as VAXstation 2000 (leak): A real DEC VAXstation workstation model from 1985.
+- VAXstation 3200 (×1): **to the Inbox** as VAXstation 3200 (race): A real DEC VAXstation workstation model from the early 1990s.
+- VAXstation 3500 (×1): **to the Inbox** as VAXstation 3500 (race): A real DEC VAXstation workstation model from the early 1990s.
+- VAXstation 3520 (×1): **to the Inbox** as VAXstation 3520 (race): A real DEC VAXstation workstation model from the early 1990s.
+- VAXstation 3540 (×1): **to the Inbox** as VAXstation 3540 (race): A real DEC VAXstation workstation model from the early 1990s.
+- VAXstation 8000 (×1): not an answer: There is no VAXstation 8000; the VAX 8000 series is a mainframe-class line, not a VAXstation.
+- VAXstation I (×1): **to the Inbox** as VAXstation I (race): The original 1985 VAXstation workstation, a real DEC model.
+- VAXstation II (×1): **to the Inbox** as VAXstation II (leak): A real 1984 DEC workstation model, well documented in computing history.
+- VAXstation-2000 (×1): already added to the Inbox earlier in this run: A real MicroVAX-based DEC VAXstation model.
+- VAXstations (×1): not an answer: A plural product-line reference, not a specific named computer model.
+- VT05 (×1): not an answer: A DEC video terminal, not a computer.
+- VT100 (×1): not an answer: A DEC video terminal, not a computer.
+- VT103 (×1): not an answer: A DEC video terminal, not a computer.
+- VT105 (×1): not an answer: A DEC video terminal, not a computer.
+- VT1300 (×1): not an answer: A DEC X terminal, not a computer model in the requested sense.
+- VT220 (×1): not an answer: A DEC video terminal, not a computer.
+- VT52 (×1): not an answer: A DEC video terminal, not a computer.
+- VXT 2000 (×1): **to the Inbox** as VXT 2000 (heisenbug): A DEC personal computer (PC/XT-class) from the mid-1980s, though it is obscure.
+- Vectra (×1): not an answer: The Vectra is a Hewlett-Packard PC line, not a DEC computer.
+- Veer (×1): not an answer: Not a known DEC computer model.
+- Venix (×1): not an answer: A Unix-like operating system from SCO, not a DEC computer.
+- VenturCom (×1): not an answer: A company name associated with Venix, not a DEC computer model.
+- Verifone (×1): not an answer: A payment terminal manufacturer, not a DEC computer model.
+- Verifone † (×1): not an answer: A payment terminal manufacturer, not a DEC computer model.
+- Version 6 Unix (×1): not an answer: An operating system release, not a computer model.
+- Version 7 Unix (×1): not an answer: An operating system release, not a computer model.
+- Vertica (×1): not an answer: Vertica is an analytic database, not a DEC computer.
+- Vertica † (×1): not an answer: Vertica is an analytic database, not a DEC computer.
+- Visualize (×1): not an answer: Visualize was an HP workstation line, not a DEC computer.
+- Visualize-EG (×1): not an answer: Visualize-EG was an HP PA-RISC workstation, not a DEC computer.
+- Voodoo Envy (×1): not an answer: Voodoo Envy is a gaming PC brand, not a DEC computer.
+- VoodooPC (×1): not an answer: VoodooPC is a gaming PC maker, not a DEC computer.
+- WD16 (×1): not an answer: No DEC computer is known by this name.
+- Wayback Machine (×1): not an answer: The Wayback Machine is an Internet Archive service, not a computer.
+- Western Digital (×1): not an answer: Western Digital is a drive maker, not a DEC computer model.
+- Windows NT (×1): not an answer: Windows NT is an operating system, not a DEC computer model.
+- Workstations (×1): not an answer: This is a generic category, not a named computer model.
+- X-Terminals (×1): not an answer: This is a generic device category, not a named computer model.
+- X.25 (×1): not an answer: X.25 is a network protocol, not a computer.
+- Xenix (×1): not an answer: Xenix is a Microsoft/SCO operating system, not a DEC computer.
+- Xinu (×1): not an answer: Xinu is a small operating system, not a DEC computer.
+- Yale LUX (×1): not an answer: No DEC computer is known by this name.
+- ZBook (×1): not an answer: ZBook is an HP laptop line, not a DEC computer.
+- Zip2 (×1): not an answer: Zip2 was an online city-guide company, not a DEC computer.
+- iPAQ (×1): not an answer: iPAQ is a Compaq/HP handheld line, not a DEC computer.
+- iPAQ desktop (×1): not an answer: iPAQ desktop is a Compaq/HP product, not a DEC computer.
+- iPAQ handheld (×1): not an answer: iPAQ handheld is a Compaq/HP product, not a DEC computer.
+- iPAQ handheld * (×1): not an answer: iPAQ handheld is a Compaq/HP product, not a DEC computer.
+- iPod+HP (×1): not an answer: This is an Apple/HP music product, not a DEC computer.
+- nPartition (×1): not an answer: nPartition is an HP server partitioning feature, not a DEC computer.
+- nPartition * (×1): not an answer: nPartition is an HP server partitioning feature, not a DEC computer.
+- polyForth (×1): not an answer: polyFORTH is a Forth programming system from FORTH, Inc., not a computer model made by DEC.

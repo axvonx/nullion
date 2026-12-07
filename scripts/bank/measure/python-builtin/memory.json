@@ -1,0 +1,575 @@
+{
+ "subkinds": [
+  {
+   "name": "functions",
+   "answers": [
+    {
+     "name": "print",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "len",
+     "aliases": [
+      "length"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "input",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "open",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "sorted",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "enumerate",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "isinstance",
+     "aliases": [
+      "is instance"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "sum",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "max",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "min",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "abs",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "round",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "any",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "all",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "getattr",
+     "aliases": [
+      "get attr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "id",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "next",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "breakpoint",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "aiter",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "anext",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "ascii",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "delattr",
+     "aliases": [
+      "del attr"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "issubclass",
+     "aliases": [
+      "is subclass"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "callable",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython-builtins-rst/Doc/builtins/functions.rst",
+     "path": "",
+     "why": "directives for each built-in function"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/functions.html",
+     "path": "",
+     "why": "official built-in functions table"
+    }
+   ]
+  },
+  {
+   "name": "types",
+   "answers": [
+    {
+     "name": "int",
+     "aliases": [
+      "integer"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "str",
+     "aliases": [
+      "string"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "list",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "dict",
+     "aliases": [
+      "dictionary"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "set",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "tuple",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "float",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "bool",
+     "aliases": [
+      "boolean"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "range",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "map",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "zip",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "filter",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "object",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "type",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "frozenset",
+     "aliases": [
+      "frozen set"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "memoryview",
+     "aliases": [
+      "memory view"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "bytearray",
+     "aliases": [
+      "byte array"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "slice",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "complex",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "super",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "classmethod",
+     "aliases": [
+      "class method"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython-builtins-rst/Doc/builtins/stdtypes.rst",
+     "path": "",
+     "why": "class directives for built-in types"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/stdtypes.html",
+     "path": "",
+     "why": "official built-in types page"
+    }
+   ]
+  },
+  {
+   "name": "constants",
+   "answers": [
+    {
+     "name": "None",
+     "aliases": [
+      "NoneType"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "True",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "False",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Ellipsis",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "NotImplemented",
+     "aliases": [
+      "not implemented"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "__debug__",
+     "aliases": [
+      "debug"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython-builtins-rst/Doc/builtins/constants.rst",
+     "path": "",
+     "why": "data directives for built-in constants"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/constants.html",
+     "path": "",
+     "why": "official built-in constants page"
+    }
+   ]
+  },
+  {
+   "name": "exceptions",
+   "answers": [
+    {
+     "name": "ValueError",
+     "aliases": [
+      "value error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "TypeError",
+     "aliases": [
+      "type error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "KeyError",
+     "aliases": [
+      "key error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "IndexError",
+     "aliases": [
+      "index error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Exception",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "StopIteration",
+     "aliases": [
+      "stop iteration"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "AttributeError",
+     "aliases": [
+      "attribute error"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ImportError",
+     "aliases": [
+      "import error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ZeroDivisionError",
+     "aliases": [
+      "zero division error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "OSError",
+     "aliases": [
+      "IOError",
+      "os error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "FileNotFoundError",
+     "aliases": [
+      "file not found error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NotImplementedError",
+     "aliases": [
+      "not implemented error"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "KeyboardInterrupt",
+     "aliases": [
+      "keyboard interrupt"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ExceptionGroup",
+     "aliases": [
+      "exception group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BaseExceptionGroup",
+     "aliases": [
+      "base exception group"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PythonFinalizationError",
+     "aliases": [
+      "python finalization error"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "GeneratorExit",
+     "aliases": [
+      "generator exit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "StopAsyncIteration",
+     "aliases": [
+      "stop async iteration"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UnboundLocalError",
+     "aliases": [
+      "unbound local error"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython-builtins-rst/Doc/builtins/exceptions.rst",
+     "path": "",
+     "why": "exception directives for built-in exceptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/exceptions.html",
+     "path": "",
+     "why": "official built-in exceptions page"
+    }
+   ]
+  },
+  {
+   "name": "warnings",
+   "answers": [
+    {
+     "name": "DeprecationWarning",
+     "aliases": [
+      "deprecation warning"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UserWarning",
+     "aliases": [
+      "user warning"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "RuntimeWarning",
+     "aliases": [
+      "runtime warning"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "EncodingWarning",
+     "aliases": [
+      "encoding warning"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ResourceWarning",
+     "aliases": [
+      "resource warning"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "BytesWarning",
+     "aliases": [
+      "bytes warning"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UnicodeWarning",
+     "aliases": [
+      "unicode warning"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SyntaxWarning",
+     "aliases": [
+      "syntax warning"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "local",
+     "ref": "src/cpython-builtins-rst/Doc/builtins/exceptions.rst",
+     "path": "",
+     "why": "warning categories documented alongside exceptions"
+    },
+    {
+     "kind": "url",
+     "ref": "https://docs.python.org/3/library/exceptions.html#warnings",
+     "path": "",
+     "why": "warnings section of the exceptions page"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

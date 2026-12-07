@@ -1,0 +1,804 @@
+# Missed-guess triage: ieee-802-standard.md (2026-12-06)
+
+## ieee-802-standard · Name an IEEE 802 standard
+
+- 1000BASE-T1 (×1): **to the Inbox** as 1000BASE-T1 (race): Automotive single-pair gigabit PHY defined by IEEE 802.3bp.
+- 1000BASE-X (×1): **to the Inbox** as 1000BASE-X (leak): Gigabit fiber/copper PHY family specified in IEEE 802.3z.
+- 100BASE-FX (×1): **to the Inbox** as 100BASE-FX (leak): Fast Ethernet over fiber, specified in IEEE 802.3u.
+- 100BASE-T1 (×1): **to the Inbox** as 100BASE-T1 (race): Single-pair automotive Fast Ethernet PHY specified in IEEE 802.3bw.
+- 100BASE-T1L (×1): not an answer: Not confidently a real IEEE 802 standard or amendment, so treated as unsure.
+- 100BASE-T2 (×1): **to the Inbox** as 100BASE-T2 (race): Two-pair Fast Ethernet PHY over Category 3 cable specified in IEEE 802.3y.
+- 100BASE-T4 (×1): **to the Inbox** as 100BASE-T4 (race): Four-pair Fast Ethernet PHY over Category 3 cable specified in IEEE 802.3u.
+- 100BASE-TX (×1): **to the Inbox** as 100BASE-TX (leak): Common twisted-pair Fast Ethernet PHY specified in IEEE 802.3u.
+- 100G/40G Ethernet (×1): **to the Inbox** as 100G/40G Ethernet (leak): The 40 and 100 Gb/s Ethernet amendment, IEEE 802.3ba.
+- 10BASE-F (×1): **to the Inbox** as 10BASE-F (race): Fiber-optic 10 Mb/s Ethernet family specified in IEEE 802.3j.
+- 10BASE-FB (×1): **to the Inbox** as 10BASE-FB (heisenbug): Synchronous fiber 10 Mb/s Ethernet PHY specified in IEEE 802.3j.
+- 10BASE-FL (×1): **to the Inbox** as 10BASE-FL (heisenbug): Fiber 10 Mb/s Ethernet PHY specified in IEEE 802.3j.
+- 10BASE-T (×1): **to the Inbox** as 10BASE-T (npe): Classic twisted-pair 10 Mb/s Ethernet specified in IEEE 802.3i.
+- 10BASE-T1L (×1): **to the Inbox** as 10BASE-T1L (race): Long-reach single-pair 10 Mb/s Ethernet PHY specified in IEEE 802.3cg.
+- 10BASE-T1M (×1): not an answer: Not confidently a real IEEE 802 standard or amendment, so treated as unsure.
+- 10BASE-T1S (×1): **to the Inbox** as 10BASE-T1S (race): Short-reach multidrop single-pair 10 Mb/s Ethernet PHY specified in IEEE 802.3cg.
+- 10GBASE-CX4 (×1): **to the Inbox** as 10GBASE-CX4 (race): Ten-gigabit Ethernet over copper CX4 cable specified in IEEE 802.3ak.
+- 10GBASE-LRM (×1): **to the Inbox** as 10GBASE-LRM (heisenbug): Ten-gigabit multimode fiber PHY for legacy fiber specified in IEEE 802.3aq.
+- 11aa (×1): **to the Inbox** as IEEE 802.11aa (race): Wi-Fi amendment for robust video streaming transport, IEEE 802.11aa.
+- 11ac (×1): **to the Inbox** as IEEE 802.11ac (npe): Very high throughput Wi-Fi amendment, widely known as Wi-Fi 5.
+- 11ad (×1): **to the Inbox** as IEEE 802.11ad (leak): 60 GHz Wi-Fi amendment, IEEE 802.11ad.
+- 11ae (×1): **to the Inbox** as IEEE 802.11ae (race): Wi-Fi amendment for QoS management frames, IEEE 802.11ae.
+- 11af (×1): **to the Inbox** as IEEE 802.11af (leak): TV white space Wi-Fi amendment, IEEE 802.11af.
+- 11ah (×1): **to the Inbox** as IEEE 802.11ah (leak): Sub-1 GHz Wi-Fi amendment known as Wi-Fi HaLow, IEEE 802.11ah.
+- 11ai (×1): **to the Inbox** as IEEE 802.11ai (heisenbug): Fast initial link setup Wi-Fi amendment, IEEE 802.11ai.
+- 11aj (×1): **to the Inbox** as 802.11aj (heisenbug): IEEE 802.11aj is the China millimeter-wave (45 GHz) amendment to 802.11.
+- 11ak (×1): **to the Inbox** as 802.11ak (heisenbug): IEEE 802.11ak is the General Link amendment for bridged non-AP links.
+- 11aq (×1): **to the Inbox** as 802.11aq (heisenbug): IEEE 802.11aq is the pre-association discovery amendment.
+- 1BASE5 (×1): not an answer: 1BASE5 is a named 802.3 physical layer, not a standard identified by an 802.x number.
+- 1–7 GHz (×1): not an answer: A frequency range, not an IEEE 802 standard.
+- 200GbE (×1): not an answer: A data rate defined by 802.3bs, not an 802.x-numbered standard.
+- 25GBASE-T1 (×1): not an answer: A physical layer name within 802.3cz, not an 802.x-numbered standard.
+- 400GbE (×1): not an answer: A data rate defined by 802.3bs, not an 802.x-numbered standard.
+- 40GBASE-T (×1): not an answer: A physical layer name within 802.3, not an 802.x-numbered standard.
+- 4a (×1): the model's name '802.15.4a' is already in the bank: IEEE 802.15.4a is the 2007 UWB physical layer amendment to 802.15.4.
+- 4b (×1): not an answer: Unsure whether 802.15.4b exists as a distinct standard or amendment.
+- 4c (×1): **to the Inbox** as 802.15.4c (heisenbug): IEEE 802.15.4c is the 2009 amendment adding the China 780 MHz band.
+- 4d (×1): **to the Inbox** as 802.15.4d (heisenbug): IEEE 802.15.4d is the 2009 amendment adding the Japan 950 MHz band.
+- 4e (×1): **to the Inbox** as 802.15.4e (heisenbug): IEEE 802.15.4e is the 2012 MAC amendment for industrial applications.
+- 4f (×1): **to the Inbox** as 802.15.4f (heisenbug): IEEE 802.15.4f is the 2012 amendment for active RFID systems.
+- 4g (×1): **to the Inbox** as 802.15.4g (heisenbug): IEEE 802.15.4g is the 2012 amendment for smart utility networks.
+- 4z (×1): **to the Inbox** as 802.15.4z (heisenbug): IEEE 802.15.4z is the 2020 enhanced UWB physical layer amendment.
+- 802.11aj (×1): already added to the Inbox earlier in this run: IEEE 802.11aj is the China millimeter-wave (45 GHz) amendment to 802.11.
+- 802.11ba (×1): **to the Inbox** as 802.11ba (heisenbug): IEEE 802.11ba is the Wake-Up Radio amendment.
+- 802.11bd (×1): **to the Inbox** as 802.11bd (heisenbug): IEEE 802.11bd is the next-generation V2X amendment.
+- 802.11bn (×1): **to the Inbox** as 802.11bn (heisenbug): IEEE 802.11bn is the Ultra High Reliability project, which is in progress.
+- 802.1AB [ edit ] (×1): the model's name '802.1AB' is already in the bank: IEEE 802.1AB is the LLDP standard; the "[ edit ]" is a wiki artifact.
+- 802.1AB-2009/Cor 1-2013 (×1): **to the Inbox** as 802.1AB-2009/Cor 1-2013 (heisenbug): A real IEEE corrigendum to the 802.1AB LLDP standard.
+- 802.1AB-2009/Cor 2-2015 (×1): **to the Inbox** as 802.1AB-2009/Cor 2-2015 (heisenbug): A real IEEE corrigendum to the 802.1AB LLDP standard.
+- 802.1AB-Rev (×1): not an answer: Unsure whether this is a recognised IEEE standard, amendment, or project designation.
+- 802.1ABcu-2021 (×1): **to the Inbox** as IEEE 802.1ABcu-2021 (heisenbug): A 2021 amendment to the LLDP standard 802.1AB.
+- 802.1ABdh-2021 (×1): not an answer: Not confident this 802.1AB amendment exists.
+- 802.1AC [ edit ] (×1): **to the Inbox** as IEEE 802.1AC (heisenbug): The MAC Service Definition standard; the trailing text is a Wikipedia edit link artifact.
+- 802.1AC-2016/Cor 1-2018 (×1): **to the Inbox** as IEEE 802.1AC-2016/Cor 1-2018 (heisenbug): A corrigendum to the 802.1AC-2016 MAC Service Definition standard.
+- 802.1AC-Rev (×1): not an answer: A revision project name, not a standard, amendment, or working group, and not confirmed.
+- 802.1ACct-2021 (×1): not an answer: Not confident this amendment to 802.1AC exists.
+- 802.1ACea (×1): not an answer: Not a recognised IEEE 802.1AC amendment or project.
+- 802.1AE [ edit ] (×1): the model's name 'IEEE 802.1AE' is already in the bank: The MAC Security (MACsec) standard; the trailing text is a Wikipedia edit link artifact.
+- 802.1AE-Rev (×1): not an answer: A revision project name, not a standard, amendment, or working group, and not confirmed.
+- 802.1AEbn-2011 (×1): **to the Inbox** as IEEE 802.1AEbn-2011 (heisenbug): A 2011 amendment to the MACsec standard 802.1AE.
+- 802.1AEbw-2013 (×1): **to the Inbox** as IEEE 802.1AEbw-2013 (heisenbug): A 2013 amendment to MACsec 802.1AE, covering extended packet numbering.
+- 802.1AEcg-2017 (×1): **to the Inbox** as IEEE 802.1AEcg-2017 (heisenbug): A 2017 amendment to MACsec 802.1AE.
+- 802.1AEdk (×1): not an answer: Not confident this project or amendment exists.
+- 802.1AR [ edit ] (×1): **to the Inbox** as IEEE 802.1AR (heisenbug): The Secure Device Identity standard; the trailing text is a Wikipedia edit link artifact.
+- 802.1AS [ edit ] (×1): **to the Inbox** as IEEE 802.1AS (race): The Timing and Synchronization standard (gPTP); the trailing text is a Wikipedia edit link artifact.
+- 802.1AS-2011/Cor 1-2013 (×1): **to the Inbox** as IEEE 802.1AS-2011/Cor 1-2013 (heisenbug): A corrigendum to the 802.1AS-2011 timing standard.
+- 802.1AS-2011/Cor 2-2015 (×1): **to the Inbox** as IEEE 802.1AS-2011/Cor 2-2015 (heisenbug): A corrigendum to the 802.1AS-2011 timing standard.
+- 802.1AS-2020/Cor 1-2021 (×1): **to the Inbox** as IEEE 802.1AS-2020/Cor 1-2021 (heisenbug): A corrigendum to the 802.1AS-2020 timing standard.
+- 802.1AS-rev (×1): not an answer: A revision project name, not a standard, amendment, or working group, and not confirmed.
+- 802.1ASdm-2024 (×1): **to the Inbox** as IEEE 802.1ASdm-2024 (heisenbug): A 2024 amendment to the 802.1AS timing standard, covering hot standby.
+- 802.1ASdn (×1): not an answer: Not confident this 802.1AS project or amendment exists.
+- 802.1ASds (×1): not an answer: Not confident this 802.1AS project or amendment exists.
+- 802.1ASeb (×1): not an answer: Not confident this 802.1AS project or amendment exists.
+- 802.1ASed-2026 (×1): not an answer: Not confident this 802.1AS amendment exists.
+- 802.1AX [ edit ] (×1): **to the Inbox** as IEEE 802.1AX (race): The Link Aggregation standard; the trailing text is a Wikipedia edit link artifact.
+- 802.1AX-2014/Cor 1-2017 (×1): **to the Inbox** as IEEE 802.1AX-2014/Cor 1-2017 (heisenbug): Corrigendum to the Link Aggregation standard 802.1AX-2014, a real IEEE 802 document.
+- 802.1AXbk (×1): not an answer: Unsure whether this amendment designation exists.
+- 802.1AXbq (×1): not an answer: Unsure whether this amendment designation exists.
+- 802.1AXdz-2025 (×1): not an answer: Unsure whether this amendment designation exists.
+- 802.1BA [ edit ] (×1): **to the Inbox** as IEEE 802.1BA (heisenbug): Audio Video Bridging systems standard, a real IEEE 802.1 standard.
+- 802.1BA-2011/Cor 1-2016 (×1): not an answer: Unsure whether this corrigendum exists.
+- 802.1BR [ edit ] (×1): **to the Inbox** as IEEE 802.1BR (heisenbug): Bridge Port Extension standard, a real IEEE 802.1 standard.
+- 802.1CB [ edit ] (×1): **to the Inbox** as IEEE 802.1CB (race): Frame Replication and Elimination for Reliability (FRER), a real IEEE 802.1 standard.
+- 802.1CB-2017/Cor 1 (×1): not an answer: Unsure whether this corrigendum exists.
+- 802.1CBcv-2021 (×1): **to the Inbox** as IEEE 802.1CBcv-2021 (heisenbug): Amendment to 802.1CB (FRER) from the IEEE 802.1 working group.
+- 802.1CBdb-2021 (×1): **to the Inbox** as IEEE 802.1CBdb-2021 (heisenbug): Amendment to 802.1CB (FRER) from the IEEE 802.1 working group.
+- 802.1CF (×1): **to the Inbox** as IEEE 802.1CF (heisenbug): Network Reference Model and Functional Description standard, a real IEEE 802.1 document.
+- 802.1CF [ edit ] (×1): the model's name 'IEEE 802.1CF' is **in the Inbox only: still rejected in play**: Network Reference Model and Functional Description standard, a real IEEE 802.1 document.
+- 802.1CM [ edit ] (×1): **to the Inbox** as IEEE 802.1CM (race): Time-Sensitive Networking for Fronthaul standard, a real IEEE 802.1 standard.
+- 802.1CMde-2020 (×1): **to the Inbox** as IEEE 802.1CMde-2020 (heisenbug): Amendment to the 802.1CM fronthaul TSN standard.
+- 802.1CQ (×1): **to the Inbox** as IEEE 802.1CQ (race): Multicast and Local Address Assignment standard, a real IEEE 802.1 standard.
+- 802.1CQ [ edit ] (×1): the model's name 'IEEE 802.1CQ' is **in the Inbox only: still rejected in play**: Multicast and Local Address Assignment standard, a real IEEE 802.1 standard.
+- 802.1CS [ edit ] (×1): **to the Inbox** as IEEE 802.1CS (heisenbug): Link-local Registration Protocol standard, a real IEEE 802.1 standard.
+- 802.1DC [ edit ] (×1): **to the Inbox** as IEEE 802.1DC (heisenbug): Quality of Service Provision by Network Systems standard, a real IEEE 802.1 project.
+- 802.1DD (×1): **to the Inbox** as IEEE 802.1DD (heisenbug): Credential and authentication standard from the IEEE 802.1 working group.
+- 802.1DD [ edit ] (×1): the model's name 'IEEE 802.1DD' is **in the Inbox only: still rejected in play**: Credential and authentication standard from the IEEE 802.1 working group.
+- 802.1DF (×1): **to the Inbox** as IEEE 802.1DF (heisenbug): TSN profile for service provider networks, a real IEEE 802.1 project.
+- 802.1DF [ edit ] (×1): the model's name 'IEEE 802.1DF' is **in the Inbox only: still rejected in play**: TSN profile for service provider networks, a real IEEE 802.1 project.
+- 802.1DG [ edit ] (×1): **to the Inbox** as IEEE 802.1DG (heisenbug): TSN profile for automotive in-vehicle Ethernet, a real IEEE 802.1 standard.
+- 802.1DP [ edit ] (×1): not an answer: Unsure whether this designation exists.
+- 802.1DU (×1): **to the Inbox** as 802.1DU (heisenbug): 802.1DU is a real IEEE 802.1 bridging project, but almost nobody would think of it.
+- 802.1DU [ edit ] (×1): the model's name '802.1DU' is **in the Inbox only: still rejected in play**: Same standard as 802.1DU; the trailing "[ edit ]" is a Wikipedia UI artifact.
+- 802.1H (×1): **to the Inbox** as 802.1H (leak): IEEE 802.1H is the recommended practice for MAC bridging of Ethernet V2.0 in 802 LANs.
+- 802.1Q-2005/Cor 1-2008 (×1): **to the Inbox** as IEEE 802.1Q-2005/Cor 1-2008 (heisenbug): A real corrigendum to the 802.1Q VLAN bridging standard.
+- 802.1Q-2011/Cor 2-2012 (×1): **to the Inbox** as IEEE 802.1Q-2011/Cor 2-2012 (heisenbug): A real corrigendum to the 802.1Q standard.
+- 802.1Q-2014/Cor 1-2015 (×1): **to the Inbox** as IEEE 802.1Q-2014/Cor 1-2015 (heisenbug): A real corrigendum to the 802.1Q standard.
+- 802.1Q-Rev (×1): **to the Inbox** as 802.1Q-Rev (race): 802.1Q-Rev was the working name of the 802.1Q revision project.
+- 802.1Qat-2010 (×1): **to the Inbox** as IEEE 802.1Qat-2010 (leak): The Stream Reservation Protocol amendment to 802.1Q.
+- 802.1Qau-2010 (×1): **to the Inbox** as IEEE 802.1Qau-2010 (leak): The Congestion Notification amendment to 802.1Q.
+- 802.1Qav-2009 (×1): **to the Inbox** as IEEE 802.1Qav-2009 (leak): The Forwarding and Queuing Enhancements for Time-Sensitive Streams amendment.
+- 802.1Qaw-2009 (×1): **to the Inbox** as IEEE 802.1Qaw-2009 (race): A 2009 amendment to 802.1Q, though its exact title is not certain.
+- 802.1Qay-2009 (×1): **to the Inbox** as IEEE 802.1Qay-2009 (race): The Provider Backbone Bridge Traffic Engineering amendment.
+- 802.1Qaz-2011 (×1): **to the Inbox** as IEEE 802.1Qaz-2011 (leak): The Enhanced Transmission Selection (ETS) amendment, used in data center networks.
+- 802.1Qbb-2011 (×1): **to the Inbox** as IEEE 802.1Qbb-2011 (leak): The Priority-based Flow Control amendment.
+- 802.1Qbc-2011 (×1): **to the Inbox** as IEEE 802.1Qbc-2011 (race): The Provider Bridging port extension amendment.
+- 802.1Qbe-2011 (×1): **to the Inbox** as IEEE 802.1Qbe-2011 (race): The Multiple I-SID Registration amendment.
+- 802.1Qbf-2011 (×1): **to the Inbox** as IEEE 802.1Qbf-2011 (race): The Provider Backbone Bridges path protection amendment.
+- 802.1Qbg-2012 (×1): **to the Inbox** as IEEE 802.1Qbg-2012 (leak): The Edge Virtual Bridging amendment.
+- 802.1Qbp-2014 (×1): **to the Inbox** as IEEE 802.1Qbp-2014 (race): The equal-cost multiple path forwarding amendment.
+- 802.1Qbu-2016 (×1): **to the Inbox** as IEEE 802.1Qbu-2016 (leak): The Frame Preemption amendment for TSN.
+- 802.1Qbv-2015 [ 8 ] (×1): **to the Inbox** as IEEE 802.1Qbv-2015 (leak): The Scheduled Traffic amendment for TSN; "[ 8 ]" is a citation artifact.
+- 802.1Qbz-2016 (×1): **to the Inbox** as IEEE 802.1Qbz-2016 (race): A 2016 amendment to 802.1Q on bridge enhancements.
+- 802.1Qca-2015 [ 9 ] (×1): **to the Inbox** as IEEE 802.1Qca-2015 (race): The Path Control and Reservation amendment; "[ 9 ]" is a citation artifact.
+- 802.1Qcc-2018 (×1): **to the Inbox** as IEEE 802.1Qcc-2018 (race): The Stream Reservation Protocol enhancements and performance improvements amendment.
+- 802.1Qcd-2015 (×1): **to the Inbox** as IEEE 802.1Qcd-2015 (race): The YANG data model amendment for bridges.
+- 802.1Qch-2017 (×1): **to the Inbox** as 802.1Qch-2017 (heisenbug): IEEE 802.1Qch-2017 is the Cyclic Queuing and Forwarding amendment to 802.1Q.
+- 802.1Qci-2017 (×1): **to the Inbox** as 802.1Qci-2017 (race): IEEE 802.1Qci-2017 is the Per-Stream Filtering and Policing amendment to 802.1Q.
+- 802.1Qcj-2023 (×1): **to the Inbox** as 802.1Qcj-2023 (heisenbug): IEEE 802.1Qcj-2023 is an amendment to 802.1Q covering automatic attachment to provider backbone networks.
+- 802.1Qcp-2018 (×1): **to the Inbox** as 802.1Qcp-2018 (heisenbug): IEEE 802.1Qcp-2018 is the YANG data model amendment to 802.1Q.
+- 802.1Qcr-2020 (×1): **to the Inbox** as 802.1Qcr-2020 (race): IEEE 802.1Qcr-2020 is the Asynchronous Traffic Shaping amendment to 802.1Q.
+- 802.1Qcw-2023 (×1): **to the Inbox** as 802.1Qcw-2023 (heisenbug): IEEE 802.1Qcw-2023 is a 802.1Q amendment defining YANG data models for scheduling and related TSN features.
+- 802.1Qcx-2020 (×1): **to the Inbox** as 802.1Qcx-2020 (heisenbug): IEEE 802.1Qcx-2020 is the YANG data model amendment for Connectivity Fault Management in 802.1Q.
+- 802.1Qcy-2019 (×1): **to the Inbox** as 802.1Qcy-2019 (heisenbug): IEEE 802.1Qcy-2019 is an amendment to 802.1Q for VLAN-aware bridging.
+- 802.1Qcz-2023 (×1): **to the Inbox** as 802.1Qcz-2023 (race): IEEE 802.1Qcz-2023 is the Congestion Isolation amendment to 802.1Q.
+- 802.1Qdj-2024 (×1): **to the Inbox** as 802.1Qdj-2024 (heisenbug): IEEE 802.1Qdj-2024 is an amendment to 802.1Q covering configuration enhancements for TSN.
+- 802.1Qdq (×1): not an answer: Unsure whether this is a real named 802.1 project or standard.
+- 802.1Qdt (×1): not an answer: Unsure whether this is a real named 802.1 project or standard.
+- 802.1Qdv (×1): not an answer: Unsure whether this is a real named 802.1 project or standard.
+- 802.1Qdw (×1): not an answer: Unsure whether this is a real named 802.1 project or standard.
+- 802.1Qdx (×1): not an answer: Unsure whether this is a real named 802.1 project or standard.
+- 802.1Qdy (×1): not an answer: Unsure whether this is a real named 802.1 project or standard.
+- 802.1X-2020/Cor 1 (×1): not an answer: Unsure whether a corrigendum to IEEE 802.1X-2020 was published.
+- 802.1X-Rev (×1): **to the Inbox** as 802.1X-Rev (race): 802.1X-Rev was the IEEE 802.1 revision project that produced 802.1X-2020.
+- 802.1Xbx-2014 (×1): **to the Inbox** as 802.1Xbx-2014 (heisenbug): IEEE 802.1Xbx-2014 is an amendment to 802.1X for port-based network access control.
+- 802.1Xck-2018 (×1): **to the Inbox** as 802.1Xck-2018 (heisenbug): IEEE 802.1Xck-2018 is an amendment to 802.1X for port-based network access control.
+- 802.3-2008/Cor 1 (×1): **to the Inbox** as 802.3-2008/Cor 1 (heisenbug): IEEE 802.3-2008 Corrigendum 1 (2009) corrected the base Ethernet standard.
+- 802.3ac (×1): **to the Inbox** as 802.3ac (leak): IEEE 802.3ac-1998 extended the Ethernet frame size to accommodate VLAN tags.
+- 802.3ak (×1): **to the Inbox** as 802.3ak (race): IEEE 802.3ak-2004 added 10GBASE-CX4 over twinaxial copper.
+- 802.3ap (×1): **to the Inbox** as 802.3ap (race): IEEE 802.3ap-2007 defined Ethernet over backplanes (10GBASE-KX4 and KR).
+- 802.3aq (×1): **to the Inbox** as 802.3aq (heisenbug): IEEE 802.3aq-2006 added 10GBASE-LRM for long-reach multimode fiber.
+- 802.3as (×1): **to the Inbox** as 802.3as (heisenbug): Frame expansion amendment to Ethernet, ratified in 2006.
+- 802.3au (×1): not an answer: No such IEEE 802.3 amendment; Fast Ethernet was 802.3u.
+- 802.3aw (×1): not an answer: No such IEEE 802.3 amendment; Energy-Efficient Ethernet was 802.3az.
+- 802.3ax (×1): not an answer: Not an 802.3 amendment; link aggregation is in IEEE 802.1AX.
+- 802.3b (×1): **to the Inbox** as 802.3b (race): Original 1985 amendment defining the 10BROAD36 broadband Ethernet variant.
+- 802.3bc (×1): not an answer: Unsure this is a real 802.3 amendment, so not accepted.
+- 802.3bd (×1): **to the Inbox** as 802.3bd (heisenbug): Amendment defining MAC control frames for priority-based flow control, 2011.
+- 802.3bf (×1): not an answer: Unsure of this amendment's existence and scope, so not accepted.
+- 802.3bg (×1): **to the Inbox** as 802.3bg (heisenbug): Amendment adding 40 Gb/s single-mode fiber PHYs, 2011.
+- 802.3bj (×1): **to the Inbox** as 802.3bj (heisenbug): Amendment adding 100 Gb/s backplane and copper PHYs (100GBASE-KR4/CR4), 2014.
+- 802.3bk (×1): **to the Inbox** as 802.3bk (heisenbug): Amendment extending EPON (Ethernet passive optical network) specifications, 2013.
+- 802.3bm (×1): **to the Inbox** as 802.3bm (heisenbug): Amendment adding 40G and 100G fiber PHYs, 2015.
+- 802.3bp (×1): **to the Inbox** as 802.3bp (heisenbug): Amendment adding 1000BASE-T1 automotive Ethernet, 2016.
+- 802.3bq (×1): **to the Inbox** as 802.3bq (heisenbug): Amendment adding 40GBASE-T over twisted pair, 2016.
+- 802.3br (×1): **to the Inbox** as 802.3br (heisenbug): Amendment defining frame preemption (interspersing express traffic), 2016.
+- 802.3bs (×1): **to the Inbox** as 802.3bs (heisenbug): Amendment defining 400 Gb/s Ethernet, 2017.
+- 802.3bu (×1): **to the Inbox** as 802.3bu (heisenbug): Amendment adding single-pair Power over Ethernet, 2016.
+- 802.3bv (×1): **to the Inbox** as 802.3bv (heisenbug): Amendment adding Gigabit Ethernet over plastic optical fiber, 2017.
+- 802.3bw (×1): **to the Inbox** as 802.3bw (heisenbug): Amendment defining 100BASE-T1 automotive Ethernet, 2015.
+- 802.3c (×1): **to the Inbox** as 802.3c (race): Original 1985 amendment defining the 10 Mb/s repeater.
+- 802.3ca (×1): **to the Inbox** as 802.3ca (heisenbug): Amendment defining 25G and 50G EPON, 2020.
+- 802.3cb (×1): **to the Inbox** as 802.3cb (heisenbug): Amendment for Ethernet in automotive/in-vehicle networks, 2018.
+- 802.3cc (×1): not an answer: Unsure this is a real 802.3 amendment, so not accepted.
+- 802.3cd (×1): **to the Inbox** as 802.3cd (heisenbug): Amendment defining 50, 100 and 200 Gb/s Ethernet, 2018.
+- 802.3ce (×1): not an answer: Unsure of this amendment's existence and scope, so not accepted.
+- 802.3ch (×1): **to the Inbox** as IEEE 802.3ch (heisenbug): Multi-gigabit automotive Ethernet amendment to IEEE 802.3.
+- 802.3ck (×1): **to the Inbox** as IEEE 802.3ck (heisenbug): Amendment for 100, 200 and 400 Gb/s electrical interfaces in IEEE 802.3.
+- 802.3cm (×1): **to the Inbox** as IEEE 802.3cm (heisenbug): Amendment for 400 Gb/s over multimode fiber in IEEE 802.3.
+- 802.3cn (×1): **to the Inbox** as IEEE 802.3cn (heisenbug): Amendment for 50, 200 and 400 Gb/s over single-mode fiber in IEEE 802.3.
+- 802.3cp (×1): **to the Inbox** as IEEE 802.3cp (heisenbug): Amendment for bidirectional optical Ethernet links in IEEE 802.3.
+- 802.3cq (×1): **to the Inbox** as IEEE 802.3cq (heisenbug): Amendment in the IEEE 802.3c series of Ethernet physical-layer work.
+- 802.3cr (×1): **to the Inbox** as IEEE 802.3cr (heisenbug): Amendment in the IEEE 802.3c series of Ethernet physical-layer work.
+- 802.3cs (×1): **to the Inbox** as IEEE 802.3cs (heisenbug): Increased-reach optical Ethernet amendment in IEEE 802.3.
+- 802.3ct (×1): **to the Inbox** as IEEE 802.3ct (heisenbug): Amendment for 100 and 400 Gb/s over DWDM optics in IEEE 802.3.
+- 802.3cu (×1): **to the Inbox** as IEEE 802.3cu (heisenbug): Amendment for 100 Mb/s to 10 Gb/s optical Ethernet in IEEE 802.3.
+- 802.3cv (×1): **to the Inbox** as IEEE 802.3cv (heisenbug): Amendment in the IEEE 802.3c series for industrial and automotive Ethernet.
+- 802.3cw (×1): **to the Inbox** as IEEE 802.3cw (heisenbug): Amendment in the IEEE 802.3c series of Ethernet physical-layer work.
+- 802.3cx (×1): **to the Inbox** as IEEE 802.3cx (heisenbug): Amendment in the IEEE 802.3c series of Ethernet physical-layer work.
+- 802.3cy (×1): **to the Inbox** as IEEE 802.3cy (heisenbug): Amendment in the IEEE 802.3c series of Ethernet physical-layer work.
+- 802.3cz (×1): **to the Inbox** as IEEE 802.3cz (heisenbug): Multi-gig optical Ethernet amendment in IEEE 802.3.
+- 802.3d (×1): **to the Inbox** as IEEE 802.3d (leak): Original 1987 fiber optic inter-repeater link (FOIRL) amendment to IEEE 802.3.
+- 802.3da (×1): not an answer: Not confidently recognised as a real IEEE 802.3 amendment.
+- 802.3db (×1): not an answer: Not confidently recognised as a real IEEE 802.3 amendment.
+- 802.3dd (×1): not an answer: Not confidently recognised as a real IEEE 802.3 amendment.
+- 802.3de (×1): not an answer: Not confidently recognised as a real IEEE 802.3 amendment.
+- 802.3df (×1): **to the Inbox** as IEEE 802.3df (race): 800 Gb/s Ethernet amendment to IEEE 802.3.
+- 802.3dg (×1): not an answer: Not confidently recognised as a real IEEE 802.3 amendment.
+- 802.3dh (×1): not an answer: Not confidently recognised as a real IEEE 802.3 amendment.
+- 802.3dj (×1): **to the Inbox** as IEEE 802.3dj (race): 200, 400 and 800 Gb/s Ethernet and 1.6 Tb/s project in IEEE 802.3.
+- 802.3dk (×1): not an answer: Not confidently recognised as a real IEEE 802.3 amendment.
+- 802.3dm (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3dn (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3dp (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3dq (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3dr (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3ds (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3dt (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3du (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3e (×1): **to the Inbox** as 802.3e (heisenbug): Real 1987 amendment defining the 1BASE5 (StarLAN) physical layer.
+- 802.3h (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3i (×1): **to the Inbox** as 802.3i (npe): Real amendment defining 10BASE-T twisted-pair Ethernet.
+- 802.3j (×1): **to the Inbox** as 802.3j (leak): Real amendment defining 10BASE-F fiber optic Ethernet.
+- 802.3k (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3m (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3n (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3q (×1): not an answer: Unsure whether this is a real IEEE 802 amendment; VLAN tagging is 802.1Q, not 802.3q.
+- 802.3r (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3s (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3t (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3v (×1): not an answer: Unsure whether this is a real IEEE 802 amendment, so marked false.
+- 802.3x (×1): **to the Inbox** as 802.3x (leak): Real amendment defining Ethernet full-duplex and flow control (PAUSE frames).
+- 802.3y (×1): **to the Inbox** as 802.3y (race): Real amendment defining 100BASE-T2 Ethernet.
+- 802.3z (×1): **to the Inbox** as 802.3z (npe): Real amendment defining Gigabit Ethernet (1000BASE-X).
+- AB (×1): not an answer: Bare letters do not identify an 802.x standard by its number.
+- AE (×1): not an answer: Bare letters do not identify an 802.x standard by its number.
+- ARP (×1): not an answer: ARP is an IETF protocol (RFC 826), not an IEEE 802 standard.
+- AS (×1): the model's name '802.1AS' is already in the bank: IEEE 802.1AS is the timing and synchronization standard for Audio Video Bridging and gPTP.
+- ASCII (×1): not an answer: ASCII is a character encoding, not an IEEE 802 standard.
+- ASN.1 (×1): not an answer: ASN.1 is an ITU-T/ISO notation, not an IEEE 802 standard.
+- AT&T (×1): not an answer: AT&T is a company, not an IEEE 802 standard.
+- ATM (×1): not an answer: ATM is Asynchronous Transfer Mode, an ITU-T/ATM Forum technology, not an IEEE 802 standard.
+- AUI (×1): not an answer: AUI is an Ethernet interface, not a numbered IEEE 802 standard.
+- AX (×1): the model's name '802.1AX' is already in the bank: IEEE 802.1AX is the Link Aggregation standard.
+- About Board of Governors (×1): not an answer: This is IEEE website navigation text, not a standard.
+- About the Entity Collaborative Activities Governance Board (×1): not an answer: This is IEEE website navigation text, not a standard or working group.
+- Address 3 (×1): not an answer: This is not a named IEEE 802 standard.
+- Address 4 (×1): not an answer: This is not a named IEEE 802 standard.
+- Advanced Encryption Standard (×1): not an answer: AES is a NIST standard, not an IEEE 802 standard.
+- Apple (×1): not an answer: Apple is a company, not an IEEE 802 standard.
+- AppleTalk (×1): not an answer: AppleTalk is an Apple networking protocol suite, not an IEEE 802 standard.
+- Applications (×1): not an answer: This is a generic word, not an IEEE 802 standard.
+- Archived (×1): not an answer: This is a status word, not an IEEE 802 standard.
+- Audio (×1): not an answer: This is a generic word, not an identified IEEE 802.x standard.
+- Automotive (×1): not an answer: This is a generic word, not an IEEE 802 standard.
+- Autonegotiation (×1): not an answer: Autonegotiation is a feature of Ethernet, not a numbered IEEE 802 standard.
+- Autonomous and Intelligent Systems (×1): not an answer: This is an IEEE SA committee, not an IEEE 802 working group.
+- BA (×1): the model's name '802.1BA' is already in the bank: IEEE 802.1BA is the Audio Video Bridging Systems standard.
+- Backplane (×1): not an answer: Backplane is a concept; the related standard is not identified by an 802.x number here.
+- Beacon frame (×1): not an answer: A beacon frame is an 802.11 frame type, not a standard.
+- Bell Labs (×1): not an answer: Bell Labs is a research organization, not an IEEE 802 standard.
+- Beyond Standards RSS Feed (×1): not an answer: Not an IEEE 802 standard, amendment, or group.
+- Blended Learning Platform (×1): not an answer: Not an IEEE 802 standard, amendment, or group.
+- CCK (×1): not an answer: Complementary Code Keying is a modulation scheme used in 802.11b, not an 802 standard.
+- CDMA schemes (×1): not an answer: A class of cellular access methods, not an IEEE 802 standard.
+- CFP (×1): not an answer: Contention-Free Period is an 802.11 MAC mode, not a standard.
+- CSLIP (×1): not an answer: Compressed SLIP is a serial-line IP protocol, not IEEE 802.
+- CSMA/CD (×1): not an answer: An access method used by 802.3, not a standard in itself.
+- Cable modems (×1): not an answer: A device category, not an IEEE 802 standard.
+- Carrier (×1): not an answer: A generic term, not an IEEE 802 standard.
+- Cat-5e (×1): not an answer: A TIA/EIA cabling category, not an IEEE 802 standard.
+- Cat-6 (×1): not an answer: A TIA/EIA cabling category, not an IEEE 802 standard.
+- Category (×1): not an answer: A generic term, not a named IEEE 802 standard.
+- Category Commons (×1): not an answer: Not an IEEE 802 standard or group.
+- Cellular (×1): not an answer: A generic term for mobile networks, not an IEEE 802 standard.
+- Children’s Data Governance (×1): not an answer: IEEE 2089 covers age-appropriate digital services and is not an 802 standard.
+- China millimeter-wave multi-gigabit</span>"}]]}'>CMMG (×1): not an answer: CMMG is a Chinese millimeter-wave WLAN specification, not an IEEE 802 standard.
+- Chip (×1): not an answer: A hardware component, not an IEEE 802 standard.
+- Coaxial (×1): not an answer: A cable type, not an IEEE 802 standard.
+- Code-division multiple access (×1): not an answer: A channel access method, not an IEEE 802 standard.
+- Commercial use (×1): not an answer: Not an IEEE 802 standard or group.
+- Committee (×1): not an answer: Unnamed; the 802 committee is the LAN/MAN Standards Committee, but this guess does not name it.
+- Commons (×1): not an answer: Not an IEEE 802 standard or group.
+- Comparison of wireless data standards (×1): not an answer: A topic or article title, not a specific IEEE 802 standard.
+- Conformity Assessment & Certification (×1): not an answer: Not an IEEE 802 standard or group.
+- Conformity Assessment & Certification Overview (×1): not an answer: Not an IEEE 802 standard or group.
+- Cordless phones (×1): not an answer: A product category, not an IEEE 802 standard; DECT is the ETSI standard behind these phones.
+- Current (×1): not an answer: Not an IEEE 802 standard or any named standard.
+- DCCP (×1): not an answer: Datagram Congestion Control Protocol, an IETF transport protocol (RFC 4340).
+- DECT (×1): not an answer: Digital Enhanced Cordless Telecommunications, an ETSI standard.
+- DHCP (×1): not an answer: Dynamic Host Configuration Protocol, an IETF protocol.
+- DNS (×1): not an answer: Domain Name System, an IETF protocol.
+- DS-CDMA (×1): not an answer: A spread-spectrum access technique, not an IEEE 802 standard.
+- DSL (×1): not an answer: A family of broadband technologies standardized by ITU-T and ANSI, not IEEE 802.
+- DSSS (×1): not an answer: A modulation technique used within 802.11 PHYs, not itself an IEEE 802 standard.
+- DWDM (×1): not an answer: Dense wavelength-division multiplexing, an optical technique standardized by ITU-T.
+- Data Center Bridging eXchange (×1): not an answer: DCBX is a protocol defined within IEEE 802.1Qaz, not an 802.x-identified standard itself.
+- Data Privacy and Ease-of-Use in Wireless Networks (×1): not an answer: Not a real IEEE 802 standard title; it reads as a joke expansion.
+- Data link layer (×1): not an answer: An OSI model layer, not an IEEE 802 standard.
+- Direct-sequence spread spectrum (×1): not an answer: A spread-spectrum technique used by some 802.11 PHYs, not itself a standard.
+- Distributor Partner Program (×1): not an answer: A commercial vendor program, not an IEEE 802 standard.
+- Documenting the Multi-Faceted Ethernet Bandwidth Explosion (×1): not an answer: Not a real IEEE 802 standard title; it reads as a joke.
+- Domain (×1): not an answer: Too generic to name an IEEE 802 standard.
+- EAD (×1): not an answer: Not a recognised IEEE 802 standard or group I can identify.
+- EAP-TLS (×1): not an answer: An IETF authentication method (RFC 5216) used with 802.1X, not an IEEE 802 standard.
+- EPON (×1): **to the Inbox** as EPON (leak): Ethernet Passive Optical Network, the common name for the PON variant standardized in IEEE 802.3ah.
+- ETSI (×1): not an answer: The European Telecommunications Standards Institute, a standards body and not an IEEE 802 working group.
+- EV-DO (×1): not an answer: A cellular standard from 3GPP2, not IEEE 802.
+- Edge Virtual Bridging (×1): **to the Inbox** as Edge Virtual Bridging (race): The official title of IEEE 802.1Qbg.
+- Energy Efficiency (×1): not an answer: Too generic; the named amendment is Energy Efficient Ethernet (802.3az), so this is unsure.
+- Engage Opportunities to Participate (×1): not an answer: Not a real IEEE 802 standard; it reads as a joke expansion.
+- Enhanced directional multi-gigabit</span>"}]]}'>EDMG [ 33 ] (×1): **to the Inbox** as IEEE 802.11ay (EDMG) (race): Enhanced Directional Multi-Gigabit is the 802.11ay amendment.
+- EtherType (×1): not an answer: A frame field value assigned by IEEE RA, not a standard or working group.
+- Ethernet Alliance (×1): not an answer: An industry consortium, not an IEEE 802 standard or group.
+- Ethernet in IoT still serves a purpose in the wireless age (×1): not an answer: A sentence or article title, not a standard.
+- Ethernet standard (×1): **to the Inbox** as Ethernet (IEEE 802.3) (off-by-one): Ethernet is the family specified by IEEE 802.3.
+- Ethics AI For System Design (×1): not an answer: Belongs to the IEEE 7000 series, not IEEE 802.
+- Extended Rate PHY</span>"}]]}'>ERP -OFDM [ 23 ] (×1): not an answer: ERP-OFDM is a PHY mode within 802.11g, not a standard or amendment itself.
+- External links [ edit ] The IEEE 802.3 Working Group (×1): **to the Inbox** as IEEE 802.3 Working Group (npe): The IEEE 802.3 Working Group is a real working group identified by its 802.3 number.
+- Extremely High Throughput</span>"}]]}'>EHT -OFDMA (×1): **to the Inbox** as IEEE 802.11be (Extremely High Throughput) (race): Extremely High Throughput names the 802.11be amendment; OFDMA is only a technique it uses.
+- FDDI (×1): not an answer: Fiber Distributed Data Interface was an ANSI standard, not IEEE 802.
+- FH-CDMA (×1): not an answer: Frequency-hopping CDMA is an access technique, not a standard.
+- FHSS (×1): not an answer: Frequency-hopping spread spectrum is a PHY technique, not a standard.
+- FOIRL (×1): **to the Inbox** as IEEE 802.3d (FOIRL) (heisenbug): FOIRL is the fiber-optic inter-repeater link defined by the 802.3d amendment.
+- FTP (×1): not an answer: File Transfer Protocol is an IETF protocol, not IEEE 802.
+- Federal Communications Commission (×1): not an answer: A US regulator, not an IEEE body.
+- Fiber (×1): not an answer: A generic medium, not a standard.
+- Fiber-optic inter-repeater link (×1): the model's name 'IEEE 802.3d (FOIRL)' is **in the Inbox only: still rejected in play**: The fiber-optic inter-repeater link is the FOIRL specified by the 802.3d amendment.
+- Field (×1): not an answer: A generic frame or data term, not a standard.
+- First mile 10G-EPON (×1): not an answer: Conflates EFM (802.3ah) with 10G-EPON (802.3av); unsure which is meant.
+- First published (×1): not an answer: A phrase, not a standard.
+- Fluhrer (×1): not an answer: Scott Fluhrer is a cryptanalyst, not a standard.
+- Foundational Technologies (×1): not an answer: A generic phrase, not a standard.
+- Frame Relay (×1): not an answer: A wide-area protocol from ITU/ANSI, not IEEE 802.
+- Frames (×1): not an answer: A generic term, not a standard.
+- Frank Effenberger (×1): not an answer: A PON researcher, not a standard or group.
+- Frequency range (×1): not an answer: Generic radio term, not an IEEE 802 standard, amendment, or group.
+- Frequency-hopping spread spectrum (×1): not an answer: A radio technique used by 802.11 FHSS and Bluetooth, but not itself an 802.x standard.
+- Frequently Asked Questions (×1): not an answer: Generic document type, not an IEEE standard.
+- Fronthaul (×1): not an answer: Mobile network architecture term, not an IEEE 802 standard.
+- Fujitsu Ltd. v. Netgear Inc (×1): not an answer: A patent lawsuit, not an IEEE 802 standard.
+- GBIC (×1): not an answer: Gigabit interface converter hardware module, not an IEEE 802 standard.
+- GDMO (×1): not an answer: ITU-T/OSI management notation, not an IEEE 802 standard.
+- GFP (×1): not an answer: ITU-T G.7041 framing protocol, not an IEEE 802 standard.
+- GHz (×1): not an answer: A unit of frequency, not a standard.
+- GLONASS (×1): not an answer: Russian satellite navigation system, not an IEEE 802 standard.
+- GMII (×1): not an answer: Gigabit Media Independent Interface, a clause within 802.3 rather than a standard identified by its own 802.x number.
+- GPS (×1): not an answer: US satellite navigation system, not an IEEE 802 standard.
+- Galileo (×1): not an answer: European satellite navigation system, not an IEEE 802 standard.
+- Genera- tion [ 3 ] [ 4 ] (×1): not an answer: Garbled citation fragment, not an IEEE 802 standard.
+- General (×1): not an answer: Not a named IEEE 802 standard.
+- Get IEEE 802.1 program (×1): **to the Inbox** as IEEE 802.1 (npe): 802.1 is the IEEE 802 Higher Layer LAN Protocols working group and standards family; the guess names its IEEE GET program access page.
+- Get IEEE 802.3 LAN/MAN CSMA/CD Access Method (×1): the model's name 'IEEE 802.3' is already in the bank: 802.3 is the Ethernet CSMA/CD access method standard, and the guess gives its official title.
+- Gi-Fi (×1): not an answer: A 60 GHz marketing name for 802.11ad-based technology, not an 802.x standard.
+- Gopher (×1): not an answer: Pre-web internet protocol, not an IEEE 802 standard.
+- HDLC (×1): not an answer: ISO link-layer protocol, not an IEEE 802 standard.
+- HTTP (×1): not an answer: IETF web protocol, not an IEEE 802 standard.
+- HTTP/3 (×1): not an answer: IETF web protocol version, not an IEEE 802 standard.
+- Healthcare and Life Sciences (×1): not an answer: An IEEE industry vertical, not an 802.x standard, amendment, or group.
+- High rate DSSS</span>"}]]}'>HR/DSSS [ 20 ] (×1): not an answer: HR/DSSS is a physical-layer mode within 802.11b, not a standard identified by an 802.x number.
+- High-efficiency</span>"}]]}'>HE -OFDMA (×1): not an answer: HE-OFDMA is a feature of 802.11ax, not a standard identified by an 802.x number.
+- High-throughput</span>"}]]}'>HT -OFDM [ 24 ] (×1): not an answer: HT-OFDM is an 802.11n PHY mode, not a standard identified by an 802.x number, and the text is markup debris.
+- Historic (×1): not an answer: Not an IEEE 802 standard; it is an ordinary word.
+- How Time-Sensitive Networking Benefits Fronthaul Transport (×1): not an answer: This is an article title, not an IEEE 802 standard, amendment or group.
+- I.430 (×1): not an answer: An ITU-T ISDN recommendation, not an IEEE 802 standard.
+- I.431 (×1): not an answer: An ITU-T ISDN recommendation, not an IEEE 802 standard.
+- ICMP (×1): not an answer: An IETF internet protocol, not an IEEE 802 standard.
+- ICMPv6 (×1): not an answer: An IETF internet protocol, not an IEEE 802 standard.
+- IEEE (×1): not an answer: The organisation itself, not an 802.x standard, amendment or group.
+- IEEE 1394 (×1): not an answer: A real IEEE standard (FireWire), but not in the 802 family.
+- IEEE 802 (×1): not an answer: The umbrella LAN/MAN Standards Committee is not identified by an 802.x number, so it is unclear it qualifies.
+- IEEE 802.1 (×1): already added to the Inbox earlier in this run: Real IEEE 802.1 Higher Layer LAN Protocols Working Group, identified by its 802.1 number.
+- IEEE 802.1 Time-Sensitive Networking (×1): **to the Inbox** as IEEE 802.1 Time-Sensitive Networking (leak): Real IEEE 802.1 TSN task group and standards family, identified by its 802.1 number.
+- IEEE 802.10 (×1): **to the Inbox** as IEEE 802.10 (race): Real IEEE 802.10 Standard for Interoperable LAN/MAN Security (SILS), now inactive.
+- IEEE 802.11 working group (×1): the model's name 'IEEE 802.11' is already in the bank: Real IEEE 802.11 Wireless LAN Working Group, identified by its 802.11 number.
+- IEEE 802.11F (×1): **to the Inbox** as IEEE 802.11F (race): Real IEEE 802.11F Inter-Access Point Protocol recommended practice, now withdrawn.
+- IEEE 802.11a (×1): **to the Inbox** as IEEE 802.11a (npe): Real 802.11 amendment for the 5 GHz OFDM physical layer.
+- IEEE 802.11ac (×1): already added to the Inbox earlier in this run: Real 802.11 amendment for very high throughput (Wi-Fi 5).
+- IEEE 802.11ad (×1): already added to the Inbox earlier in this run: Real 802.11 amendment for 60 GHz WiGig.
+- IEEE 802.11af (×1): already added to the Inbox earlier in this run: Real 802.11 amendment for TV white space operation (White-Fi).
+- IEEE 802.11ah (×1): already added to the Inbox earlier in this run: Real 802.11 amendment for sub-1 GHz operation (Wi-Fi HaLow).
+- IEEE 802.11ai (×1): already added to the Inbox earlier in this run: Real 802.11 amendment for fast initial link setup.
+- IEEE 802.11aj (×1): **to the Inbox** as IEEE 802.11aj (heisenbug): Real 802.11 amendment for mmWave operation in China bands.
+- IEEE 802.11aq (×1): **to the Inbox** as IEEE 802.11aq (heisenbug): Real 802.11 amendment for pre-association discovery.
+- IEEE 802.11ay (×1): **to the Inbox** as IEEE 802.11ay (heisenbug): Real 802.11 amendment extending 60 GHz operation.
+- IEEE 802.11az (×1): **to the Inbox** as IEEE 802.11az (race): Real 802.11 amendment for next-generation positioning.
+- IEEE 802.11b (×1): **to the Inbox** as IEEE 802.11b (npe): IEEE 802.11b (1999) is a real, widely known amendment adding 11 Mb/s Wi-Fi.
+- IEEE 802.11ba (×1): **to the Inbox** as IEEE 802.11ba (race): IEEE 802.11ba (2021) is a real amendment defining the wake-up radio for low-power operation.
+- IEEE 802.11bb (×1): **to the Inbox** as IEEE 802.11bb (heisenbug): IEEE 802.11bb is a real amendment for light communications (LiFi).
+- IEEE 802.11bc (×1): **to the Inbox** as IEEE 802.11bc (heisenbug): IEEE 802.11bc is a real task group for enhanced broadcast service.
+- IEEE 802.11bf (×1): **to the Inbox** as IEEE 802.11bf (race): IEEE 802.11bf is a real amendment for WLAN sensing.
+- IEEE 802.11bi (×1): **to the Inbox** as IEEE 802.11bi (heisenbug): IEEE 802.11bi is a real task group for enhanced privacy and security.
+- IEEE 802.11bk (×1): not an answer: Not confidently a real IEEE 802 designation, so unsure.
+- IEEE 802.11bn (×1): **to the Inbox** as IEEE 802.11bn (heisenbug): IEEE 802.11bn is a real project for Ultra High Reliability (Wi-Fi 8).
+- IEEE 802.11bp (×1): **to the Inbox** as IEEE 802.11bp (heisenbug): IEEE 802.11bp is a real task group for ambient IoT (backscatter) communication.
+- IEEE 802.11bq (×1): not an answer: Not confidently a real IEEE 802 designation, so unsure.
+- IEEE 802.11br (×1): not an answer: Not confidently a real IEEE 802 designation, so unsure.
+- IEEE 802.11bt (×1): not an answer: Not confidently a real IEEE 802 designation, so unsure.
+- IEEE 802.11c (×1): **to the Inbox** as IEEE 802.11c (race): IEEE 802.11c was a real supplement to IEEE 802.1D covering bridge operation for 802.11 frames.
+- IEEE 802.11d (×1): **to the Inbox** as IEEE 802.11d (leak): IEEE 802.11d is a real amendment adding regulatory domain support.
+- IEEE 802.11e (×1): **to the Inbox** as IEEE 802.11e (npe): IEEE 802.11e is a real amendment adding Quality of Service (WMM) to Wi-Fi.
+- IEEE 802.11h (×1): **to the Inbox** as IEEE 802.11h (leak): IEEE 802.11h is a real amendment adding spectrum management (DFS and TPC).
+- IEEE 802.11j (×1): **to the Inbox** as IEEE 802.11j (race): IEEE 802.11j is a real amendment extending 802.11 operation to the 4.9 and 5 GHz bands in Japan.
+- IEEE 802.11k (×1): **to the Inbox** as IEEE 802.11k (leak): IEEE 802.11k is a real amendment for radio resource measurement.
+- IEEE 802.11mf (×1): not an answer: Not confidently a real IEEE 802 designation, so unsure.
+- IEEE 802.11n (×1): **to the Inbox** as IEEE 802.11n (npe): IEEE 802.11n (2009) is a real amendment adding high-throughput MIMO Wi-Fi.
+- IEEE 802.11p (×1): **to the Inbox** as IEEE 802.11p (leak): IEEE 802.11p is a real amendment for vehicular communications (WAVE).
+- IEEE 802.11r (×1): **to the Inbox** as IEEE 802.11r (leak): IEEE 802.11r is a real amendment defining Fast BSS Transition (roaming).
+- IEEE 802.11s (×1): **to the Inbox** as IEEE 802.11s (leak): IEEE 802.11s is a real amendment defining mesh networking.
+- IEEE 802.11u (×1): **to the Inbox** as IEEE 802.11u (leak): IEEE 802.11u is a real amendment for interworking with external networks (Hotspot 2.0).
+- IEEE 802.11v (×1): **to the Inbox** as IEEE 802.11v (leak): IEEE 802.11v is a real amendment for wireless network management.
+- IEEE 802.11w (×1): **to the Inbox** as IEEE 802.11w (leak): Amendment adding Protected Management Frames to 802.11.
+- IEEE 802.11y (×1): **to the Inbox** as IEEE 802.11y (race): Amendment for 3650-3700 MHz operation in the US.
+- IEEE 802.11z (×1): **to the Inbox** as IEEE 802.11z (race): Amendment extending Direct-Link Setup (TDLS).
+- IEEE 802.12 (×1): **to the Inbox** as IEEE 802.12 (leak): Demand Priority access method, used by 100VG-AnyLAN.
+- IEEE 802.13 (×1): not an answer: No 802.13 standard or working group was ever used.
+- IEEE 802.14 (×1): **to the Inbox** as IEEE 802.14 (race): Cable-TV media access working group, now disbanded.
+- IEEE 802.15 (×1): **to the Inbox** as IEEE 802.15 (leak): Wireless Personal Area Network working group.
+- IEEE 802.15.2 (×1): **to the Inbox** as IEEE 802.15.2 (heisenbug): Recommended practice for WPAN and WLAN coexistence.
+- IEEE 802.15.3 (×1): **to the Inbox** as IEEE 802.15.3 (heisenbug): High-rate WPAN standard.
+- IEEE 802.15.5 (×1): **to the Inbox** as IEEE 802.15.5 (heisenbug): Mesh networking for WPANs.
+- IEEE 802.15.6 (×1): **to the Inbox** as IEEE 802.15.6 (race): Body area network standard.
+- IEEE 802.15.7 (×1): **to the Inbox** as IEEE 802.15.7 (race): Visible light communication standard.
+- IEEE 802.16.1 (×1): **to the Inbox** as IEEE 802.16.1 (race): Air-interface task group for the 802.16 broadband wireless family.
+- IEEE 802.16.2 (×1): **to the Inbox** as IEEE 802.16.2 (race): Recommended practice for coexistence of fixed broadband wireless systems.
+- IEEE 802.17 (×1): **to the Inbox** as IEEE 802.17 (leak): Resilient Packet Ring working group and standard.
+- IEEE 802.18 (×1): **to the Inbox** as IEEE 802.18 (race): Radio Regulatory Technical Advisory Group.
+- IEEE 802.19 (×1): **to the Inbox** as IEEE 802.19 (race): Coexistence Technical Advisory Group.
+- IEEE 802.1AX (×1): already added to the Inbox earlier in this run: Link aggregation standard, the successor to 802.3ad.
+- IEEE 802.1D (×1): **to the Inbox** as IEEE 802.1D (npe): MAC bridges standard defining Spanning Tree Protocol.
+- IEEE 802.20 (×1): **to the Inbox** as IEEE 802.20 (race): Mobile Broadband Wireless Access working group.
+- IEEE 802.23 (×1): **to the Inbox** as IEEE 802.23 (heisenbug): Emergency Services working group.
+- IEEE 802.24 (×1): **to the Inbox** as IEEE 802.24 (heisenbug): Vertical Applications Technical Advisory Group.
+- IEEE 802.6 (×1): **to the Inbox** as IEEE 802.6 (leak): Metropolitan Area Network working group, home of DQDB.
+- IEEE 802.7 (×1): **to the Inbox** as IEEE 802.7 (heisenbug): Broadband Technical Advisory Group.
+- IEEE 802.8 (×1): **to the Inbox** as IEEE 802.8 (heisenbug): Fiber Optic Technical Advisory Group.
+- IEEE 802.9 (×1): **to the Inbox** as IEEE 802.9 (race): IEEE 802.9 was a real 802 working group for integrated voice and data LANs (isochronous Ethernet).
+- IEEE CertifAIEd™ Professional Certification (×1): not an answer: It is an IEEE certification program, not an IEEE 802 standard, amendment, or group.
+- IEEE Conformity Assessment Program (×1): not an answer: It is an IEEE program, not an IEEE 802 standard, amendment, or group.
+- IEEE Milestone Celebration at IEEE TV (×1): not an answer: It is an IEEE media event, not an IEEE 802 standard, amendment, or group.
+- IEEE Online Age Verification Certification Program (×1): not an answer: It is an IEEE program outside the 802 family, not an 802.x standard or group.
+- IEEE SA Beyond Standards Blog (×1): not an answer: It is an IEEE blog, not an IEEE 802 standard, amendment, or group.
+- IEEE SA Copyright Policy (×1): not an answer: It is an IEEE policy document, not an IEEE 802 standard, amendment, or group.
+- IEEE SA Entity Membership (×1): not an answer: It is an IEEE membership category, not an IEEE 802 standard, amendment, or group.
+- IEEE SA Membership for Individuals (×1): not an answer: It is an IEEE membership category, not an IEEE 802 standard, amendment, or group.
+- IEEE Standards Association (×1): not an answer: It is the IEEE standards body itself, not an IEEE 802 standard, amendment, or group.
+- IEEE Standards Association Awards (×1): not an answer: It is an IEEE awards program, not an IEEE 802 standard, amendment, or group.
+- IEEE standards (×1): not an answer: It is a generic term for IEEE standards, not a specific 802.x standard.
+- IEEE-SA (×1): not an answer: It is an abbreviation for the IEEE Standards Association, not an IEEE 802 standard or group.
+- IETF (×1): not an answer: The Internet Engineering Task Force is a separate body, not an IEEE 802 group.
+- IGMP (×1): not an answer: IGMP is an IETF internet protocol, not an IEEE 802 standard.
+- IP (×1): not an answer: IP is an IETF internet protocol, not an IEEE 802 standard.
+- IP IPv4 (×1): not an answer: IPv4 is an IETF internet protocol, not an IEEE 802 standard.
+- IPX (×1): not an answer: IPX is a Novell network protocol, not an IEEE 802 standard.
+- IPsec (×1): not an answer: IPsec is an IETF security protocol suite, not an IEEE 802 standard.
+- IPv4 (×1): not an answer: IPv4 is an IETF internet protocol, not an IEEE 802 standard.
+- IPv6 (×1): not an answer: IPv6 is an IETF internet protocol, not an IEEE 802 standard.
+- IR (×1): not an answer: IR is a general abbreviation for infrared, not an IEEE 802 standard or group.
+- IR [ A ] (×1): not an answer: This is not a recognised IEEE 802 standard, amendment, or group.
+- IS-95 (×1): not an answer: IS-95 is a TIA cellular air interface standard, not an IEEE 802 standard.
+- IS-IS (×1): not an answer: IS-IS is an ISO routing protocol, not an IEEE 802 standard.
+- ISBN (×1): not an answer: ISBN is a book-numbering standard, not an IEEE 802 standard.
+- ISM band (×1): not an answer: The ISM band is a radio frequency allocation, not an IEEE 802 standard.
+- ISM bands (×1): not an answer: The ISM bands are radio frequency allocations, not an IEEE 802 standard.
+- ISO/IEC 10165-4 (×1): not an answer: This is an ISO/IEC OSI management standard, not an IEEE 802 standard.
+- ISSN (×1): not an answer: ISSN is a serial publication identifier standard, not an IEEE 802 standard.
+- ITU-T G.hn DLL (×1): not an answer: G.hn is an ITU-T standard (G.9960), not an IEEE 802 standard.
+- ITU-T G.hn PHY (×1): not an answer: G.hn is an ITU-T standard (G.9960), not an IEEE 802 standard.
+- ITU-T V-Series (×1): not an answer: The V-Series is an ITU-T recommendation family, not an IEEE 802 standard.
+- In ­ door (×1): not an answer: This is not an IEEE 802 standard or working group.
+- Industrial (×1): not an answer: This is a generic word, not an IEEE 802 standard.
+- Industrial Scientific Medical frequency band (×1): not an answer: This is a radio frequency band, not an IEEE 802 standard.
+- Industry Affiliate Network (×1): not an answer: I cannot identify this as an IEEE 802 standard, amendment, or group with an 802.x number.
+- Industry Connections Committee (×1): not an answer: This is not identified by an 802.x number, so it does not fit the accepted answers.
+- Institute of Electrical and Electronics Engineers (×1): not an answer: This is the parent organization, not an IEEE 802 standard or group with an 802.x number.
+- Interfaces (×1): not an answer: This is a generic word, not an IEEE 802 standard.
+- Internet (×1): not an answer: The Internet is a network, not an IEEE 802 standard.
+- IoT (×1): not an answer: IoT is a general concept, not an IEEE 802 standard.
+- IrDA (×1): not an answer: IrDA is an infrared specification from the Infrared Data Association, not IEEE 802.
+- IsoEthernet (×1): **to the Inbox** as IsoEthernet (race): IsoEthernet is IEEE 802.9a, an isochronous Ethernet amendment to 802.9.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not an IEEE 802 standard.
+- Jumbos (×1): not an answer: Jumbos is not an IEEE 802 standard, though jumbo frames exist in Ethernet.
+- K-12 Districts Look to Upgrade to Wi-Fi 6 (×1): not an answer: This is an article title, not an IEEE 802 standard.
+- L2TP (×1): not an answer: L2TP is an IETF tunneling protocol, not an IEEE 802 standard.
+- LAN (×1): not an answer: LAN is a generic network type, not an IEEE 802 standard.
+- LAPB (×1): not an answer: LAPB is an ITU-T X.25 link protocol, not an IEEE 802 standard.
+- LLC sublayer (×1): **to the Inbox** as IEEE 802.2 (LLC) (leak): The Logical Link Control sublayer is specified by IEEE 802.2.
+- LSI Corporation (×1): not an answer: A chip company, not a standard, amendment, or working group.
+- Latest version (×1): not an answer: A generic phrase, not a named standard.
+- LattisNet (×1): not an answer: SynOptics' proprietary 10BASE-T product line, not an IEEE 802 standard.
+- Length (×1): not an answer: A frame field, not a standard.
+- Li-Fi (×1): **to the Inbox** as Li-Fi (IEEE 802.11bb) (race): Li-Fi light-based networking is standardised as IEEE 802.11bb.
+- Light (×1): not an answer: Not a standard or working group.
+- Linksys WRT54GS (×1): not an answer: A consumer router product, not a standard.
+- List of all Wi-Fi Chipset Vendors (×1): not an answer: A list of vendors, not a standard.
+- Low probability of intercept (×1): not an answer: A radio security concept, not an IEEE 802 standard.
+- MAC (×1): not an answer: A general sublayer concept, not a numbered 802 standard.
+- MAC address (×1): not an answer: An identifier, not a standard.
+- MAC layer (×1): not an answer: A general layer concept, not a numbered 802 standard.
+- MAC sublayer (×1): not an answer: A general sublayer concept, not a numbered 802 standard.
+- MAN (×1): not an answer: A network type, not a named standard.
+- MANs (×1): not an answer: A network type, not a named standard.
+- MAU (×1): not an answer: A component within 802.3, not a standard identified by number.
+- MC-CDMA (×1): not an answer: A cellular/radio access technique, not an IEEE 802 standard.
+- MDI (×1): not an answer: A connector interface within 802.3, not a standard.
+- MIBs (×1): not an answer: SNMP management databases, not IEEE 802 standards.
+- MII (×1): not an answer: An 802.3 interface, not a standard identified by number.
+- MIME (×1): not an answer: An IETF email format standard, not IEEE 802.
+- MIMO (×1): not an answer: A antenna technique, not a standard.
+- MU-MIMO (×1): not an answer: A antenna technique, not a standard.
+- Main articles (×1): not an answer: A Wikipedia navigation phrase, not a standard.
+- Major concepts (×1): not an answer: Not an IEEE 802 standard, amendment, or group.
+- Media (×1): not an answer: Generic term with no 802.x identifier.
+- Media Access Control (×1): not an answer: A sublayer concept, not a numbered standard.
+- Medical Devices Cybersecurity (×1): not an answer: Unsure of any IEEE 802.x instance by this name.
+- Mesh networking (×1): not an answer: A general topic; the mesh work is 802.11s, which the player did not name by number.
+- Metro (×1): not an answer: Not an IEEE 802.x identifier; Metro Ethernet is an MEF term.
+- MiWi (×1): not an answer: A Microchip proprietary protocol, not an IEEE 802 standard.
+- Modulation (×1): not an answer: A generic signalling concept, not a standard.
+- Modulation and Coding Scheme (×1): not an answer: A concept used within 802.11 PHYs, not a standard itself.
+- Multi-user MIMO (×1): not an answer: A technique used in 802.11ac/ax, not a standard identifier.
+- MultiGigBASE-T1 (×1): not an answer: Informal name; the related standard is 802.3ch, which the player did not name by number.
+- Multiple Registration Protocol (×1): **to the Inbox** as Multiple Registration Protocol (race): IEEE 802.1ak is an amendment to 802.1Q titled Multiple Registration Protocol.
+- NCR Corporation (×1): not an answer: A company, not an IEEE 802 group or standard.
+- NETCONF (×1): not an answer: An IETF protocol, not IEEE 802.
+- NFS (×1): not an answer: An IETF/Sun file-system protocol, not IEEE 802.
+- NNTP (×1): not an answer: An IETF protocol, not IEEE 802.
+- NTP (×1): not an answer: An IETF protocol; the IEEE timing standard is 1588, not 802.
+- Name (×1): not an answer: Generic word with no IEEE 802 meaning.
+- Named pipe (×1): not an answer: An OS inter-process mechanism, not IEEE 802.
+- NetBIOS (×1): not an answer: A Microsoft/IBM networking API, not IEEE 802.
+- Network layer (×1): not an answer: An OSI layer concept, not a standard.
+- Nokia Labs (×1): not an answer: A company research unit, not an IEEE 802 group.
+- Nondiscrimination Policy (×1): not an answer: An IEEE policy document, not an 802 standard or group.
+- OC-768 (×1): not an answer: A SONET/optical transport rate, not IEEE 802.
+- OFDM (×1): not an answer: A modulation technique used in 802.11, not a standard identifier.
+- OFDM system comparison table (×1): not an answer: A document about OFDM systems, not an IEEE 802 standard.
+- OFDMA (×1): not an answer: A multiple-access technique, not an IEEE 802 standard identified by a 802.x number.
+- OOK (×1): not an answer: On-off keying, a modulation scheme, not an IEEE 802 standard.
+- OSI model (×1): not an answer: A conceptual networking model from ISO, not an IEEE 802 standard.
+- OTN (×1): not an answer: Optical Transport Network, an ITU-T standard, not an IEEE 802 standard.
+- OTU3 (×1): not an answer: An optical transport unit rate from ITU-T, not an IEEE 802 standard.
+- OWC (×1): not an answer: An abbreviation for optical wireless communication, not a named IEEE 802 standard.
+- Official timelines of 802.11 standards from IEEE (×1): not an answer: A reference document about 802.11, not a standard, amendment, or group.
+- Opportunities to Participate (×1): not an answer: An IEEE 802 web page about getting involved, not a standard, amendment, or group.
+- Organization (×1): not an answer: Too generic to name a specific IEEE 802 standard.
+- Organizations (×1): not an answer: Too generic to name a specific IEEE 802 standard.
+- P1363 (×1): not an answer: IEEE P1363 is a public-key cryptography standard, not an IEEE 802 standard.
+- P1699 (×1): not an answer: Not an IEEE 802 standard.
+- P1823 (×1): not an answer: Not an IEEE 802 standard.
+- P1906.1 (×1): not an answer: IEEE 1906.1 concerns nanoscale communication, not IEEE 802.
+- P802.1ARce (×1): not an answer: Unsure whether this amendment to 802.1AR exists, so not marked as a member.
+- P802.1ASbt (×1): **to the Inbox** as 802.1ASbt (heisenbug): A real amendment to 802.1AS (time-sensitive networking timing), obscure to most players.
+- P802.1Qbh (×1): **to the Inbox** as 802.1Qbh (heisenbug): A real 802.1 amendment defining Bridge Port Extension, known mainly to networking specialists.
+- P802.1aa (×1): not an answer: Unsure whether 802.1AA is a real standard, so not marked as a member.
+- P802.1af (×1): **to the Inbox** as 802.1af (heisenbug): A real 802.1 amendment on authenticated MAC security key agreement, obscure to most players.
+- P802.1p (×1): the model's name '802.1p' is already in the bank: The well-known 802.1p traffic priority (CoS) standard, later merged into 802.1Q, fairly rare among general players.
+- P802.1r (×1): not an answer: Unsure whether this is a real IEEE 802.1 standard, so not marked as a member.
+- P802.1y (×1): not an answer: Unsure whether this is a real IEEE 802.1 standard, so not marked as a member.
+- P802.1z (×1): not an answer: Unsure whether this is a real IEEE 802.1 standard, so not marked as a member.
+- P802.3ar (×1): **to the Inbox** as 802.3ar (heisenbug): A real Ethernet task force and amendment on congestion management, very obscure.
+- PDH (×1): not an answer: Plesiochronous digital hierarchy is a telecom transmission scheme, not an IEEE 802 standard.
+- PGP (×1): not an answer: Pretty Good Privacy is an encryption program, not an IEEE 802 standard.
+- PHY (×1): not an answer: PHY is a generic layer abbreviation, not a named IEEE 802 standard.
+- PLIP (×1): not an answer: Parallel Line IP is a parallel-port networking hack, not an IEEE 802 standard.
+- PLP (×1): not an answer: PLP is not an IEEE 802 standard in any common usage.
+- PMD (×1): not an answer: PMD is a generic physical-layer sublayer term, not a named IEEE 802 standard.
+- PN (×1): not an answer: PN is not an IEEE 802 standard.
+- PON (×1): not an answer: PON is a technology family, and it is not identified by an 802.x number.
+- PPM (×1): not an answer: Pulse position modulation is a signalling scheme, not an IEEE 802 standard.
+- PPP (×1): not an answer: Point-to-Point Protocol is defined by IETF RFC 1661, not IEEE 802.
+- PPTP (×1): not an answer: Point-to-Point Tunneling Protocol is a Microsoft/IETF VPN protocol, not IEEE 802.
+- PTP (×1): not an answer: Precision Time Protocol is IEEE 1588, not an IEEE 802 standard.
+- Part 15 (×1): not an answer: FCC Part 15 is a US radio emissions regulation, not an IEEE 802 standard.
+- Part 97 (×1): not an answer: FCC Part 97 is amateur radio regulation, not an IEEE 802 standard.
+- Passive Optical Networks (×1): not an answer: This names a technology family, not an IEEE 802 standard identified by an 802.x number.
+- Passive Wi-Fi (×1): not an answer: Passive Wi-Fi is a research technique, not an IEEE 802 standard.
+- Physical layer (×1): not an answer: The physical layer is a generic OSI concept, not a named IEEE 802 standard.
+- Power (×1): not an answer: Power is not an IEEE 802 standard.
+- Power over Data Lines (×1): the model's name '802.3bu' is **in the Inbox only: still rejected in play**: PoDL is the name of the IEEE 802.3bu amendment for DTE power over a single balanced pair.
+- Practices & Focuses Global Practices Overview (×1): not an answer: This is a website navigation heading, not an IEEE 802 standard or group.
+- Process gain (×1): not an answer: Process gain is a spread-spectrum concept, not an IEEE 802 standard.
+- Products & Programs Overview (×1): not an answer: This is a website navigation heading, not an IEEE 802 standard or group.
+- Proposed (×1): not an answer: Proposed is a status word, not an IEEE 802 standard.
+- Q.922 LAPF (×1): not an answer: Q.922 LAPF is an ITU-T frame relay standard, not an IEEE 802 standard.
+- QAM (×1): not an answer: Quadrature amplitude modulation is a signalling scheme, not an IEEE 802 standard.
+- QUIC (×1): not an answer: QUIC is an IETF transport protocol, not an IEEE 802 standard.
+- Qat (×1): **to the Inbox** as IEEE 802.1Qat (leak): 802.1Qat is the amendment defining the Stream Reservation Protocol for audio/video bridging.
+- Qav (×1): **to the Inbox** as IEEE 802.1Qav (race): 802.1Qav is the amendment defining the credit-based shaper for time-sensitive streams.
+- Qay (×1): **to the Inbox** as IEEE 802.1Qay (heisenbug): 802.1Qay is the amendment for Provider Backbone Bridge Traffic Engineering.
+- Qaz (×1): **to the Inbox** as IEEE 802.1Qaz (race): 802.1Qaz is the Enhanced Transmission Selection amendment for data center bridging.
+- Qbb (×1): **to the Inbox** as IEEE 802.1Qbb (race): 802.1Qbb is the priority-based flow control amendment for data center bridging.
+- QoS (×1): not an answer: Quality of Service is a general concept, not a named IEEE 802 standard.
+- Qualcomm (×1): not an answer: Qualcomm is a company, not an IEEE 802 standard, amendment, or group.
+- RADIUS (×1): not an answer: RADIUS is an IETF authentication protocol, not an IEEE 802 standard.
+- RC4 (×1): not an answer: RC4 is a stream cipher, not an IEEE 802 standard.
+- RFCs (×1): not an answer: RFCs are IETF documents, not IEEE 802 standards.
+- RS-232 (×1): not an answer: RS-232 is an EIA serial interface standard, not an IEEE 802 standard.
+- RS-449 (×1): not an answer: RS-449 is an EIA serial interface standard, not an IEEE 802 standard.
+- RTP (×1): not an answer: RTP is an IETF real-time transport protocol, not an IEEE 802 standard.
+- Rake receiver (×1): not an answer: A Rake receiver is a CDMA signal-processing technique, not an IEEE 802 standard.
+- Read More About the Evolution of Ethernet (×1): not an answer: This is a page title or link text, not an IEEE 802 standard.
+- Reference Broadcast Infrastructure Synchronization (×1): not an answer: This is not an identified IEEE 802.x standard, amendment, or group.
+- Registration Authority Committee (×1): not an answer: The Registration Authority Committee is an IEEE SA committee, not an IEEE 802 working or advisory group.
+- Resources IEEE SA Beyond Standards Blog (×1): not an answer: This is an IEEE SA blog, not an IEEE 802 standard or group.
+- Responsible Procurement of AI (×1): not an answer: This is an AI policy topic, not an IEEE 802 standard or group.
+- Revision (×1): not an answer: Revision is a generic term, not an IEEE 802 standard or group.
+- SAP (×1): not an answer: A Service Access Point is an 802.2 concept, not a standard, amendment, or group.
+- SCTP (×1): not an answer: SCTP is an IETF transport protocol, not an IEEE 802 standard.
+- SDLC (×1): not an answer: SDLC is an IBM link-layer protocol, not an IEEE 802 standard.
+- SIP (×1): not an answer: SIP is an IETF signaling protocol, not an IEEE 802 standard.
+- SLIP (×1): not an answer: Serial Line IP is an IETF serial protocol (RFC 1055), not an IEEE 802 standard.
+- SMF (×1): not an answer: SMF is not an IEEE 802 standard or any 802.x identifier.
+- SMPP (×1): not an answer: Short Message Peer-to-Peer is a telecom messaging protocol, not an IEEE 802 standard.
+- SMTP (×1): not an answer: Simple Mail Transfer Protocol is an IETF email protocol, not an IEEE 802 standard.
+- SNMP (×1): not an answer: Simple Network Management Protocol is an IETF protocol, not an IEEE 802 standard.
+- SOCKS (×1): not an answer: SOCKS is an IETF proxy protocol (RFC 1928), not an IEEE 802 standard.
+- SPX (×1): not an answer: SPX is Novell's transport protocol, not an IEEE 802 standard.
+- SSH (×1): not an answer: Secure Shell is an IETF protocol, not an IEEE 802 standard.
+- SSI (×1): not an answer: SSI usually means Server Side Includes or Server Side Injection, neither of which is an IEEE 802 standard.
+- SSID (×1): not an answer: SSID is a Wi-Fi network name field defined within 802.11, not an IEEE 802 standard with an 802.x number.
+- STM-256 (×1): not an answer: STM-256 is an SDH optical transport rate, not an IEEE 802 standard.
+- Series (×1): not an answer: Series is not a named IEEE 802 standard.
+- Session layer (×1): not an answer: The session layer is an OSI model layer, not an IEEE 802 standard.
+- Space Network (×1): not an answer: Space Network is a NASA communications network, not an IEEE 802 standard.
+- Speeds (×1): not an answer: Speeds is not a named IEEE 802 standard.
+- Spread spectrum (×1): not an answer: Spread spectrum is a radio technique, not an IEEE 802 standard.
+- Standard (×1): not an answer: Standard is a generic word, not a named IEEE 802 standard.
+- Standards Access Standards (×1): not an answer: This is not a named IEEE 802 standard or 802.x identifier.
+- Standards Enabling Factory of the Future (×1): not an answer: This is not a named IEEE 802 standard or 802.x identifier.
+- Standards Related Products (×1): not an answer: This is not a named IEEE 802 standard or 802.x identifier.
+- Standards Related Products Overview (×1): not an answer: This is not a named IEEE 802 standard or 802.x identifier.
+- Standards Review Committee (×1): not an answer: This is not an IEEE 802 working group or advisory group identified by an 802.x number.
+- StarLAN (×1): not an answer: StarLAN was an AT&T 1 Mbps network product that influenced 802.3 but is not itself an IEEE 802.x standard.
+- Statistical multiplexing (×1): not an answer: Statistical multiplexing is a networking technique, not an IEEE 802 standard.
+- Status (×1): not an answer: Status is a generic word, not a named IEEE 802 standard.
+- Strong Sustainability by Design (×1): not an answer: Not an IEEE 802 standard, amendment, or group.
+- Sub 1 GHz (×1): the model's name '802.11ah' is already in the bank: Informal name for the 802.11ah (S1G) sub-1 GHz amendment, though it is not given as an 802.x number.
+- Sub 1 GHz</span>"}]]}'>S1G [ 35 ] (×1): not an answer: Malformed markup fragment, not a clean name.
+- Subnetwork Access Protocol (×1): not an answer: SNAP is an LLC encapsulation scheme, not an IEEE 802 standard, amendment, or group.
+- Super Wi-Fi (×1): the model's name '802.11af' is already in the bank: Marketing name for TV white space products built on the 802.11af amendment.
+- Superseded (×1): not an answer: A status word, not a standard.
+- Synchronous (×1): not an answer: Not an IEEE 802 standard or group.
+- TCP (×1): not an answer: An IETF protocol, not IEEE 802.
+- TD-CDMA (×1): not an answer: A 3GPP cellular technology, not IEEE 802.
+- TLS (×1): not an answer: An IETF protocol, not IEEE 802.
+- TSN to the Fore of the Transition to 5G with IEEE 802.1CM™ (×1): not an answer: A paper or article title, not a standard name.
+- TU (×1): not an answer: Not an IEEE 802 standard or group.
+- TV Whitespace (×1): not an answer: A spectrum concept, not a named standard, amendment, or group.
+- Telnet (×1): not an answer: An IETF protocol, not IEEE 802.
+- The IEEE 802.3 Working Group (×1): the model's name 'IEEE 802.3 Working Group' is **in the Inbox only: still rejected in play**: The 802.3 (Ethernet) working group is real, and this is a common phrasing of it.
+- The National Electrical Safety Code® (×1): not an answer: An IEEE C2 safety code, not an 802 standard.
+- Time-Sensitive Applications (×1): not an answer: A generic phrase, not a named IEEE 802 standard.
+- Time-hopping spread spectrum (×1): not an answer: A modulation technique, not a named IEEE 802 standard.
+- Time-sensitive Streams (×1): not an answer: A generic TSN concept, not a named standard.
+- Training & Development Overview (×1): not an answer: Not an IEEE 802 standard or group.
+- Transceivers (×1): not an answer: A hardware category, not a standard.
+- Transport layer (×1): not an answer: An OSI layer, not an IEEE 802 standard.
+- Type (×1): not an answer: Not an IEEE 802 standard or group.
+- UALink (×1): not an answer: An industry consortium standard, not IEEE 802.
+- UDP (×1): not an answer: An IETF transport protocol, not IEEE 802.
+- UHF (×1): not an answer: UHF is a radio frequency band, not an IEEE 802 standard.
+- USB (×1): not an answer: USB is a separate interface standard maintained by the USB Implementers Forum, not IEEE 802.
+- UWB (×1): not an answer: UWB names a radio technology, not a specific 802 standard identified by number, though 802.15.3a and 802.15.4a use it.
+- Ultra High Reliability</span>"}]]}'>UHR (×1): **to the Inbox** as Ultra High Reliability (UHR) (race): UHR is the name of the IEEE 802.11bn amendment, a real 802.11 project.
+- Ultra-wideband (×1): not an answer: Ultra-wideband is a radio technology, not a specific 802 standard identified by number.
+- University of California (×1): not an answer: A university is not an IEEE 802 standard, amendment, or group.
+- VHF (×1): not an answer: VHF is a radio frequency band, not an IEEE 802 standard.
+- VLC (×1): not an answer: VLC names visible light communication as a technology, not a specific 802 standard identified by number, though 802.15.7 covers it.
+- VN-Tag (×1): not an answer: VN-Tag is a Cisco proprietary tagging scheme, not an IEEE 802 standard, though it fed into 802.1Qbh.
+- Verizon (×1): not an answer: Verizon is a telecommunications company, not an IEEE 802 standard or group.
+- Very high throughput</span>"}]]}'>VHT -OFDM [ 24 ] (×1): **to the Inbox** as Very High Throughput (VHT) (leak): VHT is the name of the IEEE 802.11ac amendment.
+- Vic Hayes (×1): not an answer: Vic Hayes is a person known as the father of Wi-Fi, not a standard or working group.
+- View More Press Releases (×1): not an answer: This is website navigation text, not an IEEE 802 standard.
+- View the Global Impact of IEEE’s 802 Standards (×1): not an answer: This is a page title, not a named IEEE 802 standard.
+- Virtual Bridged Local Area Networks (×1): **to the Inbox** as Virtual Bridged Local Area Networks (802.1Q) (leak): This is the title of IEEE 802.1Q, the VLAN standard.
+- W-CDMA (×1): not an answer: W-CDMA is a 3GPP cellular standard, not an IEEE 802 standard.
+- WLAN (×1): not an answer: WLAN is a generic term for wireless LANs, not a specific IEEE 802 standard identified by number.
+- WPAN (×1): not an answer: WPAN is a generic term for wireless personal area networks, not a specific IEEE 802 standard identified by number.
+- Wake Up Radio</span>"}]]}'>WUR [ G ] (×1): **to the Inbox** as Wake-up Radio (WUR) (race): Wake-up Radio is the name of the IEEE 802.11ba amendment.
+- WaveLAN (×1): not an answer: WaveLAN was a proprietary wireless LAN product line, not an IEEE 802 standard.
+- Waveform (×1): not an answer: Waveform is a general signal term, not an IEEE 802 standard.
+- Wayback Machine (×1): not an answer: The Wayback Machine is an Internet Archive service, not an IEEE 802 standard.
+- White spaces (×1): not an answer: White spaces is a spectrum concept, not a named IEEE 802 standard identified by number.
+- Wi-Fi 4 (×1): **to the Inbox** as Wi-Fi 4 (802.11n) (npe): Wi-Fi 4 is the Wi-Fi Alliance name for IEEE 802.11n.
+- Wi-Fi 5 (×1): **to the Inbox** as Wi-Fi 5 (802.11ac) (npe): Wi-Fi 5 is the Wi-Fi Alliance name for IEEE 802.11ac.
+- Wi-Fi 6E (×1): not an answer: Wi-Fi Alliance marketing label for 802.11ax on 6 GHz, not an 802.x designation.
+- Wi-Fi 8 (×1): not an answer: Wi-Fi Alliance marketing label for the 802.11bn work, not an 802.x designation.
+- Wi-Fi 8 [ 5 ] [ 6 ] [ 7 ] (×1): not an answer: Citation markup pasted with the name; not a named standard.
+- Wi-Fi Alliance (×1): not an answer: Industry consortium, not an IEEE 802 standard, amendment, or group.
+- Wi-Fi certified (×1): not an answer: Certification program, not an IEEE 802 standard.
+- Wi-Fi deauthentication attack (×1): not an answer: A type of attack, not a standard.
+- Wi-Fi operating system support (×1): not an answer: A platform feature, not a standard.
+- WiMAX · d · e (×1): not an answer: Navbox markup; WiMAX is a Forum trade name for 802.16, not an 802.x designation.
+- Wibree (×1): not an answer: Nokia's short-range radio technology that became Bluetooth Low Energy, not IEEE 802.
+- Wibree or Bluetooth low energy (×1): not an answer: Bluetooth technology, not an IEEE 802 standard.
+- Wired Equivalent Privacy (×1): not an answer: WEP is a security protocol used within 802.11, not an 802.x standard.
+- Wireless LAN (×1): not an answer: Generic term, not a named standard.
+- Wireless PAN (×1): not an answer: Generic term for the 802.15 domain, not a named standard.
+- Wireless USB (×1): not an answer: USB-IF specification, not an IEEE 802 standard.
+- Wireless local area networks (×1): not an answer: Generic phrase, not a named standard.
+- WirelessHART (×1): not an answer: IEC 62591 industrial protocol, not an IEEE 802 standard.
+- X.21 (×1): not an answer: ITU-T recommendation, not IEEE 802.
+- X.225 [ 1 ] (×1): not an answer: ITU-T OSI session protocol with citation markup; not IEEE 802.
+- X.25 (×1): not an answer: ITU-T recommendation, not IEEE 802.
+- X.25 LAPB (×1): not an answer: ITU-T link-layer protocol, not IEEE 802.
+- X.25 PLP (×1): not an answer: ITU-T packet layer protocol, not IEEE 802.
+- X2 (×1): not an answer: Telecom interface name, not IEEE 802.
+- XAUI (×1): not an answer: 10GbE interface defined within IEEE 802.3ae, not a standard or group of its own.
+- XDR (×1): not an answer: Data representation standard from Sun/IETF, not IEEE 802.
+- XENPAK (×1): not an answer: Multi-source agreement for 10GbE transceivers, not an IEEE 802 standard.
+- XENPAK / X2 (×1): not an answer: These are 10GbE transceiver MSA module formats, not IEEE 802 standards.
+- XFP (×1): not an answer: XFP is a transceiver MSA form factor, not an IEEE 802 standard.
+- XGMII (×1): not an answer: XGMII is a 10GbE interface defined inside IEEE 802.3, not an 802.x standard, amendment, or group.
+- YANG (×1): not an answer: YANG is an IETF data modeling language (RFC 6020), not an IEEE 802 item.
+- aa (×1): not an answer: No IEEE 802.11aa amendment is recognised here as a named instance; treated as unsure.
+- ab (×1): not an answer: No IEEE 802.11ab standard is recognised.
+- ac (×1): the model's name '802.11ac' is already in the bank: IEEE 802.11ac is the Wi-Fi 5 amendment, widely known.
+- ad (×1): the model's name '802.11ad' is already in the bank: IEEE 802.11ad is the 60 GHz WiGig amendment.
+- ae (×1): **to the Inbox** as 802.11ae (race): IEEE 802.11ae is the QoS management frames amendment.
+- af (×1): the model's name '802.11af' is already in the bank: IEEE 802.11af is the TV white space amendment.
+- ag (×1): not an answer: No ratified IEEE 802.11ag amendment is recognised; treated as unsure.
+- ah (×1): the model's name '802.11ah' is already in the bank: IEEE 802.11ah is the sub-1 GHz Wi-Fi HaLow amendment.
+- ai (×1): the model's name '802.11ai' is already in the bank: IEEE 802.11ai is the fast initial link setup amendment.
+- aj (×1): the model's name '802.11aj' is **in the Inbox only: still rejected in play**: IEEE 802.11aj is the China millimetre-wave amendment.
+- ak (×1): the model's name '802.11ak' is **in the Inbox only: still rejected in play**: IEEE 802.11ak is the general link amendment for non-infrastructure use.
+- an (×1): not an answer: No IEEE 802.11an amendment is recognised.
+- aq (×1): the model's name '802.11aq' is **in the Inbox only: still rejected in play**: IEEE 802.11aq is the pre-association discovery amendment.
+- at (×1): not an answer: No 802.11at amendment is recognised; 802.3at is a different, unlabelled guess.
+- attenuated (×1): not an answer: A word, not an IEEE 802 standard, amendment, or group.
+- au (×1): not an answer: No IEEE 802.11au amendment is recognised; treated as unsure.
+- av (×1): **to the Inbox** as 802.11av (heisenbug): IEEE 802.11av is a 802.11 task group amendment (TGav).
+- ax (×1): the model's name '802.11ax' is already in the bank: IEEE 802.11ax is the Wi-Fi 6 amendment.
+- ay (×1): the model's name '802.11ay' is already in the bank: IEEE 802.11ay is the next-generation 60 GHz amendment.
+- az (×1): **to the Inbox** as 802.11az (race): IEEE 802.11az is the next-generation positioning amendment.
+- ba (×1): the model's name '802.11ba' is **in the Inbox only: still rejected in play**: IEEE 802.11ba is the wake-up radio amendment.
+- bands (×1): not an answer: Not an IEEE 802 standard, amendment, or group number; it names a radio-spectrum concept.
+- bb (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bc (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bd (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- be (×1): not an answer: A bare letter suffix with no 802.x number; it could be 802.11be but is not given as an identifiable 802.x number.
+- bf (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bh (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bi (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bk (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bn (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bt (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bu (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- by (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- bz (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- ca (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- cb (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- cc (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- cd (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- ce (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- cg (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- ch (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- ck (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- cm (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- cn (×1): not an answer: A bare letter suffix with no 802.x number, so it cannot be uniquely identified as a standard.
+- computer networks (×1): not an answer: A general subject area, not an IEEE 802 standard or group identified by a number.
+- cp (×1): the model's name '802.3cp' is **in the Inbox only: still rejected in play**: 802.3cp is a real IEEE 802.3 Ethernet amendment, identified by its 802.3 letter designation.
+- cq (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- cr (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- cs (×1): the model's name '802.3cs' is **in the Inbox only: still rejected in play**: 802.3cs is a real IEEE 802.3 amendment (increased maximum frame size).
+- ct (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- cu (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- cv (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- cw (×1): the model's name '802.3cw' is **in the Inbox only: still rejected in play**: 802.3cw is a real IEEE 802.3 amendment (400 Gb/s over DWDM).
+- cx (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- cy (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- cz (×1): not an answer: Not confidently identified as a real IEEE 802 amendment.
+- dB (×1): not an answer: A decibel unit, not an IEEE 802 standard.
+- da (×1): not an answer: Not an IEEE 802 standard.
+- datagrams (×1): not an answer: A generic term for packets, not an IEEE 802 standard.
+- db (×1): not an answer: Not an IEEE 802 standard.
+- dd (×1): not an answer: Not an IEEE 802 standard.
+- de (×1): not an answer: Not a known IEEE 802 standard.
+- df (×1): not an answer: Not an IEEE 802 standard.
+- direct-sequence (×1): not an answer: A spread-spectrum technique (DSSS), not an IEEE 802 standard.
+- discuss (×1): not an answer: An ordinary English word, not an IEEE 802 standard.
+- doi (×1): not an answer: A Digital Object Identifier scheme, not an IEEE 802 standard.
+- dubious (×1): not an answer: An ordinary English word, not an IEEE 802 standard.
+- est (×1): not an answer: Not an IEEE 802 standard.
+- goodput (×1): not an answer: A network throughput measure, not an IEEE 802 standard.
+- half-duplex (×1): not an answer: A communication mode, not an IEEE 802 standard.
+- hubs (×1): not an answer: Networking hardware, not an IEEE 802 standard, amendment, or group.
+- iOS (×1): not an answer: Apple's mobile OS, unrelated to IEEE 802.
+- improve this section (×1): not an answer: A Wikipedia edit prompt, not an IEEE 802 standard.
+- infrared (×1): not an answer: A physical medium, not an identified IEEE 802 standard.
+- interference in the 2.4-GHz band (×1): not an answer: A radio problem description, not a named IEEE 802 standard.
+- internetworking among 802 LANs (×1): the model's name 'IEEE 802.1' is **in the Inbox only: still rejected in play**: Describes the scope of IEEE 802.1, the higher-layer internetworking standard for 802 LANs.
+- laptops (×1): not an answer: A type of computer, not an IEEE 802 standard.
+- local area networks (×1): not an answer: A generic network category, not a specific IEEE 802 standard.
+- medium access control (×1): not an answer: A generic sublayer concept, not a named IEEE 802 standard.
+- microseconds (×1): not an answer: A unit of time, not an IEEE 802 standard.
+- microwave (×1): not an answer: A frequency band or radio type, not an IEEE 802 standard.
+- millimetre-wave (×1): not an answer: A generic frequency range, not a specific identified IEEE 802 standard.
+- mmWave (×1): not an answer: A generic frequency range, not a specific identified IEEE 802 standard.
+- modulation (×1): not an answer: A general signal technique, not an IEEE 802 standard.
+- n (×1): not an answer: A bare letter that is ambiguous without the 802.11 prefix, so not identified by its 802.x number.
+- personal area networks (×1): not an answer: A generic network category, not a specific IEEE 802 standard.
+- protocol layers above the MAC and LLC layers (×1): not an answer: A description of network layers, not a named IEEE 802 standard.
+- routers (×1): not an answer: Networking hardware, not an IEEE 802 standard.
+- throughput (×1): not an answer: A performance metric, not an IEEE 802 standard.
+- timeline (×1): not an answer: Not an IEEE 802 standard.
+- wireless LAN (×1): not an answer: A generic network category, not a specific numbered IEEE 802 standard.
+- wireless MAN (×1): not an answer: A generic network category, not a specific numbered IEEE 802 standard.
+- wireless PAN (×1): not an answer: A generic network category, not a specific numbered IEEE 802 standard.
+- wireless RAN (×1): not an answer: Ambiguous with radio access network and not clearly identifying IEEE 802.22 by number.
+- wireless coexistence (×1): the model's name 'IEEE 802.19' is **in the Inbox only: still rejected in play**: IEEE 802.19 is the Wireless Coexistence Technical Advisory Group.

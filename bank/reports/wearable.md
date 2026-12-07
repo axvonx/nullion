@@ -167,3 +167,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:55 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): OnePlus Watch, Montblanc Summit, TAG Heuer Connected, Skagen Falster, Wena Wrist, Kronaby, Matrix PowerWatch, Vector Watch, Cookoo Watch, Oppo Watch, Honor MagicWatch, Oppo Band, Realme Band, Basis Peak, Moov Now, Striiv, Sony SmartBand, Razer Nabu, LG Lifeband Touch, Runtastic Orbit, Mio Alpha, Epson Pulsense, Polar Loop, Biostrap, TomTom Runner, Epson Runsense, RingConn, Circular Ring, Movano Evie, Motiv Ring, Ringly, Nimb, Luna Ring, Microsoft SPOT, Watchy, T-Watch, eZ430-Chronos, inPulse.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/wearable.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

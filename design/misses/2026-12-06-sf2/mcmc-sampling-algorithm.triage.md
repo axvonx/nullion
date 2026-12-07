@@ -1,0 +1,580 @@
+# Missed-guess triage: mcmc-sampling-algorithm.md (2026-12-06)
+
+## mcmc-sampling-algorithm · Name an MCMC sampling algorithm
+
+- ABC (×1): not an answer: Abbreviates Approximate Bayesian Computation, an likelihood-free inference framework rather than a named MCMC sampler.
+- AMM (×1): **to the Inbox** as Adaptive Mixture Metropolis (race): Abbreviation of the adaptive Metropolis variant that adapts a mixture proposal.
+- AMWG (×1): **to the Inbox** as Adaptive Metropolis-within-Gibbs (race): Roberts and Rosenthal's adaptive Metropolis-within-Gibbs kernel, a named adaptive MCMC algorithm.
+- API (×1): not an answer: Application programming interface, not a sampling algorithm.
+- AbsoluteValue (×1): not an answer: A bijector or transform concept, not an MCMC algorithm.
+- AcquisitionFunction (×1): not an answer: A Bayesian optimization component, not an MCMC sampler.
+- Adaptive Metropolis within Gibbs (×1): already added to the Inbox earlier in this run: Full name of the adaptive Metropolis-within-Gibbs (AMWG) MCMC algorithm.
+- Adaptive Mixture Metropolis (×1): already added to the Inbox earlier in this run: Named adaptive MCMC algorithm that uses a mixture proposal distribution.
+- AdditiveKernel (×1): not an answer: A Gaussian process covariance kernel, not an MCMC transition kernel.
+- AdditiveStateSpaceModel (×1): not an answer: A state-space model class, not a sampling algorithm.
+- AffineLayer (×1): not an answer: A neural network layer, not an MCMC algorithm.
+- AffineVariationalFlipout (×1): not an answer: A variational inference layer, not an MCMC algorithm.
+- AffineVariationalReparameterization (×1): not an answer: A variational inference layer, not an MCMC algorithm.
+- AffineVariationalReparameterizationLocal (×1): not an answer: A variational inference layer, not an MCMC algorithm.
+- Approximate Bayesian Computation (×1): not an answer: A likelihood-free inference framework, not a named MCMC sampler.
+- Ascending (×1): not an answer: Not an MCMC algorithm.
+- AutoCompositeTensor (×1): not an answer: A TensorFlow Probability class, not a sampling algorithm.
+- AutoCompositeTensorBijector (×1): not an answer: A TensorFlow Probability class, not a sampling algorithm.
+- AutoCompositeTensorDistribution (×1): not an answer: A TensorFlow Probability class, not a sampling algorithm.
+- AutoCompositeTensorPsdKernel (×1): not an answer: A TensorFlow Probability class, not a sampling algorithm.
+- Autoregressive (×1): not an answer: A generic autoregressive model or distribution, not an MCMC algorithm.
+- AutoregressiveIntegratedMovingAverage (×1): not an answer: A time-series model (ARIMA), not an MCMC algorithm.
+- AutoregressiveMovingAverageStateSpaceModel (×1): not an answer: A time-series state-space model, not an MCMC algorithm.
+- AutoregressiveNetwork (×1): not an answer: A neural network architecture, not an MCMC algorithm.
+- AutoregressiveStateSpaceModel (×1): not an answer: A time-series state-space model, not an MCMC algorithm.
+- AutoregressiveTransform (×1): not an answer: A TensorFlow Probability bijector class, not a sampling algorithm.
+- AxisAlignedSpace (×1): not an answer: Not a recognised MCMC algorithm or kernel.
+- BHMC (×1): not an answer: Not a standard, recognised MCMC algorithm name.
+- BIA (×1): not an answer: Not a recognised MCMC algorithm name.
+- BMC3 (×1): not an answer: Not a recognised name; MC3 is a real algorithm, but this abbreviation is not its usual name.
+- BMG (×1): not an answer: Not a recognised MCMC algorithm name.
+- BatchBroadcast (×1): not an answer: A tensor broadcasting operation, not a sampling algorithm.
+- BatchNormalization (×1): not an answer: A neural-network layer technique, not an MCMC algorithm.
+- BatchReshape (×1): not an answer: A TensorFlow Probability bijector, not a sampling algorithm.
+- BatchedComponentProperties (×1): not an answer: A TensorFlow Probability internal structure, not a sampling algorithm.
+- BenchmarkTfFunctionConfig (×1): not an answer: A benchmarking configuration name, not a sampling algorithm.
+- Bernoulli (×1): not an answer: A probability distribution, not a sampling algorithm.
+- BernoulliNormalCDF (×1): not an answer: A TensorFlow Probability bijector, not a sampling algorithm.
+- BetaBinomial (×1): not an answer: A probability distribution, not a sampling algorithm.
+- BetaQuotient (×1): not an answer: A probability distribution, not a sampling algorithm.
+- Bijector (×1): not an answer: A change-of-variables concept, not a sampling algorithm.
+- Binary Hamiltonian Monte Carlo (×1): **to the Inbox** as Binary Hamiltonian Monte Carlo (heisenbug): A Hamiltonian-dynamics sampler for binary distributions (Pakman and Paninski), which is very rarely recalled.
+- Binary Individual Adaptation (×1): not an answer: Not a recognised MCMC algorithm name.
+- Binary MCMC Model Composition (×1): not an answer: A descriptive expansion; the real algorithm is MC3, but this is not its named form.
+- Binary Metropolised Gibbs (×1): not an answer: Not a confidently recognised named MCMC algorithm.
+- Binomial (×1): not an answer: A probability distribution, not a sampling algorithm.
+- Blockwise (×1): not an answer: A generic description of block updates, not a named algorithm.
+- BlockwiseInitializer (×1): not an answer: A TensorFlow Probability initializer, not a sampling algorithm.
+- BranchOp (×1): not an answer: A generic programming construct, not a sampling algorithm.
+- CallOnce (×1): not an answer: A generic programming pattern, not a sampling algorithm.
+- Categorical (×1): not an answer: A probability distribution, not a sampling algorithm.
+- CategoricalMixtureOfOneHotCategorical (×1): not an answer: A distribution class in TensorFlow Probability, not an MCMC algorithm.
+- CauchyProposal (×1): not an answer: Not a recognised named MCMC algorithm, so unsure.
+- Censored (×1): not an answer: A data-censoring concept, not a sampler.
+- ChangePoint (×1): not an answer: A statistical modelling problem, not a sampling algorithm.
+- CheckpointableStatesAndTrace (×1): not an answer: A utility function in TensorFlow Probability's MCMC module, not a sampler.
+- CholeskyLKJ (×1): not an answer: A bijector or distribution for correlation matrices, not an MCMC algorithm.
+- CholeskyOuterProduct (×1): not an answer: A bijector transform, not an MCMC algorithm.
+- CholeskyToInvCholesky (×1): not an answer: A bijector transform, not an MCMC algorithm.
+- ChosenBySolver (×1): not an answer: Not a named algorithm; a placeholder-style value.
+- Community (×1): not an answer: Not an MCMC algorithm.
+- Composition (×1): not an answer: A general concept, not a named sampler.
+- CompoundStep (×1): not an answer: A PyMC combinator that bundles step methods, not a named sampling algorithm itself.
+- Constant (×1): not an answer: Not an MCMC algorithm.
+- ConstantDiagonalSymmetricMatrixSpace (×1): not an answer: A matrix-space concept, not a sampler.
+- ConstrainedSeasonalStateSpaceModel (×1): not an answer: A time-series model, not a sampling algorithm.
+- Continuous (×1): not an answer: A generic adjective, not a named algorithm.
+- ContinuousAndCategoricalValues (×1): not an answer: A description of variable types, not a sampler.
+- Contribute (×1): not an answer: Not an MCMC algorithm.
+- Contributing (×1): not an answer: Not an MCMC algorithm.
+- ControlFlowGraph (×1): not an answer: A compiler concept, not an MCMC algorithm.
+- ConvergenceCriterion (×1): not an answer: A diagnostic concept, not a sampling algorithm.
+- Convolution (×1): not an answer: A neural-network or signal operation, not an MCMC algorithm.
+- Convolution1DFlipout (×1): not an answer: A Bayesian neural-network layer, not an MCMC algorithm.
+- Convolution1DReparameterization (×1): not an answer: A Bayesian neural-network layer, not an MCMC algorithm.
+- Convolution2DFlipout (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- Convolution2DReparameterization (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- Convolution3DFlipout (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- Convolution3DReparameterization (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- ConvolutionTranspose (×1): not an answer: A neural-network layer type, not an MCMC sampler.
+- ConvolutionTransposeVariationalFlipout (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- ConvolutionTransposeVariationalReparameterization (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- ConvolutionV2 (×1): not an answer: A generic convolution layer name, not an MCMC sampler.
+- ConvolutionVariationalFlipout (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- ConvolutionVariationalFlipoutV2 (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- ConvolutionVariationalReparameterization (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- ConvolutionVariationalReparameterizationV2 (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- CorrelationCholesky (×1): not an answer: A TensorFlow Probability bijector, not an MCMC sampler.
+- CovarianceReducer (×1): not an answer: A TensorFlow Probability utility for running covariance, not a sampling algorithm.
+- CustomDist (×1): not an answer: A generic distribution wrapper name, not an MCMC sampler.
+- CustomExponentialFamily (×1): not an answer: A generic distribution family name, not an MCMC sampler.
+- DEMetropolis (×1): **to the Inbox** as DEMetropolis (race): Differential Evolution Metropolis is a real MCMC step method, as in PyMC.
+- DEMetropolisZ (×1): **to the Inbox** as DEMetropolisZ (heisenbug): DEMetropolisZ is a real differential-evolution MCMC step method with a past-state archive, as in PyMC.
+- DGS (×1): not an answer: No well-known named MCMC algorithm matches this acronym.
+- DeferredModule (×1): not an answer: A TensorFlow Probability utility, not an MCMC sampler.
+- DeferredTensor (×1): not an answer: A TensorFlow Probability utility, not an MCMC sampler.
+- DenseFlipout (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- DenseLocalReparameterization (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- DenseReparameterization (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- DenseVariational (×1): not an answer: A TensorFlow Probability variational layer, not an MCMC sampler.
+- DeterminantalPointProcess (×1): not an answer: A point process model, not a named sampling algorithm.
+- Deterministic (×1): not an answer: Not a named sampling algorithm.
+- Diagnostics (×1): not an answer: Not a named sampling algorithm; MCMC diagnostics are checks, not samplers.
+- DiagonalMassMatrixAdaptation (×1): not an answer: A tuning/adaptation scheme for HMC, not a sampler or transition kernel.
+- DiagonalPreconditioner (×1): not an answer: A preconditioner for solvers, not a named MCMC algorithm.
+- DiagonalSplitPreconditioner (×1): not an answer: Not a named MCMC algorithm.
+- Dirichlet (×1): not an answer: A probability distribution, not a sampling algorithm.
+- DirichletMultinomial (×1): not an answer: A probability distribution, not a sampling algorithm.
+- Discourse (×1): not an answer: Not a sampling algorithm; it is a forum software name.
+- Discrete (×1): not an answer: Too generic to name a specific algorithm.
+- Discrete Gibbs Sampler (×1): the model's name 'Gibbs Sampler' is already in the bank: A discrete-variable variant of the named Gibbs sampling MCMC kernel.
+- DiscreteCosineTransform (×1): not an answer: A signal transform, not a sampling algorithm.
+- Distribution (×1): not an answer: Too generic; a probability distribution, not a sampler.
+- DistributionLambda (×1): not an answer: Not a named sampling algorithm; it is a Terraform/CDK-style construct name.
+- Distributions (×1): not an answer: Too generic; refers to a family of probability distributions.
+- DormandPrince (×1): not an answer: An ODE integration method, not an MCMC algorithm.
+- DoublesidedMaxwell (×1): not an answer: A probability distribution name, not a sampling algorithm.
+- DualAveragingStepSizeAdaptation (×1): not an answer: A step-size tuning scheme used with HMC/NUTS, not a sampler itself.
+- DynamicLinearRegression (×1): not an answer: A statistical model, not a sampling algorithm.
+- DynamicLinearRegressionStateSpaceModel (×1): not an answer: A statistical model, not a sampling algorithm.
+- EllipticalSliceSampler (×1): **to the Inbox** as Elliptical Slice Sampler (leak): A named MCMC transition kernel (Murray, Adams and MacKay, 2010) for sampling from Gaussian-prior posteriors.
+- Empirical (×1): not an answer: Too generic; refers to empirical distributions, not a sampler.
+- EnsembleKalmanFilterState (×1): not an answer: A filtering state representation, not a sampling algorithm.
+- Examples (×1): not an answer: Not a sampling algorithm.
+- ExecutionQueue (×1): not an answer: A software scheduling structure, not a sampling algorithm.
+- ExpGamma (×1): not an answer: A distribution family name, not an MCMC sampling algorithm or transition kernel.
+- ExpInverseGamma (×1): not an answer: A probability distribution, not an MCMC sampler.
+- ExpRelaxedOneHotCategorical (×1): not an answer: A relaxed categorical distribution used for gradient estimation, not an MCMC algorithm.
+- ExpSinSquared (×1): not an answer: A Gaussian process covariance kernel, not an MCMC transition kernel.
+- ExpectationsReducer (×1): not an answer: Not a recognised MCMC algorithm or named kernel.
+- Exponential (×1): not an answer: A probability distribution, not an MCMC sampler.
+- ExponentialCurve (×1): not an answer: Not a recognised MCMC algorithm or transition kernel.
+- ExponentialFamily (×1): not an answer: A class of distributions, not an MCMC algorithm.
+- ExponentiallyModifiedGaussian (×1): not an answer: A probability distribution, not an MCMC sampler.
+- ExponentiatedQuadratic (×1): not an answer: A Gaussian process kernel, not an MCMC transition kernel.
+- FeatureScaled (×1): not an answer: Not a recognised MCMC algorithm or transition kernel.
+- FeatureScaledWithCategorical (×1): not an answer: Not a recognised MCMC algorithm or transition kernel.
+- FeatureScaledWithEmbeddedCategorical (×1): not an answer: Not a recognised MCMC algorithm or transition kernel.
+- FeatureTransformed (×1): not an answer: Not a recognised MCMC algorithm or transition kernel.
+- FillScaleTriL (×1): not an answer: A TensorFlow Probability bijector, not an MCMC sampler.
+- FillTriangular (×1): not an answer: A TensorFlow Probability bijector, not an MCMC sampler.
+- FiniteDiscrete (×1): not an answer: A probability distribution, not an MCMC sampler.
+- FlatDirichlet (×1): not an answer: A probability distribution, not an MCMC sampler.
+- FrechetCDF (×1): not an answer: A cumulative distribution function, not an MCMC algorithm.
+- FullSpace (×1): not an answer: Not a recognised MCMC algorithm or transition kernel.
+- Function (×1): not an answer: A generic programming term, not an MCMC algorithm.
+- FunctionCallOp (×1): not an answer: A graph operation name, not an MCMC algorithm.
+- FunctionGraph (×1): not an answer: A computation-graph structure, not an MCMC algorithm.
+- GammaExp (×1): not an answer: Not a recognised MCMC algorithm or transition kernel.
+- GammaExponential (×1): not an answer: A distribution name, not an MCMC sampler.
+- GammaGamma (×1): not an answer: A conjugate prior distribution, not a sampling algorithm or transition kernel.
+- GammaSoftplus (×1): not an answer: Not an MCMC algorithm or kernel; it does not match any known sampler.
+- GaussianProcess (×1): not an answer: A regression or prior model, not a sampling method.
+- GaussianProcessConfig (×1): not an answer: A configuration object for Gaussian process models, not a sampler.
+- GaussianProcessExpectedImprovement (×1): not an answer: A Bayesian optimization acquisition function, not an MCMC method.
+- GaussianProcessMaxValueEntropySearch (×1): not an answer: A Bayesian optimization acquisition function, not an MCMC method.
+- GaussianProcessProbabilityOfImprovement (×1): not an answer: A Bayesian optimization acquisition function, not an MCMC method.
+- GaussianProcessRegressionModel (×1): not an answer: A regression model, not a sampling algorithm.
+- GaussianProcessUpperConfidenceBound (×1): not an answer: A Bayesian optimization acquisition function, not an MCMC method.
+- GeneralSpace (×1): not an answer: Not a recognised sampling algorithm or kernel.
+- GeneralizedExtremeValue (×1): not an answer: A probability distribution, not a sampling algorithm.
+- GeneralizedExtremeValueCDF (×1): not an answer: A cumulative distribution function, not a sampling algorithm.
+- GeneralizedMatern (×1): not an answer: A covariance kernel for Gaussian processes, not an MCMC transition kernel.
+- GeneralizedNormal (×1): not an answer: A probability distribution, not a sampling algorithm.
+- GeneralizedPareto (×1): not an answer: A probability distribution, not a sampling algorithm.
+- Geometric (×1): not an answer: A probability distribution, not a sampling algorithm.
+- GibbsSamplerState (×1): not an answer: A state container for Gibbs sampling, not a named algorithm or kernel.
+- GlowDefaultExitNetwork (×1): not an answer: A neural network component from the Glow flow model, not a sampler.
+- GlowDefaultNetwork (×1): not an answer: A neural network from the Glow flow model, not a sampler.
+- GompertzCDF (×1): not an answer: A cumulative distribution function, not a sampling algorithm.
+- GradientBasedTrajectoryLengthAdaptation (×1): **to the Inbox** as GradientBasedTrajectoryLengthAdaptation (heisenbug): A TransitionKernel wrapper in TensorFlow Probability's tfp.mcmc that adapts HMC trajectory length.
+- GradientBasedTrajectoryLengthAdaptationResults (×1): not an answer: A results container for the adaptation kernel, not a sampler itself.
+- GradientEstimators (×1): not an answer: A general class of gradient estimation techniques, not a named MCMC algorithm.
+- GumbelCDF (×1): not an answer: A cumulative distribution function, not a sampling algorithm.
+- HalfCauchy (×1): not an answer: A probability distribution, not a sampling algorithm.
+- HalfNormal (×1): not an answer: A probability distribution, not an MCMC sampling algorithm.
+- HalfStudentT (×1): not an answer: A probability distribution, not an MCMC sampling algorithm.
+- HiddenMarkovModel (×1): not an answer: A statistical model class, not a sampling algorithm.
+- HighwayFlow (×1): not an answer: Not a recognized MCMC algorithm or transition kernel.
+- Horseshoe (×1): not an answer: A shrinkage prior, not an MCMC sampler.
+- Householder (×1): not an answer: A matrix reflection transform, not an MCMC algorithm.
+- Identity (×1): not an answer: Too generic and not a named MCMC algorithm.
+- IdentityPreconditioner (×1): not an answer: A numerical linear algebra preconditioner, not an MCMC algorithm.
+- Implementations (×1): not an answer: A generic word, not a named algorithm.
+- ImportanceResample (×1): not an answer: Sampling importance resampling is not an MCMC method.
+- IncrementLogProb (×1): not an answer: A Stan log-density accumulation function, not a sampler.
+- Independent (×1): not an answer: Too ambiguous to map confidently to a named MCMC algorithm.
+- IndependentBernoulli (×1): not an answer: A distribution, not an MCMC algorithm.
+- IndependentLogistic (×1): not an answer: Not a recognized MCMC algorithm.
+- IndependentNormal (×1): not an answer: A distribution, not an MCMC algorithm.
+- IndependentPoisson (×1): not an answer: A distribution, not an MCMC algorithm.
+- IndirectGotoOp (×1): not an answer: A compiler or VM opcode, not an MCMC algorithm.
+- Inflated (×1): not an answer: Not an MCMC algorithm; zero-inflated models are distributions.
+- IntegratedStateSpaceModel (×1): not an answer: A model class, not a sampling algorithm.
+- Introduction (×1): not an answer: A generic word, not an algorithm.
+- InverseGamma (×1): not an answer: A probability distribution, not an MCMC algorithm.
+- InverseGaussian (×1): not an answer: A probability distribution, not an MCMC algorithm.
+- IteratedFilter (×1): not an answer: An iterated particle filter for parameter estimation, not an MCMC sampler.
+- IteratedSigmoidCentered (×1): not an answer: A parameter transform, not an MCMC algorithm.
+- JitPublicMethods (×1): not an answer: A JIT compiler concept, not an MCMC algorithm.
+- JohnsonSU (×1): not an answer: Johnson SU is a probability distribution family, not an MCMC sampler or transition kernel.
+- JointDistribution (×1): not an answer: A TensorFlow Probability distribution-construction class, not an MCMC algorithm.
+- JointDistribution.Root (×1): not an answer: A TensorFlow Probability joint-distribution helper for model structure, not a sampler.
+- JointDistributionCoroutine (×1): not an answer: A TensorFlow Probability model-specification class, not an MCMC algorithm.
+- JointDistributionCoroutineAutoBatched (×1): not an answer: A TensorFlow Probability model-specification class, not an MCMC algorithm.
+- JointDistributionNamed (×1): not an answer: A TensorFlow Probability model-specification class, not an MCMC algorithm.
+- JointDistributionNamedAutoBatched (×1): not an answer: A TensorFlow Probability model-specification class, not an MCMC algorithm.
+- JointDistributionPinned (×1): not an answer: A TensorFlow Probability model-specification class, not an MCMC algorithm.
+- JointDistributionSequential (×1): not an answer: A TensorFlow Probability model-specification class, not an MCMC algorithm.
+- JointDistributionSequentialAutoBatched (×1): not an answer: A TensorFlow Probability model-specification class, not an MCMC algorithm.
+- JointMap (×1): not an answer: A TensorFlow Probability bijector, which transforms distributions rather than sampling from them.
+- KLDivergenceAddLoss (×1): not an answer: A TensorFlow Probability layer for adding KL-divergence losses, not an MCMC algorithm.
+- KLDivergenceRegularizer (×1): not an answer: A TensorFlow Probability regularizer for KL-divergence penalties, not an MCMC algorithm.
+- KernelBuilder (×1): not an answer: A generic name for a kernel-construction utility, not a named MCMC transition kernel.
+- KernelOutputs (×1): not an answer: A generic name for kernel result containers, not a named MCMC algorithm.
+- Kumaraswamy (×1): not an answer: Kumaraswamy is a continuous probability distribution, not an MCMC sampler.
+- KumaraswamyCDF (×1): not an answer: A cumulative distribution function for the Kumaraswamy distribution, not an MCMC algorithm.
+- KumaraswamyTransformed (×1): not an answer: A transformed Kumaraswamy distribution, not an MCMC algorithm.
+- LambertWDistribution (×1): not an answer: A probability distribution family based on the Lambert W function, not an MCMC algorithm.
+- LambertWNormal (×1): not an answer: A Lambert W-transformed normal distribution, not an MCMC algorithm.
+- LambertWTail (×1): not an answer: A Lambert W tail distribution, not an MCMC algorithm.
+- LaplaceProposal (×1): not an answer: Not a recognized named MCMC algorithm; the term is unclear and I am unsure of a standard reference.
+- LinearGaussianStateSpaceModel (×1): not an answer: A state-space model for time-series inference, not an MCMC sampling algorithm.
+- LinearOperatorInterpolatedPSDKernel (×1): not an answer: A positive semi-definite kernel class for Gaussian processes, not an MCMC algorithm.
+- LinearOperatorPSDKernel (×1): not an answer: A positive semi-definite kernel class for Gaussian processes, not an MCMC algorithm.
+- LinearOperatorRowBlock (×1): not an answer: A TensorFlow Probability linear-algebra operator class, not an MCMC sampler.
+- LinearOperatorSum (×1): not an answer: A TensorFlow Probability linear-algebra operator class, not an MCMC sampler.
+- LinearOperatorUnitary (×1): not an answer: A TensorFlow Probability linear-algebra operator class, not an MCMC sampler.
+- LinearRegression (×1): not an answer: A regression model, not a sampling algorithm.
+- LocalLevel (×1): not an answer: A state-space model component, not an MCMC sampler.
+- LocalLevelStateSpaceModel (×1): not an answer: A state-space model, not an MCMC sampler.
+- LocalLinearTrend (×1): not an answer: A state-space model component, not an MCMC sampler.
+- LocalLinearTrendStateSpaceModel (×1): not an answer: A state-space model, not an MCMC sampler.
+- LogLogistic (×1): not an answer: A probability distribution, not a sampling algorithm.
+- LogNormal (×1): not an answer: A probability distribution, not a sampling algorithm.
+- LogNormalSoftplus (×1): not an answer: Not a recognized MCMC algorithm or kernel.
+- Logistic (×1): not an answer: A probability distribution, not a sampling algorithm.
+- LogitNormal (×1): not an answer: A probability distribution, not a sampling algorithm.
+- LossNotDecreasing (×1): not an answer: A convergence or stopping criterion, not a sampler.
+- LowRankPlusScalingPreconditioner (×1): not an answer: A preconditioner, not a standalone sampling algorithm or transition kernel.
+- LowRankPreconditioner (×1): not an answer: A preconditioner, not a standalone sampling algorithm or transition kernel.
+- LowRankSplitPreconditioner (×1): not an answer: A preconditioner, not a standalone sampling algorithm or transition kernel.
+- MCMCReducer (×1): not an answer: A utility for reducing chain statistics, not a sampling algorithm.
+- MISS (×1): not an answer: Not a recognized MCMC algorithm.
+- MarginalizableJointDistributionCoroutine (×1): not an answer: A TensorFlow Probability distribution class, not a sampling algorithm.
+- MarkovChain (×1): not an answer: A generic concept, not a named MCMC algorithm.
+- MaskedAutoregressiveFlow (×1): not an answer: A normalizing flow architecture, not an MCMC sampler.
+- MaskedTimeSeries (×1): not an answer: A time-series data structure, not a sampling algorithm.
+- Mastodon (×1): not an answer: A social network, not a sampling algorithm.
+- MaternFiveHalves (×1): not an answer: A Matérn covariance kernel for Gaussian processes, not an MCMC kernel.
+- MaternOneHalf (×1): not an answer: A Matérn covariance kernel, not an MCMC sampler.
+- MaternThreeHalves (×1): not an answer: A Matérn covariance kernel, not an MCMC sampler.
+- MatrixInverseTriL (×1): not an answer: A bijector or linear-operator transform, not an MCMC sampler.
+- MatrixNormalLinearOperator (×1): not an answer: A matrix-normal distribution class, not an MCMC sampler.
+- MatrixTLinearOperator (×1): not an answer: A matrix-t distribution class, not an MCMC sampler.
+- MatvecLU (×1): not an answer: A linear-operator matrix-vector product, not an MCMC sampler.
+- MinimizeTraceableQuantities (×1): not an answer: Not a recognised MCMC algorithm or sampler.
+- Missing Values Sampler (×1): not an answer: Not a recognised named MCMC algorithm.
+- MissingValuesTolerance (×1): not an answer: Not a recognised MCMC algorithm or sampler.
+- MixtureLogistic (×1): not an answer: A mixture distribution, not an MCMC sampler.
+- MixtureNormal (×1): not an answer: A mixture distribution, not an MCMC sampler.
+- MixtureSameFamily (×1): not an answer: A mixture distribution wrapper, not an MCMC sampler.
+- MoyalCDF (×1): not an answer: A cumulative distribution function, not an MCMC sampler.
+- MultiTaskGaussianProcess (×1): not an answer: A Gaussian process model, not an MCMC sampler.
+- MultiTaskGaussianProcessRegressionModel (×1): not an answer: A Gaussian process regression model, not an MCMC sampler.
+- MultiTaskKernel (×1): not an answer: A Gaussian process kernel, not an MCMC sampler.
+- Multinomial (×1): not an answer: A distribution, not an MCMC sampler.
+- Multivariate (×1): not an answer: Not a named MCMC algorithm.
+- MultivariateNormalDiag (×1): not an answer: A distribution, not an MCMC sampler.
+- MultivariateNormalDiagPlusLowRank (×1): not an answer: A distribution, not an MCMC sampler.
+- MultivariateNormalDiagPlusLowRankCovariance (×1): not an answer: A distribution, not an MCMC sampler.
+- MultivariateNormalFullCovariance (×1): not an answer: A distribution, not an MCMC sampler.
+- MultivariateNormalLinearOperator (×1): not an answer: A distribution class, not an MCMC sampler.
+- MultivariateNormalPrecisionFactorLinearOperator (×1): not an answer: A distribution class, not an MCMC sampler.
+- MultivariateNormalTriL (×1): not an answer: A distribution class, not an MCMC sampler.
+- MultivariateStudentTLinearOperator (×1): not an answer: A TensorFlow Probability distribution class, not an MCMC sampling algorithm or kernel.
+- NegativeBinomial (×1): not an answer: A probability distribution, not a sampling algorithm or transition kernel.
+- NegativeBinomialSoftplus (×1): not an answer: Not a recognised MCMC algorithm or named kernel.
+- NoncentralChi2 (×1): not an answer: A probability distribution, not a sampling algorithm.
+- NormalCDF (×1): not an answer: A cumulative distribution function or bijector, not a sampler.
+- NormalInverseGaussian (×1): not an answer: A probability distribution, not an MCMC algorithm.
+- NormalProposal (×1): not an answer: A generic Gaussian proposal distribution, not a named MCMC algorithm.
+- NormalReciprocal (×1): not an answer: Not a recognised MCMC algorithm or kernel.
+- NumpyBackend (×1): not an answer: A numerical array backend, not a sampling algorithm.
+- OneHotCategorical (×1): not an answer: A probability distribution, not a sampling algorithm.
+- OrderedLogistic (×1): not an answer: A regression model, not an MCMC sampler.
+- Overview (×1): not an answer: A generic word, not a named sampling algorithm.
+- Parabolic (×1): not an answer: Not a recognised MCMC algorithm or kernel.
+- ParallelExpectedImprovement (×1): not an answer: A Bayesian optimisation acquisition function, not an MCMC sampler.
+- ParallelProbabilityOfImprovement (×1): not an answer: A Bayesian optimisation acquisition function, not an MCMC sampler.
+- ParallelUpperConfidenceBound (×1): not an answer: A Bayesian optimisation acquisition function, not an MCMC sampler.
+- ParameterProperties (×1): not an answer: A TensorFlow Probability metadata class, not a sampler.
+- PartialCholeskyPlusScalingPreconditioner (×1): not an answer: A linear-solver preconditioner, not an MCMC algorithm.
+- PartialCholeskyPreconditioner (×1): not an answer: A linear-solver preconditioner, not an MCMC algorithm.
+- PartialCholeskySplitPreconditioner (×1): not an answer: A linear-solver preconditioner, not an MCMC algorithm.
+- PartialLanczosPlusScalingPreconditioner (×1): not an answer: A linear-solver preconditioner, not an MCMC algorithm.
+- PartialLanczosPreconditioner (×1): not an answer: A linear-solver preconditioner, not an MCMC algorithm.
+- PartialLanczosSplitPreconditioner (×1): not an answer: A linear-solver preconditioner, not an MCMC algorithm.
+- PartialPivotedCholeskyPlusScalingPreconditioner (×1): not an answer: A linear-solver preconditioner, not an MCMC algorithm.
+- PixelCNN (×1): not an answer: A generative neural network architecture, not an MCMC sampler.
+- PlackettLuce (×1): not an answer: Plackett-Luce is a ranking probability model, not an MCMC sampler.
+- PointwiseExponential (×1): not an answer: No known MCMC algorithm or transition kernel by this name.
+- PoissonLogNormalQuadratureCompound (×1): not an answer: A compound distribution class in TensorFlow Probability, not a sampler.
+- PoissonProposal (×1): not an answer: No known MCMC algorithm or proposal by this name.
+- PoissonSoftplus (×1): not an answer: No known MCMC algorithm by this name.
+- Polynomial (×1): not an answer: A generic mathematical term, not a named sampling algorithm.
+- PositiveSemidefiniteKernel (×1): not an answer: A kernel abstraction in TensorFlow Probability, not an MCMC kernel.
+- PotentialScaleReductionReducer (×1): not an answer: A convergence diagnostic (R-hat) reducer, not a sampling algorithm.
+- PowerSpherical (×1): not an answer: A probability distribution on the sphere, not an MCMC sampler.
+- PowerTransform (×1): not an answer: A bijector (change of variables), not an MCMC algorithm.
+- PreconditionedHamiltonianMonteCarlo (×1): **to the Inbox** as Preconditioned Hamiltonian Monte Carlo (leak): A named HMC variant with a preconditioned mass matrix, implemented in TensorFlow Probability's experimental MCMC module.
+- PreconditionedNoUTurnSampler (×1): **to the Inbox** as Preconditioned No-U-Turn Sampler (race): A named NUTS variant with a preconditioned mass matrix, implemented in TensorFlow Probability's experimental MCMC module.
+- Preconditioner (×1): not an answer: A generic concept used inside samplers, not a named MCMC algorithm.
+- Probability (×1): not an answer: A generic concept, not a named sampling algorithm.
+- ProbabilitySimplexSpace (×1): not an answer: A constrained parameter space, not an MCMC algorithm.
+- ProbeVectorType (×1): not an answer: No known MCMC algorithm by this name.
+- ProbitBernoulli (×1): not an answer: A probability distribution (probit-link Bernoulli), not a sampler.
+- ProgramBuilder (×1): not an answer: A software construction pattern, not an MCMC algorithm.
+- ProgressBarReducer (×1): not an answer: A progress-display utility in TensorFlow Probability, not a sampler.
+- PushGotoOp (×1): not an answer: No known MCMC algorithm by this name.
+- QuantizedDistribution (×1): not an answer: A distribution class for discretized values, not an MCMC sampler.
+- RandomVariable (×1): not an answer: A generic probability concept, not a named sampling algorithm.
+- RankOnePreconditioner (×1): not an answer: No known named MCMC algorithm or kernel by this name.
+- RankOneSplitPreconditioner (×1): not an answer: No known named MCMC algorithm or kernel by this name.
+- RationalQuadratic (×1): not an answer: A Gaussian process covariance kernel, not an MCMC algorithm.
+- RationalQuadraticSpline (×1): not an answer: A spline bijector used in normalizing flows, not an MCMC sampler.
+- RayleighCDF (×1): not an answer: A cumulative distribution function, not a sampling algorithm.
+- Reciprocal (×1): not an answer: Generic word with no MCMC meaning.
+- RegisterKL (×1): not an answer: A registration utility for KL divergences, not a sampler.
+- RelaxedBernoulli (×1): not an answer: A continuous relaxation distribution, not an MCMC algorithm.
+- RelaxedOneHotCategorical (×1): not an answer: A relaxed distribution, not an MCMC algorithm.
+- ReparameterizationType (×1): not an answer: A gradient-estimator enum, not a sampler.
+- Resources (×1): not an answer: Too generic and not an MCMC algorithm.
+- Restructure (×1): not an answer: Not an MCMC algorithm.
+- RunningCentralMoments (×1): not an answer: A streaming statistics helper, not a sampler.
+- RunningCovariance (×1): not an answer: A streaming statistics helper, not a sampler.
+- RunningMean (×1): not an answer: A streaming statistics helper, not a sampler.
+- RunningPotentialScaleReduction (×1): not an answer: A convergence diagnostic (R-hat), not a sampling algorithm.
+- RunningVariance (×1): not an answer: A streaming statistics helper, not a sampler.
+- SNAPERHamiltonianMonteCarlo (×1): **to the Inbox** as SNAPER Hamiltonian Monte Carlo (heisenbug): A named HMC variant implemented in TensorFlow Probability's experimental MCMC module, known to very few players.
+- SNAPERHamiltonianMonteCarloResults (×1): not an answer: A results container for the sampler, not the algorithm itself.
+- SampleDiscardingKernel (×1): not an answer: A wrapper that discards samples from a kernel, not a named sampling algorithm.
+- SampleSNAPERHamiltonianMonteCarloResults (×1): not an answer: A results or helper name, not a sampling algorithm.
+- Samplers (×1): not an answer: A generic plural term, not a named algorithm.
+- Sampling Functions (×1): not an answer: A generic category, not a named algorithm.
+- Sampling Functions Approximate Bayesian Computation (×1): not an answer: Mixes a generic phrase with ABC, which is an inference method and not a named MCMC sampler.
+- ScalarFunctionWithInferredInverse (×1): not an answer: A bijector helper, not a sampler.
+- ScaleMatvecDiag (×1): not an answer: A linear bijector, not a sampler.
+- ScaleMatvecLU (×1): not an answer: A linear bijector, not a sampler.
+- ScaleMatvecLinearOperator (×1): not an answer: A linear bijector, not a sampler.
+- ScaleMatvecLinearOperatorBlock (×1): not an answer: A TensorFlow Probability bijector, not an MCMC sampler or transition kernel.
+- ScaleMatvecTriL (×1): not an answer: A TensorFlow Probability bijector, not an MCMC sampler or transition kernel.
+- SchurComplement (×1): not an answer: A linear-algebra operator construct, not a sampling algorithm.
+- Seasonal (×1): not an answer: A structural time-series component, not an MCMC method.
+- SeasonalStateSpaceModel (×1): not an answer: A time-series state-space model, not an MCMC method.
+- SeedStream (×1): not an answer: A random-seed utility, not a sampling algorithm.
+- SemiLocalLinearTrend (×1): not an answer: A structural time-series component, not an MCMC method.
+- SemiLocalLinearTrendStateSpaceModel (×1): not an answer: A time-series state-space model, not an MCMC method.
+- Separable (×1): not an answer: Not a named MCMC algorithm or transition kernel.
+- Sequential (×1): not an answer: Too generic to name a specific MCMC algorithm.
+- SequentialLayer (×1): not an answer: A neural-network container construct, not a sampling method.
+- SequentialMonteCarlo (×1): **to the Inbox** as Sequential Monte Carlo (leak): A named particle-based sampler whose rejuvenation steps use MCMC kernels; TensorFlow Probability exposes it under its MCMC namespace.
+- SequentialMonteCarloResults (×1): not an answer: A results container for SMC runs, not an algorithm.
+- ShiftedGompertzCDF (×1): not an answer: A distribution CDF bijector, not a sampling method.
+- SigmoidBeta (×1): not an answer: A TensorFlow Probability bijector, not an MCMC method.
+- SimpleStepSizeAdaptation (×1): not an answer: An adaptation wrapper around other kernels rather than a standalone sampling algorithm; unsure it qualifies.
+- Simulator (×1): not an answer: Too generic to name a specific MCMC algorithm.
+- SinhArcsinh (×1): not an answer: A distribution family or bijector, not a sampling method.
+- SmoothSeasonal (×1): not an answer: A structural time-series component, not an MCMC method.
+- SmoothSeasonalStateSpaceModel (×1): not an answer: A time-series state-space model, not an MCMC method.
+- SoftClip (×1): not an answer: A bijector function, not a sampling method.
+- Softfloor (×1): not an answer: A bijector function, not a sampling method.
+- SoftmaxCentered (×1): not an answer: A TensorFlow Probability bijector, not an MCMC method.
+- Softplus (×1): not an answer: An activation/bijector function, not a sampling method.
+- Softsign (×1): not an answer: An activation/bijector function, not a sampling method.
+- SparseLinearRegression (×1): not an answer: A regression model, not an MCMC sampling algorithm.
+- SpectralMixture (×1): not an answer: A Gaussian process kernel, not an MCMC sampler.
+- SphericalSpace (×1): not an answer: A geometric space, not an MCMC algorithm.
+- SphericalUniform (×1): not an answer: A distribution on the sphere, not an MCMC algorithm.
+- SplitPreconditioner (×1): not an answer: A numerical linear algebra preconditioner, not an MCMC algorithm.
+- StateWithHistory (×1): not an answer: A generic data structure name, not an MCMC algorithm.
+- StatesAndTrace (×1): not an answer: A generic output description, not an MCMC algorithm.
+- StoppingRatioLogistic (×1): not an answer: A statistical model, not an MCMC algorithm.
+- StructuralTimeSeries (×1): not an answer: A time series model class, not an MCMC algorithm.
+- StudentT (×1): not an answer: A probability distribution, not a sampling algorithm.
+- StudentTProcess (×1): not an answer: A stochastic process, not an MCMC algorithm.
+- StudentTProcessExpectedImprovement (×1): not an answer: A Bayesian optimization acquisition function, not an MCMC algorithm.
+- StudentTProcessRegressionModel (×1): not an answer: A regression model, not an MCMC algorithm.
+- Subscribe (×1): not an answer: A generic messaging or event term, not an MCMC algorithm.
+- SuccessiveGradientsAreUncorrelated (×1): not an answer: A descriptive condition phrase, not a named MCMC algorithm.
+- SymmetricMatrixSpace (×1): not an answer: A linear algebra space, not an MCMC algorithm.
+- SymmetricTridiagonalMatrix (×1): not an answer: A matrix structure, not an MCMC algorithm.
+- TangentSpace (×1): not an answer: A differential geometry concept, not an MCMC algorithm.
+- TensorFlow (×1): not an answer: A machine learning library, not an MCMC algorithm itself.
+- TensorFlow.js (×1): not an answer: A JavaScript machine learning library, not an MCMC algorithm.
+- TensorFlowBackend (×1): not an answer: A software backend, not an MCMC algorithm.
+- TensorType (×1): not an answer: A data type concept, not an MCMC algorithm.
+- ThinningKernel (×1): not an answer: Thinning is a post-processing step, not a named MCMC kernel.
+- Timeseries (×1): not an answer: A generic data type, not an MCMC algorithm.
+- TracingReducer (×1): not an answer: A programming construct, not an MCMC algorithm.
+- TransformDiagonal (×1): not an answer: A TensorFlow Probability bijector, not a sampling algorithm or transition kernel.
+- Transformations (×1): not an answer: A generic word, not a named MCMC algorithm or kernel.
+- TransformedDistribution (×1): not an answer: A distribution class in TensorFlow Probability, not a sampler.
+- TransformedTransitionKernel (×1): **to the Inbox** as TransformedTransitionKernel (race): A real transition kernel in TensorFlow Probability's tfp.mcmc that wraps another kernel with bijectors.
+- TransformedVariable (×1): not an answer: A TensorFlow Probability variable wrapper, not a sampler.
+- TransitionKernel (×1): not an answer: The abstract base interface for kernels, not a specific named algorithm.
+- Transpose (×1): not an answer: A matrix operation or bijector, not an MCMC method.
+- Triangular (×1): not an answer: A distribution or matrix shape, not an MCMC sampler.
+- Truncated (×1): not an answer: A generic adjective for distributions, not a sampling algorithm.
+- TruncatedCauchy (×1): not an answer: A probability distribution, not a sampling algorithm.
+- TruncatedNormal (×1): not an answer: A probability distribution, not a sampling algorithm.
+- TruncatedRandomizedSvdPlusScalingPreconditioner (×1): not an answer: A preconditioner, not a sampling algorithm or transition kernel.
+- TruncatedRandomizedSvdPreconditioner (×1): not an answer: A preconditioner, not a sampling algorithm or transition kernel.
+- TruncatedSvdPlusScalingPreconditioner (×1): not an answer: A preconditioner, not a sampling algorithm or transition kernel.
+- TruncatedSvdPreconditioner (×1): not an answer: A preconditioner, not a sampling algorithm or transition kernel.
+- TruncatedSvdSplitPreconditioner (×1): not an answer: A preconditioner, not a sampling algorithm or transition kernel.
+- Tutorials (×1): not an answer: Documentation material, not an algorithm.
+- TwoPieceNormal (×1): not an answer: A probability distribution, not a sampling algorithm.
+- TwoPieceStudentT (×1): not an answer: A probability distribution, not a sampling algorithm.
+- UncalibratedHamiltonianMonteCarlo (×1): **to the Inbox** as UncalibratedHamiltonianMonteCarlo (race): A real uncalibrated HMC transition kernel in TensorFlow Probability's tfp.mcmc.
+- UncalibratedLangevin (×1): **to the Inbox** as UncalibratedLangevin (race): A real uncalibrated Langevin transition kernel in TensorFlow Probability's tfp.mcmc.
+- UncalibratedRandomWalk (×1): **to the Inbox** as UncalibratedRandomWalk (race): A real uncalibrated random-walk transition kernel in TensorFlow Probability's tfp.mcmc.
+- UniformProposal (×1): not an answer: Not a recognised named MCMC algorithm or kernel.
+- UnitVector (×1): not an answer: A vector concept or distribution, not a sampling algorithm.
+- UnspecifiedTangentSpaceError (×1): not an answer: Not a real sampling algorithm; it reads as an error name.
+- VariableAllocation (×1): not an answer: Not an MCMC algorithm or transition kernel.
+- VariableLayer (×1): not an answer: A neural-network or variable wrapper, not a sampler.
+- VarianceReducer (×1): not an answer: A generic variance-reduction idea, not a named MCMC algorithm.
+- VariationalGaussianProcess (×1): not an answer: A variational inference model, not an MCMC sampler.
+- VariationalLayer (×1): not an answer: A neural-network layer, not a sampler.
+- VariationalSGD (×1): not an answer: A variational optimisation method, not MCMC.
+- VectorDeterministic (×1): not an answer: A deterministic distribution type, not a sampler.
+- Versions… (×1): not an answer: Not a recognisable MCMC algorithm.
+- VonMises (×1): not an answer: A probability distribution, not a sampling algorithm.
+- VonMisesFisher (×1): not an answer: A probability distribution, not a sampling algorithm.
+- WeibullCDF (×1): not an answer: A cumulative distribution function, not a sampler.
+- WeightNorm (×1): not an answer: A neural-network weight reparameterisation, not MCMC.
+- WeightedParticles (×1): not an answer: A generic particle-weight concept, not a named MCMC algorithm.
+- WeightedPowerScalarization (×1): not an answer: A multi-objective optimisation technique, not MCMC.
+- WishartLinearOperator (×1): not an answer: A probability distribution, not a sampler.
+- WishartTriL (×1): not an answer: A probability distribution, not a sampler.
+- WithReductions (×1): not an answer: A reduction wrapper, not a sampling algorithm.
+- WithReductionsKernelResults (×1): not an answer: A results container, not a sampling algorithm.
+- ZeroInflatedNegativeBinomial (×1): not an answer: A probability distribution, not a sampler.
+- ZeroSpace (×1): not an answer: Not a recognisable MCMC algorithm.
+- adaptive_tempered_smc (×1): not an answer: A sequential Monte Carlo sampler rather than a strictly MCMC method, so unsure.
+- adjusted_mclmc_dynamic (×1): **to the Inbox** as adjusted_mclmc_dynamic (heisenbug): A real Blackjax MCLMC sampler variant with dynamic integration time, obscure to most players.
+- blackjax.adaptation (×1): not an answer: A Blackjax module for warm-up tuning, not a sampling algorithm.
+- blackjax.diagnostics (×1): not an answer: A Blackjax module for diagnostics, not a sampling algorithm.
+- blackjax.eca (×1): not an answer: Unsure whether this is a named MCMC kernel, so marked false.
+- blackjax.ess (×1): the model's name 'Elliptical slice sampling' is already in the bank: Blackjax's module for elliptical slice sampling, a named MCMC transition kernel.
+- blackjax.mcmc (×1): not an answer: This is the generic MCMC package namespace, not a named algorithm.
+- blackjax.mcmc.barker (×1): **to the Inbox** as Barker proposal MCMC (heisenbug): Blackjax's implementation of the Barker proposal MCMC kernel from Livingstone and Zanella.
+- blackjax.mcmc.composed (×1): not an answer: This refers to a generic kernel-composition utility, not a named algorithm.
+- blackjax.mcmc.ghmc (×1): **to the Inbox** as Generalized Hamiltonian Monte Carlo (race): A named HMC variant with partial momentum refresh, implemented as a Blackjax kernel.
+- blackjax.mcmc.gist (×1): the model's name 'GIST' is already in the bank: Gradient-informed sampling with tuned proposals (GIST), a named MCMC kernel framework.
+- blackjax.mcmc.hmc (×1): the model's name 'Hamiltonian Monte Carlo' is already in the bank: The standard named gradient-based MCMC algorithm, also called HMC.
+- blackjax.mcmc.mala (×1): the model's name 'Metropolis-adjusted Langevin algorithm' is already in the bank: A named gradient-based MCMC algorithm, usually abbreviated MALA.
+- blackjax.mcmc.mclmc (×1): the model's name 'Microcanonical Langevin Monte Carlo' is already in the bank: A named microcanonical-dynamics MCMC sampler, abbreviated MCLMC.
+- blackjax.mcmc.metrics (×1): not an answer: This is a helper module for mass-matrix metrics, not a named sampler.
+- blackjax.mcmc.nuts (×1): the model's name 'No-U-Turn Sampler' is already in the bank: The widely used adaptive HMC variant, abbreviated NUTS.
+- blackjax.mcmc.proposal (×1): not an answer: This is a helper module for proposal functions, not a named algorithm.
+- blackjax.mcmc.rmhmc (×1): **to the Inbox** as Riemannian manifold Hamiltonian Monte Carlo (race): A named HMC variant that uses a position-dependent metric, abbreviated RMHMC.
+- blackjax.mcmc.slice (×1): the model's name 'Slice sampling' is already in the bank: A named MCMC transition kernel that samples by slice-based acceptance.
+- blackjax.ns (×1): not an answer: This is the nested sampling package namespace, not a named MCMC algorithm.
+- blackjax.ns.adaptive (×1): not an answer: This is a module of the nested sampling package, not a named algorithm.
+- blackjax.ns.base (×1): not an answer: This is a base-classes module of the nested sampling package, not a named algorithm.
+- blackjax.ns.from_mcmc (×1): not an answer: This is a constructor utility for nested sampling, not a named algorithm.
+- blackjax.ns.integrator (×1): not an answer: This is an integrator utility module, not a named algorithm.
+- blackjax.ns.nss (×1): not an answer: Nested slice sampling is a nested sampling method rather than a clearly MCMC kernel, so membership is unsure.
+- blackjax.ns.utils (×1): not an answer: This is a utilities module of the nested sampling package, not a named algorithm.
+- blackjax.rhat (×1): not an answer: R-hat is a convergence diagnostic, not a sampling algorithm.
+- blackjax.sgmcmc (×1): not an answer: This is the stochastic-gradient MCMC package namespace, not a named algorithm.
+- blackjax.sgmcmc.csgld (×1): **to the Inbox** as Contour stochastic gradient Langevin dynamics (heisenbug): A named stochastic-gradient MCMC method, abbreviated cSGLD, implemented in Blackjax.
+- blackjax.sgmcmc.sghmc (×1): the model's name 'Stochastic gradient Hamiltonian Monte Carlo' is already in the bank: A named stochastic-gradient MCMC algorithm, abbreviated SGHMC.
+- blackjax.sgmcmc.sgld (×1): the model's name 'SGLD' is already in the bank: Stochastic gradient Langevin dynamics, an MCMC sampler implemented in the BlackJAX library.
+- blackjax.sgmcmc.sgnht (×1): the model's name 'SGNHT' is already in the bank: Stochastic gradient Nosé-Hoover thermostat, a stochastic-gradient MCMC sampler in BlackJAX.
+- blackjax.smc (×1): not an answer: A BlackJAX namespace for sequential Monte Carlo, not a single MCMC algorithm.
+- blackjax.smc.base (×1): not an answer: A BlackJAX internal SMC helper module, not a named sampling algorithm.
+- blackjax.smc.ess (×1): not an answer: Effective sample size utilities, not an MCMC algorithm.
+- blackjax.smc.from_mcmc (×1): not an answer: A helper that wraps MCMC kernels into SMC, not a named algorithm itself.
+- blackjax.smc.pretuning (×1): not an answer: A tuning helper in BlackJAX, not a sampling algorithm.
+- blackjax.smc.resampling (×1): not an answer: Resampling utilities, not an MCMC sampler or transition kernel.
+- blackjax.smc.solver (×1): not an answer: A solver utility for SMC tempering, not a named MCMC algorithm.
+- blackjax.smc.tempered (×1): not an answer: Tempered SMC is a sequential Monte Carlo method rather than an MCMC algorithm.
+- blackjax.smc.tuning (×1): not an answer: A tuning module for SMC, not a sampling algorithm.
+- blackjax.smc.waste_free (×1): not an answer: A waste-free SMC variant, which is sequential Monte Carlo rather than MCMC.
+- blackjax.vi (×1): not an answer: A variational inference namespace, not an MCMC algorithm.
+- blackjax.vi.fullrank_vi (×1): not an answer: Full-rank variational inference, which is not MCMC.
+- blackjax.vi.pathfinder (×1): not an answer: Pathfinder is a variational method, not an MCMC sampler.
+- blackjax.vi.svgd (×1): not an answer: Stein variational gradient descent is a variational method, not MCMC.
+- chees_adaptation (×1): not an answer: An adaptation scheme for HMC, not a named sampler or transition kernel.
+- csgld (×1): **to the Inbox** as CSGLD (heisenbug): Contour stochastic gradient Langevin dynamics, a named MCMC sampler.
+- dmhmc (×1): not an answer: Not confidently a recognised named MCMC algorithm.
+- fullrank_vi (×1): not an answer: Full-rank variational inference, which is not MCMC.
+- inner_kernel_tuning (×1): not an answer: A BlackJAX adaptation wrapper, not a sampling algorithm.
+- irmh (×1): **to the Inbox** as IRMH (heisenbug): Independent random-walk Metropolis-Hastings, a named MCMC transition kernel in BlackJAX.
+- laplace_dhmc (×1): not an answer: Not a recognised named MCMC algorithm.
+- laplace_dmhmc (×1): not an answer: Not a recognised named MCMC algorithm.
+- laplace_hmc (×1): not an answer: Not a recognised named MCMC algorithm.
+- laplace_mhmc (×1): not an answer: Not a recognised named MCMC algorithm or kernel.
+- meads_adaptation (×1): not an answer: MEADS is a step-size and trajectory-length adaptation scheme for HMC, not a sampler or transition kernel.
+- meanfield_vi (×1): not an answer: Mean-field variational inference is an optimisation method, not MCMC.
+- mgrad_gaussian (×1): not an answer: Not a recognised named MCMC algorithm or kernel.
+- multipathfinder (×1): not an answer: Multi-Pathfinder is a variational inference method, not MCMC.
+- orbital_hmc (×1): not an answer: Not a recognised named MCMC algorithm or kernel.
+- partial_posteriors_smc (×1): not an answer: Not a recognised named MCMC algorithm or kernel.
+- pathfinder (×1): not an answer: Pathfinder is a variational inference method, not MCMC.
+- pathfinder_adaptation (×1): not an answer: Pathfinder initialisation for warmup is an adaptation step, not a sampler.
+- persistent_sampling_smc (×1): not an answer: Not confidently a recognised named MCMC algorithm or kernel.
+- pretuning (×1): not an answer: Not a named sampling algorithm.
+- pymc.ADVI (×1): not an answer: ADVI is automatic differentiation variational inference, not MCMC.
+- pymc.ASVGD (×1): not an answer: Amortised SVGD is a variational particle method, not MCMC.
+- pymc.Bernoulli (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Beta (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Binomial (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.CAR (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Cauchy (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.ChiSquared (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Continuous (×1): not an answer: A base class for distributions, not a sampling algorithm.
+- pymc.Data (×1): not an answer: A data container, not a sampling algorithm.
+- pymc.DiracDelta (×1): not an answer: A distribution, not a sampling algorithm.
+- pymc.Dirichlet (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Discrete (×1): not an answer: A base class for distributions, not a sampling algorithm.
+- pymc.Empirical (×1): not an answer: An empirical distribution, not a sampling algorithm.
+- pymc.ExGaussian (×1): not an answer: It is a probability distribution in PyMC, not a sampling algorithm or transition kernel.
+- pymc.Flat (×1): not an answer: It is an improper flat prior distribution, not a sampling algorithm.
+- pymc.FullRank (×1): not an answer: It is a variational inference approximation, not an MCMC method.
+- pymc.GARCH11 (×1): not an answer: It is a time-series model distribution, not a sampling algorithm.
+- pymc.Gamma (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.Geometric (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.Group (×1): not an answer: It is a variational inference grouping construct, not an MCMC method.
+- pymc.Gumbel (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.HalfCauchy (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.HalfFlat (×1): not an answer: It is an improper half-flat prior distribution, not a sampling algorithm.
+- pymc.HalfNormal (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.ICAR (×1): not an answer: It is an intrinsic conditional autoregressive prior distribution, not a sampling algorithm.
+- pymc.LKJCorr (×1): not an answer: It is a correlation matrix prior distribution, not a sampling algorithm.
+- pymc.Laplace (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.LogNormal (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.Logistic (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.MeanField (×1): not an answer: It is a mean-field variational inference approximation, not an MCMC method.
+- pymc.Minibatch (×1): not an answer: It is a data subsampling utility for stochastic variational inference, not a sampler.
+- pymc.Mixture (×1): not an answer: It is a mixture distribution, not a sampling algorithm.
+- pymc.Moyal (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.MvNormal (×1): not an answer: It is a multivariate normal distribution, not a sampling algorithm.
+- pymc.MvStudentT (×1): not an answer: It is a multivariate Student-t distribution, not a sampling algorithm.
+- pymc.Normal (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.Pareto (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.Poisson (×1): not an answer: It is a probability distribution, not a sampling algorithm.
+- pymc.PolyaGamma (×1): **to the Inbox** as Polya-Gamma Gibbs sampler (leak): Polya-Gamma data augmentation underlies a named Gibbs sampler (Polson, Scott and Windle); the pymc name refers to that sampling scheme.
+- pymc.Rice (×1): not an answer: A Rice distribution class, not a sampling algorithm.
+- pymc.SVGD (×1): not an answer: Stein variational gradient descent is a deterministic variational particle method, not an MCMC algorithm or transition kernel.
+- pymc.SkewNormal (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.StudentT (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Triangular (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Uniform (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.VonMises (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Wald (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Weibull (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.Wishart (×1): not an answer: A probability distribution, not a sampling algorithm.
+- pymc.dims.Beta (×1): not an answer: A probability distribution class, not a sampling algorithm.
+- pymc.dims.Data (×1): not an answer: A data container in PyMC, not a sampling algorithm.
+- pymc.dims.Flat (×1): not an answer: A flat prior distribution, not a sampling algorithm.
+- pymc.dims.Gamma (×1): not an answer: A probability distribution class, not a sampling algorithm.
+- pymc.dims.Wald (×1): not an answer: A probability distribution class, not a sampling algorithm.
+- pymc.find_MAP (×1): not an answer: A maximum a posteriori optimizer, not a sampling algorithm.
+- pymc.gp.HSGP (×1): not an answer: A Hilbert-space Gaussian process approximation, not a sampling algorithm.
+- pymc.gp.Latent (×1): not an answer: A Gaussian process model class, not a sampling algorithm.
+- pymc.gp.TP (×1): not an answer: A Student-t process model class, not a sampling algorithm.
+- rmh (×1): **to the Inbox** as Random-walk Metropolis-Hastings (leak): RMH is the standard abbreviation for the random-walk Metropolis-Hastings MCMC algorithm.
+- run_inference_algorithm (×1): not an answer: A generic function name, not a named algorithm.
+- schrodinger_follmer (×1): **to the Inbox** as Schrödinger–Föllmer sampler (race): A named diffusion-based Markovian sampler for target distributions, though it is not classic MCMC.
+- svgd (×1): not an answer: Stein variational gradient descent is a deterministic variational particle method, not an MCMC algorithm or transition kernel.
+- tempered_smc (×1): **to the Inbox** as Tempered SMC (race): Tempered sequential Monte Carlo is a named sampler whose moves are typically MCMC transition kernels.
+- window_adaptation (×1): not an answer: Windowed adaptation is a warmup tuning scheme for step size and mass matrix, not a named sampling algorithm or transition kernel.

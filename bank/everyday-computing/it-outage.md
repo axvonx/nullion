@@ -86,3 +86,16 @@ id: it-outage · domain: everyday-computing · status: approved
 
 ## Bit Flip
 - ARPANET routing collapse | ARPANET collapse | ARPANET collapse 1980 | 1980 ARPANET collapse
+
+## Inbox
+- Pinterest (suggested: heisenbug)
+- Wikipedia (suggested: heisenbug)
+- Bank of Queensland (suggested: heisenbug)
+- Collins Aerospace (suggested: race)
+- USS Yorktown | Smart ship USS Yorktown (suggested: race)
+- United Airlines (suggested: leak)
+- Wix (suggested: race)
+- X | X x (suggested: npe)
+- YouTube | YouTube youtube (suggested: npe)
+- Zoho Projects (suggested: race)
+- monday.com (suggested: race)

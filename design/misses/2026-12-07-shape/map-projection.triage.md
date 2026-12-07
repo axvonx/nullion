@@ -1,0 +1,74 @@
+# Missed-guess triage: map-projection.md (2026-12-07)
+
+## map-projection · Name a map projection
+
+- Eckert-Greifendorff (×1): **in the Inbox only: still rejected in play until promoted**
+- equidistant cylindrical (×1): **in the Inbox only: still rejected in play until promoted**
+- 10.3133/pp1395 (×1): not an answer: A USGS DOI for Snyder's reference manual, not a projection.
+- 10.3133/pp1453 (×1): not an answer: A USGS DOI for a book on map projections, not a projection.
+- Algebra (×1): not an answer: A branch of mathematics, not a map projection.
+- Apian I (×1): **to the Inbox** (judge unsure) as Apian I (race): Possibly a Peter Apian projection, but I cannot confirm the name.
+- Axonometry (×1): not an answer: A general drawing category, not a specific named map projection.
+- CM: (×1): not an answer: A projection parameter abbreviation (central meridian), not a projection.
+- Cartography (×1): not an answer: The field itself, not a projection.
+- Colatitude (×1): not an answer: A coordinate concept, not a projection.
+- Contribute (×1): not an answer: An ordinary verb, not a projection.
+- EPSG (×1): not an answer: A geodetic parameter registry, not a projection.
+- EPSG code: (×1): not an answer: A registry identifier label, not a projection.
+- EPSG: (×1): not an answer: A registry identifier prefix, not a projection.
+- ESRI: (×1): not an answer: A CRS authority prefix, not a projection.
+- False southing: (×1): not an answer: A projection parameter, not a projection.
+- False westing: (×1): not an answer: A projection parameter, not a projection.
+- GS50 (×1): **to the Inbox** (judge unsure) as GS50 (race): Possibly a named projection in GIS software, but I cannot confirm it.
+- Geometry (×1): not an answer: A broad branch of mathematics, not a projection.
+- Hotine_Oblique_Mercator_Two_Point_Center (×1): **to the Inbox** as Hotine Oblique Mercator Two Point Center (race): A named variant of the Hotine oblique Mercator projection, as used in PROJ and ESRI software.
+- Hotine_Oblique_Mercator_Two_Point_Natural_Origin (×1): **to the Inbox** as Hotine Oblique Mercator Two Point Natural Origin (race): A named variant of the Hotine oblique Mercator projection, as used in PROJ and ESRI software.
+- ISCCP (×1): not an answer: A satellite cloud climatology project, not a projection.
+- ISEA (×1): **to the Inbox** as ISEA (race): The Icosahedral Snyder Equal Area projection, a named discrete global grid projection.
+- K: (×1): not an answer: A projection parameter label, not a projection.
+- La Hire (×1): **to the Inbox** (judge unsure) as La Hire (heisenbug): Possibly a projection by Philippe de La Hire, but I cannot confirm it.
+- Latitude (×1): not an answer: A coordinate concept, not a projection.
+- Longitude (×1): not an answer: A coordinate concept, not a projection.
+- Loxodrome (×1): not an answer: A loxodrome is a rhumb line, a path on the globe, not a projection.
+- Mercator_Auxiliary_Sphere (×1): **to the Inbox** as Mercator Auxiliary Sphere (race): A named Mercator method in GDAL and OGC WKT projection naming, used for spherical Web Mercator variants.
+- Meridian (×1): not an answer: A meridian is a line of longitude, not a projection.
+- NADCON (×1): not an answer: NADCON is a datum transformation tool, not a projection.
+- NGS (×1): not an answer: NGS is the National Geodetic Survey, an agency, not a projection.
+- NTv1 (×1): not an answer: NTv1 is a datum grid-shift file format, not a projection.
+- NTv2 (×1): not an answer: NTv2 is a datum grid-shift file format, not a projection.
+- NetCDF: (×1): not an answer: NetCDF is a data format, and the trailing colon marks it as page or metadata text.
+- None (×1): not an answer: A null answer, not a projection.
+- OGC: (×1): not an answer: An authority prefix for CRS codes, not a projection.
+- Proj4: (×1): not an answer: A PROJ string prefix, not a projection.
+- Pseudocylindrical (×1): not an answer: A class of projections, not one named method.
+- RASI (×1): **to the Inbox** (judge unsure) as RASI (heisenbug): I do not recognise this as a named map projection.
+- Stereographic_North_Pole (×1): **to the Inbox** as Stereographic North Pole (race): An ESRI WKT projection name for polar stereographic projection centred on the North Pole.
+- Stereographic_South_Pole (×1): **to the Inbox** as Stereographic South Pole (race): An ESRI WKT projection name for polar stereographic projection centred on the South Pole.
+- Topology (×1): not an answer: Topology is a branch of mathematics, not a projection.
+- Vertical Offset (×1): not an answer: A vertical datum transformation method, not a projection.
+- cylindrical equal-area (×1): not an answer: A family of projections, not one named method; the named members are Lambert and Gall–Peters.
+- dS: (×1): not an answer: A metadata or format prefix, not a projection.
+- doi (×1): not an answer: A document identifier scheme, not a projection.
+- dynamic list (×1): not an answer: Not a projection; generic text.
+- editing the page (×1): not an answer: Page text, not a projection.
+- emblem (×1): not an answer: Not a projection; a symbol or badge.
+- grid_north_pole_latitude: (×1): not an answer: A PROJ parameter name, not a projection.
+- grid_north_pole_longitude: (×1): not an answer: A PROJ parameter name, not a projection.
+- grid_south_pole_angle: (×1): not an answer: This is a parameter-style identifier, not a named projection method.
+- grid_south_pole_latitude: (×1): not an answer: This is a parameter-style identifier, not a named projection method.
+- grid_south_pole_longitude: (×1): not an answer: This is a parameter-style identifier, not a named projection method.
+- interrupted (×1): not an answer: It is an adjective that appears in names like Interrupted Goode homolosine, but is not itself a projection.
+- map projections (×1): not an answer: This is the general category, not a single named method.
+- north_pole_grid_longitude: (×1): not an answer: This is a parameter-style identifier, not a named projection method.
+- notable (×1): not an answer: This is an ordinary adjective, not a projection.
+- panoramic photography (×1): not an answer: This is a photography technique, not a map projection.
+- rX: (×1): not an answer: This is a variable-style label, not a projection.
+- rY: (×1): not an answer: This is a variable-style label, not a projection.
+- rZ: (×1): not an answer: This is a variable-style label, not a projection.
+- reliable sources (×1): not an answer: This refers to information sources, not a projection.
+- rhumb lines (×1): not an answer: Rhumb lines are constant-bearing paths, not a projection, though the Mercator projection depicts them as straight lines.
+- tX: (×1): not an answer: This is a variable-style label, not a projection.
+- tY: (×1): not an answer: This is a variable-style label, not a projection.
+- tZ: (×1): not an answer: This is a variable-style label, not a projection.
+- wolfram.com (×1): not an answer: This is a website domain, not a projection.
+- § Key (×1): not an answer: This is a legend or page-text label, not a projection.

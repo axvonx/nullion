@@ -195,3 +195,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/profiler.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (29): Arthas, CodeAnalyst, DevPartner, GPUView, HWPMC, Intel GPA, LTTng, magic-trace, Omniperf, Oracle Solaris Studio Performance Analyzer, Plumbr, ROCProfiler, samply, Scalene, Superluminal, Unity Profiler, Visual Studio Team System Profiler, Windows Performance Analyzer, Xdebug, Austin, Palanteer, Parca, Parca Agent, pprofile, pycallgraph, pyinstrument, rbspy, VizTracer, yappi.
+- Folded into an existing answer as an alias (1): function_graph tracer -> ftrace.
+- Rejected to design/inbox-rejected/profiler.md: 2.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): echo-pprof (A Go Echo framework middleware that exposes net/http/pprof endpoints; a plain binding of pprof, not its own profiler. Alias of pprof.))
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Chrome DevTools, ETW, AMD CodeXL, AQtime Pro, Bistoury, Bytehound, CLR Profiler, IBM Rational Purify, Intel Advisor, JRockit Mission Control, Linux Trace Toolkit, NVIDIA Nsight Compute, NVIDIA Visual Profiler, NetBeans Profiler, PyTorch Memory Profiler, PyCharm Profiler, Pyroscope, PyTorch Profiler, conprof, fgprof, BCC.
+- Folded into an existing answer as an alias (1): Intel VTune Amplifier -> VTune.
+- Rejected to design/inbox-rejected/profiler.md: 2.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).

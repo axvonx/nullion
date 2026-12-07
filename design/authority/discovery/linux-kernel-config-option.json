@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://cateee.net/lkddb/web-lkddb/index.html",
+   "why": "LKDDB main index of every Linux kernel CONFIG_ option, split into alphabetical pages (0-9, A\u2013Z) with item counts. It is the most complete single list, and each symbol has its own page showing the kernel versions it appears in."
+  },
+  {
+   "url": "https://cateee.net/lkddb/web-lkddb/index_0-9.html",
+   "why": "LKDDB per-letter index page for symbols starting with a digit (e.g. 4KB_4LEVEL). The other letters use the same URL pattern, index_A.html through index_Z.html."
+  },
+  {
+   "url": "https://cateee.net/lkddb/web-lkddb/index_K.html",
+   "why": "LKDDB 'K' index, about 418 CONFIG_K* symbols. A sample of the per-letter pages to crawl."
+  },
+  {
+   "url": "https://cateee.net/lkddb/web-lkddb/index_E.html",
+   "why": "LKDDB 'E' index, another per-letter page listing every CONFIG_E* symbol."
+  },
+  {
+   "url": "https://github.com/oracle/kconfigs",
+   "why": "Oracle's kconfigs project. It builds a table of the kernel config options that major Linux distributions set, and links each option to its LKDDB page. Useful for checking or ranking symbols."
+  },
+  {
+   "url": "https://kernel.org/doc/Documentation/kbuild/kconfig-language.txt",
+   "why": "The official Kconfig language spec. It explains how 'config'/'menuconfig' lines define symbols, which you need to parse Kconfig files in the kernel source tree directly."
+  }
+ ]
+}

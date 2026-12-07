@@ -1,0 +1,120 @@
+# Missed-guess triage: cad-software.md (2026-12-07)
+
+## cad-software · Name a CAD program
+
+- 123D Circuits by Autodesk (×1): the model's name '123D Circuits' is already in the bank: Autodesk 123D Circuits was a web-based electronic CAD and circuit simulation program.
+- 3D BIM (×1): not an answer: 3D BIM is a building information modeling concept rather than a specific CAD program.
+- 3D PDF (×1): not an answer: 3D PDF is a file format, not a CAD program.
+- 4D BIM (×1): not an answer: 4D BIM is a building information modeling methodology rather than a specific CAD program.
+- 4M S.A (×1): not an answer: 4M S.A. is a software company rather than a CAD program itself.
+- 5D BIM (×1): not an answer: 5D BIM is a building information modeling methodology rather than a specific CAD program.
+- 6D BIM (×1): not an answer: 6D BIM is a building information modeling methodology rather than a specific CAD program.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: This is an alphabetical index string, not a CAD program.
+- A Short History of Electronic Data Formats (×1): not an answer: This is an article or document title, not a CAD program.
+- Advanced Design System by Keysight EEsof EDA (×1): the model's name 'Advanced Design System' is already in the bank: Advanced Design System (ADS) by Keysight EEsof EDA is an electronic design automation and RF/microwave CAD program.
+- Application and developer (×1): not an answer: This is a generic heading, not a CAD program.
+- Asia and South Pacific Design Automation Conference (×1): not an answer: This is an academic and industry conference, not a CAD program.
+- Astree/Foucault2 (×1): not an answer: Astrée is a static code analyzer, not a CAD program.
+- ChromeOS as a Web application (×1): not an answer: This is a general computing topic, not a CAD program.
+- CircuitLogix by Logic Design (×1): the model's name 'CircuitLogix' is already in the bank: CircuitLogix by Logic Design Inc. is an electronic circuit design and simulation CAD program.
+- Comparison of EDA software (×1): not an answer: This is a reference article title, not a CAD program.
+- Comparison of instruction set architectures (×1): not an answer: This is a reference article title, not a CAD program.
+- Computer-aided engineering (×1): not an answer: Computer-aided engineering is a broad discipline rather than a specific CAD program.
+- Design Automation Conference (×1): not an answer: This is an industry conference, not a CAD program.
+- Design Automation and Test in Europe (×1): not an answer: This is an academic and industry conference, not a CAD program.
+- DesignSpark PCB by RS Components (×1): the model's name 'DesignSpark PCB' is already in the bank: DesignSpark PCB by RS Components is an electronic CAD program for schematic capture and PCB layout.
+- EAGLE by Autodesk / CadSoft Computer (×1): the model's name 'EAGLE' is already in the bank: EAGLE is a widely used electronic CAD program for PCB design, originally by CadSoft Computer and later Autodesk.
+- Electrical Transient Analyzer Program (×1): **to the Inbox** as ETAP (heisenbug): ETAP (Electrical Transient Analyzer Program) is an electrical power system design and analysis CAD program.
+- Electromagnetic simulation software (×1): not an answer: This is a general software category rather than a specific CAD program.
+- Electronic design automation (×1): not an answer: Electronic design automation is a broad field rather than a specific CAD program.
+- Electronic system-level design and verification (×1): not an answer: It is a design methodology/discipline rather than a CAD program.
+- Free and Open Source Silicon Foundation (×1): not an answer: It is a non-profit organization, not a CAD program.
+- Free and open-source software (×1): not an answer: It is a broad software licensing category, not a CAD program.
+- Free electronics circuit simulators (×1): not an answer: It is a generic category rather than a named CAD program.
+- GPL-2.0-or-later (×1): not an answer: It is a software license identifier, not a CAD program.
+- GPL-3.0-or-later (×1): not an answer: It is a software license identifier, not a CAD program.
+- HPGL/PLT (×1): not an answer: These are plotter control and file formats, not CAD programs.
+- Hardware description language (×1): not an answer: It is a class of computer languages, not a CAD program.
+- IBM AIX (×1): not an answer: It is a Unix operating system, not a CAD program.
+- IFC/IFCXML (×1): not an answer: These are BIM data exchange file formats, not CAD programs.
+- IGS/IGES (×1): not an answer: These are CAD data exchange file formats, not CAD programs.
+- Inkscape#Ink/Stitch (×1): not an answer: Inkscape is a vector art tool and Ink/Stitch is its embroidery extension, not a CAD program.
+- Integrated circuit layout (×1): not an answer: It is an engineering process rather than a CAD program.
+- International Conference on Computer-Aided Design (×1): not an answer: It is an academic conference, not a CAD program.
+- LGPL-2.0-or-later (×1): not an answer: It is a software license identifier, not a CAD program.
+- LGPL-2.1-or-later (×1): not an answer: It is a software license identifier, not a CAD program.
+- LTspice by Analog Devices (×1): the model's name 'LTspice' is already in the bank: LTspice is a widely used electronic CAD and SPICE circuit simulation program by Analog Devices.
+- Learn how and when to remove this message (×1): not an answer: It is Wikipedia article maintenance boilerplate, not a CAD program.
+- List of computer-aided engineering software (×1): not an answer: It is a list title rather than a CAD program.
+- List of electrical engineering software [ 8 ] [ 9 ] (×1): not an answer: It is a list title rather than a CAD program.
+- List of finite element software packages (×1): not an answer: It is a list title rather than a CAD program.
+- List of free and open-source EDA software (×1): not an answer: It is a list title rather than a CAD program.
+- List of free electronics circuit simulators (×1): not an answer: It is a list title rather than a CAD program.
+- List of numerical analysis software (×1): not an answer: It is a list title rather than a CAD program.
+- List of semiconductor occupations (×1): not an answer: It is a list title rather than a CAD program.
+- List of software engineering topics (×1): not an answer: A Wikipedia list article, not a CAD program.
+- Lists of engineering software (×1): not an answer: A Wikipedia list article, not a CAD program.
+- NI Ultiboard and Multisim by National Instruments (×1): **to the Inbox** as NI Ultiboard and Multisim (race): National Instruments' electronic CAD suite for schematic capture and PCB layout.
+- National Instruments Electronics Workbench Group (×1): not an answer: A company division, not a CAD program.
+- Open-source EDA software (×1): not an answer: A software category, not a specific CAD program.
+- PCB Design Industry Timeline (×1): not an answer: A historical timeline, not a CAD program.
+- Pentium FDIV floating-point unit bug (×1): not an answer: A microprocessor hardware bug, not a CAD program.
+- Power engineering software (×1): not an answer: A software category, not a specific CAD program.
+- Power system simulator for engineering (×1): not an answer: A power-grid simulation tool rather than a CAD program for physical models or drawings.
+- Projects and communities (×1): not an answer: A generic heading, not a CAD program.
+- Proteus by Labcenter Electronics Ltd (×1): the model's name 'Proteus' is already in the bank: A widely used electronic design automation suite for schematic capture and PCB layout.
+- Quite Universal Circuit Simulator (×1): the model's name 'Qucs' is already in the bank: An open-source electronic circuit simulator and schematic capture program.
+- SDLPTR/SDLASM (×1): not an answer: Misspelled SolidWorks file extensions, not a CAD program.
+- SLDPTR/SLDASM (×1): not an answer: SolidWorks part and assembly file formats, not a CAD program.
+- STEP 3D (×1): not an answer: A 3D CAD data exchange file format, not a CAD program.
+- STP/STEP (×1): not an answer: A 3D CAD file format, not a CAD program.
+- TIF/TIFF (×1): not an answer: A raster image file format, not a CAD program.
+- VDA 6.1 (×1): not an answer: An automotive quality management standard, not a CAD program.
+- VRML/VRL (×1): not an answer: A 3D scene description file format, not a CAD program.
+- Verilog-to-Routing (×1): **to the Inbox** as Verilog-to-Routing (heisenbug): An open-source academic FPGA CAD flow project.
+- analog circuit (×1): not an answer: A type of electronic circuit, not a CAD program.
+- building information modelling (×1): not an answer: A design methodology, not a specific CAD program.
+- catproduct (×1): not an answer: A CATIA assembly file format, not a CAD program.
+- citation needed (×1): not an answer: A Wikipedia editorial tag, not a CAD program.
+- computer-aided design (×1): not an answer: The general field itself, not a specific CAD program.
+- constructive solid geometry (×1): not an answer: A geometric modeling technique, not a CAD program or kernel.
+- documentation (×1): not an answer: A general term for written manuals or records, not a CAD program.
+- electronic design automation (×1): not an answer: A broad category of software tools rather than a named CAD program.
+- field-programmable gate arrays (×1): not an answer: Reconfigurable hardware devices, not a CAD program.
+- floor plans (×1): not an answer: Architectural drawings produced by CAD, not a CAD program itself.
+- full-wave electromagnetic simulation (×1): not an answer: A simulation method rather than a named CAD program.
+- hardware description (×1): not an answer: A general concept or language category, not a CAD program.
+- hyper-threaded (×1): not an answer: A CPU multithreading feature, not a CAD program.
+- improve it (×1): not an answer: A generic phrase, not a CAD program.
+- inline citations (×1): not an answer: A writing and referencing convention, not a CAD program.
+- integrated circuit (×1): not an answer: An electronic component, not a CAD program.
+- integrated circuit layout (×1): not an answer: A design artifact or process, not a CAD program.
+- integrated circuits (×1): not an answer: Electronic components, not a CAD program.
+- mask set (×1): not an answer: Photolithography tooling used in chip manufacturing, not a CAD program.
+- non disclosure agreements (×1): not an answer: Legal contracts, not a CAD program.
+- open-source (×1): not an answer: A software licensing and development model, not a CAD program.
+- original research (×1): not an answer: An academic or editorial concept, not a CAD program.
+- physical design (×1): not an answer: A stage in electronic design, not a CAD program.
+- polygonal (×1): not an answer: A geometric adjective, not a CAD program.
+- prerequisite (×1): not an answer: A generic word, not a CAD program.
+- printed circuit board (×1): not an answer: A physical hardware component, not a CAD program.
+- printed circuit boards (×1): not an answer: Physical hardware components, not a CAD program.
+- process design kit (×1): not an answer: A foundry-specific library and rule set, not a CAD program.
+- simulation (×1): not an answer: A general engineering process, not a named CAD program.
+- simulator (×1): not an answer: A generic category of software rather than a named CAD program.
+- software (×1): not an answer: A generic term for computer programs, not a named CAD program.
+- solid modeling (×1): not an answer: A 3D modeling technique rather than a specific CAD program.
+- steel detailing (×1): not an answer: An engineering discipline/process, not a CAD program.
+- synthesis (×1): not an answer: A generic EDA concept rather than a named CAD program.
+- talk page (×1): not an answer: A wiki discussion page, not a CAD program.
+- technology nodes (×1): not an answer: Semiconductor manufacturing process generations, not a CAD program.
+- timing violation (×1): not an answer: A digital circuit timing issue, not a CAD program.
+- transcluded (×1): not an answer: A document-inclusion term, not a CAD program.
+- transistors (×1): not an answer: Electronic components, not a CAD program.
+- trial and error (×1): not an answer: A general problem-solving method, not a CAD program.
+- tscircuit (×1): **to the Inbox** as tscircuit (heisenbug): An open-source TypeScript/React framework for designing schematics and PCBs.
+- verifiably mention (×1): not an answer: A phrase, not a CAD program.
+- verifying (×1): not an answer: A general action/process, not a CAD program.
+- very-large-scale integration (×1): not an answer: A semiconductor integration technology, not a CAD program.
+- x b (×1): not an answer: Not a recognized CAD program.
+- x t (×1): not an answer: Refers to the Parasolid .x_t file format rather than a CAD program.

@@ -1,0 +1,185 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## dynamic-programming-problem · Name a dynamic programming problem
+- 10.1016/j.scico.2003.12.005 · ×1
+- 10.1090/S0002-9904-1954-09848-8 · ×1
+- @GeeksforGeeks · ×1
+- AI · ×1
+- About Us · ×1
+- Affine scaling · ×1
+- Aptitude · ×1
+- Array · ×1
+- Barrier methods · ×1
+- Basis- · ×1
+- Basis- exchange · ×1
+- Bellman · ×1
+- Berndt–Hall–Hall–Hausman · ×1
+- Binary search · ×1
+- Blogs · ×1
+- BnF data · ×1
+- Borůvka · ×1
+- Broyden–Fletcher–Goldfarb–Shanno · ×1
+- C++ · ×1
+- C++ Tutorial · ×1
+- CS Subjects · ×1
+- Charles DeLisi · ×1
+- Chart · ×1
+- Cheatsheet · ×1
+- Common Lisp · ×1
+- Company · ×1
+- Cormen · ×1
+- Courses · ×1
+- DSA · ×1
+- DSA C++ · ×1
+- Data Science · ×1
+- Data structures · ×1
+- Davidon–Fletcher–Powell · ×1
+- DevOps · ×1
+- DevOps & Cloud · ×1
+- Dinic · ×1
+- Dynamic problem · ×1
+- Earley · ×1
+- Examples · ×1
+- Explore · ×1
+- Fenwick tree · ×1
+- Fold · ×1
+- France · ×1
+- GATE · ×1
+- General · ×1
+- GfG 160 · ×1
+- Graph · ×1
+- Graph traversal · ×1
+- Greedy · ×1
+- Hanoi · ×1
+- Hash function · ×1
+- Hash table · ×1
+- Heap · ×1
+- Hill climbing · ×1
+- Interior point · ×1
+- Interview Prep · ×1
+- Israel · ×1
+- Japan · ×1
+- Java · ×1
+- Job-A-Thon · ×1
+- Kruskal · ×1
+- LR Simple · ×1
+- Left corner · ×1
+- Legal · ×1
+- Levenberg–Marquardt · ×1
+- Line search · ×1
+- Linear · ×1
+- Linked list · ×1
+- Local search · ×1
+- Lucas · ×1
+- Minimax · ×1
+- Mirror · ×1
+- Mixed · ×1
+- Nation Skill Up · ×1
+- Network flows · ×1
+- Newton's method · ×1
+- OOP · ×1
+- Online · ×1
+- Other · ×1
+- Other methods · ×1
+- POTD · ×1
+- Parse tree · ×1
+- Penalty methods · ×1
+- Perl · ×1
+- Powell's method · ×1
+- Prim · ×1
+- Projects · ×1
+- Prolog · ×1
+- Puzzles · ×1
+- Python · ×1
+- Queue · ×1
+- Quizzes · ×1
+- Related topics · ×1
+- Richard Bellman · ×1
+- Rivest · ×1
+- STL · ×1
+- STL 3 min read · ×1
+- Scheme · ×1
+- Segment tree · ×1
+- Shortest path · ×1
+- Simple · ×1
+- Sorting · ×1
+- Soviet Union · ×1
+- Spain · ×1
+- Stack · ×1
+- Stein · ×1
+- Stokey · ×1
+- String · ×1
+- String-searching · ×1
+- Sweep line · ×1
+- System Design · ×1
+- Tabu search · ×1
+- Tail recursive · ×1
+- Tower of Hanoi · ×1
+- Tree · ×1
+- Trie · ×1
+- Trust region · ×1
+- Tutorials · ×1
+- U.S. English · ×1
+- United States · ×1
+- Videos · ×1
+- WASP · ×1
+- Wayback Machine · ×1
+- Web Development · ×1
+- Web Technology · ×1
+- Wilson · ×1
+- Wrapping · ×1
+- Yale LUX · ×1
+- adding citations to reliable sources · ×1
+- algorithms · ×1
+- array · ×1
+- backtracking · ×1
+- brute force · ×1
+- call-by-name · ×1
+- call-by-need · ×1
+- capital · ×1
+- capital stock · ×1
+- category · ×1
+- checkerboard · ×1
+- citation · ×1
+- citation needed · ×1
+- cite · ×1
+- control theory · ×1
+- cost function · ×1
+- cut · ×1
+- discounts · ×1
+- doi · ×1
+- economics · ×1
+- engineering · ×1
+- exchange · ×1
+- fib · ×1
+- genetics · ×1
+- hashtable · ×1
+- heuristics · ×1
+- map · ×1
+- mathematical optimization · ×1
+- matrix multiplication algorithm · ×1
+- memoization · ×1
+- memoize · ×1
+- mergesort · ×1
+- methods · ×1
+- nucleosome · ×1
+- partial differential equation · ×1
+- protein folding · ×1
+- puzzle · ×1
+- quadratic · ×1
+- quicksort · ×1
+- recursion · ×1
+- recursive · ×1
+- referentially transparent · ×1
+- removed · ×1
+- sequence of edits with the lowest total cost · ×1
+- sources · ×1
+- state · ×1
+- tabled · ×1
+- the original · ×1
+- tree · ×1
+- utility · ×1
+- ⁠ p i − 1 ⁠ is the row dimension of matrix i, · ×1
+- ⁠ p j ⁠ is the column dimension of matrix j · ×1
+- ⁠ p k ⁠ is the column dimension of matrix k, · ×1
+

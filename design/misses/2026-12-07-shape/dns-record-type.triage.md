@@ -1,0 +1,500 @@
+# Missed-guess triage: dns-record-type.md (2026-12-07)
+
+## dns-record-type · Name a DNS record type
+
+- *.ext (×1): not an answer: A wildcard file pattern, not a DNS record type.
+- 0x0 (×1): not an answer: TYPE 0 is reserved in the IANA registry, so it names no record type.
+- 0x0000 (×1): not an answer: TYPE 0 is reserved in the IANA registry, so it names no record type.
+- 0x0001 (×1): the model's name 'A' is already in the bank: TYPE 1 is the registered number for the A record.
+- 0x0002 (×1): the model's name 'NS' is already in the bank: TYPE 2 is the registered number for the NS record.
+- 0x0003 (×1): the model's name 'MD' is already in the bank: TYPE 3 is the registered number for the obsolete MD record.
+- 0x0003-0xFFFE (×1): not an answer: A range of TYPE numbers, not a single record type.
+- 0x0004-0x003F (×1): not an answer: A range of TYPE numbers, not a single record type.
+- 0x0040 (×1): the model's name 'SVCB' is already in the bank: TYPE 64 is the registered number for the SVCB record.
+- 0x0040-0xF7FF (×1): not an answer: A range of TYPE numbers, not a single record type.
+- 0x0041 (×1): the model's name 'HTTPS' is already in the bank: TYPE 65 is the registered number for the HTTPS record.
+- 0x0042 (×1): not an answer: TYPE 66 is unassigned in the IANA registry.
+- 0x0043 (×1): not an answer: TYPE 67 is unassigned in the IANA registry.
+- 0x0044-0xF7FF (×1): not an answer: A range of TYPE numbers, not a single record type.
+- 0x1 (×1): the model's name 'A' is already in the bank: TYPE 1 is the registered number for the A record.
+- 0x2 (×1): the model's name 'NS' is already in the bank: TYPE 2 is the registered number for the NS record.
+- 0x3 (×1): the model's name 'MD' is already in the bank: TYPE 3 is the registered number for the obsolete MD record.
+- 0x4 (×1): the model's name 'MF' is already in the bank: TYPE 4 is the registered number for the obsolete MF record.
+- 0x5 (×1): the model's name 'CNAME' is already in the bank: TYPE 5 is the registered number for the CNAME record.
+- 0xF800-0xFBFF (×1): not an answer: A range of unassigned TYPE numbers, not a record type.
+- 0xFC00-0xFFFF (×1): not an answer: A range of TYPE numbers, not a single record type.
+- 0xFFFF (×1): not an answer: TYPE 65535 is reserved in the IANA registry.
+- 0xd098ea5e (×1): not an answer: Exceeds the 16-bit TYPE range, so it cannot be a registered record type.
+- AFSDB RR Subtype (×1): not an answer: This names a subtype field of the AFSDB record, not a record type.
+- AI 고지 사항 (×1): not an answer: Korean for 'AI notice', which is not a DNS record type.
+- AMTRELAY/amtrelay-completed-template (×1): not an answer: AMTRELAY is a real RR type (RFC 8777), but this guess carries pasted template page text.
+- ARPA Registry (×1): not an answer: A registry or zone name, not a resource record type.
+- AVC/avc-completed-template (×1): not an answer: AVC is a real registered RR type (258), but this guess carries pasted template page text.
+- About (×1): not an answer: A generic web page label, not a record type.
+- About Us (×1): not an answer: A website page label, not a record type.
+- About docs.rs (×1): not an answer: A documentation site page label, not a record type.
+- Abuse Information (×1): not an answer: A concept for abuse contacts, not a DNS record type.
+- Archive (×1): not an answer: A generic page or menu label, not a record type.
+- BRID/brid-completed-template (×1): not an answer: The core name may be a registered type, but this guess carries pasted template page text.
+- Badges (×1): not an answer: A UI or page term, not a record type.
+- Bit (×1): not an answer: A unit of data, not a DNS record type.
+- Bit 0 (×1): not an answer: A bit position from a flags field, not a record type.
+- Bit 1 (×1): not an answer: A bit position from a flags field, not a record type.
+- Bit 2 (×1): not an answer: A bit position from a flags field, not a record type.
+- Bit 3-15 (×1): not an answer: A range of bit positions, not a record type.
+- Build queue (×1): not an answer: A build-system concept, not a DNS record type.
+- Builds (×1): not an answer: A build-system term, not a DNS record type.
+- CAA/caa-completed-template (×1): not an answer: CAA is a real RR type (257), but this guess carries pasted template page text.
+- CDS/cds-completed-template (×1): not an answer: CDS is a real RR type (59), but this guess carries pasted template page text.
+- CLA/cla-completed-template (×1): **to the Inbox** (judge unsure) as CLA/cla-completed-template (heisenbug): I do not recognise CLA as a registered RR type, and the template suffix is page text.
+- Child Synchronization (×1): not an answer: A concept behind CSYNC, not the record type name itself.
+- Cisco CIE DNS team (×1): not an answer: A team name, not a record type.
+- Clippy Documentation (×1): not an answer: A Rust linter documentation page, not a DNS record type.
+- Cloudflare (×1): not an answer: A company name, not a record type.
+- Constant/value (×1): not an answer: A programming or documentation label, not a record type.
+- Contact URI Schemes (×1): not an answer: This is an IANA registry of URI schemes, not a DNS record type.
+- Crate (×1): not an answer: Crate is a Rust package unit, not a DNS record type.
+- DHCID RR Digest Type Codes (×1): not an answer: This is an IANA sub-registry of digest type codes, not a record type.
+- DHCID RR Identifier Type Codes (×1): not an answer: This is an IANA sub-registry of identifier type codes, not a record type.
+- DNS CLASSes (×1): not an answer: This is the IANA registry of DNS classes, not a record type.
+- DNS Catalog Zones Properties (×1): not an answer: This is an IANA registry of catalog zone properties, not a record type.
+- DNS EDNS0 Option Codes (×1): not an answer: This is an IANA registry of EDNS0 option codes, not a record type.
+- DNS Header Flags (×1): not an answer: Header flags are message fields, not record types.
+- DNS Label Types (×1): not an answer: This is an IANA registry of label types, not a record type.
+- DNS OpCodes (×1): not an answer: Opcodes are message header fields, not record types.
+- DNS RCODEs (×1): not an answer: Response codes are message header values, not record types.
+- DNS Resolver Information Keys (×1): not an answer: This is an IANA registry of resolver information keys, not a record type.
+- DNS Server Cookie Methods (×1): not an answer: This is a registry-style heading, not a record type.
+- DNS-over-QUIC Error Codes (×1): not an answer: This is an error code registry, not a record type.
+- DNSBLs (×1): not an answer: DNS blocklists are a service concept, not a record type.
+- DNS_TYPE_NSEC3PARAM 0x0033 (×1): the model's name 'NSEC3PARAM' is already in the bank: NSEC3PARAM is a registered RR type (TYPE 51, 0x0033) in the IANA DNS parameters registry.
+- DOA/doa-completed-template (×1): not an answer: This is an IANA registration template slug, not a record type name.
+- DPRIVE working group (×1): not an answer: This is an IETF working group, not a record type.
+- DSO Type Codes (×1): not an answer: This is an IANA registry of DSO type codes, not a record type.
+- DSYNC/dsync-completed-template (×1): not an answer: This is copied IANA template page text, not a bare record type name.
+- Decimal (×1): not an answer: Decimal is a numeric format, not a DNS record type.
+- Delegates (×1): not an answer: Delegates are a programming construct, not a DNS record type.
+- Digest Type Code (×1): not an answer: This describes DS digest type codes, a field rather than a record type.
+- Docs.rs (×1): not an answer: Docs.rs is a documentation website for Rust crates, not a DNS record type.
+- Documentation (×1): not an answer: Documentation is a generic term, not a DNS record type.
+- Domain Names (×1): not an answer: Title of RFC 1035, a specification document, not a record type.
+- Domains (×1): not an answer: A generic term for DNS zones or names, not a registered record type.
+- Donald E. Eastlake (×1): not an answer: A person and RFC author, not a record type.
+- Download (×1): not an answer: A generic word with no DNS record type meaning.
+- EDNS Header Flags (×1): not an answer: An IANA registry of header flags, not a resource record type.
+- EDNS version Number (×1): not an answer: An EDNS field or registry, not a resource record type.
+- EUI48/eui48-completed-template (×1): the model's name 'EUI48' is already in the bank: EUI48 is a registered DNS RR type (TYPE 108) from RFC 7043.
+- EUI64/eui64-completed-template (×1): the model's name 'EUI64' is already in the bank: EUI64 is a registered DNS RR type (TYPE 109) from RFC 7043.
+- EXTRA-TEXT JSON Names (×1): not an answer: An IANA registry of extended DNS error fields, not a record type.
+- Expert Review (×1): not an answer: An IANA registration policy, not a record type.
+- Extended DNS Error Codes (×1): not an answer: An IANA registry of error codes, not a record type.
+- Extended DNS Sub-Error Codes (×1): not an answer: An IANA registry of sub-error codes, not a record type.
+- FQDN (×1): not an answer: Fully Qualified Domain Name is a concept, not a record type.
+- Feature flags (×1): not an answer: A generic software concept with no DNS record type meaning.
+- Frederico A C Neves (×1): not an answer: A person and RFC author, not a record type.
+- HHIT/hhit-completed-template (×1): the model's name 'HHIT' is already in the bank: HHIT is a registered DNS RR type in the IANA DNS parameters registry, from the HIP DNS extensions.
+- HTTPS/https-completed-template (×1): the model's name 'HTTPS' is already in the bank: HTTPS is a registered DNS RR type (TYPE 65) defined in RFC 9460.
+- Hide files (×1): not an answer: A file-manager action, not a DNS record type.
+- Hugo Salgado (×1): not an answer: A person, not a record type.
+- IDN Repository (×1): not an answer: An IANA registry of internationalised domain name tables, not a record type.
+- IETF Review (×1): not an answer: An IANA registration policy, not a record type.
+- ILNP/l32-completed-template (×1): the model's name 'L32' is already in the bank: L32 is a registered DNS RR type (TYPE 105) from the ILNP specification in RFC 6742.
+- ILNP/l64-completed-template (×1): the model's name 'L64' is already in the bank: L64 is a registered DNS RR type (TYPE 106) from the ILNP specification in RFC 6742.
+- ILNP/lp-completed-template (×1): the model's name 'LP' is already in the bank: LP is a registered DNS RR type (TYPE 107) from the ILNP specification in RFC 6742.
+- ILNP/nid-completed-template (×1): the model's name 'NID' is already in the bank: NID is a registered DNS RR type (TYPE 104) from the ILNP specification in RFC 6742.
+- INT Registry (×1): not an answer: Not a DNS record type; it reads as a registry organisation, not a TYPE.
+- IPN/ipn-completed-template (×1): not an answer: Page text from an IANA registry template link, not a record type.
+- IPsec (×1): not an answer: A protocol suite; the related record is IPSECKEY, but IPsec itself is not a DNS record type.
+- IPv4 (×1): not an answer: An IP version, not a DNS record type; the matching record is A.
+- IPv6 (×1): not an answer: An IP version, not a DNS record type; the matching record is AAAA.
+- ISO/iso-completed-template (×1): not an answer: Page text from an IANA registry template link, not a record type.
+- Identifier Type Code (×1): not an answer: A column heading from the IANA registry table, not a record type.
+- JSON Name (×1): not an answer: A column heading from the IANA registry table, not a record type.
+- Jim Reid (×1): not an answer: A person (DNS author), not a record type.
+- Johan Stenstam (×1): not an answer: A person (DNS author), not a record type.
+- Licensing Terms (×1): not an answer: Page text from the IANA registry, not a record type.
+- Metadata (×1): not an answer: A generic term, not a named DNS record type.
+- Michael Patton (×1): not an answer: A person, not a record type.
+- NINFO/ninfo-completed-template (×1): not an answer: Page text from an IANA registry template link; the record NINFO itself is real but this entry is not.
+- NXNAME/nxname-completed-template (×1): not an answer: Page text from an IANA registry template link, not a record type.
+- N_a (×1): not an answer: No DNS record type matches this string.
+- N_a6 (×1): the model's name 'A6' is already in the bank: Matches the registered but obsolete A6 record type (TYPE 38) with the stray N_ prefix removed.
+- N_aaaa (×1): the model's name 'AAAA' is already in the bank: The IPv6 address record AAAA (TYPE 28), with the stray N_ prefix removed.
+- N_afsdb (×1): the model's name 'AFSDB' is already in the bank: The AFS database location record AFSDB (TYPE 18), with the stray N_ prefix removed.
+- N_amtrelay (×1): the model's name 'AMTRELAY' is already in the bank: The AMT relay discovery record AMTRELAY (TYPE 260), with the stray N_ prefix removed.
+- N_any (×1): **to the Inbox** as ANY (npe): The ANY query type (TYPE 255) in the registry, with the stray N_ prefix removed.
+- N_apl (×1): the model's name 'APL' is already in the bank: The address prefix list record APL (TYPE 42), with the stray N_ prefix removed.
+- N_atma (×1): the model's name 'ATMA' is already in the bank: The obsolete ATM address record ATMA (TYPE 34), with the stray N_ prefix removed.
+- N_axfr (×1): **to the Inbox** as AXFR (leak): The zone transfer query type AXFR (TYPE 252), with the stray N_ prefix removed.
+- N_brid (×1): the model's name 'BRID' is already in the bank: I cannot confirm a registered BRID TYPE number in the IANA DNS registry, so a reviewer should check.
+- N_caa (×1): the model's name 'CAA' is already in the bank: CAA is a registered DNS record type (TYPE 257, RFC 8659) for certificate authority authorization.
+- N_cdnskey (×1): the model's name 'CDNSKEY' is already in the bank: CDNSKEY is a registered DNS record type (TYPE 60, RFC 7344) for child DNSSEC key publication.
+- N_cds (×1): the model's name 'CDS' is already in the bank: CDS is a registered DNS record type (TYPE 59, RFC 7344) for child DS delegation signer data.
+- N_cert (×1): the model's name 'CERT' is already in the bank: CERT is a registered DNS record type (TYPE 37, RFC 4398) for storing certificates in DNS.
+- N_cla (×1): not an answer: CLA is not a registered DNS record type in the IANA DNS parameters registry.
+- N_cname (×1): the model's name 'CNAME' is already in the bank: CNAME is a registered DNS record type (TYPE 5, RFC 1035) for canonical name aliases.
+- N_csync (×1): the model's name 'CSYNC' is already in the bank: CSYNC is a registered DNS record type (TYPE 62, RFC 7477) for child-to-parent synchronization.
+- N_dhcid (×1): the model's name 'DHCID' is already in the bank: DHCID is a registered DNS record type (TYPE 49, RFC 4701) for DHCP client identifier data.
+- N_dname (×1): the model's name 'DNAME' is already in the bank: DNAME is a registered DNS record type (TYPE 39, RFC 6672) for delegating a subtree name.
+- N_dnskey (×1): the model's name 'DNSKEY' is already in the bank: DNSKEY is a registered DNS record type (TYPE 48, RFC 4034) for public keys in DNSSEC.
+- N_ds (×1): the model's name 'DS' is already in the bank: DS is a registered DNS record type (TYPE 43, RFC 4034) for delegation signer data in DNSSEC.
+- N_dsync (×1): the model's name 'DSYNC' is already in the bank: DSYNC is a registered DNS record type (TYPE 66, RFC 9859) for signalling synchronization endpoints.
+- N_eid (×1): the model's name 'EID' is already in the bank: EID is a registered DNS record type (TYPE 31) for endpoint identifiers, from the IANA DNS parameters registry.
+- N_gpos (×1): the model's name 'GPOS' is already in the bank: GPOS is a registered DNS record type (TYPE 27, RFC 1712) for geographical position.
+- N_hhit (×1): the model's name 'HHIT' is already in the bank: I do not recognise HHIT as a registered DNS record type, so it needs review.
+- N_hinfo (×1): the model's name 'HINFO' is already in the bank: HINFO is a registered DNS record type (TYPE 13, RFC 1035) for host information.
+- N_hip (×1): the model's name 'HIP' is already in the bank: HIP is a registered DNS record type (TYPE 55, RFC 8005) for Host Identity Protocol data.
+- N_https (×1): the model's name 'HTTPS' is already in the bank: HTTPS is a registered DNS record type (TYPE 65, RFC 9460) for HTTPS service binding.
+- N_ipn (×1): not an answer: IPN is not a registered DNS record type in the IANA DNS parameters registry.
+- N_ipseckey (×1): the model's name 'IPSECKEY' is already in the bank: IPSECKEY is a registered DNS record type (TYPE 45, RFC 4025) for IPsec keying material.
+- N_isdn (×1): the model's name 'ISDN' is already in the bank: ISDN is a registered DNS record type (TYPE 20, RFC 1183) for ISDN address data.
+- N_ixfr (×1): **to the Inbox** as IXFR (leak): IXFR is a registered DNS query type (TYPE 251, RFC 1995) for incremental zone transfer.
+- N_key (×1): the model's name 'KEY' is already in the bank: KEY is a registered DNS record type (TYPE 25, RFC 2535) for public keys.
+- N_kx (×1): the model's name 'KX' is already in the bank: KX is a registered DNS record type (TYPE 36, RFC 2230) for key exchanger data.
+- N_l32 (×1): the model's name 'L32' is already in the bank: L32 is a registered DNS record type (TYPE 105, RFC 6742) for 32-bit locator values in ILNP.
+- N_l64 (×1): the model's name 'L64' is already in the bank: L64 is a registered DNS type (105) for 64-bit locator records, per RFC 6742.
+- N_loc (×1): the model's name 'LOC' is already in the bank: LOC is a registered DNS type (29) for geographic location, per RFC 1876.
+- N_lp (×1): the model's name 'LP' is already in the bank: LP is a registered DNS type (107) for line-printer-style locator pointers, per RFC 6742.
+- N_maila (×1): **to the Inbox** as MAILA (heisenbug): MAILA is an obsolete registered DNS type (254) for mail agent records, per RFC 1035.
+- N_mailb (×1): **to the Inbox** as MAILB (heisenbug): MAILB is an obsolete registered DNS type (253) for mailbox records, per RFC 1035.
+- N_mb (×1): the model's name 'MB' is already in the bank: MB is an obsolete registered DNS type (7) for mailbox records, per RFC 1035.
+- N_md (×1): the model's name 'MD' is already in the bank: MD is an obsolete registered DNS type (3) for mail destination, per RFC 1035.
+- N_mf (×1): the model's name 'MF' is already in the bank: MF is an obsolete registered DNS type (4) for mail forwarder, per RFC 1035.
+- N_mg (×1): the model's name 'MG' is already in the bank: MG is an obsolete registered DNS type (8) for mail group members, per RFC 1035.
+- N_minfo (×1): the model's name 'MINFO' is already in the bank: MINFO is a registered DNS type (14) for mailbox information, per RFC 1035.
+- N_mr (×1): the model's name 'MR' is already in the bank: MR is an obsolete registered DNS type (9) for mail rename, per RFC 1035.
+- N_mx (×1): the model's name 'MX' is already in the bank: MX is a registered DNS type (15) for mail exchange, per RFC 1035.
+- N_naptr (×1): the model's name 'NAPTR' is already in the bank: NAPTR is a registered DNS type (35) for naming authority pointers, per RFC 3403.
+- N_nid (×1): the model's name 'NID' is already in the bank: NID is a registered DNS type (104) for node identifiers, per RFC 6742.
+- N_nimloc (×1): the model's name 'NIMLOC' is already in the bank: NIMLOC is a registered DNS type (32) from the NIMROD locator experiments, listed in the IANA registry.
+- N_ninfo (×1): the model's name 'NINFO' is already in the bank: NINFO is a registered DNS type (56) for zone status information.
+- N_ns (×1): the model's name 'NS' is already in the bank: NS is a registered DNS type (2) for name server delegation, per RFC 1035.
+- N_nsap (×1): the model's name 'NSAP' is already in the bank: NSAP is a registered DNS type (22) for OSI network service access point addresses, per RFC 1706.
+- N_nsapptr (×1): the model's name 'NSAP-PTR' is already in the bank: NSAP-PTR is a registered DNS type (23) for reverse NSAP lookups, per RFC 1706.
+- N_nsec (×1): the model's name 'NSEC' is already in the bank: NSEC is a registered DNS type (47) for authenticated denial of existence, per RFC 4034.
+- N_nsec3 (×1): the model's name 'NSEC3' is already in the bank: NSEC3 is a registered DNS type (50) for hashed denial of existence, per RFC 5155.
+- N_nsec3param (×1): the model's name 'NSEC3PARAM' is already in the bank: NSEC3PARAM is a registered DNS type (51) for NSEC3 zone parameters, per RFC 5155.
+- N_null (×1): the model's name 'NULL' is already in the bank: NULL is a registered DNS type (10) for experimental null data, per RFC 1035.
+- N_nxname (×1): the model's name 'NXNAME' is **in the Inbox only: still rejected in play**: NXNAME is a registered DNS type (128) used as a pseudo-record for nonexistent names, in the IANA registry.
+- N_nxt (×1): the model's name 'NXT' is already in the bank: NXT is an obsolete registered DNS type (30) for next-name denial, per RFC 2535.
+- N_openpgpkey (×1): the model's name 'OPENPGPKEY' is already in the bank: OPENPGPKEY is registered as TYPE 61 in the IANA DNS parameters registry (RFC 7929).
+- N_opt (×1): the model's name 'OPT' is already in the bank: OPT is registered as TYPE 41 in the IANA registry (RFC 6891, EDNS0 pseudo-record).
+- N_ptr (×1): the model's name 'PTR' is already in the bank: PTR is registered as TYPE 12 in the IANA registry (RFC 1035).
+- N_px (×1): the model's name 'PX' is already in the bank: PX is registered as TYPE 26 in the IANA registry (RFC 2163, X.400 mapping).
+- N_resinfo (×1): the model's name 'RESINFO' is already in the bank: RESINFO is registered as TYPE 259 in the IANA registry (RFC 9606).
+- N_rkey (×1): the model's name 'RKEY' is already in the bank: RKEY is registered as TYPE 57 in the IANA registry.
+- N_rp (×1): the model's name 'RP' is already in the bank: RP is registered as TYPE 17 in the IANA registry (RFC 1183, responsible person).
+- N_rrsig (×1): the model's name 'RRSIG' is already in the bank: RRSIG is registered as TYPE 46 in the IANA registry (RFC 4034, DNSSEC).
+- N_rt (×1): the model's name 'RT' is already in the bank: RT is registered as TYPE 21 in the IANA registry (RFC 1183, route through).
+- N_sig (×1): the model's name 'SIG' is already in the bank: SIG is registered as TYPE 24 in the IANA registry (RFC 2535, the older DNSSEC signature type).
+- N_sink (×1): the model's name 'SINK' is already in the bank: SINK is registered as TYPE 40 in the IANA registry (the Kitterman sink record draft).
+- N_smimea (×1): the model's name 'SMIMEA' is already in the bank: SMIMEA is registered as TYPE 53 in the IANA registry (RFC 8162).
+- N_soa (×1): the model's name 'SOA' is already in the bank: SOA is registered as TYPE 6 in the IANA registry (RFC 1035, start of authority).
+- N_srv (×1): the model's name 'SRV' is already in the bank: SRV is registered as TYPE 33 in the IANA registry (RFC 2782, service locator).
+- N_sshfp (×1): the model's name 'SSHFP' is already in the bank: SSHFP is registered as TYPE 44 in the IANA registry (RFC 4255, SSH key fingerprints).
+- N_svcb (×1): the model's name 'SVCB' is already in the bank: SVCB is registered as TYPE 64 in the IANA registry (RFC 9460, service binding).
+- N_talink (×1): the model's name 'TALINK' is already in the bank: TALINK is registered as TYPE 58 in the IANA registry (historical trust anchor link).
+- N_tlsa (×1): the model's name 'TLSA' is already in the bank: TLSA is registered as TYPE 52 in the IANA registry (RFC 6698, DANE).
+- N_txt (×1): the model's name 'TXT' is already in the bank: TXT is registered as TYPE 16 in the IANA registry (RFC 1035).
+- N_wallet (×1): the model's name 'WALLET' is already in the bank: WALLET is registered as TYPE 262 in the IANA registry.
+- N_wks (×1): the model's name 'WKS' is already in the bank: WKS is registered as TYPE 11 in the IANA registry (RFC 1035, well-known services).
+- N_x25 (×1): the model's name 'X25' is already in the bank: X25 is registered as TYPE 19 in the IANA registry (RFC 1183).
+- N_zonemd (×1): the model's name 'ZONEMD' is already in the bank: ZONEMD is registered as TYPE 63 in the IANA registry (RFC 8976).
+- Name (×1): not an answer: Name is a plain word, not a registered DNS record type.
+- Net.DNSBase.Internal.Nat16 (×1): not an answer: This is a code identifier, not a DNS record type in the IANA registry.
+- Net.DNSBase.Internal.Present (×1): not an answer: This is a software module path, not a DNS resource record type.
+- Net.DNSBase.Internal.RRTYPE (×1): not an answer: This is a module path that names a code namespace, not a registered RR type.
+- Net.DNSBase.Internal.Util (×1): not an answer: This is a module path for a utility namespace, not a DNS record type.
+- News (×1): not an answer: This is an ordinary word with no DNS record type meaning.
+- Number (×1): not an answer: This is a generic word, not a registered DNS record type.
+- Number Registries (×1): not an answer: This is a section heading on the IANA site, not a record type.
+- Number Resources (×1): not an answer: This is a generic IANA-related phrase, not a DNS record type.
+- Numbers (×1): not an answer: This is a generic word, not a registered DNS record type.
+- OPENPGPKEY/openpgpkey-completed-template (×1): not an answer: This is an IANA registration template name; the actual type is OPENPGPKEY, but the guess is page text.
+- Ondřej Surý (×1): not an answer: This is a person's name, not a DNS record type.
+- OpCode (×1): not an answer: The OpCode is a header field in DNS messages, not a resource record type.
+- Otto Moerbeek (×1): not an answer: This is a person's name, not a DNS record type.
+- Paul Hoffman (×1): not an answer: This is a person's name, not a DNS record type.
+- Performance (×1): not an answer: This is a generic word, not a DNS record type.
+- Peter Thomassen (×1): not an answer: This is a person's name, not a DNS record type.
+- Petr Špaček (×1): not an answer: This is a person's name, not a DNS record type.
+- Platform (×1): not an answer: This is a generic word, not a DNS record type.
+- Platform i686-unknown-linux-gnu (×1): not an answer: This is a compiler target triple, not a DNS record type.
+- Presentable (×1): not an answer: This is an ordinary word with no DNS record type meaning.
+- Private use (×1): not an answer: This is an IANA section name for unassigned values, not a record type.
+- Property Prefix (×1): not an answer: This is not a DNS record type.
+- Protocol Registries (×1): not an answer: This is an IANA registry heading, not a record type.
+- Protocols (×1): not an answer: This is a generic word, not a DNS record type.
+- Public Technical Identifiers (×1): not an answer: This is an IANA-related phrase, not a DNS record type.
+- RESINFO/resinfo-completed-template (×1): not an answer: This is an IANA registration template name; the actual type is RESINFO, but the guess is page text.
+- RFC 1002 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 10023 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 10029 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 1035 (×1): not an answer: RFC 1035 is the document defining DNS, not a single record type.
+- RFC 1183 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 1706 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 1712 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 1876 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 1995 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 1996 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2136 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2163 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2230 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2434 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2535 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2536 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2539 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2673 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2782 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2874 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2930 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 2931 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 3110 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 3123 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 3225 (×1): not an answer: An RFC number names a document, not a record type.
+- RFC 3226 (×1): not an answer: RFC 3226 covers DNSSEC and IPv6 message size requirements and defines no record type.
+- RFC 3363 (×1): not an answer: RFC 3363 is a historic clarification of internet name representation and defines no record type.
+- RFC 3364 (×1): not an answer: RFC 3364 discusses trade-offs for internationalized domain names and defines no record type.
+- RFC 3403 (×1): the model's name 'NAPTR' is already in the bank: RFC 3403 defines the NAPTR resource record, registered as type 35.
+- RFC 3425 (×1): not an answer: RFC 3425 obsoletes the IQUERY operation and defines no record type.
+- RFC 3596 (×1): the model's name 'AAAA' is already in the bank: RFC 3596 defines the AAAA record for IPv6 addresses, registered as type 28.
+- RFC 3755 (×1): not an answer: RFC 3755 concerns legacy resolver compatibility for DS and defines no new record type.
+- RFC 3921 (×1): not an answer: RFC 3921 is the XMPP instant messaging and presence specification, not a DNS document.
+- RFC 3966 (×1): not an answer: RFC 3966 specifies the tel URI scheme for telephone numbers, not DNS.
+- RFC 4025 (×1): the model's name 'IPSECKEY' is already in the bank: RFC 4025 defines the IPSECKEY record for storing IPsec keying material, registered as type 45.
+- RFC 4034 (×1): the model's name 'DNSKEY' is already in the bank: RFC 4034 defines the DNSSEC record types DNSKEY, RRSIG, NSEC and DS.
+- RFC 4035 (×1): not an answer: RFC 4035 specifies DNSSEC protocol modifications and defines no new record type.
+- RFC 4255 (×1): the model's name 'SSHFP' is already in the bank: RFC 4255 defines the SSHFP record for publishing SSH key fingerprints, registered as type 44.
+- RFC 4340 (×1): not an answer: RFC 4340 specifies the Datagram Congestion Control Protocol (DCCP), not DNS.
+- RFC 4386 (×1): **to the Inbox** (judge unsure) as RFC 4386 (heisenbug): I do not reliably recall what RFC 4386 covers, so a reviewer should check whether it defines a DNS record type.
+- RFC 4398 (×1): the model's name 'CERT' is already in the bank: RFC 4398 defines the CERT record for storing certificates in DNS, registered as type 37.
+- RFC 4431 (×1): the model's name 'DLV' is already in the bank: RFC 4431 defines the DNSSEC Lookaside Validation (DLV) record, registered as type 32769.
+- RFC 4701 (×1): the model's name 'DHCID' is already in the bank: RFC 4701 defines the DHCID resource record for encoding DHCP information, registered as type 49.
+- RFC 4949 (×1): not an answer: RFC 4949 is the Internet Security Glossary and is not a DNS document.
+- RFC 5001 (×1): not an answer: RFC 5001 defines the NSID EDNS option, which is not a resource record type.
+- RFC 5026 (×1): **to the Inbox** (judge unsure) as RFC 5026 (heisenbug): I cannot confidently recall RFC 5026's subject, so a reviewer should check whether it defines a DNS record type.
+- RFC 5155 (×1): the model's name 'NSEC3' is already in the bank: RFC 5155 defines the NSEC3 and NSEC3PARAM DNSSEC record types, registered as types 50 and 51.
+- RFC 5198 (×1): not an answer: RFC 5198 specifies the Unicode format for network interchange and is not a DNS document.
+- RFC 5509 (×1): **to the Inbox** (judge unsure) as RFC 5509 (heisenbug): I cannot confidently recall RFC 5509's subject, so a reviewer should check whether it defines a DNS record type.
+- RFC 5518 (×1): **to the Inbox** (judge unsure) as RFC 5518 (heisenbug): I cannot confidently recall RFC 5518's subject, so a reviewer should check whether it defines a DNS record type.
+- RFC 5646 (×1): not an answer: RFC 5646 is about language tags, not a DNS record type.
+- RFC 5864 (×1): not an answer: RFC 5864 covers DNS SRV records for AFS and defines no new record type.
+- RFC 5901 (×1): **to the Inbox** (judge unsure) as RFC 5901 (heisenbug): I cannot confirm what RFC 5901 defines or whether it introduces a record type.
+- RFC 5936 (×1): not an answer: RFC 5936 specifies the AXFR zone transfer mechanism, not a record type.
+- RFC 6068 (×1): not an answer: RFC 6068 defines the mailto URI scheme, not a DNS record type.
+- RFC 6118 (×1): **to the Inbox** (judge unsure) as RFC 6118 (heisenbug): I cannot confirm the subject of RFC 6118 or whether it defines a record type.
+- RFC 6315 (×1): **to the Inbox** (judge unsure) as RFC 6315 (heisenbug): I cannot confirm the subject of RFC 6315 or whether it defines a record type.
+- RFC 6376 (×1): not an answer: RFC 6376 specifies DKIM, which publishes keys in TXT records and defines no new type.
+- RFC 6563 (×1): **to the Inbox** (judge unsure) as RFC 6563 (heisenbug): I cannot confirm the subject of RFC 6563 or whether it defines a record type.
+- RFC 6672 (×1): the model's name 'DNAME' is already in the bank: RFC 6672 updates the DNAME record type, which is registered as type 39; reviewer to decide whether an RFC citation counts.
+- RFC 6698 (×1): the model's name 'TLSA' is already in the bank: RFC 6698 defines the TLSA record type (type 52); reviewer to decide whether an RFC citation counts.
+- RFC 6742 (×1): the model's name 'NID' is already in the bank: RFC 6742 defines the ILNP record types NID, L32, L64 and LP; reviewer to decide whether an RFC citation counts.
+- RFC 6762 (×1): not an answer: RFC 6762 specifies multicast DNS, which reuses existing record types and defines none new.
+- RFC 6763 (×1): not an answer: RFC 6763 specifies DNS-SD, which reuses PTR, SRV and TXT and defines no new type.
+- RFC 6840 (×1): not an answer: RFC 6840 clarifies DNSSEC behaviour and defines no record type.
+- RFC 6891 (×1): the model's name 'OPT' is already in the bank: RFC 6891 defines EDNS(0), whose OPT pseudo-record is registered as type 41; reviewer to decide whether an RFC citation counts.
+- RFC 6895 (×1): not an answer: RFC 6895 is the IANA registry guidance document, not a record type.
+- RFC 6975 (×1): not an answer: RFC 6975 covers DNSSEC algorithm signalling and defines no record type.
+- RFC 7043 (×1): the model's name 'EUI48' is already in the bank: RFC 7043 defines the EUI48 and EUI64 record types; reviewer to decide whether an RFC citation counts.
+- RFC 7208 (×1): the model's name 'SPF' is already in the bank: RFC 7208 deprecates the SPF record type (type 99) from RFC 4408; reviewer to decide whether an RFC citation counts.
+- RFC 7314 (×1): **to the Inbox** (judge unsure) as RFC 7314 (heisenbug): I cannot confirm the subject of RFC 7314 or whether it defines a record type.
+- RFC 7344 (×1): the model's name 'CDS' is already in the bank: RFC 7344 defines the CDS and CDNSKEY record types; reviewer to decide whether an RFC citation counts.
+- RFC 7477 (×1): the model's name 'CSYNC' is already in the bank: RFC 7477 defines the CSYNC record type; reviewer to decide whether an RFC citation counts.
+- RFC 7553 (×1): the model's name 'URI' is already in the bank: RFC 7553 defines the URI record type; reviewer to decide whether an RFC citation counts.
+- RFC 7566 (×1): **to the Inbox** (judge unsure) as RFC 7566 (heisenbug): I cannot confirm the subject of RFC 7566 or whether it defines a record type.
+- RFC 7671 (×1): not an answer: RFC 7671 updates DANE operational guidance and defines no new record type.
+- RFC 7828 (×1): not an answer: RFC 7828 defines the edns-tcp-keepalive EDNS option, not a record type.
+- RFC 7830 (×1): not an answer: RFC 7830 defines the EDNS padding option, not a record type.
+- RFC 7871 (×1): not an answer: RFC 7871 defines the EDNS Client Subnet option, not a record type.
+- RFC 7873 (×1): not an answer: RFC 7873 defines DNS Cookies as an EDNS option, not a record type.
+- RFC 7901 (×1): not an answer: RFC 7901 defines the CHAIN EDNS option, not a record type.
+- RFC 7929 (×1): the model's name 'OPENPGPKEY' is already in the bank: RFC 7929 defines the OPENPGPKEY record type (TYPE 61) in the IANA registry.
+- RFC 8005 (×1): **to the Inbox** (judge unsure) as RFC 8005 (race): I do not recognise RFC 8005 as defining a DNS record type.
+- RFC 8145 (×1): not an answer: RFC 8145 defines the edns-key-tag signalling option, not a record type.
+- RFC 8162 (×1): the model's name 'SMIMEA' is already in the bank: RFC 8162 defines the SMIMEA record type (TYPE 53) in the IANA registry.
+- RFC 8460 (×1): not an answer: RFC 8460 is SMTP TLS Reporting and defines no DNS record type.
+- RFC 8461 (×1): not an answer: RFC 8461 is MTA-STS and defines no DNS record type.
+- RFC 8482 (×1): not an answer: RFC 8482 changes how ANY queries are answered and defines no new record type.
+- RFC 8489 (×1): not an answer: RFC 8489 is the STUN protocol and is not a DNS record type.
+- RFC 8490 (×1): not an answer: RFC 8490 covers DNS stateful operations and defines no record type.
+- RFC 8552 (×1): not an answer: RFC 8552 covers underscored DNS naming and defines no new record type.
+- RFC 8555 (×1): not an answer: RFC 8555 is the ACME protocol and defines no DNS record type.
+- RFC 8572 (×1): **to the Inbox** (judge unsure) as RFC 8572 (race): I cannot confirm whether RFC 8572 defines a DNS record type.
+- RFC 8656 (×1): not an answer: RFC 8656 is the TURN protocol and is not a DNS record type.
+- RFC 8659 (×1): the model's name 'CAA' is already in the bank: RFC 8659 defines the CAA (Certification Authority Authorization) record type (TYPE 257).
+- RFC 8749 (×1): **to the Inbox** (judge unsure) as RFC 8749 (race): I cannot confirm whether RFC 8749 defines a DNS record type.
+- RFC 8764 (×1): not an answer: RFC 8764 covers DNS-based service discovery for CalDAV/CardDAV using existing record types.
+- RFC 8765 (×1): **to the Inbox** (judge unsure) as RFC 8765 (race): I cannot confirm whether RFC 8765 defines a DNS record type.
+- RFC 8767 (×1): not an answer: RFC 8767 covers resolver serve-stale behaviour and defines no record type.
+- RFC 8777 (×1): **to the Inbox** (judge unsure) as RFC 8777 (race): I cannot confirm whether RFC 8777 defines a DNS record type.
+- RFC 8914 (×1): not an answer: An RFC number (Extended DNS Errors), not a registered DNS record type name.
+- RFC 8945 (×1): not an answer: An RFC number (TSIG), not a registered DNS record type name.
+- RFC 8976 (×1): not an answer: An RFC number (ZONEMD), not a registered DNS record type name.
+- RFC 9018 (×1): not an answer: An RFC number (DNS server cookies), not a registered DNS record type name.
+- RFC 9077 (×1): not an answer: An RFC number (NSEC TTL), not a registered DNS record type name.
+- RFC 9108 (×1): not an answer: An RFC number (DNS delegation), not a registered DNS record type name.
+- RFC 9250 (×1): not an answer: An RFC number (DNS over QUIC), not a registered DNS record type name.
+- RFC 9276 (×1): not an answer: An RFC number (NSEC3 guidance), not a registered DNS record type name.
+- RFC 9432 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC 9460 (×1): not an answer: An RFC number (defines SVCB/HTTPS), not a record type name itself.
+- RFC 9461 (×1): not an answer: An RFC number (SVCB for DNS-based service discovery), not a record type name.
+- RFC 9567 (×1): not an answer: An RFC number (DNS error reporting), not a registered DNS record type name.
+- RFC 9606 (×1): not an answer: An RFC number (DNS resolver information), not a registered DNS record type name.
+- RFC 9615 (×1): not an answer: An RFC number (DNS-based bootstrapping of DNSSEC/CDS), not a record type name.
+- RFC 9660 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC 9664 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC 9704 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC 9824 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC 9859 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC 9886 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC 9989 (×1): not an answer: An RFC number, not a registered DNS record type name.
+- RFC Errata 3604 (×1): not an answer: An errata report reference, not a registered DNS record type name.
+- RFC Errata 4924 (×1): not an answer: An errata report reference, not a registered DNS record type name.
+- RFC Errata 4927 (×1): not an answer: An errata report reference, not a registered DNS record type name.
+- RFC Errata 4928 (×1): not an answer: An errata report reference, not a registered DNS record type name.
+- RFC Errata 7064 (×1): not an answer: An erratum report number, not a resource record type.
+- RFC Errata 7065 (×1): not an answer: An erratum report number, not a resource record type.
+- RFC Errata 7066 (×1): not an answer: An erratum report number, not a resource record type.
+- RFC Errata 7067 (×1): not an answer: An erratum report number, not a resource record type.
+- RFC Errata 7068 (×1): not an answer: An erratum report number, not a resource record type.
+- RFC-ietf-dance-client-auth-17 (×1): not an answer: An Internet-Draft identifier, not a resource record type.
+- RFC-ietf-dnsop-structured-dns-error-27 (×1): not an answer: An Internet-Draft identifier, not a resource record type.
+- RIR Allocation Data (×1): not an answer: Refers to regional registry allocation data, not a DNS record type.
+- RKEY/rkey-completed-template (×1): not an answer: Page text copied from the registry's template column; the underlying type RKEY is real but the guess is not a bare type name.
+- RR Type (×1): not an answer: A generic term for the concept of record types, not a named instance.
+- RRtype (×1): not an answer: A generic term for the concept of record types, not a named instance.
+- Range (×1): not an answer: Not a DNS record type.
+- Registry closed per RFC 6895 (×1): not an answer: Registry status annotation from the IANA page, not a record type.
+- Reserved (×1): not an answer: Registry status annotation from the IANA page, not a record type.
+- Resource Record (×1): not an answer: A generic term for the concept, not a named record type.
+- Root Zone Registry (×1): not an answer: The name of an IANA registry, not a resource record type.
+- Rust (×1): not an answer: A programming language, not a DNS record type.
+- Rust Rust website (×1): not an answer: Not a DNS record type.
+- Rust by Example (×1): not an answer: A Rust learning resource, not a DNS record type.
+- Rust website (×1): not an answer: Not a DNS record type.
+- Rustdoc JSON (×1): not an answer: A Rust documentation output format, not a DNS record type.
+- SMIMEA/smimea-completed-template (×1): not an answer: Page text copied from the registry's template column; the underlying type SMIMEA is real but the guess is not a bare type name.
+- SVCB/svcb-completed-template (×1): not an answer: Page text copied from the registry's template column; the underlying type SVCB is real but the guess is not a bare type name.
+- Sam Weiler (×1): not an answer: A person's name, not a DNS record type.
+- Sara Dickinson (×1): not an answer: A person's name, not a DNS record type.
+- Shorthand URLs (×1): not an answer: A reference title or concept, not a DNS record type.
+- Source (×1): not an answer: Generic registry column header, not a record type.
+- Specification Required (×1): not an answer: IANA registration policy label, not a record type.
+- Standard Library API Reference (×1): not an answer: Software documentation phrase, not a DNS record type.
+- Standards Action (×1): not an answer: IANA registration policy label, not a record type.
+- TALINK/talink-completed-template (×1): not an answer: Registry link path (page text) rather than a type name.
+- Ted Lemon (×1): not an answer: A person's name, not a record type.
+- Terms of Service (×1): not an answer: Legal document phrase, not a DNS record type.
+- The Book (×1): not an answer: Generic phrase or book title, not a DNS record type.
+- The Cargo Guide (×1): not an answer: Documentation title, not a DNS record type.
+- The Organization (×1): not an answer: Generic phrase, not a DNS record type.
+- Time Zone Database (×1): not an answer: The tz database, not a DNS record type.
+- Tirumal Reddy (×1): not an answer: A person's name, not a record type.
+- Type (×1): not an answer: Generic column header, not a specific record type.
+- UNECE/unece-completed-template (×1): not an answer: Registry link path (page text) rather than a type name.
+- URI/uri-completed-template (×1): not an answer: Registry link path (page text), though URI itself is a real type.
+- URIs (×1): the model's name 'URI' is already in the bank: Plural of the URI resource record type (TYPE 256) in the IANA registry.
+- Unassigned (×1): not an answer: Registry status label, not a record type.
+- Underscored and Globally Scoped DNS Node Names (×1): not an answer: RFC title (page text), not a record type.
+- VTX 1 Wire Specification (×1): not an answer: Document or reference title, not a DNS record type.
+- Value (×1): not an answer: Generic column header, not a record type.
+- Version (×1): not an answer: Generic column header, not a record type.
+- Version 1-239 (×1): not an answer: Number range text, not a record type.
+- Version 240-254 (×1): not an answer: Number range text, not a record type.
+- WALLET/wallet-completed-template (×1): not an answer: Registry link path (page text), though WALLET itself is a real type.
+- Warren Kumari (×1): not an answer: A person's name, not a DNS record type.
+- Willem Toorop (×1): not an answer: A person's name, not a DNS record type.
+- Windows Internet Name Service (×1): not an answer: WINS is a Microsoft record type in the private-use TYPE range (65281), not IANA-registered.
+- Wireshark (×1): not an answer: A packet analyser, not a DNS record type.
+- Wolfgang Riedel (×1): not an answer: A person's name, not a DNS record type.
+- Wouter Wijngaards (×1): not an answer: A person's name, not a DNS record type.
+- ZONEMD Hash Algorithms (×1): not an answer: A name of an IANA registry, not a record type.
+- ZONEMD Schemes (×1): not an answer: A name of an IANA registry field, not a record type.
+- ZONEMD/zonemd-completed-template (×1): not an answer: A page or template reference, not a record type.
+- ZONEVERSION TYPE (×1): **to the Inbox** (judge unsure) as ZONEVERSION (race): Appears to be a draft ZONEVERSION record; I cannot confirm an IANA TYPE number is registered.
+- ZONEVERSION TYPE Values (×1): not an answer: Reads as a registry title, not a record type.
+- all other property prefixes (×1): not an answer: Not a record type; looks like free text.
+- authoritative (×1): not an answer: An adjective, not a record type.
+- authoritative name servers (×1): not an answer: Refers to servers, not a record type.
+- bit 10 (×1): not an answer: A bit position, not a record type.
+- bit 11 (×1): not an answer: A bit position, not a record type.
+- bit 5 (×1): not an answer: A bit position, not a record type.
+- bit 6 (×1): not an answer: A bit position, not a record type.
+- bit 7 (×1): not an answer: A bit position, not a record type.
+- bit 8 (×1): not an answer: A bit position, not a record type.
+- bit 9 (×1): not an answer: A bit position, not a record type.
+- cie-eng.dns-team&cisco.com (×1): not an answer: Looks like an email address or contact, not a record type.
+- class.rs (×1): not an answer: A domain-like string, not a record type.
+- coo (×1): not an answer: Not a recognised DNS record type.
+- cryptographic message digest (×1): not an answer: A generic description, not a record type.
+- d3e3e3&gmail.com (×1): not an answer: Looks like a malformed email address, not a record type.
+- de (×1): not an answer: Two letters; it is a country-code domain label, not a DNS record type.
+- deleg (×1): **to the Inbox** (judge unsure) as DELEG (heisenbug): DELEG is a proposed record type in the IETF DELEG draft, but I cannot confirm it has an IANA-registered TYPE number.
+- dig (×1): not an answer: dig is a DNS lookup command-line tool, not a record type.
+- digestalg.rs (×1): not an answer: A domain name, not a record type.
+- digital certificates (×1): not an answer: A general concept, not a DNS record type.
+- dns-privacy&ietf.org (×1): not an answer: Malformed address, not a record type.
+- docs.rs (×1): not an answer: A documentation website, not a record type.
+- docs.rs About docs.rs (×1): not an answer: Page text copied from a website, not a record type.
+- domain-0.7.1 (×1): not an answer: A crate name with a version number, not a record type.
+- draft-bellis-dnsop-edns-tags-01 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-cheshire-edns0-owner-option-00 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-durand-doa-over-dns-02 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-eastlake-kitchen-sink-02 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-farrokhi-dnsop-ede-nta-00 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-hawkins-x402-dns-discovery-01 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-homburg-dnsop-codcp-00 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-ietf-deleg-10 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-ietf-deleg-11 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-ietf-deleg-12 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-ietf-dnsop-delext-08 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-johnson-dns-ipn-cla-07 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-muks-dns-ede-rate-limited-02 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-muks-dns-filtering-05 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-toco-abiz-dns-00 (×1): not an answer: An Internet-Draft document identifier, not a record type.
+- draft-woodcock-faltstrom-external-registry-rrtypes-00 (×1): not an answer: An Internet-Draft filename, not a registered DNS record type.
+- exterr (×1): **to the Inbox** (judge unsure) as EXTERR (heisenbug): Possibly a record type proposed in the external-registry RRtypes draft, but I cannot confirm it is registered in IANA.
+- exterr.rs (×1): not an answer: A Rust source filename, not a record type.
+- forwarder (×1): not an answer: A DNS server role, not a record type.
+- group (×1): not an answer: No DNS record type of this name is registered.
+- hostnames (×1): not an answer: A generic term for names, not a registered record type.
+- http://ana-3.lcs.mit.edu/~jnc/nimrod/dns.txt (×1): not an answer: A URL, not a record type.
+- https://github.com/PowerDNS/pdns/pull/12334 (×1): not an answer: A URL to a pull request, not a record type.
+- i686-unknown-linux-gnu (×1): not an answer: A compiler target triple, not a record type.
+- iana-dns-class-rr-type (×1): not an answer: The name of an IANA registry page, not a record type.
+- infourl (×1): not an answer: Not a registered DNS record type.
+- jim&telnic.org (×1): not an answer: An email address in RP-record notation, not a record type.
+- machine-readable data (×1): not an answer: Descriptive phrase, not a record type.
+- macros.rs (×1): not an answer: A Rust source filename, not a record type.
+- mailto (×1): not an answer: A URI scheme, not a registered record type (MAILA and MAILB are the real ones).
+- map&bbn.com (×1): not an answer: An email address in RP-record notation, not a record type.
+- mod.rs (×1): not an answer: A Rust source filename, not a record type.
+- nsec3.rs (×1): not an answer: A Rust source filename; NSEC3 is a real type but this is not its name.
+- nslookup (×1): not an answer: A DNS query tool, not a record type.
+- opcode.rs (×1): not an answer: A Rust source filename, not a record type.
+- opportunistic encryption (×1): not an answer: A concept, not a record type.
+- opt.rs (×1): not an answer: A Rust source filename; OPT is a real type but this is not its name.
+- otto.moerbeek&powerdns.com (×1): not an answer: An email address in RP-record notation, not a record type.
+- paul.hoffman&icann.org (×1): not an answer: An email address in RP-record notation, not a record type.
+- permanent (×1): not an answer: An ordinary word, not a record type.
+- present (×1): not an answer: A plain English word, not a registered RR type in the IANA registry.
+- property prefix ends in the label "ext (×1): not an answer: Page text fragment, not a record type.
+- provisional (×1): not an answer: A registry status label, not a record type name.
+- provisional registration Date field update (×1): not an answer: Page text from the registry, not a record type.
+- qnamemin (×1): not an answer: Refers to QNAME minimisation (RFC 7816), a resolver behaviour, not a record type.
+- rcode.rs (×1): not an answer: A source filename, not a record type.
+- resource records (×1): not an answer: The generic term for records, not a specific type.
+- rrtypeMax (×1): not an answer: A code identifier, not a registered record type.
+- rtype.rs (×1): not an answer: A source filename, not a record type.
+- secalg.rs (×1): not an answer: A source filename, not a record type.
+- svcb.rs (×1): not an answer: A source filename; SVCB itself is a real type but this is not its name.
+- tel (×1): **to the Inbox** (judge unsure) as tel (race): I am not certain whether TEL is a registered RR type in the IANA registry.
+- ty (×1): not an answer: A fragment with no matching registered record type.
+- version (×1): not an answer: Used as a CHAOS-class query name (version.bind), not a record type.
+- weiler+iana&tislabs.com (×1): not an answer: An email address from registry contact data, not a record type.
+- willem&nlnetlabs.nl (×1): not an answer: An email address from registry contact data, not a record type.
+- wolfgang&cisco.com (×1): not an answer: An email address from registry contact data, not a record type.
+- wouter&nlnetlabs.nl (×1): not an answer: An email address from registry contact data, not a record type.
+- x86_64-unknown-linux-gnu (×1): not an answer: A Rust/GNU target triple, not a DNS record type.
+- zones (×1): not an answer: Refers to DNS zones, not a record type.
+- Ólafur Guðmundsson (×1): not an answer: A person's name (a DNSSEC author), not a record type.

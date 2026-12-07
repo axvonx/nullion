@@ -16,6 +16,7 @@
   "OProfile": "https://en.wikipedia.org/wiki/OProfile",
   "PAPI": "https://en.wikipedia.org/wiki/Performance_Application_Programming_Interface",
   "Pin": "https://en.wikipedia.org/wiki/Pin_(computer_program)",
+  "Plumbr": "https://en.wikipedia.org/wiki/Plumbr",
   "Scalasca": "https://en.wikipedia.org/wiki/Scalasca",
   "SystemTap": "https://en.wikipedia.org/wiki/SystemTap",
   "Time Profiler": "https://en.wikipedia.org/wiki/Instruments_(software)",
@@ -29,8 +30,10 @@
   "bpftrace": "https://github.com/bpftrace/bpftrace",
   "cProfile": "https://docs.python.org/3/library/profile.html",
   "cargo-flamegraph": "https://github.com/flamegraph-rs/flamegraph",
+  "flame graph": "https://en.wikipedia.org/wiki/Flame_graph",
   "ftrace": "https://docs.kernel.org/trace/ftrace.html",
   "gperftools": "https://github.com/gperftools/gperftools",
+  "gprof": "https://en.wikipedia.org/wiki/Gprof",
   "gprof2dot": "https://github.com/jrfonseca/gprof2dot",
   "heaptrack": "https://github.com/KDE/heaptrack",
   "jemalloc": "https://en.wikipedia.org/wiki/Jemalloc",
@@ -45,8 +48,6 @@
   "perf": "https://en.wikipedia.org/wiki/Perf_(Linux)",
   "pprof": "https://github.com/google/pprof",
   "py-spy": "https://github.com/benfred/py-spy",
-  "speedscope": "https://github.com/jlfwong/speedscope",
-  "flame graph": "https://en.wikipedia.org/wiki/Flame_graph",
-  "gprof": "https://en.wikipedia.org/wiki/Gprof"
+  "speedscope": "https://github.com/jlfwong/speedscope"
  }
 }

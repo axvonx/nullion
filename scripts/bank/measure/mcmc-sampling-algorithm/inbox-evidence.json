@@ -1,0 +1,473 @@
+{
+ "Adaptive Metropolis-within-Gibbs": [
+  {
+   "source": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
+   "text": "Adaptive Metropolis within Gibbs",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Adaptive Mixture Metropolis": [
+  {
+   "source": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
+   "text": "Adaptive Mixture Metropolis",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Adaptive Persistent Sampling": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.smc blackjax.smc.adaptive_persistent_sampling",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Adaptive persistent sampling SMC": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "adaptive_persistent_sampling_smc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Barker proposal MCMC": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.barker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Binary Hamiltonian Monte Carlo": [
+  {
+   "source": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
+   "text": "Binary Hamiltonian Monte Carlo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BinaryGibbsMetropolis": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "BinaryGibbsMetropolis",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BinaryMetropolis": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "BinaryMetropolis",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSGLD": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "csgld",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CategoricalGibbsMetropolis": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "CategoricalGibbsMetropolis",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Contour stochastic gradient Langevin dynamics": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.sgmcmc.csgld",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DEMetropolisZ": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "DEMetropolisZ",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Differential Evolution Metropolis (DEMetropolis)": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "pymc.step_methods.DEMetropolis",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dynamic Adjusted MCLMC": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.adjusted_mclmc_dynamic",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generalized Hamiltonian Monte Carlo": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.ghmc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hamiltonian Monte Carlo": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "HMC family",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "mhmc / multinomial_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IRMH": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "irmh",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Independent Metropolis-Hastings (IMH)": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "pymc.smc.kernels.IMH",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Laplace Dynamic HMC": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.laplace_dynamic_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Laplace HMC": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.laplace_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Marginal Latent Gaussian": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.marginal_latent_gaussian",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Metropolis": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "Metropolis family",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Metropolis-Hastings": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "pymc.smc.kernels.MH",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NUTS (BlackJAX)": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "pymc.sampling.jax.sample_blackjax_nuts",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NUTS (NumPyro)": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "pymc.sampling.jax.sample_numpyro_nuts",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "No-U-Turn Sampler": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "pymc.step_methods.hmc.NUTS",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Persistent Sampling": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.smc.persistent_sampling",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Polya-Gamma Gibbs sampler": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "pymc.PolyaGamma",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Preconditioned Hamiltonian Monte Carlo": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "PreconditionedHamiltonianMonteCarlo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "PreconditionedHamiltonianMonteCarlo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Preconditioned No-U-Turn Sampler": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "PreconditionedNoUTurnSampler",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "PreconditionedNoUTurnSampler",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Riemannian manifold Hamiltonian Monte Carlo": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "blackjax.mcmc.rmhmc",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SNAPER Hamiltonian Monte Carlo": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "SNAPERHamiltonianMonteCarlo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "SNAPERHamiltonianMonteCarlo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Schrödinger–Föllmer sampler": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "schrodinger_follmer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Shrinkage Slice": [
+  {
+   "source": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
+   "text": "Shrinkage Slice",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Slice Simplex": [
+  {
+   "source": "https://mambajl.readthedocs.io/en/release-0.12/samplers.html",
+   "text": "Slice Simplex",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Snaper HMC": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "sample_snaper_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "sample_snaper_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Stochastic Gradient MCMC": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "Stochastic Gradient MCMC",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Uncalibrated Hamiltonian Monte Carlo": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "class UncalibratedHamiltonianMonteCarlo",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Uncalibrated Random Walk": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "class UncalibratedRandomWalk",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UncalibratedLangevin": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "UncalibratedLangevin",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "UncalibratedLangevin",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "adjusted_mclmc_dynamic": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "adjusted_mclmc_dynamic",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 39",
+   "text": "adjusted_mclmc_dynamic",
+   "under": "blackjax-devs/blackjax/blackjax/mcmc (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "annealed importance sampling": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "sample_annealed_importance_chain",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "sample_annealed_importance_chain",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "differential evolution MCMC": [
+  {
+   "source": "https://docs.pymc.io/en/latest/api/samplers.html",
+   "text": "DEMetropolis",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "elliptical slice sampling": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "EllipticalSliceSampler",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "EllipticalSliceSampler",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "msis": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "msis",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "msis",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "parallel tempering": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "class ReplicaExchangeMC",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "random-walk Metropolis": [
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "rmh",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://blackjax-devs.github.io/blackjax/",
+   "text": "additive_step_random_walk / normal_random_walk",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "windowed adaptive HMC": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "windowed_adaptive_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "windowed_adaptive_hmc",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "windowed adaptive NUTS": [
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/mcmc",
+   "text": "windowed_adaptive_nuts",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.tensorflow.org/probability/api_docs/python/tfp/experimental/mcmc",
+   "text": "windowed_adaptive_nuts",
+   "via": "authority-finds.py (mcmc-sampling-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

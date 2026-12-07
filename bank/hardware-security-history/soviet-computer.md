@@ -11,9 +11,19 @@ id: soviet-computer · domain: hardware-security-history · status: draft
 
 ## Memory leak
 - M-2 | Fast Universal Digital Computer M-2 (auto)
+- Odra (auto)
 
 ## Race condition
 - Elektronika 60 | Electronika 60 | Электроника 60 (auto)
+- Dnepr (auto)
+- ES-1060 (auto)
+- Kiev (auto)
+- Promin (auto)
+- Mikrosha (auto)
+- Tesla Ondra | Ondra (auto)
+- Elwro 800 Junior | Elwro Junior (auto)
+- Mazovia (auto)
+- Scorpion ZS-256 (auto)
 
 ## Heisenbug
 - ATM | ATM Turbo | ATM (computer) (auto)
@@ -73,37 +83,26 @@ id: soviet-computer · domain: hardware-security-history · status: draft
 - Vector-06C | Vektor-06C | Вектор-06Ц (auto)
 - HC-85 | HC (computer) (auto)
 - Robotron KC 87 | KC 87 (auto)
-- KC 85 | Robotron KC 85 | KC 85/3 | KC 85/2 (auto)
+- KC 85 | Robotron KC 85 | KC 85/3 | KC 85/2 | Robotron KC 85/4 | KC 85/4 (auto)
 - Robotron Z1013 | Z1013 (auto)
 - A 5120 | Robotron A 5120 (auto)
 - LC80 | Lerncomputer 80 (auto)
 - Mera-Elzab Meritum | Meritum (auto)
 - Pravetz 8D (auto)
 - Pravetz 16 (auto)
+- Apogey BK-01 (auto)
+- Partner 01.01 (auto)
+- Poly-Computer 880 (auto)
+- Tesla PMD 80 (auto)
+- SAPI-1 (auto)
+- K-202 (auto)
+- Primo (auto)
+- Pravetz 8M (auto)
+- TIM-S (auto)
+- HT-1080Z (auto)
 
 ## Bit Flip
 - MESM | Small Electronic Calculating Machine
 
 ## Inbox
-- Dnepr (suggested: race)
-- ES-1060 (suggested: race)
-- Kiev (suggested: race)
-- Promin (suggested: race)
-- Mikrosha (suggested: race)
-- Apogey BK-01 (suggested: heisenbug)
-- Partner 01.01 (suggested: heisenbug)
 - Lviv PS-01 (suggested: heisenbug)
-- Robotron KC 85/4 | KC 85/4 (suggested: race)
-- Poly-Computer 880 (suggested: heisenbug)
-- Tesla Ondra (suggested: race)
-- Odra (suggested: leak)
-- Elwro 800 Junior (suggested: race)
-- Mazovia (suggested: race)
-- Tesla PMD 80 (suggested: heisenbug)
-- SAPI-1 (suggested: heisenbug)
-- K-202 (suggested: heisenbug)
-- Primo (suggested: heisenbug)
-- Pravetz 8M (suggested: heisenbug)
-- TIM-S (suggested: heisenbug)
-- HT-1080Z (suggested: heisenbug)
-- Scorpion ZS-256 (suggested: race)

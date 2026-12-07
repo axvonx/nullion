@@ -1,0 +1,102 @@
+{
+ ".dex": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists Android .dex as an in-scope VM executable format; its leak tier matches the spec's example."
+ },
+ "PIF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists PIF under Windows and DOS formats; the Wikipedia category line confirms it. Race tier fits a specialist format."
+ },
+ "PE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canonical Windows format, in the category source lines and the scope spec, with .exe and .dll as in-scope aliases. Off-by-one matches the spec example. The generic aliases 'executable file' and 'dynamic link library' should be dropped."
+ },
+ "VMS image": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists VMS image (EXE) under other legacy formats. Race tier suits a specialist format. OpenVMS image is a valid alias."
+ },
+ "NE": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Category and comparison-list source lines confirm NE. The scope spec's example places NE at leak, not null pointer exception."
+ },
+ "a.out": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category and comparison-list source lines confirm a.out, and the scope spec lists it as a native Unix format. The npe tier matches the spec example."
+ },
+ "FlexOS 286": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Comparison-list source line names it as an executable format. Heisenbug tier suits a deep-internals obscure format."
+ },
+ "ELF": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Category and comparison-list source lines confirm ELF, and .so is an in-scope alias. The scope spec's example places ELF at off-by-one, not null pointer exception. The generic aliases 'shared object', 'shared library' and 'so file' are questionable."
+ },
+ "OS/360 Object File Format": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category and comparison-list source lines confirm it. The scope spec admits historical formats equally. Heisenbug fits an obscure loader format."
+ },
+ "Hunk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category and comparison-list source lines confirm Amiga Hunk. Race tier matches the scope spec example."
+ },
+ "GEMDOS PRG": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec names GEMDOS and Atari TOS PRG as in-scope formats and gives GEMDOS PRG as a heisenbug example."
+ },
+ "LX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists LE/LX and OS/2 LX as in-scope; the comparison-list source line confirms LX. Heisenbug matches the spec example."
+ },
+ "NetWare Loadable Module": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category source line confirms it as an executable format; NLM is an abbreviation alias. Race tier suits a specialist format."
+ },
+ "SOM": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Comparison-list source line names SOM as an executable format (HP SOM). Heisenbug suits a deep-internals format."
+ },
+ "bFLT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists FLAT (bFLT) as in-scope; race tier matches the spec example. The alias 'flat binary' is a generic term for raw images and should be dropped."
+ },
+ "MZ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists MZ as the DOS EXE format; category and comparison-list source lines confirm it. Race tier matches the spec example."
+ },
+ "XCOFF": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category and comparison-list source lines confirm XCOFF, and the scope spec lists it. Heisenbug matches the spec example."
+ },
+ "Mach-O": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Category and comparison-list source lines confirm Mach-O, and the scope spec lists it. Off-by-one matches the spec example. The .dylib alias is in scope."
+ },
+ "WebAssembly": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Scope spec lists WebAssembly (.wasm) as an in-scope VM executable format. The Wikipedia article confirms it. The npe tier matches the spec example."
+ },
+ "Universal binary": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Scope spec accepts Universal binary as a multi-architecture entry, and the category source line confirms it. The spec's example places it at null pointer exception, not memory leak. The plural alias 'universal binaries' is an inflection and should be dropped."
+ }
+}

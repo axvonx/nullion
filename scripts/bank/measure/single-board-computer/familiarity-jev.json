@@ -1,0 +1,338 @@
+{
+ "Raspberry Pi": {
+  "score": 5.58,
+  "confidence": 0.72
+ },
+ "Arduino": {
+  "score": 3.37,
+  "confidence": 0.24
+ },
+ "Arduino Uno": {
+  "score": 3.07,
+  "confidence": 0.34
+ },
+ "Orange Pi": {
+  "score": 1.77,
+  "confidence": 0.69
+ },
+ "BeagleBone": {
+  "score": 2.15,
+  "confidence": 0.7
+ },
+ "Raspberry Pi 4": {
+  "score": 5.11,
+  "confidence": 0.71
+ },
+ "Arduino Nano": {
+  "score": 2.4,
+  "confidence": 0.48
+ },
+ "BeagleBoard": {
+  "score": 1.94,
+  "confidence": 0.68
+ },
+ "Banana Pi": {
+  "score": 1.41,
+  "confidence": 0.74
+ },
+ "ODROID": {
+  "score": 1.89,
+  "confidence": 0.7
+ },
+ "Tinker Board": {
+  "score": 1.56,
+  "confidence": 0.7
+ },
+ "Apple I": {
+  "score": 1.67,
+  "confidence": 0.57
+ },
+ "Raspberry Pi 3": {
+  "score": 5.18,
+  "confidence": 0.7
+ },
+ "Raspberry Pi 5": {
+  "score": 4.37,
+  "confidence": 0.53
+ },
+ "Raspberry Pi Zero": {
+  "score": 3.73,
+  "confidence": 0.31
+ },
+ "Raspberry Pi Pico": {
+  "score": 2.99,
+  "confidence": 0.37
+ },
+ "Raspberry Pi 2": {
+  "score": 4.0,
+  "confidence": 0.4
+ },
+ "Raspberry Pi Zero W": {
+  "score": 3.28,
+  "confidence": 0.28
+ },
+ "Raspberry Pi Zero 2 W": {
+  "score": 3.09,
+  "confidence": 0.33
+ },
+ "Raspberry Pi Pico W": {
+  "score": 2.72,
+  "confidence": 0.44
+ },
+ "Raspberry Pi 400": {
+  "score": 2.88,
+  "confidence": 0.43
+ },
+ "BeagleBone Black": {
+  "score": 2.36,
+  "confidence": 0.66
+ },
+ "Arduino Mega": {
+  "score": 2.12,
+  "confidence": 0.42
+ },
+ "Jetson Nano": {
+  "score": 2.07,
+  "confidence": 0.7
+ },
+ "NodeMCU": {
+  "score": 1.93,
+  "confidence": 0.68
+ },
+ "Intel Galileo": {
+  "score": 1.1,
+  "confidence": 0.78
+ },
+ "Intel Edison": {
+  "score": 1.27,
+  "confidence": 0.76
+ },
+ "Nano Pi": {
+  "score": 1.96,
+  "confidence": 0.7
+ },
+ "Nvidia Jetson": {
+  "score": 2.12,
+  "confidence": 0.66
+ },
+ "KIM-1": {
+  "score": 0.79,
+  "confidence": 0.73
+ },
+ "Altair 8800": {
+  "score": 1.69,
+  "confidence": 0.57
+ },
+ "CuBox": {
+  "score": 1.25,
+  "confidence": 0.76
+ },
+ "Cubieboard": {
+  "score": 1.21,
+  "confidence": 0.78
+ },
+ "CHIP": {
+  "score": 1.1,
+  "confidence": 0.69
+ },
+ "Arndale Board": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "Utilite": {
+  "score": 0.47,
+  "confidence": 0.77
+ },
+ "Fit-PC": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "Gumstix": {
+  "score": 0.85,
+  "confidence": 0.78
+ },
+ "Arduboy": {
+  "score": 1.13,
+  "confidence": 0.77
+ },
+ "PandaBoard": {
+  "score": 0.96,
+  "confidence": 0.78
+ },
+ "LattePanda": {
+  "score": 1.24,
+  "confidence": 0.78
+ },
+ "micro:bit": {
+  "score": 2.66,
+  "confidence": 0.54
+ },
+ "Calliope mini": {
+  "score": 0.84,
+  "confidence": 0.78
+ },
+ "IGEPv2": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "OLinuXino": {
+  "score": 1.2,
+  "confidence": 0.76
+ },
+ "Trim-Slice": {
+  "score": 0.61,
+  "confidence": 0.74
+ },
+ "VoCore": {
+  "score": 0.65,
+  "confidence": 0.76
+ },
+ "Fit-PC3": {
+  "score": 0.69,
+  "confidence": 0.74
+ },
+ "Red Pitaya": {
+  "score": 0.64,
+  "confidence": 0.76
+ },
+ "AVR Butterfly": {
+  "score": 0.47,
+  "confidence": 0.76
+ },
+ "MK14": {
+  "score": 0.52,
+  "confidence": 0.75
+ },
+ "TEC-1": {
+  "score": 0.5,
+  "confidence": 0.76
+ },
+ "Compukit UK101": {
+  "score": 0.3,
+  "confidence": 0.86
+ },
+ "Nascom": {
+  "score": 0.54,
+  "confidence": 0.72
+ },
+ "IOIO": {
+  "score": 0.52,
+  "confidence": 0.74
+ },
+ "Imagination Creator": {
+  "score": 0.51,
+  "confidence": 0.76
+ },
+ "SheevaPlug": {
+  "score": 0.82,
+  "confidence": 0.76
+ },
+ "DreamPlug": {
+  "score": 0.79,
+  "confidence": 0.74
+ },
+ "GuruPlug": {
+  "score": 0.83,
+  "confidence": 0.75
+ },
+ "HiFive Unleashed": {
+  "score": 0.79,
+  "confidence": 0.75
+ },
+ "Jetson TK1": {
+  "score": 1.01,
+  "confidence": 0.77
+ },
+ "SYM-1": {
+  "score": 0.35,
+  "confidence": 0.84
+ },
+ "AIM-65": {
+  "score": 0.43,
+  "confidence": 0.8
+ },
+ "Acorn System 1": {
+  "score": 0.37,
+  "confidence": 0.82
+ },
+ "Rascal": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "Snowball": {
+  "score": 0.39,
+  "confidence": 0.8
+ },
+ "Cotton Candy": {
+  "score": 0.28,
+  "confidence": 0.86
+ },
+ "MYCRO-1": {
+  "score": 0.5,
+  "confidence": 0.77
+ },
+ "Motorola 68000 Educational Computer Board": {
+  "score": 0.24,
+  "confidence": 0.89
+ },
+ "Elektor Junior Computer": {
+  "score": 0.43,
+  "confidence": 0.79
+ },
+ "COSMAC Elf": {
+  "score": 0.65,
+  "confidence": 0.67
+ },
+ "ELF II": {
+  "score": 0.3,
+  "confidence": 0.88
+ },
+ "LC80": {
+  "score": 0.21,
+  "confidence": 0.92
+ },
+ "Micro-Professor MPF-I": {
+  "score": 0.31,
+  "confidence": 0.86
+ },
+ "Microprofessor II": {
+  "score": 0.44,
+  "confidence": 0.8
+ },
+ "TK-80": {
+  "score": 0.34,
+  "confidence": 0.84
+ },
+ "PMI-80": {
+  "score": 0.41,
+  "confidence": 0.78
+ },
+ "Ferguson Big Board": {
+  "score": 0.33,
+  "confidence": 0.86
+ },
+ "Tangerine Microtan 65": {
+  "score": 0.41,
+  "confidence": 0.8
+ },
+ "MEK6800D2": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "Newbear 77-68": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "Explorer/85": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "NE-Z80": {
+  "score": 0.5,
+  "confidence": 0.78
+ },
+ "Patinho Feio": {
+  "score": 0.74,
+  "confidence": 0.62
+ }
+}

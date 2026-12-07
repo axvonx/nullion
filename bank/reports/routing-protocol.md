@@ -184,3 +184,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/routing-protocol.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): ADMR, AMRIS, ARA, CAMP, CEDAR, CTP, Hierarchical State Routing, IARP, IERP, LANMAR, MCEDAR, PARO, RDMAR, SCION.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/routing-protocol.md: 1.
+- Left for you in the Inbox: 5 (1 unsure, 4 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): PIM-SSM, AMRoute, GeoGRID, GeoTORA, Terminode Routing.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/routing-protocol.md: 0.
+- Left for you in the Inbox: 4 (0 unsure, 4 titles to name, 0 clash with a tiered name).

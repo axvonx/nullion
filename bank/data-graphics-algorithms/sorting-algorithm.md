@@ -4,7 +4,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 
 ## Off-by-one
 - quicksort | quick sort
-- merge sort | mergesort | In-place merge sort | natural merge sort
+- merge sort | mergesort | In-place merge sort | natural merge sort | Bottom-up merge sort
 - bubble sort
 - insertion sort | Binary insertion sort
 - selection sort | straight selection sort
@@ -20,7 +20,7 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - counting sort | count sort
 
 ## Memory leak
-- bucket sort | bin sort | postman sort
+- bucket sort | bin sort | postman sort | Histogram sort
 - shell sort | shellsort
 - timsort | tim sort
 - Sorting network (auto)
@@ -79,7 +79,11 @@ id: sorting-algorithm · domain: data-graphics-algorithms · status: approved
 - Crumsort (auto)
 - Weak-heap sort (auto)
 - Cartesian tree sort (auto)
+- J sort (auto)
 
 ## Bit Flip
 - spaghetti sort
   note: Sorting in O(n) with a fistful of uncooked spaghetti and a table.
+
+## Inbox
+- Approximate sorting (suggested: race)

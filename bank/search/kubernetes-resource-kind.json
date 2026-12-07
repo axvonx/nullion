@@ -22,8 +22,12 @@
  "ResourceQuota": "Kubernetes ResourceQuota",
  "Role": "Kubernetes Role RBAC",
  "IPAddress": "Kubernetes IPAddress networking API",
+ "SelfSubjectAccessReview": "Kubernetes SelfSubjectAccessReview API",
+ "SubjectAccessReview": "Kubernetes SubjectAccessReview API",
+ "TokenReview": "Kubernetes TokenReview API",
  "CSIDriver": "Kubernetes CSIDriver storage",
  "CertificateSigningRequest": "Kubernetes CertificateSigningRequest",
+ "SelfSubjectReview": "Kubernetes SelfSubjectReview API",
  "MutatingAdmissionPolicyBinding": "Kubernetes MutatingAdmissionPolicyBinding",
  "MutatingAdmissionPolicy": "Kubernetes MutatingAdmissionPolicy",
  "ClusterTrustBundle": "Kubernetes ClusterTrustBundle",
@@ -68,5 +72,7 @@
  "Endpoints": "Kubernetes Endpoints resource",
  "LimitRange": "Kubernetes LimitRange",
  "FlowSchema": "Kubernetes FlowSchema API Priority and Fairness",
+ "LocalSubjectAccessReview": "Kubernetes LocalSubjectAccessReview API",
+ "SelfSubjectRulesReview": "Kubernetes SelfSubjectRulesReview API",
  "ComponentStatus": "Kubernetes ComponentStatus"
 }

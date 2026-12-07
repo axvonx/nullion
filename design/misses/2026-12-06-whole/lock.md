@@ -1,0 +1,170 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## lock · Name a type of lock
+- Acquiring a Mutex · ×1
+- Acquiring a Read Lock · ×1
+- Acquiring a Spin Lock · ×1
+- Acquiring a Write Lock · ×1
+- Asynchronous I/O · ×1
+- Asynchronous Signals · ×1
+- Attribute Object · ×1
+- Avoiding Deadlock · ×1
+- Building Your Own Stack · ×1
+- Cancellation Points · ×1
+- Cancelling a Thread · ×1
+- Choosing the Right Fork · ×1
+- Comparing Primitives · ×1
+- Comparing Thread IDs · ×1
+- Completion Semantics · ×1
+- Continuation Semantics · ×1
+- Creating a Thread · ×1
+- Destroying Attributes · ×1
+- Destroying a Mutex · ×1
+- Destroying a Spin Lock · ×1
+- Detaching a Thread · ×1
+- Document Information · ×1
+- Documentation Home · ×1
+- Fair Share Scheduling · ×1
+- Finding Deadlocks · ×1
+- Get the Thread Priority · ×1
+- Getting the Scope · ×1
+- Getting the Stack Size · ×1
+- Increment a Semaphore · ×1
+- Initialize a Mutex · ×1
+- Initialize a Semaphore · ×1
+- Initializing Attributes · ×1
+- Initializing a Mutex · ×1
+- Invariants and Locks · ×1
+- Lifecycle of a Thread · ×1
+- Locking Guidelines · ×1
+- Lost Wake-Up Problem · ×1
+- Major API Differences · ×1
+- Multithreading Concepts · ×1
+- Multithreading Terms · ×1
+- Operations on Signals · ×1
+- Process Creation · ×1
+- Realtime Scheduling · ×1
+- Reentrant Function · ×1
+- Releasing a Mutex · ×1
+- Set the Thread Priority · ×1
+- Setting Detach State · ×1
+- Setting the Scope · ×1
+- Setting the Stack Size · ×1
+- Simple Threads Example · ×1
+- Synchronizing Threads · ×1
+- Synchronous Signals · ×1
+- Tamed Asynchrony · ×1
+- Terminate a Thread · ×1
+- Terminating a Thread · ×1
+- The Pthreads Library · ×1
+- Thread Cancellation · ×1
+- Thread Pool Functions · ×1
+- Thread Scheduling · ×1
+- Thread Synchronization · ×1
+- Thread-Directed Signals · ×1
+- Timeshare Scheduling · ×1
+- Unblock All Threads · ×1
+- Unblock One Thread · ×1
+- Unblocking All Threads · ×1
+- Unblocking One Thread · ×1
+- Underlying Architecture · ×1
+- Unlocking a Mutex · ×1
+- Unlocking a Spin Lock · ×1
+- Unsafe Libraries · ×1
+- User-Level Threads · ×1
+- Using Read-Write Locks · ×1
+- Using Spin Locks · ×1
+- Virtual Forks???vfork · ×1
+- Waiting for a Condition · ×1
+- What is a Thread Pool? · ×1
+- Yield Thread Execution · ×1
+- completions · ×1
+- cond_broadcast Syntax · ×1
+- cond_destroy Syntax · ×1
+- cond_init Return Values · ×1
+- cond_init Syntax · ×1
+- cond_signal Syntax · ×1
+- cond_timedwait Syntax · ×1
+- cond_wait Return Values · ×1
+- cond_wait Syntax · ×1
+- condvar · ×1
+- cv_wait · ×1
+- include/linux/rtmutex.h · ×1
+- include/linux/rwsem.h · ×1
+- local_lock_t · ×1
+- lock · ×1
+- msleep · ×1
+- mutex_destroy Syntax · ×1
+- mutex_lock Syntax · ×1
+- mutex_trylock Syntax · ×1
+- mutex_unlock Syntax · ×1
+- pause · ×1
+- preemption · ×1
+- pthread_atfork Syntax · ×1
+- pthread_cancel Syntax · ×1
+- pthread_create Syntax · ×1
+- pthread_detach Syntax · ×1
+- pthread_equal Syntax · ×1
+- pthread_exit Syntax · ×1
+- pthread_join Syntax · ×1
+- pthread_kill Syntax · ×1
+- pthread_once Syntax · ×1
+- pthread_self Syntax · ×1
+- pthread_sigmask Syntax · ×1
+- raw_spinlock_t · ×1
+- readers · ×1
+- rw_rdlock Return Values · ×1
+- rw_rdlock Syntax · ×1
+- rw_tryrdlock Syntax · ×1
+- rw_trywrlock Syntax · ×1
+- rw_unlock Return Values · ×1
+- rw_unlock Syntax · ×1
+- rw_wrlock Return Values · ×1
+- rw_wrlock Syntax · ×1
+- rwlock_destroy Syntax · ×1
+- rwlock_init Syntax · ×1
+- rwlock_t · ×1
+- sched_yield Syntax · ×1
+- sem_destroy Syntax · ×1
+- sem_init Return Values · ×1
+- sem_post Return Values · ×1
+- sem_trywait Syntax · ×1
+- sem_wait Return Values · ×1
+- sema · ×1
+- sema_init Return Values · ×1
+- sema_init Syntax · ×1
+- sema_post Return Values · ×1
+- sema_post Syntax · ×1
+- sema_trywait Syntax · ×1
+- sema_wait Return Values · ×1
+- sema_wait Syntax · ×1
+- sleep · ×1
+- spl · ×1
+- subsystems · ×1
+- sx · ×1
+- testing · ×1
+- thr_continue Syntax · ×1
+- thr_create Syntax · ×1
+- thr_exit Return Values · ×1
+- thr_getprio Syntax · ×1
+- thr_getspecific Syntax · ×1
+- thr_join Return Values · ×1
+- thr_keycreate Syntax · ×1
+- thr_kill Return Values · ×1
+- thr_min_stack Syntax · ×1
+- thr_self Return Values · ×1
+- thr_setprio Syntax · ×1
+- thr_setspecific Syntax · ×1
+- thr_sigsetmask Syntax · ×1
+- thr_suspend Syntax · ×1
+- thr_yield Return Values · ×1
+- thr_yield Syntax · ×1
+- timeout · ×1
+- tracker · ×1
+- trixie · ×1
+- tsleep · ×1
+- ubuntu.com/real-time · ×1
+- vnode · ×1
+- wakeup · ×1
+- witness · ×1
+- writer · ×1

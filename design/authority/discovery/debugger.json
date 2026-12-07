@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_debuggers",
+   "why": "Wikipedia's main list of debuggers, grouped by category: general debuggers, memory debuggers (Dr. Memory, Memcheck, Insure++, Purify), front-ends (DDD, Qt Creator), embedded/in-circuit debuggers (TRACE32), and reverse debuggers (rr)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_debuggers",
+   "why": "A table comparing many named debuggers by feature, such as GDB, LLDB, TotalView and Undo LiveRecorder, with a 'Memory debugger' column. Its rows are a good source of names"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Debuggers",
+   "why": "Wikipedia category with about 78 debugger articles and subcategories such as 'Free memory debuggers'. Includes historical tools not on the List page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Memory_debugger",
+   "why": "A table of memory-debugging tools with name, OS, license, languages and technique columns"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Debugger",
+   "why": "Main Debugger article. Has a short list of widely used debuggers, current and historical, that links to individual articles"
+  },
+  {
+   "url": "https://wiki.python.org/moin/PythonDebuggingTools",
+   "why": "Python wiki's list of Python debuggers and debugging tools (pdb, IDE debuggers and others). A raw version is at ?action=raw"
+  }
+ ]
+}

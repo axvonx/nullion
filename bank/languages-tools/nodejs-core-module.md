@@ -63,16 +63,16 @@ id: nodejs-core-module · domain: languages-tools · status: draft
 - dgram | node:dgram (auto)
 - string_decoder | node:string_decoder (auto)
 - perf_hooks | node:perf_hooks (auto)
+- _stream_readable (auto)
+- _stream_writable (auto)
+- _stream_duplex (auto)
+- _stream_transform (auto)
+- _stream_passthrough (auto)
+- _stream_wrap (auto)
 
 ## Bit Flip
 - test | node:test | test/reporters
 
 ## Inbox
-- _stream_readable (suggested: heisenbug)
-- _stream_writable (suggested: heisenbug)
-- _stream_duplex (suggested: heisenbug)
-- _stream_transform (suggested: heisenbug)
-- _stream_passthrough (suggested: heisenbug)
-- _stream_wrap (suggested: heisenbug)
 - _tls_common (suggested: heisenbug)
 - _tls_wrap (suggested: heisenbug)

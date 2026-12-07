@@ -1,0 +1,336 @@
+# Missed-guess triage: collision-detection-algorithm.md (2026-12-07)
+
+## collision-detection-algorithm · Name a collision detection algorithm
+
+- 1-up (×1): not an answer: A video game term for an extra life, not a collision detection algorithm.
+- A Faster Overlap Test for a Plane and a Bounding Box (×1): not an answer: A paper or article title rather than a named collision detection algorithm.
+- A collision detection page in Brown (×1): not an answer: A description of a university webpage, not a collision detection algorithm.
+- A collision detection page in UNC (×1): not an answer: A description of a university webpage, not a collision detection algorithm.
+- A page for I-Collide (×1): not an answer: A description of a webpage about I-COLLIDE, not the algorithm itself.
+- A page for collision detection seminar (×1): not an answer: A description of a seminar webpage, not a collision detection algorithm.
+- A page in Ohio State University (×1): not an answer: A description of a university webpage, not a collision detection algorithm.
+- AI (×1): not an answer: Artificial intelligence is a broad field, not a collision detection algorithm.
+- Achievement (×1): not an answer: A video game progression mechanic, not a collision detection algorithm.
+- Action point (×1): not an answer: A game mechanic for turn-based actions, not a collision detection algorithm.
+- Activities (×1): not an answer: A general term, not a collision detection algorithm.
+- Adaptive music (×1): not an answer: A game audio technique, not a collision detection algorithm.
+- Attract mode (×1): not an answer: An arcade game demonstration state, not a collision detection algorithm.
+- Automap (×1): not an answer: A game mapping feature, not a collision detection algorithm.
+- Avatar (×1): not an answer: A player's in-game representation, not a collision detection algorithm.
+- Balance (×1): not an answer: A game design concept, not a collision detection algorithm.
+- Behavior (×1): not an answer: A general or AI term, not a collision detection algorithm.
+- Big Rigs (×1): not an answer: A video game infamous for lacking collision detection, not an algorithm.
+- Bitonic tour (×1): not an answer: A geometric algorithm for the traveling salesman problem, not collision detection.
+- Bonus stage (×1): not an answer: A video game level type, not a collision detection algorithm.
+- Boss (×1): not an answer: A video game enemy archetype, not a collision detection algorithm.
+- Bot (×1): not an answer: An automated player or program, not a collision detection algorithm.
+- Bounding sphere (×1): not an answer: A bounding volume shape rather than a collision detection algorithm.
+- Bounding volume (×1): not an answer: A geometric container concept rather than a named collision detection algorithm.
+- Bowyer–Watson algorithm (×1): not an answer: An algorithm for computing Delaunay triangulations, not collision detection.
+- Bregman divergence (×1): not an answer: It is a mathematical divergence measure between probability distributions, not a collision detection algorithm.
+- Brian Mirtich (×1): not an answer: He is a computer graphics and physics researcher, not a collision detection algorithm.
+- Buff (×1): not an answer: It is a video game term for a beneficial status effect, not a collision detection algorithm.
+- Button mashing (×1): not an answer: It is a video game input habit, not a collision detection algorithm.
+- CGAL (×1): not an answer: It is a computational geometry software library rather than a specific named collision detection algorithm.
+- CPU vs. CPU (×1): not an answer: It is a game mode where AI opponents play each other, not a collision detection algorithm.
+- Camping (×1): not an answer: It is a video game tactic, not a collision detection algorithm.
+- Challenge run (×1): not an answer: It is a self-imposed video game playthrough style, not a collision detection algorithm.
+- Character class (×1): not an answer: It is a role-playing game mechanic, not a collision detection algorithm.
+- Characters (×1): not an answer: It is a generic game/fiction term, not a collision detection algorithm.
+- Cheating (×1): not an answer: It is a general behavior in games, not a collision detection algorithm.
+- Circle strafing (×1): not an answer: It is a video game movement technique, not a collision detection algorithm.
+- Clan (×1): not an answer: It is a player group in multiplayer games, not a collision detection algorithm.
+- Co-op board (×1): not an answer: It refers to cooperative board games, not a collision detection algorithm.
+- Collision Detection (×1): not an answer: It is the name of the problem domain itself, not a specific named algorithm.
+- Collision Detection Resources (×1): not an answer: It is a generic title for a list of references, not a named algorithm.
+- Collision Detection Video (×1): not an answer: It is a generic media title, not a named collision detection algorithm.
+- Collision Detection between Geometric Models (×1): not an answer: It is the title of a survey/paper rather than a specific named algorithm.
+- Collision Detection by Four-Dimensional Intersection Testing (×1): not an answer: It is the title of a research paper rather than a named algorithm.
+- Collision Detection for Animation (×1): not an answer: It is a generic topic or paper title, not a named algorithm.
+- Collision Detection for Interactive Graphics Applications (×1): not an answer: It is a paper or survey title, not a specific named algorithm.
+- Collision Detection for Virtual Reality (×1): not an answer: It is a generic topic or paper title, not a named algorithm.
+- Collision detection and response for computer animation (×1): not an answer: It is the title of a 1988 research paper, not a named algorithm.
+- Collision detection for fly-throughs in virtual environments (×1): not an answer: It is a paper title rather than a named collision detection algorithm.
+- Collision detection for volumetric objects (×1): not an answer: It is a generic topic or paper title, not a named collision detection algorithm.
+- Collision detection framework using model simplification (×1): not an answer: A generic paper or project description rather than a named collision detection algorithm.
+- Collision detection in aspect and scale bounded polyhedra (×1): not an answer: A paper title describing a problem setting rather than a named algorithm.
+- Combo (×1): not an answer: A gameplay mechanic, not a collision detection algorithm.
+- Computational geometry (×1): not an answer: A broad field of computer science, not a collision detection algorithm.
+- Computational topology (×1): not an answer: A mathematical and computational field, not a collision detection algorithm.
+- Computer Graphics and Simulation Hot-list (×1): not an answer: A resource list or directory, not an algorithm.
+- Computer-aided design (×1): not an answer: An application domain and software category, not a collision detection algorithm.
+- Concepts (×1): not an answer: A generic word, not a named algorithm.
+- Cone algorithm (×1): not an answer: Not a recognized named algorithm for shape or mesh collision detection.
+- Continue (×1): not an answer: A generic word or game menu option, not an algorithm.
+- Convex hull algorithms (×1): not an answer: A category of algorithms for computing convex hulls rather than a collision detection algorithm.
+- Cooldown (×1): not an answer: A gameplay mechanic, not a collision detection algorithm.
+- Cover system (×1): not an answer: A game AI and level-design system, not a collision detection algorithm.
+- Criss-cross algorithm (×1): not an answer: A linear programming algorithm, not a collision detection algorithm.
+- Critical hit (×1): not an answer: A gameplay mechanic, not a collision detection algorithm.
+- Crowd control (×1): not an answer: A gameplay mechanic, not a collision detection algorithm.
+- Curve fitting (×1): not an answer: A numerical approximation technique, not a collision detection algorithm.
+- Cutscene (×1): not an answer: A narrative sequence in video games, not an algorithm.
+- Deathmatch (×1): not an answer: A multiplayer game mode, not an algorithm.
+- Debug (×1): not an answer: A software development activity, not a collision detection algorithm.
+- Delaunay triangulation (×1): not an answer: A geometric triangulation method rather than a collision detection algorithm.
+- Demo (×1): not an answer: A demonstration or recording, not an algorithm.
+- Determine if two triangles overlap (×1): not an answer: A problem statement rather than a named collision detection algorithm.
+- Dialogue tree (×1): not an answer: A game narrative data structure, not a collision detection algorithm.
+- Diameter (×1): not an answer: A geometric property or measurement, not a collision detection algorithm.
+- Digital geometry (×1): not an answer: Digital geometry is a mathematical field, not a collision detection algorithm.
+- Dinesh Manocha (×1): not an answer: Dinesh Manocha is a computer scientist known for collision detection research, not an algorithm.
+- Discrete Moving Frames for Sweep Surface Modeling (×1): not an answer: This is a geometric modeling paper title, not a collision detection algorithm.
+- Discussion about collision detection (×1): not an answer: This is a generic phrase rather than a named algorithm.
+- Double jump (×1): not an answer: Double jump is a video game movement mechanic, not a collision detection algorithm.
+- Dynamic Collision Detection (×1): not an answer: Dynamic collision detection is a broad problem category rather than a specific named algorithm.
+- Dynamic Collision Detection using Oriented Bounding Boxes (×1): not an answer: This is a paper/topic description rather than a specific named algorithm.
+- Dynamic Plane Shifting BSP Traversal (×1): **to the Inbox** as Dynamic Plane Shifting BSP Traversal (heisenbug): It is a named BSP-based collision detection algorithm introduced by Stan Melax.
+- Effects (×1): not an answer: Effects is a generic term, not a collision detection algorithm.
+- Efficient Collision Detection for Animation and Robotics (×1): not an answer: This is a thesis/paper title rather than a named collision detection algorithm.
+- Environment (×1): not an answer: Environment is a generic term, not a collision detection algorithm.
+- Euclidean shortest path (×1): not an answer: Euclidean shortest path is a pathfinding problem, not a collision detection algorithm.
+- Fan triangulation (×1): not an answer: Fan triangulation is a polygon triangulation method, not a collision detection algorithm.
+- Fast Collision Detection among Multiple Moving Spheres (×1): not an answer: This is a paper title rather than a named collision detection algorithm.
+- Fast Contact Determination in Dynamic Environments (×1): not an answer: This is a paper title rather than a named collision detection algorithm.
+- Fast collision detection using QuOSPO trees (×1): not an answer: This is a paper title rather than the name of the algorithm itself.
+- Fast travel (×1): not an answer: Fast travel is a video game mechanic, not a collision detection algorithm.
+- Feedback (×1): not an answer: Feedback is a generic term, not a collision detection algorithm.
+- Find if a point is within a triangle (×1): not an answer: This is a problem description rather than a named collision detection algorithm.
+- Find the intersection of a line with a plane (×1): not an answer: This is a problem description rather than a named collision detection algorithm.
+- Find the intersection of two lines (×1): not an answer: This is a problem description rather than a named collision detection algorithm.
+- Finishing move (×1): not an answer: Finishing move is a video game mechanic, not a collision detection algorithm.
+- Fog of war (×1): not an answer: Fog of war is a video game mechanic, not a collision detection algorithm.
+- Fortune's algorithm (×1): not an answer: Fortune's algorithm constructs Voronoi diagrams rather than performing collision detection.
+- Frag (×1): not an answer: Frag is a video game term, not a collision detection algorithm.
+- Fréchet distance (×1): not an answer: It is a measure of similarity between curves, not a collision detection algorithm.
+- Function representation (×1): not an answer: It is a geometric modeling representation rather than a collision detection algorithm.
+- Gabriel Zachmann (×1): not an answer: He is a computer graphics researcher, not a collision detection algorithm.
+- Game over (×1): not an answer: It is a video game state, not a collision detection algorithm.
+- Game physics (×1): not an answer: It is a broad field of simulation rather than a named collision detection algorithm.
+- Game theory (×1): not an answer: It is a branch of mathematics, not a collision detection algorithm.
+- Geometric algorithms (×1): not an answer: It is a broad category of algorithms rather than a specific named collision detection algorithm.
+- Geometric design (×1): not an answer: It is a design field, not a collision detection algorithm.
+- Geometric intersection (×1): not an answer: It is a general problem class rather than a named collision detection algorithm.
+- Geometric median (×1): not an answer: It is a point-location statistic for a set of points, not a collision detection algorithm.
+- Geometric modeling (×1): not an answer: It is a field of computer-aided design, not a collision detection algorithm.
+- Geometric primitive (×1): not an answer: It refers to a basic shape rather than a collision detection algorithm.
+- Geometric spanner (×1): not an answer: It is a type of sparse graph, not a collision detection algorithm.
+- Ghost (×1): not an answer: It is not a named collision detection algorithm.
+- Gib (×1): not an answer: It is a video game term for debris, not a collision detection algorithm.
+- Gino van den Bergen (×1): not an answer: He is a computer graphics researcher, not a collision detection algorithm.
+- Gold sink (×1): not an answer: It is a game economy mechanic, not a collision detection algorithm.
+- Graph drawing (×1): not an answer: It is a field of graph visualization, not a collision detection algorithm.
+- Griefer (×1): not an answer: It is a term for a disruptive player, not a collision detection algorithm.
+- Grinding (×1): not an answer: It is a repetitive gameplay activity, not a collision detection algorithm.
+- Gun Game (×1): not an answer: It is a multiplayer video game mode, not a collision detection algorithm.
+- HUD (×1): not an answer: It is a heads-up display interface, not a collision detection algorithm.
+- Healer (×1): not an answer: It is a character role in games, not a collision detection algorithm.
+- Health (×1): not an answer: It is a game mechanic/stat, not a collision detection algorithm.
+- Hierarchical RBF (×1): not an answer: It is a surface reconstruction and interpolation method, not a collision detection algorithm.
+- Hit-testing (×1): not an answer: A general UI or spatial query concept rather than a specific named collision detection algorithm.
+- Hitbox (×1): not an answer: A bounding volume used in games, not an algorithm.
+- Hitscan (×1): not an answer: A game-design hit-registration technique rather than a named polygonal or convex intersection algorithm.
+- Hotseat (×1): not an answer: A local multiplayer game mode, not a collision detection algorithm.
+- HyperFun (×1): not an answer: A geometric modeling language for function representation, not a collision detection algorithm.
+- Ian Palmer (×1): not an answer: A researcher, not an algorithm.
+- Ian Palmer uses sphere trees in REALISM and ACE (×1): not an answer: A descriptive sentence about a researcher's work rather than a named algorithm.
+- Impulse-based Dynamic Simulation of Rigid Body Systems (×1): not an answer: A PhD thesis title on rigid-body physics simulation rather than a collision detection algorithm.
+- Incremental collision detection for polygonal models (×1): not an answer: A paper title rather than a specific named algorithm.
+- Interactivity (×1): not an answer: A general computing concept, not an algorithm.
+- Invisible wall (×1): not an answer: A level-design boundary concept, not an algorithm.
+- Items (×1): not an answer: A game-design concept, not an algorithm.
+- JTS Topology Suite (×1): not an answer: A Java geometry library, not a single collision detection algorithm.
+- Jim Klosowski (×1): not an answer: A researcher, not an algorithm.
+- Joe Mitchell (×1): not an answer: A computational geometry researcher, not an algorithm.
+- K-DOPs (×1): not an answer: Discrete oriented polytopes are a type of bounding volume, not an algorithm.
+- Kelvin Chung (×1): not an answer: A researcher, not an algorithm.
+- Kill stealing (×1): not an answer: A multiplayer gaming term, not an algorithm.
+- Kinetic collision detection between two simple polygons (×1): not an answer: A problem description or paper title rather than a named algorithm.
+- Kiting (×1): not an answer: A gaming tactic, not an algorithm.
+- Largest empty rectangle (×1): not an answer: A computational geometry optimization problem, not a collision detection algorithm.
+- Largest empty sphere (×1): not an answer: A computational geometry optimization problem, not a collision detection algorithm.
+- Leonidas Guibas (×1): not an answer: A computer scientist, not an algorithm.
+- Level (×1): not an answer: A game-design term, not an algorithm.
+- Life (×1): not an answer: A game mechanic or cellular automaton, not a collision detection algorithm.
+- Lin-Canny Closest Features Algorithm (×1): **to the Inbox** as Lin-Canny Closest Features Algorithm (race): A classic algorithm by Ming C. Lin and John F. Canny for tracking the closest features between convex polyhedra.
+- Line fitting (×1): not an answer: A curve-fitting or regression task, not a collision detection algorithm.
+- Line of sight (×1): not an answer: A visibility concept in games and graphics rather than a named collision detection algorithm.
+- Linear programming (×1): not an answer: A general mathematical optimization method, not a collision detection algorithm.
+- Line–line intersection (×1): not an answer: A basic geometric intersection problem rather than a named algorithm for shapes or meshes.
+- Line–plane intersection (×1): not an answer: A basic geometric intersection problem rather than a named algorithm for shapes or meshes.
+- Lloyd's algorithm (×1): not an answer: An algorithm for Voronoi relaxation and k-means clustering, not collision detection.
+- Local feature size (×1): not an answer: A geometric measure on curves and surfaces, not a collision detection algorithm.
+- Looting (×1): not an answer: A video game mechanic, not a collision detection algorithm.
+- Lusory attitude (×1): not an answer: A game studies concept about playing by rules, not a collision detection algorithm.
+- Macromanagement (×1): not an answer: A strategy game concept, not a collision detection algorithm.
+- Magic (×1): not an answer: Not a collision detection algorithm.
+- Magic circle (×1): not an answer: A game studies concept, not a collision detection algorithm.
+- Maphack (×1): not an answer: A type of video game cheat, not a collision detection algorithm.
+- Marching triangles (×1): not an answer: A surface reconstruction and meshing algorithm, not a collision detection algorithm.
+- Martin Held (×1): not an answer: A computational geometry researcher, not an algorithm.
+- Meaningful play (×1): not an answer: A game design concept, not a collision detection algorithm.
+- Mesh generation (×1): not an answer: A general geometry processing task, not a collision detection algorithm.
+- MeshInspector (×1): not an answer: A 3D mesh software tool, not a collision detection algorithm.
+- MeshLib (×1): not an answer: A geometry processing library, not a collision detection algorithm.
+- Micromanagement (×1): not an answer: A strategy game concept, not a collision detection algorithm.
+- Min-maxing (×1): not an answer: A game character-building strategy, not a collision detection algorithm.
+- Ming C. Lin (×1): not an answer: A computer scientist known for collision detection research, not an algorithm.
+- Ming Lin (×1): not an answer: A computer scientist known for collision detection research, not an algorithm.
+- Mini-map (×1): not an answer: A video game UI element, not a collision detection algorithm.
+- Minigame (×1): not an answer: A minigame is a small game within a larger video game, not a collision detection algorithm.
+- Minimum bounding box (×1): not an answer: A minimum bounding box is a geometric bounding volume rather than a collision detection algorithm.
+- Minkowski addition (×1): not an answer: Minkowski addition is a geometric operation used by algorithms like GJK, not a collision detection algorithm itself.
+- Mob (×1): not an answer: A mob is a computer-controlled game entity, not a collision detection algorithm.
+- Modes (×1): not an answer: Modes are gameplay or software states, not a collision detection algorithm.
+- Monotone polygon (×1): not an answer: A monotone polygon is a class of polygons, not a collision detection algorithm.
+- Multiplayer (×1): not an answer: Multiplayer is a game mode, not a collision detection algorithm.
+- Nearest neighbor search (×1): not an answer: Nearest neighbor search is a general spatial query problem rather than a shape-intersection or mesh-distance collision algorithm.
+- Nesting algorithm (×1): not an answer: A nesting algorithm is used for packing shapes into a layout, not for collision detection.
+- New Game Plus (×1): not an answer: New Game Plus is a video game replay feature, not a collision detection algorithm.
+- Newton's method (×1): not an answer: Newton's method is a general root-finding algorithm, not a collision detection algorithm.
+- Online creation (×1): not an answer: Online creation is not a collision detection algorithm.
+- Open world (×1): not an answer: Open world is a video game level-design concept, not a collision detection algorithm.
+- Overworld (×1): not an answer: An overworld is a video game map area, not a collision detection algorithm.
+- PQP-the Proximity Query Package (×1): not an answer: PQP is a software library for proximity queries, not a named collision detection algorithm.
+- Paper doll (×1): not an answer: A paper doll is a character-equipment UI metaphor in games, not a collision detection algorithm.
+- Party (×1): not an answer: A party is a group of players or characters in a game, not a collision detection algorithm.
+- Permadeath (×1): not an answer: Permadeath is a video game mechanic, not a collision detection algorithm.
+- Petr Konecny (×1): not an answer: Petr Konecny is a researcher, not a collision detection algorithm.
+- Philip Hubbard (×1): not an answer: Philip Hubbard is a computer graphics researcher, not a collision detection algorithm.
+- Physics engine (×1): not an answer: A physics engine is a software system that includes collision detection, not a specific collision detection algorithm.
+- Point in polygon (×1): **to the Inbox** as Point-in-polygon (npe): Point-in-polygon is a standard algorithm for testing whether a point intersects a polygon.
+- Point location (×1): not an answer: Point location is a general planar subdivision query problem, not a shape-pair collision detection algorithm.
+- Power spike (×1): not an answer: A power spike is a gameplay or electrical term, not a collision detection algorithm.
+- Power-up (×1): not an answer: A power-up is a video game item, not a collision detection algorithm.
+- Powergaming (×1): not an answer: A video game playstyle, not a collision detection algorithm.
+- Proximity problems (×1): not an answer: A general class of geometric problems rather than a specific named algorithm.
+- Prune and search (×1): not an answer: A general algorithmic paradigm, not a collision detection algorithm.
+- Puzzle (×1): not an answer: A game genre, not a collision detection algorithm.
+- PvE (×1): not an answer: A game mode (player versus environment), not a collision detection algorithm.
+- PvP (×1): not an answer: A game mode (player versus player), not a collision detection algorithm.
+- Quest (×1): not an answer: A game mechanic, not a collision detection algorithm.
+- Quick CD: (×1): not an answer: A truncated or garbled phrase rather than a recognized named algorithm.
+- Quicksaving (×1): not an answer: A game save feature, not a collision detection algorithm.
+- Ragdoll physics (×1): not an answer: A physics simulation technique for articulated bodies, not a collision detection algorithm.
+- Raid (×1): not an answer: A multiplayer game activity, not a collision detection algorithm.
+- Random dungeon (×1): not an answer: A procedural level generation concept, not a collision detection algorithm.
+- Real-Time Collision Detection and Time-Critical Computing (×1): not an answer: A publication or topic title rather than a named algorithm.
+- Real-time (×1): not an answer: A timing constraint or descriptor, not a collision detection algorithm.
+- Real-time Bounding Box Area Computation (×1): not an answer: A generic description of a computation rather than a named collision detection algorithm.
+- Really simple collision detection code (×1): not an answer: A generic phrase, not a named collision detection algorithm.
+- Rectangle packing (×1): not an answer: A layout optimization problem, not a collision detection algorithm.
+- Replay value (×1): not an answer: A game design metric, not a collision detection algorithm.
+- Respecing (×1): not an answer: A video game character mechanic, not a collision detection algorithm.
+- Rocket jumping (×1): not an answer: A video game movement technique, not a collision detection algorithm.
+- Rotating calipers (×1): **to the Inbox** as Rotating calipers (race): A classic computational geometry algorithm used to compute distances and separation between convex polygons.
+- Rules (×1): not an answer: A generic term, not a collision detection algorithm.
+- Rush (×1): not an answer: A game strategy, not a collision detection algorithm.
+- SOLID library (×1): not an answer: A C++ collision detection software library rather than a specific algorithm.
+- Saved game (×1): not an answer: A game persistence feature, not a collision detection algorithm.
+- Score (×1): not an answer: A game scoring metric, not a collision detection algorithm.
+- Separation-sensitive collision detection for convex objects (×1): not an answer: A research paper title and problem formulation rather than a named algorithm.
+- Shoelace formula (×1): not an answer: A formula for computing the area of a polygon, not a collision detection algorithm.
+- Single-player (×1): not an answer: A video game mode, not a collision detection algorithm.
+- Some simple intersection tests for games (×1): not an answer: The title of a Gamasutra article by Miguel Gomez, not a named algorithm.
+- Space partitioning (×1): not an answer: A broad spatial-indexing category rather than a specific named collision detection algorithm.
+- Spam (×1): not an answer: Unsolicited messages or repeated actions, not a collision detection algorithm.
+- Spatial database (×1): not an answer: A database system for spatial data, not a collision detection algorithm.
+- Spawn point (×1): not an answer: A game level location where entities appear, not a collision detection algorithm.
+- Spawning (×1): not an answer: The creation or placement of entities in a game, not a collision detection algorithm.
+- Special attack (×1): not an answer: A gameplay mechanic, not a collision detection algorithm.
+- Speedrunning (×1): not an answer: The practice of completing a game as fast as possible, not a collision detection algorithm.
+- Splash damage (×1): not an answer: An area-of-effect damage mechanic in games, not a collision detection algorithm.
+- Spray and pray (×1): not an answer: A shooting-game tactic, not a collision detection algorithm.
+- Sprite (×1): not an answer: A 2D graphic object, not a collision detection algorithm.
+- Star-shaped polygon (×1): not an answer: A class of geometric shapes, not a collision detection algorithm.
+- Stats (×1): not an answer: Numerical attributes or statistics, not a collision detection algorithm.
+- Status effect (×1): not an answer: A gameplay condition applied to a character, not a collision detection algorithm.
+- Stefan Gottschalk (×1): not an answer: A computer scientist known for OBBTree and RAPID, not an algorithm itself.
+- Steiner tree problem (×1): not an answer: A combinatorial optimization problem, not a collision detection algorithm.
+- Stencil jumping (×1): not an answer: Not a recognized collision detection algorithm.
+- Stephen Cameron (×1): not an answer: A researcher known for work on GJK and collision detection, not an algorithm itself.
+- Strafing (×1): not an answer: A character movement technique in games, not a collision detection algorithm.
+- Sudden death (×1): not an answer: A tie-breaking game rule, not a collision detection algorithm.
+- Survival (×1): not an answer: A video game genre or mode, not a collision detection algorithm.
+- Sweep line algorithm (×1): **to the Inbox** as Sweep line algorithm (npe): A classic computational geometry algorithm used for broad-phase collision detection and segment intersection.
+- Symmetrization methods (×1): not an answer: A general mathematical technique, not a named collision detection algorithm.
+- Systems (×1): not an answer: A generic term, not a collision detection algorithm.
+- Tank (×1): not an answer: A video game role or vehicle, not a collision detection algorithm.
+- Tank controls (×1): not an answer: A character movement control scheme, not a collision detection algorithm.
+- Taosong He (×1): not an answer: A computer graphics researcher, not a named collision detection algorithm.
+- Tap (×1): not an answer: A generic input action, not a collision detection algorithm.
+- Team killing (×1): not an answer: A multiplayer gaming term, not a collision detection algorithm.
+- Technology tree (×1): not an answer: A strategy game progression mechanic, not a collision detection algorithm.
+- Time attack (×1): not an answer: A video game mode, not a collision detection algorithm.
+- Time sink (×1): not an answer: A gaming term for time-consuming activities, not a collision detection algorithm.
+- Time trial (×1): not an answer: A racing or speedrun game mode, not a collision detection algorithm.
+- Timekeeping (×1): not an answer: The act of measuring time, not a collision detection algorithm.
+- Triangulation (×1): not an answer: A mesh or polygon decomposition process, not a collision detection algorithm.
+- Trickjump (×1): not an answer: A movement technique in video games, not a collision detection algorithm.
+- Turn-based (×1): not an answer: A game structure or genre, not a collision detection algorithm.
+- Turtling (×1): not an answer: A defensive gaming strategy, not a collision detection algorithm.
+- Twinking (×1): not an answer: An RPG gaming term, not a collision detection algorithm.
+- Twitch gameplay (×1): not an answer: A style of reflex-based gameplay, not a collision detection algorithm.
+- Unwinnable (×1): not an answer: A game state, not a collision detection algorithm.
+- V-Clip Collision Detection Library (×1): the model's name 'V-Clip' is already in the bank: Voronoi-Clip (V-Clip) is a well-known polyhedral collision detection algorithm by Brian Mirtich.
+- Velocity obstacle (×1): not an answer: A motion planning and collision avoidance concept rather than a shape intersection or distance algorithm.
+- Virtual economy (×1): not an answer: An in-game economic system, not a collision detection algorithm.
+- Visibility (×1): not an answer: A general graphics and geometry concept, not a collision detection algorithm.
+- Visibility polygon (×1): not an answer: A geometric region used for line-of-sight and rendering, not a collision detection algorithm.
+- Wall jump (×1): not an answer: A video game movement mechanic rather than a collision detection algorithm.
+- Wallhacking (×1): not an answer: A video game cheat rather than a collision detection algorithm.
+- Warp (×1): not an answer: Not a named collision detection algorithm.
+- Watchman route problem (×1): not an answer: A computational geometry visibility/routing problem, not a collision detection algorithm.
+- Wiener connector (×1): not an answer: Not a named collision detection algorithm.
+- Wikibooks (×1): not an answer: A Wikimedia project, not a collision detection algorithm.
+- Wikiversity (×1): not an answer: A Wikimedia project, not a collision detection algorithm.
+- Wikivoyage (×1): not an answer: A Wikimedia project, not a collision detection algorithm.
+- Yellow paint (×1): not an answer: A video game visual guidance trope, not a collision detection algorithm.
+- aaltman@cs.stanford.edu (×1): not an answer: An email address, not a collision detection algorithm.
+- air traffic control (×1): not an answer: An application domain rather than a named collision detection algorithm.
+- algorithms (×1): not an answer: A generic term rather than a specific named collision detection algorithm.
+- autonomous driving (×1): not an answer: An application domain rather than a named collision detection algorithm.
+- board (×1): not an answer: A generic word, not a named collision detection algorithm.
+- bounding volumes (×1): not an answer: A general geometric representation rather than a specific named collision detection algorithm.
+- bugs (×1): not an answer: A generic term, not a collision detection algorithm.
+- cite (×1): not an answer: A generic word, not a collision detection algorithm.
+- computational geometry (×1): not an answer: A field of study rather than a named collision detection algorithm.
+- computational physics (×1): not an answer: A field of study rather than a named collision detection algorithm.
+- computational problem (×1): not an answer: A generic concept rather than a named collision detection algorithm.
+- computer graphics (×1): not an answer: A field of study rather than a named collision detection algorithm.
+- conservation laws (×1): not an answer: Physics principles rather than a collision detection algorithm.
+- convex (×1): not an answer: A geometric property rather than a named collision detection algorithm.
+- cuboid (×1): not an answer: A geometric shape rather than a named collision detection algorithm.
+- cuboids (×1): not an answer: Geometric shapes rather than a named collision detection algorithm.
+- distance (×1): not an answer: A geometric quantity or metric rather than a named collision detection algorithm.
+- encyclopedic tone (×1): not an answer: Wikipedia editorial/cleanup text, not an algorithm.
+- gameplay (×1): not an answer: A video game concept, not a collision detection algorithm.
+- geometry (×1): not an answer: A branch of mathematics rather than a specific collision detection algorithm.
+- hitboxes (×1): not an answer: A bounding-volume representation used in games, not a named collision detection algorithm.
+- if (×1): not an answer: A programming language keyword, not an algorithm.
+- improve this section (×1): not an answer: Wikipedia cleanup template text, not an algorithm.
+- inelastic collision (×1): not an answer: A physics/collision-response model rather than a collision detection algorithm.
+- instructions or advice (×1): not an answer: Wikipedia editorial template text, not an algorithm.
+- intersection (×1): not an answer: A geometric operation or problem, not a named collision detection algorithm.
+- jgao@cs.stanford.edu (×1): not an answer: An email address, not a collision detection algorithm.
+- jump (×1): not an answer: Not a collision detection algorithm.
+- linear interpolation (×1): not an answer: A general numerical interpolation method, not a collision detection algorithm.
+- linear programming (×1): not an answer: A general optimization technique rather than a named collision detection algorithm.
+- octrees (×1): not an answer: A 3D spatial partitioning data structure rather than a shape-intersection or distance algorithm.
+- output sensitive (×1): not an answer: An algorithmic complexity property, not a named collision detection algorithm.
+- physical simulation (×1): not an answer: An application domain, not a collision detection algorithm.
+- quadtrees (×1): not an answer: A 2D spatial partitioning data structure rather than a shape-intersection or distance algorithm.
+- racecar video game (×1): not an answer: A type of video game, not a collision detection algorithm.
+- removed (×1): not an answer: Not a collision detection algorithm.
+- rewrite such content (×1): not an answer: Wikipedia editorial template text, not an algorithm.
+- robotics (×1): not an answer: An engineering field, not a collision detection algorithm.
+- run (×1): not an answer: Not a collision detection algorithm.
+- simplex algorithm (×1): not an answer: A general linear programming algorithm, not a collision detection algorithm.
+- simulate (×1): not an answer: A general verb, not a collision detection algorithm.
+- sources (×1): not an answer: Not a collision detection algorithm.
+- spatial partitioning (×1): not an answer: A broad-phase acceleration technique/category rather than a specific named shape-intersection or distance algorithm.
+- sprites (×1): not an answer: 2D graphical objects, not a collision detection algorithm.
+- stiction (×1): not an answer: Static friction is a physics phenomenon, not a collision detection algorithm.
+- unreliable source? (×1): not an answer: Not a collision detection algorithm.
+- video (×1): not an answer: Not a collision detection algorithm.
+- video game design (×1): not an answer: A discipline/field rather than a collision detection algorithm.

@@ -1,0 +1,537 @@
+# Missed-guess triage: hardware-description-language.md (2026-12-07)
+
+## hardware-description-language · Name a hardware description language
+
+- RHDL (×1): already in the bank
+- ROHD (×1): already in the bank
+- ## Paper (×1): not an answer: Page heading text, not a hardware description language.
+- ## Tutorial (×1): not an answer: Page heading text, not a hardware description language.
+- ARMmbed DAPLink (×1): not an answer: Debug probe firmware, not a hardware description language.
+- About (×1): not an answer: Page navigation text, not a hardware description language.
+- Actions (×1): not an answer: Page navigation text, not a hardware description language.
+- Actions CI/CD and automation (×1): not an answer: Page text about GitHub Actions, not a hardware description language.
+- Activity (×1): not an answer: Page navigation text, not a hardware description language.
+- Adafruit Feather Board Specification (×1): not an answer: Hardware board specification, not a hardware description language.
+- Advanced Design System (×1): not an answer: Keysight EDA software suite, not a hardware description language.
+- Aliaksei Chapyzhenka (×1): not an answer: A person's name, not a hardware description language.
+- All Features (×1): not an answer: Page navigation text, not a hardware description language.
+- Amaranth HDL (×1): **to the Inbox** as Amaranth HDL (leak): Python-embedded hardware description language, formerly nMigen.
+- Annapolis Micro Systems (×1): not an answer: FPGA board company, not a hardware description language.
+- Asynchronous & Synchronous Reset Design Techniques (×1): not an answer: Design technique article title, not a hardware description language.
+- Asynchronous logic (×1): not an answer: A circuit design concept, not a hardware description language.
+- Automating Bare-Metal Tests with PSS (×1): not an answer: Article title about testing, not a hardware description language.
+- Awesome resources for Hardware Description (×1): not an answer: Page or list title, not a named language.
+- Bare Hugo (×1): not an answer: Hugo is a static site generator, not a hardware description language.
+- Blog (×1): not an answer: Page navigation text, not a hardware description language.
+- Bluespec SystemVerilog (×1): **to the Inbox** as Bluespec SystemVerilog (leak): High-level hardware description language that compiles to Verilog.
+- Branches (×1): not an answer: Page navigation text, not a hardware description language.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text about GitHub Actions, not a hardware description language.
+- Build Build with Copilot (×1): not an answer: Page text about GitHub Copilot, not a hardware description language.
+- Build with Copilot (×1): not an answer: Page text about GitHub Copilot, not a hardware description language.
+- Business insights (×1): not an answer: Page text, not a hardware description language.
+- Businesses By Stage Enterprises (×1): not an answer: GitHub page navigation text, not a language.
+- By Industry Healthcare (×1): not an answer: GitHub page navigation text, not a language.
+- C++ SystemC (×1): the model's name 'SystemC' is already in the bank: SystemC is a C++ library for hardware modelling and simulation, an HDL embedded in another language.
+- CC0-1.0 license (×1): not an answer: A software license, not a language.
+- CHIPS Alliance Workshops and Meetings (×1): not an answer: Event page text, not a language.
+- CIRCT (×1): not an answer: CIRCT is a compiler infrastructure project, not a hardware description language.
+- CIRCT ksim (×1): not an answer: A simulator tool within CIRCT, not a hardware description language.
+- CONTRIBUTING.md (×1): not an answer: A documentation file name, not a language.
+- Cadence Design Systems (×1): not an answer: A company name, not a language.
+- Certifications (×1): not an answer: GitHub page text, not a language.
+- Changelog (×1): not an answer: A document type, not a language.
+- Chisel/FIRRTL Hardware Compiler Framework (×1): the model's name 'Chisel' is already in the bank: Chisel is a hardware description language embedded in Scala.
+- Chronologic Simulation (×1): not an answer: A former company name tied to Verilog simulation tools, not a language.
+- Circuit minimization (×1): not an answer: A design technique, not a language.
+- Code (×1): not an answer: GitHub page navigation text, not a language.
+- Code Quality Quality analysis (×1): not an answer: GitHub feature text, not a language.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub feature text, not a language.
+- Codespaces Cloud development environments (×1): not an answer: GitHub feature text, not a language.
+- Combinational logic (×1): not an answer: A circuit concept, not a language.
+- Community (×1): not an answer: GitHub page navigation text, not a language.
+- Community Forum (×1): not an answer: Website section text, not a language.
+- Company About (×1): not an answer: Website navigation text, not a language.
+- Computer architecture (×1): not an answer: A field of study, not a language.
+- Computer hardware (×1): not an answer: A general topic, not a language.
+- Contact (×1): not an answer: Website navigation text, not a language.
+- Contributing (×1): not an answer: Web page text, not a hardware description language.
+- Cooperating Validity Checker (×1): not an answer: CVC is an equivalence-checking tool, not an HDL.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub marketing page text, not a language.
+- Coroutine Co-simulation Test Bench (×1): not an answer: A generic verification technique description, not a named language.
+- Customer Stories (×1): not an answer: Web page text, not a language.
+- Customer support (×1): not an answer: Web page text, not a language.
+- Customize Copilot (×1): not an answer: Web page text, not a language.
+- DFHDL (×1): **to the Inbox** as DFHDL (race): Dataflow Hardware Description Language, an HDL embedded in Scala.
+- Data I/O Corporation (×1): not an answer: A company name, not a language.
+- Declarative Programming and Multi-Core Tests (×1): not an answer: Not a named hardware description language.
+- Design and verification (×1): not an answer: A generic topic, not a language.
+- Design rule checking (×1): not an answer: A verification process, not a language.
+- Developer articles (×1): not an answer: Web page text, not a language.
+- Developers Learn Documentation (×1): not an answer: Web page navigation text, not a language.
+- Device Firmware Upgrade Utilities (×1): not an answer: Firmware tooling, not a hardware description language.
+- Digilent PMOD Interface Specification (×1): not an answer: A hardware connector specification, not a language.
+- Digital audio radio (×1): not an answer: A broadcast technology, not a language.
+- Digital electronics (×1): not an answer: A field of study, not a language.
+- Digital photography (×1): not an answer: A topic, not a language.
+- Digital telephone (×1): not an answer: A device type, not a language.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a language.
+- Docs (×1): not an answer: Generic word, not a language.
+- Documentation (×1): not an answer: Generic word, not a language.
+- EDA playground (×1): not an answer: A website for running EDA tools, not a language.
+- EPFL Logic Synthesis Libraries (×1): not an answer: Synthesis libraries, not a hardware description language.
+- Electronic Design Automation Abstraction (×1): not an answer: A general field or concept name, not a named hardware description language.
+- Electronic circuit (×1): not an answer: A physical circuit, not a language.
+- Electronic literature (×1): not an answer: A literary genre, not a language.
+- Emitter-coupled logic (×1): not an answer: A transistor logic family, not a description language.
+- Enterprises (×1): not an answer: Page text, not a language.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a language.
+- Events & webinars (×1): not an answer: Page text, not a language.
+- Explore Trending repos (×1): not an answer: Page text, not a language.
+- F4PGA (×1): not an answer: An open-source FPGA toolchain, not a hardware description language.
+- FASM (×1): not an answer: An FPGA configuration file format, not a hardware description language.
+- FPGA Logic block (×1): not an answer: A hardware building block, not a language.
+- FPGA-Litecoin-Miner (×1): not an answer: A cryptocurrency mining project, not a language.
+- FPGACPU.CA (×1): not an answer: A website, not a language.
+- Financial services (×1): not an answer: Page text, not a language.
+- Finite-state machine (×1): not an answer: A computational model, not a language.
+- Fork 112 (×1): not an answer: Page text, not a language.
+- Fork 2 (×1): not an answer: Page text, not a language.
+- Fork 4 (×1): not an answer: Page text, not a language.
+- Formal verification (×1): not an answer: A verification method, not a language.
+- Four-valued logic (×1): not an answer: A logic system, not a description language.
+- Functional verification (×1): not an answer: A verification process, not a language.
+- GDS3D (×1): not an answer: A 3D viewer for chip layouts, not a language.
+- GHDL (×1): not an answer: A VHDL simulator and compiler tool, not a hardware description language itself.
+- Generic Array Logic (×1): not an answer: A programmable logic device family, not a language.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Page text, not a language.
+- GitHub Repository hosting (×1): not an answer: A hosting service, not a hardware description language.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a hardware description language.
+- GitHub Status (×1): not an answer: A GitHub status page, not a hardware description language.
+- Government (×1): not an answer: Not a computing term.
+- HDL Checker (×1): not an answer: A linter and language server for HDLs, not a hardware description language itself.
+- HWT (×1): **to the Inbox** as HWT (race): HWT (hwt, the Hardware Toolkit) is a Python library for describing hardware, an HDL embedded in Python.
+- Hardware Join Java (×1): not an answer: Not a recognised language or project.
+- Hardware acceleration (×1): not an answer: A general concept, not a named language.
+- Hardware description (×1): not an answer: A generic phrase, not a named language.
+- Hardware emulation (×1): not an answer: A general technique, not a named language.
+- Haskell concat Haskell to hardware (×1): not an answer: A garbled phrase, not a named language.
+- Healthcare (×1): not an answer: Not a computing term.
+- Hierarchical Asynchronous Circuit Kompiler Toolkit (×1): **to the Inbox** (judge unsure) as Hierarchical Asynchronous Circuit Kompiler Toolkit (heisenbug): I do not recognise this as a named HDL, so it needs review.
+- High-level synthesis (×1): not an answer: A design methodology, not a named language.
+- Highly Agile Masks Made Effortlessly from RTL (×1): not an answer: An expansion of the HAMMER physical-design flow, not an HDL.
+- IEEE Std 1076-2000 (×1): the model's name 'VHDL' is already in the bank: IEEE 1076 is the standard for VHDL, a named hardware description language.
+- IEEE Std 1364-2001 (×1): the model's name 'Verilog' is already in the bank: IEEE 1364 is the standard for Verilog, a named hardware description language.
+- IEEE Std 1666-2011 (×1): the model's name 'SystemC' is already in the bank: IEEE 1666 is the standard for SystemC, a C++-embedded hardware description language.
+- IRSIM (×1): not an answer: A switch-level simulator, not a hardware description language.
+- Icarus Verilog (×1): not an answer: A compiler and simulator for Verilog, not a language itself.
+- In use (×1): not an answer: Not a computing term.
+- Insights (×1): not an answer: Not a hardware description language.
+- Integrated circuit (×1): not an answer: A hardware component, not a language.
+- Integrations (×1): not an answer: Not a hardware description language.
+- Intel Quartus Prime (×1): not an answer: An FPGA design suite, not a hardware description language.
+- Intellectual property (×1): not an answer: A legal concept, not a hardware description language.
+- Interacting with Devices via PSS Registers (×1): not an answer: Looks like a documentation section title, not a language.
+- IntroToSpartanFPGABook (×1): not an answer: A book title, not a language.
+- Issues 1 (×1): not an answer: Page text, not a language.
+- Issues 2 (×1): not an answer: Page text, not a language.
+- Java jhdl ..2006 (×1): the model's name 'JHDL' is already in the bank: JHDL is a Java-embedded hardware description language from BYU, circa 2000s; the trailing text is noise.
+- JavaScript reqack (×1): not an answer: JavaScript is a general-purpose language, not an HDL, and 'reqack' is noise.
+- Keysight Technologies (×1): not an answer: A company, not a language.
+- LICENCE (×1): not an answer: A file name, not a language.
+- LICENSE (×1): not an answer: A file name, not a language.
+- LLHD (×1): **to the Inbox** as LLHD (race): LLHD (Low Level Hardware Description) is a hardware description language and IR from ETH Zurich.
+- Languages and formats (×1): not an answer: A generic category heading, not a language.
+- LibreCores CI (×1): not an answer: A continuous integration service, not a language.
+- List of EDA companies (×1): not an answer: Page title, not a language.
+- List of HDL simulators (×1): not an answer: Page title for simulation tools, not a language.
+- Logic simulation (×1): not an answer: A technique, not a language.
+- Low Level Hardware Description (×1): the model's name 'LLHD' is **in the Inbox only: still rejected in play**: The expansion of LLHD, a hardware description language from ETH Zurich.
+- Manage cookies (×1): not an answer: Website UI text, not a language.
+- Manufacturing (×1): not an answer: A general process, not a language.
+- Matthew Ballance (×1): not an answer: A person, not a language.
+- Microchip Technology (×1): not an answer: A company, not a language.
+- Modeling DMA Test Scenarios with PSS (×1): not an answer: Looks like a documentation title, not a language.
+- Modeling language (×1): not an answer: A generic category, not a named language.
+- NVC (×1): not an answer: NVC is a VHDL compiler and simulator, not a hardware description language.
+- Name (×1): not an answer: A generic word, not a language.
+- National Instruments (×1): not an answer: A company, not a hardware description language.
+- Nios II (×1): not an answer: An Intel/Altera soft processor, not a hardware description language.
+- No longer in common use (×1): not an answer: Page text, not a language name.
+- Nonprofits (×1): not an answer: Page text, not a language name.
+- Notifications (×1): not an answer: Page text, not a language name.
+- ORD (×1): not an answer: A database format in the OpenROAD toolchain, not a hardware description language.
+- Opal Kelly SYZYGY Interface Specification (×1): not an answer: A hardware connector interface specification, not a language.
+- Open Logic (×1): not an answer: A VHDL utility library, not a hardware description language itself.
+- Open Source Design Automation (×1): not an answer: An organization or initiative, not a language.
+- Open Source VHDL Verification Methodology (×1): not an answer: A verification library for VHDL, not a hardware description language.
+- OpenROAD Project (×1): not an answer: An open-source physical design toolchain, not a hardware description language.
+- PSHDL (×1): **to the Inbox** as PSHDL (heisenbug): PSHDL is a Python-based hardware description language project.
+- PSS 2.1 LRM (×1): not an answer: A Portable Stimulus test-scenario language reference, not a language for describing digital hardware.
+- PSS Concurrency and Resources (×1): not an answer: A Portable Stimulus documentation topic, not a hardware description language.
+- PSS CookBook (×1): not an answer: A Portable Stimulus guide, not a hardware description language.
+- PSS Fundamentals (×1): not an answer: A Portable Stimulus guide, not a hardware description language.
+- PSS Memory Management Fundamentals (×1): not an answer: A Portable Stimulus documentation topic, not a hardware description language.
+- PSSTools Org (×1): not an answer: An organization name, not a language.
+- Paper (×1): not an answer: Not a language name.
+- Parallel Programming for FPGAs (×1): not an answer: A book title, not a hardware description language.
+- Partners (×1): not an answer: Page text, not a language name.
+- Pile of Cores Library (×1): not an answer: A VHDL IP core library, not a hardware description language itself.
+- Power ISA Libre-SOC (×1): not an answer: An open processor project, not a hardware description language.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text, not a language name.
+- Pricing (×1): not an answer: Page text, not a language name.
+- Princeton Reconfigurable Gate Array (×1): not an answer: PRGA is a real FPGA generation framework, not a hardware description language.
+- Printed circuit board (×1): not an answer: A physical board, not a language.
+- Printed electronics (×1): not an answer: A fabrication field, not a language.
+- Privacy (×1): not an answer: Not a hardware description language.
+- Programmable logic (×1): not an answer: A generic concept, not a named language.
+- Programming language (×1): not an answer: A generic category, not a named HDL.
+- Project Apicula (×1): not an answer: A bitstream documentation and tooling project for Gowin FPGAs, not an HDL.
+- Project Bureau (×1): **to the Inbox** (judge unsure) as Project Bureau (heisenbug): I do not recognise this as an HDL.
+- Project Oxide (×1): **to the Inbox** (judge unsure) as Project Oxide (heisenbug): I do not recognise this as an HDL.
+- Project Trellis (×1): not an answer: A bitstream documentation project for Lattice ECP5 FPGAs, not an HDL.
+- Project U-Ray (×1): not an answer: A bitstream documentation project for Xilinx 7-series FPGAs, not an HDL.
+- Project X-Ray (×1): not an answer: A database project for Xilinx 7-series FPGAs, not an HDL.
+- Projects (×1): not an answer: A generic word, not a language.
+- Proprietary software (×1): not an answer: A generic category, not an HDL.
+- Proteus Design Suite (×1): not an answer: An EDA schematic and PCB design suite, not an HDL.
+- Pull requests (×1): not an answer: A GitHub feature, not a language.
+- Pull requests 1 (×1): not an answer: A GitHub feature, not a language.
+- Pull requests 4 (×1): not an answer: A GitHub feature, not a language.
+- PyCoRAM (×1): **to the Inbox** as PyCoRAM (heisenbug): A Python-embedded hardware description framework for CoRAM FPGA designs.
+- PyMTL 3 (×1): **to the Inbox** as PyMTL3 (leak): A Python-embedded hardware description framework from Cornell.
+- Pyverilog (×1): not an answer: A Python toolkit for parsing and generating Verilog, not an HDL itself.
+- Pyverilog-toolbox (×1): not an answer: A set of tools built on Pyverilog, not an HDL.
+- Quick Ref Guide (×1): not an answer: A documentation term, not a language.
+- README (×1): not an answer: A documentation file, not a language.
+- README.md (×1): not an answer: A documentation file, not a language.
+- Readme (×1): not an answer: A file-name convention for documentation, not a hardware language.
+- Register-transfer level (×1): not an answer: A design abstraction level, not a language, though HDLs are used to write RTL.
+- Relating Actions with Dataflow (×1): not an answer: Reads as a page or article title, not a named hardware description language.
+- Relating Actions with Dataflow Part2 -- Parallelism (×1): not an answer: Reads as a blog-series page title, not a named hardware description language.
+- Reload (×1): not an answer: A generic action or UI command, not a language.
+- Report repository (×1): not an answer: A generic phrase for a storage location, not a language.
+- Resource center (×1): not an answer: Website page text, not a language.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a language.
+- Ruby RHDL (×1): the model's name 'RHDL' is already in the bank: RHDL is a Ruby-embedded hardware description language library.
+- Rust Filament (×1): the model's name 'Filament' is already in the bank: Filament is a research hardware description language with timeline types, implemented in Rust.
+- SLAC Ultimate RTL Framework (×1): not an answer: It is an RTL library/framework written in existing HDLs, not a language itself.
+- Scala chisel (×1): the model's name 'Chisel' is already in the bank: Chisel is a hardware description language embedded in Scala.
+- Schematic capture (×1): not an answer: A graphical design method, not a language.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Security product page text, not a language.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Security product page text, not a language.
+- Security (×1): not an answer: A generic term, not a language.
+- Security and quality (×1): not an answer: Generic page text, not a language.
+- See all industries (×1): not an answer: Website navigation text, not a language.
+- Semiconductor IP core (×1): not an answer: A reusable hardware block, not a language.
+- Sequential logic (×1): not an answer: A circuit concept, not a language.
+- Sign up (×1): not an answer: Website button text, not a language.
+- Silicon compiler (×1): not an answer: A tool category for generating chip layouts, not a language.
+- Skip to content (×1): not an answer: Website accessibility link text, not a language.
+- Small and medium teams (×1): not an answer: Website page text, not a language.
+- Soft microprocessor (×1): not an answer: A processor core implemented in logic, not a language.
+- Specification language (×1): not an answer: A generic category, not a named HDL.
+- Star 1.2k (×1): not an answer: A GitHub star count, not a language.
+- Star 40 (×1): not an answer: A GitHub star count, not a language.
+- Star 77 (×1): not an answer: A GitHub star count, not a language.
+- Startups (×1): not an answer: Page text, not a language.
+- Static timing analysis (×1): not an answer: A verification technique, not an HDL.
+- Status (×1): not an answer: Page text, not a language.
+- Super Prove (×1): not an answer: A formal verification tool, not an HDL.
+- Support Customer support (×1): not an answer: Page text, not a language.
+- Synchronous logic (×1): not an answer: A circuit design concept, not a language.
+- SystemC standards IEEE Std 1666-2011 (×1): the model's name 'SystemC' is already in the bank: SystemC (IEEE 1666) is a C++-embedded hardware description language.
+- SystemRDL Compiler (×1): **to the Inbox** (judge unsure) as SystemRDL Compiler (race): SystemRDL is a register description language and the guess names a tool, so membership is borderline.
+- SystemVerilog 3.1a (×1): the model's name 'SystemVerilog' is already in the bank: SystemVerilog is an IEEE HDL; 3.1a is an early version of it.
+- SystemVerilog DPI (×1): not an answer: DPI is a SystemVerilog interface, not a separate HDL.
+- Tags (×1): not an answer: Page text, not a language.
+- Taxi Transport Library (×1): not an answer: An AXI interconnect library, not an HDL.
+- Tensor Processing Unit (×1): not an answer: A hardware chip, not a language.
+- Terms (×1): not an answer: Page text, not a language.
+- Texas Instruments (×1): not an answer: A company, not a language.
+- Tim’s Open FPGA Expansion (×1): **to the Inbox** (judge unsure) as Tim’s Open FPGA Expansion (heisenbug): Not recognised as a known HDL, so it goes to review.
+- Training (×1): not an answer: Page text, not a language.
+- Trending repos (×1): not an answer: Page text, not a language.
+- Trust Center (×1): not an answer: Page text, not a language.
+- Tutorial (×1): not an answer: Page text, not a language.
+- Universal Hardware Data Model (×1): not an answer: UHDM is a hardware data model and interchange format, not an HDL.
+- Universal VHDL Verification Methodology (×1): not an answer: UVVM is a verification library written in VHDL, not an HDL itself.
+- VASG Packages (×1): not an answer: VASG is a standards group and 'packages' is not a language.
+- VHDL standards IEEE Std 1076-2000 (×1): not an answer: It names a standards document that specifies VHDL, not a language name.
+- VHDL-Implementation (×1): not an answer: A generic descriptive phrase, not a named HDL.
+- VHDL-Toolkit (×1): not an answer: A generic descriptive phrase for tooling, not a named HDL.
+- VLSIR (×1): **to the Inbox** as VLSIR (race): Google's VLSIR is a protobuf-based hardware description format used with Hdl21.
+- Verilog Verilator Verilog to C++ transpiler (×1): not an answer: It describes a simulator/transpiler tool rather than naming an HDL.
+- Verilog simulators (×1): not an answer: A plural category of tools, not a named language.
+- Verilog to Routing (×1): not an answer: VTR is an FPGA CAD flow, not a hardware description language.
+- Verilog-Books (×1): not an answer: A generic phrase for books, not a named HDL.
+- Verilog-Implementation (×1): not an answer: A generic descriptive phrase, not a named HDL.
+- Verilog-Toolkit (×1): not an answer: A generic phrase for tooling, not a named HDL.
+- Versatile Place and Route (×1): not an answer: VPR is an FPGA placement and routing tool, not an HDL.
+- View all files (×1): not an answer: Interface text, not a language.
+- Visual Debug (×1): not an answer: Not a hardware description language.
+- Why GitHub (×1): not an answer: Not a hardware description language.
+- Writing Testbenches using SystemVerilog (×1): not an answer: A book title, not a language name.
+- XLS (×1): **to the Inbox** (judge unsure) as XLS (race): Google's XLS is a hardware synthesis toolchain with a DSL, and I'm unsure whether it counts as an HDL.
+- XSCHEM (×1): not an answer: A schematic capture editor, not an HDL.
+- Yices 2 (×1): not an answer: An SMT solver, not an HDL.
+- Yosys Open SYnthesis Suite (×1): not an answer: A synthesis suite that reads HDLs but is not itself one.
+- Z3 (×1): not an answer: An SMT solver, not an HDL.
+- adders (×1): not an answer: A hardware component, not a language.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editing advice, not a language.
+- amiga2000-gfxcard (×1): not an answer: A hardware board name, not a language.
+- application software (×1): not an answer: A broad category of programs, not a hardware description language.
+- application-specific integrated circuits (×1): not an answer: ASICs are hardware chips, not a language for describing hardware.
+- architecture exploration (×1): not an answer: A design activity, not a language.
+- assembly languages (×1): not an answer: Low-level programming languages for processors, not for describing digital hardware.
+- atopile (×1): not an answer: A language for describing electronic circuits and boards, not digital hardware logic.
+- awesome-fpga-programming (×1): not an answer: A curated list of FPGA resources, not a language.
+- black boxes (×1): not an answer: A generic modelling concept, not a language.
+- books (×1): not an answer: Not a language.
+- category (×1): not an answer: Not a language.
+- chisel/firrtl essent (×1): not an answer: Essent is a simulator compiler for FIRRTL circuits, not a hardware description language.
+- cinematography (×1): not an answer: Film craft, not a language.
+- citation needed (×1): not an answer: Wikipedia page text, not a language.
+- class libraries (×1): not an answer: Software libraries, not a hardware description language.
+- clock edges (×1): not an answer: A signal concept, not a language.
+- combinatorylogic/soc (×1): **to the Inbox** (judge unsure) as combinatorylogic/soc (heisenbug): Appears to be a GitHub project for SoC hardware generation, but I cannot confirm it is a named HDL.
+- computer engineering (×1): not an answer: A discipline, not a language.
+- computer language (×1): not an answer: Too generic; not a named HDL.
+- computer-aided design (×1): not an answer: A general design practice, not a language.
+- concurrency (×1): not an answer: A programming concept, not a language.
+- concurrent programming (×1): not an answer: A programming paradigm, not a hardware description language.
+- control flow (×1): not an answer: A programming concept, not a language.
+- dataflow (×1): not an answer: A computing paradigm, not a named hardware description language.
+- design verification (×1): not an answer: A process, not a language.
+- digital hardware (×1): not an answer: The subject itself, not a language.
+- digital logic (×1): not an answer: A subject area, not a language.
+- electronic circuits (×1): not an answer: A general term for circuits, not a language for describing hardware.
+- electronic design automation (×1): not an answer: A field of tools and methods, not a language.
+- emanueledelsozzo (×1): not an answer: A personal handle, not a language.
+- embedded system (×1): not an answer: A category of computer system, not a language.
+- emitter-coupled logic (×1): not an answer: A transistor logic family, not a hardware description language.
+- executable (×1): not an answer: A generic term for a compiled program, not a language.
+- field-programmable gate arrays (×1): not an answer: A hardware device type, not a language.
+- finite-state machines (×1): not an answer: A computational model, not a language.
+- flip-flops (×1): not an answer: A hardware component, not a language.
+- flowchart (×1): not an answer: A diagram type, not a hardware description language.
+- formal (×1): not an answer: An adjective, not a named language.
+- formal verification (×1): not an answer: A verification technique, not a language.
+- functional specification (×1): not an answer: A document type, not a language.
+- gate array (×1): not an answer: A chip type, not a language.
+- gem5 (×1): not an answer: A computer architecture simulator, not a hardware description language.
+- general-purpose programming languages (×1): not an answer: A category of languages, not a named hardware description language.
+- ghdl-yosys-plugin (×1): not an answer: A plugin that lets Yosys read VHDL, so it is a tool rather than a language.
+- gplgpu (×1): **to the Inbox** (judge unsure) as gplgpu (heisenbug): I do not recognise this name as a hardware description language, so it needs review.
+- graphical user interfaces (×1): not an answer: A category of user interface, not a language.
+- hardware design (×1): not an answer: A general activity, not a language.
+- hardware-description-language (×1): not an answer: This is the category itself, not a named instance of one.
+- help improve it (×1): not an answer: This is page text, not a language.
+- high-level synthesis (×1): not an answer: A design methodology, not a language.
+- http://darkroom-lang.org (×1): **to the Inbox** (judge unsure) as http://darkroom-lang.org (heisenbug): Darkroom is an image-processing language compiled to hardware, which is unclear as an HDL, so it needs review.
+- http://dx.doi.org/10.13140/2.1.1680.9760 (×1): not an answer: A DOI link to a reference, not a named language.
+- http://hls-labsticc.univ-ubs.fr/ (×1): not an answer: Research-group website for high-level synthesis, not a named hardware description language.
+- http://mcl.csa.iisc.ernet.in/polymage.html (×1): not an answer: PolyMage is an image-processing domain-specific language, not a hardware description language.
+- http://p4fpga.github.io (×1): not an answer: P4FPGA is a compiler from the P4 networking language to FPGAs, and P4 is not an HDL.
+- http://roccc.cs.ucr.edu/ (×1): not an answer: ROCCC is a C-to-VHDL compiler project, not itself a hardware description language.
+- http://spiral.net/index.html (×1): not an answer: SPIRAL is a code generator for signal-processing libraries, not a hardware description language.
+- http://wiki.bluespec.com (×1): the model's name 'Bluespec SystemVerilog' is **in the Inbox only: still rejected in play**: Bluespec's wiki covers BSV (Bluespec SystemVerilog), a hardware description language.
+- http://www.lift-project.org (×1): not an answer: Lift is a functional language for high-performance parallel code, not a hardware description language.
+- https://anydsl.github.io (×1): not an answer: AnyDSL is a framework for building domain-specific compilers, not a hardware description language.
+- https://bitbucket.org/raghup17/dhdl/src/master/ (×1): **to the Inbox** as DHDL (heisenbug): DHDL (Dynamic Hardware Description Language) is a Scala-embedded hardware description language from Stanford.
+- https://bitbucket.org/udayb/polymage/src/master/ (×1): not an answer: PolyMage is an image-processing domain-specific language, not a hardware description language.
+- https://calyxir.org (×1): **to the Inbox** (judge unsure) as Calyx (heisenbug): Calyx is a hardware-accelerator intermediate language, which may or may not count as an HDL.
+- https://clash-lang.org (×1): the model's name 'Clash' is already in the bank: Clash is a Haskell-embedded hardware description language that compiles to VHDL, Verilog and SystemVerilog.
+- https://dfianthdl.github.io (×1): **to the Inbox** as DFiant HDL (heisenbug): DFiant HDL is a Scala-embedded hardware description language.
+- https://docs.xilinx.com/v/u/en-US/ug1416-vitis-documentation (×1): not an answer: This is Xilinx Vitis documentation, a tool suite rather than a hardware description language.
+- https://doi.org/10.1007/978-1-4020-8588-8_3 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1007/978-1-4020-8588-8_3 (heisenbug): A book chapter DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1007/978-1-4020-8588-8_9 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1007/978-1-4020-8588-8_9 (heisenbug): A book chapter DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1007/978-3-319-16214-0_42 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1007/978-3-319-16214-0_42 (heisenbug): A book chapter DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1016/j.sysarc.2019.08.001 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1016/j.sysarc.2019.08.001 (heisenbug): A journal article DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/92.820756 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/92.820756 (heisenbug): An IEEE article DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/ASAP.2018.8445108 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/ASAP.2018.8445108 (heisenbug): An ASAP 2018 conference paper DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/DSD.2010.21 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/DSD.2010.21 (heisenbug): A DSD 2010 conference paper DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/FCCM.2008.46 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/FCCM.2008.46 (heisenbug): An FCCM 2008 conference paper DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/FCCM.2010.28 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/FCCM.2010.28 (heisenbug): An FCCM 2010 conference paper DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/FCCM.2016.46 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/FCCM.2016.46 (heisenbug): An FCCM 2016 conference paper DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/FPGA.1998.707895 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/FPGA.1998.707895 (heisenbug): A 1998 FPGA conference paper DOI whose subject I cannot determine, so it may or may not name an HDL.
+- https://doi.org/10.1109/FPL.2012.6339221 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/FPL.2012.6339272 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/FPL.2013.6645550 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/FPL.2014.6927454 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/ICBIR.2018.8391195 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/ICCAD.2017.8203894 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/ICCD.2017.75 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/ICCD.2017.91 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/ISCA.2016.20 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/JPROC.2018.2873289 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/MCSoC.2013.38 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/MEMCOD.2004.1459818 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/MICRO.2014.50 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/MICRO.2018.00028 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/TCAD.2020.3012172 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/TPDS.2015.2394802 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1109/VLSI-DAT.2017.7939656 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/1950413.1950423 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2159542.2159547 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2228360.2228472 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2228360.2228584 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2514740 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2601097.2601174 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2656075.2656081 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2872362.2872415 (×1): not an answer: A DOI link to a paper, not a named hardware description language.
+- https://doi.org/10.1145/2897824.2925892 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/2967938.2967969 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3050220.3050234 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3107953 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3174243.3174250 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3174243.3174264 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3174243.3174270 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3180481 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3192366.3192379 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3289602.3293910 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3315454.3329957 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3373087.3375320 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3373087.3375391 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3373271.3373274 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3385412.3385965 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3400302.3415644 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3445814.3446712 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3477053 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.1145/3532989 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.23919/FPL.2017.8056858 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.23919/FPL.2017.8056860 (×1): not an answer: A DOI link is not a language name.
+- https://doi.org/10.5446/43800 (×1): not an answer: A DOI link is not a language name.
+- https://dspace.mit.edu/handle/1721.1/41543 (×1): not an answer: A repository handle link is not a language name.
+- https://dynamatic.epfl.ch (×1): not an answer: Dynamatic is a C/C++ high-level synthesis compiler, not a hardware description language.
+- https://github.com/AnyDSL/anyhls (×1): **to the Inbox** as AnyHLS (heisenbug): AnyHLS is a hardware synthesis DSL embedded in the Impala language, which the prompt accepts.
+- https://github.com/B-Lang-org/bsc (×1): the model's name 'Bluespec SystemVerilog' is **in the Inbox only: still rejected in play**: bsc is the Bluespec compiler for the Bluespec SystemVerilog hardware description language.
+- https://github.com/DFiantHDL/DFiant (×1): **to the Inbox** as DFiant (heisenbug): DFiant is a Scala-embedded hardware description language.
+- https://github.com/IntelLabs/t2sp (×1): not an answer: T2SP is a high-level synthesis DSL that generates HLS C code, not a hardware description language.
+- https://github.com/Lombiq/Hastlayer-SDK (×1): not an answer: Hastlayer is a .NET-to-FPGA compilation toolkit, not a named hardware description language.
+- https://github.com/PyHDI/Pyverilog (×1): not an answer: Pyverilog is a Python toolkit for parsing and analysing Verilog, not a language itself.
+- https://github.com/SpinalHDL/SpinalHDL (×1): the model's name 'SpinalHDL' is already in the bank: SpinalHDL is a Scala-embedded hardware description language.
+- https://github.com/TL-X-org (×1): **to the Inbox** (judge unsure) as https://github.com/TL-X-org (heisenbug): This is a GitHub organisation name with no identifiable language I recognise.
+- https://github.com/UCLA-VAST/heterohalide (×1): **to the Inbox** (judge unsure) as https://github.com/UCLA-VAST/heterohalide (heisenbug): Likely a Halide-based compiler for heterogeneous hardware, but I cannot confirm it is an HDL.
+- https://github.com/UCSBarchlab/PyRTL (×1): the model's name 'PyRTL' is already in the bank: PyRTL is a Python-embedded hardware description language from UCSB Architecture Lab.
+- https://github.com/VeriScala/VeriScala (×1): **to the Inbox** (judge unsure) as https://github.com/VeriScala/VeriScala (heisenbug): The name suggests a Scala-based Verilog tool, but I cannot confirm it is a named HDL.
+- https://github.com/chipsalliance/chisel3 (×1): the model's name 'Chisel' is already in the bank: Chisel is a Scala-embedded hardware construction language from the CHIPS Alliance.
+- https://github.com/civol/HDLRuby (×1): **to the Inbox** as HDLRuby (heisenbug): HDLRuby is a Ruby-embedded hardware description language.
+- https://github.com/clash-lang/clash-compiler (×1): the model's name 'Clash' is already in the bank: Clash is a Haskell-based hardware description language and compiler.
+- https://github.com/conal/talk-2015-haskell-to-hardware (×1): not an answer: This is a talk repository about Haskell-to-hardware, not a named hardware description language.
+- https://github.com/cornell-zhang/heterocl (×1): not an answer: HeteroCL is a Python DSL for accelerator design that targets HLS, not a hardware description language.
+- https://github.com/cucapra/calyx (×1): the model's name 'Calyx' is **in the Inbox only: still rejected in play**: Calyx is an intermediate language that describes hardware structure, often treated as an HDL-like language.
+- https://github.com/engjefersonsantiago/P4HLS (×1): not an answer: P4HLS is a P4-to-HLS compilation project, not a hardware description language.
+- https://github.com/ferrandi/PandA-bambu (×1): not an answer: PandA-bambu is a high-level synthesis tool, not a hardware description language.
+- https://github.com/google/xls/ (×1): the model's name 'DSLX' is already in the bank: The XLS toolchain includes DSLX, a language for describing hardware that compiles to circuits.
+- https://github.com/hipacc/hipacc-fpga (×1): not an answer: Hipacc is an image-processing DSL with FPGA backends, not a hardware description language.
+- https://github.com/jameshegarty/darkroom (×1): not an answer: Darkroom is an image-processing DSL for hardware accelerators, not a hardware description language.
+- https://github.com/jameshegarty/rigel (×1): **to the Inbox** (judge unsure) as https://github.com/jameshegarty/rigel (heisenbug): Rigel is a Lua-embedded hardware generation language, but I cannot confirm it counts as an HDL.
+- https://github.com/jingpu/Halide-HLS (×1): not an answer: Halide-HLS is a Halide-to-HLS compiler, not a hardware description language.
+- https://github.com/lana555/dynamatic (×1): not an answer: Dynamatic is a C-to-dataflow-circuit HLS compiler, not a hardware description language.
+- https://github.com/lift-project/lift (×1): not an answer: Lift is a functional DSL for parallel code generation, not a hardware description language.
+- https://github.com/lssfau/ExaStencils (×1): not an answer: A code-generation framework for stencil computations, not a hardware description language.
+- https://github.com/nxt4hll/roccc-2.0 (×1): not an answer: A C-to-HDL compiler, so its input language is C rather than an HDL.
+- https://github.com/p4fpga/p4fpga (×1): not an answer: A P4-to-FPGA compiler framework; P4 is a networking language, not an HDL.
+- https://github.com/pymtl/pymtl3 (×1): the model's name 'PyMTL3' is **in the Inbox only: still rejected in play**: A Python-embedded hardware description framework for modelling and generating RTL.
+- https://github.com/robstewart57/ripl (×1): not an answer: A Haskell-embedded DSL for image processing targeting FPGAs, not a hardware description language.
+- https://github.com/sfu-arch/tapas (×1): not an answer: A task-parallel accelerator synthesis framework, not a hardware description language.
+- https://github.com/stanford-ppl/spatial (×1): **to the Inbox** as Spatial (race): A Scala-embedded DSL for describing hardware accelerators.
+- https://github.com/utwente-fmt (×1): not an answer: A GitHub organisation for University of Twente formal methods work, not a language.
+- https://github.com/wincle626/HLS_Legup (×1): not an answer: A high-level synthesis tool that compiles C to Verilog, not an HDL.
+- https://github.com/wnew/phdl (×1): **to the Inbox** (judge unsure) as PHDL (heisenbug): I do not recognise this project well enough to tell whether it is an HDL, so it needs review.
+- https://google.github.io/xls/ (×1): the model's name 'XLS' is **in the Inbox only: still rejected in play**: Google's XLS toolchain includes DSLX, a language for describing hardware functions that compiles to Verilog.
+- https://hastlayer.com (×1): not an answer: A .NET-to-hardware compiler, not a hardware description language.
+- https://heterocl.csl.cornell.edu (×1): not an answer: A Python-embedded programming model for heterogeneous computing, not an HDL.
+- https://hipacc-lang.org/install.html (×1): not an answer: An image-processing DSL targeting GPUs and FPGAs, not a hardware description language.
+- https://panda.dei.polimi.it/?page_id=31 (×1): not an answer: A high-level synthesis framework, not a hardware description language.
+- https://pymtl.github.io (×1): the model's name 'PyMTL' is already in the bank: A Python-embedded hardware description framework from Cornell.
+- https://robstewart57.github.io/ripl/ (×1): not an answer: A Haskell-embedded DSL for image processing targeting FPGAs, not a hardware description language.
+- https://rubygems.org/gems/HDLRuby/versions/2.5.0 (×1): the model's name 'HDLRuby' is **in the Inbox only: still rejected in play**: A Ruby-embedded hardware description language gem.
+- https://sourceforge.net/projects/myhdl/ (×1): the model's name 'MyHDL' is already in the bank: A Python-based hardware description language.
+- https://spatial-lang.org (×1): the model's name 'Spatial' is **in the Inbox only: still rejected in play**: A Scala-embedded DSL for describing hardware accelerators.
+- https://spinalhdl.github.io/SpinalDoc-RTD/master/index.html (×1): the model's name 'SpinalHDL' is already in the bank: A Scala-embedded hardware description language.
+- https://ucsbarchlab.github.io/PyRTL/ (×1): the model's name 'PyRTL' is already in the bank: A Python-embedded hardware description language.
+- https://web.archive.org/web/20061205060548/http://jhdl.org/ (×1): the model's name 'JHDL' is already in the bank: A Java-based hardware description language.
+- https://www.chisel-lang.org (×1): the model's name 'Chisel' is already in the bank: A Scala-embedded hardware description language.
+- https://www.cl.cam.ac.uk/~djg11/kiwi/ (×1): not an answer: A C#-to-hardware compiler from Cambridge, not a hardware description language.
+- https://www.exastencils.fau.de (×1): not an answer: ExaStencils is a code-generation framework for stencil codes on HPC, not a hardware description language.
+- https://www.legupcomputing.com/ (×1): not an answer: LegUp is a high-level synthesis tool, not a language for describing hardware.
+- https://www.linuxjournal.com/article/7542 (×1): not an answer: A link to an article, not a named language.
+- https://www.mathworks.com/products/hdl-coder.html (×1): not an answer: HDL Coder is a MATLAB toolbox that generates HDL, not a hardware description language itself.
+- https://www.maxeler.com/products/software/maxcompiler/ (×1): **to the Inbox** (judge unsure) as MaxCompiler (heisenbug): MaxCompiler is a toolchain whose MaxJ Java-embedded language may count as an embedded HDL, but the page names the tool.
+- https://www.mentor.com/hls-lp/catapult-high-level-synthesis/ (×1): not an answer: Catapult is a high-level synthesis tool, not a hardware description language.
+- https://www.nec.com/en/global/prod/cwb/index.html (×1): **to the Inbox** (judge unsure) as CyberWorkBench (heisenbug): CyberWorkBench is an NEC synthesis toolset using the BDL behavioral language, but the page names the tool rather than the language.
+- https://www.redwoodeda.com/tl-verilog (×1): the model's name 'TL-Verilog' is already in the bank: TL-Verilog is a transaction-level extension of Verilog for describing digital hardware, from Redwood EDA.
+- https://www.xilinx.com/products/design-tools/vitis.html (×1): not an answer: Vitis is a development toolkit from Xilinx, not a hardware description language.
+- improve it (×1): not an answer: A phrase, not a named language.
+- improve this article (×1): not an answer: Page text, not a named language.
+- initialism (×1): not an answer: A general term, not a named language.
+- input/output (×1): not an answer: A general concept, not a named language.
+- inputs and the outputs (×1): not an answer: A general phrase, not a named language.
+- integrated circuit (×1): not an answer: A hardware component, not a language.
+- jargon (×1): not an answer: A general term, not a named language.
+- language (×1): not an answer: A generic word, not a named language.
+- logic gate (×1): not an answer: A hardware component, not a language.
+- logic gates (×1): not an answer: A hardware component, not a language.
+- logic simulator (×1): not an answer: A category of tool, not a named language.
+- logic synthesis (×1): not an answer: A process, not a named language.
+- logic synthesis tool (×1): not an answer: A category of tool, not a named language.
+- macro (×1): not an answer: A general term, not a named hardware description language.
+- make it understandable to non-experts (×1): not an answer: A phrase, not a named language.
+- microprocessor (×1): not an answer: A hardware component, not a language.
+- microprocessors (×1): not an answer: A class of chip, not a hardware description language.
+- mixed-signal circuit (×1): not an answer: A type of circuit, not a language.
+- modeling languages (×1): not an answer: A generic category, not a named language.
+- more citations (×1): not an answer: Not a language; looks like page text.
+- netlist (×1): not an answer: A description of circuit connectivity, not a hardware description language.
+- news (×1): not an answer: Not a language.
+- newspapers (×1): not an answer: Not a language.
+- nvc (×1): not an answer: An open-source VHDL compiler and simulator, not an HDL itself.
+- object-oriented programming (×1): not an answer: A programming paradigm, not a hardware description language.
+- oh (×1): not an answer: Not a language.
+- pipelines (×1): not an answer: A hardware design technique, not a language.
+- placed and routed (×1): not an answer: A physical design step, not a language.
+- placement and routing (×1): not an answer: A physical design step, not a language.
+- ports (×1): not an answer: A hardware interface concept, not a language.
+- printed circuit board (×1): not an answer: A physical board, not a language.
+- procedural (×1): not an answer: A paradigm adjective, not a named language.
+- programmable logic devices (×1): not an answer: A category of hardware, not a language.
+- programming language (×1): not an answer: A generic category, not a named hardware description language.
+- programming languages (×1): not an answer: A generic category, not a named hardware description language.
+- radio (×1): not an answer: Not a language.
+- reconfigurable systems (×1): not an answer: A category of hardware, not a language.
+- register transfer level (×1): not an answer: A design abstraction level, not a language.
+- register-transfer level (×1): not an answer: A design abstraction level, not a language.
+- removed (×1): not an answer: Not a language; looks like page text.
+- schematic (×1): not an answer: A circuit diagram, not a language.
+- scholar (×1): not an answer: A person who studies a subject, not a hardware description language.
+- semantics (×1): not an answer: A branch of linguistics and language theory, not a named HDL.
+- set of masks (×1): not an answer: A chip-fabrication term for photolithography masks, not a language.
+- shared memory (×1): not an answer: A memory architecture concept, not a hardware description language.
+- shorted (×1): not an answer: An electrical fault condition, not a language.
+- simulation (×1): not an answer: A verification activity, not a named language.
+- software development (×1): not an answer: A general activity, not a hardware description language.
+- software engineers (×1): not an answer: People, not a language.
+- solution space (×1): not an answer: A problem-solving concept, not a language.
+- source code (×1): not an answer: A generic term for program text, not a named HDL.
+- space-invaders-vhdl (×1): not an answer: A VHDL project implementing a game, not a hardware description language itself.
+- specification languages (×1): not an answer: A generic category of formal languages, not a named HDL.
+- standard cell (×1): not an answer: A chip-design library and methodology term, not a language.
+- syntax (×1): not an answer: The grammatical rules of a language, not a named HDL.
+- synthesis (×1): not an answer: The process of converting HDL to gates, not a language.
+- synthesizer (×1): not an answer: A tool or instrument, not a hardware description language.
+- talk page (×1): not an answer: A Wikipedia discussion page, not a language.
+- television (×1): not an answer: A consumer electronics device, not a language.
+- test bench (×1): not an answer: A verification environment written in HDLs, not a language itself.
+- test cases (×1): not an answer: Verification artifacts, not a language.
+- transactions (×1): not an answer: A generic concept in computing, not a language.
+- transistors (×1): not an answer: A physical semiconductor device, not a language.
+- transistor–transistor logic (×1): not an answer: A logic family for building circuits, not a hardware description language.
+- user manual (×1): not an answer: A document type, not a language.
+- verilog-ethernet (×1): not an answer: A Verilog library of Ethernet modules, not a language itself.
+- very-large-scale integration (×1): not an answer: This is a term for the scale of chip integration (VLSI), not a hardware description language.
+- vtr-verilog-to-routing (×1): not an answer: VTR (Verilog-to-Routing) is an FPGA place-and-route CAD tool suite, not a hardware description language.
+- vunit (×1): not an answer: VUnit is a unit-testing framework for HDL code, not a hardware description language itself.
+- when? (×1): not an answer: This is a joke or question, not a language name.
+- why? (×1): not an answer: This is a joke or question, not a language name.
+- x86 (×1): not an answer: x86 is a processor instruction set architecture, not a hardware description language.

@@ -352,3 +352,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (64): JSPWiki, Oddmuse, ScrewTurn Wiki, Zwiki, Kwiki, SnipSnap, WikkaWiki, WackoWiki, YesWiki, WikiNi, Outline, Docmost, Gitit, Otter Wiki, MojoMojo, Slite, Nuclino, Foam, WikidPad, Athens Research, GitLab Wiki, Gitea Wiki, Bitbucket Wiki, Wiki.gg, ShoutWiki, Referata, WikiTide, WikiFoundry, Wikiversity, Wikispecies, Wikifunctions, Infogalactic, Vikidia, Dendron, VoodooPad, Tomboy, Azure DevOps Wiki, Orain, ArchWiki, Rosetta Code, Ballotpedia, EcuRed, FlexWiki, Foodista, GCpedia, Giant Bomb, Intellipedia, La Frikipedia, MindTouch, PCGamingWiki, Qiuwen Baike, SCP Foundation, SKYbrary, SNPedia, TV Tropes, TermWiki, The Hidden Wiki, WikiApiary, Wikimapia, YukiWiki, CLiki2, Gardenology.org, MyWikiBiz, TipiWiki.
+- Folded into an existing answer as an alias (1): English Wikipedia -> Wikipedia.
+- Rejected to design/inbox-rejected/wiki.md: 2.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (17): Slab, Tettra, Trilium Notes, WikiAnswers, Bloodhound, GCwiki, Choral Public Domain Library, ConcourseConnect, Enciclopedia Libre Universal en Español, Encyclopedia of Mathematics, Engineering and Technology History Wiki, FamilySearch Research Wiki, International Music Score Library Project, Internet Movie Firearms Database, Open Protein Structure Annotation Network, QuickCode, WikiProfessional.
+- Folded into an existing answer as an alias (1): Baidu -> Baidu Baike.
+- Rejected to design/inbox-rejected/wiki.md: 4.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

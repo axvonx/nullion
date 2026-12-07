@@ -1,0 +1,47 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## distributed-hash-table · Name a distributed hash table
+- Ace Stream · ×1
+- Amazon Elastic File System · ×1
+- Background Intelligent Transfer Service · ×1
+- BitVault · ×1
+- Chimera · ×1
+- Cloud · ×1
+- Cloud storage · ×1
+- Cloudian · ×1
+- Comparison of streaming media software · ×1
+- Content delivery network · ×1
+- Cooperative storage cloud · ×1
+- DCache · ×1
+- Dat · ×1
+- Data center · ×1
+- Decentralized autonomous organization · ×1
+- Distributed block storage · ×1
+- Distributed data storage systems · ×1
+- Filecoin · ×1
+- Globule · ×1
+- Hyphanet · ×1
+- InterPlanetary File System · ×1
+- Jigdo · ×1
+- Kad network · ×1
+- Legion · ×1
+- MagmaFS · ×1
+- Metalink · ×1
+- Ono · ×1
+- OpenIO · ×1
+- Osiris · ×1
+- OverSim · ×1
+- PeerTube · ×1
+- Presearch · ×1
+- Proactive network provider participation for P2P · ×1
+- Rawflow · ×1
+- RozoFS · ×1
+- Seeks · ×1
+- Self-certifying File System · ×1
+- Simple Sloppy Semantic Database · ×1
+- Solid project · ×1
+- Space-based architecture · ×1
+- This list may not reflect recent changes · ×1
+- Tox instant messenger · ×1
+- Tuotu · ×1
+- ZeroNet · ×1

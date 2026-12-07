@@ -1,0 +1,510 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## device-jailbreak · Name a console or phone jailbreak exploit
+- 0x01FFB808 · ×1
+- 0x10012000 · ×1
+- 0xEFF00000 · ×1
+- 0xEFF00000 / 0xDFF00000 ARM11 kernel virtual-memory · ×1
+- 1.0.0-X · ×1
+- 10.0.0-X · ×1
+- 10.1.0-X · ×1
+- 10.4.0-X · ×1
+- 11.0.0-X · ×1
+- 11.13.0-X · ×1
+- 11.14.0-X · ×1
+- 11.17.0-X · ×1
+- 11.2.0-X · ×1
+- 11.3.0-X · ×1
+- 11.4.0-X · ×1
+- 11.6.0-X · ×1
+- 11.8.0-X · ×1
+- 2.0.0-X · ×1
+- 3.0.0-X · ×1
+- 32bits of actual console-unique TWLNAND keydata · ×1
+- 3DS key-generator · ×1
+- 5.0.0-X · ×1
+- 9.0.0-X · ×1
+- 9.3.0-X · ×1
+- 9.5.0-X · ×1
+- 9.6.0-X · ×1
+- 9.7.0-X · ×1
+- A-63146698 · ×1
+- AES · ×1
+- AM · ×1
+- AM IDisplayController · ×1
+- AM IDisplayController ClearCaptureBuffer OOB · ×1
+- AM IDisplayController TakeScreenShotOfOwnLayer OOB · ×1
+- AM IStorage · ×1
+- AM IStorage infoleak · ×1
+- AM module APcert infoleak via 00000000.ctx files · ×1
+- AM stack/.bss infoleak via AM:ReadTwlBackupInfo · ×1
+- AM:ReadTwlBackupInfo · ×1
+- AMPXI:ExportDSiWare · ×1
+- AMPXI:ExportDSiWare export path · ×1
+- AMPXI:ValidateDSiWareSectionMAC · ×1
+- AMPXI:ValidateDSiWareSectionMAC AES keyslot reuse · ×1
+- ARM9/ARM11 bootrom vectors point at uninitialized RAM · ×1
+- AffinityMask/processorid validation · ×1
+- Amfi interpose · ×1
+- Amiibo · ×1
+- AppTapp Installer · ×1
+- AppendAudioInBuffer · ×1
+- AppendAudioOutBuffer · ×1
+- Application · ×1
+- BCAT_Content_Container · ×1
+- Bad irq_id check in CreateInterruptEvent · ×1
+- Bluetooth · ×1
+- Bluetooth A-63146698 · ×1
+- BluetoothDevicesSettings · ×1
+- Boot · ×1
+- Boot straps are not relatched on watchdog resets · ×1
+- Boot9 · ×1
+- Boot9 AES keyinit function issues · ×1
+- Boot9 FIRM loading doesn't blacklist memory-mapped I/O · ×1
+- Broadpwn · ×1
+- Broken RNG for Loader ASLR · ×1
+- Broken RNG for ro ASLR · ×1
+- Broken RNG used by ns · ×1
+- Buffer overflow in StringConversion::T2Char8 · ×1
+- CECD · ×1
+- CECD Streetpass message exheader stack-smashing · ×1
+- CECD TMP files parser multiple vulnerabilities · ×1
+- CECD message box access · ×1
+- CECD packet type 0x32/0x34 stack-smashing · ×1
+- CECD:ndm · ×1
+- CECD:ndm SetNZoneMacFilter · ×1
+- CFG · ×1
+- CFG :CreateConfigInfoBlk integer underflow · ×1
+- CFG11_GPUPROT · ×1
+- CFG9_SYSPROT9 · ×1
+- CFG9_SYSPROT9 bit1 not set by Kernel9 · ×1
+- CIA · ×1
+- CRO0 · ×1
+- CROs · ×1
+- CRR0 · ×1
+- CSND · ×1
+- CSND sysmodule crash due to out of bounds parameters · ×1
+- CTCert · ×1
+- CTPK buffer overflow · ×1
+- CVE-2016-4622 · ×1
+- CVE-2016-4657 · ×1
+- CVE-2017-7005 · ×1
+- CVE-2018-4441 · ×1
+- Command · ×1
+- Command input/output buffer permissions · ×1
+- Command request/response buffer overflow · ×1
+- CreateStorage · ×1
+- Cryptosystem · ×1
+- DLP · ×1
+- DSi / 3DS-TWL key-generator · ×1
+- DSiWare_Exports · ×1
+- DSiWare_Exports CTCert verification · ×1
+- Dazzozo · ×1
+- Def1nit3lyN0tAJa1lbr3akTool · ×1
+- Disc swapping exploits · ×1
+- Dopamine-roothide · ×1
+- ENL · ×1
+- EncryptionType3 · ×1
+- Ex · ×1
+- FAT FS code null-deref · ×1
+- FIRM · ×1
+- FIRM launch doesn't check target FIRM version · ×1
+- FIRM partitions · ×1
+- FIRM partitions known-plaintext · ×1
+- FS · ×1
+- FS:EnumerateExtSaveData · ×1
+- FSDIR null-deref · ×1
+- FSDir:Close · ×1
+- FSPXI · ×1
+- FSPXI OpenArchive SD permissions · ×1
+- FUSE_DIS_PGM not written by package1 · ×1
+- Factory firmware is vulnerable to sighax · ×1
+- GMMU DMA attack · ×1
+- GPU · ×1
+- GSP · ×1
+- GSPGPU:AcquireRight · ×1
+- GSPGPU:TriggerCmdReqQueue · ×1
+- Game · ×1
+- Gamecard_Services_PXI · ×1
+- Gamecard_Services_PXI unchecked REG_CTRCARDCNT transfer-size · ×1
+- Generating the keysector console-unique keys with ITCM+Boot9 · ×1
+- GetReleasedAudioInBuffer · ×1
+- GetReleasedAudioOutBuffer · ×1
+- HID · ×1
+- HID module shared-mem · ×1
+- HIPC · ×1
+- HTTP · ×1
+- HackerOne report · ×1
+- Home Depot · ×1
+- Home Menu · ×1
+- Homebrew exploits · ×1
+- HorizonOS Kernel · ×1
+- IFileSystem · ×1
+- IPC response handle-count unvalidated · ×1
+- IPHUC · ×1
+- IR · ×1
+- ITCM · ×1
+- Improper validation of DSiWare title SRLs · ×1
+- Infoleak in nvservices system module · ×1
+- Infoleak with Joy-Con HidCommand PairingIn · ×1
+- Infoleak with hid:sys SetButtonConfigStorage{name}Deprecated · ×1
+- Initialize · ×1
+- Insecure encryption · ×1
+- Internet Browser · ×1
+- JIT · ×1
+- JIT usability issues · ×1
+- Jailbreak Monte · ×1
+- JailbreakMe 4.0 · ×1
+- Jailbreaks for iOS 10 · ×1
+- Jailbreaks for iOS 11 · ×1
+- Jailbreaks for iOS 12 · ×1
+- Jailbreaks for iOS 13 · ×1
+- Jailbreaks for iOS 14 · ×1
+- Jailbreaks for iOS 15 · ×1
+- Jailbreaks for iOS 16 · ×1
+- Jailbreaks for iOS 17 · ×1
+- Jailbreaks for iOS 18 · ×1
+- Jailbreaks for iOS 26 · ×1
+- Jailbreaks for iOS 4 · ×1
+- Jailbreaks for iOS 5 · ×1
+- Jailbreaks for iOS 6 · ×1
+- Jailbreaks for iOS 7 · ×1
+- Jailbreaks for iOS 8 · ×1
+- Jailbreaks for iOS 9 · ×1
+- Jailbreaks for iPhone OS 1 · ×1
+- Jailbreaks for iPhone OS 2 · ×1
+- Jailbreaks for iPhone OS 3 · ×1
+- Jailbreaks for tvOS 10 · ×1
+- Jailbreaks for tvOS 11 · ×1
+- Jailbreaks for tvOS 12 · ×1
+- Jailbreaks for tvOS 13 · ×1
+- Jailbreaks using 0x24000 Segment Overflow Exploit · ×1
+- Jailbreaks using Pwnage 2.0 Exploit · ×1
+- Jailbreaks using alloc8 Exploit · ×1
+- Jailbreaks using checkm8 Exploit · ×1
+- Jailbreaks using limera1n Exploit · ×1
+- Jailbreaks using usb control msg · ×1
+- Joy-Con · ×1
+- KLinkedListNode · ×1
+- KProcess · ×1
+- Kernel .text mapped executable in usermode · ×1
+- Kernel RWX identity mapping never unmapped · ×1
+- Keygen · ×1
+- KeygenLdr · ×1
+- LAN · ×1
+- LDN · ×1
+- LFCS · ×1
+- Leak of normal-key matching a key-generator key · ×1
+- Leak of normal-key matching a key-scrambler key · ×1
+- Legacy iOS Kit · ×1
+- Load CRO into the target process using its handle · ×1
+- Loader · ×1
+- MP · ×1
+- MP cmd1 out-of-bounds handle read · ×1
+- MP:SendDataFrame · ×1
+- MP:SendDataFrame missing input array index validation · ×1
+- MSET · ×1
+- MSET9 · ×1
+- MVD · ×1
+- MVDSTD:SetupOutputBuffers · ×1
+- MacAddress · ×1
+- Mario Kart World · ×1
+- Memory Controller not properly secured · ×1
+- Missed BPMP Exception Vector Writes · ×1
+- Missing AES key clearing · ×1
+- MrNbaYoh · ×1
+- MulticastList · ×1
+- Multiple KLinkedListNode SlabHeap use after free bugs · ×1
+- Myria · ×1
+- NAND keystore · ×1
+- NCCH · ×1
+- NCSD Header · ×1
+- NEWSS · ×1
+- NEWSS service command notificationID validation failure · ×1
+- NEWSS:SetNotificationHeader · ×1
+- NEX · ×1
+- NFC · ×1
+- NFC module service command buf-overflows · ×1
+- NIM · ×1
+- NIMS:StartDownload · ×1
+- NOTE · ×1
+- NS · ×1
+- NVGPU_GPU_IOCTL_WAIT_FOR_PAUSE · ×1
+- NVMAP_IOC_ALLOC · ×1
+- NVMAP_IOC_FREE · ×1
+- NWM · ×1
+- NWM service-cmd state null-ptr deref · ×1
+- NWMUDS:Bind · ×1
+- NWMUDS:DecryptBeaconData · ×1
+- NWMUDS:DecryptBeaconData heap buffer overflow · ×1
+- NWMUDS:InitializeWithVersion · ×1
+- NWMUDS:Unbind · ×1
+- NX bootloader · ×1
+- New3DS has same boot ROM as Old3DS · ×1
+- New3DS-only AES keyXs · ×1
+- No RAM clearing on reboots · ×1
+- Non-atomic mutexes · ×1
+- Normmatt · ×1
+- Null-dereference in panic · ×1
+- OOB write in audio system module · ×1
+- OTP · ×1
+- OTP data · ×1
+- One · ×1
+- Optional Pia packet encryption · ×1
+- Originally discovered in Pia v5.x for Switch · ×1
+- Other Jailbreaks · ×1
+- Overly permissive SPL service · ×1
+- PS RSA · ×1
+- PS RSA commands buffer overflows · ×1
+- PXI · ×1
+- PXI Command input/output buffer permissions · ×1
+- PXI cmdbuf buffer overrun · ×1
+- PXI pxi_id bad check · ×1
+- PXIAM · ×1
+- PXIAM :ImportCertificates · ×1
+- PabloMK7 · ×1
+- Palera1n-roothide · ×1
+- Pia · ×1
+- Pia vulns · ×1
+- PlaySoundDirectly · ×1
+- Pohlig-Hellman algorithm · ×1
+- PointerBufferSize · ×1
+- Potential svcWaitForAddress thread use-after-free · ×1
+- Press A -> select the bottom menu entry in the list · ×1
+- Profile Selector · ×1
+- Profile Selector uninitialized input data · ×1
+- Profile_Selector · ×1
+- Pseudocode of the function before it was fixed · ×1
+- Qwertyoruiop · ×1
+- REV2 · ×1
+- RO · ×1
+- RO-module · ×1
+- RSA keyslots · ×1
+- RSA keyslots don't clear exponent when setting modulus · ×1
+- RSA signature padding checks · ×1
+- Rambo6Glaz · ×1
+- Rearrangable keys in the NAND keystore · ×1
+- Redsn0w Lite · ×1
+- Region free · ×1
+- Reisyukaku · ×1
+- RequestUpdate · ×1
+- Resource limit use-after-free · ×1
+- Riley · ×1
+- Rocky Racoon · ×1
+- SD · ×1
+- SHA_HASH register · ×1
+- SM · ×1
+- SM-module · ×1
+- SMC · ×1
+- SPI · ×1
+- SPI service out-of-bounds write · ×1
+- SRL header · ×1
+- SSL · ×1
+- SSLoth · ×1
+- SVC · ×1
+- SVC stack allocation overflows · ×1
+- SVC table too small · ×1
+- SVCs · ×1
+- SciresM · ×1
+- Secure Monitor · ×1
+- Security Engine · ×1
+- Select the SEGA icon -> press A · ×1
+- Semi-tethered Jailbreaks · ×1
+- Semi-untethered Jailbreaks · ×1
+- SetMulticastList · ×1
+- Shiny Quagsire · ×1
+- Single session services not really single session · ×1
+- Sonic Mania · ×1
+- Splatoon 2 · ×1
+- Splatoon 3 · ×1
+- Splatoon Raiders · ×1
+- Stack smash in TSEC firmware's KeygenLdr · ×1
+- Summary · ×1
+- Super Mario Party · ×1
+- Syscall Infoleaks · ×1
+- System modules vulnerable to selective downgrade attacks · ×1
+- TSEC · ×1
+- TSEC has access to the secure kernel carveout · ×1
+- TSEC signature validation design flaw leads to fake-signing · ×1
+- TWL_FIRM cmd-9 unchecked offset · ×1
+- Tatsuko · ×1
+- Tethered Jailbreaks · ×1
+- Thog · ×1
+- Title downgrading via AM · ×1
+- Title_Database · ×1
+- Totally-not-spyware v2 · ×1
+- TotallyNotSpyware · ×1
+- Transfer Memory leak in nvservices system module · ×1
+- TuxSH · ×1
+- UDS · ×1
+- UDS beacon additional-data buffer overflow · ×1
+- Unchecked domain ID in common IPC code · ×1
+- Uncleared New3DS keyslot 0x11 · ×1
+- Uncleared input structs for LDN · ×1
+- Uninitialized data output for · ×1
+- Untethered Jailbreaks · ×1
+- Useless SM off-by-one write · ×1
+- Using IPC input buffers as output buffers · ×1
+- Vale · ×1
+- Weak Security Engine context validation · ×1
+- Web-applets OpenSSL broken RNG · ×1
+- WebApplet · ×1
+- Wii system flaws · ×1
+- WulfyStylez · ×1
+- Yannik · ×1
+- Yellows8 · ×1
+- am · ×1
+- apps · ×1
+- arm9loader runs on Old3DS · ×1
+- arm9loaderhax · ×1
+- audctl · ×1
+- audctl GetTargetDeviceInfo infoleak · ×1
+- audio · ×1
+- audio RequestUpdate IPC buffer sizes not properly validated · ×1
+- audio RequestUpdate SplitterDestinationData unvalidated · ×1
+- audio RequestUpdate SplitterInfo unvalidated · ×1
+- audren · ×1
+- audren UpdateMixes OOB mem-copy · ×1
+- audren uncleared TransferMemory · ×1
+- bluetooth · ×1
+- bluetooth BSA allowed ATT MTU is too large · ×1
+- bluetooth BSA bsa_sv_av_cback stack buffer overflow · ×1
+- bluetooth EventInfo infoleak · ×1
+- bluetooth stack buffer overflow with HID DATA packets · ×1
+- bsd · ×1
+- bsdsocket · ×1
+- bsdsocket SendMMsgNoMem/RecvMMsgNoMem OOB access · ×1
+- bsdsockets · ×1
+- bsdsockets ioctl SIOCGIFCONF infoleak · ×1
+- bsdsockets ioctl SIOCGIFMEDIA input can contain ptr · ×1
+- btm · ×1
+- built-in system modules · ×1
+- console-unique NAND keystore decryption key · ×1
+- csrng · ×1
+- ctr-httpwn · ×1
+- daeken · ×1
+- dark_samus · ×1
+- data-frame · ×1
+- diff · ×1
+- domain messages · ×1
+- enhanced-arm9loaderhax · ×1
+- enl::TransportManager::updateReceiveBuffer_ · ×1
+- expLDR · ×1
+- firmlaunch-hax · ×1
+- fs · ×1
+- handles · ×1
+- handling · ×1
+- hardware generated key · ×1
+- here · ×1
+- hexkyz · ×1
+- hid:dbg · ×1
+- hid:sys · ×1
+- hid:sys ButtonConfig s32 array-index not validated · ×1
+- hidbus · ×1
+- hidbus EnableJoyPollingReceiveMode infoleak · ×1
+- hidbus GetJoyPollingReceivedData buffer overflow · ×1
+- hthh · ×1
+- iPod touch · ×1
+- initialization · ×1
+- ipctakeover · ×1
+- kernelhax via gspwn · ×1
+- key = AES-ENCRYPT · ×1
+- key data · ×1
+- ktemkin · ×1
+- kynex7510 · ×1
+- ldn · ×1
+- ldn SendActionFrame buffer overflow · ×1
+- loader-aslr-solver · ×1
+- lp2p · ×1
+- lp2p DHCP server buffer overflow · ×1
+- maconstack · ×1
+- mapped · ×1
+- memchunk-headers · ×1
+- memchunkhax · ×1
+- memchunkhax2 · ×1
+- memchunkhax2.1 · ×1
+- memchunkhdr · ×1
+- migration · ×1
+- motezazer · ×1
+- movable.sed · ×1
+- naehrwert · ×1
+- networkstruct · ×1
+- nfc · ×1
+- nfc Initialize buffer overflow · ×1
+- nfc SendCommandByPassThrough buffer overflow · ×1
+- ns · ×1
+- nspwn · ×1
+- ntrcardhax · ×1
+- nv · ×1
+- nv NVGPU_GPU_IOCTL_GET_CHARACTERISTICS Ioctl3 infoleak · ×1
+- nvhax · ×1
+- nvservices · ×1
+- one · ×1
+- one exception · ×1
+- ovln:snd · ×1
+- ovln:snd OpenSender unvalidated count · ×1
+- package1ldr · ×1
+- pepsipu · ×1
+- pk1ldrhax · ×1
+- psc · ×1
+- pxips9 AES keyslot reuse · ×1
+- qlutoo · ×1
+- report · ×1
+- ro · ×1
+- safecerthax · ×1
+- safefirmhax · ×1
+- safefirmhax 1.1 · ×1
+- sasbus · ×1
+- sasbus StartPeriodicReceiveMode infoleak · ×1
+- save key · ×1
+- sd · ×1
+- seedminer · ×1
+- services · ×1
+- sharedmem · ×1
+- shinyquagsire23 · ×1
+- shuffle2 · ×1
+- signature = AES-ENCRYPT · ×1
+- slowhax/waithax · ×1
+- smcCpuSuspend · ×1
+- smcReadWriteRegister · ×1
+- spl · ×1
+- srv:pm · ×1
+- srv:pm" process registration · ×1
+- ssl · ×1
+- ssl CVE-2021-43527 · ×1
+- ssl Certificate verification bypass · ×1
+- ssl broken RNG · ×1
+- superhax · ×1
+- svcBackdoor · ×1
+- svcBreak · ×1
+- svcControlMemory · ×1
+- svcControlMemory MemoryOperation MAP memory-permissions · ×1
+- svcControlMemory Parameter checks · ×1
+- svcCreateProcess · ×1
+- svcGetInfo · ×1
+- svcGetResourceLimit · ×1
+- svcGetThreadList · ×1
+- svcGetThreadList process reference leak · ×1
+- svcKernelSetState · ×1
+- svcKernelSetState op=3 could map the NULL page · ×1
+- svcMapProcessMemory · ×1
+- svcMapProcessMemory can map the NULL page · ×1
+- svcReadProcessMemory/svcWriteProcessMemory memory · ×1
+- svcSetProcessIdealProcessor · ×1
+- svcStartInterProcessDma · ×1
+- svcUnbindInterrupt · ×1
+- svcUnbindInterrupt double free when irqId = 15 · ×1
+- svcWaitForAddress · ×1
+- syscalls · ×1
+- title-downgrading · ×1
+- transfermeme · ×1
+- usbhs · ×1
+- usbhs uninitialized IClientEpSession · ×1
+- version · ×1
+- veryslowpidhax · ×1
+- vtable · ×1
+- warmboot binary · ×1
+- wlan · ×1
+- wlan SetMulticastList heap buffer overflow · ×1
+- yellows8 · ×1
+

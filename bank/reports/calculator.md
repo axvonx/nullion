@@ -310,3 +310,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:54 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (53): Sinclair Cambridge, Busicom 141-PF, Texas Instruments SR-10, TI Datamath, Casio Mini, Canon Pocketronic, Anita Mk VIII, Sharp QT-8D, Casio AL-1000, Wang LOCI-2, Mathatron, Casio fx-115ES, Casio fx-991EX, Casio fx-570, Casio fx-300ES, Sharp EL-506, Sharp EL-531, TI SR-50, Casio fx-1, Casio fx-100, Casio fx-9750G, Sharp EL-9900, TI SR-52, Casio fx-3600P, TI Programmable 88, TI Business Analyst, TI BA-35, Casio FC-100V, Sharp EL-733A, HP-80, HP-38E, Casio FC-200V, Sharp Compet, Casio HR-100TM, Sharp Elsi Mate, Olivetti Tetractys, Olivetti Elettrosumma, TI-5040, Monroe Educator, Schickard's calculating clock, Hamann Manus, Keuffel & Esser Log-Log Duplex Decitrig, Pickett N600, Faber-Castell 2/83N, Post Versalog, Keuffel & Esser Deci-Lon, Pickett N3, Pickett Microline 120, Hemmi 255, Aristo Studio 0968, Concise Model 300, Thacher calculating instrument, Nestler 23R.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/calculator.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,215 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## linux-tracing-tool · Name a Linux tracing tool
+- 1. Power state switch events · ×1
+- 1. Slab allocation of small objects of unknown type · ×1
+- 2. Histogram Trigger Command · ×1
+- 2. Listing Available Events · ×1
+- 2. Slab allocation of small objects of known type · ×1
+- 3. Defining an event-enabled tracepoint · ×1
+- 4. Per-CPU Allocator Activity · ×1
+- 5. Analysing Event Variances with PCL · ×1
+- 5. External Fragmentation · ×1
+- 6. Higher-Level Analysis with Helper Scripts · ×1
+- 7. In-kernel trace event API · ×1
+- 7. Lower-Level Analysis with PCL · ×1
+- AI Flame Graphs · ×1
+- AWS re:Invent 2019 · ×1
+- About this blog · ×1
+- Active Bench · ×1
+- All development-process docs · ×1
+- BPF Perf book · ×1
+- BPF Performance Tools book · ×1
+- BPF slides · ×1
+- Blog index · ×1
+- Book sale until Dec 1 · ×1
+- Boot-time tracing Overview · ×1
+- Brendan Gregg has a kprobe script · ×1
+- Brendan Gregg's Blog · ×1
+- Brendan@Intel.com · ×1
+- CPU Sampling · ×1
+- Colony Graphs · ×1
+- CoreSight Embedded Cross Trigger · ×1
+- CoreSight System Configuration Manager · ×1
+- Coresight CPU Debug Module · ×1
+- Coresight Dummy Trace Module · ×1
+- DTrace Tools · ×1
+- DTraceToolkit · ×1
+- Debugging kernel crashes · ×1
+- Deirdré Straughan · ×1
+- Deterministic Automata Instrumentation · ×1
+- Deterministic Automata Monitor Synthesis · ×1
+- Doom GPU Flame Graphs · ×1
+- DtkshDemos · ×1
+- Dynamic ftrace with the function graph tracer · ×1
+- ETMv4 sysfs linux driver programming reference · ×1
+- Entry data size and exit handlers on the same function · ×1
+- Event Histograms 1. Introduction · ×1
+- Event Tracing 1. Introduction · ×1
+- Examples of using the tracer · ×1
+- Explanation Keyword Space-separated arguments · ×1
+- Filtering which functions to trace · ×1
+- Flame Graphs · ×1
+- Flame Scope · ×1
+- Fprobe-based Event Tracing · ×1
+- Fprobe-based Event Tracing Overview · ×1
+- Frequency Trails · ×1
+- From DTrace to Linux · ×1
+- From an LWN article · ×1
+- Full Site Map · ×1
+- Function Tracer Design Introduction · ×1
+- Function arguments at exit · ×1
+- Function arguments at kretprobe · ×1
+- Functions and structures · ×1
+- Guessing Game · ×1
+- HAVE_DYNAMIC_FTRACE · ×1
+- HAVE_DYNAMIC_FTRACE + HAVE_FUNCTION_GRAPH_TRACER · ×1
+- HAVE_FTRACE_MCOUNT_RECORD · ×1
+- HAVE_FUNCTION_GRAPH_FP_TEST · ×1
+- HAVE_FUNCTION_GRAPH_TRACER · ×1
+- HAVE_FUNCTION_TRACER · ×1
+- HAVE_SYSCALL_TRACEPOINTS · ×1
+- Hardware Latency Detector · ×1
+- Hardware Latency Detector Introduction · ×1
+- Heat Maps · ×1
+- HiSilicon PCIe Tune and Trace device · ×1
+- HiSilicon PCIe Tune and Trace device Introduction · ×1
+- Histogram Design Notes ‘hist_debug’ trace event files · ×1
+- Homepage · ×1
+- I hope this helped! · ×1
+- I think that’s it · ×1
+- In-kernel memory-mapped I/O tracing · ×1
+- In-kernel memory-mapped I/O tracing Preparation · ×1
+- Intel is listening · ×1
+- Kernel Line Tracing · ×1
+- Kprobe-based Event Tracing · ×1
+- Kprobe-based Event Tracing Overview · ×1
+- Kprobes Features and Limitations · ×1
+- LISA14 · ×1
+- LTTng & SystemTap frontends · ×1
+- Latency tracing and events · ×1
+- Leaving Intel · ×1
+- Linux Crisis Tools · ×1
+- Linux Foundation · ×1
+- Linux Perf · ×1
+- Linux Profiling at Netflix · ×1
+- Linux tracing zine · ×1
+- LinuxCon North America 2014 · ×1
+- Lockless Ring Buffer Design · ×1
+- Making the Ring Buffer Lockless: · ×1
+- Mechanisms for collecting your delicious data · ×1
+- Mechanisms for collecting your delicious delicious data · ×1
+- Monitorama talk · ×1
+- NMI Trace Events nmi_handler · ×1
+- Netflix End of Series 1 · ×1
+- No More Blue Fridays · ×1
+- Notes on Analysing Behaviour Using Events and Tracepoints · ×1
+- Notes on BPF & eBPF · ×1
+- Off-CPU Analysis · ×1
+- On "AI Brendans" or "Virtual Brendans · ×1
+- Options in the Boot Config · ×1
+- Oracle Linux DTrace · ×1
+- Other Sites · ×1
+- PNG · ×1
+- Per-Probe Event Filtering · ×1
+- Perf Methods · ×1
+- Persistent buffers across boots · ×1
+- Polytechnique Montréal · ×1
+- Python 3 has dtrace probes · ×1
+- RSS · ×1
+- Read output from files in /sys/kernel/debug/tracing/ · ×1
+- Running osnoise tracer without workload · ×1
+- Runtime Verification Runtime Verification · ×1
+- SCaLE11x · ×1
+- Selecting function filters via index · ×1
+- Share the callbacks with kprobes · ×1
+- Skip to main content · ×1
+- Specials · ×1
+- Start Here · ×1
+- Static Tracepoints · ×1
+- Synopsis of fprobe-events · ×1
+- Synopsis of kprobe_events · ×1
+- Synopsis of uprobe_tracer · ×1
+- Sys Perf book · ×1
+- System Trace Module stm_source · ×1
+- Systems Performance 2nd Ed · ×1
+- Systems Performance book · ×1
+- Systemtap kernel module · ×1
+- TCP retransmits · ×1
+- TIL · ×1
+- TODO · ×1
+- TSA Method · ×1
+- TensorFlow Library Performance · ×1
+- Terminology used in this Document · ×1
+- The Return of the Frame Pointers · ×1
+- The bcc frontend for eBPF · ×1
+- The fprobe entry/exit handler · ×1
+- The ftrace_ops structure · ×1
+- The kprobes debugfs interface · ×1
+- The kprobes sysctl interface · ×1
+- Third Stage Engineering · ×1
+- Trace performance monitoring and diagnostics monitor · ×1
+- Tracefs ring-buffer memory mapping · ×1
+- Tracefs ring-buffer memory mapping Overview · ×1
+- Tracing Function Tracer Design · ×1
+- USDT · ×1
+- USDT / dtrace probes · ×1
+- USE Method · ×1
+- USENIX SREcon APAC 2023 · ×1
+- Ulia Ea · ×1
+- Userspace function calls · ×1
+- Using Coresight for Kernel panic and Watchdog reset · ×1
+- Using SystemTap · ×1
+- Using ftrace to hook to functions · ×1
+- Using ftrace to hook to functions Introduction · ×1
+- Using the Linux Kernel Tracepoints · ×1
+- Using the Linux Kernel Tracepoints Purpose of tracepoints · ×1
+- Using the tracer for debugging · ×1
+- Using the tracer for debugging Introduction · ×1
+- Various ftrace frontends · ×1
+- Velocity tutorial · ×1
+- WSS Estimation · ×1
+- What can you trace? · ×1
+- Why Don't You Use · ×1
+- Why I joined OpenAI · ×1
+- Write to files in /sys/kernel/debug/tracing/ · ×1
+- You ask the linux kernel to trace malloc for you from libc · ×1
+- You call the perf_event_open system call · ×1
+- You decide you want to trace a kprobe · ×1
+- You decide you want to trace the malloc function in libc · ×1
+- You have your precious precious data! · ×1
+- a picture version · ×1
+- architecture document · ×1
+- article on ftrace · ×1
+- brendan gregg has a good post from 2015 · ×1
+- choosing a linux tracer · ×1
+- comments powered by Disqus · ×1
+- dynamic ftrace · ×1
+- eBPF Documentary · ×1
+- eBPF Observability Tools Are Not Security Tools · ×1
+- eBPF Tools · ×1
+- eBPF samples · ×1
+- flame graph · ×1
+- function counting · ×1
+- function graph tracer · ×1
+- here · ×1
+- hist_debug’ trace event files · ×1
+- home · ×1
+- https://github.com/iovisor/bcc · ×1
+- ktap Examples · ×1
+- my homepage · ×1
+- off-CPU Time Flame Graphs · ×1
+- perf Examples · ×1
+- perf_events Examples · ×1
+- perf_events page · ×1
+- relayfs or something · ×1
+- slide 28 · ×1
+- some conclusions · ×1
+- subsecond offset spectrogram · ×1
+- summary in pictures · ×1
+- systemtap-lwtools · ×1
+- this paper from 2004 · ×1
+- timerlat and osnoise · ×1
+- trace entries · ×1
+- what tracing tool should I use though · ×1
+

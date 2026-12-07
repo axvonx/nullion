@@ -340,3 +340,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (43): CPPM, Irdeto, OMA DRM, SDMI, PlaysForSure, Liquid Audio, Mobipocket DRM, Microsoft Reader DRM, Arxan, Armadillo, Key Management Service, Rockey, iLok, V-Max!, Vorpal, PlayStation wobble groove, Xbox security chain, Activation Lock, CPS-2 encryption, Civolution, NexGuard, ContentArmor, Helix DRM, ProtectDisc, ASProtect, Sentinel LDK, Active Directory Rights Management Services, AXMEDIS, B-CAS, Burst Cutting Area, Common Scrambling Algorithm, DVD region code, DigiCipher, Digital Entertainment Content Ecosystem, Digital Video Express, Irdeto CryptoWorks, SECA Mediaguard, Secure Digital Music Initiative, Selectable Output Control, Self-Protecting Digital Content, Sony ARccOS, XrML, Secure Digital Container.
+- Folded into an existing answer as an alias (4): Sentinel SuperPro -> Sentinel HASP, Trademark Security System -> 10NES, ADEPT -> Adobe Content Server, Cisco Videoscape VideoGuard -> VideoGuard.
+- Rejected to design/inbox-rejected/copy-protection.md: 5.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:13 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Alpha-DISC, Verimatrix, DVB-CSA, Regional Playback Control, DIVX, Media Key Block, S-63, Trymedia.
+- Folded into an existing answer as an alias (1): Product activation -> Microsoft Product Activation.
+- Rejected to design/inbox-rejected/copy-protection.md: 4.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

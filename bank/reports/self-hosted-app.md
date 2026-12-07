@@ -391,3 +391,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:57 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (36): PocketBase, Medusa, Nginx Proxy Manager, Firezone, Pelican Panel, Crafty Controller, Pangolin, Serviio, Universal Media Server, Anubis, Zarafa, phpGroupWare, Gitorious, Sonarr, Tautulli, Airsonic-Advanced, Zigbee2MQTT, Homebridge, Technitium DNS Server, Blocky, Padloc, File Browser, Gitblit, cgit, Wiki.js, Grav, TiddlyWiki, XWiki, WriteFreely, Umami, Netdata, Zabbix, Gatus, Tiny Tiny RSS, Shiori, Shaarli.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/self-hosted-app.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

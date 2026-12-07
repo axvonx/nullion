@@ -1,0 +1,1080 @@
+# Missed-guess triage: http-status-code.md (2026-12-07)
+
+## http-status-code · Name an HTTP status code
+
+- 1xx (×1): not an answer: A status class (1xx), not a three-digit registered code.
+- 2xx (×1): not an answer: A status class (2xx), not a three-digit registered code.
+- 3xx (×1): not an answer: A status class (3xx), not a three-digit registered code.
+- 4xx (×1): not an answer: A status class (4xx), not a three-digit registered code.
+- 5xx (×1): not an answer: A status class (5xx), not a three-digit registered code.
+- ABEND (×1): not an answer: A mainframe abnormal-termination term, not an HTTP status code.
+- ALTSVC (×1): not an answer: An HTTP header field (Alt-Svc), not a status code.
+- ARPA Registry (×1): not an answer: A registry name, not an HTTP status code.
+- Abort (×1): not an answer: Not a registered HTTP status code or reason phrase.
+- About (×1): not an answer: Website navigation text, not a status code.
+- About RFC Editor (×1): not an answer: Website navigation text, not a status code.
+- About Us (×1): not an answer: Website navigation text, not a status code.
+- About Us About RFC Editor (×1): not an answer: Concatenated page navigation text, not a status code.
+- Absence (×1): not an answer: Not a registered HTTP status code or reason phrase.
+- Abstract (×1): not an answer: Not a registered HTTP status code or reason phrase.
+- Abuse Information (×1): not an answer: Page text or a contact label, not a status code.
+- Accept (×1): not an answer: An HTTP request header, not a status code.
+- Accept- Encoding (×1): not an answer: An HTTP request header (Accept-Encoding), not a status code.
+- Accept- Language (×1): not an answer: An HTTP request header (Accept-Language), not a status code.
+- Accept-Charset (×1): not an answer: An HTTP request header, not a status code.
+- Accept-Ranges (×1): not an answer: An HTTP response header, not a status code.
+- Acknowledgements (×1): not an answer: Page text, not a status code.
+- Add to Set Added to 38 Sets (×1): not an answer: Page UI text, not a status code.
+- Additional Response Fields (×1): not an answer: Page text or a section heading, not a status code.
+- Allow (×1): not an answer: An HTTP response header, not a status code.
+- Amazon Web Services (×1): not an answer: A cloud provider, not an HTTP status code.
+- Apache HTTP Server (×1): not an answer: A web server software product, not a status code.
+- Apache web server (×1): not an answer: A web server software product, not a status code.
+- Appending data to a resource's existing representation (×1): not an answer: A section heading describing the PATCH method, not a status code.
+- Appendix A (×1): not an answer: A document section label, not a status code.
+- Appendix A Collected ABNF (×1): not an answer: A document section title, not a status code.
+- Appendix B (×1): not an answer: A document section label, not a status code.
+- Appendix B Changes from Previous RFCs (×1): not an answer: A document section title, not a status code.
+- Appendix B.1 (×1): not an answer: A document section label, not a status code.
+- Appendix C.2.2 (×1): not an answer: A document section label, not a status code.
+- Application Handling of Field Names (×1): not an answer: A document section heading, not a status code.
+- Application failure (×1): not an answer: A generic phrase, not a registered HTTP status code.
+- April Fools' jokes (×1): not an answer: Not a status code; the April Fools-related code 418 is named by its reason phrase, not this.
+- ArcGIS Server (×1): not an answer: A mapping server software product, not a status code.
+- Archive (×1): not an answer: A generic word, not a registered HTTP status code.
+- Attacks Based on Command (×1): not an answer: A security section heading, not a status code.
+- Attacks Based on File and Path Names (×1): not an answer: A security section heading, not a status code.
+- Attacks Using Shared- Dictionary Compression (×1): not an answer: A security section heading, not a status code.
+- Attacks via Protocol Element Length (×1): not an answer: A security section heading, not a status code.
+- Authenticating Clients to Proxies (×1): not an answer: A section heading about authentication, not a status code.
+- Authenticating Users to Origin Servers (×1): not an answer: A section heading about authentication, not a status code.
+- Authentication Considerations (×1): not an answer: A section heading, not a status code.
+- Authentication Parameters (×1): not an answer: A section heading, not a status code.
+- Authentication Scheme (×1): not an answer: A generic term, not a registered HTTP status code.
+- Authentication Scheme Extensibility (×1): not an answer: A section heading, not a status code.
+- Authentication Scheme Name ¶ (×1): not an answer: Document section anchor from an RFC, not a status code.
+- Authentication Scheme Registration (×1): not an answer: Describes an IANA registration procedure, not a status code.
+- Authentication Scheme Registry (×1): not an answer: An IANA registry for auth schemes, not a status code.
+- Authentication- Info (×1): not an answer: A response header field, not a status code.
+- Author Resources (×1): not an answer: RFC document section heading, not a status code.
+- Authoritative Access (×1): not an answer: Not a status code or registry entry.
+- Authorization (×1): not an answer: A request header field, not a status code.
+- Authors' Addresses (×1): not an answer: RFC document section heading, not a status code.
+- B ¶ browser Section 3.5 ¶ (×1): not an answer: Page text with RFC section markers, not a status code.
+- B.1 (×1): not an answer: RFC appendix section number, not a status code.
+- B.1 Changes from RFC 2818 (×1): not an answer: RFC appendix heading, not a status code.
+- B.2 (×1): not an answer: RFC appendix section number, not a status code.
+- B.2 Changes from RFC 7230 (×1): not an answer: RFC appendix heading, not a status code.
+- B.3 (×1): not an answer: RFC appendix section number, not a status code.
+- B.3 Changes from RFC 7231 (×1): not an answer: RFC appendix heading, not a status code.
+- B.4 (×1): not an answer: RFC appendix section number, not a status code.
+- B.4 Changes from RFC 7232 (×1): not an answer: RFC appendix heading, not a status code.
+- B.5 (×1): not an answer: RFC appendix section number, not a status code.
+- B.5 Changes from RFC 7233 (×1): not an answer: RFC appendix heading, not a status code.
+- B.6 (×1): not an answer: RFC appendix section number, not a status code.
+- B.6 Changes from RFC 7235 (×1): not an answer: RFC appendix heading, not a status code.
+- B.7 (×1): not an answer: RFC appendix section number, not a status code.
+- B.7 Changes from RFC 7538 (×1): not an answer: RFC appendix heading, not a status code.
+- B.8 (×1): not an answer: RFC appendix section number, not a status code.
+- B.8 Changes from RFC 7615 (×1): not an answer: RFC appendix heading, not a status code.
+- B.9 (×1): not an answer: Section heading from an RFC document, not an HTTP status code.
+- B.9 Changes from RFC 7694 (×1): not an answer: Appendix heading from an RFC, not an HTTP status code.
+- BCP13 (×1): not an answer: BCP is an IETF document series label, not a status code.
+- BCP178 (×1): not an answer: BCP is an IETF document series label, not a status code.
+- BCP35 (×1): not an answer: BCP is an IETF document series label, not a status code.
+- BREACH (×1): not an answer: Name of a compression side-channel attack on HTTPS, not a status code.
+- Bad command or file name (×1): not an answer: Windows/DOS error message, not an HTTP reason phrase.
+- Basic access authentication (×1): not an answer: Authentication scheme, not a status code.
+- Basic access authentication Digest access authentication (×1): not an answer: Concatenated section headings, not a status code.
+- BibTeX (×1): not an answer: Bibliography format, not an HTTP status code.
+- Bing (×1): not an answer: Microsoft search engine, not a status code.
+- Black (×1): not an answer: Colour, not a status code.
+- Blue (×1): not an answer: Colour, not a status code.
+- Bomb icon (×1): not an answer: Icon, not a status code.
+- Browse all RFCs (×1): not an answer: Website navigation text, not a status code.
+- Browser Fingerprinting (×1): not an answer: Tracking technique, not a status code.
+- Bujlow (×1): not an answer: Surname of a researcher, not a status code.
+- Byte Ranges (×1): not an answer: HTTP range request concept, not a status code.
+- CACHING (×1): not an answer: Generic concept, not a status code.
+- CONNECT (×1): not an answer: HTTP request method, not a status code.
+- COOKIE (×1): not an answer: HTTP state mechanism, not a status code.
+- CSV (×1): not an answer: File format, not a status code.
+- Cache-Control and Expires (×1): not an answer: HTTP header fields, not a status code.
+- Caches (×1): not an answer: Generic term, not a status code.
+- Challenge and Response (×1): not an answer: Authentication concept, not a status code.
+- Changes from Previous RFCs (×1): not an answer: A section heading from an RFC, not a registered status code.
+- Changes from RFC 2818 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7230 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7231 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7232 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7233 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7235 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7538 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7615 (×1): not an answer: An RFC section heading, not a status code.
+- Changes from RFC 7694 (×1): not an answer: An RFC section heading, not a status code.
+- Charset (×1): not an answer: A header-field concept, not a status code.
+- Client Error 4xx (×1): not an answer: A status class covering many codes, not a single three-digit code.
+- Cloud Foundry (×1): not an answer: A platform-as-a-service, not a status code.
+- Cloudflare (×1): not an answer: A company name, not a status code.
+- Cloudflare Turnstile (×1): not an answer: A CAPTCHA service, not a status code.
+- Collected ABNF (×1): not an answer: A grammar appendix in an RFC, not a status code.
+- Combining Parts (×1): not an answer: An RFC section heading, not a status code.
+- Comments (×1): not an answer: A generic term, not a status code.
+- Common Log Format (×1): not an answer: A web server log format, not a status code.
+- Common Method Properties (×1): not an answer: An RFC section heading, not a status code.
+- Common Rules for Defining Field Values (×1): not an answer: An RFC section heading, not a status code.
+- Compact HTML (×1): not an answer: A markup-related term, not a status code.
+- Compact HTML , (×1): not an answer: A markup-related term with a stray comma, not a status code.
+- Comparison (×1): not an answer: A generic term, not a status code.
+- Compress Coding (×1): not an answer: A content-coding concept, not a status code.
+- Compression (×1): not an answer: Names an HTTP topic or header-related term, not a status code reason phrase in the IANA registry.
+- Conditional Requests (×1): not an answer: Section title in RFC 9110, not a status code reason phrase.
+- Confidentiality of Credentials (×1): not an answer: Security considerations heading in the HTTP specs, not a status code.
+- Conformance (×1): not an answer: Section heading in the HTTP specs, not a status code.
+- Connection (×1): not an answer: Connection is a header field name, not a registered status code.
+- Connections (×1): not an answer: Plural of a section/topic name in the HTTP specs, not a status code.
+- Considerations for New Authentication Schemes (×1): not an answer: IANA registry guidance heading, not a status code.
+- Considerations for New Content Codings (×1): not an answer: IANA registry guidance heading, not a status code.
+- Considerations for New Field Names (×1): not an answer: IANA registry guidance heading, not a status code.
+- Considerations for New Field Values (×1): not an answer: IANA registry guidance heading, not a status code.
+- Considerations for New Fields (×1): not an answer: IANA registry guidance heading, not a status code.
+- Considerations for New Methods (×1): not an answer: IANA registry guidance heading, not a status code.
+- Considerations for New Range Units (×1): not an answer: IANA registry guidance heading, not a status code.
+- Considerations for New Status Codes (×1): not an answer: IANA registry guidance heading about adding status codes, not a status code itself.
+- Contact (×1): not an answer: Generic word; not a registered HTTP status code reason phrase.
+- Content (×1): not an answer: Generic term; not a registered HTTP status code reason phrase.
+- Content Coding Extensibility (×1): not an answer: Section heading in the HTTP specs, not a status code.
+- Content Coding Registration (×1): not an answer: IANA registry section heading, not a status code.
+- Content Coding Registry (×1): not an answer: Names a registry, not a status code.
+- Content Codings (×1): not an answer: Section topic in the HTTP specs, not a status code.
+- Content Negotiation (×1): not an answer: HTTP concept and section title, not a status code.
+- Content Negotiation Field Features (×1): not an answer: Section heading in the HTTP specs, not a status code.
+- Content Negotiation Fields (×1): not an answer: Section heading in the HTTP specs, not a status code.
+- Content Semantics (×1): not an answer: Title of an HTTP specification, not a status code.
+- Content negotiation (×1): not an answer: HTTP concept and section title, not a status code.
+- Content- Encoding (×1): not an answer: A header field name, not a status code.
+- Content- Language (×1): not an answer: A header field name, not a status code.
+- Content- Location (×1): not an answer: A header field name, not a status code.
+- Content-Length (×1): not an answer: A header field name, not a status code.
+- Content-Range (×1): not an answer: A header field name, not a status code.
+- Content-Type (×1): not an answer: A header field name, not a status code.
+- Control Data (×1): not an answer: A section or concept in the HTTP specs, not a status code.
+- Cookie (×1): not an answer: A header field name, not a status code.
+- Copyright Notice (×1): not an answer: A section heading in the HTTP specs, not a status code.
+- Core Semantics (×1): not an answer: A section title in RFC 9110, not a status code.
+- Credentials (×1): not an answer: A general authentication term, not a status code.
+- Credentials and Idle Clients (×1): not an answer: A section heading in the HTTP specs, not a status code.
+- Custom error pages (×1): not an answer: A web design concept, not a status code.
+- DELETE (×1): not an answer: A request method, not a status code.
+- DNT (×1): not an answer: A privacy header (Do Not Track), not a status code.
+- Datatracker (×1): not an answer: The IETF's document-tracking tool, not a status code.
+- Date (×1): not an answer: A header field name, not a status code.
+- Date/Time Formats (×1): not an answer: A section heading in RFC 9110, not a status code.
+- Deflate Coding (×1): not an answer: A content coding, not a status code.
+- Demolition Man (×1): not an answer: A film title, not a status code.
+- Denial- of- Service Attacks Using Range (×1): not an answer: A security section heading in RFC 9110, not a status code.
+- Deprecation of userinfo in http (×1): not an answer: A spec section title, not a status code.
+- Description ¶ (×1): not an answer: A section heading fragment with a pilcrow, not a status code.
+- Determining the Target Resource (×1): not an answer: A section heading in RFC 9110, not a status code.
+- Device and data errors (×1): not an answer: A generic error category, not a registered HTTP status code.
+- Digest access authentication (×1): not an answer: This is an authentication scheme (RFC 7616), not a status code; the related code is 401 Unauthorized.
+- Directory Index (×1): not an answer: A web server directory-listing concept, not an IANA-registered HTTP status code.
+- Disclosure of Fragment after Redirects (×1): not an answer: A security-considerations heading from a specification, not a status code.
+- Disclosure of Personal Information (×1): not an answer: Specification section text, not a status code.
+- Disclosure of Product Information (×1): not an answer: Specification section text, not a status code.
+- Disclosure of Sensitive Information in URIs (×1): not an answer: Specification section text, not a status code.
+- Document Queue (×1): not an answer: A generic queue concept, not an HTTP status code.
+- Does not compute (×1): not an answer: A joke answer, not a status code.
+- Domain Names (×1): not an answer: A DNS concept, not an HTTP status code.
+- Domains (×1): not an answer: A generic networking term, not an HTTP status code.
+- Download RFCs (×1): not an answer: A page-text action, not a status code.
+- ETag (×1): not an answer: An HTTP response header for cache validation, not a status code.
+- ETag 1 (×1): not an answer: An HTTP header value form, not a registered status code.
+- Easter egg (×1): not an answer: A generic term; the teapot joke is 418 I'm a Teapot, but this is not a status code name.
+- Elastic Load Balancing (×1): not an answer: An AWS load-balancing service, not an HTTP status code.
+- Err1912 (×1): not an answer: Not a registered HTTP status code in the IANA registry.
+- Err5433 (×1): not an answer: Not a registered HTTP status code in the IANA registry.
+- Errata in RFCs (×1): not an answer: Refers to RFC corrections, not an HTTP status code.
+- Error Handling (×1): not an answer: A generic concept, not an HTTP status code.
+- Error messages (×1): not an answer: A generic concept, not an HTTP status code.
+- Establishing Authority (×1): not an answer: Specification section heading, not a status code.
+- Establishing a Protection Space (×1): not an answer: Specification section heading (RFC 7235), not a status code.
+- Evaluation of Preconditions (×1): not an answer: Specification section heading, not a status code.
+- Example Message Exchange (×1): not an answer: Specification section text, not a status code.
+- Exchange ActiveSync (×1): not an answer: A Microsoft mobile sync protocol, not an HTTP status code.
+- Expand sidebar (×1): not an answer: UI text, not an HTTP status code.
+- Expect (×1): not an answer: Name of a request header field, not a status code.
+- Extending HTTP (×1): not an answer: Section heading from the spec, not a status code.
+- Fahrenheit 451 (×1): the model's name '451' is already in the bank: Nickname for HTTP 451 Unavailable For Legal Reasons (RFC 7725), a pun on the book title.
+- Fatal exception error (×1): not an answer: Generic error phrase, not a registered status code.
+- Fatal system error (×1): not an answer: Generic error phrase, not a registered status code.
+- Field Extensibility (×1): not an answer: Spec section heading, not a status code.
+- Field Limits (×1): not an answer: Spec section heading, not a status code.
+- Field Lines and Combined Field Value (×1): not an answer: Spec section heading, not a status code.
+- Field Name (×1): not an answer: Spec term for header names, not a status code.
+- Field Name Registration (×1): not an answer: Spec section heading, not a status code.
+- Field Name Registry (×1): not an answer: Refers to the header field registry, not the status code registry.
+- Field Names (×1): not an answer: Spec term for header names, not a status code.
+- Field Order (×1): not an answer: Spec section heading, not a status code.
+- Field Values (×1): not an answer: Spec term for header values, not a status code.
+- Fields (×1): not an answer: Generic spec term for header fields, not a status code.
+- Figure 1 (×1): not an answer: Figure label from the spec, not a status code.
+- Figure 2 (×1): not an answer: Figure label from the spec, not a status code.
+- Figure 3 (×1): not an answer: Figure label from the spec, not a status code.
+- Find IPR Disclosures from the IETF (×1): not an answer: Page text from the IETF site, not a status code.
+- For Authors How RFCs are created (×1): not an answer: Page text from the RFC Editor site, not a status code.
+- Framing and Completeness (×1): not an answer: Spec section heading, not a status code.
+- From (×1): not an answer: Name of a request header field, not a status code.
+- GET (×1): not an answer: HTTP request method, not a status code.
+- GNU Taler (×1): not an answer: Payment system project, not a registered status code.
+- Generation (×1): not an answer: A generic word, not an HTTP status code.
+- Georgiev (×1): not an answer: A surname, not an HTTP status code.
+- Google (×1): not an answer: A company name, not an HTTP status code.
+- Google Developers (×1): not an answer: A website name, not an HTTP status code.
+- Google.com's (×1): not an answer: Page text fragment, not an HTTP status code.
+- Guru Meditation (×1): not an answer: A Varnish cache error banner, not a registered IANA status code.
+- Gzip Coding (×1): not an answer: A content-coding token, not a status code.
+- HEAD (×1): not an answer: An HTTP request method, not a status code.
+- HPACK (×1): not an answer: A header compression format, not a status code.
+- HTML (×1): not an answer: A markup language, not a status code.
+- HTML , (×1): not an answer: Stray punctuation around HTML, not a status code.
+- HTTP (×1): not an answer: The protocol itself, not a status code.
+- HTTP 403 (×1): the model's name '403 Forbidden' is already in the bank: 403 Forbidden is a registered status code in the IANA HTTP Status Code Registry.
+- HTTP 404 (×1): the model's name '404 Not Found' is already in the bank: 404 Not Found is a registered status code in the IANA HTTP Status Code Registry.
+- HTTP 418 (×1): the model's name "418 I'm a Teapot" is already in the bank: 418 is listed in the IANA HTTP Status Code Registry, though marked unused.
+- HTTP 451 (×1): the model's name '451 Unavailable For Legal Reasons' is already in the bank: 451 is registered by RFC 7725 in the IANA HTTP Status Code Registry.
+- HTTP Authentication (×1): not an answer: A authentication framework, not a status code.
+- HTTP Client- Initiated Content- Encoding (×1): not an answer: A title of an HTTP extension, not a status code.
+- HTTP Over TLS (×1): not an answer: A name for HTTPS, not a status code.
+- HTTP Status Code 308 (×1): the model's name '308 Permanent Redirect' is already in the bank: 308 Permanent Redirect is a registered status code in the IANA HTTP Status Code Registry.
+- HTTP header injection (×1): not an answer: A vulnerability class, not a status code.
+- HTTP parameter pollution (×1): not an answer: A vulnerability class, not a status code.
+- HTTP referer (×1): not an answer: A request header, not a status code.
+- HTTP request smuggling (×1): not an answer: A vulnerability class, not a status code.
+- HTTP response splitting (×1): not an answer: A vulnerability class, not a status code.
+- HTTP response status codes (×1): not an answer: A category name, not a specific three-digit status code.
+- HTTP status codes (×1): not an answer: A category name, not a specific status code.
+- HTTP-Related URI Schemes (×1): not an answer: A section of RFC 9110, not a status code.
+- HTTP-date (×1): not an answer: A date format used in HTTP headers, not a status code.
+- HTTP/1.0 (×1): not an answer: A protocol version, not a status code.
+- HTTP/1.1 (×1): not an answer: A protocol version, not a status code.
+- HTTP/1.1 Authentication (×1): not an answer: An RFC section title, not a status code.
+- HTTP/1.1 Conditional Requests (×1): not an answer: An RFC section title, not a status code.
+- HTTP/1.1 Message Syntax and Routing [*] (×1): not an answer: An RFC document title, not a status code.
+- HTTP/1.1 Range Requests (×1): not an answer: An RFC section title, not a status code.
+- HTTP/1.1 Semantics and Content (×1): not an answer: An RFC document title, not a status code.
+- HTTP/2 (×1): not an answer: A protocol version, not a status code.
+- HTTP/3 (×1): not an answer: A protocol version, not a status code.
+- HTTPS (×1): not an answer: A protocol, not a status code.
+- Halt and Catch Fire (×1): not an answer: A CPU instruction joke, not a registered HTTP status code.
+- Header Fields (×1): not an answer: A category of HTTP headers, not a status code.
+- Header fields (×1): not an answer: A category of HTTP headers, not a status code.
+- History and Evolution (×1): not an answer: A section heading from HTTP documentation, not a status code.
+- Home (×1): not an answer: A generic word, not a status code.
+- Host (×1): not an answer: A request header field, not a status code.
+- Host and :authority (×1): not an answer: Request header and pseudo-header fields, not a status code.
+- How RFCs are created (×1): not an answer: A page or question about RFC process, not a status code.
+- How can I use RFCs? (×1): not an answer: A question about RFC usage, not a status code.
+- Hyper Text Coffee Pot Control Protocol (×1): not an answer: The joke protocol from RFC 2324; the status code 418 is not named by this phrase.
+- Hypertext Transfer Protocol (×1): not an answer: The full name of HTTP, not a status code.
+- IAB.org (×1): not an answer: IAB.org is the Internet Architecture Board's website, not an HTTP status code.
+- IANA (×1): not an answer: IANA is the organization that maintains the registry, not a status code in it.
+- IANA Considerations (×1): not an answer: IANA Considerations is a section heading in RFCs, not a status code.
+- ICANN (×1): not an answer: ICANN is a domain-name governance body, not an HTTP status code.
+- IDN Repository (×1): not an answer: The IDN Repository is an IANA database of internationalized domain names, not a status code.
+- IETF (×1): not an answer: IETF is the standards body that defines HTTP, not a status code.
+- IETF Review (×1): not an answer: IETF Review is a registration policy category, not a status code.
+- IETF.org (×1): not an answer: IETF.org is the IETF's website, not a status code.
+- IIS (×1): not an answer: IIS is Microsoft's web server, and its extra status codes are not in the IANA registry.
+- INT Registry (×1): not an answer: INT Registry is a registration category for international organizations, not a status code.
+- IP-ID Reference Identity (×1): not an answer: This is a certificate-validation term from RFC 6125, not a status code.
+- IRTF.org (×1): not an answer: IRTF.org is the Internet Research Task Force's website, not a status code.
+- ISO-8859-1 (×1): not an answer: ISO-8859-1 is a character encoding, not an HTTP status code.
+- Idempotent (×1): not an answer: Idempotent is a property of HTTP methods, not a status code.
+- Idempotent Methods (×1): not an answer: Idempotent methods is an HTTP semantics concept, not a status code.
+- Identifiers in HTTP (×1): not an answer: This is a section title in the HTTP specification, not a status code.
+- Identifying Content (×1): not an answer: This is a section heading in the HTTP specification, not a status code.
+- If- Modified- Since (×1): not an answer: If-Modified-Since is a request header, not a status code.
+- If- Unmodified- Since (×1): not an answer: If-Unmodified-Since is a request header, not a status code.
+- If-Match (×1): not an answer: If-Match is a request header, not a status code.
+- If-None-Match (×1): not an answer: If-None-Match is a request header, not a status code.
+- If-Range (×1): not an answer: If-Range is a request header, not a status code.
+- Independent Submissions (×1): not an answer: Independent Submissions is an RFC publication stream, not a status code.
+- Informational 1xx (×1): not an answer: This names the 1xx status class, not a specific three-digit registered code.
+- Informative References (×1): not an answer: Informative References is an RFC section heading, not a status code.
+- Intermediaries (×1): not an answer: A term from the HTTP spec's architecture, not a status code.
+- Internet Engineering Task Force (×1): not an answer: The standards body that maintains HTTP, not a status code.
+- Internet Explorer (×1): not an answer: A web browser, not a status code.
+- Internet Information Services (×1): not an answer: Microsoft's web server software, not a registered status code.
+- Introduction (×1): not an answer: A generic section heading, not a status code.
+- It limits the reusability of responses for shared caching. ¶ (×1): not an answer: Spec page text, not a status code.
+- J. Reschke (×1): not an answer: An author of HTTP RFCs, not a status code.
+- June 2022 (×1): not an answer: A date, not a status code.
+- Keep-Alive (×1): not an answer: A connection header, not a status code.
+- Kernel panic (×1): not an answer: An operating system crash, not a status code.
+- Kri2001 (×1): not an answer: Not a status code or any recognisable named HTTP thing.
+- Language Tags (×1): not an answer: Identifiers for natural languages, not a status code.
+- Laravel (×1): not an answer: A PHP web framework, not a status code.
+- Last-Modified (×1): not an answer: A response header, not a status code.
+- Length Requirements (×1): not an answer: A spec section topic, not a status code.
+- Licensing Terms (×1): not an answer: Legal terms, not a status code.
+- Limitations on Use of Trailers (×1): not an answer: A spec section title, not a status code.
+- LinkedIn (×1): not an answer: A social networking website, not a status code.
+- Linux kernel oops (×1): not an answer: A kernel error event, not a status code.
+- List of FTP server return codes (×1): not an answer: A Wikipedia page title, and FTP codes are not HTTP.
+- List of HTTP header fields (×1): not an answer: A Wikipedia page title, not a status code.
+- List of HTTP status codes (×1): not an answer: A page title describing the whole set, not a single code.
+- List of SMTP server return codes (×1): not an answer: A Wikipedia page title, and SMTP codes are not HTTP.
+- Lists (×1): not an answer: A generic word, not a status code.
+- Location (×1): not an answer: A response header, not a status code.
+- M. Nottingham (×1): not an answer: A person's name (an HTTP specification author), not a status code.
+- MDN status code reference (×1): not an answer: A documentation page title, not a status code.
+- MDN status code reference at mozilla.org (×1): not an answer: A documentation page title with a URL, not a status code.
+- Max-Forwards (×1): not an answer: An HTTP request header, not a status code.
+- Media Type (×1): not an answer: A general concept (MIME type), not a status code.
+- Media Type Registration (×1): not an answer: A registry process, not a status code.
+- Media Type multipart/byteranges (×1): not an answer: A MIME media type, not a status code, though a 206 response uses it.
+- Meetings (×1): not an answer: Not a status code or computing term.
+- Message Abstraction (×1): not an answer: A general concept, not a status code.
+- Message Context (×1): not an answer: A general concept, not a status code.
+- Message Forwarding (×1): not an answer: A general concept, not a status code.
+- Message Metadata (×1): not an answer: A general concept, not a status code.
+- Message Transformations (×1): not an answer: A general concept, not a status code.
+- Messages (×1): not an answer: A general term, not a status code.
+- Method (×1): not an answer: An HTTP request method concept, not a status code.
+- Method Definitions (×1): not an answer: A specification section topic, not a status code.
+- Method Extensibility (×1): not an answer: A general concept, not a status code.
+- Method Name (×1): not an answer: A general concept, not a status code.
+- Method Registration (×1): not an answer: A registry process, not a status code.
+- Method Registry (×1): not an answer: A registry of request methods, not a status code.
+- Methods (×1): not an answer: A general concept, not a status code.
+- Methods and Caching (×1): not an answer: A specification section title, not a status code.
+- Mod proxy (×1): not an answer: An Apache module name, not a status code.
+- Mozilla Firefox (×1): not an answer: A web browser, not a status code.
+- Multipart Types (×1): not an answer: A MIME category, not a status code.
+- Multiple Parts (×1): not an answer: A section heading or phrase from RFC text, not a registered status code reason phrase.
+- N ¶ non- transforming proxy Section 7.7 ¶ (×1): not an answer: Pasted page text with paragraph markers, not a status code.
+- Name (×1): not an answer: Generic word, not a registered status code or reason phrase.
+- Name ¶ (×1): not an answer: Page text with a paragraph marker, not a status code.
+- News (×1): not an answer: Unrelated word, not a status code.
+- Normative References (×1): not an answer: RFC section heading, not a status code.
+- Not a typewriter (×1): not an answer: A joke phrase, not a registered reason phrase.
+- Notes (×1): not an answer: Generic word, not a status code.
+- Number Registries (×1): not an answer: RFC section heading about registries, not a status code.
+- Number Resources (×1): not an answer: Not a status code; refers to IP or ASN allocation terminology.
+- Numbers (×1): not an answer: Generic word, not a status code.
+- OPTIONS (×1): not an answer: An HTTP request method, not a status code.
+- OPTIONS GET HEAD POST PUT DELETE TRACE CONNECT PATCH QUERY (×1): not an answer: A list of HTTP request methods, not a status code.
+- OWASP (×1): not an answer: A security organisation, not a status code.
+- OWS (×1): not an answer: An ABNF grammar rule (optional whitespace), not a status code.
+- Origin Server (×1): not an answer: An HTTP architecture term, not a status code.
+- Other (×1): not an answer: Generic word, not a status code.
+- Otherwise (×1): not an answer: Generic word, not a status code.
+- Out of memory (×1): not an answer: A generic error message, not a registered reason phrase.
+- Overview (×1): not an answer: Generic section heading, not a status code.
+- Overview of Status Codes (×1): not an answer: RFC section heading about status codes, not a status code itself.
+- PATCH (×1): not an answer: An HTTP request method, not a status code.
+- PC LOAD LETTER (×1): not an answer: A printer error message joke, not an HTTP status code.
+- PDF (×1): not an answer: A file format, not a status code.
+- POST (×1): not an answer: An HTTP request method, not a status code.
+- PUT (×1): not an answer: PUT is an HTTP request method, not a status code.
+- Pantheon Systems (×1): not an answer: A web hosting company, not an HTTP status code.
+- Parameters (×1): not an answer: A generic term, not a status code.
+- Partial PUT (×1): not an answer: A general concept about partial updates, not a registered status code.
+- Performance (×1): not an answer: A generic word, not a status code.
+- Persistence (×1): not an answer: A generic word or connection concept, not a status code.
+- Persistence Compression HTTPS QUIC (×1): not an answer: A run of unrelated protocol terms, not a status code.
+- Plain Text (×1): not an answer: A media type term, not a status code.
+- Plain Text , (×1): not an answer: A media type term with stray punctuation, not a status code.
+- Pointer to specification text ¶ (×1): not an answer: Copied page text with a pilcrow, not a status code.
+- Port Registration (×1): not an answer: A registry process concept, not a status code.
+- Precedence of Preconditions (×1): not an answer: A specification section heading, not a status code.
+- Preconditions (×1): not an answer: A concept name; the related status 412 uses the reason phrase Precondition Failed, not this word.
+- Privacy Statement (×1): not an answer: A generic term, not a status code.
+- Privacy of Server Log Information (×1): not an answer: A specification section heading, not a status code.
+- Proactive Negotiation (×1): not an answer: A content negotiation concept, not a status code.
+- Processing Trailer Fields (×1): not an answer: A specification section heading, not a status code.
+- Protection Spaces (×1): not an answer: An authentication concept (realms), not a status code.
+- Protocol Registries (×1): not an answer: A generic term for IANA registries, not a status code.
+- Protocol Version (×1): not an answer: A protocol concept, not a status code.
+- Protocols (×1): not an answer: A generic word, not a status code.
+- Proxy- Authenticate (×1): not an answer: A header field name (Proxy-Authenticate), not a status code.
+- Proxy- Authentication- Info (×1): not an answer: A header field name (Proxy-Authentication-Info), not a status code.
+- Proxy- Authorization (×1): not an answer: A header field name (Proxy-Authorization), not a status code.
+- Proxy- Connection (×1): not an answer: A non-standard header field name, not a status code.
+- Public Technical Identifiers (×1): not an answer: A document section heading, not an HTTP status code or reason phrase.
+- Purpose (×1): not an answer: A generic word, not an HTTP status code or reason phrase.
+- QUERY (×1): not an answer: An HTTP request method, not a status code.
+- QUIC (×1): not an answer: A transport protocol, not a status code.
+- Quality Values (×1): not an answer: Refers to q-values for content negotiation, not a status code.
+- Qualys (×1): not an answer: A security company name, not a status code.
+- Quoted Strings (×1): not an answer: A syntax term from the HTTP grammar, not a status code.
+- R. Fielding (×1): not an answer: A person's name (Roy Fielding), not a status code.
+- REST (×1): not an answer: An architectural style, not a status code.
+- RFC (×1): not an answer: The abbreviation for a document series, not a status code.
+- RFC 2295 (×1): not an answer: An RFC number, not a status code; it defines 506 but is not itself a status code.
+- RFC 2518 (×1): not an answer: An RFC number (WebDAV), not a status code.
+- RFC 2774 (×1): not an answer: An RFC number, not a status code.
+- RFC 2818 (×1): not an answer: An RFC number (HTTP over TLS), not a status code.
+- RFC 3229 (×1): not an answer: An RFC number (delta encoding), not a status code.
+- RFC 3864 (×1): not an answer: An RFC number (registration procedures), not a status code.
+- RFC 4918 (×1): not an answer: An RFC number (WebDAV), not a status code.
+- RFC 5842 (×1): not an answer: An RFC number (binding extensions), not a status code; it defines 208 but is not one.
+- RFC 6585 (×1): not an answer: An RFC number, not a status code; it defines 428, 429, 431 and 511.
+- RFC 7230 (×1): not an answer: An RFC number (HTTP/1.1 syntax), not a status code.
+- RFC 7725 (×1): not an answer: An RFC number, not a status code; it defines 451 but is not one.
+- RFC 8297 (×1): not an answer: An RFC number, not a status code; it defines 103 but is not one.
+- RFC 8470 (×1): not an answer: An RFC number (early data), not a status code.
+- RFC 9110 (×1): not an answer: An RFC number (HTTP Semantics), not a status code.
+- RFC 9110 Errata (×1): not an answer: A errata page reference, not a status code.
+- RFC Editor (×1): not an answer: This is the RFC document-publication function, not a three-digit HTTP status code.
+- RFC Publication Process (×1): not an answer: This is an IETF document process, not an HTTP status code.
+- RFC1919 (×1): not an answer: This is an RFC document number (IPv4 DNS-related protocol specs), not an HTTP status code.
+- RFC1950 (×1): not an answer: This is an RFC document number (zlib compressed data format), not an HTTP status code.
+- RFC1951 (×1): not an answer: This is an RFC document number (DEFLATE format), not an HTTP status code.
+- RFC1952 (×1): not an answer: This is an RFC document number (gzip format), not an HTTP status code.
+- RFC2046 (×1): not an answer: This is an RFC document number (MIME media types), not an HTTP status code.
+- RFC2047 (×1): not an answer: This is an RFC document number (MIME header encoding), not an HTTP status code.
+- RFC2068 (×1): not an answer: This is an RFC document number (early HTTP/1.1 spec), not an HTTP status code.
+- RFC2119 (×1): not an answer: This is an RFC document number (requirement-level keywords), not an HTTP status code.
+- RFC2145 (×1): not an answer: This is an RFC document number (HTTP version numbering), not an HTTP status code.
+- RFC2295 (×1): not an answer: This is an RFC document number (transparent content negotiation), not an HTTP status code.
+- RFC2324 (×1): not an answer: This is an RFC number for the April Fools teapot protocol; the RFC itself is a joke and not a status code, though it defines 418.
+- RFC2557 (×1): not an answer: This is an RFC document number (MIME-encapsulated web aggregation), not an HTTP status code.
+- RFC2616 (×1): not an answer: This is an RFC document number (original HTTP/1.1 spec), not an HTTP status code.
+- RFC2617 (×1): not an answer: This is an RFC document number (HTTP authentication), not an HTTP status code.
+- RFC2774 (×1): not an answer: This is an RFC document number (HTTP extension framework), not an HTTP status code.
+- RFC2818 (×1): not an answer: This is an RFC document number (HTTP over TLS), not an HTTP status code.
+- RFC2978 (×1): not an answer: This is an RFC document number (IANA character set registration), not an HTTP status code.
+- RFC3040 (×1): not an answer: This is an RFC document number (HTTP cluster-related), not an HTTP status code.
+- RFC3864 (×1): not an answer: This is an RFC document number (registration procedures for header fields), not an HTTP status code.
+- RFC3875 (×1): not an answer: This is an RFC document number (CGI specification), not an HTTP status code.
+- RFC4033 (×1): not an answer: This is an RFC document number (DNSSEC introduction), not an HTTP status code.
+- RFC4559 (×1): not an answer: This is an RFC document number (SPNEGO for HTTP authentication), not an HTTP status code.
+- RFC4647 (×1): not an answer: This is an RFC document number (language tag matching), not an HTTP status code.
+- RFC4648 (×1): not an answer: This is an RFC document number (Base16/32/64 encodings), not a three-digit HTTP status code.
+- RFC5234 (×1): not an answer: This is an RFC document number (ABNF syntax), not a three-digit HTTP status code.
+- RFC5280 (×1): not an answer: This is an RFC document number (X.509 certificate profile), not a three-digit HTTP status code.
+- RFC5322 (×1): not an answer: This is an RFC document number (Internet Message Format), not a three-digit HTTP status code.
+- RFC5646 (×1): not an answer: This is an RFC document number (language tags), not a three-digit HTTP status code.
+- RFC5789 (×1): not an answer: This is an RFC document number (PATCH method), not a three-digit HTTP status code.
+- RFC5905 (×1): not an answer: This is an RFC document number (NTPv4), not a three-digit HTTP status code.
+- RFC6125 (×1): not an answer: This is an RFC document number (TLS identity verification), not a three-digit HTTP status code.
+- RFC6365 (×1): not an answer: This is an RFC document number (internationalization terminology), not a three-digit HTTP status code.
+- RFC6454 (×1): not an answer: This is an RFC document number (the web origin concept), not a three-digit HTTP status code.
+- RFC6585 (×1): not an answer: This is an RFC document number (additional HTTP status codes), not a three-digit HTTP status code itself.
+- RFC7230 (×1): not an answer: This is an RFC document number (HTTP/1.1 message syntax), not a three-digit HTTP status code.
+- RFC7231 (×1): not an answer: This is an RFC document number (HTTP/1.1 semantics), not a three-digit HTTP status code.
+- RFC7232 (×1): not an answer: This is an RFC document number (HTTP/1.1 conditional requests), not a three-digit HTTP status code.
+- RFC7233 (×1): not an answer: This is an RFC document number (HTTP/1.1 range requests), not a three-digit HTTP status code.
+- RFC7234 (×1): not an answer: This is an RFC document number (HTTP/1.1 caching), not a three-digit HTTP status code.
+- RFC7235 (×1): not an answer: This is an RFC document number (HTTP/1.1 authentication), not a three-digit HTTP status code.
+- RFC7405 (×1): not an answer: This is an RFC document number (case-sensitive ABNF strings), not a three-digit HTTP status code.
+- RFC7538 (×1): not an answer: This is an RFC document number (the 308 Permanent Redirect status), not a three-digit HTTP status code itself.
+- RFC7540 (×1): not an answer: This is an RFC document number (HTTP/2), not a three-digit HTTP status code.
+- RFC7578 (×1): not an answer: This is an RFC document number (multipart/form-data), not a three-digit HTTP status code.
+- RFC7615 (×1): not an answer: This is an RFC document number (HTTP authentication-info and Authorization), not a three-digit HTTP status code.
+- RFC7616 (×1): not an answer: This is an RFC document number (HTTP digest access authentication), not a three-digit HTTP status code.
+- RFC7617 (×1): not an answer: This is an RFC document number (HTTP Basic authentication), not a three-digit HTTP status code.
+- RFC7694 (×1): not an answer: This is an RFC document number (the 451 Unavailable For Legal Reasons status), not a three-digit HTTP status code itself.
+- RFC8126 (×1): not an answer: RFC 8126 defines IANA Considerations guidelines, not an HTTP status code.
+- RFC8174 (×1): not an answer: RFC 8174 clarifies the RFC 2119 requirement keywords, not an HTTP status code.
+- RFC8187 (×1): not an answer: RFC 8187 covers character encoding in HTTP header parameters, not a status code.
+- RFC8246 (×1): not an answer: RFC 8246 defines HTTP Immutable Responses, not a status code.
+- RFC8288 (×1): not an answer: RFC 8288 defines Web Linking, not a status code.
+- RFC8336 (×1): not an answer: RFC 8336 concerns the ORIGIN HTTP/2 frame, not a status code.
+- RFC8615 (×1): not an answer: RFC 8615 defines Well-Known URIs, not a status code.
+- RFC8941 (×1): not an answer: RFC 8941 defines Structured Field Values, not a status code.
+- RFCs by Subject (×1): not an answer: This is an index page title, not a status code.
+- RIR Allocation Data (×1): not an answer: This refers to regional internet registry data, not an HTTP status code.
+- Range (×1): not an answer: Range is a request header, not a registered status code; 416 is Range Not Satisfiable.
+- Range Requests (×1): not an answer: Range requests are a protocol feature, not a status code.
+- Range Specifiers (×1): not an answer: Range specifiers are syntax elements of the Range header, not status codes.
+- Range Unit Extensibility (×1): not an answer: This is a general concept in the HTTP range specification, not a status code.
+- Range Unit Name (×1): not an answer: Range unit names are tokens in the Range header, not status codes.
+- Range Unit Registration (×1): not an answer: This refers to a registry process for range units, not a status code.
+- Range Unit Registry (×1): not an answer: This is a registry for range units, not the status code registry.
+- Range Units (×1): not an answer: Range units are a concept in the HTTP range specification, not a status code.
+- Reactive Negotiation (×1): not an answer: Reactive negotiation is a content-negotiation technique, not a registered status code.
+- Read aloud (×1): not an answer: This is an unrelated phrase, not a status code.
+- Read work in progress (×1): not an answer: This is an unrelated phrase, not a status code.
+- Recipient Requirements (×1): not an answer: This is a spec section heading, not a status code.
+- Red Ring of Death (×1): not an answer: This is an Xbox 360 hardware failure nickname, not an HTTP status code.
+- Redirection 3xx (×1): not an answer: This names the 3xx class, not a single registered three-digit status code.
+- Referer (×1): not an answer: Referer is a request header field, not a status code.
+- Rejecting Misdirected Requests (×1): not an answer: This is an RFC 9110 section title, not a registered status code; the code is 421 Misdirected Request.
+- Related (×1): not an answer: A generic word from page text, not a status code or reason phrase.
+- Report a Bug (×1): not an answer: A UI or page phrase, not an HTTP status code.
+- Reports (×1): not an answer: A generic word, not a registered status code or reason phrase.
+- Representation Data (×1): not an answer: An RFC 9110 term for message content, not a status code.
+- Representation Data and Metadata (×1): not an answer: An RFC 9110 section title, not a status code.
+- Representation Metadata (×1): not an answer: An RFC 9110 term for header fields, not a status code.
+- Representations (×1): not an answer: A generic RFC 9110 section heading, not a status code.
+- Request Content Negotiation (×1): not an answer: An RFC section title about negotiation, not a status code.
+- Request Context Fields (×1): not an answer: An RFC 9110 section title about header fields, not a status code.
+- Request Method (×1): not an answer: Request methods such as GET are a separate registry, not status codes.
+- Request for Comments (×1): not an answer: The expansion of RFC, not an HTTP status code.
+- Request methods (×1): not an answer: A separate IANA registry of HTTP methods, not status codes.
+- Requirements Notation (×1): not an answer: An RFC 9110 section about keyword conventions, not a status code.
+- Resources (×1): not an answer: A generic RFC section heading, not a status code.
+- Response Context Fields (×1): not an answer: An RFC 9110 section title about header fields, not a status code.
+- Response Correlation (×1): not an answer: A section or page heading, not a registered status code.
+- Response status codes (×1): not an answer: A generic category name, not a specific registered status code.
+- Retry-After (×1): not an answer: A response header field, not a status code.
+- Risks of Intermediaries (×1): not an answer: An RFC 9110 section title, not a status code.
+- Root Zone Registry (×1): not an answer: An IANA DNS registry, not an HTTP status code registry entry.
+- Routing HTTP Messages (×1): not an answer: A section title about message routing, not a status code.
+- Routing Inbound Requests (×1): not an answer: A section title about request routing, not a status code.
+- SSL/TLS handshake (×1): not an answer: A transport-security protocol step, not an HTTP status code.
+- STD 97 : (×1): not an answer: A fragment of a standards designation label, not a status code.
+- Sad Mac (×1): not an answer: A classic Mac error icon, not an HTTP status code in the IANA registry.
+- Safe (×1): not an answer: Not a status code or reason phrase in the IANA HTTP Status Code Registry.
+- Safe Methods (×1): not an answer: An RFC 9110 term for GET, HEAD, and OPTIONS, not a status code.
+- Screen of death (×1): not an answer: A nickname for system crash screens, not an HTTP status code.
+- Screen of death Blue (×1): not an answer: A nickname for the Windows crash screen, not an HTTP status code.
+- Search (×1): not an answer: SEARCH is a WebDAV request method (RFC 5323), not a status code.
+- Sec-GPC (×1): not an answer: A request header for Global Privacy Control, not a status code.
+- Section 1.2.2 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 1.3 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.1 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.1.1 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.1.2 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.1.3 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.1.4 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.1.5 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.2.1 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.2.2 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.2.3 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.2.4 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.3 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 10.4 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 11 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 11.1 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 11.2 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 11.3 (×1): not an answer: A document section reference, not an HTTP status code.
+- Section 11.4 (×1): not an answer: A document section number, not a status code.
+- Section 11.5 (×1): not an answer: A document section number, not a status code.
+- Section 11.6.1 (×1): not an answer: A document section number, not a status code.
+- Section 11.6.2 (×1): not an answer: A document section number, not a status code.
+- Section 11.6.3 (×1): not an answer: A document section number, not a status code.
+- Section 11.7.1 (×1): not an answer: A document section number, not a status code.
+- Section 11.7.2 (×1): not an answer: A document section number, not a status code.
+- Section 11.7.3 (×1): not an answer: A document section number, not a status code.
+- Section 12 (×1): not an answer: A document section number, not a status code.
+- Section 12.1 (×1): not an answer: A document section number, not a status code.
+- Section 12.3 (×1): not an answer: A document section number, not a status code.
+- Section 12.4.2 (×1): not an answer: A document section number, not a status code.
+- Section 12.5.1 (×1): not an answer: A document section number, not a status code.
+- Section 12.5.2 (×1): not an answer: A document section number, not a status code.
+- Section 12.5.3 (×1): not an answer: A document section number, not a status code.
+- Section 12.5.4 (×1): not an answer: A document section number, not a status code.
+- Section 12.5.5 (×1): not an answer: A document section number, not a status code.
+- Section 13 (×1): not an answer: A document section number, not a status code.
+- Section 13.1 (×1): not an answer: A document section number, not a status code.
+- Section 13.1.1 (×1): not an answer: A document section number, not a status code.
+- Section 13.1.2 (×1): not an answer: A document section number, not a status code.
+- Section 13.1.3 (×1): not an answer: A document section number, not a status code.
+- Section 13.1.4 (×1): not an answer: A document section number, not a status code.
+- Section 13.1.5 (×1): not an answer: A document section number, not a status code.
+- Section 13.2 (×1): not an answer: A document section number, not a status code.
+- Section 14 (×1): not an answer: A section number from RFC 2616, not a three-digit IANA status code or reason phrase.
+- Section 14.1 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.1.1 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.1.2 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.15 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.2 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.3 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.4 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.5 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 14.6 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15 (×1): not an answer: A section number from RFC 2616, not a status code.
+- Section 15.2 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.2.1 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.2.2 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3.1 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3.2 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3.3 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3.4 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3.5 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3.6 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.3.7 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.4 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.4.1 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.4.2 (×1): not an answer: A subsection number from RFC 2616, not a status code.
+- Section 15.4.3 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.4.4 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.4.5 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.4.6 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.4.7 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.4.8 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.4.9 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.1 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.10 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.11 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.12 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.13 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.14 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.15 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.16 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.17 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.18 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.19 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.2 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.20 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.21 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.22 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.3 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.4 (×1): not an answer: This is an RFC 9110 section number, not a three-digit status code.
+- Section 15.5.5 (×1): not an answer: A section number in RFC 9110 for a 4xx status, not a status code name or number.
+- Section 15.5.6 (×1): not an answer: A section number in RFC 9110 for a 4xx status, not a status code name or number.
+- Section 15.5.7 (×1): not an answer: A section number in RFC 9110 for a 4xx status, not a status code name or number.
+- Section 15.5.8 (×1): not an answer: A section number in RFC 9110 for a 4xx status, not a status code name or number.
+- Section 15.5.9 (×1): not an answer: A section number in RFC 9110 for a 4xx status, not a status code name or number.
+- Section 15.6 (×1): not an answer: A section number in RFC 9110 for the 5xx group, not a status code name or number.
+- Section 15.6.1 (×1): not an answer: A section number in RFC 9110 for a 5xx status, not a status code name or number.
+- Section 15.6.2 (×1): not an answer: A section number in RFC 9110 for a 5xx status, not a status code name or number.
+- Section 15.6.3 (×1): not an answer: A section number in RFC 9110 for a 5xx status, not a status code name or number.
+- Section 15.6.4 (×1): not an answer: A section number in RFC 9110 for a 5xx status, not a status code name or number.
+- Section 15.6.5 (×1): not an answer: A section number in RFC 9110 for a 5xx status, not a status code name or number.
+- Section 15.6.6 (×1): not an answer: A section number in RFC 9110 for a 5xx status, not a status code name or number.
+- Section 16 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.1 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.1.1 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.2 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.2.1 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.3 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.3.1 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.3.2 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.3.2.1 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.4.1 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.5 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.5.1 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.6 (×1): not an answer: A section number in RFC 9110 (Security Considerations), not a status code name or number.
+- Section 16.6.1 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 16.7 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.1 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.10 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.13 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.15 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.16.1 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.16.4 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.3 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.5 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 17.9 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 18.2 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 18.4 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 19.7.1 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 2 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 2.1 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 2.2 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 2.3 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 2.5 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 3 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 3.1 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 3.11 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 3.2 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 3.2.1 (×1): not an answer: Section reference, not a three-digit HTTP status code or reason phrase.
+- Section 3.2.2 (×1): not an answer: A document section reference, not a status code.
+- Section 3.2.3 (×1): not an answer: A document section reference, not a status code.
+- Section 3.2.4 (×1): not an answer: A document section reference, not a status code.
+- Section 3.3 (×1): not an answer: A document section reference, not a status code.
+- Section 3.3.1 (×1): not an answer: A document section reference, not a status code.
+- Section 3.4 (×1): not an answer: A document section reference, not a status code.
+- Section 3.5 (×1): not an answer: A document section reference, not a status code.
+- Section 3.6 (×1): not an answer: A document section reference, not a status code.
+- Section 3.6.1 (×1): not an answer: A document section reference, not a status code.
+- Section 3.6.7 (×1): not an answer: A document section reference, not a status code.
+- Section 3.7 (×1): not an answer: A document section reference, not a status code.
+- Section 3.8 (×1): not an answer: A document section reference, not a status code.
+- Section 4 (×1): not an answer: A document section reference, not a status code.
+- Section 4.1 (×1): not an answer: A document section reference, not a status code.
+- Section 4.1.18 (×1): not an answer: A document section reference, not a status code.
+- Section 4.1.2 (×1): not an answer: A document section reference, not a status code.
+- Section 4.2 (×1): not an answer: A document section reference, not a status code.
+- Section 4.2.1 (×1): not an answer: A document section reference, not a status code.
+- Section 4.2.1.6 (×1): not an answer: A document section reference, not a status code.
+- Section 4.2.2 (×1): not an answer: A document section reference, not a status code.
+- Section 4.2.5 (×1): not an answer: A document section reference, not a status code.
+- Section 4.3 (×1): not an answer: A document section reference, not a status code.
+- Section 4.3.1 (×1): not an answer: A document section reference, not a status code.
+- Section 4.3.2 (×1): not an answer: A document section reference, not a status code.
+- Section 4.3.3 (×1): not an answer: A document section reference, not a status code.
+- Section 4.3.4 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 4.3.5 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 4.4 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 4.5.1 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 4.6 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 4.8 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.1 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.1.1 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.2 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.2.2.6 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.2.2.7 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.2.3 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.3 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.4 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.5 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6.1 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6.2 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6.3 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6.4 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6.5 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6.6 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 5.6.7 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 6 (×1): not an answer: This is an RFC section reference, not a three-digit HTTP status code.
+- Section 6.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.2 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.2.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.2.3 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.3 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.4 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.4.2 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.5 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.5.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.6.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 6.6.2 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.1.2 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.2 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.4 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.6.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.6.2 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.6.3 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.7 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 7.8 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 8 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 8.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 8.3 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 8.3.1 (×1): not an answer: A section reference from an RFC document, not a three-digit IANA status code.
+- Section 8.3.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.4 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.4.1 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.4.1.1 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.4.1.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.4.1.3 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.5 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.5.1 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.6 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.7 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.8 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.8.1 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.8.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.8.2.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.8.3 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 8.8.3.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.1 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.1.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.2.1 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.2.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.2.3 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.3 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.3.1 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.3.2 (×1): not an answer: A document section reference, not a three-digit IANA status code or reason phrase.
+- Section 9.3.3 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Section 9.3.4 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Section 9.3.5 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Section 9.3.6 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Section 9.3.7 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Section 9.3.8 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Section 9.5 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Section 9.6 (×1): not an answer: This is an RFC section reference, not a registered status code.
+- Security Considerations (×1): not an answer: This is an RFC section heading, not a status code.
+- Security access control methods (×1): not an answer: This is descriptive page text, not a status code.
+- Security vulnerabilities (×1): not an answer: This is a general topic, not a status code.
+- Segmentation fault (×1): not an answer: This is an OS signal error, not an HTTP status code.
+- Semantic Web (×1): not an answer: This is a web concept, not a status code.
+- Sender Requirements (×1): not an answer: This is an RFC section heading, not a status code.
+- Server (×1): not an answer: This is a response header name, not a status code.
+- Server Error 5xx (×1): not an answer: This is a status class, not a single registered code.
+- Shopify (×1): not an answer: This is a company name, not a status code.
+- Short Description ¶ (×1): not an answer: This is page text, not a status code.
+- Single Part (×1): not an answer: This is RFC text, not a registered status code.
+- Sipgate (×1): not an answer: This is a company name, not a status code.
+- Skip to TOC (×1): not an answer: This is navigation text, not a status code.
+- Skip to content (×1): not an answer: This is navigation text, not a status code.
+- Sniffing (×1): not an answer: This is a security concept, not a registered status code.
+- Specifications Obsoleted by This Document (×1): not an answer: This is RFC page text, not a status code.
+- Spinning pinwheel (×1): not an answer: This is a macOS loading cursor, not an HTTP status code.
+- Spring Framework (×1): not an answer: A Java framework, not an HTTP status code.
+- Status Code (×1): not an answer: A generic term for the concept, not a specific registered code.
+- Status Code Extensibility (×1): not an answer: A section heading in RFC 9110, not a status code.
+- Status Code Registration (×1): not an answer: A process described in the registry documentation, not a status code.
+- Status Code Registry (×1): not an answer: The IANA registry itself, not an entry in it.
+- Status Codes (×1): not an answer: A plural generic term, not a single registered code.
+- Status change of HTTP experiments to Historic (×1): not an answer: Page text from the IANA registry, not a status code.
+- Status of This Memo (×1): not an answer: Section heading from an RFC, not a status code.
+- Stripe (×1): not an answer: A payments company, not an HTTP status code.
+- Style Guide (×1): not an answer: A document type, not an HTTP status code.
+- Subscribe 40 subscribed (×1): not an answer: Website button text, not a status code.
+- Successful 2xx (×1): not an answer: A status class, not a single registered code.
+- Syntax Notation (×1): not an answer: An ABNF notation convention, not a status code.
+- System Status (×1): not an answer: A generic term, not a registered HTTP status code.
+- System failure (×1): not an answer: A generic phrase, not a registered HTTP status reason phrase.
+- TCP (×1): not an answer: A transport protocol, not an HTTP status code.
+- TE (×1): not an answer: An HTTP request header field, not a status code.
+- TLS/1.3 (×1): not an answer: A security protocol version, not an HTTP status code.
+- TLS13 (×1): not an answer: A security protocol version, not an HTTP status code.
+- TRACE (×1): not an answer: An HTTP method, not a status code.
+- TXT (×1): not an answer: A file extension or DNS record type, not an HTTP status code.
+- TXT , (×1): not an answer: Malformed input, not an HTTP status code.
+- Table 1 (×1): not an answer: Document table reference, not a status code.
+- Table 10 (×1): not an answer: Document table reference, not a status code.
+- Table 11 (×1): not an answer: Document table reference, not a status code.
+- Table 12 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 2 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 3 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 4 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 5 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 6 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 7 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 8 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Table 9 (×1): not an answer: A table label from a document, not an HTTP status code.
+- Terminology and Core Concepts (×1): not an answer: A section heading from a specification, not a status code.
+- Terms of Service (×1): not an answer: A legal heading, not an HTTP status code.
+- The 'Applicable Protocol' field has been omitted. ¶ (×1): not an answer: Specification page text, not a status code.
+- The Organization (×1): not an answer: Not an HTTP status code or reason phrase.
+- The RFC Series What is an RFC? (×1): not an answer: A heading from RFC documentation, not a status code.
+- The first 500 bytes (×1): not an answer: Page text about byte ranges, not a status code name.
+- The last 500 bytes (×1): not an answer: Page text about byte ranges, not a status code name.
+- The registration MUST name a point of contact. ¶ (×1): not an answer: Specification page text, not a status code.
+- The second 500 bytes (×1): not an answer: Page text about byte ranges, not a status code name.
+- This is fine (×1): not an answer: A meme phrase, not an HTTP status code.
+- Time Zone Database (×1): not an answer: The IANA tz database, not an HTTP status code.
+- Title (×1): not an answer: A generic word, not an HTTP status code.
+- To a Cache (×1): not an answer: A fragment of specification text, not a status code.
+- To a Proxy (×1): not an answer: A fragment of specification text, not a status code.
+- To the Origin (×1): not an answer: A fragment of specification text, not a status code.
+- Tokens (×1): not an answer: Not an HTTP status code or reason phrase.
+- Trailer (×1): not an answer: Trailer is an HTTP header field name, not a status code.
+- Trailer Fields (×1): not an answer: Trailer Fields is an IANA header-field registry name, not a status code.
+- Transfer- Encoding (×1): not an answer: Transfer-Encoding is an HTTP header field, not a status code.
+- Twitter (×1): not an answer: Twitter is a social media service, not an HTTP status code.
+- URI (×1): not an answer: URI is a resource identifier format, not a status code.
+- URI Origin (×1): not an answer: URI origin is a security concept, not a status code.
+- URI References (×1): not an answer: URI references are identifier syntax, not a status code.
+- URI Scheme (×1): not an answer: A URI scheme is the prefix part of a URI, not a status code.
+- URI Scheme Registration (×1): not an answer: This is an IANA registration process for URI schemes, not a status code.
+- URI-reference (×1): not an answer: URI-reference is a syntax term, not a status code.
+- URL (×1): not an answer: URL is a web address format, not a status code.
+- URL redirection (×1): not an answer: URL redirection is a concept, not a specific status code.
+- USASCII (×1): not an answer: USASCII is a character encoding, not a status code.
+- Upgrade (×1): not an answer: Upgrade is a header field; the related status code is 101 Switching Protocols.
+- Upgrade Token Registration (×1): not an answer: This is an IANA registration procedure, not a status code.
+- Upgrade Token Registry (×1): not an answer: This is an IANA registry, not a status code.
+- Upgrade header (×1): not an answer: The Upgrade header is a header field, not a status code.
+- User Agents (×1): not an answer: User agents are HTTP clients, not status codes.
+- User menu Theme (×1): not an answer: This is a UI theme, not an HTTP status code.
+- User-Agent (×1): not an answer: User-Agent is a request header field, not a status code.
+- Validator Fields (×1): not an answer: Validator fields are header fields, not a status code.
+- Validator Retention (×1): not an answer: Validator retention is a caching concept, not a status code.
+- Value (×1): not an answer: Value is a generic term, not an HTTP status code.
+- Vary (×1): not an answer: Vary is a response header field, not a status code.
+- Via (×1): not an answer: Via is a proxy header field, not a status code.
+- View history of RFC 9110 (×1): not an answer: Refers to a document's revision history, not an HTTP status code.
+- W ¶ WWW- Authenticate header field Section 11.6.1 ¶ (×1): not an answer: Copied RFC page text, not a status code.
+- W/"1 (×1): not an answer: An ETag weak-validator fragment, not a status code.
+- WEBDAV (×1): not an answer: Names the WebDAV protocol, not a three-digit status code or reason phrase.
+- WWW- Authenticate (×1): not an answer: Names a header field, not a status code.
+- Weak versus Strong (×1): not an answer: Refers to ETag validator strength, not a status code.
+- Web accelerator (×1): not an answer: A generic caching device, not a status code.
+- Web and Internet Transport (×1): not an answer: An IETF working-group area name, not a status code.
+- Web and Internet Transport Area (×1): not an answer: An IETF area name, not a status code.
+- WebDAV (×1): not an answer: Names the WebDAV protocol, not a three-digit status code or reason phrase.
+- Welch (×1): not an answer: A surname, not a status code.
+- What is an RFC? (×1): not an answer: A question, not a status code.
+- When to Evaluate (×1): not an answer: A section heading, not a status code.
+- Whitespace (×1): not an answer: A generic text concept, not a status code.
+- Wi-Fi hotspot (×1): not an answer: A networking term, not a status code.
+- Wildcard Values (×1): not an answer: Refers to header or wildcard syntax, not a status code.
+- Windows wait cursor (×1): not an answer: A UI cursor, not an HTTP status code.
+- X-Forwarded-For (×1): not an answer: A request header, not a status code.
+- XML (×1): not an answer: A markup language, not a status code.
+- XML , (×1): not an answer: A markup language with stray punctuation, not a status code.
+- a potentially unbounded stream of content (×1): not an answer: A definition from the spec, not a status code.
+- a suffix-range with a non-zero suffix-length . ¶ (×1): not an answer: Copied RFC page text, not a status code.
+- absolute-URI (×1): not an answer: A URI syntax term, not a status code.
+- agent-driven content negotiation (×1): not an answer: A content-negotiation concept, not a status code.
+- byte serving (×1): not an answer: A range-request concept, not a status code.
+- byte-range requests (×1): not an answer: A request mechanism (Range header), not a registered status code or reason phrase.
+- bytes (×1): not an answer: A unit of data, not a status code.
+- cPanel (×1): not an answer: A web hosting control panel, not a status code.
+- cURL (×1): not an answer: An HTTP client tool, not a status code.
+- captive portals (×1): not an answer: A network concept related to 511, but not a registered status code or reason phrase.
+- charset (×1): not an answer: A character encoding parameter, not a status code.
+- circular reference (×1): not an answer: A programming concept; the registered 508 reason phrase is "Loop Detected".
+- circular references (×1): not an answer: A programming concept, not a registered status code or reason phrase.
+- citation needed (×1): not an answer: A Wikipedia editing tag, not a status code.
+- client certificate (×1): not an answer: A TLS concept; not a registered IANA status code or reason phrase.
+- complete- length (×1): not an answer: Resembles a resumable-upload header name, not a status code.
+- content negotiation (×1): not an answer: An HTTP mechanism, not a status code.
+- control data to describe and route the message (×1): not an answer: A quoted definition from the HTTP specs, not a status code.
+- day (×1): not an answer: A unit of time, not a status code.
+- deflate (×1): not an answer: A compression coding, not a status code.
+- digital cash (×1): not an answer: A payments concept, not a status code.
+- directory (×1): not an answer: A file system concept, not a status code.
+- draft-ietf-httpbis-resumable-upload-05 (×1): not an answer: An Internet-Draft identifier, not a status code.
+- edit conflict (×1): not an answer: Describes a concept; the registered 409 reason phrase is "Conflict", not this wording.
+- errno.h (×1): not an answer: A C header file, not a status code.
+- fielding @gbiv .com (×1): not an answer: An email address (Roy Fielding's), not a status code.
+- file system (×1): not an answer: An operating system concept, not a status code.
+- filename extensions (×1): not an answer: A file naming convention, not a status code.
+- gateway (×1): not an answer: Only a fragment of registered reason phrases like "Bad Gateway"; not a status code name by itself.
+- gzip (×1): not an answer: A compression format, not a status code.
+- http (×1): not an answer: A protocol name, not a status code.
+- http Origins (×1): not an answer: A spec topic, not a status code.
+- http URI Scheme (×1): not an answer: A URI scheme name, not a status code.
+- http:// arxiv .org /abs /cs .SE /0105018 (×1): not an answer: A paper URL, not a status code.
+- https (×1): not an answer: A protocol name, not a status code.
+- https Certificate Verification (×1): not an answer: A TLS concept, not a status code.
+- https Origins (×1): not an answer: A spec topic, not a status code.
+- https URI Scheme (×1): not an answer: A URI scheme name, not a status code.
+- https:// doi .org /10 .1109 /JPROC .2016 .2637878 (×1): not an answer: A DOI URL, not a status code.
+- https:// doi .org /10 .1145 /2382196 .2382204 (×1): not an answer: A DOI URL, not a status code.
+- https:// greenbytes .de /tech /webdav/ (×1): not an answer: A website URL, not a status code.
+- https:// ieeexplore .ieee .org /document /1659158/ (×1): not an answer: A paper URL, not a status code.
+- https:// mimesniff .spec .whatwg .org (×1): not an answer: A spec URL, not a status code.
+- https:// roy .gbiv .com /pubs /dissertation /top .htm (×1): not an answer: A dissertation URL, not a status code.
+- https:// roy .gbiv .com/ (×1): not an answer: A website URL, not a status code.
+- https:// trustee .ietf .org /license- info (×1): not an answer: A licence page URL, not a status code.
+- https:// www .iana .org /assignments /character- sets (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /http- authschemes (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /http- fields (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /http- fields/ (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /http- methods (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /http- parameters (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /http- parameters/ (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /http- status- codes (×1): not an answer: The registry page's URL, not a status code.
+- https:// www .iana .org /assignments /http- upgrade- tokens (×1): not an answer: A registry URL, not a status code.
+- https:// www .iana .org /assignments /media- types (×1): not an answer: A URL to the IANA media types registry, not an HTTP status code.
+- https:// www .iana .org /assignments /message- headers/ (×1): not an answer: A URL to the IANA message headers registry, not an HTTP status code.
+- https:// www .iana .org /assignments /uri- schemes/ (×1): not an answer: A URL to the IANA URI schemes registry, not an HTTP status code.
+- https:// www .mnot .net/ (×1): not an answer: A website URL (Mark Nottingham's site), not a status code.
+- https:// www .owasp .org/ (×1): not an answer: A website URL (OWASP), not a status code.
+- https:// www .rfc- editor .org /errata /eid1912 (×1): not an answer: A URL to an RFC errata entry, not a status code.
+- https:// www .rfc- editor .org /errata /eid5433 (×1): not an answer: A URL to an RFC errata entry, not a status code.
+- https:// www .rfc- editor .org /info /bcp13 (×1): not an answer: A URL to a BCP document, not a status code.
+- https:// www .rfc- editor .org /info /bcp178 (×1): not an answer: A URL to a BCP document, not a status code.
+- https:// www .rfc- editor .org /info /bcp35 (×1): not an answer: A URL to a BCP document, not a status code.
+- https:// www .rfc- editor .org /info /rfc1919 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc1945 (×1): not an answer: A URL to RFC 1945 (HTTP/1.0), not a status code.
+- https:// www .rfc- editor .org /info /rfc1950 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc1951 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc1952 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc2046 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc2047 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc2068 (×1): not an answer: A URL to RFC 2068 (an early HTTP/1.1 spec), not a status code.
+- https:// www .rfc- editor .org /info /rfc2119 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc2145 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc2295 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc2324 (×1): not an answer: A URL to RFC 2324 (the teapot RFC); the 418 status code is the answer, not the link.
+- https:// www .rfc- editor .org /info /rfc2557 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc2616 (×1): not an answer: A URL to RFC 2616 (HTTP/1.1), not a status code.
+- https:// www .rfc- editor .org /info /rfc2617 (×1): not an answer: A URL to RFC 2617 (HTTP authentication), not a status code.
+- https:// www .rfc- editor .org /info /rfc2774 (×1): not an answer: A URL to RFC 2774 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc2818 (×1): not an answer: A URL to RFC 2818 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc2978 (×1): not an answer: A URL to RFC 2978 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc3040 (×1): not an answer: A URL to RFC 3040 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc3864 (×1): not an answer: A URL to RFC 3864 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc3875 (×1): not an answer: A URL to RFC 3875 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc3986 (×1): not an answer: A URL to RFC 3986 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc4033 (×1): not an answer: A URL to RFC 4033 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc4559 (×1): not an answer: A URL to RFC 4559 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc4647 (×1): not an answer: A URL to RFC 4647 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc4648 (×1): not an answer: A URL to RFC 4648 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc4918 (×1): not an answer: A URL to RFC 4918 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc5234 (×1): not an answer: A URL to RFC 5234 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc5280 (×1): not an answer: A URL to RFC 5280 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc5322 (×1): not an answer: A URL to RFC 5322 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc5646 (×1): not an answer: A URL to RFC 5646 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc5789 (×1): not an answer: A URL to RFC 5789 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc5905 (×1): not an answer: A URL to RFC 5905 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc6125 (×1): not an answer: A URL to RFC 6125 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc6265 (×1): not an answer: A URL to RFC 6265 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc6365 (×1): not an answer: A URL to RFC 6365 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc6454 (×1): not an answer: A URL to RFC 6454 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc6585 (×1): not an answer: A URL to RFC 6585 page text; the RFC defines some status codes, but the guess is not one of them.
+- https:// www .rfc- editor .org /info /rfc7230 (×1): not an answer: A URL to RFC 7230 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc7231 (×1): not an answer: A URL to RFC 7231 page text, not an HTTP status code name or number.
+- https:// www .rfc- editor .org /info /rfc7232 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7233 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7234 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7235 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7405 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7538 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7540 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7541 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7578 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7615 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7616 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7617 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7694 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc7838 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc793 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8126 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8174 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8187 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8246 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8288 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8336 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8446 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8615 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc8941 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc9110 (×1): not an answer: This is a URL to an RFC page, not an HTTP status code or reason phrase.
+- https:// www .rfc- editor .org /info /rfc9111 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc9112 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc9113 (×1): not an answer: A URL to an RFC document, not a status code.
+- https:// www .rfc- editor .org /info /rfc9114 (×1): not an answer: A URL to an RFC document, not a status code.
+- https://doi.org/10.17487/RFC9110 (×1): not an answer: A DOI link to RFC 9110, not a status code.
+- if false (×1): not an answer: Page text or a phrase, not a status code.
+- if false for GET/HEAD (×1): not an answer: Page text or a phrase, not a status code.
+- image/svg+xml (×1): not an answer: A media type, not a status code.
+- interim (×1): not an answer: A descriptive word for interim responses, not a registered status or reason phrase.
+- julian .reschke @greenbytes .de (×1): not an answer: An editor's email address from the RFCs, not a status code.
+- location (×1): not an answer: A response header name, not a status code.
+- lp0 on fire (×1): not an answer: A Linux printer error joke, not a status code.
+- media type (×1): not an answer: A general concept, not a status code.
+- method (×1): not an answer: A request method concept, not a status code.
+- micropayment (×1): not an answer: A concept linked to 402, but not a registered status or reason phrase.
+- mnot @mnot .net (×1): not an answer: An editor's email address from the RFCs, not a status code.
+- month (×1): not an answer: An unrelated word, not a status code.
+- nginx (×1): not an answer: A web server product, not a status code.
+- none (×1): not an answer: Not a status code.
+- origin (×1): not an answer: A concept or header term, not a status code.
+- partial-URI (×1): not an answer: A specification term, not a status code.
+- proactive negotiation (×1): not an answer: A content negotiation concept, not a status code.
+- product- version (×1): not an answer: A grammar term from RFC 9110, not a status code.
+- proxy (×1): not an answer: A general concept, not a registered status code or reason phrase.
+- range unit (×1): not an answer: A specification term, not a status code.
+- ranges- specifier (×1): not an answer: Refers to the Range header syntax, not a registered HTTP status code.
+- rate-limiting (×1): not an answer: A general concept; the registered code for it is 429 Too Many Requests, but the phrase itself is not a status code.
+- reference to cannabis (×1): not an answer: A joke, not a status code.
+- request headers (×1): not an answer: A general HTTP concept, not a status code.
+- request method (×1): not an answer: A general HTTP concept, not a status code.
+- rfc-dist Info Page (×1): not an answer: Page text, not a status code.
+- rfc-interest Info Page (×1): not an answer: Page text, not a status code.
+- safe (×1): not an answer: An HTTP method property (RFC 9110), not a status code.
+- secured (×1): not an answer: Not a registered HTTP status code.
+- selected representation (×1): not an answer: An RFC 9110 term, not a status code.
+- target URI (×1): not an answer: An RFC 9110 term, not a status code.
+- target resource (×1): not an answer: An RFC 9110 term, not a status code.
+- text /html (×1): not an answer: A media type, not a status code.
+- text /plain (×1): not an answer: A media type, not a status code.
+- text/* ¶ (×1): not an answer: A media type wildcard with page-anchor text, not a status code.
+- text/plain ¶ (×1): not an answer: A media type with page-anchor text, not a status code.
+- token (×1): not an answer: A grammar term in HTTP specs, not a status code.
+- unsatisfied- range (×1): not an answer: Resembles the reason phrase for 416 (Range Not Satisfiable), but is not that phrase or a registered name.
+- upstream server (×1): not an answer: A general proxy concept, not a status code.
+- use this document as "Reference (×1): not an answer: Page text, not a status code.
+- web API (×1): not an answer: A general concept, not a status code.
+- word-sense disambiguation (×1): not an answer: An NLP term, not a status code.
+- x-gzip (×1): not an answer: A content-coding token, not a registered HTTP status code.
+- year (×1): not an answer: Not a status code.
+- · Report a Bug (×1): not an answer: Page UI text, not a status code.
+- · Version 1.187.0 (×1): not an answer: A version string, not a three-digit HTTP status code or reason phrase in the IANA registry.

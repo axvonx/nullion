@@ -1,0 +1,102 @@
+{
+ "Device Management Enrollment Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real default-install Windows 10+ service (DmEnrollmentSvc); MDM specialists know it, so a leak tier fits."
+ },
+ "BitLocker Drive Encryption Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real default-install service (BDESVC) on Windows 7 and later. Widely known, so a null pointer exception tier fits."
+ },
+ "EventSystem": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Short service name of COM+ Event System, a real default service. Specialists know it, so a leak tier fits."
+ },
+ "Windows Store Service": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real current Windows 10/11 service (WSService). It is known to admins, so heisenbug is too deep; race or leak fits better."
+ },
+ "Recommended Troubleshooting Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows 10/11 service (TroubleshootingSvc). Specialist knowledge, so race fits."
+ },
+ "Storage Tiers Management": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows 8 and later default service (TieringEngineService). Deep internals, so heisenbug is plausible."
+ },
+ "DHCP Server": {
+  "member": false,
+  "tier_ok": true,
+  "why": "This is the DHCP Server role, installed separately on Windows Server (the service is DHCPServer). Server roles are out of scope, and the Wikipedia hit is for the protocol, not a service."
+ },
+ "Windows Update Medic Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows 10+ service (WaaSMedicSvc) in services.msc. Obscure internals, so heisenbug is plausible."
+ },
+ "Application Identity": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows 7+ service (AppIDSvc). Specialist knowledge, so race fits."
+ },
+ "ActiveX Installer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows Vista+ service (AxInstSV). Specialist knowledge, so race fits."
+ },
+ "DHCP Client": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real default service (Dhcp, dhcpcsvc). The scope's own example places it in the leak tier, not null pointer exception."
+ },
+ "Bluetooth Support Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real default client service. The scope's own example places it in the race tier."
+ },
+ "swprv": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Short name of Microsoft Software Shadow Copy Provider, a real default service. Deep internals, so heisenbug fits."
+ },
+ "Windows Push Notifications User Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows 10+ service (WpnUserService). Its per-user instance suffix is stripped to the base name. Specialist knowledge, so race fits."
+ },
+ "IP Translation Configuration Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows 10+ service (IpxlatCfgSvc) used for CLAT networking. Specialist knowledge, so race fits."
+ },
+ "Hyper-V PowerShell Direct Service": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Hyper-V integration service (vmicvmsession) present in Windows 10+ images. It is a Windows feature service rather than a third-party product. Specialist knowledge, so race fits."
+ },
+ "ehRecvr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Removed Windows Media Center Receiver Service, which the scope explicitly counts as a removed service. Legacy and obscure, so heisenbug fits."
+ },
+ "DCOM Server Process Launcher": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Real core default service (DcomLaunch). The scope's own example places it in the race tier, not heisenbug."
+ },
+ "Removable Storage": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Real Windows service (NtmsSvc) still present in Windows 10/11, deprecated and obscure. Deep internals, so heisenbug fits."
+ },
+ "Netman": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Short name of the Network Connections service, a real default service. Networking specialists know it, so race fits."
+ }
+}

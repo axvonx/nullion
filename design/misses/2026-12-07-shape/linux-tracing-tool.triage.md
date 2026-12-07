@@ -1,0 +1,215 @@
+# Missed-guess triage: linux-tracing-tool.md (2026-12-07)
+
+## linux-tracing-tool · Name a Linux tracing tool
+
+- 1. Power state switch events (×1): not an answer: Section heading from a Gregg page, not a named tracing tool.
+- 1. Slab allocation of small objects of unknown type (×1): not an answer: Numbered page text about slab allocation, not a tool.
+- 2. Histogram Trigger Command (×1): **to the Inbox** as ftrace histogram triggers (race): Documented kernel event-tracing facility (hist triggers) for aggregating trace events.
+- 2. Listing Available Events (×1): not an answer: Page section heading, not a named tool.
+- 2. Slab allocation of small objects of known type (×1): not an answer: Numbered page text about slab allocation, not a tool.
+- 3. Defining an event-enabled tracepoint (×1): not an answer: Page text describing a task, not a named tool.
+- 4. Per-CPU Allocator Activity (×1): not an answer: Page text about allocator activity, not a tool.
+- 5. Analysing Event Variances with PCL (×1): not an answer: Page text heading, not a named tool.
+- 5. External Fragmentation (×1): not an answer: Memory concept heading, not a tool.
+- 6. Higher-Level Analysis with Helper Scripts (×1): not an answer: Page section heading, not a named tool.
+- 7. In-kernel trace event API (×1): **to the Inbox** as In-kernel trace event API (leak): Documented kernel tracepoint/trace-event API whose purpose is recording kernel traces.
+- 7. Lower-Level Analysis with PCL (×1): not an answer: Page section heading, not a named tool.
+- AI Flame Graphs (×1): not an answer: A visualisation of stack samples, not a tracing tool itself.
+- AWS re:Invent 2019 (×1): not an answer: Conference talk reference, not a tool.
+- About this blog (×1): not an answer: Blog page text, not a tool.
+- Active Bench (×1): not an answer: Refers to the active benchmarking methodology, not a tracing tool.
+- All development-process docs (×1): not an answer: Page link text, not a tool.
+- BPF Perf book (×1): not an answer: A book, not a tracing tool.
+- BPF Performance Tools book (×1): not an answer: A book about tools, not a tool.
+- BPF slides (×1): not an answer: Presentation slides, not a tool.
+- Blog index (×1): not an answer: Site navigation text, not a tool.
+- Book sale until Dec 1 (×1): not an answer: Promotional page text, not a tool.
+- Boot-time tracing Overview (×1): the model's name 'Boot-time tracing' is already in the bank: Documented kernel facility (boot-time tracing) for recording traces during boot.
+- Brendan Gregg has a kprobe script (×1): not an answer: Page text about a script, not a named tool.
+- Brendan Gregg's Blog (×1): not an answer: Website name, not a tool.
+- Brendan@Intel.com (×1): not an answer: An email address, not a tracing tool.
+- CPU Sampling (×1): not an answer: A generic profiling technique, not a named program or kernel facility.
+- Colony Graphs (×1): **to the Inbox** (judge unsure) as Colony Graphs (heisenbug): Not a tracing tool I can identify.
+- CoreSight Embedded Cross Trigger (×1): **to the Inbox** as CoreSight Embedded Cross Trigger (heisenbug): A documented Linux kernel CoreSight trace-control component (CTI) in the trace docs.
+- CoreSight System Configuration Manager (×1): **to the Inbox** as CoreSight System Configuration Manager (heisenbug): A documented Linux kernel CoreSight facility (syscfg) for configuring trace hardware.
+- Coresight CPU Debug Module (×1): **to the Inbox** (judge unsure) as Coresight CPU Debug Module (heisenbug): A real kernel CoreSight driver, but its purpose is CPU debugging and sampling rather than trace recording, so it is borderline.
+- Coresight Dummy Trace Module (×1): not an answer: A test stub for the CoreSight framework, not a tool for recording traces.
+- DTrace Tools (×1): the model's name 'DTrace' is already in the bank: DTrace is a named tracing system, with Linux ports such as dtrace4linux.
+- DTraceToolkit (×1): **to the Inbox** as DTraceToolkit (leak): Brendan Gregg's documented collection of DTrace tracing scripts.
+- Debugging kernel crashes (×1): not an answer: A task description, not a tool name.
+- Deirdré Straughan (×1): not an answer: A person's name.
+- Deterministic Automata Instrumentation (×1): **to the Inbox** (judge unsure) as Deterministic Automata Instrumentation (heisenbug): I don't recognise this as a named tool or facility.
+- Deterministic Automata Monitor Synthesis (×1): **to the Inbox** (judge unsure) as Deterministic Automata Monitor Synthesis (heisenbug): A kernel runtime-verification doc topic (dot2k), and it is unclear whether that counts as tracing.
+- Doom GPU Flame Graphs (×1): not an answer: A mashup with no known tool behind it.
+- DtkshDemos (×1): **to the Inbox** (judge unsure) as DtkshDemos (heisenbug): Possibly demos for dtksh, a DTrace shell, but I can't confirm a named instance.
+- Dynamic ftrace with the function graph tracer (×1): **to the Inbox** as ftrace function graph tracer (leak): The function graph tracer is a named Linux ftrace facility for recording function call traces.
+- ETMv4 sysfs linux driver programming reference (×1): **to the Inbox** as ETMv4 sysfs driver (heisenbug): The Linux kernel ETMv4 driver, a CoreSight trace-recording facility, documented in the kernel docs.
+- Entry data size and exit handlers on the same function (×1): not an answer: A documentation sentence, not a tool.
+- Event Histograms 1. Introduction (×1): not an answer: Copied doc heading with section numbering, which is page text.
+- Event Tracing 1. Introduction (×1): not an answer: Copied doc heading with section numbering, which is page text.
+- Examples of using the tracer (×1): not an answer: A documentation heading, not a tool.
+- Explanation Keyword Space-separated arguments (×1): not an answer: Documentation text, not a tool.
+- Filtering which functions to trace (×1): not an answer: A documentation heading, not a tool.
+- Flame Graphs (×1): **to the Inbox** as Flame Graphs (npe): Brendan Gregg's stack-visualisation tool for analysing perf and ftrace execution samples.
+- Flame Scope (×1): **to the Inbox** as FlameScope (race): Netflix's tool for analysing sampled profiles over time, built on perf-style stack samples.
+- Fprobe-based Event Tracing (×1): **to the Inbox** as Fprobe-based Event Tracing (race): Kernel ftrace-based probing facility documented in Documentation/trace/fprobetrace.rst.
+- Fprobe-based Event Tracing Overview (×1): the model's name 'Fprobe-based Event Tracing' is **in the Inbox only: still rejected in play**: Overview heading for the same kernel fprobe event-tracing facility.
+- Frequency Trails (×1): **to the Inbox** (judge unsure) as Frequency Trails (heisenbug): Not a Linux tracing tool I can identify.
+- From DTrace to Linux (×1): not an answer: An article title about porting DTrace ideas, not a tool.
+- From an LWN article (×1): not an answer: Page text, not a tool name.
+- Full Site Map (×1): not an answer: Page text, not a tool.
+- Function Tracer Design Introduction (×1): **to the Inbox** as Function Tracer (race): Refers to the ftrace function tracer, a real kernel tracing facility.
+- Function arguments at exit (×1): not an answer: Documentation section heading about probe arguments, not a tool.
+- Function arguments at kretprobe (×1): not an answer: Documentation section heading about probe arguments, not a tool.
+- Functions and structures (×1): not an answer: Generic phrase, not a tool.
+- Guessing Game (×1): not an answer: A joke or unrelated term, not a tool.
+- HAVE_DYNAMIC_FTRACE (×1): not an answer: Architecture Kconfig capability flag, not a named tracing facility.
+- HAVE_DYNAMIC_FTRACE + HAVE_FUNCTION_GRAPH_TRACER (×1): not an answer: Combined Kconfig flags, not a tool.
+- HAVE_FTRACE_MCOUNT_RECORD (×1): not an answer: Architecture Kconfig capability flag, not a tool.
+- HAVE_FUNCTION_GRAPH_FP_TEST (×1): not an answer: Architecture Kconfig capability flag, not a tool.
+- HAVE_FUNCTION_GRAPH_TRACER (×1): not an answer: Architecture Kconfig capability flag, not a tool.
+- HAVE_FUNCTION_TRACER (×1): not an answer: Architecture Kconfig capability flag, not a tool.
+- HAVE_SYSCALL_TRACEPOINTS (×1): not an answer: Architecture Kconfig capability flag, not a tool.
+- Hardware Latency Detector (×1): **to the Inbox** as Hardware Latency Detector (race): The kernel hwlat ftrace tracer for detecting hardware-induced latency.
+- Hardware Latency Detector Introduction (×1): the model's name 'Hardware Latency Detector' is **in the Inbox only: still rejected in play**: Introduction section for the kernel hwlat tracer.
+- Heat Maps (×1): not an answer: A visualization technique, not a named tracing tool.
+- HiSilicon PCIe Tune and Trace device (×1): **to the Inbox** as HiSilicon PCIe Tune and Trace device (heisenbug): Kernel driver (hisi_ptt) documented in Documentation/trace/hisi-ptt.rst for recording PCIe traces.
+- HiSilicon PCIe Tune and Trace device Introduction (×1): the model's name 'HiSilicon PCIe Tune and Trace device' is **in the Inbox only: still rejected in play**: Introduction to the hisi_ptt kernel trace driver.
+- Histogram Design Notes ‘hist_debug’ trace event files (×1): not an answer: Design-notes page title, not a tool name.
+- Homepage (×1): not an answer: Page text, not a tool.
+- I hope this helped! (×1): not an answer: A closing pleasantry, not a tracing tool.
+- I think that’s it (×1): not an answer: A filler phrase, not a tracing tool.
+- In-kernel memory-mapped I/O tracing (×1): the model's name 'mmiotrace' is already in the bank: The kernel's mmiotrace facility, documented in Documentation/trace/mmiotrace.rst, records memory-mapped I/O accesses.
+- In-kernel memory-mapped I/O tracing Preparation (×1): not an answer: A section heading from the mmiotrace docs, not a separate tool name.
+- Intel is listening (×1): not an answer: Not a tracing tool or named facility.
+- Kernel Line Tracing (×1): not an answer: A generic description, not a named tool or kernel facility.
+- Kprobe-based Event Tracing (×1): **to the Inbox** as Kprobe-based Event Tracing (leak): The kernel's documented kprobe-based event tracing facility in ftrace, which records kernel execution events.
+- Kprobe-based Event Tracing Overview (×1): not an answer: A documentation section title, not a distinct tool.
+- Kprobes Features and Limitations (×1): not an answer: A documentation section heading, not a tool name.
+- LISA14 (×1): not an answer: A conference edition name, not a tracing tool.
+- LTTng & SystemTap frontends (×1): not an answer: Page text describing two tools, not a single named tool.
+- Latency tracing and events (×1): not an answer: A documentation heading, not a named tool.
+- Leaving Intel (×1): not an answer: Not a tracing tool or facility.
+- Linux Crisis Tools (×1): not an answer: The title of a Netflix talk about a set of tools, not a single named tracing tool.
+- Linux Foundation (×1): not an answer: An organisation, not a tracing tool.
+- Linux Perf (×1): the model's name 'perf' is already in the bank: perf is the Linux performance analysis tool that records and analyses kernel and user-space execution traces.
+- Linux Profiling at Netflix (×1): not an answer: A talk title, not a tool.
+- Linux tracing zine (×1): not an answer: A publication about tracing, not a tracing tool.
+- LinuxCon North America 2014 (×1): not an answer: A conference, not a tracing tool.
+- Lockless Ring Buffer Design (×1): not an answer: A documentation title about ring buffer design, not a tool name.
+- Making the Ring Buffer Lockless: (×1): not an answer: An article title, not a tool.
+- Mechanisms for collecting your delicious data (×1): not an answer: A talk title, not a tool.
+- Mechanisms for collecting your delicious delicious data (×1): not an answer: A talk title variant, not a tool.
+- Monitorama talk (×1): not an answer: A conference talk, not a tracing tool.
+- NMI Trace Events nmi_handler (×1): **to the Inbox** (judge unsure) as nmi_handler (race): A kernel irq trace event rather than a standalone tool, so the reviewer should decide whether it counts.
+- Netflix End of Series 1 (×1): not an answer: Page text or a show title, not a Linux tracing tool.
+- No More Blue Fridays (×1): not an answer: Joke or page text, not a tracing tool.
+- Notes on Analysing Behaviour Using Events and Tracepoints (×1): not an answer: Article or page title, not a named tool.
+- Notes on BPF & eBPF (×1): not an answer: Page heading, not a named tool.
+- Off-CPU Analysis (×1): not an answer: A profiling methodology, not a named program or kernel facility.
+- On "AI Brendans" or "Virtual Brendans (×1): not an answer: Joke or page text, not a tracing tool.
+- Options in the Boot Config (×1): not an answer: Page text, not a named tracing tool.
+- Oracle Linux DTrace (×1): the model's name 'DTrace' is already in the bank: Oracle's port of the DTrace tracing framework for Oracle Linux, documented for tracing kernel and user-space execution.
+- Other Sites (×1): not an answer: Page text, not a tracing tool.
+- PNG (×1): not an answer: An image format, not a tracing tool.
+- Per-Probe Event Filtering (×1): not an answer: A generic feature description, not a named tool or facility.
+- Perf Methods (×1): not an answer: Methodology or page text, not a named tool.
+- Persistent buffers across boots (×1): not an answer: A description of a feature, not a named facility.
+- Polytechnique Montréal (×1): not an answer: A university, not a tracing tool.
+- Python 3 has dtrace probes (×1): not an answer: A sentence from page text, not a named tool.
+- RSS (×1): not an answer: A memory metric or web feed format, not a tracing tool.
+- Read output from files in /sys/kernel/debug/tracing/ (×1): not an answer: A how-to instruction, not a named tool.
+- Running osnoise tracer without workload (×1): not an answer: A how-to phrase, not a named tool.
+- Runtime Verification Runtime Verification (×1): the model's name 'Runtime Verification' is **in the Inbox only: still rejected in play**: A Linux kernel runtime verification subsystem that is tracing-adjacent, but its fit to the prompt is unclear.
+- SCaLE11x (×1): not an answer: A conference, not a tracing tool.
+- Selecting function filters via index (×1): not an answer: A how-to phrase, not a named tool.
+- Share the callbacks with kprobes (×1): not an answer: A phrase from documentation, not a named tool.
+- Skip to main content (×1): not an answer: Web page navigation text.
+- Specials (×1): not an answer: Web page navigation text, not a tool.
+- Start Here (×1): not an answer: Web page navigation text, not a tool.
+- Static Tracepoints (×1): the model's name 'Kernel tracepoints' is already in the bank: Linux kernel tracepoints are a built-in facility for recording kernel events, though the 'static' wording is less common.
+- Synopsis of fprobe-events (×1): not an answer: This is a kernel documentation section heading, not a named tool or facility.
+- Synopsis of kprobe_events (×1): not an answer: This is a kernel documentation section heading, not a named tool or facility.
+- Synopsis of uprobe_tracer (×1): not an answer: This is a kernel documentation section heading, not a named tool or facility.
+- Sys Perf book (×1): not an answer: This is a reference book on performance analysis, not a tracing tool or kernel facility.
+- System Trace Module stm_source (×1): **to the Inbox** as System Trace Module (STM) (heisenbug): STM is a hardware trace facility with a Linux kernel driver class and stm_source devices for recording execution traces.
+- Systems Performance 2nd Ed (×1): not an answer: This is a reference book, not a tracing tool or kernel facility.
+- Systems Performance book (×1): not an answer: This is a reference book, not a tracing tool or kernel facility.
+- Systemtap kernel module (×1): the model's name 'SystemTap' is already in the bank: SystemTap is a real Linux tracing and analysis tool; the 'kernel module' wording is only a suffix.
+- TCP retransmits (×1): not an answer: This is a network event or metric, not a named tracing tool.
+- TIL (×1): not an answer: This is an internet abbreviation meaning 'today I learned', not a tracing tool.
+- TODO (×1): not an answer: This is a code comment marker, not a tracing tool.
+- TSA Method (×1): not an answer: Thread State Analysis is an analysis methodology, not a named program or kernel facility.
+- TensorFlow Library Performance (×1): not an answer: This is a machine-learning library topic, not a Linux tracing tool.
+- Terminology used in this Document (×1): not an answer: This is page text, not a named tool or facility.
+- The Return of the Frame Pointers (×1): not an answer: This is an article title, not a named tool or facility.
+- The bcc frontend for eBPF (×1): **to the Inbox** as BCC (BPF Compiler Collection) (leak): BCC is a real eBPF toolkit with a tracing frontend used for Linux performance analysis.
+- The fprobe entry/exit handler (×1): the model's name 'fprobe' is already in the bank: fprobe is a Linux kernel function-probe facility that supports entry and exit handlers for tracing.
+- The ftrace_ops structure (×1): **to the Inbox** as ftrace_ops (heisenbug): ftrace_ops is the kernel structure ftrace uses to register tracing callbacks, part of the ftrace facility.
+- The kprobes debugfs interface (×1): the model's name 'Kprobes' is already in the bank: Kprobes is a Linux kernel tracing facility, and this guess names its debugfs interface.
+- The kprobes sysctl interface (×1): the model's name 'Kprobes' is already in the bank: Kprobes is a Linux kernel tracing facility, and this guess names one of its control interfaces.
+- Third Stage Engineering (×1): not an answer: This is not a recognised tracing tool or kernel facility.
+- Trace performance monitoring and diagnostics monitor (×1): **to the Inbox** (judge unsure) as Trace performance monitoring and diagnostics monitor (heisenbug): I do not recognise this as a known Linux tracing tool, so it needs review.
+- Tracefs ring-buffer memory mapping (×1): **to the Inbox** as Tracefs ring-buffer memory mapping (heisenbug): Linux tracefs supports memory-mapping the ftrace ring buffer, a kernel tracing feature.
+- Tracefs ring-buffer memory mapping Overview (×1): not an answer: The 'Overview' suffix marks this as a documentation heading rather than a named facility.
+- Tracing Function Tracer Design (×1): not an answer: Page heading, not a named tool.
+- USDT (×1): **to the Inbox** as USDT (leak): User Statically Defined Tracing is a named Linux user-space tracing facility.
+- USDT / dtrace probes (×1): the model's name 'USDT' is **in the Inbox only: still rejected in play**: Refers to USDT probes, a named user-space tracing facility.
+- USE Method (×1): not an answer: Brendan Gregg's performance analysis methodology, not a tracing tool.
+- USENIX SREcon APAC 2023 (×1): not an answer: Conference name, not a tool.
+- Ulia Ea (×1): not an answer: Not a recognised tool or facility.
+- Userspace function calls (×1): not an answer: Generic description, not a named tool.
+- Using Coresight for Kernel panic and Watchdog reset (×1): the model's name 'CoreSight' is already in the bank: CoreSight is ARM's hardware tracing framework, supported in the Linux kernel.
+- Using SystemTap (×1): the model's name 'SystemTap' is already in the bank: SystemTap is a named Linux tracing tool.
+- Using ftrace to hook to functions (×1): the model's name 'ftrace' is already in the bank: ftrace is the Linux kernel's named function tracer.
+- Using ftrace to hook to functions Introduction (×1): the model's name 'ftrace' is already in the bank: ftrace is the Linux kernel's named function tracer.
+- Using the Linux Kernel Tracepoints (×1): **to the Inbox** as Linux kernel tracepoints (leak): Tracepoints are a named Linux kernel tracing facility.
+- Using the Linux Kernel Tracepoints Purpose of tracepoints (×1): the model's name 'Linux kernel tracepoints' is **in the Inbox only: still rejected in play**: Tracepoints are a named Linux kernel tracing facility.
+- Using the tracer for debugging (×1): not an answer: Looks like a page heading, not a named tool.
+- Using the tracer for debugging Introduction (×1): not an answer: Looks like a page heading, not a named tool.
+- Various ftrace frontends (×1): not an answer: Page text about ftrace, not a distinct named tool.
+- Velocity tutorial (×1): not an answer: Conference tutorial title, not a tool.
+- WSS Estimation (×1): not an answer: Working set size estimation, not a tracing tool.
+- What can you trace? (×1): not an answer: Question text, not a tool.
+- Why Don't You Use (×1): not an answer: Sentence fragment, not a named tool.
+- Why I joined OpenAI (×1): not an answer: Blog post title, not a tool.
+- Write to files in /sys/kernel/debug/tracing/ (×1): not an answer: Describes a method, not a named tool.
+- You ask the linux kernel to trace malloc for you from libc (×1): not an answer: Describes an action, not a named tool.
+- You call the perf_event_open system call (×1): **to the Inbox** as perf_event_open (heisenbug): perf_event_open is a named Linux system call used for performance monitoring and tracing.
+- You decide you want to trace a kprobe (×1): the model's name 'kprobes' is already in the bank: Kprobes is a named Linux kernel dynamic tracing facility.
+- You decide you want to trace the malloc function in libc (×1): not an answer: A sentence describing an intention, not a named tool.
+- You have your precious precious data! (×1): not an answer: A joke line, not a tool.
+- a picture version (×1): not an answer: Generic phrase, not a tool.
+- architecture document (×1): not an answer: Generic document type, not a tool.
+- article on ftrace (×1): not an answer: Page text describing an article, not a tool name.
+- brendan gregg has a good post from 2015 (×1): not an answer: A sentence about a blog post, not a tool.
+- choosing a linux tracer (×1): not an answer: Generic phrase, not a named tool.
+- comments powered by Disqus (×1): not an answer: Website page text, not a tracing tool.
+- dynamic ftrace (×1): **to the Inbox** as dynamic ftrace (race): A documented Linux kernel ftrace feature for dynamically patched function tracing.
+- eBPF Documentary (×1): not an answer: A film about eBPF, not a tracing tool.
+- eBPF Observability Tools Are Not Security Tools (×1): not an answer: An article title, not a tool.
+- eBPF Tools (×1): not an answer: A generic category heading, not a named tool.
+- eBPF samples (×1): not an answer: Generic reference to example code, not a named tool.
+- flame graph (×1): **to the Inbox** (judge unsure) as flame graph (leak): A visualisation of sampled or traced stacks, unclear whether it counts as a tracing tool.
+- function counting (×1): not an answer: A generic technique, not a named tool.
+- function graph tracer (×1): **to the Inbox** as function graph tracer (race): A named ftrace tracer plugin that records function entry and exit on Linux.
+- here (×1): not an answer: A link word, not a tool.
+- hist_debug’ trace event files (×1): not an answer: A fragment of a file path, not a named tool.
+- home (×1): not an answer: Website navigation text, not a tool.
+- https://github.com/iovisor/bcc (×1): the model's name 'BCC' is already in the bank: BCC (BPF Compiler Collection) is a named Linux eBPF tracing toolkit.
+- ktap Examples (×1): the model's name 'ktap' is already in the bank: ktap is a named Linux tracing language and tool; the guess points to its examples page.
+- my homepage (×1): not an answer: Page text, not a tool.
+- off-CPU Time Flame Graphs (×1): not an answer: A profiling technique and article title, not a tool.
+- perf Examples (×1): the model's name 'perf' is already in the bank: perf is the named Linux performance and tracing tool; the guess points to its examples page.
+- perf_events Examples (×1): the model's name 'perf_events' is already in the bank: perf_events is the named Linux kernel facility for performance and trace event recording.
+- perf_events page (×1): not an answer: Refers to a documentation page about the perf_events facility, not a named tool.
+- relayfs or something (×1): **to the Inbox** as relayfs (heisenbug): A Linux kernel relay filesystem used to move trace data from kernel to user space, and the hedge 'or something' does not change the name.
+- slide 28 (×1): not an answer: Refers to a presentation slide, which is page text, not a tool.
+- some conclusions (×1): not an answer: A generic phrase about findings, not a tool.
+- subsecond offset spectrogram (×1): not an answer: A visualization style for trace data, not a named tracing tool.
+- summary in pictures (×1): not an answer: A generic phrase describing a presentation, not a tool.
+- systemtap-lwtools (×1): **to the Inbox** (judge unsure) as SystemTap lwtools (heisenbug): Combines the real tracer SystemTap with a suffix I do not recognise as a named component, so it needs review.
+- this paper from 2004 (×1): not an answer: A reference to a document, not a tool.
+- timerlat and osnoise (×1): **to the Inbox** as timerlat and osnoise (heisenbug): Both are real Linux tracers in the kernel's rtla/ftrace tooling, and the guess names them together.
+- trace entries (×1): not an answer: Refers to records produced by tracing, not a tool.
+- what tracing tool should I use though (×1): not an answer: A question to the game, not a tool name.

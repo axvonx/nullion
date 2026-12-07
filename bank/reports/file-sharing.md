@@ -169,6 +169,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/file-sharing.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (35): Swarmcast, BCDC++, BiglyBT, BitLord, Butter Project, Dat, Gnotella, I2P, I2Phex, Kazaa Lite, LBRY, LinuxDC++, MLDonkey, Mactella, MonoTorrent, Mutella, Newtella, OnionShare, OpenFT, Pando, Qtella, Scour Exchange, SwapNut, Swapper, Tixati, XNap, Xunlei, Apollon, Filetopia, Fopnu, Lphant, Manolito, ToadNode, WireShare, XoloX.
+- Folded into an existing answer as an alias (1): uTP -> BitTorrent.
+- Rejected to design/inbox-rejected/file-sharing.md: 12.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Torrents Time, XDCC, libtorrent, MP3 Rocket, iMule.
+- Folded into an existing answer as an alias (4): Advanced Direct Connect -> Direct Connect, BitTorrent protocol -> BitTorrent, Transmission-Qt -> Transmission, WebTorrent Desktop -> WebTorrent.
+- Rejected to design/inbox-rejected/file-sharing.md: 18.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## file-sharing
 _Name a file-sharing network or program_
 

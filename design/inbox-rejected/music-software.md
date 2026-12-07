@@ -1,0 +1,19 @@
+# Rejected from the music-software Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Scratch Live (suggested: heisenbug) — Scratch Live is DJ vinyl-control software, performance but not music creation.
+- Extension:Score (suggested: heisenbug) — MediaWiki extension for rendering scores, not a standalone music program name.
+- Total Recorder (suggested: race) — Total Recorder only records system audio, not a music-making program.
+
+## 2026-12-07
+
+- MUSIC (suggested: heisenbug) — Generic word; source is a video game disambiguation, not a program.
+- Cross | Cross/CrossDJ (suggested: leak) — Cross/CrossDJ is DJ software, performance mixing, not music creation; variant name anyway.
+- Rekordbox (suggested: leak) — DJ library management and playback software, not music-making.
+- Riffusion (suggested: race) — AI prompt-to-audio generator; scope leaves these out pending owner ruling.
+- Suno | Suno AI (suggested: npe) — Prompt-to-audio AI song generator; scope excludes Suno until owner rules.
+- Udio (suggested: leak) — Prompt-to-audio AI song generator; scope excludes until owner rules.
+- Vegas Pro (suggested: leak) — Primarily video editing software; no distinct music-making focus.

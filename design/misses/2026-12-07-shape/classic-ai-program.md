@@ -1,0 +1,546 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## classic-ai-program · Name an AI program from before 2012
+- 15.ai · ×1
+- 4chan · ×1
+- 8chan · ×1
+- AI Act · ×1
+- AI agent benchmark · ×1
+- AI anthropomorphism · ×1
+- AI boom · ×1
+- AI build-out financing · ×1
+- AI in government · ×1
+- AI infrastructure · ×1
+- AI slop · ×1
+- AI-assisted geometry · ×1
+- AI-induced psychosis · ×1
+- Accelerated Dragon · ×1
+- Acceptable Use Policy · ×1
+- Action selection · ×1
+- Activation Softmax · ×1
+- Actor-critic algorithm · ×1
+- Agent2Agent protocol · ×1
+- Alekhine's Defence · ×1
+- Amazon Q Developer · ×1
+- Amazon Web Services · ×1
+- American football · ×1
+- Anthropomorphism · ×1
+- Anti-AI movement · ×1
+- Aravind Srinivas · ×1
+- Artificial castling · ×1
+- Artificial intelligence · ×1
+- Artificial intelligence in fraud detection · ×1
+- Artistic License · ×1
+- Association football · ×1
+- Atom Feed · ×1
+- Augmented reality · ×1
+- Australian rules football · ×1
+- Automated planning · ×1
+- Automated reasoning · ×1
+- Battery Alekhine's gun · ×1
+- Battle vs. Chess · ×1
+- Bayesian networks · ×1
+- Bias–variance tradeoff · ×1
+- Bishop and knight checkmate · ×1
+- Blue Brain Project · ×1
+- Bobby Fischer Center · ×1
+- Bobby Fischer Teaches Chess · ×1
+- Bogo-Indian Defence · ×1
+- Bongcloud Attack · ×1
+- Brunel University · ×1
+- Business and finance · ×1
+- Business rule management system · ×1
+- Business simulation · ×1
+- CARINE · ×1
+- Call for Theorem Prover Metadata · ×1
+- Candidates Tournament · ×1
+- Caro–Kann Defence · ×1
+- Chai AI · ×1
+- Character Technologies · ×1
+- Charlemagne chessmen · ×1
+- Chatbots and assistants · ×1
+- Chatterbox Challenge · ×1
+- Cheating in chess · ×1
+- Cheating in chess doping · ×1
+- Checkmate patterns · ×1
+- Chess Champion 2175 · ×1
+- Chess Informant Expert · ×1
+- Chess Olympiad Women · ×1
+- Chess Player 2150 · ×1
+- Chess aesthetics · ×1
+- Chess books opening books · ×1
+- Chess composition · ×1
+- Chess engine AlphaZero · ×1
+- Chess in the arts · ×1
+- Chess in the arts early literature · ×1
+- Chess museums Bobby Fischer Center · ×1
+- Chess newspaper columns · ×1
+- Chess notation algebraic · ×1
+- Chess periodicals · ×1
+- Chess portal Category · ×1
+- Chess problem glossary · ×1
+- Chigorin Defence · ×1
+- Christopher D. Manning · ×1
+- Claude Claude Code · ×1
+- Cleverpath AION Business Rules Expert · ×1
+- Clinical quality management system · ×1
+- Cognitive architectures · ×1
+- Collectible card · ×1
+- Community · ×1
+- Comparison of chess video games · ×1
+- Computational chemistry · ×1
+- Computer Olympiad · ×1
+- Computer chess championships CCC · ×1
+- Computer chess glossary · ×1
+- Computer vision R-CNN · ×1
+- Constitutional AI · ×1
+- Constraint satisfaction · ×1
+- Contact · ×1
+- Correspondence chess · ×1
+- Daniel Kokotajlo · ×1
+- Datasets Augmentation · ×1
+- Datasets and data · ×1
+- Deductive classifiers · ×1
+- Deep Blue versus Kasparov · ×1
+- Deep learning software · ×1
+- Deepfake pornography · ×1
+- Digital archaeology · ×1
+- Digital tabletop · ×1
+- Discovered attack · ×1
+- Douglas Hofstadter · ×1
+- Dragon / Accelerated Dragon · ×1
+- Draw by agreement · ×1
+- Echo state network · ×1
+- Elo rating system · ×1
+- Encyclopedia of proof systems · ×1
+- Endgame tablebase · ×1
+- English draughts · ×1
+- Environmental impact · ×1
+- Europe Azerbaijan · ×1
+- Evolutionary algorithms · ×1
+- Exchange the exchange · ×1
+- Existential risk · ×1
+- Expert systems for mortgages · ×1
+- FPS MMOFPS · ×1
+- Facial recognition · ×1
+- Fidelity Ultimate Chess Challenge · ×1
+- Fire OS · ×1
+- Flight simulator · ×1
+- Foundation model · ×1
+- Fountain of Wisdom · ×1
+- Four Knights Game · ×1
+- Frank Rosenblatt · ×1
+- François Chollet · ×1
+- Free theorem provers · ×1
+- Fritz and Chesster · ×1
+- Full List · ×1
+- Game of the Century · ×1
+- Gated recurrent unit · ×1
+- General game playing · ×1
+- Generative AI Audio · ×1
+- Generative design · ×1
+- Geography of chess · ×1
+- Geography of chess Africa South Africa · ×1
+- GitHub · ×1
+- Global Infectious Disease Epidemiology Network · ×1
+- Global Workspace Theory · ×1
+- Google Antigravity · ×1
+- Google Assistant · ×1
+- Gradient descent · ×1
+- Gradient descent SGD · ×1
+- Grandmaster Chess · ×1
+- Graph neural network · ×1
+- Graphic adventure · ×1
+- Grünfeld Defence · ×1
+- Gökyay Association Chess Museum · ×1
+- Göttingen manuscript · ×1
+- Herbert A. Simon · ×1
+- Hiarcs Chess Explorer · ×1
+- High Bandwidth Memory · ×1
+- History timeline · ×1
+- Homeland security · ×1
+- Hoyle Majestic Chess · ×1
+- Hugging Face breach · ×1
+- Human Brain Project · ×1
+- Human image synthesis · ×1
+- Humanity's Last Exam · ×1
+- Human–AI interaction · ×1
+- IBM PC compatibles · ×1
+- IBM Watson IBM Watsonx · ×1
+- IRC bot · ×1
+- In healthcare psychosis · ×1
+- In-context learning · ×1
+- Indian Defence Benoni Defence · ×1
+- Indiana University · ×1
+- Inference engines · ×1
+- Initiative first-move advantage · ×1
+- Instruction tuning · ×1
+- Intelligent agent · ×1
+- Internet chess server · ×1
+- Internet chess server list · ×1
+- Irregular Bongcloud Attack · ×1
+- Isolated Queen's Pawn · ×1
+- J.A.R.V.I.S · ×1
+- John R. Anderson · ×1
+- John von Neumann · ×1
+- Joseph Weizenbaum · ×1
+- Jürgen Schmidhuber · ×1
+- Kasparov Chessmate · ×1
+- Kasparov versus the World · ×1
+- Kasparov's Gambit · ×1
+- Kasparov's Immortal · ×1
+- King and pawn vs. king · ×1
+- King's Indian Attack · ×1
+- King's Indian Defence · ×1
+- King's Pawn Game · ×1
+- Knowledge Based Software Assistant · ×1
+- Knowledge distillation · ×1
+- Knowledge-based systems · ×1
+- Kunihiko Fukushima · ×1
+- LLM post-training · ×1
+- Language model Large · ×1
+- Large language models · ×1
+- Latent diffusion model · ×1
+- Learn how and when to remove this message · ×1
+- Leela Chess Zero · ×1
+- List of ECO codes · ×1
+- List of Internet chess servers · ×1
+- List of chatbots · ×1
+- List of chess gambits · ×1
+- List of chess players · ×1
+- List of chess players amateurs · ×1
+- List of chess software · ×1
+- List of strong chess tournaments · ×1
+- Lists Algorithms · ×1
+- Lists of video games by genre · ×1
+- Logic Programming Associates · ×1
+- Long short-term memory · ×1
+- MAD-SLIP · ×1
+- MALPAS Software Static Analysis Toolset · ×1
+- MASON · ×1
+- MMO MUD · ×1
+- Machine learning · ×1
+- Machine translation · ×1
+- Materials informatics · ×1
+- Media and entertainment · ×1
+- Melanie Mitchell · ×1
+- Meta AI · ×1
+- Michael Georgeff · ×1
+- Microsoft Copilot · ×1
+- Microsoft Cortana · ×1
+- Microsoft Windows · ×1
+- Military applications · ×1
+- Mistral and Mixtral · ×1
+- Mixture of experts · ×1
+- Model Context Protocol · ×1
+- Model compression · ×1
+- Multilayer perceptron · ×1
+- Muse Spark Muse Glimmer · ×1
+- Music generation · ×1
+- Mustafa Suleyman · ×1
+- Nathaniel Rochester · ×1
+- Naver Corporation · ×1
+- Neural Turing machine · ×1
+- Neural processing unit · ×1
+- Neural scaling law · ×1
+- Neuro-symbolic AI · ×1
+- Nimzo-Indian Defence · ×1
+- Nimzowitsch Defence · ×1
+- Nimzowitsch–Larsen Attack · ×1
+- Normalization Batchnorm · ×1
+- OBJ · ×1
+- Old Indian Defence · ×1
+- Oliver Selfridge · ×1
+- Olympic Esports Series · ×1
+- Olympics Olympic Esports Series · ×1
+- Online Chess Kingdoms · ×1
+- Online chess Premove · ×1
+- Open Game Four Knights Game · ×1
+- Open Mind Common Sense · ×1
+- Open file Half-open file · ×1
+- Open-source AI software · ×1
+- Open-source software · ×1
+- Opposite-coloured bishops · ×1
+- Other world championships Women · ×1
+- Oxford Companion · ×1
+- Part of a series on · ×1
+- Pattern matching · ×1
+- Pawn structure Hedgehog · ×1
+- Pawnless endgame · ×1
+- Perplexity metric · ×1
+- Peruvian Immortal · ×1
+- Petrov's Defence · ×1
+- Philidor Defence · ×1
+- Philidor position · ×1
+- Ponziani Opening · ×1
+- Positional encoding · ×1
+- Precautionary principle · ×1
+- Professional wrestling · ×1
+- Prompt engineering · ×1
+- Prompt injection · ×1
+- Proof assistants · ×1
+- Quasi-Newton method · ×1
+- Queen and pawn vs. queen · ×1
+- Queen's Gambit Accepted · ×1
+- Queen's Indian Defence · ×1
+- Queen's Pawn Game · ×1
+- Question answering · ×1
+- R1 · ×1
+- RTS MMORTS · ×1
+- Rating system world rankings · ×1
+- Reasoning systems · ×1
+- Regulation of AI · ×1
+- Regulation of AI US · ×1
+- Reinforcement learning · ×1
+- Repository: · ×1
+- Residual neural network · ×1
+- Richter–Veresov Attack · ×1
+- Roguelike deck-builder · ×1
+- Ron Sun · ×1
+- Rook and bishop vs. rook · ×1
+- Rook and pawn vs. rook · ×1
+- Rook and pawn vs. rook Lucena position · ×1
+- Rule-based systems · ×1
+- SRI International · ×1
+- Sacrifice Queen sacrifice · ×1
+- Samsung Electronics · ×1
+- Scandinavian Defence · ×1
+- Self-driving car · ×1
+- Semantic reasoners · ×1
+- Semi-Italian Opening · ×1
+- Semi-Slav Defence · ×1
+- Seppo Linnainmaa · ×1
+- Serenata de Amor · ×1
+- Shane's Chess Information Database · ×1
+- Sicilian Defence · ×1
+- Sicilian Defence Alapin · ×1
+- Silver Star Chess · ×1
+- Simultaneous exhibition · ×1
+- Situated approach · ×1
+- Small language model · ×1
+- Social and economic · ×1
+- Software Heritage · ×1
+- Software Open-source · ×1
+- Software and computing · ×1
+- Software development · ×1
+- Software for handling chess problems · ×1
+- Source-available · ×1
+- Soviet chess school · ×1
+- Space flight simulator · ×1
+- Speculative decoding · ×1
+- Speech recognition · ×1
+- Speech synthesis · ×1
+- Speech synthesis 15.ai · ×1
+- Stable Diffusion · ×1
+- Stephen Grossberg · ×1
+- Stochastic parrot · ×1
+- Stonewall Attack · ×1
+- Strategy fortress · ×1
+- Supervised learning · ×1
+- Swedish Chess Computer Association · ×1
+- Systems integration · ×1
+- TBS MMOTBS · ×1
+- TPM Archive · ×1
+- Text summarization · ×1
+- Text-to-image model · ×1
+- Text-to-image models · ×1
+- Text-to-video model · ×1
+- Text-to-video models · ×1
+- The Emotion Machine · ×1
+- The Theorem Prover Museum · ×1
+- The bitter lesson · ×1
+- Theme park management · ×1
+- Theorem Prover Museum has 30 Provers · ×1
+- Theorem Prover Museum has news · ×1
+- Theorem Proving System · ×1
+- Thinking Machines Lab · ×1
+- This list may not reflect recent changes · ×1
+- Threefold repetition · ×1
+- Théâtre D'opéra Spatial · ×1
+- Tie-breaking in Swiss-system tournaments · ×1
+- Time control Fast chess · ×1
+- Timeline Versus de scachis · ×1
+- Titles Grandmaster · ×1
+- Toledo Nanochess · ×1
+- Top player comparison · ×1
+- Transformer Attention · ×1
+- Transgender people in chess · ×1
+- Trompowsky Attack · ×1
+- Two Knights Defence · ×1
+- Two knights endgame · ×1
+- University of Memphis · ×1
+- University of Michigan · ×1
+- VS Code · ×1
+- Variational autoencoder · ×1
+- Vehicular combat · ×1
+- Versus de scachis · ×1
+- Video assistant referee system · ×1
+- Virtual Chess 64 · ×1
+- Virtual Kasparov · ×1
+- Virtual assistant · ×1
+- Virtual politician · ×1
+- Vision transformer · ×1
+- Weak AI · ×1
+- Wear OS · ×1
+- Web app · ×1
+- Weight initialization · ×1
+- Wikipedia page · ×1
+- Windows 10 editions · ×1
+- Windows Live Messenger · ×1
+- Wolfram Mathematica · ×1
+- Workplace impact · ×1
+- World Chess Championship · ×1
+- World Chess Championship List · ×1
+- World Chess Hall of Fame · ×1
+- World Computer Chess Championship · ×1
+- World models Genie · ×1
+- Xbox OS · ×1
+- Zillions of Games · ×1
+- Zukertort Opening · ×1
+- Zukertort Opening King's Indian Attack · ×1
+- a series · ×1
+- active provers · ×1
+- adding citations to reliable sources · ×1
+- algebraic · ×1
+- amateurs · ×1
+- annotation symbols · ×1
+- artificial intelligence · ×1
+- artificial neural networks · ×1
+- authors: · ×1
+- automated theorem proving · ×1
+- backgammon · ×1
+- backward · ×1
+- books · ×1
+- by agreement · ×1
+- category · ×1
+- chatbot · ×1
+- chatbot of the same name · ×1
+- chatbots · ×1
+- chatterbot · ×1
+- chess engine · ×1
+- cognitive science · ×1
+- command line · ×1
+- command-line interface · ×1
+- computer chess rankings · ×1
+- connected · ×1
+- conversation · ×1
+- data mining · ×1
+- deep learning · ×1
+- descriptive · ×1
+- development: · ×1
+- doping · ×1
+- doubled · ×1
+- early literature · ×1
+- endgame literature · ×1
+- engines · ×1
+- factoids · ×1
+- female · ×1
+- film · ×1
+- first-move advantage · ×1
+- fortress · ×1
+- frame · ×1
+- generate · ×1
+- generative pre-trained transformers · ×1
+- glossary · ×1
+- grandmasters · ×1
+- graphical user interface · ×1
+- heuristics · ×1
+- home page: · ×1
+- how to contribute · ×1
+- http://koralle.htwk-leipzig.de/ProCom/index.html · ×1
+- http://profs.sci.univr.it/~bonacina/cdprovers.html · ×1
+- http://strictlypositive.org/samizdat.html · ×1
+- http://www.cs.unm.edu/~mccune/eqp/ · ×1
+- http://www.dcs.ed.ac.uk/home/lego/ · ×1
+- https://en.wikipedia.org/wiki/EQP · ×1
+- https://en.wikipedia.org/wiki/LEGO_ · ×1
+- human-like reasoning · ×1
+- improve this article · ×1
+- intelligent personal assistant · ×1
+- isolated · ×1
+- joke chess · ×1
+- knowledge base · ×1
+- knowledge management · ×1
+- knowledge navigator · ×1
+- language: · ×1
+- large language models · ×1
+- license: · ×1
+- lisp-like representation · ×1
+- list · ×1
+- llama.cpp · ×1
+- logic · ×1
+- machine learning · ×1
+- machine translation · ×1
+- machine vision · ×1
+- mainframes · ×1
+- matches · ×1
+- metaverse · ×1
+- more citations · ×1
+- most wanted list · ×1
+- museum · ×1
+- natural language · ×1
+- natural language processing · ×1
+- natural-language programming · ×1
+- network · ×1
+- neural language models · ×1
+- neural network · ×1
+- neural networks · ×1
+- news · ×1
+- newsgroups · ×1
+- newspapers · ×1
+- non-primary source needed · ×1
+- norms · ×1
+- note: · ×1
+- novels · ×1
+- online · ×1
+- ontology · ×1
+- open-source · ×1
+- opening books · ×1
+- opposition · ×1
+- paintings · ×1
+- passed · ×1
+- person-centered therapy · ×1
+- personal assistant · ×1
+- personal computers · ×1
+- pgnutil · ×1
+- planning · ×1
+- play strength · ×1
+- poetry · ×1
+- prediction of protein structure · ×1
+- predictive analytics · ×1
+- probabilistic logic · ×1
+- project/issues · ×1
+- prose · ×1
+- psychosis · ×1
+- reasoning · ×1
+- removed · ×1
+- reverse-engineering · ×1
+- scholar · ×1
+- short stories · ×1
+- simulation · ×1
+- smartphones · ×1
+- social networks · ×1
+- software · ×1
+- software development kit · ×1
+- source code repositories of active theorem provers · ×1
+- speech recognition · ×1
+- supercomputers · ×1
+- superintelligence · ×1
+- swMATH · ×1
+- swMATH links · ×1
+- symbols in Unicode · ×1
+- systems believed lost · ×1
+- tablet computers · ×1
+- telemarketers · ×1
+- temporal difference learning · ×1
+- text mining · ×1
+- the exchange · ×1
+- timeline · ×1
+- triangulation · ×1
+- video game consoles · ×1
+- virtual assistant · ×1
+- web app · ×1
+- wikipedia: · ×1
+- world rankings · ×1
+- … more · ×1
+

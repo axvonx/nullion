@@ -1,0 +1,135 @@
+{
+ "ARMv7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_ordering",
+   "text": "ARMv7",
+   "via": "authority-finds.py (memory-consistency-model.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Alpha memory model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_ordering",
+   "text": "DEC Alpha",
+   "via": "authority-finds.py (memory-consistency-model.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Causal+ consistency": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "Causal+ consistency [ 21 ] [ 22 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Delta consistency": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "Delta consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Consistency_models",
+   "text": "Delta consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 5",
+   "text": "Delta consistency",
+   "under": "Wikipedia Category:Consistency models (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fork consistency": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "Fork consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenMP memory model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "OpenMP",
+   "via": "authority-finds.py (memory-consistency-model.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Strong consistency": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "Strong consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Consistency_models",
+   "text": "Strong consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 17",
+   "text": "Strong consistency",
+   "under": "Wikipedia Category:Consistency models (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UPC memory consistency model": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "A Proposal for a UPC Memory Consistency Model",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vector-field consistency": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "Vector-field consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "weak ordering": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Memory_ordering",
+   "text": "WMO",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Consistency_model",
+   "text": "Weak consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Consistency_models",
+   "text": "Weak consistency",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 18",
+   "text": "Weak consistency",
+   "under": "Wikipedia Category:Consistency models (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "z/Architecture memory model": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

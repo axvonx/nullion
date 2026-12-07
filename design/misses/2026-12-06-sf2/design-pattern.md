@@ -1,0 +1,482 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## design-pattern · Name a design pattern
+- A Pattern Language · ×1
+- ADR · ×1
+- About · ×1
+- About us · ×1
+- Abstraction principle · ×1
+- Action–domain–responder · ×1
+- Actor Model · ×1
+- Ada · ×1
+- Add Parameter · ×1
+- Addison-Wesley · ×1
+- Addison–Wesley · ×1
+- Advent of Code 2026 · ×1
+- Aggregate pattern · ×1
+- Aggregation · ×1
+- Agile · ×1
+- Alexander · ×1
+- Algorithmic skeleton · ×1
+- Anti-pattern · ×1
+- Anti-patterns · ×1
+- Application Controller · ×1
+- Applicative functor · ×1
+- Apress · ×1
+- Architectural pattern · ×1
+- Architectural patterns · ×1
+- Architecture · ×1
+- Arrange/Act/Assert · ×1
+- Artificial intelligence · ×1
+- AspectJ · ×1
+- Association Table Mapping · ×1
+- Association for Computing Machinery · ×1
+- Author · ×1
+- Backpressure · ×1
+- Balking pattern · ×1
+- Beck · ×1
+- Behavioral · ×1
+- Behavioral Patterns · ×1
+- Behavioral pattern · ×1
+- Binding properties · ×1
+- Binding properties pattern · ×1
+- Black box · ×1
+- Blackboard · ×1
+- Bloaters · ×1
+- Bluesky · ×1
+- Board Games · ×1
+- Book · ×1
+- Books · ×1
+- Boolean · ×1
+- Brinch Hansen · ×1
+- Broker · ×1
+- Broker pattern · ×1
+- Bulkhead pattern · ×1
+- Business delegate pattern · ×1
+- Bytecode · ×1
+- C# · ×1
+- C++ · ×1
+- CPU atomic operation · ×1
+- Caching · ×1
+- Callback · ×1
+- Canonical model · ×1
+- Canonical protocol pattern · ×1
+- Careers · ×1
+- Catalog · ×1
+- Centralized digital thread · ×1
+- Change Preventers · ×1
+- Christopher Alexander · ×1
+- Circuit breaker design pattern · ×1
+- Class Table Inheritance · ×1
+- Class diagrams · ×1
+- Clean Architecture · ×1
+- Clean code · ×1
+- Coarse-Grained Lock · ×1
+- Code Complete · ×1
+- Code Examples · ×1
+- Code Examples C# · ×1
+- Code Smells · ×1
+- Collapse Hierarchy · ×1
+- Combinator · ×1
+- Commander · ×1
+- Comments · ×1
+- Communities · ×1
+- Component · ×1
+- Composing Methods · ×1
+- Composite entity pattern · ×1
+- Composition filters · ×1
+- Composition over inheritance · ×1
+- Compute kernel · ×1
+- Concrete Table Inheritance · ×1
+- Concurrency pattern · ×1
+- Concurrency patterns · ×1
+- Content Index · ×1
+- Content Usage Policy · ×1
+- Converter · ×1
+- Convolutional neural network · ×1
+- Coplien · ×1
+- Copy-on-write · ×1
+- Core J2EE Patterns · ×1
+- Couplers · ×1
+- Couplers Feature Envy · ×1
+- Creational · ×1
+- Creational Patterns · ×1
+- Creational pattern · ×1
+- Creational patterns · ×1
+- Criticism of patterns · ×1
+- Currying · ×1
+- DAO Factory · ×1
+- Data · ×1
+- Data Bus · ×1
+- Data Class · ×1
+- Data Clumps · ×1
+- Database Session State · ×1
+- Dead Code · ×1
+- Debugging pattern · ×1
+- Debugging patterns · ×1
+- Decompose Conditional · ×1
+- Delegation · ×1
+- Delegation pattern · ×1
+- Delivery · ×1
+- Delphi · ×1
+- Dependency inversion principle · ×1
+- Dependent Mapping · ×1
+- Design Patterns · ×1
+- Design Patterns eBook · ×1
+- Design pattern · ×1
+- Design patterns · ×1
+- Dewey Decimal · ×1
+- Differentiated service · ×1
+- Disclosures · ×1
+- Discord · ×1
+- Dispensables · ×1
+- Dispensables Comments · ×1
+- Dispose pattern · ×1
+- Distributed design patterns · ×1
+- Divergent Change · ×1
+- Dmitry Zhart · ×1
+- Douglas Schmidt · ×1
+- Duplicate Code · ×1
+- Duplicate Observed Data · ×1
+- Dylan · ×1
+- ECS · ×1
+- EJB Design Patterns · ×1
+- Effective Java · ×1
+- Eiffel · ×1
+- Embedded Value · ×1
+- Encapsulate Collection · ×1
+- Encapsulate Field · ×1
+- Engineering · ×1
+- English · ×1
+- Enterprise Integration Patterns · ×1
+- Enterprise architecture framework · ×1
+- Entity component system · ×1
+- Erich Gamma · ×1
+- Español · ×1
+- Event-Based Asynchronous · ×1
+- Event-Driven Architecture · ×1
+- Event-based asynchronous · ×1
+- Exception chaining · ×1
+- Extract Class · ×1
+- Extract Interface · ×1
+- Extract Method · ×1
+- Extract Subclass · ×1
+- Extract Superclass · ×1
+- Extract Variable · ×1
+- Fallback · ×1
+- Fan-Out/Fan-In · ×1
+- Feature Envy · ×1
+- Feature Toggle · ×1
+- Federated digital thread · ×1
+- Filter · ×1
+- Filterer · ×1
+- Foreign Key Mapping · ×1
+- Form Template Method · ×1
+- Fowler · ×1
+- Fragments · ×1
+- Français · ×1
+- Function Composition · ×1
+- Functor · ×1
+- GND · ×1
+- GPU · ×1
+- GRASP · ×1
+- Gabriel · ×1
+- Gamma · ×1
+- Gang of Four patterns · ×1
+- Generation gap · ×1
+- Get the E-Book · ×1
+- Go · ×1
+- Grady Booch · ×1
+- Guard clause · ×1
+- Guttag · ×1
+- Hannemann & Kiczales · ×1
+- Head–body pattern · ×1
+- Health Check · ×1
+- Helm · ×1
+- Helper class · ×1
+- Hide Delegate · ×1
+- Hide Method · ×1
+- History of patterns · ×1
+- Holub · ×1
+- Home · ×1
+- How to refactor · ×1
+- IEEE · ×1
+- ISBN · ×1
+- Identity Field · ×1
+- Identity map pattern · ×1
+- Iglberger · ×1
+- Immutable · ×1
+- Implicit Lock · ×1
+- Inappropriate Intimacy · ×1
+- Inbox and outbox pattern · ×1
+- Industrial experience with design patterns · ×1
+- Inheritance Mappers · ×1
+- Initialization-on-demand holder idiom · ×1
+- Inline Class · ×1
+- Inline Method · ×1
+- Inline Temp · ×1
+- Insights · ×1
+- Interaction design pattern · ×1
+- Interaction diagrams · ×1
+- Intercepting filter pattern · ×1
+- Interceptor · ×1
+- Interceptor pattern · ×1
+- Interlocked · ×1
+- International · ×1
+- Introduce Assertion · ×1
+- Introduce Null Object · ×1
+- Inversion of control · ×1
+- Israel · ×1
+- JSP model 1 architecture · ×1
+- JSP model 2 architecture · ×1
+- Java · ×1
+- Java Design Patterns · ×1
+- JavaBeans · ×1
+- Jim Coplien · ×1
+- John Vlissides · ×1
+- John Wiley & Sons · ×1
+- Johnson · ×1
+- Join · ×1
+- Join-pattern · ×1
+- Kawasaki · ×1
+- Kent Beck · ×1
+- Keynote Speech · ×1
+- Kiczales · ×1
+- LCHH architecture · ×1
+- Large Class · ×1
+- Larman · ×1
+- Layer Supertype · ×1
+- Layered Architecture · ×1
+- Lazy Class · ×1
+- Lazy Load · ×1
+- Linda Rising · ×1
+- LinkedIn · ×1
+- Liskov · ×1
+- Lisp · ×1
+- List of software anti-patterns · ×1
+- List of software architecture styles and patterns · ×1
+- List of software development philosophies · ×1
+- List of software engineering topics · ×1
+- Lock · ×1
+- Lockable Object · ×1
+- Long Method · ×1
+- Long Parameter List · ×1
+- Map · ×1
+- MapReduce · ×1
+- Mapper · ×1
+- Marker · ×1
+- Marker interface pattern · ×1
+- Martin · ×1
+- Martin Fowler · ×1
+- Mastodon · ×1
+- Matrix multiplication · ×1
+- McConnell · ×1
+- Message Chains · ×1
+- Message broker · ×1
+- Messaging design pattern · ×1
+- Meyer & Arnout · ×1
+- Micro frontend · ×1
+- Microservices · ×1
+- Microservices API Gateway · ×1
+- Microservices Aggregator · ×1
+- Microservices Client-Side UI Composition · ×1
+- Microservices Distributed Tracing · ×1
+- Microservices Idempotent Consumer · ×1
+- Microservices Log Aggregation · ×1
+- Microservices Messaging · ×1
+- Microservices Pattern · ×1
+- Microsoft Press · ×1
+- Middle Man · ×1
+- Mixin · ×1
+- Mock object · ×1
+- Model–view–adapter · ×1
+- Modular programming · ×1
+- Module · ×1
+- Module pattern · ×1
+- Monad · ×1
+- Monolithic Architecture · ×1
+- Move Field · ×1
+- Move Method · ×1
+- Multitier architecture · ×1
+- Multiton pattern · ×1
+- Mute Idiom · ×1
+- Mutex · ×1
+- Name · ×1
+- National · ×1
+- Non-virtual interface pattern · ×1
+- Notification · ×1
+- O'Reilly Media · ×1
+- OOPSLA · ×1
+- Object pool pattern · ×1
+- Object-oriented · ×1
+- Observer or Publish/subscribe · ×1
+- Onion Architecture · ×1
+- Organizing Data · ×1
+- Other · ×1
+- Other Smells · ×1
+- Other patterns · ×1
+- Oxford University Press · ×1
+- POSA2 · ×1
+- Pages · ×1
+- Parameterize Method · ×1
+- Partial Response · ×1
+- Pattern Languages of Programming · ×1
+- Pattern language · ×1
+- Pattern theory · ×1
+- Pattern-Oriented Software Architecture · ×1
+- Patterns · ×1
+- Patterns for Parallel Programming · ×1
+- Patterns of Enterprise Application Architecture · ×1
+- Patterns of Software · ×1
+- Paul Graham · ×1
+- Paul Graham's · ×1
+- Pedagogical patterns · ×1
+- People · ×1
+- Pessimistic Offline Lock · ×1
+- Peter Norvig · ×1
+- Photography · ×1
+- Plugin · ×1
+- Point of delivery · ×1
+- Polling Pub/Sub · ×1
+- Polski · ×1
+- Portland Pattern Repository · ×1
+- Português Brasileiro · ×1
+- Premium Content · ×1
+- Prentice–Hall · ×1
+- Preserve Whole Object · ×1
+- Primitive Obsession · ×1
+- Principles · ×1
+- Proactor · ×1
+- Proactor pattern · ×1
+- Process patterns · ×1
+- Programming idiom · ×1
+- Promise · ×1
+- Property · ×1
+- Provider model · ×1
+- Publication date · ×1
+- Publication place · ×1
+- Publisher · ×1
+- Publish–subscribe pattern · ×1
+- Pull Up Field · ×1
+- Pull Up Method · ×1
+- Push Down Field · ×1
+- Push Down Method · ×1
+- Python · ×1
+- Query Object · ×1
+- Radar · ×1
+- Ralph Johnson · ×1
+- Rate Limiting · ×1
+- Reactor pattern · ×1
+- Read Online · ×1
+- Read-write lock · ×1
+- Readers–writer lock · ×1
+- Read–write lock · ×1
+- Record Set · ×1
+- Reentrant mutex · ×1
+- Refactoring · ×1
+- Refactoring Course · ×1
+- Refactorings · ×1
+- Refused Bequest · ×1
+- Remote Facade · ×1
+- Remove Control Flag · ×1
+- Remove Middle Man · ×1
+- Remove Parameter · ×1
+- Remove Setting Method · ×1
+- Rename Method · ×1
+- Replace Temp with Query · ×1
+- Retry · ×1
+- Richard Helm · ×1
+- Robert C. Martin · ×1
+- Robert Martin · ×1
+- Row Data Gateway · ×1
+- Row data gateway · ×1
+- Ruby · ×1
+- Rule Engine · ×1
+- Rust · ×1
+- SIGPLAN · ×1
+- Safe Concurrency with Exclusive Ownership · ×1
+- Scheduled-task pattern · ×1
+- Scheduler · ×1
+- Scheduling · ×1
+- Schmidt · ×1
+- Self Encapsulate Field · ×1
+- Semaphore · ×1
+- Serialized Entity · ×1
+- Server Session State · ×1
+- Service handler pattern · ×1
+- Service locator pattern · ×1
+- Service-oriented architecture · ×1
+- Shard · ×1
+- Sharding · ×1
+- Shop Now! · ×1
+- Shotgun Surgery · ×1
+- Sierra · ×1
+- Single-serving visitor pattern · ×1
+- Skip to main content · ×1
+- Smalltalk · ×1
+- Snippets · ×1
+- Software architectural model · ×1
+- Software architecture pattern · ×1
+- Software architecture style · ×1
+- Software design pattern · ×1
+- Software design patterns · ×1
+- Software development methodology · ×1
+- Software frameworks · ×1
+- Spain · ×1
+- Specification pattern · ×1
+- Speculative Generality · ×1
+- Store-passing style · ×1
+- Strangler fig pattern · ×1
+- Strongly typed identifier · ×1
+- Structural · ×1
+- Structural Patterns · ×1
+- Structural pattern · ×1
+- Structural patterns · ×1
+- Subject · ×1
+- Substitute Algorithm · ×1
+- Substitution failure is not an error · ×1
+- Swift · ×1
+- Switch Statements · ×1
+- Table Data Gateway · ×1
+- Table Inheritance · ×1
+- Table data gateway · ×1
+- Technical debt · ×1
+- Temporary Field · ×1
+- Terms & Conditions · ×1
+- Test double · ×1
+- Testing · ×1
+- The Hillside Group · ×1
+- This list may not reflect recent changes · ×1
+- Thoughtworks · ×1
+- Thread-Pool Executor · ×1
+- Throttling · ×1
+- Transform View · ×1
+- Twin [ 24 ] · ×1
+- Twin pattern · ×1
+- Two Step View · ×1
+- Type tunnel · ×1
+- TypeScript · ×1
+- UI data binding · ×1
+- United States · ×1
+- Videos · ×1
+- Visual Basic · ×1
+- Vlissides · ×1
+- Ward Cunningham · ×1
+- What is Refactoring · ×1
+- What is a Pattern · ×1
+- When to refactor · ×1
+- Wikidata · ×1
+- Workflow pattern · ×1
+- Yale LUX · ×1
+- aspect-oriented programming language · ×1
+- best practices · ×1
+- business logic · ×1
+- citation needed · ×1
+- connection pool · ×1
+- information visualization · ×1
+- loose coupling · ×1
+- software reuse · ×1
+- source code · ×1
+- the original · ×1
+- user interface · ×1
+- web design · ×1

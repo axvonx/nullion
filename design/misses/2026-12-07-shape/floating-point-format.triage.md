@@ -1,0 +1,420 @@
+# Missed-guess triage: floating-point-format.md (2026-12-07)
+
+## floating-point-format · Name a floating-point format
+
+- PMBus Linear-11 (×1): already in the bank
+- minifloat (×1): **in the Inbox only: still rejected in play until promoted**
+- 10.1109/ARITH.2003.1207666 (×1): not an answer: This is a DOI for a conference paper, not a floating-point format name.
+- 10.1109/IEEESTD.1985.82928 (×1): not an answer: This is a DOI for the IEEE 754-1985 standard, not a format name.
+- 10.1109/IEEESTD.2008.4610935 (×1): not an answer: This is a DOI for the IEEE 754-2008 standard, not a format name.
+- 10.1109/IEEESTD.2019.8766229 (×1): not an answer: This is a DOI for the IEEE 754-2019 standard, not a format name.
+- 10.1109/MC.1998.660194 (×1): not an answer: This is a DOI for a journal article, not a floating-point format name.
+- 10.1109/MC.2019.2926614 (×1): not an answer: This is a DOI for a journal article, not a floating-point format name.
+- 10↑↑10 or more (×1): not an answer: This is a large number in Knuth arrow notation, not a floating-point format.
+- 32-bit floating point (×1): **to the Inbox** as IEEE 754 binary32 (single precision) (off-by-one): This describes the standard 32-bit binary float format, also called single precision.
+- 80-bit extended format (×1): the model's name 'x87 80-bit extended precision' is already in the bank: This is the x87 80-bit extended-precision format, a named vendor format.
+- 80-bit format (×1): the model's name 'x87 80-bit extended precision' is already in the bank: The 80-bit float format in common use is the x87 extended-precision format.
+- AB (×1): not an answer: This is not a recognised floating-point format.
+- AE (×1): not an answer: This is not a recognised floating-point format.
+- AI Developer Hub (×1): not an answer: This is a product or resource name, not a floating-point format.
+- AI Ecosystem (×1): not an answer: This is a product or resource name, not a floating-point format.
+- AMD Data Science (×1): not an answer: This is a business area or resource name, not a floating-point format.
+- AMD Finance (×1): not an answer: This is a business area name, not a floating-point format.
+- AMD GPU and ROCm components data types and precision support (×1): not an answer: This is a documentation page title, not a floating-point format name.
+- AMD GPU architectures (×1): not an answer: This is a documentation topic, not a floating-point format.
+- AMD GPU atomics operation support (×1): not an answer: This is a documentation page title, not a floating-point format.
+- AMD GPU programming on ROCm (×1): not an answer: This is a documentation topic, not a floating-point format.
+- AMD GPU specifications (×1): not an answer: This is a documentation topic, not a floating-point format.
+- AMD GPU system optimization (×1): not an answer: This is a documentation topic, not a floating-point format.
+- AMD GPU system optimization AMD Instinct GPUs AMD MI355X (×1): not an answer: This is page text, not a floating-point format.
+- AMD Instinct GPUs (×1): not an answer: This is a hardware product line, not a floating-point format.
+- AMD LLM Extension (×1): not an answer: This is a software extension name, not a floating-point format.
+- AMD Life Science (×1): not an answer: A life-sciences program or product line, not a number format.
+- AMD MI100 (×1): not an answer: An AMD GPU accelerator, not a floating-point format.
+- AMD MI210 (×1): not an answer: An AMD GPU accelerator, not a floating-point format.
+- AMD MI250 / MI250X (×1): not an answer: AMD GPU accelerators, not floating-point formats.
+- AMD MI300A (×1): not an answer: An AMD APU accelerator, not a floating-point format.
+- AMD MI300X (×1): not an answer: An AMD GPU accelerator, not a floating-point format.
+- AMD MI325X (×1): not an answer: An AMD GPU accelerator, not a floating-point format.
+- AMD MI350X (×1): not an answer: An AMD GPU accelerator, not a floating-point format.
+- AMD MI355X (×1): not an answer: An AMD GPU accelerator, not a floating-point format.
+- AMD ROCm 10.2.0 (×1): not an answer: A software platform version, not a floating-point format.
+- AMD Radeon and Ryzen GPUs (×1): not an answer: A product family of graphics processors, not a floating-point format.
+- AMD Radeon and Ryzen GPUs RDNA3.5 (×1): not an answer: A GPU architecture family, not a floating-point format.
+- AMD SMI (×1): not an answer: A system management interface tool, not a floating-point format.
+- AMD Simulation (×1): not an answer: A simulation activity or tool, not a floating-point format.
+- AMD Skills (×1): not an answer: A training or skills concept, not a floating-point format.
+- API (×1): not an answer: A generic interface term, not a floating-point format.
+- AS (×1): not an answer: Not a recognised floating-point format.
+- AWS (×1): not an answer: A cloud provider, not a floating-point format.
+- AX (×1): not an answer: Not a recognised floating-point format.
+- Atomic operations support (×1): not an answer: A hardware feature, not a floating-point format.
+- BA (×1): not an answer: Not a recognised floating-point format.
+- BAR access limits (×1): not an answer: A PCI memory-mapping limitation, not a floating-point format.
+- Blogs (×1): not an answer: Web content, not a floating-point format.
+- Build ROCm from source (×1): not an answer: A build procedure, not a floating-point format.
+- Building documentation (×1): not an answer: A documentation task, not a floating-point format.
+- C++ (×1): not an answer: C++ is a programming language, not a floating-point format.
+- C99 (×1): not an answer: C99 is a revision of the C language standard, not a number format.
+- CDC (×1): not an answer: CDC is a company name; its 60-bit float is not named by the bare acronym.
+- CDNA 1 (×1): not an answer: CDNA 1 is an AMD GPU architecture, not a floating-point format.
+- CDNA 2 (×1): not an answer: CDNA 2 is an AMD GPU architecture, not a floating-point format.
+- CDNA 3 (×1): not an answer: CDNA 3 is an AMD GPU architecture, not a floating-point format.
+- CDNA 4 (×1): not an answer: CDNA 4 is an AMD GPU architecture, not a floating-point format.
+- CDNA1 (×1): not an answer: CDNA1 is an AMD GPU architecture, not a floating-point format.
+- CDNA1 ISA reference (×1): not an answer: This is a documentation title, not a floating-point format.
+- CDNA1 such as MI100 (×1): not an answer: This is a descriptive phrase about a GPU product, not a floating-point format.
+- CDNA1 white paper (×1): not an answer: This is a document title, not a floating-point format.
+- CDNA2 (×1): not an answer: CDNA2 is an AMD GPU architecture, not a floating-point format.
+- CDNA2 ISA reference (×1): not an answer: This is a documentation title, not a floating-point format.
+- CDNA2 such as MI210 (×1): not an answer: This is a descriptive phrase about a GPU product, not a floating-point format.
+- CDNA2 white paper (×1): not an answer: This is a document title, not a floating-point format.
+- CDNA3 (×1): not an answer: CDNA3 is an AMD GPU architecture, not a floating-point format.
+- CDNA3 ISA reference (×1): not an answer: This is a documentation title, not a floating-point format.
+- CDNA3 such as MI300A (×1): not an answer: This is a descriptive phrase about a GPU product, not a floating-point format.
+- CDNA3 white paper (×1): not an answer: This is a document title, not a floating-point format.
+- CDNA4 (×1): not an answer: CDNA4 is an AMD GPU architecture, not a floating-point format.
+- CDNA4 ISA reference (×1): not an answer: This is a documentation title, not a floating-point format.
+- CDNA4 such as MI350X and MI355X (×1): not an answer: This is a descriptive phrase about GPU products, not a floating-point format.
+- CDNA4 white paper (×1): not an answer: This is a document title, not a floating-point format.
+- Common system settings (×1): not an answer: This is a generic phrase about system configuration, not a floating-point format.
+- Common system settings GPU isolation techniques (×1): not an answer: This is a page heading about GPU isolation, not a floating-point format.
+- Communication libraries (×1): not an answer: Generic documentation heading, not a floating-point format.
+- Communication libraries RCCL (×1): not an answer: Documentation heading naming a communication library, not a floating-point format.
+- Compatibility matrix (×1): not an answer: Documentation page title, not a floating-point format.
+- Composable Kernel (×1): not an answer: AMD ROCm library, not a floating-point format.
+- Compute units support (×1): not an answer: Documentation heading, not a floating-point format.
+- Computer History (×1): not an answer: Page or topic title, not a floating-point format.
+- Contributing to the ROCm documentation (×1): not an answer: Documentation page title, not a floating-point format.
+- Control and monitoring tools (×1): not an answer: Documentation heading, not a floating-point format.
+- Control and monitoring tools AMD SMI (×1): not an answer: Documentation heading naming a monitoring tool, not a floating-point format.
+- Cookie Policy (×1): not an answer: Website page text, not a floating-point format.
+- Cookie Settings (×1): not an answer: Website page text, not a floating-point format.
+- Core SDK (×1): not an answer: Software development kit name, not a floating-point format.
+- Data Type (×1): not an answer: Generic term, not a named floating-point format.
+- Data type support by hardware architecture (×1): not an answer: Documentation heading, not a named floating-point format.
+- Data type support in ROCm libraries (×1): not an answer: Documentation heading, not a named floating-point format.
+- Data types (×1): not an answer: Generic term, not a named floating-point format.
+- Developer Hub (×1): not an answer: Website page text, not a floating-point format.
+- Docker containers (×1): not an answer: Software packaging term, not a floating-point format.
+- F107 and F161 (×1): not an answer: No such floating-point format is known; appears to be a garbled reference to F16 or F32.
+- FMA (×1): not an answer: Fused multiply-add is an operation, not a floating-point format.
+- FP8 Formats for Deep Learning (×1): the model's name 'FP8' is already in the bank: Paper title that names the FP8 format (E4M3 and E5M2 variants).
+- Fair and Open Competition (×1): not an answer: Website page text, not a floating-point format.
+- Floating Point (×1): not an answer: Generic concept, not a named floating-point format.
+- Floating-Point Formats (×1): not an answer: Generic heading, not a named floating-point format.
+- Floating-point types (×1): not an answer: Generic category, not a named floating-point format.
+- GCC (×1): not an answer: GCC is a compiler suite, not a floating-point format.
+- GCN 3 ISA reference (×1): not an answer: This is an architecture document, not a number format.
+- GCN and Vega architectures (×1): not an answer: These are GPU architectures, not number formats.
+- GPU Systems and Infrastructure (×1): not an answer: This is a general topic area, not a number format.
+- GPU isolation techniques (×1): not an answer: These are virtualization techniques, not number formats.
+- Game Developer (×1): not an answer: This is a job title, not a number format.
+- HIP (×1): not an answer: HIP is a GPU programming API, not a number format.
+- HIP C++ Type (×1): not an answer: This is a generic programming concept, not a named number format.
+- HIP C++ type implementation support (×1): not an answer: This is a documentation topic, not a number format.
+- HIPIFY (×1): not an answer: HIPIFY is a source-translation tool, not a number format.
+- HIP_R_16BF (×1): **to the Inbox** as bfloat16 (HIP_R_16BF) (race): HIP's enum for the 16-bit bfloat16 floating-point format.
+- HIP_R_16F (×1): **to the Inbox** as FP16 half precision (HIP_R_16F) (race): HIP's enum for the 16-bit IEEE half-precision floating-point format.
+- HIP_R_16I (×1): not an answer: This is a 16-bit signed integer type, not a floating-point format.
+- HIP_R_16U (×1): not an answer: This is a 16-bit unsigned integer type, not a floating-point format.
+- HIP_R_32F (×1): **to the Inbox** as FP32 single precision (HIP_R_32F) (race): HIP's enum for the 32-bit IEEE single-precision floating-point format.
+- HIP_R_32I (×1): not an answer: This is a 32-bit signed integer type, not a floating-point format.
+- HIP_R_32U (×1): not an answer: This is a 32-bit unsigned integer type, not a floating-point format.
+- HIP_R_4F_E2M1 (×1): **to the Inbox** as FP4 E2M1 (HIP_R_4F_E2M1) (heisenbug): HIP's enum for the 4-bit E2M1 microscaling floating-point format.
+- HIP_R_64F (×1): **to the Inbox** as FP64 double precision (HIP_R_64F) (race): HIP's enum for the 64-bit IEEE double-precision floating-point format.
+- HIP_R_6F_E2M3 (×1): **to the Inbox** as FP6 E2M3 (HIP_R_6F_E2M3) (heisenbug): HIP's enum for the 6-bit E2M3 microscaling floating-point format.
+- HIP_R_6F_E3M2 (×1): **to the Inbox** as FP6 E3M2 (HIP_R_6F_E3M2) (heisenbug): HIP's enum for the 6-bit E3M2 microscaling floating-point format.
+- HIP_R_8F_E4M3 (×1): **to the Inbox** as FP8 E4M3 (HIP_R_8F_E4M3) (leak): HIP's enum for the 8-bit E4M3 floating-point format.
+- HIP_R_8F_E4M3_FNUZ (×1): **to the Inbox** as FP8 E4M3 FNUZ (HIP_R_8F_E4M3_FNUZ) (heisenbug): HIP's enum for the AMD-style FNUZ variant of the 8-bit E4M3 format.
+- HIP_R_8F_E5M2 (×1): **to the Inbox** as FP8 E5M2 (HIP_R_8F_E5M2) (leak): HIP's enum for the 8-bit E5M2 floating-point format.
+- HIP_R_8F_E5M2_FNUZ (×1): **to the Inbox** as FP8 E5M2 FNUZ (HIP_R_8F_E5M2_FNUZ) (heisenbug): HIP's enum for the AMD-style FNUZ variant of the 8-bit E5M2 format.
+- HIP_R_8I (×1): not an answer: A real HIP data-type enum for 8-bit signed integers, not a floating-point format.
+- HIP_R_8U (×1): not an answer: A real HIP data-type enum for 8-bit unsigned integers, not a floating-point format.
+- Hardware atomics operation support (×1): not an answer: A hardware feature description, not a floating-point format.
+- Hypercalc (×1): not an answer: Not a floating-point format.
+- Hyperloom (×1): **to the Inbox** (judge unsure) as Hyperloom (heisenbug): Unrecognised name; I cannot confirm it is a floating-point format.
+- IBM System z9 (×1): not an answer: A mainframe system, not a floating-point format.
+- IBM z10 (×1): not an answer: A mainframe system, not a floating-point format.
+- IBM z13 (×1): not an answer: A mainframe system, not a floating-point format.
+- IBM z196 (×1): not an answer: A mainframe system, not a floating-point format.
+- IBM zEC12 (×1): not an answer: A mainframe system, not a floating-point format.
+- IEC (×1): not an answer: A standards body, not a specific format.
+- IEC 61691-1-1 (×1): **to the Inbox** as IEC 61691-1-1 (heisenbug): An IEC standard for binary floating-point arithmetic in microprocessor systems.
+- IEC standards (×1): not an answer: A general category of standards, not a specific format.
+- IEEE (×1): not an answer: An organisation, not a floating-point format.
+- IEEE 754 (×1): **to the Inbox** as IEEE 754 (off-by-one): The IEEE standard that defines the common binary and decimal floating-point formats.
+- IEEE 754 revision (×1): not an answer: A revision of the standard, not a distinct named format.
+- IEEE 754-1985 (×1): **to the Inbox** as IEEE 754-1985 (leak): The 1985 edition of the IEEE 754 floating-point standard.
+- IEEE 754-2008 (×1): **to the Inbox** as IEEE 754-2008 (leak): The 2008 revision of the IEEE 754 floating-point standard.
+- IEEE 754-2008 binary128 (×1): **to the Inbox** as IEEE 754-2008 binary128 (race): The quadruple-precision binary format defined in IEEE 754-2008.
+- IEEE 754-2008 binary16 (×1): **to the Inbox** as IEEE 754-2008 binary16 (leak): The half-precision binary format defined in IEEE 754-2008.
+- IEEE 754-2008 binary256 (×1): **to the Inbox** as IEEE 754-2008 binary256 (heisenbug): The octuple-precision binary format defined in IEEE 754-2008.
+- IEEE 754r decimal32 (×1): **to the Inbox** as IEEE 754-2008 decimal32 (race): The 32-bit decimal format from the 754r revision, later IEEE 754-2008.
+- IEEE 754r decimal64 (×1): **to the Inbox** as IEEE 754-2008 decimal64 (race): The 64-bit decimal format from the 754r revision, later IEEE 754-2008.
+- IEEE 854-1987 (×1): **to the Inbox** as IEEE 854-1987 (heisenbug): The radix-independent floating-point standard, a real IEEE standard from 1987.
+- IEEE Computer (×1): not an answer: A magazine, not a floating-point format.
+- IEEE standards (×1): not an answer: A standards body's output, not a single named floating-point format.
+- ISBN (×1): not an answer: Book identifier numbering, not a number format.
+- ISO (×1): not an answer: Standards organisation, not a floating-point format.
+- ISO/IEC (×1): not an answer: Joint standards prefix, not a floating-point format.
+- ISO/IEC 10967 (×1): not an answer: Language-independent arithmetic standard, not a single named floating-point format.
+- Icon (×1): not an answer: Programming language, not a number format.
+- Install AI frameworks (×1): not an answer: Installation instruction text, not a format.
+- Install AI frameworks PyTorch (×1): not an answer: Installation instruction text, not a format.
+- Install HPC SDK (×1): not an answer: Installation instruction text, not a format.
+- Install ROCm (×1): not an answer: Installation instruction text, not a format.
+- Install ROCm Prerequisites (×1): not an answer: Documentation heading, not a format.
+- Install ROCm using Spack (×1): not an answer: Installation instruction text, not a format.
+- Install ROCm with ASAN (×1): not an answer: Installation instruction text, not a format.
+- Installation (×1): not an answer: Generic documentation heading, not a format.
+- Instinct MI300 and MI200 Series performance counters (×1): not an answer: GPU profiling documentation topic, not a format.
+- Instinct MI350 Series performance counters (×1): not an answer: GPU profiling documentation topic, not a format.
+- Integral types (×1): not an answer: Refers to integer types, not floating-point formats.
+- JAX (×1): not an answer: Numerical computing library, not a number format.
+- JTC 1 (×1): not an answer: Joint technical committee, not a format.
+- LACP (×1): not an answer: Link Aggregation Control Protocol, a networking protocol.
+- LLVM (×1): not an answer: Compiler infrastructure, not a number format.
+- Largenum (×1): **to the Inbox** (judge unsure) as Largenum (heisenbug): Not recognised as a floating-point format; reviewer should check where it was found.
+- Level of support definitions (×1): not an answer: Documentation topic, not a format.
+- Libraries input/output type support (×1): not an answer: Documentation topic, not a format.
+- MI100 microarchitecture (×1): not an answer: GPU architecture, not a number format.
+- MI100 microarchitecture CDNA1 ISA reference (×1): not an answer: A GPU architecture document, not a floating-point format.
+- MI250 microarchitecture (×1): not an answer: An AMD GPU architecture, not a floating-point format.
+- MI250 microarchitecture CDNA2 ISA reference (×1): not an answer: An AMD GPU ISA reference document, not a floating-point format.
+- MI300 microarchitecture (×1): not an answer: An AMD GPU architecture, not a floating-point format.
+- MI300 microarchitecture CDNA3 ISA reference (×1): not an answer: An AMD GPU ISA reference document, not a floating-point format.
+- MI350 microarchitecture (×1): not an answer: An AMD GPU architecture, not a floating-point format.
+- MIGraphX (×1): not an answer: An AMD graph inference library, not a floating-point format.
+- MIOpen (×1): not an answer: An AMD deep-learning primitives library, not a floating-point format.
+- Mandelbrot (×1): not an answer: A fractal set, not a floating-point format.
+- Math and compute libraries (×1): not an answer: A generic category of software, not a floating-point format.
+- Matrix core support (×1): not an answer: A hardware feature description, not a floating-point format.
+- Media and vision libraries (×1): not an answer: A generic category of software, not a floating-point format.
+- Media and vision libraries rocDecode (×1): not an answer: An AMD video decoding library, not a floating-point format.
+- Microfloats (×1): not an answer: A generic class of small formats, not one named format.
+- Mike Cowlishaw (×1): not an answer: A person, author of the General Decimal Arithmetic specification, not a format.
+- Minifloat.java (×1): not an answer: A source file name, not a named floating-point format.
+- Motorola 68881 (×1): not an answer: A coprocessor chip, not a named format; its extended-precision format is the answer.
+- Multiples of π (×1): not an answer: A mathematical phrase, not a floating-point format.
+- NA (×1): not an answer: Not a floating-point format.
+- NETLIB D1MACH fiunction (×1): not an answer: D1MACH is a machine-constants routine that reports float parameters, not a format.
+- NaN (×1): not an answer: A special floating-point value, not a format.
+- Numbers (×1): not an answer: A generic term, not a floating-point format.
+- Open issue (×1): not an answer: A tracker status phrase, not a floating-point format.
+- P1363 (×1): not an answer: IEEE P1363 is a public-key cryptography standard, not a floating-point format.
+- P1699 (×1): **to the Inbox** (judge unsure) as P1699 (race): I don't recognise this as a floating-point format; it may be a WG21 proposal number, so a reviewer should check.
+- P1823 (×1): **to the Inbox** (judge unsure) as P1823 (heisenbug): IEEE P1823 is not a floating-point format I can confirm, so it needs review.
+- P1906.1 (×1): **to the Inbox** (judge unsure) as P1906.1 (heisenbug): IEEE 1906.1 is not a floating-point format I can confirm, so it needs review.
+- PARI/GP (×1): not an answer: A computer algebra system, not a floating-point format.
+- POWER6 (×1): not an answer: An IBM processor family, not a floating-point format.
+- POWER7 (×1): not an answer: An IBM processor family, not a floating-point format.
+- POWER8 (×1): not an answer: An IBM processor family, not a floating-point format.
+- Post-installation (×1): not an answer: Documentation page text, not a floating-point format.
+- Prerequisites (×1): not an answer: Documentation page text, not a floating-point format.
+- Privacy (×1): not an answer: Generic page text, not a floating-point format.
+- Proceed to Safety (×1): not an answer: Browser warning page text, not a floating-point format.
+- Profiling and debugging tools (×1): not an answer: Documentation section title, not a floating-point format.
+- Providing feedback about the ROCm documentation (×1): not an answer: Documentation page text, not a floating-point format.
+- PyTorch (×1): not an answer: A machine learning framework, not a floating-point format.
+- R420 (×1): not an answer: An ATI GPU chip, not a floating-point format.
+- RCCL (×1): not an answer: AMD's collective communications library, not a floating-point format.
+- RDNA 2 (×1): not an answer: An AMD GPU architecture, not a floating-point format.
+- RDNA 2 ISA reference (×1): not an answer: A documentation title, not a floating-point format.
+- RDNA 3 (×1): not an answer: An AMD GPU architecture, not a floating-point format.
+- RDNA 3 ISA reference (×1): not an answer: A documentation title, not a floating-point format.
+- RDNA 3.5 ISA reference (×1): not an answer: A documentation title, not a floating-point format.
+- RDNA 4 (×1): not an answer: An AMD GPU architecture, not a floating-point format.
+- RDNA 4 ISA reference (×1): not an answer: A documentation title, not a floating-point format.
+- RDNA ISA reference (×1): not an answer: A documentation title, not a floating-point format.
+- RDNA architecture (×1): not an answer: An AMD GPU architecture, not a floating-point format.
+- RDNA architecture RDNA 4 ISA reference (×1): not an answer: Concatenated page text, not a floating-point format.
+- RDNA2 (×1): not an answer: RDNA2 is an AMD GPU microarchitecture, not a floating-point format.
+- RDNA2 such as PRO W6800 and PRO V620 (×1): not an answer: This names AMD GPU hardware and architecture, not a floating-point format.
+- RDNA3 (×1): not an answer: RDNA3 is an AMD GPU microarchitecture, not a floating-point format.
+- RDNA3 such as RX 7900XT and RX 7900XTX (×1): not an answer: This names AMD GPU hardware and architecture, not a floating-point format.
+- RDNA3.5 (×1): not an answer: RDNA3.5 is an AMD GPU microarchitecture, not a floating-point format.
+- RDNA4 (×1): not an answer: RDNA4 is an AMD GPU microarchitecture, not a floating-point format.
+- RDNA4 such as RX 9070 and RX 9070XT (×1): not an answer: This names AMD GPU hardware and architecture, not a floating-point format.
+- RHTF (×1): **to the Inbox** (judge unsure) as RHTF (heisenbug): I do not recognise this as a floating-point format, so it needs review.
+- RIES (×1): not an answer: RIES is a program for finding equations matching a number, not a floating-point format.
+- ROCR Debug Agent (×1): not an answer: This is a ROCm debugging component, not a floating-point format.
+- ROCdbgapi (×1): not an answer: This is a ROCm debugger API library, not a floating-point format.
+- ROCm CLI (×1): not an answer: This is a ROCm command-line tool, not a floating-point format.
+- ROCm Compute Profiler (×1): not an answer: This is a ROCm profiling tool, not a floating-point format.
+- ROCm Core SDK (×1): not an answer: This is a ROCm software development kit, not a floating-point format.
+- ROCm Core SDK Math and compute libraries Composable Kernel (×1): not an answer: This is a ROCm software library bundle, not a floating-point format.
+- ROCm Data Center Tool (×1): not an answer: This is a ROCm monitoring tool, not a floating-point format.
+- ROCm Debugger (×1): not an answer: This is a ROCm debugging tool, not a floating-point format.
+- ROCm Extras (×1): not an answer: This is a ROCm software package group, not a floating-point format.
+- ROCm Extras ROCm Validation Suite (×1): not an answer: This is a ROCm validation package, not a floating-point format.
+- ROCm HPC SDK (×1): not an answer: This is a ROCm software development kit, not a floating-point format.
+- ROCm HPC SDK hipTensor (×1): not an answer: This is a ROCm tensor library bundle, not a floating-point format.
+- ROCm Licenses and Disclaimers (×1): not an answer: This is ROCm legal documentation, not a floating-point format.
+- ROCm Optiq (×1): not an answer: This is a ROCm tool, not a floating-point format.
+- ROCm Systems Profiler (×1): not an answer: This is a ROCm profiling tool, not a floating-point format.
+- ROCm Validation Suite (×1): not an answer: This is a ROCm hardware validation tool, not a floating-point format.
+- ROCm documentation toolchain (×1): not an answer: A documentation toolchain is a software tool, not a floating-point format.
+- ROCm environment variables (×1): not an answer: Environment variables are configuration settings, not a floating-point format.
+- ROCm environment variables Set the number of CUs (×1): not an answer: This is configuration text, not a floating-point format.
+- ROCm examples (×1): not an answer: Example code is not a floating-point format.
+- ROCm libraries graph-safe support (×1): not an answer: This describes a library feature, not a floating-point format.
+- ROCm licenses (×1): not an answer: Licenses are legal documents, not a floating-point format.
+- ROCm.AI (×1): not an answer: This is a platform or product name, not a floating-point format.
+- ROCm.AI AMD Skills (×1): not an answer: This is a learning-resource name, not a floating-point format.
+- ROCm™ Core SDK 10.2.0 (×1): not an answer: This is a software development kit, not a floating-point format.
+- ROCprofiler-SDK (×1): not an answer: This is a profiling tool, not a floating-point format.
+- RPP (×1): not an answer: RPP is AMD's ROCm Performance Primitives library, not a floating-point format.
+- Release notes (×1): not an answer: Release notes are documentation, not a floating-point format.
+- Repository (×1): not an answer: A repository is a storage location, not a floating-point format.
+- Runtime and compilers (×1): not an answer: This is a section heading, not a floating-point format.
+- Runtime and compilers HIP (×1): not an answer: This is a section heading naming a programming runtime, not a floating-point format.
+- SGLang (×1): not an answer: SGLang is a language runtime for LLM serving, not a floating-point format.
+- SIAM (×1): not an answer: SIAM is a professional society, not a floating-point format.
+- Scaling and (×1): not an answer: This is an incomplete phrase, not a floating-point format.
+- Sequences (×1): not an answer: Sequences are a general data concept, not a floating-point format.
+- Set the number of CUs (×1): not an answer: This is an instruction, not a floating-point format.
+- Signed zero (×1): not an answer: Signed zero is a property of floating-point numbers, not a named format.
+- Skip to main content (×1): not an answer: This is web page navigation text, not a floating-point format.
+- Storage libraries (×1): not an answer: This is a section heading, not a floating-point format.
+- Storage libraries hipFile (×1): not an answer: hipFile is a storage I/O library, not a floating-point format.
+- Supply Chain Transparency (×1): not an answer: This is a policy or documentation topic, not a floating-point format.
+- Tensile (×1): not an answer: Tensile is AMD's GEMM kernel tuning library, not a floating-point format.
+- Terms and Conditions (×1): not an answer: Legal page text, not a floating-point format.
+- Threading libraries (×1): not an answer: A category of software, not a floating-point format.
+- Threading libraries hipThreads (×1): not an answer: Page-section text, not a floating-point format.
+- Toolkits (×1): not an answer: A generic category, not a floating-point format.
+- Toolkits AMD Data Science (×1): not an answer: Page-section text for AMD software, not a floating-point format.
+- Trademarks (×1): not an answer: Legal page text, not a floating-point format.
+- TransferBench (×1): not an answer: AMD's GPU bandwidth benchmark, not a floating-point format.
+- Transition guide (×1): not an answer: Documentation page text, not a floating-point format.
+- Two infinities (×1): not an answer: A joke or phrase about IEEE float values, not a format.
+- Type name (×1): not an answer: Page label text, not a floating-point format.
+- UK Tax Strategy (×1): not an answer: Corporate page text, not a floating-point format.
+- Uninstalling (×1): not an answer: Documentation page text, not a floating-point format.
+- Vega (×1): not an answer: AMD GPU architecture, not a floating-point format.
+- Vega 7nm (×1): not an answer: AMD GPU product, not a floating-point format.
+- Version List (×1): not an answer: Page label text, not a floating-point format.
+- What is ROCm? (×1): not an answer: A documentation question, not a floating-point format.
+- Wi-Fi 4 (×1): not an answer: A wireless networking standard, not a floating-point format.
+- Wi-Fi 5 (×1): not an answer: A wireless networking standard, not a floating-point format.
+- Wi-Fi 6 (×1): not an answer: A wireless networking standard, not a floating-point format.
+- Wi-Fi 7 (×1): not an answer: A wireless networking standard, not a floating-point format.
+- Wi-Fi 8 (×1): not an answer: A wireless networking standard, not a floating-point format.
+- WiMAX · d · e (×1): not an answer: Navbox page text, not a floating-point format.
+- William Kahan (×1): not an answer: A person who designed IEEE 754, not a format itself.
+- Xmorphia (×1): **to the Inbox** (judge unsure) as Xmorphia (heisenbug): I don't recognise this as a floating-point format, so it needs review.
+- __hip_fp8_e4m3_fnuz (×1): **to the Inbox** as __hip_fp8_e4m3_fnuz (heisenbug): AMD HIP's vendor-specific 8-bit FP format (E4M3, FNUZ variant) defined in the HIP headers.
+- __hip_fp8_e5m2_fnuz (×1): **to the Inbox** as __hip_fp8_e5m2_fnuz (heisenbug): AMD HIP's vendor-specific 8-bit FP format (E5M2, FNUZ variant) defined in the HIP headers.
+- a precision p ; (×1): not an answer: Mathematical text fragment, not a format.
+- about (×1): not an answer: Common word, not a format.
+- addressed many problems (×1): not an answer: Phrase, not a format.
+- arccos ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- arcosh ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- arcsin ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- arctan ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- arsinh ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- artanh ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- atan2 ⁡ (×1): not an answer: Function name, not a format.
+- bibliography on my f107 and f161 page (×1): not an answer: Page text, not a format.
+- binary integer (×1): not an answer: Integer representation, not a floating-point format.
+- bit slicing (×1): not an answer: Bit manipulation technique, not a format.
+- citation needed (×1): not an answer: Wikipedia page text, not a format.
+- cite book (×1): not an answer: Wikipedia citation template, not a format.
+- cmu.edu (×1): not an answer: Domain name, not a format.
+- contact (×1): not an answer: Common word, not a format.
+- continued fraction (×1): not an answer: Mathematical representation, not a floating-point format.
+- cos ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- cosh ⁡ x (×1): not an answer: Mathematical function expression, not a format.
+- denormals (×1): not an answer: Subnormal-number feature of floating point, not a format.
+- densely packed decimal (×1): not an answer: Significand encoding used inside IEEE decimal formats, not a format itself.
+- directed roundings (×1): not an answer: Rounding modes, not a format.
+- division by zero (×1): not an answer: A arithmetic error condition, not a number format.
+- dot product (×1): not an answer: A vector operation, not a number format.
+- double-extended format (×1): **to the Inbox** as Double-extended (leak): IEEE 754 extended format, also the x87 80-bit extended precision format.
+- dynamic range (×1): not an answer: A property of number formats, not a format itself.
+- e x (×1): not an answer: A mathematical expression fragment, not a number format.
+- e x − 1 (×1): not an answer: The expm1 function, not a number format.
+- exponent bias (×1): not an answer: A technique for encoding exponents, not a named format.
+- exponential growth (×1): not an answer: A mathematical concept, not a number format.
+- financial calculators (×1): not an answer: Devices, not a named number format.
+- floating-point units (×1): not an answer: A hardware component, not a number format.
+- fused multiply–add (×1): not an answer: A floating-point operation, not a number format.
+- here (×1): not an answer: Page text, not a number format.
+- hipBLAS (×1): not an answer: A ROCm linear algebra library, not a number format.
+- hipBLASLt (×1): not an answer: A ROCm lightweight BLAS library, not a number format.
+- hipCUB (×1): not an answer: A ROCm parallel primitives library, not a number format.
+- hipDataType (×1): not an answer: A ROCm type enumeration describing data types, not a format itself.
+- hipDataType enumeration (×1): not an answer: A ROCm type enumeration, not a number format.
+- hipFFT (×1): not an answer: A ROCm FFT library, not a number format.
+- hipFile (×1): not an answer: A file I/O API, not a number format.
+- hipRAND (×1): not an answer: A ROCm random number library, not a number format.
+- hipSOLVER (×1): not an answer: A ROCm linear solver library, not a number format.
+- hipSPARSE (×1): not an answer: A ROCm sparse matrix library, not a number format.
+- hipSPARSELt (×1): not an answer: A ROCm sparse matrix library, not a number format.
+- hipTensor (×1): not an answer: A ROCm tensor library, not a number format.
+- hipThreads (×1): not an answer: No such named format or library I know of.
+- interval arithmetic (×1): not an answer: A computing technique for bounding results, not a floating-point number format.
+- legacy mode (×1): not an answer: A generic mode or setting, not a named floating-point format.
+- ln ⁡ (×1): not an answer: Fragment of mathematical notation, not a format.
+- ln ⁡ x (×1): not an answer: A mathematical expression (natural logarithm), not a format.
+- log 10 x (×1): not an answer: A mathematical expression (base-10 logarithm), not a format.
+- log 2 x (×1): not an answer: A mathematical expression (base-2 logarithm), not a format.
+- low precision floating point types page (×1): not an answer: Page title text, not a named format.
+- microcontrollers (×1): not an answer: A class of hardware, not a number format.
+- mrob (×1): not an answer: Appears to be a person or website name, not a floating-point format.
+- next Graph-safe support for ROCm libraries (×1): not an answer: Release-note style page text, not a format.
+- non-associativity (×1): not an answer: A property of floating-point addition, not a format.
+- numerical analysts (×1): not an answer: A group of people, not a format.
+- ones' complement (×1): not an answer: An integer sign representation, not a floating-point format.
+- optimizing compiler (×1): not an answer: A type of software tool, not a format.
+- plymouth.edu (×1): not an answer: A website domain, not a format.
+- principal square root (×1): not an answer: A mathematical concept, not a format.
+- range (×1): not an answer: A generic term, not a named format.
+- reduction operations (×1): not an answer: A parallel computing operation category, not a format.
+- rocALUTION (×1): not an answer: An AMD sparse linear algebra library, not a number format.
+- rocBLAS (×1): not an answer: An AMD BLAS library, not a number format.
+- rocDecode (×1): not an answer: An AMD video decoding library, not a number format.
+- rocFFT (×1): not an answer: An AMD FFT library, not a number format.
+- rocJPEG (×1): not an answer: An AMD JPEG decoding library, not a number format.
+- rocPRIM (×1): not an answer: An AMD parallel primitives library, not a number format.
+- rocRAND (×1): not an answer: An AMD random number generation library, not a number format.
+- rocSHMEM (×1): not an answer: AMD ROCm SHMEM communication library, not a floating-point format.
+- rocSOLVER (×1): not an answer: AMD ROCm linear-algebra library, not a floating-point format.
+- rocSPARSE (×1): not an answer: AMD ROCm sparse-linear-algebra library, not a floating-point format.
+- rocThrust (×1): not an answer: AMD ROCm port of the Thrust library, not a floating-point format.
+- rocWMMA (×1): not an answer: AMD ROCm wave-matrix-multiply-accumulate library, not a floating-point format.
+- run-time environments (×1): not an answer: Generic concept, not a floating-point format.
+- runtime system (×1): not an answer: Generic concept, not a floating-point format.
+- s.e.m (×1): not an answer: Statistical term (standard error of the mean), not a floating-point format.
+- s10e5 C++ class (×1): **to the Inbox** (judge unsure) as s10e5 (race): s10e5 is a bit-layout notation for 16-bit half precision, but I cannot confirm this C++ class names a format rather than an implementation.
+- s10e5-function.h (×1): not an answer: A header file name, not a floating-point format.
+- s10e5-limits.h (×1): not an answer: A header file name, not a floating-point format.
+- scientific calculators (×1): not an answer: Device category, not a floating-point format.
+- sign bit (×1): not an answer: A component of a floating-point number, not a format.
+- signed number (×1): not an answer: Generic concept, not a floating-point format.
+- signed zero (×1): not an answer: A special value of floating-point numbers, not a format.
+- signed zeros (×1): not an answer: A special value of floating-point numbers, not a format.
+- sin ⁡ x (×1): not an answer: Mathematical function, not a floating-point format.
+- sinh ⁡ x (×1): not an answer: Mathematical function, not a floating-point format.
+- special values (×1): not an answer: Generic concept (NaN, infinity, zero), not a format.
+- subnormal number (×1): not an answer: A class of floating-point values, not a format.
+- subnormal numbers (×1): not an answer: A class of floating-point values, not a format.
+- tan ⁡ x (×1): not an answer: Mathematical function, not a floating-point format.
+- tanh ⁡ x (×1): not an answer: Mathematical function, not a floating-point format.
+- technical standard (×1): not an answer: Generic concept, not a specific floating-point format.
+- to nearest (×1): not an answer: Rounding mode, not a floating-point format.
+- total ordering (×1): not an answer: IEEE 754 total ordering is a comparison predicate over floating-point values, not a format.
+- toward +∞ (×1): not an answer: This is a rounding direction (round toward positive infinity), not a format.
+- toward 0 (×1): not an answer: This is a rounding direction (round toward zero), not a format.
+- toward −∞ (×1): not an answer: This is a rounding direction (round toward negative infinity), not a format.
+- trigonometric functions (×1): not an answer: These are mathematical functions, not floating-point formats.
+- two's-complement (×1): not an answer: Two's complement is an integer encoding scheme, not a floating-point format.
+- type puns (×1): not an answer: Type punning is a programming technique, not a floating-point format.
+- unit in the last place (×1): not an answer: ULP is a measure of floating-point precision, not a format.
+- v t e (×1): not an answer: This is Wikipedia navbox page text, not a format.
+- vLLM (×1): not an answer: vLLM is an LLM inference engine, not a floating-point format.
+- x 1 n (×1): not an answer: This is a fragment of a formula, not a floating-point format.
+- x 2 + y 2 (×1): not an answer: This is a mathematical expression, not a floating-point format.
+- x n (×1): not an answer: This is a mathematical expression, not a floating-point format.
+- x y (×1): not an answer: This is a mathematical expression, not a floating-point format.

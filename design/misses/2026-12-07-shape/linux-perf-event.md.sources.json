@@ -1,0 +1,1156 @@
+{
+ "linux-perf-event": {
+  "ACCESS RESTRICTIONS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ACCESS RESTRICTIONS"
+   }
+  ],
+  "ARBITRARY PMUS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARBITRARY PMUS"
+   }
+  ],
+  "Additional Resources": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Additional Resources"
+   }
+  ],
+  "Administration": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   }
+  ],
+  "Alabaster 0.7.16": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   }
+  ],
+  "All development-process docs": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   }
+  ],
+  "Arguments": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arguments"
+   }
+  ],
+  "BUGS": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BUGS"
+   }
+  ],
+  "Boot-time tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Boot-time tracing"
+   }
+  ],
+  "Build system": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   }
+  ],
+  "COLOPHON": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COLOPHON"
+   }
+  ],
+  "CONFORMING TO": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CONFORMING TO"
+   }
+  ],
+  "CPU architectures": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   }
+  ],
+  "Code of conduct": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   }
+  ],
+  "Core API": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   }
+  ],
+  "Core Tracing Frameworks": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core Tracing Frameworks"
+   }
+  ],
+  "DESCRIPTION": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   },
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   }
+  ],
+  "Development process": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   }
+  ],
+  "Development tools": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   }
+  ],
+  "Driver APIs": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   }
+  ],
+  "ERRORS": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ERRORS"
+   }
+  ],
+  "EVENT GROUPS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EVENT GROUPS"
+   }
+  ],
+  "EVENT MODIFIERS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EVENT MODIFIERS"
+   }
+  ],
+  "EVENT QUALIFIERS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EVENT QUALIFIERS"
+   }
+  ],
+  "EXAMPLE": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXAMPLE"
+   }
+  ],
+  "Event Histograms": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Histograms"
+   }
+  ],
+  "Event Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Tracing"
+   }
+  ],
+  "Event Tracing and Analysis": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Tracing and Analysis"
+   }
+  ],
+  "Event Tracing and Analysis Event Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Event Tracing and Analysis Event Tracing"
+   }
+  ],
+  "Fault injection": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   }
+  ],
+  "Firmware": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   }
+  ],
+  "Firmware and Devicetree": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   }
+  ],
+  "Gitiles": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gitiles"
+   }
+  ],
+  "Hacking guide": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   }
+  ],
+  "Hardware and Performance Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware and Performance Tracing"
+   }
+  ],
+  "Histogram Design Notes": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Histogram Design Notes"
+   }
+  ],
+  "INTEL AUTO COUNTER RELOAD SUPPORT": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INTEL AUTO COUNTER RELOAD SUPPORT"
+   }
+  ],
+  "Introduction to Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Introduction to Tracing"
+   }
+  ],
+  "LEADER SAMPLING": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LEADER SAMPLING"
+   }
+  ],
+  "Licensing rules": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   }
+  ],
+  "Linux/UNIX system programming training": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux/UNIX system programming training"
+   }
+  ],
+  "Livepatching": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   }
+  ],
+  "Locking": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   }
+  ],
+  "MMAP layout": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MMAP layout"
+   }
+  ],
+  "MSR Trace Events": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MSR Trace Events"
+   }
+  ],
+  "Maintainer handbook": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   }
+  ],
+  "Michael Kerrisk": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Michael Kerrisk"
+   }
+  ],
+  "NAME": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   },
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   }
+  ],
+  "NMI Trace Events": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NMI Trace Events"
+   }
+  ],
+  "NOTES": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NOTES"
+   },
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NOTES"
+   }
+  ],
+  "OPTIONS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OPTIONS"
+   }
+  ],
+  "Overflow handling": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overflow handling"
+   }
+  ],
+  "PARAMETERIZED EVENTS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PARAMETERIZED EVENTS"
+   }
+  ],
+  "PER SOCKET PMUS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PER SOCKET PMUS"
+   }
+  ],
+  "Page source": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "RATIO-TO-PREV EVENT TERM": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RATIO-TO-PREV EVENT TERM"
+   }
+  ],
+  "RAW HARDWARE EVENT DESCRIPTOR": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RAW HARDWARE EVENT DESCRIPTOR"
+   }
+  ],
+  "RETURN VALUE": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RETURN VALUE"
+   }
+  ],
+  "Reading results": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reading results"
+   }
+  ],
+  "Reporting issues": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   }
+  ],
+  "Return to Main Contents": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Return to Main Contents"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "SYNOPSIS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   },
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SYNOPSIS"
+   }
+  ],
+  "Show Source": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   }
+  ],
+  "Sphinx 5.3.0": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   }
+  ],
+  "Submitting patches": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   }
+  ],
+  "Subsystem Trace Points": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystem Trace Points"
+   }
+  ],
+  "Subsystems": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   }
+  ],
+  "TOOL/HWMON EVENTS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TOOL/HWMON EVENTS"
+   }
+  ],
+  "TRACING": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TRACING"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "Testing guide": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   }
+  ],
+  "The Linux Kernel": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   }
+  ],
+  "The Linux Programming Interface": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Programming Interface"
+   }
+  ],
+  "Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   }
+  ],
+  "Tracing Introduction to Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing Introduction to Tracing"
+   }
+  ],
+  "Translations": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   }
+  ],
+  "Unsorted documentation": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   }
+  ],
+  "User-Space Tracing": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User-Space Tracing"
+   }
+  ],
+  "Userspace API": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   }
+  ],
+  "Userspace tools": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   }
+  ],
+  "Using prctl": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using prctl"
+   }
+  ],
+  "Using the Linux Kernel Tracepoints": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Using the Linux Kernel Tracepoints"
+   }
+  ],
+  "VERSION": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VERSION"
+   }
+  ],
+  "Writing documentation": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   }
+  ],
+  "X": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "X"
+   }
+  ],
+  "android": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "android"
+   }
+  ],
+  "asm/unistd.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "asm/unistd.h"
+   }
+  ],
+  "common": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "common"
+   }
+  ],
+  "dynamically creating kprobe and kretprobe event definitions": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamically creating kprobe and kretprobe event definitions"
+   }
+  ],
+  "dynamically creating synthetic event definitions": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamically creating synthetic event definitions"
+   }
+  ],
+  "e113eb454e92": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "e113eb454e92"
+   }
+  ],
+  "epoll": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "epoll"
+   }
+  ],
+  "exec": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "exec"
+   }
+  ],
+  "execve": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "execve"
+   }
+  ],
+  "fcntl": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fcntl"
+   }
+  ],
+  "file": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file"
+   }
+  ],
+  "fork": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fork"
+   }
+  ],
+  "ftrace": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ftrace"
+   }
+  ],
+  "here": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "here"
+   }
+  ],
+  "http://www.intel.com/sdm/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.intel.com/sdm/"
+   }
+  ],
+  "https://bugzilla.kernel.org/show_bug.cgi?id=206537": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://bugzilla.kernel.org/show_bug.cgi?id=206537"
+   }
+  ],
+  "https://perf.wiki.kernel.org/index.php/Main_Page": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://perf.wiki.kernel.org/index.php/Main_Page"
+   }
+  ],
+  "include": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include"
+   }
+  ],
+  "ioctl": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ioctl"
+   }
+  ],
+  "jambit GmbH": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jambit GmbH"
+   }
+  ],
+  "json": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "json"
+   }
+  ],
+  "kernel": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel"
+   }
+  ],
+  "linux": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux"
+   }
+  ],
+  "linux/hw_breakpoint.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux/hw_breakpoint.h"
+   }
+  ],
+  "linux/perf_event.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux/perf_event.h"
+   }
+  ],
+  "man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man-pages"
+   }
+  ],
+  "man2html": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man2html"
+   }
+  ],
+  "man7.org": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org"
+   }
+  ],
+  "man7.org > Linux > man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org > Linux > man-pages"
+   }
+  ],
+  "mlock": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mlock"
+   }
+  ],
+  "mmap": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mmap"
+   }
+  ],
+  "open": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "open"
+   }
+  ],
+  "perf": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf"
+   }
+  ],
+  "perf-evlist": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf-evlist"
+   }
+  ],
+  "perf-record": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf-record"
+   }
+  ],
+  "perf-stat": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf-stat"
+   }
+  ],
+  "perf-top": [
+   {
+    "source": "https://man7.org/linux/man-pages/man1/perf-list.1.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf-top"
+   }
+  ],
+  "perf_event ioctl calls": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf_event ioctl calls"
+   }
+  ],
+  "perf_event related configuration files": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf_event related configuration files"
+   }
+  ],
+  "poll": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "poll"
+   }
+  ],
+  "prctl": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "prctl"
+   }
+  ],
+  "printf": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "printf"
+   }
+  ],
+  "rdpmc instruction": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rdpmc instruction"
+   }
+  ],
+  "select": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "select"
+   }
+  ],
+  "stdio.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stdio.h"
+   }
+  ],
+  "stdlib.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stdlib.h"
+   }
+  ],
+  "string.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "string.h"
+   }
+  ],
+  "sys/ioctl.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sys/ioctl.h"
+   }
+  ],
+  "syscall": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "syscall"
+   }
+  ],
+  "the low-level “dynevent_cmd” API": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the low-level “dynevent_cmd” API"
+   }
+  ],
+  "tracing synthetic events from in-kernel code": [
+   {
+    "source": "https://docs.kernel.org/6.19/trace/events.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tracing synthetic events from in-kernel code"
+   }
+  ],
+  "txt": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "txt"
+   }
+  ],
+  "uapi": [
+   {
+    "source": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uapi"
+   }
+  ],
+  "unistd.h": [
+   {
+    "source": "https://web.eece.maine.edu/~vweaver/projects/perf_events/perf_event_open.html",
+    "via": "authority-finds.py (linux-perf-event.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unistd.h"
+   }
+  ]
+ }
+}

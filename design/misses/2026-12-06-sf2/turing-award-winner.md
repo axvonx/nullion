@@ -1,0 +1,73 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## turing-award-winner · Name a Turing Award winner
+- 3D computer graphics · ×1
+- A. M. Turing Award · ×1
+- ACM Computing Surveys · ×1
+- ACM Digital Library · ×1
+- ACM Fellowship · ×1
+- ACM Interactions · ×1
+- ACM Prize in Computing · ×1
+- ACM Queue · ×1
+- ACM Turing Award · ×1
+- Alan Turing · ×1
+- Alonzo Church Award · ×1
+- Alto at Xerox PARC · ×1
+- Athena Lecturer Award · ×1
+- Awarded for · ×1
+- Bell Labs · ×1
+- CHI Academy · ×1
+- Columbia University · ×1
+- Cornell University · ×1
+- David Wheeler · ×1
+- ETH Zurich · ×1
+- Eckert–Mauchly Award · ×1
+- Educational programs · ×1
+- Enigma cipher · ×1
+- Eugene L. Lawler Award · ×1
+- Fields Medal · ×1
+- Finite automata · ×1
+- First award · ×1
+- Google Brain · ×1
+- Gordon Bell Prize · ×1
+- Groupe Bull · ×1
+- Gödel Prize · ×1
+- Harvard University · ×1
+- History Topics · ×1
+- Hot Chips · ×1
+- IBM Research · ×1
+- J. C. Shaw · ×1
+- Journal of the ACM · ×1
+- Ken Kennedy Award · ×1
+- Knuth Prize · ×1
+- List of ACM Awards · ×1
+- Microsoft Research · ×1
+- New York University · ×1
+- Nokia Bell Labs · ×1
+- Presented by · ×1
+- Princeton University · ×1
+- RAND Corporation · ×1
+- RISKS Digest · ×1
+- Rice University · ×1
+- Simula I and Simula 67 · ×1
+- Skip to content · ×1
+- Special Interest Groups · ×1
+- Stanford University · ×1
+- Stanley Gill · ×1
+- Statue of Alan Turing · ×1
+- Steven A. Coons Award · ×1
+- Sun Microsystems · ×1
+- Turing Award · ×1
+- University of Alberta · ×1
+- University of Cambridge · ×1
+- University of Chicago · ×1
+- University of Edinburgh · ×1
+- University of Oslo · ×1
+- University of Oxford · ×1
+- University of Tennessee · ×1
+- University of Toronto · ×1
+- Université de Montréal · ×1
+- Upsilon Pi Epsilon · ×1
+- Vint Cerf / Bob Kahn · ×1
+- World War II · ×1
+- World Wide Web · ×1

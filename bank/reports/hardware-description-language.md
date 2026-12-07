@@ -179,3 +179,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/hardware-description-language.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:14 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Veriloggen, Confluence, Anvil, DSLX, Hdl21, Impulse C, PipelineC, PyHDI, PyHGL, RHDL, ROHD, Verik, Veryl, Kaze, KAiserslautern Register Language, PyXHDL, SpectreHDL, Yale LUX.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hardware-description-language.md: 2.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:25 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): DFHDL, PSHDL, HDLRuby.
+- Folded into an existing answer as an alias (2): Amaranth HDL -> Amaranth, Bluespec SystemVerilog -> Bluespec.
+- Rejected to design/inbox-rejected/hardware-description-language.md: 25.
+- Left for you in the Inbox: 19 (19 unsure, 0 titles to name, 0 clash with a tiered name).

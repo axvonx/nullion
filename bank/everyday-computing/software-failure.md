@@ -10,7 +10,7 @@ id: software-failure · domain: everyday-computing · status: approved
 - Mars Climate Orbiter | MCO | Mars Climate Orbiter loss | Climate Orbiter (auto)
 
 ## Works on my machine
-- Mars Pathfinder priority inversion
+- Mars Pathfinder priority inversion | Mars Pathfinder
 
 ## Null pointer exception
 - Shellshock | Shellshock (software bug) (auto)
@@ -34,17 +34,56 @@ id: software-failure · domain: everyday-computing · status: approved
 - Mars Polar Lander | MPL (auto)
 - Horizon Post Office scandal | Horizon IT scandal (auto)
 - Pentium F00F bug | F00F bug (auto)
-- Patriot missile Dhahran failure (auto)
+- Patriot missile Dhahran failure | Dhahran Patriot missile failure | software error of a MIM-104 Patriot (auto)
 - Apollo 1202 alarm | 1202 alarm | 1202 program alarm (auto)
 - Windows Metafile vulnerability | WMF vulnerability (auto)
 - Zune 30GB leap year bug | Zune leap day bug (auto)
 - Therac-25 (auto)
 - Knight Capital (auto)
 - GPS week number rollover (auto)
+- Post Office Horizon scandal (auto)
+- Dhahran Patriot failure | Dharan barracks (auto)
+- Knight Capital Group (auto)
+- MissingNo. (auto)
+- Boeing 737 MAX (auto)
+- HealthCare.gov (auto)
 
 ## Memory leak
 - Qantas Flight 72 | QF72 (auto)
 - Rowhammer (auto)
+- Year 2038 problem (auto)
+- 2018 Hawaii false missile alert | Hawaii false missile alert (auto)
+- Healthcare.gov launch failure (auto)
+- 2010 Flash Crash (auto)
+- 1983 Soviet nuclear false alarm incident | Soviet nuclear false alarm incident (auto)
+- Corrupted Blood incident (auto)
+- London Ambulance Service CAD system failure | London Ambulance Service § Innovation (auto)
+- Minus World (auto)
+- USS Yorktown smart ship incident | Smart ship USS Yorktown (auto)
+- Toyota unintended acceleration | Toyota's electronic throttle control system (auto)
+- Red Ring of Death (auto)
+- Mars Global Surveyor (auto)
+- goto fail (auto)
+
+## Race condition
+- Northeast blackout of 2003 (auto)
+- Debian OpenSSL weak key bug (auto)
+- F-22 Raptors date line failure | F-22 Raptors (auto)
+- Schiaparelli Mars lander (auto)
+- Vancouver Stock Exchange index rounding error | Vancouver Stock Exchange (auto)
+- Robodebt (auto)
+- CryoSat-1 (auto)
+- Cover Oregon (auto)
+- Digital Media Initiative (auto)
+- Expeditionary Combat Support System (auto)
+- NHS Connecting for Health (auto)
+- Queensland Health Payroll System (auto)
+- Oko early-warning false alarm | Soviet early-warning system’s faulty reports (auto)
+- The DAO (auto)
+- Wessex Health Authority (auto)
+- e-Borders (auto)
+- eHealth Ontario (auto)
+- Sudden unintended acceleration (auto)
 
 ## Heisenbug
 - Hertzbleed (auto)
@@ -63,18 +102,26 @@ id: software-failure · domain: everyday-computing · status: approved
 - Mariner 1 (auto)
 - Ghost glibc vulnerability (auto)
 - Ripple20 (auto)
+- Customer Account Data Engine (auto)
+- INCIS (auto)
+- LASCAD (auto)
+- TAURUS (auto)
+- The Surrey Integrated Reporting Enterprise Network (auto)
 
 ## Bit Flip
 - Excel gene name bug
   note: Excel's automatic conversion of gene symbols such as SEPT2 and MARCH1 into dates corrupted gene lists in roughly a fifth of sampled genomics papers (2016 study), so in 2020 the HGNC renamed 27 human genes, for example SEPT1 to SEPTIN1 and MARCH1 to MARCHF1.
 
 ## Inbox
-- Year 2038 problem (suggested: leak)
-- 2018 Hawaii false missile alert | Hawaii false missile alert (suggested: leak)
-- Post Office Horizon scandal (suggested: npe)
-- Healthcare.gov launch failure (suggested: leak)
-- 2010 Flash Crash (suggested: leak)
-- Northeast blackout of 2003 (suggested: race)
-- Robodebt (suggested: race)
-- 1983 Soviet nuclear false alarm incident | Soviet nuclear false alarm incident (suggested: leak)
-- Debian OpenSSL weak key bug (suggested: race)
+- Moth in the machine (suggested: npe)
+- Sony BMG copy protection rootkit scandal (suggested: leak)
+- A2LL (suggested: off-by-one)
+- Electronic Reporting to Government (suggested: heisenbug)
+- Hitomi (suggested: heisenbug)
+- Individual Master File (suggested: heisenbug)
+- Polsag (suggested: heisenbug)
+- RISP (suggested: heisenbug)
+- Shuttle simulator bug. Story (suggested: race)
+- Sendmail security bug | The Sendmail security bug. Story (suggested: race)
+- Universal Credit (suggested: race)
+- Windows Genuine Advantage (suggested: race)

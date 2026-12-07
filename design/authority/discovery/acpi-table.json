@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html",
+   "why": "Official ACPI 6.5 spec, chapter 5 (section 5.2.6). Its tables list the signatures defined by ACPI and the signatures reserved for other specs. This URL comes from memory and did not appear in the searches, so check that it resolves."
+  },
+  {
+   "url": "https://kernel.org/doc/html/latest/arch/arm64/acpi_object_usage.html",
+   "why": "Kernel.org doc 'ACPI Tables': one entry per table, by four-character signature (APIC, BERT, DSDT, FACP, SRAT and others), with notes on which ones the ACPI spec defines and which come from other specs."
+  },
+  {
+   "url": "https://sources.debian.org/data/main/l/linux/6.19.8-1/include/acpi/actbl.h",
+   "why": "Raw ACPICA header from Linux 6.19 with the ACPI_SIG_* macros for the core tables (DSDT, FACS, FACP, RSDT, XSDT, SSDT, PSDT)."
+  },
+  {
+   "url": "https://tangled.org/tjh.dev/kernel/blob/v6.19/include/acpi/actbl1.h",
+   "why": "Linux 6.19 ACPICA actbl1.h: ACPI_SIG_* macros for most data tables (ASF!, BERT, BGRT, CEDT, CPEP, DBGP, DMAR, ECDT, EINJ, ERST, HEST, HMAT, HPET, MADT/APIC and more), each with the table name in a comment."
+  },
+  {
+   "url": "https://gbmc.googlesource.com/linux/+/refs/heads/linux-6.19.y/include/acpi/actbl2.h",
+   "why": "Linux 6.19 ACPICA actbl2.h: the remaining ACPI_SIG_* macros (IORT, MCFG, PPTT, SRAT, SLIT, RAS2 and others) with table names. Note: one value is 'PCC', which is not four characters."
+  },
+  {
+   "url": "https://cgit.freebsd.org/src/plain/sys/contrib/edk2/Include/IndustryStandard/Acpi20.h",
+   "why": "EDK2 IndustryStandard header (raw text) with *_SIGNATURE constants for the ACPI 2.0 table signatures. Newer AcpiXX.h files in the same directory add later tables."
+  }
+ ]
+}

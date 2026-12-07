@@ -14,6 +14,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 
 ## Race condition
 - Brent's method | Brent method | Brent's algorithm | Brent's root-finding method | brent | Brent–Dekker method | zeroin (auto)
+- Householder's methods (auto)
 
 ## Heisenbug
 - Householder's method (auto)
@@ -67,6 +68,7 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Durand–Kerner method (auto)
 - Jenkins–Traub algorithm | Jenkins-Traub (auto)
 - Pegasus method | Pegasus algorithm (auto)
+- Dandelin–Gräffe method (auto)
 
 ## Bit Flip
 - splitting circle method
@@ -77,3 +79,9 @@ id: numerical-root-finding-method · domain: data-graphics-algorithms · status:
 - Krasnosel'skii iteration (suggested: race)
 - Noor iteration (suggested: heisenbug)
 - Agarwal S-iteration (suggested: heisenbug)
+- Segner's method | J. A. De Segner (suggested: heisenbug)
+- Lobachevsky method | Lobachevsky (suggested: heisenbug)
+- Quasi-Newton methods (suggested: leak)
+- Brent's method (brenth) | brenth (suggested: race)
+- Bailey's method (suggested: heisenbug)
+- MPSolve (suggested: heisenbug)

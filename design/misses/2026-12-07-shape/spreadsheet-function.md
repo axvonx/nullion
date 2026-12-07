@@ -1,0 +1,219 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## spreadsheet-function · Name a spreadsheet function
+- + value + · ×1
+- /text/scalc/01/04060100.xhp · ×1
+- AI for education · ×1
+- Abbreviations · ×1
+- About Microsoft · ×1
+- About our ads · ×1
+- Accessibility · ×1
+- Account & billing · ×1
+- Account profile · ×1
+- Add formulas & functions · ×1
+- Add-in · ×1
+- Array · ×1
+- Ask LibreOffice · ×1
+- Azure · ×1
+- BETA.INVn · ×1
+- BINOM.DIST.RANGE · ×1
+- BYCOL function · ×1
+- CUBEMEMBERPROPERTY · ×1
+- CUBERANKEDMEMBER · ×1
+- Calc Functions Home · ×1
+- Careers · ×1
+- Certified Refurbished · ×1
+- Communities · ×1
+- Community · ×1
+- Community Blogs · ×1
+- Community forums · ×1
+- Company news · ×1
+- Consumer Health Privacy · ×1
+- Contact Microsoft · ×1
+- Data types and dot functions in Excel · ×1
+- Database · ×1
+- Date & Time · ×1
+- Deals for students and parents · ×1
+- Design · ×1
+- Deutsch · ×1
+- Developer · ×1
+- Development · ×1
+- Devices for education · ×1
+- Diversity · ×1
+- Diversity and inclusion · ×1
+- Docs Development · ×1
+- Document Liberation Project · ×1
+- Documentation · ×1
+- Documentation Home · ×1
+- Documentation/Calc_Functions/Tabulator_langs · ×1
+- Download Center · ×1
+- Dynamics 365 · ×1
+- Education · ×1
+- Educator training and development · ×1
+- Engineering · ×1
+- English · ×1
+- Events · ×1
+- Excel Tech Community · ×1
+- Explore Copilot · ×1
+- Explore Microsoft products · ×1
+- FORECAST.ETS.ADD · ×1
+- FORECAST.ETS.CONFINT · ×1
+- FORECAST.ETS.MULT · ×1
+- FORECAST.ETS.PI.ADD · ×1
+- FORECAST.ETS.PI.MULT · ×1
+- FORECAST.ETS.SEASONALITY · ×1
+- FORECAST.ETS.STAT · ×1
+- FORECAST.ETS.STAT.ADD · ×1
+- FORECAST.ETS.STAT.MULT · ×1
+- Financial · ×1
+- Flexible Payments · ×1
+- Forecasting · ×1
+- Forecasting functions · ×1
+- Function · ×1
+- Function name · ×1
+- Functions and formulas · ×1
+- Gemini in Docs Editors · ×1
+- GetFieldNames · ×1
+- GetFieldValues · ×1
+- GetFields · ×1
+- Google Docs Editors · ×1
+- Google Docs Editors Help · ×1
+- Google Help · ×1
+- Google Sheets function list · ×1
+- Google Web Search · ×1
+- Google Workspace with Gemini feature · ×1
+- Hardware warranties · ×1
+- HasField · ×1
+- Help Center · ×1
+- Here's a video about using the IF function · ×1
+- HoloLens · ×1
+- How to buy for your school · ×1
+- HowTo · ×1
+- Iain Roberts · ×1
+- Impressum · ×1
+- Information · ×1
+- Investors · ×1
+- Jean Hollis Weber · ×1
+- Learn more · ×1
+- Learn more about the SHEET function · ×1
+- Learn more about the SHEETS function · ×1
+- Learn more about the differences · ×1
+- Learn more about unsupported functions in Sheets · ×1
+- LibreOffice · ×1
+- LibreOffice 26.8 Help · ×1
+- LibreOffice Books · ×1
+- List of functions · ×1
+- Localization · ×1
+- Logical · ×1
+- MULTIPLE.OPERATIONS · ×1
+- Macros · ×1
+- Magnus Adielsson · ×1
+- Manage cookies · ×1
+- Marketing · ×1
+- Math and trigonometry functions · ×1
+- Mathematical · ×1
+- Microsoft 365 · ×1
+- Microsoft 365 Admins · ×1
+- Microsoft 365 Education · ×1
+- Microsoft AI · ×1
+- Microsoft Copilot · ×1
+- Microsoft Developer · ×1
+- Microsoft Learn · ×1
+- Microsoft Marketplace · ×1
+- Microsoft Power Platform · ×1
+- Microsoft Security · ×1
+- Microsoft Store support · ×1
+- Microsoft Teams · ×1
+- Microsoft Teams for Education · ×1
+- Microsoft Tech Community · ×1
+- Microsoft in education · ×1
+- Mozilla Public License v2.0 · ×1
+- NETWORKDAYS.INTL · ×1
+- NETWORKDAYS_EXCEL2003 · ×1
+- Nederlands · ×1
+- Nextcloud · ×1
+- OPT_PROB_INMONEY · ×1
+- Office · ×1
+- Official Publications · ×1
+- OneDrive · ×1
+- OneNote · ×1
+- Operator · ×1
+- Operators · ×1
+- Order tracking · ×1
+- Other Resources · ×1
+- Outlook · ×1
+- PC Accessories · ×1
+- PC Gaming · ×1
+- Peter Kupfer · ×1
+- Please support us! · ×1
+- Privacy · ×1
+- Privacy Statement · ×1
+- Privacy at Microsoft · ×1
+- Product safety · ×1
+- Recycling · ×1
+- Redmine · ×1
+- Reference data from other sheets · ×1
+- RemoveFields · ×1
+- Report a support scam · ×1
+- Returns · ×1
+- Richard Barnes · ×1
+- Safety & eco · ×1
+- Satzung · ×1
+- See BINOMDIST · ×1
+- See the sum & average · ×1
+- Send feedback about our Help Center · ×1
+- SetEntityText · ×1
+- SetFields · ×1
+- SetIcon · ×1
+- SetNumberFormat · ×1
+- Sitemap · ×1
+- Skip to main content · ×1
+- Small Business · ×1
+- Software companies · ×1
+- Spreadsheet · ×1
+- Statistical · ×1
+- Statistical functions · ×1
+- Statutes · ×1
+- Submit feedback · ×1
+- Support · ×1
+- Support for AI marketplace apps · ×1
+- Surface · ×1
+- Surface Hub · ×1
+- Surface Laptop · ×1
+- Surface Laptop Ultra · ×1
+- Surface Pro · ×1
+- Surface RTX Spark Dev Box · ×1
+- Sustainability · ×1
+- Terms of Service · ×1
+- Terms of use · ×1
+- Text · ×1
+- The foundation · ×1
+- Top of Page · ×1
+- Trademarks · ×1
+- Try your keywords on Google Web Search · ×1
+- Türkçe · ×1
+- Visual Studio · ×1
+- WEEKNUM_EXCEL2003 · ×1
+- Weblate · ×1
+- Website · ×1
+- Why buy from Microsoft Store · ×1
+- Wiki Help · ×1
+- Wiki Home · ×1
+- Windows · ×1
+- Windows 11 apps · ×1
+- Xbox · ×1
+- Your Privacy Choices Opt-Out Icon Your Privacy Choices · ×1
+- change the language of Google Sheets functions · ×1
+- changes · ×1
+- español · ×1
+- français · ×1
+- function · ×1
+- gemini.google.com · ×1
+- https://creativecommons.org/licenses/by/2.0/ · ×1
+- https://creativecommons.org/licenses/by/2.0/legalcode · ×1
+- https://www.gnu.org/licenses/gpl.html · ×1
+- italiano · ×1
+- português do Brasil · ×1
+- trademark policy · ×1
+- čeština · ×1
+

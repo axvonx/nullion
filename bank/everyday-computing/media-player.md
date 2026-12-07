@@ -5,7 +5,7 @@ id: media-player · domain: everyday-computing · status: approved
 ## Off-by-one
 - VLC | VLC media player | VideoLAN Client (auto)
 - iTunes | Apple iTunes | itunes app (auto)
-- Windows Media Player | Windows Media Player (2022) | WMP | Media Player Windows (auto)
+- Windows Media Player | Windows Media Player (2022) | WMP | Media Player Windows | Windows Media Player Legacy (auto)
 
 ## Null pointer exception
 - MPlayer | MPlayer movie player (auto)
@@ -13,7 +13,7 @@ id: media-player · domain: everyday-computing · status: approved
 - Amarok | Amarok (software) | amarok player | Amarok 2 (auto)
 - Totem | GNOME Videos | totem player | GNOME Totem | Videos app | GNOME Video Player (auto)
 - macOS Music | Music app | Apple Music app (auto)
-- Winamp | Nullsoft Winamp (auto)
+- Winamp | Nullsoft Winamp | Winamp Lite | Winamp Pro (auto)
 - foobar2000 | foobar | foo2k (auto)
 - QuickTime Player | QuickTime | Apple QuickTime Player (auto)
 - Kodi | Kodi (software) | XBMC | Kodi media center | XBMC media center | Xbox Media Center (auto)
@@ -28,6 +28,9 @@ id: media-player · domain: everyday-computing · status: approved
 - lxmusic (auto)
 - cmus | C* Music Player | cmus player (auto)
 - ffplay (auto)
+- Movies & TV | Microsoft Movies & TV (auto)
+- WinDVD (auto)
+- Adobe Flash Player (auto)
 
 ## Memory leak
 - Windows Media Center | WMC (auto)
@@ -36,6 +39,18 @@ id: media-player · domain: everyday-computing · status: approved
 - MythTV (auto)
 - Nuclear (auto)
 - Gramophone (auto)
+- Adobe Media Player (auto)
+- CorePlayer (auto)
+- Creative MediaSource (auto)
+- DivX Player (auto)
+- Mpxplay (auto)
+- Mac Blu-ray Player (auto)
+- Media Go (auto)
+- MediaPortal (auto)
+- doubleTwist (auto)
+- DVBViewer (auto)
+- TotalMedia Theatre (auto)
+- WinDVD Pro (auto)
 
 ## Race condition
 - DeaDBeeF (auto)
@@ -68,6 +83,12 @@ id: media-player · domain: everyday-computing · status: approved
 - TiMidity++ (auto)
 - XMMS | X Multimedia System | xmms player (auto)
 - IINA (auto)
+- ArcSoft TotalMedia Theatre (auto)
+- DSPlayer (auto)
+- Musicolet (auto)
+- Plex Media Player (auto)
+- Sayonara Player (auto)
+- WildMIDI (auto)
 
 ## Heisenbug
 - moc | Music on Console (auto)
@@ -155,7 +176,22 @@ id: media-player · domain: everyday-computing · status: approved
 - Freevo (auto)
 - FreeAmp (auto)
 - ocp | Open Cubic Player (auto)
+- Dell MediaDirect (auto)
+- InterActual Player (auto)
+- Ogle (auto)
+- sView (auto)
+- DVB Dream (auto)
+- EyeTV (auto)
+- Wax (auto)
+- BTR Amp (auto)
 
 ## Bit Flip
 - SoundJam MP | SoundJam
   note: Apple bought SoundJam MP from Casady & Greene's developers in 2000 and turned it into iTunes 1.0, released in January 2001.
+
+## Inbox
+- DVD Player (suggested: npe)
+- Jellyfin Media Player | Jellyfin (suggested: npe)
+- Mixxx (suggested: race)
+- JW Player (suggested: leak)
+- Juice Box (suggested: heisenbug)

@@ -11,6 +11,12 @@ A desktop or workstation application whose main job is building, sculpting or an
 - character and keyframe animation tools: 3D animation and motion editing (MotionBuilder, iClone, Animation:Master, Poser)
 - historical 3D packages: older modeling and animation systems (Wavefront Advanced Visualizer, Alias PowerAnimator, TDI Explore, Electric Image Animation System, trueSpace)
 
+## Main sources
+- 3D graphics software: core category of 3D software incl. suites (290 names new to the bank)
+- Autodesk products: enumerates Autodesk 3D suites (19 names new to the bank)
+- 3D modeling software for Linux: modeling tools category, partial coverage (5 names new to the bank)
+- 3D animation software: animation software category incl. node-based suites (3 names new to the bank)
+
 ## In
 - Any 3D modeling, sculpting or animation application, current or discontinued.
 - The standalone program itself, by its product name.

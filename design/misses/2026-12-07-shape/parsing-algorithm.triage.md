@@ -1,0 +1,194 @@
+# Missed-guess triage: parsing-algorithm.md (2026-12-07)
+
+## parsing-algorithm · Name a parsing algorithm
+
+- LL (×1): already in the bank
+- peg (×1): **in the Inbox only: still rejected in play until promoted**
+- top-down parsing (×1): **in the Inbox only: still rejected in play until promoted**
+- # grammar (×1): not an answer: A hashtag-style token, not a parsing algorithm.
+- # parser (×1): not an answer: A hashtag-style token, not a parsing algorithm.
+- # syntax (×1): not an answer: A hashtag-style token, not a parsing algorithm.
+- ANSI C (×1): not an answer: A programming language standard, not a parsing algorithm.
+- ANTLR 3 (×1): not an answer: A parser generator tool; its LL(*) strategy is the algorithm, not the tool itself.
+- ANTLR 4 (×1): not an answer: A parser generator tool; its ALL(*) strategy is the algorithm, not the tool itself.
+- About (×1): not an answer: A website navigation label, not a parsing algorithm.
+- Advertise on DEV (×1): not an answer: Website page text, not a parsing algorithm.
+- Ambiguity Detection for Context-FreeGrammars in Eli (×1): not an answer: A paper or tool title about ambiguity detection, not a named parsing algorithm.
+- Animating parsing algorithms (×1): not an answer: A topic or paper title, not a named parsing algorithm.
+- Asti (×1): **to the Inbox** (judge unsure) as Asti (heisenbug): I do not recognise this as a named parsing algorithm, so it needs review.
+- C# Flex (×1): not an answer: A lexer generator for C#, and lexers are not parsing algorithms.
+- C# Lex (×1): not an answer: A lexer generator for C#, and lexers are not parsing algorithms.
+- CUP [ 10 ] [ 11 ] (×1): not an answer: CUP is an LALR parser generator tool, not an algorithm; the bracketed citations are page artifacts.
+- Comparison of parser generators (×1): not an answer: A Wikipedia article title, not a parsing algorithm.
+- Comparison of regular expression engines (×1): not an answer: A Wikipedia article title, not a parsing algorithm.
+- Compiler-compiler (×1): not an answer: A general concept for tools that generate compilers, not a specific parsing algorithm.
+- Contact (×1): not an answer: A website navigation label, not a parsing algorithm.
+- Context-dependent lexing (×1): not an answer: A lexing technique, not a named parsing algorithm.
+- DEV (×1): not an answer: A website name, not a parsing algorithm.
+- DEV++ (×1): not an answer: A website name, not a parsing algorithm.
+- DMS Software Reengineering Toolkit (×1): not an answer: A software tool, not a parsing algorithm.
+- Dismiss (×1): not an answer: A UI button label, not a parsing algorithm.
+- FOLLOW (×1): not an answer: The FOLLOW set is a grammar concept used by LL parsers, not a parsing algorithm.
+- Forem (×1): not an answer: A platform name, not a parsing algorithm.
+- GNU GPL (×1): not an answer: A software license, not a parsing algorithm.
+- GNU LGPL (×1): not an answer: A software license, not a parsing algorithm.
+- GOLD [ 16 ] (×1): not an answer: GOLD is a parser generator system, not a named parsing algorithm.
+- Generalised LR parsing algorithms (×1): **to the Inbox** as Generalized LR parsing (race): GLR parsing (Tomita) is a named parsing algorithm family that extends LR to ambiguous grammars.
+- Grammar (×1): not an answer: A formal grammar is a concept, not a parsing algorithm.
+- Hide (×1): not an answer: Page UI text, not a parsing algorithm.
+- Hime Parser Generator [ 17 ] (×1): not an answer: A parser generator tool, not a named parsing algorithm.
+- History of compiler construction (×1): not an answer: An article title, not a parsing algorithm.
+- Home (×1): not an answer: Page navigation text, not a parsing algorithm.
+- Incremental Analysis of Real Programming Languages (×1): not an answer: A paper title (Wagner and Graham), not a named parsing algorithm.
+- LRSTAR [ 27 ] (×1): **to the Inbox** (judge unsure) as LRSTAR (heisenbug): Not recognised as a named parsing algorithm; may be a reference-list item.
+- Learn how and when to remove this message (×1): not an answer: Page maintenance text, not a parsing algorithm.
+- Lezer [ 24 ] [ 25 ] [ 26 ] (×1): not an answer: A parser system (CodeMirror's), not a named parsing algorithm.
+- List of program transformation systems (×1): not an answer: A list article title, not a parsing algorithm.
+- MLH (×1): **to the Inbox** (judge unsure) as MLH (heisenbug): Not recognised as a named parsing algorithm.
+- Matched parentheses (×1): not an answer: A concept about bracket matching, not a named parsing algorithm.
+- NET CLR (×1): not an answer: A runtime environment, not a parsing algorithm.
+- O (×1): not an answer: A single letter, not a parsing algorithm.
+- Open Source Parser Generators in Java (×1): not an answer: A survey topic about tools, not a named parsing algorithm.
+- Operator-precedence grammar (×1): the model's name 'Operator-precedence parser' is already in the bank: Operator-precedence parsing (Floyd) is a named bottom-up parsing algorithm.
+- Organization Accounts (×1): not an answer: Page UI text, not a parsing algorithm.
+- PEGTL [ 39 ] (×1): not an answer: A C++ parser library, not a named parsing algorithm.
+- PHP PEG (×1): not an answer: A PHP parser tool, not a named parsing algorithm.
+- PQCC (×1): not an answer: A compiler-construction project, not a parsing algorithm.
+- Parsing (×1): not an answer: A generic term, not a named parsing algorithm.
+- Powered by Algolia Search (×1): not an answer: Vendor branding text, not a parsing algorithm.
+- Programming urban legends # beginners # computerscience (×1): not an answer: Wiki tag text, not a parsing algorithm.
+- Properly formed arithmetic expressions (×1): not an answer: Describes a language, not a named parser.
+- REX [ 30 ] (×1): **to the Inbox** (judge unsure) as REX (heisenbug): Possibly a parser tool from a reference list, but I cannot confirm it is a named algorithm.
+- Recursive descent Tail recursive (×1): the model's name 'Recursive descent parsing' is already in the bank: Recursive descent is a standard named top-down parsing algorithm; the trailing words are noise.
+- Runtime-extensible (×1): not an answer: An adjective, not a named algorithm.
+- SDF /SGLR (×1): **to the Inbox** as SGLR (race): SGLR (Scannerless Generalized LR) is the named parser used with the SDF syntax formalism.
+- SLK [ 31 ] (×1): **to the Inbox** (judge unsure) as SLK (heisenbug): Possibly a Python parser generator from a reference list, but I cannot confirm it or whether it counts as an algorithm.
+- SLY [ 33 ] (×1): not an answer: Real Python parser generator (Sly Lex-Yacc) rather than a named parsing algorithm.
+- SPPF-Style Parsing From Earley Recognisers (×1): **to the Inbox** as SPPF-Style Parsing from Earley Recognisers (race): Scott and Johnstone's named technique for building an SPPF parse forest from Earley recognisers.
+- Scannerless Boolean Parser (×1): **to the Inbox** as Scannerless Boolean Parser (heisenbug): A named scannerless parsing algorithm from the Visser and van den Brand line of work.
+- Scannerless generalized-LR parsing (×1): **to the Inbox** as Scannerless generalized LR parsing (race): The SGLR parsing algorithm, described by its full name.
+- Scott and Johnstone (×1): not an answer: Author names, not a named algorithm (their work includes GLL and SPPF-style parsing).
+- Streaming parsers (×1): not an answer: A general category of parser, not a named algorithm.
+- Strings with an equal number of 0’s and 1’s (×1): not an answer: An example language, not a parser.
+- Subpages of this template (×1): not an answer: Wiki page text, not a parsing algorithm.
+- TP Yacc (×1): not an answer: A Turbo Pascal Yacc parser generator, which is a tool rather than a named algorithm.
+- Template:Parsers (×1): not an answer: Wiki template name, not a parsing algorithm.
+- Terence Parr and Kathleen Fisher (×1): not an answer: Author names (LL(*) work), not a named algorithm.
+- The Catalog of Compiler Construction Tools (×1): not an answer: A reference resource, not a parsing algorithm.
+- The tmg recognition schema (×1): **to the Inbox** as TMG recognition schema (heisenbug): McClure's named TMG recognition schema for parsing, documented in compiler literature.
+- Type-0 (×1): not an answer: A Chomsky grammar class, not a parsing algorithm.
+- Type-1 (×1): not an answer: A Chomsky grammar class, not a parsing algorithm.
+- Type-2 (×1): not an answer: A Chomsky grammar class (context-free), not a parsing algorithm.
+- Type-3 (×1): not an answer: A Chomsky grammar class (regular), not a parsing algorithm.
+- Unifying LL and LR parsing (×1): **to the Inbox** (judge unsure) as Unifying LL and LR parsing (heisenbug): Reads like a paper title rather than a named algorithm, so a reviewer should check it.
+- Videos (×1): not an answer: Not a parsing algorithm.
+- What’s the Difference Between BNF (×1): not an answer: Page text fragment, not an algorithm.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not an algorithm.
+- ambiguity (×1): not an answer: A grammar concept, not a parsing algorithm.
+- ambiguous grammars (×1): not an answer: A class of grammars, not a parsing algorithm.
+- backtracking (×1): **to the Inbox** as Backtracking parser (npe): Backtracking parsing is a named parsing strategy, as in recursive-descent parsers with backtracking.
+- basis of ANTLR 4 (×1): **to the Inbox** as ALL(*) (race): ANTLR 4 is built on the ALL(*) adaptive parsing algorithm; the guess describes it indirectly.
+- basis of original ANTLR (×1): the model's name 'LL(k)' is already in the bank: The original ANTLR (v1/v2) was based on LL(k) parsing.
+- basis of original ANTLR 3 (×1): the model's name 'LL(*)' is already in the bank: ANTLR 3 is based on the LL(*) parsing algorithm.
+- bnf2xml (×1): not an answer: A BNF-to-XML conversion tool, not a parsing algorithm.
+- books (×1): not an answer: Not a parsing algorithm.
+- bottom-up parsing (×1): **to the Inbox** as Bottom-up parsing (npe): A named parsing strategy covering shift-reduce and LR parsers.
+- byacc (×1): **to the Inbox** as byacc (race): Berkeley YACC is a parser generator codebase implementing LALR(1) parsing.
+- category (×1): not an answer: Not a parsing algorithm.
+- citation needed (×1): not an answer: Wikipedia page text, not an algorithm.
+- clarification needed (×1): not an answer: Wikipedia page text, not an algorithm.
+- compiler (×1): not an answer: A program type, not a parsing algorithm.
+- complexity zoo (×1): not an answer: A website cataloguing complexity classes, not a parsing algorithm.
+- computational complexity (×1): not an answer: A field of theory, not a parsing algorithm.
+- computational complexity theory at SEP (×1): not an answer: A Stanford Encyclopedia of Philosophy entry, not a parsing algorithm.
+- computer languages (×1): not an answer: Not a parsing algorithm.
+- computer science (×1): not an answer: Not a parsing algorithm.
+- conjunctive grammar (×1): not an answer: A grammar formalism, not a parsing algorithm.
+- conjunctive grammars (×1): not an answer: A grammar formalism, not a parsing algorithm.
+- context-free grammar (×1): not an answer: A grammar formalism, not a named parsing algorithm.
+- context-sensitive grammar (×1): not an answer: A grammar formalism, not a named parsing algorithm.
+- context-sensitive grammars (×1): not an answer: A grammar formalism, not a named parsing algorithm.
+- create (×1): not an answer: A generic word, not a parsing algorithm.
+- deterministic (×1): not an answer: An adjective, not a named parsing algorithm.
+- deterministic context-free languages (×1): not an answer: A class of languages, not a parsing algorithm.
+- deterministic finite automaton (×1): not an answer: A recognizer model for regular languages, not a parsing algorithm for grammars or syntax trees.
+- deterministic pushdown automata (×1): not an answer: An abstract machine model, not a named parsing algorithm.
+- diagram of the world of computability and complexity (×1): not an answer: Page text from a figure caption, not an algorithm.
+- dynamic (×1): not an answer: A generic word, not a named parsing algorithm.
+- equivalently (×1): not an answer: Page text, not an algorithm.
+- exponential time (×1): not an answer: A complexity class description, not a named parsing algorithm.
+- eyapp [ 15 ] (×1): not an answer: Citation residue around a parser generator tool (Parse::Eyapp), not a named algorithm.
+- fewer conflicts (×1): not an answer: Page text, not an algorithm.
+- formal grammar (×1): not an answer: A general concept, not a named parsing algorithm.
+- gelex (×1): not an answer: A lexer tool name, and lexers tokenize rather than build syntax trees.
+- golex (×1): not an answer: A lexer tool name, and lexers tokenize rather than build syntax trees.
+- gplex (×1): not an answer: GPLEX is a lexer generator, not a parsing algorithm.
+- improve this article (×1): not an answer: Wikipedia interface text, not an algorithm.
+- k is gradually increased w/ backtracking as a failback (×1): not an answer: A description fragment from article text, not a named algorithm.
+- kmyacc (×1): not an answer: A yacc-style parser generator tool, not a named parsing algorithm.
+- left recursion (×1): not an answer: A grammar property, not a parsing algorithm.
+- left-most derivations (×1): not an answer: A derivation concept, not a named parsing algorithm.
+- left-recursive (×1): not an answer: A grammar property, not a parsing algorithm.
+- lex (×1): not an answer: A lexer generator tool, and lexing does not build syntax trees.
+- lexer generators (×1): not an answer: A category of tools for lexical analysis, not a named parsing algorithm.
+- lexertl (×1): not an answer: A C++ lexer generator library, not a parsing algorithm.
+- list of part-of-speech tags (×1): not an answer: Not a parsing algorithm; this is a linguistic list.
+- lug (×1): **to the Inbox** (judge unsure) as lug (heisenbug): I do not recognise this as a named parsing algorithm.
+- maintains multiple parsing descriptors on a stack (×1): not an answer: A description of GLR-style behaviour, not a name.
+- memoization (×1): not an answer: A general technique, not a named parsing algorithm.
+- mildly context-sensitive (×1): not an answer: Names a class of grammars, not an algorithm.
+- mirror (×1): not an answer: Not a parsing algorithm.
+- more citations (×1): not an answer: Page text, not a parsing algorithm.
+- more complicated lookahead calculation (×1): not an answer: A description of a property, not a named algorithm.
+- more efficient than Earley (×1): not an answer: A comparison, not a named algorithm.
+- natural language processing (×1): not an answer: A field of study, not a parsing algorithm.
+- neotoma (×1): not an answer: A Ruby PEG parser generator tool, not an algorithm.
+- news (×1): not an answer: Not a parsing algorithm.
+- nez [ 37 ] (×1): not an answer: Nez is a PEG parsing framework, not an algorithm, and the citation marker is page text.
+- nondeterministic finite automaton (×1): not an answer: A computational model for regular languages, not a parsing algorithm.
+- olex (×1): **to the Inbox** (judge unsure) as olex (heisenbug): I do not recognise this as a named parsing algorithm.
+- online demo (×1): not an answer: Page text, not a parsing algorithm.
+- online demo 1 (×1): not an answer: Page text, not a parsing algorithm.
+- online demo 2 (×1): not an answer: Page text, not a parsing algorithm.
+- open source (×1): not an answer: Not a parsing algorithm.
+- packrat parsers (×1): the model's name 'Packrat parsing' is already in the bank: A named memoizing top-down parsing algorithm for PEGs, described by Bryan Ford in 2002.
+- parse tree (×1): not an answer: A data structure produced by parsing, not an algorithm.
+- parse-trees (×1): not an answer: A data structure produced by parsing, not an algorithm.
+- parsed (×1): not an answer: A verb form, not a parsing algorithm.
+- parsepp (×1): **to the Inbox** (judge unsure) as parsepp (heisenbug): I don't recognise this as a specific named parsing algorithm or tool, so it needs review.
+- parser combinators (×1): not an answer: This is a general parsing technique built from higher-order functions, not a single named algorithm.
+- parser generators (×1): not an answer: This is a category of tools, not a named parsing algorithm.
+- parsing (×1): not an answer: This is the general task itself, not a named algorithm.
+- parsing expression grammars (×1): the model's name 'Parsing expression grammar' is already in the bank: PEG is a named formalism (Ford, 2004) with a standard packrat-style parsing algorithm that produces syntax trees.
+- pegc (×1): **to the Inbox** (judge unsure) as pegc (heisenbug): I'm not certain whether this is a specific named PEG parser tool, so it needs review.
+- pest (×1): **to the Inbox** as pest (race): pest is a named Rust parser built on parsing expression grammars.
+- polynomial (×1): not an answer: This is a complexity term, not a named parsing algorithm.
+- polynomial time (×1): not an answer: This describes a complexity class, not a named parsing algorithm.
+- production rules (×1): not an answer: This refers to grammar rules in general, not a named algorithm.
+- public domain (×1): not an answer: This is a licence status, not a parsing algorithm.
+- racc [ 28 ] (×1): **to the Inbox** as Racc (race): Racc is Ruby's named LALR parser generator; the bracketed number is a stray citation marker.
+- re2c (×1): not an answer: re2c is a lexer (scanner) generator, not a parsing algorithm.
+- recognition (×1): not an answer: This is a generic term, not a named algorithm.
+- regular expression (×1): not an answer: This is a pattern notation, not a parsing algorithm.
+- regular grammar (×1): not an answer: This is a grammar class, not a parsing algorithm.
+- regular lookaheads w/ cyclic DFAs (×1): the model's name 'LL(*)' is already in the bank: This describes the LL(*) parsing strategy used by ANTLR 3, which uses regular lookahead via cyclic DFAs.
+- removed (×1): not an answer: This is not a parsing algorithm.
+- scholar (×1): not an answer: This is not a parsing algorithm.
+- shift-reduce parser (×1): **to the Inbox** as Shift-reduce parser (npe): Shift-reduce parsing is a named bottom-up parsing technique family, used by LR and LALR parsers.
+- simulates augmented recursive transition networks (×1): **to the Inbox** as Augmented transition network (heisenbug): Augmented transition networks (Woods, 1970) are a named parsing formalism and approach that produce syntax structures.
+- spawns parallel parsing processes on conflicts (×1): the model's name 'GLR parser' is already in the bank: This describes Generalized LR parsing, which forks parallel parser stacks on shift-reduce conflicts.
+- stereobooster (×1): not an answer: This is a website or author name, not a parsing algorithm.
+- stereobooster.com (×1): not an answer: This is a website, not a parsing algorithm.
+- supports any context-free grammar (×1): **to the Inbox** (judge unsure) as supports any context-free grammar (heisenbug): This describes a capability that several algorithms (such as Earley, GLL, or CYK) share, so the intended one cannot be determined.
+- supports any context-free grammar in Chomsky Normal Form (×1): not an answer: This is a description of a capability, not the name of an algorithm.
+- this (×1): not an answer: Generic page text, not an algorithm name.
+- this course (×1): not an answer: Page text, not an algorithm name.
+- this page (×1): not an answer: Page text, not an algorithm name.
+- tree-sitter (×1): **to the Inbox** as Tree-sitter (race): A real incremental parser generator and parsing library that builds syntax trees (github.com/tree-sitter).
+- very expensive (×1): not an answer: A joke or opinion, not an algorithm name.
+- wikipedia article on parser generators (×1): not an answer: A reference to a page, not an algorithm name.
+- x86 assembly language (×1): not an answer: A processor instruction set, not a parsing algorithm.
+- yaep (×1): **to the Inbox** as YAEP (heisenbug): Yet Another Earley Parser, a real Earley-based parser by Vladimir Makarov that builds parse trees.
+- yapp [ 15 ] (×1): **to the Inbox** (judge unsure) as yapp [ 15 ] (heisenbug): The bracketed number looks like a citation marker from page text; the base name may refer to Yapps, but I cannot confirm it.
+- yecc (×1): **to the Inbox** as yecc (heisenbug): Erlang's LALR(1) parser generator, documented in the Erlang/OTP standard library.
+- zlib (×1): not an answer: A compression library, not a parsing algorithm.

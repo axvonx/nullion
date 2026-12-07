@@ -269,3 +269,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 8/10, second sample 2/2; flagged (stayed in the Inbox): Google Duo (Google Duo was renamed/merged into Google Meet (2022), so it falls under the renamed/merged-under-same-service exclusion; not a clean shutdown.); Nexus Player (Nexus Player is a single model (Android TV streaming box) of the Nexus line, not a whole line; the scope rules exclude single models. Source line only lists it in products, not as a discontinued line.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Google Base, Panoramio, Google Sets, Google Directory, Google Image Labeler, Google Translator Toolkit, Google Trips, YouTube Gaming, Google Page Creator, PageSpeed Service.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/killed-by-google.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

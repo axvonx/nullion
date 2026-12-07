@@ -202,3 +202,28 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Meta Orion (Alias of the Orion prototype AR glasses (Meta Orion = Orion); duplicate of the 'Orion' entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (34): Half Dome, Sony Glasstron, Lenovo Explorer, Zeiss VR One, Merge VR, Telesphere Mask, Headsight, Anduril EagleEye, Fove, StarVR, Dell Visor, Atari Jaguar VR, Play For Dream, Atheer AiR, Osterhout Design Group R-7, Brilliant Labs Frame, Intel Vaunt, North Focals, Avegant Glyph, Windows Mixed Reality, Meta 1, NVIS nVisor SX, Orion, Project Haean, Razer OSVR, Sulon Q, Takara Dynovisor, The Sword of Damocles, VRgineers XTAL, i-glasses, vivo Vision, Wearality Sky, Xiaomi Mi VR, eMagin Z800 3DVisor.
+- Folded into an existing answer as an alias (10): Pimax 8K -> Pimax, Varjo Aero -> Varjo, Pico Neo 3 -> Pico, Oculus Rift DK1 -> Oculus Rift, HTC Vive Cosmos -> HTC Vive, HTC Vive Flow -> HTC Vive, Meta Ray-Ban Display -> Meta smart glasses, Oculus Rift DK2 -> Oculus Rift, HTC Vive Pro -> HTC Vive, Virtuality 1000 -> Virtuality.
+- Rejected to design/inbox-rejected/xr-headset.md: 1.
+- Left for you in the Inbox: 17 (16 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:23 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Meta Orion, AjnaLens AjnaXR, Alcatel Vision, Impression Pi, QWR VRone.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/xr-headset.md: 5.
+- Left for you in the Inbox: 18 (17 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (20): OSVR, ANTVR Cyclop, Acer Windows Mixed Reality Headset, CyberEye, DAQRI Smart Glasses, Engo Eyewear, Eye-Trek, Fakespace Labs Wide5, Google Daydream View, IIS VFX3D, LG 360 VR, ProView 30, Razer OSVR HDK, Relativty, VRgineers VRHero, Virtual Interface Environment Workstation, Virtual Research Flight Helmet, Woxter Neo VR100, YVR, Cy-Visor.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/xr-headset.md: 1.
+- Left for you in the Inbox: 33 (32 unsure, 1 titles to name, 0 clash with a tiered name).

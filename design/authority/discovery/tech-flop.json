@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_commercial_failures_in_computing",
+   "why": "Main Wikipedia list of computing hardware, software and smartphones called commercial failures, e.g. Apple Lisa, CueCat and TI-99/4A. The search found only mirrors; this canonical URL is based on the mirror's article title."
+  },
+  {
+   "url": "https://wiki.riteme.site/wiki/List_of_commercial_failures_in_computing",
+   "why": "A mirror of the same Wikipedia list that the search did return. Use it as a fallback if the canonical page is laid out differently."
+  },
+  {
+   "url": "https://www.wikiwand.com/en/articles/List_of_commercial_failures_in_video_games_consoles",
+   "why": "Wikipedia list of video game consoles that failed commercially, e.g. Virtual Boy, Ouya and Atari VCS (2021). This URL may have an extra 's'. The search returned https://www.wikiwand.com/en/articles/List_of_commercial_failures_in_video_game_consoles"
+  },
+  {
+   "url": "https://en.wikipedia.com/wiki/List_of_commercial_failures_in_video_games",
+   "why": "Wikipedia list of video game software and hardware documented as commercial failures, e.g. 32X and Atari Lynx. The hardware entries fit this category; most game titles may not."
+  },
+  {
+   "url": "https://www.github.com/codyogden/killedbygoogle/blob/main/graveyard.json",
+   "why": "Machine-readable data behind Killed by Google, with about 300 discontinued Google products, services and devices (name, launch and shutdown dates). Being shut down doesn't make something a flop, so filter it. The project may be archived."
+  },
+  {
+   "url": "https://www.computerworld.com/article/1647232/don-t-believe-the-hype-the-21-biggest-technology-flops.html",
+   "why": "A curated list of 21 well-known technology flops, to add to the Wikipedia lists."
+  }
+ ]
+}

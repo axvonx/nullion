@@ -32,11 +32,19 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - ESENT | Extensible Storage Engine (auto)
 - BoltDB | bbolt (auto)
 - Tokyo Cabinet (auto)
+- ISAM (auto)
+- PalDB (auto)
+- FEDERATED | FEDERATED Storage Engine (auto)
 
 ## Race condition
 - ForestDB (auto)
 - Badger | BadgerDB (auto)
 - MyRocks (auto)
+- SphinxSE (auto)
+- Xodus (auto)
+- DuckDB (auto)
+- MERGE (auto)
+- SEQUENCE | SEQUENCE Storage Engine (auto)
 
 ## Heisenbug
 - TempTable (auto)
@@ -78,9 +86,15 @@ id: storage-engine · domain: data-graphics-algorithms · status: approved
 - Jet | Microsoft Jet (auto)
 - MMAPv1 (auto)
 - Gemini (auto)
+- MapDB (auto)
+- SwayDB (auto)
+- TideSQL (auto)
+- VIDEX Storage Engine (auto)
 
 ## Bit Flip
 - OQGRAPH
 
 ## Inbox
-- ISAM (suggested: leak)
+- DBM (suggested: npe)
+- Verneuil (suggested: race)
+- whippet-db (suggested: heisenbug)

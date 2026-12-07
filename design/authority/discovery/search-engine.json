@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_search_engines",
+   "why": "Wikipedia's main list of search engines that have their own English Wikipedia articles. It's grouped by type (general, vertical such as video, news and academic, plus regional ones) and has a 'Defunct or acquired search engines' table."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_web_search_engines",
+   "why": "Wikipedia tables comparing current general web search engines (crawler/index, owner, features). Leaves out defunct and acquired engines."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_web_search_engines",
+   "why": "Year-by-year table of web search engine launches and closures from the 1990s on. Covers many old engines such as AltaVista, Cuil and WebCrawler."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Outline_of_search_engines",
+   "why": "Wikipedia outline that links to search engine articles by category, including web, vertical and historical engines."
+  },
+  {
+   "url": "https://www.liquisearch.com/list_of_search_engines/defunct_or_acquired_search_engines",
+   "why": "Copy of the Wikipedia 'Defunct or acquired search engines' section (e.g. AlltheWeb, Kartoo, Inktomi). Easier to scrape on its own."
+  },
+  {
+   "url": "https://github.com/davidshq/awesome-search-engines",
+   "why": "Maintained GitHub 'awesome' list of current general and specialised search engines, in Markdown that's easy to parse."
+  }
+ ]
+}

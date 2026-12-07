@@ -15,6 +15,9 @@
  "ZGC": "ZGC Z Garbage Collector OpenJDK",
  "Boehm GC": "Boehm-Demers-Weiser conservative garbage collector",
  "Shenandoah": "Shenandoah garbage collector OpenJDK",
+ "conservative garbage collection": "conservative garbage collection",
+ "Baker's real-time copying collection": "Baker's real-time copying garbage collection",
+ "One-bit reference counting": "one-bit reference counting garbage collection",
  "Immix": "Immix mark-region garbage collector",
  "Baker's algorithm": "Baker's real-time copying garbage collection algorithm",
  "Lisp2 algorithm": "Lisp2 mark-compact garbage collection algorithm",
@@ -31,7 +34,6 @@
  "mostly parallel GC": "mostly parallel mark-sweep garbage collection",
  "RC Immix": "RC Immix reference counting Immix garbage collector",
  "Ulterior reference counting": "ulterior reference counting garbage collection",
- "conservative garbage collection": "conservative garbage collection",
  "trial deletion": "trial deletion cycle collection reference counting",
  "Oilpan": "Oilpan Chromium garbage collector C++",
  "accurate garbage collection": "accurate garbage collection precise roots",
@@ -42,5 +44,8 @@
  "C4": "C4 continuously concurrent compacting collector Azul",
  "deferred reference counting": "deferred reference counting garbage collection",
  "LXR": "LXR low-latency garbage collector reference counting Immix",
+ "Appel-Ellis-Li real-time concurrent collection": "Appel-Ellis-Li real-time concurrent garbage collection",
+ "Bartlett's mostly-copying collection": "Bartlett mostly-copying conservative garbage collection",
+ "Goldberg's tagless garbage collection": "Goldberg tagless garbage collection algorithm",
  "train algorithm": "train algorithm incremental garbage collection"
 }

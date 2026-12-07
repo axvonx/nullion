@@ -173,3 +173,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): Intertec Superbrain (The Superbrain is a Z80 CP/M business computer released in 1979 per Intertec's history, but widely dated to 1979-1980; unsure of 1979 first sale, and marketed as a smart terminal/small business machine. Not safe to accept as a 1970s personal computer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Altair 680, Poly-88, Dyna-micro, Signetics Instructor 50, NEC PC-8001, OSI Superboard II, Hitachi Basic Master, Vector 1.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/personal-computer-1970s.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

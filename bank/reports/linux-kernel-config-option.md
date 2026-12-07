@@ -350,3 +350,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/linux-kernel-config-option.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (6): CONFIG_KCOV -> KCOV, CONFIG_KEXEC -> kexec, CONFIG_KFENCE -> KFENCE, CONFIG_KGDB -> KGDB, CONFIG_KPROBES -> kprobes, CONFIG_KSM -> KSM.
+- Rejected to design/inbox-rejected/linux-kernel-config-option.md: 17.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 11:20 UTC (Sonnet; precision check 0/10, second sample 0/2; flagged (stayed in the Inbox): CONFIG_EFI_STUB (Listed on cateee.net, so it exists, but the scope bars CONFIG_ symbols as their own answers. The feature name (EFI boot stub) would be the entry.); CONFIG_KUSER_HELPERS (Real symbol per cateee.net (ARM kuser helpers), but the CONFIG_ form is out of scope.); CONFIG_EFI_VARS (Real symbol per cateee.net, but it is a CONFIG_ spelling. The feature is the EFI variable filesystem interface, so the symbol form is out.); CONFIG_KMEMCHECK (Real, long-removed symbol per cateee.net. The feature (kmemcheck) would count, but the CONFIG_ form does not.); CONFIG_KSTACK_ERASE (Real symbol per cateee.net (stack erasing, formerly STACKLEAK), but the CONFIG_ form is out of scope.); CONFIG_KVM_AMD_SEV (Real symbol per cateee.net (KVM AMD SEV support), but the CONFIG_ form is out of scope. The feature would be AMD SEV for KVM.); CONFIG_ETHERNET (Real symbol per cateee.net, but it is a CONFIG_ spelling. The feature name would be Ethernet, and the symbol form is not a separate answer.); CONFIG_EVA (Real symbol per cateee.net (MIPS Enhanced Virtual Addressing), but it is a CONFIG_ spelling and out of scope.); CONFIG_EFS_FS (Real symbol per cateee.net. The filesystem would count as EFS, but the CONFIG_ form is out of scope.); CONFIG_ETHTOOL_NETLINK (Real symbol per cateee.net, but the CONFIG_ form is not an allowed answer. The feature would be ethtool netlink.); CONFIG_EISA (cateee.net lists it, so it exists, but the scope spec rules out CONFIG_ symbols as answers. The feature name is 'EISA' (bus support), and that would be the entry, so this spelling is a variant of it.); CONFIG_KMEMTRACE (cateee.net lists it, so it exists, but the scope spec rules out CONFIG_ symbols as answers. The feature name is 'kmemtrace' (a long-removed tracer), and that would be the entry, so this spelling is a variant of it.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (9): CONFIG_EXT2_FS -> ext2, CONFIG_EXT3_FS -> ext3, CONFIG_EXT4DEV_FS -> ext4, CONFIG_EXT4_FS -> ext4, CONFIG_KASAN_GENERIC -> KASAN, CONFIG_KASAN_HW_TAGS -> KASAN, CONFIG_KASAN_SW_TAGS -> KASAN, CONFIG_KEXEC_CORE -> kexec, CONFIG_KEXEC_FILE -> kexec.
+- Rejected to design/inbox-rejected/linux-kernel-config-option.md: 1089.
+- Left for you in the Inbox: 234 (234 unsure, 0 titles to name, 0 clash with a tiered name).

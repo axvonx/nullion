@@ -287,6 +287,7 @@ id: php-function · domain: languages-tools · status: draft
 - strptime (auto)
 - gethostbynamel (auto)
 - show_source (auto)
+- mysql_real_escape_string (auto)
 
 ## Memory leak
 - nl2br (auto)
@@ -327,6 +328,8 @@ id: php-function · domain: languages-tools · status: draft
 - stream_socket_client (auto)
 - money_format (auto)
 - create_function (auto)
+- simplexml_load_string (auto)
+- split (auto)
 
 ## Race condition
 - clamp (auto)
@@ -340,6 +343,10 @@ id: php-function · domain: languages-tools · status: draft
 - call_user_func_array (auto)
 - date_sunrise (auto)
 - imageresolution (auto)
+- lcg_value (auto)
+- easter_date (auto)
+- jdtogregorian (auto)
+- libxml_use_internal_errors (auto)
 
 ## Heisenbug
 - convert_cyr_string (auto)
@@ -768,9 +775,9 @@ id: php-function · domain: languages-tools · status: draft
 - array_walk_recursive (auto)
 - natcasesort (auto)
 - pos (auto)
-- acosh (auto)
-- asinh (auto)
-- atanh (auto)
+- acosh | arccosh (auto)
+- asinh | arcsinh (auto)
+- atanh | arctanh (auto)
 - cosh (auto)
 - decoct (auto)
 - fdiv (auto)
@@ -976,18 +983,11 @@ id: php-function · domain: languages-tools · status: draft
 - iconv_strlen (auto)
 - iconv_strpos (auto)
 - iconv_substr (auto)
+- set_magic_quotes_runtime (auto)
+- call_user_method (auto)
 
 ## Bit Flip
 - get_magic_quotes_gpc
 
 ## Inbox
 - stream_notification_callback (suggested: heisenbug)
-- lcg_value (suggested: race)
-- easter_date (suggested: race)
-- jdtogregorian (suggested: race)
-- simplexml_load_string (suggested: leak)
-- libxml_use_internal_errors (suggested: race)
-- split (suggested: leak)
-- mysql_real_escape_string (suggested: npe)
-- set_magic_quotes_runtime (suggested: heisenbug)
-- call_user_method (suggested: heisenbug)

@@ -1,0 +1,518 @@
+{
+ "arcade-game": [
+  {
+   "name": "Street Fighter II",
+   "aliases": [
+    "Street Fighter 2"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Hyper Street Fighter II (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Street Fighter II Turbo",
+   "aliases": [
+    "Street Fighter 2 Turbo"
+   ],
+   "judge": "npe",
+   "evidence": "Street Fighter II Turbo (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Super Street Fighter II",
+   "aliases": [
+    "Super Street Fighter 2"
+   ],
+   "judge": "race",
+   "evidence": "Super Street Fighter II (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Hyper Street Fighter II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hyper Street Fighter II (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Street Fighter II: Champion Edition",
+   "aliases": [
+    "Street Fighter 2: Champion Edition"
+   ],
+   "judge": "race",
+   "evidence": "Street Fighter II: Champion Edition (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Street Fighter III: 3rd Strike",
+   "aliases": [
+    "Street Fighter 3: 3rd Strike"
+   ],
+   "judge": "race",
+   "evidence": "Street Fighter III: 3rd Strike (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Street Fighter Alpha",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Street Fighter Alpha (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Street Fighter: The Movie (arcade game)",
+   "aliases": [
+    "Street Fighter: The Movie"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Street Fighter: The Movie (arcade game) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Street Smart",
+   "aliases": [
+    "Street Smart (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Street Smart (video game) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Mortal Kombat",
+   "aliases": [
+    "Mortal Kombat (1992 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Mortal Kombat (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Mortal Kombat II",
+   "aliases": [
+    "Mortal Kombat 2"
+   ],
+   "judge": "leak",
+   "evidence": "Mortal Kombat II (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Mortal Kombat 3",
+   "aliases": [
+    "Mortal Kombat III"
+   ],
+   "judge": "leak",
+   "evidence": "Mortal Kombat 3 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Ultimate Mortal Kombat 3",
+   "aliases": [
+    "UMK3"
+   ],
+   "judge": "race",
+   "evidence": "Ultimate Mortal Kombat 3 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Mortal Kombat 4",
+   "aliases": [
+    "Mortal Kombat IV"
+   ],
+   "judge": "race",
+   "evidence": "Mortal Kombat 4 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Killer Instinct",
+   "aliases": [
+    "Killer Instinct (1994 video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Black Orchid (Killer Instinct) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Killer Instinct 2",
+   "aliases": [
+    "Killer Instinct II"
+   ],
+   "judge": "race",
+   "evidence": "Killer Instinct 2 (Wikipedia Category:2.5D fighting games (article titles))"
+  },
+  {
+   "name": "Tekken",
+   "aliases": [
+    "Tekken (video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Street Fighter X Tekken (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Tekken 2",
+   "aliases": [
+    "Tekken II"
+   ],
+   "judge": "race",
+   "evidence": "Tekken 2 (Wikipedia Category:3D fighting games (article titles))"
+  },
+  {
+   "name": "Tekken 3",
+   "aliases": [
+    "Tekken III"
+   ],
+   "judge": "race",
+   "evidence": "Tekken 3 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Tekken Tag Tournament",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tekken Tag Tournament (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Virtua Fighter",
+   "aliases": [
+    "Virtua Fighter (video game)"
+   ],
+   "judge": "npe",
+   "evidence": "Sarah Bryant (Virtua Fighter) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Virtua Fighter 2",
+   "aliases": [
+    "Virtua Fighter II"
+   ],
+   "judge": "race",
+   "evidence": "Virtua Fighter 2 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Soul Edge",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Soul Edge (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Soulcalibur",
+   "aliases": [
+    "Soulcalibur (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Soulcalibur (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Dead or Alive",
+   "aliases": [
+    "Dead or Alive (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Dead or Alive (franchise) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Dead or Alive 2",
+   "aliases": [
+    "Dead or Alive II"
+   ],
+   "judge": "race",
+   "evidence": "Dead or Alive 2 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Darkstalkers",
+   "aliases": [
+    "Darkstalkers: The Night Warriors"
+   ],
+   "judge": "leak",
+   "evidence": "Darkstalkers (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Night Warriors: Darkstalkers' Revenge",
+   "aliases": [
+    "Darkstalkers 2"
+   ],
+   "judge": "race",
+   "evidence": "Night Warriors: Darkstalkers' Revenge (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Vampire Savior",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Vampire Savior (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Samurai Shodown",
+   "aliases": [
+    "Samurai Shodown (1993 video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Samurai Shodown (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Samurai Shodown II",
+   "aliases": [
+    "Samurai Shodown 2"
+   ],
+   "judge": "race",
+   "evidence": "Samurai Shodown II (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Fatal Fury",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fatal Fury (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Real Bout Fatal Fury",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Real Bout Fatal Fury (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Art of Fighting",
+   "aliases": [
+    "Art of Fighting (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Art of Fighting (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "The King of Fighters '94",
+   "aliases": [
+    "King of Fighters '94"
+   ],
+   "judge": "race",
+   "evidence": "The King of Fighters '94 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "The King of Fighters '95",
+   "aliases": [
+    "King of Fighters '95"
+   ],
+   "judge": "race",
+   "evidence": "The King of Fighters '95 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Garou: Mark of the Wolves",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Garou: Mark of the Wolves (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Guilty Gear",
+   "aliases": [
+    "Guilty Gear (video game)"
+   ],
+   "judge": "leak",
+   "evidence": "Guilty Gear (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Guilty Gear X2",
+   "aliases": [
+    "Guilty Gear X2 updated versions"
+   ],
+   "judge": "race",
+   "evidence": "Guilty Gear X2 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "BlazBlue: Calamity Trigger",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BlazBlue: Calamity Trigger (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Power Stone",
+   "aliases": [
+    "Power Stone (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Power Stone (video game) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Power Stone 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Power Stone 2 (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Primal Rage",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Primal Rage (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [
+    "Pit Fighter"
+   ],
+   "judge": "race",
+   "evidence": "Pit-Fighter (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Ehrgeiz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Ehrgeiz (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Yie Ar Kung-Fu",
+   "aliases": [
+    "Yie Ar Kung Fu"
+   ],
+   "judge": "race",
+   "evidence": "Yie Ar Kung-Fu (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Rushing Beat",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Rushing Beat (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "The Last Blade",
+   "aliases": [
+    "Last Blade"
+   ],
+   "judge": "race",
+   "evidence": "The Last Blade (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Fighting Vipers",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Fighting Vipers (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Fighter's History",
+   "aliases": [
+    "Fighter's History (video game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Fighter's History (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Power Instinct",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Power Instinct (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Urban Champion",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Urban Champion (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "World Heroes",
+   "aliases": [
+    "World Heroes (video game)"
+   ],
+   "judge": "race",
+   "evidence": "World Heroes (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Rival Schools: United by Fate",
+   "aliases": [
+    "Rival Schools"
+   ],
+   "judge": "race",
+   "evidence": "Rival Schools: United by Fate (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Cyberbots: Fullmetal Madness",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Cyberbots: Fullmetal Madness (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "SpikeOut",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "SpikeOut (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Mace: The Dark Age",
+   "aliases": [
+    "Mace"
+   ],
+   "judge": "race",
+   "evidence": "Mace: The Dark Age (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Warrior",
+   "aliases": [
+    "Warrior (arcade game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Art of Fighting 3: The Path of the Warrior (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Mutant Fighter",
+   "aliases": [
+    "Mutant Fighter (arcade game)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Mazin Saga: Mutant Fighter (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Marvel Super Heroes",
+   "aliases": [
+    "Marvel Super Heroes (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Marvel Super Heroes (video game) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Marvel vs. Capcom: Clash of Super Heroes",
+   "aliases": [
+    "Marvel vs. Capcom"
+   ],
+   "judge": "race",
+   "evidence": "Marvel vs. Capcom (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "X-Men: Children of the Atom",
+   "aliases": [
+    "X-Men Children of the Atom"
+   ],
+   "judge": "race",
+   "evidence": "X-Men: Children of the Atom (video game) (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Super Gem Fighter Mini Mix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Super Gem Fighter Mini Mix (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "The Outfoxies",
+   "aliases": [
+    "Outfoxies"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Outfoxies (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Battle Arena Toshinden",
+   "aliases": [
+    "Battle Arena Toshinden (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Battle Arena Toshinden (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Psychic Force",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Psychic Force (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Bloody Roar",
+   "aliases": [
+    "Bloody Roar (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Bloody Roar (Wikipedia Category:Fighting games (article titles))"
+  },
+  {
+   "name": "Arcana Heart",
+   "aliases": [
+    "Arcana Heart (video game)"
+   ],
+   "judge": "race",
+   "evidence": "Arcana Heart (Wikipedia Category:Fighting games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Darkstalkers",
+  "Yie Ar Kung-Fu",
+  "The Last Blade"
+ ],
+ "bitflip_candidates": [
+  "Urban Champion",
+  "Power Instinct",
+  "Mutant Fighter"
+ ]
+}

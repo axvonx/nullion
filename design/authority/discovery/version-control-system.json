@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_version-control_software",
+   "why": "Wikipedia's main list of notable version control systems. It groups them as open source or proprietary, by repository model (local, client-server, distributed), and has a section for discontinued systems such as RCS, CVS, SVN, Git, Perforce, ClearCase, GNU arch and CMVC."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software",
+   "why": "Comparison tables with one row per system, covering repository model, concurrency, license, platforms and cost. The rows are easy to parse and add names not on the list page."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Version_control_systems",
+   "why": "Wikipedia category that indexes every article about a version control system, including obscure and historical ones. Its subcategories cover free, proprietary and distributed systems."
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/VCS",
+   "why": "Arch Wiki page that lists the version control systems packaged for Arch Linux, centralized and distributed, with their package names."
+  },
+  {
+   "url": "https://diarium.usal.es/pmgallardo/2021/09/29/list-of-code-version-control-systems/",
+   "why": "A single page that lists code version control systems. Useful for cross-checking the Wikipedia lists."
+  },
+  {
+   "url": "https://bookstack.kb.ucla.edu/books/programming-and-web-development/page/revision-control-systems-compared",
+   "why": "Older UCLA knowledge-base comparison of revision control systems. Useful for historical and centralized systems."
+  }
+ ]
+}

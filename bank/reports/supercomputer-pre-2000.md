@@ -204,3 +204,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:19 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): Origin 2000 (The SGI Origin 2000 is a ccNUMA server family. The scope excludes servers, and the Cray page listing does not make it a supercomputer in its own right. Only ASCI Blue Mountain, built from Origin 2000 systems, would count.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Atlas, CP-PACS, Cray EL90.
+- Folded into an existing answer as an alias (5): CM-5/1024 -> Connection Machine, Paragon XP/S 140 -> Intel Paragon, NEC SX-3/44 -> NEC SX-3, Cray X-MP/4 -> Cray X-MP, Cray Y-MP/832 -> Cray Y-MP.
+- Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 5.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:22 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Supertek S-1, Fujitsu VP2600/10, Connection Machine CM-200, Connection Machine CM-5.
+- Folded into an existing answer as an alias (35): Hitachi S-3800/380 -> Hitachi S-3800, Hitachi S-3800/480 -> Hitachi S-3800, IBM SP2/160 -> IBM SP2, IBM SP2/256 -> IBM SP2, IBM SP2/400 -> IBM SP2, IBM SP2/512 -> IBM SP2, IBM SP2/55 -> IBM SP2, T3D MC1024-8, -> Cray T3D, T3D MC128-8, -> Cray T3D, T3D MC256-8, -> Cray T3D, T3D MC320-8, -> Cray T3D, T3D MC512-8, -> Cray T3D, T3D MCA128-2, -> Cray T3D, T3D MCA128-8, -> Cray T3D, T3D SC192-8/464, -> Cray T3D, T3D SC256-8/264, -> Cray T3D, T3D SC256-8/364, -> Cray T3D, T3D SC256-8/464, -> Cray T3D, Fujitsu VPP500/10 -> Fujitsu VPP500, Fujitsu VPP500/16 -> Fujitsu VPP500, Fujitsu VPP500/28 -> Fujitsu VPP500, Fujitsu VPP500/30 -> Fujitsu VPP500, Fujitsu VPP500/42 -> Fujitsu VPP500, Fujitsu VPP500/7 -> Fujitsu VPP500, Fujitsu VPP500/80 -> Fujitsu VPP500, Intel Paragon XP/S-MP 14 -> Intel Paragon, Intel Paragon XP/S-MP 150 -> Intel Paragon, Intel Paragon XP/S-MP 41 -> Intel Paragon, Intel Paragon XP/S 140 -> Intel Paragon, Intel Paragon XP/S 25 -> Intel Paragon, Intel Paragon XP/S 30 -> Intel Paragon, Intel Paragon XP/S 35 -> Intel Paragon, Cray Y-MP C916/1024 -> Cray Y-MP, Cray Y-MP C916/256 -> Cray Y-MP, Cray Y-MP C916/512 -> Cray Y-MP.
+- Rejected to design/inbox-rejected/supercomputer-pre-2000.md: 8.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).

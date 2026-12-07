@@ -1,0 +1,54 @@
+# Missed-guess triage: scheduling-algorithm.md (2026-12-07)
+
+## scheduling-algorithm · Name a scheduling algorithm
+
+- Aging (×1): **to the Inbox** as Aging (race): Priority aging is a named anti-starvation policy in OS scheduling textbooks (e.g. Silberschatz).
+- Algorithms (×1): not an answer: Generic plural, not a named scheduling algorithm.
+- Blocking (×1): not an answer: A task state, not a scheduling algorithm.
+- I/O scheduling (×1): not an answer: A general category, not a named instance.
+- Idle (×1): **to the Inbox** (judge unsure) as Idle (race): Linux has an idle scheduling class (SCHED_IDLE), but the bare name is ambiguous.
+- Job scheduling (×1): not an answer: A general category, not a named algorithm.
+- Kernel preemption (×1): not an answer: A kernel design property, not a scheduling algorithm.
+- Light-weight process (×1): not an answer: A thread-like abstraction, not a scheduler.
+- List scheduling (×1): **to the Inbox** as List scheduling (race): Graham's list scheduling is a named heuristic class in scheduling theory.
+- Live CD (×1): not an answer: A boot medium, not a scheduling algorithm.
+- MVC MVP (×1): not an answer: UI architecture patterns, not scheduling.
+- Makespan (×1): not an answer: A metric for schedules, not an algorithm.
+- Model 2 (×1): not an answer: Not a recognisable scheduling algorithm.
+- Optimal scheduling (×1): not an answer: A goal or general category, not a named algorithm.
+- Resource allocation (×1): not an answer: A general problem area, not a named scheduler.
+- Run queue (×1): not an answer: A data structure, not a scheduling algorithm.
+- Schedule (×1): not an answer: Generic term, not a named algorithm.
+- Scheduler (×1): not an answer: Generic term, not a named algorithm.
+- Scheduling (×1): not an answer: Generic term, not a named algorithm.
+- Scheduling algorithms (×1): not an answer: Generic plural, not a named instance.
+- Scheduling analysis real-time systems (×1): not an answer: A field of analysis, not a named algorithm.
+- Server hog (×1): **to the Inbox** (judge unsure) as Server hog (heisenbug): I do not recognise this as a named scheduler; it may be a joke.
+- Stochastic scheduling (×1): not an answer: A modelling category, not a single named algorithm.
+- Tardiness (×1): not an answer: A metric, not an algorithm.
+- This list may not reflect recent changes (×1): not an answer: Player-typed page text, not a scheduling algorithm.
+- category (×1): not an answer: A generic word, not a named scheduling algorithm.
+- communications systems (×1): not an answer: A broad field, not a named scheduling algorithm.
+- computer (×1): not an answer: A generic word, not a named scheduling algorithm.
+- computing (×1): not an answer: A generic field name, not a scheduling algorithm.
+- context (×1): not an answer: A context switch is an operation, not a named scheduling policy.
+- flows (×1): not an answer: A generic term; it lacks a specific named algorithm.
+- hard disk (×1): not an answer: A hardware device, not a named scheduling algorithm.
+- latency (×1): not an answer: A performance metric, not a scheduling algorithm.
+- managed (×1): not an answer: An adjective with no scheduling meaning.
+- messages (×1): not an answer: A generic word, not a named scheduling algorithm.
+- network packets (×1): not an answer: A data unit that a scheduler serves, not a scheduler.
+- network schedulers (×1): not an answer: A category of schedulers, not a specific named algorithm.
+- nice (×1): not an answer: The Unix nice value is a priority parameter, not a named scheduling algorithm.
+- operating system kernels (×1): not an answer: A category of software, not a scheduling algorithm.
+- paging (×1): not an answer: A memory management technique, not a scheduling algorithm.
+- process (×1): not an answer: A generic term for a running program, not a scheduling algorithm.
+- process schedulers (×1): not an answer: A category of schedulers, not a specific named algorithm.
+- quality-of-service (×1): not an answer: A general concept, not a specific named scheduling algorithm.
+- routers (×1): not an answer: A network device, not a scheduling algorithm.
+- scheduling (×1): not an answer: Restates the prompt's topic rather than naming a specific algorithm.
+- state (×1): not an answer: A generic word, not a named scheduling algorithm.
+- tasks (×1): not an answer: A generic word for the items being scheduled, not an algorithm.
+- thread (×1): not an answer: A unit of execution being scheduled, not a scheduling algorithm.
+- threads (×1): not an answer: A unit of execution being scheduled, not a scheduling algorithm.
+- vkernel (×1): not an answer: DragonFly BSD's virtual kernel is not a scheduling algorithm.

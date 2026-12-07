@@ -1,0 +1,564 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## computer-port · Name a computer port or connector
+- 10BASE2 · ×1
+- 10BASE5 · ×1
+- 13W3 · ×1
+- 16-bit computer · ×1
+- 19-pin [ a ] · ×1
+- 23-pin [ a ] · ×1
+- 25 pin D-SUB male connector diagram and applications · ×1
+- 3Com · ×1
+- 3D model of a UDI connector · ×1
+- 3DO Interactive Multiplayer · ×1
+- 4-40 bolts · ×1
+- 480i · ×1
+- 576i · ×1
+- 6P2C · ×1
+- 8-pin DIN · ×1
+- 8P8C modular connector · ×1
+- 9 pin D-SUB female connector diagram and applications · ×1
+- AES · ×1
+- AES3 · ×1
+- AES59 · ×1
+- AGP · ×1
+- AI · ×1
+- AM4 socket · ×1
+- AMC · ×1
+- APC-7 · ×1
+- AUI · ×1
+- AV Multi · ×1
+- Acorn Archimedes · ×1
+- Adaptor · ×1
+- Add TechSpot · ×1
+- Advent Vega · ×1
+- Amber · ×1
+- Amiga · ×1
+- Amiga video · ×1
+- Amstrad CPC · ×1
+- Analog · ×1
+- Analog audio · ×1
+- Analog audio jack · ×1
+- Analog video connectors · ×1
+- Anderson connector · ×1
+- Apple AudioVision 14 Display · ×1
+- Apple Computer · ×1
+- Apple II · ×1
+- Apple III · ×1
+- Apple IIc · ×1
+- Apple IIe · ×1
+- Apple Inc · ×1
+- Apple Macintosh · ×1
+- Apple's Lightning · ×1
+- Apple-AAUI · ×1
+- Archived · ×1
+- Atari 5200 · ×1
+- Atari 7800 · ×1
+- Atari 8-bit computers · ×1
+- Atari Falcon · ×1
+- Atari Jaguar · ×1
+- Atari ST · ×1
+- Atari STe · ×1
+- Atari Video Computer System · ×1
+- Atari joystick ports · ×1
+- Audio and video · ×1
+- Audio and video connector · ×1
+- Audio and video connectors · ×1
+- Audio and video interfaces and connectors · ×1
+- Audio only · ×1
+- BIOS · ×1
+- BNC connectors · ×1
+- Balanced audio · ×1
+- Balanced audio connectors · ×1
+- Bandwidth · ×1
+- BeBox · ×1
+- Bell 103 · ×1
+- Belling-Lee · ×1
+- Belling-Lee/IEC 169-2 connector · ×1
+- Benchmarks · ×1
+- Best CPUs · ×1
+- Best GPUs · ×1
+- Best Laptops · ×1
+- Best Monitors · ×1
+- Best Mouse · ×1
+- Best PC Games · ×1
+- Best Phones · ×1
+- Best SSD · ×1
+- Best iPads · ×1
+- Binding post · ×1
+- Blu-ray · ×1
+- Blue or magenta · ×1
+- Boeing Black · ×1
+- Breakout box · ×1
+- Bus · ×1
+- C connector · ×1
+- C128 · ×1
+- CD · ×1
+- CECBs · ×1
+- CGA · ×1
+- CPU · ×1
+- Cable · ×1
+- Cannon · ×1
+- Category:Electrical connectors · ×1
+- Central processing unit · ×1
+- Central processing unit Microprocessor · ×1
+- Centronics port · ×1
+- CoaXPress · ×1
+- ColecoVision · ×1
+- Color codes · ×1
+- Comments · ×1
+- Commodore 128 · ×1
+- Commodore 64 · ×1
+- Commodore bus · ×1
+- Component · ×1
+- Component RGB · ×1
+- Component YPbPr · ×1
+- Component connectors · ×1
+- Component video · ×1
+- Composite · ×1
+- Composite connectors · ×1
+- Composite video · ×1
+- Computer case · ×1
+- Computer connectors · ×1
+- Computer display standard · ×1
+- Computer port · ×1
+- Computer port" hardware · ×1
+- Consumer electronics · ×1
+- Controller Area Networks · ×1
+- Creative Labs · ×1
+- Current · ×1
+- D-Sub · ×1
+- D-Subminiature Connectors Explained · ×1
+- D-sub · ×1
+- D-sub 9 Connector Pinout · ×1
+- DA-15 · ×1
+- DA-15 connectors · ×1
+- DA15F · ×1
+- DB-15 · ×1
+- DB-19 · ×1
+- DB-25 connectors · ×1
+- DC-37 · ×1
+- DC-37 connectors · ×1
+- DD-50 connectors · ×1
+- DDC · ×1
+- DE-15 high-density · ×1
+- DE-9 connectors · ×1
+- DIN · ×1
+- DIN 5-pin · ×1
+- DIN Mini-DIN · ×1
+- DIN-style · ×1
+- DIP switches · ×1
+- DMA · ×1
+- DOTW · ×1
+- DVD · ×1
+- DVI Mini-DVI · ×1
+- DVI connectors · ×1
+- DVI port · ×1
+- DVI-A · ×1
+- Data storage · ×1
+- Data storage HDD · ×1
+- Decompilation · ×1
+- Dell · ×1
+- Dell Streak · ×1
+- Digital · ×1
+- Digital Flat Panel · ×1
+- Digital and analog · ×1
+- Digital audio · ×1
+- Digital display connectors · ×1
+- DiiVA · ×1
+- Disk pack · ×1
+- Display Data Channel · ×1
+- DisplayPort cable · ×1
+- DisplayPort connectors · ×1
+- DisplayPort mDP · ×1
+- District Council 37 · ×1
+- Dolby AC-3 · ×1
+- Downloads · ×1
+- Dreamcast · ×1
+- EGA · ×1
+- EIA · ×1
+- Electrical connector · ×1
+- Enterprise and Data Center Standard Form Factor · ×1
+- Ethernet · ×1
+- Ethernet cables · ×1
+- Euroblock · ×1
+- European · ×1
+- Expansion card · ×1
+- Explainers · ×1
+- F-type · ×1
+- FM Towns · ×1
+- FME · ×1
+- Facebook · ×1
+- Fairchild Channel F System II · ×1
+- Family Computer · ×1
+- Fax modem · ×1
+- Features · ×1
+- Female Micro-DVI port · ×1
+- Female port · ×1
+- Flash memory · ×1
+- Flash memory Memory card · ×1
+- Floppy disk · ×1
+- Future PLC · ×1
+- G92 · ×1
+- GPMI · ×1
+- GPU · ×1
+- GR · ×1
+- GR connector · ×1
+- Game controller · ×1
+- GeekPort · ×1
+- General Radio 874 connectors · ×1
+- General-purpose · ×1
+- Genlock · ×1
+- Gigabit Video Interface · ×1
+- Graphics · ×1
+- Graphics card · ×1
+- Graphics card GPU · ×1
+- Graphics tablet · ×1
+- Green · ×1
+- HDBaseT · ×1
+- HDBaseT connectors · ×1
+- HDCP · ×1
+- HDD · ×1
+- HDI-45 · ×1
+- HDMI connectors · ×1
+- HGC · ×1
+- HP · ×1
+- Hardware · ×1
+- Hercules · ×1
+- High definition · ×1
+- High-bandwidth Digital Content Protection · ×1
+- Hirose W.FL · ×1
+- History of computing hardware · ×1
+- Hz · ×1
+- I/O plate · ×1
+- IBM · ×1
+- IBM PC compatibles · ×1
+- IBM compatible · ×1
+- IDC · ×1
+- IP67 · ×1
+- IPX · ×1
+- ISDN · ×1
+- Image · ×1
+- Image scanner · ×1
+- Ingram Micro · ×1
+- Input devices · ×1
+- Insulation displacement · ×1
+- Intel · ×1
+- Interface Ports I/O form PC · ×1
+- Intergraph · ×1
+- International Laser Display Association · ×1
+- JSTOR · ×1
+- JVC · ×1
+- Japan · ×1
+- Jensen Huang · ×1
+- KVM Splitter · ×1
+- KVM switch · ×1
+- Keyboard · ×1
+- Kick harness · ×1
+- LFH · ×1
+- LVDS · ×1
+- LapLink cable · ×1
+- LaserDisc · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Legends of Tech · ×1
+- Lenovo · ×1
+- Light pen · ×1
+- List of computer video standards and connectors pinouts · ×1
+- List of pioneers in computer science · ×1
+- List of video connectors · ×1
+- Load comments… · ×1
+- Login now · ×1
+- M.2 · ×1
+- MDA · ×1
+- MHF · ×1
+- MHV · ×1
+- MIDI · ×1
+- MMCX · ×1
+- MOSFET · ×1
+- MOSFET Power MOSFET · ×1
+- MPU-401 · ×1
+- MSX · ×1
+- Mac Mini · ×1
+- Mac-II · ×1
+- Mac-II / Quadra DA15F · ×1
+- MacBook Air · ×1
+- Machine vision · ×1
+- Macintosh · ×1
+- Macintosh 512K · ×1
+- Macintosh Centris · ×1
+- Macintosh IIci · ×1
+- Malachi Brooks · ×1
+- Male Mini DisplayPort plug · ×1
+- Master System · ×1
+- Medium Attachment Unit · ×1
+- Medium Attachment Units · ×1
+- Mega Drive · ×1
+- Mega Drive/Genesis · ×1
+- Megapixel Display · ×1
+- Memory · ×1
+- Memory RAM · ×1
+- Memory card · ×1
+- Microdot · ×1
+- Microphone · ×1
+- Microprocessor · ×1
+- Minecraft · ×1
+- Mini-UHF · ×1
+- Minijack · ×1
+- Monitor · ×1
+- Monitor Ports · ×1
+- Monitor Screen · ×1
+- Monitors · ×1
+- Most Popular · ×1
+- Motherboard · ×1
+- Motorola · ×1
+- Mouse · ×1
+- Mouse Optical · ×1
+- Multimedia extension connector · ×1
+- Musa · ×1
+- Must Reads · ×1
+- NEC · ×1
+- NGFF · ×1
+- NTSC · ×1
+- NVM Express · ×1
+- NVMe · ×1
+- Name · ×1
+- Network interface controller · ×1
+- New Forum Posts · ×1
+- News Archive · ×1
+- Nick Evanson · ×1
+- Normal density · ×1
+- Obsolete · ×1
+- Old or seldom used EIA GR LEMO 00 Musa · ×1
+- OpenLDI · ×1
+- Optical · ×1
+- Optical disc · ×1
+- Optical disc CD · ×1
+- Optical trackpad · ×1
+- Other · ×1
+- Our promise · ×1
+- Output devices · ×1
+- Outstanding · ×1
+- P&D · ×1
+- PAL · ×1
+- PC Buying Guide · ×1
+- PC Graphics standard overview · ×1
+- PC System Design Guide · ×1
+- PC System Design Guide connectors · ×1
+- PC System Design Guides · ×1
+- PC-88 · ×1
+- PC-98 · ×1
+- PCB · ×1
+- PCI · ×1
+- PCI Express · ×1
+- PDMI · ×1
+- PGC · ×1
+- PS/2 connector · ×1
+- PS3 Firmware · ×1
+- PSU · ×1
+- PanelLink · ×1
+- Parallel ports · ×1
+- Pastel green · ×1
+- Pastel pink · ×1
+- Pinouts by Connector · ×1
+- PlayStation · ×1
+- PlayStation 2 · ×1
+- PlayStation 3 · ×1
+- Plotter · ×1
+- Plug-and-play · ×1
+- Pointing devices · ×1
+- Pointing stick · ×1
+- Popular Apps · ×1
+- Port · ×1
+- Port expander · ×1
+- Ports · ×1
+- Power MOSFET · ×1
+- Power Macintosh G3 · ×1
+- Power supply · ×1
+- Power supply SMPS · ×1
+- Printer · ×1
+- Printer Plotter · ×1
+- Product Finder · ×1
+- Proprietary · ×1
+- QLS · ×1
+- QMA/QN · ×1
+- Quadra · ×1
+- R-BUS · ×1
+- RAM · ×1
+- RCA connectors · ×1
+- RCA jacks · ×1
+- RF connectors · ×1
+- RF modulators · ×1
+- RG-59 · ×1
+- RG-6 · ×1
+- RG58 · ×1
+- RG59 · ×1
+- RG6 · ×1
+- RG62 · ×1
+- RGB · ×1
+- RGBHV · ×1
+- RGBI · ×1
+- RGBS · ×1
+- RGsB · ×1
+- ROM cartridge · ×1
+- RP-SMA · ×1
+- RP-TNC · ×1
+- RS-232 · ×1
+- RS-422 · ×1
+- RSS · ×1
+- RV670 · ×1
+- Rackmount KVM · ×1
+- Radio frequency · ×1
+- Radio spectrum · ×1
+- Raspberry Pi · ×1
+- Refreshable braille display · ×1
+- Related · ×1
+- Removable data storage · ×1
+- Roland · ×1
+- S-VHS · ×1
+- S-Video connectors · ×1
+- S/PDIF · ×1
+- S/PDIF connectors · ×1
+- SCSI · ×1
+- SCSI cables · ×1
+- SCSI ports · ×1
+- SD cards · ×1
+- SECAM · ×1
+- SG-1000 · ×1
+- SHV · ×1
+- SMA · ×1
+- SMB · ×1
+- SMC · ×1
+- SMPS · ×1
+- SO-DIMM · ×1
+- SSD · ×1
+- SSHD · ×1
+- SVGA · ×1
+- Saturn · ×1
+- Screen · ×1
+- Serial digital interface · ×1
+- Serial ports · ×1
+- Shown on a hard-drive dock · ×1
+- Signal standard name · ×1
+- Silicon Graphics · ×1
+- Single-link DVI-D male plug. Dual-link DVI-D male plug · ×1
+- SnapN · ×1
+- Softcam · ×1
+- Software · ×1
+- Sony · ×1
+- Sound Blaster · ×1
+- Sound card · ×1
+- Sound card Sound chip · ×1
+- Sound chip · ×1
+- SpaceWire networks · ×1
+- Speaker spring terminal · ×1
+- Speakers · ×1
+- Standard and device-specific video interfaces pinouts · ×1
+- SubD · ×1
+- Sun · ×1
+- Sun Microsystems · ×1
+- Sun-3 · ×1
+- Super NES · ×1
+- TASCAM · ×1
+- TDIF · ×1
+- TNC · ×1
+- TR4 socket · ×1
+- TRRS connector · ×1
+- TRS · ×1
+- TRS connector · ×1
+- TRS phone connectors · ×1
+- TV Aerial Plug · ×1
+- TV aerial plug · ×1
+- TVicHW32 · ×1
+- Tech Culture · ×1
+- Tech News · ×1
+- Telephone plug · ×1
+- Teletype Model 33 · ×1
+- Television antenna · ×1
+- Terms of Use · ×1
+- The Best · ×1
+- The Best CPUs · ×1
+- The Best GPUs · ×1
+- The Best Phones · ×1
+- This list may not reflect recent changes · ×1
+- Threaded Neill-Concelman connector · ×1
+- Thunderbolt 3 and later · ×1
+- Token Ring · ×1
+- Touchpad · ×1
+- Touchscreen · ×1
+- Trackball · ×1
+- Trending · ×1
+- Trending AI · ×1
+- Triax · ×1
+- Triaxial · ×1
+- Twin BNC · ×1
+- Twin-lead · ×1
+- Twinax · ×1
+- UDI · ×1
+- UHF · ×1
+- UHF / Mini-UHF · ×1
+- USB Cables · ×1
+- USB On-The-Go · ×1
+- USB Ports · ×1
+- USB flash drive · ×1
+- USB revisions · ×1
+- Unified Display Interface · ×1
+- Unified Thread Standard · ×1
+- VCR · ×1
+- VESA Plug and Display · ×1
+- VGA Mini-VGA · ×1
+- VGA connectors · ×1
+- VGA port · ×1
+- VIC-20 · ×1
+- VIVO · ×1
+- VRM · ×1
+- Video · ×1
+- Video and audio · ×1
+- Video only · ×1
+- Video-in video-out · ×1
+- Visual charts · ×1
+- Walkman · ×1
+- Webcam · ×1
+- Webcam Softcam · ×1
+- Wikipedia · ×1
+- Wire wrap · ×1
+- X68000 · ×1
+- XGA · ×1
+- YUV · ×1
+- ZX Interface 2 · ×1
+- ZX Spectrum · ×1
+- baluns · ×1
+- cable · ×1
+- citation needed · ×1
+- computer mouse · ×1
+- current ratings · ×1
+- digital video · ×1
+- discuss · ×1
+- dubious · ×1
+- female RP-SMA · ×1
+- floppy disk · ×1
+- game controller · ×1
+- game ports · ×1
+- graphics tablet · ×1
+- home computers · ×1
+- iPhone 5 · ×1
+- kΩ · ×1
+- laptop · ×1
+- laptops · ×1
+- laser printer · ×1
+- light pen · ×1
+- linear encoders · ×1
+- miniature DIN · ×1
+- patch panels · ×1
+- phone jacks · ×1
+- plug and play · ×1
+- px · ×1
+- ribbon cable · ×1
+- screened cables · ×1
+- serial console · ×1
+- sound card · ×1
+- stereo · ×1
+- superMHL · ×1
+- surface mount · ×1
+- the original · ×1
+- voltage · ×1

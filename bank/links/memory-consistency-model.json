@@ -11,18 +11,18 @@
   "PRAM consistency": "https://en.wikipedia.org/wiki/Consistency_model",
   "RISC-V RVTSO": "https://github.com/riscv/riscv-isa-manual",
   "RISC-V RVWMO": "https://github.com/riscv/riscv-isa-manual",
-  "x86-TSO": "https://en.wikipedia.org/wiki/Memory_ordering",
-  "sequential consistency": "https://en.wikipedia.org/wiki/Sequential_consistency",
-  "strict consistency": "https://en.wikipedia.org/wiki/Consistency_model",
-  "processor consistency": "https://en.wikipedia.org/wiki/Consistency_model",
   "causal memory": "https://en.wikipedia.org/wiki/Causal_consistency",
-  "linearizability": "https://en.wikipedia.org/wiki/Linearizability",
-  "weak ordering": "https://en.wikipedia.org/wiki/Consistency_model",
-  "release-acquire model": "https://en.wikipedia.org/wiki/Consistency_model",
-  "lazy release consistency": "https://en.wikipedia.org/wiki/Consistency_model",
   "lazy caching": "https://en.wikipedia.org/wiki/Consistency_model",
-  "release consistency": "https://en.wikipedia.org/wiki/Consistency_model",
+  "lazy release consistency": "https://en.wikipedia.org/wiki/Consistency_model",
+  "linearizability": "https://en.wikipedia.org/wiki/Linearizability",
   "original Java memory model": "https://en.wikipedia.org/wiki/Java_memory_model",
-  "slow memory": "https://en.wikipedia.org/wiki/Consistency_model"
+  "processor consistency": "https://en.wikipedia.org/wiki/Consistency_model",
+  "release consistency": "https://en.wikipedia.org/wiki/Consistency_model",
+  "release-acquire model": "https://en.wikipedia.org/wiki/Consistency_model",
+  "sequential consistency": "https://en.wikipedia.org/wiki/Sequential_consistency",
+  "slow memory": "https://en.wikipedia.org/wiki/Consistency_model",
+  "strict consistency": "https://en.wikipedia.org/wiki/Consistency_model",
+  "weak ordering": "https://en.wikipedia.org/wiki/Consistency_model",
+  "x86-TSO": "https://en.wikipedia.org/wiki/Memory_ordering"
  }
 }

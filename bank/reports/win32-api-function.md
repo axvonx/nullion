@@ -203,3 +203,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/win32-api-function.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:01 UTC (Sonnet; precision check 8/10, second sample 8/10; flagged (stayed in the Inbox): RtlFindLeastSignificantBit (Native ntdll Rtl export, not a documented Win32 API per the scope; evidence is only the ntdll list.); RtlCompressBuffer (Native ntdll export; the scope excludes ntdll Rtl exports not documented as Windows API. Evidence is only Geoff Chappell's ntdll list.); RtlComputeCrc32 (ntdll native export; the scope spec excludes ntdll exports not documented as Windows API, and the evidence is only Geoff Chappell's listing.); RtlFindLastBackwardRunClear (Native ntdll Rtl export; the spec excludes native ntdll exports that Microsoft does not document as Windows API.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (6): CreateBoundaryDescriptorA -> CreateBoundaryDescriptor, CreateBoundaryDescriptorW -> CreateBoundaryDescriptor, CreateEventA -> CreateEvent, CreateEventW -> CreateEvent, FindFirstFileA -> FindFirstFile, FindFirstFileW -> FindFirstFile.
+- Rejected to design/inbox-rejected/win32-api-function.md: 1808.
+- Left for you in the Inbox: 1036 (1036 unsure, 0 titles to name, 0 clash with a tiered name).

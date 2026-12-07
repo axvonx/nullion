@@ -1,0 +1,820 @@
+{
+ "subkinds": [
+  {
+   "name": "Raspberry Pi family",
+   "answers": [
+    {
+     "name": "Raspberry Pi",
+     "aliases": [
+      "rpi",
+      "raspi",
+      "rasp pi"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Raspberry Pi 4",
+     "aliases": [
+      "rpi4",
+      "raspberry pi 4b",
+      "pi 4"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Raspberry Pi Zero",
+     "aliases": [
+      "pi zero",
+      "rpi zero"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Raspberry Pi Pico",
+     "aliases": [
+      "pico",
+      "rpi pico"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Raspberry Pi 5",
+     "aliases": [
+      "rpi5",
+      "pi 5"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Raspberry Pi 3",
+     "aliases": [
+      "rpi3",
+      "raspberry pi 3b+",
+      "pi 3"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raspberry Pi Compute Module",
+     "aliases": [
+      "compute module",
+      "cm4"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raspberry Pi 400",
+     "aliases": [
+      "pi 400"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raspberry Pi Zero W",
+     "aliases": [
+      "pi zero w",
+      "raspberry pi zero 2 w"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Raspberry Pi 500",
+     "aliases": [
+      "pi 500"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Raspberry Pi Model B",
+     "aliases": [
+      "raspberry pi 1",
+      "pi model b"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Raspberry Pi",
+     "why": "Raspberry Pi boards and related pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Raspberry_Pi",
+     "why": "Model list and generations"
+    }
+   ]
+  },
+  {
+   "name": "Maker and hobbyist ARM boards",
+   "answers": [
+    {
+     "name": "BeagleBone",
+     "aliases": [
+      "beagle bone"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "BeagleBone Black",
+     "aliases": [
+      "bbb",
+      "beaglebone blk"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Orange Pi",
+     "aliases": [
+      "orangepi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Banana Pi",
+     "aliases": [
+      "bananapi",
+      "bpi"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "ODROID",
+     "aliases": [
+      "odroid-xu4",
+      "hardkernel"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "BeagleBoard",
+     "aliases": [
+      "beagle board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Rock Pi",
+     "aliases": [
+      "rockpi",
+      "radxa rock pi"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pine64",
+     "aliases": [
+      "pine 64",
+      "pine a64"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Libre Computer Le Potato",
+     "aliases": [
+      "le potato",
+      "libre computer",
+      "aml-s905x-cc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PocketBeagle",
+     "aliases": [
+      "pocket beagle"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ROCK64",
+     "aliases": [
+      "rock 64"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Cubieboard",
+     "aliases": [
+      "cubie board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NanoPi",
+     "aliases": [
+      "nano pi",
+      "friendlyelec nanopi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Khadas VIM",
+     "aliases": [
+      "vim3",
+      "khadas"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Asus Tinker Board",
+     "aliases": [
+      "tinker board",
+      "tinkerboard"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Single-board computers",
+     "why": "General SBC category"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_single-board_computers",
+     "why": "Comparison table of boards"
+    }
+   ]
+  },
+  {
+   "name": "Arduino boards",
+   "answers": [
+    {
+     "name": "Arduino",
+     "aliases": [
+      "arduino board"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Arduino Uno",
+     "aliases": [
+      "uno",
+      "arduino uno r3"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Arduino Mega",
+     "aliases": [
+      "arduino mega 2560",
+      "mega 2560"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arduino Nano",
+     "aliases": [
+      "nano"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Arduino Leonardo",
+     "aliases": [
+      "leonardo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arduino Due",
+     "aliases": [
+      "due"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arduino Pro Mini",
+     "aliases": [
+      "pro mini"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arduino Zero",
+     "aliases": [
+      "arduino m0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Arduino Yún",
+     "aliases": [
+      "arduino yun",
+      "yun"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arduino Duemilanove",
+     "aliases": [
+      "duemilanove"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arduino Diecimila",
+     "aliases": [
+      "diecimila"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LilyPad Arduino",
+     "aliases": [
+      "lilypad"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arduino Portenta H7",
+     "aliases": [
+      "portenta",
+      "portenta h7"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Arduino",
+     "why": "Arduino boards and related pages"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/List_of_Arduino_boards_and_compatible_systems",
+     "why": "Enumerates Arduino boards"
+    }
+   ]
+  },
+  {
+   "name": "AI and GPU modules",
+   "answers": [
+    {
+     "name": "Jetson Nano",
+     "aliases": [
+      "nvidia jetson nano",
+      "jetson"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Jetson TX2",
+     "aliases": [
+      "nvidia jetson tx2"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jetson Orin",
+     "aliases": [
+      "jetson orin nano",
+      "jetson agx orin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google Coral Dev Board",
+     "aliases": [
+      "coral dev board",
+      "coral board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jetson Xavier",
+     "aliases": [
+      "jetson agx xavier",
+      "xavier nx"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jetson TK1",
+     "aliases": [
+      "jetson tegra k1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jetson TX1",
+     "aliases": [
+      "nvidia jetson tx1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Coral Dev Board Mini",
+     "aliases": [
+      "coral mini"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Single-board computers",
+     "why": "Includes Jetson and Coral boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Nvidia_Jetson",
+     "why": "Jetson module lineup"
+    }
+   ]
+  },
+  {
+   "name": "x86 and industrial single-board computers",
+   "answers": [
+    {
+     "name": "Intel Galileo",
+     "aliases": [
+      "galileo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Intel Edison",
+     "aliases": [
+      "edison"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "LattePanda",
+     "aliases": [
+      "latte panda"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "UP Board",
+     "aliases": [
+      "up squared",
+      "up board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "PC/104",
+     "aliases": [
+      "pc104",
+      "pc/104 board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MinnowBoard",
+     "aliases": [
+      "minnow board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Intel Joule",
+     "aliases": [
+      "joule"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "UDOO x86",
+     "aliases": [
+      "udoo",
+      "udoo x86 ultra"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Single-board computers",
+     "why": "Includes x86 SBCs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/PC/104",
+     "why": "Industrial stackable SBC standard"
+    }
+   ]
+  },
+  {
+   "name": "RISC-V and FPGA-based boards",
+   "answers": [
+    {
+     "name": "HiFive1",
+     "aliases": [
+      "hifive 1",
+      "sifive hifive1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "VisionFive",
+     "aliases": [
+      "visionfive 2",
+      "starfive visionfive"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Milk-V",
+     "aliases": [
+      "milkv",
+      "milk-v duo"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "BeagleV",
+     "aliases": [
+      "beaglev starlight",
+      "beagle-v"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PYNQ-Z1",
+     "aliases": [
+      "pynq z1",
+      "pynq"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "HiFive Unleashed",
+     "aliases": [
+      "hifive unmatched",
+      "hifive unleashed board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sipeed Maix",
+     "aliases": [
+      "maix bit",
+      "maixduino"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Arty A7",
+     "aliases": [
+      "digilent arty",
+      "arty board"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DE10-Nano",
+     "aliases": [
+      "de10 nano",
+      "terasic de10-nano"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Single-board computers",
+     "why": "May include RISC-V boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Comparison_of_single-board_computers",
+     "why": "Lists RISC-V boards"
+    }
+   ]
+  },
+  {
+   "name": "Historical trainer and hobbyist boards",
+   "answers": [
+    {
+     "name": "KIM-1",
+     "aliases": [
+      "kim1",
+      "mos kim-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Altair 8800",
+     "aliases": [
+      "altair"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Apple I",
+     "aliases": [
+      "apple 1",
+      "apple-1"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "SYM-1",
+     "aliases": [
+      "sym1",
+      "synertek sym-1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AIM 65",
+     "aliases": [
+      "aim65",
+      "rockwell aim 65"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dyna-micro",
+     "aliases": [
+      "dynamicro",
+      "dyna micro"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Acorn System 1",
+     "aliases": [
+      "acorn system one"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "SDK-85",
+     "aliases": [
+      "intel sdk-85",
+      "sdk85"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "COSMAC ELF",
+     "aliases": [
+      "elf",
+      "cosmac elf"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "NASCOM 1",
+     "aliases": [
+      "nascom1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MK14",
+     "aliases": [
+      "science of cambridge mk14",
+      "mk-14"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "MEK6800D2",
+     "aliases": [
+      "mek6800d2",
+      "motorola d2 kit"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Heathkit ET-3400",
+     "aliases": [
+      "et-3400",
+      "et3400"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Early microcomputers",
+     "why": "1970s microcomputers and trainers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Single-board computers",
+     "why": "Includes historical SBCs"
+    }
+   ]
+  },
+  {
+   "name": "Other microcontroller development boards",
+   "answers": [
+    {
+     "name": "micro:bit",
+     "aliases": [
+      "microbit",
+      "bbc micro:bit",
+      "micro bit"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Teensy",
+     "aliases": [
+      "teensy 4.0",
+      "teensy 4.1",
+      "pjrc teensy"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ESP32-DevKitC",
+     "aliases": [
+      "esp32 devkit",
+      "esp32 devkitc"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "STM32 Nucleo",
+     "aliases": [
+      "nucleo",
+      "nucleo board"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "NodeMCU",
+     "aliases": [
+      "node mcu",
+      "nodemcu esp8266"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Adafruit Feather",
+     "aliases": [
+      "feather",
+      "feather m0"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "TI LaunchPad",
+     "aliases": [
+      "launchpad",
+      "msp430 launchpad"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Particle Photon",
+     "aliases": [
+      "photon",
+      "particle argon"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Netduino",
+     "aliases": [
+      "netduino plus"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Pyboard",
+     "aliases": [
+      "micropython pyboard"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Seeed XIAO",
+     "aliases": [
+      "xiao",
+      "seeeduino xiao"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Educational hardware",
+     "why": "Includes micro:bit and teaching boards"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Micro_Bit",
+     "why": "micro:bit board page"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

@@ -188,6 +188,10 @@ id: javascript-builtin · domain: languages-tools · status: draft
 - substr | String.prototype.substr (auto)
 - Math.expm1 | expm1 (auto)
 - Math.log1p | log1p (auto)
+- Float64Array (auto)
+- Number.isInteger (auto)
+- String.raw (auto)
+- __proto__ | Object.prototype.__proto__ (auto)
 
 ## Race condition
 - normalize | String.prototype.normalize (auto)
@@ -195,6 +199,8 @@ id: javascript-builtin · domain: languages-tools · status: draft
 - Math.log10 | log10 (auto)
 - Math.log2 | log2 (auto)
 - symmetricDifference | Set.prototype.symmetricDifference (auto)
+- Array.fromAsync (auto)
+- Symbol.asyncIterator (auto)
 
 ## Heisenbug
 - AggregateError (auto)
@@ -321,18 +327,10 @@ id: javascript-builtin · domain: languages-tools · status: draft
 - Reflect.setPrototypeOf (auto)
 - Atomics.add (auto)
 - Atomics.sub (auto)
+- Date.prototype.toGMTString | toGMTString (auto)
+- Object.prototype.__defineGetter__ | __defineGetter__ (auto)
+- Object.prototype.__lookupGetter__ | __lookupGetter__ (auto)
+- Date.prototype.setYear | setYear (auto)
 
 ## Bit Flip
 - blink | String.prototype.blink
-
-## Inbox
-- Float64Array (suggested: leak)
-- Number.isInteger (suggested: leak)
-- Array.fromAsync (suggested: race)
-- String.raw (suggested: leak)
-- Symbol.asyncIterator (suggested: race)
-- __proto__ (suggested: leak)
-- Date.prototype.toGMTString | toGMTString (suggested: heisenbug)
-- Object.prototype.__defineGetter__ | __defineGetter__ (suggested: heisenbug)
-- Object.prototype.__lookupGetter__ | __lookupGetter__ (suggested: heisenbug)
-- Date.prototype.setYear | setYear (suggested: heisenbug)

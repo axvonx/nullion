@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://support.microsoft.com/en-us/office/excel-functions-alphabetical-b3944572-255d-4efb-bb96-c6d90033e188",
+   "why": "Microsoft's official A\u2013Z list of every built-in Excel worksheet function, with category, version marker and short description"
+  },
+  {
+   "url": "https://support.microsoft.com/en-us/excel/excel-functions-by-category",
+   "why": "Microsoft's official list of the same Excel functions, grouped by category; use it to cross-check the alphabetical list"
+  },
+  {
+   "url": "https://support.google.com/docs/table/25273?hl=en",
+   "why": "Google's official Sheets function list: one table of every built-in function, with type/category, name, syntax and description"
+  },
+  {
+   "url": "https://wiki.documentfoundation.org/Documentation/Calc_Functions/List_of_Functions",
+   "why": "The Document Foundation wiki's alphabetical list of all LibreOffice Calc functions (500+); URL from memory, not confirmed by search"
+  },
+  {
+   "url": "https://help.libreoffice.org/latest/en-US/text/scalc/01/04060100.html",
+   "why": "Official LibreOffice Calc Help index 'Functions by Category', which links to each category page listing its functions; URL pattern taken from other-language versions found in search"
+  },
+  {
+   "url": "https://wiki.openoffice.org/wiki/Template:Calc_functions_alpha",
+   "why": "Apache OpenOffice wiki's alphabetical template of all Calc functions, which LibreOffice largely shares; useful fallback for the Calc set"
+  }
+ ]
+}

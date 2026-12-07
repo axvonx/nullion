@@ -14,6 +14,10 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 
 ## Race condition
 - LESS (auto)
+- pqNTRUSign (auto)
+- AIMer | AIMer [ 101 ] (auto)
+- Enhanced pqsigRM (auto)
+- MIRITH | MiRitH [ 85 ] (auto)
 
 ## Heisenbug
 - CROSS (auto)
@@ -27,7 +31,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - RYDE (auto)
 - Mirath (auto)
 - Biscuit (auto)
-- HuFu (auto)
+- HuFu | HuFu by Markku-Juhani O. Saarinen [ 123 ] (auto)
 - SQUIRRELS (auto)
 - FuLeeca (auto)
 - Raccoon (auto)
@@ -38,7 +42,7 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - EagleSign (auto)
 - SOFIA (auto)
 - SLH-DSA | SPHINCS+ | SPHINCS-α | SPHINCS-alpha (auto)
-- UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme | TUOV (auto)
+- UOV | Unbalanced Oil and Vinegar | Unbalanced oil and vinegar scheme | TUOV | PQOV | pqov/pqov@fac2ec1 (auto)
 - MAYO (auto)
 - Rainbow (auto)
 - Picnic (auto)
@@ -66,6 +70,12 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 - MIRA (auto)
 - RankSign (auto)
 - Gui (auto)
+- WalnutDSA (auto)
+- Xifrat1-Sign.I (auto)
+- Limbo (auto)
+- PROV | PROV [ 94 ] (auto)
+- VOX | VOX [ 99 ] (auto)
+- eMLE-Sig 2.0 (auto)
 
 ## Bit Flip
 - SQIsign
@@ -73,8 +83,8 @@ id: post-quantum-signature-scheme · domain: hardware-security-history · status
 
 ## Inbox
 - DRS (suggested: race)
-- WalnutDSA (suggested: heisenbug)
-- Xifrat1-Sign.I (suggested: heisenbug)
 - HFE (suggested: heisenbug)
 - PRISM (suggested: heisenbug)
-- Limbo (suggested: heisenbug)
+- 3WISE | 3WISE by Daniel Smith-Tone [ 90 ] (suggested: race)
+- HuFu [ 75 ] (suggested: race)
+- LMS (Leighton-Micali Signature) | cisco/hash-sigs (suggested: race)

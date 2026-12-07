@@ -1,0 +1,12 @@
+# Rejected from the x86-cpu-feature-flag Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Long mode (suggested: leak) — Long mode is a mode name, explicitly out of scope
+
+## 2026-12-07
+
+- EL2S4 (suggested: heisenbug) — Looks like a hypervisor or vendor ID string, not a feature flag.
+- MBE1C-PC (suggested: heisenbug) — Looks like a hypervisor or vendor ID string, not a feature flag.

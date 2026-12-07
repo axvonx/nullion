@@ -54,3 +54,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/python-stdlib-module.md: 1.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:27 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): ctypes.wintypes.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/python-stdlib-module.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:50 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): encodings, urllib.response, xml.etree.ElementInclude.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/python-stdlib-module.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -14,3 +14,26 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 
 - Pink (suggested: heisenbug) — Not an OS; Pink was an Apple project codename/Taligent, ambiguous namesake.
 - Xbox Series X/S system software (suggested: leak) — Release-specific system software description, not a typeable OS name; Xbox OS family is distinct.
+
+## 2026-12-07
+
+- Serpent OS | SerpaeOS (suggested: heisenbug) — A Linux distribution, which is out of scope.
+- 2.11BSD (suggested: race) — A BSD release, not the family.
+- 2.9BSD (suggested: race) — A BSD release, not the family.
+- 3BSD (suggested: race) — A BSD release, not the family.
+- 4.1c BSD (suggested: race) — A BSD release, not the family.
+- 4.2BSD (suggested: npe) — A BSD release, not the family.
+- 4.3BSD Reno (suggested: leak) — A BSD release, not the family.
+- 4.3BSD Tahoe (suggested: leak) — A BSD release, not the family.
+- 4.3BSD-Alpha (suggested: race) — A BSD pre-release build, not the family.
+- 4BSD (suggested: leak) — A BSD release, not the family.
+- 1BSD | BSD-1 (suggested: race) — A BSD release, not the family.
+- 2BSD | BSD-2 (suggested: race) — A BSD release, not the family.
+- Embedded Linux (suggested: off-by-one) — A usage category of Linux, not a distinct OS.
+- Linux 0.96c (suggested: race) — A Linux version string, not an OS name.
+- Linux 2.6.33.2 (suggested: race) — A Linux version string, not an OS name.
+
+## 2026-12-07
+
+- LCOS (suggested: heisenbug) — Liquid crystal on silicon namesake; not an OS.
+- 386BSD patchkit | the 386BSD patchkit, (suggested: heisenbug) — A patch set for 386BSD, not an OS itself; not a standalone system.

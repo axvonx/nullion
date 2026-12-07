@@ -1,0 +1,117 @@
+# Missed-guess triage: cache-replacement-policy.md (2026-12-06)
+
+## cache-replacement-policy · Name a cache replacement policy
+
+- 1a1a11a (×1): not an answer: Not a recognised cache replacement policy.
+- 3LCache (×1): not an answer: Not a recognised cache replacement policy.
+- 998396M (×1): not an answer: Not a recognised cache replacement policy.
+- ARM (×1): not an answer: A CPU architecture, not a replacement policy.
+- About (×1): not an answer: A website page label, not a replacement policy.
+- Actions (×1): not an answer: A generic word, not a replacement policy.
+- Activity (×1): not an answer: A generic word, not a replacement policy.
+- Belady (×1): **to the Inbox** as Bélády's MIN (leak): Bélády's optimal (MIN) policy evicts the item whose next use is farthest in the future; it is a named, widely taught policy.
+- BeladyCompute (×1): not an answer: Not a recognised cache replacement policy.
+- BeladySize (×1): **to the Inbox** as BeladySize (heisenbug): A size-aware Belady-style policy used in CDN caching research and simulators.
+- Blog (×1): not an answer: A website page label, not a replacement policy.
+- Branches (×1): not an answer: A version-control term, not a replacement policy.
+- Bélády (×1): already added to the Inbox earlier in this run: Bélády's optimal (MIN) policy evicts the item whose next use is farthest in the future; it is a named, widely taught policy.
+- CDNs (×1): not an answer: Content delivery networks, not a replacement policy.
+- CITATION.cff (×1): not an answer: A repository metadata file, not a replacement policy.
+- CMakeLists.txt (×1): not an answer: A build configuration file, not a replacement policy.
+- CONTRIBUTING.md (×1): not an answer: A repository documentation file, not a replacement policy.
+- Cache placement policies (×1): not an answer: Placement, not eviction; not a replacement policy.
+- Cache-oblivious algorithm (×1): not an answer: An algorithm design model, not a replacement policy.
+- Caching algorithm for flash/SSDs (×1): not an answer: A generic category description, not a named policy.
+- Certifications (×1): not an answer: A generic word, not a replacement policy.
+- Changelog (×1): not an answer: A repository file or document, not a replacement policy.
+- Clock2QPlus (×1): **to the Inbox** as Clock2Q+ (heisenbug): A hybrid CLOCK/2Q-style eviction policy from cache research.
+- Code (×1): not an answer: A generic word, not a replacement policy.
+- Community (×1): not an answer: A generic word, not a replacement policy.
+- Contact (×1): not an answer: A website navigation label, not a cache policy.
+- Contributing (×1): not an answer: A repository documentation page, not a cache policy.
+- DeepWiki (×1): not an answer: A documentation website, not a cache policy.
+- Definitions of various cache algorithms (×1): not an answer: A descriptive phrase, not a named policy.
+- Discussions (×1): not an answer: A GitHub navigation label, not a cache policy.
+- Distributed cache (×1): not an answer: A general architecture concept, not a named eviction policy.
+- Docs (×1): not an answer: A generic documentation label, not a cache policy.
+- Documentation (×1): not an answer: A generic documentation label, not a cache policy.
+- Enterprises (×1): not an answer: A website navigation label, not a cache policy.
+- FAQ.md (×1): not an answer: A file name, not a cache policy.
+- FIFO-Merge (×1): **to the Inbox** as FIFO-Merge (heisenbug): A named merging-based FIFO eviction algorithm from the academic caching literature (Yang et al. group).
+- GLCache (×1): **to the Inbox** as GLCache (heisenbug): A named learning-based eviction design for flash caches from FAST 2024.
+- Government (×1): not an answer: A website navigation label, not a cache policy.
+- Healthcare (×1): not an answer: A website navigation label, not a cache policy.
+- Hyperbolic (×1): the model's name 'Hyperbolic caching' is already in the bank: A named eviction policy from Blankstein et al. (2017) for web application caches.
+- I/O (×1): not an answer: A general input/output term, not a cache policy.
+- ICN (×1): not an answer: Information-centric networking, not a cache replacement policy.
+- ISBN (×1): not an answer: A book identifier standard, not a cache policy.
+- ISSN (×1): not an answer: A serial publication identifier standard, not a cache policy.
+- Insights (×1): not an answer: A website navigation label, not a cache policy.
+- Integrations (×1): not an answer: A website navigation label, not a cache policy.
+- Intel (×1): not an answer: A company name, not a cache policy.
+- LCCN (×1): not an answer: A Library of Congress identifier, not a cache policy.
+- LICENSE (×1): not an answer: A file name, not a cache policy.
+- LIRS caching algorithm (×1): the model's name 'LIRS' is already in the bank: Low Inter-reference Recency Set, a named replacement policy from Jiang and Zhang (2002).
+- LRU-Prob (×1): not an answer: Not a recognized named replacement policy in the cache literature.
+- Learning augmented algorithms (×1): not an answer: A general algorithm design paradigm, not a named eviction policy.
+- Linux (×1): not an answer: An operating system, not a cache replacement policy.
+- Manufacturing (×1): not an answer: Not a computing term for a cache policy.
+- Merlin (×1): not an answer: Not a cache replacement policy.
+- Mithril (×1): not an answer: Not a recognized cache replacement policy.
+- NOTICE (×1): not an answer: Not a cache replacement policy.
+- Name (×1): not an answer: Not a cache replacement policy.
+- Node.js (×1): not an answer: A JavaScript runtime, not a cache replacement policy.
+- Nonprofits (×1): not an answer: Not a computing term.
+- Notifications (×1): not an answer: Not a cache replacement policy.
+- OBL (×1): not an answer: Not a recognized named cache replacement policy.
+- OCLC (×1): not an answer: A library cooperative organization, not a cache policy.
+- OL (×1): not an answer: Not a recognized cache replacement policy.
+- OPT (×1): **to the Inbox** as OPT (leak): Belady's optimal offline policy, which evicts the item whose next use is farthest in the future; also called MIN.
+- OS/390 (×1): not an answer: An IBM mainframe operating system, not a cache policy.
+- PG (×1): not an answer: Usually shorthand for PostgreSQL, not a cache policy.
+- POSIX (×1): not an answer: A family of OS interface standards, not a cache policy.
+- Page replacement algorithm (×1): not an answer: A generic category, not a named policy.
+- Partners (×1): not an answer: Not a computing term for a cache policy.
+- PrefixSim (×1): not an answer: Not a recognized cache replacement policy.
+- Pricing (×1): not an answer: Not a cache replacement policy.
+- Print (×1): not an answer: Not a cache replacement policy.
+- Privacy (×1): not an answer: Not a cache replacement policy.
+- Probabilistic (×1): not an answer: A generic adjective, not a named policy.
+- Projects (×1): not an answer: A generic word, not a cache replacement policy.
+- PyMimircache (×1): not an answer: A Python cache-analysis toolkit, not a replacement policy.
+- Python (×1): not an answer: A programming language, not a cache replacement policy.
+- QD-LP (×1): **to the Inbox** as QD-LP (heisenbug): Quick Demotion with Lazy Promotion, an eviction approach from a 2023 caching paper by Yang et al.
+- README (×1): not an answer: A documentation filename, not a cache policy.
+- README.md (×1): not an answer: A documentation filename, not a cache policy.
+- RandomTwo (×1): not an answer: Not a recognised named cache replacement policy.
+- Readme (×1): not an answer: A documentation filename, not a cache policy.
+- Reload (×1): not an answer: A generic term, not a cache replacement policy.
+- S2CID (×1): not an answer: A Semantic Scholar corpus identifier, not a cache policy.
+- S4-FIFO (×1): not an answer: Unsure it is a named policy; the known variant is S3-FIFO.
+- SECURITY.md (×1): not an answer: A repository filename, not a cache policy.
+- Security (×1): not an answer: A generic term, not a cache replacement policy.
+- Startups (×1): not an answer: A business term, not a cache replacement policy.
+- Status (×1): not an answer: A generic word, not a cache replacement policy.
+- Tags (×1): not an answer: A generic word, not a cache replacement policy.
+- Terms (×1): not an answer: A generic word, not a cache replacement policy.
+- Training (×1): not an answer: A generic word, not a cache replacement policy.
+- TwoQ (×1): the model's name '2Q' is already in the bank: 2Q is a named cache replacement policy from Johnson and Shasha (1994).
+- VAX (×1): not an answer: A computer architecture, not a named replacement policy.
+- arithmetic shift operators (×1): not an answer: A bitwise operation, not a cache policy.
+- cache (×1): not an answer: The general concept, not a named policy.
+- cmake (×1): not an answer: A build tool, not a cache policy.
+- data (×1): not an answer: A generic word, not a cache policy.
+- data/ (×1): not an answer: A directory path, not a cache policy.
+- doc (×1): not an answer: A documentation file or word, not a cache replacement policy.
+- example (×1): not an answer: A generic word, not a cache replacement policy.
+- github (×1): not an answer: A code hosting platform, not a cache replacement policy.
+- lcp (×1): not an answer: Refers to Largest Contentful Paint or longest common prefix, neither of which is a cache replacement policy.
+- libCacheSim (×1): not an answer: A cache simulation library, not a replacement policy.
+- object-oriented programming (×1): not an answer: A programming paradigm, unrelated to cache replacement.
+- redis (×1): not an answer: A caching software product; it offers eviction policies but is not itself a policy.
+- scripts (×1): not an answer: A generic word, not a cache replacement policy.
+- test (×1): not an answer: A generic word, not a cache replacement policy.
+- the theoretically optimal page replacement algorithm (×1): the model's name "Bélády's MIN" is **in the Inbox only: still rejected in play**: Bélády's optimal algorithm (OPT/MIN) is a named page replacement policy that evicts the page used furthest in the future, and few players would name it.
+- traceConv (×1): not an answer: A trace conversion utility associated with libCacheSim, not a replacement policy.
+- trunk (×1): not an answer: A version control branch term, not a cache replacement policy.
+- vscode (×1): not an answer: A code editor, not a cache replacement policy.

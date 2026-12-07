@@ -1,0 +1,14 @@
+# Authority discovery: hardware-description-language (Name a hardware description language)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Hardware_description_language: head 14/14, bank 35/60, 481 list items. Wikipedia article with sections listing HDLs for digital circuit design, including HDLs embedded in Haskell, Scala and Python (Chisel, Clash, MyHDL, SpinalHDL a
+  - new to the bank (examples): List of free and open-source EDA software, Property Specification Language, Rosetta-lang, Architecture description, Data exchange, Knowledge representation, Markup, Modeling, Query, Shading, Specification, Stylesheet, Transformation, Category:Lists of computer languages, Category:Lists of programming languages, List of programming languages by type, ASIC, SoC, CPLD, EPLD
+- ★ candidate https://github.com/drom/awesome-hdl: head 14/14, bank 26/60, 250 list items. Maintained list of HDL projects grouped by host language, including embedded HDLs such as Chisel, MyHDL, Bluespec, Clash and Handel-C
+  - new to the bank (examples): Training, Certifications, Integrations, Startups, Nonprofits, Manufacturing, Government, Blog, Partners, Changelog, Pricing, awesome-hdl, Code, Actions, Projects, Insights, Yosys, treadle, CλaSH, sv2v
+- ★ candidate https://hdl.github.io/awesome/items: head 13/14, bank 13/60, 145 list items. Combined index of HDL design and verification items, merged from drom/awesome-hdl, fukatani/awesome-hdl and other lists
+  - new to the bank (examples): Categories, Tags, Boards, About, pyVHDLParser, Arachne-pnr, Axion-HDL, Boolector, Calyx, Cascade, Circt, CircuitGraph, Coriolis, ecpprog, eda-twiki, edalize, Embench, fphdl, fritzing, fujprog
+- ★ candidate https://en.wikipedia.org/wiki/Category:Hardware_description_languages: head 11/14, bank 24/60, 45 list items. Wikipedia category that indexes about 41 articles, one for each named HDL
+  - new to the bank (examples): System description languages, Hardware description language, Averest, C to HDL, Delta delay, Embedded C++, Esterel, Flow to HDL, IEEE 1164, Lustre, Numeric std, Open Verification Library, Register transfer notation, Ruby, SIGNAL, Hardware description languages, Hardware verification languages, This list may not reflect recent changes
+- ★ candidate https://github.com/emanueledelsozzo/awesome-fpga-programming: head 11/14, bank 14/60, 222 list items. List of languages for programming FPGAs, including HDLs, high-level synthesis tools and DSLs, with SpinalHDL among them
+- · https://github.com/fukatani/awesome-hdl: head 6/14, bank 4/60, 116 list items. List of HDLs and HDL libraries sorted by host language

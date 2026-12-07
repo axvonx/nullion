@@ -1,0 +1,578 @@
+# Missed-guess triage: xr-headset.md (2026-12-06)
+
+## xr-headset · Name a VR or AR headset
+
+- 3D interaction (×1): not an answer: A general interaction concept, not a headset product line.
+- 3DoF (×1): not an answer: A tracking term (three degrees of freedom), not a product line.
+- 3Glasses Blubur S2 (×1): not an answer: Names an individual model, which is excluded, and the spelling does not match any known product.
+- 3Glasses X1 (×1): not an answer: Names an individual model rather than a product line.
+- 3S (×1): not an answer: Not a recognised headset product line.
+- 6DoF (×1): not an answer: A tracking term (six degrees of freedom), not a product line.
+- A-Frame (×1): not an answer: A web framework for VR content, which is software rather than a headset.
+- AI-retrieved source (×1): not an answer: Not a product of any kind.
+- AMOLED (×1): not an answer: A display panel technology, not a head-worn headset line.
+- ANTVR Cyclop (×1): not an answer: Unsure whether this is a product line or an individual model, so marked false.
+- AR technology (×1): not an answer: A general technology category, not a named product line.
+- ARCore (×1): not an answer: Google's AR software platform, not a headset.
+- ARKit (×1): not an answer: Apple's AR software framework, not a headset.
+- ARToolKit (×1): not an answer: An AR software toolkit, not a headset.
+- About review dates (×1): not an answer: Not a product of any kind.
+- Additional features (×1): not an answer: Not a product of any kind.
+- AjnaLens AjnaXR (×1): not an answer: Unsure whether this names a product line or an individual model, so marked false.
+- Alcatel Vision (×1): not an answer: Unsure whether this is a real headset product line, so marked false.
+- All-in-one (×1): not an answer: A generic description of a headset type, not a named product line.
+- All-in-one Panel (×1): not an answer: A display or PC form-factor term, not a named headset line.
+- AltspaceVR (×1): not an answer: A social VR platform, which is software rather than a headset.
+- Amazon Echo Frames (×1): not an answer: Audio smart glasses without a display, so not AR or VR headsets.
+- Android XR (×1): not an answer: An operating platform for XR devices, which is software rather than a headset line.
+- Apple (×1): not an answer: A company name, not a headset product line.
+- Apple Inc (×1): not an answer: A company name, not a headset product line.
+- Apple M2 (×1): not an answer: M2 is an Apple chip, not a headset.
+- Apple Vision Pro M5 (×1): not an answer: This names a specific revision of the Vision Pro, and versions are excluded.
+- Appliances (×1): not an answer: Generic term, not a headset.
+- Arcade cabinet (×1): not an answer: Arcade machine, not a head-worn display.
+- Arpara AIO 5K (×1): not an answer: A specific model name, not a product line.
+- Arpara Tethered 5K (×1): not an answer: A specific model name, not a product line.
+- Ashish Sharma (×1): not an answer: A person's name, not a headset.
+- Asus HC102 [ 62 ] (×1): not an answer: A specific Asus model with a stray citation marker, not a product line.
+- Audio technology (×1): not an answer: Generic field, not a headset.
+- Augmented reality (×1): not an answer: A technology category, not a named product line.
+- Australia (×1): not an answer: A country, not a headset.
+- Avatar (×1): not an answer: A film or generic term, not a headset line.
+- Avegant Glyph (×1): **to the Inbox** as Avegant Glyph (race): A named head-worn personal display product line from Avegant.
+- Aviator (×1): not an answer: No known headset product line by this name.
+- Ballistic (×1): not an answer: Generic word, not a headset.
+- Beijing (×1): not an answer: A city, not a headset.
+- Belay (×1): not an answer: Generic word, not a headset.
+- Bifocals (×1): not an answer: Eyeglasses type, not a named VR or AR product line.
+- Bigscreen Beyond 2 (×1): not an answer: A specific version of the Bigscreen Beyond line, and versions are excluded.
+- Bigscreen Beyond 2e (×1): not an answer: A specific version of the Bigscreen Beyond line, and versions are excluded.
+- Bionic contact lens (×1): not an answer: A concept, not a head-worn headset.
+- Blade PC (×1): not an answer: A cloud PC service, not a headset.
+- Blade server (×1): not an answer: A server hardware type, not a headset.
+- Blinder (×1): not an answer: Generic word, not a headset.
+- Blindfold (×1): not an answer: Generic object, not a headset.
+- Blindfold Blinder (×1): not an answer: No known VR or AR headset by this name.
+- Blinker (×1): not an answer: Not a VR or AR headset; it is a turn signal or a generic term.
+- Bluetooth (×1): not an answer: A wireless protocol, not a headset.
+- Boom (×1): not an answer: Not a VR or AR headset.
+- Brilliant Labs (×1): **to the Inbox** as Brilliant Labs (race): Brilliant Labs makes the Frame open-source AR glasses, a named head-worn product line.
+- Brother Industries (×1): not an answer: A company name, not a named headset product line (its AR glasses are AiRScouter).
+- Browline (×1): not an answer: An eyeglass frame style, not a VR or AR headset product line.
+- Bug-eye (×1): not an answer: An eyeglass frame style, not a VR or AR headset.
+- Business Insider (×1): not an answer: A news publication, not a headset.
+- By size (×1): not an answer: Not a VR or AR headset.
+- By use (×1): not an answer: Not a VR or AR headset.
+- ByteDance (×1): not an answer: A company name; its Pico headsets are the product line, not ByteDance itself.
+- CV1 (×1): not an answer: A specific Oculus Rift model, which the prompt excludes.
+- Calculator (×1): not an answer: Not a VR or AR headset.
+- Calculator watch (×1): not an answer: A wristwatch, not a headset.
+- California (×1): not an answer: A U.S. state, not a headset.
+- Camera (×1): not an answer: Not a VR or AR headset.
+- Camera filter (×1): not an answer: A lens accessory, not a headset.
+- Canon (×1): not an answer: A company name; its MREAL headsets are the product line, not Canon itself.
+- Cat eye (×1): not an answer: An eyeglass frame style, not a headset.
+- Category (×1): not an answer: Not a VR or AR headset.
+- Category:VR Headsets (×1): not an answer: A wiki category page, not a product line.
+- Chicken (×1): not an answer: Not a VR or AR headset.
+- Cloudbook (×1): not an answer: Not a VR or AR headset.
+- Collabora (×1): not an answer: A software company, not a headset product line.
+- Columbus (×1): not an answer: Not a head-worn VR or AR headset product line.
+- Commons (×1): not an answer: Not a headset product line.
+- Companies (×1): not an answer: A generic word, not a headset product line.
+- Compare VR headsets (×1): not an answer: A phrase, not a named product line.
+- Computer sizes (×1): not an answer: Not a headset product line.
+- Computers (×1): not an answer: A generic word, not a headset product line.
+- Concepts (×1): not an answer: A generic word, not a headset product line.
+- Constellation (×1): not an answer: Oculus's optical tracking system, not a headset.
+- Contact (×1): not an answer: A generic word, not a headset product line.
+- Crescent Bay (×1): not an answer: A single prototype model codename, not a product line.
+- CrowdOptic (×1): not an answer: A crowd analytics company, not a headset.
+- CryEngine (×1): not an answer: A game engine, not a headset.
+- Crystal Cove (×1): not an answer: A single prototype model codename, not a product line.
+- Curiosity Rover (×1): not an answer: A Mars rover, not a headset.
+- Current (×1): not an answer: A generic word, not a headset product line.
+- Cyberith Virtualizer (×1): not an answer: A locomotion treadmill device, not a headset.
+- D11 Conference (×1): not an answer: A conference, not a headset.
+- DPVR P1 Pro (×1): not an answer: An individual model within the DPVR P1 line, and only product lines count.
+- DPVR P1 Pro 4K (×1): not an answer: An individual model version, and only product lines count.
+- DPVR P1 Pro Light (×1): not an answer: An individual model version, and only product lines count.
+- DPVR P1 Ultra 4K (×1): not an answer: An individual model version, and only product lines count.
+- Dark adaptor (×1): not an answer: Not a headset product line.
+- David Datuna (×1): not an answer: A person, not a headset.
+- DecaGear 1 (×1): not an answer: No known VR or AR headset line by this name.
+- Deepoon VR E3 [ 50 ] (×1): not an answer: An individual model with a stray citation marker, and only product lines count.
+- Deskside (×1): not an answer: Describes a computer form factor, not a head-worn display.
+- Desktop (×1): not an answer: Generic computing term, not a headset product line.
+- Desktop Deskside (×1): not an answer: Computer form-factor terms, not a headset product line.
+- Deutsche Telekom (×1): not an answer: Telecom company, not a headset product line.
+- Device (×1): not an answer: Generic term, not a named product line.
+- Devices (×1): not an answer: Generic term, not a named product line.
+- Digital wristwatch (×1): not an answer: A wearable watch, not a head-worn device.
+- Directional tracking (×1): not an answer: A tracking technique, not a headset product line.
+- Diskless node (×1): not an answer: A networking term, not a headset product line.
+- Display (×1): not an answer: Generic term, not a named product line.
+- Display elements (×1): not an answer: Generic term, not a named product line.
+- Display technology (×1): not an answer: Generic term, not a named product line.
+- Doggles (×1): not an answer: Unsure of any headset product line by this name.
+- Douglas Engelbart (×1): not an answer: A person, not a headset product line.
+- E-reader (×1): not an answer: A non-head-worn display.
+- Electronic organizer (×1): not an answer: A handheld personal device, not a headset.
+- Embedded system (×1): not an answer: Generic computing term, not a headset product line.
+- Epiphany Eyewear (×1): not an answer: Unsure whether this is a named AR eyewear product line rather than just a company.
+- Epson (×1): not an answer: A company name; its headset line is Moverio, which is not what was typed.
+- Evernote (×1): not an answer: A note-taking software product, not a headset.
+- Everysight (×1): not an answer: A company name, not a named product line.
+- Everysight Raptor (×1): not an answer: An individual model, which the prompt excludes.
+- Extended reality (×1): not an answer: A umbrella term, not a named product line.
+- Eye tracking (×1): not an answer: A technique, not a headset product line.
+- EyeTaps (×1): the model's name 'EyeTap' is already in the bank: Steve Mann's EyeTap is a named head-worn mediated-reality device line, though very obscure.
+- Eyepatch (×1): not an answer: Not a known VR or AR headset product line.
+- FS5i (×1): not an answer: Not a known VR or AR headset product line; unsure.
+- FaceTime (×1): not an answer: Apple video-calling software, not a headset product line.
+- FaceTime for visionOS (×1): not an answer: Software for Apple Vision Pro, not a headset product line.
+- Facebook (×1): not an answer: A company, not a headset product line; its headsets are sold as Meta Quest or Oculus.
+- Facebook Reality Labs (×1): not an answer: A research division, not a headset product line.
+- Facial motion capture (×1): not an answer: A technique, not a headset product line.
+- Fatal Vision (×1): not an answer: Not a known VR or AR headset product line.
+- Feature (×1): not an answer: Generic word, not a headset product line.
+- Field of view [ 2 ] (×1): not an answer: A display specification, not a headset product line.
+- Figment VR (×1): not an answer: A VR experience or app, not a headset product line.
+- Finger/hand tracking (×1): not an answer: An input feature, not a headset product line.
+- Fitness tracker (×1): not an answer: A wearable category, not a VR or AR headset.
+- Foggles (×1): not an answer: Not a known VR or AR headset product line; unsure.
+- Foldable (×1): not an answer: Generic word, not a headset product line.
+- Former (×1): not an answer: Generic word, not a headset product line.
+- Forrester Research (×1): not an answer: A market research firm, not a headset product line.
+- Fove 0 [ 41 ] (×1): the model's name 'FOVE' is **in the Inbox only: still rejected in play**: FOVE is an eye-tracking VR headset line; the FOVE 0 is one model in it.
+- Foveated rendering (×1): not an answer: A rendering technique, not a headset product line.
+- Frame interpolation (×1): not an answer: A video technique, not a headset product line.
+- Fujitsu FMVHDS1 (×1): not an answer: A specific model number, and unsure it is a real headset line.
+- GI (×1): not an answer: Abbreviation with no headset meaning.
+- GPS (×1): not an answer: A navigation system, not a headset product line.
+- GPS navigation devices (×1): not an answer: A device category, not a headset product line.
+- GPS tracking unit (×1): not an answer: A device category, not a headset product line.
+- GPS watches (×1): not an answer: Watches are not head-worn VR or AR devices.
+- Games (×1): not an answer: A generic category of software, not a headset product line.
+- Gaming (×1): not an answer: A generic activity, not a headset product line.
+- Gary G. Howell (×1): not an answer: A person's name, not a headset product line.
+- General (×1): not an answer: Not a named headset product line.
+- Gentle Monster (×1): not an answer: A fashion eyewear brand that collaborated on Google Glass frames, not a VR or AR headset product line itself.
+- Gesture recognition (×1): not an answer: A technique, not a headset product line.
+- Godot (×1): not an answer: A game engine, not a headset.
+- Godot Engine (×1): not an answer: A game engine, not a headset.
+- Goggles (×1): not an answer: A generic word, not a named product line.
+- Golden-i Infinity (×1): the model's name 'Golden-i' is already in the bank: Golden-i is a head-worn AR product line, and Infinity is a model within it.
+- Golden-i headsets (×1): the model's name 'Golden-i' is already in the bank: Golden-i is a head-worn AR product line.
+- Google (×1): not an answer: A company name, not a specific product line.
+- Google Daydream View (×1): the model's name 'Google Daydream' is already in the bank: Daydream was Google's VR headset product line, and Daydream View is a model within it.
+- Google Glasses (×1): the model's name 'Google Glass' is already in the bank: Google Glass is a well-known head-worn AR glasses product line.
+- Graphing (×1): not an answer: A generic activity, not a headset product line.
+- Grid (×1): not an answer: Not a named headset product line.
+- Groucho (×1): not an answer: A joke reference to novelty glasses, not a headset product line.
+- HP Reverb G1 (×1): the model's name 'HP Reverb' is already in the bank: HP Reverb is a VR headset product line, and G1 is a model within it.
+- HP WMR headset [ 56 ] (×1): **to the Inbox** as Windows Mixed Reality (race): HP made Windows Mixed Reality headsets, which form a named mixed-reality product line.
+- HTC (×1): not an answer: A company name, not a specific product line.
+- HTC Vive Flow [ 151 ] (×1): the model's name 'HTC Vive' is already in the bank: Vive Flow is a model in the HTC Vive headset product line, which most players would name.
+- HTC Vive Focus 3 (×1): the model's name 'HTC Vive Focus' is already in the bank: Vive Focus is a standalone VR headset product line, and Focus 3 is a model within it.
+- HTC Vive Focus Plus (×1): the model's name 'HTC Vive Focus' is already in the bank: Vive Focus is a standalone VR headset product line, and Focus Plus is a model within it.
+- HTC Vive Focus Vision (×1): the model's name 'HTC Vive Focus' is already in the bank: Vive Focus is a standalone VR headset product line, and Focus Vision is a model within it.
+- HTC Vive Focus [ 134 ] (×1): the model's name 'HTC Vive Focus' is already in the bank: Vive Focus is a named HTC standalone VR headset line; the bracketed citation artifact is ignored.
+- HTC Vive Pro Eye (×1): not an answer: Vive Pro Eye is an individual model within the Vive Pro line, which is excluded.
+- HTC Vive Pro [ 65 ] (×1): the model's name 'HTC Vive Pro' is **in the Inbox only: still rejected in play**: Vive Pro is a named HTC PC VR headset line; the bracketed citation artifact is ignored.
+- HTC Vive [ 19 ] (×1): the model's name 'HTC Vive' is already in the bank: HTC Vive is a well-known named PC VR headset line; the bracketed citation artifact is ignored.
+- Handheld (×1): not an answer: A generic device category, not a head-worn headset line.
+- Handheld computer (×1): not an answer: A generic device category, not a head-worn headset line.
+- Handheld game console (×1): not an answer: A generic device category, not a head-worn headset line.
+- Haptic suit (×1): not an answer: A body-worn haptic accessory, not a head-worn headset.
+- Head tracking (×1): not an answer: A technique, not a headset product line.
+- Head-mounted display (×1): not an answer: A generic category term, not a named product line.
+- Head-up display (×1): not an answer: A generic display category, not a head-worn headset line.
+- Headset (×1): not an answer: A generic category term, not a named product line.
+- Hikky (×1): not an answer: Unsure whether this is a real named headset line.
+- Home (×1): not an answer: Not a headset product line.
+- Home console (×1): not an answer: A generic device category, not a head-worn headset line.
+- Home server (×1): not an answer: Not a headset product line.
+- Horizon Worlds (×1): not an answer: A social VR platform and software, not a headset.
+- Horn-rimmed (×1): not an answer: A frame style, not a named product line.
+- Huawei VR 2 (×1): not an answer: Appears to be an individual model; the Huawei VR Glass line is the product line, and this is unverified.
+- Huawei VR Glass 6DoF (×1): not an answer: A version of the Huawei VR Glass line, which is excluded.
+- IQIYI Qiyu 3 (×1): not an answer: An individual model within the iQIYI Qiyu line, which is excluded.
+- IQIYI Qiyu MIX (×1): not an answer: An individual model within the iQIYI Qiyu line, which is excluded.
+- Immersion (×1): not an answer: A generic term, not a named headset line.
+- Impression Pi (×1): not an answer: Unsure whether this is a real named headset line.
+- Included input device (×1): not an answer: A generic description, not a headset product line.
+- Industrial (×1): not an answer: A generic adjective, not a named headset product line.
+- Information appliance (×1): not an answer: A generic computing concept, not a headset.
+- Input Devices (×1): not an answer: A generic category of hardware, not a headset product line.
+- Inside-out tracking (×1): not an answer: A tracking technique, not a product line.
+- Intel (×1): not an answer: A company name; its Vaunt glasses were never a named headset line.
+- Intelligent terminal (×1): not an answer: A generic term for a computer terminal, not a headset.
+- Interactive art (×1): not an answer: An art form, not a headset.
+- Interactive kiosk (×1): not an answer: A public terminal, not a headset.
+- Internet appliance (×1): not an answer: A generic device category, not a headset.
+- IonVR (×1): not an answer: No known VR headset product line by this name.
+- Ivan Sutherland (×1): not an answer: A person who built early head-mounted displays, not a product line.
+- JSTOR (×1): not an answer: A digital academic library, unrelated to headsets.
+- Jaipur (×1): not an answer: A city in India, unrelated to headsets.
+- Jetpack Compose XR (×1): not an answer: A software UI toolkit, and software is excluded.
+- Kaiser (×1): not an answer: No known headset product line by this name.
+- Khronos Group (×1): not an answer: A standards consortium, not a headset.
+- Konica Minolta (×1): not an answer: A company with no named headset product line.
+- Kopin (×1): not an answer: A company making microdisplays; it is not a named headset product line.
+- LCD (×1): not an answer: A display technology, not a headset.
+- LEDs (×1): not an answer: A light component, not a headset.
+- Laptop (×1): not an answer: A computer type, not a headset.
+- Large (×1): not an answer: A generic adjective, not a headset.
+- Las Vegas (×1): not an answer: A city, unrelated to headsets.
+- Leap Motion (×1): not an answer: A hand-tracking company whose products are not head-worn headsets.
+- Lenovo Explorer [ 57 ] (×1): the model's name 'Lenovo Explorer' is **in the Inbox only: still rejected in play**: A named Windows Mixed Reality headset line from Lenovo; the bracketed citation is stripped.
+- Lenovo Legion VR700 (×1): not an answer: Not a recognised headset product line; it is at most an individual model name.
+- Lenovo Mirage VR S3 (×1): not an answer: A specific Lenovo Mirage model, and the prompt excludes individual models.
+- Lenovo ThinkReality VRX (×1): not an answer: A specific ThinkReality model, not the product line itself.
+- Lensless (×1): not an answer: A display or imaging term, not a headset product line.
+- LiDAR (×1): not an answer: A depth-sensing technology, not a headset.
+- Liquid Image (×1): not an answer: Unsure of any named headset line by this company.
+- List of HTC Vive games (×1): not an answer: A list of software, not a headset product line.
+- List of virtual reality headsets (×1): not an answer: A Wikipedia-style list, not a named product line.
+- Looxcie (×1): not an answer: A head-worn camera maker, not a VR or AR headset line.
+- Lorgnette (×1): not an answer: Hand-held opera glasses, not a VR or AR headset.
+- Lorgnette Opera (×1): not an answer: Opera glasses, not a VR or AR headset.
+- Lucien Engelen (×1): not an answer: A person, not a product.
+- MRG2.2 (×1): not an answer: Unsure of any named headset line matching this.
+- MWC (×1): not an answer: Mobile World Congress, a trade show, not a headset.
+- Magic Leap [ 53 ] (×1): the model's name 'Magic Leap' is already in the bank: Magic Leap is a named AR headset line (Magic Leap One, Magic Leap 2); the bracketed citation is stray text.
+- Main (×1): not an answer: A generic word, not a headset.
+- Mainframe (×1): not an answer: A computer class, not a headset.
+- Maker Faire (×1): not an answer: A maker event, not a headset.
+- Medion Erazer X1000 (×1): not an answer: A Medion gaming PC or laptop model, not a headset.
+- Meganesuper Co (×1): not an answer: An eyewear retailer, not a headset line.
+- Melbourne (×1): not an answer: A city, not a headset.
+- Meta (×1): not an answer: The company name, not a headset product line.
+- Meta 1 (×1): **to the Inbox** as Meta 1 (race): Meta 1 was a historical AR headset developer kit from Meta Company.
+- Meta Horizon OS (×1): not an answer: Operating system software, not a headset.
+- Meta Platforms (×1): not an answer: The parent company, not a product line.
+- Meta Quest 2 (×1): not an answer: A specific Quest model, and the prompt excludes individual models and versions.
+- Meta Quest 3 3S (×1): not an answer: A specific Quest model, and the prompt excludes individual models and versions.
+- Meta Quest Pro [ 154 ] (×1): not an answer: A specific Quest model with a stray citation marker, and the prompt excludes individual models.
+- Meta Spatial SDK (×1): not an answer: A software development kit, which the prompt excludes.
+- Meta VR Glasses (×1): not an answer: Not a named product line; it is a generic description.
+- Metaverse (×1): not an answer: A concept, not a headset.
+- Metaverse Avatar (×1): not an answer: A concept, not a headset.
+- Micro (×1): not an answer: Not a headset or a named product.
+- Microconsole (×1): not an answer: Not a headset; it is a generic term.
+- Microcontroller (×1): not an answer: A chip type, not a headset.
+- Microserver (×1): not an answer: A server form factor, not a headset.
+- Microsoft (×1): not an answer: A company, not a named headset product line.
+- Microsoft Corporation (×1): not an answer: A company, not a named headset product line.
+- Microsoft HoloLens 2 (×1): not an answer: A specific HoloLens model, and the prompt excludes individual models and versions.
+- Midrange (×1): not an answer: A computing class term, not a headset.
+- Mini (×1): not an answer: Not a headset or a named product.
+- Mini PC (×1): not an answer: A computer form factor, not a headset.
+- Minisuper (×1): not an answer: A computer class term, not a headset.
+- Mirrored (×1): not an answer: A display mode, not a headset.
+- Mixed reality (×1): not an answer: A category, not a named product line.
+- Mobile (×1): not an answer: Not a headset or a named product.
+- Mobile data terminal (×1): not an answer: A vehicle or industrial device, not a headset.
+- Mobile phone (×1): not an answer: A phone, not a head-worn display.
+- Mobile phone Camera (×1): not an answer: A phone camera, not a head-worn display.
+- Mobile workstation (×1): not an answer: A laptop class, not a headset.
+- Modal VR [ 120 ] (×1): not an answer: Not a recognised VR or AR headset product line.
+- Monocle (×1): not an answer: Not a recognised VR or AR headset product line.
+- Move (×1): not an answer: PlayStation Move is a motion controller, not a headset.
+- NBA (×1): not an answer: A sports league, not a headset.
+- NVIS nVisor SX [ 4 ] (×1): **to the Inbox** as NVIS nVisor SX (race): nVisor SX is a named NVIS head-mounted display family used for VR and AR simulation.
+- NVIS nVisor SX111 [ 5 ] (×1): not an answer: A single model within a product line, not the line itself.
+- NVIS nVisor SX60 (×1): not an answer: A single model within a product line, not the line itself.
+- Name (×1): not an answer: Not a product name.
+- Nano (×1): not an answer: Not a recognised VR or AR headset product line.
+- NeosVR (×1): not an answer: A social VR software platform, not a headset.
+- Netbook (×1): not an answer: A small laptop category, not a headset.
+- Niantic (×1): not an answer: A game company, not a headset product line.
+- Niantic Spatial (×1): not an answer: A spatial computing software company, not a headset product line.
+- Night-vision (×1): not an answer: A type of optics, not a VR or AR headset product line.
+- Nokia (×1): not an answer: A company name, not a headset product line.
+- Nokia OZO (×1): not an answer: A VR camera, not a head-worn display.
+- Nolo Sonic (×1): not an answer: A tracking system rather than a headset.
+- Nolo Sonic 2 (×1): not an answer: A tracking system rather than a headset.
+- Nolo X1 (×1): not an answer: A single model designation, and not confidently a recognised headset line.
+- Notebook (×1): not an answer: A laptop category, not a headset.
+- Nvidia Jetson TX2 (×1): not an answer: A compute module, not a headset.
+- OLED (×1): not an answer: A display technology, not a headset.
+- Oakley (×1): not an answer: An eyewear brand, not a VR or AR headset product line.
+- Objective-C (×1): not an answer: A programming language.
+- Oculus (×1): **to the Inbox** as Oculus (off-by-one): Oculus is a well-known VR headset product line, including Rift and Quest.
+- Oculus Go [ 136 ] (×1): the model's name 'Oculus Go' is already in the bank: A standalone head-worn VR headset from Oculus, part of its named product line.
+- Oculus Mobile (×1): not an answer: Refers to the mobile VR software platform, not a headset product line.
+- Oculus Mobile SDK (×1): not an answer: A software development kit, not a headset.
+- Oculus PC (×1): not an answer: Refers to the PC VR software platform, not a headset product line.
+- Oculus PC SDK (×1): not an answer: A software development kit, not a headset.
+- Oculus Quest 2 (×1): not an answer: An individual model within the Quest line, which the prompt excludes.
+- Oculus Rift CV1 [ 19 ] (×1): not an answer: An individual model within the Rift line, which the prompt excludes.
+- Oculus Santa Cruz (×1): not an answer: An internal prototype codename, not a named product line.
+- Oculus Touch (×1): not an answer: A controller, which the prompt excludes.
+- Oculus/Meta Quest 2 (×1): not an answer: An individual model within the Quest line, which the prompt excludes.
+- Olympus (×1): not an answer: Ambiguous: the company is known for cameras, and its head-worn Eye-Trek display is not what this guess names.
+- Omnidirectional camera (×1): not an answer: A type of camera, not a headset.
+- Open Source Virtual Reality (×1): **to the Inbox** as OSVR (Open Source Virtual Reality) (leak): Razer's OSVR ecosystem included a named head-worn VR headset line (the OSVR HDK).
+- OpenVR (×1): not an answer: A software API, not a headset.
+- OpenXR (×1): not an answer: A software standard, not a headset.
+- Opera (×1): not an answer: A web browser, not a headset.
+- Optical design (×1): not an answer: A general field of optics, not a headset.
+- Optical see-through head-mounted display (×1): not an answer: A generic category, not a named product line.
+- Orion (×1): **to the Inbox** as Orion (race): Meta's named Orion AR glasses prototype, a head-worn AR device.
+- Other (×1): not an answer: Not a product name.
+- Others (×1): not an answer: Not a product name.
+- PC (×1): not an answer: A general computing platform, not a headset.
+- PC-Powered VR (×1): not an answer: A generic category, not a named product line.
+- PS4 (×1): not an answer: A games console, not a headset.
+- PS5 (×1): not an answer: A games console, not a headset.
+- Palmtop PC (×1): not an answer: A generic class of small computer, not a head-worn VR or AR headset line.
+- Pancake lens (×1): not an answer: An optical component design, not a headset product line.
+- Panel (×1): not an answer: A generic display term, not a headset product line.
+- Peripherals (×1): not an answer: A generic category of accessories, not a headset product line.
+- Personal (×1): not an answer: Too vague to name any headset product line.
+- Personal Personal super (×1): not an answer: Not a recognised product name or headset line.
+- Personal super (×1): not an answer: Not a recognised product name or headset line.
+- Pervasive game (×1): not an answer: A genre of game design, not a headset product line.
+- Phablet (×1): not an answer: A device category for large phones, not a headset.
+- Philips Scuba (×1): not an answer: No known Philips VR or AR headset line by this name.
+- Photography (×1): not an answer: A discipline, not a headset product line.
+- Pico 4 Pro (×1): not an answer: An individual model within the Pico 4 line, which the prompt excludes.
+- Pico 4 Ultra (×1): not an answer: An individual model within the Pico line, which the prompt excludes.
+- Pico 4 Ultra Enterprise (×1): not an answer: An enterprise variant of a single Pico model, which the prompt excludes.
+- Pico G2 (×1): not an answer: An individual model within the Pico line, which the prompt excludes.
+- Pico G2 4K (×1): not an answer: A variant of an individual Pico model, which the prompt excludes.
+- Pico G2 4K Enterprise (×1): not an answer: An enterprise variant of an individual Pico model, which the prompt excludes.
+- Pico G3 (×1): not an answer: An individual model within the Pico line, which the prompt excludes.
+- Pico Neo 3 Pro (×1): not an answer: An individual model within the Pico Neo line, which the prompt excludes.
+- Pico Neo CV (×1): not an answer: An individual model within the Pico Neo line, which the prompt excludes.
+- Pico Space Pro (×1): not an answer: Not a confirmed headset, and a model name would be excluded anyway.
+- Pimax 4K (×1): not an answer: An individual model within the Pimax line, which the prompt excludes.
+- Pimax 4K [ 44 ] [ 45 ] (×1): not an answer: Same individual Pimax model with citation markers, which the prompt excludes.
+- Pimax 5K Plus (×1): not an answer: An individual model within the Pimax line, which the prompt excludes.
+- Pimax 5K Plus [ 78 ] (×1): not an answer: Same individual Pimax model with citation marker, which the prompt excludes.
+- Pimax 5K Super (×1): not an answer: Individual model of the Pimax line, not a product line.
+- Pimax 8K X (×1): not an answer: Individual model of the Pimax line, not a product line.
+- Pimax 8K [ 87 ] (×1): not an answer: Citation artifact pointing at a model, not a product line name.
+- Pimax Crystal Light (×1): not an answer: Version of the Pimax Crystal line, not the line itself.
+- Pimax Crystal Pro (×1): not an answer: Version of the Pimax Crystal line, not the line itself.
+- Pimax Crystal Super (×1): not an answer: Version of the Pimax Crystal line, not the line itself.
+- Pimax Dream Air (×1): not an answer: Individual model of the Pimax line, not a product line.
+- Pimax Dream Air SE (×1): not an answer: Version of the Dream Air model, not a product line.
+- Pimax Portal QLED View (×1): not an answer: Specific version of the Pimax Portal line, not the line itself.
+- Pimax Portal View (×1): not an answer: Specific version of the Pimax Portal line, not the line itself.
+- Pince-nez (×1): not an answer: Generic term for eyeglasses, not a named headset product.
+- Pinhole (×1): not an answer: Optical concept, not a named headset product.
+- Pizza box (×1): not an answer: Computer chassis form factor, not a headset.
+- Platform (×1): not an answer: Generic term, not a named headset product.
+- PlayStation 4 (×1): not an answer: Game console, not a head-worn display.
+- PlayStation 5 (×1): not an answer: Game console, not a head-worn display.
+- PlayStation Camera (×1): not an answer: Accessory camera, not a headset.
+- PlayStation Move (×1): not an answer: Motion controller, which is excluded.
+- PlayStation VR [ 36 ] (×1): the model's name 'PlayStation VR' is already in the bank: Real VR headset product line for PlayStation; the bracketed citation is a typing artifact.
+- PlayStation VR2 [ 118 ] (×1): the model's name 'PlayStation VR2' is already in the bank: Real VR headset product line for PlayStation; the bracketed citation is a typing artifact.
+- Plug (×1): not an answer: Generic word, not a headset.
+- Pocket (×1): not an answer: Generic word, not a named headset product.
+- Portable (×1): not an answer: Generic adjective, not a headset.
+- Portable data terminal (×1): not an answer: Generic device category, not a head-worn display.
+- Portable media player (×1): not an answer: Generic device category, not a head-worn display.
+- Portals Technology (×1): not an answer: Not a recognized VR or AR headset product line; unsure it exists.
+- Pose tracking (×1): not an answer: A tracking technique, not a headset product line.
+- Product (×1): not an answer: Generic word, not a named product line.
+- Programmable (×1): not an answer: Generic adjective, not a named product line.
+- Project Haean glasses (×1): **to the Inbox** as Project Haean (race): Samsung's named AR glasses project, a head-worn AR product line.
+- Public (×1): not an answer: Generic word, not a named product line.
+- QWR VRone (×1): not an answer: Unsure whether this VR headset line is real and documented.
+- QWR VRone 4K (×1): not an answer: Individual model or version, not a product line.
+- QWR VRone PC (×1): not an answer: Individual model or version, not a product line.
+- QWR VRone Pro (×1): not an answer: Individual model or version, not a product line.
+- Qualcomm Snapdragon (×1): not an answer: A chipset platform, not a headset product line.
+- Quantified self (×1): not an answer: A self-tracking concept, not a headset.
+- Rack (×1): not an answer: Generic hardware term, not a headset.
+- Rack Blade server (×1): not an answer: Server hardware, not a headset.
+- Ray-Ban (×1): not an answer: An eyewear brand rather than a named headset product line.
+- Ray-Ban Stories (×1): not an answer: Smart glasses with cameras and audio but no AR or VR display.
+- Razer Hydra (×1): not an answer: A motion controller, not a head-worn display.
+- Razer OSVR (×1): **to the Inbox** as Razer OSVR (leak): Razer-backed Open Source Virtual Reality line of VR headsets (HDK).
+- Razer OSVR HDK 1.4 (×1): not an answer: Individual model or version, not a product line.
+- Razer OSVR HDK 2 [ 29 ] (×1): not an answer: Individual model or version, with a stray footnote marker.
+- Reality Labs (×1): not an answer: Meta's division, not a headset product line.
+- RealityKit (×1): not an answer: Apple software framework, not a headset.
+- Rec Room (×1): not an answer: Social VR software, not a headset.
+- Resolution (×1): not an answer: Generic display term, not a headset.
+- Resonite (×1): not an answer: Social VR software, not a headset.
+- Rich client (×1): not an answer: A software architecture term, not a headset product line.
+- Rimless (×1): not an answer: A glasses frame style, not a named VR or AR product line.
+- Rokoko (×1): not an answer: Known for motion-capture suits and gloves, not head-worn headsets.
+- Room-scale (×1): not an answer: A VR tracking term, not a product line.
+- Rugged (×1): not an answer: A generic adjective, not a product line.
+- Rugged smartphone (×1): not an answer: A phone category, not a headset.
+- S&box (×1): not an answer: A game engine and sandbox project, not a headset.
+- Safety features (×1): not an answer: A generic phrase, not a product.
+- Samsung (×1): not an answer: A company name, not a named headset product line.
+- Samsung Electronics (×1): not an answer: A company name, not a named headset product line.
+- Samsung Odyssey [ 58 ] (×1): the model's name 'Samsung Odyssey' is already in the bank: Samsung's Windows Mixed Reality headset line; the bracketed number is a citation artifact.
+- Samsung Odyssey+ [ 76 ] (×1): not an answer: Odyssey+ is an individual model within the Odyssey line, which the rules exclude.
+- Sansar (×1): not an answer: Linden Lab's VR social platform, which is software rather than a headset.
+- Scientific (×1): not an answer: A generic adjective, not a product.
+- Scissors (×1): not an answer: An everyday tool, not a headset.
+- Screen-door effect (×1): not an answer: A VR display artifact, not a product.
+- Sensorium (×1): not an answer: I could not confirm it as a named headset product line.
+- Server (×1): not an answer: A generic computing term, not a headset.
+- Server Home server (×1): not an answer: A generic computing term, not a headset.
+- Shooting (×1): not an answer: A generic activity or game genre, not a product.
+- Shutter (×1): not an answer: A camera or display technique term, not a product line.
+- Shutter system (×1): not an answer: A display technique, not a product line.
+- Siftable (×1): not an answer: Tangible computing blocks, not a headset.
+- Simula One (×1): not an answer: I could not verify it as a named headset product line.
+- Simulation hypothesis (×1): not an answer: A philosophical idea, not a product.
+- Simulator (×1): not an answer: A generic term for simulation software or systems, not a named head-worn headset product line.
+- Sinespace (×1): not an answer: A social VR platform, which is software rather than a headset product line.
+- Single-board (×1): not an answer: A generic hardware category with no connection to head-worn displays.
+- Singularity University (×1): not an answer: An educational organization, not a headset product line.
+- Six degrees of freedom (×1): not an answer: A tracking concept, not a named product line.
+- SixthSense (×1): not an answer: A research project for a neck-worn gestural interface, not a head-worn headset product line.
+- Skyworth Pancake 1 (×1): not an answer: A specific individual VR headset model, and the rules exclude individual models.
+- Skyworth Pancake 1Pro (×1): not an answer: A specific individual VR headset model, and the rules exclude individual models.
+- Skyworth W1 (×1): not an answer: A specific individual AR glasses model, and the rules exclude individual models.
+- Skyworth W1 Pro (×1): not an answer: A specific individual AR glasses model, and the rules exclude individual models.
+- Small World Social (×1): not an answer: A social VR platform, which is software rather than a headset product line.
+- Small form factor (×1): not an answer: A generic hardware form-factor term, not a named headset product line.
+- Smart (×1): not an answer: Too vague to identify any named headset product line.
+- Smart TV (×1): not an answer: A non-head-worn display, which the rules exclude.
+- Smart band (×1): not an answer: A wrist-worn fitness device, not a head-worn display.
+- Smart glass (×1): not an answer: A generic category term for smart glasses, not a named product line.
+- Smart ring (×1): not an answer: A finger-worn wearable, not a head-worn display.
+- Smart speaker (×1): not an answer: An audio device, not a head-worn display.
+- Smartbook (×1): not an answer: A laptop-style device category, not a head-worn display.
+- Smartdust (×1): not an answer: A term for tiny sensor motes, not a head-worn display.
+- Smartglasses (×1): not an answer: A generic category term for smart glasses, not a named product line.
+- Smartphone (×1): not an answer: A handheld device, not a head-worn display.
+- Smartphone Foldable (×1): not an answer: A foldable handheld phone category, not a head-worn display.
+- Smartwatch (×1): not an answer: A wrist-worn device, not a head-worn display.
+- Snap Inc (×1): not an answer: A company name, not a headset product line, though its Spectacles product line would qualify.
+- Snapdragon XR2 Gen 2 (×1): not an answer: This is a Qualcomm chipset used in headsets, not a headset product line.
+- Snooker (×1): not an answer: Snooker is a cue sport and has nothing to do with headsets.
+- Snow (×1): not an answer: Snow is not a headset or a product line.
+- Software (×1): not an answer: Software is a general category, and the prompt excludes software.
+- Solar viewer (×1): not an answer: Solar viewers are eclipse-viewing glasses, not VR or AR headsets.
+- Somnium VR1 (×1): not an answer: This is an individual model name from Somnium, and the prompt excludes individual models.
+- Sony (×1): not an answer: Sony is a manufacturer, not a named headset product line.
+- Sony PUD-J5A (×1): not an answer: This looks like an individual model number, which the prompt excludes.
+- Sony SRH-S1 (×1): not an answer: This is an individual model number and not a VR or AR headset product line.
+- Source 2 (×1): not an answer: Source 2 is a game engine, not a headset.
+- Spatial audio (×1): not an answer: Spatial audio is an audio technique, not a headset.
+- Spatial computing (×1): not an answer: Spatial computing is a general concept, not a named product line.
+- Speech recognition (×1): not an answer: Speech recognition is a technology, not a headset.
+- Sportwatch (×1): not an answer: A sports watch is not a head-worn display.
+- Standalone VR (×1): not an answer: Standalone VR is a category of headset, not a named product line.
+- StarBreeze StarVR (×1): the model's name 'StarVR' is **in the Inbox only: still rejected in play**: StarVR is a real line of high-end VR headsets from StarBreeze, which is the company behind it.
+- Static (×1): not an answer: Static is not a headset or a product line.
+- Steam (×1): not an answer: Steam is Valve's storefront and platform, not a headset product line.
+- SteamOS (×1): not an answer: SteamOS is an operating system, and the prompt excludes software.
+- SteamVR (×1): not an answer: SteamVR is Valve's VR software platform, and the prompt excludes software.
+- SteamVR Tracking (×1): not an answer: SteamVR Tracking is a tracking technology, not a headset product line.
+- Steve Mann (×1): not an answer: Steve Mann is a person, a wearable-computing pioneer, not a product line.
+- Stick PC (×1): not an answer: A stick PC is a compact computer form factor, not a headset.
+- Subnotebook (×1): not an answer: A subnotebook is a laptop category, not a headset.
+- Subnotebook Netbook (×1): not an answer: This is a laptop category, not a headset.
+- Sulon Q (×1): **to the Inbox** as Sulon Q (race): Sulon Q is a standalone head-worn AR/VR headset product line from Sulon Technologies.
+- Sunglasses (×1): not an answer: A generic word for eyewear, not a named VR or AR headset product line.
+- Super (×1): not an answer: Not a named headset; it is an incomplete or generic word.
+- Super AMOLED (×1): not an answer: A display panel technology, not a head-worn headset.
+- Supermini (×1): not an answer: Not a recognised VR or AR headset product line.
+- Surface (×1): not an answer: Microsoft's Surface line is tablets and PCs, not head-worn headsets.
+- Swedish (×1): not an answer: A language or nationality, not a headset.
+- Synesthesia (×1): not an answer: A perceptual phenomenon, and the related software is not a headset.
+- Tablet (×1): not an answer: A generic device category, not a named headset.
+- Tabletop (×1): not an answer: A generic term for a table-based display or game, not a headset.
+- TabletopKit (×1): not an answer: Apple's software framework, not a headset.
+- Takara HMD Dynovisor (×1): **to the Inbox** as Takara Dynovisor (heisenbug): Takara Dynovisor was a historical Japanese head-mounted display product line from the 1990s.
+- Technical Illusions (×1): not an answer: This is a company name, not a headset product line; its headset was castAR.
+- Technologies (×1): not an answer: A generic word, not a named headset.
+- Technology (×1): not an answer: A generic word, not a named headset.
+- Telepresence (×1): not an answer: A general concept, not a named headset product line.
+- The Sword of Damocles (×1): **to the Inbox** as The Sword of Damocles (race): Sutherland's 1968 head-mounted display, a named historical head-worn VR/AR device.
+- Thin client (×1): not an answer: A computing architecture term, not a headset.
+- This list may not reflect recent changes (×1): not an answer: A phrase, not a headset.
+- Time Magazine (×1): not an answer: A publication, not a headset.
+- Total resolution (×1): not an answer: A display specification term, not a headset.
+- Touchpad (×1): not an answer: An input device, not a headset.
+- Tower (×1): not an answer: A generic computer form factor, not a headset.
+- Tracking device (×1): not an answer: A generic term for a tracker, not a named headset.
+- Tracking technology (×1): not an answer: A generic technology category, not a named headset.
+- Transhumanism (×1): not an answer: A philosophical movement, not a headset.
+- Trifocals (×1): not an answer: Eyeglasses for vision correction, not a VR or AR product.
+- Type (×1): not an answer: Not a headset or product line.
+- Ultra-mobile PC (×1): not an answer: A class of small computers, not a head-worn display.
+- Ultraleap (×1): not an answer: A hand-tracking company whose products are not head-worn headsets.
+- Unity (×1): not an answer: A game engine, which is software.
+- Unreal Engine (×1): not an answer: A game engine, which is software.
+- Unreleased (×1): not an answer: Not a product name.
+- Upside down (×1): not an answer: Not a product name.
+- VIVED (×1): not an answer: Not a recognised VR or AR headset product line; unsure.
+- VR headset (×1): not an answer: A generic category, not a named product line.
+- VR photography (×1): not an answer: A practice, not a headset.
+- VR-1 (×1): not an answer: Ambiguous and an individual model name (Varjo VR-1), not a product line.
+- VR2 (×1): not an answer: Refers to PlayStation VR2, a version of a product line rather than a product line itself.
+- VRChat (×1): not an answer: A social VR software platform, not a headset.
+- VRgineers VRHero 5K (×1): not an answer: An individual headset model, not a product line.
+- VRgineers XTAL (×1): **to the Inbox** as VRgineers XTAL (race): A named VRgineers headset product line, though few players would recall it.
+- VRgineers XTAL 3 (×1): not an answer: A version of the XTAL line, which the rules exclude.
+- VTime XR (×1): not an answer: Not a recognised headset product line; unsure.
+- VTuber (×1): not an answer: A type of virtual streamer, not a headset.
+- Valve (×1): not an answer: A company, not a headset product line; its headset is the Index.
+- Valve Corporation (×1): not an answer: A company, not a headset product line.
+- Varjo Aero [ 85 ] (×1): not an answer: An individual headset model, not a product line.
+- Varjo VR-1 [ 83 ] (×1): not an answer: An individual headset model, not a product line.
+- Varjo VR-2 (×1): not an answer: An individual headset model or version, not a product line.
+- Varjo VR-3 [ 117 ] (×1): not an answer: Names an individual Varjo model (VR-3), and the bracketed number is not part of a product name.
+- Vergence Labs (×1): not an answer: Known for camera eyewear rather than a named VR or AR headset line, and I am unsure of its headset products.
+- Video game console (×1): not an answer: A generic category of device, not a head-worn headset.
+- Virtual Reality (×1): not an answer: A general technology concept, not a named product line.
+- Virtual Research V8 (×1): not an answer: Names a single model (V8) from the Virtual Research V-series, not a product line.
+- Virtual fixture (×1): not an answer: A teleoperation concept, not a headset.
+- Virtual graffiti (×1): not an answer: Not a headset product.
+- Virtual i-O i-glasses! (×1): **to the Inbox** as i-glasses (leak): The i-glasses line from Virtual i-O is a head-worn VR display product line.
+- Virtual reality (×1): not an answer: A general technology concept, not a named product line.
+- Virtual reality game (×1): not an answer: A software category, not a headset.
+- Virtual reality headset (×1): not an answer: A generic device category, not a named product line.
+- Virtual reality headset companies (×1): not an answer: A plural category of companies, not a named product line.
+- Virtual reality headsets (×1): not an answer: A generic device category, not a named product line.
+- Virtual retinal display (×1): not an answer: A display technology, not a named headset product line.
+- Virtual world (×1): not an answer: A software or social concept, not a headset.
+- VirtualLink (×1): not an answer: A USB-C video and power connector standard, not a headset.
+- Virtuality 1000CS (×1): **to the Inbox** as Virtuality 1000 (race): Virtuality 1000 is a 1990s VR headset product line from Virtuality Group, and 1000CS is one of its variants.
+- Virtuix Omni (×1): not an answer: An omnidirectional treadmill for VR, not a head-worn headset.
+- Visette (×1): not an answer: I do not recognise this as a named VR or AR headset line.
+- Vivo Vision (×1): **to the Inbox** as vivo Vision (race): vivo Vision is a mixed-reality headset announced by vivo in 2025.
+- Vuzix [ 54 ] (×1): the model's name 'Vuzix' is already in the bank: Vuzix is a known maker of AR smart glasses and headsets, and the bracketed number is not part of the name.
+- Wayfarer (×1): not an answer: Known as a sunglasses model, not a VR or AR headset line.
+- Wearable (×1): not an answer: A generic category, not a named product line.
+- Wearable computer (×1): not an answer: A generic device category, not a named product line.
+- Wearable technology (×1): not an answer: A broad technology category, not a named product line.
+- Wearality Sky (×1): **to the Inbox** as Wearality Sky (race): Wearality Sky is a named head-worn VR/AR optical headset product line.
+- WebXR (×1): not an answer: WebXR is a web software API, not a headset.
+- Welding (×1): not an answer: Welding is a metalworking process, not a headset.
+- West Virginia (×1): not an answer: West Virginia is a U.S. state.
+- Wi-Fi (×1): not an answer: Wi-Fi is a wireless networking standard, not a headset.
+- Windows 11 (×1): not an answer: Windows 11 is an operating system, not a headset.
+- Windows Holographic (×1): not an answer: Windows Holographic is a software platform, not a headset product line.
+- Windows Mixed Reality (×1): not an answer: Windows Mixed Reality is a software platform, not a headset product line.
+- Windsor (×1): not an answer: Windsor is a place name, not a headset.
+- Wired glove (×1): not an answer: A wired glove is an input device, not a head-worn display.
+- Wireless sensor network (×1): not an answer: A wireless sensor network is a networking concept, not a headset.
+- Wizdish ROVR (×1): not an answer: Unsure whether this is a recognized headset product line.
+- Workstation (×1): not an answer: A workstation is a computer class, not a headset.
+- Woxter Neo VR100 (×1): not an answer: This is an individual model, not a named product line.
+- X-ray (×1): not an answer: X-ray is a type of radiation or imaging, not a headset.
+- Xbox SmartGlass (×1): not an answer: Xbox SmartGlass is companion software, not a headset.
+- Xiaomi (×1): not an answer: Xiaomi is a company name, not a headset product line.
+- Xiaomi Mi VR (×1): **to the Inbox** as Xiaomi Mi VR (race): Xiaomi Mi VR is a named line of VR headsets.
+- Z800 3DVisor (×1): **to the Inbox** as eMagin Z800 3DVisor (heisenbug): The eMagin Z800 3DVisor is a named head-worn display product line.
+- Zeiss (×1): not an answer: Zeiss is a company name, not a headset product line.
+- Zhengzhou (×1): not an answer: Zhengzhou is a city, not a headset.
+- eMagin (×1): not an answer: eMagin is a display component company, not a headset product line.
+- tooz technologies GmbH (×1): not an answer: This is a company name, not a headset product line.
+- visionOS (×1): not an answer: visionOS is an operating system, not a headset.

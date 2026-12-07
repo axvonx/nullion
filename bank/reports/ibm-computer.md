@@ -428,3 +428,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): ThinkPad T43, IBM Deep Thunder, Cyclops64, IBM z16, IBM LinuxONE, IBM RP3.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/ibm-computer.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

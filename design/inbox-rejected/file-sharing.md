@@ -1,0 +1,39 @@
+# Rejected from the file-sharing Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Demonoid (suggested: race) — Demonoid is a torrent tracker site, not a client or network.
+- EZTV (suggested: leak) — EZTV is a torrent distribution group/site, not a client or protocol.
+- ExtraTorrent (suggested: race) — ExtraTorrent is a torrent indexing site, not a client or protocol.
+- Fast Extension | Fast extensions (suggested: heisenbug) — Fast Extension is a BitTorrent protocol extension, a protocol message/config feature.
+- Magnet Links | Magnet (suggested: npe) — Magnet links are a URI scheme, a generic term, not a network or client.
+- Magnet URI (suggested: npe) — Magnet URI is a link format, a generic term.
+- Nyaa Torrents (suggested: leak) — Nyaa Torrents is a torrent indexing site, not a client or protocol.
+- OpenBitTorrent (suggested: race) — OpenBitTorrent is a public tracker, a per-instance tracker.
+- The Pirate Bay (suggested: npe) — The Pirate Bay is a torrent index site, not a client or protocol.
+- Usenet (suggested: leak) — Usenet is a client-server newsgroup network, not P2P file-sharing; out of scope.
+- WebRTC (suggested: leak) — WebRTC is a browser real-time communication API, not a file-sharing network or client.
+- What.CD (suggested: race) — What.CD was a private tracker website, a per-instance tracker, not a protocol or client.
+
+## 2026-12-07
+
+- FlashGet (suggested: leak) — Download manager, not a P2P network or file-sharing client primarily.
+- 1337x (suggested: leak) — 1337x is a torrent index website, not a network or client.
+- BEP 18 (suggested: heisenbug) — BEP spec number, not a network or program.
+- BEP 28 (suggested: heisenbug) — BEP spec number, not a network or program.
+- BEP 36 (suggested: heisenbug) — BEP spec number, not a network or program.
+- DCC (suggested: leak) — DCC is an IRC direct client-to-client feature; ambiguous generic term.
+- Free Download Manager (suggested: leak) — Download manager with torrent support, not a P2P network.
+- GetRight Webseeding spec (suggested: heisenbug) — A web seeding spec, not a network or program.
+- HTTP/FTP web seeding for BitTorrent | HTTP/FTP WebSeeding Method for BitTorrent (suggested: race) — Web seeding extension spec, not a network or program.
+- Local Peer Discovery (suggested: race) — Peer discovery feature, not a network or program.
+- Magnet URI scheme (suggested: leak) — URI scheme, not a network or program.
+- Oink's Pink Palace (suggested: heisenbug) — Private tracker community, a per-instance site, not a network or client.
+- Open Music Model (suggested: race) — A licensing/data model concept, not a network or program.
+- Stream Torrents (suggested: race) — Malformed fragment of a feature name.
+- PeerTube | Video watching sites 123Movies PeerTube Putlocker (suggested: race) — Mangled line; PeerTube is video hosting, not file sharing.
+- eTree (suggested: race) — Music-trading community site, not a network or client.
+- sig2dat (suggested: heisenbug) — Utility tool for eDonkey signatures, not a network or client.
+- T411 (suggested: race) — T411 was a private tracker website, not a network or client.

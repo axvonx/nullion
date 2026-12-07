@@ -1,0 +1,379 @@
+# Missed-guess triage: frontend-ui-library.md (2026-12-06)
+
+## frontend-ui-library · Name a front-end UI library
+
+- A-Frame (×1): not an answer: A JavaScript framework for WebVR/AR 3D scenes, not a UI library for building interfaces.
+- AIDA/Web (×1): not an answer: A Smalltalk-based server-side web framework, not JavaScript.
+- ASP.NET Core (×1): not an answer: A server-side .NET web framework, not JavaScript.
+- ActionScript (×1): not an answer: Adobe's scripting language for Flash, not a JavaScript library.
+- Ada (×1): not an answer: A programming language, not a UI library.
+- Adobe (×1): not an answer: A company, not a library or framework.
+- Ajax (×1): not an answer: A web technique for asynchronous requests, not a named library.
+- Ajax framework (×1): not an answer: A generic category, not a specific named framework.
+- Ajax frameworks (×1): not an answer: A generic category, not a specific named framework.
+- Analog (×1): **to the Inbox** as Analog (heisenbug): AnalogJS is a meta-framework for building Angular web apps in the browser.
+- Android (×1): not an answer: A mobile operating system, not a browser UI library.
+- AnyChart (×1): not an answer: A JavaScript charting library, not a general UI library.
+- Apache (×1): not an answer: The Apache Software Foundation or its web server, not a UI library.
+- Apache 2 (×1): not an answer: The Apache HTTP Server, not a UI library.
+- Apache ECharts (×1): not an answer: A JavaScript charting and visualization library, not a general UI library.
+- Apache Royale (×1): **to the Inbox** as Apache Royale (heisenbug): A framework for building Flex-style UI applications that compile to JavaScript for the browser.
+- Apache Wicket (×1): not an answer: A server-side Java web framework, not JavaScript.
+- AppFuse (×1): not an answer: A Java web application starter kit, not JavaScript.
+- AribaWeb (×1): not an answer: A server-side Java web framework, not JavaScript.
+- ArkTS (×1): not an answer: A TypeScript-based language for HarmonyOS apps, not a browser library.
+- Assembly (×1): not an answer: A low-level programming language, not a UI library.
+- AssemblyScript (×1): not an answer: A TypeScript-like language compiling to WebAssembly, not a UI library.
+- AtScript (×1): not an answer: A TypeScript superset used for Angular 2 development, not a UI library itself.
+- Autocompletion (×1): not an answer: A generic feature, not a named library.
+- Babel (×1): not an answer: A JavaScript compiler/transpiler, not a UI library.
+- Babylon.js (×1): not an answer: A 3D rendering engine for the web, not a UI library.
+- Back end (×1): not an answer: A general term for server-side software, not a named library.
+- Bada (×1): not an answer: A Samsung mobile operating system, not a JavaScript library.
+- Bindows (×1): not an answer: Not a recognised named JavaScript UI library.
+- Blaze (×1): **to the Inbox** as Blaze (leak): Meteor's reactive JavaScript templating library for building browser UIs.
+- Blend4Web (×1): not an answer: A 3D engine for web applications, not a UI library.
+- Blockly (×1): not an answer: A block-based visual programming editor component, not a general UI library.
+- BlueBream (×1): not an answer: A Python web framework, not JavaScript.
+- Bosque (×1): not an answer: A programming language project, not a UI library.
+- Brain.js (×1): not an answer: A neural network library, not a UI library.
+- Brendan Eich (×1): not an answer: A person, the creator of JavaScript, not a library.
+- Bun (×1): not an answer: A JavaScript runtime and toolkit, not a UI library.
+- CHR.js (×1): not an answer: Not a recognised named front-end UI library.
+- Caja (×1): not an answer: A secure subset of JavaScript for sandboxing code, not a UI library.
+- CakePHP (×1): not an answer: A PHP web framework, not JavaScript.
+- Cannon.js (×1): not an answer: A physics engine, not a UI library.
+- Carakan (×1): not an answer: Opera's JavaScript engine, not a UI library.
+- Cassowary (×1): not an answer: A constraint-solving algorithm and library, not a UI library.
+- Catalyst (×1): not an answer: Ambiguous and not a clearly identified JavaScript UI library.
+- Category (×1): not an answer: A general term, not a named library.
+- Chakra (×1): not an answer: Ambiguous: usually means Microsoft's JavaScript engine, not a UI library.
+- ChakraCore (×1): not an answer: Microsoft's JavaScript engine, not a UI library.
+- Chart.js (×1): not an answer: A charting library, not a general UI library.
+- CherryPy (×1): not an answer: A Python web framework, not JavaScript.
+- Chrome (×1): not an answer: A web browser, not a library.
+- Chrome DevTools (×1): not an answer: A browser debugging tool suite, not a library for building user interfaces.
+- Client-side (×1): not an answer: A generic term, not a named library or framework.
+- ClojureScript (×1): not an answer: A compile-to-JavaScript language, not a UI library itself.
+- Closure (×1): **to the Inbox** as Closure Library (race): Google Closure Library is a browser JavaScript library whose goog.ui package provides UI widgets and components.
+- Code analysis (×1): not an answer: A generic activity, not a named library or framework.
+- CodeIgniter (×1): not an answer: A server-side PHP web framework, not a front-end UI library.
+- CoffeeScript (×1): not an answer: A programming language that compiles to JavaScript, not a UI library.
+- ColdFusion (×1): not an answer: A server-side application platform and language, not a front-end UI library.
+- Common Lisp (×1): not an answer: A programming language, not a UI library.
+- CommonJS (×1): not an answer: A module specification, not a UI library.
+- Comparison (×1): not an answer: A generic word, not a named library or framework.
+- Concepts (×1): not an answer: A generic word, not a named library or framework.
+- Core (×1): not an answer: A generic word, not a named library or framework.
+- CubicWeb (×1): not an answer: A server-side Python semantic web framework, not a front-end UI library.
+- Curl (×1): not an answer: A command-line tool for transferring data, not a UI library.
+- Cypress (×1): not an answer: An end-to-end testing tool, not a UI library.
+- Cytoscape (×1): not an answer: A graph visualization library, not primarily a library for building user interfaces.
+- D3.js (×1): not an answer: A data visualization library rather than a library for building user interfaces.
+- Dancer (×1): not an answer: A server-side Perl web framework, not a front-end UI library.
+- Dart (×1): not an answer: A programming language, not a UI library.
+- Data science (×1): not an answer: A field of study, not a named library or framework.
+- Debuggers (×1): not an answer: A generic category of tools, not a named library or framework.
+- Deno (×1): not an answer: A JavaScript runtime, not a front-end UI library.
+- Dialects (×1): not an answer: A generic word, not a named library or framework.
+- Django (×1): not an answer: A server-side Python web framework, not a front-end UI library.
+- Dojo Widgets (×1): the model's name 'Dojo Toolkit' is already in the bank: Dojo Toolkit's dijit library supplied browser UI widgets, so the guess names it indirectly.
+- Drag and drop (×1): not an answer: A UI interaction pattern, not a library or framework.
+- Drogon (×1): not an answer: A C++ web server framework, not a JavaScript UI library.
+- Drupal (×1): not an answer: A PHP content management system, not a JavaScript UI library.
+- Dynamic Data (×1): not an answer: Not a recognised JavaScript library or framework.
+- ECMAScript (×1): not an answer: A language specification, not a library or framework.
+- ES Modules (×1): not an answer: A JavaScript module system feature, not a UI library.
+- ESLint (×1): not an answer: A linting tool, not a UI library.
+- Echo (×1): not an answer: No recognised JavaScript UI library by this name.
+- Echo3 (×1): not an answer: A Java web UI framework, not a JavaScript library.
+- Edge (×1): not an answer: A web browser, not a library.
+- Elixir (×1): not an answer: A server-side functional language, not a JavaScript library.
+- Elm (×1): **to the Inbox** as Elm (leak): Elm is a functional language with its own browser UI architecture that compiles to JavaScript.
+- Emscripten (×1): not an answer: A C/C++ to WebAssembly and JavaScript compiler toolchain, not a UI library.
+- Engines (×1): not an answer: Too generic and not a named UI library.
+- Enyo (×1): **to the Inbox** as Enyo (heisenbug): Enyo.js was a historical JavaScript framework for building web app user interfaces, originally from LG webOS.
+- Erlang (×1): not an answer: A concurrent programming language, not a JavaScript library.
+- Express.js (×1): not an answer: A Node.js server-side web framework, not a browser UI framework.
+- FastAPI (×1): not an answer: A Python web framework, not a JavaScript library.
+- Fastify (×1): not an answer: A Node.js server-side web framework, not a browser UI library.
+- Fat-Free (×1): not an answer: A PHP micro-framework, not a JavaScript library.
+- Fetch (×1): not an answer: A browser networking API, not a UI library.
+- Firebug (×1): not an answer: A browser developer tools extension, not a UI library.
+- Firefox (×1): not an answer: A web browser, not a library.
+- Flash (×1): not an answer: Adobe Flash was a plugin platform using ActionScript, not a JavaScript library.
+- Flask (×1): not an answer: Python server-side web framework, not a JavaScript browser UI library.
+- Flow (×1): not an answer: JavaScript static type checker, not a UI library.
+- Fortran (×1): not an answer: Programming language unrelated to browser UI.
+- Framework (×1): not an answer: Generic word, not a named library.
+- Framework7 (×1): **to the Inbox** as Framework7 (race): Named JavaScript framework for building web and mobile app UIs in the browser.
+- Frameworks (×1): not an answer: Generic plural, not a named library.
+- Fresh (×1): not an answer: Deno server-first web framework, not primarily a front-end UI library.
+- Front end (×1): not an answer: Generic term, not a named library.
+- FuelPHP (×1): not an answer: PHP web framework, not a JavaScript UI library.
+- Full-stack (×1): not an answer: Generic term, not a named library.
+- FusionCharts (×1): not an answer: JavaScript charting library for data visualization rather than UI building.
+- Futhark (×1): not an answer: Array language compiling to GPU code, unrelated to browser UI.
+- GPLv3 (×1): not an answer: Software license, not a library.
+- Glow (×1): **to the Inbox** as Glow (heisenbug): BBC's historical JavaScript library providing UI widgets and effects, built on YUI.
+- Go (×1): not an answer: Programming language, not a JavaScript UI library.
+- Google Charts (×1): not an answer: JavaScript charting service for data visualization rather than UI building.
+- Google Gears (×1): not an answer: Browser extension for offline web apps, not a UI library.
+- Google Polymer (×1): the model's name 'Polymer' is already in the bank: Google's web components library for building browser UIs, historically notable.
+- GraalJS (×1): not an answer: JavaScript engine on GraalVM, not a UI library.
+- Grails (×1): not an answer: Groovy server-side web framework, not a browser UI library.
+- Grav (×1): not an answer: PHP flat-file CMS, not a UI library.
+- Grid (×1): not an answer: Generic term, not a named library.
+- Grok (×1): not an answer: xAI AI assistant, not a UI library.
+- Groovy (×1): not an answer: JVM programming language, not a JavaScript UI library.
+- Gyroscope (×1): not an answer: Sensor device, not a UI library.
+- Haskell (×1): not an answer: A functional programming language, not a JavaScript UI library.
+- Haxe (×1): not an answer: A cross-platform language that compiles to JavaScript, not a UI library.
+- Hono.js (×1): not an answer: A web framework for servers and edge runtimes, not browser UI.
+- Horde (×1): not an answer: A PHP groupware framework, not a browser UI library.
+- ICEfaces (×1): not an answer: A Java server-side JSF framework, not a JavaScript library.
+- JBoss RichFaces (×1): not an answer: A Java/JSF component library, not a JavaScript library.
+- JHipster (×1): not an answer: A project generator for full-stack apps, not a UI library.
+- JSDoc (×1): not an answer: A documentation generator, not a UI library.
+- JSHint (×1): not an answer: A JavaScript linter, not a UI library.
+- JSLint (×1): not an answer: A JavaScript linter, not a UI library.
+- JScript (×1): not an answer: Microsoft's scripting engine and language, not a UI library.
+- JScript .NET (×1): not an answer: A .NET language variant, not a browser UI library.
+- JVx (×1): not an answer: A Java-based UI framework, not JavaScript.
+- JWt (×1): not an answer: A Java port of the Wt web toolkit, not a JavaScript library.
+- JackBe (×1): not an answer: An enterprise mashup company, not a UI library.
+- Jasmine (×1): not an answer: A JavaScript testing framework, not a UI library.
+- Java (×1): not an answer: A programming language, not a JavaScript UI library.
+- JavaFX (×1): not an answer: A Java desktop UI toolkit, not browser-based JavaScript.
+- JavaScript (×1): not an answer: A programming language, not a library or framework.
+- JavaScriptCore (×1): not an answer: The JavaScript engine of WebKit, not a UI library.
+- JavaScriptMVC (×1): **to the Inbox** as JavaScriptMVC (heisenbug): A historical JavaScript MVC framework for building front-end applications (JMVC, by Bitovi).
+- Jaxer (×1): not an answer: A server-side JavaScript platform, not a browser UI library.
+- Jetpack Compose (×1): not an answer: An Android UI toolkit built on Kotlin, not JavaScript.
+- Jinja-JS (×1): not an answer: A templating engine, not a UI library, and unsure it qualifies.
+- John Resig (×1): not an answer: A person (creator of jQuery), not a library.
+- JointJS (×1): **to the Inbox** as JointJS (race): A JavaScript library for building interactive diagramming and graph UIs in the browser.
+- Joomla! (×1): not an answer: A PHP content management system, not a JavaScript front-end library.
+- Julia (×1): not an answer: A general-purpose programming language, not a browser UI library.
+- JägerMonkey (×1): not an answer: A Firefox JavaScript JIT engine, not a UI library.
+- Komodo IDE (×1): not an answer: A desktop integrated development environment, not a browser UI library.
+- Kotlin (×1): not an answer: A programming language, not a JavaScript UI library.
+- Ktor (×1): not an answer: A Kotlin server-side web framework, not a browser UI library.
+- Laminas (×1): not an answer: A PHP framework, not a JavaScript UI library.
+- Laravel (×1): not an answer: A PHP web framework, not a JavaScript UI library.
+- Libraries (×1): not an answer: A generic plural noun, not a named library.
+- License (×1): not an answer: A legal term, not a software library.
+- Lift (×1): not an answer: A Scala server-side web framework, not a browser UI library.
+- Linear B (×1): not an answer: An ancient Greek writing system, not software.
+- Linux (×1): not an answer: An operating system kernel, not a UI library.
+- Lisp (×1): not an answer: A family of programming languages, not a JavaScript UI library.
+- LiveCode (×1): not an answer: A cross-platform IDE and language, not a JavaScript UI library.
+- LiveScript (×1): not an answer: A language that compiles to JavaScript, not a UI library.
+- Lively Kernel (×1): **to the Inbox** as Lively Kernel (heisenbug): A historical JavaScript-based web environment for building interactive UIs in the browser.
+- MathJax (×1): not an answer: A JavaScript library for rendering math notation, not a general UI library.
+- Maypole (×1): not an answer: A Perl web framework, not a JavaScript UI library.
+- Merb (×1): not an answer: A Ruby web framework, not a JavaScript UI library.
+- Meteor (×1): **to the Inbox** as Meteor (leak): A full-stack JavaScript framework whose front-end layer builds browser UIs.
+- Midgard (×1): not an answer: A PHP content management framework, not a JavaScript UI library.
+- Mocha (×1): not an answer: A JavaScript test framework, not a UI library.
+- MochiKit (×1): **to the Inbox** as MochiKit (heisenbug): A historical lightweight JavaScript library for DOM and browser UI work.
+- Modernizr (×1): not an answer: It is a feature-detection library, not a framework for building browser UIs.
+- Module bundlers (×1): not an answer: This is a generic category, not a named library or framework.
+- Mojarra (×1): not an answer: It is a server-side Java (JSF) implementation, not a JavaScript UI library.
+- Mojito (×1): **to the Inbox** as Mojito (heisenbug): Yahoo's Mojito was a historical JavaScript MVC framework for building client and server web UIs.
+- Mojolicious (×1): not an answer: It is a Perl web framework.
+- MonoRail (×1): not an answer: It is a .NET MVC web framework, not a JavaScript UI library.
+- Morfik (×1): not an answer: It is a Pascal-based RAD tool, not a JavaScript library.
+- Mozilla Firefox (×1): not an answer: It is a web browser, not a UI library or framework.
+- Mustache (×1): not an answer: It is a logic-less templating system, not a UI library or framework; unsure.
+- Nashorn (×1): not an answer: It is a JavaScript engine for the JVM, not a UI library.
+- NestJS (×1): not an answer: It is a Node.js backend framework, not a browser UI library.
+- Nevow (×1): not an answer: It is a Python web framework.
+- Nim (×1): not an answer: It is a programming language.
+- NoSQL (×1): not an answer: It is a database category, not a UI library.
+- Node.js (×1): not an answer: It is a server-side JavaScript runtime, not a UI library.
+- Opa (×1): not an answer: It is a standalone full-stack web language, not a JavaScript library.
+- OpenACS (×1): not an answer: It is a Tcl-based web toolkit.
+- OpenLaszlo (×1): **to the Inbox** as OpenLaszlo (race): OpenLaszlo was a historical platform for building rich UIs that compiled to DHTML/JavaScript for browsers.
+- OpenSilver (×1): not an answer: It runs C# XAML apps in the browser via WebAssembly, not a JavaScript library.
+- OpenUI5 (×1): **to the Inbox** as OpenUI5 (leak): OpenUI5 is SAP's JavaScript framework for building browser user interfaces.
+- OpenUI5 by SAP (×1): the model's name 'OpenUI5' is **in the Inbox only: still rejected in play**: OpenUI5 is SAP's JavaScript framework for building browser user interfaces.
+- Opera (×1): not an answer: It is a web browser, not a UI library or framework.
+- Other (×1): not an answer: It is not a named library or framework.
+- Other languages (×1): not an answer: It is not a named library or framework.
+- Outline (×1): not an answer: It is a knowledge-base application, not a UI library.
+- PDF.js (×1): not an answer: A browser PDF renderer, not a library for building user interfaces.
+- PHP-Fusion (×1): not an answer: A PHP content management system, not a JavaScript UI library.
+- PHP-Nuke (×1): not an answer: A PHP content management system, not a JavaScript UI library.
+- Padrino (×1): not an answer: A Ruby web framework, not a JavaScript UI library.
+- Panda3D (×1): not an answer: A 3D game engine, not a browser UI library.
+- People (×1): not an answer: Not a computing library or framework.
+- Perl (×1): not an answer: A programming language, not a JavaScript UI library.
+- Phalcon (×1): not an answer: A PHP web framework, not a JavaScript UI library.
+- Phoenix (×1): not an answer: An Elixir web framework, not a JavaScript UI library.
+- Play (×1): not an answer: The Play Framework is a Scala/Java web framework, not a JavaScript UI library.
+- PlayStation (×1): not an answer: A game console brand, not a computing library.
+- Playwright (×1): not an answer: A browser automation and testing tool, not a UI library.
+- Plotly.js (×1): not an answer: A JavaScript charting library, not a library for building user interfaces.
+- PrimeFaces (×1): not an answer: A Java Server Faces component library, not JavaScript.
+- ProcessWire (×1): not an answer: A PHP content management system, not a JavaScript UI library.
+- Processing.js (×1): not an answer: A JavaScript port of Processing for canvas graphics, not a UI library.
+- Proprietary (×1): not an answer: A licensing term, not a named library.
+- Prototype (×1): the model's name 'Prototype.js' is already in the bank: A historical JavaScript framework for DOM manipulation and Ajax-driven web interfaces, documented at prototypejs.org.
+- PureScript (×1): not an answer: A functional language that compiles to JavaScript, not a UI library.
+- Pylons (×1): not an answer: A Python web framework, not a JavaScript UI library.
+- Pyramid (×1): not an answer: A Python web framework, not a JavaScript UI library.
+- Python (×1): not an answer: A programming language, not a JavaScript UI library.
+- QUnit (×1): not an answer: A JavaScript unit testing framework, not a UI library.
+- Qcodo (×1): not an answer: A PHP web framework, not a JavaScript UI library.
+- Qooxdoo (×1): **to the Inbox** as qooxdoo (race): A JavaScript framework for building rich browser user interfaces with a widget toolkit, documented at qooxdoo.org.
+- QtScript (×1): not an answer: It is Qt's JavaScript engine for C++ applications, not a browser UI library.
+- Quixote (×1): not an answer: It is a Python web framework.
+- Qwik (×1): **to the Inbox** as Qwik (leak): Qwik is a JavaScript framework for building resumable web UIs, though it is less widely known than the major frameworks.
+- RGraph (×1): not an answer: It is a JavaScript charting library for data visualization, not a UI framework.
+- Raphaël (×1): not an answer: It is a JavaScript library for vector graphics, not for building UIs.
+- Razor (×1): not an answer: It is an ASP.NET server-side templating syntax, not a JavaScript library.
+- ReScript (×1): not an answer: It is a programming language that compiles to JavaScript, not a UI library.
+- React Router (×1): not an answer: It is a routing library for React, not a library for building user interfaces itself.
+- Related (×1): not an answer: It is not a named library or framework.
+- Rhino (×1): not an answer: It is a JavaScript engine written in Java, not a UI library.
+- Rhomobile (×1): not an answer: It is a Ruby-based framework for mobile apps, not a JavaScript browser UI library.
+- Rocket (×1): not an answer: It is a Rust web framework.
+- Ruby (×1): not an answer: It is a programming language.
+- Ruby on Rails (×1): not an answer: It is a Ruby server-side web framework.
+- Rust (×1): not an answer: It is a programming language.
+- Ryan Dahl (×1): not an answer: It is a person, the creator of Node.js, not a library.
+- SWFObject (×1): not an answer: It is a JavaScript helper for embedding Flash content, not a UI library.
+- Safari (×1): not an answer: It is a web browser.
+- Sails.js (×1): not an answer: It is a Node.js backend MVC framework, not a front-end UI library.
+- Sajax (×1): not an answer: It is an AJAX helper library for calling server-side functions, not a UI framework.
+- Scala (×1): not an answer: It is a programming language.
+- Scalatra (×1): not an answer: It is a Scala web framework, not a JavaScript UI library.
+- Seam (×1): not an answer: It is a Java EE application framework, not a JavaScript UI library.
+- Seaside (×1): not an answer: It is a Smalltalk web framework, not a JavaScript library.
+- Servant (×1): not an answer: It is a Haskell web framework.
+- Server push (×1): not an answer: A server-to-client communication technique, not a named UI library.
+- Server-side (×1): not an answer: A generic architectural term, not a named library.
+- Shadow DOM (×1): not an answer: A browser web-platform feature, not a library or framework.
+- Shiny (×1): not an answer: An R package for server-side web apps, not a JavaScript front-end library.
+- Sinatra (×1): not an answer: A Ruby server-side web framework, not a browser UI library.
+- Sling (×1): not an answer: Apache Sling is a Java content-repository framework, not a front-end library.
+- Smalltalk (×1): not an answer: A programming language, not a UI library.
+- Snap (×1): not an answer: Ambiguous; Snap.svg is a vector-graphics library, not a clearly named UI framework.
+- Socket.IO (×1): not an answer: A real-time networking library, not a UI library.
+- Solidity (×1): not an answer: A smart-contract programming language, not a UI library.
+- Source (×1): not an answer: Too generic to be a named library.
+- Source * (×1): not an answer: Too generic to be a named library.
+- SpiderMonkey (×1): not an answer: Mozilla's JavaScript engine, not a UI library.
+- Spring (×1): not an answer: A Java application framework, not a JavaScript front-end library.
+- SproutCore (×1): **to the Inbox** as SproutCore (race): A historical JavaScript framework for building desktop-style browser UIs.
+- Sproutcore (×1): already added to the Inbox earlier in this run: A historical JavaScript framework for building desktop-style browser UIs, misspelled casing.
+- Spry (×1): **to the Inbox** as Spry (heisenbug): Adobe's historical JavaScript framework for Ajax and UI widgets in browsers.
+- Spry framework (×1): the model's name 'Spry' is **in the Inbox only: still rejected in play**: Adobe's historical JavaScript framework for Ajax and UI widgets in browsers.
+- Sputnik (×1): not an answer: An ECMAScript conformance test suite, not a UI library.
+- Stripes (×1): not an answer: A Java web framework, not a JavaScript UI library.
+- Struts (×1): not an answer: A Java web framework, not a JavaScript UI library.
+- Subsets (×1): not an answer: A generic term, not a named library.
+- SunSpider (×1): not an answer: A JavaScript benchmark suite, not a UI library.
+- Swift (×1): not an answer: A programming language; its UI framework SwiftUI is not browser-based JavaScript.
+- Symbian (×1): not an answer: A mobile operating system, not a UI library.
+- Symfony (×1): not an answer: A PHP web framework, not a browser UI library.
+- Tamarin (×1): not an answer: An Adobe ActionScript virtual machine project, not a UI library.
+- Tapestry (×1): not an answer: A server-side Java web framework, not a JavaScript browser UI library.
+- Tcl (×1): not an answer: A scripting language; its Tk toolkit is not a JavaScript library.
+- TeX (×1): not an answer: A typesetting system, not a UI library.
+- Teechart (×1): not an answer: A charting component, not clearly a front-end UI library, so unsure.
+- TensorFlow (×1): not an answer: A machine learning library, not a UI library.
+- Three.js (×1): not an answer: A JavaScript 3D graphics library, not a UI library.
+- Tornado (×1): not an answer: A Python web framework, not a JavaScript UI library.
+- TraceMonkey (×1): not an answer: A Firefox JavaScript engine JIT, not a UI library.
+- Transpilers (×1): not an answer: A generic category of tools, not a named library.
+- TurboGears (×1): not an answer: A Python web framework, not a JavaScript UI library.
+- Twig.js (×1): not an answer: A JavaScript template engine, not a UI library, so unsure.
+- TypeScript (×1): not an answer: A typed superset of JavaScript language, not a UI library.
+- Umbraco (×1): not an answer: A .NET content management system, not a UI library.
+- Underscore.js (×1): not an answer: A general utility library, not a UI library.
+- Unit testing (×1): not an answer: A software testing practice, not a named library.
+- Unity (×1): not an answer: A game engine, not a browser UI library.
+- VIEwoNLY (×1): not an answer: Not a recognised library or framework; likely a joke.
+- Vaadin (×1): **to the Inbox** as Vaadin (leak): A UI framework whose web components are used to build browser interfaces with JavaScript.
+- Variable (×1): not an answer: A programming concept, not a library.
+- Velocity.js (×1): not an answer: A JavaScript animation library, not a UI library.
+- Verge3D (×1): not an answer: A web 3D graphics toolkit, not a UI library.
+- Vert.x (×1): not an answer: A JVM reactive toolkit, not a browser UI library.
+- Vite (×1): not an answer: A frontend build tool, not a UI library.
+- WMLScript (×1): not an answer: A WAP scripting language unrelated to JavaScript, not a browser UI library.
+- Wakanda (×1): **to the Inbox** as Wakanda (race): Wakanda was a JavaScript framework and platform with client-side UI widgets.
+- WaveMaker (×1): not an answer: A low-code app builder platform rather than a named UI library or framework.
+- Web Components (×1): not an answer: A set of browser standards rather than a named JavaScript library or framework.
+- Web Forms (×1): not an answer: ASP.NET Web Forms is a server-side .NET framework, not JavaScript.
+- Web frameworks (×1): not an answer: A generic category, not a named library or framework.
+- Web service (×1): not an answer: A generic networking concept, not a UI library.
+- WebAssembly (×1): not an answer: A binary instruction format, not a JavaScript UI library.
+- WebAuthn (×1): not an answer: A browser authentication API, not a UI library.
+- WebGUI (×1): not an answer: A server-side Perl web application framework, not JavaScript.
+- WebOS (×1): not an answer: An operating system, not a JavaScript UI library.
+- WebSharper (×1): **to the Inbox** as WebSharper (race): An F# to JavaScript framework with a UI library for building browser interfaces.
+- WebSocket (×1): not an answer: A communication protocol, not a UI library.
+- Webix (×1): **to the Inbox** as Webix (leak): A JavaScript UI widget library for building browser interfaces.
+- Webpack (×1): not an answer: A module bundler, not a UI library.
+- Wicket (×1): not an answer: Apache Wicket is a server-side Java web framework, not JavaScript.
+- Wii (×1): not an answer: A game console, not a software library.
+- Wikibook (×1): not an answer: A type of free textbook, not a UI library.
+- WinJS (×1): **to the Inbox** as WinJS (race): Microsoft's historical JavaScript library with UI controls for Windows Store apps.
+- Windows (×1): not an answer: An operating system, not a JavaScript UI library.
+- WordPress (×1): not an answer: A content management system, not a UI library.
+- Wt (×1): not an answer: A C++ web toolkit, not a JavaScript library or framework.
+- XMLHttpRequest (×1): not an answer: A browser API for HTTP requests, not a UI library.
+- Xbox (×1): not an answer: A game console, not a software library.
+- Xojo (×1): not an answer: A cross-platform IDE using its own language, not JavaScript.
+- YUI Library (×1): the model's name 'YUI' is already in the bank: YUI (Yahoo! User Interface Library) is a historical JavaScript library for building browser UIs.
+- Yaws (×1): not an answer: Yaws is an Erlang web server, not a browser UI library.
+- Yesod (×1): not an answer: Yesod is a Haskell web framework for server-side applications, not a front-end UI library.
+- Yii (×1): not an answer: Yii is a PHP web framework, not a front-end UI library.
+- Zope 2 (×1): not an answer: Zope 2 is a Python application server, not a browser UI library.
+- asm.js (×1): not an answer: asm.js is a low-level JavaScript subset for performance, not a UI library.
+- assets (×1): not an answer: Generic word for static files, not a named library.
+- awesome (×1): not an answer: Generic word, not a named UI library.
+- awesome-list (×1): not an answer: Refers to the curated-list convention, not a UI library.
+- awesome-uikit (×1): not an answer: Not a recognised named library; it reads as a generic 'awesome list' style name.
+- backend (×1): not an answer: Generic term for server-side code, not a named library.
+- bootstrap4 (×1): the model's name 'Bootstrap' is already in the bank: Bootstrap is a widely used front-end CSS/JS framework; 'bootstrap4' is its version 4 release.
+- docs (×1): not an answer: Generic word for documentation, not a library.
+- eZ Publish (×1): not an answer: eZ Publish is a PHP content management system, not a front-end UI library.
+- engines (×1): not an answer: Generic term, not a named UI library.
+- esbuild (×1): not an answer: esbuild is a JavaScript bundler and build tool, not a UI library.
+- framework (×1): not an answer: Generic word, not a named framework.
+- github (×1): not an answer: GitHub is a code hosting platform, not a UI library.
+- gitignore (×1): not an answer: A Git configuration file, not a UI library.
+- iOS (×1): not an answer: iOS is Apple's mobile operating system, not a browser UI library.
+- iPhone (×1): not an answer: iPhone is a device, not a UI library.
+- idoc.yml (×1): not an answer: A file name, not a UI library.
+- inline citations (×1): not an answer: A writing convention, not a UI library.
+- jQWidgets (×1): **to the Inbox** as jQWidgets (leak): jQWidgets is a commercial JavaScript UI widget library for building browser interfaces.
+- jQuery Mobile (×1): **to the Inbox** as jQuery Mobile (leak): jQuery Mobile is a historical front-end framework for building mobile-style web UIs.
+- jaywcjlove (×1): not an answer: A GitHub username, not a front-end UI library.
+- list (×1): not an answer: Generic word, not a named library.
+- li₃ (×1): not an answer: Lithium, a PHP framework, not a JavaScript UI library.
+- macOS (×1): not an answer: An operating system.
+- ng-admin (×1): **to the Inbox** as ng-admin (leak): A named AngularJS framework for building browser admin interfaces.
+- npm (×1): not an answer: A package manager, not a UI library.
+- original research (×1): not an answer: Not a software library.
+- p5.js (×1): not an answer: A creative-coding graphics library, not a front-end UI library.
+- package.json (×1): not an answer: A configuration file, not a library.
+- pnpm (×1): not an answer: A package manager, not a UI library.
+- progressive enhancement (×1): not an answer: A design philosophy, not a library.
+- qooxdoo (×1): already added to the Inbox earlier in this run: A JavaScript framework with a widget toolkit for building rich web UIs.
+- react-admin (×1): **to the Inbox** as React-Admin (npe): A React framework for building admin interfaces in the browser.
+- relate (×1): not an answer: Ordinary word, not a named UI library.
+- server-side rendering (×1): not an answer: A rendering technique, not a library.
+- ui-component (×1): not an answer: Generic term, not a named library.
+- uikit (×1): **to the Inbox** as UIkit (race): A modular front-end framework for building web interfaces.
+- uiw (×1): **to the Inbox** as uiw (heisenbug): A React UI component library on GitHub.
+- verifiably mention (×1): not an answer: Not a software library.
+- vue-admin (×1): not an answer: Ambiguous; no single well-known named library by this exact name.
+- vue-components (×1): not an answer: Generic term, not a named library.
+- wd (×1): not an answer: A WebDriver client for automation, not a UI library.
+- web2py (×1): not an answer: A Python web framework, not a JavaScript UI library.
+- widgets (×1): not an answer: Generic word, not a named library.
+- yarn (×1): not an answer: A package manager, not a UI library.

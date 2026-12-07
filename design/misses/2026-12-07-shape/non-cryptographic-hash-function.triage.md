@@ -1,0 +1,171 @@
+# Missed-guess triage: non-cryptographic-hash-function.md (2026-12-07)
+
+## non-cryptographic-hash-function · Name a non-cryptographic hash function
+
+- MurmurHash3_x86_128 (×1): already in the bank
+- / hashes (×1): not an answer: Page text, not a hash function.
+- / jshash (×1): **to the Inbox** as JSHash (heisenbug): JSHash is a named non-cryptographic string hash by Justin Sobel, listed in Arash Partow's general-purpose hash collection.
+- 10.1002/spe.2179 (×1): not an answer: A DOI identifier for a paper, not a function.
+- 10.1016/j.micpro.2023.104782 (×1): not an answer: A DOI identifier for a paper, not a function.
+- ASIC (×1): not an answer: A hardware category (application-specific integrated circuit), not a hash function.
+- ASP.NET (×1): not an answer: A web framework, not a hash function.
+- Actions CI/CD and automation (×1): not an answer: Page text from a product listing.
+- All Features (×1): not an answer: Page text, not a hash function.
+- Apache Hadoop (×1): not an answer: A data-processing framework, not a hash function.
+- AvalancheTest.cpp (×1): not an answer: A source filename for a test, not a hash function.
+- BEBB4185 (×1): not an answer: A hex string, not a named function.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text from a product listing.
+- Build Build with Copilot (×1): not an answer: Page text from a product listing.
+- Build with Copilot (×1): not an answer: Page text from a product listing.
+- Business insights (×1): not an answer: Page text, not a hash function.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a hash function.
+- By Industry Healthcare (×1): not an answer: Page text, not a hash function.
+- CRC functions (×1): the model's name 'CRC' is already in the bank: CRC is a named family of non-cryptographic checksum and hash functions, such as CRC-32.
+- Code Quality Quality analysis (×1): not an answer: Page text, not a hash function.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text, not a hash function.
+- Codespaces Cloud development environments (×1): not an answer: A product description, not a hash function.
+- Collision resistance (×1): not an answer: A property of hash functions, not a named function.
+- Community Forum (×1): not an answer: Page text, not a hash function.
+- Company About (×1): not an answer: Page text, not a hash function.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Page text, not a hash function.
+- Customer Stories (×1): not an answer: GitHub page text, not a hash function.
+- Customer support (×1): not an answer: Page text, not a hash function.
+- Customize Copilot (×1): not an answer: Page text, not a hash function.
+- DNS servers (×1): not an answer: Network infrastructure, not a hash function.
+- Daniel J. Bernstein (×1): not an answer: A person; he designed hash functions such as djb2, but the guess is not one.
+- Developer articles (×1): not an answer: Page text, not a hash function.
+- Developers Learn Documentation (×1): not an answer: Page text, not a hash function.
+- DifferentialTest.cpp (×1): not an answer: A source file name, not a hash function.
+- DifferentialTest.h (×1): not an answer: A header file name, not a hash function.
+- Do not share my personal information (×1): not an answer: Page text, not a hash function.
+- Donald Knuth (×1): not an answer: A person, not a hash function.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a hash function.
+- Events & webinars (×1): not an answer: Page text, not a hash function.
+- Explore Trending repos (×1): not an answer: Page text, not a hash function.
+- FNV1A_Pippip_Yurii (×1): **to the Inbox** as FNV1A_Pippip_Yurii (heisenbug): A named FNV-1a variant in the SMHasher hash test suite, so a non-cryptographic hash.
+- FNV1A_Totenschiff (×1): **to the Inbox** as FNV1A_Totenschiff (heisenbug): A named FNV-1a variant in the SMHasher hash test suite, so a non-cryptographic hash.
+- Financial services (×1): not an answer: Page text, not a hash function.
+- Fork 8 (×1): not an answer: Page text, not a hash function.
+- GNU AWK (×1): not an answer: A text-processing language, not a hash function.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Page text, not a hash function.
+- GitHub Repository hosting (×1): not an answer: Page text, not a hash function.
+- GitHub Sponsors (×1): not an answer: A GitHub feature, not a hash function.
+- GitHub Status (×1): not an answer: A GitHub status page, not a hash function.
+- Google Chrome (×1): not an answer: A web browser, not a hash function.
+- Hash Function Lounge (×1): not an answer: A website about hash functions, not a hash function itself.
+- Hash function (×1): not an answer: Generic term for the category, not a named function.
+- ISBN (×1): not an answer: International Standard Book Number is a check-digit identifier scheme, not a hash function.
+- ISSN (×1): not an answer: International Standard Serial Number is an identifier scheme, not a hash function.
+- Issues 1 (×1): not an answer: Page text, not a hash function.
+- JenkinsOOAT_perl (×1): **to the Inbox** as JenkinsOOAT_perl (race): Perl's variant of Bob Jenkins' non-cryptographic one-at-a-time hash, listed in SMHasher-style test suites.
+- LSH [ 25 ] (×1): not an answer: Locality-sensitive hashing is a technique family rather than a named function, and the bracketed citation marks it as page text.
+- Landon Curt Noll (×1): not an answer: A person (co-creator of FNV), not a hash function.
+- Manage cookies (×1): not an answer: Page text, not a hash function.
+- MurmurHash2_x86_64 (×1): the model's name 'MurmurHash2' is already in the bank: MurmurHash2 is a well-known non-cryptographic hash, and this is its x86_64 build variant.
+- NFS (×1): not an answer: Network File System is a file-sharing protocol, not a hash function.
+- O (×1): not an answer: A single letter, not a hash function.
+- OCLC (×1): not an answer: Online Computer Library Center is an organisation, not a hash function.
+- PHP 5 (×1): not an answer: A PHP version, not a hash function.
+- PMPML_32 (×1): **to the Inbox** (judge unsure) as PMPML_32 (heisenbug): Likely a PMP multilinear hash variant, but I cannot confirm it as a named function.
+- PMPML_64 (×1): **to the Inbox** (judge unsure) as PMPML_64 (heisenbug): Likely a PMP multilinear hash variant, but I cannot confirm it as a named function.
+- PMP_Multilinear.cpp (×1): **to the Inbox** (judge unsure) as PMP_Multilinear.cpp (heisenbug): A source file from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear.h (×1): **to the Inbox** (judge unsure) as PMP_Multilinear.h (heisenbug): A header file from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_64.cpp (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_64.cpp (heisenbug): A 64-bit source file from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_64.h (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_64.h (heisenbug): A 64-bit header file from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_64_out_32.h (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_64_out_32.h (heisenbug): A 32-bit output header from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_common.h (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_common.h (heisenbug): A common header from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_common_naive.h (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_common_naive.h (heisenbug): A naive-variant header from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_naive.h (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_naive.h (heisenbug): A naive-variant header from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_naive_64.h (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_naive_64.h (heisenbug): A 64-bit naive-variant header from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_test.cpp (×1): **to the Inbox** (judge unsure) as PMP_Multilinear_test.cpp (heisenbug): A test source file from what may be a multilinear hash library; I cannot confirm the codebase.
+- PMP_Multilinear_test.h (×1): not an answer: A test header filename, not a named hash function.
+- PMP_Multilinear_test_naive.cpp (×1): not an answer: A source filename, not a named hash function.
+- PMP_Multilinear_test_naive.h (×1): not an answer: A header filename, not a named hash function.
+- PMP_Multilinear_test_speed_alt.h (×1): not an answer: A header filename, not a named hash function.
+- Perl 5 hash tables (×1): not an answer: A hash table data structure implementation, not a hash function.
+- PlayStation 2 (×1): not an answer: A game console.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Website page text.
+- Pull requests (×1): not an answer: Website page text.
+- Report repository (×1): not an answer: Website page text.
+- Resource center (×1): not an answer: Website page text.
+- Resources Learn & Connect Documentation (×1): not an answer: Website page text.
+- Robert Jenkins (×1): not an answer: A person, the creator of Jenkins hashes, not a hash function.
+- Robert Uzgalis (×1): not an answer: A person, not a hash function.
+- SDBM [ 2 ] [ 13 ] (×1): the model's name 'SDBM' is already in the bank: SDBM is a named non-cryptographic string hash used in the sdbm database and gawk; the bracketed numbers are citation markers.
+- SHA-3 Competition Test Suite (×1): not an answer: A test suite for a cryptographic hash competition, not a hash function.
+- SHA-Intrinsics @ 4899efc (×1): not an answer: A repository reference with a commit hash, not a hash function.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Website page text.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Website page text.
+- Security and quality (×1): not an answer: Website page text.
+- See all industries (×1): not an answer: Website page text.
+- Sign up (×1): not an answer: Website page text.
+- Skip to content (×1): not an answer: Website page text.
+- Small and medium teams (×1): not an answer: Website page text.
+- Star 23 (×1): not an answer: Website page text.
+- SuperFastHash.cpp (×1): the model's name 'SuperFastHash' is already in the bank: SuperFastHash is Paul Hsieh's named non-cryptographic hash; the guess is a source filename for it.
+- Support Customer support (×1): not an answer: Page text, not a hash function.
+- Trending repos (×1): not an answer: Page text, not a hash function.
+- Trust Center (×1): not an answer: Page text, not a hash function.
+- VHASH_32 (×1): **to the Inbox** as VHASH-32 (race): VHASH is a named universal hash family (Krovetz and Rogaway, used in UMAC), and the 32-bit variant maps arbitrary input to a fixed-size tag.
+- VHASH_64 (×1): **to the Inbox** as VHASH-64 (race): VHASH is a named universal hash family (Krovetz and Rogaway, used in UMAC), and the 64-bit variant maps arbitrary input to a fixed-size tag.
+- View all files (×1): not an answer: UI text, not a hash function.
+- Why GitHub (×1): not an answer: Page text, not a hash function.
+- avalanche (×1): not an answer: The avalanche effect is a property hash functions aim for, not a named function.
+- beamsplitter.cpp (×1): not an answer: Source filename, not a hash function name.
+- bloom filters (×1): not an answer: A probabilistic data structure that uses hash functions, not a hash function itself.
+- bryc (×1): not an answer: A developer's handle, not a named hash function.
+- checkdoctests.pl (×1): not an answer: Script filename, not a hash function name.
+- code (×1): not an answer: Generic word, not a hash function.
+- compilers (×1): not an answer: Not a hash function.
+- count sketches (×1): not an answer: A probabilistic data structure that uses hashing, not a hash function itself.
+- crc32-generated-constants.cpp (×1): not an answer: Source filename, not a hash function name.
+- crc32-pclmul_asm.S (×1): not an answer: Assembly source filename, not a hash function name.
+- cryptographic hash functions (×1): not an answer: A category, not a named instance.
+- cyclic redundancy checks (×1): the model's name 'CRC' is already in the bank: The guess names the CRC family, whose named instances (CRC-32, CRC-64) map arbitrary input to a fixed-size checksum.
+- databases (×1): not an answer: Not a hash function.
+- dhash [ 12 ] (×1): not an answer: Citation artifact; dHash is a perceptual image hash, not a function over arbitrary byte input.
+- extendable-output functions (×1): not an answer: A category of functions (such as SHAKE), not a named instance.
+- falkhash-elf64.o (×1): not an answer: Object filename, not a hash function name.
+- falkhash-macho64.o (×1): not an answer: Object filename, not a hash function name.
+- farmhash-c-test.cc (×1): not an answer: Test source filename, not a hash function name.
+- filesystems (×1): not an answer: Filesystems are storage systems, not hash functions.
+- github.com/rurban/perl-hash-stats (×1): not an answer: A repository of Perl hash statistics, not a named hash function.
+- hash flooding (×1): not an answer: A denial-of-service attack on hash tables, not a hash function.
+- hash functions (×1): not an answer: A generic category, not a named function.
+- hash tables (×1): not an answer: A data structure, not a hash function.
+- hashes (×1): not an answer: A generic term, not a named function.
+- http://bench.cr.yp.to/primitives-hash.html (×1): not an answer: A benchmark web page, not a named function.
+- http://csrc.nist.gov/groups/STM/cavp (×1): not an answer: NIST's algorithm validation program page, not a named function.
+- http://nohatcoder.dk/2019-05-19-1.html (×1): not an answer: A blog post URL, not a named function.
+- http://valerieaurora.org/hash.html (×1): not an answer: An introductory web page about hashing, not a named function.
+- http://www.strchr.com/hash_functions (×1): not an answer: A web page surveying hash functions, not a named function.
+- https://code.google.com/p/smhasher/ (×1): not an answer: The SMHasher project URL, a test suite rather than a hash function.
+- https://code.google.com/p/smhasher/w/list (×1): not an answer: A wiki page URL for SMHasher, not a hash function.
+- https://eprint.iacr.org/2017/891.pdf (×1): not an answer: A paper URL, not a named function.
+- https://github.com/demerphq/smhasher (×1): not an answer: A repository URL for SMHasher, not a hash function.
+- https://jsbench.me/2hjfj9oscd/1 (×1): not an answer: A JavaScript benchmark URL, not a named function.
+- https://jsbench.me/fyjfja4xih/1 (×1): not an answer: A JavaScript benchmark URL, not a named function.
+- https://jsbench.me/isjfj2rpkx/1 (×1): not an answer: A JavaScript benchmark URL, not a named function.
+- https://jsbench.me/tgjfegz4er/1 (×1): not an answer: A JavaScript benchmark URL, not a named function.
+- https://jsbench.me/zrjfehfwgu/1 (×1): not an answer: A JavaScript benchmark URL, not a named function.
+- jshash (×1): already added to the Inbox earlier in this run: Possibly a JavaScript hash library, but I cannot confirm it is a named hash function.
+- komihash [ 15 ] (×1): the model's name 'komihash' is already in the bank: komihash is a fast non-cryptographic hash by Aleksey Vaneev; the bracketed citation is noise.
+- libmemcached (×1): not an answer: A memcached client library, not a hash function.
+- lightweight cryptography (×1): not an answer: A field of cryptography, not a named hash function.
+- metrohash128crc_1 (×1): **to the Inbox** as MetroHash128CRC_1 (heisenbug): A named non-cryptographic variant of MetroHash by J. Andrew Rogers.
+- metrohash128crc_2 (×1): **to the Inbox** as MetroHash128CRC_2 (race): A CRC-based variant of the non-cryptographic MetroHash family by J. Andrew Rogers, listed in the SMHasher suite.
+- metrohash64crc_1 (×1): **to the Inbox** as MetroHash64CRC_1 (race): A CRC-based variant of the non-cryptographic MetroHash family by J. Andrew Rogers, listed in the SMHasher suite.
+- metrohash64crc_2 (×1): **to the Inbox** as MetroHash64CRC_2 (race): A CRC-based variant of the non-cryptographic MetroHash family by J. Andrew Rogers, listed in the SMHasher suite.
+- mirhashstrict32low (×1): **to the Inbox** (judge unsure) as mirhashstrict32low (heisenbug): I do not recognise this as a named hash variant and cannot confirm it from memory.
+- numeric hash (×1): not an answer: A generic description of a kind of hash, not a named function.
+- pair_multiply_shift (×1): **to the Inbox** as pair multiply-shift (heisenbug): A named universal hashing scheme (Thorup's pair multiply-shift, building on Dietzfelbinger's multiply-shift) for integers and strings.
+- parallel_hashmap (×1): not an answer: A C++ hash map container library (parallel-hashmap), not a hash function.
+- reduced-round (×1): not an answer: A generic cryptanalysis term describing a weakened variant, not a named hash function.
+- rurban / smhasher (×1): not an answer: A maintainer name and a test suite for hash functions, not a hash function.
+- scalability (×1): not an answer: A general property word, not a hash function.
+- sortable table variant (×1): not an answer: Not a named hash function.
+- sponge function (×1): not an answer: The sponge is a general construction, not a specific named hash function.
+- universal hash functions (×1): not an answer: A general family of hash functions, not a single named instance.
+- universal one-way hash function (×1): not an answer: A general cryptographic concept (UOWHF), not a specific named function.
+- wifehash [ 20 ] (×1): not an answer: A joke answer with no real hash function behind it.
+- wyhash v3 (×1): the model's name 'wyhash' is already in the bank: A fast non-cryptographic hash by Wang Yi, with versions up to v4 in its public repository.

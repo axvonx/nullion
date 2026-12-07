@@ -654,3 +654,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): CP932, MIK, LY1 encoding, Modified UTF-8, ITA1, Hollerith code, IBM 029 card code, IBM 026 card code, Baudot-Murray code.
+- Folded into an existing answer as an alias (1): UCS-4 -> UTF-32.
+- Rejected to design/inbox-rejected/character-encoding.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 10:32 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (83): Amiga-1251, CP50220, CP51932, IBM00924, IBM01140, IBM01141, IBM01142, IBM01143, IBM01144, IBM01145, IBM01146, IBM01147, IBM01148, IBM01149, KOI7-switched, Mac Central European, Mac Icelandic, CP1025, CP1131, CP1137, TCA Taiwan, Eten Taiwan, IBM5550 Taiwan, TeleText Taiwan, Wang Taiwan, IBM EBCDIC Japanese Katakana Extended (CP290), IBM EBCDIC French (CP297), IBM EBCDIC Arabic (CP420), IBM EBCDIC Greek (CP423), IBM EBCDIC Hebrew (CP424), IBM EBCDIC Korean Extended (CP833), IBM EBCDIC Thai (CP838), IBM EBCDIC Icelandic (CP871), IBM EBCDIC Cyrillic Russian (CP880), IBM EBCDIC Turkish (CP905), JIS X 0208 (CP20932), Korean Wansung (CP20949), IBM EBCDIC Cyrillic Serbian-Bulgarian (CP1025), IBM CCSID 274, IBM CCSID 275, IBM CCSID 277, IBM CCSID 278, IBM CCSID 280, IBM CCSID 281, IBM CCSID 282, IBM CCSID 284, IBM CCSID 285, IBM CCSID 286, IBM EBCDIC code page 287, IBM EBCDIC code page 288, IBM EBCDIC code page 289, IBM EBCDIC code page 290, IBM EBCDIC code page 293, IBM EBCDIC code page 297, IBM EBCDIC code page 298, IBM EBCDIC code page 300, ISO-8859-8-I, CP420, CP423, ASMO-708, CP709, CP710, DOS-720, CP853, CP854, CP870, CP871, CP872, IBM CP875, IBM CP880, CP921, CP922, CP924, CP930, CP931, CP933, CP934, CP938, CP939, CP941, CP943, CP947, CP948.
+- Folded into an existing answer as an alias (3): IBM CCSID 813 (ISO 8859-7 Greek) -> ISO 8859-7, IBM CCSID 819 (ISO 8859-1) -> ISO 8859-1, CP923 -> ISO 8859-15.
+- Rejected to design/inbox-rejected/character-encoding.md: 100.
+- Left for you in the Inbox: 268 (251 unsure, 17 titles to name, 0 clash with a tiered name).

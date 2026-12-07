@@ -1,0 +1,342 @@
+# Missed-guess triage: bluetooth-profile.md (2026-12-06)
+
+## bluetooth-profile · Name a Bluetooth profile
+
+- 3D Synchronization Profile (×1): **to the Inbox** as 3D Synchronization Profile (leak): A real Bluetooth SIG profile (3DSP) for synchronizing 3D display and glasses, though few players would recall it.
+- 3G (×1): not an answer: 3G is a cellular mobile standard, not a Bluetooth profile.
+- 3G-324M (×1): not an answer: 3G-324M is an ITU multimedia telephony standard, not a Bluetooth profile.
+- A/V Control Transport Protocol (×1): not an answer: AVCTP is a Bluetooth transport protocol, not a profile.
+- A/V Distribution Transport Protocol (×1): not an answer: AVDTP is a Bluetooth transport protocol, not a profile.
+- A/V Remote Control Profile (×1): the model's name 'Audio/Video Remote Control Profile' is already in the bank: AVRCP is a real Bluetooth SIG profile for remote control of A/V devices, fairly well known.
+- A4 (×1): not an answer: A4 is a paper size, not a Bluetooth profile.
+- A5 (×1): not an answer: A5 is a paper size, not a Bluetooth profile.
+- A6 (×1): not an answer: A6 is a paper size, not a Bluetooth profile.
+- A7 (×1): not an answer: A7 is a paper size, not a Bluetooth profile.
+- A8 (×1): not an answer: A8 is a paper size, not a Bluetooth profile.
+- AAC (×1): not an answer: AAC is an audio codec, not a Bluetooth profile.
+- ATRAC (×1): not an answer: ATRAC is a Sony audio codec, not a Bluetooth profile.
+- ATT/GATT Privacy (×1): not an answer: This is not a Bluetooth profile; it names a security/privacy concept in the attribute protocol.
+- AVDTP (×1): not an answer: AVDTP is a transport protocol, not a Bluetooth profile.
+- About Bluetooth security (×1): not an answer: This is a website page title, not a Bluetooth profile.
+- About Bluetooth® LE Audio (×1): not an answer: This is a website page title, not a Bluetooth profile.
+- About Bluetooth® Mesh Networking (×1): not an answer: This is a website page title, not a Bluetooth profile.
+- About us Expand Who we are (×1): not an answer: This is website navigation text, not a Bluetooth profile.
+- Account Member login (×1): not an answer: This is website navigation text, not a Bluetooth profile.
+- Alert Notification Service (×1): not an answer: This is a GATT service; the corresponding profile is Alert Notification Profile.
+- Ambient Light Sensor NLC Profile (×1): not an answer: I am not certain this is a published Bluetooth SIG profile, so I cannot confirm it.
+- Annual reports (×1): not an answer: This is a website section title, not a Bluetooth profile.
+- Archived (×1): not an answer: This is a website label, not a Bluetooth profile.
+- Asset Tracking Profile (×1): **to the Inbox** as Asset Tracking Profile (race): I believe this is a recent Bluetooth SIG profile, but it is obscure and my confidence is moderate.
+- Assigned Numbers (×1): not an answer: Bluetooth SIG's Assigned Numbers is a registry document, not a profile.
+- Assigned numbers (×1): not an answer: Bluetooth SIG's Assigned Numbers is a registry document, not a profile.
+- Audio Input Control Service (×1): not an answer: It is a GATT service, not a profile.
+- Audio Stream Control Service (×1): not an answer: It is a GATT service, not a profile.
+- Auracast ™ broadcast audio (×1): not an answer: Auracast is a marketing name for a broadcast audio feature, not a profile.
+- Authorization Control Profile (×1): not an answer: I am not sure a profile by this name exists in the Bluetooth SIG specifications.
+- Authorization Control Service (×1): not an answer: I am not sure a service by this name exists, and it would be a service rather than a profile.
+- Automation IO Profile (×1): **to the Inbox** as Automation IO Profile (heisenbug): Bluetooth SIG defines an Automation IO Profile for industrial and home automation I/O.
+- Automation IO Service (×1): not an answer: It is a GATT service, not a profile.
+- Automotive blueprint (×1): not an answer: It is not a Bluetooth profile.
+- Awards and recognition (×1): not an answer: It is not a Bluetooth profile.
+- BL20 (×1): not an answer: It is a hardware module designation, not a profile.
+- BMW (×1): not an answer: It is a car manufacturer, not a profile.
+- BR/EDR Connection Handover Profile (×1): not an answer: I am not certain this exact profile name exists in the Bluetooth SIG specifications.
+- Basic Lightness Controller NLC Profile (×1): **to the Inbox** as Basic Lightness Controller NLC Profile (heisenbug): It is a Bluetooth SIG Network Lighting Control profile.
+- Basic Scene Selector NLC Profile (×1): **to the Inbox** as Basic Scene Selector NLC Profile (heisenbug): It is a Bluetooth SIG Network Lighting Control profile.
+- Battery Service (×1): not an answer: It is a GATT service, not a profile.
+- BenQ-Siemens (×1): not an answer: It is a former mobile phone company, not a profile.
+- Binary Sensor Profile (×1): not an answer: I am not sure a profile by this name exists in the Bluetooth SIG specifications.
+- Binary Sensor Service (×1): not an answer: It is a GATT service, not a profile.
+- BlackBerry (×1): not an answer: It is a company, not a profile.
+- Blog posts (×1): not an answer: It is not a Bluetooth profile.
+- Blood Pressure Service (×1): not an answer: It is a GATT service; the related profile is named Blood Pressure Profile.
+- Bluetooth (×1): not an answer: It is the technology itself, not a profile.
+- Bluetooth Low Energy (×1): not an answer: It is a radio technology, not a profile.
+- Bluetooth Network Encapsulation Protocol (×1): not an answer: BNEP is a protocol that the PAN profile uses, not a profile itself.
+- Bluetooth enforcement program (×1): not an answer: A certification or compliance program, not a profile.
+- Bluetooth range (×1): not an answer: A physical characteristic of the radio, not a profile.
+- Bluetooth reliability (×1): not an answer: A general quality attribute, not a profile.
+- Bluetooth security Expand (×1): not an answer: A website navigation label, not a profile.
+- Bluetooth security Expand About Bluetooth security (×1): not an answer: A website navigation label, not a profile.
+- Bluetooth technology overview (×1): not an answer: A documentation page title, not a profile.
+- Bluetooth® Channel Sounding (×1): not an answer: A ranging feature defined in the Core specification, not a profile.
+- Bluetooth® Electronic Shelf Labels (×1): **to the Inbox** as Electronic Shelf Label Profile (heisenbug): The SIG defines an Electronic Shelf Label (ESL) profile for retail pricing displays.
+- Bluetooth® High Data Throughput (×1): not an answer: A Core feature for higher-speed transport, not a profile.
+- Bluetooth® LE Audio Expand About Bluetooth® LE Audio (×1): not an answer: LE Audio is a feature set built from several profiles, not a single profile.
+- Bluetooth® LE Audio resources for developers (×1): not an answer: A documentation page title, not a profile.
+- Bluetooth® LE Audio specifications (×1): not an answer: A documentation page title, not a profile.
+- Bluetooth® Mesh Networking FAQs (×1): not an answer: A documentation page, not a profile.
+- Bluetooth® Mesh Networking glossary of terms (×1): not an answer: A documentation page, not a profile.
+- Bluetooth® NLC to DALI Gateway (×1): not an answer: A lighting gateway product, not a profile.
+- Bluetooth® Networked Lighting Control (×1): **to the Inbox** as Networked Lighting Control Profile (heisenbug): The SIG defines a Networked Lighting Control (NLC) profile for lighting systems.
+- Bluetooth® market dashboard (×1): not an answer: A market statistics page, not a profile.
+- Board of directors (×1): not an answer: An organisational body, not a profile.
+- Body Composition Service (×1): not an answer: BCS is a GATT service, not a profile.
+- Bond Management Service (×1): not an answer: A GATT service, not a profile.
+- Brand your product Expand (×1): not an answer: A website navigation label, not a profile.
+- Brand your product Expand Overview (×1): not an answer: A website navigation label, not a profile.
+- Broadcast Audio Scan Service (×1): not an answer: A GATT service, not a profile.
+- Broadcast Audio Uniform Resource Identifier (×1): not an answer: A URI data format used in the specs, not a profile.
+- Build your product Expand (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- Build your product Expand Overview (×1): not an answer: Website navigation text, not a Bluetooth profile.
+- C1-01 (×1): not an answer: Not a Bluetooth profile name or abbreviation.
+- C81 (×1): not an answer: Not a Bluetooth profile name or abbreviation.
+- CSR (×1): not an answer: Cambridge Silicon Radio is a chip company, not a profile.
+- CVSDM (×1): not an answer: A voice-coding scheme (a CVSD variant), not a profile.
+- Calendar Tasks and Notes Profile (×1): **to the Inbox** as Calendar, Tasks and Notes Profile (heisenbug): A Bluetooth SIG personal-information-management profile (CTN), though obscure.
+- Case studies (×1): not an answer: Website section text, not a Bluetooth profile.
+- Channel Sounding Inline Phase Correction Term Transfer (×1): not an answer: A technical procedure within Channel Sounding, not a named profile.
+- Common Audio Service (×1): not an answer: A GATT service specification, not a profile.
+- Communicating Bluetooth® functionality (×1): not an answer: Descriptive phrase, not a profile name.
+- Communicator (×1): not an answer: Not a Bluetooth profile name.
+- Company information Who we are (×1): not an answer: Website navigation text, not a profile.
+- Constant Tone Extension Service (×1): not an answer: Constant Tone Extension is a direction-finding feature, not a profile.
+- Continuous Glucose Monitoring Service (×1): not an answer: A GATT service, not a profile.
+- Cookware Profile (×1): not an answer: No such Bluetooth SIG profile exists.
+- Cookware Service (×1): not an answer: No such Bluetooth SIG service exists.
+- Coordinated Set Identification Profile (×1): **to the Inbox** as Coordinated Set Identification Profile (race): A Bluetooth SIG LE Audio profile (CSIP), known mainly to LE Audio specialists.
+- Coordinated Set Identification Service (×1): not an answer: The CSIS is a GATT service, not a profile.
+- Copyright policy (×1): not an answer: Website legal text, not a profile.
+- Core Running Out of Bits (×1): not an answer: Not a Bluetooth profile; sounds like a joke.
+- Core Specification (×1): not an answer: The Core Specification is a whole-standard document, not a profile.
+- Core Specification Addendum (×1): not an answer: A supplementary spec document, not a profile.
+- Core specification overviews (×1): not an answer: Documentation section, not a profile.
+- Creating a better world Expand Accessibility (×1): not an answer: Website navigation text, not a profile.
+- Current Time Service (×1): not an answer: It is a GATT service, not a profile.
+- Cycling Power Profile (×1): **to the Inbox** as Cycling Power Profile (leak): It is a Bluetooth SIG profile for transmitting power and cadence data.
+- Cycling Power Service (×1): not an answer: It is a GATT service, not a profile.
+- Cycling Speed and Cadence Service (×1): not an answer: It is a GATT service, not a profile.
+- DPOF (×1): not an answer: It is the Digital Print Order Format, not a Bluetooth profile.
+- DaimlerChrysler (×1): not an answer: It is a car manufacturer, not a Bluetooth profile.
+- Developer forums (×1): not an answer: It is not a Bluetooth profile.
+- Device Identification Profile (×1): the model's name 'Device ID Profile' is already in the bank: The SIG profile is usually called Device ID Profile (DI).
+- Device Information Service (×1): not an answer: It is a GATT service, not a profile.
+- Device Properties (×1): not an answer: It is not a Bluetooth profile.
+- Device Time Profile (×1): **to the Inbox** as Device Time Profile (race): It is a Bluetooth SIG profile for time synchronisation between devices.
+- Device Time Service (×1): not an answer: It is a GATT service, not a profile.
+- Device properties (×1): not an answer: It is not a Bluetooth profile.
+- Dimming Control NLC Profile (×1): not an answer: I am unsure this is a named SIG profile.
+- Document Name (×1): not an answer: It is not a Bluetooth profile.
+- Documents and resources (×1): not an answer: It is not a Bluetooth profile.
+- Dynamic Stream Adaptation (×1): not an answer: It is not a named Bluetooth SIG profile.
+- E50 (×1): not an answer: It is not a Bluetooth profile.
+- E71 (×1): not an answer: It is a Nokia phone model, not a Bluetooth profile.
+- EL71 (×1): not an answer: It is not a Bluetooth profile.
+- ETSI (×1): not an answer: It is a standards body, not a Bluetooth profile.
+- Elapsed Time Service (×1): not an answer: It is a GATT service, not a profile.
+- Electronic Shelf Label Profile (×1): already added to the Inbox earlier in this run: It is a Bluetooth SIG profile for electronic shelf labels.
+- Electronic Shelf Label Service (×1): not an answer: It is a GATT service, not a profile.
+- Emergency Configuration Service (×1): not an answer: It is a GATT service, not a profile.
+- Emergency Profile (×1): not an answer: No Bluetooth SIG profile by this name is known.
+- Energy Monitor NLC Profile (×1): not an answer: Not a known Bluetooth SIG profile; unsure it exists.
+- Environmental Sensing Service (×1): not an answer: This is a GATT service; the related SIG profile is the Environmental Sensing Profile.
+- Exchange of Mute Status Information Between AG and HF (×1): not an answer: A descriptive phrase, not a named Bluetooth profile.
+- Executive team (×1): not an answer: Not a Bluetooth profile.
+- Expert talks (×1): not an answer: Not a Bluetooth profile.
+- FastStream (×1): not an answer: A vendor audio technology, not a Bluetooth SIG profile.
+- Feature enhancements Expand Overview (×1): not an answer: Not a Bluetooth profile.
+- Features in development (×1): not an answer: Not a Bluetooth profile.
+- Firmware (×1): not an answer: A general term, not a Bluetooth profile.
+- Fitness Machine Profile (×1): **to the Inbox** as Fitness Machine Profile (leak): Defined in the Bluetooth SIG profile specifications (abbreviation FMP), paired with the Fitness Machine Service.
+- Fitness Machine Service (×1): not an answer: This is a GATT service (FTMS); the profile is named differently.
+- Fujifilm (×1): not an answer: A company, not a Bluetooth profile.
+- GATT Specification Supplement (×1): not an answer: A SIG document, not a profile.
+- GATT specification supplement (×1): not an answer: A SIG document, not a profile.
+- GD510 (×1): not an answer: Not a Bluetooth profile.
+- GSM (×1): not an answer: A cellular standard, not a Bluetooth profile.
+- GT-I8150 Galaxy W (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- GT-I9000 Galaxy S (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- GT-I9001 Galaxy S plus (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- GT-I9300 Galaxy S III (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- GT-I9505 Galaxy S IV (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- GT-N7000 Galaxy Note (×1): not an answer: A Samsung device model, not a Bluetooth profile.
+- GT-N7100 Galaxy Note II (×1): not an answer: A Samsung device model, not a Bluetooth profile.
+- GT-P1000 Galaxy Tab (×1): not an answer: A Samsung device model, not a Bluetooth profile.
+- GT-S5570 Galaxy mini (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- GTC (×1): not an answer: Not a Bluetooth SIG profile I can identify.
+- Galaxy S II Plus (×1): not an answer: A Samsung phone model, not a Bluetooth profile.
+- Gaming Audio Profile (×1): not an answer: I am not sure this is a profile in the Bluetooth SIG specifications.
+- Generic A/V Distribution Profile (×1): the model's name 'Generic Audio/Video Distribution Profile' is already in the bank: GAVDP is a real Bluetooth SIG profile, underpinning A2DP.
+- Generic Health Sensor Profile (×1): **to the Inbox** as Generic Health Sensor Profile (race): A real Bluetooth SIG profile for health sensor devices.
+- Generic Health Sensor Service (×1): not an answer: This is a GATT service, not a profile.
+- Generic PIM Profile (×1): not an answer: I cannot identify a Bluetooth SIG profile by this name.
+- Global Navigation Satellite System Profile (×1): **to the Inbox** as Global Navigation Satellite System Profile (race): A real Bluetooth SIG profile for GNSS receivers, abbreviated GNSS.
+- Glucose Service (×1): not an answer: This is a GATT service, not a profile.
+- Governing documents (×1): not an answer: This is a Bluetooth SIG document category, not a profile.
+- Groups and committees Expand Overview (×1): not an answer: This is website navigation text, not a profile.
+- H.263 (×1): not an answer: A video codec standard, not a Bluetooth profile.
+- HDT PHY for LE Audio (×1): not an answer: Not a profile I can identify in the Bluetooth SIG specifications.
+- HE-AAC (×1): not an answer: An audio codec, not a Bluetooth profile.
+- HID Over GATT Profile (×1): **to the Inbox** as HID over GATT Profile (leak): HOGP is a real Bluetooth SIG profile for HID devices over GATT.
+- HID Service Specification (×1): not an answer: This is a GATT service specification, not a profile.
+- HID over GATT Profile (×1): already added to the Inbox earlier in this run: HOGP is a real Bluetooth SIG profile for HID devices over GATT.
+- HTC (×1): not an answer: A phone maker, not a Bluetooth profile.
+- HTTP Proxy Service (×1): not an answer: This is a GATT service, not a profile.
+- Health Thermometer Service (×1): not an answer: This is a GATT service, not a profile.
+- Health plan disclosures (×1): not an answer: Not a Bluetooth profile.
+- Healthcare & wellness blueprint (×1): not an answer: Not a Bluetooth profile.
+- Hearing Access Service (×1): not an answer: This is a GATT service, not a profile.
+- Heart Rate Service (×1): not an answer: This is a GATT service, not a profile.
+- High Data Throughput (×1): not an answer: It is a Bluetooth core feature (AMP-based high-speed transport), not a profile in the SIG profile specifications.
+- Human Interface Device Service (×1): not an answer: The HID Service is a GATT service definition; the matching profile is the Human Interface Device Profile, so the guess names a different kind of thing.
+- IOP test events (×1): not an answer: Interoperability test events are a SIG qualification activity, not a profile.
+- IP Link Protocol (×1): not an answer: No such Bluetooth profile exists; the nearby real profile is the Internet Protocol Support Profile.
+- ISDN (×1): not an answer: ISDN is a telephony network standard with no Bluetooth profile of that name.
+- ITU-T (×1): not an answer: ITU-T is a standards body, not a Bluetooth profile.
+- Immediate Alert Service (×1): not an answer: It is a GATT service used by the Find Me Profile, not a profile itself.
+- Indoor Positioning Service (×1): not an answer: It is a GATT service definition, not a profile name.
+- Industrial & manufacturing blueprint (×1): not an answer: Not a Bluetooth profile; it reads as a generic phrase.
+- Industrial Measurement Device Profile (×1): **to the Inbox** as Industrial Measurement Device Profile (race): The Bluetooth SIG published an Industrial Measurement Device profile alongside its service, though it is obscure.
+- Industrial Measurement Device Service (×1): not an answer: It is a GATT service, not a profile, even though a matching profile exists.
+- Informational publications (×1): not an answer: This describes SIG documents in general, not a profile.
+- Insignia (×1): not an answer: Insignia is a consumer electronics brand, not a Bluetooth profile.
+- Insulin Delivery Profile (×1): **to the Inbox** as Insulin Delivery Profile (leak): The Bluetooth SIG Insulin Delivery Profile (IDP) is a real profile in its profile specifications.
+- Insulin Delivery Service (×1): not an answer: It is a GATT service used by the Insulin Delivery Profile, not a profile itself.
+- Internet (×1): not an answer: The Internet is a global network, not a Bluetooth profile.
+- Internet Protocol Support Profile (×1): **to the Inbox** as Internet Protocol Support Profile (leak): The Internet Protocol Support Profile (IPSP) is a Bluetooth SIG profile, abbreviated IPSP.
+- Interoperability tools (×1): not an answer: These are generic test tools, not a profile.
+- Interoperable Product Testing (×1): not an answer: This describes a SIG testing program, not a profile.
+- IrDA Interoperability (×1): not an answer: IrDA is an infrared standard, and this phrase is not a Bluetooth profile.
+- Join the SIG Expand (×1): not an answer: This is website navigation text, not a profile.
+- Key attributes Expand (×1): not an answer: This is website UI text, not a profile.
+- Key attributes Expand Bluetooth range (×1): not an answer: This is website UI text, not a profile.
+- LAN (×1): not an answer: The LAN Access Profile is abbreviated LAP, and it was withdrawn, so bare "LAN" does not identify a current profile.
+- LC3-SWB (×1): not an answer: This is an audio codec variant, not a profile.
+- LDAC (×1): not an answer: Sony audio codec, not a profile in the Bluetooth SIG profile specifications.
+- LE Isochronous Parameter Fast Update (×1): not an answer: A Bluetooth LE link-layer procedure or feature, not a profile.
+- LG (×1): not an answer: LG Electronics is a company, not a profile.
+- Learn about Bluetooth Expand Bluetooth technology overview (×1): not an answer: Website navigation text, not a profile.
+- Learn more (×1): not an answer: Website link text, not a profile.
+- Link Loss Service (×1): not an answer: A GATT service, not a profile; the related profile is Proximity.
+- Location and Navigation Service (×1): not an answer: A GATT service, not a profile.
+- Low Complexity Communication Codec (×1): not an answer: The LC3 audio codec, not a profile.
+- M75 (×1): not an answer: No known Bluetooth profile by this name.
+- MP2 (×1): not an answer: MPEG-1 Audio Layer II codec, not a profile.
+- MP3 (×1): not an answer: Audio codec, not a profile.
+- MPEG-4 (×1): not an answer: Multimedia standard family, not a profile.
+- Manufacturer (×1): not an answer: Generic term, not a profile.
+- Market blueprints Expand Overview (×1): not an answer: Website navigation text, not a profile.
+- Matsushita (×1): not an answer: Company name (Panasonic), not a profile.
+- Media Control Profile (×1): **to the Inbox** as Media Control Profile (race): Bluetooth SIG profile (MCP) defined alongside the Media Control Service in LE Audio specifications.
+- Media Control Service (×1): not an answer: A GATT service, not a profile.
+- Media center (×1): not an answer: Generic term, not a profile.
+- Member benefits (×1): not an answer: Website text about SIG membership, not a profile.
+- Member directory (×1): not an answer: Website text about SIG membership, not a profile.
+- Member promotion program (×1): not an answer: Website text about SIG membership, not a profile.
+- Member support (×1): not an answer: Website text about SIG membership, not a profile.
+- Mercedes-Benz (×1): not an answer: Car manufacturer, not a profile.
+- Mesh Binary Large Object Transfer Model (×1): not an answer: A Bluetooth Mesh model from the Mesh Model specification, not a profile.
+- Mesh Configuration Database Profile (×1): **to the Inbox** as Mesh Configuration Database Profile (heisenbug): Bluetooth SIG profile (MCDP) for Bluetooth Mesh network configuration databases.
+- Mesh Device Firmware Update Model (×1): not an answer: It is a Bluetooth Mesh model, not a profile.
+- Mesh Model (×1): not an answer: A generic Mesh term for models, not a named profile.
+- Mesh Profile (×1): **to the Inbox** as Mesh Profile (race): The Bluetooth Mesh Profile Specification is a real SIG profile spec.
+- Mesh Protocol (×1): not an answer: The Mesh Protocol is a specification but not a profile.
+- Microphone Control Profile (×1): **to the Inbox** as Microphone Control Profile (leak): MCP is a real SIG profile for controlling microphones.
+- Microphone Control Service (×1): not an answer: It is a GATT service, not a profile.
+- Multi Profile Specification (×1): **to the Inbox** as Multi-Profile Specification (race): The SIG Multi-Profile Specification defines how profiles coexist, and it is a real profile-level spec.
+- Multi-Channel Adaptation Protocol (×1): not an answer: MCAP is a protocol used within HDP, not a profile.
+- N71 (×1): not an answer: Not a Bluetooth profile.
+- New use cases Expand Auracast ™ broadcast audio (×1): not an answer: A feature description, not a profile.
+- Next DST Change Service (×1): not an answer: It is a GATT service, not a profile.
+- O2 (×1): not an answer: Not a Bluetooth profile.
+- OBEX (×1): not an answer: OBEX is a protocol used by profiles, not a profile itself.
+- Object Transfer Profile (×1): **to the Inbox** as Object Transfer Profile (race): The SIG Object Transfer Profile is a real profile, paired with the Object Transfer Service.
+- Object Transfer Service (×1): not an answer: It is a GATT service, not a profile.
+- Occupancy Sensor NLC Profile (×1): not an answer: I cannot identify a SIG profile by this name.
+- Origin of the name (×1): not an answer: Not a profile name.
+- Out-of-Band Pairing Uniform Resource Identifier (×1): not an answer: An OOB pairing data format, not a profile.
+- PPP (×1): not an answer: Point-to-Point Protocol is a general networking protocol, not a Bluetooth profile.
+- PTS test coverage (×1): not an answer: PTS is a test tool, not a profile.
+- Personal area network (×1): the model's name 'Personal Area Networking Profile' is already in the bank: This is the Bluetooth PAN profile, abbreviated PAN.
+- Phone Alert Status Service (×1): not an answer: It is a GATT service; the related profile is named Phone Alert Status Profile.
+- Physical Activity Monitor Profile (×1): **to the Inbox** as Physical Activity Monitor Profile (race): The SIG Physical Activity Monitor Profile is a real profile, paired with a service.
+- Physical Activity Monitor Service (×1): not an answer: It is a GATT service, not a profile.
+- Plug-and-play (×1): not an answer: A generic concept, not a Bluetooth profile.
+- Point-to-Point Protocol (×1): not an answer: PPP is a network link-layer protocol, not a Bluetooth profile.
+- Product testing (×1): not an answer: A generic qualification activity, not a profile.
+- Profile Tuning Suite (×1): not an answer: A Bluetooth SIG test tool, not a profile.
+- Published Audio Capabilities Service (×1): not an answer: A GATT service specification, not a profile.
+- Pulse Oximeter Service (×1): not an answer: A GATT service specification, not a profile.
+- Q3 (×1): not an answer: Not a Bluetooth profile.
+- Q5 (×1): not an answer: Not a Bluetooth profile.
+- Q7 (×1): not an answer: Not a Bluetooth profile.
+- Qualification Process quick start guide (×1): not an answer: A SIG documentation page, not a profile.
+- Qualification consultants (×1): not an answer: Refers to people or firms, not a profile.
+- Qualification test facilities (×1): not an answer: Refers to test labs, not a profile.
+- Qualification test tools Expand (×1): not an answer: A website navigation label, not a profile.
+- Qualification test tools Expand Profile Tuning Suite (×1): not an answer: A website navigation label containing a test tool, not a profile.
+- Qualified products (×1): not an answer: A SIG listing of certified devices, not a profile.
+- Qualify your product Expand (×1): not an answer: A website navigation label, not a profile.
+- Qualify your product Expand Overview (×1): not an answer: A website navigation label, not a profile.
+- RAYTEL (×1): not an answer: A company name, not a profile.
+- RFCOMM (×1): not an answer: A transport protocol used by profiles, not a profile itself.
+- RS-232 (×1): not an answer: A serial interface standard, not a Bluetooth profile.
+- Randomized RPA Updates (×1): not an answer: A privacy mechanism, not a profile.
+- Ranging Profile (×1): **to the Inbox** as Ranging Profile (race): The Bluetooth SIG Ranging Profile (RAP) is a defined profile in the SIG specifications.
+- Ranging Service (×1): not an answer: The Ranging Service (RAS) is a service specification, not a profile.
+- Reconnection Configuration Profile (×1): **to the Inbox** as Reconnection Configuration Profile (race): The Bluetooth SIG Reconnection Configuration Profile (RCP) is a defined profile in the SIG specifications.
+- Reconnection Configuration Service (×1): not an answer: The Reconnection Configuration Service (RCS) is a service specification, not a profile.
+- Reference Time Update Service (×1): not an answer: The Reference Time Update Service (RTUS) is a service specification, not a profile.
+- Reporting security vulnerabilities (×1): not an answer: Not a Bluetooth profile; it is a generic phrase about reporting vulnerabilities.
+- Reset Filters (×1): not an answer: Not a Bluetooth profile; it reads as a web UI control label.
+- Resources Expand (×1): not an answer: Not a Bluetooth profile; it reads as a web navigation label.
+- Resources Expand Blog posts (×1): not an answer: Not a Bluetooth profile; it reads as a web navigation label.
+- Running Speed and Cadence Service (×1): not an answer: This is a GATT service (RSCS), not a profile; the profile is named Running Speed and Cadence Profile.
+- S65 (×1): not an answer: Not a Bluetooth profile; it is a Samsung phone model number.
+- SBC (×1): not an answer: Not a profile; it is an audio codec (Subband Codec).
+- SCMS-T (×1): not an answer: Not a profile; it is a content protection scheme.
+- SCO (×1): not an answer: Not a profile; it is a link type (Synchronous Connection-Oriented).
+- SDO collaboration (×1): not an answer: Not a Bluetooth profile; it is a generic phrase about standards collaboration.
+- SDP (×1): not an answer: Not a profile; it is a protocol (Service Discovery Protocol).
+- SEAT (×1): not an answer: Not a Bluetooth profile; it is a car brand or unrelated term.
+- SGH-i900 (×1): not an answer: Not a Bluetooth profile; it is a Samsung phone model.
+- Scan Parameters Service (×1): not an answer: This is a GATT service, not a profile.
+- Scroll to top (×1): not an answer: Not a Bluetooth profile; it is a web UI label.
+- Skip to content (×1): not an answer: Not a Bluetooth profile; it is a web accessibility link label.
+- Specification (×1): not an answer: Not a Bluetooth profile; it is a generic word.
+- Specification development process (×1): not an answer: Not a Bluetooth profile; it describes a process.
+- Specifications Expand Specifications and documents (×1): not an answer: Not a Bluetooth profile; it is a web navigation label.
+- Specifications and documents (×1): not an answer: Not a Bluetooth profile; it is a generic section name.
+- Study guides (×1): not an answer: Not a Bluetooth profile; it is a generic phrase.
+- Submit an idea for a specification (×1): not an answer: Not a Bluetooth profile; it is a web form prompt.
+- Support for hearing assistance (×1): not an answer: Not a profile name; the related profile is the Hearing Access Profile.
+- T-Mobile (×1): not an answer: Not a Bluetooth profile; it is a mobile carrier.
+- TCS (×1): not an answer: Not a profile; it is a protocol (Telephony Control Specification).
+- Telephone Bearer Service (×1): not an answer: It is a GATT service specification, not a profile.
+- Terms of use (×1): not an answer: It is a website or legal page, not a Bluetooth profile.
+- Test Case Reference List (×1): not an answer: It is a SIG qualification document, not a profile.
+- Tire Pressure Monitoring System Profile (×1): not an answer: Unsure whether the SIG has published a profile under this name.
+- Tire Pressure Monitoring System Service (×1): not an answer: Unsure of a SIG service with this name, and it would be a service, not a profile.
+- Training videos (×1): not an answer: It is educational material, not a profile.
+- Transport Discovery Service (×1): not an answer: It is a GATT service, not a profile.
+- Treo Pro Smartphone (×1): not an answer: It is a Palm phone model, not a profile.
+- Tx Power Service (×1): not an answer: It is a GATT service, not a profile.
+- USB (×1): not an answer: It is a wired interface, not a Bluetooth profile.
+- User Data Service (×1): not an answer: It is a GATT service, not a profile.
+- Validated & recognized test systems (×1): not an answer: It is a SIG qualification listing, not a profile.
+- Vodafone (×1): not an answer: It is a mobile carrier, not a profile.
+- Voice Assistant Profile (×1): not an answer: Unsure whether the SIG has published a profile under this name.
+- Voice Assistant Service (×1): not an answer: Unsure of a SIG service with this name, and it would be a service, not a profile.
+- Volkswagen (×1): not an answer: It is a car manufacturer, not a profile.
+- Volume Control Service (×1): not an answer: It is a GATT service, not a profile.
+- Volume Offset Control Service (×1): not an answer: It is a GATT service, not a profile.
+- WAN (×1): not an answer: It is a network type, not a Bluetooth profile.
+- Weight Scale Profile (×1): **to the Inbox** as Weight Scale Profile (leak): It is a real SIG profile for connecting weight scales, but it is fairly obscure.
+- Weight Scale Service (×1): not an answer: It is a GATT service, not a profile.
+- Who we are (×1): not an answer: It is an organisational web page, not a profile.
+- Working Group events calendar (×1): not an answer: It is a schedule, not a profile.
+- X2 (×1): not an answer: It is a product or model name, not a profile.
+- X5 (×1): not an answer: It is a product or model name, not a profile.
+- X6 (×1): not an answer: No Bluetooth SIG profile has this name or abbreviation.
+- Z4 (×1): not an answer: No Bluetooth SIG profile has this name or abbreviation.
+- appointment details (×1): not an answer: This describes data, not a profile defined in the Bluetooth SIG specifications.
+- aptX Low Latency (×1): not an answer: This is a Qualcomm audio codec, not a Bluetooth SIG profile.
+- cochlear implant (×1): not an answer: This is a medical device; the related SIG profile is the Hearing Access Profile, which is not named this.
+- fixed-line phone (×1): not an answer: This describes a device type; the SIG profiles for phones are named differently, such as Dial-up Networking or Cordless Telephony.
+- operating system (×1): not an answer: This is a generic software concept, not a Bluetooth profile.
+- operating systems (×1): not an answer: This is a generic software concept, not a Bluetooth profile.
+- pulse-code modulation (×1): not an answer: PCM is a general audio encoding method, not a Bluetooth SIG profile.
+- serial protocols (×1): not an answer: This is a generic category; the actual SIG profile is the Serial Port Profile.
+- virtual COM port (×1): not an answer: This describes what the Serial Port Profile provides, not the profile's name.
+- virtual business cards (×1): not an answer: This describes vCard exchange, which is a feature of the Object Push Profile, not a profile name.
+- ​​HVAC Integration NLC Profile​ (×1): not an answer: I cannot confirm a Bluetooth SIG profile with this name, so I am treating it as not a member.

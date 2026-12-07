@@ -1,0 +1,529 @@
+# Missed-guess triage: hypervisor.md (2026-12-06)
+
+## hypervisor · Name a hypervisor
+
+- 32b (×1): not an answer: A bit-width number, not a hypervisor.
+- 86Box (×1): not an answer: A hardware emulator for retro PCs, not a hypervisor or virtual machine monitor.
+- A Performance Comparison of Hypervisors (×1): not an answer: A paper title, not a named hypervisor.
+- ABI (×1): not an answer: An application binary interface specification, not software.
+- AGPLv3 (×1): not an answer: A software license.
+- AI-assisted virtualization software (×1): not an answer: A generic description, not a named product.
+- AIGLX (×1): not an answer: An X.Org accelerated indirect GLX mechanism, not a hypervisor.
+- AIX (×1): not an answer: An IBM Unix operating system, not a hypervisor, though it runs on PowerVM.
+- AMD-V (×1): not an answer: A CPU hardware virtualization extension, not hypervisor software.
+- AMD-V and Intel-VT-x (×1): not an answer: Two CPU virtualization extensions, not hypervisor software.
+- ARM (×1): not an answer: A processor architecture, not a hypervisor.
+- ARM Cortex-A15 MPCore (×1): not an answer: A processor core design, not a hypervisor.
+- AUTOSAR (×1): not an answer: An automotive software standard, not a hypervisor.
+- Altair 8800 (×1): not an answer: A 1975 microcomputer, not a hypervisor.
+- Amazon ECS (×1): not an answer: A container orchestration service, not a hypervisor.
+- Amazon Machine Image (×1): not an answer: A VM disk image template, not a hypervisor.
+- Android (×1): not an answer: A mobile operating system, not a hypervisor.
+- Apache 2.0 (×1): not an answer: A software license.
+- AppScale (×1): not an answer: A cloud application platform, not a hypervisor.
+- Application (×1): not an answer: A generic term, not a named hypervisor.
+- Application containers (×1): not an answer: A generic concept, not a named hypervisor.
+- Apptainer (×1): not an answer: A container runtime, not a hypervisor.
+- BSD (×1): not an answer: An OS family, not a hypervisor, though bhyve is a BSD hypervisor.
+- Basilisk II (×1): not an answer: A classic Macintosh emulator, not a hypervisor.
+- BeOS (×1): not an answer: A discontinued operating system, not a hypervisor.
+- Blue Pill (×1): **to the Inbox** as Blue Pill (race): Joanna Rutkowska's 2006 proof-of-concept rootkit that ran as a thin hypervisor.
+- Blue Pill malware (×1): the model's name 'Blue Pill' is **in the Inbox only: still rejected in play**: Same named hypervisor-based rootkit as Blue Pill.
+- BlueStacks (×1): not an answer: Android emulator and app player, not a hypervisor or VMM.
+- Bochs (×1): not an answer: x86 emulator, not a hypervisor or VMM.
+- Bochs [ 22 ] (×1): not an answer: x86 emulator, not a hypervisor or VMM; the bracketed citation is not part of the name.
+- BrandZ (×1): not an answer: illumos branded-zone framework for running Linux userland, not a hypervisor.
+- CDDL (×1): not an answer: A software license, not a hypervisor.
+- CHARON (×1): **to the Inbox** as CHARON (race): Stromasys CHARON-VMM is a commercial hypervisor for running legacy systems.
+- CHIP-8 (×1): not an answer: Interpreted bytecode VM specification, not a hypervisor or VMM.
+- CP/CMS (×1): **to the Inbox** as CP/CMS (leak): IBM's CP/CMS, the early control program that ran virtual machines and is a historical hypervisor.
+- CTSS (×1): not an answer: Early time-sharing operating system, not a hypervisor.
+- Cambridge Scientific Center (×1): not an answer: An IBM research organization, not software.
+- Cameyo (×1): not an answer: Application virtualization and packaging tool, not a hypervisor.
+- Canonical Ltd (×1): not an answer: A company, not software.
+- Ceedo (×1): not an answer: Portable application virtualization product, not a hypervisor.
+- CentOS (×1): not an answer: Linux distribution, not a hypervisor.
+- Ceph (×1): not an answer: Distributed storage system, not a hypervisor.
+- Cgroups (×1): not an answer: Linux kernel resource-control feature, not a hypervisor.
+- CherryOS (×1): not an answer: Not a recognised hypervisor or VMM.
+- Chroot (×1): not an answer: Filesystem root-change mechanism, not a hypervisor.
+- Citrix Systems (×1): not an answer: A company, not software.
+- Citrix Virtual Apps (×1): not an answer: Application delivery product, not a hypervisor.
+- Citrix Virtual Desktops (×1): not an answer: Desktop brokering product that runs on hypervisors, not a hypervisor itself.
+- Client hypervisor (×1): not an answer: A generic category, not a named instance.
+- Cloud-native network function (×1): not an answer: A generic network-function concept, not a hypervisor.
+- CoWare (×1): not an answer: CoWare is an EDA company, not a hypervisor.
+- CoWare Virtual Platform (×1): not an answer: It is a virtual prototyping and simulation tool, not a hypervisor or VMM.
+- Cobbler (×1): not an answer: Cobbler is a Linux provisioning server, not a hypervisor.
+- Command CICS (×1): not an answer: CICS is IBM's transaction processing server, not a hypervisor.
+- Comparison of OS emulation or virtualization apps on Android (×1): not an answer: This is a comparison article, not a named hypervisor.
+- Comparison of application virtualization software (×1): not an answer: This is a comparison article, not a named hypervisor.
+- Comparison of platform virtualization software (×1): not an answer: This is a comparison article, not a named hypervisor.
+- Connectix (×1): not an answer: Connectix is a company name, not a specific hypervisor product.
+- Connectix Virtual PC (×1): **to the Inbox** as Connectix Virtual PC (leak): A named PC virtualization product that ran Windows on Mac, later acquired by Microsoft.
+- Containerization software (×1): not an answer: This is a generic category, not a named hypervisor.
+- Containers (×1): not an answer: Containers are an OS-level isolation concept, not a hypervisor or VMM.
+- Cooperative Linux (×1): **to the Inbox** as Cooperative Linux (race): A named project (coLinux) that runs Linux as a guest alongside Windows, acting as a virtualizer.
+- DOS (×1): not an answer: DOS is a single-user operating system, not a hypervisor.
+- DOS/360 (×1): not an answer: DOS/360 is an IBM operating system, not a hypervisor.
+- DOS/VS (×1): not an answer: DOS/VS is an IBM operating system, not a hypervisor.
+- DOSBox (×1): not an answer: DOSBox is a DOS emulator, not a hypervisor or VMM.
+- DOSEMU (×1): not an answer: DOSEMU is a DOS emulator for Linux, not a hypervisor or VMM.
+- Dalvik (×1): not an answer: Dalvik is Android's application runtime, a process VM rather than a hypervisor.
+- Dan Aloni (×1): not an answer: This is a person's name, not software.
+- Darwin (×1): not an answer: Darwin is the Unix-like OS core of macOS, not a hypervisor.
+- Data General (×1): not an answer: Data General is a computer company, not a hypervisor.
+- DbDOS (×1): not an answer: Not a recognised hypervisor or VMM; unsure of it as a named product.
+- Desktop (×1): not an answer: This is a generic term, not a named hypervisor.
+- Digital Equipment Corporation (×1): not an answer: DEC is a computer company, not a hypervisor.
+- DirectX (×1): not an answer: DirectX is a Microsoft graphics API, not a hypervisor.
+- Distributed Overlay Virtual Ethernet (×1): not an answer: DOVE is an overlay networking technology, not a hypervisor or VMM.
+- Distrobox (×1): not an answer: Distrobox is a container wrapper around Podman or Docker, not a hypervisor.
+- Docker (×1): not an answer: Docker is a container platform and runtime, not a hypervisor.
+- DosBox (×1): not an answer: DOSBox is a DOS emulator, not a hypervisor or VMM.
+- DragonFly BSD (×1): not an answer: DragonFly BSD is an operating system, not a hypervisor.
+- Eclipse (×1): not an answer: Eclipse is an IDE, not a hypervisor.
+- Embedded hypervisors (×1): not an answer: This is a generic category, not a named hypervisor.
+- Emulation software (×1): not an answer: This is a generic category, not a named hypervisor.
+- Ericom Software (×1): not an answer: Ericom is a software company, not a hypervisor.
+- Ethernet VPN (×1): not an answer: This is a networking concept, not a hypervisor.
+- Eucalyptus (×1): not an answer: Eucalyptus is a cloud management platform that uses hypervisors, but it is not one itself.
+- Extreme (×1): not an answer: This is not a recognisable hypervisor name.
+- Fabrice Bellard (×1): not an answer: Fabrice Bellard is a person, the author of QEMU, not a hypervisor.
+- Flatpak (×1): not an answer: Flatpak is a Linux application packaging system, not a hypervisor.
+- Free virtualization software (×1): not an answer: This is a generic category, not a named hypervisor.
+- FreeBSD (×1): not an answer: FreeBSD is an operating system, though it ships the bhyve hypervisor separately.
+- FreeBSD Jail (×1): not an answer: FreeBSD jails are OS-level containers, not hypervisors.
+- FreeBSD jail (×1): not an answer: FreeBSD jails are OS-level containers, not hypervisors.
+- FreeNAS (×1): not an answer: FreeNAS is a network-attached storage operating system, not a hypervisor.
+- GNU GPLv2 (×1): not an answer: This is a software licence, not a hypervisor.
+- GPL (×1): not an answer: This is a software licence, not a hypervisor.
+- GPL version 2 (×1): not an answer: This is a software licence, not a hypervisor.
+- GPL version 3 (×1): not an answer: This is a software licence, not a hypervisor.
+- GPLv2 (×1): not an answer: This is a software licence, not a hypervisor.
+- GXemul (×1): not an answer: GXemul is a machine emulator, not a hypervisor or VMM.
+- Ganeti (×1): not an answer: Ganeti is a cluster manager that drives existing hypervisors such as Xen and KVM, not a hypervisor itself.
+- Ganeti Web Manager (×1): not an answer: It is a web interface for managing Ganeti clusters, not a hypervisor.
+- General Dynamics Corporation (×1): not an answer: This is a company name, not hypervisor software.
+- Generic Network Virtualization Encapsulation (×1): not an answer: GENEVE is a network encapsulation protocol, not a hypervisor.
+- GlusterFS (×1): not an answer: GlusterFS is a distributed filesystem, not a hypervisor.
+- Green Hills Software (×1): not an answer: This is a company name; its products, such as INTEGRITY Multivisor, are not named by the company alone.
+- HP (×1): not an answer: HP is a company, not a named hypervisor.
+- HP Integrity Virtual Machines (×1): **to the Inbox** as HP Integrity Virtual Machines (race): HP's hypervisor for HP-UX on Integrity servers, also known as HPVM.
+- HP Virtual Connect (×1): not an answer: Virtual Connect is HP's server network I/O management product, not a hypervisor.
+- HP-UX (×1): not an answer: HP-UX is an operating system, not a hypervisor.
+- Haiku (×1): not an answer: Haiku is an operating system, not a hypervisor.
+- Hardware (×1): not an answer: This is a generic term, not a named hypervisor.
+- Hardware virtualization (×1): not an answer: This is a general concept, not a named hypervisor.
+- Hercules (×1): not an answer: Hercules is an emulator for IBM mainframe architectures, not a virtual machine monitor.
+- Hewlett-Packard (×1): not an answer: This is a company name, not a named hypervisor.
+- HiperSocket (×1): not an answer: HiperSockets is an IBM mainframe internal network interface, not a hypervisor.
+- Honeywell (×1): not an answer: This is a company name, not a named hypervisor.
+- Hooksafe (×1): not an answer: I am unsure of any hypervisor by this name; it is at most a research system for kernel hook protection.
+- Hosted (×1): not an answer: Hosted is a hypervisor category (type 2), not a named product.
+- Hyper-V Server 2008 R2 (×1): **to the Inbox** as Hyper-V Server 2008 R2 (leak): Microsoft's standalone Hyper-V hypervisor release from 2009.
+- Hyper-converged infrastructure (×1): not an answer: This is an infrastructure concept, not a hypervisor.
+- Hyper-converged infrastructures (×1): not an answer: This is an infrastructure concept, not a hypervisor.
+- Hyperjacking (×1): not an answer: Hyperjacking is an attack technique against hypervisors, not a hypervisor.
+- Hypervisor (×1): not an answer: This is the generic category word, not a named hypervisor.
+- I/O virtualization (×1): not an answer: This is a general technique, not a named hypervisor.
+- IA-64 (×1): not an answer: IA-64 is a CPU architecture, not hypervisor software.
+- IBM (×1): not an answer: IBM is a company, not a hypervisor.
+- IBM System/360-67 (×1): not an answer: This is a mainframe hardware model, not hypervisor software, though CP-67 ran on it.
+- ISO (×1): not an answer: ISO is a standards body, not a hypervisor.
+- ITRON (×1): not an answer: ITRON is a real-time operating system specification, not a hypervisor.
+- ITS (×1): not an answer: ITS is the Incompatible Timesharing System, an operating system, not a hypervisor.
+- IUCV (×1): not an answer: IUCV is an inter-VM communication facility in z/VM, not a hypervisor itself.
+- IaaS (×1): not an answer: IaaS is a cloud service model, not hypervisor software.
+- Illumos (×1): not an answer: illumos is a Unix-derived OS kernel and userland, not a hypervisor.
+- Ilwaco (×1): not an answer: Ilwaco is a town in Washington State.
+- Independent (×1): not an answer: This is not a named hypervisor.
+- InfraKit (×1): not an answer: InfraKit is Docker's infrastructure orchestration toolkit, not a hypervisor.
+- InstallFree (×1): not an answer: InstallFree is an application virtualization product, not a hypervisor or VMM.
+- Integrity Virtual Machines (×1): the model's name 'HP Integrity Virtual Machines' is **in the Inbox only: still rejected in play**: HP Integrity Virtual Machines (HPVM) is a real hypervisor for HP-UX on Integrity servers.
+- Intel (×1): not an answer: Intel is a company, not a hypervisor.
+- Intel VMX (×1): not an answer: VMX is a CPU virtualization extension, not hypervisor software.
+- Intel VT-x (×1): not an answer: VT-x is a CPU virtualization extension, not hypervisor software.
+- InterMezzo (×1): not an answer: InterMezzo is a Linux distributed filesystem, not a hypervisor.
+- Interdata (×1): not an answer: Interdata was a minicomputer manufacturer, not a hypervisor.
+- Itanium (×1): not an answer: Itanium is a CPU family, not hypervisor software.
+- JPC (×1): not an answer: JPC is a Java PC emulator, not a hypervisor or VMM.
+- JSTOR (×1): not an answer: JSTOR is a digital library, not a hypervisor.
+- Java Virtual Machine (×1): not an answer: The JVM is a process-level language runtime, not a system hypervisor or VMM, so I am unsure.
+- Jeff Dike (×1): not an answer: Jeff Dike is a person, not a hypervisor.
+- KVM oVirt (×1): not an answer: oVirt is a management platform built on KVM, not a hypervisor itself.
+- Kimchi (×1): not an answer: Kimchi is a web-based management front end for libvirt/KVM, not a hypervisor.
+- Kubernetes (×1): not an answer: Kubernetes is a container orchestrator, not a hypervisor.
+- L4 (×1): not an answer: L4 is a family of microkernels, not a named hypervisor.
+- L4Linux (×1): not an answer: L4Linux is a Linux port running on the L4 microkernel, and I am unsure it counts as a hypervisor or VMM.
+- LDoms / Oracle VM Server for SPARC (×1): **to the Inbox** as Oracle VM Server for SPARC (race): Oracle VM Server for SPARC (formerly LDoms, Logical Domains) is a real hypervisor for SPARC systems.
+- LGP-30 (×1): not an answer: The LGP-30 is a 1950s desk computer, not a hypervisor.
+- LGPL (×1): not an answer: LGPL is a software license, not a hypervisor.
+- LPARs (×1): not an answer: LPARs are partitions, a concept rather than a named hypervisor; the firmware behind them is not what was named.
+- LXC (×1): not an answer: LXC is Linux container tooling, not a virtual machine monitor.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance boilerplate, not a hypervisor.
+- Libguestfs (×1): not an answer: Libguestfs is a library for accessing VM disk images, not a hypervisor.
+- Libquantum (×1): not an answer: Libquantum is a quantum computing simulation library, not a hypervisor.
+- Libvirt (×1): not an answer: Libvirt is a management API and toolkit that drives hypervisors, not a hypervisor itself.
+- Linux (×1): not an answer: Linux is an operating system kernel; it hosts KVM but is not itself a hypervisor.
+- Linux distributions (×1): not an answer: Linux distributions are operating systems, not hypervisors.
+- Linux on IBM Z (×1): not an answer: Linux on IBM Z is a port of Linux to IBM mainframes, not a hypervisor.
+- Linux-VServer (×1): not an answer: Linux-VServer is an operating-system-level container patch, not a hypervisor.
+- List of computer system emulators (×1): not an answer: This is a Wikipedia list title, not a hypervisor.
+- List of emulators (×1): not an answer: This is a Wikipedia list title, not a hypervisor.
+- List of portable application creators (×1): not an answer: This is a Wikipedia list title, not a hypervisor.
+- Live Partition Mobility (×1): not an answer: Live Partition Mobility is an IBM feature for migrating partitions, not a hypervisor.
+- Lmctfy (×1): not an answer: Lmctfy is Google's Linux container manager, not a hypervisor.
+- Logical partition (×1): not an answer: A logical partition is a generic concept, not a named hypervisor.
+- LynuxWorks (×1): not an answer: The company is LynxWorks, and it is not a hypervisor.
+- LynxOS (×1): not an answer: LynxOS is a real-time operating system; its separate LynxSecure product is the hypervisor.
+- M68k (×1): not an answer: A Motorola CPU architecture, not a hypervisor.
+- MIPS (×1): not an answer: An instruction set architecture, not a hypervisor.
+- MITS (×1): not an answer: A 1970s hobby computer company, not a hypervisor.
+- MVS (×1): not an answer: An IBM mainframe operating system, not a hypervisor.
+- Mac OS 9 (×1): not an answer: An operating system, not a hypervisor.
+- Mach (×1): not an answer: A microkernel, not a hypervisor or virtual machine monitor.
+- Maemo (×1): not an answer: A Linux-based mobile operating system, not a hypervisor.
+- Marionnet (×1): not an answer: A network-simulation GUI, not a hypervisor.
+- Matthew Dillon (×1): not an answer: A person, not software.
+- MeP (×1): not an answer: A Toshiba processor architecture, not a hypervisor.
+- Merge (×1): not an answer: Too ambiguous to confirm as a named hypervisor or virtual machine monitor.
+- Microcode (×1): not an answer: Low-level CPU control firmware, not a hypervisor.
+- Microsoft (×1): not an answer: A company, not software.
+- Microsoft App-V (×1): not an answer: Application virtualization, not a hypervisor or virtual machine monitor.
+- Microsoft Hyper-V Server (×1): **to the Inbox** as Microsoft Hyper-V Server (leak): Microsoft's standalone hypervisor product, a real named instance.
+- Microsoft Hyper-V Server 2008 R2 (×1): **to the Inbox** as Microsoft Hyper-V Server 2008 R2 (heisenbug): A real release of Microsoft's standalone Hyper-V hypervisor.
+- Microsoft Hyper-V Server 2008 R2 [ 50 ] (×1): the model's name 'Microsoft Hyper-V Server 2008 R2' is **in the Inbox only: still rejected in play**: A real release of Microsoft's standalone Hyper-V hypervisor, with a citation marker stripped.
+- Microsoft Hyper-V Server 2012 R2 (×1): **to the Inbox** as Microsoft Hyper-V Server 2012 R2 (heisenbug): A real release of Microsoft's standalone Hyper-V hypervisor.
+- Microsoft Hyper-V Server 2012 [ 52 ] (×1): **to the Inbox** as Microsoft Hyper-V Server 2012 (heisenbug): A real release of Microsoft's standalone Hyper-V hypervisor, with a citation marker stripped.
+- Microsoft Hyper-V Server 2016 [ 54 ] (×1): **to the Inbox** as Microsoft Hyper-V Server 2016 (heisenbug): A real release of Microsoft's standalone Hyper-V hypervisor, with a citation marker stripped.
+- Microsoft Virtual Server 2005 R2 (×1): **to the Inbox** as Microsoft Virtual Server 2005 R2 (race): A real hosted virtual machine monitor from Microsoft.
+- Microsoft Windows (×1): not an answer: An operating system, not a hypervisor by itself.
+- MojoPac (×1): **to the Inbox** as MojoPac (heisenbug): A real portable virtualization product for running Windows from a USB drive.
+- MorphOS (×1): not an answer: An operating system, not a hypervisor.
+- Motorola 88000 (×1): not an answer: A CPU architecture, not a hypervisor.
+- Multi-core (×1): not an answer: A CPU design term, not a hypervisor.
+- NVGRE (×1): not an answer: A network virtualization encapsulation protocol, not a hypervisor.
+- Name (×1): not an answer: Not a named hypervisor; it is the prompt's own word.
+- Native (×1): not an answer: An adjective, not a named hypervisor.
+- Native virtualization (×1): not an answer: A generic concept, not a named hypervisor.
+- NetBSD (×1): not an answer: An operating system; its NVMM component is a hypervisor, but the name refers to the OS.
+- Network (×1): not an answer: A generic term, not a hypervisor.
+- Nimbus (×1): not an answer: No hypervisor by this name that I can cite.
+- North Carolina State University (×1): not an answer: A university, not software.
+- Novell ZENworks Application VIrtualization (×1): not an answer: An application virtualization product, not a hypervisor.
+- Nucleus (×1): not an answer: Mentor's Nucleus is an RTOS, not a known hypervisor.
+- OS containers (×1): not an answer: A generic concept, not a named hypervisor.
+- OS virtualization and emulation on Android (×1): not an answer: A descriptive phrase, not a named hypervisor.
+- OS-level virtualization (×1): not an answer: A generic concept, not a named hypervisor.
+- OS/2 (×1): not an answer: An operating system, not a hypervisor.
+- OS/360 (×1): not an answer: An operating system, not a hypervisor.
+- OSE (×1): not an answer: Enea's OSE is an RTOS; I cannot cite it as a hypervisor.
+- OSEK (×1): not an answer: An automotive OS specification, not a hypervisor.
+- OSx86 (×1): not an answer: A community project for running macOS on PCs, not a hypervisor.
+- OVPsim (×1): not an answer: A processor simulator from Imperas, not a hypervisor.
+- OVirt (×1): not an answer: oVirt is a virtualization management platform, not a hypervisor itself.
+- Omnissa Horizon (×1): not an answer: A virtual desktop infrastructure product, not a hypervisor.
+- Open vSwitch (×1): not an answer: A virtual network switch, not a hypervisor.
+- OpenBSD (×1): not an answer: An operating system; its vmm component is a hypervisor, but the name refers to the OS.
+- OpenNebula (×1): not an answer: A cloud management platform, not a hypervisor.
+- OpenNebula Systems (×1): not an answer: A company that makes a cloud management platform, not hypervisor software.
+- OpenQRM (×1): not an answer: A data-center management platform, not a hypervisor.
+- OpenSAF (×1): not an answer: A high-availability middleware framework, not a hypervisor.
+- OpenShift (×1): not an answer: A Kubernetes-based container platform, not a hypervisor.
+- OpenSolaris (×1): not an answer: An operating system, not a hypervisor or VMM.
+- OpenSolaris for System z (×1): not an answer: An operating system distribution for IBM mainframes, not a hypervisor.
+- OpenStack (×1): not an answer: A cloud infrastructure platform that manages hypervisors rather than being one.
+- OpenVMS (×1): not an answer: An operating system, not a hypervisor.
+- OpenVNet (×1): not an answer: A network virtualization system, not a hypervisor.
+- OpenVZ (×1): not an answer: Container-based OS-level virtualization with no hypervisor or VMM, so unsure it qualifies.
+- Operating system (×1): not an answer: A generic category, not a named hypervisor.
+- Operating system-level virtualization (×1): not an answer: A general concept, not a named hypervisor or VMM.
+- Oracle Corporation (×1): not an answer: A company, not a hypervisor.
+- Oracle Enterprise Manager Ops Center (×1): not an answer: A systems management product, not a hypervisor.
+- Oracle Linux (×1): not an answer: An operating system distribution, not a hypervisor.
+- Oracle VM Server for SPARC (×1): already added to the Inbox earlier in this run: A named hypervisor (formerly Logical Domains) for SPARC systems, though fairly obscure.
+- Oracle VM Server for x86 (×1): **to the Inbox** as Oracle VM Server for x86 (leak): Oracle's Xen-based hypervisor product for x86 servers.
+- Orchestration (×1): not an answer: A general concept, not a named hypervisor.
+- PA-RISC (×1): not an answer: A processor architecture, not a hypervisor.
+- PC (×1): not an answer: A generic type of computer, not a hypervisor.
+- PCem (×1): not an answer: A PC emulator, not a hypervisor or VMM.
+- PDP-1 (×1): not an answer: An early minicomputer, not a hypervisor.
+- PDP-10 (×1): not an answer: A mainframe computer, not a hypervisor.
+- PDP-11 (×1): not an answer: A minicomputer, not a hypervisor.
+- PDP-15 (×1): not an answer: A minicomputer, not a hypervisor.
+- PDP-4 (×1): not an answer: A DEC minicomputer, not a hypervisor.
+- PDP-7 (×1): not an answer: A DEC minicomputer, not a hypervisor.
+- PDP-8 (×1): not an answer: A DEC minicomputer, not a hypervisor.
+- PDP-9 (×1): not an answer: A DEC minicomputer, not a hypervisor.
+- POWER4 (×1): not an answer: An IBM processor generation, not a hypervisor.
+- POWER5 (×1): not an answer: An IBM processor generation, not a hypervisor.
+- POWER6 (×1): not an answer: An IBM processor generation, not a hypervisor.
+- POWER7 (×1): not an answer: An IBM processor generation, not a hypervisor.
+- POWER8 (×1): not an answer: An IBM processor generation, not a hypervisor.
+- POWER9 (×1): not an answer: An IBM processor generation, not a hypervisor.
+- PR/SM (×1): **to the Inbox** as PR/SM (leak): IBM's Processor Resource/Systems Manager is a mainframe hypervisor (LPAR manager).
+- Pano Logic (×1): not an answer: A thin-client hardware company, not a hypervisor.
+- Parallel Virtual Machine (×1): not an answer: PVM is a message-passing library, not a virtual machine monitor.
+- Parallels RAS (×1): not an answer: A remote application and desktop broker, not a hypervisor.
+- Parallels Server for Mac (×1): **to the Inbox** as Parallels Server for Mac (race): A Parallels server virtualization product for Mac hardware built on a hypervisor.
+- Parallels Workstation Extreme (×1): **to the Inbox** as Parallels Workstation Extreme (heisenbug): A Parallels desktop virtualization product that ran virtual machines on x86 PCs.
+- Paravirtualized (×1): not an answer: A virtualization technique, not a named hypervisor.
+- PearPC (×1): not an answer: A PowerPC emulator, not a hypervisor.
+- Perkin-Elmer (×1): not an answer: A scientific instrument company, not a hypervisor.
+- Platform virtualization software (×1): not an answer: A generic category, not a named instance.
+- Player (×1): not an answer: Too ambiguous to identify a specific named hypervisor.
+- Podman (×1): not an answer: A container engine, not a hypervisor.
+- Popek and Goldberg virtualization requirements (×1): not an answer: A set of theoretical criteria, not software.
+- Porting (×1): not an answer: A general activity, not a hypervisor.
+- Poul-Henning Kamp (×1): not an answer: A person, not a hypervisor.
+- Power (×1): not an answer: Refers to IBM's POWER processor architecture, not a hypervisor.
+- Power10 (×1): not an answer: An IBM POWER10 processor, not a hypervisor.
+- PowerPC (×1): not an answer: A processor architecture; the hypervisor is PowerVM, which is not named here.
+- Proprietary (×1): not an answer: A licensing adjective, not a named hypervisor.
+- Proxmox (×1): **to the Inbox** as Proxmox VE (leak): Proxmox VE is a named open-source virtualisation platform built on KVM and LXC.
+- Proxmox VE (×1): already added to the Inbox earlier in this run: Proxmox VE is a named open-source virtualisation platform built on KVM and LXC.
+- Puppet (×1): not an answer: A configuration management tool, not a hypervisor.
+- Q (×1): not an answer: A single letter, not a named hypervisor.
+- QCOW (×1): not an answer: A disk image format, not a hypervisor.
+- QCOW2 (×1): not an answer: A disk image format, not a hypervisor.
+- QEMU w/ kqemu module (×1): the model's name 'QEMU' is already in the bank: QEMU is a named hypervisor/VMM, here run with the historic kqemu accelerator module.
+- QEMU w/ qvm86 module (×1): the model's name 'QEMU' is already in the bank: QEMU is a named hypervisor/VMM, here run with the historic qvm86 accelerator module.
+- QNX (×1): not an answer: QNX is a real-time operating system; only the separate QNX Hypervisor product counts.
+- QPL (×1): not an answer: The Q Public License, a software licence, not a hypervisor.
+- QuickTransit (×1): not an answer: A binary translation product, not a hypervisor.
+- Qumranet (×1): not an answer: The company that developed KVM, not a hypervisor itself.
+- R2 (×1): not an answer: Not a named hypervisor.
+- RDP (×1): not an answer: The Remote Desktop Protocol, not a hypervisor.
+- RHEL (×1): not an answer: Red Hat Enterprise Linux is an operating system, not a hypervisor.
+- RISC-V (×1): not an answer: An instruction set architecture, not a hypervisor.
+- RTEMS (×1): not an answer: A real-time operating system, not a hypervisor.
+- RTS (×1): not an answer: Too ambiguous to identify a specific hypervisor.
+- RTS Hypervisor (×1): **to the Inbox** as RTS Hypervisor (heisenbug): A real-time hypervisor product from Real-Time Systems GmbH.
+- Rawdisk (×1): not an answer: A raw disk storage format, not a hypervisor.
+- Real-Time Systems GmbH (×1): not an answer: A company, not a hypervisor.
+- Red Hat Enterprise Linux (×1): not an answer: It is an operating system distribution that includes KVM, not a hypervisor itself.
+- Related kernel features (×1): not an answer: A generic phrase, not a named hypervisor.
+- Remote Desktop Services (×1): not an answer: A Windows remote access service, not a hypervisor.
+- Remote Graphics Software (×1): not an answer: A remote desktop product, not a hypervisor.
+- RemoteFX (×1): not an answer: A GPU virtualization and remoting feature, not a hypervisor.
+- Renesas (×1): not an answer: A semiconductor company, not software.
+- RingCube vDesk (×1): not an answer: A virtual desktop product, and unsure it is a hypervisor or VMM.
+- Robert P. Goldberg (×1): not an answer: A person, the author of early virtual machine research, not software.
+- Royal McBee (×1): not an answer: A computer manufacturer, not a hypervisor.
+- Rudder (×1): not an answer: A configuration management tool, not a hypervisor.
+- Rump kernel (×1): not an answer: A unikernel-style anykernel, not a hypervisor or VMM.
+- S/390 (×1): not an answer: An IBM mainframe hardware architecture, not a hypervisor.
+- SGI (×1): not an answer: A computer company, not software.
+- SIMH (×1): not an answer: A hardware emulator framework, not a hypervisor or VMM.
+- SIMMON (×1): not an answer: Unsure whether this is a named hypervisor or VMM.
+- SIMNET (×1): not an answer: A military simulation network, not a hypervisor.
+- SMP (×1): not an answer: Symmetric multiprocessing, a concept rather than a hypervisor.
+- SPARC (×1): not an answer: A processor architecture, not a hypervisor.
+- SPARC T series (×1): not an answer: A line of Oracle server hardware, not a hypervisor.
+- SPECvirt (×1): not an answer: A virtualization benchmark suite, not a hypervisor.
+- SUSE (×1): not an answer: A Linux distributor company, not a hypervisor.
+- SVISTA (×1): not an answer: Unsure whether this is a named hypervisor or VMM.
+- SWsoft (×1): not an answer: A company name, not hypervisor software.
+- SYSGO (×1): not an answer: A company that makes PikeOS, so the company name itself is not a hypervisor.
+- Salt (×1): not an answer: SaltStack, a configuration management tool, not a hypervisor.
+- Scientific Data Systems (×1): not an answer: A 1960s computer company, not a hypervisor or VMM.
+- Sebastian Biallas (×1): not an answer: A person, not a hypervisor or VMM; known for the PearPC emulator.
+- Serenity Systems International (×1): not an answer: A company making Amiga hardware and software, not a hypervisor or VMM.
+- SheepShaver (×1): not an answer: A PowerPC Macintosh emulator, not a hypervisor or VMM.
+- Simics (×1): not an answer: A full-system simulator from Wind River, not a hypervisor or VMM.
+- Simple Protocol for Independent Computing Environments (×1): not an answer: This expands to SPICE, a remote display protocol, not a hypervisor.
+- SmartOS (×1): **to the Inbox** as SmartOS (race): An illumos-based OS from Joyent that runs KVM virtual machines and zones, so it functions as a hypervisor platform.
+- Snapshots (×1): not an answer: A generic VM feature, not a named hypervisor.
+- Solaris (×1): not an answer: An operating system; its Logical Domains feature is a hypervisor, but Solaris itself is not one.
+- Solaris 10 (×1): not an answer: An operating system release, not a hypervisor.
+- Solaris Containers (×1): not an answer: OS-level virtualization (zones), not a hypervisor or VMM.
+- Specialized (×1): not an answer: An ordinary adjective, not a named hypervisor.
+- Sprite (×1): not an answer: A Berkeley research operating system, not a hypervisor.
+- Storage virtualization (×1): not an answer: A general concept, not a named hypervisor or VMM.
+- Stratoscale (×1): not an answer: A company selling hyperconverged infrastructure software, not a named hypervisor.
+- Stromasys (×1): not an answer: A company making legacy-system emulators, not a named hypervisor.
+- SubOS (×1): not an answer: No known hypervisor or VMM by this name.
+- SubVirt (×1): **to the Inbox** as SubVirt (heisenbug): A 2006 Microsoft Research and University of Michigan research prototype of a VMM-based rootkit.
+- Sun Microsystems (×1): not an answer: A company, not a hypervisor or VMM.
+- SuperH (×1): not an answer: A CPU architecture from Hitachi, not a hypervisor.
+- Superdome (×1): not an answer: An HP server line; partitioning is hardware-based, not a hypervisor.
+- Supervisor Call instruction (×1): not an answer: A CPU instruction (SVC), not a hypervisor.
+- Symantec Workspace Virtualization (×1): not an answer: An application virtualization product, not a hypervisor or VMM.
+- Symbian (×1): not an answer: A mobile operating system, not a hypervisor.
+- Synnefo (×1): not an answer: Open-source cloud management software, not a hypervisor.
+- Synopsys (×1): not an answer: An EDA software company, not a hypervisor.
+- Sysjail (×1): not an answer: A process-confinement jail tool, not a hypervisor.
+- Systancia (×1): not an answer: A company selling desktop virtualization and access products, not a hypervisor.
+- System Center Virtual Machine Manager (×1): not an answer: A Microsoft management console for Hyper-V hosts, not a hypervisor or VMM itself.
+- System z (×1): not an answer: An IBM mainframe hardware line, not a hypervisor.
+- System/3 (×1): not an answer: An IBM computer model, not a hypervisor.
+- System/360 (×1): not an answer: An IBM mainframe hardware family, not a hypervisor.
+- System/370 (×1): not an answer: An IBM mainframe hardware family, not a hypervisor.
+- System/390 (×1): not an answer: An IBM mainframe hardware family, not a hypervisor.
+- TMS320C64xx (×1): not an answer: A Texas Instruments DSP processor family, not a hypervisor.
+- TOPS-10 (×1): not an answer: A DEC operating system, not a hypervisor.
+- TOPS-20 (×1): not an answer: A DEC operating system, not a hypervisor.
+- TRANGO (×1): **to the Inbox** as TRANGO Virtual Processors (heisenbug): Short name for TRANGO Virtual Processors, a commercial embedded hypervisor.
+- TRANGO Virtual Processors (×1): already added to the Inbox earlier in this run: A commercial embedded hypervisor product (TRANGO VP).
+- TSS/360 (×1): not an answer: An IBM time-sharing operating system, not a hypervisor.
+- TSS/370 (×1): not an answer: An IBM time-sharing operating system, not a hypervisor.
+- Tahoe-LAFS (×1): not an answer: A distributed storage system, not a hypervisor.
+- Tensilica (×1): not an answer: A processor IP core company, not a hypervisor.
+- Teradici (×1): not an answer: A remote display protocol vendor, not a hypervisor.
+- Texas Instruments (×1): not an answer: A semiconductor company, not a hypervisor.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer phrase, not a hypervisor.
+- TinyOS (×1): not an answer: An operating system for sensor networks, not a hypervisor.
+- Tools (×1): not an answer: A generic word, not a named hypervisor.
+- Toshiba (×1): not an answer: An electronics company, not a hypervisor.
+- Transitive Corp (×1): not an answer: Maker of QuickTransit binary translation, not a hypervisor.
+- Turbo (×1): not an answer: Turbo is a generic term, not a named hypervisor or VMM.
+- Turbonomic (×1): not an answer: Turbonomic is an IT resource-optimization platform, not a hypervisor.
+- UTM (×1): not an answer: UTM is a GUI front end for QEMU and Apple's virtualization framework, not a hypervisor itself.
+- UltraSPARC T1 (×1): not an answer: UltraSPARC T1 is a Sun processor, not hypervisor software.
+- UltraSPARC T2 (×1): not an answer: UltraSPARC T2 is a Sun processor, not hypervisor software.
+- Ultrix (×1): not an answer: Ultrix is a Unix operating system, not a hypervisor.
+- Univention Corporate Server (×1): not an answer: It is a server management platform, not a hypervisor or VMM.
+- University of Michigan (×1): not an answer: This is a university, not a hypervisor.
+- University of Oxford (×1): not an answer: This is a university, not a hypervisor.
+- University of Washington (×1): not an answer: This is a university, not a hypervisor.
+- Unix (×1): not an answer: Unix is an operating system family, not a hypervisor.
+- Unix-like (×1): not an answer: Unix-like is a generic OS category, not a hypervisor.
+- User Mode Linux (×1): **to the Inbox** as User Mode Linux (leak): User Mode Linux runs a Linux kernel as a user-space guest, a named paravirtualizing VMM.
+- User-mode Linux (×1): already added to the Inbox earlier in this run: User Mode Linux runs a Linux kernel as a user-space guest, a named paravirtualizing VMM.
+- VAX (×1): not an answer: VAX is a DEC hardware architecture, not a hypervisor.
+- VAX/VMS (×1): not an answer: VAX/VMS is an operating system, not a hypervisor.
+- VDI (×1): not an answer: VDI is a desktop virtualization concept, not a named hypervisor.
+- VHD (×1): not an answer: VHD is a virtual disk file format, not a hypervisor.
+- VM (×1): not an answer: VM is a generic term for a virtual machine, not a named hypervisor.
+- VM family (×1): not an answer: This is a vague grouping, not a specific named hypervisor.
+- VM/CMS (×1): **to the Inbox** as VM/CMS (race): VM/CMS names IBM's VM/370 hypervisor environment, with CP as the VMM component.
+- VM/XA (×1): **to the Inbox** as VM/XA (heisenbug): VM/XA is IBM's hypervisor operating system for the System/370-XA architecture.
+- VMDK (×1): not an answer: VMDK is VMware's virtual disk format, not a hypervisor.
+- VMGL (×1): not an answer: VMGL is a research system for 3D graphics in VMs, not a hypervisor.
+- VMI (×1): not an answer: VMI was a paravirtualization interface specification, not a hypervisor or VMM.
+- VMM (×1): not an answer: It is the generic category name (virtual machine monitor), not a named instance.
+- VMmark (×1): not an answer: It is VMware's benchmark suite, not a hypervisor.
+- VMware (×1): not an answer: It is a company name, not a specific hypervisor product.
+- VMware ESX Server 2.5.3 (×1): **to the Inbox** as VMware ESX Server 2.5.3 (leak): A real release of VMware's ESX Server hypervisor.
+- VMware ESX Server 3.0 (×1): **to the Inbox** as VMware ESX Server 3.0 (leak): A real release of VMware's ESX Server hypervisor.
+- VMware ESX Server 3.0 atp (×1): not an answer: I cannot confirm that an 'atp' edition of ESX Server 3.0 exists.
+- VMware ESX Server 4.0 (×1): **to the Inbox** as VMware ESX Server 4.0 (leak): A real release of VMware's ESX Server hypervisor.
+- VMware ESXi Server (×1): the model's name 'VMware ESXi' is already in the bank: ESXi is VMware's bare-metal hypervisor, commonly called 'ESXi Server'.
+- VMware ESXi Server 5.5 (×1): **to the Inbox** as VMware ESXi 5.5 (leak): A real release of VMware's ESXi hypervisor.
+- VMware ESXi VMware vSphere (×1): the model's name 'VMware ESXi' is already in the bank: The answer names ESXi, a real hypervisor, though the string is garbled and mixes in vSphere.
+- VMware Fusion 2.0 (×1): **to the Inbox** as VMware Fusion 2.0 (leak): A real release of VMware Fusion, a desktop hypervisor for macOS.
+- VMware Infrastructure (×1): **to the Inbox** as VMware Infrastructure (leak): The pre-vSphere suite built around the ESX Server hypervisor.
+- VMware Player 15.0 [ 42 ] (×1): **to the Inbox** as VMware Player 15.0 (leak): A real release of VMware Player, a hypervisor-based desktop app; the bracketed citation marker is ignored.
+- VMware ThinApp (×1): not an answer: It is an application virtualization tool, not a hypervisor.
+- VMware VMFS (×1): not an answer: It is a cluster file system, not a hypervisor.
+- VMware Workstation 5.5 (×1): **to the Inbox** as VMware Workstation 5.5 (leak): A real release of VMware Workstation, a hosted hypervisor.
+- VMware Workstation 6.0 (×1): **to the Inbox** as VMware Workstation 6.0 (leak): A real release of VMware Workstation, a hosted hypervisor.
+- VMware Workstation 7.0 and 8.0 (×1): **to the Inbox** as VMware Workstation 7.0 and 8.0 (leak): Both versions are real releases of VMware Workstation, a hosted hypervisor.
+- VMware vSphere (×1): **to the Inbox** as VMware vSphere (npe): vSphere is VMware's virtualization platform built around the ESXi hypervisor.
+- Vagrant (×1): not an answer: It is a VM management tool that drives hypervisors, not a hypervisor itself.
+- Virt-manager (×1): not an answer: It is a GUI front end for libvirt, not a hypervisor.
+- Virtual DOS machine (×1): not an answer: It is a DOS emulation layer, not a named hypervisor or VMM product.
+- Virtual Extensible LAN (×1): not an answer: It is VXLAN, a network encapsulation protocol, not a hypervisor.
+- Virtual Iron 3.1 (×1): the model's name 'Virtual Iron' is already in the bank: Virtual Iron was a commercial Xen-based hypervisor product, and version 3.1 was a real release.
+- Virtual Iron 4.2 (×1): the model's name 'Virtual Iron' is already in the bank: Virtual Iron was a commercial Xen-based hypervisor product, and version 4.2 was a real release.
+- Virtual Machine (×1): not an answer: A generic term for a guest environment, not a named hypervisor.
+- Virtual Machine Manager (×1): not an answer: A generic phrase; Microsoft's SCVMM is a management console, not a hypervisor.
+- Virtual PC 2007 (×1): **to the Inbox** as Virtual PC 2007 (leak): Microsoft's hosted virtual machine monitor, released in 2007.
+- Virtual PC 7 for Mac (×1): **to the Inbox** as Virtual PC 7 for Mac (race): Virtual PC for Mac version 7, a hosted virtual machine monitor for macOS.
+- Virtual Platform (×1): not an answer: A generic phrase, not a named hypervisor.
+- Virtual Server 2005 R2 (×1): **to the Inbox** as Virtual Server 2005 R2 (race): Microsoft's hosted virtual machine monitor, a 2005 R2 release.
+- Virtual kernel architectures (×1): not an answer: A generic description of a design approach, not a named product.
+- Virtual machine (×1): not an answer: A generic term for a guest environment, not a named hypervisor.
+- Virtual machines (×1): not an answer: A generic plural term, not a named hypervisor.
+- Virtual memory (×1): not an answer: An OS memory-management concept, not a hypervisor.
+- Virtual security switch (×1): not an answer: A generic networking term, not a hypervisor.
+- VirtualLogix VLX (×1): **to the Inbox** as VirtualLogix VLX (race): A real embedded hypervisor product, later acquired by Wind River.
+- VirtualPC 7 for Mac (×1): already added to the Inbox earlier in this run: Virtual PC for Mac version 7, a hosted virtual machine monitor for macOS.
+- Virtualization (×1): not an answer: A general concept, not a named hypervisor.
+- Virtualization software (×1): not an answer: A generic category, not a named hypervisor.
+- Virtualization software for Linux (×1): not an answer: A generic category, not a named hypervisor.
+- Virtualization software that uses GTK (×1): not an answer: A vague description, not a named hypervisor.
+- Virtuozzo (×1): **to the Inbox** as Virtuozzo (leak): A real virtualization platform from Virtuozzo, covering containers and VMs via a KVM-based hypervisor.
+- Virtuozzo Inc (×1): not an answer: A company name, not a named hypervisor or VMM software.
+- Virtutech (×1): not an answer: A company known for the Simics simulator, not a hypervisor.
+- Vkernel (×1): not an answer: Only a generic term for a virtual kernel concept; no clearly named hypervisor.
+- Vx32 (×1): **to the Inbox** as vx32 (heisenbug): A real x86 virtual machine for sandboxing untrusted code, by Russ Cox.
+- VxWorks (×1): not an answer: A real-time operating system, not a hypervisor.
+- VyOS (×1): not an answer: A network router operating system, not a hypervisor.
+- Vyatta (×1): not an answer: A network router operating system, not a hypervisor.
+- Wanova (×1): not an answer: Wanova was a desktop virtualization and image-management company, not a hypervisor or VMM.
+- Win4Lin (×1): not an answer: Win4Lin is a Windows-on-Linux desktop virtualization product, and I am unsure it qualifies as a named hypervisor.
+- Wind River (×1): not an answer: Wind River is a company name, not a specific hypervisor product.
+- Wind River Hypervisor (×1): **to the Inbox** as Wind River Hypervisor (heisenbug): Wind River Hypervisor is a real commercial hypervisor product from Wind River.
+- Wind River VxWorks MILS Platform (×1): **to the Inbox** as VxWorks MILS Platform (heisenbug): VxWorks MILS Platform is a real Wind River separation-kernel product that provides hypervisor-style partitioning.
+- Wind River hypervisor (×1): already added to the Inbox earlier in this run: Wind River Hypervisor is a real commercial hypervisor product from Wind River.
+- Windows (×1): not an answer: Windows is an operating system family, not a hypervisor, though it includes Hyper-V.
+- Windows 2000 (×1): not an answer: Windows 2000 is an operating system version, not a hypervisor.
+- Windows 2003 (×1): not an answer: Windows Server 2003 is an operating system version, not a hypervisor.
+- Windows 2008 (×1): not an answer: Windows Server 2008 is an operating system version, not a hypervisor.
+- Windows 8 (×1): not an answer: Windows 8 is an operating system version, not a hypervisor.
+- Windows NT (×1): not an answer: Windows NT is an operating system kernel family, not a hypervisor.
+- Windows Server 2008 (×1): not an answer: Windows Server 2008 is an operating system version, though it introduced Hyper-V, it is not itself a hypervisor.
+- Windows Server 2012 (×1): not an answer: Windows Server 2012 is an operating system version, not a hypervisor.
+- Windows Subsystem for Linux (×1): not an answer: WSL is a compatibility layer, though WSL 2 uses a lightweight Hyper-V VM, it is not a named hypervisor.
+- Windows Vista (×1): not an answer: Windows Vista is an operating system version, not a hypervisor.
+- Windows XP (×1): not an answer: Windows XP is an operating system version, not a hypervisor.
+- Windows on Windows (×1): not an answer: Windows on Windows (WOW) is a subsystem for running 16-bit applications, not a hypervisor.
+- Windows on Windows Virtual DOS machine (×1): not an answer: NTVDM is a DOS emulation subsystem, not a hypervisor or VMM.
+- WindowsCE (×1): not an answer: Windows CE is an operating system, not a hypervisor.
+- Workload Partitions (×1): not an answer: Workload Partitions (WPARs) are an AIX OS-level container feature, not a hypervisor.
+- X11 (×1): not an answer: X11 is a windowing system protocol, not a hypervisor.
+- XScale (×1): not an answer: XScale is an ARM processor microarchitecture, not a hypervisor.
+- Xen XCP-ng XenServer [ 55 ] [ 56 ] [ 57 ] [ 58 ] (×1): the model's name 'Xen' is already in the bank: Xen is a well-known open-source Type-1 hypervisor, and the guess names it along with related products.
+- Xen XenServer (×1): the model's name 'XenServer' is already in the bank: XenServer is Citrix's commercial hypervisor product built on Xen.
+- XenClient (×1): **to the Inbox** as XenClient (race): Citrix's type-1 hypervisor for running client desktops, a named Xen-derived product.
+- Xensource (×1): not an answer: A company name (the original Xen developer), not a hypervisor.
+- XorMon (×1): not an answer: No known hypervisor or VMM by this name.
+- Z80 (×1): not an answer: A Zilog 8-bit CPU, not a hypervisor.
+- ZeroVM (×1): **to the Inbox** as ZeroVM (heisenbug): A lightweight virtual machine monitor project built on Native Client, documented on GitHub.
+- ^ Requires patches/recompiling (×1): not an answer: A note fragment, not a hypervisor name.
+- beta (×1): not an answer: A release-stage word, not a hypervisor.
+- books (×1): not an answer: Not a hypervisor.
+- cgroups (×1): not an answer: A Linux resource-control kernel feature, not a hypervisor.
+- chroot (×1): not an answer: A Unix filesystem-root syscall, not a hypervisor.
+- classic Mac OS (×1): not an answer: An operating system, not a hypervisor.
+- cluster (×1): not an answer: A generic term, not a hypervisor.
+- drivers (×1): not an answer: Generic software components, not a hypervisor.
+- eBPF (×1): not an answer: An in-kernel bytecode virtual machine, not a hypervisor.
+- eComStation (×1): not an answer: An operating system, not a hypervisor.
+- eCos (×1): not an answer: An embedded real-time operating system, not a hypervisor.
+- floppy (×1): not an answer: A storage medium, not a hypervisor.
+- folders (×1): not an answer: Not a hypervisor.
+- gVisor (×1): not an answer: A user-space application kernel for sandboxing, not a hypervisor.
+- hyper- (×1): not an answer: A word fragment, not a named hypervisor.
+- illumos (×1): not an answer: A Unix operating system, not a hypervisor.
+- kernel (×1): not an answer: A generic OS component, not a hypervisor.
+- lmctfy (×1): not an answer: A Google container-management project, not a hypervisor.
+- macOS (×1): not an answer: An operating system, not a hypervisor.
+- malware (×1): not an answer: A category of malicious software, not a hypervisor.
+- nPar (×1): not an answer: nPar is HP's nPartitions hardware partitioning feature, not a hypervisor.
+- news (×1): not an answer: Not a hypervisor or virtual machine monitor.
+- oVirt (×1): not an answer: oVirt is a virtualization management platform that drives KVM, not a hypervisor itself.
+- pSeries (×1): not an answer: pSeries is IBM's POWER server line, not a hypervisor.
+- pfSense (×1): not an answer: pfSense is a FreeBSD-based firewall and router distribution.
+- porting (×1): not an answer: A generic word, not a hypervisor.
+- process (×1): not an answer: A generic term, not a hypervisor.
+- qvm86 (×1): not an answer: No known hypervisor or VMM by this name.
+- relate (×1): not an answer: A generic word, not a hypervisor.
+- removed (×1): not an answer: A generic word, not a hypervisor.
+- rkt (×1): not an answer: rkt is a container runtime, not a hypervisor.
+- scholar (×1): not an answer: A generic word, not a hypervisor.
+- seccomp (×1): not an answer: seccomp is a Linux syscall filtering mechanism, not a hypervisor.
+- super- (×1): not an answer: A prefix fragment, not a hypervisor.
+- sysjail (×1): not an answer: A process sandboxing tool, not a hypervisor or VMM.
+- vCloud (×1): not an answer: VMware vCloud is a cloud management product, not a hypervisor.
+- vkernel (×1): **to the Inbox** as vkernel (heisenbug): DragonFly BSD's vkernel is a virtual kernel facility that runs a guest kernel as a userspace process, closely tied to its VMM support.
+- x86 (×1): not an answer: x86 is an instruction set architecture, not a hypervisor.
+- z/Architecture (×1): not an answer: z/Architecture is IBM's mainframe instruction set architecture, not a hypervisor.
+- z/OS (×1): not an answer: z/OS is an operating system, not a hypervisor.
+- z/TPF (×1): not an answer: z/TPF is an IBM transaction-processing operating system, not a hypervisor.
+- z/VSE (×1): not an answer: z/VSE is an IBM operating system, not a hypervisor.
+- zSeries (×1): not an answer: zSeries is an IBM mainframe hardware line, not a hypervisor.
+- μC/OS-II (×1): not an answer: μC/OS-II is a real-time operating system, not a hypervisor.
+- μITRON (×1): not an answer: μITRON is a real-time operating system specification, not a hypervisor.

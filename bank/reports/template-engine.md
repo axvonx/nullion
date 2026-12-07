@@ -188,3 +188,24 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/template-engine.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (32): Tornado templates, Stencil, art-template, Beard, CTPP, Carbone, Chevron, DotLiquid, Dwoo, ECT, Epsilon Generation Language, Fenom, GoRazor, Hamlit, Kajiki, Kid, Maud, Nevow, Qentem, RainTPL, RazorLight, Rocker, rust-mustache, Savant, Scalate, Scriban, Soy, Stubble, TinyButStrong, Trimou, Volt, Whisker.
+- Folded into an existing answer as an alias (17): Django -> Django templates, GRMustache.swift -> Mustache, Handlebars-rust -> Handlebars, Handlebars.Net -> Handlebars, Handlebars.java -> Handlebars, Handlebars.scala -> Handlebars, JMustache -> Mustache, Jinja2Cpp -> Jinja, Laravel Blade -> Blade, liquid-rust -> Liquid, LiquidJS -> Liquid, Mustache.go -> Mustache, Mustache.java -> Mustache, Mustache.php -> Mustache, Pug4J -> Pug, Twig.js -> Twig, Velocity.js -> Velocity.
+- Rejected to design/inbox-rejected/template-engine.md: 1.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Consolidate.js, Fluid, JStachio, Hepek, Hero, Raymond.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/template-engine.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): lua-resty-template, mstch.
+- Folded into an existing answer as an alias (2): Blade One -> Blade, Apache FreeMarker -> FreeMarker.
+- Rejected to design/inbox-rejected/template-engine.md: 3.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

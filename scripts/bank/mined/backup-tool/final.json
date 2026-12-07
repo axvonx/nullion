@@ -1,1067 +1,118 @@
 {
  "backup-tool": [
   {
-   "name": "rsync",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "tar",
-   "aliases": [
-    "Tar (computing)"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "dump",
-   "aliases": [
-    "Dump (Unix)"
-   ],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Time Machine",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "Clonezilla",
-   "aliases": [],
-   "judge": "off-by-one"
-  },
-  {
-   "name": "cpio",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Borg",
-   "aliases": [
-    "BorgBackup",
-    "Borg (backup software)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Attic",
-   "aliases": [],
-   "judge": "race",
-   "pin": "bitflip"
-  },
-  {
-   "name": "restic",
-   "aliases": [],
-   "judge": "npe"
-  },
-  {
-   "name": "Bacula",
-   "aliases": [
-    "Bacula Enterprise"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Veeam",
-   "aliases": [
-    "Veeam Backup & Replication"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Acronis True Image",
-   "aliases": [
-    "Acronis"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Duplicity",
-   "aliases": [
-    "Duplicity (software)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "duply",
+   "name": "cpdup",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "rsnapshot",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Amanda",
-   "aliases": [
-    "Amanda (software)",
-    "Zmanda"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Norton Ghost",
-   "aliases": [
-    "Ghost (disk utility)",
-    "Ghost"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Backblaze",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "BackupPC",
+   "name": "Dropsuite",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Timeshift",
+   "name": "Infinite Disk",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Macrium Reflect",
+   "name": "Synology Cloud Station Backup",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "pgBackRest",
+   "name": "Syncovery",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "Partimage",
+   "name": "cdbackup",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "FSArchiver",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "AFIO",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Kopia",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bareos",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Back In Time",
-   "aliases": [
-    "Back in Time (Linux software)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Déjà Dup",
-   "aliases": [
-    "deja-dup"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Vorta",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Pika Backup",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "borgmatic",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "btrbk",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Snapper",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "dar",
-   "aliases": [
-    "Dar (disk archiver)",
-    "disk archiver"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "bup",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "rdiff-backup",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Duplicati",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "backupninja",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "luckyBackup",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Dirvish",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Burp",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Tarsnap",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Relax-and-Recover",
-   "aliases": [
-    "rear"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Mondo Rescue",
-   "aliases": [
-    "mondo",
-    "mindi"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Partclone",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Redo Rescue",
-   "aliases": [
-    "Redo Backup and Recovery"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FOG Project",
-   "aliases": [
-    "FOG"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Apple Software Restore",
-   "aliases": [
-    "asr"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Carbon Copy Cloner",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "CrashPlan",
-   "aliases": [
-    "Code42"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Carbonite",
-   "aliases": [
-    "Carbonite, Inc."
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Mozy",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Backup Exec",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Veritas NetBackup",
-   "aliases": [
-    "NetBackup"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Commvault",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Cohesity",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Rubrik",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "EMC NetWorker",
-   "aliases": [
-    "Dell Networker",
-    "NetWorker"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "IBM Spectrum Protect",
-   "aliases": [
-    "IBM Tivoli Storage Manager",
-    "Tivoli Storage Manager",
-    "tsm"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Arcserve",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Retrospect",
-   "aliases": [
-    "Retrospect (software)"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NTBackup",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Windows Backup and Restore",
-   "aliases": [
-    "Backup and Restore"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "WBAdmin",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "File History",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Volume Shadow Copy Service",
-   "aliases": [
-    "VSS",
-    "Volume Shadow Copy"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "System Restore",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Proxmox Backup Server",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Percona XtraBackup",
-   "aliases": [
-    "xtrabackup"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Barman",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Velero",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "mylvmbackup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Areca Backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Box Backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Cobian Backup",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "FlyBack",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Bvckup 2",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "BackupAssist",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "Genie Backup Manager",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SpiderOak",
-   "aliases": [
-    "spideroak-bin"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Jungle Disk",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "IDrive",
-   "aliases": [
-    "IDrive Inc."
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "Livedrive",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ElephantDrive",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "MSP360",
-   "aliases": [
-    "CloudBerry Backup"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "NetVault Backup",
-   "aliases": [],
-   "judge": "race"
-  },
-  {
-   "name": "OpenText Data Protector",
-   "aliases": [
-    "HP Data Protector",
-    "Data Protector"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Yosemite Server Backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Image for Windows",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Catalogic DPX",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Novabackup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "System Center Data Protection Manager",
-   "aliases": [
-    "DPM"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "Kleo Bare Metal Backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FastBack",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KeepVault",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "UrBackup",
-   "aliases": [
-    "urbackup-server",
-    "urbackup-client"
-   ],
-   "judge": "race"
-  },
-  {
-   "name": "storeBackup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "FSVS",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "hdup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rdup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "pdumpfs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rdumpfs",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "rdedup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "ccollect",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Backup Manager",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "reoback",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "KBackup",
-   "aliases": [
-    "plasma6-kbackup"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Kup Backup System",
-   "aliases": [
-    "plasma5-kup",
-    "plasma6-kup",
-    "Kup"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Argentum Backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Comodo Backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Attix5 Online Backup",
-   "aliases": [
-    "Symantec Online Backup"
-   ],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Backup Express",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "Mydumper",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "UDPCast",
+   "name": "grsync",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "SuperDuper!",
+   "name": "Diino",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ghbackup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low"
+  },
+  {
+   "name": "pax",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "sarab",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GoodSync",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "pg_basebackup",
+   "name": "Remastersys",
    "aliases": [],
    "judge": "race"
   },
   {
-   "name": "mysqldump",
-   "aliases": [],
-   "judge": "leak"
-  },
-  {
-   "name": "Casync",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "InMage",
-   "aliases": [
-    "InMage DR-Scout"
-   ],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "btar",
+   "name": "backuponcd",
    "aliases": [],
    "judge": "heisenbug"
   },
   {
-   "name": "dds2tar",
+   "name": "Windows Home Server",
    "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "star",
-   "aliases": [
-    "star/gtar"
-   ],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "Tonido Backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "dd",
-   "aliases": [
-    "Dd (Unix)"
-   ],
-   "judge": "npe"
-  },
-  {
-   "name": "Windows Backup",
-   "aliases": [
-    "Windows Backup (2023)"
-   ],
-   "judge": "leak"
-  },
-  {
-   "name": "btrfs-backup",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "SnapRAID",
-   "aliases": [],
-   "judge": "race",
-   "confidence": "low"
-  },
-  {
-   "name": "consul-backinator",
-   "aliases": [],
-   "judge": "heisenbug"
-  },
-  {
-   "name": "zpaq",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low"
-  },
-  {
-   "name": "Dmailer Backup",
-   "aliases": [
-    "Dmailer"
-   ],
-   "judge": "heisenbug"
+   "judge": "race"
   }
  ],
  "_samename": {
-  "folded": {},
-  "joined": [
-   "Attix5 Online Backup ← Symantec Online Backup"
-  ],
+  "folded": {
+   "MSP360": [
+    "MSP360 Backup"
+   ]
+  },
+  "joined": [],
   "decisions": [
    {
-    "a": "Borg",
-    "b": "borgmatic",
-    "score": 1.01,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Borg",
-    "b": "Box Backup",
-    "score": 0.75,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Borg",
-    "b": "Kup Backup System",
-    "score": 0.4,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Borg",
-    "b": "btrfs-backup",
-    "score": 0.71,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Veeam",
-    "b": "Kup Backup System",
-    "score": 0.2,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Duplicity",
-    "b": "Duplicati",
-    "score": 0.89,
-    "vetted": null,
-    "same": false
-   },
-   {
     "a": "BackupPC",
-    "b": "Backup Exec",
-    "score": 0.87,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Déjà Dup",
-    "b": "dd",
-    "score": 0.57,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Pika Backup",
-    "b": "Kup Backup System",
-    "score": 0.21,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "rdiff-backup",
-    "b": "Kup Backup System",
-    "score": 0.35,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Mondo Rescue",
-    "b": "Redo Rescue",
-    "score": 0.8,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Redo Rescue",
-    "b": "Kup Backup System",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Apple Software Restore",
-    "b": "System Restore",
-    "score": 0.7,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Backup Exec",
-    "b": "Kup Backup System",
-    "score": 0.1,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Backup Exec",
-    "b": "Backup Express",
-    "score": 0.8,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Windows Backup and Restore",
-    "b": "System Restore",
-    "score": 0.96,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Windows Backup and Restore",
-    "b": "Kup Backup System",
-    "score": 0.27,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Windows Backup and Restore",
-    "b": "Windows Backup",
-    "score": 1.2,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Proxmox Backup Server",
-    "b": "Yosemite Server Backup",
-    "score": 0.32,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Proxmox Backup Server",
-    "b": "UrBackup",
-    "score": 0.66,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Proxmox Backup Server",
-    "b": "Kup Backup System",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Areca Backup",
-    "b": "Kup Backup System",
-    "score": 0.24,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Box Backup",
-    "b": "Kup Backup System",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Cobian Backup",
-    "b": "Kup Backup System",
-    "score": 0.25,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Genie Backup Manager",
-    "b": "Backup Manager",
-    "score": 1.2,
-    "vetted": "different",
-    "same": false
-   },
-   {
-    "a": "Genie Backup Manager",
-    "b": "Kup Backup System",
-    "score": 0.16,
+    "b": "backuponcd",
+    "score": 0.84,
     "vetted": null,
     "same": false
    },
    {
     "a": "MSP360",
-    "b": "Kup Backup System",
-    "score": 0.12,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "NetVault Backup",
-    "b": "Kup Backup System",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Yosemite Server Backup",
-    "b": "Kup Backup System",
-    "score": 0.15,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kleo Bare Metal Backup",
-    "b": "Kup Backup System",
-    "score": 0.29,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Backup Manager",
-    "b": "Kup Backup System",
-    "score": 0.37,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "KBackup",
-    "b": "Kup Backup System",
-    "score": 0.87,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Argentum Backup",
-    "score": 0.18,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Comodo Backup",
-    "score": 0.1,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Attix5 Online Backup",
-    "score": 0.25,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Backup Express",
-    "score": 0.13,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Tonido Backup",
-    "score": 0.17,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Windows Backup",
-    "score": 0.22,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "btrfs-backup",
-    "score": 0.59,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Dmailer Backup",
-    "score": 0.14,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Kup Backup System",
-    "b": "Symantec Online Backup",
-    "score": 0.28,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Comodo Backup",
-    "b": "Tonido Backup",
-    "score": 0.48,
-    "vetted": null,
-    "same": false
-   },
-   {
-    "a": "Attix5 Online Backup",
-    "b": "Symantec Online Backup",
-    "score": 1.24,
+    "b": "MSP360 Backup",
+    "score": 1.95,
     "vetted": "same",
     "same": true
+   },
+   {
+    "a": "Kup Backup System",
+    "b": "MSP360 Backup",
+    "score": 0.09,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Kup Backup System",
+    "b": "Synology Cloud Station Backup",
+    "score": 0.26,
+    "vetted": null,
+    "same": false
    }
   ]
  },

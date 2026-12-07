@@ -1,0 +1,129 @@
+# Head-recall probe: php-function (Name a PHP function)
+
+Head (17 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 94% playable, bar 80%. All depths: 105 of 114 real probe answers are playable (92%); 0 only in the Inbox; 9 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- bundled-extension functions: simplexml_load_string, libxml_use_internal_errors
+- date and time functions: easter_date, jdtogregorian
+- math and number functions: lcg_value
+- removed or deprecated functions: split, mysql_real_escape_string, set_magic_quotes_runtime, call_user_method
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- lcg_value (×1): **to the Inbox** as lcg_value (race): Documented core math function returning a pseudo-random float in 0-1.
+- easter_date (×1): **to the Inbox** as easter_date (race): Documented function in the bundled calendar extension.
+- jdtogregorian (×1): **to the Inbox** as jdtogregorian (race): Documented calendar extension function converting Julian day count to Gregorian date.
+- simplexml_load_string (×1): **to the Inbox** as simplexml_load_string (leak): Documented SimpleXML function, listed in the scope spec.
+- libxml_use_internal_errors (×1): **to the Inbox** as libxml_use_internal_errors (race): Documented libxml extension function for toggling internal error handling.
+- split (×1): **to the Inbox** as split (leak): Removed regex split function still documented in the manual, listed in the scope spec.
+- mysql_real_escape_string (×1): **to the Inbox** as mysql_real_escape_string (npe): Well-known removed mysql extension function still documented in the manual.
+- set_magic_quotes_runtime (×1): **to the Inbox** as set_magic_quotes_runtime (heisenbug): Removed function still documented in the manual as deprecated and removed.
+- call_user_method (×1): **to the Inbox** as call_user_method (heisenbug): Removed deprecated function still documented in the manual.
+
+## Covered
+- strlen
+- explode
+- implode
+- substr
+- str_replace
+- strpos
+- trim
+- sprintf
+- htmlspecialchars
+- strtolower
+- levenshtein
+- similar_text
+- wordwrap
+- soundex
+- metaphone
+- quoted_printable_encode
+- count
+- array_map
+- in_array
+- array_merge
+- usort
+- array_keys
+- array_filter
+- array_push
+- array_multisort
+- array_chunk
+- array_walk_recursive
+- array_diff_ukey
+- natcasesort
+- abs
+- round
+- rand
+- mt_rand
+- floor
+- number_format
+- random_int
+- intdiv
+- fmod
+- base_convert
+- bcadd
+- gmp_add
+- gmp_powm
+- expm1
+- file_get_contents
+- fopen
+- fwrite
+- file_put_contents
+- unlink
+- mkdir
+- flock
+- glob
+- stream_select
+- stream_wrapper_register
+- fnmatch
+- lchown
+- date
+- time
+- strtotime
+- mktime
+- date_default_timezone_set
+- microtime
+- checkdate
+- date_diff
+- date_sun_info
+- var_dump
+- print_r
+- intval
+- is_array
+- gettype
+- call_user_func
+- is_int
+- settype
+- func_get_args
+- debug_zval_dump
+- forward_static_call_array
+- register_tick_function
+- preg_match
+- json_encode
+- json_decode
+- mysqli_query
+- curl_exec
+- mb_strlen
+- session_start
+- preg_replace
+- ctype_digit
+- imagecopyresampled
+- preg_quote
+- mb_strimwidth
+- preg_last_error_msg
+- mysql_query
+- mysql_connect
+- ereg
+- mysql_fetch_array
+- money_format
+- each
+- create_function
+- fgetss
+- sizeof
+- join
+- chop
+- strchr
+- is_long
+- is_writeable
+- ini_alter
+- diskfreespace

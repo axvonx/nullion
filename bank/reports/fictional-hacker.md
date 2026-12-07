@@ -92,11 +92,149 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## fictional-hacker
+_Name a fictional hacker or programmer_
+
+Works on my machine:
+- [ ] Trinity
+- [ ] Willow Rosenberg
+- [ ] Sombra
+- [ ] Barbara Gordon
+- [ ] other: 
+
+Bit Flip:
+- [ ] Damian Spinelli
+- [ ] Natalya Simonova
+- [ ] Malcolm Wynn-Jones
+- [ ] Mel Bush
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 3 |
+| harvest | done | 0 |
+| filter | done | 30 |
+| compare | done | 0 |
+| escalate | done | 13 |
+| merge | done | 40 |
+| aliases | done | 8 |
+| recall | failed | 17 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Re-source report
+
+2026-12-06 23:51 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 48 -> 48 (0 added). Scope: existing.
+- Head recall (probe of 42): 18 -> 18 playable. Still missed (no source names them; add by hand if they belong): Angela Bennett, Stanley Jobson, Phantom Phreak, Darlene Alderson, Penelope Garcia, Harold Finch, Samantha Groves, Gordon Clark, Case, Molly Millions, Count Zero, Marcus Yallow, Randy Waterhouse, Wrench, Damien Brenks, Alt Cunningham, Rache Bartmoss, Dinesh Chugtai, Richard Hendricks, Maurice Moss, Roy Trenneman, Kevin Flynn, Cameron Howe, Alan Bradley.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none; scope Main sources written: Fictional hackers, Fictional programmers, Hackers in video games.
+- Cost: 1 calls, 5,974 tokens in, 17,515 out; 76 s wall (memory 76s).
+
+### Added, by tier
+
+## fictional-hacker
+_Name a fictional hacker or programmer_
+
+Works on my machine:
+- [ ] Trinity
+- [ ] Willow Rosenberg
+- [ ] Sombra
+- [ ] Barbara Gordon
+- [ ] other: 
+
+Bit Flip:
+- [ ] Damian Spinelli
+- [ ] Natalya Simonova
+- [ ] Malcolm Wynn-Jones
+- [ ] Mel Bush
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 3 |
+| harvest | done | 0 |
+| filter | done | 30 |
+| compare | done | 0 |
+| escalate | done | 13 |
+| merge | done | 40 |
+| aliases | done | 8 |
+| recall | failed | 130 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## fictional-hacker
+_Name a fictional hacker or programmer_
+
+Works on my machine:
+- [ ] Trinity
+- [ ] Willow Rosenberg
+- [ ] Sombra
+- [ ] Barbara Gordon
+- [ ] other: 
+
+Bit Flip:
+- [ ] Damian Spinelli
+- [ ] Natalya Simonova
+- [ ] Malcolm Wynn-Jones
+- [ ] Mel Bush
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 3 |
+| harvest | done | 0 |
+| filter | done | 30 |
+| compare | done | 0 |
+| escalate | done | 13 |
+| merge | done | 40 |
+| aliases | done | 8 |
+| recall | failed | 54 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (54): The Plague, Cereal Killer, Lord Nikon, Phantom Phreak, Joey Pardella, Martin Bishop, Whistler, Stanley Jobson, Matthew Farrell, Darlene Alderson, Penelope Garcia, Root, Alec Hardison, Mobley, Trenton, Jeremie Belpois, Case, Marcus Yallow, Randy Waterhouse, Bobby Newmark, Matthew Sobol, Wrench, Otacon, Anna Grímsdóttir, Itaru Hashida, Laughing Man, Richard Hendricks, Dinesh Chugtai, Maurice Moss, Roy Trenneman, Dennis Nedry, Cameron Howe, Kevin Flynn, Alan Bradley, Milo Hoffman, Gordon Clark, Jian-Yang, Angela Bennett, Nicholas Hathaway, Harold Finch, Peter Gibbons, Samir Nagheenanajar, Boris Grishenko, Charlie Bradbury, Hal Emmerich, Itaru "Daru" Hashida, Uiharu Kazari, Kerr Avon, Lucyna Kushinada, Nomi Marks, Ponder Stibbons, Rache Bartmoss, Richard Langly, The Laughing Man.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/fictional-hacker.md: 0.
+- Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): James Halliday (Ready Player One's creator is a game designer and billionaire. The scope spec excludes Ready Player One-style coders unless coding defines them, and no source lists him as a hacker.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Lawrence Waterhouse, Henry Dorsett Case, Michael Bolton, Alt Cunningham, Fastjack, Saeran Choi.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/fictional-hacker.md: 2.
+- Left for you in the Inbox: 18 (17 unsure, 1 titles to name, 0 clash with a tiered name).
+
 ## Pipeline report
 
-Generated 2026-12-06 08:17 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-07 02:27 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 13/22 well-known probe answers playable (59%, bar 80% for claude-sonnet-5-5); all depths 21/61 (34%); 37 Inbox-only, 3 added to the Inbox; misses: The Plague, Cereal Killer, Lord Nikon, Phantom Phreak, Joey Pardella, Martin Bishop, Whistler, Stanley Jobson, Matthew Far**
+**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 24/31 well-known probe answers playable (77%, bar 80% for claude-sonnet-5-5); all depths 67/72 (93%); 4 Inbox-only, 1 added to the Inbox; misses: Lex Murphy, Lawrence Waterhouse, James Halliday, Kenji Koiso, Michael Bolton (design/recall/fictional-hacker-probe.md): bel**
 
 Needs a human look:
 - scripts/bank/plans/fictional-hacker.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -108,9 +246,9 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 40, pass B kept 30 of 265 harvested lines |
 | obvious coverage | PASS | 11/11 obvious answers accepted |
-| head recall | FAIL | head 13/22 well-known probe answers playable (59%, bar 80% for claude-sonnet-5-5); all depths 21/61 (34%); 37 Inbox-only, 3 added to the Inbox; misses: The Plague, Cereal Killer, Lord Nikon, Phantom Phreak, Joey Pardella, Martin Bishop, Whistler, Stanley Jobson, Matthew Farrell, Darlene Alderson, Penelope Garcia, Root ... (design/recall/fictional-hacker-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 48 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | common-password: 5/48 (10%) already score there, e.g. elliot alderson, trinity, futaba sakura, stephen j. bartowski, barbara gordon |
+| head recall | FAIL | head 24/31 well-known probe answers playable (77%, bar 80% for claude-sonnet-5-5); all depths 67/72 (93%); 4 Inbox-only, 1 added to the Inbox; misses: Lex Murphy, Lawrence Waterhouse, James Halliday, Kenji Koiso, Michael Bolton (design/recall/fictional-hacker-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
+| answer count | PASS | 102 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
@@ -119,15 +257,15 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 2 | 2 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 8 | 8 |
-| Memory leak | 7 | 7 |
-| Race condition | 11 | 11 |
-| Heisenbug | 19 | 19 |
+| Null pointer exception | 14 | 14 |
+| Memory leak | 13 | 13 |
+| Race condition | 32 | 32 |
+| Heisenbug | 40 | 40 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 40.
+Inbox (never accepted in play): 9.
 
-Source gaps (report only, adopting a source is the owner's call): 46 listed answers the bank lacks; 6 proposed sources exist (design/source-audit/fictional-hacker.md).
+Source gaps (report only, adopting a source is the owner's call): 32 listed answers the bank lacks; 12 proposed sources exist (design/source-audit/fictional-hacker.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -173,8 +311,8 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 13 |
 | merge | done | 40 |
-| aliases | done | 8 |
-| recall | failed | 17 |
+| aliases | done | 28 |
+| recall | failed | 46 |
 | links | pending |  |
 | precision | pending |  |
 | search | pending |  |

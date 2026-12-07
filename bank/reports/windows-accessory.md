@@ -306,3 +306,14 @@ Bit Flip:
 | precision | done | 15 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:03 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Briefcase (Briefcase is a Windows shell feature (file sync folder), listed in Windows components; not a program the user launches, so out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (20): 3D Maze, ftype, Mshta, Object Packager, Private Character Editor, Imaging, Internet Backgammon, Internet Checkers, Internet Spades, Internet Reversi, Microsoft Chat, Voice Recorder, Settings, System Monitor, Microsoft To Do, Xbox Game Bar, Food & Drink, Windows Sidebar, Math Input Panel, 3D Pipes.
+- Folded into an existing answer as an alias (1): Paintbrush -> Paint.
+- Rejected to design/inbox-rejected/windows-accessory.md: 1.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

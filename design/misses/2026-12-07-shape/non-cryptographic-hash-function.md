@@ -1,0 +1,171 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## non-cryptographic-hash-function · Name a non-cryptographic hash function
+- / hashes · ×1
+- / jshash · ×1
+- 10.1002/spe.2179 · ×1
+- 10.1016/j.micpro.2023.104782 · ×1
+- ASIC · ×1
+- ASP.NET · ×1
+- Actions CI/CD and automation · ×1
+- All Features · ×1
+- Apache Hadoop · ×1
+- AvalancheTest.cpp · ×1
+- BEBB4185 · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CRC functions · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Collision resistance · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DNS servers · ×1
+- Daniel J. Bernstein · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- DifferentialTest.cpp · ×1
+- DifferentialTest.h · ×1
+- Do not share my personal information · ×1
+- Donald Knuth · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- FNV1A_Pippip_Yurii · ×1
+- FNV1A_Totenschiff · ×1
+- Financial services · ×1
+- Fork 8 · ×1
+- GNU AWK · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google Chrome · ×1
+- Hash Function Lounge · ×1
+- Hash function · ×1
+- ISBN · ×1
+- ISSN · ×1
+- Issues 1 · ×1
+- JenkinsOOAT_perl · ×1
+- LSH [ 25 ] · ×1
+- Landon Curt Noll · ×1
+- Manage cookies · ×1
+- MurmurHash2_x86_64 · ×1
+- MurmurHash3_x86_128 · ×1
+- NFS · ×1
+- O · ×1
+- OCLC · ×1
+- PHP 5 · ×1
+- PMPML_32 · ×1
+- PMPML_64 · ×1
+- PMP_Multilinear.cpp · ×1
+- PMP_Multilinear.h · ×1
+- PMP_Multilinear_64.cpp · ×1
+- PMP_Multilinear_64.h · ×1
+- PMP_Multilinear_64_out_32.h · ×1
+- PMP_Multilinear_common.h · ×1
+- PMP_Multilinear_common_naive.h · ×1
+- PMP_Multilinear_naive.h · ×1
+- PMP_Multilinear_naive_64.h · ×1
+- PMP_Multilinear_test.cpp · ×1
+- PMP_Multilinear_test.h · ×1
+- PMP_Multilinear_test_naive.cpp · ×1
+- PMP_Multilinear_test_naive.h · ×1
+- PMP_Multilinear_test_speed_alt.h · ×1
+- Perl 5 hash tables · ×1
+- PlayStation 2 · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pull requests · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Robert Jenkins · ×1
+- Robert Uzgalis · ×1
+- SDBM [ 2 ] [ 13 ] · ×1
+- SHA-3 Competition Test Suite · ×1
+- SHA-Intrinsics @ 4899efc · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 23 · ×1
+- SuperFastHash.cpp · ×1
+- Support Customer support · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- VHASH_32 · ×1
+- VHASH_64 · ×1
+- View all files · ×1
+- Why GitHub · ×1
+- avalanche · ×1
+- beamsplitter.cpp · ×1
+- bloom filters · ×1
+- bryc · ×1
+- checkdoctests.pl · ×1
+- code · ×1
+- compilers · ×1
+- count sketches · ×1
+- crc32-generated-constants.cpp · ×1
+- crc32-pclmul_asm.S · ×1
+- cryptographic hash functions · ×1
+- cyclic redundancy checks · ×1
+- databases · ×1
+- dhash [ 12 ] · ×1
+- extendable-output functions · ×1
+- falkhash-elf64.o · ×1
+- falkhash-macho64.o · ×1
+- farmhash-c-test.cc · ×1
+- filesystems · ×1
+- github.com/rurban/perl-hash-stats · ×1
+- hash flooding · ×1
+- hash functions · ×1
+- hash tables · ×1
+- hashes · ×1
+- http://bench.cr.yp.to/primitives-hash.html · ×1
+- http://csrc.nist.gov/groups/STM/cavp · ×1
+- http://nohatcoder.dk/2019-05-19-1.html · ×1
+- http://valerieaurora.org/hash.html · ×1
+- http://www.strchr.com/hash_functions · ×1
+- https://code.google.com/p/smhasher/ · ×1
+- https://code.google.com/p/smhasher/w/list · ×1
+- https://eprint.iacr.org/2017/891.pdf · ×1
+- https://github.com/demerphq/smhasher · ×1
+- https://jsbench.me/2hjfj9oscd/1 · ×1
+- https://jsbench.me/fyjfja4xih/1 · ×1
+- https://jsbench.me/isjfj2rpkx/1 · ×1
+- https://jsbench.me/tgjfegz4er/1 · ×1
+- https://jsbench.me/zrjfehfwgu/1 · ×1
+- jshash · ×1
+- komihash [ 15 ] · ×1
+- libmemcached · ×1
+- lightweight cryptography · ×1
+- metrohash128crc_1 · ×1
+- metrohash128crc_2 · ×1
+- metrohash64crc_1 · ×1
+- metrohash64crc_2 · ×1
+- mirhashstrict32low · ×1
+- numeric hash · ×1
+- pair_multiply_shift · ×1
+- parallel_hashmap · ×1
+- reduced-round · ×1
+- rurban / smhasher · ×1
+- scalability · ×1
+- sortable table variant · ×1
+- sponge function · ×1
+- universal hash functions · ×1
+- universal one-way hash function · ×1
+- wifehash [ 20 ] · ×1
+- wyhash v3 · ×1
+

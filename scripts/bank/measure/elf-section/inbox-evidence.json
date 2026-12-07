@@ -1,0 +1,296 @@
+{
+ ".SUNW_ancillary": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "Ancillary Section",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".SUNW_bss": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_bss",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_cap": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "Capabilities Section",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".SUNW_capchain": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_capchain",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_capinfo": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_capinfo",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_ctf": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_ctf",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_dynsymnsort": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_dynsymnsort",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_dynsymsort": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_dynsymsort",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_dyntlssort": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_dyntlssort",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_ldynsym": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_ldynsym",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_move": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_move",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_syminfo": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "Syminfo Table Section",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".SUNW_symsort": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "Symbol Sort Sections",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".SUNW_symtabnsort": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_symtabnsort",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_symtabsort": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_symtabsort",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".SUNW_symtlssort": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_symtlssort",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ ".conflict": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "conflict",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".data1": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "data1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".debug": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "debug",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".gptab": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "gptab",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".lbss": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "lbss",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".ldata": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "ldata",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".line": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "line",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".lit8": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "lit8",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".lrodata": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "lrodata",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".note": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "note",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "note",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".preinit_array": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "preinit_array",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".rodata1": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "rodata1",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sbss": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "sbss",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".sdata": [
+  {
+   "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+   "text": "sdata",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ ".symtab_shndx": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "symtab_shndx",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SUNW_ancillary_strtab": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_ancillary_strtab",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SUNW_heap": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_heap",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SUNW_phname": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_phname",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SUNW_reloc": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_reloc",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SUNW_version": [
+  {
+   "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+   "text": "SUNW_version",
+   "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

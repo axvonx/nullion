@@ -1,0 +1,484 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## refactoring · Name a refactoring
+- A Better Software Sooner Case Study · ×1
+- A Few Tips for Mob Programming · ×1
+- A Large Scale Agile/XP Transformation · ×1
+- A Tale of Two TDDers · ×1
+- About us · ×1
+- Abstract Factory · ×1
+- Accelerate Survey · ×1
+- Accelerating Agile through Effective Governance · ×1
+- Actions CI/CD and automation · ×1
+- Addressing Issues Of Trust · ×1
+- Advent of Code 2026 · ×1
+- Advice for Giving Feedback · ×1
+- After the CrowdStrike Disruption · ×1
+- Agentic Engineering Foundations · ×1
+- Agentic Engineering Workshop · ×1
+- Agentic Extract Method · ×1
+- Agile Engineering Exercises · ×1
+- Agile Overview Workshop · ×1
+- Agile Reboot Workshop · ×1
+- Agile Vs. Lean Startup · ×1
+- Agile is an Adjective · ×1
+- Agility Requires Balance · ×1
+- Agility Without Time Boxes · ×1
+- All Features · ×1
+- Alternative Classes with Different Interfaces · ×1
+- Amplify Your Agility · ×1
+- An Agile/XP Transition Continues to Thrive · ×1
+- Are You Should-Blind? · ×1
+- Are Your Development Defenses Dangerous? · ×1
+- Are tests valuable? · ×1
+- Artificial Artwork · ×1
+- As a Developer... Is Not a User Story · ×1
+- Asleep At The Wheel · ×1
+- Automating Scenarios Safely · ×1
+- Automating Team Improvements · ×1
+- Avoid Hazards by Making Decisions Once and Only Once · ×1
+- Avoid Rework Through Behavior-Driven Development · ×1
+- Avoiding Automated Testing Pitfalls · ×1
+- Awesome Team Learning · ×1
+- Balance in Software Development · ×1
+- Be Balanced and Graceful · ×1
+- Be Poised to Adapt · ×1
+- Be Readily Resourceful · ×1
+- Becoming Test-Driven · ×1
+- Behavior Driven Development Box Set · ×1
+- Behavior-Driven Development Workshop · ×1
+- Behavioral Patterns · ×1
+- Behavioral Patterns Chain of Responsibility · ×1
+- Behind-the-Scenes Look at Rapid Product Development · ×1
+- Benefits of Continuous Deployment · ×1
+- Better Integration Testing with MockWebServer · ×1
+- Biomedical Breakthrough · ×1
+- Board Games · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Can We Have It All? · ×1
+- Can you learn TDD from AI? · ×1
+- Chain Constructors · ×1
+- Chain of Responsibility · ×1
+- Change Bidirectional Association to Unidirectional · ×1
+- Change Preventers · ×1
+- Change Preventers Divergent Change · ×1
+- Change Unidirectional Association to Bidirectional · ×1
+- Changes to the catalog · ×1
+- Characterization Testing in Nuclear Power and Software · ×1
+- Classification of patterns · ×1
+- Clean code · ×1
+- Coaching Overview · ×1
+- Code Coverage Complications · ×1
+- Code Examples · ×1
+- Code Examples C# · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code Smells · ×1
+- Code Smells & Refactoring Box Set · ×1
+- Code Smells Bloaters Long Method · ×1
+- Codespaces Cloud development environments · ×1
+- Collaboration Training · ×1
+- Collective Code Ownership and Conway's Law · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Composing Methods · ×1
+- Composing User Stories · ×1
+- Constructing Constructive Candor · ×1
+- Content Index · ×1
+- Content Usage Policy · ×1
+- Continuous Deployment · ×1
+- Continuous Deployment Workshop · ×1
+- Continuous Learning · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Couplers Feature Envy · ×1
+- Creating A Measurable Product Strategy · ×1
+- Creational Patterns · ×1
+- Creational Patterns Factory Method · ×1
+- Criticism of patterns · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cycles of Mistrust · ×1
+- Data Class · ×1
+- Data Clumps · ×1
+- Dead Code · ×1
+- Dealing with Generalization · ×1
+- Dealing with Generalization Pull Up Field · ×1
+- Defining MVPs and Product Metrics · ×1
+- Delighting Your Customer · ×1
+- Design Patterns · ×1
+- Design Patterns Box Set · ×1
+- Design Patterns Essentials · ×1
+- Design Patterns Playing Cards · ×1
+- Design Patterns Trilogy · ×1
+- Design Patterns Vol. 1 · ×1
+- Design Patterns Vol. 2 · ×1
+- Design Patterns Vol. 3 · ×1
+- Design Patterns What is a Pattern What's a design pattern? · ×1
+- Design Patterns Workshop · ×1
+- Design Patterns eBook · ×1
+- DevOps Transformation · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Dispensables Comments · ×1
+- Dissecting the Rename Refactor · ×1
+- Divergent Change · ×1
+- Dmitry Zhart · ×1
+- Do They Hate Writing Tests? · ×1
+- Do What You Love in a Down Economy · ×1
+- Do not share my personal information · ×1
+- Does Psychological Safety Mean Less Accountability? · ×1
+- Does Technical Debt Cause Employee Turnover? · ×1
+- Duplicate Code · ×1
+- Duplicate Observed Data · ×1
+- Easy Integration · ×1
+- Eating an Elephant · ×1
+- Empathy is Not Endorsement · ×1
+- Encapsulate Classes With Factory · ×1
+- Encapsulate Composite With Builder · ×1
+- Encapsulate Downcast · ×1
+- Encapsulate Record Replace Record with Data Class · ×1
+- Engineering Overview · ×1
+- Ensemble Learning · ×1
+- Ensemble Programming · ×1
+- Ensemble Programming at eMoney Advisor · ×1
+- Estimates vs Actuals · ×1
+- Estimation and Trust · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Evolutionary Design · ×1
+- Evolutionary Design Tips · ×1
+- Evolutionary Design Workshop · ×1
+- Experiences From The Field · ×1
+- Experiences with Cross-Discipline Collaboration · ×1
+- Experiment Driven Product Design · ×1
+- Experimenting Vs. Productizing · ×1
+- Explore Trending repos · ×1
+- Exploring FaST in 5 Sentences · ×1
+- Extract Composite · ×1
+- Extract Function Extract Method · ×1
+- Extract Parameter · ×1
+- Extract Variable Introduce Explaining Variable · ×1
+- Extreme Programming Playbook · ×1
+- Extreme Programming Playing Cards · ×1
+- Factory Method · ×1
+- Fake and Mock Objects · ×1
+- Fake and Mock Objects in Pictures · ×1
+- Faking & Mocking · ×1
+- Fashion-Driven Development · ×1
+- Faster and More Predictable · ×1
+- Feature Envy · ×1
+- Financial services · ×1
+- First Time Through · ×1
+- Flow-Based Go To Market · ×1
+- Flow-Based Product Roadmapping · ×1
+- For a limited time · ×1
+- Friday Afternoon Evolutionary Design · ×1
+- From Noun to Adjective · ×1
+- GOF Structure Diagram Considered Harmful · ×1
+- Gilded Rose with AI and PyCharm · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Golden Gate Safety · ×1
+- Grist for the Mill · ×1
+- Guided eLearning · ×1
+- Guided eLearning at RouteOne · ×1
+- Halloween in April?! · ×1
+- Harmony and Identity · ×1
+- Hazardous Code Death Spiral · ×1
+- Hazards And Safeguards for Software Rewrites · ×1
+- Here's why “Agile” isn’t working for you · ×1
+- Heroism Is Hazardous · ×1
+- Hide Method · ×1
+- History of patterns · ×1
+- How Automation Values Your QA Team · ×1
+- How Pushing Past Fear Leads to Growth · ×1
+- How QA Fits into Evolutionary Design · ×1
+- How To Run An Iteration Retrospective · ×1
+- How To Ship Designs Incrementally · ×1
+- How To Understand Refactoring · ×1
+- How long is too long for a build? · ×1
+- How to Be Kinder Sooner · ×1
+- How to Make a Big Impact by Doing Smaller Things · ×1
+- How to Run an XP Change Readiness Assessments · ×1
+- How to refactor · ×1
+- Impact of Continuous Integration on Team Culture · ×1
+- Improving Extract Method · ×1
+- In Spite of the Org Chart · ×1
+- Inappropriate Intimacy · ×1
+- Incomplete Library Class · ×1
+- Industrial Spring Boot · ×1
+- Inline Function Inline Method · ×1
+- Inline Singleton · ×1
+- Inline Variable Inline Temp · ×1
+- Integration Testing with MockWebServer · ×1
+- Intention-Revealing State with use-react-ref · ×1
+- Introduce Foreign Method · ×1
+- Introduce Local Extension · ×1
+- Introduce Polymorphic Creation With Factory Method · ×1
+- Introduce Special Case Introduce Null Object · ×1
+- Is Your Inclusion Inclusive? · ×1
+- Is Your Team Suddenly Distributed? · ×1
+- Issues 6 · ×1
+- Iteration vs Divergence · ×1
+- JetBrains & IL Partner On Agile Tools & Training · ×1
+- Journey Mapping to User Story Mapping · ×1
+- Large Class · ×1
+- Lazy Class · ×1
+- Leadership Coaching · ×1
+- Leadership and The Courage Budget · ×1
+- Lean Management Workshop · ×1
+- Lessons Learned Practicing XP Solo · ×1
+- Leveling Up to Collaboration · ×1
+- License to Kludge · ×1
+- Limit Instantiation With Singleton · ×1
+- Long Method · ×1
+- Long Parameter List · ×1
+- Make People Awesome through Real Work · ×1
+- Make Your Testing Affordable · ×1
+- Making Encapsulation of React Providers Easier for Testing · ×1
+- Making User Stories Work for You · ×1
+- Manage cookies · ×1
+- Managing Interruptions · ×1
+- Managing Programmer Productivity · ×1
+- Martin Fowler · ×1
+- Meaningful Names Revisited · ×1
+- Media Query StyleSheets for React-Native · ×1
+- Message Chains · ×1
+- Metrics Mislead! · ×1
+- Microtesting Box Set · ×1
+- Middle Man · ×1
+- Million-Dollar Offshore Rescue · ×1
+- Modern Agile Workshop · ×1
+- Modernizing Software Development · ×1
+- Move Accumulation To Collecting Parameter · ×1
+- Move Accumulation To Visitor · ×1
+- Move Creation Knowledge To Factory · ×1
+- Move Embellishment To Decorator · ×1
+- Move Function Move Method · ×1
+- Move statements into callers · ×1
+- Moving Features between Objects · ×1
+- Moving Features between Objects Move Method · ×1
+- Multiple Asserts Are OK · ×1
+- Name That Pattern · ×1
+- No One Is Coming to Save Us Except Us · ×1
+- Object-Orientation Abusers · ×1
+- Object-Orientation Abusers Switch Statements · ×1
+- Object-Oriented Design Workshop · ×1
+- Organizing Data · ×1
+- Organizing Data Self Encapsulate Field · ×1
+- Other Smells · ×1
+- Other Smells Incomplete Library Class · ×1
+- Our Recent World Wide eLearning Rollout · ×1
+- Over-Starting and Under-Finishing · ×1
+- Parallel Inheritance Hierarchies · ×1
+- Parameterize Function Parameterize Method · ×1
+- Past Live Events · ×1
+- Patterns Cocktail · ×1
+- Patterns Poker Photo Gallery · ×1
+- Pitfalls Of Solo Work · ×1
+- Point-of-Sale Rewrite · ×1
+- Pools of Insight · ×1
+- Português Brasileiro · ×1
+- Practical Tech Debt · ×1
+- Premium Content · ×1
+- Premium Content Design Patterns eBook · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Primitive Obsession · ×1
+- Prioritizing With the Eisenhower Matrix · ×1
+- Product Coaching · ×1
+- Product Excellence Workshop · ×1
+- Product Identification and Taxonomy · ×1
+- Product Metaphor · ×1
+- Product Portfolio Allocation · ×1
+- Product Prioritization and Forecasting · ×1
+- Product Training · ×1
+- Product and Customer Discovery · ×1
+- Programming Under Surveillance · ×1
+- Proven Practices to Prevent Software Fiascos · ×1
+- Psychological Safety Workshop · ×1
+- Public Workshops · ×1
+- Pull requests · ×1
+- Real Work Product & UX Workshop · ×1
+- Real Work Workshop · ×1
+- Reasons for Extracting Methods · ×1
+- Reckoning with Reality with Probabilistic Forecasting · ×1
+- Refactoring Catalog · ×1
+- Refactoring Course · ×1
+- Refactoring To Patterns · ×1
+- Refactoring What is Refactoring Clean code · ×1
+- Refactoring to Patterns · ×1
+- Refactoring to Patterns Ten Year Anniversary Sale · ×1
+- Refactorings Composing Methods Extract Method · ×1
+- Refused Bequest · ×1
+- Reintroducing Our Engineering Services · ×1
+- Remove Flag Argument Replace Parameter with Explicit Methods · ×1
+- Remove Subclass Replace Subclass with Fields · ×1
+- Replace Array with Object · ×1
+- Replace Badass Query With Simple Loop · ×1
+- Replace Conditional Dispatcher With Command · ×1
+- Replace Conditional Logic With Strategy · ×1
+- Replace Constructors With Creation Methods · ×1
+- Replace Control Flag with Break Remove Control Flag · ×1
+- Replace Delegation with Inheritance · ×1
+- Replace Exception with Precheck Replace Exception with Test · ×1
+- Replace Hard-Coded Notifications With Observer · ×1
+- Replace Hard-Coded Notifications with Observer · ×1
+- Replace Implicit Language With Interpreter · ×1
+- Replace Implicit Tree With Composite · ×1
+- Replace One/Many Distinctions With Composite · ×1
+- Replace Parameter with Method · ×1
+- Replace Parameter with Method Call · ×1
+- Replace Parameter with Query Replace Parameter with Method · ×1
+- Replace State-Altering Conditionals with State · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Respectfully Fire Me Please! · ×1
+- Rethinking Readability · ×1
+- Retrospective Roulette · ×1
+- Return of the Horizontal Slice · ×1
+- Rules for Receiving Feedback · ×1
+- SPOT and Coincidental Duplication · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Selenium Testing · ×1
+- Seven Design Transformation Strategies · ×1
+- Shop Now! · ×1
+- Shortest Longest Red · ×1
+- Shotgun Surgery · ×1
+- Should You Be Cooperating Instead Of Collaborating? · ×1
+- Should each User Story provide user value? · ×1
+- Shouldn't It Be Faster? · ×1
+- Simplifying Conditional Expressions · ×1
+- Simplifying Conditional Expressions Decompose Conditional · ×1
+- Simplifying Method Calls · ×1
+- Simplifying Method Calls Rename Method · ×1
+- Skills Inventory · ×1
+- Skip to content · ×1
+- Slide Statements Consolidate Duplicate Conditional Fragments · ×1
+- Small and medium teams · ×1
+- Smells to Refactorings Cheatsheet · ×1
+- So You Want To Be A Programming Rock Star · ×1
+- Someone Wants To Hear You Speak · ×1
+- Speaking Engagements · ×1
+- Specifying Scenarios Safely · ×1
+- Speculative Generality · ×1
+- Split Temporary Variable · ×1
+- Split Variable Remove Assignments to Parameters • Split Temp · ×1
+- Squeezing or Slicing? · ×1
+- Start Minimal and Evolve · ×1
+- Startle And Shout · ×1
+- Stop Interrupting Women · ×1
+- Stop Over-Engineering · ×1
+- Stop Per-Person Swimlanes · ×1
+- Stop Using Story Points · ×1
+- Storytest-Driven Development Article · ×1
+- Strategies for Navigating a Difficult Workplace · ×1
+- Structural Patterns · ×1
+- Structural Patterns Adapter · ×1
+- Structure-Shy Tests and Code · ×1
+- Successful Remote Mob Programming · ×1
+- Sufficient Design · ×1
+- Sufficient Design In The Sketch · ×1
+- Suits or Collars? · ×1
+- Supercharge Your Retrospectives With TRIPE · ×1
+- Support Customer support · ×1
+- Swarm Programming with the Swarm Board · ×1
+- Switch Statements · ×1
+- Systems of Compassion · ×1
+- TDD Is Dead Sale · ×1
+- TDD. You're Doing it Wrong · ×1
+- Tech Safety In DeMarco's Classic · ×1
+- Tech Safety Step One · ×1
+- Technical Coaching · ×1
+- Technical Excellence Workshop · ×1
+- Technical Training · ×1
+- Technical debt · ×1
+- Techniques for Distributed Teams · ×1
+- Template Method · ×1
+- Temporary Field · ×1
+- Terms & Conditions · ×1
+- Test-Driven Development · ×1
+- Test-Driven Development with Continuous Deployment · ×1
+- Testing & Refactoring Box Set · ×1
+- Testing & Refactoring Workshop · ×1
+- The Clean Start Protocol · ×1
+- The Continuous Improvement Canvas · ×1
+- The Cost of Stagnation vs. Honesty · ×1
+- The Daily Meeting · ×1
+- The Four Questions · ×1
+- The High Cost of Low-Cost Development · ×1
+- The History of Microtests · ×1
+- The INVEST Model for User Stories · ×1
+- The Learning Release · ×1
+- The Nested-If Swap Refactoring · ×1
+- The Power of Inclusion · ×1
+- The Power of Iterating · ×1
+- The ROI of Saving 700+ Hours Per Month · ×1
+- The Simplest Thing That Could Possibly Work · ×1
+- The Simplicity of Socks · ×1
+- The Swap Statement Refactoring · ×1
+- Things that sound fast · ×1
+- Tim's First Impressions · ×1
+- Time Travel In Spring · ×1
+- Tracking Compilation Errors · ×1
+- Training Catalog · ×1
+- Training Overview · ×1
+- Trending repos · ×1
+- Trunk-Based Ping-Pong · ×1
+- Trust Center · ×1
+- UX for Product Development Teams · ×1
+- Ultra Lean Planning · ×1
+- Understanding Story Slicing · ×1
+- Unify Interfaces · ×1
+- Unify Interfaces With Adapter · ×1
+- Unlock Value with Inner Collaboration · ×1
+- User Stories Workshop · ×1
+- Using AI in Your IDE · ×1
+- Value Object · ×1
+- Vanishing Volatile · ×1
+- Veggies in our Smoothies · ×1
+- View all files · ×1
+- Visualizing Hazardous Code · ×1
+- Visualizing Proficiency · ×1
+- What Should We Measure? · ×1
+- What are your top five must-haves when coding? · ×1
+- What do we mean by Better? · ×1
+- What do we mean by Software? · ×1
+- What do we mean by Sooner? · ×1
+- What is Refactoring · ×1
+- What is a Pattern · ×1
+- What's Wrong With Clean Code? · ×1
+- What's a design pattern? · ×1
+- What's this about Micro-commits? · ×1
+- When It's Time to Quit Your Job · ×1
+- When Sufficient Design Means Poor Design · ×1
+- When to refactor · ×1
+- Who needs a Product Vision Anyway? · ×1
+- Whole Stories for Whole Teams · ×1
+- Why Are Component Teams Still So Popular? · ×1
+- Why Are Most Agile Adoptions Failing? · ×1
+- Why Are My Tests Flakey? · ×1
+- Why Bad Code Exists · ×1
+- Why Every Industry Needs Working Agreements · ×1
+- Why GitHub · ×1
+- Why Institutional Agile Fails · ×1
+- Why should I learn patterns? · ×1
+- Work To Be Interruptible · ×1
+- Working Effectively with Remote Developers · ×1
+- Working With Discovery Trees · ×1
+- Writing Better User Stories? · ×1
+- You Can Still Dunk In The Dark · ×1
+- You're Doing It Wrong · ×1
+- refactoring Public Sponsor · ×1
+- update all submodules to their respective HEAD s: · ×1

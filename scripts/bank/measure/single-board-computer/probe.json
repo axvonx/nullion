@@ -1,0 +1,769 @@
+[
+ {
+  "name": "Raspberry Pi",
+  "aliases": [
+   "rpi",
+   "raspi",
+   "rasp pi"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "common"
+ },
+ {
+  "name": "Raspberry Pi 4",
+  "aliases": [
+   "rpi4",
+   "raspberry pi 4b",
+   "pi 4"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "common"
+ },
+ {
+  "name": "Raspberry Pi Zero",
+  "aliases": [
+   "pi zero",
+   "rpi zero"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "common"
+ },
+ {
+  "name": "Raspberry Pi Pico",
+  "aliases": [
+   "pico",
+   "rpi pico"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "common"
+ },
+ {
+  "name": "Raspberry Pi 5",
+  "aliases": [
+   "rpi5",
+   "pi 5"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "common"
+ },
+ {
+  "name": "Raspberry Pi 3",
+  "aliases": [
+   "rpi3",
+   "raspberry pi 3b+",
+   "pi 3"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "mid"
+ },
+ {
+  "name": "Raspberry Pi Compute Module",
+  "aliases": [
+   "compute module",
+   "cm4"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "mid"
+ },
+ {
+  "name": "Raspberry Pi 400",
+  "aliases": [
+   "pi 400"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "mid"
+ },
+ {
+  "name": "Raspberry Pi Zero W",
+  "aliases": [
+   "pi zero w",
+   "raspberry pi zero 2 w"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "mid"
+ },
+ {
+  "name": "Raspberry Pi 500",
+  "aliases": [
+   "pi 500"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "deep"
+ },
+ {
+  "name": "Raspberry Pi Model B",
+  "aliases": [
+   "raspberry pi 1",
+   "pi model b"
+  ],
+  "sub_kind": "Raspberry Pi family",
+  "depth": "deep"
+ },
+ {
+  "name": "BeagleBone",
+  "aliases": [
+   "beagle bone"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "common"
+ },
+ {
+  "name": "BeagleBone Black",
+  "aliases": [
+   "bbb",
+   "beaglebone blk"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "common"
+ },
+ {
+  "name": "Orange Pi",
+  "aliases": [
+   "orangepi"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "common"
+ },
+ {
+  "name": "Banana Pi",
+  "aliases": [
+   "bananapi",
+   "bpi"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "common"
+ },
+ {
+  "name": "ODROID",
+  "aliases": [
+   "odroid-xu4",
+   "hardkernel"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "common"
+ },
+ {
+  "name": "BeagleBoard",
+  "aliases": [
+   "beagle board"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Rock Pi",
+  "aliases": [
+   "rockpi",
+   "radxa rock pi"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Pine64",
+  "aliases": [
+   "pine 64",
+   "pine a64"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Libre Computer Le Potato",
+  "aliases": [
+   "le potato",
+   "libre computer",
+   "aml-s905x-cc"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "mid"
+ },
+ {
+  "name": "PocketBeagle",
+  "aliases": [
+   "pocket beagle"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "mid"
+ },
+ {
+  "name": "ROCK64",
+  "aliases": [
+   "rock 64"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Cubieboard",
+  "aliases": [
+   "cubie board"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "deep"
+ },
+ {
+  "name": "NanoPi",
+  "aliases": [
+   "nano pi",
+   "friendlyelec nanopi"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Khadas VIM",
+  "aliases": [
+   "vim3",
+   "khadas"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Asus Tinker Board",
+  "aliases": [
+   "tinker board",
+   "tinkerboard"
+  ],
+  "sub_kind": "Maker and hobbyist ARM boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Arduino",
+  "aliases": [
+   "arduino board"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "common"
+ },
+ {
+  "name": "Arduino Uno",
+  "aliases": [
+   "uno",
+   "arduino uno r3"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "common"
+ },
+ {
+  "name": "Arduino Mega",
+  "aliases": [
+   "arduino mega 2560",
+   "mega 2560"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "common"
+ },
+ {
+  "name": "Arduino Nano",
+  "aliases": [
+   "nano"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "common"
+ },
+ {
+  "name": "Arduino Leonardo",
+  "aliases": [
+   "leonardo"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Arduino Due",
+  "aliases": [
+   "due"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Arduino Pro Mini",
+  "aliases": [
+   "pro mini"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Arduino Zero",
+  "aliases": [
+   "arduino m0"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Arduino Yún",
+  "aliases": [
+   "arduino yun",
+   "yun"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Arduino Duemilanove",
+  "aliases": [
+   "duemilanove"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Arduino Diecimila",
+  "aliases": [
+   "diecimila"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "deep"
+ },
+ {
+  "name": "LilyPad Arduino",
+  "aliases": [
+   "lilypad"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Arduino Portenta H7",
+  "aliases": [
+   "portenta",
+   "portenta h7"
+  ],
+  "sub_kind": "Arduino boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Jetson Nano",
+  "aliases": [
+   "nvidia jetson nano",
+   "jetson"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "common"
+ },
+ {
+  "name": "Jetson TX2",
+  "aliases": [
+   "nvidia jetson tx2"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "mid"
+ },
+ {
+  "name": "Jetson Orin",
+  "aliases": [
+   "jetson orin nano",
+   "jetson agx orin"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "mid"
+ },
+ {
+  "name": "Google Coral Dev Board",
+  "aliases": [
+   "coral dev board",
+   "coral board"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "mid"
+ },
+ {
+  "name": "Jetson Xavier",
+  "aliases": [
+   "jetson agx xavier",
+   "xavier nx"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "mid"
+ },
+ {
+  "name": "Jetson TK1",
+  "aliases": [
+   "jetson tegra k1"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "deep"
+ },
+ {
+  "name": "Jetson TX1",
+  "aliases": [
+   "nvidia jetson tx1"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "deep"
+ },
+ {
+  "name": "Coral Dev Board Mini",
+  "aliases": [
+   "coral mini"
+  ],
+  "sub_kind": "AI and GPU modules",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Galileo",
+  "aliases": [
+   "galileo"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "mid"
+ },
+ {
+  "name": "Intel Edison",
+  "aliases": [
+   "edison"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "mid"
+ },
+ {
+  "name": "LattePanda",
+  "aliases": [
+   "latte panda"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "mid"
+ },
+ {
+  "name": "UP Board",
+  "aliases": [
+   "up squared",
+   "up board"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "mid"
+ },
+ {
+  "name": "PC/104",
+  "aliases": [
+   "pc104",
+   "pc/104 board"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "deep"
+ },
+ {
+  "name": "MinnowBoard",
+  "aliases": [
+   "minnow board"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "deep"
+ },
+ {
+  "name": "Intel Joule",
+  "aliases": [
+   "joule"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "deep"
+ },
+ {
+  "name": "UDOO x86",
+  "aliases": [
+   "udoo",
+   "udoo x86 ultra"
+  ],
+  "sub_kind": "x86 and industrial single-board computers",
+  "depth": "deep"
+ },
+ {
+  "name": "HiFive1",
+  "aliases": [
+   "hifive 1",
+   "sifive hifive1"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "mid"
+ },
+ {
+  "name": "VisionFive",
+  "aliases": [
+   "visionfive 2",
+   "starfive visionfive"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Milk-V",
+  "aliases": [
+   "milkv",
+   "milk-v duo"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "mid"
+ },
+ {
+  "name": "BeagleV",
+  "aliases": [
+   "beaglev starlight",
+   "beagle-v"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "deep"
+ },
+ {
+  "name": "PYNQ-Z1",
+  "aliases": [
+   "pynq z1",
+   "pynq"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "deep"
+ },
+ {
+  "name": "HiFive Unleashed",
+  "aliases": [
+   "hifive unmatched",
+   "hifive unleashed board"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Sipeed Maix",
+  "aliases": [
+   "maix bit",
+   "maixduino"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Arty A7",
+  "aliases": [
+   "digilent arty",
+   "arty board"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "deep"
+ },
+ {
+  "name": "DE10-Nano",
+  "aliases": [
+   "de10 nano",
+   "terasic de10-nano"
+  ],
+  "sub_kind": "RISC-V and FPGA-based boards",
+  "depth": "deep"
+ },
+ {
+  "name": "KIM-1",
+  "aliases": [
+   "kim1",
+   "mos kim-1"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Altair 8800",
+  "aliases": [
+   "altair"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple I",
+  "aliases": [
+   "apple 1",
+   "apple-1"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "mid"
+ },
+ {
+  "name": "SYM-1",
+  "aliases": [
+   "sym1",
+   "synertek sym-1"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "AIM 65",
+  "aliases": [
+   "aim65",
+   "rockwell aim 65"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Dyna-micro",
+  "aliases": [
+   "dynamicro",
+   "dyna micro"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Acorn System 1",
+  "aliases": [
+   "acorn system one"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "SDK-85",
+  "aliases": [
+   "intel sdk-85",
+   "sdk85"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "COSMAC ELF",
+  "aliases": [
+   "elf",
+   "cosmac elf"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "NASCOM 1",
+  "aliases": [
+   "nascom1"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "MK14",
+  "aliases": [
+   "science of cambridge mk14",
+   "mk-14"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "MEK6800D2",
+  "aliases": [
+   "mek6800d2",
+   "motorola d2 kit"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Heathkit ET-3400",
+  "aliases": [
+   "et-3400",
+   "et3400"
+  ],
+  "sub_kind": "Historical trainer and hobbyist boards",
+  "depth": "deep"
+ },
+ {
+  "name": "micro:bit",
+  "aliases": [
+   "microbit",
+   "bbc micro:bit",
+   "micro bit"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "common"
+ },
+ {
+  "name": "Teensy",
+  "aliases": [
+   "teensy 4.0",
+   "teensy 4.1",
+   "pjrc teensy"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "mid"
+ },
+ {
+  "name": "ESP32-DevKitC",
+  "aliases": [
+   "esp32 devkit",
+   "esp32 devkitc"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "mid"
+ },
+ {
+  "name": "STM32 Nucleo",
+  "aliases": [
+   "nucleo",
+   "nucleo board"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "mid"
+ },
+ {
+  "name": "NodeMCU",
+  "aliases": [
+   "node mcu",
+   "nodemcu esp8266"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Adafruit Feather",
+  "aliases": [
+   "feather",
+   "feather m0"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "mid"
+ },
+ {
+  "name": "TI LaunchPad",
+  "aliases": [
+   "launchpad",
+   "msp430 launchpad"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "mid"
+ },
+ {
+  "name": "Particle Photon",
+  "aliases": [
+   "photon",
+   "particle argon"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Netduino",
+  "aliases": [
+   "netduino plus"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Pyboard",
+  "aliases": [
+   "micropython pyboard"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "deep"
+ },
+ {
+  "name": "Seeed XIAO",
+  "aliases": [
+   "xiao",
+   "seeeduino xiao"
+  ],
+  "sub_kind": "Other microcontroller development boards",
+  "depth": "deep"
+ }
+]

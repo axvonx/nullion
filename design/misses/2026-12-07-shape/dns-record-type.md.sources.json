@@ -1,0 +1,3978 @@
+{
+ "dns-record-type": {
+  "*.ext": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "*.ext"
+   }
+  ],
+  "0x0": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0"
+   }
+  ],
+  "0x0000": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0000"
+   }
+  ],
+  "0x0001": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0001"
+   }
+  ],
+  "0x0002": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0002"
+   }
+  ],
+  "0x0003": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0003"
+   }
+  ],
+  "0x0003-0xFFFE": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0003-0xFFFE"
+   }
+  ],
+  "0x0004-0x003F": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0004-0x003F"
+   }
+  ],
+  "0x0040": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0040"
+   }
+  ],
+  "0x0040-0xF7FF": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0040-0xF7FF"
+   }
+  ],
+  "0x0041": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0041"
+   }
+  ],
+  "0x0042": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0042"
+   }
+  ],
+  "0x0043": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0043"
+   }
+  ],
+  "0x0044-0xF7FF": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x0044-0xF7FF"
+   }
+  ],
+  "0x1": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x1"
+   }
+  ],
+  "0x2": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x2"
+   }
+  ],
+  "0x3": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x3"
+   }
+  ],
+  "0x4": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x4"
+   }
+  ],
+  "0x5": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0x5"
+   }
+  ],
+  "0xF800-0xFBFF": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0xF800-0xFBFF"
+   }
+  ],
+  "0xFC00-0xFFFF": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0xFC00-0xFFFF"
+   }
+  ],
+  "0xFFFF": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0xFFFF"
+   }
+  ],
+  "0xd098ea5e": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0xd098ea5e"
+   }
+  ],
+  "AFSDB RR Subtype": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AFSDB RR Subtype"
+   }
+  ],
+  "AI 고지 사항": [
+   {
+    "source": "https://learn.microsoft.com/ko-kr/openspecs/windows_protocols/ms-dnsp/39b03b89-2264-4063-8198-d62f62a6441a",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI 고지 사항"
+   }
+  ],
+  "AMTRELAY/amtrelay-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMTRELAY/amtrelay-completed-template"
+   }
+  ],
+  "ARPA Registry": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARPA Registry"
+   }
+  ],
+  "AVC/avc-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AVC/avc-completed-template"
+   }
+  ],
+  "About": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   }
+  ],
+  "About Us": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Us"
+   }
+  ],
+  "About docs.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About docs.rs"
+   }
+  ],
+  "Abuse Information": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Abuse Information"
+   }
+  ],
+  "Archive": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Archive"
+   }
+  ],
+  "BRID/brid-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BRID/brid-completed-template"
+   }
+  ],
+  "Badges": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Badges"
+   }
+  ],
+  "Bit": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit"
+   }
+  ],
+  "Bit 0": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit 0"
+   }
+  ],
+  "Bit 1": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit 1"
+   }
+  ],
+  "Bit 2": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit 2"
+   }
+  ],
+  "Bit 3-15": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit 3-15"
+   }
+  ],
+  "Build queue": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build queue"
+   }
+  ],
+  "Builds": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Builds"
+   }
+  ],
+  "CAA/caa-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CAA/caa-completed-template"
+   }
+  ],
+  "CDS/cds-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CDS/cds-completed-template"
+   }
+  ],
+  "CLA/cla-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CLA/cla-completed-template"
+   }
+  ],
+  "Child Synchronization": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Child Synchronization"
+   }
+  ],
+  "Cisco CIE DNS team": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cisco CIE DNS team"
+   }
+  ],
+  "Clippy Documentation": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clippy Documentation"
+   }
+  ],
+  "Cloudflare": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cloudflare"
+   }
+  ],
+  "Constant/value": [
+   {
+    "source": "https://learn.microsoft.com/ko-kr/openspecs/windows_protocols/ms-dnsp/39b03b89-2264-4063-8198-d62f62a6441a",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Constant/value"
+   }
+  ],
+  "Contact URI Schemes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contact URI Schemes"
+   }
+  ],
+  "Crate": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Crate"
+   }
+  ],
+  "DHCID RR Digest Type Codes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DHCID RR Digest Type Codes"
+   }
+  ],
+  "DHCID RR Identifier Type Codes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DHCID RR Identifier Type Codes"
+   }
+  ],
+  "DNS CLASSes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS CLASSes"
+   }
+  ],
+  "DNS Catalog Zones Properties": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS Catalog Zones Properties"
+   }
+  ],
+  "DNS EDNS0 Option Codes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS EDNS0 Option Codes"
+   }
+  ],
+  "DNS Header Flags": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS Header Flags"
+   }
+  ],
+  "DNS Label Types": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS Label Types"
+   }
+  ],
+  "DNS OpCodes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS OpCodes"
+   }
+  ],
+  "DNS RCODEs": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS RCODEs"
+   }
+  ],
+  "DNS Resolver Information Keys": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS Resolver Information Keys"
+   }
+  ],
+  "DNS Server Cookie Methods": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS Server Cookie Methods"
+   }
+  ],
+  "DNS-over-QUIC Error Codes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS-over-QUIC Error Codes"
+   }
+  ],
+  "DNSBLs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNSBLs"
+   }
+  ],
+  "DNS_TYPE_NSEC3PARAM 0x0033": [
+   {
+    "source": "https://learn.microsoft.com/ko-kr/openspecs/windows_protocols/ms-dnsp/39b03b89-2264-4063-8198-d62f62a6441a",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DNS_TYPE_NSEC3PARAM 0x0033"
+   }
+  ],
+  "DOA/doa-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DOA/doa-completed-template"
+   }
+  ],
+  "DPRIVE working group": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DPRIVE working group"
+   }
+  ],
+  "DSO Type Codes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DSO Type Codes"
+   }
+  ],
+  "DSYNC/dsync-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DSYNC/dsync-completed-template"
+   }
+  ],
+  "Decimal": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Decimal"
+   }
+  ],
+  "Delegates": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Delegates"
+   }
+  ],
+  "Digest Type Code": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Digest Type Code"
+   }
+  ],
+  "Docs.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Docs.rs"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "Domain Names": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Domain Names"
+   }
+  ],
+  "Domains": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Domains"
+   }
+  ],
+  "Donald E. Eastlake": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Donald E. Eastlake"
+   }
+  ],
+  "Download": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download"
+   }
+  ],
+  "EDNS Header Flags": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EDNS Header Flags"
+   }
+  ],
+  "EDNS version Number": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EDNS version Number"
+   }
+  ],
+  "EUI48/eui48-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUI48/eui48-completed-template"
+   }
+  ],
+  "EUI64/eui64-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EUI64/eui64-completed-template"
+   }
+  ],
+  "EXTRA-TEXT JSON Names": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXTRA-TEXT JSON Names"
+   }
+  ],
+  "Expert Review": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Expert Review"
+   }
+  ],
+  "Extended DNS Error Codes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extended DNS Error Codes"
+   }
+  ],
+  "Extended DNS Sub-Error Codes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extended DNS Sub-Error Codes"
+   }
+  ],
+  "FQDN": [
+   {
+    "source": "https://learn.microsoft.com/ko-kr/openspecs/windows_protocols/ms-dnsp/39b03b89-2264-4063-8198-d62f62a6441a",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FQDN"
+   }
+  ],
+  "Feature flags": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Feature flags"
+   }
+  ],
+  "Frederico A C Neves": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Frederico A C Neves"
+   }
+  ],
+  "HHIT/hhit-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HHIT/hhit-completed-template"
+   }
+  ],
+  "HTTPS/https-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HTTPS/https-completed-template"
+   }
+  ],
+  "Hide files": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hide files"
+   }
+  ],
+  "Hugo Salgado": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hugo Salgado"
+   }
+  ],
+  "IDN Repository": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IDN Repository"
+   }
+  ],
+  "IETF Review": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IETF Review"
+   }
+  ],
+  "ILNP/l32-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ILNP/l32-completed-template"
+   }
+  ],
+  "ILNP/l64-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ILNP/l64-completed-template"
+   }
+  ],
+  "ILNP/lp-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ILNP/lp-completed-template"
+   }
+  ],
+  "ILNP/nid-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ILNP/nid-completed-template"
+   }
+  ],
+  "INT Registry": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INT Registry"
+   }
+  ],
+  "IPN/ipn-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPN/ipn-completed-template"
+   }
+  ],
+  "IPsec": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPsec"
+   }
+  ],
+  "IPv4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPv4"
+   }
+  ],
+  "IPv6": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPv6"
+   }
+  ],
+  "ISO/iso-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO/iso-completed-template"
+   }
+  ],
+  "Identifier Type Code": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Identifier Type Code"
+   }
+  ],
+  "JSON Name": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JSON Name"
+   }
+  ],
+  "Jim Reid": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Jim Reid"
+   }
+  ],
+  "Johan Stenstam": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Johan Stenstam"
+   }
+  ],
+  "Licensing Terms": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing Terms"
+   }
+  ],
+  "Metadata": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Metadata"
+   }
+  ],
+  "Michael Patton": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Michael Patton"
+   }
+  ],
+  "NINFO/ninfo-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NINFO/ninfo-completed-template"
+   }
+  ],
+  "NXNAME/nxname-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NXNAME/nxname-completed-template"
+   }
+  ],
+  "N_a": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_a"
+   }
+  ],
+  "N_a6": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_a6"
+   }
+  ],
+  "N_aaaa": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_aaaa"
+   }
+  ],
+  "N_afsdb": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_afsdb"
+   }
+  ],
+  "N_amtrelay": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_amtrelay"
+   }
+  ],
+  "N_any": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_any"
+   }
+  ],
+  "N_apl": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_apl"
+   }
+  ],
+  "N_atma": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_atma"
+   }
+  ],
+  "N_axfr": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_axfr"
+   }
+  ],
+  "N_brid": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_brid"
+   }
+  ],
+  "N_caa": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_caa"
+   }
+  ],
+  "N_cdnskey": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_cdnskey"
+   }
+  ],
+  "N_cds": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_cds"
+   }
+  ],
+  "N_cert": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_cert"
+   }
+  ],
+  "N_cla": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_cla"
+   }
+  ],
+  "N_cname": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_cname"
+   }
+  ],
+  "N_csync": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_csync"
+   }
+  ],
+  "N_dhcid": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_dhcid"
+   }
+  ],
+  "N_dname": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_dname"
+   }
+  ],
+  "N_dnskey": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_dnskey"
+   }
+  ],
+  "N_ds": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_ds"
+   }
+  ],
+  "N_dsync": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_dsync"
+   }
+  ],
+  "N_eid": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_eid"
+   }
+  ],
+  "N_gpos": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_gpos"
+   }
+  ],
+  "N_hhit": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_hhit"
+   }
+  ],
+  "N_hinfo": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_hinfo"
+   }
+  ],
+  "N_hip": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_hip"
+   }
+  ],
+  "N_https": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_https"
+   }
+  ],
+  "N_ipn": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_ipn"
+   }
+  ],
+  "N_ipseckey": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_ipseckey"
+   }
+  ],
+  "N_isdn": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_isdn"
+   }
+  ],
+  "N_ixfr": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_ixfr"
+   }
+  ],
+  "N_key": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_key"
+   }
+  ],
+  "N_kx": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_kx"
+   }
+  ],
+  "N_l32": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_l32"
+   }
+  ],
+  "N_l64": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_l64"
+   }
+  ],
+  "N_loc": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_loc"
+   }
+  ],
+  "N_lp": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_lp"
+   }
+  ],
+  "N_maila": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_maila"
+   }
+  ],
+  "N_mailb": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_mailb"
+   }
+  ],
+  "N_mb": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_mb"
+   }
+  ],
+  "N_md": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_md"
+   }
+  ],
+  "N_mf": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_mf"
+   }
+  ],
+  "N_mg": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_mg"
+   }
+  ],
+  "N_minfo": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_minfo"
+   }
+  ],
+  "N_mr": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_mr"
+   }
+  ],
+  "N_mx": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_mx"
+   }
+  ],
+  "N_naptr": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_naptr"
+   }
+  ],
+  "N_nid": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nid"
+   }
+  ],
+  "N_nimloc": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nimloc"
+   }
+  ],
+  "N_ninfo": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_ninfo"
+   }
+  ],
+  "N_ns": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_ns"
+   }
+  ],
+  "N_nsap": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nsap"
+   }
+  ],
+  "N_nsapptr": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nsapptr"
+   }
+  ],
+  "N_nsec": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nsec"
+   }
+  ],
+  "N_nsec3": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nsec3"
+   }
+  ],
+  "N_nsec3param": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nsec3param"
+   }
+  ],
+  "N_null": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_null"
+   }
+  ],
+  "N_nxname": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nxname"
+   }
+  ],
+  "N_nxt": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_nxt"
+   }
+  ],
+  "N_openpgpkey": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_openpgpkey"
+   }
+  ],
+  "N_opt": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_opt"
+   }
+  ],
+  "N_ptr": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_ptr"
+   }
+  ],
+  "N_px": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_px"
+   }
+  ],
+  "N_resinfo": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_resinfo"
+   }
+  ],
+  "N_rkey": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_rkey"
+   }
+  ],
+  "N_rp": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_rp"
+   }
+  ],
+  "N_rrsig": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_rrsig"
+   }
+  ],
+  "N_rt": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_rt"
+   }
+  ],
+  "N_sig": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_sig"
+   }
+  ],
+  "N_sink": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_sink"
+   }
+  ],
+  "N_smimea": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_smimea"
+   }
+  ],
+  "N_soa": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_soa"
+   }
+  ],
+  "N_srv": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_srv"
+   }
+  ],
+  "N_sshfp": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_sshfp"
+   }
+  ],
+  "N_svcb": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_svcb"
+   }
+  ],
+  "N_talink": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_talink"
+   }
+  ],
+  "N_tlsa": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_tlsa"
+   }
+  ],
+  "N_txt": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_txt"
+   }
+  ],
+  "N_wallet": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_wallet"
+   }
+  ],
+  "N_wks": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_wks"
+   }
+  ],
+  "N_x25": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_x25"
+   }
+  ],
+  "N_zonemd": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "N_zonemd"
+   }
+  ],
+  "Name": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Name"
+   }
+  ],
+  "Net.DNSBase.Internal.Nat16": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Net.DNSBase.Internal.Nat16"
+   }
+  ],
+  "Net.DNSBase.Internal.Present": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Net.DNSBase.Internal.Present"
+   }
+  ],
+  "Net.DNSBase.Internal.RRTYPE": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Net.DNSBase.Internal.RRTYPE"
+   }
+  ],
+  "Net.DNSBase.Internal.Util": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Net.DNSBase.Internal.Util"
+   }
+  ],
+  "News": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "News"
+   }
+  ],
+  "Number": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Number"
+   }
+  ],
+  "Number Registries": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Number Registries"
+   }
+  ],
+  "Number Resources": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Number Resources"
+   }
+  ],
+  "Numbers": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Numbers"
+   }
+  ],
+  "OPENPGPKEY/openpgpkey-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OPENPGPKEY/openpgpkey-completed-template"
+   }
+  ],
+  "Ondřej Surý": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ondřej Surý"
+   }
+  ],
+  "OpCode": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpCode"
+   }
+  ],
+  "Otto Moerbeek": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Otto Moerbeek"
+   }
+  ],
+  "Paul Hoffman": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Paul Hoffman"
+   }
+  ],
+  "Performance": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Performance"
+   }
+  ],
+  "Peter Thomassen": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Peter Thomassen"
+   }
+  ],
+  "Petr Špaček": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Petr Špaček"
+   }
+  ],
+  "Platform": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Platform"
+   }
+  ],
+  "Platform i686-unknown-linux-gnu": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Platform i686-unknown-linux-gnu"
+   }
+  ],
+  "Presentable": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Presentable"
+   }
+  ],
+  "Private use": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Private use"
+   }
+  ],
+  "Property Prefix": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Property Prefix"
+   }
+  ],
+  "Protocol Registries": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Protocol Registries"
+   }
+  ],
+  "Protocols": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Protocols"
+   }
+  ],
+  "Public Technical Identifiers": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Public Technical Identifiers"
+   }
+  ],
+  "RESINFO/resinfo-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RESINFO/resinfo-completed-template"
+   }
+  ],
+  "RFC 1002": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1002"
+   }
+  ],
+  "RFC 10023": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 10023"
+   }
+  ],
+  "RFC 10029": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 10029"
+   }
+  ],
+  "RFC 1035": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1035"
+   }
+  ],
+  "RFC 1183": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1183"
+   }
+  ],
+  "RFC 1706": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1706"
+   }
+  ],
+  "RFC 1712": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1712"
+   }
+  ],
+  "RFC 1876": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1876"
+   }
+  ],
+  "RFC 1995": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1995"
+   }
+  ],
+  "RFC 1996": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 1996"
+   }
+  ],
+  "RFC 2136": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2136"
+   }
+  ],
+  "RFC 2163": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2163"
+   }
+  ],
+  "RFC 2230": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2230"
+   }
+  ],
+  "RFC 2434": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2434"
+   }
+  ],
+  "RFC 2535": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2535"
+   }
+  ],
+  "RFC 2536": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2536"
+   }
+  ],
+  "RFC 2539": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2539"
+   }
+  ],
+  "RFC 2673": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2673"
+   }
+  ],
+  "RFC 2782": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2782"
+   }
+  ],
+  "RFC 2874": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2874"
+   }
+  ],
+  "RFC 2930": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2930"
+   }
+  ],
+  "RFC 2931": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 2931"
+   }
+  ],
+  "RFC 3110": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3110"
+   }
+  ],
+  "RFC 3123": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3123"
+   }
+  ],
+  "RFC 3225": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3225"
+   }
+  ],
+  "RFC 3226": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3226"
+   }
+  ],
+  "RFC 3363": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3363"
+   }
+  ],
+  "RFC 3364": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3364"
+   }
+  ],
+  "RFC 3403": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3403"
+   }
+  ],
+  "RFC 3425": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3425"
+   }
+  ],
+  "RFC 3596": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3596"
+   }
+  ],
+  "RFC 3755": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3755"
+   }
+  ],
+  "RFC 3921": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3921"
+   }
+  ],
+  "RFC 3966": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3966"
+   }
+  ],
+  "RFC 4025": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4025"
+   }
+  ],
+  "RFC 4034": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4034"
+   }
+  ],
+  "RFC 4035": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4035"
+   }
+  ],
+  "RFC 4255": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4255"
+   }
+  ],
+  "RFC 4340": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4340"
+   }
+  ],
+  "RFC 4386": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4386"
+   }
+  ],
+  "RFC 4398": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4398"
+   }
+  ],
+  "RFC 4431": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4431"
+   }
+  ],
+  "RFC 4701": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4701"
+   }
+  ],
+  "RFC 4949": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4949"
+   }
+  ],
+  "RFC 5001": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5001"
+   }
+  ],
+  "RFC 5026": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5026"
+   }
+  ],
+  "RFC 5155": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5155"
+   }
+  ],
+  "RFC 5198": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5198"
+   }
+  ],
+  "RFC 5509": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5509"
+   }
+  ],
+  "RFC 5518": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5518"
+   }
+  ],
+  "RFC 5646": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5646"
+   }
+  ],
+  "RFC 5864": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5864"
+   }
+  ],
+  "RFC 5901": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5901"
+   }
+  ],
+  "RFC 5936": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 5936"
+   }
+  ],
+  "RFC 6068": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6068"
+   }
+  ],
+  "RFC 6118": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6118"
+   }
+  ],
+  "RFC 6315": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6315"
+   }
+  ],
+  "RFC 6376": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6376"
+   }
+  ],
+  "RFC 6563": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6563"
+   }
+  ],
+  "RFC 6672": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6672"
+   }
+  ],
+  "RFC 6698": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6698"
+   }
+  ],
+  "RFC 6742": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6742"
+   }
+  ],
+  "RFC 6762": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6762"
+   }
+  ],
+  "RFC 6763": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6763"
+   }
+  ],
+  "RFC 6840": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6840"
+   }
+  ],
+  "RFC 6891": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6891"
+   }
+  ],
+  "RFC 6895": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6895"
+   }
+  ],
+  "RFC 6975": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6975"
+   }
+  ],
+  "RFC 7043": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7043"
+   }
+  ],
+  "RFC 7208": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7208"
+   }
+  ],
+  "RFC 7314": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7314"
+   }
+  ],
+  "RFC 7344": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7344"
+   }
+  ],
+  "RFC 7477": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7477"
+   }
+  ],
+  "RFC 7553": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7553"
+   }
+  ],
+  "RFC 7566": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7566"
+   }
+  ],
+  "RFC 7671": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7671"
+   }
+  ],
+  "RFC 7828": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7828"
+   }
+  ],
+  "RFC 7830": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7830"
+   }
+  ],
+  "RFC 7871": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7871"
+   }
+  ],
+  "RFC 7873": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7873"
+   }
+  ],
+  "RFC 7901": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7901"
+   }
+  ],
+  "RFC 7929": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7929"
+   }
+  ],
+  "RFC 8005": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8005"
+   }
+  ],
+  "RFC 8145": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8145"
+   }
+  ],
+  "RFC 8162": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8162"
+   }
+  ],
+  "RFC 8460": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8460"
+   }
+  ],
+  "RFC 8461": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8461"
+   }
+  ],
+  "RFC 8482": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8482"
+   }
+  ],
+  "RFC 8489": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8489"
+   }
+  ],
+  "RFC 8490": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8490"
+   }
+  ],
+  "RFC 8552": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8552"
+   }
+  ],
+  "RFC 8555": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8555"
+   }
+  ],
+  "RFC 8572": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8572"
+   }
+  ],
+  "RFC 8656": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8656"
+   }
+  ],
+  "RFC 8659": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8659"
+   }
+  ],
+  "RFC 8749": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8749"
+   }
+  ],
+  "RFC 8764": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8764"
+   }
+  ],
+  "RFC 8765": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8765"
+   }
+  ],
+  "RFC 8767": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8767"
+   }
+  ],
+  "RFC 8777": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8777"
+   }
+  ],
+  "RFC 8914": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8914"
+   }
+  ],
+  "RFC 8945": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8945"
+   }
+  ],
+  "RFC 8976": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 8976"
+   }
+  ],
+  "RFC 9018": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9018"
+   }
+  ],
+  "RFC 9077": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9077"
+   }
+  ],
+  "RFC 9108": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9108"
+   }
+  ],
+  "RFC 9250": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9250"
+   }
+  ],
+  "RFC 9276": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9276"
+   }
+  ],
+  "RFC 9432": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9432"
+   }
+  ],
+  "RFC 9460": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9460"
+   }
+  ],
+  "RFC 9461": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9461"
+   }
+  ],
+  "RFC 9567": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9567"
+   }
+  ],
+  "RFC 9606": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9606"
+   }
+  ],
+  "RFC 9615": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9615"
+   }
+  ],
+  "RFC 9660": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9660"
+   }
+  ],
+  "RFC 9664": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9664"
+   }
+  ],
+  "RFC 9704": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9704"
+   }
+  ],
+  "RFC 9824": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9824"
+   }
+  ],
+  "RFC 9859": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9859"
+   }
+  ],
+  "RFC 9886": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9886"
+   }
+  ],
+  "RFC 9989": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 9989"
+   }
+  ],
+  "RFC Errata 3604": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 3604"
+   }
+  ],
+  "RFC Errata 4924": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 4924"
+   }
+  ],
+  "RFC Errata 4927": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 4927"
+   }
+  ],
+  "RFC Errata 4928": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 4928"
+   }
+  ],
+  "RFC Errata 7064": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 7064"
+   }
+  ],
+  "RFC Errata 7065": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 7065"
+   }
+  ],
+  "RFC Errata 7066": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 7066"
+   }
+  ],
+  "RFC Errata 7067": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 7067"
+   }
+  ],
+  "RFC Errata 7068": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC Errata 7068"
+   }
+  ],
+  "RFC-ietf-dance-client-auth-17": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC-ietf-dance-client-auth-17"
+   }
+  ],
+  "RFC-ietf-dnsop-structured-dns-error-27": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC-ietf-dnsop-structured-dns-error-27"
+   }
+  ],
+  "RIR Allocation Data": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RIR Allocation Data"
+   }
+  ],
+  "RKEY/rkey-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RKEY/rkey-completed-template"
+   }
+  ],
+  "RR Type": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RR Type"
+   }
+  ],
+  "RRtype": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RRtype"
+   }
+  ],
+  "Range": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Range"
+   }
+  ],
+  "Registry closed per RFC 6895": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Registry closed per RFC 6895"
+   }
+  ],
+  "Reserved": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reserved"
+   }
+  ],
+  "Resource Record": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resource Record"
+   }
+  ],
+  "Root Zone Registry": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Root Zone Registry"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "Rust Rust website": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust Rust website"
+   }
+  ],
+  "Rust by Example": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust by Example"
+   }
+  ],
+  "Rust website": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust website"
+   }
+  ],
+  "Rustdoc JSON": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rustdoc JSON"
+   }
+  ],
+  "SMIMEA/smimea-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SMIMEA/smimea-completed-template"
+   }
+  ],
+  "SVCB/svcb-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SVCB/svcb-completed-template"
+   }
+  ],
+  "Sam Weiler": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sam Weiler"
+   }
+  ],
+  "Sara Dickinson": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sara Dickinson"
+   }
+  ],
+  "Shorthand URLs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shorthand URLs"
+   }
+  ],
+  "Source": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source"
+   }
+  ],
+  "Specification Required": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Specification Required"
+   }
+  ],
+  "Standard Library API Reference": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Library API Reference"
+   }
+  ],
+  "Standards Action": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standards Action"
+   }
+  ],
+  "TALINK/talink-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TALINK/talink-completed-template"
+   }
+  ],
+  "Ted Lemon": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ted Lemon"
+   }
+  ],
+  "Terms of Service": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms of Service"
+   }
+  ],
+  "The Book": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Book"
+   }
+  ],
+  "The Cargo Guide": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Cargo Guide"
+   }
+  ],
+  "The Organization": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Organization"
+   }
+  ],
+  "Time Zone Database": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Time Zone Database"
+   }
+  ],
+  "Tirumal Reddy": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tirumal Reddy"
+   }
+  ],
+  "Type": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Type"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Type"
+   }
+  ],
+  "UNECE/unece-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNECE/unece-completed-template"
+   }
+  ],
+  "URI/uri-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "URI/uri-completed-template"
+   }
+  ],
+  "URIs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "URIs"
+   }
+  ],
+  "Unassigned": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unassigned"
+   }
+  ],
+  "Underscored and Globally Scoped DNS Node Names": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Underscored and Globally Scoped DNS Node Names"
+   }
+  ],
+  "VTX 1 Wire Specification": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VTX 1 Wire Specification"
+   }
+  ],
+  "Value": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Value"
+   }
+  ],
+  "Version": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Version"
+   }
+  ],
+  "Version 1-239": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Version 1-239"
+   }
+  ],
+  "Version 240-254": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Version 240-254"
+   }
+  ],
+  "WALLET/wallet-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WALLET/wallet-completed-template"
+   }
+  ],
+  "Warren Kumari": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Warren Kumari"
+   }
+  ],
+  "Willem Toorop": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Willem Toorop"
+   }
+  ],
+  "Windows Internet Name Service": [
+   {
+    "source": "https://learn.microsoft.com/ko-kr/openspecs/windows_protocols/ms-dnsp/39b03b89-2264-4063-8198-d62f62a6441a",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows Internet Name Service"
+   }
+  ],
+  "Wireshark": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wireshark"
+   }
+  ],
+  "Wolfgang Riedel": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wolfgang Riedel"
+   }
+  ],
+  "Wouter Wijngaards": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wouter Wijngaards"
+   }
+  ],
+  "ZONEMD Hash Algorithms": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZONEMD Hash Algorithms"
+   }
+  ],
+  "ZONEMD Schemes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZONEMD Schemes"
+   }
+  ],
+  "ZONEMD/zonemd-completed-template": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZONEMD/zonemd-completed-template"
+   }
+  ],
+  "ZONEVERSION TYPE": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZONEVERSION TYPE"
+   }
+  ],
+  "ZONEVERSION TYPE Values": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZONEVERSION TYPE Values"
+   }
+  ],
+  "all other property prefixes": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "all other property prefixes"
+   }
+  ],
+  "authoritative": [
+   {
+    "source": "https://learn.microsoft.com/ko-kr/openspecs/windows_protocols/ms-dnsp/39b03b89-2264-4063-8198-d62f62a6441a",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "authoritative"
+   }
+  ],
+  "authoritative name servers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "authoritative name servers"
+   }
+  ],
+  "bit 10": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 10"
+   }
+  ],
+  "bit 11": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 11"
+   }
+  ],
+  "bit 5": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 5"
+   }
+  ],
+  "bit 6": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 6"
+   }
+  ],
+  "bit 7": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 7"
+   }
+  ],
+  "bit 8": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 8"
+   }
+  ],
+  "bit 9": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit 9"
+   }
+  ],
+  "cie-eng.dns-team&cisco.com": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cie-eng.dns-team&cisco.com"
+   }
+  ],
+  "class.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "class.rs"
+   }
+  ],
+  "coo": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "coo"
+   }
+  ],
+  "cryptographic message digest": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cryptographic message digest"
+   }
+  ],
+  "d3e3e3&gmail.com": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "d3e3e3&gmail.com"
+   }
+  ],
+  "de": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "de"
+   }
+  ],
+  "deleg": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "deleg"
+   }
+  ],
+  "dig": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dig"
+   }
+  ],
+  "digestalg.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "digestalg.rs"
+   }
+  ],
+  "digital certificates": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "digital certificates"
+   }
+  ],
+  "dns-privacy&ietf.org": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dns-privacy&ietf.org"
+   }
+  ],
+  "docs.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "docs.rs"
+   }
+  ],
+  "docs.rs About docs.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "docs.rs About docs.rs"
+   }
+  ],
+  "domain-0.7.1": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "domain-0.7.1"
+   }
+  ],
+  "draft-bellis-dnsop-edns-tags-01": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-bellis-dnsop-edns-tags-01"
+   }
+  ],
+  "draft-cheshire-edns0-owner-option-00": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-cheshire-edns0-owner-option-00"
+   }
+  ],
+  "draft-durand-doa-over-dns-02": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-durand-doa-over-dns-02"
+   }
+  ],
+  "draft-eastlake-kitchen-sink-02": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-eastlake-kitchen-sink-02"
+   }
+  ],
+  "draft-farrokhi-dnsop-ede-nta-00": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-farrokhi-dnsop-ede-nta-00"
+   }
+  ],
+  "draft-hawkins-x402-dns-discovery-01": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-hawkins-x402-dns-discovery-01"
+   }
+  ],
+  "draft-homburg-dnsop-codcp-00": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-homburg-dnsop-codcp-00"
+   }
+  ],
+  "draft-ietf-deleg-10": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-ietf-deleg-10"
+   }
+  ],
+  "draft-ietf-deleg-11": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-ietf-deleg-11"
+   }
+  ],
+  "draft-ietf-deleg-12": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-ietf-deleg-12"
+   }
+  ],
+  "draft-ietf-dnsop-delext-08": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-ietf-dnsop-delext-08"
+   }
+  ],
+  "draft-johnson-dns-ipn-cla-07": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-johnson-dns-ipn-cla-07"
+   }
+  ],
+  "draft-muks-dns-ede-rate-limited-02": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-muks-dns-ede-rate-limited-02"
+   }
+  ],
+  "draft-muks-dns-filtering-05": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-muks-dns-filtering-05"
+   }
+  ],
+  "draft-toco-abiz-dns-00": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-toco-abiz-dns-00"
+   }
+  ],
+  "draft-woodcock-faltstrom-external-registry-rrtypes-00": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "draft-woodcock-faltstrom-external-registry-rrtypes-00"
+   }
+  ],
+  "exterr": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "exterr"
+   }
+  ],
+  "exterr.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "exterr.rs"
+   }
+  ],
+  "forwarder": [
+   {
+    "source": "https://learn.microsoft.com/ko-kr/openspecs/windows_protocols/ms-dnsp/39b03b89-2264-4063-8198-d62f62a6441a",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "forwarder"
+   }
+  ],
+  "group": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "group"
+   }
+  ],
+  "hostnames": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hostnames"
+   }
+  ],
+  "http://ana-3.lcs.mit.edu/~jnc/nimrod/dns.txt": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://ana-3.lcs.mit.edu/~jnc/nimrod/dns.txt"
+   }
+  ],
+  "https://github.com/PowerDNS/pdns/pull/12334": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/PowerDNS/pdns/pull/12334"
+   }
+  ],
+  "i686-unknown-linux-gnu": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i686-unknown-linux-gnu"
+   }
+  ],
+  "iana-dns-class-rr-type": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iana-dns-class-rr-type"
+   }
+  ],
+  "infourl": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "infourl"
+   }
+  ],
+  "jim&telnic.org": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jim&telnic.org"
+   }
+  ],
+  "machine-readable data": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "machine-readable data"
+   }
+  ],
+  "macros.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "macros.rs"
+   }
+  ],
+  "mailto": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mailto"
+   }
+  ],
+  "map&bbn.com": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "map&bbn.com"
+   }
+  ],
+  "mod.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mod.rs"
+   }
+  ],
+  "nsec3.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nsec3.rs"
+   }
+  ],
+  "nslookup": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nslookup"
+   }
+  ],
+  "opcode.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "opcode.rs"
+   }
+  ],
+  "opportunistic encryption": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "opportunistic encryption"
+   }
+  ],
+  "opt.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "opt.rs"
+   }
+  ],
+  "otto.moerbeek&powerdns.com": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "otto.moerbeek&powerdns.com"
+   }
+  ],
+  "paul.hoffman&icann.org": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "paul.hoffman&icann.org"
+   }
+  ],
+  "permanent": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "permanent"
+   }
+  ],
+  "present": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "present"
+   }
+  ],
+  "property prefix ends in the label \"ext": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "property prefix ends in the label \"ext\""
+   }
+  ],
+  "provisional": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "provisional"
+   }
+  ],
+  "provisional registration Date field update": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "provisional registration Date field update"
+   }
+  ],
+  "qnamemin": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "qnamemin"
+   }
+  ],
+  "rcode.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rcode.rs"
+   }
+  ],
+  "resource records": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_DNS_record_types",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "resource records"
+   }
+  ],
+  "rrtypeMax": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rrtypeMax"
+   }
+  ],
+  "rtype.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rtype.rs"
+   }
+  ],
+  "secalg.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "secalg.rs"
+   }
+  ],
+  "svcb.rs": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "svcb.rs"
+   }
+  ],
+  "tel": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tel"
+   }
+  ],
+  "ty": [
+   {
+    "source": "https://hackage-content.haskell.org/package/dnsbase-1.0.2.0/docs/src/Net.DNSBase.Internal.RRTYPE.html",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ty"
+   }
+  ],
+  "version": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "version"
+   }
+  ],
+  "weiler+iana&tislabs.com": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "weiler+iana&tislabs.com"
+   }
+  ],
+  "willem&nlnetlabs.nl": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "willem&nlnetlabs.nl"
+   }
+  ],
+  "wolfgang&cisco.com": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wolfgang&cisco.com"
+   }
+  ],
+  "wouter&nlnetlabs.nl": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wouter&nlnetlabs.nl"
+   }
+  ],
+  "x86_64-unknown-linux-gnu": [
+   {
+    "source": "https://docs.rs/crate/domain/0.7.1/source/src/base/iana/rtype.rs",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86_64-unknown-linux-gnu"
+   }
+  ],
+  "zones": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "zones"
+   }
+  ],
+  "Ólafur Guðmundsson": [
+   {
+    "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+    "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ólafur Guðmundsson"
+   }
+  ]
+ }
+}

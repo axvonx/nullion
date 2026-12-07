@@ -1,0 +1,167 @@
+{
+ "ARM_breakpoint": [
+  {
+   "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "text": "ARM_breakpoint",
+   "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARM_cacheflush": [
+  {
+   "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "text": "ARM_cacheflush",
+   "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARM_get_tls": [
+  {
+   "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "text": "ARM_get_tls",
+   "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARM_set_tls": [
+  {
+   "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "text": "ARM_set_tls",
+   "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARM_usr26": [
+  {
+   "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "text": "ARM_usr26",
+   "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ARM_usr32": [
+  {
+   "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "text": "ARM_usr32",
+   "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "bfin_spinlock": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dma_memcpy": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "metag_get_tls": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "metag_set_fpu_flags": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "metag_set_tls": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "metag_setglobalbit": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "old_getrlimit": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "oldumount": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "osf_getdtablesize": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sched_rr_get_interval_time64": [
+  {
+   "source": "https://www.chromium.org/chromium-os/developer-library/reference/linux-constants/syscalls/",
+   "text": "sched_rr_get_interval_time64",
+   "via": "authority-finds.py (linux-system-call.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "set_tls": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sram_alloc": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "sram_free": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "syscall": [
+  {
+   "source": "batch-00.txt line 7",
+   "text": "_syscall",
+   "under": "mkerrisk/man-pages/man2 (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 449",
+   "text": "syscall",
+   "under": "mkerrisk/man-pages/man2 (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "wait3": [
+  {
+   "source": "batch-00.txt line 493",
+   "text": "wait3",
+   "under": "mkerrisk/man-pages/man2 (file names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

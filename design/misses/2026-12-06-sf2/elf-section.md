@@ -1,0 +1,49 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## elf-section · Name an ELF section
+- Ancillary Section · ×1
+- Capabilities Section · ×1
+- Dynamic Section · ×1
+- Hash Table Section · ×1
+- Note Section · ×1
+- Program Header · ×1
+- Program Interpreter · ×1
+- Register Symbols · ×1
+- Relocation Sections · ×1
+- Symbol Sort Sections · ×1
+- Symbol Table Section · ×1
+- Syminfo Table Section · ×1
+- Thread-Local Storage · ×1
+- Versioning Sections · ×1
+- below · ×1
+- conflict · ×1
+- data1 · ×1
+- debug · ×1
+- dldump · ×1
+- dtrace · ×1
+- gptab · ×1
+- lbss · ×1
+- ldata · ×1
+- line · ×1
+- lit8 · ×1
+- lrodata · ×1
+- mcs · ×1
+- mdb · ×1
+- note · ×1
+- preinit_array · ×1
+- rela · ×1
+- rodata1 · ×1
+- sbss · ×1
+- sdata · ×1
+- sh_addr · ×1
+- sh_addralign · ×1
+- sh_entsize · ×1
+- sh_flags · ×1
+- sh_info · ×1
+- sh_link · ×1
+- sh_name · ×1
+- sh_offset · ×1
+- sh_size · ×1
+- sh_type · ×1
+- symtab_shndx · ×1
+- table · ×1

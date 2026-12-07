@@ -1,0 +1,257 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## window-manager · Name a window manager
+- A Memory Comparison of Light Linux Desktops · ×1
+- About · ×1
+- Arch Linux forum discussion · ×1
+- Architectures · ×1
+- Archives · ×1
+- Awesome Wayland projects · ×1
+- Backlight#Color correction · ×1
+- Berry [ citation needed ] · ×1
+- Bugs · ×1
+- Bugs 74 · ×1
+- CC-BY-SA-4.0 · ×1
+- COSMIC · ×1
+- Category:Dynamic window managers · ×1
+- Category:Stacking window managers · ×1
+- Category:Tiling window managers · ×1
+- Cinnamon#Starting · ×1
+- Common Desktop Environment · ×1
+- Comparison of X Window System desktop environments · ×1
+- Comparison of X window managers · ×1
+- Comparison of desktop environments · ×1
+- Comparison of extensible window managers · ×1
+- Comparison of tiling window managers · ×1
+- Compositor shortcuts inhibit protocol · ×1
+- Contact · ×1
+- DRM KMS · ×1
+- EXWM [ citation needed ] · ×1
+- Efsane II: · ×1
+- Extended Window Manager Hints · ×1
+- Fedora:How to debug Wayland problems · ×1
+- Forums · ×1
+- Free and open-source software portal · ×1
+- GBM · ×1
+- GDM · ×1
+- GNOME · ×1
+- GNOME 1 · ×1
+- GNOME 51 · ×1
+- GPL-2.0-or-later · ×1
+- GPL-3.0-or-later · ×1
+- GTK since release 3.22.18 · ×1
+- GTK#Wayland backend · ×1
+- Gentoo Name and Logo Usage Guidelines · ×1
+- Get Gentoo! · ×1
+- Graphics processing unit · ×1
+- Home · ×1
+- How can I tell if an application is using XWayland · ×1
+- IRIX Interactive Desktop · ×1
+- Infra Status · ×1
+- Input remap utilities · ×1
+- Interface WM: · ×1
+- KDE · ×1
+- KDE SC · ×1
+- KDE SC 1 · ×1
+- KDE#KWin debug console · ×1
+- KDE#Starting Plasma · ×1
+- KDE#X11 shortcuts conflict on Wayland · ×1
+- KMS · ×1
+- Kernel mode setting · ×1
+- Keyboard shortcuts inhibit · ×1
+- Kwin KDE#X11 shortcuts conflict on Wayland · ×1
+- LGPL-2.1-or-later · ×1
+- Learn how and when to remove this message · ×1
+- List of Wayland compositors · ×1
+- Maintainers · ×1
+- NVIDIA · ×1
+- OLWM/OLVWM · ×1
+- Official repository · ×1
+- Other Desktops page · ×1
+- Outdated 10 · ×1
+- Packages · ×1
+- Planet · ×1
+- Plasma Login Manager · ×1
+- PlayWM [ citation needed ] · ×1
+- Pointer constraints protocol · ×1
+- Prior to version 0.29.2 · ×1
+- Pull requests 2 · ×1
+- Relative pointer protocol · ×1
+- SDDM · ×1
+- SDL3 · ×1
+- SSH · ×1
+- Screen capture#Screencasting · ×1
+- Screen capture#Wayland · ×1
+- Security 0 · ×1
+- SithWM Archived 2022-03-26 at the Wayback Machine · ×1
+- Sources · ×1
+- Stabilization 6 · ×1
+- TWM/VTWM · ×1
+- The Basics · ×1
+- The Comprehensive List of Window Managers for Unix · ×1
+- The Window Manager Report · ×1
+- This list may not reflect recent changes · ×1
+- USE flags · ×1
+- Universal Wayland Session Manager · ×1
+- Unix-like · ×1
+- WMFS [ citation needed ] · ×1
+- Wayland documentation online · ×1
+- Wayland#Compositors · ×1
+- We are Wayland now! · ×1
+- Wiki · ×1
+- Wikipedia:Comparison of X window managers · ×1
+- Window manager#Types · ×1
+- Window managers · ×1
+- Wingo [ citation needed ] · ×1
+- X Resources · ×1
+- X Window System · ×1
+- X window managers extensible by scripting · ×1
+- X.desktop · ×1
+- X11 · ×1
+- Xwayland keyboard grabbing protocol · ×1
+- aewm [ citation needed ] · ×1
+- application launcher · ×1
+- application-specific exceptions · ×1
+- bspwm [ citation needed ] · ×1
+- citation needed · ×1
+- comparison between Wayland and Xorg on Wikipedia · ×1
+- compositing window managers · ×1
+- desktop environment · ×1
+- display managers · ×1
+- display server · ×1
+- environment variable · ×1
+- evilwm [ 16 ] · ×1
+- fifo-v1 protocol · ×1
+- file manager · ×1
+- ftp.x.org/contrib/window_managers/tvtwm.pl11.tar.gz · ×1
+- gentoo.org sites · ×1
+- gnome-flashback-herbstluftwm · ×1
+- gnome-remote-desktop · ×1
+- graphical user interface · ×1
+- http://incise.org/tinywm.html · ×1
+- http://porneia.free.fr/larswm/larswm.html · ×1
+- http://www.afterstep.org/ · ×1
+- http://www.jfc.org.uk/software/lwm.html · ×1
+- https://bitbucket.org/natemaia/dk/src/master/ · ×1
+- https://blogs.gnome.org/metacity/ · ×1
+- https://code.google.com/archive/p/eggwm/ · ×1
+- https://codeberg.org/dwl/dwl · ×1
+- https://codeberg.org/ideasman42/IonWL · ×1
+- https://codeberg.org/river/river-classic · ×1
+- https://codeberg.org/thomasadam/hikari · ×1
+- https://cudiph.github.io/cwc/apidoc/ · ×1
+- https://docs.xfce.org/xfce/xfwm4/start · ×1
+- https://dwm.suckless.org/ · ×1
+- https://fastestcode.org/emwm.html · ×1
+- https://flwm.sourceforge.net/ · ×1
+- https://git.sr.ht/~brocellous/wlrctl · ×1
+- https://git.yoctoproject.org/matchbox-window-manager/ · ×1
+- https://github.com/9wm/9wm · ×1
+- https://github.com/BurntSushi/wingo · ×1
+- https://github.com/DiogenesN/woodland · ×1
+- https://github.com/ReimuNotMoe/ydotool · ×1
+- https://github.com/WillPower3309/swayfx · ×1
+- https://github.com/Yazeed1s/zwm · ×1
+- https://github.com/alper-han/CrossMacro · ×1
+- https://github.com/atx/wtype · ×1
+- https://github.com/baskerville/bspwm · ×1
+- https://github.com/bbidulock/blackboxwm · ×1
+- https://github.com/boppreh/keyboard · ×1
+- https://github.com/boppreh/mouse · ×1
+- https://github.com/codic12/worm · ×1
+- https://github.com/conformal/spectrwm/ · ×1
+- https://github.com/dylanaraps/sowm · ×1
+- https://github.com/elementary/gala · ×1
+- https://github.com/emacs-exwm/exwm · ×1
+- https://github.com/fluxbox/fluxbox · ×1
+- https://github.com/frankhale/aewmpp · ×1
+- https://github.com/igalmarino/pila · ×1
+- https://github.com/jcs/progman · ×1
+- https://github.com/jefbed/jbwm · ×1
+- https://github.com/labwc/labwc · ×1
+- https://github.com/leahneukirchen/cwm · ×1
+- https://github.com/linuxmint/muffin · ×1
+- https://github.com/linuxmint/muffin/ · ×1
+- https://github.com/mahkoh/jay · ×1
+- https://github.com/mangowm/mango · ×1
+- https://github.com/mate-desktop/marco · ×1
+- https://github.com/michaelforney/velox · ×1
+- https://github.com/miracle-wm-org/miracle-wm · ×1
+- https://github.com/nickgravgaard/windowlab · ×1
+- https://github.com/niri-wm/niri · ×1
+- https://github.com/pinnacle-comp/pinnacle · ×1
+- https://github.com/pop-os/cosmic-comp · ×1
+- https://github.com/project-repo/cagebreak · ×1
+- https://github.com/qtile/qtile · ×1
+- https://github.com/roblillack/canoe · ×1
+- https://github.com/seanpringle/goomwwm · ×1
+- https://github.com/sulami/FrankenWM · ×1
+- https://github.com/swaywm/sway · ×1
+- https://github.com/venam/2bwm · ×1
+- https://github.com/werererer/japokwm · ×1
+- https://github.com/wizbright/waybox · ×1
+- https://gitlab.com/Rubo/wio · ×1
+- https://gitlab.freedesktop.org/wayland/weston · ×1
+- https://gitlab.freedesktop.org/xorg/app/twm/ · ×1
+- https://gitlab.gnome.org/GNOME/gnome-kiosk · ×1
+- https://gitlab.gnome.org/GNOME/mutter · ×1
+- https://gitlab.gnome.org/World/Phosh/phoc · ×1
+- https://herbstluftwm.org · ×1
+- https://hypr.land · ×1
+- https://isaacfreund.com/software/river/ · ×1
+- https://joewing.net/projects/jwm/ · ×1
+- https://karmen.sourceforge.net/ · ×1
+- https://launchpad.net/compiz · ×1
+- https://noctalia.dev/umbriel · ×1
+- https://phkaeser.github.io/wlmaker/ · ×1
+- https://sawfish.wikia.com/wiki/Main_Page · ×1
+- https://sourceforge.net/projects/motif/ · ×1
+- https://stumpwm.github.io/ · ×1
+- https://udeproject.sourceforge.net/ · ×1
+- https://userbase.kde.org/KWin · ×1
+- https://wayback.freedesktop.org/ · ×1
+- https://wayfire.org/ · ×1
+- https://windowmaker.org/ · ×1
+- https://www.6809.org.uk/evilwm/ · ×1
+- https://www.all-day-breakfast.com/wm2/ · ×1
+- https://www.all-day-breakfast.com/wmx/ · ×1
+- https://www.enlightenment.org/ · ×1
+- https://www.enlightenment.org/e16 · ×1
+- https://www.hjdskes.nl/projects/cage/ · ×1
+- https://www.nongnu.org/ratpoison/ · ×1
+- improve it · ×1
+- inline citations · ×1
+- integrate graphical applications with systemd · ×1
+- is running under XWayland · ×1
+- jdk-openjdk-wakefield · ×1
+- list of Wayland compositors · ×1
+- nearly identical performance · ×1
+- notification daemon · ×1
+- nvidia-390xx-dkms · ×1
+- nvidia-470xx-dkms · ×1
+- official documentation · ×1
+- operating systems · ×1
+- original research · ×1
+- providing the protocol wp-surface-scale · ×1
+- since release 3.28 · ×1
+- software · ×1
+- source code · ×1
+- spectrwm [ citation needed ] · ×1
+- steamcompmgr [ citation needed ] · ×1
+- swm PDF document · ×1
+- system software · ×1
+- talk page · ×1
+- user unit · ×1
+- verifiably mention · ×1
+- wallpaper setter · ×1
+- wayland-protocols · ×1
+- window manager · ×1
+- window managers · ×1
+- windowing system · ×1
+- windows · ×1
+- wlr output management protocol · ×1
+- wlr output power management protocol · ×1
+- wlroots documentation · ×1
+- wlroots renderer · ×1
+- wlroots supports relative-pointer and pointer-constraints · ×1
+

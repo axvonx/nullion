@@ -1,0 +1,396 @@
+# Missed-guess triage: woman-in-computing.md (2026-12-06)
+
+## woman-in-computing · Name a woman in computing
+
+- A.M. Turing Award (×1): not an answer: An award, not a woman.
+- AI ethicist (×1): not an answer: A job title, not a named person.
+- ARM processor (×1): not an answer: A chip family, not a woman.
+- ASK Computer Systems (×1): not an answer: A company, not a woman.
+- Abigail Morrison (×1): not an answer: Unsure; known mainly as a neuroscientist, not classed as computing.
+- Acorn Micro-Computer (×1): not an answer: A computer line, not a woman.
+- Ada Initiative (×1): not an answer: An organisation, not a woman.
+- Adele Goldstine (×1): **to the Inbox** as Adele Goldstine (race): Mathematician and ENIAC programmer, notable in early computing.
+- African American women (×1): not an answer: A group, not a named person.
+- African women (×1): not an answer: A group, not a named person.
+- Alan Kay (×1): not an answer: A man, not a woman.
+- Alan Turing (×1): not an answer: A man, not a woman.
+- Amanda Chessell (×1): not an answer: Unsure of notability in computing.
+- Amy D. Wohl (×1): not an answer: Unsure; known as an industry analyst, not a computing figure.
+- Andrew Koenig (×1): not an answer: A man, not a woman.
+- Angela Beesley Starling (×1): not an answer: Unsure; known for Wikimedia governance rather than computing.
+- Animal advocacy (×1): not an answer: A cause, not a person.
+- Ann E. Nicholson (×1): **to the Inbox** as Ann Nicholson (race): Monash University researcher in Bayesian networks and AI.
+- Anna Winlock (×1): not an answer: Classed as an astronomer, not computing.
+- Anne Ogborn (×1): not an answer: Unsure of any computing notability.
+- Anne Trefethen (×1): **to the Inbox** as Anne Trefethen (race): Oxford computer scientist in numerical software and advanced research computing.
+- Anne-Marie Imafidon (×1): **to the Inbox** as Anne-Marie Imafidon (race): Co-founder of Stemettes, a computing and tech figure.
+- Anne-Marie Kermarrec (×1): **to the Inbox** as Anne-Marie Kermarrec (race): EPFL computer scientist in distributed systems.
+- Annie Easley (×1): **to the Inbox** as Annie Easley (leak): NASA computer scientist known for software on rocket and energy projects.
+- Apollo 11 (×1): not an answer: A spacecraft mission, not a woman.
+- Apple Macintosh (×1): not an answer: A computer product, not a woman.
+- Art history field (×1): not an answer: An academic field, not a woman.
+- Artificial intelligence (×1): not an answer: A field of study, not a woman.
+- Assembly Language (×1): not an answer: A programming language, not a woman.
+- Atari 2600 (×1): not an answer: A video game console, not a woman.
+- Atari Corp (×1): not an answer: A company, not a woman.
+- Audrey Tang (×1): **to the Inbox** as Audrey Tang (race): Taiwanese programmer and former digital minister, classed as a computer programmer.
+- Augusta H. Teller (×1): **to the Inbox** as Augusta H. Teller (heisenbug): Early computing pioneer and programmer on the MANIAC at Los Alamos.
+- Auto racing (×1): not an answer: A sport, not a woman.
+- Baháʼí Faith (×1): not an answer: A religion, not a woman.
+- Beatrice Worsely (×1): **to the Inbox** as Beatrice Worsley (heisenbug): Misspelling of Beatrice Worsley, a Canadian computer scientist who worked on EDSAC.
+- Beatrice Worsley (×1): already added to the Inbox earlier in this run: Canadian computer scientist who worked on EDSAC and wrote early programming software.
+- Before 1950 (×1): not an answer: A time period, not a woman.
+- Bell Labs (×1): not an answer: A research organization, not a woman.
+- Bettina Speckmann (×1): **to the Inbox** as Bettina Speckmann (heisenbug): Computer scientist known for computational geometry research at TU Eindhoven.
+- Betty Jennings (×1): not an answer: Not a recognised name; ENIAC programmer Jean Jennings Bartik is the closest match and is unsure.
+- Betty Snyder (×1): the model's name 'Betty Holberton' is already in the bank: Betty Snyder Holberton, one of the ENIAC programmers and later a UNIVAC pioneer.
+- Binary prefixes (×1): not an answer: A units convention, not a woman.
+- Bjarne Stroustrup (×1): not an answer: A man, creator of C++.
+- Black Hat Briefings (×1): not an answer: A security conference, not a woman.
+- Bletchley Park (×1): not an answer: A wartime codebreaking site, not a woman.
+- Blue Pill (×1): not an answer: A security/virtualization concept or film reference, not a woman.
+- Bob Kahn (×1): not an answer: A man, co-designer of TCP/IP.
+- Brian Kernighan (×1): not an answer: A man, co-author of C and AWK.
+- Broad Band (×1): not an answer: A networking term, not a woman.
+- By country (×1): not an answer: Not a person.
+- C64 Direct-to-TV (×1): not an answer: A product, not a woman.
+- Cape Town (×1): not an answer: A city, not a woman.
+- Carla Gomes (×1): **to the Inbox** as Carla P. Gomes (race): Brazilian-born computer scientist at Cornell known for computational sustainability.
+- Carla Meninsky (×1): **to the Inbox** as Carla Meninsky (race): Early Atari video game designer and programmer (Warlords).
+- Carly Fiorina (×1): not an answer: Wikipedia classifies her as a businesswoman and politician, not a computing figure.
+- Carmen Domene (×1): not an answer: Unsure she is a notable computing figure.
+- Carmen Sandiego (×1): not an answer: A fictional character.
+- Carol Bartz (×1): not an answer: Wikipedia classifies her as a businesswoman, not a computing figure.
+- Carol Frieze (×1): not an answer: Unsure she is a notable computing figure.
+- Carol Reiley (×1): **to the Inbox** as Carol Reiley (race): American roboticist and AI researcher, co-founder of Drive.ai.
+- Carol Shaw (×1): **to the Inbox** as Carol Shaw (race): Atari video game designer, often cited as the first female video game designer (River Raid).
+- Carole Goble (×1): **to the Inbox** as Carole Goble (race): British computer scientist at Manchester known for scientific workflows and bioinformatics.
+- Caroline Lair (×1): not an answer: Unsure she is a notable computing figure.
+- Casey Fiesler (×1): **to the Inbox** as Casey Fiesler (race): Computer scientist at the University of Colorado known for technology ethics research.
+- Charles Babbage (×1): not an answer: A man, not a woman.
+- Chick flicks (×1): not an answer: A film genre, not a person.
+- Chieko Asakawa (×1): **to the Inbox** as Chieko Asakawa (race): IBM Fellow and accessibility researcher, known for screen-reader technology.
+- Chrisanthi Avgerou (×1): **to the Inbox** as Chrysanthi Avgerou (heisenbug): Greek information systems professor at the London School of Economics.
+- Christiane Floyd (×1): **to the Inbox** as Christiane Floyd (race): German computer scientist known for software engineering and process research.
+- Clare Adamson (×1): not an answer: Unsure she is a notable computing figure.
+- Claude Shannon (×1): not an answer: A man, not a woman.
+- Climate change (×1): not an answer: A phenomenon, not a person.
+- Computer Museum (×1): not an answer: An institution, not a woman.
+- Computer science (×1): not an answer: A field, not a person.
+- Conor McBride (×1): not an answer: Male computer scientist, not a woman.
+- Conservatives in the US (×1): not an answer: A political topic, not a person.
+- Contributor Covenant (×1): not an answer: A code of conduct document, not a person.
+- Coraline Ada Ehmke (×1): **to the Inbox** as Coraline Ada Ehmke (race): American software developer and open-source advocate who created the Contributor Covenant.
+- DOS family (×1): not an answer: A family of operating systems, not a woman.
+- DR Congo (×1): not an answer: A country.
+- Dana Ulery (×1): not an answer: Not confidently identified as a notable woman in computing.
+- David A. Huffman (×1): not an answer: Male computer scientist, not a woman.
+- Dennis Ritchie (×1): not an answer: Male computer scientist, not a woman.
+- Digital Mums (×1): not an answer: An organisation, not a person.
+- Django Girls (×1): not an answer: A nonprofit organisation, not a person.
+- Domain Name System (×1): not an answer: An internet protocol system, not a person.
+- Dominican Republic (×1): not an answer: A country.
+- Donald Knuth (×1): not an answer: Male computer scientist, not a woman.
+- Donna C. Kurtz (×1): not an answer: Not confidently identified as a notable woman in computing.
+- Donna Dubinsky (×1): **to the Inbox** as Donna Dubinsky (leak): American businesswoman and co-founder of Palm Computing and Handspring.
+- Dorothy Vaughn (×1): the model's name 'Dorothy Vaughan' is already in the bank: American mathematician and NASA human computer who helped develop early computing programs.
+- Douglas Engelbart (×1): not an answer: Male computer scientist, not a woman.
+- Douglas McIlroy (×1): not an answer: Male computer scientist, not a woman.
+- Drude Berntsen (×1): not an answer: Not confidently identified as a notable woman in computing.
+- Economic development (×1): not an answer: An economic concept, not a person.
+- Edith Clarke (×1): not an answer: Classified as an electrical engineer, not in computing.
+- Edsger W. Dijkstra (×1): not an answer: Male computer scientist, not a woman.
+- El Salvador (×1): not an answer: A country.
+- Eleanor K. Baum (×1): not an answer: Classified as an engineer and academic administrator, not in computing.
+- Elizabeth Feinler (×1): **to the Inbox** as Elizabeth Feinler (race): American computer scientist who ran the ARPANET Network Information Center and developed early internet naming systems.
+- Ellen Spertus (×1): **to the Inbox** as Ellen Spertus (heisenbug): American computer scientist known for work on computing education, women in computing, and web research.
+- Emma Hart (×1): not an answer: No known computing figure by this name.
+- Eneni Abban (×1): not an answer: Unable to confirm a notable computing figure by this name.
+- Engineering history (×1): not an answer: A field of study, not a woman.
+- Enid Mumford (×1): **to the Inbox** as Enid Mumford (race): British researcher in socio-technical systems design and information systems, with the ETHICS methodology.
+- Eva Galperin (×1): **to the Inbox** as Eva Galperin (heisenbug): Cybersecurity researcher and director of cybersecurity at the Electronic Frontier Foundation.
+- Evelyn Boyd Granville (×1): **to the Inbox** as Evelyn Boyd Granville (race): American mathematician who did early computing work at IBM and on NASA's Project Vanguard and Mercury.
+- Exchange of women (×1): not an answer: A social practice, not a person.
+- Explorer 1 (×1): not an answer: A satellite, not a woman.
+- Explorers and travelers (×1): not an answer: A category, not a woman.
+- FS Micronesia (×1): not an answer: A ship, not a woman.
+- Farida Bedwei (×1): **to the Inbox** as Farida Bedwei (heisenbug): Ghanaian software engineer and writer on computing and technology in Africa.
+- Fastpitch softball (×1): not an answer: A sport, not a woman.
+- Female entrepreneurs (×1): not an answer: A category, not a named woman.
+- Feminism Womyn (×1): not an answer: A movement or term, not a woman.
+- Feminist philosophy (×1): not an answer: A field of philosophy, not a woman.
+- Fictional pirates (×1): not an answer: A category, not a woman in computing.
+- Film "Chick flicks (×1): not an answer: A film genre, not a woman.
+- Film industry (×1): not an answer: An industry, not a woman.
+- Find images (×1): not an answer: Not a woman in computing.
+- Fine arts (×1): not an answer: A field of art, not a woman.
+- Football / soccer (×1): not an answer: A sport, not a woman.
+- Frances "Fran" Allen (×1): the model's name 'Frances Allen' is already in the bank: IBM computer scientist and 2006 Turing Award winner known for compiler optimization work.
+- Frances Brazier (×1): **to the Inbox** as Frances Brazier (heisenbug): Dutch computer scientist at Vrije Universiteit Amsterdam working on multi-agent systems and design.
+- Frances E. Allen (×1): **to the Inbox** as Frances E. Allen (leak): IBM computer scientist and the first woman to win the Turing Award, for compiler optimization work.
+- Frances Grundy (×1): not an answer: Not confidently identifiable as a notable woman in computing.
+- Frances Spence (×1): **to the Inbox** as Frances Spence (race): One of the six original ENIAC programmers.
+- French Guiana (×1): not an answer: A French overseas region, not a woman.
+- Fulkerson Prize (×1): not an answer: An award, not a woman.
+- George Antheil (×1): not an answer: A male composer, not a woman in computing.
+- George Boole (×1): not an answer: A male mathematician, not a woman.
+- Gertrude Blanch (×1): **to the Inbox** as Gertrude Blanch (race): Mathematician who led the Mathematical Tables Project's computing work.
+- Gillian Docherty (×1): not an answer: Not confidently identifiable as a notable woman in computing.
+- Gillian Lovegrove (×1): not an answer: Not confidently identifiable as a notable woman in computing.
+- Ginni Rometty (×1): **to the Inbox** as Ginni Rometty (leak): Former IBM CEO who led the company through its computing and AI business shift.
+- Girl Tech (×1): not an answer: A program or initiative, not a woman.
+- Girls Who Code (×1): not an answer: An organization, not a woman.
+- Gladys West (×1): **to the Inbox** as Gladys West (leak): Mathematician whose satellite geodesy work underpins GPS.
+- Grete Hermann (×1): not an answer: Known mainly as a philosopher and mathematician, not for computing.
+- Guido van Rossum (×1): not an answer: A male programmer, the creator of Python, not a woman.
+- Gwen Bell (×1): **to the Inbox** as Gwen Bell (race): Computer history figure who founded the Computer History Museum.
+- Gödel Prize (×1): not an answer: An award, not a woman.
+- Halley's Comet (×1): not an answer: A comet, not a woman.
+- Harvard Mark I (×1): not an answer: A computer, not a woman.
+- Harvard computers (×1): not an answer: A group of women, not one named woman.
+- Harvey Mudd College (×1): not an answer: A college, not a woman.
+- Hedy Lamarr (×1): **to the Inbox** as Hedy Lamarr (leak): Actress who co-invented frequency-hopping spread spectrum, a basis for Wi-Fi and Bluetooth.
+- Helen Hastie (×1): **to the Inbox** as Helen Hastie (heisenbug): Heriot-Watt computer scientist known for dialogue systems research.
+- Henrietta Swan Leavitt (×1): not an answer: Known as an astronomer, not classified as a woman in computing.
+- Hilary Kahn (×1): not an answer: Not confidently a notable woman in computing, so unsure means false.
+- Hu Qiheng (×1): not an answer: Hu Qiheng is a Chinese computer scientist, but he is male.
+- Hypertext technology (×1): not an answer: A technology, not a woman.
+- IBM Home Page Reader (×1): not an answer: A software product, not a woman.
+- IBM System R (×1): not an answer: A database system, not a woman.
+- IEEE Internet Award (×1): not an answer: An award, not a woman.
+- Ice hockey (×1): not an answer: A sport, not a woman.
+- In Islam (×1): not an answer: A religious topic, not a woman.
+- In Shakespeare's works (×1): not an answer: A literary topic, not a woman.
+- Internet conflicts (×1): not an answer: A topic, not a woman.
+- Iowa State College (×1): not an answer: An institution, not a woman.
+- Irma Wyman (×1): **to the Inbox** as Irma Wyman (race): American computer scientist and early computing pioneer with a Wikipedia article.
+- Islam Imams (×1): not an answer: A religious office, not a woman.
+- Ivory Coast (×1): not an answer: A country, not a woman.
+- J. Presper Eckert (×1): not an answer: A computing pioneer, but he is male.
+- Jacquelyn Ford Morie (×1): **to the Inbox** as Jacquelyn Ford Morie (race): American computer scientist known for virtual reality research.
+- Jan Jones (×1): not an answer: Not confidently a notable woman in computing, so unsure means false.
+- Jane Fawcett (×1): not an answer: Not confidently a notable woman in computing, so unsure means false.
+- Jane Hillston (×1): **to the Inbox** as Jane Hillston (race): Scottish computer scientist known for performance modelling (PEPA) at Edinburgh.
+- Janese Swanson (×1): not an answer: Not confidently a notable woman in computing, so unsure means false.
+- Janet Emerson Bashen (×1): **to the Inbox** as Janet Emerson Bashen (race): American IBM engineer and computing pioneer.
+- Janet Thornton (×1): not an answer: Best known as a structural bioinformatics scientist rather than a computing figure.
+- Janet Walker (×1): not an answer: Not confidently a notable woman in computing, so unsure means false.
+- Janie Tsao (×1): not an answer: Not confidently a notable woman in computing, so unsure means false.
+- Jean Bacon (×1): **to the Inbox** as Jean Bacon (race): British computer scientist known for distributed systems research at Cambridge.
+- Jeri Ellsworth (×1): **to the Inbox** as Jeri Ellsworth (race): American engineer known for Commodore 64 hardware modding and the C-One computer.
+- Jessie MacWilliams (×1): **to the Inbox** as Jessie MacWilliams (heisenbug): Coding theorist at Bell Labs, known for the MacWilliams identity.
+- Joan Ball (×1): not an answer: Not confident she is a notable woman in computing.
+- Joan Clarke (×1): **to the Inbox** as Joan Clarke (leak): Bletchley Park cryptanalyst who worked on Enigma codebreaking with the Bombe.
+- Johanna Piesch (×1): not an answer: Not a known notable woman in computing.
+- John Backus (×1): not an answer: A man, not a woman.
+- John Cocke (×1): not an answer: A man, not a woman.
+- John Vincent Atanasoff (×1): not an answer: A man, not a woman.
+- John von Neumann (×1): not an answer: A man, not a woman.
+- Joseph Kruskal (×1): not an answer: A man, not a woman.
+- Joyce Aylard (×1): not an answer: Not a known notable woman in computing.
+- Joëlle Coutaz (×1): **to the Inbox** as Joëlle Coutaz (race): French computer scientist and pioneer of human-computer interaction.
+- Julie Ann McCann (×1): not an answer: Unsure whether she has the notability Wikipedia requires.
+- Karen Banks (×1): not an answer: Not a known notable woman in computing.
+- Karen Petrie (×1): not an answer: Unsure whether she has the notability Wikipedia requires.
+- Kaspersky Lab (×1): not an answer: A company, not a woman.
+- Kate Devlin (×1): **to the Inbox** as Kate Devlin (race): Academic in AI and society at King's College London, known for work on sex robots and AI.
+- Kateryna Yushchenko (×1): **to the Inbox** as Kateryna Yushchenko (heisenbug): Ukrainian computer scientist and early Soviet-era programming pioneer.
+- Katherine Johnson (×1): **to the Inbox** as Katherine Johnson (leak): NASA mathematician whose orbital calculations were central to early spaceflight.
+- Kathleen Antonelli (×1): **to the Inbox** as Kathleen Antonelli (leak): ENIAC programmer, also known as Kathleen McNulty.
+- Kathleen Eleanor Taylor (×1): not an answer: Not a known notable woman in computing.
+- Kathy Warden (×1): not an answer: Known as a defense-industry executive, not a computing figure.
+- Kay McNulty (×1): **to the Inbox** as Kay McNulty (leak): ENIAC programmer, the same person as Kathleen McNulty.
+- Ken Thompson (×1): not an answer: A man, not a woman.
+- Kesha Shah (×1): not an answer: Not a known notable woman in computing.
+- King's Quest (×1): not an answer: A video game series, not a woman.
+- Konrad Zuse (×1): not an answer: A man, the German computer pioneer, not a woman.
+- Laboratoria (×1): not an answer: An organization that trains women in tech, not a woman.
+- Ladies of Code (×1): not an answer: An organization, not a woman.
+- Langley Air Force Base (×1): not an answer: A military base, not a woman.
+- Larry Wall (×1): not an answer: A man, creator of Perl.
+- Law enforcement (×1): not an answer: A profession, not a woman.
+- Lilith Wittmann (×1): not an answer: Unsure whether she is notable in computing.
+- Lillian Achom (×1): not an answer: Unsure whether she is notable in computing.
+- Line Mode Browser (×1): not an answer: An early web browser, not a woman.
+- Linus Torvalds (×1): not an answer: A man, creator of Linux.
+- LinuxChix (×1): not an answer: A community group, not a woman.
+- List of sports (×1): not an answer: A list, not a woman.
+- Lixia Zhang (×1): **to the Inbox** as Lixia Zhang (race): UCLA networking researcher known for Named Data Networking and ACM/IEEE fellowships.
+- Liz Bacon (×1): **to the Inbox** as Liz Bacon (race): British computer scientist and university leader known for computing and software engineering work.
+- Lois Haibt (×1): **to the Inbox** as Lois Haibt (race): IBM programmer on the original FORTRAN team.
+- Lorinda Cherry (×1): **to the Inbox** as Lorinda Cherry (heisenbug): Bell Labs computer scientist who co-wrote the dc calculator and worked on Unix tools.
+- Los Angeles (×1): not an answer: A city, not a woman.
+- Lucia Specia (×1): **to the Inbox** as Lucia Specia (heisenbug): Professor of natural language processing at Imperial College London.
+- Lucy Joan Slater (×1): not an answer: Unsure whether she is notable in computing.
+- Lucy Sanders (×1): **to the Inbox** as Lucy Sanders (race): Longtime CEO of NCWIT, a leading advocate for women in computing.
+- Lydia Kavraki (×1): **to the Inbox** as Lydia Kavraki (heisenbug): Rice University roboticist and computer scientist working on motion planning.
+- MAKE magazine (×1): not an answer: A magazine, not a woman.
+- Machine learning (×1): not an answer: A field of study, not a woman.
+- Maja Matarić (×1): **to the Inbox** as Maja Matarić (leak): USC roboticist known for socially assistive robotics and robot learning.
+- Manhattan Project (×1): not an answer: A WWII research programme, not a woman.
+- Manuela Veloso (×1): **to the Inbox** as Manuela Veloso (race): Carnegie Mellon AI and robotics researcher, a notable woman in computing.
+- Margaret Boden (×1): **to the Inbox** as Margaret Boden (leak): Cognitive scientist and AI philosopher, widely cited in artificial intelligence.
+- Margaret Burnett (×1): **to the Inbox** as Margaret Burnett (race): Computer scientist known for end-user programming and gender-inclusive software research.
+- Margaret Marrs (×1): not an answer: Not a computing figure I can verify.
+- Margaret Masterman (×1): **to the Inbox** as Margaret Masterman (race): Pioneer of machine translation and computational linguistics at the Cambridge Language Research Unit.
+- Margaret R. Fox (×1): not an answer: Not a computing figure I can verify.
+- Margot Comstock (×1): not an answer: Not a computing figure I can verify.
+- Maria Mitchell (×1): not an answer: A 19th-century astronomer, not a computing figure.
+- Maria Petrou (×1): **to the Inbox** as Maria Petrou (heisenbug): Image processing and computer vision researcher, a notable electrical engineering and computing academic.
+- Marissa Mayer (×1): **to the Inbox** as Marissa Mayer (leak): Computer science graduate and early Google engineer, later Yahoo CEO.
+- Marlyn Meltzer (×1): **to the Inbox** as Marlyn Meltzer (race): One of the original ENIAC programmers.
+- Marlyn Wescoff (×1): **to the Inbox** as Marlyn Wescoff (race): One of the original ENIAC programmers, later Marlyn Meltzer.
+- Marsha R. Williams (×1): not an answer: Not a computing figure I can verify.
+- Marshall Islands (×1): not an answer: A country, not a woman.
+- Mary Clem (×1): not an answer: Not a computing figure I can verify.
+- Mary Coombs (×1): not an answer: Not a computing figure I can verify.
+- Mary K. Hawes (×1): not an answer: Not a computing figure I can verify.
+- Mary Lee Woods (×1): **to the Inbox** as Mary Lee Woods (race): A member of the ENIAC programming team.
+- Mary Tsingou (×1): **to the Inbox** as Mary Tsingou (race): Computer programmer on the Fermi-Pasta-Ulam problem at Los Alamos, a notable early computational result.
+- Mathematics timeline (×1): not an answer: A list of events, not a woman.
+- Mavis Batey (×1): not an answer: Wikipedia classifies her as a codebreaker, not a computing figure.
+- Meg Whitman (×1): not an answer: Wikipedia classifies her as a businesswoman, not a computing figure.
+- Megan Smith (×1): not an answer: Wikipedia classifies her as a technology executive and government official.
+- Melanie Rieback (×1): **to the Inbox** as Melanie Rieback (race): Computer security researcher and founder of Radically Open Security.
+- Meral Özsoyoğlu (×1): **to the Inbox** as Meral Özsoyoğlu (race): Turkish-American computer scientist known for database and query-processing research.
+- Michelle Simmons (×1): **to the Inbox** as Michelle Simmons (leak): Australian physicist and pioneer of silicon-based quantum computing.
+- Ministry of Munitions (×1): not an answer: A government department, not a woman.
+- Mirella Lapata (×1): **to the Inbox** as Mirella Lapata (race): Italian computer scientist known for natural language processing research at Edinburgh.
+- Mixed martial arts (×1): not an answer: A combat sport, not a woman.
+- Montse Maritxalar (×1): **to the Inbox** as Montse Maritxalar (heisenbug): Basque computer scientist working on natural language processing at the University of the Basque Country.
+- Muffy Calder (×1): **to the Inbox** as Muffy Calder (race): Scottish computer scientist known for formal methods and verification at Glasgow.
+- Music Jazz (×1): not an answer: Not a person's name.
+- Myra Wilson (×1): not an answer: Unsure of any notable computing figure by this name.
+- Nancy Hafkin (×1): **to the Inbox** as Nancy Hafkin (race): American-born advocate for women and ICT in Africa, known for ICT-for-development work.
+- Nancy Leveson (×1): **to the Inbox** as Nancy Leveson (leak): MIT professor and leading researcher in software safety engineering.
+- Natalya Kaspersky (×1): **to the Inbox** as Natalya Kaspersky (race): Russian IT security executive and co-founder of InfoWatch.
+- Natasha Sayce-Zelem (×1): not an answer: Unsure of any notable computing figure by this name.
+- New Zealand (×1): not an answer: A country, not a woman.
+- Nicola Pellow (×1): **to the Inbox** as Nicola Pellow (race): British computer scientist who wrote the Line Mode Browser, an early web browser at CERN.
+- Niklaus Wirth (×1): not an answer: A real computing figure, but a man, not a woman.
+- Nobel Prize laureates (×1): not an answer: A group of awards recipients, not a woman.
+- Noriko H. Arai (×1): **to the Inbox** as Noriko H. Arai (race): Japanese computer scientist at the National Institute of Informatics, known for the Todai Robot project.
+- North Korea (×1): not an answer: A country, not a woman.
+- Northern Ireland (×1): not an answer: A region, not a woman.
+- Notable people (×1): not an answer: A category label, not a woman.
+- One Laptop Per Child (×1): not an answer: An organisation, not a woman.
+- Operating systems (×1): not an answer: A category of software, not a woman.
+- Opus Dei (×1): not an answer: A Catholic organisation, not a woman.
+- Oracle Corporation (×1): not an answer: A company, not a woman.
+- Outreachy (×1): not an answer: Outreachy is an internship program, not a woman.
+- Pamela Morton (×1): not an answer: Not confidently a notable woman in computing.
+- Paralympic Games (×1): not an answer: A sporting event, not a person.
+- Part of a series on (×1): not an answer: Wikipedia boilerplate text, not a name.
+- Pat Ambler (×1): not an answer: Not confidently a notable woman in computing.
+- Patricia Selinger (×1): **to the Inbox** as Patricia Selinger (leak): IBM researcher who helped develop System R's query optimizer, known as Selinger-style optimization.
+- Paul Vixie (×1): not an answer: A man, not a woman.
+- Phyllis Fox (×1): **to the Inbox** as Phyllis Fox (race): Bell Labs computer scientist who worked on the PORT mathematical software library.
+- Pixelles (×1): not an answer: A women-in-tech organization, not a person.
+- Positions of power (×1): not an answer: A phrase, not a person.
+- Priti Shankar (×1): not an answer: Not confidently a notable woman in computing.
+- Programming languages (×1): not an answer: A topic, not a woman.
+- Project Mercury (×1): not an answer: A NASA project, not a person.
+- Project Vanguard (×1): not an answer: A satellite project, not a person.
+- Puerto Rico (×1): not an answer: A place, not a woman.
+- Punk rock (×1): not an answer: A music genre, not a woman.
+- PyLadies (×1): not an answer: A community organization, not a person.
+- Queen regnant (×1): not an answer: A title, not a person.
+- Queen regnant List (×1): not an answer: A Wikipedia list title, not a person.
+- R-Ladies (×1): not an answer: A community organization, not a person.
+- Rama Akkiraju (×1): not an answer: Not confidently classified as a notable woman in computing.
+- Recomp II (×1): not an answer: A computer model, not a woman.
+- Regina Honu (×1): not an answer: Not confidently a notable woman in computing.
+- Reproductive rights (×1): not an answer: A topic, not a woman.
+- Roberta Williams (×1): **to the Inbox** as Roberta Williams (leak): Co-founder of Sierra On-Line and designer of King's Quest, described by Wikipedia as a video game designer and programmer.
+- Roller derby (×1): not an answer: A sport, not a woman.
+- Roya Mahboob (×1): **to the Inbox** as Roya Mahboob (race): Afghan technology entrepreneur who founded the Afghan Citadel Software Company.
+- Ruchi Sanghvi (×1): **to the Inbox** as Ruchi Sanghvi (race): Early Facebook engineer, widely noted as its first female engineer.
+- Ruth Aylett (×1): **to the Inbox** as Ruth Aylett (heisenbug): British computer scientist at Heriot-Watt University working on virtual environments and agents.
+- Ruth Leach Amonette (×1): **to the Inbox** as Ruth Leach Amonette (heisenbug): American computer scientist with a Wikipedia biography.
+- Ruth M. Davis (×1): **to the Inbox** as Ruth M. Davis (race): First director of the NBS Institute for Computer Sciences and Technology.
+- Rózsa Péter (×1): **to the Inbox** as Rózsa Péter (race): Hungarian mathematician who founded recursive function theory, foundational to computability.
+- Safiya Umoja Noble (×1): **to the Inbox** as Safiya Umoja Noble (race): Information studies scholar known for Algorithms of Oppression on search engine bias.
+- Safra Catz (×1): **to the Inbox** as Safra Catz (leak): Long-time CEO of Oracle Corporation.
+- Sally Fincher (×1): **to the Inbox** as Sally Fincher (heisenbug): British researcher in computing education at the University of Kent.
+- Sally Floyd (×1): **to the Inbox** as Sally Floyd (heisenbug): Network researcher at ICSI who co-created RED queue management and TCP congestion work.
+- Sandra Kurtzig (×1): **to the Inbox** as Sandra Kurtzig (race): Founder of ASK Computer Systems, an early software company.
+- Sarah Sharp (×1): **to the Inbox** as Sarah Sharp (heisenbug): Linux kernel developer who maintained the xHCI USB 3.0 driver.
+- Saudi Arabia (×1): not an answer: A country, not a woman.
+- Science fiction (×1): not an answer: A genre, not a woman.
+- Scottish Government (×1): not an answer: A government body, not a woman.
+- Semyon Korsakov (×1): not an answer: A man, not a woman, though a computing pioneer.
+- Sex segregation (×1): not an answer: A social concept, not a woman.
+- Sharla Boehm (×1): not an answer: Unable to confirm a notable computing figure by this name.
+- Shikoh Gitau (×1): **to the Inbox** as Shikoh Gitau (heisenbug): Kenyan computer scientist and technologist working on African computing and networks.
+- Sierra Leone (×1): not an answer: A country, not a woman.
+- Simukai Utete (×1): not an answer: Unable to confirm a notable computing figure by this name.
+- Sofia Ananiadou (×1): **to the Inbox** as Sofia Ananiadou (heisenbug): Computer scientist in text mining who directs the National Centre for Text Mining at Manchester.
+- Sophie Vandebroek (×1): **to the Inbox** as Sophie Vandebroek (race): Belgian-American engineer who led Xerox research and later became its CEO.
+- South Africa (×1): not an answer: A country, not a woman.
+- South Korea (×1): not an answer: A country, not a woman.
+- South Sudan (×1): not an answer: A country, not a woman.
+- Spanning Tree Protocol (×1): not an answer: A network protocol, not a person.
+- Speculative fiction (×1): not an answer: A literary genre, not a person.
+- Sri Lanka (×1): not an answer: A country, not a woman.
+- Star Raiders (×1): not an answer: A video game, not a person.
+- Steph Swainston (×1): not an answer: A fantasy novelist, not known in computing.
+- Stephen Cook (×1): not an answer: A man, not a woman.
+- Stephen Wolfram (×1): not an answer: A man, not a woman.
+- Steve Shirley (×1): **to the Inbox** as Steve Shirley (leak): Dame Stephanie 'Steve' Shirley, British software pioneer and founder of F International.
+- Steve Wozniak (×1): not an answer: A man, not a woman.
+- Sub Saharan Africa (×1): not an answer: A region, not a person.
+- Sudha Murthy (×1): not an answer: Known mainly as an author and philanthropist, not classed as a computing figure.
+- Sue Sentance (×1): **to the Inbox** as Sue Sentance (race): British computer science education researcher and Raspberry Pi figure.
+- Sun Yafeng (×1): not an answer: Not confidently identifiable as a computing figure.
+- Susan Hockey (×1): **to the Inbox** as Susan Hockey (race): British pioneer of humanities computing and digital humanities.
+- Susan Jones (×1): not an answer: Too generic to identify a notable computing figure.
+- Susan Kare (×1): **to the Inbox** as Susan Kare (leak): American designer of the original Macintosh icons and typefaces.
+- Susan Nycum (×1): not an answer: Computer law practitioner; not confidently a notable computing figure.
+- Tabitha Goldstaub (×1): not an answer: Known mainly as a tech entrepreneur and AI event founder, not clearly a computing figure.
+- Tech LadyMafia (×1): not an answer: Not a real named person; appears to be a handle or joke.
+- Tejasvi Manoj (×1): not an answer: Not identifiable as a notable computing figure.
+- Terri Attwood (×1): not an answer: Not confidently identifiable as a notable computing figure.
+- Thelma Estrin (×1): **to the Inbox** as Thelma Estrin (race): American computer engineer and early pioneer in computer architecture and biomedical computing.
+- Theological figures (×1): not an answer: A category of religious figures, not a computing person.
+- Timelines of computing (×1): not an answer: A Wikipedia article about a topic, not a person.
+- Todd Park (×1): not an answer: A man, and a US government technology official rather than a woman in computing.
+- Tony Hoare (×1): not an answer: A man (Sir C. A. R. Hoare), not a woman.
+- Track and field (×1): not an answer: A sport, not a person.
+- Trinidad and Tobago (×1): not an answer: A country, not a person.
+- Turing Award (×1): not an answer: An award, not a person.
+- United Arab Emirates (×1): not an answer: A country, not a person.
+- United Kingdom (×1): not an answer: A country, not a person.
+- United States (×1): not an answer: A country, not a person.
+- United States Navy (×1): not an answer: A military organisation, not a person.
+- University of Maryland (×1): not an answer: An institution, not a person.
+- Update the list now (×1): not an answer: A command, not a name.
+- Ursula Martin (×1): **to the Inbox** as Ursula Martin (race): A British computer scientist at Queen Mary University of London, known for her work on Turing and the history of computing.
+- Vatican City (×1): not an answer: A country, not a person.
+- Venture capital (×1): not an answer: A financing concept, not a person.
+- Vera Molnár (×1): not an answer: Wikipedia classifies her as a painter and computer artist, not a computing figure, so unsure.
+- Verity Harding (×1): not an answer: Known as a writer and policy figure on AI, not clearly a notable figure in computing, so unsure.
+- Vicky Charisi (×1): not an answer: A researcher in child-AI interaction without clear notability in computing, so unsure.
+- Video games (×1): not an answer: A topic, not a person.
+- Vint Cerf (×1): not an answer: A man, co-designer of TCP/IP.
+- Violence and abuse (×1): not an answer: A topic, not a person.
+- Voting rights (×1): not an answer: A topic, not a person.
+- WREN Colossus operators (×1): not an answer: A group of people, not one named woman.
+- Web browsers (×1): not an answer: A type of software, not a person.
+- Web search engines (×1): not an answer: A type of software, not a person.
+- West Area Computers (×1): not an answer: A group or term, not a named woman.
+- West Norwood (×1): not an answer: A London district, not a person.
+- Winter sports (×1): not an answer: Not a person.
+- Women in computing (×1): not an answer: A generic category, not a named person.
+- Women in science (×1): not an answer: A generic category, not a named person.
+- Women in society (×1): not an answer: A generic category, not a named person.
+- Women's WIRE (×1): not an answer: A former online company, not a woman.
+- Women's cinema (×1): not an answer: A film movement, not a person.
+- Women's history (×1): not an answer: A field of study, not a person.
+- Women's testimony (×1): not an answer: Not a person.
+- Women'sNet (×1): not an answer: A women's organisation, not a woman.
+- Woodford Wells (×1): not an answer: A place name, not a person.
+- Writer's Workbench (×1): not an answer: A software tool, not a woman.
+- Xiaoyuan Tu (×1): not an answer: Not confidently recognised as a notable computing figure.
+- Xiaoyun Wang (×1): **to the Inbox** as Xiaoyun Wang (race): Chinese cryptographer known for breaking MD5 and SHA-1.
+- Yoelle Maarek (×1): **to the Inbox** as Yoëlle Maarek (heisenbug): Computer scientist known for work in information retrieval and web search at Yahoo Research.
+- in the United States (×1): not an answer: A phrase, not a person.

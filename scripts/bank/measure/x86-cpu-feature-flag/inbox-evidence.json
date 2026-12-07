@@ -1,0 +1,303 @@
+{
+ "ABM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Advanced bit manipulation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ACPI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "ACPI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AMD Secure Memory Encryption": [
+  {
+   "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+   "text": "19. AMD Memory Encryption",
+   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AMD64 Technology Indirect Branch Control Extension": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "\"AMD64 Technology Indirect Branch Control Extension\"",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "APIC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "APIC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "APX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "APX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AVX10": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "AVX10",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Control-flow Enforcement Technology": [
+  {
+   "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+   "text": "15. Control-flow Enforcement Technology",
+   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Enhanced SpeedStep": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "SpeedStep",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 319",
+   "text": "SpeedStep",
+   "under": "Wikipedia Category:X86 architecture (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Extended 3DNow!": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Extended 3DNow!",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hardware Duty Cycling": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Duty Cycling",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IFS": [
+  {
+   "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+   "text": "31. In-Field Scan",
+   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Instruction Based Sampling (IBS)": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Instruction Based Sampling",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Intel Processor Trace": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Processor Trace",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Intel Trust Domain Extensions": [
+  {
+   "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+   "text": "22. Intel Trust Domain Extensions",
+   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZCNT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "LZCNT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Machine Check Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Machine check architecture",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 236",
+   "text": "Machine Check Architecture",
+   "under": "Wikipedia Category:X86 architecture (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Machine Check Exception": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Machine Check Exception",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Memory Type Range Registers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Memory Type Range Registers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "NPT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Nested Paging",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PTI": [
+  {
+   "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+   "text": "23. Page Table Isolation",
+   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PTS": [
+  {
+   "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+   "text": "PTS",
+   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Processor Serial Number": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Processor Serial Number",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SHA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "SHA",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SM3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "SM3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SM4": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "SM4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TSC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "TSC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Thermal Monitor 2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Thermal Monitor 2",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Time Stamp Counter": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Time Stamp Counter",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 343",
+   "text": "Time Stamp Counter",
+   "under": "Wikipedia Category:X86 architecture (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Trailing Bit Manipulation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Trailing Bit Manipulation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VMX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Intel VT-x or AMD-v virtualization",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Virtual 8086 Mode Extensions": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "Virtual 8086 mode extensions",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "XSAVE": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "XSAVE feature flags",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "bus_lock_detect": [
+  {
+   "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+   "text": "27. Bus lock detection and handling",
+   "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "shadow stack": [
+  {
+   "source": "https://en.wikipedia.org/wiki/CPUID",
+   "text": "shadow stack",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

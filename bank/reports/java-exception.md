@@ -302,3 +302,14 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): LambdaConversionException, BufferOverflowException, BufferUnderflowException, UnsupportedTemporalTypeException, ZoneRulesException.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/java-exception.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

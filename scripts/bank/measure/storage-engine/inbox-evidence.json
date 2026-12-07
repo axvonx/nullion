@@ -1,0 +1,177 @@
+{
+ "DBM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Key%E2%80%93value_database",
+   "text": "dbm",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DuckDB": [
+  {
+   "source": "https://mariadb.com/kb/en/storage-engines/",
+   "text": "DuckDB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "text": "DuckDB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://github.com/pditommaso/awesome-db",
+   "text": "Duckdb",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 21",
+   "text": "duckdb",
+   "under": "MariaDB/server/storage (dir names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FEDERATED": [
+  {
+   "source": "https://mariadb.com/kb/en/storage-engines/",
+   "text": "FEDERATED Storage Engine",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "text": "FEDERATED Storage Engine",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ISAM": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MERGE": [
+  {
+   "source": "https://mariadb.com/kb/en/storage-engines/",
+   "text": "MERGE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "text": "MERGE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MapDB": [
+  {
+   "source": "https://github.com/pditommaso/awesome-db",
+   "text": "MapDB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PalDB": [
+  {
+   "source": "https://github.com/pditommaso/awesome-db",
+   "text": "PalDB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SEQUENCE": [
+  {
+   "source": "https://mariadb.com/kb/en/storage-engines/",
+   "text": "SEQUENCE Storage Engine",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "text": "SEQUENCE Storage Engine",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SphinxSE": [
+  {
+   "source": "https://mariadb.com/kb/en/storage-engines/",
+   "text": "SphinxSE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "text": "SphinxSE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SwayDB": [
+  {
+   "source": "https://github.com/pditommaso/awesome-db",
+   "text": "SwayDB",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TideSQL": [
+  {
+   "source": "https://mariadb.com/kb/en/storage-engines/",
+   "text": "TideSQL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "text": "TideSQL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VIDEX Storage Engine": [
+  {
+   "source": "https://mariadb.com/kb/en/storage-engines/",
+   "text": "VIDEX Storage Engine",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "text": "VIDEX Storage Engine",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Verneuil": [
+  {
+   "source": "https://github.com/pditommaso/awesome-db",
+   "text": "verneuil",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Xodus": [
+  {
+   "source": "https://github.com/pditommaso/awesome-db",
+   "text": "Xodus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "whippet-db": [
+  {
+   "source": "https://github.com/pditommaso/awesome-db",
+   "text": "whippet-db",
+   "via": "authority-finds.py (storage-engine.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

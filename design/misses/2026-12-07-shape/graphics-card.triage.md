@@ -1,0 +1,220 @@
+# Missed-guess triage: graphics-card.md (2026-12-07)
+
+## graphics-card · Name a graphics card
+
+- /drm/amdgpu [ l ] (×1): not an answer: Linux kernel driver path with a citation artifact, not a graphics card.
+- /drm/radeon [ l ] (×1): not an answer: Linux kernel driver path with a citation artifact, not a graphics card.
+- 384:24:8 6 CU (×1): not an answer: Shader, texture and ROP configuration string, not a product name.
+- 640:40:16 10 CU (×1): not an answer: Shader, texture and ROP configuration string, not a product name.
+- 810-DC100 (×1): **to the Inbox** (judge unsure) as i810-DC100 (heisenbug): Possibly Intel's i810-DC100 integrated graphics part, but I am not certain enough to confirm it.
+- AGP 4x (×1): not an answer: A bus interface speed, not a graphics card.
+- AGP 8x (×1): not an answer: A bus interface speed, not a graphics card.
+- AMD (×1): not an answer: A company, not a product.
+- AMD APP SDK (×1): not an answer: A software development kit, not hardware.
+- AMD Eyefinity introduced (×1): not an answer: Page text fragment, not a card name.
+- AMD Instinct MI350X [ 688 ] [ 689 ] [ 690 ] (×1): **to the Inbox** as AMD Instinct MI350X (race): A real AMD datacenter accelerator; the bracketed numbers are citation artifacts.
+- AMD Instinct accelerators (×1): the model's name 'AMD Instinct' is already in the bank: The Instinct accelerator product line from AMD.
+- AMD Radeon RX 5000 series § Mobile (×1): **to the Inbox** as AMD Radeon RX 5000 series (leak): A real product line; the section marker refers to its mobile variants.
+- AMD Radeon RX 6000 series § Mobile (×1): **to the Inbox** as AMD Radeon RX 6000 series (leak): A real product line; the section marker refers to its mobile variants.
+- AMD Radeon RX 7000 series § Mobile (×1): **to the Inbox** as AMD Radeon RX 7000 series (leak): A real product line; the section marker refers to its mobile variants.
+- All models do not support double-precision FP (×1): not an answer: Page text fragment, not a card name.
+- All models feature 3D Blu-ray Disc acceleration (×1): not an answer: Page text fragment, not a card name.
+- All models feature VLIW5 (×1): not an answer: Page text fragment, not a card name.
+- All models feature the UNB/MC Bus interface (×1): not an answer: Page text fragment, not a card name.
+- All models lack double-precision FP (×1): not an answer: Page text fragment, not a card name.
+- All models support Direct3D 7.0 and OpenGL 1.3 (×1): not an answer: Page text fragment, not a card name.
+- All models support Direct3D 8.1 and OpenGL 1.4 (×1): not an answer: Page text fragment, not a card name.
+- All models support Direct3D 9.0b and OpenGL 2.0 (×1): not an answer: Page text fragment, not a card name.
+- All models use a PCIe ×16 interface (×1): not an answer: Page text fragment, not a card name.
+- All models use an AGP 8x interface (×1): not an answer: Page text fragment, not a card name.
+- April 1 (×1): not an answer: A calendar date, not a graphics card.
+- April 2 (×1): not an answer: A calendar date, not a graphics card.
+- April 4 (×1): not an answer: A calendar date, not a graphics card.
+- Arc 3 (×1): **to the Inbox** (judge unsure) as Arc 3 (race): Possibly an Intel Arc graphics tier name, but I cannot confirm it as a named product line.
+- Arc 5 (×1): **to the Inbox** (judge unsure) as Arc 5 (race): Possibly an Intel Arc graphics tier name, but I cannot confirm it as a named product line.
+- Arc 7 (×1): **to the Inbox** (judge unsure) as Arc 7 (race): Possibly an Intel Arc graphics tier name, but I cannot confirm it as a named product line.
+- Arc Pro (×1): **to the Inbox** as Arc Pro (race): Intel's Arc Pro professional GPU product line.
+- Arctic Islands / Polaris (×1): not an answer: These are AMD microarchitecture names, which are excluded.
+- Based on the Radeon 9200 (×1): not an answer: Page text fragment, not a card name.
+- Based on the Radeon X300 (×1): not an answer: Page text fragment, not a card name.
+- Discrete GPUs (×1): not an answer: A category of hardware, not a named product.
+- Discrete graphics Clustering (×1): not an answer: Not a named product; it is page text or nonsense.
+- Embedded GPUs as part of AMD's Lynx platform APUs (×1): not an answer: Descriptive page text, not a named graphics card.
+- External links [ edit ] TechPowerUp! GPU Database (×1): not an answer: Wikipedia page text, not a graphics card.
+- FireMV 2200 PCIe [ 335 ] (×1): **to the Inbox** as FireMV 2200 PCIe (heisenbug): A real AMD FireMV 2200 PCIe card model; the bracketed reference is page artifact.
+- FireMV 2400 PCIe [ 339 ] (×1): **to the Inbox** as FireMV 2400 PCIe (heisenbug): A real AMD FireMV 2400 PCIe card model; the bracketed reference is page artifact.
+- FirePro 2450 Multi-View [ 342 ] (×1): **to the Inbox** as FirePro 2450 Multi-View (heisenbug): A real AMD FirePro 2450 Multi-View card model; the bracketed reference is page artifact.
+- FirePro 2460 Multi-View [ 343 ] [ 344 ] (×1): **to the Inbox** as FirePro 2460 Multi-View (heisenbug): A real AMD FirePro 2460 Multi-View card model; the bracketed references are page artifact.
+- GPU die (×1): not an answer: A chip component, not a named graphics card product.
+- Graphics Core Next § fifth (×1): not an answer: Section reference to GCN, which is a microarchitecture and excluded.
+- Graphics Core Next § first (×1): not an answer: Section reference to GCN, which is a microarchitecture and excluded.
+- Graphics Core Next § fourth (×1): not an answer: Section reference to GCN, which is a microarchitecture and excluded.
+- Graphics Core Next § second (×1): not an answer: Section reference to GCN, which is a microarchitecture and excluded.
+- Graphics Core Next § third (×1): not an answer: Section reference to GCN, which is a microarchitecture and excluded.
+- Graphics Processing Units (×1): not an answer: A generic category, not a named product.
+- Graphics pipeline Geometry (×1): not an answer: A rendering-pipeline stage, not a graphics card product.
+- Graphics processing unit (×1): not an answer: A generic hardware category, not a named product.
+- H.264/MPEG-4 AVC (×1): not an answer: A video codec standard.
+- HBM HBM2 (×1): not an answer: A memory standard, not a graphics card.
+- HD 2000 HD 3000 HD 4000 HD 5000 HD 6000 (×1): **to the Inbox** as Intel HD Graphics 2000/3000/4000/5000/6000 (leak): Intel integrated graphics product line series.
+- HD 2600 XT (×1): **to the Inbox** as AMD Radeon HD 2600 XT (race): A named AMD Radeon graphics card model, comparable to accepted examples like the RTX 4090.
+- HD 2900 GT (×1): **to the Inbox** as AMD Radeon HD 2900 GT (race): A named AMD Radeon graphics card model.
+- HD 2900 XT (×1): **to the Inbox** as AMD Radeon HD 2900 XT (leak): A named AMD Radeon graphics card model.
+- HD 7000 HD 8000 200 300 400 500 RX Vega 600 (×1): **to the Inbox** as AMD Radeon HD 7000/HD 8000/R 200–500/RX Vega/RX 600 series (leak): AMD Radeon graphics product line series spanning several generations.
+- HDMI 2.1 (×1): not an answer: A display interface standard.
+- HLSL2GLSL (×1): not an answer: A shader translation tool, not graphics hardware.
+- IP core (×1): not an answer: A generic hardware design term.
+- Image processing Compression (×1): not an answer: A generic concept, not a graphics card.
+- Input–output memory management unit (×1): not an answer: A generic hardware concept (IOMMU), not a graphics card.
+- Instruction set architecture (×1): not an answer: A generic architecture concept.
+- Integrated GPUs (×1): not an answer: A generic category, not a named product.
+- Intel (×1): not an answer: A company, not a product.
+- July 7 (×1): not an answer: A date, not a graphics card.
+- June 10 (×1): not an answer: A date, not a graphics card.
+- June 18 (×1): not an answer: A date, not a graphics card.
+- June 28 (×1): not an answer: A date, not a graphics card.
+- List of AMD processors with 3D graphics (×1): not an answer: A Wikipedia list page, not a product.
+- List of Intel graphics processing units (×1): not an answer: A Wikipedia list page, not a product.
+- List of Nvidia graphics processing units (×1): not an answer: A Wikipedia list page, not a product.
+- Manufacturer (×1): not an answer: A generic term, not a product.
+- May 17 (×1): not an answer: A date, not a graphics card.
+- May 21 (×1): not an answer: A date, not a graphics card.
+- Microarchitecture (×1): not an answer: A generic design term, not a named product.
+- Microsoft "Asus" ROG Xbox Ally (×1): not an answer: A handheld gaming device, not a graphics card.
+- Mobile PCI Express Module (×1): not an answer: A form-factor standard (MXM), not a graphics card product line.
+- Mobility FireGL 7800 [ 481 ] (×1): **to the Inbox** as Mobility FireGL 7800 (heisenbug): A real ATI/AMD mobile workstation GPU in the FireGL line.
+- Mobility FireGL 9000 [ 482 ] (×1): **to the Inbox** as Mobility FireGL 9000 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL T2 [ 483 ] (×1): **to the Inbox** as Mobility FireGL T2 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL T2e [ 484 ] (×1): **to the Inbox** as Mobility FireGL T2e (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V3100 [ 485 ] (×1): **to the Inbox** as Mobility FireGL V3100 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V3200 [ 486 ] (×1): **to the Inbox** as Mobility FireGL V3200 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V5000 [ 487 ] (×1): **to the Inbox** as Mobility FireGL V5000 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V5200 [ 488 ] (×1): **to the Inbox** as Mobility FireGL V5200 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V5250 [ 489 ] (×1): **to the Inbox** as Mobility FireGL V5250 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V5600 [ 490 ] (×1): **to the Inbox** as Mobility FireGL V5600 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V5700 [ 491 ] (×1): **to the Inbox** as Mobility FireGL V5700 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- Mobility FireGL V5725 [ 492 ] (×1): **to the Inbox** as Mobility FireGL V5725 (heisenbug): A real ATI mobile workstation GPU in the FireGL line.
+- NVIDIA (×1): not an answer: A company, not a graphics card.
+- NVIDIA DLSS 3 & 3.5 (×1): not an answer: An upscaling technology, not a graphics card.
+- NVIDIA T1000 [ 635 ] [ 640 ] [ 641 ] (×1): the model's name 'NVIDIA T1000' is already in the bank: A real NVIDIA professional workstation GPU.
+- NVIDIA T400 [ 635 ] [ 636 ] [ 637 ] (×1): the model's name 'NVIDIA T400' is already in the bank: A real NVIDIA entry-level professional GPU.
+- NVIDIA T600 [ 635 ] [ 638 ] [ 639 ] (×1): the model's name 'NVIDIA T600' is already in the bank: A real NVIDIA professional workstation GPU.
+- Others (×1): not an answer: A generic category label, not a product.
+- PCIe (×1): not an answer: A bus interface standard, not a graphics card.
+- RT core (×1): not an answer: A hardware unit inside GPUs, not a graphics card.
+- RTX A1000 [ 651 ] (×1): **to the Inbox** as RTX A1000 (heisenbug): Nvidia Ampere-generation workstation GPU, a real named product.
+- RTX A2000 [ 652 ] [ 653 ] [ 654 ] [ 642 ] (×1): the model's name 'RTX A2000' is already in the bank: Nvidia Ampere-generation workstation GPU, a real named product.
+- RTX A400 [ 650 ] (×1): **to the Inbox** as RTX A400 (heisenbug): Nvidia Ampere-generation entry-level workstation GPU, a real named product.
+- RTX A4000 [ 655 ] [ 656 ] [ 657 ] (×1): the model's name 'RTX A4000' is already in the bank: Nvidia Ampere-generation workstation GPU, a real named product.
+- RTX A4500 [ 658 ] (×1): the model's name 'RTX A4500' is already in the bank: Nvidia Ampere-generation workstation GPU, a real named product.
+- RTX A5000 [ 659 ] [ 660 ] [ 661 ] (×1): the model's name 'RTX A5000' is already in the bank: Nvidia Ampere-generation workstation GPU, a real named product.
+- RTX A5500 [ 642 ] (×1): the model's name 'RTX A5500' is already in the bank: Nvidia Ampere-generation workstation GPU, a real named product.
+- RTX A6000 [ 662 ] [ 663 ] [ 664 ] (×1): the model's name 'RTX A6000' is already in the bank: Nvidia Ampere-generation flagship workstation GPU, a real named product.
+- RX 7000 RX 9000 (×1): not an answer: Two AMD product lines run together in one entry, not a single named answer.
+- Radeon 200 series § Mobile (×1): not an answer: Wikipedia section-heading artifact, not a product name.
+- Radeon 300 series § Mobile (×1): not an answer: Wikipedia section-heading artifact, not a product name.
+- Radeon 400 series § Mobile (×1): not an answer: Wikipedia section-heading artifact, not a product name.
+- Radeon 530X [ 278 ] Radeon 535 [ 279 ] (×1): **to the Inbox** (judge unsure) as Radeon 530X [ 278 ] Radeon 535 [ 279 ] (heisenbug): Two names with citation markers; Radeon 535 looks real but I cannot confirm 530X as a product.
+- Radeon HD 5870 Eyefinity Edition [ c ] [ 55 ] (×1): **to the Inbox** as Radeon HD 5870 Eyefinity Edition (race): AMD's six-display Eyefinity Edition variant of the HD 5870, a real named product.
+- Radeon HD 7770 GHz Edition (×1): **to the Inbox** as Radeon HD 7770 GHz Edition (race): Real AMD Cape Verde-based card from 2013.
+- Radeon HD 7870 GHz Edition (×1): **to the Inbox** as Radeon HD 7870 GHz Edition (race): Real AMD Pitcairn-based card from 2012.
+- Radeon HD 7970 GHz Edition (×1): **to the Inbox** as Radeon HD 7970 GHz Edition (leak): Well-known AMD Tahiti-based card from 2012.
+- Radeon Pro 5000/5000M series (×1): **to the Inbox** as Radeon Pro 5000/5000M series (race): Real AMD Radeon Pro product line (RDNA-based).
+- Radeon Pro Duo [ 88 ] [ 89 ] [ 90 ] [ 91 ] (×1): **to the Inbox** as Radeon Pro Duo (leak): Real AMD dual-GPU workstation card from 2016.
+- Radeon Pro W5000/W5000M series (×1): **to the Inbox** as Radeon Pro W5000/W5000M series (race): Real AMD Radeon Pro workstation product line.
+- Radeon Pro W6000/W6000M series (×1): **to the Inbox** as Radeon Pro W6000/W6000M series (race): Real AMD Radeon Pro workstation product line.
+- Radeon Pro W7900 Dual Slot (×1): **to the Inbox** as Radeon Pro W7900 Dual Slot (heisenbug): Real AMD dual-slot cooler variant of the Radeon Pro W7900.
+- Radeon R7 360 [ 82 ] [ 83 ] (×1): **to the Inbox** as Radeon R7 360 (race): Real AMD Radeon R7 360 desktop card from 2015.
+- Radeon R7 M460 [ 266 ] [ 267 ] (×1): **to the Inbox** as Radeon R7 M460 (heisenbug): Real AMD Radeon R7 mobile GPU.
+- Radeon R7 M465 [ 269 ] [ 270 ] (×1): **to the Inbox** as Radeon R7 M465 (heisenbug): Real AMD Radeon R7 mobile GPU.
+- Radeon R9 295X2 [ 68 ] [ 78 ] (×1): **to the Inbox** as Radeon R9 295X2 (race): Real AMD dual-GPU flagship card; the bracketed text is citation residue.
+- Radeon R9 Fury X [ 84 ] [ 87 ] (×1): **to the Inbox** as Radeon R9 Fury X (npe): Real AMD high-end card from 2015; the bracketed text is citation residue.
+- Radeon R9 M395X [ 260 ] Amethyst XT) (×1): **to the Inbox** as Radeon R9 M395X (heisenbug): Real AMD mobile GPU used in Apple iMacs; the trailing text is residue.
+- Radeon RX 560 [ 284 ] [ 285 ] (×1): **to the Inbox** as Radeon RX 560 (leak): Real AMD budget Polaris card; the bracketed text is citation residue.
+- Radeon RX 6550S [ dead link ] (×1): **to the Inbox** (judge unsure) as Radeon RX 6550S (heisenbug): Possibly a real RDNA2 mobile model, but I cannot confirm it.
+- Radeon RX 6600S [ dead link ] (×1): **to the Inbox** (judge unsure) as Radeon RX 6600S (heisenbug): Possibly a real RDNA2 mobile model, but I cannot confirm it.
+- Radeon RX 6650M [ dead link ] (×1): **to the Inbox** as Radeon RX 6650M (heisenbug): Real AMD RDNA2 mobile GPU; the bracketed text is residue.
+- Radeon RX 6700M [ dead link ] (×1): **to the Inbox** as Radeon RX 6700M (heisenbug): Real AMD RDNA2 mobile GPU; the bracketed text is residue.
+- Radeon RX Vega 64 Liquid (×1): **to the Inbox** as Radeon RX Vega 64 Liquid (race): Real AMD water-cooled Vega 64 Liquid Edition card.
+- Radeon RX Vega series § Radeon VII branded discrete graphics (×1): not an answer: This is a Wikipedia section heading, not a card name.
+- SGRAM GDDR (×1): not an answer: A memory type, not a graphics card.
+- SIMD SIMT (×1): not an answer: Parallel execution concepts, not a graphics card.
+- Software and technologies (×1): not an answer: Page section heading, not a graphics card.
+- Supported displays [ k ] (×1): not an answer: Page text, not a graphics card.
+- TechPowerUp! GPU Database (×1): not an answer: A website, not a graphics card.
+- Unified shaders & memory (×1): not an answer: A GPU architecture concept, not a graphics card.
+- Vertex and fragment shaders (×1): not an answer: Shader programs, not a graphics card.
+- Video display controller (×1): not an answer: A generic hardware component category, not a named card.
+- Voltage regulator module (×1): not an answer: A power component, not a graphics card.
+- Workstations & supercomputers (×1): not an answer: Page section heading, not a graphics card.
+- X1800 XT (×1): the model's name 'Radeon X1800 XT' is already in the bank: Real ATI high-end card from 2005.
+- adding citations to reliable sources (×1): not an answer: Wiki edit summary text, not a graphics card.
+- adding missing information (×1): not an answer: Wiki edit summary text, not a graphics card.
+- antialiasing (×1): not an answer: A rendering technique, not a graphics card.
+- bit (×1): not an answer: A unit of data, not a graphics card.
+- chipsets (×1): not an answer: A generic category of chip, not a named graphics card product.
+- citation needed (×1): not an answer: Wikipedia page text, not a graphics card.
+- clock frequency (×1): not an answer: A general hardware specification term, not a product.
+- co-processor (×1): not an answer: A generic concept, not a named graphics card.
+- codename (×1): not an answer: A generic naming concept, not a product.
+- compute (×1): not an answer: A generic word for computation, not a product.
+- condensing (×1): not an answer: Not a graphics card; it is an unrelated word.
+- current line of integrated graphics accelerators (×1): not an answer: A vague description of a category, not a named product or product line.
+- data centers (×1): not an answer: Facilities, not graphics hardware.
+- dead link (×1): not an answer: Web page text, not a graphics card.
+- deblocking filter (×1): not an answer: A video codec algorithm, not a graphics card.
+- die (×1): not an answer: A term for a piece of silicon, not a named graphics card.
+- digital video (×1): not an answer: A general media concept, not a product.
+- discrete cosine transform (×1): not an answer: A mathematical transform, not a graphics card.
+- double precision (×1): not an answer: A numeric format, not a graphics card.
+- dual-issue (×1): not an answer: An architectural technique, not a product.
+- electronic circuits (×1): not an answer: A generic term, not a graphics card.
+- fab (×1): not an answer: Short for fabrication facility, not a graphics card.
+- frame buffer (×1): not an answer: A memory concept, not a named product.
+- graphics processing unit (×1): not an answer: The generic category name, not a named product.
+- graphics processing units (×1): not an answer: The generic category name in plural, not a named product.
+- hardware acceleration (×1): not an answer: A technique, not a product.
+- high performance computing (×1): not an answer: A field of computing, not a graphics card.
+- improve it (×1): not an answer: Wikipedia page text, not a graphics card.
+- improve this article (×1): not an answer: Wikipedia page text, not a graphics card.
+- interface (×1): not an answer: A generic term for a connection or boundary, not a named graphics card.
+- introduce links (×1): not an answer: Page text, not a graphics card.
+- link to it (×1): not an answer: Page text, not a graphics card.
+- list of lists (×1): not an answer: A data-structure concept, not a graphics card.
+- memory (×1): not an answer: A generic hardware component, not a named graphics card product.
+- memory bandwidth (×1): not an answer: A performance metric, not a graphics card.
+- microarchitecture (×1): not an answer: A generic design category, and the prompt excludes microarchitectures.
+- mm 2 (×1): not an answer: A unit of area (square millimetres), not a graphics card.
+- modified discrete cosine transform (×1): not an answer: A signal-processing algorithm (MDCT), not a graphics card.
+- more citations (×1): not an answer: Wikipedia page text, not a graphics card.
+- motherboard (×1): not an answer: A different computer component, not a graphics card.
+- newspapers (×1): not an answer: Not a graphics card.
+- nm (×1): not an answer: An abbreviation for nanometre, a unit of length, not a graphics card.
+- nouveau (×1): not an answer: An open-source driver for NVIDIA hardware, and drivers are excluded.
+- original research? (×1): not an answer: Wikipedia page text, not a graphics card.
+- orphan (×1): not an answer: A generic term from typography or page layout, not a graphics card.
+- personal computers (×1): not an answer: A product category, not a graphics card.
+- pixel (×1): not an answer: A unit of image data, not a graphics card.
+- pixel shaders (×1): not an answer: A GPU programming feature, not a graphics card product.
+- precision (×1): not an answer: A generic numerical concept, not a graphics card.
+- rack-mount (×1): not an answer: A server form factor, not a graphics card.
+- related articles (×1): not an answer: Wikipedia page text, not a graphics card.
+- relocating (×1): not an answer: A generic verb, not a graphics card.
+- render output units (×1): not an answer: A GPU component (ROPs), not a named graphics card product.
+- resolution (×1): not an answer: A display specification, not a graphics card.
+- spinning off (×1): not an answer: A phrase about separating a company or unit, not a graphics card.
+- split (×1): not an answer: A common verb, not a graphics card.
+- splitting (×1): not an answer: A common verb form, not a graphics card.
+- strained silicon (×1): not an answer: A semiconductor process technique, not a graphics card.
+- subheadings (×1): not an answer: A document-formatting term, not a graphics card.
+- supercomputers (×1): not an answer: A class of computer systems, not a graphics card.
+- talk (×1): not an answer: A common word, not a graphics card.
+- talk page (×1): not an answer: A wiki discussion page, not a graphics card.
+- texture mapping units (×1): not an answer: A GPU internal component type, not a named graphics card.
+- too long (×1): not an answer: A phrase, not a graphics card.
+- transistors (×1): not an answer: A basic electronic component, not a graphics card.
+- unified shaders (×1): not an answer: A GPU architecture feature, not a named graphics card.
+- vertex shaders (×1): not an answer: A programmable graphics pipeline stage, not a named graphics card.
+- video cards (×1): not an answer: A generic category term, not a specific named product or product line.
+- view (×1): not an answer: A common word, not a graphics card.
+- workstation (×1): not an answer: A generic computer category, not a named graphics card.

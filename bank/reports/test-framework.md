@@ -230,3 +230,21 @@ Bit Flip:
 | links | done | 11 |
 | precision | done | 25 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:09 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (256): ABAP Unit, ASPUnit, ASUnit, AUnit, AVA, AceUnit, Acutest, AdaTEST 95, Ahven, Alcotest, Alsatian, AntUnit, Apache-Test, Arquillian, Atata, atoum, BDD-for-C, BPELUnit, Bacon, Buster.JS, CFUnit, CLUnit, COBOLUnit, CUTE, CUnitWin32, Cactus, Canoo WebTest, Cantata++, Cgreen, CMockery, CodeceptJS, Codeception, Concordion, CppTest, CppUnit, CppUnitLite, Cuppa, Cutter, DBFit, DFUnit, DOH, DUnit, DUnit2, DUnitX, DbUnit, DbUnit.NET, EUnit, EmbeddedUnit, EmbUnit, Espresso, FPCUnit, FRUIT, FireUnit, FitNesse, FiveAM, FlexUnit, FoxUnit, FsCheck, FTNUnit, GHUnit, GLib Testing, GUnit, Gallio, GoConvey, green, GroboUtils, HUnit-Plus, Igloo, J3Unit, JBehave, JDave, JGiven, JSSpec, JSTest.NET, JSUnit, JSpec, JUnitEE, JWalk, Jnario, JsTestDriver, Jtest, Kahlan, Karate, Karma, Lunit, LabVIEW Unit Test Framework, LightBDD, LuaUnit, MATLAB xUnit Test Framework, MOxUnit, MXUnit, MbUnit, Microsoft Unit Testing Framework for C++, Midje, MinUnit, MyTAP, NBi, NUnitAsp, Nala, NanoCppUnit, NaturalSpec, Nette Tester, Nodeunit, NovaProva, OCUnit, OUnit, pFUnit, PGUnit, PHPSpec, utPLSQL, PRUnit, Pest, PicoTest, plunit, QtTest, Quick, QuickCheck++, QuickTest Professional, RITEway, RPGUnit, RUnit, Robotium, rspec-puppet, SASUnit, SRFI-64, SUnit, SVUnit, ScalaCheck, SchemeUnit, SimpleTest, SimplyVBUnit, Simulink Test, Speclj, Specta, Spock, SpryTest, Sput, Symbian OS Unit, TESSY, TSQLUnit, TUT, tape, Test::More, Test::Simple, Test::Class, Test::Harness, Test::Unit, TestBox, TestCafe, TickSpec, Twisted Trial, Unit.js, UnitTest++, Unitils, VBLiteUnit, VI Tester, VUnit, Visual Studio Unit Testing Framework, Vows, XCTest, XLUnit, XSpec, XojoUnit, YUI Test, assert.sh, bash_unit, cfcUnit, clojure.test, cobol-unit-test, cpptest-lite, crpcut, csUnit, easyb, Intern, jqwik, jsUnitTest, jsUnity, lest, lgtunit, libcester, lisp-unit, lua-TestMore, matlab.unittest, MFUnit, MLUnit, MUnit, pgTAP, proUnit, RackUnit, ruby-plsql-spec, screw-unit, specs2, stefil, tSQLt, test.check, tinytest, tpunit++, tsUnit, VbUnit, vbUnitFree, wru, xUnit++, ASTUce, ASTest, Aeryn, BeanTest, Breeze Test, BugEye, Crosscheck, CurlUnit, Enhance JS, Enhance PHP, ExcelVbaUnit, FCTX, FPTest, FUnit, Fixie, Fluint, Fructose, FsTest, GCBLUnit, GrandTestAuto, IEUnit, IdMUnit, Kaputt, LIFT, LibU, Lighttest, PhpInlineTest, TEST.easy, Tap4Pascal, Test::Able, TestApe, Testeez, Testilence, Testy.Ts, TinyUnit, Unit++, Unit-test.el, UnitTestCg, XSLTunit, beanSpec, cfix, cutee, dartunit, db2unit, elk-test, filterunit, slUnit, tclUnit, teenytest, unit.hpp, upp11, usfstl, utMySQL, utTSQL.
+- Folded into an existing answer as an alias (3): Cucumber-JVM -> Cucumber, ShUnit -> shunit2, bats-core -> Bats.
+- Rejected to design/inbox-rejected/test-framework.md: 33.
+- Left for you in the Inbox: 61 (61 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:02 UTC (Sonnet; precision check 7/10, second sample 4/4; flagged (stayed in the Inbox): RestQA (The answer name is a repository alias; the evidence is only a URL on awesome-testing-tools. RestQA is a real API testing tool, but the evidence does not establish it, and the bare name is not a named kind in the sources given.); VectorCAST/C (Real Vector product, but 'VectorCAST/C' is a language-specific edition of VectorCAST. It duplicates VectorCAST/C++ and is a variant of one product.); Foundry (Listed on awesome-testing-tools, but Foundry is an Ethereum smart-contract toolkit (Forge is its test runner); the bare name is ambiguous and the evidence is a namesake Wikipedia article. Not clearly a test framework by this name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): HttpUnit, test_run, Shoulda, TestComplete, VectorCAST/Ada, VectorCAST/C++, prove, Parasoft C/C++test, QA Systems Cantata, Test::Class::Moose, Test::Unit::Lite.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/test-framework.md: 41.
+- Left for you in the Inbox: 55 (55 unsure, 0 titles to name, 0 clash with a tiered name).

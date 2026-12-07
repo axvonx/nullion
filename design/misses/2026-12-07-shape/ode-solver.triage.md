@@ -1,0 +1,491 @@
+# Missed-guess triage: ode-solver.md (2026-12-07)
+
+## ode-solver · Name an ODE solver
+
+- BS3 (×1): already in the bank
+- Exp4 (×1): already in the bank
+- GICrankNicholson (×1): already in the bank
+- IRKGaussLegendre (×1): already in the bank
+- IRKGaussLegendre.jl (×1): **in the Inbox only: still rejected in play until promoted**
+- MATLABDiffEq.ode113 (×1): already in the bank
+- MATLABDiffEq.ode23t (×1): already in the bank
+- MATLABDiffEq.ode23tb (×1): already in the bank
+- ProbNumDiffEq.jl (×1): **in the Inbox only: still rejected in play until promoted**
+- RK_45 (×1): already in the bank
+- SciPyDiffEq.RK23 (×1): already in the bank
+- SciPyDiffEq.RK45 (×1): already in the bank
+- TaylorIntegration.jl (×1): already in the bank
+- backward Euler method (×1): already in the bank
+- deSolveDiffEq.adams (×1): already in the bank
+- deSolveDiffEq.impAdams (×1): already in the bank
+- deSolveDiffEq.lsodar (×1): already in the bank
+- deSolveDiffEq.lsodes (×1): already in the bank
+- 10.1007/BF01963532 (×1): not an answer: A DOI string, not a named solver.
+- 10.7146/math.scand.a-10454 (×1): not an answer: A DOI string, not a named solver.
+- 1996fcna.book.....I (×1): not an answer: An ADS bibcode, not a named solver.
+- :BCG (×1): not an answer: A stray symbol fragment; BiCG is a linear solver, not an ODE method.
+- :Dense (×1): not an answer: A code fragment; dense output is a feature, not a named method.
+- :TFQMR (×1): not an answer: TFQMR is a Krylov linear solver, not an ODE integrator.
+- =true (×1): not an answer: A code fragment, not a solver name.
+- ADTypes (×1): not an answer: A Julia package for automatic differentiation types, not an ODE solver.
+- APIs Common Interface API (×1): not an answer: Documentation page text, not a solver.
+- ARKODE manual (×1): the model's name 'ARKODE' is already in the bank: ARKODE is the SUNDIALS ODE solver library; the guess names its manual.
+- Adams-Bashforth / Adaptive Adams (×1): the model's name 'Adams-Bashforth' is already in the bank: Adams-Bashforth is a named explicit multistep ODE method.
+- Adams-Bashforth Explicit Methods (×1): the model's name 'Adams-Bashforth' is already in the bank: Adams-Bashforth is a named explicit multistep ODE method.
+- Adaptive Exponential Rosenbrock Methods (×1): **to the Inbox** as Exponential Rosenbrock methods (race): Exponential Rosenbrock methods are a named class of ODE integrators, with adaptive variants.
+- Adaptive step size Adams explicit Methods (×1): the model's name 'Adams-Bashforth' is already in the bank: An adaptive-step explicit Adams method, i.e. an Adams-Bashforth variant.
+- Additional Features Jacobians (×1): not an answer: Documentation page text, not a solver.
+- Additional Tutorials (×1): not an answer: Documentation page text, not a solver.
+- Advanced Spiking Neural Systems (×1): not an answer: A neural-computing topic, not an ODE solver.
+- Algorithm Development and Testing (×1): not an answer: Documentation page text, not a solver.
+- Analysis Tools ParameterizedFunctions (×1): not an answer: Documentation page text, not a solver.
+- AutoDP5 (×1): **to the Inbox** (judge unsure) as AutoDP5 (heisenbug): Not recognised; possibly an automatic-step Dormand-Prince 5 variant, so it goes to review.
+- BOGACKI_SHAMPINE_4_2_3 : (×1): the model's name 'Bogacki-Shampine' is already in the bank: Bogacki-Shampine is a named embedded Runge-Kutta pair, used in ode23.
+- BVP Problems (×1): not an answer: Documentation page text, not a solver.
+- BVP Solvers (×1): not an answer: Generic page heading for boundary-value solvers, not a named method.
+- Back to main page (×1): not an answer: Navigation text, not a solver.
+- Basic Nonstiff Methods (×1): not an answer: Generic documentation heading, not a named solver.
+- Basics Overview of DifferentialEquations.jl (×1): not an answer: A documentation page for a Julia package, not a solver method.
+- Beeman's algorithm (×1): **to the Inbox** as Beeman's algorithm (race): A multistep integrator for Newton's equations of motion, published by D. Beeman in 1976.
+- Bibcode (×1): not an answer: An astronomical literature citation identifier, not a numerical method.
+- Bifurcation Analysis (×1): not an answer: A general analysis topic for dynamical systems, not a solver.
+- Bogacki–Shampine method (×1): **to the Inbox** as Bogacki–Shampine method (leak): An embedded explicit Runge-Kutta 3(2) pair, used in MATLAB's ode23.
+- Boundary Value Problems (×1): not an answer: A class of problems, not a solver method.
+- BoundaryValueDiffEq (×1): not an answer: A Julia package of boundary-value solvers, not a named integration method.
+- Butcher (×1): not an answer: The surname of John Butcher, who developed Butcher tableaux; not a solver.
+- CASH_5_2_4 (×1): **to the Inbox** (judge unsure) as CASH_5_2_4 (heisenbug): Likely a Cash method name from the Julia DifferentialEquations ecosystem, but I cannot confirm it.
+- CASH_5_3_4 (×1): **to the Inbox** (judge unsure) as CASH_5_3_4 (heisenbug): Likely a Cash method name from the Julia DifferentialEquations ecosystem, but I cannot confirm it.
+- CASH_KARP_6_4_5 (×1): **to the Inbox** as Cash–Karp method (leak): A name variant of the embedded Cash–Karp Runge-Kutta 5(4) method.
+- Callback Library (×1): not an answer: A DifferentialEquations.jl feature for event handling, not a solver.
+- Cash4 (×1): **to the Inbox** as Cash4 (race): A fourth-order diagonally implicit Runge-Kutta method by J. R. Cash, available in Julia's OrdinaryDiffEq.
+- Cash–Karp method (×1): already added to the Inbox earlier in this run: An embedded explicit Runge-Kutta 5(4) method published by Cash and Karp in 1990.
+- CatalystNetworkAnalysis (×1): not an answer: A Julia package for reaction network analysis, not a solver.
+- Cedar EDA (×1): not an answer: An electronic design automation toolchain, not an ODE solver.
+- Chemical Reactions (×1): not an answer: A modelling subject, not a solver.
+- Classical Physics Models (×1): not an answer: A modelling subject, not a solver.
+- Code Optimization for Differential Equations (×1): not an answer: A documentation topic for DifferentialEquations.jl, not a solver.
+- ColPrac (×1): not an answer: The Julia collaborator practices guide, not a solver.
+- Common Interface API (×1): not an answer: A DifferentialEquations.jl API description, not a solver.
+- Common Solver Options (×1): not an answer: A list of configuration options, not a solver.
+- Commutative Noise Methods (×1): not an answer: A class of stochastic differential equation methods, not a named ODE solver.
+- CompositeAlgorithm (×1): not an answer: A DifferentialEquations.jl construct that switches between algorithms, not a named method.
+- Conditional Dosing in Pharmacometrics (×1): not an answer: A pharmacology topic, not a solver.
+- Continuous-Time Jump Processes and Gillespie Methods (×1): not an answer: A DifferentialEquations.jl docs page on stochastic jump simulation, not a named ODE integrator.
+- Controller API (×1): not an answer: A documentation or API page title, not a numerical method.
+- Crank-Nicolson method (×1): **to the Inbox** as Crank–Nicolson method (npe): A named second-order implicit trapezoidal-type time-stepping method, applied to ODE systems from the method of lines.
+- Crank–Nicolson method (×1): already added to the Inbox earlier in this run: A named second-order implicit trapezoidal-type time-stepping method, applied to ODE systems from the method of lines.
+- DAE Initialization (×1): not an answer: A documentation topic about initializing differential-algebraic equations, not a named solver.
+- DAE Problems (×1): not an answer: A problem-class documentation page, not a solver.
+- DAE Solvers (×1): not an answer: A generic category of solvers for DAEs, not a named ODE method.
+- DDE Problems (×1): not an answer: A problem-class documentation page, not a solver.
+- DDE Solvers (×1): not an answer: A generic category of delay-equation solvers, not a named ODE method.
+- DataDrivenDiffEq (×1): not an answer: A Julia package for data-driven equation discovery, not an ODE solver.
+- DataInterpolations (×1): not an answer: A Julia package for interpolation, not an ODE solver.
+- DataInterpolationsND (×1): not an answer: A Julia package for multidimensional interpolation, not an ODE solver.
+- DecFP (×1): not an answer: A Julia wrapper for decimal floating-point arithmetic, not an ODE solver.
+- DeepEquilibriumNetworks (×1): not an answer: A Julia package for deep equilibrium models, not an ODE solver.
+- Default algorithm chooser (×1): not an answer: A documentation topic about automatic algorithm selection, not a named method.
+- Delay Differential Equations (×1): not an answer: A problem class, not a numerical method.
+- Delay differential equation solvers (×1): not an answer: A generic category of solvers, not a named method.
+- Developer API (×1): not an answer: A documentation or API page title, not a numerical method.
+- DiffEq Developer Documentation (×1): not an answer: A documentation page title, not a numerical method.
+- DiffEq-Specific Array Types (×1): not an answer: A documentation page on array types, not a solver.
+- DiffEqBase API (×1): not an answer: A package API reference, not a numerical method.
+- DiffEqNoiseProcess (×1): not an answer: A Julia package for noise processes, not an ODE solver.
+- DiffEqParamEstim (×1): not an answer: A Julia package for parameter estimation, not an ODE solver.
+- DifferenceEquations (×1): not an answer: A problem class for discrete difference equations, not an ODE method.
+- Differential Algebraic Equations (×1): not an answer: A problem class, not a numerical method.
+- DifferentialEquations (×1): not an answer: A Julia solver suite, not a named numerical method.
+- Digital energy gain (×1): not an answer: Not a numerical method.
+- Discrete Problems (×1): not an answer: Generic phrase, not a named method.
+- Discrete Solvers (×1): not an answer: Generic phrase, not a named method.
+- Domain Modeling Tools Multi-Scale Models (×1): not an answer: Documentation page text, not a method.
+- Dormand–Prince method (×1): **to the Inbox** as Dormand–Prince method (leak): Embedded explicit Runge–Kutta pair (DOPRI5), used in MATLAB ode45 and SciPy RK45.
+- Dyad (×1): not an answer: A modeling environment, not a solver method.
+- Dynamical ODE Solvers OrdinaryDiffEqRKN (×1): not an answer: Documentation heading text combined with a package name, not a method name.
+- EPIRK5P1 (×1): **to the Inbox** as EPIRK5P1 (heisenbug): Exponential polynomial Runge–Kutta integrator (Tokman et al.), implemented in Julia's OrdinaryDiffEq.
+- EPIRK5P2 (×1): **to the Inbox** as EPIRK5P2 (heisenbug): Exponential polynomial Runge–Kutta integrator (Tokman et al.), implemented in Julia's OrdinaryDiffEq.
+- ETDRK2 (×1): **to the Inbox** as ETDRK2 (race): Exponential time differencing Runge–Kutta method of order 2 (Cox and Matthews).
+- ETDRK3 (×1): **to the Inbox** as ETDRK3 (race): Exponential time differencing Runge–Kutta method of order 3 (Cox and Matthews).
+- ETDRK4 (×1): **to the Inbox** as ETDRK4 (leak): Exponential time differencing Runge–Kutta method of order 4 (Cox and Matthews).
+- EasyModelAnalysis (×1): not an answer: A Julia analysis package, not a solver method.
+- EllipsisNotation (×1): not an answer: An array indexing notation, not a solver.
+- Event Handling and Callback Functions (×1): not an answer: Documentation page text, not a method.
+- Examples Beginner Classical Physics Models (×1): not an answer: Documentation page text, not a method.
+- Explicit (×1): not an answer: A bare adjective, not a named method.
+- Explicit Extrapolation (×1): **to the Inbox** as Explicit extrapolation methods (leak): A named class of one-step extrapolation methods, such as Bulirsch–Stoer and Gragg.
+- Explicit Multistep Methods (×1): **to the Inbox** as Explicit multistep methods (npe): A named class of multistep methods, such as Adams–Bashforth, that the prompt explicitly accepts.
+- Explicit Runge-Kutta (×1): **to the Inbox** as Explicit Runge–Kutta methods (off-by-one): The named explicit Runge–Kutta family of one-step methods.
+- Explicit Runge-Kutta Methods (×1): already added to the Inbox earlier in this run: The named explicit Runge–Kutta family of one-step methods.
+- Explicit Solvers OrdinaryDiffEqTsit5 (×1): not an answer: Documentation heading text combined with a package name, not a method name.
+- Exponential Euler (×1): **to the Inbox** as Exponential Euler (race): A named exponential integrator, the exponential analogue of the Euler method.
+- Exponential RK / EPIRK / Adaptive Exp Rosenbrock (×1): not an answer: A multi-method documentation heading, not a single named method.
+- Exponential Runge-Kutta Methods (×1): **to the Inbox** as Exponential Runge-Kutta Methods (race): A named class of exponential integrators for stiff semilinear ODEs (Hochbruck and Ostermann).
+- Exponential integrator (×1): **to the Inbox** as Exponential integrator (leak): A named family of ODE time-integrators that treat the linear part exactly via matrix exponentials.
+- ExponentialUtilities (×1): not an answer: A Julia utilities package, not a numerical method.
+- Exprb32 (×1): **to the Inbox** as Exprb32 (heisenbug): An exponential Rosenbrock-type integrator, implemented in OrdinaryDiffEq.jl.
+- Exprb43 (×1): **to the Inbox** as Exprb43 (heisenbug): An exponential Rosenbrock-type integrator, implemented in OrdinaryDiffEq.jl.
+- Extended SciML Tutorials (×1): not an answer: Documentation material, not a method.
+- External Modeling Packages (×1): not an answer: A documentation section heading, not a method.
+- External Wrappers Sundials.jl (×1): not an answer: A documentation section for a wrapper package, not a method.
+- Extra Details Timestepping Method Descriptions (×1): not an answer: Page text from documentation, not a method.
+- Extra Options (×1): not an answer: A generic documentation heading, not a method.
+- FEHLBERG_13_7_8 (×1): **to the Inbox** (judge unsure) as FEHLBERG_13_7_8 (heisenbug): Looks like a Fehlberg 13(7)8 embedded Runge-Kutta pair, but I cannot confirm it is a named solver.
+- FEHLBERG_6_4_5 (×1): **to the Inbox** as Fehlberg 6(4)5 (RKF45) (leak): Names the Runge-Kutta-Fehlberg 4(5) embedded pair, which uses six stages.
+- FEniCS (×1): not an answer: A finite element framework for PDEs, not an ODE solver method.
+- FSAL (×1): not an answer: First Same As Last is a property or optimisation of Runge-Kutta pairs, not a named method.
+- Family (×1): not an answer: A generic word, not a method.
+- Financial Models (×1): not an answer: A subject area, not a method.
+- FindFirstFunctions (×1): not an answer: A Julia utility package, not a numerical method.
+- Finding Maxima and Minima of ODEs Solutions (×1): not an answer: A documentation topic, not a method.
+- FiniteStateProjection (×1): not an answer: A projection method for the chemical master equation, not an ODE integrator.
+- FiniteVolumeMethod (×1): not an answer: A spatial discretisation for PDEs, not an ODE integrator.
+- FiniteVolumeMethod1D (×1): not an answer: A spatial discretisation for PDEs, not an ODE integrator.
+- First-order methods (×1): not an answer: A generic class description, not a named method.
+- Forest Ray Moulton (×1): not an answer: A person's name (the Adams-Moulton method is named after him), not a method.
+- Francis Bashforth (×1): not an answer: A person's name (Adams-Bashforth is named after him), not a method.
+- Frequently Asked Questions (×1): not an answer: Documentation page text, not a method.
+- Full List of Methods (×1): not an answer: A documentation page heading, not a named numerical method.
+- Fully Implicit DAE Solvers OrdinaryDiffEqBDF (×1): not an answer: A docs section heading and package name, not a single named method.
+- Fully-Implicit Runge-Kutta Methods (×1): **to the Inbox** as Fully Implicit Runge-Kutta methods (race): A named family of implicit Runge-Kutta ODE integrators (e.g. Gauss, Radau IIA).
+- Function-map / DiscreteProblem default (×1): not an answer: A DifferentialEquations.jl problem-type concept, not an integration method.
+- FunctionProperties (×1): not an answer: A software property/type name, not a numerical method.
+- GIEuler (×1): the model's name 'Euler method' is already in the bank: The explicit Euler method under a GI-prefixed name.
+- GIGLRK (×1): **to the Inbox** as Gauss-Legendre Runge-Kutta method (race): An implicit Runge-Kutta method based on Gauss-Legendre collocation.
+- GIHeun2 (×1): **to the Inbox** as Heun's method (second order) (leak): The second-order Heun method under a GI-prefixed name.
+- GIHeun3 (×1): **to the Inbox** as Heun's method (third order) (heisenbug): Heun's third-order Runge-Kutta method under a GI-prefixed name.
+- GIImplicitMidpoint (×1): **to the Inbox** as Implicit midpoint method (race): A named implicit one-step method (implicit midpoint rule).
+- GIKraaijevangerSpijker (×1): **to the Inbox** as Kraaijevanger-Spijker method (heisenbug): A named Runge-Kutta method by Kraaijevanger and Spijker.
+- GIKutta (×1): **to the Inbox** as Kutta method (leak): A named Runge-Kutta family after Wilhelm Kutta, under a GI-prefixed name.
+- GIRK4 (×1): the model's name 'Runge-Kutta 4' is already in the bank: The classical fourth-order Runge-Kutta method under a GI-prefixed name.
+- GIRK416 (×1): **to the Inbox** (judge unsure) as GIRK416 (heisenbug): I cannot identify this specific Runge-Kutta tableau from the name.
+- GIRK438 (×1): **to the Inbox** as Runge-Kutta 3/8 method (leak): The fourth-order Runge-Kutta 3/8-rule method under a GI-prefixed name.
+- GIRunge (×1): **to the Inbox** as Runge's method (race): Runge's named second-order Runge-Kutta method, under a GI-prefixed name.
+- GISRK3 (×1): **to the Inbox** (judge unsure) as GISRK3 (heisenbug): I cannot tell which named method this refers to from the name.
+- GISSPRK3 (×1): **to the Inbox** as Strong stability preserving Runge-Kutta 3 (SSP-RK3) (race): The third-order Shu-Osher strong stability preserving Runge-Kutta method.
+- GRK4T (×1): **to the Inbox** as GRK4T (heisenbug): A fourth-order Rosenbrock method (Kaps-Rentrop family, from Hairer and Wanner).
+- Gauss-Legendre methods (×1): **to the Inbox** as Gauss-Legendre methods (race): A named family of implicit Runge-Kutta collocation methods.
+- Gauss–Legendre method (×1): the model's name 'Gauss-Legendre methods' is **in the Inbox only: still rejected in play**: A named family of implicit Runge-Kutta collocation methods.
+- General linear methods (×1): **to the Inbox** as General linear methods (race): A named class of multistage multivalue ODE integrators (Butcher).
+- GeometricIntegrators.jl (×1): not an answer: A Julia software package, not a numerical method.
+- Germund Dahlquist (×1): not an answer: A person (known for multistep stability theory), not a method.
+- Getting Started with Differential Equations in Julia (×1): not an answer: A tutorial title, not a numerical method.
+- Global Sensitivity Analysis (×1): not an answer: A statistical analysis technique, not an ODE integration method.
+- GlobalSensitivity (×1): not an answer: A Julia package for sensitivity analysis, not an ODE solver.
+- HEUN_EULER_2_1_2 (×1): **to the Inbox** as Heun-Euler (heisenbug): The Heun-Euler 2(1) embedded Runge-Kutta pair is a named one-step ODE method.
+- HNV (×1): **to the Inbox** (judge unsure) as HNV (heisenbug): I do not recognise this as a named ODE method.
+- Hairer (×1): not an answer: A surname (Ernst Hairer), not a named method.
+- Hairer4 (×1): **to the Inbox** (judge unsure) as Hairer4 (heisenbug): I do not recognise a named fourth-order method by this name.
+- High Weak Order Methods (×1): not an answer: A generic class of SDE methods, not a named ODE solver.
+- High-order RK (×1): not an answer: A generic description of a family, not a named method.
+- Higher-order methods (×1): not an answer: A generic description, not a named method.
+- Highest averages method (×1): not an answer: An apportionment method for elections, not an ODE solver.
+- Home (×1): not an answer: Not a numerical method.
+- I/O (×1): not an answer: Input/output, not a numerical method.
+- ID (×1): not an answer: Not a numerical method.
+- IMEX Solvers OrdinaryDiffEqIMEXMultistep (×1): not an answer: A code module grouping a family of methods, not a single named method.
+- ISBN (×1): not an answer: A book identifier, not a numerical method.
+- ISSN (×1): not an answer: A serial publication identifier, not a numerical method.
+- Implicit Extrapolation (×1): not an answer: A generic description, not a single named method.
+- Implicit Methods for Stiff SDEs (×1): not an answer: A generic class for stochastic equations, not a named ODE solver.
+- Implicit SSPRK (×1): not an answer: A family label for strong-stability-preserving methods, not a single named method.
+- Implicit Solvers OrdinaryDiffEqSDIRK (×1): not an answer: A code module grouping a family of methods, not a single named method.
+- Integrator Interface (×1): not an answer: A software interface, not a numerical method.
+- Iterative methods (×1): not an answer: A generic category, not a named method.
+- JSTOR (×1): not an answer: A digital library, not a numerical method.
+- John Couch Adams (×1): not an answer: A person's name; the Adams methods are named after him, but the name is not itself a method.
+- Julia Programming Language (×1): not an answer: A programming language, not a numerical method.
+- Jump Diffusion Equations (×1): not an answer: This names a class of stochastic equations, not a numerical method for integrating ODEs.
+- Jump Diffusion Tau-Leaping Methods for Jump-Diffusion (×1): not an answer: Tau-leaping is a stochastic simulation method for jump processes, not an ODE solver.
+- Jump Problem and Jump Diffusion Solvers (×1): not an answer: This is a generic phrase for jump-process solvers, not a named ODE method.
+- Jump Problems (×1): not an answer: Jump problems are a category of stochastic or hybrid systems, not a named ODE integrator.
+- KVAERNO_4_2_3 (×1): **to the Inbox** as KVAERNO_4_2_3 (heisenbug): This is a named ESDIRK Runge-Kutta method from Kværnø's family, listed as ARKODE_KVAERNO_4_2_3 in SUNDIALS ARKode.
+- KVAERNO_5_3_4 (×1): **to the Inbox** as KVAERNO_5_3_4 (heisenbug): This is a named ESDIRK Runge-Kutta method from Kværnø's family, listed as ARKODE_KVAERNO_5_3_4 in SUNDIALS ARKode.
+- KVAERNO_7_4_5 (×1): **to the Inbox** as KVAERNO_7_4_5 (heisenbug): This is a named ESDIRK Runge-Kutta method from Kværnø's family, listed as ARKODE_KVAERNO_7_4_5 in SUNDIALS ARKode.
+- L-stable (×1): not an answer: L-stability is a property that a method can have, not a named solver.
+- LHLFactorization (×1): **to the Inbox** (judge unsure) as LHLFactorization (heisenbug): I do not recognise this name as an ODE solver or a known matrix factorization, so it needs review.
+- Lagrange formula (×1): not an answer: The Lagrange formula is an interpolation polynomial, not an ODE integration method.
+- Lax equivalence theorem (×1): not an answer: This theorem links consistency, stability and convergence of PDE schemes, and is not a solver itself.
+- Leapfrog integration (×1): **to the Inbox** as Leapfrog integration (leak): Leapfrog is a named second-order multistep method for integrating ODEs, widely used in physics simulation.
+- LightweightStats (×1): **to the Inbox** (judge unsure) as LightweightStats (heisenbug): I don't recognise this as an ODE solver or a named numerical method.
+- Linear multistep method (×1): **to the Inbox** as Linear multistep method (leak): A named class of one-family ODE integrators, including the Adams and BDF methods.
+- List of Supplied Tableaus (×1): not an answer: This is a documentation page listing Butcher tableaus, not a named solver.
+- Lobatto quadrature rule (×1): not an answer: A quadrature rule for numerical integration, not a method for solving ODEs.
+- Local Sensitivity Analysis (×1): not an answer: A technique for measuring parameter sensitivity, not an ODE solver.
+- Low Dependency Usage (×1): not an answer: Not a numerical method or any named ODE solver.
+- Low-Storage Methods (×1): **to the Inbox** (judge unsure) as Low-Storage Methods (race): A generic category that may refer to low-storage Runge-Kutta schemes, but it is not a specific named method.
+- Low-Storage RK (×1): the model's name 'Low-storage Runge–Kutta' is **in the Inbox only: still rejected in play**: Named 2N-storage Runge–Kutta schemes (Williamson, 1980) that solve ODEs with minimal memory.
+- Lévy Area and Iterated Stochastic Integrals (×1): not an answer: A topic in stochastic calculus used for SDE schemes, not a named ODE solver.
+- MATLABDiffEq.ode15i (×1): the model's name 'ode15i' is already in the bank: MATLAB's variable-order BDF solver for fully implicit ODEs and DAEs, wrapped by MATLABDiffEq.jl.
+- MATLABDiffEq.ode15s (×1): the model's name 'ode15s' is already in the bank: MATLAB's variable-order solver for stiff ODEs, wrapped by MATLABDiffEq.jl.
+- MATLABDiffEq.ode23 (×1): the model's name 'ode23' is already in the bank: MATLAB's low-order Bogacki–Shampine Runge–Kutta solver, wrapped by MATLABDiffEq.jl.
+- MATLABDiffEq.ode23s (×1): the model's name 'ode23s' is already in the bank: MATLAB's modified Rosenbrock solver for stiff ODEs, wrapped by MATLABDiffEq.jl.
+- MATLABDiffEq.ode45 (×1): the model's name 'ode45' is already in the bank: MATLAB's ode45 (Dormand-Prince RK pair), reached through the MATLABDiffEq.jl wrapper.
+- Maple-file (×1): not an answer: A Maple file format, not a numerical method.
+- Mass Matrix DAE Solvers OrdinaryDiffEqRosenbrock (×1): not an answer: Documentation page text, not a named solver.
+- Mass Matrix and Fully Implicit DAE Solvers (×1): not an answer: Documentation heading, not a named solver.
+- MathML (×1): not an answer: A markup language for mathematics, not a solver.
+- Mathematics of Sensitivity Analysis (×1): not an answer: A topic title, not a numerical method.
+- Matrix-Free Linear Operators with SciMLOperators.jl (×1): not an answer: A tutorial title, not an ODE solver.
+- Methods of order 6 (×1): not an answer: Descriptive page text, not a named method.
+- Methods of order 7 (×1): not an answer: Descriptive page text, not a named method.
+- Methods of order 8 (×1): not an answer: Descriptive page text, not a named method.
+- Milne (×1): the model's name "Milne's method" is already in the bank: Milne's predictor-corrector multistep method for ODEs.
+- Misc Solvers Miscellaneous Methods (×1): not an answer: Documentation page text, not a named solver.
+- Misc Solvers Miscellaneous Solvers (×1): not an answer: Documentation page text, not a named solver.
+- Miscellaneous Methods (×1): not an answer: A generic category, not a named method.
+- Miscellaneous Solvers (×1): not an answer: A generic category, not a named solver.
+- ModelOrderReduction (×1): not an answer: A SciML package for model order reduction, not an ODE integrator.
+- ModelingToolkitCourse (×1): not an answer: A course title, not a solver.
+- Moulton (×1): the model's name 'Adams-Moulton method' is already in the bank: Forest Ray Moulton's Adams-Moulton implicit multistep method for ODEs.
+- Multi-Scale Models (×1): not an answer: A modelling concept or page text, not a solver.
+- MultiScaleArrays (×1): not an answer: A SciML data-structure package, not an ODE solver.
+- Multistep Methods (×1): not an answer: A generic method family, not a named solver.
+- Name (×1): not an answer: The prompt's own word, not a solver.
+- Neural Networks (×1): not an answer: A model class, not a numerical ODE method.
+- NeuralLinearSolve (×1): **to the Inbox** (judge unsure) as NeuralLinearSolve (heisenbug): Not recognised as an ODE integrator; may be a neural linear solver rather than a numerical method.
+- Newmark-beta method (×1): **to the Inbox** as Newmark-beta method (race): Newmark-beta time-integration family for second-order ODEs in structural dynamics.
+- Noise Processes (×1): not an answer: A documentation section heading about noise processes, not a solver.
+- Non-Stiff Problems (×1): not an answer: A documentation page title about a problem class, not a method.
+- Non-autonomous Linear ODE / Lie Group ODE Solvers (×1): not an answer: A category heading covering several methods, not one named solver.
+- Non-autonomous Linear ODE / Lie Group ODE Solvers » (×1): not an answer: Breadcrumb page text with a category heading, not a named solver.
+- Non-autonomous Linear ODE / Lie Group Problems (×1): not an answer: A problem-class heading, not a solver.
+- Nonstiff Solvers Basic Nonstiff Methods (×1): not an answer: Navigation text from documentation, not a named method.
+- Numerical integration (×1): not an answer: A general topic, not a named method.
+- ODE Problems (×1): not an answer: A documentation heading about problem definitions, not a solver.
+- ODE Solvers (×1): not an answer: A generic category name, not a specific solver.
+- ODE Solvers Packages (×1): not an answer: A documentation section heading, not a named solver.
+- ODE Solvers Recommended Methods (×1): not an answer: A documentation section heading, not a named method.
+- ODE.jl (×1): **to the Inbox** as ODE.jl (race): A real Julia package that implements ODE solvers, though it is a package rather than a method itself.
+- Order 4 (×1): not an answer: A description of a method's order, not a method name.
+- Order 5 (×1): not an answer: A description of a method's order, not a method name.
+- Order 6 (×1): not an answer: A description of a method's order, not a method name.
+- Order 7 (×1): not an answer: A description of a method's order, not a method name.
+- Order 8 (×1): not an answer: A description of a method's order, not a method name.
+- Ordinary Differential Equations (×1): not an answer: The name of the problem type, not a solver.
+- OrdinaryDiffEq.jl for Non-Stiff Equations (×1): not an answer: A documentation page title, not a named method.
+- OrdinaryDiffEq.jl for Stiff Equations (×1): not an answer: A documentation page title, not a named method.
+- OrdinaryDiffEqCore API (×1): not an answer: An API documentation heading, not a solver.
+- OrgMaintenanceScripts (×1): not an answer: Not an ODE solver; it sounds like a maintenance script bundle.
+- Overview of DifferentialEquations.jl (×1): not an answer: A documentation page title, not a named solver.
+- PDEBase (×1): not an answer: Concerns partial differential equations, not ODE integration.
+- PDIRK44 (×1): **to the Inbox** as PDIRK44 (heisenbug): A parallel diagonally implicit Runge-Kutta method of order 4 from the ODE literature.
+- Package (×1): not an answer: A generic word, not a numerical method.
+- Parallel DIRK (×1): **to the Inbox** as Parallel DIRK (race): Parallel diagonally implicit Runge-Kutta (PDIRK) methods are a named class in the numerical literature.
+- Parallel Diagonally Implicit Runge-Kutta Methods (×1): **to the Inbox** as Parallel Diagonally Implicit Runge-Kutta Methods (race): The expanded name of the parallel DIRK method class in the numerical literature.
+- Parallel Ensemble Simulations (×1): not an answer: A feature for running many trajectories in parallel, not a named integration method.
+- Parallel Explicit RK (×1): **to the Inbox** as Parallel Explicit RK (race): Parallel explicit Runge-Kutta (PERK) methods are a named class in the literature.
+- Parallel Explicit Runge-Kutta Methods (×1): **to the Inbox** as Parallel Explicit Runge-Kutta Methods (race): The expanded name of the parallel explicit Runge-Kutta method class.
+- Parallelized DIRK Methods (×1): **to the Inbox** as Parallelized DIRK Methods (race): Another phrasing of the parallel diagonally implicit Runge-Kutta method class.
+- Parallelized Explicit Extrapolation Methods (×1): **to the Inbox** (judge unsure) as Parallelized Explicit Extrapolation Methods (leak): Parallel extrapolation methods exist, but I cannot confirm this exact named variant.
+- Parallelized Implicit Extrapolation Methods (×1): **to the Inbox** (judge unsure) as Parallelized Implicit Extrapolation Methods (leak): Parallel extrapolation methods exist, but I cannot confirm this exact named variant.
+- Parameter Estimation and Bayesian Analysis (×1): not an answer: A documentation topic about inference, not a solver.
+- ParameterizedFunctions (×1): not an answer: A DifferentialEquations.jl helper for defining problems, not a solver.
+- Physical Models (×1): not an answer: A generic phrase, not a numerical method.
+- Planting Space (×1): not an answer: Not a numerical method.
+- Plot Functions (×1): not an answer: A plotting utility, not a solver.
+- Pre-Built Stiffness Detecting and Auto-Switching Algorithms (×1): not an answer: A description of a feature class, not a single named method.
+- PreallocationTools (×1): not an answer: A Julia package for preallocating caches, not a solver.
+- Problem Interface (×1): not an answer: An API concept, not a solver.
+- Problem Types Discrete Problems (×1): not an answer: A documentation topic on problem types, not a solver.
+- ProcessSimulator (×1): not an answer: A process simulation tool, not an ODE integration method.
+- Progress Bar Integration (×1): not an answer: A UI feature, not a solver.
+- PubChem (×1): not an answer: A chemistry database, not a solver.
+- Pumas (×1): not an answer: A pharmacometrics modelling platform, not a numerical method.
+- PureKLU (×1): not an answer: A sparse linear solver wrapper, not an ODE integrator.
+- Pyomo (×1): not an answer: An optimization modelling library, not an ODE solver.
+- QBDF (×1): **to the Inbox** (judge unsure) as QBDF (heisenbug): I do not recognise this name as a specific ODE method, so it needs review.
+- Qerr (×1): **to the Inbox** (judge unsure) as Qerr (heisenbug): I don't recognise this as a named ODE integration method.
+- RK_44 (×1): **to the Inbox** (judge unsure) as RK44 (leak): Looks like a Runge-Kutta 4(4) pair, but I can't confirm it is a named method under this spelling.
+- RK_44a (×1): **to the Inbox** (judge unsure) as RK44a (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_44b (×1): **to the Inbox** (judge unsure) as RK44b (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_56 (×1): **to the Inbox** (judge unsure) as RK56 (race): Looks like a Runge-Kutta 5(6) pair, but I can't confirm it is a named method under this spelling.
+- RK_56a (×1): **to the Inbox** (judge unsure) as RK56a (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_56b (×1): **to the Inbox** (judge unsure) as RK56b (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_67 (×1): **to the Inbox** (judge unsure) as RK67 (race): Looks like a Runge-Kutta 6(7) pair, but I can't confirm it is a named method under this spelling.
+- RK_67a (×1): **to the Inbox** (judge unsure) as RK67a (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_67b (×1): **to the Inbox** (judge unsure) as RK67b (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_79 (×1): **to the Inbox** (judge unsure) as RK79 (race): Looks like a Runge-Kutta 7(9) pair, but I can't confirm it is a named method under this spelling.
+- RK_79d (×1): **to the Inbox** (judge unsure) as RK79d (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_79e (×1): **to the Inbox** (judge unsure) as RK79e (heisenbug): A suffixed Runge-Kutta variant I can't confirm as a named method.
+- RK_8_11 (×1): **to the Inbox** (judge unsure) as RK8(11) (heisenbug): Possibly a Runge-Kutta 8(11) pair, but I can't confirm it is a named method.
+- RODE Problems (×1): not an answer: Names a problem class for random ODEs, not a solver.
+- RODE Solvers (×1): not an answer: A category of solvers, not a single named numerical method.
+- Random Ordinary Differential Equations (×1): not an answer: Expands the RODE acronym; it names a class of equations, not a solver.
+- Rational poins on RK_56a (×1): not an answer: Page text or a garbled phrase, not a method name.
+- Recommended Methods (×1): not an answer: Generic page text, not a named method.
+- RecursiveArrayTools (×1): not an answer: A Julia utility package, not an ODE solver.
+- Related (×1): not an answer: Page text, not a method name.
+- ReservoirComputing (×1): not an answer: A Julia package for reservoir computing, not an ODE solver.
+- RespecializeParams (×1): not an answer: A software function or option name, not a numerical method.
+- Rosenbrock / Rosenbrock-W (×1): the model's name 'Rosenbrock-W' is already in the bank: Rosenbrock-W methods are linearly implicit Runge-Kutta-type ODE integrators.
+- Rosenbrock Methods (×1): **to the Inbox** as Rosenbrock methods (leak): Rosenbrock methods are linearly implicit one-step ODE integrators for stiff problems.
+- Rosenbrock-W Methods (×1): **to the Inbox** as Rosenbrock-W methods (race): Rosenbrock-Wanner (W-method) family of linearly implicit ODE integrators.
+- Runge–Kutta methods (×1): **to the Inbox** as Runge–Kutta methods (off-by-one): Canonical family of one-step ODE integrators.
+- S2CID (×1): not an answer: Semantic Scholar corpus identifier, not a solver.
+- SAYFY_ABURUB_6_3_4 (×1): **to the Inbox** (judge unsure) as SAYFY_ABURUB_6_3_4 (heisenbug): Possibly a Sayfy-Aburub 6(3)4 Runge-Kutta pair, but I cannot confirm it.
+- SDAE Problems (×1): not an answer: Problem statements for stochastic DAEs, not a solver.
+- SDAE Solvers (×1): not an answer: Solvers for stochastic DAEs, not ODE integrators.
+- SDDE Problems (×1): not an answer: Stochastic delay DE problem class, not a solver.
+- SDDE Solvers (×1): not an answer: Stochastic delay DE solvers, not ODE integrators.
+- SDE Problems (×1): not an answer: Stochastic DE problem class, not a solver.
+- SDE Solvers (×1): not an answer: Stochastic DE solvers, not ODE integrators.
+- SDIRK Methods (×1): **to the Inbox** as SDIRK methods (race): Singly diagonally implicit Runge-Kutta family for stiff ODEs.
+- SDIRK2 (×1): **to the Inbox** (judge unsure) as SDIRK2 (heisenbug): Plausibly a two-stage SDIRK method, but I cannot confirm the name.
+- SDIRK_2_1_2 (×1): **to the Inbox** (judge unsure) as SDIRK_2_1_2 (heisenbug): Looks like SDIRK(2,1,2) Butcher-style notation; I cannot confirm it.
+- SDIRK_5_3_4 (×1): **to the Inbox** (judge unsure) as SDIRK_5_3_4 (heisenbug): Looks like a five-stage SDIRK(3,4) method; I cannot confirm it.
+- SRA/SRI Methods (×1): not an answer: Stochastic Runge-Kutta methods for SDEs, not ODEs.
+- SSPRK family (×1): the model's name 'SSPRK' is already in the bank: Strong stability preserving Runge-Kutta family of ODE integrators.
+- SciMLExpectations (×1): not an answer: Julia package for computing expectations, not a solver.
+- SciMLSensitivity (×1): not an answer: Julia package for sensitivity analysis, not a solver.
+- SciPyDiffEq.LSODA (×1): the model's name 'LSODA' is already in the bank: Hindmarsh's LSODA solver, reached via a SciPy wrapper.
+- SciPyDiffEq.Radau (×1): the model's name 'Radau IIA' is already in the bank: Radau IIA implicit Runge-Kutta method, reached via a SciPy wrapper.
+- Second-order methods (×1): not an answer: A generic order class, not a named method.
+- Semi-Implicit Solvers OrdinaryDiffEqRosenbrock (×1): the model's name 'Rosenbrock methods' is **in the Inbox only: still rejected in play**: Rosenbrock methods are semi-implicit ODE solvers, implemented in OrdinaryDiffEqRosenbrock.
+- Semi-implicit Euler (×1): **to the Inbox** as Semi-implicit Euler method (npe): Named linearly implicit one-step Euler variant for ODEs.
+- Semilinear ODE Solvers OrdinaryDiffEqExponentialRK (×1): the model's name 'Exponential Runge–Kutta methods' is **in the Inbox only: still rejected in play**: Exponential Runge-Kutta methods for semilinear ODEs, implemented in OrdinaryDiffEqExponentialRK.
+- Simulating the Outer Solar System (×1): not an answer: A title or phrase, not a numerical method.
+- Solution Handling (×1): not an answer: A documentation section heading, not a named solver.
+- Solver Algorithms (×1): not an answer: A generic documentation heading, not a named method.
+- Solver Algorithms Discrete Solvers (×1): not an answer: Page text from a documentation breadcrumb, not a named method.
+- Solver Benchmarks (×1): not an answer: A benchmarking topic, not a solver.
+- Solver Compatibility Chart (×1): not an answer: A documentation table, not a solver.
+- Solver Package APIs Native Julia Solvers DelayDiffEq.jl (×1): not an answer: Breadcrumb text from documentation; it mixes a section name with a delay-equation package.
+- Solving Large Stiff Equations (×1): not an answer: A documentation heading, not a named method.
+- Solving Stiff Equations (×1): not an answer: A documentation heading, not a named method.
+- SparseBandedMatrices (×1): not an answer: A matrix storage package, not an ODE integrator.
+- Special Properties of Stiff Integrators (×1): not an answer: A documentation heading, not a named method.
+- Spiking Neural Systems (×1): not an answer: A computing model from neural computation, not an ODE solver.
+- Split ODE Problems (×1): not an answer: A problem class heading, not a named solver.
+- Split ODE Solvers (×1): not an answer: A generic category of splitting methods, not a named instance.
+- Split-Step Methods for Fully Stiff Problems (×1): not an answer: A documentation heading, not a named method.
+- Springer-Verlag (×1): not an answer: A publisher, not a solver.
+- Stabilized Explicit (×1): not an answer: A generic family name, not a specific named method.
+- Stabilized Explicit Methods (×1): not an answer: A family of methods, not a single named solver.
+- Stabilized Methods (×1): not an answer: A generic category, not a named method.
+- Static (×1): not an answer: Not a solver name.
+- StaticArrayInterface (×1): not an answer: A Julia interface package for static arrays, not a solver.
+- Steady State Problems (×1): not an answer: A problem class heading, not a named solver.
+- Steady State Solvers (×1): not an answer: A generic category that solves for equilibria, not a named method.
+- SteadyStateDiffEq (×1): **to the Inbox** (judge unsure) as SteadyStateDiffEq (heisenbug): A real Julia package for steady-state solving; unclear whether it counts as an ODE integration method.
+- Stiff Problems (×1): not an answer: A problem class, not a named solver.
+- Stiff Solvers Implicit Methods for Stiff SDEs (×1): not an answer: A documentation heading mixing SDE and ODE topics, not a named method.
+- Stochastic Differential Equations (×1): not an answer: A problem class, not a named ODE solver.
+- Stochastic Utilities Stochastic solver API (×1): not an answer: Documentation page text, not a solver.
+- Stochastic solver API (×1): not an answer: Generic documentation heading, not a named method.
+- Sundials detailed solver API page (×1): not an answer: Documentation page text, not a solver.
+- SymbolicAnalysis (×1): not an answer: A symbolic-tooling concept, not a numerical integrator.
+- SymbolicIntegration (×1): not an answer: Symbolic integration is not numerical ODE integration.
+- Symplectic RK (×1): the model's name 'Symplectic Runge-Kutta' is already in the bank: Symplectic Runge-Kutta methods are a named family of one-step ODE integrators.
+- Symplectic integrator (×1): **to the Inbox** as Symplectic integrator (race): Symplectic integrators (e.g. Störmer-Verlet, leapfrog) are a named class of ODE methods.
+- Süli & Mayers 2003 (×1): not an answer: A textbook citation, not a solver.
+- TRBDF2_3_3_2 (×1): **to the Inbox** (judge unsure) as TRBDF2_3_3_2 (leak): TR-BDF2 is a real one-step method, but this specific variant name is unfamiliar.
+- Tableau Method (×1): not an answer: A Butcher tableau is a representation of Runge-Kutta methods, not a named method.
+- TanYam7 (×1): **to the Inbox** (judge unsure) as TanYam7 (heisenbug): Possibly a seventh-order Tanaka-Yamanaka Runge-Kutta method, but not confirmed.
+- Tau-Leaping Methods for Jump-Diffusion (×1): not an answer: Tau-leaping targets stochastic jump processes, not standard ODE integration.
+- The Kepler Problem (×1): not an answer: A test problem, not a solver.
+- The SciML Benchmarks (×1): not an answer: A benchmark suite, not a solver.
+- Theory (×1): not an answer: A section heading, not a solver.
+- Timestepping Method Descriptions (×1): not an answer: Documentation page text, not a solver.
+- Translations from MATLAB/Python/R (×1): not an answer: Documentation page text, not a solver.
+- Trapezoidal rule (×1): the model's name 'Trapezoidal method' is already in the bank: The implicit trapezoidal method is a named one-step ODE integrator.
+- Tsit5 / AutoTsit5 (×1): the model's name 'Tsit5' is already in the bank: Tsit5 is Tsitouras's 5th-order explicit Runge-Kutta method, a named ODE solver.
+- Tutorials Code Optimization for Differential Equations (×1): not an answer: Documentation page text, not a solver.
+- Tutorials Ordinary Differential Equations (×1): not an answer: Documentation page text, not a solver.
+- Uncertainty Quantification (×1): not an answer: A field of study, not a solver.
+- Unknown Stiffness Problems (×1): not an answer: A problem category, not a solver.
+- Usage (×1): not an answer: A documentation heading, not a solver.
+- VERNER_8_5_6 (×1): **to the Inbox** as Verner 8(5)6 (heisenbug): Verner's efficient explicit Runge-Kutta pair of orders 8(5)6, used in SciML's OrdinaryDiffEq.
+- Veldd4 (×1): **to the Inbox** (judge unsure) as Veldd4 (heisenbug): Possibly a SciML or Velds-family Runge-Kutta name, but I cannot confirm it as a real method.
+- Velds4 (×1): **to the Inbox** (judge unsure) as Velds4 (heisenbug): Possibly a SciML or Velds-family Runge-Kutta name, but I cannot confirm it as a real method.
+- Verbosity Specification with SciMLLogging.jl (×1): not an answer: A logging configuration in a Julia package, not an ODE integration method.
+- Verlet integration (×1): **to the Inbox** as Verlet integration (npe): Well-known symplectic time-stepping method for Newton's equations of motion.
+- Verner / AutoVern (×1): **to the Inbox** as Verner / AutoVern (race): Verner's Runge-Kutta methods are real, and AutoVern is SciML's automatic switching integrator built on them.
+- Weak SDE solver API (×1): not an answer: An API for stochastic differential equations, not a named ODE method.
+- Yoshida (×1): **to the Inbox** as Yoshida integrator (heisenbug): Yoshida's symplectic composition methods for integrating Hamiltonian ODEs.
+- ZONNEVELD_5_3_4 (×1): **to the Inbox** as Zonneveld 5(3)4 (heisenbug): Zonneveld's Runge-Kutta pair of orders 5(3)4, implemented in SciML.
+- adaptive (×1): not an answer: A generic property of step-size control, not a named method.
+- adaptive stepsize (×1): not an answer: A generic technique, not a named method.
+- capillary action (×1): not an answer: A physical phenomenon, unrelated to ODE solvers.
+- citation (×1): not an answer: A reference, not a numerical method.
+- collocation methods (×1): not an answer: A family of methods rather than a single named instance.
+- convergence (×1): not an answer: A property of numerical methods, not a method.
+- deSolveDiffEq.bdf (×1): the model's name 'BDF' is already in the bank: Backward differentiation formula method, exposed as the bdf option in R's deSolve package.
+- deSolveDiffEq.bdf_d (×1): **to the Inbox** as BDF (dense output) (heisenbug): The bdf_d option in R's deSolve package, a BDF variant with dense output.
+- deSolveDiffEq.daspk (×1): not an answer: A solver for differential-algebraic systems, not ordinary differential equations.
+- deSolveDiffEq.euler (×1): the model's name 'Euler method' is already in the bank: The explicit Euler method, available as the euler option in R's deSolve package.
+- deSolveDiffEq.jl (×1): not an answer: A package name, not an integration method.
+- deSolveDiffEq.lsoda (×1): the model's name 'LSODA' is already in the bank: Hindmarsh's automatic stiff/non-stiff ODE solver, available as lsoda in R's deSolve.
+- deSolveDiffEq.lsode (×1): the model's name 'LSODE' is already in the bank: Hindmarsh's ODE solver from the ODEPACK library, available as lsode in R's deSolve.
+- deSolveDiffEq.ode23 (×1): **to the Inbox** as ode23 (Bogacki–Shampine) (npe): The Bogacki–Shampine 3(2) Runge-Kutta pair, available as ode23 in R's deSolve.
+- deSolveDiffEq.ode45 (×1): **to the Inbox** as ode45 (Dormand–Prince) (npe): The Dormand–Prince 5(4) Runge-Kutta pair, familiar from MATLAB and available as ode45 in R's deSolve.
+- deSolveDiffEq.radau (×1): **to the Inbox** as Radau (RADAU5) (race): Hairer and Wanner's implicit Radau IIA solver, available as radau in R's deSolve.
+- deSolveDiffEq.rk4 (×1): **to the Inbox** as rk4 (deSolve) (npe): The rk4 method in R's deSolve package is the classic fourth-order Runge-Kutta integrator.
+- deSolveDiffEq.vode (×1): the model's name 'VODE' is already in the bank: VODE is a variable-coefficient BDF/Adams ODE solver from ODEPACK, exposed as the vode method in R's deSolve package.
+- densetype (×1): not an answer: Not a known ODE solver or numerical method.
+- discontinuous collocation methods (×1): not an answer: A general family description rather than a named method.
+- discrete variables need to be updated appropriately (×1): not an answer: A sentence from documentation text, not a method name.
+- documentation for ForwardDiff.jl for details (×1): not an answer: Page text pointing to documentation, not a solver.
+- doi (×1): not an answer: A citation identifier prefix, not a method.
+- doi:10.1016/0771-050X (×1): not an answer: A DOI citation, not a method.
+- doi:10.1145/79505.79507 (×1): not an answer: A DOI citation, not a method.
+- elliptic curve (×1): not an answer: A cryptographic and algebraic object, not an ODE solver.
+- ex_rk_56a.txt (×1): not an answer: A filename, not a method.
+- ex_rk_67.txt (×1): not an answer: A filename, not a method.
+- global error (×1): not an answer: A concept describing solver accuracy, not a named method.
+- https://octave.sourceforge.io (×1): not an answer: A URL, not a method.
+- https://www.mathworks.com/ (×1): not an answer: A URL, not a method.
+- if and only if (×1): not an answer: A logical phrase, not a method.
+- implicit methods (×1): not an answer: A class of methods, not a named instance.
+- improve (×1): not an answer: A verb, not a named method; it is at most a fragment of 'improved Euler'.
+- init_order=5 (×1): not an answer: A parameter assignment, not a method.
+- initial value problems (×1): not an answer: The problem class that solvers address, not a solver.
+- inline citations (×1): not an answer: A writing convention, not a method.
+- integer (×1): not an answer: A data type, not a method.
+- introducing (×1): not an answer: A verb, not a method.
+- linear combination (×1): not an answer: A mathematical operation, not a named method.
+- link (×1): not an answer: A generic word, not a method.
+- list of references (×1): not an answer: A page section label, not a method.
+- local truncation error (×1): not an answer: A concept describing solver error, not a named method.
+- max_order=10 (×1): not an answer: A parameter setting, not a named method.
+- mstep (×1): **to the Inbox** (judge unsure) as mstep (heisenbug): Not a method name I recognise; may be a parameter or function name.
+- ode23 –> BS3 (×1): **to the Inbox** as ode23 (Bogacki–Shampine BS3) (race): MATLAB's ode23 solver uses the Bogacki–Shampine 3(2) Runge–Kutta pair.
+- ode23t –> Trapezoid (×1): **to the Inbox** as ode23t (trapezoidal rule) (race): MATLAB's ode23t is an implicit solver based on the trapezoidal rule.
+- ode23tb –> TRBDF2 (×1): **to the Inbox** as ode23tb (TR-BDF2) (heisenbug): MATLAB's ode23tb is a stiff solver using the TR-BDF2 method.
+- one-step method (×1): not an answer: A category of methods, not a named instance.
+- ordinary differential equation (×1): not an answer: The problem type being solved, not a solver.
+- predictor-corrector (×1): not an answer: A general class of schemes, not a single named method.
+- premade tableau source code (×1): not an answer: A description of code, not a named method.
+- recurrence relation (×1): not an answer: A mathematical concept, not a named solver.
+- related reading (×1): not an answer: Page text, not a method.
+- res_8.txt (×1): not an answer: A file name, not a method.
+- rk23bs (×1): **to the Inbox** as Bogacki–Shampine 3(2) (RK23BS) (heisenbug): Identifier for the Bogacki–Shampine RK23 pair, as used in scipy's RK23 solver.
+- rk45ck (×1): **to the Inbox** as Cash–Karp 4(5) (heisenbug): The Cash–Karp embedded Runge–Kutta 4(5) method.
+- rk45dp6 (×1): **to the Inbox** (judge unsure) as rk45dp6 (heisenbug): Does not match a standard Dormand–Prince name I recognise; possibly a variant or typo.
+- rk45dp7 (×1): **to the Inbox** (judge unsure) as rk45dp7 (heisenbug): Does not match a standard Dormand–Prince name I recognise; possibly a variant or typo.
+- rk78dp (×1): **to the Inbox** (judge unsure) as rk78dp (heisenbug): Unclear whether this denotes a known 7(8) or 8th-order Runge–Kutta pair.
+- rkMethod (×1): **to the Inbox** as rkMethod (deSolve) (heisenbug): The rkMethod function in R's deSolve package defines Runge–Kutta methods.
+- rkMethod {deSolve} (×1): already added to the Inbox earlier in this run: The rkMethod function in R's deSolve package defines Runge–Kutta methods.
+- rk_79.txt (×1): not an answer: A file name, not a method.
+- rk_79e.txt (×1): not an answer: A file name, not a method.
+- rk_8.txt (×1): not an answer: A file name, not a method.
+- rk_methods.txt (×1): not an answer: A file name, not a method.
+- seqeunce_factor = 2 (×1): not an answer: A code-style assignment fragment, not a named ODE method.
+- sequence_factor = 2 (×1): not an answer: A code-style assignment fragment, not a named ODE method.
+- solution to be found (×1): not an answer: Page text, not a numerical method.
+- stiff equations (×1): not an answer: A class of problems, not a method for solving them.
+- symplectic integrator (×1): not an answer: A general class of integrators, not a single named method; specific ones like symplectic Euler would qualify.
+- text file (×1): not an answer: A file format, not a numerical method.
+- the CVODE manual (×1): not an answer: Documentation about a solver, not a solver or method.
+- the MATLAB documentation (×1): not an answer: Documentation, not a method.
+- the developer docs (×1): not an answer: Generic documentation, not a method.
+- the manual page on solver specification (×1): not an answer: This is a description of a documentation page, not a named ODE integration method.
+- thomas.petzoldt@tu-dresden.de (×1): not an answer: This is an email address, not a solver.
+- threading=false (×1): not an answer: This is a configuration setting, not a solver.
+- threading=true (×1): not an answer: This is a configuration setting, not a solver.
+- trapezoidal rule (×1): **to the Inbox** as Trapezoidal rule (leak): The implicit trapezoidal method is a one-step ODE integrator, also known as Crank-Nicolson when applied to diffusion problems.
+- triangular (×1): not an answer: This is a shape or matrix property, not an ODE solver.
+- truncation error (×1): not an answer: This is an error concept that describes solver accuracy, not a named method.
+- zero-stable (×1): not an answer: Zero-stability is a property of multistep methods, not a named solver.
+- « Discrete Solvers (×1): not an answer: This is breadcrumb navigation text from a documentation page, not a solver name.
+-  Edit on GitHub (×1): not an answer: This is a GitHub link label from web page UI, not a solver.

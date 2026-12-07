@@ -1,0 +1,61 @@
+{
+ "ABC": [
+  {
+   "source": "https://cr.yp.to/streamciphers/attacks.html",
+   "text": "ABC v1",
+   "via": "authority-finds.py (stream-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://cr.yp.to/streamciphers/attacks.html",
+   "text": "ABC v2",
+   "via": "authority-finds.py (stream-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://cr.yp.to/streamciphers/attacks.html",
+   "text": "ABC v3",
+   "via": "authority-finds.py (stream-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MAG": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TPy": [
+  {
+   "source": "https://cr.yp.to/streamciphers/attacks.html",
+   "text": "TPy limited to 2^64 bytes per key",
+   "via": "authority-finds.py (stream-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TPy6": [
+  {
+   "source": "https://cr.yp.to/streamciphers/attacks.html",
+   "text": "TPy6 limited to 2^64 bytes per key",
+   "via": "authority-finds.py (stream-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WG": [
+  {
+   "source": "https://cr.yp.to/streamciphers/attacks.html",
+   "text": "WG v1",
+   "via": "authority-finds.py (stream-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "self-shrinking generator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/ESTREAM",
+   "text": "self-shrinking",
+   "via": "authority-finds.py (stream-cipher.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

@@ -221,3 +221,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (22): WinSCP, Voyager, Pantheon Files, GWorkspace, Tux Commander, One Commander, Unreal Commander, Sunflower, Marta, broot, joshuto, xplr, clifm, fff, PC Tools, X-plore File Manager, Root Explorer, Cx File Explorer, FX File Explorer, MiXplorer, Material Files, OI File Manager.
+- Folded into an existing answer as an alias (2): PCManFM-Qt -> PCManFM, Magellan -> Lotus Magellan.
+- Rejected to design/inbox-rejected/file-manager.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

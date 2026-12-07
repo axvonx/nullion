@@ -1,0 +1,154 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## design-pattern · Name a design pattern
+- 10.1109/ICSE.1996.493406 · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- Alternative Classes with Different Interfaces · ×1
+- BGG · ×1
+- Behavioral Patterns Chain of Responsibility · ×1
+- C# · ×1
+- C++ · ×1
+- Change Bidirectional Association to Unidirectional · ×1
+- Change Preventers Divergent Change · ×1
+- Change Reference to Value · ×1
+- Change Unidirectional Association to Bidirectional · ×1
+- Change Value to Reference · ×1
+- Classification of patterns · ×1
+- Code Smells Bloaters Long Method · ×1
+- Composition over inheritance · ×1
+- Consolidate Conditional Expression · ×1
+- Consolidate Duplicate Conditional Fragments · ×1
+- Creational Patterns Factory Method · ×1
+- DSL · ×1
+- Dealing with Generalization · ×1
+- Dealing with Generalization Pull Up Field · ×1
+- Design Patterns What is a Pattern What's a design pattern? · ×1
+- Enterprise Integration Patterns · ×1
+- Event-based asynchronous · ×1
+- Incomplete Library Class · ×1
+- Interpreter implements a specialized language · ×1
+- Introduce Foreign Method · ×1
+- Introduce Local Extension · ×1
+- Introduce Parameter Object · ×1
+- Learn how and when to remove this message · ×1
+- Library of Congress Classification</span>"}]]}'>LC Class · ×1
+- MVC MVP · ×1
+- MVC4WPF · ×1
+- Model 2 · ×1
+- Moving Features between Objects · ×1
+- Moving Features between Objects Move Method · ×1
+- Object-Orientation Abusers · ×1
+- Object-Orientation Abusers Switch Statements · ×1
+- Online Computer Library Center number</span>"}]]}'>OCLC · ×1
+- Organizing Data Self Encapsulate Field · ×1
+- Other Smells Incomplete Library Class · ×1
+- PALLAS · ×1
+- PHP · ×1
+- Parallel Inheritance Hierarchies · ×1
+- Portland Pattern Repository · ×1
+- Presentation–abstraction–control · ×1
+- Prototype creates objects by cloning an existing object · ×1
+- Pull Up Constructor Body · ×1
+- Q126543992 · ×1
+- Q140403021 · ×1
+- Q140403193 · ×1
+- Q140404313 · ×1
+- RSS · ×1
+- Refactoring What is Refactoring Clean code · ×1
+- Refactoring.Guru · ×1
+- Refactorings Composing Methods Extract Method · ×1
+- Remove Assignments to Parameters · ×1
+- Replace Array with Object · ×1
+- Replace Conditional with Polymorphism · ×1
+- Replace Constructor with Factory Method · ×1
+- Replace Data Value with Object · ×1
+- Replace Delegation with Inheritance · ×1
+- Replace Error Code with Exception · ×1
+- Replace Exception with Test · ×1
+- Replace Inheritance with Delegation · ×1
+- Replace Magic Number with Symbolic Constant · ×1
+- Replace Method with Method Object · ×1
+- Replace Nested Conditional with Guard Clauses · ×1
+- Replace Parameter with Explicit Methods · ×1
+- Replace Parameter with Method Call · ×1
+- Replace Subclass with Fields · ×1
+- Replace Type Code with Class · ×1
+- Replace Type Code with State/Strategy · ×1
+- Replace Type Code with Subclasses · ×1
+- Separate Query from Modifier · ×1
+- Simplifying Conditional Expressions · ×1
+- Simplifying Conditional Expressions Decompose Conditional · ×1
+- Simplifying Method Calls · ×1
+- Simplifying Method Calls Rename Method · ×1
+- Software design patterns · ×1
+- Split Temporary Variable · ×1
+- Structural Patterns Adapter · ×1
+- What's a design pattern? · ×1
+- Why should I learn patterns? · ×1
+- Wikipedia's inclusion policy · ×1
+- aggregate · ×1
+- anti-pattern · ×1
+- architectural concept · ×1
+- aspect-oriented programming · ×1
+- behavioral design patterns · ×1
+- behavioral pattern · ×1
+- black-box · ×1
+- blackboard system · ×1
+- business model design · ×1
+- category · ×1
+- class inheritance · ×1
+- classes · ×1
+- code readability · ×1
+- componentization · ×1
+- components · ×1
+- computer science · ×1
+- computing platforms · ×1
+- concurrency pattern · ×1
+- concurrent processing · ×1
+- copied · ×1
+- copy-and-swap · ×1
+- creational pattern · ×1
+- detail · ×1
+- documented · ×1
+- doi · ×1
+- dynamic binding · ×1
+- editing the article · ×1
+- framework · ×1
+- functional programming · ×1
+- generic programming · ×1
+- generics · ×1
+- hexagonal · ×1
+- improve it · ×1
+- indirection · ×1
+- inheritance · ×1
+- interfaces · ×1
+- layout guidelines · ×1
+- loose coupling · ×1
+- looser coupling · ×1
+- mutual exclusion · ×1
+- object composition · ×1
+- object-oriented · ×1
+- object-oriented programming · ×1
+- objects · ×1
+- pattern languages · ×1
+- polymorphism · ×1
+- programmer · ×1
+- programming idiom · ×1
+- programming language · ×1
+- programming languages · ×1
+- relocating · ×1
+- reusable · ×1
+- runtime · ×1
+- scheduler · ×1
+- software · ×1
+- software design patterns · ×1
+- software engineering · ×1
+- spinning off · ×1
+- structural pattern · ×1
+- subclass · ×1
+- subclasses · ×1
+- tag · ×1
+- this link · ×1
+- vertical · ×1
+- white-box · ×1
+

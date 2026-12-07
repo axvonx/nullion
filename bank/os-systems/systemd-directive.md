@@ -517,12 +517,12 @@ id: systemd-directive · domain: os-systems · status: approved
 - KeepAlive (auto)
 - Tags (auto)
 - SmackLabelIPOut (auto)
+- MountImage (auto)
 
 ## Bit Flip
 - RemoveIPC
   note: It shares its name and mechanism with logind.conf's RemoveIPC=, which defaults to yes and destroys a user's System V IPC objects when that user logs out. That default silently deleted PostgreSQL's shared memory and crashed servers, and the PostgreSQL manual now documents it in a section titled 'systemd RemoveIPC'.
 
 ## Inbox
-- MountImage (suggested: heisenbug)
 - OOMRules (suggested: heisenbug)
 - RootDirectoryFileDescriptor (suggested: heisenbug)

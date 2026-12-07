@@ -67,3 +67,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/compiler-optimization.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:15 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Induction variable recognition and elimination, Block Placement.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler-optimization.md: 6.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 2/4; flagged (stayed in the Inbox): Aggressive Instruction Combining (Name of an LLVM pass (aggressive-instcombine), not a textbook transformation name; a pass/implementation name, out of scope. Alias of instruction combining at best.); rel-lookup-table-converter (An LLVM pass name (RelLookupTableConverter) with no textbook name; it converts lookup tables to relative form, which is a pass identifier, out per scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Internalize Global Symbols, MemCpyOpt.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/compiler-optimization.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

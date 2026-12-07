@@ -1,0 +1,1619 @@
+# Missed-guess triage: texture-compression-format.md (2026-12-07)
+
+## texture-compression-format · Name a texture compression format
+
+- $0 \dots (×1): not an answer: Math fragment, not a texture format.
+- $0 \dots 2^n-1$ (×1): not an answer: Math expression, not a texture format.
+- $\alpha$ (×1): not an answer: Math symbol, not a texture format.
+- $\alpha_1$ = 2.6 (×1): not an answer: Math parameter assignment, not a texture format.
+- $\alpha_2$ = 3.0 (×1): not an answer: Math parameter assignment, not a texture format.
+- $\gamma$ = 2.4 (×1): not an answer: Math parameter assignment, not a texture format.
+- $\leftarrow$ Fill direction (×1): not an answer: Diagram label, not a texture format.
+- ${ 4 \times \mathit{RED}_0 + \mathit{RED}_1 } \over 5$ (×1): not an answer: Block-interpolation formula from a spec, not a format name.
+- ${ 6 \times \mathit{RED}_0 + \mathit{RED}_1 } \over 7$ (×1): not an answer: Block-interpolation formula from a spec, not a format name.
+- ${ \mathit{RED}_0 + 4 \times \mathit{RED}_1 } \over 5$ (×1): not an answer: Block-interpolation formula from a spec, not a format name.
+- ${ \mathit{RED}_0 + 6 \times \mathit{RED}_1 } \over 7$ (×1): not an answer: Block-interpolation formula from a spec, not a format name.
+- -comp_level 0: (×1): not an answer: Command-line option fragment, not a texture format.
+- -comp_level 1: (×1): not an answer: Command-line option fragment, not a texture format.
+- 1. Introduction (×1): not an answer: Section heading from a document, not a format.
+- 10. Floating-point formats (×1): not an answer: Section heading from a document, not a format.
+- 10.1. 16-bit floating-point numbers (×1): not an answer: Section heading from a document, not a format.
+- 10.2. Unsigned 11-bit floating-point numbers (×1): not an answer: Section heading from a document, not a format.
+- 10.3. Unsigned 10-bit floating-point numbers (×1): not an answer: Section heading from a document, not a format.
+- 11. Example format descriptors (×1): not an answer: Section heading from a document, not a format.
+- 12. Introduction to color conversions (×1): not an answer: Section heading from a document, not a format.
+- 12.1. Color space composition (×1): not an answer: Section heading from a document, not a format.
+- 12.2. Operations in a color conversion (×1): not an answer: Section heading from a document, not a format.
+- 12.3. Example chroma reconstruction results (×1): not an answer: Section heading from a document, not a format.
+- 13. Transfer functions (×1): not an answer: Section heading from a document, not a format.
+- 13.1. About transfer functions (×1): not an answer: Section heading from a document, not a format.
+- 13.10. Legacy PAL 625-line EOTF (×1): not an answer: Colour-science transfer function, not a texture compression format.
+- 13.11. ST240/SMPTE240M transfer functions (×1): not an answer: Video transfer function standard, not a texture compression format.
+- 13.12. Adobe RGB (×1): not an answer: Colour space, not a texture compression format.
+- 13.13. Sony S-Log transfer functions (×1): not an answer: Camera log transfer function, not a texture compression format.
+- 13.14. Sony S-Log2 transfer functions (×1): not an answer: Camera log transfer function, not a texture compression format.
+- 13.15. ACEScc transfer function (×1): not an answer: Colour encoding transfer function, not a texture compression format.
+- 13.16. ACEScct transfer function (×1): not an answer: Colour encoding transfer function, not a texture compression format.
+- 13.2. ITU transfer functions (×1): not an answer: Broadcast transfer functions, not a texture compression format.
+- 13.3. sRGB transfer functions (×1): not an answer: Colour transfer function, not a texture compression format.
+- 13.4. BT.1886 transfer functions (×1): not an answer: Display transfer function standard, not a texture compression format.
+- 13.5. BT.2100 HLG transfer functions (×1): not an answer: HDR transfer function, not a texture compression format.
+- 13.6. BT.2100 PQ transfer functions (×1): not an answer: HDR transfer function, not a texture compression format.
+- 13.7. DCI P3 transfer functions (×1): not an answer: Cinema colour transfer function, not a texture compression format.
+- 13.8. Legacy NTSC transfer functions (×1): not an answer: Legacy video transfer function, not a texture compression format.
+- 13.9. Legacy PAL OETF (×1): not an answer: Legacy video transfer function, not a texture compression format.
+- 14. Color primaries (×1): not an answer: Colour science concept heading, not a texture compression format.
+- 14.1. BT.709 color primaries (×1): not an answer: Colour primaries standard, not a texture compression format.
+- 14.10. Adobe RGB (×1): not an answer: Colour space, not a texture compression format.
+- 14.11. BT.709/BT.601 625-line primary conversion example (×1): not an answer: Worked colour conversion example, not a texture compression format.
+- 14.12. BT.709/BT.2020 primary conversion example (×1): not an answer: Worked colour conversion example, not a texture compression format.
+- 14.2. BT.601 625-line color primaries (×1): not an answer: Colour primaries standard, not a texture compression format.
+- 14.3. BT.601 525-line color primaries (×1): not an answer: Colour primaries standard, not a texture compression format.
+- 14.4. BT.2020 color primaries (×1): not an answer: Colour primaries standard, not a texture compression format.
+- 14.5. NTSC 1953 color primaries (×1): not an answer: Colour primaries standard, not a texture compression format.
+- 14.6. PAL 525-line analog color primaries (×1): not an answer: Colour primaries standard, not a texture compression format.
+- 14.7. ACES color primaries (×1): not an answer: A colour primaries specification, not a texture compression format.
+- 14.8. ACEScc color primaries (×1): not an answer: A colour primaries specification, not a texture compression format.
+- 14.9. Display P3 color primaries (×1): not an answer: A colour primaries specification, not a texture compression format.
+- 15. Color models (×1): not an answer: A section heading for colour models, not a texture compression format.
+- 15.1. Y′C B C R color model (×1): not an answer: A colour model, not a texture compression format.
+- 15.2. Y′ C C′ BC C′ CR constant luminance color model (×1): not an answer: A colour model, not a texture compression format.
+- 15.3. IC T C P constant intensity color model (×1): not an answer: A colour model, not a texture compression format.
+- 16-bit floating point (×1): not an answer: A numeric data format, not a texture compression format.
+- 16. Quantization schemes (×1): not an answer: A section heading on quantization, not a texture compression format.
+- 16.1. “Narrow range” encoding (×1): not an answer: A quantization encoding range, not a texture compression format.
+- 16.2. “Full range” encoding (×1): not an answer: A quantization encoding range, not a texture compression format.
+- 16.3. Legacy “full range” encoding (×1): not an answer: A quantization encoding range, not a texture compression format.
+- 16.4. Combined dequantization and Y′C B C R (×1): not an answer: A colour and quantization process, not a texture compression format.
+- 17. Compressed Texture Image Formats (×1): not an answer: A generic section heading, not a named texture compression format.
+- 17.1. Terminology (×1): not an answer: A glossary heading, not a texture compression format.
+- 18. S3TC Compressed Texture Image Formats (×1): the model's name 'S3TC' is already in the bank: S3TC is the named block compression family (DXT1 to DXT5) used by GPUs.
+- 18.1. BC1 with no alpha (×1): **to the Inbox** as BC1 with no alpha (npe): BC1 (DXT1) without alpha is a named block texture compression format.
+- 18.2. BC1 with alpha (×1): **to the Inbox** as BC1 with alpha (npe): BC1 (DXT1) with 1-bit alpha is a named block texture compression format.
+- 18.3. BC2 (×1): the model's name 'BC2' is already in the bank: BC2 (DXT3) is a named block texture compression format.
+- 18.4. BC3 (×1): the model's name 'BC3' is already in the bank: BC3 (DXT5) is a named block texture compression format.
+- 19. RGTC Compressed Texture Image Formats (×1): the model's name 'RGTC' is already in the bank: RGTC (Red-Green Texture Compression) is a named texture compression family.
+- 19.1. BC4 unsigned (×1): **to the Inbox** as BC4 unsigned (race): BC4 unsigned is a named single-channel block texture compression format.
+- 19.2. BC4 signed (×1): **to the Inbox** as BC4 signed (race): BC4 signed is a named single-channel block texture compression format.
+- 19.3. BC5 unsigned (×1): **to the Inbox** as BC5 unsigned (race): BC5 unsigned is a named two-channel block texture compression format.
+- 19.4. BC5 signed (×1): **to the Inbox** as BC5 signed (race): BC5 signed is a named two-channel block texture compression format.
+- 2. Formats and texel access (×1): not an answer: This is a section heading from a spec, not a texture compression format.
+- 2.1. 1-D texel addressing (×1): not an answer: This is a spec section about texel addressing, not a compression format.
+- 2.2. Simple 2-D texel addressing (×1): not an answer: This is a spec section about texel addressing, not a compression format.
+- 2.3. More complex 2-D texel addressing (×1): not an answer: This is a spec section about texel addressing, not a compression format.
+- 2.4. 3-dimensional texel addressing (×1): not an answer: This is a spec section about texel addressing, not a compression format.
+- 2.5. Downsampled channels (×1): not an answer: This is a spec section title, not a compression format.
+- 20. BPTC Compressed Texture Image Formats (×1): not an answer: This is a spec section heading for a format family, not a single named format.
+- 20.1. BC7 (×1): the model's name 'BC7' is already in the bank: BC7 (BPTC) is a named block compression format used by GPUs and game engines.
+- 20.2. BC6H (×1): the model's name 'BC6H' is already in the bank: BC6H is a named HDR block compression format in the BPTC family.
+- 21. ETC1 Compressed Texture Image Formats (×1): not an answer: This is a spec section heading, not a single named format.
+- 21.1. ETC1S (×1): the model's name 'ETC1S' is already in the bank: ETC1S is a named transcodable format used by Basis Universal.
+- 22. ETC2 Compressed Texture Image Formats (×1): not an answer: This is a spec section heading, not a single named format.
+- 22.1. Format RGB ETC2 (×1): **to the Inbox** as RGB ETC2 (leak): RGB ETC2 is a named texture format in the OpenGL and Vulkan specs.
+- 22.2. Format RGB ETC2 with sRGB encoding (×1): **to the Inbox** as sRGB RGB ETC2 (race): This is the sRGB-encoded variant of RGB ETC2, a named format in the OpenGL spec.
+- 22.3. Format RGBA ETC2 (×1): **to the Inbox** as RGBA ETC2 (leak): RGBA ETC2 is a named texture format in the OpenGL and Vulkan specs.
+- 22.4. Format RGBA ETC2 with sRGB encoding (×1): **to the Inbox** as sRGB RGBA ETC2 (race): This is the sRGB-encoded variant of RGBA ETC2, a named format in the OpenGL spec.
+- 22.5. Format Unsigned R11 EAC (×1): **to the Inbox** as Unsigned R11 EAC (heisenbug): Unsigned R11 EAC is a named EAC format in the OpenGL ES spec.
+- 22.6. Format Unsigned RG11 EAC (×1): **to the Inbox** as Unsigned RG11 EAC (heisenbug): Unsigned RG11 EAC is a named EAC format in the OpenGL ES spec.
+- 22.7. Format Signed R11 EAC (×1): **to the Inbox** as Signed R11 EAC (heisenbug): Signed R11 EAC is a named EAC format in the OpenGL ES spec.
+- 22.8. Format Signed RG11 EAC (×1): **to the Inbox** as Signed RG11 EAC (heisenbug): Signed RG11 EAC is a named EAC format in the OpenGL ES spec.
+- 22.9. Format RGB ETC2 with punchthrough alpha (×1): **to the Inbox** as RGB ETC2 with punchthrough alpha (heisenbug): This is the punchthrough-alpha ETC2 format, a named format in the OpenGL ES spec.
+- 23. ASTC Compressed Texture Image Formats (×1): not an answer: This is a spec section heading, not a single named format.
+- 23.1. What is ASTC? (×1): not an answer: This is a question from spec text, not a compression format.
+- 23.10. Block Mode (×1): not an answer: This is an ASTC spec section about block encoding, not a format name.
+- 23.11. Color Endpoint Mode (×1): not an answer: This is an ASTC spec section about endpoint encoding, not a format name.
+- 23.12. Integer Sequence Encoding (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.13. Endpoint Unquantization (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.14. Endpoint Interpretation (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.15. Weight Decoding (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.16. Weight Unquantization (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.17. Weight Infill (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.18. Weight Application (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.19. Dual-Plane Decoding (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.2. Design Goals (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.20. Partition Pattern Generation (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.21. Data Size Determination (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.22. Void-Extent Blocks (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.23. Illegal Encodings (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.24. LDR Profile Support (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.25. HDR Profile Support (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.3. Basic Concepts (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.4. Block Encoding (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.5. sRGB (×1): not an answer: Section heading from the ASTC specification; sRGB is a colour space, not a texture format.
+- 23.6. Configuration Summary (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.7. Decode Procedure (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.8. Block Determination and Bit Rates (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 23.9. Block Layout (×1): not an answer: Section heading from the ASTC specification, not a format name.
+- 24. PVRTC Compressed Texture Image Formats (×1): not an answer: Chapter heading from the PVRTC documentation, not a format name.
+- 24.1. PVRTC Overview (×1): not an answer: Section heading from the PVRTC documentation, not a format name.
+- 24.2. Format PVRTC1 4bpp (×1): not an answer: Numbered section heading from the PVRTC documentation, not a bare format name.
+- 24.3. Format PVRTC1 2bpp (×1): not an answer: Section-numbered heading pasted from a spec document, which is page text rather than a format name.
+- 24.4. Format PVRTC2 4bpp (×1): not an answer: Section-numbered heading pasted from a spec document, which is page text rather than a format name.
+- 24.5. Format PVRTC2 2bpp (×1): not an answer: Section-numbered heading pasted from a spec document, which is page text rather than a format name.
+- 25. Universal ASTC Compressed Texture Images (×1): not an answer: Chapter title pasted from a spec document, which is page text rather than a format name.
+- 25.1. Introduction (×1): not an answer: Section heading from a spec document, which is page text.
+- 25.2. Bitstream format (×1): not an answer: Section heading from a spec document, which is page text.
+- 25.3. Mode Index (×1): not an answer: Section heading from a spec document, which is page text.
+- 25.4. Solid color blocks (×1): not an answer: Section heading from a spec document, which is page text.
+- 25.5. Interpolated blocks (×1): not an answer: Section heading from a spec document, which is page text.
+- 25.6. UASTC mode encoding summary (×1): not an answer: Section heading from a spec document, which is page text.
+- 25.7. Decoding process (×1): not an answer: Section heading from a spec document, which is page text.
+- 25.8. Transcoding UASTC blocks to other compressed formats (×1): not an answer: Section heading from a spec document, which is page text.
+- 26. External references (×1): not an answer: Section heading from a spec document, which is page text.
+- 27. Contributors (×1): not an answer: Section heading from a spec document, which is page text.
+- 2D game development (×1): not an answer: A broad field of game development, not a texture compression format.
+- 2D texture arrays (×1): not an answer: A texture resource layout concept, not a compression format.
+- 2D textures only (×1): not an answer: A restriction phrase, not a compression format.
+- 2D void-extent blocks must be supported (×1): not an answer: A requirement sentence from a spec, not a format name.
+- 3. The Khronos Data Format Descriptor overview (×1): not an answer: Section heading from a spec document, which is page text.
+- 3.1. Texel blocks in the Khronos Data Format Descriptor (×1): not an answer: Section heading from a spec document, which is page text.
+- 3.2. Planes in the Khronos Data Format Specification (×1): not an answer: Section heading from a spec document, which is page text.
+- 3.3. Bit pattern interpretation and samples (×1): not an answer: Section heading from a spec document, which is page text.
+- 3.4. Canonical representation (×1): not an answer: Section heading from a spec document, which is page text.
+- 3.5. Related concepts outside the “format (×1): not an answer: Truncated section heading from a spec document, which is page text.
+- 3.6. Translation to API-specific representations (×1): not an answer: Section heading from a spec document, which is page text.
+- 3D display (×1): not an answer: A display technology, not a texture compression format.
+- 3D models (×1): not an answer: Geometry assets, not a texture compression format.
+- 3D textures (×1): not an answer: A general texture type (volume textures), not a compression format.
+- 3f0c27ea3612f9ace3f5ebc0aabe432353de84b6 (×1): not an answer: A git commit hash, not a format name.
+- 4. Khronos Data Format Descriptor (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 4.1. Descriptor block (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5. Khronos Basic Data Format Descriptor Block (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5.1. vendorId (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.10. texelBlockDimension[0..3] (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.11. bytesPlane[0..7] (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.12. Sample information (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5.13. Sample bitOffset (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.14. Sample bitLength (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.15. Sample channelType (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.16. samplePosition[0..3] (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.17. sampleLower and sampleUpper (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.18. Paletted formats (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5.19. Unsized formats (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5.2. descriptorType (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.20. Non-standard floating point formats (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5.21. C99 struct mapping (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5.3. versionNumber (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.4. descriptorBlockSize (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.5. colorModel (×1): not an answer: A field heading from the Khronos Data Format Specification, not a compression format.
+- 5.6. colorModel for compressed formats (×1): not an answer: A section heading from the Khronos Data Format Specification, not a compression format.
+- 5.7. colorPrimaries (×1): not an answer: Section heading from the Khronos Data Format spec, not a texture format.
+- 5.8. transferFunction (×1): not an answer: Section heading from the Khronos Data Format spec, not a texture format.
+- 5.9. flags (×1): not an answer: Section heading from the Khronos Data Format spec, not a texture format.
+- 6. Extension for more complex formats (×1): not an answer: Section heading from a specification, not a format name.
+- 7. Additional planes descriptor block (×1): not an answer: Section heading from a specification, not a format name.
+- 766627a43e234b6faa088fda518adf46dc525914 (×1): not an answer: A commit hash, not a texture format.
+- 8-bit data stored as individual bit planes (×1): not an answer: A description of a data layout, not a named format.
+- 8. Additional dimensions descriptor block (×1): not an answer: Section heading from a specification, not a format name.
+- 9. Frequently Asked Questions (×1): not an answer: A document section heading, not a format.
+- 9.3. Why have a descriptive format? (×1): not an answer: A FAQ question from a specification, not a format.
+- 9.4. Why describe this standard within Khronos? (×1): not an answer: A FAQ question from a specification, not a format.
+- 9.7. Can this descriptor be used for text content? (×1): not an answer: A FAQ question from a specification, not a format.
+- A 2 A 1 A 0 becomes A 2 A 1 A 0 0 (×1): not an answer: A bit-shifting example, not a format.
+- A 2×2×2×2 4-D texel block in a linear layout (×1): not an answer: A description of a block layout, not a named format.
+- A Method for Load-Time Conversion of DXTC Assets to ATC (×1): not an answer: A paper title about conversion, not a texture format.
+- A buffer of simple type (×1): not an answer: A generic description, not a named format.
+- A-law (×1): not an answer: An audio companding standard, not a texture format.
+- ALPHA_STRAIGHT (×1): not an answer: An alpha-mode enum flag, not a texture compression format.
+- API Boilerplate (×1): not an answer: A generic code term, not a texture format.
+- ASTC Endpoint Unquantization (×1): not an answer: A decoding step within ASTC, not a separate format.
+- ASTC Partition Index (×1): not an answer: A field within ASTC blocks, not a separate format.
+- ASTC Weights Unquantization (×1): not an answer: A decoding step within ASTC, not a separate format.
+- ASTC block footprint note (×1): not an answer: A documentation note about ASTC, not a format name.
+- ASTC block format (×1): the model's name 'ASTC' is already in the bank: Refers to ASTC (Adaptive Scalable Texture Compression), a real GPU texture format, and is common among game developers.
+- ASTC multi-point part and quint decode typo fixes (×1): not an answer: A changelog or commit description, not a format name.
+- Academy Color Encoding System (×1): not an answer: ACES is a color management standard, not a texture compression format.
+- Academy S-2016-001 (×1): not an answer: This is an ACES standard document number, not a texture format.
+- Acceleration Structures (×1): not an answer: Acceleration structures are ray tracing data structures, not texture formats.
+- Accessibility (×1): not an answer: This is a general concept, not a texture compression format.
+- Achromatic colors (×1): not an answer: This describes colors without hue, not a texture compression format.
+- Adaptive (×1): not an answer: This is an adjective, not a named texture compression format.
+- Adaptive coding (×1): not an answer: This is a generic coding technique, not a named texture format.
+- Added KHR_DF_SAMPLE_DATATYPE_LINEAR (×1): not an answer: This is a changelog line from the Khronos Data Format spec, not a format name.
+- Added clarification (×1): not an answer: This is changelog text, not a texture format.
+- Added color conversion formulae and extra options (×1): not an answer: This is changelog text, not a texture format.
+- Added definitions of compressed texture formats (×1): not an answer: This is changelog text describing formats, not a format name.
+- Added definitions of floating point formats (×1): not an answer: This is changelog text, not a texture format.
+- Additional Capabilities (×1): not an answer: This is a generic phrase, not a texture format.
+- Additional resources: (×1): not an answer: This is a page heading, not a texture format.
+- Adobe RGB (×1): not an answer: Adobe RGB is a color space, not a texture compression format.
+- All endpoint modes must be supported (×1): not an answer: This is specification text, not a format name.
+- All pixel indices 4 (×1): not an answer: This is specification text, not a format name.
+- Alpha 8 (×1): not an answer: A8 is an uncompressed single-channel alpha pixel format, not a compression format.
+- Alpha value (×1): not an answer: This is a general concept, not a texture compression format.
+- Analog 525-line PAL systems (×1): not an answer: This is a broadcast video system description, not a texture format.
+- Android drawElements Quality Program (×1): not an answer: This is a GPU conformance test suite, not a texture compression format.
+- Animation (×1): not an answer: This is a general concept, not a texture compression format.
+- Arithmetic (×1): not an answer: This is a general concept; arithmetic coding is not a texture format.
+- Assets and media (×1): not an answer: This is a general category, not a texture format.
+- Audio (×1): not an answer: This is a general category, not a texture format.
+- BASISD_SUPPORT_ASTC (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_ASTC_HIGHER_OPAQUE_QUALITY (×1): not an answer: A Basis Universal compile-time option macro, not a texture format.
+- BASISD_SUPPORT_ATC (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_BC7 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_BC7_MODE5 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_DXT1 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_DXT5A (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_ETC2_EAC_A8 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_ETC2_EAC_RG11 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_FXT1 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_PVRTC1 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_PVRTC2 (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BASISD_SUPPORT_UASTC (×1): not an answer: A Basis Universal compile-time support macro, not a texture format.
+- BC1 code (×1): not an answer: Not a format name; it is a phrase about BC1 rather than a named format.
+- BC7 Mode (×1): not an answer: A sub-mode within the BC7 format, not a format itself.
+- BC7 modes (×1): not an answer: Sub-modes within the BC7 format, not a format itself.
+- BC7 partition index (×1): not an answer: A field in BC7 block encoding, not a format.
+- BC7 subset order (×1): not an answer: An internal ordering detail of BC7 blocks, not a format.
+- BC7 weight (×1): not an answer: An interpolation weight within BC7 blocks, not a format.
+- BT.2020 BT.2100 (×1): not an answer: ITU colour standards for HDR video, not texture compression formats.
+- BT.2020 OETF (×1): not an answer: An ITU video transfer function, not a texture compression format.
+- BT.2020 color primaries (×1): not an answer: An ITU colour-gamut definition, not a texture compression format.
+- BT.2100 HLG (×1): not an answer: An ITU HDR transfer curve, not a texture compression format.
+- BT.2100-2 (×1): not an answer: An ITU HDR video recommendation, not a texture compression format.
+- BT.470-6 (×1): not an answer: An ITU analogue television recommendation, not a texture compression format.
+- BT.472-6 (×1): not an answer: An ITU broadcast standard for analogue television, not a texture format.
+- BT.601 525-line (×1): not an answer: A video colour and encoding standard, not a texture compression format.
+- BT.601 625-line (×1): not an answer: A video colour and encoding standard, not a texture compression format.
+- BT.601 EBU color primaries (×1): not an answer: A colour primaries specification for video, not a texture compression format.
+- BT.601 SMPTE color primaries (×1): not an answer: A colour primaries specification for video, not a texture compression format.
+- BT.709 color primaries (×1): not an answer: A colour primaries specification for HDTV, not a texture compression format.
+- BT.709 sRGB (×1): not an answer: A colour space reference for display, not a texture compression format.
+- BT.709 sRGB sYCC (×1): not an answer: A colour space reference for display, not a texture compression format.
+- Back to top (×1): not an answer: Page navigation text, not a texture format.
+- Base codeword 255 (×1): not an answer: A codeword value inside block encodings, not a named format.
+- Base codeword Copy from A UASTC field (×1): not an answer: A field description within UASTC encoding, not a named format.
+- Base color 1 B (×1): not an answer: A bit-field or channel label within a block encoding, not a named format.
+- Base color 1 R (×1): not an answer: A bit-field or channel label within a block encoding, not a named format.
+- Base color B (×1): not an answer: A bit-field or channel label within a block encoding, not a named format.
+- Base color R (×1): not an answer: A bit-field or channel label within a block encoding, not a named format.
+- Basic descriptor block (×1): not an answer: A header structure in the Khronos Data Format Descriptor, not a texture format.
+- Best practice guides (×1): not an answer: Documentation, not a texture format.
+- BinomialLLC (×1): not an answer: The company behind Basis Universal, not a texture format itself.
+- Bit mask of value (×1): not an answer: A generic bit-manipulation phrase, not a named format.
+- Bit rate (×1): not an answer: A generic measurement term, not a named format.
+- Bit rate ABR (×1): not an answer: Average bit rate is a generic encoding mode, not a texture compression format.
+- Bits 31-0 (×1): not an answer: A bit-range notation, not a named format.
+- Bits 63-32 (×1): not an answer: A bit-range notation, not a named format.
+- Bits 64..32 (×1): not an answer: A bit-range notation, not a named format.
+- Bits per texel block (×1): not an answer: A generic description of block storage density, not a named format.
+- Bits per… (×1): not an answer: A fragment of text describing bit rates, not a texture compression format.
+- Bitstream format (×1): not an answer: A generic term for encoded data, not a named texture format.
+- Block Footprint (×1): not an answer: A property of block-based codecs (such as the ASTC block size), not a named format.
+- Block color A component 15..0 (×1): not an answer: A field description from a format spec, not a named format.
+- Block color B component 15..0 (×1): not an answer: A field description from a format spec, not a named format.
+- Block color G component 15..0 (×1): not an answer: A field description from a format spec, not a named format.
+- Block color R component 15..0 (×1): not an answer: A field description from a format spec, not a named format.
+- Block dimension (×1): not an answer: A generic property of block compression, not a named format.
+- Block footprint size (×1): not an answer: A generic property of block compression, not a named format.
+- Bradford color adaptation transform (×1): not an answer: A colour science transform with no connection to texture compression.
+- Brotli (×1): not an answer: A general-purpose lossless compression algorithm, not a texture compression format.
+- Building and publishing (×1): not an answer: A generic phrase about software delivery, not a texture format.
+- C B (×1): not an answer: Fragment of a colour-component label, not a texture format.
+- C R (×1): not an answer: Fragment of a colour-component label, not a texture format.
+- CIE 1931 (×1): not an answer: A colour standard (the CIE 1931 colour space), not a texture compression format.
+- CIE 1931 XYZ (×1): not an answer: A colour space, not a texture compression format.
+- CIE 1931 XYZ color space (×1): not an answer: A colour space, not a texture compression format.
+- CIE 1931 xyY (×1): not an answer: A colour space, not a texture compression format.
+- CMakeLists.txt (×1): not an answer: A build configuration file, not a texture format.
+- Cameras (×1): not an answer: A generic noun unrelated to texture compression.
+- Canonical (×1): not an answer: A generic adjective, not a texture format.
+- Careers (×1): not an answer: A website page label, not a texture format.
+- Chain code (×1): not an answer: A contour-encoding method from image analysis, not a texture compression format.
+- Channel number (×1): not an answer: A generic term, not a named texture format.
+- Channel ordering standardized (×1): not an answer: A descriptive phrase, not a named texture format.
+- Channel rearrangement (×1): not an answer: A channel-swizzle operation, not a texture compression format.
+- Choose a GPU texture format by platform (×1): not an answer: A how-to phrase or page heading, not a named format.
+- Clarification and typography (×1): not an answer: Page text, not a texture format.
+- Clarifications for 1.0 release (×1): not an answer: Page text or release note, not a texture format.
+- Clarified KHR_DF_SAMPLE_DATATYPE_LINEAR (×1): not an answer: A Khronos Data Format flag name, not a texture compression format.
+- Clear Commands (×1): not an answer: A graphics API command concept, not a texture format.
+- Cluster Culling Shading (×1): not an answer: A rendering technique phrase, not a texture format.
+- Codec (×1): not an answer: A generic term for coder-decoder, not a specific texture format.
+- Codec parts (×1): not an answer: Not a named texture format.
+- Color A (×1): not an answer: A vague label, not a texture format.
+- Color B (×1): not an answer: A vague label, not a texture format.
+- Color and High Dynamic Range (×1): not an answer: A general imaging topic, not a texture format.
+- Color endpoint data (×1): not an answer: A component of block-compressed data, not a named format.
+- Color endpoint modes (×1): not an answer: A component of block-compressed data, not a named format.
+- Color models (×1): not an answer: A general colour concept, not a texture format.
+- Color primaries (×1): not an answer: A colour science concept, not a texture format.
+- Color space (×1): not an answer: A general colour concept, not a texture format.
+- Command Buffers (×1): not an answer: A GPU API concept, not a texture format.
+- Community (×1): not an answer: Not a texture format.
+- Companding (×1): not an answer: A signal-processing technique, not a texture format.
+- Compensation (×1): not an answer: A generic word, not a texture format.
+- Compressed Image Formats (×1): not an answer: A generic category, not a specific texture format.
+- Compressed triangle data (×1): not an answer: Geometry data, not a texture format.
+- Compressonator (×1): not an answer: AMD's texture compression tool, not a texture format.
+- Concepts (×1): not an answer: Page text, not a texture format.
+- Convolution (×1): not an answer: A signal-processing operation, not a texture compression format.
+- Cookies (×1): not an answer: Web browser data, not a texture format.
+- Copy Commands (×1): not an answer: GPU command-buffer operations such as vkCmdCopy, not a compression format.
+- Core Revisions (×1): not an answer: Version history of an API or spec, not a texture format.
+- CppProperties.json (×1): not an answer: A Visual Studio configuration file, not a texture format.
+- Credits (×1): not an answer: Not a texture compression format.
+- Cubemaps (×1): not an answer: A texture layout (six-face environment map), not a compression format.
+- Custom shaders (×1): not an answer: Shader programs, not a texture format.
+- Custom textures (×1): not an answer: Generic phrase, not a named compression format.
+- D P (×1): not an answer: Not a recognisable texture compression format name.
+- DCI P3 (×1): not an answer: A display colour gamut standard, not a texture compression format.
+- DPCM ADPCM (×1): not an answer: Audio coding schemes, not texture formats.
+- Data format descriptor (×1): not an answer: Khronos DFD metadata describing a format, not a compression format itself.
+- Data format descriptor Descriptor block 1 (×1): not an answer: A section of the Khronos DFD spec, not a compression format.
+- Data graphs (×1): not an answer: A Vulkan graph-processing concept, not a texture format.
+- Data specific to the extension follows (×1): not an answer: Spec or header text, not a texture format.
+- Daubechies (×1): not an answer: A family of wavelets, not a named texture compression format.
+- Debugging (×1): not an answer: A general activity, not a texture format.
+- Decode mode (×1): not an answer: Refers to the ASTC decode-mode extension setting, not a format.
+- Decoding from a HDR endpoint results in the error color (×1): not an answer: Spec text from the ASTC documentation, not a format name.
+- Deferred Host Operations (×1): not an answer: A Vulkan extension, not a texture format.
+- Defined in (×1): not an answer: Documentation phrase, not a texture format.
+- Deflate (×1): not an answer: A general-purpose lossless compression algorithm, not a texture format.
+- Delta (×1): not an answer: Too generic; not a named texture compression format.
+- Descriptor Buffers (×1): not an answer: A Vulkan extension, not a texture format.
+- Descriptor Heaps (×1): not an answer: A DirectX 12 resource-binding concept, not a texture compression format.
+- Descriptor Sets (×1): not an answer: A Vulkan resource-binding concept, not a texture compression format.
+- Descriptor block (×1): not an answer: A generic term for a GPU descriptor structure, not a named compression format.
+- Descriptor block 2 (×1): not an answer: A generic GPU descriptor term with a numeral, not a named compression format.
+- Descriptor body (×1): not an answer: Not a named texture compression format.
+- Developer Forum (×1): not an answer: A website or community forum, not a texture format.
+- Device-Generated Commands (×1): not an answer: A GPU command feature in DirectX and Vulkan, not a texture format.
+- Devices and Queues (×1): not an answer: A GPU API concept heading, not a texture format.
+- Dictionary (×1): not an answer: A general data structure term, not a texture compression format.
+- DirectX YUV (×1): not an answer: A family of DXGI pixel formats, not a named block or transcodable texture compression format.
+- Dispatching Commands (×1): not an answer: A GPU command operation, not a texture format.
+- Display P3 (×1): not an answer: A colour space, not a texture compression format.
+- Display P3 color space (×1): not an answer: A colour space, not a texture compression format.
+- Distance index (×1): not an answer: Not a named texture compression format.
+- Do Not Sell or Share My Personal Information (×1): not an answer: Privacy-page link text, not a texture format.
+- Documentation (×1): not an answer: Generic page text, not a texture format.
+- Documentation Terms of Use (×1): not an answer: Legal page text, not a texture format.
+- Download Unity (×1): not an answer: Website call-to-action text, not a texture format.
+- Drawing Commands (×1): not an answer: A generic GPU draw-command term, not a texture format.
+- Dual-weight mode is enabled for a block with 4 partitions (×1): not an answer: A descriptive sentence about an ASTC block mode, not a named format.
+- Dynamic range (×1): not an answer: An image property, not a texture compression format.
+- E R0 7..0 (×1): not an answer: A bit-range register label, not a texture compression format.
+- E R1 7..0 (×1): not an answer: A bit-range register label, not a texture compression format.
+- E R2 7..0 (×1): not an answer: A bit-range register label, not a texture compression format.
+- E R3 7..0 (×1): not an answer: A bit-range register label, not a texture compression format.
+- E R4 7..0 (×1): not an answer: A bit-layout label from a spec, not a texture format.
+- E R5 7..0 (×1): not an answer: A bit-layout label from a spec, not a texture format.
+- E4M3FNUZ (×1): not an answer: An 8-bit floating-point number format, not a texture compression format.
+- E5M2FNUZ (×1): not an answer: An 8-bit floating-point number format, not a texture compression format.
+- EOTF -1 (×1): not an answer: Electro-optical transfer function terminology, not a texture format.
+- ETC1 with A8 (×1): not an answer: A descriptive phrase about alpha handling, not a named format.
+- ETC1D Color mode (×1): not an answer: Descriptive page text about a mode, not a named format.
+- ETC1F Flip bit (×1): not an answer: Describes a header bit in ETC1 blocks, not a named format.
+- ETC1S Pixel index value to use for all 16 pixels (×1): not an answer: ETC1S is a real format, but this is page text describing one of its details.
+- ETC2 legibility and table typo fix (×1): not an answer: Looks like a commit or document note, not a format name.
+- ETC2T Table index (×1): not an answer: Describes a table index; ETC2T is a mode of ETC2, not a standalone format.
+- ETCI0 Table codeword 1 (×1): not an answer: Describes a codeword field, not a named format.
+- ETCI1 Table codeword 2 (×1): not an answer: Describes a codeword field, not a named format.
+- EXT_texture_compression_s3tc (×1): **to the Inbox** (judge unsure) as EXT_texture_compression_s3tc (race): A real OpenGL extension exposing S3TC/DXT formats, but it names an extension rather than a format itself.
+- EXT_texture_norm16 (×1): not an answer: A real OpenGL extension for 16-bit normalized textures, not a compression format.
+- Email Developer Support (×1): not an answer: An ordinary phrase, not a texture format.
+- Endpoint decoding precision (×1): not an answer: A descriptive phrase about decoding, not a named format.
+- Entropy (×1): not an answer: A general concept, not a texture compression format.
+- Enumerant (×1): not an answer: An API term for a named constant, not a texture format.
+- Equation 1 (×1): not an answer: Page text referencing an equation, not a format.
+- Equation 10 (×1): not an answer: Page text referencing an equation, not a format.
+- Equation 11 (×1): not an answer: Page text referencing an equation, not a format.
+- Equation 12 (×1): not an answer: Page text referencing an equation, not a format.
+- Equation 2 (×1): not an answer: Page text referencing an equation, not a format.
+- Equation 3 (×1): not an answer: Page text referencing an equation, not a format.
+- Equation 4 (×1): not an answer: A page or document label, not a texture compression format.
+- Equation 5 (×1): not an answer: A page or document label, not a texture compression format.
+- Equation 6 (×1): not an answer: A page or document label, not a texture compression format.
+- Equation 7 (×1): not an answer: A page or document label, not a texture compression format.
+- Equation 8 (×1): not an answer: A page or document label, not a texture compression format.
+- Equation 9 (×1): not an answer: A page or document label, not a texture compression format.
+- Estimation (×1): not an answer: A generic word, not a texture compression format.
+- Examples of Using the PVRTexTool Library (×1): not an answer: A documentation section title, not a format.
+- Except on Android devices with Imagination PowerVR GPUs (×1): not an answer: A sentence fragment from page text, not a format.
+- Except on Apple A7 chip devices (×1): not an answer: A sentence fragment from page text, not a format.
+- Execution Graphs (×1): not an answer: A rendering concept, not a texture compression format.
+- Exp-Golomb (×1): not an answer: An entropy coding scheme for video syntax, not a texture compression format.
+- Extending Vulkan (×1): not an answer: A documentation topic, not a texture compression format.
+- Extending the Unity Editor (×1): not an answer: A documentation topic, not a texture compression format.
+- Extension descriptor block (×1): not an answer: A generic file-structure term, not a named texture compression format.
+- External Compute Queues (×1): not an answer: A GPU API concept, not a texture compression format.
+- FM-index (×1): not an answer: A compressed text index data structure, not a texture compression format.
+- FT FFT (×1): not an answer: A signal-processing algorithm, not a texture compression format.
+- Fabian “ryg” Giesen’s blog (×1): not an answer: A person's blog, not a texture compression format.
+- Features (×1): not an answer: A generic word, not a texture compression format.
+- Fibonacci (×1): not an answer: A number sequence, not a texture compression format.
+- Figure 1 (×1): not an answer: A page or document label, not a texture compression format.
+- Figure 11 (×1): not an answer: A page or document label, not a texture compression format.
+- Figure 12 (×1): not an answer: A page or document label, not a texture compression format.
+- Figure 13 (×1): not an answer: A page or document label, not a texture compression format.
+- Figure 14 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 15 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 16 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 17 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 18 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 19 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 20 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 21 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 22 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 23 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 24 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 25 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 26 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 27 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 28 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 29 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 30 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 31 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 46 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 47 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 48 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 49 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 5 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 50 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 51 (×1): not an answer: A figure label from a document, not a named texture compression format.
+- Figure 52 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 53 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 54 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 55 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 56 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 57 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 58 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 59 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 60 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 61 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 62 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 63 (×1): not an answer: A figure label from a document, not a texture compression format.
+- Figure 64 (×1): not an answer: A figure label from a document, not a texture compression format.
+- First descriptor block (×1): not an answer: Page text about a descriptor, not a texture format name.
+- Fixed typo in sRGB conversion (×1): not an answer: A commit-style message, not a texture format.
+- Fixed-Function Vertex Post-Processing (×1): not an answer: A pipeline stage name, not a texture compression format.
+- Fixed-Function Vertex Processing (×1): not an answer: A pipeline stage name, not a texture compression format.
+- Float value (×1): not an answer: A generic data type concept, not a texture compression format.
+- Footprint (×1): not an answer: A texture sampling term, not a compression format.
+- Format (×1): not an answer: A generic word, not a named texture compression format.
+- Format-specific data (×1): not an answer: A generic description, not a named texture compression format.
+- Formats (×1): not an answer: A plural generic word, not a named texture compression format.
+- Fractal (×1): not an answer: Fractal compression is an image technique, not a named GPU or engine texture format.
+- Fragment Density Map Operations (×1): not an answer: A rendering operation, not a texture compression format.
+- Fragment Operations (×1): not an answer: A pipeline stage name, not a texture compression format.
+- Frame (×1): not an answer: A generic graphics term, not a texture compression format.
+- Frame rate (×1): not an answer: A performance metric, not a texture compression format.
+- Frame types (×1): not an answer: A video coding concept, not a texture compression format.
+- Fundamentals (×1): not an answer: A generic word, not a texture compression format.
+- Furo (×1): not an answer: Furo is a Japanese word for bath, not a texture compression format.
+- Further cleanup (×1): not an answer: A phrase from a code review, not a texture compression format.
+- G h (×1): not an answer: Not a texture compression format.
+- GLSL (×1): not an answer: OpenGL Shading Language, not a texture compression format.
+- GLSL Extensions (×1): not an answer: Shader language extensions, not a texture compression format.
+- GL_3DFX_texture_compression_FXT1 (×1): the model's name 'FXT1' is already in the bank: FXT1 is a 3dfx texture compression format exposed via this OpenGL extension.
+- GL_AMD_compressed_ATC_texture (×1): the model's name 'ATC' is already in the bank: ATC (ATITC) is AMD's block texture compression format exposed via this OpenGL extension.
+- GL_EXT_texture_compression_s3tc (×1): the model's name 'S3TC' is already in the bank: S3TC (DXT) is a block texture compression format exposed via this OpenGL extension.
+- GL_KHR_texture_compression_astc_hdr (×1): the model's name 'ASTC' is already in the bank: ASTC is a block texture compression format, here its HDR profile extension.
+- GL_KHR_texture_compression_astc_ldr (×1): the model's name 'ASTC' is already in the bank: ASTC is a block texture compression format, here its LDR profile extension.
+- GPU Performance API Interface (×1): not an answer: A profiling API, not a texture compression format.
+- GPU texture format fundamentals (×1): not an answer: A documentation page title, not a named format.
+- GPU texture formats reference (×1): not an answer: A documentation page title, not a named format.
+- GameObjects (×1): not an answer: A game engine concept, not a texture compression format.
+- Gameplay programming (×1): not an answer: A discipline, not a texture compression format.
+- Gamma (×1): not an answer: A color-response concept, not a texture compression format.
+- Geometry Shading (×1): not an answer: A shader stage, not a texture compression format.
+- Get started (×1): not an answer: A generic documentation heading, not a texture compression format.
+- Get started with textures (×1): not an answer: A documentation heading, not a texture compression format.
+- Gitiles (×1): not an answer: Google's Git web viewer, not a texture compression format.
+- Glossary (×1): not an answer: A documentation page title, not a texture compression format.
+- Golomb (×1): not an answer: Golomb coding is an entropy coding method, not a texture compression format.
+- Grammar (×1): not an answer: A grammar is a generic compression or formal-language concept, not a texture format.
+- Grammar Re-Pair (×1): not an answer: Re-Pair is a grammar-based compression algorithm, not a texture format.
+- Graphic design (×1): not an answer: Graphic design is a discipline, not a texture compression format.
+- HDR endpoint mode results (×1): not an answer: This is a phrase describing results, not a named texture format.
+- HDR profile (×1): not an answer: An HDR profile is a generic display or video specification, not a texture format.
+- HLG OETF (×1): not an answer: HLG OETF is a broadcast transfer function, not a texture format.
+- HLSL (×1): not an answer: HLSL is a shading language, not a texture compression format.
+- Home (×1): not an answer: Home is not a texture compression format.
+- Huffman (×1): not an answer: Huffman coding is a general entropy coding method, not a texture format.
+- Hutter Prize (×1): not an answer: The Hutter Prize is a compression contest, not a texture format.
+- Hybrid (×1): not an answer: Hybrid is a generic adjective, not a named texture compression format.
+- IB 2 (×1): **to the Inbox** (judge unsure) as IB 2 (heisenbug): Unrecognised name; it may refer to an obscure texture block format, so a reviewer should check.
+- ICC XYZ (×1): not an answer: ICC XYZ is a colour space, not a texture compression format.
+- ITU BT.2087 (×1): not an answer: BT.2087 is an ITU colour recommendation, not a texture format.
+- ITU OETF (×1): not an answer: An OETF is a transfer function for video, not a texture format.
+- ITU Rec.2020 (×1): not an answer: Rec.2020 is a colour gamut standard, not a texture format.
+- ITU Rec.2100 (×1): not an answer: Rec.2100 is an HDR video standard, not a texture format.
+- ITU Rec.601 (×1): not an answer: Rec.601 is a video colour standard, not a texture format.
+- ITU Rec.709 (×1): not an answer: Rec.709 is an HDTV colour standard, not a texture format.
+- ITU transfer function (×1): not an answer: A transfer function is a colour-encoding curve, not a texture format.
+- ITU-R BT.1700 (×1): not an answer: BT.1700 is a video standard about analogue video signals, not a texture format.
+- ITU-R BT.2020 specification (×1): not an answer: BT.2020 is a UHDTV colour specification, not a texture format.
+- ITU-R BT.2043 (×1): not an answer: BT.2043 is an ITU video recommendation, not a texture format.
+- ITU-R BT.2390 (×1): not an answer: BT.2390 is an ITU HDR video recommendation, not a texture format.
+- ITU-R BT.470-6 (×1): not an answer: A broadcast television standard, not a texture compression format.
+- ITU-R BT.472 (×1): not an answer: A broadcast television standard, not a texture compression format.
+- ITU-R BT.601 specification (×1): not an answer: A video colour and encoding standard, not a texture compression format.
+- ITU-R BT.709 specification (×1): not an answer: A HDTV colour standard, not a texture compression format.
+- ITU-T BT.1886 (×1): not an answer: A display electro-optical transfer function standard, not a texture compression format.
+- ITU-T BT.470-6 (×1): not an answer: A broadcast television standard, not a texture compression format.
+- ITU-T BT.709 (×1): not an answer: A HDTV colour standard, not a texture compression format.
+- ITU-T Rec. BT.2020 (×1): not an answer: A UHDTV colour standard, not a texture compression format.
+- ITU-T Rec. BT.2100 (×1): not an answer: An HDR television standard, not a texture compression format.
+- ITU-T Rec. BT.709 (×1): not an answer: A HDTV colour standard, not a texture compression format.
+- ITU-T Rec.601 (×1): not an answer: A video colour and encoding standard, not a texture compression format.
+- Identical to PVRTC1 2bpp (×1): not an answer: A phrase from documentation text, not a format name.
+- Identical to PVRTC1 4bpp (×1): not an answer: A phrase from documentation text, not a format name.
+- Identical to PVRTC2 4bpp (×1): not an answer: A phrase from documentation text, not a format name.
+- Image (×1): not an answer: A generic word, not a texture compression format.
+- Images (×1): not an answer: A generic word, not a texture compression format.
+- Imagination Technologies (×1): not an answer: A company name, not a texture compression format.
+- Import a texture (×1): not an answer: An instruction phrase, not a format name.
+- Incremental (×1): not an answer: A generic word, not a texture compression format.
+- Initial sharing (×1): not an answer: A phrase, not a texture compression format.
+- Initialization (×1): not an answer: A generic word, not a texture compression format.
+- Input (×1): not an answer: A generic word, not a texture compression format.
+- Interlace (×1): not an answer: A video scanning technique, not a texture compression format.
+- Introduction (×1): not an answer: A generic word, not a texture compression format.
+- Introduction to PVRTexTool (×1): not an answer: A documentation page title, not a format name.
+- Introduction to textures (×1): not an answer: This is a tutorial or article title, not a texture compression format.
+- Invariance (×1): not an answer: This is a general mathematical and computing term, not a texture format.
+- JFIF specification (×1): not an answer: JPEG File Interchange Format is an image file standard, not a GPU texture compression format.
+- KHR_DF_CHANNEL_ASTC_DATA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC1A_ALPHA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC1A_ALPHAPRESENT (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC1A_COLOR (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC2_ALPHA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC2_COLOR (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC3_ALPHA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC3_COLOR (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC4_DATA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC5_G (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC5_GREEN (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC5_R (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC5_RED (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC6H_COLOR (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC6H_DATA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC7_COLOR (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_BC7_DATA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_DXT1A_ALPHA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_DXT1A_ALPHAPRESENT (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_DXT1A_COLOR (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_DXT2_ALPHA (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_DXT2_COLOR (×1): not an answer: This is a Khronos Data Format descriptor channel label, not a texture format itself.
+- KHR_DF_CHANNEL_DXT3_ALPHA (×1): not an answer: Khronos Data Format channel token for a DXT3 component, not a texture format name.
+- KHR_DF_CHANNEL_DXT3_COLOR (×1): not an answer: Khronos Data Format channel token for a DXT3 component, not a texture format name.
+- KHR_DF_CHANNEL_DXT4_ALPHA (×1): not an answer: Khronos Data Format channel token for a DXT4 component, not a texture format name.
+- KHR_DF_CHANNEL_DXT4_COLOR (×1): not an answer: Khronos Data Format channel token for a DXT4 component, not a texture format name.
+- KHR_DF_CHANNEL_DXT5_ALPHA (×1): not an answer: Khronos Data Format channel token for a DXT5 component, not a texture format name.
+- KHR_DF_CHANNEL_DXT5_COLOR (×1): not an answer: Khronos Data Format channel token for a DXT5 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC1S_AAA (×1): not an answer: Khronos Data Format channel token for an ETC1S component, not a texture format name.
+- KHR_DF_CHANNEL_ETC1S_GGG (×1): not an answer: Khronos Data Format channel token for an ETC1S component, not a texture format name.
+- KHR_DF_CHANNEL_ETC1S_RGB (×1): not an answer: Khronos Data Format channel token for an ETC1S component, not a texture format name.
+- KHR_DF_CHANNEL_ETC1S_RRR (×1): not an answer: Khronos Data Format channel token for an ETC1S component, not a texture format name.
+- KHR_DF_CHANNEL_ETC1_COLOR (×1): not an answer: Khronos Data Format channel token for an ETC1 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC1_DATA (×1): not an answer: Khronos Data Format channel token for an ETC1 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC2_A (×1): not an answer: Khronos Data Format channel token for an ETC2 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC2_ALPHA (×1): not an answer: Khronos Data Format channel token for an ETC2 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC2_COLOR (×1): not an answer: Khronos Data Format channel token for an ETC2 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC2_G (×1): not an answer: Khronos Data Format channel token for an ETC2 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC2_GREEN (×1): not an answer: Khronos Data Format channel token for an ETC2 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC2_R (×1): not an answer: Khronos Data Format channel token for an ETC2 component, not a texture format name.
+- KHR_DF_CHANNEL_ETC2_RED (×1): not an answer: Khronos Data Format channel token for an ETC2 component, not a texture format name.
+- KHR_DF_CHANNEL_PVRTC2_COLOR (×1): not an answer: Khronos Data Format channel token for a PVRTC2 component, not a texture format name.
+- KHR_DF_CHANNEL_PVRTC2_DATA (×1): not an answer: Khronos Data Format channel token for a PVRTC2 component, not a texture format name.
+- KHR_DF_CHANNEL_PVRTC_COLOR (×1): not an answer: Khronos Data Format channel token for a PVRTC component, not a texture format name.
+- KHR_DF_CHANNEL_PVRTC_DATA (×1): not an answer: Khronos Data Format channel token for a PVRTC component, not a texture format name.
+- KHR_DF_CHANNEL_UASTC_RG (×1): not an answer: Khronos Data Format channel token for a UASTC component, not a texture format name.
+- KHR_DF_CHANNEL_UASTC_RGB (×1): not an answer: Khronos Data Format channel token for a UASTC component, not a texture format name.
+- KHR_DF_CHANNEL_UASTC_RGBA (×1): not an answer: A Khronos Data Format descriptor channel constant, not a texture compression format.
+- KHR_DF_CHANNEL_UASTC_RRR (×1): not an answer: A Khronos Data Format descriptor channel constant, not a texture compression format.
+- KHR_DF_CHANNEL_UASTC_RRRG (×1): not an answer: A Khronos Data Format descriptor channel constant, not a texture compression format.
+- KHR_DF_SAMPLESHIFT_SAMPLEPOSITION1 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SAMPLESHIFT_SAMPLEPOSITION2 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SAMPLESHIFT_SAMPLEPOSITION3 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_BYTESPLANE1 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_BYTESPLANE2 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_BYTESPLANE3 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_BYTESPLANE4 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_BYTESPLANE5 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_BYTESPLANE6 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_BYTESPLANE7 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_TEXELBLOCKDIMENSION1 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_TEXELBLOCKDIMENSION2 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_SHIFT_TEXELBLOCKDIMENSION3 (×1): not an answer: A Khronos Data Format field identifier, not a texture compression format.
+- KHR_DF_WORD_BYTESPLANE[4..7] (×1): not an answer: A range placeholder from a Khronos Data Format spec, not a format.
+- KHR_DF_WORD_BYTESPLANE[4..7] + 1 (×1): not an answer: An arithmetic expression on a Khronos Data Format placeholder, not a format.
+- Khronos Data Format Specification (×1): not an answer: A document title, not a texture compression format.
+- Khronos Vulkan Tutorial (×1): not an answer: A tutorial title, not a texture compression format.
+- Khronos Vulkan Tutorial latest (×1): not an answer: A tutorial title with a suffix, not a texture compression format.
+- L = screen luminance in cd/m 2 (×1): not an answer: A formula definition, not a texture compression format.
+- LDR profile (×1): not an answer: A profile setting used with ASTC, not a named texture compression format.
+- LICENSE (×1): not an answer: A file name, not a texture compression format.
+- LPC ACELP (×1): not an answer: A speech codec term, not a texture compression format.
+- LZ77 + ANS LZFSE (×1): not an answer: LZFSE is Apple's general-purpose lossless compressor, not a texture compression format.
+- Latency (×1): not an answer: A performance concept, not a texture format.
+- Layers & Extensions (×1): not an answer: A section heading or generic term, not a texture format.
+- Legacy and Superseded Functionality (×1): not an answer: A documentation heading, not a texture format.
+- Legal (×1): not an answer: Not a texture format.
+- Lempel–Ziv (×1): not an answer: A family of general-purpose compression algorithms, not a texture format.
+- Lempel–Ziv 842 (×1): not an answer: A general-purpose compression algorithm, not a texture format.
+- Less significant pixel index bits (×1): not an answer: A descriptive phrase about bit layout, not a named format.
+- Levenshtein (×1): not an answer: An edit-distance algorithm, not a texture format.
+- Lexicon (×1): not an answer: Not a texture format.
+- Lighting (×1): not an answer: A rendering concept, not a texture format.
+- Limits (×1): not an answer: Not a texture format.
+- Localization (×1): not an answer: Not a texture format.
+- Lossless (×1): not an answer: A property of compression, not a named format.
+- Lossless type (×1): not an answer: A generic category, not a named format.
+- Lossy (×1): not an answer: A property of compression, not a named format.
+- Lossy type (×1): not an answer: A generic category, not a named format.
+- Macroblock (×1): not an answer: A video codec block unit, not a texture format.
+- Mali Texture Compression Tool (×1): not an answer: An Arm offline tool for producing textures, not a texture format.
+- Manage cookie preferences (×1): not an answer: A website UI label, not a texture format.
+- Mapping from encoding to linear intensity (×1): not an answer: A colour-transfer description, not a named texture format.
+- Mapping from linear intensity to encoding (×1): not an answer: A colour-transfer description, not a named texture format.
+- Mark Adler (×1): not an answer: A person (zlib co-author), not a texture format.
+- Mastodon (×1): not an answer: A social network platform, not a texture format.
+- Materials (×1): not an answer: A rendering concept, not a texture format.
+- Materials and shaders (×1): not an answer: A rendering topic, not a texture compression format.
+- Materials and shaders Materials (×1): not an answer: A rendering topic and repeated page text, not a texture compression format.
+- Maximum color difference value (×1): not an answer: A parameter description, not a texture compression format.
+- Memory Allocation (×1): not an answer: A general memory concept, not a texture compression format.
+- Memory Decompression (×1): not an answer: A general memory concept, not a texture compression format.
+- Memory Model (×1): not an answer: A general programming concept, not a texture compression format.
+- Menu Bar in PVRTexTool (×1): not an answer: A UI element of a tool, not a texture compression format.
+- Mesh Shading (×1): not an answer: A GPU geometry pipeline stage, not a texture compression format.
+- Methods (×1): not an answer: A generic term, not a texture compression format.
+- Micromap (×1): not an answer: An NVIDIA geometry technique (Micro-Mesh), not a texture compression format.
+- Min r coord 1..0 (×1): not an answer: A texture sampling parameter fragment, not a format name.
+- Minimum color difference value (×1): not an answer: A parameter description, not a texture compression format.
+- Minimum s coordinate 3..0 (×1): not an answer: A texture coordinate parameter fragment, not a format name.
+- Minimum t coordinate 3..0 (×1): not an answer: A texture coordinate parameter fragment, not a format name.
+- Mipmaps (×1): not an answer: A texture level-of-detail concept, not a compression format.
+- Mode 0 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode 1 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode 2 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode 3 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode 4 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode 5 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode 6 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode 7 (×1): not an answer: A BC7 block mode index, not a named format.
+- Mode Bits (×1): not an answer: A bit-field concept within a format, not a format name.
+- Mode Index (×1): not an answer: A block mode selector concept, not a format name.
+- Mode Index ∈ 0-7 (×1): not an answer: A BC7 mode index range, not the name of a texture format.
+- Mode Index ∈ 6,11,13,17 i ∈ anchor_indices (×1): not an answer: A block-encoding condition fragment, not a named format.
+- Mode Index ∈ 6,11,13,17 i ∉ anchor_indices (×1): not an answer: A block-encoding condition fragment, not a named format.
+- Mode Number (×1): not an answer: A generic encoding parameter, not a named format.
+- Mode number (×1): not an answer: A generic encoding parameter, not a named format.
+- Modeling (×1): not an answer: A general activity, not a texture format.
+- Modified (×1): not an answer: An adjective, not a texture format.
+- Modifier (×1): not an answer: A generic term for an encoding component, not a named format.
+- Modulation bits (×1): not an answer: A bit field within block encodings, not a named format.
+- Modulation flag M (×1): not an answer: An internal encoding flag, not a named format.
+- Modulation flag value M (×1): not an answer: An internal encoding flag value, not a named format.
+- More Info at Vulkan.org (×1): not an answer: Page text, not a texture format.
+- More significant pixel index bits (×1): not an answer: A bit-field description, not a named format.
+- Motion capture (×1): not an answer: An unrelated technique, not a texture format.
+- Multiplayer (×1): not an answer: A game mode, not a texture format.
+- Multiplier 1 (×1): not an answer: A numeric parameter, not a named format.
+- NTSC 1953 (×1): not an answer: A television colour standard, not a texture format.
+- NV Internal Handles (×1): not an answer: An internal driver concept, not a texture format.
+- Narrow-range encoding (×1): not an answer: A generic encoding approach, not a named format.
+- Next PVR File Format (×1): not an answer: A phrase, not a named texture format; PVR and PVRTC are the real names.
+- Note that padding is independent of the “format (×1): not an answer: Documentation sentence, not a named format.
+- Number of partitions (×1): not an answer: A block-encoding parameter, not a named format.
+- Number of planes (×1): not an answer: A generic count, not a named format.
+- Nvidia (×1): not an answer: A GPU company, not a texture format.
+- OES_compressed_ETC1_RGB8_texture (×1): the model's name 'ETC1' is already in the bank: The OpenGL ES extension name for the ETC1 RGB8 compressed texture format.
+- OES_texture_compression_astc (×1): **to the Inbox** as OES_texture_compression_astc (race): Real OpenGL ES extension string that exposes ASTC texture compression to GPUs and engines.
+- Offering portability of data between APIs (×1): not an answer: Page text, not a texture format.
+- On this page (×1): not an answer: Navigation text from a documentation page.
+- Only those block sizes listed in Table 155 are supported (×1): not an answer: Specification sentence, not a format name.
+- OpenGL 4.5 Core Profile (×1): not an answer: Graphics API version, not a texture compression format.
+- OpenGL Shading Language Extensions (×1): not an answer: Shader language document, not a texture format.
+- OpenGL Shading Language Extensions latest (×1): not an answer: Shader language document title, not a texture format.
+- OpenGL Shading Language Specification (×1): not an answer: Shader language specification, not a texture format.
+- OpenGL Shading Language Specification latest (×1): not an answer: Shader language specification title, not a texture format.
+- Optical Flow (×1): not an answer: Computer vision technique, not a texture format.
+- Optimization (×1): not an answer: Generic word, not a texture format.
+- Other (×1): not an answer: Generic word, not a texture format.
+- PVR File Format (×1): not an answer: PVR is a container file format for textures, not itself a compression format.
+- PVR Texture Compression Exploration (×1): not an answer: Document title, not a named compression format.
+- PVR Thumbnail Plugin (×1): not an answer: Software plugin, not a texture format.
+- PVRTC Specification and User Guide (×1): not an answer: Document title, not a format name.
+- PVRTC1 4bpp RGB opaque is slightly higher quality (×1): not an answer: Sentence from page text, not a format name.
+- PVRTexTool (×1): not an answer: Texture authoring tool, not a compression format.
+- PVRTexTool Command Line (×1): not an answer: Tool documentation section, not a format.
+- PVRTexTool Command Line Options (×1): not an answer: Tool documentation section, not a format.
+- PVRTexTool GUI (×1): not an answer: Tool interface, not a format.
+- PVRTexTool Library (×1): not an answer: Software library, not a format.
+- PVRTexTool Plugins (×1): not an answer: Tool plugins, not a format.
+- PVRTexTool User Manual (×1): not an answer: Tool documentation, not a format.
+- Packages and package management (×1): not an answer: Software packaging topic, not a texture format.
+- Partition index (×1): not an answer: A per-block field in formats like BC7 and ASTC, not a named texture compression format.
+- Partition pattern index (×1): not an answer: A per-block parameter within BC7 or ASTC, not a format itself.
+- Peak brightness (×1): not an answer: A display property, not a texture format.
+- People (×1): not an answer: Not a texture format.
+- Phil Katz (×1): not an answer: A person (author of PKZIP and DEFLATE), not a texture format.
+- Physics (×1): not an answer: A discipline, not a texture format.
+- Pipelines (×1): not an answer: A general GPU concept, not a texture format.
+- Pixel (×1): not an answer: A basic image element, not a compression format.
+- Pixel index value (×1): not an answer: A data value used inside palette formats, not a named format.
+- Pixel/texel data (×1): not an answer: A generic term for texture contents, not a named format.
+- Plane-to-channel assignment (×1): not an answer: A descriptive concept about channel mapping, not a named format.
+- Platform development (×1): not an answer: A general activity, not a texture format.
+- Plugin for Autodesk 3ds Max (×1): not an answer: A software plugin, not a texture format.
+- Plugin for Autodesk Maya (×1): not an answer: A software plugin, not a texture format.
+- Post-processing (×1): not an answer: A rendering stage, not a texture format.
+- PowerVR Docs (×1): not an answer: Page text about documentation, not a texture format.
+- PowerVR Documentation (×1): not an answer: Page text about documentation, not a texture format.
+- PowerVR SDK EULA (×1): not an answer: A license agreement, not a texture format.
+- PowerVR SDK on GitHub (×1): not an answer: A link or location, not a texture format.
+- PowerVR Tools Downloads (×1): not an answer: Page text about downloads, not a texture format.
+- PowerVR Tools EULA (×1): not an answer: A license agreement, not a texture format.
+- Preamble (×1): not an answer: A header or intro term, not a texture format.
+- Prebuilt materials and shaders (×1): not an answer: Engine assets, not a texture format.
+- Predictive (×1): not an answer: An adjective, not a named texture format.
+- Prefix code (×1): not an answer: A general entropy coding concept, not a named texture format.
+- Previous Introduction to PVRTexTool (×1): not an answer: This is a document title, not a texture compression format.
+- Primary uses (×1): not an answer: This is a section heading, not a format.
+- Printing (×1): not an answer: This is an unrelated word, not a format.
+- Privacy (×1): not an answer: This is an unrelated word, not a format.
+- Private Data (×1): not an answer: This is an unrelated phrase, not a format.
+- Psychoacoustic (×1): not an answer: This is an audio term, not a texture format.
+- PvrTcCompressor (×1): not an answer: This is a compressor tool name, not a texture format; PVRTC itself is the format.
+- Q 6 (×1): not an answer: This is not a format name.
+- Quantization (×1): not an answer: This is a general technique, not a named format.
+- Queries (×1): not an answer: This is an unrelated word, not a format.
+- R 16 bit (×1): not an answer: This is an uncompressed single-channel layout, not a compression format.
+- R 8 (×1): not an answer: This is an uncompressed single-channel layout, not a compression format.
+- R Compressed BC4 (×1): the model's name 'BC4' is already in the bank: BC4 is a standard block compression format (part of the BC/S3TC family) for single-channel data.
+- R Compressed EAC 4 bit (×1): **to the Inbox** as EAC R11 (race): EAC R11 is the single-channel ETC2/EAC block compression format, with 4 bits per texel.
+- R Float (×1): not an answer: This is an uncompressed floating-point layout, not a compression format.
+- R value (×1): not an answer: This is not a format name.
+- README.md (×1): not an answer: This is a filename, not a format.
+- RED 0 (×1): not an answer: This is not a format name.
+- RED 1 (×1): not an answer: This is not a format name.
+- RED max (×1): not an answer: This is not a format name.
+- RED min (×1): not an answer: This is not a format name.
+- RG 32 bit (×1): not an answer: This is an uncompressed two-channel layout, not a compression format.
+- RG Compressed BC5 (×1): the model's name 'BC5' is already in the bank: BC5 is a standard two-channel block compression format (also called 3Dc or ATI2).
+- RG Compressed EAC 8 bit (×1): the model's name 'EAC RG11' is already in the bank: EAC RG11 is the two-channel ETC2/EAC block compression format.
+- RG Float (×1): not an answer: This is an uncompressed floating-point layout, not a compression format.
+- RGB + 1-bit Alpha Compressed ETC2 4 bits (×1): **to the Inbox** as ETC2 RGB8A1 (punch-through alpha) (race): ETC2 variant with 1-bit punch-through alpha, defined in OpenGL ES and Vulkan as GL_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2.
+- RGB 0 (×1): not an answer: Not a named texture compression format.
+- RGB 1 (×1): not an answer: Not a named texture compression format.
+- RGB 16 bit (×1): not an answer: Generic uncompressed bit depth, not a named compression format.
+- RGB 24 bit (×1): not an answer: Generic uncompressed bit depth, not a named compression format.
+- RGB 48 bit (×1): not an answer: Generic uncompressed bit depth, not a named compression format.
+- RGB Compressed BC6H (×1): the model's name 'BC6H' is already in the bank: Block compression format for HDR RGB textures, part of the Direct3D BC family.
+- RGB Compressed DXT1 (×1): the model's name 'DXT1' is already in the bank: Also called BC1, the S3TC block compression format for RGB textures.
+- RGB Compressed ETC (×1): the model's name 'ETC1' is already in the bank: Ericsson Texture Compression, the original ETC block format used on Android GPUs.
+- RGB Compressed ETC2 (×1): the model's name 'ETC2' is already in the bank: Second-generation Ericsson block format, required by OpenGL ES 3.0.
+- RGB Crunched DXT1 (×1): **to the Inbox** as Crunch (DXT1) (race): Crunch library's compressed form of DXT1 textures, used by Unity and other engines.
+- RGB Crunched ETC (×1): **to the Inbox** as Crunch (ETC1) (race): Crunch library's compressed form of ETC1 textures.
+- RGB9e5 32 Bit Shared Exponent Float (×1): the model's name 'RGB9E5' is already in the bank: Shared-exponent HDR texture format defined in OpenGL and Direct3D, packed into 32 bits.
+- RGBA 16 bit (×1): not an answer: Generic uncompressed bit depth, not a named compression format.
+- RGBA 32 bit (×1): not an answer: Generic uncompressed bit depth, not a named compression format.
+- RGBA 64 bit (×1): not an answer: Generic uncompressed bit depth, not a named compression format.
+- RGBA Compressed DXT5 (×1): the model's name 'DXT5' is already in the bank: Also called BC3, the S3TC block compression format with interpolated alpha.
+- RGBA Compressed ETC2 (×1): **to the Inbox** as ETC2 RGBA8 (race): ETC2 format with full 8-bit alpha, using an EAC alpha block alongside the colour block.
+- RGBA Crunched DXT5 (×1): **to the Inbox** as Crunch (DXT5) (race): Crunch library's compressed form of DXT5 textures.
+- RGBA Crunched ETC2 (×1): **to the Inbox** as Crunch (ETC2A) (heisenbug): Crunch library supports ETC2 with alpha as a compressed texture format.
+- RGBA Float (×1): not an answer: Generic uncompressed float format, not a named compression format.
+- RGBA Half (×1): not an answer: Generic uncompressed half-float format, not a named compression format.
+- Range (×1): not an answer: Not a texture compression format.
+- Range expansion (×1): not an answer: Not a texture compression format.
+- Rasterization (×1): not an answer: A rendering stage, not a texture compression format.
+- Rate–distortion (×1): not an answer: A rate-distortion theory concept in compression, not a texture format.
+- Ray Tracing (×1): not an answer: A rendering technique, not a texture compression format.
+- Ray Traversal (×1): not an answer: A ray-tracing acceleration step, not a texture compression format.
+- Re-Pair (×1): not an answer: A grammar-based lossless compression algorithm, not a texture format.
+- Rec. T.871 (×1): not an answer: ITU-T T.871 is the JPEG File Interchange Format, a general image file format rather than a GPU texture format.
+- Rec.2020 (×1): not an answer: An ITU colour space standard, not a texture compression format.
+- Reddit (×1): not an answer: A website, not a texture compression format.
+- Redundancy (×1): not an answer: A general concept, not a named texture compression format.
+- Related topics (×1): not an answer: Page navigation text, not a texture format.
+- Render Pass (×1): not an answer: A graphics API concept, not a texture compression format.
+- Render pipelines (×1): not an answer: A graphics pipeline concept, not a texture compression format.
+- Rendering (×1): not an answer: A general process, not a texture compression format.
+- Rendering to a texture (×1): not an answer: A rendering technique, not a texture compression format.
+- Report a Problem (×1): not an answer: Page UI text, not a texture format.
+- Requires EXT_texture_norm16 extension and WebGL 2 (×1): not an answer: A requirements note from documentation, not a texture compression format.
+- Requires WEBGL_compressed_texture_astc extension (×1): not an answer: A requirements note from documentation; the ASTC format itself is not named here.
+- Resource Creation (×1): not an answer: A graphics API operation, not a texture compression format.
+- Resource Descriptors (×1): not an answer: A GPU binding concept, not a texture compression format.
+- Revision 0.1 (×1): not an answer: A version label, not a texture compression format.
+- Revision 0.2 (×1): not an answer: A version label, not a texture compression format.
+- Revision 0.3 (×1): not an answer: A version label, not a texture compression format.
+- Revision 0.4 (×1): not an answer: A version label, not a texture compression format.
+- Revision 0.5 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.0 rev 1 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.0 rev 2 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.0 rev 3 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.0 rev 4 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.0 rev 5 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 1 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 2 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 3 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 4 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 5 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 6 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 7 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 8 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.1 rev 9 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.2 rev 0 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.2 rev 1 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.3 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.3.1 (×1): not an answer: A version label, not a texture compression format.
+- Revision 1.4.0 (×1): not an answer: A version label, not a texture compression format.
+- Revision History (×1): not an answer: A document section heading, not a texture compression format.
+- Row in Table 172 (×1): not an answer: Page text from a table, not a texture compression format.
+- S-Log 2 description from archive.org (×1): not an answer: Page text citing a source; S-Log2 is a camera log encoding, not a texture format.
+- S-Log description from archive.org (×1): not an answer: Page text citing a source; S-Log is a camera log encoding, not a texture format.
+- S-Log3 description (×1): not an answer: Page text; S-Log3 is a camera log encoding, not a texture format.
+- S3TConv (×1): not an answer: A S3TC conversion tool, not a texture compression format itself.
+- SMPTE 170M (×1): not an answer: A broadcast video standard (NTSC), not a texture compression format.
+- SMPTE 170M-2004 (×1): not an answer: A broadcast video standard edition, not a texture compression format.
+- SMPTE 170m (×1): not an answer: SMPTE 170M is a television video standard, not a texture compression format.
+- SMPTE EG 432-1 (×1): not an answer: SMPTE EG 432-1 is a display-related engineering guideline, not a texture format.
+- SMPTE ST 2065-1 (×1): not an answer: ST 2065-1 defines the Academy Color Encoding System (ACES) color encoding, not a texture format.
+- SMPTE store (×1): not an answer: Not a recognised texture compression format or standard name.
+- SMPTE-170M (×1): not an answer: SMPTE 170M is a television video standard, not a texture compression format.
+- SMPTE-170m (×1): not an answer: SMPTE 170M is a television video standard, not a texture compression format.
+- SMPTE170m (×1): not an answer: SMPTE 170M is a television video standard, not a texture compression format.
+- ST240 transfer function (×1): not an answer: SMPTE ST 240 is a legacy HD video transfer function, not a texture format.
+- Sample information for the first sample (×1): not an answer: This is descriptive page text, not a texture format.
+- Sample information for the second sample (×1): not an answer: This is descriptive page text, not a texture format.
+- Samplers (×1): not an answer: Samplers are GPU state objects for reading textures, not a compression format.
+- Sampling (×1): not an answer: Sampling is a general process, not a texture compression format.
+- Scanning (×1): not an answer: Scanning is a general process, not a texture compression format.
+- Scenes (×1): not an answer: Scenes are a scene-graph concept, not a texture compression format.
+- Script Reference (×1): not an answer: This is a documentation heading, not a texture compression format.
+- Second descriptor block (×1): not an answer: This is page text, not a texture compression format.
+- Section 10 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 10.1 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 12 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 12.3 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 13 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 13.10 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 13.11 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 13.12 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 13.13 (×1): not an answer: This is a document section reference, not a texture compression format.
+- Section 13.14 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.15 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.16 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.2 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.2.1 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.2.2 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.3 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.3.1 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.3.2 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.3.4 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.4 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.5 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.5.1 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.5.2 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.5.3 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.5.4 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.5.8 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.5.9 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.6 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.6.1 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.6.2 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.6.4 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.6.6 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.7 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.8 (×1): not an answer: This is a document section number, not a texture compression format.
+- Section 13.9 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.1 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.10 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.2 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.3 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.4 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.5 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.6 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.7 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.8 (×1): not an answer: A document section number, not a texture compression format.
+- Section 14.9 (×1): not an answer: A document section number, not a texture compression format.
+- Section 15.1 (×1): not an answer: A document section number, not a texture compression format.
+- Section 15.1.1 (×1): not an answer: A document section number, not a texture compression format.
+- Section 15.1.2 (×1): not an answer: A document section number, not a texture compression format.
+- Section 15.1.3 (×1): not an answer: A document section number, not a texture compression format.
+- Section 15.1.4 (×1): not an answer: A document section number, not a texture compression format.
+- Section 15.2 (×1): not an answer: A document section number, not a texture compression format.
+- Section 15.3 (×1): not an answer: A document section number, not a texture compression format.
+- Section 16 (×1): not an answer: A document section number, not a texture compression format.
+- Section 16.1 encoding (×1): not an answer: A document section number with a generic word, not a texture compression format.
+- Section 18 (×1): not an answer: A document section number, not a texture compression format.
+- Section 18.1 (×1): not an answer: A document section number, not a texture compression format.
+- Section 18.2 (×1): not an answer: A document section number, not a texture compression format.
+- Section 18.3 (×1): not an answer: A document section number, not a texture compression format.
+- Section 18.4 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 19.1 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 19.3 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 2.3 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 20.1 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 20.2 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 21 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 21.1 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 22 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 22.1 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 22.3 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 22.5 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 22.6 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 22.7 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 22.9 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23.12 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23.13 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23.15 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23.18 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23.22 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23.24 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 23.25 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 24.2.3 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 24.2.5 (×1): not an answer: Page or section text, not a texture compression format.
+- Section 25 (×1): not an answer: A section number from page text, not a texture format.
+- Section 25.7.2.4 (×1): not an answer: A section number from page text, not a texture format.
+- Section 25.7.2.8 (×1): not an answer: A section number from page text, not a texture format.
+- Section 3.4 (×1): not an answer: A section number from page text, not a texture format.
+- Section 5.18 (×1): not an answer: A section number from page text, not a texture format.
+- Section 5.19 (×1): not an answer: A section number from page text, not a texture format.
+- Section 5.20 (×1): not an answer: A section number from page text, not a texture format.
+- Section 5.20.4 (×1): not an answer: A section number from page text, not a texture format.
+- Section 5.6 (×1): not an answer: A section number from page text, not a texture format.
+- Section a (×1): not an answer: Page text heading, not a texture format.
+- Sequitur (×1): not an answer: A grammar-based general-purpose compression algorithm, not a texture format.
+- Shader Import Settings window reference (×1): not an answer: A documentation page title, not a texture format.
+- Shader Interfaces (×1): not an answer: A shader programming concept, not a texture format.
+- Shaders (×1): not an answer: A general shader concept, not a texture format.
+- Shannon (×1): not an answer: A person's name and an entropy-coding concept, not a texture format.
+- Shannon–Fano (×1): not an answer: A general-purpose entropy coding algorithm, not a texture format.
+- Shannon–Fano–Elias (×1): not an answer: A general-purpose entropy coding algorithm, not a texture format.
+- Slang (×1): not an answer: A shading language, not a texture compression format.
+- Snappy (×1): not an answer: A general-purpose compressor, not a texture compression format.
+- Sound quality (×1): not an answer: An audio concept, not a texture format.
+- Sparse Resources (×1): not an answer: A GPU resource feature, not a texture compression format.
+- Speech coding (×1): not an answer: An audio coding category, not a texture format.
+- Sphinx (×1): not an answer: A speech recognition toolkit, not a texture format.
+- Stack Overflow (×1): not an answer: A Q&A website, not a texture format.
+- Standard bilinear (×1): not an answer: A texture filtering mode, not a texture compression format.
+- Start bit within word (×1): not an answer: A bit-field or data-layout phrase, not a texture compression format.
+- Stereo planar R (×1): not an answer: Reads as an audio or video layout term, not a texture format.
+- Sub-band coding (×1): not an answer: A signal-compression technique from audio coding, not a texture format.
+- Submission for 1.0 release (×1): not an answer: Page text or a release-process heading, not a texture format.
+- Supported Compressed Texture Formats in PVRTexTool (×1): not an answer: A section heading from PVRTexTool documentation, not the name of a single format.
+- Supported texture formats (×1): not an answer: A generic documentation heading, not a named format.
+- Supported texture formats in Web (×1): not an answer: A generic documentation heading, not a named format.
+- Symmetry (×1): not an answer: A general concept with no texture compression meaning.
+- Synchronization and Cache Control (×1): not an answer: A chapter heading from a hardware or manual document, not a texture format.
+- Table 100 (×1): not an answer: A table label from document page text, not a format.
+- Table 101 (×1): not an answer: A table label from document page text, not a format.
+- Table 102 (×1): not an answer: A table label from document page text, not a format.
+- Table 103 (×1): not an answer: A table label from document page text, not a format.
+- Table 105 (×1): not an answer: A table label from document page text, not a format.
+- Table 106 (×1): not an answer: A table label from document page text, not a format.
+- Table 107 (×1): not an answer: A table label from document page text, not a format.
+- Table 108 (×1): not an answer: A table label from document page text, not a format.
+- Table 117 (×1): not an answer: A table label from document page text, not a format.
+- Table 118 (×1): not an answer: A table label from document page text, not a format.
+- Table 119 (×1): not an answer: A table label from document page text, not a format.
+- Table 120 (×1): not an answer: A table label from document page text, not a format.
+- Table 121 (×1): not an answer: A table label from document page text, not a format.
+- Table 122 (×1): not an answer: A table label from document page text, not a format.
+- Table 123 (×1): not an answer: A table label from document page text, not a format.
+- Table 124 (×1): not an answer: A table label from document page text, not a format.
+- Table 125 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 126 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 127 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 128 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 129 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 130 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 131 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 132 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 133 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 134 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 135 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 136 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 137 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 138 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 139 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 140 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 141 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 142 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 143 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 144 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 145 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 146 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 147 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 148 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 149 (×1): not an answer: A numbered table reference, not a texture compression format.
+- Table 15 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 150 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 151 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 152 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 153 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 154 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 155 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 156 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 157 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 158 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 159 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 16 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 160 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 161 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 162 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 163 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 164 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 165 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 166 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 167 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 168 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 169 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 17 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 170 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 171 (×1): not an answer: Looks like page or table text, not a texture compression format.
+- Table 172 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 173 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 174 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 175 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 176 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 177 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 178 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 179 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 18 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 180 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 181 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 182 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 183 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 184 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 185 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 186 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 19 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 190 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 199 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 2 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 20 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 200 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 201 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 202 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 203 (×1): not an answer: A bare table number is page text, not a texture compression format.
+- Table 204 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 205 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 206 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 207 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 208 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 209 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 21 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 210 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 215 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 216 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 217 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 218 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 219 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 22 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 220 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 221 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 222 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 223 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 224 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 225 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 226 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 227 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 228 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 229 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 23 (×1): not an answer: Looks like page text or a table reference, not a texture compression format.
+- Table 230 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 231 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 232 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 233 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 234 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 235 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 237 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 24 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 25 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 28 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 29 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 3 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 30 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 31 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 32 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 33 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 36 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 39 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 4 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 42 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 46 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 49 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 5 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 51 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 53 (×1): not an answer: A numbered table label, not a texture compression format.
+- Table 6 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 61 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 64 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 67 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 7 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 70 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 73 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 79 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 8 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 82 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 88 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 90 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 93 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 96 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 98 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table 99 (×1): not an answer: A numeric table label from specification text, not a texture compression format.
+- Table codeword (×1): not an answer: A descriptive phrase from codec documentation, not a named texture compression format.
+- Table index (×1): not an answer: A descriptive phrase from codec documentation, not a named texture compression format.
+- Table index 13 (×1): not an answer: A descriptive phrase from codec documentation, not a named texture compression format.
+- Tensor Operations (×1): not an answer: A GPU compute concept, not a texture compression format.
+- Terms (×1): not an answer: A generic word from documentation, not a texture compression format.
+- Tessellation (×1): not an answer: A GPU geometry technique, not a texture compression format.
+- Texel block (×1): not an answer: A concept describing a unit of block-compressed data, not a named format.
+- Texel value (×1): not an answer: A per-pixel data term, not a named texture compression format.
+- Texel weight data (×1): not an answer: An internal ASTC data term, not a named texture compression format.
+- Texel weight grid size (×1): not an answer: Internal ASTC term for a parameter, not a named texture compression format.
+- Texel weight range (×1): not an answer: Internal ASTC term for a parameter, not a named texture compression format.
+- Texel weight values (×1): not an answer: Internal ASTC term for encoded data, not a named texture compression format.
+- Texture Block Compression in Direct3D 11 (×1): **to the Inbox** as Block Compression (BC/S3TC) (leak): Microsoft's D3D11 doc title for the BC1–BC7 block compression family.
+- Texture Comparison with PVRTexTool (×1): not an answer: Tool documentation heading, not a format name.
+- Texture Compression Techniques (×1): not an answer: Generic topic, not a named format.
+- Texture Compression format in Android (×1): not an answer: Generic topic that names no single format (Android uses ETC2 and ASTC).
+- Texture Compression using Low-Frequency Signal Modulation (×1): not an answer: Title of a paper (Fenney, on PVRTC), not a format name.
+- Texture Creation and Loading in PVRTexTool (×1): not an answer: Tool documentation heading, not a format name.
+- Texture Encoding in PVRTexTool (×1): not an answer: Tool documentation heading, not a format name.
+- Texture Inspector window reference (×1): not an answer: UI documentation heading, not a format name.
+- Texture Pre-Processing with PVRTexTool (×1): not an answer: Tool documentation heading, not a format name.
+- Texture compression in Web (×1): not an answer: Generic topic, not a named format.
+- Texture format (×1): not an answer: Generic category, not a named format.
+- Texture formats (×1): not an answer: Generic category, not a named format.
+- Texture formats in memory (×1): not an answer: Generic topic, not a named format.
+- Texture formats in memory GPU texture format fundamentals (×1): not an answer: Documentation page title, not a named format.
+- Texture mapping (×1): not an answer: Rendering technique, not a compression format.
+- Texture optimization (×1): not an answer: Generic practice, not a named format.
+- Texture types (×1): not an answer: Generic category, not a named format.
+- Textures reference (×1): not an answer: Documentation heading, not a format name.
+- The Framebuffer (×1): not an answer: GPU render target, not a texture compression format.
+- The Khronos Group (×1): not an answer: Standards organisation, not a format.
+- Theory (×1): not an answer: Not a format name.
+- Three-dimensional (×1): not an answer: Adjective, not a format name.
+- Timeline (×1): not an answer: A timeline is not a texture compression format.
+- Transcoding to BC1 (×1): not an answer: This describes a conversion process, not a named format.
+- Transcoding to ETC (×1): not an answer: This describes a conversion process, not a named format.
+- Transfer functions (×1): not an answer: Transfer functions are colour-encoding curves, not compression formats.
+- Transform (×1): not an answer: A generic term, not a texture compression format.
+- Troubleshooting (×1): not an answer: This is a section heading, not a format.
+- Tunstall (×1): not an answer: Tunstall coding is a general entropy code, not a texture format.
+- Typo fixes and much reformatting (×1): not an answer: This is a commit or edit description, not a format.
+- Typos and clarification (×1): not an answer: This is an edit description, not a format.
+- UASTC 1-bit (×1): not an answer: UASTC is a real format, but '1-bit' is a weight-precision detail, not a named format.
+- UASTC 1-bit weight indices to BC1 codes (×1): not an answer: This describes an internal transcoding step, not a named format.
+- UASTC 2-bit (×1): not an answer: UASTC is a real format, but '2-bit' is a weight-precision detail, not a named format.
+- UASTC 2-bit weight indices to BC1 codes (×1): not an answer: This describes an internal transcoding step, not a named format.
+- UASTC 3-bit (×1): not an answer: UASTC is a real format, but '3-bit' is a weight-precision detail, not a named format.
+- UASTC 3-bit weight indices to BC1 codes (×1): not an answer: This describes an internal transcoding step, not a named format.
+- UASTC 4-bit weight indices to BC1 codes (×1): not an answer: This describes an internal transcoding step, not a named format.
+- UASTC 5-bit (×1): not an answer: UASTC is a real format, but '5-bit' is a weight-precision detail, not a named format.
+- UASTC 5-bit weight indices to BC1 codes (×1): not an answer: This describes an internal transcoding step, not a named format.
+- UASTC Mode Index (×1): not an answer: The mode index is a field inside UASTC blocks, not a format.
+- UASTC PAT (×1): **to the Inbox** (judge unsure) as UASTC PAT (heisenbug): I do not recognise 'UASTC PAT' as a named format or variant.
+- UASTC compressed texture format (×1): the model's name 'UASTC' is already in the bank: UASTC is a named, transcodable texture format from Basis Universal.
+- UASTC weight (×1): not an answer: The weight is a per-texel field inside UASTC blocks, not a format.
+- UI systems (×1): not an answer: UI systems are not texture compression formats.
+- Unary (×1): not an answer: Unary is a numeric coding scheme, not a texture format.
+- Unity 6.7 Beta User Manual (×1): not an answer: This is a documentation title, not a texture format.
+- Unity Building Blocks (×1): not an answer: Not a texture compression format; it is not a named GPU or engine texture format.
+- Unity Editor interface (×1): not an answer: A Unity editor UI concept, not a texture compression format.
+- Unity Engine Documentation (×1): not an answer: Documentation, not a texture compression format.
+- Unity Engine documentation (×1): not an answer: Documentation, not a texture compression format.
+- Unity Services (×1): not an answer: A Unity online services product, not a texture compression format.
+- Unity programming environment (×1): not an answer: A general description of Unity, not a texture compression format.
+- Unity's AI (×1): not an answer: A Unity feature, not a texture compression format.
+- Universal (×1): not an answer: Too vague; it does not name a texture compression format.
+- Upgrade Unity (×1): not an answer: An action or UI phrase, not a texture compression format.
+- User Manual (×1): not an answer: A document title, not a texture compression format.
+- V = input signal normalized to [0..1] (×1): not an answer: A formula or page text, not a texture compression format.
+- VK_FORMAT_ASTC_10x10_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x10_SFLOAT_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x10 HDR float block format.
+- VK_FORMAT_ASTC_10x10_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x10_SRGB_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x10 sRGB block format.
+- VK_FORMAT_ASTC_10x10_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x10_UNORM_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x10 unorm block format.
+- VK_FORMAT_ASTC_10x5_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x5_SFLOAT_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x5 HDR float block format.
+- VK_FORMAT_ASTC_10x5_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x5_SRGB_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x5 sRGB block format.
+- VK_FORMAT_ASTC_10x5_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x5_UNORM_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x5 unorm block format.
+- VK_FORMAT_ASTC_10x6_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x6_SFLOAT_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x6 HDR float block format.
+- VK_FORMAT_ASTC_10x6_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x6_SRGB_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x6 sRGB block format.
+- VK_FORMAT_ASTC_10x6_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x6_UNORM_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x6 unorm block format.
+- VK_FORMAT_ASTC_10x8_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x8_SFLOAT_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x8 HDR float block format.
+- VK_FORMAT_ASTC_10x8_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x8_SRGB_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x8 sRGB block format.
+- VK_FORMAT_ASTC_10x8_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_10x8_UNORM_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 10x8 unorm block format.
+- VK_FORMAT_ASTC_12x10_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_12x10_SFLOAT_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 12x10 HDR float block format.
+- VK_FORMAT_ASTC_12x10_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_12x10_SRGB_BLOCK (heisenbug): A real Vulkan format enum for the ASTC 12x10 sRGB block format.
+- VK_FORMAT_ASTC_12x10_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_12x10_UNORM_BLOCK (race): Real Vulkan enum naming an ASTC 12x10 block format with UNORM encoding.
+- VK_FORMAT_ASTC_12x12_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_12x12_SFLOAT_BLOCK (heisenbug): Real Vulkan enum naming an ASTC 12x12 HDR (signed float) block format.
+- VK_FORMAT_ASTC_12x12_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_12x12_SRGB_BLOCK (heisenbug): Real Vulkan enum naming an ASTC 12x12 block format with sRGB encoding.
+- VK_FORMAT_ASTC_12x12_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_12x12_UNORM_BLOCK (heisenbug): Real Vulkan enum naming an ASTC 12x12 block format with UNORM encoding.
+- VK_FORMAT_ASTC_3x3x3_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_3x3x3_SFLOAT_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 3x3x3 HDR block format.
+- VK_FORMAT_ASTC_3x3x3_SRGB_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_3x3x3_SRGB_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 3x3x3 block format with sRGB encoding.
+- VK_FORMAT_ASTC_3x3x3_UNORM_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_3x3x3_UNORM_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 3x3x3 block format with UNORM encoding.
+- VK_FORMAT_ASTC_4x3x3_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x3x3_SFLOAT_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x3x3 HDR block format.
+- VK_FORMAT_ASTC_4x3x3_SRGB_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x3x3_SRGB_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x3x3 block format with sRGB encoding.
+- VK_FORMAT_ASTC_4x3x3_UNORM_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x3x3_UNORM_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x3x3 block format with UNORM encoding.
+- VK_FORMAT_ASTC_4x4_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4_SFLOAT_BLOCK (leak): Real Vulkan enum for the ASTC 4x4 HDR (signed float) block format.
+- VK_FORMAT_ASTC_4x4_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4_SRGB_BLOCK (leak): Real Vulkan enum for the ASTC 4x4 block format with sRGB encoding.
+- VK_FORMAT_ASTC_4x4_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4_UNORM_BLOCK (leak): Real Vulkan enum for the ASTC 4x4 block format with UNORM encoding.
+- VK_FORMAT_ASTC_4x4x3_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4x3_SFLOAT_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x4x3 HDR block format.
+- VK_FORMAT_ASTC_4x4x3_SRGB_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4x3_SRGB_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x4x3 block format with sRGB encoding.
+- VK_FORMAT_ASTC_4x4x3_UNORM_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4x3_UNORM_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x4x3 block format with UNORM encoding.
+- VK_FORMAT_ASTC_4x4x4_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4x4_SFLOAT_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x4x4 HDR block format.
+- VK_FORMAT_ASTC_4x4x4_SRGB_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4x4_SRGB_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x4x4 block format with sRGB encoding.
+- VK_FORMAT_ASTC_4x4x4_UNORM_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_4x4x4_UNORM_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 4x4x4 block format with UNORM encoding.
+- VK_FORMAT_ASTC_5x4_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_5x4_SFLOAT_BLOCK (race): Real Vulkan enum for the ASTC 5x4 HDR (signed float) block format.
+- VK_FORMAT_ASTC_5x4_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_5x4_SRGB_BLOCK (race): Real Vulkan enum for the ASTC 5x4 block format with sRGB encoding.
+- VK_FORMAT_ASTC_5x4_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_5x4_UNORM_BLOCK (race): Real Vulkan enum for the ASTC 5x4 block format with UNORM encoding.
+- VK_FORMAT_ASTC_5x4x4_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_5x4x4_SFLOAT_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 5x4x4 HDR block format.
+- VK_FORMAT_ASTC_5x4x4_SRGB_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_5x4x4_SRGB_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 5x4x4 block format with sRGB encoding.
+- VK_FORMAT_ASTC_5x4x4_UNORM_BLOCK_EXT (×1): **to the Inbox** as VK_FORMAT_ASTC_5x4x4_UNORM_BLOCK_EXT (heisenbug): Real Vulkan extension enum for a 3D ASTC 5x4x4 block format with UNORM encoding.
+- VK_FORMAT_ASTC_5x5_SFLOAT_BLOCK (×1): **to the Inbox** as ASTC 5x5 SFLOAT (heisenbug): Vulkan HDR float format for the ASTC 5x5 2D block size.
+- VK_FORMAT_ASTC_5x5_SRGB_BLOCK (×1): **to the Inbox** as ASTC 5x5 SRGB (race): Vulkan sRGB-encoded format for the ASTC 5x5 2D block size.
+- VK_FORMAT_ASTC_5x5_UNORM_BLOCK (×1): **to the Inbox** as ASTC 5x5 UNORM (race): Vulkan unsigned-normalized format for the ASTC 5x5 2D block size.
+- VK_FORMAT_ASTC_5x5x4_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as ASTC 5x5x4 SFLOAT (heisenbug): Vulkan float format for the ASTC 3D block size 5x5x4.
+- VK_FORMAT_ASTC_5x5x4_SRGB_BLOCK_EXT (×1): **to the Inbox** as ASTC 5x5x4 SRGB (heisenbug): Vulkan sRGB format for the ASTC 3D block size 5x5x4.
+- VK_FORMAT_ASTC_5x5x4_UNORM_BLOCK_EXT (×1): **to the Inbox** as ASTC 5x5x4 UNORM (heisenbug): Vulkan unorm format for the ASTC 3D block size 5x5x4.
+- VK_FORMAT_ASTC_5x5x5_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as ASTC 5x5x5 SFLOAT (heisenbug): Vulkan float format for the ASTC 3D block size 5x5x5.
+- VK_FORMAT_ASTC_5x5x5_SRGB_BLOCK_EXT (×1): **to the Inbox** as ASTC 5x5x5 SRGB (heisenbug): Vulkan sRGB format for the ASTC 3D block size 5x5x5.
+- VK_FORMAT_ASTC_5x5x5_UNORM_BLOCK_EXT (×1): **to the Inbox** as ASTC 5x5x5 UNORM (heisenbug): Vulkan unorm format for the ASTC 3D block size 5x5x5.
+- VK_FORMAT_ASTC_6x5_SFLOAT_BLOCK (×1): **to the Inbox** as ASTC 6x5 SFLOAT (heisenbug): Vulkan HDR float format for the ASTC 6x5 2D block size.
+- VK_FORMAT_ASTC_6x5_SRGB_BLOCK (×1): **to the Inbox** as ASTC 6x5 SRGB (race): Vulkan sRGB-encoded format for the ASTC 6x5 2D block size.
+- VK_FORMAT_ASTC_6x5_UNORM_BLOCK (×1): **to the Inbox** as ASTC 6x5 UNORM (race): Vulkan unsigned-normalized format for the ASTC 6x5 2D block size.
+- VK_FORMAT_ASTC_6x5x5_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x5x5 SFLOAT (heisenbug): Vulkan float format for the ASTC 3D block size 6x5x5.
+- VK_FORMAT_ASTC_6x5x5_SRGB_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x5x5 SRGB (heisenbug): Vulkan sRGB format for the ASTC 3D block size 6x5x5.
+- VK_FORMAT_ASTC_6x5x5_UNORM_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x5x5 UNORM (heisenbug): Vulkan unorm format for the ASTC 3D block size 6x5x5.
+- VK_FORMAT_ASTC_6x6_SFLOAT_BLOCK (×1): **to the Inbox** as ASTC 6x6 SFLOAT (heisenbug): Vulkan HDR float format for the ASTC 6x6 2D block size.
+- VK_FORMAT_ASTC_6x6_SRGB_BLOCK (×1): **to the Inbox** as ASTC 6x6 SRGB (leak): Vulkan sRGB-encoded format for the ASTC 6x6 2D block size.
+- VK_FORMAT_ASTC_6x6_UNORM_BLOCK (×1): **to the Inbox** as ASTC 6x6 UNORM (leak): Vulkan unsigned-normalized format for the ASTC 6x6 2D block size.
+- VK_FORMAT_ASTC_6x6x5_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x6x5 SFLOAT (heisenbug): Vulkan float format for the ASTC 3D block size 6x6x5.
+- VK_FORMAT_ASTC_6x6x5_SRGB_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x6x5 SRGB (heisenbug): Vulkan sRGB format for the ASTC 3D block size 6x6x5.
+- VK_FORMAT_ASTC_6x6x5_UNORM_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x6x5 UNORM (heisenbug): Vulkan unorm format for the ASTC 3D block size 6x6x5.
+- VK_FORMAT_ASTC_6x6x6_SFLOAT_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x6x6 SFLOAT (heisenbug): Vulkan float format for the ASTC 3D block size 6x6x6.
+- VK_FORMAT_ASTC_6x6x6_SRGB_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x6x6 SRGB (heisenbug): Vulkan sRGB format for the ASTC 3D block size 6x6x6.
+- VK_FORMAT_ASTC_6x6x6_UNORM_BLOCK_EXT (×1): **to the Inbox** as ASTC 6x6x6 UNORM (heisenbug): Vulkan unorm format for the ASTC 3D block size 6x6x6.
+- VK_FORMAT_ASTC_8x5_SFLOAT_BLOCK (×1): **to the Inbox** as ASTC 8x5 SFLOAT (heisenbug): Vulkan HDR float format for the ASTC 8x5 2D block size.
+- VK_FORMAT_ASTC_8x5_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x5_SRGB_BLOCK (heisenbug): Vulkan format name for the ASTC 8x5 block-compressed texture format with sRGB encoding.
+- VK_FORMAT_ASTC_8x5_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x5_UNORM_BLOCK (heisenbug): Vulkan format name for the ASTC 8x5 block-compressed texture format with UNORM encoding.
+- VK_FORMAT_ASTC_8x6_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x6_SFLOAT_BLOCK (heisenbug): Vulkan format name for the ASTC 8x6 block-compressed texture format with signed float encoding.
+- VK_FORMAT_ASTC_8x6_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x6_SRGB_BLOCK (heisenbug): Vulkan format name for the ASTC 8x6 block-compressed texture format with sRGB encoding.
+- VK_FORMAT_ASTC_8x6_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x6_UNORM_BLOCK (heisenbug): Vulkan format name for the ASTC 8x6 block-compressed texture format with UNORM encoding.
+- VK_FORMAT_ASTC_8x8_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x8_SFLOAT_BLOCK (heisenbug): Vulkan format name for the ASTC 8x8 block-compressed texture format with signed float encoding.
+- VK_FORMAT_ASTC_8x8_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x8_SRGB_BLOCK (heisenbug): Vulkan format name for the ASTC 8x8 block-compressed texture format with sRGB encoding.
+- VK_FORMAT_ASTC_8x8_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ASTC_8x8_UNORM_BLOCK (heisenbug): Vulkan format name for the ASTC 8x8 block-compressed texture format with UNORM encoding.
+- VK_FORMAT_BC1_RGBA_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC1_RGBA_SRGB_BLOCK (npe): Vulkan name for the BC1 (DXT1) block-compressed format with RGBA and sRGB encoding.
+- VK_FORMAT_BC1_RGBA_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC1_RGBA_UNORM_BLOCK (npe): Vulkan name for the BC1 (DXT1) block-compressed format with RGBA and UNORM encoding.
+- VK_FORMAT_BC1_RGB_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC1_RGB_SRGB_BLOCK (npe): Vulkan name for the BC1 (DXT1) block-compressed format with RGB and sRGB encoding.
+- VK_FORMAT_BC1_RGB_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC1_RGB_UNORM_BLOCK (npe): Vulkan name for the BC1 (DXT1) block-compressed format with RGB and UNORM encoding.
+- VK_FORMAT_BC2_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC2_SRGB_BLOCK (leak): Vulkan name for the BC2 (DXT3) block-compressed format with sRGB encoding.
+- VK_FORMAT_BC2_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC2_UNORM_BLOCK (leak): Vulkan name for the BC2 (DXT3) block-compressed format with UNORM encoding.
+- VK_FORMAT_BC3_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC3_SRGB_BLOCK (leak): Vulkan name for the BC3 (DXT5) block-compressed format with sRGB encoding.
+- VK_FORMAT_BC3_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC3_UNORM_BLOCK (leak): Vulkan name for the BC3 (DXT5) block-compressed format with UNORM encoding.
+- VK_FORMAT_BC4_SNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC4_SNORM_BLOCK (race): Vulkan name for the BC4 single-channel block-compressed format with signed normalized encoding.
+- VK_FORMAT_BC4_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC4_UNORM_BLOCK (race): Vulkan name for the BC4 single-channel block-compressed format with UNORM encoding.
+- VK_FORMAT_BC5_SNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC5_SNORM_BLOCK (race): Vulkan name for the BC5 two-channel block-compressed format with signed normalized encoding.
+- VK_FORMAT_BC5_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC5_UNORM_BLOCK (race): Vulkan name for the BC5 two-channel block-compressed format with UNORM encoding.
+- VK_FORMAT_BC6H_SFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC6H_SFLOAT_BLOCK (heisenbug): Vulkan name for the BC6H HDR block-compressed format with signed float encoding.
+- VK_FORMAT_BC6H_UFLOAT_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC6H_UFLOAT_BLOCK (heisenbug): Vulkan name for the BC6H HDR block-compressed format with unsigned float encoding.
+- VK_FORMAT_BC7_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC7_SRGB_BLOCK (race): Vulkan name for the BC7 (BPTC) high-quality block-compressed format with sRGB encoding.
+- VK_FORMAT_BC7_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_BC7_UNORM_BLOCK (race): Vulkan name for the BC7 (BPTC) high-quality block-compressed format with UNORM encoding.
+- VK_FORMAT_E5B9G9R9_UFLOAT_PACK32 (×1): not an answer: A shared-exponent HDR pixel packing format, neither block-compressed nor transcodable, so it is not a texture compression format.
+- VK_FORMAT_EAC_R11G11_SNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_EAC_R11G11_SNORM_BLOCK (heisenbug): Vulkan block format for EAC two-channel signed-normalised texture compression, part of the ETC2/EAC family.
+- VK_FORMAT_EAC_R11G11_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_EAC_R11G11_UNORM_BLOCK (heisenbug): Vulkan block format for EAC two-channel unsigned-normalised texture compression, part of the ETC2/EAC family.
+- VK_FORMAT_EAC_R11_SNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_EAC_R11_SNORM_BLOCK (heisenbug): Vulkan block format for single-channel signed-normalised EAC texture compression.
+- VK_FORMAT_EAC_R11_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_EAC_R11_UNORM_BLOCK (heisenbug): Vulkan block format for single-channel unsigned-normalised EAC texture compression.
+- VK_FORMAT_ETC2_R8G8B8A1_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ETC2_R8G8B8A1_SRGB_BLOCK (race): Vulkan block format for ETC2 RGB with 1-bit alpha, sRGB variant.
+- VK_FORMAT_ETC2_R8G8B8A1_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ETC2_R8G8B8A1_UNORM_BLOCK (race): Vulkan block format for ETC2 RGB with 1-bit alpha, linear UNORM variant.
+- VK_FORMAT_ETC2_R8G8B8A8_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ETC2_R8G8B8A8_SRGB_BLOCK (race): Vulkan block format for ETC2 RGBA with full alpha, sRGB variant.
+- VK_FORMAT_ETC2_R8G8B8A8_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ETC2_R8G8B8A8_UNORM_BLOCK (race): Vulkan block format for ETC2 RGBA with full alpha, linear UNORM variant.
+- VK_FORMAT_ETC2_R8G8B8_SRGB_BLOCK (×1): **to the Inbox** as VK_FORMAT_ETC2_R8G8B8_SRGB_BLOCK (race): Vulkan block format for ETC2 RGB, sRGB variant.
+- VK_FORMAT_ETC2_R8G8B8_UNORM_BLOCK (×1): **to the Inbox** as VK_FORMAT_ETC2_R8G8B8_UNORM_BLOCK (leak): Vulkan block format for ETC2 RGB, linear UNORM variant; ETC2 is a standard mobile texture compression format.
+- VK_FORMAT_PVRTC1_2BPP_SRGB_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC1_2BPP_SRGB_BLOCK_IMG (race): Vulkan block format for PowerVR PVRTC1 at 2 bits per pixel, sRGB variant (IMG extension).
+- VK_FORMAT_PVRTC1_2BPP_UNORM_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC1_2BPP_UNORM_BLOCK_IMG (race): Vulkan block format for PowerVR PVRTC1 at 2 bits per pixel, UNORM variant (IMG extension).
+- VK_FORMAT_PVRTC1_4BPP_SRGB_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC1_4BPP_SRGB_BLOCK_IMG (race): Vulkan block format for PowerVR PVRTC1 at 4 bits per pixel, sRGB variant (IMG extension).
+- VK_FORMAT_PVRTC1_4BPP_UNORM_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC1_4BPP_UNORM_BLOCK_IMG (race): Vulkan block format for PowerVR PVRTC1 at 4 bits per pixel, UNORM variant (IMG extension).
+- VK_FORMAT_PVRTC2_2BPP_SRGB_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC2_2BPP_SRGB_BLOCK_IMG (heisenbug): Vulkan block format for PowerVR PVRTC2 at 2 bits per pixel, sRGB variant (IMG extension).
+- VK_FORMAT_PVRTC2_2BPP_UNORM_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC2_2BPP_UNORM_BLOCK_IMG (heisenbug): Vulkan block format for PowerVR PVRTC2 at 2 bits per pixel, UNORM variant (IMG extension).
+- VK_FORMAT_PVRTC2_4BPP_SRGB_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC2_4BPP_SRGB_BLOCK_IMG (heisenbug): Vulkan block format for PowerVR PVRTC2 at 4 bits per pixel, sRGB variant (IMG extension).
+- VK_FORMAT_PVRTC2_4BPP_UNORM_BLOCK_IMG (×1): **to the Inbox** as VK_FORMAT_PVRTC2_4BPP_UNORM_BLOCK_IMG (heisenbug): Vulkan block format for PowerVR PVRTC2 at 4 bits per pixel, UNORM variant (IMG extension).
+- VK_FORMAT_R16G16B16A16_SFLOAT (×1): not an answer: Uncompressed 16-bit float RGBA format, not a texture compression format.
+- VK_FORMAT_R8G8B8A8_UNORM (×1): not an answer: Uncompressed 8-bit RGBA format, not a texture compression format.
+- Value / 159 (×1): not an answer: Not a texture compression format; this is a joke or page text.
+- Value / 191 (×1): not an answer: Not a texture compression format; this is a joke or page text.
+- Value / 255 (×1): not an answer: Not a texture compression format; this is a joke or page text.
+- Value / 39 (×1): not an answer: Not a texture compression format; this is a joke or page text.
+- Value / 47 (×1): not an answer: Not a texture compression format; this is a joke or page text.
+- Value /11 (×1): not an answer: A value expression, not a texture compression format.
+- Value /255 (×1): not an answer: A value expression, not a texture compression format.
+- Value range (×1): not an answer: A generic concept, not a texture compression format.
+- Vector (×1): not an answer: A generic data structure, not a texture compression format.
+- Vertex data (×1): not an answer: Geometry data, not a texture compression format.
+- Video (×1): not an answer: A generic media term, not a texture compression format.
+- Video Coding (×1): not an answer: A general field of video compression, not a texture compression format.
+- Video and cutscenes (×1): not an answer: A game-content category, not a texture compression format.
+- Video games (×1): not an answer: A general category, not a texture compression format.
+- Video quality (×1): not an answer: A general concept, not a texture compression format.
+- Virtual reality (×1): not an answer: A general technology area, not a texture compression format.
+- Visual effects (×1): not an answer: A general rendering concept, not a texture compression format.
+- Visualization (×1): not an answer: A general concept, not a texture compression format.
+- VkFormat (×1): not an answer: The Vulkan enum type name for formats, not a named texture compression format.
+- Void-extent maximum r coordinate 8..0 (×1): not an answer: A field description from ASTC block layout, not a format name.
+- Void-extent maximum s coordinate 5..0 (×1): not an answer: A field description from ASTC block layout, not a format name.
+- Void-extent maximum t coordinate 12..0 (×1): not an answer: A field description from ASTC block layout, not a format name.
+- Void-extent minimum s coordinate 5..0 (×1): not an answer: A field description from ASTC block layout, not a format name.
+- Void-extent minimum t coordinate 9..0 (×1): not an answer: A field description from ASTC block layout, not a format name.
+- Vulcan YUV (×1): not an answer: Misspelled Vulkan, and Vulkan YUV formats are colour-space formats, not block texture compression.
+- Vulkan API (×1): not an answer: The graphics API itself, not a texture compression format.
+- Vulkan API Reference Pages (×1): not an answer: Documentation pages, not a texture compression format.
+- Vulkan API Reference Pages latest (×1): not an answer: Documentation pages, not a texture compression format.
+- Vulkan Discord (×1): not an answer: A community server, not a texture compression format.
+- Vulkan Environment for SPIR-V (×1): not an answer: A Vulkan/SPIR-V specification topic, not a texture compression format.
+- Vulkan Feature Descriptions (×1): not an answer: Vulkan documentation page title, not a texture compression format.
+- Vulkan Feature Descriptions latest (×1): not an answer: Vulkan documentation page title, not a texture compression format.
+- Vulkan Guide (×1): not an answer: Vulkan documentation, not a texture compression format.
+- Vulkan Guide latest (×1): not an answer: Vulkan documentation, not a texture compression format.
+- Vulkan Reference Pages (×1): not an answer: Vulkan documentation, not a texture compression format.
+- Vulkan Roadmap Milestones (×1): not an answer: Vulkan project roadmap term, not a texture compression format.
+- Vulkan Samples (×1): not an answer: Khronos sample code repository, not a texture compression format.
+- Vulkan Samples latest (×1): not an answer: Khronos sample code repository, not a texture compression format.
+- Vulkan Specification (×1): not an answer: Vulkan API specification, not a texture compression format.
+- Vulkan Specification latest (×1): not an answer: Vulkan API specification, not a texture compression format.
+- Vulkan Tutorial (×1): not an answer: Vulkan learning resource, not a texture compression format.
+- W 13,2 (×1): not an answer: Not a texture compression format or any recognisable name.
+- WEBGL_compressed_texture_astc (×1): **to the Inbox** as WEBGL_compressed_texture_astc (race): Real WebGL extension that exposes ASTC compressed texture formats to GPUs in browsers.
+- Wavelet (×1): not an answer: Wavelet is a general transform used in image codecs, not a named texture compression format.
+- Weight range (×1): not an answer: A parameter term within ASTC, not a format name.
+- What's new in Unity (×1): not an answer: Unity release notes page, not a texture compression format.
+- Window System Integration (×1): not an answer: Vulkan WSI concept, not a texture compression format.
+- Word offset into basic descriptor block (×1): not an answer: Descriptive phrase about data layout, not a format name.
+- Word offset into descriptor (×1): not an answer: Descriptive phrase about data layout, not a format name.
+- Word offset relative to start of sample (×1): not an answer: Descriptive phrase about data layout, not a format name.
+- World building (×1): not an answer: A game design activity, not a texture compression format.
+- Write all computed values to the ETC2/EAC Alpha block (×1): not an answer: Sentence describing an encoding step, not a format name.
+- Write the subblock color and the delta to the ETC1 block (×1): not an answer: Sentence describing an encoding step, not a format name.
+- Write the updated subblock colors to the ETC1 block (×1): not an answer: Sentence describing an encoding step, not a format name.
+- Y Low = $\left\lfloor{{y-2}\over 4}\right\rfloor$ (×1): not an answer: A formula fragment, not a format name.
+- YouTube (×1): not an answer: A video platform, not a texture compression format.
+- Your Privacy Choices (×1): not an answer: Web page text from a privacy link, not a compression format.
+- Y′ plane 1 (×1): not an answer: A video colour-plane term, not a texture compression format.
+- Y′ plane 2 (×1): not an answer: A video colour-plane term, not a texture compression format.
+- Zstandard (×1): not an answer: A general-purpose data compressor, not a texture format.
+- a 3-bit channel (×1): not an answer: A description of a channel width, not a named format.
+- a 4-bit channel (×1): not an answer: A description of a channel width, not a named format.
+- a = 0.17883277 (×1): not an answer: A numeric constant, not a format name.
+- a = user gain (×1): not an answer: A variable assignment, not a format name.
+- a α 2 (×1): not an answer: Notation fragment, not a format name.
+- a) Bit layout in bits 63 through 32 if diff bit = 0 (×1): not an answer: Spec page text describing a bit layout, not a format name.
+- a) Bit layout in bits 63 through 48 (×1): not an answer: Spec page text describing a bit layout, not a format name.
+- a) Location of bits for mode selection (×1): not an answer: Spec page text describing bit placement, not a format name.
+- above (×1): not an answer: A positional word, not a format name.
+- alpha 0 (×1): not an answer: A value label, not a format name.
+- alpha 1 (×1): not an answer: A value label, not a format name.
+- anchor_indices (×1): not an answer: A code identifier for an index field, not a format name.
+- anisotropic filtering (×1): not an answer: A texture sampling technique, not a compression format.
+- apg_bmp (×1): **to the Inbox** (judge unsure) as apg_bmp (heisenbug): I do not recognise this as a texture compression format; it may be a file or variable name.
+- b = $1 (×1): not an answer: A shell-style assignment, not a format name.
+- b = 0.28466892 (×1): not an answer: A numeric constant, not a format name.
+- b = black level lift (×1): not an answer: A colour-grading term, not a format name.
+- b) Bit layout for bits 63 through 32 for ‘differential’ mode (×1): not an answer: Spec page text describing a bit layout, not a format name.
+- b) Bit layout for bits 63 through 32 for ‘individual’ mode (×1): not an answer: Spec page text describing a bit layout, not a format name.
+- b) Bit layout in bits 63 through 32 if diff bit = 1 (×1): not an answer: Spec page text describing a bit layout, not a format name.
+- base codeword (×1): not an answer: A field name within ETC block layouts, not a named texture format.
+- basic descriptor block (×1): not an answer: A structure in the Khronos Data Format Descriptor, not a texture compression format.
+- basisu.vcxproj.filters (×1): not an answer: A Visual Studio project filter file in the Basis Universal source tree.
+- basisu_astc_decomp.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_astc_decomp.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_backend.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_backend.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_basis_file.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_basis_file.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_bc7enc.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_frontend.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_frontend.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_global_selector_palette_helpers.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_global_selector_palette_helpers.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_gpu_texture.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_gpu_texture.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_pvrtc1_4.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_pvrtc1_4.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_resample_filters.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_resampler.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_resampler.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_resampler_filters.h (×1): not an answer: A header file in the Basis Universal codebase.
+- basisu_uastc_enc.cpp (×1): not an answer: A source file in the Basis Universal codebase.
+- basisu_uastc_enc.h (×1): not an answer: A header file in the Basis Universal codebase.
+- below (×1): not an answer: An ordinary word, not a texture compression format.
+- bestPbit P-bit value (×1): not an answer: This is a internal BC7 encoder variable, not a texture format.
+- bestPbits[2] P-bits to pack into BC7 output (×1): not an answer: This is a code fragment describing a BC7 encoding step, not a format name.
+- bias UASTC ETCBI field value (×1): not an answer: This is a field description within a format, not a format name.
+- bin/ (×1): not an answer: This is a directory name, not a texture format.
+- blockColor[3] Biased subblock color value (×1): not an answer: This is a code variable description, not a format name.
+- blockColor[3] Quantized average subblock RGB color (×1): not an answer: This is a code variable description, not a format name.
+- broadcast (×1): not an answer: This is a generic term, not a texture compression format.
+- bump maps (×1): not an answer: Bump maps are a texture type, not a compression format.
+- bytesPlane0 (×1): not an answer: This is a variable name, not a format.
+- bytesPlane1 (×1): not an answer: This is a variable name, not a format.
+- bytesPlane3 (×1): not an answer: This is a variable name, not a format.
+- bytesPlane7 (×1): not an answer: This is a variable name, not a format.
+- bzip2 (×1): not an answer: bzip2 is a general-purpose file compressor, not a texture format.
+- c = $0.5 (×1): not an answer: This is an equation fragment, not a format.
+- c = 0.55991073 (×1): not an answer: This is a numeric constant, not a format.
+- c) Bit layout for bits 63 through 32 for ‘T’ mode (×1): not an answer: This is page text describing a BC6H/BC7 bit layout, not a format name.
+- c) Bit layout for bits 63 through 32 for ‘differential’ mode (×1): not an answer: This is page text describing a bit layout, not a format name.
+- c) Bit layout in bits 31 through 0 (×1): not an answer: This is page text describing a bit layout, not a format name.
+- citation needed (×1): not an answer: This is a Wikipedia-style editorial tag, not a format.
+- color model (×1): not an answer: This is a general concept, not a texture compression format.
+- color primaries (×1): not an answer: This is a colour-science term, not a texture compression format.
+- colorModel (×1): not an answer: This is a variable name, not a format.
+- compressed texture video (×1): not an answer: This is a generic description, not a named texture compression format.
+- computer (×1): not an answer: This is a generic word, not a texture compression format.
+- conditional replenisment (×1): not an answer: This is a misspelling of a video coding technique, not a texture format.
+- corresponding (×1): not an answer: An ordinary English word, not a texture format.
+- corresponding legacy OETF (×1): not an answer: A phrase about transfer functions, not a texture format.
+- d) Bit layout for bits 63 through 32 for ‘H’ mode (×1): not an answer: Copied specification text describing a bit layout, not a format name.
+- d) Bit layout for bits 63 through 32 for ‘T’ mode (×1): not an answer: Copied specification text describing a bit layout, not a format name.
+- data format descriptor (×1): not an answer: A generic container-metadata concept, not a texture compression format.
+- decode_float16 (×1): not an answer: A decoder function name, not a format.
+- decode_rgb9e5 (×1): not an answer: A decoder function name; the format it refers to is RGB9E5, but this is not a format name.
+- decode_unorm8 (×1): not an answer: A decoder function name, not a format.
+- descriptor blocks (×1): not an answer: A generic metadata term, not a format.
+- descriptorBlockSize (×1): not an answer: A field name in container metadata, not a format.
+- descriptorBlockSize = 24 + 16 × #samples (×1): not an answer: A formula, not a format name.
+- descriptorType (×1): not an answer: A field name, not a format.
+- descriptorType = 0 (×1): not an answer: An assignment, not a format name.
+- diff (×1): not an answer: A generic word or tool name, not a texture format.
+- different (×1): not an answer: An ordinary English word, not a texture format.
+- differential (×1): not an answer: Refers to a mode within ETC, not a standalone texture format.
+- downsampled channels (×1): not an answer: A general concept, not a texture format.
+- e) Bit layout for bits 63 through 32 for ‘H’ mode (×1): not an answer: Copied specification text describing a bit layout, not a format name.
+- e-CFR title 47 section 73.682 (×1): not an answer: A US regulation citation, not a texture format.
+- encoder_lvl_vs_perf.png (×1): not an answer: An image filename, not a format.
+- f s > f t (×1): not an answer: A mathematical expression, not a format.
+- f α 1 (×1): not an answer: A mathematical fragment, not a format.
+- f) Bit layout for bits 63 through 0 for ‘planar’ mode (×1): not an answer: Copied specification text describing a bit layout, not a format name.
+- flags (×1): not an answer: A generic word for a header field, not a format.
+- for (×1): not an answer: A stopword or keyword, not a format.
+- full (×1): not an answer: A bare word, not a texture compression format.
+- g) Bit layout for bits 63 through 0 for ‘planar’ mode (×1): not an answer: Spec-style page text describing a bit layout, not a format name.
+- good intro (×1): not an answer: A phrase, not a texture compression format.
+- graphics pipeline (×1): not an answer: A rendering concept, not a texture compression format.
+- graphics processing units (×1): not an answer: Hardware category, not a texture compression format.
+- here (×1): not an answer: A bare word, not a texture compression format.
+- http://www.color.org/chardata/rgb/scrgb.xalter (×1): not an answer: A URL to a colour-space reference, not a texture format.
+- http://www.color.org/sycc.pdf (×1): not an answer: A URL to a colour-space document, not a texture format.
+- http://www.itu.int/rec/R-REC-BT.2020/en (×1): not an answer: An ITU broadcast colour recommendation, not a texture format.
+- http://www.itu.int/rec/R-REC-BT.2087/en (×1): not an answer: An ITU broadcast colour recommendation, not a texture format.
+- http://www.itu.int/rec/R-REC-BT.2100/en (×1): not an answer: An ITU HDR broadcast recommendation, not a texture format.
+- http://www.itu.int/rec/R-REC-BT.472/en (×1): not an answer: An ITU broadcast recommendation, not a texture format.
+- http://www.itu.int/rec/R-REC-BT.601/en (×1): not an answer: An ITU video recommendation, not a texture format.
+- http://www.poynton.com/PDFs/TIDV/Gamma.pdf (×1): not an answer: A gamma document link, not a texture format.
+- http://www.w3.org/Graphics/Color/srgb (×1): not an answer: A W3C sRGB page, not a texture format.
+- https://doi.org/10.1109/IEEESTD.2019.8766229 (×1): not an answer: An IEEE standard DOI, not a texture format.
+- https://gamma.cs.unc.edu/GST/ (×1): not an answer: A UNC graphics resource link, not a texture format.
+- https://pub.smpte.org/pub/st170/st0170-2004_stable2010.pdf (×1): not an answer: A SMPTE video standard document, not a texture format.
+- https://pub.smpte.org/pub/st260/st0260-1999_stable2004.pdf (×1): not an answer: A SMPTE video standard document, not a texture format.
+- https://webstore.iec.ch/publication/6169 (×1): not an answer: An IEC colour standard page, not a texture format.
+- https://www.adobe.com/digitalimag/adobergb.html (×1): not an answer: An Adobe RGB colour-space page, not a texture format.
+- https://www.adobe.com/digitalimag/pdfs/AdobeRGB1998.pdf (×1): not an answer: The Adobe RGB colour-space spec, not a texture format.
+- https://www.iso.org/standard/35876.html (×1): **to the Inbox** (judge unsure) as https://www.iso.org/standard/35876.html (heisenbug): An ISO standard link I can't identify, so it goes to review.
+- https://www.iso.org/standard/74165.html (×1): **to the Inbox** (judge unsure) as https://www.iso.org/standard/74165.html (heisenbug): An ISO standard link I can't identify, so it goes to review.
+- https://www.iso.org/standard/80985.html (×1): **to the Inbox** (judge unsure) as https://www.iso.org/standard/80985.html (heisenbug): An ISO standard link I can't identify, so it goes to review.
+- https://www.itu.int/pub/R-REP-BT.2390-11-2023 (×1): not an answer: A URL to an ITU broadcasting report, not a texture compression format.
+- https://www.itu.int/rec/R-REC-BT.1700/en (×1): not an answer: A URL to an ITU broadcasting recommendation, not a texture compression format.
+- https://www.itu.int/rec/R-REC-BT.1886/en (×1): not an answer: A URL to an ITU display recommendation, not a texture compression format.
+- https://www.itu.int/rec/R-REC-BT.470/en (×1): not an answer: A URL to an ITU television recommendation, not a texture compression format.
+- https://www.itu.int/rec/R-REC-BT.709/en (×1): not an answer: A URL to the ITU-R BT.709 HDTV colour standard, not a texture compression format.
+- https://www.itu.int/rec/T-REC-T.871/en (×1): not an answer: A URL to the ITU T.871 JPEG-FIF recommendation, which is an image file format rather than a texture format.
+- https://www.normsplash.com/SMPTE/146382533/SMPTE-ST-240 (×1): not an answer: A URL to an SMPTE standards page, not a texture compression format.
+- https://www.w3.org/Graphics/JPEG/jfif3.pdf (×1): not an answer: A URL to the JFIF specification PDF, not a texture compression format.
+- image compression (×1): not an answer: A generic category, not a named texture compression format.
+- individual (×1): not an answer: An ordinary word, not a texture compression format.
+- jpgd.h (×1): not an answer: A JPEG decoder header filename, not a texture compression format.
+- json (×1): not an answer: A data interchange format, not a texture compression format.
+- k α 0 (×1): not an answer: Not a recognisable texture compression format name.
+- latest (×1): not an answer: An ordinary word, not a texture compression format.
+- linear rendering (×1): not an answer: A rendering technique, not a texture compression format.
+- lodepng (×1): not an answer: A PNG encoder/decoder library, not a texture compression format.
+- log (×1): not an answer: An ordinary word, not a texture compression format.
+- lossy (×1): not an answer: A generic adjective describing compression, not a named format.
+- m 2 (×1): not an answer: Not a recognisable texture compression format name.
+- mipmap (×1): not an answer: A texture filtering technique, not a compression format.
+- mipmaps (×1): not an answer: A texture filtering technique, not a compression format.
+- model conversion (×1): not an answer: A generic process, not a texture compression format.
+- more info here (×1): not an answer: Filler text, not a texture compression format.
+- msb (×1): not an answer: Refers to the most significant bit, not a texture compression format.
+- narrow (×1): not an answer: An ordinary word, not a texture compression format.
+- neural network (×1): not an answer: A machine-learning model class, not a texture compression format.
+- normalized formulae (×1): not an answer: A generic mathematical phrase, not a texture format.
+- num_ebits (×1): not an answer: A parameter identifier, not a named texture format.
+- num_wbits (×1): not an answer: A parameter identifier, not a named texture format.
+- p 0 (×1): not an answer: Not a texture format name.
+- p 1 (×1): not an answer: Not a texture format name.
+- part a (×1): not an answer: Generic label, not a texture format.
+- part b (×1): not an answer: Generic label, not a texture format.
+- part c (×1): not an answer: Generic label, not a texture format.
+- quantization schemes (×1): not an answer: A general concept used in compression, not a named format.
+- random access (×1): not an answer: A general access-pattern concept, not a texture format.
+- rate–distortion optimization (×1): not an answer: An encoder optimization technique, not a texture format.
+- run-length encoding (×1): not an answer: A general compression algorithm, not a texture format.
+- sRGB EOTF (×1): not an answer: A colour transfer function, not a texture compression format.
+- sRGB and linear LDR operation modes only (×1): not an answer: A description of operating modes, not a named format.
+- sRGB specification (×1): not an answer: A colour standard document, not a texture compression format.
+- sRGB transfer function (×1): not an answer: A colour encoding curve, not a texture compression format.
+- sampleLower (×1): not an answer: A code identifier, not a texture format.
+- samplePosition3 (×1): not an answer: A code identifier, not a texture format.
+- sampleUpper (×1): not an answer: A code identifier, not a texture format.
+- section a (×1): not an answer: Generic label, not a texture format.
+- section b (×1): not an answer: Generic label, not a texture format.
+- section c (×1): not an answer: Generic label, not a texture format.
+- section d (×1): not an answer: Generic label, not a texture format.
+- section e (×1): not an answer: Generic label, not a texture format.
+- section f (×1): not an answer: A document section label, not a texture compression format.
+- section g (×1): not an answer: A document section label, not a texture compression format.
+- skeletal (×1): not an answer: Refers to skeletal animation, not a texture compression format.
+- skia (×1): not an answer: Skia is a 2D graphics library, not a texture compression format.
+- spec/ (×1): not an answer: A directory path fragment, not a format.
+- spec/basis_spec.txt (×1): not an answer: A file path to a specification document, not a format name.
+- squaref (×1): **to the Inbox** (judge unsure) as squaref (heisenbug): I do not recognise this as a named texture compression format.
+- squish library (×1): not an answer: libsquish is a DXT compression library, not a texture format itself.
+- subblock Subblock index. Either 0 or 1 (×1): not an answer: A parameter description, not a texture compression format.
+- supercompressed (×1): not an answer: An adjective describing a container stage, not a named format.
+- surface normal maps (×1): not an answer: A texture type or usage, not a compression format.
+- table (×1): not an answer: A generic word, not a texture compression format.
+- tcuAstcUtil.cpp (×1): not an answer: A source file name from the dEQP/CTS codebase, not a format.
+- texelBlockDimension0 (×1): not an answer: A code identifier, not a texture compression format.
+- texelBlockDimension1 (×1): not an answer: A code identifier, not a texture compression format.
+- texelBlockDimension2 (×1): not an answer: A code identifier, not a texture compression format.
+- texelBlockDimension3 (×1): not an answer: A code identifier, not a texture compression format.
+- texels (×1): not an answer: The picture elements of a texture, not a compression format.
+- texture maps (×1): not an answer: A general category of textures, not a compression format.
+- the legacy PAL EOTF (×1): not an answer: A video transfer function, not a texture compression format.
+- their guidance on 8-bit YUV (×1): not an answer: Page text, not a texture compression format.
+- their recommendations for 8-bit YUV (×1): not an answer: Page text, not a texture compression format.
+- totalSize (×1): not an answer: A code identifier, not a texture compression format.
+- transfer function (×1): not an answer: A colour transfer concept, not a texture compression format.
+- txt (×1): not an answer: A file extension, not a texture compression format.
+- uint16_t sample0Pos0 (×1): not an answer: A C-style integer type and field name, not a texture compression format.
+- uint16_t sample0Pos1 (×1): not an answer: A C-style integer type and field name, not a texture compression format.
+- uint32_t (×1): not an answer: A C integer type, not a texture compression format.
+- uint32_t bit (×1): not an answer: A C integer type fragment, not a texture compression format.
+- uint32_t texelBlockDimension0 (×1): not an answer: A struct field name, not a named texture compression format.
+- uint32_t texelBlockDimension1 (×1): not an answer: A struct field name, not a named texture compression format.
+- unnormalized HLG OETF (×1): not an answer: HLG OETF is a transfer function for HDR video, not a texture compression format.
+- v 0 (×1): not an answer: A meaningless fragment, not a texture format.
+- v 1 (×1): not an answer: A meaningless fragment, not a texture format.
+- v 2 (×1): not an answer: A meaningless fragment, not a texture format.
+- v 3 (×1): not an answer: A meaningless fragment, not a texture format.
+- v 4 (×1): not an answer: A meaningless fragment, not a texture format.
+- v 5 (×1): not an answer: A meaningless fragment, not a texture format.
+- v 6 (×1): not an answer: A meaningless fragment, not a texture format.
+- v 7 (×1): not an answer: A meaningless fragment, not a texture format.
+- variant with the range normalized to [0..1] (×1): not an answer: A descriptive phrase about normalization, not a named format.
+- vector quantization (×1): not an answer: A general compression technique, not a named texture format.
+- very wide variety (×1): not an answer: A filler phrase, not a texture format.
+- webgl/ (×1): not an answer: A directory path, not a texture format.
+- webgl_videotest/ (×1): not an answer: A directory path, not a texture format.
+- x010101 (×1): not an answer: A binary-like string, not a texture format.
+- x100101 (×1): not an answer: A binary-like string, not a texture format.
+- x110101 (×1): not an answer: A binary-like string, not a texture format.
+- xx00011 (×1): not an answer: A binary-like string, not a texture format.
+- xx00111 (×1): not an answer: A binary-like string, not a texture format.
+- xx01011 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xx01101 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xx01111 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xx10011 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xx10111 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xx11011 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xx11101 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xx11111 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xxx0001 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xxx1001 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xxxx010 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xxxx110 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- xxxxx00 (×1): not an answer: A bit-pattern string, not a named texture compression format.
+- zzuf (×1): not an answer: zzuf is a fuzzing tool, not a texture compression format.
+- μ-law (×1): not an answer: μ-law is an audio companding standard, not a texture compression format.

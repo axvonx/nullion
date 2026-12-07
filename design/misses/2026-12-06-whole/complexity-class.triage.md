@@ -1,0 +1,85 @@
+# Missed-guess triage: complexity-class.md (2026-12-06)
+
+## complexity-class · Name a complexity class
+
+- #RHΠ 1 (×1): not an answer: Not a recognised complexity class name.
+- +L (×1): the model's name '⊕L' is already in the bank: Parity logspace (⊕L), often written as +L in plain text.
+- +L/poly (×1): the model's name '⊕L/poly' is already in the bank: Parity logspace with polynomial advice (⊕L/poly).
+- 0-1-NP C (×1): not an answer: Not a recognised complexity class name.
+- BP H SPACE (×1): not an answer: Unsure whether this is an established class name.
+- C = AC 0 (×1): **to the Inbox** as C=AC0 (race): Counting class C=AC0 from the Complexity Zoo.
+- DP or D p (×1): the model's name 'DP' is already in the bank: Difference polynomial-time class DP (D^P), the second level of the Boolean hierarchy.
+- HO (×1): not an answer: Not a complexity class.
+- MA E (×1): the model's name 'MA_EXP' is already in the bank: Merlin-Arthur with exponential time (MA_EXP).
+- MA POLYLOG (×1): not an answer: Unsure whether this is an established class name.
+- MA_E (×1): the model's name 'MA_EXP' is already in the bank: Merlin-Arthur with exponential time (MA_EXP).
+- NLOG (×1): the model's name 'NL' is already in the bank: Nondeterministic logspace, usually written NL and sometimes NLOG.
+- PB-OCL (×1): not an answer: Not a complexity class.
+- PH cc (×1): the model's name 'PH' is already in the bank: The polynomial hierarchy (PH).
+- PP cc (×1): the model's name 'PP' is already in the bank: Probabilistic polynomial time (PP).
+- PQP (×1): **to the Inbox** as PQP (leak): Postselected quantum polynomial time (PQP), in the Complexity Zoo.
+- PSPACE cc (×1): the model's name 'PSPACE' is already in the bank: Polynomial space (PSPACE).
+- PostBPP cc (×1): the model's name 'PostBPP' is already in the bank: Bounded-error probabilistic polynomial time with postselection (PostBPP).
+- QPIP (×1): not an answer: Unsure whether this is an established class name; QIP is the known one.
+- R H SPACE (×1): not an answer: Unsure whether this is an established class name.
+- RP cc (×1): the model's name 'RP' is already in the bank: Randomized polynomial time (RP).
+- S 2 -EXP•P NP (×1): not an answer: Garbled and not a recognised class name.
+- SF k (×1): not an answer: Not a recognised complexity class name.
+- SKC (×1): not an answer: Unsure whether this is a decision-problem class; SKC is better known as Kolmogorov complexity.
+- SO[ t (×1): not an answer: Garbled and not a recognised class name.
+- SP (×1): not an answer: I can't confirm SP as a named complexity class, so I'm treating it as unsure.
+- StoqMA (×1): **to the Inbox** as StoqMA (race): Stoquastic Merlin-Arthur, a named class from Bravyi, Bessen and Terhal's work on stoquastic Hamiltonians.
+- TI (×1): not an answer: Not a recognised named complexity class.
+- TREE-REGULAR (×1): not an answer: Not a recognised complexity class; it reads as a graph or language property.
+- UAM cc (×1): **to the Inbox** as coUAM (race): UAM is an unambiguous Arthur-Merlin-style class in the literature, and cc is read as its complement.
+- USBP cc (×1): **to the Inbox** as coUSBP (race): USBP is a named unambiguous bounded-probabilistic class in the literature, and cc is read as its complement.
+- UWAPP cc (×1): **to the Inbox** as coUWAPP (race): UWAPP is a named unique weakly-acceptable probabilistic class in the literature, and cc is read as its complement.
+- VC OR (×1): not an answer: Not a recognised complexity class.
+- VC or (×1): not an answer: Not a recognised complexity class.
+- VPL (×1): not an answer: Visibly pushdown language is a formal-language class, not a named complexity class.
+- XNLP (×1): **to the Inbox** as XNLP (race): The parameterized complexity class XNLP, the slicewise analogue of NLP, from Bodlaender et al.
+- YACC (×1): not an answer: A parser generator tool, not a complexity class.
+- YQP*/poly (×1): not an answer: I can't identify this as a named class, so I'm treating it as unsure.
+- ZAM cc (×1): not an answer: I can't confirm ZAM as a named class, so I'm treating it as unsure.
+- ZPTIME (×1): **to the Inbox** as ZPTIME (race): Zero-error probabilistic time, a resource-bounded class family in the literature.
+- cocap.AM (×1): the model's name 'coAM' is already in the bank: The complement of AM; the cocap. prefix is a typo for the co- prefix.
+- cocap.A_0PP (×1): the model's name 'coA_0PP' is **in the Inbox only: still rejected in play**: The complement of the named class A_0PP from the Complexity Zoo.
+- cocap.CFL (×1): the model's name 'coCFL' is **in the Inbox only: still rejected in play**: The complement of the context-free languages, a model-defined class with a standard complement.
+- cocap.CSL (×1): the model's name 'coCSL' is **in the Inbox only: still rejected in play**: The complement of the context-sensitive languages, which equals CSL by Immerman-Szelepcsényi.
+- cocap.CZK (×1): the model's name 'coCZK' is **in the Inbox only: still rejected in play**: The complement of CZK, computational zero-knowledge, a named class in the Complexity Zoo.
+- cocap.C_=L (×1): the model's name 'coC=L' is **in the Inbox only: still rejected in play**: The complement of C=L, a named counting class in the Complexity Zoo.
+- cocap.C_=P (×1): the model's name 'coC=P' is already in the bank: The complement of C=P, a named counting class in the Complexity Zoo.
+- cocap.FewL (×1): the model's name 'coFewL' is **in the Inbox only: still rejected in play**: The complement of FewL, a named small-ambiguity logspace class in the Complexity Zoo.
+- cocap.FewP (×1): the model's name 'coFewP' is **in the Inbox only: still rejected in play**: The complement of FewP, a named polynomial-time class with few accepting paths.
+- cocap.FewUL (×1): the model's name 'coFewUL' is **in the Inbox only: still rejected in play**: The complement of FewUL, an unambiguous few-paths logspace class from the Complexity Zoo.
+- cocap.MA (×1): the model's name 'coMA' is already in the bank: The complement of MA, a named Merlin-Arthur-based class in the Complexity Zoo.
+- cocap.MIP* (×1): the model's name 'coMIP*' is **in the Inbox only: still rejected in play**: The complement of MIP*, the entangled-prover multi-prover interactive proof class.
+- cocap.NEE (×1): the model's name 'coNEE' is **in the Inbox only: still rejected in play**: The complement of NEE, nondeterministic elementary time, listed in the Complexity Zoo.
+- cocap.NEEE (×1): the model's name 'coNEEE' is **in the Inbox only: still rejected in play**: The complement of NEEE, a nondeterministic iterated-exponential time class in the Complexity Zoo.
+- cocap.NEEXP (×1): the model's name 'coNEEXP' is **in the Inbox only: still rejected in play**: The complement of NEEXP, nondeterministic doubly-exponential time, in the Complexity Zoo.
+- cocap.NEXP (×1): the model's name 'coNEXP' is already in the bank: The complement of NEXP, nondeterministic exponential time, a standard named class.
+- cocap.NEXP^{NP} (×1): the model's name 'coNEXP^NP' is **in the Inbox only: still rejected in play**: The complement of NEXP with an NP oracle, a named oracle class in the literature.
+- cocap.NIQSZK (×1): the model's name 'coNIQSZK' is **in the Inbox only: still rejected in play**: The complement of NIQSZK, non-interactive quantum statistical zero knowledge, in the Zoo.
+- cocap.NISZK (×1): the model's name 'coNISZK' is **in the Inbox only: still rejected in play**: The complement of NISZK, non-interactive statistical zero knowledge, in the Zoo.
+- cocap.NLIN (×1): the model's name 'coNLIN' is **in the Inbox only: still rejected in play**: The complement of NLIN, nondeterministic linear space, a named class in the Zoo.
+- cocap.NP (×1): the model's name 'coNP' is already in the bank: The complement of NP, one of the most widely known complexity classes.
+- cocap.NP/log (×1): the model's name 'coNP/log' is **in the Inbox only: still rejected in play**: The complement of NP with logarithmic advice, a named non-uniform class in the Zoo.
+- cocap.NP/poly (×1): the model's name 'coNP/poly' is already in the bank: The complement of NP/poly, NP with polynomial advice, a standard named class.
+- cocap.PZK (×1): the model's name 'coPZK' is **in the Inbox only: still rejected in play**: The complement of PZK, perfect zero-knowledge, a named class in the literature.
+- cocap.QMA (×1): the model's name 'coQMA' is **in the Inbox only: still rejected in play**: The complement of QMA, quantum Merlin-Arthur, a named quantum class in the Zoo.
+- cocap.QMIP (×1): the model's name 'coQMIP' is **in the Inbox only: still rejected in play**: The complement of QMIP, quantum multi-prover interactive proofs, a named class in the literature.
+- cocap.RL (×1): the model's name 'coRL' is **in the Inbox only: still rejected in play**: The complement of RL, randomized logarithmic space, a named class in the Zoo.
+- cocap.RNC (×1): the model's name 'coRNC' is **in the Inbox only: still rejected in play**: The complement of RNC, the randomized parallel class, a named class in the Zoo.
+- cocap.SAC^0 (×1): the model's name 'coSAC^0' is **in the Inbox only: still rejected in play**: The complement of SAC^0, semi-unbounded fan-in circuit class, listed in the Zoo.
+- cocap.SBP (×1): the model's name 'coSBP' is **in the Inbox only: still rejected in play**: The complement of SBP, small bounded probability, a named class in the Zoo.
+- cocap.UL (×1): the model's name 'coUL' is **in the Inbox only: still rejected in play**: The complement of UL, unambiguous logarithmic space, a named class in the Zoo.
+- cocap.UP (×1): the model's name 'coUP' is already in the bank: The complement of UP, unambiguous polynomial time, a named class in the Zoo.
+- cocap.beta_2P (×1): the model's name 'coβ₂P' is **in the Inbox only: still rejected in play**: The complement of β₂P, a named class in the Complexity Zoo's Beta hierarchy.
+- cocap.compNP (×1): not an answer: No standard named complexity class 'compNP' exists; it reads as a misspelling of coNP or an invented term.
+- logarithmic space (×1): the model's name 'L' is already in the bank: This describes the class L (LOGSPACE), a standard named class defined by a logarithmic space bound.
+- naCQP (×1): not an answer: No such named complexity class is known in the Zoo or the literature.
+- para-L (×1): **to the Inbox** as para-L (heisenbug): Parameterized logspace, a named class in parameterized complexity (Flum and Grohe).
+- para-P (×1): not an answer: Not a standard named class; unsure whether it is used in the literature.
+- span-L (×1): **to the Inbox** as SpanL (heisenbug): SpanL is a named counting class defined by logspace nondeterministic span functions, listed in the Complexity Zoo.
+- span-P (×1): **to the Inbox** as SpanP (heisenbug): SpanP is a named counting class defined by polynomial-time nondeterministic span functions, listed in the Complexity Zoo.
+- symP (×1): not an answer: No standard class named SymP is known to me; SymL is the known symmetric class.

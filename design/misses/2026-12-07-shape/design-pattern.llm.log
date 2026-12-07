@@ -1,0 +1,83 @@
+--- gemini call, 17s, exit 0, prompt 1903 chars, stdout 5129 chars
+guess": "DSL", "member": false, "name": "DSL", "tier": "npe", "why": "Stands for Domain-Specific Language, which is a type of language rather than a design pattern."},
+  {"guess": "Dealing with Generalization", "member": false, "name": "Dealing with Generalization", "tier": "npe", "why": "A refactoring category from Martin Fowler's Refactoring, not a design pattern."},
+  {"guess": "Dealing with Generalization Pull Up Field", "member": false, "name": "Dealing with Generalization Pull Up Field", "tier": "npe", "why": "A concatenated refactoring category and technique, not a design pattern."},
+  {"guess": "Design Patterns What is a Pattern What's a design pattern?", "member": false, "name": "Design Patterns What is a Pattern What's a design pattern?", "tier": "npe", "why": "A scraped article heading, not a design pattern."},
+  {"guess": "Event-based asynchronous", "member": true, "name": "Event-based Asynchronous Pattern", "tier": "heisenbug", "why": "A documented asynchronous design pattern in .NET for exposing asynchronous operations via events."},
+  {"guess": "Incomplete Library Class", "member": false, "name": "Incomplete Library Class", "tier": "npe", "why": "A code smell from Martin Fowler's Refactoring, not a design pattern."},
+  {"guess": "Interpreter implements a specialized language", "member": false, "name": "Interpreter implements a specialized language", "tier": "npe", "why": "A pattern name concatenated with its description rather than the pattern name itself."}
+]
+
+
+--- gemini call, 17s, exit 0, prompt 1805 chars, stdout 4717 chars
+amming language, not a design pattern."},
+  {"guess": "Parallel Inheritance Hierarchies", "member": false, "name": "Parallel Inheritance Hierarchies", "tier": "", "why": "A code smell, not a design pattern."},
+  {"guess": "Portland Pattern Repository", "member": false, "name": "Portland Pattern Repository", "tier": "", "why": "A wiki website hosting pattern discussions rather than a design pattern itself."},
+  {"guess": "Presentation–abstraction–control", "member": true, "name": "Presentation-abstraction-control", "tier": "heisenbug", "why": "An architectural design pattern for interactive systems composed of cooperating agents."},
+  {"guess": "Prototype creates objects by cloning an existing object", "member": false, "name": "Prototype creates objects by cloning an existing object", "tier": "", "why": "A description of the Prototype pattern rather than the pattern's name."},
+  {"guess": "Pull Up Constructor Body", "member": false, "name": "Pull Up Constructor Body", "tier": "", "why": "A refactoring technique from Martin Fowler's catalog, not a design pattern."},
+  {"guess": "Q126543992", "member": false, "name": "Q126543992", "tier": "", "why": "A Wikidata item identifier, not a design pattern."},
+  {"guess": "Q140403021", "member": false, "name": "Q140403021", "tier": "", "why": "A Wikidata item identifier, not a design pattern."},
+  {"guess": "Q140403193", "member": false, "name": "Q140403193", "tier": "", "why": "A Wikidata item identifier, not a design pattern."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1921 chars, stdout 5360 chars
+ {"guess": "Replace Parameter with Method Call", "member": false, "name": "Replace Parameter with Method Call", "tier": "off-by-one", "why": "A refactoring technique from Martin Fowler's catalog, not a design pattern."},
+  {"guess": "Replace Subclass with Fields", "member": false, "name": "Replace Subclass with Fields", "tier": "off-by-one", "why": "A refactoring technique from Martin Fowler's catalog, not a design pattern."},
+  {"guess": "Replace Type Code with Class", "member": false, "name": "Replace Type Code with Class", "tier": "off-by-one", "why": "A refactoring technique from Martin Fowler's catalog, not a design pattern."},
+  {"guess": "Replace Type Code with State/Strategy", "member": false, "name": "Replace Type Code with State/Strategy", "tier": "off-by-one", "why": "A refactoring technique from Martin Fowler's catalog, not a design pattern."},
+  {"guess": "Replace Type Code with Subclasses", "member": false, "name": "Replace Type Code with Subclasses", "tier": "off-by-one", "why": "A refactoring technique from Martin Fowler's catalog, not a design pattern."},
+  {"guess": "Separate Query from Modifier", "member": false, "name": "Separate Query from Modifier", "tier": "off-by-one", "why": "A refactoring technique and design principle, not a named design pattern."},
+  {"guess": "Simplifying Conditional Expressions", "member": false, "name": "Simplifying Conditional Expressions", "tier": "off-by-one", "why": "A category of refactorings, not a design pattern."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1663 chars, stdout 4477 chars
+ural design pattern documented in Pattern-Oriented Software Architecture (POSA1)."},
+  {"guess": "business model design", "member": false, "name": "business model design", "tier": "", "why": "A business strategy concept, not a software design pattern."},
+  {"guess": "category", "member": false, "name": "category", "tier": "", "why": "A generic word, not a named design pattern."},
+  {"guess": "class inheritance", "member": false, "name": "class inheritance", "tier": "", "why": "An object-oriented language mechanism, not a design pattern."},
+  {"guess": "classes", "member": false, "name": "classes", "tier": "", "why": "A fundamental object-oriented language construct, not a design pattern."},
+  {"guess": "code readability", "member": false, "name": "code readability", "tier": "", "why": "A software quality attribute, not a design pattern."},
+  {"guess": "componentization", "member": false, "name": "componentization", "tier": "", "why": "A general software engineering practice, not a named design pattern."},
+  {"guess": "components", "member": false, "name": "components", "tier": "", "why": "A generic software building block, not a named design pattern."},
+  {"guess": "computer science", "member": false, "name": "computer science", "tier": "", "why": "An academic discipline, not a design pattern."},
+  {"guess": "computing platforms", "member": false, "name": "computing platforms", "tier": "", "why": "A category of hardware or software environments, not a design pattern."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1463 chars, stdout 3864 chars
+"name": "improve it", "tier": "", "why": "An article-editing phrase, not a design pattern."},
+  {"guess": "indirection", "member": false, "name": "indirection", "tier": "", "why": "A general design principle rather than a named GoF design pattern."},
+  {"guess": "inheritance", "member": false, "name": "inheritance", "tier": "", "why": "A core object-oriented language mechanism rather than a design pattern."},
+  {"guess": "interfaces", "member": false, "name": "interfaces", "tier": "", "why": "A language construct rather than a design pattern."},
+  {"guess": "layout guidelines", "member": false, "name": "layout guidelines", "tier": "", "why": "UI or formatting guidelines, not a design pattern."},
+  {"guess": "loose coupling", "member": false, "name": "loose coupling", "tier": "", "why": "A software design principle rather than a design pattern."},
+  {"guess": "looser coupling", "member": false, "name": "looser coupling", "tier": "", "why": "A software design principle rather than a design pattern."},
+  {"guess": "mutual exclusion", "member": false, "name": "mutual exclusion", "tier": "", "why": "A concurrency synchronization concept rather than a design pattern."},
+  {"guess": "object composition", "member": false, "name": "object composition", "tier": "", "why": "A core OOP principle rather than a named design pattern."},
+  {"guess": "object-oriented", "member": false, "name": "object-oriented", "tier": "", "why": "A programming paradigm rather than a design pattern."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1417 chars, stdout 3605 chars
+design pattern."},
+  {"guess": "software design patterns", "member": false, "name": "software design patterns", "tier": "off-by-one", "why": "The category itself rather than a specific named pattern."},
+  {"guess": "software engineering", "member": false, "name": "software engineering", "tier": "off-by-one", "why": "An engineering discipline, not a design pattern."},
+  {"guess": "spinning off", "member": false, "name": "spinning off", "tier": "off-by-one", "why": "Not a named design pattern."},
+  {"guess": "structural pattern", "member": false, "name": "structural pattern", "tier": "off-by-one", "why": "A broad Gang of Four category of patterns, not a specific pattern."},
+  {"guess": "subclass", "member": false, "name": "subclass", "tier": "off-by-one", "why": "An OOP language construct, not a design pattern."},
+  {"guess": "subclasses", "member": false, "name": "subclasses", "tier": "off-by-one", "why": "An OOP language construct, not a design pattern."},
+  {"guess": "tag", "member": false, "name": "tag", "tier": "off-by-one", "why": "Not a named design pattern."},
+  {"guess": "this link", "member": false, "name": "this link", "tier": "off-by-one", "why": "Not a named design pattern."},
+  {"guess": "vertical", "member": false, "name": "vertical", "tier": "off-by-one", "why": "Not a named design pattern."},
+  {"guess": "white-box", "member": false, "name": "white-box", "tier": "off-by-one", "why": "A general software engineering adjective, not a named design pattern."}
+]
+```
+
+

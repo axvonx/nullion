@@ -1,0 +1,149 @@
+{
+ "python-builtin": [
+  {
+   "name": "reversed",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Built-in type; common in Python code"
+  },
+  {
+   "name": "BytesWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in warning category; specialist use"
+  },
+  {
+   "name": "ImportWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in warning category; specialist use"
+  },
+  {
+   "name": "FutureWarning",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in warning category; known to many"
+  },
+  {
+   "name": "SyntaxWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in warning category; specialist use"
+  },
+  {
+   "name": "UnicodeWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in warning category; specialist use"
+  },
+  {
+   "name": "UnicodeTranslateError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in exception; codec specialists"
+  },
+  {
+   "name": "ConnectionAbortedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in OSError subclass; network specialists"
+  },
+  {
+   "name": "ConnectionResetError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in OSError subclass; network-aware programmers"
+  },
+  {
+   "name": "ConnectionRefusedError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in OSError subclass; network-aware programmers"
+  },
+  {
+   "name": "BrokenPipeError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in OSError subclass; known to systems people"
+  },
+  {
+   "name": "ChildProcessError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in OSError subclass; process specialists"
+  },
+  {
+   "name": "ProcessLookupError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in OSError subclass; process specialists"
+  },
+  {
+   "name": "InterruptedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in OSError subclass; I/O specialists"
+  },
+  {
+   "name": "BlockingIOError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in OSError subclass; I/O specialists"
+  },
+  {
+   "name": "IsADirectoryError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in OSError subclass; filesystem-aware programmers"
+  },
+  {
+   "name": "NotADirectoryError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in OSError subclass; filesystem-aware programmers"
+  },
+  {
+   "name": "FloatingPointError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in arithmetic exception; rarely raised"
+  },
+  {
+   "name": "IndentationError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in SyntaxError subclass; Python programmers know it"
+  },
+  {
+   "name": "SystemError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Built-in interpreter exception; internals only"
+  },
+  {
+   "name": "EOFError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in exception; known to Python programmers"
+  },
+  {
+   "name": "any",
+   "aliases": [],
+   "judge": "npe",
+   "confidence": "low",
+   "why": "Built-in function; evidence points to Any type"
+  },
+  {
+   "name": "all",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Built-in function; common in Python code"
+  },
+  {
+   "name": "OverflowError",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Built-in arithmetic exception; known to many"
+  }
+ ]
+}

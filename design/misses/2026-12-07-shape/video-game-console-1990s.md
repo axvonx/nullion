@@ -1,0 +1,495 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## video-game-console-1990s · Name a video game console from the 1990s
+- 1,244 games released. [ 11 ] · ×1
+- 12-bit audio · ×1
+- 128‑bit · ×1
+- 128–256 on-screen colors · ×1
+- 15-bit high color · ×1
+- 16-bit · ×1
+- 16-bit audio · ×1
+- 16-bit depth · ×1
+- 16-bit microprocessors · ×1
+- 16‑bit sound · ×1
+- 1970s · ×1
+- 1980s · ×1
+- 1980s in video games · ×1
+- 1980s portal · ×1
+- 1990s · ×1
+- 1990s in video games · ×1
+- 1990s portal · ×1
+- 1st generation · ×1
+- 2000s · ×1
+- 2010s · ×1
+- 2020s · ×1
+- 2022–2026 layoffs · ×1
+- 24-bit true color · ×1
+- 24‑bit · ×1
+- 2DS · ×1
+- 2nd generation · ×1
+- 2× accelerated video co-processors · ×1
+- 32-bit · ×1
+- 32-bit data coprocessor · ×1
+- 32X · ×1
+- 32‑bit · ×1
+- 3DS · ×1
+- 3DS 2DS · ×1
+- 3G · ×1
+- 3rd generation · ×1
+- 4,096-color palette · ×1
+- 480i · ×1
+- 480p · ×1
+- 4X · ×1
+- 4th generation · ×1
+- 512-color palette · ×1
+- 576i · ×1
+- 5th generation · ×1
+- 64-bit · ×1
+- 64‑bit · ×1
+- 65C816 · ×1
+- 65SC02 · ×1
+- 6th generation · ×1
+- 7th generation · ×1
+- 8-bit · ×1
+- 8-bit samples · ×1
+- 8th generation · ×1
+- 9-bit · ×1
+- 9-bit color · ×1
+- 9th generation · ×1
+- A$ · ×1
+- AAA · ×1
+- ADPCM · ×1
+- AMD 386SX · ×1
+- APF-MP1000 · ×1
+- APU · ×1
+- AQUAPLUS · ×1
+- ASIC · ×1
+- ASUS · ×1
+- AU · ×1
+- Ability to hook up to PC monitor or television. [ 88 ] · ×1
+- Action-adventure · ×1
+- At least 71 games are known to have been released. [ 21 ] · ×1
+- Bandai's touchscreen handheld game console · ×1
+- Based on Android operating system. [ 70 ] · ×1
+- Battery life of approximately 60+ hours on 4 AA batteries · ×1
+- CAANOO · ×1
+- CD · ×1
+- CD-DA · ×1
+- CD-ROM · ×1
+- CISC · ×1
+- CMS · ×1
+- CPU · ×1
+- Can be mounted on a keychain · ×1
+- Can play multiplayer games with a link cable · ×1
+- Capable of hybrid operation · ×1
+- Cartridge based handheld · ×1
+- Category:Fourth-generation video game consoles · ×1
+- Category:Sixth-generation video game consoles · ×1
+- Children's Discovery System · ×1
+- Combination PDA and handheld game console. [ 29 ] · ×1
+- Combination handheld game console and PDA . [ 1 ] [ 3 ] · ×1
+- Combination handheld game console and phone. [ 3 ] [ 40 ] · ×1
+- Considered a commercial failure. [ 15 ] [ 3 ] · ×1
+- Considered a commercial failure. [ 18 ] · ×1
+- Considered a commercial failure. [ 18 ] [ 1 ] · ×1
+- Considered a commercial failure. [ 3 ] · ×1
+- Considered a commercial failure. [ 4 ] · ×1
+- Considered a commercial failure. [ 49 ] · ×1
+- Considered a commercial failure. [ 9 ] · ×1
+- Considered a critical and commercial failure. [ 3 ] [ 1 ] · ×1
+- Contains joystick and touchscreen [ 72 ] · ×1
+- Could link to a television via a link cable. [ 22 ] · ×1
+- DRAM · ×1
+- DS · ×1
+- DS Lite · ×1
+- DSP · ×1
+- DSP-1 · ×1
+- DSP-2 · ×1
+- DSP-4 · ×1
+- Dedicated console · ×1
+- Dedicated video game consoles · ×1
+- Design Master Denshi Mangajuku · ×1
+- Design Master Senshi Mangajukuu · ×1
+- EU · ×1
+- EU / AU · ×1
+- Eighth · ×1
+- Emulator · ×1
+- Emulator Game Services History List Manufacturer · ×1
+- Epoch Game Pocket Computer · ×1
+- Etch A Sketch Animator 2000 · ×1
+- FM · ×1
+- FMV · ×1
+- FPM DRAM · ×1
+- FPS · ×1
+- FX BMP · ×1
+- Features Save States with original game cartridges · ×1
+- Fifth · ×1
+- Fifth generation of video game consoles · ×1
+- First · ×1
+- First of the Game Boy line of handhelds. [ 1 ] · ×1
+- Focus on homebrew and emulation . [ 68 ] · ×1
+- Form factor · ×1
+- Fourth · ×1
+- Functionality · ×1
+- GBA · ×1
+- GBA SP · ×1
+- GBP · ×1
+- GP2X · ×1
+- GP32 · ×1
+- GPD · ×1
+- GPD Win · ×1
+- GPD XD · ×1
+- GPH · ×1
+- GPS · ×1
+- GPU · ×1
+- Game · ×1
+- Game cartridges contained an LCD · ×1
+- Games on fifth-generation consoles · ×1
+- Generations · ×1
+- Geolocation-based · ×1
+- HDMI · ×1
+- Handheld Windows gaming PC using AMD Ryzen 7 processor · ×1
+- Handheld Windows gaming PC using AMD Ryzen processors · ×1
+- Handheld game console · ×1
+- Handheld game consoles · ×1
+- Hardware revision N-Gage QD released in 2004. [ 1 ] · ×1
+- Has Radeon 680M integrated iGPU [ 97 ] · ×1
+- Has a 2.7-inch black and white display. [ 95 ] · ×1
+- Has a similar physical appearance to a Game Gear . [ 18 ] · ×1
+- History of video games · ×1
+- Home video game console · ×1
+- Home video game console Microconsole · ×1
+- Home video game consoles · ×1
+- Home video game consoles Microconsoles · ×1
+- Hybrid video game console · ×1
+- IPS · ×1
+- JP · ×1
+- JP / NA · ×1
+- JP¥ · ×1
+- JXD S5100 · ×1
+- KB · ×1
+- KB Toys · ×1
+- LFO · ×1
+- Less than 100 games released. [ 14 ] · ×1
+- Limited retail software. [ 53 ] · ×1
+- Linux -based on open source hardware . [ 67 ] · ×1
+- List · ×1
+- List of PowerPC-based game consoles · ×1
+- List of accessories to video games by system · ×1
+- List of best-selling game consoles · ×1
+- List of best-selling game consoles by region · ×1
+- List of dedicated consoles · ×1
+- List of dedicated video game consoles · ×1
+- List of first generation home video game consoles · ×1
+- List of game controllers · ×1
+- List of handheld game consoles · ×1
+- List of home video game consoles · ×1
+- List of microconsoles · ×1
+- List of retro style video game consoles · ×1
+- List of video game console emulators · ×1
+- List of video game consoles · ×1
+- List of video game consoles List of home video game consoles · ×1
+- List of video game consoles by generation · ×1
+- List of virtual reality headsets · ×1
+- Lists · ×1
+- MIPS · ×1
+- MMORPG · ×1
+- MOBA · ×1
+- MOS · ×1
+- MOS 6502C · ×1
+- MP3 · ×1
+- MUD · ×1
+- Manufacturer · ×1
+- Mattel Children's Discovery System · ×1
+- Mega CD · ×1
+- Microconsole · ×1
+- Microconsoles · ×1
+- Microsoft Windows -based handheld and PC hybrid. [ 74 ] · ×1
+- Minor hardware revisions model "PCH-2000" released in 2013 · ×1
+- Mode 7 · ×1
+- NA · ×1
+- NEC · ×1
+- NEC D780C · ×1
+- NTSC · ×1
+- Neo Geo · ×1
+- New 3DS · ×1
+- New games released once per week. [ 96 ] · ×1
+- Ninth · ×1
+- OLED · ×1
+- Only 3 games released. [ 6 ] · ×1
+- Only 3 games released. [ 9 ] · ×1
+- Only 4 games released. [ 4 ] · ×1
+- Only 6 games released. [ 3 ] · ×1
+- Open source hardware based on the Arduino hardware platform · ×1
+- Open source hardware handheld game console. [ 49 ] · ×1
+- Open source hardware handheld game console. [ 54 ] · ×1
+- Open source hardware handheld game console. [ 55 ] · ×1
+- P/ECE · ×1
+- PAL · ×1
+- PC · ×1
+- PCM · ×1
+- PDA · ×1
+- PSG · ×1
+- PSP Go · ×1
+- PSRAM · ×1
+- PVP · ×1
+- PWM · ×1
+- Palmtex Portable Videogame System · ×1
+- Part of the Game Boy line of handheld consoles. [ 1 ] · ×1
+- Part of the Neo Geo family of consoles. [ 24 ] · ×1
+- Plays ROM cartridges [ 1 ] · ×1
+- Plays ROM cartridges [ 14 ] · ×1
+- Plays ROM cartridges [ 17 ] · ×1
+- Plays a number of licensed Sega games · ×1
+- Plays digital games via internal memory or SD cards . [ 3 ] · ×1
+- Plays digital games via internet download from PC . [ 29 ] · ×1
+- Plays digital games via internet download. [ 56 ] · ×1
+- Plays digital games via internet download. [ 57 ] · ×1
+- Plays game downloaded through the Google Play store [ 72 ] · ×1
+- Plays games from ROM cartridges . [ 33 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 1 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 18 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 22 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 24 ] · ×1
+- Plays monochrome games from ROM cartridges . [ 3 ] · ×1
+- Plays monochrome games from ROM cartridges [ 18 ] · ×1
+- Plays monochrome games from ROM cartridges [ 3 ] · ×1
+- QWERTY · ×1
+- RAM · ×1
+- RCA 1802 · ×1
+- RG351 · ×1
+- RG35XXSP · ×1
+- RG552 · ×1
+- RISC · ×1
+- RTS · ×1
+- RTT · ×1
+- References [ edit ] Handheld game consoles Anbernic RG351 · ×1
+- Retro style console · ×1
+- Retro style video game consoles · ×1
+- Roughly 1,500 games released. [ 33 ] · ×1
+- Roughly 10–12 games were released. [ 2 ] · ×1
+- S-DSP · ×1
+- S-SMP · ×1
+- SA-1 · ×1
+- SCU DSP · ×1
+- SN76496 · ×1
+- SNK · ×1
+- SNK LSPC2-A2 · ×1
+- SNK PRO-B0 · ×1
+- SNS-101 · ×1
+- SP · ×1
+- SRAM · ×1
+- SSD COMPANY LIMITED · ×1
+- Second · ×1
+- Sega 's second and last traditional handheld · ×1
+- Sega CD · ×1
+- Series of low end handhelds · ×1
+- Services · ×1
+- Seventh · ×1
+- Sixth · ×1
+- Successor to the GP2X . [ 54 ] · ×1
+- Successor to the GP2X Wiz [ 57 ] · ×1
+- Super 8 · ×1
+- Super NES CD-ROM · ×1
+- TBS · ×1
+- TBT · ×1
+- TFT LCD · ×1
+- TPS · ×1
+- Tec Toy · ×1
+- Technologically similar to the Game Boy . [ 18 ] · ×1
+- Technologically similar to the original Game Boy . [ 21 ] · ×1
+- Third · ×1
+- This list may not reflect recent changes · ×1
+- TurboGrafx-CD/CD-ROM² · ×1
+- UK · ×1
+- UMD · ×1
+- US$ · ×1
+- USB-B · ×1
+- Used two hot swappable lithium-ion batteries · ×1
+- Uses Windows 11 operating system · ×1
+- Uses Windows 11 operating system [ 97 ] · ×1
+- VDP · ×1
+- VM Labs · ×1
+- VMU · ×1
+- Video game consoles · ×1
+- Video games portal · ×1
+- WOWOW [ 35 ] · ×1
+- WS · ×1
+- Wii U · ×1
+- X68000 · ×1
+- XGP · ×1
+- Zen 2 · ×1
+- Zen 3 · ×1
+- also questioned by many · ×1
+- analog signals · ×1
+- anti-aliasing · ×1
+- anti‑aliasing · ×1
+- arcades · ×1
+- beat 'em up · ×1
+- best-selling home console · ×1
+- bilinear filtering · ×1
+- bitmap · ×1
+- bits · ×1
+- blitter · ×1
+- blitter objects · ×1
+- blue ocean strategy · ×1
+- buffer · ×1
+- bytes · ×1
+- cache · ×1
+- camera system · ×1
+- citation needed · ×1
+- clones · ×1
+- color · ×1
+- commercial failure · ×1
+- computer · ×1
+- computer animation · ×1
+- console generations · ×1
+- console war · ×1
+- controversy · ×1
+- coprocessor · ×1
+- crank · ×1
+- credit card · ×1
+- cult following · ×1
+- data cache · ×1
+- dedicated consoles · ×1
+- digital · ×1
+- digital audio · ×1
+- digital data · ×1
+- digital distribution · ×1
+- digital download · ×1
+- double · ×1
+- emulation · ×1
+- eroge · ×1
+- fifth generation · ×1
+- fifth generation video game consoles · ×1
+- fighting game · ×1
+- first generation of video game consoles · ×1
+- first-person shooter · ×1
+- flat shading · ×1
+- floppy disk · ×1
+- fourth generation consoles · ×1
+- frame buffers · ×1
+- frame rate · ×1
+- franchise · ×1
+- full motion video · ×1
+- further explanation needed · ×1
+- game cartridges · ×1
+- game controllers · ×1
+- generations · ×1
+- greatest video games of all time · ×1
+- guitar controllers · ×1
+- handheld game console · ×1
+- handheld game consoles · ×1
+- handheld gaming consoles · ×1
+- high color · ×1
+- home consoles · ×1
+- homebrew · ×1
+- homebrew developers · ×1
+- i-mode · ×1
+- instructions · ×1
+- integer · ×1
+- interlaced · ×1
+- internet · ×1
+- its engine · ×1
+- its successor · ×1
+- its variants and clones · ×1
+- killer application · ×1
+- light gun shooters · ×1
+- light guns · ×1
+- lighting · ×1
+- line & column scroll · ×1
+- line & row scroll · ×1
+- line buffering · ×1
+- line scroll · ×1
+- liquid-crystal display · ×1
+- list of first generation home video game consoles · ×1
+- list of lists · ×1
+- live action · ×1
+- magnetic disk · ×1
+- merging into · ×1
+- microconsoles · ×1
+- microprocessors · ×1
+- mipmapping · ×1
+- modem · ×1
+- monochrome · ×1
+- music · ×1
+- music games · ×1
+- online · ×1
+- open source hardware · ×1
+- open-source software · ×1
+- optical disc · ×1
+- optical discs · ×1
+- pack-in game · ×1
+- palette · ×1
+- palettes · ×1
+- parallax scrolling · ×1
+- parallel · ×1
+- peripherals · ×1
+- personal computers · ×1
+- piracy · ×1
+- pixels · ×1
+- polygons · ×1
+- pre-rendered · ×1
+- programmable · ×1
+- progressive · ×1
+- prototype console · ×1
+- public domain · ×1
+- quality · ×1
+- rail shooters · ×1
+- rail-style · ×1
+- rally · ×1
+- refresh rate · ×1
+- retro style consoles · ×1
+- ru · ×1
+- sample-based · ×1
+- sampling · ×1
+- sampling rate · ×1
+- save memory · ×1
+- sawtooth · ×1
+- scaling · ×1
+- scaling/rotating · ×1
+- scan line · ×1
+- scanline · ×1
+- scrolling · ×1
+- second screen · ×1
+- side-scrolling · ×1
+- sine · ×1
+- sixth generation · ×1
+- sixth generation of consoles · ×1
+- smartphones · ×1
+- sprite scaling · ×1
+- sprite/texture cache · ×1
+- sprites · ×1
+- square wave · ×1
+- streaming · ×1
+- subnotebook · ×1
+- surround sound · ×1
+- swan song · ×1
+- tablet computers · ×1
+- television · ×1
+- texture filtering · ×1
+- texture mapping · ×1
+- textures · ×1
+- the first game in the franchise · ×1
+- the platform open · ×1
+- third generation · ×1
+- third generation consoles · ×1
+- tilemap · ×1
+- touchscreen · ×1
+- tracker · ×1
+- triangle · ×1
+- trilinear filtering · ×1
+- true 3D · ×1
+- vector register processor · ×1
+- video game console · ×1
+- video game consoles · ×1
+- video game controllers · ×1
+- video game crash of 1983 · ×1
+- video game industry · ×1
+- video games · ×1
+- visual novels · ×1
+- waveforms · ×1
+- wavetable · ×1
+- wavetable synthesis · ×1
+- x86 · ×1
+

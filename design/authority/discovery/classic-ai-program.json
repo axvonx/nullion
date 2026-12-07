@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_artificial_intelligence_projects",
+   "why": "Wikipedia list of notable past and current AI projects (cognitive architectures, expert systems, knowledge bases, NLP systems). Entries need date filtering to keep pre-2012 ones."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "why": "Table of chatbots with developer and release dates (ELIZA, PARRY, ALICE, Dr. Sbaitso and others), so pre-2012 entries can be filtered by date."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_chess_software",
+   "why": "Lists chess engines and programs, including historical ones. Only engines that have their own Wikipedia articles are included."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Expert_systems",
+   "why": "Wikipedia category of about 35 named expert systems (MYCIN and others)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Theorem_proving_software_systems",
+   "why": "Wikipedia category of named theorem provers and proof assistants."
+  },
+  {
+   "url": "https://theoremprover-museum.github.io",
+   "why": "Archive of historical theorem provers and their source code, enumerating older named provers."
+  }
+ ]
+}

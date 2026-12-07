@@ -1,0 +1,336 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## collision-detection-algorithm · Name a collision detection algorithm
+- 1-up · ×1
+- A Faster Overlap Test for a Plane and a Bounding Box · ×1
+- A collision detection page in Brown · ×1
+- A collision detection page in UNC · ×1
+- A page for I-Collide · ×1
+- A page for collision detection seminar · ×1
+- A page in Ohio State University · ×1
+- AI · ×1
+- Achievement · ×1
+- Action point · ×1
+- Activities · ×1
+- Adaptive music · ×1
+- Attract mode · ×1
+- Automap · ×1
+- Avatar · ×1
+- Balance · ×1
+- Behavior · ×1
+- Big Rigs · ×1
+- Bitonic tour · ×1
+- Bonus stage · ×1
+- Boss · ×1
+- Bot · ×1
+- Bounding sphere · ×1
+- Bounding volume · ×1
+- Bowyer–Watson algorithm · ×1
+- Bregman divergence · ×1
+- Brian Mirtich · ×1
+- Buff · ×1
+- Button mashing · ×1
+- CGAL · ×1
+- CPU vs. CPU · ×1
+- Camping · ×1
+- Challenge run · ×1
+- Character class · ×1
+- Characters · ×1
+- Cheating · ×1
+- Circle strafing · ×1
+- Clan · ×1
+- Co-op board · ×1
+- Collision Detection · ×1
+- Collision Detection Resources · ×1
+- Collision Detection Video · ×1
+- Collision Detection between Geometric Models · ×1
+- Collision Detection by Four-Dimensional Intersection Testing · ×1
+- Collision Detection for Animation · ×1
+- Collision Detection for Interactive Graphics Applications · ×1
+- Collision Detection for Virtual Reality · ×1
+- Collision detection and response for computer animation · ×1
+- Collision detection for fly-throughs in virtual environments · ×1
+- Collision detection for volumetric objects · ×1
+- Collision detection framework using model simplification · ×1
+- Collision detection in aspect and scale bounded polyhedra · ×1
+- Combo · ×1
+- Computational geometry · ×1
+- Computational topology · ×1
+- Computer Graphics and Simulation Hot-list · ×1
+- Computer-aided design · ×1
+- Concepts · ×1
+- Cone algorithm · ×1
+- Continue · ×1
+- Convex hull algorithms · ×1
+- Cooldown · ×1
+- Cover system · ×1
+- Criss-cross algorithm · ×1
+- Critical hit · ×1
+- Crowd control · ×1
+- Curve fitting · ×1
+- Cutscene · ×1
+- Deathmatch · ×1
+- Debug · ×1
+- Delaunay triangulation · ×1
+- Demo · ×1
+- Determine if two triangles overlap · ×1
+- Dialogue tree · ×1
+- Diameter · ×1
+- Digital geometry · ×1
+- Dinesh Manocha · ×1
+- Discrete Moving Frames for Sweep Surface Modeling · ×1
+- Discussion about collision detection · ×1
+- Double jump · ×1
+- Dynamic Collision Detection · ×1
+- Dynamic Collision Detection using Oriented Bounding Boxes · ×1
+- Dynamic Plane Shifting BSP Traversal · ×1
+- Effects · ×1
+- Efficient Collision Detection for Animation and Robotics · ×1
+- Environment · ×1
+- Euclidean shortest path · ×1
+- Fan triangulation · ×1
+- Fast Collision Detection among Multiple Moving Spheres · ×1
+- Fast Contact Determination in Dynamic Environments · ×1
+- Fast collision detection using QuOSPO trees · ×1
+- Fast travel · ×1
+- Feedback · ×1
+- Find if a point is within a triangle · ×1
+- Find the intersection of a line with a plane · ×1
+- Find the intersection of two lines · ×1
+- Finishing move · ×1
+- Fog of war · ×1
+- Fortune's algorithm · ×1
+- Frag · ×1
+- Fréchet distance · ×1
+- Function representation · ×1
+- Gabriel Zachmann · ×1
+- Game over · ×1
+- Game physics · ×1
+- Game theory · ×1
+- Geometric algorithms · ×1
+- Geometric design · ×1
+- Geometric intersection · ×1
+- Geometric median · ×1
+- Geometric modeling · ×1
+- Geometric primitive · ×1
+- Geometric spanner · ×1
+- Ghost · ×1
+- Gib · ×1
+- Gino van den Bergen · ×1
+- Gold sink · ×1
+- Graph drawing · ×1
+- Griefer · ×1
+- Grinding · ×1
+- Gun Game · ×1
+- HUD · ×1
+- Healer · ×1
+- Health · ×1
+- Hierarchical RBF · ×1
+- Hit-testing · ×1
+- Hitbox · ×1
+- Hitscan · ×1
+- Hotseat · ×1
+- HyperFun · ×1
+- Ian Palmer · ×1
+- Ian Palmer uses sphere trees in REALISM and ACE · ×1
+- Impulse-based Dynamic Simulation of Rigid Body Systems · ×1
+- Incremental collision detection for polygonal models · ×1
+- Interactivity · ×1
+- Invisible wall · ×1
+- Items · ×1
+- JTS Topology Suite · ×1
+- Jim Klosowski · ×1
+- Joe Mitchell · ×1
+- K-DOPs · ×1
+- Kelvin Chung · ×1
+- Kill stealing · ×1
+- Kinetic collision detection between two simple polygons · ×1
+- Kiting · ×1
+- Largest empty rectangle · ×1
+- Largest empty sphere · ×1
+- Leonidas Guibas · ×1
+- Level · ×1
+- Life · ×1
+- Lin-Canny Closest Features Algorithm · ×1
+- Line fitting · ×1
+- Line of sight · ×1
+- Linear programming · ×1
+- Line–line intersection · ×1
+- Line–plane intersection · ×1
+- Lloyd's algorithm · ×1
+- Local feature size · ×1
+- Looting · ×1
+- Lusory attitude · ×1
+- Macromanagement · ×1
+- Magic · ×1
+- Magic circle · ×1
+- Maphack · ×1
+- Marching triangles · ×1
+- Martin Held · ×1
+- Meaningful play · ×1
+- Mesh generation · ×1
+- MeshInspector · ×1
+- MeshLib · ×1
+- Micromanagement · ×1
+- Min-maxing · ×1
+- Ming C. Lin · ×1
+- Ming Lin · ×1
+- Mini-map · ×1
+- Minigame · ×1
+- Minimum bounding box · ×1
+- Minkowski addition · ×1
+- Mob · ×1
+- Modes · ×1
+- Monotone polygon · ×1
+- Multiplayer · ×1
+- Nearest neighbor search · ×1
+- Nesting algorithm · ×1
+- New Game Plus · ×1
+- Newton's method · ×1
+- Online creation · ×1
+- Open world · ×1
+- Overworld · ×1
+- PQP-the Proximity Query Package · ×1
+- Paper doll · ×1
+- Party · ×1
+- Permadeath · ×1
+- Petr Konecny · ×1
+- Philip Hubbard · ×1
+- Physics engine · ×1
+- Point in polygon · ×1
+- Point location · ×1
+- Power spike · ×1
+- Power-up · ×1
+- Powergaming · ×1
+- Proximity problems · ×1
+- Prune and search · ×1
+- Puzzle · ×1
+- PvE · ×1
+- PvP · ×1
+- Quest · ×1
+- Quick CD: · ×1
+- Quicksaving · ×1
+- Ragdoll physics · ×1
+- Raid · ×1
+- Random dungeon · ×1
+- Real-Time Collision Detection and Time-Critical Computing · ×1
+- Real-time · ×1
+- Real-time Bounding Box Area Computation · ×1
+- Really simple collision detection code · ×1
+- Rectangle packing · ×1
+- Replay value · ×1
+- Respecing · ×1
+- Rocket jumping · ×1
+- Rotating calipers · ×1
+- Rules · ×1
+- Rush · ×1
+- SOLID library · ×1
+- Saved game · ×1
+- Score · ×1
+- Separation-sensitive collision detection for convex objects · ×1
+- Shoelace formula · ×1
+- Single-player · ×1
+- Some simple intersection tests for games · ×1
+- Space partitioning · ×1
+- Spam · ×1
+- Spatial database · ×1
+- Spawn point · ×1
+- Spawning · ×1
+- Special attack · ×1
+- Speedrunning · ×1
+- Splash damage · ×1
+- Spray and pray · ×1
+- Sprite · ×1
+- Star-shaped polygon · ×1
+- Stats · ×1
+- Status effect · ×1
+- Stefan Gottschalk · ×1
+- Steiner tree problem · ×1
+- Stencil jumping · ×1
+- Stephen Cameron · ×1
+- Strafing · ×1
+- Sudden death · ×1
+- Survival · ×1
+- Sweep line algorithm · ×1
+- Symmetrization methods · ×1
+- Systems · ×1
+- Tank · ×1
+- Tank controls · ×1
+- Taosong He · ×1
+- Tap · ×1
+- Team killing · ×1
+- Technology tree · ×1
+- Time attack · ×1
+- Time sink · ×1
+- Time trial · ×1
+- Timekeeping · ×1
+- Triangulation · ×1
+- Trickjump · ×1
+- Turn-based · ×1
+- Turtling · ×1
+- Twinking · ×1
+- Twitch gameplay · ×1
+- Unwinnable · ×1
+- V-Clip Collision Detection Library · ×1
+- Velocity obstacle · ×1
+- Virtual economy · ×1
+- Visibility · ×1
+- Visibility polygon · ×1
+- Wall jump · ×1
+- Wallhacking · ×1
+- Warp · ×1
+- Watchman route problem · ×1
+- Wiener connector · ×1
+- Wikibooks · ×1
+- Wikiversity · ×1
+- Wikivoyage · ×1
+- Yellow paint · ×1
+- aaltman@cs.stanford.edu · ×1
+- air traffic control · ×1
+- algorithms · ×1
+- autonomous driving · ×1
+- board · ×1
+- bounding volumes · ×1
+- bugs · ×1
+- cite · ×1
+- computational geometry · ×1
+- computational physics · ×1
+- computational problem · ×1
+- computer graphics · ×1
+- conservation laws · ×1
+- convex · ×1
+- cuboid · ×1
+- cuboids · ×1
+- distance · ×1
+- encyclopedic tone · ×1
+- gameplay · ×1
+- geometry · ×1
+- hitboxes · ×1
+- if · ×1
+- improve this section · ×1
+- inelastic collision · ×1
+- instructions or advice · ×1
+- intersection · ×1
+- jgao@cs.stanford.edu · ×1
+- jump · ×1
+- linear interpolation · ×1
+- linear programming · ×1
+- octrees · ×1
+- output sensitive · ×1
+- physical simulation · ×1
+- quadtrees · ×1
+- racecar video game · ×1
+- removed · ×1
+- rewrite such content · ×1
+- robotics · ×1
+- run · ×1
+- simplex algorithm · ×1
+- simulate · ×1
+- sources · ×1
+- spatial partitioning · ×1
+- sprites · ×1
+- stiction · ×1
+- unreliable source? · ×1
+- video · ×1
+- video game design · ×1
+

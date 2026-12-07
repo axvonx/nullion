@@ -1,0 +1,659 @@
+# Missed-guess triage: music-software.md (2026-12-06)
+
+## music-software · Name a music-making program
+
+- AAC (×1): not an answer: A lossy audio codec and file format, not a music-making program.
+- AAF (×1): not an answer: Advanced Authoring Format is an interchange file format, not a program.
+- ABC notation (×1): not an answer: A text notation format for music, not a program.
+- AIFF (×1): not an answer: An audio file format, not a program.
+- AIMP (×1): not an answer: A media player, not a music-making program.
+- API (×1): not an answer: A generic interface concept, not a named program.
+- ASIO (×1): not an answer: An audio driver interface, which the prompt excludes.
+- AU (×1): not an answer: An audio format or plugin standard, not a music-making program.
+- Acoustica Mixcraft (×1): **to the Inbox** as Acoustica Mixcraft (leak): A real digital audio workstation for recording, sequencing, and producing music.
+- Acoustica [ 9 ] (×1): not an answer: Ambiguous and not a clearly named program; it may be a garbled reference to Mixcraft 9.
+- Active organizations (×1): not an answer: Not a program or software at all.
+- Adobe Premiere Elements (×1): not an answer: A video editor, not a music-making program.
+- Adobe Premiere Pro (×1): not an answer: A video editor, not a music-making program.
+- Adobe Soundbooth (×1): not an answer: An audio editor aimed at sound for video rather than music-making, so I am unsure.
+- Adobe Systems (×1): not an answer: A company, not a program.
+- Advanced Visualization Studio (×1): not an answer: A Winamp visualizer plugin, not a music-making program.
+- Airtime (×1): not an answer: Radio broadcast automation software, not a music-making program.
+- Algorithmic composition (×1): not an answer: A technique or concept, not a named program.
+- Amarok (×1): not an answer: A music player and library manager, not a music-making program.
+- Ambient (×1): not an answer: A music genre, not a program.
+- Ambient music (×1): not an answer: A music genre, not a program.
+- Amiga (×1): not an answer: A computer platform, not a music-making program.
+- AmigaOS (×1): not an answer: An operating system, not a music-making program.
+- Amsynth (×1): **to the Inbox** as Amsynth (heisenbug): A real open-source software synthesizer.
+- Android (×1): not an answer: A mobile operating system, not a music-making program.
+- Antescofo (×1): **to the Inbox** as Antescofo (heisenbug): A real-time score-following and music programming language developed at IRCAM.
+- Apache-2.0 (×1): not an answer: This is a software license, not music-making software.
+- Apple (×1): not an answer: This is a company name, not a specific music program.
+- ArcSoft (×1): not an answer: This is a company name, not a specific music program.
+- ArcSoft TotalMedia Theatre (×1): not an answer: This is a video player, not music-making software.
+- Arduinome (×1): not an answer: This is a hardware grid controller, and hardware is excluded.
+- Artificial intelligence (×1): not an answer: This is a field of study, not a named program.
+- Asian (×1): not an answer: This is not a computing term or a music program.
+- Atari Jaguar (×1): not an answer: This is a games console, which is hardware.
+- Atari ST (×1): not an answer: This is a computer line, which is hardware.
+- Audacious (×1): not an answer: This is an audio player, and players are excluded.
+- Audicom (×1): not an answer: I am unsure this is a real named music program.
+- Audio Units (×1): not an answer: This is a plug-in architecture, and effect plug-ins are excluded.
+- Audio editing software (×1): not an answer: This is a generic category, not a named instance.
+- Audio electronics (×1): not an answer: This is a hardware category, not a named program.
+- Audio players (×1): not an answer: This is a generic category of players, which are excluded.
+- Audio plug-in (×1): not an answer: This is a generic category of plug-ins, which are excluded.
+- Audio plug-ins (×1): not an answer: This is a generic category of plug-ins, which are excluded.
+- AudioDesk (×1): **to the Inbox** as AudioDesk (race): A real Mark of the Unicorn Macintosh audio editing and sequencing program.
+- Avid (×1): not an answer: This is a company name; its products such as Pro Tools would be the program.
+- Avid Technology (×1): not an answer: This is a company name, not a specific music program.
+- A–F (×1): not an answer: This is not a music program.
+- BBC Radiophonic Workshop (×1): not an answer: This is a BBC studio unit, not software.
+- BIAS Peak (×1): **to the Inbox** as BIAS Peak (race): A real audio editing and mastering program for macOS and Windows.
+- BMP (×1): not an answer: This is an image file format, and file formats are excluded.
+- BSD (×1): not an answer: BSD is an operating system family, not music software.
+- BWF (×1): not an answer: Broadcast Wave Format is an audio file format, which the prompt excludes.
+- BandLab Technologies (×1): not an answer: This is a company name, not a named music program.
+- Bank Street Music Writer (×1): **to the Inbox** as Bank Street Music Writer (leak): A 1980s educational music notation and composition program from Bank Street College.
+- Barry Vercoe (×1): not an answer: This is a person, the creator of Csound, not a program.
+- Baudline (×1): not an answer: Baudline is a signal analysis and spectrogram tool, not music-making software.
+- Beat Saber (×1): not an answer: Beat Saber is a VR rhythm game, not music-making software.
+- BeatRoot (×1): not an answer: BeatRoot is a beat-tracking and analysis tool, not a tool for composing or producing music.
+- Bell Labs (×1): not an answer: Bell Labs is a research organization, not a program.
+- Blackmagic Design (×1): not an answer: Blackmagic Design is a hardware and software company, not a named music program.
+- Blues (×1): not an answer: Blues is a music genre, not software.
+- Bol Processor (×1): **to the Inbox** as Bol Processor (race): Bol Processor is a real rule-based music composition program by Bernard Bel.
+- Boris FX (×1): not an answer: Boris FX is a video effects company, not music software.
+- Brasero (×1): not an answer: Brasero is a disc-burning application, not music-making software.
+- Breakbeat (×1): not an answer: Breakbeat is a music genre, not software.
+- By country (×1): not an answer: This is not a recognizable program name.
+- CCRMA (×1): not an answer: CCRMA is a Stanford research center, not a program.
+- CD Player (×1): not an answer: A CD player is a player, which the prompt excludes.
+- CDex (×1): not an answer: CDex is a CD ripping tool, not music-making software.
+- CEMAMu (×1): not an answer: CEMAMu is a research centre, not a program.
+- CPU Sim (×1): not an answer: CPU Sim is a CPU simulator for teaching, not music software.
+- Campcaster (×1): not an answer: Campcaster is radio broadcast automation software, not music-making software.
+- Canorus (×1): **to the Inbox** as Canorus (race): Canorus is a real open-source music notation program.
+- CapCut (×1): not an answer: CapCut is a video editor, not music-making software.
+- Caribbean (×1): not an answer: Caribbean is a region or genre name, not software.
+- Category (×1): not an answer: A Wikipedia category label, not a music-making program.
+- Category:MIDI standards (×1): not an answer: A Wikipedia category about MIDI standards, not software.
+- Category:Music software plugin architectures (×1): not an answer: A Wikipedia category page, not a program.
+- Center for New Music and Audio Technologies (×1): not an answer: A research institution at UC Berkeley, not software.
+- Central (×1): not an answer: Not a music-making program.
+- Charles Dodge (×1): not an answer: A composer, not software.
+- Chile (×1): not an answer: A country, not software.
+- Chiptune (×1): not an answer: A music genre, not software.
+- Choir (×1): not an answer: A group of singers, not software.
+- Chordify (×1): not an answer: A chord-analysis and playalong web service, closer to a player or learning aid than a music-making tool.
+- Circuit bending (×1): not an answer: A hardware modification practice, not software.
+- Classical and art music traditions (×1): not an answer: A musical tradition, not software.
+- Clementine (×1): not an answer: A music player, which the prompt excludes.
+- Clickradio (×1): not an answer: An internet radio player, not music-making software.
+- Cmajor (×1): **to the Inbox** as Cmajor (race): A real audio DSP programming language for writing synths and instruments.
+- Cockos (×1): not an answer: The company behind REAPER, not a program itself.
+- Commercial (×1): not an answer: Not a music-making program.
+- Comparison (×1): not an answer: Not a music-making program.
+- Comparison Category (×1): not an answer: A Wikipedia category label, not software.
+- Comparison of MIDI editors and sequencers (×1): not an answer: A Wikipedia list article, not a program.
+- Comparison of audio player software (×1): not an answer: A Wikipedia list article about players, which the prompt excludes.
+- Comparison of audio synthesis environments (×1): not an answer: A Wikipedia list article, not a program.
+- Comparison of digital audio editors (×1): not an answer: A Wikipedia list article, not a program.
+- Comparison of feed aggregators (×1): not an answer: A Wikipedia list article about feed readers, unrelated to music.
+- Comparison of free software for audio (×1): not an answer: A Wikipedia list article, not a program.
+- Comparison of music education software (×1): not an answer: A comparison article, not a single program.
+- Comparison of on-demand streaming music services (×1): not an answer: A comparison article about streaming services, which are players, not music-making software.
+- Comparison of online music lockers (×1): not an answer: A comparison article about cloud storage, not music-making software.
+- Comparison of scorewriters (×1): not an answer: A comparison article, not a named program.
+- Compositions (×1): not an answer: A generic term for musical works, not software.
+- Computer Music Center (×1): not an answer: An institution or studio, not software.
+- Computer Music Center at Columbia (×1): not an answer: The Columbia electronic music studio, an institution rather than software.
+- Computer music (×1): not an answer: A field or genre, not a program.
+- Connect Player (×1): not an answer: Not a recognised music-making program and would be a player anyway.
+- Content delivery network (×1): not an answer: A networking concept, not music software.
+- Core Pocket Media Player (×1): not an answer: A media player, which the prompt excludes.
+- Country (×1): not an answer: A music genre, not software.
+- Cross-platform (×1): not an answer: A property of software, not a named program.
+- Cross/CrossDJ (×1): **to the Inbox** as Cross (leak): Mixvibes Cross (formerly CrossDJ) is a DJ performance program that mixes and sequences music.
+- Crypt of the NecroDancer (×1): not an answer: A rhythm video game, not music-making software.
+- Cthugha (×1): not an answer: An audio-reactive visualizer, which makes visuals rather than music.
+- Cubase Score (×1): **to the Inbox** as Cubase Score (race): Steinberg's notation program, a scorewriter for producing printed music.
+- Cubase Score versions 1–2 (×1): the model's name 'Cubase Score' is **in the Inbox only: still rejected in play**: Early versions of Steinberg's Cubase Score notation program.
+- Cubasic (×1): **to the Inbox** as Cubasic (race): Steinberg's early MIDI sequencer for Atari and Macintosh computers.
+- Cultural and regional genres (×1): not an answer: A category of musical styles, not software.
+- Curtis Roads (×1): not an answer: A person, the computer music researcher, not a program.
+- DARMS (×1): not an answer: A music notation encoding format, not a program.
+- DJ § Software (×1): not an answer: A section heading, not a named program.
+- DSSI (×1): not an answer: A plugin API standard for soft synths, not a program in itself.
+- DVD Player (×1): not an answer: A media player, which the prompt excludes.
+- Dancehall (×1): not an answer: A music genre, not software.
+- David Cope (×1): not an answer: A person (composer and researcher), not a program.
+- DeaDBeeF (×1): not an answer: An audio player, which the prompt excludes.
+- Defunct (×1): not an answer: Not a music program or any named software.
+- Dell MediaDirect (×1): not an answer: A media playback and management tool, not a music-making program.
+- Diamond Cut ART (×1): not an answer: An audio restoration tool for repairing recordings, not for composing, sequencing, or performing music.
+- Diamond Cut Productions (×1): not an answer: A company, not a program.
+- Digital audio editor (×1): not an answer: A generic category, not a named program.
+- Digital audio workstation (×1): not an answer: A generic category, not a named program.
+- Digital synthesis (×1): not an answer: A sound-generation technique, not a program.
+- DirectMusic (×1): not an answer: A Microsoft DirectX audio API component, not a music-making program.
+- DirectMusic Producer (×1): **to the Inbox** as DirectMusic Producer (race): Microsoft's authoring tool for composing interactive music for games.
+- Director Musices (×1): **to the Inbox** as Director Musices (leak): KTH's rule-based program that generates expressive musical performances from scores.
+- Disco (×1): not an answer: A music genre, not software.
+- DivX Player (×1): not an answer: A video player, not a music-making program.
+- Downtempo (×1): not an answer: A music genre, not software.
+- Drum and bass (×1): not an answer: A music genre, not software.
+- Dub (×1): not an answer: A music genre, not software.
+- Dubstep (×1): not an answer: A music genre, not software.
+- Dynamic music (×1): not an answer: A general concept in game audio, not a named program.
+- EDM (×1): not an answer: A music genre umbrella term, not software.
+- EMF (×1): not an answer: Not a music-making program.
+- ENT (×1): not an answer: Not a recognised music-making program.
+- EPS (×1): not an answer: Ensoniq's hardware sampler line, which the prompt excludes.
+- EarMaster (×1): not an answer: Ear-training education software, not a tool for composing, recording, or performing music.
+- EarSketch (×1): **to the Inbox** as EarSketch (leak): A real music-programming environment that teaches coding through composing and sequencing audio in Python or JavaScript.
+- Early Notation Typesetter (×1): not an answer: I cannot identify a real music notation program by this name.
+- Electribe (×1): not an answer: Korg's Electribe is a hardware groovebox, which the question excludes.
+- Electric VLSI Design System (×1): not an answer: It is an electronic design automation tool for chip layout, not music software.
+- Electro (×1): not an answer: This is a music genre, not software.
+- Electroacoustic music (×1): not an answer: This is a music genre, not software.
+- Electroacoustic music Musique concrète (×1): not an answer: This names music genres, not a program.
+- Electronic (×1): not an answer: This is too generic to name a specific program.
+- Electronic Ambient (×1): not an answer: This is a music style, not software.
+- Electronic Arts (×1): not an answer: This is a video game publisher, not music software.
+- Electronic Music Foundation (×1): not an answer: This is a nonprofit organization, not a program.
+- Electronic music (×1): not an answer: This is a music genre, not software.
+- Emagic (×1): not an answer: This is a company name, not a specific music program.
+- European (×1): not an answer: This is not the name of any music program.
+- Eventide (×1): not an answer: Eventide makes effects hardware, and effects-only units are excluded.
+- Exact Audio Copy (×1): not an answer: This is a CD-ripping tool, not a music-making program.
+- Exaile (×1): not an answer: This is a music player, which the question excludes.
+- Experimental Music Studios (×1): not an answer: This is an academic studio, not software.
+- Experimental forms (×1): not an answer: This is a musical concept, not software.
+- Experimental music (×1): not an answer: This is a music genre, not software.
+- Experiments in Musical Intelligence (×1): **to the Inbox** as Experiments in Musical Intelligence (race): David Cope's EMI is a real algorithmic music-composition program.
+- Extension:Score (×1): **to the Inbox** as Extension:Score (heisenbug): A MediaWiki extension that renders and notates musical scores, typically via LilyPond.
+- FFmpeg (×1): not an answer: This is an audio and video converter, not a music-making program.
+- FLAC (×1): not an answer: FLAC is a file format, which the question excludes.
+- Fender (×1): not an answer: Fender makes guitars and amplifiers, which are hardware.
+- File format (×1): not an answer: A file format is excluded by the prompt.
+- File formats (×1): not an answer: File formats are excluded by the prompt.
+- Final Scratch (×1): not an answer: It is a turntable control system for DJ playback, not a tool for composing, recording, or sequencing music.
+- Flat (×1): **to the Inbox** as Flat.io (race): Flat.io is a web-based music notation program, though few players would name it.
+- Folk traditions (×1): not an answer: This is a musical tradition, not software.
+- Folk traditions American Central (×1): not an answer: This is not a software program.
+- Forth (×1): not an answer: Forth is a general-purpose programming language, not a music-making program.
+- France (×1): not an answer: France is a country.
+- Free Studio (×1): not an answer: It is a general multimedia suite of converters and editors, not a music-making tool.
+- Free and open-source (×1): not an answer: This describes a licensing model, not a named program.
+- Free software (×1): not an answer: This describes a philosophy, not a named program.
+- Free software audio players (×1): not an answer: Audio players are excluded by the prompt.
+- FreeBSD (×1): not an answer: FreeBSD is an operating system.
+- Freemake Audio Converter (×1): not an answer: It is a format converter, not a music-making program.
+- Freemium (×1): not an answer: This is a business model, not a named program.
+- Freemium software (×1): not an answer: This describes a business model, not a named program.
+- Freeware (×1): not an answer: This describes a license category, not a named program.
+- Frescobaldi (×1): **to the Inbox** as Frescobaldi (heisenbug): Frescobaldi is a real LilyPond music notation editor, though very few players would know it.
+- GIF (×1): not an answer: GIF is an image file format.
+- GLICOL (×1): **to the Inbox** as Glicol (heisenbug): Glicol is a real live-coding language for audio and music, though very few players would know it.
+- GNOME Videos (×1): not an answer: It is a video player.
+- GNU Circuit Analysis Package (×1): not an answer: It is a circuit simulator, not a music tool.
+- GNU GPLv2 (×1): not an answer: This is a software license.
+- GNU Solfege (×1): not an answer: It is an ear-training trainer, not a tool for composing, recording, or notating music.
+- GOM Player (×1): not an answer: It is a video player.
+- GPL-2.0-only (×1): not an answer: A software license, not a music-making program.
+- GPL-2.0-or-later (×1): not an answer: A software license, not a music-making program.
+- GPL-3.0-only (×1): not an answer: A software license, not a music-making program.
+- GPL-3.0-or-later (×1): not an answer: A software license, not a music-making program.
+- Gamelan (×1): not an answer: A musical instrument ensemble, not software.
+- General lists (×1): not an answer: Not a named program.
+- Generative music software (×1): not an answer: A generic category, not a named instance.
+- Genres (×1): not an answer: Music categories, not software.
+- Germany (×1): not an answer: A country, not software.
+- GibsonApp (×1): not an answer: Not a recognised music-making program.
+- Giuseppe di Giugno (×1): not an answer: A person, not software.
+- Glitch (×1): not an answer: A music aesthetic, not a named music-making program.
+- Gottfried Michael Koenig (×1): not an answer: A composer, not software.
+- Grime (×1): not an answer: A music genre, not software.
+- Groove Music (×1): not an answer: A media player, not a music-making program.
+- Groupe de Recherches Musicales (×1): not an answer: A research institution, not software.
+- Guayadeque (×1): not an answer: A music player, not a music-making program.
+- Guitar Rig (×1): not an answer: Primarily an effects and amp-modelling plugin, which is excluded.
+- Gérard Pape (×1): not an answer: A person, not software.
+- G–M (×1): not an answer: Not a program name.
+- HTML (×1): not an answer: A markup language, not a music-making program.
+- Hardcore (×1): not an answer: A music genre, not software.
+- Hardcore punk (×1): not an answer: A music genre, not software.
+- Hardstyle (×1): not an answer: A music genre, not software.
+- Harmony Assistant (×1): **to the Inbox** as Harmony Assistant (heisenbug): A notation program by Myriad Software, but obscure.
+- Harrison Consoles (×1): not an answer: Names a hardware console maker (a company), not a music program.
+- Heavy metal (×1): not an answer: A music genre, not software.
+- Helix (×1): not an answer: Line 6's Helix is a hardware modeling unit, and the name is also used for unrelated non-music software.
+- Hip-hop (×1): not an answer: A music genre, not software.
+- Historically informed performance (×1): not an answer: A performance practice, not software.
+- Hobnox (×1): not an answer: Names a company (maker of Audiotool), not a program.
+- House (×1): not an answer: A music genre, not software.
+- Hyperinstrument (×1): not an answer: A research concept for augmented instruments, not a program.
+- ICEM (×1): not an answer: No known music-making program by this name.
+- ICMA (×1): not an answer: The International Computer Music Association is an organization, not software.
+- IDM (×1): not an answer: Intelligent dance music is a genre, not software.
+- IEM (×1): not an answer: Usually means in-ear monitors (hardware); the IEM Plugin Suite is effect-only.
+- IINA (×1): not an answer: A media player, not music-making software.
+- IRCAM (×1): not an answer: An research institute, not a program.
+- IT (×1): the model's name 'Impulse Tracker' is already in the bank: Impulse Tracker is a well-known DOS music tracker, though the abbreviation is ambiguous.
+- Iannis Xenakis (×1): not an answer: A composer, not software.
+- Illiac Suite (×1): not an answer: A 1957 composition generated by the ILLIAC computer, not a program.
+- Image-Line (×1): not an answer: Names the company behind FL Studio, not a program.
+- Import (×1): not an answer: A generic action, not a program.
+- In folk music (×1): not an answer: A phrase about a genre, not software.
+- In rock music (×1): not an answer: A phrase about a genre, not software.
+- Inactive organizations (×1): not an answer: Not a program.
+- Indaba Music (×1): not an answer: A collaboration website for musicians, not clearly music-making software.
+- Index of music articles (×1): not an answer: A reference list, not software.
+- Industrial (×1): not an answer: A music genre, not software.
+- Industrial music (×1): not an answer: A music genre, not software.
+- Institute of Sonology (×1): not an answer: An academic institution, not software.
+- InterActual Player (×1): not an answer: A media player, which the prompt excludes.
+- Internet portal (×1): not an answer: A generic web concept, not a named program.
+- Ixi lang (×1): **to the Inbox** as ixi lang (race): A real live-coding language for music, documented by its authors Thor Magnusson and collaborators.
+- JACK (×1): not an answer: The JACK Audio Connection Kit is an audio server and routing layer, which falls under the excluded driver/infrastructure category.
+- JPEG (×1): not an answer: An image file format, which the prompt excludes.
+- JRiver Media Center (×1): not an answer: A media player and library, which the prompt excludes.
+- Jamulus (×1): **to the Inbox** as Jamulus (leak): A real open-source tool for real-time networked music performance, documented in its project repository.
+- Java (×1): not an answer: A general-purpose programming language, not a music program.
+- Jazz (×1): not an answer: Ambiguous and most likely means the music genre, so not a named program.
+- Jean-Claude Risset (×1): not an answer: A composer and researcher, i.e. a person, not software.
+- Jeff Minter (×1): not an answer: A game developer, i.e. a person, not software.
+- John Chowning (×1): not an answer: A composer and researcher, i.e. a person, not software.
+- Jokosher (×1): **to the Inbox** as Jokosher (heisenbug): A real open-source multitrack audio recording and editing application for Linux.
+- JuK (×1): not an answer: A KDE music player and manager, which the prompt excludes.
+- Juice (×1): not an answer: A music player, which the prompt excludes.
+- Julia (×1): not an answer: A general-purpose programming language, not specifically a music program.
+- Justin Frankel (×1): not an answer: A software developer, i.e. a person, not software.
+- KMPlayer (×1): not an answer: A media player, which the prompt excludes.
+- KTH (×1): not an answer: The Royal Institute of Technology, an institution, not software.
+- KTechLab (×1): not an answer: An electronics circuit IDE, not a music program.
+- Kaffeine (×1): not an answer: A media player, which the prompt excludes.
+- Kodi (×1): not an answer: A media center, not a music-making program.
+- Kurzweil Digital Piano (×1): not an answer: A hardware instrument, which the prompt excludes.
+- LADSPA (×1): not an answer: It is an audio effect plugin API, which the prompt excludes.
+- LGPL (×1): not an answer: It is a software license, not a music program.
+- LGPL-2.1-only (×1): not an answer: It is a license identifier, not a music program.
+- LGPL-2.1-or-later (×1): not an answer: It is a license identifier, not a music program.
+- LTspice (×1): not an answer: It is an electronics circuit simulator, not a music program.
+- LUNA (×1): not an answer: I cannot confirm a well-known music program by this name.
+- LV2 (×1): not an answer: It is an audio plugin standard, which the prompt excludes.
+- Laptop orchestra (×1): not an answer: It is an ensemble of people, not software.
+- Laurie Spiegel (×1): not an answer: She is a composer and person, not a program.
+- Leland Smith (×1): not an answer: He is a person, not a program, though he wrote SCORE.
+- Lexicon (×1): not an answer: It is a hardware effects brand, not a music program.
+- License (×1): not an answer: It is a generic term, not a music program.
+- LilyPond Denemo (×1): the model's name 'LilyPond' is already in the bank: LilyPond is a notation program, and Denemo is a notation front-end for it.
+- Line 6 (×1): not an answer: It is a company best known for hardware amps and effects.
+- Linear Technology (×1): not an answer: It is a semiconductor company, not a program.
+- Linux (×1): not an answer: It is an operating system, not a music program.
+- List (×1): not an answer: It is a generic term, not a music program.
+- List Comparison (×1): not an answer: It is not a named music program.
+- List of Linux audio software (×1): not an answer: It is a list article, not a program.
+- List of audio conversion software (×1): not an answer: It is a list article, not a program.
+- List of audio programming languages (×1): not an answer: It is a list article, not a program.
+- List of free electronics circuit simulators (×1): not an answer: It is a list article, not a program.
+- List of genres (×1): not an answer: It is a list article about music genres, not a program.
+- List of guitar tablature software (×1): not an answer: It is a list article, not a program.
+- List of music software (×1): not an answer: It is a list article, not a program.
+- List of scorewriters (×1): not an answer: A list page title, not a named music program.
+- List of vocoders § Software vocoder models (×1): not an answer: A Wikipedia section reference, not a named program.
+- Lists (×1): not an answer: A generic word, not a named program.
+- Logic Express (×1): **to the Inbox** as Logic Express (leak): Apple's entry-level version of Logic, a real DAW, though less commonly recalled than Logic Pro.
+- Logic Express / Studio (×1): the model's name 'Logic Studio' is already in the bank: Logic Studio was Apple's real bundle of Logic music software, which the guess refers to.
+- Loop (×1): not an answer: Too generic to identify a specific named music program.
+- Loudspeaker (×1): not an answer: A hardware output device, not software.
+- MAGIX Samplitude (×1): **to the Inbox** as MAGIX Samplitude (leak): A real professional DAW from MAGIX, known to fewer players than the mainstream DAWs.
+- MAS (×1): not an answer: Too ambiguous to identify a specific music program.
+- MID (×1): not an answer: A file extension, not a music program.
+- MIDI (×1): not an answer: A protocol standard, not a program.
+- MIDI Converter Studio (×1): not an answer: No recognisable real music program by this name.
+- MIDI Show Control (×1): not an answer: A stage-lighting control protocol, not music software.
+- MIDI Show Control software (×1): not an answer: A stage-lighting control protocol, not music software.
+- MIDI controller (×1): not an answer: A category of hardware, not a named program.
+- MIDIbox (×1): not an answer: A DIY hardware controller and synth firmware project, not a music program.
+- MOD (×1): not an answer: A tracker module file format, not a program.
+- MP3 (×1): not an answer: An audio file format, not a program.
+- MPEG-4 Structured Audio (×1): not an answer: An audio standard and format, not a program.
+- MPlayer (×1): not an answer: A media player, not a music-making program.
+- MPlayer / mpv (×1): not an answer: Media players, not music-making programs.
+- Mac OS X (×1): not an answer: An operating system, not a music program.
+- MacOS (×1): not an answer: An operating system, not a music program.
+- MachFive (×1): **to the Inbox** as MachFive (leak): A real Mac sampler instrument, a niche but genuine music software title.
+- Mackie (×1): not an answer: A hardware brand name, not a specific program.
+- Magic Music Visuals (×1): not an answer: It is a music visualizer that reacts to audio, not software for making music.
+- MagicScore (×1): **to the Inbox** as MagicScore (race): MagicScore Maestro is a music notation program published by Magix.
+- Magix (×1): not an answer: Magix is a company name, not a specific music program.
+- Magix Samplitude (×1): already added to the Inbox earlier in this run: Samplitude is a digital audio workstation for recording and editing music.
+- Main article (×1): not an answer: It is Wikipedia navigation text, not software.
+- Marc Battier (×1): not an answer: He is a person, not a program.
+- Mark of the Unicorn (×1): not an answer: It is the company behind Digital Performer, not a music program itself.
+- Martial (×1): not an answer: It is not a music-making program.
+- Mathematical software (×1): not an answer: It is a generic category, not a named program.
+- Max Mathews (×1): not an answer: He is a person, the pioneer behind MUSIC-N, not a program.
+- Media Go (×1): not an answer: It is a media manager for video and music playback, not music-making software.
+- Media Player Classic (×1): not an answer: It is a media player, which is excluded.
+- Media player software (×1): not an answer: It is a generic category, not a named program.
+- MediaCoder (×1): not an answer: It is a transcoding tool, not music-making software.
+- MediaHuman Audio Converter (×1): not an answer: It is a file converter, not music-making software.
+- MediaMonkey (×1): not an answer: It is a music library manager and player, not music-making software.
+- MediaPortal (×1): not an answer: It is a media center front end, not music-making software.
+- Meludia (×1): not an answer: I am not sure it is a real, named music-making program.
+- Mercury (×1): not an answer: I am not sure it is a real, named music-making program.
+- MetaSynth (×1): **to the Inbox** as MetaSynth (race): MetaSynth is a sound design and software synthesis program by U&I Software.
+- Micro-Cap (×1): not an answer: It is stock analysis software, not music-making software.
+- Microgenres (×1): not an answer: It is a music-genre concept, not a program.
+- Microsoft (×1): not an answer: It is a company name, not a music program.
+- Microsoft Movies & TV (×1): not an answer: It is a video player, not music-making software.
+- Microsoft Windows (×1): not an answer: It is an operating system, not music-making software.
+- Microsound (×1): not an answer: A term and book on granular sound synthesis, not a music-making program.
+- Middle Eastern and North African (×1): not an answer: A regional music category, not software.
+- MidiEditor (×1): **to the Inbox** as MidiEditor (heisenbug): An open-source MIDI sequencing and editing program for composing music.
+- MilkDrop (×1): not an answer: A Winamp visualizer plugin, not a tool for making music.
+- Miller Puckette (×1): not an answer: A person, the creator of Pure Data and Max, not a program.
+- Minimoog (×1): not an answer: A hardware synthesizer, which is excluded.
+- Miro (×1): not an answer: A video and podcast player, not a music-making program.
+- Mobile (×1): not an answer: A generic word, not a named program.
+- Mod4Win (×1): not an answer: Not confidently recognised as a named music-making program.
+- Module (×1): not an answer: A generic term, not a named instance.
+- Monkey's Audio (×1): not an answer: A lossless audio compression format, which is excluded.
+- Monome (×1): not an answer: A hardware grid controller, which is excluded.
+- Moodagent (×1): not an answer: A mood-based music recommendation and playback service, not a music-making tool.
+- Mortuos Plango (×1): not an answer: A musical piece title, not a program.
+- Mpg123 (×1): not an answer: An MP3 decoder and player, not a music-making program.
+- Muine (×1): not an answer: A music player, which is excluded.
+- Multitrack recording (×1): not an answer: A recording technique, not a named program.
+- MuseScore developer community (×1): not an answer: A community of people, not a program.
+- Music OCR (×1): not an answer: A generic category of optical music recognition, not a named program.
+- Music Player Daemon (×1): not an answer: A music player server, which is excluded.
+- Music Tech (×1): not an answer: A magazine or topic, not a program.
+- Music and artificial intelligence (×1): not an answer: A research topic, not a program.
+- Music and mathematics (×1): not an answer: A research topic, not a program.
+- Music genre lists (×1): not an answer: A list of genres, not a program.
+- Music genres (×1): not an answer: A category of music, not a program.
+- Music genres and styles (×1): not an answer: A set of musical categories, not a software program.
+- Music information retrieval (×1): not an answer: A research field, not a program.
+- Music on Console (×1): not an answer: A terminal music player, and players are excluded.
+- Music portal (×1): not an answer: A generic type of website, not a named program.
+- Music sequencer (×1): not an answer: A generic software category, not a named instance.
+- Music technology (×1): not an answer: A broad field of study, not a program.
+- Music tracker (×1): not an answer: A generic software category, not a named instance.
+- Music visualization (×1): not an answer: A technique or effect, not a music-making program.
+- MusicBee (×1): not an answer: A music player and library manager, and players are excluded.
+- MusicXML (×1): not an answer: A file format, which is excluded.
+- Musical analysis (×1): not an answer: A discipline, not a program.
+- Musicolet (×1): not an answer: A music player app, and players are excluded.
+- MusikCube (×1): not an answer: A music player and library manager, and players are excluded.
+- Musink (×1): not an answer: Not confident it is a real named music-making program.
+- Musique concrète (×1): not an answer: A compositional genre, not software.
+- NCH Software (×1): not an answer: A software company, not a program.
+- NHK (×1): not an answer: A broadcaster, not a program.
+- NIME (×1): not an answer: A research conference, not a program.
+- NU-Tech (×1): not an answer: Not confident it is a real named music-making program.
+- Name (×1): not an answer: Not a program name.
+- Native Instruments (×1): not an answer: A company, not a program.
+- Neon (×1): not an answer: Not confident it is a real named music-making program.
+- Netlabel (×1): not an answer: A type of record label, not software.
+- Neumes (×1): not an answer: Medieval notation symbols, not software.
+- Ngspice (×1): not an answer: A circuit simulator, not a music program.
+- No cost for most tools (×1): not an answer: A phrase about pricing, not a named music program.
+- No longer developed (×1): not an answer: A status phrase, not a named program.
+- Nodal (×1): not an answer: Not confidently identified as a named music-making program.
+- Noise (×1): not an answer: A generic word, not a named music program.
+- Noise Station (×1): not an answer: Not a recognised music-making program.
+- Noise music (×1): not an answer: A music genre, not software.
+- North (×1): not an answer: Not a music-making program.
+- N–R (×1): not an answer: Not a recognisable program name.
+- OMF (×1): not an answer: Open Media Framework is an interchange file format, which is excluded.
+- OS (×1): not an answer: An operating system, not a music program.
+- Oberlin TIMARA Labs (×1): not an answer: A research lab, not a named music-making program.
+- Ocarina (×1): **to the Inbox** as Ocarina (race): Smule's Ocarina is a phone app for performing music on a virtual ocarina.
+- Oceanic and Australian (×1): not an answer: Not a music-making program.
+- Octophonic sound (×1): not an answer: A sound-format concept, not software.
+- Ogg (×1): not an answer: A container file format, which is excluded.
+- Ogle DVD Player (×1): not an answer: A video player, not a music-making program.
+- Online (×1): not an answer: Not a program name.
+- OpenBSD (×1): not an answer: An operating system, not a music program.
+- OpenBroadcaster (×1): not an answer: A broadcasting tool, not a music-making program.
+- OpenTL (×1): not an answer: Not confidently identified as a music program.
+- Opusmodus (×1): **to the Inbox** as Opusmodus (heisenbug): A real Lisp-based computer-aided composition and notation environment.
+- OrangeVocoder (×1): not an answer: A vocoder is an effect-only plugin, which is excluded.
+- Orchestration (×1): not an answer: A compositional practice, not software.
+- Oregano (×1): not an answer: A circuit-simulation tool, not a music program.
+- Orion Studio (×1): **to the Inbox** as Orion Studio (race): A real digital audio workstation (DAW) from Orion Research.
+- Other topics (×1): not an answer: Not a software name; it is a generic phrase.
+- Outline of music (×1): not an answer: A Wikipedia article about music, not software.
+- PBM (×1): not an answer: Portable Bitmap, an image file format.
+- PCM (×1): not an answer: Pulse-code modulation, a digital audio encoding method, not a program.
+- PCM Native (×1): not an answer: Not a recognised named music program.
+- PCX (×1): not an answer: PCX is an image file format.
+- PDF (×1): not an answer: Portable Document Format, a document file format.
+- PICT (×1): not an answer: An image file format.
+- PLUM (×1): not an answer: Not a recognised named music program; unsure.
+- PNG (×1): not an answer: Portable Network Graphics, an image file format.
+- PS (×1): not an answer: PostScript, a page description language, not music software.
+- Pagan (×1): not an answer: Not a music program; a religious term.
+- Pandora (×1): not an answer: A music streaming service for listening, not for making music.
+- Panopto (×1): not an answer: A video capture and lecture platform, not music software.
+- Parole (×1): not an answer: A media player for listening, not for making music.
+- Passport Designs (×1): not an answer: A company that made music software, not a program itself.
+- Paul Lansky (×1): not an answer: A composer, not a program.
+- Pay-what-you-want (×1): not an answer: A pricing model, not software.
+- Peel (×1): not an answer: Not a recognised music-making program.
+- People (×1): not an answer: Not a music-making program; a generic word.
+- Personal video recorders (×1): not an answer: A category of hardware devices, not music software.
+- PetSynth (×1): not an answer: Not confidently recognised as a named music program.
+- Philip Hazel (×1): not an answer: A person, author of Exim and PCRE, not a music program.
+- Philips Natuurkundig Laboratorium (×1): not an answer: A research laboratory, not software.
+- Photos (×1): not an answer: A photo management app, not music-making software.
+- Places (×1): not an answer: A generic word, not a music-making program.
+- Platinum Blue Music Intelligence (×1): not an answer: A company name for audio technology, not a music-making program.
+- Plex (×1): not an answer: A media server and player, not a music-making program.
+- Pop (×1): not an answer: A music genre, not a program.
+- Popular (×1): not an answer: A generic adjective, not a program.
+- Popular Blues (×1): not an answer: A music genre, not a program.
+- Popular styles (×1): not an answer: Refers to musical styles, not a program.
+- PotPlayer (×1): not an answer: A media player, not a music-making program.
+- Power Tab Editor (×1): **to the Inbox** as Power Tab Editor (race): A niche guitar tablature notation program.
+- PowerDVD (×1): not an answer: A media player, not a music-making program.
+- PreSonus (×1): not an answer: A company name; its products are programs, but the name alone is not one.
+- Princeton Sound Lab (×1): not an answer: Not a recognized music-making program.
+- Programs (×1): not an answer: A generic word, not a named program.
+- Progressive (×1): not an answer: A music genre or adjective, not a program.
+- Propellerhead (×1): not an answer: A company name; its product Reason is the program, but the name alone is not one.
+- Propellerhead Software (×1): not an answer: A company name, not a specific music-making program.
+- Proprietary (×1): not an answer: A generic adjective, not a program.
+- Prosoniq (×1): not an answer: A company name, not a specific music-making program.
+- Psychedelia (×1): not an answer: A music genre or theme, not a program.
+- Psychedelic (×1): not an answer: An adjective or music genre, not a program.
+- Punk rock (×1): not an answer: A music genre, not a program.
+- Punk rock Hardcore punk (×1): not an answer: Music genres, not a program.
+- Pyramix (×1): **to the Inbox** as Pyramix (race): Merging Technologies' professional audio editing and mastering DAW.
+- Qt framework (×1): not an answer: A GUI framework, not a music-making program.
+- QuickTime (×1): not an answer: Apple's media framework and player, not a music-making program.
+- Quite Universal Circuit Simulator (×1): not an answer: QUCS is an electronic circuit simulator, not a music program.
+- Quod Libet (×1): not an answer: It is a music player and library manager, which the prompt excludes.
+- REX2 (×1): not an answer: REX2 is an audio loop file format, which the prompt excludes.
+- RF64 (×1): not an answer: RF64 is a WAV-based audio file format, which the prompt excludes.
+- RSE (×1): not an answer: I cannot identify a music-making program by this name.
+- RTAS (×1): not an answer: RTAS is a legacy Pro Tools plugin format, which the prompt excludes.
+- Radio software (×1): not an answer: This is a generic category, not a named program.
+- Radiodrum (×1): not an answer: The Radiodrum is a hardware controller, which the prompt excludes.
+- Raspberry Pi (×1): not an answer: The Raspberry Pi is hardware, not software.
+- ReWire (×1): not an answer: ReWire is a routing protocol between applications, not a music-making program.
+- RealPlayer (×1): not an answer: RealPlayer is a media player, which the prompt excludes.
+- Reggae (×1): not an answer: Reggae is a music genre, not a program.
+- Rekordbox (×1): **to the Inbox** as Rekordbox (leak): Pioneer DJ's Rekordbox is DJ software for performing and sequencing mixes, which fits the perform criterion.
+- Rhyme Genie (×1): not an answer: It is a rhyming dictionary for lyrics, not a music-making program.
+- Rhythm game (×1): not an answer: A rhythm game is a genre of game, not a music-making program.
+- Rhythmbox (×1): not an answer: Rhythmbox is a music player, which the prompt excludes.
+- Richard Boulanger (×1): not an answer: This is a person, not a program.
+- RiffWorks (×1): **to the Inbox** as RiffWorks (heisenbug): RiffWorks is a songwriting and recording app for creating music.
+- Riffusion (×1): **to the Inbox** as Riffusion (race): Riffusion is an AI tool that generates music from text, which counts as a software synth or composition tool.
+- Robotic art (×1): not an answer: This is a generic art category, not a named program.
+- Rock (×1): not an answer: Rock is a music genre, not a program.
+- Rock Heavy metal (×1): not an answer: This is a music genre, not a program.
+- Rocksmith (×1): not an answer: Rocksmith is a guitar-learning game, not a music-making program.
+- Roger Reynolds (×1): not an answer: This is a composer, not a program.
+- Rubato Composer (×1): **to the Inbox** as Rubato Composer (heisenbug): Rubato Composer is a real algorithmic music composition environment documented in academic literature.
+- S3M (×1): not an answer: S3M is a module file format, not a program.
+- SDII (×1): **to the Inbox** as Sound Designer II (race): Sound Designer II is Digidesign's Mac sample-editing and recording software used in music production.
+- SEAMUS (×1): not an answer: SEAMUS is an organization (Society for Electro-Acoustic Music in the United States), not software.
+- SFZ (×1): not an answer: SFZ is an instrument description file format.
+- SGX-1 Premium Piano (×1): not an answer: Not a recognised music program I can confirm.
+- SMPlayer (×1): not an answer: SMPlayer is a media player, not a music-making program.
+- SPICE (×1): not an answer: SPICE is a circuit simulator, not music software.
+- STEIM (×1): not an answer: STEIM is a Dutch electronic music studio and institution, not software.
+- SVG (×1): not an answer: SVG is a vector graphics format.
+- Sampling (×1): not an answer: Sampling is a technique, not a named program.
+- Samplitude / Sequoia (×1): the model's name 'Samplitude' is already in the bank: Samplitude is a real DAW by MAGIX (and Sequoia is also a real DAW).
+- San Francisco Tape Music Center (×1): not an answer: A studio and organization, not software.
+- SapWin (×1): not an answer: Not a recognised music program I can confirm.
+- Scala (×1): not an answer: Scala is a tuning editor and archive, which does not fit the listed music-making activities.
+- Scheme (×1): not an answer: Scheme is a general programming language, not music software.
+- ScoreCloud Express (×1): **to the Inbox** as ScoreCloud Express (race): ScoreCloud Express is a real notation program that transcribes played or sung music into a score.
+- ScoreCloud Studio (×1): **to the Inbox** as ScoreCloud Studio (race): ScoreCloud Studio is a real notation program that transcribes played or sung music into a score.
+- Scorewriter (×1): not an answer: A generic term, not a confirmed named program.
+- Scorewriters (×1): not an answer: A generic plural term, not a named program.
+- Scorewriters Free and open-source Gregorio (×1): the model's name 'Gregorio' is already in the bank: Gregorio is a real open-source notation tool for Gregorian chant, though the guess is garbled.
+- Sequoia (×1): **to the Inbox** as Sequoia (race): Sequoia is a real DAW by Steinberg for audio editing and mastering.
+- Serato (×1): **to the Inbox** as Serato DJ (leak): Serato DJ is real DJ performance software for mixing and playing music.
+- Shareware (×1): not an answer: Shareware is a software distribution model, not a program.
+- Signal (×1): not an answer: Signal is a messaging app, not music software.
+- SingingCoach (×1): not an answer: SingingCoach is a voice training app, not a program for composing, recording, or performing music.
+- SmartScore 64 NE (×1): the model's name 'SmartScore' is already in the bank: Musitek's optical music recognition software converts scanned scores into editable notation, which counts as notating music.
+- SoX (×1): not an answer: Sound eXchange is a command-line audio conversion and effects utility, not a program for composing or performing music.
+- Society for Mathematics and Computation in Music (×1): not an answer: It is an academic society, not software.
+- Software (×1): not an answer: It is a generic word, not a named program.
+- Software effect processor (×1): not an answer: It is a generic description of an effect-only plugin, which is excluded.
+- Software license (×1): not an answer: A license is a legal term, not a program.
+- Software synthesizer (×1): not an answer: It is a generic category, not a named instance.
+- Software synthesizers (×1): not an answer: It is a generic category, not a named instance.
+- Songbird (×1): not an answer: Songbird was a media player for playback, not a music-making tool.
+- Sonic Visualiser (×1): not an answer: It is an audio analysis and annotation tool, not for composing or performing music.
+- Sony Acid Pro (×1): the model's name 'ACID Pro' is already in the bank: ACID Pro is a real digital audio workstation for music production, originally made by Sony.
+- Sony Sound Forge (×1): the model's name 'Sound Forge' is already in the bank: Sound Forge is a real audio editor and recorder widely used in music production.
+- Sony Vegas (×1): not an answer: Vegas Pro is primarily a video editor, not a music-making program.
+- Sound Recorder (×1): not an answer: It is a generic name for a basic recording utility, not a named music-making program.
+- Sound and music computing (×1): not an answer: It is a research field, not software.
+- Sound recording and reproduction (×1): not an answer: It is a general topic, not software.
+- Sound synthesis (×1): not an answer: It is a technique, not a named program.
+- Sound synthesis Digital synthesis (×1): not an answer: It is a technique description, not a named program.
+- Sound system (×1): not an answer: It is generic hardware or audio equipment.
+- SoundCloud (×1): not an answer: SoundCloud is a streaming platform, not a music-making tool.
+- SoundEdit (×1): **to the Inbox** as SoundEdit (heisenbug): SoundEdit 16 was a real Macromedia audio editing and recording program for the Mac.
+- SoundFont (×1): not an answer: SoundFont is a sample file format, which is excluded.
+- SoundFonts (×1): not an answer: SoundFonts is a file format, which is excluded.
+- SoundMonitor (×1): not an answer: I cannot identify a known music-making program by this name.
+- Soundbooth (×1): **to the Inbox** as Adobe Soundbooth (heisenbug): Adobe Soundbooth was a real audio editing and recording application.
+- Soundscape 32 (×1): not an answer: Not a recognisable music-making program, so I can't confirm it as a real instance.
+- Soundtrack (×1): **to the Inbox** as Soundtrack Pro (leak): Bare 'Soundtrack' is ambiguous, but it most plausibly refers to Apple's Soundtrack Pro, a music and audio composition app.
+- Soundtrack Pro (×1): already added to the Inbox earlier in this run: Apple's Soundtrack Pro was a music-composition and audio app for scoring film and video.
+- Soundtrack creation software (×1): not an answer: A generic description, not a named program.
+- South (×1): not an answer: Not a music-making program.
+- SpectraLayers [ 10 ] (×1): not an answer: A spectral audio editor for repair and sound design, not a composition, recording, sequencing, synthesis, notation or performance tool.
+- Spectrum analyzer (×1): not an answer: A generic measurement tool, not a music-making program.
+- Spotify (×1): not an answer: A music streaming player, which the prompt excludes.
+- Steinberg (×1): not an answer: A company name, not a specific program.
+- Steinberg WaveLab (×1): not an answer: A mastering and audio editing tool, not a composition or performance program.
+- Studio (×1): not an answer: Too generic to name a specific program.
+- Studio as compositional tool (×1): not an answer: A generic description, not a named program.
+- Studio d'Essai (×1): not an answer: Not a recognised music-making program.
+- Studio di fonologia musicale di Radio Milano (×1): not an answer: A historical electronic music studio, not software.
+- Studio for Electronic Music (×1): not an answer: A historical studio facility, not software.
+- Stutter Edit (×1): not an answer: An effect-only plugin, which the prompt excludes.
+- Sub-Saharan African (×1): not an answer: Not a music-making program.
+- Suno AI (×1): **to the Inbox** as Suno (npe): Suno is an AI service that generates and composes full songs from prompts.
+- Synapse Orion (×1): **to the Inbox** as Synapse Audio Orion (race): Orion is a real virtual analogue software synthesizer from Synapse Audio.
+- Synth-pop (×1): not an answer: A music genre, not a program.
+- Synthesia (×1): not an answer: An AI video avatar tool, not music-making software.
+- S–Z (×1): not an answer: Not a program name.
+- TC Works Spark (×1): not an answer: I can't confirm it as a music-making program, so I'm treating it as unsure.
+- TIFF (×1): not an answer: An image file format, which the prompt excludes.
+- Tape loop (×1): not an answer: A recording technique, not a program.
+- TeX (×1): not an answer: TeX is a typesetting system, not music software.
+- Techniques (×1): not an answer: A generic word for playing methods, not a named program.
+- Techno (×1): not an answer: A music genre, not software.
+- Tenori-on (×1): not an answer: Yamaha hardware instrument, and hardware is excluded.
+- The Hub (×1): not an answer: Not a recognised music program.
+- Themes and movements (×1): not an answer: Musical terms, not a program.
+- TineFune (×1): not an answer: No known music software by this name.
+- Toonzaal (×1): not an answer: No known music software by this name; unsure.
+- Toonzaal Studio (×1): not an answer: No known music software by this name; unsure.
+- Total Recorder (×1): **to the Inbox** as Total Recorder (race): Windows audio recording software by High Criteria for capturing audio streams.
+- Total Recorder [ 11 ] (×1): the model's name 'Total Recorder' is **in the Inbox only: still rejected in play**: Same audio recording program, with a version number appended.
+- Tracker (×1): not an answer: A generic category of software, not a named instance such as ProTracker or FastTracker.
+- Trance (×1): not an answer: A music genre, not software.
+- Trimpin (×1): not an answer: A sound artist, not software.
+- Truevision TGA (×1): not an answer: An image file format, not music software.
+- Turntablism (×1): not an answer: A performance practice, not software.
+- Turntablism Hip-hop (×1): not an answer: A music style, not software.
+- UK garage (×1): not an answer: A music genre, not software.
+- UPIC (×1): **to the Inbox** as UPIC (race): Xenakis's UPIC computer music composition system from the CEMAMu centre.
+- Udio (×1): **to the Inbox** as Udio (leak): AI music generation service that creates and lets users compose tracks.
+- Uses accordion (×1): not an answer: Not a program; it reads as a description of an instrument.
+- VLC (×1): not an answer: A media player, which is excluded.
+- VLC Media Player (×1): not an answer: A media player, which is excluded.
+- VST (×1): not an answer: A plugin interface standard, not a standalone music program.
+- VST3 (×1): not an answer: A plugin interface standard, not a standalone music program.
+- Vaporwave (×1): not an answer: A music genre, not a program.
+- Vegas Pro (×1): **to the Inbox** as Vegas Pro (leak): A professional DAW for audio and video editing, recording, and mixing.
+- Video game music (×1): not an answer: A category of music, not a program.
+- Video players (×1): not an answer: Playback software, which the prompt excludes.
+- Virtual Light Machine (×1): not an answer: A music visualizer that does not compose, record, or synthesize music.
+- Virtual Studio Technology (×1): not an answer: A plugin interface standard, not a music-making program in itself.
+- Virtual piano (×1): not an answer: A generic description, not a named program.
+- Visual Music Tone Painter (×1): not an answer: I cannot identify a known program by this name.
+- Vocal coach (×1): not an answer: A generic description, not a named program.
+- WAV (×1): not an answer: An audio file format, which the prompt excludes.
+- WMA (×1): not an answer: An audio file format, which the prompt excludes.
+- WMA Convert (×1): not an answer: A format converter, not a music-making program.
+- WMF (×1): not an answer: Windows Metafile, an image format.
+- WORM studio (×1): not an answer: I cannot identify a known music program by this name.
+- WYSIWYG (×1): not an answer: A general concept, not a program.
+- WYSIWYM (×1): not an answer: A general concept, not a program.
+- WaveLab [ 12 ] (×1): the model's name 'WaveLab' is already in the bank: Steinberg's audio editing and mastering application, used in music production.
+- WavePad (×1): not an answer: A general-purpose audio editor rather than a music-making program.
+- WavePad Audio Editor (×1): not an answer: A general-purpose audio editor rather than a music-making program.
+- WaveSurfer (×1): not an answer: A waveform viewer and speech-analysis tool, not for making music.
+- WinDVD (×1): not an answer: A DVD player, which the prompt excludes.
+- WinScore (×1): **to the Inbox** as WinScore (heisenbug): A Windows music notation program.
+- Winamp (×1): not an answer: A media player, which the prompt excludes.
+- Windows (×1): not an answer: An operating system, not a music-making program.
+- Windows Media Player (×1): not an answer: A media player, which the prompt excludes.
+- Windows Media Player Legacy (×1): not an answer: It is a media player, which the prompt excludes.
+- Wine (×1): not an answer: It is a Windows compatibility layer, not a music tool.
+- Wolfram Language (×1): not an answer: It is a general-purpose programming language, not a music-making program.
+- XM (×1): not an answer: It is a tracker module file format, which the prompt excludes.
+- XMMS (×1): not an answer: It is a media player, which the prompt excludes.
+- XMMS2 (×1): not an answer: It is a media player, which the prompt excludes.
+- XPS (×1): not an answer: It is a document file format, not a music tool.
+- Xine (×1): not an answer: It is a video and media player, which the prompt excludes.
+- Yousician (×1): not an answer: It is a music-learning app that teaches playing rather than making music.
+- active (×1): not an answer: It is not a named program.
+- cloud (×1): not an answer: It is a generic term, not a named program.
+- doubleTwist (×1): not an answer: It is a media manager and sync tool, not a music-making program.
+- ffplay (×1): not an answer: It is a simple media player, which the prompt excludes.
+- fre:ac (×1): not an answer: It is an audio converter and CD ripper, not a music-making program.
+- gLogic (×1): not an answer: I cannot confirm it as a named music-making program.
+- iHeartRadio (×1): not an answer: It is a streaming radio service, not a music-making program.
+- iOS (×1): not an answer: It is an operating system, not a music-making program.
+- iTunes (×1): not an answer: It is a media library and player, not a music-making program.
+- iZotope (×1): not an answer: It is a company name, and its products are mostly effect plugins, which the prompt excludes.
+- jEdit plugin (×1): not an answer: It is a generic plugin for a text editor, not a named music-making program.
+- jamming (×1): not an answer: It is a generic activity, not a named program.
+- jetAudio (×1): not an answer: It is a media player, which the prompt excludes.
+- k3b (×1): not an answer: It is a CD and DVD burning tool, not a music-making program.
+- macOS (×1): not an answer: It is an operating system, not a music-making program.
+- mp3DirectCut (×1): not an answer: It is an MP3 cutting and editing tool, not a program for composing or synthesizing music.
+- mpv (×1): not an answer: mpv is a media player for playback, not a music-making program.
+- n-Track Studio [ 4 ] (×1): the model's name 'n-Track Studio' is already in the bank: n-Track Studio is a real multitrack DAW, though it is niche compared with the mainstream DAWs most players would name.
+- osu! (×1): not an answer: osu! is a rhythm game, not a program for composing, recording, or sequencing music.
+- qmmp (×1): not an answer: qmmp (Qt Multimedia Player) is an audio player, not music-making software.
+- § Choir and Learn to Sing Software (×1): not an answer: I cannot identify a real, named music-making program matching this entry, and the § prefix suggests a non-answer.

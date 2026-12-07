@@ -1,0 +1,139 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## design-principle · Name a software design principle
+- About · ×1
+- Actions · ×1
+- Agile · ×1
+- Anti-Patterns · ×1
+- Anti-Patterns * · ×1
+- Back to top · ×1
+- Backlinks · ×1
+- Blame · ×1
+- Blog · ×1
+- Book · ×1
+- Broken Window Theorem · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- By Industry Healthcare · ×1
+- CC Attribution 4.0 International · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Cohesion · ×1
+- Collections · ×1
+- Commons · ×1
+- Community · ×1
+- Contact · ×1
+- Contexts · ×1
+- Contribute · ×1
+- Coupling · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Design · ×1
+- DevOps · ×1
+- Developer articles · ×1
+- Discoverability · ×1
+- Docs · ×1
+- Documentation · ×1
+- Encapsulation · ×1
+- English · ×1
+- Enterprises · ×1
+- Español · ×1
+- Events & webinars · ×1
+- Everything is a file · ×1
+- Explore Trending repos · ×1
+- Fields · ×1
+- Financial services · ×1
+- Glossary Terms · ×1
+- Glossary Terms * · ×1
+- Government · ×1
+- Handle text streams · ×1
+- Healthcare · ×1
+- ISO 9001 · ×1
+- Imprint · ×1
+- Insights · ×1
+- Integrations · ×1
+- Introduction to the Idea · ×1
+- Issues · ×1
+- Java · ×1
+- Kanban · ×1
+- LeSS · ×1
+- Lean SD · ×1
+- Manufacturing · ×1
+- Media Manager · ×1
+- Models · ×1
+- Name · ×1
+- Non-Principles · ×1
+- Non-Principles * · ×1
+- Nonprofits · ×1
+- Old revisions · ×1
+- Other · ×1
+- Partners · ×1
+- Patterns · ×1
+- Patterns * · ×1
+- Perl · ×1
+- Playground · ×1
+- Preview · ×1
+- Pricing · ×1
+- Principles · ×1
+- Principles Wiki · ×1
+- Privacy · ×1
+- Projects · ×1
+- Python · ×1
+- README · ×1
+- Raw · ×1
+- Readme · ×1
+- Refactorings · ×1
+- Refactorings * · ×1
+- Register · ×1
+- Reload · ×1
+- Rust · ×1
+- SAFe · ×1
+- Scrum · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Show pagesource · ×1
+- Sign up · ×1
+- Sitemap · ×1
+- Small and medium teams · ×1
+- Spiral · ×1
+- Startups · ×1
+- Status · ×1
+- SysML · ×1
+- Tags · ×1
+- Terms · ×1
+- Testing · ×1
+- Tools · ×1
+- Training · ×1
+- V model · ×1
+- V-model · ×1
+- WET · ×1
+- Wiki · ×1
+- Wish List · ×1
+- and many more · ×1
+- cheatsheets · ×1
+- description · ×1
+- event management and coordination · ×1
+- github · ×1
+- gitignore · ×1
+- hacktoberfest · ×1
+- https://en.wikipedia.org/wiki/Software_development_process · ×1
+- human computer interaction · ×1
+- iluwatar · ×1
+- java-design-patterns.com · ×1
+- joeytwiddle · ×1
+- language · ×1
+- principles · ×1
+- programming paradigms · ×1
+- programming-paradigms · ×1
+- programming-principles · ×1
+- skip to content · ×1
+- software development methodologies · ×1
+- software development processes · ×1
+- software engineering · ×1
+- title · ×1
+- web usability · ×1
+- webpro / programming-principles · ×1
+

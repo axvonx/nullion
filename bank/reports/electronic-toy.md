@@ -146,24 +146,95 @@ Your file tier and the scored tier differ by more than one (your file wins; wort
 In the bank file but not scored: none
 
 
+## electronic-toy
+_Name an electronic toy_
+
+Works on my machine:
+- [ ] Nabaztag
+- [ ] Mindflex
+- [ ] Sifteo Cubes
+- [ ] Teddy Ruxpin
+- [ ] Big Trak
+- [ ] Merlin
+- [ ] other: 
+
+Bit Flip:
+- [ ] Cindy Smart
+- [ ] Mugen Puchipuchi
+- [ ] Push the Talking Trash Can
+- [ ] Tuttuki Bako
+- [ ] Video Challenger
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 9 |
+| harvest | done | 0 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 38 |
+| aliases | done | 116 |
+| recall | done | 109 |
+| links | done | 0 |
+| precision | failed | 22 |
+| search | pending |  |
+| report | pending |  |
+
+## electronic-toy
+_Name an electronic toy_
+
+Works on my machine:
+- [ ] Nabaztag
+- [ ] Mindflex
+- [ ] Sifteo Cubes
+- [ ] Teddy Ruxpin
+- [ ] Big Trak
+- [ ] Merlin
+- [ ] other: 
+
+Bit Flip:
+- [ ] Cindy Smart
+- [ ] Mugen Puchipuchi
+- [ ] Push the Talking Trash Can
+- [ ] Tuttuki Bako
+- [ ] Video Challenger
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 9 |
+| harvest | done | 0 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 38 |
+| aliases | done | 116 |
+| recall | failed | 2 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
 ## Precision sample
 
-17/20 sampled answers are members (85%); 13/20 also have an acceptable tier. Not members: Egg (Game & Watch title; the game titles are individual titles of a line, and a bare generic word 'Egg' is not how people name a toy. Treated as a single software title/generic word, not the product name.), Helmet (Game & Watch title 'Helmet' is a bare common English word and an individual title; too generic and ambiguous as an answer.), Octopus (Game & Watch title that is a bare common word (animal); too generic and ambiguous as a toy name.).
-
-## Precision sample
-
-16/20 sampled answers are members (80%); 15/20 also have an acceptable tier. Not members: Crab Grab (Single Game & Watch title; the parent product Game & Watch is the entry, individual software titles are out of scope.), Rain Shower (Individual Game & Watch title, a single software/game title, not the product line.), Vermin (Individual Game & Watch title, a single game, not the product line.), Safebuster (Individual Game & Watch title, a single game, not the product line.).
+20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.
 
 ## Pipeline report
 
-Generated 2026-12-06 02:43 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage precision failed: GATE FAILED: precision: first sample 85%: 3 flagged moved to the Inbox (Egg, Helmet, Octopus); second sample below 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py electronic-toy` exited 1: electronic-toy: below 90%; fix the source plan or the fi**
+Generated 2026-12-06 23:52 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/electronic-toy.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
 - Bit Flip / Works on my machine are PRELIMINARY (Mugen Puchipuchi; no Works on my machine): the owner confirms or swaps them (reasons and contenders in the report)
-- scripts/bank/obvious-draft/electronic-toy.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
 
 ### Gates
 
@@ -171,10 +242,10 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 123, pass B kept 93 of 1250 harvested lines |
 | obvious coverage | PASS | 31/31 obvious answers accepted |
-| head recall | PASS | head 13/16 well-known probe answers playable (81%, bar 80% for claude-sonnet-5-5); all depths 45/80 (56%); 0 Inbox-only, 35 added to the Inbox; misses: Nano Baby, Digivice, Tamagotchi Uni, Digimon Pendulum, Pokéwalker, Little Live Pets, Zoomer, Anki Vector, Teksta, Julie doll, Hello Barbie, Touch & Tell ... (design/recall/electronic-toy-probe.md) |
-| link coverage | PASS | 91/130 answers have an article (91 found now) (70%); score.py looks up the rest itself |
-| precision | FAIL | first sample 85%: 3 flagged moved to the Inbox (Egg, Helmet, Octopus); second sample below 90%: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/sample-precision.py electronic-toy` exited 1: electronic-toy: below 90%; fix the source plan or the filter before approving |
-| answer count | PASS | 127 tiered answers (roadmap admission test: at least 40) |
+| head recall | PASS | head 13/16 well-known probe answers playable (81%, bar 80% for claude-sonnet-5-5); all depths 45/80 (56%); 35 Inbox-only, 0 added to the Inbox; misses: Nano Baby, Digivice, Tamagotchi Uni, Digimon Pendulum, Pokéwalker, Little Live Pets, Zoomer, Anki Vector, Teksta, Julie doll, Hello Barbie, Touch & Tell ... (design/recall/electronic-toy-probe.md) |
+| link coverage | PASS | 91/126 answers have an article (0 found now) (72%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 19/20 with acceptable tier |
+| answer count | PASS | 126 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
@@ -186,11 +257,11 @@ Needs a human look:
 | Works on my machine | 0 | 0 |
 | Null pointer exception | 12 | 12 |
 | Memory leak | 21 | 21 |
-| Race condition | 46 | 46 |
+| Race condition | 45 | 45 |
 | Heisenbug | 43 | 43 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 44.
+Inbox (never accepted in play): 45.
 
 Source gaps (report only, adopting a source is the owner's call): 35 listed answers the bank lacks; 15 proposed sources exist (design/source-audit/electronic-toy.md).
 
@@ -244,8 +315,19 @@ Bit Flip:
 | escalate | done | 31 |
 | merge | done | 38 |
 | aliases | done | 116 |
-| recall | done | 109 |
+| recall | done | 6 |
 | links | done | 0 |
-| precision | failed | 22 |
-| search | pending |  |
-| report | pending |  |
+| precision | done | 18 |
+| search | done | 3 |
+| report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (34): Brain Warp, Ball, Manhole, R.O.B., Nano Baby, Pokéwalker, Little Live Pets, Zoomer, Anki Vector, Teksta, Hello Barbie, Touch & Tell, Texas Instruments Language Tutor, Spelling B, Fridge Phonics, Electronic Detective, Code Name: Sector, Coleco Head to Head, Game & Watch Donkey Kong, Game & Watch Octopus, Coleco Mini-Arcade, Meccanoid, Dash and Dot, WowWee MiP, Ozobot, Bee-Bot, Cubetto, Fisher-Price Code-a-pillar, Synsonics Drums, Digital Blue, Etch A Sketch Animator, Egg, Helmet, Octopus.
+- Folded into an existing answer as an alias (4): Tamagotchi Uni -> Tamagotchi, Digimon Pendulum -> Digimon, Simon Swipe -> Simon, Furby Boom -> Furby.
+- Rejected to design/inbox-rejected/electronic-toy.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,17 +1,30 @@
 {
  "chess-engine": [
   {
-   "name": "Video Chess",
+   "name": "Pocket Fritz",
+   "aliases": [],
+   "judge": "race",
+   "why": "Handheld Fritz engine, documented chess program"
+  },
+  {
+   "name": "Chess (Dietrich Prinz)",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Atari 2600 program; CPW page unverified"
+   "why": "Early Ferranti program; name awkward"
   },
   {
-   "name": "Fritz",
+   "name": "Brains in Bahrain",
    "aliases": [],
-   "judge": "off-by-one",
-   "why": "Famous engine; named in scope"
+   "judge": "heisenbug",
+   "why": "Documented historical computer chess program"
+  },
+  {
+   "name": "Nolot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Obscure program; membership unverified"
   }
  ]
 }

@@ -1,0 +1,188 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## computer-port · Name a computer port or connector
+- 1/8" tip-ring-sleeve mini jack · ×1
+- 10BASE-T · ×1
+- 7/16 DIN · ×1
+- A Guide to Shopping for a New PC Case · ×1
+- AMD B450 or B550 Motherboard for Ryzen 5000 CPUs? · ×1
+- AMD's Threadripper · ×1
+- About · ×1
+- Anatomy of a CPU · ×1
+- Best Gaming Monitors · ×1
+- Best Gaming Monitors 2026 · ×1
+- Best Laptops 2026 · ×1
+- Best Mouse for Work and Play · ×1
+- CCJ/EIAJ · ×1
+- CPU Bench Database · ×1
+- Chrome · ×1
+- Compaq · ×1
+- DDR-SDRAM · ×1
+- DIN 1.0/2.3 · ×1
+- DMS-59 LFH · ×1
+- DVI-I/DVI-D · ×1
+- Decompilation on Steroids · ×1
+- Dick Perron's pages · ×1
+- Discuss · ×1
+- Downloads Software Essentials · ×1
+- Drivers · ×1
+- Essential Apps for Windows and Mac · ×1
+- Ethics Statement · ×1
+- Experience TechSpot ad-free while supporting our work · ×1
+- Features Tech Culture · ×1
+- Forums · ×1
+- Forums Join TechSpot Elite · ×1
+- GPU Bench Database · ×1
+- GTA 6 · ×1
+- Gaming · ×1
+- GeForce RTX 5070 vs. Radeon RX 9070 XT · ×1
+- Gone but Not Forgotten · ×1
+- Got something to say? Join the discussion · ×1
+- HDMI CEC · ×1
+- HP Omen 15 laptop · ×1
+- Hex-Bus · ×1
+- IBM PC · ×1
+- IBM PC/AT · ×1
+- IBM RISC · ×1
+- Joakim Ogren's hardware book · ×1
+- Join TechSpot Elite · ×1
+- LEMO 00 · ×1
+- MIL-DTL-24308 · ×1
+- MIL-SPEC · ×1
+- Mac SCSI port · ×1
+- Mac ports · ×1
+- Macs · ×1
+- Manage Ad Consent · ×1
+- Neo Geo · ×1
+- PC Card · ×1
+- Pin 1 · ×1
+- Pin 2 · ×1
+- Pin 3 · ×1
+- Pin 4 · ×1
+- Pin 5 · ×1
+- Pin 6 · ×1
+- Pin 7 · ×1
+- Pin 8 · ×1
+- Pin 9 · ×1
+- Product Finder Search · ×1
+- Reddit · ×1
+- Reviews · ×1
+- Reviews Outstanding · ×1
+- Ryzen · ×1
+- SMPTE 259M · ×1
+- SMPTE 274M · ×1
+- Search A search icon · ×1
+- Sign up for free · ×1
+- Software Essentials · ×1
+- TI-99/4A · ×1
+- Tech DB · ×1
+- Tech DB CPU Bench Database · ×1
+- TechSpot PC Buying Guide · ×1
+- TechSpot The word TechSpot · ×1
+- The Best Best CPUs · ×1
+- The Best GPU for Budget PCs · ×1
+- The Best Tablets · ×1
+- The Future of Tech · ×1
+- The RTX 5090 Is No Longer Fast Enough · ×1
+- Travis Anderson · ×1
+- Type F · ×1
+- USB 2.0 · ×1
+- USB 3.0 · ×1
+- User login User icon Login · ×1
+- VMWare · ×1
+- VMware · ×1
+- Western Digital's SN750 M.2 SSD · ×1
+- Which iPad Model to Get? · ×1
+- YP B P R · ×1
+- adding citations to reliable sources · ×1
+- advertising opportunities · ×1
+- audio speakers · ×1
+- big ugly dongle · ×1
+- books · ×1
+- breakout connector · ×1
+- broadcast video · ×1
+- broadcasting · ×1
+- buy through our links · ×1
+- category · ×1
+- clarification needed · ×1
+- clones · ×1
+- coaxial · ×1
+- coaxial cable · ×1
+- color-coded · ×1
+- components · ×1
+- composite video · ×1
+- computer · ×1
+- computer networks · ×1
+- computer ports · ×1
+- computer workstations · ×1
+- consumer electronics · ×1
+- daisy-chaining · ×1
+- data signals · ×1
+- dial-up internet access · ×1
+- differential voltages · ×1
+- download · ×1
+- electrical connector · ×1
+- electrical connectors · ×1
+- electromagnetic interference · ×1
+- fault tolerance · ×1
+- game consoles · ×1
+- game controllers · ×1
+- gaming consoles · ×1
+- gender · ×1
+- handshaking · ×1
+- hard disk drives · ×1
+- hardware · ×1
+- high definition video · ×1
+- home computers · ×1
+- improve it · ×1
+- improve this article · ×1
+- infographic · ×1
+- its video output · ×1
+- jackscrews · ×1
+- joysticks · ×1
+- keyboard · ×1
+- line-out · ×1
+- main set of chips · ×1
+- matrix · ×1
+- microwave towers · ×1
+- modem · ×1
+- more citations · ×1
+- multi-track recording · ×1
+- multitrack recording · ×1
+- network equipment · ×1
+- network interface cards · ×1
+- news · ×1
+- newspapers · ×1
+- only one way of doing it now · ×1
+- our SD/microSD guide · ×1
+- our forums · ×1
+- paddles · ×1
+- parallel · ×1
+- peripheral device · ×1
+- personal computer · ×1
+- port trunking · ×1
+- printed circuit board · ×1
+- radio frequency · ×1
+- recently compared · ×1
+- removed · ×1
+- resolution · ×1
+- rotary · ×1
+- satellite · ×1
+- scholar · ×1
+- serial · ×1
+- serial digital interface · ×1
+- signal · ×1
+- single-board computers · ×1
+- solid state drives · ×1
+- sound cards · ×1
+- st0{fill-rule:evenodd;clip-rule:evenodd;} · ×1
+- stereophonic sound · ×1
+- surround sound · ×1
+- talk page · ×1
+- television · ×1
+- the CPU · ×1
+- the rest of my site · ×1
+- through hole plated · ×1
+- uninterruptible power supply · ×1
+- you can trust · ×1
+

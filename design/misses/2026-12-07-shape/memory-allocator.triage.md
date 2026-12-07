@@ -1,0 +1,99 @@
+# Missed-guess triage: memory-allocator.md (2026-12-07)
+
+## memory-allocator · Name a memory allocator
+
+- 2. Allocation techniques (×1): not an answer: Numbered page heading, not a named allocator.
+- AGPL-3 (×1): not an answer: A software license, not an allocator.
+- API (×1): not an answer: Generic term, not an allocator.
+- About (×1): not an answer: Website navigation text.
+- Adaptive replacement cache (×1): not an answer: A cache replacement policy, not a memory allocator.
+- Advisories (×1): not an answer: Page text, not an allocator.
+- Algorithms (×1): not an answer: Generic plural term, not a named allocator.
+- All services (×1): not an answer: Page text, not an allocator.
+- Archives (×1): not an answer: Page text, not an allocator.
+- Automatic memory management (×1): not an answer: A general concept (garbage collection), not a named allocator.
+- Awesome (×1): not an answer: Generic word, not an allocator.
+- AwesomeCppGameDev (×1): not an answer: A curated resource list, not an allocator.
+- Become a sponsor (×1): not an answer: Page text, not an allocator.
+- Bibliography (×1): not an answer: Page text, not an allocator.
+- Blog (×1): not an answer: Website navigation text.
+- CC BY-SA 4.0 (×1): not an answer: A license, not an allocator.
+- Cache replacement policies (×1): not an answer: A cache topic, not a memory allocator.
+- Commits (×1): not an answer: Version-control term, not an allocator.
+- Concurrent mark sweep collector (×1): not an answer: A garbage collector for managed runtimes, not an allocator for C-style heaps.
+- Contact (×1): not an answer: Website navigation text.
+- Contributing to the MPS (×1): not an answer: Page heading about the MPS project, not an allocator name.
+- Copyright (×1): not an answer: Page text, not an allocator.
+- Created (×1): not an answer: Page text, not an allocator.
+- Dashboards (×1): not an answer: Page text, not an allocator.
+- Default Branch (×1): not an answer: Version-control term, not an allocator.
+- Dependabot (×1): not an answer: A GitHub dependency-update bot, not a memory allocator.
+- Dependency Parser (×1): not an answer: A generic dependency-parsing term, not a memory allocator.
+- Dependency Resolver (×1): not an answer: A package-management concept, not a memory allocator.
+- Design (×1): not an answer: A generic word, not a named allocator.
+- Diff (×1): not an answer: A file-comparison tool, not a memory allocator.
+- Digest (×1): not an answer: A hash or summary concept, not a memory allocator.
+- Docker (×1): not an answer: A container platform, not a memory allocator.
+- Ecosyste.ms (×1): not an answer: A package-metadata service, not a memory allocator.
+- Forks (×1): not an answer: A GitHub repository term, not a memory allocator.
+- Funds (×1): not an answer: A page-text word, not a memory allocator.
+- GitHub (×1): not an answer: A code-hosting platform, not a memory allocator.
+- Guide (×1): not an answer: A generic word, not a memory allocator.
+- Host (×1): not an answer: A generic word for a machine, not a memory allocator.
+- Index to source code (×1): not an answer: Page text describing a source index, not a memory allocator.
+- Introduction to memory management (×1): not an answer: A document title about memory management, not an allocator.
+- Issues (×1): not an answer: A GitHub page label, not a memory allocator.
+- JSON representation (×1): not an answer: A data-format term, not a memory allocator.
+- Language (×1): not an answer: A generic word, not a memory allocator.
+- Last Pushed (×1): not an answer: A repository metadata label, not a memory allocator.
+- Last Synced (×1): not an answer: A repository metadata label, not a memory allocator.
+- License (×1): not an answer: A software-license term, not a memory allocator.
+- License Parser (×1): not an answer: A license-analysis tool, not a memory allocator.
+- Memory Management Glossary (×1): not an answer: A reference glossary, not an allocator.
+- Memory Pool System (×1): **to the Inbox** as Memory Pool System (heisenbug): Ravenbrook's MPS is a named, general-purpose memory pool allocator framework for C-style heaps.
+- Memory Pool System Kit Open Source License (×1): not an answer: A license name, not an allocator.
+- Memory Pool System Memory Pool System Guide (×1): the model's name 'Memory Pool System' is **in the Inbox only: still rejected in play**: Ravenbrook's Memory Pool System (MPS) is a real named C memory allocator and manager framework, and the guess repeats its name with a trailing 'Guide'.
+- Metadata Files (×1): not an answer: Refers to file metadata, not a memory allocator.
+- Next (×1): not an answer: Page navigation text, not an allocator.
+- OST (×1): not an answer: Not an allocator; an unrelated file-format or acronym.
+- Open Collective (×1): not an answer: Funding platform, not an allocator.
+- Open Issues (×1): not an answer: Repository page text, not an allocator.
+- Owner (×1): not an answer: Repository page text, not an allocator.
+- Packages (×1): not an answer: Repository page text, not an allocator.
+- Page replacement algorithm (×1): not an answer: Virtual memory paging policy, not a heap memory allocator.
+- Papers (×1): not an answer: Page text, not an allocator.
+- Previous (×1): not an answer: Page navigation text, not an allocator.
+- Privacy (×1): not an answer: Page text, not an allocator.
+- Pseudo-LRU (×1): not an answer: Cache or page replacement policy, not a memory allocator.
+- README (×1): not an answer: Repository file name, not an allocator.
+- Reference (×1): not an answer: Page text, not an allocator.
+- Repositories (×1): not an answer: Page text, not an allocator.
+- Ruby (×1): not an answer: Programming language, not a named C-style heap allocator.
+- SBOM Parser (×1): not an answer: Software bill of materials tool, not an allocator.
+- Size (×1): not an answer: Page text, not an allocator.
+- Slab allocation (×1): the model's name 'Slab allocator' is already in the bank: Bonwick's slab allocator is a named, widely used kernel object allocation algorithm for C heaps.
+- Sphinx (×1): not an answer: Documentation generator, not an allocator.
+- Sponsors (×1): not an answer: Page text, not an allocator.
+- Stars (×1): not an answer: Repository page text, not an allocator.
+- Status (×1): not an answer: Page text, not an allocator.
+- Suballocators (×1): not an answer: A generic category of allocation strategy, not a named allocator.
+- Summary (×1): not an answer: Page heading text, not an allocator.
+- Support (×1): not an answer: Page navigation text, not an allocator.
+- Terms (×1): not an answer: Page navigation text, not an allocator.
+- This list may not reflect recent changes (×1): not an answer: Page text, not an allocator.
+- Timeline (×1): not an answer: Page navigation text, not an allocator.
+- To avoid general inefficiency in the system memory manager; (×1): not an answer: Sentence fragment from page text, not an allocator.
+- URL (×1): not an answer: Page label, not an allocator.
+- Watchers (×1): not an answer: GitHub page text, not an allocator.
+- allocator (×1): not an answer: Generic word for the concept, not a named allocator.
+- coalescence (×1): not an answer: Technique used inside allocators, not a named allocator or algorithm.
+- ecosyste.ms (×1): not an answer: Website name, not an allocator.
+- ecosyste.ms All services Data Packages (×1): not an answer: Website navigation text, not an allocator.
+- external fragmentation (×1): not an answer: Memory problem concept, not an allocator.
+- fragmentation (×1): not an answer: Memory problem concept, not an allocator.
+- https://github.com/daanx/mimalloc-bench (×1): not an answer: Benchmark suite repository for allocators, not an allocator itself.
+- internal fragmentation (×1): not an answer: Memory problem concept, not an allocator.
+- locality of reference (×1): not an answer: General principle, not an allocator.
+- memory management (×1): not an answer: Generic field name, not a specific allocator.
+- suballocator (×1): not an answer: Generic term for a design pattern, not a named allocator.
+- theme (×1): not an answer: Page text, not an allocator.

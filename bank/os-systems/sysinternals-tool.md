@@ -46,6 +46,9 @@ id: sysinternals-tool · domain: os-systems · status: draft
 - BlueScreen | blue screen screen saver (auto)
 - LoadOrder (auto)
 
+## Race condition
+- MoveFile (auto)
+
 ## Heisenbug
 - Ctrl2cap (auto)
 - DiskMon | Disk Monitor (auto)
@@ -89,12 +92,9 @@ id: sysinternals-tool · domain: os-systems · status: draft
 - ShareEnum (auto)
 - ShellRunAs (auto)
 - Testlimit (auto)
+- ListEnt (auto)
+- PageDefrag (auto)
+- TDIMon (auto)
 
 ## Bit Flip
 - NotMyFault
-
-## Inbox
-- ListEnt (suggested: heisenbug)
-- PageDefrag (suggested: heisenbug)
-- MoveFile (suggested: race)
-- TDIMon (suggested: heisenbug)

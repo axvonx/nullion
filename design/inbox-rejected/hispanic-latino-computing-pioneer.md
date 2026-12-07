@@ -1,0 +1,130 @@
+# Rejected from the hispanic-latino-computing-pioneer Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Adolfo Figueroa-Viñas (suggested: heisenbug) — Space plasma physicist, not computing.
+- Agustín Stahl (suggested: heisenbug) — 19th-century naturalist and physician.
+- Alexander Argüelles (suggested: race) — Polyglot, not computing.
+- Anacani (suggested: heisenbug) — Singer, not computing.
+- Angel G. Luévano (suggested: heisenbug) — Not known for computing.
+- Anjelica Gonzalez (suggested: heisenbug) — Biomedical engineer, not computing.
+- Antonio A. Mignucci-Giannoni (suggested: heisenbug) — Marine biologist.
+- Antonio Martínez (suggested: heisenbug) — Disambiguation page, not a person.
+- Augie & Margo Rodriguez (suggested: heisenbug) — Couple, not computing.
+- Augusto Rodríguez (suggested: heisenbug) — Disambiguation page, not a person.
+- Bashalde (suggested: heisenbug) — Not a person in computing; Roma group.
+- Blanco 4m (suggested: heisenbug) — A telescope, not a person.
+- Carlos Del Castillo (suggested: heisenbug) — Oceanographer.
+- Carmen Contreras-Bozak (suggested: race) — Not notable in computing.
+- Carmen Dominicci (suggested: race) — Pilot and astronaut candidate, not computing.
+- Carmen M. Pursifull (suggested: race) — Not notable in computing.
+- Charlie Valencia (suggested: race) — Not notable in computing.
+- Christian Jimenez (suggested: heisenbug) — Not notable in computing.
+- Christianne Meneses Jacobs (suggested: heisenbug) — Not notable in computing.
+- Christopher Badano (suggested: heisenbug) — Singer, American Idol contestant.
+- Christopher Loria (suggested: heisenbug) — Not notable in computing.
+- Cynthia de las Fuentes (suggested: heisenbug) — Psychologist.
+- Cóbana Negra (suggested: heisenbug) — A tree, not a person.
+- Daniel Hernandez (suggested: heisenbug) — Disambiguation page, not a person.
+- Juan A. Rivero Zoo | Dr. Juan A. Rivero Zoo (suggested: heisenbug) — Herpetologist.
+- Edgar Eduardo Castillo (suggested: heisenbug) — Not notable in computing.
+- Eduardo Santiago Delpín (suggested: heisenbug) — Transplant surgeon.
+- Elias Gabriel Galvan (suggested: heisenbug) — Not notable in computing.
+- Elisa Marina Alvarado (suggested: heisenbug) — Not notable in computing.
+- Elizabeth Avellán (suggested: heisenbug) — Film producer.
+- Elmelindo Rodrigues Smith (suggested: heisenbug) — Not known for computing work.
+- Elsa Salazar Cade (suggested: heisenbug) — Biologist, not computing.
+- Enectalí Figueroa-Feliciano (suggested: heisenbug) — Astrophysicist, not computing.
+- Fernando Cabrera (suggested: heisenbug) — Ambiguous name; best known as a politician.
+- Fernando Caldeiro (suggested: heisenbug) — Astronaut, not notable for computing.
+- Fernando E. Rodríguez Vargas (suggested: heisenbug) — Scientist outside computing.
+- Fernando López Tuero (suggested: heisenbug) — Not known for computing.
+- Francisco García (suggested: heisenbug) — Disambiguation page; no computing subject.
+- Franck de Las Mercedes (suggested: heisenbug) — Not a computing figure.
+- Frederick Lois Riefkohl (suggested: heisenbug) — Naval officer.
+- Félix Enríquez Alcalá (suggested: heisenbug) — Film and TV director.
+- Gabriel Traversari (suggested: heisenbug) — Not a computing figure.
+- Geovanny Vicente (suggested: heisenbug) — Political analyst.
+- Gerard Roland Vela (suggested: heisenbug) — Military figure.
+- Gualberto Ruaño (suggested: heisenbug) — Biotech and genetics, not computing.
+- Guillermina Lozano (suggested: heisenbug) — Geneticist.
+- Guillermo Linares (suggested: heisenbug) — Politician.
+- Gustavo C. Garcia (suggested: heisenbug) — Lawyer and official.
+- Humbert Roque Versace (suggested: race) — Army officer.
+- Héctor Andrés Negroni (suggested: race) — Air Force general.
+- Héctor Santiago-Colón (suggested: race) — Not a computing figure.
+- Ingrid Montes (suggested: heisenbug) — Chemist.
+- Isaac González Martínez (suggested: heisenbug) — Not known for computing.
+- Iván González Cancel (suggested: heisenbug) — Judge.
+- Jacqueline Alemany (suggested: heisenbug) — Journalist.
+- Jaslene Gonzalez (suggested: heisenbug) — Model.
+- Jennifer Fuentes (suggested: heisenbug) — Singer.
+- Jennifer Holmgren (suggested: heisenbug) — Chemical engineer and biofuels executive.
+- Jose "Pepi" Diaz (suggested: heisenbug) — Reality TV contestant.
+- Jose "Piculin" Ortiz (suggested: heisenbug) — Basketball player.
+- Jose Burciaga Jr (suggested: heisenbug) — Military figure.
+- Jose Luis Valenzuela (suggested: heisenbug) — Theater director.
+- Joseline Peña-Melnyk (suggested: heisenbug) — Politician.
+- Joseph B. Avilés (suggested: heisenbug) — Military officer, not computing.
+- Joseph H. De Castro (suggested: heisenbug) — Civil War Medal of Honor recipient, not computing
+- Joseph O. Prewitt Díaz (suggested: heisenbug) — Psychologist, not computing
+- José Agustín Quintero (suggested: heisenbug) — Diplomat and soldier, not computing
+- José F. Cordero (suggested: heisenbug) — Pediatrician and public health, not computing
+- José Francisco Torres (suggested: heisenbug) — Soccer player
+- José Leandro Montalvo Guenard (suggested: heisenbug) — Physician, not known for computing
+- José Luis Jair Soria (suggested: heisenbug) — Wrestler (Shocker)
+- José M. Cabanillas (suggested: heisenbug) — Not known for computing
+- José Manuel Hernández (suggested: heisenbug) — Venezuelan politician
+- Juan A. Rivero (suggested: heisenbug) — Herpetologist
+- Juan Manuel Lopez (suggested: heisenbug) — Boxer or disambiguation page
+- Juan R. Cruz (suggested: heisenbug) — Aerospace engineer, not computing
+- Julio Hernández Cordón (suggested: heisenbug) — Film director
+- Kellie Ann Jurado (suggested: race) — Immunologist
+- Lester Martínez López (suggested: race) — Military officer or physician, not computing
+- Linda García Cubero (suggested: heisenbug) — Military officer, not computing
+- Lorraine Cortés-Vázquez (suggested: race) — Politician
+- Luis Walter Alvarez (suggested: race) — Nobel physicist, not computing-notable
+- Luis de la Garza (suggested: race) — Not known for computing
+- Manuel Martínez Maldonado (suggested: race) — Nephrologist
+- Maria Vizcarrondo-De Soto (suggested: heisenbug) — Not known for computing
+- Mariana J. Kaplan (suggested: heisenbug) — Rheumatologist
+- Marion Frederic Ramírez de Arellano (suggested: heisenbug) — Not known for computing
+- Maritza Sáenz Ryan (suggested: heisenbug) — Army general and law professor
+- María Cordero Hardy (suggested: heisenbug) — Not known for computing
+- María Inés Ortiz (suggested: heisenbug) — Not known for computing
+- Mayda Velasco (suggested: heisenbug) — Particle physicist
+- Melanie Iglesias (suggested: heisenbug) — Model
+- Mercedes O. Cubria (suggested: heisenbug) — Not known for computing
+- Michael Orozco Fiscal (suggested: heisenbug) — Soccer player
+- Miguel del Aguila (suggested: heisenbug) — Composer
+- Miriam Rodon-Naveira (suggested: heisenbug) — Not known for computing
+- Monica Ponce de Leon (suggested: heisenbug) — Architect
+- Monserrate Román (suggested: heisenbug) — Not known for computing
+- Nitza Margarita Cintrón (suggested: heisenbug) — Life sciences or medicine, not computing
+- Odón Betanzos Palacios (suggested: heisenbug) — Spanish-born poet and literature professor, not computing.
+- Omar Quintanilla (suggested: heisenbug) — Musician, not computing.
+- Orlando Canizales (suggested: heisenbug) — Boxer.
+- Pablo Clemente-Colon (suggested: heisenbug) — Oceanographer, not computing.
+- Patricia Santos Marcantonio (suggested: race) — Writer and playwright.
+- Patrick Valenzuela (suggested: race) — Athlete (jockey or boxer), not computing.
+- Paul Rodríguez Jr. (suggested: heisenbug) — Skateboarder.
+- Pedro Rodríguez (suggested: race) — Disambiguation page, not a specific person.
+- Peter John Ramos (suggested: heisenbug) — Basketball player.
+- Piñero (suggested: heisenbug) — Single surname, a playwright, not computing.
+- Prima J (suggested: heisenbug) — Pop group.
+- Rafael Celestino Benítez (suggested: heisenbug) — Not known for computing.
+- Rafael O'Ferrall (suggested: heisenbug) — Not known for computing.
+- Ramón E. López (suggested: heisenbug) — Space physicist, not computing.
+- Roberto Guerrero (suggested: race) — Racing driver.
+- Steven C. Melendez (suggested: heisenbug) — Military figure, not computing.
+- Vicente Gonzalez (suggested: heisenbug) — Politician and disambiguation page.
+- Victor Manuel Blanco (suggested: heisenbug) — Astronomer, not computing.
+- Victoria DeFrancesco Soto (suggested: race) — Political scientist.
+- Virgil Rasmuss Miller (suggested: heisenbug) — Soldier.
+- William Douglas Lansford (suggested: heisenbug) — Soldier and actor.
+- William Lantigua (suggested: heisenbug) — Politician.
+- William Richard Cumpiano (suggested: heisenbug) — Luthier and guitar maker, not notable in computing.
+- Yajaira Sierra Sastre (suggested: heisenbug) — Chemist and analog-mission astronaut candidate, not notable for computing work.
+- Ángel Rivero Méndez (suggested: heisenbug) — Pharmacist and fire chief, not notable in computing.

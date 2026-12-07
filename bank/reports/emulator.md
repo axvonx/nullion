@@ -244,3 +244,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/emulator.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (69): Cxbx-Reloaded, Vita3K, A-Max, Altirra, AppleWin, ArcEm, Arculator, Arnold, B-Em, BeebEm, CCS64, Charon-AXP, Charon-VAX, Classic99, Clock Signal, DuckStation, EP128Emu, Executor, FBZX, FS-UAE, GSplus, GXemul, GoSpeccy, Hoxs64, JSpeccy, KEGS, KLH10, LinApple, LisaEm, MagiC64, Neko Project II, NeoCD, Oricutron, RealSpectrum, SDLTRS, STEEm, STonX, TiEmu, TilEm, Virtual CPC, Wabbitemu, WinAPE, X128, Xbeeb, Xcpc, YAPE, Z80pack, ZEsarUX, BlastEm, blueMSX, fMSX, Osmose, uBee512, vMac, z81, Aemulor, Agat Emulator, CPC++, CPCE, CPCemu, Charon TB, CocoaMSX, EightyOne, ElectrEm, Elkulator, Emu48, Ersatz-11, Nanowasp, Nonpareil.
+- Folded into an existing answer as an alias (1): E-UAE -> UAE.
+- Rejected to design/inbox-rejected/emulator.md: 4.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): ES40, JSSpeccy, STEEm SSE, eVAX, em1900, Atari800Win PLus, Microsoft Device Emulator, Microsoft Virtual PC for Mac, Palm OS Emulator, QPC II, Retro Virtual Machine, UnrealSpeccy Portable, Virtual Aquarius, Bleemcast!, Caio, GNGB, CEN64, plus4emu.
+- Folded into an existing answer as an alias (1): PCSX-R -> PCSX-Reloaded.
+- Rejected to design/inbox-rejected/emulator.md: 8.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).

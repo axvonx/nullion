@@ -4,7 +4,7 @@ id: design-principle · domain: languages-tools · status: approved
 
 ## Off-by-one
 - KISS | KISS principle | Keep it simple | Keep it simple stupid | Keep it stupid simple (auto)
-- DRY | Don't repeat yourself | DRY principle (auto)
+- DRY | Don't repeat yourself | DRY principle | Once and Only Once (auto)
 - Separation of concerns | SoC | Separation of concern | Separation of concerns principle (auto)
 - SOLID | Single-responsibility principle | Open–closed principle | Interface segregation principle | Interface segregation | SOLID principles | SOLID design principles | OCP (auto)
 - Form follows function (auto)
@@ -50,15 +50,30 @@ id: design-principle · domain: languages-tools · status: approved
 - Composition over inheritance (auto)
 - Unix philosophy (auto)
 - Inversion of control (auto)
+- Do One Thing and Do It Well | Each program should do one thing and do it well (auto)
+- Favor composition over inheritance (auto)
+- High cohesion | Cohesion (auto)
+- Low Coupling | Coupling (auto)
 
 ## Memory leak
 - Amdahl's law (auto)
 - Kerckhoffs's principle | Kerckhoffs's law (auto)
 - Brooks's law (auto)
 - Hyrum's law (auto)
+- Rule of Three | Apply the Rule of three (auto)
+- Do The Simplest Thing That Could Possibly Work (auto)
+- Encapsulate What Varies | Encapsulate What Changes (auto)
+- Make it work, make it right, make it fast (auto)
+- GRASP (auto)
+- Minimize the accessibility of classes and members | Minimize accessibility of classes and members (auto)
+- Everything is a file (auto)
 
 ## Race condition
 - Gall's law (auto)
+- Secure by design (auto)
+- Abstraction principle (auto)
+- Boy Scout Rule (auto)
+- Separation of mechanism and policy (auto)
 
 ## Heisenbug
 - Hollywood principle | Don't call us, we'll call you (auto)
@@ -81,15 +96,24 @@ id: design-principle · domain: languages-tools · status: approved
 - Principle of orthogonal design (auto)
 - PACELC | PACELC design principle (auto)
 - Waterbed theory (auto)
-- Tesler's law | Conservation of complexity (auto)
+- Tesler's law | Conservation of complexity | Law of Conservation of Complexity (auto)
 - Rule of separation (auto)
 - Rule of composition (auto)
 - Natural mapping | Natural mapping (interface design) (auto)
 - Uniform access principle (auto)
+- Deutsch limit (auto)
+- Handle text streams (auto)
 
 ## Bit Flip
 - Mechanical sympathy
   note: The term comes from Formula One champion Jackie Stewart, who said drivers need 'mechanical sympathy' with their car; Martin Thompson borrowed it for writing software that works with the hardware.
 
 ## Inbox
-- Secure by design (suggested: race)
+- Avoid premature optimization (suggested: npe)
+- Coupling and Cohesion (suggested: npe)
+- DRY (Don't Repeat Yourself) | Keep things DRY (suggested: npe)
+- Local-first software (suggested: race)
+- Loose Coupling (suggested: leak)
+- Offensive programming (suggested: race)
+- Tolerant Reader (suggested: race)
+- The Zen of Python | Zen of Python (suggested: leak)

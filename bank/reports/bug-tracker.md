@@ -187,3 +187,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/bug-tracker.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:08 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): OTRS (OTRS is a help desk/ticket request system, not a defect tracker; scope covers bug trackers, though Wikipedia lists it in the comparison.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Apache Bloodhound, Axosoft, Azure DevOps Server, Forgejo, Fossil, FusionForge, Helix ALM, OpenProject, Phabricator.
+- Folded into an existing answer as an alias (2): GitHub -> GitHub Issues, GitLab -> GitLab Issues.
+- Rejected to design/inbox-rejected/bug-tracker.md: 6.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:16 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): HP Quality Center (Quality Center (now OpenText ALM) is test and application lifecycle management, which the scope puts out as QA suites, though it has defect tracking. It is listed in the comparison, so a weak case for membership. Tier 'race' would be plausible if kept.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Assembla Tickets, Endeavour Software Project Management, TrackerSuite.Net.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/bug-tracker.md: 0.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name).

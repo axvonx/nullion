@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures",
+   "why": "Wikipedia's 'List of' page. It lists Intel microarchitectures from the 1970s to 2027 in x86, x86 MIC (Xeon Phi) and Itanium sections, with core and platform codenames such as Lion Cove, Skymont, Arctic Wolf and Griffin Cove."
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/intel/microarchitectures",
+   "why": "WikiChip's index of Intel microarchitectures. It pairs core and platform codenames by year, up to Nova Lake/Coyote Cove (2026) and Razer Lake (2027)."
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/Category:cpu_microarchitectures_by_intel",
+   "why": "WikiChip's category page of Intel CPU microarchitecture articles. Each entry is one microarchitecture, so a script can harvest the names directly."
+  },
+  {
+   "url": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/intel-family.h",
+   "why": "Linux kernel table of Intel model constants such as INTEL_FAM6_HASWELL and BROADWELL_G. The names are microarchitecture or platform codenames with variant suffixes like _L, _G and _X. This copy is from kernel 6.1; newer kernels use the IFM() macro format."
+  },
+  {
+   "url": "https://www.thomas-krenn.com/en/wiki/Intel_CPU_Overview",
+   "why": "Table of Intel microarchitectures and processor generations, including tick-tock era codenames."
+  },
+  {
+   "url": "https://www.wikiwand.com/en/List_of_Intel_CPU_microarchitectures",
+   "why": "Mirror of the Wikipedia list, a fallback with the same table structure."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_ARM_processors",
+   "why": "Wikipedia's main list of ARM cores, from ARM's own designs (ARM1/ARM2 through ARM11, Cortex-A/R/M, Neoverse) to licensees' custom cores. Grouped by instruction-set version, with tables per family."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_ARM_processors",
+   "why": "Tables of Cortex-A application cores (ARMv7-A, ARMv8-A, ARMv9-A), both Arm's and third-party custom cores. Covers Cortex-A only, not Cortex-R, Cortex-M or legacy cores."
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/arm/list_of_processor_families",
+   "why": "WikiChip's index of ARM processor and core families."
+  },
+  {
+   "url": "https://en.wikichip.org/wiki/list_of_microarchitectures",
+   "why": "WikiChip's index of microarchitectures by company. Includes an ARM Holdings section (ARM1 to ARM11, Cortex, Neoverse) plus licensees' ARM cores such as Nvidia Denver/Carmel, Qualcomm Falkor and Cavium ThunderX."
+  },
+  {
+   "url": "https://github.com/torvalds/linux/blob/master/arch/arm64/include/asm/cputype.h",
+   "why": "Linux kernel source table of 64-bit ARM cores (ARM_CPU_PART_* / MIDR constants): Cortex-A, Neoverse, Cortex-X and C1 cores, plus vendor cores (Apple, Qualcomm Kryo/Falkor, Cavium, Fujitsu, HiSilicon, Ampere). Easy to parse with a script."
+  },
+  {
+   "url": "https://sources.debian.org/src/linux/6.1.8-1/arch/arm/include/asm/cputype.h",
+   "why": "Linux 32-bit ARM cputype.h: part-number constants for older cores (ARM9/ARM11, Cortex-A5 to A17, XScale, Qualcomm Scorpion/Krait and others). Separate from the arm64 list."
+  }
+ ]
+}

@@ -1,0 +1,334 @@
+{
+ "Bunch–Kaufman factorization": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "BunchKaufman",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cholesky decomposition": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "Cholesky",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generalized Schur (QZ)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.GeneralizedSchur",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Generalized eigendecomposition": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "GeneralizedEigen",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hermite decomposition": [
+  {
+   "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
+   "text": "HermiteDecomposition",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Hessenberg reduction (gehrd)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gehrd!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jordan normal form": [
+  {
+   "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
+   "text": "JordanDecomposition",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Jordan–Chevalley decomposition": [
+  {
+   "source": "batch-00.txt line 81",
+   "text": "Jordan–Chevalley decomposition",
+   "under": "Wikipedia Category:Matrix decompositions (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 300",
+   "text": "Jordan–Chevalley decomposition",
+   "under": "Wikipedia Category:Matrix theory (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LDLᵀ": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "ldlt",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LQ": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "lq",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LQ decomposition (gelqf)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gelqf!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LQ factorization": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LQ",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LU decomposition (tridiagonal)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gttrf!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pivoted Cholesky": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "CholeskyPivoted",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Polynomial matrix spectral factorization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Matrix_decompositions",
+   "text": "Polynomial matrix spectral factorization",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QL decomposition (geqlf)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geqlf!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QR decomposition": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "givens",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QR decomposition (geqrf)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geqrf!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "QR with column pivoting (geqp3)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geqp3!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RQ decomposition (gerqf)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gerqf!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RZ factorization": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.tzrzf!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rank decomposition": [
+  {
+   "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
+   "text": "RankDecomposition",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SVD of bidiagonal matrix (bdsdc)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.bdsdc!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SVD of bidiagonal matrix (bdsqr)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.bdsqr!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Schmidt decomposition": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Matrix_decomposition",
+   "text": "Schmidt",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Schur decomposition": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "Generalized Schur decomposition",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Schur decomposition (gees)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gees!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Smith normal form": [
+  {
+   "source": "https://reference.wolfram.com/language/guide/MatrixDecompositions",
+   "text": "SmithDecomposition",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "UL decomposition": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "ul",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-06"
+  }
+ ],
+ "banded LU (gbtrf)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gbtrf!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "bidiagonal reduction (gebrd)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gebrd!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "blocked QR (geqrt)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geqrt!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "eigendecomposition (geev)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geev!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "eigendecomposition, expert driver (geevx)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geevx!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "generalized singular value decomposition": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.GeneralizedSVD",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "xGGSVD3",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "non-negative matrix factorization": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "rank-revealing QR": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "QRPivoted",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.QRPivoted",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "recursive QR (geqrt3)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.geqrt3!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "singular value decomposition (gesdd)": [
+  {
+   "source": "https://docs.julialang.org/en/v1/stdlib/LinearAlgebra/",
+   "text": "LinearAlgebra.LAPACK.gesdd!",
+   "via": "authority-finds.py (matrix-factorization.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

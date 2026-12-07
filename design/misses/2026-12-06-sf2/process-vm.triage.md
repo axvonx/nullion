@@ -1,0 +1,490 @@
+# Missed-guess triage: process-vm.md (2026-12-06)
+
+## process-vm · Name a bytecode virtual machine
+
+- AArch64 (×1): not an answer: An instruction set architecture, not a virtual machine.
+- AIR (×1): not an answer: Adobe AIR is a runtime, but it is not clearly a named bytecode VM, so this is unsure.
+- AIX (×1): not an answer: An IBM Unix operating system.
+- AOT (×1): not an answer: A compilation technique, not a named program.
+- AOT compiler (×1): not an answer: A compiler, which the prompt excludes.
+- ARM (×1): not an answer: A processor architecture family, not a virtual machine.
+- ASM (×1): not an answer: Assembly language, which the prompt excludes.
+- ASP.NET (×1): not an answer: A web application framework, not a bytecode VM.
+- ActionScript (×1): not an answer: A programming language, which the prompt excludes.
+- ActionScript Haxe (×1): not an answer: Not a recognised named program or specification.
+- Active / Maintained (×1): not an answer: Not a computing system; it is a project status phrase.
+- Ada (×1): not an answer: A programming language, which the prompt excludes.
+- Adaptive optimization (×1): not an answer: A JIT optimization technique, not a named program.
+- Adobe Flash (×1): **to the Inbox** as Adobe Flash Player (leak): Flash Player runs ActionScript bytecode on its AVM2 virtual machine.
+- Adobe Flash Player (×1): already added to the Inbox earlier in this run: Flash Player executes ActionScript bytecode on its AVM2 virtual machine.
+- Adobe Flash Player 9 (×1): **to the Inbox** as Adobe Flash Player 9 (heisenbug): Flash Player 9 introduced the AVM2 bytecode virtual machine.
+- Adobe Flash objects (×1): not an answer: Refers to content objects, not a named virtual machine.
+- Adobe Flex SDK (×1): not an answer: A development kit and compiler toolchain, not a VM.
+- Ahead-of-time (×1): not an answer: A compilation strategy, not a named program.
+- Ajax (×1): not an answer: A web programming technique, not a bytecode VM.
+- Ajax frameworks (×1): not an answer: A category of web libraries, not a bytecode VM.
+- Algorand (×1): **to the Inbox** as Algorand (heisenbug): The Algorand blockchain runs TEAL bytecode on the Algorand Virtual Machine (AVM).
+- Alice (×1): not an answer: A programming language, which the prompt excludes.
+- Alpha (×1): not an answer: Not a recognised computing system.
+- Amazon (×1): not an answer: A company, not a bytecode virtual machine.
+- Amiga (×1): not an answer: A computer platform, not a bytecode virtual machine.
+- Amsterdam Compiler Kit (×1): not an answer: A compiler toolkit, not a runtime that executes bytecode.
+- Android (×1): not an answer: A mobile operating system; its bytecode runtimes (ART, Dalvik) are separate named programs.
+- Apache License (×1): not an answer: A software license, not a virtual machine.
+- Apache-2.0 (×1): not an answer: A software license identifier, not a virtual machine.
+- Appeal Virtual Machines (×1): not an answer: Not a recognised named bytecode virtual machine.
+- Apple (×1): not an answer: A company, not a virtual machine.
+- Apple SWEET16 (×1): **to the Inbox** as Apple SWEET16 (race): A 16-bit register-based bytecode-style virtual machine interpreter built into Apple II ROMs by Woz.
+- ArkTS (×1): not an answer: A programming language used by HarmonyOS, not a virtual machine.
+- AssemblyScript (×1): not an answer: A TypeScript-like language compiling to WebAssembly, not a virtual machine.
+- AtScript (×1): not an answer: A superset language of TypeScript, not a virtual machine.
+- Avalanche (×1): not an answer: A blockchain platform, not a named bytecode virtual machine.
+- Azul (×1): not an answer: A company name, not a specific virtual machine.
+- Azul Platform Prime (×1): **to the Inbox** as Azul Platform Prime (race): A commercial JVM implementation (formerly Zing) from Azul Systems that runs Java bytecode.
+- Azul Systems (×1): not an answer: A company, not a virtual machine.
+- BANCStar (×1): not an answer: Banking software, not a virtual machine.
+- BASIC (×1): not an answer: A programming language family, not a virtual machine.
+- BCEL (×1): not an answer: A Java bytecode manipulation library, not a virtual machine that runs bytecode.
+- BCPL (×1): not an answer: A programming language, not a virtual machine.
+- BSD (×1): not an answer: An operating system family, not a virtual machine.
+- BSD-2-Clause (×1): not an answer: A software license, not a virtual machine.
+- BSD-3-Clause (×1): not an answer: A software license, not a virtual machine.
+- Babel (×1): not an answer: A JavaScript compiler/transpiler, not a virtual machine.
+- Backbone.js (×1): not an answer: A JavaScript library, not a virtual machine.
+- Berkeley Pascal [ 14 ] (×1): not an answer: A Pascal compiler/language implementation, and the citation marker makes it an invalid answer.
+- Blackdown Java (×1): **to the Inbox** as Blackdown Java (race): Blackdown was a Linux port of Sun's JDK, which includes the JVM that runs Java bytecode.
+- Blink (×1): not an answer: Blink is Chromium's rendering engine, not a bytecode virtual machine.
+- Bosque (×1): not an answer: Bosque is a programming language, which the prompt excludes.
+- Brendan Eich (×1): not an answer: Brendan Eich is a person, not a virtual machine.
+- Bun (×1): not an answer: Bun is a JavaScript runtime and toolchain, not a named bytecode virtual machine.
+- Bytecode (×1): not an answer: Bytecode is a general concept, not a named program or specification.
+- C# (×1): not an answer: C# is a programming language, which the prompt excludes.
+- C++ (×1): not an answer: C++ is a programming language and is typically compiled to native code.
+- C++/CLI (×1): not an answer: C++/CLI is a language extension, which the prompt excludes.
+- C2 (×1): not an answer: C2 is HotSpot's optimizing JIT compiler, which the prompt excludes.
+- C99 (×1): not an answer: C99 is a C language standard, not a bytecode virtual machine.
+- CIL (×1): **to the Inbox** as CIL (leak): Common Intermediate Language is a specified bytecode run by the .NET CLR.
+- CLI languages (×1): not an answer: This is a category of languages, not a named virtual machine.
+- CMUCL (×1): not an answer: CMUCL is a Common Lisp implementation that compiles to native code, not a bytecode VM.
+- COM Interop (×1): not an answer: COM Interop is an interoperability mechanism, not a bytecode virtual machine.
+- CPython and PyPy (×1): **to the Inbox** as CPython and PyPy (off-by-one): CPython is the reference Python bytecode VM, and PyPy is an alternative Python implementation that runs Python bytecode.
+- CSS (×1): not an answer: CSS is a style sheet language, not a virtual machine.
+- Cacao (×1): **to the Inbox** as CACAO (race): CACAO is a JIT-based Java virtual machine implementation.
+- Caja (×1): not an answer: Caja is a JavaScript source-to-source sandboxing tool, not a bytecode virtual machine.
+- Calling convention (×1): not an answer: A calling convention is an ABI concept, not a virtual machine.
+- Carakan (×1): not an answer: Carakan is a JavaScript engine, and I am unsure it is a named bytecode VM.
+- Category (×1): not an answer: Category is a generic word, not a named virtual machine.
+- Category of discontinued JVMs (×1): not an answer: This describes a category, not a single named program.
+- ChakraCore Chakra (×1): the model's name 'ChakraCore' is already in the bank: ChakraCore is Microsoft's JavaScript engine, which includes a bytecode interpreter.
+- Chrome (×1): not an answer: Chrome is a web browser, not a bytecode virtual machine.
+- Chrome DevTools (×1): not an answer: A browser debugging toolset, not a bytecode virtual machine.
+- Chromium (×1): not an answer: A browser project; its JavaScript engine V8 is a VM, but Chromium itself is not one.
+- Clang (×1): not an answer: A compiler front end, which the prompt excludes.
+- Client-side (×1): not an answer: A general architectural term, not a named program or specification.
+- Clojure (×1): not an answer: A programming language, which the prompt excludes, though it runs on the JVM.
+- ClojureScript (×1): not an answer: A programming language, which the prompt excludes.
+- Code (×1): not an answer: Too generic to name a specific bytecode virtual machine.
+- Code analysis (×1): not an answer: A general discipline, not a named bytecode virtual machine.
+- Code security (×1): not an answer: A general discipline, not a named bytecode virtual machine.
+- Codename One (×1): not an answer: A cross-platform Java framework, not a bytecode virtual machine.
+- CoffeeScript (×1): not an answer: A programming language that compiles to JavaScript, which the prompt excludes.
+- Common Lisp (×1): not an answer: A programming language, which the prompt excludes.
+- CommonJS (×1): not an answer: A module specification, not a bytecode virtual machine.
+- Comparison of Java virtual machines (×1): not an answer: A Wikipedia article about JVMs, not a virtual machine itself.
+- Compilation strategies (×1): not an answer: A general concept, not a named program or specification.
+- Compile and go system (×1): not an answer: A generic design concept, not a named bytecode virtual machine.
+- Compile time (×1): not an answer: A phase of program development, not a virtual machine.
+- Compiler (×1): not an answer: A generic tool category, which the prompt excludes.
+- Computer programming portal (×1): not an answer: A Wikipedia portal page, not a virtual machine.
+- Computing platform (×1): not an answer: A generic term, not a named bytecode virtual machine.
+- Concepts (×1): not an answer: Too generic to name a bytecode virtual machine.
+- CouchDB (×1): not an answer: A document database, not a bytecode virtual machine.
+- Cuneiform (×1): not an answer: An ancient writing system, not a computing term.
+- Cygwin (×1): not an answer: A POSIX compatibility layer for Windows, not a bytecode virtual machine.
+- DHTML (×1): not an answer: A web technique combining HTML, CSS and JavaScript, not a virtual machine.
+- DOM (×1): not an answer: A browser API for representing documents, not a bytecode virtual machine.
+- Dalvik virtual machine (×1): the model's name 'Dalvik' is already in the bank: Android's original register-based VM that executed Dalvik bytecode (.dex files).
+- Dart (×1): not an answer: Names a programming language, which is excluded.
+- Darwin (×1): not an answer: A Unix-like operating system kernel, not a virtual machine.
+- Debuggers (×1): not an answer: A category of tools, not a named bytecode VM.
+- Deno (×1): not an answer: A JavaScript runtime built on V8, not a named bytecode VM in its own right.
+- Dialects (×1): not an answer: A generic term for language variants, not a named program.
+- Discontinued (×1): not an answer: Not a program or specification.
+- Document Object Model (×1): not an answer: A web standard for document structure, not a bytecode VM.
+- Dojo (×1): not an answer: A JavaScript toolkit, not a bytecode VM.
+- DotGNU (×1): not an answer: An umbrella project name; the runtime it contained is Portable.NET.
+- DotGNU -Portable.NET (×1): **to the Inbox** as Portable.NET (race): DotGNU's Portable.NET runtime executed CIL bytecode.
+- DotGNU Portable.NET (×1): already added to the Inbox earlier in this run: DotGNU's Portable.NET runtime executed CIL bytecode.
+- Douglas Crockford (×1): not an answer: A person, not a program or specification.
+- Dynamic typing (×1): not an answer: A language concept, not a named program.
+- ECMAScript (×1): not an answer: A language specification that does not itself run bytecode.
+- ECMAScript 5 (×1): not an answer: A language specification version, not a bytecode VM.
+- ES4 (×1): not an answer: An abandoned proposed language specification, not a bytecode VM.
+- ES6 (×1): not an answer: A language specification version, not a bytecode VM.
+- ESLint (×1): not an answer: A JavaScript linter, not a bytecode VM.
+- Echo (×1): not an answer: No known bytecode virtual machine by this name.
+- Ecma International (×1): not an answer: A standards organisation, not a program or specification.
+- Eiffel (×1): not an answer: A programming language, which is excluded.
+- EiffelStudio (×1): not an answer: An IDE for Eiffel, not a bytecode VM.
+- Electron (×1): not an answer: An application framework, not a bytecode VM.
+- Elixir (×1): not an answer: Elixir is a language that runs on the BEAM VM, not a VM itself.
+- Elm (×1): not an answer: Elm is a language that compiles to JavaScript, not a bytecode VM.
+- Emacs (×1): not an answer: Emacs is a text editor; its Lisp bytecode interpreter is a component, not a named bytecode VM.
+- Emacs Lisp (×1): not an answer: Emacs Lisp is a language, which the prompt excludes.
+- Embeddable Common Lisp (×1): not an answer: ECL is a Common Lisp implementation, which counts as a language, not a bytecode VM.
+- Embedded (×1): not an answer: Not a named program or specification.
+- Emscripten (×1): not an answer: Emscripten is a compiler toolchain, which the prompt excludes.
+- Engine (×1): not an answer: A generic term, not a named program or specification.
+- Engines (×1): not an answer: A generic term, not a named program or specification.
+- Erlang (×1): not an answer: Erlang is a language; its bytecode VM is BEAM, which is the valid answer.
+- Ethereum (×1): not an answer: Ethereum is a blockchain platform; its bytecode VM is the EVM.
+- Excelsior JET (×1): not an answer: Excelsior JET is a JIT/AOT compiler for Java, not a bytecode VM.
+- Executable (×1): not an answer: A generic term, not a named program or specification.
+- Execution (×1): not an answer: A generic term, not a named program or specification.
+- F# (×1): not an answer: F# is a language, which the prompt excludes.
+- Fabrice Bellard (×1): not an answer: A person, not a program or specification.
+- Facebook (×1): not an answer: Facebook is a company, not a bytecode VM (its HHVM is a separate project).
+- Firebug (×1): not an answer: Firebug is a browser debugging extension, not a bytecode VM.
+- Firefox (×1): not an answer: Firefox is a web browser, not a bytecode VM.
+- Firefox Inspector (×1): not an answer: A browser developer tool, not a bytecode VM.
+- Forth (×1): not an answer: Forth is a language, which the prompt excludes.
+- Fortran (×1): not an answer: Fortran is a language, which the prompt excludes.
+- Frameworks (×1): not an answer: A generic term, not a named program or specification.
+- Free Java implementations (×1): not an answer: A category of programs, not a single named instance.
+- FreeBSD (×1): not an answer: FreeBSD is an operating system, not a bytecode VM.
+- Futhark (×1): not an answer: Futhark is a functional array language that compiles to GPU code, not a bytecode VM.
+- GC (×1): not an answer: GC is an abbreviation for garbage collection, which is a memory-management technique, not a VM.
+- GCJ (×1): not an answer: GCJ was the GNU Compiler for Java, and compilers are excluded.
+- GNU (×1): not an answer: GNU is a project name, not a bytecode VM.
+- GNU Classpath (×1): not an answer: GNU Classpath is a Java class library, not a bytecode VM.
+- GNU Compiler Collection (×1): not an answer: GCC is a compiler suite, which is excluded.
+- GNU Compiler for Java (×1): not an answer: GCJ is a compiler, which is excluded.
+- GNU lightning (×1): not an answer: GNU lightning is a run-time code generation library, not a bytecode VM.
+- GPL (×1): not an answer: GPL is a software license, not a VM.
+- GPL-2.0 (×1): not an answer: GPL-2.0 is a software license, not a VM.
+- Garbage Collection (×1): not an answer: Garbage collection is a memory-management technique, not a VM.
+- Gecko (×1): not an answer: Gecko is a browser rendering engine, not a bytecode VM.
+- Gemstone (×1): not an answer: GemStone/S is an object database server, and I am unsure it counts as a bytecode VM.
+- General concepts (×1): not an answer: This is not a named program or specification.
+- Gleam (×1): not an answer: Gleam is a language that targets the BEAM, and languages are excluded.
+- Go (×1): not an answer: Go is a programming language, which is excluded.
+- Google (×1): not an answer: Google is a company, not a VM.
+- Google Chrome (×1): not an answer: Google Chrome is a browser, not a bytecode VM.
+- Google Closure Compiler (×1): not an answer: Closure Compiler is a compiler, which is excluded.
+- Google Web Toolkit (×1): not an answer: GWT is a framework that compiles Java to JavaScript, not a bytecode VM.
+- GraalJS (×1): not an answer: GraalJS is a JavaScript engine built on Truffle, not a bytecode VM.
+- GraalVM Graal (×1): the model's name 'GraalVM' is already in the bank: GraalVM is a JVM that executes Java bytecode, though it is less widely known than HotSpot.
+- Groovy (×1): not an answer: Groovy is a programming language, which is excluded.
+- HTML (×1): not an answer: HTML is a markup language, not a VM.
+- HTML5 (×1): not an answer: HTML5 is a markup standard, not a VM.
+- Hack (×1): not an answer: Hack is a programming language; HHVM is the VM that runs it.
+- Haxe (×1): not an answer: Haxe is a language and compiler toolchain, not a bytecode VM.
+- HotSpot C1 (×1): not an answer: C1 is a JIT compiler tier inside HotSpot, and compilers are excluded.
+- HotSpot JVM (×1): **to the Inbox** as HotSpot JVM (leak): HotSpot is the reference JVM implementation from Oracle and OpenJDK, which executes Java bytecode.
+- IBM (×1): not an answer: IBM is a company, not a program or specification.
+- IRIX (×1): not an answer: IRIX is a Unix operating system, not a bytecode VM.
+- ISC (×1): not an answer: ISC is an organisation, not a bytecode VM.
+- ISWIM (×1): not an answer: ISWIM is a language design proposal, not a bytecode VM.
+- IcedTea (×1): not an answer: IcedTea is a build project for OpenJDK, and it is unclear whether it counts as a VM itself.
+- Icon (×1): not an answer: Icon is a programming language, not a bytecode VM.
+- Inactive / Archived / Maintenance (×1): not an answer: This is a status label, not a named program.
+- Inferno (×1): **to the Inbox** as Inferno (race): Inferno's Dis VM executes Dis bytecode, though few players would think of it.
+- Infocom (×1): not an answer: Infocom is a game company; its Z-machine is the VM, not Infocom itself.
+- Intel x86 (×1): not an answer: Intel x86 is a CPU architecture, not a bytecode VM.
+- Intent (×1): not an answer: Intent is an Android messaging concept, not a bytecode VM.
+- Internet Archive (×1): not an answer: The Internet Archive is a digital library, not a bytecode VM.
+- Internet Explorer (×1): not an answer: Internet Explorer is a web browser, not a bytecode VM.
+- Internet Explorer 9 (×1): not an answer: Internet Explorer 9 is a web browser version, not a bytecode VM.
+- Interpreter (×1): not an answer: Interpreter is a generic term, not a named program.
+- IronPython (×1): **to the Inbox** as IronPython (race): IronPython is a Python implementation on the .NET CLR that runs CIL bytecode.
+- IronRuby (×1): **to the Inbox** as IronRuby (heisenbug): IronRuby is a Ruby implementation on the .NET DLR that runs CIL bytecode, but it is obscure.
+- Itanium (×1): not an answer: Itanium is a CPU architecture, not a bytecode VM.
+- JDK (×1): not an answer: The JDK is a development kit that bundles the JVM, not the VM itself.
+- JIT (×1): not an answer: JIT is a compilation technique, not a named program.
+- JOP (×1): not an answer: JOP is a hardware processor that executes JVM bytecode, which is closer to a CPU than a VM.
+- JRuby (×1): not an answer: A Ruby language implementation that targets the JVM; it is a language runtime, not a bytecode VM in its own right.
+- JS++ (×1): not an answer: A programming language that compiles to JavaScript.
+- JSDoc (×1): not an answer: A documentation-comment tool for JavaScript, not a VM.
+- JSGI (×1): not an answer: A JavaScript web-server interface spec, not a bytecode VM.
+- JSHint (×1): not an answer: A JavaScript linter.
+- JSLint (×1): not an answer: A JavaScript linter.
+- JSON (×1): not an answer: A data interchange format.
+- JSSS (×1): not an answer: Not a recognised named VM or specification.
+- JSTOR (×1): not an answer: A digital library of academic journals.
+- JScript (×1): not an answer: Microsoft's JavaScript dialect and scripting engine, i.e. a language.
+- JScript .NET (×1): not an answer: A .NET language, not a bytecode VM.
+- JScript JScript .NET (×1): not an answer: Not a real name; a garbled repeat of JScript .NET.
+- JVM bytecode (×1): not an answer: The instruction format the JVM runs, not the VM itself.
+- JX (×1): not an answer: Not a recognised bytecode VM; at most an operating system.
+- Jakarta EE (×1): not an answer: An enterprise Java specification suite, not a VM.
+- Jasmine (×1): not an answer: A JavaScript testing framework.
+- Java (×1): not an answer: A programming language, not a VM.
+- Java ME (×1): not an answer: A Java platform edition for small devices; it is a platform spec, not a named VM.
+- Java Operating Systems (×1): not an answer: A generic category of operating system, not a named VM.
+- Java SE (×1): not an answer: The Java Standard Edition platform, which is a platform spec rather than a named VM.
+- Java bytecode (×1): not an answer: The instruction format, not a VM.
+- Java platform (×1): not an answer: A generic term, not a specific named VM.
+- Java processor (×1): not an answer: A hardware CPU that executes bytecode, which is not a bytecode VM program or spec.
+- Java virtual machines (×1): not an answer: A generic plural category, not one named instance.
+- JavaOS (×1): not an answer: An operating system that hosted a JVM, not a named bytecode VM.
+- JavaScript (×1): not an answer: A programming language, which the prompt excludes.
+- JavaScript engines (×1): not an answer: A generic category, not a named instance.
+- JavaScript libraries (×1): not an answer: A generic category, not a named instance.
+- JavaScript library (×1): not an answer: A generic category, not a named instance.
+- JavaScript syntax (×1): not an answer: Language syntax, not a program or specification that runs bytecode.
+- Javassist (×1): not an answer: A bytecode manipulation library that does not execute bytecode.
+- Jaxer (×1): not an answer: A server-side JavaScript runtime, and it is not clearly a bytecode VM.
+- Jesse James Garrett (×1): not an answer: A person, not a program.
+- John Resig (×1): not an answer: A person, not a program.
+- Juice (×1): not an answer: Not a recognised bytecode virtual machine.
+- Jupiter (×1): not an answer: Not a bytecode VM; it is a JUnit test engine or a planet.
+- Just-in-time (×1): not an answer: A compilation strategy, not a named program.
+- Jython (×1): not an answer: A Python-to-JVM compiler and runtime, not a bytecode VM of its own, so it is unsure.
+- JägerMonkey (×1): not an answer: A JIT compiler component of SpiderMonkey, which the prompt excludes.
+- KDE Plasma (×1): not an answer: A desktop environment.
+- KDE Plasma 6 (×1): not an answer: A desktop environment.
+- KEYB (×1): not an answer: A DOS keyboard layout loader.
+- KHTML (×1): not an answer: A browser layout engine.
+- KJS (×1): not an answer: KDE's JavaScript interpreter, which is not clearly bytecode-based.
+- KVM (×1): **to the Inbox** as KVM (race): Sun's K Virtual Machine for J2ME runs Java bytecode on small devices; the Kernel-based VM is a hypervisor, which is excluded.
+- Keiko bytecode (×1): not an answer: Not clearly a named, widely recognised bytecode VM, so it is unsure.
+- Kinoma (×1): not an answer: A company and platform name, not clearly a bytecode VM.
+- Komodo IDE (×1): not an answer: An IDE.
+- Konqueror (×1): not an answer: A file manager and web browser.
+- Kotlin (×1): not an answer: A programming language, which the prompt excludes.
+- LFE (×1): not an answer: Lisp Flavoured Erlang is a language that targets BEAM, and languages are excluded.
+- LGPL (×1): not an answer: It is a software license, not a virtual machine.
+- LLVM (×1): not an answer: LLVM is compiler infrastructure, and its IR is not a bytecode VM.
+- LLVM and Clang (×1): not an answer: This is a compiler toolchain, not a bytecode VM.
+- Ladybird (×1): not an answer: Ladybird is a web browser.
+- Language binding (×1): not an answer: This is a generic programming concept, not a named program.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia boilerplate text, not a computing term.
+- LibJS (×1): **to the Inbox** as LibJS (race): LibJS is Ladybird's JavaScript engine, which compiles to and runs bytecode in an interpreter.
+- Libraries (×1): not an answer: This is a generic category, not a named program.
+- Limbo (×1): not an answer: Limbo is a programming language, and languages are excluded; its Dis VM is the runtime.
+- Linear A (×1): not an answer: Linear A is an ancient writing system.
+- Linear B (×1): not an answer: Linear B is an ancient writing system.
+- Linking (×1): not an answer: This is a generic process, not a named program.
+- Links (×1): not an answer: Links is a text-mode web browser.
+- Linux (×1): not an answer: Linux is an operating system kernel, not a bytecode VM.
+- Lisp (×1): not an answer: Lisp is a language family, and languages are excluded.
+- Lispkit Lisp (×1): not an answer: This is a Lisp implementation, which counts as a language and is excluded.
+- List of JVMs (×1): not an answer: This is a list, not a single named virtual machine.
+- List of Java virtual machines (×1): not an answer: This is a list article, not a single named virtual machine.
+- LiveScript (×1): not an answer: LiveScript is a language, and languages are excluded.
+- Lively Kernel (×1): not an answer: Lively Kernel is a web-based programming environment, not a bytecode VM.
+- MATLAB (×1): not an answer: MATLAB is a numerical computing environment and language.
+- MIPS (×1): not an answer: MIPS is a CPU instruction set architecture, not a bytecode VM.
+- MIT (×1): not an answer: MIT is a license or university, not a virtual machine.
+- MMIX (×1): not an answer: MMIX is Knuth's RISC instruction set architecture, not a bytecode VM.
+- MPL-1.1 (×1): not an answer: A software license, not a virtual machine.
+- MPL-2.0 (×1): not an answer: A software license, not a virtual machine.
+- MS-DOS (×1): not an answer: An operating system that runs native machine code, not bytecode.
+- MSHTML (×1): not an answer: A browser rendering engine, not a bytecode virtual machine.
+- MSJVM (×1): **to the Inbox** as MSJVM (leak): Microsoft's historical Java Virtual Machine implementation that executed Java bytecode.
+- MSVC (×1): not an answer: Microsoft's C/C++ compiler, not a virtual machine.
+- Machine code (×1): not an answer: A generic term for native CPU instructions, not a named virtual machine.
+- Machine model (×1): not an answer: A generic abstract concept, not a named virtual machine.
+- Major implementations (×1): not an answer: A phrase describing a category, not a named virtual machine.
+- Malbolge (×1): not an answer: An esoteric programming language, not a bytecode virtual machine.
+- Maxine (×1): the model's name 'Maxine VM' is already in the bank: Oracle Labs' research JVM written in Java that executes Java bytecode.
+- Memory management (×1): not an answer: A general runtime concern, not a named virtual machine.
+- Meta-tracing (×1): not an answer: A JIT compilation technique, not a named virtual machine.
+- Microcode (×1): not an answer: Low-level CPU control logic, not a bytecode virtual machine.
+- Microsoft (×1): not an answer: A company, not a virtual machine.
+- Microsoft Edge (×1): not an answer: A web browser, not a bytecode virtual machine.
+- Microsoft Edge Legacy (×1): not an answer: A discontinued web browser, not a bytecode virtual machine.
+- Microsoft P-code (×1): **to the Inbox** as Microsoft P-code (race): A named bytecode format and interpreter used by Microsoft's Visual Basic 1 through 6.
+- Mocha (×1): not an answer: Netscape's original name for JavaScript, which is a language, not a virtual machine.
+- MochiKit (×1): not an answer: A JavaScript library, not a virtual machine.
+- Module bundlers (×1): not an answer: A category of build tools, not a virtual machine.
+- MooTools (×1): not an answer: A JavaScript framework, not a virtual machine.
+- Morfik (×1): not an answer: A development environment and language, not a bytecode virtual machine.
+- Mozilla (×1): not an answer: An organization, not a virtual machine.
+- MuPDF (×1): not an answer: A PDF rendering library, not a bytecode virtual machine.
+- MultiValue BASIC (×1): not an answer: A Pick-family BASIC dialect, not a known bytecode virtual machine.
+- Multiplan (×1): not an answer: An early spreadsheet program, not a bytecode virtual machine.
+- Multiplan [ 24 ] (×1): not an answer: Not a bytecode virtual machine; it appears to be a spreadsheet reference.
+- NET (×1): **to the Inbox** as .NET (npe): The .NET runtime (CLR) executes CIL bytecode.
+- NET Core (×1): **to the Inbox** as .NET Core (leak): .NET Core's runtime (CoreCLR) executes CIL bytecode.
+- NET Framework (×1): **to the Inbox** as .NET Framework (leak): The .NET Framework's CLR executes CIL bytecode.
+- NaCl (×1): not an answer: Native Client sandboxed native machine code, so it is not clearly a bytecode VM.
+- Name (×1): not an answer: Too generic and not a named bytecode virtual machine.
+- Name mangling (×1): not an answer: A compiler technique, not a virtual machine.
+- Nashorn (×1): **to the Inbox** as Nashorn (race): Nashorn compiled JavaScript to JVM bytecode and ran it on the JVM.
+- NetBSD (×1): not an answer: An operating system, not a bytecode virtual machine.
+- NetSurf (×1): not an answer: A web browser, not a bytecode virtual machine.
+- Netscape (×1): not an answer: A browser company and product line, not a bytecode virtual machine.
+- Netscape Navigator (×1): not an answer: A web browser, not a bytecode virtual machine.
+- Nim (×1): not an answer: A programming language, which the prompt excludes.
+- Node.js (×1): **to the Inbox** as Node.js (npe): Node.js embeds V8, which runs JavaScript as Ignition bytecode.
+- Notable runtimes (×1): not an answer: A generic phrase, not a named virtual machine.
+- O-code (×1): not an answer: An intermediate code format, and I am unsure it names a virtual machine.
+- O-code machine (×1): not an answer: I cannot confirm a named bytecode virtual machine by this name.
+- OCaml (×1): not an answer: A programming language, which the prompt excludes, though its bytecode VM is ocamlrun.
+- OTP (×1): not an answer: Erlang/OTP is a framework and distribution around the BEAM, not the VM itself.
+- Oberon operating system (×1): not an answer: An operating system, not a bytecode virtual machine.
+- Oberon-2 (×1): not an answer: A programming language, which the prompt excludes.
+- Object Model (×1): not an answer: A generic concept, not a named virtual machine.
+- Object code (×1): not an answer: A generic concept for compiled output, not a virtual machine.
+- Objective-C (×1): not an answer: A programming language, which the prompt excludes.
+- Opa (×1): not an answer: A web programming language, which the prompt excludes.
+- OpenBSD (×1): not an answer: An operating system, not a bytecode VM.
+- OpenJDK (×1): not an answer: A JDK distribution; the JVM it contains is named separately, so this is not itself the VM.
+- OpenSolaris (×1): not an answer: An operating system, not a bytecode VM.
+- Opera (×1): not an answer: A web browser, not a bytecode VM.
+- Optimizing compiler (×1): not an answer: A compiler, which the prompt excludes, and not a named program.
+- Oracle (×1): not an answer: A company name, not a VM.
+- Oracle Corporation (×1): not an answer: A company, not a VM.
+- Oracle Forms (×1): not an answer: A commercial application development product, not a bytecode VM.
+- Other (×1): not an answer: Not a named instance of anything.
+- Others (×1): not an answer: Not a named instance of anything.
+- Outline (×1): not an answer: Not a bytecode VM.
+- Oz (×1): not an answer: A programming language; its Mozart runtime is not the named answer.
+- P-Code (×1): **to the Inbox** as P-Code (race): The P-machine's bytecode specification from the UCSD Pascal system, run by a named virtual machine.
+- PASM (×1): not an answer: The assembly language for Parrot, which is a language rather than a VM.
+- PBC (×1): not an answer: Parrot's bytecode file format, not a VM.
+- PHP (×1): not an answer: A programming language, which the prompt excludes.
+- PIR (×1): not an answer: Parrot's intermediate representation language, not a VM.
+- Package managers (×1): not an answer: A category of software, not a named bytecode VM.
+- Parallax (×1): not an answer: A hardware company, not a VM.
+- ParparVM (×1): not an answer: A Java-to-native compiler and runtime, and I am not sure it qualifies as a bytecode VM.
+- Pascal (×1): not an answer: A programming language, which the prompt excludes.
+- People (×1): not an answer: Not a named instance of anything.
+- Perl (×1): not an answer: A programming language, which the prompt excludes.
+- Perl virtual machine (×1): not an answer: Perl compiles to op trees rather than bytecode, and no named bytecode VM by this name is established.
+- Pick BASIC (×1): not an answer: It is a BASIC dialect and programming language, not a bytecode virtual machine.
+- Portable.NET (×1): already added to the Inbox earlier in this run: Portable.NET includes a CIL bytecode runtime (ilrun), but it is rarely the first VM players think of.
+- Power ISA (×1): not an answer: It is a CPU instruction set architecture, not a virtual machine.
+- PowerPC (×1): not an answer: It is a hardware CPU architecture, not a virtual machine.
+- Precompilation (×1): not an answer: It is a general process, not a named bytecode virtual machine.
+- PreonVM (×1): not an answer: No recognised bytecode virtual machine by this name is known to me.
+- Program execution (×1): not an answer: It is a generic concept, not a named program or specification.
+- Proprietary (×1): not an answer: It is a licensing adjective, not a named virtual machine.
+- Prototype (×1): not an answer: It is a generic term, not a named virtual machine.
+- Psyco (×1): not an answer: Psyco is a specializing JIT compiler for Python, not a bytecode virtual machine.
+- PureScript (×1): not an answer: It is a programming language that compiles to JavaScript, not a bytecode virtual machine.
+- Pyramid 2000 (×1): not an answer: No known bytecode virtual machine by this name exists.
+- Python (×1): not an answer: This names the language, which is excluded; CPython, its reference implementation, would be the VM.
+- QML (×1): not an answer: It is a declarative UI language, not a virtual machine.
+- QUnit (×1): not an answer: It is a JavaScript unit testing framework, not a virtual machine.
+- Qt (×1): not an answer: It is a application framework, not a bytecode virtual machine.
+- Qt Quick (×1): not an answer: It is a UI framework within Qt, not a bytecode virtual machine.
+- Qt's (×1): not an answer: It is a possessive form of Qt, which is a framework, not a virtual machine.
+- QtScript (×1): not an answer: It is a deprecated scripting engine binding for Qt, not a recognised bytecode virtual machine in its own right.
+- Raku (×1): not an answer: It is a programming language, which is excluded; its VM is MoarVM.
+- ReScript (×1): not an answer: It is a programming language that compiles to JavaScript, not a virtual machine.
+- React Native (×1): not an answer: It is a UI framework; its bytecode engine Hermes is separate.
+- Recompilation (×1): not an answer: It is a general process, not a named virtual machine.
+- Redhat (×1): not an answer: It is a company and Linux distributor, not a virtual machine.
+- Related technologies (×1): not an answer: Generic phrase, not a named program or specification.
+- Ruby (×1): not an answer: Ruby is a language; its bytecode VM (YARV) is not the named guess.
+- Runtime system (×1): not an answer: Generic concept, not a named instance.
+- Rust (×1): not an answer: A language, which the prompt excludes.
+- Ryan Dahl (×1): not an answer: A person, not a program or specification.
+- S/390 (×1): not an answer: A hardware architecture, not a bytecode VM.
+- SAP (×1): not an answer: A company.
+- SLoC (×1): not an answer: A software metric (source lines of code).
+- SPARC (×1): not an answer: A CPU architecture, not a bytecode VM.
+- SQLite (×1): **to the Inbox** as SQLite (heisenbug): Its documented VDBE executes internal bytecode programs, though most players would not think of it as a VM.
+- SWF (×1): not an answer: A file format, not a runtime that executes bytecode.
+- SWFObject (×1): not an answer: A JavaScript library for embedding Flash content.
+- SWI-Prolog (×1): **to the Inbox** as SWI-Prolog (race): Compiles Prolog to WAM bytecode and runs it on its own virtual machine.
+- Safari (×1): not an answer: A web browser, not a bytecode VM.
+- Safari Web Inspector (×1): not an answer: A developer tool, not a bytecode VM.
+- Samsung (×1): not an answer: A company.
+- Scala (×1): not an answer: A language, which the prompt excludes.
+- Scheme 48 (×1): **to the Inbox** as Scheme 48 (heisenbug): A Scheme implementation whose design centres on a bytecode virtual machine.
+- ScummVM (×1): not an answer: A game-engine reimplementation that interprets game scripts, not a clearly named bytecode VM.
+- Self hosting (×1): not an answer: A concept, not a named instance.
+- Self-hosting (×1): not an answer: A concept, not a named instance.
+- SerenityOS (×1): not an answer: An operating system, not a bytecode VM.
+- Server-side (×1): not an answer: Generic phrase, not a named program.
+- Server-side JavaScript (×1): not an answer: A category of use, not a named program.
+- Shared libraries (×1): not an answer: A generic concept, not a named program.
+- Silverlight (×1): not an answer: It is a browser plugin and application platform, not usually described as a bytecode virtual machine.
+- Smalltalk (×1): not an answer: It is a programming language, which the prompt excludes.
+- Solana (×1): **to the Inbox** as Solana (race): The Solana runtime executes sBPF bytecode in its Solana VM.
+- Solaris (×1): not an answer: It is an operating system, not a bytecode virtual machine.
+- Solidity (×1): not an answer: It is a programming language that compiles to EVM bytecode.
+- Source (×1): not an answer: Too ambiguous; it usually refers to Valve's game engine, not a bytecode VM.
+- Source * (×1): not an answer: Too ambiguous to identify a specific bytecode virtual machine.
+- Source code (×1): not an answer: It is a generic term for human-readable program text, not a virtual machine.
+- Spin interpreter (×1): **to the Inbox** as Spin interpreter (race): The Parallax Propeller's Spin interpreter executes Spin bytecode, so it is a named bytecode VM.
+- SproutCore (×1): not an answer: It is a JavaScript UI framework, not a bytecode virtual machine.
+- Spry (×1): not an answer: It is Adobe's JavaScript web framework, not a bytecode virtual machine.
+- Sputnik (×1): not an answer: It is an ECMAScript conformance test suite, not a virtual machine.
+- Standard (×1): not an answer: It is too generic to name a specific bytecode virtual machine.
+- Steel Bank Common Lisp (×1): not an answer: It is a native-code compiler for Common Lisp, not a bytecode VM.
+- StoffelVM [ 3 ] (×1): not an answer: Unsure whether this is a recognised bytecode VM, so marked false.
+- StoffelVM [ 8 ] (×1): not an answer: Unsure whether this is a recognised bytecode VM, so marked false.
+- Subsets (×1): not an answer: It is a mathematical term, not a virtual machine.
+- Substrate (×1): not an answer: It is a blockchain framework that runs WebAssembly, not a named bytecode VM.
+- SubstrateVM (×1): not an answer: It is GraalVM's native-image runtime, which runs compiled native code rather than bytecode.
+- Sun (×1): not an answer: It is a company name, not a virtual machine.
+- Sun CVM (×1): **to the Inbox** as Sun CVM (race): Sun's CVM (Compact Virtual Machine) was a J2ME JVM that runs Java bytecode.
+- SunSpider (×1): not an answer: It is a JavaScript benchmark suite, not a virtual machine.
+- Swift (×1): not an answer: It is a programming language, which the prompt excludes.
+- TCK (×1): not an answer: A technology compatibility kit is a test suite, not a virtual machine.
+- TIMI (×1): **to the Inbox** as TIMI (heisenbug): IBM i's Technology Independent Machine Interface is an abstract machine with its own instruction set, a very obscure answer.
+- The Qt Company (×1): not an answer: A company, not a bytecode virtual machine.
+- Tiny BASIC (×1): not an answer: A language specification, which the prompt excludes.
+- TraceMonkey (×1): not an answer: A tracing JIT component of SpiderMonkey, not a standalone bytecode VM.
+- Tracing just-in-time (×1): not an answer: A compilation technique, not a named instance.
+- Translation (×1): not an answer: A generic term, not a named instance.
+- Translation Compiler (×1): not an answer: A generic category, not a named instance.
+- Transpilers (×1): not an answer: A category of tools, not a named instance.
+- TrueType (×1): not an answer: A font format.
+- TypeScript (×1): not an answer: A language, which the prompt excludes.
+- Types of code (×1): not an answer: Not a named instance of anything relevant.
+- Underscore.js (×1): not an answer: A JavaScript utility library.
+- Unicon (×1): not an answer: A programming language, which the prompt excludes.
+- Unit testing (×1): not an answer: A practice, not a named instance.
+- Unit testing frameworks (×1): not an answer: A category, not a named instance.
+- Unlicense (×1): not an answer: A software license.
+- V (×1): not an answer: Ambiguous and not a named virtual machine.
+- V4 (×1): not an answer: Not a recognised virtual machine.
+- V8 and Node.js (×1): not an answer: Combines two things, and Node.js is a runtime rather than a VM.
+- VB.NET (×1): not an answer: A language, which the prompt excludes.
+- VM (×1): not an answer: A generic abbreviation, not a named instance.
+- VMKit (×1): **to the Inbox** as VMKit (heisenbug): An LLVM-based project for building managed-runtime VMs, including JVM and CLI implementations.
+- Valgrind (×1): not an answer: A dynamic binary instrumentation tool, not a bytecode VM.
+- Virtual machine (×1): not an answer: A generic term, not a named instance.
+- Visual Basic (×1): not an answer: A language, which the prompt excludes.
+- Visual C++ (×1): not an answer: A compiler and language, which the prompt excludes.
+- Visual FoxPro (×1): not an answer: A database language and IDE from Microsoft, not a bytecode VM.
+- VisualWorks (×1): not an answer: A Smalltalk development environment; it is not a named bytecode VM.
+- Vite (×1): not an answer: A front-end build tool and dev server.
+- Voyager (×1): not an answer: A NASA spacecraft program.
+- Vx32 (×1): not an answer: A native x86 software sandbox, not a bytecode VM.
+- Vx32 virtual machine (×1): not an answer: Same as Vx32: a native-code sandbox, not a bytecode VM.
+- WMLScript (×1): not an answer: A scripting language for WAP, not a VM.
+- Waba (×1): **to the Inbox** as Waba (heisenbug): A Java-like system from the late 1990s whose VM executes Waba bytecode.
+- WebAuthn (×1): not an answer: A web authentication API.
+- WebKit (×1): not an answer: A browser engine, not a bytecode VM.
+- WebSharper (×1): not an answer: An F# web framework.
+- Webpack (×1): not an answer: A JavaScript module bundler.
+- Wikibook (×1): not an answer: A Wikimedia textbook project, not a VM.
+- Windows (×1): not an answer: An operating system.
+- XML (×1): not an answer: A markup language.
+- XS (×1): **to the Inbox** as XS (heisenbug): Moddable's JavaScript engine, which compiles to and runs bytecode.
+- YAP (×1): not an answer: A Prolog system; not clearly a named bytecode VM.
+- ZCODE (×1): the model's name 'Z-machine' is already in the bank: The Z-machine is the named VM that executes Z-code bytecode.
+- Zig (×1): not an answer: A programming language.
+- discontinued Maxine (×1): the model's name 'Maxine VM' is already in the bank: Oracle Labs' research JVM written in Java, now discontinued.
+- generational GC (×1): not an answer: A garbage-collection strategy, not a VM.
+- improve it (×1): not an answer: Not a VM; a joke or non-answer.
+- instruction set (×1): not an answer: A concept, not a named bytecode VM.
+- jQuery (×1): not an answer: A JavaScript library.
+- macOS (×1): not an answer: An operating system.
+- machine code (×1): not an answer: Machine code is the native instruction set a CPU executes, not a named bytecode virtual machine.
+- more citations (×1): not an answer: This is a joke or non-answer, not a named program or specification.
+- object modules (×1): not an answer: Object modules are compiler or linker output files, not a bytecode virtual machine.
+- source code (×1): not an answer: Source code is human-written program text, not a virtual machine.
+- stack machine (×1): not an answer: A stack machine is a generic architecture concept, not a named instance.
+- stack machines (×1): not an answer: Stack machines is a plural of a generic architecture concept, not a named instance.
+- talk page (×1): not an answer: A talk page is a wiki discussion page, not a virtual machine.
+- virtual machine (×1): not an answer: Virtual machine is the generic category itself, not a named instance.
+- virtual memory (×1): not an answer: Virtual memory is an OS memory-management technique, not a bytecode virtual machine.
+- z/Architecture (×1): not an answer: z/Architecture is a hardware instruction set architecture, not a bytecode virtual machine.
+- zlib License (×1): not an answer: The zlib License is a software license, not a bytecode virtual machine.

@@ -1,0 +1,235 @@
+--- gemini call, 15s, exit 0, prompt 1511 chars, stdout 4508 chars
+"name": "Behavior", "tier": "off-by-one", "why": "A general or AI term, not a collision detection algorithm."},
+  {"guess": "Big Rigs", "member": false, "name": "Big Rigs", "tier": "off-by-one", "why": "A video game infamous for lacking collision detection, not an algorithm."},
+  {"guess": "Bitonic tour", "member": false, "name": "Bitonic tour", "tier": "off-by-one", "why": "A geometric algorithm for the traveling salesman problem, not collision detection."},
+  {"guess": "Bonus stage", "member": false, "name": "Bonus stage", "tier": "off-by-one", "why": "A video game level type, not a collision detection algorithm."},
+  {"guess": "Boss", "member": false, "name": "Boss", "tier": "off-by-one", "why": "A video game enemy archetype, not a collision detection algorithm."},
+  {"guess": "Bot", "member": false, "name": "Bot", "tier": "off-by-one", "why": "An automated player or program, not a collision detection algorithm."},
+  {"guess": "Bounding sphere", "member": false, "name": "Bounding sphere", "tier": "off-by-one", "why": "A bounding volume shape rather than a collision detection algorithm."},
+  {"guess": "Bounding volume", "member": false, "name": "Bounding volume", "tier": "off-by-one", "why": "A geometric container concept rather than a named collision detection algorithm."},
+  {"guess": "Bowyer–Watson algorithm", "member": false, "name": "Bowyer–Watson algorithm", "tier": "off-by-one", "why": "An algorithm for computing Delaunay triangulations, not collision detection."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1728 chars, stdout 4858 chars
+Intersection Testing", "tier": "", "why": "It is the title of a research paper rather than a named algorithm."},
+  {"guess": "Collision Detection for Animation", "member": false, "name": "Collision Detection for Animation", "tier": "", "why": "It is a generic topic or paper title, not a named algorithm."},
+  {"guess": "Collision Detection for Interactive Graphics Applications", "member": false, "name": "Collision Detection for Interactive Graphics Applications", "tier": "", "why": "It is a paper or survey title, not a specific named algorithm."},
+  {"guess": "Collision Detection for Virtual Reality", "member": false, "name": "Collision Detection for Virtual Reality", "tier": "", "why": "It is a generic topic or paper title, not a named algorithm."},
+  {"guess": "Collision detection and response for computer animation", "member": false, "name": "Collision detection and response for computer animation", "tier": "", "why": "It is the title of a 1988 research paper, not a named algorithm."},
+  {"guess": "Collision detection for fly-throughs in virtual environments", "member": false, "name": "Collision detection for fly-throughs in virtual environments", "tier": "", "why": "It is a paper title rather than a named collision detection algorithm."},
+  {"guess": "Collision detection for volumetric objects", "member": false, "name": "Collision detection for volumetric objects", "tier": "", "why": "It is a generic topic or paper title, not a named collision detection algorithm."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1577 chars, stdout 4519 chars
+rve fitting", "member": false, "name": "Curve fitting", "tier": "heisenbug", "why": "A numerical approximation technique, not a collision detection algorithm."},
+  {"guess": "Cutscene", "member": false, "name": "Cutscene", "tier": "heisenbug", "why": "A narrative sequence in video games, not an algorithm."},
+  {"guess": "Deathmatch", "member": false, "name": "Deathmatch", "tier": "heisenbug", "why": "A multiplayer game mode, not an algorithm."},
+  {"guess": "Debug", "member": false, "name": "Debug", "tier": "heisenbug", "why": "A software development activity, not a collision detection algorithm."},
+  {"guess": "Delaunay triangulation", "member": false, "name": "Delaunay triangulation", "tier": "heisenbug", "why": "A geometric triangulation method rather than a collision detection algorithm."},
+  {"guess": "Demo", "member": false, "name": "Demo", "tier": "heisenbug", "why": "A demonstration or recording, not an algorithm."},
+  {"guess": "Determine if two triangles overlap", "member": false, "name": "Determine if two triangles overlap", "tier": "heisenbug", "why": "A problem statement rather than a named collision detection algorithm."},
+  {"guess": "Dialogue tree", "member": false, "name": "Dialogue tree", "tier": "heisenbug", "why": "A game narrative data structure, not a collision detection algorithm."},
+  {"guess": "Diameter", "member": false, "name": "Diameter", "tier": "heisenbug", "why": "A geometric property or measurement, not a collision detection algorithm."}
+]
+```
+
+
+--- gemini call, 17s, exit 0, prompt 1805 chars, stdout 5264 chars
+e", "why": "Feedback is a generic term, not a collision detection algorithm."},
+  {"guess": "Find if a point is within a triangle", "member": false, "name": "Find if a point is within a triangle", "tier": "off-by-one", "why": "This is a problem description rather than a named collision detection algorithm."},
+  {"guess": "Find the intersection of a line with a plane", "member": false, "name": "Find the intersection of a line with a plane", "tier": "off-by-one", "why": "This is a problem description rather than a named collision detection algorithm."},
+  {"guess": "Find the intersection of two lines", "member": false, "name": "Find the intersection of two lines", "tier": "off-by-one", "why": "This is a problem description rather than a named collision detection algorithm."},
+  {"guess": "Finishing move", "member": false, "name": "Finishing move", "tier": "off-by-one", "why": "Finishing move is a video game mechanic, not a collision detection algorithm."},
+  {"guess": "Fog of war", "member": false, "name": "Fog of war", "tier": "off-by-one", "why": "Fog of war is a video game mechanic, not a collision detection algorithm."},
+  {"guess": "Fortune's algorithm", "member": false, "name": "Fortune's algorithm", "tier": "off-by-one", "why": "Fortune's algorithm constructs Voronoi diagrams rather than performing collision detection."},
+  {"guess": "Frag", "member": false, "name": "Frag", "tier": "off-by-one", "why": "Frag is a video game term, not a collision detection algorithm."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1436 chars, stdout 4297 chars
+ collision detection algorithm."},
+  {"guess": "Gold sink", "member": false, "name": "Gold sink", "tier": "npe", "why": "It is a game economy mechanic, not a collision detection algorithm."},
+  {"guess": "Graph drawing", "member": false, "name": "Graph drawing", "tier": "npe", "why": "It is a field of graph visualization, not a collision detection algorithm."},
+  {"guess": "Griefer", "member": false, "name": "Griefer", "tier": "npe", "why": "It is a term for a disruptive player, not a collision detection algorithm."},
+  {"guess": "Grinding", "member": false, "name": "Grinding", "tier": "npe", "why": "It is a repetitive gameplay activity, not a collision detection algorithm."},
+  {"guess": "Gun Game", "member": false, "name": "Gun Game", "tier": "npe", "why": "It is a multiplayer video game mode, not a collision detection algorithm."},
+  {"guess": "HUD", "member": false, "name": "HUD", "tier": "npe", "why": "It is a heads-up display interface, not a collision detection algorithm."},
+  {"guess": "Healer", "member": false, "name": "Healer", "tier": "npe", "why": "It is a character role in games, not a collision detection algorithm."},
+  {"guess": "Health", "member": false, "name": "Health", "tier": "npe", "why": "It is a game mechanic/stat, not a collision detection algorithm."},
+  {"guess": "Hierarchical RBF", "member": false, "name": "Hierarchical RBF", "tier": "npe", "why": "It is a surface reconstruction and interpolation method, not a collision detection algorithm."}
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1554 chars, stdout 4142 chars
+ete oriented polytopes are a type of bounding volume, not an algorithm."},
+  {"guess": "Kelvin Chung", "member": false, "name": "Kelvin Chung", "tier": "", "why": "A researcher, not an algorithm."},
+  {"guess": "Kill stealing", "member": false, "name": "Kill stealing", "tier": "", "why": "A multiplayer gaming term, not an algorithm."},
+  {"guess": "Kinetic collision detection between two simple polygons", "member": false, "name": "Kinetic collision detection between two simple polygons", "tier": "", "why": "A problem description or paper title rather than a named algorithm."},
+  {"guess": "Kiting", "member": false, "name": "Kiting", "tier": "", "why": "A gaming tactic, not an algorithm."},
+  {"guess": "Largest empty rectangle", "member": false, "name": "Largest empty rectangle", "tier": "", "why": "A computational geometry optimization problem, not a collision detection algorithm."},
+  {"guess": "Largest empty sphere", "member": false, "name": "Largest empty sphere", "tier": "", "why": "A computational geometry optimization problem, not a collision detection algorithm."},
+  {"guess": "Leonidas Guibas", "member": false, "name": "Leonidas Guibas", "tier": "", "why": "A computer scientist, not an algorithm."},
+  {"guess": "Level", "member": false, "name": "Level", "tier": "", "why": "A game-design term, not an algorithm."},
+  {"guess": "Life", "member": false, "name": "Life", "tier": "", "why": "A game mechanic or cellular automaton, not a collision detection algorithm."}
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1469 chars, stdout 5084 chars
+ false,
+    "name": "Mesh generation",
+    "tier": "off-by-one",
+    "why": "A general geometry processing task, not a collision detection algorithm."
+  },
+  {
+    "guess": "MeshInspector",
+    "member": false,
+    "name": "MeshInspector",
+    "tier": "off-by-one",
+    "why": "A 3D mesh software tool, not a collision detection algorithm."
+  },
+  {
+    "guess": "MeshLib",
+    "member": false,
+    "name": "MeshLib",
+    "tier": "off-by-one",
+    "why": "A geometry processing library, not a collision detection algorithm."
+  },
+  {
+    "guess": "Micromanagement",
+    "member": false,
+    "name": "Micromanagement",
+    "tier": "off-by-one",
+    "why": "A strategy game concept, not a collision detection algorithm."
+  },
+  {
+    "guess": "Min-maxing",
+    "member": false,
+    "name": "Min-maxing",
+    "tier": "off-by-one",
+    "why": "A game character-building strategy, not a collision detection algorithm."
+  },
+  {
+    "guess": "Ming C. Lin",
+    "member": false,
+    "name": "Ming C. Lin",
+    "tier": "off-by-one",
+    "why": "A computer scientist known for collision detection research, not an algorithm."
+  },
+  {
+    "guess": "Ming Lin",
+    "member": false,
+    "name": "Ming Lin",
+    "tier": "off-by-one",
+    "why": "A computer scientist known for collision detection research, not an algorithm."
+  },
+  {
+    "guess": "Mini-map",
+    "member": false,
+    "name": "Mini-map",
+    "tier": "off-by-one",
+    "why": "A video game UI element, not a collision detection algorithm."
+  }
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1446 chars, stdout 4567 chars
+ in a game, not a collision detection algorithm."},
+  {"guess": "Permadeath", "member": false, "name": "Permadeath", "tier": "", "why": "Permadeath is a video game mechanic, not a collision detection algorithm."},
+  {"guess": "Petr Konecny", "member": false, "name": "Petr Konecny", "tier": "", "why": "Petr Konecny is a researcher, not a collision detection algorithm."},
+  {"guess": "Philip Hubbard", "member": false, "name": "Philip Hubbard", "tier": "", "why": "Philip Hubbard is a computer graphics researcher, not a collision detection algorithm."},
+  {"guess": "Physics engine", "member": false, "name": "Physics engine", "tier": "", "why": "A physics engine is a software system that includes collision detection, not a specific collision detection algorithm."},
+  {"guess": "Point in polygon", "member": true, "name": "Point-in-polygon", "tier": "npe", "why": "Point-in-polygon is a standard algorithm for testing whether a point intersects a polygon."},
+  {"guess": "Point location", "member": false, "name": "Point location", "tier": "", "why": "Point location is a general planar subdivision query problem, not a shape-pair collision detection algorithm."},
+  {"guess": "Power spike", "member": false, "name": "Power spike", "tier": "", "why": "A power spike is a gameplay or electrical term, not a collision detection algorithm."},
+  {"guess": "Power-up", "member": false, "name": "Power-up", "tier": "", "why": "A power-up is a video game item, not a collision detection algorithm."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1477 chars, stdout 4160 chars
+ic phrase, not a named collision detection algorithm."},
+  {"guess": "Rectangle packing", "member": false, "name": "Rectangle packing", "tier": "", "why": "A layout optimization problem, not a collision detection algorithm."},
+  {"guess": "Replay value", "member": false, "name": "Replay value", "tier": "", "why": "A game design metric, not a collision detection algorithm."},
+  {"guess": "Respecing", "member": false, "name": "Respecing", "tier": "", "why": "A video game character mechanic, not a collision detection algorithm."},
+  {"guess": "Rocket jumping", "member": false, "name": "Rocket jumping", "tier": "", "why": "A video game movement technique, not a collision detection algorithm."},
+  {"guess": "Rotating calipers", "member": true, "name": "Rotating calipers", "tier": "race", "why": "A classic computational geometry algorithm used to compute distances and separation between convex polygons."},
+  {"guess": "Rules", "member": false, "name": "Rules", "tier": "", "why": "A generic term, not a collision detection algorithm."},
+  {"guess": "Rush", "member": false, "name": "Rush", "tier": "", "why": "A game strategy, not a collision detection algorithm."},
+  {"guess": "SOLID library", "member": false, "name": "SOLID library", "tier": "", "why": "A C++ collision detection software library rather than a specific algorithm."},
+  {"guess": "Saved game", "member": false, "name": "Saved game", "tier": "", "why": "A game persistence feature, not a collision detection algorithm."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1499 chars, stdout 4340 chars
+ {"guess": "Stats", "member": false, "name": "Stats", "tier": null, "why": "Numerical attributes or statistics, not a collision detection algorithm."},
+  {"guess": "Status effect", "member": false, "name": "Status effect", "tier": null, "why": "A gameplay condition applied to a character, not a collision detection algorithm."},
+  {"guess": "Stefan Gottschalk", "member": false, "name": "Stefan Gottschalk", "tier": null, "why": "A computer scientist known for OBBTree and RAPID, not an algorithm itself."},
+  {"guess": "Steiner tree problem", "member": false, "name": "Steiner tree problem", "tier": null, "why": "A combinatorial optimization problem, not a collision detection algorithm."},
+  {"guess": "Stencil jumping", "member": false, "name": "Stencil jumping", "tier": null, "why": "Not a recognized collision detection algorithm."},
+  {"guess": "Stephen Cameron", "member": false, "name": "Stephen Cameron", "tier": null, "why": "A researcher known for work on GJK and collision detection, not an algorithm itself."},
+  {"guess": "Strafing", "member": false, "name": "Strafing", "tier": null, "why": "A character movement technique in games, not a collision detection algorithm."},
+  {"guess": "Sudden death", "member": false, "name": "Sudden death", "tier": null, "why": "A tie-breaking game rule, not a collision detection algorithm."},
+  {"guess": "Survival", "member": false, "name": "Survival", "tier": null, "why": "A video game genre or mode, not a collision detection algorithm."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1432 chars, stdout 4136 chars
+ame": "Turtling", "tier": "", "why": "A defensive gaming strategy, not a collision detection algorithm."},
+  {"guess": "Twinking", "member": false, "name": "Twinking", "tier": "", "why": "An RPG gaming term, not a collision detection algorithm."},
+  {"guess": "Twitch gameplay", "member": false, "name": "Twitch gameplay", "tier": "", "why": "A style of reflex-based gameplay, not a collision detection algorithm."},
+  {"guess": "Unwinnable", "member": false, "name": "Unwinnable", "tier": "", "why": "A game state, not a collision detection algorithm."},
+  {"guess": "V-Clip Collision Detection Library", "member": true, "name": "V-Clip", "tier": "race", "why": "Voronoi-Clip (V-Clip) is a well-known polyhedral collision detection algorithm by Brian Mirtich."},
+  {"guess": "Velocity obstacle", "member": false, "name": "Velocity obstacle", "tier": "", "why": "A motion planning and collision avoidance concept rather than a shape intersection or distance algorithm."},
+  {"guess": "Virtual economy", "member": false, "name": "Virtual economy", "tier": "", "why": "An in-game economic system, not a collision detection algorithm."},
+  {"guess": "Visibility", "member": false, "name": "Visibility", "tier": "", "why": "A general graphics and geometry concept, not a collision detection algorithm."},
+  {"guess": "Visibility polygon", "member": false, "name": "Visibility polygon", "tier": "", "why": "A geometric region used for line-of-sight and rendering, not a collision detection algorithm."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1438 chars, stdout 4000 chars
+, not a collision detection algorithm."},
+  {"guess": "cite", "member": false, "name": "cite", "tier": "", "why": "A generic word, not a collision detection algorithm."},
+  {"guess": "computational geometry", "member": false, "name": "computational geometry", "tier": "", "why": "A field of study rather than a named collision detection algorithm."},
+  {"guess": "computational physics", "member": false, "name": "computational physics", "tier": "", "why": "A field of study rather than a named collision detection algorithm."},
+  {"guess": "computational problem", "member": false, "name": "computational problem", "tier": "", "why": "A generic concept rather than a named collision detection algorithm."},
+  {"guess": "computer graphics", "member": false, "name": "computer graphics", "tier": "", "why": "A field of study rather than a named collision detection algorithm."},
+  {"guess": "conservation laws", "member": false, "name": "conservation laws", "tier": "", "why": "Physics principles rather than a collision detection algorithm."},
+  {"guess": "convex", "member": false, "name": "convex", "tier": "", "why": "A geometric property rather than a named collision detection algorithm."},
+  {"guess": "cuboid", "member": false, "name": "cuboid", "tier": "", "why": "A geometric shape rather than a named collision detection algorithm."},
+  {"guess": "cuboids", "member": false, "name": "cuboids", "tier": "", "why": "Geometric shapes rather than a named collision detection algorithm."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1436 chars, stdout 4225 chars
+ not a named collision detection algorithm."},
+  {"guess": "physical simulation", "member": false, "name": "physical simulation", "tier": "off-by-one", "why": "An application domain, not a collision detection algorithm."},
+  {"guess": "quadtrees", "member": false, "name": "quadtrees", "tier": "off-by-one", "why": "A 2D spatial partitioning data structure rather than a shape-intersection or distance algorithm."},
+  {"guess": "racecar video game", "member": false, "name": "racecar video game", "tier": "off-by-one", "why": "A type of video game, not a collision detection algorithm."},
+  {"guess": "removed", "member": false, "name": "removed", "tier": "off-by-one", "why": "Not a collision detection algorithm."},
+  {"guess": "rewrite such content", "member": false, "name": "rewrite such content", "tier": "off-by-one", "why": "Wikipedia editorial template text, not an algorithm."},
+  {"guess": "robotics", "member": false, "name": "robotics", "tier": "off-by-one", "why": "An engineering field, not a collision detection algorithm."},
+  {"guess": "run", "member": false, "name": "run", "tier": "off-by-one", "why": "Not a collision detection algorithm."},
+  {"guess": "simplex algorithm", "member": false, "name": "simplex algorithm", "tier": "off-by-one", "why": "A general linear programming algorithm, not a collision detection algorithm."},
+  {"guess": "simulate", "member": false, "name": "simulate", "tier": "off-by-one", "why": "A general verb, not a collision detection algorithm."}
+]
+
+
+--- gemini call, 10s, exit 0, prompt 1146 chars, stdout 1154 chars
+```json
+[
+  {"guess": "sources", "member": false, "name": "sources", "tier": "off-by-one", "why": "Not a collision detection algorithm."},
+  {"guess": "spatial partitioning", "member": false, "name": "spatial partitioning", "tier": "off-by-one", "why": "A broad-phase acceleration technique/category rather than a specific named shape-intersection or distance algorithm."},
+  {"guess": "sprites", "member": false, "name": "sprites", "tier": "off-by-one", "why": "2D graphical objects, not a collision detection algorithm."},
+  {"guess": "stiction", "member": false, "name": "stiction", "tier": "off-by-one", "why": "Static friction is a physics phenomenon, not a collision detection algorithm."},
+  {"guess": "unreliable source?", "member": false, "name": "unreliable source?", "tier": "off-by-one", "why": "Not a collision detection algorithm."},
+  {"guess": "video", "member": false, "name": "video", "tier": "off-by-one", "why": "Not a collision detection algorithm."},
+  {"guess": "video game design", "member": false, "name": "video game design", "tier": "off-by-one", "why": "A discipline/field rather than a collision detection algorithm."}
+]
+```
+
+

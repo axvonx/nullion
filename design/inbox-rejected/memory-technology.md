@@ -1,0 +1,125 @@
+# Rejected from the memory-technology Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- 3D optical data storage (suggested: race) — Optical storage medium, not memory technology per scope.
+- 5D optical data storage (suggested: heisenbug) — Optical storage medium, out of scope.
+- BD-R (suggested: npe) — Optical disc format, out of scope.
+- BD-RE (suggested: npe) — Optical disc format, out of scope.
+- Bank switching (suggested: leak) — Memory management scheme, out of scope.
+- Blu-ray (suggested: npe) — Optical disc format, out of scope.
+- CD (suggested: off-by-one) — Optical disc format, out of scope.
+- CD Video (suggested: race) — Optical disc format, out of scope.
+- CD-R (suggested: npe) — Optical disc format, out of scope.
+- CD-RW (suggested: npe) — Optical disc format, out of scope.
+- CD-i (suggested: leak) — Optical disc format, out of scope.
+- Cassette tape (suggested: leak) — Tape medium, out of scope.
+- Chipkill (suggested: heisenbug) — Error-correction technique, not a memory technology.
+- Compact Disc Digital Audio (suggested: race) — Optical disc format, out of scope.
+- DNA digital data storage (suggested: race) — DNA data storage is out by default unless presented as memory.
+- DVD+R (suggested: leak) — Optical disc format; removable-storage, out.
+- DVD+RW (suggested: leak) — Optical disc format; removable-storage, out.
+- DVD-R (suggested: leak) — Optical disc format; removable-storage, out.
+- DVD-RAM (suggested: leak) — Optical disc format; removable-storage, out.
+- DVD-RW (suggested: leak) — Optical disc format; removable-storage, out.
+- Digital Data Storage (DDS) | Digital Data Storage (suggested: race) — Tape format; removable-storage, out.
+- Direct-attached storage (DAS) | Direct-attached storage (suggested: leak) — Storage architecture, not a memory technology.
+- Magnetic disk | Disk (suggested: off-by-one) — Hard disk storage medium; not a memory technology beyond the kept HDD.
+- Disk array (suggested: race) — Storage system architecture, not a memory technology.
+- Disk pack (suggested: race) — Removable disk storage media, out.
+- Flash Core Module (suggested: race) — IBM flash product module, not a technology.
+- Flash memory card | Flash memory Memory card (suggested: npe) — Memory cards are removable-storage, out.
+- Framebuffer (suggested: leak) — Framebuffer is a memory region/usage, not a technology.
+- GD-ROM (suggested: heisenbug) — Optical disc format; removable-storage, out.
+- Hi-MD (suggested: race) — MiniDisc format; removable-storage, out.
+- Holographic Versatile Disc (suggested: race) — Optical disc format; removable-storage, out.
+- Hyper CD-ROM (suggested: heisenbug) — Optical disc format; removable-storage, out.
+- IBM 2361 Large Capacity Storage (suggested: leak) — Single IBM unit product, out.
+- IBM 2365 Processor Storage (suggested: race) — Single IBM unit product, out.
+- IBM 2395 Processor Storage (suggested: heisenbug) — Single IBM unit product, out.
+- Intel 1103 (suggested: leak) — Single chip product, explicitly out.
+- Intel Turbo Memory (suggested: race) — Intel product (flash cache module), not a technology.
+- Ioblazer (suggested: heisenbug) — Ioblazer is a storage benchmark tool, not memory technology.
+- LaserDisc (suggested: race) — Optical disc format; removable storage, out of scope.
+- Linear Tape-Open (suggested: leak) — Tape format; out per scope.
+- MIL-CD (suggested: race) — Optical disc format variant; removable storage.
+- Magnetic recording (suggested: npe) — Generic recording technique, storage media.
+- Memory ProteXion (suggested: heisenbug) — IBM server memory protection feature, not a storage technology.
+- Memory Stick (suggested: npe) — Memory card product; explicitly out.
+- MicroMV (suggested: heisenbug) — Sony tape cassette format; removable storage.
+- MicroP2 (suggested: heisenbug) — Panasonic memory card format; out.
+- Mini CD (suggested: race) — Optical disc format.
+- Mini DVD (suggested: race) — Optical disc format.
+- Multi-Channel Memory Architecture (suggested: race) — Memory channel architecture, not a storage cell technology.
+- MultiMediaCard (suggested: leak) — Memory card format; out.
+- NMOS (suggested: leak) — Transistor logic family disambiguation, not a memory technology.
+- NVMe (suggested: npe) — Storage interface protocol, not a memory technology.
+- Optical Assist (suggested: heisenbug) — Hard-disk recording technique.
+- Optical disc (suggested: off-by-one) — Optical disc media; out.
+- Optical tape (suggested: heisenbug) — Tape storage medium; out.
+- PC Card (suggested: leak) — Expansion card standard; out.
+- Professional Disc for Data | PDD (suggested: heisenbug) — Optical disc format.
+- PROM/EPROM (suggested: npe) — Combined two-term phrase; PROM and EPROM are separate answers.
+- PS/2 port (suggested: npe) — Keyboard/mouse port, not memory.
+- Patterned media (suggested: race) — Hard-disk recording technique (bit-patterned media).
+- Phonograph cylinder (suggested: leak) — Audio recording medium, not computer memory.
+- Phonograph record (suggested: leak) — Audio recording medium, not computer memory.
+- Plugboard (suggested: leak) — Patch-wiring programming device, not a memory technology.
+- ProData (suggested: heisenbug) — Optical storage product; out.
+- Punched card (suggested: npe) — Punched cards explicitly out.
+- Punched tape (suggested: leak) — Paper tape explicitly out.
+- QRAM (suggested: heisenbug) — Quantum RAM; quantum memory is out.
+- Quantum memory (suggested: race) — Quantum memory explicitly out.
+- RAID (suggested: npe) — Drive redundancy scheme, not a memory technology.
+- REPROM (suggested: heisenbug) — Disambiguation page; vague term for reprogrammable ROM, not a distinct technology.
+- Random access (suggested: npe) — Access method concept, not a memory technology.
+- Replay Protected Memory Block (suggested: heisenbug) — Secure partition feature of eMMC/UFS, not a memory technology.
+- SSHD (suggested: race) — Solid-state hybrid drive is a drive product, out as storage.
+- Serial presence detect (suggested: race) — SPD is a module metadata EEPROM feature, not a memory technology.
+- Shadow RAM (suggested: race) — Shadow RAM is explicitly out as a memory management technique.
+- Shift register lookup table (suggested: heisenbug) — Shift register lookup table is an FPGA logic structure, not a memory technology.
+- Sideways address space (suggested: heisenbug) — Sideways address space is a BBC Micro memory management scheme, out.
+- Silicon Disk System (suggested: heisenbug) — Silicon Disk System is a product, not a technology.
+- SmartMedia (suggested: leak) — SmartMedia is a memory card format, out under removable-storage.
+- Solid-state hybrid drive (suggested: leak) — Hybrid drive is a drive product, out.
+- Storage area network (suggested: leak) — Storage area network is a network architecture, not a memory technology.
+- Super DLT (suggested: race) — Super DLT is a tape format, out.
+- Super Video CD (suggested: leak) — Super Video CD is an optical disc format, out.
+- SuperPrime (suggested: heisenbug) — SuperPrime is a benchmark program, not memory.
+- SxS (suggested: race) — SxS is a memory card format, out.
+- Tape library (suggested: leak) — Tape library is a storage hardware system, out.
+- U61000 (suggested: heisenbug) — U61000 is a specific chip product, not a technology.
+- Ultra Density Optical | UDO (suggested: race) — Ultra Density Optical is an optical disc format, out.
+- Universal Media Disc | UMD (suggested: leak) — UMD is an optical disc format, out.
+- Ultra HD Blu-ray (suggested: npe) — Ultra HD Blu-ray is an optical disc format, out.
+- VHS (suggested: leak) — VHS is a video tape format, out.
+- VHS-C (suggested: race) — VHS-C is a video tape format, out.
+- VRM (suggested: race) — VRM is voltage regulator module, not memory.
+- Video CD (suggested: leak) — Optical disc format; removable storage, out of scope.
+- Videotape (suggested: leak) — Videotape is a storage medium, not a memory technology.
+- Virtual memory (suggested: npe) — Virtual memory is an OS memory management scheme, explicitly out.
+- Virtual tape library (suggested: race) — Storage system/product, not a memory technology.
+- Vision Electronic Recording Apparatus (suggested: heisenbug) — Video recording apparatus, not computer memory technology.
+- WORM (suggested: leak) — Write-once storage concept/media, not a memory cell technology.
+- XQD card (suggested: race) — Memory card format, out of scope.
+- Yale LUX (suggested: heisenbug) — Not a memory technology; a dark matter experiment.
+- bipolar transistors (suggested: race) — Transistor type, not a memory technology.
+- microSDHC (suggested: leak) — Memory card format, out of scope.
+- Optical jukebox (suggested: race) — Storage library hardware, not a memory technology.
+- Paper tape (suggested: leak) — Paper tape explicitly out.
+- BD-R XL (suggested: race) — Optical disc format, out of scope.
+- BD-RE XL (suggested: race) — Optical disc format, out of scope.
+- DVD+R DL (suggested: race) — Optical disc format, out of scope.
+- DVD-R DL (suggested: race) — Optical disc format, out of scope.
+- DataPlay (suggested: heisenbug) — Removable disc product, out of scope.
+- Floptical (suggested: race) — Removable disk format, out of scope.
+- HD DVD (suggested: npe) — Optical disc format, out of scope.
+- MD Data (suggested: heisenbug) — MiniDisc data format, removable storage.
+- Magneto-optical disc | MO disc (suggested: leak) — Optical disc media, out of scope.
+- Magnetic-tape data storage (suggested: npe) — Tape storage, out of scope except the household magnetic tape.
+- Microform (suggested: race) — Microfilm/microfiche media, not computer memory technology.
+- MiniDisc (suggested: npe) — Disc format, removable storage.
+- Professional Disc (suggested: leak) — Optical disc format, out of scope.
+- cards (suggested: leak) — Fragment/disambiguation, not a technology.

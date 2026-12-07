@@ -473,3 +473,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/unix-command.md: 0.
 - Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): gunzip, bunzip2, addpart, blockdev, cfdisk, delpart, fdformat, fdisk, fsck, fsck.cramfs, fsck.minix, ionice, isosize, lastb, lslogins, mkfs, mkfs.bfs, mkfs.cramfs, mkfs.minix, partx, raw, rename.ul, runuser, setterm, sfdisk, sulogin, swaplabel, taskset, uclampset, utmpdump.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/unix-command.md: 3.
+- Left for you in the Inbox: 15 (15 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): md5 (The source lists GNU coreutils as md5sum; md5 is the BSD/macOS command. The evidence is the MD5 algorithm article, which is not a command, and it does not name md5 as a program. Judged from memory, BSD md5 does exist, but it is borderline here and the tier would be more like leak than npe.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): agetty, getty.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/unix-command.md: 11.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).

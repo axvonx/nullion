@@ -1,0 +1,54 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## cryptographic-hardness-assumption · Name a cryptographic hardness assumption
+- 1-vs-2 cycles problem · ×1
+- Appendix · ×1
+- Blockchain and Cryptocurrencies · ×1
+- Boneh–Lynn–Shacham · ×1
+- CDH problem · ×1
+- Conversion report · ×1
+- Copyright · ×1
+- Cramer–Shoup cryptosystems · ×1
+- DDH problem · ×1
+- Diffie–Hellman Key Exchange · ×1
+- Digital Signature Algorithm · ×1
+- Elliptic-Curve Cryptography · ×1
+- Elliptic-curve cryptography · ×1
+- Feeling lucky? · ×1
+- Hash Functions · ×1
+- How to Use This Glossary · ×1
+- Implies XDH · ×1
+- Key Exchange · ×1
+- L a T e XML · ×1
+- Level · ×1
+- List of Assumptions Discrete logarithm · ×1
+- Logjam · ×1
+- Non-cryptographic · ×1
+- P ≠ NP · ×1
+- Perfectly binding commitment · ×1
+- Post-quantum cryptography · ×1
+- RSA encryption · ×1
+- Report an issue · ×1
+- Secret Sharing · ×1
+- Security · ×1
+- Security Proofs · ×1
+- Skip to content · ×1
+- Type · ×1
+- View original on arXiv · ×1
+- gap · ×1
+- graph · ×1
+- group · ×1
+- groups · ×1
+- here · ×1
+- http://eprint.iacr.org/2016/403 · ×1
+- integer · ×1
+- k -SAT · ×1
+- mehmet.kiraz@tubitak.gov.tr · ×1
+- one-way functions · ×1
+- osmanbey.uzunkol@tubitak.gov.tr · ×1
+- pairing · ×1
+- polynomial time · ×1
+- post-quantum secure · ×1
+- primes · ×1
+- prove · ×1
+

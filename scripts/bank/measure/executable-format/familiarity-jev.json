@@ -1,0 +1,142 @@
+{
+ "PE": {
+  "score": 3.44,
+  "confidence": 0.53
+ },
+ "Mach-O": {
+  "score": 2.17,
+  "confidence": 0.65
+ },
+ ".class": {
+  "score": 2.61,
+  "confidence": 0.48
+ },
+ "ELF": {
+  "score": 3.73,
+  "confidence": 0.53
+ },
+ "a.out": {
+  "score": 3.15,
+  "confidence": 0.54
+ },
+ "COM": {
+  "score": 1.81,
+  "confidence": 0.53
+ },
+ "WebAssembly": {
+  "score": 2.64,
+  "confidence": 0.57
+ },
+ "NE": {
+  "score": 1.1,
+  "confidence": 0.68
+ },
+ "Universal binary": {
+  "score": 1.18,
+  "confidence": 0.74
+ },
+ "COFF": {
+  "score": 1.44,
+  "confidence": 0.6
+ },
+ ".dex": {
+  "score": 1.66,
+  "confidence": 0.63
+ },
+ "Fat binary": {
+  "score": 1.38,
+  "confidence": 0.66
+ },
+ "APK": {
+  "score": 3.04,
+  "confidence": 0.4
+ },
+ "Hunk": {
+  "score": 0.33,
+  "confidence": 0.85
+ },
+ "MZ": {
+  "score": 1.99,
+  "confidence": 0.44
+ },
+ "PEF": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "bFLT": {
+  "score": 0.6,
+  "confidence": 0.72
+ },
+ "NetWare Loadable Module": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "Arm Image Format": {
+  "score": 0.65,
+  "confidence": 0.68
+ },
+ "LE": {
+  "score": 0.57,
+  "confidence": 0.72
+ },
+ "PIF": {
+  "score": 0.67,
+  "confidence": 0.68
+ },
+ "VMS image": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "XCOFF": {
+  "score": 0.74,
+  "confidence": 0.64
+ },
+ "ECOFF": {
+  "score": 0.6,
+  "confidence": 0.7
+ },
+ "LX": {
+  "score": 1.26,
+  "confidence": 0.58
+ },
+ "FDPIC": {
+  "score": 0.29,
+  "confidence": 0.86
+ },
+ "GEMDOS PRG": {
+  "score": 0.27,
+  "confidence": 0.88
+ },
+ "GOFF": {
+  "score": 0.36,
+  "confidence": 0.81
+ },
+ "OS/360 Object File Format": {
+  "score": 0.24,
+  "confidence": 0.88
+ },
+ "SOM": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "CP/M-86 CMD": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "CP/M-68K": {
+  "score": 0.4,
+  "confidence": 0.81
+ },
+ "FlexOS 186": {
+  "score": 0.24,
+  "confidence": 0.9
+ },
+ "FlexOS 286": {
+  "score": 0.16,
+  "confidence": 0.94
+ },
+ ".oat": {
+  "score": 0.83,
+  "confidence": 0.68
+ }
+}

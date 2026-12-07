@@ -144,3 +144,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/video-game-console-1990s.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:15 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): PC Engine GT (PC Engine GT (1990) is a real handheld, but the answer string is a concatenation of PC Engine GT, TurboExpress and PC Engine LT, which are regional names and variants of one handheld. It is a prose fragment as written, and the canonical entry would be TurboExpress.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): R-Zone, Tandy Video Information System, Barcode Battler.
+- Folded into an existing answer as an alias (3): Sega Genesis Nomad -> Sega Nomad, Neo Geo -> Neo Geo AES, Super Famicom/Super NES -> Super Nintendo Entertainment System.
+- Rejected to design/inbox-rejected/video-game-console-1990s.md: 16.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:44 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): PC Engine GT.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/video-game-console-1990s.md: 7.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,417 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## design-principle · Name a software design principle
+- A violation of DRY is WET · ×1
+- ACID · ×1
+- ASD · ×1
+- ATDD · ×1
+- Abstraction · ×1
+- Abstraction principle · ×1
+- Acceptance test-driven development · ×1
+- Actions CI/CD and automation · ×1
+- Active-Admin-driven development · ×1
+- Activity · ×1
+- Adaptive software development · ×1
+- Agent-oriented programming · ×1
+- Agile Unified Process · ×1
+- Agile software development · ×1
+- Agile software development Lean software development · ×1
+- All Features · ×1
+- An argument of the method · ×1
+- Anti-pattern · ×1
+- Any direct properties/fields of the object · ×1
+- Any object created within the method · ×1
+- Apply Curly's Law · ×1
+- Apply the Law of Demeter · ×1
+- Apply the Rule of three · ×1
+- Artificial intelligence · ×1
+- Aspect-oriented · ×1
+- Aspect-oriented programming · ×1
+- Avoid Premature Optimization · ×1
+- BDD · ×1
+- Backward compatibility · ×1
+- Be Orthogonal · ×1
+- Be careful with the code metric "duplicated lines · ×1
+- Be the maintainer · ×1
+- Behavior-driven development · ×1
+- Big ball of mud · ×1
+- Black box · ×1
+- Booch method · ×1
+- Boy-Scout Rule · ×1
+- Branches · ×1
+- Brooke's law · ×1
+- Brooks's law in Wikipedia · ×1
+- Bug-driven development · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build automation · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- By hiding implementation details · ×1
+- C# · ×1
+- C++ · ×1
+- CAP theorem · ×1
+- CCO · ×1
+- CD · ×1
+- CI · ×1
+- CI/CD · ×1
+- CMMI · ×1
+- Category · ×1
+- Category Commons · ×1
+- Category:Programming principles · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Cleanroom · ×1
+- Code For The Maintainer · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code reuse · ×1
+- Codespaces Cloud development environments · ×1
+- Coding conventions · ×1
+- Cohesion · ×1
+- Command Query Separation by Martin Fowler · ×1
+- Command Query Separation in Wikipedia · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compatibility · ×1
+- Compatibility Backward compatibility · ×1
+- Compatibility layer · ×1
+- Compatibility mode · ×1
+- Compiler · ×1
+- Component-based software engineering · ×1
+- Computer engineering · ×1
+- Computer programming · ×1
+- Computer science · ×1
+- Concepts · ×1
+- Configuration management · ×1
+- Configuration-driven development · ×1
+- Construction · ×1
+- Constructionist design methodology · ×1
+- Continuous test-driven development · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Coupling · ×1
+- Coupling And Cohesion · ×1
+- Cowboy coding · ×1
+- Curly's Law · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DAD · ×1
+- DDD · ×1
+- DSDM · ×1
+- Data model · ×1
+- Data modeling · ×1
+- Data-driven development · ×1
+- Data-oriented design · ×1
+- Davis 201 Principles of Software Development [ 12 ] · ×1
+- Debugger · ×1
+- Debugging · ×1
+- Decrease coupling to hide more implementation details · ×1
+- Defensive programming · ×1
+- Dependecy inversion principle · ×1
+- Deployment · ×1
+- Deployment management · ×1
+- Design pattern · ×1
+- Design-driven development · ×1
+- Deutsch limit · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Developmental · ×1
+- Do The Simplest Thing That Could Possibly Work · ×1
+- Do not share my personal information · ×1
+- Do what I mean · ×1
+- Documentation · ×1
+- Domain-driven design · ×1
+- Don't Make Me Think · ×1
+- Don't make me think · ×1
+- Donald E. Knuth · ×1
+- Donald Knuth · ×1
+- Don’t expose member data in public · ×1
+- Dynamic systems development method · ×1
+- ER model · ×1
+- EUP · ×1
+- Each program should do one thing and do it well · ×1
+- Edsger W. Dijkstra · ×1
+- Egoless programming · ×1
+- Electrical and electronics engineering · ×1
+- Empirical software engineering · ×1
+- Encapsulate What Changes · ×1
+- Encapsulate What Varies · ×1
+- Encapsulate the Concept that Varies · ×1
+- Encapsulate the concept that varies behind an API · ×1
+- Engineering · ×1
+- Enterprise architecture · ×1
+- Enterprises · ×1
+- Essential analysis · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Executable UML · ×1
+- Experimental software engineering · ×1
+- Explore Trending repos · ×1
+- Extreme programming · ×1
+- FDD · ×1
+- Fail-fast system · ×1
+- Favor Composition Over Inheritance · ×1
+- Feature-driven development · ×1
+- Financial services · ×1
+- Fork 198 · ×1
+- Formal methods · ×1
+- Forward compatibility · ×1
+- Function model · ×1
+- Functional programming · ×1
+- Functional specification · ×1
+- GRASP · ×1
+- GUI builder · ×1
+- General Responsibility Assignment Software Patterns · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Healthcare · ×1
+- Hide Implementation Details · ×1
+- Hierarchical object-oriented design · ×1
+- ICONIX · ×1
+- IDE · ×1
+- IDEF · ×1
+- IEEE standards · ×1
+- IID · ×1
+- IREB · ×1
+- ISO/IEC standards · ×1
+- ITIL · ×1
+- If it ain't broke · ×1
+- Implement each method as either a query or a command · ×1
+- Increased difficulty in understanding modules · ×1
+- Incremental · ×1
+- Incremental model · ×1
+- Information model · ×1
+- Information science · ×1
+- Infrastructure as code · ×1
+- Inheritance · ×1
+- Insights · ×1
+- Integrations · ×1
+- Introduction to Programming Principles · ×1
+- Inversion of Control in Wikipedia · ×1
+- Issues 9 · ×1
+- It is unknown upfront where the bottlenecks will be · ×1
+- It might reveal too much implementation details · ×1
+- It usually tightens coupling · ×1
+- Iterative and incremental development · ×1
+- Iterative model · ×1
+- Java Design Patterns · ×1
+- JavaScript · ×1
+- Jevon's Paradox · ×1
+- Keep things DRY · ×1
+- Law of conservation of complexity · ×1
+- Lean software development · ×1
+- Lehman's laws of software evolution · ×1
+- Less coupling between classes · ×1
+- Lightweight methodology · ×1
+- Lightweight methodology Adaptive software development · ×1
+- Linus's Law · ×1
+- Linus's law in Wikipedia · ×1
+- Literate programming · ×1
+- Local-first software · ×1
+- Logic programming · ×1
+- Loose coupling · ×1
+- MDE · ×1
+- MSF · ×1
+- Maintenance · ×1
+- Make It Work Make It Right Make It Fast · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Maximise Cohesion · ×1
+- Metamodeling · ×1
+- Methodologies · ×1
+- Minimalism · ×1
+- Minimise Coupling · ×1
+- Minimize accessibility of classes and members · ×1
+- Mob programming · ×1
+- Model-based system engineering · ×1
+- Model-driven engineering · ×1
+- Modeling language · ×1
+- Modular programming · ×1
+- Moore's Law · ×1
+- Murphy's Law · ×1
+- Murphy's law in Wikipedia · ×1
+- Ninety–ninety rule · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OMG · ×1
+- Object model · ×1
+- Object orientation · ×1
+- Object-oriented programming · ×1
+- Offensive programming · ×1
+- Once And Only Once · ×1
+- Ontology · ×1
+- Opportunistic Refactoring · ×1
+- Orientations · ×1
+- Outline of computer engineering · ×1
+- Outline of computer programming · ×1
+- Outline of computer science · ×1
+- Outline of computers · ×1
+- Outline of software development · ×1
+- Outline of software engineering · ×1
+- Outline of web design and web development · ×1
+- PMBOK · ×1
+- PP · ×1
+- PSP · ×1
+- Pair programming · ×1
+- Pareto principle · ×1
+- Parkinson's law · ×1
+- Part of a series on · ×1
+- Partners · ×1
+- Patterns · ×1
+- Possibly separate the varying concept into its own module · ×1
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP · ×1
+- Premature Optimization · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Principles · ×1
+- Pristine Sources · ×1
+- Procedural programming · ×1
+- Processes · ×1
+- Profiler · ×1
+- Program optimization · ×1
+- Programming languages · ×1
+- Programming languages C · ×1
+- Programming paradigm · ×1
+- Project management · ×1
+- Projects · ×1
+- Prototype model · ×1
+- Prototyping · ×1
+- Pull requests · ×1
+- Pull requests 2 · ×1
+- Quality assurance · ×1
+- RAD · ×1
+- README.md · ×1
+- RUP · ×1
+- Rapid application development · ×1
+- Rational Unified Process · ×1
+- Reactive programming · ×1
+- Readme-driven development · ×1
+- Related fields · ×1
+- Release automation · ×1
+- Release early · ×1
+- Report repository · ×1
+- Requirements · ×1
+- Requirements engineering · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Risk management · ×1
+- Robustness Principle in Wikipedia · ×1
+- Round-trip engineering · ×1
+- Rubber duck debugging · ×1
+- Rule of three · ×1
+- SBE · ×1
+- SDLC · ×1
+- SEMAT · ×1
+- SPICE · ×1
+- SWEBOK · ×1
+- Search-based software engineering · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Separation of mechanism and policy · ×1
+- Service orientation · ×1
+- Simplicity is the ultimate sophistication · ×1
+- Single version of the truth · ×1
+- Site reliability engineering · ×1
+- Skip to content · ×1
+- Skip to main content · ×1
+- Small and medium teams · ×1
+- Snippets · ×1
+- Social software engineering · ×1
+- Software · ×1
+- Software archaeology · ×1
+- Software architecture · ×1
+- Software configuration management · ×1
+- Software deployment · ×1
+- Software design · ×1
+- Software development · ×1
+- Software development methodology · ×1
+- Software development process · ×1
+- Software development process/methodology · ×1
+- Software engineering · ×1
+- Software incompatibility · ×1
+- Software maintenance · ×1
+- Software quality · ×1
+- Software quality assurance · ×1
+- Software review · ×1
+- Software system · ×1
+- Software testing · ×1
+- Software verification and validation · ×1
+- Specification by example · ×1
+- Spiral model · ×1
+- Stand-up · ×1
+- Star 393 · ×1
+- Startups · ×1
+- Steve Krug · ×1
+- Structured analysis · ×1
+- Structured analysis Essential analysis · ×1
+- Structured systems analysis and design method · ×1
+- Support Customer support · ×1
+- Systems analysis · ×1
+- Systems engineering · ×1
+- Systems model · ×1
+- TDD · ×1
+- TSP · ×1
+- Test for LSP · ×1
+- Test-driven development · ×1
+- Test-driven development Acceptance test-driven development · ×1
+- The Art of Computer Programming · ×1
+- The Cathedral and the Bazaar · ×1
+- The Law of Demeter Is Not A Dot Counting Exercise · ×1
+- The Noble Art of Maintenance Programming · ×1
+- The Open Closed Principle · ×1
+- The Philosophy of Computer Science [ 14 ] · ×1
+- The Philosophy of Software Design [ 15 ] · ×1
+- The Power of 10 · ×1
+- The Rule of One or Curly’s Law · ×1
+- The Yo-yo problem · ×1
+- The object itself · ×1
+- There's more than one way to do it · ×1
+- This list may not reflect recent changes · ×1
+- To decouple the execution of a task from implementation · ×1
+- To focus a module on the task it is designed for · ×1
+- To minimize required modifications when a change occurs · ×1
+- To prevent side effects when replacing a module · ×1
+- Tolerant Reader · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- UML · ×1
+- UML modeling · ×1
+- UP · ×1
+- USL · ×1
+- Unified Process · ×1
+- Unified Process Rational Unified Process · ×1
+- Use automation to avoid drudgery · ×1
+- Use the Principle of Least Astonishment · ×1
+- User experience · ×1
+- User-Driven Development · ×1
+- User-centered design · ×1
+- Using Dependency Injection · ×1
+- Using Factory pattern · ×1
+- Using Service Locator pattern · ×1
+- Using Strategy pattern · ×1
+- Using Template Method pattern · ×1
+- Using contextualized lookup · ×1
+- Value-driven design · ×1
+- View all files · ×1
+- View model · ×1
+- WET · ×1
+- Waterfall · ×1
+- Waterfall model · ×1
+- Where's the Theory for Software Engineering? [ 16 ] · ×1
+- Why GitHub · ×1
+- XP · ×1
+- Yo-yo problem · ×1
+- You’re NOT gonna need it! · ×1
+- Zen of Python · ×1
+- programming-principles repository by Lars Kappert · ×1
+- shortTitle · ×1

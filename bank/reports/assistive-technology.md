@@ -195,6 +195,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/assistive-technology.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (35): IBM ViaVoice, Mercator, Balabolka, Claro ScreenRuler, ClaroRead, ClickHear Mobile, ClickHear, ColorADD, Leitor de Telas, LookOut, PC-Talker, PCVoz, Penfriend, PECS, Read&Write, Read:OutLoud, ReadHear, ReadPlease, Rear Window Captioning System, SUSE-Blinux, TDD, TextAloud, VoiceView, WinVision, WordQ+SpeakQ, Write:OnLine, environmental control unit, yRead, 95Reader, Enable Reader Professional Speech System, Enhanced PC Talking Program, Pocket Hal, Simply Talker, Smart Hal, Ultra Hal TTS Reader from Zabaware.
+- Folded into an existing answer as an alias (1): ChromeVox Classic -> ChromeVox.
+- Rejected to design/inbox-rejected/assistive-technology.md: 12.
+- Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:16 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (17): Audio description, Closed captioning, Envision, Hearing aid, Induction loop, Talking ATM, Telecommunications Relay Service, Video relay service, Video remote interpreting, Dolphin ScreenReader, JORDY, Linux Screen Reader, Mercator/UltraSonix, Screen Access for All, Talks & Zooms, Thunder ScreenReader, espeakup.
+- Folded into an existing answer as an alias (1): Microsoft Narrator -> Narrator.
+- Rejected to design/inbox-rejected/assistive-technology.md: 29.
+- Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## assistive-technology
 _Name an assistive or accessibility technology_
 

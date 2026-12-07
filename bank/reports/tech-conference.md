@@ -679,3 +679,28 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (163): Hack in the Box, CanSecWest, ToorCon, REcon, Nullcon, OffensiveCon, TROOPERS, INFILTRATE, EuroPython, RustConf, GopherCon, JSConf, Strange Loop, QCon, DjangoCon, RubyConf, RailsConf, PyData, Akademy, BSDCan, EuroBSDCon, FOSS4G, Kernel Recipes, EuroRust, FOSSASIA Summit, Oracle OpenWorld, Adobe MAX, Google Cloud Next, Red Hat Summit, Meta Connect, OpenAI DevDay, Snowflake Summit, Data + AI Summit, Dell Technologies World, HPE Discover, GitHub Universe, Samsung Developer Conference, Snapdragon Summit, Intel Innovation, PAX, Embedded World, Gamescom Asia, MWC Shanghai, CES Asia, OCP Global Summit, Flash Memory Summit, RISC-V Summit, SEMICON West, Arm TechCon, Hot Interconnects, Embedded Systems Conference, DevOpsDays, BarCamp, Hack the North, TreeHacks, PennApps, Hackaday Supercon, OpenInfra Summit, Vintage Computer Festival, Agile Conference, PC Expo, Gnomedex, Hackers Conference, Trenton Computer Festival, Ubuntu Developer Summit, ZeroNights, Hardwear.io, WordCamp, CppCon, Storage Developer Conference, AppleFest, DECUS Symposium, BARGE, Superhighway Summit, OMR Festival, ICORES, Japan Amusement Expo, Ludicious, Game Design Expo, SXSW V2V, XOXO, EuroS&P, TENCON, WASPAA, WoLLIC, React Conf, NodeConf, Atlassian Team, Autodesk University, Slush, Hot Chips, Microprocessor Forum, Global Game Jam, Open Hardware Summit, Spring Joint Computer Conference, Internet World, ALGO, ASWEC, Beyond HOPE, BlueHat, BruCON, CC, CactusCon, CarolinaCon, POST, WINE, CypherCon, DevSecCon, DeepSec, DoD Cyber Crime Conference, Diana Initiative, European Computer Science Summit, European Conference on Computational Biology, Fast Software Encryption Workshop, Fri3d Camp, IEEE Global Communications Conference (GLOBECOM), GreHack, GrrCon, HOU.SEC.CON, HackMiami, Hackers 2 Hackers Conference, Hackers at Large, Hackfest, Hack In Paris, Hackito Ergo Sum, ICISSP, INFOWARCON, IP EXPO Europe, IndoCrypt, BigComp, DLT, ICPADS, RP, KernelCon, Kiwicon, LayerOne, LeHack, MECO, MENA ICT Forum, NorthSec, Notacon, Nuit du Hack, ROOTCON, RuhrSec, RuleML Symposium, SOURCE Conference, SSTIC, Selected Areas in Cryptography, ShellCon, SkyDogCon, Software Engineering for Adaptive and Self-Managing Systems, SXSW London, Swiss Cyber Storm, HOTI, TPHOLs, The Hackers Conference, Virus Bulletin, WABI, WADS, WAE, WAOA, CHES, ZUM.
+- Folded into an existing answer as an alias (5): ACM International Conference on Design of Communication -> SIGDOC, ACM SIGCOMM Conference -> SIGCOMM, ACM SIGIR Conference -> SIGIR, ACM SIGMOD Conference -> SIGMOD, WDAG -> International Symposium on Distributed Computing.
+- Rejected to design/inbox-rejected/tech-conference.md: 0.
+- Left for you in the Inbox: 25 (22 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): SWAT and WADS (Wikipedia entry is a combined fragment of two separate conference series (SWAT and WADS), not a single named event; should be listed separately rather than as this joined string.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): PGConf, Teknofest, SAScon, Gamers' Day, Gamercom, Startup Weekend, VidCon, electronica, Hannover Messe, Galactic Hacker Party, ISCAS, Blackhoodie, IDSECCONF, SHIFT Business Festival.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tech-conference.md: 1.
+- Left for you in the Inbox: 18 (15 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Unite (No source; only a disambiguation page. Unity's Unite is a real developer conference, but the bare name 'Unite' is ambiguous and unsupported by evidence, so I cannot confirm it as listed.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): NATO Software Engineering Conferences, SECCON, CCSC, Mediterranean Conference on Embedded Computing, SWAT and WADS, Open Source Day, Cop CON, IEEE WIFS, Junction, Wild West Hackin' Fest.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tech-conference.md: 1.
+- Left for you in the Inbox: 13 (10 unsure, 3 titles to name, 0 clash with a tiered name).

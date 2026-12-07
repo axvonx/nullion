@@ -1,0 +1,4452 @@
+{
+ "it-outage": {
+  "+ jobj.items[x].headline +": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "' + jobj.items[x].headline + '"
+   }
+  ],
+  "+ jobj.items[x].kickername +": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "' + jobj.items[x].kickername + '"
+   }
+  ],
+  "+a.location+' '+a.value+\" \"+getAPILabel": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "'+a.location+' '+a.value+\" \"+getAPILabel"
+   }
+  ],
+  "- pts chevron_right": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "- pts chevron_right"
+   }
+  ],
+  "100,000 malicious endpoints": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "100,000 malicious endpoints"
+   }
+  ],
+  "17,000 passengers on international flights": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "17,000 passengers on international flights"
+   }
+  ],
+  "32-bit": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32-bit"
+   }
+  ],
+  "76% of Biggest Creators Stay on Top": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "76% of Biggest Creators Stay on Top"
+   }
+  ],
+  "A/B Test Calculator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A/B Test Calculator"
+   }
+  ],
+  "A2LL": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A2LL"
+   }
+  ],
+  "AI": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI"
+   }
+  ],
+  "AI Custom Research": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI Custom Research"
+   }
+  ],
+  "AMP Validator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMP Validator"
+   }
+  ],
+  "AT&T": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AT&T"
+   }
+  ],
+  "AWS": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AWS"
+   }
+  ],
+  "About": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   }
+  ],
+  "About G2": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About G2"
+   }
+  ],
+  "About Us": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Us"
+   },
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Us"
+   }
+  ],
+  "Academy": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Academy"
+   }
+  ],
+  "Add your product/service": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Add your product/service"
+   }
+  ],
+  "Advertising Disclosure": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Advertising Disclosure"
+   }
+  ],
+  "Airbus A350": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Airbus A350"
+   }
+  ],
+  "All currencies": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All currencies"
+   }
+  ],
+  "Android": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Android"
+   }
+  ],
+  "Apple": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apple"
+   }
+  ],
+  "Ariane 4": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ariane 4"
+   }
+  ],
+  "Ariane 5": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ariane 5"
+   }
+  ],
+  "Ariane flight V88": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ariane flight V88"
+   }
+  ],
+  "Asean+": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Asean+"
+   }
+  ],
+  "Athletics": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Athletics"
+   }
+  ],
+  "Atomy Malaysia marks 10 years as Carnival draws large crowds": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Atomy Malaysia marks 10 years as Carnival draws large crowds"
+   }
+  ],
+  "Audio": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Audio"
+   }
+  ],
+  "Bad Reviews": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bad Reviews"
+   }
+  ],
+  "Badminton": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Badminton"
+   }
+  ],
+  "Bank of Queensland": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bank of Queensland"
+   }
+  ],
+  "Become a partner": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Become a partner"
+   }
+  ],
+  "Becton Dickinson": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Becton Dickinson"
+   }
+  ],
+  "Beresheet": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Beresheet"
+   }
+  ],
+  "Big Data": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Big Data"
+   }
+  ],
+  "Biggest IT outages in history at a glance": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Biggest IT outages in history at a glance"
+   }
+  ],
+  "Billing Info": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Billing Info"
+   }
+  ],
+  "Blog": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   },
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   }
+  ],
+  "Boeing 737 Next Generation": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Boeing 737 Next Generation"
+   }
+  ],
+  "Boeing 787 Dreamliner": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Boeing 787 Dreamliner"
+   }
+  ],
+  "Bombardier CRJ-200": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bombardier CRJ-200"
+   }
+  ],
+  "Bonus": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bonus"
+   }
+  ],
+  "Book my briefing": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Book my briefing"
+   }
+  ],
+  "Bookmark": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bookmark"
+   }
+  ],
+  "Bookmarks": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bookmarks"
+   }
+  ],
+  "Brevo": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brevo"
+   }
+  ],
+  "British Post Office scandal": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "British Post Office scandal"
+   }
+  ],
+  "Bubble Bobble Revolution": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bubble Bobble Revolution"
+   }
+  ],
+  "Build Your Brand Website": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build Your Brand Website"
+   }
+  ],
+  "Bursa Overview": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bursa Overview"
+   }
+  ],
+  "Business": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Business"
+   }
+  ],
+  "Business News": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Business News"
+   }
+  ],
+  "Buyer Intent": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Buyer Intent"
+   }
+  ],
+  "CBS News": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CBS News"
+   }
+  ],
+  "CD": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CD"
+   }
+  ],
+  "CMO": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CMO"
+   }
+  ],
+  "CRM": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CRM"
+   }
+  ],
+  "CRO": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CRO"
+   }
+  ],
+  "Can You Work as a Freelancer With Just Free Software?": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Can You Work as a Freelancer With Just Free Software?"
+   }
+  ],
+  "Canada Revenue Agency": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Canada Revenue Agency"
+   }
+  ],
+  "CardX": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CardX"
+   }
+  ],
+  "CareFusion": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CareFusion"
+   }
+  ],
+  "Careers": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Careers"
+   },
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Careers"
+   }
+  ],
+  "Category:Computer security exploits": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Category:Computer security exploits"
+   }
+  ],
+  "Cause": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cause"
+   }
+  ],
+  "Change Password": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Change Password"
+   }
+  ],
+  "Cheat Sheets": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cheat Sheets"
+   }
+  ],
+  "Chinook": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chinook"
+   }
+  ],
+  "Classifieds": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Classifieds"
+   }
+  ],
+  "Cloud": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cloud"
+   }
+  ],
+  "Collins Aerospace": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Collins Aerospace"
+   }
+  ],
+  "Columnists": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Columnists"
+   }
+  ],
+  "Community Guidelines": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community Guidelines"
+   }
+  ],
+  "Community Sports": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community Sports"
+   }
+  ],
+  "Compress PNG/JPG": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compress PNG/JPG"
+   }
+  ],
+  "Computer Weekly": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Computer Weekly"
+   }
+  ],
+  "Conner Forrest": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Conner Forrest"
+   }
+  ],
+  "Contact Sales": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contact Sales"
+   }
+  ],
+  "Contact Support": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contact Support"
+   }
+  ],
+  "Content Marketing Subscription": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Content Marketing Subscription"
+   }
+  ],
+  "Content Usage Guidelines": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Content Usage Guidelines"
+   }
+  ],
+  "Cookie Policy": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cookie Policy"
+   }
+  ],
+  "Cookie Preferences": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cookie Preferences"
+   }
+  ],
+  "Copyright Complaint Policy": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copyright Complaint Policy"
+   }
+  ],
+  "Corrupted Blood incident": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Corrupted Blood incident"
+   }
+  ],
+  "Cost Breakdown by Error Type": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cost Breakdown by Error Type"
+   }
+  ],
+  "Coupons 99+ Website Builders Wix": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coupons 99+ Website Builders Wix"
+   }
+  ],
+  "Credit Card Processing": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Credit Card Processing"
+   }
+  ],
+  "Credit Card Processing Paysafe": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Credit Card Processing Paysafe"
+   }
+  ],
+  "CryoSat-1": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CryoSat-1"
+   }
+  ],
+  "Customer Marketing": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer Marketing"
+   }
+  ],
+  "Customer Stories": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer Stories"
+   }
+  ],
+  "DMCA Policy": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DMCA Policy"
+   }
+  ],
+  "Data Center Knowledge": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Center Knowledge"
+   }
+  ],
+  "Data Solutions": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Solutions"
+   }
+  ],
+  "Debian": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debian"
+   }
+  ],
+  "Demand Generation": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Demand Generation"
+   }
+  ],
+  "Department of Environment": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Department of Environment"
+   }
+  ],
+  "Deutsch": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deutsch"
+   }
+  ],
+  "Dharan barracks": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dharan barracks"
+   }
+  ],
+  "Digital Agency": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Digital Agency"
+   }
+  ],
+  "Disclosure": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Disclosure"
+   }
+  ],
+  "Dividends": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dividends"
+   }
+  ],
+  "Do Not Sell My Data": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do Not Sell My Data"
+   }
+  ],
+  "Do Not Sell My Information": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do Not Sell My Information"
+   }
+  ],
+  "Domain Expiration Checker": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Domain Expiration Checker"
+   }
+  ],
+  "Download now!": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download now!"
+   }
+  ],
+  "Dummy Image Generator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dummy Image Generator"
+   }
+  ],
+  "ESG": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ESG"
+   }
+  ],
+  "Eating Out": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Eating Out"
+   }
+  ],
+  "Editorial Policy": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Editorial Policy"
+   }
+  ],
+  "Education": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Education"
+   }
+  ],
+  "Education News": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Education News"
+   }
+  ],
+  "Edwards Air Force Base": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edwards Air Force Base"
+   }
+  ],
+  "Entertainment & Style": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Entertainment & Style"
+   }
+  ],
+  "Environment": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Environment"
+   }
+  ],
+  "Español": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Español"
+   }
+  ],
+  "Ether": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ether"
+   }
+  ],
+  "European Space Agency": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "European Space Agency"
+   }
+  ],
+  "Eve Online": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Eve Online"
+   }
+  ],
+  "Events": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Events"
+   },
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Events"
+   }
+  ],
+  "Exchange Rates": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Exchange Rates"
+   }
+  ],
+  "F-22 Raptors": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F-22 Raptors"
+   }
+  ],
+  "FAQs": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FAQs"
+   }
+  ],
+  "Facebook facebook": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Facebook facebook"
+   }
+  ],
+  "Favicon Generator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Favicon Generator"
+   }
+  ],
+  "Financial Results": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Financial Results"
+   }
+  ],
+  "Focus": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Focus"
+   }
+  ],
+  "Food": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Food"
+   }
+  ],
+  "Food Food News": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Food Food News"
+   }
+  ],
+  "Food News": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Food News"
+   }
+  ],
+  "Food for Thought": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Food for Thought"
+   }
+  ],
+  "Football": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Football"
+   }
+  ],
+  "For You": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "For You"
+   }
+  ],
+  "Forbes": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forbes"
+   }
+  ],
+  "Forums": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forums"
+   }
+  ],
+  "Français": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Français"
+   }
+  ],
+  "Free QR Code Generator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free QR Code Generator"
+   }
+  ],
+  "G2 Advertising": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 Advertising"
+   }
+  ],
+  "G2 MCP": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 MCP"
+   }
+  ],
+  "G2 Scoring Methodologies": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 Scoring Methodologies"
+   }
+  ],
+  "G2 Tea newsletter": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 Tea newsletter"
+   }
+  ],
+  "G2 University": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 University"
+   }
+  ],
+  "G2 for Emerging Brands": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 for Emerging Brands"
+   }
+  ],
+  "G2 for Enterprise": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 for Enterprise"
+   }
+  ],
+  "G2 for Marketing": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 for Marketing"
+   }
+  ],
+  "G2 for Sales": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 for Sales"
+   }
+  ],
+  "G2 for Services": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "G2 for Services"
+   }
+  ],
+  "Gemini 4": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gemini 4"
+   }
+  ],
+  "Gemini 5": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gemini 5"
+   }
+  ],
+  "GetResponse": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GetResponse"
+   }
+  ],
+  "Global Tech Outages": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Global Tech Outages"
+   }
+  ],
+  "Go Premium": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Go Premium"
+   }
+  ],
+  "Golf": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Golf"
+   }
+  ],
+  "Google": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google"
+   }
+  ],
+  "Guitar Hero II": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guitar Hero II"
+   }
+  ],
+  "Gzip Compression": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gzip Compression"
+   }
+  ],
+  "Hacker News": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacker News"
+   }
+  ],
+  "Harshita Tewari": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Harshita Tewari"
+   }
+  ],
+  "Health & Family": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Health & Family"
+   }
+  ],
+  "Heartbleed": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Heartbleed"
+   }
+  ],
+  "Hickam AFB": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hickam AFB"
+   }
+  ],
+  "Hitomi": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hitomi"
+   }
+  ],
+  "Hockey": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hockey"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "HostArmada": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HostArmada"
+   }
+  ],
+  "Hostinger": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hostinger"
+   }
+  ],
+  "Hostinger Website Builder": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hostinger Website Builder"
+   }
+  ],
+  "House of Lords": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "House of Lords"
+   }
+  ],
+  "How AI Is Judging You": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How AI Is Judging You"
+   }
+  ],
+  "Hrvatski": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hrvatski"
+   }
+  ],
+  "I Reviewed G2's 7 Best Patch Management Software": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I Reviewed G2's 7 Best Patch Management Software"
+   }
+  ],
+  "I mpact": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "I mpact"
+   }
+  ],
+  "IONOS": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IONOS"
+   }
+  ],
+  "IONOS Website Builder": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IONOS Website Builder"
+   }
+  ],
+  "IPO": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IPO"
+   }
+  ],
+  "Impact": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Impact"
+   }
+  ],
+  "In Other Media": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "In Other Media"
+   }
+  ],
+  "Indonesia": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Indonesia"
+   }
+  ],
+  "Industry Insights": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Industry Insights"
+   }
+  ],
+  "Insight": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insight"
+   }
+  ],
+  "InterServer": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "InterServer"
+   }
+  ],
+  "International Date Line": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "International Date Line"
+   }
+  ],
+  "Investor Relations": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Investor Relations"
+   }
+  ],
+  "Iraqi Al-Husayn missile": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Iraqi Al-Husayn missile"
+   }
+  ],
+  "Italiano": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Italiano"
+   }
+  ],
+  "JS & CSS Minifier": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JS & CSS Minifier"
+   }
+  ],
+  "Jennifer Gregory": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Jennifer Gregory"
+   }
+  ],
+  "Jet Set Willy": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Jet Set Willy"
+   }
+  ],
+  "Jira": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Jira"
+   }
+  ],
+  "Job Opportunities": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Job Opportunities"
+   }
+  ],
+  "Kadena Air Base": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kadena Air Base"
+   }
+  ],
+  "Kentik": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kentik"
+   }
+  ],
+  "Knight Capital Group": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Knight Capital Group"
+   }
+  ],
+  "Kuali": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kuali"
+   }
+  ],
+  "Landing Page Creators": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Landing Page Creators"
+   }
+  ],
+  "Landing Page Creators Wix": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Landing Page Creators Wix"
+   }
+  ],
+  "Latest": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Latest"
+   }
+  ],
+  "Leaders Merchant Services": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Leaders Merchant Services"
+   }
+  ],
+  "Legal": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legal"
+   }
+  ],
+  "Legal Terms": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legal Terms"
+   }
+  ],
+  "Let me help": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Let me help"
+   }
+  ],
+  "Letters": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Letters"
+   }
+  ],
+  "Lifestyle": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lifestyle"
+   }
+  ],
+  "Lifestyle Entertainment & Style": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lifestyle Entertainment & Style"
+   }
+  ],
+  "Lime": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lime"
+   }
+  ],
+  "Load more": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Load more"
+   }
+  ],
+  "Local Business": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Local Business"
+   }
+  ],
+  "Lockheed YF-22": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lockheed YF-22"
+   }
+  ],
+  "Log Out": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Log Out"
+   }
+  ],
+  "Login In Now": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Login In Now"
+   }
+  ],
+  "London Ambulance Service § Innovation": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "London Ambulance Service § Innovation"
+   }
+  ],
+  "Lorem Ipsum Generator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lorem Ipsum Generator"
+   }
+  ],
+  "Magyar": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Magyar"
+   }
+  ],
+  "Manage For You": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manage For You"
+   }
+  ],
+  "Manage Logins": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manage Logins"
+   }
+  ],
+  "Manual of Style for standalone lists": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manual of Style for standalone lists"
+   }
+  ],
+  "Market Intelligence": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Market Intelligence"
+   }
+  ],
+  "Market Movers": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Market Movers"
+   }
+  ],
+  "Market Watch": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Market Watch"
+   }
+  ],
+  "Market Watch Bursa Overview": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Market Watch Bursa Overview"
+   }
+  ],
+  "Markets": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Markets"
+   }
+  ],
+  "Mars Climate Orbiter": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mars Climate Orbiter"
+   }
+  ],
+  "Mars Global Surveyor": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mars Global Surveyor"
+   }
+  ],
+  "Mars Pathfinder": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mars Pathfinder"
+   }
+  ],
+  "Mars Polar Lander": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mars Polar Lander"
+   }
+  ],
+  "Medtronic": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Medtronic"
+   }
+  ],
+  "Methodology": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Methodology"
+   }
+  ],
+  "Metro": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Metro"
+   }
+  ],
+  "Metro Metro News": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Metro Metro News"
+   }
+  ],
+  "Metro News": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Metro News"
+   }
+  ],
+  "Minus World": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Minus World"
+   }
+  ],
+  "MissingNo": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MissingNo"
+   }
+  ],
+  "More Classifieds": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "More Classifieds"
+   }
+  ],
+  "More Stories": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "More Stories"
+   }
+  ],
+  "Motorsport": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Motorsport"
+   }
+  ],
+  "Multidata Systems International": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multidata Systems International"
+   }
+  ],
+  "Multiple URL Opener": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiple URL Opener"
+   }
+  ],
+  "My Portfolio": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "My Portfolio"
+   }
+  ],
+  "My screen resolution": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "My screen resolution"
+   }
+  ],
+  "NASA": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NASA"
+   }
+  ],
+  "Nation": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nation"
+   }
+  ],
+  "Nederlands": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nederlands"
+   }
+  ],
+  "News": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "News"
+   }
+  ],
+  "News & Insights": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "News & Insights"
+   }
+  ],
+  "News Latest": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "News Latest"
+   }
+  ],
+  "Newsstand": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Newsstand"
+   }
+  ],
+  "Nintendo DS": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nintendo DS"
+   }
+  ],
+  "Norsk bokmål": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Norsk bokmål"
+   }
+  ],
+  "Northeast blackout of 2003": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Northeast blackout of 2003"
+   }
+  ],
+  "OpenSSL": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenSSL"
+   }
+  ],
+  "Operational tools My screen resolution": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operational tools My screen resolution"
+   }
+  ],
+  "Opinion": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Opinion"
+   }
+  ],
+  "Opinion Columnists": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Opinion Columnists"
+   }
+  ],
+  "Other Sports": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other Sports"
+   }
+  ],
+  "Our Rate Card": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Our Rate Card"
+   }
+  ],
+  "Our Writers Meet the people behind the words": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Our Writers Meet the people behind the words"
+   }
+  ],
+  "Pac-Man": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pac-Man"
+   }
+  ],
+  "Package & Pricing": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Package & Pricing"
+   }
+  ],
+  "PaymentCloud": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PaymentCloud"
+   }
+  ],
+  "Payroll": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Payroll"
+   }
+  ],
+  "Paysafe": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Paysafe"
+   }
+  ],
+  "People & Living": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "People & Living"
+   }
+  ],
+  "Performance tools Gzip Compression": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Performance tools Gzip Compression"
+   }
+  ],
+  "Phobos 1": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Phobos 1"
+   }
+  ],
+  "Phobos program": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Phobos program"
+   }
+  ],
+  "Photos": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Photos"
+   },
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Photos"
+   }
+  ],
+  "Pinterest pinterest": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pinterest pinterest"
+   }
+  ],
+  "PlayStation 2": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PlayStation 2"
+   }
+  ],
+  "PlayStation Underground": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PlayStation Underground"
+   }
+  ],
+  "Pokémon": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pokémon"
+   }
+  ],
+  "Pokémon Red and Blue": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pokémon Red and Blue"
+   }
+  ],
+  "Polski": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Polski"
+   }
+  ],
+  "Popular tools": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Popular tools"
+   }
+  ],
+  "Popular tools Compress PNG/JPG": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Popular tools Compress PNG/JPG"
+   }
+  ],
+  "Portfolio Website": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Portfolio Website"
+   }
+  ],
+  "Português": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Português"
+   }
+  ],
+  "Preksha Buttan": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Preksha Buttan"
+   }
+  ],
+  "Press": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Press"
+   }
+  ],
+  "Privacy Statement": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy Statement"
+   }
+  ],
+  "Product Marketing": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Product Marketing"
+   }
+  ],
+  "Profile": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Profile"
+   }
+  ],
+  "Project Management": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Project Management"
+   }
+  ],
+  "Project Management Software": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Project Management Software"
+   }
+  ],
+  "Project Management Software monday.com": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Project Management Software monday.com"
+   }
+  ],
+  "Prompt Engineering": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Prompt Engineering"
+   }
+  ],
+  "RSS Feeds": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RSS Feeds"
+   }
+  ],
+  "RSS rss": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RSS rss"
+   }
+  ],
+  "Redirect Checker": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Redirect Checker"
+   }
+  ],
+  "Remote Support": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Remote Support"
+   }
+  ],
+  "Report a mistake": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Report a mistake"
+   }
+  ],
+  "Resource Library": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resource Library"
+   }
+  ],
+  "Responsive Checker": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Responsive Checker"
+   }
+  ],
+  "Revenue/Marketing Operations": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Revenue/Marketing Operations"
+   }
+  ],
+  "Reviews": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reviews"
+   }
+  ],
+  "Robots.txt Checker": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Robots.txt Checker"
+   }
+  ],
+  "Rokot": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rokot"
+   }
+  ],
+  "Română": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Română"
+   }
+  ],
+  "RuneScape": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RuneScape"
+   }
+  ],
+  "Russian Space Research Institute": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Russian Space Research Institute"
+   }
+  ],
+  "S/MIME": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "S/MIME"
+   }
+  ],
+  "SCMP": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SCMP"
+   }
+  ],
+  "SQUARESPACE STARTER GUIDE": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SQUARESPACE STARTER GUIDE"
+   }
+  ],
+  "SQUARESPACE STARTER GUIDE Portfolio Website": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SQUARESPACE STARTER GUIDE Portfolio Website"
+   }
+  ],
+  "SSH": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSH"
+   }
+  ],
+  "SSL": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSL"
+   }
+  ],
+  "SSL Checker": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSL Checker"
+   }
+  ],
+  "Sagar Joshi": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sagar Joshi"
+   }
+  ],
+  "Say What": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Say What"
+   }
+  ],
+  "Schiaparelli Mars lander": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Schiaparelli Mars lander"
+   }
+  ],
+  "Search": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Search"
+   }
+  ],
+  "See All Tools": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "See All Tools"
+   }
+  ],
+  "Select Location": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Select Location"
+   }
+  ],
+  "Select your language en Dansk": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Select your language en Dansk"
+   }
+  ],
+  "Share Link Creator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share Link Creator"
+   }
+  ],
+  "Shopify": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shopify"
+   }
+  ],
+  "Show more related posts": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show more related posts"
+   }
+  ],
+  "Site Down or Not": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Site Down or Not"
+   }
+  ],
+  "Site Help & Feedback": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Site Help & Feedback"
+   }
+  ],
+  "Site Map": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Site Map"
+   }
+  ],
+  "SiteGround": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SiteGround"
+   }
+  ],
+  "Sitemap": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sitemap"
+   }
+  ],
+  "Skip": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip"
+   }
+  ],
+  "Smart ship USS Yorktown": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Smart ship USS Yorktown"
+   }
+  ],
+  "Smartsheet": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Smartsheet"
+   }
+  ],
+  "Sony BMG": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sony BMG"
+   }
+  ],
+  "Sony BMG copy protection rootkit scandal": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sony BMG copy protection rootkit scandal"
+   }
+  ],
+  "South China Morning Post": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "South China Morning Post"
+   }
+  ],
+  "Spirit": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spirit"
+   }
+  ],
+  "Sport": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sport"
+   }
+  ],
+  "Sport Football": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sport Football"
+   }
+  ],
+  "SpringBoard": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SpringBoard"
+   }
+  ],
+  "Squarespace": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Squarespace"
+   }
+  ],
+  "Squarespace Starter Guide": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Squarespace Starter Guide"
+   }
+  ],
+  "StarCherish.com": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StarCherish.com"
+   }
+  ],
+  "StarPicks": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StarPicks"
+   }
+  ],
+  "StarPlus": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "StarPlus"
+   }
+  ],
+  "Start Here": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Start Here"
+   }
+  ],
+  "Stax": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stax"
+   }
+  ],
+  "Steam": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Steam"
+   }
+  ],
+  "Submit a Pitch Use this easy form to submit a content idea": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submit a Pitch Use this easy form to submit a content idea"
+   }
+  ],
+  "Subscribe": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subscribe"
+   }
+  ],
+  "Subscription Info": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subscription Info"
+   }
+  ],
+  "Subscriptions": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subscriptions"
+   }
+  ],
+  "Suomi": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Suomi"
+   }
+  ],
+  "Super Mario Bros": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Super Mario Bros"
+   }
+  ],
+  "Svenska": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Svenska"
+   }
+  ],
+  "TLS": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TLS"
+   }
+  ],
+  "Teamwork": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Teamwork"
+   }
+  ],
+  "Tech": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tech"
+   },
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tech"
+   }
+  ],
+  "Tech Tech Thoughts": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tech Tech Thoughts"
+   }
+  ],
+  "Tech Thoughts": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tech Thoughts"
+   }
+  ],
+  "TechBlend A collection of the best tech news and content": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TechBlend A collection of the best tech news and content"
+   }
+  ],
+  "TechRepublic Academy": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TechRepublic Academy"
+   }
+  ],
+  "TechRepublic Forums": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TechRepublic Forums"
+   }
+  ],
+  "TechRepublic Premium": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TechRepublic Premium"
+   }
+  ],
+  "Technology": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Technology"
+   }
+  ],
+  "Tennis": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tennis"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "Terms & Conditions": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms & Conditions"
+   }
+  ],
+  "Terms and Conditions": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms and Conditions"
+   }
+  ],
+  "Terms of Use": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms of Use"
+   },
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms of Use"
+   }
+  ],
+  "Testing Methodology": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing Methodology"
+   }
+  ],
+  "The AI-Ready Workplace Hub": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The AI-Ready Workplace Hub"
+   }
+  ],
+  "The Anatomy of a Modern Tech Failure": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Anatomy of a Modern Tech Failure"
+   }
+  ],
+  "The DAO": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The DAO"
+   }
+  ],
+  "The Enterprise Guide to Scalable AI": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Enterprise Guide to Scalable AI"
+   }
+  ],
+  "The Guardian": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Guardian"
+   }
+  ],
+  "The IRIS Reality Check": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The IRIS Reality Check"
+   }
+  ],
+  "The Star Digital Access": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Star Digital Access"
+   }
+  ],
+  "The Star ePaper": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Star ePaper"
+   }
+  ],
+  "The biggest IT outages in history by year": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The biggest IT outages in history by year"
+   }
+  ],
+  "The outage lasted about 5.5 hours": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The outage lasted about 5.5 hours"
+   }
+  ],
+  "Therac-25": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Therac-25"
+   }
+  ],
+  "Time formatting and storage bugs": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Time formatting and storage bugs"
+   }
+  ],
+  "Tiếng Việt": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tiếng Việt"
+   }
+  ],
+  "Toggle navigation": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Toggle navigation"
+   }
+  ],
+  "Tools Glossary Website Builder Glossary": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tools Glossary Website Builder Glossary"
+   }
+  ],
+  "Top Products": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Top Products"
+   }
+  ],
+  "Tor": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tor"
+   }
+  ],
+  "Toyota's electronic throttle control system": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Toyota's electronic throttle control system"
+   }
+  ],
+  "Transactions": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transactions"
+   }
+  ],
+  "Travel & Culture": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Travel & Culture"
+   }
+  ],
+  "Trends Across Time": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trends Across Time"
+   }
+  ],
+  "Trinity patch": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trinity patch"
+   }
+  ],
+  "True or Not": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "True or Not"
+   }
+  ],
+  "Trust and Safety": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trust and Safety"
+   }
+  ],
+  "Türkçe": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Türkçe"
+   }
+  ],
+  "US$ Top currencies>": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "US$ Top currencies>"
+   }
+  ],
+  "Unbounce": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unbounce"
+   }
+  ],
+  "Unicode": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unicode"
+   }
+  ],
+  "Unit Trust": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unit Trust"
+   }
+  ],
+  "United Airlines": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "United Airlines"
+   }
+  ],
+  "Unix": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unix"
+   }
+  ],
+  "VIBE CODING STARTER GUIDE": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIBE CODING STARTER GUIDE"
+   }
+  ],
+  "VIBE CODING STARTER GUIDE What is Vibe Coding?": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIBE CODING STARTER GUIDE What is Vibe Coding?"
+   }
+  ],
+  "Valgrind": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Valgrind"
+   }
+  ],
+  "Valve": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Valve"
+   }
+  ],
+  "Van Zant": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Van Zant"
+   }
+  ],
+  "Vancouver Stock Exchange": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vancouver Stock Exchange"
+   }
+  ],
+  "Verified Leads": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Verified Leads"
+   }
+  ],
+  "Vibe Coding Starter Guide": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vibe Coding Starter Guide"
+   }
+  ],
+  "Videos": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Videos"
+   },
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Videos"
+   }
+  ],
+  "View All Topics": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "View All Topics"
+   }
+  ],
+  "View Best": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "View Best"
+   }
+  ],
+  "Viewpoints": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Viewpoints"
+   }
+  ],
+  "Views": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Views"
+   }
+  ],
+  "Viewtiful Joe 2": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Viewtiful Joe 2"
+   }
+  ],
+  "WIX STARTER GUIDE": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WIX STARTER GUIDE"
+   }
+  ],
+  "Washija Kazim": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Washija Kazim"
+   }
+  ],
+  "Watch now": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Watch now"
+   }
+  ],
+  "Web Hosting": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Web Hosting"
+   }
+  ],
+  "Web Hosting Glossary": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Web Hosting Glossary"
+   }
+  ],
+  "Web Hosting Hostinger": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Web Hosting Hostinger"
+   }
+  ],
+  "Webmaster tools Robots.txt Checker": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Webmaster tools Robots.txt Checker"
+   }
+  ],
+  "Website Builder Glossary": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Website Builder Glossary"
+   }
+  ],
+  "Website Builders": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Website Builders"
+   }
+  ],
+  "Website Builders Wix": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Website Builders Wix"
+   }
+  ],
+  "Website Planet": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Website Planet"
+   }
+  ],
+  "What We Can Learn": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What We Can Learn"
+   }
+  ],
+  "What is Vibe Coding?": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What is Vibe Coding?"
+   }
+  ],
+  "WhatsApp channel": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WhatsApp channel"
+   }
+  ],
+  "What’s patch management and why it’s important": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "What’s patch management and why it’s important"
+   }
+  ],
+  "Why Outages Reoccur in Certain Industries": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why Outages Reoccur in Certain Industries"
+   }
+  ],
+  "Wix": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wix"
+   }
+  ],
+  "Wix Starter Guide": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wix Starter Guide"
+   }
+  ],
+  "World": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "World"
+   }
+  ],
+  "World of Warcraft": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "World of Warcraft"
+   }
+  ],
+  "Write a review": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write a review"
+   }
+  ],
+  "X x": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "X x"
+   }
+  ],
+  "XML Sitemap Validator": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XML Sitemap Validator"
+   }
+  ],
+  "Xbox 360": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xbox 360"
+   }
+  ],
+  "Year": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Year"
+   }
+  ],
+  "YouTube youtube": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "YouTube youtube"
+   }
+  ],
+  "Your Privacy Choices": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Your Privacy Choices"
+   }
+  ],
+  "ZX Spectrum": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZX Spectrum"
+   }
+  ],
+  "Zenit-3SL": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zenit-3SL"
+   }
+  ],
+  "Zoho Projects": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zoho Projects"
+   }
+  ],
+  "\\u00a31.1 billion cost for the UK’s Child Support Agency": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\\u00a31.1 billion cost for the UK’s Child Support Agency"
+   }
+  ],
+  "a bug": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "a bug"
+   }
+  ],
+  "became unresponsive": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "became unresponsive"
+   }
+  ],
+  "best patch management software": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "best patch management software"
+   }
+  ],
+  "beta radiation": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "beta radiation"
+   }
+  ],
+  "bookmark": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bookmark"
+   }
+  ],
+  "boot.ini": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "boot.ini"
+   }
+  ],
+  "boss": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "boss"
+   }
+  ],
+  "carrier rocket": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "carrier rocket"
+   }
+  ],
+  "cascading failure": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cascading failure"
+   }
+  ],
+  "catching fire or exploding": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "catching fire or exploding"
+   }
+  ],
+  "caused half of the entire network to crash": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "caused half of the entire network to crash"
+   }
+  ],
+  "caused thousands of number 349 caps to be printed": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "caused thousands of number 349 caps to be printed"
+   }
+  ],
+  "characters": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "characters"
+   }
+  ],
+  "citation needed": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "citation needed"
+   }
+  ],
+  "close to 46 million credit card numbers": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "close to 46 million credit card numbers"
+   }
+  ],
+  "cloud content delivery network": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cloud content delivery network"
+   }
+  ],
+  "computer resets": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computer resets"
+   }
+  ],
+  "concurrent software": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "concurrent software"
+   }
+  ],
+  "copy protection": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "copy protection"
+   }
+  ],
+  "corrupted": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "corrupted"
+   }
+  ],
+  "crash": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "crash"
+   }
+  ],
+  "crashed into the Mull of Kintyre": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "crashed into the Mull of Kintyre"
+   }
+  ],
+  "debuff": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "debuff"
+   }
+  ],
+  "divide by zero": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "divide by zero"
+   }
+  ],
+  "downloading": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "downloading"
+   }
+  ],
+  "dynamic list": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamic list"
+   }
+  ],
+  "editing the page": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "editing the page"
+   }
+  ],
+  "electric scooters": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "electric scooters"
+   }
+  ],
+  "engine control computer": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "engine control computer"
+   }
+  ],
+  "explosion of the $7 billion Ariane rocket": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "explosion of the $7 billion Ariane rocket"
+   }
+  ],
+  "factory reset": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "factory reset"
+   }
+  ],
+  "failure mode": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "failure mode"
+   }
+  ],
+  "flash memory": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "flash memory"
+   }
+  ],
+  "flight management computer": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "flight management computer"
+   }
+  ],
+  "freeze": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "freeze"
+   }
+  ],
+  "goto fail": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "goto fail"
+   }
+  ],
+  "guitar controllers": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "guitar controllers"
+   }
+  ],
+  "iPhone": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "iPhone"
+   }
+  ],
+  "impossible to complete": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "impossible to complete"
+   }
+  ],
+  "improve this article": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "improve this article"
+   }
+  ],
+  "incident management software": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "incident management software"
+   }
+  ],
+  "incident response": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "incident response"
+   }
+  ],
+  "incident response software": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "incident response software"
+   }
+  ],
+  "installing unwanted software": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "installing unwanted software"
+   }
+  ],
+  "integer": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "integer"
+   }
+  ],
+  "integer overflow": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "integer overflow"
+   }
+  ],
+  "it had been the subject of a massive data breach": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "it had been the subject of a massive data breach"
+   }
+  ],
+  "kill and loot other characters": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kill and loot other characters"
+   }
+  ],
+  "kill screen": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kill screen"
+   }
+  ],
+  "lag": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lag"
+   }
+  ],
+  "legacy system": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "legacy system"
+   }
+  ],
+  "level": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "level"
+   }
+  ],
+  "linkedin": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkedin"
+   }
+  ],
+  "lives": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lives"
+   }
+  ],
+  "longitude": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "longitude"
+   }
+  ],
+  "lost in space": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lost in space"
+   }
+  ],
+  "memory cards": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memory cards"
+   }
+  ],
+  "missed approach": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "missed approach"
+   }
+  ],
+  "monday.com": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "monday.com"
+   }
+  ],
+  "numerous recalls and temporary fixes": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "numerous recalls and temporary fixes"
+   }
+  ],
+  "patch management": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "patch management"
+   }
+  ],
+  "path concatenation": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "path concatenation"
+   }
+  ],
+  "person": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "person"
+   }
+  ],
+  "person Profile": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "person Profile"
+   }
+  ],
+  "pilot-induced oscillation": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pilot-induced oscillation"
+   }
+  ],
+  "player-versus-player": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "player-versus-player"
+   }
+  ],
+  "precise inclusion criteria": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "precise inclusion criteria"
+   }
+  ],
+  "priority inversion": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "priority inversion"
+   }
+  ],
+  "privacy policy here": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "privacy policy here"
+   }
+  ],
+  "race condition": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "race condition"
+   }
+  ],
+  "radiation therapy": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "radiation therapy"
+   }
+  ],
+  "raid": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "raid"
+   }
+  ],
+  "red ring of death": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "red ring of death"
+   }
+  ],
+  "reliable sources": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reliable sources"
+   }
+  ],
+  "replace": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "replace"
+   }
+  ],
+  "resets": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "resets"
+   }
+  ],
+  "root directory": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "root directory"
+   }
+  ],
+  "rootkit": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rootkit"
+   }
+  ],
+  "runs out of": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "runs out of"
+   }
+  ],
+  "saved data": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "saved data"
+   }
+  ],
+  "share": [
+   {
+    "source": "https://thestar.com.my/tech/tech-news/2024/07/19/factbox-major-tech-outages-in-recent-years",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "share"
+   }
+  ],
+  "shellscript": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shellscript"
+   }
+  ],
+  "shipped with a software called Superfish": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shipped with a software called Superfish"
+   }
+  ],
+  "signed": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "signed"
+   }
+  ],
+  "similar outage happened": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "similar outage happened"
+   }
+  ],
+  "software bug": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software bug"
+   }
+  ],
+  "software bugs": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software bugs"
+   }
+  ],
+  "software error": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software error"
+   }
+  ],
+  "software error of a MIM-104 Patriot": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software error of a MIM-104 Patriot"
+   }
+  ],
+  "solar day": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "solar day"
+   }
+  ],
+  "some estimates": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "some estimates"
+   }
+  ],
+  "some reports": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "some reports"
+   }
+  ],
+  "stop working altogether": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stop working altogether"
+   }
+  ],
+  "sudden unintended acceleration": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sudden unintended acceleration"
+   }
+  ],
+  "symlink": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "symlink"
+   }
+  ],
+  "talk page": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "talk page"
+   }
+  ],
+  "tankers": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tankers"
+   }
+  ],
+  "tens of billions of dollars": [
+   {
+    "source": "https://learn.g2.com/biggest-it-outages-in-history",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tens of billions of dollars"
+   }
+  ],
+  "the Earth's rotation relative to the fixed stars": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the Earth's rotation relative to the fixed stars"
+   }
+  ],
+  "the empty string": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "the empty string"
+   }
+  ],
+  "trojan horse": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trojan horse"
+   }
+  ],
+  "truncated": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "truncated"
+   }
+  ],
+  "warp zone": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "warp zone"
+   }
+  ],
+  "wireless LAN": [
+   {
+    "source": "https://www.techrepublic.com/pictures/the-20-biggest-tech-disasters-of-all-time/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wireless LAN"
+   }
+  ],
+  "year 2000 problem": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "year 2000 problem"
+   }
+  ],
+  "year 2038 problem": [
+   {
+    "source": "https://www.wikipedia.org/wiki/List_of_computer_bugs",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "year 2038 problem"
+   }
+  ],
+  "Česky": [
+   {
+    "source": "https://www.websiteplanet.com/blog/global-tech-outages-research/",
+    "via": "authority-finds.py (it-outage.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Česky"
+   }
+  ]
+ }
+}

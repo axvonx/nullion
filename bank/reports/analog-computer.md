@@ -198,3 +198,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:03 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Torres y Quevedo's analogue calculating machines, Hurter and Driffield's actinograph, Gunter's scale, circular slide rule, schoty, cylindrical slide rule, Marchant calculator, Friden calculator, Monroe calculator, Addiator, Dalton adding machine, Burkhardt arithmometer, Fowler's ternary calculating machine, Grant's difference engine, Ludgate's Analytical Machine, Astrarium, Eisinga Planetarium, harmonic analyser, Rockefeller Differential Analyzer, Mark 1A Fire Control Computer, Admiralty Fire Control Table, Michelson-Stratton harmonic analyzer, Meccano differential analyser.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/analog-computer.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

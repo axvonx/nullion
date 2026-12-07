@@ -1,0 +1,333 @@
+# Missed-guess triage: system-on-chip.md (2026-12-07)
+
+## system-on-chip · Name a system on a chip
+
+- OMAP 1 (×1): already in the bank
+- OMAP 2 (×1): already in the bank
+- OMAP 3 (×1): already in the bank
+- OMAP 4 (×1): already in the bank
+- OMAP 5 (×1): already in the bank
+- /proc/cpuinfo file (×1): not an answer: A Linux kernel file that reports CPU information, not a chip.
+- 1080p (×1): not an answer: A display resolution, not a chip.
+- 3G GSM (×1): not an answer: A cellular network standard, not a chip.
+- 4i (×1): not an answer: Not a recognised system-on-chip name.
+- 50g (×1): not an answer: Refers to the HP 50g calculator, not a chip.
+- 7c (×1): **to the Inbox** (judge unsure) as 7c (off-by-one): Not a recognised chip name, so it goes to a reviewer.
+- 802.11ac (×1): not an answer: A Wi-Fi standard, not a chip.
+- 802.11n (×1): not an answer: A Wi-Fi standard, not a chip.
+- 910's (×1): not an answer: Not a chip name.
+- AArch64 SoC features table (×1): not an answer: Page text describing features, not a named chip.
+- AArch64 cpu cores information (×1): not an answer: Page text about CPU cores, not a named chip.
+- APQ8009 [ 372 ] [ 366 ] (×1): **to the Inbox** as APQ8009 (race): A real Qualcomm system-on-chip; the bracketed numbers are citation markers.
+- APQ8030AB [ 49 ] (×1): **to the Inbox** as APQ8030AB (race): A real Qualcomm system-on-chip; the bracketed number is a citation marker.
+- APQ8064 [ 34 ] [ 37 ] (×1): **to the Inbox** as APQ8064 (race): A real Qualcomm system-on-chip (Snapdragon S4 Pro family); the brackets are citation markers.
+- ARM Cortex-A8 (×1): not an answer: A CPU core design, not a system-on-chip.
+- ARM S32 (×1): not an answer: No such Arm chip; the S32 automotive family is NXP's.
+- ARM7TDMI (×1): not an answer: A CPU core, not a system-on-chip.
+- ARM926EJ (×1): not an answer: A CPU core, not a system-on-chip.
+- ARM926EJ-S (×1): not an answer: A CPU core, not a system-on-chip.
+- ARM946E-S (×1): not an answer: A CPU core, not a system-on-chip.
+- ASIC (×1): not an answer: A generic category of chip, not a named instance.
+- ASIX Electronics (×1): not an answer: A company name, not a chip.
+- About (×1): not an answer: Page text, not a chip.
+- Actions (×1): not an answer: A company name or a GitHub feature, not a chip.
+- Actions CI/CD and automation (×1): not an answer: A GitHub feature description, not a chip.
+- Actions Semiconductor (×1): not an answer: This is a chip company, not a named chip or chip family.
+- Activity (×1): not an answer: This is interface or page text, not a chip.
+- Advanced Micro Devices (×1): not an answer: This is a company name, not a named chip or chip family.
+- Advanced Semiconductor Engineering (×1): not an answer: This is a chip packaging and test company, not a chip.
+- Alchip (×1): not an answer: This is an ASIC design services company, not a chip.
+- All Features (×1): not an answer: This is page text, not a chip.
+- Allwinner Technology (×1): not an answer: This is a company name; its chips such as the A10 would be the answers.
+- Altera (×1): not an answer: This is a company name, not a named chip or chip family.
+- Amkor Technology (×1): not an answer: This is a chip packaging and test company, not a chip.
+- Amlogic (×1): not an answer: This is a company name, not a named chip or chip family.
+- Apple iPhone (×1): not an answer: This is a device that uses a chip, which the prompt excludes.
+- Apple iPhone 3G (×1): not an answer: This is a device that uses a chip, which the prompt excludes.
+- Applied Micro Circuits Corporation (×1): not an answer: This is a company name, not a named chip or chip family.
+- Atheros (×1): not an answer: This is a company name, not a named chip or chip family.
+- Axis Communications (×1): not an answer: This is a company name, not a chip.
+- Blog (×1): not an answer: This is page text, not a chip.
+- Branches (×1): not an answer: This is page text, not a chip.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: This is page text, not a chip.
+- Build Build with Copilot (×1): not an answer: This is page text, not a chip.
+- Build with Copilot (×1): not an answer: This is page text, not a chip.
+- Business insights (×1): not an answer: This is page text, not a chip.
+- Businesses By Stage Enterprises (×1): not an answer: This is page text, not a chip.
+- By Industry Healthcare (×1): not an answer: This is page text, not a chip.
+- CEVA (×1): not an answer: This is a company that licenses DSP IP, not a named chip or chip family.
+- CPLD (×1): not an answer: This is a logic device class without a CPU or the memory and I/O subsystems the prompt requires.
+- Cambridge Silicon Radio (×1): not an answer: A company name, not a named chip or chip family.
+- Certifications (×1): not an answer: Site navigation text, not a chip.
+- Changelog (×1): not an answer: Site navigation text, not a chip.
+- Code (×1): not an answer: Site navigation text, not a chip.
+- Code Quality Quality analysis (×1): not an answer: Site navigation text, not a chip.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Site navigation text, not a chip.
+- Codespaces Cloud development environments (×1): not an answer: Site navigation text, not a chip.
+- Community (×1): not an answer: Site navigation text, not a chip.
+- Community Forum (×1): not an answer: Site navigation text, not a chip.
+- Company About (×1): not an answer: Site navigation text, not a chip.
+- Contact (×1): not an answer: Site navigation text, not a chip.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Site navigation text, not a chip.
+- Cortex-A8 (×1): not an answer: An ARM CPU core design, which the prompt excludes as a bare core.
+- Customer Stories (×1): not an answer: Site navigation text, not a chip.
+- Customer support (×1): not an answer: Site navigation text, not a chip.
+- Customize Copilot (×1): not an answer: Site navigation text, not a chip.
+- Cypress Semiconductor (×1): not an answer: A company name, not a named chip or chip family.
+- Danger Hiptop (×1): not an answer: A handheld device that uses chips, which the prompt excludes.
+- Developer articles (×1): not an answer: Site navigation text, not a chip.
+- Developers Learn Documentation (×1): not an answer: Site navigation text, not a chip.
+- Digital signal processor (×1): not an answer: A generic chip category, not a named chip or family.
+- Do not share my personal information (×1): not an answer: Page text, not a chip.
+- Docs (×1): not an answer: Site navigation text, not a chip.
+- Documentation (×1): not an answer: Site navigation text, not a chip.
+- EGL 1.3 (×1): not an answer: A Khronos graphics interface specification, not a chip.
+- Embedded systems (×1): not an answer: A general category of device, not a named chip or chip family.
+- Enterprises (×1): not an answer: A market segment, not a chip.
+- Evaluate GitHub Why GitHub (×1): not an answer: GitHub website navigation text, not a chip.
+- Events & webinars (×1): not an answer: GitHub website navigation text, not a chip.
+- Explore Trending repos (×1): not an answer: GitHub website navigation text, not a chip.
+- FPGA (×1): not an answer: A generic device category, not a named chip or family; specific SoC FPGAs such as Zynq would be needed.
+- Financial services (×1): not an answer: An industry sector, not a chip.
+- Fork 11 (×1): not an answer: GitHub interface text, not a chip.
+- Freescale Semiconductor (×1): not an answer: A company name, not a named chip or chip family.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub product page text, not a chip.
+- GitHub Repository hosting (×1): not an answer: GitHub website text, not a chip.
+- GitHub Sponsors (×1): not an answer: GitHub website text, not a chip.
+- GitHub Status (×1): not an answer: GitHub website text, not a chip.
+- Government (×1): not an answer: A market sector, not a chip.
+- Graphics processing unit (×1): not an answer: A generic device category, not a named chip or family.
+- HP 49g+ (×1): not an answer: A calculator product, not a system on a chip.
+- HP IPAQ rx1950 (×1): not an answer: A PDA device that uses a chip, not a chip.
+- HP Prime (×1): not an answer: A calculator product, not a system on a chip.
+- HP iPAQ (×1): not an answer: A PDA device line, not a chip.
+- Healthcare (×1): not an answer: An industry sector, not a chip.
+- Imagination Technologies (×1): not an answer: A company name, not a named chip or chip family.
+- Infineon Technologies (×1): not an answer: A company name, not a named chip or chip family.
+- Insights (×1): not an answer: GitHub website navigation text, not a chip.
+- Integra Technologies (×1): not an answer: A company name, not a named chip or chip family.
+- Integrations (×1): not an answer: GitHub website navigation text, not a chip.
+- Intel Corporation (×1): not an answer: A company name, not a named chip or chip family.
+- Issues 6 (×1): not an answer: Page text, not a chip.
+- JSTOR (×1): not an answer: A journal database, not a chip.
+- Juice Box (×1): **to the Inbox** (judge unsure) as Juice Box (heisenbug): I don't recognise this as a named SoC, so it goes to review.
+- LICENSE (×1): not an answer: A software licence file name, not a chip.
+- LICENSE.GPLv2 (×1): not an answer: A software licence file name, not a chip.
+- LICENSE.MIT (×1): not an answer: A software licence file name, not a chip.
+- Lattice Semiconductor (×1): not an answer: A company name; its products are mainly FPGAs, and the guess names no chip.
+- Leadcore Technology (×1): not an answer: A company name, not a named chip or chip family.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text, not a chip.
+- License (×1): not an answer: A licence heading, not a chip.
+- List of SoC suppliers (×1): not an answer: A page title, not a chip.
+- List of countries by integrated circuit exports (×1): not an answer: A page title, not a chip.
+- List of integrated circuit manufacturers (×1): not an answer: A page title, not a chip.
+- List of semiconductor companies by country (×1): not an answer: A page title, not a chip.
+- List of system on a chip suppliers (×1): not an answer: A page title, not a chip.
+- M-Labs (×1): not an answer: An organisation, not a chip.
+- MIPS Technologies (×1): not an answer: A company name; MIPS is an architecture, not a named SoC.
+- MIT license (×1): not an answer: A software licence, not a chip.
+- MSM7225AB [ 22 ] (×1): **to the Inbox** as MSM7225AB (heisenbug): Qualcomm MSM7225A-family mobile SoC; the bracketed reference number is page text and was stripped.
+- MSM8210 [ 38 ] [ 39 ] (×1): **to the Inbox** as MSM8210 (race): Qualcomm MSM8210 is a Snapdragon-era mobile SoC; the bracketed references were stripped.
+- MSM8212 [ 38 ] [ 39 ] (×1): **to the Inbox** as MSM8212 (race): Qualcomm MSM8212 is a Snapdragon-era mobile SoC; the bracketed references were stripped.
+- MSM8230AB [ 49 ] (×1): **to the Inbox** as MSM8230AB (heisenbug): Qualcomm MSM8230 is a mobile SoC; the bracketed reference was stripped.
+- MSM8610 [ 38 ] [ 39 ] (×1): **to the Inbox** as MSM8610 (race): Qualcomm MSM8610 is a Snapdragon-era mobile SoC; the bracketed references were stripped.
+- MSM8612 [ 38 ] [ 39 ] (×1): **to the Inbox** as MSM8612 (race): Qualcomm MSM8612 is a Snapdragon-era mobile SoC; the bracketed references were stripped.
+- MSM8630AB [ 49 ] (×1): **to the Inbox** as MSM8630AB (heisenbug): Qualcomm Snapdragon S4-generation SoC variant with integrated CPU, GPU, and memory controllers.
+- MSM8909AA [ 45 ] (×1): **to the Inbox** as MSM8909AA (heisenbug): Qualcomm MSM8909 (Snapdragon 210-class) SoC integrating CPU, modem, and I/O on one package.
+- MSM8930AA [ 49 ] (×1): **to the Inbox** as MSM8930AA (heisenbug): Qualcomm MSM8930 Snapdragon S4 SoC variant with integrated CPU and peripherals.
+- MSM8930AB [ 49 ] (×1): **to the Inbox** as MSM8930AB (heisenbug): Qualcomm MSM8930 Snapdragon S4 SoC variant with integrated CPU and peripherals.
+- MSM8960 [ 32 ] [ 34 ] (×1): the model's name 'MSM8960' is already in the bank: Qualcomm Snapdragon S4 Pro SoC integrating CPU, GPU, and modem on one chip.
+- MSM8960DT [ 36 ] (×1): **to the Inbox** as MSM8960DT (heisenbug): Qualcomm MSM8960 variant (Snapdragon S4 Pro) SoC with integrated subsystems.
+- MStar Semiconductor (×1): not an answer: A chip company, not a named chip or chip family.
+- Manage cookies (×1): not an answer: Web page UI text, not a chip.
+- Manufacturing (×1): not an answer: Generic process term, not a chip.
+- Marvell Technology Group (×1): not an answer: A company name, not a named chip or chip family.
+- Maxim Integrated Products (×1): not an answer: A company name, not a named chip or chip family.
+- Microarchitecture (×1): not an answer: A design concept, not a named chip.
+- Microchip Technology (×1): not an answer: A company name, not a named chip or chip family.
+- Microchip Technology [ 1 ] [ 2 ] (×1): not an answer: A company name, not a named chip or chip family.
+- Microprocessor cores (×1): not an answer: Generic term for bare CPU cores, which are excluded.
+- Mio Moov (×1): not an answer: A consumer navigation device line, not a chip.
+- Mobile computing (×1): not an answer: Generic concept, not a chip.
+- Model Number (×1): not an answer: Generic label, not a chip.
+- Multi-chip module (×1): not an answer: A packaging technique, not a named chip.
+- Multiprocessor SoC (×1): not an answer: Generic description of the category, not a named chip.
+- NVIDIA (×1): not an answer: A company name, not a named chip or chip family.
+- NXP Semiconductors (×1): not an answer: A company name, not a named chip or chip family.
+- Name (×1): not an answer: Generic form label, not a chip.
+- Network on a chip (×1): not an answer: A design concept for on-chip interconnects, not a named chip.
+- Nokia (×1): not an answer: A company name, not a named chip or chip family.
+- Nonprofits (×1): not an answer: Page text, not a chip.
+- Nordic Semiconductor (×1): not an answer: A company, not a named chip or chip family.
+- Notifications (×1): not an answer: Page text, not a chip.
+- Openmoko (×1): not an answer: A company and phone project, not a chip.
+- Package on a package (×1): not an answer: A packaging technique, not a named chip or family.
+- Palm Z22 (×1): not an answer: A handheld device, not a chip.
+- Partners (×1): not an answer: Page text, not a chip.
+- Philips Semiconductors (×1): not an answer: A company, not a named chip or chip family.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text, not a chip.
+- Pricing (×1): not an answer: Page text, not a chip.
+- Privacy (×1): not an answer: Page text, not a chip.
+- Processor chronology (×1): not an answer: Page text, not a chip.
+- Programmable SoC (×1): not an answer: A generic category, not a named chip or family.
+- Pull requests (×1): not an answer: Page text, not a chip.
+- README (×1): not an answer: A documentation file, not a chip.
+- README.md (×1): not an answer: A documentation file, not a chip.
+- RISC-V SoC features table (×1): not an answer: A table of features, not a named chip.
+- Readme (×1): not an answer: A documentation file, not a chip.
+- Related (×1): not an answer: Page text, not a chip.
+- Reload (×1): not an answer: Page text, not a chip.
+- Renesas (×1): not an answer: A company, not a named chip or chip family.
+- Report repository (×1): not an answer: Page text, not a chip.
+- Resource center (×1): not an answer: Page text, not a chip.
+- Resources Learn & Connect Documentation (×1): not an answer: Page text, not a chip.
+- S3C2410 [ 4 ] (×1): **to the Inbox** as S3C2410 (race): Samsung's ARM9 system-on-chip with memory controller and peripherals on one die; the bracketed citation is stripped.
+- S3C2412 [ 5 ] (×1): **to the Inbox** as S3C2412 (heisenbug): Samsung S3C24xx-family ARM9 SoC that integrates the CPU with memory controllers and peripherals.
+- S3C2413 [ 7 ] (×1): **to the Inbox** as S3C2413 (heisenbug): Samsung S3C24xx-family ARM9 SoC with on-chip memory and I/O subsystems.
+- S3C2416 [ 15 ] (×1): **to the Inbox** as S3C2416 (heisenbug): Samsung S3C2416 ARM926 SoC integrating CPU, memory controllers and peripherals.
+- S3C2440 [ 8 ] (×1): **to the Inbox** as S3C2440 (race): Samsung ARM920T SoC from the S3C24xx family, a well-known integrated system chip.
+- S3C2442 [ 10 ] (×1): **to the Inbox** as S3C2442 (heisenbug): Samsung S3C24xx-family ARM SoC with integrated memory controller and peripherals.
+- S3C2443 [ 12 ] (×1): **to the Inbox** as S3C2443 (heisenbug): Samsung S3C24xx-family ARM SoC integrating CPU, memory and I/O.
+- S3C2450 [ 17 ] (×1): **to the Inbox** as S3C2450 (heisenbug): Samsung S3C24xx-family ARM SoC with on-chip memory controller and peripherals.
+- S3C44B0 [ 2 ] (×1): **to the Inbox** as S3C44B0 (race): Samsung ARM7TDMI-based system-on-chip with integrated memory controller and peripherals.
+- S3C6410 [ 19 ] (×1): **to the Inbox** as S3C6410 (race): Samsung ARM1176JZF-S SoC used in many early smartphones and handhelds, integrating CPU, memory and peripherals.
+- S5L2010 [ 3 ] (×1): **to the Inbox** (judge unsure) as S5L2010 (heisenbug): Not recognised as a known Apple S5L-series system-on-chip; needs reviewer check.
+- S5L8701 [ 11 ] (×1): **to the Inbox** as S5L8701 (heisenbug): Apple S5L-series system-on-chip with integrated CPU, memory controller and I/O.
+- S5L8702 [ 14 ] (×1): **to the Inbox** as S5L8702 (heisenbug): Apple S5L-series system-on-chip integrating CPU and memory controllers on one package.
+- S5L8720 [ 18 ] (×1): the model's name 'S5L8720' is already in the bank: Apple S5L-series system-on-chip combining CPU, memory controller and peripherals.
+- S5L8723 [ 23 ] (×1): **to the Inbox** as S5L8723 (heisenbug): Apple S5L-series system-on-chip with integrated CPU and I/O subsystems.
+- S5L8730 [ 21 ] (×1): **to the Inbox** as S5L8730 (heisenbug): Apple S5L-series system-on-chip integrating CPU, memory and I/O.
+- S5L8740 [ 25 ] (×1): **to the Inbox** as S5L8740 (heisenbug): Apple S5L-series system-on-chip with integrated CPU and memory controllers.
+- S5L8900 [ 13 ] (×1): the model's name 'S5L8900' is already in the bank: Apple ARM1176-based system-on-chip used in the iPhone 3G, integrating CPU and memory controllers.
+- S5P6450 [ 22 ] (×1): **to the Inbox** as S5P6450 (heisenbug): Samsung ARM11-based system-on-chip integrating CPU, memory controller and peripherals.
+- S5PC100 [ 24 ] (×1): the model's name 'S5PC100' is already in the bank: Samsung Cortex-A8 system-on-chip with integrated graphics, memory and I/O.
+- SA6155P [ 348 ] [ 349 ] (×1): the model's name 'SA6155P' is already in the bank: Qualcomm automotive Snapdragon system-on-chip integrating CPU, memory controllers and I/O.
+- SA8195P [ 350 ] [ 351 ] (×1): the model's name 'SA8195P' is already in the bank: Qualcomm automotive Snapdragon system-on-chip integrating CPU, GPU, memory and I/O.
+- SM4250-AA [ 69 ] (×1): **to the Inbox** as SM4250-AA (heisenbug): Qualcomm Snapdragon 460 mobile system-on-chip with integrated CPU, memory controllers and I/O.
+- SM4350-AC [ 73 ] (×1): **to the Inbox** as SM4350-AC (heisenbug): Qualcomm Snapdragon 480 mobile system-on-chip integrating CPU, memory and I/O.
+- SM4450-AF [ 82 ] (×1): **to the Inbox** as SM4450-AF (heisenbug): Qualcomm Snapdragon 4 Gen 2 mobile system-on-chip with integrated CPU, memory and I/O.
+- SM6115-AC [ 126 ] (×1): **to the Inbox** as SM6115-AC (heisenbug): Qualcomm Snapdragon 662/680-class mobile system-on-chip integrating CPU, memory and I/O.
+- SM6225-AF [ 128 ] (×1): **to the Inbox** as Qualcomm SM6225 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM6375-AC [ 132 ] (×1): **to the Inbox** as Qualcomm SM6375 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM6435-AA [ 136 ] (×1): **to the Inbox** (judge unsure) as Qualcomm SM6435 (heisenbug): Qualcomm-style SoC code that I cannot confirm from memory.
+- SM6475-AB [ 130 ] (×1): **to the Inbox** as Qualcomm SM6475 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7150-AA [ 144 ] (×1): **to the Inbox** as Qualcomm SM7150 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7150-AB [ 146 ] (×1): the model's name 'Qualcomm SM7150' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7150-AC [ 147 ] (×1): the model's name 'Qualcomm SM7150' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7250-AA [ 151 ] (×1): **to the Inbox** as Qualcomm SM7250 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7250-AB [ 154 ] (×1): the model's name 'Qualcomm SM7250' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7250-AC [ 155 ] (×1): the model's name 'Qualcomm SM7250' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7325-AE [ 159 ] (×1): **to the Inbox** as Qualcomm SM7325 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7325-AF [ 162 ] (×1): the model's name 'Qualcomm SM7325' is **in the Inbox only: still rejected in play**: Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7350-AB [ 160 ] (×1): **to the Inbox** as Qualcomm SM7350 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7435-AB [ 171 ] (×1): **to the Inbox** as Qualcomm SM7435 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7450-AB [ 164 ] (×1): **to the Inbox** as Qualcomm SM7450 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7475-AB [ 167 ] (×1): **to the Inbox** as Qualcomm SM7475 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7550-AB [ 173 ] (×1): **to the Inbox** as Qualcomm SM7550 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7635-AC [ 184 ] (×1): **to the Inbox** as Qualcomm SM7635 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7675-AB [ 176 ] (×1): **to the Inbox** as Qualcomm SM7675 (race): Qualcomm Snapdragon system-on-chip model code with a variant suffix.
+- SM7750-AB [ 181 ] (×1): **to the Inbox** (judge unsure) as Qualcomm SM7750 (heisenbug): Qualcomm-style SoC code that I cannot confirm from memory.
+- STMicroelectronics (×1): not an answer: A semiconductor company, not a named chip or chip family.
+- Samsung Galaxy 3 (×1): not an answer: A phone, which is a device that uses chips rather than a chip.
+- Samsung S5230 (×1): not an answer: A phone, which is a device that uses chips rather than a chip.
+- Samsung i8000 Omnia II (×1): not an answer: A phone, which is a device that uses chips rather than a chip.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: A GitHub security feature, not a chip.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Page text, not a chip.
+- Security (×1): not an answer: Generic word, not a named chip.
+- Security and quality (×1): not an answer: Page text, not a chip.
+- See all industries (×1): not an answer: Page text, not a chip.
+- Semiconductor technology (×1): not an answer: Generic field name, not a named chip.
+- Sharp (×1): not an answer: Company name, not a named chip or family.
+- Sign up (×1): not an answer: Page text, not a chip.
+- Silicon Integrated Systems (×1): not an answer: Company name (SiS), not a named chip or family.
+- Skip to content (×1): not an answer: Page text, not a chip.
+- Skyworks Solutions (×1): not an answer: Company name, not a named chip or family.
+- Small and medium teams (×1): not an answer: Page text, not a chip.
+- SoC name (×1): not an answer: Placeholder text, not a named chip.
+- Star 69 (×1): not an answer: Telephone feature code, not a chip.
+- Startups (×1): not an answer: Generic word, not a chip.
+- Status (×1): not an answer: Page text, not a chip.
+- Support Customer support (×1): not an answer: Page text, not a chip.
+- System in a package (×1): not an answer: Packaging concept (SiP), not a named chip.
+- System on a chip (×1): not an answer: Generic term restated, not a named instance.
+- Tags (×1): not an answer: Page text, not a chip.
+- Teridian Semiconductor (×1): not an answer: Company name, not a named chip or family.
+- Terms (×1): not an answer: Page text, not a chip.
+- Texas Instruments (×1): not an answer: Company name, not a named chip or family.
+- Training (×1): not an answer: Page text, not a chip.
+- Trending repos (×1): not an answer: Page text, not a chip.
+- Trust Center (×1): not an answer: Page text, not a chip.
+- Types (×1): not an answer: A programming-language or typing concept, not a named chip.
+- Verifone (×1): not an answer: A payment-terminal company, not a chip or chip family.
+- View all files (×1): not an answer: GitHub interface text, not a chip.
+- Vimicro (×1): **to the Inbox** (judge unsure) as Vimicro (race): A Chinese chip company that makes camera SoCs, but I cannot confirm a specific named chip family it fits.
+- Why GitHub (×1): not an answer: Page text, not a chip.
+- X105 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X105 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X24 LTE (×1): **to the Inbox** (judge unsure) as Snapdragon X24 LTE (race): A Qualcomm LTE modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X50 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X50 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X51 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X51 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X52 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X52 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X53 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X53 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X55 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X55 5G (race): A Qualcomm 5G modem-RF system; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X60 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X60 5G (race): A Qualcomm 5G modem-RF system; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X61 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X61 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X62 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X62 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X63 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X63 5G (race): A Qualcomm 5G modem; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X65 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X65 5G (race): A Qualcomm 5G modem-RF system; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X70 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X70 5G (race): A Qualcomm 5G modem-RF system; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X75 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X75 5G (race): A Qualcomm 5G modem-RF system; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X80 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X80 5G (race): A Qualcomm 5G modem-RF system; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- X85 5G (×1): **to the Inbox** (judge unsure) as Snapdragon X85 5G (race): A Qualcomm 5G modem-RF system; unclear whether it integrates a CPU with memory controllers and other subsystems on one die.
+- Xilinx (×1): not an answer: A company name; its Zynq family is the SoC, but Xilinx alone is not a named chip.
+- Zoran Corporation (×1): not an answer: A company name, not a named chip or chip family.
+- ac (×1): not an answer: Not a chip; likely an abbreviation or a Unix command.
+- acronymic (×1): not an answer: An adjective, not a chip.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editing phrase, not a chip.
+- arm-socs-table (×1): not an answer: A data table file in the arm-socs project, not a chip.
+- books (×1): not an answer: Not a chip or chip family.
+- cellular modem (×1): not an answer: A generic device category, not a named chip.
+- check-features.py (×1): not an answer: A script filename, not a chip.
+- chronology (×1): not an answer: Not a chip or chip family.
+- controllers (×1): not an answer: Generic subsystem term, not a named chip.
+- convert-part-to-cores.py (×1): not an answer: A script filename, not a chip.
+- cores (×1): not an answer: Bare CPU cores are explicitly excluded.
+- cpuinfo-data (×1): not an answer: A data repository name, not a chip.
+- data (×1): not an answer: Not a chip or chip family.
+- decode-id-registers.py (×1): not an answer: A script filename, not a chip.
+- design (×1): not an answer: Not a chip or chip family.
+- generate-cpu-cores-table.py (×1): not an answer: A script filename, not a chip.
+- generate.py (×1): not an answer: A script filename, not a chip.
+- github (×1): not an answer: A platform, not a chip.
+- gitmodules (×1): not an answer: A git config file, not a chip.
+- gpages.juszkiewicz.com.pl/arm-socs-table/arm-socs.html (×1): not an answer: A web page URL, not a chip.
+- hrw (×1): not an answer: A username, not a chip.
+- iPod classic (×1): not an answer: A device that uses a chip, which is excluded.
+- iPod nano (×1): not an answer: A device that uses a chip, which is excluded.
+- iPod touch (×1): not an answer: A device that uses a chip, which is excluded.
+- iconX G310 (×1): **to the Inbox** (judge unsure) as iconX G310 (heisenbug): I don't recognise this product name, so a reviewer should check it.
+- import-cpuinfo.py (×1): not an answer: A script filename, not a chip.
+- improve this article (×1): not an answer: Wikipedia UI text, not a chip.
+- microcontrollers (×1): not an answer: A generic category of chip, not a named chip or family.
+- mixed reality (×1): not an answer: A display and interaction concept, not a chip.
+- mobile computing (×1): not an answer: A general field of computing, not a chip.
+- more citations (×1): not an answer: Page text, not a chip.
+- news (×1): not an answer: Not a chip.
+- newspapers (×1): not an answer: Not a chip.
+- overclocked (×1): not an answer: An operating condition, not a chip.
+- removed (×1): not an answer: Page text, not a chip.
+- requirements.txt (×1): not an answer: A Python dependency file, not a chip.
+- rv-generate.py (×1): not an answer: A script filename, not a chip.
+- rv-import-cpuinfo.py (×1): not an answer: A script filename, not a chip.
+- rz1717 (×1): **to the Inbox** (judge unsure) as RZ1717 (heisenbug): I do not recognise this as a known chip in the Renesas RZ family, so it goes to review.
+- scholar (×1): not an answer: Refers to Google Scholar or a researcher, not a chip.
+- single-core (×1): not an answer: A bare CPU core description, which the prompt excludes.
+- stock keeping unit (×1): not an answer: A retail inventory term, not a chip.
+- system name (×1): not an answer: A generic term, not a chip.
+- system-on-a-chip (×1): not an answer: The generic category itself, not a named chip or family.
+- system-on-chips (×1): not an answer: The generic category in plural, not a named chip or family.
+- systems on chips (×1): not an answer: The generic category, not a named chip or family.
+- tables.py (×1): not an answer: A script filename, not a chip.
+- technology (×1): not an answer: A general term, not a chip.
+- templates (×1): not an answer: A generic term, not a chip.
+- test_things.py (×1): not an answer: A test script filename, not a chip.
+- x86-16 (×1): not an answer: An architecture label for 16-bit x86 code, not a named system-on-chip.

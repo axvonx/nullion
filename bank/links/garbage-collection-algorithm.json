@@ -1,6 +1,7 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)",
  "answers": {
+  "Baker's algorithm": "https://en.wikipedia.org/wiki/Lamport's_bakery_algorithm",
   "Boehm GC": "https://en.wikipedia.org/wiki/Boehm_garbage_collector",
   "Cheney's algorithm": "https://en.wikipedia.org/wiki/Cheney%27s_algorithm",
   "Concurrent Mark Sweep": "https://en.wikipedia.org/wiki/Concurrent_mark_sweep_collector",
@@ -8,6 +9,7 @@
   "Parallel GC": "https://docs.oracle.com/en/java/javase/21/gctuning/parallel-collector1.html",
   "Serial GC": "https://docs.oracle.com/en/java/javase/21/gctuning/serial-collector1.html",
   "accurate garbage collection": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Conservative_vs._precise",
+  "concurrent garbage collection": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Concurrent_vs._stop-the-world",
   "conservative garbage collection": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Conservative_vs._precise",
   "generational garbage collection": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Generational_GC_(ephemeral_GC)",
   "incremental garbage collection": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Incremental_vs._stop-the-world",
@@ -15,7 +17,6 @@
   "mark-sweep": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Na%C3%AFve_mark-and-sweep",
   "reference counting": "https://en.wikipedia.org/wiki/Reference_counting",
   "tri-color marking": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Tri-color_marking",
-  "concurrent garbage collection": "https://en.wikipedia.org/wiki/Tracing_garbage_collection#Concurrent_vs._stop-the-world",
   "trial deletion": "https://en.wikipedia.org/wiki/Reference_counting#Dealing_with_reference_cycles"
  }
 }

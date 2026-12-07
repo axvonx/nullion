@@ -173,3 +173,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/storage-engine.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:19 UTC (Sonnet; precision check 7/8; flagged (stayed in the Inbox): MERGE (MERGE is a real MariaDB/MySQL pluggable engine listed on the MariaDB engines page, but the bare word is a common English word (alias rule) and the ClickHouse evidence is MergeTree, a different engine. Too generic as an entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): ISAM, MapDB, PalDB, SphinxSE, SwayDB, TideSQL, Xodus.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/storage-engine.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:46 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): DuckDB, MERGE, FEDERATED, SEQUENCE, VIDEX Storage Engine.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/storage-engine.md: 4.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

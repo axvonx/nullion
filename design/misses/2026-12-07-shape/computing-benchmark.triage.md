@@ -1,0 +1,251 @@
+# Missed-guess triage: computing-benchmark.md (2026-12-07)
+
+## computing-benchmark · Name a computing benchmark
+
+- BlazeMeter (×1): **in the Inbox only: still rejected in play until promoted**
+- AI Investigations (×1): not an answer: Marketing or product feature name rather than a benchmark or load-testing tool.
+- AI Observability (×1): not an answer: Observability category rather than a benchmark or load-testing tool.
+- AWS (×1): not an answer: Cloud provider rather than a benchmark or load-testing tool.
+- About (×1): not an answer: Website navigation text rather than a computing benchmark.
+- About Grafana Labs (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Actions (×1): not an answer: Generic navigation label rather than a benchmark or load-testing tool.
+- Actions CI/CD and automation (×1): not an answer: Website navigation text for CI/CD rather than a computing benchmark.
+- Activity (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Agent Observability (×1): not an answer: Observability category rather than a benchmark or load-testing tool.
+- Akamai CloudTest (×1): **to the Inbox** as Akamai CloudTest (heisenbug): Akamai CloudTest is a commercial cloud-based load and performance testing platform.
+- All Features (×1): not an answer: Website navigation text rather than a computing benchmark.
+- All Integrations (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Allow different roles to participate in the testing (×1): not an answer: Descriptive marketing text rather than a named benchmark or tool.
+- Application Observability (×1): not an answer: Observability category rather than a benchmark or load-testing tool.
+- Arize vs. Grafana Cloud (×1): not an answer: Product comparison page title rather than a computing benchmark.
+- At AWS re:Invent? Visit us in Booth #1312 (×1): not an answer: Conference promotional banner rather than a computing benchmark.
+- Bencher (×1): **to the Inbox** as Bencher (heisenbug): Bencher is a continuous benchmarking tool for tracking performance regressions in CI.
+- Blog (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Branches (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Bruno (×1): not an answer: Bruno is an API client for exploring and testing APIs, not a benchmarking or load-testing tool.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Build Build with Copilot (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Build with Copilot (×1): not an answer: Website navigation text rather than a computing benchmark.
+- Business insights (×1): not an answer: Generic business category rather than a computing benchmark.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text rather than a computing benchmark.
+- By Industry Healthcare (×1): not an answer: Website navigation label, not a computing benchmark.
+- Certifications (×1): not an answer: Website navigation label, not a computing benchmark.
+- Changelog (×1): not an answer: Release notes label, not a computing benchmark.
+- Cloud Provider Observability (×1): not an answer: Observability product category, not a computing benchmark.
+- Code (×1): not an answer: Generic term or navigation label, not a named benchmark.
+- Code Quality Quality analysis (×1): not an answer: Product feature description, not a computing benchmark.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Product feature description, not a computing benchmark.
+- Codespaces Cloud development environments (×1): not an answer: Cloud IDE product description, not a computing benchmark.
+- Community (×1): not an answer: Website navigation label, not a computing benchmark.
+- Community Forum (×1): not an answer: Website navigation label, not a computing benchmark.
+- Company About (×1): not an answer: Website navigation label, not a computing benchmark.
+- Contact (×1): not an answer: Website navigation label, not a computing benchmark.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Product feature description, not a computing benchmark.
+- Cost Management & Optimization (×1): not an answer: Cloud product category, not a computing benchmark.
+- Customer Stories (×1): not an answer: Website navigation label, not a computing benchmark.
+- Customer support (×1): not an answer: Website navigation label, not a computing benchmark.
+- Customize Copilot (×1): not an answer: Product feature label, not a computing benchmark.
+- Dashboard Templates (×1): not an answer: Monitoring product feature, not a computing benchmark.
+- Dashboards & Visualization (×1): not an answer: Monitoring product category, not a computing benchmark.
+- Database Observability (×1): not an answer: Monitoring product category, not a computing benchmark.
+- Datadog vs. Grafana Cloud (×1): not an answer: Product comparison page title, not a computing benchmark.
+- DeepfakeHTTP (×1): not an answer: Mock HTTP server tool for testing, not a benchmarking or load-testing tool.
+- Developer articles (×1): not an answer: Website navigation label, not a computing benchmark.
+- Developers Learn Documentation (×1): not an answer: Website navigation label, not a computing benchmark.
+- Digital Experience Monitoring (×1): not an answer: Monitoring product category, not a computing benchmark.
+- Do continuous performance testing (×1): not an answer: Marketing or navigation text, not a named benchmark or load-testing tool.
+- Do not share my personal information (×1): not an answer: A privacy footer link, not a benchmark or load-testing tool.
+- Docs (×1): not an answer: A generic navigation link, not a named benchmark.
+- Documentation (×1): not an answer: A generic navigation link, not a named benchmark.
+- Dynatrace vs. Grafana Cloud (×1): not an answer: A product comparison page title, not a benchmark or load-testing tool.
+- Elasticsearch vs. Grafana Cloud (×1): not an answer: A product comparison page title, not a benchmark or load-testing tool.
+- Enterprises (×1): not an answer: A generic audience navigation link, not a benchmark.
+- Evaluate GitHub Why GitHub (×1): not an answer: GitHub marketing navigation text, not a benchmark.
+- Events & webinars (×1): not an answer: A generic navigation link, not a benchmark.
+- Explore Trending repos (×1): not an answer: A GitHub navigation link, not a benchmark.
+- Financial services (×1): not an answer: An industry vertical label, not a benchmark.
+- Fork 266 (×1): not an answer: A GitHub repository fork count button, not a benchmark.
+- Fork 28 (×1): not an answer: A GitHub repository fork count button, not a benchmark.
+- Fork 9 (×1): not an answer: A GitHub repository fork count button, not a benchmark.
+- Frontend Observability (×1): not an answer: An observability product category, not a benchmark or load-testing tool.
+- Full-Stack Observability (×1): not an answer: An observability product category, not a benchmark or load-testing tool.
+- GetPageSpeed Amplify (×1): not an answer: A server monitoring tool rather than a benchmark or load-testing tool.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Product marketing text for a security suite, not a benchmark.
+- GitHub Repository hosting (×1): not an answer: A product feature description, not a benchmark.
+- GitHub Sponsors (×1): not an answer: A funding program, not a benchmark.
+- GitHub Status (×1): not an answer: A service status page, not a benchmark.
+- Government (×1): not an answer: An industry vertical label, not a benchmark.
+- Grafana Cloud Status (×1): not an answer: A service status page, not a benchmark.
+- Grafana Cloud k6 (×1): **to the Inbox** as Grafana Cloud k6 (race): Grafana's managed cloud load-testing service based on k6.
+- HTTPie (×1): not an answer: An HTTP client and API testing tool, not a benchmark or load-testing tool.
+- HTTPie Desktop (×1): not an answer: HTTPie Desktop is an API client and debugging tool rather than a benchmarking or load-testing tool.
+- Healthcare (×1): not an answer: Generic industry label, not a computing benchmark.
+- Hey AI (×1): not an answer: Website navigation or product text, not a computing benchmark.
+- HiBench (×1): **to the Inbox** as HiBench (heisenbug): HiBench is Intel's open-source big data micro-benchmark suite.
+- How you plan to run the test (×1): not an answer: A prose heading rather than a named benchmark.
+- HttpMaster (×1): not an answer: HttpMaster is an API testing and debugging tool rather than a benchmarking or load-testing tool.
+- Improve the solution’s reliability and usability (×1): not an answer: A prose phrase rather than a named benchmark.
+- Incident Response & Management (×1): not an answer: A product category or navigation label, not a benchmark.
+- Infrastructure & Cloud Observability (×1): not an answer: A product category or navigation label, not a benchmark.
+- Insights (×1): not an answer: A generic UI or navigation label, not a benchmark.
+- Integrations (×1): not an answer: A generic UI or navigation label, not a benchmark.
+- Issues 11 (×1): not an answer: A repository UI tab label, not a benchmark.
+- Keploy (×1): not an answer: Keploy is an API test-generation and mocking tool rather than a benchmarking or load-testing tool.
+- Kubernetes Monitoring (×1): not an answer: A generic monitoring category, not a named benchmark.
+- LICENSE (×1): not an answer: A repository filename, not a benchmark.
+- LLMPerf (×1): **to the Inbox** as LLMPerf (heisenbug): LLMPerf is an open-source benchmarking tool for evaluating LLM inference performance.
+- LangSmith vs. Grafana Cloud (×1): not an answer: A comparison page title, not a benchmark.
+- Langfuse vs. Grafana Cloud (×1): not an answer: A comparison page title, not a benchmark.
+- Legal & Security (×1): not an answer: A website footer or navigation label, not a benchmark.
+- Load testing tools (×1): not an answer: A generic category phrase rather than a named tool or benchmark.
+- MIT license (×1): not an answer: A software license, not a benchmark.
+- Manage cookies (×1): not an answer: A website cookie-consent label, not a benchmark.
+- Manufacturing (×1): not an answer: A generic industry label, not a benchmark.
+- Migrate to OpenTelemetry (×1): not an answer: A documentation or navigation link, not a benchmark.
+- NBomber (×1): **to the Inbox** as NBomber (heisenbug): NBomber is an open-source load-testing framework for .NET.
+- Name (×1): not an answer: A generic word and UI label, not a benchmark or load-testing tool.
+- Netling (×1): **to the Inbox** as Netling (heisenbug): Netling is an open-source HTTP load-testing and benchmarking tool for .NET.
+- New Relic vs. Grafana Cloud (×1): not an answer: A product comparison page title rather than a benchmark.
+- NewRelic (×1): not an answer: New Relic is an observability and APM platform, not a benchmark or load-testing tool.
+- Nonprofits (×1): not an answer: A generic website navigation label, not a benchmark.
+- Notifications (×1): not an answer: A generic UI feature name, not a benchmark.
+- Observability Survey & Reports (×1): not an answer: A report or survey title, not a benchmark.
+- Online curl command line builde (×1): not an answer: A truncated description of an online curl builder, not a benchmark.
+- OrcaReplay (×1): not an answer: Not a recognized computing benchmark or load-testing tool.
+- PagerDuty vs. Grafana Cloud (×1): not an answer: A product comparison page title rather than a benchmark.
+- Parsistent (×1): not an answer: Not a recognized computing benchmark or load-testing tool.
+- Partners (×1): not an answer: A generic website navigation label, not a benchmark.
+- Performance & Load Testing (×1): not an answer: A generic category name rather than a specific benchmark or tool.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing copy for a support tier, not a benchmark.
+- Pricing (×1): not an answer: A generic website navigation label, not a benchmark.
+- Privacy (×1): not an answer: A generic website navigation label, not a benchmark.
+- Projects (×1): not an answer: A generic UI label, not a benchmark.
+- Proxyman (×1): not an answer: Proxyman is an HTTP debugging proxy, not a benchmark or load-testing tool.
+- Pull requests 9 (×1): not an answer: GitHub UI text, not a benchmark.
+- README (×1): not an answer: A documentation filename, not a benchmark.
+- README.md (×1): not an answer: A documentation filename, not a benchmark.
+- Rally (×1): **to the Inbox** as Rally (heisenbug): Rally (esrally) is the official benchmarking framework for Elasticsearch and OpenSearch.
+- RapidAPI (×1): not an answer: RapidAPI is an API marketplace and development platform, not a benchmark.
+- Readme (×1): not an answer: A documentation filename, not a benchmark.
+- RedLine13 (×1): **to the Inbox** as RedLine13 (heisenbug): RedLine13 is a cloud-based load-testing platform for running performance tests.
+- Reload (×1): not an answer: UI action text, not a named benchmark or load-testing tool.
+- Report repository (×1): not an answer: GitHub UI link text, not a benchmark or load-testing tool.
+- Resource center (×1): not an answer: Website navigation link, not a benchmark or load-testing tool.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a benchmark or load-testing tool.
+- Resterm (×1): not an answer: Not a known named benchmark or load-testing tool.
+- Scaled Prometheus (×1): not an answer: Product/monitoring feature name, not a benchmark or load-testing tool.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Product feature description, not a benchmark or load-testing tool.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Product feature description, not a benchmark or load-testing tool.
+- Security (×1): not an answer: General topic or navigation label, not a named benchmark.
+- Security and quality (×1): not an answer: General topic or navigation label, not a named benchmark.
+- See all industries (×1): not an answer: Website navigation link, not a benchmark or load-testing tool.
+- Set the rate frequency (×1): not an answer: Configuration instruction, not a named benchmark or tool.
+- Set the timeUnit options to 1s (×1): not an answer: Configuration instruction, not a named benchmark or tool.
+- Sign up (×1): not an answer: UI button text, not a benchmark or load-testing tool.
+- Site Reliability (×1): not an answer: Engineering discipline, not a named benchmark or load-testing tool.
+- Skip to content (×1): not an answer: Web accessibility link, not a benchmark or load-testing tool.
+- Small and medium teams (×1): not an answer: Website audience or pricing segment, not a benchmark.
+- Software performance testing (×1): not an answer: General testing discipline, not a named benchmark or tool.
+- Splunk vs. Grafana Cloud (×1): not an answer: Product comparison heading, not a benchmark or load-testing tool.
+- Star 3.8k (×1): not an answer: GitHub star count UI text, not a benchmark.
+- Star 87 (×1): not an answer: GitHub star count UI text, not a benchmark.
+- Startups (×1): not an answer: Website navigation or audience label, not a benchmark.
+- Status (×1): not an answer: UI or navigation label, not a named benchmark.
+- Support Customer support (×1): not an answer: Website navigation text, not a benchmark or load-testing tool.
+- Synthetic Monitoring (×1): not an answer: Monitoring practice/category, not a named benchmark or load-testing tool.
+- Tags (×1): not an answer: A generic label or UI element, not a named benchmark.
+- Terms (×1): not an answer: A generic word or footer link, not a named benchmark.
+- Terms of Service (×1): not an answer: A legal document, not a computing benchmark.
+- The criteria for acceptable performance (×1): not an answer: A descriptive phrase rather than a named benchmark.
+- The flows or components you want to test (×1): not an answer: A descriptive phrase rather than a named benchmark.
+- The number of requests per iteration is 1 (×1): not an answer: A sentence describing configuration, not a named benchmark.
+- Track and report app performance and reliability over time (×1): not an answer: A feature description rather than a named benchmark.
+- Trademark Policy (×1): not an answer: A legal policy page, not a computing benchmark.
+- Training (×1): not an answer: A generic term, not a named benchmark or load-testing tool.
+- Trending repos (×1): not an answer: A GitHub navigation section, not a computing benchmark.
+- Trust Center (×1): not an answer: A security/compliance portal, not a computing benchmark.
+- VBench (×1): **to the Inbox** as VBench (heisenbug): VBench is a named benchmark suite for evaluating video generative models.
+- View all files (×1): not an answer: A GitHub UI button label, not a computing benchmark.
+- Voiden (×1): not an answer: An API development tool, not a benchmark or load-testing tool.
+- Webhook Debugger (×1): not an answer: A debugging utility for webhooks rather than a benchmark.
+- What's in the free tier? (×1): not an answer: A pricing FAQ question, not a computing benchmark.
+- Whisper (×1): not an answer: An automatic speech recognition model, not a benchmark.
+- Why GitHub (×1): not an answer: A marketing page title, not a computing benchmark.
+- Yaak (×1): not an answer: A desktop API client, not a benchmark or load-testing tool.
+- adding citations to reliable sources (×1): not an answer: A descriptive phrase, not a named benchmark.
+- algorithms (×1): not an answer: A generic computing noun, not a named benchmark.
+- andriisoldatenko (×1): not an answer: A GitHub username, not a computing benchmark.
+- architectures (×1): not an answer: A generic computing noun, not a named benchmark.
+- awesome-http-benchmark (×1): not an answer: A curated list of benchmarking tools, not a benchmark itself.
+- awesome-performance-testing (×1): not an answer: A curated list of performance testing resources, not a benchmark itself.
+- benchmark (×1): not an answer: A generic term rather than a named benchmark program, suite, or tool.
+- benchmarks (×1): not an answer: A generic plural noun rather than a named benchmark program, suite, or tool.
+- cURL (×1): not an answer: A data transfer tool and library, not a benchmarking or load-testing tool.
+- checks (×1): not an answer: A generic term rather than a named benchmark.
+- code density (×1): not an answer: A property of compiled code rather than a benchmark program or tool.
+- color-coded (×1): not an answer: An adjective describing visual formatting, not a benchmark.
+- compilers (×1): not an answer: A category of software tools, not a benchmark.
+- computational performance (×1): not an answer: A general concept or metric rather than a named benchmark.
+- computer architecture (×1): not an answer: A field of computing, not a benchmark.
+- computer files (×1): not an answer: A general computing concept, not a benchmark.
+- computer hardware (×1): not an answer: A general category of physical components, not a benchmark.
+- computer program (×1): not an answer: A generic term for software, not a named benchmark.
+- computing (×1): not an answer: A broad field, not a named benchmark.
+- constant arrival rate executor (×1): not an answer: A workload executor mode within load-testing tools like k6, not a standalone benchmark tool.
+- continuous integration (×1): not an answer: A software development practice, not a benchmark.
+- data block (×1): not an answer: A unit of data storage, not a benchmark.
+- database management systems (×1): not an answer: A category of software, not a benchmark.
+- deep learning (×1): not an answer: A machine learning subfield, not a benchmark.
+- disaster recovery (×1): not an answer: An IT resilience practice, not a benchmark.
+- embedded systems (×1): not an answer: A category of computer systems, not a benchmark.
+- exporting (×1): not an answer: A general action, not a benchmark.
+- floating point (×1): not an answer: A numerical representation, not a benchmark.
+- floating point operation (×1): not an answer: A basic arithmetic operation, not a named benchmark.
+- get proportion of each operation (×1): not an answer: A descriptive phrase rather than a named benchmark.
+- github/ workflows (×1): not an answer: A directory convention for GitHub Actions, not a benchmark.
+- grid computing (×1): not an answer: A distributed computing paradigm, not a named benchmark or load-testing tool.
+- hard disk (×1): not an answer: A storage hardware component, not a benchmark program or tool.
+- http-benchmarking (×1): not an answer: A generic topic label rather than a specific named benchmarking tool.
+- http://www.vanheusden.com/httping/ (×1): not an answer: A URL rather than the name of a benchmark program or tool.
+- https://github.com/aliesbelik/load-testing-toolkit (×1): not an answer: A repository URL rather than a named benchmark or load-testing tool.
+- https://github.com/marmelab/awesome-rest (×1): not an answer: A URL to a curated list, not a benchmark.
+- https://github.com/mrmykey/awesome-http-clients (×1): not an answer: A URL to a curated list, not a benchmark.
+- https://github.com/stepci/awesome-api-clients (×1): not an answer: A URL to a curated list, not a benchmark.
+- improve it (×1): not an answer: A prose fragment, not a computing benchmark.
+- improve this article (×1): not an answer: A wiki notice fragment, not a computing benchmark.
+- lambda-tensorflow-benchmark (×1): **to the Inbox** as lambda-tensorflow-benchmark (heisenbug): Lambda Labs' open-source TensorFlow GPU benchmarking suite.
+- line graphs (×1): not an answer: A data visualization type, not a benchmark.
+- load testing (×1): not an answer: A testing methodology rather than a named benchmark or tool.
+- measure performance of a computer's basic components [ 10 ] (×1): not an answer: A prose fragment with a citation, not a named benchmark.
+- megahertz myth (×1): not an answer: A concept about clock speed versus performance, not a benchmark.
+- memory latency (×1): not an answer: A performance metric, not a benchmark program or tool.
+- microarchitectural (×1): not an answer: An adjective describing CPU design, not a benchmark.
+- more citations (×1): not an answer: A wiki notice fragment, not a benchmark.
+- more modern replacement (×1): not an answer: A prose fragment, not a benchmark.
+- newspapers (×1): not an answer: Not a computing benchmark.
+- normally abstracted from actual program (×1): not an answer: A prose fragment, not a benchmark.
+- nuclear weapon (×1): not an answer: Not a computing benchmark.
+- open source is at the heart of everything we do (×1): not an answer: A prose slogan, not a benchmark.
+- openssl speed (×1): **to the Inbox** as openssl speed (race): OpenSSL's built-in benchmarking command for measuring cryptographic algorithm performance.
+- partitions (×1): not an answer: A storage or mathematical concept, not a benchmark.
+- performance (×1): not an answer: A general property rather than a named benchmark program or tool.
+- performance per watt (×1): not an answer: An efficiency metric rather than a named benchmark program or tool.
+- popular kernel (×1): not an answer: A generic phrase rather than a named benchmark.
+- random access (×1): not an answer: A memory access pattern rather than a named benchmark.
+- real-time computing (×1): not an answer: A computing paradigm rather than a named benchmark.
+- redirect-checker (×1): not an answer: A generic utility phrase rather than a named benchmark or load-testing tool.
+- relational database (×1): not an answer: A database category rather than a named benchmark.
+- requests per second (×1): not an answer: A throughput metric rather than a named benchmark program or tool.
+- retired on January 31 (×1): not an answer: A text fragment rather than a named benchmark.
+- service level agreements (×1): not an answer: A service contract rather than a named benchmark.
+- smoke test (×1): not an answer: A testing methodology rather than a named benchmark program or tool.
+- soak test (×1): not an answer: A testing methodology rather than a named benchmark program or tool.
+- software (×1): not an answer: A general computing term rather than a named benchmark.
+- spreadsheet (×1): not an answer: An application category rather than a named benchmark.
+- storage devices (×1): not an answer: A hardware category rather than a named benchmark.
+- talk page (×1): not an answer: A wiki discussion page rather than a named benchmark.
+- text-to-video (×1): not an answer: A generative AI task rather than a named benchmark.
+- user's application software (×1): not an answer: A generic phrase rather than a named benchmark.
+- virtual users (×1): not an answer: A load-testing concept rather than a named benchmark tool.
+- virtualization (×1): not an answer: A computing technology rather than a named benchmark.
+- write program based on the proportion above (×1): not an answer: An instruction fragment rather than a named benchmark.

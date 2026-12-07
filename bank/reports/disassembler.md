@@ -156,3 +156,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/disassembler.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Mocha, Bytecode Viewer, Hiew, Jakstab, SmartDec.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/disassembler.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): BAP, JPEXS Free Flash Decompiler, Bastard, CIASDIS, Lida, SharpDisasm, objconv, REC Studio, obj2asm, BeaEngine, rev.ng.
+- Folded into an existing answer as an alias (3): IDA Freeware -> IDA Pro, Hex-Rays Decompiler -> Hex-Rays, IDA Free -> IDA Pro.
+- Rejected to design/inbox-rejected/disassembler.md: 14.
+- Left for you in the Inbox: 11 (10 unsure, 1 titles to name, 0 clash with a tiered name).

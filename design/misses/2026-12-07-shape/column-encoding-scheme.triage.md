@@ -1,0 +1,372 @@
+# Missed-guess triage: column-encoding-scheme.md (2026-12-07)
+
+## column-encoding-scheme · Name a column encoding scheme
+
+- plain (×1): **in the Inbox only: still rejected in play until promoted**
+- #CONF 2014 (×1): not an answer: A conference reference, not a column encoding scheme.
+- /docs/llms.txt (×1): not an answer: A documentation file path, not a column encoding scheme.
+- ALTER TABLE (×1): not an answer: A SQL DDL statement, not a column encoding scheme.
+- AZ64 (×1): **to the Inbox** as AZ64 (race): Amazon Redshift's proprietary compression encoding for numeric and date/time columns.
+- Adaptive Codec Selection (×1): not an answer: A documentation heading rather than a named column encoding scheme.
+- Aggregate Functions (×1): not an answer: A SQL query feature, not a column encoding scheme.
+- Aggregate function types (×1): not an answer: A documentation heading, not a column encoding scheme.
+- Amazon Redshift (×1): not an answer: A cloud data warehouse product, not a column encoding scheme.
+- Amazon reviews (×1): not an answer: A sample dataset or topic, not a column encoding scheme.
+- Apache ORC (×1): not an answer: A columnar file format, not a column encoding scheme itself.
+- Apache Software Foundation (×1): not an answer: A software organization, not a column encoding scheme.
+- Argentina (×1): not an answer: A country, not a column encoding scheme.
+- BIGINT (×1): not an answer: A SQL integer data type, not a column encoding scheme.
+- BIGINT/INT8 (×1): not an answer: SQL integer data types, not a column encoding scheme.
+- Base value (×1): not an answer: A concept used within encodings like frame-of-reference, not a named encoding scheme.
+- Beta and experimental features (×1): not an answer: A documentation heading, not a column encoding scheme.
+- Binary Protocol Extensions (×1): not an answer: A protocol documentation heading, not a column encoding scheme.
+- Binary encoding (×1): not an answer: A generic data representation rather than a specific named column-store encoding scheme.
+- Byte dictionary (×1): **to the Inbox** as Byte dictionary (race): Amazon Redshift's BYTEDICT column encoding that maps unique values to 1-byte indices.
+- CHECK DATABASE (×1): not an answer: A SQL maintenance statement, not a column encoding scheme.
+- CHECK GRANT (×1): not an answer: A SQL statement, not a column encoding scheme.
+- CHECK TABLE (×1): not an answer: A SQL maintenance statement, not a column encoding scheme.
+- CREATE Overview (×1): not an answer: A documentation heading, not a column encoding scheme.
+- CREATE TABLE (×1): not an answer: A SQL DDL statement, not a column encoding scheme.
+- Choosing between LZ4 (×1): not an answer: A documentation heading, not a column encoding scheme.
+- ClickHouse Documentation home page (×1): not an answer: This is a documentation page title, not a column encoding scheme.
+- Column Encodings (×1): not an answer: This is a general topic heading rather than a specific named encoding scheme.
+- Composite types (×1): not an answer: This refers to a category of data types, not a column encoding scheme.
+- Contributing to Parquet-Java (×1): not an answer: This is a documentation page title, not a column encoding scheme.
+- Create documentation issue (×1): not an answer: This is a documentation link/action, not a column encoding scheme.
+- DATE (×1): not an answer: DATE is a SQL data type, not a column encoding scheme.
+- DECIMAL (×1): not an answer: DECIMAL is a SQL data type, not a column encoding scheme.
+- DECIMAL/NUMERIC (×1): not an answer: This refers to SQL numeric data types, not a column encoding scheme.
+- DESCRIBE FILESYSTEM CACHE (×1): not an answer: This is a ClickHouse SQL statement, not a column encoding scheme.
+- DESCRIBE TABLE (×1): not an answer: This is a SQL statement, not a column encoding scheme.
+- DIRECT (×1): **to the Inbox** as Direct (heisenbug): Direct encoding is a named integer encoding scheme in Apache ORC.
+- Database Developer Guide (×1): not an answer: This is a documentation title, not a column encoding scheme.
+- Database Engines (×1): not an answer: This is a database architecture concept/doc section, not a column encoding scheme.
+- Date and time types (×1): not an answer: This refers to a category of data types, not a column encoding scheme.
+- Delta base (×1): not an answer: Not a standard named column encoding scheme (unlike delta encoding or patched base).
+- Detailed comparison on five tables (×1): not an answer: This is a documentation/benchmark heading, not a column encoding scheme.
+- Dev Develop (×1): not an answer: This is navigation/UI text, not a column encoding scheme.
+- Developer Guide Sub-Projects (×1): not an answer: This is a documentation heading, not a column encoding scheme.
+- Direct (×1): already added to the Inbox earlier in this run: Direct encoding is a named integer encoding scheme in Apache ORC.
+- Distributed DDL (×1): not an answer: This is a distributed query execution feature, not a column encoding scheme.
+- Doc Documentation (×1): not an answer: This is navigation/UI text, not a column encoding scheme.
+- Document Conventions (×1): not an answer: This is a documentation section, not a column encoding scheme.
+- Documentation (×1): not an answer: This is a general term/navigation link, not a column encoding scheme.
+- Documentation Overview Motivation (×1): not an answer: This is a documentation heading, not a column encoding scheme.
+- EXECUTE AS (×1): not an answer: This is a SQL clause/statement, not a column encoding scheme.
+- Encoding (×1): not an answer: Generic term rather than a specific named column encoding scheme.
+- Encoding type (×1): not an answer: Generic phrase rather than a specific named column encoding scheme.
+- Encodings | Parquet Parquet Documentation (×1): not an answer: Documentation page title rather than a column encoding scheme.
+- Encryption Codecs (×1): not an answer: Category heading rather than a column encoding scheme.
+- Encryption Codecs AES_128_GCM_SIV (×1): not an answer: Encryption cipher rather than a column encoding scheme.
+- FIXED_LEN_BYTE_ARRAY (×1): not an answer: Parquet physical data type rather than an encoding scheme.
+- File Format Binary Protocol Extensions (×1): not an answer: Documentation section title rather than a column encoding scheme.
+- Format Settings (×1): not an answer: Configuration section rather than a column encoding scheme.
+- Functions Overview (×1): not an answer: Documentation section title rather than a column encoding scheme.
+- General Purpose Codecs (×1): not an answer: Category heading rather than a column encoding scheme.
+- General Purpose Codecs NONE (×1): not an answer: Indicates no compression rather than a column encoding scheme.
+- Gitiles (×1): not an answer: Git web repository browser rather than a column encoding scheme.
+- HYPOTHETICAL INDEX (×1): not an answer: Database index concept rather than a column encoding scheme.
+- HYPOTHETICAL PROJECTION (×1): not an answer: Database projection concept rather than a column encoding scheme.
+- HelloWorldFoobarABCDEF (×1): not an answer: Placeholder text rather than a column encoding scheme.
+- Hive-4123 (×1): not an answer: Apache Hive issue identifier rather than a column encoding scheme.
+- Home (×1): not an answer: Navigation label rather than a column encoding scheme.
+- INFORMATION_SCHEMA (×1): not an answer: SQL metadata schema rather than a column encoding scheme.
+- INSERT INTO (×1): not an answer: SQL statement rather than a column encoding scheme.
+- INTEGER (×1): not an answer: Data type rather than a column encoding scheme.
+- INTEGER/INT (×1): not an answer: Data type rather than a column encoding scheme.
+- It allows readers to seek in to a stream (×1): not an answer: Documentation sentence fragment rather than a column encoding scheme.
+- It does not require padding the stream to the cipher length (×1): not an answer: Documentation sentence fragment rather than a column encoding scheme.
+- Join . Only supported the default compression (×1): not an answer: Documentation sentence fragment rather than a column encoding scheme.
+- LZO (×1): not an answer: General-purpose byte compressor, which is excluded by the prompt.
+- List of data types (×1): not an answer: A documentation section heading, not a column encoding scheme.
+- List of statements (×1): not an answer: A documentation section heading, not a column encoding scheme.
+- Literals (×1): not an answer: A language syntax concept for constant values, not a column encoding scheme.
+- MASKING POLICY (×1): not an answer: A SQL data-masking/access-control feature, not a column encoding scheme.
+- MOSTLY16 (×1): **to the Inbox** as MOSTLY16 (race): An Amazon Redshift column compression encoding that stores most values in 16 bits.
+- MOSTLY32 (×1): **to the Inbox** as MOSTLY32 (race): An Amazon Redshift column compression encoding that stores most values in 32 bits.
+- MOSTLY8 (×1): **to the Inbox** as MOSTLY8 (race): An Amazon Redshift column compression encoding that stores most values in 8 bits.
+- MergeTree tables settings (×1): not an answer: A ClickHouse configuration/documentation section, not a column encoding scheme.
+- Mostly n (×1): not an answer: A generic placeholder description rather than a specific named encoding like MOSTLY8, MOSTLY16, or MOSTLY32.
+- NAMED COLLECTION (×1): not an answer: A ClickHouse SQL feature for storing named parameter sets, not a column encoding scheme.
+- Network types (×1): not an answer: A category of data types, not a column encoding scheme.
+- News (×1): not an answer: A generic word or website section, not a column encoding scheme.
+- Nullable and optional types (×1): not an answer: A category of data types, not a column encoding scheme.
+- Numeric types (×1): not an answer: A category of data types, not a column encoding scheme.
+- ORC source code (×1): not an answer: A reference to Apache ORC's codebase rather than an encoding scheme.
+- Optimizing ClickHouse with Schemas and Codecs (×1): not an answer: An article or talk title, not a column encoding scheme.
+- Original data value (×1): not an answer: A generic phrase, not a named column encoding scheme.
+- Original value (×1): not an answer: A generic phrase, not a named column encoding scheme.
+- PARALLEL WITH (×1): not an answer: A SQL syntax clause, not a column encoding scheme.
+- Presentations Spark Summit 2020 (×1): not an answer: A conference presentation listing, not a column encoding scheme.
+- Privacy (×1): not an answer: A general topic or policy page, not a column encoding scheme.
+- Protocol Buffers (×1): not an answer: A general-purpose data serialization format, not a column-store encoding scheme.
+- REPLACE TABLE (×1): not an answer: A SQL DDL statement, not a column encoding scheme.
+- RFC 8452 (×1): not an answer: An IETF specification for AES-GCM-SIV encryption, not a column encoding scheme.
+- ROW POLICY (×1): not an answer: A SQL row-level security feature, not a column encoding scheme.
+- Raise issue (×1): not an answer: This is a web UI or GitHub link label, not a column encoding scheme.
+- Regular functions (×1): not an answer: This is a documentation section heading, not a column encoding scheme.
+- Rel Releases (×1): not an answer: This is a documentation navigation label, not a column encoding scheme.
+- Related content (×1): not an answer: This is a webpage sidebar heading, not a column encoding scheme.
+- Repetition and definition levels (×1): not an answer: These are structural metadata levels for nested schemas in Dremel and Parquet rather than a column encoding scheme.
+- ReplicatedMergeTree (×1): not an answer: This is a ClickHouse table engine, not a column encoding scheme.
+- Run (×1): not an answer: Too generic and incomplete to name a specific column encoding scheme.
+- Run Length Encoding / Bit-Packing Hybrid (×1): **to the Inbox** as Run Length Encoding / Bit-Packing Hybrid (race): Named hybrid encoding in the Apache Parquet specification.
+- Run-length (×1): the model's name 'Run-length encoding' is already in the bank: Classic column-store encoding that stores repeated values as a count and value.
+- SET ROLE (×1): not an answer: This is a SQL statement, not a column encoding scheme.
+- SETTINGS PROFILE (×1): not an answer: This is a database configuration entity, not a column encoding scheme.
+- SMALLINT (×1): not an answer: This is a SQL data type, not a column encoding scheme.
+- SMALLINT/INT2 (×1): not an answer: This is a SQL data type, not a column encoding scheme.
+- SQL Reference (×1): not an answer: This is a documentation section title, not a column encoding scheme.
+- SZ3 Lossy Compressor (×1): **to the Inbox** as SZ3 (heisenbug): A specialized error-bounded lossy compressor for scientific and floating-point column data.
+- Selecting a Codec by Data Type (×1): not an answer: This is a documentation heading, not a column encoding scheme.
+- Semi-structured types (×1): not an answer: This is a data type category, not a column encoding scheme.
+- Server Settings (×1): not an answer: This is a documentation heading, not a column encoding scheme.
+- Session Settings (×1): not an answer: This is a documentation heading, not a column encoding scheme.
+- Set . Only supported the default compression (×1): not an answer: This is a sentence fragment from documentation, not a column encoding scheme.
+- Short Repeat (×1): **to the Inbox** as Short Repeat (heisenbug): A named integer sub-encoding in Apache ORC's RLEv2 specification.
+- Signed Original (×1): not an answer: Not a recognized column encoding scheme.
+- Skip to main content (×1): not an answer: This is a web accessibility navigation link, not a column encoding scheme.
+- Special Data Types (×1): not an answer: This is a documentation heading, not a column encoding scheme.
+- Specialized Codecs (×1): not an answer: This is a documentation category heading, not a specific column encoding scheme.
+- Specialized Codecs Delta (×1): not an answer: Documentation section heading rather than a single named column encoding scheme.
+- Specialized types (×1): not an answer: Data type category heading rather than a column encoding scheme.
+- Sri Lanka (×1): not an answer: A country, not a column encoding scheme.
+- Statements List of statements (×1): not an answer: SQL documentation heading rather than a column encoding scheme.
+- String types (×1): not an answer: Data type category rather than a column encoding scheme.
+- Suggest edits (×1): not an answer: Documentation UI link text rather than a column encoding scheme.
+- TABLE CREATE TABLE (×1): not an answer: SQL DDL documentation heading rather than a column encoding scheme.
+- TEMPORARY TABLE (×1): not an answer: SQL table type rather than a column encoding scheme.
+- TIMESTAMP (×1): not an answer: SQL data type rather than a column encoding scheme.
+- TIMESTAMPTZ (×1): not an answer: SQL data type rather than a column encoding scheme.
+- Table Engines (×1): not an answer: Database storage engine concept rather than a column encoding scheme.
+- Table functions (×1): not an answer: SQL/database feature rather than a column encoding scheme.
+- Talk Talks (×1): not an answer: Navigation or wiki link text rather than a column encoding scheme.
+- Terms (×1): not an answer: Generic link or glossary label rather than a column encoding scheme.
+- The IV does not need to be randomly generated (×1): not an answer: A sentence from cryptography documentation rather than a column encoding scheme.
+- The encoding is finalized (×1): not an answer: A descriptive status sentence rather than a named column encoding scheme.
+- Unique data value (×1): not an answer: A descriptive phrase rather than a named column encoding scheme.
+- United States of America (×1): not an answer: A country, not a column encoding scheme.
+- Unsigned Original (×1): not an answer: A table header or descriptive phrase rather than a named column encoding scheme.
+- User Defined Functions (×1): not an answer: A database programmability feature rather than a column encoding scheme.
+- Vector search with quantized codecs (×1): not an answer: A documentation or article title rather than a single named column encoding scheme.
+- Venezuela (×1): not an answer: A country, not a column encoding scheme.
+- View a markdown version of this page (×1): not an answer: Documentation UI action text rather than a column encoding scheme.
+- View all formats (×1): not an answer: Documentation UI action text rather than a column encoding scheme.
+- Width in Bits (×1): not an answer: A table column header or attribute rather than a named column encoding scheme.
+- Window functions (×1): not an answer: Window functions are a SQL query feature, not a column encoding scheme.
+- Working with time series data in ClickHouse (×1): not an answer: This is a documentation or article title rather than an encoding scheme.
+- ZSTD compression algorithm (×1): not an answer: Zstandard is a general-purpose byte compressor, which is excluded.
+- Zstandard (×1): not an answer: Zstandard is a general-purpose byte compressor, which is excluded.
+- adaptive_codec_selection_period (×1): not an answer: This is a ClickHouse configuration setting, not a column encoding scheme.
+- axislebabbleyhood (×1): not an answer: This is not a real or recognized encoding scheme.
+- blog post (×1): not an answer: A blog post is a type of publication, not a column encoding scheme.
+- bytes 0 to 2 (×1): not an answer: This describes a byte offset range rather than a named encoding scheme.
+- bytes 3 to 4 (×1): not an answer: This describes a byte offset range rather than a named encoding scheme.
+- bytes 5 to 7 (×1): not an answer: This describes a byte offset range rather than a named encoding scheme.
+- bytes 8 to 15 (×1): not an answer: This describes a byte offset range rather than a named encoding scheme.
+- clickhouse-compressor (×1): not an answer: This is a command-line utility in ClickHouse, not a column encoding scheme.
+- compression (×1): not an answer: Compression is a general concept, not a specific named column encoding scheme.
+- data compression algorithm (×1): not an answer: This is a generic category rather than a named column encoding scheme.
+- data streams unencrypted (×1): not an answer: This describes an encryption state for streams, not a column encoding scheme.
+- deprecated bit-packing (×1): not an answer: This is a status-prefixed description rather than the canonical name of an encoding scheme.
+- enable_adaptive_codec_selection (×1): not an answer: This is a ClickHouse configuration setting, not a column encoding scheme.
+- encrypted unmasked (×1): not an answer: This describes an encryption mode rather than a column encoding scheme.
+- encryption (×1): not an answer: Encryption is a general security concept, not a column encoding scheme.
+- encryption variant 1..N (×1): not an answer: This is a generic placeholder description, not a named column encoding scheme.
+- footer (×1): not an answer: A footer is a file format section, not a column encoding scheme.
+- histogram_metric_log (×1): not an answer: This is a ClickHouse system table, not a column encoding scheme.
+- https://en.wikipedia.org/wiki/Incremental_encoding (×1): not an answer: This is a URL rather than the name of a column encoding scheme.
+- https://en.wikipedia.org/wiki/LEB128 (×1): not an answer: This is a URL rather than the name of a column encoding scheme.
+- https://en.wikipedia.org/wiki/LEB128#Unsigned_LEB128) (×1): not an answer: This is a URL rather than the name of a column encoding scheme.
+- hypothetical_indexes (×1): not an answer: A database indexing feature for testing query plans, not a column encoding scheme.
+- hypothetical_projections (×1): not an answer: A database query-planning feature, not a column encoding scheme.
+- index streams unencrypted (×1): not an answer: A file-format encryption/stream metadata concept rather than a column encoding scheme.
+- keeper_storage (×1): not an answer: A ClickHouse Keeper storage component, not a column encoding scheme.
+- mergeTreeCodecBlockCounts (×1): not an answer: A ClickHouse internal metric for codec block counts, not an encoding scheme.
+- nullify (×1): not an answer: Not a named column-store encoding scheme.
+- postscript (×1): not an answer: A file-format trailer section (e.g., in ORC) or page description language, not a column encoding scheme.
+- psLen (×1): not an answer: An ORC file-format field storing the postscript length, not a column encoding scheme.
+- redact (×1): not an answer: A data masking/redaction operation, not a column encoding scheme.
+- refs/tags/v1.7.5 (×1): not an answer: A Git tag reference, not a column encoding scheme.
+- sha256 (×1): not an answer: A cryptographic hash function, not a column encoding scheme.
+- stripe footer (×1): not an answer: An ORC file-format metadata section, not a column encoding scheme.
+- stripe statistics (×1): not an answer: An ORC file-format metadata section, not a column encoding scheme.
+- system.aggregate_function_combinators (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.aggregated_zookeeper_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.asynchronous_insert_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.asynchronous_inserts (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.asynchronous_loader (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.asynchronous_metric_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.asynchronous_metrics (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.azure_queue_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.azure_queue_metadata (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.azure_queue_metadata_cache (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.azure_queue_settings (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.background_schedule_pool (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.background_schedule_pool_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.backup_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.backups (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.blob_storage_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.build_options (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.certificates (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.changelog (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.clusters (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.codecs (×1): not an answer: ClickHouse system table listing codecs, not a column encoding scheme.
+- system.collations (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.columns (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.columns_cache (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.completions (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.connections (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.constraints (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.contributors (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.crash_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.current_roles (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dashboards (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.data_skipping_index_types (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.data_skipping_indices (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.data_type_families (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.database_engines (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.database_replicas (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.databases (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dead_letter_queue (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.delta_lake_metadata_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.detached_parts (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.detached_tables (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dictionaries (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dictionary_layouts (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dictionary_sources (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dimensional_metrics (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.disk_types (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.disks (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.distributed_ddl_queue (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.distribution_queue (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dns_cache (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.documentation (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dropped_tables (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.dropped_tables_parts (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.enabled_roles (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.error_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.errors (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.events (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.fail_points (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.filesystem_cache (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.filesystem_cache_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.filesystem_cache_settings (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.filesystem_read_prefetches_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.formats (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.functions (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.grants (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.graphite_retentions (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.handlers (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.histogram_metrics (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.iceberg_files (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.iceberg_history (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.iceberg_metadata_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.iceberg_metadata_log_entries (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.instrumentation (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.jemalloc_arena_bins (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.jemalloc_bins (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.jemalloc_profile_text (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.jemalloc_sampled_allocations (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.jemalloc_stats (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.kafka_consumers (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.keeper_changelogs (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.keeper_cluster (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.keeper_snapshots (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.keywords (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.licenses (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.macros (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.masking_policies (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.merge_tree_settings (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.merges (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.metric_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.metrics (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.moves (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.mutations (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.named_collections (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.numbers (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.numbers_mt (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.one (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.opentelemetry_span_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.part_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.part_moves_between_shards (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.parts (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.parts_columns (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.predicate_statistics_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.primes (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.privileges (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.processes (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.processors_profile_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.projection_parts (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.projection_parts_columns (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.projections (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.query_cache (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.query_condition_cache (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.query_log (×1): not an answer: ClickHouse system table, not a column encoding scheme.
+- system.query_metric_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.query_thread_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.query_views_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.quota_limits (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.quota_usage (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.quotas (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.quotas_usage (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.remote_data_paths (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.replicas (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.replicated_fetches (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.replicated_merge_tree_settings (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.replication_queue (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.resources (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.rocksdb (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.role_grants (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.roles (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.row_policies (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.s3_queue_metadata (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.s3_queue_settings (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.s3queue_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.s3queue_metadata_cache (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.scheduler (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.schema_inference_cache (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.server_settings (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.session_log (×1): not an answer: A ClickHouse system table, not a column encoding scheme.
+- system.session_query_ids (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.settings (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.settings_changes (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.settings_profile_elements (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.settings_profiles (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.stack_trace (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.statements (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.stemmers (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.storage_policies (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.symbols (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.table_engines (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.table_functions (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.tables (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.text_log (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.time_zones (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.tokenizers (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.trace_log (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.transactions (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.transactions_info_log (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.unicode (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.user_defined_functions (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.user_directories (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.user_processes (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.users (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.view_refreshes (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.warnings (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.workloads (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zeros (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zeros_mt (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zookeeper (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zookeeper_connection (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zookeeper_connection_log (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zookeeper_info (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zookeeper_log (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- system.zookeeper_watches (×1): not an answer: It is a ClickHouse system table, not a column encoding scheme.
+- the bitwidth of each miniblock is stored as a byte (×1): not an answer: It is a specification sentence fragment rather than a named column encoding scheme.
+- the first value is stored as a zigzag ULEB128 int (×1): not an answer: It is a specification sentence fragment rather than a named column encoding scheme.
+- the total value count is stored as a ULEB128 int (×1): not an answer: It is a specification sentence fragment rather than a named column encoding scheme.
+- unencrypted masked (×1): not an answer: It is not a named column encoding scheme.
+- user_query_log (×1): not an answer: It is a database log table or setting name, not a column encoding scheme.
+- vector_search_use_quantized_codes (×1): not an answer: It is a configuration setting flag, not a column encoding scheme.
+- zxc compression algorithm (×1): not an answer: General-purpose compression algorithms are excluded and it is not a named column encoding scheme.

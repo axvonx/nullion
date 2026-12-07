@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_graphs",
+   "why": "Wikipedia's main list of graph types. It covers individual named graphs (Petersen, Heawood, etc.), highly symmetric and strongly regular graphs, and graph families (complete, complete bipartite, friendship, fullerene, wheel, gear, web, helm, lobster, etc.)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gallery_of_named_graphs",
+   "why": "Illustrated gallery of individual named graphs and graph families. It is closely tied to List of graphs and may now redirect to it."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_graphs_by_edges_and_vertices",
+   "why": "Table of many named individual graphs (cages, snarks, symmetric graphs, etc.) with their vertex and edge counts. Easy for a script to parse."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Graph_families",
+   "why": "Wikipedia category that lists articles on named graph families (hypercube, de Bruijn, Kneser, Johnson, Erd\u0151s\u2013R\u00e9nyi-type random graphs, trees, DAGs, etc.). Not confirmed in search results."
+  },
+  {
+   "url": "https://mathworld.wolfram.com/topics/SimpleGraphs.html",
+   "why": "MathWorld's index of named graph classes and families (Cayley, chordal, planar, cactus, Kn\u00f6del, Laman graphs, etc.). Each subtopic page lists individual named graphs."
+  },
+  {
+   "url": "https://networkx.org/documentation/stable/reference/generators.html",
+   "why": "NetworkX's index of graph generators. Its function names are a source-code-style list of named graphs and families (petersen_graph, hypercube_graph, de_bruijn, erdos_renyi, tutte_graph, etc.). Strip function names down to the graph names. Search only returned older doc versions, so this stable URL wasn't checked."
+  }
+ ]
+}

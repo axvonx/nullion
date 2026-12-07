@@ -1,0 +1,740 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## payment-system · Name a payment system
+- 0G · ×1
+- 1G · ×1
+- 2G · ×1
+- 3.5G · ×1
+- 3D phone · ×1
+- 3G · ×1
+- 3G adoption · ×1
+- 4.5G · ×1
+- 4G · ×1
+- 5G · ×1
+- 6G · ×1
+- ATM · ×1
+- ATM Credit Debit Prepaid · ×1
+- AU10TIX · ×1
+- Accounts · ×1
+- Accounts · Cards Accounts · ×1
+- Acquiring bank · ×1
+- Active · ×1
+- Advertising · ×1
+- Advising · ×1
+- Afterpay · ×1
+- AirPlus International · ×1
+- AirTag · ×1
+- Airtel Payments Bank · ×1
+- Amazon Coins · ×1
+- Analogue : · ×1
+- Andorra · ×1
+- Android devices · ×1
+- Android devices rooting · ×1
+- Ant Group · ×1
+- Apple Card · ×1
+- Apps · ×1
+- Argentum album · ×1
+- Asset · ×1
+- Asset allocation · ×1
+- Asset growth · ×1
+- Asset pricing · ×1
+- Atlantic Money · ×1
+- Auctions · ×1
+- Australia · ×1
+- Automated cash handling · ×1
+- Automated teller machine · ×1
+- Automated teller machines · ×1
+- Azonnali Fizetési Rendszer · ×1
+- Bad debt · ×1
+- Bancomat Pay · ×1
+- Bangladesh · ×1
+- Bank holding company · ×1
+- Bank rate · ×1
+- Bank rate List · ×1
+- Bank regulation · ×1
+- Bank regulation Debanking · ×1
+- Bank secrecy · ×1
+- Bank-centric model · ×1
+- Banking · ×1
+- Banq · ×1
+- Bar · ×1
+- Bartercard · ×1
+- Beijing · ×1
+- Belgium · ×1
+- Bell ID · ×1
+- Better conversion rates · ×1
+- Bilhete Único · ×1
+- Bill & Melinda Gates Foundation · ×1
+- Bill payment · ×1
+- Bills of credit · ×1
+- Bitcoin · ×1
+- BlackBerry · ×1
+- BlackBerry 10 · ×1
+- BlackBerry thumb · ×1
+- Block · ×1
+- Block Afterpay · ×1
+- Blogging · ×1
+- Bond · ×1
+- Bouygues Telecom · ×1
+- Box breaking · ×1
+- Brazil · ×1
+- Bre-B · ×1
+- BroBizz · ×1
+- Bulge bracket · ×1
+- Bundle Africa · ×1
+- Bunq · ×1
+- CDS Global · ×1
+- CLABE · ×1
+- CLS · ×1
+- CRM · ×1
+- Caen · ×1
+- Call centre · ×1
+- Call centre Help desk Live support software · ×1
+- Camera phone · ×1
+- Caper AI · ×1
+- Capital asset · ×1
+- Capital structure · ×1
+- Car phone · ×1
+- Card · ×1
+- Cards · ×1
+- Carrier IQ · ×1
+- Cash · ×1
+- Cash on delivery · ×1
+- Cash-less Nigeria · ×1
+- Cashless catering · ×1
+- Category · ×1
+- Category Commons Portal · ×1
+- CentUp · ×1
+- Central · ×1
+- Central Electronic System of Payments · ×1
+- Central securities depository · ×1
+- Certified funds · ×1
+- Channel capacity · ×1
+- Charge card · ×1
+- Charms · ×1
+- Chase Paymentech · ×1
+- Chase Paymentech WePay · ×1
+- Check card · ×1
+- Cheque · ×1
+- Cheques · ×1
+- China · ×1
+- China Unicom · ×1
+- Chinese Yuan Renminbi · ×1
+- Chongqing · ×1
+- Christmas club · ×1
+- ChronoPay · ×1
+- Circle · ×1
+- Circle Internet Group · ×1
+- Circular note · ×1
+- Classified advertising · ×1
+- Clearing · ×1
+- Clearstream · ×1
+- CliQ · ×1
+- Climate finance · ×1
+- Cloud QuickPass · ×1
+- Cloud computing · ×1
+- Collaborative model · ×1
+- Colombia · ×1
+- Colored Coins · ×1
+- Comics · ×1
+- Commerce · ×1
+- Commercial · ×1
+- Commons · ×1
+- Community development · ×1
+- Company store · ×1
+- Company stores · ×1
+- Comparison shopping · ×1
+- Contactless payment · ×1
+- Contactless payments · ×1
+- Content · ×1
+- Cooperative · ×1
+- Corporate finance · ×1
+- Corporate travel management · ×1
+- Correspondent account · ×1
+- Cost of capital · ×1
+- Counterparty · ×1
+- Cred · ×1
+- Credit · ×1
+- Credit card · ×1
+- Credit union · ×1
+- Crowdfunding · ×1
+- Cruise ship ID card · ×1
+- Cryptocurrency wallet · ×1
+- Culture · ×1
+- Currency · ×1
+- Currency booklet · ×1
+- CurrencyFair · ×1
+- Custodian · ×1
+- Customer service · ×1
+- DVD-by-mail · ×1
+- Dating · ×1
+- Debanking · ×1
+- Debit · ×1
+- Debit card cashback · ×1
+- Defunct · ×1
+- Defunct mobile payments · ×1
+- Demand draft · ×1
+- Denmark · ×1
+- Deposit · ×1
+- Depository · ×1
+- Depository Trust & Clearing Corporation · ×1
+- Development · ×1
+- Diem · ×1
+- Digital : · ×1
+- Digital content · ×1
+- Digital currencies · ×1
+- Digital currency · ×1
+- Digital gold currencies · ×1
+- Digital wallet · ×1
+- Direct · ×1
+- Direct Corporate Access · ×1
+- Direct carrier billing · ×1
+- Direct debit · ×1
+- Disinvestment · ×1
+- Distribution · ×1
+- Diversification · ×1
+- Double-spending · ×1
+- Driving safety · ×1
+- E-Money Directive · ×1
+- E-commerce · ×1
+- E-procurement · ×1
+- EFaktura · ×1
+- EPC QR code · ×1
+- ERP · ×1
+- ESG · ×1
+- EServGlobal · ×1
+- EU · ×1
+- EU member states · ×1
+- Earnest payment · ×1
+- EasyGo · ×1
+- EasyPay · ×1
+- Ebook · ×1
+- Ebook Software Streaming media · ×1
+- Eco-investing · ×1
+- Economic bubble · ×1
+- Economic expansion · ×1
+- Egypt · ×1
+- Eko Bharat Ventures Private Limited · ×1
+- Electromagnetic hypersensitivity · ×1
+- Electronic · ×1
+- Electronic Bill payment · ×1
+- Electronic Money Association · ×1
+- Electronic Money Institution · ×1
+- Electronic Payment Services · ×1
+- Electronic Protocols Application Software · ×1
+- Electronic Recording Machine · ×1
+- Electronic benefit transfer · ×1
+- Electronic bill payment · ×1
+- Electronic billing · ×1
+- Electronic funds transfer · ×1
+- Electronic toll collection · ×1
+- Electronic waste · ×1
+- Email · ×1
+- EnStream · ×1
+- Ensygnia · ×1
+- Enterprise risk management · ×1
+- Enterprise value · ×1
+- Environment and health · ×1
+- Environmental finance · ×1
+- Epos Now · ×1
+- Equity · ×1
+- Ericsson · ×1
+- Ethical banking · ×1
+- European Central Bank · ×1
+- European Mobile Payment Systems Association · ×1
+- European Network for Payments · ×1
+- European Payments Council · ×1
+- Exchange-traded fund · ×1
+- Export credit agency · ×1
+- External power supply · ×1
+- Fare collection systems · ×1
+- Fast and Secure Transfers · ×1
+- Faster Payment Service · ×1
+- Faster Payment System · ×1
+- Feature phone · ×1
+- Features · ×1
+- FeliCa · ×1
+- Financial · ×1
+- Financial analysis · ×1
+- Financial cryptography · ×1
+- Financial institutions · ×1
+- Financial market infrastructure · ×1
+- Financial routing standards · ×1
+- Financial transaction · ×1
+- Finland · ×1
+- Finland [ b ] · ×1
+- FirefoxOS · ×1
+- Flint · ×1
+- Flip · ×1
+- Fold · ×1
+- Fonix · ×1
+- Food ordering · ×1
+- Form factors · ×1
+- Four Corners Model for Payment Security · ×1
+- Fractional-reserve banking · ×1
+- France · ×1
+- Frequencies · ×1
+- Full-reserve banking · ×1
+- Fundamental analysis · ×1
+- GSM · ×1
+- GSM services · ×1
+- GSMA OneAPI · ×1
+- Galeries Lafayette · ×1
+- Gambling · ×1
+- Gaming · ×1
+- General operation · ×1
+- Generations · ×1
+- Germany · ×1
+- Gift card · ×1
+- Giro · ×1
+- GoPago · ×1
+- Google · ×1
+- Google Pay Google Pay app · ×1
+- Google Pay app · ×1
+- GovPay · ×1
+- GrIDsure · ×1
+- Grocery · ×1
+- Growth investing · ×1
+- Gyft · ×1
+- Hanau · ×1
+- Health · ×1
+- Hedge · ×1
+- Help desk · ×1
+- History of banking · ×1
+- Homeplus · ×1
+- Honesty box · ×1
+- Hong Kong · ×1
+- Hong Kong Dollar · ×1
+- Hungary · ×1
+- IDRBT · ×1
+- IDRBT NEFT · ×1
+- Impact investing · ×1
+- In-Car Payment System · ×1
+- Increase · ×1
+- Independent ATM deployer · ×1
+- Independent service provider model · ×1
+- India · ×1
+- Indonesia · ×1
+- Industrial · ×1
+- Informal value transfer systems · ×1
+- InstaPay · ×1
+- Instant Payment Network · ×1
+- Instant messaging · ×1
+- Instant payment · ×1
+- Instant payment notification · ×1
+- Integration of UPI · ×1
+- Interbank networks · ×1
+- Interest rate · ×1
+- International Bank Account Number · ×1
+- International Money Transfers System Leader · ×1
+- International Payment Instruction · ×1
+- International Payments Framework · ×1
+- Internet Banking Payment System · ×1
+- Interoperable Instant Payment System · ×1
+- Investment · ×1
+- Investment advisory · ×1
+- Investment management · ×1
+- Isis · ×1
+- Issuing bank · ×1
+- JPay · ×1
+- JR East · ×1
+- Japan · ×1
+- Japanese culture · ×1
+- Jordan · ×1
+- Jumio · ×1
+- Keolis · ×1
+- King's shilling · ×1
+- Law · ×1
+- Learning · ×1
+- Legality of recording by civilians · ×1
+- Lemon Wallet · ×1
+- Letter of credit · ×1
+- Line · ×1
+- Line Pay · ×1
+- Linux Hosts Inc · ×1
+- Linux Hosts Ltd · ×1
+- List · ×1
+- List of banks · ×1
+- List of countries that have used postal orders · ×1
+- List of online payment service providers · ×1
+- Lists of banks · ×1
+- Live support software · ×1
+- Loan · ×1
+- MB Way · ×1
+- MMQR · ×1
+- MMS · ×1
+- MOSST Payments · ×1
+- Management · ×1
+- Manual fare collection · ×1
+- Manufacturers · ×1
+- Market risk · ×1
+- Marketing · ×1
+- Marketing advertising · ×1
+- Marketplace · ×1
+- Mathematical finance · ×1
+- Meal voucher · ×1
+- Mefo bill · ×1
+- Mental health from overuse · ×1
+- Merchant · ×1
+- Merchant account · ×1
+- Mercy Corps · ×1
+- Meritoria · ×1
+- Mexico · ×1
+- Micropayment · ×1
+- Middle market · ×1
+- Military payment certificate · ×1
+- Mir Mir Pay · ×1
+- Mobile · ×1
+- Mobile Money · ×1
+- Mobile Suica · ×1
+- Mobile banking · ×1
+- Mobile commerce · ×1
+- Mobile devices · ×1
+- Mobile networks · ×1
+- Mobile payment · ×1
+- Mobile payments · ×1
+- Mobile payments in Bangladesh · ×1
+- Mobile payments in China · ×1
+- Mobile payments in India · ×1
+- Mobile payments in Peru · ×1
+- Mobile payments in Russia · ×1
+- Mobile payments in Singapore · ×1
+- Mobile payments in South Korea · ×1
+- Mobile payments in the Philippines · ×1
+- Mobile payments in the United States · ×1
+- Mobile phones · ×1
+- Mobile phones in prison · ×1
+- Mobile specific software · ×1
+- Mobile ticketing · ×1
+- Monese · ×1
+- Money center · ×1
+- Money creation · ×1
+- Money order · ×1
+- Money transmitter · ×1
+- Money-market · ×1
+- Moneycorp · ×1
+- Monoprix · ×1
+- Monzo · ×1
+- Multi-band · ×1
+- Music · ×1
+- Mutual savings · ×1
+- N26 · ×1
+- NFC · ×1
+- NPCI · ×1
+- NPCI IMPS · ×1
+- NRJ Mobile · ×1
+- NS · ×1
+- NTT Data Payment Services · ×1
+- NTT DoCoMo · ×1
+- Name · ×1
+- Near-field communication · ×1
+- Negotiable instrument · ×1
+- Negotiable instrument law · ×1
+- Neobank · ×1
+- Net settlement · ×1
+- Network operator · ×1
+- Network operator list · ×1
+- News · ×1
+- News local · ×1
+- Nexgo · ×1
+- Nice · ×1
+- Nium · ×1
+- Nokia · ×1
+- Norway · ×1
+- Novels · ×1
+- OFX · ×1
+- Oeffa bills · ×1
+- Offshore · ×1
+- Online Banking ePayments · ×1
+- Online payments · ×1
+- Online remittance providers · ×1
+- Online shopping · ×1
+- Online wallet · ×1
+- Onnuri Gift Certificate · ×1
+- Open-source mobile phones · ×1
+- OpenTransact · ×1
+- Openbucks · ×1
+- Opentabs · ×1
+- Operating system · ×1
+- Operator-centric model · ×1
+- Operator/bank co-operation · ×1
+- Orange · ×1
+- PA-DSS · ×1
+- PAN truncation · ×1
+- PAX Technology · ×1
+- PDQ terminal · ×1
+- PESONet · ×1
+- Pakistan · ×1
+- Paris · ×1
+- Part of a series on financial services · ×1
+- Participation · ×1
+- Passport · ×1
+- Pay · ×1
+- Pay at the pump · ×1
+- PayDirect · ×1
+- PayPal Braintree · ×1
+- PayShap · ×1
+- PaySwarm · ×1
+- Paya · ×1
+- Payment · ×1
+- Payment Ticketing · ×1
+- Payment and settlement systems in Bangladesh · ×1
+- Payment and settlement systems in India · ×1
+- Payment card · ×1
+- Payment cards · ×1
+- Payment clearing systems · ×1
+- Payment interchange standards · ×1
+- Payment networks · ×1
+- Payment orchestration · ×1
+- Payment rail · ×1
+- Payment service provider · ×1
+- Payment service providers · ×1
+- Payment system · ×1
+- Payment systems · ×1
+- Payment systems organizations · ×1
+- Payment terminal · ×1
+- Payments · ×1
+- Payments as a service · ×1
+- Payments contactless · ×1
+- Paypal Beacon · ×1
+- Paypal Here · ×1
+- Paypass · ×1
+- Paysafe Neteller · ×1
+- Payzone · ×1
+- Peer-to-peer transaction · ×1
+- Pension fund · ×1
+- Pepper · ×1
+- Personal finance · ×1
+- Phablet · ×1
+- Phantom vibration syndrome · ×1
+- Pharmacy · ×1
+- Philippines · ×1
+- Philips · ×1
+- Philips Semiconductors · ×1
+- Photography and the law · ×1
+- PicPay · ×1
+- Pine Labs · ×1
+- Point of sale · ×1
+- Point of sale companies · ×1
+- Point-of-sale malware · ×1
+- Poland · ×1
+- Portal · ×1
+- Portugal · ×1
+- Postal order · ×1
+- Postal savings · ×1
+- Powa Technologies · ×1
+- PowaTag · ×1
+- Prepaid · ×1
+- Prepayment for service · ×1
+- Private · ×1
+- Private banking · ×1
+- Private label debit · ×1
+- Projector phone · ×1
+- Protects payment details and consumer identity · ×1
+- Provides instantaneous payment · ×1
+- Public · ×1
+- Public finance · ×1
+- Purchase-to-pay · ×1
+- QR code · ×1
+- QR code payment · ×1
+- Quahl · ×1
+- Quick Response Code Indonesia Standard · ×1
+- RBI · ×1
+- RBI RTGS · ×1
+- RCS · ×1
+- RGK Mobile · ×1
+- RTGS · ×1
+- Radiation and health · ×1
+- Real-time gross settlement · ×1
+- Recycling · ×1
+- Red Dot Payment · ×1
+- Reduced customer support costs for merchants · ×1
+- Related · ×1
+- Relationship banking · ×1
+- Remitly Rewire · ×1
+- Remittance · ×1
+- Remote deposit · ×1
+- Rennes · ×1
+- Retail · ×1
+- Retail goods and services · ×1
+- Retail point of sale systems · ×1
+- Revolut · ×1
+- Rewire · ×1
+- Ride-hailing · ×1
+- Ringtones · ×1
+- Ringtones silent mode · ×1
+- RioCard · ×1
+- Ripple · ×1
+- Roaming · ×1
+- Russia · ×1
+- SEPA Instant Credit Transfer · ×1
+- SFR · ×1
+- SIA S.p.A · ×1
+- SIM card · ×1
+- SIM card dual SIM · ×1
+- SIM lock · ×1
+- SMS · ×1
+- SMS banking · ×1
+- SNCF · ×1
+- SWIFT Correspondent account · ×1
+- SWIFT for NPP · ×1
+- Samsung · ×1
+- Samsung Pay Samsung Wallet · ×1
+- Sarvatra Technologies · ×1
+- Satellite phone · ×1
+- Savings · ×1
+- Savings and loan · ×1
+- Scrip · ×1
+- Security · ×1
+- Security phone cloning · ×1
+- Self-checkout · ×1
+- Selfie · ×1
+- Seoul · ×1
+- Settlement · ×1
+- Sezzle · ×1
+- Shares · ×1
+- Short Payment Descriptor · ×1
+- Signal · ×1
+- Singapore · ×1
+- Skaleet · ×1
+- Slate · ×1
+- Slider · ×1
+- Smartphone · ×1
+- Smartphones · ×1
+- Smartwatch · ×1
+- Social · ×1
+- Social address book · ×1
+- Social commerce · ×1
+- Software · ×1
+- Sony · ×1
+- South Africa · ×1
+- Spain · ×1
+- Spam · ×1
+- Speculation · ×1
+- Standards comparison · ×1
+- Statistical finance · ×1
+- Strasbourg · ×1
+- Strategic financial management · ×1
+- Streaming media · ×1
+- Stress test · ×1
+- Stripe Connect · ×1
+- Structured finance · ×1
+- Structured product · ×1
+- Super-apps · ×1
+- Sustainability · ×1
+- Sustainable Development Goals · ×1
+- Sustainable finance · ×1
+- Sweden · ×1
+- Switzerland · ×1
+- Systematic risk · ×1
+- Systemic risk · ×1
+- T App Folio · ×1
+- TARGET · ×1
+- Tata Neu · ×1
+- Telecommunication portal · ×1
+- Telecommunication portal Telephones portal Category · ×1
+- Telegram Stars · ×1
+- Telephone tapping · ×1
+- Telephones portal · ×1
+- Telephony · ×1
+- Telephony airplane mode · ×1
+- Television · ×1
+- Tencent · ×1
+- Tenpay · ×1
+- Tethering · ×1
+- Text messaging · ×1
+- Text messaging SMS · ×1
+- Texting while driving · ×1
+- Thailand · ×1
+- This list may not reflect recent changes · ×1
+- Ticketing · ×1
+- Time deposit · ×1
+- Time value of money · ×1
+- Timeline of e-commerce · ×1
+- Tokyo · ×1
+- Too big to fail · ×1
+- Too connected to fail · ×1
+- Toxic asset · ×1
+- Tracking · ×1
+- Trading communities · ×1
+- Transaction · ×1
+- Transfast · ×1
+- TransferMate · ×1
+- Travelex · ×1
+- Txt-spk · ×1
+- UK factsheet · ×1
+- UMANG · ×1
+- USA use restrictions while driving · ×1
+- Ukraine · ×1
+- UnionPay app · ×1
+- United Kingdom · ×1
+- United States · ×1
+- United States Agency for International Development · ×1
+- Universal · ×1
+- Universal credit card · ×1
+- V.me · ×1
+- Veem · ×1
+- Verifi · ×1
+- Verifone · ×1
+- Verifone SAIL · ×1
+- Versapay · ×1
+- Vinci · ×1
+- Vipps and MobilePay · ×1
+- Visa Direct · ×1
+- VoIP · ×1
+- VugaPay · ×1
+- WAP · ×1
+- WAP billing · ×1
+- Wallet · ×1
+- Wallpaper · ×1
+- Watered stock · ×1
+- Web browsing · ×1
+- WebCredits · ×1
+- Weve · ×1
+- Wholesale · ×1
+- WiPay · ×1
+- Windows Phone devices · ×1
+- Wire · ×1
+- Wire RTGS · ×1
+- Worldline SA · ×1
+- XE · ×1
+- XRP Ledger · ×1
+- Yandex Pay · ×1
+- Zentoshin · ×1
+- Zeta · ×1
+- Ziina · ×1
+- adding missing information · ×1
+- analyst · ×1
+- app · ×1
+- asset · ×1
+- bank · ×1
+- barcode · ×1
+- bit · ×1
+- cash · ×1
+- cheque · ×1
+- dual SIM · ×1
+- eSIM · ×1
+- electronic identification · ×1
+- iOS jailbreaking · ×1
+- iPhone · ×1
+- iPhone iOS jailbreaking · ×1
+- law · ×1
+- list · ×1
+- local · ×1
+- market · ×1
+- marketing-automation platforms · ×1
+- mobile network operators · ×1
+- nanaco · ×1
+- near sound data transfer · ×1
+- neobanks in Europe · ×1
+- patent · ×1
+- payment · ×1
+- payment service providers · ×1
+- plan · ×1
+- planner · ×1
+- risk · ×1
+- rooting · ×1
+- system · ×1
+- telecommunications infrastructure · ×1
+- two-factor authentication · ×1
+- vcash Paydiant · ×1

@@ -1,0 +1,485 @@
+# Missed-guess triage: refactoring.md (2026-12-06)
+
+## refactoring · Name a refactoring
+
+- A Better Software Sooner Case Study (×1): not an answer: This is a case-study title, not a named code transformation.
+- A Few Tips for Mob Programming (×1): not an answer: This is an article title about team practice, not a refactoring.
+- A Large Scale Agile/XP Transformation (×1): not an answer: This describes an organisational change effort, not a code transformation.
+- A Tale of Two TDDers (×1): not an answer: This is an article or talk title about test-driven development, not a refactoring.
+- About us (×1): not an answer: This is a website page label, not a refactoring.
+- Abstract Factory (×1): not an answer: This is a creational design pattern from the Gang of Four, not a refactoring.
+- Accelerate Survey (×1): not an answer: This refers to a delivery-performance survey, not a code transformation.
+- Accelerating Agile through Effective Governance (×1): not an answer: This is a management topic title, not a refactoring.
+- Actions CI/CD and automation (×1): not an answer: This refers to a CI/CD tooling topic, not a code transformation.
+- Addressing Issues Of Trust (×1): not an answer: This is a team-dynamics topic, not a refactoring.
+- Advent of Code 2026 (×1): not an answer: This is a programming puzzle event, not a refactoring.
+- Advice for Giving Feedback (×1): not an answer: This is a people-management topic, not a code transformation.
+- After the CrowdStrike Disruption (×1): not an answer: This refers to a 2024 incident, not a refactoring.
+- Agentic Engineering Foundations (×1): not an answer: This is a training course title, not a refactoring.
+- Agentic Engineering Workshop (×1): not an answer: This is a workshop title, not a refactoring.
+- Agentic Extract Method (×1): not an answer: Extract Method is a real Fowler refactoring, but this 'Agentic' variant is not a named catalogue entry.
+- Agile Engineering Exercises (×1): not an answer: This is a training-exercise title, not a refactoring.
+- Agile Overview Workshop (×1): not an answer: This is a workshop title, not a refactoring.
+- Agile Reboot Workshop (×1): not an answer: This is a workshop title, not a refactoring.
+- Agile Vs. Lean Startup (×1): not an answer: This compares two methodologies and is not a refactoring.
+- Agile is an Adjective (×1): not an answer: This is an essay title, not a refactoring.
+- Agility Requires Balance (×1): not an answer: This is a management principle, not a refactoring.
+- Agility Without Time Boxes (×1): not an answer: This is a process-practice title, not a refactoring.
+- All Features (×1): not an answer: This is a generic UI or filter label, not a refactoring.
+- Alternative Classes with Different Interfaces (×1): not an answer: This is a code smell in Fowler's catalogue, not a behaviour-preserving transformation.
+- Amplify Your Agility (×1): not an answer: Reads as a book or talk title, not a named code transformation.
+- An Agile/XP Transition Continues to Thrive (×1): not an answer: A process or book title about agile adoption, not a refactoring.
+- Are You Should-Blind? (×1): not an answer: A rhetorical question, not a refactoring.
+- Are Your Development Defenses Dangerous? (×1): not an answer: A rhetorical question, not a refactoring.
+- Are tests valuable? (×1): not an answer: A question about testing, not a named refactoring.
+- Artificial Artwork (×1): not an answer: Not a recognised refactoring or software term.
+- As a Developer... Is Not a User Story (×1): not an answer: An agile article-style title, not a refactoring.
+- Asleep At The Wheel (×1): not an answer: An idiom, not a named code transformation.
+- Automating Scenarios Safely (×1): not an answer: A testing-practice title, not a refactoring.
+- Automating Team Improvements (×1): not an answer: A process title, not a refactoring.
+- Avoid Hazards by Making Decisions Once and Only Once (×1): not an answer: A paraphrase of the DRY principle, not a named refactoring.
+- Avoid Rework Through Behavior-Driven Development (×1): not an answer: A BDD article or talk title, not a refactoring.
+- Avoiding Automated Testing Pitfalls (×1): not an answer: A testing article title, not a refactoring.
+- Awesome Team Learning (×1): not an answer: A generic phrase, not a refactoring.
+- Balance in Software Development (×1): not an answer: A general topic, not a refactoring.
+- Be Balanced and Graceful (×1): not an answer: A generic phrase, not a refactoring.
+- Be Poised to Adapt (×1): not an answer: A generic phrase, not a refactoring.
+- Be Readily Resourceful (×1): not an answer: A generic phrase, not a refactoring.
+- Becoming Test-Driven (×1): not an answer: A development-practice title, not a refactoring.
+- Behavior Driven Development Box Set (×1): not an answer: A product or book set, not a refactoring.
+- Behavior-Driven Development Workshop (×1): not an answer: A training event, not a refactoring.
+- Behavioral Patterns (×1): not an answer: A GoF design-pattern category, not a refactoring.
+- Behavioral Patterns Chain of Responsibility (×1): not an answer: A design pattern, not a refactoring from Fowler's catalogue.
+- Behind-the-Scenes Look at Rapid Product Development (×1): not an answer: A product-development article title, not a refactoring.
+- Benefits of Continuous Deployment (×1): not an answer: A deployment-practice topic, not a refactoring.
+- Better Integration Testing with MockWebServer (×1): not an answer: A testing topic, not a behaviour-preserving code transformation.
+- Biomedical Breakthrough (×1): not an answer: Not a refactoring.
+- Board Games (×1): not an answer: Not a refactoring.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A CI/CD topic, not a refactoring.
+- Build Build with Copilot (×1): not an answer: Not a refactoring.
+- Build with Copilot (×1): not an answer: Not a refactoring.
+- Business insights (×1): not an answer: Not a refactoring.
+- Businesses By Stage Enterprises (×1): not an answer: Not a refactoring.
+- By Industry Healthcare (×1): not an answer: Not a refactoring.
+- Can We Have It All? (×1): not an answer: Not a refactoring.
+- Can you learn TDD from AI? (×1): not an answer: A question about learning, not a refactoring.
+- Chain Constructors (×1): not an answer: Not confidently a named refactoring in Fowler's catalogue or another published catalogue.
+- Chain of Responsibility (×1): not an answer: A GoF design pattern, not a refactoring.
+- Change Bidirectional Association to Unidirectional (×1): **to the Inbox** as Change Bidirectional Association to Unidirectional (leak): A named refactoring in Fowler's catalogue for removing a back-reference between classes.
+- Change Preventers (×1): not an answer: A code smell from Fowler's catalogue, not a refactoring.
+- Change Preventers Divergent Change (×1): not an answer: A code smell (Divergent Change), not a refactoring.
+- Change Unidirectional Association to Bidirectional (×1): **to the Inbox** as Change Unidirectional Association to Bidirectional (leak): A named refactoring in Fowler's catalogue for adding a back-reference between classes.
+- Changes to the catalog (×1): not an answer: Not a refactoring.
+- Characterization Testing in Nuclear Power and Software (×1): not an answer: A talk title about a testing technique, not a refactoring.
+- Classification of patterns (×1): not an answer: Not a refactoring.
+- Clean code (×1): not an answer: A book title, not a refactoring.
+- Coaching Overview (×1): not an answer: Not a refactoring.
+- Code Coverage Complications (×1): not an answer: Not a refactoring.
+- Code Examples (×1): not an answer: Not a refactoring.
+- Code Examples C# (×1): not an answer: Not a refactoring.
+- Code Quality Quality analysis (×1): not an answer: Describes a tooling or practice category, not a named behaviour-preserving transformation.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A security activity, not a refactoring from any catalogue.
+- Code Smells (×1): not an answer: Smells are problems that motivate refactoring, not the transformations themselves.
+- Code Smells & Refactoring Box Set (×1): not an answer: A product bundle, not a named refactoring.
+- Code Smells Bloaters Long Method (×1): not an answer: Long Method is a Fowler code smell, not a transformation; the fix would be Extract Method.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product, unrelated to refactoring.
+- Collaboration Training (×1): not an answer: A training activity, not a code transformation.
+- Collective Code Ownership and Conway's Law (×1): not an answer: Team and organisational practices from XP and sociology, not refactorings.
+- Community Forum (×1): not an answer: A website feature, unrelated to refactoring.
+- Company About (×1): not an answer: A web page label, not a refactoring.
+- Composing Methods (×1): not an answer: A catalogue chapter grouping several refactorings, not a single named transformation.
+- Composing User Stories (×1): not an answer: An agile requirements practice, not a code transformation.
+- Constructing Constructive Candor (×1): not an answer: Not a recognised refactoring or computing term.
+- Content Index (×1): not an answer: A web or site index, not a refactoring.
+- Content Usage Policy (×1): not an answer: A legal or policy document, not a refactoring.
+- Continuous Deployment (×1): not an answer: A delivery practice, not a behaviour-preserving code transformation.
+- Continuous Deployment Workshop (×1): not an answer: A training event, not a refactoring.
+- Continuous Learning (×1): not an answer: A general practice, not a refactoring.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A GitHub product offering, not a refactoring.
+- Couplers Feature Envy (×1): not an answer: Feature Envy is a Fowler code smell; Couplers is a smell category, and neither is a transformation.
+- Creating A Measurable Product Strategy (×1): not an answer: A product management topic, not a refactoring.
+- Creational Patterns (×1): not an answer: A design-pattern category, not a refactoring.
+- Creational Patterns Factory Method (×1): not an answer: Factory Method is a GoF design pattern, not a refactoring from Fowler's catalogue.
+- Criticism of patterns (×1): not an answer: A critique of design patterns, not a refactoring.
+- Customer Stories (×1): not an answer: Marketing case studies, not a refactoring.
+- Customer support (×1): not an answer: A customer service function, not a code transformation.
+- Customize Copilot (×1): not an answer: A GitHub Copilot setting, not a refactoring.
+- Cycles of Mistrust (×1): not an answer: Not a refactoring or a code transformation.
+- Data Class (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Data Clumps (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Dead Code (×1): not an answer: A code smell name; the catalogue refactoring is 'Remove Dead Code', and the guess is unsure.
+- Dealing with Generalization (×1): not an answer: A chapter title in Fowler's book, not a refactoring.
+- Dealing with Generalization Pull Up Field (×1): the model's name 'Pull Up Field' is already in the bank: Contains the real Fowler refactoring 'Pull Up Field' after a chapter title.
+- Defining MVPs and Product Metrics (×1): not an answer: A product-management topic, not a refactoring.
+- Delighting Your Customer (×1): not an answer: A business or customer-experience phrase, not a refactoring.
+- Design Patterns (×1): not an answer: A catalogue of design patterns, not of refactorings.
+- Design Patterns Box Set (×1): not an answer: A product bundle, not a refactoring.
+- Design Patterns Essentials (×1): not an answer: A book or course title, not a refactoring.
+- Design Patterns Playing Cards (×1): not an answer: A product, not a refactoring.
+- Design Patterns Trilogy (×1): not an answer: A book series title, not a refactoring.
+- Design Patterns Vol. 1 (×1): not an answer: A book volume about design patterns, not refactorings.
+- Design Patterns Vol. 2 (×1): not an answer: A book volume about design patterns, not refactorings.
+- Design Patterns Vol. 3 (×1): not an answer: A book volume about design patterns, not refactorings.
+- Design Patterns What is a Pattern What's a design pattern? (×1): not an answer: A book chapter or question about design patterns, not a refactoring.
+- Design Patterns Workshop (×1): not an answer: A training product, not a refactoring.
+- Design Patterns eBook (×1): not an answer: A book format, not a refactoring.
+- DevOps Transformation (×1): not an answer: An organisational change topic, not a code transformation.
+- Developer articles (×1): not an answer: Generic content, not a refactoring.
+- Developers Learn Documentation (×1): not an answer: Not a refactoring or code transformation.
+- Dispensables Comments (×1): not an answer: Refers to a code smell category and smell, not a refactoring.
+- Dissecting the Rename Refactor (×1): not an answer: A title of an article about renaming, not a named refactoring.
+- Divergent Change (×1): not an answer: A code smell from Fowler's catalogue, not a refactoring.
+- Dmitry Zhart (×1): not an answer: A person's name, not a refactoring.
+- Do They Hate Writing Tests? (×1): not an answer: A question, not a refactoring.
+- Do What You Love in a Down Economy (×1): not an answer: A career-advice phrase, not a refactoring.
+- Do not share my personal information (×1): not an answer: A privacy statement, not a refactoring.
+- Does Psychological Safety Mean Less Accountability? (×1): not an answer: A management question, not a refactoring.
+- Does Technical Debt Cause Employee Turnover? (×1): not an answer: A management question, not a refactoring.
+- Duplicate Code (×1): not an answer: A code smell from Fowler's catalogue, not a refactoring.
+- Duplicate Observed Data (×1): **to the Inbox** as Duplicate Observed Data (heisenbug): A named refactoring in Fowler's catalogue for copying data from a domain object into a GUI presentation layer.
+- Easy Integration (×1): not an answer: A generic phrase, not a refactoring.
+- Eating an Elephant (×1): not an answer: A metaphor for incremental migration, not a catalogued refactoring.
+- Empathy is Not Endorsement (×1): not an answer: A phrase about empathy, not a refactoring.
+- Encapsulate Classes With Factory (×1): **to the Inbox** as Encapsulate Classes with Factory (heisenbug): A named refactoring in Fowler's catalogue that hides constructors behind a factory.
+- Encapsulate Composite With Builder (×1): **to the Inbox** as Encapsulate Composite with Builder (heisenbug): A named refactoring in Fowler's catalogue that builds composite structures through a builder.
+- Encapsulate Downcast (×1): **to the Inbox** as Encapsulate Downcast (heisenbug): A named refactoring in Fowler's catalogue that moves a downcast into the method that returns the object.
+- Encapsulate Record Replace Record with Data Class (×1): not an answer: Two separate catalogue refactorings run together, not one named refactoring.
+- Engineering Overview (×1): not an answer: A generic document title, not a refactoring.
+- Ensemble Learning (×1): not an answer: A machine-learning technique, not a refactoring.
+- Ensemble Programming (×1): not an answer: A team practice, not a refactoring.
+- Ensemble Programming at eMoney Advisor (×1): not an answer: A case-study title, not a refactoring.
+- Estimates vs Actuals (×1): not an answer: A project-management concept, not a refactoring.
+- Estimation and Trust (×1): not an answer: A management topic, not a refactoring.
+- Evaluate GitHub Why GitHub (×1): not an answer: A marketing-style phrase, not a refactoring.
+- Events & webinars (×1): not an answer: A website section name, not a refactoring.
+- Evolutionary Design (×1): not an answer: A development philosophy, not a named code transformation.
+- Evolutionary Design Tips (×1): not an answer: A talk or article title, not a refactoring.
+- Evolutionary Design Workshop (×1): not an answer: A workshop title, not a refactoring.
+- Experiences From The Field (×1): not an answer: Not a code transformation.
+- Experiences with Cross-Discipline Collaboration (×1): not an answer: Not a code transformation.
+- Experiment Driven Product Design (×1): not an answer: A product-management idea, not a refactoring.
+- Experimenting Vs. Productizing (×1): not an answer: Not a code transformation.
+- Explore Trending repos (×1): not an answer: A GitHub UI feature, not a refactoring.
+- Exploring FaST in 5 Sentences (×1): not an answer: Not a code transformation.
+- Extract Composite (×1): not an answer: Not a named refactoring in Fowler's catalogue; Composite is a GoF design pattern.
+- Extract Function Extract Method (×1): the model's name 'Extract Function' is already in the bank: Fowler's catalogue entry, also called Extract Method; the most widely known refactoring.
+- Extract Parameter (×1): not an answer: Not a named entry in Fowler's catalogue or common refactoring catalogues.
+- Extract Variable Introduce Explaining Variable (×1): the model's name 'Extract Variable' is already in the bank: Fowler's catalogue entry, originally named Introduce Explaining Variable; a common refactoring.
+- Extreme Programming Playbook (×1): not an answer: Not a code transformation.
+- Extreme Programming Playing Cards (×1): not an answer: Not a code transformation.
+- Factory Method (×1): not an answer: A GoF creational design pattern, not a behaviour-preserving refactoring.
+- Fake and Mock Objects (×1): not an answer: Test doubles, not a refactoring.
+- Fake and Mock Objects in Pictures (×1): not an answer: Test doubles, not a refactoring.
+- Faking & Mocking (×1): not an answer: Test doubles, not a refactoring.
+- Fashion-Driven Development (×1): not an answer: A joke term, not a refactoring.
+- Faster and More Predictable (×1): not an answer: Not a code transformation.
+- Feature Envy (×1): not an answer: A code smell, not a refactoring.
+- Financial services (×1): not an answer: Not a code transformation.
+- First Time Through (×1): not an answer: Not a named refactoring.
+- Flow-Based Go To Market (×1): not an answer: A business strategy term, not a refactoring.
+- Flow-Based Product Roadmapping (×1): not an answer: Product-management phrase, not a code transformation.
+- For a limited time (×1): not an answer: Not a code transformation.
+- Friday Afternoon Evolutionary Design (×1): not an answer: Not a named refactoring in any catalogue.
+- From Noun to Adjective (×1): not an answer: Not a named refactoring in any catalogue.
+- GOF Structure Diagram Considered Harmful (×1): not an answer: Essay-style title, not a refactoring.
+- Gilded Rose with AI and PyCharm (×1): not an answer: Refers to the Gilded Rose kata, not a named refactoring.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Product name, not a refactoring.
+- GitHub Repository hosting (×1): not an answer: Service description, not a refactoring.
+- GitHub Sponsors (×1): not an answer: GitHub product, not a refactoring.
+- GitHub Status (×1): not an answer: GitHub status page, not a refactoring.
+- Golden Gate Safety (×1): not an answer: Not a named refactoring.
+- Grist for the Mill (×1): not an answer: Idiom, not a refactoring.
+- Guided eLearning (×1): not an answer: Not a code transformation.
+- Guided eLearning at RouteOne (×1): not an answer: Not a code transformation.
+- Halloween in April?! (×1): not an answer: Joke, not a refactoring.
+- Harmony and Identity (×1): not an answer: Not a named refactoring.
+- Hazardous Code Death Spiral (×1): not an answer: Not a named refactoring.
+- Hazards And Safeguards for Software Rewrites (×1): not an answer: Article title, not a refactoring.
+- Here's why “Agile” isn’t working for you (×1): not an answer: Article title, not a refactoring.
+- Heroism Is Hazardous (×1): not an answer: Not a named refactoring.
+- Hide Method (×1): **to the Inbox** as Hide Method (leak): Named refactoring in Fowler's catalogue: make a method private when no other class uses it.
+- History of patterns (×1): not an answer: Topic, not a refactoring.
+- How Automation Values Your QA Team (×1): not an answer: Article title, not a refactoring.
+- How Pushing Past Fear Leads to Growth (×1): not an answer: Not a named refactoring.
+- How QA Fits into Evolutionary Design (×1): not an answer: Article title, not a refactoring.
+- How To Run An Iteration Retrospective (×1): not an answer: A process or meeting guide, not a code transformation.
+- How To Ship Designs Incrementally (×1): not an answer: A delivery or design practice, not a code transformation.
+- How To Understand Refactoring (×1): not an answer: A topic or book title, not a named refactoring.
+- How long is too long for a build? (×1): not an answer: A question about build times, not a refactoring.
+- How to Be Kinder Sooner (×1): not an answer: A talk or article title, not a refactoring.
+- How to Make a Big Impact by Doing Smaller Things (×1): not an answer: A talk or article title, not a refactoring.
+- How to Run an XP Change Readiness Assessments (×1): not an answer: A process activity, not a code transformation.
+- How to refactor (×1): not an answer: A generic phrase, not a named refactoring.
+- Impact of Continuous Integration on Team Culture (×1): not an answer: A topic about teams and CI, not a refactoring.
+- Improving Extract Method (×1): not an answer: Refers to an existing refactoring rather than naming a distinct one.
+- In Spite of the Org Chart (×1): not an answer: A book or talk title, not a refactoring.
+- Inappropriate Intimacy (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Incomplete Library Class (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Industrial Spring Boot (×1): not an answer: A book title, not a refactoring.
+- Inline Function Inline Method (×1): the model's name 'Inline Function' is already in the bank: Fowler's refactoring, formerly named Inline Method.
+- Inline Singleton (×1): **to the Inbox** as Inline Singleton (heisenbug): A refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Inline Variable Inline Temp (×1): the model's name 'Inline Variable' is already in the bank: Fowler's refactoring, formerly named Inline Temp.
+- Integration Testing with MockWebServer (×1): not an answer: A testing topic or library usage, not a refactoring.
+- Intention-Revealing State with use-react-ref (×1): not an answer: A React hook usage pattern, not a refactoring.
+- Introduce Foreign Method (×1): **to the Inbox** as Introduce Foreign Method (leak): A named refactoring in Fowler's catalogue.
+- Introduce Local Extension (×1): **to the Inbox** as Introduce Local Extension (race): A named refactoring in Fowler's catalogue.
+- Introduce Polymorphic Creation With Factory Method (×1): **to the Inbox** as Introduce Polymorphic Creation with Factory Method (race): A named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Introduce Special Case Introduce Null Object (×1): the model's name 'Introduce Special Case' is already in the bank: Fowler's refactoring, also known as Introduce Null Object.
+- Is Your Inclusion Inclusive? (×1): not an answer: A talk or article title, not a refactoring.
+- Is Your Team Suddenly Distributed? (×1): not an answer: A talk or article title, not a refactoring.
+- Issues 6 (×1): not an answer: Not a refactoring; it is not a named code transformation.
+- Iteration vs Divergence (×1): not an answer: Not a refactoring; it is a process or agile concept.
+- JetBrains & IL Partner On Agile Tools & Training (×1): not an answer: Not a refactoring; it is a press-release headline.
+- Journey Mapping to User Story Mapping (×1): not an answer: Not a refactoring; it is a product-planning practice.
+- Large Class (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Lazy Class (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Leadership Coaching (×1): not an answer: Not a refactoring; it is a management practice.
+- Leadership and The Courage Budget (×1): not an answer: Not a refactoring; it is a management concept.
+- Lean Management Workshop (×1): not an answer: Not a refactoring; it is a management event.
+- Lessons Learned Practicing XP Solo (×1): not an answer: Not a refactoring; it is an article title.
+- Leveling Up to Collaboration (×1): not an answer: Not a refactoring; it is a process or talk title.
+- License to Kludge (×1): not an answer: Not a refactoring; it is a talk or article title.
+- Limit Instantiation With Singleton (×1): not an answer: A design pattern, not a refactoring from Fowler's catalogue.
+- Long Method (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Long Parameter List (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Make People Awesome through Real Work (×1): not an answer: Not a refactoring; it is a management book or talk title.
+- Make Your Testing Affordable (×1): not an answer: Not a refactoring; it is an article title.
+- Making Encapsulation of React Providers Easier for Testing (×1): not an answer: Not a refactoring; it is an article title.
+- Making User Stories Work for You (×1): not an answer: Not a refactoring; it is an article title.
+- Manage cookies (×1): not an answer: Not a refactoring; it is a browser UI label.
+- Managing Interruptions (×1): not an answer: Not a refactoring; it is a productivity practice.
+- Managing Programmer Productivity (×1): not an answer: Not a refactoring; it is a management topic.
+- Martin Fowler (×1): not an answer: A person, not a refactoring.
+- Meaningful Names Revisited (×1): not an answer: Not a refactoring; it is an article title.
+- Media Query StyleSheets for React-Native (×1): not an answer: Not a refactoring; it is an article title.
+- Message Chains (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Metrics Mislead! (×1): not an answer: A joke, not a named refactoring.
+- Microtesting Box Set (×1): not an answer: Not a named refactoring.
+- Middle Man (×1): not an answer: A code smell; the refactoring is Remove Middle Man, so the bare name is not one.
+- Million-Dollar Offshore Rescue (×1): not an answer: Not a named refactoring.
+- Modern Agile Workshop (×1): not an answer: Not a named refactoring.
+- Modernizing Software Development (×1): not an answer: Not a named refactoring.
+- Move Accumulation To Collecting Parameter (×1): **to the Inbox** as Move Accumulation to Collecting Parameter (heisenbug): Named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Move Accumulation To Visitor (×1): **to the Inbox** as Move Accumulation to Visitor (heisenbug): Named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Move Creation Knowledge To Factory (×1): **to the Inbox** as Move Creation Knowledge to Factory (heisenbug): Named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Move Embellishment To Decorator (×1): **to the Inbox** as Move Embellishment to Decorator (heisenbug): Named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Move Function Move Method (×1): not an answer: A blend of two refactoring names, not a single named refactoring.
+- Move statements into callers (×1): the model's name 'Move Statements to Callers' is already in the bank: Named refactoring in Fowler's Refactoring (2nd ed.) catalogue.
+- Moving Features between Objects (×1): not an answer: The title of a Fowler chapter, not a refactoring.
+- Moving Features between Objects Move Method (×1): not an answer: A chapter title merged with a refactoring name, not a named refactoring.
+- Multiple Asserts Are OK (×1): not an answer: A joke, not a named refactoring.
+- Name That Pattern (×1): not an answer: Not a named refactoring.
+- No One Is Coming to Save Us Except Us (×1): not an answer: Not a named refactoring.
+- Object-Orientation Abusers (×1): not an answer: A smell category in Fowler's catalogue, not a refactoring.
+- Object-Orientation Abusers Switch Statements (×1): not an answer: A smell category merged with a smell name, not a refactoring.
+- Object-Oriented Design Workshop (×1): not an answer: Not a named refactoring.
+- Organizing Data (×1): not an answer: A chapter title in Fowler's catalogue, not a refactoring.
+- Organizing Data Self Encapsulate Field (×1): not an answer: A chapter title merged with a refactoring name, not a named refactoring.
+- Other Smells (×1): not an answer: A catalogue category, not a refactoring.
+- Other Smells Incomplete Library Class (×1): not an answer: A category merged with a smell name, not a refactoring.
+- Our Recent World Wide eLearning Rollout (×1): not an answer: A training rollout, not a code transformation.
+- Over-Starting and Under-Finishing (×1): not an answer: A productivity or workflow concept, not a refactoring.
+- Parallel Inheritance Hierarchies (×1): not an answer: A code smell in Fowler's catalogue, not a transformation.
+- Parameterize Function Parameterize Method (×1): the model's name 'Parameterize Function' is already in the bank: Fowler's catalogue entry, formerly named Parameterize Method; the guess repeats both names.
+- Past Live Events (×1): not an answer: Not a code transformation.
+- Patterns Cocktail (×1): not an answer: Not a code transformation.
+- Patterns Poker Photo Gallery (×1): not an answer: Not a code transformation.
+- Pitfalls Of Solo Work (×1): not an answer: Not a code transformation.
+- Point-of-Sale Rewrite (×1): not an answer: A business or software project, not a named refactoring.
+- Pools of Insight (×1): not an answer: Not a code transformation.
+- Português Brasileiro (×1): not an answer: A language, not a refactoring.
+- Practical Tech Debt (×1): not an answer: A concept or book title, not a refactoring.
+- Premium Content (×1): not an answer: Not a code transformation.
+- Premium Content Design Patterns eBook (×1): not an answer: A product, not a refactoring.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: A service offering, not a refactoring.
+- Primitive Obsession (×1): not an answer: A code smell in Fowler's catalogue, not a transformation.
+- Prioritizing With the Eisenhower Matrix (×1): not an answer: A time-management method, not a refactoring.
+- Product Coaching (×1): not an answer: Not a code transformation.
+- Product Excellence Workshop (×1): not an answer: Not a code transformation.
+- Product Identification and Taxonomy (×1): not an answer: Not a code transformation.
+- Product Metaphor (×1): not an answer: Not a code transformation.
+- Product Portfolio Allocation (×1): not an answer: A business concept, not a refactoring.
+- Product Prioritization and Forecasting (×1): not an answer: A product-management practice, not a refactoring.
+- Product Training (×1): not an answer: Not a code transformation.
+- Product and Customer Discovery (×1): not an answer: A product-management practice, not a refactoring.
+- Programming Under Surveillance (×1): not an answer: A book title, not a refactoring.
+- Proven Practices to Prevent Software Fiascos (×1): not an answer: Not a refactoring name.
+- Psychological Safety Workshop (×1): not an answer: A workshop, not a refactoring.
+- Public Workshops (×1): not an answer: A training offering, not a refactoring.
+- Pull requests (×1): not an answer: A development workflow item, not a refactoring.
+- Real Work Product & UX Workshop (×1): not an answer: A workshop, not a refactoring.
+- Real Work Workshop (×1): not an answer: A workshop, not a refactoring.
+- Reasons for Extracting Methods (×1): not an answer: Refers to motivation for Extract Method, not a named refactoring.
+- Reckoning with Reality with Probabilistic Forecasting (×1): not an answer: Not a refactoring name.
+- Refactoring Catalog (×1): not an answer: Names the catalogue itself, not a refactoring.
+- Refactoring Course (×1): not an answer: A course, not a refactoring.
+- Refactoring To Patterns (×1): not an answer: Names a book, not a refactoring.
+- Refactoring What is Refactoring Clean code (×1): not an answer: A jumble of book and topic words, not a refactoring.
+- Refactoring to Patterns (×1): not an answer: Names a book, not a refactoring.
+- Refactoring to Patterns Ten Year Anniversary Sale (×1): not an answer: A promotion, not a refactoring.
+- Refactorings Composing Methods Extract Method (×1): the model's name 'Extract Method' is already in the bank: Contains Extract Method, a core Fowler refactoring, within a category heading.
+- Refused Bequest (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Reintroducing Our Engineering Services (×1): not an answer: A services announcement, not a refactoring.
+- Remove Flag Argument Replace Parameter with Explicit Methods (×1): the model's name 'Remove Flag Argument' is already in the bank: Names Fowler's Remove Flag Argument, though it also jumbles in Replace Parameter with Explicit Methods.
+- Remove Subclass Replace Subclass with Fields (×1): the model's name 'Replace Subclass with Fields' is already in the bank: Fowler's catalogue includes Replace Subclass with Fields; the guess also adds an unclear 'Remove Subclass'.
+- Replace Array with Object (×1): **to the Inbox** as Replace Array with Object (race): A named refactoring in Fowler's catalogue.
+- Replace Badass Query With Simple Loop (×1): not an answer: 'Badass' makes this a joke; no such refactoring exists.
+- Replace Conditional Dispatcher With Command (×1): **to the Inbox** as Replace Conditional Dispatcher with Command (heisenbug): A named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Replace Conditional Logic With Strategy (×1): **to the Inbox** as Replace Conditional Logic with Strategy (race): A named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Replace Constructors With Creation Methods (×1): **to the Inbox** as Replace Constructors with Creation Methods (heisenbug): A named refactoring in Kerievsky's Refactoring to Patterns catalogue.
+- Replace Control Flag with Break Remove Control Flag (×1): the model's name 'Remove Control Flag' is already in the bank: Fowler refactoring; the guess mashes its older name, Replace Control Flag with Break, with the current one.
+- Replace Delegation with Inheritance (×1): **to the Inbox** as Replace Delegation with Inheritance (leak): Fowler refactoring in the generalization chapter of Refactoring.
+- Replace Exception with Precheck Replace Exception with Test (×1): the model's name 'Replace Exception with Test' is already in the bank: Fowler refactoring; the guess also merges in the related Replace Exception with Precheck.
+- Replace Hard-Coded Notifications With Observer (×1): **to the Inbox** as Replace Hard-Coded Notification with Observer (leak): Kerievsky refactoring from Refactoring to Patterns.
+- Replace Hard-Coded Notifications with Observer (×1): already added to the Inbox earlier in this run: Kerievsky refactoring from Refactoring to Patterns.
+- Replace Implicit Language With Interpreter (×1): **to the Inbox** as Replace Implicit Language with Interpreter (leak): Kerievsky pattern-based refactoring from Refactoring to Patterns.
+- Replace Implicit Tree With Composite (×1): **to the Inbox** as Replace Implicit Tree with Composite (leak): Kerievsky pattern-based refactoring from Refactoring to Patterns.
+- Replace One/Many Distinctions With Composite (×1): **to the Inbox** as Replace One/Many Distinctions with Composite (race): Kerievsky pattern-based refactoring from Refactoring to Patterns.
+- Replace Parameter with Method (×1): **to the Inbox** as Replace Parameter with Method (leak): Fowler refactoring, the first-edition name for what later became Replace Parameter with Query.
+- Replace Parameter with Method Call (×1): **to the Inbox** as Replace Parameter with Method Call (leak): Fowler refactoring in the Organizing Calls chapter, a variant name for replacing a parameter with a method call.
+- Replace Parameter with Query Replace Parameter with Method (×1): the model's name 'Replace Parameter with Query' is already in the bank: Fowler refactoring; the guess also merges in the older name Replace Parameter with Method.
+- Replace State-Altering Conditionals with State (×1): **to the Inbox** as Replace State-Altering Conditionals with State (leak): Kerievsky pattern-based refactoring from Refactoring to Patterns.
+- Report repository (×1): not an answer: Not a refactoring; it is a repository or page label.
+- Resource center (×1): not an answer: Not a refactoring; it is a website section label.
+- Resources Learn & Connect Documentation (×1): not an answer: Not a refactoring; it is website navigation text.
+- Respectfully Fire Me Please! (×1): not an answer: Not a refactoring; it is a joke.
+- Rethinking Readability (×1): not an answer: Not a refactoring; it is an article or talk title.
+- Retrospective Roulette (×1): not an answer: Not a refactoring; it is a team exercise name.
+- Return of the Horizontal Slice (×1): not an answer: Not a refactoring; it is an article title.
+- Rules for Receiving Feedback (×1): not an answer: Not a refactoring; it is a guideline title.
+- SPOT and Coincidental Duplication (×1): not an answer: Not a refactoring; SPOT is a design principle and coincidental duplication is a smell.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Not a refactoring; it is a security product feature.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Not a refactoring; it is a security product feature.
+- Security and quality (×1): not an answer: Not a refactoring; it is a vague topic label.
+- See all industries (×1): not an answer: Not a refactoring; it is website navigation text.
+- Selenium Testing (×1): not an answer: Selenium is a browser-automation tool, not a refactoring.
+- Seven Design Transformation Strategies (×1): not an answer: Not a named refactoring in Fowler's catalogue.
+- Shop Now! (×1): not an answer: Marketing text, not a refactoring.
+- Shortest Longest Red (×1): not an answer: Not a refactoring.
+- Shotgun Surgery (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Should You Be Cooperating Instead Of Collaborating? (×1): not an answer: A question, not a refactoring.
+- Should each User Story provide user value? (×1): not an answer: An agile question, not a refactoring.
+- Shouldn't It Be Faster? (×1): not an answer: A phrase, not a refactoring.
+- Simplifying Conditional Expressions (×1): not an answer: A chapter heading in Fowler's catalogue, not a single transformation.
+- Simplifying Conditional Expressions Decompose Conditional (×1): the model's name 'Decompose Conditional' is already in the bank: Decompose Conditional is a named refactoring in Fowler's catalogue; the chapter prefix is extra.
+- Simplifying Method Calls (×1): not an answer: A chapter heading in Fowler's catalogue, not a single transformation.
+- Simplifying Method Calls Rename Method (×1): the model's name 'Rename Method' is already in the bank: Rename Method is a named refactoring in Fowler's catalogue; the chapter prefix is extra.
+- Skills Inventory (×1): not an answer: Not a refactoring.
+- Skip to content (×1): not an answer: Web navigation text, not a refactoring.
+- Slide Statements Consolidate Duplicate Conditional Fragments (×1): the model's name 'Consolidate Duplicate Conditional Fragments' is already in the bank: Consolidate Duplicate Conditional Fragments is a named Fowler refactoring; the Slide Statements prefix is extra.
+- Small and medium teams (×1): not an answer: Not a refactoring.
+- Smells to Refactorings Cheatsheet (×1): not an answer: A reference page title, not a refactoring.
+- So You Want To Be A Programming Rock Star (×1): not an answer: A talk or article title, not a refactoring.
+- Someone Wants To Hear You Speak (×1): not an answer: A phrase, not a refactoring.
+- Speaking Engagements (×1): not an answer: Not a refactoring.
+- Specifying Scenarios Safely (×1): not an answer: Not a refactoring.
+- Speculative Generality (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Split Temporary Variable (×1): **to the Inbox** as Split Temporary Variable (leak): Split Temporary Variable is a named refactoring in Fowler's catalogue.
+- Split Variable Remove Assignments to Parameters • Split Temp (×1): the model's name 'Split Temporary Variable' is **in the Inbox only: still rejected in play**: The guess names Split Temp, which is Fowler's Split Temporary Variable refactoring; the other names are extra.
+- Squeezing or Slicing? (×1): not an answer: A question, not a refactoring.
+- Start Minimal and Evolve (×1): not an answer: A design principle, not a named behaviour-preserving transformation in any refactoring catalogue.
+- Startle And Shout (×1): not an answer: Not a refactoring; it reads as a joke or nonsense.
+- Stop Interrupting Women (×1): not an answer: A workplace behaviour guideline, not a code transformation.
+- Stop Over-Engineering (×1): not an answer: A general advice phrase, not a named refactoring.
+- Stop Per-Person Swimlanes (×1): not an answer: A team process or workflow idea, not a refactoring.
+- Stop Using Story Points (×1): not an answer: An agile estimation debate, not a refactoring.
+- Storytest-Driven Development Article (×1): not an answer: An article title about testing practice, not a refactoring.
+- Strategies for Navigating a Difficult Workplace (×1): not an answer: A career or workplace advice title, not a refactoring.
+- Structural Patterns (×1): not an answer: A category of design patterns, not a named refactoring.
+- Structural Patterns Adapter (×1): not an answer: Adapter is a design pattern, not a behaviour-preserving refactoring.
+- Structure-Shy Tests and Code (×1): not an answer: A testing style idea, not a named refactoring.
+- Successful Remote Mob Programming (×1): not an answer: A collaboration practice, not a refactoring.
+- Sufficient Design (×1): not an answer: A design approach, not a named code transformation.
+- Sufficient Design In The Sketch (×1): not an answer: Not a refactoring; it reads as a talk or article title.
+- Suits or Collars? (×1): not an answer: A question or joke, not a refactoring.
+- Supercharge Your Retrospectives With TRIPE (×1): not an answer: A retrospective technique title, not a refactoring.
+- Support Customer support (×1): not an answer: Not a refactoring; a customer service phrase.
+- Swarm Programming with the Swarm Board (×1): not an answer: A team practice, not a refactoring.
+- Switch Statements (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Systems of Compassion (×1): not an answer: Not a refactoring; a general concept or title.
+- TDD Is Dead Sale (×1): not an answer: A marketing or joke phrase, not a refactoring.
+- TDD. You're Doing it Wrong (×1): not an answer: A talk or article title about TDD, not a refactoring.
+- Tech Safety In DeMarco's Classic (×1): not an answer: Not a refactoring; a reference to a book or essay on tech safety.
+- Tech Safety Step One (×1): not an answer: Not a refactoring; a safety guideline phrase.
+- Technical Coaching (×1): not an answer: A mentoring practice, not a code transformation.
+- Technical Excellence Workshop (×1): not an answer: A workshop or training event, not a named code transformation.
+- Technical Training (×1): not an answer: A training activity, not a code transformation.
+- Technical debt (×1): not an answer: A metaphor for accumulated code problems, not a refactoring.
+- Techniques for Distributed Teams (×1): not an answer: A team-process topic, not a code transformation.
+- Template Method (×1): not an answer: A Gang of Four design pattern; Fowler's refactoring is named Form Template Method.
+- Temporary Field (×1): not an answer: A code smell in Fowler's catalogue, not a refactoring.
+- Terms & Conditions (×1): not an answer: Legal text, not a code transformation.
+- Test-Driven Development (×1): not an answer: A development practice, not a named refactoring.
+- Test-Driven Development with Continuous Deployment (×1): not an answer: A combined development and delivery practice, not a refactoring.
+- Testing & Refactoring Box Set (×1): not an answer: A product bundle, not a code transformation.
+- Testing & Refactoring Workshop (×1): not an answer: A training event, not a code transformation.
+- The Clean Start Protocol (×1): not an answer: Not a recognised refactoring in any published catalogue.
+- The Continuous Improvement Canvas (×1): not an answer: A planning template, not a code transformation.
+- The Cost of Stagnation vs. Honesty (×1): not an answer: A phrase, not a named code transformation.
+- The Daily Meeting (×1): not an answer: An agile ceremony, not a code transformation.
+- The Four Questions (×1): not an answer: Not a named refactoring.
+- The High Cost of Low-Cost Development (×1): not an answer: A phrase, not a named code transformation.
+- The History of Microtests (×1): not an answer: A talk or article title, not a refactoring.
+- The INVEST Model for User Stories (×1): not an answer: A user-story quality checklist, not a code transformation.
+- The Learning Release (×1): not an answer: A release concept, not a code transformation.
+- The Nested-If Swap Refactoring (×1): not an answer: Not a named refactoring; Fowler's related entries are Replace Nested Conditional with Guard Clauses and Reverse Conditional.
+- The Power of Inclusion (×1): not an answer: A phrase, not a named code transformation.
+- The Power of Iterating (×1): not an answer: A phrase, not a named code transformation.
+- The ROI of Saving 700+ Hours Per Month (×1): not an answer: A business claim, not a code transformation.
+- The Simplest Thing That Could Possibly Work (×1): not an answer: An XP design principle, not a refactoring.
+- The Simplicity of Socks (×1): not an answer: Not a code transformation in any refactoring catalogue.
+- The Swap Statement Refactoring (×1): not an answer: No refactoring named Swap Statements appears in Fowler's catalogue or other standard catalogues I know of.
+- Things that sound fast (×1): not an answer: Not a refactoring.
+- Tim's First Impressions (×1): not an answer: Not a refactoring.
+- Time Travel In Spring (×1): not an answer: Not a refactoring; Spring is a framework, not a transformation.
+- Tracking Compilation Errors (×1): not an answer: Not a refactoring.
+- Training Catalog (×1): not an answer: Not a refactoring.
+- Training Overview (×1): not an answer: Not a refactoring.
+- Trending repos (×1): not an answer: Not a refactoring.
+- Trunk-Based Ping-Pong (×1): not an answer: Trunk-based development is a practice, not a code refactoring, and no ping-pong refactoring exists.
+- Trust Center (×1): not an answer: Not a refactoring.
+- UX for Product Development Teams (×1): not an answer: Not a refactoring.
+- Ultra Lean Planning (×1): not an answer: Not a refactoring.
+- Understanding Story Slicing (×1): not an answer: Not a refactoring; story slicing is an agile planning practice.
+- Unify Interfaces (×1): not an answer: The bare name is not a catalogue entry; the named refactoring is 'Unify Interfaces with Adapter'.
+- Unify Interfaces With Adapter (×1): **to the Inbox** as Unify Interfaces with Adapter (heisenbug): Listed in Kerievsky's Refactoring to Patterns catalogue.
+- Unlock Value with Inner Collaboration (×1): not an answer: Not a refactoring.
+- User Stories Workshop (×1): not an answer: Not a refactoring; it is an agile workshop format.
+- Using AI in Your IDE (×1): not an answer: Not a refactoring.
+- Value Object (×1): not an answer: A domain modelling pattern, not a refactoring; the catalogue entries are Replace Value with Object and Replace Primitive with Object.
+- Vanishing Volatile (×1): not an answer: Not a refactoring.
+- Veggies in our Smoothies (×1): not an answer: Not a refactoring.
+- View all files (×1): not an answer: Not a refactoring; it is a UI command.
+- Visualizing Hazardous Code (×1): not an answer: Not a refactoring.
+- Visualizing Proficiency (×1): not an answer: Not a refactoring.
+- What Should We Measure? (×1): not an answer: This is an article title, not a named refactoring from Fowler's catalogue or any published refactoring catalogue.
+- What are your top five must-haves when coding? (×1): not an answer: This is a question about coding priorities, not a named code transformation.
+- What do we mean by Better? (×1): not an answer: This is an essay-style title, not a named refactoring.
+- What do we mean by Software? (×1): not an answer: This is an essay-style title, not a named refactoring.
+- What do we mean by Sooner? (×1): not an answer: This is an essay-style title, not a named refactoring.
+- What is Refactoring (×1): not an answer: This asks for a definition of the practice and names no specific transformation.
+- What is a Pattern (×1): not an answer: This asks for a definition of patterns in general and names no specific refactoring.
+- What's Wrong With Clean Code? (×1): not an answer: This is an article title, not a named refactoring.
+- What's a design pattern? (×1): not an answer: This asks for a definition of design patterns and names no specific refactoring.
+- What's this about Micro-commits? (×1): not an answer: Micro-commits is a version-control practice, not a named code transformation in a refactoring catalogue.
+- When It's Time to Quit Your Job (×1): not an answer: This is an article title about careers, not a refactoring.
+- When Sufficient Design Means Poor Design (×1): not an answer: This is an article title, not a named refactoring.
+- When to refactor (×1): not an answer: This asks when refactoring is appropriate and names no specific transformation.
+- Who needs a Product Vision Anyway? (×1): not an answer: This is an article title about product management, not a refactoring.
+- Whole Stories for Whole Teams (×1): not an answer: This is an article title about agile practice, not a refactoring.
+- Why Are Component Teams Still So Popular? (×1): not an answer: This is an article title about team structure, not a refactoring.
+- Why Are Most Agile Adoptions Failing? (×1): not an answer: This is an article title about agile adoption, not a refactoring.
+- Why Are My Tests Flakey? (×1): not an answer: This is a question about flaky tests, not a named code transformation.
+- Why Bad Code Exists (×1): not an answer: This is an article title, not a named refactoring.
+- Why Every Industry Needs Working Agreements (×1): not an answer: This is an article title about team working agreements, not a refactoring.
+- Why GitHub (×1): not an answer: This refers to a hosting platform, not a code transformation.
+- Why Institutional Agile Fails (×1): not an answer: This is an article title about agile failure, not a refactoring.
+- Why should I learn patterns? (×1): not an answer: This is a question about the value of patterns and names no specific refactoring.
+- Work To Be Interruptible (×1): not an answer: This is an article title about work practices, not a refactoring.
+- Working Effectively with Remote Developers (×1): not an answer: This is an article title about remote work, not a refactoring.
+- Working With Discovery Trees (×1): not an answer: Not a named refactoring in Fowler's catalogue or any published refactoring catalogue.
+- Writing Better User Stories? (×1): not an answer: A title-like phrase about agile requirements writing, not a code transformation.
+- You Can Still Dunk In The Dark (×1): not an answer: A joke or song-like phrase with no link to any code transformation.
+- You're Doing It Wrong (×1): not an answer: An exclamation, not a named refactoring.
+- refactoring Public Sponsor (×1): not an answer: A joke that puns on 'refactoring' and names no real transformation.
+- update all submodules to their respective HEAD s: (×1): not an answer: A git task description, not a named behaviour-preserving code transformation.

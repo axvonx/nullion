@@ -3,8 +3,8 @@ id: lock · domain: os-systems · status: approved
 > Any locking or mutual-exclusion primitive, algorithm or scheme.
 
 ## Off-by-one
-- mutex | mutual exclusion lock | std::mutex | pthread mutex | pthread_mutex | struct mutex | unnamed mutex
-- spinlock | spin lock | spinlock_t | slock_t
+- mutex | mutual exclusion lock | std::mutex | pthread mutex | pthread_mutex | struct mutex | unnamed mutex | Generic Mutex Subsystem
+- spinlock | spin lock | spinlock_t | slock_t | raw_spinlock_t
 - semaphore | struct semaphore | unnamed semaphore | Semaphore (programming)
 
 ## Works on my machine
@@ -12,7 +12,7 @@ id: lock · domain: os-systems · status: approved
   note: Not technically a lock, which is why everyone says it.
 
 ## Null pointer exception
-- read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock | Read/write lock pattern
+- read-write lock | rwlock | readers-writer lock | reader-writer lock | shared-exclusive lock | std::shared_mutex | rw_lock | struct rwlock | Read/write lock pattern | rwlock_t
 - test-and-set lock | tas lock | test and set lock
 - optimistic lock | optimistic locking | optimistic concurrency control
 - pessimistic lock | pessimistic locking
@@ -31,7 +31,7 @@ id: lock · domain: os-systems · status: approved
 - adaptive mutex | adaptive lock
 - ticket lock | ticket spinlock
 - seqlock | sequence lock | seqcount | sequential lock
-- futex | fast userspace mutex | fast user mutex
+- futex | fast userspace mutex | fast user mutex | Lightweight PI-futex | Lightweight PI-futexes
 - test-and-test-and-set lock | ttas lock | test and test and set lock | Test and test-and-set
 - backoff lock | exponential backoff lock
 - Peterson lock | peterson's algorithm | petersons lock
@@ -68,6 +68,7 @@ id: lock · domain: os-systems · status: approved
 - Giant | Giant lock | giant mutex
 - mandatory lock
 - ACCESS EXCLUSIVE lock | AccessExclusiveLock
+- Sleeping lock | Sleeping locks (auto)
 
 ## Heisenbug
 - qrwlock | queued rwlock | queued read-write lock
@@ -82,8 +83,8 @@ id: lock · domain: os-systems · status: approved
 - partitioned ticket lock
 - thin lock
 - rw semaphore | rwsem | read-write semaphore | rw_semaphore
-- percpu rwsem | per-cpu rwsem | percpu rw semaphore | percpu_rw_semaphore
-- local lock | local_lock
+- percpu rwsem | per-cpu rwsem | percpu rw semaphore | percpu_rw_semaphore | Per-CPU read-write semaphores | Percpu rw semaphores
+- local lock | local_lock | local_lock_t
 - rt mutex | rtmutex | rt_mutex
 - ww mutex | wound/wait mutex | wound-wait mutex | ww_mutex
 - lglock | local/global lock
@@ -131,7 +132,15 @@ id: lock · domain: os-systems · status: approved
 - room synchronization (auto)
 - fissile lock (auto)
   note: Dice & Kogan, 2020: a TAS fast path that fissions into an MCS-like slow path.
+- Robust Mutex | Setting the Mutex's Robust Attribute (auto)
 
 ## Bit Flip
 - Malthusian lock
   note: Dave Dice's 2017 lock, named after Thomas Malthus: when too many threads wait, it deliberately puts the surplus to sleep, and the smaller crowd that keeps competing gets more work done.
+
+## Inbox
+- Code locking (suggested: race)
+- Data Locking (suggested: race)
+- Hardware Spinlock Framework (suggested: heisenbug)
+- Wound-Wait | Wound/Wait Deadlock-Proof Mutex Design (suggested: race)
+- mtx_pool (suggested: leak)

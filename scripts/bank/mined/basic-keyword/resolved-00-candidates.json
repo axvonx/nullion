@@ -1,0 +1,16 @@
+{
+ "basic-keyword": [
+  {
+   "name": "PRINT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "why": "Core statement; PRINT USING is a clause."
+  },
+  {
+   "name": "UNTIL",
+   "aliases": [],
+   "judge": "race",
+   "why": "QBasic DO/LOOP clause word; WHILE-like."
+  }
+ ]
+}

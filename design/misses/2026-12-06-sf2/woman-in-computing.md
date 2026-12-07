@@ -1,0 +1,395 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## woman-in-computing · Name a woman in computing
+- A.M. Turing Award · ×1
+- AI ethicist · ×1
+- ARM processor · ×1
+- ASK Computer Systems · ×1
+- Abigail Morrison · ×1
+- Acorn Micro-Computer · ×1
+- Ada Initiative · ×1
+- Adele Goldstine · ×1
+- African American women · ×1
+- African women · ×1
+- Alan Kay · ×1
+- Alan Turing · ×1
+- Amanda Chessell · ×1
+- Amy D. Wohl · ×1
+- Andrew Koenig · ×1
+- Angela Beesley Starling · ×1
+- Animal advocacy · ×1
+- Ann E. Nicholson · ×1
+- Anna Winlock · ×1
+- Anne Ogborn · ×1
+- Anne Trefethen · ×1
+- Anne-Marie Imafidon · ×1
+- Anne-Marie Kermarrec · ×1
+- Annie Easley · ×1
+- Apollo 11 · ×1
+- Apple Macintosh · ×1
+- Art history field · ×1
+- Artificial intelligence · ×1
+- Assembly Language · ×1
+- Atari 2600 · ×1
+- Atari Corp · ×1
+- Audrey Tang · ×1
+- Augusta H. Teller · ×1
+- Auto racing · ×1
+- Baháʼí Faith · ×1
+- Beatrice Worsely · ×1
+- Beatrice Worsley · ×1
+- Before 1950 · ×1
+- Bell Labs · ×1
+- Bettina Speckmann · ×1
+- Betty Jennings · ×1
+- Betty Snyder · ×1
+- Binary prefixes · ×1
+- Bjarne Stroustrup · ×1
+- Black Hat Briefings · ×1
+- Bletchley Park · ×1
+- Blue Pill · ×1
+- Bob Kahn · ×1
+- Brian Kernighan · ×1
+- Broad Band · ×1
+- By country · ×1
+- C64 Direct-to-TV · ×1
+- Cape Town · ×1
+- Carla Gomes · ×1
+- Carla Meninsky · ×1
+- Carly Fiorina · ×1
+- Carmen Domene · ×1
+- Carmen Sandiego · ×1
+- Carol Bartz · ×1
+- Carol Frieze · ×1
+- Carol Reiley · ×1
+- Carol Shaw · ×1
+- Carole Goble · ×1
+- Caroline Lair · ×1
+- Casey Fiesler · ×1
+- Charles Babbage · ×1
+- Chick flicks · ×1
+- Chieko Asakawa · ×1
+- Chrisanthi Avgerou · ×1
+- Christiane Floyd · ×1
+- Clare Adamson · ×1
+- Claude Shannon · ×1
+- Climate change · ×1
+- Computer Museum · ×1
+- Computer science · ×1
+- Conor McBride · ×1
+- Conservatives in the US · ×1
+- Contributor Covenant · ×1
+- Coraline Ada Ehmke · ×1
+- DOS family · ×1
+- DR Congo · ×1
+- Dana Ulery · ×1
+- David A. Huffman · ×1
+- Dennis Ritchie · ×1
+- Digital Mums · ×1
+- Django Girls · ×1
+- Domain Name System · ×1
+- Dominican Republic · ×1
+- Donald Knuth · ×1
+- Donna C. Kurtz · ×1
+- Donna Dubinsky · ×1
+- Dorothy Vaughn · ×1
+- Douglas Engelbart · ×1
+- Douglas McIlroy · ×1
+- Drude Berntsen · ×1
+- Economic development · ×1
+- Edith Clarke · ×1
+- Edsger W. Dijkstra · ×1
+- El Salvador · ×1
+- Eleanor K. Baum · ×1
+- Elizabeth Feinler · ×1
+- Ellen Spertus · ×1
+- Emma Hart · ×1
+- Eneni Abban · ×1
+- Engineering history · ×1
+- Enid Mumford · ×1
+- Eva Galperin · ×1
+- Evelyn Boyd Granville · ×1
+- Exchange of women · ×1
+- Explorer 1 · ×1
+- Explorers and travelers · ×1
+- FS Micronesia · ×1
+- Farida Bedwei · ×1
+- Fastpitch softball · ×1
+- Female entrepreneurs · ×1
+- Feminism Womyn · ×1
+- Feminist philosophy · ×1
+- Fictional pirates · ×1
+- Film "Chick flicks · ×1
+- Film industry · ×1
+- Find images · ×1
+- Fine arts · ×1
+- Football / soccer · ×1
+- Frances "Fran" Allen · ×1
+- Frances Brazier · ×1
+- Frances E. Allen · ×1
+- Frances Grundy · ×1
+- Frances Spence · ×1
+- French Guiana · ×1
+- Fulkerson Prize · ×1
+- George Antheil · ×1
+- George Boole · ×1
+- Gertrude Blanch · ×1
+- Gillian Docherty · ×1
+- Gillian Lovegrove · ×1
+- Ginni Rometty · ×1
+- Girl Tech · ×1
+- Girls Who Code · ×1
+- Gladys West · ×1
+- Grete Hermann · ×1
+- Guido van Rossum · ×1
+- Gwen Bell · ×1
+- Gödel Prize · ×1
+- Halley's Comet · ×1
+- Harvard Mark I · ×1
+- Harvard computers · ×1
+- Harvey Mudd College · ×1
+- Hedy Lamarr · ×1
+- Helen Hastie · ×1
+- Henrietta Swan Leavitt · ×1
+- Hilary Kahn · ×1
+- Hu Qiheng · ×1
+- Hypertext technology · ×1
+- IBM Home Page Reader · ×1
+- IBM System R · ×1
+- IEEE Internet Award · ×1
+- Ice hockey · ×1
+- In Islam · ×1
+- In Shakespeare's works · ×1
+- Internet conflicts · ×1
+- Iowa State College · ×1
+- Irma Wyman · ×1
+- Islam Imams · ×1
+- Ivory Coast · ×1
+- J. Presper Eckert · ×1
+- Jacquelyn Ford Morie · ×1
+- Jan Jones · ×1
+- Jane Fawcett · ×1
+- Jane Hillston · ×1
+- Janese Swanson · ×1
+- Janet Emerson Bashen · ×1
+- Janet Thornton · ×1
+- Janet Walker · ×1
+- Janie Tsao · ×1
+- Jean Bacon · ×1
+- Jeri Ellsworth · ×1
+- Jessie MacWilliams · ×1
+- Joan Ball · ×1
+- Joan Clarke · ×1
+- Johanna Piesch · ×1
+- John Backus · ×1
+- John Cocke · ×1
+- John Vincent Atanasoff · ×1
+- John von Neumann · ×1
+- Joseph Kruskal · ×1
+- Joyce Aylard · ×1
+- Joëlle Coutaz · ×1
+- Julie Ann McCann · ×1
+- Karen Banks · ×1
+- Karen Petrie · ×1
+- Kaspersky Lab · ×1
+- Kate Devlin · ×1
+- Kateryna Yushchenko · ×1
+- Katherine Johnson · ×1
+- Kathleen Antonelli · ×1
+- Kathleen Eleanor Taylor · ×1
+- Kathy Warden · ×1
+- Kay McNulty · ×1
+- Ken Thompson · ×1
+- Kesha Shah · ×1
+- King's Quest · ×1
+- Konrad Zuse · ×1
+- Laboratoria · ×1
+- Ladies of Code · ×1
+- Langley Air Force Base · ×1
+- Larry Wall · ×1
+- Law enforcement · ×1
+- Lilith Wittmann · ×1
+- Lillian Achom · ×1
+- Line Mode Browser · ×1
+- Linus Torvalds · ×1
+- LinuxChix · ×1
+- List of sports · ×1
+- Lixia Zhang · ×1
+- Liz Bacon · ×1
+- Lois Haibt · ×1
+- Lorinda Cherry · ×1
+- Los Angeles · ×1
+- Lucia Specia · ×1
+- Lucy Joan Slater · ×1
+- Lucy Sanders · ×1
+- Lydia Kavraki · ×1
+- MAKE magazine · ×1
+- Machine learning · ×1
+- Maja Matarić · ×1
+- Manhattan Project · ×1
+- Manuela Veloso · ×1
+- Margaret Boden · ×1
+- Margaret Burnett · ×1
+- Margaret Marrs · ×1
+- Margaret Masterman · ×1
+- Margaret R. Fox · ×1
+- Margot Comstock · ×1
+- Maria Mitchell · ×1
+- Maria Petrou · ×1
+- Marissa Mayer · ×1
+- Marlyn Meltzer · ×1
+- Marlyn Wescoff · ×1
+- Marsha R. Williams · ×1
+- Marshall Islands · ×1
+- Mary Clem · ×1
+- Mary Coombs · ×1
+- Mary K. Hawes · ×1
+- Mary Lee Woods · ×1
+- Mary Tsingou · ×1
+- Mathematics timeline · ×1
+- Mavis Batey · ×1
+- Meg Whitman · ×1
+- Megan Smith · ×1
+- Melanie Rieback · ×1
+- Meral Özsoyoğlu · ×1
+- Michelle Simmons · ×1
+- Ministry of Munitions · ×1
+- Mirella Lapata · ×1
+- Mixed martial arts · ×1
+- Montse Maritxalar · ×1
+- Muffy Calder · ×1
+- Music Jazz · ×1
+- Myra Wilson · ×1
+- Nancy Hafkin · ×1
+- Nancy Leveson · ×1
+- Natalya Kaspersky · ×1
+- Natasha Sayce-Zelem · ×1
+- New Zealand · ×1
+- Nicola Pellow · ×1
+- Niklaus Wirth · ×1
+- Nobel Prize laureates · ×1
+- Noriko H. Arai · ×1
+- North Korea · ×1
+- Northern Ireland · ×1
+- Notable people · ×1
+- One Laptop Per Child · ×1
+- Operating systems · ×1
+- Opus Dei · ×1
+- Oracle Corporation · ×1
+- Outreachy · ×1
+- Pamela Morton · ×1
+- Paralympic Games · ×1
+- Part of a series on · ×1
+- Pat Ambler · ×1
+- Patricia Selinger · ×1
+- Paul Vixie · ×1
+- Phyllis Fox · ×1
+- Pixelles · ×1
+- Positions of power · ×1
+- Priti Shankar · ×1
+- Programming languages · ×1
+- Project Mercury · ×1
+- Project Vanguard · ×1
+- Puerto Rico · ×1
+- Punk rock · ×1
+- PyLadies · ×1
+- Queen regnant · ×1
+- Queen regnant List · ×1
+- R-Ladies · ×1
+- Rama Akkiraju · ×1
+- Recomp II · ×1
+- Regina Honu · ×1
+- Reproductive rights · ×1
+- Roberta Williams · ×1
+- Roller derby · ×1
+- Roya Mahboob · ×1
+- Ruchi Sanghvi · ×1
+- Ruth Aylett · ×1
+- Ruth Leach Amonette · ×1
+- Ruth M. Davis · ×1
+- Rózsa Péter · ×1
+- Safiya Umoja Noble · ×1
+- Safra Catz · ×1
+- Sally Fincher · ×1
+- Sally Floyd · ×1
+- Sandra Kurtzig · ×1
+- Sarah Sharp · ×1
+- Saudi Arabia · ×1
+- Science fiction · ×1
+- Scottish Government · ×1
+- Semyon Korsakov · ×1
+- Sex segregation · ×1
+- Sharla Boehm · ×1
+- Shikoh Gitau · ×1
+- Sierra Leone · ×1
+- Simukai Utete · ×1
+- Sofia Ananiadou · ×1
+- Sophie Vandebroek · ×1
+- South Africa · ×1
+- South Korea · ×1
+- South Sudan · ×1
+- Spanning Tree Protocol · ×1
+- Speculative fiction · ×1
+- Sri Lanka · ×1
+- Star Raiders · ×1
+- Steph Swainston · ×1
+- Stephen Cook · ×1
+- Stephen Wolfram · ×1
+- Steve Shirley · ×1
+- Steve Wozniak · ×1
+- Sub Saharan Africa · ×1
+- Sudha Murthy · ×1
+- Sue Sentance · ×1
+- Sun Yafeng · ×1
+- Susan Hockey · ×1
+- Susan Jones · ×1
+- Susan Kare · ×1
+- Susan Nycum · ×1
+- Tabitha Goldstaub · ×1
+- Tech LadyMafia · ×1
+- Tejasvi Manoj · ×1
+- Terri Attwood · ×1
+- Thelma Estrin · ×1
+- Theological figures · ×1
+- Timelines of computing · ×1
+- Todd Park · ×1
+- Tony Hoare · ×1
+- Track and field · ×1
+- Trinidad and Tobago · ×1
+- Turing Award · ×1
+- United Arab Emirates · ×1
+- United Kingdom · ×1
+- United States · ×1
+- United States Navy · ×1
+- University of Maryland · ×1
+- Update the list now · ×1
+- Ursula Martin · ×1
+- Vatican City · ×1
+- Venture capital · ×1
+- Vera Molnár · ×1
+- Verity Harding · ×1
+- Vicky Charisi · ×1
+- Video games · ×1
+- Vint Cerf · ×1
+- Violence and abuse · ×1
+- Voting rights · ×1
+- WREN Colossus operators · ×1
+- Web browsers · ×1
+- Web search engines · ×1
+- West Area Computers · ×1
+- West Norwood · ×1
+- Winter sports · ×1
+- Women in computing · ×1
+- Women in science · ×1
+- Women in society · ×1
+- Women's WIRE · ×1
+- Women's cinema · ×1
+- Women's history · ×1
+- Women's testimony · ×1
+- Women'sNet · ×1
+- Woodford Wells · ×1
+- Writer's Workbench · ×1
+- Xiaoyuan Tu · ×1
+- Xiaoyun Wang · ×1
+- Yoelle Maarek · ×1
+- in the United States · ×1

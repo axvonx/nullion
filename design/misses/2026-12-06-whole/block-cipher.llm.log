@@ -1,0 +1,13 @@
+--- haiku call, 17s, exit 0, prompt 1770 chars, stdout 4467 chars
+er": null, "why": "This is an RFC document title, not a cipher name."},
+{"guess": "A Description of the Rabbit Stream Cipher Algorithm", "member": false, "name": "A Description of the Rabbit Stream Cipher Algorithm", "tier": null, "why": "This is an RFC document title, and Rabbit is a stream cipher, not a block cipher."},
+{"guess": "An Interface and Algorithms for Authenticated Encryption", "member": false, "name": "An Interface and Algorithms for Authenticated Encryption", "tier": null, "why": "This is the title of RFC 5116, not a cipher name."},
+{"guess": "Key words for use in RFCs to Indicate Requirement Levels", "member": false, "name": "Key words for use in RFCs to Indicate Requirement Levels", "tier": null, "why": "This is the title of RFC 2119, not a cipher."},
+{"guess": "The 128-Bit Blockcipher CLEFIA", "member": false, "name": "The 128-Bit Blockcipher CLEFIA", "tier": null, "why": "This is the title of RFC 6114, not a cipher name."},
+{"guess": "The CAST-128 Encryption Algorithm", "member": false, "name": "The CAST-128 Encryption Algorithm", "tier": null, "why": "This is the title of RFC 2144, not a cipher name."},
+{"guess": "The CAST-256 Encryption Algorithm", "member": false, "name": "The CAST-256 Encryption Algorithm", "tier": null, "why": "This is the title of RFC 2612, not a cipher name."},
+{"guess": "The SEED Encryption Algorithm", "member": false, "name": "The SEED Encryption Algorithm", "tier": null, "why": "This is the title of RFC 4269, not a cipher name."}]
+stderr: usage: 2474 in, 3738 out
+--- haiku call, 4s, exit 0, prompt 1022 chars, stdout 237 chars
+[{"guess": "Triple Data Encryption Standard", "member": true, "name": "Triple DES", "tier": "npe", "why": "Triple DES (3DES/TDEA) is a standardized symmetric block cipher built by applying DES three times, specified in NIST SP 800-67."}]
+stderr: usage: 2083 in, 268 out

@@ -244,6 +244,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/media-player.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:24 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Adobe Flash Player (Flash Player is a browser plugin/runtime for web content, not a media player application in the sense of the prompt, even though it appears in Wikipedia media player categories.))
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Adobe Media Player, ArcSoft TotalMedia Theatre, CorePlayer, Creative MediaSource, DSPlayer, Dell MediaDirect, DivX Player, InterActual Player, Mpxplay, Mac Blu-ray Player, Media Go, MediaPortal, Movies & TV, Musicolet, Ogle, Plex Media Player, sView, Sayonara Player, WildMIDI, WinDVD, doubleTwist.
+- Folded into an existing answer as an alias (3): Winamp Lite -> Winamp, Winamp Pro -> Winamp, Windows Media Player Legacy -> Windows Media Player.
+- Rejected to design/inbox-rejected/media-player.md: 3.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:46 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Adobe Flash Player, DVB Dream, DVBViewer, EyeTV, TotalMedia Theatre, WinDVD Pro, Wax, BTR Amp.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/media-player.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 19/20 sampled answers are members (95%); 18/20 also have an acceptable tier. Not members: xmms2 (A client-server music daemon like MPD, which the scope excludes as a playback server rather than the player application.).

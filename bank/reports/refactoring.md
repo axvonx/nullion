@@ -181,3 +181,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/refactoring.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): Move Column, Introduce Foreign Key, Change Bidirectional Association to Unidirectional, Change Unidirectional Association to Bidirectional, Duplicate Observed Data, Encapsulate Classes with Factory, Encapsulate Composite with Builder, Encapsulate Downcast, Hide Method, Inline Singleton, Introduce Foreign Method, Introduce Local Extension, Introduce Polymorphic Creation with Factory Method, Move Accumulation to Collecting Parameter, Move Accumulation to Visitor, Move Creation Knowledge to Factory, Move Embellishment to Decorator, Replace Array with Object, Replace Conditional Dispatcher with Command, Replace Conditional Logic with Strategy, Replace Constructors with Creation Methods, Replace Delegation with Inheritance, Replace Hard-Coded Notification with Observer, Replace Implicit Language with Interpreter, Replace Implicit Tree with Composite, Replace One/Many Distinctions with Composite, Replace Parameter with Method Call, Replace State-Altering Conditionals with State, Split Temporary Variable, Unify Interfaces with Adapter.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/refactoring.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:51 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Encapsulate Table with View, Replace Parameter with Method, Compose Method, Extract Adapter.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/refactoring.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

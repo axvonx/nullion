@@ -1,0 +1,189 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## ci-service · Name a continuous integration service
+- 100% free for public repositories on GitHub · ×1
+- AWS · ×1
+- About docs.rs · ×1
+- Actions CI/CD and automation · ×1
+- All Features · ×1
+- Awesome Sysadmin · ×1
+- Azure DevOps Server · ×1
+- Badges · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build queue · ×1
+- Build with Copilot · ×1
+- Builds · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C++ · ×1
+- CC0-1.0 license · ×1
+- CDS · ×1
+- CVS · ×1
+- Clippy Documentation · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Crate · ×1
+- Creative Commons · ×1
+- Crow CI · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs.rs · ×1
+- Documentation · ×1
+- Download · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Feature flags · ×1
+- Financial services · ×1
+- First 100 minutes per month for free · ×1
+- Fork 5 · ×1
+- Fork 59 · ×1
+- Free for 1 container on Linux · ×1
+- Free for 100 tests per month · ×1
+- Free for Open source and educational projects · ×1
+- Free for a single concurrent build · ×1
+- Free for open-source projects · ×1
+- Free for opensource projects · ×1
+- Free for opensource projects or 100 builds per month · ×1
+- Free for private projects · ×1
+- Free trial runner & runners start at $12/month · ×1
+- GPL · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google Workspace · ×1
+- HP ALM · ×1
+- Hide files · ×1
+- IRC · ×1
+- ISBN · ×1
+- JetBrains YouTrack · ×1
+- LICENSE · ×1
+- List of build automation software · ×1
+- MIT · ×1
+- Manage cookies · ×1
+- Metadata · ×1
+- NET · ×1
+- OpenMake Software · ×1
+- OpenMake Software Meister · ×1
+- PHP · ×1
+- PMD · ×1
+- PVCS · ×1
+- Platform · ×1
+- Platform i686-pc-windows-msvc · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Public repositories for free · ×1
+- Pull requests · ×1
+- README · ×1
+- RSS · ×1
+- RWX · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Rust · ×1
+- Rust Rust website · ×1
+- Rust by Example · ×1
+- Rust website · ×1
+- Rustdoc JSON · ×1
+- SOAP · ×1
+- Sail CI · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Shorthand URLs · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Source · ×1
+- Standard Library API Reference · ×1
+- Star 26 · ×1
+- Support Customer support · ×1
+- Supported Analysis Tools · ×1
+- TFVC · ×1
+- TeamCity 7 Continuous Integration Essentials · ×1
+- The Book · ×1
+- The Cargo Guide · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- View all files · ×1
+- Visual SourceSafe · ×1
+- Visual Studio Code · ×1
+- Why GitHub · ×1
+- XMPP · ×1
+- adding missing items · ×1
+- awesome · ×1
+- awesome-ci · ×1
+- awesome-ci Public Sponsor · ×1
+- batch script · ×1
+- ci · ×1
+- ci-info · ×1
+- ci.rs · ×1
+- ci_info-0.14.3 · ×1
+- ci_test.rs · ×1
+- cite book · ×1
+- command-line · ×1
+- config.rs · ×1
+- continuous integration · ×1
+- continuous-integration · ×1
+- create-typings.js · ×1
+- devops · ×1
+- docs.rs · ×1
+- docs.rs About docs.rs · ×1
+- dsari · ×1
+- etc · ×1
+- flow.ci · ×1
+- github · ×1
+- gitignore · ×1
+- https://github.com/cloudflightio/ci-info · ×1
+- https://github.com/hofstadter-io/cinful · ×1
+- https://github.com/sagiegurari/ci_info · ×1
+- husky · ×1
+- i686-pc-windows-msvc · ×1
+- i686-unknown-linux-gnu · ×1
+- incomplete · ×1
+- index.d.ts · ×1
+- index.js · ×1
+- lib.rs · ×1
+- lib_test.rs · ×1
+- ligurio · ×1
+- ligurio.github.io/awesome-ci/ · ×1
+- link · ×1
+- minci · ×1
+- mock.rs · ×1
+- monthly build limits · ×1
+- open an issue · ×1
+- package-lock.json · ×1
+- package.json · ×1
+- pditommaso · ×1
+- pricing · ×1
+- shell · ×1
+- shell script · ×1
+- similar · ×1
+- software tools · ×1
+- sort-vendors.js · ×1
+- sqaunderhood-logo.svg · ×1
+- test.js · ×1
+- test_env.rs · ×1
+- types.rs · ×1
+- types_test.rs · ×1
+- vendors.json · ×1
+- vendors_test.rs · ×1
+- version control · ×1
+- watson · ×1
+- wide range of tools · ×1
+- wide variety of web browsers and build tools · ×1
+- x86_64-apple-darwin · ×1
+- x86_64-pc-windows-msvc · ×1
+- x86_64-unknown-linux-gnu · ×1
+

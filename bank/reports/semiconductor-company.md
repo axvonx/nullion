@@ -248,3 +248,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Cixtech, MCube, PEZY Computing, SJ Semiconductor, CEITEC, Visera Technologies, Sanken Electric, Shindengen Electric, Novatek Microelectronics, Tenstorrent, Silicon Motion, SkyWater Technology, GigaDevice, Monolithic Power Systems, Allegro MicroSystems, Melexis, Efficient Power Conversion (EPC), Alpha and Omega Semiconductor, Sandisk, Andes Technology.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/semiconductor-company.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

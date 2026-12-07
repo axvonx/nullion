@@ -12,12 +12,14 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Castle Windsor | Windsor | Castle Windsor Container (auto)
 - Unity | Unity Container | Unity Application Block (auto)
 - Autofac | Autofac DI (auto)
-- Dagger | Dagger 2 (auto)
+- Dagger | Dagger 2 | Dagger Hilt (auto)
 - Guice | Google Guice (auto)
 - Google Fruit (auto)
 - injection-js (auto)
-- Symfony DI | Symfony DependencyInjection (auto)
+- Symfony DI | Symfony DependencyInjection | Symfony (auto)
 - NestJS (auto)
+- Hilt | hilt-android (auto)
+- Angular (auto)
 
 ## Memory leak
 - Lamar (auto)
@@ -41,6 +43,10 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - Ninject | Ninject DI (auto)
 - Google Wire | wire (auto)
 - laminas-servicemanager | Zend ServiceManager (auto)
+- Fx (auto)
+- Zenject (auto)
+- Managed Extensibility Framework (MEF) | Managed Extensibility Framework Overview -- MSDN (auto)
+- League Container | https://github.com/thephpleague/container (auto)
 
 ## Race condition
 - Boost.DI (auto)
@@ -49,6 +55,9 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - MacWire (auto)
 - sword (auto)
 - Grace (auto)
+- ObjectBuilder (auto)
+- S2Container.NET (auto)
+- Nette DI | nette (auto)
 
 ## Heisenbug
 - Uber dig | dig (auto)
@@ -163,7 +172,35 @@ id: dependency-injection-framework · domain: languages-tools · status: approve
 - metro (auto)
 - Castle MicroKernel | MicroKernel (auto)
 - Auryn (auto)
+- Seasar2 | Java's Seasar2 (auto)
+- LinFu (auto)
+- Puzzle.NFactory (auto)
+- Airframe (auto)
+- Dirk | https://github.com/hjohn/Dirk (auto)
+- feather | https://github.com/zsoltherpai/feather (auto)
 
 ## Bit Flip
 - Apache Avalon | Avalon
   note: Apache Avalon (1999-2004) was one of the earliest Java inversion-of-control containers, and Martin Fowler's 2004 essay that popularised the term 'dependency injection' cites it as an example of interface injection.
+
+## Inbox
+- Deepkit (suggested: heisenbug)
+- FoalTS | foal (suggested: heisenbug)
+- GetX (suggested: heisenbug)
+- Hyperf (suggested: leak)
+- Laravel (suggested: leak)
+- LoopBack (suggested: heisenbug)
+- Provider (suggested: leak)
+- Spring Boot (suggested: npe)
+- PicoContainer.NET (suggested: heisenbug)
+- ActiveJ | https://github.com/activej/activej (suggested: heisenbug)
+- Bootique | https://github.com/bootique/bootique (suggested: race)
+- https://github.com/cellbang/cell (suggested: heisenbug)
+- Deepkit Framework | https://github.com/deepkit/deepkit-framework (suggested: race)
+- DroidParts | https://github.com/droidparts/droidparts (suggested: heisenbug)
+- Effect | https://github.com/effect-ts/effect (suggested: race)
+- Frint | https://github.com/frintjs/frint (suggested: heisenbug)
+- https://github.com/go-masonry/mortar (suggested: heisenbug)
+- GraphQL Modules | https://github.com/graphql-hive/graphql-modules (suggested: race)
+- Iris | https://github.com/kataras/iris (suggested: race)
+- Ts.ED | https://github.com/tsedio/tsed (suggested: race)

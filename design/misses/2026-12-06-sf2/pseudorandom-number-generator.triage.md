@@ -1,0 +1,57 @@
+# Missed-guess triage: pseudorandom-number-generator.md (2026-12-06)
+
+## pseudorandom-number-generator · Name a pseudorandom number generator
+
+- 128-bit arithmetic (×1): not an answer: A numeric representation, not a named generator.
+- 16-bit CPUs (×1): not an answer: Hardware category, not a generator.
+- ACORN generator (×1): the model's name 'ACORN' is already in the bank: ACORN (Additive Congruential Random Number) is a named deterministic generator family from the literature.
+- AES (×1): not an answer: A block cipher, not a named PRNG; unsure it counts.
+- AES block cipher (×1): not an answer: A block cipher, not a named PRNG.
+- AES-NI (×1): not an answer: A CPU instruction set extension, not a generator.
+- Advanced Randomization System (×1): not an answer: Not a recognised named pseudorandom generator; unsure.
+- Block ciphers (×1): not an answer: A category of cryptographic primitives, not a named generator.
+- C++ (×1): not an answer: A programming language, not a generator.
+- C++11 (×1): not an answer: A language standard; its <random> library is not a single named generator.
+- CUDA (×1): not an answer: A GPU computing platform, not a generator.
+- Camellia (×1): not an answer: A block cipher, not a named PRNG.
+- Cipher (×1): not an answer: A generic term, not a named generator.
+- Collatz mappings (×1): not an answer: A mathematical iteration, not a named PRNG; unsure.
+- CryptGenRandom (×1): not an answer: A Windows API that draws on system entropy, so not deterministic.
+- Cryptographic hash functions (×1): not an answer: A category of primitives, not a named generator.
+- D. H. Lehmer (×1): not an answer: A person, not a generator; the Lehmer generator would be the answer.
+- Diceware (×1): not an answer: A passphrase method using physical dice, not a PRNG.
+- Diehard tests (×1): not an answer: A statistical test suite, not a generator.
+- Excel (×1): not an answer: A spreadsheet application, not a named generator.
+- Generator (×1): not an answer: A generic term, not a named generator.
+- HC-128 (×1): not an answer: A stream cipher keystream generator, not primarily a PRNG; unsure.
+- Hardware random number generator (×1): not an answer: Non-deterministic physical source, and a category rather than a named instance.
+- Intel (×1): not an answer: A company, not a generator.
+- J. von Neumann (×1): not an answer: A person, not a generator; the middle-square method is his, but the guess names no generator.
+- John von Neumann (×1): not an answer: A person, not a named generator, though he proposed the middle-square method.
+- Maximally periodic reciprocals (×1): **to the Inbox** as Maximally periodic reciprocals (heisenbug): A named PRNG construction from the literature, though obscure.
+- Microsoft Windows (×1): not an answer: An operating system, not a generator.
+- Middle-Square Weyl Sequence RNG (×1): **to the Inbox** as Middle Square Weyl Sequence RNG (race): A named deterministic generator by Widynski (2017), rarely known.
+- Monte Carlo (×1): not an answer: A simulation method that uses random numbers, not a generator.
+- NIST (×1): not an answer: An organization, not a generator.
+- Naor–Reingold pseudorandom function (×1): **to the Inbox** as Naor–Reingold pseudorandom function (heisenbug): A named, deterministic pseudorandom construction from a 1997 paper, though it is a function family rather than a typical number generator.
+- Non-uniform random variate generation (×1): not an answer: A topic area, not a named generator.
+- Park-Miller generator (×1): **to the Inbox** as Park–Miller generator (leak): The named minimal standard linear congruential generator, fairly well known.
+- Python language (×1): not an answer: A programming language; its random module is Mersenne Twister, not Python itself.
+- RANDOM.org (×1): not an answer: A service for true random numbers, not a deterministic generator.
+- RDRAND (×1): not an answer: An Intel hardware instruction that is non-deterministic, not a PRNG.
+- Random number generator attack (×1): not an answer: A category of attack, not a generator.
+- Random number generators (×1): not an answer: A generic category, not a named instance.
+- Randomness (×1): not an answer: A concept, not a generator.
+- S-box (×1): not an answer: A cryptographic substitution component, not a generator.
+- SP800-90 series on Random Number Generation (×1): **to the Inbox** as NIST SP 800-90 series (race): A NIST standard that specifies named deterministic generators such as Hash_DRBG and CTR_DRBG, though it is a series rather than one generator.
+- Serpent (×1): not an answer: A block cipher, not a generator.
+- Source code to read data from a TrueRNG V2 hardware TRNG (×1): not an answer: Code for a hardware true RNG, which is non-deterministic and not a named PRNG.
+- Stream ciphers (×1): not an answer: A category of cipher, not a named generator.
+- TestU01 (×1): not an answer: A statistical test suite for generators, not a generator.
+- Threefish (×1): not an answer: A block cipher used in Skein, not a PRNG.
+- TwoFish (×1): not an answer: A block cipher, not a PRNG.
+- Unix-like (×1): not an answer: An operating system family, not a generator.
+- Weyl sequence (×1): not an answer: A mathematical sequence used as a component of generators, not a named generator itself.
+- Weyl sequences (×1): **to the Inbox** as Weyl sequence (race): The Weyl sequence (x_n = x_{n-1} + c mod m) is a named deterministic sequence used as the counter in Widynski's Middle Square Weyl Sequence generator, though it is a sequence construction more than a standalone PRNG.
+- Wichmann–Hill generator (×1): **to the Inbox** as Wichmann–Hill generator (heisenbug): A named combined multiplicative congruential PRNG published by Wichmann and Hill in 1982 (AS 183), used in some statistical libraries.
+- cryptographic hashes (×1): not an answer: This is a generic category of functions, not a named PRNG, so it is not a real named instance.

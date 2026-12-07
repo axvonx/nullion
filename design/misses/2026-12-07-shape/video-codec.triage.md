@@ -1,0 +1,1458 @@
+# Missed-guess triage: video-codec.md (2026-12-07)
+
+## video-codec · Name a video codec
+
+- AVS2 P2 (×1): **in the Inbox only: still rejected in play until promoted**
+- H.264 / AVC (×1): already in the bank
+- H.265 / HEVC (×1): already in the bank
+- H.265/HEVC (×1): already in the bank
+- H.266 / VVC (×1): already in the bank
+- H.266/VVC (×1): already in the bank
+- Microsoft Video-1 (×1): already in the bank
+- rle (×1): **in the Inbox only: still rejected in play until promoted**
+- 10-bit uncompressed video (×1): not an answer: A format description, not a named codec.
+- 4XM codec [HTML] (×1): the model's name '4XM' is already in the bank: 4X Movie (4XM) is a named video codec with an FFmpeg decoder; the [HTML] is page-text noise.
+- AAC HE-AAC (×1): not an answer: An audio codec, not a video codec.
+- ADX ADPCM (×1): not an answer: An audio codec (CRI ADX), not a video codec.
+- AI Disclaimer (×1): not an answer: Page text, not a codec.
+- AIVC [ 69 ] (×1): **to the Inbox** (judge unsure) as AIVC (heisenbug): AIVC may be an AI-based video coding standard, but I cannot confirm it; the [ 69 ] looks like a citation marker.
+- ANSI/SCTE 24-22 2013 (×1): **to the Inbox** (judge unsure) as ANSI/SCTE 24-22 2013 (heisenbug): A cable-industry standard number, probably not a video codec, but I am not certain of its scope.
+- AVCodecDescriptor (×1): not an answer: An FFmpeg struct, not a codec.
+- AVCodecID (×1): not an answer: An FFmpeg enum type, not a codec.
+- AVMEDIA_TYPE_AUDIO (×1): not an answer: An FFmpeg media-type enum value, not a codec.
+- AVMEDIA_TYPE_DATA (×1): not an answer: An FFmpeg media-type enum value, not a codec.
+- AVMEDIA_TYPE_SUBTITLE (×1): not an answer: An FFmpeg media-type enum value, not a codec.
+- AVMEDIA_TYPE_UNKNOWN (×1): not an answer: An FFmpeg media-type enum value, not a codec.
+- AVMEDIA_TYPE_VIDEO (×1): not an answer: An FFmpeg media-type enum value, not a codec.
+- AVMediaType (×1): not an answer: An FFmpeg enum type, not a codec.
+- AVS1 P10 (×1): **to the Inbox** (judge unsure) as AVS1-P10 (heisenbug): AVS1 is the Chinese AVS family, but I cannot confirm that Part 10 is a video codec.
+- AVS1 P2/AVS+ (×1): **to the Inbox** as AVS1-P2 (race): AVS1-P2 (also known as AVS+ or Jizhun) is the Chinese AVS video coding standard.
+- AVS2 P3 (×1): **to the Inbox** (judge unsure) as AVS2-P3 (heisenbug): AVS2 is a Chinese video standard, but I cannot confirm that Part 3 is a video codec rather than audio.
+- AVS3 P2 (×1): **to the Inbox** as AVS3-P2 (race): AVS3-P2 is the video coding part of the Chinese AVS3 standard.
+- AVSampleFormat (×1): not an answer: An FFmpeg audio sample format enum, not a codec.
+- AV_CODEC_ID_012V (×1): the model's name '012v' is already in the bank: FFmpeg's identifier for the QuickTime 012v uncompressed video codec.
+- AV_CODEC_ID_4GV (×1): not an answer: 4GV is a 3GPP2 speech (audio) codec, not video.
+- AV_CODEC_ID_4XM (×1): the model's name '4XM' is already in the bank: FFmpeg's identifier for the 4X Movie (4XM) video codec.
+- AV_CODEC_ID_8BPS (×1): the model's name '8BPS' is already in the bank: FFmpeg's identifier for the QuickTime 8BPS planar RGB video codec.
+- AV_CODEC_ID_8SVX_EXP (×1): not an answer: 8SVX is an Amiga audio format, not video.
+- AV_CODEC_ID_8SVX_FIB (×1): not an answer: An FFmpeg identifier for an 8SVX audio codec, not a video codec.
+- AV_CODEC_ID_A64_MULTI (×1): **to the Inbox** as A64 multi (heisenbug): FFmpeg's multicolour video encoder for Commodore 64 (A64) hardware.
+- AV_CODEC_ID_A64_MULTI5 (×1): **to the Inbox** as A64 multi5 (heisenbug): FFmpeg's five-colour variant of the A64 multicolour video encoder for Commodore 64.
+- AV_CODEC_ID_AAC (×1): not an answer: AAC is an audio codec, not a video codec.
+- AV_CODEC_ID_AAC_LATM (×1): not an answer: AAC LATM is an audio transport format, not a video codec.
+- AV_CODEC_ID_AASC (×1): the model's name 'AASC' is already in the bank: Autodesk Animator Studio Codec, a historical video codec used in FLI/FLC animation files.
+- AV_CODEC_ID_AC3 (×1): not an answer: AC-3 (Dolby Digital) is an audio codec, not a video codec.
+- AV_CODEC_ID_AC4 (×1): not an answer: AC-4 is an audio codec, not a video codec.
+- AV_CODEC_ID_ACELP_KELVIN (×1): not an answer: An ACELP speech audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_4XM (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_ADX (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_AFC (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_AGM (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_AICA (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_ARGO (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_CIRCUS (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_CT (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_DTK (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_EA (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_EA_MAXIS_XA (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_EA_R1 (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_EA_R2 (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_EA_R3 (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_EA_XAS (×1): not an answer: An ADPCM audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_G722 (×1): not an answer: G.722 ADPCM is an audio codec, not a video codec.
+- AV_CODEC_ID_ADPCM_G726 (×1): not an answer: G.726 is an audio speech codec, not a video codec.
+- AV_CODEC_ID_ADPCM_G726LE (×1): not an answer: A little-endian G.726 audio variant, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_ACORN (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_ALP (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_AMV (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_APC (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_APM (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_CITRIX (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_CUNNING (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_DAT4 (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_DK3 (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_DK4 (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_EA_EACS (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_EA_SEAD (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_ESCAPE (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_HVQM2 (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_HVQM4 (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_ISS (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_MAGIX (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_MOFLEX (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_MTF (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_OKI (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_PDA (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_QT (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_RAD (×1): not an answer: An FFmpeg ADPCM audio codec ID, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_SMJPEG (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_SSI (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_WAV (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_WS (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_IMA_XBOX (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_MS (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_MTAF (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_N64 (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_PSX (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_PSXC (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_RHETOREX (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_SANYO (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_SBPRO_2 (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_SBPRO_3 (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_SBPRO_4 (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_SWF (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_THP (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_THP_LE (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_VIMA (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_XA (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_XMD (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_YAMAHA (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_ADPCM_ZORK (×1): not an answer: ADPCM is an audio codec family, not a video codec.
+- AV_CODEC_ID_AGM (×1): the model's name 'AGM' is already in the bank: Amuse Graphics Movie, an obscure video codec with an FFmpeg decoder.
+- AV_CODEC_ID_AHX (×1): not an answer: AHX is an Amiga tracker music (audio) format, not a video codec.
+- AV_CODEC_ID_AIC (×1): the model's name 'Apple Intermediate Codec' is already in the bank: Apple's ProRes-like intra-frame video codec, implemented in FFmpeg as AV_CODEC_ID_AIC.
+- AV_CODEC_ID_ALAC (×1): not an answer: Apple Lossless Audio Codec is an audio codec, not a video codec.
+- AV_CODEC_ID_ALIAS_PIX (×1): the model's name 'Alias PIX' is already in the bank: Alias PIX is an intra-frame image format from Alias Systems, with an FFmpeg video decoder for its frame sequences.
+- AV_CODEC_ID_AMR_NB (×1): not an answer: AMR-NB is a narrowband speech audio codec, not a video codec.
+- AV_CODEC_ID_AMR_WB (×1): not an answer: AMR-WB is a wideband speech audio codec, not a video codec.
+- AV_CODEC_ID_AMV (×1): the model's name 'AMV' is already in the bank: AMV is a video format used by low-cost portable media players, with an FFmpeg video codec of that name.
+- AV_CODEC_ID_ANM (×1): the model's name 'Deluxe Paint Animation' is already in the bank: ANM is the Deluxe Paint animation video format, with an FFmpeg decoder.
+- AV_CODEC_ID_ANSI (×1): not an answer: The ANSI decoder renders text-mode ANSI art, which is not a video compression codec.
+- AV_CODEC_ID_ANULL (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_ANULL (heisenbug): I cannot tell whether this is a real named video codec or a null placeholder.
+- AV_CODEC_ID_APAC (×1): not an answer: APAC is an audio codec, not a video codec.
+- AV_CODEC_ID_APE (×1): not an answer: Monkey's Audio (APE) is a lossless audio codec, not a video codec.
+- AV_CODEC_ID_APNG (×1): **to the Inbox** as APNG (race): Animated PNG is a PNG-compressed animation format that FFmpeg supports as a video encoder and decoder.
+- AV_CODEC_ID_APPLE_APAC (×1): not an answer: This is an Apple audio codec, not a video codec.
+- AV_CODEC_ID_APTX (×1): not an answer: aptX is a Bluetooth audio codec, not a video codec.
+- AV_CODEC_ID_APTX_HD (×1): not an answer: aptX HD is a Bluetooth audio codec, not a video codec.
+- AV_CODEC_ID_APV (×1): the model's name 'APV' is already in the bank: APV (Advanced Professional Video) is an ISO/IEC intra-frame professional video codec.
+- AV_CODEC_ID_ARBC (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_ARBC (heisenbug): This may be an Argonaut Games video codec in FFmpeg, but I cannot confirm it.
+- AV_CODEC_ID_ARGO (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_ARGO (heisenbug): This may be an Argo video codec in FFmpeg, but I cannot confirm it.
+- AV_CODEC_ID_ARIB_CAPTION (×1): not an answer: ARIB captions are a subtitle format, not a video codec.
+- AV_CODEC_ID_ASS (×1): not an answer: ASS is a subtitle format, not a video codec.
+- AV_CODEC_ID_ASTC (×1): not an answer: ASTC is a GPU texture compression format, not a video codec.
+- AV_CODEC_ID_ASV1 (×1): **to the Inbox** as ASUS Video 1 (race): ASUS Video 1 (ASV1) is a lossy video codec from ASUS, with an FFmpeg implementation.
+- AV_CODEC_ID_ASV2 (×1): **to the Inbox** as ASUS Video 2 (race): ASUS Video 2 (ASV2) is a lossy video codec from ASUS, with an FFmpeg implementation.
+- AV_CODEC_ID_ATRAC1 (×1): not an answer: ATRAC1 is a Sony audio codec, not a video codec.
+- AV_CODEC_ID_ATRAC3 (×1): not an answer: ATRAC3 is a Sony audio codec, not a video codec.
+- AV_CODEC_ID_ATRAC3AL (×1): not an answer: ATRAC3 Advanced Lossless is an audio codec, not a video codec.
+- AV_CODEC_ID_ATRAC3P (×1): not an answer: ATRAC3plus is an audio codec, not a video codec.
+- AV_CODEC_ID_ATRAC3PAL (×1): not an answer: A PAL-variant ATRAC3 audio codec, not a video codec.
+- AV_CODEC_ID_ATRAC9 (×1): not an answer: ATRAC9 is an audio codec, not a video codec.
+- AV_CODEC_ID_AURA (×1): the model's name 'Aura' is already in the bank: Aura is a video codec from Auravision, listed as AV_CODEC_ID_AURA in FFmpeg.
+- AV_CODEC_ID_AURA2 (×1): **to the Inbox** as Aura 2 (heisenbug): Aura 2 is Auravision's second video codec, listed as AV_CODEC_ID_AURA2 in FFmpeg.
+- AV_CODEC_ID_AV1 (×1): the model's name 'AV1' is already in the bank: AV1 is the AOMedia royalty-free video codec.
+- AV_CODEC_ID_AVRN (×1): **to the Inbox** as AVRn (heisenbug): AVRn is an Avid video codec, listed as AV_CODEC_ID_AVRN in FFmpeg.
+- AV_CODEC_ID_AVRP (×1): **to the Inbox** as AVRp (heisenbug): AVRp is an Avid video codec (1:1 10-bit RGB packer), listed as AV_CODEC_ID_AVRP in FFmpeg.
+- AV_CODEC_ID_AVS (×1): the model's name 'AVS' is already in the bank: AVS (Audio Video Standard) is a Chinese video coding standard.
+- AV_CODEC_ID_AVS2 (×1): the model's name 'AVS2' is already in the bank: AVS2 is the second-generation Chinese AVS video coding standard.
+- AV_CODEC_ID_AVS3 (×1): the model's name 'AVS3' is already in the bank: AVS3 is the third-generation Chinese AVS video coding standard.
+- AV_CODEC_ID_AVUI (×1): the model's name 'AVUI' is already in the bank: AVUI is Avid's Meridien Uncompressed video codec, listed as AV_CODEC_ID_AVUI in FFmpeg.
+- AV_CODEC_ID_BETHSOFTVID (×1): **to the Inbox** as Bethsoft VID (heisenbug): Bethsoft VID is Bethesda's in-game video codec, listed as AV_CODEC_ID_BETHSOFTVID in FFmpeg.
+- AV_CODEC_ID_BFI (×1): the model's name 'BFI' is already in the bank: BFI (Brute Force & Ignorance) is a video codec, listed as AV_CODEC_ID_BFI in FFmpeg.
+- AV_CODEC_ID_BINKAUDIO_DCT (×1): not an answer: A Bink audio codec variant, not a video codec.
+- AV_CODEC_ID_BINKAUDIO_RDFT (×1): not an answer: A Bink audio codec variant, not a video codec.
+- AV_CODEC_ID_BINKVIDEO (×1): the model's name 'Bink Video' is already in the bank: Bink Video is RAD Game Tools' video codec, listed as AV_CODEC_ID_BINKVIDEO in FFmpeg.
+- AV_CODEC_ID_BINTEXT (×1): not an answer: BinText is a text/ANSI art format, not a video codec.
+- AV_CODEC_ID_BIN_DATA (×1): not an answer: Generic binary data placeholder, not a video codec.
+- AV_CODEC_ID_BITPACKED (×1): **to the Inbox** (judge unsure) as Bitpacked (heisenbug): A bitpacked FFmpeg codec ID that I cannot confidently place as a named video codec.
+- AV_CODEC_ID_BMP (×1): not an answer: BMP is an image file format, not a video compression codec.
+- AV_CODEC_ID_BMV_AUDIO (×1): not an answer: BMV audio is an audio codec, not a video codec.
+- AV_CODEC_ID_BMV_VIDEO (×1): **to the Inbox** as BMV Video (heisenbug): BMV Video is Interplay's video codec, listed as AV_CODEC_ID_BMV_VIDEO in FFmpeg.
+- AV_CODEC_ID_BONK (×1): not an answer: Bonk is a lossy audio codec, not a video codec.
+- AV_CODEC_ID_BRENDER_PIX (×1): **to the Inbox** as BRender PIX (heisenbug): Argonaut BRender PIX video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_C93 (×1): the model's name 'Interplay C93' is already in the bank: Interplay C93 video codec used in Cryo-era games, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CAVS (×1): **to the Inbox** as AVS (CAVS) (leak): Chinese Audio Video coding Standard video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CBD2_DPCM (×1): not an answer: An audio DPCM codec, not a video codec.
+- AV_CODEC_ID_CDGRAPHICS (×1): **to the Inbox** as CD+G (race): CD+Graphics karaoke video format, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CDTOONS (×1): **to the Inbox** as CDToons (heisenbug): CDToons video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CDXL (×1): the model's name 'CDXL' is already in the bank: Commodore Amiga CDXL animation video format, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CELT (×1): not an answer: An audio codec, not a video codec.
+- AV_CODEC_ID_CFHD (×1): the model's name 'CineForm' is already in the bank: GoPro CineForm wavelet video codec (CFHD), listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CINEPAK (×1): the model's name 'Cinepak' is already in the bank: Cinepak video codec from SuperMac/Radius, widely documented.
+- AV_CODEC_ID_CLEARVIDEO (×1): the model's name 'ClearVideo' is already in the bank: Iterated Systems ClearVideo fractal video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CLJR (×1): **to the Inbox** as Cirrus Logic AccuPak (CLJR) (heisenbug): Cirrus Logic AccuPak YUV 4:1:1 video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CLLC (×1): **to the Inbox** as Canopus Lossless Codec (heisenbug): Canopus Lossless Codec (CLLC) video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CMV (×1): **to the Inbox** as EA CMV (heisenbug): Electronic Arts CMV video format used in EA games, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CODEC2 (×1): not an answer: Codec 2 is a speech audio codec, not a video codec.
+- AV_CODEC_ID_COMFORT_NOISE (×1): not an answer: A comfort-noise audio generator, not a video codec.
+- AV_CODEC_ID_COOK (×1): not an answer: RealAudio Cook is an audio codec, not a video codec.
+- AV_CODEC_ID_CPIA (×1): the model's name 'CPiA' is already in the bank: CPiA webcam video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CRI (×1): **to the Inbox** (judge unsure) as CRI (heisenbug): Likely CRI Sofdec video codec in FFmpeg, but I cannot confirm its details.
+- AV_CODEC_ID_CSCD (×1): the model's name 'CamStudio Codec' is already in the bank: CamStudio screen-recording video codec (CSCD), listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_CYUV (×1): the model's name 'CYUV' is already in the bank: Creative YUV video codec (CYUV), listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_DAALA (×1): the model's name 'Daala' is already in the bank: Xiph/Mozilla Daala experimental video codec, a precursor to AV1.
+- AV_CODEC_ID_DDS (×1): not an answer: DirectDraw Surface is a texture/image container, not a video codec.
+- AV_CODEC_ID_DERF_DPCM (×1): not an answer: An audio DPCM codec, not a video codec.
+- AV_CODEC_ID_DFA (×1): the model's name 'DFA' is already in the bank: Chris Cox's DFA animation video codec used in Chronomaster, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_DFPWM (×1): not an answer: DFPWM is an audio codec, not a video codec.
+- AV_CODEC_ID_DIRAC (×1): the model's name 'Dirac' is already in the bank: Dirac is an open-source wavelet video codec developed by the BBC.
+- AV_CODEC_ID_DNXHD (×1): the model's name 'DNxHD' is already in the bank: DNxHD is Avid's intermediate video codec for editing.
+- AV_CODEC_ID_DNXUC (×1): the model's name 'DNxUC' is already in the bank: DNxUC is an Avid video codec in the DNx family, listed as an FFmpeg codec ID.
+- AV_CODEC_ID_DOLBY_E (×1): not an answer: Dolby E is an audio coding format for broadcast, not a video codec.
+- AV_CODEC_ID_DPX (×1): **to the Inbox** as DPX (leak): DPX (Digital Picture Exchange) is a video/image sequence codec and format used in film post-production.
+- AV_CODEC_ID_DSD_LSBF (×1): not an answer: DSD (Direct Stream Digital) is an audio format, not a video codec.
+- AV_CODEC_ID_DSD_LSBF_PLANAR (×1): not an answer: A planar DSD variant is an audio format, not a video codec.
+- AV_CODEC_ID_DSD_MSBF (×1): not an answer: DSD (Direct Stream Digital) is an audio format, not a video codec.
+- AV_CODEC_ID_DSD_MSBF_PLANAR (×1): not an answer: A planar DSD variant is an audio format, not a video codec.
+- AV_CODEC_ID_DSICINAUDIO (×1): not an answer: This is the audio stream codec from Delphine's CIN format, not a video codec.
+- AV_CODEC_ID_DSICINVIDEO (×1): **to the Inbox** as DSICIN video (heisenbug): Delphine Software's CIN video codec, used in games such as Flashback and Lost Eden.
+- AV_CODEC_ID_DSS_SP (×1): not an answer: DSS SP is an audio format for dictation devices, not a video codec.
+- AV_CODEC_ID_DST (×1): not an answer: DST (Direct Stream Transfer) is an audio compression scheme used in SACD, not a video codec.
+- AV_CODEC_ID_DTS (×1): not an answer: DTS is an audio codec, not a video codec.
+- AV_CODEC_ID_DVAUDIO (×1): not an answer: DV audio is the audio stream of the DV format, not a video codec.
+- AV_CODEC_ID_DVB_SUBTITLE (×1): not an answer: DVB subtitles are a subtitle stream, not a video codec.
+- AV_CODEC_ID_DVB_TELETEXT (×1): not an answer: DVB teletext is a data service, not a video codec.
+- AV_CODEC_ID_DVD_NAV (×1): not an answer: DVD navigation packets are control data, not a video codec.
+- AV_CODEC_ID_DVD_SUBTITLE (×1): not an answer: DVD subtitles are a subtitle stream, not a video codec.
+- AV_CODEC_ID_DVVIDEO (×1): the model's name 'DV' is already in the bank: DV (Digital Video) is a widely used consumer and professional video codec and tape format.
+- AV_CODEC_ID_DXA (×1): the model's name 'DXA' is already in the bank: DXA is a video codec used in Feeble Files and other early games, supported by FFmpeg and ScummVM.
+- AV_CODEC_ID_DXTORY (×1): the model's name 'Dxtory' is already in the bank: Dxtory is a lossless video codec and capture tool from Exjee.
+- AV_CODEC_ID_DXV (×1): the model's name 'DXV' is already in the bank: DXV is Resolume's GPU-friendly video codec for VJ and live performance.
+- AV_CODEC_ID_EAC3 (×1): not an answer: E-AC-3 (Enhanced AC-3) is an audio codec, not a video codec.
+- AV_CODEC_ID_EIA_608 (×1): not an answer: EIA-608 is a closed-caption data standard, not a video compression codec.
+- AV_CODEC_ID_EPG (×1): not an answer: EPG is an electronic programme guide, not a codec.
+- AV_CODEC_ID_ESCAPE124 (×1): the model's name 'Escape 124' is already in the bank: Escape 124 is a historical video codec from Escape Technologies, listed in FFmpeg.
+- AV_CODEC_ID_ESCAPE130 (×1): the model's name 'Escape 130' is already in the bank: Escape 130 is a historical video codec from Escape Technologies, listed in FFmpeg.
+- AV_CODEC_ID_EVC (×1): the model's name 'MPEG-5 EVC' is already in the bank: MPEG-5 EVC (Essential Video Coding) is a standardized video codec.
+- AV_CODEC_ID_EVRC (×1): not an answer: EVRC is a speech audio codec, not a video codec.
+- AV_CODEC_ID_EXR (×1): not an answer: OpenEXR is an image file format, not a video codec.
+- AV_CODEC_ID_FASTAUDIO (×1): not an answer: FastAudio is an audio codec, not a video codec.
+- AV_CODEC_ID_FFMETADATA (×1): not an answer: FFMETADATA is FFmpeg's metadata format, not a video codec.
+- AV_CODEC_ID_FFV1 (×1): the model's name 'FFV1' is already in the bank: FFV1 is a standardized lossless video codec.
+- AV_CODEC_ID_FFVHUFF (×1): **to the Inbox** as FFVHuff (race): FFVHuff is FFmpeg's lossless video codec, a Huffyuv variant.
+- AV_CODEC_ID_FFWAVESYNTH (×1): not an answer: FFWaveSynth is a synthesized-audio pseudo-codec, not a video codec.
+- AV_CODEC_ID_FIC (×1): the model's name 'Mirillis FIC' is already in the bank: Mirillis FIC is a screen-capture video codec supported by FFmpeg.
+- AV_CODEC_ID_FIRST_AUDIO (×1): not an answer: This is an FFmpeg enum boundary marker, not a codec.
+- AV_CODEC_ID_FIRST_SUBTITLE (×1): not an answer: This is an FFmpeg enum boundary marker, not a codec.
+- AV_CODEC_ID_FIRST_UNKNOWN (×1): not an answer: This is an FFmpeg enum boundary marker, not a codec.
+- AV_CODEC_ID_FITS (×1): not an answer: FITS is an astronomical image format, not a video codec.
+- AV_CODEC_ID_FLAC (×1): not an answer: FLAC is a lossless audio codec, not a video codec.
+- AV_CODEC_ID_FLASHSV (×1): the model's name 'Flash Screen Video' is already in the bank: Flash Screen Video is a screen-capture video codec used in Flash.
+- AV_CODEC_ID_FLASHSV2 (×1): **to the Inbox** as Flash Screen Video 2 (race): Flash Screen Video 2 is the successor screen-capture video codec used in Flash.
+- AV_CODEC_ID_FLIC (×1): the model's name 'FLIC' is already in the bank: FLIC is Autodesk's animation video format, using the FLI/FLC codec.
+- AV_CODEC_ID_FLV1 (×1): **to the Inbox** as Sorenson Spark (FLV1) (leak): FLV1 is the Sorenson Spark video codec, an H.263 variant used in Flash Video.
+- AV_CODEC_ID_FMVC (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_FMVC (heisenbug): I do not recognise FMVC as a named video codec, so it goes to review.
+- AV_CODEC_ID_FRAPS (×1): the model's name 'Fraps' is already in the bank: Fraps is a historical screen-capture video codec from the Fraps benchmarking tool.
+- AV_CODEC_ID_FRWU (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_FRWU (heisenbug): I cannot confidently identify FRWU as a named video codec, so it goes to review.
+- AV_CODEC_ID_FTR (×1): **to the Inbox** (judge unsure) as FTR (heisenbug): Unrecognised FFmpeg codec ID; I cannot confirm it is a named video codec.
+- AV_CODEC_ID_G2M (×1): the model's name 'G2M' is already in the bank: GoToMeeting's proprietary screen-capture video codec (Go2Meeting), listed in FFmpeg.
+- AV_CODEC_ID_G723_1 (×1): not an answer: G.723.1 is an audio speech codec, not a video codec.
+- AV_CODEC_ID_G728 (×1): not an answer: G.728 is an audio speech codec, not a video codec.
+- AV_CODEC_ID_G729 (×1): not an answer: G.729 is an audio speech codec, not a video codec.
+- AV_CODEC_ID_GDV (×1): **to the Inbox** as GDV (heisenbug): Gremlin Digital Video, a video codec used in Gremlin game cutscenes.
+- AV_CODEC_ID_GEM (×1): not an answer: GEM is a raster image format, not a video codec.
+- AV_CODEC_ID_GIF (×1): **to the Inbox** as GIF (npe): LZW-compressed animated image format that FFmpeg lists as a video codec.
+- AV_CODEC_ID_GREMLIN_DPCM (×1): **to the Inbox** as Gremlin DPCM (heisenbug): Gremlin's DPCM-based video codec, used in its games.
+- AV_CODEC_ID_GSM (×1): not an answer: GSM is a mobile audio codec, not a video codec.
+- AV_CODEC_ID_GSM_MS (×1): not an answer: Microsoft's GSM variant is an audio codec, not a video codec.
+- AV_CODEC_ID_H261 (×1): the model's name 'H.261' is already in the bank: ITU-T video compression standard from 1988, early ancestor of H.263 and H.264.
+- AV_CODEC_ID_H263 (×1): the model's name 'H.263' is already in the bank: ITU-T video compression standard widely used for video conferencing.
+- AV_CODEC_ID_H263I (×1): **to the Inbox** as H.263I (heisenbug): Intel's H.263 variant (I263) listed in FFmpeg.
+- AV_CODEC_ID_H263P (×1): **to the Inbox** as H.263+ (race): H.263+ (H.263 version 2) video codec standard.
+- AV_CODEC_ID_H264 (×1): the model's name 'H.264' is already in the bank: H.264/AVC, the most widely used video codec standard.
+- AV_CODEC_ID_HAP (×1): the model's name 'HAP' is already in the bank: Vidvox's GPU-accelerated video codec for VJ and media playback.
+- AV_CODEC_ID_HCA (×1): not an answer: HCA is CRI's audio codec, not a video codec.
+- AV_CODEC_ID_HCOM (×1): not an answer: Macintosh HCOM is a Huffman audio compression format, not a video codec.
+- AV_CODEC_ID_HDMV_PGS_SUBTITLE (×1): not an answer: Blu-ray PGS is a subtitle format, not a video codec.
+- AV_CODEC_ID_HDMV_TEXT_SUBTITLE (×1): not an answer: Blu-ray text subtitles are a subtitle format, not a video codec.
+- AV_CODEC_ID_HEVC (×1): the model's name 'HEVC' is already in the bank: H.265/HEVC, the successor to H.264 video codec standard.
+- AV_CODEC_ID_HNM4_VIDEO (×1): the model's name 'HNM4' is already in the bank: Cryo Interactive's HNM4 video codec used in its games.
+- AV_CODEC_ID_HQX (×1): the model's name 'HQX' is already in the bank: Canopus HQX high-quality video codec.
+- AV_CODEC_ID_HQ_HQA (×1): **to the Inbox** as HQ/HQA (heisenbug): Canopus HQ and HQA intraframe video codecs.
+- AV_CODEC_ID_HUFFYUV (×1): the model's name 'HuffYUV' is already in the bank: Lossless video codec by Ben Rudiak-Gould, listed in FFmpeg.
+- AV_CODEC_ID_HYMT (×1): **to the Inbox** (judge unsure) as HYMT (heisenbug): FFmpeg codec ID I cannot confidently identify.
+- AV_CODEC_ID_IAC (×1): not an answer: Indeo Audio Coder, an audio codec.
+- AV_CODEC_ID_IDCIN (×1): the model's name 'id CIN' is already in the bank: Cinematic video format used by id Software in Quake II.
+- AV_CODEC_ID_IDF (×1): not an answer: iCEDraw text-art file format, not a video codec.
+- AV_CODEC_ID_IFF_ILBM (×1): not an answer: Still-image format, not a video codec.
+- AV_CODEC_ID_ILBC (×1): not an answer: Speech audio codec, not video.
+- AV_CODEC_ID_IMC (×1): not an answer: Intel Music Coder, an audio codec.
+- AV_CODEC_ID_IMM4 (×1): the model's name 'IMM4' is already in the bank: Possibly an Infinity Ltd video codec, but not confident.
+- AV_CODEC_ID_IMM5 (×1): the model's name 'IMM5' is already in the bank: Possibly an Infinity Ltd video codec, but not confident.
+- AV_CODEC_ID_IMM6 (×1): the model's name 'IMM6' is already in the bank: Possibly an Infinity Ltd video codec, but not confident.
+- AV_CODEC_ID_INDEO2 (×1): the model's name 'Indeo 2' is already in the bank: Intel Indeo video codec version 2.
+- AV_CODEC_ID_INDEO3 (×1): the model's name 'Indeo 3' is already in the bank: Intel Indeo video codec version 3.
+- AV_CODEC_ID_INDEO4 (×1): the model's name 'Indeo 4' is already in the bank: Intel Indeo video codec version 4.
+- AV_CODEC_ID_INDEO5 (×1): the model's name 'Indeo 5' is already in the bank: Intel Indeo video codec version 5.
+- AV_CODEC_ID_INTERPLAY_ACM (×1): not an answer: Audio codec used in Interplay games.
+- AV_CODEC_ID_INTERPLAY_DPCM (×1): not an answer: Audio codec used in Interplay games.
+- AV_CODEC_ID_INTERPLAY_VIDEO (×1): the model's name 'Interplay Video' is already in the bank: Video codec (MVE) used in Interplay games.
+- AV_CODEC_ID_IPU (×1): **to the Inbox** as IPU (heisenbug): Sony PlayStation 2 Image Processing Unit video decoding format.
+- AV_CODEC_ID_ITUT_T35 (×1): not an answer: Metadata user-data container, not a codec.
+- AV_CODEC_ID_IVTV_VBI (×1): not an answer: Vertical blanking interval data, not a video codec.
+- AV_CODEC_ID_JACOSUB (×1): not an answer: Subtitle format, not a video codec.
+- AV_CODEC_ID_JPEG2000 (×1): **to the Inbox** as JPEG 2000 (leak): Standardized wavelet codec, with a Motion JPEG 2000 video form.
+- AV_CODEC_ID_JPEGLS (×1): not an answer: Lossless still-image codec, not a video codec.
+- AV_CODEC_ID_JPEGXL (×1): not an answer: Still-image codec, not a video codec.
+- AV_CODEC_ID_JPEGXL_ANIM (×1): **to the Inbox** as JPEG XL Animated (race): FFmpeg's video codec ID for animated JPEG XL, a named compression codec with an animation mode.
+- AV_CODEC_ID_JPEGXS (×1): **to the Inbox** as JPEG XS (race): ISO/IEC 21122 low-latency video codec standard.
+- AV_CODEC_ID_JV (×1): **to the Inbox** as Bitmap Brothers JV (heisenbug): FFmpeg's ID for the Bitmap Brothers JV video codec used in their games.
+- AV_CODEC_ID_KGV1 (×1): the model's name 'KGV1' is already in the bank: FFmpeg's ID for Kega Game Video, a game-capture video codec.
+- AV_CODEC_ID_KMVC (×1): the model's name 'KMVC' is already in the bank: Karl Morton Video Codec, used in Capcom's arcade and game video.
+- AV_CODEC_ID_LAGARITH (×1): the model's name 'Lagarith' is already in the bank: Lossless video codec by Ben Greenwood, listed in FFmpeg.
+- AV_CODEC_ID_LC3 (×1): not an answer: LC3 is a Bluetooth audio codec, not a video codec.
+- AV_CODEC_ID_LCEVC (×1): the model's name 'LCEVC' is already in the bank: MPEG-5 LCEVC (ISO/IEC 23094-2), a video enhancement codec layered over other video codecs.
+- AV_CODEC_ID_LEAD (×1): **to the Inbox** as LEAD MCMP (heisenbug): FFmpeg's ID for the LEAD MCMP video codec from LEAD Technologies.
+- AV_CODEC_ID_LJPEG (×1): **to the Inbox** as LJPEG (leak): Lossless JPEG (ITU-T T.81 lossless mode), handled as a video codec by FFmpeg.
+- AV_CODEC_ID_LOCO (×1): the model's name 'LOCO' is already in the bank: FFmpeg's LOCO lossless video codec, based on LOCO-I.
+- AV_CODEC_ID_LSCR (×1): **to the Inbox** as LEAD Screen Capture (heisenbug): FFmpeg's LSCR codec, the LEAD Screen Capture video codec.
+- AV_CODEC_ID_M101 (×1): the model's name 'M101' is already in the bank: Matrox M101 uncompressed YUV 4:2:2 video codec in FFmpeg.
+- AV_CODEC_ID_MACE3 (×1): not an answer: MACE 3:1 is an audio compression format, not video.
+- AV_CODEC_ID_MACE6 (×1): not an answer: MACE 6:1 is an audio compression format, not video.
+- AV_CODEC_ID_MAD (×1): **to the Inbox** as EA Madcow (heisenbug): FFmpeg's ID for the Electronic Arts Madcow (MAD) video codec.
+- AV_CODEC_ID_MAGICYUV (×1): the model's name 'MagicYUV' is already in the bank: Lossless video codec by Balázs Horváth, listed in FFmpeg.
+- AV_CODEC_ID_MDEC (×1): the model's name 'MDEC' is already in the bank: Sony PlayStation Motion DECoder, the hardware codec for PlayStation FMV video.
+- AV_CODEC_ID_MEDIA100 (×1): **to the Inbox** as Media 100 (heisenbug): Media 100 video codec from the Media 100 editing systems, listed in FFmpeg.
+- AV_CODEC_ID_METASOUND (×1): not an answer: MetaSound is a speech audio codec, not video.
+- AV_CODEC_ID_MICRODVD (×1): not an answer: MicroDVD is a subtitle format, not a video codec.
+- AV_CODEC_ID_MIMIC (×1): the model's name 'Mimic' is already in the bank: Mimic video codec listed in FFmpeg, used for screen-sharing video.
+- AV_CODEC_ID_MISC4 (×1): **to the Inbox** (judge unsure) as MISC4 (heisenbug): FFmpeg video codec ID I cannot confidently identify from memory.
+- AV_CODEC_ID_MJPEG (×1): the model's name 'Motion JPEG' is already in the bank: Motion JPEG, a widely used video codec that encodes each frame as JPEG.
+- AV_CODEC_ID_MJPEGB (×1): **to the Inbox** as Motion JPEG B (heisenbug): A Motion JPEG-B variant of the JPEG-based video codec, listed in FFmpeg.
+- AV_CODEC_ID_MLP (×1): not an answer: MLP is a lossless audio codec, not a video codec.
+- AV_CODEC_ID_MMVIDEO (×1): **to the Inbox** as American Laser Games MM Video (heisenbug): Historical proprietary video codec used in American Laser Games FMV titles, listed in FFmpeg.
+- AV_CODEC_ID_MOBICLIP (×1): the model's name 'Mobiclip' is already in the bank: Proprietary mobile video codec, listed as a video decoder in FFmpeg.
+- AV_CODEC_ID_MOTIONPIXELS (×1): the model's name 'Motion Pixels' is already in the bank: Video codec used for Motion Pixels game videos, supported by FFmpeg.
+- AV_CODEC_ID_MOV_TEXT (×1): not an answer: MOV text is a subtitle format, not a video codec.
+- AV_CODEC_ID_MP1 (×1): not an answer: MPEG-1 Audio Layer I is an audio codec.
+- AV_CODEC_ID_MP2 (×1): not an answer: MPEG-1 Audio Layer II is an audio codec.
+- AV_CODEC_ID_MP3 (×1): not an answer: MP3 is an audio codec.
+- AV_CODEC_ID_MP3ADU (×1): not an answer: MP3ADU is an audio codec variant.
+- AV_CODEC_ID_MP3ON4 (×1): not an answer: MP3on4 is an audio codec.
+- AV_CODEC_ID_MP4ALS (×1): not an answer: MPEG-4 ALS is a lossless audio codec.
+- AV_CODEC_ID_MPEG1VIDEO (×1): the model's name 'MPEG-1 Video' is already in the bank: MPEG-1 Video is a standardized video codec, widely known as used on VCDs.
+- AV_CODEC_ID_MPEG2TS (×1): not an answer: MPEG-2 TS is a transport container format, not a video codec.
+- AV_CODEC_ID_MPEG2VIDEO (×1): the model's name 'MPEG-2 Video' is already in the bank: MPEG-2 Video is a standardized video codec used in DVD and broadcast.
+- AV_CODEC_ID_MPEG4 (×1): **to the Inbox** as MPEG-4 (npe): MPEG-4 Part 2 is a standardized video codec, basis of DivX and Xvid.
+- AV_CODEC_ID_MPEG4SYSTEMS (×1): not an answer: MPEG-4 Systems is a data/object stream framework, not a video codec.
+- AV_CODEC_ID_MPEGH_3D_AUDIO (×1): not an answer: MPEG-H 3D Audio is an audio codec.
+- AV_CODEC_ID_MPL2 (×1): not an answer: MPL2 is a subtitle format, not a video codec.
+- AV_CODEC_ID_MSA1 (×1): **to the Inbox** as MS ATC Screen (heisenbug): Microsoft ATC Screen is a historical screen-capture video codec listed in FFmpeg.
+- AV_CODEC_ID_MSCC (×1): **to the Inbox** as Mandsoft Screen Capture Codec (heisenbug): Mandsoft Screen Capture Codec is a screen-recording video codec supported by FFmpeg.
+- AV_CODEC_ID_MSMPEG4V1 (×1): **to the Inbox** as Microsoft MPEG-4 v1 (race): Microsoft MPEG-4 v1 is an early proprietary video codec, a predecessor of DivX-era MS-MPEG4.
+- AV_CODEC_ID_MSMPEG4V2 (×1): **to the Inbox** as Microsoft MPEG-4 v2 (race): Microsoft MPEG-4 v2 is a historical proprietary video codec used in early AVI files.
+- AV_CODEC_ID_MSMPEG4V3 (×1): **to the Inbox** as Microsoft MPEG-4 v3 (race): Microsoft MPEG-4 v3 is a proprietary video codec, the basis of the DivX ;-) hack.
+- AV_CODEC_ID_MSNSIREN (×1): not an answer: MS Siren is an audio codec, not a video codec.
+- AV_CODEC_ID_MSP2 (×1): not an answer: MSP2 is an image format for MS Paint, not a video codec.
+- AV_CODEC_ID_MSRLE (×1): the model's name 'Microsoft RLE' is already in the bank: Microsoft run-length encoding video codec used in AVI files.
+- AV_CODEC_ID_MSS1 (×1): **to the Inbox** as Microsoft Screen 1 (heisenbug): Microsoft lossless screen-capture video codec listed in FFmpeg.
+- AV_CODEC_ID_MSS2 (×1): **to the Inbox** as Windows Media Video 9 Screen (heisenbug): Microsoft Windows Media Video 9 screen-content codec listed in FFmpeg.
+- AV_CODEC_ID_MSVIDEO1 (×1): the model's name 'Microsoft Video 1' is already in the bank: Microsoft's early AVI video codec, based on CRAM.
+- AV_CODEC_ID_MSZH (×1): **to the Inbox** as LCL MSZH (heisenbug): Lossless Codec Library MSZH lossless video codec.
+- AV_CODEC_ID_MTS2 (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_MTS2 (heisenbug): Likely a Microsoft Terminal Services screen codec, but not certain.
+- AV_CODEC_ID_MUSEPACK7 (×1): not an answer: Musepack SV7 is an audio codec, not a video codec.
+- AV_CODEC_ID_MUSEPACK8 (×1): not an answer: Musepack SV8 is an audio codec, not a video codec.
+- AV_CODEC_ID_MV30 (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_MV30 (heisenbug): Possibly the MidiVid 3.0 video codec, but not certain.
+- AV_CODEC_ID_MVC1 (×1): **to the Inbox** as SGI Motion Video Compressor 1 (heisenbug): Silicon Graphics Motion Video Compressor 1 listed in FFmpeg.
+- AV_CODEC_ID_MVC2 (×1): **to the Inbox** as SGI Motion Video Compressor 2 (heisenbug): Silicon Graphics Motion Video Compressor 2 listed in FFmpeg.
+- AV_CODEC_ID_MVDV (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_MVDV (heisenbug): Possibly a MidiVid video codec, but not certain.
+- AV_CODEC_ID_MVHA (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_MVHA (heisenbug): Possibly a MidiVid archive video codec, but not certain.
+- AV_CODEC_ID_MWSC (×1): **to the Inbox** as MatchWare Screen Capture (heisenbug): MatchWare Screen Capture lossless video codec listed in FFmpeg.
+- AV_CODEC_ID_MXPEG (×1): **to the Inbox** as MxPEG (heisenbug): Mobotix MxPEG motion-JPEG-style video codec.
+- AV_CODEC_ID_NELLYMOSER (×1): not an answer: Nellymoser Asao is an audio codec, not a video codec.
+- AV_CODEC_ID_NONE (×1): not an answer: A placeholder value meaning no codec, not a named codec.
+- AV_CODEC_ID_NOTCHLC (×1): the model's name 'NotchLC' is already in the bank: Resolume's NotchLC lossless-style GPU video codec.
+- AV_CODEC_ID_NUV (×1): **to the Inbox** as NuppelVideo (race): NuppelVideo (NUV) real-time video capture codec used by MythTV.
+- AV_CODEC_ID_ON2AVC (×1): not an answer: On2 AVC is an audio codec, not a video codec.
+- AV_CODEC_ID_OPUS (×1): not an answer: Opus is an audio codec, not a video codec.
+- AV_CODEC_ID_OSQ (×1): not an answer: OSQ (Original Sound Quality) is an audio codec, not a video codec.
+- AV_CODEC_ID_OTF (×1): **to the Inbox** (judge unsure) as AV_CODEC_ID_OTF (heisenbug): Unclear whether this is a named video codec; likely a font or subtitle format.
+- AV_CODEC_ID_PAF_AUDIO (×1): not an answer: Amazing Studio PAF audio is an audio codec, not a video codec.
+- AV_CODEC_ID_PAF_VIDEO (×1): **to the Inbox** as Amazing Studio PAF Video (heisenbug): Amazing Studio Packed Animation File video codec.
+- AV_CODEC_ID_PAM (×1): not an answer: PAM is an FFmpeg image codec ID for a Netpbm still-image format, not a video codec.
+- AV_CODEC_ID_PBM (×1): not an answer: PBM is an FFmpeg image codec ID for a Netpbm bitmap image format, not a video codec.
+- AV_CODEC_ID_PCM_ALAW (×1): not an answer: PCM A-law is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_BLURAY (×1): not an answer: PCM Blu-ray is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_DVD (×1): not an answer: PCM DVD is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_DVDA (×1): not an answer: PCM DVD-Audio is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_F16LE (×1): not an answer: 16-bit float little-endian PCM is an audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_F24LE (×1): not an answer: 24-bit float little-endian PCM is an audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_F32BE (×1): not an answer: 32-bit float big-endian PCM is an audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_F32LE (×1): not an answer: 32-bit float little-endian PCM is an audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_F64BE (×1): not an answer: 64-bit float big-endian PCM is an audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_F64LE (×1): not an answer: 64-bit float little-endian PCM is an audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_LXF (×1): not an answer: PCM LXF is an uncompressed audio codec used in LXF containers, not a video codec.
+- AV_CODEC_ID_PCM_MULAW (×1): not an answer: PCM mu-law is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_PAMF (×1): not an answer: PCM PAMF is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S16BE (×1): not an answer: Signed 16-bit big-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S16BE_PLANAR (×1): not an answer: Planar signed 16-bit big-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S16LE (×1): not an answer: Signed 16-bit little-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S16LE_PLANAR (×1): not an answer: Planar signed 16-bit little-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S24BE (×1): not an answer: Signed 24-bit big-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S24DAUD (×1): not an answer: PCM S24 DAUD is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S24LE (×1): not an answer: Signed 24-bit little-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S24LE_PLANAR (×1): not an answer: Planar signed 24-bit little-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S32BE (×1): not an answer: Signed 32-bit big-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S32LE (×1): not an answer: Signed 32-bit little-endian PCM is an uncompressed audio codec, not a video codec.
+- AV_CODEC_ID_PCM_S32LE_PLANAR (×1): not an answer: Uncompressed planar audio PCM format from FFmpeg, not a video codec.
+- AV_CODEC_ID_PCM_S64BE (×1): not an answer: Big-endian 64-bit PCM audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_S64LE (×1): not an answer: Little-endian 64-bit PCM audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_S8 (×1): not an answer: Signed 8-bit PCM audio sample format, not a video codec.
+- AV_CODEC_ID_PCM_S8_PLANAR (×1): not an answer: Planar signed 8-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_SGA (×1): not an answer: Sega PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_U16BE (×1): not an answer: Big-endian unsigned 16-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_U16LE (×1): not an answer: Little-endian unsigned 16-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_U24BE (×1): not an answer: Big-endian unsigned 24-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_U24LE (×1): not an answer: Little-endian unsigned 24-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_U32BE (×1): not an answer: Big-endian unsigned 32-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_U32LE (×1): not an answer: Little-endian unsigned 32-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_U8 (×1): not an answer: Unsigned 8-bit PCM audio format, not a video codec.
+- AV_CODEC_ID_PCM_VIDC (×1): not an answer: Audio PCM variant for Video for Windows, but it is audio, not a video codec.
+- AV_CODEC_ID_PCM_ZORK (×1): not an answer: Audio PCM format from FFmpeg, not a video codec.
+- AV_CODEC_ID_PCX (×1): not an answer: PCX is a still image format (PC Paintbrush), not a video codec.
+- AV_CODEC_ID_PDV (×1): **to the Inbox** (judge unsure) as PDV (race): Appears to be an FFmpeg video decoder ID, but I cannot confirm its full name or details.
+- AV_CODEC_ID_PFM (×1): not an answer: Portable Float Map is an image format, not a video codec.
+- AV_CODEC_ID_PGM (×1): not an answer: Portable Graymap is a still image format, not a video codec.
+- AV_CODEC_ID_PGMYUV (×1): not an answer: PGM-style YUV image format from FFmpeg, not a video codec.
+- AV_CODEC_ID_PGX (×1): not an answer: PGX is a JPEG 2000 companion image format, not a video codec.
+- AV_CODEC_ID_PHM (×1): not an answer: Portable half-float map is an image format, not a video codec.
+- AV_CODEC_ID_PHOTOCD (×1): not an answer: Kodak Photo CD is an image format, not a video codec.
+- AV_CODEC_ID_PICTOR (×1): not an answer: Pictor is a still image format, not a video codec.
+- AV_CODEC_ID_PIXLET (×1): the model's name 'Pixlet' is already in the bank: Apple's wavelet-based video codec used in Apple's professional video tools.
+- AV_CODEC_ID_PJS (×1): **to the Inbox** (judge unsure) as PJS (heisenbug): I do not recognise this FFmpeg codec ID well enough to confirm it is a video codec.
+- AV_CODEC_ID_PNG (×1): **to the Inbox** as PNG (leak): FFmpeg lists PNG as a lossless frame-compression video codec, used for per-frame and APNG-style encoding.
+- AV_CODEC_ID_PPM (×1): not an answer: PPM is an uncompressed image file format, not a video compression codec.
+- AV_CODEC_ID_PROBE (×1): not an answer: PROBE is an internal placeholder ID used for format probing, not a real codec.
+- AV_CODEC_ID_PRORES (×1): the model's name 'ProRes' is already in the bank: Apple ProRes is a widely used proprietary professional video codec.
+- AV_CODEC_ID_PRORES_RAW (×1): **to the Inbox** as ProRes RAW (race): Apple ProRes RAW is a proprietary camera-raw video codec.
+- AV_CODEC_ID_PROSUMER (×1): not an answer: Prosumer is a market category word, not a codec.
+- AV_CODEC_ID_PSD (×1): not an answer: PSD is the Photoshop document format, not a video codec.
+- AV_CODEC_ID_PTX (×1): **to the Inbox** as V.Flash PTX (heisenbug): FFmpeg's PTX decoder handles the V.Flash PTX frame format.
+- AV_CODEC_ID_QCELP (×1): not an answer: QCELP (PureVoice) is a speech audio codec, not a video codec.
+- AV_CODEC_ID_QDM2 (×1): not an answer: QDM2 (QDesign Music) is an audio codec, not a video codec.
+- AV_CODEC_ID_QDMC (×1): **to the Inbox** (judge unsure) as QDMC (heisenbug): I am not certain whether QDMC is a video or audio codec or how it is documented.
+- AV_CODEC_ID_QDRAW (×1): **to the Inbox** as QuickDraw (race): Apple QuickDraw is a historical video codec in FFmpeg's QDRAW decoder.
+- AV_CODEC_ID_QOA (×1): not an answer: QOA (Quite OK Audio) is an audio codec, not a video codec.
+- AV_CODEC_ID_QOI (×1): **to the Inbox** as QOI (heisenbug): QOI (Quite OK Image) is a lossless compression format that FFmpeg exposes as a frame codec.
+- AV_CODEC_ID_QPEG (×1): the model's name 'QPEG' is already in the bank: QPEG is a historical Q-Team video codec supported by FFmpeg.
+- AV_CODEC_ID_QTRLE (×1): **to the Inbox** as QuickTime RLE (race): QuickTime Animation (RLE) is a historical run-length video codec.
+- AV_CODEC_ID_R10K (×1): **to the Inbox** as R10K (heisenbug): R10K is an uncompressed 10-bit RGB video format supported by FFmpeg.
+- AV_CODEC_ID_R210 (×1): **to the Inbox** as R210 (heisenbug): R210 is an uncompressed 10-bit RGB video format supported by FFmpeg.
+- AV_CODEC_ID_RADIANCE_HDR (×1): not an answer: Radiance HDR is a high-dynamic-range image file format, not a video codec.
+- AV_CODEC_ID_RALF (×1): not an answer: RALF is a RealNetworks lossless audio codec, not a video codec.
+- AV_CODEC_ID_RASC (×1): **to the Inbox** as RASC (heisenbug): RASC is the RemotelySAnywhere screen-capture video codec supported by FFmpeg.
+- AV_CODEC_ID_RAWVIDEO (×1): **to the Inbox** as Raw Video (race): Uncompressed raw video is a named pseudo-codec in FFmpeg (rawvideo).
+- AV_CODEC_ID_RA_144 (×1): not an answer: RA_144 is RealAudio 1.0 (14.4), an audio codec, not a video codec.
+- AV_CODEC_ID_RA_288 (×1): not an answer: RA_288 is RealAudio 2.0 (28.8), an audio codec, not a video codec.
+- AV_CODEC_ID_REALTEXT (×1): not an answer: RealText is a text subtitle format, not a video codec.
+- AV_CODEC_ID_RKA (×1): not an answer: RKA is an audio codec used in Rockstar games, not video.
+- AV_CODEC_ID_RL2 (×1): **to the Inbox** as RL2 (race): RL2 is a video codec used in Sierra and Westwood game cutscenes.
+- AV_CODEC_ID_ROQ (×1): **to the Inbox** as RoQ (race): RoQ is the id Software video codec used in Quake III and other id games.
+- AV_CODEC_ID_ROQ_DPCM (×1): not an answer: RoQ DPCM is an audio codec, not video.
+- AV_CODEC_ID_RPZA (×1): the model's name 'RPZA' is **in the Inbox only: still rejected in play**: RPZA is Apple's Video (Road Pizza) codec used in QuickTime.
+- AV_CODEC_ID_RSCC (×1): **to the Inbox** (judge unsure) as RSCC (heisenbug): RSCC appears to be a screen-capture video codec, but I cannot confirm it from memory.
+- AV_CODEC_ID_RTV1 (×1): **to the Inbox** (judge unsure) as RTV1 (heisenbug): RTV1 appears to be a lossless video codec, but I cannot confirm it from memory.
+- AV_CODEC_ID_RV10 (×1): **to the Inbox** as RealVideo 1.0 (race): RV10 is RealNetworks' RealVideo 1.0 video codec.
+- AV_CODEC_ID_RV20 (×1): **to the Inbox** as RealVideo 2.0 (race): RV20 is RealNetworks' RealVideo 2.0 video codec.
+- AV_CODEC_ID_RV30 (×1): **to the Inbox** as RealVideo 3.0 (race): RV30 is RealNetworks' RealVideo 3.0 video codec.
+- AV_CODEC_ID_RV40 (×1): **to the Inbox** as RealVideo 4.0 (race): RV40 is RealNetworks' RealVideo 4.0 video codec.
+- AV_CODEC_ID_RV60 (×1): **to the Inbox** as RealVideo 6.0 (heisenbug): RV60 is RealNetworks' RealVideo 6.0 video codec.
+- AV_CODEC_ID_RW2 (×1): not an answer: RW2 is Panasonic's camera raw image format, not a video codec.
+- AV_CODEC_ID_S302M (×1): not an answer: SMPTE 302M is an audio channel-packing standard, not video.
+- AV_CODEC_ID_SAMI (×1): not an answer: SAMI is a Microsoft subtitle format, not video.
+- AV_CODEC_ID_SANM (×1): **to the Inbox** as SANM (heisenbug): SANM is the LucasArts Smush video codec used in games such as Full Throttle.
+- AV_CODEC_ID_SBC (×1): not an answer: SBC is the Bluetooth audio codec, not video.
+- AV_CODEC_ID_SCPR (×1): **to the Inbox** (judge unsure) as SCPR (heisenbug): SCPR appears to be a screen-capture codec, but I cannot confirm it from memory.
+- AV_CODEC_ID_SCREENPRESSO (×1): **to the Inbox** as Screenpresso (heisenbug): Screenpresso is a screen-recording tool with its own video codec.
+- AV_CODEC_ID_SCTE_35 (×1): not an answer: SCTE-35 is an ad-insertion signalling standard, not a codec.
+- AV_CODEC_ID_SDX2_DPCM (×1): not an answer: SDX2 DPCM is an audio codec, not video.
+- AV_CODEC_ID_SGA_VIDEO (×1): **to the Inbox** (judge unsure) as SGA video (heisenbug): SGA video appears to be a console video codec, but I cannot confirm it from memory.
+- AV_CODEC_ID_SGI (×1): not an answer: SGI is an image file format from Silicon Graphics, not a video codec.
+- AV_CODEC_ID_SGIRLE (×1): not an answer: SGI RLE is a run-length image compression scheme, not a named video codec.
+- AV_CODEC_ID_SHEERVIDEO (×1): the model's name 'SheerVideo' is already in the bank: SheerVideo is a lossless video codec from Bitjazz, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_SHORTEN (×1): not an answer: Shorten is a lossless audio codec, not a video codec.
+- AV_CODEC_ID_SIMBIOSIS_IMX (×1): **to the Inbox** as Simbiosis IMX (heisenbug): Simbiosis IMX is a video codec used in the game Simbiosis, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_SIPR (×1): not an answer: SIPR is RealNetworks' speech audio codec, not a video codec.
+- AV_CODEC_ID_SIREN (×1): not an answer: Siren is an audio codec (G.722.1 family), not a video codec.
+- AV_CODEC_ID_SMACKAUDIO (×1): not an answer: SmackAudio is the audio part of Smacker, not a video codec.
+- AV_CODEC_ID_SMACKVIDEO (×1): the model's name 'Smacker' is already in the bank: Smacker is RAD Game Tools' video codec, widely used in 1990s games.
+- AV_CODEC_ID_SMC (×1): **to the Inbox** as Apple Graphics (SMC) (heisenbug): Apple Graphics (SMC) is a QuickTime video codec, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_SMPTE_2038 (×1): not an answer: SMPTE ST 2038 is an ancillary data mapping standard, not a video codec.
+- AV_CODEC_ID_SMPTE_436M_ANC (×1): not an answer: SMPTE 436M is an ancillary data standard, not a video codec.
+- AV_CODEC_ID_SMPTE_KLV (×1): not an answer: SMPTE KLV is a metadata encoding, not a video codec.
+- AV_CODEC_ID_SMV (×1): **to the Inbox** (judge unsure) as SMV (heisenbug): Probably a Samsung-associated video codec in FFmpeg, but I cannot confirm its full name.
+- AV_CODEC_ID_SMVJPEG (×1): **to the Inbox** (judge unsure) as SMVJPEG (heisenbug): Probably a JPEG-based motion video variant in FFmpeg, but I cannot confirm its full name.
+- AV_CODEC_ID_SNOW (×1): the model's name 'Snow' is already in the bank: Snow is an experimental wavelet video codec by Michael Niedermayer, shipped in FFmpeg.
+- AV_CODEC_ID_SOL_DPCM (×1): not an answer: Sol DPCM is an audio codec, not a video codec.
+- AV_CODEC_ID_SONIC (×1): not an answer: Sonic is an experimental lossy audio codec, not a video codec.
+- AV_CODEC_ID_SONIC_LS (×1): not an answer: Sonic LS is a lossless audio codec, not a video codec.
+- AV_CODEC_ID_SP5X (×1): **to the Inbox** as Sunplus SP5X (heisenbug): Sunplus SP5X is a JPEG-based video codec used in cameras, listed in FFmpeg's codec IDs.
+- AV_CODEC_ID_SPEEDHQ (×1): **to the Inbox** as NewTek SpeedHQ (race): NewTek SpeedHQ is an intra-frame video codec used in NDI and broadcast workflows.
+- AV_CODEC_ID_SPEEX (×1): not an answer: Speex is a speech audio codec, not a video codec.
+- AV_CODEC_ID_SRGC (×1): **to the Inbox** (judge unsure) as SRGC (heisenbug): I do not recognise this codec name well enough to confirm it.
+- AV_CODEC_ID_SRT (×1): not an answer: SRT here is the SubRip subtitle format, not a video codec.
+- AV_CODEC_ID_SSA (×1): not an answer: SSA is the SubStation Alpha subtitle format, not a video codec.
+- AV_CODEC_ID_STL (×1): not an answer: STL is the EBU subtitle format, not a video codec.
+- AV_CODEC_ID_SUBRIP (×1): not an answer: SubRip is a subtitle format, not a video codec.
+- AV_CODEC_ID_SUBVIEWER (×1): not an answer: SubViewer is a subtitle format, not a video codec.
+- AV_CODEC_ID_SUBVIEWER1 (×1): not an answer: SubViewer 1 is a subtitle format, not a video codec.
+- AV_CODEC_ID_SUNRAST (×1): not an answer: Sun Rasterfile is a still-image format, not a video codec.
+- AV_CODEC_ID_SVG (×1): not an answer: SVG is a vector image markup format, not a video codec.
+- AV_CODEC_ID_SVQ1 (×1): **to the Inbox** as Sorenson Video 1 (race): Sorenson Video 1 (SVQ1) is a real QuickTime video codec listed in FFmpeg.
+- AV_CODEC_ID_SVQ3 (×1): **to the Inbox** as Sorenson Video 3 (heisenbug): Sorenson Video 3 (SVQ3) is a real video codec used in Flash and QuickTime, listed in FFmpeg.
+- AV_CODEC_ID_TAK (×1): not an answer: TAK (Tom's lossless Audio Kompressor) is an audio codec.
+- AV_CODEC_ID_TARGA (×1): not an answer: Truevision TGA is a still-image format, not a video codec.
+- AV_CODEC_ID_TARGA_Y216 (×1): **to the Inbox** as Targa Y216 (heisenbug): Pinnacle TARGA CineWave YUV16 is a real uncompressed video codec listed in FFmpeg.
+- AV_CODEC_ID_TDSC (×1): **to the Inbox** as TechSmith Screen Capture Codec (heisenbug): TDSC is the real TechSmith Screen Capture video codec used by Camtasia.
+- AV_CODEC_ID_TEXT (×1): not an answer: This is a text subtitle pseudo-codec, not a video codec.
+- AV_CODEC_ID_TGQ (×1): the model's name 'EA TGQ' is already in the bank: EA TGQ is a real Electronic Arts video codec listed in FFmpeg.
+- AV_CODEC_ID_TGV (×1): the model's name 'EA TGV' is already in the bank: EA TGV is a real Electronic Arts video codec listed in FFmpeg.
+- AV_CODEC_ID_THEORA (×1): the model's name 'Theora' is already in the bank: Theora is a well-known open-source video codec from Xiph.Org.
+- AV_CODEC_ID_THP (×1): **to the Inbox** as Nintendo THP (heisenbug): Nintendo THP is a real video format used in GameCube and Wii games, listed in FFmpeg.
+- AV_CODEC_ID_TIERTEXSEQVIDEO (×1): **to the Inbox** as Tiertex SEQ Video (heisenbug): Tiertex SEQ Video is a real game video codec listed in FFmpeg.
+- AV_CODEC_ID_TIFF (×1): not an answer: TIFF is a still-image format, not a video codec.
+- AV_CODEC_ID_TIMED_ID3 (×1): not an answer: Timed ID3 is a metadata data stream, not a video codec.
+- AV_CODEC_ID_TMV (×1): **to the Inbox** as 8088flex TMV (heisenbug): 8088flex TMV is a real video codec used in 8088flex games, listed in FFmpeg.
+- AV_CODEC_ID_TQI (×1): the model's name 'EA TQI' is already in the bank: EA TQI is a real Electronic Arts video codec listed in FFmpeg.
+- AV_CODEC_ID_TRUEHD (×1): not an answer: Dolby TrueHD is an audio codec, not a video codec.
+- AV_CODEC_ID_TRUEMOTION1 (×1): **to the Inbox** as TrueMotion 1 (race): TrueMotion 1 is a real video codec from Duck Corporation, listed in FFmpeg.
+- AV_CODEC_ID_TRUEMOTION2 (×1): **to the Inbox** as TrueMotion 2 (race): TrueMotion 2 is a real video codec from Duck Corporation, listed in FFmpeg.
+- AV_CODEC_ID_TRUEMOTION2RT (×1): **to the Inbox** as TrueMotion 2RT (heisenbug): TrueMotion 2RT is a real real-time video codec variant from Duck Corporation, listed in FFmpeg.
+- AV_CODEC_ID_TRUESPEECH (×1): not an answer: TrueSpeech is a speech audio codec, not a video codec.
+- AV_CODEC_ID_TSCC (×1): the model's name 'TechSmith Screen Capture Codec' is **in the Inbox only: still rejected in play**: TechSmith's screen-recording video codec, used in Camtasia.
+- AV_CODEC_ID_TSCC2 (×1): **to the Inbox** as TechSmith Screen Capture Codec 2 (heisenbug): TechSmith's later screen-recording video codec.
+- AV_CODEC_ID_TTA (×1): not an answer: True Audio is an audio codec, not a video codec.
+- AV_CODEC_ID_TTF (×1): not an answer: A subtitle or font format in FFmpeg, not a video codec.
+- AV_CODEC_ID_TTML (×1): not an answer: Timed Text Markup Language is a subtitle markup format, not a video codec.
+- AV_CODEC_ID_TWINVQ (×1): not an answer: TwinVQ is an audio codec, not a video codec.
+- AV_CODEC_ID_TXD (×1): not an answer: RenderWare texture dictionary is a game texture format, not a video codec.
+- AV_CODEC_ID_ULTI (×1): **to the Inbox** as IBM UltiMotion (heisenbug): IBM's early proprietary video codec.
+- AV_CODEC_ID_UTVIDEO (×1): the model's name 'Ut Video' is already in the bank: Open-source lossless video codec.
+- AV_CODEC_ID_V210 (×1): **to the Inbox** as v210 (race): Uncompressed 10-bit 4:2:2 video format used by QuickTime and Blackmagic.
+- AV_CODEC_ID_V210X (×1): **to the Inbox** as v210x (heisenbug): FFmpeg codec for a variant of the v210 10-bit 4:2:2 format.
+- AV_CODEC_ID_V308 (×1): **to the Inbox** as v308 (heisenbug): Uncompressed 8-bit 4:4:4 QuickTime video format.
+- AV_CODEC_ID_V408 (×1): **to the Inbox** as v408 (heisenbug): Uncompressed 8-bit 4:4:4 with alpha QuickTime video format.
+- AV_CODEC_ID_V410 (×1): **to the Inbox** as v410 (heisenbug): Uncompressed 10-bit 4:4:4 QuickTime video format.
+- AV_CODEC_ID_VB (×1): **to the Inbox** (judge unsure) as Beam Software VB (heisenbug): Possibly a Beam Software video codec; I cannot confirm.
+- AV_CODEC_ID_VBLE (×1): **to the Inbox** as VBLE Lossless Codec (heisenbug): Lossless video codec listed in FFmpeg's codec set.
+- AV_CODEC_ID_VBN (×1): not an answer: Vizrt Binary Image is a broadcast graphics image format, not a video codec.
+- AV_CODEC_ID_VC1 (×1): **to the Inbox** as SMPTE VC-1 (leak): Standardized video codec from Microsoft's Windows Media lineage, also called WMV9.
+- AV_CODEC_ID_VC1IMAGE (×1): **to the Inbox** as Windows Media Video 9 Image v2 (heisenbug): VC-1 still-image variant in FFmpeg.
+- AV_CODEC_ID_VCR1 (×1): **to the Inbox** as ATI VCR1 (heisenbug): ATI's early proprietary video codec.
+- AV_CODEC_ID_VIXL (×1): **to the Inbox** as Miro VideoXL (heisenbug): Miro's proprietary video codec used in capture hardware.
+- AV_CODEC_ID_VMDAUDIO (×1): not an answer: Sierra VMD audio is an audio codec, not a video codec.
+- AV_CODEC_ID_VMDVIDEO (×1): **to the Inbox** as Sierra VMD video (heisenbug): Video codec from Sierra's VMD game-video format.
+- AV_CODEC_ID_VMIX (×1): **to the Inbox** (judge unsure) as vMix (heisenbug): Possibly a vMix-related video format; I cannot confirm.
+- AV_CODEC_ID_VMNC (×1): **to the Inbox** as VMware Screen Codec (heisenbug): VMware's screen-capture codec, a VNC-like format.
+- AV_CODEC_ID_VNULL (×1): not an answer: FFmpeg's null video codec is a placeholder that performs no compression.
+- AV_CODEC_ID_VORBIS (×1): not an answer: Vorbis is an audio codec, not a video codec.
+- AV_CODEC_ID_VP3 (×1): the model's name 'VP3' is already in the bank: On2/Google VP3 is an open-source video codec and the ancestor of Theora.
+- AV_CODEC_ID_VP4 (×1): **to the Inbox** (judge unsure) as VP4 (heisenbug): Probably an On2 VP-series video codec version, but I cannot confirm it.
+- AV_CODEC_ID_VP5 (×1): the model's name 'VP5' is already in the bank: On2 VP5 is a real proprietary video codec from the VP series.
+- AV_CODEC_ID_VP6 (×1): the model's name 'VP6' is already in the bank: On2 VP6 is a real video codec widely used in Flash video.
+- AV_CODEC_ID_VP6A (×1): **to the Inbox** as VP6A (heisenbug): VP6A is the VP6 variant that carries an alpha channel, used in Flash.
+- AV_CODEC_ID_VP6F (×1): **to the Inbox** as VP6F (heisenbug): VP6F is the VP6 variant used for Flash video.
+- AV_CODEC_ID_VP7 (×1): the model's name 'VP7' is already in the bank: On2 VP7 is a real proprietary video codec from the VP series.
+- AV_CODEC_ID_VP8 (×1): the model's name 'VP8' is already in the bank: VP8 is a well-known open video codec used in WebM.
+- AV_CODEC_ID_VP9 (×1): the model's name 'VP9' is already in the bank: VP9 is a widely used open video codec from Google.
+- AV_CODEC_ID_VPLAYER (×1): **to the Inbox** (judge unsure) as VPlayer (heisenbug): Possibly a historical VPlayer video codec, but I do not recognise it well enough to confirm.
+- AV_CODEC_ID_VQC (×1): **to the Inbox** (judge unsure) as VQC (heisenbug): Possibly a vector-quantization video codec, but I cannot confirm it.
+- AV_CODEC_ID_VVC (×1): the model's name 'VVC' is already in the bank: Versatile Video Coding (H.266) is a standardized video codec.
+- AV_CODEC_ID_WADY_DPCM (×1): not an answer: This is an audio DPCM codec, not a video codec.
+- AV_CODEC_ID_WAVARC (×1): not an answer: WavArc is an audio codec, not a video codec.
+- AV_CODEC_ID_WAVPACK (×1): not an answer: WavPack is a lossless audio codec, not a video codec.
+- AV_CODEC_ID_WBMP (×1): not an answer: WBMP is a bitmap image format, not a video codec.
+- AV_CODEC_ID_WCMV (×1): **to the Inbox** as WinCAM Motion Video (heisenbug): WCMV is the WinCAM Motion Video codec, a real historical video codec.
+- AV_CODEC_ID_WEBP (×1): not an answer: WebP is a still image format, not a video codec.
+- AV_CODEC_ID_WEBP_ANIM (×1): not an answer: Animated WebP is an image format, not a video codec.
+- AV_CODEC_ID_WEBVTT (×1): not an answer: WebVTT is a subtitle text format, not a video codec.
+- AV_CODEC_ID_WESTWOOD_SND1 (×1): not an answer: Westwood SND1 is an audio codec, not a video codec.
+- AV_CODEC_ID_WMALOSSLESS (×1): not an answer: WMA Lossless is an audio codec, not a video codec.
+- AV_CODEC_ID_WMAPRO (×1): not an answer: WMA Pro is an audio codec, not a video codec.
+- AV_CODEC_ID_WMAV1 (×1): not an answer: Windows Media Audio, an audio codec, not a video codec.
+- AV_CODEC_ID_WMAV2 (×1): not an answer: Windows Media Audio 2, an audio codec, not a video codec.
+- AV_CODEC_ID_WMAVOICE (×1): not an answer: Windows Media Audio Voice, an audio codec, not a video codec.
+- AV_CODEC_ID_WMV1 (×1): **to the Inbox** as Windows Media Video 7 (race): Microsoft's first WMV video codec, identified as WMV1 in FFmpeg.
+- AV_CODEC_ID_WMV2 (×1): **to the Inbox** as Windows Media Video 8 (race): Microsoft's WMV version 8 video codec, identified as WMV2 in FFmpeg.
+- AV_CODEC_ID_WMV3 (×1): **to the Inbox** as Windows Media Video 9 (leak): Microsoft's WMV9 video codec, later standardised as SMPTE VC-1.
+- AV_CODEC_ID_WMV3IMAGE (×1): **to the Inbox** as Windows Media Video 9 Image (heisenbug): The VC-1 image-profile variant of WMV9, identified as WMV3IMAGE in FFmpeg.
+- AV_CODEC_ID_WNV1 (×1): **to the Inbox** as Winnov Videum (heisenbug): A historical capture-card video codec from Winnov, identified as WNV1 in FFmpeg.
+- AV_CODEC_ID_WRAPPED_AVFRAME (×1): not an answer: An internal FFmpeg wrapper for raw frames, not a named video codec.
+- AV_CODEC_ID_WS_VQA (×1): **to the Inbox** as Westwood VQA (heisenbug): Westwood Studios' video codec used in games like Command & Conquer, identified as WS_VQA in FFmpeg.
+- AV_CODEC_ID_XAN_DPCM (×1): not an answer: Xan DPCM is an audio codec, not a video codec.
+- AV_CODEC_ID_XAN_WC3 (×1): **to the Inbox** as Xan Wing Commander III (heisenbug): The video codec used in Wing Commander III, identified as Xan WC3 in FFmpeg.
+- AV_CODEC_ID_XAN_WC4 (×1): **to the Inbox** as Xan Wing Commander IV (heisenbug): The video codec used in Wing Commander IV, identified as Xan WC4 in FFmpeg.
+- AV_CODEC_ID_XBIN (×1): not an answer: XBin is a text-mode ANSI art format, not a video codec.
+- AV_CODEC_ID_XBM (×1): not an answer: X BitMap is a still-image format, not a video codec.
+- AV_CODEC_ID_XFACE (×1): not an answer: X-Face is a still-image format for 48x48 face bitmaps, not a video codec.
+- AV_CODEC_ID_XMA1 (×1): not an answer: Xbox Media Audio is an audio codec, not a video codec.
+- AV_CODEC_ID_XMA2 (×1): not an answer: Xbox Media Audio 2 is an audio codec, not a video codec.
+- AV_CODEC_ID_XPM (×1): not an answer: X PixMap is a still-image format, not a video codec.
+- AV_CODEC_ID_XSUB (×1): not an answer: XSUB is a DivX subtitle codec, not a video codec.
+- AV_CODEC_ID_XWD (×1): not an answer: X Window Dump is a still-image format, not a video codec.
+- AV_CODEC_ID_Y41P (×1): **to the Inbox** as Y41P (heisenbug): Brooktree's uncompressed YUV 4:1:1 video format, identified as Y41P in FFmpeg.
+- AV_CODEC_ID_YLC (×1): **to the Inbox** (judge unsure) as YLC (heisenbug): I do not recognise this video codec name well enough to be sure.
+- AV_CODEC_ID_YOP (×1): **to the Inbox** as Psygnosis YOP (heisenbug): Psygnosis's YOP video codec, identified as YOP in FFmpeg.
+- AV_CODEC_ID_YUV4 (×1): **to the Inbox** (judge unsure) as YUV4 (heisenbug): I cannot confirm this as a named video codec.
+- AV_CODEC_ID_ZEROCODEC (×1): the model's name 'ZeroCodec' is already in the bank: FFmpeg's codec ID for the ZeroCodec lossless screen-capture codec.
+- AV_CODEC_ID_ZLIB (×1): **to the Inbox** as zlib (race): FFmpeg's codec ID for a zlib-compressed lossless video codec.
+- AV_CODEC_ID_ZMBV (×1): the model's name 'ZMBV' is already in the bank: FFmpeg's codec ID for Zip Motion Block Video, the DOSBox capture codec.
+- AV_CODEC_PROP_BITMAP_SUB (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- AV_CODEC_PROP_ENHANCEMENT (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- AV_CODEC_PROP_FIELDS (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- AV_CODEC_PROP_INTRA_ONLY (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- AV_CODEC_PROP_LOSSLESS (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- AV_CODEC_PROP_LOSSY (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- AV_CODEC_PROP_REORDER (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- AV_CODEC_PROP_TEXT_SUB (×1): not an answer: An FFmpeg codec property flag, not a codec.
+- About RFC Editor (×1): not an answer: Website page text.
+- About Us About RFC Editor (×1): not an answer: Website page text.
+- Add to Set Added to 1 Set (×1): not an answer: Website UI text.
+- Appendix A (×1): not an answer: Document section heading, not a codec.
+- Appendix B (×1): not an answer: Document section heading, not a codec.
+- Asus v1/v2 [HTML] (×1): **to the Inbox** as ASUS V1/V2 (heisenbug): Real ASUS Video v1 and v2 codecs (FFmpeg asv1/asv2); the [HTML] tag is copied page text.
+- Author Resources (×1): not an answer: Website page text.
+- BBN NRV (×1): **to the Inbox** (judge unsure) as BBN NRV (heisenbug): I can't identify a video codec by this name; NRV is a known compression algorithm family, not clearly a video codec.
+- BibTeX (×1): not an answer: A bibliography format, not a video codec.
+- Blog (×1): not an answer: Website page text.
+- Browse all RFCs (×1): not an answer: Website navigation text.
+- C. Full Copyright Statement (×1): not an answer: RFC document text.
+- CRI AHX (×1): not an answer: An audio format (AHX), not a video codec.
+- CRI P256 (×1): **to the Inbox** (judge unsure) as CRI P256 (heisenbug): I can't identify this as a video codec; it may be a CRI middleware format name but I can't confirm.
+- Codec 2 (×1): not an answer: Codec 2 is an open-source speech codec for low-bitrate audio, not video.
+- Compact HTML (×1): not an answer: Compact HTML is a document format, not a codec.
+- Consumer Health Privacy (×1): not an answer: This is an IETF or policy document title, not a codec.
+- Contact (×1): not an answer: This is page navigation text, not a codec.
+- Contribute (×1): not an answer: This is page navigation text, not a codec.
+- DPCM ADPCM (×1): not an answer: DPCM and ADPCM are audio coding techniques, not video codecs.
+- Dark (×1): not an answer: Dark is not a video codec.
+- Datatracker (×1): not an answer: Datatracker is the IETF's web tool, not a codec.
+- DirectX Video Acceleration 2.0 (×1): not an answer: DXVA2 is a Windows decoding API, not a codec.
+- Document Queue (×1): not an answer: This is an IETF process term, not a codec.
+- Dolby E (×1): not an answer: Dolby E is a broadcast audio codec, not a video codec.
+- Download RFCs (×1): not an answer: This is page navigation text, not a codec.
+- E. Fleischman (×1): not an answer: This is a person's name, not a codec.
+- Errata in RFCs (×1): not an answer: This is page text about IETF documents, not a codec.
+- Expand sidebar (×1): not an answer: This is interface text, not a codec.
+- FFV1 codec [HTML] (×1): the model's name 'FFV1' is already in the bank: FFV1 is a real open lossless video codec; the trailing page text is ignored.
+- FF_ARRAY_ELEMS (×1): not an answer: This is an FFmpeg macro, not a codec.
+- FFmpeg (×1): not an answer: FFmpeg is a multimedia framework that includes codecs but is not itself a codec.
+- FOURCC value (×1): not an answer: A FOURCC is a four-character identifier, not a codec.
+- FT FFT (×1): not an answer: The FFT is a signal-processing algorithm, not a video codec.
+- Find IPR Disclosures from the IETF (×1): not an answer: This is page text, not a codec.
+- For Authors How RFCs are created (×1): not an answer: This is page text, not a codec.
+- G.729.1E (×1): not an answer: G.729.1 is an ITU speech codec for audio, not video.
+- GNU GPL (×1): not an answer: The GPL is a software licence, not a codec.
+- GNU LGPL (×1): not an answer: The LGPL is a software licence, not a codec.
+- Go to the documentation of this file (×1): not an answer: Page text, not a codec name.
+- H.264 Joint Final Committee Draft (×1): not an answer: Names a draft document for H.264, not the codec itself.
+- H.264 Tutorial White Papers (×1): not an answer: Page text, not a codec name.
+- H.264/MPEG-4 AVC (×1): **to the Inbox** as H.264/MPEG-4 AVC (off-by-one): Standard name for the widely used H.264 video codec.
+- HEIC / HEIF (×1): not an answer: HEIF is an image container and HEIC an image format, not a video codec.
+- HEVC-SCC (×1): **to the Inbox** as HEVC-SCC (race): Screen Content Coding extension to the HEVC (H.265) video codec.
+- HTML (×1): not an answer: A markup language, not a video codec.
+- High contrast (×1): not an answer: An accessibility display setting, not a codec.
+- Home (×1): not an answer: Navigation label, not a codec.
+- How RFCs are created (×1): not an answer: Page text, not a codec name.
+- How can I use RFCs? (×1): not an answer: Page text, not a codec name.
+- I-O DATA (×1): not an answer: A hardware company name, not a codec.
+- IAB (×1): not an answer: Internet Architecture Board, not a codec.
+- IAB.org (×1): not an answer: A website address, not a codec.
+- IETF (×1): not an answer: Internet Engineering Task Force, not a codec.
+- IETF.org (×1): not an answer: A website address, not a codec.
+- IRTF (×1): not an answer: Internet Research Task Force, not a codec.
+- IRTF.org (×1): not an answer: A website address, not a codec.
+- Independent Submissions (×1): not an answer: An RFC submission stream, not a codec.
+- Internet Engineering Task Force (×1): not an answer: Standards body, not a codec.
+- JPEG 2000 (×1): not an answer: A still-image codec, not a video codec.
+- JPEG XL (×1): not an answer: A still-image codec, not a video codec.
+- JPEG XR (×1): not an answer: A still-image codec, not a video codec.
+- JPEG XS (×1): already added to the Inbox earlier in this run: Low-latency lightweight video codec for professional video over IP.
+- JPEG XT (×1): not an answer: An HDR extension for still images, not a video codec.
+- Java 3D (×1): not an answer: Java 3D is a 3D graphics API, not a video codec.
+- June 1998 (×1): not an answer: A date, not a codec.
+- LOCO [ 54 ] (×1): not an answer: Looks like a citation artifact; LOCO-I is a lossless image coder, not a video codec.
+- LPC ACELP (×1): not an answer: A speech-coding technique, not a video codec.
+- LZ DEFLATE (×1): not an answer: A general-purpose lossless compression algorithm, not a video codec.
+- LZ77 + ANS LZFSE (×1): not an answer: LZFSE is a general-purpose lossless compressor, not a video codec.
+- Light (×1): not an answer: Not a codec name.
+- Lyra V2 (×1): not an answer: Google's audio/speech codec, not a video codec.
+- MIL-STD-188 (×1): not an answer: A military communications standard family, not a video codec.
+- MIL-STD-3005 (×1): **to the Inbox** (judge unsure) as MIL-STD-3005 (heisenbug): Unfamiliar military standard; may relate to motion imagery but unconfirmed as a codec.
+- MPAI-EVC (×1): **to the Inbox** as MPAI-EVC (race): MPAI's Enhanced Video Coding standard, a named video coding standard.
+- MPEG LA (×1): not an answer: A patent-licensing administrator, not a codec.
+- MPEG-4 ALS (×1): not an answer: Audio Lossless Coding, not a video codec.
+- MPEG-4 CELP (×1): not an answer: An MPEG-4 speech/audio coding tool, not a video codec.
+- MPEG-4 DST (×1): not an answer: Direct Stream Transfer, an audio coding method, not a video codec.
+- MPEG-4 HVXC (×1): not an answer: A speech coding tool in MPEG-4 audio, not a video codec.
+- MPEG-4 SLS (×1): not an answer: Scalable lossless audio coding, not a video codec.
+- MPEG-D USAC (×1): not an answer: Unified Speech and Audio Coding, an audio codec, not video.
+- MPEG-ES MPEG-PES (×1): not an answer: Elementary/packetized stream formats, not codecs.
+- MPEG-PES (×1): not an answer: Packetized elementary stream, a container format, not a codec.
+- MT (×1): not an answer: Not a codec name.
+- NATO STANAG 4198 (×1): not an answer: A NATO speech-coding standard, not a video codec.
+- NULL (×1): not an answer: A null placeholder, not a named video codec.
+- NULL_IF_CONFIG_SMALL (×1): not an answer: An FFmpeg macro, not a codec.
+- NVDEC / NVENC (×1): not an answer: NVIDIA's hardware decode and encode engines/APIs, not codecs themselves.
+- NVDEC/NVENC (×1): not an answer: NVIDIA's hardware encode and decode engines and APIs, not a named video codec.
+- NVENC [ 85 ] (×1): not an answer: Page text with a citation marker, not a codec name.
+- Official (×1): not an answer: Generic word, not a codec.
+- On2 Codec Headers (×1): not an answer: Refers to header files from the On2 codec project, not a named codec.
+- Origin Xan Codec (×1): **to the Inbox** as Origin Xan (heisenbug): Xan is the video codec used in Origin Systems' Wing Commander III and IV cutscenes, and FFmpeg has decoders for it.
+- PNG APNG (×1): not an answer: Image formats (PNG and animated PNG), not video codecs.
+- PS Vita (×1): not an answer: A games console, not a codec.
+- Part 2 (×1): not an answer: Fragment of a title, not a codec.
+- Plain Text (×1): not an answer: Page text, not a codec.
+- Plain Text , (×1): not an answer: Page text with stray punctuation, not a codec.
+- Previous Versions (×1): not an answer: Page navigation text, not a codec.
+- Privacy (×1): not an answer: Generic word, not a codec.
+- Privacy Statement (×1): not an answer: Page text, not a codec.
+- QCELP-13 (×1): not an answer: QCELP is a speech audio codec, not a video codec.
+- RFC (×1): not an answer: Document series, not a codec.
+- RFC 1889 (×1): not an answer: The RTP specification, a transport protocol, not a codec.
+- RFC 1890 (×1): not an answer: The RTP audio/video profile, not a codec.
+- RFC 2326 (×1): not an answer: The RTSP streaming protocol, not a codec.
+- RFC 2327 (×1): not an answer: The SDP session description protocol, not a codec.
+- RFC 2361 (×1): not an answer: The WAVE and AVI codec registry document, not a codec itself.
+- RFC 2361 Errata (×1): not an answer: Errata for a registry document, not a codec.
+- RFC Editor (×1): not an answer: The role that publishes RFCs, not a codec.
+- RFC Publication Process (×1): not an answer: Procedural document, not a codec.
+- RFCs by Subject (×1): not an answer: Index page, not a codec.
+- RIFF WAV (×1): not an answer: A container and audio format, not a video codec.
+- Read aloud (×1): not an answer: UI text, not a video codec.
+- Report a Bug (×1): not an answer: UI text, not a video codec.
+- Reports (×1): not an answer: Generic page text, not a video codec.
+- SBC XQ (×1): not an answer: A Bluetooth audio codec, not a video codec.
+- STANAG-4591 (×1): **to the Inbox** (judge unsure) as STANAG-4591 (heisenbug): A NATO standardization number that I cannot confirm is a video codec.
+- Search (×1): not an answer: UI text, not a video codec.
+- Shannon–Fano–Elias (×1): not an answer: A source coding algorithm, not a video codec.
+- Skip to content (×1): not an answer: Web page navigation text, not a video codec.
+- Sorenson Video 1 (×1): already added to the Inbox earlier in this run: SVQ1, a historical QuickTime video codec from Sorenson Media.
+- Style Guide (×1): not an answer: Page text, not a video codec.
+- Subscribe 4 subscribed (×1): not an answer: UI text, not a video codec.
+- Sunplus JPEG Codecs (×1): **to the Inbox** (judge unsure) as Sunplus JPEG Codecs (heisenbug): Sunplus makes JPEG-related chips, but I cannot confirm a named video codec under this phrasing.
+- System Status (×1): not an answer: Page text, not a video codec.
+- TETRAPOL (×1): not an answer: A digital radio system, not a video codec.
+- TXT (×1): not an answer: A plain text file extension, not a video codec.
+- TXT , (×1): not an answer: Not a video codec.
+- TechSmith Screen Capture Codec (×1): already added to the Inbox earlier in this run: TSCC, a lossless screen-recording video codec used by Camtasia.
+- Terms of Use (×1): not an answer: Page text, not a video codec.
+- The RFC Series What is an RFC? (×1): not an answer: Page text, not a video codec.
+- Trademarks (×1): not an answer: Page text, not a video codec.
+- Unofficial IBM Ultimotion Spec (×1): not an answer: Page title, not a codec name; the underlying IBM Ultimotion codec is real but this guess is text from a page.
+- User menu Theme (×1): not an answer: UI text, not a video codec.
+- Video Media Types (×1): not an answer: Page text about MIME types, not a specific codec.
+- Video Subtype GUIDs (×1): not an answer: Page text about Windows identifiers, not a codec.
+- View history of RFC 2361 (×1): not an answer: Page text, not a video codec.
+- What is an RFC? (×1): not an answer: A question about RFC documents, not a video codec.
+- XML (×1): not an answer: XML is a markup language, not a video compression codec.
+- aptX HD (×1): not an answer: aptX HD is an audio codec, not a video codec.
+- audio codecs (×1): not an answer: A generic category of audio codecs, not a named video codec.
+- av_get_bits_per_sample (×1): not an answer: An FFmpeg library function, not a codec.
+- av_get_exact_bits_per_sample (×1): not an answer: An FFmpeg library function, not a codec.
+- av_get_pcm_codec (×1): not an answer: An FFmpeg library function, not a codec.
+- avcodec_descriptor_get (×1): not an answer: An FFmpeg library function, not a codec.
+- avcodec_descriptor_get_by_name (×1): not an answer: An FFmpeg library function, not a codec.
+- avcodec_descriptor_next (×1): not an answer: An FFmpeg library function, not a codec.
+- avcodec_get_name (×1): not an answer: An FFmpeg library function, not a codec.
+- avcodec_get_type (×1): not an answer: An FFmpeg library function, not a codec.
+- avcodec_profile_name (×1): not an answer: An FFmpeg library function, not a codec.
+- avutil.h (×1): not an answer: A C header file from FFmpeg, not a codec.
+- avutil.h:198 (×1): not an answer: A file location reference, not a codec.
+- avutil.h:199 (×1): not an answer: A file location reference, not a codec.
+- avutil.h:200 (×1): not an answer: A file location reference, not a codec.
+- avutil.h:201 (×1): not an answer: A file location reference, not a codec.
+- avutil.h:202 (×1): not an answer: A file location reference, not a codec.
+- avutil.h:203 (×1): not an answer: A file location reference, not a codec.
+- be (×1): not an answer: A fragment that names no codec.
+- changing directories (×1): not an answer: A shell action, not a codec.
+- codec_desc.c:32 (×1): not an answer: A file location reference, not a codec.
+- codec_desc.c:34 (×1): not an answer: A file location reference, not a codec.
+- codec_desc.c:3840 (×1): not an answer: A file location reference, not a codec.
+- codec_desc.c:3930 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.c:3938 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.c:3944 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.c:3953 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.c:3963 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h (×1): not an answer: This is a header file name (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:105 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:111 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:116 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:38 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:72 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:78 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:82 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:92 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_desc.h:97 (×1): not an answer: This is a source file location (FFmpeg's libavcodec), not a video codec name.
+- codec_descriptors (×1): not an answer: This is a generic identifier for a data structure, not a named video codec.
+- codec_id (×1): not an answer: This is a generic identifier (a field or enum name), not a named video codec.
+- codec_id.h (×1): not an answer: This is a header file name, not a video codec name.
+- codec_id.h:100 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:101 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:102 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:103 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:104 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:105 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:106 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:107 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:108 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:109 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:110 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:111 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:112 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:113 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:114 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:115 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:116 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:117 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:118 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:119 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:120 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:121 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:122 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:123 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:124 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:125 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:126 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:127 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:128 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:129 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:130 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:131 (×1): not an answer: A source-file line reference, not a video codec name.
+- codec_id.h:132 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:133 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:134 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:135 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:136 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:137 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:138 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:139 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:140 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:141 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:142 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:143 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:144 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:145 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:146 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:147 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:148 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:149 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:150 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:151 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:152 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:153 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:154 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:155 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:156 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:157 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:158 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:159 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:160 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:161 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:162 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:163 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:164 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:165 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:166 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:167 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:168 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:169 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:170 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:171 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:172 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:173 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:174 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:175 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:176 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:177 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:178 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:179 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:180 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:181 (×1): not an answer: This is a source file location, not a video codec name.
+- codec_id.h:182 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:183 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:184 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:185 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:186 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:187 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:188 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:189 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:190 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:191 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:192 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:193 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:194 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:195 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:196 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:197 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:198 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:199 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:200 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:201 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:202 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:203 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:204 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:205 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:206 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:207 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:208 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:209 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:210 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:211 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:212 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:213 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:214 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:215 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:216 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:217 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:218 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:219 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:220 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:221 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:222 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:223 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:224 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:225 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:226 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:227 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:228 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:229 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:230 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:231 (×1): not an answer: A source file and line reference, not a codec name.
+- codec_id.h:232 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:233 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:234 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:235 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:236 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:237 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:238 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:239 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:240 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:241 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:242 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:243 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:244 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:245 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:246 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:247 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:248 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:249 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:250 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:251 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:252 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:253 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:254 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:255 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:256 (×1): not an answer: This is a file and line reference, not a video codec name.
+- codec_id.h:257 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:258 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:259 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:260 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:261 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:262 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:263 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:264 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:265 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:266 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:267 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:268 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:269 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:270 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:271 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:272 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:273 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:274 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:275 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:276 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:277 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:278 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:279 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:280 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:281 (×1): not an answer: A file and line reference into FFmpeg's libavcodec header, not a video codec name.
+- codec_id.h:282 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:283 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:284 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:285 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:286 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:287 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:288 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:289 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:290 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:291 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:292 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:293 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:294 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:295 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:296 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:297 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:298 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:299 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:300 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:301 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:302 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:303 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:304 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:305 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:306 (×1): not an answer: A source file and line reference, not a video codec name.
+- codec_id.h:307 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:308 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:309 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:310 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:311 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:312 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:313 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:314 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:315 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:316 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:317 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:318 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:319 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:320 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:321 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:322 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:323 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:324 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:325 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:326 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:327 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:328 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:329 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:330 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:331 (×1): not an answer: A source-file line reference to codec_id.h, not a named video codec.
+- codec_id.h:332 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:333 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:334 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:335 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:336 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:337 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:338 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:339 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:340 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:341 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:342 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:343 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:344 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:345 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:346 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:347 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:348 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:349 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:350 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:351 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:352 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:353 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:354 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:355 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:356 (×1): not an answer: This is a file path and line number, not a video codec name.
+- codec_id.h:357 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:358 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:359 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:360 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:361 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:362 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:363 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:364 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:365 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:366 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:367 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:368 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:369 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:370 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:371 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:372 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:373 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:374 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:375 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:376 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:377 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:378 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:379 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:380 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:381 (×1): not an answer: A source-file line reference, not a codec name.
+- codec_id.h:382 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:383 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:384 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:385 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:386 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:387 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:388 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:389 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:390 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:391 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:392 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:393 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:394 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:395 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:396 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:397 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:398 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:399 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:400 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:401 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:402 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:403 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:404 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:405 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:406 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:407 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:408 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:409 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:410 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:411 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:412 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:413 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:414 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:415 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:416 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:417 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:418 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:419 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:420 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:421 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:422 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:423 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:424 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:425 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:426 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:427 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:428 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:429 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:430 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:431 (×1): not an answer: This is a file path and line number, not the name of a video codec.
+- codec_id.h:432 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:433 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:434 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:435 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:436 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:437 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:440 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:441 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:442 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:443 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:444 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:445 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:446 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:447 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:448 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:449 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:450 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:451 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:452 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:453 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:454 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:455 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:456 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:457 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:458 (×1): not an answer: A source file line reference, not a codec name.
+- codec_id.h:459 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:460 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:461 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:462 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:463 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:464 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:465 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:466 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:467 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:468 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:469 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:47 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:470 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:471 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:472 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:473 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:474 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:475 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:476 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:477 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:478 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:479 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:480 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:481 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:482 (×1): not an answer: This is a source file line reference, not the name of a video codec.
+- codec_id.h:483 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:484 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:485 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:486 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:487 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:488 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:489 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:49 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:490 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:491 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:492 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:493 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:494 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:495 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:496 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:497 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:498 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:499 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:50 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:500 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:501 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:502 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:503 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:504 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:505 (×1): not an answer: This is a file and line reference from a source header, not a video codec name.
+- codec_id.h:506 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:507 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:508 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:509 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:51 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:510 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:511 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:512 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:513 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:514 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:515 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:516 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:517 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:518 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:519 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:52 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:520 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:521 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:522 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:523 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:524 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:525 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:526 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:527 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:528 (×1): not an answer: This is a source-file line reference, not a named video codec.
+- codec_id.h:529 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:53 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:530 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:531 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:532 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:533 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:534 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:535 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:536 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:537 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:538 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:539 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:54 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:540 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:541 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:542 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:543 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:544 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:545 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:546 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:547 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:548 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:549 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:55 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:550 (×1): not an answer: This is a source file path with a line number, not a video codec name.
+- codec_id.h:551 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:552 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:553 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:554 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:555 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:556 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:557 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:558 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:559 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:56 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:560 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:561 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:562 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:563 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:564 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:565 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:566 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:567 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:568 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:569 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:57 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:570 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:571 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:572 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:573 (×1): not an answer: This is a source file reference with a line number, not a video codec name.
+- codec_id.h:574 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:575 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:576 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:577 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:578 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:579 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:58 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:580 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:581 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:582 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:583 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:584 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:585 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:586 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:587 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:588 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:589 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:59 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:590 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:591 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:592 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:593 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:594 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:595 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:596 (×1): not an answer: This is a source-file line reference, not the name of a video codec.
+- codec_id.h:597 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:598 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:599 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:60 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:600 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:601 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:602 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:603 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:604 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:605 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:606 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:607 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:608 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:609 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:61 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:610 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:611 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:612 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:613 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:614 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:615 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:616 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:617 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:62 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:621 (×1): not an answer: This is a source file and line reference, not a video codec name.
+- codec_id.h:622 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:626 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:627 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:63 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:632 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:637 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:64 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:65 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:66 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:67 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:68 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:69 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:70 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:71 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:72 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:73 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:74 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:75 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:76 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:77 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:78 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:79 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:80 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:81 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:82 (×1): not an answer: This is a file and line reference to FFmpeg's codec_id.h, not a codec name.
+- codec_id.h:83 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:84 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:85 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:86 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:87 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:88 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:89 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:90 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:91 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:92 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:93 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:94 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:95 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:96 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:97 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:98 (×1): not an answer: A source file location, not a video codec name.
+- codec_id.h:99 (×1): not an answer: A source file location, not a video codec name.
+- codecs (×1): not an answer: A generic plural term, not a named codec.
+- companding (×1): not an answer: A signal-processing technique for audio, not a named video codec.
+- compression (×1): not an answer: A generic concept, not a named codec.
+- container formats (×1): not an answer: A category of file formats, not a video codec.
+- coverity.c:32 (×1): not an answer: A source file location, not a video codec name.
+- desc (×1): not an answer: A generic abbreviation, not a video codec.
+- descriptor_compare (×1): not an answer: A function-like identifier, not a video codec.
+- dirac-research (×1): the model's name 'Dirac' is already in the bank: Dirac is BBC Research's open-source wavelet-based video codec, named here with a repository-style suffix.
+- ff_aac_profiles (×1): not an answer: FFmpeg profile-table identifier for AAC, an audio codec, not a video codec name.
+- ff_arib_caption_profiles (×1): not an answer: FFmpeg identifier for ARIB caption profiles, which are not a video codec.
+- ff_astc_profiles (×1): not an answer: FFmpeg profile-table identifier for ASTC, a texture compression format rather than a video codec name.
+- ff_av1_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to AV1, not a codec name in its own right.
+- ff_cavs_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to AVS (CAVS), not a codec name in its own right.
+- ff_dca_profiles (×1): not an answer: FFmpeg profile-table identifier for DTS (DCA), an audio codec.
+- ff_dnxhd_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to DNxHD, not a codec name in its own right.
+- ff_eac3_profiles (×1): not an answer: FFmpeg profile-table identifier for E-AC-3, an audio codec.
+- ff_evc_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to EVC, not a codec name in its own right.
+- ff_h264_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to H.264, not a codec name in its own right.
+- ff_hevc_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to HEVC, not a codec name in its own right.
+- ff_jpeg2000_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to JPEG 2000, not a codec name in its own right.
+- ff_mjpeg_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to Motion JPEG, not a codec name in its own right.
+- ff_mpeg2_video_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to MPEG-2 video, not a codec name in its own right.
+- ff_mpeg4_video_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to MPEG-4 Part 2 video, not a codec name in its own right.
+- ff_mpegh_3da_profiles (×1): not an answer: FFmpeg profile-table identifier for MPEG-H 3D Audio, an audio codec.
+- ff_prores_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to ProRes, not a codec name in its own right.
+- ff_prores_raw_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to ProRes RAW, not a codec name in its own right.
+- ff_truehd_profiles (×1): not an answer: FFmpeg profile-table identifier for Dolby TrueHD, an audio codec.
+- ff_vc1_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to VC-1, not a codec name in its own right.
+- ff_vp9_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to VP9, not a codec name in its own right.
+- ff_vvc_profiles (×1): not an answer: FFmpeg profile-table identifier that refers to VVC, not a codec name in its own right.
+- ffmpeg (×1): not an answer: The name of a multimedia tool, not a video codec.
+- ffmpeg_mux_init.c:3144 (×1): not an answer: A source file and line number, not a codec name.
+- gr-nrsc5 (×1): not an answer: A GNU Radio module for NRSC-5 HD Radio audio, not a video codec.
+- http://www.duck.com/ (×1): not an answer: A website URL, not a video codec.
+- http://www.microsoft.com/asf/ (×1): not an answer: A URL; ASF is a container format, not a codec.
+- http://www.microsoft.com/asf/guids.htm (×1): not an answer: A URL to a page, not a codec.
+- http://www.microsoft.com/asf/specs.htm (×1): not an answer: A URL to a page, not a codec.
+- https://doi.org/10.17487/RFC2361 (×1): not an answer: A DOI for an RFC about codec registries, not a codec.
+- internal.h (×1): not an answer: A header file name, not a codec.
+- internal.h:98 (×1): not an answer: A file location reference, not a codec.
+- key (×1): not an answer: A generic word, not a codec.
+- libaacplus (×1): not an answer: An audio (AAC) encoder library, not a video codec.
+- libavcodec (×1): not an answer: FFmpeg's codec library, which contains codecs but is not itself one.
+- libavutil/avutil.h (×1): not an answer: A header path, not a codec.
+- libavutil/internal.h (×1): not an answer: A header path, not a codec.
+- libavutil/macros.h (×1): not an answer: A header path, not a codec.
+- libavutil/samplefmt.h (×1): not an answer: A header path, not a codec.
+- libldacdec (×1): not an answer: A decoder for LDAC, an audio Bluetooth codec, not video.
+- libschroedinger (×1): the model's name 'Dirac' is already in the bank: libschroedinger is the Schrödinger library, an implementation of the Dirac video codec.
+- libsiren (×1): not an answer: An audio codec (G.722.1), not video.
+- libsvtav1.c:110 (×1): not an answer: A file location reference, not a codec.
+- libtheora (×1): the model's name 'Theora' is already in the bank: Theora is a named open-source video codec from Xiph.Org.
+- libvorbis (×1): not an answer: Vorbis is an audio codec, not video.
+- macros.h (×1): not an answer: A header file name, not a codec.
+- mxfenc.c:2278 (×1): not an answer: A file location reference, not a codec.
+- name (×1): not an answer: A generic word, not a codec.
+- opencore-amr (×1): not an answer: An audio (AMR) codec library, not video.
+- profile (×1): not an answer: A generic word, not a codec.
+- profiles.c:105 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:111 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:121 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:130 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:141 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:161 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:169 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:177 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:189 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:199 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:205 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:214 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:220 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:237 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:27 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:40 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:52 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:57 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:62 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:70 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:76 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.c:86 (×1): not an answer: A source file and line reference, not a video codec name.
+- profiles.h (×1): not an answer: A header file name, not a video codec.
+- public domain (×1): not an answer: A copyright status, not a video codec.
+- qsvenc.c:142 (×1): not an answer: A source file and line reference to an encoder wrapper, not a codec name.
+- raw audio format (×1): not an answer: A generic description of uncompressed audio, not a named video codec.
+- rfc-dist Info Page (×1): not an answer: Web page text, not a codec.
+- rfc-interest Info Page (×1): not an answer: Web page text, not a codec.
+- samplefmt.h (×1): not an answer: A header file (FFmpeg's audio sample format definitions), not a codec.
+- samplefmt.h:55 (×1): not an answer: A source file location, not a codec.
+- signing in (×1): not an answer: A user action, not a codec.
+- sinewin_tablegen.c:29 (×1): not an answer: A source file location, not a codec.
+- theo (×1): not an answer: A truncated form of Theora, not a codec name; otherwise a personal name.
+- utils.c:406 (×1): not an answer: A source file location, not a codec.
+- utils.c:439 (×1): not an answer: A source file location, not a codec.
+- utils.c:454 (×1): not an answer: A source file location, not a codec.
+- utils.c:525 (×1): not an answer: A source file location, not a codec.
+- utils.c:547 (×1): not an answer: A source file location, not a codec.
+- vaapi_decode.c:410 (×1): not an answer: A source file location, not a codec.
+- vaapi_decode.c:423 (×1): not an answer: A source file location, not a codec.
+- version_major.h (×1): not an answer: A header file name, not a codec.
+- vgmstream (×1): not an answer: A library for video game audio streams, not a video codec.
+- x265 v4.0 or later (×1): the model's name 'x265' is already in the bank: x265 is an open-source encoder for the H.265/HEVC video codec.
+- © Microsoft 2026 (×1): not an answer: Copyright page text, not a codec.
+- · Report a Bug (×1): not an answer: Page UI text, not a codec.
+- · Version 1.187.0 (×1): not an answer: Page UI text, not a codec.

@@ -428,3 +428,21 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (69): V100, H200, Tesla K80, GH200, GB200, L40S, AMD Instinct MI250X, Radeon SDR, Intel Arc B580, Ponte Vecchio, Intel GMA X3100, Rendition Verite, Kyro II, Number Nine Imagine 128, 3dfx Voodoo Rush, Trident TVGA9000, S3 86C911, Oak OTI-067, Apple M1 GPU, Arm Immortalis, Apple AGX, Samsung Xclipse, Vivante GC, Mali-G78, Adreno 740, 3Dlabs Wildcat, Sun Elite3D, 3Dlabs GLINT, 3Dlabs Oxygen, NVIDIA vGPU, QEMU Cirrus VGA, VBoxSVGA, Hyper-V synthetic video, AMD MxGPU, Tesla T4, Tesla P100, Intel Iris Pro Graphics, Permedia, Paradise PVGA1A, Apple M-series GPU, AMD APU graphics, PowerVR SGX, Mali-T760, Sun Creator3D, HP Visualize fx, Sun XVR-1000, IBM GXT, VirGL, NVIDIA NVS, GeForce GT 710, FirePro W9100, Intel GMA 950, Intel Data Center GPU Max, PowerVR PCX1, VideoCore VI, Microsoft Basic Display Adapter, QEMU stdvga, Extended Video Graphics Array, RealMagic, AMD XGP, Hollywood, Motorola 6845, GeForce 8M, GeForce 9M, Mobility Quadro NVS, Quadro Go GL, Radeon Embedded, FirePro Remote, MI300X.
+- Folded into an existing answer as an alias (1): Tseng ET4000/W32 -> Tseng Labs ET4000.
+- Rejected to design/inbox-rejected/graphics-card.md: 10.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:16 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (46): AMD Instinct MI350X, AMD Radeon RX 5000 series, AMD Radeon RX 6000 series, AMD Radeon RX 7000 series, Arc Pro, FireMV 2200 PCIe, FireMV 2400 PCIe, FirePro 2450 Multi-View, FirePro 2460 Multi-View, AMD Radeon HD 2600 XT, AMD Radeon HD 2900 GT, AMD Radeon HD 2900 XT, Mobility FireGL 7800, Mobility FireGL 9000, Mobility FireGL T2, Mobility FireGL T2e, Mobility FireGL V3100, Mobility FireGL V3200, Mobility FireGL V5000, Mobility FireGL V5200, Mobility FireGL V5250, Mobility FireGL V5600, Mobility FireGL V5700, Mobility FireGL V5725, RTX A1000, RTX A400, Radeon HD 7770 GHz Edition, Radeon HD 7870 GHz Edition, Radeon HD 7970 GHz Edition, Radeon Pro 5000/5000M series, Radeon Pro Duo, Radeon Pro W5000/W5000M series, Radeon Pro W6000/W6000M series, Radeon Pro W7900 Dual Slot, Radeon R7 360, Radeon R7 M460, Radeon R7 M465, Radeon R9 295X2, Radeon R9 Fury X, Radeon R9 M395X, Radeon RX 560, Radeon RX 6550S, Radeon RX 6600S, Radeon RX 6650M, Radeon RX 6700M, Intel i810.
+- Folded into an existing answer as an alias (5): Arc 3 -> Intel Arc, Arc 5 -> Intel Arc, Arc 7 -> Intel Arc, Intel HD Graphics 2000/3000/4000/5000/6000 -> Intel Graphics Technology, Radeon HD 5870 Eyefinity Edition -> Radeon HD 5000.
+- Rejected to design/inbox-rejected/graphics-card.md: 11.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

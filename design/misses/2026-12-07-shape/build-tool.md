@@ -1,0 +1,133 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## build-tool · Name a build tool
+- AI Slop Is Wasting Open Source Developers’ Time · ×1
+- ASRock NUC BOX-255H · ×1
+- About · ×1
+- Alex on AI Slop Is Wasting Open Source Developers’ Time · ×1
+- Altair FlowTracer · ×1
+- Apache Continuum · ×1
+- Architectures · ×1
+- Archives · ×1
+- Azure DevOps Server · ×1
+- BOSGAME M6 HX370 · ×1
+- BOSGAME M7 285H · ×1
+- BOSGAME VTA-439 · ×1
+- Bugs · ×1
+- Bugs 111 · ×1
+- Build automation · ×1
+- C# · ×1
+- C++ · ×1
+- CC-BY-SA-4.0 · ×1
+- CWEB · ×1
+- Cargo The Rust package manager and Build tool · ×1
+- Chuwi CoreBook Air Plus laptop · ×1
+- Collective Knowledge · ×1
+- Collective Knowledge Framework · ×1
+- Comparison of continuous integration software · ×1
+- Configure script · ×1
+- Contact · ×1
+- Continuous integration · ×1
+- D Dub · ×1
+- Featured on LinuxLinks badges · ×1
+- Forums · ×1
+- GNU GPL · ×1
+- GNU build system · ×1
+- Gentoo Name and Logo Usage Guidelines · ×1
+- Get Gentoo! · ×1
+- Go continuous delivery · ×1
+- HP ProBook 440 G8 Refurb · ×1
+- Home · ×1
+- IBM · ×1
+- If not · ×1
+- Infra Status · ×1
+- Java-based build tool · ×1
+- Kris on AI Slop Is Wasting Open Source Developers’ Time · ×1
+- Link us · ×1
+- List of Kotlin software and tools · ×1
+- List of build automation software · ×1
+- List of software package management systems · ×1
+- List of version-control software · ×1
+- Maintainers · ×1
+- Meson build system · ×1
+- Minisforum AI X1 Pro · ×1
+- Minisforum M2 Pro · ×1
+- Minisforum MS-02 Mini Workstation · ×1
+- Minisforum MS-R1 Mini Workstation · ×1
+- Minisforum N5 Pro NAS · ×1
+- Minisforum UM890 Pro · ×1
+- Open Build Service · ×1
+- OpenMake Software · ×1
+- OpenMake Software Meister · ×1
+- OpenWrt Buildroot · ×1
+- Outdated 10 · ×1
+- PELADN WO4 5600H · ×1
+- PHP · ×1
+- Packages · ×1
+- Planet · ×1
+- Pull requests 2 · ×1
+- Python using pandas and plotnine · ×1
+- Read our reviews · ×1
+- SAS · ×1
+- Security 0 · ×1
+- Software configuration management · ×1
+- Sources · ×1
+- Stabilization 6 · ×1
+- Steve Emms on 7 Excellent Free Books to Learn X86 Assembly · ×1
+- Suggest a program · ×1
+- Team Foundation Server · ×1
+- The Basics of Autotools · ×1
+- This list may not reflect recent changes · ×1
+- USE flags · ×1
+- User:Maffblaster/Drafts/Comparison of build systems · ×1
+- Visual Studio Lab Management · ×1
+- Volla Phone Quintus with UT · ×1
+- Wiki · ×1
+- Wikipedia · ×1
+- William Main on 7 Excellent Free Books to Learn X86 Assembly · ×1
+- autoconf-archive · ×1
+- autoconf-vanilla · ×1
+- autoconf-wrapper · ×1
+- automake-vanilla · ×1
+- automake-wrapper · ×1
+- autotools · ×1
+- bazel-buildtools · ×1
+- build automation · ×1
+- category · ×1
+- checkinstall · ×1
+- curated lists of great free programming books · ×1
+- dev-build · ×1
+- dev-build/autoconf · ×1
+- dev-build/automake · ×1
+- dev-build/cmake · ×1
+- dev-build/make · ×1
+- dev-build/meson · ×1
+- dev-build/ninja · ×1
+- dev-build/scons · ×1
+- dev-java/ant · ×1
+- dev-java/gradle-bin · ×1
+- dev-util/premake · ×1
+- development · ×1
+- dolphin-plugins-makefileactions · ×1
+- domain specific language · ×1
+- gentoo.org sites · ×1
+- great free programming tutorials · ×1
+- http://www.scons.org/ · ×1
+- https://ant.apache.org/ · ×1
+- https://cmake.org/ · ×1
+- https://gradle.org/ · ×1
+- https://mesonbuild.com/ · ×1
+- https://ninja-build.org/ · ×1
+- https://premake.github.io · ×1
+- https://www.gnu.org/software/autoconf/autoconf.html · ×1
+- https://www.gnu.org/software/automake/ · ×1
+- https://www.gnu.org/software/make/make.html · ×1
+- integrated development environments · ×1
+- meson-format-array · ×1
+- netsurf-buildsystem · ×1
+- open source · ×1
+- programming · ×1
+- recent announcement · ×1
+- recommended applications · ×1
+- version control · ×1
+

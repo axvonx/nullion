@@ -1,0 +1,89 @@
+{
+ "AZ64": [
+  {
+   "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+   "text": "AZ64",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Direct": [
+  {
+   "source": "https://orc.apache.org/specification/ORCv1",
+   "text": "DIRECT",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Huffman coding": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MOSTLY16": [
+  {
+   "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+   "text": "MOSTLY16",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MOSTLY32": [
+  {
+   "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+   "text": "MOSTLY32",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MOSTLY8": [
+  {
+   "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+   "text": "MOSTLY8",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Plain": [
+  {
+   "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+   "text": "Plain",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Short Repeat": [
+  {
+   "source": "https://orc.apache.org/specification/ORCv1",
+   "text": "Short Repeat",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Variant Shredding": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "dictionary encoding": [
+  {
+   "source": "https://docs.aws.amazon.com/redshift/latest/dg/c_Compression_encodings.html",
+   "text": "Byte dictionary",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "run-length encoding": [
+  {
+   "source": "https://parquet.apache.org/docs/file-format/data-pages/encodings",
+   "text": "Run Length Encoding / Bit-Packing Hybrid",
+   "via": "authority-finds.py (column-encoding-scheme.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+# Missed-guess triage: tcp-congestion-control-algorithm.md (2026-12-06)
+
+## tcp-congestion-control-algorithm · Name a TCP congestion control algorithm
+
+- Approaches to Congestion Control in Packet Networks (×1): not an answer: This is a paper or book title, not a named congestion control algorithm.
+- BBR [ 15 ] (×1): the model's name 'BBR' is already in the bank: Google's Bottleneck Bandwidth and Round-trip propagation time congestion control, widely deployed in Linux as tcp_bbr.
+- BSCLU13 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- BSD UNIX (×1): not an answer: This is an operating system, not a congestion control algorithm.
+- CCI Power 6/32 "Tahoe" minicomputer (×1): not an answer: This names a hardware machine; the Tahoe algorithm itself is not identified by this guess.
+- CEHRX09 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- Copa [ 54 ] (×1): the model's name 'Copa' is already in the bank: A delay-based congestion control algorithm from NSDI 2018 (Arun and Balakrishnan).
+- D-TCP [ 52 ] (×1): **to the Inbox** as D-TCP (heisenbug): A named dynamic/delay-based TCP congestion control variant described in the research literature.
+- Explicit Control Protocol (×1): the model's name 'XCP' is **in the Inbox only: still rejected in play**: XCP (eXplicit Control Protocol) is a router-assisted congestion control scheme by Katabi et al.
+- FHP00 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- Fast Retransmit/Fast Recovery (×1): **to the Inbox** as Fast Retransmit/Fast Recovery (npe): Named TCP algorithms specified in RFC 5681 that adjust the congestion window.
+- GV02 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- Generalized FAST TCP [ 44 ] (×1): the model's name 'Generalized FAST TCP' is **in the Inbox only: still rejected in play**: A published generalization of the FAST TCP delay-based congestion control algorithm from the Caltech FAST project.
+- H16 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- HLRX07 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- HR11 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- HRX08 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- HSTCP-LP [ 45 ] (×1): **to the Inbox** as HSTCP-LP (race): High-Speed TCP Low Priority, a named background-traffic congestion control variant from the research literature.
+- HTML (×1): not an answer: This is a markup language, not a congestion control algorithm.
+- High Speed (×1): the model's name 'HighSpeed TCP' is already in the bank: HighSpeed TCP (HSTCP), specified in RFC 3649, adjusts the window for large bandwidth-delay products.
+- IETF (×1): not an answer: This is a standards organization, not an algorithm.
+- Jersey (×1): the model's name 'TCP Jersey' is already in the bank: TCP Jersey is a named congestion control variant designed for wireless networks.
+- K03 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- L4S (×1): not an answer: L4S is an IETF architecture for low-latency queuing and marking, not a specific congestion window algorithm.
+- LBEWK16 (×1): not an answer: This looks like a citation key, not an algorithm name.
+- LIU16 (×1): not an answer: I can't identify a known TCP congestion control algorithm by this name.
+- NATCP [ 14 ] (×1): not an answer: I'm not confident this is a named TCP congestion control algorithm, and the bracketed citation is not part of a name.
+- PDF (×1): not an answer: PDF is a document format, not a congestion control algorithm.
+- Prague [ 16 ] (×1): the model's name 'TCP Prague' is already in the bank: TCP Prague is a real L4S congestion control that adjusts the window using ECN marking.
+- RFC2119 (×1): not an answer: RFC 2119 defines requirement-level keywords, not a congestion control algorithm.
+- RFC2883 (×1): not an answer: RFC 2883 extends SACK with D-SACK reporting and does not define a congestion control algorithm.
+- RFC2914 (×1): not an answer: RFC 2914 describes congestion control principles, not a specific algorithm.
+- RFC3168 (×1): not an answer: RFC 3168 defines ECN, a congestion signalling mechanism rather than a window adjustment algorithm.
+- RFC3522 (×1): not an answer: RFC 3522 is the Eifel detection algorithm for spurious retransmissions and does not itself adjust the window.
+- RFC3649 (×1): the model's name 'HighSpeed TCP' is already in the bank: HighSpeed TCP is a real congestion control from RFC 3649 that scales the window for high-bandwidth paths.
+- RFC3708 (×1): not an answer: I can't confirm RFC 3708 defines a named congestion window algorithm.
+- RFC3742 (×1): **to the Inbox** as Limited Slow-Start (heisenbug): RFC 3742 defines Limited Slow-Start, which modifies TCP's window growth during slow start.
+- RFC4015 (×1): **to the Inbox** as Eifel Response Algorithm (heisenbug): RFC 4015 defines the Eifel Response algorithm, which restores the congestion window after a spurious retransmission.
+- RFC5033 (×1): not an answer: RFC 5033 gives guidance for specifying new congestion control algorithms rather than defining one.
+- RFC5348 (×1): the model's name 'TFRC' is **in the Inbox only: still rejected in play**: RFC 5348 specifies TCP-Friendly Rate Control (TFRC), a real congestion control algorithm.
+- RFC5681 (×1): **to the Inbox** as RFC 5681 (leak): RFC 5681 specifies the base TCP slow start and congestion avoidance algorithms (Reno-style).
+- RFC5682 (×1): not an answer: RFC 5682 (F-RTO) is spurious-timeout detection and loss recovery, not a named window adjustment algorithm.
+- RFC6298 (×1): not an answer: RFC 6298 covers the retransmission timer, not the congestion window.
+- RFC6582 (×1): the model's name 'NewReno' is already in the bank: RFC 6582 defines TCP NewReno, a widely known loss-recovery variant of Reno that adjusts the window.
+- RFC6675 (×1): not an answer: RFC 6675 is a SACK-based loss recovery algorithm rather than a named congestion control algorithm.
+- RFC6937 (×1): **to the Inbox** as Proportional Rate Reduction (PRR) (heisenbug): RFC 6937 defines Proportional Rate Reduction, which controls how the congestion window shrinks during recovery.
+- RFC7567 (×1): not an answer: RFC 7567 gives active queue management recommendations, not a TCP window algorithm.
+- RFC7661 (×1): the model's name 'Proportional Rate Reduction (PRR)' is **in the Inbox only: still rejected in play**: RFC 7661 updates the PRR algorithm for TCP senders, so it names the same window reduction method.
+- RFC8174 (×1): not an answer: RFC 8174 clarifies the RFC 2119 keywords and is not a congestion control algorithm.
+- RFC8312 (×1): the model's name 'CUBIC' is already in the bank: RFC 8312 specifies CUBIC, the default TCP congestion control in Linux.
+- RFC8511 (×1): **to the Inbox** as TCP ABE (heisenbug): RFC 8511 defines TCP Alternative Backoff with ECN, which changes how the congestion window shrinks after congestion signals.
+- RFC8985 (×1): not an answer: RFC 8985 is the RACK-TLP loss detection algorithm, which does not adjust the congestion window.
+- RFC9000 (×1): not an answer: RFC 9000 specifies the QUIC transport protocol, not a TCP congestion control algorithm.
+- RFC9002 (×1): not an answer: RFC 9002 covers QUIC loss detection and congestion control, not TCP.
+- RFC9260 (×1): not an answer: RFC 9260 specifies the SCTP transport protocol, not TCP congestion control.
+- RFC9406 (×1): **to the Inbox** as HyStart++ (race): RFC 9406 defines HyStart++, a modified slow-start algorithm for TCP that adjusts the congestion window.
+- SXEZ19 (×1): not an answer: No known TCP congestion control algorithm uses this identifier.
+- TCP Congestion Handling and Congestion Avoidance Algorithms (×1): not an answer: This is a descriptive title, not the name of a specific algorithm.
+- TCP SACK (×1): not an answer: Selective acknowledgment is a loss-recovery option, not a named algorithm that adjusts the congestion window.
+- TCP Veno [ 46 ] (×1): the model's name 'TCP Veno' is already in the bank: TCP Veno is a real congestion control algorithm that adjusts the window based on estimated queue backlog.
+- TCP-FIT [ 49 ] (×1): **to the Inbox** as TCP-FIT (heisenbug): TCP-FIT is a published TCP congestion control algorithm for heterogeneous networks.
+- TCP-LP [ 45 ] (×1): the model's name 'TCP-LP' is already in the bank: TCP-LP (TCP Low Priority) is a real congestion control algorithm that yields bandwidth to standard TCP flows.
+- TFRC [ 63 ] (×1): not an answer: TFRC is a rate-based equation control for DCCP-style flows and does not adjust a TCP congestion window.
+- TXT (×1): not an answer: TXT is a plain-text file extension, not a TCP congestion control algorithm.
+- XCP [ 47 ] (×1): the model's name 'XCP' is **in the Inbox only: still rejected in play**: XCP (eXplicit Control Protocol) is a research congestion control scheme that sets window sizes from router feedback.
+- XHR04 (×1): not an answer: No known TCP congestion control algorithm uses this name.
+- XML (×1): not an answer: XML is a markup language, not a congestion control algorithm.
+- YeAH-TCP [ 48 ] (×1): the model's name 'YeAH-TCP' is already in the bank: YeAH-TCP is a real TCP congestion control algorithm, available as the Linux tcp_yeah module.
+- adding citations to reliable sources (×1): not an answer: This is a Wikipedia editing guideline, not a TCP algorithm.
+- closed-loop control algorithm (×1): not an answer: This is a generic control-theory category, not a named TCP algorithm.
+- counter scripts of web analytics (×1): not an answer: This refers to web tracking scripts, not a TCP congestion control algorithm.
+- multi-access edge computing (×1): not an answer: This is a network architecture concept, not a TCP congestion control algorithm.
+- social networking services (×1): not an answer: This refers to online platforms, not a TCP congestion control algorithm.
+- the fairness criterion it uses (×1): not an answer: This is a phrase about a property of algorithms, not a named algorithm.
+- vehicular communication systems (×1): not an answer: This refers to a category of networks, not a TCP congestion control algorithm.

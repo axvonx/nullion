@@ -28,17 +28,18 @@ id: ibm-computer · domain: hardware-security-history · status: draft
 - Deep Thought | Deep Thought (chess computer) | IBM Deep Thought (auto)
 - ThinkPad 600 | IBM ThinkPad 600 (auto)
 - ThinkPad R series | ThinkPad R | ThinkPad R50 (auto)
-- ThinkPad T42 (auto)
+- ThinkPad T42 | IBM T42 (auto)
 - ThinkPad 750 | IBM ThinkPad 750 (auto)
 - IBM PC XT/286 | IBM 5162 | XT/286 (auto)
 - ThinkPad T20 series | ThinkPad T20 (auto)
-- ThinkPad T41 (auto)
+- ThinkPad T41 | IBM T41 (auto)
 
 ## Memory leak
 - IBM BladeCenter | BladeCenter (auto)
 - iSeries | IBM iSeries | System i | IBM System i | IBM i | eServer iSeries | IBM i systems (auto)
 - Galileo | Galileo (supercomputer) (auto)
 - IBM System/32 | System/32 | IBM 5320 | S/32 (auto)
+- IBM z16 | z16 (auto)
 
 ## Race condition
 - IBM Blue Gene | Blue Gene | Blue Gene/L | Blue Gene/P | Blue Gene/Q (auto)
@@ -49,6 +50,7 @@ id: ibm-computer · domain: hardware-security-history · status: draft
 - IBM System/390 | System/390 | S/390 (auto)
 - AN/FSQ-7 Combat Direction Central | AN/FSQ-7 | FSQ-7 | SAGE computer | AN/FSQ-7 SAGE | IBM AN/FSQ-7 (auto)
 - IBM System/4 Pi | System/4 Pi | AP-101 | IBM 4 Pi (auto)
+- IBM LinuxONE | LinuxONE (auto)
 
 ## Heisenbug
 - IBM 5550 | 5550 | IBM 5550 Multistation | IBM Multistation 5550 | Multistation 5550 (auto)
@@ -259,16 +261,14 @@ id: ibm-computer · domain: hardware-security-history · status: draft
 - ES/9000 | IBM ES/9000 | ES9000 (auto)
 - Space Shuttle General Purpose Computer | Shuttle GPC (auto)
 - IBM 700/7000 series | IBM 7000 series (auto)
+- ThinkPad T43 (auto)
+- IBM Deep Thunder | Deep Thunder (auto)
+- Cyclops64 | IBM Cyclops64 (auto)
+- IBM RP3 | Research Parallel Processor Prototype (auto)
 
 ## Bit Flip
 - IBM M44/44X | M44/44X
 
 ## Inbox
-- ThinkPad T43 (suggested: heisenbug)
-- IBM Deep Thunder | Deep Thunder (suggested: heisenbug)
-- Cyclops64 | IBM Cyclops64 (suggested: heisenbug)
 - IBM SurePOS | SurePOS 500 | SurePOS 300 | SurePOS 700 (suggested: heisenbug)
-- IBM z16 (suggested: leak)
-- IBM LinuxONE (suggested: race)
 - IBM Vulcan (suggested: heisenbug)
-- IBM RP3 (suggested: heisenbug)

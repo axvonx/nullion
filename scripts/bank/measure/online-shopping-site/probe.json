@@ -3,7 +3,7 @@
   "name": "Amazon",
   "aliases": [
    "Amazon.com",
-   "Amazon marketplace"
+   "amzn"
   ],
   "sub_kind": "general marketplaces",
   "depth": "common"
@@ -11,8 +11,7 @@
  {
   "name": "eBay",
   "aliases": [
-   "ebay.com",
-   "e-bay"
+   "ebay.com"
   ],
   "sub_kind": "general marketplaces",
   "depth": "common"
@@ -43,33 +42,6 @@
   "depth": "common"
  },
  {
-  "name": "Facebook Marketplace",
-  "aliases": [
-   "FB Marketplace",
-   "Meta Marketplace"
-  ],
-  "sub_kind": "general marketplaces",
-  "depth": "common"
- },
- {
-  "name": "Wish",
-  "aliases": [
-   "wish.com",
-   "ContextLogic"
-  ],
-  "sub_kind": "general marketplaces",
-  "depth": "common"
- },
- {
-  "name": "TikTok Shop",
-  "aliases": [
-   "TikTokShop",
-   "TikTok marketplace"
-  ],
-  "sub_kind": "general marketplaces",
-  "depth": "common"
- },
- {
   "name": "Mercari",
   "aliases": [
    "mercari.com"
@@ -78,10 +50,18 @@
   "depth": "mid"
  },
  {
+  "name": "Facebook Marketplace",
+  "aliases": [
+   "FB Marketplace",
+   "Meta Marketplace"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "mid"
+ },
+ {
   "name": "Poshmark",
   "aliases": [
-   "Posh mark",
-   "poshmark.com"
+   "Posh"
   ],
   "sub_kind": "general marketplaces",
   "depth": "mid"
@@ -97,16 +77,56 @@
  {
   "name": "Discogs",
   "aliases": [
-   "discogs.com",
-   "Discogs marketplace"
+   "discogs.com"
   ],
   "sub_kind": "general marketplaces",
-  "depth": "deep"
+  "depth": "mid"
+ },
+ {
+  "name": "TikTok Shop",
+  "aliases": [
+   "TikTokShop",
+   "Tik Tok Shop"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "mid"
+ },
+ {
+  "name": "Redbubble",
+  "aliases": [
+   "Red Bubble"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "mid"
+ },
+ {
+  "name": "StockX",
+  "aliases": [
+   "Stock X"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "mid"
  },
  {
   "name": "Bonanza",
   "aliases": [
    "bonanza.com"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "Reverb",
+  "aliases": [
+   "reverb.com"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "Grailed",
+  "aliases": [
+   "grailed.com"
   ],
   "sub_kind": "general marketplaces",
   "depth": "deep"
@@ -120,10 +140,34 @@
   "depth": "deep"
  },
  {
-  "name": "Reverb",
+  "name": "Society6",
   "aliases": [
-   "reverb.com",
-   "Reverb.com"
+   "Society 6"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "Whatnot",
+  "aliases": [
+   "whatnot.com"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "Ruby Lane",
+  "aliases": [
+   "rubylane.com"
+  ],
+  "sub_kind": "general marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "TheRealReal",
+  "aliases": [
+   "The RealReal",
+   "The Real Real"
   ],
   "sub_kind": "general marketplaces",
   "depth": "deep"
@@ -132,7 +176,7 @@
   "name": "Rakuten",
   "aliases": [
    "Rakuten Ichiba",
-   "rakuten.co.jp"
+   "Rakuten.com"
   ],
   "sub_kind": "regional giants",
   "depth": "common"
@@ -146,28 +190,26 @@
   "depth": "common"
  },
  {
-  "name": "Taobao",
+  "name": "Zalando",
   "aliases": [
-   "taobao.com"
+   "zalando.com"
   ],
   "sub_kind": "regional giants",
-  "depth": "common"
- },
- {
-  "name": "JD.com",
-  "aliases": [
-   "JD",
-   "Jingdong",
-   "Jing Dong"
-  ],
-  "sub_kind": "regional giants",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Mercado Libre",
   "aliases": [
    "MercadoLibre",
    "Mercado Livre"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "mid"
+ },
+ {
+  "name": "Taobao",
+  "aliases": [
+   "taobao.com"
   ],
   "sub_kind": "regional giants",
   "depth": "mid"
@@ -181,17 +223,10 @@
   "depth": "mid"
  },
  {
-  "name": "Zalando",
+  "name": "JD.com",
   "aliases": [
-   "zalando.com"
-  ],
-  "sub_kind": "regional giants",
-  "depth": "mid"
- },
- {
-  "name": "Shopee",
-  "aliases": [
-   "shopee.com"
+   "JD",
+   "Jingdong"
   ],
   "sub_kind": "regional giants",
   "depth": "mid"
@@ -206,9 +241,75 @@
   "depth": "mid"
  },
  {
+  "name": "Shopee",
+  "aliases": [
+   "shopee.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "mid"
+ },
+ {
   "name": "Lazada",
   "aliases": [
    "lazada.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "mid"
+ },
+ {
+  "name": "Pinduoduo",
+  "aliases": [
+   "PDD",
+   "Pin Duo Duo"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "mid"
+ },
+ {
+  "name": "Allegro",
+  "aliases": [
+   "allegro.pl"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Otto",
+  "aliases": [
+   "otto.de",
+   "OTTO Group"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Jumia",
+  "aliases": [
+   "jumia.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Trendyol",
+  "aliases": [
+   "trendyol.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Myntra",
+  "aliases": [
+   "myntra.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Snapdeal",
+  "aliases": [
+   "snapdeal.com"
   ],
   "sub_kind": "regional giants",
   "depth": "deep"
@@ -222,9 +323,58 @@
   "depth": "deep"
  },
  {
-  "name": "Allegro",
+  "name": "Ozon",
   "aliases": [
-   "allegro.pl"
+   "ozon.ru"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Wildberries",
+  "aliases": [
+   "wildberries.ru"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Cdiscount",
+  "aliases": [
+   "cdiscount.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Bol.com",
+  "aliases": [
+   "bol",
+   "bol.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Takealot",
+  "aliases": [
+   "takealot.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Meesho",
+  "aliases": [
+   "meesho.com"
+  ],
+  "sub_kind": "regional giants",
+  "depth": "deep"
+ },
+ {
+  "name": "Noon",
+  "aliases": [
+   "noon.com"
   ],
   "sub_kind": "regional giants",
   "depth": "deep"
@@ -258,8 +408,7 @@
  {
   "name": "Costco",
   "aliases": [
-   "Costco.com",
-   "Costco Wholesale"
+   "Costco.com"
   ],
   "sub_kind": "big-chain storefronts",
   "depth": "common"
@@ -270,7 +419,7 @@
    "ikea.com"
   ],
   "sub_kind": "big-chain storefronts",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Home Depot",
@@ -279,7 +428,7 @@
    "homedepot.com"
   ],
   "sub_kind": "big-chain storefronts",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Lowe's",
@@ -300,12 +449,46 @@
   "depth": "mid"
  },
  {
+  "name": "Staples",
+  "aliases": [
+   "staples.com"
+  ],
+  "sub_kind": "big-chain storefronts",
+  "depth": "mid"
+ },
+ {
+  "name": "Kohl's",
+  "aliases": [
+   "Kohls",
+   "kohls.com"
+  ],
+  "sub_kind": "big-chain storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Nordstrom",
+  "aliases": [
+   "nordstrom.com"
+  ],
+  "sub_kind": "big-chain storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Sam's Club",
+  "aliases": [
+   "Sams Club",
+   "samsclub.com"
+  ],
+  "sub_kind": "big-chain storefronts",
+  "depth": "deep"
+ },
+ {
   "name": "Tesco",
   "aliases": [
    "tesco.com"
   ],
   "sub_kind": "big-chain storefronts",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "Argos",
@@ -313,21 +496,38 @@
    "argos.co.uk"
   ],
   "sub_kind": "big-chain storefronts",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "Menards",
+  "name": "Office Depot",
   "aliases": [
-   "menards.com"
+   "OfficeMax",
+   "officedepot.com"
   ],
   "sub_kind": "big-chain storefronts",
   "depth": "deep"
  },
  {
-  "name": "John Lewis",
+  "name": "Sears",
   "aliases": [
-   "johnlewis.com",
-   "John Lewis and Partners"
+   "sears.com"
+  ],
+  "sub_kind": "big-chain storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Walgreens",
+  "aliases": [
+   "walgreens.com"
+  ],
+  "sub_kind": "big-chain storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "CVS",
+  "aliases": [
+   "CVS Pharmacy",
+   "cvs.com"
   ],
   "sub_kind": "big-chain storefronts",
   "depth": "deep"
@@ -336,6 +536,14 @@
   "name": "Newegg",
   "aliases": [
    "newegg.com"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "common"
+ },
+ {
+  "name": "Shein",
+  "aliases": [
+   "shein.com"
   ],
   "sub_kind": "specialty and tech retailers",
   "depth": "common"
@@ -354,24 +562,7 @@
    "wayfair.com"
   ],
   "sub_kind": "specialty and tech retailers",
-  "depth": "common"
- },
- {
-  "name": "Shein",
-  "aliases": [
-   "shein.com",
-   "SheIn"
-  ],
-  "sub_kind": "specialty and tech retailers",
-  "depth": "common"
- },
- {
-  "name": "Zappos",
-  "aliases": [
-   "zappos.com"
-  ],
-  "sub_kind": "specialty and tech retailers",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Digi-Key",
@@ -402,28 +593,120 @@
   "depth": "mid"
  },
  {
-  "name": "ASOS",
+  "name": "Adafruit",
   "aliases": [
-   "asos.com",
-   "As Seen On Screen"
+   "Adafruit Industries"
   ],
   "sub_kind": "specialty and tech retailers",
   "depth": "mid"
  },
  {
-  "name": "Adafruit",
+  "name": "SparkFun",
   "aliases": [
-   "Adafruit Industries",
-   "adafruit.com"
+   "Sparkfun Electronics",
+   "Spark Fun"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "mid"
+ },
+ {
+  "name": "Micro Center",
+  "aliases": [
+   "Microcenter",
+   "MicroCenter"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "mid"
+ },
+ {
+  "name": "Zappos",
+  "aliases": [
+   "zappos.com"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "mid"
+ },
+ {
+  "name": "Overstock",
+  "aliases": [
+   "Overstock.com",
+   "Bed Bath & Beyond Online"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "mid"
+ },
+ {
+  "name": "Sephora",
+  "aliases": [
+   "sephora.com"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "mid"
+ },
+ {
+  "name": "REI",
+  "aliases": [
+   "REI Co-op",
+   "rei.com"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "mid"
+ },
+ {
+  "name": "Adorama",
+  "aliases": [
+   "adorama.com"
   ],
   "sub_kind": "specialty and tech retailers",
   "depth": "deep"
  },
  {
-  "name": "SparkFun",
+  "name": "Crutchfield",
   "aliases": [
-   "Sparkfun Electronics",
-   "sparkfun.com"
+   "crutchfield.com"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "deep"
+ },
+ {
+  "name": "Sweetwater",
+  "aliases": [
+   "Sweetwater Sound",
+   "sweetwater.com"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "deep"
+ },
+ {
+  "name": "Newark",
+  "aliases": [
+   "Newark element14",
+   "element14"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "deep"
+ },
+ {
+  "name": "RS Components",
+  "aliases": [
+   "RS",
+   "RS Online"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "deep"
+ },
+ {
+  "name": "Farnell",
+  "aliases": [
+   "farnell.com"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "deep"
+ },
+ {
+  "name": "Banggood",
+  "aliases": [
+   "banggood.com"
   ],
   "sub_kind": "specialty and tech retailers",
   "depth": "deep"
@@ -447,10 +730,17 @@
   "depth": "deep"
  },
  {
-  "name": "Farnell",
+  "name": "Allied Electronics",
   "aliases": [
-   "element14",
-   "Newark element14"
+   "Allied Electronics & Automation"
+  ],
+  "sub_kind": "specialty and tech retailers",
+  "depth": "deep"
+ },
+ {
+  "name": "Backcountry",
+  "aliases": [
+   "backcountry.com"
   ],
   "sub_kind": "specialty and tech retailers",
   "depth": "deep"
@@ -459,7 +749,7 @@
   "name": "Craigslist",
   "aliases": [
    "craigslist.org",
-   "Craig's List"
+   "CL"
   ],
   "sub_kind": "classifieds and peer-to-peer listings",
   "depth": "common"
@@ -499,11 +789,10 @@
  {
   "name": "OfferUp",
   "aliases": [
-   "Offer Up",
-   "offerup.com"
+   "Offer Up"
   ],
   "sub_kind": "classifieds and peer-to-peer listings",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Leboncoin",
@@ -523,6 +812,14 @@
   "depth": "deep"
  },
  {
+  "name": "Avito",
+  "aliases": [
+   "avito.ru"
+  ],
+  "sub_kind": "classifieds and peer-to-peer listings",
+  "depth": "deep"
+ },
+ {
   "name": "Trade Me",
   "aliases": [
    "TradeMe",
@@ -532,10 +829,59 @@
   "depth": "deep"
  },
  {
+  "name": "Shpock",
+  "aliases": [
+   "shpock.com"
+  ],
+  "sub_kind": "classifieds and peer-to-peer listings",
+  "depth": "deep"
+ },
+ {
+  "name": "Kleinanzeigen",
+  "aliases": [
+   "eBay Kleinanzeigen",
+   "Ebay Classifieds"
+  ],
+  "sub_kind": "classifieds and peer-to-peer listings",
+  "depth": "deep"
+ },
+ {
+  "name": "Carousell",
+  "aliases": [
+   "carousell.com"
+  ],
+  "sub_kind": "classifieds and peer-to-peer listings",
+  "depth": "deep"
+ },
+ {
+  "name": "Letgo",
+  "aliases": [
+   "let go",
+   "letgo.com"
+  ],
+  "sub_kind": "classifieds and peer-to-peer listings",
+  "depth": "deep"
+ },
+ {
+  "name": "Subito",
+  "aliases": [
+   "subito.it"
+  ],
+  "sub_kind": "classifieds and peer-to-peer listings",
+  "depth": "deep"
+ },
+ {
+  "name": "Milanuncios",
+  "aliases": [
+   "milanuncios.com"
+  ],
+  "sub_kind": "classifieds and peer-to-peer listings",
+  "depth": "deep"
+ },
+ {
   "name": "Alibaba",
   "aliases": [
-   "Alibaba.com",
-   "Alibaba Group"
+   "Alibaba.com"
   ],
   "sub_kind": "B2B and wholesale marketplaces",
   "depth": "common"
@@ -567,19 +913,63 @@
   "depth": "deep"
  },
  {
-  "name": "Made-in-China",
+  "name": "Made-in-China.com",
   "aliases": [
    "Made in China",
-   "made-in-china.com"
+   "madeinchina.com"
   ],
   "sub_kind": "B2B and wholesale marketplaces",
   "depth": "deep"
  },
  {
-  "name": "1688",
+  "name": "1688.com",
   "aliases": [
-   "1688.com",
-   "Alibaba 1688"
+   "1688",
+   "Alibaba China"
+  ],
+  "sub_kind": "B2B and wholesale marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "ThomasNet",
+  "aliases": [
+   "Thomas Net",
+   "Thomas Register"
+  ],
+  "sub_kind": "B2B and wholesale marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "TradeIndia",
+  "aliases": [
+   "Trade India",
+   "tradeindia.com"
+  ],
+  "sub_kind": "B2B and wholesale marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "Faire",
+  "aliases": [
+   "faire.com",
+   "Faire Wholesale"
+  ],
+  "sub_kind": "B2B and wholesale marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon Business",
+  "aliases": [
+   "AmazonSupply",
+   "Amazon Supply"
+  ],
+  "sub_kind": "B2B and wholesale marketplaces",
+  "depth": "deep"
+ },
+ {
+  "name": "EC21",
+  "aliases": [
+   "ec21.com"
   ],
   "sub_kind": "B2B and wholesale marketplaces",
   "depth": "deep"
@@ -588,18 +978,7 @@
   "name": "Steam",
   "aliases": [
    "Steam Store",
-   "Valve Steam",
-   "steampowered.com"
-  ],
-  "sub_kind": "first-party digital storefronts",
-  "depth": "common"
- },
- {
-  "name": "Google Play",
-  "aliases": [
-   "Google Play Store",
-   "Play Store",
-   "Android Market"
+   "Steampowered"
   ],
   "sub_kind": "first-party digital storefronts",
   "depth": "common"
@@ -611,17 +990,16 @@
    "iOS App Store"
   ],
   "sub_kind": "first-party digital storefronts",
-  "depth": "common"
+  "depth": "mid"
  },
  {
-  "name": "Epic Games Store",
+  "name": "Google Play",
   "aliases": [
-   "Epic Store",
-   "EGS",
-   "Epic Games"
+   "Google Play Store",
+   "Play Store"
   ],
   "sub_kind": "first-party digital storefronts",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "GOG",
@@ -633,19 +1011,19 @@
   "depth": "mid"
  },
  {
-  "name": "Microsoft Store",
+  "name": "Epic Games Store",
   "aliases": [
-   "Windows Store",
-   "Microsoft Windows Store"
+   "Epic Store",
+   "EGS"
   ],
   "sub_kind": "first-party digital storefronts",
   "depth": "mid"
  },
  {
-  "name": "itch.io",
+  "name": "Microsoft Store",
   "aliases": [
-   "itch",
-   "itchio"
+   "Windows Store",
+   "Xbox Store"
   ],
   "sub_kind": "first-party digital storefronts",
   "depth": "mid"
@@ -660,28 +1038,89 @@
   "depth": "mid"
  },
  {
+  "name": "itch.io",
+  "aliases": [
+   "itch",
+   "itchio"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "mid"
+ },
+ {
   "name": "PlayStation Store",
   "aliases": [
    "PSN Store",
    "PS Store"
   ],
   "sub_kind": "first-party digital storefronts",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Nintendo eShop",
   "aliases": [
    "eShop",
-   "Nintendo Switch Online Store"
+   "Nintendo Switch eShop"
   ],
   "sub_kind": "first-party digital storefronts",
-  "depth": "deep"
+  "depth": "mid"
+ },
+ {
+  "name": "iTunes Store",
+  "aliases": [
+   "iTunes",
+   "iTunes Music Store"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "mid"
+ },
+ {
+  "name": "Bandcamp",
+  "aliases": [
+   "bandcamp.com"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "mid"
  },
  {
   "name": "Origin",
   "aliases": [
    "EA Origin",
-   "Origin Store"
+   "EA app"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Battle.net",
+  "aliases": [
+   "Battlenet",
+   "Blizzard Shop"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Ubisoft Connect",
+  "aliases": [
+   "Uplay",
+   "Ubisoft Store"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Amazon Appstore",
+  "aliases": [
+   "Amazon App Store"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Samsung Galaxy Store",
+  "aliases": [
+   "Galaxy Store",
+   "Samsung Apps"
   ],
   "sub_kind": "first-party digital storefronts",
   "depth": "deep"
@@ -695,19 +1134,43 @@
   "depth": "deep"
  },
  {
-  "name": "Pets.com",
+  "name": "Impulse",
   "aliases": [
-   "Pets dot com",
-   "Sock Puppet"
+   "Stardock Impulse"
   ],
-  "sub_kind": "defunct online shops",
-  "depth": "common"
+  "sub_kind": "first-party digital storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Direct2Drive",
+  "aliases": [
+   "D2D",
+   "Direct 2 Drive"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "deep"
+ },
+ {
+  "name": "Beatport",
+  "aliases": [
+   "beatport.com"
+  ],
+  "sub_kind": "first-party digital storefronts",
+  "depth": "deep"
  },
  {
   "name": "Webvan",
   "aliases": [
-   "Web van",
    "webvan.com"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "mid"
+ },
+ {
+  "name": "Pets.com",
+  "aliases": [
+   "Pets dot com",
+   "Petscom"
   ],
   "sub_kind": "defunct online shops",
   "depth": "mid"
@@ -725,7 +1188,7 @@
   "name": "Boo.com",
   "aliases": [
    "Boo",
-   "boo dot com"
+   "boo.com"
   ],
   "sub_kind": "defunct online shops",
   "depth": "mid"
@@ -733,20 +1196,19 @@
  {
   "name": "Kozmo.com",
   "aliases": [
-   "Kozmo",
-   "Kozmo dot com"
+   "Kozmo"
   ],
   "sub_kind": "defunct online shops",
   "depth": "mid"
  },
  {
-  "name": "Jet.com",
+  "name": "Buy.com",
   "aliases": [
-   "Jet",
-   "jet dot com"
+   "Buy dot com",
+   "SuperShops"
   ],
   "sub_kind": "defunct online shops",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "Egghead.com",
@@ -758,19 +1220,18 @@
   "depth": "deep"
  },
  {
-  "name": "Value America",
+  "name": "CDnow",
   "aliases": [
-   "ValueAmerica",
-   "valueamerica.com"
+   "CDNow.com",
+   "CD Now"
   ],
   "sub_kind": "defunct online shops",
   "depth": "deep"
  },
  {
-  "name": "Cyberian Outpost",
+  "name": "Value America",
   "aliases": [
-   "Outpost.com",
-   "cyberianoutpost.com"
+   "valueamerica.com"
   ],
   "sub_kind": "defunct online shops",
   "depth": "deep"
@@ -788,6 +1249,120 @@
   "aliases": [
    "Fogdog Sports",
    "fogdog.com"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "HomeGrocer",
+  "aliases": [
+   "HomeGrocer.com",
+   "Home Grocer"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Urbanfetch",
+  "aliases": [
+   "Urban Fetch"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Mothernature.com",
+  "aliases": [
+   "Mother Nature",
+   "mothernature"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Cyberian Outpost",
+  "aliases": [
+   "Outpost.com",
+   "Cyberian Outpost Inc"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Fab.com",
+  "aliases": [
+   "Fab",
+   "fab.com"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Gilt Groupe",
+  "aliases": [
+   "Gilt",
+   "gilt.com"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "ThinkGeek",
+  "aliases": [
+   "Think Geek",
+   "thinkgeek.com"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Jet.com",
+  "aliases": [
+   "Jet",
+   "jet.com"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Diapers.com",
+  "aliases": [
+   "Diapers dot com",
+   "Quidsi"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Boxed",
+  "aliases": [
+   "Boxed.com",
+   "Boxed Wholesale"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "CafePress",
+  "aliases": [
+   "Cafe Press",
+   "cafepress.com"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Streamline.com",
+  "aliases": [
+   "Streamline"
+  ],
+  "sub_kind": "defunct online shops",
+  "depth": "deep"
+ },
+ {
+  "name": "Living.com",
+  "aliases": [
+   "Living dot com"
   ],
   "sub_kind": "defunct online shops",
   "depth": "deep"

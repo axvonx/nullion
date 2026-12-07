@@ -371,3 +371,21 @@ Bit Flip:
 | links | done | 35 |
 | precision | done | 17 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (121): Absoft Pro Fortran, Adobe Flash Builder, Alice, Allegro Common Lisp, AppCode, Appcelerator Studio, Apple Dylan, Aptana Studio, BASIC-256, Basic4GL, Basic4android, Basic4ppc, Borland C++, Bricx Command Center, CODESYS, CodeCharge Studio, CodeSandbox, Codeanywhere, CodeLobster, DataGrip, DataSpell, Decoda, Dev-Pascal, DevEco Studio, DrRacket, Eclipse Che, Eclipse Theia, Eric, Visual Studio Express for Desktop, Visual Studio Express for Web, Visual Studio Express for Windows, Firebase Studio, FlashDevelop, Free Pascal IDE, FutureBASIC, GLBasic, Gambas, GeneXus, GitHub Codespaces, Google Antigravity, Greenfoot, HiAsm, JCreator, Komodo IDE, LabVIEW, LabWindows/CVI, LiClipse, Liberty BASIC, Light Table, LispWorks, LiveCode, MSEide, Microsoft Small Basic, Microsoft Visual C++, MoSync, MonoD, Morfik, Mule Studio, MyEclipse, NS Basic, Omnis Studio, Open Roberta, Open Watcom, OptimalJ, Oracle Developer Studio, PBASIC Stamp Editor, PHPEclipse, PHPEdit, PIDA, Padre, PascalABC.NET, Pelles C IDE, Poplog, PowerBuilder, FDT, PureBasic, PyScripter, QDevelop, QuickBASIC, QuickC, QuickPascal, RadRails, Rapid PHP Editor, RapidQ, Raptor, RustRover, SASM, Scratch, SharpDevelop, Simply Fortran, SlickEdit, SoftBench, SourceLair, Sun Java Studio Creator, Swift Playgrounds, Turbo C++, Turbo Delphi, U++ TheIDE, VX-REXX, Virtual Pascal, Visual Basic, Visual Basic Express, Visual C# Express, Visual C++ Express, Visual Café, Visual Eiffel, Visual InterDev, Visual J# Express, Visual J++, Visual LANSA, Visual Prolog, Visual Studio Community, VisualAge, VisualFBEditor, Wing IDE, Xojo, Zend Studio, ZeroBrane Studio, jGRASP, CA-Realizer, Cubic IDE.
+- Folded into an existing answer as an alias (1): Genera -> Symbolics Genera.
+- Rejected to design/inbox-rejected/ide.md: 10.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:17 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): D for Xcode (A plugin for Xcode adding D language support, not a standalone IDE. The scope spec excludes plugins and extensions.))
+
+- Accepted into their suggested tiers as (auto), no source names them (40): CoCalc, CodeWright, Eclipse CDT, Etoys, Flowcode, Hackety Hack, Kojo, MIT App Inventor, Oracle Solaris Studio, Rational R1000, SmallBASIC, Snap!, Toad for Oracle, Understand, Uniface, VisualFBEditor / WinFBE, Zed, CSPro, DialogOS, Actor-Lab, Adobe ColdFusion Builder, AgentCubes, AgentSheets, BlackBox Component Builder, CPN-AMI, Catrobat, FastTrack Automation Studio, IBM Rational Business Developer, IBM Rational Software Architect, Illumination Software Creator, Kodu Game Lab, MCU 8051 IDE, Microsoft Robotics Developer Studio, IBM Rational Application Developer, SAP NetWeaver Developer Studio, StarLogo, Visual Logic, Visual Studio Express for Windows Phone, Visual Web Developer Express, Xerox Development Environment.
+- Folded into an existing answer as an alias (3): IntelliJ IDEA Community Edition -> IntelliJ IDEA, IntelliJ IDEA Ultimate Edition -> IntelliJ IDEA, Metrowerks CodeWarrior Pro for Java -> CodeWarrior.
+- Rejected to design/inbox-rejected/ide.md: 5.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).

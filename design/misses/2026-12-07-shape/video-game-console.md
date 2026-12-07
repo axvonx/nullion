@@ -1,0 +1,272 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## video-game-console · Name a video game console
+- 1,244 games released. [ 11 ] · ×1
+- 1970s · ×1
+- 1980s · ×1
+- 1990s · ×1
+- 1st generation · ×1
+- 2-in-1 · ×1
+- 2000s · ×1
+- 2010s · ×1
+- 2020s · ×1
+- 2020s in computing · ×1
+- 2022–2026 layoffs · ×1
+- 2025–present global memory supply shortage · ×1
+- 2nd generation · ×1
+- 3rd generation · ×1
+- 4200n · ×1
+- 4th generation · ×1
+- 5th generation · ×1
+- 64-bit · ×1
+- 6th generation · ×1
+- 7th generation · ×1
+- 8-bit · ×1
+- 8th generation · ×1
+- 9th generation · ×1
+- AQUAPLUS · ×1
+- Action-adventure · ×1
+- BSS 01 · ×1
+- Computer-on-module · ×1
+- DS 3DS · ×1
+- Geolocation-based · ×1
+- HK 1350 · ×1
+- JV 1002 · ×1
+- Microelectronics · ×1
+- NEC PC-FX · ×1
+- NES SNES · ×1
+- OC 5000 · ×1
+- OC 6000 · ×1
+- RG35XXSP · ×1
+- SD 90 · ×1
+- TELE-SET GTV 881 · ×1
+- TVG 200 · ×1
+- TVG 209 · ×1
+- TVG-3600 1/MKII/MKIII · ×1
+- Teleball-Cassetten-System · ×1
+- VC 4000 · ×1
+- W TV 4 · ×1
+- accessibility · ×1
+- adding citations to reliable sources · ×1
+- address the correct blocks of memory · ×1
+- analog sticks · ×1
+- arcade game · ×1
+- arcade video game · ×1
+- augmented reality · ×1
+- autostereoscopic · ×1
+- backward compatibility · ×1
+- bandwidth · ×1
+- bitmapped graphics · ×1
+- bits · ×1
+- blue ocean strategy · ×1
+- blue ocean" strategy · ×1
+- books · ×1
+- by region · ×1
+- cathode ray · ×1
+- citation needed · ×1
+- classes · ×1
+- clock speed or frequency · ×1
+- cloud gaming · ×1
+- commercial home · ×1
+- console exclusivity · ×1
+- contract manufacturers · ×1
+- control knob · ×1
+- convective heat transfer · ×1
+- convergence · ×1
+- cooling fans · ×1
+- cooling fins · ×1
+- coprocessors · ×1
+- copyrights · ×1
+- crank · ×1
+- credit card · ×1
+- cross-platform play · ×1
+- crowdfunding · ×1
+- data missing · ×1
+- dedicated consoles · ×1
+- dies · ×1
+- digital · ×1
+- digital distribution · ×1
+- digital download · ×1
+- digital downloads · ×1
+- diode–transistor logic · ×1
+- diode–transistor logic , · ×1
+- docking station · ×1
+- dynamic list · ×1
+- e-book · ×1
+- e-health · ×1
+- editing the page · ×1
+- electronic device · ×1
+- electronics manufacturing services · ×1
+- emulation · ×1
+- erasable programmable read-only memory · ×1
+- eroge · ×1
+- famiclone · ×1
+- firmware · ×1
+- first generation · ×1
+- first generation of video game consoles · ×1
+- first-mover advantage · ×1
+- flash memory · ×1
+- floating-point · ×1
+- floating-point operations per second · ×1
+- floppy disks · ×1
+- fourth generation · ×1
+- frame rates · ×1
+- franchises · ×1
+- frequency · ×1
+- full-motion video · ×1
+- game cartridge · ×1
+- game cartridge or game card · ×1
+- game cartridges · ×1
+- game controller · ×1
+- games · ×1
+- generations · ×1
+- global memory and component shortage · ×1
+- hack · ×1
+- handheld consoles · ×1
+- handheld electronic games · ×1
+- handheld game console · ×1
+- handheld game consoles · ×1
+- hard disk drives · ×1
+- hertz · ×1
+- high-end personal computers · ×1
+- highest-grossing · ×1
+- home computer · ×1
+- home consoles · ×1
+- homebrew · ×1
+- improve this article · ×1
+- in-game streaming · ×1
+- indie game development · ×1
+- input/output · ×1
+- instruction set architecture · ×1
+- integrated circuit · ×1
+- joystick · ×1
+- jumpers · ×1
+- keyboard · ×1
+- killer app · ×1
+- light gun · ×1
+- light guns · ×1
+- light-emitting diode · ×1
+- light-emitting diodes · ×1
+- liquid-crystal display · ×1
+- liquid-crystal displays · ×1
+- lockout system · ×1
+- long tails · ×1
+- machine code · ×1
+- magnetic storage · ×1
+- mainframe computers · ×1
+- manufacturer's suggested retail price · ×1
+- market crash · ×1
+- mascot · ×1
+- mascot characters · ×1
+- media players · ×1
+- memory cards · ×1
+- microconsole · ×1
+- mixed reality · ×1
+- mobile gaming · ×1
+- mobile phone · ×1
+- modem · ×1
+- monochrome · ×1
+- more citations · ×1
+- motion controllers · ×1
+- motion controls · ×1
+- motion sensing · ×1
+- mouse · ×1
+- multiple processing cores · ×1
+- multithreading · ×1
+- musical instrument controllers · ×1
+- nanometers · ×1
+- network effects · ×1
+- news · ×1
+- newspapers · ×1
+- oligopoly · ×1
+- open source · ×1
+- open source hardware · ×1
+- open-source software · ×1
+- optical discs · ×1
+- optical media · ×1
+- optoelectronic · ×1
+- outputs · ×1
+- pack-in game · ×1
+- paddle · ×1
+- parallel computing · ×1
+- piracy · ×1
+- planned obsolescence · ×1
+- preservation · ×1
+- printed circuit board · ×1
+- printed circuit boards · ×1
+- process node · ×1
+- processor word size · ×1
+- processors · ×1
+- product lifetime · ×1
+- programming languages · ×1
+- proprietary formats · ×1
+- quantify · ×1
+- racing games · ×1
+- racing wheels · ×1
+- ray tracing · ×1
+- razor and blades model · ×1
+- razor-and-blades model · ×1
+- razorblade model · ×1
+- read-only memory · ×1
+- refresh rates · ×1
+- reliable sources · ×1
+- removed · ×1
+- rendering · ×1
+- retro games · ×1
+- rhythm games · ×1
+- role-playing games · ×1
+- royalty · ×1
+- scheduler · ×1
+- scholar · ×1
+- second generation · ×1
+- second screen · ×1
+- semiconductor device fabrication · ×1
+- seventh generation · ×1
+- shooting games · ×1
+- sim racing wheel · ×1
+- smart card · ×1
+- smartphones · ×1
+- software development kits · ×1
+- software portability · ×1
+- solid-state drives · ×1
+- soundtracks · ×1
+- sprites · ×1
+- stock keeping unit · ×1
+- subnotebook · ×1
+- system on a chip · ×1
+- table tennis · ×1
+- tablet computers · ×1
+- tape drives · ×1
+- television · ×1
+- test markets · ×1
+- the game of the same name · ×1
+- the original · ×1
+- thermal dissipation · ×1
+- through to consumers · ×1
+- tiles · ×1
+- touchscreen · ×1
+- transistors · ×1
+- transistor–transistor logic · ×1
+- value chain · ×1
+- value-added services · ×1
+- vector displays · ×1
+- video game · ×1
+- video game clone · ×1
+- video game consoles · ×1
+- video game crash of 1983 · ×1
+- video game development · ×1
+- video game mascot · ×1
+- video games · ×1
+- video signal · ×1
+- video sports · ×1
+- video-sports 124 · ×1
+- virtual reality · ×1
+- visual novels · ×1
+- watch · ×1
+- webcams · ×1
+- word · ×1
+- word length · ×1
+- word size · ×1
+- word sizes · ×1
+- x86 · ×1
+

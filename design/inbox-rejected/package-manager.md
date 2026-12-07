@@ -1,0 +1,27 @@
+# Rejected from the package-manager Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- fpm (suggested: leak) — fpm builds packages in various formats; it's a packaging tool, not a manager.
+- Maven (suggested: leak) — Maven is a build system, excluded by scope.
+- Package Control (suggested: race) — Package Control is an editor plugin manager for Sublime Text.
+- ProGet | ProGet by Inedo (suggested: leak) — ProGet is a package repository server (registry), which is out of scope.
+- Ubuntu Software Center (suggested: race) — It is an app store GUI, which is out of scope.
+- Gleam (suggested: race) — Gleam is a programming language, not a package manager.
+- Packagist | packagist.org (suggested: leak) — Packagist is a registry; the manager is Composer.
+- sbt (suggested: leak) — sbt is a build tool; scope excludes build systems like Gradle, Maven.
+
+## 2026-12-07
+
+- SDKMAN! (suggested: leak) — SDKMAN installs SDKs/toolchains, a version manager like asdf; out of scope.
+- TeX Live (suggested: race) — TeX Live is a TeX distribution, not a package manager itself (tlmgr is).
+- pkcon (suggested: race) — pkcon is a PackageKit client binary; name PackageKit instead.
+- Dependabot (suggested: leak) — Dependabot is an update bot, not a package manager.
+- ProGet (suggested: race) — ProGet is a package repository server/registry, not a manager.
+- App Store (suggested: leak) — App stores are explicitly out of scope.
+- choosenim (suggested: race) — choosenim is a Nim version manager; out of scope.
+- go get (suggested: race) — go get is a subcommand; name would be Go modules.
+- vim-plug (suggested: race) — vim-plug is an editor plugin manager; explicitly out of scope.
+- Yarn / npm (suggested: off-by-one) — Combined 'Yarn / npm' pair of two separate managers, not one answer; name each separately.

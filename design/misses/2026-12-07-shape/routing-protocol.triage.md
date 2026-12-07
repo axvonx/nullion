@@ -1,0 +1,95 @@
+# Missed-guess triage: routing-protocol.md (2026-12-07)
+
+## routing-protocol · Name a routing protocol
+
+- AMRoute (×1): **to the Inbox** as AMRoute (race): AMRoute is a real ad hoc multicast routing protocol for mobile mesh networks.
+- Ad hoc protocols implementations (×1): not an answer: This is a generic phrase for a category, not a named protocol.
+- Babel RFC 6126 (×1): the model's name 'Babel' is already in the bank: Babel is a real distance-vector routing protocol specified in RFC 6126.
+- Cisco protocols (×1): not an answer: This refers to a vendor's set of protocols, not one named protocol.
+- Dynamic routing (×1): not an answer: This is a general category of routing, not a named protocol.
+- EN.Wikipedia:Ad_hoc_protocol_list (×1): not an answer: This is a Wikipedia page title, not a protocol.
+- Fuzzy routing (×1): not an answer: This is a technique built on fuzzy logic, not a named routing protocol.
+- GNU Zebra (×1): not an answer: Zebra is a routing software suite that implements protocols, not a protocol itself.
+- GeoGRID (×1): **to the Inbox** as GeoGRID (race): GeoGRID is a real geographic routing protocol for mobile ad hoc networks.
+- GeoTORA (×1): **to the Inbox** as GeoTORA (heisenbug): GeoTORA is a real geographic variant of the TORA routing protocol for ad hoc networks.
+- IP networks (×1): not an answer: This names a class of networks, not a routing protocol.
+- Internet (×1): not an answer: The Internet is a network, not a routing protocol.
+- OpenBGPD (×1): not an answer: OpenBGPD is a BGP daemon implementation, not a protocol itself.
+- OpenOSPFD (×1): not an answer: OpenOSPFD is an OSPF daemon implementation, not a protocol itself.
+- Original Edit History (×1): not an answer: This is page UI text, not a protocol.
+- RFC 3561 (×1): the model's name 'AODV' is already in the bank: RFC 3561 specifies AODV, a real on-demand ad hoc routing protocol.
+- RFC 3626 (×1): the model's name 'OLSR' is already in the bank: RFC 3626 specifies OLSR, a real proactive link-state protocol for mobile ad hoc networks.
+- RFC 4728 (×1): the model's name 'DSR' is already in the bank: RFC 4728 specifies the Dynamic Source Routing protocol for ad hoc networks.
+- RFC 6126 (×1): the model's name 'Babel' is already in the bank: RFC 6126 specifies the Babel routing protocol.
+- RFC 7181 (×1): the model's name 'OLSRv2' is already in the bank: RFC 7181 specifies OLSR version 2, a real link-state routing protocol.
+- Read more (×1): not an answer: This is page link text, not a protocol.
+- Route poisoning (×1): not an answer: This is a loop-prevention technique, not a routing protocol.
+- Special-purpose (×1): not an answer: This is a generic adjective, not a routing protocol.
+- Static routing (×1): not an answer: Static routing uses manually configured routes and exchanges no routing information.
+- Terminode Routing (×1): **to the Inbox** as Terminode Routing (heisenbug): Terminode Routing is a real routing scheme developed in the Terminodes project for mobile ad hoc networks.
+- Vendor-driven (×1): not an answer: A vague adjective, not a named routing protocol.
+- autonomous systems (×1): not an answer: A network concept, not a routing protocol.
+- computer network (×1): not an answer: A general network concept, not a routing protocol.
+- data packets (×1): not an answer: Units of data carried by networks, not a routing protocol.
+- distance-vector routing protocols (×1): not an answer: A category of protocols, not a single named instance.
+- fault tolerance (×1): not an answer: A general design property, not a routing protocol.
+- high availability (×1): not an answer: A general design property, not a routing protocol.
+- http://citeseer.ist.psu.edu/ (×1): not an answer: A URL to a website, which is page text rather than a protocol name.
+- http://dart.cs.ucr.edu (×1): not an answer: A URL to a website, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-grace-manet-mmrp-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-amris-spec-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-cbrp-spec-01 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-cedar-spec-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-ddm-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-dsrflow-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-fsr-03 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-imep-spec-01 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-maodv-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-odmrp-04 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-simple-mbcast-01 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-star-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-ietf-manet-tora-spec-04 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-jeong-manet-maodv6-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-oneill-li-hsr-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-talpade-manet-amroute-00 (×1): not an answer: A URL to an IETF draft, which is page text rather than a protocol name.
+- http://tools.ietf.org/html/draft-tschudin-manet-lunar-00 (×1): not an answer: A URL to a draft, not a protocol name; it points to LUNAR but is not itself the name.
+- http://tools.ietf.org/html/draft-yi-manet-odmrp-00 (×1): not an answer: A URL to a draft, not a protocol name.
+- http://tools.ietf.org/html/rfc3561 (×1): not an answer: A URL to an RFC, not a protocol name; it points to AODV but is not the name.
+- http://tools.ietf.org/html/rfc3626 (×1): not an answer: A URL to an RFC, not a protocol name; it points to OLSR but is not the name.
+- http://tools.ietf.org/html/rfc3684 (×1): not an answer: A URL to an RFC, not a protocol name.
+- http://tools.ietf.org/html/rfc4728 (×1): not an answer: A URL to an RFC, not a protocol name; it points to DSR but is not the name.
+- http://web.archive.org (×1): not an answer: A website URL, not a protocol name.
+- http://www.adhoc-nets.de (×1): not an answer: A website URL, not a protocol name.
+- http://www.cs.pdx.edu/singh/ftp/pamas.ps.gz (×1): not an answer: A URL to a compressed paper; PAMAS is a power-aware MAC protocol, not a routing protocol, and the guess is not the name.
+- http://www.cs.ucla.edu/NRL/wireless/PAPER/jsac99.ps.gz (×1): not an answer: A URL to a compressed paper, not a protocol name.
+- http://www.cs.ucla.edu/NRL/wireless/PAPER/odmrp-wcnc99.ps.gz (×1): not an answer: A URL to a compressed paper, not a protocol name.
+- http://www.cs.ucla.edu/NRL/wireless/PAPER/wsu-gc99.ps.gz (×1): not an answer: A URL to a compressed paper, not a protocol name.
+- http://www.cs.umd.edu/projects/mcml/papers/pcm97.ps (×1): not an answer: A URL to a PostScript paper, not a protocol name.
+- http://www.docs.uu.se/selnet/lunar/ (×1): not an answer: A URL to a project page, not a protocol name.
+- http://www.eurecom.fr/~nikaeinn/ddr.ps (×1): not an answer: A URL to a PostScript file, not a protocol name.
+- http://www.eurecom.fr/~nikaeinn/harp.ps (×1): not an answer: A URL to a PostScript file, not a protocol name.
+- http://www.geocities.com/ray_gng/bsr.pdf (×1): not an answer: A URL to a PDF, not a protocol name.
+- http://www.geocities.com/ray_gng/gd.pdf (×1): not an answer: A URL to a PDF, not a protocol name.
+- http://www.icr.a-star.edu.sg/~cwcpub/zfiles/fqmm.pdf (×1): not an answer: A URL to a PDF, not a protocol name.
+- http://www.ieee-infocom.org/2003/papers/07_02.PDF (×1): not an answer: A URL to a conference paper, not a protocol name.
+- http://www.ietf.org (×1): not an answer: A website URL, not a protocol name.
+- http://www.ir.bbn.com/documents/techmemos/TM1301.pdf (×1): not an answer: A URL to a PDF, not a protocol name.
+- http://www.mitre.org/work/tech_transfer/mobilemesh/ (×1): not an answer: A URL to a project page, not a protocol name.
+- internet layer (×1): not an answer: This is a TCP/IP layer, not a named routing protocol.
+- link-state routing protocols (×1): not an answer: This is a category of protocols, not a single named protocol.
+- mobile ad hoc network (×1): not an answer: A MANET is a type of network, not a named routing protocol.
+- mobile ad-hoc network (×1): not an answer: A MANET is a type of network, not a named routing protocol.
+- multicast (×1): not an answer: Multicast is a traffic delivery mode, not a named protocol.
+- network layer (×1): not an answer: The network layer is an OSI layer, not a protocol.
+- nodes (×1): not an answer: Nodes are the devices in a network, not a protocol.
+- packets (×1): not an answer: Packets are data units, not a protocol.
+- path-vector routing protocol (×1): not an answer: This is a generic class description; the named instance would be BGP.
+- protocol (×1): not an answer: This is a generic term with no specific named protocol.
+- route (×1): not an answer: A route is a path entry, not a named protocol.
+- routers (×1): not an answer: Routers are devices, not a protocol.
+- routing convergence (×1): not an answer: Convergence is a property of routing, not a named protocol.
+- routing domain (×1): not an answer: A routing domain is a concept, not a named protocol.
+- scalability (×1): not an answer: Scalability is a property, not a protocol.
+- technical standards documents (×1): not an answer: This describes documents, not a named protocol.
+- topology (×1): not an answer: Topology is a network structure, not a protocol.
+- topology of the network (×1): not an answer: This describes network structure, not a named protocol.

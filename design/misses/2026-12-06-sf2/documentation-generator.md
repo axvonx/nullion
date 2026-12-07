@@ -1,0 +1,329 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## documentation-generator · Name a documentation generator
+- AFFiNE · ×1
+- API Blueprint · ×1
+- API Console · ×1
+- API Evangelist · ×1
+- API Flow · ×1
+- API Guidelines · ×1
+- API Metrics · ×1
+- API Sprout · ×1
+- API Stylebook · ×1
+- API-University · ×1
+- APIGateway · ×1
+- APITree · ×1
+- APImetrics · ×1
+- APSL · ×1
+- About · ×1
+- Accessibility · ×1
+- Actions · ×1
+- Activity · ×1
+- Advisories · ×1
+- All Features · ×1
+- All services · ×1
+- Animockup · ×1
+- ApiDoc · ×1
+- Apiary · ×1
+- Apicurio Studio · ×1
+- Apidog · ×1
+- Apigee · ×1
+- Apple Inc · ×1
+- Archives · ×1
+- Artistic · ×1
+- AsciiDoc · ×1
+- Asciidoctor · ×1
+- AsyncAPI · ×1
+- Awesome · ×1
+- Awesome README · ×1
+- Beautiful Docs · ×1
+- Biel.ai · ×1
+- Blog · ×1
+- Books · ×1
+- Branches · ×1
+- C# Docfx · ×1
+- C4 model · ×1
+- C4-Builder · ×1
+- C4-PlantUML · ×1
+- C4Sharp · ×1
+- CC0-1.0 license · ×1
+- CHM · ×1
+- CONTRIBUTING.md · ×1
+- CWEB · ×1
+- Call graph · ×1
+- CasePolice · ×1
+- Certifications · ×1
+- Cflow · ×1
+- Chakram · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Hike · ×1
+- CodeAlmanac · ×1
+- CodeDoc AI · ×1
+- Commercial · ×1
+- Commits · ×1
+- Communities · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Confluence · ×1
+- Contact · ×1
+- Contributing · ×1
+- Courses · ×1
+- DapperDox · ×1
+- Dashboards · ×1
+- DeepDocs · ×1
+- Dependabot · ×1
+- DevDocs · ×1
+- Diagramming · ×1
+- Diff · ×1
+- Digest · ×1
+- Discussions · ×1
+- DocBook · ×1
+- DocOps · ×1
+- DocOps Lab · ×1
+- Docbox · ×1
+- Docker · ×1
+- Docmost · ×1
+- Docs · ×1
+- Docs as Code · ×1
+- Docs.rs · ×1
+- Docstring AI · ×1
+- Doctave · ×1
+- Documentation · ×1
+- Documize · ×1
+- Docus · ×1
+- Docz · ×1
+- DokuWiki · ×1
+- Dredd · ×1
+- Driver.js · ×1
+- EPUB · ×1
+- ESDoc · ×1
+- EUPL · ×1
+- Ecosyste.ms · ×1
+- Elements · ×1
+- Enterprises · ×1
+- Example · ×1
+- Examples · ×1
+- Excalidraw · ×1
+- Explanation · ×1
+- Federated Wiki · ×1
+- Fern · ×1
+- Flameshot · ×1
+- Formats · ×1
+- Funds · ×1
+- Gatsby · ×1
+- General Tools · ×1
+- Generator name · ×1
+- GitBook · ×1
+- GitBook AI · ×1
+- GitHub · ×1
+- GitHub Pages · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitHub Wiki · ×1
+- Glow · ×1
+- Go Doc Comments · ×1
+- Goa Design · ×1
+- Gollum · ×1
+- Government · ×1
+- GraphDoc · ×1
+- GraphQL · ×1
+- GraphQLDocs · ×1
+- Guidelines · ×1
+- HAL Examples · ×1
+- HTML · ×1
+- HTTPie · ×1
+- Healthcare · ×1
+- Heroku · ×1
+- Hexo · ×1
+- Hoppscotch · ×1
+- How-to guides · ×1
+- How-to template · ×1
+- Hugo · ×1
+- Insights · ×1
+- Insomnia · ×1
+- Integrations · ×1
+- Issues · ×1
+- JDiff · ×1
+- JSON Schema · ×1
+- JSON Server · ×1
+- Jamdesk · ×1
+- JavaScript 9 · ×1
+- Jeff Atwood · ×1
+- Jekyll · ×1
+- Kap · ×1
+- Kapa.ai · ×1
+- Karate · ×1
+- KindPng · ×1
+- Knowledge Base · ×1
+- Kong · ×1
+- Kotlin Dokka · ×1
+- LGPL · ×1
+- LaTeX · ×1
+- LanguageTool · ×1
+- Larry Wall · ×1
+- License Parser · ×1
+- Localization · ×1
+- Log4brains · ×1
+- Logseq · ×1
+- LucidChart · ×1
+- Lucidchart · ×1
+- LucyBot · ×1
+- Lychee · ×1
+- MIT · ×1
+- Magidoc · ×1
+- Mammoth · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- MarkText · ×1
+- Markdoc · ×1
+- Markdown · ×1
+- Markdown 1 · ×1
+- Markdown-it · ×1
+- MediaWiki · ×1
+- Mermaid · ×1
+- Microsoft · ×1
+- Mock Servers 4 · ×1
+- MockServer · ×1
+- Mockoon · ×1
+- Moesif · ×1
+- More Topics · ×1
+- MrDoc · ×1
+- Ms-PL · ×1
+- MscGen · ×1
+- Multimedia · ×1
+- Mustache 1 · ×1
+- NERD Commenter · ×1
+- NSwag · ×1
+- Name · ×1
+- Netlify · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Notula · ×1
+- OmniGraffle · ×1
+- Open Collective · ×1
+- OpenAPI · ×1
+- OpenAPI Map · ×1
+- OpenRPC · ×1
+- Other Types · ×1
+- PDF · ×1
+- Pa11y · ×1
+- Packages · ×1
+- Pact · ×1
+- Pandoc · ×1
+- Papers · ×1
+- Partners · ×1
+- Petstore Kafka · ×1
+- PlantUML · ×1
+- PostScript · ×1
+- Postman · ×1
+- Pricing · ×1
+- Prism · ×1
+- Privacy · ×1
+- Pull requests 3 · ×1
+- Python · ×1
+- QuickType · ×1
+- RAML to HTML · ×1
+- README template · ×1
+- README.md · ×1
+- README_zh.md · ×1
+- REST-Assured · ×1
+- RTF · ×1
+- Raml2Html · ×1
+- RapiDoc · ×1
+- RapidAPI · ×1
+- Read the Docs · ×1
+- ReadMe · ×1
+- ReadTheDocs · ×1
+- Readme · ×1
+- Readme AI · ×1
+- Redocly · ×1
+- Reload · ×1
+- Remarkable · ×1
+- Repositories · ×1
+- Resource center · ×1
+- Resources 15 · ×1
+- Ruby · ×1
+- Rust Rustdoc · ×1
+- SBOM Parser · ×1
+- SQL SchemaSpy · ×1
+- SYDI · ×1
+- Sabledocs · ×1
+- SchemaSpy · ×1
+- ScreenToGif · ×1
+- Screenity · ×1
+- Seafile · ×1
+- Security · ×1
+- Series · ×1
+- Shepherd · ×1
+- Simon Marlow · ×1
+- Site Builder · ×1
+- Skip to content · ×1
+- Slidev · ×1
+- SoapUI · ×1
+- Sourcey · ×1
+- Speccy · ×1
+- SpectaQL · ×1
+- Spectaql · ×1
+- Sponsors · ×1
+- Star 194 · ×1
+- Starlight · ×1
+- Startups · ×1
+- Status · ×1
+- Stoplight · ×1
+- Storybook · ×1
+- Structurizr · ×1
+- Style Guides · ×1
+- Summary · ×1
+- Support · ×1
+- Surge · ×1
+- Swag · ×1
+- Swagger Blog · ×1
+- Swagger Codegen · ×1
+- Swiftdoc · ×1
+- Swimm document · ×1
+- TSDoc · ×1
+- Tags · ×1
+- TeXtidote · ×1
+- Tenacity · ×1
+- Terminalizer · ×1
+- Terms · ×1
+- Timeline · ×1
+- TomDoc for Ruby · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trilium Notes · ×1
+- Trupeer · ×1
+- Trust Center · ×1
+- Tutorial · ×1
+- Tyk · ×1
+- TypeScript 4 · ×1
+- Understand · ×1
+- Unlicense · ×1
+- Unsplash · ×1
+- Vercel · ×1
+- View all files · ×1
+- VimWiki · ×1
+- Visual Expert · ×1
+- VuePress · ×1
+- Web · ×1
+- WebAIM · ×1
+- What is DocOps · ×1
+- Why GitHub · ×1
+- Wiki Builder · ×1
+- Wiki Pilot · ×1
+- Wiki.js · ×1
+- WireMock · ×1
+- World Music API · ×1
+- Write the Docs · ×1
+- XML · ×1
+- Zeal · ×1
+- docToolchain · ×1
+- drf-yasg · ×1
+- ecosyste.ms · ×1
+- fpdoc · ×1
+- gRPC · ×1
+- iScribby · ×1
+- mkd · ×1
+- perldoc · ×1

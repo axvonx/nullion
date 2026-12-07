@@ -7,8 +7,7 @@
      "name": "Kevin Mitnick",
      "aliases": [
       "Mitnick",
-      "Condor",
-      "Kevin David Mitnick"
+      "Condor"
      ],
      "depth": "off-by-one"
     },
@@ -45,6 +44,14 @@
      "depth": "npe"
     },
     {
+     "name": "Jonathan James",
+     "aliases": [
+      "James",
+      "c0mrade"
+     ],
+     "depth": "npe"
+    },
+    {
      "name": "Albert Gonzalez",
      "aliases": [
       "Gonzalez",
@@ -53,10 +60,10 @@
      "depth": "mid"
     },
     {
-     "name": "Jonathan James",
+     "name": "Michael Calce",
      "aliases": [
-      "c0mrade",
-      "James"
+      "Mafiaboy",
+      "Calce"
      ],
      "depth": "mid"
     },
@@ -68,44 +75,6 @@
      "depth": "mid"
     },
     {
-     "name": "Markus Hess",
-     "aliases": [
-      "Hess"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Mafiaboy",
-     "aliases": [
-      "Michael Calce",
-      "Calce"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Kevin Lee Poulsen",
-     "aliases": [
-      "Kevin L. Poulsen"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Max Butler",
-     "aliases": [
-      "Max Vision",
-      "Max Ray Butler",
-      "Iceman"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Julian Assange hacking",
-     "aliases": [
-      "Mendax"
-     ],
-     "depth": "deep"
-    },
-    {
      "name": "Tsutomu Shimomura",
      "aliases": [
       "Shimomura"
@@ -113,53 +82,50 @@
      "depth": "mid"
     },
     {
-     "name": "Ehud Tenenbaum",
+     "name": "Marcus Hutchins",
      "aliases": [
-      "The Analyzer",
-      "Tenenbaum"
+      "MalwareTech",
+      "Hutchins"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Mark Abene",
+     "aliases": [
+      "Phiber Optik",
+      "Abene"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hector Monsegur",
+     "aliases": [
+      "Sabu",
+      "Monsegur"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Markus Hess",
+     "aliases": [
+      "Hess"
      ],
      "depth": "deep"
     },
     {
-     "name": "Jeanson James Ancheta",
+     "name": "Max Butler",
      "aliases": [
-      "Ancheta"
+      "Max Ray Vision",
+      "Iceman",
+      "Butler"
      ],
      "depth": "deep"
     },
     {
      "name": "Raphael Gray",
      "aliases": [
-      "Curador"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Kevin Mitnick's associate Lewis De Payne",
-     "aliases": [
-      "Lewis De Payne",
-      "Roscoe"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Ian Murphy",
-     "aliases": [
-      "Captain Zap"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Robert Schifreen",
-     "aliases": [
-      "Schifreen"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Steve Gold",
-     "aliases": [
-      "Gold"
+      "Curador",
+      "Gray"
      ],
      "depth": "deep"
     },
@@ -180,32 +146,55 @@
      "depth": "deep"
     },
     {
-     "name": "Nahshon Even-Chaim",
+     "name": "Loyd Blankenship",
      "aliases": [
-      "Phoenix",
-      "Even-Chaim"
+      "The Mentor",
+      "Blankenship"
      ],
      "depth": "deep"
     },
     {
-     "name": "Dmitry Sklyarov",
+     "name": "Ehud Tenenbaum",
      "aliases": [
-      "Sklyarov"
+      "The Analyzer",
+      "Tenenbaum"
      ],
      "depth": "deep"
     },
     {
-     "name": "Jeremy Hammond",
+     "name": "Ian Murphy",
      "aliases": [
-      "Hammond",
-      "sup_g"
+      "Captain Zap"
      ],
-     "depth": "mid"
+     "depth": "deep"
     },
     {
-     "name": "Gary Bowser",
+     "name": "Lauri Love",
      "aliases": [
-      "Bowser"
+      "Love"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Paige Thompson",
+     "aliases": [
+      "erratic",
+      "Thompson"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alexsey Belan",
+     "aliases": [
+      "Belan"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Evgeniy Bogachev",
+     "aliases": [
+      "Bogachev",
+      "Slavik"
      ],
      "depth": "deep"
     }
@@ -213,18 +202,18 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Computer criminals",
-     "why": "intruders and convicted hackers"
+     "ref": "Category:Hackers",
+     "why": "main hacker biographies"
     },
     {
      "kind": "wiki",
-     "ref": "Category:American computer criminals",
+     "ref": "Category:American hackers",
      "why": "US intruders"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Black hat hackers",
-     "why": "black-hat intruders"
+     "ref": "Category:People convicted of cybercrime",
+     "why": "convicted intruders"
     }
    ]
   },
@@ -236,17 +225,15 @@
      "aliases": [
       "Captain Crunch",
       "Cap'n Crunch",
-      "Draper",
-      "Captain Crunch Draper"
+      "Draper"
      ],
      "depth": "npe"
     },
     {
      "name": "Steve Wozniak",
      "aliases": [
-      "Woz",
       "Wozniak",
-      "Berkeley Blitz"
+      "Woz"
      ],
      "depth": "npe"
     },
@@ -254,45 +241,9 @@
      "name": "Joybubbles",
      "aliases": [
       "Joe Engressia",
-      "Engressia",
-      "Joybubbles Engressia"
+      "Engressia"
      ],
      "depth": "mid"
-    },
-    {
-     "name": "Steve Jobs",
-     "aliases": [
-      "Jobs"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Captain Crunch",
-     "aliases": [
-      "Cap'n Crunch"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Mark Bernay",
-     "aliases": [
-      "Bernay"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Bill Acker",
-     "aliases": [
-      "Acker"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Ron Rosenbaum",
-     "aliases": [
-      "Rosenbaum"
-     ],
-     "depth": "deep"
     },
     {
      "name": "Evan Doorbell",
@@ -302,46 +253,32 @@
      "depth": "deep"
     },
     {
-     "name": "Cheshire Catalyst",
+     "name": "Richard Cheshire",
      "aliases": [
-      "Richard Cheshire"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Lee Felsenstein",
-     "aliases": [
-      "Felsenstein"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Phiber Optik",
-     "aliases": [
-      "Mark Abene",
-      "Abene"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Kevin Mitnick phreaking",
-     "aliases": [
-      "Mitnick phreak"
+      "Cheshire Catalyst"
      ],
      "depth": "deep"
     },
     {
      "name": "Susan Thunder",
      "aliases": [
-      "Susan Headley",
-      "Headley"
+      "Susan Headley"
      ],
      "depth": "deep"
     },
     {
-     "name": "Karl Koscher",
+     "name": "Bill Landreth",
      "aliases": [
-      "Koscher"
+      "Landreth",
+      "The Cracker"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lewis De Payne",
+     "aliases": [
+      "De Payne",
+      "Roscoe"
      ],
      "depth": "deep"
     }
@@ -350,12 +287,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Phreaking",
-     "why": "phone phreaking people and topics"
+     "why": "phreaking topic and people"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Phreaks",
-     "why": "phreakers"
+     "ref": "Category:Hackers",
+     "why": "includes phreakers"
     }
    ]
   },
@@ -365,20 +302,26 @@
     {
      "name": "George Hotz",
      "aliases": [
-      "geohot",
       "Hotz",
-      "George Francis Hotz"
+      "geohot"
      ],
      "depth": "npe"
     },
     {
      "name": "Jon Lech Johansen",
      "aliases": [
-      "DVD Jon",
       "Johansen",
-      "DeCSS Johansen"
+      "DVD Jon"
      ],
-     "depth": "npe"
+     "depth": "mid"
+    },
+    {
+     "name": "Hector Martin",
+     "aliases": [
+      "marcan",
+      "Martin"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Jay Freeman",
@@ -389,37 +332,40 @@
      "depth": "mid"
     },
     {
-     "name": "Marcan",
+     "name": "Andrew Huang",
      "aliases": [
-      "Hector Martin",
-      "Hector Martin Marcan"
+      "bunnie",
+      "Bunnie Huang"
      ],
      "depth": "mid"
     },
     {
-     "name": "Comex",
+     "name": "Dmitry Sklyarov",
      "aliases": [
-      "Nicholas Allegra",
+      "Sklyarov"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nicholas Allegra",
+     "aliases": [
+      "comex",
       "Allegra"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "Fail0verflow",
-     "aliases": [],
      "depth": "deep"
     },
     {
-     "name": "Gary Bowser",
+     "name": "Yifan Lu",
      "aliases": [
-      "Bowser"
+      "Lu"
      ],
      "depth": "deep"
     },
     {
-     "name": "Ryan Petrich",
+     "name": "Cyril Cattiaux",
      "aliases": [
-      "Petrich"
+      "pod2g",
+      "Cattiaux"
      ],
      "depth": "deep"
     },
@@ -432,68 +378,9 @@
      "depth": "deep"
     },
     {
-     "name": "Stefan Esser",
+     "name": "Michael Steil",
      "aliases": [
-      "i0n1c",
-      "Esser"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Dmitry Sklyarov",
-     "aliases": [
-      "Sklyarov"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Andrew Huang",
-     "aliases": [
-      "bunnie",
-      "bunnie Huang"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Joe Grand",
-     "aliases": [
-      "Kingpin",
-      "Grand"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Chris Wade",
-     "aliases": [
-      "Wade"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Pwn20wnd",
-     "aliases": [
-      "Pwn20wnd Jailbreak"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Nicholas Allegra",
-     "aliases": [
-      "comex"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Sven Peter",
-     "aliases": [
-      "Peter"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Sergey Bratus",
-     "aliases": [
-      "Bratus"
+      "Steil"
      ],
      "depth": "deep"
     }
@@ -501,13 +388,13 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:IOS jailbreaking",
-     "why": "jailbreak topics and people"
+     "ref": "Category:Hackers",
+     "why": "broad hacker list covers device hackers"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Video game hackers",
-     "why": "console and game hackers"
+     "ref": "Category:German hackers",
+     "why": "German hackers incl. device hackers"
     }
    ]
   },
@@ -539,15 +426,7 @@
      "name": "Ken Thompson",
      "aliases": [
       "Thompson",
-      "Kenneth Thompson"
-     ],
-     "depth": "npe"
-    },
-    {
-     "name": "Aleph One",
-     "aliases": [
-      "Elias Levy",
-      "Levy"
+      "Trusting Trust"
      ],
      "depth": "mid"
     },
@@ -566,10 +445,17 @@
      "depth": "mid"
     },
     {
-     "name": "Mudge",
+     "name": "Joanna Rutkowska",
      "aliases": [
-      "Peiter Zatko",
-      "Zatko"
+      "Rutkowska"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Samy Kamkar",
+     "aliases": [
+      "Kamkar",
+      "Samy"
      ],
      "depth": "mid"
     },
@@ -582,67 +468,42 @@
      "depth": "mid"
     },
     {
-     "name": "Theo de Raadt",
+     "name": "Peiter Zatko",
      "aliases": [
-      "de Raadt"
+      "Mudge",
+      "Zatko"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Moxie Marlinspike",
+     "aliases": [
+      "Marlinspike",
+      "Matthew Rosenfeld"
      ],
      "depth": "deep"
     },
     {
-     "name": "Halvar Flake",
+     "name": "Elias Levy",
      "aliases": [
-      "Thomas Dullien",
+      "Aleph One",
+      "Aleph1"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alexander Peslyak",
+     "aliases": [
+      "Solar Designer",
+      "Peslyak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Thomas Dullien",
+     "aliases": [
+      "Halvar Flake",
       "Dullien"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Joanna Rutkowska",
-     "aliases": [
-      "Rutkowska"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Alex Stamos",
-     "aliases": [
-      "Stamos"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Bruce Schneier",
-     "aliases": [
-      "Schneier"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Samy Kamkar",
-     "aliases": [
-      "Kamkar",
-      "samy"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Jann Horn",
-     "aliases": [
-      "Horn"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Daniel Gruss",
-     "aliases": [
-      "Gruss"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Yuval Yarom",
-     "aliases": [
-      "Yarom"
      ],
      "depth": "deep"
     },
@@ -654,26 +515,16 @@
      "depth": "deep"
     },
     {
-     "name": "Moxie Marlinspike",
+     "name": "Mathy Vanhoef",
      "aliases": [
-      "Marlinspike",
-      "Matthew Rosenfeld"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Jeff Moss",
-     "aliases": [
-      "Dark Tangent",
-      "Moss"
+      "Vanhoef"
      ],
      "depth": "deep"
     },
     {
-     "name": "Solar Designer",
+     "name": "Ralph Langner",
      "aliases": [
-      "Alexander Peslyak",
-      "Peslyak"
+      "Langner"
      ],
      "depth": "deep"
     },
@@ -685,6 +536,13 @@
      "depth": "deep"
     },
     {
+     "name": "Georgia Weidman",
+     "aliases": [
+      "Weidman"
+     ],
+     "depth": "deep"
+    },
+    {
      "name": "Mark Dowd",
      "aliases": [
       "Dowd"
@@ -692,86 +550,9 @@
      "depth": "deep"
     },
     {
-     "name": "Rafal Wojtczuk",
+     "name": "Jann Horn",
      "aliases": [
-      "Wojtczuk"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Georgi Guninski",
-     "aliases": [
-      "Guninski"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Nate Lawson",
-     "aliases": [
-      "Lawson"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Itzik Kotler",
-     "aliases": [
-      "Kotler"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Meredith Patterson",
-     "aliases": [
-      "Patterson"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Katie Moussouris",
-     "aliases": [
-      "Moussouris"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Ang Cui",
-     "aliases": [
-      "Cui"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Nitay Artenstein",
-     "aliases": [
-      "Artenstein"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Ian Beer",
-     "aliases": [
-      "Beer"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Natalie Silvanovich",
-     "aliases": [
-      "Silvanovich"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Mathy Vanhoef",
-     "aliases": [
-      "Vanhoef"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Brian Krebs",
-     "aliases": [
-      "Krebs"
+      "Horn"
      ],
      "depth": "deep"
     }
@@ -779,18 +560,13 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Computer security specialists",
+     "ref": "Category:Ethical hackers",
      "why": "security researchers"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Computer security people",
-     "why": "security people incl. exploit researchers"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:White hat hackers",
-     "why": "ethical hackers"
+     "ref": "Category:Computer security specialists",
+     "why": "researchers and practitioners"
     }
    ]
   },
@@ -800,8 +576,7 @@
     {
      "name": "Edward Snowden",
      "aliases": [
-      "Snowden",
-      "Ed Snowden"
+      "Snowden"
      ],
      "depth": "off-by-one"
     },
@@ -835,45 +610,41 @@
      "depth": "mid"
     },
     {
-     "name": "Daniel Ellsberg",
+     "name": "Jacob Appelbaum",
      "aliases": [
-      "Ellsberg"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Jeremy Hammond",
-     "aliases": [
-      "Hammond"
+      "Appelbaum",
+      "ioerror"
      ],
      "depth": "mid"
     },
     {
-     "name": "Peter Zatko",
+     "name": "Jack Teixeira",
      "aliases": [
-      "Zatko",
-      "Mudge"
+      "Teixeira"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Jeremy Hammond",
+     "aliases": [
+      "Hammond",
+      "sup_g"
      ],
      "depth": "deep"
     },
     {
-     "name": "Hervé Falciani",
+     "name": "Daniel Domscheit-Berg",
      "aliases": [
-      "Falciani"
+      "Domscheit-Berg",
+      "Daniel Berg"
      ],
      "depth": "deep"
     },
     {
-     "name": "Christopher Wylie",
+     "name": "Gottfrid Svartholm",
      "aliases": [
-      "Wylie"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Frances Haugen",
-     "aliases": [
-      "Haugen"
+      "Svartholm",
+      "anakata"
      ],
      "depth": "deep"
     },
@@ -885,95 +656,33 @@
      "depth": "deep"
     },
     {
-     "name": "Sarah Harrison",
-     "aliases": [
-      "Harrison"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Daniel Domscheit-Berg",
-     "aliases": [
-      "Domscheit-Berg"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Jacob Appelbaum",
-     "aliases": [
-      "Appelbaum",
-      "ioerror"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Mark Klein",
-     "aliases": [
-      "Klein"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Thomas Drake",
-     "aliases": [
-      "Drake"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "William Binney",
-     "aliases": [
-      "Binney"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Jack Teixeira",
-     "aliases": [
-      "Teixeira"
-     ],
-     "depth": "deep"
-    },
-    {
      "name": "Harold Martin",
      "aliases": [
-      "Hal Martin"
+      "Harold T. Martin"
      ],
      "depth": "deep"
     },
     {
-     "name": "Rui Pinto",
+     "name": "Marcel Lehel Lazar",
      "aliases": [
-      "Pinto"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Guccifer",
-     "aliases": [
-      "Marcel Lazar Lehel",
+      "Guccifer",
       "Lazar"
      ],
      "depth": "deep"
     },
     {
-     "name": "Phineas Fisher",
+     "name": "Hervé Falciani",
      "aliases": [
-      "Phineas",
-      "Fisher"
+      "Falciani",
+      "Herve Falciani"
      ],
      "depth": "deep"
     },
     {
-     "name": "Daniel Ellsberg",
+     "name": "Terry Albury",
      "aliases": [
-      "Ellsberg"
+      "Albury"
      ],
-     "depth": "deep"
-    },
-    {
-     "name": "Wikileaks founder Julian Assange",
-     "aliases": [],
      "depth": "deep"
     }
    ],
@@ -981,17 +690,17 @@
     {
      "kind": "wiki",
      "ref": "Category:People associated with WikiLeaks",
-     "why": "WikiLeaks-related people"
-    },
-    {
-     "kind": "wiki",
-     "ref": "Category:American whistleblowers",
-     "why": "US leakers and whistleblowers"
+     "why": "WikiLeaks-linked people"
     },
     {
      "kind": "wiki",
      "ref": "Category:People convicted under the Espionage Act of 1917",
-     "why": "convicted leakers"
+     "why": "Espionage Act leakers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:American whistleblowers",
+     "why": "US whistleblowers"
     }
    ]
   }

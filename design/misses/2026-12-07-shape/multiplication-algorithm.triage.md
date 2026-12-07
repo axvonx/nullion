@@ -1,0 +1,319 @@
+# Missed-guess triage: multiplication-algorithm.md (2026-12-07)
+
+## multiplication-algorithm · Name a multiplication algorithm
+
+- 10.1016/j.parco.2008.10.002 (×1): not an answer: A DOI string, not a named algorithm.
+- 10.1038/s41586-022-05172-4 (×1): not an answer: A DOI for the AlphaTensor paper, a citation rather than a named algorithm.
+- 2022Natur.610...47F (×1): not an answer: An ADS bibcode for the AlphaTensor paper, a citation rather than a named algorithm.
+- AKS (×1): not an answer: AKS names a primality test and a sorting network, not a multiplication algorithm.
+- APR (×1): **to the Inbox** (judge unsure) as APR (heisenbug): I do not recognise this as a named multiplication algorithm, so it needs review.
+- ATLAS (×1): not an answer: Automatically Tuned Linear Algebra Software is a library, not an algorithm.
+- Abelian groups (×1): not an answer: An algebraic structure, not a multiplication algorithm.
+- Addition (×1): not an answer: Addition is not a multiplication algorithm.
+- Advanced Matrix Extensions (×1): not an answer: Intel AMX is a hardware instruction set extension, not an algorithm.
+- Algorithm (×1): not an answer: A generic word, not a named algorithm.
+- AlphaEvolve (×1): not an answer: A DeepMind coding-agent system, not a multiplication algorithm itself.
+- Ambainis (×1): not an answer: A researcher's surname, not an algorithm.
+- BLAS (×1): not an answer: BLAS is an interface specification for linear algebra routines, not a multiplication algorithm.
+- Balázs Szegedy (×1): not an answer: A person's name, not an algorithm.
+- Basic Linear Algebra Subprograms (×1): not an answer: The expansion of BLAS, an interface specification rather than an algorithm.
+- Bibcode (×1): not an answer: A bibliographic identifier format, not an algorithm.
+- Binary (×1): not an answer: Too generic to name a specific multiplication algorithm.
+- Brent (×1): not an answer: A surname; Brent's named algorithms are for root finding or addition, not multiplication.
+- CPU cache (×1): not an answer: A hardware component, not an algorithm.
+- CYK algorithm § Valiant's algorithm (×1): not an answer: Valiant's algorithm is a context-free parsing method that uses matrix multiplication, not a multiplication algorithm.
+- Cache-oblivious algorithm (×1): **to the Inbox** as Cache-oblivious matrix multiplication (race): Cache-oblivious matrix multiplication (Frigo et al.) is a named practical variant for multiplying matrices.
+- Cannon's algorithm (×1): **to the Inbox** as Cannon's algorithm (race): Cannon's algorithm is a named distributed matrix multiplication method.
+- Capovani (×1): not an answer: A surname of a co-author on border-rank work, not a named algorithm.
+- Chris Umans (×1): not an answer: A researcher's name, not an algorithm.
+- Cipolla (×1): not an answer: Cipolla's algorithm computes modular square roots, not products.
+- Computational complexity of mathematical operations (×1): not an answer: A topic of study, not a named multiplication algorithm.
+- Computational complexity of matrix multiplication (×1): not an answer: A topic of study, not a named multiplication algorithm.
+- Constant (×1): not an answer: Not an algorithm.
+- Coppersmith (×1): **to the Inbox** as Coppersmith-Winograd algorithm (race): Asymptotic matrix multiplication algorithm by Coppersmith and Winograd.
+- Deallocate T (×1): not an answer: Pseudocode fragment, not an algorithm name.
+- DeepMind (×1): not an answer: An organisation; its matrix multiplication work is AlphaTensor, which is not named here.
+- Determinant (×1): not an answer: A matrix quantity, not a multiplication algorithm.
+- Division (×1): not an answer: An arithmetic operation, not a multiplication algorithm.
+- Dixon's (×1): not an answer: Dixon's factorization method is for factoring integers, not multiplying them.
+- Don Coppersmith (×1): the model's name 'Coppersmith-Winograd algorithm' is **in the Inbox only: still rejected in play**: Don Coppersmith co-created the Coppersmith-Winograd matrix multiplication algorithm.
+- Dongarra (×1): not an answer: A person known for numerical linear algebra software, with no multiplication algorithm named after him.
+- Else (×1): not an answer: Pseudocode keyword, not an algorithm.
+- Enderun (×1): not an answer: A school name, not a multiplication algorithm.
+- Euler's (×1): not an answer: Euler's methods are for differential equations, not multiplication.
+- Euler's number (×1): not an answer: The mathematical constant e, not an algorithm.
+- FEE method (×1): **to the Inbox** (judge unsure) as FEE method (heisenbug): Not recognised as a named multiplication algorithm; needs review.
+- FFT (×1): the model's name 'FFT multiplication' is already in the bank: Multiplication via the fast Fourier transform, used for large integers and polynomials.
+- Factorial (×1): not an answer: A mathematical function, not a multiplication algorithm.
+- Fermat (×1): not an answer: A person's name with no multiplication algorithm attached.
+- Floating point (×1): not an answer: A number representation, not an algorithm.
+- For i from 1 to n (×1): not an answer: Loop pseudocode, not a named algorithm.
+- For k from 1 to m (×1): not an answer: Loop pseudocode, not a named algorithm.
+- Fork add (×1): not an answer: Not a named multiplication algorithm.
+- Fork multiply (×1): not an answer: Not a named multiplication algorithm.
+- Fourier (×1): **to the Inbox** (judge unsure) as Fourier (npe): Possibly shorthand for FFT multiplication, but the bare name is ambiguous; needs review.
+- Freivalds' algorithm (×1): not an answer: Freivalds' algorithm verifies a matrix product randomly and does not compute the product.
+- Function (×1): not an answer: A generic word, not a named multiplication algorithm.
+- Fürer's (×1): the model's name "Fürer's algorithm" is already in the bank: Fürer's 2007 algorithm is an asymptotically fast integer multiplication method.
+- Gamma function (×1): not an answer: A mathematical function, not a multiplication algorithm.
+- Gaussian elimination (×1): not an answer: A method for solving linear systems, not for multiplying.
+- Golden ratio (×1): not an answer: A mathematical constant, not an algorithm.
+- Hardware (×1): not an answer: Physical computer components, not an algorithm.
+- Henry Cohn (×1): not an answer: A mathematician's name, not an algorithm.
+- Hermite normal form (×1): not an answer: A matrix canonical form, not a multiplication algorithm.
+- Horner's method (×1): not an answer: Evaluates polynomials; it does not multiply them.
+- How To Optimize GEMM (×1): not an answer: A tutorial on optimizing GEMM, not a named algorithm.
+- ISBN (×1): not an answer: A book identifier standard, not an algorithm.
+- ISSN (×1): not an answer: A serial publication identifier standard, not an algorithm.
+- If max (×1): not an answer: Not a named algorithm.
+- In parallel (×1): not an answer: A phrase, not a named algorithm.
+- JSTOR (×1): not an answer: An academic journal archive, not an algorithm.
+- Jacobi symbol (×1): not an answer: A number-theoretic symbol, not a multiplication algorithm.
+- Join (×1): not an answer: A database operation, not a multiplication algorithm.
+- KZ (×1): **to the Inbox** (judge unsure) as KZ (heisenbug): I do not recognise this as a named multiplication algorithm, so it needs review.
+- Key concepts (×1): not an answer: A generic phrase, not an algorithm.
+- Knuth (×1): not an answer: A person's name, not an algorithm.
+- LAPACK (×1): not an answer: A linear algebra software library, not a multiplication algorithm.
+- LLL (×1): not an answer: The Lenstra–Lenstra–Lovász lattice reduction algorithm, which is not a multiplication algorithm.
+- LU decomposition (×1): not an answer: A matrix factorization, not a multiplication algorithm.
+- Lean (×1): not an answer: A proof assistant or an ordinary word, not a multiplication algorithm.
+- Let C be a new matrix of the appropriate size (×1): not an answer: This is pseudocode or page text, not a named algorithm.
+- Long (×1): the model's name 'Long multiplication' is already in the bank: Long multiplication is the standard pen-and-paper method for multiplying integers.
+- Long division (×1): not an answer: Long division is a division algorithm, not a multiplication algorithm.
+- Lucas (×1): not an answer: No multiplication algorithm is known by this name; Lucas sequences and tests are unrelated.
+- Lucas–Lehmer–Riesel (×1): not an answer: It is a primality test for Mersenne-type numbers, not a multiplication algorithm.
+- MATLAB (×1): not an answer: MATLAB is a software product, not an algorithm.
+- MPIR (×1): not an answer: MPIR is a multiprecision arithmetic library, not a named algorithm.
+- MapReduce (×1): not an answer: MapReduce is a distributed programming model, not a multiplication algorithm.
+- Matrix chain multiplication (×1): **to the Inbox** as Matrix chain multiplication (race): It is a named dynamic-programming algorithm for choosing the optimal order of matrix products.
+- Matrix decompositions (×1): not an answer: This is a family of techniques, not a named multiplication algorithm.
+- Matrix multiplication (×1): **to the Inbox** (judge unsure) as Matrix multiplication (off-by-one): It names the operation rather than a specific algorithm, so a reviewer should decide whether the naive method counts.
+- Matrix multiplication algorithm (×1): **to the Inbox** (judge unsure) as Matrix multiplication algorithm (off-by-one): It is generic and names no specific algorithm, so a reviewer should decide.
+- Matrix multiplication algorithms (×1): **to the Inbox** (judge unsure) as Matrix multiplication algorithms (off-by-one): It is a generic plural with no specific named algorithm, so a reviewer should decide.
+- Matrix splitting (×1): not an answer: Matrix splitting is a technique for iterative linear solvers, not a named multiplication algorithm.
+- Method of Four Russians (×1): **to the Inbox** as Method of Four Russians (race): It is a named algorithm for fast Boolean matrix multiplication.
+- Monte Carlo algorithm (×1): not an answer: This is a general class of randomized algorithms, not a specific multiplication algorithm.
+- More unsolved problems in computer science (×1): not an answer: This is page text or a joke, not an algorithm.
+- Multiplication (×1): **to the Inbox** (judge unsure) as Multiplication (off-by-one): It names the operation rather than a specific algorithm, so a reviewer should decide.
+- Multiplication algorithm (×1): **to the Inbox** (judge unsure) as Multiplication algorithm (off-by-one): It is generic and names no specific algorithm, so a reviewer should decide.
+- Multiprocessing (×1): not an answer: Multiprocessing is a parallel computing concept, not a multiplication algorithm.
+- Newton's method (×1): not an answer: It is a root-finding method, not a multiplication algorithm, though it underlies some division schemes.
+- Number-theoretic (×1): **to the Inbox** (judge unsure) as Number-theoretic (race): It is a fragment that may refer to number-theoretic transform multiplication, so a reviewer should decide.
+- Numerical linear algebra (×1): not an answer: This is a field of study, not a named algorithm.
+- Numerical stability (×1): not an answer: This is a property of algorithms, not a named algorithm.
+- OpenAI (×1): not an answer: OpenAI is a company, not an algorithm.
+- Operation (×1): not an answer: Generic word, not a named multiplication algorithm.
+- Otherwise (×1): not an answer: Page text, not an algorithm name.
+- PMC (×1): not an answer: PubMed Central identifier, not an algorithm.
+- PMID (×1): not an answer: PubMed identifier, not an algorithm.
+- Pan (×1): **to the Inbox** as Pan's algorithm (race): Victor Pan's fast matrix multiplication method (1978) is a named algorithm.
+- Pan's (×1): the model's name "Pan's algorithm" is **in the Inbox only: still rejected in play**: Victor Pan's fast matrix multiplication method (1978) is a named algorithm.
+- Parallel execution (×1): not an answer: General concept, not a named algorithm.
+- Partition B into B 11 (×1): not an answer: Descriptive page text from a block-multiplication method, not a name.
+- Partition C into C 11 (×1): not an answer: Descriptive page text from a block-multiplication method, not a name.
+- Partition T into T 11 (×1): not an answer: Descriptive page text from a block-multiplication method, not a name.
+- Pi (×1): not an answer: Mathematical constant, not a multiplication algorithm.
+- Pi algorithms (×1): not an answer: Generic category for computing pi, not a multiplication algorithm.
+- Polynomial (×1): not an answer: Generic mathematical object, not a named algorithm.
+- Polynomial gcd (×1): not an answer: Polynomial GCD computation, not a multiplication algorithm.
+- Primality test (×1): not an answer: Generic category for testing primes, not a multiplication algorithm.
+- Prime-generating (×1): not an answer: Generic description, not a named multiplication algorithm.
+- Problems (×1): not an answer: Generic word, not an algorithm name.
+- Prosthaphaeresis (×1): **to the Inbox** as Prosthaphaeresis (heisenbug): Historical multiplication method using trigonometric identities.
+- Pépin's (×1): not an answer: Pépin's test is a primality test, not a multiplication algorithm.
+- Ran Raz (×1): not an answer: Person's name, not an algorithm.
+- Recursive cases: (×1): not an answer: Page text fragment, not an algorithm name.
+- Return C (×1): not an answer: Pseudocode fragment, not an algorithm name.
+- Robert Kleinberg (×1): not an answer: Person's name, not an algorithm.
+- S2CID (×1): not an answer: Semantic Scholar identifier, not an algorithm.
+- SIMD (×1): not an answer: Hardware parallelism paradigm, not a named multiplication algorithm.
+- SRT (×1): not an answer: SRT is a division algorithm, not a multiplication algorithm.
+- Scalable Matrix Extension (×1): not an answer: It is an ARM hardware instruction-set extension, not an algorithm.
+- Schoof (×1): not an answer: Schoof's algorithm counts points on elliptic curves, not multiplication.
+- Schönhage (×1): **to the Inbox** as Schönhage (race): Schönhage contributed named multiplication methods, including integer multiplication and matrix multiplication bounds.
+- Schönhage–Strassen (×1): **to the Inbox** as Schönhage–Strassen (leak): FFT-based integer multiplication algorithm, O(n log n log log n).
+- Set C ij ← C ij + sum (×1): not an answer: This is a pseudocode fragment, not a named algorithm.
+- Set C ij ← sum (×1): not an answer: This is a pseudocode fragment, not a named algorithm.
+- Shmuel Winograd (×1): **to the Inbox** as Winograd's algorithm (race): Winograd's 1968 inner-product method reduces the multiplications needed for matrix multiplication.
+- Shor's (×1): not an answer: Shor's algorithm is a quantum factoring algorithm, not multiplication.
+- Short (×1): not an answer: It is not a recognised algorithm name.
+- Smith normal form (×1): not an answer: It is a matrix normal form, not a multiplication algorithm.
+- Software (×1): not an answer: It is a generic word, not a named algorithm.
+- Solovay–Strassen (×1): not an answer: Solovay–Strassen is a primality test.
+- Sparse matrix–vector multiplication (×1): **to the Inbox** (judge unsure) as Sparse matrix–vector multiplication (race): It names an operation and storage-based kernel rather than a clearly named multiplication algorithm, so it is unclear.
+- Sparse problems (×1): not an answer: It is a general problem class, not a named algorithm.
+- Specialized libraries (×1): not an answer: Libraries are not named algorithms.
+- Square root (×1): not an answer: It is an operation, not a multiplication algorithm.
+- Strassen (×1): **to the Inbox** as Strassen's algorithm (npe): Strassen's 1969 algorithm multiplies matrices in fewer than n^3 operations.
+- Strassen algorithm (×1): the model's name "Strassen's algorithm" is **in the Inbox only: still rejected in play**: Strassen's 1969 algorithm multiplies matrices in fewer than n^3 operations.
+- Strassen's algorithm (×1): already added to the Inbox earlier in this run: Strassen's 1969 algorithm multiplies matrices in fewer than n^3 operations.
+- Subtraction (×1): not an answer: It is a basic arithmetic operation, not a named algorithm.
+- System of linear equations (×1): not an answer: It is a problem type, not a multiplication algorithm.
+- TLB (×1): not an answer: A TLB is a translation lookaside buffer, a hardware cache.
+- Taylor series (×1): not an answer: It is a mathematical expansion, not a multiplication algorithm.
+- Victor Pan (×1): the model's name "Pan's algorithm" is **in the Inbox only: still rejected in play**: Victor Pan's 1978 trilinear aggregation method gave faster-than-Strassen matrix multiplication.
+- Volker Strassen (×1): not an answer: A person's name, not a multiplication algorithm; the algorithm is Strassen's.
+- Volta (×1): not an answer: An NVIDIA GPU architecture, not a multiplication algorithm.
+- Williams (×1): **to the Inbox** (judge unsure) as Williams (heisenbug): A bare surname that may refer to Vassilevska Williams's matrix multiplication work, but it is not a clearly named algorithm.
+- Winograd (×1): **to the Inbox** as Winograd algorithm (leak): Winograd's inner-product trick for matrix multiplication (1968) is a named algorithm.
+- Year (×1): not an answer: A unit of time, not an algorithm.
+- Zimmermann (×1): not an answer: A surname (Paul Zimmermann, GMP work) with no named multiplication algorithm.
+- abacus (×1): not an answer: A counting device, not an algorithm.
+- add (×1): not an answer: A generic operation; it is not a named multiplication algorithm.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not an algorithm.
+- additions (×1): not an answer: A generic operation, not a named algorithm.
+- algorithm (×1): not an answer: A generic term, not a named algorithm.
+- algorithm analysis (×1): not an answer: A field of study, not a named algorithm.
+- algorithms (×1): not an answer: A generic plural term, not a named algorithm.
+- analog signal (×1): not an answer: A signal type, not an algorithm.
+- analysis (×1): not an answer: A generic term, not a named algorithm.
+- analytic (×1): not an answer: An adjective, not a named algorithm.
+- antiquity (×1): not an answer: A historical period, not an algorithm.
+- arXiv (×1): not an answer: A preprint server, not an algorithm.
+- arbitrary-precision arithmetic (×1): not an answer: A general field of arithmetic, not a named multiplication algorithm.
+- arithmetic circuits (×1): not an answer: A computational model, not a named algorithm.
+- asymptotic bounds (×1): not an answer: A concept, not a named algorithm.
+- asymptotic complexity (×1): not an answer: A concept, not a named algorithm.
+- asymptotic notation (×1): not an answer: A notation system, not an algorithm.
+- avoirdupois (×1): not an answer: A system of weights, not an algorithm.
+- big O notation (×1): not an answer: A notation, not an algorithm.
+- big-O notation (×1): not an answer: A notation for expressing growth rates, not an algorithm.
+- binary splitting (×1): not an answer: A divide-and-conquer technique for evaluating series, not a named multiplication algorithm.
+- bit complexity (×1): not an answer: A cost measure for computation, not an algorithm.
+- bit-burst algorithm (×1): not an answer: A method for evaluating transcendental functions to high precision, not for multiplication.
+- bitshifts (×1): not an answer: A low-level operation, not a named multiplication algorithm.
+- block (×1): not an answer: Too generic to name an algorithm.
+- block matrices (×1): not an answer: A matrix representation, not a named algorithm.
+- block matrix (×1): not an answer: A matrix representation, not a named algorithm.
+- block partitioning (×1): not an answer: A generic partitioning idea, not a named multiplication algorithm.
+- books (×1): not an answer: Not an algorithm.
+- bulk release of mathematical manuscripts (×1): not an answer: Not an algorithm; reads as a joke or page text.
+- cache (×1): not an answer: A hardware or storage concept, not an algorithm.
+- cache-oblivious (×1): the model's name 'cache-oblivious matrix multiplication' is **in the Inbox only: still rejected in play**: Frigo et al.'s cache-oblivious matrix multiplication is a real named algorithm.
+- calculator (×1): not an answer: A device, not an algorithm.
+- cap set problem (×1): not an answer: A combinatorics problem, not a multiplication algorithm.
+- characteristic polynomial (×1): not an answer: A matrix invariant, not an algorithm.
+- chips (×1): not an answer: Not an algorithm.
+- citation needed (×1): not an answer: Page text, not an algorithm.
+- clarification needed (×1): not an answer: Page text, not an algorithm.
+- communication-avoiding algorithm (×1): **to the Inbox** as communication-avoiding matrix multiplication (race): Communication-avoiding matrix multiplication (e.g., 2.5D, CARMA) is a named family of algorithms.
+- commutative ring (×1): not an answer: An algebraic structure, not an algorithm.
+- complex numbers (×1): not an answer: A number system, not an algorithm.
+- complexity of multiplying two integers of x bit length (×1): not an answer: A complexity statement, not a named algorithm.
+- computational complexity (×1): not an answer: A field of study, not an algorithm.
+- computational complexity of matrix multiplication (×1): not an answer: A complexity topic, not a named algorithm.
+- computational number theory (×1): not an answer: A broad research field, not a named multiplication algorithm.
+- computer algebra systems (×1): not an answer: A category of software, not an algorithm.
+- computer-assisted proof (×1): not an answer: A proof technique, unrelated to multiplication algorithms.
+- critical path length (×1): not an answer: A scheduling and dependency-graph measure, not a multiplication algorithm.
+- cryptography (×1): not an answer: A field of study, not a multiplication algorithm.
+- definition of matrix multiplication (×1): not an answer: Describes the operation itself, not a named algorithm.
+- determinant (×1): not an answer: A matrix quantity, not a multiplication algorithm.
+- digital (×1): not an answer: Too generic to name any multiplication algorithm.
+- distributed (×1): not an answer: A generic adjective, not an algorithm name.
+- distributed memory (×1): not an answer: A parallel-computing memory model, not a multiplication algorithm.
+- distributive (×1): not an answer: An algebraic property of multiplication, not an algorithm.
+- divide-and-conquer (×1): not an answer: A general paradigm; the specific named algorithms (Karatsuba, Toom-Cook) are what the prompt wants.
+- divide-and-conquer algorithm (×1): not an answer: A general paradigm, not a specific named multiplication algorithm.
+- division (×1): not an answer: An arithmetic operation, not a multiplication algorithm.
+- doi (×1): not an answer: Digital Object Identifier, unrelated to multiplication.
+- dual (×1): not an answer: A generic mathematical term, not a named multiplication algorithm.
+- elementary functions (×1): not an answer: A class of mathematical functions, not an algorithm.
+- exponential function (×1): not an answer: A mathematical function, not a multiplication algorithm.
+- exponential integral (×1): not an answer: A special function, not a multiplication algorithm.
+- fast matrix multiplication (×1): not an answer: A class of algorithms rather than one named algorithm, so it does not match the prompt.
+- field (×1): not an answer: An algebraic structure, not an algorithm.
+- finite field (×1): not an answer: An algebraic structure, not an algorithm.
+- finite field ℤ / 2 ℤ (×1): not an answer: The field with two elements, an algebraic structure rather than an algorithm.
+- finite fields (×1): not an answer: Algebraic structures, not multiplication algorithms.
+- floating point (×1): not an answer: A number representation, not a multiplication algorithm.
+- floating-point arithmetic (×1): not an answer: A number representation scheme, not a named multiplication algorithm.
+- floor function (×1): not an answer: A rounding function, not a multiplication algorithm.
+- fork–join style (×1): not an answer: A general parallel programming pattern, not a multiplication algorithm.
+- fully associative cache (×1): not an answer: A cache organisation, unrelated to multiplication.
+- galactic algorithm (×1): not an answer: A category of asymptotically fast but impractical algorithms, not a specific named algorithm.
+- galactic algorithms (×1): not an answer: Plural of a category term, not a specific named algorithm.
+- graph (×1): not an answer: A data structure, not a multiplication algorithm.
+- grid method (×1): **to the Inbox** as grid method (leak): Also called lattice or box multiplication, a named method for multiplying multi-digit integers taught in schools.
+- group-theoretic (×1): not an answer: An adjective describing an approach, not a named multiplication algorithm.
+- hardware (×1): not an answer: A general category of physical computing equipment, not an algorithm.
+- how quickly (×1): not an answer: A phrase about speed, not an algorithm name.
+- improve this article (×1): not an answer: Wikipedia page text, not an algorithm.
+- incomplete gamma function (×1): not an answer: A special function from analysis, not a multiplication algorithm.
+- integral transforms (×1): not an answer: A family of mathematical transforms, not a multiplication algorithm.
+- it (×1): not an answer: A pronoun, not an algorithm name.
+- m / 24 (×1): not an answer: An arithmetic expression, not a named algorithm.
+- master theorem for divide-and-conquer recurrences (×1): not an answer: A theorem for solving recurrence runtimes, not a multiplication algorithm.
+- mathematical constants (×1): not an answer: A category of numbers, not an algorithm.
+- mathematical operations (×1): not an answer: A broad category, not a named algorithm.
+- matrix inversion (×1): not an answer: A different operation from multiplication, though it can be computed using fast multiplication.
+- matrix multiplication (×1): not an answer: The generic operation itself, not a named algorithm for performing it.
+- matrix multiplication exponent (×1): not an answer: The constant ω measuring asymptotic complexity, not an algorithm.
+- memory access patterns (×1): not an answer: A general performance concept, not a multiplication algorithm.
+- meshes (×1): not an answer: A geometric or network structure, not a multiplication algorithm.
+- microcode (×1): not an answer: Low-level CPU control logic, not a multiplication algorithm.
+- model of computation (×1): not an answer: A general theoretical concept, not a named multiplication algorithm.
+- modulus (×1): not an answer: A mathematical term for a divisor or base, not an algorithm.
+- more citations (×1): not an answer: Page text, not an algorithm.
+- multiplicand (×1): not an answer: The number being multiplied, not an algorithm.
+- multiplication (×1): not an answer: The generic operation, not a named algorithm.
+- multiplier (×1): not an answer: A hardware unit or a number, not a named algorithm.
+- multiply (×1): not an answer: A verb for the operation, not a named algorithm.
+- multiprogramming (×1): not an answer: An operating-system concept, not a multiplication algorithm.
+- multitape Turing machine (×1): not an answer: A computational model, not a multiplication algorithm.
+- natural logarithm (×1): not an answer: A mathematical function, not a multiplication algorithm.
+- neural network (×1): not an answer: A machine-learning model, not a multiplication algorithm.
+- news (×1): not an answer: Not an algorithm.
+- newspapers (×1): not an answer: Not an algorithm.
+- number theoretical (×1): the model's name 'Number-theoretic transform' is **in the Inbox only: still rejected in play**: Likely a fragment of NTT-based multiplication, but the exact intended name is unclear, so it needs review.
+- numerical (×1): not an answer: A generic adjective, not a named algorithm.
+- numerical algorithms (×1): not an answer: A broad category, not a specific named multiplication algorithm.
+- numerical linear algebra (×1): not an answer: A field of study, not a multiplication algorithm.
+- numerical stability (×1): not an answer: A property of algorithms, not an algorithm.
+- optimization (×1): not an answer: A general concept, not a named algorithm.
+- outer products (×1): not an answer: A vector/matrix operation, not a named multiplication algorithm.
+- p + 1 (×1): not an answer: Pollard's p+1 is a factoring method, not a multiplication algorithm.
+- p − 1 (×1): not an answer: Pollard's p−1 is a factoring method, not a multiplication algorithm.
+- parallel (×1): not an answer: A generic adjective, not a named algorithm.
+- parallelized (×1): not an answer: A generic adjective, not a named algorithm.
+- pattern recognition (×1): not an answer: A field of study, not a multiplication algorithm.
+- peer-reviewed (×1): not an answer: A property of papers, not a named multiplication algorithm.
+- pointer machine (×1): not an answer: A computational model, not a multiplication algorithm.
+- poker chips (×1): not an answer: Not an algorithm; a joke or unrelated term.
+- polynomials (×1): not an answer: The object being multiplied, not a named algorithm.
+- primary school (×1): the model's name 'Grade-school multiplication' is already in the bank: Colloquial name for the standard long multiplication method taught in schools.
+- pseudocode (×1): not an answer: A way of writing algorithms, not a named multiplication algorithm.
+- quantum computer (×1): not an answer: A machine, not a named multiplication algorithm.
+- real number (×1): not an answer: A mathematical object, not an algorithm.
+- recursively (×1): not an answer: An adverb describing a style, not a named algorithm.
+- remains unknown (×1): not an answer: Page text or a joke, not an algorithm.
+- removed (×1): not an answer: Not an algorithm; a word with no bearing on multiplication.
+- row- and column-major order (×1): not an answer: Memory layout conventions, not multiplication algorithms.
+- row-major order (×1): not an answer: A memory layout convention, not a multiplication algorithm.
+- scalar multiplication (×1): not an answer: A generic operation, not a named algorithm for integers, polynomials or matrices.
+- scholar (×1): not an answer: Not an algorithm.
+- scientific computing (×1): not an answer: A field of study, not a multiplication algorithm.
+- shared-memory multiprocessors (×1): not an answer: A hardware architecture, not an algorithm.
+- signal processing (×1): not an answer: A field of study, not a named multiplication algorithm.
+- special functions (×1): not an answer: A class of mathematical functions, not an algorithm.
+- speedup (×1): not an answer: A performance measure, not an algorithm.
+- spreadsheet (×1): not an answer: A software type, not a multiplication algorithm.
+- square matrix (×1): not an answer: An object being multiplied, not an algorithm.
+- subtraction (×1): not an answer: A different arithmetic operation, not a multiplication algorithm.
+- sunflower conjecture (×1): not an answer: A combinatorics conjecture, not a multiplication algorithm.
+- takes time (×1): not an answer: Page text or a phrase, not an algorithm.
+- tensor rank (×1): not an answer: A property of the matrix multiplication tensor, not a named multiplication algorithm.
+- theoretical computer science (×1): not an answer: A field of study, not an algorithm.
+- tiled (×1): **to the Inbox** (judge unsure) as tiled (leak): Likely a fragment of 'tiled matrix multiplication', but alone it is not a clearly named algorithm.
+- time (×1): not an answer: Not an algorithm.
+- time complexity (×1): not an answer: A measure of algorithm cost, not an algorithm.
+- transforms (×1): not an answer: Too generic to name a specific multiplication algorithm.
+- trigonometric functions (×1): not an answer: Mathematical functions, not a multiplication algorithm.
+- triple product property (×1): not an answer: A group-theoretic condition for fast matrix multiplication, not an algorithm itself.
+- twiddle factors (×1): not an answer: Roots-of-unity constants used inside FFTs, not an algorithm.
+- unit-cost random-access machine (×1): not an answer: A computational model, not a multiplication algorithm.
+- unrolled (×1): not an answer: Loop unrolling is a generic optimisation, not a named multiplication algorithm.
+- up to constant factors (×1): not an answer: A phrase about asymptotic notation, not an algorithm.
+- voltages (×1): not an answer: Electrical quantities, unrelated to multiplication algorithms.
+- wreath products (×1): not an answer: A group-theory construction, not an algorithm.
+- £sd (×1): not an answer: The pre-decimal British currency system, not an algorithm.

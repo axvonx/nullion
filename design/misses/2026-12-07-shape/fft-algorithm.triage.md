@@ -1,0 +1,197 @@
+# Missed-guess triage: fft-algorithm.md (2026-12-07)
+
+## fft-algorithm · Name an FFT algorithm
+
+- split-radix (×1): already in the bank
+- 10.1109/ICASSP.1994.389994 (×1): not an answer: This is a DOI for a paper, not a named algorithm.
+- 10.1109/TAU.1969.1162040 (×1): not an answer: This is a DOI for a paper, not a named algorithm.
+- 10.1109/TSP.2006.882087 (×1): not an answer: This is a DOI for a paper, not a named algorithm.
+- 1053-587X (×1): not an answer: This is the ISSN of IEEE Transactions on Signal Processing.
+- 1969ITAuE..17..166S (×1): not an answer: This is a bibliographic code for a paper, not an algorithm name.
+- 2007ITSP...55..111J (×1): not an answer: This is a bibliographic code for a paper, not an algorithm name.
+- 4G LTE (×1): not an answer: This is a mobile telecommunications standard, not an FFT algorithm.
+- 5G NR (×1): not an answer: This is a mobile telecommunications standard, not an FFT algorithm.
+- About docs.rs (×1): not an answer: This is website navigation text.
+- Architecture-specific (×1): not an answer: This is a generic phrase, not a named algorithm.
+- Archived (×1): not an answer: This is page status text, not an algorithm.
+- Bibcode (×1): not an answer: This is a citation-format term, not an algorithm.
+- Build queue (×1): not an answer: This is a build-system term, not an algorithm.
+- Burrus (×1): not an answer: This is a surname of an FFT researcher, not a named algorithm.
+- C / C++ (×1): not an answer: These are programming languages.
+- Carl Friedrich Gauss (×1): not an answer: This is a person, not a named algorithm, though he devised an early FFT-like method.
+- Cormen (×1): not an answer: This is an author surname from a textbook, not an algorithm.
+- Download (×1): not an answer: This is page text, not an algorithm.
+- Dsplib on GitHub (×1): not an answer: This is page text referring to a hosting site, not an algorithm name.
+- FFTReal (×1): **to the Inbox** as FFTReal (heisenbug): FFTReal is a known C++ library by Laurent de Soras implementing a fast real-input FFT.
+- Fast Fourier transform (×1): not an answer: This is the umbrella term for the whole class of algorithms, not a specific named algorithm.
+- Feature flags (×1): not an answer: This is a software configuration concept, not an algorithm.
+- Flannery (×1): not an answer: This is an author surname from Numerical Recipes, not an algorithm.
+- Fortran (×1): not an answer: This is a programming language.
+- Good Thomas Algorithm Small (×1): the model's name 'Good-Thomas algorithm' is already in the bank: The Good-Thomas algorithm is the prime-factor FFT; the trailing word 'Small' is extraneous.
+- Haskell (×1): not an answer: Haskell is a programming language, not a named FFT algorithm.
+- IBM (×1): not an answer: IBM is a company, not an FFT algorithm.
+- IBM 7094 (×1): not an answer: The IBM 7094 is a computer, not an FFT algorithm.
+- International (×1): not an answer: Not an FFT algorithm or a name of one.
+- Johnson (×1): not an answer: A surname (Steven G. Johnson, co-author of FFTW), not a named FFT algorithm.
+- Julia (×1): not an answer: Julia is a programming language, not an FFT algorithm.
+- Juno (×1): not an answer: Not an FFT algorithm; no known FFT by this name.
+- KISSFFT (×1): **to the Inbox** as KISS FFT (race): KISS FFT is a named, widely used FFT library by Mark Borgerding.
+- Language (×1): not an answer: A generic word, not an FFT algorithm.
+- Leiserson (×1): not an answer: A surname (Charles Leiserson), not an FFT algorithm.
+- Mathematica (×1): not an answer: Mathematica is software, not an FFT algorithm.
+- Metadata (×1): not an answer: A generic term, not an FFT algorithm.
+- Mixed Radix (×1): the model's name 'Mixed-radix FFT' is already in the bank: Mixed-radix FFT is a named FFT variant that factors N into mixed radices.
+- Module Items (×1): not an answer: Not an FFT algorithm.
+- National (×1): not an answer: Not an FFT algorithm.
+- Octave (×1): not an answer: GNU Octave is software, not an FFT algorithm.
+- Pallas (×1): not an answer: Pallas is an elliptic curve or a name unrelated to FFT algorithms.
+- Pan (×1): **to the Inbox** (judge unsure) as Pan (heisenbug): I do not recognise an FFT algorithm by this name, so a reviewer should check.
+- Papadimitriou (×1): not an answer: A surname (Christos Papadimitriou), not an FFT algorithm.
+- Platform (×1): not an answer: A generic term, not an FFT algorithm.
+- Platform x86_64-unknown-linux-gnu (×1): not an answer: A compiler target triple, not an FFT algorithm.
+- Poland (×1): not an answer: A country, not an FFT algorithm.
+- Prentice-Hall (×1): not an answer: A publisher, not an FFT algorithm.
+- Press (×1): not an answer: A surname (William Press, Numerical Recipes), not an FFT algorithm.
+- Python (×1): not an answer: Python is a programming language, not an FFT algorithm.
+- Rao (×1): not an answer: No FFT algorithm by this name is known; Rao is associated with other transforms such as the Rao-Yip DCT work.
+- Rivest (×1): not an answer: Ron Rivest is known for RSA, RC4 and MD5, not for any FFT algorithm.
+- Rust (×1): not an answer: Rust is a programming language, not an FFT algorithm.
+- Rust by Example (×1): not an answer: It is a Rust learning resource, not an FFT algorithm.
+- Rust website (×1): not an answer: It is a website, not an FFT algorithm.
+- Rustdoc JSON (×1): not an answer: It is a Rust documentation output format, not an FFT algorithm.
+- SIMD (×1): not an answer: SIMD is a general hardware parallelism technique, not a named FFT algorithm.
+- Scilab (×1): not an answer: Scilab is a numerical computing software package, not an FFT algorithm.
+- Shorthand URLs (×1): not an answer: It refers to URL shortening, unrelated to FFT.
+- Springer (×1): not an answer: Springer is a publisher, not an FFT algorithm.
+- Standard Library API Reference (×1): not an answer: It is a documentation reference, not an FFT algorithm.
+- Stein (×1): not an answer: Stein's algorithm is the binary GCD method, not an FFT algorithm.
+- Teukolsky (×1): not an answer: Saul Teukolsky co-authored Numerical Recipes, but no FFT algorithm is named after him.
+- The Book (×1): not an answer: It is a Rust book reference, not an FFT algorithm.
+- The Cargo Guide (×1): not an answer: It is a Rust package manager guide, not an FFT algorithm.
+- Toeplitz (×1): not an answer: A Toeplitz matrix is a structured matrix type; it is not a named FFT algorithm.
+- VB6 FFT (×1): not an answer: It describes a Visual Basic 6 implementation, not a named FFT algorithm.
+- adding machines (×1): not an answer: Adding machines are mechanical calculators, unrelated to FFT algorithms.
+- additive synthesis (×1): not an answer: It is a sound synthesis technique, not an FFT algorithm.
+- algorithm (×1): not an answer: It is a generic term, not a named FFT algorithm.
+- analog-to-digital converters (×1): not an answer: They are hardware devices, not FFT algorithms.
+- applications (×1): not an answer: It is a generic term, not a named FFT algorithm.
+- array (×1): not an answer: It is a generic data structure, not a named FFT algorithm.
+- asteroids (×1): not an answer: Asteroids is an arcade game, unrelated to FFT algorithms.
+- asymptotically optimal (×1): not an answer: It is a complexity property, not a named FFT algorithm.
+- binary (×1): not an answer: A bare 'binary' is not a named FFT algorithm (only 'binary-exchange' is).
+- bit-reversal permutation (×1): not an answer: It is a reordering step inside radix-2 FFTs, not a named algorithm.
+- breadth-first (×1): not an answer: A graph-traversal term with no connection to the DFT.
+- brute force (×1): not an answer: The naive O(N^2) DFT is the slow baseline, not a fast algorithm.
+- butterflies (×1): not an answer: The butterfly is an operation within FFTs, not an algorithm name.
+- butterfly (×1): not an answer: The butterfly is an operation within FFTs, not an algorithm name.
+- cache (×1): not an answer: A hardware concept, not a named FFT algorithm.
+- cache-oblivious (×1): **to the Inbox** as cache-oblivious FFT (race): Frigo et al.'s cache-oblivious FFT (1999), used in FFTW, is a named variant.
+- cache-oblivious algorithm (×1): the model's name 'cache-oblivious FFT' is **in the Inbox only: still rejected in play**: Frigo et al.'s cache-oblivious FFT (1999), used in FFTW, is a named variant.
+- chirp-z algorithm (×1): **to the Inbox** as Chirp-z algorithm (race): Bluestein's chirp-z algorithm computes DFTs of arbitrary length via convolution.
+- circulant (×1): not an answer: Circulant matrices are diagonalised by the DFT, but this is not an FFT algorithm.
+- column-major (×1): not an answer: A memory layout convention, not an FFT algorithm.
+- complex numbers (×1): not an answer: A mathematical field, not an algorithm.
+- complex-number arithmetic (×1): not an answer: A general arithmetic topic, not an FFT algorithm.
+- complexity (×1): not an answer: A general concept, not a named algorithm.
+- composite (×1): not an answer: Describes composite-size transforms, but is not itself a named algorithm.
+- computation of isotopic distributions . [ 52 ] (×1): not an answer: Looks like pasted citation text from a paper, not an algorithm name.
+- convolution (×1): not an answer: Convolution underlies Bluestein and Rader variants, but on its own it is not a named FFT algorithm.
+- convolution theorem (×1): not an answer: A theorem that justifies FFT convolution, not an FFT algorithm.
+- coprime (×1): not an answer: Describes the condition used by prime-factor algorithms, but is not an algorithm name.
+- cyclotomic polynomials (×1): not an answer: Used in Winograd-style FFTs, but is a mathematical object, not an algorithm name.
+- depth-first (×1): not an answer: A graph-traversal term with no connection to the DFT.
+- difference equations (×1): not an answer: A general mathematical topic, not an FFT algorithm.
+- digital signal processing (×1): not an answer: A field of study, not an algorithm.
+- discrete cosine (×1): not an answer: The DCT is a different transform, not a DFT algorithm.
+- discrete cosine transforms (×1): not an answer: A family of transforms related to the DFT, not a named algorithm for computing the DFT fast.
+- discrete wavelet transforms (×1): not an answer: A different transform family, not an algorithm for computing the DFT.
+- distributed memory (×1): not an answer: A memory architecture, not an FFT algorithm.
+- divide and conquer algorithms (×1): not an answer: A general design paradigm, not a specific named FFT algorithm.
+- divide-and-conquer algorithm (×1): not an answer: A general design paradigm, not a specific named FFT algorithm.
+- docs.rs (×1): not an answer: A documentation hosting website.
+- doi (×1): not an answer: Digital Object Identifier, a document identifier system.
+- even/odd (×1): not an answer: Describes the input splitting step, not a named algorithm.
+- factorization (×1): not an answer: A generic mathematical concept, not a named FFT algorithm.
+- factorizing (×1): not an answer: A generic mathematical action, not a named FFT algorithm.
+- fast Fourier transform (×1): **to the Inbox** as Fast Fourier transform (off-by-one): The umbrella name for the family of algorithms that compute the DFT quickly.
+- fast folding algorithm (×1): not an answer: A pulsar-search technique for folded periodograms, not a DFT algorithm.
+- fast multipole method (×1): not an answer: An N-body summation method, not an algorithm for computing the DFT.
+- fft (×1): **to the Inbox** as FFT (off-by-one): Abbreviation of the fast Fourier transform family of algorithms.
+- finite field (×1): not an answer: An algebraic structure, not an FFT algorithm.
+- fixed-point arithmetic (×1): not an answer: A number representation scheme, not an FFT algorithm.
+- floating-point (×1): not an answer: A number representation scheme, not an FFT algorithm.
+- frequency domain (×1): not an answer: A signal representation, not an algorithm.
+- generator (×1): not an answer: A generic term with no FFT algorithm meaning.
+- graph (×1): not an answer: A generic data structure, not an FFT algorithm.
+- group (×1): not an answer: A generic algebraic structure, not an FFT algorithm.
+- group representation theory (×1): not an answer: A branch of mathematics, not a named FFT algorithm.
+- group theory (×1): not an answer: A branch of mathematics, not a named FFT algorithm.
+- hardware multipliers (×1): not an answer: A hardware component, not an algorithm.
+- helium-3 (×1): not an answer: A helium isotope, unrelated to FFT algorithms.
+- https://github.com/mewza/realfft/ (×1): not an answer: A repository URL, not the name of an algorithm.
+- integer (×1): not an answer: A generic data type, not an FFT algorithm.
+- integer factorization (×1): not an answer: A number-theory problem; it is not an algorithm for computing the DFT.
+- isotopic distributions (×1): not an answer: A chemistry/mass-spectrometry concept, not a named DFT algorithm.
+- lemma (×1): not an answer: A mathematical proposition, not an algorithm.
+- linearithmic (×1): not an answer: A complexity descriptor (O(n log n)), not a named algorithm.
+- logarithm (×1): not an answer: A mathematical function, not an algorithm.
+- matrix (×1): not an answer: A data structure, not an FFT algorithm.
+- mechanical or electronic computers (×1): not an answer: A category of machines, not an algorithm.
+- memory locality (×1): not an answer: A general performance concept, not a named algorithm.
+- multiplication algorithms (×1): not an answer: A broad category; FFT-based multiplication is one member, but the phrase names no specific algorithm.
+- non-stationary (×1): not an answer: A signal property, not an algorithm.
+- number theory (×1): not an answer: A field of mathematics, not an algorithm.
+- number-theoretic transforms (×1): the model's name 'Number-theoretic transform' is already in the bank: A named DFT analogue over finite fields, computed with FFT-style fast algorithms and used for fast convolution.
+- numerical algorithm (×1): not an answer: Too generic to name a specific FFT algorithm.
+- numerical stability (×1): not an answer: A property of algorithms, not an algorithm.
+- numpy (×1): not an answer: A numerical library that provides FFT routines, not a named algorithm.
+- out-of-core (×1): not an answer: A general execution strategy, not a named FFT algorithm.
+- out-of-place (×1): not an answer: A general implementation style, not a named algorithm.
+- overlap–add (×1): **to the Inbox** (judge unsure) as Overlap–add (leak): A block FFT-based convolution method rather than a DFT algorithm, so a reviewer should decide whether it fits the convolution-based wording.
+- overlap–save (×1): **to the Inbox** (judge unsure) as Overlap–save (leak): A block FFT-based convolution method rather than a DFT algorithm, so a reviewer should decide whether it fits the convolution-based wording.
+- pairwise summation (×1): not an answer: A floating-point summation technique, not an FFT algorithm.
+- parallel computing (×1): not an answer: A general computing paradigm, not a named algorithm.
+- periodicity of the complex exponential (×1): not an answer: A mathematical property that FFTs exploit, not an algorithm.
+- permutation (×1): not an answer: A general mathematical operation, not a named algorithm.
+- pitch correction (×1): not an answer: A signal-processing task, not an FFT algorithm.
+- polynomial (×1): not an answer: A mathematical object, not a named FFT algorithm.
+- power of two (×1): not an answer: Describes a size restriction on radix-2 FFTs, not a named algorithm.
+- prime (×1): not an answer: A bare number-theory term, not an FFT algorithm.
+- prime-factor (×1): the model's name 'Prime-factor FFT' is already in the bank: The Good-Thomas prime-factor algorithm is a named FFT variant named in the prompt.
+- primitive (×1): not an answer: A bare adjective, not a named algorithm.
+- primitive root of unity (×1): not an answer: A mathematical concept used by FFTs, not a named algorithm.
+- processors (×1): not an answer: A hardware term, not an FFT algorithm.
+- pseudocode (×1): not an answer: A way of writing algorithms, not a named algorithm.
+- real inputs (×1): not an answer: Describes an input case, not a named algorithm.
+- recursively (×1): not an answer: A programming style word, not a named algorithm.
+- relative error (×1): not an answer: A numerical-analysis measure, not an FFT algorithm.
+- root mean square (×1): not an answer: A statistical measure, not an FFT algorithm.
+- roots of unity (×1): not an answer: A mathematical concept, not a named algorithm.
+- round-off error (×1): not an answer: A numerical error concept, not an algorithm.
+- row-major order (×1): not an answer: A memory layout convention, not an FFT algorithm.
+- rustfft (×1): **to the Inbox** as RustFFT (leak): RustFFT is a well-known Rust library of FFT algorithms, citable as a codebase.
+- rustfft-6.4.1 (×1): the model's name 'RustFFT' is **in the Inbox only: still rejected in play**: A version tag of the RustFFT library, so it is the same answer as RustFFT.
+- satisfiability modulo theories (×1): not an answer: A logic and verification topic, unrelated to FFTs.
+- scipy (×1): **to the Inbox** as SciPy (race): SciPy's scipy.fft module is a citable codebase implementing FFT algorithms.
+- sequence (×1): not an answer: A generic term, not a named algorithm.
+- sine transform (×1): not an answer: A different transform (DST), not a fast DFT algorithm.
+- sine transforms (×1): not an answer: A different transform family, not a fast DFT algorithm.
+- smooth numbers (×1): not an answer: A number-theory concept related to mixed-radix sizes, not an algorithm.
+- solving difference equations , (×1): not an answer: A general mathematical task, not a named FFT algorithm.
+- sparse (×1): the model's name 'Sparse FFT' is **in the Inbox only: still rejected in play**: sFFT is a named family of sublinear-time FFT algorithms for signals with few significant frequencies (Hassanieh et al., 2012).
+- spectral estimation (×1): not an answer: This is a signal-processing task, not a named algorithm for computing the DFT.
+- spherical harmonic (×1): not an answer: Spherical harmonics are a family of basis functions, not an FFT algorithm.
+- spherical harmonics (×1): not an answer: Spherical harmonics are a family of basis functions, not an FFT algorithm.
+- stride (×1): not an answer: Stride is an index-spacing parameter, not a named DFT algorithm.
+- the original (×1): not an answer: This is a phrase, not the name of an FFT algorithm.
+- time (×1): not an answer: Alone it does not name an algorithm; only the qualified forms such as decimation-in-time do.
+- time series (×1): not an answer: A time series is a data type, not an FFT algorithm.
+- transposed (×1): not an answer: Transposed does not name an FFT algorithm on its own.
+- transpositions (×1): not an answer: Matrix transpositions are a step used in some FFTs, not a named algorithm.
+- trigonometric function (×1): not an answer: Trigonometric functions are mathematical building blocks, not an FFT algorithm.
+- trigonometric recurrence (×1): not an answer: This is a generic technique for generating twiddle factors, not a named FFT algorithm.
+- twiddle factors (×1): not an answer: Twiddle factors are the complex roots-of-unity multipliers used inside FFTs, not an algorithm.
+- vector (×1): not an answer: Alone it does not name an algorithm; only the qualified form vector-radix does.
+- wavelet (×1): not an answer: Wavelet transforms are a different transform family, not an FFT algorithm.
+- x-ray crystallography (×1): not an answer: This is an experimental technique, not an FFT algorithm.
+- x86_64-unknown-linux-gnu (×1): not an answer: This is a compiler target triple, not an FFT algorithm.

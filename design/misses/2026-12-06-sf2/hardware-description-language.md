@@ -1,0 +1,477 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## hardware-description-language · Name a hardware description language
+- ALGOL · ×1
+- AMD · ×1
+- AMS · ×1
+- ARC · ×1
+- ARM Cortex-M · ×1
+- ASIC · ×1
+- About · ×1
+- Accellera · ×1
+- Achronix · ×1
+- Actions · ×1
+- Activity · ×1
+- Ada programming language · ×1
+- Aldec · ×1
+- Altera · ×1
+- Altium · ×1
+- Altium Designer · ×1
+- AnvilHDL · ×1
+- Application-specific integrated circuit · ×1
+- Applications · ×1
+- Arachne-pnr · ×1
+- Architecture description · ×1
+- Arm · ×1
+- Asia and South Pacific Design Automation Conference · ×1
+- Averest · ×1
+- Axion-HDL · ×1
+- Blog · ×1
+- BnF data · ×1
+- Boards · ×1
+- Boolean algebra · ×1
+- Boolean circuit · ×1
+- Boolector · ×1
+- Branches · ×1
+- Bulma · ×1
+- C to HDL · ×1
+- C++ · ×1
+- C-to-Verilog · ×1
+- C. Gordon Bell · ×1
+- CMOS · ×1
+- CPLD · ×1
+- CSELT · ×1
+- Cadence · ×1
+- Calyx · ×1
+- Capacitor · ×1
+- Cascade · ×1
+- Catapult C · ×1
+- Categories · ×1
+- Category:Lists of computer languages · ×1
+- Category:Lists of programming languages · ×1
+- Cement · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Circt · ×1
+- Circuit design · ×1
+- Circuit underutilization · ×1
+- CircuitGraph · ×1
+- CoWare · ×1
+- CoWareC · ×1
+- Code · ×1
+- Community · ×1
+- Companies · ×1
+- Comparison of EDA software · ×1
+- Compiler for Universal Programmable Logic · ×1
+- Complex programmable logic device · ×1
+- Components · ×1
+- Computer hardware Hardware acceleration · ×1
+- Computer hardware description languages</span>"}]]}'> FAST · ×1
+- Concepts · ×1
+- Conferences · ×1
+- Contact · ×1
+- Coriolis · ×1
+- CλaSH · ×1
+- DPI · ×1
+- DSL · ×1
+- DSLX · ×1
+- Dart · ×1
+- Data General · ×1
+- Data General Eclipse MV/8000 · ×1
+- Data I/O · ×1
+- Data exchange · ×1
+- Delta delay · ×1
+- Design · ×1
+- Design Automation Conference · ×1
+- Design Automation and Test in Europe · ×1
+- Design closure · ×1
+- Design flow · ×1
+- Design issues · ×1
+- Digital Equipment Corporation · ×1
+- Digital audio · ×1
+- Digital signal · ×1
+- Digital signal Digital signal processing · ×1
+- Digital signal processing · ×1
+- Digital video · ×1
+- Digital video cinematography · ×1
+- Docs · ×1
+- Documentation · ×1
+- Domain-specific language · ×1
+- EDA companies · ×1
+- EDAsolver · ×1
+- EDIF · ×1
+- EPLD · ×1
+- ESys.net · ×1
+- Electronic Design Interchange Format · ×1
+- Electronic design automation · ×1
+- Electronic system-level design and verification · ×1
+- Embedded C++ · ×1
+- Embench · ×1
+- Enterprises · ×1
+- Erasable programmable logic device · ×1
+- Esterel · ×1
+- FAST · ×1
+- FPGA · ×1
+- Field-programmable gate array · ×1
+- Field-programmable object array · ×1
+- Finite-state machine Hierarchical state machine · ×1
+- Flip-flop · ×1
+- Flow to HDL · ×1
+- Formal equivalence checking · ×1
+- Framework · ×1
+- France · ×1
+- Free and Open Source Silicon Foundation · ×1
+- Fritzing · ×1
+- GAL · ×1
+- GDSII · ×1
+- GND · ×1
+- GTKWave · ×1
+- Gate equivalent · ×1
+- GateForge · ×1
+- Gateway Design Automation · ×1
+- Government · ×1
+- Graphviz · ×1
+- HCT · ×1
+- HDLGen · ×1
+- HDLmake · ×1
+- HHDL · ×1
+- HWToolkit · ×1
+- Hardware · ×1
+- Hardware ML · ×1
+- Hardware description language · ×1
+- Hardware description languages · ×1
+- Hardware verification language · ×1
+- Hardware verification languages · ×1
+- Haskell · ×1
+- Hdl21 · ×1
+- Healthcare · ×1
+- Hierarchical state machine · ×1
+- Holoso · ×1
+- Hugo · ×1
+- Hybrid integrated circuit · ×1
+- IEEE 1164 · ×1
+- IEEE standard · ×1
+- Icarus Verilog · ×1
+- Impulse C · ×1
+- Inductor · ×1
+- Infineon · ×1
+- Insights · ×1
+- Integrated circuit layout · ×1
+- Integrations · ×1
+- Intel · ×1
+- Intermetrics · ×1
+- International · ×1
+- International Conference on Computer-Aided Design · ×1
+- Israel · ×1
+- JEDEC · ×1
+- JOP · ×1
+- JSON-for-VHDL · ×1
+- JSTOR · ×1
+- Japan · ×1
+- Java · ×1
+- Join Java · ×1
+- Julia-Verilog · ×1
+- KAiserslautern Register Language · ×1
+- KLayout · ×1
+- Kactus2 · ×1
+- KiCad · ×1
+- Knowledge representation · ×1
+- Kotlin · ×1
+- LEON · ×1
+- Lattice · ×1
+- LatticeMico32 · ×1
+- LatticeMico8 · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Libre-SOC · ×1
+- LibreCores · ×1
+- License · ×1
+- Linux · ×1
+- List of free and open-source EDA software · ×1
+- List of free electronics circuit simulators · ×1
+- List of programming languages by type · ×1
+- Lists · ×1
+- LiteX · ×1
+- LiveHD · ×1
+- Logic block · ×1
+- Logic gate · ×1
+- Logic in computer science · ×1
+- Logic synthesis · ×1
+- Lola-2 · ×1
+- Lustre · ×1
+- MATLAB · ×1
+- Macrocell array · ×1
+- Magic · ×1
+- Makerchip.com · ×1
+- Manufacturing · ×1
+- Markup · ×1
+- MathWorks · ×1
+- Memory cell · ×1
+- Mentor Graphics · ×1
+- Metastability · ×1
+- MicroBlaze · ×1
+- Microwatt · ×1
+- Mixed-signal integrated circuit · ×1
+- ModelSim · ×1
+- Modeling · ×1
+- Moore's law · ×1
+- NATO · ×1
+- NET · ×1
+- NI Multisim · ×1
+- NXP · ×1
+- Name · ×1
+- National · ×1
+- Netgen · ×1
+- Ngspice · ×1
+- Nios · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Numeric std · ×1
+- Nvidia · ×1
+- OCaml · ×1
+- ORConf · ×1
+- Oberon-07 · ×1
+- Oberon-2013 · ×1
+- Open Verification Library · ×1
+- Open-source · ×1
+- Open-source EDA software · ×1
+- OpenAccess · ×1
+- OpenCores · ×1
+- OpenOCD · ×1
+- OpenRISC · ×1
+- OpenRISC 1200 · ×1
+- OpenROAD · ×1
+- OpenSTA · ×1
+- OrCAD · ×1
+- Other · ×1
+- PAL · ×1
+- PCBFlow · ×1
+- PDP-8 · ×1
+- PHDL · ×1
+- PLA · ×1
+- PLI · ×1
+- PSL · ×1
+- PSoC · ×1
+- Parallel C++ · ×1
+- Partners · ×1
+- Pascal · ×1
+- PeakRDL · ×1
+- Perl · ×1
+- Physical design · ×1
+- PicoBlaze · ×1
+- Pinout · ×1
+- PipelineC · ×1
+- Place and route · ×1
+- Place and route Placement · ×1
+- Placement · ×1
+- Pono · ×1
+- Potholes · ×1
+- Power ISA · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Products · ×1
+- Programmable Array Logic · ×1
+- Programmable logic array · ×1
+- Programmable logic device · ×1
+- Projects · ×1
+- Projects and communities · ×1
+- Property Specification Language · ×1
+- Proprietary · ×1
+- PyHDI · ×1
+- PyHGL · ×1
+- PyXHDL · ×1
+- Python · ×1
+- Quartus Prime · ×1
+- Query · ×1
+- Quokka · ×1
+- README.md · ×1
+- RHDL · ×1
+- RISC-V · ×1
+- Rapid Open Hardware Development · ×1
+- RapidWright · ×1
+- Readme · ×1
+- Reconfigurable computing · ×1
+- Reconfigurable computing Xputer · ×1
+- Register transfer notation · ×1
+- Register-transfer level Hardware description language · ×1
+- Reload · ×1
+- Resistor · ×1
+- RgGen · ×1
+- Rosetta-lang · ×1
+- Routing · ×1
+- Ruby · ×1
+- Ruby programming language · ×1
+- Runt pulse · ×1
+- SIGNAL · ×1
+- SKiDL · ×1
+- SPARC · ×1
+- SVUnit · ×1
+- SYCL · ×1
+- Scala · ×1
+- Security · ×1
+- Serial-Studio · ×1
+- Shading · ×1
+- Shang · ×1
+- Siemens · ×1
+- Siemens EDA · ×1
+- SiliconCompiler · ×1
+- Silvaco · ×1
+- Simulators · ×1
+- Simulink · ×1
+- SoC · ×1
+- Software · ×1
+- Solaris · ×1
+- Spain · ×1
+- Specification · ×1
+- SpectreHDL · ×1
+- SpyDrNet · ×1
+- Standard ML · ×1
+- Startups · ×1
+- Status · ×1
+- Stratix · ×1
+- Stylesheet · ×1
+- Surelog · ×1
+- Switching circuit theory · ×1
+- SymbiFlow · ×1
+- SymbiYosys · ×1
+- Synopsys · ×1
+- Synthesijer · ×1
+- System description languages · ×1
+- SystemTCL · ×1
+- Tags · ×1
+- Technology CAD · ×1
+- Templated HDL inspired by C++ · ×1
+- Terms · ×1
+- Theory · ×1
+- This list may not reflect recent changes · ×1
+- Three-dimensional integrated circuit · ×1
+- Timing closure · ×1
+- Torc · ×1
+- Torii · ×1
+- Training · ×1
+- Transaction-Level Verilog · ×1
+- Transaction-level modeling · ×1
+- Transformation · ×1
+- Transistor · ×1
+- Types · ×1
+- UPF · ×1
+- United States · ×1
+- United States Department of Defense · ×1
+- University of Kaiserslautern · ×1
+- VHDL-extras · ×1
+- VHPI · ×1
+- VHSIC · ×1
+- VITAL · ×1
+- VLSI · ×1
+- VTR · ×1
+- VUnit · ×1
+- Verible · ×1
+- Verik · ×1
+- Verilator · ×1
+- Very High Speed Integrated Circuit Program · ×1
+- Veryl · ×1
+- Virtex · ×1
+- VisualHDL · ×1
+- Vitis · ×1
+- Vivado · ×1
+- Windows · ×1
+- XCircuit · ×1
+- Xeda · ×1
+- Xilinx · ×1
+- Xilinx ISE · ×1
+- Xputer · ×1
+- Xyce · ×1
+- Yale LUX · ×1
+- Yosys · ×1
+- Zuken · ×1
+- abc · ×1
+- act · ×1
+- ahaHLS · ×1
+- arcilator · ×1
+- augh · ×1
+- autopiper · ×1
+- awesome · ×1
+- awesome-hdl · ×1
+- awesome-list · ×1
+- bambu · ×1
+- bender · ×1
+- bitfield · ×1
+- calyx · ×1
+- cc-zero.svg · ×1
+- cocotb · ×1
+- components.md · ×1
+- concat · ×1
+- coreir · ×1
+- crave · ×1
+- d3-hwschematic · ×1
+- d3-wave · ×1
+- drom · ×1
+- ecpprog · ×1
+- eda-twiki · ×1
+- edalize · ×1
+- essent · ×1
+- firrtl · ×1
+- fphdl · ×1
+- fritzing · ×1
+- fujprog · ×1
+- fukatani · ×1
+- fusesoc · ×1
+- garnet · ×1
+- gdsfactory · ×1
+- hacktoberfest · ×1
+- hbs · ×1
+- hdl · ×1
+- hdl-js · ×1
+- hdlConvertor · ×1
+- hector · ×1
+- hg_lvl_syn · ×1
+- hls_recurse · ×1
+- hlslibs · ×1
+- hoodlum · ×1
+- iCE · ×1
+- icesprog · ×1
+- icestorm · ×1
+- irtl · ×1
+- kaze · ×1
+- ksim · ×1
+- legoHDL · ×1
+- legup · ×1
+- lgraph · ×1
+- midas · ×1
+- mistral · ×1
+- netlistsvg · ×1
+- nextpnr · ×1
+- ngspice · ×1
+- nvc · ×1
+- openFPGALoader · ×1
+- osvvm · ×1
+- peakrdl · ×1
+- pipelineDSL · ×1
+- polyphony · ×1
+- pyFPGA · ×1
+- pyIPCMI · ×1
+- pyVHDLModel · ×1
+- pyVHDLParser · ×1
+- pyverilog · ×1
+- renode · ×1
+- reqack · ×1
+- scopehal · ×1
+- shdl · ×1
+- sigrok-cli · ×1
+- slang · ×1
+- sphinx-hwt · ×1
+- sv-parser · ×1
+- sv-tests · ×1
+- sv2v · ×1
+- svlint · ×1
+- tbengy · ×1
+- treadle · ×1
+- tsfpga · ×1
+- uvvm · ×1
+- verible · ×1
+- verilator · ×1
+- verilog-mode · ×1
+- wavedrom · ×1
+- xronos · ×1
+- yosys · ×1
+- ハードウェア記述言語</span>"}]]}'> Japan · ×1

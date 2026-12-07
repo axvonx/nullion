@@ -1,0 +1,447 @@
+# Missed-guess triage: static-analysis-tool.md (2026-12-07)
+
+## static-analysis-tool · Name a static analysis tool
+
+- Application Inspector (×1): already in the bank
+- ApplicationInspector (×1): already in the bank
+- Dockerfilelint (×1): already in the bank
+- FindSecurityBugs (×1): already in the bank
+- MegaLinter (×1): already in the bank
+- Nu Html Checker (×1): already in the bank
+- Puma Scan (×1): already in the bank
+- go vet (×1): already in the bank
+- mlint ©️ (×1): already in the bank
+- scsslint ⚠️ (×1): already in the bank
+- wartRemover (×1): already in the bank
+- + events[evnt].name + (×1): not an answer: Template placeholder text, not a tool.
+- + item.title + (×1): not an answer: Template placeholder text, not a tool.
+- + menu.title + (×1): not an answer: Template placeholder text, not a tool.
+- 1.5k forks (×1): not an answer: Repository page text, not a tool.
+- A Comparison of Bug Finding Tools for Java (×1): not an answer: Title of a comparison paper, not a tool.
+- ABOUT (×1): not an answer: Website navigation text, not a tool.
+- AIP's security specific coverage is here (×1): not an answer: Page text, not a tool.
+- ANSI/ISO C Specification Language (×1): not an answer: A formal specification language, not an analysis tool.
+- ASL 2 (×1): not an answer: Anthropic's AI Safety Level 2, not a static analysis tool.
+- AWS CloudFormation Guard (×1): **to the Inbox** as AWS CloudFormation Guard (race): Policy-as-code tool that statically checks CloudFormation templates without deploying them.
+- Ability to run against binaries (×1): not an answer: Feature description, not a tool.
+- Ability to understand the libraries/frameworks you need (×1): not an answer: Feature description, not a tool.
+- About (×1): not an answer: Website navigation text, not a tool.
+- About NIST About Us Leadership (×1): not an answer: Website navigation text, not a tool.
+- Accept (×1): not an answer: UI button text, not a tool.
+- Access control issues (×1): not an answer: A vulnerability category, not a tool.
+- Accuracy (×1): not an answer: A property, not a tool.
+- Actions (×1): not an answer: Navigation text, not a tool.
+- Actions CI/CD and automation (×1): not an answer: Marketing text, not a tool.
+- Activity (×1): not an answer: Page text, not a tool.
+- All Features (×1): not an answer: Page text, not a tool.
+- All required code (×1): not an answer: Descriptive phrase, not a tool.
+- Ansible (×1): not an answer: An automation tool for configuration management, not a static analyser.
+- ApexSec Security Console (×1): **to the Inbox** (judge unsure) as ApexSec Security Console (heisenbug): Not recognised as a static analysis tool, so sent for review.
+- AppScan Source (×1): **to the Inbox** as AppScan Source (race): IBM's static application security testing (SAST) tool that analyses source code.
+- Appendix A (×1): not an answer: A document section heading, not a tool.
+- Application Security on Cloud (×1): not an answer: A generic phrase, not a named tool.
+- Availability as a plugin into preferred developer IDEs (×1): not an answer: Marketing page text, not a tool name.
+- Awesome Lists (×1): not an answer: A GitHub convention for curated lists, not a tool.
+- Awesome Static Analysis (×1): not an answer: A curated list of static analysis tools, not a tool itself.
+- BECOME A MEMBER (×1): not an answer: Website call to action, not a tool.
+- Become a corporate supporter (×1): not an answer: Website text, not a tool.
+- Benchmark (×1): not an answer: A generic word for a performance measurement, not a named tool.
+- Blog (×1): not an answer: A website section, not a tool.
+- BlueClosure BC Detect (×1): **to the Inbox** (judge unsure) as BlueClosure BC Detect (heisenbug): Appears to be a commercial code-scanning product, but I cannot confirm it analyses code statically.
+- Branches (×1): not an answer: A version control term, not a tool.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Navigation text from a website, not a tool.
+- Build Build with Copilot (×1): not an answer: Website text, not a tool.
+- Build with Copilot (×1): not an answer: Marketing text for a product feature, not a static analysis tool.
+- Buildings and construction (×1): not an answer: Unrelated to computing.
+- Business insights (×1): not an answer: Website text, not a tool.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a tool.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a tool.
+- C/C++ (×1): not an answer: Programming languages, not a tool.
+- CAST AIP (×1): **to the Inbox** as CAST AIP (race): CAST Application Intelligence Platform is a real commercial tool that analyses source code for quality and structural flaws.
+- CAST Application Intelligence Platform (×1): the model's name 'CAST AIP' is **in the Inbox only: still rejected in play**: The full name of CAST AIP, a real commercial source code analysis platform.
+- CC-BY-3.0 (×1): not an answer: A Creative Commons license, not a tool.
+- CHAPTERS (×1): not an answer: A document or video heading, not a tool.
+- CHECK (×1): not an answer: A generic word; the C testing framework Check is not a static analyser.
+- CHIPS for America Initiative (×1): not an answer: A US government funding program, not a tool.
+- CNAME (×1): not an answer: A DNS record type, not a static analysis tool.
+- CONTACT (×1): not an answer: A generic page or menu label, not a tool.
+- CONTRIBUTING.md (×1): not an answer: A repository documentation file, not a tool.
+- CSS (×1): not an answer: A stylesheet language, not a static analysis tool.
+- CSS/SASS/SCSS (×1): not an answer: A list of stylesheet languages, not a tool.
+- CSV (×1): not an answer: A data file format, not a tool.
+- Can it be integrated into the developer's IDE? (×1): not an answer: A question about a tool's feature, not the name of a tool.
+- Can it be run continuously and automatically? (×1): not an answer: A question about a tool's feature, not the name of a tool.
+- Can it run against binaries instead of source? (×1): not an answer: A question about a tool's feature, not the name of a tool.
+- Careers Student programs (×1): not an answer: Website navigation text, not a tool.
+- Certifications (×1): not an answer: Website navigation text, not a tool.
+- Changelog (×1): not an answer: A release notes file or concept, not a tool.
+- Code (×1): not an answer: A generic word, not a named tool.
+- Code Dx (×1): **to the Inbox** as Code Dx (leak): Code Dx is a commercial application security tool that aggregates and runs static analysis.
+- Code Quality Checker Tools For PHP Projects (×1): not an answer: A page title describing a category, not a named tool.
+- Code Quality Quality analysis (×1): not an answer: Generic descriptive page text, not a named tool.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A feature description, not a named tool.
+- CodeSonar from GrammaTech (×1): the model's name 'CodeSonar' is already in the bank: CodeSonar is GrammaTech's commercial static analysis tool for finding bugs and security flaws in source and binaries.
+- Codesake Dawn (×1): **to the Inbox** as Codesake Dawn (heisenbug): Codesake Dawn is an open-source static security analyzer for Ruby on Rails applications.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product for cloud dev environments, not a static analysis tool.
+- CoffeeScript (×1): not an answer: A programming language, not a static analysis tool.
+- Communications Technology Laboratory (×1): not an answer: An organisation name, not a tool.
+- Community (×1): not an answer: Generic website text, not a tool.
+- Community Forum (×1): not an answer: Generic website text, not a tool.
+- Company About (×1): not an answer: Website navigation text, not a tool.
+- Compilation instructions (×1): not an answer: A documentation section heading, not a tool.
+- Computer Security Division (×1): not an answer: A NIST organisational division, not a tool.
+- Computer Security Resource Center (×1): not an answer: A NIST website, not a tool.
+- Conditionally free for FOSS (×1): not an answer: A licensing phrase, not a tool.
+- Configuration Management (×1): not an answer: A general practice, not a named tool.
+- Congressionally Identified Project Program (×1): not an answer: A funding or programme label, not a tool.
+- Contact (×1): not an answer: A generic website navigation link, not a tool.
+- Contrast Assess (×1): not an answer: Contrast Assess is an IAST product that instruments running applications, so it does not analyse code without running it.
+- Contributing (×1): not an answer: A documentation section heading, not a tool.
+- Contribution Guidelines (×1): not an answer: A documentation page, not a tool.
+- Contributors (×1): not an answer: A generic term for people, not a tool.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Marketing page text, not a static analysis tool.
+- Coverity Code Advisor (×1): **to the Inbox** as Coverity Code Advisor (leak): A Synopsys IDE-integrated product for Coverity's static analysis, so it is a named static analysis tool.
+- Crystal (×1): not an answer: A programming language, not a static analysis tool.
+- Customer Stories (×1): not an answer: A website page title, not a tool.
+- Customer support (×1): not an answer: A generic service term, not a tool.
+- Customize Copilot (×1): not an answer: A UI or settings phrase, not a tool.
+- Cybersecurity and Privacy (×1): not an answer: A subject area, not a tool.
+- DAST Tools (×1): not an answer: A category of dynamic analysis tools, not a named static analysis tool.
+- Dart (×1): not an answer: A programming language, not a static analysis tool.
+- DatabaseConsistency (×1): **to the Inbox** (judge unsure) as DatabaseConsistency (race): Possibly the database_consistency Ruby gem, which checks models against schema, but I cannot confirm it.
+- Deep Dive (×1): not an answer: A generic phrase, not a tool.
+- Developer articles (×1): not an answer: A website section name, not a tool.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a tool.
+- Do not share my personal information (×1): not an answer: A privacy notice phrase, not a tool.
+- Dockerfile (×1): not an answer: A Dockerfile is a build-script file format, not an analysis tool.
+- Dockerlint (×1): **to the Inbox** as Dockerlint (heisenbug): A linter that checks Dockerfiles for best-practice problems without building or running them.
+- Docs (×1): not an answer: Generic word for documentation, not a named tool.
+- Documentation (×1): not an answer: Generic word for documentation, not a named tool.
+- Does it require a fully buildable set of source? (×1): not an answer: A question about a tool, not the name of one.
+- Does it understand the libraries/frameworks you use? (×1): not an answer: A question about a tool, not the name of one.
+- Dynamic program analysis (×1): not an answer: A category that runs code, the opposite of what the prompt asks for.
+- EPUB (×1): not an answer: An ebook file format, not a code analysis tool.
+- EPUBCheck (×1): not an answer: Validates EPUB ebook files, not source or binary code.
+- EVENTS (×1): not an answer: Page navigation text, not a tool.
+- Ease of setup/use (×1): not an answer: A criterion for evaluating tools, not a tool.
+- EasyCodingStandard (×1): **to the Inbox** as EasyCodingStandard (race): A PHP tool that checks and fixes code style without running the code.
+- Edit on GitHub (×1): not an answer: Page interface text, not a tool.
+- Elixir (×1): not an answer: A programming language, not an analysis tool.
+- Elm (×1): not an answer: A programming language, not an analysis tool.
+- Embedded C Coding Standard (×1): not an answer: A coding standard document, not a tool.
+- English (×1): not an answer: A natural language, not a tool.
+- Enterprises (×1): not an answer: Page text about customers, not a tool.
+- Env (×1): not an answer: The env shell command, which does not analyse code.
+- Erlang (×1): not an answer: A programming language, not an analysis tool.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page navigation text, not a tool.
+- Events & webinars (×1): not an answer: Page navigation text, not a tool.
+- Explore Trending repos (×1): not an answer: Page navigation text, not a tool.
+- Financial services (×1): not an answer: Industry category, not a tool.
+- Flawfinder Flawfinder (×1): the model's name 'Flawfinder' is already in the bank: A security scanner that finds flaws in C/C++ source by static inspection.
+- Flawfinder site has links to other tools (×1): not an answer: This is page text from a website, not a named tool.
+- Fork 118 (×1): not an answer: This is a GitHub UI label, not a tool.
+- Fortify Static Code Analyzer (×1): **to the Inbox** as Fortify Static Code Analyzer (leak): A commercial static application security testing tool from Micro Focus/OpenText, sold as Fortify SCA.
+- Free for Open Source Application Security Tools (×1): not an answer: This is a title or list heading, not a single named tool.
+- GPL v3 (×1): not an answer: This is a software licence, not a tool.
+- General Disclaimer (×1): not an answer: This is page text, not a tool.
+- GitGuardian for Internal Repositories Monitoring (×1): the model's name 'GitGuardian' is **in the Inbox only: still rejected in play**: GitGuardian is a real tool that scans repository source for leaked secrets without running the code.
+- GitHub (×1): not an answer: GitHub is a hosting platform, not a static analysis tool, although it offers CodeQL.
+- GitHub Advanced Security Enterprise-grade code security (×1): **to the Inbox** as GitHub Advanced Security (leak): Its code scanning feature runs CodeQL, which analyses source code statically to find vulnerabilities.
+- GitHub Repository hosting (×1): not an answer: This describes a hosting service, not a static analysis tool.
+- GitHub Sponsors (×1): not an answer: This is a funding feature, not a tool.
+- GitHub Status (×1): not an answer: This is a status page, not a tool.
+- Go (×1): not an answer: Go is a programming language, not a static analysis tool, though it has tools such as go vet.
+- Google CodeSearchDiggity (×1): **to the Inbox** as CodeSearchDiggity (heisenbug): It is a Bishop Fox security tool that finds vulnerabilities in public source code through code search without running it.
+- Google's Closure Compiler (×1): **to the Inbox** as Closure Compiler (leak): Google's JavaScript compiler performs static type checking and warnings on source code without executing it.
+- Government (×1): not an answer: This is a generic word, not a tool.
+- GraphQL (×1): not an answer: GraphQL is a query language, not a static analysis tool.
+- Groovy (×1): not an answer: Groovy is a programming language, not a static analysis tool.
+- HCL Security AppScan Source (×1): the model's name 'AppScan Source' is **in the Inbox only: still rejected in play**: A static application security testing product now sold by HCL, previously IBM.
+- HOME (×1): not an answer: This is a navigation label, not a tool.
+- HTML (×1): not an answer: HTML is a markup language, not a tool.
+- HasMySecretLeaked (×1): not an answer: It checks whether a secret has leaked publicly and does not analyse code for bugs.
+- Haskell (×1): not an answer: Haskell is a programming language, not a static analysis tool.
+- Haskell Dockerfile Linter (×1): the model's name 'hadolint' is already in the bank: hadolint is a real Haskell linter that statically checks Dockerfiles.
+- Haxe (×1): not an answer: Haxe is a programming language and compiler, not a static analysis tool.
+- Hdiv Detection (×1): not an answer: A real security product, but it is a runtime (IAST) tool rather than one that analyses code without running it.
+- Healthcare (×1): not an answer: A industry sector, not a tool.
+- High numbers of false positives (×1): not an answer: A complaint about tools, not a tool.
+- History NIST Digital Archives (×1): not an answer: A NIST web archive, not a static analysis tool.
+- How hard is it to setup/use? (×1): not an answer: A question, not a tool.
+- IEC 61131-3 (×1): not an answer: An IEC standard for PLC programming languages, not a tool.
+- ISO 26262 (×1): not an answer: An automotive functional safety standard, not a tool.
+- Information Quality Standards (×1): not an answer: A generic category of standards, not a tool.
+- Information Technology Laboratory (×1): not an answer: The NIST division, not a tool.
+- Insecure use of cryptography (×1): not an answer: A vulnerability category, not a tool.
+- Insights (×1): not an answer: A generic word for a feature, not a named tool.
+- Integrated development environment (×1): not an answer: A category of software, not a named tool.
+- Integrations (×1): not an answer: A generic word, not a tool.
+- Issues 5 (×1): not an answer: Not a tool.
+- Java (×1): not an answer: A programming language, not a tool.
+- JavaScript (×1): not an answer: A programming language, not a tool.
+- Join (×1): not an answer: Not a tool.
+- Kotlin (×1): not an answer: A programming language, not a tool.
+- LICENSE.md (×1): not an answer: A file name, not a tool.
+- Laboratory Accreditation (×1): not an answer: A process, not a tool.
+- Language Agnostic (×1): not an answer: A property, not a tool.
+- LintHTML (×1): **to the Inbox** as LintHTML (race): A real HTML linter (linthtml) that checks markup statically without running the page.
+- Linters (×1): not an answer: A generic category, not a named tool.
+- Linters Language Agnostic (×1): not an answer: A generic category with a stray phrase, not a named tool.
+- List of software development philosophies (×1): not an answer: A Wikipedia-style list title, not a tool.
+- List of tools for static code analysis (×1): not an answer: A generic description of a category, not a named tool.
+- Lua (×1): not an answer: A programming language, not a static analysis tool.
+- MAKE A DONATION (×1): not an answer: Website button text.
+- Major Programs CHIPS for America Initiative (×1): not an answer: NIST webpage text about a funding program, not a tool.
+- Manage cookies (×1): not an answer: Cookie banner text.
+- Manufacturing (×1): not an answer: A general industry word, not a tool.
+- Manufacturing Extension Partnership (×1): not an answer: A NIST outreach program, not a code analysis tool.
+- Markdown (×1): not an answer: A markup language, not a static analysis tool.
+- Material Measurement Laboratory (×1): not an answer: A NIST laboratory, not a software tool.
+- Mathematics and statistics (×1): not an answer: A general subject area, not a tool.
+- Measurements and Standards (×1): not an answer: A general topic, not a tool.
+- Meziantou.Analyzer (×1): **to the Inbox** as Meziantou.Analyzer (race): A real Roslyn-based C# static analyzer NuGet package by Gérald Barré.
+- Mini-review of Java Bug Finders (×1): not an answer: An article title, not a named tool.
+- Misspelled Words In Context (×1): not an answer: A descriptive phrase, not a named code analysis tool.
+- NET Security Guard (×1): **to the Inbox** (judge unsure) as NET Security Guard (race): Possibly a .NET security analyzer, but I cannot confirm it is a real named tool.
+- NIST Center for Neutron Research (×1): not an answer: A NIST research facility, not a software tool.
+- NIST's list of Source Code Security Analysis Tools (×1): not an answer: A NIST webpage listing tools, not a single named tool.
+- NIST’s list of Source Code Security Analysis Tools (×1): not an answer: A NIST webpage listing tools, not a single named tool.
+- Name (×1): not an answer: A generic word, not a tool.
+- National Institute of Standards and Technology (×1): not an answer: A government agency, not a software tool.
+- National Vulnerability Database (×1): not an answer: A vulnerability database, not a static analysis tool.
+- Nonprofits (×1): not an answer: A general organization type, not a tool.
+- Notifications (×1): not an answer: UI text, not a tool.
+- OSSTMM (×1): not an answer: A security testing methodology manual, not a static analysis tool.
+- OWASP Benchmark score (×1): not an answer: A scoring metric, not a tool.
+- OWASP LAPSE Project (×1): **to the Inbox** as OWASP LAPSE (race): OWASP LAPSE was an Eclipse plugin for security-focused static analysis of Java code.
+- OWASP O2 Platform (×1): **to the Inbox** as OWASP O2 Platform (heisenbug): The OWASP O2 Platform integrates static code analysis and security scanning tools.
+- OWASP Orizon Project (×1): **to the Inbox** as OWASP Orizon Project (heisenbug): OWASP Orizon was a Java static code analysis project.
+- OWASP SonarQube Project (×1): the model's name 'SonarQube' is already in the bank: SonarQube is a well-known static analysis tool for bugs, code smells and vulnerabilities.
+- OWASP Source Code Analysis Tools (×1): not an answer: This is an OWASP page listing tools, not a single named program.
+- OWASP Top Ten (×1): not an answer: This is a list of web security risks, not a tool.
+- OWASP WAP-Web Application Protection (×1): the model's name 'WAP' is already in the bank: WAP (Web Application Protection) is a PHP static analysis tool for detecting input-validation vulnerabilities.
+- Objective-C (×1): not an answer: This is a programming language, not a tool.
+- Office of Advanced Manufacturing (×1): not an answer: This is a government office, not a tool.
+- Office of Weights and Measures (×1): not an answer: This is a government office, not a tool.
+- OpenStack (×1): not an answer: This is a cloud infrastructure platform, not a static analysis tool.
+- OpenStaticAnalyzer (×1): **to the Inbox** as OpenStaticAnalyzer (race): OpenStaticAnalyzer is an open-source static analysis tool for code quality and metrics.
+- Other criteria such as (×1): not an answer: This is an incomplete phrase, not a tool.
+- PHP (×1): not an answer: This is a programming language, not a tool.
+- PHP Coding Standards Fixer (×1): **to the Inbox** as PHP Coding Standards Fixer (leak): PHP-CS-Fixer statically analyses PHP source for style violations.
+- PHP Mess Detector (×1): **to the Inbox** as PHP Mess Detector (leak): PHP Mess Detector (PHPMD) statically analyses PHP code for code smells and possible bugs.
+- PHP Refactoring Browser ⚠️ (×1): **to the Inbox** (judge unsure) as PHP Refactoring Browser (heisenbug): It is a real PHP source-analysis tool, but it targets refactoring rather than finding bugs, style problems or vulnerabilities, so it is borderline.
+- PHP Semantic Versioning Checker (×1): **to the Inbox** as PHP Semantic Versioning Checker (heisenbug): It statically analyses PHP source to detect backward-compatibility breaks between versions.
+- PITSS.CON (×1): **to the Inbox** as PITSS.CON (heisenbug): PITSS.CON is a commercial static code analysis tool.
+- PRIVACY (×1): not an answer: This is a concept, not a tool.
+- PROJECTS (×1): not an answer: This is a generic word, not a tool.
+- PT Application Inspector (×1): **to the Inbox** as PT Application Inspector (heisenbug): PT Application Inspector is Positive Technologies' static application security testing tool.
+- Parasoft Test (×1): **to the Inbox** (judge unsure) as Parasoft Test (heisenbug): Parasoft sells static analysis products, but 'Parasoft Test' is not clearly a named static analysis tool.
+- Partners (×1): not an answer: This is a generic word, not a tool.
+- Perl (×1): not an answer: This is a programming language, not a tool.
+- Perltidy (×1): not an answer: A Perl code formatter that reflows source, not a tool that finds bugs, style problems, or vulnerabilities.
+- Physical Measurement Laboratory (×1): not an answer: A NIST division, not a software tool.
+- Polymer (×1): not an answer: A Google web components library, not a static analyzer.
+- Polymer-analyzer (×1): **to the Inbox** as Polymer Analyzer (heisenbug): Polymer project's static analyzer for parsing and checking Polymer web component source without running it.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing page text, not a tool name.
+- Prerequisite (×1): not an answer: A general word, not a tool.
+- Pricing (×1): not an answer: Website page text, not a tool.
+- Privacy (×1): not an answer: Website page text, not a tool.
+- Program Verification Systems (×1): not an answer: A generic category phrase, not a specific named tool.
+- Project Wallace CSS Analyzer (×1): **to the Inbox** as Project Wallace CSS Analyzer (heisenbug): Project Wallace's CSS Analyzer statically analyses stylesheet source for metrics and quality issues.
+- Pug (×1): not an answer: A template engine, not a static analyzer.
+- Pull requests 25 (×1): not an answer: GitHub UI text, not a tool.
+- Puma Scan Professional (×1): **to the Inbox** as Puma Scan Professional (heisenbug): Puma Scan is a Visual Studio static application security analysis tool for .NET source code.
+- Puppet (×1): not an answer: A configuration management platform, not a static analyzer.
+- Python (×1): not an answer: A programming language, not a tool.
+- Qualys Container Security (×1): not an answer: A commercial container vulnerability scanning product, not a source or binary code analyzer.
+- Quantum information science (×1): not an answer: A research field, not a tool.
+- README (×1): not an answer: A documentation file, not a tool.
+- README.md (×1): not an answer: A documentation file, not a tool.
+- RIPS Code Analysis (×1): the model's name 'RIPS' is already in the bank: RIPS is a commercial static analysis tool for finding security vulnerabilities in PHP source code.
+- Readme (×1): not an answer: A documentation file, not a tool.
+- Red-Database-Security (×1): not an answer: A database security company or service, not a code analysis tool.
+- Rego (×1): not an answer: A policy query language for Open Policy Agent, not a static analyzer.
+- Reload (×1): not an answer: A general word, not a tool.
+- Report repository (×1): not an answer: A generic phrase, not a tool.
+- Requirement for buildable source code (×1): not an answer: Page text, not a tool.
+- Resource Standard Metrics (×1): **to the Inbox** as Resource Standard Metrics (leak): A commercial code-metrics analyser that inspects C, C++ and C# source without running it.
+- Resource center (×1): not an answer: Website navigation text, not a tool.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a tool.
+- Ruby (×1): not an answer: A programming language, not an analysis tool.
+- Rust (×1): not an answer: A programming language, not an analysis tool.
+- RustSec Advisory Database (×1): not an answer: A vulnerability database used by tools such as cargo-audit, not itself an analyser.
+- SAMATE-Source Code Security Analyzers (×1): not an answer: NIST's catalogue of analysers, not a single named tool.
+- SARIF (×1): not an answer: A results file format, not a tool.
+- SITEMAP (×1): not an answer: A website file or page element, not a tool.
+- SQL (×1): not an answer: A query language, not an analysis tool.
+- SQL injection flaws (×1): not an answer: A vulnerability class, not a tool.
+- SaltStack (×1): not an answer: A configuration management and automation platform, not a static analyser.
+- Sass (×1): not an answer: A CSS preprocessor, not an analysis tool.
+- Scala (×1): not an answer: A programming language, not an analysis tool.
+- Scanmycode CE (×1): **to the Inbox** (judge unsure) as ScanMyCode CE (heisenbug): Possibly a code-scanning product, but I cannot confirm it.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Product marketing text, not a tool name.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Product marketing text, not a tool name.
+- Security (×1): not an answer: A generic word, not a named tool.
+- Security and quality (×1): not an answer: Generic page text, not a tool.
+- See all industries (×1): not an answer: Website navigation text, not a tool.
+- Sentinel Source (×1): **to the Inbox** (judge unsure) as Sentinel Source (heisenbug): I do not recognise this as a static analysis tool, so it needs review.
+- Shell (×1): not an answer: A command interpreter, not an analysis tool.
+- Sign up (×1): not an answer: Website button text, not a tool.
+- Sink Tank (×1): **to the Inbox** (judge unsure) as Sink Tank (heisenbug): I do not recognise this name and it may be a joke or page text, so it needs review.
+- Skip to content (×1): not an answer: Web page navigation text, not a tool.
+- Small and medium teams (×1): not an answer: Page text about a customer segment, not a tool.
+- SmartDec Scanner (×1): **to the Inbox** (judge unsure) as SmartDec Scanner (heisenbug): Possibly a code-scanning product from the SmartDec family, but I cannot confirm it.
+- SonarAnalyzer.CSharp (×1): **to the Inbox** as SonarAnalyzer.CSharp (leak): SonarSource's Roslyn-based C# static analyzer, distributed as a NuGet package.
+- Source Code Security Analysis (×1): not an answer: Generic phrase describing an activity, not a named program.
+- Source Code documentation (×1): not an answer: Describes documentation, not a tool.
+- Source Patrol (×1): **to the Inbox** (judge unsure) as Source Patrol (heisenbug): Possibly a source-code similarity or plagiarism checker, which may not count as static analysis; I cannot confirm it.
+- Source code analysis (×1): not an answer: Generic activity, not a named tool.
+- Standard Reference Instruments (×1): not an answer: Physical measurement standards, not software.
+- Standard Reference Materials (×1): not an answer: Physical reference materials, not software.
+- Star (×1): not an answer: GitHub interface text, not a tool.
+- Star 1.1k (×1): not an answer: GitHub star counter text, not a tool.
+- Startups (×1): not an answer: Page text about a company type, not a tool.
+- Static Source Code Analysis Tools for C (×1): not an answer: A category title, not a single named program.
+- Status (×1): not an answer: Page navigation text, not a tool.
+- Store (×1): not an answer: Page navigation text, not a tool.
+- Support Customer support (×1): not an answer: Page text, not a tool.
+- Swift (×1): not an answer: A programming language, not a static analysis tool.
+- Tags (×1): not an answer: Page navigation text, not a tool.
+- Technology Partnerships Office (×1): not an answer: An organisation's office, not a tool.
+- Template-Languages (×1): not an answer: Page text or topic label, not a tool.
+- Terms (×1): not an answer: Page navigation text, not a tool.
+- Thunderscan SAST (×1): **to the Inbox** (judge unsure) as Thunderscan SAST (heisenbug): Sounds like a SAST product, but I cannot confirm it exists.
+- Training (×1): not an answer: Page navigation text, not a tool.
+- Trending repos (×1): not an answer: GitHub page text, not a tool.
+- Trust Center (×1): not an answer: A vendor trust/security web page, not an analysis program.
+- Tsunami Security Scanner (×1): not an answer: Google's Tsunami is a dynamic network vulnerability scanner that probes running services.
+- Tuli ⚠️ (×1): **to the Inbox** (judge unsure) as Tuli (heisenbug): Not recognised, so I cannot confirm it is a static analysis tool.
+- TypeScript (×1): **to the Inbox** as TypeScript (npe): The tsc compiler's type checker finds type errors in source code without running it.
+- Unlicense (×1): not an answer: A software license, not a tool.
+- Unlicense license (×1): not an answer: A software license, not a tool.
+- User Facilities NIST Center for Neutron Research (×1): not an answer: A research facility, not a software tool.
+- User-specified assertions (×1): not an answer: A generic concept, not a named program.
+- Veracode Static Analysis (×1): **to the Inbox** as Veracode Static Analysis (leak): Veracode's commercial SAST product analyses code without executing it.
+- Verilog/SystemVerilog (×1): not an answer: Hardware description languages, not analysis programs.
+- View all files (×1): not an answer: A UI label, not a tool.
+- Visual Studio Code extension (×1): not an answer: A generic category, not a named program.
+- VisualCodeGrepper (×1): **to the Inbox** as VisualCodeGrepper (race): VCG is an open-source static code analyser for C/C++, C#, Java and PL/SQL that finds security flaws.
+- Vulnerability Disclosure (×1): not an answer: A process or policy, not a tool.
+- Watch (×1): not an answer: A generic word, not a named analysis program.
+- WhiteHat Application Security Platform (×1): **to the Inbox** as WhiteHat Sentinel (race): WhiteHat Sentinel's platform includes Sentinel Source, a commercial static (SAST) code analyser.
+- Why GitHub (×1): not an answer: A GitHub marketing page, not an analysis tool.
+- YAML (×1): not an answer: A data serialisation format, not a program.
+- abstract interpretation (×1): not an answer: An analysis technique, not a named program.
+- alex ⚠️ (×1): not an answer: A prose linter for insensitive wording, which analyses text rather than source or binary code.
+- analysis-tools-dev (×1): not an answer: A GitHub organisation or site name, not a tool.
+- analysis-tools.dev (×1): not an answer: A website catalogue of tools, not a tool itself.
+- awesome-dynamic-analysis (×1): not an answer: A curated list of dynamic analysis tools, not a tool.
+- awesome-linters.hugomartins.io/ (×1): not an answer: A website listing linters, not a tool.
+- beautification (×1): not an answer: A generic concept, not a named program.
+- brittany ⚠️ (×1): not an answer: Brittany is a Haskell source formatter, not a tool that analyses code to find bugs or vulnerabilities.
+- cargo udeps (×1): **to the Inbox** as cargo-udeps (race): A Rust Cargo subcommand that statically finds unused dependencies in crates.
+- cargo-semver-checks (×1): **to the Inbox** as cargo-semver-checks (race): A Rust Cargo subcommand that statically checks crate API changes for semver violations.
+- cargo-spellcheck (×1): **to the Inbox** as cargo-spellcheck (race): A Rust Cargo subcommand that checks spelling in source doc comments and markdown.
+- cfn_nag ⚠️ (×1): **to the Inbox** as cfn_nag (race): A static analysis tool that scans CloudFormation templates for security issues.
+- code analysis (×1): not an answer: A generic activity, not a named program.
+- code comparing (×1): not an answer: A generic activity, not a named program.
+- code inspection (×1): not an answer: A generic review technique, not a named program.
+- code smells (×1): not an answer: A concept describing poor code structure, not a tool.
+- cohesion ⚠️ (×1): not an answer: Cohesion is a software metric concept, not a named tool.
+- comparison of integrated development environments (×1): not an answer: A comparison article or activity, not a named program.
+- composer-dependency-analyser (×1): **to the Inbox** as composer-dependency-analyser (race): A PHP tool that statically analyses Composer dependencies for unused or undeclared packages.
+- constraint satisfaction (×1): not an answer: A problem-solving technique, not a named program.
+- contribution criteria (×1): not an answer: A project policy concept, not a tool.
+- conventional commit format (×1): not an answer: A commit message specification, not a tool.
+- cpp-linter-action (×1): **to the Inbox** as cpp-linter-action (race): A GitHub Action that runs clang-tidy and clang-format linting on C and C++ code.
+- cqmetrics ⚠️ (×1): **to the Inbox** (judge unsure) as cqmetrics ⚠️ (race): Possibly a C/C++ code metrics tool, but I cannot confirm it from memory.
+- dataflow analyzer (×1): not an answer: A generic technique name, not a specific named program.
+- deadcode ⚠️ (×1): **to the Inbox** as deadcode (race): A Go tool that statically finds unreachable or unused code.
+- deductive verification (×1): not an answer: A formal methods technique, not a named program.
+- dephpend ⚠️ (×1): **to the Inbox** as dephpend (race): A PHP tool that statically analyses dependencies between classes and namespaces.
+- description (×1): not an answer: A generic word, not a tool.
+- directed graphs (×1): not an answer: A data structure, not a program.
+- ember-template-lint (×1): **to the Inbox** as ember-template-lint (race): A linter that statically checks Ember Handlebars templates for problems and style issues.
+- es6-plato ⚠️ (×1): **to the Inbox** as es6-plato (race): An ES6-capable fork of Plato, a JavaScript static analysis and complexity reporting tool.
+- exakat ⚠️ (×1): **to the Inbox** as Exakat (race): Exakat is a real PHP static analysis tool that inspects source code for bugs and code smells.
+- examines source code to (×1): not an answer: This is a fragment of a description, not a named tool.
+- fixes common static analysis issues (×1): not an answer: This is a generic phrase describing a purpose, not a named tool.
+- formal methods (×1): not an answer: Formal methods is a category of techniques, not a named program.
+- gawk --lint (×1): **to the Inbox** as gawk (leak): GNU awk's --lint option statically warns about questionable constructs in awk programs without running them.
+- go tool vet --shadow (×1): the model's name 'go vet' is already in the bank: go vet is Go's bundled static analysis tool, and --shadow enables its shadowed-variable check.
+- gochecknoglobals ⚠️ (×1): **to the Inbox** as gochecknoglobals (race): gochecknoglobals is a real Go linter that flags global variables.
+- gofmt -s (×1): **to the Inbox** as gofmt (npe): gofmt is Go's source checker and formatter, and -s applies simplification checks.
+- google-java-format (×1): **to the Inbox** as google-java-format (leak): google-java-format is a real Google tool that checks and reformats Java source against a style guide.
+- graphql-schema-linter (×1): **to the Inbox** as graphql-schema-linter (race): graphql-schema-linter is a real npm tool that statically lints GraphQL schema files.
+- http://csvlint.io (×1): not an answer: This is a URL for a CSV data validator, and CSV is data rather than source or binary code.
+- https://protofire.io (×1): not an answer: This is a company website, not a tool.
+- https://vuln.go.dev (×1): not an answer: This is the Go vulnerability database website, not an analysis tool.
+- impact analysis (×1): not an answer: Impact analysis is a general technique, not a named program.
+- ineffassign ⚠️ (×1): **to the Inbox** as ineffassign (race): ineffassign is a real Go tool that detects ineffectual assignments in source code.
+- instructions how to enable JavaScript in your web browser (×1): not an answer: This is page text, not a tool name.
+- ionide-analyzers (×1): **to the Inbox** as Ionide.Analyzers (heisenbug): Ionide.Analyzers is a real F# analyzers package from the Ionide project that runs static checks on F# code.
+- keep it organized (×1): not an answer: This is a generic phrase, not a tool name.
+- laser ⚠️ (×1): **to the Inbox** (judge unsure) as laser (heisenbug): I do not recognise a static analysis tool called laser, so a reviewer should check it.
+- limited security/data flow analysis (×1): not an answer: This is a description of an analysis approach, not a named program.
+- lll ⚠️ (×1): **to the Inbox** as lll (race): lll is a real Go linter that reports lines exceeding a length limit.
+- mdformat ⚠️ (×1): **to the Inbox** as mdformat (heisenbug): mdformat is a real Markdown formatter that checks and normalises Markdown files.
+- metadata-json-lint (×1): **to the Inbox** (judge unsure) as metadata-json-lint (heisenbug): It appears to be a real linter for CSVW metadata JSON, which is data rather than code, so a reviewer should decide.
+- minification (×1): not an answer: Minification is a transformation technique, not a named analysis tool.
+- misspell ⚠️ (×1): **to the Inbox** as misspell (leak): misspell is a real Go tool that finds common misspellings in source code and comments.
+- model checking (×1): not an answer: A verification technique, not a named program.
+- more than 1 in 6 of the top 1000 most-downloaded crates (×1): not an answer: Page text or a sentence fragment, not a tool name.
+- nakedret ⚠️ (×1): **to the Inbox** as nakedret (race): A Go linter that flags naked returns in functions.
+- nargs ⚠️ (×1): **to the Inbox** (judge unsure) as nargs (heisenbug): I don't recognise a static analysis tool by this name; it may be a Python argparse term.
+- nimfmt ⚠️ (×1): **to the Inbox** (judge unsure) as nimfmt (heisenbug): A Nim code formatter; I'm unsure it qualifies as analysis that finds bugs or problems.
+- npm-package-json-lint (×1): **to the Inbox** as npm-package-json-lint (heisenbug): An npm linter that checks package.json files for problems.
+- permissive (×1): not an answer: An adjective, not a tool name.
+- php-static-analysis-tools (×1): **to the Inbox** (judge unsure) as php-static-analysis-tools (heisenbug): Sounds like a curated list of PHP tools rather than a single named program.
+- php7cc ⚠️ (×1): **to the Inbox** as php7cc (heisenbug): A static PHP 7 compatibility checker.
+- phpca ⚠️ (×1): **to the Inbox** as PHPCA (heisenbug): PHP Code Analyzer, a static analysis tool for PHP source.
+- phpcpd ⚠️ (×1): **to the Inbox** as phpcpd (race): PHP Copy/Paste Detector, a static analysis tool by Sebastian Bergmann.
+- phpcs-security-audit (×1): **to the Inbox** as phpcs-security-audit (heisenbug): A PHP_CodeSniffer ruleset that finds security vulnerabilities in PHP source.
+- phpdcd ⚠️ (×1): **to the Inbox** as phpdcd (race): PHP Dead Code Detector, a static analysis tool by Sebastian Bergmann.
+- phpsa ⚠️ (×1): **to the Inbox** as phpsa (heisenbug): A PHP static analyser that inspects source without executing it.
+- plato ⚠️ (×1): **to the Inbox** as Plato (race): A JavaScript source analysis tool that reports complexity metrics.
+- post-conditions (×1): not an answer: A programming concept, not a named tool.
+- postconditions (×1): not an answer: A programming concept, not a named tool.
+- postcss-bem-linter (×1): **to the Inbox** as postcss-bem-linter (heisenbug): A PostCSS plugin that lints CSS for BEM naming conventions.
+- pre (×1): not an answer: A fragment or prefix, not a tool name.
+- pre-commit-config.yaml (×1): not an answer: A configuration file, not a program.
+- program assertions (×1): not an answer: A technique, not a named tool.
+- program slicer (×1): not an answer: A generic technique or tool category with no specific named program.
+- race conditions (×1): not an answer: A bug class, not a tool.
+- rails_best_practices (×1): **to the Inbox** as rails_best_practices (race): A Ruby gem that statically analyses Rails code for best-practice violations.
+- range checking (×1): not an answer: A technique, not a named tool.
+- rco ⚠️ (×1): **to the Inbox** (judge unsure) as rco ⚠️ (heisenbug): I don't recognise this as a named static analysis tool.
+- reStructuredText (×1): not an answer: It is a markup language, not an analysis tool.
+- reStructuredText Lint (×1): **to the Inbox** as reStructuredText Lint (race): A named linter (restructuredtext-lint) that checks reST documents without running them.
+- redundant code (×1): not an answer: A code smell, not a named tool.
+- regular algebra (×1): not an answer: A mathematical topic, not a tool.
+- ruby-lint ⚠️ (×1): **to the Inbox** as ruby-lint (race): A named Ruby static analysis and linting gem that checks code without running it.
+- run time errors (×1): not an answer: A category of bug, not a tool.
+- runtime (×1): not an answer: A generic term, not a tool.
+- runtime errors (×1): not an answer: A category of bug, not a tool.
+- runtime monitoring (×1): not an answer: A dynamic technique, not a static tool and not a named program.
+- rust-toolchain.toml (×1): not an answer: A configuration file, not a tool.
+- software analyzers (×1): not an answer: A generic category, not a named tool.
+- sound (×1): not an answer: A generic word, not a named tool.
+- source code (×1): not an answer: The input to analysis, not a tool.
+- static analysis tools (×1): not an answer: The generic category itself, not a named tool.
+- static program analysis (×1): not an answer: The field of study, not a named tool.
+- static-analysis Public Sponsor (×1): not an answer: Page text, not a tool.
+- static-analyzers (×1): not an answer: A generic category, not a named tool.
+- static-code-analysis (×1): not an answer: A generic category, not a named tool.
+- stc ⚠️ (×1): **to the Inbox** (judge unsure) as stc ⚠️ (heisenbug): I don't recognise this as a named static analysis tool.
+- syntax checker (×1): not an answer: A generic tool type, not a named program.
+- terraform-compliance (×1): **to the Inbox** as terraform-compliance (race): A named BDD compliance tool that checks Terraform code and plans without deploying them.
+- test cases (×1): not an answer: A testing artifact, not a tool.
+- theorem proving (×1): not an answer: A technique, not a named tool.
+- this issue (×1): not an answer: Not a tool; a phrase with no relation to the question.
+- trial version (×1): not an answer: A generic phrase for a software licence type, not a named static analysis tool.
+- twig-lint ⚠️ (×1): **to the Inbox** as twig-lint (race): A real linter for Twig template source code, which reports style and error problems without rendering the templates.
+- vscode-verilog-hdl-support (×1): **to the Inbox** (judge unsure) as vscode-verilog-hdl-support (race): A real VS Code extension for Verilog that includes linting, but I cannot confirm it counts as a static analysis tool rather than editor support.
+- wasm-language-tools (×1): **to the Inbox** (judge unsure) as wasm-language-tools (race): Likely a WebAssembly text-format language server with diagnostics, but I cannot confirm its scope as a static analysis tool.
+- wemake-python-styleguide (×1): **to the Inbox** as wemake-python-styleguide (race): A real flake8 plugin that statically checks Python source for style problems and bug-prone patterns.
+- xenon ⚠️ (×1): **to the Inbox** as Xenon (race): A real Python tool that statically measures cyclomatic complexity of source code and enforces thresholds.
+- yardstick ⚠️ (×1): **to the Inbox** (judge unsure) as yardstick (race): I recognise the name from Ruby documentation-coverage and benchmarking contexts but cannot confirm a static analysis tool by this name.

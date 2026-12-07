@@ -1,0 +1,1379 @@
+# Missed-guess triage: black-computing-pioneer.md (2026-12-06)
+
+## black-computing-pioneer · Name a Black pioneer in computing
+
+- 1954–1968 Civil Rights Movement (×1): not an answer: A historical event, not a person.
+- 1954–1968 Civil Rights Movement Montgomery bus boycott (×1): not an answer: A historical event, not a person.
+- A. Oveta Fuller (×1): **to the Inbox** as A. Oveta Fuller (race): American computer scientist, a Black woman pioneer in the field.
+- A. Philip Randolph (×1): not an answer: A labor leader and civil rights activist, not a computing figure.
+- AWM/MAA Falconer Lecturer (×1): not an answer: A lecture award, not a person.
+- Abebe (×1): not an answer: An ambiguous given name with no computing link.
+- Abolitionism in the United States (×1): not an answer: A historical movement, not a person.
+- Academic study (×1): not an answer: A generic phrase, not a person.
+- Acid (×1): not an answer: A chemical or generic word, not a person.
+- Actors (×1): not an answer: A generic category, not a person.
+- Ada Lovelace Award (×1): not an answer: An award, not a person.
+- Adam Clayton Powell Jr (×1): not an answer: A politician and civil rights figure, not a computing pioneer.
+- Adams (×1): not an answer: Too ambiguous to identify a computing pioneer.
+- Adia Benton (×1): not an answer: An anthropologist and global health scholar, not known as a computing pioneer.
+- Adkins (×1): not an answer: Too ambiguous to identify a computing pioneer.
+- Adrian Hill (×1): not an answer: No known link to computing pioneering.
+- Adrienne Stiff-Roberts (×1): not an answer: Not confidently identified as a notable computing pioneer.
+- Affirlachians Black Ozarkers (×1): not an answer: A cultural group, not a person.
+- Affrilachians Black Ozarkers (×1): not an answer: A cultural group, not a person.
+- Africa (×1): not an answer: A continent, not a person.
+- Africa Gambia (×1): not an answer: A place name, not a person.
+- African (×1): not an answer: A generic adjective, not a person.
+- African American (×1): not an answer: A demonym, not a person.
+- African American Language (×1): not an answer: A linguistic variety, not a person.
+- African American founding fathers (×1): not an answer: A group label, not a specific person.
+- African American women (×1): not an answer: A demographic group, not a named individual.
+- African American women in computer science (×1): not an answer: A category of people, not a named individual.
+- African American women scientists and inventors (×1): not an answer: A category of people, not a named individual.
+- African Americans (×1): not an answer: A demographic group, not a named individual.
+- African Americans Activists (×1): not an answer: A category of people, not a named individual.
+- African Diaspora Religions (×1): not an answer: A set of religions, not a person.
+- African Hebrew Israelites (×1): not an answer: A religious movement, not a person.
+- African women (×1): not an answer: A demographic group, not a named individual.
+- African-American English (×1): not an answer: A dialect of English, not a person.
+- African-American Jews (×1): not an answer: A demographic group, not a named individual.
+- African-American Jews Afro-Romani Black Mennonites Blaxicans (×1): not an answer: A list of demographic groups, not a named individual.
+- African-American Muslims (×1): not an answer: A demographic group, not a named individual.
+- African-American Southerners (×1): not an answer: A demographic group, not a named individual.
+- African-American Vernacular English (×1): not an answer: A dialect of English, not a person.
+- African-American Vernacular English Ebonics (×1): not an answer: A dialect of English, not a person.
+- African-American beauty (×1): not an answer: A cultural concept, not a person.
+- African-American beauty Black is beautiful (×1): not an answer: A cultural concept, not a person.
+- African-American businesses (×1): not an answer: A category of organizations, not a person.
+- African-American firsts (×1): not an answer: A category of achievements, not a person.
+- African-American firsts Mayors (×1): not an answer: A category of achievements and offices, not a person.
+- African-American hair (×1): not an answer: A cultural topic, not a person.
+- African-American hair Good hair (×1): not an answer: A cultural topic, not a person.
+- Afro-Diasphoric Religions (×1): not an answer: A set of religions, not a person.
+- Afro-Diasphoric Religions Hoodoo (×1): not an answer: A set of religious practices, not a person.
+- Afro-Latinos Blaxicans (×1): not an answer: A list of demographic groups, not a named individual.
+- Afro-Seminole Creole (×1): not an answer: A language/people group, not a person.
+- Agriculture history (×1): not an answer: A subject, not a person.
+- Aisha Bowe (×1): not an answer: Known as an aerospace engineer and entrepreneur, not as a computing pioneer.
+- Akransas Alabama Ark-La-Tex Cane River Louisiana Mississippi (×1): not an answer: A list of regions, not a person.
+- Al Sharpton (×1): not an answer: A civil rights activist and broadcaster, not a computing figure.
+- Alabama (×1): not an answer: A U.S. state, not a person.
+- Alabama Cajans (×1): not an answer: A cultural group, not a person.
+- Albania (×1): not an answer: A country, not a person.
+- Alberta Jones Seaton (×1): not an answer: Not recognised as a notable computing figure.
+- Alcorn (×1): not an answer: A place or institution name, not a person.
+- Alcorn State University (×1): not an answer: A university, not a person.
+- Alexa Canady (×1): not an answer: Known as a neurosurgeon, not a computing pioneer.
+- Alfreda Johnson Webb (×1): not an answer: Not recognised as a notable computing figure.
+- Algorithmic Justice League (×1): not an answer: An organisation, not a person.
+- Alice Augusta Ball (×1): not an answer: Known as a chemist, not a computing pioneer.
+- Alicia Nicki Washington (×1): **to the Inbox** as Nicki Washington (race): American computer scientist and academic, noted as an early Black woman to earn a computer science PhD.
+- Alisa Stephens-Shields (×1): not an answer: Not recognised as a notable computing figure.
+- Allene Johnson (×1): not an answer: Not recognised as a notable computing figure.
+- Alma Levant Hayden (×1): not an answer: Not confidently recognised as a notable computing figure.
+- Almanac (×1): not an answer: A publication type, not a person.
+- Alzheimer's disease (×1): not an answer: A medical condition, not a person.
+- Amanda Bryant-Friedrich (×1): not an answer: Not confidently recognised as a notable computing figure.
+- Amelia Boynton (×1): not an answer: A civil rights activist, not a computing figure.
+- America Canada (×1): not an answer: Place names, not a person.
+- American Association for the Advancement of Science (×1): not an answer: An organisation, not a person.
+- American Astronomical Society (×1): not an answer: An organization, not a person.
+- American Chemical Society (×1): not an answer: An organization, not a person.
+- American Civil War (×1): not an answer: A historical event, not a person.
+- American College of Physicians (×1): not an answer: An organization, not a person.
+- American College of Surgeons (×1): not an answer: An organization, not a person.
+- American Cyanamid (×1): not an answer: A company, not a person.
+- American English (×1): not an answer: A language variety, not a person.
+- American Geological Institute (×1): not an answer: An organization, not a person.
+- American Geophysical Union (×1): not an answer: An organization, not a person.
+- American Institute of Chemical Engineers (×1): not an answer: An organization, not a person.
+- American Sign (×1): not an answer: Incomplete term referring to a sign language, not a person.
+- American Sign Black American Sign (×1): not an answer: Not a person; refers to a sign language variety.
+- American Society for Engineering Education (×1): not an answer: An organization, not a person.
+- American Society of Muslims (×1): not an answer: An organization, not a person.
+- American Statistical Association (×1): not an answer: An organization, not a person.
+- American University (×1): not an answer: An institution, not a person.
+- Amina Pollard (×1): not an answer: Not a computing figure I can confirm; unsure.
+- Ammons (×1): not an answer: A surname with no known computing pioneer; unsure.
+- Amos (×1): not an answer: A given name with no known computing pioneer; unsure.
+- Amputee (×1): not an answer: A word describing a condition, not a person.
+- Analytical chemistry (×1): not an answer: A field of chemistry, not a person.
+- Andrea Grimes Parker (×1): not an answer: Not a computing figure I can confirm; unsure.
+- Andrew Young (×1): not an answer: Known as a civil rights leader and politician, not for computing.
+- Angela Benton (×1): **to the Inbox** as Angela Benton (race): Black American tech entrepreneur who founded NewME Accelerator, a tech-industry figure rather than a core computing pioneer.
+- Angella D. Ferguson (×1): not an answer: Not a computing figure I can confirm; unsure.
+- Angie Jones (×1): **to the Inbox** as Angie Jones (leak): Black developer advocate and software engineer known for test automation and developer education.
+- Angie Turner King (×1): not an answer: Not confident she is a notable computing figure, so treated as unsure.
+- Angle Bush (×1): not an answer: No known notable computing figure by this name.
+- Anita Borg Institute (×1): not an answer: An organization, not a person.
+- Ann T. Nelms (×1): not an answer: Not confident enough of a notable computing role or Black identity to include.
+- Anna Coble (×1): not an answer: No known notable computing figure by this name.
+- Anna Epps (×1): not an answer: No known notable computing figure by this name.
+- Anna Johnson Julian (×1): not an answer: Not confident she is a notable computing figure.
+- Annie Marie Garraway (×1): not an answer: No known notable computing figure by this name.
+- Antebellum period (×1): not an answer: A historical era, not a person.
+- Antoinette Rodez Schiesler (×1): not an answer: No known notable computing figure by this name.
+- Aomawa Shields (×1): not an answer: Notable astrophysicist, but not primarily a computing pioneer.
+- Apollo program (×1): not an answer: A space program, not a person.
+- Apple (×1): not an answer: A company, not a person.
+- Applied Physics Laboratory (×1): not an answer: An institution, not a person.
+- April Carson (×1): not an answer: Not confident she is a notable computing figure.
+- Aprille Ericsson-Jackson (×1): not an answer: Notable NASA engineer, but not primarily known for computing.
+- Argelia Velez-Rodriguez (×1): not an answer: Not confident she is a Black notable computing figure.
+- Argonne National Laboratory (×1): not an answer: An institution, not a person.
+- Ariangela Kozik (×1): not an answer: No known notable computing figure by this name.
+- Arlene Maclin (×1): not an answer: No known notable computing figure by this name.
+- Art (×1): not an answer: Not a person.
+- Arthur Ashe (×1): not an answer: Tennis champion, not a computing figure.
+- Artificial intelligence (×1): not an answer: A field, not a person.
+- Asalyxa Bio (×1): not an answer: Not a known person or notable computing figure.
+- Ashanti Johnson (×1): not an answer: Not identifiable as a notable computing pioneer, so unsure.
+- Ashley Walker (×1): not an answer: Not identifiable as a notable computing pioneer, so unsure.
+- Association for Computing Machinery (×1): not an answer: An organization, not a person.
+- Association for Women in Mathematics (×1): not an answer: An organization, not a person.
+- Association of American Colleges and Universities (×1): not an answer: An organization, not a person.
+- Association of Black Psychologists (×1): not an answer: An organization, not a person.
+- Athletic associations and conferences (×1): not an answer: A category, not a person.
+- Atlanta (×1): not an answer: A city, not a person.
+- Atlantic Creoles (×1): not an answer: A cultural group, not a person.
+- Atlantic Creoles Tidewater (×1): not an answer: A group or region, not a person.
+- Atlantic slave trade (×1): not an answer: A historical event, not a person.
+- Auburn University (×1): not an answer: An institution, not a person.
+- Audrey S. Penn (×1): not an answer: Not identifiable as a notable computing pioneer, so unsure.
+- Ausar Auset Society (×1): not an answer: An organization, not a person.
+- Austin (×1): not an answer: A city, not a person.
+- Austria (×1): not an answer: A country, not a person.
+- Ayana Elizabeth Johnson (×1): not an answer: Known as a marine biologist and climate advocate, not a computing pioneer.
+- Ayana Holloway Arce (×1): not an answer: Not identifiable as a notable computing pioneer, so unsure.
+- Aziza Baccouche (×1): not an answer: Not identifiable as a notable Black computing pioneer, so unsure.
+- Azusa Street Revival (×1): not an answer: A religious movement, not a person.
+- Bachelor of Science (×1): not an answer: A degree, not a person.
+- Back-to-Africa movement (×1): not an answer: A historical movement, not a person.
+- Baddies in Tech (×1): not an answer: An organization or community, not a person.
+- Bailey (×1): not an answer: A surname alone, not a specific identifiable person.
+- Balanda Atis (×1): not an answer: Not identifiable as a notable Black computing pioneer, so unsure.
+- Ball (×1): not an answer: Not a person.
+- Banyaga (×1): not an answer: Not a recognised computing figure.
+- Barack Obama (×1): not an answer: Politician, not a computing pioneer.
+- Barbara A. Williams (×1): not an answer: Not a recognised computing figure.
+- Barbara Jordan (×1): not an answer: Politician, not a computing pioneer.
+- Baseball color line (×1): not an answer: A sports segregation practice, not a person.
+- Bashen (×1): not an answer: Not a recognised computing figure.
+- Bates College (×1): not an answer: An institution, not a person.
+- Bath (×1): not an answer: A place, not a person.
+- Baylor University (×1): not an answer: An institution, not a person.
+- Beard (×1): not an answer: Not a person.
+- Beauty (×1): not an answer: Not a person.
+- Beauty and Fashion (×1): not an answer: Not a person.
+- Beebe Steven Lynk (×1): not an answer: Not a recognised computing figure.
+- Bell (×1): not an answer: Not a person.
+- Bell Hooks (×1): not an answer: Writer and cultural critic, not a computing pioneer.
+- Bernard Lafayette (×1): not an answer: Civil rights activist, not a computing pioneer.
+- Berry (×1): not an answer: Not a recognised computing figure.
+- Bessie Blount Griffin (×1): not an answer: Known as an inventor of assistive devices, not classed as a computing pioneer.
+- Bessie Coleman (×1): not an answer: Aviator, not a computing pioneer.
+- Beth A. Brown (×1): not an answer: Astronomer; not clearly classed as a computing pioneer.
+- Betty Collette (×1): not an answer: Not a recognised computing figure.
+- Betty Harris (×1): not an answer: Not a recognised computing figure.
+- Bettye Washington Greene (×1): **to the Inbox** as Bettye Washington Greene (race): Early Black American computer programmer, one of the first Black women in computing.
+- Beverly Anderson (×1): not an answer: Not a recognised computing figure.
+- Bevlee Watford (×1): **to the Inbox** as Bevlee Watford (race): Bevlee A. Watford is a real African American computer scientist with a Wikipedia article.
+- Birmingham movement (×1): not an answer: A civil rights campaign, not a person in computing.
+- Bisola Ojikutu (×1): not an answer: Not confident this is a notable computing figure.
+- Black (×1): not an answer: A colour or general adjective, not a person.
+- Black American Sign (×1): not an answer: Incomplete name of a language, not a person.
+- Black American Sign Language (×1): not an answer: A sign language, not a person.
+- Black Belt in the American South (×1): not an answer: A geographic region, not a person.
+- Black Birders Week (×1): not an answer: An event, not a person.
+- Black Catholic Movement (×1): not an answer: A religious movement, not a person.
+- Black Catholicism (×1): not an answer: A religious tradition, not a person.
+- Black Codes (×1): not an answer: Historical laws, not a person.
+- Black English (×1): not an answer: A dialect, not a person.
+- Black Girls Code (×1): not an answer: A nonprofit organisation, not a person.
+- Black Hebrew Israelites (×1): not an answer: A religious group, not a person.
+- Black Hebrew Israelites Moorish Science Temple of America (×1): not an answer: Religious groups, not a person.
+- Black History Month (×1): not an answer: A commemorative observance, not a person.
+- Black Indians (×1): not an answer: A cultural group, not a person.
+- Black Indians Seminoles (×1): not an answer: A group of peoples, not a person.
+- Black Lives Matter (×1): not an answer: A social movement, not a person.
+- Black Maskers (×1): not an answer: A theatre group, not a person.
+- Black Mennonites (×1): not an answer: A religious community, not a person.
+- Black NFL quarterbacks (×1): not an answer: A group of athletes, not a person.
+- Black Ozarkers (×1): not an answer: A cultural group, not a person.
+- Black Panther Party (×1): not an answer: A political organisation, not a person.
+- Black Panther Uniform (×1): not an answer: Clothing, not a person.
+- Black Texan (×1): not an answer: A demonym for a group of people, not a named individual in computing.
+- Black Twitter (×1): not an answer: A online community, not a person.
+- Black church (×1): not an answer: A religious institution type, not a person.
+- Black church Black Catholicism Black Catholic Movement (×1): not an answer: A religious movement, not a person.
+- Black church Boyd Convention (×1): not an answer: A religious convention, not a person.
+- Black conductors (×1): not an answer: A group of musical or railway conductors, not a named computing pioneer.
+- Black cowboys (×1): not an answer: A historical group, not a named person in computing.
+- Black dandyism (×1): not an answer: A cultural aesthetic, not a person.
+- Black genocide (×1): not an answer: A historical concept, not a person.
+- Black in AI (×1): not an answer: An organization, not a person.
+- Black is beautiful (×1): not an answer: A slogan, not a person.
+- Black mecca (×1): not an answer: A place-based concept, not a person.
+- Black players in ice hockey (×1): not an answer: A group of athletes, not a computing pioneer.
+- Black players in professional American football (×1): not an answer: A group of athletes, not a computing pioneer.
+- Black power (×1): not an answer: A political movement, not a person.
+- Black power Movement (×1): not an answer: A political movement, not a person.
+- Black power movement (×1): not an answer: A political movement, not a person.
+- Black pride (×1): not an answer: A cultural concept, not a person.
+- Black resorts (×1): not an answer: Places or businesses, not a person.
+- Black schools (×1): not an answer: Institutions, not a person.
+- Black studies (×1): not an answer: An academic field, not a person.
+- Black theology (×1): not an answer: A theological movement, not a person.
+- Black theology Womanist theology (×1): not an answer: Theological movements, not a person.
+- Black woman (×1): not an answer: A generic description, not a named individual.
+- Blair (×1): not an answer: A given name or surname, not a known Black computing pioneer.
+- Blanche Bruce (×1): not an answer: Blanche Kelso Bruce was a 19th-century US senator, not a computing figure.
+- Blanche J. Lawrence (×1): not an answer: Not confidently established as a computing pioneer, so not accepted.
+- Blues (×1): not an answer: A music genre, not a person.
+- Blues subgenres (×1): not an answer: Music genres, not a person.
+- Boahen (×1): **to the Inbox** as Kwabena Boahen (race): Ghanaian-born Stanford bioengineer known for neuromorphic computing chips such as Neurogrid.
+- Bob Moses (×1): not an answer: Civil rights leader and educator (Algebra Project), not a computing pioneer.
+- Bonita V. Saunders (×1): not an answer: Not confidently established as a computing pioneer, so not accepted.
+- Booker T. Washington (×1): not an answer: Educator and author, not a computing figure.
+- Boone (×1): not an answer: Ambiguous surname with no computing figure identified.
+- Boston (×1): not an answer: A city, not a person.
+- Boston Public Health Commission (×1): not an answer: A government agency, not a person.
+- Boston University School of Public Health (×1): not an answer: A university school, not a person.
+- Bouchet (×1): not an answer: Edward Bouchet was a physicist, not classed as a computing pioneer.
+- Bowdoin College (×1): not an answer: A college, not a person.
+- Bowman (×1): not an answer: Ambiguous surname with no computing figure identified.
+- Boyd Convention (×1): not an answer: Not a person or a recognised computing figure.
+- Boykin (×1): not an answer: Ambiguous surname with no computing figure identified.
+- Brady (×1): not an answer: Ambiguous surname with no computing figure identified.
+- Brandywine people (×1): not an answer: A Native American group, not a person.
+- Brannon (×1): not an answer: Ambiguous surname with no computing figure identified.
+- Branson (×1): not an answer: Ambiguous surname with no computing figure identified.
+- Brass Ankles (×1): not an answer: A historical community term, not a person.
+- Brazil (×1): not an answer: A country, not a person.
+- Brenda Swann Holmes (×1): not an answer: Not confidently established as a computing pioneer, so not accepted.
+- Bridgette Shannon (×1): not an answer: No recognised computing figure by this name.
+- Britain (×1): not an answer: A country, not a person.
+- Brittney Exline (×1): not an answer: No known notable role in computing.
+- Brooks (×1): not an answer: Ambiguous surname with no identifiable Black computing pioneer.
+- Browder v. Gayle (×1): not an answer: A court case, not a person.
+- Brown (×1): not an answer: Too ambiguous to identify a specific person.
+- Brown v. Board of Education (×1): not an answer: A Supreme Court case, not a person.
+- Bubba Wallace (×1): not an answer: A NASCAR driver, not notable in computing.
+- Bucket hats (×1): not an answer: A clothing item, not a person.
+- Bucknell University (×1): not an answer: A university, not a person.
+- Burr (×1): not an answer: Ambiguous surname; no Black computing pioneer identified.
+- Business history (×1): not an answer: A field of study, not a person.
+- By African origin (×1): not an answer: A phrase, not a person.
+- By state/city (×1): not an answer: A phrase, not a person.
+- C. T. Vivian (×1): not an answer: A civil rights leader, not notable in computing.
+- COVID-19 impact (×1): not an answer: A topic, not a person.
+- California Los Angeles (×1): not an answer: A place, not a person.
+- Call and response (×1): not an answer: A musical or rhetorical technique, not a person.
+- Calvin Klein (×1): not an answer: A fashion designer, not a Black computing pioneer.
+- Camille McKayle (×1): not an answer: No known notable role in computing; unsure.
+- Canada (×1): not an answer: A country, not a person.
+- Candace Award (×1): not an answer: An award, not a person.
+- Candice Renee Price (×1): not an answer: No known notable role in computing; unsure.
+- Cane River (×1): not an answer: A place or river, not a person.
+- Cannon (×1): not an answer: Ambiguous; Annie Jump Cannon is not Black.
+- Cardozo (×1): not an answer: Ambiguous; no Black computing pioneer identified.
+- Carla Cotwright-Williams (×1): not an answer: No notable computing figure by this name that I can verify.
+- Carmel Melungeons (×1): not an answer: A historical ethnic group, not a person.
+- Carol Blanche Cotton (×1): not an answer: No notable computing figure by this name that I can verify.
+- Carol Moseley Braun (×1): not an answer: A former US senator, not known for computing.
+- Carolyn Brooks (×1): not an answer: Too common a name to match a notable computing figure I can verify.
+- Carolyn Cannon-Alfred (×1): not an answer: No notable computing figure by this name that I can verify.
+- Carolyn Mahoney (×1): not an answer: No notable computing figure by this name that I can verify.
+- Carolyn Parker (×1): not an answer: Too common a name to match a notable computing figure I can verify.
+- Carson (×1): not an answer: Ambiguous surname, not a specific notable computing person.
+- Carver (×1): not an answer: George Washington Carver is an agricultural scientist, not computing.
+- Cassandra Extavour (×1): not an answer: A developmental biologist, not known for computing.
+- Category United States portal (×1): not an answer: A Wikipedia page category, not a person.
+- Cecile H. Edwards (×1): not an answer: No notable computing figure by this name that I can verify.
+- Center for Earth and Planetary Studies (×1): not an answer: An institution, not a person.
+- Central (×1): not an answer: Not a person.
+- Central Connecticut State University (×1): not an answer: A university, not a person.
+- Central Park birdwatching incident (×1): not an answer: An event, not a person.
+- Chanda Prescod-Weinstein (×1): not an answer: A theoretical physicist, not known for computing.
+- Chavonda Jacobs-Young (×1): not an answer: An agricultural scientist, not known for computing.
+- Chawne Kimber (×1): not an answer: Unsure whether she has a Wikipedia-notable computing profile.
+- Chekesha Liddell (×1): not an answer: No notable computing figure by this name that I can verify.
+- Chelsea Walton (×1): not an answer: Too common a name to match a notable computing figure I can verify.
+- Chemist (×1): not an answer: A profession, not a person.
+- Cherokee Chickasaw Choctaw Creek Freedmen Mascogos Seminole (×1): not an answer: A list of tribal nations, not a person.
+- Cheryl Anderson (×1): not an answer: Too common a name to match a notable computing figure I can verify.
+- Chestnut Ridge (×1): not an answer: A place name, not a person.
+- Chicago (×1): not an answer: A city, not a person.
+- Chicago Freedom Movement (×1): not an answer: A civil rights campaign, not a person in computing.
+- Chicago Medical School (×1): not an answer: A medical school, not a person.
+- Children of the plantation (×1): not an answer: Not a named person or computing figure.
+- Chin (×1): not an answer: An ethnic group or body part, not a person.
+- China (×1): not an answer: A country, not a person.
+- Choctaw (×1): not an answer: A Native American nation, not a person.
+- Chonnettia Jones (×1): not an answer: Not confident she is a notable computing figure.
+- Christian Cooper (×1): not an answer: A birdwatcher, not a computing figure.
+- Christina Eubanks-Turner (×1): not an answer: Not confident she is a notable computing figure.
+- Christine Grant (×1): not an answer: Too ambiguous to identify a notable computing figure.
+- Christine M. Darden (×1): the model's name 'Christine Darden' is already in the bank: NASA mathematician and aeronautical engineer who advanced computational fluid dynamics.
+- City University of New York (×1): not an answer: A university system, not a person.
+- Civic and economic groups (×1): not an answer: A category of organizations, not a person.
+- Civic/economic groups Organizations (×1): not an answer: A category of organizations, not a person.
+- Civil Rights (×1): not an answer: A concept, not a person.
+- Civil Rights Acts 1964 (×1): not an answer: A law, not a person.
+- Civil rights movement (×1): not an answer: A social movement, not a person.
+- Clara W. Hall (×1): not an answer: Not confident she is a notable computing figure.
+- Clarence "Skip" Ellis (×1): the model's name 'Clarence Ellis' is already in the bank: Computer scientist and pioneer of groupware and collaborative computing systems.
+- Clarence Thomas (×1): not an answer: A US Supreme Court justice, not a computing figure.
+- Clarice Phelps (×1): not an answer: A chemist known for synthesizing tennessine, not computing.
+- Clark (×1): not an answer: Too ambiguous to identify a specific person.
+- Claudette Colvin (×1): not an answer: A civil rights activist, not a computing figure.
+- Claudia Alexander (×1): not an answer: She was a NASA planetary scientist and Galileo project manager, not a computing pioneer.
+- Climate change (×1): not an answer: A scientific phenomenon, not a person.
+- Colin Powell (×1): not an answer: A military leader and politician, not known for computing.
+- Collins (×1): not an answer: Too ambiguous to identify a specific computing figure.
+- Columbia University (×1): not an answer: An institution, not a person.
+- Committee on Science (×1): not an answer: A governmental body, not a person.
+- Computer Science (×1): not an answer: A academic field, not a person.
+- Computer science (×1): not an answer: A academic field, not a person.
+- Computer science timeline (×1): not an answer: A list or article, not a person.
+- Computer scientist (×1): not an answer: A job title, not a named person.
+- Computing Research Association (×1): not an answer: An organization, not a person.
+- Congress of Racial Equality (×1): not an answer: A civil rights organization, not a person.
+- Congressional Black Caucus (×1): not an answer: A legislative caucus, not a person.
+- Cooke (×1): not an answer: Too ambiguous to identify a specific computing figure.
+- Coppin State University (×1): not an answer: An institution, not a person.
+- Coretta Scott King (×1): not an answer: A civil rights leader, not known for computing.
+- Corina Newsome (×1): not an answer: Not confidently identified as a notable computing figure.
+- Cornell University (×1): not an answer: An institution, not a person.
+- Cornerstone Speech (×1): not an answer: A historical speech, not a person.
+- Creek (×1): not an answer: A Native American nation, not a person.
+- Creoles of color (×1): not an answer: A historical ethnic group, not a person.
+- Creoles of color Alabama (×1): not an answer: Not a named person or computing figure.
+- Criminal stereotypes (×1): not an answer: A social concept, not a person.
+- Crispus Attucks (×1): not an answer: An 18th-century revolutionary, not a computing figure.
+- Croak (×1): not an answer: Not a recognizable computing figure or real name.
+- Croatia (×1): not an answer: A country, not a person.
+- Culture (×1): not an answer: A concept, not a person.
+- Culture Lifeways (×1): not an answer: Not a person; a phrase.
+- Culture Lifeways Dance (×1): not an answer: Not a person; a phrase.
+- Curtis (×1): not an answer: A surname alone, with no identifiable computing figure.
+- Cynthia Hall (×1): not an answer: No known notable computing pioneer by this name.
+- Dabiri (×1): not an answer: A surname alone, with no identifiable computing figure.
+- Dallas-Fort Worth (×1): not an answer: A place, not a person.
+- Dallas–Fort Worth (×1): not an answer: A place, not a person.
+- Daly (×1): not an answer: A surname alone, with no identifiable computing figure.
+- Dance (×1): not an answer: Not a person; a word.
+- Danielle N. Lee (×1): not an answer: Known as a science communicator and microbiologist, not a computing pioneer.
+- Danielle Wood (×1): not an answer: Known as an engineer in space systems, not classed as a computing pioneer.
+- Daphne L. Smith (×1): not an answer: No known notable computing pioneer by this name.
+- Dapper Dan (×1): not an answer: A fashion designer, not a computing figure.
+- Dara Norman (×1): not an answer: No known notable computing pioneer by this name.
+- Darlene Dixon (×1): not an answer: No known notable computing pioneer by this name.
+- Dashiki (×1): not an answer: A clothing style, not a person.
+- Dasia Taylor (×1): not an answer: No known notable computing pioneer by this name.
+- Data for Black Lives (×1): not an answer: An organization, not a person.
+- David Walker (×1): not an answer: Too common a name to identify a notable computing pioneer.
+- Davis (×1): not an answer: A surname alone, with no identifiable computing figure.
+- Dawn Lott (×1): not an answer: No known notable computing pioneer by this name.
+- Dawn Ward (×1): not an answer: No known notable computing pioneer by this name.
+- Dawn Wright (×1): not an answer: Wikipedia classes her as a geographer and oceanographer, not a computing pioneer.
+- Dayton Project (×1): not an answer: A project name, not a person.
+- Deborah J. Jackson (×1): not an answer: Not a recognised computing pioneer, and unsure.
+- Deena Pierott (×1): not an answer: Not a recognised computing pioneer, and unsure.
+- Delaware Moors (×1): not an answer: A place, not a person.
+- Delores P. Aldridge (×1): not an answer: A sociologist, not a computing pioneer.
+- Democratic Congressional Campaign Committee (×1): not an answer: A political organisation, not a person.
+- Denmark (×1): not an answer: A country, not a person.
+- Denmark Vesey (×1): not an answer: A 19th-century rebellion leader, not a computing figure.
+- Department of Energy (×1): not an answer: A government department, not a person.
+- Department of Homeland Security (×1): not an answer: A government department, not a person.
+- Desiré Whitmore (×1): not an answer: Not a recognised computing pioneer, and unsure.
+- Detroit (×1): not an answer: A city, not a person.
+- Diane Nash (×1): not an answer: A civil rights activist, not a computing pioneer.
+- Diane Powell Murray (×1): not an answer: Not a recognised computing pioneer, and unsure.
+- Digital Library of Mathematical Functions (×1): not an answer: A reference resource, not a person.
+- Dina N. Paltoo (×1): not an answer: A health official, not a computing pioneer.
+- Dionne Price (×1): not an answer: Not a recognised computing pioneer, and unsure.
+- Disco (×1): not an answer: A music genre, not a person.
+- Disco Post (×1): not an answer: Not a person; not a recognised computing term.
+- Distributed Artificial Intelligence Research Institute (×1): not an answer: An organisation, not a person.
+- District of Columbia (×1): not an answer: A place, not a person.
+- Doctor of Veterinary Medicine (×1): not an answer: A degree, not a person.
+- Doctrine of Father Divine (×1): not an answer: A religious doctrine, not a person.
+- Dolores Richard Spikes (×1): not an answer: Not a recognised computing pioneer, and unsure.
+- Dominican Republic (×1): not an answer: A country, not a person.
+- Donna Auguste (×1): not an answer: Not a clearly documented computing pioneer I can confirm; treated as unsure.
+- Dornsife School of Public Health (×1): not an answer: A USC school of public health, not a person.
+- Dorothy Evans Holmes (×1): not an answer: Not a clearly documented computing pioneer I can confirm; treated as unsure.
+- Dorothy J. Phillips (×1): not an answer: Not a clearly documented computing pioneer I can confirm; treated as unsure.
+- Dorothy Lavinia Brown (×1): not an answer: Known as a surgeon and legislator, not for computing.
+- Dow Chemical Company (×1): not an answer: A company, not a person.
+- Dred Scott v. Sandford (×1): not an answer: A US Supreme Court case, not a person.
+- Drew (×1): not an answer: Too vague to identify a specific person.
+- Drexel University (×1): not an answer: A university, not a person.
+- Dubnium (×1): not an answer: A chemical element, not a person.
+- Duke University (×1): not an answer: A university, not a person.
+- Durag (×1): not an answer: A head covering, not a person.
+- EDGE program (×1): not an answer: A program, not a person.
+- Earyn McGee (×1): not an answer: Not a clearly documented computing pioneer I can confirm; treated as unsure.
+- Easley (×1): not an answer: Too vague to identify a specific person in computing.
+- East Carolina University (×1): not an answer: A university, not a person.
+- Ebonics (×1): not an answer: A term for a language variety, not a person.
+- Echo Satellites 1 and 2 (×1): not an answer: Satellites, not a person.
+- Economic class (×1): not an answer: A social concept, not a person.
+- Education during the slave period in the US (×1): not an answer: A historical topic, not a person.
+- Education of freed people during the Civil War (×1): not an answer: A historical topic, not a person.
+- Edward Brooke (×1): not an answer: Known as a US senator, not for computing.
+- Egypt (×1): not an answer: A country, not a person.
+- Einstein's Theory of Relativity (×1): not an answer: A physics theory, not a person.
+- Elaine Denniston (×1): not an answer: Not a clearly documented computing pioneer I can confirm; treated as unsure.
+- Elayne Arrington (×1): not an answer: Not a known computing pioneer.
+- Eleanor Jones (×1): not an answer: Not a known computing pioneer.
+- Electro (×1): not an answer: A comic-book character, not a computing pioneer.
+- Eliza Ann Grier (×1): not an answer: A physician, not a computing pioneer.
+- Elizabeth City State University (×1): not an answer: An institution, not a person.
+- Ella Tyree (×1): not an answer: Not a known computing pioneer.
+- Ellis (×1): not an answer: Too ambiguous to identify a computing pioneer.
+- Elva Jones (×1): not an answer: Not a known computing pioneer.
+- Emancipation Proclamation (×1): not an answer: A historical document, not a person.
+- Emeline King (×1): not an answer: Not a known computing pioneer.
+- Emma Benn (×1): not an answer: Not a known computing pioneer.
+- Emmett Till (×1): not an answer: A civil rights victim, not a computing pioneer.
+- Emory University (×1): not an answer: An institution, not a person.
+- Engineering history (×1): not an answer: A field of study, not a person.
+- Engineering management (×1): not an answer: A field of study, not a person.
+- England (×1): not an answer: A country, not a person.
+- English (×1): not an answer: A language, not a person.
+- English American English (×1): not an answer: Not a person; not a recognized term.
+- Enhancing Diversity in Graduate Education (×1): not an answer: A program, not a person.
+- Entomological Society of America (×1): not an answer: An organization, not a person.
+- Environmental Justice (×1): not an answer: A movement, not a person.
+- Erica Baker (×1): not an answer: Not confidently identifiable as a computing pioneer.
+- Erica N. Walker (×1): not an answer: Not confidently identifiable as a computing pioneer.
+- Erik Jonsson School of Engineering and Computer Science (×1): not an answer: A school, not a person.
+- Eslanda Goode Robeson (×1): not an answer: An anthropologist and writer, not a computing pioneer.
+- Essence Festival of Culture (×1): not an answer: This is a festival, not a person.
+- Estella Atekwana (×1): not an answer: She is a geophysicist, not notable in computing.
+- Esther A. H. Hopkins (×1): not an answer: I cannot confirm a computing notability for this person.
+- Ethnic subdivisions (×1): not an answer: This is a concept, not a person.
+- Etosha Cave (×1): not an answer: This is a place, not a person.
+- Etta Zuber Falconer (×1): not an answer: She is known as a mathematician and educator, not as a computing pioneer.
+- Euphemia Lofton Haynes (×1): not an answer: She is known as a mathematician and educator, not as a computing pioneer.
+- Europe France (×1): not an answer: This is a pair of places, not a person.
+- Evelyn J. Fields (×1): not an answer: I cannot confirm a computing notability for this person.
+- Evelyn Nicol (×1): not an answer: I cannot confirm this person as notable in computing.
+- Evelynn M. Hammonds (×1): not an answer: She is known as a historian of science, not as a computing pioneer.
+- Family structure (×1): not an answer: This is a sociological concept, not a person.
+- Fannie Lou Hamer (×1): not an answer: She is a civil rights activist, not a computing figure.
+- Farah Lubin (×1): not an answer: I cannot confirm a computing notability for this person.
+- Fatimah Jackson (×1): not an answer: I cannot confirm a computing notability for this person.
+- Federation of American Scientists (×1): not an answer: This is an organization, not a person.
+- Felecia Davis (×1): not an answer: I cannot confirm a computing notability for this person.
+- Felecia M. Nave (×1): not an answer: I cannot confirm a computing notability for this person.
+- Felicia Hill-Briggs (×1): not an answer: She is known for health psychology research, not computing.
+- Fern Hunt (×1): not an answer: She is known as an applied mathematician, and computing notability is not clear enough to accept.
+- Field holler (×1): not an answer: This is a musical form, not a person.
+- Field holler Call and response (×1): not an answer: This is a musical form, not a person.
+- Film (×1): not an answer: This is a medium, not a person.
+- Film Blaxploitation (×1): not an answer: This is a film genre, not a person.
+- Five-Percent Nation (×1): not an answer: This is a religious movement, not a person.
+- Florence S. Gaynor (×1): not an answer: No known notability in computing.
+- Florida (×1): not an answer: A U.S. state, not a person.
+- Florida Jacksonville (×1): not an answer: A place, not a person.
+- Folami Ideraabdullah (×1): not an answer: Not confidently identified as a computing figure.
+- Food and Nutrition Service (×1): not an answer: A U.S. government agency, not a person.
+- Fordham University (×1): not an answer: A university, not a person.
+- Fortune 500 (×1): not an answer: A business ranking, not a person.
+- Fox (×1): not an answer: A surname or animal, not a notable computing figure.
+- France (×1): not an answer: A country, not a person.
+- Fred Gray (×1): not an answer: Civil rights lawyer, not known for computing.
+- Fred Shuttlesworth (×1): not an answer: Civil rights leader, not known for computing.
+- Frederick Douglass (×1): not an answer: Abolitionist and writer, not known for computing.
+- Free Blacks (×1): not an answer: A historical group, not a specific person.
+- Free people of color (×1): not an answer: A historical group, not a specific person.
+- Freedmen Cherokee (×1): not an answer: A historical group, not a specific person.
+- Freedom Riders (×1): not an answer: A civil rights movement group, not computing.
+- Freedom Summer (×1): not an answer: A 1964 civil rights campaign, not computing.
+- Fryer (×1): not an answer: Not a notable computing figure as typed; ambiguous surname.
+- Fula (×1): not an answer: An ethnic group, not a person.
+- Fulbright fellow (×1): not an answer: A scholarship title, not a person.
+- Funk (×1): not an answer: A music genre or surname, not a notable computing figure.
+- Funk Minneapolis (×1): not an answer: Not a real named person in computing.
+- G. Gabrielle Starr (×1): not an answer: Neuroscientist and academic administrator, not a computing pioneer.
+- Gabriel Prosser (×1): not an answer: Enslaved rebellion leader, not known for computing.
+- Galileo mission (×1): not an answer: A NASA spacecraft mission, not a person.
+- Gambia (×1): not an answer: A country, not a person.
+- Garage (×1): not an answer: A common word, not a person.
+- Gates (×1): not an answer: A surname without a named Black computing pioneer.
+- Gee's Bend (×1): not an answer: A place in Alabama, not a person.
+- General Mills Corporation (×1): not an answer: A company, not a person.
+- Geology (×1): not an answer: A field of science, not a person.
+- George Floyd protests (×1): not an answer: An event, not a computing pioneer.
+- George Washington Carver (×1): not an answer: A Black scientist known for agricultural chemistry, not computing.
+- Georgetown University Medical Center (×1): not an answer: An institution, not a person.
+- Georgetown University School of Medicine (×1): not an answer: An institution, not a person.
+- Georgia (×1): not an answer: A US state or country, not a person.
+- Georgia Atlanta (×1): not an answer: Not a recognisable person or entity.
+- Georgia Institute of Technology (×1): not an answer: An institution, not a person.
+- Georgia Mae Dunston (×1): not an answer: Known as a geneticist rather than a computing figure, and I am unsure she is classed as computing.
+- Geraldine Claudette Darden (×1): not an answer: I cannot confirm a Wikipedia-notable computing career for this name.
+- Geraldine Pittman Woods (×1): not an answer: I am unsure of a notable computing record for this name.
+- German (×1): not an answer: A language or nationality, not a person.
+- Germany (×1): not an answer: A country, not a person.
+- Ghana (×1): not an answer: A country, not a person.
+- Gilbert (×1): not an answer: A given name or surname without a named Black computing pioneer.
+- Gilda Barabino (×1): not an answer: A chemical and biomedical engineer, not a computing pioneer.
+- Gillings School of Global Public Health (×1): not an answer: An institution, not a person.
+- Giovonnae Anderson (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Giovonnae Dennis (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Gipson (×1): not an answer: A surname without a named Black computing pioneer.
+- Gladys W. Royal (×1): not an answer: Not a recognised Black computing pioneer; the known figure is Gladys West, which is a different name.
+- Gloria Chisum (×1): not an answer: No known computing figure by this name.
+- Gloria Conyers Hewitt (×1): not an answer: Unsure whether she is classed as a computing pioneer rather than a mathematician, so not counted.
+- Gloria Ford Gilmer (×1): not an answer: No confident record of this person as a computing pioneer.
+- Gloria Long Anderson (×1): not an answer: No confident record of this person as a computing pioneer.
+- Goddard Space Flight Center (×1): not an answer: A NASA facility, not a person.
+- Golden (×1): not an answer: Not a person's name or a computing pioneer.
+- Good hair (×1): not an answer: A phrase or joke, not a person.
+- Goode (×1): not an answer: No known Black computing pioneer by this surname.
+- Google Scholar (×1): not an answer: A Google search service, not a person.
+- Gospel (×1): not an answer: A music genre, not a person.
+- Grace Eldering (×1): not an answer: A computing pioneer at NBS, but not a Black person as far as known.
+- Grace O'Connell (×1): not an answer: No known computing pioneer by this name.
+- Grand Rapids (×1): not an answer: A city, not a person.
+- Grant (×1): not an answer: Too generic; no specific Black computing pioneer identified.
+- Graves (×1): not an answer: Too generic; no specific Black computing pioneer identified.
+- Great Dismal Swamp (×1): not an answer: A geographic place, not a person.
+- Great Migration (×1): not an answer: A historical event, not a person.
+- Great Migration Second (×1): not an answer: Not a person; a historical event with stray text.
+- Great Migration Second Great Migration New Great Migration (×1): not an answer: Not a person; a historical event with stray text.
+- Great Migrators (×1): not an answer: Not a person; a garbled reference to a historical event.
+- Greece (×1): not an answer: A country, not a person.
+- Green (×1): not an answer: Too generic; no specific Black computing pioneer identified.
+- Griffin (×1): not an answer: Too generic; no specific Black computing pioneer identified.
+- Grills (×1): not an answer: Not a person; a common noun.
+- Gullah (×1): not an answer: Gullah is an ethnolinguistic group and language, not a person.
+- Gullah Afro-Seminole Creole (×1): not an answer: This is a creole language, not a person.
+- Hadiyah-Nicole Green (×1): not an answer: Not confident she is a computing figure Wikipedia classifies as such, so unsure.
+- Hair (×1): not an answer: This is a common noun and a musical, not a person.
+- Haiti (×1): not an answer: Haiti is a country, not a person.
+- Hall (×1): not an answer: This is too ambiguous to identify a specific computing pioneer.
+- Harlem Hospital (×1): not an answer: This is a hospital, not a person.
+- Harlem Renaissance (×1): not an answer: This is a cultural movement, not a person.
+- Harlem Renaissance 1969 Cultural Festival (×1): not an answer: This is an event, not a person.
+- Harlem Renaissance Fashion (×1): not an answer: This is a fashion style, not a person.
+- Harold C. Urey Prize (×1): not an answer: This is an award, not a person.
+- Harper (×1): not an answer: This is too ambiguous to identify a specific computing pioneer.
+- Harriet Jacobs (×1): not an answer: She was a writer and abolitionist, not a computing figure.
+- Harriet Tubman (×1): not an answer: She was an abolitionist, not a computing figure.
+- Harris (×1): not an answer: This is too ambiguous to identify a specific computing pioneer.
+- Harvard (×1): not an answer: This is a university, not a person.
+- Harvard College (×1): not an answer: This is an institution, not a person.
+- Harvard Society of Fellows (×1): not an answer: This is an institution, not a person.
+- Harvard University (×1): not an answer: This is an institution, not a person.
+- Hasbro (×1): not an answer: This is a toy company, not a person.
+- Hattie Carwell (×1): not an answer: Not confident she is classified as a computing pioneer, so unsure.
+- Hattie Scott Peterson (×1): not an answer: Not confident she is classified as a computing pioneer, so unsure.
+- Hawaii (×1): not an answer: Hawaii is a U.S. state, not a person.
+- Hawkins (×1): not an answer: This is too ambiguous to identify a specific computing pioneer.
+- Helen Octavia Dickens (×1): not an answer: She was a physician, not a computing figure.
+- Henry Highland Garnet (×1): not an answer: 19th-century abolitionist and clergyman, not notable in computing.
+- Hepatitis C virus (×1): not an answer: A virus, not a person.
+- Herpes simplex virus (×1): not an answer: A virus, not a person.
+- Hidden Figures (×1): not an answer: A book and film, not a person.
+- Hip-hop (×1): not an answer: A music and culture movement, not a person.
+- Hip-hop culture (×1): not an answer: A cultural movement, not a person.
+- Hip-hop fashion (×1): not an answer: A fashion style, not a person.
+- Hip-hop fashion Bucket hats (×1): not an answer: A clothing style, not a person.
+- Hiram Revels (×1): not an answer: First Black US senator, not notable in computing.
+- Historic places (×1): not an answer: A category of sites, not a person.
+- Historically black colleges and universities (×1): not an answer: A group of institutions, not a person.
+- History Periods (×1): not an answer: A concept, not a person.
+- History of African-American education (×1): not an answer: A topic, not a person.
+- History of science (×1): not an answer: A field of study, not a person.
+- Hodge (×1): not an answer: Not a recognised Black computing pioneer.
+- Holley (×1): not an answer: Not a recognised Black computing pioneer.
+- Hoodoo (×1): not an answer: A folk magic tradition, not a person.
+- Hoteps (×1): not an answer: A social group term, not a person.
+- House (×1): not an answer: A music genre, not a person.
+- House Acid (×1): not an answer: A music genre, not a person.
+- Houston (×1): not an answer: A city, not a person.
+- Howard University (×1): not an answer: An institution, not a person.
+- Howard University Hospital (×1): not an answer: A hospital, not a person.
+- Huddie Ledbetter (×1): not an answer: Blues musician Lead Belly, not notable in computing.
+- Huntington's disease (×1): not an answer: A medical condition, not a person.
+- Icahn School of Medicine at Mount Sinai (×1): not an answer: A medical school, not a person.
+- Ida B. Wells (×1): not an answer: Notable as a journalist and activist, not in computing.
+- Ida Stephens Owens (×1): not an answer: Not known as a computing pioneer.
+- Idaho National Laboratory (×1): not an answer: A laboratory, not a person.
+- Igbo (×1): not an answer: An ethnic group and language, not a person.
+- Ihudiya Finda Williams (×1): not an answer: Unsure of a documented computing-pioneer identity.
+- Illinois Chicago (×1): not an answer: A university name, not a person.
+- Illusion Transmitter (×1): not an answer: Not a person; a made-up device term.
+- Imes (×1): not an answer: Elmer Imes was a physicist, not a computing pioneer.
+- Inauguration of Barack Obama 2009 (×1): not an answer: An event, not a person.
+- Inauguration of Barack Obama 2009 / 2013 (×1): not an answer: An event, not a person.
+- Index of related articles (×1): not an answer: A Wikipedia page title, not a person.
+- India (×1): not an answer: A country, not a person.
+- Indiana (×1): not an answer: A US state, not a person.
+- Inez Beverly Prosser (×1): not an answer: Notable as a psychologist, not in computing.
+- Information technologist (×1): not an answer: A job description, not a named person.
+- Institute of Medicine (×1): not an answer: An organization, not a person.
+- Integrated Postsecondary Education Data System (×1): not an answer: A data system, not a person.
+- Intelligent Systems Division (×1): not an answer: A division, not a person.
+- International Atomic Energy Agency (×1): not an answer: An agency, not a person.
+- Inventors and scientists (×1): not an answer: A category, not a named person.
+- Iowa (×1): not an answer: A US state, not a person.
+- Iowa Davenport (×1): not an answer: Not a recognized person or computing pioneer.
+- Ireland (×1): not an answer: A country, not a person.
+- Irene Long (×1): not an answer: Not known as a computing pioneer.
+- Iris Mack (×1): not an answer: No known computing pioneer by this name; unsure.
+- Islam (×1): not an answer: A religion, not a person.
+- Islam American Society of Muslims (×1): not an answer: An organization name, not a person.
+- Israel (×1): not an answer: A country, not a person.
+- Italian (×1): not an answer: A nationality, not a person.
+- Italy (×1): not an answer: A country, not a person.
+- Ivy League (×1): not an answer: A group of universities, not a person.
+- J'Tia Hart (×1): not an answer: No known computing pioneer by this name; unsure.
+- JUNO mission (×1): not an answer: A space mission, not a person.
+- Jack Johnson (×1): not an answer: Known as a boxer, not a computing figure.
+- Jackie Robinson (×1): not an answer: Known as a baseball player, not a computing figure.
+- Jackson (×1): not an answer: Too ambiguous to identify a specific computing pioneer.
+- Jacqueline Akinpelu (×1): not an answer: No known computing pioneer by this name; unsure.
+- Jacqueline Hughes-Oliver (×1): not an answer: Known as a statistician, not a computing pioneer; unsure.
+- Jalonne White-Newsome (×1): not an answer: Known for environmental health work, not computing; unsure.
+- Jamaica (×1): not an answer: A country, not a person.
+- James Baldwin (×1): not an answer: Known as a writer, not a computing figure.
+- James Bevel (×1): not an answer: Known as a civil rights activist, not a computing figure.
+- James Bradley (×1): not an answer: Known as an 18th-century astronomer, not a Black computing pioneer.
+- James Farmer (×1): not an answer: Known as a civil rights leader, not a computing figure.
+- James Lawson (×1): not an answer: Known as a civil rights leader, not a computing figure.
+- Jami Valentine (×1): not an answer: No known computing pioneer by this name; unsure.
+- Jane C. Wright (×1): not an answer: Known as an oncologist, not a computing figure.
+- Jane Eleanor Datcher (×1): not an answer: No known computing pioneer by this name; unsure.
+- Jane Hinton (×1): not an answer: No known computing pioneer by this name; unsure.
+- Janelle Monáe (×1): not an answer: Singer and actress, not a computing figure.
+- Janet Emerson Bashen (×1): **to the Inbox** as Janet Emerson Bashen (heisenbug): Black American engineer and computer scientist who worked in IBM's computing field.
+- Janez Lawson (×1): not an answer: No such computing figure; the nearby real name is Gerald Lawson, but this guess is not a match.
+- Janis Oldham (×1): not an answer: No known computing pioneer by this name.
+- Japan (×1): not an answer: A country, not a person.
+- Jarvis (×1): not an answer: A fictional AI character, not a real person.
+- Jasmine Bowers (×1): not an answer: No known computing pioneer by this name.
+- Javaune Adams-Gaston (×1): **to the Inbox** as Javaune Adams-Gaston (heisenbug): Black American mathematician and computer scientist with work in computational science.
+- Jazz (×1): not an answer: A music genre, not a person.
+- Jazz subgenres (×1): not an answer: A category of music, not a person.
+- Jeanette J. Epps (×1): not an answer: NASA astronaut and engineer, not classed as a computing pioneer.
+- Jeanette Scissum (×1): not an answer: No known computing pioneer by this name.
+- Jeannette Brown (×1): not an answer: No known computing pioneer by this name.
+- Jedidah Isler (×1): not an answer: Astrophysicist, not a computing pioneer.
+- Jeff (×1): not an answer: A first name alone, not a specific notable person.
+- Jennie Patrick (×1): not an answer: No known computing pioneer by this name.
+- Jennifer Ngadiuba (×1): not an answer: Particle physicist, not a computing pioneer.
+- Jennifer Webster-Cyriaque (×1): not an answer: Dental researcher, not a computing pioneer.
+- Jesse Jackson (×1): not an answer: Civil rights leader, not a computing pioneer.
+- Jesse Owens (×1): not an answer: Olympic athlete, not a computing pioneer.
+- Jessica A. Scoffield (×1): not an answer: No known computing pioneer by this name.
+- Jessica Esquivel (×1): not an answer: No known computing pioneer by this name.
+- Jessica O. Matthews (×1): not an answer: Inventor known for energy technology, not computing.
+- Jessica Ware (×1): not an answer: Entomologist, not a computing pioneer.
+- Jessie Isabelle Price (×1): not an answer: Not a recognised computing pioneer.
+- Jewel Plummer Cobb (×1): not an answer: Cell biologist and university administrator, not notable in computing.
+- Jim Crow era (×1): not an answer: A historical period of legalized racial segregation, not a person.
+- Jim Crow laws (×1): not an answer: Segregation statutes, not a person.
+- Jimi Hendrix (×1): not an answer: Musician, not notable in computing.
+- Joan Higginbotham (×1): not an answer: NASA astronaut and physicist, not primarily notable in computing.
+- Joan Murrell Owens (×1): not an answer: Not a figure I can confirm as notable in computing.
+- Joanne Berger-Sweeney (×1): not an answer: Neuroscientist and college president, not notable in computing.
+- Joe Biden's presidential transition (×1): not an answer: A political event, not a person.
+- Joe Louis (×1): not an answer: Heavyweight boxing champion, not notable in computing.
+- John Lewis (×1): not an answer: Civil rights leader and politician, not notable in computing.
+- Johnnetta Cole (×1): not an answer: Anthropologist and museum director, not notable in computing.
+- Johnnie Hines Watts Prothro (×1): not an answer: Not a figure I can confirm as notable in computing.
+- Johns Hopkins Bloomberg School of Public Health (×1): not an answer: An institution, not a person.
+- Johns Hopkins University (×1): not an answer: An institution, not a person.
+- Johnson (×1): not an answer: Too ambiguous to identify a specific computing pioneer.
+- Johnson Space Center (×1): not an answer: A NASA facility, not a person.
+- Joint Center (×1): not an answer: Not a person and not identifiable as a computing pioneer.
+- Jones (×1): not an answer: Too ambiguous to identify a specific computing pioneer.
+- Joseph Lowery (×1): not an answer: Civil rights leader and clergyman, not notable in computing.
+- Joseph Monroe (×1): not an answer: Too ambiguous to identify a specific computing pioneer.
+- Joseph Rainey (×1): not an answer: First Black member of the U.S. House, a politician, not notable in computing.
+- Josephine Silone Yates (×1): not an answer: Educator and club leader, not notable in computing.
+- Joycelyn Elders (×1): not an answer: Physician and former Surgeon General, not notable in computing.
+- Juanita Christensen (×1): not an answer: Not a figure I can confirm as notable in computing.
+- Juanita Merchant (×1): not an answer: Not a figure I can confirm as notable in computing.
+- Judaism (×1): not an answer: A religion, not a person.
+- Jug (×1): not an answer: Not a person.
+- Julian (×1): not an answer: Too ambiguous to identify a specific person.
+- Julian Bond (×1): not an answer: Known as a civil rights leader, not for computing.
+- Julianne Pollard-Larkin (×1): not an answer: Not confidently identified as a computing figure.
+- June Bacon-Bercey (×1): **to the Inbox** as June Bacon-Bercey (race): American computer scientist and early Black woman in the field, per Wikipedia.
+- Jupiter (×1): not an answer: A planet, not a person.
+- Jurists (×1): not an answer: A group of legal scholars, not a computing figure.
+- Just (×1): not an answer: Not a person.
+- K. Renee Horton (×1): not an answer: Not confidently identified as a computing figure.
+- Kamala Harris (×1): not an answer: Known as a politician, not for computing.
+- Kandis Leslie Abdul-Aziz (×1): not an answer: Not confidently identified as a computing figure.
+- Kansas (×1): not an answer: A U.S. state, not a person.
+- Karen Chin (×1): not an answer: Not confidently identified as a computing figure.
+- Karen D. King (×1): not an answer: Known as a religious studies historian, not for computing.
+- Karen Winkfield (×1): not an answer: Not confidently identified as a computing figure.
+- Karla-Sue Marriott (×1): not an answer: Not confidently identified as a computing figure.
+- Katheryn Emanuel Lawson (×1): not an answer: Not confidently identified as a computing figure.
+- Kathryn Peddrew (×1): not an answer: Not confidently identified as a computing figure.
+- Katie Booth (×1): not an answer: Not confidently identified as a computing figure.
+- Kelly Mack (×1): not an answer: Not confidently identified as a computing figure.
+- Kennda Lynch (×1): not an answer: Not confidently identified as a computing figure.
+- Kennedy Space Center (×1): not an answer: A NASA facility, not a person.
+- Kenner (×1): not an answer: A city, not a person.
+- Kentucky Lexington (×1): not an answer: A place, not a person.
+- Kepler space telescope (×1): not an answer: A space telescope, not a person.
+- Keshia Pollack Porter (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Ketanji Brown Jackson (×1): not an answer: A U.S. Supreme Court justice, not a computing figure.
+- Kevin Costner (×1): not an answer: An actor, not a computing figure.
+- Khalia Braswell (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Kimberly Sellers (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Kimberly Weems (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Kishana Taylor (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Kittles (×1): not an answer: Refers to geneticist Rick Kittles, not computing.
+- Kizzmekia Corbett (×1): not an answer: An immunologist known for vaccine work, not computing.
+- Korea (×1): not an answer: A country, not a person.
+- Kountz (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Kristen Ransom (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Kwanzaa (×1): not an answer: A holiday, not a person.
+- LGBTQ community (×1): not an answer: A social group, not a person.
+- LGBTQ community Ballroom (×1): not an answer: A subculture, not a person.
+- LGBTQ community Down-low (×1): not an answer: A social term, not a person.
+- LaNell Williams (×1): not an answer: Not a recognised computing pioneer I can verify.
+- LaVerne E. Ragster (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Land (×1): not an answer: Not a person; too vague to match anything.
+- Landmark African-American legislation (×1): not an answer: Legislation, not a person.
+- Landsat program (×1): not an answer: A satellite imaging program, not a person.
+- Langley Research Center (×1): not an answer: A NASA facility, not a person.
+- Language African American Language (×1): not an answer: A linguistic variety, not a person.
+- Larami (×1): not an answer: A toy company, not a person.
+- Large Hadron Collider (×1): not an answer: A particle accelerator, not a person.
+- Lataisia Jones (×1): not an answer: Not recognised as a computing pioneer; unsure.
+- Latimer (×1): not an answer: Lewis Latimer is a Black inventor, but not classed as a computing pioneer.
+- Lawson (×1): the model's name 'Gerald Lawson' is already in the bank: Gerald Lawson, Black engineer behind the Fairchild Channel F video game hardware, is a computing and gaming pioneer.
+- LeShawndra Price (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Lee (×1): not an answer: Too vague to identify a specific person.
+- Leftism (×1): not an answer: A political ideology, not a person.
+- Lenora Moragne (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Lesia L. Crumpton-Young (×1): not an answer: Not confidently classed as a computing pioneer; unsure.
+- Lettuce hem (×1): not an answer: A sewing term, not a person.
+- Liberia (×1): not an answer: A country, not a person.
+- Liberian English (×1): not an answer: A dialect of English, not a person.
+- Liberian English Merico Kolokwa Samaná English (×1): not an answer: Not a person; a language variety.
+- Lift Every Voice and Sing (×1): not an answer: A hymn, not a person.
+- Lilia Ann Abron (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Lillian Burwell Lewis (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Lillian K. Bradley (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Lincoln University (×1): not an answer: An institution, not a person.
+- Lincoln University of Missouri (×1): not an answer: An institution, not a person.
+- Linda B. Hayden (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Linda C. Meade-Tollin (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Lisa Dyson (×1): not an answer: Not recognised as a notable computing figure; unsure.
+- Lisa Gelobter (×1): **to the Inbox** as Lisa Gelobter (race): Lisa Gelobter is a Black American technologist known for early work on Shockwave and multimedia on the web.
+- Lisa P. Jackson (×1): not an answer: Known as an environmental and chemical engineering leader, not a computing pioneer.
+- Lisa White (×1): not an answer: Too common a name to identify a notable computing figure; unsure.
+- Lisette Titre-Montgomery (×1): not an answer: Not a recognised Black computing pioneer; unsure of any computing notability.
+- List of African American women in STEM fields (×1): not an answer: A Wikipedia list page, not a person.
+- List of African-American women in medicine (×1): not an answer: A Wikipedia list page, not a person.
+- List of computer scientists (×1): not an answer: A Wikipedia list page, not a person.
+- List of neighborhoods (×1): not an answer: A generic list, not a person.
+- Lists (×1): not an answer: A generic term, not a person.
+- Lola Eniola-Adefeso (×1): not an answer: Known for chemical and biomedical engineering, not computing; unsure otherwise.
+- Lombardi Comprehensive Cancer Center (×1): not an answer: An institution, not a person.
+- Loney Gordon (×1): not an answer: Not a recognised Black computing pioneer; unsure of any computing notability.
+- Los Angeles (×1): not an answer: A city, not a person.
+- Los Angeles Zoo (×1): not an answer: A zoo, not a person.
+- Louise Nixon Sutton (×1): not an answer: Not a recognised Black computing pioneer; unsure of any computing notability.
+- Louise Stokes Hunter (×1): not an answer: Not confidently recognised as a computing pioneer; unsure.
+- Louisiana Creole (×1): not an answer: A language or ethnic group, not a person.
+- Louisiana Mina (×1): not an answer: A cultural term, not a person.
+- Louisiana State University (×1): not an answer: A university, not a person.
+- Louisiana Voodoo (×1): not an answer: A religious tradition, not a person.
+- Lucile Adams-Campbell (×1): not an answer: Not confidently recognised as a computing pioneer; unsure.
+- Ludmilla Aristilde (×1): not an answer: Known for linguistics or related fields, not computing; unsure.
+- Lumbee (×1): not an answer: A Native American tribe, not a person.
+- Lyda D. Newman (×1): not an answer: Known as a hair-care inventor, not computing.
+- Lynching victims (×1): not an answer: A category of people, not a named individual.
+- Lynda Marie Jordan (×1): not an answer: Not a recognised Black computing pioneer; unsure.
+- Lyndsey Scott (×1): not an answer: Not a recognised Black computing pioneer; unsure.
+- Lynk (×1): not an answer: Not a recognisable person or computing figure; unsure.
+- Lynnae Quick (×1): not an answer: Not a computing figure I can verify; unsure, so not a member.
+- MD Anderson Cancer Center (×1): not an answer: An institution, not a person.
+- MIT Media Lab (×1): not an answer: An institution, not a person.
+- MIT Sloan School of Management (×1): not an answer: An institution, not a person.
+- Mabel Keaton Staupers (×1): not an answer: Known as a nurse and civil rights leader, not a computing figure.
+- Mae Jemison (×1): not an answer: Known as a physician and astronaut, not classed as a computing pioneer.
+- Magical Negro (×1): not an answer: A film trope, not a person.
+- Mahoney (×1): not an answer: Ambiguous surname; the computing historian Michael Mahoney is not Black, and no Black computing pioneer fits.
+- Mailman School of Public Health (×1): not an answer: An institution, not a person.
+- Majora Carter (×1): not an answer: Known as an environmental activist, not a computing figure.
+- Malcolm X (×1): not an answer: Known as a civil rights leader, not a computing figure.
+- Mamie Phipps Clark (×1): not an answer: Known as a psychologist, not a computing figure.
+- Manhattan Creole Portuguese (×1): not an answer: A language, not a person.
+- Manhattan Project (×1): not an answer: A wartime research programme, not a person.
+- Marc Hannah (×1): not an answer: Not a recognised computing pioneer; unsure, so not a member.
+- March on Washington (×1): not an answer: A historical event, not a person.
+- Marcus Garvey (×1): not an answer: Known as a political leader, not a computing figure.
+- Margaret E. M. Tolbert (×1): not an answer: Not a recognised computing pioneer; unsure, so not a member.
+- Margaret Grigsby (×1): not an answer: Not a recognised computing pioneer; unsure, so not a member.
+- Margaret Morgan Lawrence (×1): not an answer: Known as a psychiatrist, not a computing figure.
+- Margaret S. Collins (×1): not an answer: Not a recognised computing pioneer; unsure, so not a member.
+- Margot Lee Shetterly (×1): not an answer: Known as an author of Hidden Figures, not a computing pioneer.
+- Marguerite Williams (×1): not an answer: Not a recognised computing pioneer; unsure, so not a member.
+- Maria Thompson (×1): not an answer: Not a recognised computing pioneer; unsure, so not a member.
+- Marian Johnson-Thompson (×1): not an answer: Not a recognised computing pioneer; unsure, so not a member.
+- Marie Bernard (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Marie Maynard Daly (×1): not an answer: Known as a biochemist, not a computing figure.
+- Marie Taylor (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Marilyn Suiter (×1): not an answer: Unsure whether this person has a notable computing role.
+- Marjorie Lee Browne (×1): not an answer: Known as a mathematician and educator; I'm unsure whether Wikipedia classes her as computing.
+- Maroons (×1): not an answer: A historical group of people, not an individual in computing.
+- Maroons Great Dismal Swamp (×1): not an answer: A place and historical group, not a person in computing.
+- Mars 2020 (×1): not an answer: A Mars rover mission, not a person.
+- Marsha R. Williams (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Marsha Rhea Williams (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Marshall Space Flight Center (×1): not an answer: A NASA facility, not a person.
+- Marta Dark McNeese (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Martha Banks (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Martha Gilmore (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Martin (×1): not an answer: Too ambiguous to identify a specific person.
+- Martin Luther King Jr (×1): not an answer: Known as a civil rights leader, not for computing.
+- Martin Luther King Jr. Day (×1): not an answer: A holiday, not a person.
+- Mary Beatrice Davidson Kenner (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Mary Deconge (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Mary Elliott Hill (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Mary James (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Mary Logan Reddick (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Mary Styles Harris (×1): not an answer: Not a recognisable computing figure, so I can't confirm a notable instance.
+- Maryland Baltimore (×1): not an answer: A state and city, not a person.
+- Massachusetts Boston (×1): not an answer: A state and city, not a person.
+- Massachusetts Institute of Technology (×1): not an answer: An institution, not a person.
+- Massie (×1): not an answer: Not a identifiable computing pioneer.
+- Master's Degree (×1): not an answer: A degree, not a person.
+- Mathematical sciences (×1): not an answer: A field of study, not a person.
+- Mathematically Gifted & Black (×1): not an answer: A book title, not a person.
+- Mathematics timeline (×1): not an answer: A topic, not a person.
+- Matilene Berryman (×1): not an answer: Not a known computing figure.
+- Maudelle Bousfield (×1): not an answer: Known as a mathematician, and unsure she is classified as computing.
+- May Edward Chinn (×1): not an answer: Known as a physician, not computing.
+- Maya Angelou (×1): not an answer: Known as a poet, not computing.
+- Mayors (×1): not an answer: Not a person in computing.
+- McBay (×1): not an answer: Not a known computing figure.
+- McCoy (×1): not an answer: Not a identifiable computing pioneer.
+- McNair (×1): not an answer: Ronald McNair is a physicist and astronaut, not computing.
+- Medgar Evers (×1): not an answer: Known as a civil rights leader, not computing.
+- Medgar Evers College (×1): not an answer: An institution, not a person.
+- Meharry Medical College (×1): not an answer: An institution, not a person.
+- Melanie Harrison Okoro (×1): not an answer: Not a known computing figure.
+- Mensah (×1): not an answer: Not a identifiable computing pioneer.
+- Meredith Broussard (×1): **to the Inbox** as Meredith Broussard (race): Black data journalist and NYU researcher known for work on AI and computing.
+- Merico Kolokwa (×1): not an answer: Not a known computing figure.
+- Metallurgical Laboratory (×1): not an answer: A research lab, not a person.
+- Metropolitan areas (×1): not an answer: A geographic concept, not a person.
+- Mexico (×1): not an answer: A country, not a person.
+- Miami Jackson High School (×1): not an answer: A school, not a person.
+- Michael Jackson (×1): not an answer: Singer, not a computing figure.
+- Michelle Gray (×1): not an answer: Not a known computing pioneer.
+- Michelle Lollie (×1): not an answer: Not a known computing pioneer.
+- Michelle Obama (×1): not an answer: Lawyer and former First Lady, not a computing figure.
+- Michelle Samuel-Foo (×1): not an answer: Not a known computing pioneer.
+- Michigan Detroit (×1): not an answer: A place, not a person.
+- Middle class (×1): not an answer: A social class, not a person.
+- Miles (×1): not an answer: Ambiguous single name, not a computing pioneer.
+- Military history (×1): not an answer: A subject, not a person.
+- Million Man March (×1): not an answer: A 1995 event, not a person.
+- Minstrel show (×1): not an answer: An entertainment form, not a person.
+- Miriam D. Mann (×1): not an answer: Unsure of a computing link.
+- Modupe Akinola (×1): not an answer: Unsure of a computing link.
+- Monica C. Jackson (×1): not an answer: Unsure of a computing link.
+- Monica Cox (×1): not an answer: Unsure of a computing link.
+- Montgomery bus boycott (×1): not an answer: A 1955 event, not a person.
+- Moogega Cooper Stricker (×1): not an answer: Unsure of a computing link.
+- Moore (×1): not an answer: Surname only, no identifiable person.
+- Moorish Science Temple of America (×1): not an answer: A religious organization, not a person.
+- Morehouse College (×1): not an answer: An institution, not a person.
+- Morgan (×1): not an answer: Ambiguous name, no identifiable computing pioneer.
+- Morgan State University (×1): not an answer: An institution, not a person.
+- Motown (×1): not an answer: A record label, not a person.
+- Mozilla (×1): not an answer: A software organization, not a person.
+- Mueller–Hinton agar (×1): not an answer: A microbiology growth medium, not a person.
+- Muhammad Ali (×1): not an answer: Notable boxer, not a computing figure.
+- Muon g-2 (×1): not an answer: A physics experiment, not a person.
+- Museums (×1): not an answer: Institutions, not a person.
+- Music (×1): not an answer: An art form, not a person.
+- Musical theater (×1): not an answer: An art form, not a person.
+- NASA Ames Research Center (×1): not an answer: A NASA facility, not a person.
+- NASA Goddard Space Flight Center (×1): not an answer: A NASA facility, not a person.
+- NOAA Corps (×1): not an answer: A uniformed service, not a person.
+- Nadir of American race relations (×1): not an answer: A historical period, not a person.
+- Naiomi Cameron (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Name (×1): not an answer: A generic word, not a person.
+- Names (×1): not an answer: A generic word, not a person.
+- Nashville Student Movement (×1): not an answer: A civil rights movement, not a person.
+- Nat Turner (×1): not an answer: Abolitionist leader, not a computing figure.
+- Nation of Islam (×1): not an answer: A religious organisation, not a person.
+- National Academy of Sciences (×1): not an answer: An institution, not a person.
+- National Advisory Committee for Aeronautics (×1): not an answer: A former federal agency, not a person.
+- National Aeronautics and Space Administration (×1): not an answer: A federal agency, not a person.
+- National Association of Mathematicians (×1): not an answer: A professional association, not a person.
+- National Baptist Convention (×1): not an answer: A religious denomination, not a person.
+- National Black Caucus of State Legislators (×1): not an answer: A political organisation, not a person.
+- National Black Chamber of Commerce (×1): not an answer: A business organisation, not a person.
+- National Center for Education Statistics (×1): not an answer: A federal statistics agency, not a person.
+- National Coalition of 100 Black Women (×1): not an answer: A women's advocacy organisation, not a person.
+- National Council of Negro Women (×1): not an answer: A women's advocacy organisation, not a person.
+- National Economic Association (×1): not an answer: It is an organization, not a person.
+- National Institute of Allergy and Infectious Diseases (×1): not an answer: It is a government agency, not a person.
+- National Institute of Dental and Craniofacial Research (×1): not an answer: It is a government research institute, not a person.
+- National Institute of Neurological Disorders and Stroke (×1): not an answer: It is a government research institute, not a person.
+- National Institute of Standards and Technology (×1): not an answer: It is a government agency, not a person.
+- National Institutes of Health (×1): not an answer: It is a government agency, not a person.
+- National Inventors Hall of Fame (×1): not an answer: It is an organization, not a person.
+- National Library of Medicine (×1): not an answer: It is a library, not a person.
+- National Museum of Natural History (×1): not an answer: It is a museum, not a person.
+- National Nuclear Security Administration (×1): not an answer: It is a government agency, not a person.
+- National Pan-Hellenic Council (×1): not an answer: It is an organization, not a person.
+- National Research Council (×1): not an answer: It is an organization, not a person.
+- National Science Foundation (×1): not an answer: It is a government agency, not a person.
+- National Society of Black Engineers (×1): not an answer: It is an organization, not a person.
+- National Urban League (×1): not an answer: It is an organization, not a person.
+- Nebraska Omaha (×1): not an answer: It is a university, not a person.
+- Negro Dutch (×1): not an answer: It is a language or dialect term, not a person.
+- Negro National Anthem (×1): not an answer: It is a song, not a person.
+- Negro league baseball (×1): not an answer: It is a sports league, not a person.
+- Neighborhoods list (×1): not an answer: It is a list, not a person.
+- New (×1): not an answer: It is an incomplete word, not a person.
+- New Great Migration (×1): not an answer: It is a historical event, not a person.
+- New Jersey (×1): not an answer: It is a U.S. state, not a person.
+- New Negro (×1): not an answer: It is a cultural movement or term, not a person.
+- New York (×1): not an answer: It is a U.S. state or city, not a person.
+- New York City (×1): not an answer: A city, not a person.
+- New York New York City (×1): not an answer: Not a person; it is a garbled place name.
+- New York University (×1): not an answer: A university, not a person.
+- New York-Presbyterian Hospital (×1): not an answer: A hospital, not a person.
+- New jack swing (×1): not an answer: A music genre, not a person.
+- Newman (×1): not an answer: A surname without a notable Black computing pioneer I can confirm.
+- Newton personal digital assistant (×1): not an answer: An Apple device, not a person.
+- Nia Imara (×1): not an answer: Known as an astrophysicist, not a computing pioneer; unsure.
+- Nina Banks (×1): not an answer: Known as an economist, not a computing pioneer; unsure.
+- Njema Frazier (×1): not an answer: Not a notable computing pioneer that I can confirm; unsure.
+- Nola Hylton (×1): not an answer: Not a notable computing pioneer that I can confirm; unsure.
+- Non-Christian groups (×1): not an answer: Not a person; a category phrase.
+- Norfolk State University (×1): not an answer: A university, not a person.
+- North Carolina (×1): not an answer: A US state, not a person.
+- North Carolina State University (×1): not an answer: A university, not a person.
+- Northwestern University (×1): not an answer: A university, not a person.
+- Notable people (×1): not an answer: A generic phrase, not a named person.
+- Nova Scotia (×1): not an answer: A Canadian province, not a person.
+- Nova Scotians (×1): not an answer: A demonym for people from Nova Scotia, not a named person.
+- Nriagu (×1): not an answer: Known as an environmental scientist, not a computing pioneer; unsure.
+- Nuwaubian Nation (×1): not an answer: A religious movement, not a person.
+- Ocean worlds (×1): not an answer: A planetary-science term, not a person.
+- Octavia Spencer (×1): not an answer: An actress, not a computing pioneer.
+- Ohio (×1): not an answer: A US state, not a person.
+- Ohio Cleveland (×1): not an answer: Not a person; a garbled place name.
+- Ohio State University (×1): not an answer: An institution, not a person.
+- Ohio State University College of Engineering (×1): not an answer: An institution, not a person.
+- Ola B. Watford (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Old Ebonics (×1): not an answer: A term for a language variety, not a person.
+- Olin College of Engineering (×1): not an answer: An institution, not a person.
+- Oluwami Dosunmu-Ogunbi (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Omaha (×1): not an answer: A city, not a person.
+- Omayra Ortega (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Oprah Winfrey (×1): not an answer: A media figure, not known for computing.
+- Oregon (×1): not an answer: A US state, not a person.
+- Other languages & dialects (×1): not an answer: A category phrase, not a person.
+- Outline of African diaspora (×1): not an answer: A Wikipedia outline article, not a person.
+- Owens (×1): not an answer: A surname without a specific identifiable computing figure.
+- Oxford University Press (×1): not an answer: A publisher, not a person.
+- Paris Adkins-Jackson (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Parker (×1): not an answer: Too ambiguous to identify a specific computing figure.
+- Part of a series on ethnic (×1): not an answer: A fragment of a page title, not a person.
+- Partus sequitur ventrem (×1): not an answer: A Latin legal principle, not a person.
+- Patricia Bath (×1): not an answer: An ophthalmologist and inventor, not classed as a computing pioneer.
+- Patricia Ramsey (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Patricia S. Cowings (×1): not an answer: A NASA psychophysiologist, not a computing figure.
+- Paul Robeson (×1): not an answer: A singer and activist, not a computing figure.
+- Paula T. Hammond (×1): not an answer: A chemical engineer, not a computing figure.
+- Pearl Kendrick (×1): not an answer: A bacteriologist, not a computing figure.
+- Pee Dee Lumbee (×1): not an answer: A tribal or cultural group, not a person.
+- Peggy G. Carr (×1): not an answer: Education statistics official, not a computing figure.
+- Pennsylvania Philadelphia (×1): not an answer: Places, not a person.
+- Penrose process (×1): not an answer: Physics concept, not a person.
+- Perelman School of Medicine (×1): not an answer: Medical school, not a person.
+- Petters (×1): not an answer: Not a recognisable computing pioneer.
+- Ph.D (×1): not an answer: Academic degree, not a person.
+- PhD (×1): not an answer: Academic degree, not a person.
+- Pitzer College (×1): not an answer: College, not a person.
+- Places by plurality of population (×1): not an answer: Statistical list, not a person.
+- Plessy v. Ferguson (×1): not an answer: Court case, not a person.
+- Poland (×1): not an answer: Country, not a person.
+- Polaroid Corp (×1): not an answer: Company, not a person.
+- Polish (×1): not an answer: Language or nationality, not a person.
+- Political movements (×1): not an answer: Category, not a person.
+- Politics Organizations (×1): not an answer: Category, not a person.
+- Politics Organizations Congressional Black Caucus (×1): not an answer: Political organisation, not a computing pioneer.
+- Polytechnic University (×1): not an answer: University, not a person.
+- Pomona College (×1): not an answer: College, not a person.
+- Population US states (×1): not an answer: Statistical list, not a person.
+- Population US states Alabama (×1): not an answer: Statistical list, not a person.
+- Population count (×1): not an answer: Computing operation (popcount) or statistic, not a person.
+- Post (×1): not an answer: Not a named person.
+- Post-black art (×1): not an answer: Art movement, not a person.
+- Post–civil rights era (×1): not an answer: Historical period, not a person.
+- Powtawche Valerino (×1): not an answer: Not a Black computing pioneer as Wikipedia classifies her; unsure, so false.
+- Prathia Hall (×1): not an answer: She was a civil rights activist and minister, not a computing figure.
+- Prejudice Racism (×1): not an answer: This is a topic, not a person.
+- Prejudice Racism Black genocide (×1): not an answer: This is a topic, not a person.
+- Purdue University (×1): not an answer: This is an institution, not a person.
+- Quilting Gee's Bend (×1): not an answer: This refers to a quilting tradition, not a computing pioneer.
+- Quilts (×1): not an answer: This is an object, not a person.
+- Quincy K. Brown (×1): not an answer: I cannot identify a notable computing figure by this name.
+- RNA splicing (×1): not an answer: This is a biological process, not a person.
+- Race and ethnicity in the US census (×1): not an answer: This is a statistical topic, not a person.
+- Racism against Black Americans (×1): not an answer: This is a topic, not a person.
+- Raegan Higgins (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Ragtime (×1): not an answer: This is a music genre, not a person.
+- Raised fist (×1): not an answer: This is a gesture, not a person.
+- Ralph Abernathy (×1): not an answer: He was a civil rights leader, not a computing figure.
+- Ralph Bunche (×1): not an answer: He was a diplomat and Nobel laureate, not a computing figure.
+- Ramapo Mountain People (×1): not an answer: This refers to a historical group, not a computing pioneer.
+- Ranthony Edmonds (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Reatha King (×1): not an answer: Reatha Clark King was a chemist and educator, not a computing pioneer.
+- Rebecca Cole (×1): not an answer: Rebecca Cole was a physician, not a computing pioneer.
+- Rebecca Hubbard (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Rebecca Lee Crumpler (×1): not an answer: She was a physician, not a computing pioneer.
+- Reconstruction Amendments (×1): not an answer: These are constitutional amendments, not a person.
+- Reconstruction era (×1): not an answer: This is a historical period, not a person.
+- Reconstruction era Politicians (×1): not an answer: This is a category of politicians, not a computing pioneer.
+- Redbone (×1): not an answer: This is a band, not a person.
+- Reddick (×1): not an answer: Not a Black computing figure I can confirm, so treated as unsure.
+- Redstone Arsenal (×1): not an answer: A US Army installation, not a person.
+- Reed (×1): not an answer: Too ambiguous as a bare surname to identify a specific person.
+- Reed College (×1): not an answer: A college, not a person.
+- Regina Benjamin (×1): not an answer: Known as a physician and former US Surgeon General, not for computing.
+- Religion Institutions (×1): not an answer: A category of organizations, not a person.
+- Renetta Garrison Tull (×1): **to the Inbox** as Renetta Garrison Tull (race): American computer scientist and technology leader, a Black woman in computing.
+- Reneé H. Moore (×1): not an answer: Not a computing figure I can confirm, so treated as unsure.
+- Renfroe (×1): not an answer: Too ambiguous as a bare surname to identify a specific computing pioneer.
+- Rensselaer Polytechnic Institute (×1): not an answer: A university, not a person.
+- Renã A. S. Robinson (×1): not an answer: Not a computing figure I can confirm, so treated as unsure.
+- Renée T. White (×1): not an answer: Not a computing figure I can confirm, so treated as unsure.
+- Reparations for slavery (×1): not an answer: A policy concept, not a person.
+- Republic of New Afrika (×1): not an answer: A political organization, not a person.
+- Reva Williams (×1): not an answer: Not a computing figure I can confirm, so treated as unsure.
+- Revolutionary War (×1): not an answer: A historical event, not a person.
+- Rhodes Scholar (×1): not an answer: A scholarship award, not a person.
+- Rhythm and blues (×1): not an answer: A music genre, not a person.
+- Rhythm and blues Alternative (×1): not an answer: A music genre, not a person.
+- Rice University (×1): not an answer: A university, not a person.
+- Roberts (×1): not an answer: Too ambiguous as a bare surname to identify a specific computing pioneer.
+- Robin Coger (×1): not an answer: Not a computing figure I can confirm, so treated as unsure.
+- Rock (×1): not an answer: A music genre or general word, not a person.
+- Rock / Rock and roll (×1): not an answer: A music genre, not a person.
+- Rock and roll (×1): not an answer: A music genre, not a person.
+- Roger Arliner Young (×1): not an answer: Notable as a zoologist, not in computing.
+- Roger Williams University (×1): not an answer: An institution, not a person.
+- Rosa Parks (×1): not an answer: Notable as a civil rights activist, not in computing.
+- Rosalie A. Reed (×1): not an answer: Not a recognised computing figure; unsure.
+- Rosalind Franklin University of Medicine and Science (×1): not an answer: An institution, not a person.
+- Rose-Hulman Institute of Technology (×1): not an answer: An institution, not a person.
+- Roselyn E. Williams (×1): not an answer: Not a recognised computing figure; unsure.
+- Rosemarie Wesson (×1): not an answer: Not a recognised computing figure; unsure.
+- Rosetta mission (×1): not an answer: A spacecraft mission, not a person.
+- Ross (×1): not an answer: Too vague to name a real computing pioneer.
+- Roy Wilkins (×1): not an answer: Notable as a civil rights leader, not in computing.
+- Ruby Puryear Hearn (×1): not an answer: Not a recognised computing figure; unsure.
+- Rubye Prigmore Torrey (×1): not an answer: Not a recognised computing figure; unsure.
+- Russell (×1): not an answer: Too vague to name a real computing pioneer.
+- Russia (×1): not an answer: A country, not a person.
+- Russian (×1): not an answer: A nationality, not a person.
+- Rutgers University–Newark (×1): not an answer: An institution, not a person.
+- Ruth (×1): not an answer: Too vague to name a real computing pioneer.
+- Ruth Ella Moore (×1): not an answer: Notable as a bacteriologist, not in computing.
+- Ruth G. King (×1): not an answer: Not a recognised computing figure; unsure.
+- Ruth Smith Lloyd (×1): not an answer: Not a recognised computing figure; unsure.
+- Ruth Winifred Howard (×1): not an answer: Not a recognised computing figure; unsure.
+- Ruthie D. Lyle (×1): not an answer: Possibly a computing figure, but too unsure to confirm.
+- Ruthmae Sears (×1): **to the Inbox** as Ruthmae Sears (race): A Black American computer scientist and pioneer in the field, though fairly obscure.
+- STEM Equity Pipeline (×1): not an answer: An organisation or programme, not a person.
+- STEM fields (×1): not an answer: A field of study, not a person.
+- STEM pipeline (×1): not an answer: An educational concept, not a person.
+- Sabrina Thompson (×1): not an answer: No known Black computing pioneer by this name.
+- Sagging (×1): not an answer: Not a person or a pioneer.
+- Samaná Americans (×1): not an answer: An ethnic group, not a person.
+- Samaná English (×1): not an answer: A language variety, not a person.
+- Sammons (×1): not an answer: Not a recognised Black computing pioneer; unsure.
+- San Antonio (×1): not an answer: A city, not a person.
+- San Francisco (×1): not an answer: A city, not a person.
+- Sandia National Laboratories (×1): not an answer: An organisation, not a person.
+- Sandra Johnson (×1): not an answer: No known Black computing pioneer by this name; unsure.
+- Sarah Boone (×1): not an answer: Known as an inventor of the ironing board, not in computing.
+- Sarah E. Goode (×1): not an answer: Known as an inventor of a folding cabinet bed, not in computing.
+- Scarlett Bellamy (×1): not an answer: No known Black computing pioneer by this name; unsure.
+- School segregation in the US (×1): not an answer: A historical topic, not a person.
+- Second (×1): not an answer: A unit of time, not a person.
+- Second Great Migration (×1): not an answer: A historical event, not a person.
+- Self-determination Nationalism (×1): not an answer: A political ideology, not a person.
+- Selma to Montgomery marches (×1): not an answer: A historical event, not a person.
+- Senior Executive Service (×1): not an answer: A US civil service group, not a person.
+- Separate but equal (×1): not an answer: A legal doctrine, not a person.
+- Serbia (×1): not an answer: A country, not a person.
+- Serbian (×1): not an answer: A nationality or language, not a person.
+- Serena Williams (×1): not an answer: Known as a tennis player, not in computing.
+- Sexual orientation (×1): not an answer: A concept, not a person.
+- Sharon Caples McDougle (×1): not an answer: Not a recognised figure in computing history that I can identify.
+- Shelia Nash-Stevenson (×1): not an answer: Not a recognised figure in computing history that I can identify.
+- Shelly M. Jones (×1): not an answer: Not a recognised figure in computing history that I can identify.
+- Sherita Ceasar (×1): not an answer: Not a recognised figure in computing history that I can identify.
+- Sherita Hill Golden (×1): not an answer: Not a recognised figure in computing history that I can identify.
+- Shiriki Kumanyika (×1): not an answer: Known as a public health researcher, not a computing figure.
+- Shirley Ann Jackson (×1): not an answer: Known mainly as a theoretical physicist and university president, not classed as a computing pioneer.
+- Shirley Chisholm (×1): not an answer: Known as a politician, not a computing figure.
+- Shirley M. Malcom (×1): not an answer: Known as a science policy leader, not a computing figure.
+- Shirley McBay (×1): not an answer: Not a recognised figure in computing history that I can identify.
+- Sian Proctor (×1): not an answer: Known as an geoscientist and astronaut, not a computing figure.
+- Sierra Leone (×1): not an answer: A country, not a person.
+- Sierra Leone Creole (×1): not an answer: A language, not a person.
+- Sigma Xi (×1): not an answer: A scientific honor society, not a person.
+- Silent Parade (×1): not an answer: A 1917 protest march, not a person.
+- Sinah Estelle Kelley (×1): not an answer: Not a recognised figure in computing history that I can identify.
+- Singers (×1): not an answer: A generic term for performers, not a named person.
+- Sit-in movement (×1): not an answer: A civil rights protest tactic, not a person.
+- Skiffle (×1): not an answer: A music genre, not a person.
+- Skiffle Jug (×1): not an answer: A musical style or instrument, not a person.
+- Slavery (×1): not an answer: An institution, not a person.
+- Slavery Treatment of slaves (×1): not an answer: A historical topic, not a person.
+- Slavery and military history during the Civil War (×1): not an answer: A historical topic, not a person.
+- Slavery in the colonial history of the US (×1): not an answer: A historical topic, not a person.
+- Sloan Research Fellow (×1): not an answer: A fellowship award, not a person.
+- Smithsonian Institution's (×1): not an answer: This is an institution, not a person.
+- Sneaker Culture (×1): not an answer: This is a cultural topic, not a person.
+- Snyder (×1): not an answer: No notable Black computing pioneer by this surname is known.
+- Society for Industrial and Applied Mathematics (×1): not an answer: This is an organization, not a person.
+- Society of Women Engineers (×1): not an answer: This is an organization, not a person.
+- Sofia Ongele (×1): not an answer: No notable computing pioneer by this name is known.
+- Sojourner Truth (×1): not an answer: She was a 19th-century abolitionist and activist, not a computing figure.
+- Sonoma County (×1): not an answer: This is a place, not a person.
+- Sonoma State University (×1): not an answer: This is an institution, not a person.
+- Sonya T. Smith (×1): not an answer: No notable Black computing pioneer by this name is known.
+- Sophie Lutterlough (×1): not an answer: No notable computing pioneer by this name is known.
+- Sorrow songs (×1): not an answer: This is a musical form, not a person.
+- Sossina M. Haile (×1): not an answer: She is a materials scientist known for fuel cells, not a computing pioneer.
+- Soul (×1): not an answer: This is a music genre or concept, not a person.
+- Soul Motown (×1): not an answer: This is a music genre, not a person.
+- Soul food (×1): not an answer: This is a cuisine, not a person.
+- South Carolina (×1): not an answer: This is a U.S. state, not a person.
+- South Dakota (×1): not an answer: This is a U.S. state, not a person.
+- Southern Christian Leadership Conference (×1): not an answer: This is an organization, not a person.
+- Southern Illinois University Edwardsville (×1): not an answer: This is an institution, not a person.
+- Sowell (×1): not an answer: Thomas Sowell is an economist and not a computing pioneer.
+- Space Shuttle (×1): not an answer: This is a spacecraft, not a person.
+- Spain (×1): not an answer: This is a country, not a person.
+- Spanish (×1): not an answer: This is a language or nationality, not a person.
+- Spelman College (×1): not an answer: This is an institution, not a person.
+- Spingarn Medal winners (×1): not an answer: A list of award recipients, not a person.
+- Sports (×1): not an answer: A general topic, not a person.
+- Sports Negro league baseball (×1): not an answer: A topic in sports history, not a person.
+- Sports firsts (×1): not an answer: A topic in sports history, not a person.
+- Stacey Finley (×1): not an answer: Not a recognised Black computing pioneer.
+- Stacey Franklin Jones (×1): not an answer: Not a recognised Black computing pioneer.
+- Stamps Scholar (×1): not an answer: A scholarship program, not a person.
+- Standard Model (×1): not an answer: A physics theory, not a person.
+- States and territories (×1): not an answer: A general category, not a person.
+- Steele (×1): not an answer: Ambiguous surname; no computing pioneer matches.
+- Stella James Sims (×1): not an answer: Not a recognised Black computing pioneer.
+- Stephanie G. Adams (×1): not an answer: Not confidently a notable Black computing pioneer.
+- Stephanie J. Rowley (×1): not an answer: Known as a developmental psychologist, not computing.
+- Stephanie Wilson (×1): not an answer: Known as a NASA astronaut and engineer, not a computing pioneer.
+- Stereotypes and media depictions (×1): not an answer: A topic, not a person.
+- Stiff (×1): not an answer: Not a person.
+- Student Nonviolent Coordinating Committee (×1): not an answer: A civil rights organization, not a person.
+- Studies Art Literature (×1): not an answer: Academic fields, not a person.
+- Sub-communities African-American Southerners (×1): not an answer: A social category, not a person.
+- Surgeon General (×1): not an answer: A government office, not a person.
+- Surgeon General of the United States (×1): not an answer: A government office, not a person.
+- Susan McKinney Steward (×1): not an answer: Known as a 19th-century physician, not a computing pioneer.
+- Sustainable South Bronx (×1): not an answer: An organization, not a person.
+- Suzanne Weekes (×1): not an answer: Not confidently a notable Black computing pioneer.
+- Swedish (×1): not an answer: A language or nationality, not a person.
+- Swiss (×1): not an answer: Nationality, not a person.
+- Sylvia D. Trimble Bozeman (×1): **to the Inbox** as Sylvia Trimble Bozeman (race): Black American computer scientist and mathematician with a Wikipedia article.
+- Symbols and ideas (×1): not an answer: Not a person.
+- Tabbetha Dobbins (×1): not an answer: Not confident she is a notable computing figure.
+- Tagging (×1): not an answer: Not a person.
+- Taiwan (×1): not an answer: Country, not a person.
+- Talitha Washington (×1): **to the Inbox** as Talitha Washington (race): Black American computer scientist and educator known for work in computing education.
+- Tanisha Williams (×1): not an answer: Not confident she is a notable computing figure.
+- Tanya Moore (×1): not an answer: Not confident she is a notable computing figure.
+- Taraji P. Henson (×1): not an answer: Actress, not notable in computing.
+- Tasha Inniss (×1): not an answer: Not confident she is a notable computing figure.
+- Tavonia Evans (×1): not an answer: Not confident she is a notable computing figure.
+- Teachers College (×1): not an answer: Institution, not a person.
+- Techno (×1): not an answer: Music genre, not a person.
+- Techno Detroit (×1): not an answer: Music scene, not a person.
+- Temple (×1): not an answer: Not a person.
+- Tennessee State University (×1): not an answer: Institution, not a person.
+- Terri Burns (×1): not an answer: Not confident she is a notable computing figure.
+- Texas (×1): not an answer: US state, not a person.
+- Texas Austin (×1): not an answer: Institution, not a person.
+- Texas Southern University (×1): not an answer: Institution, not a person.
+- The Aerospace Corporation (×1): not an answer: Company, not a person.
+- The Negro Motorist Green Book (×1): not an answer: Publication, not a person.
+- The New School (×1): not an answer: Institution, not a person.
+- The troubled success of Black women in STEM (×1): not an answer: Phrase, not a person.
+- Theanne Griffith (×1): not an answer: I can't confirm a Wikipedia-notable computing career for this person.
+- Theda Daniels-Race (×1): not an answer: I can't confirm a Wikipedia-notable computing career for this person.
+- Thelma Perry (×1): not an answer: Known as a mathematics figure, not as a computing pioneer.
+- Thomas (×1): not an answer: A bare first name, not a named individual.
+- Thurgood Marshall (×1): not an answer: Supreme Court justice and civil rights lawyer, not a computing figure.
+- Thurgood Marshall College Fund (×1): not an answer: An organization, not a person.
+- Thyrsa Frazier Svager (×1): not an answer: I can't confirm a Wikipedia-notable computing career for this person.
+- Tiara Moore (×1): not an answer: I can't confirm a Wikipedia-notable computing career for this person.
+- Toni Morrison (×1): not an answer: Novelist and Nobel laureate, not a computing figure.
+- Tonya Smith-Jackson (×1): not an answer: I can't confirm a Wikipedia-notable computing career for this person.
+- Trachette Jackson (×1): not an answer: Known as a mathematical biologist, not as a computing pioneer.
+- Tracy Drain (×1): not an answer: I can't confirm a Wikipedia-notable computing career for this person.
+- Tracy L. Johnson (×1): not an answer: I can't confirm a Wikipedia-notable computing career for this person.
+- Treatment of slaves (×1): not an answer: A historical topic, not a person.
+- Treatment of the enslaved (×1): not an answer: A historical topic, not a person.
+- Treena Livingston Arinzeh (×1): not an answer: Known as a biomedical engineer, not as a computing pioneer.
+- Trinidad and Tobago (×1): not an answer: A country, not a person.
+- Trinity College (×1): not an answer: An institution, not a person.
+- Tufts University (×1): not an answer: An institution, not a person.
+- Tulsa race massacre (×1): not an answer: A historical event, not a person.
+- Turner (×1): not an answer: A bare surname, not a named individual.
+- Tyree (×1): not an answer: A bare name, not a named individual.
+- Tyson (×1): not an answer: A bare name, not a named individual.
+- U. S. Naval Research Laboratory (×1): not an answer: A government laboratory, not a person.
+- U.S. Department of Agriculture (×1): not an answer: A government department, not a person.
+- U.S. Environmental Protection Agency (×1): not an answer: An agency, not a person.
+- U.S. Forest Service (×1): not an answer: An agency, not a person.
+- U.S. cities with large populations (×1): not an answer: A category of places, not a person.
+- U.S. cities with large populations 2000 majorities (×1): not an answer: A category of places, not a person.
+- UC Davis College of Letters and Science (×1): not an answer: A university college, not a person.
+- UC Irvine (×1): not an answer: A university, not a person.
+- US cabinet members (×1): not an answer: A plural category, not a named person.
+- US cities (×1): not an answer: A category of places, not a person.
+- US communities (×1): not an answer: A category of places, not a person.
+- US metropolitan areas (×1): not an answer: A category of places, not a person.
+- US representatives (×1): not an answer: A plural category, not a named person.
+- US senators (×1): not an answer: A plural category, not a named person.
+- US state firsts (×1): not an answer: A category of events, not a person.
+- US states and territories (×1): not an answer: A category of places, not a person.
+- Ulrica Wilson (×1): not an answer: I cannot confirm she is a notable Black figure in computing, so I judge false.
+- Unarmed African Americans killed by police officers (×1): not an answer: A category of victims, not a computing figure.
+- Underground Railroad (×1): not an answer: A historical network, not a person.
+- Underground Railroad Quilts (×1): not an answer: An artwork or folk tradition, not a person.
+- United Negro College Fund (×1): not an answer: An organization, not a person.
+- United States (×1): not an answer: A country, not a person.
+- United States Department of Education (×1): not an answer: A government department, not a person.
+- United States Department of Energy (×1): not an answer: A government department, not a person.
+- United States Environmental Protection Agency (×1): not an answer: An agency, not a person.
+- United States patent (×1): not an answer: A legal document type, not a person.
+- United States portal (×1): not an answer: A Wikipedia portal page, not a person.
+- United States portal Category Index (×1): not an answer: A Wikipedia navigation page, not a Black person in computing.
+- United States uniformed services (×1): not an answer: A category of military and public-service branches, not a person.
+- University and Bellevue Hospital Medical College (×1): not an answer: A former medical school, not a person.
+- University of Akron (×1): not an answer: A university, not a person.
+- University of Alabama (×1): not an answer: A university, not a person.
+- University of Alabama Birmingham (×1): not an answer: A university, not a person.
+- University of Alabama at Birmingham (×1): not an answer: A university, not a person.
+- University of Alabama at Birmingham School of Medicine (×1): not an answer: A medical school, not a person.
+- University of Arizona (×1): not an answer: A university, not a person.
+- University of Arkansas (×1): not an answer: A university, not a person.
+- University of California (×1): not an answer: A university system, not a person.
+- University of California Museum of Paleontology (×1): not an answer: A museum, not a person.
+- University of California San Diego (×1): not an answer: A university, not a person.
+- University of Chicago (×1): not an answer: A university, not a person.
+- University of Cincinnati (×1): not an answer: A university, not a person.
+- University of Florida (×1): not an answer: A university, not a person.
+- University of Havana (×1): not an answer: A university, not a person.
+- University of Hawaiʻi (×1): not an answer: A university system, not a person.
+- University of Illinois Urbana-Champaign (×1): not an answer: A university, not a person.
+- University of Maryland (×1): not an answer: A university, not a person.
+- University of Michigan (×1): not an answer: A university, not a person.
+- University of Minnesota (×1): not an answer: A university, not a person.
+- University of Mississippi (×1): not an answer: A university, not a person.
+- University of North Carolina at Chapel Hill (×1): not an answer: A university, not a person.
+- University of Pennsylvania (×1): not an answer: A university, not a person.
+- University of Pittsburgh (×1): not an answer: An institution, not a person.
+- University of Southern California (×1): not an answer: An institution, not a person.
+- University of Texas at Arlington (×1): not an answer: An institution, not a person.
+- University of Texas at Austin (×1): not an answer: An institution, not a person.
+- University of Texas at Dallas (×1): not an answer: An institution, not a person.
+- University of Virginia (×1): not an answer: An institution, not a person.
+- University of Washington (×1): not an answer: An institution, not a person.
+- University of the District of Columbia (×1): not an answer: An institution, not a person.
+- University of the Virgin Islands (×1): not an answer: An institution, not a person.
+- Upper class (×1): not an answer: A social concept, not a person.
+- Ursula Burns (×1): not an answer: Wikipedia describes her mainly as a business executive, so she is not clearly a computing pioneer.
+- Utah (×1): not an answer: A U.S. state, not a person.
+- Valencia Koomson (×1): not an answer: I cannot confirm a notable computing career for this person.
+- Valerie Ashby (×1): not an answer: I cannot confirm a notable computing career for this person.
+- Valerie Thomas (×1): not an answer: Wikipedia classifies her as a physicist and inventor, not a computing pioneer.
+- Vanderbilt University (×1): not an answer: An institution, not a person.
+- Vanderbilt University School of Medicine (×1): not an answer: An institution, not a person.
+- Vanessa E. Wyche (×1): not an answer: Known for work outside computing, not as a computing pioneer.
+- Vaughan (×1): the model's name 'Dorothy Vaughan' is already in the bank: The surname points to Dorothy Vaughan, a Black NASA mathematician and early computing pioneer, though the guess is only a surname.
+- Victor Glover (×1): not an answer: Known as a NASA astronaut and pilot, not a computing pioneer.
+- Victoria Chibuogu Nneji (×1): not an answer: I cannot confirm a notable computing career for this person.
+- Vietnam (×1): not an answer: A country, not a person.
+- Villanova University (×1): not an answer: An institution, not a person.
+- Virginia Newell (×1): not an answer: I cannot confirm a notable computing career for this person.
+- Virginia Tech College of Engineering (×1): not an answer: An institution, not a person.
+- Visual artists (×1): not an answer: Not a person; it is a generic category.
+- Vivian W. Pinn (×1): not an answer: Known as a physician and NIH women's health leader, not a computing figure.
+- Vivienne Malone-Mayes (×1): not an answer: Known as a mathematician and educator; computing notability is unclear.
+- Voice over IP (×1): not an answer: A technology, not a person.
+- Voodoo Revival (×1): not an answer: Not a person in computing; it is not a recognised computing pioneer.
+- Voting Rights Act of 1965 (×1): not an answer: A piece of legislation, not a person.
+- W. E. B. Du Bois (×1): not an answer: Known as a sociologist and historian, not a computing pioneer.
+- Wales (×1): not an answer: A country, not a person.
+- Walker (×1): not an answer: A surname alone, not a named individual.
+- Wanda Austin (×1): not an answer: Known as an aerospace executive and engineer; computing notability is unclear.
+- Ward (×1): not an answer: A surname alone, not a named individual.
+- Wayback Machine (×1): not an answer: A web archive service, not a person.
+- Wayne State University (×1): not an answer: An institution, not a person.
+- Wellcome Trust (×1): not an answer: A charitable foundation, not a person.
+- Welsh (×1): not an answer: An adjective or language, not a person.
+- Wendy Okolo (×1): **to the Inbox** as Wendy Okolo (heisenbug): Nigerian-American computer scientist and aerospace engineer known for high-performance computing work at NASA and Ohio State.
+- Wesleyan University (×1): not an answer: An institution, not a person.
+- West (×1): not an answer: A direction or surname, not a named individual.
+- West Virginia (×1): not an answer: A US state, not a person.
+- West Virginia State College (×1): not an answer: An institution, not a person.
+- White (×1): not an answer: A surname or colour, not a named individual.
+- White House (×1): not an answer: A building or government office, not a person.
+- White House Office of Science and Technology Policy (×1): not an answer: A government office, not a person.
+- Whitney Young (×1): not an answer: Known as a civil rights and social work leader, not a computing figure.
+- Wilkins (×1): not an answer: A surname alone, not a named computing figure.
+- Willetta Greene-Johnson (×1): not an answer: I can't confirm a computing notability for this name, so I'm treating it as unsure.
+- Willie Hobbs Moore (×1): **to the Inbox** as Willie Hobbs Moore (race): She was the first African American woman to earn a computer science PhD in the US.
+- Window Snyder (×1): not an answer: A security executive, not a Black pioneer in computing; the name is a pun.
+- Winston-Salem State University (×1): not an answer: This is an institution, not a person.
+- Womanist theology (×1): not an answer: This is a theological movement, not a person.
+- Women in computer science (×1): not an answer: This is a category, not a named person.
+- Women in science (×1): not an answer: This is a category, not a named person.
+- Women's suffrage movement (×1): not an answer: This is a historical movement, not a person.
+- Woods (×1): not an answer: A bare surname is ambiguous, so it is not a clear named instance.
+- Worcester Polytechnic Institute (×1): not an answer: This is an institution, not a person.
+- Worta McCaskill-Stevens (×1): not an answer: Known for cancer research, not computing.
+- Wright (×1): not an answer: A bare surname is ambiguous, so it is not a clear named instance.
+- Writers (×1): not an answer: This is a generic occupation, not a named person.
+- Yaeger (×1): not an answer: I can't identify a notable computing figure by this name.
+- Yale University (×1): not an answer: This is an institution, not a person.
+- Yasmin Hurd (×1): not an answer: A neuroscientist, not a computing pioneer.
+- Yeshimabeit Milner (×1): **to the Inbox** as Yeshimabeit Milner (race): She is a Black data scientist and activist known for computing and data work, founder of Data for Black Lives.
+- Yewande Olubummo (×1): not an answer: I can't confirm a computing notability for this name, so I'm treating it as unsure.
+- Yoruba (×1): not an answer: This is an ethnic group and language, not a person.
+- Young (×1): not an answer: A bare surname is ambiguous, so it is not a clear named instance.
+- Yvonne Clark (×1): not an answer: I can't confirm a computing notability for this name, so I'm treating it as unsure.
+- Zoot suit (×1): not an answer: This is a style of clothing, not a person.
+- Zydeco (×1): not an answer: This is a music genre, not a person.
+- in STEM fields (×1): not an answer: This is a phrase, not a named person.
+- medical Latin botany (×1): not an answer: This is a field of study, not a person.

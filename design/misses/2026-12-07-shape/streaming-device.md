@@ -1,0 +1,293 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## streaming-device · Name a TV streaming box or media player device
+- 10-foot user interface · ×1
+- 1080p · ×1
+- 12,000 DMIPS CPU · ×1
+- 2020–present · ×1
+- 5xx-series · ×1
+- 6xx-series · ×1
+- A&E · ×1
+- AC3 · ×1
+- AIMP · ×1
+- ATSC · ×1
+- ATSC over-the-air · ×1
+- Actionscript · ×1
+- Adobe Stagecraft · ×1
+- Armstrong Cable Services · ×1
+- Armstrong Cable Services [ 30 ] · ×1
+- Astro MAX · ×1
+- Atlantic Broadband · ×1
+- Atlantic Broadband [ 27 ] · ×1
+- BCM7038 · ×1
+- BCM7040 · ×1
+- BCM7042 · ×1
+- BCM7317 · ×1
+- BCM7318 · ×1
+- Blockbuster · ×1
+- Blue Ridge [ 29 ] · ×1
+- Bluetooth · ×1
+- Broadcom · ×1
+- CPU · ×1
+- CT8620DVB · ×1
+- CableCARDs · ×1
+- Consumer Electronics Show · ×1
+- Content reference identifier · ×1
+- DLNA · ×1
+- DRT400 · ×1
+- DRT800 · ×1
+- DSP · ×1
+- DSR704 · ×1
+- DSR708 · ×1
+- DVB-T · ×1
+- DVD · ×1
+- DVD-R · ×1
+- DVR-57H · ×1
+- DVR40 · ×1
+- DVR80 · ×1
+- Dhrystone · ×1
+- Digital television software · ×1
+- DirecTV/Hughes · ×1
+- DirecTV/RCA · ×1
+- Direct to edit · ×1
+- EPIX · ×1
+- Ethernet · ×1
+- FCC · ×1
+- FLAC · ×1
+- Firmware/software · ×1
+- GPU · ×1
+- Gigabit Ethernet 10/100/1000 · ×1
+- Graphics 1.2 Gp/s OpenGL ES3.1 · ×1
+- H.263 · ×1
+- H.264 · ×1
+- H.265 · ×1
+- HD · ×1
+- HDMI · ×1
+- HDMI 2.0a output · ×1
+- HDR112 · ×1
+- HDR212 · ×1
+- HDR312 · ×1
+- HDR31201 HDR31202 HDR31203 HDR31204 · ×1
+- HDR612 · ×1
+- HDVR3 · ×1
+- HEVC · ×1
+- Hauppauge Computer Works · ×1
+- Home Assistant · ×1
+- Home Media Engine · ×1
+- IBM PowerPC 403GCX · ×1
+- IDE/ATA · ×1
+- IINA · ×1
+- IPTV · ×1
+- JPEG · ×1
+- JSTOR · ×1
+- LED · ×1
+- List of 4K video recording devices · ×1
+- MIPS · ×1
+- MP3 · ×1
+- MPEG Encoder 1xx/2xx/5xx-series · ×1
+- MPEG-1 · ×1
+- MPEG-2 · ×1
+- MPEG-4 · ×1
+- MTV · ×1
+- MoCA 2.0 Interface · ×1
+- Multi-Stream CableCARDs · ×1
+- NEC · ×1
+- NFS · ×1
+- NTSC · ×1
+- NXP · ×1
+- Network DVR · ×1
+- Official website · ×1
+- PBS · ×1
+- PCM · ×1
+- PNG · ×1
+- PSX · ×1
+- PVR-resistant advertising · ×1
+- PlayStation Digital Television Peripherals and DVR Software · ×1
+- QAM · ×1
+- RAM · ×1
+- RCA · ×1
+- RCN · ×1
+- RCN [ 25 ] · ×1
+- RS-TX20 · ×1
+- RS-TX60 · ×1
+- RW · ×1
+- Rhapsody · ×1
+- SCART · ×1
+- SD-DVR120 · ×1
+- SD-DVR40 · ×1
+- SD-DVR80 · ×1
+- SIR-S4080R · ×1
+- SIR-S4120R · ×1
+- SMB/CIFS/SAMBA · ×1
+- SMT-7101 · ×1
+- Sky Q · ×1
+- Standalone · ×1
+- Switched Digital Video · ×1
+- T2500 · ×1
+- TCD140060 · ×1
+- TCD230040 · ×1
+- TCD240040 · ×1
+- TCD24004A · ×1
+- TCD240080 · ×1
+- TCD24008A · ×1
+- TCD240140 · ×1
+- TCD540040 · ×1
+- TCD540080 TCD542080 · ×1
+- TCD540140 · ×1
+- TCD649080 · ×1
+- TCD649180 · ×1
+- TCD652160 · ×1
+- TCD658000 · ×1
+- TCD663000 · ×1
+- TCD663160 · ×1
+- TCD663320 · ×1
+- TCD746500 · ×1
+- TCD748000 · ×1
+- TCD750500 · ×1
+- TCD758250 · ×1
+- TCD840300 · ×1
+- TCD846000 · ×1
+- TCD846000V · ×1
+- TCD846500 · ×1
+- TCD848000 · ×1
+- TCD849000 · ×1
+- TCD849000V · ×1
+- TCD849000VO · ×1
+- TCD849100V · ×1
+- TCD849300 · ×1
+- TCD849300V · ×1
+- TCD849500V · ×1
+- TCDA92000 TiVo Mini · ×1
+- TCDA93000 TiVo Mini · ×1
+- TCDA95000 TiVo Mini Vox · ×1
+- TCDA96000 TiVo Mini Lux · ×1
+- TCDD6F200 · ×1
+- TCDD6F500 · ×1
+- THX · ×1
+- TS · ×1
+- This list may not reflect recent changes · ×1
+- TiVo Corporation · ×1
+- TiVo digital video recorders · ×1
+- TiVoToGo · ×1
+- TiVopedia.com · ×1
+- Topfield Application Program · ×1
+- UHF · ×1
+- USB · ×1
+- USB 2.0 · ×1
+- V+ · ×1
+- VHF · ×1
+- VLC · ×1
+- VOB · ×1
+- VP8 · ×1
+- VP9 · ×1
+- Video decode up to 4Kp60 · ×1
+- Video recording software · ×1
+- Whole-home DVR · ×1
+- XMMS · ×1
+- XMMS2 · ×1
+- Zenverge · ×1
+- accelerometers · ×1
+- active · ×1
+- adding citations to reliable sources · ×1
+- air mouse · ×1
+- analog TV phaseout · ×1
+- app store · ×1
+- apps · ×1
+- audio · ×1
+- books · ×1
+- broadband · ×1
+- broadcast programming · ×1
+- casual games · ×1
+- category · ×1
+- circumvent · ×1
+- component · ×1
+- composite · ×1
+- computer · ×1
+- consumer electronics · ×1
+- convergence · ×1
+- digital cameras · ×1
+- digital distribution · ×1
+- digital media · ×1
+- digital media player · ×1
+- digital media players · ×1
+- digital media receiver · ×1
+- digital video recorder · ×1
+- dongle · ×1
+- dual core · ×1
+- enclosure · ×1
+- ffplay · ×1
+- flash drive · ×1
+- foobar2000 · ×1
+- free ad-supported streaming television · ×1
+- gamepads · ×1
+- hacking · ×1
+- hard disk · ×1
+- hard drive · ×1
+- high-definition broadcasts · ×1
+- home cinema · ×1
+- home network · ×1
+- improve it · ×1
+- improve this article · ×1
+- inactive · ×1
+- infrared · ×1
+- inline citations · ×1
+- internet video · ×1
+- live feeds of television channels · ×1
+- malware · ×1
+- media server · ×1
+- memory card · ×1
+- memory cards · ×1
+- microconsoles · ×1
+- middleware · ×1
+- mobile apps · ×1
+- modem · ×1
+- more citations · ×1
+- mpg · ×1
+- mpv · ×1
+- news · ×1
+- newspapers · ×1
+- open source · ×1
+- original research · ×1
+- over-the-air · ×1
+- over-the-top content services · ×1
+- pay television · ×1
+- plug-ins · ×1
+- portable media players · ×1
+- processors · ×1
+- proprietary · ×1
+- qmmp · ×1
+- relate · ×1
+- remote control · ×1
+- remote controls · ×1
+- removed · ×1
+- retronym · ×1
+- satellite · ×1
+- satellite television · ×1
+- scholar · ×1
+- search engine · ×1
+- set-top box · ×1
+- set-top boxes · ×1
+- slideshows · ×1
+- social networking services · ×1
+- software frameworks · ×1
+- streaming media · ×1
+- synthesis · ×1
+- talk page · ×1
+- technical protection measures · ×1
+- technological protection measures · ×1
+- television · ×1
+- television program · ×1
+- terrestrial television · ×1
+- torrent trackers · ×1
+- trademarks · ×1
+- tuner · ×1
+- type of non-volatile computer memory · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- video · ×1
+- video game consoles · ×1
+- video games · ×1
+- video on demand · ×1
+- voice commands · ×1
+- webcam · ×1
+

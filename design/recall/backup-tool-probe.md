@@ -1,0 +1,142 @@
+# Head-recall probe: backup-tool (Name a backup tool)
+
+Head (16 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 88% playable, bar 80%. All depths: 77 of 124 real probe answers are playable (62%); 34 only in the Inbox; 13 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- OS-integrated backup and snapshot systems: Windows Server Backup, Sanoid, zfs-auto-snapshot, ZnapZend
+- classic Unix dump utilities: ufsdump, xfsdump, BRU, fbackup, mksysb, rdump
+- consumer and cloud backup services: Google One Backup, AWS Backup, Azure Backup, Arq Backup, Zoolz, Backupify, Spanning Backup
+- database and VM backup tools: pg_dump, Oracle RMAN, mongodump, VMware Data Protection, Mariabackup, WAL-G, WAL-E, Kasten K10, Percona Backup for MongoDB, vzdump, Medusa for Apache Cassandra, Trilio
+- disk imaging and cloning tools: EaseUS Todo Backup, Ghost for Linux, AOMEI Backupper, Paragon Hard Disk Manager, DriveImage XML, ShadowProtect, ntfsclone, SystemImager, Drive Snapshot
+- enterprise backup suites and services: Druva, NAKIVO Backup & Replication, HYCU, Dell Avamar, Barracuda Backup
+- file and directory backup tools: Obnam, ZBackup, Duplicacy, HashBackup
+
+## Inbox only (rejected in play until promoted)
+- Obnam
+- ZBackup
+- Duplicacy
+- Druva
+- NAKIVO Backup & Replication
+- EaseUS Todo Backup
+- Ghost for Linux
+- AOMEI Backupper
+- Paragon Hard Disk Manager
+- DriveImage XML
+- ShadowProtect
+- ntfsclone
+- Windows Server Backup
+- Sanoid
+- zfs-auto-snapshot
+- Google One Backup
+- AWS Backup
+- Azure Backup
+- Arq Backup
+- Zoolz
+- pg_dump
+- Oracle RMAN
+- mongodump
+- VMware Data Protection
+- Mariabackup
+- WAL-G
+- WAL-E
+- Kasten K10
+- Percona Backup for MongoDB
+- vzdump
+- ufsdump
+- xfsdump
+- BRU
+- fbackup
+
+## Judged
+- HashBackup (×1): **to the Inbox** as HashBackup (race): Real commercial deduplicating backup program for Unix-like systems and Windows.
+- HYCU (×1): **to the Inbox** as HYCU (race): Real enterprise backup and recovery product for hybrid and cloud workloads.
+- Dell Avamar (×1): **to the Inbox** as Dell Avamar (race): Real Dell enterprise deduplicating backup suite, listed among enterprise backup products.
+- Barracuda Backup (×1): **to the Inbox** as Barracuda Backup (race): Real Barracuda backup product sold as appliance and cloud service.
+- SystemImager (×1): **to the Inbox** as SystemImager (heisenbug): Real open-source Linux system imaging and cloning tool.
+- Drive Snapshot (×1): **to the Inbox** as Drive SnapShot (heisenbug): Real Windows disk imaging and snapshot backup program.
+- ZnapZend (×1): **to the Inbox** as ZnapZend (heisenbug): Real ZFS snapshot and replication backup tool.
+- Backupify (×1): **to the Inbox** as Backupify (race): Real cloud backup service for SaaS data, later part of Datto.
+- Spanning Backup (×1): **to the Inbox** as Spanning Backup (race): Real SaaS backup product for Microsoft 365 and Google Workspace data.
+- Medusa for Apache Cassandra (×1): **to the Inbox** as Medusa for Apache Cassandra (heisenbug): Real backup and restore tool for Apache Cassandra clusters.
+- Trilio (×1): **to the Inbox** as TrilioVault (heisenbug): Real backup product for Kubernetes and OpenStack, usually called Trilio or TrilioVault.
+- mksysb (×1): **to the Inbox** as mksysb (heisenbug): Real AIX command that creates bootable system backup images.
+- rdump (×1): **to the Inbox** as rdump (heisenbug): Real remote dump utility in the BSD dump/restore backup suite.
+
+## Covered
+- rsync
+- Borg
+- restic
+- Duplicity
+- rsnapshot
+- Duplicati
+- rdiff-backup
+- BackupPC
+- Back In Time
+- Déjà Dup
+- UrBackup
+- Kopia
+- Vorta
+- bup
+- Attic
+- Burp
+- Cobian Backup
+- Bacula
+- Veeam
+- Acronis
+- Amanda
+- Bareos
+- Veritas NetBackup
+- Commvault
+- IBM Spectrum Protect
+- Dell NetWorker
+- Cohesity
+- Rubrik
+- Veritas Backup Exec
+- Arcserve
+- Retrospect
+- HP Data Protector
+- Clonezilla
+- Acronis True Image
+- Norton Ghost
+- Macrium Reflect
+- Partclone
+- Rescuezilla
+- Partimage
+- FSArchiver
+- Mondo Rescue
+- Relax-and-Recover
+- Redo Rescue
+- Time Machine
+- System Restore
+- File History
+- Timeshift
+- Windows Backup and Restore
+- Volume Shadow Copy Service
+- Snapper
+- NTBackup
+- btrbk
+- wbadmin
+- Proxmox Backup Server
+- Backblaze
+- CrashPlan
+- Carbon Copy Cloner
+- SuperDuper!
+- iCloud Backup
+- Carbonite
+- IDrive
+- Mozy
+- SpiderOak
+- Tarsnap
+- Jungle Disk
+- Livedrive
+- mysqldump
+- pg_basebackup
+- pgBackRest
+- Barman
+- Percona XtraBackup
+- Velero
+- mydumper
+- tar
+- dump
+- cpio
+- AFIO

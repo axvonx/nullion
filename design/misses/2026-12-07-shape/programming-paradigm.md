@@ -1,0 +1,96 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## programming-paradigm · Name a programming paradigm
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ALF · ×1
+- ALGOL · ×1
+- APL · ×1
+- BASIC · ×1
+- BETA · ×1
+- C# · ×1
+- C++ · ×1
+- CI/CD · ×1
+- CMMI · ×1
+- COBOL · ×1
+- CORBA · ×1
+- Concepts · ×1
+- D · ×1
+- Department of Computing Science and Engineering · ×1
+- Direct function · ×1
+- E4X · ×1
+- EUP · ×1
+- F# · ×1
+- FORTRAN · ×1
+- FOSD origami · ×1
+- Filter · ×1
+- Hop · ×1
+- IDEF · ×1
+- MATLAB · ×1
+- ML · ×1
+- Mirror · ×1
+- NET · ×1
+- OO · ×1
+- PHP · ×1
+- PHP [ 90 ] [ 91 ] [ 92 ] · ×1
+- PL/I · ×1
+- Paradigms poster in French · ×1
+- Peter Van Roy · ×1
+- Presentation–abstraction–control · ×1
+- Presenter first · ×1
+- ProbLog · ×1
+- RAD · ×1
+- ROOP · ×1
+- SAS · ×1
+- SDLC · ×1
+- SISAL · ×1
+- SPICE · ×1
+- SQL · ×1
+- STL · ×1
+- Sequence point · ×1
+- UML · ×1
+- UP · ×1
+- USL · ×1
+- Université catholique de Louvain · ×1
+- Value semantics · ×1
+- Vibe coding · ×1
+- XP · ×1
+- by demonstration · ×1
+- by example · ×1
+- by type · ×1
+- category · ×1
+- citation needed · ×1
+- compile time · ×1
+- create · ×1
+- data structures · ×1
+- eager · ×1
+- execution flow · ×1
+- execution model · ×1
+- expert systems · ×1
+- filters · ×1
+- futures · ×1
+- higher-order function · ×1
+- improve it · ×1
+- inference rules · ×1
+- inline citations · ×1
+- lazy · ×1
+- message passing · ×1
+- mirror · ×1
+- mobile web site · ×1
+- navbox · ×1
+- navigational template · ×1
+- original research · ×1
+- problem domain · ×1
+- prove theorems · ×1
+- pure · ×1
+- purge · ×1
+- shared memory · ×1
+- side effects · ×1
+- sidebar · ×1
+- simplex algorithm · ×1
+- software bloat · ×1
+- spaghetti code · ×1
+- standard article appendices · ×1
+- table with the collapsible attribute · ×1
+- vibe coding · ×1
+- view · ×1
+

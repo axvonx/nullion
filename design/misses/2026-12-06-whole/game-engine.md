@@ -1,0 +1,2119 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## game-engine · Name a game engine
+- 2.5D · ×1
+- 2D Level Editor · ×1
+- 2D Physics Games · ×1
+- 2D SDFs · ×1
+- 2D Visibility · ×1
+- 2D Water · ×1
+- 2D Water Shader · ×1
+- 3D Mesh Simplification · ×1
+- 3D SDFs · ×1
+- 3DO · ×1
+- 3DS Max · ×1
+- 3DWorld · ×1
+- 3DreamEngine · ×1
+- 3dSen · ×1
+- 4A Games · ×1
+- AAA · ×1
+- AM2R · ×1
+- AMPL · ×1
+- ARCHIVE.md · ×1
+- ATF · ×1
+- AVA · ×1
+- About · ×1
+- Acid · ×1
+- ActionScript · ×1
+- ActionScript 3 · ×1
+- Actions · ×1
+- Activision Research · ×1
+- Activity · ×1
+- Actuate · ×1
+- Adobe Flash · ×1
+- Advanced Dungeons & Dragons · ×1
+- Aether Physics · ×1
+- Age of Empires · ×1
+- Age of Empires II · ×1
+- Alan Wake 2 · ×1
+- Alice 3 · ×1
+- AliceVision · ×1
+- All Features · ×1
+- All Paradox Development Studio games since 2007 · ×1
+- Allegro · ×1
+- Almost Human Games · ×1
+- Alpha Kimori · ×1
+- Alpha Prime · ×1
+- Alpine · ×1
+- Also · ×1
+- Amazon Fire TV · ×1
+- Ambient · ×1
+- AmbientCG · ×1
+- American McGee's Alice · ×1
+- Amethyst · ×1
+- Amiga · ×1
+- AmigaOS 4 · ×1
+- Ammo.js · ×1
+- Amnesia · ×1
+- Amplitude Audio SDK · ×1
+- Amstrad CPC · ×1
+- AnKi 3D Engine · ×1
+- Analogue · ×1
+- Android · ×1
+- Android TV · ×1
+- AngelScript · ×1
+- Angeldust · ×1
+- Angry Birds Friends · ×1
+- Angry Birds POP! · ×1
+- Angular · ×1
+- Animal Well · ×1
+- Animate.css · ×1
+- Animation Software · ×1
+- Anvil-based · ×1
+- AnvilNext 2.0 · ×1
+- Any-Lite · ×1
+- Ao Oni · ×1
+- Apache · ×1
+- Apache 2.0 · ×1
+- Apache Cordova · ×1
+- Apache License 2.0 · ×1
+- Apos.Gui · ×1
+- Apple II · ×1
+- Apple SOS · ×1
+- Apple TV · ×1
+- Apus · ×1
+- Arcade · ×1
+- Arch · ×1
+- Archaica · ×1
+- Archive · ×1
+- Ardor3D · ×1
+- Ardour · ×1
+- ArkScript · ×1
+- ArmorPaint · ×1
+- Armory · ×1
+- Armory3d · ×1
+- Art of Game Design · ×1
+- Art of Murder · ×1
+- Artifact · ×1
+- Artistic · ×1
+- Aseprite · ×1
+- Ash · ×1
+- Asobo Studio · ×1
+- AssaultCube · ×1
+- Assembly · ×1
+- Asset Forge · ×1
+- Assimp · ×1
+- Atari ST · ×1
+- Atari TOS · ×1
+- Audacity · ×1
+- Audio Assets · ×1
+- Audio Tools · ×1
+- Aurelia · ×1
+- Auto-Tile · ×1
+- Avalanche Studios · ×1
+- Avalonia · ×1
+- Avatar · ×1
+- Aveyond series · ×1
+- Away3D · ×1
+- Awesome · ×1
+- Awesome .NET · ×1
+- Awesome Basic · ×1
+- Awesome C · ×1
+- Awesome C++ · ×1
+- Awesome C++ Game Dev · ×1
+- Awesome C-Sharp · ×1
+- Awesome Collections · ×1
+- Awesome Dart · ×1
+- Awesome Demoscene · ×1
+- Awesome F# · ×1
+- Awesome Game Engines · ×1
+- Awesome Gamedev · ×1
+- Awesome Go · ×1
+- Awesome Haxe · ×1
+- Awesome Haxe Game Dev · ×1
+- Awesome Hpp · ×1
+- Awesome Java · ×1
+- Awesome JavaScript · ×1
+- Awesome Kotlin · ×1
+- Awesome Lua · ×1
+- Awesome Pascal · ×1
+- Awesome Python · ×1
+- Awesome Ruby · ×1
+- Awesome Rust · ×1
+- Awesome Swift · ×1
+- Awesome Zig · ×1
+- Awesomenauts · ×1
+- Axiom Verge · ×1
+- Azul · ×1
+- B3D Framework · ×1
+- BASIC · ×1
+- BOLA · ×1
+- BSD · ×1
+- BSD Simplified · ×1
+- Baba Is You · ×1
+- Balatro · ×1
+- Baldur's Gate · ×1
+- Baldur's Gate 3 · ×1
+- Baldur's Gate II · ×1
+- Ballance · ×1
+- BandLab Sounds · ×1
+- Banished · ×1
+- Barnyard · ×1
+- Basic Lighting · ×1
+- Basic for Qt · ×1
+- Bastion · ×1
+- Battle Brothers · ×1
+- BattleBlock Theater · ×1
+- Battlefield · ×1
+- Bay 12 Games · ×1
+- BeOS · ×1
+- Beat Saber · ×1
+- Becsy · ×1
+- Beep · ×1
+- BeetPx · ×1
+- Benjamin Porter · ×1
+- Bensound · ×1
+- Bethesda · ×1
+- Bevy-based · ×1
+- Bezier Strokes · ×1
+- Bfxr · ×1
+- Bgfx · ×1
+- Big-O Cheat Sheet · ×1
+- Billy Basso · ×1
+- Binding of Isaac · ×1
+- BitKid · ×1
+- Bits · ×1
+- BlackBerry · ×1
+- BlackBerry 10 · ×1
+- Blackwell · ×1
+- Blake Stone · ×1
+- Blazor · ×1
+- Blend2D · ×1
+- Blender · ×1
+- Blitzkrieg · ×1
+- Blitzkrieg 2 · ×1
+- Blob · ×1
+- Blob Physics · ×1
+- Blockland · ×1
+- Blockly · ×1
+- Blog · ×1
+- Blood · ×1
+- Boilerplate code · ×1
+- Bonsai · ×1
+- Book of Shaders · ×1
+- Boost · ×1
+- Boost Libraries · ×1
+- Boost.PFR · ×1
+- Bootstrap · ×1
+- Bos Wars · ×1
+- Bosca Ceoil · ×1
+- Box2D · ×1
+- Box2D.NET · ×1
+- Box2d.js · ×1
+- Box3D · ×1
+- Braid · ×1
+- Branches · ×1
+- Brink · ×1
+- Broken Age · ×1
+- Brotato · ×1
+- Brython · ×1
+- BubbleByte · ×1
+- Bubblebath Engine · ×1
+- Buck Rogers · ×1
+- Buckshot Roulette · ×1
+- Build with Copilot · ×1
+- Bullet Physics · ×1
+- Bungie · ×1
+- Business insights · ×1
+- Butterfly · ×1
+- By Industry Healthcare · ×1
+- C · ×1
+- C# · ×1
+- C++ · ×1
+- C++ Bitmap Library · ×1
+- C++ Book Guide · ×1
+- C++ Core Guidelines · ×1
+- C++ Papyrus · ×1
+- CC · ×1
+- CC0 · ×1
+- CC0-1.0 license · ×1
+- CD Projekt · ×1
+- CDTV · ×1
+- CGL · ×1
+- COLOURlovers · ×1
+- CONTRIBUTING.md · ×1
+- CPAL · ×1
+- CSG w/SDFs · ×1
+- CSS · ×1
+- CScript · ×1
+- CUDA · ×1
+- Cafu Engine · ×1
+- Cakewalk · ×1
+- Call of Duty · ×1
+- Call of Duty 2 · ×1
+- Call of Duty 3 · ×1
+- Cannon-es · ×1
+- Cannon.js · ×1
+- CanvasKit · ×1
+- Cap'n Proto · ×1
+- Capacitor · ×1
+- Capcom · ×1
+- Carrier Command · ×1
+- Carrots · ×1
+- Cascadeur · ×1
+- Cassette Beasts · ×1
+- Castle · ×1
+- Castle-engine · ×1
+- CastleDB · ×1
+- Cat Bird · ×1
+- Category:SCUMM games · ×1
+- Cave Engine · ×1
+- Celeste · ×1
+- Celeste Classic · ×1
+- Ceramic · ×1
+- Cereal · ×1
+- Certifications · ×1
+- Cglm · ×1
+- ChaiScript · ×1
+- Champions of Krynn · ×1
+- Changelog · ×1
+- ChessMax · ×1
+- Chex Quest · ×1
+- Child of Light · ×1
+- ChipTone · ×1
+- Chipmunk · ×1
+- Christian Whitehead · ×1
+- Chroma.js · ×1
+- Chrome Engine 6 · ×1
+- Chromecast · ×1
+- Chrono · ×1
+- Chucklefish · ×1
+- Chzo Mythos · ×1
+- Cinder · ×1
+- CinoLib · ×1
+- Cista++ · ×1
+- Citrus · ×1
+- Classic Mac OS · ×1
+- Clay · ×1
+- ClayGL · ×1
+- Clipboard.js · ×1
+- Clipper · ×1
+- Cloudbuilt · ×1
+- Cocos · ×1
+- Code · ×1
+- Codename One · ×1
+- CoffeeScript · ×1
+- Cogmind · ×1
+- Coilworks · ×1
+- Color / Palettes · ×1
+- Color Banding · ×1
+- Color Manipulation · ×1
+- Colormind · ×1
+- Comet Engine · ×1
+- Commercial · ×1
+- Commodore 64 · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company · ×1
+- Company About · ×1
+- Complete Guide to Grid · ×1
+- Computer Graphics · ×1
+- Contact · ×1
+- Contributing · ×1
+- Contribution Guide · ×1
+- Control · ×1
+- Convexhull.js · ×1
+- Cool Engines · ×1
+- Coolors · ×1
+- CopperCube Editor · ×1
+- CopperLicht · ×1
+- Copyleft License · ×1
+- Corange · ×1
+- Corgi Engine · ×1
+- Corpse Party · ×1
+- Corridor 7 · ×1
+- Cosmopolitan · ×1
+- Counter-Strike · ×1
+- Counter-Strike 2 · ×1
+- Cowboy Programming · ×1
+- Cpp-HttpLib · ×1
+- Crafty · ×1
+- Crash Bandicoot · ×1
+- Crazy Eddie's GUI · ×1
+- CreateJS · ×1
+- Creative Assembly · ×1
+- Crocotile 3D · ×1
+- Cross Window · ×1
+- Cross-Platform · ×1
+- Cross-platform · ×1
+- CrossCode · ×1
+- CrossShader · ×1
+- CrossfireX · ×1
+- Croteam · ×1
+- Crown · ×1
+- Crown Engine · ×1
+- Cruelty Squad · ×1
+- CryEngine V · ×1
+- Crypt of the NecroDancer · ×1
+- Crysis · ×1
+- Crystal Dynamics · ×1
+- Crystal Engine · ×1
+- Crytek · ×1
+- Ct.js · ×1
+- Cube · ×1
+- Cube 2 · ×1
+- Cuphead · ×1
+- Curses-like · ×1
+- Custom Shader Material · ×1
+- CustomTkinter · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cut the Rope · ×1
+- Cute Framework · ×1
+- Cute Headers · ×1
+- Cute framework · ×1
+- Cyber · ×1
+- Cyberpunk 2077 · ×1
+- Cygon · ×1
+- D programming language · ×1
+- D-Pad Studio · ×1
+- D3.js · ×1
+- DDR · ×1
+- DLLs · ×1
+- DOME · ×1
+- DOS · ×1
+- Daedalic Entertainment · ×1
+- Dagon · ×1
+- Dagor · ×1
+- Daikatana · ×1
+- Dark Basic · ×1
+- Dark Fall · ×1
+- Darkest Dungeon · ×1
+- Dart · ×1
+- Data-Oriented Design · ×1
+- Dawn · ×1
+- Dawn Engine · ×1
+- Day Watch · ×1
+- Day of Defeat · ×1
+- Day.js · ×1
+- Dead Cells · ×1
+- Deadlock · ×1
+- Deadlock Empire · ×1
+- Dear ImGui · ×1
+- Death Stranding · ×1
+- Debugging / Profiling · ×1
+- Deck13 · ×1
+- Deep Down · ×1
+- Deer Avenger · ×1
+- DefaultEcs · ×1
+- Defold License 1.0 · ×1
+- Delabella · ×1
+- Delaunator · ×1
+- Delaunator-Cpp · ×1
+- Delphi · ×1
+- Deltarune · ×1
+- Demo · ×1
+- Democracy 3 · ×1
+- Demos · ×1
+- Dennis Gustafsson · ×1
+- Depression Quest · ×1
+- Depth Peeling · ×1
+- Developer articles · ×1
+- Diablo Immortal · ×1
+- Digital Grove · ×1
+- Diligent Engine · ×1
+- Dioxus · ×1
+- DirectCompute · ×1
+- DirectX · ×1
+- Discover Three.js · ×1
+- Ditherdragon · ×1
+- Dithering on the GPU · ×1
+- Divinity · ×1
+- Dock Spawn · ×1
+- Dock Spawn TS · ×1
+- Docs · ×1
+- Documentation · ×1
+- Dojo · ×1
+- Doki Doki Literature Club! · ×1
+- Don't Starve Together · ×1
+- Donationware · ×1
+- Doodle Jump · ×1
+- Doom · ×1
+- Doom 3 · ×1
+- Doom Eternal · ×1
+- Doom II · ×1
+- DopeFish · ×1
+- Doriax · ×1
+- Dot Net Perls · ×1
+- DotRecast · ×1
+- Dota 2 · ×1
+- Dota Underlords · ×1
+- Double Damage Games · ×1
+- Download · ×1
+- Drag[en]gine · ×1
+- DragonBones · ×1
+- Draw Something · ×1
+- Drawflow · ×1
+- Drawing Lines · ×1
+- Dreamcast · ×1
+- Dreamfall · ×1
+- DrinkBox Studios · ×1
+- Drop Creator · ×1
+- Druid · ×1
+- Duality · ×1
+- Duke Nukem 3D · ×1
+- Duktape · ×1
+- DummyEngine · ×1
+- Dungeon Crawl · ×1
+- Dusk · ×1
+- Dust · ×1
+- Dustforce · ×1
+- Dwarf Fortress · ×1
+- Dyad · ×1
+- EA Technology · ×1
+- EASTL · ×1
+- ENet · ×1
+- EPL · ×1
+- Eagle Island · ×1
+- Earcut · ×1
+- EaselJS · ×1
+- Easy3D · ×1
+- Ebitengine · ×1
+- Echo · ×1
+- Ecsy · ×1
+- Ecx · ×1
+- Ed Key and David Kanaga · ×1
+- Editor · ×1
+- Edyn · ×1
+- Egret · ×1
+- Eidos-Montréal · ×1
+- Ejecta · ×1
+- El Tigre · ×1
+- Electron · ×1
+- Electron Alternatives · ×1
+- Electronic Arts · ×1
+- Elite Dangerous · ×1
+- Eloquent JavaScript · ×1
+- Ember · ×1
+- Endacopia · ×1
+- Enemies / Pathfinding · ×1
+- Enemy Territory · ×1
+- Engine Development · ×1
+- Engo · ×1
+- Enigma · ×1
+- Enterprises · ×1
+- Entity component system · ×1
+- EntityX · ×1
+- Entrypoint · ×1
+- Entt · ×1
+- Epic · ×1
+- Equilinox · ×1
+- Eric Barone · ×1
+- Escape Dead Island · ×1
+- Escher.js · ×1
+- Esoterica Engine · ×1
+- Essentials · ×1
+- Eternal Eden · ×1
+- Etheral Legends · ×1
+- Euphoria · ×1
+- Event-based Scripting · ×1
+- Events & webinars · ×1
+- EverQuest Next · ×1
+- Evergine · ×1
+- Evoland · ×1
+- Evoland II · ×1
+- Evolve Your Hierarchy · ×1
+- Examples · ×1
+- Exanima · ×1
+- Excalibur · ×1
+- Exor Studios · ×1
+- Experience Curiosity · ×1
+- Explore Trending repos · ×1
+- Extensions · ×1
+- Extrude · ×1
+- Exult · ×1
+- F# · ×1
+- FBX · ×1
+- FIFE · ×1
+- FLTK · ×1
+- FM Towns · ×1
+- FNA · ×1
+- FPS engine · ×1
+- FSound · ×1
+- FWK · ×1
+- FXGL · ×1
+- Fabric.js · ×1
+- Fabulous · ×1
+- Face Noir · ×1
+- FaceFX · ×1
+- Facebook · ×1
+- Factorio · ×1
+- Fallout 4 · ×1
+- Fallout 76 · ×1
+- FamiStudio · ×1
+- Fantasy Consoles · ×1
+- Far Cry · ×1
+- Fast Solid 2D Outline · ×1
+- Fez · ×1
+- Fight And Rage · ×1
+- Filament · ×1
+- Filament for Web · ×1
+- Filter Forge · ×1
+- Final Fantasy XV · ×1
+- Financial services · ×1
+- Fire OS · ×1
+- Fire Shader in GLSL · ×1
+- Firefox · ×1
+- Fireworks Engine · ×1
+- First-person shooter engine · ×1
+- Five Nights at Freddy's · ×1
+- Fix Your Timestep! · ×1
+- Fixed Time-Step · ×1
+- Flame · ×1
+- Flash · ×1
+- Flat Red Ball · ×1
+- FlatBuffers · ×1
+- FlatRedBall · ×1
+- Flaticon · ×1
+- Flax · ×1
+- Flax Engine · ×1
+- Flecs · ×1
+- Fledge · ×1
+- FlexLayout · ×1
+- Flinthook · ×1
+- Flixel · ×1
+- Flixel-Studio · ×1
+- Flow · ×1
+- Flowlab.io · ×1
+- Fluid / Smoke · ×1
+- Fluid FX · ×1
+- Fluids-2D · ×1
+- Flutter · ×1
+- Flying Oak Games · ×1
+- Font Stash · ×1
+- Forge · ×1
+- Fork 119 · ×1
+- Format · ×1
+- Fortnite · ×1
+- Foundation Engine · ×1
+- Four · ×1
+- Frame.js · ×1
+- Francisco Tellez · ×1
+- Frank Lucas · ×1
+- Free Pascal · ×1
+- Free Realms · ×1
+- Free Sound Effects · ×1
+- Free and open-source · ×1
+- Free software · ×1
+- Free use · ×1
+- FreeBASIC · ×1
+- FreeBSD · ×1
+- FreeSpace 2 · ×1
+- FreeSpace 2 Source Code Project · ×1
+- Freepik · ×1
+- Freesound · ×1
+- Freeware · ×1
+- Frictional Games · ×1
+- From Software · ×1
+- Frozenbyte · ×1
+- Full Metal Furies · ×1
+- Fuzzy Meshes · ×1
+- Fyrox · ×1
+- G3D Innovation Engine · ×1
+- G3N · ×1
+- GASM · ×1
+- GB Studio · ×1
+- GDScript · ×1
+- GIMP · ×1
+- GLSL · ×1
+- GP2X · ×1
+- GPL · ×1
+- GPL-2.0-only · ×1
+- GPLv3 · ×1
+- GPU Driven Rendering · ×1
+- GPU Fluid Experiments · ×1
+- GPU Gems · ×1
+- GPU Gems 2 · ×1
+- GPU Gems 3 · ×1
+- GTK · ×1
+- Gainput · ×1
+- Galacean · ×1
+- Gallery · ×1
+- Game Art Tricks · ×1
+- Game Boy Advance · ×1
+- Game Boy Color · ×1
+- Game Developer · ×1
+- Game Development · ×1
+- Game Engine Black Book · ×1
+- Game Engines · ×1
+- Game engine recreation List of game engine recreations · ×1
+- Game engines · ×1
+- Game-icons.net · ×1
+- GameCube · ×1
+- GameDev.net · ×1
+- GameGuru · ×1
+- GameMaker Language · ×1
+- GameMonkey Script · ×1
+- Gamedev Libraries · ×1
+- Games of Coding · ×1
+- Gamestudio · ×1
+- Garnet · ×1
+- GateEngine · ×1
+- Gateway to the Savage Frontier · ×1
+- Gauntlet · ×1
+- Gear VR · ×1
+- Gears of War · ×1
+- Geeks for Geeks · ×1
+- Geeks3D Shader Library · ×1
+- GemRB · ×1
+- Generator · ×1
+- Genshin Impact · ×1
+- Geometric Tools · ×1
+- GeometronLib · ×1
+- Geometry · ×1
+- Geometry Dash · ×1
+- GeonBit.UI · ×1
+- Ghost 1.0 · ×1
+- Ghost in the Sheet · ×1
+- Gideros · ×1
+- Gish · ×1
+- GitHub · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Glacier2 · ×1
+- Gleaner Heights · ×1
+- Glide · ×1
+- Glimmer · ×1
+- Glium · ×1
+- Go · ×1
+- Goblin Physics · ×1
+- Godus · ×1
+- GoldSrc Half-Life engine · ×1
+- Golden Layout · ×1
+- Google Chrome · ×1
+- Government · ×1
+- Grand Theft Auto · ×1
+- Grand Theft Auto III · ×1
+- Graphic Assets · ×1
+- Graphics Codex · ×1
+- Grappling Hook · ×1
+- Gravity Bone · ×1
+- GreenSock · ×1
+- Gregory Weir · ×1
+- Grid Sage Games · ×1
+- Guacamelee · ×1
+- Guacamelee! 2 · ×1
+- Guard Crush Games · ×1
+- Guerrilla Games · ×1
+- GuiGui · ×1
+- GuiLite · ×1
+- Guify · ×1
+- Gum · ×1
+- Gunslinger · ×1
+- H1Z1 · ×1
+- HLSL · ×1
+- HTML · ×1
+- HTML5 · ×1
+- Hades · ×1
+- Hair · ×1
+- Half-Life · ×1
+- Half-Life 2 · ×1
+- Halley · ×1
+- Halley Engine · ×1
+- Hamilton's Great Adventure · ×1
+- Hammer & Sickle · ×1
+- Hammerwatch · ×1
+- Handheld PCs · ×1
+- Handmade Hero · ×1
+- Handmade Math · ×1
+- Hardcoded · ×1
+- Hardland · ×1
+- HarfBuzz · ×1
+- Harold Serrano · ×1
+- HashLink · ×1
+- Haxe · ×1
+- Haxe Blog · ×1
+- Haxe Bullet · ×1
+- HaxeFlixel · ×1
+- HaxeLibs · ×1
+- HaxePunk · ×1
+- HaxeTink · ×1
+- HaxeUI · ×1
+- Hazel Engine · ×1
+- Healthcare · ×1
+- Heaps · ×1
+- Heaps.io · ×1
+- HeapsIO/bullet · ×1
+- Heavy Metal · ×1
+- Helldivers · ×1
+- Helldivers 2 · ×1
+- Hello Games · ×1
+- Heretic · ×1
+- Heretic II · ×1
+- Heroes of Hammerwatch · ×1
+- HexEmbed · ×1
+- Hexen · ×1
+- Hexen II · ×1
+- Hide · ×1
+- Higurashi When They Cry · ×1
+- Hilo3d · ×1
+- Hob · ×1
+- Horizon Forbidden West · ×1
+- Horizon Zero Dawn · ×1
+- Hork-Source · ×1
+- Hotline Miami · ×1
+- Howler.js · ×1
+- Huemint · ×1
+- HxBit · ×1
+- HxColorToolkit · ×1
+- HxMath · ×1
+- HypeHype · ×1
+- Hyper Light Drifter · ×1
+- Hypnospace Outlaw · ×1
+- IE6 · ×1
+- INSANE · ×1
+- INSTEAD · ×1
+- IO Interactive · ×1
+- IRIX · ×1
+- ISC · ×1
+- Icewind Dale · ×1
+- Icewind Dale II · ×1
+- Image Editor Effects · ×1
+- Image Editors · ×1
+- ImageSharp · ×1
+- Imagine Engine · ×1
+- Impact · ×1
+- In the Groove · ×1
+- Incbin · ×1
+- Incompetech · ×1
+- Incredipede · ×1
+- Indiana Jones and the Great Circle · ×1
+- Indivisible · ×1
+- Inferno · ×1
+- Infinite Reality Engine · ×1
+- Infinity Ward · ×1
+- Info · ×1
+- Ingress · ×1
+- Inkscape · ×1
+- Inqlude · ×1
+- Insights · ×1
+- Insomniac Engine · ×1
+- Insomniac Games · ×1
+- Integrations · ×1
+- Intro to AI · ×1
+- Intro to Physics · ×1
+- Introversion Software · ×1
+- Invisible · ×1
+- Iris · ×1
+- Irrlicht · ×1
+- IsoVoxel · ×1
+- Isogenic · ×1
+- Issues 1 · ×1
+- Issues 5 · ×1
+- Itch.io Tools · ×1
+- JNGL · ×1
+- JSMpeg · ×1
+- JSON for Modern C++ · ×1
+- JSplacement · ×1
+- Jack the Ripper · ×1
+- Jake2 · ×1
+- James Silva · ×1
+- Java · ×1
+- Java 3D · ×1
+- Java applet · ×1
+- Java development · ×1
+- Java virtual machines · ×1
+- JavaScript · ×1
+- JavaScript Game Engines · ×1
+- JavaScript Wiki · ×1
+- JelloSwift · ×1
+- Jelly Physics · ×1
+- JerryScript · ×1
+- Jetboard Joust · ×1
+- Jitter Physics 2 · ×1
+- Jolt Physics · ×1
+- JoltPhysics.js · ×1
+- Jonathan Blow · ×1
+- Journey to the Center of Hawkthorne · ×1
+- Joycon.js · ×1
+- Jpeg-Compressor · ×1
+- Juce · ×1
+- Juice FX · ×1
+- Jurassic Park · ×1
+- Jurassic World Evolution · ×1
+- KTX · ×1
+- KTX-Software · ×1
+- Kaboom · ×1
+- Katawa Shoujo · ×1
+- Kazmath · ×1
+- Keepsake · ×1
+- Ken Shape · ×1
+- Kenny · ×1
+- Kenshi · ×1
+- Kha · ×1
+- Kid Baby · ×1
+- Killzone · ×1
+- Kindle · ×1
+- King Arthur · ×1
+- Kingdoms of the Dump · ×1
+- Kira · ×1
+- KiraStudio · ×1
+- Kiss3D · ×1
+- Kivy · ×1
+- KlayGE · ×1
+- Klei Entertainment · ×1
+- Known Folders · ×1
+- Koala Engine · ×1
+- Konami · ×1
+- Konva · ×1
+- Kool · ×1
+- KorGE · ×1
+- Kotlin · ×1
+- Kraft · ×1
+- Krater · ×1
+- Krita · ×1
+- KtEngine · ×1
+- Kylotonn · ×1
+- LDtk · ×1
+- LGPL · ×1
+- LICENSE · ×1
+- LLGL · ×1
+- LMMS · ×1
+- LSL · ×1
+- LUME · ×1
+- LWJGL · ×1
+- Lab Zero Games · ×1
+- Lamina · ×1
+- Landmark · ×1
+- Laplacian Smoothing · ×1
+- Lara Croft and the Guardian of Light · ×1
+- Larian Studios · ×1
+- Laxius Force · ×1
+- LayaAir · ×1
+- Lazy Foo' Tutorials · ×1
+- Lazy Raiders · ×1
+- Learn C Programming · ×1
+- Learn C++ · ×1
+- Learn Java · ×1
+- Learn OpenGL · ×1
+- Learn WebGPU · ×1
+- Learn X in Y Minutes · ×1
+- Learn to Program · ×1
+- LearnOpenGL Tutorial · ×1
+- LearnOpenTK · ×1
+- Learning · ×1
+- Left 4 Dead · ×1
+- Legend · ×1
+- Legend of Grimrock · ×1
+- Legend of Grimrock 2 · ×1
+- LeoECS · ×1
+- Let it glow! · ×1
+- Leva · ×1
+- Level Editors · ×1
+- LibGDX · ×1
+- Libigl · ×1
+- Libraries · ×1
+- Libraries BASIC · ×1
+- Libs · ×1
+- Libspng · ×1
+- License · ×1
+- Light Mapper · ×1
+- Lighting / Shadows · ×1
+- Lime · ×1
+- Limon · ×1
+- Limon Engine · ×1
+- Lina Engine · ×1
+- Lines 📚 Drawing Lines · ×1
+- Linux · ×1
+- Liquid Engine · ×1
+- Liquid Fun · ×1
+- List · ×1
+- List of Irrlicht games · ×1
+- List of Widget Toolkits · ×1
+- List of first-person shooter engines · ×1
+- List of game engine recreations · ×1
+- Litegraph.js · ×1
+- Litehtml · ×1
+- Litescene.js · ×1
+- LittleJS · ×1
+- Lizardcube · ×1
+- Lo-fi Games · ×1
+- LocalThunk · ×1
+- Lords of Xulimia · ×1
+- Lospec · ×1
+- Lost Crystal · ×1
+- Loïc Dansart · ×1
+- Lua · ×1
+- Luau · ×1
+- Lucas Pope · ×1
+- LucasArts adventure games · ×1
+- Luke Hodorowicz · ×1
+- Lumino · ×1
+- Luminous Studio · ×1
+- Lumix Engine · ×1
+- LumixEngine · ×1
+- Lumos · ×1
+- Lumos Engine · ×1
+- Lunar Ray Games · ×1
+- Luxe · ×1
+- LyN · ×1
+- MAME-like · ×1
+- MANU · ×1
+- MDN · ×1
+- MGUI · ×1
+- MIT · ×1
+- MIT License · ×1
+- MIT license · ×1
+- MIT/Expat · ×1
+- MMORPG · ×1
+- MPL · ×1
+- MSX · ×1
+- Mac OS · ×1
+- Mach · ×1
+- Mach Engine · ×1
+- Macintosh · ×1
+- Macroquad · ×1
+- Maddy Makes Games · ×1
+- Magic Circle · ×1
+- Magic Enum · ×1
+- Magic Tools · ×1
+- MagicaVoxel · ×1
+- Magicka 2 · ×1
+- Magnum Engine · ×1
+- Makepad · ×1
+- Manage cookies · ×1
+- Mantle · ×1
+- Manufacturing · ×1
+- Marathon · ×1
+- Marble Blast Gold · ×1
+- Marching Squares · ×1
+- Mari0 · ×1
+- Mario + Rabbids Kingdom Battle · ×1
+- Marty · ×1
+- Marvel Super Hero Squad · ×1
+- Massive Entertainment · ×1
+- Matali Physics · ×1
+- Material Assets · ×1
+- Material Maker · ×1
+- Materialize · ×1
+- Materials / Textures · ×1
+- Math · ×1
+- Matter.js · ×1
+- Mattias Gustavsson · ×1
+- Media Molecule · ×1
+- Medieval Engineers · ×1
+- Meep · ×1
+- Mega Crit Games · ×1
+- MegaTexture · ×1
+- Melody Loops · ×1
+- Melody's Escape · ×1
+- Mercenary Kings · ×1
+- Mercury Steam · ×1
+- Mesa 3D · ×1
+- Mesekai · ×1
+- Mesh Transforms · ×1
+- MeshOptimizer · ×1
+- Meshroom · ×1
+- Messiah · ×1
+- Meta · ×1
+- Meta Quest 2 · ×1
+- Meta Quest Pro · ×1
+- Metal · ×1
+- Metal Gear Solid Mobile · ×1
+- Metal Tutorial · ×1
+- Metro · ×1
+- Metro 2033 · ×1
+- Metro Exodus · ×1
+- Mibo · ×1
+- Michael Schumacher Racing World Kart · ×1
+- Microsoft Public · ×1
+- Microsoft Windows · ×1
+- MikkTSpace · ×1
+- Mindustry · ×1
+- Minecraft Story Mode Season 1 · ×1
+- Miner Wars 2081 · ×1
+- Mini Micro · ×1
+- Mini Pixel · ×1
+- MiniFB · ×1
+- Miniaudio · ×1
+- Miniplex · ×1
+- Miniquad · ×1
+- Minit · ×1
+- Miniz · ×1
+- Minko · ×1
+- Mittsu · ×1
+- Mixamo · ×1
+- Moai SDK · ×1
+- Model Assets · ×1
+- Model Batching · ×1
+- Modeling Tools · ×1
+- Modern C++ Tutorials · ×1
+- Modern CMake · ×1
+- Modern Cpp Features · ×1
+- Mojang · ×1
+- Moment.js · ×1
+- Monkey Island 2 · ×1
+- Monkey X · ×1
+- Mono · ×1
+- MonoGame / XNA · ×1
+- MonoGame-based · ×1
+- MonoGame.Forms · ×1
+- Monofoxe · ×1
+- Monolith Productions · ×1
+- Monument Valley · ×1
+- MoonQuest · ×1
+- Motion Twin · ×1
+- Mountain Sheep · ×1
+- Move or Die · ×1
+- Mozilla Hubs · ×1
+- Murder · ×1
+- Music 🆓 Ardour · ×1
+- MxEngine · ×1
+- Myra · ×1
+- NAppGUI · ×1
+- NAudio · ×1
+- NET · ×1
+- NRI · ×1
+- NVIDIA GameWorks · ×1
+- NVRHI · ×1
+- NW.js · ×1
+- NWScript · ×1
+- NaCl · ×1
+- Nameof · ×1
+- Nana · ×1
+- NanoVG · ×1
+- Nape · ×1
+- Native File Dialog · ×1
+- Nau · ×1
+- Naughty Dog · ×1
+- Nazara Engine · ×1
+- Nebula · ×1
+- Neo · ×1
+- NeoAxis · ×1
+- NeocoreGames · ×1
+- NetBSD · ×1
+- NetEase · ×1
+- NetHack · ×1
+- Network · ×1
+- Neuro Voider · ×1
+- Neverwinter Nights · ×1
+- Neverwinter Nights 2 · ×1
+- New 3DS · ×1
+- New World · ×1
+- Newton Dynamics · ×1
+- Nez · ×1
+- NiceGUI · ×1
+- Nick Gregory · ×1
+- Nicktoons Unite! · ×1
+- Night Watch · ×1
+- Nihon Falcom · ×1
+- Nintendo · ×1
+- Nintendo 3DS · ×1
+- Nintendo DS · ×1
+- Nintendo Entertainment System · ×1
+- Nintendo Switch · ×1
+- Nintendo Switch 2 · ×1
+- No Man's Sky · ×1
+- No Man's Sky Engine · ×1
+- Node-RED · ×1
+- NodeEditor · ×1
+- Nodl · ×1
+- Noita · ×1
+- Nolla Games · ×1
+- Nomad Game Engine · ×1
+- Nonprofits · ×1
+- Northgard · ×1
+- Northlight · ×1
+- Northlight Engine · ×1
+- Notifications · ×1
+- Nsight · ×1
+- Nu Game Engine · ×1
+- Nuake · ×1
+- Nuclear Throne · ×1
+- Nuke Nine · ×1
+- Nuklear · ×1
+- Numantian Games · ×1
+- Nysko Games Ltd · ×1
+- OBJ GL Loader v2 · ×1
+- ODE · ×1
+- OGL · ×1
+- OGRE · ×1
+- OIS · ×1
+- OSRE · ×1
+- Oasis · ×1
+- Objective-C · ×1
+- Octasphere · ×1
+- Octave · ×1
+- OctopusKit · ×1
+- Oculus Rift · ×1
+- Offroad Legends · ×1
+- Ogmo Editor · ×1
+- Ogre · ×1
+- Oimo.js · ×1
+- Omori · ×1
+- One Night Trilogy · ×1
+- Online Chess Kingdoms · ×1
+- Online Composer · ×1
+- Open Game Art · ×1
+- Open Hexagon · ×1
+- Open Source Games · ×1
+- OpenAL Soft · ×1
+- OpenArena · ×1
+- OpenBSD · ×1
+- OpenCL · ×1
+- OpenClonk · ×1
+- OpenFL · ×1
+- OpenGL · ×1
+- OpenGL & GLSL Tutorials · ×1
+- OpenGL Mathematics · ×1
+- OpenGL Tutorial · ×1
+- OpenLara · ×1
+- OpenMW · ×1
+- OpenSimulator · ×1
+- OpenTK · ×1
+- Opera 9 · ×1
+- Operation Body Count · ×1
+- Opposing Force · ×1
+- Opus Magnum · ×1
+- Orbem Studio · ×1
+- Oryol · ×1
+- Oryol Example · ×1
+- Oryol Input · ×1
+- Ossos · ×1
+- Other 📚 · ×1
+- Outlaws · ×1
+- Outline Shader · ×1
+- Outlines w/Surface IDs · ×1
+- Ouya · ×1
+- Ouzel · ×1
+- Overgrowth · ×1
+- Overload · ×1
+- Owlboy · ×1
+- Ozz-Animation · ×1
+- PC · ×1
+- PC-8801 · ×1
+- PC-9801 · ×1
+- PCUI · ×1
+- PIX · ×1
+- PL_MPEG · ×1
+- PS2 · ×1
+- PS3 · ×1
+- PSP · ×1
+- Palette Extractor · ×1
+- Paletton · ×1
+- Paper Bug · ×1
+- Paper.js · ×1
+- Papers · ×1
+- Papervision3D · ×1
+- Par_Shapes · ×1
+- Par_Streamlines · ×1
+- Parallel Hashmap · ×1
+- Parin · ×1
+- Parlour · ×1
+- Particle Designer · ×1
+- Particle Tools · ×1
+- Particles · ×1
+- Particulate.js · ×1
+- Partners · ×1
+- Pascal · ×1
+- Pascal Tutorials · ×1
+- Passtech Games · ×1
+- Pencil.js · ×1
+- Penny’s Big Breakaway · ×1
+- Penumbra · ×1
+- Perl · ×1
+- Permissive License · ×1
+- Phaser · ×1
+- Phaser Editor 2D · ×1
+- PhosphorJS · ×1
+- Photopea · ×1
+- Physics · ×1
+- Physics engine · ×1
+- PhysicsFS · ×1
+- Physijs · ×1
+- Pico Headers · ×1
+- Pico-8 · ×1
+- PicoGL.js · ×1
+- Pirates of the Caribbean Online · ×1
+- Piskel · ×1
+- PixPlant · ×1
+- PixaTool · ×1
+- Pixabay · ×1
+- Pixel · ×1
+- Pixel Art · ×1
+- Pixel Art Shaders · ×1
+- Pixel Dungeon · ×1
+- Pixel FX · ×1
+- Pixelbox.js · ×1
+- Pixelorama · ×1
+- Pixi · ×1
+- Pixi3D · ×1
+- PixiJS · ×1
+- PixiJS Sound · ×1
+- Pizza Tower · ×1
+- Planck.js · ×1
+- Planescape · ×1
+- Planet Coaster · ×1
+- Planet Zoo · ×1
+- PlanetSide 2 · ×1
+- Platforming Engine · ×1
+- Platinum Games · ×1
+- Play · ×1
+- PlayN · ×1
+- PlayStation · ×1
+- PlayStation 2 · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- PlayStation Network · ×1
+- PlayStation Portable · ×1
+- PlayStation Vita · ×1
+- Playstation 3 · ×1
+- Playstation 4 · ×1
+- Pmndrs Market · ×1
+- Pmndrs Materials · ×1
+- Pocketwatch Games · ×1
+- Pokémon Go · ×1
+- Poly Haven · ×1
+- Poly Pizza · ×1
+- Poly-Decomp.js · ×1
+- PolyPartition · ×1
+- Polycode · ×1
+- Polygon soup · ×1
+- Polyhedra · ×1
+- Polytron · ×1
+- Ponder · ×1
+- Pool of Radiance · ×1
+- Popular · ×1
+- PortAudio · ×1
+- Portable File Dialogs · ×1
+- Portal · ×1
+- Positech Games · ×1
+- Pounce Light · ×1
+- Preact · ×1
+- PreloadJS · ×1
+- Prey · ×1
+- Pricing · ×1
+- Prison Architect · ×1
+- Privacy · ×1
+- ProDOS · ×1
+- Production Line · ×1
+- Programming · ×1
+- Progressive Web Apps · ×1
+- Project Outfox · ×1
+- Projects · ×1
+- Proprietary · ×1
+- Proteus · ×1
+- Protobuf · ×1
+- Protogame · ×1
+- Prowl · ×1
+- Psrdnoise · ×1
+- Pts · ×1
+- Public Domain License · ×1
+- Pull requests · ×1
+- Pull requests 1 · ×1
+- Pull requests 5 · ×1
+- Pump It Up Infinity · ×1
+- Pump It Up Pro · ×1
+- Pump it Up Pro · ×1
+- PuzzleScript · ×1
+- PyQt · ×1
+- PySide · ×1
+- Pygcurse · ×1
+- Pyglet · ×1
+- Pyre · ×1
+- Pyrogenesis · ×1
+- Python · ×1
+- Python.org · ×1
+- Pyxel · ×1
+- QB64 · ×1
+- QICI Engine · ×1
+- QML · ×1
+- QNanoPainter · ×1
+- QOI · ×1
+- Qt · ×1
+- Qu3e · ×1
+- Quadrilateral Cowboy · ×1
+- Quake · ×1
+- Quake 4 · ×1
+- Quake Engines · ×1
+- Quake II · ×1
+- Quake III Arena · ×1
+- Quake Live · ×1
+- QuakeC · ×1
+- Quantic Dreams · ×1
+- Quantum Break · ×1
+- Quaternius · ×1
+- Qubicle · ×1
+- QuickJS · ×1
+- QuickQanava · ×1
+- RB Whitaker's Wiki · ×1
+- RC-Dock · ×1
+- README · ×1
+- README.md · ×1
+- REDEngine 3 · ×1
+- RGFW · ×1
+- RPG in a Box · ×1
+- RTTR · ×1
+- Radiant · ×1
+- Radical Fish Games · ×1
+- Randall Foster · ×1
+- Randy Gaul · ×1
+- RapidJSON · ×1
+- Rapier · ×1
+- Raspberry Pi · ×1
+- RavEngine · ×1
+- Rayman Legends · ×1
+- Rayman Origins · ×1
+- Raymath · ×1
+- Razix Engine · ×1
+- Re-Logic · ×1
+- React · ×1
+- React Mosaic · ×1
+- React Native · ×1
+- React-Spring · ×1
+- ReactPhysics3D · ×1
+- Readme · ×1
+- Ready At Dawn · ×1
+- Real-Time Rendering · ×1
+- RealmForge · ×1
+- Rebel Galaxy · ×1
+- Rebel Galaxy Outlaw · ×1
+- Rebellion Developments · ×1
+- Recast & Detour · ×1
+- Red · ×1
+- RedGL · ×1
+- Redneck Rampage · ×1
+- Reflect · ×1
+- Regl · ×1
+- Reload · ×1
+- Remedy · ×1
+- Remnant of Naezith · ×1
+- Remotion · ×1
+- RenderDoc · ×1
+- Rendering · ×1
+- Renowned Explorers · ×1
+- Renzora Engine · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Rete.js · ×1
+- Retro Engine · ×1
+- Ricochet · ×1
+- Riot Games · ×1
+- RmlUi · ×1
+- Rockstar · ×1
+- Rogue Legacy · ×1
+- Roku · ×1
+- Role-playing game creation system · ×1
+- RollerCoaster Tycoon 3 · ×1
+- RoniTech Engine · ×1
+- Ronimo Games · ×1
+- Ronja Tutorials · ×1
+- Rootex · ×1
+- Ruby · ×1
+- Ruby 2D · ×1
+- Ruby on Rails · ×1
+- Runic Games · ×1
+- Running with Rifles · ×1
+- Rust · ×1
+- Rusted Warfare · ×1
+- SDF Mesh Generation · ×1
+- SDK · ×1
+- SDL · ×1
+- SDL_mixer · ×1
+- SFML · ×1
+- SHADERed · ×1
+- SPARTAN · ×1
+- SSI's · ×1
+- SWGPU · ×1
+- Salt and Sanctuary · ×1
+- Samples · ×1
+- Samsung Smart TV · ×1
+- Sang-Froid · ×1
+- Santa Monica Studio · ×1
+- Scene.js · ×1
+- Schmetterling · ×1
+- ScourgeBringer · ×1
+- Scrap Mechanic · ×1
+- Scratchapixel · ×1
+- Scrawl-canvas · ×1
+- Scripting · ×1
+- Scriptorium · ×1
+- ScummVM · ×1
+- Seam-aware Decimater · ×1
+- Sean Barrett · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sega Genesis · ×1
+- Sega Mega-CD · ×1
+- Serious Sam · ×1
+- Severed · ×1
+- Shade · ×1
+- Shader Park · ×1
+- Shader Survival Guide · ×1
+- Shaders · ×1
+- Shadertoy · ×1
+- Shadow Mapping · ×1
+- Shadow Warrior · ×1
+- Shiro Games · ×1
+- Shoes · ×1
+- SiN · ×1
+- Sight & Light · ×1
+- Sign up · ×1
+- Signed Distance Fields · ×1
+- Silk.NET · ×1
+- Simplex 3D Noise · ×1
+- Simulation Starter Kit · ×1
+- Single-file Libs · ×1
+- Sins of a Dark Age · ×1
+- Sins of a Solar Empire · ×1
+- Sintel The Game · ×1
+- Sketch Three.js · ×1
+- Sketchbook · ×1
+- Sketchfab · ×1
+- Sketchy Outling · ×1
+- Skia · ×1
+- Skin Deep · ×1
+- Skip to content · ×1
+- Skullgirls · ×1
+- Skulls of the Shogun · ×1
+- Skylanders · ×1
+- Skylicht · ×1
+- Skylicht Engine · ×1
+- Slay the Spire · ×1
+- Slay the Spire II · ×1
+- Slingshot · ×1
+- Slint · ×1
+- Slug · ×1
+- Small and medium teams · ×1
+- Smartphones · ×1
+- Smear FX · ×1
+- Snowkit · ×1
+- SoLoud · ×1
+- Socket.io · ×1
+- Soft Particles · ×1
+- Software fork · ×1
+- Sokol · ×1
+- Sokol Gamepad · ×1
+- Sokol Gfx · ×1
+- Sokol Graphics Painter · ×1
+- Solaris · ×1
+- Soma · ×1
+- Sonant-X · ×1
+- Sonic Heroes · ×1
+- Sonic Mania · ×1
+- Sound Box · ×1
+- SoundJS · ×1
+- Soundimage · ×1
+- Soundsnap · ×1
+- South Park · ×1
+- Space Engineers · ×1
+- SpaceChem · ×1
+- Sparkler · ×1
+- Spartan Engine · ×1
+- Spdlog · ×1
+- Specialty · ×1
+- Specialty Topics · ×1
+- Spelljammer · ×1
+- SpessaSynth · ×1
+- Spheres · ×1
+- Spider-Man · ×1
+- Spider-Man 2 · ×1
+- Spine · ×1
+- Spine-Hx · ×1
+- SpongeBob SquarePants · ×1
+- Sprite Fusion · ×1
+- Sprite Illuminator · ×1
+- SpriteKit Physics · ×1
+- Square Enix · ×1
+- Squid · ×1
+- Squirrel · ×1
+- Stage.js · ×1
+- Star 1.5k · ×1
+- Star 166 · ×1
+- Star 280 · ×1
+- Star Wars · ×1
+- Star Wars Outlaws · ×1
+- Starbound · ×1
+- Stardew Valley · ×1
+- Starling · ×1
+- Starling Framework · ×1
+- Startups · ×1
+- Status · ×1
+- Steam · ×1
+- Steam Audio · ×1
+- SteamWrap · ×1
+- StepManiaX · ×1
+- Storm3D · ×1
+- StratusGFX · ×1
+- Streets of Rage 4 · ×1
+- Strife · ×1
+- Struct Vec · ×1
+- Subdivision Surfaces · ×1
+- Subnautica · ×1
+- Sucker Punch · ×1
+- Super 3D Noah's Ark · ×1
+- Super Cloudbuilt · ×1
+- Super Columbine Massacre RPG! · ×1
+- Super Famicom · ×1
+- Super Hexagon · ×1
+- Super Meat Boy · ×1
+- Supergiant Games · ×1
+- Superpowers · ×1
+- Surviving Mars · ×1
+- Svelte · ×1
+- Sven Co-op · ×1
+- Swift · ×1
+- SwiftUI · ×1
+- SwissGL · ×1
+- Sword and Sorcery EP · ×1
+- Syberia · ×1
+- Symmetric Shadowcasting · ×1
+- System 3 · ×1
+- System Shock 2 · ×1
+- TES Adventures · ×1
+- TES Legends · ×1
+- THREEx · ×1
+- TIC-80 · ×1
+- TIOBE Index · ×1
+- TOSHI · ×1
+- TWGL · ×1
+- Tags · ×1
+- Take On Mars · ×1
+- Tao · ×1
+- Taro · ×1
+- Tauri · ×1
+- Team Fortress 2 · ×1
+- Team Fortress Classic · ×1
+- Team Meat · ×1
+- Teardown · ×1
+- Techland · ×1
+- TeeWorlds · ×1
+- Telltale Engine and · ×1
+- Telltale Engine and Toolset · ×1
+- Terms · ×1
+- Terra Forge 3D · ×1
+- Terraria · ×1
+- Terrible Toybox · ×1
+- Terry Cavanagh · ×1
+- Testbed · ×1
+- TexaTool · ×1
+- Texgen.js · ×1
+- Texture Packer · ×1
+- The Binding of Isaac · ×1
+- The Danger Zone · ×1
+- The Elder Scrolls V · ×1
+- The End Is Nigh · ×1
+- The Evil Within · ×1
+- The Forest · ×1
+- The Incredibles · ×1
+- The Lab · ×1
+- The Riftbreaker · ×1
+- The Showdown Effect · ×1
+- The SpongeBob SquarePants Movie · ×1
+- The Temple of No · ×1
+- The Terminator · ×1
+- The Walking Dead · ×1
+- The White Chamber · ×1
+- The Witcher 2 · ×1
+- The Witcher 3 · ×1
+- The Witness · ×1
+- The ryg blog · ×1
+- Theatre · ×1
+- Thekla Atlas · ×1
+- Thekla Inc · ×1
+- They Are Billions · ×1
+- Thief · ×1
+- Thief II · ×1
+- Thimbleweed Park · ×1
+- ThinMatrix · ×1
+- ThingJS · ×1
+- Thomas Happ · ×1
+- Three.js · ×1
+- Three.js Bookshelf · ×1
+- Three.js Journey · ×1
+- Three.js Manual · ×1
+- Threepp · ×1
+- Threlte · ×1
+- Thumper · ×1
+- Thunder · ×1
+- Tiger Engine · ×1
+- Tiled · ×1
+- Tilemap Editors · ×1
+- Tilengine · ×1
+- Tiling · ×1
+- TimelineFX · ×1
+- Timelines · ×1
+- Timespinner · ×1
+- Tiny Glade · ×1
+- Tiny Tools · ×1
+- TinyDNG · ×1
+- TinyEXR · ×1
+- TinyGLTF · ×1
+- TinyOBJLoader · ×1
+- TinyXML-2 · ×1
+- Titan Engine · ×1
+- Tizen · ×1
+- To the Moon · ×1
+- Tochlight II · ×1
+- Tolga Ay · ×1
+- Tom Clancy's The Division · ×1
+- Tone.js · ×1
+- Tools / Software · ×1
+- Toolset · ×1
+- Toontown Online · ×1
+- Tooth and Tail · ×1
+- Top Free Game Assets · ×1
+- Torchlight · ×1
+- Torque · ×1
+- TowerFall · ×1
+- TowerFall Ascension · ×1
+- Tracy Profiler · ×1
+- Training · ×1
+- Traktor · ×1
+- Transistor · ×1
+- Transparency · ×1
+- TrenchBroom · ×1
+- Trending repos · ×1
+- Treyarch · ×1
+- Treyarch NGL · ×1
+- Tribes · ×1
+- Tribes 2 · ×1
+- Tribute Games · ×1
+- Trimesh2 · ×1
+- Troika JS · ×1
+- Trust Center · ×1
+- Tsukihime · ×1
+- Tungsten · ×1
+- Turbo Badger · ×1
+- TurboGrafx-16 · ×1
+- Turso3d · ×1
+- Tutorial · ×1
+- Tutorials · ×1
+- Tweakpane · ×1
+- Tween.js · ×1
+- TweenJS · ×1
+- Tweeny · ×1
+- Two · ×1
+- Two Mammoths · ×1
+- Two.js · ×1
+- TypeScript · ×1
+- U3D · ×1
+- UPBGE · ×1
+- UVAtlas · ×1
+- UWP · ×1
+- Ubisoft · ×1
+- Ubisoft Technology · ×1
+- Ubuntu · ×1
+- Ultima VII · ×1
+- Ultralight · ×1
+- Umineko When They Cry · ×1
+- UnEpic · ×1
+- Unbound · ×1
+- Undertale · ×1
+- Unity Tutorial · ×1
+- Unity Web Player · ×1
+- Unlicense · ×1
+- Uno · ×1
+- Unreal series · ×1
+- UnrealScript · ×1
+- Until Dawn · ×1
+- UntoldEngine · ×1
+- Upaya · ×1
+- Urban Terror · ×1
+- Urho3D · ×1
+- V-HACD · ×1
+- V-Play Game Engine · ×1
+- VA-11 Hall-A · ×1
+- VBScript · ×1
+- VNovels · ×1
+- VPL · ×1
+- VRAGE · ×1
+- Vagante · ×1
+- Valiant Hearts · ×1
+- Valorant · ×1
+- Valve · ×1
+- Valve Corp · ×1
+- Valve Software · ×1
+- Valve Source SDK · ×1
+- Vampire Survivors · ×1
+- Vec Maker · ×1
+- Vectarine · ×1
+- Vector Editors · ×1
+- Velcro Physics · ×1
+- Veldrid · ×1
+- VellumUI · ×1
+- Verly.js · ×1
+- Vertext · ×1
+- Vicarious Visions Alchemy · ×1
+- Video Game Assets · ×1
+- View all files · ×1
+- Villa Gorilla · ×1
+- Virtools 2.5 · ×1
+- VisUI · ×1
+- Visionaire Studio · ×1
+- Visual Basic · ×1
+- Visual Programming · ×1
+- Visual Script · ×1
+- Visual Script Engine · ×1
+- Visual Scripting · ×1
+- Visual scripting · ×1
+- Vittorio Romeo · ×1
+- Voxel · ×1
+- Vue · ×1
+- Vulkan · ×1
+- Vulkan Tutorial · ×1
+- Vulkan2D · ×1
+- Vulkano · ×1
+- W3 Schools · ×1
+- WTFPL · ×1
+- Wandersong · ×1
+- War of the Roses · ×1
+- War of the Vikings · ×1
+- Wargroove · ×1
+- Warhammer · ×1
+- Warhammer 40,000 · ×1
+- Warscape Engine · ×1
+- Warsow · ×1
+- Waveform Playlist · ×1
+- Web · ×1
+- Web Assembly · ×1
+- Web Game Dev · ×1
+- Web Version · ×1
+- Web application · ×1
+- WebAssembly · ×1
+- WebGL · ×1
+- WebGL 2 Fundamentals · ×1
+- WebGL 2 Samples · ×1
+- WebGL Fluid Simulation · ×1
+- WebGL Frameworks · ×1
+- WebGL Fundamentals · ×1
+- WebGL Noise · ×1
+- WebGL Tutorial · ×1
+- WebGPU · ×1
+- WebGPU Demos · ×1
+- WebGPU Fundamentals · ×1
+- WebRTC · ×1
+- WebVR · ×1
+- WebView2 · ×1
+- Website · ×1
+- Weighted · ×1
+- What's an Entity System · ×1
+- Where Am I · ×1
+- Where Winds Meet · ×1
+- WhitestormJS · ×1
+- Why GitHub · ×1
+- Wicked Engine · ×1
+- Wicked Engine Devblog · ×1
+- Wii · ×1
+- Wii U · ×1
+- WiiU · ×1
+- WiiWare · ×1
+- Wiki · ×1
+- Wikipedia · ×1
+- WinRT · ×1
+- Window.js · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows CE · ×1
+- Windows Phone · ×1
+- Windows Phone 8 · ×1
+- Windows Store · ×1
+- Wolfenstein · ×1
+- Wolfenstein 3D · ×1
+- Wolfenstein II · ×1
+- Wolfire Games · ×1
+- Wonder Boy · ×1
+- World Builder · ×1
+- WorldForge · ×1
+- Wrath · ×1
+- Wt · ×1
+- Wube Software · ×1
+- X-Morph · ×1
+- X-Morph Defense · ×1
+- XNA · ×1
+- XNA Game Studio Archive · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox Live Arcade · ×1
+- Xbox One · ×1
+- Xbox Series X and Series S · ×1
+- Xbox Series X/S · ×1
+- XnGine · ×1
+- Yo Frankie! · ×1
+- Yoga · ×1
+- Yoku's Island Express · ×1
+- Yuby · ×1
+- Yume Nikki · ×1
+- Yuppie Psycho · ×1
+- Z-Engine · ×1
+- ZBrush · ×1
+- ZIM · ×1
+- ZLIB/LIBPNG · ×1
+- ZX Spectrum · ×1
+- ZXEngine · ×1
+- Zachtronics · ×1
+- Zebkit · ×1
+- Zero · ×1
+- Zero [ 19 ] · ×1
+- Zig · ×1
+- Zig-Gamedev Project · ×1
+- Ziglings · ×1
+- Zillions Rules · ×1
+- Zombie Driver · ×1
+- Zouna · ×1
+- Zui · ×1
+- ZzFX · ×1
+- ZzFXM · ×1
+- bitBull Ltd · ×1
+- bitECS · ×1
+- cImgui · ×1
+- cyCodeBase · ×1
+- dat.GUI · ×1
+- de Blob · ×1
+- ezEngine · ×1
+- friflo ECS · ×1
+- gameBase · ×1
+- glTF · ×1
+- hexMachina · ×1
+- iMUSE · ×1
+- iOS · ×1
+- iPad · ×1
+- iPhone · ×1
+- id Software · ×1
+- id Tech 3 Quake III Arena engine · ×1
+- id Tech 4 Doom 3 engine · ×1
+- idTech 6/7 · ×1
+- irrKlang · ×1
+- is::Engine · ×1
+- jQuery · ×1
+- jQuery UI · ×1
+- libGDX · ×1
+- libGamepad · ×1
+- macOS · ×1
+- melonJS · ×1
+- microStudio · ×1
+- nCine · ×1
+- neoGFX · ×1
+- openFrameworks · ×1
+- tri-Ace Research · ×1
+- true 3D · ×1
+- tvOS · ×1
+- wcDocker · ×1
+- wxWidgets · ×1
+- zDoom · ×1
+- ÖbEngine · ×1
+- ❓ Mesekai · ×1
+- ⭐ FWK · ×1
+- 🆓 Bosca Ceoil · ×1
+- 🆓 Cakewalk · ×1
+- 🆓 ChipTone · ×1
+- 🆓 Kenny 🔥 · ×1
+- 🆓 MagicaVoxel · ×1
+- 🆓 Photopea · ×1
+- 🆓 Pmndrs Market · ×1
+- 🆓 Pmndrs Materials · ×1
+- 🆓 Poly Haven · ×1
+- 🆓 Quaternius · ×1
+- 🆓 Texgen.js · ×1
+- 🌎 COLOURlovers · ×1
+- 🌎 Coolors · ×1
+- 🌎 Free Pascal · ×1
+- 🌎 Haxe · ×1
+- 🌎 Lospec · ×1
+- 🌎 Mesa 3D · ×1
+- 🌎 SHADERed · ×1
+- 🌎 Shader Park · ×1
+- 🌎 Shadertoy · ×1
+- 🌎 Snowkit · ×1
+- 🌎 SpriteKit Physics · ×1
+- 🌎 WebGPU · ×1
+- 🎉 Angular · ×1
+- 🎉 Away3D · ×1
+- 🎉 Box2d.js · ×1
+- 🎉 Brython · ×1
+- 🎉 Bullet Physics · ×1
+- 🎉 Cereal · ×1
+- 🎉 Citrus · ×1
+- 🎉 Clay · ×1
+- 🎉 ClayGL · ×1
+- 🎉 Corange · ×1
+- 🎉 DefaultEcs · ×1
+- 🎉 Delabella · ×1
+- 🎉 Dioxus · ×1
+- 🎉 Dojo · ×1
+- 🎉 Drawflow · ×1
+- 🎉 Druid · ×1
+- 🎉 Echo · ×1
+- 🎉 Egret · ×1
+- 🎉 Ember · ×1
+- 🎉 Engo · ×1
+- 🎉 Entrypoint · ×1
+- 🎉 Escher.js · ×1
+- 🎉 Extrude · ×1
+- 🎉 FIFE · ×1
+- 🎉 Fabric.js · ×1
+- 🎉 FlexLayout · ×1
+- 🎉 Flow · ×1
+- 🎉 Format · ×1
+- 🎉 Four · ×1
+- 🎉 GB Studio · ×1
+- 🎉 GeonBit.UI · ×1
+- 🎉 Gideros · ×1
+- 🎉 Glium · ×1
+- 🎉 Golden Layout · ×1
+- 🎉 GuiGui · ×1
+- 🎉 GuiLite · ×1
+- 🎉 Hide · ×1
+- 🎉 Hilo3d · ×1
+- 🎉 HxMath · ×1
+- 🎉 Iris · ×1
+- 🎉 JNGL · ×1
+- 🎉 JSON for Modern C++ · ×1
+- 🎉 Jelly Physics · ×1
+- 🎉 KTX · ×1
+- 🎉 Kaboom · ×1
+- 🎉 Kazmath · ×1
+- 🎉 Kiss3D · ×1
+- 🎉 Kivy · ×1
+- 🎉 Lamina · ×1
+- 🎉 Leva · ×1
+- 🎉 Libspng · ×1
+- 🎉 Litehtml · ×1
+- 🎉 LittleJS · ×1
+- 🎉 Lumino · ×1
+- 🎉 MGUI · ×1
+- 🎉 Marching Squares · ×1
+- 🎉 Meep · ×1
+- 🎉 Miniplex · ×1
+- 🎉 Miniquad · ×1
+- 🎉 MonoGame.Forms · ×1
+- 🎉 Murder · ×1
+- 🎉 MxEngine · ×1
+- 🎉 Myra · ×1
+- 🎉 Nana · ×1
+- 🎉 Neo · ×1
+- 🎉 Newton Dynamics · ×1
+- 🎉 Nez · ×1
+- 🎉 NiceGUI · ×1
+- 🎉 Nodl · ×1
+- 🎉 OSRE · ×1
+- 🎉 Octave · ×1
+- 🎉 OctopusKit · ×1
+- 🎉 Ogre · ×1
+- 🎉 Oimo.js · ×1
+- 🎉 Oryol Input · ×1
+- 🎉 Ossos · ×1
+- 🎉 Outline Shader · ×1
+- 🎉 PCUI · ×1
+- 🎉 Phaser · ×1
+- 🎉 Physijs · ×1
+- 🎉 Pixel · ×1
+- 🎉 Poly-Decomp.js · ×1
+- 🎉 PolyPartition · ×1
+- 🎉 Polycode · ×1
+- 🎉 PortAudio · ×1
+- 🎉 PreloadJS · ×1
+- 🎉 Prowl · ×1
+- 🎉 Psrdnoise · ×1
+- 🎉 QICI Engine · ×1
+- 🎉 QuickJS · ×1
+- 🎉 RC-Dock · ×1
+- 🎉 RTTR · ×1
+- 🎉 RapidJSON · ×1
+- 🎉 React Mosaic · ×1
+- 🎉 ReactPhysics3D · ×1
+- 🎉 Recast & Detour · ×1
+- 🎉 RedGL · ×1
+- 🎉 Regl · ×1
+- 🎉 RenderDoc · ×1
+- 🎉 Shoes · ×1
+- 🎉 Sketch Three.js · ×1
+- 🎉 SoLoud 🔥 · ×1
+- 🎉 Sparkler · ×1
+- 🎉 Spartan Engine · ×1
+- 🎉 Spdlog · ×1
+- 🎉 SpessaSynth · ×1
+- 🎉 Spheres · ×1
+- 🎉 Spine-Hx · ×1
+- 🎉 Squid · ×1
+- 🎉 SteamWrap · ×1
+- 🎉 Superpowers · ×1
+- 🎉 SwissGL · ×1
+- 🎉 TWGL · ×1
+- 🎉 Tao · ×1
+- 🎉 TeeWorlds · ×1
+- 🎉 Theatre · ×1
+- 🎉 ThingJS · ×1
+- 🎉 Thunder · ×1
+- 🎉 TinyDNG · ×1
+- 🎉 TinyEXR · ×1
+- 🎉 TinyGLTF · ×1
+- 🎉 Tracy Profiler · ×1
+- 🎉 Tweakpane · ×1
+- 🎉 Two.js · ×1
+- 🎉 Urho3D · ×1
+- 🎉 Vulkano · ×1
+- 🎉 ZIM · ×1
+- 🎉 Zebkit · ×1
+- 🎉 Zui · ×1
+- 🎉 ezEngine · ×1
+- 🎉 friflo ECS · ×1
+- 🎉 is::Engine · ×1
+- 🎉 jQuery UI · ×1
+- 🎉 nCine · ×1
+- 🎉 ÖbEngine · ×1
+- 💰 3DS Max · ×1
+- 💰 Cave Engine · ×1
+- 💰 Crocotile 3D · ×1
+- 💰 Cygon · ×1
+- 💰 FaceFX · ×1
+- 💰 Vec Maker · ×1
+- 💸 Flaticon · ×1
+- 💸 Flax Engine · ×1
+- 💸 Free Sound Effects · ×1
+- 💸 GreenSock · ×1
+- 💸 Luxe · ×1
+- 💸 PyQt · ×1
+- 💸 Sketchfab · ×1
+- 💸 Spine · ×1
+- 💸 ZBrush · ×1
+- 📚 Awesome Game Engines · ×1
+- 📚 Awesome Haxe · ×1
+- 📚 Awesome Hpp · ×1
+- 📚 Awesome Kotlin · ×1
+- 📚 Awesome Lua · ×1
+- 📚 Awesome Rust · ×1
+- 📚 Awesome Zig · ×1
+- 📚 C++ Core Guidelines · ×1
+- 📚 Cool Engines · ×1
+- 📚 Depth Peeling · ×1
+- 📚 Dot Net Perls · ×1
+- 📚 Haxe Blog · ×1
+- 📚 HaxeTink · ×1
+- 📚 Intro to Physics · ×1
+- 📚 Learn Java · ×1
+- 📚 Particles · ×1
+- 📚 Pascal Tutorials · ×1
+- 📚 Scriptorium · ×1
+- 📚 Soft Particles · ×1
+- 📚 THREEx · ×1
+- 📚 Three.js Bookshelf · ×1
+- 📚 Unity Tutorial · ×1
+- 📚 WebGL 2 Fundamentals · ×1
+- 📚 WebGL Frameworks · ×1
+- 🔒 Crown Engine · ×1
+- 🔒 Doom · ×1
+- 🔒 Doom 3 · ×1
+- 🔒 Enigma · ×1
+- 🔒 FLTK · ×1
+- 🔒 Libigl · ×1
+- 🔒 NetHack · ×1
+- 🔒 Pixi · ×1
+- 🔒 PySide · ×1
+- 🔒 Pygame · ×1
+- 🔒 Qt · ×1
+- 🔒 Wt · ×1
+- 🔒 neoGFX · ×1

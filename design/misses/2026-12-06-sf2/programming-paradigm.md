@@ -1,0 +1,748 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## programming-paradigm · Name a programming paradigm
+- 2D computer graphics · ×1
+- ACM Computing Classification System · ×1
+- ALGOL Simula · ×1
+- AT&T Bell Labs · ×1
+- Abductive logic · ×1
+- Abstraction · ×1
+- Access control · ×1
+- Accessibility · ×1
+- Action · ×1
+- ActionScript · ×1
+- Actor programming · ×1
+- Actor-based · ×1
+- Ada · ×1
+- Ada [ 2 ] [ 3 ] [ 4 ] [ 5 ] [ 6 ] · ×1
+- Agent · ×1
+- Agile · ×1
+- Alexander Stepanov · ×1
+- Algebra · ×1
+- Algebra Linear algebra · ×1
+- Algebraic modeling · ×1
+- Algorithm design · ×1
+- Algorithmic efficiency · ×1
+- Algorithms · ×1
+- Alphabetical · ×1
+- AmigaE · ×1
+- AmigaE [ citation needed ] · ×1
+- Analysis of algorithms · ×1
+- Animation · ×1
+- Anonymous function · ×1
+- Answer set · ×1
+- Application security · ×1
+- Applicative · ×1
+- Applied computing · ×1
+- Approximation algorithm · ×1
+- Architecture description · ×1
+- Array · ×1
+- Artificial General Intelligence · ×1
+- Artificial intelligence · ×1
+- Aspects · ×1
+- Assembly · ×1
+- Assembly language · ×1
+- Attribute-oriented · ×1
+- Attribute-oriented programming · ×1
+- Automata theory · ×1
+- Automata-based · ×1
+- Automated planning and scheduling · ×1
+- Automated reasoning · ×1
+- Automated theorem proving · ×1
+- Automatic · ×1
+- Automatic mutual exclusion · ×1
+- Automatic programming · ×1
+- BASIC Visual Basic classic · ×1
+- BETA [ citation needed ] · ×1
+- Backward compatibility · ×1
+- Bayesian · ×1
+- Bayesian program synthesis · ×1
+- Big data · ×1
+- Bioinformatics · ×1
+- Biologically-inspired computing · ×1
+- Block-structured · ×1
+- Boolean algebra · ×1
+- Bug · ×1
+- Bug Debugging · ×1
+- Caml · ×1
+- Carbon · ×1
+- Categorical · ×1
+- Category · ×1
+- Category Commons · ×1
+- Category theory · ×1
+- Category:Lists of computer languages · ×1
+- Category:Lists of programming languages · ×1
+- Cellular automata · ×1
+- Check completeness of transclusions · ×1
+- ChucK · ×1
+- ChucK [ citation needed ] · ×1
+- Claire · ×1
+- Class-based · ×1
+- Classification of the principal programming paradigms · ×1
+- Clojure · ×1
+- Cloud computing · ×1
+- Coding theory · ×1
+- Combinatorial optimization · ×1
+- Command · ×1
+- Common Lisp · ×1
+- Commons · ×1
+- Comparison · ×1
+- Comparison Timeline History · ×1
+- Comparison of multi-paradigm programming languages · ×1
+- Comparisons/Lists · ×1
+- Compatibility · ×1
+- Compatibility Backward compatibility · ×1
+- Compatibility layer · ×1
+- Compatibility mode · ×1
+- Compiled · ×1
+- Compiler · ×1
+- Compiler Compiler theory · ×1
+- Compiler theory · ×1
+- Component-based software engineering · ×1
+- Components · ×1
+- Computability theory · ×1
+- Computational biology · ×1
+- Computational biology Bioinformatics · ×1
+- Computational chemistry · ×1
+- Computational complexity · ×1
+- Computational complexity theory · ×1
+- Computational engineering · ×1
+- Computational finance · ×1
+- Computational geometry · ×1
+- Computational healthcare · ×1
+- Computational intelligence · ×1
+- Computational learning theory · ×1
+- Computational linguistics · ×1
+- Computational logic · ×1
+- Computational mathematics · ×1
+- Computational medicine · ×1
+- Computational neuroscience · ×1
+- Computational physics · ×1
+- Computational problem · ×1
+- Computational social science · ×1
+- Computer algebra · ×1
+- Computer architecture · ×1
+- Computer architecture Microarchitecture · ×1
+- Computer engineering · ×1
+- Computer memory · ×1
+- Computer programming · ×1
+- Computer programming portal · ×1
+- Computer science · ×1
+- Computer vision · ×1
+- Computing platform · ×1
+- Concepts · ×1
+- Concurrency · ×1
+- Concurrent · ×1
+- Concurrent OO · ×1
+- Concurrent computing · ×1
+- Concurrent constraint logic · ×1
+- Concurrent logic · ×1
+- Constraint logic · ×1
+- Control flow · ×1
+- Control method · ×1
+- Cross-validation · ×1
+- Cryptography · ×1
+- Curl · ×1
+- Curry · ×1
+- Cyber-physical system · ×1
+- Cyberwarfare · ×1
+- Data · ×1
+- Data compression · ×1
+- Data exchange · ×1
+- Data mining · ×1
+- Data model · ×1
+- Data modeling · ×1
+- Data science · ×1
+- Data science Big data · ×1
+- Data structure · ×1
+- Data-driven · ×1
+- Data-oriented · ×1
+- Data-oriented design · ×1
+- Data-oriented programming · ×1
+- Database · ×1
+- Database Database management · ×1
+- Database management · ×1
+- Database theory · ×1
+- Debugging · ×1
+- Decision support · ×1
+- Defensive programming · ×1
+- Delphi · ×1
+- Dennis Ritchie · ×1
+- Dependability · ×1
+- Dependent types · ×1
+- Dependently typed programming · ×1
+- Design by contract · ×1
+- DevOps · ×1
+- Developmental · ×1
+- Differentiable · ×1
+- Differentiable computing · ×1
+- Digital art · ×1
+- Digital library · ×1
+- Digital marketing · ×1
+- Discrete mathematics · ×1
+- Discrete mathematics Graph theory · ×1
+- Distributed · ×1
+- Distributed computing · ×1
+- Distributed database · ×1
+- Distributed programming · ×1
+- Distributed stream processing · ×1
+- Document management · ×1
+- Domain- specific language · ×1
+- Domain-specific language · ×1
+- Domain-specific multimodeling · ×1
+- Dylan · ×1
+- Dylan [ citation needed ] · ×1
+- Dynamic · ×1
+- E-commerce · ×1
+- ECMAScript · ×1
+- ER model · ×1
+- Edge computing · ×1
+- Edit template data · ×1
+- Educational technology · ×1
+- Educational technology Gamification · ×1
+- Eiffel · ×1
+- Electronic design automation · ×1
+- Electronic publishing · ×1
+- Electronic voting · ×1
+- Elixir · ×1
+- Elm · ×1
+- Embedded system · ×1
+- Empirical software engineering · ×1
+- End-to-end principle · ×1
+- End-user · ×1
+- End-user programming · ×1
+- Enterprise architecture · ×1
+- Enterprise information · ×1
+- Enterprise software · ×1
+- Erlang · ×1
+- Erlang Elixir · ×1
+- Esoteric · ×1
+- Essential analysis · ×1
+- Evolutionary computation · ×1
+- Executable UML · ×1
+- Experimental software engineering · ×1
+- Exploratory programming · ×1
+- Expression-oriented · ×1
+- Extended reality · ×1
+- Extended reality augmented · ×1
+- Extensible · ×1
+- Fate-sharing · ×1
+- Fault tolerance · ×1
+- Features · ×1
+- Federated learning · ×1
+- Fields · ×1
+- Fifth · ×1
+- First · ×1
+- Flow chart language · ×1
+- Flow-based · ×1
+- Form · ×1
+- Formal language · ×1
+- Formal methods · ×1
+- Formal semantics · ×1
+- Formal verification · ×1
+- Forth · ×1
+- Fortran · ×1
+- Forward compatibility · ×1
+- Fourth · ×1
+- Function model · ×1
+- Function-level · ×1
+- Functional logic · ×1
+- Functional reactive · ×1
+- Functional specification · ×1
+- GADTs · ×1
+- Game theory · ×1
+- Gamification · ×1
+- Generation · ×1
+- Generational · ×1
+- Generic · ×1
+- Geographic information · ×1
+- Glossaries · ×1
+- Go · ×1
+- Grammar-oriented · ×1
+- Graph algorithm · ×1
+- Graph theory · ×1
+- Graphics · ×1
+- Graphics processing unit · ×1
+- Green computing · ×1
+- Hardware · ×1
+- Hardware acceleration · ×1
+- Hardware description · ×1
+- Hardware security · ×1
+- Haskell · ×1
+- High Level Assembly · ×1
+- High-level · ×1
+- Higher order message · ×1
+- Higher-order · ×1
+- Higher-order higher-order function · ×1
+- Higher-order programming · ×1
+- Homoiconicity · ×1
+- How programming paradigms evolve and get adopted? · ×1
+- Human- centered computing · ×1
+- Human–computer interaction · ×1
+- Hygienic · ×1
+- Image compression · ×1
+- Image processing · ×1
+- Immutable object · ×1
+- Incremental model · ×1
+- Inductive · ×1
+- Inductive logic · ×1
+- Information geometry · ×1
+- Information model · ×1
+- Information retrieval · ×1
+- Information science · ×1
+- Information security · ×1
+- Information storage · ×1
+- Information systems · ×1
+- Information technology · ×1
+- Information theory · ×1
+- Information visualization · ×1
+- Input/output · ×1
+- Integrated circuit · ×1
+- Integrated development environment · ×1
+- Interaction design · ×1
+- Interactive · ×1
+- Interactive programming · ×1
+- Interface description · ×1
+- Internet · ×1
+- Interpreted · ×1
+- Interpreter · ×1
+- Intrusion detection system · ×1
+- Invariant-based · ×1
+- Io · ×1
+- Iterative model · ×1
+- J [ citation needed ] · ×1
+- JScript · ×1
+- Jackson structured programming · ×1
+- Jackson structures · ×1
+- Java · ×1
+- JavaScript · ×1
+- Julia · ×1
+- Knowledge representation · ×1
+- Knowledge representation and reasoning · ×1
+- Kotlin · ×1
+- LabVIEW · ×1
+- Language · ×1
+- Language-agnostic · ×1
+- Language-oriented · ×1
+- Large language model · ×1
+- Lava · ×1
+- Lean · ×1
+- Learn how and when to remove this message · ×1
+- Level · ×1
+- Linear algebra · ×1
+- Lisp · ×1
+- LispWorks · ×1
+- List · ×1
+- List comprehension · ×1
+- List of low-code development platforms · ×1
+- List of programming languages by type · ×1
+- Lists · ×1
+- Literate · ×1
+- Logic gate · ×1
+- Logic in computer science · ×1
+- Logic in computer science Computational logic · ×1
+- Low-code · ×1
+- Low-level · ×1
+- Lua · ×1
+- Lua [ citation needed ] · ×1
+- ML Caml OCaml · ×1
+- Machine · ×1
+- Machine code · ×1
+- Machine learning · ×1
+- Macro · ×1
+- Malware · ×1
+- Markup · ×1
+- Mathematica · ×1
+- Mathematical analysis · ×1
+- Mathematical analysis Multivariate analysis · ×1
+- Mathematical logic · ×1
+- Mathematical software · ×1
+- Mathematics · ×1
+- Mathematics of computing · ×1
+- Medical informatics · ×1
+- Metalinguistic abstraction · ×1
+- Metamodeling · ×1
+- Microarchitecture · ×1
+- Middleware · ×1
+- Mixed reality · ×1
+- Mobile computing · ×1
+- Model of computation · ×1
+- Model of computation Stochastic · ×1
+- Model-driven engineering · ×1
+- Modeling · ×1
+- Modeling language · ×1
+- Models · ×1
+- Modular · ×1
+- Monad · ×1
+- Multi-paradigm programming languages · ×1
+- Multi-stage · ×1
+- Multi-task · ×1
+- Multimedia information · ×1
+- Multiple dispatch · ×1
+- Multiprocessing · ×1
+- Multithreading · ×1
+- Multivariate analysis · ×1
+- Natural language · ×1
+- Natural language processing · ×1
+- Nemerle · ×1
+- Nested function · ×1
+- Network architecture · ×1
+- Network components · ×1
+- Network performance evaluation · ×1
+- Network protocol · ×1
+- Network scheduler · ×1
+- Network security · ×1
+- Network service · ×1
+- Networks · ×1
+- Neural networks · ×1
+- Neural networks Biologically-inspired computing · ×1
+- Neuroinformatics · ×1
+- Neuromorphic computing · ×1
+- NoSQL · ×1
+- Non-English-based · ×1
+- Non-structured · ×1
+- Non-structured programming · ×1
+- Nondeterministic · ×1
+- Number theory · ×1
+- Numerical analysis · ×1
+- OCaml · ×1
+- Object Pascal · ×1
+- Object model · ×1
+- Object orientation · ×1
+- Object-based · ×1
+- Object-based language · ×1
+- Offensive programming · ×1
+- Ontology · ×1
+- Open source · ×1
+- Open source model · ×1
+- Operating system · ×1
+- Operations research · ×1
+- Organic computing · ×1
+- Orientations · ×1
+- Other · ×1
+- Ousterhout's dichotomy · ×1
+- Outline · ×1
+- Outline Glossaries Unsolved problems Category · ×1
+- Oz · ×1
+- Page description · ×1
+- Parallel computing · ×1
+- Parallel programming model · ×1
+- Parallel programming models · ×1
+- Parameter · ×1
+- Partial application · ×1
+- Partial differential equations · ×1
+- Partitioned global address space · ×1
+- Pascal · ×1
+- Pascal Object Pascal · ×1
+- Pattern · ×1
+- Pattern matching programming languages · ×1
+- Pattern recognition · ×1
+- Peripheral · ×1
+- Perl · ×1
+- Perl Raku · ×1
+- Perl [ citation needed ] · ×1
+- Persistent · ×1
+- Petri net · ×1
+- Philosophy of · ×1
+- Photograph manipulation · ×1
+- Pipeline · ×1
+- Pipeline programming · ×1
+- Pipes · ×1
+- Pipes and filters · ×1
+- Point-free style · ×1
+- Poplog · ×1
+- Printed circuit board · ×1
+- Probabilistic · ×1
+- Probabilistic logic · ×1
+- Probability theory · ×1
+- Procedural languages · ×1
+- Process control · ×1
+- Process-oriented · ×1
+- Processor · ×1
+- Production · ×1
+- Program synthesis · ×1
+- Programming by demonstration · ×1
+- Programming by example · ×1
+- Programming domain · ×1
+- Programming in the large and in the small · ×1
+- Programming in the large and programming in the small · ×1
+- Programming language · ×1
+- Programming language by paradigm · ×1
+- Programming language theory · ×1
+- Programming language theory Programming language · ×1
+- Programming languages · ×1
+- Programming model · ×1
+- Programming paradigm · ×1
+- Programming paradigms · ×1
+- Programming paradigms navbox · ×1
+- Programming team · ×1
+- Prograph · ×1
+- Project management · ×1
+- Prolog · ×1
+- Prototype model · ×1
+- Purely functional · ×1
+- Python · ×1
+- Quantum · ×1
+- Quantum computing · ×1
+- Quantum computing Quantum information science · ×1
+- Quantum information science · ×1
+- Quaternion algebra · ×1
+- Query · ×1
+- Racket · ×1
+- Raku · ×1
+- Randomized algorithm · ×1
+- Real-time computing · ×1
+- Recursive · ×1
+- Reflective · ×1
+- Reinforcement · ×1
+- Related fields · ×1
+- Relational database · ×1
+- Relational model · ×1
+- Relativistic programming · ×1
+- Rendering · ×1
+- Requirements analysis · ×1
+- Requirements engineering · ×1
+- Reverse engineering · ×1
+- Richard Stallman · ×1
+- Risk management · ×1
+- Robert W. Floyd · ×1
+- Robotics · ×1
+- Roles · ×1
+- Round-trip engineering · ×1
+- Ruby · ×1
+- Rule-based programming · ×1
+- Rust · ×1
+- Sather · ×1
+- Sather [ citation needed ] · ×1
+- Scala · ×1
+- Scala [ 121 ] [ 122 ] · ×1
+- Scientific · ×1
+- Scientific programming language · ×1
+- Scratch · ×1
+- Scripting · ×1
+- Scripting language · ×1
+- Scrum · ×1
+- Search methodology · ×1
+- Search-based software engineering · ×1
+- Second · ×1
+- Security · ×1
+- Security hacker · ×1
+- Security services · ×1
+- Self-improving artificial intelligence · ×1
+- Self-modifying code · ×1
+- Semantics · ×1
+- Semantics Formal semantics · ×1
+- Separation of concerns · ×1
+- Serverless computing · ×1
+- Service orientation · ×1
+- Service-oriented · ×1
+- Service-oriented programming · ×1
+- Set-theoretic · ×1
+- Shading · ×1
+- Shell · ×1
+- Signal programming · ×1
+- Signals · ×1
+- Simula · ×1
+- Simula [ citation needed ] · ×1
+- Simulation · ×1
+- Simulink · ×1
+- Site reliability engineering · ×1
+- Size · ×1
+- Smalltalk · ×1
+- Social computing · ×1
+- Social information · ×1
+- Social software engineering · ×1
+- Soft computing · ×1
+- Software · ×1
+- Software archaeology · ×1
+- Software architecture · ×1
+- Software configuration management · ×1
+- Software construction · ×1
+- Software deployment · ×1
+- Software design · ×1
+- Software development · ×1
+- Software development process · ×1
+- Software development process/methodology · ×1
+- Software engineering · ×1
+- Software engineering Software verification · ×1
+- Software framework · ×1
+- Software incompatibility · ×1
+- Software library · ×1
+- Software maintenance · ×1
+- Software notations · ×1
+- Software organization · ×1
+- Software quality · ×1
+- Software quality assurance · ×1
+- Software repository · ×1
+- Software system · ×1
+- Software testing · ×1
+- Software verification · ×1
+- Software verification and validation · ×1
+- Software-defined networking · ×1
+- Solid modeling · ×1
+- Spacecraft · ×1
+- Specification · ×1
+- Speech recognition · ×1
+- Speech synthesis · ×1
+- Spiral model · ×1
+- Spreadsheets · ×1
+- Stack-based · ×1
+- Standard ML · ×1
+- State · ×1
+- Static program analysis · ×1
+- Statistics · ×1
+- Stochastic · ×1
+- Stochastic differential equations · ×1
+- Stochastic process · ×1
+- Stochastic process Stochastic differential equations · ×1
+- Streams · ×1
+- Strict · ×1
+- Strict programming language · ×1
+- Structured analysis · ×1
+- Structured analysis Essential analysis · ×1
+- Structured concurrency · ×1
+- Stylesheet · ×1
+- Subjects · ×1
+- Subpages of this template · ×1
+- Supervised · ×1
+- Swarm intelligence · ×1
+- Swift · ×1
+- Symbolic · ×1
+- Synchronous · ×1
+- SysML · ×1
+- System · ×1
+- System on a chip · ×1
+- Systems analysis · ×1
+- Systems architecture · ×1
+- Systems engineering · ×1
+- Systems model · ×1
+- Systems organization · ×1
+- Table-oriented programming · ×1
+- Tactile · ×1
+- Tcl · ×1
+- Tcl with Snit extension [ citation needed ] · ×1
+- Template · ×1
+- Template metaprogramming · ×1
+- Template:Navbox documentation · ×1
+- Template:Navbox/doc · ×1
+- Templating · ×1
+- The Structure of Scientific Revolutions · ×1
+- Theoretical computer science · ×1
+- Theoretical computer science Computational problem · ×1
+- Theory of computing · ×1
+- Third · ×1
+- This list may not reflect recent changes · ×1
+- Thomas Kuhn · ×1
+- Timeline · ×1
+- Total · ×1
+- Transclusion maintenance · ×1
+- Transfer learning · ×1
+- Transformation · ×1
+- Turing Award · ×1
+- Turing completeness · ×1
+- Type theory · ×1
+- Types · ×1
+- Types of computer language · ×1
+- Types of programming languages · ×1
+- Ubiquitous computing · ×1
+- Uniform access principle · ×1
+- Uniform function call syntax · ×1
+- Unsolved problems · ×1
+- Unsupervised · ×1
+- V-model · ×1
+- Value-level · ×1
+- Very high-level · ×1
+- Very-large-scale integration · ×1
+- Video games · ×1
+- View model · ×1
+- Virtual machine · ×1
+- Visual · ×1
+- Visual Basic · ×1
+- Visual Basic .NET · ×1
+- Visual programming · ×1
+- Visualization · ×1
+- Von Neumann programming languages · ×1
+- Waterfall model · ×1
+- Windows PowerShell · ×1
+- Wireless sensor network · ×1
+- Wolfram Language · ×1
+- Wolfram Language & Mathematica · ×1
+- Word processing · ×1
+- World Wide Web · ×1
+- abstract data types · ×1
+- algorithms · ×1
+- artificial intelligence · ×1
+- assignment · ×1
+- augmented · ×1
+- automated reasoning · ×1
+- automatic differentiation · ×1
+- by demonstration · ×1
+- categories · ×1
+- classic · ×1
+- code · ×1
+- computer language · ×1
+- computer program · ×1
+- computer science · ×1
+- computing · ×1
+- controversy · ×1
+- copy · ×1
+- data · ×1
+- differentiated · ×1
+- distributed memory · ×1
+- documentation · ×1
+- efficacy · ×1
+- efficiency · ×1
+- embedded systems · ×1
+- encapsulation · ×1
+- file · ×1
+- filters · ×1
+- first-generation programming language · ×1
+- fourth generation language · ×1
+- functions · ×1
+- futures · ×1
+- goto · ×1
+- grammar · ×1
+- hierarchical relationship · ×1
+- high-level languages · ×1
+- higher-order function · ×1
+- hypertext · ×1
+- inheritance · ×1
+- machine instructions · ×1
+- mathematical · ×1
+- mathematical functions · ×1
+- memes · ×1
+- memory addresses · ×1
+- methodologies · ×1
+- methods · ×1
+- move · ×1
+- multi-paradigm · ×1
+- natural-language processing · ×1
+- object · ×1
+- objects · ×1
+- paradigms · ×1
+- parallel · ×1
+- parallel computing · ×1
+- parameter · ×1
+- phab:T124168 · ×1
+- pointers · ×1
+- polymorphism · ×1
+- procedures · ×1
+- processes · ×1
+- programming language · ×1
+- programming models · ×1
+- recursion · ×1
+- research · ×1
+- second-generation programming language · ×1
+- side-effects · ×1
+- simplex algorithm · ×1
+- software development · ×1
+- software engineering · ×1
+- spreadsheets · ×1
+- subroutine · ×1
+- substituted · ×1
+- syntax · ×1
+- third-generation programming languages · ×1
+- tools · ×1
+- transcluded · ×1
+- verifying · ×1
+- virtual · ×1

@@ -1,0 +1,270 @@
+# Missed-guess triage: linux-capability.md (2026-12-07)
+
+## linux-capability · Name a Linux capability
+
+- / include (×1): not an answer: Breadcrumb page text, not a CAP_ capability name.
+- / linux (×1): not an answer: Breadcrumb page text, not a CAP_ capability name.
+- / uapi (×1): not an answer: Breadcrumb page text, not a CAP_ capability name.
+- About (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- About Manpages (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- Actions (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- Actions CI/CD and automation (×1): not an answer: Marketing page text, not a CAP_ capability name.
+- All Features (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- Ambient (×1): not an answer: Names the ambient capability set, not a CAP_ capability name.
+- Ariel Otilibili (×1): not an answer: A person's name (a man-pages author), not a capability.
+- Blame (×1): not an answer: Git blame feature, not a Linux capability.
+- Blog (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- Bluesky (×1): not an answer: Social network name, not a Linux capability.
+- Bounding (×1): not an answer: Names the bounding set, not a CAP_ capability name.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Marketing page text, not a CAP_ capability name.
+- Build Build with Copilot (×1): not an answer: Marketing page text, not a CAP_ capability name.
+- Build with Copilot (×1): not an answer: Marketing page text, not a CAP_ capability name.
+- Business insights (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- COLOPHON (×1): not an answer: Man-page section heading, not a CAP_ capability name.
+- Capabilities (×1): not an answer: The general concept, not a specific CAP_ capability name.
+- Certifications (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- Changelog (×1): not an answer: Website navigation text, not a CAP_ capability name.
+- Code (×1): not an answer: Generic word or navigation text, not a CAP_ capability name.
+- Code Quality Quality analysis (×1): not an answer: Describes a GitHub product feature, not a CAP_ name in capabilities(7).
+- Code Security Vulnerability detection and remediation (×1): not an answer: A product description, not a CAP_ name in capabilities(7).
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product description, not a CAP_ name in capabilities(7).
+- Community (×1): not an answer: A generic website navigation label, not a CAP_ name in capabilities(7).
+- Community Forum (×1): not an answer: A website page label, not a CAP_ name in capabilities(7).
+- Company About (×1): not an answer: A website navigation label, not a CAP_ name in capabilities(7).
+- Contact (×1): not an answer: A website navigation label, not a CAP_ name in capabilities(7).
+- Converted to HTML: (×1): not an answer: Page text fragment, not a CAP_ name in capabilities(7).
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A product description, not a CAP_ name in capabilities(7).
+- Customer Stories (×1): not an answer: A website page label, not a CAP_ name in capabilities(7).
+- Customer support (×1): not an answer: A website page label, not a CAP_ name in capabilities(7).
+- Customize Copilot (×1): not an answer: A product feature phrase, not a CAP_ name in capabilities(7).
+- DESCRIPTION (×1): not an answer: A man-page section heading, not a CAP_ name in capabilities(7).
+- Deutsch (×1): not an answer: The German language name, not a CAP_ name in capabilities(7).
+- Developer articles (×1): not an answer: A website page label, not a CAP_ name in capabilities(7).
+- Developers Learn Documentation (×1): not an answer: A website navigation label, not a CAP_ name in capabilities(7).
+- Discord (×1): not an answer: A chat application, not a CAP_ name in capabilities(7).
+- Do not share my personal information (×1): not an answer: Page text, not a CAP_ name in capabilities(7).
+- Docs (×1): not an answer: A website navigation label, not a CAP_ name in capabilities(7).
+- Documentation (×1): not an answer: A generic word, not a CAP_ name in capabilities(7).
+- Download (×1): not an answer: A generic website label, not a CAP_ name in capabilities(7).
+- Effective (×1): not an answer: A generic word, not a CAP_ name in capabilities(7).
+- Effective : (×1): not an answer: Page text fragment, not a CAP_ name in capabilities(7).
+- English (×1): not an answer: A language name, not a CAP_ name in capabilities(7).
+- Enterprises (×1): not an answer: A generic word, not a CAP_ name in capabilities(7).
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a Linux capability.
+- Events & webinars (×1): not an answer: Website page text, not a Linux capability.
+- Explore Trending repos (×1): not an answer: GitHub page text, not a Linux capability.
+- Eye filled Watch Watching Watch (×1): not an answer: GitHub button text, not a Linux capability.
+- FS_IOC_SETFLAGS (×1): not an answer: An ioctl request code, not a CAP_ name in capabilities(7).
+- Financial services (×1): not an answer: Industry category, not a Linux capability.
+- Fork (×1): not an answer: GitHub button text or a process operation, not a capability name.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Marketing page text, not a Linux capability.
+- GitHub Repository hosting (×1): not an answer: Website page text, not a Linux capability.
+- GitHub Sponsors (×1): not an answer: GitHub feature name, not a Linux capability.
+- GitHub Status (×1): not an answer: GitHub website page, not a Linux capability.
+- Government (×1): not an answer: Industry category, not a Linux capability.
+- Healthcare (×1): not an answer: Industry category, not a Linux capability.
+- IRC (×1): not an answer: A chat protocol, not a Linux capability.
+- Inheritable (×1): not an answer: Names a capability set, not a CAP_ name.
+- Insights (×1): not an answer: GitHub repository tab, not a Linux capability.
+- Integrations (×1): not an answer: GitHub settings page text, not a Linux capability.
+- Issues Issues (×1): not an answer: GitHub navigation text, not a Linux capability.
+- Join now (×1): not an answer: Website button text, not a Linux capability.
+- KEYCTL_CHOWN (×1): not an answer: A keyctl operation constant, not a CAP_ name in capabilities(7).
+- Linux/UNIX system programming training (×1): not an answer: Training course title, not a Linux capability.
+- MANPAGES Skip Quicknav Index (×1): not an answer: Website navigation text, not a Linux capability.
+- Manage cookies (×1): not an answer: Website banner text, not a Linux capability.
+- Manufacturing (×1): not an answer: Industry category, not a Linux capability.
+- Michael Kerrisk (×1): not an answer: Author of the man-pages, not a Linux capability.
+- NAME (×1): not an answer: Man-page section heading, not a capability.
+- NAME | DESCRIPTION | STANDARDS | NOTES | SEE ALSO | COLOPHON (×1): not an answer: Man-page section headings, not a capability.
+- NOTES (×1): not an answer: Man-page section heading, not a capability.
+- Nonprofits (×1): not an answer: Website navigation text, not a capability.
+- Open raw file (×1): not an answer: UI text, not a capability.
+- Overview Overview (×1): not an answer: Website page text, not a capability.
+- POSIX.1e draft standard (×1): not an answer: A standard document, not a CAP_ name.
+- PR_GET_KEEPCAPS (×1): not an answer: A prctl() option, not a CAP_ name.
+- PR_GET_SECUREBITS (×1): not an answer: A prctl() option, not a CAP_ name.
+- PR_SET_DUMPABLE (×1): not an answer: A prctl() option, not a CAP_ name.
+- PR_SET_KEEPCAPS (×1): not an answer: A prctl() option, not a CAP_ name.
+- PR_SET_PDEATHSIG (×1): not an answer: A prctl() option, not a CAP_ name.
+- PR_SET_SECUREBITS (×1): not an answer: A prctl() option, not a CAP_ name.
+- Partners (×1): not an answer: Website navigation text, not a capability.
+- Permitted (×1): not an answer: A capability set name, not a CAP_ name.
+- Pipelines Pipelines (×1): not an answer: Website page text, not a capability.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text, not a capability.
+- Pricing (×1): not an answer: Website navigation text, not a capability.
+- Privacy (×1): not an answer: Website navigation text, not a capability.
+- Projects (×1): not an answer: Website navigation text, not a capability.
+- Pulls Pulls (×1): not an answer: Website page text, not a capability.
+- Raw (×1): not an answer: UI text, not a capability.
+- Reload (×1): not an answer: UI text, not a capability.
+- Resource center (×1): not an answer: Website navigation text, not a capability.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a capability.
+- SECBIT_NO_CAP_AMBIENT_RAISE (×1): not an answer: It is a securebits flag in capabilities(7), not a CAP_ capability name.
+- STANDARDS (×1): not an answer: Not a Linux capability; it is a generic word.
+- Scroll to navigation (×1): not an answer: Web page UI text, not a capability.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing text from a website, not a capability.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing text from a website, not a capability.
+- Security (×1): not an answer: Not a CAP_ name in capabilities(7).
+- Security and quality (×1): not an answer: Generic phrase, not a capability.
+- See all industries (×1): not an answer: Web page UI text, not a capability.
+- Service Information (×1): not an answer: Generic phrase, not a capability.
+- Sign up (×1): not an answer: Web page UI text, not a capability.
+- Skip Quicknav (×1): not an answer: Web page UI text, not a capability.
+- Skip to content (×1): not an answer: Web page UI text, not a capability.
+- Small and medium teams (×1): not an answer: Web page UI text, not a capability.
+- Source (×1): not an answer: Generic word, not a capability.
+- Source file: (×1): not an answer: Web page label, not a capability.
+- Source last updated: (×1): not an answer: Web page label, not a capability.
+- Star Starred Star (×1): not an answer: Web page UI text, not a capability.
+- Startups (×1): not an answer: Generic word, not a capability.
+- Status (×1): not an answer: Generic word, not a capability.
+- Support Customer support (×1): not an answer: Web page UI text, not a capability.
+- Terms (×1): not an answer: Web page link text, not a capability.
+- Terms of Service (×1): not an answer: Web page link text, not a capability.
+- The Linux Programming Interface (×1): not an answer: A book by Michael Kerrisk, not a capability.
+- Training (×1): not an answer: Web page UI text, not a capability.
+- Trending repos (×1): not an answer: Web page UI text, not a capability.
+- Trust Center (×1): not an answer: Microsoft Trust Center is a web portal, not a Linux capability.
+- Why GitHub (×1): not an answer: GitHub marketing page title, not a Linux capability.
+- X/Twitter (×1): not an answer: Social media platform, not a Linux capability.
+- adjtimex (×1): not an answer: A system call, not a CAP_ name defined in capabilities(7).
+- bpf-helpers (×1): not an answer: The bpf-helpers(7) man page for eBPF helper functions, not a capability.
+- cap_clear (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_copy_ext (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_from_text (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_get_file (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_get_proc (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_init (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_launch (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_set_fd (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_set_file (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- cap_set_proc (×1): not an answer: A libcap library function, not a CAP_ capability name.
+- capng_apply (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_apply_caps_fd (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_capability_to_name (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_change_id (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_clear (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_fill (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_get_caps_fd (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_get_caps_process (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_get_rootid (×1): not an answer: A libcap-ng-style function name, not a CAP_ capability name.
+- capng_have_capabilities (×1): not an answer: A libcap-ng library function, not a CAP_ capability name.
+- capng_have_capability (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_lock (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_name_to_capability (×1): not an answer: A libcap-ng API function that converts names, not a CAP_ capability.
+- capng_print_caps_numeric (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_print_caps_text (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_restore_state (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_save_state (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_set_rootid (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_setpid (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_stage_additional_groups (×1): not an answer: Function-style name without a CAP_ prefix, so not a capability in capabilities(7).
+- capng_update (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- capng_updatev (×1): not an answer: A libcap-ng API function, not a CAP_ name from capabilities(7).
+- cdd73b16 (×1): not an answer: A hex-like string with no connection to Linux capabilities.
+- credentials (×1): not an answer: A general concept, not a named CAP_ capability.
+- delete_module (×1): not an answer: A system call, not a capability name.
+- fanotify_init (×1): not an answer: A system call, not a capability name.
+- français (×1): not an answer: The French word for French, not a Linux capability.
+- get_robust_list (×1): not an answer: A system call, not a capability name.
+- getauxval (×1): not an answer: A glibc library function, not a capability name.
+- getgroups (×1): not an answer: A system call and libc function, not a capability name.
+- getpcaps (×1): not an answer: A command-line tool that prints capabilities, not a capability itself.
+- getpriority (×1): not an answer: A system call, not a capability name.
+- getrlimit (×1): not an answer: A system call, not a capability name.
+- gettimeofday (×1): not an answer: A system call and libc function, not a capability name.
+- getxattr (×1): not an answer: A system call, not a capability name.
+- git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git (×1): not an answer: A git repository location, not a capability name.
+- https://archive.org/details/posix_1003.1e-990310 (×1): not an answer: A URL to a POSIX draft document, not a capability name.
+- https://git.kernel.org/pub/scm/libs/libcap/libcap.git/refs/ (×1): not an answer: A repository URL, not a capability name.
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ (×1): not an answer: A documentation mirror URL, not a capability name.
+- https://www.kernel.org/doc/man-pages/ (×1): not an answer: A documentation URL, not a capability name.
+- include (×1): not an answer: A C preprocessor directive or generic word, not a capability name.
+- init_module (×1): not an answer: A syscall name; its related capability is CAP_SYS_MODULE, but the guess is not a CAP_ name.
+- ioprio_set (×1): not an answer: A syscall name, not a CAP_ name.
+- jambit GmbH (×1): not an answer: A company name, not a capability.
+- kernel (×1): not an answer: A generic word, not a capability name.
+- kexec_load (×1): not an answer: A syscall name, not a CAP_ name.
+- language-indep link (×1): not an answer: A man-page link label, not a capability name.
+- libdrop_ambient (×1): not an answer: A function-style name, not a CAP_ name.
+- linux (×1): not an answer: The name of the kernel, not a capability.
+- lookup_dcookie (×1): not an answer: A syscall name, not a CAP_ name.
+- lxc.container.conf (×1): not an answer: A configuration file name, not a capability.
+- man-pages (×1): not an answer: A documentation project name, not a capability.
+- man7.org (×1): not an answer: A website name, not a capability.
+- man7.org > Linux > man-pages (×1): not an answer: A website navigation path, not a capability.
+- manpages (×1): not an answer: A package or project name, not a capability.
+- manpages 6.20-2 (×1): not an answer: A package version string, not a capability.
+- memfd_create (×1): not an answer: A syscall name, not a CAP_ name.
+- migrate_pages (×1): not an answer: A syscall name, not a CAP_ name.
+- mlockall (×1): not an answer: A libc function name, not a CAP_ name.
+- mount.fuse3 (×1): not an answer: A command name, not a capability.
+- mount_setattr (×1): not an answer: It is a syscall, not a CAP_ name in capabilities(7).
+- move_pages (×1): not an answer: It is a syscall, not a CAP_ name in capabilities(7).
+- mq_overview (×1): not an answer: It is a POSIX message queue topic or proc-style name, not a CAP_ name.
+- namespaces (×1): not an answer: It is the namespaces(7) man page topic, not a capability.
+- netdevice (×1): not an answer: It is a kernel networking object, not a CAP_ name.
+- nfsservctl (×1): not an answer: It is a removed syscall, and capabilities(7) has no CAP_NFSSERVCTL.
+- open_by_handle_at (×1): not an answer: It is a syscall, not a CAP_ name.
+- os (×1): not an answer: It is too generic and is not a CAP_ name.
+- package tracker (×1): not an answer: It is not a Linux capability.
+- pam_systemd (×1): not an answer: It is a PAM module, not a capability.
+- path_resolution (×1): not an answer: It is the path_resolution(7) man page topic, not a capability.
+- pciconfig_read (×1): not an answer: It is a syscall or sysfs interface, not a CAP_ name.
+- perf_event_open (×1): not an answer: It is a syscall, not a CAP_ name.
+- pid_namespaces (×1): not an answer: It is a namespace type, not a capability.
+- pivot_root (×1): not an answer: It is a syscall, not a CAP_ name.
+- português (×1): not an answer: It is a language name, not a capability.
+- proc_pid_status (×1): not an answer: It is a procfs file path, not a capability.
+- proc_sys_kernel (×1): not an answer: It is a procfs directory, not a capability.
+- process_madvise (×1): not an answer: It is a syscall, not a CAP_ name.
+- process_vm_readv (×1): not an answer: It is a syscall, not a CAP_ name.
+- process_vm_writev (×1): not an answer: It is a syscall, not a CAP_ name.
+- procps_misc (×1): not an answer: It is a package-style name, not a capability.
+- pthread_create (×1): not an answer: It is a library function, not a CAP_ name.
+- pthreads (×1): not an answer: It refers to POSIX threads, not a capability.
+- quotactl (×1): not an answer: It is a syscall, not a CAP_ name.
+- raw man page (×1): not an answer: A phrase, not a CAP_ name from capabilities(7).
+- request_key (×1): not an answer: Keyring syscall, not a CAP_ name.
+- rpm-spec (×1): not an answer: RPM spec file format, not a CAP_ name.
+- sched_setaffinity (×1): not an answer: Scheduling syscall, not a CAP_ name.
+- sched_setattr (×1): not an answer: Scheduling syscall, not a CAP_ name.
+- sched_setparam (×1): not an answer: Scheduling syscall, not a CAP_ name.
+- sched_setscheduler (×1): not an answer: Scheduling syscall, not a CAP_ name.
+- sd_bus_add_object (×1): not an answer: libsystemd function, not a CAP_ name.
+- sd_bus_creds_get_pid (×1): not an answer: libsystemd function, not a CAP_ name.
+- sd_bus_query_sender_creds (×1): not an answer: libsystemd function, not a CAP_ name.
+- security@tangled.org (×1): not an answer: An email address, not a CAP_ name.
+- setdomainname (×1): not an answer: Syscall, not a CAP_ name.
+- setfsgid (×1): not an answer: Credential-setting syscall, not a CAP_ name.
+- setfsuid (×1): not an answer: Credential-setting syscall, not a CAP_ name.
+- sethostname (×1): not an answer: Syscall, not a CAP_ name.
+- setpriority (×1): not an answer: Scheduling syscall, not a CAP_ name.
+- setresuid (×1): not an answer: Credential-setting syscall, not a CAP_ name.
+- setreuid (×1): not an answer: Credential-setting syscall, not a CAP_ name.
+- setrlimit (×1): not an answer: Resource-limit syscall, not a CAP_ name.
+- setsockopt (×1): not an answer: Socket syscall, not a CAP_ name.
+- settimeofday (×1): not an answer: Clock syscall, not a CAP_ name.
+- setxattr (×1): not an answer: Extended attribute syscall, not a CAP_ name.
+- spu_create (×1): not an answer: Cell SPU syscall, not a CAP_ name.
+- systemd-analyze (×1): not an answer: systemd command, not a CAP_ name.
+- systemd-nspawn (×1): not an answer: systemd command, not a CAP_ name.
+- systemd-system.conf (×1): not an answer: A systemd manager configuration file, not a Linux capability.
+- systemd.exec (×1): not an answer: A systemd man page for unit execution settings, not a capability.
+- systemd.journal-fields (×1): not an answer: A systemd man page on journal fields, not a capability.
+- systemd.nspawn (×1): not an answer: A systemd man page for the container tool's config, not a capability.
+- systemd.unit (×1): not an answer: A systemd man page on unit files, not a capability.
+- team@tangled.org (×1): not an answer: An email-style address, not a capability.
+- testing 6.20-2 (×1): not an answer: A Debian suite name with a package version, not a capability.
+- tjh.dev (×1): not an answer: A domain name, not a capability.
+- tmpfiles.d (×1): not an answer: A systemd configuration directory for temporary files, not a capability.
+- torvalds (×1): not an answer: A surname (Linus Torvalds), not a capability.
+- trixie 6.9.1-1 (×1): not an answer: A Debian release codename with a package version, not a capability.
+- uapi (×1): not an answer: Refers to the kernel's user-space API headers, not a capability.
+- unstable (×1): not an answer: A Debian suite name, not a capability.
+- unstable 6.20-2 (×1): not an answer: A Debian suite name with a package version, not a capability.
+- user_namespaces (×1): not an answer: A kernel namespace feature (user_namespaces(7)), not a capability.
+- v6.17 (×1): not an answer: A kernel version tag, not a capability.

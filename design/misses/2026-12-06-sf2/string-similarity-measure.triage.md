@@ -1,0 +1,115 @@
+# Missed-guess triage: string-similarity-measure.md (2026-12-06)
+
+## string-similarity-measure · Name a string similarity measure
+
+- Apache Commons Text (×1): not an answer: It is a Java library that includes string similarity measures, not a named measure itself.
+- Apostolico–Giancarlo algorithm (×1): not an answer: It is an exact string-matching algorithm, not a similarity or distance measure.
+- Approximate string matching (×1): not an answer: It is a general problem category rather than a specific named measure.
+- Archive index (×1): not an answer: It is unrelated to string similarity.
+- Bhattacharyya distance (×1): not an answer: It measures distance between probability distributions, not strings.
+- Bitap algorithm (×1): not an answer: It is an approximate pattern-matching algorithm, not a named similarity measure.
+- Block distance or L1 distance or City block distance (×1): **to the Inbox** as Manhattan distance (race): Block, L1, and city block distance are names for Manhattan distance, which can be applied to strings via character or n-gram profiles.
+- Boyer–Moore string-search algorithm (×1): not an answer: It is an exact substring-search algorithm, not a similarity measure.
+- Boyer–Moore–Horspool algorithm (×1): not an answer: It is an exact substring-search algorithm, not a similarity measure.
+- Carnegie Mellon University open source library (×1): not an answer: It is too vague to identify a specific named measure.
+- CharSequence (×1): not an answer: It is a Java interface for character sequences, not a similarity measure.
+- City block distance (×1): the model's name 'Manhattan distance' is **in the Inbox only: still rejected in play**: City block distance is another name for Manhattan distance, which can be applied to strings via character or n-gram profiles.
+- Classes and Interfaces (×1): not an answer: It is a generic programming topic, not a similarity measure.
+- Commentz-Walter algorithm (×1): not an answer: It is a multi-pattern exact string-matching algorithm, not a similarity measure.
+- Comparison of regular-expression engines (×1): not an answer: It is an article topic about regex engines, not a similarity measure.
+- Compressed pattern matching (×1): not an answer: It is a problem category for matching on compressed data, not a named similarity measure.
+- Compressed suffix array (×1): not an answer: It is a compressed indexing data structure, not a similarity measure.
+- Confusion probability (×1): not an answer: I am unsure it is a named string similarity measure.
+- Confusion probability [ 4 ] (×1): not an answer: It is a citation-marked fragment, and I am unsure it names a string similarity measure.
+- DNA analysis (×1): not an answer: It is a application domain, not a named similarity measure.
+- Data structure (×1): not an answer: It is a general concept, not a similarity measure.
+- Deprecated (×1): not an answer: It is a programming status label, not a similarity measure.
+- Description (×1): not an answer: It is a generic word, not a named similarity measure.
+- Edit Distances (×1): **to the Inbox** as Edit distance (off-by-one): It refers to the edit distance family, such as Levenshtein distance, which is the standard string distance measure.
+- Edit distance (×1): already added to the Inbox earlier in this run: Edit distance is a standard named measure of string distance, and most players would think of it.
+- EditDistance (×1): already added to the Inbox earlier in this run: Edit distance is a standard named string distance, equivalent to Levenshtein distance.
+- EditDistanceFrom (×1): not an answer: No recognised named string measure by this name.
+- Fellegi and Sunters metric (×1): not an answer: Fellegi-Sunter is a probabilistic record-linkage decision model, not a string similarity measure.
+- Fuzzy Score (×1): **to the Inbox** as Fuzzy score (race): Apache Commons Text provides a FuzzyScore string similarity class.
+- FuzzyScore (×1): already added to the Inbox earlier in this run: Apache Commons Text provides a FuzzyScore string similarity class.
+- Generalized suffix tree (×1): not an answer: A string data structure, not a similarity measure.
+- Grammar-based distance (×1): not an answer: Not a clearly established named string measure.
+- Grammar-based distance [ 5 ] (×1): not an answer: Not a clearly established named string measure; the bracketed citation adds nothing.
+- Hellinger distance (×1): not an answer: A distance between probability distributions, not a named string similarity measure.
+- Hellinger distance or Bhattacharyya distance (×1): not an answer: These are distribution distances, not named string similarity measures.
+- Hirschberg's algorithm (×1): not an answer: A linear-space alignment algorithm, not a named similarity measure or score.
+- Information radius (×1): not an answer: A divergence between probability distributions, not a string measure.
+- IntersectionResult (×1): not an answer: Not a named string similarity measure.
+- IntersectionSimilarity (×1): not an answer: Not a recognised named string similarity measure.
+- Issue management (×1): not an answer: Unrelated to string similarity.
+- JaccardDistance (×1): **to the Inbox** as Jaccard distance (npe): Jaccard distance (one minus the Jaccard index) is commonly applied to strings via q-gram sets.
+- Jaro-Winkler Similarity (×1): **to the Inbox** as Jaro–Winkler similarity (leak): Jaro-Winkler is a named string similarity measure widely used in record linkage.
+- JaroWinklerSimilarity (×1): already added to the Inbox earlier in this run: Jaro-Winkler is a named string similarity measure widely used in record linkage.
+- Jensen–Shannon divergence (×1): not an answer: A divergence between probability distributions, not a named string measure.
+- Knuth–Morris–Pratt algorithm (×1): not an answer: An exact pattern-matching algorithm, not a similarity measure.
+- Kullback–Leibler divergence (×1): not an answer: A divergence between probability distributions, not a named string measure.
+- L1 distance (×1): not an answer: A generic vector norm distance, not a named string similarity measure.
+- LCP array (×1): not an answer: A suffix array auxiliary structure, not a similarity measure.
+- Levenshtein automaton (×1): not an answer: A data structure for fuzzy matching, not itself a similarity measure.
+- Levenshtein distance and Damerau–Levenshtein distance (×1): the model's name 'Levenshtein distance' is already in the bank: Levenshtein distance is a canonical named string distance, and the guess also names Damerau–Levenshtein distance.
+- LevenshteinDetailedDistance (×1): **to the Inbox** as Levenshtein detailed distance (leak): Apache Commons Text ships this class, which reports Levenshtein distance with edit-operation detail.
+- LevenshteinResults (×1): not an answer: It is a result container class, not a named similarity or distance measure.
+- Longest Common Subsequence Distance (×1): **to the Inbox** as Longest common subsequence distance (leak): A standard string distance derived from the length of the longest common subsequence.
+- LongestCommonSubsequenceDistance (×1): already added to the Inbox earlier in this run: A standard string distance derived from the length of the longest common subsequence.
+- Maximal matches (×1): not an answer: It is a matching technique for finding exact repeats, not a similarity measure.
+- Maximal matches [ 4 ] (×1): not an answer: It is a matching technique for finding exact repeats, not a similarity measure.
+- Most frequent k characters (×1): not an answer: Unsure whether it is a established named string-distance measure.
+- Multiple string searching (×1): not an answer: It is a search problem, not a similarity measure.
+- Natural project (×1): not an answer: It is not a string similarity measure.
+- Needleman–Wunsch algorithm (×1): **to the Inbox** as Needleman–Wunsch algorithm (npe): The classic global sequence alignment algorithm that produces an alignment score, which the prompt accepts.
+- Nondeterministic finite automaton (×1): not an answer: It is an automaton model, not a similarity measure.
+- ObjectSimilarityScore (×1): not an answer: Unsure of any named string measure by this name.
+- Overview (×1): not an answer: It is a generic heading, not a named measure.
+- Pattern matching (×1): not an answer: It is a general search technique, not a similarity measure.
+- Rabin–Karp algorithm (×1): not an answer: It is an exact substring search algorithm, not a similarity measure.
+- Raita algorithm (×1): not an answer: It is a substring search algorithm, not a similarity measure.
+- Regular expression (×1): not an answer: It is a pattern notation, not a similarity measure.
+- Regular grammar (×1): not an answer: It is a formal language class, not a similarity measure.
+- Related Packages (×1): not an answer: It is a generic documentation heading, not a measure.
+- Sequence alignment (×1): not an answer: It is a general family of techniques rather than one named measure.
+- Sequential pattern mining (×1): not an answer: It is a data mining task, not a similarity measure.
+- SimilarityInput (×1): not an answer: It is an input type, not a named measure.
+- SimilarityScore (×1): not an answer: It is a generic interface name, not a specific named measure.
+- SimilarityScoreFrom (×1): not an answer: It is not a recognized named measure.
+- Skew divergence (×1): not an answer: It measures divergence between probability distributions, not strings.
+- Skew divergence [ 4 ] (×1): not an answer: A divergence between word-probability distributions, not a measure between two strings.
+- Skip navigation links (×1): not an answer: A web accessibility feature, not a string measure.
+- Smith–Waterman algorithm (×1): **to the Inbox** as Smith–Waterman algorithm (npe): A local sequence alignment score for comparing two strings.
+- Source repository (×1): not an answer: A generic software term, not a string measure.
+- String Similarity Metrics for Information Integration (×1): not an answer: A paper title, not a named measure.
+- String metric (×1): not an answer: A generic term for the category, not a named measure.
+- String operations (×1): not an answer: A generic programming topic, not a measure.
+- String rewriting systems (×1): not an answer: A formal computation model, not a similarity measure.
+- String-searching algorithm (×1): not an answer: A generic category of exact matching methods, not a named similarity measure.
+- StringMetric project (×1): not an answer: A software library that implements metrics, not a measure itself.
+- Substring index (×1): not an answer: A data structure, not a similarity measure.
+- Substring index Suffix array (×1): not an answer: A data structure, not a similarity measure.
+- Suffix array (×1): not an answer: A data structure, not a similarity measure.
+- Suffix automaton (×1): not an answer: A data structure, not a similarity measure.
+- Suffix tree (×1): not an answer: A data structure, not a similarity measure.
+- Sørensen–Dice coefficient (×1): **to the Inbox** as Sørensen–Dice coefficient (npe): A set-overlap similarity often applied to character bigrams of strings.
+- TFIDF distance metric [ 6 ] (×1): **to the Inbox** as TF–IDF distance (leak): A cosine-style string similarity weighting tokens by TF–IDF, listed among string metrics.
+- Tau metric (×1): not an answer: No known string similarity measure by this name.
+- Ternary search tree (×1): not an answer: A data structure, not a similarity measure.
+- The Apache Software Foundation (×1): not an answer: An organisation, not a measure.
+- Thompson's construction (×1): not an answer: A regex-to-automaton algorithm, not a similarity measure.
+- Trigram search (×1): not an answer: A search technique rather than a clearly named similarity measure.
+- Two-way string-matching algorithm (×1): not an answer: An exact pattern-matching algorithm, not a similarity measure.
+- Variational distance (×1): not an answer: A distance between probability distributions, not strings.
+- Variational distance [ 4 ] (×1): not an answer: A distance between probability distributions, not strings.
+- Wagner–Fischer algorithm (×1): **to the Inbox** as Wagner–Fischer algorithm (race): Dynamic-programming algorithm that computes the Levenshtein edit distance between two strings.
+- Wayback Machine (×1): not an answer: Web archive service from the Internet Archive, not a string measure.
+- Zhu–Takaoka string matching algorithm (×1): not an answer: Exact pattern-matching algorithm, not a similarity or distance measure.
+- adist (×1): **to the Inbox** as adist (heisenbug): R's utils::adist function computing generalized Levenshtein distance between strings.
+- afind (×1): not an answer: Approximate-search function in the R stringdist package that locates matches, not a distance measure itself.
+- amatch (×1): not an answer: Approximate-matching function in the R stringdist package that finds closest matches, not a distance measure itself.
+- dl (×1): the model's name 'Damerau–Levenshtein distance' is already in the bank: Standard abbreviation for the Damerau–Levenshtein distance, which adds transpositions to edit operations.
+- jw (×1): the model's name 'Jaro–Winkler distance' is already in the bank: Abbreviation for the Jaro–Winkler similarity/distance, common in record linkage.
+- lv (×1): the model's name 'Levenshtein distance' is already in the bank: Abbreviation for the Levenshtein edit distance, the best-known string distance.
+- qgram (×1): the model's name 'q-gram distance' is already in the bank: Distance based on counting shared substrings of length q, used in approximate matching.
+- soundex (×1): not an answer: Phonetic encoding algorithm for names, not a similarity measure between strings.

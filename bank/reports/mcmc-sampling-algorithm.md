@@ -173,3 +173,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:17 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Adaptive Mixture Metropolis, Adaptive Metropolis-within-Gibbs, Binary Hamiltonian Monte Carlo, SNAPER Hamiltonian Monte Carlo, Barker proposal MCMC, Generalized Hamiltonian Monte Carlo, Riemannian manifold Hamiltonian Monte Carlo, Contour stochastic gradient Langevin dynamics.
+- Folded into an existing answer as an alias (3): DEMetropolis -> differential evolution MCMC, Elliptical Slice Sampler -> elliptical slice sampling, Random-walk Metropolis-Hastings -> random-walk Metropolis.
+- Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 6.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:18 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): adjusted_mclmc_dynamic (Blackjax module/function name for a dynamic-step-size adjusted MCLMC; it's an API identifier, not a named kind. The underlying kind is (adjusted) microcanonical Langevin Monte Carlo, which is not a separate entry here.))
+
+- Accepted into their suggested tiers as (auto), no source names them (13): DEMetropolisZ, Preconditioned Hamiltonian Monte Carlo, Preconditioned No-U-Turn Sampler, CSGLD, IRMH, Polya-Gamma Gibbs sampler, BinaryGibbsMetropolis, BinaryMetropolis, CategoricalGibbsMetropolis, Shrinkage Slice, Slice Simplex, Stochastic Gradient MCMC, Independent Metropolis-Hastings (IMH).
+- Folded into an existing answer as an alias (7): Hamiltonian Monte Carlo (HMC) -> Hamiltonian Monte Carlo, Metropolis family -> Metropolis, Normal random walk Metropolis -> random-walk Metropolis, Replica Exchange Monte Carlo -> parallel tempering, Multinomial HMC -> Hamiltonian Monte Carlo, Metropolis-Hastings (MH) -> Metropolis-Hastings, No-U-Turn Sampler (NUTS) -> No-U-Turn Sampler.
+- Rejected to design/inbox-rejected/mcmc-sampling-algorithm.md: 21.
+- Left for you in the Inbox: 20 (17 unsure, 3 titles to name, 0 clash with a tiered name).

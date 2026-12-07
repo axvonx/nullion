@@ -124,6 +124,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/procedural-noise-function.md: 0.
 - Left for you in the Inbox: 8 (6 unsure, 2 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:10 UTC (Sonnet; precision check 0/2; flagged (stayed in the Inbox): Wavelet turbulence (Wavelet Turbulence (Kim et al. 2008) is a real technique, but it is a fluid-simulation upsampling method that uses wavelet noise to add detail. It is not a noise function itself, and the real entry is Wavelet noise (Cook and DeRose). Evidence is only a model's memory, with no source.); Inigo Quilez derivative noise (Not an established named kind. Quilez wrote about analytic derivatives of value and gradient noise, but this is a function or implementation variant, and the scope spec lists only 'Inigo Quilez gradient noise' as a named entry. Evidence is only a reconstructed 'where found not recorded', so it confirms nothing.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): Heterogeneous terrain multifractal -> ridged multifractal.
+- Rejected to design/inbox-rejected/procedural-noise-function.md: 0.
+- Left for you in the Inbox: 8 (6 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:17 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Wavelet turbulence (No source line names it, so this rests on memory. Wavelet Turbulence (Kim et al. 2008) is a fluid-simulation upsampling technique that uses wavelet noise to add detail. It is not itself a noise function, and the actual noise family, wavelet noise, is a separate entry. The race tier would fit if it were accepted.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (3): TYPE_PERLIN -> Perlin noise, TYPE_SIMPLEX -> simplex noise, TYPE_VALUE -> value noise.
+- Rejected to design/inbox-rejected/procedural-noise-function.md: 5.
+- Left for you in the Inbox: 8 (6 unsure, 2 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 12/20 also have an acceptable tier. Not members: none.

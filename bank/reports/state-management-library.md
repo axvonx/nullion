@@ -196,3 +196,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/state-management-library.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (26): Svelte stores, Microstates, Remx, TanStack Store, Undux, wepy-redux, AgileTS, DerivableJS, dob, dob-react, Eventrix, Freactal, Freezer, ng-redux, react-3ducks, react-automata, React Tracked, Zedux, reactn, redux-box, Teaful, use-between, Vuet, Westore, xoid, react-recollect.
+- Folded into an existing answer as an alias (2): Alt -> Alt.js, React Redux -> Redux.
+- Rejected to design/inbox-rejected/state-management-library.md: 0.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (51): Koota, LiveStore, TinyBase, BLoC, Fish Redux, flutter_provide, MobX.dart, rebloc, Apollo Link State, Dragonbinder, alien-signals, cycle-onionify, doux, flutter-native-state, Hox, clearx, parket, tiny-atom, Controllerim, refnux, react-copy-write, stator, laco, Stockroom, pure-store, dakpan, react-recontext, reworm, react-recomponent, Prodo, React Easy State, statty, IceStore, Microstate, minii, mp-store, outstated, react-connect-context, react-context-connector, react-context-global-state, react-contextual, react-hooks-global-state, react-nano-state, react-sweet-state, reactObservableStore, redux-lightweight, rex-state, stamen, vue-reactive-store, wxMiniStore, wxappStore.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/state-management-library.md: 3.
+- Left for you in the Inbox: 19 (19 unsure, 0 titles to name, 0 clash with a tiered name).

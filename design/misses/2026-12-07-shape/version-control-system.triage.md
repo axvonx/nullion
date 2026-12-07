@@ -1,0 +1,234 @@
+# Missed-guess triage: version-control-system.md (2026-12-07)
+
+## version-control-system · Name a version control system
+
+- Azure DevOps Server (×1): **in the Inbox only: still rejected in play until promoted**
+- 3ds max (×1): not an answer: A 3D modelling application, not a version control system.
+- ASP.NET MVC (×1): not an answer: A web application framework, not a version control system.
+- Accessibility Demonstration Videos (×1): not an answer: Descriptive text about videos, not a named software system.
+- All the pros of CVS plus (×1): not an answer: Page text fragment, not a software name.
+- Alternatives to Google Analytics (×1): not an answer: A topic heading about web analytics, not a version control system.
+- Apache 2 Virtual Hosts File (×1): not an answer: A configuration file for the Apache web server, not a version control system.
+- Apache Subversion official website (×1): not an answer: Page text describing a website, not the bare name of a version control system.
+- Apache log shell scripts (×1): not an answer: Descriptive text about scripts, not a version control system.
+- April 5 (×1): not an answer: A date, not a software name.
+- Authentication via Proxy (×1): not an answer: A generic authentication topic, not a version control system.
+- Backing up and packing Plone's database file (×1): not an answer: Page text about database maintenance, not a version control system.
+- Bisecting bugs with Git (×1): not an answer: Page text about a Git technique, not the name of a version control system.
+- Books (×1): not an answer: A generic word, not a version control system.
+- CSS Design Concerns for IE6 (×1): not an answer: Page text about web styling, not a version control system.
+- CSS and Web Design 13 Pages Learning about CSS (×1): not an answer: Page text about CSS learning material, not a version control system.
+- CVS official website (×1): not an answer: Page text describing a website, not the bare name of a version control system.
+- Campus Resources for Registrar Data (×1): not an answer: Page text about campus administration, not a version control system.
+- Can Plone display content from another site inside it? (×1): not an answer: A question from a forum page, not a version control system.
+- Can Shibboleth log all attributes retrieved? (×1): not an answer: A question from a forum page, not a version control system.
+- Cancel Reply (×1): not an answer: A website UI button label, not a version control system.
+- Changing number of displayed news/events in Plone portlets (×1): not an answer: Page text about configuring a CMS, not a version control system.
+- Choosing a Distributed Version Control System (×1): not an answer: A page title describing a topic, not the name of a specific version control system.
+- Code Beautifiers And Formatters (×1): not an answer: A generic category of developer tools, not a version control system.
+- Code Repositories (×1): not an answer: A generic concept, not a named version control system.
+- Compiling Lucene with GCJ (×1): not an answer: Page text about a build task, not a version control system.
+- Concurrent Version System (×1): the model's name 'CVS' is already in the bank: CVS is a well-known centralized version control system, the expansion of its acronym.
+- Configuring MediaWiki to Search for Three Letter Words (×1): not an answer: This is a page title about MediaWiki search configuration, not a version control system.
+- Configuring PEAR on Windows (×1): not an answer: This is a page title about installing PEAR, not a version control system.
+- Configuring Short URLs in MediaWiki (×1): not an answer: This is a page title about MediaWiki URL configuration, not a version control system.
+- Contained Web File .html (×1): not an answer: This is a garbled phrase about an HTML file, not a version control system.
+- Converting Java content into AJAX (×1): not an answer: This is a page title about web techniques, not a version control system.
+- Create a Java class that is only comparable to itself (×1): not an answer: This is a programming task, not a version control system.
+- Create a PHP unit test case using SimpleTest (×1): not an answer: This is a programming task about testing, not a version control system.
+- Dated (×1): not an answer: This is an ordinary word, not a version control system.
+- Debugging Web Applications with Selenium (×1): not an answer: This is a page title about testing and debugging, not a version control system.
+- Distributed Version Control Systems (×1): not an answer: This is a generic category of tools, not a named instance.
+- Django (×1): not an answer: Django is a Python web framework, not a version control system.
+- Do you know of anyone at UCLA using Drupal right now? (×1): not an answer: This is a question about usage, not a version control system.
+- ENVI 4.6 and 4.6.1 Java problems (×1): not an answer: This is a support-issue title about ENVI, not a version control system.
+- ENVI 4.6 or 4.6.1 Help does not work (×1): not an answer: This is a support-issue title about ENVI, not a version control system.
+- Eclipse (×1): not an answer: Eclipse is an IDE; it has VCS plugins but is not itself a version control system.
+- Find Google Stats about your website (×1): not an answer: This is a page title about web analytics, not a version control system.
+- Find Peak Hours of Your Websites with Google Analytics (×1): not an answer: This is a page title about web analytics, not a version control system.
+- Forcing a page break with CSS (×1): not an answer: This is a page title about CSS, not a version control system.
+- Free/open source information retrieval libraries (×1): not an answer: This is a category of software, not a named version control system.
+- Free/open-source (×1): not an answer: This is a generic description, not a named version control system.
+- GPL-1.0-or-later (×1): not an answer: This is a license identifier, not a version control system.
+- GPL-2.0-or-later (×1): not an answer: This is a license identifier, not a version control system.
+- GPL-3.0-or-later (×1): not an answer: This is a license identifier, not a version control system.
+- Get rid of default annoyances in MySQL Workbench (×1): not an answer: This is a page title about MySQL Workbench settings, not a version control system.
+- Git and Version Control 7 Pages Subversion (×1): not an answer: This is page-title text that mentions Subversion but is not a single named version control system.
+- Git web interfaces (×1): not an answer: This describes a category of tools (such as gitweb or cgit), not a version control system itself.
+- Google Sitemap Generator (×1): not an answer: This is a sitemap tool, not a version control system.
+- HP UX (×1): not an answer: This is an operating system, not a version control system.
+- Handles binary files efficiently as well (×1): not an answer: This is descriptive page text, not a named system.
+- Has anyone tried CouchDB? (×1): not an answer: This is a question, and CouchDB is a database, not a version control system.
+- How can I get standard cross browser font-sizes? (×1): not an answer: This is a web development question, not a named system.
+- How can I search/replace strings in MySQL? (×1): not an answer: This is a database question, not a named system.
+- How can I undo changes in Plone? (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How can a rotating banner image be done in Plone? (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How do I change the header image in Plone? (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How do I easily install the software for a LAMP server (×1): not an answer: This is a question about server setup, not a named version control system.
+- How do I find what Perl modules are installed on my system? (×1): not an answer: This is a question about Perl, not a version control system.
+- How do I force an image to reload on a web page? (×1): not an answer: This is a web development question, not a named system.
+- How do I identify the stylesheets in Plone? (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How do I make dynamic dropdown/pullup menus in Plone? (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How do I remove the icons in Plone? (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How do I use cURL in PHP on Windows? (×1): not an answer: This is a programming question, not a version control system.
+- How do you enable short names in Plone? (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How to Easily Recognize Web Colors from RGB Codes (×1): not an answer: This is a web design how-to title, not a version control system.
+- How to add new slots in Plone (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How to create a Python class from a SOAP WSDL (×1): not an answer: This is a programming how-to question, not a version control system.
+- How to find broken links in your web site (×1): not an answer: This is a web maintenance question, not a version control system.
+- How to get rid of icons in Plone (×1): not an answer: This is a question about the Plone CMS, not a version control system.
+- How to get rounded corners on web pages (×1): not an answer: This is a web design question, not a version control system.
+- How to make a Favicon.ico (×1): not an answer: Page title about icon files, not a version control system.
+- How to prevent "hotlinking" of your images on a web site (×1): not an answer: Web how-to text, not a version control system.
+- How to provide your own customized WAYF page (×1): not an answer: Page text about WAYF login pages, not a version control system.
+- IAMUCLA Shibboleth Set-Up Guides (×1): not an answer: Documentation page title, not a version control system.
+- IBM i (×1): not an answer: IBM operating system, not a version control system.
+- IT (×1): not an answer: Generic abbreviation, not a version control system.
+- Importing and exporting a Plone site (×1): not an answer: Plone CMS how-to text, not a version control system.
+- Importing existing HTML content into Plone (×1): not an answer: Plone CMS how-to text, not a version control system.
+- In-Common SSL Cert Installation on Apache 2.2 (×1): not an answer: Web server setup page text, not a version control system.
+- Including sites in main UCLA search engine (×1): not an answer: Page text about search indexing, not a version control system.
+- Installing Plone v3.2 on Mac OS X 10.5 (×1): not an answer: Installation guide text, not a version control system.
+- Installing Subversion on Windows (×1): not an answer: Installation page title; it is page text, not a bare name.
+- Introduction to XML in Flash (×1): not an answer: Tutorial title, not a version control system.
+- Is it possible to set up a survey using Shibboleth logins? (×1): not an answer: Question text, not a version control system.
+- JSR223 Scripting Pages in Java Web Applications (×1): not an answer: Documentation page title, not a version control system.
+- Jamison (×1): **to the Inbox** (judge unsure) as Jamison (heisenbug): Unrecognised name; not known as a version control system, so it goes to review.
+- Java (×1): not an answer: Programming language and platform, not a version control system.
+- JavaScript 6 Pages Javascript (×1): not an answer: Page text about JavaScript, not a version control system.
+- Lucene (×1): not an answer: Search library, not a version control system.
+- Lucene 6 Pages Lucene spans (×1): not an answer: Page text about Lucene, not a version control system.
+- Lucene term documents and term positions (×1): not an answer: Page text about Lucene indexing, not a version control system.
+- Many microsoft developers already have access to it (×1): not an answer: Sentence fragment, not a version control system.
+- Mercurial official website (×1): not an answer: Website title; it is page text, not a bare name, though it refers to Mercurial.
+- Microsoft Test Lab Guides (×1): not an answer: Documentation title, not a version control system.
+- Microsoft VHD Test Drive Program (×1): not an answer: Program name for virtual disk trials, not a version control system.
+- Migrate to a virtual Linux environment with Clonezilla (×1): not an answer: A disk-imaging and migration procedure, not a version control system.
+- More features than SourceSafe (×1): not an answer: A comparison phrase, not a named version control system.
+- Next Installing Subversion on Windows (×1): not an answer: A page or article title, not a named version control system.
+- No good Visual Studio integration yet (×1): not an answer: A complaint sentence, not a named version control system.
+- No support for changesets (×1): not an answer: A feature complaint, not a named version control system.
+- Numeric Validation JavaScript (×1): not an answer: A JavaScript topic, not a version control system.
+- One-stop Ruby on Rails packages (×1): not an answer: A Ruby on Rails packaging phrase, not a version control system.
+- OpenACS (×1): not an answer: A Tcl web application toolkit, not a version control system.
+- Others (×1): not an answer: A generic word, not a named version control system.
+- PHPXref vs PHPDocumentor (×1): not an answer: A comparison of PHP documentation tools, not a version control system.
+- Pablo Gallardo (×1): not an answer: A person's name, not a version control system.
+- Passing command-line arguments into PHP (×1): not an answer: A PHP programming topic, not a version control system.
+- Performance of array_shift and array_pop in PHP (×1): not an answer: A PHP performance topic, not a version control system.
+- Perl 5 (×1): not an answer: A programming language version, not a version control system.
+- Plone (×1): not an answer: A content management system, not a version control system.
+- Plone and Zope Screencasts (×1): not an answer: A screencast series title, not a version control system.
+- Popular Systems and their Pros/Cons (×1): not an answer: A generic article title, not a named version control system.
+- Previous Revision Control (×1): not an answer: A generic phrase, not a named version control system.
+- Programming and Web Development (×1): not an answer: A general subject area, not a version control system.
+- Programming articles to read (×1): not an answer: A generic reading-list phrase, not a version control system.
+- Project Management (×1): not an answer: A general discipline, not a version control system.
+- Proprietary and non-free (×1): not an answer: A license description, not a named version control system.
+- Provisioning and Managing Windows Clients (×1): not an answer: A system administration topic, not a version control system.
+- Pure negation query in lucene (×1): not an answer: A Lucene search query topic, not a version control system.
+- Regular expression use cases (×1): not an answer: A topic about regular expressions, not a version control system.
+- Remove highlighting of search terms in Plone (×1): not an answer: This is a Plone how-to topic, not a version control system.
+- Removing old Java versions (×1): not an answer: This is a task description about Java installations, not a version control system.
+- Restricting Plone portlets to show up only on certain pages (×1): not an answer: This is a Plone configuration topic, not a version control system.
+- Revision Control Systems Compared (×1): not an answer: This is an article title about version control systems, not the name of one.
+- SQL 10 Pages MySQL Resources (×1): not an answer: This is a page title about SQL and MySQL, not a version control system.
+- SSL Certificate and Subject Alternative Names (×1): not an answer: This is a TLS certificate topic, not a version control system.
+- SSL Configuration Generator (×1): not an answer: This is a TLS configuration tool, not a version control system.
+- Sass Variables for UCLA Color Palette (×1): not an answer: This is a Sass styling topic, not a version control system.
+- Scope of environment variables in shells and shell scripts (×1): not an answer: This is a shell concept, not a version control system.
+- Search (×1): not an answer: This is a generic word, not a version control system.
+- Search across multiple Plone instances (×1): not an answer: This is a Plone search topic, not a version control system.
+- Security Testing your Apache Configuration with Nikto (×1): not an answer: This is a security-testing topic, not a version control system.
+- September 29 (×1): not an answer: This is a date, not a version control system.
+- Setting REMOTE_USER Apache variable in scripts (×1): not an answer: This is an Apache scripting topic, not a version control system.
+- Setting up XAMPP for email feature development (×1): not an answer: This is a development environment setup task, not a version control system.
+- Sign up (×1): not an answer: This is website interface text, not a version control system.
+- Simplifying web-based processes with CoScripter (×1): not an answer: CoScripter is a browser automation tool, and this is a phrase about it, not a version control system.
+- Skip to content (×1): not an answer: This is website navigation text, not a version control system.
+- Software Development (×1): not an answer: This is a generic field name, not a version control system.
+- Source Code Repositories as a Service (×1): not an answer: This is a generic phrase describing a category, not a named version control system.
+- Stanford Self-Help Web Design Resources (×1): not an answer: This is a web design resources page title, not a version control system.
+- Steps for Cloning a Repository in SourceTree (×1): not an answer: This is a how-to title, not the name of a version control system, though it mentions SourceTree.
+- Suspendable Requests for LAMP systems? (×1): not an answer: This is a question about web server stacks, not a version control system.
+- The Document Object Model (×1): not an answer: This is a web standard, not a version control system.
+- The advantages of Javascript (×1): not an answer: This is a phrase about a programming language, not a version control system.
+- The importance of "!important" in CSS (×1): not an answer: A CSS language feature, not a version control system.
+- Too simple for many users (×1): not an answer: A phrase, not a version control system.
+- Top Programming Languages (×1): not an answer: A list title, not a version control system.
+- Top Ten Web Design Mistakes of 2005 (×1): not an answer: An article title, not a version control system.
+- Using SSL socket in PHP under Windows (×1): not an answer: A programming question, not a version control system.
+- Vast array of configuration options (×1): not an answer: A descriptive phrase, not a version control system.
+- Version Control Systems Comparison (×1): not an answer: A page title about version control systems, not a named system.
+- Very good IDE integration (×1): not an answer: A phrase, not a version control system.
+- Web Accessibility Resources (×1): not an answer: A page or resource title, not a version control system.
+- Web Developer and Designer Resources (×1): not an answer: A page or resource title, not a version control system.
+- Web Development Standards (×1): not an answer: A topic phrase, not a version control system.
+- Web Services Resources for Programmers (×1): not an answer: A resource title, not a version control system.
+- WebDAV (×1): not an answer: An HTTP extension for remote file authoring, not a versioning system (its versioning extension is DeltaV).
+- What are Favelets / How can I modify my browser on the fly? (×1): not an answer: A question about browser bookmarklets, not a version control system.
+- What are some tips for making solid web forms? (×1): not an answer: A question about web forms, not a version control system.
+- What characters can go into a valid HTTP URL? (×1): not an answer: A question about URL syntax, not a version control system.
+- What is AOL Server and ACS? (×1): not an answer: A question about a web server and its toolkit, not a version control system.
+- What is Ajax web programming? (×1): not an answer: A question about a web technique, not a version control system.
+- What is HTML and how can I learn it? (×1): not an answer: A question about a markup language, not a version control system.
+- What is Identity 2.0 and as a web developer (×1): not an answer: A question about an identity concept, not a version control system.
+- What is code generation? (×1): not an answer: A question about a programming concept, not a version control system.
+- What is mysqlshow good for? (×1): not an answer: A question about a MySQL utility, not a version control system.
+- What is your favorite techie interview question? (×1): not an answer: A conversational question, not a version control system.
+- What kind of test can SimpleTest do? (×1): not an answer: A question about a testing framework, not a version control system.
+- What sort of menus can I make with CSS? (×1): not an answer: A question about CSS menus, not a version control system.
+- What to do when CSS stylesheets refuse to apply (×1): not an answer: A question about CSS, not a named version control system.
+- What's a solid starting point (×1): not an answer: A vague phrase, not a named version control system.
+- What's an easy way to set up a WAMP test environment? (×1): not an answer: A question about a web stack, not a version control system.
+- Where can I find other programmers at UCLA? (×1): not an answer: A question about people, not a version control system.
+- Which Javascript framework should I use? (×1): not an answer: A question about JavaScript frameworks, not a version control system.
+- Who is using Ruby on Rails at UCLA? (×1): not an answer: A question about users, not a version control system.
+- Who uses PostgreSQL at UCLA? (×1): not an answer: A question about users of a database, not a version control system.
+- Why URLs shouldn't change (×1): not an answer: A statement about URL design, not a version control system.
+- Why are Lucene's stored fields so slow to access (×1): not an answer: A question about Lucene performance, not a version control system.
+- Why can't I add a photo using AT Photo in Plone? (×1): not an answer: A support question about Plone, not a version control system.
+- Why distributed version control (×1): not an answer: A concept or question about version control, not a named system.
+- Why is it important to use short names in Plone? (×1): not an answer: A question about Plone naming, not a version control system.
+- Zope/Plone usage statistics (×1): not an answer: Refers to Zope and Plone, which are a web framework and CMS, not version control systems.
+- a:visited property not working in Firefox (×1): not an answer: A CSS and browser issue, not a version control system.
+- branching (×1): not an answer: A version control concept, not a named system.
+- changeset (×1): not an answer: A version control concept, not a named system.
+- character encodings (×1): not an answer: A text encoding concept, not a version control system.
+- citation needed (×1): not an answer: Wikipedia page text, not a version control system.
+- client (×1): not an answer: A generic role term, not a named version control system.
+- conflicts (×1): not an answer: A version control concept, not a named system.
+- csh and single quotes (×1): not an answer: A shell quoting question, not a version control system.
+- diff (×1): not an answer: A file comparison tool, not a version control system.
+- dynamic list (×1): not an answer: A generic data structure term, not a version control system.
+- e2fsprogs (×1): not an answer: Ext2/3/4 filesystem utilities, not a version control system.
+- editing the page (×1): not an answer: Generic action phrase, not a version control system.
+- exclusive lock (×1): not an answer: A file-locking concept, not a named version control system.
+- file systems (×1): not an answer: A general category of storage software, not a version control system.
+- gitorious (×1): **to the Inbox** as Gitorious (race): Gitorious was a git repository hosting and management platform that managed revisions of code held in git repositories.
+- has anyone tried wolfram programming cloud? (×1): not an answer: A question about a cloud service, not a version control system.
+- html entity conversion website (×1): not an answer: A description of a web utility, not a version control system.
+- improve this article (×1): not an answer: Wikipedia page text, not a version control system.
+- integrated development environment (×1): not an answer: A generic category of developer tool, not a named version control system.
+- interleaved deltas (×1): not an answer: A storage technique used by SCCS, not the name of a version control system.
+- jQuery and JavaScript Coding (×1): not an answer: A web programming topic, not a version control system.
+- merge changes (×1): not an answer: A version control operation, not a named system.
+- merging (×1): not an answer: A version control operation, not a named system.
+- needs update (×1): not an answer: A status message from version control clients, not a named system.
+- protocols (×1): not an answer: A generic category of communication rules, not a version control system.
+- pseudorandom (×1): not an answer: A property of random number generators, not a version control system.
+- quality standards (×1): not an answer: A generic concept, not a version control system.
+- reliable sources (×1): not an answer: Wikipedia page text, not a version control system.
+- revision control (×1): not an answer: A generic term for the practice, not a named software system.
+- shell scripts (×1): not an answer: A type of program file, not a version control system.
+- shrinking text (×1): not an answer: A text-display effect, not a version control system.
+- software change and configuration management (×1): not an answer: A generic discipline description, not a named version control system.
+- software configuration management (×1): not an answer: A generic discipline, not a named version control system.
+- software systems (×1): not an answer: A generic category, not a version control system.
+- source code (×1): not an answer: A generic term for program text, not a version control system.
+- source code repository (×1): not an answer: A generic term for a storage location, not a named version control system.
+- source control (×1): not an answer: A generic term for the practice, not a named software system.
+- synchronization of changes (×1): not an answer: A generic description of what version control does, not a named software system.
+- this post (×1): not an answer: Page text, not a named version control system.
+- version control (×1): not an answer: The general practice or category itself, not a named instance of a system.
+- web scraping tools (×1): not an answer: A category of software for extracting web data, not a version control system.

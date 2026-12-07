@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_random_number_generators",
+   "why": "Wikipedia's 'List of' page: a table of named PRNGs (LCG, Mersenne Twister, Xorshift, xoroshiro, PCG, WELL, KISS, etc.) with their inventors and years, plus sections on cryptographic PRNGs (ChaCha, ISAAC, Blum Blum Shub, CTR_DRBG\u2026)"
+  },
+  {
+   "url": "https://www.gnu.org/software/gsl/doc/html/rng.html",
+   "why": "GSL reference manual: lists every gsl_rng generator (mt19937, ranlxs/ranlxd, ranlux, cmrg, mrg, taus/taus2, gfsr4, plus Unix and historical generators such as rand, random_bsd, randu, minstd, r250, tt800, knuthran\u2026)"
+  },
+  {
+   "url": "https://sources.debian.org/data/non-free/g/gsl-ref-html/1.16-1/Random-number-generator-algorithms.html",
+   "why": "Single-page 'Random number generator algorithms' section of the GSL 1.16 manual, which may be easier to parse"
+  },
+  {
+   "url": "https://mirror.its.dal.ca/freebsd/ports/distfiles/testu01.pdf",
+   "why": "TestU01 paper/guide by L'Ecuyer and Simard: Section 7 has a table of many named generators from the literature and from common software, with test results"
+  },
+  {
+   "url": "https://www.wikiwand.com/en/List_of_random_number_generators",
+   "why": "Wikiwand mirror of the Wikipedia list, to use if the main page is hard to parse"
+  }
+ ]
+}

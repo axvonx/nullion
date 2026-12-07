@@ -1,0 +1,255 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## refactoring · Name a refactoring
+- 25% Faster · ×1
+- About · ×1
+- Accepting Bugs · ×1
+- Actions · ×1
+- Activity · ×1
+- Adapter · ×1
+- Agile · ×1
+- Anzeneering · ×1
+- Architecture · ×1
+- Assessment · ×1
+- BGG · ×1
+- Bargain Hunting · ×1
+- Be Quick · ×1
+- Bloaters · ×1
+- Blog · ×1
+- Bluesky · ×1
+- Books · ×1
+- Branches · ×1
+- Bridge · ×1
+- Bug · ×1
+- Builder · ×1
+- C# · ×1
+- C++ · ×1
+- Canvases · ×1
+- Careers · ×1
+- Case Studies · ×1
+- Catalog · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Cheat Sheets · ×1
+- Coaching · ×1
+- Code · ×1
+- Code Katas · ×1
+- Code Smells · ×1
+- Collaboration · ×1
+- Command · ×1
+- Commands · ×1
+- Comments · ×1
+- Community · ×1
+- Company · ×1
+- Compose Method · ×1
+- Composite · ×1
+- Contact · ×1
+- Content · ×1
+- Couplers · ×1
+- DSL · ×1
+- Data · ×1
+- Decorator · ×1
+- Delivery · ×1
+- Disclosures · ×1
+- Discord · ×1
+- Discussions · ×1
+- Dispensables · ×1
+- Docs · ×1
+- Documentation · ×1
+- Drive Out Fear · ×1
+- Engineering · ×1
+- English · ×1
+- Enterprises · ×1
+- Español · ×1
+- Evolution · ×1
+- Extract Adapter · ×1
+- Facade · ×1
+- Fast · ×1
+- Fast Feedback · ×1
+- Flyweight · ×1
+- Fork 1 · ×1
+- Fragments · ×1
+- Français · ×1
+- Go · ×1
+- Government · ×1
+- Healthcare · ×1
+- Home · ×1
+- How to Survive · ×1
+- IL Academy · ×1
+- IL Bootcamp · ×1
+- Insights · ×1
+- Integrations · ×1
+- Isolate-Improve-Inline · ×1
+- It's On Us · ×1
+- Iterator · ×1
+- Java · ×1
+- Know Better · ×1
+- Leadership · ×1
+- Legacy Code · ×1
+- LinkedIn · ×1
+- Live Events · ×1
+- Login · ×1
+- Lump · ×1
+- Manufacturing · ×1
+- Mastodon · ×1
+- Mediator · ×1
+- MeetUps · ×1
+- Memento · ×1
+- Microservices · ×1
+- Microtesting · ×1
+- Modern Agile · ×1
+- Muscling It · ×1
+- Name · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Observer · ×1
+- One Defect · ×1
+- Overview · ×1
+- PHP · ×1
+- PairDraw · ×1
+- Partners · ×1
+- Patterns & XP · ×1
+- Patterns Poker · ×1
+- People · ×1
+- Photography · ×1
+- Podcasts · ×1
+- Polski · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Product · ×1
+- Projects · ×1
+- Prototype · ×1
+- Proxy · ×1
+- Psych Safety · ×1
+- Python · ×1
+- README · ×1
+- README.md · ×1
+- RSS · ×1
+- Radar · ×1
+- Readme · ×1
+- Redefining Done · ×1
+- Refactoring · ×1
+- Refactoring.Guru · ×1
+- Refactorings · ×1
+- Reload · ×1
+- Ruby · ×1
+- Rust · ×1
+- Safe Releases · ×1
+- Save Your Game · ×1
+- Scatter-Gather · ×1
+- Security · ×1
+- Sessions · ×1
+- Shifting Gears · ×1
+- Sign up · ×1
+- Singleton · ×1
+- Small Things · ×1
+- Songs · ×1
+- SprintMojis · ×1
+- Star 7 · ×1
+- Startups · ×1
+- State · ×1
+- Status · ×1
+- Stories · ×1
+- Story Points · ×1
+- Strategy · ×1
+- Suddenly · ×1
+- Swift · ×1
+- TDD · ×1
+- Tags · ×1
+- Tech Safety · ×1
+- Technical · ×1
+- Terms · ×1
+- Test Objects · ×1
+- Testing · ×1
+- Thoughtworks · ×1
+- Training · ×1
+- TypeScript · ×1
+- Value Squares · ×1
+- Videos · ×1
+- Visitor · ×1
+- Waste Snake · ×1
+- We Want A Doing · ×1
+- XP War · ×1
+- a brief description of the motivation for the refactoring · ×1
+- a template repository · ×1
+- catalog · ×1
+- change-function-declaration @ 2631aca · ×1
+- change-reference-to-value @ b055464 · ×1
+- change-value-to-reference @ 2d2e3b3 · ×1
+- collapse-hierarchy @ f05e251 · ×1
+- combine-functions-into-class @ b442769 · ×1
+- combine-functions-into-transform @ 4dbd0eb · ×1
+- commands · ×1
+- consolidate-conditional-expression @ ac441bf · ×1
+- decompose-conditional @ c242a72 · ×1
+- developed · ×1
+- eCoaching · ×1
+- eLearning · ×1
+- eXPlanations · ×1
+- eXPosures · ×1
+- encapsulate-collection @ 9d533e6 · ×1
+- encapsulate-record @ da7b382 · ×1
+- encapsulate-variable @ 8c1caa9 · ×1
+- extract-class @ 0a7cd83 · ×1
+- extract-function @ 1cba8dd · ×1
+- extract-superclass @ 41a1d4f · ×1
+- extract-variable @ efc7c88 · ×1
+- git submodules · ×1
+- github · ×1
+- gitmodules · ×1
+- here · ×1
+- hide-delegate @ 49815cf · ×1
+- inline-class @ 922a24e · ×1
+- inline-function @ 04608ed · ×1
+- inline-variable @ 4e0f5b9 · ×1
+- introduce-assertion @ 5a74f53 · ×1
+- introduce-parameter-object @ f4450f7 · ×1
+- introduce-special-case @ 9f74abb · ×1
+- javascript · ×1
+- kaiosilveira · ×1
+- martinfowler.com · ×1
+- move-field @ 599fae7 · ×1
+- move-function @ 54cf236 · ×1
+- move-statements-into-callers @ e45f5df · ×1
+- move-statements-into-function @ 66f8bb3 · ×1
+- online catalog · ×1
+- parameterize-function @ f650057 · ×1
+- part of martinfowler.com · ×1
+- preserve-whole-object @ 3349373 · ×1
+- published · ×1
+- pull-up-constructor-body @ 917cd38 · ×1
+- pull-up-field @ 4e155d6 · ×1
+- pull-up-method @ 92c58e2 · ×1
+- push-down-method @ beba10f · ×1
+- refactoring · ×1
+- remove-dead-code @ ef5a6d5 · ×1
+- remove-flag-argument @ 50655e9 · ×1
+- remove-middle-man @ 5333150 · ×1
+- remove-setting-method @ 74d45d9 · ×1
+- remove-subclass @ 0f2bfd9 · ×1
+- rename-field @ 0c607d9 · ×1
+- rename-variable @ 36561b2 · ×1
+- replace-command-with-function @ 7492c61 · ×1
+- replace-conditional-with-polymorphism @ 233280e · ×1
+- replace-constructor-with-factory-function @ a8177a3 · ×1
+- replace-derived-variable-with-query @ 0b8645f · ×1
+- replace-function-with-command @ ebbd2a5 · ×1
+- replace-inline-code-with-function-call @ 497951e · ×1
+- replace-loop-with-pipeline @ f7b93d6 · ×1
+- replace-nested-conditional-with-guard-clauses @ d4e4dd8 · ×1
+- replace-parameter-with-query @ 7a202ac · ×1
+- replace-primitive-with-object @ fa8da2c · ×1
+- replace-query-with-parameter @ 7362d50 · ×1
+- replace-subclass-with-delegate @ 43ad8e7 · ×1
+- replace-superclass-with-delegate @ 676cc0f · ×1
+- replace-temp-with-query @ 3e7e096 · ×1
+- replace-type-code-with-subclasses @ 6cda63c · ×1
+- separate-query-from-modifier @ 30111f0 · ×1
+- slide-statements @ e7592d0 · ×1
+- split-loop @ 64d1f14 · ×1
+- split-phase @ 96773de · ×1
+- split-variable @ 842c72b · ×1
+- substitute-algorithm @ 9d913cb · ×1
+- this link · ×1
+- yEd · ×1
+

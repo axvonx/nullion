@@ -1,0 +1,393 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## approximate-nearest-neighbor-index · Name an approximate nearest neighbor index
+- 1,586 Commits · ×1
+- 10.1016/j.is.2019.02.006 · ×1
+- A Dockerfile named Dockerfile · ×1
+- A Survey on Query Processing in Vector Databases · ×1
+- A set of hyper-parameters in config.yml · ×1
+- A small Python wrapper in module.py · ×1
+- ANN Benchmarks · ×1
+- ANN Benchmarks [ Paper ] · ×1
+- About · ×1
+- Accelerating vector search on the GPU with RAPIDS RAFT · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Additive quantizers · ×1
+- Alexander Faithfull · ×1
+- All Features · ×1
+- Approximate Nearest Neighbor Search in Recommender Systems · ×1
+- Approximate Nearest Neighbor Search with Window Filters · ×1
+- Aquila DB · ×1
+- ArcadeDB · ×1
+- Artifacts · ×1
+- Ascent Similarity Caching With Approximate Indexes · ×1
+- At query time · ×1
+- Autofaiss · ×1
+- Awesome Papers on Learning to Hash · ×1
+- Awesome Vector Search Engine · ×1
+- BK-tree · ×1
+- Basic indexes · ×1
+- Beginner Guide · ×1
+- Billion-scale ANNS Benchmarks · ×1
+- Billion-scale ANNS Benchmarks 2021 Result · ×1
+- Billion-scale similarity search with GPUs · ×1
+- Binary Embedding-based Retrieval at Tencent · ×1
+- Binary Indexes · ×1
+- Binary LSH codes · ×1
+- Binary code based hash embedding for web-scale applications · ×1
+- Binary indexes · ×1
+- Blog · ×1
+- Branches · ×1
+- Bregman divergence · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CC0-1.0 license · ×1
+- COCO-I2I · ×1
+- COCO-T2I · ×1
+- CPU Faiss + Intel SVS · ×1
+- Case studies · ×1
+- Cell-probe methods · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Chemical similarity · ×1
+- Choosing the best model for semantic search · ×1
+- Class Notes · ×1
+- Clone the repo · ×1
+- Cluster analysis · ×1
+- Cluster with Auctions for Vector Search · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Collaborative filtering · ×1
+- Common Pitfalls To Avoid When Using Vector Databases · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparing GPU vs CPU · ×1
+- Comparison with LSH · ×1
+- Composite indexes · ×1
+- Computational geometry · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Cracking Vector Search Indexes · ×1
+- Cryptanalysis · ×1
+- Curse of dimensionality · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Data compression · ×1
+- DataStax Astra Vector · ×1
+- Databases · ×1
+- Datasketch · ×1
+- Deep Learning for Search · ×1
+- Denser Retriever · ×1
+- Descartes · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Dimension reduction · ×1
+- Discussions · ×1
+- Disk-Resident Vector Similarity Search · ×1
+- Do not share my personal information · ×1
+- Do proper train/test set of index data and query points · ×1
+- Do we really need a specialized vector database? · ×1
+- Docs · ×1
+- Documentation · ×1
+- DolphinnPy · ×1
+- Efficient Multi-vector Dense Retrieval with Bit Vectors · ×1
+- Elasticsearch · ×1
+- Elastiknn · ×1
+- Enterprises · ×1
+- Erik Bernhardsson · ×1
+- Euclidean distance · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Exact Search for L2 · ×1
+- Explore Trending repos · ×1
+- Faiss building blocks · ×1
+- Faiss code structure · ×1
+- Faiss indexes · ×1
+- Faiss on the GPU · ×1
+- Fashion-MNIST · ×1
+- Fast Search on Binary Codes by Weighted Hamming Distance · ×1
+- Faster search · ×1
+- Financial services · ×1
+- Flat indexes · ×1
+- Fork 136 · ×1
+- Fork 51 · ×1
+- Fork 911 · ×1
+- Foundations of Multidimensional and Metric Data Structures · ×1
+- Foundations of Vector Retrieval · ×1
+- Fourier analysis · ×1
+- From Vespa · ×1
+- GPU Faiss + NVIDIA cuVS · ×1
+- GPU Faiss with cuVS · ×1
+- GPU k means example · ×1
+- GPU overview · ×1
+- GPU versus CPU · ×1
+- Getting Started With Vector Databases · ×1
+- Getting started · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go Version · ×1
+- Google Vector Search · ×1
+- Government · ×1
+- Graph based nearest neighbor search · ×1
+- Graph-based Approximate NN Search · ×1
+- Haystack · ×1
+- Healthcare · ×1
+- Home · ×1
+- Homepage · ×1
+- How to choose your vector database in 2023? · ×1
+- IVFADC · ×1
+- IVFADC+R · ×1
+- Image Retrieval in the Wild · ×1
+- Implementation notes · ×1
+- Index IO · ×1
+- IndexHNSW variants · ×1
+- Indexing 1G vectors · ×1
+- Indexing 1M vectors · ×1
+- Indexing 1T vectors · ×1
+- Insights · ×1
+- Installing Faiss · ×1
+- Instance-based learning · ×1
+- Integrations · ×1
+- IntelLabs's Vector Search Datasets · ×1
+- Internet marketing · ×1
+- Intrinsic dimension · ×1
+- Introduction to Information Retrieval · ×1
+- Is instance search a solved problem? [ Slides · ×1
+- Issues 2 · ×1
+- Issues 254 · ×1
+- Issues 5 · ×1
+- Issues 94 · ×1
+- Julia Code · ×1
+- Julia Training/Inference · ×1
+- Jump to bottom · ×1
+- K-means clustering · ×1
+- Knowhere · ×1
+- K‐means clustering · ×1
+- Large-Scale Approximate k-NN Graph Construction on GPU · ×1
+- Learning Discrete Document Representations in Web Search · ×1
+- Linear least squares · ×1
+- LlamaIndex · ×1
+- Low level benchmarks · ×1
+- Lower memory footprint · ×1
+- MIT license · ×1
+- Manage cookies · ×1
+- Manhattan distance · ×1
+- Manufacturing · ×1
+- Martin Aumüller · ×1
+- Matlab code · ×1
+- Meilisearch · ×1
+- Method · ×1
+- MinHash · ×1
+- MongoDB Atlas Vector Search · ×1
+- Mount · ×1
+- MovieLens-10M · ×1
+- Multiscale quantization for fast similarity search · ×1
+- MyScale Vector Database Benchmark 🚀 · ×1
+- MyScale's Vector Database Benchmark · ×1
+- MyScaleDB · ×1
+- NearestNeighbors.jl · ×1
+- Neighbor joining · ×1
+- Netanyahu · ×1
+- NeurIPS'21 Competition track · ×1
+- Neural Search In Action · ×1
+- Nonprofits · ×1
+- Notebook · ×1
+- Notifications · ×1
+- OasysDB [ Notebook ] · ×1
+- OneSparse · ×1
+- OpenSearch · ×1
+- OpenSearch KNN · ×1
+- OpenSearch's AlibabaCloud · ×1
+- PGVectorScale · ×1
+- POLICY.md · ×1
+- Partners · ×1
+- Pattern recognition · ×1
+- PilotANN · ×1
+- Pinecone · ×1
+- Plagiarism detection · ×1
+- Please reload this page · ×1
+- Practical near neighbor search via group testing · ×1
+- Pre and post processing · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Product quantizer · ×1
+- Projective Clustering Product Quantization · ×1
+- Projects · ×1
+- Pull requests 169 · ×1
+- Pull requests 25 · ×1
+- Pull requests 27 · ×1
+- Pull requests 37 · ×1
+- PyNNDescent · ×1
+- Python C code snippets · ×1
+- Python code · ×1
+- Python/C++ Inference · ×1
+- Qdrant Video tutorial · ×1
+- Qdrant's Vector Database Benchmarks · ×1
+- QdrantCloud · ×1
+- R* tree · ×1
+- R-tree · ×1
+- README.md · ×1
+- RPForest · ×1
+- Recommendation systems · ×1
+- RediSearch · ×1
+- RediSearch pg_embedding · ×1
+- Redis Cloud · ×1
+- Related projects · ×1
+- Reload · ×1
+- Report repository · ×1
+- Residual Quantization with Implicit Neural Codebooks · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Results of the Big ANN · ×1
+- Retrieval Augmented Generation and Vespa [ Slides ] · ×1
+- Rivestack · ×1
+- Robotic · ×1
+- Robotic sensing [ 6 ] · ×1
+- Run pip install -r requirements.txt · ×1
+- Running on GPUs · ×1
+- Rust Version · ×1
+- SISAP Indexing Challenge · ×1
+- SISAP Indexing Challenge 2023 Competition · ×1
+- Samet · ×1
+- Sample · ×1
+- Scalable Nearest Neighbor Search with Compact Codes · ×1
+- Scalar quantizer · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Show 42 more pages… · ×1
+- Sign up · ×1
+- Silverman · ×1
+- Similarity learning · ×1
+- Similarity scores · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 1.6k · ×1
+- Star 363 · ×1
+- Star 5.8k · ×1
+- Startups · ×1
+- Statistical distance · ×1
+- Status · ×1
+- Summary of methods · ×1
+- SuperDuperDB · ×1
+- Supplement · ×1
+- Support Customer support · ×1
+- Supported encodings · ×1
+- Supported operations · ×1
+- TOROS N2 · ×1
+- Taking two Birds with one k-NN Cache · ×1
+- Terms · ×1
+- The index factory · ×1
+- Training · ×1
+- Trending repos · ×1
+- Troubleshooting · ×1
+- Trust Center · ×1
+- Typesense · ×1
+- Typesense's Cloud · ×1
+- Unsupervised Online Hashing with Multi-Bit Quantization · ×1
+- Vector DB Comparison by VectorHub · ×1
+- Vector DB Feature Matrix · ×1
+- Vector Database Group @ NTU · ×1
+- Vector Database and Spring IA · ×1
+- Vector Databases · ×1
+- Vector Quantization · ×1
+- Vector codec benchmarks · ×1
+- Vector codecs · ×1
+- Vector database is not a separate database category · ×1
+- Vector databases · ×1
+- Vector search with small radiuses · ×1
+- VectorDBBench · ×1
+- VectorDBZ · ×1
+- VectorHub · ×1
+- Vectors encodings · ×1
+- Video Lectures · ×1
+- Video tutorial · ×1
+- View all files · ×1
+- Wavelet · ×1
+- Weaviate · ×1
+- Weaviate [ Beginner Guide ] · ×1
+- What is a Vector Database? · ×1
+- What makes each one different? · ×1
+- Why GitHub · ×1
+- Wiki · ×1
+- Wu · ×1
+- Youtube Playlist · ×1
+- Zilliz Cloud · ×1
+- ann-benchmarks.com · ×1
+- approximate-nearest-neighbor-search · ×1
+- available implementations · ×1
+- awesome-list · ×1
+- awesome-vector-database · ×1
+- awesome-vector-search · ×1
+- behavioral targeting · ×1
+- big-ann-benchmarks · ×1
+- body { padding-top · ×1
+- branch and bound · ×1
+- cardinality · ×1
+- clarify the article · ×1
+- confusing or unclear · ×1
+- contextual advertising · ×1
+- convert_algos.py · ×1
+- create_dataset.py · ×1
+- create_website.py · ×1
+- currentslab · ×1
+- curse of dimensionality · ×1
+- doubling constant · ×1
+- eBay’s Blazingly Fast Billion-Scale Vector Similarity Engine · ×1
+- embedding-similarity · ×1
+- embeddings-similarity · ×1
+- entropy estimation · ×1
+- expansion constant · ×1
+- facebookresearch · ×1
+- fashion-mnist-784-euclidean · ×1
+- gist-960-euclidean · ×1
+- github/ workflows · ×1
+- glove-100-angular · ×1
+- glove-25-angular · ×1
+- has a Dense Vector Search feature as of Solr 9.0 · ×1
+- http://ann-benchmarks.com · ×1
+- http://arxiv.org/abs/2501.17788 · ×1
+- http://github.com/erikbern/ann-benchmarks/ · ×1
+- http://www.mit.edu/~andoni/LSH/ · ×1
+- knn-search · ×1
+- machine-learning · ×1
+- matching · ×1
+- nearest-neighbor-search · ×1
+- nearest-neighbors · ×1
+- nytimes-256-angular · ×1
+- optimization problem · ×1
+- predictive analytics · ×1
+- requirements.txt · ×1
+- run_algorithm.py · ×1
+- search-engine · ×1
+- sift-128-euclidean · ×1
+- sift-256-hamming · ×1
+- similarity-search · ×1
+- space-partitioning · ×1
+- test suite · ×1
+- test_residual_quantizer.py · ×1
+- triangle inequality · ×1
+- vector-search · ×1
+- vector-search-engine · ×1
+- word2bits-800-hamming · ×1
+- ⭐ Awesome Papers on Learning to Hash · ×1
+- ⭐ Faiss Paper · ×1
+- ⭐ Image Retrieval in the Wild · ×1
+- ⭐ 🥇 Vector DB Feature Matrix · ×1
+

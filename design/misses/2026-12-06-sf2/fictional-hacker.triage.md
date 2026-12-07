@@ -1,0 +1,442 @@
+# Missed-guess triage: fictional-hacker.md (2026-12-06)
+
+## fictional-hacker · Name a fictional hacker or programmer
+
+- A Certain Magical Index (×1): not an answer: This is an anime and light novel title, not a hacker character.
+- Abby Sciuto (×1): not an answer: She is a forensic scientist in NCIS, not defined by hacking or programming.
+- Ace Ventura (×1): not an answer: He is a pet detective, not a hacker or programmer.
+- Actors & Actresses (×1): not an answer: This is a category, not a fictional character.
+- Adam Mitchell (×1): not an answer: No well-known fictional hacker by this name is identifiable, so I'm unsure.
+- Aelita Schaeffer (×1): not an answer: She is a Code Lyoko heroine whose defining traits are not hacking or programming, and she is closer to a digital being.
+- Agent Toby Lee Shavers (×1): not an answer: No known fictional hacker by this name can be identified, so I'm unsure.
+- Agents of S.H.I.E.L.D (×1): not an answer: This is a TV show title, not a character.
+- Akira Shirase (×1): not an answer: No known fictional hacker by this name can be identified, so I'm unsure.
+- Alec Sadler (×1): not an answer: He is a geneticist and scientist in Dark Angel, not defined by hacking or programming.
+- Alex Trusk (×1): not an answer: No known fictional hacker by this name can be identified, so I'm unsure.
+- Alias (×1): not an answer: This is a TV show title, not a character.
+- Amadeus Cho (×1): not an answer: He is a Marvel all-round genius, which the prompt excludes, rather than a hacker defined by hacking.
+- Anarky (×1): not an answer: He is a DC anarchist vigilante whose defining traits are ideological rather than hacking or programming.
+- Angela Montenegro (×1): not an answer: No known fictional hacker by this name can be identified, so I'm unsure.
+- Animals (×1): not an answer: This is a category, not a fictional character.
+- Aoi (×1): not an answer: This is too ambiguous to identify a specific fictional hacker, so I'm unsure.
+- Apex Legends (×1): not an answer: This is a video game title, not a character.
+- Apoc (×1): not an answer: He is a Matrix crew member whose defining role is not hacking or programming.
+- April O'Neil (×1): not an answer: She is a reporter in the Teenage Mutant Ninja Turtles franchise, not a hacker.
+- Arrow (×1): not an answer: This is a TV show title, not a character.
+- Art & Design (×1): not an answer: This is a category, not a fictional character.
+- Artemis Fowl II (×1): not an answer: He is a criminal mastermind whose skills span many areas, so he reads as an all-round genius rather than a hacker.
+- Artificial Kidz (×1): not an answer: This is a band name, not a fictional character.
+- Assassin's Creed (×1): not an answer: This is a video game franchise, not a character.
+- Assassin's Creed II (×1): not an answer: It is a video game title, not a character.
+- Auggie Anderson (×1): not an answer: Not confidently identifiable as a fictional hacker or programmer.
+- Authors (×1): not an answer: A generic group, not a named character.
+- Axel Torvalds (×1): not an answer: A joke on the real person Linus Torvalds, not a fictional character.
+- Bait (×1): not an answer: Not a named character or hacker.
+- Barbara Gordon/Oracle (×1): **to the Inbox** as Barbara Gordon (Oracle) (leak): As Oracle in DC Comics, her hacking and information network define her.
+- Barry Allen (×1): not an answer: The Flash is a forensic scientist, not defined by hacking or programming.
+- Batgirl (×1): not an answer: A title or role shared by several characters, not one named hacker.
+- Batman (×1): not an answer: A detective and all-round genius, not defined by hacking or programming.
+- Batman -related comics (×1): not an answer: A category of comics, not a character.
+- Batman Beyond (×1): not an answer: A TV show title, not a character.
+- Batman Family (×1): not an answer: A group of characters, not a single named hacker.
+- Beauty (×1): not an answer: Not a named character or hacker.
+- Bentley (×1): not an answer: Bentley from Sly Cooper is defined by planning and gadgets more than hacking, and the name alone is ambiguous.
+- Bentley Raccoon (×1): not an answer: Bentley is a turtle in Sly Cooper, not a raccoon, and is not defined by hacking.
+- Bilbo (×1): not an answer: A hobbit burglar, not a hacker or programmer.
+- Billy Cranston (×1): not an answer: The Blue Ranger is a genius, but not defined by hacking or programming.
+- Birds of Prey (×1): not an answer: A team or comic title, not a single character.
+- Bishop (×1): not an answer: X-Men's Bishop is not defined by hacking, and the Aliens Bishop is a robot.
+- Bitwise (×1): not an answer: Not a recognised fictional hacker.
+- Black Lotus (×1): not an answer: Not confidently identifiable as a fictional hacker.
+- Blake's 7 (×1): not an answer: A TV show title, not a character.
+- Blue Box (×1): not an answer: Not a named character or hacker.
+- Bob the Dog (×1): not an answer: Not a named hacker or programmer.
+- Bobby (×1): not an answer: Too generic to identify a specific fictional hacker.
+- Bones (×1): not an answer: Bones is a forensic anthropologist TV character, not defined by hacking or programming.
+- Books (×1): not an answer: Not a character at all.
+- Boris Grishenko (×1): **to the Inbox** as Boris Grishenko (leak): Boris Grishenko is the Russian computer programmer and hacker in GoldenEye (1995).
+- Breaking In (×1): not an answer: A TV series title, not a character.
+- Bret Harrison (×1): not an answer: A real actor, not a fictional character.
+- Brian Spencer (×1): not an answer: Not a fictional hacker or programmer I can identify.
+- Bristol (×1): not an answer: A city, not a character.
+- Brody Nelson (×1): not an answer: Not a fictional hacker or programmer I can identify.
+- Bronya Zaychik (×1): not an answer: A Honkai Impact character defined by her engineering and leadership, not hacking.
+- Bruce Wayne (×1): not an answer: Defined by wealth and vigilantism, not hacking or programming.
+- Bryce Larkin (×1): not an answer: A CIA agent in Alias, not defined by hacking.
+- Bryce Lynch (×1): not an answer: Not a fictional hacker or programmer I can identify.
+- Burns Flipper (×1): not an answer: Not a fictional hacker or programmer I can identify.
+- Cadel English (×1): not an answer: Not a fictional hacker or programmer I can identify.
+- Catherine Jinks (×1): not an answer: A real author, not a fictional character.
+- Charlie (×1): not an answer: Too ambiguous to identify a specific fictional hacker.
+- Charlie Bradbury (×1): **to the Inbox** as Charlie Bradbury (heisenbug): Charlie Bradbury is the hacker and computer whiz in the TV series Supernatural.
+- Chihiro Fujisaki (×1): not an answer: Not a fictional hacker or programmer I can confidently identify.
+- Chisame Hasegawa (×1): not an answer: Not a fictional hacker or programmer I can identify.
+- Chloe Price (×1): not an answer: Defined by her rebellion and photography in Life is Strange, not hacking.
+- Christopher Pelant (×1): not an answer: Not a fictional hacker or programmer I can confidently identify.
+- Chuck (×1): not an answer: Too ambiguous, and Chuck Bartowski is defined by the Intersect rather than hacking.
+- Cindy "Mac" Mackenzie (×1): not an answer: Not a fictional hacker or programmer I can confidently identify.
+- Cisco (×1): not an answer: Too ambiguous, and the likely referent Cisco Ramon is defined by gadgets rather than hacking.
+- Cisco Ramon (×1): not an answer: The Flash's tech engineer is defined by gadget-building rather than hacking or programming.
+- Citizen Z (×1): not an answer: No known fictional hacker or programmer by this name.
+- Clara Lille (×1): not an answer: Not a known fictional hacker or programmer; unsure.
+- Clara Oswald (×1): not an answer: Doctor Who companion, not defined by hacking or programming.
+- Code Lyoko (×1): not an answer: A show, not a character.
+- Coel (×1): not an answer: No known fictional hacker or programmer by this name.
+- Colin Mason (×1): not an answer: No known fictional hacker or programmer by this name.
+- Colonel Stuart (×1): not an answer: No known fictional hacker or programmer by this name.
+- Comic Book Guy (×1): not an answer: Simpsons character, not defined by hacking or programming.
+- Comic Book Series (×1): not an answer: Not a character.
+- Command & Conquer (×1): not an answer: A game series, not a character.
+- Contact (×1): not an answer: A film, not a character.
+- Cory Doctorow (×1): not an answer: A real person, not a fictional character.
+- Cosmo (×1): not an answer: No known fictional hacker or programmer defined by coding.
+- Covert Affairs (×1): not an answer: A TV show, not a character.
+- Cowboy (×1): not an answer: Generic term, not a hacker or programmer character.
+- Cowboy Bebop (×1): not an answer: An anime, not a character.
+- Crake (×1): not an answer: Defined as a bioengineer rather than by hacking or programming.
+- Criminal Minds (×1): not an answer: A TV show, not a character.
+- Crypto (×1): not an answer: A concept, not a character.
+- Cult of the Dead Cow (×1): not an answer: A real hacker group, not a fictional character.
+- Cyberpunk 2020 (×1): not an answer: A game, not a character.
+- Cyberpunk 2077 (×1): not an answer: A game, not a character.
+- Cyberwarfare (×1): not an answer: A concept, not a character.
+- Cyborg (×1): not an answer: A cyborg/robot-type character, not a hacker or programmer.
+- Cypher (×1): **to the Inbox** as Cypher (leak): The Matrix crew hacker character, a fairly rare answer for this prompt.
+- Cyrus Grissom (×1): not an answer: Real NASA astronaut, not a fictional character.
+- DC Comics (×1): not an answer: A publisher, not a character.
+- Da5id Meier (×1): not an answer: Misspelling of a real game designer, not a fictional character.
+- Daisy "Skye" Johnson (×1): the model's name 'Daisy Johnson' is already in the bank: Marvel's Skye in Agents of S.H.I.E.L.D. is a hacker whose early story is built around her hacking.
+- Damian Wayne (×1): not an answer: Batman's son, defined by combat rather than hacking or programming.
+- Damien Brenks (×1): not an answer: Not a recognised fictional hacker.
+- Daniel Krumitz (×1): not an answer: Not a recognised fictional hacker.
+- Dark Angel (×1): not an answer: The TV show's lead, Max Guevara, is defined by genetic enhancement rather than hacking.
+- Dark0 (×1): not an answer: Not a recognised fictional hacker.
+- Darryl Roskow (×1): not an answer: Not a recognised fictional hacker.
+- Date Added (×1): not an answer: Not a name, and not a character.
+- David Levinson (×1): not an answer: Independence Day's computer expert is not defined by hacking or programming, and the match is uncertain.
+- DedSec (×1): not an answer: A hacktivist group from Watch Dogs, not a person.
+- Delford Wade (×1): not an answer: Not a recognised fictional hacker.
+- Demonseed Elite (×1): not an answer: Not a recognised fictional hacker.
+- Dexter Witer (×1): not an answer: Not a recognised fictional hacker.
+- Die Hard (×1): not an answer: A film title, not a character.
+- Doctor Who (×1): not an answer: A time-travelling alien, not a hacker or programmer.
+- Dozer (×1): not an answer: A Matrix crew member defined as a pilot, not a hacker.
+- Dr. Hal Emmerich (×1): **to the Inbox** as Hal Emmerich (leak): Metal Gear Solid's Otacon is a software engineer and computer specialist whose defining role is technical support and hacking.
+- Drawing Blood (×1): not an answer: Not a recognised fictional hacker.
+- Ducky Epstein (×1): not an answer: Not a recognised fictional hacker.
+- Duke Thomas (×1): not an answer: A DC hero not defined by hacking or programming.
+- Earth (×1): not an answer: A planet, not a character.
+- Eden of the East (×1): not an answer: An anime title, not a character.
+- Edward Lyle (×1): not an answer: Not a recognised fictional hacker or programmer I can verify.
+- Elektra (×1): not an answer: Elektra characters are not defined by hacking or programming.
+- Emmanuel Goldstein (×1): not an answer: Goldstein is a dissident in Orwell's Nineteen Eighty-Four, not a hacker, and the 2600 editor is a real person.
+- Enemy of the State (×1): not an answer: A film title, not a character.
+- Enki (×1): not an answer: Enki is a mythological deity, not a fictional hacker or programmer I can verify.
+- Erwin Emery (×1): not an answer: Not a recognised fictional hacker or programmer I can verify.
+- Eugene Belford (×1): not an answer: Not a recognised fictional hacker or programmer I can verify.
+- Eureka (×1): not an answer: A word or series title, not a hacker or programmer character.
+- Explore (×1): not an answer: A verb, not a character.
+- F8th (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Fictional Characters (×1): not an answer: A category, not a named character.
+- Fictional hackers (×1): not an answer: A category, not a named character.
+- Fictional programmers (×1): not an answer: A category, not a named character.
+- Fictional technopaths (×1): not an answer: A category, not a named character.
+- Frank Pritchard (×1): not an answer: Not a recognised fictional hacker or programmer I can verify.
+- Freddie (×1): not an answer: Too generic to identify a specific fictional hacker or programmer.
+- Fsociety (×1): not an answer: The hacktivist group in Mr. Robot is a group, not an individual character.
+- Furious 7 (×1): not an answer: A film title, not a character.
+- Games (×1): not an answer: A generic word, not a character.
+- General Hospital (×1): not an answer: A soap opera title, not a character.
+- Ghost (×1): not an answer: Too generic to identify a specific fictional hacker or programmer.
+- Ghost Rider 2099 (×1): not an answer: A Marvel superhero, not defined by hacking or programming.
+- Ghost in the Machine (×1): not an answer: A phrase and book title, not a character.
+- Ghost in the Shell (×1): not an answer: A franchise title, not a character.
+- Gone in 60 Seconds (×1): not an answer: A film title, not a character.
+- Gus Gorman (×1): not an answer: Not a recognised fictional hacker or programmer I can confirm.
+- Hacker (×1): not an answer: A generic term, not a named character.
+- Hacker Evolution (×1): not an answer: A game title, not a character.
+- Hackers (×1): not an answer: A film title, not a character.
+- Hackers in video games (×1): not an answer: A category, not a named character.
+- Hacknet (×1): not an answer: A game title, not a character.
+- Hacktivism (×1): not an answer: A concept, not a character.
+- Handsome Jack (×1): not an answer: A Borderlands villain whose defining trait is not hacking or programming.
+- Hauk (×1): not an answer: Not a recognised fictional hacker or programmer I can confirm.
+- Haz Devkar (×1): not an answer: Not a recognised fictional hacker or programmer I can confirm.
+- Henry Dorsett Case (×1): **to the Inbox** as Henry Dorsett Case (npe): The protagonist of William Gibson's Neuromancer, a hacker defined by his cyberspace work.
+- Hex (×1): not an answer: Not a recognised fictional hacker or programmer I can confirm.
+- Hitman 3 (×1): not an answer: A game title, not a character.
+- Honkai (×1): not an answer: A game franchise, not a character.
+- Honkai Impact 3rd (×1): not an answer: A game title, not a character.
+- Horatio Carlin (×1): not an answer: Not a recognised fictional hacker or programmer I can confirm.
+- Huck (×1): not an answer: Not a recognised fictional hacker or programmer I can confirm.
+- Hughie Campbell (×1): not an answer: A character from The Boys, not defined by hacking or programming.
+- Hush (×1): not an answer: A Batman villain, not defined by hacking or programming.
+- Ianto Jones (×1): not an answer: A Torchwood character whose defining role is not hacking or programming.
+- Images (×1): not an answer: Not a named character.
+- Independence Day (×1): not an answer: A film title, not a character.
+- Inspector Gadget (×1): not an answer: A gadget-focused character, not defined by hacking or programming.
+- Iron Man (×1): not an answer: Excluded as an all-round genius, not a hacker or programmer.
+- Itaru "Daru" Hashida (×1): **to the Inbox** as Itaru "Daru" Hashida (leak): A hacker character from the Steins;Gate series, defined by his hacking.
+- JB Markowicz (×1): not an answer: No known fictional hacker or programmer by this name.
+- Jack (×1): not an answer: Too generic to identify a specific fictional hacker.
+- Jack Devlin (×1): not an answer: No known fictional hacker or programmer by this name.
+- Jack Harkness (×1): not an answer: Torchwood's time-travelling agent, not defined by hacking or programming.
+- Jake Ballard (×1): not an answer: No known fictional hacker or programmer by this name.
+- Jake Jensen (×1): not an answer: No known fictional hacker or programmer by this name.
+- Jargon (×1): not an answer: Not a known fictional hacker; the word is a generic term.
+- Jeffery Deaver (×1): not an answer: A real author, not a fictional character.
+- Jhala (×1): not an answer: No known fictional hacker or programmer by this name.
+- Jhali (×1): not an answer: No known fictional hacker or programmer by this name.
+- Jimmy Alhazared (×1): not an answer: No known fictional hacker or programmer by this name.
+- Job (×1): not an answer: A biblical figure, not a fictional hacker or programmer.
+- Jobe Smith (×1): not an answer: The Lawnmower Man's subject of VR experiments, not defined by hacking or programming.
+- John Connor (×1): not an answer: Terminator's resistance leader, not defined by hacking or programming.
+- John Fitzgerald Byers (×1): not an answer: A Lone Gunmen conspiracy theorist, not primarily defined by hacking or programming.
+- John M. Green (×1): not an answer: No known fictional hacker or programmer by this name.
+- John Sandford (×1): not an answer: A real author, not a fictional character.
+- Johnny Chase (×1): not an answer: No known fictional hacker or programmer by this name.
+- Johnny Mnemonic (×1): not an answer: A data courier whose role is smuggling data rather than clearly hacking or programming; unsure.
+- Jones (×1): not an answer: Too generic to identify a specific fictional hacker.
+- Josh Sauchak (×1): not an answer: No known fictional hacker or programmer by this name.
+- Juiz (×1): not an answer: No known fictional hacker or programmer by this name.
+- Jumpin' Jack Flash (×1): not an answer: A Rolling Stones song title, not a fictional hacker.
+- Jurassic Park (×1): not an answer: A film title, not a fictional hacker or programmer.
+- Justin Taylor (×1): not an answer: No known fictional hacker or programmer by this name.
+- Kaguya (×1): not an answer: Not a fictional hacker or programmer; the name alone is too ambiguous to match a specific character.
+- Karkat Vantas (×1): not an answer: Homestuck troll character, not defined by hacking or programming.
+- Karl Hochman (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Kate (×1): not an answer: Too ambiguous to identify a specific fictional hacker.
+- Kate Orman (×1): not an answer: Doctor Who novel author, not a fictional hacker.
+- Kato (×1): not an answer: Known fictional Kato characters are a mechanic or martial artist, not hackers.
+- Kaya in da Skya (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Kayo Ramos (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Kazari Uiharu (×1): **to the Inbox** as Uiharu Kazari (race): Judgment member in Toaru Majutsu no Index whose defining skill is computer hacking and programming.
+- Kerr Avon (×1): **to the Inbox** as Kerr Avon (leak): Blake's 7 character whose defining role is the crew's computer and hacking expert.
+- Kevin (×1): not an answer: Too ambiguous to identify a specific fictional hacker.
+- Kevin Lynch (×1): not an answer: Real person, not a fictional character.
+- Kevin Mitnick (×1): not an answer: Real person, not a fictional character.
+- Kidd (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Kim Possible (×1): not an answer: Teen hero from Disney's Kim Possible, not defined by hacking or programming.
+- King Candy (×1): not an answer: Wreck-It Ralph villain, not a hacker or programmer.
+- Kinzie Kensington (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Larry Laffer (×1): not an answer: Leisure Suit Larry protagonist, not a hacker or programmer.
+- Lee Sampson (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Lenora Kastner (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Leslie Romero (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Lieutenant Green (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Life is Strange (×1): not an answer: A video game title, not a character.
+- Link (×1): not an answer: The Legend of Zelda hero, not a hacker or programmer.
+- List of Matrix series characters (×1): not an answer: A list, not a single fictional hacker or programmer.
+- List of computer criminals (×1): not an answer: This is a list article, not a fictional character.
+- List of fictional hackers (×1): not an answer: This is a list article, not a fictional character.
+- Lists (×1): not an answer: This is a generic word, not a character.
+- Little Brother (×1): not an answer: This is a novel title, not a character.
+- Live Free or Die Hard (×1): not an answer: This is a film title, not a character.
+- Livingston Dell (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Logan Cale (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Login (×1): not an answer: This is a generic word, not a character.
+- Login or Signup (×1): not an answer: This is a UI phrase, not a character.
+- Lone Wolf McQuade (×1): not an answer: This is a film title, and the character is not a hacker.
+- Lonnie Machin (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Lucas Wolenczak (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Lucyna Kushinada (×1): **to the Inbox** as Lucyna Kushinada (leak): She is the netrunner protagonist of the anime Cyberpunk: Edgerunners, and her hacking defines her.
+- Lyle (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Mage (×1): not an answer: This is a generic term, not a character.
+- Makoto Tsukumo (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Marco Rossi (×1): not an answer: He is the soldier protagonist of Metal Slug, not a hacker.
+- Marcus "Augur" Deveraux (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Marcus Greenhorn (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Margaret "Sosh" Perkins (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Mark (×1): not an answer: This is too vague to identify a specific character.
+- Martin Clemens (×1): not an answer: I cannot confirm this as a fictional hacker or programmer.
+- Master Blaster (×1): not an answer: He is a Mad Max character, not a hacker.
+- Matt Miller (×1): not an answer: This is too generic to identify a specific character.
+- Max Headroom (×1): not an answer: He is a computer-generated persona, which the prompt excludes, and he is not defined by hacking.
+- Maxine Gibson (×1): not an answer: Not a fictional hacker or programmer I can confidently identify, so unsure.
+- Maya "Echo" Visari (×1): not an answer: Not a fictional hacker or programmer I can confidently identify, so unsure.
+- Mega Man X (×1): not an answer: A game title and a robot (Reploid) protagonist, which the prompt excludes.
+- Melvin Frohike (×1): not an answer: The Lone Gunmen character is defined by conspiracy journalism rather than hacking or programming.
+- Merlin of Amber (×1): not an answer: A sorcerer-scientist from Zelazny's Amber, not defined by hacking or programming.
+- Metal Gear Solid (×1): not an answer: A game title, not a character.
+- Metal Slug (×1): not an answer: A game title, not a character.
+- Michael Bolton (×1): not an answer: Office Space's Michael Bolton is a programmer, but programming isn't what defines him, and the name belongs to a real singer.
+- Michael Lee (×1): not an answer: Not a fictional hacker or programmer I can confidently identify, so unsure.
+- Mickey Smith (×1): not an answer: Doctor Who companion, not a hacker or programmer.
+- Micro / David Lieberman (×1): not an answer: Not a fictional hacker or programmer I can confidently identify, so unsure.
+- Middy (×1): not an answer: Not a fictional hacker or programmer I can confidently identify, so unsure.
+- Mission (×1): not an answer: Generic word, not a character.
+- Mistletoe Murders (×1): not an answer: Not a character, so it cannot be a fictional hacker or programmer.
+- Morpheus (×1): not an answer: Matrix captain whose role is not defined by hacking or programming.
+- Mouse (×1): not an answer: Too generic to identify a specific fictional hacker, so unsure.
+- Movies (×1): not an answer: Not a character, and the answer is a generic category.
+- Mr. Universe (×1): not an answer: Not a fictional hacker or programmer I can identify.
+- Music (×1): not an answer: Generic category, not a character.
+- Music artists (×1): not an answer: Generic category, not a character.
+- Mystic Messenger (×1): not an answer: A game title, not a character.
+- Nadia Vulvokov (×1): not an answer: Not a fictional hacker or programmer I can confidently identify, so unsure.
+- Naix (×1): not an answer: Not a fictional hacker or programmer I can confidently identify, so unsure.
+- National Treasure (×1): not an answer: A film title, and its protagonist is a treasure hunter rather than a hacker.
+- Netcat (×1): not an answer: A networking tool, not a fictional person.
+- Nick Haflinger (×1): not an answer: Not a recognised fictional hacker or programmer, and unsure of the character.
+- Night Thrasher (×1): not an answer: Marvel street hero whose identity is not defined by hacking or programming.
+- Nikita (×1): not an answer: Known as an assassin, not defined by hacking or programming.
+- Nikolai Dante (×1): not an answer: Not a recognised fictional hacker or programmer, and unsure of the character.
+- Nine Ball (×1): not an answer: Not a recognised fictional hacker or programmer, and unsure of the character.
+- Ninjak (×1): not an answer: Valiant comics spy and martial artist, not a hacker or programmer.
+- Niobe (×1): not an answer: Matrix ship captain defined by piloting, not hacking.
+- Nolan Ross (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Nomi Marks (×1): **to the Inbox** as Nomi Marks (race): Sense8 character whose hacking is central to her role in the show.
+- Ocean's 8 (×1): not an answer: A film title, not a character.
+- Ocean's Eleven (×1): not an answer: A film title, not a character.
+- Ocean's Thirteen (×1): not an answer: A film title, not a character.
+- Office Space (×1): not an answer: A film title, not a character.
+- Oliver Wendell Jones (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Oryx and Crake (×1): not an answer: A novel title; Crake is a bioengineer, not defined by programming.
+- Paige Harris (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Past Doctor Adventures (×1): not an answer: A book series title, not a character.
+- Patrick Carman (×1): not an answer: A real author, not a fictional character.
+- Paul Cook (×1): not an answer: A real musician, not a fictional character.
+- Penny (×1): not an answer: Not a recognised fictional hacker or programmer.
+- People (×1): not an answer: Not a named fictional character.
+- Person of Interest (×1): not an answer: A TV show title, not a character.
+- Persona 5 (×1): not an answer: A game title, not a character.
+- Peter Parker (×1): not an answer: Spider-Man's civilian identity, not defined by hacking or programming.
+- Phate (×1): not an answer: Not a recognised fictional hacker or programmer, and unsure.
+- Phrack (×1): not an answer: A hacker magazine, not a fictional character.
+- Phreaky Phreddy (×1): not an answer: Not a fictional hacker I can confirm.
+- Places (×1): not an answer: Not a character name.
+- Ponder Stibbons (×1): **to the Inbox** as Ponder Stibbons (leak): Discworld wizard whose defining role is programming the Hex computer at Unseen University.
+- Project 2501 (×1): not an answer: An AI entity, which the prompt excludes.
+- Rache Bartmoss (×1): **to the Inbox** as Rache Bartmoss (heisenbug): Cyberpunk netrunner character defined by his hacking.
+- Rahul Ligma (×1): not an answer: A joke name.
+- Ramsey (×1): not an answer: Not a recognised fictional hacker.
+- Ramόn Sánchez (×1): not an answer: Not a recognised fictional hacker.
+- Raven (×1): not an answer: No hacker character by this name that I can confirm.
+- Raven Ramirez (×1): not an answer: Not a recognised fictional hacker.
+- Raymond Kenney (×1): not an answer: Not a recognised fictional hacker.
+- ReBoot (×1): not an answer: A TV series, not a character.
+- Rebecca Crane (×1): not an answer: Not a recognised fictional hacker.
+- Recently wanted (×1): not an answer: Not a character name.
+- Reginald Barclay (×1): not an answer: Star Trek holodeck engineer, not defined by hacking.
+- Reviews (×1): not an answer: Not a character name.
+- Richard Langly (×1): **to the Inbox** as Richard Langly (leak): Lone Gunmen computer expert from The X-Files, defined by his hacking.
+- Rick Jones (×1): not an answer: Not a recognised fictional hacker.
+- Rickie Lukens (×1): not an answer: Not a recognised fictional hacker.
+- Riddler (×1): not an answer: Batman villain, not a hacker.
+- Riley Davis (×1): not an answer: Not a recognised fictional hacker.
+- Riley Poole (×1): not an answer: Not a recognised fictional hacker.
+- Robin (×1): not an answer: Batman sidekick, not a hacker.
+- Robin Sage (×1): not an answer: A fake persona from a real social-engineering experiment, not a fictional character.
+- RoboCop (×1): not an answer: A robot/cyborg police officer, which the prompt excludes, and not defined by hacking.
+- Roger Zelazny (×1): not an answer: A real author, not a fictional character.
+- Roland Travis (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Roxy Lalonde (×1): not an answer: A Homestuck character not defined by hacking or programming.
+- Sadak (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Saints Row (×1): not an answer: A video game series, not a character.
+- Sam Winchester (×1): not an answer: A Supernatural hunter, not defined by hacking or programming.
+- Samantha Groves (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Samir Nagheenanajad (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Scandal (×1): not an answer: A TV series, not a character.
+- Seto Kaiba (×1): not an answer: A Yu-Gi-Oh! duelist and CEO, not defined by hacking or programming.
+- Seven of Nine (×1): not an answer: A Star Trek Borg character, not defined by hacking or programming.
+- Seymour Birkoff (×1): not an answer: Not a recognised fictional hacker or programmer; the Little Shop of Horrors character is Seymour Krelborn.
+- Shama Biswas (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Shinji Mimura (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Shion Uzuki (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Signup (×1): not an answer: Not a character; it is a generic word.
+- Simon & Simon (×1): not an answer: A TV show, not a character.
+- Simon Gruber (×1): not an answer: A Die Hard villain not defined by hacking or programming.
+- Sly Cooper (×1): not an answer: A thief in a video game series, not a hacker or programmer.
+- Snow Crash (×1): not an answer: A novel, not a character.
+- Song So Mi (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Spider (×1): not an answer: Too ambiguous to identify a specific fictional hacker or programmer.
+- Spider Murphy (×1): not an answer: Not a recognised fictional hacker or programmer.
+- Splinter Cell (×1): not an answer: A video game series, not a character.
+- Spy (×1): not an answer: A generic word, not a named fictional hacker.
+- Stan Johnson (×1): not an answer: No known fictional hacker by this name.
+- Stephanie Brown (×1): not an answer: DC's Spoiler/Batgirl, defined by vigilantism rather than hacking or programming.
+- Steve Cylander (×1): not an answer: No known fictional hacker by this name.
+- Strike (×1): not an answer: A generic word, not a named fictional hacker.
+- Striker (×1): not an answer: A generic word, not a named fictional hacker.
+- Sue Denim (×1): not an answer: A pseudonym tied to a real writer, not a fictional hacker.
+- Sunil Markesh (×1): not an answer: No known fictional hacker by this name.
+- Superman III (×1): not an answer: A film title, not a character.
+- Switch (×1): not an answer: A generic word, not a named fictional hacker.
+- System Shock (×1): not an answer: A game title, not a character.
+- T-Bug (×1): not an answer: Unsure of a specific hacker character by this name.
+- TV Shows (×1): not an answer: A category, not a named fictional hacker.
+- Tag popularity (×1): not an answer: A phrase, not a named fictional hacker.
+- Takagi Fujimaru (×1): not an answer: Unsure of a fictional hacker by this name.
+- Tamar Rabinyan (×1): not an answer: Unsure of a fictional hacker by this name.
+- Tank (×1): not an answer: Matrix operator, defined by piloting and combat rather than hacking or programming.
+- Taz Finch (×1): not an answer: No known fictional hacker by this name.
+- Team Fortress 2 (×1): not an answer: A game title, not a character.
+- Team Knight Rider (×1): not an answer: A TV series title, not a character.
+- Terminator 2 (×1): not an answer: A film title, and the Terminator is a robot.
+- Terms of Service (×1): not an answer: A phrase, not a named fictional hacker.
+- Terry Doolittle (×1): not an answer: No known fictional hacker by this name.
+- Terry McDaniels (×1): not an answer: No known fictional hacker by this name.
+- The Chronicles of Amber (×1): not an answer: A book series title, not a character.
+- The Core (×1): not an answer: A film title, not a hacker or programmer character.
+- The Doctor (×1): not an answer: Doctor Who's title character is a time traveller, not a hacker or programmer.
+- The Flash (×1): not an answer: A superhero whose defining trait is super speed, not hacking.
+- The Hacker (×1): not an answer: A generic description, not a named fictional character.
+- The Hacker Files (×1): not an answer: A title of a work, not a named character.
+- The Italian Job (×1): not an answer: A heist film title, not a hacker character.
+- The Kaguya Trials (×1): not an answer: Not a recognised fictional hacker or programmer I can confirm.
+- The Laughing Man (×1): **to the Inbox** as The Laughing Man (race): The hacker-criminal villain of Ghost in the Shell: Stand Alone Complex, whose hacking drives the story.
+- The Lawnmower Man (×1): not an answer: The film title; its main character Jobe is a gardener turned VR experimental subject, not a hacker.
+- The Longest Journey (×1): not an answer: A game title, not a hacker or programmer character.
+- The Losers (×1): not an answer: A comic and film title for a group of soldiers, not a hacker.
+- The Matrix (×1): not an answer: A film title, and the Matrix itself is a computer system, not a hacker.
+- The Raccoons (×1): not an answer: A cartoon title about animals, not a hacker.
+- The Shockwave Rider (×1): not an answer: A novel title; the hacker protagonist is Nick Haflinger, not this name.
+- The X-Files (×1): not an answer: A TV series title, not a hacker character.
+- Theo (×1): not an answer: Too ambiguous to identify a specific fictional hacker.
+- Theodore "T.J." Johnson (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Theora Jones (×1): not an answer: Not confidently identified as a fictional hacker or programmer.
+- This list may not reflect recent changes (×1): not an answer: A note, not a guess at a character.
+- Thomas Gabriel (×1): not an answer: Not confidently identified as a fictional hacker or programmer.
+- Tim Drake (×1): not an answer: Robin is a detective and acrobat; his tech skill is not what defines him.
+- Toby (×1): not an answer: Too ambiguous to identify a specific fictional hacker.
+- Tom Collins (×1): not an answer: A cocktail, not a hacker or programmer.
+- Tom Paris (×1): not an answer: A Star Trek: Voyager pilot, not defined by hacking or programming.
+- Tony Stark (×1): not an answer: An all-round genius, which the prompt explicitly excludes.
+- Top Rated (×1): not an answer: A site UI label, not a fictional character.
+- Toys & Collectibles (×1): not an answer: A marketplace category, not a fictional character.
+- Tron (×1): not an answer: Tron is a security program, and the prompt excludes computers and AIs.
+- Tulip Olsen (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Update feed (×1): not an answer: A software feature, not a fictional character.
+- Vampire (×1): not an answer: A creature type, not a hacker or programmer.
+- Veronica Mars (×1): not an answer: A detective whose defining skills are not hacking or programming.
+- Vibe (×1): not an answer: A word or concept, not a fictional character.
+- Victor Stone (×1): not an answer: Cyborg, a superhero defined by his body, not by hacking or programming.
+- View more categories » (×1): not an answer: A navigation link, not a fictional character.
+- Virgil Malloy (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- W1n5t0n (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Wade Load (×1): not an answer: Not a recognisable fictional hacker, and not a clear misspelling of one.
+- Warehouse 13 (×1): not an answer: A TV show title, not a character.
+- Watch Dogs (×1): not an answer: A game title, not a character.
+- Watch Dogs 2 (×1): not an answer: A game title, not a character.
+- Weasel (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Web TV & Podcasts (×1): not an answer: A content category, not a fictional character.
+- Wendy Harris (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Wilky LaGuerre (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Witch Hunter Robin (×1): not an answer: An anime title, and Robin is a witch hunter rather than a hacker.
+- Wreck-It Ralph (×1): not an answer: A video game character defined by smashing, not by hacking or programming.
+- Wyatt Gillette (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Yutaka (×1): not an answer: Not a fictional hacker or programmer I can confirm.
+- Z Nation (×1): not an answer: A TV show title, not a character.
+- Zach Bosch (×1): not an answer: Not a recognised fictional hacker or programmer character.
+- Zane Donovan (×1): not an answer: Not a recognised fictional hacker or programmer character.
+- seaQuest DSV (×1): not an answer: A TV series, not a fictional character.
+- « Prev 1 2 3 Next » (×1): not an answer: Pagination text, not an answer.
+- 🎞️ Movies (×1): not an answer: A category label, not an answer.
+- 🐨 Animals (×1): not an answer: A category label, not an answer.
+- 💿 DVDs/Blu-Ray (×1): not an answer: A category label, not an answer.
+- 📺 TV Shows (×1): not an answer: A category label, not an answer.
+- 🖼️ Art & Design (×1): not an answer: A category label, not an answer.
+- 🗺️ Places (×1): not an answer: A category label, not an answer.
+- 🤖 Toys & Collectibles (×1): not an answer: A category label, not an answer.
+- 🦸 Comic Book Series (×1): not an answer: A category label, not an answer.
+- 🧑🏼‍🤝‍🧑🏼 People (×1): not an answer: A category label, not an answer.

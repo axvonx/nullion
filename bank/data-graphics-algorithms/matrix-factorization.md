@@ -9,18 +9,25 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 ## Works on my machine
 
 ## Null pointer exception
-- Cholesky decomposition | Cholesky factorization | Cholesky factorisation | Block Cholesky decomposition | Pivoted Cholesky decomposition (auto)
-- QR decomposition | QR factorization | QR factorisation | Householder QR decomposition | Householder QR (auto)
+- Cholesky decomposition | Cholesky factorization | Cholesky factorisation | Block Cholesky decomposition | Pivoted Cholesky decomposition | Cholesky (auto)
+- QR decomposition | QR factorization | QR factorisation | Householder QR decomposition | Householder QR | Givens QR | givens (auto)
 - eigendecomposition | Eigendecomposition of a matrix | eigenvalue decomposition | diagonalization | spectral decomposition (auto)
-- non-negative matrix factorization | NMF (auto)
+- non-negative matrix factorization | NMF | Sparse NMF (auto)
 - truncated SVD | truncated singular value decomposition | randomized SVD | block Krylov SVD (auto)
 
 ## Memory leak
-- Jordan normal form | Jordan canonical form (auto)
+- Jordan normal form | Jordan canonical form | Jordan decomposition (auto)
+- Rank decomposition (auto)
+- LDLᵀ (auto)
+- Pivoted Cholesky | CholeskyPivoted (auto)
 
 ## Race condition
 - polar decomposition | polar factorization (auto)
-- Schur decomposition | Schur factorization | Schur form | Complex Schur decomposition | Real Schur decomposition (auto)
+- Schur decomposition | Schur factorization | Schur form | Complex Schur decomposition | Real Schur decomposition | Generalized Schur decomposition (auto)
+- Polynomial matrix spectral factorization (auto)
+- Smith normal form | SmithDecomposition (auto)
+- LQ (auto)
+- Generalized Schur (QZ) | LinearAlgebra.GeneralizedSchur (auto)
 
 ## Heisenbug
 - Takagi factorization | Takagi decomposition (auto)
@@ -49,9 +56,9 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - probabilistic matrix factorization | PMF (auto)
 - SVD++ | svdplusplus | SVDpp (auto)
 - Crout decomposition | Crout matrix decomposition | Crout factorization (auto)
-- Bunch–Kaufman factorization | Bunch-Kaufman decomposition (auto)
-- rank-revealing QR | RRQR | RRQR factorization | rank-revealing QR decomposition (auto)
-- generalized singular value decomposition | GSVD | Quotient singular value decomposition (auto)
+- Bunch–Kaufman factorization | Bunch-Kaufman decomposition | Bunch-Kaufman (auto)
+- rank-revealing QR | RRQR | RRQR factorization | rank-revealing QR decomposition | pivoted QR decomposition | LinearAlgebra.QRPivoted | QR with column pivoting | QRPivoted (auto)
+- generalized singular value decomposition | GSVD | Quotient singular value decomposition | Generalized SVD | LinearAlgebra.GeneralizedSVD | Generalized singular value decomposition (GGSVD3) | xGGSVD3 (auto)
 - CUR decomposition | CUR matrix approximation | CUR factorization (auto)
 - interpolative decomposition (auto)
 - rank factorization (auto)
@@ -68,10 +75,32 @@ id: matrix-factorization · domain: data-graphics-algorithms · status: approved
 - Hessenberg-triangular reduction (auto)
 - QZ decomposition (auto)
 - LDU decomposition (auto)
+- Hermite decomposition (auto)
+- UL decomposition | ul (auto)
+- RZ factorization | LinearAlgebra.LAPACK.tzrzf! (auto)
+- Schmidt decomposition | Schmidt (auto)
 
 ## Bit Flip
 - CS decomposition | cosine-sine decomposition | CS factorization
 
 ## Inbox
 - Jordan–Chevalley decomposition (suggested: heisenbug)
-- Sparse NMF (suggested: heisenbug)
+- Generalized eigendecomposition | GeneralizedEigen (suggested: race)
+- SVD of bidiagonal matrix (bdsdc) | LinearAlgebra.LAPACK.bdsdc! (suggested: heisenbug)
+- SVD of bidiagonal matrix (bdsqr) | LinearAlgebra.LAPACK.bdsqr! (suggested: heisenbug)
+- banded LU (gbtrf) | LinearAlgebra.LAPACK.gbtrf! (suggested: heisenbug)
+- bidiagonal reduction (gebrd) | LinearAlgebra.LAPACK.gebrd! (suggested: heisenbug)
+- Schur decomposition (gees) | LinearAlgebra.LAPACK.gees! (suggested: race)
+- eigendecomposition (geev) | LinearAlgebra.LAPACK.geev! (suggested: race)
+- eigendecomposition, expert driver (geevx) | LinearAlgebra.LAPACK.geevx! (suggested: heisenbug)
+- Hessenberg reduction (gehrd) | LinearAlgebra.LAPACK.gehrd! (suggested: heisenbug)
+- LQ decomposition (gelqf) | LinearAlgebra.LAPACK.gelqf! (suggested: race)
+- QL decomposition (geqlf) | LinearAlgebra.LAPACK.geqlf! (suggested: heisenbug)
+- QR with column pivoting (geqp3) | LinearAlgebra.LAPACK.geqp3! (suggested: race)
+- QR decomposition (geqrf) | LinearAlgebra.LAPACK.geqrf! (suggested: leak)
+- blocked QR (geqrt) | LinearAlgebra.LAPACK.geqrt! (suggested: heisenbug)
+- recursive QR (geqrt3) | LinearAlgebra.LAPACK.geqrt3! (suggested: heisenbug)
+- RQ decomposition (gerqf) | LinearAlgebra.LAPACK.gerqf! (suggested: heisenbug)
+- singular value decomposition (gesdd) | LinearAlgebra.LAPACK.gesdd! (suggested: race)
+- LU decomposition (tridiagonal) | LinearAlgebra.LAPACK.gttrf! (suggested: heisenbug)
+- LQ factorization | LinearAlgebra.LQ (suggested: race)

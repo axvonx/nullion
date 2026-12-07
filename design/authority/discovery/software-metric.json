@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Software_metric",
+   "why": "Wikipedia article on software metrics, with a bulleted list of common metrics (e.g. code coverage, cohesion, coupling, cyclomatic complexity, function points, Halstead, bugs per line of code, SLOC), each usually linked to its own article"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+   "why": "Wikipedia category page that indexes articles on individual named software metrics. It did not appear in the search results; its URL comes from Wikipedia's standard naming pattern, so check that it exists before harvesting"
+  },
+  {
+   "url": "https://nvlpubs.nist.gov/nistpubs/ir/2020/NIST.IR.8289.pdf",
+   "why": "NIST IR 8289 catalog of software product metrics: Chidamber\u2013Kemerer class metrics (WMC, DIT, NOC, CBO, RFC, LCOM), coupling/cohesion metrics, MOOD2, Lorenz & Kidd, Halstead, McCabe and test coverage metrics, with their definitions"
+  },
+  {
+   "url": "https://www.faa.gov/sites/faa.gov/files/aircraft/air_cert/design_approvals/air_software/CT-91-1-SQM.pdf",
+   "why": "FAA report CT-91-1 on software quality metrics, which defines Halstead metrics, McCabe cyclomatic complexity, RADC metrics, Albrecht function points, Ejiogu metrics and Henry\u2013Kafura information flow"
+  },
+  {
+   "url": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+   "why": "SonarQube's official metric reference: tables of metric names, keys and definitions (complexity, cognitive complexity, coverage, duplications, size/LOC, technical debt, reliability/security/maintainability ratings)"
+  },
+  {
+   "url": "https://zenodo.org/record/7327409/files/Metrics%20Definitions.pdf",
+   "why": "Metric-definitions document (PDF) appearing to define code and object-oriented metrics such as CK, Halstead and McCabe; contents seen only through a search snippet"
+  }
+ ]
+}

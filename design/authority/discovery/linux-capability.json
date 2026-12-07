@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+   "why": "The official capabilities(7) man page. Its 'Capabilities list' section lists every CAP_ name with what it allows and the kernel version that added it, e.g. CAP_BPF (5.8) and CAP_CHECKPOINT_RESTORE (5.9)."
+  },
+  {
+   "url": "https://man.archlinux.org/man/capabilities.7.en.txt",
+   "why": "The same capabilities(7) page as plain text, which makes it easy to pull out every CAP_ name with a regex."
+  },
+  {
+   "url": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+   "why": "Debian unstable's copy of capabilities(7) from a recent man-pages release. It has the full 'Capabilities list' section and can be used to check the man7.org copy."
+  },
+  {
+   "url": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+   "why": "The upstream kernel header. It defines each CAP_ constant as a #define with its number and sets CAP_LAST_CAP, so it shows the full set for the current kernel."
+  },
+  {
+   "url": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+   "why": "A mirror of the kernel's include/uapi/linux/capability.h at v6.17, with all CAP_ #defines from 0 to CAP_LAST_CAP."
+  },
+  {
+   "url": "https://sources.debian.org/src/manpages/6.16-1/man/man7/capabilities.7",
+   "why": "The raw source of capabilities(7) from man-pages 6.16. Each capability is its own .TP / .B CAP_* entry, which makes it easy to parse."
+  }
+ ]
+}

@@ -14,16 +14,12 @@
   },
   {
    "name": "Pentium F00F bug",
-   "aliases": [
-    "F00F bug"
-   ],
+   "aliases": [],
    "judge": "npe"
   },
   {
    "name": "Pentium FDIV bug",
-   "aliases": [
-    "FDIV bug"
-   ],
+   "aliases": [],
    "judge": "off-by-one"
   },
   {
@@ -34,9 +30,10 @@
   {
    "name": "Red Ring of Death",
    "aliases": [
-    "Xbox 360 overheating",
+    "Red Ring",
+    "General Hardware Failure",
     "E74 error",
-    "General Hardware Failure"
+    "Four light segment error code"
    ],
    "judge": "off-by-one"
   }

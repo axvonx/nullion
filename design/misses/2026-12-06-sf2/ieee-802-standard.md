@@ -1,0 +1,803 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## ieee-802-standard · Name an IEEE 802 standard
+- 1000BASE-T1 · ×1
+- 1000BASE-X · ×1
+- 100BASE-FX · ×1
+- 100BASE-T1 · ×1
+- 100BASE-T1L · ×1
+- 100BASE-T2 · ×1
+- 100BASE-T4 · ×1
+- 100BASE-TX · ×1
+- 100G/40G Ethernet · ×1
+- 10BASE-F · ×1
+- 10BASE-FB · ×1
+- 10BASE-FL · ×1
+- 10BASE-T · ×1
+- 10BASE-T1L · ×1
+- 10BASE-T1M · ×1
+- 10BASE-T1S · ×1
+- 10GBASE-CX4 · ×1
+- 10GBASE-LRM · ×1
+- 11aa · ×1
+- 11ac · ×1
+- 11ad · ×1
+- 11ae · ×1
+- 11af · ×1
+- 11ah · ×1
+- 11ai · ×1
+- 11aj · ×1
+- 11ak · ×1
+- 11aq · ×1
+- 1BASE5 · ×1
+- 1–7 GHz · ×1
+- 200GbE · ×1
+- 25GBASE-T1 · ×1
+- 400GbE · ×1
+- 40GBASE-T · ×1
+- 4a · ×1
+- 4b · ×1
+- 4c · ×1
+- 4d · ×1
+- 4e · ×1
+- 4f · ×1
+- 4g · ×1
+- 4z · ×1
+- 802.11aj · ×1
+- 802.11ba · ×1
+- 802.11bd · ×1
+- 802.11bn · ×1
+- 802.1AB [ edit ] · ×1
+- 802.1AB-2009/Cor 1-2013 · ×1
+- 802.1AB-2009/Cor 2-2015 · ×1
+- 802.1AB-Rev · ×1
+- 802.1ABcu-2021 · ×1
+- 802.1ABdh-2021 · ×1
+- 802.1AC [ edit ] · ×1
+- 802.1AC-2016/Cor 1-2018 · ×1
+- 802.1AC-Rev · ×1
+- 802.1ACct-2021 · ×1
+- 802.1ACea · ×1
+- 802.1AE [ edit ] · ×1
+- 802.1AE-Rev · ×1
+- 802.1AEbn-2011 · ×1
+- 802.1AEbw-2013 · ×1
+- 802.1AEcg-2017 · ×1
+- 802.1AEdk · ×1
+- 802.1AR [ edit ] · ×1
+- 802.1AS [ edit ] · ×1
+- 802.1AS-2011/Cor 1-2013 · ×1
+- 802.1AS-2011/Cor 2-2015 · ×1
+- 802.1AS-2020/Cor 1-2021 · ×1
+- 802.1AS-rev · ×1
+- 802.1ASdm-2024 · ×1
+- 802.1ASdn · ×1
+- 802.1ASds · ×1
+- 802.1ASeb · ×1
+- 802.1ASed-2026 · ×1
+- 802.1AX [ edit ] · ×1
+- 802.1AX-2014/Cor 1-2017 · ×1
+- 802.1AXbk · ×1
+- 802.1AXbq · ×1
+- 802.1AXdz-2025 · ×1
+- 802.1BA [ edit ] · ×1
+- 802.1BA-2011/Cor 1-2016 · ×1
+- 802.1BR [ edit ] · ×1
+- 802.1CB [ edit ] · ×1
+- 802.1CB-2017/Cor 1 · ×1
+- 802.1CBcv-2021 · ×1
+- 802.1CBdb-2021 · ×1
+- 802.1CF · ×1
+- 802.1CF [ edit ] · ×1
+- 802.1CM [ edit ] · ×1
+- 802.1CMde-2020 · ×1
+- 802.1CQ · ×1
+- 802.1CQ [ edit ] · ×1
+- 802.1CS [ edit ] · ×1
+- 802.1DC [ edit ] · ×1
+- 802.1DD · ×1
+- 802.1DD [ edit ] · ×1
+- 802.1DF · ×1
+- 802.1DF [ edit ] · ×1
+- 802.1DG [ edit ] · ×1
+- 802.1DP [ edit ] · ×1
+- 802.1DU · ×1
+- 802.1DU [ edit ] · ×1
+- 802.1H · ×1
+- 802.1Q-2005/Cor 1-2008 · ×1
+- 802.1Q-2011/Cor 2-2012 · ×1
+- 802.1Q-2014/Cor 1-2015 · ×1
+- 802.1Q-Rev · ×1
+- 802.1Qat-2010 · ×1
+- 802.1Qau-2010 · ×1
+- 802.1Qav-2009 · ×1
+- 802.1Qaw-2009 · ×1
+- 802.1Qay-2009 · ×1
+- 802.1Qaz-2011 · ×1
+- 802.1Qbb-2011 · ×1
+- 802.1Qbc-2011 · ×1
+- 802.1Qbe-2011 · ×1
+- 802.1Qbf-2011 · ×1
+- 802.1Qbg-2012 · ×1
+- 802.1Qbp-2014 · ×1
+- 802.1Qbu-2016 · ×1
+- 802.1Qbv-2015 [ 8 ] · ×1
+- 802.1Qbz-2016 · ×1
+- 802.1Qca-2015 [ 9 ] · ×1
+- 802.1Qcc-2018 · ×1
+- 802.1Qcd-2015 · ×1
+- 802.1Qch-2017 · ×1
+- 802.1Qci-2017 · ×1
+- 802.1Qcj-2023 · ×1
+- 802.1Qcp-2018 · ×1
+- 802.1Qcr-2020 · ×1
+- 802.1Qcw-2023 · ×1
+- 802.1Qcx-2020 · ×1
+- 802.1Qcy-2019 · ×1
+- 802.1Qcz-2023 · ×1
+- 802.1Qdj-2024 · ×1
+- 802.1Qdq · ×1
+- 802.1Qdt · ×1
+- 802.1Qdv · ×1
+- 802.1Qdw · ×1
+- 802.1Qdx · ×1
+- 802.1Qdy · ×1
+- 802.1X-2020/Cor 1 · ×1
+- 802.1X-Rev · ×1
+- 802.1Xbx-2014 · ×1
+- 802.1Xck-2018 · ×1
+- 802.3-2008/Cor 1 · ×1
+- 802.3ac · ×1
+- 802.3ak · ×1
+- 802.3ap · ×1
+- 802.3aq · ×1
+- 802.3as · ×1
+- 802.3au · ×1
+- 802.3aw · ×1
+- 802.3ax · ×1
+- 802.3b · ×1
+- 802.3bc · ×1
+- 802.3bd · ×1
+- 802.3bf · ×1
+- 802.3bg · ×1
+- 802.3bj · ×1
+- 802.3bk · ×1
+- 802.3bm · ×1
+- 802.3bp · ×1
+- 802.3bq · ×1
+- 802.3br · ×1
+- 802.3bs · ×1
+- 802.3bu · ×1
+- 802.3bv · ×1
+- 802.3bw · ×1
+- 802.3c · ×1
+- 802.3ca · ×1
+- 802.3cb · ×1
+- 802.3cc · ×1
+- 802.3cd · ×1
+- 802.3ce · ×1
+- 802.3ch · ×1
+- 802.3ck · ×1
+- 802.3cm · ×1
+- 802.3cn · ×1
+- 802.3cp · ×1
+- 802.3cq · ×1
+- 802.3cr · ×1
+- 802.3cs · ×1
+- 802.3ct · ×1
+- 802.3cu · ×1
+- 802.3cv · ×1
+- 802.3cw · ×1
+- 802.3cx · ×1
+- 802.3cy · ×1
+- 802.3cz · ×1
+- 802.3d · ×1
+- 802.3da · ×1
+- 802.3db · ×1
+- 802.3dd · ×1
+- 802.3de · ×1
+- 802.3df · ×1
+- 802.3dg · ×1
+- 802.3dh · ×1
+- 802.3dj · ×1
+- 802.3dk · ×1
+- 802.3dm · ×1
+- 802.3dn · ×1
+- 802.3dp · ×1
+- 802.3dq · ×1
+- 802.3dr · ×1
+- 802.3ds · ×1
+- 802.3dt · ×1
+- 802.3du · ×1
+- 802.3e · ×1
+- 802.3h · ×1
+- 802.3i · ×1
+- 802.3j · ×1
+- 802.3k · ×1
+- 802.3m · ×1
+- 802.3n · ×1
+- 802.3q · ×1
+- 802.3r · ×1
+- 802.3s · ×1
+- 802.3t · ×1
+- 802.3v · ×1
+- 802.3x · ×1
+- 802.3y · ×1
+- 802.3z · ×1
+- AB · ×1
+- AE · ×1
+- ARP · ×1
+- AS · ×1
+- ASCII · ×1
+- ASN.1 · ×1
+- AT&T · ×1
+- ATM · ×1
+- AUI · ×1
+- AX · ×1
+- About Board of Governors · ×1
+- About the Entity Collaborative Activities Governance Board · ×1
+- Address 3 · ×1
+- Address 4 · ×1
+- Advanced Encryption Standard · ×1
+- Apple · ×1
+- AppleTalk · ×1
+- Applications · ×1
+- Archived · ×1
+- Audio · ×1
+- Automotive · ×1
+- Autonegotiation · ×1
+- Autonomous and Intelligent Systems · ×1
+- BA · ×1
+- Backplane · ×1
+- Beacon frame · ×1
+- Bell Labs · ×1
+- Beyond Standards RSS Feed · ×1
+- Blended Learning Platform · ×1
+- CCK · ×1
+- CDMA schemes · ×1
+- CFP · ×1
+- CSLIP · ×1
+- CSMA/CD · ×1
+- Cable modems · ×1
+- Carrier · ×1
+- Cat-5e · ×1
+- Cat-6 · ×1
+- Category · ×1
+- Category Commons · ×1
+- Cellular · ×1
+- Children’s Data Governance · ×1
+- China millimeter-wave multi-gigabit</span>"}]]}'>CMMG · ×1
+- Chip · ×1
+- Coaxial · ×1
+- Code-division multiple access · ×1
+- Commercial use · ×1
+- Committee · ×1
+- Commons · ×1
+- Comparison of wireless data standards · ×1
+- Conformity Assessment & Certification · ×1
+- Conformity Assessment & Certification Overview · ×1
+- Cordless phones · ×1
+- Current · ×1
+- DCCP · ×1
+- DECT · ×1
+- DHCP · ×1
+- DNS · ×1
+- DS-CDMA · ×1
+- DSL · ×1
+- DSSS · ×1
+- DWDM · ×1
+- Data Center Bridging eXchange · ×1
+- Data Privacy and Ease-of-Use in Wireless Networks · ×1
+- Data link layer · ×1
+- Direct-sequence spread spectrum · ×1
+- Distributor Partner Program · ×1
+- Documenting the Multi-Faceted Ethernet Bandwidth Explosion · ×1
+- Domain · ×1
+- EAD · ×1
+- EAP-TLS · ×1
+- EPON · ×1
+- ETSI · ×1
+- EV-DO · ×1
+- Edge Virtual Bridging · ×1
+- Energy Efficiency · ×1
+- Engage Opportunities to Participate · ×1
+- Enhanced directional multi-gigabit</span>"}]]}'>EDMG [ 33 ] · ×1
+- EtherType · ×1
+- Ethernet Alliance · ×1
+- Ethernet in IoT still serves a purpose in the wireless age · ×1
+- Ethernet standard · ×1
+- Ethics AI For System Design · ×1
+- Extended Rate PHY</span>"}]]}'>ERP -OFDM [ 23 ] · ×1
+- External links [ edit ] The IEEE 802.3 Working Group · ×1
+- Extremely High Throughput</span>"}]]}'>EHT -OFDMA · ×1
+- FDDI · ×1
+- FH-CDMA · ×1
+- FHSS · ×1
+- FOIRL · ×1
+- FTP · ×1
+- Federal Communications Commission · ×1
+- Fiber · ×1
+- Fiber-optic inter-repeater link · ×1
+- Field · ×1
+- First mile 10G-EPON · ×1
+- First published · ×1
+- Fluhrer · ×1
+- Foundational Technologies · ×1
+- Frame Relay · ×1
+- Frames · ×1
+- Frank Effenberger · ×1
+- Frequency range · ×1
+- Frequency-hopping spread spectrum · ×1
+- Frequently Asked Questions · ×1
+- Fronthaul · ×1
+- Fujitsu Ltd. v. Netgear Inc · ×1
+- GBIC · ×1
+- GDMO · ×1
+- GFP · ×1
+- GHz · ×1
+- GLONASS · ×1
+- GMII · ×1
+- GPS · ×1
+- Galileo · ×1
+- Genera- tion [ 3 ] [ 4 ] · ×1
+- General · ×1
+- Get IEEE 802.1 program · ×1
+- Get IEEE 802.3 LAN/MAN CSMA/CD Access Method · ×1
+- Gi-Fi · ×1
+- Gopher · ×1
+- HDLC · ×1
+- HTTP · ×1
+- HTTP/3 · ×1
+- Healthcare and Life Sciences · ×1
+- High rate DSSS</span>"}]]}'>HR/DSSS [ 20 ] · ×1
+- High-efficiency</span>"}]]}'>HE -OFDMA · ×1
+- High-throughput</span>"}]]}'>HT -OFDM [ 24 ] · ×1
+- Historic · ×1
+- How Time-Sensitive Networking Benefits Fronthaul Transport · ×1
+- I.430 · ×1
+- I.431 · ×1
+- ICMP · ×1
+- ICMPv6 · ×1
+- IEEE · ×1
+- IEEE 1394 · ×1
+- IEEE 802 · ×1
+- IEEE 802.1 · ×1
+- IEEE 802.1 Time-Sensitive Networking · ×1
+- IEEE 802.10 · ×1
+- IEEE 802.11 working group · ×1
+- IEEE 802.11F · ×1
+- IEEE 802.11a · ×1
+- IEEE 802.11ac · ×1
+- IEEE 802.11ad · ×1
+- IEEE 802.11af · ×1
+- IEEE 802.11ah · ×1
+- IEEE 802.11ai · ×1
+- IEEE 802.11aj · ×1
+- IEEE 802.11aq · ×1
+- IEEE 802.11ay · ×1
+- IEEE 802.11az · ×1
+- IEEE 802.11b · ×1
+- IEEE 802.11ba · ×1
+- IEEE 802.11bb · ×1
+- IEEE 802.11bc · ×1
+- IEEE 802.11bf · ×1
+- IEEE 802.11bi · ×1
+- IEEE 802.11bk · ×1
+- IEEE 802.11bn · ×1
+- IEEE 802.11bp · ×1
+- IEEE 802.11bq · ×1
+- IEEE 802.11br · ×1
+- IEEE 802.11bt · ×1
+- IEEE 802.11c · ×1
+- IEEE 802.11d · ×1
+- IEEE 802.11e · ×1
+- IEEE 802.11h · ×1
+- IEEE 802.11j · ×1
+- IEEE 802.11k · ×1
+- IEEE 802.11mf · ×1
+- IEEE 802.11n · ×1
+- IEEE 802.11p · ×1
+- IEEE 802.11r · ×1
+- IEEE 802.11s · ×1
+- IEEE 802.11u · ×1
+- IEEE 802.11v · ×1
+- IEEE 802.11w · ×1
+- IEEE 802.11y · ×1
+- IEEE 802.11z · ×1
+- IEEE 802.12 · ×1
+- IEEE 802.13 · ×1
+- IEEE 802.14 · ×1
+- IEEE 802.15 · ×1
+- IEEE 802.15.2 · ×1
+- IEEE 802.15.3 · ×1
+- IEEE 802.15.5 · ×1
+- IEEE 802.15.6 · ×1
+- IEEE 802.15.7 · ×1
+- IEEE 802.16.1 · ×1
+- IEEE 802.16.2 · ×1
+- IEEE 802.17 · ×1
+- IEEE 802.18 · ×1
+- IEEE 802.19 · ×1
+- IEEE 802.1AX · ×1
+- IEEE 802.1D · ×1
+- IEEE 802.20 · ×1
+- IEEE 802.23 · ×1
+- IEEE 802.24 · ×1
+- IEEE 802.6 · ×1
+- IEEE 802.7 · ×1
+- IEEE 802.8 · ×1
+- IEEE 802.9 · ×1
+- IEEE CertifAIEd™ Professional Certification · ×1
+- IEEE Conformity Assessment Program · ×1
+- IEEE Milestone Celebration at IEEE TV · ×1
+- IEEE Online Age Verification Certification Program · ×1
+- IEEE SA Beyond Standards Blog · ×1
+- IEEE SA Copyright Policy · ×1
+- IEEE SA Entity Membership · ×1
+- IEEE SA Membership for Individuals · ×1
+- IEEE Standards Association · ×1
+- IEEE Standards Association Awards · ×1
+- IEEE standards · ×1
+- IEEE-SA · ×1
+- IETF · ×1
+- IGMP · ×1
+- IP · ×1
+- IP IPv4 · ×1
+- IPX · ×1
+- IPsec · ×1
+- IPv4 · ×1
+- IPv6 · ×1
+- IR · ×1
+- IR [ A ] · ×1
+- IS-95 · ×1
+- IS-IS · ×1
+- ISBN · ×1
+- ISM band · ×1
+- ISM bands · ×1
+- ISO/IEC 10165-4 · ×1
+- ISSN · ×1
+- ITU-T G.hn DLL · ×1
+- ITU-T G.hn PHY · ×1
+- ITU-T V-Series · ×1
+- In ­ door · ×1
+- Industrial · ×1
+- Industrial Scientific Medical frequency band · ×1
+- Industry Affiliate Network · ×1
+- Industry Connections Committee · ×1
+- Institute of Electrical and Electronics Engineers · ×1
+- Interfaces · ×1
+- Internet · ×1
+- IoT · ×1
+- IrDA · ×1
+- IsoEthernet · ×1
+- JSTOR · ×1
+- Jumbos · ×1
+- K-12 Districts Look to Upgrade to Wi-Fi 6 · ×1
+- L2TP · ×1
+- LAN · ×1
+- LAPB · ×1
+- LLC sublayer · ×1
+- LSI Corporation · ×1
+- Latest version · ×1
+- LattisNet · ×1
+- Length · ×1
+- Li-Fi · ×1
+- Light · ×1
+- Linksys WRT54GS · ×1
+- List of all Wi-Fi Chipset Vendors · ×1
+- Low probability of intercept · ×1
+- MAC · ×1
+- MAC address · ×1
+- MAC layer · ×1
+- MAC sublayer · ×1
+- MAN · ×1
+- MANs · ×1
+- MAU · ×1
+- MC-CDMA · ×1
+- MDI · ×1
+- MIBs · ×1
+- MII · ×1
+- MIME · ×1
+- MIMO · ×1
+- MU-MIMO · ×1
+- Main articles · ×1
+- Major concepts · ×1
+- Media · ×1
+- Media Access Control · ×1
+- Medical Devices Cybersecurity · ×1
+- Mesh networking · ×1
+- Metro · ×1
+- MiWi · ×1
+- Modulation · ×1
+- Modulation and Coding Scheme · ×1
+- Multi-user MIMO · ×1
+- MultiGigBASE-T1 · ×1
+- Multiple Registration Protocol · ×1
+- NCR Corporation · ×1
+- NETCONF · ×1
+- NFS · ×1
+- NNTP · ×1
+- NTP · ×1
+- Name · ×1
+- Named pipe · ×1
+- NetBIOS · ×1
+- Network layer · ×1
+- Nokia Labs · ×1
+- Nondiscrimination Policy · ×1
+- OC-768 · ×1
+- OFDM · ×1
+- OFDM system comparison table · ×1
+- OFDMA · ×1
+- OOK · ×1
+- OSI model · ×1
+- OTN · ×1
+- OTU3 · ×1
+- OWC · ×1
+- Official timelines of 802.11 standards from IEEE · ×1
+- Opportunities to Participate · ×1
+- Organization · ×1
+- Organizations · ×1
+- P1363 · ×1
+- P1699 · ×1
+- P1823 · ×1
+- P1906.1 · ×1
+- P802.1ARce · ×1
+- P802.1ASbt · ×1
+- P802.1Qbh · ×1
+- P802.1aa · ×1
+- P802.1af · ×1
+- P802.1p · ×1
+- P802.1r · ×1
+- P802.1y · ×1
+- P802.1z · ×1
+- P802.3ar · ×1
+- PDH · ×1
+- PGP · ×1
+- PHY · ×1
+- PLIP · ×1
+- PLP · ×1
+- PMD · ×1
+- PN · ×1
+- PON · ×1
+- PPM · ×1
+- PPP · ×1
+- PPTP · ×1
+- PTP · ×1
+- Part 15 · ×1
+- Part 97 · ×1
+- Passive Optical Networks · ×1
+- Passive Wi-Fi · ×1
+- Physical layer · ×1
+- Power · ×1
+- Power over Data Lines · ×1
+- Practices & Focuses Global Practices Overview · ×1
+- Process gain · ×1
+- Products & Programs Overview · ×1
+- Proposed · ×1
+- Q.922 LAPF · ×1
+- QAM · ×1
+- QUIC · ×1
+- Qat · ×1
+- Qav · ×1
+- Qay · ×1
+- Qaz · ×1
+- Qbb · ×1
+- QoS · ×1
+- Qualcomm · ×1
+- RADIUS · ×1
+- RC4 · ×1
+- RFCs · ×1
+- RS-232 · ×1
+- RS-449 · ×1
+- RTP · ×1
+- Rake receiver · ×1
+- Read More About the Evolution of Ethernet · ×1
+- Reference Broadcast Infrastructure Synchronization · ×1
+- Registration Authority Committee · ×1
+- Resources IEEE SA Beyond Standards Blog · ×1
+- Responsible Procurement of AI · ×1
+- Revision · ×1
+- SAP · ×1
+- SCTP · ×1
+- SDLC · ×1
+- SIP · ×1
+- SLIP · ×1
+- SMF · ×1
+- SMPP · ×1
+- SMTP · ×1
+- SNMP · ×1
+- SOCKS · ×1
+- SPX · ×1
+- SSH · ×1
+- SSI · ×1
+- SSID · ×1
+- STM-256 · ×1
+- Series · ×1
+- Session layer · ×1
+- Space Network · ×1
+- Speeds · ×1
+- Spread spectrum · ×1
+- Standard · ×1
+- Standards Access Standards · ×1
+- Standards Enabling Factory of the Future · ×1
+- Standards Related Products · ×1
+- Standards Related Products Overview · ×1
+- Standards Review Committee · ×1
+- StarLAN · ×1
+- Statistical multiplexing · ×1
+- Status · ×1
+- Strong Sustainability by Design · ×1
+- Sub 1 GHz · ×1
+- Sub 1 GHz</span>"}]]}'>S1G [ 35 ] · ×1
+- Subnetwork Access Protocol · ×1
+- Super Wi-Fi · ×1
+- Superseded · ×1
+- Synchronous · ×1
+- TCP · ×1
+- TD-CDMA · ×1
+- TLS · ×1
+- TSN to the Fore of the Transition to 5G with IEEE 802.1CM™ · ×1
+- TU · ×1
+- TV Whitespace · ×1
+- Telnet · ×1
+- The IEEE 802.3 Working Group · ×1
+- The National Electrical Safety Code® · ×1
+- Time-Sensitive Applications · ×1
+- Time-hopping spread spectrum · ×1
+- Time-sensitive Streams · ×1
+- Training & Development Overview · ×1
+- Transceivers · ×1
+- Transport layer · ×1
+- Type · ×1
+- UALink · ×1
+- UDP · ×1
+- UHF · ×1
+- USB · ×1
+- UWB · ×1
+- Ultra High Reliability</span>"}]]}'>UHR · ×1
+- Ultra-wideband · ×1
+- University of California · ×1
+- VHF · ×1
+- VLC · ×1
+- VN-Tag · ×1
+- Verizon · ×1
+- Very high throughput</span>"}]]}'>VHT -OFDM [ 24 ] · ×1
+- Vic Hayes · ×1
+- View More Press Releases · ×1
+- View the Global Impact of IEEE’s 802 Standards · ×1
+- Virtual Bridged Local Area Networks · ×1
+- W-CDMA · ×1
+- WLAN · ×1
+- WPAN · ×1
+- Wake Up Radio</span>"}]]}'>WUR [ G ] · ×1
+- WaveLAN · ×1
+- Waveform · ×1
+- Wayback Machine · ×1
+- White spaces · ×1
+- Wi-Fi 4 · ×1
+- Wi-Fi 5 · ×1
+- Wi-Fi 6E · ×1
+- Wi-Fi 8 · ×1
+- Wi-Fi 8 [ 5 ] [ 6 ] [ 7 ] · ×1
+- Wi-Fi Alliance · ×1
+- Wi-Fi certified · ×1
+- Wi-Fi deauthentication attack · ×1
+- Wi-Fi operating system support · ×1
+- WiMAX · d · e · ×1
+- Wibree · ×1
+- Wibree or Bluetooth low energy · ×1
+- Wired Equivalent Privacy · ×1
+- Wireless LAN · ×1
+- Wireless PAN · ×1
+- Wireless USB · ×1
+- Wireless local area networks · ×1
+- WirelessHART · ×1
+- X.21 · ×1
+- X.225 [ 1 ] · ×1
+- X.25 · ×1
+- X.25 LAPB · ×1
+- X.25 PLP · ×1
+- X2 · ×1
+- XAUI · ×1
+- XDR · ×1
+- XENPAK · ×1
+- XENPAK / X2 · ×1
+- XFP · ×1
+- XGMII · ×1
+- YANG · ×1
+- aa · ×1
+- ab · ×1
+- ac · ×1
+- ad · ×1
+- ae · ×1
+- af · ×1
+- ag · ×1
+- ah · ×1
+- ai · ×1
+- aj · ×1
+- ak · ×1
+- an · ×1
+- aq · ×1
+- at · ×1
+- attenuated · ×1
+- au · ×1
+- av · ×1
+- ax · ×1
+- ay · ×1
+- az · ×1
+- ba · ×1
+- bands · ×1
+- bb · ×1
+- bc · ×1
+- bd · ×1
+- be · ×1
+- bf · ×1
+- bh · ×1
+- bi · ×1
+- bk · ×1
+- bn · ×1
+- bt · ×1
+- bu · ×1
+- by · ×1
+- bz · ×1
+- ca · ×1
+- cb · ×1
+- cc · ×1
+- cd · ×1
+- ce · ×1
+- cg · ×1
+- ch · ×1
+- ck · ×1
+- cm · ×1
+- cn · ×1
+- computer networks · ×1
+- cp · ×1
+- cq · ×1
+- cr · ×1
+- cs · ×1
+- ct · ×1
+- cu · ×1
+- cv · ×1
+- cw · ×1
+- cx · ×1
+- cy · ×1
+- cz · ×1
+- dB · ×1
+- da · ×1
+- datagrams · ×1
+- db · ×1
+- dd · ×1
+- de · ×1
+- df · ×1
+- direct-sequence · ×1
+- discuss · ×1
+- doi · ×1
+- dubious · ×1
+- est · ×1
+- goodput · ×1
+- half-duplex · ×1
+- hubs · ×1
+- iOS · ×1
+- improve this section · ×1
+- infrared · ×1
+- interference in the 2.4-GHz band · ×1
+- internetworking among 802 LANs · ×1
+- laptops · ×1
+- local area networks · ×1
+- medium access control · ×1
+- microseconds · ×1
+- microwave · ×1
+- millimetre-wave · ×1
+- mmWave · ×1
+- modulation · ×1
+- n · ×1
+- personal area networks · ×1
+- protocol layers above the MAC and LLC layers · ×1
+- routers · ×1
+- throughput · ×1
+- timeline · ×1
+- wireless LAN · ×1
+- wireless MAN · ×1
+- wireless PAN · ×1
+- wireless RAN · ×1
+- wireless coexistence · ×1

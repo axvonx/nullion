@@ -3,20 +3,29 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 > Any named rule or method for approximating a definite integral numerically from function samples.
 
 ## Off-by-one
-- trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid (auto)
+- trapezoidal rule | trapezoid rule | trapezium rule | trapezoidal | trapezoid | Composite trapezoidal rule (auto)
+- Rectangle rule (auto)
 
 ## Works on my machine
-- tanh–sinh quadrature | tanh-sinh quadrature
+- tanh–sinh quadrature | tanh-sinh quadrature | Double-exponential quadrature | Double Exponential Integration
 
 ## Null pointer exception
 - Gauss–Legendre quadrature | Gauss-Legendre quadrature | Gauss–Legendre | Legendre quadrature (auto)
-- Simpson's rule | Simpson rule | Simpson's | Simpson quadrature | Simpson's 1/3 rule (auto)
+- Simpson's rule | Simpson rule | Simpson's | Simpson quadrature | Simpson's 1/3 rule | Composite Simpson's rule (auto)
 - Romberg integration | Romberg method | Romberg quadrature | Romberg (auto)
 - midpoint rule | midpoint rectangle rule | midpoint quadrature (auto)
 - Gaussian quadrature | Gauss quadrature (auto)
 
+## Memory leak
+- Adaptive Simpson's method (auto)
+- Romberg's method (auto)
+
 ## Race condition
 - Sobol' sequence | LPτ sequence (auto)
+- Chebyshev quadrature (auto)
+- Gregory's formula (auto)
+- Lebedev quadrature (auto)
+- Patterson quadrature (auto)
 
 ## Heisenbug
 - sinh–sinh quadrature | sinh-sinh quadrature (auto)
@@ -74,7 +83,23 @@ id: numerical-quadrature-rule · domain: data-graphics-algorithms · status: app
 - sparse-grid quadrature (auto)
 - van den Bos quadrature | van den Bos rule (auto)
 - exp–sinh quadrature | exp-sinh quadrature (auto)
+- Chebyshev–Radau quadrature (auto)
+- Woolhouse's Formulas (auto)
 
 ## Bit Flip
 - Bode's rule
   note: 'Bode's rule' is a misnomer for Boole's rule, spread by a typographical error in Abramowitz and Stegun's Handbook of Mathematical Functions (p. 886), as MathWorld notes.
+
+## Inbox
+- Adaptive quadrature (suggested: npe)
+- Bayesian quadrature (suggested: race)
+- Gauss-Jacobi mechanical quadrature (suggested: heisenbug)
+- Quasi-Monte Carlo integration (suggested: leak)
+- Riemann sum (suggested: off-by-one)
+- Sparse grids (suggested: race)
+- Quasi-Monte Carlo methods (suggested: leak)
+- Recursive Monotone Stable Quadrature (suggested: heisenbug)
+- Chebyshev–Gauss (suggested: race)
+- Cubature (suggested: leak)
+- Radau (suggested: leak)
+- T-Integration (suggested: heisenbug)

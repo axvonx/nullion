@@ -1,0 +1,3963 @@
+# Missed-guess triage: serialization-format.md (2026-12-07)
+
+## serialization-format · Name a data serialization format
+
+- 0012d99 (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 1d-interleaved-parityfec (×1): not an answer: An IANA media type for forward error correction packets, not a data serialization format.
+- 2's complement (×1): not an answer: A number representation scheme, not a serialization format.
+- 2. Writing the least-significant 7 bits (×1): not an answer: Page text, not a format name.
+- 2e7f39f (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 3. Right-shifting 7 bits (×1): not an answer: Page text, not a format name.
+- 32-bit values (×1): not an answer: A generic description of value width, not a format.
+- 3GPP CT1 Working Group (×1): not an answer: A standards body working group, not a format.
+- 3GPP TSG SA WG4 (×1): not an answer: A standards body working group, not a format.
+- 3GPP_TSG_CT_WG1&LIST.ETSI.ORG (×1): not an answer: A mailing list address, not a format.
+- 3GPP_TSG_SA_WG4&list.etsi.org (×1): not an answer: A mailing list address, not a format.
+- 3MF Consortium (×1): not an answer: An industry organization, not a format; the 3MF file format itself is not what was typed.
+- 3gpp-mbs-object-manifest+json (×1): not an answer: A domain-specific 3GPP JSON payload schema identifier, not a general serialization format.
+- 3gpp-mbs-user-service-descriptions+json (×1): not an answer: A domain-specific 3GPP JSON payload schema identifier, not a general serialization format.
+- 3gpp-media-delivery-metrics-report+json (×1): not an answer: A domain-specific 3GPP JSON payload schema identifier, not a general serialization format.
+- 3gppHal+json (×1): **to the Inbox** as 3GPP HAL+JSON (heisenbug): A 3GPP profile of HAL, a named convention for encoding hypermedia as JSON.
+- 3gppHalForms+json (×1): **to the Inbox** as 3GPP HAL-FORMS+JSON (heisenbug): A 3GPP profile of HAL-FORMS, a named JSON-based hypermedia encoding.
+- 47b3d3b (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 4acf83b (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 4aff119 (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 52e2177 (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 64-bit values (×1): not an answer: A generic description of value width, not a format.
+- 796ed68 (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 7a53b0a (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 7b1ee31 (×1): not an answer: A hexadecimal string, likely a commit hash, not a format.
+- 95133dd (×1): not an answer: Looks like a git commit hash, not a data format.
+- A.H.Francis&open.ac.uk (×1): not an answer: An email-style address, not a serialization format.
+- AC Mahendran (×1): not an answer: A person's name.
+- ARPA Registry (×1): not an answer: An internet registry organization, not a data format.
+- AS207960 Cyfyngedig (×1): not an answer: A company name, not a data format.
+- ASTM International (×1): not an answer: A standards organization, not a data format.
+- ATRAC-ADVANCED-LOSSLESS (×1): not an answer: A Sony audio codec, not a serialization format.
+- Abdullah Jamal Aldahshan (×1): not an answer: A person's name.
+- Abdulrahman Waleed (×1): not an answer: A person's name.
+- Abi (×1): not an answer: Not a known serialization format.
+- About (×1): not an answer: Web page text, not a format.
+- About Us (×1): not an answer: Web page text, not a format.
+- Abstract (×1): not an answer: Page text or a document section, not a format.
+- Abuse Information (×1): not an answer: Web page text, not a format.
+- Accessibility (×1): not an answer: Web page text, not a format.
+- Adrian Föder (×1): not an answer: A person's name.
+- Advanced Television Systems Committee (×1): not an answer: A standards body, not a data format.
+- Ahmad NoorMohammed Athania (×1): not an answer: A person's name.
+- Ai Media Format (×1): not an answer: Not a recognized serialization format; it reads as a generic phrase.
+- Aidan Murdock (×1): not an answer: A person's name.
+- Akinori Taya (×1): not an answer: A person's name.
+- Al Brown (×1): not an answer: A person's name.
+- Alan Francis (×1): not an answer: A person's name.
+- Alan Johnson (×1): not an answer: A person's name.
+- Alex Crawford (×1): not an answer: A person's name.
+- Alex Devasia (×1): not an answer: A person's name, not a data serialization format.
+- Alex Dubov (×1): not an answer: A person's name, not a data serialization format.
+- Alex Sibilev (×1): not an answer: A person's name, not a data serialization format.
+- Alexander Ivanov (×1): not an answer: A person's name, not a data serialization format.
+- Alexander Jegulsky (×1): not an answer: A person's name, not a data serialization format.
+- Alexandra Blasgen (×1): not an answer: A person's name, not a data serialization format.
+- Alexey Meandrov (×1): not an answer: A person's name, not a data serialization format.
+- Alexey Melnikov (×1): not an answer: A person's name, not a data serialization format.
+- Alexis Tamas (×1): not an answer: A person's name, not a data serialization format.
+- Ali Teffahi (×1): not an answer: A person's name, not a data serialization format.
+- Allan Sendagi (×1): not an answer: A person's name, not a data serialization format.
+- Allen Gillam (×1): not an answer: A person's name, not a data serialization format.
+- Allen K. Kabayama (×1): not an answer: A person's name, not a data serialization format.
+- Alliance for Open Media (×1): not an answer: An industry consortium, not a data serialization format.
+- Aloke Gupta (×1): not an answer: A person's name, not a data serialization format.
+- Aloke_Gupta&ex.cv.hp.com (×1): not an answer: An email-style address, not a data serialization format.
+- Amir Gaash (×1): not an answer: A person's name, not a data serialization format.
+- Amir Herzberg (×1): not an answer: A person's name, not a data serialization format.
+- Amit Kumar Gupta (×1): not an answer: A person's name, not a data serialization format.
+- An overview of ASN.1 [ 92 ] (×1): not an answer: Citation-style page text about ASN.1, not a format name.
+- Anand Jahagirdar (×1): not an answer: A person's name, not a data serialization format.
+- Anand.Jahagirdar&karkinos.in (×1): not an answer: An email-style address, not a data serialization format.
+- Anatoly Techtonik (×1): not an answer: A person's name, not a data serialization format.
+- Anders Eknert (×1): not an answer: A person's name, not a data serialization format.
+- Anders Hansson (×1): not an answer: A person's name, not a data serialization format.
+- Anders Sandholm (×1): not an answer: A person's name, not a data serialization format.
+- Andreas Hubel (×1): not an answer: A person's name, not a data serialization format.
+- Andreas Molzer (×1): not an answer: A person's name, not a data serialization format.
+- Andrew Block (×1): not an answer: A person's name, not a data serialization format.
+- Andrew Burt (×1): not an answer: A person's name, not a data serialization format.
+- Andrew David Kendall (×1): not an answer: A person's name, not a data serialization format.
+- Andrey Galkin (×1): not an answer: A person's name, not a data serialization format.
+- Andy Miller (×1): not an answer: A person's name, not a data serialization format.
+- Andy Mutz (×1): not an answer: A person's name, not a data serialization format.
+- Ann McLaughlin (×1): not an answer: A person's name, not a data serialization format.
+- Anna Milan (×1): not an answer: A person's name, not a data serialization format.
+- Anne van Kesteren (×1): not an answer: A person's name, not a data serialization format.
+- Anton Medvedev (×1): not an answer: A person's name, not a data serialization format.
+- Anton Sokolov (×1): not an answer: A person's name, not a data serialization format.
+- Apache Arrow Project Management Committee (×1): not an answer: Names a governance committee, not the Apache Arrow format itself.
+- Apache Parquet Project Management Committee (×1): not an answer: Names a governance committee, not the Parquet format itself.
+- April Gandert (×1): not an answer: A person's name, not a data serialization format.
+- Archiplexus Architects LLC (×1): not an answer: A company name, not a data serialization format.
+- Archive (×1): not an answer: A generic word for a store of files, not a named serialization format.
+- Aria Barak (×1): not an answer: A person's name, not a data serialization format.
+- Arild Fuldseth (×1): not an answer: A person's name, not a data serialization format.
+- Arild.Fuldseth&fast.no (×1): not an answer: An email-style address, not a data serialization format.
+- Armands Strazds (×1): not an answer: A person's name, not a data serialization format.
+- Arne Gerdes (×1): not an answer: A person's name, not a data serialization format.
+- Arno Schoedl (×1): not an answer: A person's name, not a data serialization format.
+- Artem Sladkih (×1): not an answer: A person's name, not a data serialization format.
+- Arthit Suriyawongkul (×1): not an answer: A person's name, not a data serialization format.
+- Asang Dani (×1): not an answer: A person's name, not a data serialization format.
+- AsyncAPI Initiative (×1): not an answer: An organization that maintains the AsyncAPI specification, which describes event-driven APIs rather than serializing data.
+- Athan Billias (×1): not an answer: A person's name, not a data serialization format.
+- Attila Babits (×1): not an answer: A person's name, not a data serialization format.
+- Audio Engineering Society (×1): not an answer: A professional society for audio engineering, not a data format.
+- AutomationML e.V (×1): not an answer: The association that maintains the AutomationML standard, not the format itself.
+- Avi Primo (×1): not an answer: A person's name, not a data serialization format.
+- Axel Ferrazzini (×1): not an answer: A person's name, not a data serialization format.
+- Azalea Gardenia (×1): not an answer: A person's name or plant, not a data serialization format.
+- Back to Abstract (×1): not an answer: Page text or a phrase, not a data serialization format.
+- Bayard Kohlhepp (×1): not an answer: A person's name, not a data serialization format.
+- Bediako George (×1): not an answer: A person's name, not a data serialization format.
+- Ben Brown (×1): not an answer: A person's name, not a data serialization format.
+- Ben Hinman (×1): not an answer: A person's name, not a data serialization format.
+- Ben Ramsey (×1): not an answer: A person's name, not a data serialization format.
+- Ben Simon (×1): not an answer: A person's name, not a data serialization format.
+- Ben van Hartingsveldt (×1): not an answer: A person's name, not a data serialization format.
+- BenS&crt.com (×1): not an answer: A website domain, not a data serialization format.
+- Benedikt Muessig (×1): not an answer: A person's name, not a data serialization format.
+- Benja Fallenstein (×1): not an answer: A person's name, not a data serialization format.
+- Benjamin Goering (×1): not an answer: A person's name, not a data serialization format.
+- Benjamin Israel (×1): not an answer: A person's name, not a data serialization format.
+- Benson Margulies (×1): not an answer: A person's name, not a data serialization format.
+- Bernd Wenzel (×1): not an answer: A person's name, not a data serialization format.
+- Betsy Fanning (×1): not an answer: A person's name, not a data serialization format.
+- Bill Fenner (×1): not an answer: A person's name, not a data serialization format.
+- Bill Janssen (×1): not an answer: A person's name, not a data serialization format.
+- Bill Kidwell (×1): not an answer: A person's name, not a data serialization format.
+- Bill Wohler (×1): not an answer: A person's name, not a data serialization format.
+- Bindu Rama Rao (×1): not an answer: A person's name, not a data serialization format.
+- Biplab Sarkar (×1): not an answer: A person's name, not a data serialization format.
+- Biplab&nemetschek.net (×1): not an answer: A name fused with a domain fragment, not a data serialization format.
+- Bjorn Wennerstrom (×1): not an answer: A person's name, not a data serialization format.
+- Björn Blissing (×1): not an answer: A person's name, not a data serialization format.
+- Björn Harrtell (×1): not an answer: A person's name, not a data serialization format.
+- Blake Thompson (×1): not an answer: A person's name, not a data serialization format.
+- Bob Pentecost (×1): not an answer: A person's name, not a data serialization format.
+- Boris Opalic (×1): not an answer: A person's name, not a data serialization format.
+- Boris Rabinovitch (×1): not an answer: A person's name, not a data serialization format.
+- Bra (×1): not an answer: A fragment or word that is not a data serialization format.
+- Brad Chase (×1): not an answer: A person's name, not a data serialization format.
+- Brad Turner (×1): not an answer: A person's name, not a data serialization format.
+- Braden N. McDaniel (×1): not an answer: A person's name, not a data serialization format.
+- Brent Moore (×1): not an answer: A person's name, not a data serialization format.
+- Brett McDowell (×1): not an answer: A person's name, not a data serialization format.
+- Brian Korver (×1): not an answer: A person's name, not a data serialization format.
+- Brian McColgan (×1): not an answer: A person's name, not a data serialization format.
+- Brijesh Kumar (×1): not an answer: A person's name, not a data serialization format.
+- Broadband Forum (×1): not an answer: An industry standards organization, not a data serialization format.
+- Bruce Martin (×1): not an answer: A person's name, not a format.
+- Bruce Tantlinger (×1): not an answer: A person's name, not a format.
+- Bryan Blank (×1): not an answer: A person's name, not a format.
+- Bryan Sullivan (×1): not an answer: A person's name, not a format.
+- Bryn Rhodes (×1): not an answer: A person's name, not a format.
+- C. Titus Brown (×1): not an answer: A person's name, not a format.
+- CALS-1840 (×1): **to the Inbox** (judge unsure) as CALS-1840 (heisenbug): Likely refers to MIL-STD-1840 technical data interchange, which is unclear as a serialization format.
+- CDFX+XML (×1): **to the Inbox** as CDFX (race): CDFX is the XML encoding of NASA's Common Data Format (CDF).
+- CHATRAS Bruno (×1): not an answer: A person's name, not a format.
+- CLamb&pvimage.com (×1): not an answer: A website-style string, not a format.
+- CSTAdata+xml (×1): **to the Inbox** as CSTA data+XML (heisenbug): A media type for CSTA data, which is an XML-based encoding.
+- CSV b (×1): not an answer: Not a recognized format; appears to be a malformed CSV reference.
+- CWL Project (×1): not an answer: Common Workflow Language is a project that uses YAML/JSON, not a serialization format itself.
+- Cao (×1): not an answer: A person's name, not a format.
+- Carl Anderson (×1): not an answer: A person's name, not a format.
+- Carolyn Hull (×1): not an answer: A person's name, not a format.
+- Cas (×1): not an answer: Not a recognized serialization format.
+- Casper Joost Eyckelhof (×1): not an answer: A person's name, not a format.
+- Catherine E. White (×1): not an answer: A person's name, not a format.
+- CelB (×1): not an answer: Not a recognized serialization format.
+- Center for Mobile Learning with Digital Technology (×1): not an answer: An organization, not a data serialization format.
+- Chad Trabant (×1): not an answer: A person's name, not a format.
+- Chaitanya Kumar Arra (×1): not an answer: A person's name, not a format.
+- Chandrashekhara Anantharamu (×1): not an answer: A person's name, not a format.
+- Charles Engelke (×1): not an answer: A person's name, not a data serialization format.
+- Charles P. Lamb (×1): not an answer: A person's name, not a data serialization format.
+- Charles Plessy (×1): not an answer: A person's name, not a data serialization format.
+- Chet Ensign (×1): not an answer: A person's name, not a data serialization format.
+- Chris Bartram (×1): not an answer: A person's name, not a data serialization format.
+- Chris Charabaruk (×1): not an answer: A person's name, not a data serialization format.
+- Chris Eich (×1): not an answer: A person's name, not a data serialization format.
+- Chris Hood (×1): not an answer: A person's name, not a data serialization format.
+- Chris Rae (×1): not an answer: A person's name, not a data serialization format.
+- Chris Solc (×1): not an answer: A person's name, not a data serialization format.
+- Christian Grothoff (×1): not an answer: A person's name, not a data serialization format.
+- Christian Herrero-Veron (×1): not an answer: A person's name, not a data serialization format.
+- Christian Mercat (×1): not an answer: A person's name, not a data serialization format.
+- Christian Trosclair (×1): not an answer: A person's name, not a data serialization format.
+- Christian V. Sciberras (×1): not an answer: A person's name, not a data serialization format.
+- Christian.Mercat&univ-montp2.fr (×1): not an answer: An email-like address, not a data serialization format.
+- Christopher Brooks (×1): not an answer: A person's name, not a data serialization format.
+- Christopher Gales (×1): not an answer: A person's name, not a data serialization format.
+- Christopher Smith (×1): not an answer: A person's name, not a data serialization format.
+- Christopher Snazell (×1): not an answer: A person's name, not a data serialization format.
+- Christopher Whitlow (×1): not an answer: A person's name, not a data serialization format.
+- Chunyun Xiong (×1): not an answer: A person's name, not a data serialization format.
+- Claire D'Esclercs (×1): not an answer: A person's name, not a data serialization format.
+- Clemens Ladisch (×1): not an answer: A person's name, not a data serialization format.
+- Clemens Portele (×1): not an answer: A person's name, not a data serialization format.
+- Cliff Gauntlett (×1): not an answer: A person's name, not a data serialization format.
+- CloudEvents Maintainers (×1): not an answer: A group of people who maintain the CloudEvents spec, not a format itself.
+- Coalition for Content Provenance and Authenticity (×1): not an answer: An organization that works on content provenance, not a data format.
+- Connor Horman (×1): not an answer: A person's name, not a data serialization format.
+- Consumer Technology Association (×1): not an answer: A trade association, not a data serialization format.
+- Contact (×1): not an answer: A common word or contact record, not a named serialization format.
+- Copyright (×1): not an answer: A legal concept, not a data serialization format.
+- Craig Bradney (×1): not an answer: A person's name, not a data serialization format.
+- Craig Bruce (×1): not an answer: A person's name, not a data serialization format.
+- Crindzebra Sjimo (×1): not an answer: A person's name, not a data serialization format.
+- Curtis Parks (×1): not an answer: A person's name, not a data serialization format.
+- Cynthia Revström (×1): not an answer: A person's name, not a data serialization format.
+- Cyril Concolato (×1): not an answer: A person's name, not a data serialization format.
+- Cüneyt Öztürk (×1): not an answer: A person's name, not a data serialization format.
+- DICOM Standard Committee (×1): not an answer: A standards body; DICOM itself is a format but this names the committee.
+- DICOM Working Group 17 Chairs (×1): not an answer: A group of people, not a data serialization format.
+- Dali Zheng (×1): not an answer: A person's name, not a data serialization format.
+- Dan Bradley (×1): not an answer: A person's name, not a data serialization format.
+- Dan DuFeu (×1): not an answer: A person's name, not a data serialization format.
+- Dan Nurmi (×1): not an answer: A person's name, not a data serialization format.
+- Dan Plastina (×1): not an answer: A person's name, not a data serialization format.
+- Dana Tripp (×1): not an answer: A person's name, not a data serialization format.
+- Daniel Fett (×1): not an answer: A person's name, not a data serialization format.
+- Daniel Mould (×1): not an answer: A person's name, not a data serialization format.
+- Daniel Schneider (×1): not an answer: A person's name, not a data serialization format.
+- Daniel Shelton (×1): not an answer: A person's name, not a data serialization format.
+- Daniel Sims (×1): not an answer: A person's name, not a data serialization format.
+- Daniel Čejchan (×1): not an answer: A person's name, not a data serialization format.
+- Daniel_Flassig (×1): not an answer: A person's name, not a data serialization format.
+- Dave Crocker (×1): not an answer: A person's name, not a data serialization format.
+- Dave Manning (×1): not an answer: A person's name, not a data serialization format.
+- Dave Robin (×1): not an answer: A person's name, not a data serialization format.
+- David Applebaum (×1): not an answer: A person's name, not a data serialization format.
+- David Atkins (×1): not an answer: A person's name, not a data serialization format.
+- David Brossard (×1): not an answer: A person's name, not a data serialization format.
+- David Clunie (×1): not an answer: A person's name, not a data serialization format.
+- David Faure (×1): not an answer: A person's name, not a data serialization format.
+- David Furbeck (×1): not an answer: A person's name, not a data serialization format.
+- David Glazer (×1): not an answer: A person's name, not a data serialization format.
+- David Guy (×1): not an answer: A person's name, not a data serialization format.
+- David Keaton (×1): not an answer: A person's name, not a data serialization format.
+- David Lee Lambert (×1): not an answer: A person's name, not a data serialization format.
+- David M. Anderson (×1): not an answer: A person's name, not a data serialization format.
+- David Matthewman (×1): not an answer: A person's name, not a data serialization format.
+- David Neto (×1): not an answer: A person's name, not a data serialization format.
+- David Parker (×1): not an answer: A person's name, not a data serialization format.
+- David Petersen (×1): not an answer: A person's name, not a data serialization format.
+- David Riccitelli (×1): not an answer: A person's name, not a data serialization format.
+- David Sarfatti (×1): not an answer: A person's name, not a data serialization format.
+- David Singer (×1): not an answer: A person's name, not a data serialization format.
+- David Underdown (×1): not an answer: A personal name, not a data serialization format.
+- David Waltermire (×1): not an answer: A personal name, not a data serialization format.
+- Dean Slawson (×1): not an answer: A personal name, not a data serialization format.
+- Debian Policy mailing list (×1): not an answer: A mailing list, not a data serialization format.
+- Delton Rowe (×1): not an answer: A personal name, not a data serialization format.
+- Derek Smith (×1): not an answer: A personal name, not a data serialization format.
+- Deut.li (×1): not an answer: A website domain, not a data serialization format.
+- Devyn Collier Johnson (×1): not an answer: A personal name, not a data serialization format.
+- DevynCJohnson&Gmail.com (×1): not an answer: An email address, not a data serialization format.
+- Dick Brooks (×1): not an answer: A personal name, not a data serialization format.
+- Dick Floersch (×1): not an answer: A personal name, not a data serialization format.
+- DigitalPreservation&nationalarchives.gsi.gov.uk (×1): not an answer: An email address, not a data serialization format.
+- Director of Standards Development (×1): not an answer: A job title, not a data serialization format.
+- Dirk DiGiorgio-Haag (×1): not an answer: A personal name, not a data serialization format.
+- Dirk Farin (×1): not an answer: A personal name, not a data serialization format.
+- Displaced Micro-Mesh SDK Support (×1): not an answer: A support team name, not a data serialization format.
+- DisplacedMicroMesh-SDK-support&nvidia.com (×1): not an answer: An email address, not a data serialization format.
+- Divon Lan (×1): not an answer: A personal name, not a data serialization format.
+- Dmytro Yunchyk (×1): not an answer: A personal name, not a data serialization format.
+- Domain Names (×1): not an answer: A DNS concept, not a data serialization format.
+- Domains (×1): not an answer: A DNS concept, not a data serialization format.
+- Dominique Sandoz (×1): not an answer: A personal name, not a data serialization format.
+- Don Wright (×1): not an answer: A personal name, not a data serialization format.
+- Donald E. Eastlake 3rd (×1): not an answer: A personal name, not a data serialization format.
+- Donald L. Mendelson (×1): not an answer: A personal name, not a data serialization format.
+- Dongwook Kim (×1): not an answer: A person's name, not a data serialization format.
+- Doug R. Serres (×1): not an answer: A person's name, not a data serialization format.
+- Dovid Lubin (×1): not an answer: A person's name, not a data serialization format.
+- Download PDF (×1): not an answer: A UI action label, not a named format.
+- Dr. Jun Tian (×1): not an answer: A person's name, not a data serialization format.
+- Drawoble (×1): not an answer: Not a recognised data serialization format.
+- Drop-in JSON replacement (×1): not an answer: A generic descriptive phrase, not a named format.
+- ECMA-404 (×1): **to the Inbox** as ECMA-404 (race): The ECMA standard specifying JSON, a text-based data interchange format.
+- EDI-consent (×1): not an answer: Not a recognised format; EDI alone is a format family but this phrase is not a name for one.
+- EPUB 3 Working Group (×1): not an answer: A standards body, not a data format.
+- EVRC-QCP (×1): not an answer: An audio codec and file container, not a format for structured data serialization.
+- Ebrahim Shafiei (×1): not an answer: A person's name, not a data serialization format.
+- Eclipse Ditto developers (×1): not an answer: A group of people, not a data format.
+- Ecma International Helpdesk (×1): not an answer: A support desk of a standards body, not a data format.
+- Eduardo Rodrigues (×1): not an answer: A person's name, not a data serialization format.
+- Edwin Heredia (×1): not an answer: A person's name, not a data serialization format.
+- Edwin Spradley (×1): not an answer: A person's name, not a data serialization format.
+- Efficient encoding rules for ASN.1-based protocols [ 88 ] (×1): not an answer: A descriptive phrase with a citation marker, not a format name.
+- Egbert von Frankenberg (×1): not an answer: A person's name, not a data serialization format.
+- Ehud Shapiro (×1): not an answer: A person's name, not a data serialization format.
+- Electronic Zombie (×1): not an answer: A joke or unrelated term, not a data format.
+- Eli Grey (×1): not an answer: A person's name, not a data serialization format.
+- Elliott Brown (×1): not an answer: A person's name, not a data serialization format.
+- EmergencyCallData.Comment+xml (×1): **to the Inbox** as EmergencyCallData.Comment+xml (race): A registered MIME type (RFC 7852) for XML-encoded emergency call data.
+- EmergencyCallData.Control+xml (×1): **to the Inbox** as EmergencyCallData.Control+xml (race): A registered MIME type (RFC 7852) for XML-encoded emergency call control data.
+- EmergencyCallData.DeviceInfo+xml (×1): not an answer: A MIME content type for one eCall payload (RFC 7852), not a named serialization format.
+- EmergencyCallData.LegacyESN+json (×1): not an answer: A MIME content type naming one eCall payload, not a serialization format.
+- EmergencyCallData.ProviderInfo+xml (×1): not an answer: A MIME content type for one eCall payload (RFC 7852), not a serialization format.
+- EmergencyCallData.ServiceInfo+xml (×1): not an answer: A MIME content type for one eCall payload (RFC 7852), not a serialization format.
+- EmergencyCallData.SubscriberInfo+xml (×1): not an answer: A MIME content type for one eCall payload (RFC 7852), not a serialization format.
+- EmergencyCallData.VEDS+xml (×1): not an answer: A MIME content type for one eCall payload (RFC 7852), not a serialization format.
+- EmergencyCallData.cap+xml (×1): not an answer: A MIME content type labelling a CAP payload inside eCall data, not a format name itself.
+- EmergencyCallData.eCall.MSD (×1): **to the Inbox** as eCall MSD (heisenbug): The eCall Minimum Set of Data (EN 15722) is a named structured data set encoded as ASN.1 bytes.
+- Emily DUBS (×1): not an answer: A person's name, not a data serialization format.
+- Eric Bruno (×1): not an answer: A person's name, not a data serialization format.
+- Eric Fleischman (×1): not an answer: A person's name, not a data serialization format.
+- Eric Hamilton (×1): not an answer: A person's name, not a data serialization format.
+- Eric Ledoux (×1): not an answer: A person's name, not a data serialization format.
+- Eric Lengyel (×1): not an answer: A person's name, not a data serialization format.
+- Eric Prud'hommeaux (×1): not an answer: A person's name, not a data serialization format.
+- Eric Turcotte (×1): not an answer: A person's name, not a data serialization format.
+- Eric Wedel (×1): not an answer: A person's name, not a data serialization format.
+- Erik Ronström (×1): not an answer: A person's name, not a data serialization format.
+- Etay Szekely (×1): not an answer: A person's name, not a data serialization format.
+- Ewerson Silva (×1): not an answer: A person's name, not a data serialization format.
+- FIX Trading Community (×1): not an answer: Names the standards body that maintains FIX, not the FIX format itself.
+- Fawad Shaikh (×1): not an answer: A person's name, not a data serialization format.
+- Feiyu Xie (×1): not an answer: A person's name, not a data serialization format.
+- Fernando Daniel Garcia (×1): not an answer: A person's name, not a data serialization format.
+- Filip Navara (×1): not an answer: A person's name, not a data serialization format.
+- Filippo Valsorda (×1): not an answer: A person's name, not a serialization format.
+- Finn Rayk Gärtner (×1): not an answer: A person's name, not a serialization format.
+- FlatBuffers / FlexBuffers (×1): the model's name 'FlatBuffers' is already in the bank: FlatBuffers is Google's zero-copy binary serialization format, and FlexBuffers is its schemaless companion.
+- Format (×1): not an answer: A generic word, not a named serialization format.
+- Franck Lefevre (×1): not an answer: A person's name, not a serialization format.
+- Francois Pirsch (×1): not an answer: A person's name, not a serialization format.
+- Frank Cusack (×1): not an answer: A person's name, not a serialization format.
+- Frank Kilcommins (×1): not an answer: A person's name, not a serialization format.
+- Frank Patz (×1): not an answer: A person's name, not a serialization format.
+- Frank Rottmann (×1): not an answer: A person's name, not a serialization format.
+- Frank Schoonjans (×1): not an answer: A person's name, not a serialization format.
+- Frank Wiebeler (×1): not an answer: A person's name, not a serialization format.
+- Frank.Rottmann&web.de (×1): not an answer: An email address, not a serialization format.
+- Frantisek Kucera (×1): not an answer: A person's name, not a serialization format.
+- Franz Ombler (×1): not an answer: A person's name, not a serialization format.
+- Fred Waskiewicz (×1): not an answer: A person's name, not a serialization format.
+- Frederik Temmermans (×1): not an answer: A person's name, not a serialization format.
+- Fränz Friederes (×1): not an answer: A person's name, not a serialization format.
+- Fu Siyuan (×1): not an answer: A person's name, not a serialization format.
+- Fumio Tanabe (×1): not an answer: A person's name, not a serialization format.
+- GA4GH Secretariat (×1): not an answer: An organisational role, not a serialization format.
+- GSM-HR-08 (×1): not an answer: A speech codec designation, not a data serialization format.
+- Gaige Paulsen (×1): not an answer: A person's name, not a serialization format.
+- Ganeshprabhu Rajendran (×1): not an answer: A person's name, not a serialization format.
+- Gareth Davidson (×1): not an answer: A person's name, not a serialization format.
+- Gary Adams (×1): not an answer: A person's name, not a data serialization format.
+- Gary Clueit (×1): not an answer: A person's name, not a data serialization format.
+- Gary Ellison (×1): not an answer: A person's name, not a data serialization format.
+- Gary Sands (×1): not an answer: A person's name, not a data serialization format.
+- Gaurav Gupta (×1): not an answer: A person's name, not a data serialization format.
+- Gaurav&aumtrix.com (×1): not an answer: A malformed web address, not a data serialization format.
+- Gavin Peacock (×1): not an answer: A person's name, not a data serialization format.
+- Gayatri Aravindakumar (×1): not an answer: A person's name, not a data serialization format.
+- GeoGebra (×1): not an answer: A mathematics software package, not a data serialization format.
+- Geoff Ellison (×1): not an answer: A person's name, not a data serialization format.
+- George Williams (×1): not an answer: A person's name, not a data serialization format.
+- Gert Buettgenbach (×1): not an answer: A person's name, not a data serialization format.
+- Giacomo Guilizzoni (×1): not an answer: A person's name, not a data serialization format.
+- Gil Bernabeu (×1): not an answer: A person's name, not a data serialization format.
+- Gioele Stefano Luca Fierro (×1): not an answer: A person's name, not a data serialization format.
+- Giulio Zambon (×1): not an answer: A person's name, not a data serialization format.
+- Giuseppe Naccarato (×1): not an answer: A person's name, not a data serialization format.
+- Glen Turner (×1): not an answer: A person's name, not a data serialization format.
+- Glenn Forrester (×1): not an answer: A person's name, not a data serialization format.
+- Glenn Howes (×1): not an answer: A person's name, not a data serialization format.
+- Glenn Levitt (×1): not an answer: A person's name, not a data serialization format.
+- Glenn Parsons (×1): not an answer: A person's name, not a data serialization format.
+- Glenn Widener (×1): not an answer: A person's name, not a data serialization format.
+- Godot Foundation (×1): not an answer: An organization, not a data serialization format.
+- Google LLC (×1): not an answer: A company, not a data serialization format.
+- Gordon Clarke (×1): not an answer: A personal name, not a data serialization format.
+- Gottfried Zimmermann (×1): not an answer: A personal name, not a data serialization format.
+- Graham Leggett (×1): not an answer: A personal name, not a data serialization format.
+- Grahame Grieve (×1): not an answer: A personal name, not a data serialization format.
+- Greg Adams (×1): not an answer: A personal name, not a data serialization format.
+- Greg Kaiser (×1): not an answer: A personal name, not a data serialization format.
+- Greg Scratchley (×1): not an answer: A personal name, not a data serialization format.
+- Greg Vaudreuil (×1): not an answer: A personal name, not a data serialization format.
+- Greg Ward (×1): not an answer: A personal name, not a data serialization format.
+- Gregory Vaughan (×1): not an answer: A personal name, not a data serialization format.
+- Grid Heap (×1): not an answer: Not a serialization format; it is not a recognised computing term for one.
+- Gus Asadi (×1): not an answer: A personal name, not a data serialization format.
+- Guy Harris (×1): not an answer: A personal name, not a data serialization format.
+- Guy Selzler (×1): not an answer: A personal name, not a data serialization format.
+- Gwenael Le Bodic (×1): not an answer: A personal name, not a data serialization format.
+- Gwenael.Le_Bodic&alcatel.fr (×1): not an answer: An email-address fragment containing a personal name, not a data serialization format.
+- Günther Brammer (×1): not an answer: A personal name, not a data serialization format.
+- H.C.Slusanschi&massey.ac.nz (×1): not an answer: An email-address fragment containing a personal name, not a data serialization format.
+- H263-1998 (×1): not an answer: A video codec version (H.263), not a data serialization format.
+- H263-2000 (×1): not an answer: A video codec version (H.263), not a data serialization format.
+- H264-RCDO (×1): not an answer: A video coding term tied to H.264, not a data serialization format.
+- H264-SVC (×1): not an answer: A video codec extension (H.264 SVC), not a data serialization format.
+- Hannes Scheidler (×1): not an answer: A personal name, not a data serialization format.
+- Hans Busch (×1): not an answer: A personal name, not a data serialization format.
+- Hans-Dieter A. Hiep (×1): not an answer: A personal name, not a data serialization format.
+- Hao Wang (×1): not an answer: A person's name, not a data format.
+- Harald T. Alvestrand (×1): not an answer: A person's name (an IETF author), not a data format.
+- Harald.T.Alvestrand&uninett.no (×1): not an answer: An address-style string naming a person, not a data format.
+- Harms Moeller (×1): not an answer: A person's name, not a data format.
+- Heikki Vesalainen (×1): not an answer: A person's name, not a data format.
+- Heiko Recktenwald (×1): not an answer: A person's name, not a data format.
+- Heinz-Peter Schütz (×1): not an answer: A person's name, not a data format.
+- Hemant Thakkar (×1): not an answer: A person's name, not a data format.
+- Henrik Andersson (×1): not an answer: A person's name, not a data format.
+- Henry Flurry (×1): not an answer: A person's name, not a data format.
+- Henry Spencer (×1): not an answer: A person's name (a software author), not a data format.
+- Hervé Kasparian (×1): not an answer: A person's name, not a data format.
+- Heungsub Lee (×1): not an answer: A person's name, not a data format.
+- Hidekazu Enjo (×1): not an answer: A person's name, not a data format.
+- Hill Hanxv (×1): **to the Inbox** (judge unsure) as Hill Hanxv (heisenbug): Unrecognised name that looks like a person's name, so it may be an obscure author rather than a format.
+- Hiroaki Takahashi (×1): not an answer: A person's name, not a data format.
+- Hiroyoshi Mori (×1): not an answer: A person's name, not a data format.
+- Horia Cristian Slusanschi (×1): not an answer: A person's name, not a data format.
+- Hoshina.Shoji&exc.epson.co.jp (×1): not an answer: An address-style string naming a person, not a data format.
+- Howard Lukk (×1): not an answer: A person's name, not a data format.
+- Hristofor Lydmilov Hristov (×1): not an answer: A person's name, not a data format.
+- Huynh Canh Duong (×1): not an answer: A person's name, not a data format.
+- ICT Manager (×1): not an answer: A job title, not a data format.
+- IDN Repository (×1): not an answer: A registry of internationalised domain names, not a data serialization format.
+- IMS Global Learning Consortium Inc (×1): not an answer: An organisation that publishes education standards, not itself a data format.
+- INT Registry (×1): not an answer: An organisation or registry name, not a serialization format.
+- ISO/IEC 21778:2017 (×1): the model's name 'JSON' is already in the bank: ISO/IEC 21778:2017 is the international standard for JSON, a text-based data interchange format.
+- ISO/IEC JTC 1 (×1): not an answer: A joint standards committee, not a format.
+- ISO/IEC JTC 1/SC 29/WG 1 Convenor (×1): not an answer: A committee role, not a format.
+- ISO/IEC JTC 1/SC 6 ASN.1 Rapporteur (×1): not an answer: A committee role about ASN.1, not a format itself.
+- ISO/TC 184/SC 4 (×1): not an answer: A technical subcommittee, not a format.
+- ISTO-PWG Internet Printing Protocol Workgroup (×1): not an answer: A workgroup, not a format.
+- ITU Telecommunication Standardization Sector (×1): not an answer: A standards body, not a format.
+- ITU-T ASN.1 Rapporteur (×1): not an answer: A committee role, not a format.
+- Iain Downs (×1): not an answer: A person's name, not a format.
+- Ian Medland (×1): not an answer: A person's name, not a format.
+- Igor Afanasyev (×1): not an answer: A person's name, not a format.
+- Igor Lima Bolacha Severino (×1): not an answer: A person's name, not a format.
+- Ilan Mahalal (×1): not an answer: A person's name, not a format.
+- Ilya Ferber (×1): not an answer: A person's name, not a format.
+- Iman Schrock (×1): not an answer: A person's name, not a format.
+- Industrial Digital Twin Association e.V (×1): not an answer: An association, not a format.
+- Ingo Hammann (×1): not an answer: A person's name, not a format.
+- Ingo Hofmann (×1): not an answer: A person's name, not a format.
+- International FDSN (×1): not an answer: An organisation, not a format.
+- International Press Telecommunications Council (×1): not an answer: An industry council, not a format.
+- Internationalization Tag Set Interest Group (×1): not an answer: An interest group, not a format.
+- Ioseb Dzmanashvili (×1): not an answer: A person's name, not a format.
+- Irakli Nadareishvili (×1): not an answer: A person's name, not a format.
+- Iris Clark (×1): not an answer: A person's name, not a format.
+- Ivan Herman (×1): not an answer: A personal name, not a data serialization format.
+- J. Scott Hepler (×1): not an answer: A personal name, not a data serialization format.
+- Jaap Stronks (×1): not an answer: A personal name, not a data serialization format.
+- Jack Bennett (×1): not an answer: A personal name, not a data serialization format.
+- Jagannathan Raman (×1): not an answer: A personal name, not a data serialization format.
+- Jakub Hytka (×1): not an answer: A personal name, not a data serialization format.
+- James Bellinger (×1): not an answer: A personal name, not a data serialization format.
+- James Berry (×1): not an answer: A personal name, not a data serialization format.
+- James Fields (×1): not an answer: A personal name, not a data serialization format.
+- James Minnis (×1): not an answer: A personal name, not a data serialization format.
+- James Riordon (×1): not an answer: A personal name, not a data serialization format.
+- James Wick (×1): not an answer: A personal name, not a data serialization format.
+- James Wigger (×1): not an answer: A personal name, not a data serialization format.
+- James Wolfe (×1): not an answer: A personal name, not a data serialization format.
+- Jamie Riden (×1): not an answer: A personal name, not a data serialization format.
+- Jan Boström (×1): not an answer: A personal name, not a data serialization format.
+- Jan Nelson (×1): not an answer: A personal name, not a data serialization format.
+- Jan Schütze (×1): not an answer: A personal name, not a data serialization format.
+- Jan Zeman (×1): not an answer: A personal name, not a data serialization format.
+- Janine Swenson (×1): not an answer: A personal name, not a data serialization format.
+- Jann Pruulmann (×1): not an answer: A personal name, not a data serialization format.
+- Janos Sonntag (×1): not an answer: A personal name, not a data serialization format.
+- Jason Birch (×1): not an answer: A personal name, not a data serialization format.
+- Jason Cloud (×1): not an answer: A personal name, not a data serialization format.
+- Jason Pratt (×1): not an answer: A personal name, not a data serialization format.
+- Jason Volk (×1): not an answer: A person's name, not a data serialization format (the pun on JSON does not count).
+- Java Community Process (×1): not an answer: An standards-process body for Java, not a serialization format.
+- Javier D. Fernández (×1): not an answer: A person's name, not a serialization format.
+- Jay Doggett (×1): not an answer: A person's name, not a serialization format.
+- Jay Moskowitz (×1): not an answer: A person's name, not a serialization format.
+- Jean-Baptiste Henry (×1): not an answer: A person's name, not a serialization format.
+- Jean-Philippe Goulet (×1): not an answer: A person's name, not a serialization format.
+- Jeff Lawson (×1): not an answer: A person's name, not a serialization format.
+- Jeff Tupper (×1): not an answer: A person's name, not a serialization format.
+- Jeff&Gipson-Family.net (×1): not an answer: A website address, not a serialization format.
+- Jeffrey Gipson (×1): not an answer: A person's name, not a serialization format.
+- Jens Jorgensen (×1): not an answer: A person's name, not a serialization format.
+- Jerry Harris (×1): not an answer: A person's name, not a serialization format.
+- Jesse Alama (×1): not an answer: A person's name, not a serialization format.
+- Jesse McGatha (×1): not an answer: A person's name, not a serialization format.
+- Jessie Frazelle (×1): not an answer: A person's name, not a serialization format.
+- Jiang Tian (×1): not an answer: A person's name, not a serialization format.
+- Jieying Xiong (×1): not an answer: A person's name, not a serialization format.
+- Jim Ancona (×1): not an answer: A person's name, not a serialization format.
+- Jim Spiller (×1): not an answer: A person's name, not a serialization format.
+- Jim Zubov (×1): not an answer: A person's name, not a serialization format.
+- Jiwan Han (×1): not an answer: A person's name, not a serialization format.
+- Jodi Moline (×1): not an answer: A person's name, not a serialization format.
+- Joe Prevo (×1): not an answer: A person's name, not a serialization format.
+- Joerg Heuer (×1): not an answer: A person's name, not a serialization format.
+- Joerg.Heuer&siemens.com (×1): not an answer: This is an email address, not a data serialization format.
+- Joerg.Palmer&compart.com (×1): not an answer: This is an email address, not a data serialization format.
+- Joey Smith (×1): not an answer: This is a personal name, not a data serialization format.
+- Johann Terblanche (×1): not an answer: This is a personal name, not a data serialization format.
+- Johann du Toit (×1): not an answer: This is a personal name, not a data serialization format.
+- Johannes Wilm (×1): not an answer: This is a personal name, not a data serialization format.
+- John Brinkman (×1): not an answer: This is a personal name, not a data serialization format.
+- John Clark (×1): not an answer: This is a personal name, not a data serialization format.
+- John Ellson (×1): not an answer: This is a personal name, not a data serialization format.
+- John Ingi Ingimundarson (×1): not an answer: This is a personal name, not a data serialization format.
+- John J. Kolb V (×1): not an answer: This is a personal name, not a data serialization format.
+- John Kemp (×1): not an answer: This is a personal name, not a data serialization format.
+- John Kwan (×1): not an answer: This is a personal name, not a data serialization format.
+- John Lines (×1): not an answer: This is a personal name, not a data serialization format.
+- John Mudge (×1): not an answer: This is a personal name, not a data serialization format.
+- John Palmieri (×1): not an answer: This is a personal name, not a data serialization format.
+- John Wolfe (×1): not an answer: This is a personal name, not a data serialization format.
+- John-Mark Gurney (×1): not an answer: This is a personal name, not a data serialization format.
+- John.Kwan&sealedmedia.com (×1): not an answer: This is an email address, not a data serialization format.
+- John_Wolfe.VIVO&vivo.com (×1): not an answer: This is an email address, not a data serialization format.
+- Jon Swanson (×1): not an answer: This is a personal name, not a data serialization format.
+- Jonathan Neitz (×1): not an answer: This is a personal name, not a data serialization format.
+- Jonathan Niedfeldt (×1): not an answer: This is a personal name, not a data serialization format.
+- Jones Lu Yunjie (×1): not an answer: This is a personal name, not a data serialization format.
+- Joost Technologies B.V (×1): not an answer: This is a company name, not a data serialization format.
+- Jorge Pando (×1): not an answer: A person's name, not a data serialization format.
+- Josef Elijah Fabian (×1): not an answer: A person's name, not a data serialization format.
+- Joseph Reagle (×1): not an answer: A person's name, not a data serialization format.
+- José Del Romano (×1): not an answer: A person's name, not a data serialization format.
+- Jouko Tenhunen (×1): not an answer: A person's name, not a data serialization format.
+- Juern Laun (×1): not an answer: A person's name, not a data serialization format.
+- Julien Grange (×1): not an answer: A person's name, not a data serialization format.
+- Jun Sato (×1): not an answer: A person's name, not a data serialization format.
+- Jun Yoshitake (×1): not an answer: A person's name, not a data serialization format.
+- Jupyter Team (×1): not an answer: A team name, not a data serialization format (Jupyter's notebook format is ipynb).
+- Justin Hutchings (×1): not an answer: A person's name, not a data serialization format.
+- Jérôme Marcon (×1): not an answer: A person's name, not a data serialization format.
+- Jörg Falkenberg (×1): not an answer: A person's name, not a data serialization format.
+- Jörg Palmer (×1): not an answer: A person's name, not a data serialization format.
+- Jørn Wildt (×1): not an answer: A person's name, not a data serialization format.
+- Kacper Gościniak (×1): not an answer: A person's name, not a data serialization format.
+- Kamila Szewczyk (×1): not an answer: A person's name, not a data serialization format.
+- Kari E. Hurtta (×1): not an answer: A person's name, not a data serialization format.
+- Katerina Zoé Marchán Salvá (×1): not an answer: A person's name, not a data serialization format.
+- Katsuhiko Ichinose (×1): not an answer: A person's name, not a data serialization format.
+- Kazuya Iimura (×1): not an answer: A person's name, not a data serialization format.
+- Kazuyuki Ashimura (×1): not an answer: A person's name, not a data serialization format.
+- Keiichi Shinoda (×1): not an answer: A person's name, not a data serialization format.
+- Keitaro Ishida (×1): not an answer: A person's name, not a data serialization format.
+- Keith Kester (×1): not an answer: A person's name, not a data serialization format.
+- Ken Jibiki (×1): not an answer: A personal name, not a data serialization format.
+- Kerrick Staley (×1): not an answer: A personal name, not a data serialization format.
+- Kevin Blumberg (×1): not an answer: A personal name, not a data serialization format.
+- Kevin Crook (×1): not an answer: A personal name, not a data serialization format.
+- Kevin Lau (×1): not an answer: A personal name, not a data serialization format.
+- Kevin Murray (×1): not an answer: A personal name, not a data serialization format.
+- Kevin Swiber (×1): not an answer: A personal name, not a data serialization format.
+- Khemchart Rungchavalnont (×1): not an answer: A personal name, not a data serialization format.
+- Kim Scarborough (×1): not an answer: A personal name, not a data serialization format.
+- Kiyofusa Fujii (×1): not an answer: A personal name, not a data serialization format.
+- Kiyoshi Tashiro (×1): not an answer: A personal name, not a data serialization format.
+- Kiyoshi.Tashiro&fujixerox.co.jp (×1): not an answer: An email-style address, not a data serialization format.
+- Konstantin Semenenko (×1): not an answer: A personal name, not a data serialization format.
+- Kostiantyn Cherednychenko (×1): not an answer: A personal name, not a data serialization format.
+- Kristopher Durski (×1): not an answer: A personal name, not a data serialization format.
+- Kumar Swaminathan (×1): not an answer: A personal name, not a data serialization format.
+- Kyunghun Jung (×1): not an answer: A personal name, not a data serialization format.
+- L A T E xml (×1): not an answer: Garbled LaTeXML, which is a LaTeX-to-XML converter tool rather than a named serialization format.
+- L.development Polska (×1): not an answer: A company name, not a data serialization format.
+- Larry Campbell (×1): not an answer: A personal name, not a data serialization format.
+- Laura Wood (×1): not an answer: A personal name, not a data serialization format.
+- Laurence J. Golding (×1): not an answer: A personal name, not a data serialization format.
+- Lauri Tarkkala (×1): not an answer: A personal name, not a data serialization format.
+- Lauri.Tarkkala&sonera.com (×1): not an answer: An email-style address, not a data serialization format.
+- Lee Harding (×1): not an answer: A personal name, not a data serialization format.
+- Leon Bottou (×1): not an answer: A person's name, not a data serialization format.
+- Leonard Rosenthol (×1): not an answer: A person's name, not a data serialization format.
+- Leost01&accpac.com (×1): not an answer: Junk text resembling an email address, not a format.
+- License (×1): not an answer: A generic legal term, not a data format.
+- Licensing Terms (×1): not an answer: A generic legal phrase, not a data format.
+- Linda Welsh (×1): not an answer: A person's name, not a data serialization format.
+- Linus Walleij (×1): not an answer: A person's name, not a data serialization format.
+- Linux Foundation (×1): not an answer: An organization, not a data serialization format.
+- Lisa Mattson (×1): not an answer: A person's name, not a data serialization format.
+- Liu Qiancen (×1): not an answer: A person's name, not a data serialization format.
+- Lorna Mitchell (×1): not an answer: A person's name, not a data serialization format.
+- Lost Idea Experiments (×1): not an answer: A company or project name, not a data serialization format.
+- Lottie Animation Community (×1): not an answer: The community around the Lottie format, not a format itself.
+- Luc Rogge (×1): not an answer: A person's name, not a data serialization format.
+- Lucas Guimarães (×1): not an answer: A person's name, not a data serialization format.
+- Lucas Maneos (×1): not an answer: A person's name, not a data serialization format.
+- Luke Tomasello (×1): not an answer: A person's name, not a data serialization format.
+- Lutz Kettner (×1): not an answer: A person's name, not a data serialization format.
+- Lyes Mokraoui (×1): not an answer: A person's name, not a data serialization format.
+- Lyndsey Ferguson (×1): not an answer: A person's name, not a data serialization format.
+- Lyndsey&nemetschek.net (×1): not an answer: Junk text resembling a domain, not a format.
+- M.H.H. Benders (×1): not an answer: A person's name, not a data serialization format.
+- MELP1200 (×1): not an answer: A 1200 bps speech vocoder standard, not a data serialization format.
+- MELP2400 (×1): not an answer: A 2400 bps speech vocoder standard, not a data serialization format.
+- MIDI Manufacturers Association (×1): not an answer: The trade body behind MIDI, not a data serialization format itself.
+- MP4A-LATM (×1): not an answer: It is a real MPEG-4 audio transport multiplex, not a format for serializing structured data.
+- Magnus Nyström (×1): not an answer: A person's name, not a data serialization format.
+- Maik Stührenberg (×1): not an answer: A person's name, not a data serialization format.
+- Makoto Murata (×1): not an answer: A person's name, not a data serialization format.
+- Malte Borcherding (×1): not an answer: A person's name, not a data serialization format.
+- Malte.Borcherding&brokat.com (×1): not an answer: An email-style address, not a data serialization format.
+- Manabu Tanaka (×1): not an answer: A person's name, not a data serialization format.
+- Manichandra Sajjanapu (×1): not an answer: A person's name, not a data serialization format.
+- Manivannan Subburaj (×1): not an answer: A person's name, not a data serialization format.
+- Marc Douglas Spencer (×1): not an answer: A person's name, not a data serialization format.
+- Marc Durdin (×1): not an answer: A person's name, not a data serialization format.
+- Marc Duteau (×1): not an answer: A person's name, not a data serialization format.
+- Marc Hadley (×1): not an answer: A person's name, not a data serialization format.
+- Marc Winter (×1): not an answer: A person's name, not a data serialization format.
+- Marcin Rataj (×1): not an answer: A person's name, not a data serialization format.
+- Marcos Caceres (×1): not an answer: A person's name, not a data serialization format.
+- Marcus Ligi Büschleb (×1): not an answer: A person's name, not a data serialization format.
+- Marek Čermák (×1): not an answer: A person's name, not a data serialization format.
+- Mario Demuth (×1): not an answer: A person's name, not a data serialization format.
+- Mark C Fralick (×1): not an answer: A person's name, not a data serialization format.
+- Mark Callow (×1): not an answer: A person's name, not a data serialization format.
+- Mark Nottingham (×1): not an answer: A person's name, not a data serialization format.
+- Mark Olleson (×1): not an answer: A person's name, not a data serialization format.
+- Mark Otaris (×1): not an answer: A person's name, not a data serialization format.
+- Mark Patton (×1): not an answer: A person's name, not a data serialization format.
+- Mark Powell (×1): not an answer: A person's name, not a data serialization format.
+- Mark Risher (×1): not an answer: A person's name, not a data serialization format.
+- Mark Wahl (×1): not an answer: A person's name, not a data serialization format.
+- Mark.Wahl&informed-control.com (×1): not an answer: An email address, not a data serialization format.
+- Markus Hohenwarter (×1): not an answer: A person's name, not a data serialization format.
+- Markus Strehle (×1): not an answer: A person's name, not a data serialization format.
+- Marshall Rose (×1): not an answer: A person's name, not a data serialization format.
+- Martin Bailey (×1): not an answer: A person's name, not a data serialization format.
+- Martin Cizek (×1): not an answer: A person's name, not a data serialization format.
+- Martin Dawe (×1): not an answer: A person's name, not a data serialization format.
+- Martin Haug (×1): not an answer: A person's name, not a data serialization format.
+- Martin Knowles (×1): not an answer: A person's name, not a data serialization format.
+- Martin Lambert (×1): not an answer: A person's name, not a data serialization format.
+- Martin Talbot (×1): not an answer: A person's name, not a data serialization format.
+- Martin Tůma (×1): not an answer: A person's name, not a data serialization format.
+- Martin Vondrous (×1): not an answer: A person's name, not a data serialization format.
+- Martin.Talbot&ubisoft.com (×1): not an answer: An email address, not a data serialization format.
+- Mary Holstage (×1): not an answer: A person's name, not a data serialization format.
+- Masaaki Hirai (×1): not an answer: A person's name, not a data serialization format.
+- Masahiko Sugimoto (×1): not an answer: A person's name, not a data serialization format.
+- Masanori Murai (×1): not an answer: A person's name, not a data serialization format.
+- Masanori Onda (×1): not an answer: A person's name, not a data serialization format.
+- Masanori.Onda&fujixerox.co.jp (×1): not an answer: An email address, not a data serialization format.
+- Massimo Bertoli (×1): not an answer: A person's name, not a data serialization format.
+- Masumi Ogita (×1): not an answer: A person's name, not a data serialization format.
+- Mat Sadowski (×1): not an answer: A personal name, not a data serialization format.
+- Mathieu Villegas (×1): not an answer: A personal name, not a data serialization format.
+- Matin Bavardi (×1): not an answer: A personal name, not a data serialization format.
+- Matt Kern (×1): not an answer: A personal name, not a data serialization format.
+- Matthew Quinn (×1): not an answer: A personal name, not a data serialization format.
+- Matthias Ehmann (×1): not an answer: A personal name, not a data serialization format.
+- Matthias Hessling (×1): not an answer: A personal name, not a data serialization format.
+- Matthias Juwan (×1): not an answer: A personal name, not a data serialization format.
+- Matthias Kovatsch (×1): not an answer: A personal name (a CoAP researcher), not a data serialization format.
+- Matthias Ludwig (×1): not an answer: A personal name, not a data serialization format.
+- Matti Salmi (×1): not an answer: A personal name, not a data serialization format.
+- Mattias Johansson (×1): not an answer: A personal name, not a data serialization format.
+- Max Neuendorf (×1): not an answer: A personal name, not a data serialization format.
+- Maxime Bacoux (×1): not an answer: A personal name, not a data serialization format.
+- Media Type Sub-Parameters (×1): not an answer: A MIME/HTTP concept for media type parameters, not a serialization format.
+- Media Types Request Form (×1): not an answer: Not a named serialization format; it reads as page text or a form label.
+- Meredith Searcy (×1): not an answer: A personal name, not a data serialization format.
+- Mi Tar (×1): not an answer: Reads as a personal name; tar is an archive format, not a serialization format, and 'Mi Tar' is not it.
+- Michael A Dolan (×1): not an answer: A personal name, not a data serialization format.
+- Michael Ashbridge (×1): not an answer: A personal name, not a data serialization format.
+- Michael B Jones (×1): not an answer: A personal name, not a data serialization format.
+- Michael Borcherds (×1): not an answer: A personal name, not a data serialization format.
+- Michael Boyle (×1): not an answer: A personal name, not a data serialization format.
+- Michael C. Fanning (×1): not an answer: A personal name, not a data serialization format.
+- Michael Dixon (×1): not an answer: A personal name, not a data serialization format.
+- Michael Domino (×1): not an answer: A person's name, not a data serialization format.
+- Michael Duffy (×1): not an answer: A person's name, not a data serialization format.
+- Michael Fox (×1): not an answer: A person's name, not a data serialization format.
+- Michael Hammer (×1): not an answer: A person's name, not a data serialization format.
+- Michael Hewett (×1): not an answer: A person's name, not a data serialization format.
+- Michael Hvidsten (×1): not an answer: A person's name, not a data serialization format.
+- Michael J. Donahue (×1): not an answer: A person's name, not a data serialization format.
+- Michael K Malak (×1): not an answer: A person's name, not a data serialization format.
+- Michael Koster (×1): not an answer: A person's name, not a data serialization format.
+- Michael Lagally (×1): not an answer: A person's name, not a data serialization format.
+- Michael Laramie (×1): not an answer: A person's name, not a data serialization format.
+- Michael Mansell (×1): not an answer: A person's name, not a data serialization format.
+- Michael O'Brien (×1): not an answer: A person's name, not a data serialization format.
+- Michael Powers (×1): not an answer: A person's name, not a data serialization format.
+- Michael R. Crusoe (×1): not an answer: A person's name, not a data serialization format.
+- Michael Steidl (×1): not an answer: A person's name, not a data serialization format.
+- Michael Sweet (×1): not an answer: A person's name, not a data serialization format.
+- Michael Zink (×1): not an answer: A person's name, not a data serialization format.
+- Michael.Lagally&oracle.com (×1): not an answer: An email address, not a data serialization format.
+- Michał Górny (×1): not an answer: A person's name, not a data serialization format.
+- Mick Conley (×1): not an answer: A person's name, not a data serialization format.
+- Miguel Angel Reina Ortega (×1): not an answer: A person's name, not a data serialization format.
+- MiguelAngel.ReinaOrtega&etsi.org (×1): not an answer: An email address, not a data serialization format.
+- Mike Amundsen (×1): not an answer: A person's name, not a data serialization format.
+- Mike Foley (×1): not an answer: A person's name, not a data serialization format.
+- Mike Hearn (×1): not an answer: A person's name, not a data serialization format.
+- Mike Holford (×1): not an answer: A person's name, not a data serialization format.
+- Mike Kelly (×1): not an answer: A person's name, not a data serialization format.
+- Mike Labatt (×1): not an answer: A person's name, not a data serialization format.
+- Mike Ward (×1): not an answer: A person's name, not a data serialization format.
+- Mike Wexler (×1): not an answer: A person's name, not a data serialization format.
+- Mikhail Gorshenev (×1): not an answer: A person's name, not a data serialization format.
+- Mikhail.Gorshenev&sun.com (×1): not an answer: An email-style address fragment from page text, not a format.
+- Mikusiak Lubos (×1): not an answer: A person's name, not a data serialization format.
+- Miska M. Hannuksela (×1): not an answer: A person's name (a video coding engineer), not a data serialization format.
+- Monty Solomon (×1): not an answer: A person's name, not a data serialization format.
+- Moving RFC 6493 to Historic (×1): not an answer: An IETF document status line from page text, not a format.
+- Mr. Yellow (×1): not an answer: A fictional character reference, not a data serialization format.
+- NSB&bellcore.com (×1): not an answer: An email-style address fragment from page text, not a format.
+- NTT-local (×1): not an answer: A telephone-network term, not a data serialization format.
+- Name (×1): not an answer: A generic word, not a data serialization format.
+- Natarajan Balasundara (×1): not an answer: A person's name, not a data serialization format.
+- Nathan Black (×1): not an answer: A person's name, not a data serialization format.
+- Nathan Zerbe (×1): not an answer: A person's name, not a data serialization format.
+- Nathaniel Borenstein (×1): not an answer: A person's name (a MIME co-author), not a data serialization format.
+- National Emergency Number Association (×1): not an answer: An organisation, not a data serialization format.
+- Ned M. Smith (×1): not an answer: A person's name, not a data serialization format.
+- News (×1): not an answer: A generic word, not a data serialization format.
+- Nguyễn Duy Tuấn Anh (×1): not an answer: A person's name, not a data serialization format.
+- Ni Hui (×1): not an answer: A person's name, not a data serialization format.
+- Nicholas Parks Young (×1): not an answer: A person's name, not a data serialization format.
+- Nick Reeves (×1): not an answer: A person's name, not a data serialization format.
+- Nick Smith (×1): not an answer: A person's name, not a data serialization format.
+- Nicolas CARPI (×1): not an answer: A person's name, not a data serialization format.
+- Nicolas Helin (×1): not an answer: A person's name, not a data serialization format.
+- Nils Langhammer (×1): not an answer: A person's name, not a data serialization format.
+- Nils Peters (×1): not an answer: A person's name, not a data serialization format.
+- Ning Dong (×1): not an answer: A person's name, not a data serialization format.
+- No registrations at this time (×1): not an answer: Page text, not a data serialization format.
+- Nobukazu Togashi (×1): not an answer: A person's name, not a data serialization format.
+- Node.js Technical Steering Committee (×1): not an answer: An organization's committee, not a data serialization format.
+- Nokia Corporation (×1): not an answer: A company, not a data serialization format.
+- Nor Helmee (×1): not an answer: A person's name, not a data serialization format.
+- Nora Tazir (×1): not an answer: A person's name, not a data serialization format.
+- Number Registries (×1): not an answer: Refers to registries of numbers, not a data serialization format.
+- Number Resources (×1): not an answer: Refers to numbering resources, not a data serialization format.
+- Numbers (×1): not an answer: Apple's spreadsheet application, not a data serialization format.
+- OASIS TC Admin (×1): not an answer: An administrative role in an standards body, not a data serialization format.
+- OMA Data Synchronization Working Group (×1): not an answer: A standards working group, not a data serialization format.
+- OMA Presence and Availability (×1): not an answer: A standards specification area, not a data serialization format.
+- OMA Push to Talk over Cellular (×1): not an answer: A telecom specification, not a data serialization format.
+- OMA-DM Work Group (×1): not an answer: A standards working group, not a data serialization format.
+- OMA-OMNA&mail.openmobilealliance.org (×1): not an answer: An email address or page text, not a data serialization format.
+- OMS-Group e. V (×1): not an answer: An organization, not a data serialization format.
+- OPC Foundation (×1): not an answer: An organization that maintains OPC UA, not a data serialization format itself.
+- Oleg Uryutin (×1): not an answer: A person's name, not a data serialization format.
+- Oleksandr Prokopchuk (×1): not an answer: A person's name, not a data serialization format.
+- Oliver Terbu (×1): not an answer: A person's name, not a data serialization format.
+- Omprakash Selvaraj (×1): not an answer: A person's name, not a data serialization format.
+- Open Geospatial Consortium (×1): not an answer: An standards organization, not a data serialization format.
+- Open Mobile Alliance (×1): not an answer: An industry organization, not a data serialization format.
+- Open Mobile Alliance's BAC DLDRM Working Group (×1): not an answer: A working group, not a data serialization format.
+- Open Mobile Naming Authority (×1): not an answer: An organization, not a data serialization format.
+- OpenID Digital Credentials Protocols Working Group (×1): not an answer: A working group, not a data serialization format.
+- OpenID Foundation Artifact Binding Working Group (×1): not an answer: A working group, not a data serialization format.
+- OpenID Foundation eKYC & IDA Work Group (×1): not an answer: A working group, not a data serialization format.
+- OpenNBS Project (×1): not an answer: A music-editing software project, not a data serialization format.
+- Operational Status (×1): not an answer: A generic status field or concept, not a named format.
+- Oren Ben-Kiki (×1): not an answer: A person's name, not a data serialization format.
+- Org Mode (×1): **to the Inbox** (judge unsure) as Org Mode (leak): A plain-text markup and outlining format for notes, which may or may not count as structured data serialization.
+- Oskar Jonsson (×1): not an answer: A person's name, not a data serialization format.
+- Other MIME Media Type Parameters (×1): not an answer: A generic heading from a specification, not a named format.
+- Other Media Type Parameters (×1): not an answer: A generic heading from a specification, not a named format.
+- Ozgur Oyman (×1): not an answer: A person's name, not a data serialization format.
+- P.Gortan&gentics.com (×1): not an answer: A website or contact string, not a data serialization format.
+- PCO AG (×1): not an answer: A company name, not a data serialization format.
+- PDF Association (×1): not an answer: An industry association, not a data serialization format.
+- PEP 3154 (×1): **to the Inbox** as Pickle (protocol 4) (heisenbug): PEP 3154 specifies pickle protocol version 4, a named Python serialization format.
+- PNG Working Group (×1): not an answer: A working group, not a data serialization format.
+- Paolo Marcheschi (×1): not an answer: A person's name, not a data serialization format.
+- Parasolid (×1): not an answer: Parasolid is a 3D geometry modelling kernel, not a data serialization format.
+- Pascal Mayeux (×1): not an answer: A person's name, not a data serialization format.
+- Pathway Commons (×1): not an answer: A biological pathway database, not a data serialization format.
+- Patrick Brosse (×1): not an answer: A person's name, not a data serialization format.
+- Patrick Dwyer (×1): not an answer: A person's name, not a data serialization format.
+- Patrick Koh (×1): not an answer: A person's name, not a data serialization format.
+- Patrik Faltstrom (×1): not an answer: A person's name, not a data serialization format.
+- Paul Grosso (×1): not an answer: A person's name, not a data serialization format.
+- Paul Lindner (×1): not an answer: A person's name, not a data serialization format.
+- Paul N. Richer (×1): not an answer: A person's name, not a data serialization format.
+- Paul Norman (×1): not an answer: A person's name, not a data serialization format.
+- Paul Santinelli (×1): not an answer: A person's name, not a data serialization format.
+- Paul Tidwell (×1): not an answer: A person's name, not a data serialization format.
+- Paul Walsh (×1): not an answer: A person's name, not a data serialization format.
+- Paul Wattenberger (×1): not an answer: A person's name, not a data serialization format.
+- Paul_Wattenberger&lotus.com (×1): not an answer: An email-style address string, not a data serialization format.
+- Peeter Piegaze (×1): not an answer: A person's name, not a data serialization format.
+- Penguin Web Messaging Maintainer (×1): not an answer: A role title, not a data serialization format.
+- Per Ersson (×1): not an answer: A person's name, not a data serialization format.
+- Performance (×1): not an answer: A general word, not a data serialization format.
+- Pete Cole (×1): not an answer: A person's name, not a data serialization format.
+- Pete Hoch (×1): not an answer: A person's name, not a data serialization format.
+- Pete Resnick (×1): not an answer: A person's name, not a data serialization format.
+- Peter Bierman (×1): not an answer: A person's name, not a data serialization format.
+- Peter Koellner (×1): not an answer: A person's name, not a data serialization format.
+- Peter Kriens (×1): not an answer: A person's name, not a data serialization format.
+- Peter Leis (×1): not an answer: A person's name, not a data serialization format.
+- Peter Siebert (×1): not an answer: A person's name, not a data serialization format.
+- Peter Stark (×1): not an answer: A person's name, not a data serialization format.
+- Peter Thompson (×1): not an answer: A person's name, not a data serialization format.
+- Peter Todd (×1): not an answer: A person's name, not a data serialization format.
+- Peter Wyatt (×1): not an answer: A person's name, not a data serialization format.
+- Peter Åstrand (×1): not an answer: A person's name, not a data serialization format.
+- Peter.Kriens&aQute.biz (×1): not an answer: An email-style address, not a data serialization format.
+- Petr Peterka (×1): not an answer: A person's name, not a data serialization format.
+- Petter Reinholdtsen (×1): not an answer: A person's name (a Debian developer), not a data serialization format.
+- Petteri Kangaslampi (×1): not an answer: A person's name, not a data serialization format.
+- Phil Green (×1): not an answer: A person's name, not a data serialization format.
+- Philipp Gortan (×1): not an answer: A person's name, not a data serialization format.
+- Philipp Schafft (×1): not an answer: A person's name, not a data serialization format.
+- Philippe Imoucha (×1): not an answer: A person's name, not a data serialization format.
+- Phillip Gimmi (×1): not an answer: A person's name, not a data serialization format.
+- Phillip Maness (×1): not an answer: A person's name, not a data serialization format.
+- Phillip.gimmi&gmail.com (×1): not an answer: An email-style address, not a data serialization format.
+- Pierre Papin (×1): not an answer: A person's name, not a data serialization format.
+- Piotr Majdak (×1): not an answer: A person's name, not a data serialization format.
+- Portage Project (×1): not an answer: Gentoo's Portage is a package manager, not a data serialization format.
+- Prachaya Buapad (×1): not an answer: A person's name, not a data serialization format.
+- Prakash Baskaran (×1): not an answer: A person's name, not a data serialization format.
+- Prakash Iyer (×1): not an answer: A person's name, not a data serialization format.
+- Prakash.iyer&intel.com (×1): not an answer: An email-like string, not a data format.
+- Privacy (×1): not an answer: A concept, not a serialization format.
+- Priya Dandawate (×1): not an answer: A person's name.
+- Prof.Shafiei&Gmail.com (×1): not an answer: An email-like string, not a data format.
+- Protocol Registries (×1): not an answer: Registries are lists of protocol identifiers, not a serialization format.
+- Protocols (×1): not an answer: A generic category, not a named format.
+- Provisional Standard Media Type Registry (×1): not an answer: An IANA registry of media types, not a format itself.
+- Public Technical Identifiers (×1): not an answer: An IETF/ICANN concept for identifiers, not a serialization format.
+- Purva R Rajkotia (×1): not an answer: A person's name.
+- Quantum Sequrity (×1): not an answer: Not a data format; looks like a joke or misspelling.
+- R74n (×1): not an answer: Not a recognised format name.
+- RCB&3k.com (×1): not an answer: A domain-like string, not a data format.
+- RDF Working Group (×1): not an answer: A standards group; RDF itself is a format but the group is not.
+- RELAX NG (×1): not an answer: A schema language for XML, not an encoding format for data.
+- RFC 10013 (×1): **to the Inbox** (judge unsure) as RFC 10013 (heisenbug): I cannot identify this RFC number, and an RFC number is not a format name.
+- RFC 10034 (×1): **to the Inbox** (judge unsure) as RFC 10034 (heisenbug): I cannot identify this RFC number, and an RFC number is not a format name.
+- RFC 10049 (×1): **to the Inbox** (judge unsure) as RFC 10049 (heisenbug): I cannot identify this RFC number, and an RFC number is not a format name.
+- RFC 10070 (×1): **to the Inbox** (judge unsure) as RFC 10070 (heisenbug): I cannot identify this RFC number, and an RFC number is not a format name.
+- RFC 1314 (×1): **to the Inbox** (judge unsure) as RFC 1314 (heisenbug): Titled 'A File Format for the Exchange of Images', a borderline image-file spec rather than a structured-data format.
+- RFC 1486 (×1): not an answer: Titled 'An Experiment in Remote Printing', which is not a data format.
+- RFC 1494 (×1): not an answer: Covers mapping between X.400 and RFC-822 message bodies, not a named serialization format.
+- RFC 1767 (×1): **to the Inbox** (judge unsure) as RFC 1767 (heisenbug): Believed to cover MIME encapsulation of EDI objects, which is borderline as a named format.
+- RFC 1847 (×1): not an answer: Covers MIME security multiparts, not a data serialization format.
+- RFC 1848 (×1): not an answer: Covers MIME object security services, not a data serialization format.
+- RFC 1874 (×1): **to the Inbox** (judge unsure) as RFC 1874 (heisenbug): Covers SGML media types; SGML is a real format but the RFC number itself is not a named format.
+- RFC 1894 (×1): **to the Inbox** (judge unsure) as RFC 1894 (heisenbug): Unsure: appears to be a mail delivery-status report spec, not a named serialization format.
+- RFC 1895 (×1): **to the Inbox** (judge unsure) as RFC 1895 (heisenbug): Unsure: an early MIME-related mail spec; not recognised as a serialization format.
+- RFC 1896 (×1): **to the Inbox** (judge unsure) as RFC 1896 (heisenbug): Unsure: an early MIME-related mail spec; not recognised as a serialization format.
+- RFC 2045 (×1): the model's name 'MIME' is **in the Inbox only: still rejected in play**: MIME (message body encoding and structure) is a named transport format, but whether it counts as structured-data serialization is unclear.
+- RFC 2046 (×1): the model's name 'MIME' is **in the Inbox only: still rejected in play**: Defines MIME media types and multipart structure; borderline as a serialization format, so sent for review.
+- RFC 2077 (×1): **to the Inbox** (judge unsure) as RFC 2077 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2122 (×1): **to the Inbox** (judge unsure) as RFC 2122 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2220 (×1): **to the Inbox** (judge unsure) as RFC 2220 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2387 (×1): not an answer: A MIME multipart/related container subtype, not a named serialization format.
+- RFC 2421 (×1): not an answer: A voice-messaging mail profile, not a data serialization format.
+- RFC 2425 (×1): **to the Inbox** (judge unsure) as text/directory (heisenbug): Defines a MIME directory content type that is vCard-related; borderline, so sent for review.
+- RFC 2442 (×1): not an answer: A batch SMTP mail spec, not a data serialization format.
+- RFC 2483 (×1): **to the Inbox** (judge unsure) as RFC 2483 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2585 (×1): not an answer: PKI operational protocols over FTP and HTTP, not a serialization format.
+- RFC 2652 (×1): **to the Inbox** (judge unsure) as RFC 2652 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2660 (×1): **to the Inbox** (judge unsure) as RFC 2660 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2862 (×1): **to the Inbox** (judge unsure) as RFC 2862 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2935 (×1): **to the Inbox** (judge unsure) as RFC 2935 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2957 (×1): **to the Inbox** (judge unsure) as RFC 2957 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 2958 (×1): **to the Inbox** (judge unsure) as RFC 2958 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 3003 (×1): not an answer: Defines the audio/mpeg media type, not a data serialization format.
+- RFC 3009 (×1): **to the Inbox** (judge unsure) as RFC 3009 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 3029 (×1): **to the Inbox** (judge unsure) as RFC 3029 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 3073 (×1): **to the Inbox** (judge unsure) as RFC 3073 (heisenbug): Unsure: not recognised as a named serialization format.
+- RFC 3080 (×1): not an answer: Defines the BEEP framework, a protocol, not a data serialization format.
+- RFC 3156 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3161 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3190 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3204 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3240 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3261 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3302 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3362 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3367 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3389 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3391 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3420 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3497 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3555 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3557 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3558 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3625 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3640 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3676 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3680 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3745 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3801 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3802 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3823 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3830 (×1): not an answer: An RFC number names a standards document, not a named data serialization format.
+- RFC 3839 (×1): **to the Inbox** (judge unsure) as RFC 3839 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 3842 (×1): not an answer: This RFC covers a SIP message-waiting event package, not a data serialization format.
+- RFC 3858 (×1): **to the Inbox** (judge unsure) as RFC 3858 (heisenbug): I'm not certain whether this presence-related RFC defines a named serialization format, so it needs review.
+- RFC 3862 (×1): **to the Inbox** (judge unsure) as RFC 3862 (heisenbug): I'm not certain whether this instant-messaging RFC defines a named serialization format, so it needs review.
+- RFC 3863 (×1): **to the Inbox** (judge unsure) as RFC 3863 (heisenbug): I believe this RFC defines PIDF, an XML presence format, but I'm not sure enough to accept it, so it needs review.
+- RFC 3870 (×1): the model's name 'RDF/XML' is already in the bank: RFC 3870 registers the application/rdf+xml media type for RDF/XML, a text serialization of RDF data.
+- RFC 3880 (×1): not an answer: This RFC defines CPL, a call-routing control language, not a data serialization format.
+- RFC 3886 (×1): **to the Inbox** (judge unsure) as RFC 3886 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 3902 (×1): **to the Inbox** (judge unsure) as RFC 3902 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 3910 (×1): not an answer: This RFC defines the SIP UPDATE method, a signalling mechanism rather than a serialization format.
+- RFC 3923 (×1): not an answer: This RFC covers end-to-end signing and encryption for XMPP, not a data serialization format.
+- RFC 3950 (×1): **to the Inbox** (judge unsure) as RFC 3950 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 3952 (×1): not an answer: This RFC is an RTP payload format for the iLBC speech codec, not a data serialization format.
+- RFC 3994 (×1): not an answer: This RFC covers indicating message composition in instant messaging, not a data serialization format.
+- RFC 4027 (×1): **to the Inbox** (judge unsure) as RFC 4027 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 4040 (×1): not an answer: This RFC is an RTP payload format for a 64 kbit/s transparent call, not a data serialization format.
+- RFC 4047 (×1): **to the Inbox** (judge unsure) as RFC 4047 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 4060 (×1): **to the Inbox** (judge unsure) as RFC 4060 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 4102 (×1): not an answer: This RFC registers the text/red MIME type for redundancy in text streams, not a data serialization format.
+- RFC 4103 (×1): not an answer: This RFC is an RTP payload format for text conversation, not a data serialization format.
+- RFC 4155 (×1): the model's name 'mbox' is **in the Inbox only: still rejected in play**: RFC 4155 registers the application/mbox media type for mbox, a text format that stores email messages in files.
+- RFC 4175 (×1): not an answer: This RFC is an RTP payload format for uncompressed video, not a data serialization format.
+- RFC 4180 (×1): the model's name 'CSV' is already in the bank: RFC 4180 defines the Comma-Separated Values format for encoding tabular data as text.
+- RFC 4184 (×1): not an answer: This RFC is an RTP payload format for AC-3 audio, not a data serialization format.
+- RFC 4194 (×1): **to the Inbox** (judge unsure) as RFC 4194 (heisenbug): I don't recognise this RFC as a data serialization format, so it needs review.
+- RFC 4235 (×1): **to the Inbox** (judge unsure) as RFC 4235 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4263 (×1): **to the Inbox** (judge unsure) as RFC 4263 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4267 (×1): **to the Inbox** (judge unsure) as RFC 4267 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4287 (×1): **to the Inbox** as Atom Syndication Format (leak): RFC 4287 defines Atom, an XML-based text format for encoding structured feed data.
+- RFC 4289 (×1): not an answer: RFC 4289 is the MIME registration procedures document, not a data format.
+- RFC 4298 (×1): **to the Inbox** (judge unsure) as RFC 4298 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4329 (×1): not an answer: RFC 4329 covers media type registration for scripting languages, not a serialization format.
+- RFC 4337 (×1): **to the Inbox** (judge unsure) as RFC 4337 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4348 (×1): **to the Inbox** (judge unsure) as RFC 4348 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4351 (×1): **to the Inbox** (judge unsure) as RFC 4351 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4352 (×1): **to the Inbox** (judge unsure) as RFC 4352 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4354 (×1): **to the Inbox** (judge unsure) as RFC 4354 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4374 (×1): **to the Inbox** (judge unsure) as RFC 4374 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4393 (×1): **to the Inbox** (judge unsure) as RFC 4393 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4396 (×1): **to the Inbox** (judge unsure) as RFC 4396 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4424 (×1): **to the Inbox** (judge unsure) as RFC 4424 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4425 (×1): **to the Inbox** (judge unsure) as RFC 4425 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4536 (×1): **to the Inbox** (judge unsure) as RFC 4536 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4539 (×1): **to the Inbox** (judge unsure) as RFC 4539 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4573 (×1): not an answer: RFC 4573 is a media type registration for H.224, not a serialization format.
+- RFC 4575 (×1): not an answer: RFC 4575 is a SIP conference event package, not a serialization format.
+- RFC 4587 (×1): not an answer: RFC 4587 is an RTP payload format for H.261 video, not a serialization format.
+- RFC 4588 (×1): not an answer: RFC 4588 is an RTP retransmission payload format, not a serialization format.
+- RFC 4598 (×1): **to the Inbox** (judge unsure) as RFC 4598 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4612 (×1): **to the Inbox** (judge unsure) as RFC 4612 (heisenbug): An RFC number, not a named serialization format, and I do not recognise this document.
+- RFC 4613 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4629 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4661 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4662 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4707 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4708 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4709 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4723 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4730 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4733 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4735 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4745 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4749 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4788 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4825 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4826 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4855 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4856 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 4867 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 5022 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 5023 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 5055 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 5109 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 5147 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 5168 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 5188 (×1): **to the Inbox** (judge unsure) as RFC 5188 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5215 (×1): **to the Inbox** (judge unsure) as RFC 5215 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5219 (×1): **to the Inbox** (judge unsure) as RFC 5219 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5222 (×1): **to the Inbox** (judge unsure) as RFC 5222 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5228 (×1): not an answer: RFC 5228 defines Sieve, an email filtering language, not a data serialization format.
+- RFC 5261 (×1): **to the Inbox** (judge unsure) as RFC 5261 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5262 (×1): **to the Inbox** (judge unsure) as RFC 5262 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5334 (×1): **to the Inbox** (judge unsure) as RFC 5334 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5362 (×1): **to the Inbox** (judge unsure) as RFC 5362 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5371 (×1): **to the Inbox** (judge unsure) as RFC 5371 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5372 (×1): **to the Inbox** (judge unsure) as RFC 5372 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5391 (×1): **to the Inbox** (judge unsure) as RFC 5391 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5404 (×1): **to the Inbox** (judge unsure) as RFC 5404 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5408 (×1): **to the Inbox** (judge unsure) as RFC 5408 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5438 (×1): **to the Inbox** (judge unsure) as RFC 5438 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5459 (×1): **to the Inbox** (judge unsure) as RFC 5459 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5537 (×1): **to the Inbox** (judge unsure) as RFC 5537 (heisenbug): RFC 5537 is the Netnews article format, a message format rather than a clear serialization format, so it is borderline.
+- RFC 5545 (×1): the model's name 'iCalendar' is already in the bank: RFC 5545 defines iCalendar, a text format for encoding calendar data for transport.
+- RFC 5574 (×1): **to the Inbox** (judge unsure) as RFC 5574 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5577 (×1): **to the Inbox** (judge unsure) as RFC 5577 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5584 (×1): **to the Inbox** (judge unsure) as RFC 5584 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5655 (×1): **to the Inbox** (judge unsure) as RFC 5655 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5686 (×1): **to the Inbox** (judge unsure) as RFC 5686 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5691 (×1): **to the Inbox** (judge unsure) as RFC 5691 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5698 (×1): **to the Inbox** (judge unsure) as RFC 5698 (heisenbug): Not sure what this RFC specifies, and it is not a recognised data serialization format by name.
+- RFC 5707 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5730 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5854 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5874 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5877 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5934 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5941 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5955 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5958 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5965 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5967 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5985 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 5993 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6015 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6020 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6030 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6035 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6063 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6066 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6129 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6184 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6185 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6190 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6207 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6208 (×1): not an answer: An RFC number identifies a specification document, not a named serialization format.
+- RFC 6230 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6231 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6262 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6295 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6321 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6350 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format; the format it defines is vCard, which was not typed.
+- RFC 6351 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format; the format it defines is xCard, which was not typed.
+- RFC 6354 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6381 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6416 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6469 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6481 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6492 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6493 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6502 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6503 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6505 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6522 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6532 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6533 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6597 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6657 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6682 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6690 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format; the format it defines is CoRE Link Format, which was not typed.
+- RFC 6713 (×1): not an answer: An RFC number identifies a standards document, not a named data serialization format.
+- RFC 6721 (×1): **to the Inbox** (judge unsure) as RFC 6721 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6726 (×1): not an answer: RFC 6726 is FLUTE, a file-delivery protocol, not a data format.
+- RFC 6739 (×1): **to the Inbox** (judge unsure) as RFC 6739 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6787 (×1): not an answer: RFC 6787 is MRCPv2, a speech control protocol, not a data format.
+- RFC 6796 (×1): **to the Inbox** (judge unsure) as RFC 6796 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6838 (×1): not an answer: RFC 6838 defines media type registration procedures, not a serialization format.
+- RFC 6849 (×1): **to the Inbox** (judge unsure) as RFC 6849 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6884 (×1): **to the Inbox** (judge unsure) as RFC 6884 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6902 (×1): the model's name 'JSON Patch' is **in the Inbox only: still rejected in play**: RFC 6902 defines JSON Patch, a JSON-based format for encoding document changes.
+- RFC 6910 (×1): **to the Inbox** (judge unsure) as RFC 6910 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6917 (×1): **to the Inbox** (judge unsure) as RFC 6917 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6922 (×1): **to the Inbox** (judge unsure) as RFC 6922 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6940 (×1): **to the Inbox** (judge unsure) as RFC 6940 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 6960 (×1): not an answer: RFC 6960 is the OCSP protocol for certificate status, not a data format.
+- RFC 7030 (×1): not an answer: RFC 7030 is EST, an enrollment protocol for certificates, not a data format.
+- RFC 7033 (×1): not an answer: RFC 7033 is WebFinger, a discovery protocol, not a data format.
+- RFC 7061 (×1): **to the Inbox** (judge unsure) as RFC 7061 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 7071 (×1): **to the Inbox** (judge unsure) as RFC 7071 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 7095 (×1): the model's name 'jCal' is already in the bank: RFC 7095 defines jCal, a JSON encoding of iCalendar data.
+- RFC 7111 (×1): not an answer: RFC 7111 defines URI fragment identifiers for text/csv, not a format itself.
+- RFC 7114 (×1): **to the Inbox** (judge unsure) as RFC 7114 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 7193 (×1): **to the Inbox** (judge unsure) as RFC 7193 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 7200 (×1): **to the Inbox** (judge unsure) as RFC 7200 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 7265 (×1): **to the Inbox** (judge unsure) as RFC 7265 (heisenbug): Not a serialization format I can confidently identify.
+- RFC 7285 (×1): not an answer: RFC 7285 is ALTO, a traffic optimization protocol, not a data format.
+- RFC 7303 (×1): not an answer: RFC 7303 defines XML media types (text/xml, application/xml), not a named serialization format.
+- RFC 7310 (×1): **to the Inbox** (judge unsure) as RFC 7310 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7351 (×1): **to the Inbox** (judge unsure) as RFC 7351 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7390 (×1): not an answer: RFC 7390 concerns CoAP group communication, not data serialization.
+- RFC 7396 (×1): not an answer: RFC 7396 is JSON Merge Patch, a document for describing changes to JSON, not a general serialization format.
+- RFC 7464 (×1): the model's name 'JSON Text Sequences' is already in the bank: RFC 7464 defines JSON Text Sequences, a record-separated encoding of JSON texts.
+- RFC 7515 (×1): **to the Inbox** as JSON Web Signature (leak): RFC 7515 defines JSON Web Signature, a JSON-based format for signed content with compact and JSON serializations.
+- RFC 7517 (×1): **to the Inbox** as JSON Web Key (race): RFC 7517 defines JSON Web Key, a JSON data structure for encoding cryptographic keys.
+- RFC 7519 (×1): **to the Inbox** as JSON Web Token (npe): RFC 7519 defines JSON Web Token, a compact JSON-based encoding of claims.
+- RFC 7578 (×1): the model's name 'multipart/form-data' is **in the Inbox only: still rejected in play**: RFC 7578 defines multipart/form-data, a encoding for form values in HTTP bodies.
+- RFC 7587 (×1): not an answer: RFC 7587 is an RTP payload format for Opus audio, not a data serialization format.
+- RFC 7644 (×1): not an answer: RFC 7644 is the SCIM protocol, not a data serialization format.
+- RFC 7655 (×1): **to the Inbox** (judge unsure) as RFC 7655 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7736 (×1): **to the Inbox** (judge unsure) as RFC 7736 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7741 (×1): not an answer: RFC 7741 is an RTP payload format for VP8 video, not a serialization format.
+- RFC 7763 (×1): not an answer: RFC 7763 registers the text/markdown media type, and Markdown is a markup format rather than a structured-data serialization.
+- RFC 7798 (×1): not an answer: RFC 7798 is an RTP payload format for HEVC video, not a serialization format.
+- RFC 7826 (×1): not an answer: RFC 7826 is RTSP 2.0, a streaming control protocol, not a serialization format.
+- RFC 7845 (×1): not an answer: RFC 7845 is the Ogg Opus audio encapsulation, a media container rather than a structured-data serialization.
+- RFC 7846 (×1): **to the Inbox** (judge unsure) as RFC 7846 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7852 (×1): not an answer: RFC 7852 concerns emergency-call data, not a data serialization format.
+- RFC 7865 (×1): **to the Inbox** (judge unsure) as RFC 7865 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7903 (×1): **to the Inbox** (judge unsure) as RFC 7903 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7940 (×1): **to the Inbox** (judge unsure) as RFC 7940 (heisenbug): I do not recognise this RFC as a named data serialization format.
+- RFC 7946 (×1): the model's name 'GeoJSON' is already in the bank: RFC 7946 defines GeoJSON, a JSON-based format for encoding geographic data structures.
+- RFC 7991 (×1): **to the Inbox** (judge unsure) as RFC 7991 (heisenbug): Likely the xml2rfc v3 XML vocabulary for RFC documents, a document markup format rather than a general data format, so the fit is uncertain.
+- RFC 8010 (×1): **to the Inbox** (judge unsure) as RFC 8010 (heisenbug): Likely IPP/1.1 encoding, a binary encoding for printing protocol messages, which may or may not count as a named serialization format.
+- RFC 8040 (×1): not an answer: RFC 8040 defines RESTCONF, a network management protocol, not a data serialization format.
+- RFC 8072 (×1): **to the Inbox** (judge unsure) as RFC 8072 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8075 (×1): **to the Inbox** (judge unsure) as RFC 8075 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8081 (×1): **to the Inbox** (judge unsure) as RFC 8081 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8098 (×1): **to the Inbox** (judge unsure) as RFC 8098 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8118 (×1): **to the Inbox** (judge unsure) as RFC 8118 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8130 (×1): **to the Inbox** (judge unsure) as RFC 8130 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8142 (×1): **to the Inbox** (judge unsure) as RFC 8142 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8147 (×1): not an answer: RFC 8147 defines Datagram TLS 1.3, a transport security protocol, not a data serialization format.
+- RFC 8148 (×1): **to the Inbox** (judge unsure) as RFC 8148 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8181 (×1): **to the Inbox** (judge unsure) as RFC 8181 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8225 (×1): **to the Inbox** (judge unsure) as RFC 8225 (heisenbug): Likely PASSporT, a signed token format for telephone identity, which is a narrow JWT profile rather than a general serialization format.
+- RFC 8226 (×1): not an answer: RFC 8226 concerns STIR secure telephone identity credentials, not a data serialization format.
+- RFC 8255 (×1): **to the Inbox** (judge unsure) as RFC 8255 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8259 (×1): the model's name 'JSON' is already in the bank: RFC 8259 is the JSON (JavaScript Object Notation) standard, a text format for structured data.
+- RFC 8292 (×1): not an answer: RFC 8292 defines VAPID for Web Push, an authentication mechanism, not a data serialization format.
+- RFC 8331 (×1): **to the Inbox** (judge unsure) as RFC 8331 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8351 (×1): **to the Inbox** (judge unsure) as RFC 8351 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8392 (×1): the model's name 'CBOR Web Token (CWT)' is **in the Inbox only: still rejected in play**: RFC 8392 defines CWT, a named token format that encodes claims as CBOR bytes for transport.
+- RFC 8417 (×1): **to the Inbox** (judge unsure) as RFC 8417 (heisenbug): Likely Security Event Token (SET), a JWT-based claims format, which is borderline for a general serialization format.
+- RFC 8427 (×1): **to the Inbox** (judge unsure) as RFC 8427 (heisenbug): I am not certain what this RFC specifies, possibly a JSON representation of DNS or telemetry data.
+- RFC 8428 (×1): **to the Inbox** as SenML (Sensor Measurement Lists) (race): RFC 8428 defines SenML, a named format for sensor data encoded in JSON, CBOR, or XML.
+- RFC 8450 (×1): **to the Inbox** (judge unsure) as RFC 8450 (heisenbug): I do not recognise this RFC well enough to tell what it specifies.
+- RFC 8460 (×1): not an answer: RFC 8460 is SMTP TLS Reporting, a mail reporting protocol, not a serialization format.
+- RFC 8484 (×1): not an answer: RFC 8484 is DNS over HTTPS, a transport protocol rather than a data format.
+- RFC 8520 (×1): not an answer: RFC 8520 is the Manufacturer Usage Description (MUD) specification, not a serialization format.
+- RFC 8551 (×1): not an answer: RFC 8551 is S/MIME version 4.0 message specification, a secure email standard.
+- RFC 8555 (×1): not an answer: RFC 8555 is ACME, a certificate issuance protocol.
+- RFC 8613 (×1): not an answer: RFC 8613 is OSCORE, a security protocol for CoAP messages.
+- RFC 8627 (×1): **to the Inbox** (judge unsure) as RFC 8627 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8710 (×1): **to the Inbox** (judge unsure) as RFC 8710 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8742 (×1): the model's name 'CBOR Sequences' is already in the bank: RFC 8742 defines CBOR Sequences, a format for encoding sequences of CBOR data items.
+- RFC 8790 (×1): **to the Inbox** (judge unsure) as RFC 8790 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8801 (×1): **to the Inbox** (judge unsure) as RFC 8801 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8817 (×1): **to the Inbox** (judge unsure) as RFC 8817 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8840 (×1): **to the Inbox** (judge unsure) as RFC 8840 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8846 (×1): **to the Inbox** (judge unsure) as RFC 8846 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8847 (×1): **to the Inbox** (judge unsure) as RFC 8847 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8866 (×1): the model's name 'SDP' is **in the Inbox only: still rejected in play**: RFC 8866 defines the Session Description Protocol, a text format for describing multimedia sessions.
+- RFC 8876 (×1): **to the Inbox** (judge unsure) as RFC 8876 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8878 (×1): not an answer: RFC 8878 is the Zstandard compression format, which compresses data rather than serializing structure.
+- RFC 8894 (×1): not an answer: RFC 8894 is Simple Certificate Enrollment Protocol (SCEP), not a serialization format.
+- RFC 8895 (×1): **to the Inbox** (judge unsure) as RFC 8895 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8908 (×1): **to the Inbox** (judge unsure) as RFC 8908 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 8949 (×1): the model's name 'CBOR' is already in the bank: RFC 8949 defines CBOR, the Concise Binary Object Representation serialization format.
+- RFC 8984 (×1): the model's name 'JSCalendar' is **in the Inbox only: still rejected in play**: RFC 8984 defines JSCalendar, a JSON-based text format for calendar data.
+- RFC 9043 (×1): **to the Inbox** (judge unsure) as RFC 9043 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9052 (×1): the model's name 'COSE' is **in the Inbox only: still rejected in play**: RFC 9052 defines COSE, CBOR Object Signing and Encryption structures for serialized signed and encrypted data.
+- RFC 9068 (×1): not an answer: Defines a JWT profile for OAuth 2.0 access tokens, not a serialization format itself.
+- RFC 9083 (×1): **to the Inbox** (judge unsure) as RFC 9083 (heisenbug): Appears to define JSON responses for RDAP, a profile of JSON rather than a standalone format; borderline.
+- RFC 9101 (×1): not an answer: OAuth 2.0 JWT-Secured Authorization Request, a protocol profile rather than a data format.
+- RFC 9110 (×1): not an answer: HTTP Semantics, a protocol specification.
+- RFC 9112 (×1): not an answer: HTTP/1.1 message syntax, a protocol specification.
+- RFC 9132 (×1): not an answer: DOTS signal channel, a protocol specification.
+- RFC 9163 (×1): **to the Inbox** (judge unsure) as RFC 9163 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9177 (×1): **to the Inbox** (judge unsure) as RFC 9177 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9200 (×1): not an answer: ACE-OAuth authentication and authorization, a protocol specification.
+- RFC 9230 (×1): not an answer: Oblivious DNS over HTTPS, a protocol specification.
+- RFC 9237 (×1): **to the Inbox** (judge unsure) as RFC 9237 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9239 (×1): **to the Inbox** (judge unsure) as RFC 9239 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9240 (×1): **to the Inbox** (judge unsure) as RFC 9240 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9241 (×1): **to the Inbox** (judge unsure) as RFC 9241 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9254 (×1): **to the Inbox** (judge unsure) as RFC 9254 (heisenbug): I do not reliably recognise this RFC's subject; possibly a CBOR-related extension.
+- RFC 9264 (×1): **to the Inbox** (judge unsure) as RFC 9264 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9290 (×1): **to the Inbox** (judge unsure) as RFC 9290 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9292 (×1): the model's name 'Binary HTTP (BHTTP)' is **in the Inbox only: still rejected in play**: RFC 9292 defines Binary HTTP, a binary encoding of HTTP messages for storage or transport.
+- RFC 9323 (×1): **to the Inbox** (judge unsure) as RFC 9323 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9328 (×1): **to the Inbox** (judge unsure) as RFC 9328 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9360 (×1): not an answer: Adds COSE header parameters for X.509 certificates; an extension, not a standalone format.
+- RFC 9393 (×1): not an answer: Defines CBOR tags for dates, an extension to CBOR rather than a standalone format.
+- RFC 9420 (×1): not an answer: Messaging Layer Security protocol, a protocol specification.
+- RFC 9431 (×1): **to the Inbox** (judge unsure) as RFC 9431 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 9449 (×1): not an answer: DPoP, a proof-of-possession mechanism for OAuth, not a serialization format.
+- RFC 9457 (×1): **to the Inbox** as Problem Details (RFC 9457) (heisenbug): Problem Details is a named JSON-based format (application/problem+json) for encoding error objects.
+- RFC 9458 (×1): not an answer: RFC 9458 specifies Oblivious HTTP, a request-privacy protocol, not a serialization format.
+- RFC 9512 (×1): the model's name 'YAML' is already in the bank: RFC 9512 registers the YAML media type, and YAML is a named text serialization format.
+- RFC 9528 (×1): **to the Inbox** (judge unsure) as RFC 9528 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9535 (×1): not an answer: RFC 9535 specifies JSONPath, a query language rather than a serialization format.
+- RFC 9553 (×1): **to the Inbox** (judge unsure) as RFC 9553 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9559 (×1): **to the Inbox** (judge unsure) as RFC 9559 (heisenbug): RFC 9559 is the Matroska media container spec, a borderline binary container format rather than a clear serialization format.
+- RFC 9569 (×1): **to the Inbox** (judge unsure) as RFC 9569 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9578 (×1): **to the Inbox** (judge unsure) as RFC 9578 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9582 (×1): **to the Inbox** (judge unsure) as RFC 9582 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9584 (×1): **to the Inbox** (judge unsure) as RFC 9584 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9594 (×1): **to the Inbox** (judge unsure) as RFC 9594 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9595 (×1): **to the Inbox** (judge unsure) as RFC 9595 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9607 (×1): **to the Inbox** (judge unsure) as RFC 9607 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9628 (×1): not an answer: RFC 9628 is the OAuth 2.0 Device Authorization Grant, an authorization flow rather than a serialization format.
+- RFC 9635 (×1): **to the Inbox** (judge unsure) as RFC 9635 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9636 (×1): **to the Inbox** (judge unsure) as RFC 9636 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9639 (×1): not an answer: RFC 9639 specifies FLAC, an audio compression format rather than a structured-data serialization format.
+- RFC 9649 (×1): **to the Inbox** (judge unsure) as RFC 9649 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9691 (×1): **to the Inbox** (judge unsure) as RFC 9691 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9695 (×1): **to the Inbox** (judge unsure) as RFC 9695 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9701 (×1): **to the Inbox** (judge unsure) as RFC 9701 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9770 (×1): **to the Inbox** (judge unsure) as RFC 9770 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9781 (×1): **to the Inbox** (judge unsure) as RFC 9781 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9782 (×1): **to the Inbox** (judge unsure) as RFC 9782 (heisenbug): I do not recognise this RFC's subject well enough to judge it.
+- RFC 9806 (×1): **to the Inbox** (judge unsure) as RFC 9806 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9811 (×1): **to the Inbox** (judge unsure) as RFC 9811 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9820 (×1): **to the Inbox** (judge unsure) as RFC 9820 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9828 (×1): **to the Inbox** (judge unsure) as RFC 9828 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9850 (×1): **to the Inbox** (judge unsure) as RFC 9850 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9877 (×1): **to the Inbox** (judge unsure) as RFC 9877 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9880 (×1): **to the Inbox** (judge unsure) as RFC 9880 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9901 (×1): **to the Inbox** (judge unsure) as RFC 9901 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9943 (×1): **to the Inbox** (judge unsure) as RFC 9943 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9993 (×1): **to the Inbox** (judge unsure) as RFC 9993 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9996 (×1): **to the Inbox** (judge unsure) as RFC 9996 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC 9999 (×1): **to the Inbox** (judge unsure) as RFC 9999 (heisenbug): I don't recognise this RFC number, so I can't tell whether it defines a serialization format.
+- RFC Errata 3245 (×1): not an answer: An erratum record for an RFC is a correction notice, not a data serialization format.
+- RFC Errata 6500 (×1): not an answer: An erratum record for an RFC is a correction notice, not a data serialization format.
+- RFC Errata 9028 (×1): not an answer: An erratum record for an RFC is a correction notice, not a data serialization format.
+- RFC-ietf-anima-jws-voucher-16 (×1): **to the Inbox** (judge unsure) as JWS voucher (heisenbug): A draft defining voucher artifacts secured with JWS; unclear whether it counts as a named serialization format.
+- RFC-ietf-anima-rfc8366bis-39 (×1): **to the Inbox** (judge unsure) as RFC 8366bis voucher artifact (heisenbug): A revision of the voucher artifact spec (JSON/CBOR-encoded); unclear whether it counts as a named serialization format.
+- RFC-ietf-avtcore-rtp-jpegxs-3ed-08 (×1): not an answer: An RTP payload format for JPEG XS video, not a format for encoding structured data.
+- RFC-ietf-cose-cbor-encoded-cert-20 (×1): **to the Inbox** (judge unsure) as CBOR Encoded Certificate (heisenbug): A draft for CBOR-encoded certificates; unclear whether it counts as a named data serialization format.
+- RFC-ietf-oauth-status-list-21 (×1): **to the Inbox** (judge unsure) as Token Status List (heisenbug): A status-list data structure encoded in CBOR or JSON; unclear whether it counts as a named serialization format.
+- RFC-ietf-ohai-chunked-ohttp-08 (×1): not an answer: A chunked Oblivious HTTP transport/encapsulation draft, not a data serialization format.
+- RFC-ietf-sidrops-rpki-ccr-11 (×1): **to the Inbox** as RPKI CCR (race): RPKI Canonical Cache Representation is a named ASN.1-encoded format for RPKI data.
+- RFC-ietf-suit-manifest-34 (×1): **to the Inbox** as SUIT manifest (race): The SUIT manifest is a named CBOR-encoded structured-data format for firmware update manifests.
+- RFC-ietf-suit-report-19 (×1): **to the Inbox** (judge unsure) as SUIT report (heisenbug): A SUIT report spec, likely CBOR-encoded; unclear whether it counts as a named serialization format.
+- RFC-ietf-teep-protocol-26 (×1): not an answer: The TEEP protocol is a communication protocol, not a data serialization format.
+- RFC-pantos-content-steering-05 (×1): not an answer: An IETF draft identifier for HLS content steering, not a serialization format.
+- RFC-pantos-hls-rfc8216bis-22 (×1): not an answer: An IETF draft identifier for an HLS revision, not a serialization format.
+- RIR Allocation Data (×1): **to the Inbox** (judge unsure) as RIR Allocation Data (heisenbug): Resembles the RIR delegation statistics text files, but it is not a recognised serialization format name.
+- Rafie Shamsaasef (×1): not an answer: A personal name, not a data serialization format.
+- Raja Fjords (×1): not an answer: A personal name, not a data serialization format.
+- Rajesh Kumar (×1): not an answer: A personal name, not a data serialization format.
+- Randall Gellens (×1): not an answer: A personal name, not a data serialization format.
+- Randolph Fritz (×1): not an answer: A personal name, not a data serialization format.
+- Randy Jones (×1): not an answer: A personal name, not a data serialization format.
+- Ravinder Chandhok (×1): not an answer: A personal name, not a data serialization format.
+- Ray Simpson (×1): not an answer: A personal name, not a data serialization format.
+- Reed Shilts (×1): not an answer: A personal name, not a data serialization format.
+- Regis Dehoux (×1): not an answer: A personal name, not a data serialization format.
+- Reinhard Hohensee (×1): not an answer: A personal name, not a data serialization format.
+- Reinhard Holzner (×1): not an answer: A personal name, not a data serialization format.
+- Rene Grothmann (×1): not an answer: A personal name, not a data serialization format.
+- Reuven Sherwin (×1): not an answer: A personal name, not a data serialization format.
+- Rhys Lewis (×1): not an answer: A personal name, not a data serialization format.
+- Rick Rupp (×1): not an answer: A personal name, not a data serialization format.
+- Rintze M. Zelle (×1): not an answer: A personal name, not a data serialization format.
+- Rob Bailey (×1): not an answer: A personal name, not a data serialization format.
+- Rob Coyle (×1): not an answer: A personal name, not a data serialization format.
+- Robby Simpson (×1): not an answer: A personal name, not a data serialization format.
+- Robert Byrnes (×1): not an answer: A personal name, not a data serialization format.
+- Robert Clausing (×1): not an answer: A personal name, not a data serialization format.
+- Robert Hess (×1): not an answer: A person's name, not a data serialization format.
+- Robert Monaghan (×1): not an answer: A person's name, not a data serialization format.
+- Robin Berjon (×1): not an answer: A person's name, not a data serialization format.
+- Roger Buis (×1): not an answer: A person's name, not a data serialization format.
+- Roger Meier (×1): not an answer: A person's name, not a data serialization format.
+- Roland Hedberg (×1): not an answer: A person's name, not a data serialization format.
+- Roland Mechling (×1): not an answer: A person's name, not a data serialization format.
+- Roman Smolgovsky (×1): not an answer: A person's name, not a data serialization format.
+- Ron Brill (×1): not an answer: A person's name, not a data serialization format.
+- Ronald Jacobs (×1): not an answer: A person's name, not a data serialization format.
+- Ronb&anglepoint.com (×1): not an answer: Email-style text, not a format.
+- Root Zone Registry (×1): not an answer: An IANA DNS registry, not a serialization format.
+- Rose Judge (×1): not an answer: A person's name, not a data serialization format.
+- Roy Yue (×1): not an answer: A person's name, not a data serialization format.
+- Rubén Fabián Beltrán del Río Vara (×1): not an answer: A person's name, not a data serialization format.
+- Runtime-efficient deserialization (×1): not an answer: A description of a property, not a named format.
+- Ryan Brinkman (×1): not an answer: A person's name, not a data serialization format.
+- Ryo Inaba (×1): not an answer: A person's name, not a data serialization format.
+- SAP SE (×1): not an answer: A company, not a data serialization format.
+- SC_29-sec&itscj.ipsj.or.jp (×1): not an answer: Email-style text, not a format.
+- SJernber&TIBCO.com (×1): not an answer: Email-style text, not a format.
+- SMPTE292M (×1): not an answer: An SDI video transport standard, not a format for encoding structured data.
+- SOAP/1.1 (×1): **to the Inbox** as SOAP 1.1 (leak): SOAP 1.1 is a named XML-based format for encoding structured messages for transport.
+- SOAP/1.2 (×1): **to the Inbox** as SOAP 1.2 (leak): SOAP 1.2 is a named XML-based format for encoding structured messages for transport.
+- ST2110-41 (×1): **to the Inbox** (judge unsure) as ST2110-41 (heisenbug): SMPTE ST 2110-41 is an RTP payload format for ancillary metadata, which is borderline for this category.
+- STD 67 (×1): **to the Inbox** (judge unsure) as STD 67 (heisenbug): I cannot confirm which RFC STD 67 designates, so it may or may not be an encoding standard.
+- STD 90 (×1): the model's name 'JSON' is already in the bank: STD 90 is RFC 8259, the JavaScript Object Notation data interchange format.
+- Sachin Nagda (×1): not an answer: A personal name, not a data serialization format.
+- Sam Hume (×1): not an answer: A personal name, not a data serialization format.
+- Sambhav Aryal (×1): not an answer: A personal name, not a data serialization format.
+- Samer El-Haj-Mahmoud (×1): not an answer: A personal name, not a data serialization format.
+- Samer.el-haj-mahmoud&hpe.com (×1): not an answer: An email address, not a data serialization format.
+- Samu Sarivaara (×1): not an answer: A personal name, not a data serialization format.
+- Sandeep Rudra (×1): not an answer: A personal name, not a data serialization format.
+- Sang Min Park (×1): not an answer: A personal name, not a data serialization format.
+- Sascha Brawer (×1): not an answer: A personal name, not a data serialization format.
+- Satish Natarajan (×1): not an answer: A personal name, not a data serialization format.
+- Saurabh Bhatia (×1): not an answer: A personal name, not a data serialization format.
+- Saveen Reddy (×1): not an answer: A personal name, not a data serialization format.
+- Scott Becker (×1): not an answer: A personal name, not a data serialization format.
+- Scott Simmons (×1): not an answer: A personal name, not a data serialization format.
+- Scott Smith (×1): not an answer: A personal name, not a data serialization format.
+- Sean Gillies (×1): not an answer: A personal name, not a data serialization format.
+- Sean Kelley (×1): not an answer: A personal name, not a data serialization format.
+- Sebastiaan Deckers (×1): not an answer: A personal name, not a data serialization format.
+- Sebastian A. Weiss (×1): not an answer: A personal name, not a data serialization format.
+- Sebastian Baer (×1): not an answer: A personal name, not a data serialization format.
+- Sebastian Grassia (×1): not an answer: A personal name, not a data serialization format.
+- Sebastian Kaebisch (×1): not an answer: A personal name, not a data serialization format.
+- Sebastian Stenzel (×1): not an answer: A personal name, not a data serialization format.
+- Section 12.5.1 of RFC 9110 (×1): not an answer: This is a section reference in an HTTP specification, not a data serialization format.
+- Section 3.1 of RFC 6838 (×1): not an answer: This is a section reference in a media type specification, not a data serialization format.
+- Seiji Okudaira (×1): not an answer: This is a person's name, not a data serialization format.
+- Sequence Ontology (×1): not an answer: This is a biological ontology for sequence annotation, not a data serialization format.
+- Serge De Jaham (×1): not an answer: This is a person's name, not a data serialization format.
+- Serialization Specification (×1): not an answer: This is a generic phrase, not a named data serialization format.
+- Sha (×1): not an answer: SHA is a family of cryptographic hash functions, not a data serialization format.
+- Shane Valdez (×1): not an answer: This is a person's name, not a data serialization format.
+- Shawn Maloney (×1): not an answer: This is a person's name, not a data serialization format.
+- Shay Cicelsky (×1): not an answer: This is a person's name, not a data serialization format.
+- Shicheng Hu (×1): not an answer: This is a person's name, not a data serialization format.
+- Shin Muto (×1): not an answer: This is a person's name, not a data serialization format.
+- Shinji Kusakari (×1): not an answer: This is a person's name, not a data serialization format.
+- Shoji Hoshina (×1): not an answer: This is a person's name, not a data serialization format.
+- Shuji Fujii (×1): not an answer: This is a person's name, not a data serialization format.
+- Shuji Nakamura (×1): not an answer: This is a person's name, not a data serialization format.
+- Sidharth Vinod (×1): not an answer: This is a person's name, not a data serialization format.
+- Silvia Pfeiffer (×1): not an answer: This is a person's name, not a data serialization format.
+- Simon Birtwistle (×1): not an answer: This is a person's name, not a data serialization format.
+- Simon Butcher (×1): not an answer: This is a person's name, not a data serialization format.
+- Simon Johnston (×1): not an answer: This is a person's name, not a data serialization format.
+- Simon Josefsson (×1): not an answer: This is a person's name, not a data serialization format.
+- Skip to main content (×1): not an answer: This is page navigation text, not a data serialization format.
+- Slawomir Lisznianski (×1): not an answer: This is a person's name, not a data serialization format.
+- Society of Motion Picture and Television Engineers (×1): not an answer: This is a professional organization, not a data serialization format.
+- Space-efficiency (×1): not an answer: A property of storage, not a named data serialization format.
+- Sreeram Kongeseri (×1): not an answer: A person's name, not a serialization format.
+- Sridhar Ramakrishnan (×1): not an answer: A person's name, not a serialization format.
+- Srikanth Sankar (×1): not an answer: A person's name, not a serialization format.
+- Status change of HTTP experiments to Historic (×1): not an answer: An IETF document title, not a serialization format.
+- Stefan Eilemann (×1): not an answer: A person's name, not a serialization format.
+- Stefan Gies (×1): not an answer: A person's name, not a serialization format.
+- Stefan Jernberg (×1): not an answer: A person's name, not a serialization format.
+- Stefan Szilva (×1): not an answer: A person's name, not a serialization format.
+- Sten Linnarsson (×1): not an answer: A person's name, not a serialization format.
+- Stephen Berard (×1): not an answer: A person's name, not a serialization format.
+- Stephen Mizell (×1): not an answer: A person's name, not a serialization format.
+- Steve Allen (×1): not an answer: A person's name, not a serialization format.
+- Steve Aubrey (×1): not an answer: A person's name, not a serialization format.
+- Steve Dellutri (×1): not an answer: A person's name, not a serialization format.
+- Steve DiAcetis (×1): not an answer: A person's name, not a serialization format.
+- Steve Gilberd (×1): not an answer: A person's name, not a serialization format.
+- Steve Hattersley (×1): not an answer: A person's name, not a serialization format.
+- Steve Judkins (×1): not an answer: A person's name, not a serialization format.
+- Steve Katz (×1): not an answer: A person's name, not a serialization format.
+- Steve Klabnik (×1): not an answer: A person's name, not a serialization format.
+- Steve Leow (×1): not an answer: A person's name, not a serialization format.
+- Steve Mills (×1): not an answer: A person's name, not a serialization format.
+- Steve Rice (×1): not an answer: A person's name, not a serialization format.
+- Steve Rogan (×1): not an answer: A person's name, not a serialization format.
+- Steve Webb (×1): not an answer: A person's name, not a data serialization format.
+- Steven Heintz (×1): not an answer: A person's name, not a data serialization format.
+- Steven Klos (×1): not an answer: A person's name, not a data serialization format.
+- Steven Lasker (×1): not an answer: A person's name, not a data serialization format.
+- Steven Martin (×1): not an answer: A person's name, not a data serialization format.
+- Steven Pemberton (×1): not an answer: A computer scientist's name, not a data serialization format.
+- Steven Simonoff (×1): not an answer: A person's name, not a data serialization format.
+- StevenLasker&hotmail.com (×1): not an answer: An email address, not a data serialization format.
+- Streaming deserialization (×1): not an answer: A processing technique, not a named serialization format.
+- Stuart Parmenter (×1): not an answer: A person's name, not a data serialization format.
+- Subscribe (×1): not an answer: Page text, not a data serialization format.
+- Sukvinder S. Gill (×1): not an answer: A person's name, not a data serialization format.
+- Sunny Lynn (×1): not an answer: A person's name, not a data serialization format.
+- Sunse666&163.com (×1): not an answer: An email address, not a data serialization format.
+- Surya Prakash V (×1): not an answer: A person's name, not a data serialization format.
+- Svante Seleborg (×1): not an answer: A person's name, not a data serialization format.
+- Swedish Standards Institute (×1): not an answer: An organization, not a data serialization format.
+- Sybren Kikstra (×1): not an answer: A person's name, not a data serialization format.
+- Szilveszter Tóth (×1): not an answer: A person's name, not a data serialization format.
+- TCG DICE (×1): not an answer: Trusted Computing Group's DICE is a hardware root-of-trust architecture, not a serialization format.
+- TETRA_ACELP (×1): not an answer: A speech codec used in TETRA radio, not a data serialization format.
+- TETRA_ACELP_BB (×1): not an answer: A speech codec variant in TETRA radio, not a data serialization format.
+- TETRA_ISI (×1): not an answer: A TETRA radio-system identifier, not a data serialization format.
+- TM Forum (×1): not an answer: An industry organization, not a data serialization format.
+- Table 2 (×1): not an answer: Page text or a table reference, not a data serialization format.
+- Table 3 (×1): not an answer: A numbered table is a document element, not a data serialization format.
+- Table 4 (×1): not an answer: A numbered table is a document element, not a data serialization format.
+- Table 5 (×1): not an answer: A numbered table is a document element, not a data serialization format.
+- Table 6 (×1): not an answer: A numbered table is a document element, not a data serialization format.
+- Table 7 (×1): not an answer: A numbered table is a document element, not a data serialization format.
+- Table 9 (×1): not an answer: A numbered table is a document element, not a data serialization format.
+- Tadashi Gotoh (×1): not an answer: A person's name, not a data serialization format.
+- Taisuke Sugimoto (×1): not an answer: A person's name, not a data serialization format.
+- Takanori Sudo (×1): not an answer: A person's name, not a data serialization format.
+- Takashi Matsumoto (×1): not an answer: A person's name, not a data serialization format.
+- Takatomo Wakibayashi (×1): not an answer: A person's name, not a data serialization format.
+- Takehiro Sukizaki (×1): not an answer: A person's name, not a data serialization format.
+- Tapani Otala (×1): not an answer: A person's name, not a data serialization format.
+- Terms of Service (×1): not an answer: A legal document, not a data serialization format.
+- Terry Crowley (×1): not an answer: A person's name, not a data serialization format.
+- The HDF Group (×1): not an answer: An organization that maintains HDF, but the organization itself is not a format.
+- The Khronos Group (×1): not an answer: A standards consortium, not a data serialization format.
+- The National Archives (×1): not an answer: A government institution, not a data serialization format.
+- The Organization (×1): not an answer: A generic phrase, not a named data serialization format.
+- The Qt Company Ltd (×1): not an answer: A company, not a data serialization format.
+- Thinh Nguyenphu (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Belling (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Fossati (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Hern (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Holmstrom (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Huth (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Kjørnes (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Olsson (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Schoffelen (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Stockhammer (×1): not an answer: A person's name, not a data serialization format.
+- Thomas Weyn (×1): not an answer: A person's name, not a data serialization format.
+- Thomas.Belling&siemens.com (×1): not an answer: An email-style address, not a data serialization format.
+- Tianyu Zhang (×1): not an answer: A person's name, not a data serialization format.
+- Tim Brody (×1): not an answer: A person's name, not a data serialization format.
+- Tim Butler (×1): not an answer: A person's name, not a data serialization format.
+- Tim Fisher (×1): not an answer: A person's name, not a data serialization format.
+- Tim Macdonald (×1): not an answer: A person's name, not a data serialization format.
+- Tim Ocock (×1): not an answer: A person's name, not a data serialization format.
+- Time Zone Database (×1): not an answer: The IANA tz database is a reference dataset for time zones, not a serialization format.
+- Timed Text Working Group (×1): not an answer: A W3C working group, not a serialization format (its output, TTML, would be a format).
+- Toby Inkster (×1): not an answer: A person's name, not a data serialization format.
+- Todd Joseph (×1): not an answer: A person's name, not a data serialization format.
+- Tom Christie (×1): not an answer: A person's name (creator of Django REST Framework), not a data serialization format.
+- Tom Gurak (×1): not an answer: A person's name, not a data serialization format.
+- Tom McGinty (×1): not an answer: A person's name, not a data serialization format.
+- Tomohiro Yamamoto (×1): not an answer: A person's name, not a data serialization format.
+- Top-Level Media Types (×1): not an answer: MIME top-level type categories, not a data serialization format.
+- Tor Kristensen (×1): not an answer: A person's name, not a data serialization format.
+- Torben Frey (×1): not an answer: A person's name, not a data serialization format.
+- Torben Markussen (×1): not an answer: A person's name, not a data serialization format.
+- Tristan Swadell (×1): not an answer: A person's name, not a data serialization format.
+- Troy Sandal (×1): not an answer: A person's name, not a data serialization format.
+- UEFI Forum (×1): not an answer: An industry organization, not a serialization format.
+- Uli Klumpp (×1): not an answer: A person's name, not a data serialization format.
+- Ulrich Kortenkamp (×1): not an answer: A person's name, not a data serialization format.
+- Union Internationale des Chemins de fer (×1): not an answer: A railway organization, not a serialization format.
+- Unity3d (×1): not an answer: A game engine, not a data serialization format.
+- Uwe Hermann (×1): not an answer: A person's name, not a data serialization format.
+- Uwe Rauschenbach (×1): not an answer: A person's name, not a data serialization format.
+- Variable-length integer values (×1): not an answer: A generic encoding technique description, not a named serialization format.
+- Vicki DeBarros (×1): not an answer: A person's name, not a data serialization format.
+- Victor Costan (×1): not an answer: A person's name, not a data serialization format.
+- Victor Kuchynsky (×1): not an answer: A person's name, not a data serialization format.
+- Viktor Haag (×1): not an answer: A person's name, not a data serialization format.
+- Viktor.Haag&D2L.com (×1): not an answer: An email address, not a data serialization format.
+- Vladimir Alexiev (×1): not an answer: A person's name, not a data serialization format.
+- Vladimir Levantovsky (×1): not an answer: A person's name, not a data serialization format.
+- Vladimir Vysotsky (×1): not an answer: A person's name, not a data serialization format.
+- W3C Decentralized Identifiers Working Group (×1): not an answer: A standards working group, not a serialization format.
+- W3C Music Notation Community Group (×1): not an answer: A standards community group, not a serialization format.
+- W3C SHACL Community Group (×1): not an answer: A standards community group; SHACL is a shapes validation language, not a serialization format.
+- W3C Verifiable Credentials Working Group (×1): not an answer: A standards working group, not a serialization format.
+- W3C-Widgets-2012 (×1): not an answer: A web app packaging specification, not a serialization format for structured data.
+- WAP Forum Ltd (×1): not an answer: An industry organization, not a serialization format.
+- Warsic.WuChang&gmail.com (×1): not an answer: An email address, not a data serialization format.
+- Web3D Consortium (×1): not an answer: It is an standards organization, not a data serialization format.
+- Web3D X3D Working Group Chairs (×1): not an answer: It names people who chair a working group, not a serialization format.
+- Wei Tang (×1): not an answer: It is a person's name, not a serialization format.
+- Wenjun Zeng (×1): not an answer: It is a person's name, not a serialization format.
+- Wesley Beary (×1): not an answer: It is a person's name, not a serialization format.
+- Why HTML? (×1): not an answer: It is a question or joke about HTML, not a serialization format.
+- Wi-Fi Alliance (×1): not an answer: It is an industry organization for wireless networking, not a serialization format.
+- William C. Appleton (×1): not an answer: It is a person's name, not a serialization format.
+- William Short (×1): not an answer: It is a person's name, not a serialization format.
+- William Stevenson (×1): not an answer: It is a person's name, not a serialization format.
+- William Zou (×1): not an answer: It is a person's name, not a serialization format.
+- Wired Web Services (×1): not an answer: It is a company name, not a serialization format.
+- Wolfram Research (×1): not an answer: It is a company name, not a serialization format.
+- World Meteorological Organization (×1): not an answer: It is an intergovernmental organization, not a serialization format.
+- Wu Chang (×1): not an answer: It is a person's name, not a serialization format.
+- XENC Working Group (×1): not an answer: It is a W3C working group for XML Encryption, not a serialization format.
+- Xiang Gao (×1): not an answer: It is a person's name, not a serialization format.
+- Xu Chen (×1): not an answer: It is a person's name, not a serialization format.
+- Yang Yong (×1): not an answer: It is a person's name, not a serialization format.
+- Yaser Rehem (×1): not an answer: It is a person's name, not a serialization format.
+- Yasuhito Nagatomo (×1): not an answer: It is a person's name, not a serialization format.
+- Yasuo Yamanaka (×1): not an answer: It is a person's name, not a serialization format.
+- Ye-Kui Wang (×1): not an answer: It is a person's name, not a serialization format.
+- Yiling Xu (×1): not an answer: It is a person's name, not a serialization format.
+- Yokoyama Kiyonobu (×1): not an answer: It is a person's name, not a serialization format.
+- Yu Gu (×1): not an answer: A person's name, not a serialization format.
+- Yukari Ikeda (×1): not an answer: A person's name, not a serialization format.
+- Yusuf Vızvız (×1): not an answer: A person's name, not a serialization format.
+- Yutaka Ozaki (×1): not an answer: A person's name, not a serialization format.
+- Yves Kreis (×1): not an answer: A person's name, not a serialization format.
+- Yüksel Aydemir (×1): not an answer: A person's name, not a serialization format.
+- Zur Halfon (×1): not an answer: A person's name, not a serialization format.
+- a.taya&west.east.ntt.co.jp (×1): not an answer: An email address, not a serialization format.
+- abdullah&dahshanlabs.com (×1): not an answer: An email address, not a serialization format.
+- abdulrahman103&proton.me (×1): not an answer: An email address, not a serialization format.
+- ac82c6b (×1): not an answer: A commit hash, not a serialization format.
+- adrian.foeder&netformic.de (×1): not an answer: An email address, not a serialization format.
+- afe8fa1 (×1): not an answer: A commit hash, not a serialization format.
+- afifashamsad.vivo&gmail.com (×1): not an answer: An email address, not a serialization format.
+- ahmadnoor0000p&gmail.com (×1): not an answer: An email address, not a serialization format.
+- aidan.murdock&ncia.nato.int (×1): not an answer: An email address, not a serialization format.
+- alex.crawford&coreos.com (×1): not an answer: An email address, not a serialization format.
+- alexey.meandrov&xcds.com (×1): not an answer: An email address, not a serialization format.
+- allen.gillam&hydrostatix.com (×1): not an answer: An email address, not a serialization format.
+- alto-endpointcostparams+json (×1): **to the Inbox** as application/alto-endpointcostparams+json (heisenbug): A JSON-based ALTO media type defined in RFC 7285 for encoding endpoint cost parameters.
+- alto-endpointpropparams+json (×1): **to the Inbox** as application/alto-endpointpropparams+json (heisenbug): A JSON-based ALTO media type defined in RFC 7285 for encoding endpoint property parameters.
+- alto-networkmapfilter+json (×1): **to the Inbox** as application/alto-networkmapfilter+json (heisenbug): A JSON-based ALTO media type defined in RFC 7285 for encoding network map filter requests.
+- alto-updatestreamcontrol+json (×1): **to the Inbox** as application/alto-updatestreamcontrol+json (heisenbug): A JSON-based ALTO media type defined in RFC 8895 for encoding update stream control messages.
+- alto-updatestreamparams+json (×1): **to the Inbox** as application/alto-updatestreamparams+json (heisenbug): A JSON-based ALTO media type defined in RFC 8895 for encoding update stream parameters.
+- amclaughlin&comversens.com (×1): not an answer: An email address, not a serialization format.
+- amirh&haifa.vnet.ibm.com (×1): not an answer: Email address, not a format name.
+- anders.hansson&securedemail.com (×1): not an answer: Email address, not a format name.
+- andreas.molzer&nebumind.com (×1): not an answer: Email address, not a format name.
+- andrewburt&cricksoft.com (×1): not an answer: Email address, not a format name.
+- android-iana-mime-registration&google.com (×1): not an answer: Email address, not a format name.
+- anton.sokolov&tyche.institute (×1): not an answer: Email address, not a format name.
+- application/1d-interleaved-parityfec (×1): not an answer: Registered media type for an RTP forward-error-correction payload, not a data serialization format.
+- application/3gpdash-qoe-report+xml (×1): **to the Inbox** (judge unsure) as application/3gpdash-qoe-report+xml (heisenbug): 3GPP DASH QoE report XML media type; unclear whether a specific document schema counts as a format.
+- application/3gpp-ims+xml (×1): **to the Inbox** (judge unsure) as application/3gpp-ims+xml (heisenbug): 3GPP IMS XML media type; unclear whether a specific document schema counts as a format.
+- application/3gpp-mbs-object-manifest+json (×1): **to the Inbox** (judge unsure) as application/3gpp-mbs-object-manifest+json (heisenbug): 3GPP JSON manifest media type; unclear whether a specific document schema counts as a format.
+- application/3gpp-mbs-user-service-descriptions+json (×1): **to the Inbox** (judge unsure) as application/3gpp-mbs-user-service-descriptions+json (heisenbug): 3GPP JSON service-description media type; unclear whether a specific document schema counts as a format.
+- application/3gpp-media-delivery-metrics-report+json (×1): **to the Inbox** (judge unsure) as application/3gpp-media-delivery-metrics-report+json (heisenbug): 3GPP JSON metrics-report media type; unclear whether a specific document schema counts as a format.
+- application/3gppHal+json (×1): **to the Inbox** (judge unsure) as application/3gppHal+json (heisenbug): 3GPP profile of HAL JSON; unclear whether a profile counts as a named format.
+- application/3gppHalForms+json (×1): **to the Inbox** (judge unsure) as application/3gppHalForms+json (heisenbug): 3GPP profile of HAL-FORMS JSON; unclear whether a profile counts as a named format.
+- application/A2L (×1): **to the Inbox** as ASAM A2L (heisenbug): ASAM MCD-2 MC text format describing ECU calibration data.
+- application/AML (×1): the model's name 'AutomationML' is **in the Inbox only: still rejected in play**: IEC 62714 XML-based engineering data exchange format.
+- application/ATF (×1): **to the Inbox** as ASAM ATF (heisenbug): ASAM test data exchange format.
+- application/ATFX (×1): **to the Inbox** as ASAM ATFX (heisenbug): XML variant of the ASAM ATF test data format.
+- application/ATXML (×1): **to the Inbox** (judge unsure) as application/ATXML (heisenbug): Registered media type I cannot identify with confidence.
+- application/CALS-1840 (×1): **to the Inbox** (judge unsure) as application/CALS-1840 (heisenbug): MIL-STD-1840 technical data interchange package; unclear whether it counts as a serialization format.
+- application/CDFX+XML (×1): **to the Inbox** as ASAM CDFX (heisenbug): XML-based ASAM calibration data format (CDF in XML).
+- application/CEA (×1): **to the Inbox** (judge unsure) as application/CEA (heisenbug): Registered media type I cannot identify with confidence.
+- application/CSTAdata+xml (×1): **to the Inbox** (judge unsure) as application/CSTAdata+xml (heisenbug): CSTA telephony XML data type; unclear whether a protocol data type counts as a format.
+- application/DCD (×1): **to the Inbox** (judge unsure) as application/DCD (heisenbug): Registered media type I cannot identify with confidence.
+- application/DII (×1): **to the Inbox** (judge unsure) as application/DII (heisenbug): Registered media type I cannot identify with confidence.
+- application/DIT (×1): **to the Inbox** (judge unsure) as application/DIT (heisenbug): Unfamiliar MIME subtype; I cannot confirm it names a serialization format.
+- application/EDI-X12 (×1): the model's name 'ANSI X12' is already in the bank: X12 is a named EDI standard that encodes structured business documents as delimited text.
+- application/EDI-consent (×1): **to the Inbox** (judge unsure) as application/EDI-consent (heisenbug): Appears to be an EDI consent-notification MIME type, and I cannot confirm it is a data serialization format.
+- application/EDIFACT (×1): **to the Inbox** as UN/EDIFACT (leak): UN/EDIFACT is a named international syntax for encoding structured trade data for interchange.
+- application/EmergencyCallData.Comment+xml (×1): the model's name 'EmergencyCallData.Comment+xml' is **in the Inbox only: still rejected in play**: Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.Control+xml (×1): the model's name 'EmergencyCallData.Control+xml' is **in the Inbox only: still rejected in play**: Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.DeviceInfo+xml (×1): **to the Inbox** as EmergencyCallData.DeviceInfo+xml (heisenbug): Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.LegacyESN+json (×1): **to the Inbox** as EmergencyCallData.LegacyESN+json (heisenbug): Named JSON payload type in the emergency call data family.
+- application/EmergencyCallData.ProviderInfo+xml (×1): **to the Inbox** as EmergencyCallData.ProviderInfo+xml (heisenbug): Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.ServiceInfo+xml (×1): **to the Inbox** as EmergencyCallData.ServiceInfo+xml (heisenbug): Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.SubscriberInfo+xml (×1): **to the Inbox** as EmergencyCallData.SubscriberInfo+xml (heisenbug): Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.VEDS+xml (×1): **to the Inbox** as EmergencyCallData.VEDS+xml (heisenbug): Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.cap+xml (×1): **to the Inbox** as EmergencyCallData.cap+xml (heisenbug): Named XML payload type in the eCall emergency call data set (RFC 7852).
+- application/EmergencyCallData.eCall.MSD (×1): the model's name 'EmergencyCallData.eCall.MSD' is **in the Inbox only: still rejected in play**: Named Minimum Set of Data format for eCall emergency calls, defined in the emergency call data family.
+- application/H224 (×1): not an answer: H.224 is a low-level control protocol for data channels, not a serialization format.
+- application/IOTP (×1): not an answer: IOTP (Internet Open Trading Protocol) is a trading protocol, not a data serialization format.
+- application/ISUP (×1): not an answer: ISUP is an SS7 telephony signaling protocol, not a serialization format.
+- application/LXF (×1): **to the Inbox** (judge unsure) as application/LXF (heisenbug): Unrecognised name; I cannot tell whether it is a serialization format.
+- application/MF4 (×1): **to the Inbox** as ASAM MDF 4 (race): MDF 4 is a named binary file format for storing structured measurement data.
+- application/ODA (×1): **to the Inbox** (judge unsure) as application/ODA (leak): Office Document Architecture is a document interchange format, and I am unsure it counts as data serialization.
+- application/ODX (×1): the model's name 'ODX' is **in the Inbox only: still rejected in play**: ODX (Open Diagnostic data eXchange, ISO 22901) is a named XML-based data exchange format.
+- application/PDX (×1): **to the Inbox** (judge unsure) as application/PDX (heisenbug): Possibly a product data exchange format, but I cannot confirm it from the name alone.
+- application/QSIG (×1): not an answer: QSIG is an ISDN signaling protocol, not a serialization format.
+- application/SGML (×1): the model's name 'SGML' is already in the bank: SGML (ISO 8879) is a named markup standard for encoding structured data as text.
+- application/ST2110-41 (×1): **to the Inbox** (judge unsure) as application/ST2110-41 (heisenbug): SMPTE ST 2110-41 is an IP transport payload spec for ancillary data, and I am unsure it is a serialization format.
+- application/TETRA_ISI (×1): **to the Inbox** (judge unsure) as application/TETRA_ISI (heisenbug): Appears to be a registered media type for TETRA inter-system interface messages, but I can't confirm it names a structured-data encoding.
+- application/ace-groupcomm+cbor (×1): **to the Inbox** as application/ace-groupcomm+cbor (heisenbug): IANA-registered media type for CBOR-encoded ACE group communication payloads.
+- application/ace-trl+cbor (×1): **to the Inbox** as application/ace-trl+cbor (heisenbug): IANA-registered media type for CBOR-encoded ACE token revocation list payloads.
+- application/activemessage (×1): **to the Inbox** (judge unsure) as application/activemessage (heisenbug): Registered MIME type for Active Message (RFC 2017), but it is a message-carrying type, and I'm not sure it counts as a data serialization format.
+- application/activity+json (×1): **to the Inbox** as ActivityStreams 2.0 (JSON) (race): The JSON serialization of ActivityStreams 2.0, used by ActivityPub.
+- application/alto-cdni+json (×1): **to the Inbox** as application/alto-cdni+json (heisenbug): JSON media type for ALTO CDNI payloads, defined in the ALTO protocol extensions.
+- application/alto-cdnifilter+json (×1): **to the Inbox** as application/alto-cdnifilter+json (heisenbug): JSON media type for ALTO CDNI filter requests, defined in the ALTO protocol extensions.
+- application/alto-costmap+json (×1): **to the Inbox** as application/alto-costmap+json (heisenbug): JSON media type for ALTO cost maps, defined in RFC 7285.
+- application/alto-costmapfilter+json (×1): **to the Inbox** as application/alto-costmapfilter+json (heisenbug): JSON media type for ALTO cost map filter requests, defined in RFC 7285.
+- application/alto-directory+json (×1): **to the Inbox** as application/alto-directory+json (heisenbug): JSON media type for ALTO information resource directories, defined in RFC 7285.
+- application/alto-endpointcost+json (×1): **to the Inbox** as application/alto-endpointcost+json (heisenbug): JSON media type for ALTO endpoint cost maps, defined in RFC 7285.
+- application/alto-endpointcostparams+json (×1): already added to the Inbox earlier in this run: JSON media type for ALTO endpoint cost request parameters, defined in RFC 7285.
+- application/alto-endpointprop+json (×1): **to the Inbox** as application/alto-endpointprop+json (heisenbug): JSON media type for ALTO endpoint property responses, defined in RFC 7285.
+- application/alto-endpointpropparams+json (×1): already added to the Inbox earlier in this run: JSON media type for ALTO endpoint property request parameters, defined in RFC 7285.
+- application/alto-error+json (×1): **to the Inbox** as application/alto-error+json (heisenbug): JSON media type for ALTO error responses, defined in RFC 7285.
+- application/alto-networkmap+json (×1): **to the Inbox** as application/alto-networkmap+json (heisenbug): JSON media type for ALTO network maps, defined in RFC 7285.
+- application/alto-networkmapfilter+json (×1): already added to the Inbox earlier in this run: JSON media type for ALTO network map filter requests, defined in RFC 7285.
+- application/alto-propmap+json (×1): **to the Inbox** as application/alto-propmap+json (heisenbug): JSON media type for ALTO property maps, defined in the ALTO protocol extensions.
+- application/alto-propmapparams+json (×1): **to the Inbox** as application/alto-propmapparams+json (heisenbug): JSON media type for ALTO property map request parameters, defined in the ALTO protocol extensions.
+- application/alto-tips+json (×1): **to the Inbox** as application/alto-tips+json (heisenbug): JSON media type for ALTO tips, defined in the ALTO protocol extensions.
+- application/alto-tipsparams+json (×1): **to the Inbox** as application/alto-tipsparams+json (heisenbug): JSON media type for ALTO tips request parameters, defined in the ALTO protocol extensions.
+- application/alto-updatestreamcontrol+json (×1): already added to the Inbox earlier in this run: JSON media type for ALTO incremental update stream control messages, defined in the ALTO protocol extensions.
+- application/alto-updatestreamparams+json (×1): already added to the Inbox earlier in this run: JSON media type for ALTO update stream parameters, defined in the ALTO protocol extensions.
+- application/andrew-inset (×1): **to the Inbox** as Andrew Inset (heisenbug): Text-based inset document format of the Andrew Toolkit, with a registered MIME type.
+- application/asyncapi+json (×1): **to the Inbox** as AsyncAPI (JSON) (race): JSON serialization of AsyncAPI specification documents, which describe event-driven APIs.
+- application/asyncapi+yaml (×1): **to the Inbox** as AsyncAPI (YAML) (leak): Registered media type for AsyncAPI documents serialized as YAML.
+- application/atomdeleted+xml (×1): **to the Inbox** as Atom deleted-entry (XML) (race): RFC 6721 XML format for marking Atom feed entries as deleted.
+- application/atsc-dwd+xml (×1): **to the Inbox** as ATSC DWD (XML) (heisenbug): ATSC 3.0 broadcast XML descriptor type (Dynamic Wakeup Data).
+- application/atsc-dynamic-event-message (×1): **to the Inbox** (judge unsure) as application/atsc-dynamic-event-message (heisenbug): I cannot confirm this ATSC media type or its encoding.
+- application/atsc-held+xml (×1): **to the Inbox** (judge unsure) as application/atsc-held+xml (heisenbug): I cannot confirm this ATSC XML type or what it names.
+- application/atsc-rdt+json (×1): **to the Inbox** as ATSC RDT (JSON) (heisenbug): ATSC 3.0 Resource Description Table, carried as JSON.
+- application/atsc-rsat+xml (×1): **to the Inbox** as ATSC RSAT (XML) (heisenbug): ATSC 3.0 Recovery Service Announcement Table, carried as XML.
+- application/auth-policy+xml (×1): **to the Inbox** as Authorization Policy (XML) (race): RFC 4745 XML format for common policy authorization rules.
+- application/automationml-aml+xml (×1): **to the Inbox** as AutomationML AML (XML) (race): IEC 62714 AutomationML data exchange format in XML.
+- application/automationml-amlx+zip (×1): **to the Inbox** as AutomationML AMLX (ZIP) (heisenbug): AutomationML AMLX packaging, a zip container of structured data.
+- application/bacnet-xdd+zip (×1): **to the Inbox** as BACnet XDD (ZIP) (heisenbug): BACnet XML Device Description packaged in a zip archive.
+- application/batch-SMTP (×1): not an answer: RFC 2442 batched mail command stream, not a format for encoding structured data.
+- application/calendar+json (×1): the model's name 'jCal' is already in the bank: RFC 7265 JSON encoding of iCalendar data.
+- application/calendar+xml (×1): the model's name 'xCal' is already in the bank: RFC 6321 XML encoding of iCalendar data.
+- application/call-completion (×1): **to the Inbox** (judge unsure) as application/call-completion (heisenbug): I cannot confirm what this registered SIP-related type encodes.
+- application/captive+json (×1): **to the Inbox** as Captive Portal API (JSON) (race): RFC 8908 JSON format for captive portal state.
+- application/cdmi-capability (×1): **to the Inbox** as CDMI capability (heisenbug): SNIA Cloud Data Management Interface capability object, JSON-encoded.
+- application/cdmi-container (×1): **to the Inbox** as CDMI container (heisenbug): SNIA Cloud Data Management Interface container object, JSON-encoded.
+- application/cea-2018+xml (×1): **to the Inbox** as CEA-2018 (XML) (heisenbug): CEA-2018 timed text XML format for captions.
+- application/cid-edhoc+cbor-seq (×1): **to the Inbox** as EDHOC CID (CBOR sequence) (heisenbug): Registered CBOR-sequence encoding for EDHOC connection identifiers.
+- application/city+json-seq (×1): **to the Inbox** (judge unsure) as application/city+json-seq (heisenbug): I cannot confirm this CityJSON sequence type is registered.
+- application/client-authentication+jwt (×1): **to the Inbox** (judge unsure) as application/client-authentication+jwt (heisenbug): I cannot confirm this JWT-based type or its registration.
+- application/cloudevents+json (×1): the model's name 'CloudEvents (JSON)' is **in the Inbox only: still rejected in play**: CloudEvents specification's JSON event format.
+- application/cloudevents-batch+json (×1): the model's name 'CloudEvents batch (JSON)' is **in the Inbox only: still rejected in play**: CloudEvents JSON batch format for multiple events.
+- application/clue_info+xml (×1): the model's name 'CLUE info (XML)' is **in the Inbox only: still rejected in play**: RFC 8846 XML format for CLUE telepresence information.
+- application/coap-group+json (×1): the model's name 'CoAP group JSON' is **in the Inbox only: still rejected in play**: JSON format for CoAP group membership data (RFC 7390).
+- application/coap-payload (×1): not an answer: A generic CoAP payload media type, not a named serialization format.
+- application/commonground (×1): **to the Inbox** (judge unsure) as commonground (heisenbug): I cannot confirm this is a named data format.
+- application/concise-problem-details+cbor (×1): **to the Inbox** as Concise Problem Details (CBOR) (heisenbug): CBOR encoding of problem details, defined in RFC 9290.
+- application/conference-info+xml (×1): **to the Inbox** as conference-info+xml (heisenbug): XML conference information data format from RFC 4575.
+- application/cose-c509+cbor (×1): **to the Inbox** as COSE C509 (heisenbug): CBOR-encoded certificate format from the IETF COSE C509 specification.
+- application/cose-c509-cert+cbor (×1): **to the Inbox** as COSE C509 certificate (CBOR) (heisenbug): CBOR certificate encoding from the IETF COSE C509 specification.
+- application/cose-c509-crtemplate+cbor (×1): **to the Inbox** as COSE C509 certificate template (CBOR) (heisenbug): CBOR certificate template encoding from the IETF COSE C509 specification.
+- application/cose-c509-pem+cbor (×1): **to the Inbox** as COSE C509 PEM (CBOR) (heisenbug): CBOR encoding of PEM content from the IETF COSE C509 specification.
+- application/cose-c509-pkcs10+cbor (×1): **to the Inbox** as COSE C509 PKCS#10 (CBOR) (heisenbug): CBOR encoding of PKCS#10 certificate requests from the IETF COSE C509 specification.
+- application/cose-c509-privkey+cbor (×1): **to the Inbox** as COSE C509 private key (CBOR) (heisenbug): CBOR private key encoding from the IETF COSE C509 specification.
+- application/cose-certhash+cbor (×1): **to the Inbox** (judge unsure) as cose-certhash+cbor (heisenbug): I believe this is a COSE certificate hash structure, but I cannot confirm it is a named format.
+- application/cose-key-set (×1): the model's name 'COSE Key Set' is **in the Inbox only: still rejected in play**: CBOR array of COSE keys defined in RFC 9052.
+- application/dash-patch+xml (×1): **to the Inbox** as DASH PATCH XML (heisenbug): XML patch format for MPEG-DASH manifests.
+- application/davmount+xml (×1): **to the Inbox** as DAVmount (race): XML WebDAV mount file format from RFC 4709.
+- application/dialog-info+xml (×1): **to the Inbox** as dialog-info+xml (heisenbug): XML SIP dialog state document from RFC 4235.
+- application/eat-bun+cbor (×1): **to the Inbox** as EAT Bundle (CBOR) (heisenbug): CBOR encoding of Entity Attestation Token bundles from IETF RATS work.
+- application/eat-bun+json (×1): **to the Inbox** as EAT Bundle (JSON) (heisenbug): JSON encoding of Entity Attestation Token bundles from IETF RATS work.
+- application/eat-ucs+cbor (×1): **to the Inbox** as EAT UCCS (CBOR) (heisenbug): CBOR Unprotected Claims Set for EAT from IETF RATS work.
+- application/eat-ucs+json (×1): **to the Inbox** as EAT UCCS (JSON) (heisenbug): JSON Unprotected Claims Set for EAT from IETF RATS work.
+- application/edhoc+cbor-seq (×1): **to the Inbox** as EDHOC (CBOR sequence) (heisenbug): CBOR sequence encoding of EDHOC messages defined in RFC 9528.
+- application/emotionml+xml (×1): **to the Inbox** as EmotionML (heisenbug): XML markup language for emotions from W3C.
+- application/entity-statement+jwt (×1): **to the Inbox** as OpenID Federation entity statement (JWT) (heisenbug): JWT-encoded entity statement from OpenID Federation.
+- application/expect-ct-report+json (×1): **to the Inbox** as Expect-CT report (JSON) (heisenbug): JSON reporting format for Expect-CT violations from RFC 9163.
+- application/explicit-registration-response+jwt (×1): **to the Inbox** (judge unsure) as explicit-registration-response+jwt (heisenbug): I do not recognise this as a named format and cannot confirm it.
+- application/framework-attributes+xml (×1): **to the Inbox** (judge unsure) as application/framework-attributes+xml (heisenbug): I do not recognise this media type as a named XML serialization format, so it needs review.
+- application/geo+json-seq (×1): the model's name 'GeoJSON Text Sequence' is **in the Inbox only: still rejected in play**: A named JSON-based sequence format for geographic data (RFC 8142).
+- application/geopackage+sqlite3 (×1): **to the Inbox** as GeoPackage (race): A named OGC format that stores geospatial data in SQLite database files.
+- application/geopose+json (×1): **to the Inbox** as GeoPose (heisenbug): A named OGC JSON format for describing position and orientation.
+- application/geoxacml+json (×1): **to the Inbox** as GeoXACML (heisenbug): A named JSON encoding of the GeoXACML geospatial access-control policy language.
+- application/geoxacml+xml (×1): the model's name 'GeoXACML' is **in the Inbox only: still rejected in play**: A named XML encoding of the GeoXACML geospatial access-control policy language.
+- application/gnap-binding-jws (×1): not an answer: This is a GNAP proof-binding media type for authentication, not a data serialization format.
+- application/gnap-binding-jwsd (×1): not an answer: This is a GNAP proof-binding media type for authentication, not a data serialization format.
+- application/gnap-binding-rotation-jws (×1): not an answer: This is a GNAP key-rotation binding media type, not a data serialization format.
+- application/gnap-binding-rotation-jwsd (×1): not an answer: This is a GNAP key-rotation binding media type, not a data serialization format.
+- application/ibe-key-request+xml (×1): **to the Inbox** as IBE Key Request (XML) (heisenbug): A named XML message format for identity-based encryption key requests (RFC 5408).
+- application/ibe-pkg-reply+xml (×1): **to the Inbox** as IBE PKG Reply (XML) (heisenbug): A named XML message format for identity-based encryption PKG replies (RFC 5408).
+- application/im-iscomposing+xml (×1): **to the Inbox** as isComposing (XML) (heisenbug): A named XML format for typing indications in instant messaging (RFC 3994).
+- application/index.response (×1): **to the Inbox** (judge unsure) as application/index.response (heisenbug): I do not recognise this media type as a named serialization format, so it needs review.
+- application/java-archive (×1): not an answer: JAR is a ZIP-based packaging archive rather than a serialization format for structured data.
+- application/jf2feed+json (×1): **to the Inbox** as JF2 Feed (heisenbug): A named JSON feed format from the JF2 microformats family.
+- application/jscalendar+json (×1): the model's name 'JSCalendar' is **in the Inbox only: still rejected in play**: A named JSON format for calendar data (RFC 8984).
+- application/jscontact+json (×1): the model's name 'JSContact' is **in the Inbox only: still rejected in play**: A named JSON format for contact card data.
+- application/json-patch+json (×1): the model's name 'JSON Patch' is **in the Inbox only: still rejected in play**: A named JSON format for describing changes to JSON documents (RFC 6902).
+- application/json-patch-query+json (×1): **to the Inbox** (judge unsure) as application/json-patch-query+json (heisenbug): I do not recognise this media type as a named serialization format, so it needs review.
+- application/jwk-set+json (×1): **to the Inbox** as JWK Set (race): A named JSON format for a set of JSON Web Keys (RFC 7517).
+- application/kpml-request+xml (×1): **to the Inbox** as KPML Request (XML) (heisenbug): A named XML message format for SIP keypad-markup requests (RFC 4730).
+- application/kpml-response+xml (×1): **to the Inbox** as KPML Response (XML) (heisenbug): A named XML message format for SIP keypad-markup responses (RFC 4730).
+- application/linkset+json (×1): the model's name 'Linkset (JSON)' is **in the Inbox only: still rejected in play**: A named JSON format for linksets of related web links (RFC 9264).
+- application/load-control+xml (×1): **to the Inbox** as SIP Load Control (XML) (heisenbug): A named XML format for SIP load-control messages (RFC 7200).
+- application/lostsync+xml (×1): **to the Inbox** as LoST Synchronization (heisenbug): Named XML document format for LoST synchronization, defined in RFC 6739.
+- application/mac-binhex40 (×1): the model's name 'BinHex' is **in the Inbox only: still rejected in play**: BinHex 4.0 is a named binary-to-text encoding format for Macintosh files.
+- application/manifest+json (×1): **to the Inbox** as Web App Manifest (race): Named JSON-encoded format defined by the W3C Web App Manifest specification.
+- application/mathml-content+xml (×1): **to the Inbox** as MathML Content (race): Named XML markup vocabulary for mathematical content, part of the MathML standard.
+- application/mathml-presentation+xml (×1): **to the Inbox** as MathML Presentation (race): Named XML markup vocabulary for mathematical presentation, part of the MathML standard.
+- application/mbms-associated-procedure-description+xml (×1): **to the Inbox** as MBMS Associated Procedure Description (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-deregister+xml (×1): **to the Inbox** as MBMS Deregister (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-envelope+xml (×1): **to the Inbox** as MBMS Envelope (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-msk+xml (×1): **to the Inbox** as MBMS MSK (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-msk-response+xml (×1): **to the Inbox** as MBMS MSK Response (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-protection-description+xml (×1): **to the Inbox** as MBMS Protection Description (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-reception-report+xml (×1): **to the Inbox** as MBMS Reception Report (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-register+xml (×1): **to the Inbox** as MBMS Register (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-register-response+xml (×1): **to the Inbox** as MBMS Register Response (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-schedule+xml (×1): **to the Inbox** as MBMS Schedule (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/mbms-user-service-description+xml (×1): **to the Inbox** as MBMS User Service Description (heisenbug): Named XML document format defined in 3GPP TS 26.346 for MBMS.
+- application/measured-component+cbor (×1): **to the Inbox** as Measured Component CBOR (heisenbug): Named CBOR-encoded format from the IETF RATS attestation work.
+- application/measured-component+json (×1): **to the Inbox** as Measured Component JSON (heisenbug): Named JSON-encoded format from the IETF RATS attestation work.
+- application/media-policy-dataset+xml (×1): **to the Inbox** as Media Policy Dataset (heisenbug): Named XML document format defined in the IETF media control channel specifications.
+- application/media_control+xml (×1): **to the Inbox** as Media Control (heisenbug): Named XML media control format defined in the IETF media control channel specifications.
+- application/mediaservercontrol+xml (×1): **to the Inbox** as Media Server Control (heisenbug): Named XML format for media server control, defined in RFC 5167.
+- application/merge-patch+json (×1): **to the Inbox** as JSON Merge Patch (race): Named JSON-based patch format defined in RFC 7396.
+- application/metalink4+xml (×1): **to the Inbox** as Metalink 4 (heisenbug): Named XML format for Metalink version 4 download descriptions, defined in RFC 5854 and RFC 6249.
+- application/missing-blocks+cbor-seq (×1): **to the Inbox** (judge unsure) as application/missing-blocks+cbor-seq (heisenbug): CBOR-sequence media type I do not recognise, so it goes to review.
+- application/moss-signature (×1): not an answer: A MIME Object Security Services signature object, not a named data serialization format.
+- application/mosskey-data (×1): **to the Inbox** (judge unsure) as application/mosskey-data (heisenbug): I don't recognise this media type, so I can't confirm it names a real serialization format.
+- application/mosskey-request (×1): **to the Inbox** (judge unsure) as application/mosskey-request (heisenbug): I don't recognise this media type, so I can't confirm it names a real serialization format.
+- application/mpeg4-generic (×1): not an answer: This is an RTP payload format for MPEG-4 streams, not a general data serialization format.
+- application/mpeg4-iod-xmt (×1): not an answer: This labels MPEG-4 object descriptor data in the XMT scene format, which is a media-specific description rather than a general serialization format.
+- application/mrb-consumer+xml (×1): not an answer: This is an XML body type for a media resource broker protocol message, not a named serialization format.
+- application/mrb-publish+xml (×1): not an answer: This is an XML body type for a media resource broker protocol message, not a named serialization format.
+- application/msc-mixer+xml (×1): not an answer: This is an XML body type for media server control mixer messages, not a named serialization format.
+- application/multipart-core (×1): **to the Inbox** (judge unsure) as application/multipart-core (heisenbug): I'm not certain this names a distinct format rather than a generic multipart container, so I can't confirm it.
+- application/news-checkgroups (×1): not an answer: This is a Usenet control-message payload type, not a general data serialization format.
+- application/news-groupinfo (×1): not an answer: This is a Usenet control-message payload type, not a general data serialization format.
+- application/news-transmission (×1): not an answer: This is a Usenet batch transmission type, not a named general serialization format.
+- application/oauth-authz-req+jwt (×1): not an answer: This is a JWT-secured OAuth request profile, so the underlying named format is JWT rather than this type itself.
+- application/oblivious-dns-message (×1): not an answer: This is an encapsulated DNS message for the Oblivious DoH protocol, not a named serialization format.
+- application/ocsp-request (×1): not an answer: This is an OCSP protocol request message, not a named serialization format.
+- application/ocsp-response (×1): not an answer: This is an OCSP protocol response message, not a named serialization format.
+- application/octet-stream (×1): not an answer: This is a generic label for raw binary bytes with no defined structured encoding.
+- application/oebps-package+xml (×1): not an answer: This is the EPUB package document XML type, a document schema rather than a named serialization format.
+- application/opc-nodeset+xml (×1): not an answer: This is an OPC UA address-space XML schema, a domain document format rather than a general serialization format.
+- application/p2p-overlay+xml (×1): not an answer: This is an XML document type for P2P overlay configuration, not a named serialization format.
+- application/patch-ops-error+xml (×1): not an answer: This is an XML error body type for SIP patch operations, not a named serialization format.
+- application/pem-certificate-chain (×1): the model's name 'PEM' is **in the Inbox only: still rejected in play**: PEM is a named text encoding (Base64 with armour lines) for binary ASN.1 structures such as certificates.
+- application/pgp-encrypted (×1): the model's name 'OpenPGP' is **in the Inbox only: still rejected in play**: This is the MIME type for OpenPGP-encrypted messages, which use the named OpenPGP packet format for binary data.
+- application/pgp-signature (×1): the model's name 'OpenPGP' is **in the Inbox only: still rejected in play**: This is the MIME type for detached OpenPGP signatures, which use the named OpenPGP packet format.
+- application/pidf-diff+xml (×1): not an answer: This is an XML diff type for presence documents, not a named serialization format.
+- application/pkcs7-signature (×1): the model's name 'PKCS #7' is **in the Inbox only: still rejected in play**: PKCS #7 (Cryptographic Message Syntax) is a named ASN.1-based format for encoding signed and enveloped data.
+- application/pkcs8-encrypted (×1): **to the Inbox** as PKCS #8 (encrypted) (heisenbug): Encrypted form of PKCS #8, a named ASN.1 syntax for serializing private key information.
+- application/pkix-attr-cert (×1): **to the Inbox** (judge unsure) as application/pkix-attr-cert (heisenbug): X.509 attribute certificate (RFC 5755) is real, but it is a certificate rather than a general serialization format.
+- application/pkix-pkipath (×1): **to the Inbox** (judge unsure) as application/pkix-pkipath (heisenbug): PKIX certification path is a real certificate-chain container; unclear whether it counts.
+- application/poc-settings+xml (×1): **to the Inbox** as OMA PoC settings XML (heisenbug): Named XML settings document format from the OMA Push-to-Talk over Cellular specification.
+- application/ppsp-tracker+json (×1): **to the Inbox** (judge unsure) as application/ppsp-tracker+json (heisenbug): Appears to be a PPSP tracker protocol JSON type, but not recognised with confidence.
+- application/private-token-issuer-directory (×1): not an answer: Privacy Pass (RFC 9578) protocol document, not a general data serialization format.
+- application/private-token-request (×1): not an answer: Privacy Pass protocol message, not a general data serialization format.
+- application/private-token-response (×1): not an answer: Privacy Pass protocol message, not a general data serialization format.
+- application/problem+json (×1): the model's name 'Problem Details (RFC 9457)' is **in the Inbox only: still rejected in play**: Named JSON-based format for HTTP API error details defined in RFC 9457.
+- application/protobuf+json (×1): the model's name 'Protocol Buffers (JSON mapping)' is **in the Inbox only: still rejected in play**: Canonical JSON mapping of Protocol Buffers, a named serialization format.
+- application/provenance+xml (×1): the model's name 'PROV-XML' is **in the Inbox only: still rejected in play**: W3C PROV-XML serialization of the PROV provenance data model.
+- application/provided-claims+jwt (×1): **to the Inbox** (judge unsure) as application/provided-claims+jwt (heisenbug): Not recognised with confidence; possibly a JWT-based claims format.
+- application/prs.alvestrand.titrax-sheet (×1): **to the Inbox** (judge unsure) as application/prs.alvestrand.titrax-sheet (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.archive-markdown-format (×1): **to the Inbox** (judge unsure) as application/prs.archive-markdown-format (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.bwtc32key (×1): **to the Inbox** (judge unsure) as application/prs.bwtc32key (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.hpub+zip (×1): **to the Inbox** (judge unsure) as application/prs.hpub+zip (heisenbug): Vendor-tree zip container not recognised with confidence.
+- application/prs.implied-document+xml (×1): **to the Inbox** (judge unsure) as application/prs.implied-document+xml (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.implied-executable (×1): **to the Inbox** (judge unsure) as application/prs.implied-executable (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.implied-object+json (×1): **to the Inbox** (judge unsure) as application/prs.implied-object+json (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.implied-object+json-seq (×1): **to the Inbox** (judge unsure) as application/prs.implied-object+json-seq (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.implied-object+yaml (×1): **to the Inbox** (judge unsure) as application/prs.implied-object+yaml (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.implied-structure (×1): **to the Inbox** (judge unsure) as application/prs.implied-structure (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.rdf-xml-crypt (×1): **to the Inbox** (judge unsure) as application/prs.rdf-xml-crypt (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/prs.vcfbzip2 (×1): **to the Inbox** (judge unsure) as application/prs.vcfbzip2 (heisenbug): Vendor-tree media type not recognised with confidence.
+- application/relax-ng-compact-syntax (×1): not an answer: RELAX NG Compact is a schema language, not a data serialization format.
+- application/remote-printing (×1): not an answer: A MIME type for a remote printing protocol (RFC 1486), not a data serialization format.
+- application/reputon+json (×1): **to the Inbox** as REPUTON (race): JSON-based reputation data format defined in RFC 7071.
+- application/resolve-response+jwt (×1): **to the Inbox** (judge unsure) as application/resolve-response+jwt (heisenbug): I don't recognise this JWT-encoded response type, so it needs review.
+- application/resource-lists+xml (×1): **to the Inbox** as resource-lists XML (race): XML format for resource lists defined in RFC 4826.
+- application/resource-lists-diff+xml (×1): **to the Inbox** as resource-lists-diff XML (heisenbug): XML diff format for resource lists defined in RFC 5363.
+- application/rls-services+xml (×1): **to the Inbox** as RLS Services XML (heisenbug): XML services document for Resource List Server, defined in RFC 4826.
+- application/roughtime-malfeasance+json (×1): **to the Inbox** as Roughtime malfeasance report (JSON) (heisenbug): JSON report format in the IETF Roughtime protocol specification.
+- application/roughtime-server+json (×1): **to the Inbox** as Roughtime server list (JSON) (heisenbug): JSON server list format in the IETF Roughtime protocol specification.
+- application/route-apd+xml (×1): **to the Inbox** (judge unsure) as application/route-apd+xml (heisenbug): I think this is an ATSC 3.0 ROUTE XML descriptor, but I can't confirm it, so it needs review.
+- application/route-s-tsid+xml (×1): **to the Inbox** as ROUTE S-TSID XML (heisenbug): XML Service-based Transport Session Instance Description for ATSC 3.0 ROUTE.
+- application/route-usd+xml (×1): **to the Inbox** as ROUTE USD XML (heisenbug): XML User Service Description for ATSC 3.0 ROUTE.
+- application/rpki-ccr+gzip (×1): **to the Inbox** (judge unsure) as application/rpki-ccr+gzip (heisenbug): I believe this is a gzip-compressed RPKI object, but I can't confirm it, so it needs review.
+- application/rpki-checklist (×1): **to the Inbox** (judge unsure) as application/rpki-checklist (heisenbug): I believe this is an RPKI checklist format, but I can't confirm it, so it needs review.
+- application/rpki-ghostbusters (×1): **to the Inbox** as RPKI Ghostbusters record (heisenbug): Signed RPKI object format defined in RFC 6493.
+- application/rpki-manifest (×1): **to the Inbox** as RPKI manifest (race): Signed RPKI object listing repository contents, defined in RFC 6486.
+- application/rpki-publication (×1): **to the Inbox** as RPKI publication protocol (heisenbug): XML publication protocol messages defined in RFC 8181.
+- application/rpki-signed-tal (×1): **to the Inbox** as RPKI signed TAL (heisenbug): Signed Trust Anchor Locator object format defined in RFC 8630.
+- application/rs-metadata+xml (×1): **to the Inbox** (judge unsure) as application/rs-metadata+xml (heisenbug): I don't recognise this XML metadata type, so it needs review.
+- application/samlassertion+xml (×1): **to the Inbox** as SAML assertion XML (npe): XML format for SAML assertions, an OASIS standard.
+- application/samlmetadata+xml (×1): **to the Inbox** as SAML metadata XML (npe): XML format for SAML metadata, an OASIS standard.
+- application/sarif-external-properties+json (×1): **to the Inbox** as SARIF external properties JSON (heisenbug): JSON external properties file defined in the SARIF specification.
+- application/scitt-receipt+cose (×1): **to the Inbox** as SCITT receipt (COSE) (heisenbug): COSE-based receipt format from the IETF SCITT architecture.
+- application/scitt-statement+cose (×1): **to the Inbox** as SCITT statement (COSE) (heisenbug): COSE-based signed statement format from the IETF SCITT architecture.
+- application/scvp-cv-request (×1): **to the Inbox** as SCVP CV request (heisenbug): ASN.1 certificate validation request format defined in RFC 5055.
+- application/scvp-cv-response (×1): **to the Inbox** as SCVP CV response (heisenbug): ASN.1 certificate validation response format defined in RFC 5055.
+- application/scvp-vp-request (×1): **to the Inbox** (judge unsure) as SCVP VP Request (heisenbug): Likely an SCVP verifiable-presentation message type, but I can't confirm it's a named serialization format.
+- application/scvp-vp-response (×1): **to the Inbox** (judge unsure) as SCVP VP Response (heisenbug): Likely an SCVP verifiable-presentation response type, but I can't confirm it's a named serialization format.
+- application/secevent+jwt (×1): **to the Inbox** as Security Event Token (JWT) (race): RFC 8417 defines Security Event Tokens as a JWT-encoded structured format.
+- application/senml-etch+cbor (×1): **to the Inbox** as SenML ETCH (CBOR) (heisenbug): SenML ETCH is a named IETF encoding of sensor data in CBOR.
+- application/senml-etch+json (×1): **to the Inbox** as SenML ETCH (JSON) (heisenbug): SenML ETCH is a named IETF encoding of sensor data in JSON.
+- application/session-info (×1): **to the Inbox** (judge unsure) as session-info (heisenbug): I don't recognise this as a named serialization format.
+- application/set-payment-initiation (×1): **to the Inbox** as SET Payment Initiation (heisenbug): A named message format from the Secure Electronic Transaction (SET) protocol, encoded in ASN.1.
+- application/set-registration (×1): **to the Inbox** as SET Registration (heisenbug): A named message format from the Secure Electronic Transaction (SET) protocol, encoded in ASN.1.
+- application/set-registration-initiation (×1): **to the Inbox** as SET Registration Initiation (heisenbug): A named message format from the Secure Electronic Transaction (SET) protocol, encoded in ASN.1.
+- application/sgml-open-catalog (×1): **to the Inbox** as SGML Open Catalog (heisenbug): OASIS SGML Open Catalog is a named, documented text format for structured catalog data.
+- application/simple-filter+xml (×1): **to the Inbox** as Simple Filter (XML) (heisenbug): RFC 4661 defines this named XML document format for presence filtering.
+- application/simple-message-summary (×1): **to the Inbox** as Simple Message Summary (heisenbug): RFC 3842 defines this named text format for message-waiting indication.
+- application/simpleSymbolContainer (×1): **to the Inbox** (judge unsure) as simpleSymbolContainer (heisenbug): I don't recognise this as a named serialization format.
+- application/soap+fastinfoset (×1): the model's name 'Fast Infoset' is already in the bank: Fast Infoset (ITU-T X.891) is a named binary encoding of XML, used here with SOAP.
+- application/sparql-query (×1): not an answer: This is a query language, not a format for encoding structured data.
+- application/sparql-results+xml (×1): **to the Inbox** as SPARQL Query Results XML Format (leak): The W3C defines this named XML serialization for SPARQL query results.
+- application/spirits-event+xml (×1): **to the Inbox** as SPIRITS Event (XML) (heisenbug): The IETF SPIRITS working group defined this named XML event format.
+- application/sslkeylogfile (×1): **to the Inbox** as SSLKEYLOGFILE (heisenbug): SSLKEYLOGFILE is a named, de facto plain-text format for recording TLS session secrets.
+- application/statuslist+cwt (×1): **to the Inbox** as Token Status List (CWT) (heisenbug): The IETF Token Status List draft defines this named CBOR Web Token encoding.
+- application/statuslist+jwt (×1): **to the Inbox** as Token Status List (JWT) (heisenbug): The IETF Token Status List draft defines this named JWT encoding.
+- application/suit-envelope+cose (×1): **to the Inbox** as SUIT Envelope (COSE) (heisenbug): RFC 9124 defines the SUIT manifest envelope, encoded as CBOR/COSE.
+- application/suit-report+cose (×1): **to the Inbox** as SUIT Report (COSE) (heisenbug): The IETF SUIT working group defines this named report format encoded in CBOR/COSE.
+- application/tamp-apex-update (×1): **to the Inbox** as TAMP Apex Update (heisenbug): RFC 5934 (Trust Anchor Management Protocol) defines this named ASN.1-encoded message.
+- application/tamp-apex-update-confirm (×1): **to the Inbox** as TAMP Apex Update Confirm (heisenbug): RFC 5934 (Trust Anchor Management Protocol) defines this named ASN.1-encoded message.
+- application/tamp-community-update (×1): **to the Inbox** as TAMP Community Update (heisenbug): RFC 5934 (Trust Anchor Management Protocol) defines this named ASN.1-encoded message.
+- application/tamp-community-update-confirm (×1): not an answer: A TAMP (RFC 5934) protocol message type, not a serialization format.
+- application/tamp-sequence-adjust (×1): not an answer: A TAMP (RFC 5934) protocol message type, not a serialization format.
+- application/tamp-sequence-adjust-confirm (×1): not an answer: A TAMP (RFC 5934) protocol message type, not a serialization format.
+- application/tamp-status-query (×1): not an answer: A TAMP (RFC 5934) protocol message type, not a serialization format.
+- application/tamp-status-response (×1): not an answer: A TAMP (RFC 5934) protocol message type, not a serialization format.
+- application/tamp-update-confirm (×1): not an answer: A TAMP (RFC 5934) protocol message type, not a serialization format.
+- application/timestamp-query (×1): not an answer: A Time-Stamp Protocol (RFC 3161) request message type, not a serialization format.
+- application/timestamp-reply (×1): not an answer: A Time-Stamp Protocol (RFC 3161) response message type, not a serialization format.
+- application/timestamped-data (×1): **to the Inbox** as TimeStampedData (heisenbug): The ASN.1 TimeStampedData structure in RFC 5544 is a named container format for encoding timestamped data for transport.
+- application/token-introspection+jwt (×1): not an answer: A JWT profile for OAuth token introspection responses (RFC 9701), not a distinct serialization format.
+- application/trickle-ice-sdpfrag (×1): not an answer: An SDP fragment for trickle ICE signalling, not a serialization format.
+- application/trust-chain+json (×1): not an answer: A JSON document type for OpenID Federation trust chains; the format itself is just JSON.
+- application/trust-mark+jwt (×1): not an answer: A JWT-encoded OpenID Federation trust mark, not a distinct serialization format.
+- application/trust-mark-delegation+jwt (×1): not an answer: A JWT-encoded OpenID Federation trust mark delegation, not a distinct serialization format.
+- application/trust-mark-status-response+jwt (×1): not an answer: A JWT-encoded OpenID Federation status response, not a distinct serialization format.
+- application/urc-grpsheet+xml (×1): not an answer: An XML document type from the ISO/IEC 24752 User Remote Control family, not a serialization format.
+- application/urc-ressheet+xml (×1): not an answer: An XML document type from the ISO/IEC 24752 User Remote Control family, not a serialization format.
+- application/urc-targetdesc+xml (×1): not an answer: An XML document type from the ISO/IEC 24752 User Remote Control family, not a serialization format.
+- application/urc-uisocketdesc+xml (×1): not an answer: An XML document type from the ISO/IEC 24752 User Remote Control family, not a serialization format.
+- application/vec-package+gzip (×1): **to the Inbox** (judge unsure) as application/vec-package+gzip (heisenbug): I do not recognise this vec-package format well enough to classify it.
+- application/vec-package+zip (×1): **to the Inbox** (judge unsure) as application/vec-package+zip (heisenbug): I do not recognise this vec-package format well enough to classify it.
+- application/vnd.1000minds.decision-model+xml (×1): not an answer: A vendor-specific XML document type for 1000minds decision models, not a named serialization format.
+- application/vnd.3M.Post-it-Notes (×1): not an answer: A proprietary vendor file type for the Post-it Notes app, not a serialization format.
+- application/vnd.3gpp-prose+xml (×1): not an answer: A 3GPP ProSe XML document type, not a named serialization format.
+- application/vnd.3gpp-prose-pc3a+xml (×1): not an answer: A 3GPP ProSe PC3a XML document type, not a named serialization format.
+- application/vnd.3gpp-prose-pc3ach+xml (×1): not an answer: A 3GPP media type for one specific ProSe XML document schema, not a named serialization format like JSON or XML.
+- application/vnd.3gpp-prose-pc3ch+xml (×1): not an answer: A 3GPP media type for one specific ProSe XML document schema, not a named serialization format.
+- application/vnd.3gpp-prose-pc8+xml (×1): not an answer: A 3GPP media type for one specific ProSe XML document schema, not a named serialization format.
+- application/vnd.3gpp-v2x-local-service-information (×1): not an answer: A 3GPP vendor media type for V2X service data, not a named serialization format.
+- application/vnd.3gpp.5gnas (×1): not an answer: A 3GPP media type for 5G NAS signalling messages, which is a protocol rather than a serialization format.
+- application/vnd.3gpp.5gsa2x (×1): not an answer: A 3GPP vendor media type for 5G V2X application data, not a named serialization format.
+- application/vnd.3gpp.5gsa2x-local-service-information (×1): not an answer: A 3GPP vendor media type for 5G V2X local service information, not a named serialization format.
+- application/vnd.3gpp.5gsv2x (×1): not an answer: A 3GPP vendor media type for 5G V2X data, not a named serialization format.
+- application/vnd.3gpp.5gsv2x-local-service-information (×1): not an answer: A 3GPP vendor media type for 5G V2X local service information, not a named serialization format.
+- application/vnd.3gpp.GMOP+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.SRVCC-info+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.access-transfer-events+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.bsf+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.crs+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.current-location-discovery+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.gtpc (×1): not an answer: A 3GPP media type for GTP-C protocol messages, which is a protocol rather than a serialization format.
+- application/vnd.3gpp.interworking-data (×1): not an answer: A 3GPP vendor media type for interworking payloads, not a named serialization format.
+- application/vnd.3gpp.lpp (×1): not an answer: A 3GPP media type for LTE Positioning Protocol messages, which is a protocol rather than a serialization format.
+- application/vnd.3gpp.mc-signalling-ear (×1): not an answer: A 3GPP media type for MC signalling payloads, not a named serialization format.
+- application/vnd.3gpp.mcdata-affiliation-command+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.mcdata-info+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.mcdata-msgstore-ctrl-request+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.mcdata-payload (×1): not an answer: A 3GPP vendor media type for MCData payloads, not a named serialization format.
+- application/vnd.3gpp.mcdata-regroup+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.mcdata-service-config+xml (×1): not an answer: A 3GPP media type for one specific XML document schema, not a named serialization format.
+- application/vnd.3gpp.mcdata-signalling (×1): **to the Inbox** as application/vnd.3gpp.mcdata-signalling (heisenbug): A registered 3GPP media type for MCData signalling payloads, used for structured data over transport.
+- application/vnd.3gpp.mcdata-ue-config+xml (×1): **to the Inbox** as application/vnd.3gpp.mcdata-ue-config+xml (heisenbug): A registered 3GPP XML media type for MCData UE configuration documents.
+- application/vnd.3gpp.mcdata-user-profile+xml (×1): **to the Inbox** as application/vnd.3gpp.mcdata-user-profile+xml (heisenbug): A registered 3GPP XML media type for MCData user profile documents.
+- application/vnd.3gpp.mcptt-affiliation-command+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-affiliation-command+xml (heisenbug): A registered 3GPP XML media type for MCPTT affiliation command documents.
+- application/vnd.3gpp.mcptt-floor-request+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-floor-request+xml (heisenbug): A registered 3GPP XML media type for MCPTT floor request documents.
+- application/vnd.3gpp.mcptt-info+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-info+xml (heisenbug): A registered 3GPP XML media type for MCPTT information documents.
+- application/vnd.3gpp.mcptt-location-info+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-location-info+xml (heisenbug): A registered 3GPP XML media type for MCPTT location information documents.
+- application/vnd.3gpp.mcptt-mbms-usage-info+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-mbms-usage-info+xml (heisenbug): A registered 3GPP XML media type for MCPTT MBMS usage information documents.
+- application/vnd.3gpp.mcptt-regroup+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-regroup+xml (heisenbug): A registered 3GPP XML media type for MCPTT regroup documents.
+- application/vnd.3gpp.mcptt-service-config+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-service-config+xml (heisenbug): A registered 3GPP XML media type for MCPTT service configuration documents.
+- application/vnd.3gpp.mcptt-signed+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-signed+xml (heisenbug): A registered 3GPP XML media type for signed MCPTT documents.
+- application/vnd.3gpp.mcptt-ue-config+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-ue-config+xml (heisenbug): A registered 3GPP XML media type for MCPTT UE configuration documents.
+- application/vnd.3gpp.mcptt-ue-init-config+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-ue-init-config+xml (heisenbug): A registered 3GPP XML media type for MCPTT UE initial configuration documents.
+- application/vnd.3gpp.mcptt-user-profile+xml (×1): **to the Inbox** as application/vnd.3gpp.mcptt-user-profile+xml (heisenbug): A registered 3GPP XML media type for MCPTT user profile documents.
+- application/vnd.3gpp.mcs-location-user-config+xml (×1): **to the Inbox** as application/vnd.3gpp.mcs-location-user-config+xml (heisenbug): A registered 3GPP XML media type for mission critical services location user configuration documents.
+- application/vnd.3gpp.mcvideo-affiliation-command+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-affiliation-command+xml (heisenbug): A registered 3GPP XML media type for MCVideo affiliation command documents.
+- application/vnd.3gpp.mcvideo-affiliation-info+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-affiliation-info+xml (heisenbug): A registered 3GPP XML media type for MCVideo affiliation information documents.
+- application/vnd.3gpp.mcvideo-info+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-info+xml (heisenbug): A registered 3GPP XML media type for MCVideo information documents.
+- application/vnd.3gpp.mcvideo-location-info+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-location-info+xml (heisenbug): A registered 3GPP XML media type for MCVideo location information documents.
+- application/vnd.3gpp.mcvideo-mbms-usage-info+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-mbms-usage-info+xml (heisenbug): A registered 3GPP XML media type for MCVideo MBMS usage information documents.
+- application/vnd.3gpp.mcvideo-regroup+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-regroup+xml (heisenbug): A registered 3GPP XML media type for MCVideo regroup documents.
+- application/vnd.3gpp.mcvideo-service-config+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-service-config+xml (heisenbug): A registered 3GPP XML media type for MCVideo service configuration documents.
+- application/vnd.3gpp.mcvideo-transmission-request+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-transmission-request+xml (heisenbug): A registered 3GPP XML media type for MCVideo transmission request documents.
+- application/vnd.3gpp.mcvideo-ue-config+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-ue-config+xml (heisenbug): A registered 3GPP XML media type for MCVideo UE configuration documents.
+- application/vnd.3gpp.mcvideo-user-profile+xml (×1): **to the Inbox** as application/vnd.3gpp.mcvideo-user-profile+xml (heisenbug): A registered 3GPP XML media type for MCVideo user profile documents.
+- application/vnd.3gpp.mid-call+xml (×1): not an answer: A 3GPP MIME type naming one XML document schema for mid-call services, not a serialization format itself.
+- application/vnd.3gpp.ngap (×1): not an answer: A MIME type for NGAP, a signalling protocol between the 5G radio and core, not a data serialization format.
+- application/vnd.3gpp.pfcp (×1): not an answer: A MIME type for PFCP, a control-plane protocol, not a data serialization format.
+- application/vnd.3gpp.pic-bw-large (×1): not an answer: A MIME type for a black-and-white picture payload size variant, not a data serialization format.
+- application/vnd.3gpp.pic-bw-small (×1): not an answer: A MIME type for a black-and-white picture payload size variant, not a data serialization format.
+- application/vnd.3gpp.pic-bw-var (×1): not an answer: A MIME type for a black-and-white picture payload variant, not a data serialization format.
+- application/vnd.3gpp.pinapp-info+xml (×1): not an answer: A 3GPP MIME type naming one XML document schema for PIN app information, not a serialization format itself.
+- application/vnd.3gpp.s1ap (×1): not an answer: A MIME type for S1AP, an LTE signalling protocol, not a data serialization format.
+- application/vnd.3gpp.seal-app-comm-requirements-info+xml (×1): not an answer: A 3GPP MIME type naming one XML document schema for SEAL application communication requirements, not a serialization format itself.
+- application/vnd.3gpp.seal-data-delivery-info+cbor (×1): not an answer: A 3GPP MIME type naming one CBOR-encoded SEAL document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-data-delivery-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-group-doc+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL group document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL information document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-location-info+cbor (×1): not an answer: A 3GPP MIME type naming one CBOR-encoded SEAL location document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-location-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL location document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-mbms-usage-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL MBMS usage document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-mbs-usage-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL MBS usage document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-network-QoS-management-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL network QoS document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-network-resource-info+cbor (×1): not an answer: A 3GPP MIME type naming one CBOR-encoded SEAL network resource document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-store-forward-events-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL store-and-forward document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-ue-config-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL UE configuration document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-unicast-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL unicast document schema, not a serialization format itself.
+- application/vnd.3gpp.seal-user-profile-info+xml (×1): not an answer: A 3GPP MIME type naming one XML SEAL user profile document schema, not a serialization format itself.
+- application/vnd.3gpp.sms (×1): not an answer: A MIME type for an SMS message payload, not a data serialization format.
+- application/vnd.3gpp.sms+xml (×1): not an answer: A 3GPP MIME type naming one XML SMS document schema, not a serialization format itself.
+- application/vnd.3gpp.srvcc-ext+xml (×1): **to the Inbox** as application/vnd.3gpp.srvcc-ext+xml (heisenbug): A registered 3GPP XML media type for SRVCC extensions, so it names an XML-encoded structured format.
+- application/vnd.3gpp.state-and-event-info+xml (×1): **to the Inbox** as application/vnd.3gpp.state-and-event-info+xml (heisenbug): A registered 3GPP XML media type for presence state and event information.
+- application/vnd.3gpp.ussd+xml (×1): **to the Inbox** as application/vnd.3gpp.ussd+xml (heisenbug): A registered 3GPP XML media type for USSD messages.
+- application/vnd.3gpp.v2x (×1): **to the Inbox** (judge unsure) as application/vnd.3gpp.v2x (heisenbug): I believe it is a 3GPP V2X media type, but I cannot confirm it is a structured data encoding.
+- application/vnd.3gpp.vae-info+xml (×1): **to the Inbox** as application/vnd.3gpp.vae-info+xml (heisenbug): A registered 3GPP XML media type for Vertical Application Enabler information.
+- application/vnd.3gpp2.bcmcsinfo+xml (×1): **to the Inbox** as application/vnd.3gpp2.bcmcsinfo+xml (heisenbug): A registered 3GPP2 XML media type for BCMCS information.
+- application/vnd.3gpp2.sms (×1): **to the Inbox** as application/vnd.3gpp2.sms (heisenbug): A registered 3GPP2 media type for the binary SMS encoding.
+- application/vnd.3gpp2.tcap (×1): **to the Inbox** as application/vnd.3gpp2.tcap (heisenbug): A registered 3GPP2 media type for TCAP (Transaction Capabilities Application Part) encoded data.
+- application/vnd.3lightssoftware.imagescal (×1): **to the Inbox** (judge unsure) as application/vnd.3lightssoftware.imagescal (heisenbug): A vendor media type from 3Light Software, but I do not recognise the format.
+- application/vnd.BCG.TrustDeclaration (×1): **to the Inbox** (judge unsure) as application/vnd.BCG.TrustDeclaration (heisenbug): I do not recognise this vendor media type.
+- application/vnd.FloGraphIt (×1): **to the Inbox** (judge unsure) as application/vnd.FloGraphIt (heisenbug): This appears to be a vendor type for the FloGraphIt tool, but I cannot confirm its encoding.
+- application/vnd.HandHeld-Entertainment+xml (×1): **to the Inbox** (judge unsure) as application/vnd.HandHeld-Entertainment+xml (heisenbug): An XML vendor media type I cannot confirm the details of.
+- application/vnd.Kinar (×1): **to the Inbox** (judge unsure) as application/vnd.Kinar (heisenbug): I do not recognise this vendor media type.
+- application/vnd.MFER (×1): **to the Inbox** as MFER (leak): Medical waveform Format Encoding Rules, a named binary encoding for medical waveform data.
+- application/vnd.Mobius.DAF (×1): **to the Inbox** (judge unsure) as application/vnd.Mobius.DAF (heisenbug): A Mobius vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.Mobius.DIS (×1): **to the Inbox** (judge unsure) as application/vnd.Mobius.DIS (heisenbug): A Mobius vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.Mobius.MBK (×1): **to the Inbox** (judge unsure) as application/vnd.Mobius.MBK (heisenbug): A Mobius vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.Mobius.MQY (×1): **to the Inbox** (judge unsure) as application/vnd.Mobius.MQY (heisenbug): A Mobius vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.Mobius.MSL (×1): **to the Inbox** (judge unsure) as application/vnd.Mobius.MSL (heisenbug): A Mobius vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.Mobius.PLC (×1): **to the Inbox** (judge unsure) as application/vnd.Mobius.PLC (heisenbug): A Mobius vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.Mobius.TXF (×1): **to the Inbox** (judge unsure) as application/vnd.Mobius.TXF (heisenbug): A Mobius vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.Quark.QuarkXPress (×1): **to the Inbox** as QuarkXPress project file format (race): The QuarkXPress project format is a named, structured document file format used for storage.
+- application/vnd.R74n.sandboxels+json (×1): **to the Inbox** as Sandboxels save format (JSON) (heisenbug): The Sandboxels game's save data is a JSON-based format, identified by this vendor media type.
+- application/vnd.RenLearn.rlprint (×1): **to the Inbox** (judge unsure) as application/vnd.RenLearn.rlprint (heisenbug): A RenLearn vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.SimTech-MindMapper (×1): **to the Inbox** (judge unsure) as application/vnd.SimTech-MindMapper (heisenbug): A SimTech MindMapper vendor type, but I cannot confirm it names an encoding format.
+- application/vnd.abdalsecuritygroup.lockbox (×1): **to the Inbox** (judge unsure) as application/vnd.abdalsecuritygroup.lockbox (heisenbug): Vendor media type I cannot place, and it is not clearly a serialization format.
+- application/vnd.accpac.simply.aso (×1): **to the Inbox** (judge unsure) as application/vnd.accpac.simply.aso (heisenbug): Sage Simply Accounting vendor data type I cannot confirm as a serialization format.
+- application/vnd.accpac.simply.imp (×1): **to the Inbox** (judge unsure) as application/vnd.accpac.simply.imp (heisenbug): Sage Simply Accounting vendor data type I cannot confirm as a serialization format.
+- application/vnd.acm.addressxfer+json (×1): **to the Inbox** (judge unsure) as application/vnd.acm.addressxfer+json (heisenbug): Vendor JSON-based media type I do not recognise as a named format.
+- application/vnd.acm.chatbot+json (×1): **to the Inbox** (judge unsure) as application/vnd.acm.chatbot+json (heisenbug): Vendor JSON-based media type I do not recognise as a named format.
+- application/vnd.acucobol (×1): **to the Inbox** (judge unsure) as application/vnd.acucobol (heisenbug): AcuCOBOL vendor data type; I cannot confirm it is a named serialization format.
+- application/vnd.adobe.flash.movie (×1): not an answer: SWF is an animation container file type, not a data serialization format.
+- application/vnd.adobe.formscentral.fcdt (×1): **to the Inbox** (judge unsure) as application/vnd.adobe.formscentral.fcdt (heisenbug): Adobe FormsCentral data type I cannot confirm as a serialization format.
+- application/vnd.adobe.fxp (×1): **to the Inbox** (judge unsure) as application/vnd.adobe.fxp (heisenbug): Adobe vendor type I cannot confirm as a named serialization format.
+- application/vnd.adobe.partial-upload (×1): not an answer: Registered media type for partial uploads, not a data encoding format.
+- application/vnd.adobe.xdp+xml (×1): not an answer: XFA data package is a form document container rather than a general serialization format.
+- application/vnd.aethel.package (×1): **to the Inbox** (judge unsure) as application/vnd.aethel.package (heisenbug): Vendor package type I do not recognise as a named format.
+- application/vnd.aether.imp (×1): **to the Inbox** (judge unsure) as application/vnd.aether.imp (heisenbug): Vendor type I do not recognise as a named serialization format.
+- application/vnd.afpc.afplinedata (×1): not an answer: AFP print-line data resource type, not a serialization format.
+- application/vnd.afpc.afplinedata-pagedef (×1): not an answer: AFP print page-definition resource type, not a serialization format.
+- application/vnd.afpc.cmoca-cmresource (×1): not an answer: AFP print resource type, not a serialization format.
+- application/vnd.afpc.foca-charset (×1): not an answer: AFP font character-set resource, not a serialization format.
+- application/vnd.afpc.foca-codedfont (×1): not an answer: AFP coded font resource, not a serialization format.
+- application/vnd.afpc.foca-codepage (×1): not an answer: AFP code page resource, not a serialization format.
+- application/vnd.afpc.modca (×1): not an answer: MO:DCA print data stream type, not a serialization format.
+- application/vnd.afpc.modca-cmtable (×1): not an answer: MO:DCA print resource table type, not a serialization format.
+- application/vnd.afpc.modca-formdef (×1): not an answer: MO:DCA form definition type, not a serialization format.
+- application/vnd.afpc.modca-mediummap (×1): not an answer: MO:DCA medium map type, not a serialization format.
+- application/vnd.afpc.modca-objectcontainer (×1): not an answer: MO:DCA object container type, not a serialization format.
+- application/vnd.afpc.modca-overlay (×1): not an answer: MO:DCA overlay resource type, not a serialization format.
+- application/vnd.afpc.modca-pagesegment (×1): **to the Inbox** (judge unsure) as application/vnd.afpc.modca-pagesegment (heisenbug): This is an IBM MO:DCA print object, and I can't confirm it counts as a serialization format.
+- application/vnd.agentmug.agent+json (×1): **to the Inbox** (judge unsure) as application/vnd.agentmug.agent+json (heisenbug): I don't recognise this vendor JSON type, so I can't tell whether it names a format.
+- application/vnd.agtp.identity+json (×1): **to the Inbox** (judge unsure) as application/vnd.agtp.identity+json (heisenbug): I don't recognise this vendor JSON type, so I can't tell whether it names a format.
+- application/vnd.agtp.identity+yaml (×1): **to the Inbox** (judge unsure) as application/vnd.agtp.identity+yaml (heisenbug): I don't recognise this vendor YAML type, so I can't tell whether it names a format.
+- application/vnd.ah-barcode (×1): **to the Inbox** (judge unsure) as application/vnd.ah-barcode (heisenbug): This looks like a barcode type rather than a serialization format, but I can't confirm it.
+- application/vnd.ahead.space (×1): **to the Inbox** (judge unsure) as application/vnd.ahead.space (heisenbug): I don't recognise this type well enough to say whether it names a serialization format.
+- application/vnd.airzip.filesecure.azf (×1): **to the Inbox** (judge unsure) as application/vnd.airzip.filesecure.azf (heisenbug): This is an AirZip encrypted container, and I can't tell whether it counts as serialization.
+- application/vnd.airzip.filesecure.azs (×1): **to the Inbox** (judge unsure) as application/vnd.airzip.filesecure.azs (heisenbug): This is an AirZip encrypted container, and I can't tell whether it counts as serialization.
+- application/vnd.amadeus+json (×1): not an answer: This is a generic vendor JSON type for Amadeus travel data, not a named serialization format.
+- application/vnd.amazon.mobi8-ebook (×1): **to the Inbox** as Amazon KF8 (MOBI 8) (heisenbug): KF8/MOBI 8 is a named Amazon ebook container format that stores structured content as bytes.
+- application/vnd.americandynamics.acc (×1): **to the Inbox** (judge unsure) as application/vnd.americandynamics.acc (heisenbug): I don't recognise this American Dynamics type well enough to say whether it names a format.
+- application/vnd.amiga.ami (×1): **to the Inbox** (judge unsure) as application/vnd.amiga.ami (heisenbug): I can't tell whether this Amiga type names a serialization format.
+- application/vnd.amundsen.maze+xml (×1): **to the Inbox** (judge unsure) as application/vnd.amundsen.maze+xml (heisenbug): I don't recognise this XML type well enough to say whether it names a format.
+- application/vnd.android.ota (×1): not an answer: This is an Android over-the-air update package type, not a data serialization format.
+- application/vnd.anser-web-certificate-issue-initiation (×1): not an answer: This is a certificate-issuance request type, not a data serialization format.
+- application/vnd.antix.game-component (×1): not an answer: This is a game component packaging type, not a data serialization format.
+- application/vnd.apache.arrow.file (×1): **to the Inbox** as Apache Arrow IPC File (leak): Apache Arrow's IPC file format is a named binary format for serializing columnar data to storage.
+- application/vnd.apache.arrow.stream (×1): **to the Inbox** as Apache Arrow IPC Stream (leak): Apache Arrow's IPC stream format is a named binary format for serializing columnar data for transport.
+- application/vnd.apache.parquet (×1): the model's name 'Apache Parquet' is already in the bank: Apache Parquet is a named columnar file format for storing structured data.
+- application/vnd.apache.thrift.binary (×1): **to the Inbox** as Apache Thrift Binary Protocol (race): Thrift's binary protocol is a named encoding for serializing structured data.
+- application/vnd.apache.thrift.compact (×1): **to the Inbox** as Apache Thrift Compact Protocol (race): Thrift's compact protocol is a named encoding for serializing structured data.
+- application/vnd.apache.thrift.json (×1): the model's name 'Apache Thrift JSON Protocol' is **in the Inbox only: still rejected in play**: Thrift's JSON protocol is a named encoding for serializing structured data as JSON text.
+- application/vnd.apexlang (×1): **to the Inbox** (judge unsure) as application/vnd.apexlang (heisenbug): This may be an API definition language, but I can't confirm it names a data serialization format.
+- application/vnd.api+json (×1): the model's name 'JSON:API' is **in the Inbox only: still rejected in play**: JSON:API is a named specification for encoding structured resource data as JSON.
+- application/vnd.aplextor.warrp+json (×1): **to the Inbox** (judge unsure) as application/vnd.aplextor.warrp+json (heisenbug): I don't recognise this Aplextor JSON type, so I can't tell whether it names a format.
+- application/vnd.apothekende.reservation+json (×1): **to the Inbox** (judge unsure) as application/vnd.apothekende.reservation+json (heisenbug): Unrecognised vendor media type for a reservation document, not a named serialization format.
+- application/vnd.apple.installer+xml (×1): not an answer: Apple installer package document type, an application-specific format rather than a general serialization format.
+- application/vnd.apple.keynote (×1): not an answer: Keynote presentation document format, an application file format rather than a serialization format.
+- application/vnd.apple.mpegurl (×1): not an answer: HLS playlist media type (M3U8), a playlist format rather than a serialization format.
+- application/vnd.apple.numbers (×1): not an answer: Numbers spreadsheet document format, an application file format rather than a serialization format.
+- application/vnd.apple.pages (×1): not an answer: Pages word-processing document format, an application file format rather than a serialization format.
+- application/vnd.apple.steering-list (×1): **to the Inbox** (judge unsure) as application/vnd.apple.steering-list (heisenbug): Possibly an HLS content-steering type, but not confidently identified as a serialization format.
+- application/vnd.arastra.swi (×1): **to the Inbox** (judge unsure) as application/vnd.arastra.swi (heisenbug): Unrecognised vendor media type; cannot tell what it encodes.
+- application/vnd.aristanetworks.swi (×1): not an answer: Arista Networks software image package type, not a data serialization format.
+- application/vnd.artisan+json (×1): **to the Inbox** (judge unsure) as application/vnd.artisan+json (heisenbug): Unrecognised vendor media type with a JSON suffix; not clearly a named serialization format.
+- application/vnd.artsquare (×1): **to the Inbox** (judge unsure) as application/vnd.artsquare (heisenbug): Unrecognised vendor media type; cannot tell what it encodes.
+- application/vnd.as207960.vas.config+jer (×1): **to the Inbox** (judge unsure) as application/vnd.as207960.vas.config+jer (heisenbug): Unrecognised vendor config type with a JER suffix; not clearly a named serialization format.
+- application/vnd.as207960.vas.config+uper (×1): **to the Inbox** (judge unsure) as application/vnd.as207960.vas.config+uper (heisenbug): Unrecognised vendor config type with a UPER suffix; not clearly a named serialization format.
+- application/vnd.as207960.vas.tap+jer (×1): **to the Inbox** (judge unsure) as application/vnd.as207960.vas.tap+jer (heisenbug): Unrecognised vendor type with a JER suffix; not clearly a named serialization format.
+- application/vnd.as207960.vas.tap+uper (×1): **to the Inbox** (judge unsure) as application/vnd.as207960.vas.tap+uper (heisenbug): Unrecognised vendor type with a UPER suffix; not clearly a named serialization format.
+- application/vnd.astraea-software.iota (×1): **to the Inbox** (judge unsure) as application/vnd.astraea-software.iota (heisenbug): Unrecognised vendor media type; cannot tell what it encodes.
+- application/vnd.audiograph (×1): **to the Inbox** (judge unsure) as application/vnd.audiograph (heisenbug): Unrecognised vendor media type; cannot tell what it encodes.
+- application/vnd.aumtrix.aum (×1): **to the Inbox** (judge unsure) as application/vnd.aumtrix.aum (heisenbug): Unrecognised vendor media type; cannot tell what it encodes.
+- application/vnd.autopackage (×1): not an answer: Autopackage Linux software package format, not a data serialization format.
+- application/vnd.avalon+json (×1): **to the Inbox** (judge unsure) as application/vnd.avalon+json (heisenbug): Unrecognised vendor media type with a JSON suffix; not clearly a named serialization format.
+- application/vnd.avistar+xml (×1): **to the Inbox** (judge unsure) as application/vnd.avistar+xml (heisenbug): Unrecognised vendor media type with an XML suffix; not clearly a named serialization format.
+- application/vnd.balsamiq.bmml+xml (×1): not an answer: Balsamiq Mockups document format, an application-specific XML document rather than a general serialization format.
+- application/vnd.balsamiq.bmpr (×1): not an answer: Balsamiq Mockups project file format, an application file format rather than a serialization format.
+- application/vnd.banana-accounting (×1): not an answer: Banana Accounting software file format, not a data serialization format.
+- application/vnd.bbf.usp.error (×1): not an answer: Broadband Forum USP error message type, a protocol message rather than a named serialization format.
+- application/vnd.bbf.usp.msg (×1): **to the Inbox** as USP Msg (TR-369) (race): Broadband Forum TR-369 User Services Platform message format, a protobuf-encoded structured message for transport.
+- application/vnd.bbf.usp.msg+json (×1): **to the Inbox** as USP Msg JSON (TR-369) (race): JSON encoding of the Broadband Forum TR-369 USP message format.
+- application/vnd.bekitzur-stech+json (×1): **to the Inbox** (judge unsure) as application/vnd.bekitzur-stech+json (heisenbug): Vendor JSON media type I do not recognise.
+- application/vnd.belightsoft.lhzd+zip (×1): **to the Inbox** (judge unsure) as application/vnd.belightsoft.lhzd+zip (heisenbug): Belightsoft ZIP-based app document type; I cannot confirm it is a named serialization format.
+- application/vnd.belightsoft.lhzl+zip (×1): **to the Inbox** (judge unsure) as application/vnd.belightsoft.lhzl+zip (heisenbug): Belightsoft ZIP-based app document type; I cannot confirm it is a named serialization format.
+- application/vnd.bint.med-content (×1): **to the Inbox** (judge unsure) as application/vnd.bint.med-content (heisenbug): Vendor media type I do not recognise.
+- application/vnd.biopax.rdf+xml (×1): the model's name 'BioPAX (RDF/XML)' is **in the Inbox only: still rejected in play**: BioPAX biological pathway exchange format, serialized as RDF/XML.
+- application/vnd.blink-idb-value-wrapper (×1): **to the Inbox** (judge unsure) as application/vnd.blink-idb-value-wrapper (heisenbug): Possibly an internal Chromium IndexedDB value wrapper, but I cannot confirm it as a named format.
+- application/vnd.blockfact.facts (×1): **to the Inbox** (judge unsure) as application/vnd.blockfact.facts (heisenbug): Vendor media type I do not recognise.
+- application/vnd.blueice.multipass (×1): **to the Inbox** (judge unsure) as application/vnd.blueice.multipass (heisenbug): Vendor media type I do not recognise.
+- application/vnd.bluetooth.ep.oob (×1): **to the Inbox** as Bluetooth Extended Pairing OOB data (heisenbug): Bluetooth out-of-band pairing data block, a named TLV-style encoding of structured data for transport.
+- application/vnd.bluetooth.le.oob (×1): **to the Inbox** as Bluetooth LE OOB data (heisenbug): Bluetooth Low Energy out-of-band pairing data block, a named structured encoding for transport.
+- application/vnd.businessobjects (×1): not an answer: Names a vendor product (SAP BusinessObjects), not a serialization format.
+- application/vnd.byu.uapi+json (×1): **to the Inbox** as BYU UAPI (JSON) (heisenbug): Brigham Young University Unified API, a named JSON-based structured data format.
+- application/vnd.c3voc.schedule+json (×1): **to the Inbox** as c3voc schedule (JSON) (race): Conference schedule exchange format from the c3voc video team, in JSON.
+- application/vnd.c3voc.schedule+xml (×1): **to the Inbox** as c3voc schedule (XML) (race): Conference schedule exchange format from the c3voc video team, in XML.
+- application/vnd.cab-jscript (×1): **to the Inbox** (judge unsure) as application/vnd.cab-jscript (heisenbug): Possibly a Microsoft cabinet/JScript type, but I cannot confirm it as a serialization format.
+- application/vnd.canon-cpdl (×1): not an answer: Canon CPDL is a printer page description language, not a data serialization format.
+- application/vnd.canon-lips (×1): not an answer: Canon LIPS is a printer page description language, not a data serialization format.
+- application/vnd.capasystems-pg+json (×1): **to the Inbox** (judge unsure) as application/vnd.capasystems-pg+json (heisenbug): Vendor JSON media type I do not recognise.
+- application/vnd.cendio.thinlinc.clientconf (×1): not an answer: A ThinLinc product configuration file, not a named serialization format.
+- application/vnd.century-systems.tcp_stream (×1): **to the Inbox** (judge unsure) as application/vnd.century-systems.tcp_stream (heisenbug): Vendor media type I do not recognise.
+- application/vnd.chemdraw+xml (×1): **to the Inbox** as CDXML (ChemDraw XML) (race): ChemDraw's XML-based chemical structure format.
+- application/vnd.chess-pgn (×1): **to the Inbox** as PGN (Portable Game Notation) (race): Standard plain-text format for recording chess games.
+- application/vnd.chipnuts.karaoke-mmd (×1): **to the Inbox** (judge unsure) as application/vnd.chipnuts.karaoke-mmd (heisenbug): Probably a karaoke data file type, but I cannot confirm it as a named serialization format.
+- application/vnd.cinderella (×1): not an answer: Vendor MIME type for Cinderella dynamic-geometry software, not a serialization format.
+- application/vnd.cirpack.isdn-ext (×1): not an answer: Telephony ISDN extension media type, not a data serialization format.
+- application/vnd.citationstyles.style+xml (×1): not an answer: Citation Style Language styling schema, a domain-specific description format rather than a general serialization format.
+- application/vnd.claymore (×1): **to the Inbox** (judge unsure) as application/vnd.claymore (heisenbug): Unrecognised vendor media type with no known serialization use.
+- application/vnd.cloanto.rp9 (×1): not an answer: Cloanto Retro Platform package container for emulated software, not a serialization format.
+- application/vnd.clonk.c4group (×1): not an answer: C4Group is a game-asset archive container for the Clonk game, not a general serialization format.
+- application/vnd.cluetrust.cartomobile-config (×1): **to the Inbox** (judge unsure) as application/vnd.cluetrust.cartomobile-config (heisenbug): Unrecognised vendor configuration media type for a mobile mapping product.
+- application/vnd.cluetrust.cartomobile-config-pkg (×1): **to the Inbox** (judge unsure) as application/vnd.cluetrust.cartomobile-config-pkg (heisenbug): Unrecognised vendor configuration package media type for a mobile mapping product.
+- application/vnd.cmmf-configuration-information+json (×1): **to the Inbox** (judge unsure) as application/vnd.cmmf-configuration-information+json (heisenbug): Unrecognised vendor JSON media type; I cannot identify the format.
+- application/vnd.cmmf-efd+xml (×1): **to the Inbox** (judge unsure) as application/vnd.cmmf-efd+xml (heisenbug): Unrecognised vendor XML media type; I cannot identify the format.
+- application/vnd.cmmf-encoder-configuration+json (×1): **to the Inbox** (judge unsure) as application/vnd.cmmf-encoder-configuration+json (heisenbug): Unrecognised vendor JSON media type for encoder configuration; I cannot identify the format.
+- application/vnd.cncf.helm.chart.content.v1.tar+gzip (×1): not an answer: OCI artifact layer type for a gzipped Helm chart tarball, a packaging artifact rather than a serialization format.
+- application/vnd.cncf.helm.chart.provenance.v1.prov (×1): not an answer: Helm chart provenance signature artifact, not a serialization format.
+- application/vnd.cncf.helm.config.v1+json (×1): not an answer: Helm OCI config blob media type holding chart metadata, not a named serialization format.
+- application/vnd.codynamicslab.latch (×1): **to the Inbox** (judge unsure) as application/vnd.codynamicslab.latch (heisenbug): Unrecognised vendor media type; I cannot identify the format.
+- application/vnd.codynamicslab.latchdoc (×1): **to the Inbox** (judge unsure) as application/vnd.codynamicslab.latchdoc (heisenbug): Unrecognised vendor media type; I cannot identify the format.
+- application/vnd.coffeescript (×1): not an answer: CoffeeScript is a programming language, not a data serialization format.
+- application/vnd.colabox.fppd+json (×1): **to the Inbox** (judge unsure) as application/vnd.colabox.fppd+json (heisenbug): Unrecognised vendor JSON media type; I cannot identify the format.
+- application/vnd.collabio.xodocuments.document (×1): not an answer: XODocuments office document format, not a data serialization format.
+- application/vnd.collabio.xodocuments.document-template (×1): not an answer: XODocuments office document template format, not a data serialization format.
+- application/vnd.collabio.xodocuments.presentation (×1): not an answer: XODocuments office presentation format, not a data serialization format.
+- application/vnd.collabio.xodocuments.presentation-template (×1): not an answer: XODocuments office presentation template format, not a data serialization format.
+- application/vnd.collabio.xodocuments.spreadsheet (×1): not an answer: XODocuments office spreadsheet format, not a data serialization format.
+- application/vnd.collabio.xodocuments.spreadsheet-template (×1): not an answer: XODocuments office spreadsheet template format, not a data serialization format.
+- application/vnd.collection+json (×1): the model's name 'Collection+JSON' is **in the Inbox only: still rejected in play**: Collection+JSON is a real JSON-based hypermedia serialization format registered as this media type.
+- application/vnd.collection.doc+json (×1): **to the Inbox** (judge unsure) as application/vnd.collection.doc+json (heisenbug): Vendor MIME type I cannot match to a known named format.
+- application/vnd.collection.next+json (×1): **to the Inbox** (judge unsure) as application/vnd.collection.next+json (heisenbug): Possibly a Collection+JSON variant, but I cannot confirm it is a named format.
+- application/vnd.comicbook+zip (×1): not an answer: CBZ is a ZIP archive of comic page images, a container rather than a structured-data serialization format.
+- application/vnd.comicbook-rar (×1): not an answer: CBR is a RAR archive of comic page images, a container rather than a structured-data serialization format.
+- application/vnd.commerce-battelle (×1): **to the Inbox** (judge unsure) as application/vnd.commerce-battelle (heisenbug): Unrecognised vendor MIME type.
+- application/vnd.commonspace (×1): **to the Inbox** (judge unsure) as application/vnd.commonspace (heisenbug): Unrecognised vendor MIME type.
+- application/vnd.contact.cmsg (×1): **to the Inbox** (judge unsure) as application/vnd.contact.cmsg (heisenbug): Unrecognised vendor MIME type.
+- application/vnd.coreos.ignition+json (×1): **to the Inbox** as Ignition (race): CoreOS Ignition is a named JSON-encoded configuration format for provisioning machines.
+- application/vnd.cosmocaller (×1): **to the Inbox** (judge unsure) as application/vnd.cosmocaller (heisenbug): Unrecognised vendor MIME type.
+- application/vnd.crick.clicker (×1): **to the Inbox** (judge unsure) as application/vnd.crick.clicker (heisenbug): Crick Clicker is a real product, but I cannot confirm its file format counts as a serialization format.
+- application/vnd.crick.clicker.keyboard (×1): **to the Inbox** (judge unsure) as application/vnd.crick.clicker.keyboard (heisenbug): Clicker-family file type; I cannot confirm it is a named serialization format.
+- application/vnd.crick.clicker.palette (×1): **to the Inbox** (judge unsure) as application/vnd.crick.clicker.palette (heisenbug): Clicker-family file type; I cannot confirm it is a named serialization format.
+- application/vnd.crick.clicker.template (×1): **to the Inbox** (judge unsure) as application/vnd.crick.clicker.template (heisenbug): Clicker-family file type; I cannot confirm it is a named serialization format.
+- application/vnd.crick.clicker.wordbank (×1): **to the Inbox** (judge unsure) as application/vnd.crick.clicker.wordbank (heisenbug): Clicker-family file type; I cannot confirm it is a named serialization format.
+- application/vnd.criticaltools.wbs+xml (×1): **to the Inbox** (judge unsure) as application/vnd.criticaltools.wbs+xml (heisenbug): Possibly a Critical Tools work-breakdown XML format, but I cannot confirm it.
+- application/vnd.cryptii.pipe+json (×1): **to the Inbox** (judge unsure) as application/vnd.cryptii.pipe+json (heisenbug): Possibly Cryptii's pipe save format, but I cannot confirm it.
+- application/vnd.crypto-shade-file (×1): **to the Inbox** (judge unsure) as application/vnd.crypto-shade-file (heisenbug): Possibly a CryptoShade encrypted file type, but I cannot confirm it.
+- application/vnd.cryptomator.encrypted (×1): not an answer: Cryptomator encrypted content is encryption output, not a named serialization format for structured data.
+- application/vnd.cryptomator.vault (×1): **to the Inbox** (judge unsure) as application/vnd.cryptomator.vault (heisenbug): Cryptomator vault config is a JWT-based file; unclear whether it counts as a serialization format.
+- application/vnd.ctc-posml (×1): **to the Inbox** (judge unsure) as application/vnd.ctc-posml (heisenbug): Possibly a CTC POS markup format, but I cannot confirm it.
+- application/vnd.ctct.ws+xml (×1): **to the Inbox** (judge unsure) as application/vnd.ctct.ws+xml (heisenbug): Possibly a Constant Contact web-services XML type, but I cannot confirm it.
+- application/vnd.cups-pdf (×1): not an answer: This is a CUPS print-output type carrying PDF, a page-description format rather than structured-data serialization.
+- application/vnd.cups-postscript (×1): not an answer: This is a CUPS spool type carrying PostScript, a page-description language rather than structured-data serialization.
+- application/vnd.cups-ppd (×1): **to the Inbox** as PPD (heisenbug): PostScript Printer Description is a named, text-based structured format describing printer capabilities.
+- application/vnd.cups-raster (×1): not an answer: CUPS raster is a binary pixel-page format, not a structured-data serialization format.
+- application/vnd.cups-raw (×1): not an answer: CUPS raw print passthrough type, not a format for encoding structured data.
+- application/vnd.cyan.dean.root+xml (×1): **to the Inbox** (judge unsure) as application/vnd.cyan.dean.root+xml (heisenbug): Vendor XML root type I cannot identify with confidence.
+- application/vnd.cyclonedx+json (×1): the model's name 'CycloneDX (JSON)' is **in the Inbox only: still rejected in play**: Named SBOM specification with a JSON encoding, a structured-data format.
+- application/vnd.cyclonedx+xml (×1): the model's name 'CycloneDX (XML)' is **in the Inbox only: still rejected in play**: Named SBOM specification with an XML encoding, a structured-data format.
+- application/vnd.d2l.coursepackage1p0+zip (×1): not an answer: Brightspace course export archive, a content package rather than a serialization format.
+- application/vnd.d3m-dataset (×1): not an answer: DARPA D3M dataset packaging convention, not a general serialization format.
+- application/vnd.d3m-problem (×1): not an answer: DARPA D3M problem description packaging, not a general serialization format.
+- application/vnd.data-vision.rdz (×1): **to the Inbox** (judge unsure) as application/vnd.data-vision.rdz (heisenbug): Data Vision RDZ compressed type I cannot confirm.
+- application/vnd.datapackage+json (×1): **to the Inbox** as Frictionless Data Package (JSON) (race): Named Frictionless Data Package spec with a JSON descriptor for packaging data.
+- application/vnd.dataresource+json (×1): the model's name 'Frictionless Data Resource (JSON)' is **in the Inbox only: still rejected in play**: Named Frictionless Data Resource spec with a JSON descriptor.
+- application/vnd.dcmp+xml (×1): **to the Inbox** (judge unsure) as application/vnd.dcmp+xml (heisenbug): XML vendor type I cannot identify with confidence.
+- application/vnd.debian.binary-package (×1): not an answer: Debian .deb package archive, not a structured-data serialization format.
+- application/vnd.dece.data (×1): **to the Inbox** (judge unsure) as application/vnd.dece.data (heisenbug): DECE container type whose exact nature I cannot confirm.
+- application/vnd.dece.ttml+xml (×1): **to the Inbox** as TTML (race): W3C Timed Text Markup Language, an XML-based structured text format (DECE profile).
+- application/vnd.dece.unspecified (×1): not an answer: Generic unspecified placeholder type, not a named format.
+- application/vnd.dece.zip (×1): not an answer: Zip archive container variant, not a serialization format for structured data.
+- application/vnd.deckyard.deck (×1): **to the Inbox** (judge unsure) as application/vnd.deckyard.deck (heisenbug): Deckyard vendor type I cannot identify.
+- application/vnd.denovo.fcselayout-link (×1): **to the Inbox** (judge unsure) as application/vnd.denovo.fcselayout-link (heisenbug): Denovo layout link type I cannot identify.
+- application/vnd.desmume.movie (×1): not an answer: DeSmuME emulator input recording, not a general serialization format.
+- application/vnd.deut+json (×1): **to the Inbox** (judge unsure) as application/vnd.deut+json (heisenbug): JSON vendor type I cannot identify.
+- application/vnd.digitalstack.document+zip (×1): **to the Inbox** (judge unsure) as application/vnd.digitalstack.document+zip (heisenbug): Digitalstack document package type I cannot confirm.
+- application/vnd.dir-bi.plate-dl-nosuffix (×1): **to the Inbox** (judge unsure) as application/vnd.dir-bi.plate-dl-nosuffix (heisenbug): Dir-Bi vendor type I cannot identify.
+- application/vnd.dm.delegation+xml (×1): **to the Inbox** (judge unsure) as application/vnd.dm.delegation+xml (heisenbug): XML vendor type I cannot identify with confidence.
+- application/vnd.document+json (×1): **to the Inbox** (judge unsure) as application/vnd.document+json (heisenbug): Generic JSON vendor type I cannot identify.
+- application/vnd.dolby.mobile.1 (×1): not an answer: Dolby Mobile audio format, not a structured-data serialization format.
+- application/vnd.dolby.mobile.2 (×1): not an answer: A Dolby Mobile audio media type, not a data serialization format.
+- application/vnd.doremir.scorecloud-binary-document (×1): **to the Inbox** (judge unsure) as application/vnd.doremir.scorecloud-binary-document (heisenbug): A ScoreCloud music-notation document type I can't confirm as a general serialization format.
+- application/vnd.drawoble.drawing+zip (×1): **to the Inbox** (judge unsure) as application/vnd.drawoble.drawing+zip (heisenbug): A drawing-app document type I don't recognise well enough to confirm it as a serialization format.
+- application/vnd.dreamfactory (×1): not an answer: DreamFactory is a REST API platform, not a data serialization format.
+- application/vnd.drive+json (×1): **to the Inbox** (judge unsure) as application/vnd.drive+json (heisenbug): A vendor JSON-based media type I can't identify as a named format.
+- application/vnd.dtg.local (×1): not an answer: A Digital TV Group broadcast application media type, not a serialization format.
+- application/vnd.dtg.local.flash (×1): not an answer: A Digital TV Group broadcast application media type, not a serialization format.
+- application/vnd.dtg.local.html (×1): not an answer: A Digital TV Group broadcast application media type, not a serialization format.
+- application/vnd.dvb.dash-playlist+xml (×1): not an answer: A DVB-specific DASH playlist profile, not a general serialization format.
+- application/vnd.dvb.dvbisl+xml (×1): not an answer: A DVB-specific XML media type for service information, not a general serialization format.
+- application/vnd.dvb.dvbj (×1): not an answer: A DVB Java application media type, not a serialization format.
+- application/vnd.dvb.esgcontainer (×1): not an answer: A DVB electronic service guide container media type, not a serialization format.
+- application/vnd.dvb.ipdcdftnotifaccess (×1): not an answer: A DVB IPDC media type for notification access, not a serialization format.
+- application/vnd.dvb.ipdcesgaccess (×1): not an answer: A DVB IPDC electronic service guide media type, not a serialization format.
+- application/vnd.dvb.ipdcesgaccess2 (×1): not an answer: A DVB IPDC electronic service guide media type, not a serialization format.
+- application/vnd.dvb.ipdcesgpdd (×1): not an answer: A DVB IPDC electronic service guide media type, not a serialization format.
+- application/vnd.dvb.ipdcroaming (×1): not an answer: A DVB IPDC roaming media type, not a serialization format.
+- application/vnd.dvb.iptv.alfec-base (×1): not an answer: A DVB IPTV forward error correction media type, not a serialization format.
+- application/vnd.dvb.iptv.alfec-enhancement (×1): not an answer: A DVB IPTV forward error correction media type, not a serialization format.
+- application/vnd.dvb.notif-aggregate-root+xml (×1): not an answer: A DVB notification XML media type, not a general serialization format.
+- application/vnd.dvb.notif-container+xml (×1): not an answer: A DVB notification XML media type, not a general serialization format.
+- application/vnd.dvb.notif-generic+xml (×1): not an answer: A DVB notification XML media type, not a general serialization format.
+- application/vnd.dvb.notif-ia-msglist+xml (×1): not an answer: A DVB notification XML media type, not a general serialization format.
+- application/vnd.dvb.notif-ia-registration-request+xml (×1): not an answer: A DVB notification XML media type, not a general serialization format.
+- application/vnd.dvb.notif-ia-registration-response+xml (×1): not an answer: A DVB notification XML media type, not a general serialization format.
+- application/vnd.dvb.notif-init+xml (×1): **to the Inbox** (judge unsure) as application/vnd.dvb.notif-init+xml (heisenbug): Vendor MIME type for a DVB XML message; I can't confirm it names a serialization format.
+- application/vnd.dvb.service (×1): **to the Inbox** (judge unsure) as application/vnd.dvb.service (heisenbug): Vendor MIME type for a DVB service document; I can't confirm it names a serialization format.
+- application/vnd.easykaraoke.cdgdownload (×1): **to the Inbox** (judge unsure) as application/vnd.easykaraoke.cdgdownload (heisenbug): Vendor MIME type for a karaoke download; I can't confirm it names a serialization format.
+- application/vnd.ecdis-update (×1): **to the Inbox** (judge unsure) as application/vnd.ecdis-update (heisenbug): Vendor MIME type for an ECDIS update; I can't confirm it names a serialization format.
+- application/vnd.ecip.rlp (×1): **to the Inbox** (judge unsure) as application/vnd.ecip.rlp (heisenbug): Vendor MIME type I don't recognise; I can't confirm it names a serialization format.
+- application/vnd.eclipse.ditto+json (×1): **to the Inbox** (judge unsure) as application/vnd.eclipse.ditto+json (race): Eclipse Ditto's JSON protocol MIME type; it names a protocol schema, not clearly a serialization format.
+- application/vnd.ecowin.chart (×1): **to the Inbox** (judge unsure) as application/vnd.ecowin.chart (heisenbug): Vendor MIME type for an EcoWin chart file; I can't confirm it names a serialization format.
+- application/vnd.ecowin.filerequest (×1): **to the Inbox** (judge unsure) as application/vnd.ecowin.filerequest (heisenbug): Vendor MIME type for an EcoWin request message; I can't confirm it names a serialization format.
+- application/vnd.ecowin.fileupdate (×1): **to the Inbox** (judge unsure) as application/vnd.ecowin.fileupdate (heisenbug): Vendor MIME type for an EcoWin update message; I can't confirm it names a serialization format.
+- application/vnd.ecowin.series (×1): **to the Inbox** (judge unsure) as application/vnd.ecowin.series (heisenbug): Vendor MIME type for EcoWin series data; I can't confirm it names a serialization format.
+- application/vnd.ecowin.seriesrequest (×1): **to the Inbox** (judge unsure) as application/vnd.ecowin.seriesrequest (heisenbug): Vendor MIME type for an EcoWin series request; I can't confirm it names a serialization format.
+- application/vnd.ecowin.seriesupdate (×1): **to the Inbox** (judge unsure) as application/vnd.ecowin.seriesupdate (heisenbug): Vendor MIME type for an EcoWin series update; I can't confirm it names a serialization format.
+- application/vnd.edulith.edux+json (×1): **to the Inbox** (judge unsure) as application/vnd.edulith.edux+json (heisenbug): Vendor JSON MIME type for an Edulith document; I can't confirm it names a serialization format.
+- application/vnd.emclient.accessrequest+xml (×1): **to the Inbox** (judge unsure) as application/vnd.emclient.accessrequest+xml (heisenbug): Vendor XML MIME type for an eM Client access request; I can't confirm it names a serialization format.
+- application/vnd.emilia.authorization-evidence-challenge+json (×1): **to the Inbox** (judge unsure) as application/vnd.emilia.authorization-evidence-challenge+json (heisenbug): Vendor JSON MIME type for an authorization challenge; I can't confirm it names a serialization format.
+- application/vnd.emirian.blueprint (×1): **to the Inbox** (judge unsure) as application/vnd.emirian.blueprint (heisenbug): Vendor MIME type for an Emirian blueprint; I can't confirm it names a serialization format.
+- application/vnd.enphase.envoy (×1): **to the Inbox** (judge unsure) as application/vnd.enphase.envoy (heisenbug): Vendor MIME type for an Enphase Envoy resource; I can't confirm it names a serialization format.
+- application/vnd.eprints.data+xml (×1): **to the Inbox** (judge unsure) as application/vnd.eprints.data+xml (heisenbug): Vendor XML MIME type for EPrints data; I can't confirm it names a serialization format.
+- application/vnd.epson.esf (×1): **to the Inbox** (judge unsure) as application/vnd.epson.esf (heisenbug): Vendor MIME type for an Epson file; I can't confirm it names a serialization format.
+- application/vnd.epson.msf (×1): **to the Inbox** (judge unsure) as application/vnd.epson.msf (heisenbug): Vendor MIME type for an Epson file; I can't confirm it names a serialization format.
+- application/vnd.epson.quickanime (×1): **to the Inbox** (judge unsure) as application/vnd.epson.quickanime (heisenbug): Vendor MIME type for an Epson animation; I can't confirm it names a serialization format.
+- application/vnd.epson.salt (×1): **to the Inbox** (judge unsure) as application/vnd.epson.salt (heisenbug): Vendor MIME type for an Epson file; I can't confirm it names a serialization format.
+- application/vnd.epson.ssf (×1): **to the Inbox** (judge unsure) as application/vnd.epson.ssf (heisenbug): Vendor MIME type for an Epson file; I can't confirm it names a serialization format.
+- application/vnd.ericsson.quickcall (×1): **to the Inbox** (judge unsure) as application/vnd.ericsson.quickcall (heisenbug): Vendor MIME type for an Ericsson call resource; I can't confirm it names a serialization format.
+- application/vnd.espass-espass+zip (×1): **to the Inbox** (judge unsure) as application/vnd.espass-espass+zip (heisenbug): Vendor MIME type for a zip-based archive; a container, not clearly a named serialization format.
+- application/vnd.eszigno3+xml (×1): **to the Inbox** (judge unsure) as eSzigno3 (heisenbug): Possibly a Hungarian e-signature XML document format, but unclear whether it counts as a serialization format.
+- application/vnd.etsi.aoc+xml (×1): not an answer: An ETSI MIME type for an XML schema (Advice of Charge), not a named data serialization format.
+- application/vnd.etsi.asic-e+zip (×1): **to the Inbox** as ASiC-E (heisenbug): ETSI ASiC-E is a named ZIP-based container format for storing and transporting signed data.
+- application/vnd.etsi.asic-s+zip (×1): **to the Inbox** as ASiC-S (heisenbug): ETSI ASiC-S is a named ZIP-based container format for storing and transporting a single signed object.
+- application/vnd.etsi.cug+xml (×1): not an answer: An ETSI MIME type for a telephony XML schema (Closed User Group), not a data serialization format.
+- application/vnd.etsi.iptvcommand+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvdiscovery+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvprofile+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvsad-bc+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvsad-cod+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvsad-npvr+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvservice+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvsync+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.iptvueprofile+xml (×1): not an answer: An ETSI MIME type for an IPTV XML document schema, not a named serialization format.
+- application/vnd.etsi.mcid+xml (×1): not an answer: An ETSI MIME type for a telephony XML schema (malicious call ID), not a data serialization format.
+- application/vnd.etsi.mheg5 (×1): the model's name 'MHEG-5' is **in the Inbox only: still rejected in play**: MHEG-5 (ISO/IEC 13522-5) is a named standard for encoding interactive multimedia objects for broadcast transport.
+- application/vnd.etsi.overload-control-policy-dataset+xml (×1): not an answer: An ETSI MIME type for a telecom XML policy schema, not a named serialization format.
+- application/vnd.etsi.pstn+xml (×1): not an answer: An ETSI MIME type for a telephony XML schema, not a named serialization format.
+- application/vnd.etsi.sci+xml (×1): not an answer: An ETSI MIME type for a telephony XML schema (Service Capabilities), not a named serialization format.
+- application/vnd.etsi.simservs+xml (×1): not an answer: An ETSI MIME type for a telephony XML schema (simple services), not a named serialization format.
+- application/vnd.etsi.timestamp-token (×1): not an answer: An ETSI MIME type for a timestamp token object, a data structure rather than a named serialization format.
+- application/vnd.etsi.tsl+xml (×1): not an answer: An ETSI MIME type for a trust service list XML document, not a named serialization format.
+- application/vnd.etsi.tsl.der (×1): not an answer: An ETSI MIME type for a trust service list in DER form, a document type rather than a named serialization format.
+- application/vnd.eu.kasparian.car+json (×1): not an answer: A vendor-specific MIME type for a JSON document, not a named serialization format.
+- application/vnd.eudora.data (×1): not an answer: A MIME type for Eudora mail data files, an application-specific data store rather than a named serialization format.
+- application/vnd.evdelion.utlagg+json (×1): **to the Inbox** (judge unsure) as application/vnd.evdelion.utlagg+json (heisenbug): I don't recognise this vendor JSON media type, so I can't confirm it names a real format.
+- application/vnd.evolv.ecig.profile (×1): **to the Inbox** (judge unsure) as application/vnd.evolv.ecig.profile (heisenbug): This looks like a vendor app data type, and I can't tell whether it names a real serialization format.
+- application/vnd.evolv.ecig.settings (×1): **to the Inbox** (judge unsure) as application/vnd.evolv.ecig.settings (heisenbug): This looks like a vendor app data type, and I can't tell whether it names a real serialization format.
+- application/vnd.evolv.ecig.theme (×1): **to the Inbox** (judge unsure) as application/vnd.evolv.ecig.theme (heisenbug): This looks like a vendor app data type, and I can't tell whether it names a real serialization format.
+- application/vnd.excelano.slipcase+zip (×1): **to the Inbox** (judge unsure) as application/vnd.excelano.slipcase+zip (heisenbug): I don't recognise this vendor zip-based media type, so I can't confirm it names a real format.
+- application/vnd.exstream-empower+zip (×1): **to the Inbox** (judge unsure) as application/vnd.exstream-empower+zip (heisenbug): This looks like an Exstream product media type, and I can't tell whether it names a serialization format.
+- application/vnd.exstream-package (×1): **to the Inbox** (judge unsure) as application/vnd.exstream-package (heisenbug): This looks like an Exstream product media type, and I can't tell whether it names a serialization format.
+- application/vnd.ezpix-album (×1): **to the Inbox** (judge unsure) as application/vnd.ezpix-album (heisenbug): I think this is a registered photo-album container type, but I'm not sure it counts as a serialization format.
+- application/vnd.ezpix-package (×1): **to the Inbox** (judge unsure) as application/vnd.ezpix-package (heisenbug): I don't recognise this vendor package media type, so I can't confirm it names a real format.
+- application/vnd.f-secure.mobile (×1): **to the Inbox** (judge unsure) as application/vnd.f-secure.mobile (heisenbug): This looks like a security product type rather than a data format, but I can't be sure.
+- application/vnd.fabylon.book (×1): **to the Inbox** (judge unsure) as application/vnd.fabylon.book (heisenbug): I don't recognise this vendor book media type, so I can't confirm it names a real format.
+- application/vnd.faf+yaml (×1): **to the Inbox** (judge unsure) as application/vnd.faf+yaml (heisenbug): I don't recognise this YAML-based vendor type, so I can't confirm it names a real format.
+- application/vnd.fafa+yaml (×1): **to the Inbox** (judge unsure) as application/vnd.fafa+yaml (heisenbug): I don't recognise this YAML-based vendor type, so I can't confirm it names a real format.
+- application/vnd.fafm+yaml (×1): **to the Inbox** (judge unsure) as application/vnd.fafm+yaml (heisenbug): I don't recognise this YAML-based vendor type, so I can't confirm it names a real format.
+- application/vnd.familysearch.gedcom+zip (×1): the model's name 'GEDCOM' is already in the bank: GEDCOM is a real genealogy data interchange format, and this is its zipped FamilySearch variant.
+- application/vnd.fastcopy-disk-image (×1): **to the Inbox** (judge unsure) as application/vnd.fastcopy-disk-image (heisenbug): This may name a FastCopy disk image, but I'm not sure it counts as a data serialization format.
+- application/vnd.fdsn.mseed (×1): the model's name 'miniSEED' is already in the bank: miniSEED is a real seismology data format for encoding time series records, registered under the FDSN type.
+- application/vnd.fdsn.seed (×1): the model's name 'SEED' is already in the bank: SEED (Standard for the Exchange of Earthquake Data) is a real seismology data format, registered under the FDSN type.
+- application/vnd.fdsn.stationxml+xml (×1): the model's name 'StationXML' is **in the Inbox only: still rejected in play**: StationXML is a real XML schema for seismic station metadata, registered under the FDSN type.
+- application/vnd.ficlab.flb+zip (×1): **to the Inbox** (judge unsure) as application/vnd.ficlab.flb+zip (heisenbug): I don't recognise this vendor zip-based type, so I can't confirm it names a real format.
+- application/vnd.fiduswriter+zip (×1): **to the Inbox** (judge unsure) as application/vnd.fiduswriter+zip (heisenbug): This likely names a Fidus Writer document archive, but I'm not sure it counts as a serialization format.
+- application/vnd.fiduswriter.book+zip (×1): **to the Inbox** (judge unsure) as application/vnd.fiduswriter.book+zip (heisenbug): This likely names a Fidus Writer book archive, but I'm not sure it counts as a serialization format.
+- application/vnd.fiduswriter.template+zip (×1): **to the Inbox** (judge unsure) as application/vnd.fiduswriter.template+zip (heisenbug): This likely names a Fidus Writer template archive, but I'm not sure it counts as a serialization format.
+- application/vnd.filmit.zfc (×1): **to the Inbox** (judge unsure) as application/vnd.filmit.zfc (heisenbug): I don't recognise this vendor type, so I can't confirm it names a real format.
+- application/vnd.firemonkeys.cloudcell (×1): **to the Inbox** (judge unsure) as application/vnd.firemonkeys.cloudcell (heisenbug): This may relate to the FireMonkeys framework, but I can't tell whether it names a serialization format.
+- application/vnd.fluxtime.clip (×1): **to the Inbox** (judge unsure) as application/vnd.fluxtime.clip (heisenbug): Vendor MIME type I don't recognise as a serialization format.
+- application/vnd.font-fontforge-sfd (×1): not an answer: FontForge's SFD is a font-source file format, not a general structured-data serialization format.
+- application/vnd.foritech.container (×1): **to the Inbox** (judge unsure) as application/vnd.foritech.container (heisenbug): Vendor container type I don't recognise as a serialization format.
+- application/vnd.framemaker (×1): not an answer: Adobe FrameMaker is a desktop publishing document format, not a data serialization format.
+- application/vnd.freelog.comic (×1): **to the Inbox** (judge unsure) as application/vnd.freelog.comic (heisenbug): Vendor MIME type I don't recognise as a serialization format.
+- application/vnd.frogans.fnc (×1): **to the Inbox** (judge unsure) as application/vnd.frogans.fnc (heisenbug): Frogans-related vendor type I don't recognise as a serialization format.
+- application/vnd.frogans.ltf (×1): **to the Inbox** (judge unsure) as application/vnd.frogans.ltf (heisenbug): Frogans-related vendor type I don't recognise as a serialization format.
+- application/vnd.fsc.weblaunch (×1): **to the Inbox** (judge unsure) as application/vnd.fsc.weblaunch (heisenbug): Vendor launch-descriptor type I don't recognise as a serialization format.
+- application/vnd.fujifilm.fb.docuworks (×1): not an answer: DocuWorks is a Fuji document-imaging file format, not a data serialization format.
+- application/vnd.fujifilm.fb.docuworks.binder (×1): not an answer: DocuWorks binder is a document-container format, not a data serialization format.
+- application/vnd.fujifilm.fb.docuworks.container (×1): not an answer: DocuWorks container is a document-container format, not a data serialization format.
+- application/vnd.fujifilm.fb.jfi+xml (×1): **to the Inbox** (judge unsure) as application/vnd.fujifilm.fb.jfi+xml (heisenbug): XML-flavoured Fuji vendor type I can't confirm as a named serialization format.
+- application/vnd.fujitsu.oasys (×1): not an answer: Fujitsu OASYS is a word-processing document format, not a data serialization format.
+- application/vnd.fujitsu.oasys2 (×1): not an answer: Fujitsu OASYS is a word-processing document format, not a data serialization format.
+- application/vnd.fujitsu.oasys3 (×1): not an answer: Fujitsu OASYS is a word-processing document format, not a data serialization format.
+- application/vnd.fujitsu.oasysgp (×1): not an answer: Fujitsu OASYS graphics format, a document format rather than a data serialization format.
+- application/vnd.fujitsu.oasysprs (×1): not an answer: Fujitsu OASYS presentation format, a document format rather than a data serialization format.
+- application/vnd.fujixerox.ART-EX (×1): **to the Inbox** (judge unsure) as application/vnd.fujixerox.ART-EX (heisenbug): Fuji Xerox ART-family type I can't confirm as a serialization format.
+- application/vnd.fujixerox.ART4 (×1): **to the Inbox** (judge unsure) as application/vnd.fujixerox.ART4 (heisenbug): Fuji Xerox ART-family type I can't confirm as a serialization format.
+- application/vnd.fujixerox.HBPL (×1): not an answer: HBPL is a Fuji Xerox print-data language, not a data serialization format.
+- application/vnd.fujixerox.ddd (×1): **to the Inbox** (judge unsure) as application/vnd.fujixerox.ddd (heisenbug): Fuji Xerox vendor type I can't confirm as a serialization format.
+- application/vnd.fujixerox.docuworks (×1): not an answer: DocuWorks is a Fuji Xerox document-imaging file format, not a data serialization format.
+- application/vnd.fujixerox.docuworks.binder (×1): not an answer: DocuWorks binder is a document-container format, not a data serialization format.
+- application/vnd.fujixerox.docuworks.container (×1): not an answer: DocuWorks container is a document-container format, not a data serialization format.
+- application/vnd.fut-misnet (×1): **to the Inbox** (judge unsure) as application/vnd.fut-misnet (heisenbug): Vendor type I don't recognise as a serialization format.
+- application/vnd.futoin+cbor (×1): **to the Inbox** as FutoIn CBOR (heisenbug): A registered media type for FutoIn messages encoded in CBOR, a named binary serialization format.
+- application/vnd.futoin+json (×1): **to the Inbox** as FutoIn JSON (heisenbug): A registered media type for FutoIn messages encoded in JSON, a named text serialization format.
+- application/vnd.fuzzysheet (×1): **to the Inbox** (judge unsure) as application/vnd.fuzzysheet (heisenbug): I do not recognise FuzzySheet as a named data serialization format.
+- application/vnd.g3pix.g3fc (×1): **to the Inbox** (judge unsure) as application/vnd.g3pix.g3fc (heisenbug): I do not recognise G3Pix G3FC as a named data serialization format.
+- application/vnd.ga4gh.passport+jwt (×1): not an answer: This is a GA4GH claims profile carried in a JWT, not a standalone serialization format.
+- application/vnd.genomatix.tuxedo (×1): **to the Inbox** (judge unsure) as application/vnd.genomatix.tuxedo (heisenbug): I do not recognise a Genomatix Tuxedo data serialization format; Tuxedo is otherwise known as Oracle middleware.
+- application/vnd.gentics.grd+json (×1): **to the Inbox** (judge unsure) as application/vnd.gentics.grd+json (heisenbug): I do not recognise Gentics GRD as a named data serialization format.
+- application/vnd.gentoo.catmetadata+xml (×1): not an answer: This is a Gentoo category metadata file schema, not a named serialization format.
+- application/vnd.gentoo.ebuild (×1): not an answer: An ebuild is a Gentoo package build script, not a data serialization format.
+- application/vnd.gentoo.eclass (×1): not an answer: An eclass is a shared Gentoo shell library, not a data serialization format.
+- application/vnd.gentoo.gpkg (×1): not an answer: GPKG is Gentoo's binary package archive container, not a data serialization format.
+- application/vnd.gentoo.manifest (×1): not an answer: A Gentoo Manifest is a checksum listing file, not a data serialization format.
+- application/vnd.gentoo.pkgmetadata+xml (×1): not an answer: This is a Gentoo package metadata file schema, not a named serialization format.
+- application/vnd.gentoo.xpak (×1): the model's name 'XPAK' is **in the Inbox only: still rejected in play**: XPAK is Portage's binary key-value archive format for package metadata, so it counts as a named storage format.
+- application/vnd.geo+json (×1): the model's name 'GeoJSON' is already in the bank: GeoJSON is a standard JSON-based format for encoding geographic data structures.
+- application/vnd.geocube+xml (×1): **to the Inbox** (judge unsure) as application/vnd.geocube+xml (heisenbug): I do not recognise GeoCube XML as a named data serialization format.
+- application/vnd.geogebra.file (×1): not an answer: This is GeoGebra's application document file type, not a general data serialization format.
+- application/vnd.geogebra.pinboard (×1): not an answer: This is a GeoGebra application file type, not a data serialization format.
+- application/vnd.geogebra.slides (×1): not an answer: This is a GeoGebra application file type, not a data serialization format.
+- application/vnd.geogebra.tool (×1): not an answer: This is a GeoGebra application file type, not a data serialization format.
+- application/vnd.geometry-explorer (×1): **to the Inbox** (judge unsure) as application/vnd.geometry-explorer (heisenbug): I do not recognise Geometry Explorer as a named data serialization format.
+- application/vnd.geospace (×1): **to the Inbox** (judge unsure) as application/vnd.geospace (heisenbug): I do not recognise GeoSpace as a named data serialization format.
+- application/vnd.geovirtuallis.geov+zip (×1): **to the Inbox** (judge unsure) as application/vnd.geovirtuallis.geov+zip (heisenbug): I do not recognise the GeoVirtual LIS GEOV format as a named data serialization format.
+- application/vnd.globalplatform.card-content-mgt (×1): not an answer: This is a GlobalPlatform smart-card management message type, not a data serialization format.
+- application/vnd.globalplatform.card-content-mgt-response (×1): not an answer: This is a GlobalPlatform smart-card management response type, not a data serialization format.
+- application/vnd.gnu.taler.exchange+json (×1): not an answer: A media type for one JSON API document schema, not a named serialization format.
+- application/vnd.gnu.taler.merchant+json (×1): not an answer: A media type for one JSON API document schema, not a named serialization format.
+- application/vnd.godot.project.binary (×1): **to the Inbox** (judge unsure) as application/vnd.godot.project.binary (heisenbug): Godot binary format, but I cannot confirm this project-file mapping.
+- application/vnd.godot.project.text (×1): **to the Inbox** (judge unsure) as application/vnd.godot.project.text (heisenbug): Godot text format, but I cannot confirm this project-file mapping.
+- application/vnd.godot.resource.binary (×1): **to the Inbox** as Godot binary resource (.res) (race): Godot's binary serialization format for resources.
+- application/vnd.godot.resource.text (×1): **to the Inbox** as Godot text resource (.tres) (race): Godot's text serialization format for resources.
+- application/vnd.google-earth.kml+xml (×1): **to the Inbox** as KML (leak): Keyhole Markup Language, an XML-based format for geographic data.
+- application/vnd.google-earth.kmz (×1): the model's name 'KMZ' is **in the Inbox only: still rejected in play**: A zipped container of KML, Google Earth's compressed format.
+- application/vnd.gov.sk.e-form+xml (×1): **to the Inbox** (judge unsure) as application/vnd.gov.sk.e-form+xml (heisenbug): Slovak government e-form XML type, which I do not recognise as a named format.
+- application/vnd.gov.sk.e-form+zip (×1): **to the Inbox** (judge unsure) as application/vnd.gov.sk.e-form+zip (heisenbug): Slovak government e-form zip type, which I do not recognise as a named format.
+- application/vnd.gov.sk.xmldatacontainer+xml (×1): **to the Inbox** (judge unsure) as application/vnd.gov.sk.xmldatacontainer+xml (heisenbug): Slovak government XML data container type, which I do not recognise as a named format.
+- application/vnd.gpxsee.map+xml (×1): **to the Inbox** as GPXSee map XML (heisenbug): An XML map descriptor format used by the GPXSee viewer.
+- application/vnd.groove-account (×1): not an answer: A Microsoft Groove document media type, not a named serialization format.
+- application/vnd.groove-help (×1): not an answer: A Microsoft Groove document media type, not a named serialization format.
+- application/vnd.groove-identity-message (×1): not an answer: A Microsoft Groove message media type, not a named serialization format.
+- application/vnd.groove-injector (×1): not an answer: A Microsoft Groove document media type, not a named serialization format.
+- application/vnd.groove-tool-message (×1): not an answer: A Microsoft Groove message media type, not a named serialization format.
+- application/vnd.groove-tool-template (×1): not an answer: A Microsoft Groove template media type, not a named serialization format.
+- application/vnd.groove-vcard (×1): not an answer: A Microsoft Groove contact media type, not a named serialization format.
+- application/vnd.hal+json (×1): the model's name 'HAL' is **in the Inbox only: still rejected in play**: Hypertext Application Language, a named convention for encoding hypermedia in JSON.
+- application/vnd.hcl-bireports (×1): **to the Inbox** (judge unsure) as application/vnd.hcl-bireports (heisenbug): HCL BI reports media type, which I do not recognise as a named format.
+- application/vnd.hdfgroup.hdf4 (×1): the model's name 'HDF4' is **in the Inbox only: still rejected in play**: Hierarchical Data Format version 4, a named format for scientific data.
+- application/vnd.hdfgroup.hdf5 (×1): the model's name 'HDF5' is already in the bank: Hierarchical Data Format version 5, a named format for scientific data.
+- application/vnd.heroku+json (×1): not an answer: A Heroku API versioned media type, not a named serialization format.
+- application/vnd.hhe.lesson-player (×1): **to the Inbox** (judge unsure) as application/vnd.hhe.lesson-player (heisenbug): Lesson-player media type, which I do not recognise as a named format.
+- application/vnd.hp-HPGL (×1): not an answer: HPGL is a vector plotter command language, not a data serialization format.
+- application/vnd.hp-PCL (×1): not an answer: PCL is a printer control language, not a data serialization format.
+- application/vnd.hp-PCLXL (×1): not an answer: PCL XL is a printer page description language, not a data serialization format.
+- application/vnd.httphone (×1): **to the Inbox** (judge unsure) as application/vnd.httphone (heisenbug): I don't recognise this vendor type as a named serialization format.
+- application/vnd.hydrostatix.sof-data (×1): not an answer: A ship hydrostatics software data file type, not a general serialization format.
+- application/vnd.hyper+json (×1): **to the Inbox** (judge unsure) as application/vnd.hyper+json (heisenbug): I don't recognise this named format, though the +json suffix implies JSON-based.
+- application/vnd.hyper-item+json (×1): **to the Inbox** (judge unsure) as application/vnd.hyper-item+json (heisenbug): I don't recognise this named format, though the +json suffix implies JSON-based.
+- application/vnd.hyperdrive+json (×1): **to the Inbox** (judge unsure) as application/vnd.hyperdrive+json (heisenbug): I don't recognise this named format, though the +json suffix implies JSON-based.
+- application/vnd.hzn-3d-crossword (×1): not an answer: A crossword puzzle data type, not a general serialization format.
+- application/vnd.ibm.MiniPay (×1): not an answer: A micropayment protocol, not a data serialization format.
+- application/vnd.ibm.afplinedata (×1): not an answer: An IBM AFP print-stream data type, not a serialization format.
+- application/vnd.ibm.electronic-media (×1): not an answer: An IBM electronic publishing media type, not a serialization format.
+- application/vnd.ibm.modcap (×1): not an answer: An IBM MO:DCA print-document type, not a serialization format.
+- application/vnd.ibm.rights-management (×1): not an answer: A digital rights management type, not a serialization format.
+- application/vnd.ibm.secure-container (×1): not an answer: A DRM secure container type, not a serialization format.
+- application/vnd.ibus+json (×1): **to the Inbox** (judge unsure) as application/vnd.ibus+json (heisenbug): I don't recognise this named format, though the +json suffix implies JSON-based.
+- application/vnd.iccprofile (×1): not an answer: An ICC colour profile binary format, not a general data serialization format.
+- application/vnd.idop+zip (×1): **to the Inbox** (judge unsure) as application/vnd.idop+zip (heisenbug): I don't recognise this named format, though the +zip suffix implies a zip container.
+- application/vnd.ieee.1905 (×1): not an answer: IEEE 1905.1 is a home networking standard, not a serialization format.
+- application/vnd.igloader (×1): **to the Inbox** (judge unsure) as application/vnd.igloader (heisenbug): I don't recognise this named format as a serialization format.
+- application/vnd.imagemeter.folder+zip (×1): not an answer: A zip-based ImageMeter project container, not a general serialization format.
+- application/vnd.imagemeter.image+zip (×1): not an answer: A zip-based ImageMeter image container, not a general serialization format.
+- application/vnd.immervision-ivp (×1): not an answer: An ImmerVision panomorph image file format, not a serialization format.
+- application/vnd.immervision-ivu (×1): not an answer: An ImmerVision panomorph image file format, not a serialization format.
+- application/vnd.ims.imsccv1p1 (×1): not an answer: An IMS Common Cartridge content package for learning systems, not a general serialization format.
+- application/vnd.ims.imsccv1p2 (×1): not an answer: A media type for an IMS Common Cartridge content package, which is a packaging format rather than a general serialization format.
+- application/vnd.ims.imsccv1p3 (×1): not an answer: A media type for an IMS Common Cartridge 1.3 content package, which is a packaging format rather than a general serialization format.
+- application/vnd.ims.lis.v2.result+json (×1): not an answer: An application-level LTI payload media type layered over JSON, not a named serialization format.
+- application/vnd.ims.lti.v2.toolconsumerprofile+json (×1): not an answer: An application-level LTI 2.0 document schema over JSON, not a named serialization format.
+- application/vnd.ims.lti.v2.toolproxy+json (×1): not an answer: An application-level LTI 2.0 document schema over JSON, not a named serialization format.
+- application/vnd.ims.lti.v2.toolproxy.id+json (×1): not an answer: An application-level LTI 2.0 identifier document over JSON, not a named serialization format.
+- application/vnd.ims.lti.v2.toolsettings+json (×1): not an answer: An application-level LTI 2.0 settings document over JSON, not a named serialization format.
+- application/vnd.ims.lti.v2.toolsettings.simple+json (×1): not an answer: An application-level LTI 2.0 simplified settings document over JSON, not a named serialization format.
+- application/vnd.informedcontrol.rms+xml (×1): not an answer: An application-specific XML rights-management payload type, not a named serialization format.
+- application/vnd.informix-visionary (×1): not an answer: A proprietary file type for the Informix Visionary tool, not a general data serialization format.
+- application/vnd.infotech.project (×1): **to the Inbox** (judge unsure) as application/vnd.infotech.project (heisenbug): I cannot confirm whether this Infotech project file format is a general serialization format or a proprietary application file.
+- application/vnd.infotech.project+xml (×1): **to the Inbox** (judge unsure) as application/vnd.infotech.project+xml (heisenbug): I cannot confirm whether this XML-based Infotech project format counts as a named serialization format.
+- application/vnd.innopath.wamp.notification (×1): **to the Inbox** (judge unsure) as application/vnd.innopath.wamp.notification (heisenbug): I do not recognise this Innopath notification type well enough to classify it.
+- application/vnd.insors.igm (×1): **to the Inbox** (judge unsure) as application/vnd.insors.igm (heisenbug): I do not recognise this Insors IGM format well enough to classify it.
+- application/vnd.intercon.formnet (×1): **to the Inbox** (judge unsure) as application/vnd.intercon.formnet (heisenbug): I do not recognise this Intercon FormNet format well enough to classify it.
+- application/vnd.intergeo (×1): not an answer: An Intergeo geometry document type for an educational app, not a general serialization format.
+- application/vnd.intertrust.digibox (×1): not an answer: A DRM container format from InterTrust, not a general data serialization format.
+- application/vnd.intertrust.nncp (×1): **to the Inbox** (judge unsure) as application/vnd.intertrust.nncp (heisenbug): I do not recognise this InterTrust NNCP type well enough to classify it.
+- application/vnd.intu.qbo (×1): the model's name 'QBO' is **in the Inbox only: still rejected in play**: QBO is Intuit's OFX-based financial data exchange format used with QuickBooks.
+- application/vnd.intu.qfx (×1): the model's name 'QFX' is **in the Inbox only: still rejected in play**: QFX is Intuit's Quicken Financial Exchange format, a variant of OFX.
+- application/vnd.ipfs.ipns-record (×1): the model's name 'IPNS record' is **in the Inbox only: still rejected in play**: An IPNS record is a named signed structure encoded with CBOR or protobuf for IPFS naming.
+- application/vnd.ipld.car (×1): the model's name 'CAR' is **in the Inbox only: still rejected in play**: CAR (Content Addressable aRchive) is an IPLD format for serializing blocks of DAG data into a byte stream.
+- application/vnd.ipld.dag-cbor (×1): the model's name 'DAG-CBOR' is already in the bank: DAG-CBOR is the IPLD codec that encodes data as a CBOR subset.
+- application/vnd.ipld.dag-json (×1): the model's name 'DAG-JSON' is already in the bank: DAG-JSON is the IPLD codec that encodes data as JSON.
+- application/vnd.ipld.raw (×1): not an answer: The IPLD raw codec is identity encoding of raw bytes, not a structured serialization format.
+- application/vnd.iptc.g2.catalogitem+xml (×1): **to the Inbox** as IPTC G2 CatalogItem (NewsML-G2) (heisenbug): Registered MIME type for an XML-serialized NewsML-G2 catalog item.
+- application/vnd.iptc.g2.conceptitem+xml (×1): **to the Inbox** as IPTC G2 ConceptItem (NewsML-G2) (heisenbug): Registered MIME type for an XML-serialized NewsML-G2 concept item.
+- application/vnd.iptc.g2.knowledgeitem+xml (×1): **to the Inbox** as IPTC G2 KnowledgeItem (NewsML-G2) (heisenbug): Registered MIME type for an XML-serialized NewsML-G2 knowledge item.
+- application/vnd.iptc.g2.newsitem+xml (×1): **to the Inbox** as IPTC G2 NewsItem (NewsML-G2) (heisenbug): Registered MIME type for an XML-serialized NewsML-G2 news item.
+- application/vnd.iptc.g2.newsmessage+xml (×1): **to the Inbox** as IPTC G2 NewsMessage (NewsML-G2) (heisenbug): Registered MIME type for an XML-serialized NewsML-G2 news message.
+- application/vnd.iptc.g2.packageitem+xml (×1): **to the Inbox** as IPTC G2 PackageItem (NewsML-G2) (heisenbug): Registered MIME type for an XML-serialized NewsML-G2 package item.
+- application/vnd.iptc.g2.planningitem+xml (×1): **to the Inbox** as IPTC G2 PlanningItem (NewsML-G2) (heisenbug): Registered MIME type for an XML-serialized NewsML-G2 planning item.
+- application/vnd.ipunplugged.rcprofile (×1): **to the Inbox** (judge unsure) as ipunplugged rcprofile (heisenbug): I do not recognise this vendor format and cannot tell whether it is a serialization format.
+- application/vnd.irepository.package+xml (×1): **to the Inbox** (judge unsure) as irepository package+xml (heisenbug): I cannot confirm this XML package format or whether it is a named serialization format.
+- application/vnd.isac.fcs (×1): **to the Inbox** (judge unsure) as isac fcs (heisenbug): I do not recognise this vendor format and cannot verify it.
+- application/vnd.iso11783-10+zip (×1): **to the Inbox** as ISO 11783-10 task data (ISOBUS) (heisenbug): ISOBUS task data exchange format, an XML-based dataset stored in a ZIP container.
+- application/vnd.japannet-directory-service (×1): **to the Inbox** (judge unsure) as japannet directory service (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.japannet-jpnstore-wakeup (×1): **to the Inbox** (judge unsure) as japannet jpnstore wakeup (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.japannet-payment-wakeup (×1): **to the Inbox** (judge unsure) as japannet payment wakeup (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.japannet-registration (×1): **to the Inbox** (judge unsure) as japannet registration (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.japannet-registration-wakeup (×1): **to the Inbox** (judge unsure) as japannet registration wakeup (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.japannet-setstore-wakeup (×1): **to the Inbox** (judge unsure) as japannet setstore wakeup (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.japannet-verification (×1): **to the Inbox** (judge unsure) as japannet verification (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.japannet-verification-wakeup (×1): **to the Inbox** (judge unsure) as japannet verification wakeup (heisenbug): I cannot verify this JapanNet MIME type or whether it names a serialization format.
+- application/vnd.jcp.javame.midlet-rms (×1): not an answer: Java ME RMS is a record-store persistence API, not a named encoding format.
+- application/vnd.joost.joda-archive (×1): **to the Inbox** (judge unsure) as joost joda archive (heisenbug): I do not recognise this archive format well enough to say whether it is a serialization format.
+- application/vnd.jsk.isdn-ngn (×1): **to the Inbox** (judge unsure) as jsk isdn ngn (heisenbug): I do not recognise this vendor format and cannot verify it.
+- application/vnd.jupiter.jdx+json (×1): **to the Inbox** (judge unsure) as jupiter jdx+json (heisenbug): I cannot tell whether this Jupiter JSON-based format is a named serialization format.
+- application/vnd.kde.karbon (×1): **to the Inbox** as KDE Karbon (.karbon) (heisenbug): Native document format of the KDE Karbon vector editor, a zipped XML file for storage.
+- application/vnd.kde.kchart (×1): **to the Inbox** as KDE KChart (.chart) (heisenbug): Native document format of KDE KChart, a zipped XML file for storage.
+- application/vnd.kde.kformula (×1): **to the Inbox** as KFormula (heisenbug): KOffice formula document format, a ZIP archive of XML that stores structured data for storage.
+- application/vnd.kde.kivio (×1): **to the Inbox** as Kivio (heisenbug): KOffice flowchart document format, a ZIP archive of XML for storage.
+- application/vnd.kde.kontour (×1): **to the Inbox** as Kontour (heisenbug): KOffice vector-drawing document format, a ZIP archive of XML for storage.
+- application/vnd.kde.kpresenter (×1): **to the Inbox** as KPresenter (heisenbug): KOffice presentation document format, a ZIP archive of XML for storage.
+- application/vnd.kde.kspread (×1): **to the Inbox** as KSpread (heisenbug): KOffice spreadsheet document format, a ZIP archive of XML for storage.
+- application/vnd.kde.kword (×1): **to the Inbox** as KWord (heisenbug): KOffice word-processing document format, a ZIP archive of XML for storage.
+- application/vnd.kenameaapp (×1): **to the Inbox** (judge unsure) as application/vnd.kenameaapp (heisenbug): Could not identify this named format.
+- application/vnd.keyman.kmp+zip (×1): **to the Inbox** as Keyman KMP (heisenbug): Keyman keyboard package format, a ZIP archive encoding keyboard data for transport.
+- application/vnd.keyman.kmx (×1): **to the Inbox** as Keyman KMX (heisenbug): Keyman compiled binary keyboard format encoding keyboard data for storage.
+- application/vnd.kidspiration (×1): **to the Inbox** (judge unsure) as application/vnd.kidspiration (heisenbug): Likely the Kidspiration educational diagram file format, but not confirmed.
+- application/vnd.klypix+zip (×1): **to the Inbox** (judge unsure) as application/vnd.klypix+zip (heisenbug): Could not identify this named format.
+- application/vnd.kodak-descriptor (×1): **to the Inbox** (judge unsure) as application/vnd.kodak-descriptor (heisenbug): Likely a Kodak descriptor file format, but not confirmed.
+- application/vnd.krypteon.krpt (×1): **to the Inbox** (judge unsure) as application/vnd.krypteon.krpt (heisenbug): Could not identify this named format.
+- application/vnd.las.las+json (×1): **to the Inbox** (judge unsure) as application/vnd.las.las+json (heisenbug): Likely a JSON encoding of the LAS point-cloud format, but not confirmed.
+- application/vnd.las.las+xml (×1): **to the Inbox** (judge unsure) as application/vnd.las.las+xml (heisenbug): Likely an XML encoding of the LAS point-cloud format, but not confirmed.
+- application/vnd.ldev.productlicensing (×1): **to the Inbox** (judge unsure) as application/vnd.ldev.productlicensing (heisenbug): Could not identify this named format.
+- application/vnd.leap+json (×1): **to the Inbox** (judge unsure) as application/vnd.leap+json (heisenbug): Could not identify this named format.
+- application/vnd.liberty-request+xml (×1): **to the Inbox** as Liberty Request XML (heisenbug): Liberty Alliance identity-federation request XML schema for structured messages.
+- application/vnd.llamagraphics.life-balance.desktop (×1): **to the Inbox** (judge unsure) as application/vnd.llamagraphics.life-balance.desktop (heisenbug): Likely the LifeBalance desktop data format, but not confirmed.
+- application/vnd.llamagraphics.life-balance.exchange+xml (×1): **to the Inbox** (judge unsure) as application/vnd.llamagraphics.life-balance.exchange+xml (heisenbug): Likely the LifeBalance XML exchange format, but not confirmed.
+- application/vnd.logipipe.circuit+zip (×1): **to the Inbox** (judge unsure) as application/vnd.logipipe.circuit+zip (heisenbug): Could not identify this named format.
+- application/vnd.lotus-1-2-3 (×1): **to the Inbox** as Lotus 1-2-3 (race): Lotus 1-2-3 spreadsheet file formats store structured data as bytes.
+- application/vnd.lotus-approach (×1): **to the Inbox** as Lotus Approach (heisenbug): Lotus Approach database file format stores structured data for storage.
+- application/vnd.lotus-freelance (×1): **to the Inbox** as Lotus Freelance (heisenbug): Lotus Freelance presentation file format stores structured data for storage.
+- application/vnd.lotus-notes (×1): **to the Inbox** as Lotus Notes (race): Lotus Notes database format stores structured document data for storage.
+- application/vnd.lotus-organizer (×1): not an answer: A proprietary Lotus Organizer document format, not a data serialization format.
+- application/vnd.lotus-screencam (×1): not an answer: A Lotus ScreenCam screen-recording format, not a serialization format.
+- application/vnd.lotus-wordpro (×1): not an answer: A Lotus WordPro word-processing document format, not a serialization format.
+- application/vnd.lukuid.package+zip (×1): **to the Inbox** (judge unsure) as application/vnd.lukuid.package+zip (heisenbug): I do not recognise this LukuID package format well enough to classify it.
+- application/vnd.macports.portpkg (×1): not an answer: A MacPorts software package archive, not a serialization format.
+- application/vnd.majikah.bundle (×1): **to the Inbox** (judge unsure) as application/vnd.majikah.bundle (heisenbug): I do not recognise this Majikah bundle format.
+- application/vnd.majikah.mjksig (×1): **to the Inbox** (judge unsure) as application/vnd.majikah.mjksig (heisenbug): I do not recognise this Majikah signature format.
+- application/vnd.majikah.mjksmap (×1): **to the Inbox** (judge unsure) as application/vnd.majikah.mjksmap (heisenbug): I do not recognise this Majikah map format.
+- application/vnd.mapbox-vector-tile (×1): the model's name 'Mapbox Vector Tile' is **in the Inbox only: still rejected in play**: A protobuf-encoded binary format for geographic vector tiles, documented by Mapbox.
+- application/vnd.marlin.drm.actiontoken+xml (×1): not an answer: A Marlin DRM action token document type, specific to DRM rather than a general serialization format.
+- application/vnd.marlin.drm.conftoken+xml (×1): not an answer: A Marlin DRM configuration token document type, specific to DRM rather than a general serialization format.
+- application/vnd.marlin.drm.license+xml (×1): not an answer: A Marlin DRM license document type, specific to DRM rather than a general serialization format.
+- application/vnd.marlin.drm.mdcf (×1): not an answer: A Marlin DRM container type, specific to DRM rather than a general serialization format.
+- application/vnd.mason+json (×1): the model's name 'Mason' is **in the Inbox only: still rejected in play**: Mason is a named JSON-based hypermedia format for encoding API responses in text.
+- application/vnd.maxar.archive.3tz+zip (×1): not an answer: A Maxar 3TZ imagery archive container, not a serialization format.
+- application/vnd.maxmind.maxmind-db (×1): the model's name 'MaxMind DB' is **in the Inbox only: still rejected in play**: MaxMind DB (MMDB) is a named binary format for storing structured data, documented by MaxMind.
+- application/vnd.mdl-mbsdf (×1): **to the Inbox** (judge unsure) as application/vnd.mdl-mbsdf (heisenbug): I do not recognise this MDL MBSDF format well enough to classify it.
+- application/vnd.medcalcdata (×1): not an answer: A MedCalc application data file, not a serialization format.
+- application/vnd.mediastation.cdkey (×1): not an answer: A CD key type, not a data serialization format.
+- application/vnd.medicalholodeck.recordxr (×1): **to the Inbox** (judge unsure) as application/vnd.medicalholodeck.recordxr (heisenbug): I do not recognise this Medical Holodeck format.
+- application/vnd.meridian-slingshot (×1): **to the Inbox** (judge unsure) as application/vnd.meridian-slingshot (heisenbug): I do not recognise this Meridian Slingshot format.
+- application/vnd.micro+json (×1): **to the Inbox** (judge unsure) as application/vnd.micro+json (heisenbug): I do not recognise this Micro JSON format well enough to classify it.
+- application/vnd.micrografx.flo (×1): not an answer: A Micrografx flowchart drawing format, not a serialization format.
+- application/vnd.micrografx.igx (×1): not an answer: A Micrografx IGX graphics format, not a serialization format.
+- application/vnd.microsoft.portable-executable (×1): not an answer: The PE executable file format, not a data serialization format.
+- application/vnd.microsoft.windows.thumbnail-cache (×1): not an answer: A MIME type for Windows thumbnail cache files, a Windows cache store rather than a named serialization format.
+- application/vnd.miele+json (×1): not an answer: A vendor-specific JSON media type for Miele appliance data, not a named serialization format.
+- application/vnd.minisoft-hp3000-save (×1): **to the Inbox** (judge unsure) as application/vnd.minisoft-hp3000-save (heisenbug): A vendor save-file media type for HP 3000 data whose format I cannot confirm as a named serialization format.
+- application/vnd.mitsubishi.misty-guard.trustweb (×1): not an answer: A Mitsubishi security or trust-web media type, not a data serialization format.
+- application/vnd.mohnetic (×1): **to the Inbox** (judge unsure) as application/vnd.mohnetic (heisenbug): I do not recognise this vendor media type or any serialization format it names.
+- application/vnd.mophun.application (×1): not an answer: A Mophun mobile application package type, not a serialization format.
+- application/vnd.mophun.certificate (×1): not an answer: A Mophun certificate media type, not a serialization format.
+- application/vnd.motorola.flexsuite (×1): not an answer: A Motorola FlexSuite vendor media type for phone application data, not a named serialization format.
+- application/vnd.motorola.flexsuite.adsi (×1): not an answer: A Motorola FlexSuite sub-type for ADSI phone data, not a named serialization format.
+- application/vnd.motorola.flexsuite.fis (×1): not an answer: A Motorola FlexSuite sub-type, not a named serialization format.
+- application/vnd.motorola.flexsuite.gotap (×1): not an answer: A Motorola FlexSuite sub-type, not a named serialization format.
+- application/vnd.motorola.flexsuite.kmr (×1): not an answer: A Motorola FlexSuite sub-type, not a named serialization format.
+- application/vnd.motorola.flexsuite.ttc (×1): not an answer: A Motorola FlexSuite sub-type, not a named serialization format.
+- application/vnd.motorola.flexsuite.wem (×1): not an answer: A Motorola FlexSuite sub-type, not a named serialization format.
+- application/vnd.motorola.iprm (×1): not an answer: A Motorola rights-management media type, not a serialization format.
+- application/vnd.mozilla.xul+xml (×1): not an answer: XUL is an XML-based user interface markup language, not a data serialization format.
+- application/vnd.ms-3mfdocument (×1): the model's name '3MF' is already in the bank: 3MF (3D Manufacturing Format) is a named XML-in-ZIP format for encoding 3D model data for storage and transport.
+- application/vnd.ms-PrintDeviceCapabilities+xml (×1): not an answer: A Microsoft XPS print-capabilities XML schema type, not a named serialization format.
+- application/vnd.ms-PrintSchemaTicket+xml (×1): not an answer: A Microsoft XPS print-ticket XML schema type, not a named serialization format.
+- application/vnd.ms-artgalry (×1): not an answer: The Microsoft Art Gallery clip-art format, not a serialization format.
+- application/vnd.ms-cab-compressed (×1): not an answer: The Microsoft Cabinet archive container, not a data serialization format.
+- application/vnd.ms-excel (×1): not an answer: The legacy Excel spreadsheet document format, not a data serialization format.
+- application/vnd.ms-excel.addin.macroEnabled.12 (×1): not an answer: The Excel add-in (XLAM) document format, not a serialization format.
+- application/vnd.ms-excel.sheet.binary.macroEnabled.12 (×1): not an answer: The Excel binary spreadsheet (XLSB) document format, not a serialization format.
+- application/vnd.ms-excel.sheet.macroEnabled.12 (×1): not an answer: The macro-enabled Excel workbook (XLSM) document format, not a serialization format.
+- application/vnd.ms-excel.template.macroEnabled.12 (×1): not an answer: A MIME type for a macro-enabled Excel template, not a data serialization format.
+- application/vnd.ms-fontobject (×1): not an answer: A MIME type for the EOT embedded-font container, not a general data serialization format.
+- application/vnd.ms-htmlhelp (×1): not an answer: A MIME type for compiled HTML Help files, not a data serialization format.
+- application/vnd.ms-office.activeX+xml (×1): not an answer: A MIME type for Office ActiveX control content, not a data serialization format.
+- application/vnd.ms-officetheme (×1): not an answer: A MIME type for Office theme files, not a data serialization format.
+- application/vnd.ms-playready.initiator+xml (×1): not an answer: A MIME type for a PlayReady DRM initiator message, not a data serialization format.
+- application/vnd.ms-powerpoint (×1): not an answer: A MIME type for PowerPoint presentations, not a data serialization format.
+- application/vnd.ms-powerpoint.addin.macroEnabled.12 (×1): not an answer: A MIME type for macro-enabled PowerPoint add-ins, not a data serialization format.
+- application/vnd.ms-powerpoint.presentation.macroEnabled.12 (×1): not an answer: A MIME type for macro-enabled PowerPoint presentations, not a data serialization format.
+- application/vnd.ms-powerpoint.slide.macroEnabled.12 (×1): not an answer: A MIME type for macro-enabled PowerPoint slides, not a data serialization format.
+- application/vnd.ms-powerpoint.slideshow.macroEnabled.12 (×1): not an answer: A MIME type for macro-enabled PowerPoint slideshows, not a data serialization format.
+- application/vnd.ms-powerpoint.template.macroEnabled.12 (×1): not an answer: A MIME type for macro-enabled PowerPoint templates, not a data serialization format.
+- application/vnd.ms-project (×1): not an answer: A MIME type for Microsoft Project files, not a data serialization format.
+- application/vnd.ms-windows.devicepairing (×1): not an answer: A MIME type for Windows device pairing messages, not a data serialization format.
+- application/vnd.ms-windows.nwprinting.oob (×1): not an answer: A MIME type for Windows network printing out-of-box messages, not a data serialization format.
+- application/vnd.ms-windows.printerpairing (×1): not an answer: A MIME type for Windows printer pairing messages, not a data serialization format.
+- application/vnd.ms-windows.wsd.oob (×1): not an answer: A MIME type for Web Services for Devices out-of-band messages, not a data serialization format.
+- application/vnd.ms-wmdrm.lic-chlg-req (×1): not an answer: A MIME type for a Windows Media DRM license challenge request, not a data serialization format.
+- application/vnd.ms-wmdrm.lic-resp (×1): not an answer: A MIME type for a Windows Media DRM license response, not a data serialization format.
+- application/vnd.ms-wmdrm.meter-chlg-req (×1): not an answer: A MIME type for a Windows Media DRM meter challenge request, not a data serialization format.
+- application/vnd.ms-wmdrm.meter-resp (×1): not an answer: A MIME type for a Windows Media DRM meter response, not a data serialization format.
+- application/vnd.ms-word.document.macroEnabled.12 (×1): not an answer: A MIME type for macro-enabled Word documents, not a data serialization format.
+- application/vnd.ms-word.template.macroEnabled.12 (×1): not an answer: A MIME type for macro-enabled Word templates, not a data serialization format.
+- application/vnd.ms-works (×1): not an answer: A MIME type for Microsoft Works files, not a data serialization format.
+- application/vnd.ms-xpsdocument (×1): not an answer: A MIME type for XPS fixed-layout documents, a page format rather than a data serialization format.
+- application/vnd.msa-disk-image (×1): not an answer: A disk image container format, not a data serialization format.
+- application/vnd.multiad.creator (×1): not an answer: Names a software application rather than a serialization format.
+- application/vnd.multiad.creator.cif (×1): **to the Inbox** (judge unsure) as application/vnd.multiad.creator.cif (heisenbug): Likely a proprietary MultiAd document file type, and I cannot confirm it as a named serialization format.
+- application/vnd.music-niff (×1): **to the Inbox** as NIFF (race): Notation Interchange File Format, a real binary format for encoding music notation data.
+- application/vnd.musician (×1): **to the Inbox** (judge unsure) as application/vnd.musician (heisenbug): I do not recognise this as a named serialization format.
+- application/vnd.muvee.style (×1): not an answer: A proprietary video style file type, not a data serialization format.
+- application/vnd.nacamar.ybrid+json (×1): **to the Inbox** (judge unsure) as application/vnd.nacamar.ybrid+json (heisenbug): A vendor JSON-based type I cannot confirm as a named format.
+- application/vnd.nanorix.auditproof+json (×1): **to the Inbox** (judge unsure) as application/vnd.nanorix.auditproof+json (heisenbug): A vendor JSON-based type I do not recognise.
+- application/vnd.nato.bindingdataobject+cbor (×1): **to the Inbox** (judge unsure) as NATO Binding Data Object (CBOR) (heisenbug): May be a real NATO binding data format encoded in CBOR, but I cannot confirm it.
+- application/vnd.nato.bindingdataobject+json (×1): **to the Inbox** (judge unsure) as NATO Binding Data Object (JSON) (heisenbug): May be a real NATO binding data format encoded in JSON, but I cannot confirm it.
+- application/vnd.nato.bindingdataobject+xml (×1): **to the Inbox** (judge unsure) as NATO Binding Data Object (XML) (heisenbug): May be a real NATO binding data format encoded in XML, but I cannot confirm it.
+- application/vnd.nato.openxmlformats-package.iepd+zip (×1): **to the Inbox** (judge unsure) as application/vnd.nato.openxmlformats-package.iepd+zip (heisenbug): Likely an IEPD document package in a zip container, but I cannot confirm it as a named serialization format.
+- application/vnd.ncd.control (×1): **to the Inbox** (judge unsure) as application/vnd.ncd.control (heisenbug): A vendor type I do not recognise.
+- application/vnd.ncd.reference (×1): **to the Inbox** (judge unsure) as application/vnd.ncd.reference (heisenbug): A vendor type I do not recognise.
+- application/vnd.nearst.inv+json (×1): **to the Inbox** (judge unsure) as application/vnd.nearst.inv+json (heisenbug): A vendor JSON-based type I do not recognise.
+- application/vnd.nebumind.line (×1): **to the Inbox** (judge unsure) as application/vnd.nebumind.line (heisenbug): A vendor type I do not recognise.
+- application/vnd.neurolanguage.nlu (×1): **to the Inbox** (judge unsure) as application/vnd.neurolanguage.nlu (heisenbug): A vendor NLU type I cannot confirm as a serialization format.
+- application/vnd.ngdtuanh.abook+zip (×1): **to the Inbox** (judge unsure) as application/vnd.ngdtuanh.abook+zip (heisenbug): A personal or vendor zip-based type I do not recognise.
+- application/vnd.ngdtuanh.abookproj+zip (×1): **to the Inbox** (judge unsure) as application/vnd.ngdtuanh.abookproj+zip (heisenbug): A personal or vendor zip-based type I do not recognise.
+- application/vnd.nila.protobuf-bundle+zip (×1): **to the Inbox** (judge unsure) as application/vnd.nila.protobuf-bundle+zip (heisenbug): A zipped bundle that may wrap Protocol Buffers data, but the named item is a bundle, not protobuf itself.
+- application/vnd.nintendo.nitro.rom (×1): not an answer: A Nintendo DS ROM image type, not a data serialization format.
+- application/vnd.nintendo.snes.rom (×1): not an answer: A SNES ROM image type, not a data serialization format.
+- application/vnd.nnu.profile+json (×1): **to the Inbox** (judge unsure) as application/vnd.nnu.profile+json (heisenbug): A vendor JSON-based profile type I do not recognise.
+- application/vnd.noblenet-directory (×1): **to the Inbox** (judge unsure) as application/vnd.noblenet-directory (heisenbug): A Noblenet directory data type I cannot confirm as a named serialization format.
+- application/vnd.noblenet-sealer (×1): **to the Inbox** (judge unsure) as application/vnd.noblenet-sealer (heisenbug): A Noblenet sealer type I cannot confirm as a named serialization format.
+- application/vnd.noblenet-web (×1): **to the Inbox** (judge unsure) as application/vnd.noblenet-web (heisenbug): Vendor MIME type that I cannot confirm names a serialization format.
+- application/vnd.nokia.catalogs (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.catalogs (heisenbug): Vendor MIME type that I cannot confirm names a serialization format.
+- application/vnd.nokia.conml+wbxml (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.conml+wbxml (heisenbug): Nokia CONML binary XML type; I cannot confirm the format's name or details.
+- application/vnd.nokia.conml+xml (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.conml+xml (heisenbug): Nokia CONML XML type; I cannot confirm the format's name or details.
+- application/vnd.nokia.iSDS-radio-presets (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.iSDS-radio-presets (heisenbug): Vendor MIME type for radio presets that I cannot confirm names a serialization format.
+- application/vnd.nokia.iptv.config+xml (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.iptv.config+xml (heisenbug): Vendor XML config type that I cannot confirm names a serialization format.
+- application/vnd.nokia.landmark+wbxml (×1): **to the Inbox** as OMA Landmark (WBXML) (heisenbug): Binary WBXML encoding of the OMA Landmark document format, which stores location data as structured XML.
+- application/vnd.nokia.landmark+xml (×1): **to the Inbox** as OMA Landmark (XML) (heisenbug): The OMA Landmark document format, an XML encoding of location landmarks.
+- application/vnd.nokia.landmarkcollection+xml (×1): **to the Inbox** as OMA Landmark Collection (XML) (heisenbug): The OMA Landmark collection XML format, which groups landmark documents for storage and transport.
+- application/vnd.nokia.n-gage.ac+xml (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.n-gage.ac+xml (heisenbug): N-Gage XML type that I cannot confirm names a serialization format.
+- application/vnd.nokia.n-gage.data (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.n-gage.data (heisenbug): N-Gage data type that I cannot confirm names a serialization format.
+- application/vnd.nokia.n-gage.symbian.install (×1): not an answer: Refers to an installer package type, not a format for encoding structured data.
+- application/vnd.nokia.ncd (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.ncd (heisenbug): Vendor MIME type that I cannot confirm names a serialization format.
+- application/vnd.nokia.pcd+wbxml (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.pcd+wbxml (heisenbug): Nokia PCD binary XML type that I cannot confirm names a format.
+- application/vnd.nokia.pcd+xml (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.pcd+xml (heisenbug): Nokia PCD XML type that I cannot confirm names a format.
+- application/vnd.nokia.radio-preset (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.radio-preset (heisenbug): Vendor MIME type for a radio preset that I cannot confirm names a serialization format.
+- application/vnd.nokia.radio-presets (×1): **to the Inbox** (judge unsure) as application/vnd.nokia.radio-presets (heisenbug): Vendor MIME type for radio presets that I cannot confirm names a serialization format.
+- application/vnd.nomos+json (×1): **to the Inbox** (judge unsure) as application/vnd.nomos+json (heisenbug): Vendor JSON type that I cannot confirm names a serialization format.
+- application/vnd.novadigm.EDM (×1): **to the Inbox** (judge unsure) as application/vnd.novadigm.EDM (heisenbug): Novadigm type that I cannot confirm names a serialization format.
+- application/vnd.novadigm.EDX (×1): **to the Inbox** (judge unsure) as application/vnd.novadigm.EDX (heisenbug): Novadigm type that I cannot confirm names a serialization format.
+- application/vnd.novadigm.EXT (×1): **to the Inbox** (judge unsure) as application/vnd.novadigm.EXT (heisenbug): Novadigm type that I cannot confirm names a serialization format.
+- application/vnd.ntt-local.content-share (×1): not an answer: Refers to an application content-sharing type, not a data serialization format.
+- application/vnd.ntt-local.file-transfer (×1): not an answer: Refers to a file-transfer protocol type, not a data serialization format.
+- application/vnd.ntt-local.ogw_remote-access (×1): not an answer: Refers to a remote-access service type, not a data serialization format.
+- application/vnd.ntt-local.sip-ta_remote (×1): not an answer: Refers to a SIP remote type, not a data serialization format.
+- application/vnd.ntt-local.sip-ta_tcp_stream (×1): not an answer: A vendor MIME type for a SIP stream, not a named data serialization format.
+- application/vnd.nubaltec.nudoku-game (×1): not an answer: A vendor MIME type for a Sudoku game file, not a data serialization format.
+- application/vnd.oai.workflows (×1): **to the Inbox** (judge unsure) as application/vnd.oai.workflows (heisenbug): I do not recognise this as a named serialization format, so it goes to review.
+- application/vnd.oai.workflows+json (×1): not an answer: A MIME type for a workflow schema in JSON, not a distinct named format beyond JSON.
+- application/vnd.oai.workflows+yaml (×1): not an answer: A MIME type for a workflow schema in YAML, not a distinct named format beyond YAML.
+- application/vnd.oasis.opendocument.base (×1): **to the Inbox** as OpenDocument Base (race): A named OpenDocument (ODF) database file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.chart (×1): **to the Inbox** as OpenDocument Chart (race): A named OpenDocument (ODF) chart file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.chart-template (×1): **to the Inbox** as OpenDocument Chart Template (heisenbug): A named OpenDocument (ODF) chart template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.database (×1): **to the Inbox** as OpenDocument Database (race): A named OpenDocument (ODF) database file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.formula (×1): **to the Inbox** as OpenDocument Formula (race): A named OpenDocument (ODF) formula file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.formula-template (×1): **to the Inbox** as OpenDocument Formula Template (heisenbug): A named OpenDocument (ODF) formula template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.graphics (×1): **to the Inbox** as OpenDocument Graphics (race): A named OpenDocument (ODF) graphics file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.graphics-template (×1): **to the Inbox** as OpenDocument Graphics Template (heisenbug): A named OpenDocument (ODF) graphics template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.image (×1): **to the Inbox** as OpenDocument Image (race): A named OpenDocument (ODF) image file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.image-template (×1): **to the Inbox** as OpenDocument Image Template (heisenbug): A named OpenDocument (ODF) image template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.presentation (×1): **to the Inbox** as OpenDocument Presentation (leak): A named OpenDocument (ODF) presentation file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.presentation-template (×1): **to the Inbox** as OpenDocument Presentation Template (heisenbug): A named OpenDocument (ODF) presentation template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.spreadsheet (×1): **to the Inbox** as OpenDocument Spreadsheet (leak): A named OpenDocument (ODF) spreadsheet file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.spreadsheet-template (×1): **to the Inbox** as OpenDocument Spreadsheet Template (heisenbug): A named OpenDocument (ODF) spreadsheet template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.text (×1): **to the Inbox** as OpenDocument Text (leak): A named OpenDocument (ODF) text file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.text-master (×1): **to the Inbox** as OpenDocument Text Master (heisenbug): A named OpenDocument (ODF) master document file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.text-master-template (×1): **to the Inbox** as OpenDocument Text Master Template (heisenbug): A named OpenDocument (ODF) master template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.text-template (×1): **to the Inbox** as OpenDocument Text Template (heisenbug): A named OpenDocument (ODF) text template file type, part of the ISO/IEC 26300 format family.
+- application/vnd.oasis.opendocument.text-web (×1): **to the Inbox** as OpenDocument Text Web (heisenbug): A named OpenDocument (ODF) HTML-style text file type, part of the ISO/IEC 26300 format family.
+- application/vnd.ocf+cbor (×1): **to the Inbox** as OCF CBOR (heisenbug): The Open Connectivity Foundation CBOR-encoded content format, a CBOR-based serialization (RFC 8949).
+- application/vnd.oci.image.manifest.v1+json (×1): not an answer: A container image manifest schema, a specific document type rather than a general serialization format.
+- application/vnd.oftn.l10n+json (×1): not an answer: A vendor-specific localization JSON document type, not a general serialization format.
+- application/vnd.oipf.contentaccessdownload+xml (×1): not an answer: A vendor-specific XML message type from the OIPF profile, not a general serialization format.
+- application/vnd.oipf.contentaccessstreaming+xml (×1): not an answer: A vendor-specific XML message type from the OIPF profile, not a general serialization format.
+- application/vnd.oipf.cspg-hexbinary (×1): not an answer: A vendor-specific hex-binary payload type from OIPF, not a general serialization format.
+- application/vnd.oipf.dae.svg+xml (×1): not an answer: A vendor-specific SVG-based document type from OIPF, not a general serialization format.
+- application/vnd.oipf.dae.xhtml+xml (×1): not an answer: A vendor-specific XHTML-based document type from OIPF, not a general serialization format.
+- application/vnd.oipf.mippvcontrolmessage+xml (×1): not an answer: A vendor-specific XML control message type from OIPF, not a general serialization format.
+- application/vnd.oipf.pae.gem (×1): not an answer: A vendor-specific application package type from OIPF, not a serialization format.
+- application/vnd.oipf.spdiscovery+xml (×1): not an answer: A vendor-specific XML service discovery document type from OIPF, not a general serialization format.
+- application/vnd.oipf.spdlist+xml (×1): not an answer: A vendor-specific XML service provider list type from OIPF, not a general serialization format.
+- application/vnd.oipf.ueprofile+xml (×1): not an answer: A vendor-specific XML user equipment profile type from OIPF, not a general serialization format.
+- application/vnd.oipf.userprofile+xml (×1): not an answer: A vendor-specific XML user profile type from OIPF, not a general serialization format.
+- application/vnd.olpc-sugar (×1): not an answer: A Sugar activity bundle package type, an archive rather than a serialization format.
+- application/vnd.oma-scws-config (×1): not an answer: A configuration document type for OMA SCWS, not a general serialization format.
+- application/vnd.oma-scws-http-request (×1): not an answer: A message type for OMA SCWS HTTP requests, not a general serialization format.
+- application/vnd.oma-scws-http-response (×1): not an answer: A message type for OMA SCWS HTTP responses, not a general serialization format.
+- application/vnd.oma.bcast.associated-procedure-parameter+xml (×1): not an answer: A vendor-specific XML broadcast signalling type from OMA, not a general serialization format.
+- application/vnd.oma.bcast.drm-trigger+xml (×1): not an answer: A vendor-specific XML DRM trigger type from OMA broadcast, not a general serialization format.
+- application/vnd.oma.bcast.imd+xml (×1): not an answer: A vendor-specific XML service metadata type from OMA broadcast, not a general serialization format.
+- application/vnd.oma.bcast.ltkm (×1): not an answer: A vendor-specific key-management message type from OMA broadcast, not a general serialization format.
+- application/vnd.oma.bcast.notification+xml (×1): not an answer: A vendor-specific XML notification type from OMA broadcast, not a general serialization format.
+- application/vnd.oma.bcast.provisioningtrigger (×1): not an answer: A vendor-specific provisioning message type from OMA broadcast, not a general serialization format.
+- application/vnd.oma.bcast.sgboot (×1): not an answer: A vendor-specific service guide bootstrap type from OMA broadcast, not a general serialization format.
+- application/vnd.oma.bcast.sgdd+xml (×1): not an answer: A vendor-specific XML service guide delivery descriptor from OMA broadcast, not a general serialization format.
+- application/vnd.oma.bcast.sgdu (×1): not an answer: An OMA broadcast service media type for a service guide document, not a general data serialization format.
+- application/vnd.oma.bcast.simple-symbol-container (×1): not an answer: An OMA broadcast content type for a symbol container, not a general data serialization format.
+- application/vnd.oma.bcast.smartcard-trigger+xml (×1): not an answer: An OMA broadcast XML payload schema for smartcard triggers, not a serialization format in its own right.
+- application/vnd.oma.bcast.sprov+xml (×1): not an answer: An OMA broadcast XML service provisioning schema, not a named serialization format.
+- application/vnd.oma.bcast.stkm (×1): not an answer: An OMA broadcast media type for service key messages, not a general data serialization format.
+- application/vnd.oma.cab-address-book+xml (×1): not an answer: An OMA Converged Address Book XML schema, not a serialization format itself.
+- application/vnd.oma.cab-feature-handler+xml (×1): not an answer: An OMA Converged Address Book XML schema for feature handlers, not a named serialization format.
+- application/vnd.oma.cab-pcc+xml (×1): not an answer: An OMA Converged Address Book XML schema for policy control, not a named serialization format.
+- application/vnd.oma.cab-subs-invite+xml (×1): not an answer: An OMA Converged Address Book XML schema for subscription invitations, not a serialization format.
+- application/vnd.oma.cab-user-prefs+xml (×1): not an answer: An OMA Converged Address Book XML schema for user preferences, not a named serialization format.
+- application/vnd.oma.dcdc (×1): not an answer: An OMA vendor media type for a device-related payload, not a general data serialization format.
+- application/vnd.oma.dd2+xml (×1): not an answer: An OMA XML device description document schema, not a named serialization format.
+- application/vnd.oma.drm.risd+xml (×1): not an answer: An OMA DRM XML rights-issuer schema, not a serialization format itself.
+- application/vnd.oma.group-usage-list+xml (×1): not an answer: An OMA XML group usage list schema, not a named serialization format.
+- application/vnd.oma.lwm2m+cbor (×1): **to the Inbox** as OMA LwM2M CBOR (race): The LwM2M media type for data encoded in CBOR, a named binary serialization format.
+- application/vnd.oma.lwm2m+json (×1): **to the Inbox** as OMA LwM2M JSON (race): The LwM2M media type for data encoded in JSON, a named text serialization format.
+- application/vnd.oma.lwm2m+tlv (×1): **to the Inbox** as OMA LwM2M TLV (race): The LwM2M media type for data encoded in TLV, a named binary encoding defined in the LwM2M spec.
+- application/vnd.oma.pal+xml (×1): not an answer: An OMA XML presence and availability schema, not a named serialization format.
+- application/vnd.oma.poc.detailed-progress-report+xml (×1): not an answer: An OMA PoC XML report schema, not a serialization format.
+- application/vnd.oma.poc.final-report+xml (×1): not an answer: An OMA PoC XML report schema, not a serialization format.
+- application/vnd.oma.poc.groups+xml (×1): not an answer: An OMA PoC XML group document schema, not a named serialization format.
+- application/vnd.oma.poc.invocation-descriptor+xml (×1): not an answer: An OMA PoC XML invocation descriptor schema, not a serialization format.
+- application/vnd.oma.poc.optimized-progress-report+xml (×1): not an answer: An OMA PoC XML report schema, not a serialization format.
+- application/vnd.oma.push (×1): not an answer: An OMA Push media type for push messages, a protocol content type rather than a serialization format.
+- application/vnd.oma.scidm.messages+xml (×1): not an answer: An OMA XML schema for SCIDM messages, not a named serialization format.
+- application/vnd.oma.xcap-directory+xml (×1): **to the Inbox** as OMA XCAP directory document (heisenbug): A registered XML document format from the OMA XCAP specification for directory data.
+- application/vnd.omads-email+xml (×1): **to the Inbox** as OMA DS email object (heisenbug): An XML email object format from the OMA Data Synchronization specification.
+- application/vnd.omads-file+xml (×1): **to the Inbox** as OMA DS file object (heisenbug): An XML file object format from the OMA Data Synchronization specification.
+- application/vnd.omads-folder+xml (×1): **to the Inbox** as OMA DS folder object (heisenbug): An XML folder object format from the OMA Data Synchronization specification.
+- application/vnd.omaloc-supl-init (×1): **to the Inbox** as OMA SUPL INIT (heisenbug): A binary ASN.1-encoded SUPL INIT message from the OMA SUPL location specification.
+- application/vnd.oms.cellular-cose-content+cbor (×1): **to the Inbox** (judge unsure) as application/vnd.oms.cellular-cose-content+cbor (heisenbug): I cannot identify this format; it may be a real CBOR/COSE content type but I cannot confirm it.
+- application/vnd.onepager (×1): **to the Inbox** (judge unsure) as application/vnd.onepager (heisenbug): I do not recognise this format name.
+- application/vnd.onepagertamp (×1): **to the Inbox** (judge unsure) as application/vnd.onepagertamp (heisenbug): I do not recognise this format name.
+- application/vnd.onepagertamx (×1): **to the Inbox** (judge unsure) as application/vnd.onepagertamx (heisenbug): I do not recognise this format name.
+- application/vnd.onepagertat (×1): **to the Inbox** (judge unsure) as application/vnd.onepagertat (heisenbug): I do not recognise this format name.
+- application/vnd.onepagertatp (×1): **to the Inbox** (judge unsure) as application/vnd.onepagertatp (heisenbug): I do not recognise this format name.
+- application/vnd.onepagertatx (×1): **to the Inbox** (judge unsure) as application/vnd.onepagertatx (heisenbug): I do not recognise this format name.
+- application/vnd.onvif.metadata (×1): **to the Inbox** as ONVIF metadata (heisenbug): An XML metadata format for ONVIF IP camera streams, part of the ONVIF standard.
+- application/vnd.ootmm.patch+zip (×1): **to the Inbox** (judge unsure) as application/vnd.ootmm.patch+zip (heisenbug): I cannot identify this format; it may be a patch archive from a community tool.
+- application/vnd.openblox.game+xml (×1): **to the Inbox** (judge unsure) as application/vnd.openblox.game+xml (heisenbug): I am unsure whether this OpenBlox game format is a documented real format.
+- application/vnd.openblox.game-binary (×1): **to the Inbox** (judge unsure) as application/vnd.openblox.game-binary (heisenbug): I am unsure whether this OpenBlox binary game format is a documented real format.
+- application/vnd.openeye.oeb (×1): **to the Inbox** (judge unsure) as application/vnd.openeye.oeb (heisenbug): I cannot confirm this OpenEye format from memory.
+- application/vnd.openprinttag (×1): the model's name 'OpenPrintTag' is **in the Inbox only: still rejected in play**: A CBOR-based NFC tag data format for 3D printer filament spools.
+- application/vnd.openstreetmap.data+xml (×1): **to the Inbox** as OpenStreetMap XML (leak): The XML data format used by OpenStreetMap for map data.
+- application/vnd.opentimestamps.ots (×1): **to the Inbox** as OpenTimestamps proof (race): The binary .ots proof file format used by the OpenTimestamps timestamping protocol.
+- application/vnd.openvpi.dspx+json (×1): **to the Inbox** as OpenVPI DSPX (heisenbug): The JSON-based DSPX singing voice project format from the OpenVPI DiffSinger project.
+- application/vnd.openxmlformats-officedocument.drawing+xml (×1): **to the Inbox** as DrawingML (heisenbug): The XML drawing format used in Office Open XML documents.
+- application/vnd.openxmlformats-officedocument.theme+xml (×1): **to the Inbox** as Office Open XML theme (heisenbug): The XML theme part format defined in the Office Open XML standard.
+- application/vnd.openxmlformats-officedocument.vmlDrawing (×1): **to the Inbox** as VML (heisenbug): Vector Markup Language, an XML drawing format used in Office Open XML documents.
+- application/vnd.openxmlformats-package.core-properties+xml (×1): **to the Inbox** as OPC core properties (heisenbug): The XML core properties part defined in the Open Packaging Conventions used by Office Open XML.
+- application/vnd.openxmlformats-package.relationships+xml (×1): **to the Inbox** as OPC Relationships Part (Office Open XML) (heisenbug): XML part of the Open Packaging Conventions used in OOXML files that encodes package relationships.
+- application/vnd.oracle.resource+json (×1): **to the Inbox** as Oracle Resource JSON (heisenbug): Vendor-specific JSON media type for Oracle resource representations.
+- application/vnd.orange.indata (×1): **to the Inbox** (judge unsure) as application/vnd.orange.indata (heisenbug): I do not recognise this vendor format.
+- application/vnd.osa.netdeploy (×1): **to the Inbox** (judge unsure) as application/vnd.osa.netdeploy (heisenbug): I do not recognise this vendor format.
+- application/vnd.osgeo.mapguide.package (×1): **to the Inbox** as MapGuide Package (heisenbug): OSGeo MapGuide package format, an archive bundling map resources.
+- application/vnd.osgi.bundle (×1): not an answer: OSGi bundles are deployment packages, not a data serialization format.
+- application/vnd.osgi.subsystem (×1): not an answer: OSGi subsystems are deployment archives, not a data serialization format.
+- application/vnd.otps.ct-kip+xml (×1): **to the Inbox** (judge unsure) as application/vnd.otps.ct-kip+xml (heisenbug): I believe this is an XML key-provisioning message type but cannot confirm it.
+- application/vnd.oxli.countgraph (×1): **to the Inbox** as khmer Countgraph (heisenbug): Binary count-graph data file format from the khmer bioinformatics toolkit.
+- application/vnd.pagerduty+json (×1): not an answer: A JSON API media type for PagerDuty responses, not a named serialization format.
+- application/vnd.paos.xml (×1): not an answer: PAOS is an XML-based SAML protocol binding, not a data serialization format.
+- application/vnd.pasti-stx-disk-image (×1): not an answer: An Atari ST disk image file type, not a data serialization format.
+- application/vnd.patentdive (×1): **to the Inbox** (judge unsure) as application/vnd.patentdive (heisenbug): I do not recognise this vendor format.
+- application/vnd.patientecommsdoc (×1): **to the Inbox** (judge unsure) as application/vnd.patientecommsdoc (heisenbug): I do not recognise this vendor format.
+- application/vnd.pawaafile (×1): **to the Inbox** (judge unsure) as application/vnd.pawaafile (heisenbug): I do not recognise this vendor format.
+- application/vnd.pebblestream.psosf+zip (×1): **to the Inbox** (judge unsure) as application/vnd.pebblestream.psosf+zip (heisenbug): I do not recognise this vendor format.
+- application/vnd.penguin-pn.theuip (×1): **to the Inbox** (judge unsure) as application/vnd.penguin-pn.theuip (heisenbug): I do not recognise this vendor format.
+- application/vnd.pg.format (×1): **to the Inbox** (judge unsure) as application/vnd.pg.format (heisenbug): I do not recognise this vendor format.
+- application/vnd.pg.osasli (×1): **to the Inbox** (judge unsure) as application/vnd.pg.osasli (heisenbug): I do not recognise this vendor format.
+- application/vnd.phbk+xml (×1): **to the Inbox** (judge unsure) as application/vnd.phbk+xml (heisenbug): I do not recognise this vendor format.
+- application/vnd.piaccess.application-licence (×1): **to the Inbox** (judge unsure) as application/vnd.piaccess.application-licence (heisenbug): I do not recognise this vendor format.
+- application/vnd.pmi.widget (×1): **to the Inbox** (judge unsure) as application/vnd.pmi.widget (heisenbug): I do not recognise this vendor format.
+- application/vnd.poc.group-advertisement+xml (×1): not an answer: An OMA PoC XML document type for group advertisements, not a named serialization format.
+- application/vnd.pocketlearn (×1): **to the Inbox** (judge unsure) as application/vnd.pocketlearn (heisenbug): I do not recognise this vendor format.
+- application/vnd.portableweb+zip (×1): **to the Inbox** (judge unsure) as application/vnd.portableweb+zip (heisenbug): I do not recognise this vendor format.
+- application/vnd.powerbuilder6 (×1): not an answer: Vendor MIME type for a PowerBuilder development tool, not a serialization format.
+- application/vnd.powerbuilder6-s (×1): not an answer: Vendor MIME type for a PowerBuilder development tool, not a serialization format.
+- application/vnd.powerbuilder7 (×1): not an answer: Vendor MIME type for a PowerBuilder development tool, not a serialization format.
+- application/vnd.powerbuilder7-s (×1): not an answer: Vendor MIME type for a PowerBuilder development tool, not a serialization format.
+- application/vnd.powerbuilder75 (×1): not an answer: Vendor MIME type for a PowerBuilder development tool, not a serialization format.
+- application/vnd.powerbuilder75-s (×1): not an answer: Vendor MIME type for a PowerBuilder development tool, not a serialization format.
+- application/vnd.pp.systemverify+xml (×1): not an answer: Vendor XML document type for a system verification report, not a named serialization format.
+- application/vnd.preminet (×1): **to the Inbox** (judge unsure) as application/vnd.preminet (heisenbug): Unrecognised vendor MIME type; cannot tell what it names.
+- application/vnd.previewsystems.box (×1): **to the Inbox** (judge unsure) as application/vnd.previewsystems.box (heisenbug): Unrecognised vendor MIME type, probably a print or document container; cannot confirm.
+- application/vnd.prismatic (×1): **to the Inbox** (judge unsure) as application/vnd.prismatic (heisenbug): Unrecognised vendor MIME type; cannot tell what it names.
+- application/vnd.prml+yaml (×1): **to the Inbox** (judge unsure) as application/vnd.prml+yaml (heisenbug): YAML-based vendor type with an unrecognised PRML name; cannot confirm it is a named format.
+- application/vnd.project-graph (×1): **to the Inbox** (judge unsure) as application/vnd.project-graph (heisenbug): Unrecognised vendor MIME type; cannot tell what it names.
+- application/vnd.proteus.magazine (×1): not an answer: Publishing or document format type, not a data serialization format.
+- application/vnd.pt.mundusmundi (×1): **to the Inbox** (judge unsure) as application/vnd.pt.mundusmundi (heisenbug): Unrecognised vendor MIME type; cannot tell what it names.
+- application/vnd.publishare-delta-tree (×1): **to the Inbox** (judge unsure) as application/vnd.publishare-delta-tree (heisenbug): Unrecognised proprietary delta-tree type; cannot confirm it is a named serialization format.
+- application/vnd.pvi.ptid1 (×1): **to the Inbox** (judge unsure) as application/vnd.pvi.ptid1 (heisenbug): Unrecognised vendor MIME type; cannot tell what it names.
+- application/vnd.pwg-multiplexed (×1): not an answer: Printer Working Group print data type, not a serialization format.
+- application/vnd.pwg-xhtml-print+xml (×1): not an answer: XHTML print profile for printing documents, not a serialization format.
+- application/vnd.pyon+json (×1): **to the Inbox** as Pyon (race): Python Object Notation, a Python-literal serialization format (used in ARTIQ).
+- application/vnd.qualcomm.brew-app-res (×1): not an answer: BREW application resource type, not a serialization format.
+- application/vnd.quantumsequrity.qnsqy (×1): **to the Inbox** (judge unsure) as application/vnd.quantumsequrity.qnsqy (heisenbug): Unrecognised vendor MIME type that may be fabricated; cannot confirm.
+- application/vnd.quarantainenet (×1): not an answer: Network access control product type, not a serialization format.
+- application/vnd.quobject-quoxdocument (×1): **to the Inbox** (judge unsure) as application/vnd.quobject-quoxdocument (heisenbug): Unrecognised vendor document type; cannot tell if it is a named serialization format.
+- application/vnd.radisys.moml+xml (×1): not an answer: Radisys XML markup for media object control, not a serialization format.
+- application/vnd.radisys.msml+xml (×1): not an answer: Media Server Markup Language, a control protocol markup, not a serialization format.
+- application/vnd.radisys.msml-audit+xml (×1): **to the Inbox** as Radisys MSML audit XML (heisenbug): Registered XML media type for Radisys MSML (Media Server Markup Language) audit documents.
+- application/vnd.radisys.msml-audit-conf+xml (×1): **to the Inbox** as Radisys MSML audit-conf XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-audit-conn+xml (×1): **to the Inbox** as Radisys MSML audit-conn XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-audit-dialog+xml (×1): **to the Inbox** as Radisys MSML audit-dialog XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-audit-stream+xml (×1): **to the Inbox** as Radisys MSML audit-stream XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-conf+xml (×1): **to the Inbox** as Radisys MSML conf XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-dialog+xml (×1): **to the Inbox** as Radisys MSML dialog XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-dialog-base+xml (×1): **to the Inbox** as Radisys MSML dialog-base XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-dialog-fax-detect+xml (×1): **to the Inbox** as Radisys MSML dialog-fax-detect XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-dialog-fax-sendrecv+xml (×1): **to the Inbox** as Radisys MSML dialog-fax-sendrecv XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-dialog-group+xml (×1): **to the Inbox** as Radisys MSML dialog-group XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-dialog-speech+xml (×1): **to the Inbox** as Radisys MSML dialog-speech XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.radisys.msml-dialog-transform+xml (×1): **to the Inbox** as Radisys MSML dialog-transform XML (heisenbug): Registered XML media type from the Radisys MSML vocabulary.
+- application/vnd.rainstor.data (×1): **to the Inbox** (judge unsure) as application/vnd.rainstor.data (heisenbug): Likely a RainStor proprietary data media type, but I cannot confirm it is a named serialization format.
+- application/vnd.realvnc.bed (×1): **to the Inbox** (judge unsure) as application/vnd.realvnc.bed (heisenbug): Appears to be a RealVNC vendor type, but I cannot confirm what it encodes.
+- application/vnd.recordare.musicxml (×1): the model's name 'MusicXML' is **in the Inbox only: still rejected in play**: MusicXML is a named XML format for encoding music notation for storage and exchange.
+- application/vnd.recordare.musicxml+xml (×1): the model's name 'MusicXML' is **in the Inbox only: still rejected in play**: The XML media type for MusicXML, a named XML-based music notation format.
+- application/vnd.resilient.logic (×1): **to the Inbox** (judge unsure) as application/vnd.resilient.logic (heisenbug): Unrecognised vendor type; I cannot tell whether it names a data format.
+- application/vnd.restful+json (×1): not an answer: Not a named format; it is a made-up vendor tag on generic JSON, not a distinct format.
+- application/vnd.rig.cryptonote (×1): **to the Inbox** (judge unsure) as application/vnd.rig.cryptonote (heisenbug): CryptoNote is a real protocol, but I cannot confirm this vendor type names a serialization format.
+- application/vnd.route66.link66+xml (×1): **to the Inbox** (judge unsure) as application/vnd.route66.link66+xml (heisenbug): Possibly a Route66 Link66 XML format, but I cannot verify it.
+- application/vnd.ruckus.download (×1): **to the Inbox** (judge unsure) as application/vnd.ruckus.download (heisenbug): Likely a Ruckus vendor download type, not a known data serialization format.
+- application/vnd.sailingtracker.track (×1): **to the Inbox** (judge unsure) as application/vnd.sailingtracker.track (heisenbug): Possibly a SailingTracker track file type; I cannot verify it as a named serialization format.
+- application/vnd.salvanote.sal (×1): **to the Inbox** (judge unsure) as application/vnd.salvanote.sal (heisenbug): Unrecognised vendor type; I cannot tell whether it is a named format.
+- application/vnd.sbm.mid2 (×1): **to the Inbox** (judge unsure) as application/vnd.sbm.mid2 (heisenbug): Unrecognised vendor type; I cannot tell whether it names a serialization format.
+- application/vnd.sealed.3df (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.csf (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.doc (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.eml (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.mht (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.net (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.ppt (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.tiff (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealed.xls (×1): not an answer: Sealed Media document-protection wrapper, not a data serialization format.
+- application/vnd.sealedmedia.softseal.html (×1): not an answer: Softseal document-protection wrapper for HTML, not a data serialization format.
+- application/vnd.sealedmedia.softseal.pdf (×1): not an answer: Softseal document-protection wrapper for PDF, not a data serialization format.
+- application/vnd.seis+json (×1): **to the Inbox** (judge unsure) as SEIS JSON (race): A JSON-based vendor type for SEIS, but I cannot confirm it is a named serialization format.
+- application/vnd.shade-save-file (×1): **to the Inbox** (judge unsure) as Shade save file (heisenbug): Appears to be a proprietary application save file; I cannot confirm it is a serialization format.
+- application/vnd.shana.informed.formdata (×1): **to the Inbox** (judge unsure) as Shana Informed formdata (race): A proprietary Shana Informed form-data format, probably XML-based, but its status as a serialization format is unclear.
+- application/vnd.shana.informed.formtemplate (×1): **to the Inbox** (judge unsure) as Shana Informed formtemplate (race): A proprietary Shana Informed form-template format, likely a document format rather than a serialization format.
+- application/vnd.shana.informed.interchange (×1): **to the Inbox** (judge unsure) as Shana Informed interchange (race): A proprietary Shana Informed interchange format that may encode structured data for transport; unclear.
+- application/vnd.shana.informed.package (×1): **to the Inbox** (judge unsure) as Shana Informed package (race): A proprietary Shana Informed package format; unclear whether it counts as a serialization format.
+- application/vnd.shootproof+json (×1): not an answer: ShootProof photo-service API media type, not a named serialization format.
+- application/vnd.shopkick+json (×1): not an answer: Shopkick app API media type, not a named serialization format.
+- application/vnd.sigrok.session (×1): **to the Inbox** (judge unsure) as sigrok session (heisenbug): A sigrok logic-analyzer capture container; it stores data but I am unsure it counts as a serialization format.
+- application/vnd.siren+json (×1): the model's name 'Siren' is **in the Inbox only: still rejected in play**: Siren is a named JSON-based hypermedia serialization format.
+- application/vnd.sirtx.vmv0 (×1): **to the Inbox** (judge unsure) as SIRTX vmv0 (heisenbug): A SIRTX vendor type I do not recognise, so I cannot judge it.
+- application/vnd.sketchometry (×1): not an answer: Sketchometry geometry-app file type, not a data serialization format.
+- application/vnd.smart.notebook (×1): not an answer: SMART Notebook interactive-whiteboard document format, not a data serialization format.
+- application/vnd.smart.teacher (×1): not an answer: SMART Teacher document format, not a data serialization format.
+- application/vnd.smintio.portals.archive (×1): **to the Inbox** (judge unsure) as application/vnd.smintio.portals.archive (heisenbug): Unrecognised vendor MIME type; I cannot verify it names a data serialization format.
+- application/vnd.snesdev-page-table (×1): **to the Inbox** (judge unsure) as application/vnd.snesdev-page-table (heisenbug): Unrecognised vendor MIME type for SNES development data; unclear whether it is a serialization format.
+- application/vnd.softpres-ipf-disk-image (×1): not an answer: Disk image container for preserved floppy flux data, not a general data serialization format.
+- application/vnd.software602.filler.form+xml (×1): **to the Inbox** (judge unsure) as application/vnd.software602.filler.form+xml (race): Vendor XML form format from Software602 that I cannot verify from memory.
+- application/vnd.software602.filler.form-xml-zip (×1): **to the Inbox** (judge unsure) as application/vnd.software602.filler.form-xml-zip (heisenbug): Zipped variant of a vendor XML form format; I cannot verify it from memory.
+- application/vnd.solent.sdkm+xml (×1): **to the Inbox** (judge unsure) as application/vnd.solent.sdkm+xml (heisenbug): Unrecognised vendor XML MIME type; cannot verify it.
+- application/vnd.spotfire.dxp (×1): **to the Inbox** (judge unsure) as application/vnd.spotfire.dxp (heisenbug): Spotfire package format I believe exists, but I cannot confirm it is a serialization format.
+- application/vnd.spotfire.sfs (×1): **to the Inbox** (judge unsure) as application/vnd.spotfire.sfs (heisenbug): Spotfire data file format I cannot confirm from memory.
+- application/vnd.stepmania.package (×1): not an answer: Packaged archive of StepMania content, not a data serialization format.
+- application/vnd.stepmania.stepchart (×1): **to the Inbox** as StepMania stepchart (leak): StepMania .sm stepchart files store structured chart data as text.
+- application/vnd.street-stream (×1): **to the Inbox** (judge unsure) as application/vnd.street-stream (heisenbug): Unrecognised MIME type; cannot verify it.
+- application/vnd.sun.wadl+xml (×1): **to the Inbox** as WADL (race): Web Application Description Language, a named XML document format.
+- application/vnd.supercard-pro-disk-image (×1): not an answer: SuperCard Pro flux disk image, a preservation container rather than a general data serialization format.
+- application/vnd.superfile.super (×1): **to the Inbox** (judge unsure) as application/vnd.superfile.super (heisenbug): Unrecognised MIME type; cannot verify it.
+- application/vnd.sus-calendar (×1): **to the Inbox** (judge unsure) as application/vnd.sus-calendar (heisenbug): Unrecognised calendar MIME type; cannot verify it.
+- application/vnd.svr.receipt+json (×1): **to the Inbox** (judge unsure) as application/vnd.svr.receipt+json (heisenbug): Vendor JSON receipt type I cannot verify as a named format.
+- application/vnd.swiftview-ics (×1): **to the Inbox** (judge unsure) as application/vnd.swiftview-ics (heisenbug): Vendor variant of iCalendar; cannot verify it as a named format.
+- application/vnd.sybyl.mol2 (×1): **to the Inbox** as Tripos Mol2 (race): Tripos Mol2 is a named text format for molecular structure data.
+- application/vnd.sycle+xml (×1): **to the Inbox** (judge unsure) as application/vnd.sycle+xml (heisenbug): Unrecognised vendor XML MIME type; cannot verify it.
+- application/vnd.syft+json (×1): **to the Inbox** as Syft JSON (race): Syft's JSON output for software bill of materials is a named JSON format.
+- application/vnd.syncml+xml (×1): the model's name 'SyncML' is **in the Inbox only: still rejected in play**: SyncML is a named XML-based data synchronization format.
+- application/vnd.syncml.dm+wbxml (×1): **to the Inbox** as SyncML DM WBXML (heisenbug): Binary WBXML encoding of SyncML device management data.
+- application/vnd.syncml.dm+xml (×1): **to the Inbox** as SyncML DM XML (race): XML encoding of SyncML device management data.
+- application/vnd.syncml.dm.notification (×1): **to the Inbox** (judge unsure) as application/vnd.syncml.dm.notification (heisenbug): A SyncML device management message type rather than a clearly named format; uncertain.
+- application/vnd.syncml.dmddf+wbxml (×1): **to the Inbox** (judge unsure) as application/vnd.syncml.dmddf+wbxml (heisenbug): DMDDF device description in WBXML; uncertain whether it counts as a named format here.
+- application/vnd.syncml.dmddf+xml (×1): **to the Inbox** as SyncML DM DDF (XML) (heisenbug): OMA DM Device Description Framework, an XML-encoded structured data format.
+- application/vnd.syncml.dmtnds+wbxml (×1): **to the Inbox** as SyncML DM TNDS (WBXML) (heisenbug): OMA DM Tree Node Data Structure encoded in WBXML, a binary XML format.
+- application/vnd.syncml.dmtnds+xml (×1): **to the Inbox** as SyncML DM TNDS (XML) (heisenbug): OMA DM Tree Node Data Structure encoded as XML.
+- application/vnd.syncml.ds.notification (×1): not an answer: A SyncML protocol notification message type, not a named data serialization format.
+- application/vnd.tablafocus.notation (×1): **to the Inbox** (judge unsure) as application/vnd.tablafocus.notation (heisenbug): Unrecognised vendor MIME type; cannot verify it names a serialization format.
+- application/vnd.tableschema+json (×1): **to the Inbox** as Table Schema (JSON) (heisenbug): Frictionless Data Table Schema, a JSON-based format for describing tabular data.
+- application/vnd.tao.intent-module-archive (×1): **to the Inbox** (judge unsure) as application/vnd.tao.intent-module-archive (heisenbug): Unrecognised vendor MIME type; cannot tell whether it names a serialization format.
+- application/vnd.tcpdump.pcap (×1): the model's name 'pcap' is **in the Inbox only: still rejected in play**: The packet capture file format used by tcpdump and libpcap, a binary structured data format.
+- application/vnd.think-cell.ppttc+json (×1): **to the Inbox** (judge unsure) as application/vnd.think-cell.ppttc+json (heisenbug): Unrecognised think-cell MIME type; cannot verify it names a serialization format.
+- application/vnd.tmd.mediaflex.api+xml (×1): **to the Inbox** (judge unsure) as application/vnd.tmd.mediaflex.api+xml (heisenbug): Unrecognised vendor MIME type; cannot tell whether it names a serialization format.
+- application/vnd.tmobile-livetv (×1): not an answer: A T-Mobile TV service identifier, not a data serialization format.
+- application/vnd.tri.onesource (×1): **to the Inbox** (judge unsure) as application/vnd.tri.onesource (heisenbug): Unrecognised vendor MIME type; cannot tell whether it names a serialization format.
+- application/vnd.trid.tpt (×1): **to the Inbox** (judge unsure) as application/vnd.trid.tpt (heisenbug): Unrecognised vendor MIME type; cannot tell whether it names a serialization format.
+- application/vnd.triscape.mxs (×1): **to the Inbox** (judge unsure) as application/vnd.triscape.mxs (heisenbug): Unrecognised vendor MIME type; cannot tell whether it names a serialization format.
+- application/vnd.ubisoft.webplayer (×1): not an answer: A Ubisoft browser plugin identifier, not a data serialization format.
+- application/vnd.uic.dosipas.v1 (×1): **to the Inbox** as UIC DOSIPAS v1 (heisenbug): UIC DOSIPAS rail ticketing data standard, a structured binary encoding.
+- application/vnd.uic.dosipas.v2 (×1): **to the Inbox** as UIC DOSIPAS v2 (heisenbug): UIC DOSIPAS rail ticketing data standard, version 2.
+- application/vnd.uic.osdm+json (×1): **to the Inbox** as UIC OSDM (JSON) (heisenbug): UIC Open Sales and Distribution Model, a JSON-based rail data format.
+- application/vnd.uic.tlb-fcb (×1): **to the Inbox** (judge unsure) as application/vnd.uic.tlb-fcb (heisenbug): Unrecognised UIC MIME type; cannot verify it names a serialization format.
+- application/vnd.uiq.theme (×1): not an answer: A Symbian UIQ theme file type, not a data serialization format.
+- application/vnd.uoml+xml (×1): **to the Inbox** (judge unsure) as application/vnd.uoml+xml (heisenbug): Unrecognised XML MIME type; cannot tell whether it names a named serialization format.
+- application/vnd.uplanet.alert (×1): not an answer: An Openwave UP.Link alert message type, not a data serialization format.
+- application/vnd.uplanet.alert-wbxml (×1): not an answer: A WBXML-encoded Openwave alert message type, not a named serialization format.
+- application/vnd.uplanet.bearer-choice (×1): not an answer: An Openwave WAP bearer-selection message type, not a data serialization format.
+- application/vnd.uplanet.bearer-choice-wbxml (×1): not an answer: A WBXML-encoded Openwave bearer-selection message type, not a named serialization format.
+- application/vnd.uplanet.cacheop (×1): not an answer: A UP.Link vendor media type for an application payload, not a named serialization format.
+- application/vnd.uplanet.cacheop-wbxml (×1): not an answer: Names a UP.Link document type carried in WBXML, not the WBXML format itself.
+- application/vnd.uplanet.channel (×1): not an answer: A UP.Link vendor media type for a content kind, not a serialization format.
+- application/vnd.uplanet.channel-wbxml (×1): not an answer: Names a UP.Link channel document type in WBXML, not the WBXML format itself.
+- application/vnd.uplanet.list (×1): not an answer: A UP.Link vendor media type for a list document, not a serialization format.
+- application/vnd.uplanet.list-wbxml (×1): not an answer: Names a UP.Link list document type in WBXML, not the WBXML format itself.
+- application/vnd.uplanet.listcmd (×1): not an answer: A UP.Link vendor media type for list commands, not a serialization format.
+- application/vnd.uplanet.listcmd-wbxml (×1): not an answer: Names a UP.Link list-command document type in WBXML, not the WBXML format itself.
+- application/vnd.uplanet.signal (×1): not an answer: A UP.Link vendor media type for a signal payload, not a serialization format.
+- application/vnd.valve.source.material (×1): not an answer: A Valve Source engine material asset type, not a named general-purpose serialization format.
+- application/vnd.vd-study (×1): **to the Inbox** (judge unsure) as application/vnd.vd-study (heisenbug): I do not recognise this vendor type as a serialization format.
+- application/vnd.vectorworks (×1): not an answer: A media type for Vectorworks CAD documents, not a serialization format.
+- application/vnd.vel+json (×1): **to the Inbox** (judge unsure) as application/vnd.vel+json (heisenbug): I do not recognise this vendor JSON-based type well enough to judge it.
+- application/vnd.veraison.nvidia-gpu-evidence+json (×1): not an answer: A Veraison attestation-evidence document type in JSON, not a named serialization format.
+- application/vnd.veraison.tsm-report+cbor (×1): not an answer: A Veraison TSM report document type encoded in CBOR, not a named serialization format.
+- application/vnd.veraison.tsm-report+json (×1): not an answer: A Veraison TSM report document type encoded in JSON, not a named serialization format.
+- application/vnd.verifier-attestation+jwt (×1): not an answer: A verifier attestation token type carried as JWT, not a serialization format itself.
+- application/vnd.verimatrix.vcas (×1): not an answer: A media type for Verimatrix's VCAS conditional-access product, not a serialization format.
+- application/vnd.veritone.aion+json (×1): **to the Inbox** (judge unsure) as application/vnd.veritone.aion+json (heisenbug): I do not recognise this Veritone JSON type well enough to judge it.
+- application/vnd.vertifile.pvf (×1): **to the Inbox** (judge unsure) as application/vnd.vertifile.pvf (heisenbug): I do not recognise this Vertifile type well enough to judge it.
+- application/vnd.veryant.thin (×1): **to the Inbox** (judge unsure) as application/vnd.veryant.thin (heisenbug): I do not recognise this Veryant type well enough to judge it.
+- application/vnd.ves.encrypted (×1): **to the Inbox** (judge unsure) as application/vnd.ves.encrypted (heisenbug): I do not recognise this vendor encrypted type well enough to judge it.
+- application/vnd.vidsoft.vidconference (×1): not an answer: A media type for a videoconferencing application, not a serialization format.
+- application/vnd.vimina.vma (×1): **to the Inbox** (judge unsure) as application/vnd.vimina.vma (heisenbug): I do not recognise this vendor type well enough to judge it.
+- application/vnd.visionary (×1): **to the Inbox** (judge unsure) as application/vnd.visionary (heisenbug): I do not recognise this vendor type well enough to judge it.
+- application/vnd.vividence.scriptfile (×1): not an answer: A vendor script-file MIME type, not a data serialization format.
+- application/vnd.vocalshaper.vsp4 (×1): **to the Inbox** (judge unsure) as application/vnd.vocalshaper.vsp4 (race): VocalShaper's VSP4 project file may be a structured storage format, but I can't verify its encoding.
+- application/vnd.wantverse (×1): **to the Inbox** (judge unsure) as application/vnd.wantverse (heisenbug): I do not recognise this vendor type.
+- application/vnd.wap.wbxml (×1): the model's name 'WBXML' is already in the bank: WAP Binary XML, a binary encoding of XML documents defined by the WAP Forum.
+- application/vnd.wap.wmlc (×1): the model's name 'WMLC' is **in the Inbox only: still rejected in play**: Compiled binary form of WML, encoded as WBXML.
+- application/vnd.wap.wmlscriptc (×1): not an answer: Compiled WMLScript bytecode, a program format rather than structured data serialization.
+- application/vnd.wasmflow.wafl (×1): **to the Inbox** (judge unsure) as application/vnd.wasmflow.wafl (heisenbug): I do not recognise this vendor type.
+- application/vnd.webturbo (×1): **to the Inbox** (judge unsure) as application/vnd.webturbo (heisenbug): I do not recognise this vendor type.
+- application/vnd.windows.devicepairing (×1): not an answer: A Windows device-pairing type, not a serialization format.
+- application/vnd.wiredwebservices.wws (×1): **to the Inbox** (judge unsure) as application/vnd.wiredwebservices.wws (heisenbug): I do not recognise this vendor type.
+- application/vnd.wmf.bootstrap (×1): not an answer: A Windows Media bootstrap or streaming type, not a data serialization format.
+- application/vnd.wolfram.mathematica (×1): **to the Inbox** (judge unsure) as application/vnd.wolfram.mathematica (race): Mathematica notebook format, which is text-based but mainly a document format; borderline.
+- application/vnd.wolfram.mathematica.package (×1): not an answer: Mathematica package source files, not a serialization format.
+- application/vnd.wolfram.player (×1): not an answer: Wolfram CDF player type, not a serialization format.
+- application/vnd.wordlift (×1): not an answer: A vendor type for a semantic web company, not a serialization format.
+- application/vnd.wordperfect (×1): not an answer: WordPerfect is a word-processor document format, not a data serialization format.
+- application/vnd.wrq-hp3000-labelled (×1): **to the Inbox** (judge unsure) as application/vnd.wrq-hp3000-labelled (heisenbug): A labelled HP 3000 data tape format; may qualify as storage but I can't verify.
+- application/vnd.wv.csp+wbxml (×1): **to the Inbox** (judge unsure) as application/vnd.wv.csp+wbxml (heisenbug): Wireless Village CSP protocol payload encoded in WBXML; borderline as a format.
+- application/vnd.wv.csp+xml (×1): **to the Inbox** (judge unsure) as application/vnd.wv.csp+xml (heisenbug): Wireless Village CSP protocol payload in XML; borderline as a format.
+- application/vnd.wv.ssp+xml (×1): **to the Inbox** (judge unsure) as application/vnd.wv.ssp+xml (heisenbug): Wireless Village shared-service XML type; I can't verify it.
+- application/vnd.xacml+json (×1): **to the Inbox** as XACML JSON profile (heisenbug): The JSON serialization profile of the XACML access-control policy language.
+- application/vnd.xarin.cpj (×1): **to the Inbox** (judge unsure) as application/vnd.xarin.cpj (heisenbug): I do not recognise this vendor type.
+- application/vnd.xecrets-encrypted (×1): not an answer: An encrypted container type, not a serialization format.
+- application/vnd.xfdl.webform (×1): **to the Inbox** (judge unsure) as application/vnd.xfdl.webform (heisenbug): XFDL is an XML-based forms language; borderline as a serialization format.
+- application/vnd.xmpie.cpkg (×1): not an answer: A variable-data printing package type, not a serialization format.
+- application/vnd.xmpie.dpkg (×1): not an answer: Vendor MIME type for an XMPie variable-data print package, not a data serialization format.
+- application/vnd.xmpie.plan (×1): not an answer: Vendor MIME type for an XMPie print plan document, not a data serialization format.
+- application/vnd.xmpie.ppkg (×1): not an answer: Vendor MIME type for an XMPie print package, not a data serialization format.
+- application/vnd.xmpie.xlim (×1): not an answer: Vendor MIME type for an XMPie document type, not a data serialization format.
+- application/vnd.yamaha.hv-dic (×1): not an answer: Yamaha vendor type for a voice dictionary file, not a general serialization format.
+- application/vnd.yamaha.hv-script (×1): not an answer: Yamaha vendor type for a voice script file, not a data serialization format.
+- application/vnd.yamaha.hv-voice (×1): not an answer: Yamaha vendor type for voice data, a sound-data file type rather than a serialization format.
+- application/vnd.yamaha.openscoreformat (×1): not an answer: Yamaha's Open Score Format is a music notation format, not a data serialization format.
+- application/vnd.yamaha.openscoreformat.osfpvg+xml (×1): not an answer: Vendor XML type for Open Score Format graphics, a notation rendering type, not a serialization format.
+- application/vnd.yamaha.remote-setup (×1): not an answer: Yamaha vendor type for device remote-setup data, not a named serialization format.
+- application/vnd.yamaha.smaf-audio (×1): not an answer: Yamaha SMAF audio type, a sound/media file format rather than a data serialization format.
+- application/vnd.yamaha.smaf-phrase (×1): not an answer: Yamaha SMAF phrase type, a sound/media file format rather than a data serialization format.
+- application/vnd.yamaha.through-ngn (×1): not an answer: Yamaha vendor type for a networking service, not a data serialization format.
+- application/vnd.yamaha.tunnel-udpencap (×1): not an answer: Yamaha vendor type for UDP tunnel encapsulation, a networking protocol type, not a serialization format.
+- application/vnd.yellowriver-custom-menu (×1): not an answer: Vendor type for a custom menu definition, not a named data serialization format.
+- application/vnd.youtube.yt (×1): not an answer: Vendor MIME type for a YouTube-specific file, not a data serialization format.
+- application/vnd.zoho-document.writer (×1): not an answer: Zoho Writer document type, an office document format rather than a data serialization format.
+- application/vnd.zoho-presentation.show (×1): not an answer: Zoho Show presentation type, an office document format rather than a data serialization format.
+- application/vnd.zoho.spreadsheetml.sheet (×1): not an answer: Zoho spreadsheet type, an office document format rather than a data serialization format.
+- application/vnd.zzazz.deck+xml (×1): not an answer: Vendor XML type for a Zzazz deck presentation, not a data serialization format.
+- application/voicexml+xml (×1): not an answer: VoiceXML is a markup language for voice dialogue applications, not a data serialization format.
+- application/voucher-cms+json (×1): **to the Inbox** as voucher-cms+json (heisenbug): A named JSON-encoded voucher format wrapped in CMS signing (RFC 8366) for transport.
+- application/voucher-jws+json (×1): **to the Inbox** as voucher-jws+json (heisenbug): A named JSON-encoded voucher format wrapped in JWS signing (RFC 8366 family) for transport.
+- application/watcherinfo+xml (×1): **to the Inbox** as watcherinfo+xml (heisenbug): A named XML format for presence watcher data defined in RFC 3858.
+- application/webpush-options+json (×1): not an answer: A Web Push options media type for request parameters, not a general named serialization format.
+- application/whoispp-query (×1): not an answer: A Whois++ query message type, which is a protocol message rather than a data serialization format.
+- application/whoispp-response (×1): not an answer: A Whois++ response message type, which is a protocol message rather than a data serialization format.
+- application/wordperfect5.1 (×1): not an answer: The WordPerfect 5.1 document file format, a word-processor document rather than a general serialization format.
+- application/wspolicy+xml (×1): **to the Inbox** as WS-Policy (race): W3C WS-Policy, an XML-based format for encoding policy documents as text.
+- application/x-pki-message (×1): **to the Inbox** (judge unsure) as application/x-pki-message (heisenbug): An obscure PKI message MIME type I cannot reliably identify as a named serialization format.
+- application/x-www-form-urlencoded (×1): **to the Inbox** as application/x-www-form-urlencoded (leak): The URL-encoded form format, a standard text encoding of key-value data for HTTP transport.
+- application/x-x509-ca-cert (×1): not an answer: A certificate payload content type, not a named encoding format in its own right.
+- application/x-x509-ca-ra-cert (×1): not an answer: A certificate chain payload content type, not a named encoding format in its own right.
+- application/x-x509-next-ca-cert (×1): not an answer: A certificate payload content type, not a named encoding format in its own right.
+- application/xcap-att+xml (×1): **to the Inbox** as application/xcap-att+xml (heisenbug): An XML document type from the XCAP family of standards, encoding structured data as text.
+- application/xcap-caps+xml (×1): **to the Inbox** as application/xcap-caps+xml (heisenbug): An XML document type from the XCAP family of standards, encoding structured data as text.
+- application/xcap-diff+xml (×1): **to the Inbox** as application/xcap-diff+xml (heisenbug): An XML diff document type from the XCAP family of standards, encoding structured data as text.
+- application/xcap-error+xml (×1): **to the Inbox** as application/xcap-error+xml (heisenbug): An XML error document type from the XCAP family of standards, encoding structured data as text.
+- application/xcon-conference-info+xml (×1): **to the Inbox** as application/xcon-conference-info+xml (heisenbug): The XML conference-info document format defined in RFC 4575.
+- application/xcon-conference-info-diff+xml (×1): **to the Inbox** as application/xcon-conference-info-diff+xml (heisenbug): The XML diff format for conference-info documents defined in RFC 5239.
+- application/xml-external-parsed-entity (×1): **to the Inbox** as application/xml-external-parsed-entity (heisenbug): An XML external parsed entity content type, a named XML-based text encoding of structured data.
+- application/xml-patch+xml (×1): **to the Inbox** as application/xml-patch+xml (heisenbug): The XML patch framework document format defined in RFC 5261.
+- application/yang-data+cbor (×1): **to the Inbox** as application/yang-data+cbor (heisenbug): The CBOR encoding of YANG-modelled data defined for RESTCONF in RFC 8040.
+- application/yang-data+json (×1): **to the Inbox** as application/yang-data+json (heisenbug): The JSON encoding of YANG-modelled data defined for RESTCONF in RFC 8040.
+- application/yang-data+xml (×1): **to the Inbox** as application/yang-data+xml (heisenbug): The XML encoding of YANG-modelled data defined for RESTCONF in RFC 8040.
+- application/yang-patch+json (×1): **to the Inbox** as application/yang-patch+json (heisenbug): The JSON encoding of YANG patch documents defined in RFC 8072.
+- application/yang-patch+xml (×1): **to the Inbox** as application/yang-patch+xml (heisenbug): The XML encoding of YANG patch documents defined in RFC 8072.
+- application/yang-sid+json (×1): **to the Inbox** as application/yang-sid+json (heisenbug): The JSON encoding of YANG schema item identifier mappings defined in RFC 9595.
+- armands.strazds&medienhaus-bremen.de (×1): not an answer: A mangled email address, not a data serialization format.
+- arnegerdes&uniqueobject.com (×1): not an answer: A mangled email address, not a data serialization format.
+- assoc&intercon.roc.servtech.com (×1): not an answer: This is a hostname, not a data serialization format.
+- atsc-dynamic-event-message (×1): **to the Inbox** (judge unsure) as atsc-dynamic-event-message (heisenbug): I can't confirm this as a named serialization format; it may be an ATSC broadcast message type.
+- audio/1d-interleaved-parityfec (×1): not an answer: This is an RTP audio payload MIME type for forward error correction, not a serialization format.
+- audio/AMR (×1): not an answer: This is an audio codec MIME type, not a data serialization format.
+- audio/AMR-WB (×1): not an answer: This is an audio codec MIME type, not a data serialization format.
+- audio/ATRAC-ADVANCED-LOSSLESS (×1): not an answer: This is an audio codec MIME type, not a data serialization format.
+- audio/ATRAC-X (×1): not an answer: This is an audio codec MIME type, not a data serialization format.
+- audio/ATRAC3 (×1): not an answer: This is an audio codec MIME type, not a data serialization format.
+- audio/BV16 (×1): not an answer: This is a voice codec MIME type, not a data serialization format.
+- audio/BV32 (×1): not an answer: This is a voice codec MIME type, not a data serialization format.
+- audio/CN (×1): not an answer: This is the comfort noise MIME type, not a data serialization format.
+- audio/DAT12 (×1): not an answer: This is an audio codec MIME type, not a data serialization format.
+- audio/DV (×1): not an answer: This is a DV audio MIME type, not a data serialization format.
+- audio/DVI4 (×1): not an answer: This is an ADPCM audio codec MIME type, not a data serialization format.
+- audio/EVRC (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRC-QCP (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRC0 (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRC1 (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCB (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCB0 (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCB1 (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCNW (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCNW0 (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCNW1 (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCWB (×1): not an answer: This is a speech codec MIME type, not a data serialization format.
+- audio/EVRCWB0 (×1): not an answer: An audio codec MIME type (EVRC-WB), not a data serialization format.
+- audio/EVRCWB1 (×1): not an answer: An audio codec MIME type (EVRC-WB variant), not a data serialization format.
+- audio/EVS (×1): not an answer: An audio codec (Enhanced Voice Services), not a data serialization format.
+- audio/G711-0 (×1): not an answer: An audio codec MIME type (G.711.0 lossless compression), not a data serialization format.
+- audio/G719 (×1): not an answer: An audio codec (ITU-T G.719), not a data serialization format.
+- audio/G722 (×1): not an answer: An audio codec (ITU-T G.722), not a data serialization format.
+- audio/G7221 (×1): not an answer: An audio codec (ITU-T G.722.1), not a data serialization format.
+- audio/G723 (×1): not an answer: An audio codec (ITU-T G.723.1), not a data serialization format.
+- audio/G726-16 (×1): not an answer: An ADPCM audio codec (G.726 at 16 kbps), not a data serialization format.
+- audio/G726-24 (×1): not an answer: An ADPCM audio codec (G.726 at 24 kbps), not a data serialization format.
+- audio/G726-32 (×1): not an answer: An ADPCM audio codec (G.726 at 32 kbps), not a data serialization format.
+- audio/G726-40 (×1): not an answer: An ADPCM audio codec (G.726 at 40 kbps), not a data serialization format.
+- audio/G728 (×1): not an answer: An audio codec (ITU-T G.728), not a data serialization format.
+- audio/G729 (×1): not an answer: An audio codec (ITU-T G.729), not a data serialization format.
+- audio/G7291 (×1): not an answer: An audio codec (ITU-T G.729.1), not a data serialization format.
+- audio/G729D (×1): not an answer: An audio codec (G.729 Annex D variant), not a data serialization format.
+- audio/G729E (×1): not an answer: An audio codec (G.729 Annex E variant), not a data serialization format.
+- audio/GSM (×1): not an answer: A telephony audio codec, not a data serialization format.
+- audio/GSM-EFR (×1): not an answer: A telephony audio codec (Enhanced Full Rate), not a data serialization format.
+- audio/GSM-HR-08 (×1): not an answer: A telephony audio codec (GSM Half Rate), not a data serialization format.
+- audio/L16 (×1): not an answer: A raw 16-bit linear PCM audio sample format, not a data serialization format.
+- audio/L20 (×1): not an answer: A raw 20-bit linear PCM audio sample format, not a data serialization format.
+- audio/L24 (×1): not an answer: A raw 24-bit linear PCM audio sample format, not a data serialization format.
+- audio/L8 (×1): not an answer: A raw 8-bit linear PCM audio sample format, not a data serialization format.
+- audio/LPC (×1): not an answer: A linear predictive coding speech codec, not a data serialization format.
+- audio/MELP (×1): not an answer: MIME type for the MELP speech codec, an audio codec rather than a format for encoding structured data.
+- audio/MELP1200 (×1): not an answer: MIME type for a 1200 bps MELP speech codec variant, an audio codec and not a serialization format.
+- audio/MELP2400 (×1): not an answer: MIME type for a 2400 bps MELP speech codec variant, an audio codec and not a serialization format.
+- audio/MELP600 (×1): not an answer: MIME type for a 600 bps MELP speech codec variant, an audio codec and not a serialization format.
+- audio/MP4A-LATM (×1): not an answer: MIME type for MPEG-4 audio carried in LATM transport, an audio payload format and not a data serialization format.
+- audio/MPA (×1): not an answer: MIME type for MPEG audio layer payloads, an audio encoding and not a data serialization format.
+- audio/PCMA (×1): not an answer: MIME type for G.711 A-law PCM audio, an audio codec and not a data serialization format.
+- audio/PCMA-WB (×1): not an answer: MIME type for wideband G.711 A-law audio, an audio codec and not a data serialization format.
+- audio/PCMU (×1): not an answer: MIME type for G.711 mu-law PCM audio, an audio codec and not a data serialization format.
+- audio/PCMU-WB (×1): not an answer: MIME type for wideband G.711 mu-law audio, an audio codec and not a data serialization format.
+- audio/QCELP (×1): not an answer: MIME type for the QCELP speech codec, an audio codec and not a data serialization format.
+- audio/RED (×1): not an answer: MIME type for RFC 2198 redundant audio encoding, an RTP audio payload scheme and not a data serialization format.
+- audio/SMV (×1): not an answer: MIME type for the SMV speech codec, an audio codec and not a data serialization format.
+- audio/SMV-QCP (×1): not an answer: MIME type for the SMV speech codec in QCP container form, an audio format and not a data serialization format.
+- audio/SMV0 (×1): not an answer: MIME type for an SMV speech codec variant, an audio codec and not a data serialization format.
+- audio/TETRA_ACELP (×1): not an answer: MIME type for the TETRA ACELP speech codec, an audio codec and not a data serialization format.
+- audio/TETRA_ACELP_BB (×1): not an answer: MIME type for the TETRA ACELP wideband speech codec, an audio codec and not a data serialization format.
+- audio/TSVCIS (×1): not an answer: MIME type for the TSVCIS speech codec, an audio codec and not a data serialization format.
+- audio/UEMCLIP (×1): not an answer: MIME type for the UEMCLIP speech codec, an audio codec and not a data serialization format.
+- audio/VDVI (×1): not an answer: MIME type for the VDVI speech codec, an audio codec and not a data serialization format.
+- audio/VMR-WB (×1): not an answer: MIME type for the VMR-WB speech codec, an audio codec and not a data serialization format.
+- audio/iLBC (×1): not an answer: MIME type for the iLBC speech codec, an audio codec and not a data serialization format.
+- audio/vnd.4SB (×1): not an answer: Vendor MIME type for a 4SB speech codec, an audio codec and not a data serialization format.
+- audio/vnd.CELP (×1): not an answer: Vendor MIME type for a CELP speech codec, an audio codec and not a data serialization format.
+- audio/vnd.blockfact.facta (×1): not an answer: Vendor MIME type for a Blockfact audio encoding, an audio format and not a data serialization format.
+- audio/vnd.cmles.radio-events (×1): not an answer: This is a MIME media type for audio, not a data serialization format.
+- audio/vnd.ms-playready.media.pya (×1): not an answer: This is a MIME media type for a DRM audio container, not a data serialization format.
+- audio/vnd.nokia.mobile-xmf (×1): not an answer: This is a MIME media type for a music file, not a data serialization format.
+- audio/vnd.nuera.ecelp4800 (×1): not an answer: This is a MIME media type for a speech codec, not a data serialization format.
+- audio/vnd.nuera.ecelp7470 (×1): not an answer: This is a MIME media type for a speech codec, not a data serialization format.
+- audio/vnd.nuera.ecelp9600 (×1): not an answer: This is a MIME media type for a speech codec, not a data serialization format.
+- audio/vnd.presonus.multitrack (×1): not an answer: This is a MIME media type for multitrack audio, not a data serialization format.
+- audio/vnd.rhetorex.32kadpcm (×1): not an answer: This is a MIME media type for an ADPCM audio codec, not a data serialization format.
+- audio/vnd.sealedmedia.softseal.mpeg (×1): not an answer: This is a MIME media type for protected MPEG audio, not a data serialization format.
+- avalonjson.1&ben.hinman.me (×1): not an answer: This is a garbled email address, not a format name.
+- batch-SMTP (×1): **to the Inbox** as Batch SMTP (race): Batch SMTP (BSMTP) is a named text format for storing SMTP mail transactions in a file for batch transport.
+- bediako.george&georgetownsoftware.house (×1): not an answer: This is a garbled email address, not a format name.
+- ben.vanhartingsveldt&yocto.com (×1): not an answer: This is a garbled email address, not a format name.
+- benedikt&resilient-group.de (×1): not an answer: This is a garbled email address, not a format name.
+- billappleton&dreamfactory.com (×1): not an answer: This is a garbled email address, not a format name.
+- biopax-discuss&googlegroups.org (×1): not an answer: This is a mailing-list email address, not a format name, even though BioPAX is a real format.
+- bjorn.blissing&vantor.com (×1): not an answer: This is a garbled email address, not a format name.
+- bjorn.harrtell&gmail.com (×1): not an answer: This is a garbled email address, not a format name.
+- bjorn.wennerstrom&synergenix.se (×1): not an answer: This is a garbled email address, not a format name.
+- bkumar&lightspeedaudiolabs.com (×1): not an answer: This is a garbled email address, not a format name.
+- brad_chase&bitstream.com (×1): not an answer: This is a garbled email address, not a format name.
+- brett.mcdowell&ieee-isto.org (×1): not an answer: This is a garbled email address, not a format name.
+- bruno.chatras&orange.com (×1): not an answer: This is a garbled email address, not a format name.
+- bryn&dynamiccontentgroup.com (×1): not an answer: This is a garbled email address, not a format name.
+- business&majikah.solutions (×1): not an answer: This is a garbled email address, not a format name.
+- byte strings (×1): not an answer: A generic term for raw byte sequences, not a named serialization format.
+- c56793f (×1): not an answer: A hash-like string, not a format name.
+- cewhite&llamagraphics.com (×1): not an answer: An email address, not a format.
+- chad.trabant&earthscope.org (×1): not an answer: An email address, not a format.
+- charles.engelke&infotechfl.com (×1): not an answer: An email address, not a format.
+- chet.ensign&oasis-open.org (×1): not an answer: An email address, not a format.
+- christian&patentdive.com (×1): not an answer: An email address, not a format.
+- christian.herrero&huawei.com (×1): not an answer: An email address, not a format.
+- christopher.gales&informix.com (×1): not an answer: An email address, not a format.
+- christopher.smith+iana&artsquare.com (×1): not an answer: An email address, not a format.
+- client-authentication+jwt (×1): not an answer: A media-type-style label for a JWT profile, not a named serialization format.
+- cncfcloudevents&gmail.com (×1): not an answer: An email address, not a format.
+- commonworkflowlanguage&sfconservancy.org (×1): not an answer: An email address, not a format.
+- concise-problem-details+cbor (×1): **to the Inbox** as CBOR Concise Problem Details (heisenbug): A CBOR-encoded format for problem details defined in an IETF RFC (RFC 9290).
+- contact&covac-software.com (×1): not an answer: An email address, not a format.
+- contact-standards&op3ft.org (×1): not an answer: An email address, not a format.
+- cose-c509-crtemplate+cbor (×1): **to the Inbox** (judge unsure) as cose-c509-crtemplate+cbor (heisenbug): Appears to be a CBOR certificate-template media type from an IETF draft, but I cannot confirm it is a named serialization format.
+- csnazell&astraea-software.com (×1): not an answer: An email address, not a format.
+- daniel.cejchan&prusa3d.cz (×1): not an answer: An email address, not a format.
+- danielgarthsims&gmail.com (×1): not an answer: An email address, not a format.
+- data serialization (×1): not an answer: This is the category named in the prompt, not a specific format.
+- data structures (×1): not an answer: A general computing concept, not a serialization format.
+- david.brossard&axiomatics.com (×1): not an answer: An email address, not a format.
+- david.petersen&sealedmedia.com (×1): not an answer: An email address, not a format.
+- david.waltermire&nist.gov (×1): not an answer: An email address, not a format.
+- davidparker&davidparker.com (×1): not an answer: Email-style address, not a named data serialization format.
+- dcrocker@mordor.stanford.edu%3E%3Cbr%3E (×1): not an answer: Email address with leftover HTML entities, not a format.
+- ddufeu&neurolanguage.com (×1): not an answer: Email-style address, not a format.
+- debian-policy&lists.debian.org (×1): not an answer: Mailing-list address, not a serialization format.
+- definition needed (×1): not an answer: Page text, not a format name.
+- derek&friendlysoftware.com (×1): not an answer: Email-style address, not a format.
+- developer contributions (×1): not an answer: Page text, not a format name.
+- developers&pagerduty.com (×1): not an answer: Email-style address, not a format.
+- dick&businesscyberguardian.com (×1): not an answer: Email-style address, not a format.
+- disposition-notification (×1): not an answer: Email header name, not a serialization format.
+- document file formats (×1): not an answer: Generic phrase, not a named format.
+- dominique&medicalholodeck.com (×1): not an answer: Email-style address, not a format.
+- donmendelson&silver-flash.net (×1): not an answer: Email-style address, not a format.
+- doug.serres&hummingbird.com (×1): not an answer: Email-style address, not a format.
+- eb2m-mrt&asahi-net.or.jp (×1): not an answer: Email-style address, not a format.
+- ebruno&solution-soft.com (×1): not an answer: Email-style address, not a format.
+- eric at w3.org (×1): not an answer: Obfuscated email address, not a format.
+- eric.turcotte&ericsson.com (×1): not an answer: Email-style address, not a format.
+- ericfl&MICROSOFT.com (×1): not an answer: Email-style address, not a format.
+- erik.ronstrom&doremir.com (×1): not an answer: Email-style address, not a format.
+- ewedel&meridian-data.com (×1): not an answer: Email-style address, not a format.
+- explicit-registration-response+jwt (×1): not an answer: Email-related string that mentions JWT, not a serialization format name.
+- fenner&aristanetworks.com (×1): not an answer: Email-style address, not a format.
+- finngaertner&protonmail.com (×1): not an answer: Email-style address, not a format.
+- flexstor&ozone.FMI.FI (×1): not an answer: Email-style address, not a format.
+- framework-attributes+xml (×1): **to the Inbox** (judge unsure) as framework-attributes+xml (race): Looks like an XML-based IANA media type, but I can't confirm it is a named serialization format.
+- frank.wiebeler&dev4agriculture.de (×1): not an answer: An email-style contact address, not a format name.
+- frank.yong.yang&ericsson.com (×1): not an answer: An email-style contact address, not a format name.
+- frederik.temmermans&vub.be (×1): not an answer: An email-style contact address, not a format name.
+- fumio.tanabe&fujixerox.co.jp (×1): not an answer: An email-style contact address, not a format name.
+- gadams&waynesworld.ucsd.edu (×1): not an answer: An email-style contact address, not a format name.
+- ganeshprabhu&zohocorp.com (×1): not an answer: An email-style contact address, not a format name.
+- gary.ellison&intertrust.com (×1): not an answer: An email-style contact address, not a format name.
+- ghowes&cambridgesoft.com (×1): not an answer: An email-style contact address, not a format name.
+- gil.bernabeu&globalglatform.org (×1): not an answer: An email-style contact address, not a format name.
+- giuseppe.naccarato&picsel.com (×1): not an answer: An email-style contact address, not a format name.
+- glTFIANA&microsoft.com (×1): not an answer: An email-style contact address; the glTF name inside it is not a bare format answer.
+- global-disposition-notification (×1): not an answer: A MIME delivery-report type, not a data serialization format.
+- gnap-binding-rotation-jws (×1): not an answer: A GNAP protocol binding identifier, not a serialization format.
+- gnap-binding-rotation-jwsd (×1): not an answer: A GNAP protocol binding identifier, not a serialization format.
+- gparsons&nortelnetworks.com (×1): not an answer: An email-style contact address, not a format name.
+- greg_scratchley&intuit.com (×1): not an answer: An email-style contact address, not a format name.
+- gzimmermann at acm.org (×1): not an answer: An email-style contact address, not a format name.
+- heikkivesalainen&yahoo.com (×1): not an answer: An email-style contact address, not a format name.
+- hello&quantumsequrity.com (×1): not an answer: An email-style contact address, not a format name.
+- help&broadband-forum.org (×1): not an answer: An email-style contact address, not a format name.
+- helpdesk&ecma-international.org (×1): not an answer: An email-style contact address, not a format name.
+- http://bsonspec.org (×1): not an answer: A bare URL to the BSON spec site, not a format name.
+- http://bsonspec.org/spec.html (×1): not an answer: A URL to the BSON spec page, not a format name.
+- http://cassandra.apache.org (×1): not an answer: A URL for Apache Cassandra, a database rather than a serialization format.
+- http://cbor.io (×1): the model's name 'CBOR' is already in the bank: CBOR (Concise Binary Object Representation) is a named binary data serialization format defined in RFC 8949.
+- http://dochub.mongodb.org/core/objectids (×1): not an answer: This page documents MongoDB ObjectIds, which are identifiers, not a serialization format.
+- http://docs.oasis-open.org/wsbpel/2.0/OS/wsbpel-v2.0-OS.html (×1): not an answer: WS-BPEL is a business process execution language, not a data serialization format.
+- http://fasterxml.com (×1): not an answer: FasterXML is the company behind the Jackson library, which is a library rather than a named format.
+- http://hessian.caucho.com/doc/hessian-serialization.html (×1): the model's name 'Hessian' is already in the bank: Hessian is a named binary web-services serialization protocol from Caucho.
+- http://spark.apache.org/index.html (×1): not an answer: Apache Spark is a data processing engine, not a serialization format.
+- http://timelessrepo.com/json-isnt-a-javascript-subset (×1): the model's name 'JSON' is already in the bank: The page is an article about JSON, the JavaScript Object Notation format.
+- http://www.3mf.io/specification (×1): the model's name '3MF' is already in the bank: 3MF (3D Manufacturing Format) is a named file format for encoding 3D model data as XML in a ZIP container.
+- http://www.JTC_1sc34.org/repository/0661.pdf (×1): not an answer: This is an ISO committee document repository entry, not a named format.
+- http://www.apache.org/licenses/LICENSE-2.0.html (×1): not an answer: This is the Apache 2.0 license text, not a data serialization format.
+- http://www.iso.org/iso/JTC_1_home.html (×1): not an answer: This is the ISO JTC 1 committee home page, not a serialization format.
+- http://www.opengeospatial.org (×1): not an answer: The Open Geospatial Consortium is a standards body, not a serialization format.
+- http://www.sgmlsource.com/history/roots.htm (×1): the model's name 'SGML' is already in the bank: The page covers the history of SGML, the Standard Generalized Markup Language, a named markup format.
+- http://www.w3.org/TR/MathML3/appendixb.html (×1): **to the Inbox** as MathML (race): MathML is a named XML-based markup format for encoding mathematical structure.
+- http://www.w3.org/TR/SVG/mimereg.html (×1): **to the Inbox** as SVG (leak): SVG (Scalable Vector Graphics) is a named XML-based text format for vector graphics.
+- https://avro.apache.org (×1): the model's name 'Avro' is already in the bank: Apache Avro is a named binary data serialization format with a schema.
+- https://avro.apache.org/docs/current/spec.html (×1): the model's name 'Avro' is already in the bank: This is the Apache Avro specification, which defines the Avro serialization format.
+- https://avro.apache.org/docs/current/spec.html#Duration (×1): the model's name 'Avro' is already in the bank: The Duration section of the Apache Avro specification belongs to the Avro serialization format.
+- https://aws.amazon.com (×1): not an answer: Amazon Web Services is a cloud provider, not a serialization format.
+- https://caffe.berkeleyvision.org/tutorial/layers.html (×1): not an answer: This tutorial covers neural network layers in Caffe, not a serialization format.
+- https://capnproto.org (×1): the model's name "Cap'n Proto" is already in the bank: Cap'n Proto is a named binary serialization format and RPC system.
+- https://capnproto.org/encoding.html (×1): the model's name "Cap'n Proto" is already in the bank: This page documents the Cap'n Proto binary encoding format.
+- https://capnproto.org/encoding.html#packing (×1): the model's name "Cap'n Proto" is already in the bank: The packing section of the Cap'n Proto encoding documentation describes that format's wire encoding.
+- https://capnproto.org/language.html (×1): the model's name "Cap'n Proto" is already in the bank: This page documents the Cap'n Proto schema language used to define its serialization format.
+- https://capnproto.org/language.html#evolving-your-protocol (×1): the model's name "Cap'n Proto" is already in the bank: This section of the Cap'n Proto language docs covers schema evolution for that serialization format.
+- https://coq.inria.fr (×1): not an answer: A URL to the Coq proof assistant, not a data serialization format.
+- https://creativecommons.org/publicdomain/zero/1.0/ (×1): not an answer: A URL to the CC0 licence page, not a data serialization format.
+- https://datatracker.ietf.org/person/paul.hoffman@vpnc.org (×1): not an answer: A URL to an IETF person profile, not a data serialization format.
+- https://developers.google.com/protocol-buffers/ (×1): the model's name 'Protocol Buffers' is already in the bank: URL to Google's Protocol Buffers documentation, which names the serialization format.
+- https://developers.google.com/protocol-buffers/docs/encoding (×1): the model's name 'Protocol Buffers' is already in the bank: URL to the Protocol Buffers encoding docs, which names the serialization format.
+- https://developers.google.com/protocol-buffers/docs/faq (×1): the model's name 'Protocol Buffers' is already in the bank: URL to the Protocol Buffers FAQ, which names the serialization format.
+- https://docs.mongodb.com/manual/reference/method/ObjectId/ (×1): not an answer: A URL to MongoDB's ObjectId docs; ObjectId is an identifier type, not a serialization format.
+- https://doi.org/10.1002/j.1538-7305.1994.tb00590.x (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1007/978-3-319-31241-5_3 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1016/0169-7552 (×1): not an answer: An incomplete DOI link, not a format name.
+- https://doi.org/10.1016/j.knosys.2016.03.020 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/BigData.2016.7840871 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/CISIM.2010.5643642 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/ECMDD.1999.776421 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/GRID.2003.1261708 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/ICAICTA.2017.8090961 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/ICITST.2013.6750189 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/IDAACS-SWS.2016.7805797 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/LCA.2018.2839189 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/MiSE.2019.00022 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/OSSCOM.2016.7863681 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/PIMRC.2016.7794864 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/TELFOR.2018.8612133 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1109/TPAMI.2019.2929257 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1145/1064978.1065046 (×1): not an answer: A DOI link to a paper, not a format name.
+- https://doi.org/10.1145/2016716.2016718 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/2187980.2188227 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/2517351.2517354 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/2647868.2654889 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/2818869.2818892 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3034786.3056120 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3122831.3122837 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3269961.3269973 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3274895.3274898 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3293880.3294105 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3299815.3314467 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3299869.3314032 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3318464.3384417 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3355369.3355594 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.1145/3428757.3429103 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.11591/ijeecs.v7.i1.pp250-262 (×1): not an answer: This is a DOI link to a journal article, not the name of a data serialization format.
+- https://doi.org/10.1371/journal.pcbi.1005575 (×1): not an answer: This is a DOI link to a journal article, not the name of a data serialization format.
+- https://doi.org/10.14778/3115404.3115416 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.14778/3137765.3137782 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.14778/3236187.3236207 (×1): not an answer: This is a DOI link to a paper, not the name of a data serialization format.
+- https://doi.org/10.17487/RFC0020 (×1): not an answer: This is a DOI link to an RFC document, not the name of a data serialization format.
+- https://doi.org/10.17487/RFC1321 (×1): not an answer: This is a DOI link to an RFC document, not the name of a data serialization format.
+- https://doi.org/10.17487/RFC1952 (×1): not an answer: This is a DOI link to an RFC document, not the name of a data serialization format.
+- https://doi.org/10.17487/RFC2045 (×1): not an answer: This is a DOI link to an RFC document, not the name of a data serialization format.
+- https://doi.org/10.17487/RFC2616 (×1): not an answer: This is a DOI link to an RFC document, not the name of a data serialization format.
+- https://doi.org/10.17487/RFC3339 (×1): not an answer: RFC 3339 defines a date-time timestamp profile, not a serialization format.
+- https://doi.org/10.17487/RFC4122 (×1): not an answer: RFC 4122 defines UUIDs, which are identifiers rather than a serialization format.
+- https://doi.org/10.17487/RFC4180 (×1): the model's name 'CSV' is already in the bank: RFC 4180 specifies the CSV (comma-separated values) text format.
+- https://doi.org/10.17487/RFC4648 (×1): **to the Inbox** as Base64 (npe): RFC 4648 specifies the Base16/32/64 encodings, and Base64 is a named binary-to-text encoding used for transport.
+- https://doi.org/10.17487/RFC6902 (×1): the model's name 'JSON Patch' is **in the Inbox only: still rejected in play**: RFC 6902 defines JSON Patch, a named JSON-based text format for encoding changes to structured data.
+- https://doi.org/10.17487/RFC7049 (×1): the model's name 'CBOR' is already in the bank: RFC 7049 is the original specification of CBOR (Concise Binary Object Representation).
+- https://doi.org/10.17487/RFC7252 (×1): not an answer: RFC 7252 defines CoAP, an application protocol rather than a serialization format.
+- https://doi.org/10.17487/RFC8259 (×1): the model's name 'JSON' is already in the bank: RFC 8259 is the JSON standard.
+- https://doi.org/10.17487/RFC8877 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.17487/RFC8877 (heisenbug): I do not recognise RFC 8877 well enough to confirm what it covers.
+- https://doi.org/10.23919/EECSI48112.2019.8977050 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.23919/EECSI48112.2019.8977050 (heisenbug): I cannot identify this paper or confirm that it names a serialization format.
+- https://doi.org/10.4230/OASIcs.SLATE.2014.93 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.4230/OASIcs.SLATE.2014.93 (heisenbug): I cannot identify this OASIcs paper or confirm that it names a serialization format.
+- https://doi.org/10.5120/ijca2018916670 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.5120/ijca2018916670 (heisenbug): I cannot identify this IJCA paper or confirm that it names a serialization format.
+- https://galois.com (×1): not an answer: This is a company website, not a serialization format.
+- https://git-scm.com (×1): not an answer: This is the Git version control system, not a serialization format.
+- https://github.com/EsotericSoftware/kryo (×1): **to the Inbox** as Kryo (race): Kryo is a Java serialization framework with its own named binary format.
+- https://github.com/FasterXML/jackson (×1): not an answer: Jackson is a Java library for processing JSON and other formats, not a format itself.
+- https://github.com/FasterXML/smile-format-specification (×1): the model's name 'Smile' is already in the bank: The Smile format specification defines Smile, a binary encoding of JSON-like data.
+- https://github.com/OneNoteDev/GoldFish (×1): **to the Inbox** (judge unsure) as https://github.com/OneNoteDev/GoldFish (heisenbug): I do not recognise this GoldFish project well enough to confirm it names a serialization format.
+- https://github.com/PelionIoT/cbor-sync (×1): **to the Inbox** (judge unsure) as https://github.com/PelionIoT/cbor-sync (heisenbug): This appears to relate to CBOR, but I cannot confirm it is a named format rather than a tool.
+- https://github.com/RuedigerMoeller/fast-serialization (×1): **to the Inbox** as FST (heisenbug): FST (fast-serialization) is a Java serialization library with its own named binary format.
+- https://github.com/SMadani/ThriftMDE/ (×1): not an answer: ThriftMDE appears to be a tooling project for Apache Thrift, not a format itself.
+- https://github.com/SpringTree/pg-tables-to-jsonschema (×1): not an answer: This is a tool that converts PostgreSQL tables to JSON Schema, not a serialization format.
+- https://github.com/aardappel (×1): not an answer: This is a GitHub user profile URL, not a named format.
+- https://github.com/alialavia/binson (×1): **to the Inbox** as Binson (heisenbug): Binson is a named binary serialization format modelled on JSON.
+- https://github.com/apache/avro (×1): the model's name 'Apache Avro' is already in the bank: Apache Avro is a named data serialization format and framework.
+- https://github.com/apache/thrift (×1): the model's name 'Apache Thrift' is already in the bank: The repo belongs to Apache Thrift, a named cross-language serialization format.
+- https://github.com/apache/thrift/tree/master/doc/specs (×1): the model's name 'Apache Thrift' is already in the bank: This path is Thrift's specification docs, identifying the Apache Thrift format.
+- https://github.com/clwi/CWPack (×1): the model's name 'CBOR' is already in the bank: CWPack is a C implementation of the CBOR binary format.
+- https://github.com/cowtowncoder (×1): not an answer: A GitHub profile for Tatu Saloranta, a person rather than a format.
+- https://github.com/cutting (×1): not an answer: A GitHub profile for Doug Cutting, a person rather than a format.
+- https://github.com/etolabo/kumofs (×1): not an answer: kumofs is a distributed key-value store, not an encoding format.
+- https://github.com/frsyuki (×1): not an answer: A GitHub profile for Sadayuki Furuhashi, a person rather than a format.
+- https://github.com/google/flatbuffers (×1): the model's name 'FlatBuffers' is already in the bank: The repo belongs to FlatBuffers, a named zero-copy serialization format.
+- https://github.com/google/flatbuffers/issues/6424 (×1): the model's name 'FlatBuffers' is already in the bank: This is an issue page within the FlatBuffers repo, identifying that format.
+- https://github.com/google/flatbuffers/network/dependents (×1): the model's name 'FlatBuffers' is already in the bank: This is a dependents page within the FlatBuffers repo, identifying that format.
+- https://github.com/jskeet (×1): not an answer: A GitHub profile for Jon Skeet, a person rather than a format.
+- https://github.com/jviotti/binary-json-survey (×1): not an answer: A survey of binary JSON formats, not a single named format.
+- https://github.com/kentonv (×1): not an answer: A GitHub profile for Kenton Varda, a person rather than a format.
+- https://github.com/ludocode/mpack (×1): the model's name 'MessagePack' is already in the bank: mpack is a C implementation of the MessagePack format.
+- https://github.com/mdirolf (×1): not an answer: A GitHub profile for Mike Dirolf, a person rather than a format.
+- https://github.com/microsoft/bond (×1): the model's name 'Microsoft Bond' is already in the bank: Microsoft Bond is a named cross-language serialization framework with its own wire formats.
+- https://github.com/msgpack/msgpack-node/network/dependents (×1): the model's name 'MessagePack' is already in the bank: This page belongs to the msgpack-node project, which implements MessagePack.
+- https://github.com/msgpack/msgpack-ruby/network/dependents (×1): the model's name 'MessagePack' is already in the bank: This page belongs to the msgpack-ruby project, which implements MessagePack.
+- https://github.com/msgpack/msgpack/blob/master/spec.md (×1): the model's name 'MessagePack' is already in the bank: This is the MessagePack specification document.
+- https://github.com/msgpack/msgpack/issues/295 (×1): the model's name 'MessagePack' is already in the bank: This is an issue in the MessagePack project, identifying that format.
+- https://github.com/nanopb/nanopb (×1): the model's name 'Protocol Buffers' is already in the bank: nanopb is an embedded C implementation of Protocol Buffers.
+- https://github.com/niXman/yas (×1): not an answer: yas is a C++ serialization library, not a named encoding format.
+- https://github.com/okdistribute/jsonschema-protobuf (×1): not an answer: A tool for converting JSON Schema to protobuf, not a named format itself.
+- https://github.com/outfoxx/PotentCodables (×1): **to the Inbox** (judge unsure) as PotentCodables (heisenbug): A Swift codable library whose format coverage I cannot confidently place as a named format.
+- https://github.com/protostuff/protostuff (×1): the model's name 'Protocol Buffers' is already in the bank: Protostuff is a Java library implementing the Protocol Buffers wire format.
+- https://github.com/real-logic/simple-binary-encoding (×1): the model's name 'Simple Binary Encoding' is already in the bank: SBE is a real binary message encoding format from Real Logic, used with Aeron.
+- https://github.com/rkalla (×1): not an answer: A GitHub user profile, not a format.
+- https://github.com/rtsisyk/msgpuck (×1): not an answer: msgpuck is a C library implementing MessagePack, not a format itself.
+- https://github.com/sapek (×1): not an answer: A GitHub user profile, not a format.
+- https://github.com/toml-lang/toml/issues/870 (×1): not an answer: A GitHub issue page, not a format.
+- https://github.com/ubjson/universal-binary-json (×1): the model's name 'UBJSON' is already in the bank: Universal Binary JSON is a real binary encoding of JSON-like data; this is its project repository.
+- https://google.github.io/flatbuffers/ (×1): the model's name 'FlatBuffers' is already in the bank: FlatBuffers is Google's zero-copy serialization format.
+- https://google.github.io/flatbuffers/flexbuffers.html (×1): the model's name 'FlexBuffers' is already in the bank: FlexBuffers is the schemaless binary format from the FlatBuffers project.
+- https://hadoop.apache.org (×1): not an answer: Hadoop is a distributed computing framework, not a format.
+- https://hbase.apache.org (×1): not an answer: HBase is a distributed database, not a format.
+- https://kafka.apache.org (×1): not an answer: Kafka is a streaming platform, not a format.
+- https://lists.openid.net/mailman/listinfo/openid-specs-ab (×1): not an answer: A mailing list sign-up page, not a format.
+- https://microsoft.github.io/bond/ (×1): the model's name 'Microsoft Bond' is already in the bank: Bond is Microsoft's serialization framework with binary wire formats.
+- https://microsoft.github.io/bond/manual/compiler.html (×1): not an answer: A documentation page for Bond's compiler tool, not the format itself.
+- https://msgpack.org (×1): the model's name 'MessagePack' is already in the bank: MessagePack is a real binary serialization format for JSON-like data.
+- https://news.ycombinator.com/item?id=25586632 (×1): not an answer: A Hacker News discussion thread, not a format.
+- https://opensource.org/licenses/BSD-2-Clause (×1): not an answer: A software license, not a format.
+- https://opensource.org/licenses/BSD-3-Clause (×1): not an answer: A software license, not a format.
+- https://opensource.org/licenses/MIT (×1): not an answer: A software license, not a format.
+- https://public.ccsds.org/Pubs/911x2b3.pdf (×1): **to the Inbox** (judge unsure) as https://public.ccsds.org/Pubs/911x2b3.pdf (heisenbug): Unrecognised CCSDS publication; cannot tell whether it names a data format.
+- https://sandstorm.io (×1): not an answer: Sandstorm is a web application platform, not a format.
+- https://semver.org (×1): not an answer: Semantic Versioning is a version numbering spec, not a serialization format.
+- https://thrift.apache.org (×1): the model's name 'Apache Thrift' is already in the bank: Apache Thrift is a real serialization and RPC framework with its own binary encodings.
+- https://thrift.apache.org/about#powered-by-apache-thrift (×1): not an answer: A project web page listing Thrift adopters, not the format itself.
+- https://toml.io/en/v1.0.0-rc.2 (×1): the model's name 'TOML' is already in the bank: TOML is a text-based data format; this page is its v1.0.0 release candidate spec.
+- https://tools.ietf.org/html/draft-crockford-jsonorg-json-00 (×1): not an answer: A URL to an early IETF draft describing JSON, not a format name.
+- https://tools.ietf.org/html/draft-handrews-json-schema-02 (×1): not an answer: A URL to a JSON Schema draft; JSON Schema is a validation vocabulary, not a serialization format, and this is not a name.
+- https://tools.ietf.org/html/rfc7049#section-1.1 (×1): not an answer: A URL to the CBOR RFC, not a format name.
+- https://tracker.orgmode.org/ (×1): not an answer: A URL to the Org mode bug tracker, not a serialization format.
+- https://trustedcomputinggroup.org (×1): not an answer: A URL to an industry standards body's website, not a format.
+- https://ubjson.org (×1): not an answer: A URL to the UBJSON site; UBJSON is a real format, but a web address is not its name.
+- https://www.apache.org (×1): not an answer: A URL to the Apache Software Foundation website, not a format.
+- https://www.bing.com (×1): not an answer: A URL to a search engine, not a format.
+- https://www.cloudflare.com (×1): not an answer: A URL to a company website, not a format.
+- https://www.crockford.com/ (×1): not an answer: A URL to Douglas Crockford's personal site, not a format name.
+- https://www.eclipse.org/Xtext/ (×1): not an answer: A URL to the Xtext language framework site, not a serialization format.
+- https://www.eclipse.org/epsilon/ (×1): not an answer: A URL to the Epsilon model-management project, not a format.
+- https://www.eclipse.org/modeling/emf/ (×1): not an answer: A URL to the EMF modeling framework site, not a format name.
+- https://www.fluentd.org (×1): not an answer: A URL to the Fluentd logging project site, not a format.
+- https://www.gartner.com (×1): not an answer: A URL to a research firm's website, not a format.
+- https://www.genuitec.com (×1): not an answer: A URL to a software company's website, not a format.
+- https://www.ietf.org (×1): not an answer: A URL to the IETF website, not a format.
+- https://www.imsglobal.org (×1): not an answer: A URL to the IMS Global Learning Consortium site, not a format.
+- https://www.itu.int/ITU-T/recommendations/index.aspx?ser=X (×1): not an answer: A URL to the ITU-T X-series recommendations index, not a format name.
+- https://www.itu.int/rec/T-REC-X.680/en (×1): not an answer: A URL to the ITU-T X.680 ASN.1 specification; a web address, not a format name.
+- https://www.json.org (×1): not an answer: A URL to the JSON home page; JSON is a real format, but a web address is not its name.
+- https://www.jviotti.com (×1): not an answer: A URL to a personal website, not a format.
+- https://www.linkedin.com/in/cabo/ (×1): not an answer: A URL to a LinkedIn profile, not a format.
+- https://www.linkedin.com/in/kenton-varda-5b96a2a4/ (×1): not an answer: A URL to a LinkedIn profile, not a format.
+- https://www.mongodb.com (×1): not an answer: A URL to the MongoDB company site, not a format name.
+- https://www.npmjs.com/package/tinycbor (×1): not an answer: A URL to an npm package for a CBOR library, not the name of a serialization format.
+- https://www.oasis-open.org (×1): not an answer: A URL for the OASIS standards consortium, not a format.
+- https://www.oss.com/asn1/resources/standards-use-asn1.html (×1): not an answer: A URL to a page about ASN.1 standards use, not a format name.
+- https://www.oss.com/company/customers.html (×1): not an answer: A URL to a customers page for a company, not a format.
+- https://www.ossnokalva.com (×1): not an answer: A company URL, not a format name.
+- https://www.php.net (×1): not an answer: A URL for the PHP language site, not a serialization format.
+- https://www.pinterest.com (×1): not an answer: A website URL, not a format.
+- https://www.prostep.org/ (×1): not an answer: A URL for the ProSTEP standards association, not a format.
+- https://www.rdfhdt.org (×1): not an answer: A URL for the HDT project, not the format name itself.
+- https://www.teradata.co.uk (×1): not an answer: A company URL, not a format.
+- https://www.w3.org (×1): not an answer: A URL for the W3C, not a format.
+- https://www.w3.org/TR/css (×1): not an answer: A URL to the CSS specification, which is a styling language, not a serialization format.
+- https://www.w3.org/community/shacl (×1): not an answer: A URL to the SHACL community group, not a format name.
+- https://www.wolfram.com/mathematica/ (×1): not an answer: A URL for Mathematica software, not a format.
+- https://www.youtube.com/watch?v=-C-JoyNuQJs (×1): not an answer: A YouTube video link, not a format.
+- https://yahoo.com/ (×1): not an answer: A website URL, not a format.
+- https://yaml.org/spec/1.2/spec.html (×1): not an answer: A URL to the YAML spec; the name YAML would count, but a link does not.
+- iLBC (×1): not an answer: A narrowband speech codec for audio, not a data serialization format.
+- iana-contact&f-secure.com (×1): not an answer: A garbled registry contact address, not a format.
+- iana-contact&frantovo.cz (×1): not an answer: A garbled registry contact address, not a format.
+- iana-registrar&uplanet.com (×1): not an answer: A garbled registrar contact address, not a format.
+- iana-requests&trustedcomputinggroup.org (×1): not an answer: A garbled mailing-list address, not a format.
+- iferber&netvision.net.il (×1): not an answer: An email address, not a format.
+- ikeda&tokoyo.faith.co.jp (×1): not an answer: An email address, not a format.
+- ilan.mahalal&gemalto.com (×1): not an answer: An email address, not a format.
+- image/jxrA (×1): not an answer: A MIME-style image type string, not a data serialization format.
+- image/jxrS (×1): not an answer: A MIME-style image type string, not a data serialization format.
+- image/vnd.adobe.photoshop (×1): not an answer: A MIME type for an image file format, not a data serialization format.
+- image/vnd.airzip.accelerator.azv (×1): not an answer: A MIME type for a compressed image container, not a data serialization format.
+- image/vnd.blockfact.facti (×1): not an answer: A MIME type for an image format, not a data serialization format.
+- image/vnd.fujixerox.edmics-mmr (×1): not an answer: A MIME type for a scanned image format, not a data serialization format.
+- image/vnd.fujixerox.edmics-rlc (×1): not an answer: A MIME type for a scanned image format, not a data serialization format.
+- image/vnd.globalgraphics.pgb (×1): not an answer: A MIME type for an image format, not a data serialization format.
+- image/vnd.imgformats.ssimf (×1): not an answer: A MIME type for an image format, not a data serialization format.
+- image/vnd.microsoft.icon (×1): not an answer: A MIME type for the ICO icon image format, not a data serialization format.
+- image/vnd.sealedmedia.softseal.gif (×1): not an answer: A MIME type for a protected GIF image, not a data serialization format.
+- image/vnd.sealedmedia.softseal.jpg (×1): not an answer: A MIME type for a protected JPEG image, not a data serialization format.
+- image/vnd.valve.source.texture (×1): not an answer: A MIME type for a game texture image, not a data serialization format.
+- improve it (×1): not an answer: A phrase, not a named data serialization format.
+- info&dynamicapplicationinterface.io (×1): not an answer: An email-style address, not a data serialization format.
+- info-mime-obn&blaupunkt.de (×1): not an answer: An email-style address, not a data serialization format.
+- ingo.hofmann&iis.fraunhofer.de (×1): not an answer: An email-style address, not a data serialization format.
+- inline citations (×1): not an answer: A phrase about document referencing, not a data serialization format.
+- installer-mime&group.apple.com (×1): not an answer: An email-style address, not a data serialization format.
+- ioseb.dzmanashvili&gmail.com (×1): not an answer: An email-style address, not a data serialization format.
+- j.falkenberg&cabgmbh.com (×1): not an answer: An email-style address, not a data serialization format.
+- james&dimensionengineering.com (×1): not an answer: An email-style address, not a data serialization format.
+- james-minnis&glimpse-of-tomorrow.com (×1): not an answer: An email-style address, not a data serialization format.
+- jancona&constantcontact.com (×1): not an answer: An email-style address, not a data serialization format.
+- jason.pratt&autodesk.com (×1): not an answer: An email-style address, not a data serialization format.
+- javier.fernandez&wu.ac.at (×1): not an answer: An email address, not a data serialization format.
+- jbennett&inspiration.com (×1): not an answer: An email address, not a data serialization format.
+- jean-baptiste.henry&thomson.net (×1): not an answer: An email address, not a data serialization format.
+- jerome.marcon&alcatel-lucent.com (×1): not an answer: An email address, not a data serialization format.
+- jharris&ruckusnetwork.com (×1): not an answer: An email address, not a data serialization format.
+- jniedfeldt&americature.org (×1): not an answer: An email address, not a data serialization format.
+- johann.terblanche&sycle.net (×1): not an answer: An email address, not a data serialization format.
+- johannes&fiduswriter.org (×1): not an answer: An email address, not a data serialization format.
+- john&paladin.demon.co.uk (×1): not an answer: An email address, not a data serialization format.
+- jouko.tenhunen&nokia.com (×1): not an answer: An email address, not a data serialization format.
+- jspiller&criticaltools.com (×1): not an answer: An email address, not a data serialization format.
+- juancruz.viotti@kellogg.ox.ac.uk (×1): not an answer: An email address, not a data serialization format.
+- julien.grange&francetelecom.com (×1): not an answer: An email address, not a data serialization format.
+- justhu at microsoft.com (×1): not an answer: An email address written out in words, not a data serialization format.
+- jxrA (×1): not an answer: Looks like a fragment of a JPEG XR file extension or a typo, not a serialization format.
+- jxrS (×1): not an answer: Looks like a fragment of a JPEG XR file extension or a typo, not a serialization format.
+- kazuya.iimura.pa&fujifilm.com (×1): not an answer: An email address, not a data serialization format.
+- keitaro.ishida.yu&fujifilm.com (×1): not an answer: An email address, not a data serialization format.
+- kerrick&kerrickstaley.com (×1): not an answer: An email address, not a data serialization format.
+- khemcr&cpu.cp.eng.chula.ac.th (×1): not an answer: An email address, not a data serialization format.
+- kkester&digitalriver.com (×1): not an answer: An email address, not a data serialization format.
+- kortenkamp&cinderella.de (×1): not an answer: An email address, not a data serialization format.
+- kris.durski&verumsecuritas.com (×1): not an answer: An email address, not a data serialization format.
+- ksemenenko&managed-code.com (×1): not an answer: An email address, not a data serialization format.
+- kstewart&linuxfoundation.org (×1): not an answer: An email address, not a data serialization format.
+- kyunghun.jung&samsung.com (×1): not an answer: This is an email address, not a data serialization format.
+- lee.harding&circuitpeople.com (×1): not an answer: This is an email address, not a data serialization format.
+- lindner&mudhoney.micro.umn.edu (×1): not an answer: This is an email address, not a data serialization format.
+- lmikusia&blava-s.bratisla.ingr.com (×1): not an answer: This is an email address, not a data serialization format.
+- lottie-dev&googlegroups.com (×1): not an answer: This is an email address, not a data serialization format.
+- m_director_iptc&dial.pipex.com (×1): not an answer: This is an email address, not a data serialization format.
+- maintainer&portableweb.org (×1): not an answer: This is an email address, not a data serialization format.
+- major funders (×1): not an answer: This is a phrase about funding, not a data serialization format.
+- manivannans&zohocorp.com (×1): not an answer: This is an email address, not a data serialization format.
+- marcus.bueschleb&googlemail.com (×1): not an answer: This is an email address, not a data serialization format.
+- mark.olleson&yamaha.co.uk (×1): not an answer: This is an email address, not a data serialization format.
+- mark.otaris&openmailbox.org (×1): not an answer: This is an email address, not a data serialization format.
+- markup languages (×1): not an answer: This is a general category, not a named data serialization format.
+- martin.bailey&globalgraphics.com (×1): not an answer: This is an email address, not a data serialization format.
+- martin.lambert&sealedmedia.com (×1): not an answer: This is an email address, not a data serialization format.
+- masaaki_hirai&mb1.nkc.co.jp (×1): not an answer: This is an email address, not a data serialization format.
+- masanori.murai&mb.softbank.co.jp (×1): not an answer: This is an email address, not a data serialization format.
+- mashbridge+iana&google.com (×1): not an answer: This is an email address, not a data serialization format.
+- massimo.bertoli&veryant.com (×1): not an answer: This is an email address, not a data serialization format.
+- matt.kern&cyantechnology.com (×1): not an answer: This is an email address, not a data serialization format.
+- matthias.ehmann&uni-bayreuth.de (×1): not an answer: This is an email address, not a data serialization format.
+- max.neuendorf&iis.fraunhofer.de (×1): not an answer: This is an email address, not a data serialization format.
+- mbms-associated-procedure-description+xml (×1): not an answer: A 3GPP MBMS XML media type for one specific document, not a general serialization format.
+- mbms-protection-description+xml (×1): not an answer: A 3GPP MBMS XML media type for one specific document, not a general serialization format.
+- mbms-reception-report+xml (×1): not an answer: A 3GPP MBMS XML media type for one specific document, not a general serialization format.
+- mbms-register-response+xml (×1): not an answer: A 3GPP MBMS XML media type for a specific message, not a general serialization format.
+- mbms-user-service-description+xml (×1): not an answer: A 3GPP MBMS XML media type for a specific service description, not a general serialization format.
+- media-policy-dataset+xml (×1): not an answer: An XML media type for one application schema, not a general serialization format.
+- member institutions (×1): not an answer: Page text, not a format name.
+- message/CPIM (×1): not an answer: A messaging envelope format (RFC 3862) for instant messages, not a general data serialization format.
+- message/disposition-notification (×1): not an answer: A MIME type for read receipts (RFC 3798), not a serialization format.
+- message/global-delivery-status (×1): not an answer: A MIME type for delivery status reports in mail, not a serialization format.
+- message/global-disposition-notification (×1): not an answer: A MIME type for internationalised disposition notifications, not a serialization format.
+- message/ohttp-chunked-req (×1): not an answer: A message type for Oblivious HTTP chunked requests, not a serialization format.
+- message/ohttp-chunked-res (×1): not an answer: A message type for Oblivious HTTP chunked responses, not a serialization format.
+- michael.dixon&denovosoftware.com (×1): not an answer: An email address, not a format.
+- michael.k.malak&gmail.com (×1): not an answer: An email address, not a format.
+- michael.koster&smartthings.com (×1): not an answer: An email address, not a format.
+- michael_b_jones&hotmail.com (×1): not an answer: An email address, not a format.
+- michaelboyle&smarttech.com (×1): not an answer: An email address, not a format.
+- michaeldomino&mediaone.net (×1): not an answer: An email address, not a format.
+- mike-labatt.iana-mime&cloanto.net (×1): not an answer: An email address, not a format.
+- mimetype&immervision.com (×1): not an answer: An email address, not a format.
+- mimetype.registration&nokia.com (×1): not an answer: An email address, not a format.
+- mital.kinderkhedia@cs.ox.ac.uk (×1): not an answer: An email address, not a format.
+- model/JT (×1): **to the Inbox** as JT (heisenbug): JT (ISO 14306) is a named binary file format for storing structured 3D product data.
+- model/vnd.godot.scene.binary (×1): **to the Inbox** as Godot binary scene format (SCN) (heisenbug): Godot's binary serialized scene resource format, documented in the Godot engine docs.
+- model/vnd.godot.scene.text (×1): **to the Inbox** as Godot text scene format (TSCN) (heisenbug): Godot's text serialized scene resource format, documented in the Godot engine docs.
+- model/vnd.parasolid.transmit.binary (×1): **to the Inbox** as Parasolid transmit format (binary X_B) (heisenbug): Parasolid's binary transmit format for exchanging B-rep CAD data.
+- model/vnd.parasolid.transmit.text (×1): **to the Inbox** as Parasolid transmit format (text X_T) (heisenbug): Parasolid's text transmit format for exchanging B-rep CAD data.
+- model/vnd.pygrassreal.py3s (×1): **to the Inbox** (judge unsure) as model/vnd.pygrassreal.py3s (heisenbug): Unrecognised vendor media type; I cannot verify it names a serialization format.
+- model/vnd.pygrassreal.py4s (×1): **to the Inbox** (judge unsure) as model/vnd.pygrassreal.py4s (heisenbug): Unrecognised vendor media type; I cannot verify it names a serialization format.
+- model/vnd.rosette.annotated-data-model (×1): **to the Inbox** as Rosette Annotated Data Model (race): A JSON-based annotated data format from Basis Technology's Rosette NLP suite, registered as a vendor media type.
+- model/vnd.valve.source.compiled-map (×1): **to the Inbox** (judge unsure) as model/vnd.valve.source.compiled-map (heisenbug): Valve's Source engine compiled map (BSP) is a binary level container, borderline as a serialization format.
+- mori&mm.rd.nttdata.co.jp (×1): not an answer: An email address (registrant contact), not a format.
+- mtana&iss.isl.melco.co.jp (×1): not an answer: An email address (registrant contact), not a format.
+- multipart/vnd.bint.med-plus (×1): **to the Inbox** (judge unsure) as multipart/vnd.bint.med-plus (heisenbug): Unrecognised vendor multipart media type; I cannot confirm it names a serialization format.
+- multipart/x-mixed-replace (×1): not an answer: A real HTTP server-push content type for streams, not a named data serialization format.
+- ngn-fmt-regist&ml.east.ntt.co.jp (×1): not an answer: An email address (mailing list contact), not a format.
+- nick&shadyindustries.com (×1): not an answer: An email address, not a format.
+- nico-iana&deltablot.email (×1): not an answer: An email address, not a format.
+- nils.langhammer&miele.de (×1): not an answer: An email address, not a format.
+- npeters&qti.qualcomm.com (×1): not an answer: An email address, not a format.
+- ogita&oa.tfl.fujitsu.co.jp (×1): not an answer: An email address, not a format.
+- okudaira&candy.paso.fujitsu.co.jp (×1): not an answer: An email address, not a format.
+- oliver.terbu&mattr.global (×1): not an answer: An email address, not a format.
+- onesource-mediatype&tr.com (×1): not an answer: An email address, not a format.
+- opcfoundation.org (×1): not an answer: A domain name, not a format.
+- or typecode (×1): not an answer: Page text fragment, not a format name.
+- or typecode + length as uint8/16/32 + bytes; (×1): not an answer: Description fragment from a page, not a format name.
+- original research (×1): not an answer: Page text, not a format name.
+- paolo.marcheschi&ftgm.it (×1): not an answer: An email address, not a format.
+- patrick.koh&mindmapper.com (×1): not an answer: An email address, not a format.
+- paul.norman&osmfoundation.org (×1): not an answer: An email address, not a format.
+- paul.tidwell&ericsson.com (×1): not an answer: An email address, not a format.
+- pc-info&pathwaycommons.org (×1): not an answer: Email-style address, not a format.
+- pcole&sseyod.demon.co.uk (×1): not an answer: Email-style address, not a format.
+- peter.koellner&nubaltec.com (×1): not an answer: Email-style address, not a format.
+- petteri.kangaslampi&nokia.com (×1): not an answer: Email-style address, not a format.
+- phillip.maness&xperi.com (×1): not an answer: Email-style address, not a format.
+- phschafft&de.loewenfelsen.net (×1): not an answer: Email-style address, not a format.
+- pimoucha&businessobjects.com (×1): not an answer: Email-style address, not a format.
+- portele&interactive-instruments.de (×1): not an answer: Email-style address, not a format.
+- ppiegaze at adobe.com (×1): not an answer: Email address written out, not a format.
+- prajkoti&qca.qualcomm.com (×1): not an answer: Email-style address, not a format.
+- private&arrow.apache.org (×1): not an answer: Mailing-list address, not a format.
+- private&parquet.apache.org (×1): not an answer: Mailing-list address, not a format.
+- private-token-issuer-directory (×1): not an answer: An IETF Privacy Pass directory resource, not a serialization format.
+- productmanagement&rainstor.com (×1): not an answer: Email-style address, not a format.
+- project-admin&oasis-open.org (×1): not an answer: Mailing-list address, not a format.
+- projectjupyter&gmail.com (×1): not an answer: Email-style address, not a format.
+- prostep ivip Association (×1): not an answer: An industry association, not a data format.
+- proto2 specification (×1): **to the Inbox** as Protocol Buffers (proto2) (npe): proto2 is the original syntax version of Google's Protocol Buffers serialization format.
+- proto3 specification (×1): **to the Inbox** as Protocol Buffers (proto3) (npe): proto3 is the newer syntax version of Google's Protocol Buffers serialization format.
+- prs.alvestrand.titrax-sheet (×1): **to the Inbox** (judge unsure) as prs.alvestrand.titrax-sheet (heisenbug): Looks like a personal IANA media type for a Titrax sheet format, but I cannot confirm it is a serialization format.
+- prs.archive-markdown-format (×1): **to the Inbox** (judge unsure) as prs.archive-markdown-format (heisenbug): Looks like a personal IANA media type for an archival Markdown format, but I cannot confirm it is a serialization format.
+- prs.implied-document+xml (×1): **to the Inbox** (judge unsure) as prs.implied-document+xml (heisenbug): Looks like a personal IANA media type for an XML-based Implied Document format, but I cannot confirm it.
+- prs.implied-object+json-seq (×1): **to the Inbox** (judge unsure) as prs.implied-object+json-seq (heisenbug): Looks like a personal IANA media type for a JSON-sequence Implied Object format, but I cannot confirm it.
+- psantinelli&narrative.com (×1): not an answer: Email-style address, not a format.
+- public-i18n-its-ig&w3.org (×1): not an answer: W3C mailing-list address, not a format.
+- public-music-notation&w3.org (×1): not an answer: Mailing-list email address, not a data format.
+- public-rdf-comments&w3.org (×1): not an answer: Mailing-list email address, not a data format.
+- randy_jones&archipelago.com (×1): not an answer: Email address, not a data format.
+- registration&aomedia.org (×1): not an answer: Email address, not a data format.
+- rene.grothmann&ku-eichstaett.de (×1): not an answer: Email address, not a data format.
+- reuven.sherwin&xmpie.com (×1): not an answer: Email address, not a data format.
+- rg+nena.mime&randy.pensive.org (×1): not an answer: Mailing-list email address that merely contains the word mime.
+- rhohensee&VNET.IBM.COM (×1): not an answer: Email address, not a data format.
+- romans&previewsystems.com (×1): not an answer: Email address, not a data format.
+- roughtime-malfeasance+json (×1): not an answer: Mailing-list-style name; Roughtime is a time protocol, not a serialization format.
+- saiv46.dev+msgpack&gmail.com (×1): not an answer: Email address that contains msgpack, not a format name.
+- sandeep.rudra&idtwin.org (×1): not an answer: Email address, not a data format.
+- sankaranarayanan.g&zohocorp.com (×1): not an answer: Email address, not a data format.
+- sarif-external-properties+json (×1): not an answer: A schema file name within SARIF, not a standalone serialization format.
+- sebastian.baer&elektrobit.com (×1): not an answer: Email address, not a data format.
+- sebastian.kaebisch&siemens.com (×1): not an answer: Email address, not a data format.
+- sebastian.stenzel&skymatic.de (×1): not an answer: Email address, not a data format.
+- sebastian.weiss&nacamar.de (×1): not an answer: Email address, not a data format.
+- secretariat&JTC_1sc06.org (×1): not an answer: Email address, not a data format.
+- section 10 (×1): not an answer: Document section reference, not a data format.
+- section 2 (×1): not an answer: Document section reference, not a data format.
+- section 3 (×1): not an answer: Document section reference, not a data format.
+- section 4 (×1): not an answer: Document section reference, not a data format.
+- section 5 (×1): not an answer: Document section reference, not a data format.
+- section 6 (×1): not an answer: Document section reference, not a data format.
+- section 7 (×1): not an answer: A document heading, not a data serialization format.
+- section 8 (×1): not an answer: A document heading, not a data serialization format.
+- section 9 (×1): not an answer: A document heading, not a data serialization format.
+- set-registration-initiation (×1): not an answer: A hyphenated phrase that is not a serialization format.
+- shinji.kusakari&mb.softbank.co.jp (×1): not an answer: An email address, not a data serialization format.
+- shinmuto&pure.cpdc.canon.co.jp (×1): not an answer: An email address, not a data serialization format.
+- shino-k&post.yamaha.co.jp (×1): not an answer: An email address, not a data serialization format.
+- silviapfeiffer1&gmail.com (×1): not an answer: An email address, not a data serialization format.
+- simpleSymbolContainer (×1): not an answer: A code identifier, not a data serialization format.
+- sketchometry&uni-bayreuth.de (×1): not an answer: An email address, not a data serialization format.
+- sladkihartem2013&gmail.com (×1): not an answer: An email address, not a data serialization format.
+- song-devel&lists.utah.edu (×1): not an answer: An email address, not a data serialization format.
+- stephen.berard&outlook.com (×1): not an answer: An email address, not a data serialization format.
+- steve.hattersley&dolby.com (×1): not an answer: An email address, not a data serialization format.
+- stgigamovement&yahoo.com (×1): not an answer: An email address, not a data serialization format.
+- subsection 1.4 (×1): not an answer: A document heading, not a data serialization format.
+- subsection 1.5 (×1): not an answer: A document heading, not a data serialization format.
+- subsection 3.1 (×1): not an answer: A document heading, not a data serialization format.
+- subsection 7.2 (×1): not an answer: A document heading, not a data serialization format.
+- subsection 8.2 (×1): not an answer: A document heading, not a data serialization format.
+- subsubsection 4.2.1 (×1): not an answer: A document heading, not a data serialization format.
+- sugimoto&sz.sel.fujitsu.co.jp (×1): not an answer: An email address, not a data serialization format.
+- sugimototi&noanet.nttdata.co.jp (×1): not an answer: An email address, not a data serialization format.
+- sukizaki&soundnet.yamaha.co.jp (×1): not an answer: An email address, not a data serialization format.
+- support&electroniczombie.com (×1): not an answer: An email address, not a data serialization format.
+- sysadmin&opcfoundation.org (×1): not an answer: An email address, not a format.
+- takaha&beat.yamaha.co.jp (×1): not an answer: An email address, not a format.
+- takashi.matsumoto&fujixerox.co.jp (×1): not an answer: An email address, not a format.
+- takatomo.wakibayashi&fujixerox.co.jp (×1): not an answer: An email address, not a format.
+- talk page (×1): not an answer: Wiki page text, not a format.
+- tamp-apex-update-confirm (×1): not an answer: A TAMP protocol message name, not a serialization format.
+- tamp-community-update-confirm (×1): not an answer: A TAMP protocol message name, not a serialization format.
+- tamp-sequence-adjust-confirm (×1): not an answer: A TAMP protocol message name, not a serialization format.
+- technical-comments&mail.openmobilealliance.org (×1): not an answer: A mailing-list address, not a format.
+- technical-comments&openmobilealliance.org (×1): not an answer: A mailing-list address, not a format.
+- text/1d-interleaved-parityfec (×1): not an answer: A MIME type for an error-correction payload, not serialization of structured data.
+- text/RED (×1): not an answer: A MIME type for redundant audio payloads, not a serialization format.
+- text/SGML (×1): the model's name 'SGML' is already in the bank: SGML is a standard text-based metalanguage for encoding structured data (ISO 8879).
+- text/provenance-notation (×1): the model's name 'PROV-N' is **in the Inbox only: still rejected in play**: PROV-N is the W3C textual notation serializing the PROV provenance data model.
+- text/prs.fallenstein.rst (×1): not an answer: reStructuredText is a document markup format, not a data serialization format.
+- text/tab-separated-values (×1): the model's name 'TSV' is already in the bank: Tab-separated values is a named text format for tabular data.
+- text/vnd.DMClientScript (×1): **to the Inbox** (judge unsure) as text/vnd.DMClientScript (heisenbug): Unrecognised vendor MIME type; cannot confirm it is a data serialization format.
+- text/vnd.IPTC.NITF (×1): **to the Inbox** as NITF (heisenbug): News Industry Text Format is an IPTC XML-based standard for encoding news content.
+- text/vnd.IPTC.NewsML (×1): **to the Inbox** as NewsML (heisenbug): NewsML-G2 is an IPTC XML standard for exchanging structured news data.
+- text/vnd.debian.copyright (×1): **to the Inbox** as DEP-5 (heisenbug): DEP-5 is Debian's machine-readable copyright format, a named RFC 822-style structured text format.
+- text/vnd.esmertec.theme-descriptor (×1): **to the Inbox** (judge unsure) as text/vnd.esmertec.theme-descriptor (heisenbug): Unrecognised vendor MIME type; cannot confirm it is a data serialization format.
+- text/vnd.familysearch.gedcom (×1): the model's name 'GEDCOM' is already in the bank: GEDCOM is a text-based genealogy data exchange format.
+- text/vnd.motorola.reflex (×1): **to the Inbox** (judge unsure) as text/vnd.motorola.reflex (heisenbug): Unrecognised vendor MIME type; cannot confirm it is a data serialization format.
+- text/vnd.ms-mediapackage (×1): **to the Inbox** (judge unsure) as text/vnd.ms-mediapackage (heisenbug): Unrecognised vendor MIME type; cannot confirm it is a data serialization format.
+- text/vnd.net2phone.commcenter.command (×1): **to the Inbox** (judge unsure) as text/vnd.net2phone.commcenter.command (heisenbug): Unrecognised vendor MIME type; cannot confirm it is a data serialization format.
+- text/vnd.radisys.msml-basic-layout (×1): not an answer: A MIME type for an application-specific MSML media-server layout document, not a general data serialization format.
+- text/vnd.senx.warpscript (×1): not an answer: A MIME type for WarpScript, a scripting language for Warp 10, not a serialization format.
+- text/vnd.si.uricatalogue (×1): **to the Inbox** (judge unsure) as text/vnd.si.uricatalogue (race): A registered MIME type for a URI catalogue; I cannot confirm it is a general serialization format.
+- text/vnd.sun.j2me.app-descriptor (×1): not an answer: A MIME type for the JAD application descriptor, a Java ME metadata file rather than a general serialization format.
+- text/vnd.trolltech.linguist (×1): not an answer: A MIME type for Qt Linguist translation (.ts) files, an application-specific XML document rather than a general serialization format.
+- text/xml-external-parsed-entity (×1): not an answer: A MIME type for an XML external parsed entity, not a named serialization format.
+- tgotoh&cadamsystems.co.jp (×1): not an answer: An email address, not a format.
+- the following issues (×1): not an answer: Page text, not a format.
+- theelectricrainbowcompany&proton.me (×1): not an answer: An email address, not a format.
+- thomas&blueiceresearch.com (×1): not an answer: An email address, not a format.
+- thomas.fossati&linaro.org (×1): not an answer: An email address, not a format.
+- tim.fisher&indiepath.com (×1): not an answer: An email address, not a format.
+- tim.macdonald&actf.com.au (×1): not an answer: An email address, not a format.
+- tmcginty&dma.isg.mot.com (×1): not an answer: An email address, not a format.
+- togashi&ai.cs.fujitsu.co.jp (×1): not an answer: An email address, not a format.
+- torben.markussen&oms-group.org (×1): not an answer: An email address, not a format.
+- trust-mark-delegation+jwt (×1): not an answer: A media type for an OpenID Federation trust-mark claim set, not a general serialization format.
+- trust-mark-status-response+jwt (×1): not an answer: A media type for an OpenID Federation trust-mark status response, not a general serialization format.
+- tyamamoto&asc.yamaha.co.jp (×1): not an answer: An email address, not a format.
+- uwe.rauschenbach&nokia.com (×1): not an answer: An email address, not a format.
+- verifiably mention (×1): not an answer: Page text, not a format.
+- verification needed (×1): not an answer: Page text, not a format.
+- video/1d-interleaved-parityfec (×1): not an answer: A MIME type for an RFC 5109 forward-error-correction payload, not a serialization format.
+- video/AV1 (×1): not an answer: A MIME type for the AV1 video codec, not a serialization format.
+- video/BMPEG (×1): not an answer: No such format; a misspelling of MPEG-style video types.
+- video/BT656 (×1): not an answer: A video MIME type for the ITU-R BT.656 video interface, not a data serialization format.
+- video/CelB (×1): not an answer: A video MIME type for the Cell B video codec, not a data serialization format.
+- video/DV (×1): not an answer: A video MIME type for the DV digital video format, not a data serialization format.
+- video/FFV1 (×1): not an answer: A video MIME type for the FFV1 lossless video codec, not a data serialization format.
+- video/H261 (×1): not an answer: A video MIME type for the H.261 video codec, not a data serialization format.
+- video/H263 (×1): not an answer: A video MIME type for the H.263 video codec, not a data serialization format.
+- video/H263-1998 (×1): not an answer: A video MIME type for an H.263 version, not a data serialization format.
+- video/H263-2000 (×1): not an answer: A video MIME type for an H.263 version, not a data serialization format.
+- video/H264 (×1): not an answer: A video MIME type for the H.264 video codec, not a data serialization format.
+- video/H264-RCDO (×1): not an answer: A video MIME type for an H.264 variant, not a data serialization format.
+- video/H264-SVC (×1): not an answer: A video MIME type for the scalable H.264 extension, not a data serialization format.
+- video/H265 (×1): not an answer: A video MIME type for the H.265 video codec, not a data serialization format.
+- video/H266 (×1): not an answer: A video MIME type for the H.266 video codec, not a data serialization format.
+- video/JPEG (×1): not an answer: A video MIME type for motion JPEG, not a data serialization format.
+- video/MP1S (×1): not an answer: A video MIME type for an MPEG-1 system stream, not a data serialization format.
+- video/MP2P (×1): not an answer: A video MIME type for an MPEG-2 program stream, not a data serialization format.
+- video/MP2T (×1): not an answer: A video MIME type for an MPEG-2 transport stream, not a data serialization format.
+- video/MP4V-ES (×1): not an answer: A video MIME type for MPEG-4 elementary video streams, not a data serialization format.
+- video/MPV (×1): not an answer: A video MIME type for MPEG video elementary streams, not a data serialization format.
+- video/SMPTE292M (×1): not an answer: A video MIME type for the SMPTE 292M HD-SDI video interface, not a data serialization format.
+- video/VP8 (×1): not an answer: A video MIME type for the VP8 video codec, not a data serialization format.
+- video/VP9 (×1): not an answer: A video MIME type for the VP9 video codec, not a data serialization format.
+- video/vnd.CCTV (×1): not an answer: A vendor-specific video MIME subtype, not a data serialization format.
+- video/vnd.blockfact.factv (×1): not an answer: A vendor-specific video MIME subtype, not a data serialization format.
+- video/vnd.directv.mpeg-tts (×1): not an answer: A vendor-specific video MIME subtype for an MPEG transport stream, not a data serialization format.
+- video/vnd.iptvforum.1dparityfec-1010 (×1): not an answer: A MIME type for a video forward-error-correction scheme, not a format for encoding structured data.
+- video/vnd.iptvforum.1dparityfec-2005 (×1): not an answer: A MIME type for a video forward-error-correction scheme, not a format for encoding structured data.
+- video/vnd.iptvforum.2dparityfec-1010 (×1): not an answer: A MIME type for a video forward-error-correction scheme, not a format for encoding structured data.
+- video/vnd.iptvforum.2dparityfec-2005 (×1): not an answer: A MIME type for a video forward-error-correction scheme, not a format for encoding structured data.
+- video/vnd.iptvforum.ttsavc (×1): not an answer: A MIME type for an IPTV video stream, not a structured-data serialization format.
+- video/vnd.iptvforum.ttsmpeg2 (×1): not an answer: A MIME type for an IPTV video stream, not a structured-data serialization format.
+- video/vnd.motorola.video (×1): not an answer: A MIME type for a video stream, not a structured-data serialization format.
+- video/vnd.motorola.videop (×1): not an answer: A MIME type for a video stream, not a structured-data serialization format.
+- video/vnd.ms-playready.media.pyv (×1): not an answer: A MIME type for a Microsoft PlayReady protected video, not a structured-data serialization format.
+- video/vnd.nokia.interleaved-multimedia (×1): not an answer: A MIME type for an interleaved multimedia video stream, not a structured-data serialization format.
+- video/vnd.nokia.videovoip (×1): not an answer: A MIME type for a video-over-IP stream, not a structured-data serialization format.
+- video/vnd.radgamettools.bink (×1): not an answer: The MIME type for Bink Video, a video codec rather than a structured-data serialization format.
+- video/vnd.radgamettools.smacker (×1): not an answer: The MIME type for Smacker, a video codec rather than a structured-data serialization format.
+- video/vnd.sealedmedia.softseal.mov (×1): not an answer: A MIME type for a DRM-wrapped QuickTime video, not a structured-data serialization format.
+- view the build logs (×1): not an answer: A phrase of instructions, not the name of any format.
+- vladimir.alexiev&ontotext.com (×1): not an answer: An email address, not a data format.
+- vladimir.levantovsky&monotypeimaging.com (×1): not an answer: An email address, not a data format.
+- vnd.1000minds.decision-model+xml (×1): **to the Inbox** as 1000minds Decision Model XML (heisenbug): A registered vendor XML media type for a decision-model document, so it is a named text format for structured data.
+- vnd.3M.Post-it-Notes (×1): **to the Inbox** (judge unsure) as vnd.3M.Post-it-Notes (heisenbug): A registered vendor MIME type for Post-it Notes files, but I cannot tell whether it counts as a structured-data serialization format.
+- vnd.3gpp-prose-pc3ach+xml (×1): **to the Inbox** as 3GPP ProSe PC3ACH XML (heisenbug): A registered 3GPP XML media type for ProSe PC3ACH messages, so it is a named text format for structured data.
+- vnd.3gpp-prose-pc3ch+xml (×1): **to the Inbox** as 3GPP ProSe PC3CH XML (heisenbug): A registered 3GPP XML media type for ProSe PC3CH messages, so it is a named text format for structured data.
+- vnd.3gpp-v2x-local-service-information (×1): **to the Inbox** (judge unsure) as vnd.3gpp-v2x-local-service-information (heisenbug): A 3GPP V2X media type whose encoding and purpose I cannot confirm as a serialization format.
+- vnd.3gpp.5gsa2x-local-service-information (×1): **to the Inbox** (judge unsure) as vnd.3gpp.5gsa2x-local-service-information (heisenbug): A 3GPP 5G V2X media type whose encoding and purpose I cannot confirm as a serialization format.
+- vnd.3gpp.5gsv2x-local-service-information (×1): **to the Inbox** (judge unsure) as vnd.3gpp.5gsv2x-local-service-information (heisenbug): A 3GPP 5G V2X media type whose encoding and purpose I cannot confirm as a serialization format.
+- vnd.3gpp.GMOP+xml (×1): **to the Inbox** as 3GPP GMOP XML (heisenbug): A registered 3GPP XML media type, so it is a named text format for structured data.
+- vnd.3gpp.SRVCC-info+xml (×1): **to the Inbox** as vnd.3gpp.SRVCC-info+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded SRVCC information payload used in transport.
+- vnd.3gpp.access-transfer-events+xml (×1): **to the Inbox** as vnd.3gpp.access-transfer-events+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded access transfer events document.
+- vnd.3gpp.current-location-discovery+xml (×1): **to the Inbox** as vnd.3gpp.current-location-discovery+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded current location discovery payload.
+- vnd.3gpp.interworking-data (×1): **to the Inbox** as vnd.3gpp.interworking-data (heisenbug): IANA-registered 3GPP media type for interworking data encoded for transport.
+- vnd.3gpp.mc-signalling-ear (×1): **to the Inbox** as vnd.3gpp.mc-signalling-ear (heisenbug): IANA-registered 3GPP media type for mission-critical signalling (EAR) payloads.
+- vnd.3gpp.mcdata-affiliation-command+xml (×1): **to the Inbox** as vnd.3gpp.mcdata-affiliation-command+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCData affiliation command.
+- vnd.3gpp.mcdata-info+xml (×1): **to the Inbox** as vnd.3gpp.mcdata-info+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCData information document.
+- vnd.3gpp.mcdata-msgstore-ctrl-request+xml (×1): **to the Inbox** as vnd.3gpp.mcdata-msgstore-ctrl-request+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCData message store control request.
+- vnd.3gpp.mcdata-regroup+xml (×1): **to the Inbox** as vnd.3gpp.mcdata-regroup+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCData regroup payload.
+- vnd.3gpp.mcdata-service-config+xml (×1): **to the Inbox** as vnd.3gpp.mcdata-service-config+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCData service configuration document.
+- vnd.3gpp.mcdata-signalling (×1): **to the Inbox** as vnd.3gpp.mcdata-signalling (heisenbug): IANA-registered 3GPP media type for MCData signalling payloads.
+- vnd.3gpp.mcdata-ue-config+xml (×1): **to the Inbox** as vnd.3gpp.mcdata-ue-config+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCData UE configuration document.
+- vnd.3gpp.mcdata-user-profile+xml (×1): **to the Inbox** as vnd.3gpp.mcdata-user-profile+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCData user profile document.
+- vnd.3gpp.mcptt-affiliation-command+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-affiliation-command+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT affiliation command.
+- vnd.3gpp.mcptt-floor-request+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-floor-request+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT floor request message.
+- vnd.3gpp.mcptt-location-info+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-location-info+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT location information document.
+- vnd.3gpp.mcptt-mbms-usage-info+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-mbms-usage-info+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT MBMS usage information document.
+- vnd.3gpp.mcptt-regroup+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-regroup+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT regroup payload.
+- vnd.3gpp.mcptt-service-config+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-service-config+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT service configuration document.
+- vnd.3gpp.mcptt-signed+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-signed+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded signed MCPTT message.
+- vnd.3gpp.mcptt-ue-config+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-ue-config+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT UE configuration document.
+- vnd.3gpp.mcptt-ue-init-config+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-ue-init-config+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT UE initial configuration document.
+- vnd.3gpp.mcptt-user-profile+xml (×1): **to the Inbox** as vnd.3gpp.mcptt-user-profile+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCPTT user profile document.
+- vnd.3gpp.mcs-location-user-config+xml (×1): **to the Inbox** as vnd.3gpp.mcs-location-user-config+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCS location user configuration document.
+- vnd.3gpp.mcvideo-affiliation-command+xml (×1): **to the Inbox** as vnd.3gpp.mcvideo-affiliation-command+xml (heisenbug): IANA-registered 3GPP media type for an XML-encoded MCVideo affiliation command.
+- vnd.3gpp.mcvideo-info+xml (×1): not an answer: A 3GPP MIME type naming one application schema, not a generic serialization format; the encoding is just XML.
+- vnd.3gpp.mcvideo-location-info+xml (×1): not an answer: A 3GPP MIME type for an application-specific XML document, not a generic serialization format.
+- vnd.3gpp.mcvideo-mbms-usage-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML payload schema, not a generic serialization format.
+- vnd.3gpp.mcvideo-regroup+xml (×1): not an answer: A 3GPP MIME type for an application-specific XML document, not a generic serialization format.
+- vnd.3gpp.mcvideo-service-config+xml (×1): not an answer: A 3GPP MIME type for a specific XML configuration schema, not a generic serialization format.
+- vnd.3gpp.mcvideo-transmission-request+xml (×1): not an answer: A 3GPP MIME type for an application-specific XML message, not a generic serialization format.
+- vnd.3gpp.mcvideo-ue-config+xml (×1): not an answer: A 3GPP MIME type for a specific XML configuration document, not a generic serialization format.
+- vnd.3gpp.mcvideo-user-profile+xml (×1): not an answer: A 3GPP MIME type for an application-specific XML profile schema, not a generic serialization format.
+- vnd.3gpp.pinapp-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML information document, not a generic serialization format.
+- vnd.3gpp.seal-app-comm-requirements-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML schema, not a generic serialization format.
+- vnd.3gpp.seal-data-delivery-info+cbor (×1): not an answer: A 3GPP MIME type naming one application payload carried in CBOR, not CBOR itself as a named format.
+- vnd.3gpp.seal-data-delivery-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML payload schema, not a generic serialization format.
+- vnd.3gpp.seal-group-doc+xml (×1): not an answer: A 3GPP MIME type for a specific XML group document schema, not a generic serialization format.
+- vnd.3gpp.seal-location-info+cbor (×1): not an answer: A 3GPP MIME type naming one application payload carried in CBOR, not CBOR itself as a named format.
+- vnd.3gpp.seal-location-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML location schema, not a generic serialization format.
+- vnd.3gpp.seal-mbms-usage-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML usage-info schema, not a generic serialization format.
+- vnd.3gpp.seal-mbs-usage-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML usage-info schema, not a generic serialization format.
+- vnd.3gpp.seal-network-QoS-management-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML QoS schema, not a generic serialization format.
+- vnd.3gpp.seal-network-resource-info+cbor (×1): not an answer: A 3GPP MIME type naming one application payload carried in CBOR, not CBOR itself as a named format.
+- vnd.3gpp.seal-store-forward-events-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML events schema, not a generic serialization format.
+- vnd.3gpp.seal-ue-config-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML configuration schema, not a generic serialization format.
+- vnd.3gpp.seal-unicast-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML information schema, not a generic serialization format.
+- vnd.3gpp.seal-user-profile-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML profile schema, not a generic serialization format.
+- vnd.3gpp.state-and-event-info+xml (×1): not an answer: A 3GPP MIME type for a specific XML state/event schema, not a generic serialization format.
+- vnd.3lightssoftware.imagescal (×1): **to the Inbox** (judge unsure) as vnd.3lightssoftware.imagescal (heisenbug): A vendor MIME type I don't recognise well enough to confirm; it looks like an application image format rather than a serialization format.
+- vnd.4SB (×1): **to the Inbox** (judge unsure) as vnd.4SB (heisenbug): Unrecognised vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.BCG.TrustDeclaration (×1): **to the Inbox** (judge unsure) as vnd.BCG.TrustDeclaration (heisenbug): Unrecognised vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.CCTV (×1): **to the Inbox** (judge unsure) as vnd.CCTV (heisenbug): Unrecognised vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.CELP (×1): not an answer: A MIME type for the CELP speech codec, which is audio coding, not a data serialization format.
+- vnd.DMClientScript (×1): **to the Inbox** (judge unsure) as vnd.DMClientScript (heisenbug): Unrecognised device-management script MIME subtype; cannot confirm it is a serialization format.
+- vnd.FloGraphIt (×1): **to the Inbox** (judge unsure) as vnd.FloGraphIt (heisenbug): Unrecognised vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.HandHeld-Entertainment+xml (×1): **to the Inbox** as HandHeld Entertainment eXML (heisenbug): A named XML-based eBook content format from HandHeld Entertainment.
+- vnd.IPTC.NITF (×1): the model's name 'NITF' is **in the Inbox only: still rejected in play**: News Industry Text Format, an XML-based markup standard for news content from the IPTC.
+- vnd.IPTC.NewsML (×1): the model's name 'NewsML' is **in the Inbox only: still rejected in play**: NewsML is an XML-based news markup standard from the IPTC (NewsML-G2).
+- vnd.Kinar (×1): **to the Inbox** (judge unsure) as vnd.Kinar (heisenbug): Unrecognised vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.MFER (×1): the model's name 'MFER' is **in the Inbox only: still rejected in play**: Medical Waveform Format Encoding Rules, a standard binary encoding for medical waveform data (ISO/IEEE 11073-10101).
+- vnd.Mobius.DAF (×1): not an answer: A proprietary Mobius application file format, not a general data serialization format.
+- vnd.Mobius.DIS (×1): not an answer: A proprietary Mobius application file format, not a general data serialization format.
+- vnd.Mobius.MBK (×1): not an answer: A proprietary Mobius application file format, not a general data serialization format.
+- vnd.Mobius.MQY (×1): not an answer: A proprietary Mobius application file format, not a general data serialization format.
+- vnd.Mobius.MSL (×1): not an answer: A proprietary Mobius application file format, not a general data serialization format.
+- vnd.Mobius.PLC (×1): not an answer: A proprietary Mobius application file format, not a general data serialization format.
+- vnd.Mobius.TXF (×1): not an answer: A proprietary Mobius application file format, not a general data serialization format.
+- vnd.Quark.QuarkXPress (×1): not an answer: The QuarkXPress document file format, a proprietary page-layout format rather than a serialization format.
+- vnd.R74n.sandboxels+json (×1): **to the Inbox** (judge unsure) as vnd.R74n.sandboxels+json (heisenbug): A game-specific JSON save format; cannot confirm it is a named serialization format.
+- vnd.RenLearn.rlprint (×1): **to the Inbox** (judge unsure) as vnd.RenLearn.rlprint (heisenbug): Unrecognised vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.SimTech-MindMapper (×1): not an answer: The MindMapper mind-map document format, a proprietary application file rather than a serialization format.
+- vnd.abdalsecuritygroup.lockbox (×1): **to the Inbox** (judge unsure) as vnd.abdalsecuritygroup.lockbox (heisenbug): Unrecognised vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.acm.addressxfer+json (×1): **to the Inbox** (judge unsure) as vnd.acm.addressxfer+json (heisenbug): Unrecognised JSON-based vendor MIME subtype; cannot confirm it names a serialization format.
+- vnd.adobe.formscentral.fcdt (×1): **to the Inbox** (judge unsure) as vnd.adobe.formscentral.fcdt (heisenbug): Adobe FormsCentral MIME subtype I cannot confidently identify as a serialization format.
+- vnd.adobe.partial-upload (×1): not an answer: Adobe media type for a partial upload, not a data serialization format.
+- vnd.afpc.afplinedata-pagedef (×1): not an answer: IBM AFP print resource type, a print stream component rather than a serialization format.
+- vnd.afpc.cmoca-cmresource (×1): not an answer: IBM AFP print resource type, not a data serialization format.
+- vnd.afpc.modca-mediummap (×1): not an answer: IBM MO:DCA print structure, not a data serialization format.
+- vnd.afpc.modca-objectcontainer (×1): not an answer: IBM MO:DCA print structure, not a data serialization format.
+- vnd.afpc.modca-pagesegment (×1): not an answer: IBM MO:DCA print structure, not a data serialization format.
+- vnd.airzip.accelerator.azv (×1): not an answer: AirZip compressed file type, not a serialization format.
+- vnd.airzip.filesecure.azf (×1): not an answer: AirZip encrypted file type, not a serialization format.
+- vnd.airzip.filesecure.azs (×1): not an answer: AirZip encrypted file type, not a serialization format.
+- vnd.americandynamics.acc (×1): not an answer: Vendor-specific file type for American Dynamics equipment, not a serialization format.
+- vnd.anser-web-certificate-issue-initiation (×1): not an answer: Certificate issuance message type, not a data serialization format.
+- vnd.antix.game-component (×1): not an answer: Game asset type from Antix, not a serialization format.
+- vnd.apache.thrift.binary (×1): the model's name 'Apache Thrift Binary Protocol' is **in the Inbox only: still rejected in play**: Thrift's binary wire encoding for structured data, a named serialization format.
+- vnd.apache.thrift.compact (×1): the model's name 'Apache Thrift Compact Protocol' is **in the Inbox only: still rejected in play**: Thrift's compact binary encoding for structured data, a named serialization format.
+- vnd.apothekende.reservation+json (×1): not an answer: Vendor-specific document type on JSON, not a named serialization format.
+- vnd.artisan&clanofartisans.com (×1): not an answer: Looks like a domain name, not a serialization format.
+- vnd.as207960.vas.config+jer (×1): **to the Inbox** (judge unsure) as vnd.as207960.vas.config+jer (heisenbug): Vendor schema type using JER (ASN.1 JSON Encoding Rules), but unclear whether it counts as a named format.
+- vnd.as207960.vas.config+uper (×1): **to the Inbox** (judge unsure) as vnd.as207960.vas.config+uper (heisenbug): Vendor schema type using UPER (ASN.1 Unaligned PER), but unclear whether it counts as a named format.
+- vnd.as207960.vas.tap+jer (×1): **to the Inbox** (judge unsure) as vnd.as207960.vas.tap+jer (heisenbug): Vendor schema type using JER (ASN.1 JSON Encoding Rules), but unclear whether it counts as a named format.
+- vnd.as207960.vas.tap+uper (×1): **to the Inbox** (judge unsure) as vnd.as207960.vas.tap+uper (heisenbug): Vendor schema type using UPER (ASN.1 Unaligned PER), but unclear whether it counts as a named format.
+- vnd.astraea-software.iota (×1): **to the Inbox** (judge unsure) as vnd.astraea-software.iota (heisenbug): Unfamiliar vendor type from Astraea Software; cannot tell whether it is a serialization format.
+- vnd.belightsoft.lhzd+zip (×1): not an answer: Compressed archive type from Belightsoft, not a serialization format.
+- vnd.belightsoft.lhzl+zip (×1): not an answer: Compressed archive type from Belightsoft, not a serialization format.
+- vnd.blink-idb-value-wrapper (×1): **to the Inbox** as Blink IDB value wrapper (heisenbug): Chromium/Blink internal wrapper format for serializing IndexedDB values.
+- vnd.cendio.thinlinc.clientconf (×1): not an answer: ThinLinc client configuration type, not a serialization format.
+- vnd.century-systems.tcp_stream (×1): **to the Inbox** (judge unsure) as vnd.century-systems.tcp_stream (heisenbug): Unrecognised vendor stream media type; I cannot confirm it is a named serialization format.
+- vnd.chipnuts.karaoke-mmd (×1): **to the Inbox** (judge unsure) as Chipnuts Karaoke MMD (heisenbug): Karaoke file type; unclear whether it counts as a general structured-data serialization format.
+- vnd.citationstyles.style+xml (×1): **to the Inbox** as Citation Style Language (CSL) (race): CSL citation style files are a named XML-based format for encoding structured style data.
+- vnd.cluetrust.cartomobile-config (×1): **to the Inbox** (judge unsure) as vnd.cluetrust.cartomobile-config (heisenbug): Unrecognised vendor configuration media type; cannot confirm it is a named format.
+- vnd.cluetrust.cartomobile-config-pkg (×1): **to the Inbox** (judge unsure) as vnd.cluetrust.cartomobile-config-pkg (heisenbug): Unrecognised vendor package media type; cannot confirm it is a named format.
+- vnd.cmmf-configuration-information+json (×1): **to the Inbox** (judge unsure) as vnd.cmmf-configuration-information+json (heisenbug): Unrecognised JSON-based vendor media type; cannot confirm it is a named format.
+- vnd.cmmf-encoder-configuration+json (×1): **to the Inbox** (judge unsure) as vnd.cmmf-encoder-configuration+json (heisenbug): Unrecognised JSON-based vendor media type; cannot confirm it is a named format.
+- vnd.cncf.helm.chart.content.v1.tar+gzip (×1): not an answer: Media type for a Helm chart archive layer, a package rather than a named serialization format.
+- vnd.cncf.helm.chart.provenance.v1.prov (×1): not an answer: Helm chart provenance signature file, not a named serialization format.
+- vnd.cncf.helm.config.v1+json (×1): not an answer: Helm config blob that is just generic JSON, not a named format of its own.
+- vnd.codynamicslab.latchdoc (×1): **to the Inbox** (judge unsure) as vnd.codynamicslab.latchdoc (heisenbug): Unrecognised vendor document type; cannot confirm it is a named format.
+- vnd.collabio.xodocuments.document (×1): **to the Inbox** (judge unsure) as vnd.collabio.xodocuments.document (heisenbug): Collabio office document type; unclear whether a product document format counts as a serialization format.
+- vnd.collabio.xodocuments.document-template (×1): **to the Inbox** (judge unsure) as vnd.collabio.xodocuments.document-template (heisenbug): Collabio office template type; unclear whether it counts as a serialization format.
+- vnd.collabio.xodocuments.presentation (×1): **to the Inbox** (judge unsure) as vnd.collabio.xodocuments.presentation (heisenbug): Collabio office presentation type; unclear whether it counts as a serialization format.
+- vnd.collabio.xodocuments.presentation-template (×1): **to the Inbox** (judge unsure) as vnd.collabio.xodocuments.presentation-template (heisenbug): Collabio office presentation template type; unclear whether it counts as a serialization format.
+- vnd.collabio.xodocuments.spreadsheet (×1): **to the Inbox** (judge unsure) as vnd.collabio.xodocuments.spreadsheet (heisenbug): Collabio office spreadsheet type; unclear whether it counts as a serialization format.
+- vnd.collabio.xodocuments.spreadsheet-template (×1): **to the Inbox** (judge unsure) as vnd.collabio.xodocuments.spreadsheet-template (heisenbug): Collabio office spreadsheet template type; unclear whether it counts as a serialization format.
+- vnd.collection.next+json (×1): **to the Inbox** (judge unsure) as vnd.collection.next+json (heisenbug): Possibly a Collection+JSON variant; cannot confirm it is a named format.
+- vnd.coreos.ignition+json (×1): the model's name 'Ignition' is **in the Inbox only: still rejected in play**: CoreOS Ignition configs are a named JSON-encoded provisioning format.
+- vnd.crick.clicker.keyboard (×1): not an answer: Crick Clicker application file type, not a named general serialization format.
+- vnd.crick.clicker.palette (×1): not an answer: Crick Clicker application file type, not a named general serialization format.
+- vnd.crick.clicker.template (×1): not an answer: Crick Clicker application file type, not a named general serialization format.
+- vnd.crick.clicker.wordbank (×1): not an answer: Crick Clicker application file type, not a named general serialization format.
+- vnd.criticaltools.wbs+xml (×1): **to the Inbox** (judge unsure) as vnd.criticaltools.wbs+xml (heisenbug): Possibly an XML work-breakdown format from Critical Tools; cannot confirm it is a named format.
+- vnd.cryptomator.encrypted (×1): not an answer: Generic media type for encrypted vault files, not a serialization format.
+- vnd.d2l.coursepackage1p0+zip (×1): **to the Inbox** (judge unsure) as vnd.d2l.coursepackage1p0+zip (heisenbug): Appears to be a D2L Brightspace course package MIME type, but I cannot confirm it is a named serialization format.
+- vnd.debian.binary-package (×1): **to the Inbox** as Debian binary package (.deb) (heisenbug): The .deb format is a documented archive format for storing and transporting package data as bytes.
+- vnd.denovo.fcselayout-link (×1): **to the Inbox** (judge unsure) as vnd.denovo.fcselayout-link (heisenbug): A vendor MIME type I cannot identify as a named data format.
+- vnd.digitalstack.document+zip (×1): **to the Inbox** (judge unsure) as vnd.digitalstack.document+zip (heisenbug): A vendor MIME type I cannot identify as a named data format.
+- vnd.dir-bi.plate-dl-nosuffix (×1): **to the Inbox** (judge unsure) as vnd.dir-bi.plate-dl-nosuffix (heisenbug): A vendor MIME type I cannot identify as a named data format.
+- vnd.doremir.scorecloud-binary-document (×1): **to the Inbox** (judge unsure) as vnd.doremir.scorecloud-binary-document (heisenbug): Refers to Doremir ScoreCloud's binary document, but I cannot confirm it is a named serialization format.
+- vnd.drawoble.drawing+zip (×1): **to the Inbox** (judge unsure) as vnd.drawoble.drawing+zip (heisenbug): A vendor MIME type I cannot identify as a named data format.
+- vnd.dvb.dash-playlist+xml (×1): **to the Inbox** as DVB-DASH playlist (heisenbug): A DVB profile of MPEG-DASH, an XML manifest format for encoding streaming structure.
+- vnd.dvb.ipdcdftnotifaccess (×1): **to the Inbox** (judge unsure) as vnd.dvb.ipdcdftnotifaccess (heisenbug): A DVB-related MIME type I cannot confirm as a named data format.
+- vnd.dvb.iptv.alfec-enhancement (×1): **to the Inbox** (judge unsure) as vnd.dvb.iptv.alfec-enhancement (heisenbug): A DVB IPTV MIME type I cannot confirm as a named data format.
+- vnd.dvb.notif-aggregate-root+xml (×1): **to the Inbox** (judge unsure) as vnd.dvb.notif-aggregate-root+xml (heisenbug): A DVB notification XML MIME type I cannot confirm as a named format.
+- vnd.dvb.notif-container+xml (×1): **to the Inbox** (judge unsure) as vnd.dvb.notif-container+xml (heisenbug): A DVB notification XML MIME type I cannot confirm as a named format.
+- vnd.dvb.notif-generic+xml (×1): **to the Inbox** (judge unsure) as vnd.dvb.notif-generic+xml (heisenbug): A DVB notification XML MIME type I cannot confirm as a named format.
+- vnd.dvb.notif-ia-msglist+xml (×1): **to the Inbox** (judge unsure) as vnd.dvb.notif-ia-msglist+xml (heisenbug): A DVB notification XML MIME type I cannot confirm as a named format.
+- vnd.dvb.notif-ia-registration-request+xml (×1): **to the Inbox** (judge unsure) as vnd.dvb.notif-ia-registration-request+xml (heisenbug): A DVB notification XML MIME type I cannot confirm as a named format.
+- vnd.dvb.notif-ia-registration-response+xml (×1): **to the Inbox** (judge unsure) as vnd.dvb.notif-ia-registration-response+xml (heisenbug): A DVB notification XML MIME type I cannot confirm as a named format.
+- vnd.easykaraoke.cdgdownload (×1): **to the Inbox** (judge unsure) as vnd.easykaraoke.cdgdownload (heisenbug): Relates to CDG karaoke files, but this download type is not clearly a named serialization format.
+- vnd.ecowin.seriesrequest (×1): **to the Inbox** (judge unsure) as vnd.ecowin.seriesrequest (heisenbug): A vendor MIME type I cannot identify as a named data format.
+- vnd.emclient.accessrequest+xml (×1): **to the Inbox** (judge unsure) as vnd.emclient.accessrequest+xml (heisenbug): A vendor XML MIME type I cannot confirm as a named format.
+- vnd.emilia.authorization-evidence-challenge+json (×1): **to the Inbox** (judge unsure) as vnd.emilia.authorization-evidence-challenge+json (heisenbug): A vendor MIME type I cannot identify as a named data format.
+- vnd.esmertec.theme-descriptor (×1): **to the Inbox** (judge unsure) as vnd.esmertec.theme-descriptor (heisenbug): A vendor MIME type I cannot identify as a named data format.
+- vnd.etsi.iptvcommand+xml (×1): **to the Inbox** (judge unsure) as vnd.etsi.iptvcommand+xml (heisenbug): An ETSI IPTV XML MIME type I cannot confirm as a named format.
+- vnd.etsi.iptvdiscovery+xml (×1): **to the Inbox** (judge unsure) as vnd.etsi.iptvdiscovery+xml (heisenbug): An ETSI IPTV XML MIME type I cannot confirm as a named format.
+- vnd.etsi.iptvprofile+xml (×1): **to the Inbox** (judge unsure) as vnd.etsi.iptvprofile+xml (heisenbug): An ETSI IPTV XML MIME type I cannot confirm as a named format.
+- vnd.etsi.iptvsad-cod+xml (×1): **to the Inbox** (judge unsure) as vnd.etsi.iptvsad-cod+xml (heisenbug): An ETSI IPTV XML MIME type I cannot confirm as a named format.
+- vnd.etsi.iptvsad-npvr+xml (×1): **to the Inbox** as ETSI IPTV SAD-NPVR XML (heisenbug): A registered ETSI XML media type for IPTV service-attachment data, so it is a named XML structured-data format.
+- vnd.etsi.iptvservice+xml (×1): **to the Inbox** as ETSI IPTV Service XML (heisenbug): A registered ETSI XML media type for IPTV service descriptions, so it is a named XML structured-data format.
+- vnd.etsi.iptvueprofile+xml (×1): **to the Inbox** as ETSI IPTV UE Profile XML (heisenbug): A registered ETSI XML media type for IPTV user-equipment profiles, so it is a named XML structured-data format.
+- vnd.etsi.overload-control-policy-dataset+xml (×1): **to the Inbox** as ETSI Overload Control Policy Dataset XML (heisenbug): A registered ETSI XML media type for telecom overload-control policy data, so it is a named XML structured-data format.
+- vnd.etsi.timestamp-token (×1): **to the Inbox** (judge unsure) as vnd.etsi.timestamp-token (heisenbug): An ETSI timestamp token media type, but I cannot confirm it is a named serialization format rather than a single signed token.
+- vnd.eu.kasparian.car+json (×1): **to the Inbox** (judge unsure) as vnd.eu.kasparian.car+json (heisenbug): I do not recognise this vendor JSON type, so I cannot tell whether it is a named format.
+- vnd.evdelion.utlagg+json (×1): **to the Inbox** (judge unsure) as vnd.evdelion.utlagg+json (heisenbug): I do not recognise this vendor JSON type, so I cannot tell whether it is a named format.
+- vnd.excelano.slipcase+zip (×1): **to the Inbox** (judge unsure) as vnd.excelano.slipcase+zip (heisenbug): I do not recognise this vendor zip-based type, so I cannot tell whether it is a named format.
+- vnd.exstream-empower+zip (×1): **to the Inbox** (judge unsure) as vnd.exstream-empower+zip (heisenbug): This looks like an Exstream Empower output package, but I cannot confirm it is a named serialization format.
+- vnd.familysearch.gedcom+zip (×1): **to the Inbox** as GEDCOM (zipped) (race): A zipped GEDCOM genealogy file, and GEDCOM is a named text format for structured family data.
+- vnd.fiduswriter.book+zip (×1): **to the Inbox** (judge unsure) as vnd.fiduswriter.book+zip (heisenbug): This is a Fidus Writer book archive type, but I cannot confirm it counts as a named serialization format.
+- vnd.fiduswriter.template+zip (×1): **to the Inbox** (judge unsure) as vnd.fiduswriter.template+zip (heisenbug): This is a Fidus Writer template archive type, but I cannot confirm it counts as a named serialization format.
+- vnd.firemonkeys.cloudcell (×1): **to the Inbox** (judge unsure) as vnd.firemonkeys.cloudcell (heisenbug): I do not recognise this type, so I cannot tell whether it is a named format.
+- vnd.fujifilm.fb.docuworks (×1): **to the Inbox** (judge unsure) as vnd.fujifilm.fb.docuworks (heisenbug): This is a DocuWorks document type, but I cannot confirm a proprietary document format counts as a serialization format.
+- vnd.fujifilm.fb.docuworks.binder (×1): **to the Inbox** (judge unsure) as vnd.fujifilm.fb.docuworks.binder (heisenbug): This is a DocuWorks binder type, but I cannot confirm a proprietary container format counts as a serialization format.
+- vnd.fujifilm.fb.docuworks.container (×1): **to the Inbox** (judge unsure) as vnd.fujifilm.fb.docuworks.container (heisenbug): This is a DocuWorks container type, but I cannot confirm a proprietary container format counts as a serialization format.
+- vnd.fujixerox.ART-EX (×1): **to the Inbox** (judge unsure) as vnd.fujixerox.ART-EX (heisenbug): This is a Fuji Xerox ART print-format type, but I cannot confirm it counts as a serialization format.
+- vnd.fujixerox.ART4 (×1): **to the Inbox** (judge unsure) as vnd.fujixerox.ART4 (heisenbug): This is a Fuji Xerox ART print-format type, but I cannot confirm it counts as a serialization format.
+- vnd.fujixerox.HBPL (×1): **to the Inbox** (judge unsure) as vnd.fujixerox.HBPL (heisenbug): This is a Fuji Xerox print-language type, but I cannot confirm it counts as a serialization format.
+- vnd.fujixerox.docuworks.binder (×1): **to the Inbox** (judge unsure) as vnd.fujixerox.docuworks.binder (heisenbug): This is a DocuWorks binder type, but I cannot confirm a proprietary container format counts as a serialization format.
+- vnd.fujixerox.docuworks.container (×1): **to the Inbox** (judge unsure) as vnd.fujixerox.docuworks.container (heisenbug): This is a DocuWorks container type, but I cannot confirm a proprietary container format counts as a serialization format.
+- vnd.fujixerox.edmics-mmr (×1): **to the Inbox** (judge unsure) as vnd.fujixerox.edmics-mmr (heisenbug): This looks like an EDMICS image type with MMR compression, but I cannot confirm it counts as a serialization format.
+- vnd.fujixerox.edmics-rlc (×1): **to the Inbox** (judge unsure) as vnd.fujixerox.edmics-rlc (heisenbug): This looks like an EDMICS image type with run-length coding, but I cannot confirm it counts as a serialization format.
+- vnd.gentoo.catmetadata+xml (×1): **to the Inbox** as Gentoo catmetadata XML (heisenbug): The Gentoo category metadata.xml format is a named XML structured-data format.
+- vnd.gentoo.pkgmetadata+xml (×1): **to the Inbox** as Gentoo pkgmetadata XML (race): The Gentoo package metadata.xml format is a named XML structured-data format.
+- vnd.geovirtuallis.geov+zip (×1): **to the Inbox** (judge unsure) as vnd.geovirtuallis.geov+zip (heisenbug): Possibly a GeoVirtuaLis zipped geospatial format, but I cannot confirm it.
+- vnd.globalplatform.card-content-mgt (×1): not an answer: A GlobalPlatform card-management message type, not a named serialization format.
+- vnd.globalplatform.card-content-mgt-response (×1): not an answer: A GlobalPlatform card-management response message type, not a named serialization format.
+- vnd.gnu.taler.exchange+json (×1): not an answer: A GNU Taler API JSON message type, not a named serialization format.
+- vnd.gnu.taler.merchant+json (×1): not an answer: A GNU Taler API JSON message type, not a named serialization format.
+- vnd.godot.project.binary (×1): **to the Inbox** (judge unsure) as vnd.godot.project.binary (race): Probably a Godot binary project file type, but I am not certain it is a named format.
+- vnd.godot.resource.binary (×1): **to the Inbox** as Godot binary resource (race): Godot's binary resource (.res) format for serializing engine resources.
+- vnd.google-earth.kml+xml (×1): the model's name 'KML' is **in the Inbox only: still rejected in play**: Keyhole Markup Language, an XML format for geographic data.
+- vnd.gov.sk.xmldatacontainer+xml (×1): **to the Inbox** as XML Data Container (heisenbug): A Slovak e-government XML data container format.
+- vnd.groove-identity-message (×1): **to the Inbox** (judge unsure) as vnd.groove-identity-message (heisenbug): Likely a Microsoft Groove identity message type, but I cannot confirm it is a named serialization format.
+- vnd.groove-tool-template (×1): **to the Inbox** (judge unsure) as vnd.groove-tool-template (heisenbug): Possibly a Microsoft Groove tool template format, but I cannot confirm it.
+- vnd.hp-HPGL (×1): not an answer: HP-GL is a plotter command language, not a data serialization format.
+- vnd.hp-PCL (×1): not an answer: PCL is a printer command language, not a data serialization format.
+- vnd.hp-PCLXL (×1): not an answer: PCL XL is a printer page-description language, not a data serialization format.
+- vnd.hydrostatix.sof-data (×1): **to the Inbox** (judge unsure) as vnd.hydrostatix.sof-data (heisenbug): Possibly a Hydrostatix SOF ship-data format, but I cannot confirm it.
+- vnd.ibm.MiniPay (×1): not an answer: IBM MiniPay is a micropayment protocol, not a data serialization format.
+- vnd.ibm.electronic-media (×1): **to the Inbox** (judge unsure) as vnd.ibm.electronic-media (heisenbug): Possibly an IBM electronic media container type, but I cannot confirm it.
+- vnd.ibm.rights-management (×1): not an answer: An IBM rights-management (DRM) container type, not a named serialization format.
+- vnd.ibm.secure-container (×1): not an answer: An IBM secure (DRM) container type, not a named serialization format.
+- vnd.imagemeter.folder+zip (×1): **to the Inbox** (judge unsure) as vnd.imagemeter.folder+zip (heisenbug): Possibly an ImageMeter zipped folder format, but I cannot confirm it.
+- vnd.imagemeter.image+zip (×1): **to the Inbox** (judge unsure) as vnd.imagemeter.image+zip (heisenbug): Possibly an ImageMeter zipped image format, but I cannot confirm it.
+- vnd.ims.lis.v2.result+json (×1): not an answer: An IMS LIS result JSON message type, not a named serialization format.
+- vnd.ims.lti.v2.toolconsumerprofile+json (×1): not an answer: An IMS LTI tool consumer profile JSON type, not a named serialization format.
+- vnd.ims.lti.v2.toolproxy+json (×1): not an answer: An IMS LTI tool proxy JSON type, not a named serialization format.
+- vnd.ims.lti.v2.toolproxy.id+json (×1): not an answer: An IMS LTI tool proxy ID JSON type, not a named serialization format.
+- vnd.ims.lti.v2.toolsettings+json (×1): **to the Inbox** as LTI v2 Tool Settings (JSON) (race): Registered IANA media type for a JSON-encoded IMS LTI 2.0 tool settings document.
+- vnd.ims.lti.v2.toolsettings.simple+json (×1): **to the Inbox** as LTI v2 Tool Settings Simple (JSON) (race): Registered IANA media type for a simplified JSON-encoded IMS LTI 2.0 tool settings document.
+- vnd.informedcontrol.rms+xml (×1): **to the Inbox** (judge unsure) as vnd.informedcontrol.rms+xml (heisenbug): Appears to be a registered XML media type, but I cannot confirm it names a serialization format.
+- vnd.infotech.project+xml (×1): **to the Inbox** (judge unsure) as vnd.infotech.project+xml (heisenbug): Appears to be a registered XML media type, but I cannot confirm it names a serialization format.
+- vnd.innopath.wamp.notification (×1): not an answer: A WAMP messaging notification type, not a named data serialization format.
+- vnd.iptc.g2.catalogitem+xml (×1): **to the Inbox** as NewsML-G2 CatalogItem (XML) (race): IPTC NewsML-G2 XML item type, a named XML-based structured data format.
+- vnd.iptc.g2.conceptitem+xml (×1): **to the Inbox** as NewsML-G2 ConceptItem (XML) (race): IPTC NewsML-G2 XML item type, a named XML-based structured data format.
+- vnd.iptc.g2.knowledgeitem+xml (×1): **to the Inbox** as NewsML-G2 KnowledgeItem (XML) (race): IPTC NewsML-G2 XML item type, a named XML-based structured data format.
+- vnd.iptc.g2.newsitem+xml (×1): **to the Inbox** as NewsML-G2 NewsItem (XML) (leak): IPTC NewsML-G2 XML item type, a named XML-based structured data format.
+- vnd.iptc.g2.newsmessage+xml (×1): **to the Inbox** as NewsML-G2 NewsMessage (XML) (race): IPTC NewsML-G2 XML message type, a named XML-based structured data format.
+- vnd.iptc.g2.packageitem+xml (×1): **to the Inbox** as NewsML-G2 PackageItem (XML) (race): IPTC NewsML-G2 XML item type, a named XML-based structured data format.
+- vnd.iptc.g2.planningitem+xml (×1): **to the Inbox** as NewsML-G2 PlanningItem (XML) (race): IPTC NewsML-G2 XML item type, a named XML-based structured data format.
+- vnd.iptvforum.1dparityfec-1010 (×1): not an answer: A forward-error-correction payload type, not a data serialization format.
+- vnd.iptvforum.1dparityfec-2005 (×1): not an answer: A forward-error-correction payload type, not a data serialization format.
+- vnd.iptvforum.2dparityfec-1010 (×1): not an answer: A forward-error-correction payload type, not a data serialization format.
+- vnd.iptvforum.2dparityfec-2005 (×1): not an answer: A forward-error-correction payload type, not a data serialization format.
+- vnd.ipunplugged.rcprofile (×1): **to the Inbox** (judge unsure) as vnd.ipunplugged.rcprofile (heisenbug): Appears to be a registered remote-control profile type, but I cannot confirm it is a serialization format.
+- vnd.irepository.package+xml (×1): **to the Inbox** (judge unsure) as vnd.irepository.package+xml (heisenbug): Appears to be a registered XML media type, but I cannot confirm it names a serialization format.
+- vnd.japannet-directory-service (×1): not an answer: A JapanNet service media type, not a data serialization format.
+- vnd.japannet-jpnstore-wakeup (×1): not an answer: A JapanNet service wakeup message type, not a data serialization format.
+- vnd.japannet-payment-wakeup (×1): not an answer: A JapanNet service wakeup message type, not a data serialization format.
+- vnd.japannet-registration (×1): not an answer: A JapanNet service media type, not a data serialization format.
+- vnd.japannet-registration-wakeup (×1): not an answer: A JapanNet service wakeup message type, not a data serialization format.
+- vnd.japannet-setstore-wakeup (×1): not an answer: A JapanNet service wakeup message type, not a data serialization format.
+- vnd.japannet-verification (×1): not an answer: A JapanNet service media type, not a data serialization format.
+- vnd.japannet-verification-wakeup (×1): **to the Inbox** (judge unsure) as vnd.japannet-verification-wakeup (heisenbug): Unrecognised Japanese mobile verification MIME type; not clearly a data serialization format.
+- vnd.jcp.javame.midlet-rms (×1): not an answer: Refers to Java ME's Record Management Store, a storage API rather than a serialization format.
+- vnd.ldev.productlicensing (×1): **to the Inbox** (judge unsure) as vnd.ldev.productlicensing (heisenbug): Unrecognised licensing MIME type; cannot tell whether it names a serialization format.
+- vnd.llamagraphics.life-balance.desktop (×1): **to the Inbox** (judge unsure) as vnd.llamagraphics.life-balance.desktop (heisenbug): Application-specific Life Balance desktop data type; cannot confirm it is a serialization format.
+- vnd.llamagraphics.life-balance.exchange+xml (×1): **to the Inbox** (judge unsure) as vnd.llamagraphics.life-balance.exchange+xml (heisenbug): Likely an XML exchange format for Life Balance data, but I cannot verify its details.
+- vnd.logipipe.circuit+zip (×1): **to the Inbox** (judge unsure) as vnd.logipipe.circuit+zip (heisenbug): Unrecognised zipped Logipipe circuit container; cannot tell if it is a named serialization format.
+- vnd.marlin.drm.actiontoken+xml (×1): **to the Inbox** as Marlin DRM action token (XML) (heisenbug): A named XML-encoded token format defined in the Marlin DRM specifications.
+- vnd.marlin.drm.conftoken+xml (×1): **to the Inbox** as Marlin DRM configuration token (XML) (heisenbug): A named XML-encoded token format defined in the Marlin DRM specifications.
+- vnd.marlin.drm.license+xml (×1): **to the Inbox** as Marlin DRM license (XML) (heisenbug): A named XML-encoded license format defined in the Marlin DRM specifications.
+- vnd.maxar.archive.3tz+zip (×1): **to the Inbox** (judge unsure) as vnd.maxar.archive.3tz+zip (heisenbug): Maxar 3TZ archive is a zip-based 3D container I cannot confirm as a serialization format.
+- vnd.medicalholodeck.recordxr (×1): **to the Inbox** (judge unsure) as vnd.medicalholodeck.recordxr (heisenbug): Unrecognised name; cannot tell whether it is a real serialization format.
+- vnd.microsoft.portable-executable (×1): not an answer: Refers to the PE executable file format, which is not a data serialization format.
+- vnd.microsoft.windows.thumbnail-cache (×1): not an answer: Refers to Windows thumbnail cache files, a binary cache rather than a serialization format.
+- vnd.minisoft-hp3000-save (×1): **to the Inbox** (judge unsure) as vnd.minisoft-hp3000-save (heisenbug): Unrecognised HP3000 save-file type; cannot tell whether it is a serialization format.
+- vnd.mitsubishi.misty-guard.trustweb (×1): **to the Inbox** (judge unsure) as vnd.mitsubishi.misty-guard.trustweb (heisenbug): Unrecognised Mitsubishi trust-web type; cannot tell whether it is a serialization format.
+- vnd.motorola.flexsuite.adsi (×1): **to the Inbox** (judge unsure) as vnd.motorola.flexsuite.adsi (heisenbug): Motorola FlexSuite pager-related type; cannot confirm it names a serialization format.
+- vnd.motorola.flexsuite.fis (×1): **to the Inbox** (judge unsure) as vnd.motorola.flexsuite.fis (heisenbug): Motorola FlexSuite pager-related type; cannot confirm it names a serialization format.
+- vnd.motorola.flexsuite.gotap (×1): **to the Inbox** (judge unsure) as vnd.motorola.flexsuite.gotap (heisenbug): Motorola FlexSuite pager-related type; cannot confirm it names a serialization format.
+- vnd.motorola.flexsuite.kmr (×1): **to the Inbox** (judge unsure) as vnd.motorola.flexsuite.kmr (heisenbug): Motorola FlexSuite pager-related type; cannot confirm it names a serialization format.
+- vnd.motorola.flexsuite.ttc (×1): **to the Inbox** (judge unsure) as vnd.motorola.flexsuite.ttc (heisenbug): Motorola FlexSuite pager-related type; cannot confirm it names a serialization format.
+- vnd.motorola.flexsuite.wem (×1): **to the Inbox** (judge unsure) as vnd.motorola.flexsuite.wem (heisenbug): Motorola FlexSuite pager-related type; cannot confirm it names a serialization format.
+- vnd.ms-PrintDeviceCapabilities+xml (×1): **to the Inbox** as PrintDeviceCapabilities (XML) (heisenbug): A named XML schema for print device capabilities used in Microsoft's XPS printing stack.
+- vnd.ms-PrintSchemaTicket+xml (×1): **to the Inbox** as PrintSchemaTicket (XML) (heisenbug): A named XML schema for print tickets used in Microsoft's XPS printing stack.
+- vnd.ms-excel.addin.macroEnabled.12 (×1): not an answer: Refers to an Excel add-in (XLAM) package, which is an add-in container rather than a data serialization format.
+- vnd.ms-excel.sheet.binary.macroEnabled.12 (×1): **to the Inbox** as XLSB (leak): XLSB is the binary Excel workbook format that serializes spreadsheet data as bytes.
+- vnd.ms-excel.sheet.macroEnabled.12 (×1): not an answer: Office macro-enabled spreadsheet media type, a document file type rather than a serialization format.
+- vnd.ms-excel.template.macroEnabled.12 (×1): not an answer: Office macro-enabled spreadsheet template media type, a document file type rather than a serialization format.
+- vnd.ms-office.activeX+xml (×1): not an answer: Office ActiveX control media type, not a general data serialization format.
+- vnd.ms-playready.initiator+xml (×1): not an answer: PlayReady DRM protocol message media type, not a data serialization format.
+- vnd.ms-playready.media.pya (×1): not an answer: PlayReady protected audio media type, a media file type rather than a serialization format.
+- vnd.ms-playready.media.pyv (×1): not an answer: PlayReady protected video media type, a media file type rather than a serialization format.
+- vnd.ms-powerpoint.addin.macroEnabled.12 (×1): not an answer: Office macro-enabled PowerPoint add-in media type, a document file type rather than a serialization format.
+- vnd.ms-powerpoint.presentation.macroEnabled.12 (×1): not an answer: Office macro-enabled PowerPoint presentation media type, a document file type rather than a serialization format.
+- vnd.ms-powerpoint.slide.macroEnabled.12 (×1): not an answer: Office macro-enabled PowerPoint slide media type, a document file type rather than a serialization format.
+- vnd.ms-powerpoint.slideshow.macroEnabled.12 (×1): not an answer: Office macro-enabled PowerPoint slideshow media type, a document file type rather than a serialization format.
+- vnd.ms-powerpoint.template.macroEnabled.12 (×1): not an answer: Office macro-enabled PowerPoint template media type, a document file type rather than a serialization format.
+- vnd.ms-windows.devicepairing (×1): not an answer: Windows device pairing media type, a system protocol identifier rather than a serialization format.
+- vnd.ms-windows.nwprinting.oob (×1): not an answer: Windows network printing out-of-band media type, a system protocol identifier rather than a serialization format.
+- vnd.ms-windows.printerpairing (×1): not an answer: Windows printer pairing media type, a system protocol identifier rather than a serialization format.
+- vnd.ms-wmdrm.lic-chlg-req (×1): not an answer: Windows Media DRM license challenge media type, not a data serialization format.
+- vnd.ms-wmdrm.meter-chlg-req (×1): not an answer: Windows Media DRM meter challenge media type, not a data serialization format.
+- vnd.ms-word.document.macroEnabled.12 (×1): not an answer: Office macro-enabled Word document media type, a document file type rather than a serialization format.
+- vnd.ms-word.template.macroEnabled.12 (×1): not an answer: Office macro-enabled Word template media type, a document file type rather than a serialization format.
+- vnd.nanorix.auditproof+json (×1): **to the Inbox** (judge unsure) as vnd.nanorix.auditproof+json (heisenbug): Unrecognised vendor media type with a JSON suffix; cannot tell whether it names a real serialization format.
+- vnd.nato.bindingdataobject+cbor (×1): the model's name 'NATO Binding Data Object (CBOR)' is **in the Inbox only: still rejected in play**: A NATO binding data object encoded in CBOR, a named structured-data encoding.
+- vnd.nato.bindingdataobject+json (×1): the model's name 'NATO Binding Data Object (JSON)' is **in the Inbox only: still rejected in play**: A NATO binding data object encoded in JSON, a named structured-data encoding.
+- vnd.nato.bindingdataobject+xml (×1): the model's name 'NATO Binding Data Object (XML)' is **in the Inbox only: still rejected in play**: A NATO binding data object encoded in XML, a named structured-data encoding.
+- vnd.nato.openxmlformats-package.iepd+zip (×1): not an answer: NATO information exchange package in a ZIP container, a document package rather than a serialization format.
+- vnd.net2phone.commcenter.command (×1): **to the Inbox** (judge unsure) as vnd.net2phone.commcenter.command (heisenbug): Unrecognised vendor media type for a Net2Phone command; cannot tell whether it names a serialization format.
+- vnd.ngdtuanh.abookproj+zip (×1): **to the Inbox** (judge unsure) as vnd.ngdtuanh.abookproj+zip (heisenbug): Unrecognised vendor media type for an address-book project in ZIP; cannot tell whether it names a serialization format.
+- vnd.nila.protobuf-bundle+zip (×1): **to the Inbox** (judge unsure) as vnd.nila.protobuf-bundle+zip (race): Unrecognised vendor MIME type; a protobuf-in-zip bundle is plausible but unverified.
+- vnd.nokia.iSDS-radio-presets (×1): **to the Inbox** (judge unsure) as vnd.nokia.iSDS-radio-presets (race): Nokia vendor MIME type for radio presets; I cannot confirm its structure or encoding.
+- vnd.nokia.interleaved-multimedia (×1): **to the Inbox** (judge unsure) as vnd.nokia.interleaved-multimedia (race): Nokia vendor MIME type for interleaved multimedia; I cannot confirm it is a data serialization format.
+- vnd.nokia.iptv.config+xml (×1): **to the Inbox** as Nokia IPTV Configuration (XML) (race): Registered Nokia media type for an XML-encoded IPTV configuration structure.
+- vnd.nokia.landmark+wbxml (×1): **to the Inbox** as Nokia Landmark (WBXML) (race): Nokia landmark data encoded in WBXML, a binary serialization of XML.
+- vnd.nokia.landmarkcollection+xml (×1): **to the Inbox** as Nokia Landmark Collection (XML) (race): Registered Nokia media type for an XML-encoded collection of landmarks.
+- vnd.novadigm.EDM (×1): **to the Inbox** (judge unsure) as vnd.novadigm.EDM (heisenbug): Registered Novadigm media type; I cannot confirm what it encodes.
+- vnd.novadigm.EDX (×1): **to the Inbox** (judge unsure) as vnd.novadigm.EDX (heisenbug): Registered Novadigm media type; I cannot confirm what it encodes.
+- vnd.novadigm.EXT (×1): **to the Inbox** (judge unsure) as vnd.novadigm.EXT (heisenbug): Registered Novadigm media type; I cannot confirm what it encodes.
+- vnd.ntt-local.content-share (×1): not an answer: Session/protocol media type from NTT, not a data serialization format.
+- vnd.ntt-local.file-transfer (×1): not an answer: Transfer protocol media type from NTT, not a data serialization format.
+- vnd.ntt-local.ogw_remote-access (×1): not an answer: Remote-access session media type from NTT, not a data serialization format.
+- vnd.ntt-local.sip-ta_remote (×1): not an answer: SIP-based session media type from NTT, not a data serialization format.
+- vnd.ntt-local.sip-ta_tcp_stream (×1): not an answer: SIP/TCP stream media type from NTT, not a data serialization format.
+- vnd.nubaltec.nudoku-game (×1): **to the Inbox** (judge unsure) as vnd.nubaltec.nudoku-game (heisenbug): Vendor media type for a Nudoku game; I cannot tell whether it is a serialization format.
+- vnd.oasis.opendocument.base (×1): the model's name 'OpenDocument Base' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) database format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.chart (×1): the model's name 'OpenDocument Chart' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) chart format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.chart-template (×1): the model's name 'OpenDocument Chart Template' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) chart template format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.formula (×1): the model's name 'OpenDocument Formula' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) formula format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.formula-template (×1): the model's name 'OpenDocument Formula Template' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) formula template format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.graphics (×1): the model's name 'OpenDocument Graphics' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) graphics format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.graphics-template (×1): the model's name 'OpenDocument Graphics Template' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) graphics template format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.image (×1): the model's name 'OpenDocument Image' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) image format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.image-template (×1): the model's name 'OpenDocument Image Template' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) image template format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.presentation (×1): the model's name 'OpenDocument Presentation' is **in the Inbox only: still rejected in play**: OpenDocument (ODF) presentation format, stored as a zip of structured XML.
+- vnd.oasis.opendocument.presentation-template (×1): the model's name 'OpenDocument Presentation Template' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for a presentation template, a ZIP-packaged XML document format for stored data.
+- vnd.oasis.opendocument.spreadsheet (×1): the model's name 'OpenDocument Spreadsheet' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for spreadsheet files, a ZIP-packaged XML storage format.
+- vnd.oasis.opendocument.spreadsheet-template (×1): the model's name 'OpenDocument Spreadsheet Template' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for spreadsheet templates, a ZIP-packaged XML storage format.
+- vnd.oasis.opendocument.text (×1): the model's name 'OpenDocument Text' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for word-processing documents, a ZIP-packaged XML storage format.
+- vnd.oasis.opendocument.text-master (×1): the model's name 'OpenDocument Text Master' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for master documents, a ZIP-packaged XML storage format.
+- vnd.oasis.opendocument.text-master-template (×1): the model's name 'OpenDocument Text Master Template' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for master document templates, a ZIP-packaged XML storage format.
+- vnd.oasis.opendocument.text-template (×1): the model's name 'OpenDocument Text Template' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for text document templates, a ZIP-packaged XML storage format.
+- vnd.oasis.opendocument.text-web (×1): the model's name 'OpenDocument Text Web' is **in the Inbox only: still rejected in play**: Registered ODF MIME type for HTML-authored text documents, a ZIP-packaged XML storage format.
+- vnd.oci.image.manifest.v1+json (×1): **to the Inbox** as OCI Image Manifest (heisenbug): JSON-encoded container image manifest format from the Open Container Initiative spec.
+- vnd.oipf.contentaccessdownload+xml (×1): **to the Inbox** as OIPF Content Access Download (heisenbug): XML message type from the Open IPTV Forum content-access specification.
+- vnd.oipf.contentaccessstreaming+xml (×1): **to the Inbox** as OIPF Content Access Streaming (heisenbug): XML message type from the Open IPTV Forum content-access specification.
+- vnd.oipf.mippvcontrolmessage+xml (×1): **to the Inbox** as OIPF MIPPV Control Message (heisenbug): XML control message type from the Open IPTV Forum pay-per-view specification.
+- vnd.oipf.spdiscovery+xml (×1): **to the Inbox** as OIPF SP Discovery (heisenbug): XML service-provider discovery message type from the Open IPTV Forum specification.
+- vnd.oipf.userprofile+xml (×1): **to the Inbox** as OIPF User Profile (heisenbug): XML user profile type from the Open IPTV Forum specification.
+- vnd.oma-scws-http-request (×1): **to the Inbox** as OMA SCWS HTTP Request (heisenbug): Encoding of HTTP requests for the OMA Smart Card Web Server specification.
+- vnd.oma-scws-http-response (×1): **to the Inbox** as OMA SCWS HTTP Response (heisenbug): Encoding of HTTP responses for the OMA Smart Card Web Server specification.
+- vnd.oma.bcast.associated-procedure-parameter+xml (×1): **to the Inbox** as OMA BCAST Associated Procedure Parameter (heisenbug): XML parameter type from the OMA Mobile Broadcast Services specification.
+- vnd.oma.bcast.drm-trigger+xml (×1): **to the Inbox** as OMA BCAST DRM Trigger (heisenbug): XML trigger type from the OMA Mobile Broadcast Services specification.
+- vnd.oma.bcast.notification+xml (×1): **to the Inbox** as OMA BCAST Notification (heisenbug): XML notification type from the OMA Mobile Broadcast Services specification.
+- vnd.oma.bcast.provisioningtrigger (×1): **to the Inbox** as OMA BCAST Provisioning Trigger (heisenbug): Trigger encoding from the OMA Mobile Broadcast Services specification.
+- vnd.oma.bcast.simple-symbol-container (×1): **to the Inbox** as OMA BCAST Simple Symbol Container (heisenbug): Container encoding from the OMA Mobile Broadcast Services specification.
+- vnd.oma.bcast.smartcard-trigger+xml (×1): **to the Inbox** as OMA BCAST Smartcard Trigger (heisenbug): XML trigger type from the OMA Mobile Broadcast Services specification.
+- vnd.oma.cab-address-book+xml (×1): **to the Inbox** as OMA CAB Address Book (heisenbug): XML address book type from the OMA Converged Address Book specification.
+- vnd.oma.cab-feature-handler+xml (×1): **to the Inbox** as OMA CAB Feature Handler (heisenbug): XML feature handler type from the OMA Converged Address Book specification.
+- vnd.oma.cab-subs-invite+xml (×1): **to the Inbox** as OMA CAB Subscription Invite (heisenbug): XML subscription invite type from the OMA Converged Address Book specification.
+- vnd.oma.cab-user-prefs+xml (×1): **to the Inbox** as OMA CAB user preferences (XML) (heisenbug): Registered OMA media type for XML-encoded Client Provisioning user preference data.
+- vnd.oma.group-usage-list+xml (×1): **to the Inbox** as OMA XDM group usage list (XML) (heisenbug): Registered OMA media type for an XML group usage list in XDM.
+- vnd.oma.poc.detailed-progress-report+xml (×1): **to the Inbox** as OMA PoC detailed progress report (XML) (heisenbug): Registered OMA push-to-talk (PoC) media type for XML progress reports.
+- vnd.oma.poc.final-report+xml (×1): **to the Inbox** as OMA PoC final report (XML) (heisenbug): Registered OMA PoC media type for XML final reports.
+- vnd.oma.poc.invocation-descriptor+xml (×1): **to the Inbox** as OMA PoC invocation descriptor (XML) (heisenbug): Registered OMA PoC media type for XML invocation descriptors.
+- vnd.oma.poc.optimized-progress-report+xml (×1): **to the Inbox** as OMA PoC optimized progress report (XML) (heisenbug): Registered OMA PoC media type for XML optimized progress reports.
+- vnd.oma.scidm.messages+xml (×1): **to the Inbox** as OMA SCIDM messages (XML) (heisenbug): Registered OMA SCIDM media type for XML message documents.
+- vnd.oma.xcap-directory+xml (×1): **to the Inbox** as OMA XCAP directory (XML) (heisenbug): Registered OMA media type for XCAP directory documents in XML.
+- vnd.oms.cellular-cose-content+cbor (×1): **to the Inbox** (judge unsure) as vnd.oms.cellular-cose-content+cbor (heisenbug): I do not recognise this media type, so a reviewer should check it.
+- vnd.openblox.game-binary (×1): **to the Inbox** (judge unsure) as vnd.openblox.game-binary (heisenbug): I do not recognise this media type, so a reviewer should check whether it names a binary format from OpenBlox.
+- vnd.openstreetmap.data+xml (×1): **to the Inbox** as OpenStreetMap XML data (OSM XML) (race): The OSM XML data format, registered as a media type by OpenStreetMap.
+- vnd.openxmlformats-officedocument.custom-properties+xml (×1): **to the Inbox** as OOXML custom document properties (XML) (heisenbug): Office Open XML part for custom document properties, stored as XML.
+- vnd.openxmlformats-officedocument.customXmlProperties+xml (×1): **to the Inbox** as OOXML custom XML properties (XML) (heisenbug): Office Open XML part type for custom XML properties, stored as XML.
+- vnd.openxmlformats-officedocument.drawing+xml (×1): **to the Inbox** as OOXML Excel drawing (XML) (heisenbug): Office Open XML drawing part used in spreadsheets, stored as XML.
+- vnd.openxmlformats-officedocument.drawingml.chart+xml (×1): **to the Inbox** as OOXML DrawingML chart (XML) (leak): Office Open XML DrawingML chart part, stored as XML.
+- vnd.openxmlformats-officedocument.drawingml.chartshapes+xml (×1): **to the Inbox** as OOXML DrawingML chart shapes (XML) (heisenbug): Office Open XML DrawingML chart shapes part, stored as XML.
+- vnd.openxmlformats-officedocument.drawingml.diagramData+xml (×1): **to the Inbox** as OOXML DrawingML diagram data (XML) (heisenbug): Office Open XML DrawingML diagram data part, stored as XML.
+- vnd.openxmlformats-officedocument.drawingml.diagramStyle+xml (×1): **to the Inbox** as OOXML DrawingML diagram style (XML) (heisenbug): Office Open XML DrawingML diagram style part, stored as XML.
+- vnd.openxmlformats-officedocument.extended-properties+xml (×1): **to the Inbox** as OOXML extended properties (XML) (heisenbug): Office Open XML extended properties part (docProps/app.xml), stored as XML.
+- vnd.openxmlformats-officedocument.presentationml.slide (×1): **to the Inbox** as OOXML PresentationML slide (heisenbug): Office Open XML PresentationML slide content type used in PowerPoint packages.
+- vnd.openxmlformats-officedocument.presentationml.slide+xml (×1): **to the Inbox** as OOXML PresentationML slide (XML) (heisenbug): Office Open XML PresentationML slide part, stored as XML.
+- vnd.openxmlformats-officedocument.presentationml.slideshow (×1): **to the Inbox** as OOXML PowerPoint slide show (PPSX) (race): Office Open XML content type for PowerPoint slide shows (.ppsx).
+- vnd.openxmlformats-officedocument.presentationml.tags+xml (×1): **to the Inbox** as OOXML PresentationML tags (XML) (heisenbug): Office Open XML PresentationML tags part, stored as XML.
+- vnd.openxmlformats-officedocument.presentationml.template (×1): **to the Inbox** as OOXML PowerPoint template (POTX) (race): Office Open XML content type for PowerPoint templates (.potx).
+- vnd.openxmlformats-officedocument.spreadsheetml.comments+xml (×1): **to the Inbox** as OOXML SpreadsheetML comments (XML) (heisenbug): Office Open XML SpreadsheetML comments part, stored as XML.
+- vnd.openxmlformats-officedocument.spreadsheetml.sheet (×1): **to the Inbox** as XLSX (leak): This MIME type identifies XLSX, a ZIP-packaged XML format for spreadsheet data.
+- vnd.openxmlformats-officedocument.spreadsheetml.styles+xml (×1): not an answer: This is the content type of an internal styles part inside an XLSX package, not a standalone named format.
+- vnd.openxmlformats-officedocument.spreadsheetml.table+xml (×1): not an answer: This is the content type of a table part inside an XLSX package, not a standalone named format.
+- vnd.openxmlformats-officedocument.spreadsheetml.template (×1): not an answer: This is the XLTX template variant of XLSX, not a separate serialization format.
+- vnd.openxmlformats-officedocument.theme+xml (×1): not an answer: This is the content type of a theme part inside an Office Open XML package, not a standalone named format.
+- vnd.openxmlformats-officedocument.themeOverride+xml (×1): not an answer: This is the content type of a theme-override part inside an Office Open XML package, not a standalone named format.
+- vnd.openxmlformats-officedocument.vmlDrawing (×1): not an answer: This is the content type of a VML drawing part inside an Office Open XML package, not a standalone named format.
+- vnd.openxmlformats-officedocument.wordprocessingml.document (×1): **to the Inbox** as DOCX (leak): This MIME type identifies DOCX, a ZIP-packaged XML format for word-processing documents.
+- vnd.openxmlformats-officedocument.wordprocessingml.template (×1): not an answer: This is the DOTX template variant of DOCX, not a separate serialization format.
+- vnd.openxmlformats-package.core-properties+xml (×1): not an answer: This is the content type of a core-properties part inside an OPC package, not a standalone named format.
+- vnd.openxmlformats-package.relationships+xml (×1): not an answer: This is the content type of the relationships part inside an OPC package, not a standalone named format.
+- vnd.oracle.resource+json (×1): **to the Inbox** (judge unsure) as vnd.oracle.resource+json (heisenbug): I do not recognise this as a named Oracle JSON format, so it goes to review.
+- vnd.osgeo.mapguide.package (×1): **to the Inbox** (judge unsure) as vnd.osgeo.mapguide.package (heisenbug): This looks like an OSGeo MapGuide package MIME type, but I cannot confirm it is a named serialization format.
+- vnd.parasolid.transmit.binary (×1): **to the Inbox** as Parasolid XT (binary) (race): This is the binary variant of Parasolid's XT transmit format for CAD geometry data.
+- vnd.parasolid.transmit.text (×1): **to the Inbox** as Parasolid XT (text) (race): This is the text variant of Parasolid's XT transmit format for CAD geometry data.
+- vnd.pasti-stx-disk-image (×1): **to the Inbox** as Pasti STX (heisenbug): Pasti STX is a named Atari ST disk image format that stores disk contents as bytes.
+- vnd.pebblestream.psosf+zip (×1): **to the Inbox** (judge unsure) as vnd.pebblestream.psosf+zip (heisenbug): I do not recognise this as a named format, so it goes to review.
+- vnd.piaccess.application-licence (×1): **to the Inbox** (judge unsure) as vnd.piaccess.application-licence (heisenbug): This looks like a licence-file MIME type rather than a data serialization format, but I cannot confirm it.
+- vnd.poc.group-advertisement+xml (×1): not an answer: This is the content type of an XML group-advertisement document in the OMA PoC specification, not a named serialization format.
+- vnd.publishare-delta-tree (×1): **to the Inbox** (judge unsure) as vnd.publishare-delta-tree (heisenbug): This looks like a registered delta-tree MIME type, but I cannot confirm it is a named serialization format.
+- vnd.qualcomm.brew-app-res (×1): **to the Inbox** (judge unsure) as vnd.qualcomm.brew-app-res (heisenbug): This looks like a BREW application resource type, but I cannot confirm it is a named serialization format.
+- vnd.quantumsequrity.qnsqy (×1): not an answer: This appears to be a misspelled or invented identifier with no known format behind it.
+- vnd.quobject-quoxdocument (×1): **to the Inbox** (judge unsure) as vnd.quobject-quoxdocument (heisenbug): This looks like a vendor document MIME type, but I cannot confirm it is a named serialization format.
+- vnd.radgamettools.smacker (×1): not an answer: This is the MIME type for Smacker, a video container and codec rather than a structured-data serialization format.
+- vnd.radisys.msml-audit+xml (×1): not an answer: This is the content type of an MSML audit XML document, not a named serialization format.
+- vnd.radisys.msml-audit-conf+xml (×1): **to the Inbox** as vnd.radisys.msml-audit-conf+xml (heisenbug): Registered XML media type for Radisys Media Server Markup Language (MSML) audit conference documents.
+- vnd.radisys.msml-audit-conn+xml (×1): **to the Inbox** as vnd.radisys.msml-audit-conn+xml (heisenbug): Registered XML media type for the Radisys MSML audit connection document.
+- vnd.radisys.msml-audit-dialog+xml (×1): **to the Inbox** as vnd.radisys.msml-audit-dialog+xml (heisenbug): Registered XML media type for the Radisys MSML audit dialog document.
+- vnd.radisys.msml-audit-stream+xml (×1): **to the Inbox** as vnd.radisys.msml-audit-stream+xml (heisenbug): Registered XML media type for the Radisys MSML audit stream document.
+- vnd.radisys.msml-basic-layout (×1): **to the Inbox** as vnd.radisys.msml-basic-layout (heisenbug): Registered media type for the Radisys MSML basic layout document.
+- vnd.radisys.msml-conf+xml (×1): **to the Inbox** as vnd.radisys.msml-conf+xml (heisenbug): Registered XML media type for the Radisys MSML conference document.
+- vnd.radisys.msml-dialog+xml (×1): **to the Inbox** as vnd.radisys.msml-dialog+xml (heisenbug): Registered XML media type for the Radisys MSML dialog document.
+- vnd.radisys.msml-dialog-base+xml (×1): **to the Inbox** as vnd.radisys.msml-dialog-base+xml (heisenbug): Registered XML media type for the Radisys MSML base dialog document.
+- vnd.radisys.msml-dialog-fax-detect+xml (×1): **to the Inbox** as vnd.radisys.msml-dialog-fax-detect+xml (heisenbug): Registered XML media type for the Radisys MSML fax-detect dialog document.
+- vnd.radisys.msml-dialog-fax-sendrecv+xml (×1): **to the Inbox** as vnd.radisys.msml-dialog-fax-sendrecv+xml (heisenbug): Registered XML media type for the Radisys MSML fax send/receive dialog document.
+- vnd.radisys.msml-dialog-group+xml (×1): **to the Inbox** as vnd.radisys.msml-dialog-group+xml (heisenbug): Registered XML media type for the Radisys MSML dialog group document.
+- vnd.radisys.msml-dialog-speech+xml (×1): **to the Inbox** as vnd.radisys.msml-dialog-speech+xml (heisenbug): Registered XML media type for the Radisys MSML speech dialog document.
+- vnd.radisys.msml-dialog-transform+xml (×1): **to the Inbox** as vnd.radisys.msml-dialog-transform+xml (heisenbug): Registered XML media type for the Radisys MSML transform dialog document.
+- vnd.recordare.musicxml+xml (×1): the model's name 'MusicXML' is **in the Inbox only: still rejected in play**: MusicXML is a named XML-based format for encoding music notation as text.
+- vnd.rosette.annotated-data-model (×1): **to the Inbox** (judge unsure) as vnd.rosette.annotated-data-model (heisenbug): Vendor media type for a Rosette annotated data model; I cannot confirm it is a serialization format.
+- vnd.sailingtracker.track (×1): **to the Inbox** (judge unsure) as vnd.sailingtracker.track (heisenbug): Vendor media type I do not recognise, so I cannot confirm it names a serialization format.
+- vnd.sealedmedia.softseal.gif (×1): not an answer: A SoftSeal DRM wrapper around GIF media, not a structured-data serialization format.
+- vnd.sealedmedia.softseal.html (×1): not an answer: A SoftSeal DRM wrapper around HTML content, not a structured-data serialization format.
+- vnd.sealedmedia.softseal.jpg (×1): not an answer: A SoftSeal DRM wrapper around JPEG media, not a structured-data serialization format.
+- vnd.sealedmedia.softseal.mov (×1): not an answer: A SoftSeal DRM wrapper around QuickTime video, not a structured-data serialization format.
+- vnd.sealedmedia.softseal.mpeg (×1): not an answer: A SoftSeal DRM wrapper around MPEG video, not a structured-data serialization format.
+- vnd.sealedmedia.softseal.pdf (×1): not an answer: A SoftSeal DRM wrapper around PDF documents, not a structured-data serialization format.
+- vnd.shana.informed.formdata (×1): **to the Inbox** as vnd.shana.informed.formdata (race): Registered media type for Shana Informed form data, an XML-based format from the Informed forms product.
+- vnd.shana.informed.formtemplate (×1): **to the Inbox** as vnd.shana.informed.formtemplate (race): Registered media type for Shana Informed form templates, an XML-based format from the Informed forms product.
+- vnd.shana.informed.interchange (×1): **to the Inbox** as vnd.shana.informed.interchange (race): Registered media type for the Shana Informed interchange format, an XML-based format from the Informed forms product.
+- vnd.shana.informed.package (×1): not an answer: Vendor media type for a document package, not a named data serialization format.
+- vnd.smintio.portals.archive (×1): not an answer: Vendor media type for an archive, not a named data serialization format.
+- vnd.softpres-ipf-disk-image (×1): not an answer: SoftPres IPF is a disk image file format, not a data serialization format.
+- vnd.software602.filler.form+xml (×1): not an answer: Vendor form document schema carried as XML; the schema is not itself a serialization format.
+- vnd.software602.filler.form-xml-zip (×1): not an answer: Zipped package of a vendor XML form schema, not a named serialization format.
+- vnd.sun.j2me.app-descriptor (×1): not an answer: Java ME application descriptor, a manifest file type rather than a serialization format.
+- vnd.supercard-pro-disk-image (×1): not an answer: SuperCard Pro is a flux disk image format, not a data serialization format.
+- vnd.syncml.dm.notification (×1): not an answer: SyncML device management notification message type, a protocol message rather than a serialization format.
+- vnd.syncml.ds.notification (×1): not an answer: SyncML data synchronization notification message type, not a serialization format.
+- vnd.tao.intent-module-archive (×1): not an answer: Vendor module archive type, not a named data serialization format.
+- vnd.think-cell.ppttc+json (×1): not an answer: Vendor-specific JSON payload type for think-cell, not a named serialization format.
+- vnd.tmd.mediaflex.api+xml (×1): not an answer: Vendor API document type carried as XML, not a named serialization format.
+- vnd.uplanet.bearer-choice (×1): not an answer: UP.Link vendor bearer-selection document type, not a serialization format.
+- vnd.uplanet.bearer-choice-wbxml (×1): not an answer: A vendor document encoded in WBXML; WBXML is a format, but this names a specific vendor payload.
+- vnd.uplanet.cacheop-wbxml (×1): not an answer: A vendor cache-operation document encoded in WBXML, not the serialization format itself.
+- vnd.uplanet.channel-wbxml (×1): not an answer: A vendor channel document encoded in WBXML, not the serialization format itself.
+- vnd.uplanet.listcmd-wbxml (×1): not an answer: A vendor list-command document encoded in WBXML, not the serialization format itself.
+- vnd.valve.source.compiled-map (×1): not an answer: Source engine compiled map, a game asset file rather than a serialization format.
+- vnd.valve.source.material (×1): not an answer: Source engine material asset type, not a serialization format.
+- vnd.valve.source.texture (×1): not an answer: Source engine texture asset type, not a serialization format.
+- vnd.veraison.nvidia-gpu-evidence+json (×1): not an answer: Attestation evidence payload for NVIDIA GPUs in JSON, a specific payload rather than a serialization format.
+- vnd.veraison.tsm-report+cbor (×1): not an answer: Veraison TSM report payload carried in CBOR; CBOR is a format but this names a specific report type.
+- vnd.veraison.tsm-report+json (×1): not an answer: Veraison TSM report payload carried in JSON; a specific report type, not a serialization format.
+- vnd.verifier-attestation+jwt (×1): not an answer: Verifier attestation payload carried in a JWT, a specific token type rather than a serialization format.
+- vnd.vidsoft.vidconference (×1): not an answer: Vendor conference document type, not a named data serialization format.
+- vnd.vividence.scriptfile (×1): not an answer: A vendor MIME media type for script files, not a data serialization format.
+- vnd.windows.devicepairing (×1): not an answer: A vendor MIME media type for Windows device pairing, not a serialization format.
+- vnd.wiredwebservices.wws (×1): not an answer: A vendor MIME media type, not a serialization format.
+- vnd.wolfram.mathematica.package (×1): not an answer: A MIME media type for Mathematica package files, not a serialization format.
+- vnd.yamaha.openscoreformat (×1): not an answer: A MIME type for Open Score Format, a music notation interchange format rather than a general data serialization format.
+- vnd.yamaha.openscoreformat.osfpvg+xml (×1): not an answer: A vendor MIME type for an Open Score Format variant, not a serialization format.
+- vnd.yamaha.tunnel-udpencap (×1): not an answer: A vendor MIME type for UDP encapsulation, not a serialization format.
+- vnd.yellowriver-custom-menu (×1): not an answer: A vendor MIME type for a custom menu, not a serialization format.
+- vnd.zoho-document.writer (×1): not an answer: A vendor MIME type for Zoho Writer documents, not a serialization format.
+- vnd.zoho-presentation.show (×1): not an answer: A vendor MIME type for Zoho presentations, not a serialization format.
+- vnd.zoho.spreadsheetml.sheet (×1): not an answer: A vendor MIME type for Zoho spreadsheets, not a serialization format.
+- wap-feedback&mail.wapforum.org (×1): not an answer: An email-style address, not a serialization format.
+- wg17chairs&dicomstandard.org (×1): not an answer: An email-style address, not a serialization format.
+- wmshort&semiosphere.co.uk (×1): not an answer: An email-style address, not a serialization format.
+- xcon-conference-info+xml (×1): not an answer: A MIME type for a conference-information XML schema, not a general serialization format.
+- xcon-conference-info-diff+xml (×1): not an answer: A MIME type for a conference-information diff XML schema, not a general serialization format.
+- xml-external-parsed-entity (×1): not an answer: An XML concept and MIME type, not a named serialization format.
+- yasuo.yamanaka&dir-bi.co.jp (×1): not an answer: An email-style address, not a serialization format.
+- yekui.wang&bytedance.com (×1): not an answer: An email-style address, not a serialization format.
+- yositake&iss.isl.melco.co.jp (×1): not an answer: An email-style address, not a serialization format.
+- zigzag-encoded varint s (×1): not an answer: Zigzag varint is an integer encoding technique used inside formats like Protocol Buffers, not a format itself.
+- • A schema is fully-compatible with respect to itself (×1): not an answer: Page text, not a format name.
+- • Constants such as 0x21 (×1): not an answer: Page text, not a format name.
+- • Encode the signed integer using Two’s Complement [ 50 ] (×1): not an answer: Page text, not a format name.
+- • It contains a set and an unset nullable string (×1): not an answer: Page text, not a format name.
+- • It contains true and false boolean values (×1): not an answer: A description of a data property, not a named serialization format.
+- • Left-shift the bit-string by one position (×1): not an answer: A bit operation, not a named serialization format.
+- • Padding the bit-string to make it a multiple of 7-bits (×1): not an answer: A description of an encoding step, not a named format.
+- • Prefixing the remaining groups with set bits (×1): not an answer: A description of a technique, not a named serialization format.
+- • Storing the result as Little Endian (×1): not an answer: A byte-order convention, not a named serialization format.
+- • Structural markers such as 0xf8 (×1): not an answer: A descriptive phrase about byte markers, not a named format.
+- • Whether property names may be shared (×1): not an answer: A question about a format feature, not a named format.
+- • Whether string values may be shared (×1): not an answer: A question about a format feature, not a named format.
+- • Whether the bit-string contains raw binary values (×1): not an answer: A descriptive question, not a named serialization format.

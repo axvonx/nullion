@@ -1,0 +1,469 @@
+{
+ "1600SW": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "1600SW",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AN/FSQ-7": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "AN/FSQ-7",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Atlas": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "Atlas",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "CP-PACS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "CP-PACS",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Colossus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "Colossus",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Connection Machine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "CM-5/1024",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Connection Machine CM-200": [
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "CM-200/64k,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Connection Machine CM-5": [
+  {
+   "source": "https://top500.org/lists/top500/1994/06/",
+   "text": "CM-5/1056,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "CM-5/1056,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cray CS6400": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "Cray CS6400",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 62",
+   "text": "Cray CS6400",
+   "under": "Wikipedia Category:Supercomputers (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 371",
+   "text": "Cray CS6400",
+   "under": "Wikipedia Category:Supercomputing (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cray EL90": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "Cray EL90",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 64",
+   "text": "Cray EL90",
+   "under": "Wikipedia Category:Supercomputers (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cray S-MP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "Cray S-MP",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 70",
+   "text": "Cray S-MP",
+   "under": "Wikipedia Category:Supercomputers (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 376",
+   "text": "Cray S-MP",
+   "under": "Wikipedia Category:Supercomputing (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cray T3D": [
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D MC1024-8,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D MC128-8,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D MC256-8,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D MC320-8,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D MC512-8,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D MCA128-2,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D MCA128-8,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D SC192-8/464,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D SC256-8/264,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D SC256-8/364,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "T3D SC256-8/464,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cray X-MP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "X-MP/4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Cray Y-MP": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "Y-MP/832",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "Y-MP C916/161024,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "Y-MP C916/16256,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "Y-MP C916/16512,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ENIAC": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "ENIAC",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ERA 1103": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "ERA 1103",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fujitsu VP2600/10": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "VP2600/10",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Fujitsu VPP500": [
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "VPP500/10,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "VPP500/16,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/1994/06/",
+   "text": "VPP500/28,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "VPP500/28,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/1994/06/",
+   "text": "VPP500/30,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "VPP500/30,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "VPP500/42,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "VPP500/7,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "VPP500/80,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Hitachi S-3800": [
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "S-3800/380,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/1994/06/",
+   "text": "S-3800/480,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "S-3800/480,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "IBM SP2": [
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "SP2/160,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "SP2/256,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "SP2/400,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "SP2/512,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "SP2/55,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Intel Paragon": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "Paragon XP/S 140",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://top500.org/lists/top500/1994/06/",
+   "text": "XP/S140,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "XP/S140,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "XP/S25,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "XP/S30,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "XP/S35,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "XP/S-MP 14,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "XP/S-MP 150,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://top500.org/lists/top500/list/1995/06",
+   "text": "XP/S-MP 41,",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LineShine": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "LineShine",
+   "via": "authority-finds.py (supercomputer-pre-2000.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NEC SX-3": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_fastest_computers",
+   "text": "SX-3/44",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Origin 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "Origin 2000",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SGI Challenge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "Challenge",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SGI Origin 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "SGI Origin 2000",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Supertek S-1": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Cray",
+   "text": "Supertek",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

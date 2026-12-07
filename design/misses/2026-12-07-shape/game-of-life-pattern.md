@@ -1,0 +1,217 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## game-of-life-pattern · Name a Game of Life pattern
+- $rats · ×1
+- 0-degree colour-preserving reflector · ×1
+- 104P9 · ×1
+- 106P135 · ×1
+- 110P62 · ×1
+- 112P15 · ×1
+- 112P23 · ×1
+- 112P57 · ×1
+- 116P101 · ×1
+- 117P18 · ×1
+- 117P9H3V0 · ×1
+- 119P4H1V0 · ×1
+- 120P34 · ×1
+- 120P7 · ×1
+- 123P27.1 · ×1
+- 124P21 · ×1
+- 128P10.2 · ×1
+- 132P7 · ×1
+- 134P25 · ×1
+- 134P39.1 · ×1
+- 139P7H1V0 · ×1
+- 145P20 · ×1
+- 14911M · ×1
+- 14P2.1 · ×1
+- 14P2.3 · ×1
+- 14P2.4 · ×1
+- 14c/65 reaction · ×1
+- 15-bent-paperclip · ×1
+- 15P2.1 · ×1
+- 160P10H2V0 · ×1
+- 164P8 · ×1
+- 168P22.1 · ×1
+- 17c/45 reaction · ×1
+- 186P24 · ×1
+- 186P7H2V0 · ×1
+- 20-cell quadratic growth · ×1
+- 204P41 · ×1
+- 209P8 · ×1
+- 20P3 · ×1
+- 20P4 · ×1
+- 21-cell quadratic growth · ×1
+- 21P4.1 · ×1
+- 22-cell quadratic growth · ×1
+- 22P36 · ×1
+- 22P4.3 · ×1
+- 232P7H3V0 · ×1
+- 23334M · ×1
+- 233P3H1V0 · ×1
+- 24-cell quadratic growth · ×1
+- 246P41 · ×1
+- 24827M · ×1
+- 24P10 · ×1
+- 24P4.1 · ×1
+- 25-cell quadratic growth · ×1
+- 255P132 · ×1
+- 258P3 · ×1
+- 25P3H1V0.1 · ×1
+- 25P3H1V0.2 · ×1
+- 25P8 · ×1
+- 26-cell quadratic growth · ×1
+- 274P6H1V0 · ×1
+- 28P7.1 · ×1
+- 28P7.2 · ×1
+- 28P7.3 · ×1
+- 29-bit still life 1 · ×1
+- 295P5H1V1 · ×1
+- 29P3H1V0 · ×1
+- 29P9 · ×1
+- 30P25 · ×1
+- 30P3 · ×1
+- 30P3H1V0 · ×1
+- 30P4H2V0 · ×1
+- 30P5H2V0 · ×1
+- 30P6.1 · ×1
+- 31P8H4V0 · ×1
+- 31c/240 Herschel-pair climber · ×1
+- 32829M · ×1
+- 32P21 · ×1
+- 32P4H2V0 · ×1
+- 339P7H1V0 · ×1
+- 33P3.1 · ×1
+- 33P4H1V1 · ×1
+- 34P20 · ×1
+- 34P5H2V0 · ×1
+- 34P7 · ×1
+- 35201M · ×1
+- 35P12.1 · ×1
+- 35P12H6V0 · ×1
+- 35P3H1V0 · ×1
+- 35P4H1V1 · ×1
+- 36P25 · ×1
+- 36P3H1V0.1 · ×1
+- 36P3H1V0.2 · ×1
+- 36P3H1V0.3 · ×1
+- 37P10.1 · ×1
+- 37P3H1V0 · ×1
+- 37P4H1V0 · ×1
+- 37P4H1V1.1 · ×1
+- 37P4H1V1.2 · ×1
+- 37P7.1 · ×1
+- 38P11.1 · ×1
+- 38P4H1V1.1 · ×1
+- 38P4H1V1.2 · ×1
+- 38P7.2 · ×1
+- 39P4H1V1 · ×1
+- 3c/10 pi wave · ×1
+- 3c/14 pi wave · ×1
+- 4-8-12 diamond · ×1
+- 40514M · ×1
+- 409P6H1V0 · ×1
+- 409P7 · ×1
+- 40P4H1V0.1 · ×1
+- 40P4H1V0.2 · ×1
+- 41P4H1V0 · ×1
+- 41P7.2 · ×1
+- 42100M · ×1
+- 42P10.3 · ×1
+- 42P14 · ×1
+- 42P38 · ×1
+- 43P4H2V0 · ×1
+- 43P54 · ×1
+- 44P10 · ×1
+- 44P14 · ×1
+- 44P49 · ×1
+- 44P5H2V0 · ×1
+- 44P7 on Beluchenko's p13 · ×1
+- 44P7.2 · ×1
+- 46P10 · ×1
+- 46P4H1V0 · ×1
+- 47575M · ×1
+- 487-tick reflector · ×1
+- 48P22.1 · ×1
+- 48P9 · ×1
+- 49768M · ×1
+- 49P88 · ×1
+- 4g-to-5g reaction · ×1
+- 50093M · ×1
+- 50P116 · ×1
+- 50P35 · ×1
+- 50P9 · ×1
+- 50P92.1 · ×1
+- 51P384 · ×1
+- 51P5H2V0.1 · ×1
+- 51P5H2V0.2 · ×1
+- 52513M · ×1
+- 52P44 · ×1
+- 52P84 · ×1
+- 53P13 · ×1
+- 54P12H6V0 · ×1
+- 54P17.1 · ×1
+- 54P23 · ×1
+- 54P94 · ×1
+- 55P10 · ×1
+- 55P10 on Beluchenko's p13 · ×1
+- 55P9H3V0 · ×1
+- 56P27 · ×1
+- 56P6H1V0 · ×1
+- 57P5H2V0 · ×1
+- 58P37 · ×1
+- 58P5H1V1 · ×1
+- 58P8H4V0 · ×1
+- 5blink · ×1
+- 600P6H1V0 · ×1
+- 60P312 · ×1
+- 60P3H1V0.3 · ×1
+- 60P5H2V0 · ×1
+- 61P4H1V0 · ×1
+- 62P3.1 · ×1
+- 62P7 · ×1
+- Achim Flammenkamp · ×1
+- Alan Hensel · ×1
+- Collisions · ×1
+- Conduits · ×1
+- Converters · ×1
+- Conway’s Game of Life · ×1
+- Crawlers · ×1
+- Creative Commons Attribution-ShareAlike 3.0 Unported · ×1
+- David Bell · ×1
+- Eater 1 · ×1
+- Golly · ×1
+- Heinrich Koenig · ×1
+- Herschel · ×1
+- Life Lexicon · ×1
+- Life Lexicon Home Page · ×1
+- Life Lexicon Release 29 · ×1
+- LifeWiki · ×1
+- Mark Niemiec · ×1
+- Methuselahs · ×1
+- Oscillators · ×1
+- Patterns · ×1
+- Patterns constructible by · ×1
+- Paul Callahan · ×1
+- Reflectors · ×1
+- Robert Wainwright · ×1
+- Sawtooths · ×1
+- Spacefillers · ×1
+- Spaceships · ×1
+- Subcategories · ×1
+- Superstrings · ×1
+- Tagalongs · ×1
+- Wickstretchers · ×1
+- bibliography · ×1
+- cells · ×1
+- credit page · ×1
+- discussion forums · ×1
+- download location · ×1
+- edwin@playgameoflife.com · ×1
+- his website · ×1
+- http://www.conwaylife.com · ×1
+- next page · ×1
+- pattern · ×1
+- refresh · ×1
+- stamp file · ×1
+

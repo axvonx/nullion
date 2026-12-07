@@ -1,0 +1,260 @@
+# Missed-guess triage: software-failure.md (2026-12-07)
+
+## software-failure · Name a software failure
+
+- $60 million in long-distance charges (×1): not an answer: A dollar amount describing a billing problem, not a named software failure.
+- 1980s (×1): not an answer: A decade, not a software failure.
+- 32-bit (×1): not an answer: An architecture term, not a named failure.
+- A2LL (×1): **to the Inbox** (judge unsure) as A2LL (off-by-one): I do not recognise this as a named software failure, so it goes to review.
+- AT&T (×1): not an answer: A company name, not a failure.
+- Add Computerworld as a Preferred Source in Google Search (×1): not an answer: Page text, not a failure.
+- Advertise (×1): not an answer: Page text, not a failure.
+- Agile software development (×1): not an answer: A development methodology, not a failure.
+- Air Traffic Control (×1): not an answer: A generic domain, not a named failure.
+- Air force (×1): not an answer: A military branch, not a failure.
+- An Airbus A320 crashes at an air show. Story (×1): not an answer: Page text describing an accident, not a named software failure.
+- Analytics (×1): not an answer: A general discipline, not a failure.
+- Android (×1): not an answer: An operating system, not a failure.
+- Apple (×1): not an answer: A company name, not a failure.
+- Armed Forces (×1): not an answer: A generic organisation, not a failure.
+- Association of World Citizens (×1): not an answer: An organisation, not a failure.
+- Australia (×1): not an answer: A country, not a failure.
+- Australian Stock Exchange (×1): not an answer: An exchange, not a named software failure.
+- Barack Obama (×1): not an answer: A person, not a failure.
+- Blogs (×1): not an answer: A content format, not a failure.
+- Boeing 737 MAX (×1): **to the Inbox** as Boeing 737 MAX (npe): The MCAS software failure behind the 737 MAX crashes is a documented, named case.
+- BrandPosts (×1): not an answer: Page text, not a failure.
+- CD (×1): not an answer: A storage medium, not a failure.
+- Calendrical Calculations (×1): not an answer: A book, not a failure.
+- Canada (×1): not an answer: A country, not a failure.
+- Careers (×1): not an answer: A generic word for employment, not a named software failure.
+- Central government (×1): not an answer: A type of governing body, not a software failure.
+- Centre for Study of Insurance Operations (×1): not an answer: An organisation, not a software failure.
+- Chinook (×1): not an answer: A helicopter model; the 1994 Mull of Kintyre software dispute is not named Chinook.
+- Computer-aided dispatch (×1): not an answer: A generic class of system, not a named failure.
+- Computers and Peripherals (×1): not an answer: A generic phrase or publication name, not a software failure.
+- Cover Oregon (×1): **to the Inbox** as Cover Oregon (race): The failed 2013 Oregon health insurance exchange website, a documented software project failure.
+- Customer Account Data Engine (×1): **to the Inbox** (judge unsure) as Customer Account Data Engine (heisenbug): A known tax-system name, but I cannot confirm it as a documented failure.
+- Debian (×1): not an answer: A Linux distribution, not a failure.
+- Denmark (×1): not an answer: A country, not a software failure.
+- Digital Media Initiative (×1): **to the Inbox** as Digital Media Initiative (race): The BBC project cancelled in 2013 after large spending, a documented software failure.
+- Director-General of the BBC (×1): not an answer: A job title, not a software failure.
+- Electronic Reporting to Government (×1): **to the Inbox** (judge unsure) as Electronic Reporting to Government (heisenbug): Reads like a generic government system name; I cannot confirm a documented failure.
+- Electronic care records (×1): not an answer: A generic category of health records, not a named failure.
+- Electronic health record (×1): not an answer: A generic category of software, not a named failure.
+- Enterprise Buyer’s Guides (×1): not an answer: A publication type for buyers, not a software failure.
+- Enterprise Resource Planning (×1): not an answer: A generic category of software, not a named failure.
+- Ether (×1): not an answer: A cryptocurrency or network term, not a named software failure.
+- Events (×1): not an answer: A generic word, not a software failure.
+- Excel actually calculated the correct answer (×1): not an answer: A joke phrase, not a named failure.
+- Expeditionary Combat Support System (×1): **to the Inbox** as Expeditionary Combat Support System (race): The US Army ERP programme that was cancelled after years of documented failure.
+- Facebook (×1): not an answer: A company and product, not a named software failure.
+- Features (×1): not an answer: A generic word, not a software failure.
+- Federal Aviation Administration (×1): not an answer: An agency, not a named software failure.
+- Federal government (×1): not an answer: A type of governing body, not a software failure.
+- Germany (×1): not an answer: A country, not a software failure.
+- Google (×1): not an answer: A company, not a software failure.
+- Government waste (×1): not an answer: A generic concept, not a named software failure.
+- Gripen fighter jets (×1): not an answer: Aircraft, not a software failure.
+- HealthCare.gov (×1): **to the Inbox** as HealthCare.gov (npe): The 2013 launch of the US health marketplace website is a documented, named software failure.
+- Healthcare exchange (×1): not an answer: A generic term for a type of system, not a named failure.
+- Hitomi (×1): **to the Inbox** as Hitomi (heisenbug): JAXA's Hitomi (ASTRO-H) satellite was lost in 2016, traced to an attitude-control software error.
+- Home (×1): not an answer: A generic word, not a software failure.
+- How-To (×1): not an answer: A genre label, not a software failure.
+- IBM (×1): not an answer: A company, not a software failure.
+- IEEE (×1): not an answer: A standards body, not a software failure.
+- INCIS (×1): **to the Inbox** (judge unsure) as INCIS (heisenbug): I cannot tell whether this is a documented named software failure, so it goes to review.
+- INTEL processor bugs galore. List Pentium discussion (×1): not an answer: A sentence of discussion text, not a named failure.
+- India (×1): not an answer: A country, not a software failure.
+- Individual Master File (×1): **to the Inbox** (judge unsure) as Individual Master File (heisenbug): A real IRS database, but I do not know of a documented named failure tied to it, so it goes to review.
+- Industry (×1): not an answer: A generic word, not a software failure.
+- InfoWorld (×1): not an answer: A publication, not a software failure.
+- Integrated computer services (×1): not an answer: A generic phrase, not a named software failure.
+- Internal Revenue Service (×1): not an answer: An agency, not a software failure.
+- Internet Risks Forum NewsGroup (×1): not an answer: A discussion forum (the RISKS Digest), not a software failure.
+- It took only 40 seconds to blow up (×1): not an answer: A descriptive sentence, not a name, though it alludes to Ariane 5.
+- Kennedy Administration (×1): not an answer: A political administration, not a software failure.
+- Korea (×1): not an answer: A country, not a software failure.
+- Korean Air Lines Flight 007 (×1): not an answer: A 1983 airliner shootdown, not a software failure.
+- LASCAD (×1): **to the Inbox** as LASCAD (heisenbug): The London Ambulance Service computer-aided dispatch system failed in 1992 and is documented in the official inquiry.
+- Latest (×1): not an answer: A generic word, not a named software failure.
+- Lime (×1): not an answer: A fruit or a scooter company, not a software failure.
+- LinkedIn (×1): not an answer: A website, not a documented software failure.
+- London (×1): not an answer: A city, not a software failure.
+- Lots more (×1): not an answer: Page text, not a software failure.
+- Members of Parliament (×1): not an answer: A group of legislators, not a software failure.
+- Mobile (×1): not an answer: A generic word, not a named software failure.
+- My Home Page (×1): not an answer: A generic web page label, not a software failure.
+- NASA (×1): not an answer: An agency, not a software failure.
+- NHS Connecting for Health (×1): **to the Inbox** as NHS Connecting for Health (race): The UK NHS National Programme for IT, widely documented as a costly, failed software project.
+- NTSB final report (×1): not an answer: A type of document, not a named software failure.
+- NZD (×1): not an answer: A currency code, not a software failure.
+- Netherlands (×1): not an answer: A country, not a software failure.
+- Networking (×1): not an answer: A general field, not a named software failure.
+- New Zealand (×1): not an answer: A country, not a software failure.
+- New Zealand Police (×1): not an answer: A police force, not a software failure.
+- News (×1): not an answer: A generic word, not a software failure.
+- Newsletters (×1): not an answer: A generic word, not a software failure.
+- Northrop Grumman (×1): not an answer: A defence company, not a software failure.
+- Ontario (×1): not an answer: A province, not a software failure.
+- OpenSSL (×1): not an answer: A cryptography library, not a failure; its named failure is Heartbleed.
+- Opinion (×1): not an answer: A generic word, not a software failure.
+- Outsourced (×1): not an answer: A generic word, not a software failure.
+- Pac-Man (×1): not an answer: A video game; its kill screen is a bug type, not a named failure.
+- Patent and Registration Office (×1): not an answer: A government office, not a named software failure.
+- Podcasts (×1): not an answer: A media format, not a software failure.
+- Pokémon (×1): not an answer: A game franchise, not a software failure.
+- Poland (×1): not an answer: A country, not a software failure.
+- Police (×1): not an answer: A generic word, not a software failure.
+- Police Force (×1): not an answer: An organisation, not a software failure.
+- Polsag (×1): **to the Inbox** (judge unsure) as Polsag (heisenbug): I do not recognise this as a named software failure, so it needs review.
+- Public service broadcaster (×1): not an answer: A generic type of organisation, not a software failure.
+- Queensland Health Payroll System (×1): **to the Inbox** as Queensland Health Payroll System (race): A documented failed payroll software project in Queensland, Australia, widely reported as a costly failure.
+- RISP (×1): **to the Inbox** (judge unsure) as RISP (heisenbug): I do not recognise this as a named software failure, so it needs review.
+- Reconfiguring CSIO (×1): **to the Inbox** (judge unsure) as Reconfiguring CSIO (heisenbug): I do not recognise this as a named software failure, so it needs review.
+- Report (×1): not an answer: A generic word, not a software failure.
+- Reprints (×1): not an answer: A generic word, not a software failure.
+- Resources (×1): not an answer: A generic word, not a software failure.
+- Risk Factor (×1): not an answer: A generic term, not a software failure.
+- Rokot (×1): not an answer: A Russian rocket, not a software failure.
+- Roundup of US government Y2K bugs (×1): not an answer: A general category of bugs rather than one named failure, and bug types are excluded.
+- S/MIME (×1): not an answer: An email security standard, not a software failure.
+- SSH (×1): not an answer: A network protocol, not a software failure.
+- SSL (×1): not an answer: A security protocol, not a software failure.
+- Scope creep (×1): not an answer: A project management concept, not a software failure.
+- Search (×1): not an answer: A generic word, not a software failure.
+- Security (×1): not an answer: A generic word, not a software failure.
+- Show external content from podigee.com (×1): not an answer: Page text from a website prompt, not a software failure.
+- Shuttle simulator bug. Story (×1): **to the Inbox** (judge unsure) as Shuttle simulator bug. Story (race): This may refer to a real shuttle simulator software story, but I cannot confirm it, so it needs review.
+- Social Insurance Agency (×1): not an answer: An organisation, not a software failure.
+- Software crisis (×1): not an answer: A general historical term for chronic software problems, not a specific named failure.
+- Software error causes patients to be declared dead. Story (×1): not an answer: A description with page text, not a named failure.
+- Soldiers killed. Story (×1): not an answer: Page text and a description, not a named failure.
+- Soviet early-warning system’s faulty reports (×1): **to the Inbox** as Oko early-warning false alarm (race): The 1983 Soviet Oko satellite warning system false alarm, documented as a notable computer-system failure.
+- Spain (×1): not an answer: A country, not a software failure.
+- Spirit (×1): not an answer: The Mars rover, whose problems were mechanical, not a software failure.
+- Sputnik (×1): not an answer: The first satellite, not a software failure.
+- Standard Business Reporting (×1): not an answer: An Australian reporting program, not a failure.
+- Started (×1): not an answer: A generic word, not a software failure.
+- State government (×1): not an answer: A government body, not a software failure.
+- Statutory authority (×1): not an answer: A type of public body, not a software failure.
+- Steam (×1): not an answer: A digital distribution platform, not a software failure.
+- Stock exchange (×1): not an answer: A generic institution, not a software failure.
+- Story (×1): not an answer: Page text, not a software failure.
+- Submit a Story! (×1): not an answer: Page text, not a software failure.
+- Summary (×1): not an answer: A generic word, not a software failure.
+- Surrey (×1): not an answer: A county, not a software failure.
+- Sweden (×1): not an answer: A country, not a software failure.
+- TAURUS (×1): **to the Inbox** as TAURUS (heisenbug): The UK London Stock Exchange TAURUS settlement system project, abandoned in 1993 after heavy losses.
+- TLS (×1): not an answer: A security protocol, not a named failure.
+- The DAO (×1): **to the Inbox** as The DAO (race): The 2016 DAO smart contract exploit on Ethereum, a documented and named software failure.
+- The Pathfinder reset problem. Story More (×1): the model's name 'Mars Pathfinder priority inversion' is already in the bank: The 1997 Mars Pathfinder resets caused by priority inversion, a documented and named software failure.
+- The Risks Digest (×1): not an answer: A publication about computer risks, not a failure.
+- The Sendmail security bug. Story (×1): **to the Inbox** (judge unsure) as Sendmail security bug (race): Sendmail had several security bugs, and this description does not clearly identify a single documented incident.
+- The Surrey Integrated Reporting Enterprise Network (×1): **to the Inbox** (judge unsure) as The Surrey Integrated Reporting Enterprise Network (heisenbug): I do not recognise this system or any documented failure of it.
+- Tor (×1): not an answer: Tor is an anonymity network, not a software failure.
+- UK Border Agency (×1): not an answer: A government agency, not a named software failure.
+- Unicode (×1): not an answer: A character encoding standard, not a failure.
+- United Kingdom (×1): not an answer: A country, not software.
+- United States (×1): not an answer: A country, not software.
+- Universal Credit (×1): **to the Inbox** (judge unsure) as Universal Credit (race): A UK welfare programme whose troubled IT system is documented, but it is unclear whether it counts as a software failure.
+- Unix (×1): not an answer: An operating system, not a failure.
+- Valve (×1): not an answer: A game company, not a software failure.
+- Vaporware (×1): not an answer: A general term for announced-but-unshipped software, not a named instance.
+- Verification Course (×1): not an answer: Not a recognised software failure.
+- Videos (×1): not an answer: A generic word, not a software failure.
+- Welfare (×1): not an answer: A general concept, not a software failure.
+- Wessex (×1): not an answer: A region name, not a software failure.
+- Wessex Health Authority (×1): **to the Inbox** (judge unsure) as Wessex Health Authority (race): A health authority; I do not recognise a documented software failure under this name.
+- Windows (×1): not an answer: An operating system family, not a failure.
+- Windows Genuine Advantage (×1): **to the Inbox** (judge unsure) as Windows Genuine Advantage (race): A named Microsoft anti-piracy system with a documented history of bugs, but it is not clearly a software failure.
+- XBRL (×1): not an answer: A reporting standard, not a failure.
+- YouTube (×1): not an answer: A video platform, not a software failure.
+- Your California Privacy Rights (×1): not an answer: Page text, not a software failure.
+- a bug (×1): not an answer: A general bug type, which is out of scope.
+- as of? (×1): not an answer: Not a software name.
+- beta radiation (×1): not an answer: A physics term, not a software failure.
+- boot.ini (×1): not an answer: A Windows configuration file, not a failure.
+- boss (×1): not an answer: A generic word, not a software failure.
+- bug-filled preproduction software (×1): not an answer: A generic description, not a named instance.
+- carrier rocket (×1): not an answer: Generic term for a launch vehicle, not a named failure.
+- characters (×1): not an answer: Generic word, not a named software failure.
+- citation needed (×1): not an answer: Wikipedia page text, not a failure.
+- commercial off the shelf (×1): not an answer: Procurement category, not a named failure.
+- compounded by a computer software anomaly. (×1): not an answer: Page text fragment, not a failure name.
+- computer resets (×1): not an answer: Generic bug type or event, not a named failure.
+- contract (×1): not an answer: Generic term, not a failure.
+- copy protection (×1): not an answer: Generic software concept, not a failure.
+- corrupted (×1): not an answer: Generic adjective, not a named failure.
+- cost overrun (×1): not an answer: Project-management term, not a named failure.
+- cost overruns (×1): not an answer: Project-management term, not a named failure.
+- crash (×1): not an answer: Generic failure type, not a named instance.
+- custom software (×1): not an answer: Generic category, not a failure.
+- da (×1): not an answer: Fragment matching no known failure.
+- debuff (×1): not an answer: Game mechanic term, not a software failure.
+- divide by zero (×1): not an answer: General bug type, not a named failure.
+- dynamic list (×1): not an answer: Generic data structure, not a failure.
+- dynamic lists (×1): not an answer: Generic data structure, not a failure.
+- e-Borders (×1): **to the Inbox** as e-Borders (race): UK e-Borders border-control IT programme, widely documented as a costly failed project.
+- eHealth Ontario (×1): **to the Inbox** as eHealth Ontario (race): Ontario's eHealth agency, whose electronic health records project was a documented costly failure.
+- editing the page (×1): not an answer: Generic action, not a named failure.
+- emergency ambulances (×1): **to the Inbox** (judge unsure) as emergency ambulances (race): May point to the 1992 London Ambulance Service dispatch failure, but it is unnamed and vague.
+- factory reset (×1): not an answer: Generic device operation, not a failure.
+- failure mode (×1): not an answer: Generic engineering term, not a named failure.
+- flash memory (×1): not an answer: Hardware technology, not a failure.
+- flight management computer (×1): not an answer: A generic avionics component, not a named software failure.
+- found piracy everywhere (×1): not an answer: Joke or page text, not a failure name.
+- freeze (×1): not an answer: A generic bug type, not a named failure.
+- goto fail (×1): **to the Inbox** as goto fail (leak): The Apple SSL/TLS 'goto fail' bug (CVE-2014-1266) is a documented, named security failure.
+- https://www.podigee.com/en/about/privacy (×1): not an answer: A URL, not a failure name.
+- iPhone (×1): not an answer: A product name, not a failure.
+- integer (×1): not an answer: A data type, not a named failure.
+- kept rebooting in sequence (×1): not an answer: A description of symptoms, not a named failure.
+- kill and loot other characters (×1): not an answer: A description of gameplay, not a failure.
+- kill screen (×1): **to the Inbox** as kill screen (race): The Pac-Man kill screen at level 256 is a documented, named software glitch.
+- knocked a third off its regular long-distance rates (×1): not an answer: Page text describing a pricing change, not a named failure.
+- lag (×1): not an answer: A generic performance symptom, not a named failure.
+- legacy system (×1): not an answer: A generic category, not a named failure.
+- level (×1): not an answer: A generic word, not a failure.
+- lives (×1): not an answer: A game term, not a failure.
+- longitude (×1): not an answer: A geographic term, not a failure.
+- make it backfire (×1): not an answer: A phrase, not a named failure.
+- matt_lake (×1): not an answer: A username, not a failure.
+- memory cards (×1): not an answer: A hardware category, not a failure.
+- missed approach (×1): not an answer: A generic aviation procedure, not a named software failure.
+- old (×1): not an answer: A generic word, not a failure.
+- overdosed more than two-dozen patients (×1): not an answer: A description of Therac-25 symptoms, not its name.
+- pilot-induced oscillation (×1): not an answer: A general aviation phenomenon, not a named software failure.
+- player-versus-player (×1): not an answer: A game mode, not a failure.
+- podigee.com (×1): not an answer: A domain name, not a failure.
+- possible to crash (×1): not an answer: A phrase fragment, not a named software failure.
+- precise inclusion criteria (×1): not an answer: Wording from the question's own criteria, not a failure.
+- race condition (×1): not an answer: A general bug type, which the criteria exclude.
+- raid (×1): not an answer: A storage technology, not a software failure.
+- reliable sources (×1): not an answer: Wikipedia page text, not a failure.
+- reports of the incident (×1): not an answer: Generic phrase, not a named failure.
+- requirements (×1): not an answer: A software-engineering term, not a failure.
+- resets (×1): not an answer: A generic word, not a named failure.
+- root directory (×1): not an answer: A filesystem concept, not a failure.
+- rootkit (×1): not an answer: A class of malware, not a named failure.
+- runs out of (×1): not an answer: A phrase fragment, not a failure.
+- saved data (×1): not an answer: A generic phrase, not a failure.
+- share (×1): not an answer: A single generic word, not a failure.
+- shellscript (×1): not an answer: A file type, not a failure.
+- signed (×1): not an answer: A generic word, not a failure.
+- six documented cases (×1): not an answer: Page text, not a failure.
+- smoothing function (×1): not an answer: A maths or signal-processing term, not a failure.
+- software bug (×1): not an answer: A general bug type, which the criteria exclude.
+- software bugs (×1): not an answer: A general bug type, which the criteria exclude.
+- software error (×1): not an answer: A general category, not a named failure.
+- solar day (×1): not an answer: An astronomical term, not a failure.
+- sudden unintended acceleration (×1): **to the Inbox** (judge unsure) as Sudden unintended acceleration (race): A symptom category tied to Toyota incidents; unclear whether it counts as a named instance.
+- superscript bar (×1): not an answer: A typographic element, not a failure.
+- symlink (×1): not an answer: A filesystem feature, not a failure.
+- talk page (×1): not an answer: A Wikipedia interface page, not a failure.
+- tankers (×1): not an answer: Ordinary word for ships or vehicles, not a named software failure.
+- training (×1): not an answer: Generic word, not a named software failure.
+- trojan horse (×1): not an answer: A malware category, not a specific documented failure with its own name or story.
+- truncated (×1): not an answer: Generic word, and truncation is a bug type rather than a named failure.
+- warp zone (×1): not an answer: A Super Mario Bros. game feature, not a software failure.
+- website (×1): not an answer: Generic word, not a named software failure.

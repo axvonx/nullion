@@ -1,0 +1,29 @@
+{
+ "MountImage": [
+  {
+   "source": "batch-00.txt line 631",
+   "text": "MountImage",
+   "under": "src/systemd/man/systemd.exec.xml (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OOMRules": [
+  {
+   "source": "batch-00.txt line 815",
+   "text": "OOMRules",
+   "under": "src/systemd/man/systemd.resource-control.xml (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "RootDirectoryFileDescriptor": [
+  {
+   "source": "batch-00.txt line 681",
+   "text": "RootDirectoryFileDescriptor",
+   "under": "src/systemd/man/systemd.exec.xml (registry lines)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

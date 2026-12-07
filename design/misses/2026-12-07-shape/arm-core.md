@@ -1,0 +1,445 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## arm-core · Name an ARM core
+- / arch · ×1
+- / arm64 · ×1
+- / asm · ×1
+- / include · ×1
+- 26-bit · ×1
+- 32-bit · ×1
+- 4i · ×1
+- 64-bit · ×1
+- 7c · ×1
+- 910's · ×1
+- A12X/A12Z · ×1
+- AMD Opteron A1100-series · ×1
+- ARM Ltd · ×1
+- ARM S32 · ×1
+- ARM architecture family · ×1
+- ARM-based chips Application ARM-based chips Arm · ×1
+- ARMv2a compatible · ×1
+- ARMv4 compatible · ×1
+- ARMv5TE compatible · ×1
+- ARMv7-A compatible · ×1
+- ARMv8-A compatible · ×1
+- ARMv8-M Baseline · ×1
+- ARMv8-M Mainline · ×1
+- ARMv8.1-A compatible · ×1
+- ARMv8.1-M Mainline · ×1
+- ARMv8.2-A compatible · ×1
+- ARMv8.3-A compatible · ×1
+- ARMv8.4-A compatible · ×1
+- ARMv8.5-A compatible · ×1
+- ARMv8.6-A compatible · ×1
+- ARMv8.7-A compatible · ×1
+- ARMv9.2-A compatible · ×1
+- ASR 8661 · ×1
+- AT91CAP7 · ×1
+- AT91CAP9 · ×1
+- About · ×1
+- Actel SmartFusion · ×1
+- Actions · ×1
+- Actions ATM702 x · ×1
+- Actions CI/CD and automation · ×1
+- Alibaba YiTian 710 · ×1
+- Alif Semiconductor Ensemble · ×1
+- All Features · ×1
+- Altera Cyclone V · ×1
+- Altera Stratix 10 · ×1
+- Amlogic S9 Family · ×1
+- Ampere Computing · ×1
+- Ampere Computing AmpereOne · ×1
+- Analog Devices ADUCM4 · ×1
+- Analog Devices ADuCM300 · ×1
+- Apple M1/M1 Pro/M1 Max/M1 Ultra · ×1
+- Apple M2/M2 Pro/M2 Max/M2 Ultra · ×1
+- Application ARM-based chips · ×1
+- Application processors · ×1
+- Applied Micro X-Gene · ×1
+- Avalanche and Blizzard · ×1
+- Blame · ×1
+- Blog · ×1
+- Branch prediction · ×1
+- Broadcom BCM21xxx · ×1
+- Broadcom BCM2711 · ×1
+- Broadcom BCM2835 · ×1
+- Broadcom BCM2836 · ×1
+- Broadcom BCM2837 · ×1
+- Broadcom Brahma-B15 · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Cavium ThunderX2 · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Cirrus Logic EP9xxx · ×1
+- Cirrus Logic PS7xxx · ×1
+- Classic processors · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison of ARM processors · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Cortex-A34 [ 18 ] · ×1
+- Cortex-A35 [ 19 ] · ×1
+- Cortex-A53 [ 22 ] · ×1
+- Cortex-A55 [ 24 ] · ×1
+- Cortex-A57 [ 27 ] · ×1
+- Cortex-A65 [ 29 ] · ×1
+- Cortex-A65AE [ 30 ] · ×1
+- Cortex-A72 [ 31 ] · ×1
+- Cortex-A73 [ 33 ] · ×1
+- Cortex-A75 [ 24 ] · ×1
+- Cortex-A76 [ 34 ] · ×1
+- Cortex-A76AE [ 35 ] · ×1
+- Cortex-A77 [ 36 ] · ×1
+- Cortex-A78 [ 38 ] [ 39 ] · ×1
+- Cortex-X1 [ 40 ] · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cypress PSoC 4000 · ×1
+- Cypress PSoC 4000S · ×1
+- Cypress PSoC 5000 · ×1
+- DEBSOURCES · ×1
+- DEC/Intel StrongARM · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Dimensity 9000/9000+ · ×1
+- Dimensity 9600 Pro · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- EZchip TILE-Mx100 · ×1
+- Electronics portal · ×1
+- Embedded microcontrollers · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Everest and Sawtooth · ×1
+- Explore Trending repos · ×1
+- Falkor [ 80 ] [ 81 ] · ×1
+- Faraday Technology · ×1
+- Financial services · ×1
+- Firestorm and Icestorm · ×1
+- Freescale i.MX1x · ×1
+- Freescale i.MX3x · ×1
+- GNU AGPLv3+ · ×1
+- GigaDevice CD32E2xx · ×1
+- GigaDevice GD32E5 · ×1
+- Git · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google Tensor G2 · ×1
+- Google Tensor G3 · ×1
+- Google Tensor G4 · ×1
+- Google Tensor G5 · ×1
+- Google Tensor G6 · ×1
+- Government · ×1
+- Have it · ×1
+- Healthcare · ×1
+- HiSilicon Kirin 620 · ×1
+- HiSilicon Kirin 710 · ×1
+- HiSilicon Kirin 8000A · ×1
+- HiSilicon Kirin 810 · ×1
+- HiSilicon Kirin 9010S · ×1
+- HiSilicon Kirin 950 · ×1
+- HiSilicon Kirin Hi1610 and Hi1612 · ×1
+- HiSilicon TaiShan v110 · ×1
+- Holtek HT32F52000 · ×1
+- Home · ×1
+- Hurricane and Zephyr · ×1
+- Infineon PSoC Edge · ×1
+- Infineon XMC1000 · ×1
+- Infineon XMC4000 · ×1
+- Infotmic IMAPX210/220 · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intel/Marvell XScale · ×1
+- Kirin Hi1610 and Hi1612 · ×1
+- Learn how and when to remove this message · ×1
+- Lightning and Thunder · ×1
+- List of ARM Cortex-M development tools · ×1
+- List of ARM cores · ×1
+- List of ARM processors · ×1
+- List of books about ARM Cortex-M · ×1
+- List of products using ARM processors · ×1
+- M2 [ 83 ] [ 84 ] · ×1
+- M3 [ 85 ] [ 88 ] · ×1
+- M4 [ 89 ] · ×1
+- M5 [ 90 ] · ×1
+- MT673 x · ×1
+- MT675 x · ×1
+- MT6769H/T/V/Z · ×1
+- MT6771/V · ×1
+- MT6797/D/T/X · ×1
+- MT6833V/P · ×1
+- MT8135/V · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Marvell Armada 1500 mini · ×1
+- Marvell Armada 1500 mini plus · ×1
+- Marvell Armada PXA1928 · ×1
+- Marvell ThunderX3 · ×1
+- MediaTek Dimensity 1000 · ×1
+- MediaTek Dimensity 7500 · ×1
+- MediaTek Dimensity 9000/9000+ · ×1
+- MediaTek Dimensity 9200 · ×1
+- MediaTek Dimensity 9300 · ×1
+- MediaTek Dimensity 9400 · ×1
+- MediaTek Dimensity 9500 · ×1
+- MediaTek Dimensity 9600 Pro · ×1
+- MediaTek MT6769H/T/V/Z · ×1
+- MediaTek MT6771/V · ×1
+- MediaTek MT6797/D/T/X · ×1
+- MediaTek MT8135/V · ×1
+- Microarchitecture · ×1
+- Microchip CEC1302 · ×1
+- Microsoft Azure Cobalt 100 · ×1
+- Microsoft Azure Cobalt 200 · ×1
+- Mindspeed Comcerto 1000 · ×1
+- Monsoon and Mistral · ×1
+- NXP ARM S32 · ×1
+- NXP LPC1100 · ×1
+- NXP LPC1300 · ×1
+- NXP LPC2100 · ×1
+- NXP LPC2900 · ×1
+- NXP LPC4000 · ×1
+- NXP LPC5500 · ×1
+- NXP LPC800 · ×1
+- NXP QorIQ LS20xx · ×1
+- NXP S32Z · ×1
+- Nexperia PNX4008 · ×1
+- Nonprofits · ×1
+- Nufront NuSmart 2816M · ×1
+- Nuvoton M23xx family · ×1
+- Nvidia GB10 Superchip · ×1
+- Nvidia Tegra APX · ×1
+- Nvidia Tegra Xavier · ×1
+- OMAP 1 · ×1
+- OMAP 2 · ×1
+- OMAP 3 · ×1
+- OMAP 4 · ×1
+- OMAP 5 · ×1
+- ON RSL15 · ×1
+- ON Semiconductor Q32M210 · ×1
+- Opteron A1100-series · ×1
+- Out-of-order execution · ×1
+- PTS · ×1
+- Partners · ×1
+- Philips Nexperia PNX4008 · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Process technology · ×1
+- Projects · ×1
+- Qualcomm Krait [ 13 ] · ×1
+- Qualcomm MSM7000 · ×1
+- Qualcomm Scorpion · ×1
+- Qualcomm Snapdragon 200 · ×1
+- Qualcomm Snapdragon 650 · ×1
+- Qualcomm Snapdragon 670 · ×1
+- Qualcomm Snapdragon 690 · ×1
+- Qualcomm Snapdragon 7 Gen 3 · ×1
+- Qualcomm Snapdragon 7+ Gen 3 · ×1
+- Qualcomm Snapdragon 7s/7+ Gen 2 · ×1
+- Qualcomm Snapdragon 8 Gen 2 · ×1
+- Qualcomm Snapdragon 808 and 810 · ×1
+- Qualcomm Snapdragon 888 · ×1
+- Qualcomm Snapdragon S4 Play · ×1
+- RDA RDA8810PL · ×1
+- RK292 x · ×1
+- Raspberry Pi RP2040 · ×1
+- Raw · ×1
+- Real-time microprocessors · ×1
+- Reload · ×1
+- Renesas EMMA EV2 · ×1
+- Renesas R-Car H2 · ×1
+- Renesas Synergy S1 · ×1
+- Renesas Synergy S3 · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Rockchip RK292 x · ×1
+- S4 Play · ×1
+- SC9863/A · ×1
+- ST STM32 C5 · ×1
+- ST STM32 N6 · ×1
+- ST STM32 V8 · ×1
+- ST-Ericsson NovaThor · ×1
+- ST-NXP Wireless Nomadik STn882x · ×1
+- STMicroelectronics Nomadik STn881x · ×1
+- STMicroelectronics ST33K · ×1
+- STMicroelectronics STM32 F0 · ×1
+- STMicroelectronics STM32 F1 · ×1
+- STMicroelectronics STM32 F3 · ×1
+- STMicroelectronics STM32 F7 · ×1
+- STMicroelectronics STM32 L0 · ×1
+- STMicroelectronics STR7 · ×1
+- STMicroelectronics STR9 · ×1
+- STMicroelectronics Stellar G · ×1
+- Samsung Exynos 1080 · ×1
+- Samsung Exynos 1580 · ×1
+- Samsung Exynos 2100 · ×1
+- Samsung Exynos 2200 · ×1
+- Samsung Exynos 2400 · ×1
+- Samsung Exynos 2500 · ×1
+- Samsung Exynos 2600 · ×1
+- Samsung Exynos 3110 · ×1
+- Samsung Exynos 4 421 x · ×1
+- Samsung Exynos 5 52 xx · ×1
+- Samsung Exynos 7 5433 · ×1
+- Samsung Exynos 7570 · ×1
+- Samsung Exynos 7872 · ×1
+- Samsung Exynos 850 · ×1
+- Samsung Exynos 880 · ×1
+- Samsung Exynos 9820 · ×1
+- Samsung Exynos 990 · ×1
+- Samsung Exynos M1 · ×1
+- Samsung Exynos M3 · ×1
+- Search · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Silicon Labs Precision32 · ×1
+- Silicon Labs Wireless Gecko Series 2 · ×1
+- Skip Quicknav · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Snapdragon 4 Gen 1/4/5 · ×1
+- Snapdragon 6 Gen 4 · ×1
+- Snapdragon 7 Gen 1/3 · ×1
+- Snapdragon 7 Gen 3 · ×1
+- Snapdragon 7+ Gen 3 · ×1
+- Snapdragon 7s/7+ Gen 2 · ×1
+- Snapdragon 8 Gen 2 · ×1
+- Snapdragon 808 and 810 · ×1
+- Startups · ×1
+- Stats · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Tegra 4 · ×1
+- Telechips TCC70xx · ×1
+- Telechips TCC8803 · ×1
+- Telechips TCC8902 · ×1
+- Telechips TCC892x · ×1
+- Terms · ×1
+- Texas Instruments · ×1
+- Texas Instruments F28 · ×1
+- Texas Instruments LM4F/TM4C · ×1
+- Texas Instruments OMAP 1 · ×1
+- Texas Instruments OMAP 2 · ×1
+- Texas Instruments OMAP 3 · ×1
+- Texas Instruments OMAP 4 · ×1
+- Texas Instruments OMAP 5 · ×1
+- Texas Instruments RM4 · ×1
+- Texas Instruments RM57 · ×1
+- Texas Instruments Sitara AM6xxx · ×1
+- The Debsources developers · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- UNISOC S715 · ×1
+- UNISOC SC7731 · ×1
+- UNISOC SC9820E · ×1
+- UNISOC SC9863/A · ×1
+- VCS · ×1
+- VIA WonderMedia WM8505/8650 · ×1
+- VIA WonderMedia WM87x0 · ×1
+- VIA WonderMedia WM88x0 · ×1
+- Vortex and Tempest · ×1
+- WM8505/8650 · ×1
+- Why GitHub · ×1
+- Xilinx FPGAs Spartan-3 · ×1
+- Xilinx Zynq-7000 · ×1
+- adding citations to reliable sources · ×1
+- adding missing items · ×1
+- addressing · ×1
+- arch · ×1
+- area · ×1
+- arm · ×1
+- arm64 · ×1
+- asm · ×1
+- binary translated · ×1
+- books · ×1
+- by page · ×1
+- central processing units · ×1
+- coprocessors · ×1
+- copyright and licenses · ×1
+- download · ×1
+- duplicates · ×1
+- file content · ×1
+- floating-point unit · ×1
+- improve this article · ×1
+- in suites · ×1
+- include · ×1
+- incomplete · ×1
+- instruction set architecture · ×1
+- instruction sets · ×1
+- interrupt controller · ×1
+- lib- · ×1
+- lib1 · ×1
+- lib2 · ×1
+- lib3 · ×1
+- lib6 · ×1
+- liba · ×1
+- libb · ×1
+- libc · ×1
+- libd · ×1
+- libe · ×1
+- libf · ×1
+- libg · ×1
+- libh · ×1
+- libi · ×1
+- libj · ×1
+- libk · ×1
+- libl · ×1
+- libm · ×1
+- libn · ×1
+- libo · ×1
+- libp · ×1
+- libq · ×1
+- libr · ×1
+- libs · ×1
+- libt · ×1
+- libu · ×1
+- libv · ×1
+- libw · ×1
+- libx · ×1
+- liby · ×1
+- libz · ×1
+- links · ×1
+- linux · ×1
+- lockstep · ×1
+- microcontrollers · ×1
+- more citations · ×1
+- news · ×1
+- newspapers · ×1
+- nm · ×1
+- out-of-order · ×1
+- parent folder · ×1
+- qa-debsources@lists.alioth.debian.org · ×1
+- register renaming · ×1
+- removed · ×1
+- scholar · ×1
+- size · ×1
+- sources · ×1
+- speculative issue · ×1
+- superscalar · ×1
+- talk page · ×1
+- torvalds · ×1
+- unaligned memory access · ×1
+- view license information · ×1
+

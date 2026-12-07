@@ -1,0 +1,493 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## dependency-injection-framework · Name a dependency injection framework
+- @Named · ×1
+- @Qualifier · ×1
+- @Scope · ×1
+- About · ×1
+- Active object · ×1
+- Active record · ×1
+- Adam Salvo · ×1
+- Adapter · ×1
+- Adrian Anttila · ×1
+- Andrew McVeigh · ×1
+- Angular · ×1
+- Anti-pattern · ×1
+- Archived · ×1
+- Arturas · ×1
+- Balking · ×1
+- Behavioral · ×1
+- Blackboard · ×1
+- BlueSky · ×1
+- Books · ×1
+- Brad Wilson · ×1
+- Bridge · ×1
+- Broker · ×1
+- Builder · ×1
+- Chris · ×1
+- Chris Tavares · ×1
+- Command · ×1
+- Communities · ×1
+- Composite · ×1
+- Creational · ×1
+- Currently 1.1 · ×1
+- Damien Guard · ×1
+- Decorator · ×1
+- Delegation · ×1
+- Design Patterns · ×1
+- Dev Tool List · ×1
+- Document · ×1
+- Douglas Schmidt · ×1
+- Erich Gamma · ×1
+- Facade · ×1
+- Factory method · ×1
+- Factory pattern · ×1
+- Flyweight · ×1
+- Germán Schuager · ×1
+- Grady Booch · ×1
+- Greatest Hits · ×1
+- Guard clause · ×1
+- Hanselminutes · ×1
+- Identity map · ×1
+- Interceptor · ×1
+- Interpreter · ×1
+- Iterator · ×1
+- Jakarta EE · ×1
+- James Kovacs · ×1
+- Java · ×1
+- Java's Seasar2 · ×1
+- Jesse Johnston · ×1
+- Jim Coplien · ×1
+- Joe · ×1
+- John Vlissides · ×1
+- Join · ×1
+- Ken Egozi · ×1
+- Kent Beck · ×1
+- Lazy loading · ×1
+- Learning .NET · ×1
+- LinFu · ×1
+- Linda Rising · ×1
+- Lock · ×1
+- MS PnP group · ×1
+- Mark Pollack · ×1
+- Martin Fowler · ×1
+- Mats Helander · ×1
+- Mediator · ×1
+- Memento · ×1
+- Method chaining · ×1
+- Mock object · ×1
+- Mock trainwreck · ×1
+- Monitor · ×1
+- Naked objects · ×1
+- Nate Kohari · ×1
+- Newsletter · ×1
+- Null object · ×1
+- Object pool · ×1
+- ObjectBuilder · ×1
+- Observer · ×1
+- Other patterns · ×1
+- P of EAA · ×1
+- Parameter · ×1
+- Paul Cowan · ×1
+- People · ×1
+- Permalink · ×1
+- Philip Laureano · ×1
+- Plug-in · ×1
+- Plugins · ×1
+- Proactor · ×1
+- Programming · ×1
+- Prototype · ×1
+- Proxy · ×1
+- Puzzle.NFactory · ×1
+- Quaject · ×1
+- Ralph Johnson · ×1
+- Reactor · ×1
+- Read–write lock · ×1
+- Rhysc · ×1
+- RichB · ×1
+- Rinat Abdullin · ×1
+- Rob Mills · ×1
+- Robert Martin · ×1
+- Roger Alsing · ×1
+- Ruben Bartelink · ×1
+- Rust · ×1
+- Ryan Lanciaux · ×1
+- S2Container.NET · ×1
+- Scheduler · ×1
+- Scott Densmore · ×1
+- Scott Hanselman · ×1
+- Semaphore · ×1
+- Servant · ×1
+- Service locator · ×1
+- Simone · ×1
+- Singleton · ×1
+- Speaking/Videos · ×1
+- Specification · ×1
+- State · ×1
+- Strategy · ×1
+- Structural · ×1
+- Template method · ×1
+- Thread pool · ×1
+- Twin · ×1
+- Type tunnel · ×1
+- Visitor · ×1
+- Ward Cunningham · ×1
+- Was quiet · ×1
+- Wayback Machine · ×1
+- Well documented · ×1
+- aiohttp · ×1
+- airframe · ×1
+- airspec · ×1
+- algolia-instantsearch · ×1
+- aliyun · ×1
+- alpinejs · ×1
+- amqp · ×1
+- android · ×1
+- android-library · ×1
+- android-lifecycle · ×1
+- android-testing · ×1
+- android-viewmodel · ×1
+- androidx · ×1
+- annotation · ×1
+- aop · ×1
+- api · ×1
+- apk · ×1
+- apk-dependency-graph · ×1
+- apollo · ×1
+- apollo-server · ×1
+- app-framework · ×1
+- architecture · ×1
+- asp-net-core · ×1
+- assembly-scanning · ×1
+- async · ×1
+- async-await · ×1
+- asyncio · ×1
+- attributes · ×1
+- auth · ×1
+- authentication · ×1
+- authorization · ×1
+- auto-configuration · ×1
+- automapper · ×1
+- aws · ×1
+- backend · ×1
+- background-jobs · ×1
+- bff · ×1
+- binding · ×1
+- boilerplate · ×1
+- boilerplate-template · ×1
+- bootique · ×1
+- c-sharp · ×1
+- carthage · ×1
+- circuit-breaker · ×1
+- class · ×1
+- clean-architecture · ×1
+- clean-code · ×1
+- cli · ×1
+- clustering · ×1
+- code-generation · ×1
+- codegen · ×1
+- command-line-parser · ×1
+- compiler-plugin · ×1
+- component · ×1
+- componentization · ×1
+- composition · ×1
+- concurrency · ×1
+- config · ×1
+- constructor-injection · ×1
+- consul-connect · ×1
+- container · ×1
+- container-interop · ×1
+- contribution · ×1
+- convention-registration · ×1
+- conventions · ×1
+- coordinator-pattern · ×1
+- coordinators · ×1
+- coroutine · ×1
+- coroutines · ×1
+- coroutines-android · ×1
+- cors · ×1
+- csharp · ×1
+- dagger-hilt · ×1
+- dart · ×1
+- data-binding · ×1
+- databinding · ×1
+- ddd · ×1
+- debug · ×1
+- decompile · ×1
+- decoration · ×1
+- decoration-extensions · ×1
+- decorators · ×1
+- deepkit · ×1
+- dependency · ×1
+- dependency-graph · ×1
+- dependency-injection · ×1
+- dependency-management · ×1
+- design-patterns · ×1
+- di · ×1
+- di-container · ×1
+- di-framework · ×1
+- di-ioc-container · ×1
+- dio · ×1
+- dto · ×1
+- echo-framework · ×1
+- ecosyste.ms · ×1
+- effect · ×1
+- encryption-decryption · ×1
+- enterprise · ×1
+- error-handling · ×1
+- event-bus · ×1
+- example · ×1
+- express · ×1
+- faas · ×1
+- factories · ×1
+- flask · ×1
+- flask-application · ×1
+- flask-restful · ×1
+- flow · ×1
+- flutter · ×1
+- flutter-boilerplate · ×1
+- foal · ×1
+- foalts · ×1
+- foalts-cli · ×1
+- framework · ×1
+- framework-agnostic · ×1
+- framework-javascript · ×1
+- fx · ×1
+- game · ×1
+- game-dev · ×1
+- game-development · ×1
+- gamedev · ×1
+- generate · ×1
+- get · ×1
+- getx · ×1
+- go · ×1
+- golang · ×1
+- gradle-plugin · ×1
+- graph · ×1
+- graph-generation · ×1
+- graphql · ×1
+- graphql-server · ×1
+- graphviz · ×1
+- grpc · ×1
+- grpc-gateway · ×1
+- grpc-server · ×1
+- hacktoberfest · ×1
+- high-performance · ×1
+- hilt-android · ×1
+- http · ×1
+- http-server · ×1
+- http2 · ×1
+- hyperf · ×1
+- initialization · ×1
+- inject · ×1
+- injection · ×1
+- injection-container · ×1
+- intellij-plugin · ×1
+- interception · ×1
+- interceptor · ×1
+- interface-oriented · ×1
+- internationalization · ×1
+- inversion-of-control · ×1
+- ioc · ×1
+- ioc-container · ×1
+- ios · ×1
+- iris · ×1
+- jakarta-inject · ×1
+- java · ×1
+- javascript · ×1
+- javax-inject · ×1
+- jetpack-compose · ×1
+- jmx · ×1
+- json · ×1
+- json-rpc · ×1
+- jsr-330 · ×1
+- jwt · ×1
+- koa · ×1
+- kotlin · ×1
+- kotlin-android · ×1
+- kotlin-multiplatform · ×1
+- ktor · ×1
+- kubernetes · ×1
+- laravel · ×1
+- library · ×1
+- lifecycle-hooks · ×1
+- lifetime-management · ×1
+- livedata · ×1
+- logger · ×1
+- logging · ×1
+- loopback · ×1
+- loose-coupling · ×1
+- material-components · ×1
+- material-design · ×1
+- mcp · ×1
+- mcp-server · ×1
+- metrics · ×1
+- microapp · ×1
+- microservice · ×1
+- microservices · ×1
+- microsoft-extensions · ×1
+- microsoft-practices · ×1
+- middleware · ×1
+- miniprofiler · ×1
+- mobile · ×1
+- mobx · ×1
+- mock · ×1
+- modular · ×1
+- modularization · ×1
+- module · ×1
+- modulith · ×1
+- mongodb · ×1
+- monitoring · ×1
+- monkey · ×1
+- msgpack · ×1
+- multer · ×1
+- mvc · ×1
+- mvvm · ×1
+- mvvm-android · ×1
+- mvvm-architecture · ×1
+- mvvm-c · ×1
+- mvvm-coordinator · ×1
+- mvvm-pattern · ×1
+- mysql · ×1
+- navigation · ×1
+- net7 · ×1
+- netcore · ×1
+- netcore-vue · ×1
+- netcore-webapi · ×1
+- netstandard · ×1
+- nette · ×1
+- nette-framework · ×1
+- node · ×1
+- nodejs · ×1
+- nodejs-api · ×1
+- nodejs-framework · ×1
+- nomad · ×1
+- object-oriented · ×1
+- observability · ×1
+- oop · ×1
+- open-source · ×1
+- open-telemetry · ×1
+- openapi · ×1
+- opentelemetry · ×1
+- opentracing · ×1
+- orm · ×1
+- out-of-box-experience · ×1
+- package · ×1
+- paging-library · ×1
+- performance · ×1
+- php · ×1
+- platform · ×1
+- platform-independent · ×1
+- postgresql · ×1
+- prism · ×1
+- prometheus · ×1
+- protobuf · ×1
+- protocol-oriented · ×1
+- provider · ×1
+- psr-11 · ×1
+- psr-14 · ×1
+- psr-15 · ×1
+- psr-7 · ×1
+- python · ×1
+- python-2 · ×1
+- python-3 · ×1
+- python3 · ×1
+- quartz-net · ×1
+- rabbitmq · ×1
+- rbac · ×1
+- rbac-roles · ×1
+- react · ×1
+- reactive · ×1
+- redis · ×1
+- repository · ×1
+- rest · ×1
+- rest-api · ×1
+- retrofit2 · ×1
+- room · ×1
+- roslyn · ×1
+- roslyn-generator · ×1
+- router · ×1
+- routes · ×1
+- rpc · ×1
+- rpc-framework · ×1
+- runnable-jar · ×1
+- rxjs · ×1
+- rxswift · ×1
+- scala · ×1
+- scalajs · ×1
+- scanning · ×1
+- schema · ×1
+- scrutor · ×1
+- sdk · ×1
+- security · ×1
+- sembast · ×1
+- separation-of-concerns · ×1
+- serialization · ×1
+- serializer · ×1
+- serilog · ×1
+- serverless · ×1
+- serverless-framework · ×1
+- service · ×1
+- service-locator · ×1
+- service-locator-pattern · ×1
+- service-proxy · ×1
+- sessions · ×1
+- silex · ×1
+- simplicity · ×1
+- singleton · ×1
+- singleton-service · ×1
+- skydoves · ×1
+- smali · ×1
+- socket-io · ×1
+- solid · ×1
+- solid-principles · ×1
+- source-generators · ×1
+- spring-boot · ×1
+- sql · ×1
+- sqlc · ×1
+- sqlsugar · ×1
+- sqlsugarcore · ×1
+- stamps · ×1
+- state-management · ×1
+- strongloop · ×1
+- swagger · ×1
+- swagger-ui · ×1
+- swift · ×1
+- swiftui · ×1
+- swoole · ×1
+- swow · ×1
+- symfony · ×1
+- t4 · ×1
+- tag · ×1
+- template · ×1
+- tencent-cloud · ×1
+- terraform · ×1
+- testing · ×1
+- testing-framework · ×1
+- therouter · ×1
+- threadlocal · ×1
+- timber · ×1
+- trace · ×1
+- travis · ×1
+- tutorial · ×1
+- typeorm · ×1
+- typescript · ×1
+- typescript-framework · ×1
+- unit-testing · ×1
+- unity3d · ×1
+- unity3d-plugin · ×1
+- user-notifications · ×1
+- validator · ×1
+- vecel · ×1
+- viewbinding · ×1
+- vue · ×1
+- web · ×1
+- web-framework · ×1
+- websocket · ×1
+- worker-pool · ×1
+- workflows · ×1
+- xamarin · ×1
+- xcode · ×1
+- xxtea · ×1
+- yokai · ×1
+- zenject · ×1

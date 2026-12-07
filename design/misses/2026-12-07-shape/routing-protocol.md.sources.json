@@ -1,0 +1,804 @@
+{
+ "routing-protocol": {
+  "AMRoute": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMRoute"
+   }
+  ],
+  "Ad hoc protocols implementations": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ad hoc protocols implementations"
+   }
+  ],
+  "Babel RFC 6126": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Babel RFC 6126"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Babel RFC 6126"
+   }
+  ],
+  "Cisco protocols": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cisco protocols"
+   }
+  ],
+  "Dynamic routing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic routing"
+   }
+  ],
+  "EN.Wikipedia:Ad_hoc_protocol_list": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EN.Wikipedia:Ad_hoc_protocol_list"
+   }
+  ],
+  "Fuzzy routing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fuzzy routing"
+   }
+  ],
+  "GNU Zebra": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Zebra"
+   }
+  ],
+  "GeoGRID": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GeoGRID"
+   }
+  ],
+  "GeoTORA": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GeoTORA"
+   }
+  ],
+  "IP networks": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IP networks"
+   }
+  ],
+  "Internet": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Internet"
+   }
+  ],
+  "OpenBGPD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenBGPD"
+   }
+  ],
+  "OpenOSPFD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenOSPFD"
+   }
+  ],
+  "Original Edit History": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Original Edit History"
+   }
+  ],
+  "RFC 3561": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3561"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3561"
+   }
+  ],
+  "RFC 3626": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3626"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 3626"
+   }
+  ],
+  "RFC 4728": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4728"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 4728"
+   }
+  ],
+  "RFC 6126": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6126"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 6126"
+   }
+  ],
+  "RFC 7181": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7181"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RFC 7181"
+   }
+  ],
+  "Read more": [
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Read more"
+   }
+  ],
+  "Route poisoning": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Route poisoning"
+   }
+  ],
+  "Special-purpose": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Special-purpose"
+   }
+  ],
+  "Static routing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Static routing"
+   }
+  ],
+  "Terminode Routing": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terminode Routing"
+   }
+  ],
+  "Vendor-driven": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vendor-driven"
+   }
+  ],
+  "autonomous systems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "autonomous systems"
+   }
+  ],
+  "computer network": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computer network"
+   }
+  ],
+  "data packets": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data packets"
+   }
+  ],
+  "distance-vector routing protocols": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distance-vector routing protocols"
+   }
+  ],
+  "fault tolerance": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fault tolerance"
+   }
+  ],
+  "high availability": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high availability"
+   }
+  ],
+  "http://citeseer.ist.psu.edu/": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://citeseer.ist.psu.edu/"
+   }
+  ],
+  "http://dart.cs.ucr.edu": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://dart.cs.ucr.edu"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-grace-manet-mmrp-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-grace-manet-mmrp-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-amris-spec-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-amris-spec-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-cbrp-spec-01": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-cbrp-spec-01"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-cedar-spec-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-cedar-spec-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-ddm-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-ddm-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-dsrflow-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-dsrflow-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-fsr-03": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-fsr-03"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-imep-spec-01": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-imep-spec-01"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-maodv-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-maodv-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-odmrp-04": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-odmrp-04"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-simple-mbcast-01": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-simple-mbcast-01"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-star-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-star-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-ietf-manet-tora-spec-04": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-ietf-manet-tora-spec-04"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-jeong-manet-maodv6-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-jeong-manet-maodv6-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-oneill-li-hsr-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-oneill-li-hsr-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-talpade-manet-amroute-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-talpade-manet-amroute-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-tschudin-manet-lunar-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-tschudin-manet-lunar-00"
+   }
+  ],
+  "http://tools.ietf.org/html/draft-yi-manet-odmrp-00": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/draft-yi-manet-odmrp-00"
+   }
+  ],
+  "http://tools.ietf.org/html/rfc3561": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/rfc3561"
+   }
+  ],
+  "http://tools.ietf.org/html/rfc3626": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/rfc3626"
+   }
+  ],
+  "http://tools.ietf.org/html/rfc3684": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/rfc3684"
+   }
+  ],
+  "http://tools.ietf.org/html/rfc4728": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://tools.ietf.org/html/rfc4728"
+   }
+  ],
+  "http://web.archive.org": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://web.archive.org"
+   }
+  ],
+  "http://www.adhoc-nets.de": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.adhoc-nets.de"
+   }
+  ],
+  "http://www.cs.pdx.edu/singh/ftp/pamas.ps.gz": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.cs.pdx.edu/singh/ftp/pamas.ps.gz"
+   }
+  ],
+  "http://www.cs.ucla.edu/NRL/wireless/PAPER/jsac99.ps.gz": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.cs.ucla.edu/NRL/wireless/PAPER/jsac99.ps.gz"
+   }
+  ],
+  "http://www.cs.ucla.edu/NRL/wireless/PAPER/odmrp-wcnc99.ps.gz": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.cs.ucla.edu/NRL/wireless/PAPER/odmrp-wcnc99.ps.gz"
+   }
+  ],
+  "http://www.cs.ucla.edu/NRL/wireless/PAPER/wsu-gc99.ps.gz": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.cs.ucla.edu/NRL/wireless/PAPER/wsu-gc99.ps.gz"
+   }
+  ],
+  "http://www.cs.umd.edu/projects/mcml/papers/pcm97.ps": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.cs.umd.edu/projects/mcml/papers/pcm97.ps"
+   }
+  ],
+  "http://www.docs.uu.se/selnet/lunar/": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.docs.uu.se/selnet/lunar/"
+   }
+  ],
+  "http://www.eurecom.fr/~nikaeinn/ddr.ps": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.eurecom.fr/~nikaeinn/ddr.ps"
+   }
+  ],
+  "http://www.eurecom.fr/~nikaeinn/harp.ps": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.eurecom.fr/~nikaeinn/harp.ps"
+   }
+  ],
+  "http://www.geocities.com/ray_gng/bsr.pdf": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.geocities.com/ray_gng/bsr.pdf"
+   }
+  ],
+  "http://www.geocities.com/ray_gng/gd.pdf": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.geocities.com/ray_gng/gd.pdf"
+   }
+  ],
+  "http://www.icr.a-star.edu.sg/~cwcpub/zfiles/fqmm.pdf": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.icr.a-star.edu.sg/~cwcpub/zfiles/fqmm.pdf"
+   }
+  ],
+  "http://www.ieee-infocom.org/2003/papers/07_02.PDF": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.ieee-infocom.org/2003/papers/07_02.PDF"
+   }
+  ],
+  "http://www.ietf.org": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.ietf.org"
+   }
+  ],
+  "http://www.ir.bbn.com/documents/techmemos/TM1301.pdf": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.ir.bbn.com/documents/techmemos/TM1301.pdf"
+   }
+  ],
+  "http://www.mitre.org/work/tech_transfer/mobilemesh/": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://www.mitre.org/work/tech_transfer/mobilemesh/"
+   }
+  ],
+  "internet layer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "internet layer"
+   }
+  ],
+  "link-state routing protocols": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "link-state routing protocols"
+   }
+  ],
+  "mobile ad hoc network": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mobile ad hoc network"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mobile ad hoc network"
+   }
+  ],
+  "mobile ad-hoc network": [
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mobile ad-hoc network"
+   }
+  ],
+  "multicast": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "multicast"
+   }
+  ],
+  "network layer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "network layer"
+   }
+  ],
+  "nodes": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nodes"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nodes"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nodes"
+   }
+  ],
+  "packets": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "packets"
+   }
+  ],
+  "path-vector routing protocol": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "path-vector routing protocol"
+   }
+  ],
+  "protocol": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "protocol"
+   },
+   {
+    "source": "https://sarwiki.informatik.hu-berlin.de/Routing_Protocols_overview",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "protocol"
+   }
+  ],
+  "route": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "route"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "route"
+   }
+  ],
+  "routers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "routers"
+   }
+  ],
+  "routing convergence": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "routing convergence"
+   }
+  ],
+  "routing domain": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "routing domain"
+   }
+  ],
+  "scalability": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scalability"
+   }
+  ],
+  "technical standards documents": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "technical standards documents"
+   }
+  ],
+  "topology": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "topology"
+   },
+   {
+    "source": "https://handwiki.org/wiki/List_of_ad_hoc_routing_protocols",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "topology"
+   }
+  ],
+  "topology of the network": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Routing_protocol",
+    "via": "authority-finds.py (routing-protocol.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "topology of the network"
+   }
+  ]
+ }
+}

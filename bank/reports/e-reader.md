@@ -211,3 +211,14 @@ Bit Flip:
 | precision | done | 19 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Boox Tab (Boox Tab is a line of Android E Ink tablets, general-purpose tablets rather than dedicated readers or notetakers, and the spec's Boox lines are Note, Leaf and Page. Unsure it counts, so false.))
+
+- Accepted into their suggested tiers as (auto), no source names them (28): Kobo Sage, Kobo Elipsa, Kobo Nia, PocketBook Touch, Tolino Shine, Tolino Vision, Tolino Epos, Boox Note, Boox Leaf, Boox Page, Boox Poke, Boox Nova, Boox Palma, Boox Max, Likebook, Inkbook, Supernote, Fujitsu Quaderno, Huawei MatePad Paper, Lenovo Smart Paper, Mobiscribe, Gemstar eBook, Sony Librié, Everybook, Plastic Logic Que, Txtr Beagle, Hanvon WISEreader, Pocket eDGe.
+- Folded into an existing answer as an alias (9): reMarkable Paper Pro Move -> reMarkable, Kindle Kids -> Kindle, Kindle Paperwhite Signature Edition -> Kindle Paperwhite, Kindle Paperwhite Kids -> Kindle Paperwhite, Kobo Aura Edition 2 -> Kobo, Tolino Page -> Tolino, Kobo Touch 2.0 -> Kobo, Kindle Touch -> Kindle, Kobo Glo HD -> Kobo.
+- Rejected to design/inbox-rejected/e-reader.md: 0.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -197,6 +197,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/computer-port.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:10 UTC (Sonnet; precision check 8/10, second sample 6/10; flagged (stayed in the Inbox): FME (FME is an RF coaxial connector in Category:RF connectors. It is not a computer port, and the D-subminiature page listing is a spurious match.); SMB (SMB here is the SubMiniature version B RF connector. The bare name collides with the Server Message Block protocol, which is out of scope, and the D-subminiature page listing is a spurious match.); SHV (High-voltage RF coax connector (Safe High Voltage) for instrumentation, not a computer port or connector; out of scope.); TNC (RF threaded coax connector; not a computer port per se, out of scope.); SMA (RF coaxial connector for microwave/antennas; generic RF, not a computer port. Out of scope for computer ports, though used on routers' antennas.); Hirose W.FL (Evidence article is for Hirose U.FL; W.FL is a listing without its own article, and is a miniature RF coax connector for internal antennas, not a computer port. Likely variant/not well-established.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (3): Centronics port -> Centronics, DIN 5-pin -> DIN-5, DVI-A -> DVI.
+- Rejected to design/inbox-rejected/computer-port.md: 14.
+- Left for you in the Inbox: 54 (54 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:21 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): SDI (Serial digital interface is a signalling standard; it uses BNC connectors. Protocol named without a connector, out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (30): 2.5 mm TRS, NEMA 5-15, Dock connector, 6.35 mm jack, TRRS, 13W3, 8-pin DIN, AUI, AV Multi, Apple AAUI, Belling-Lee, D-Sub, DA-15, DB-15, DB-19, DC-37, DIN, Euroblock, GPMI, HDI-45, LFH, MMCX, P&D, SpaceWire, TNC, TRS connector, Mini-UHF, SuperMHL, Hex-Bus, LEMO 00.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/computer-port.md: 4.
+- Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 20/20 also have an acceptable tier. Not members: none.

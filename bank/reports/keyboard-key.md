@@ -577,3 +577,14 @@ Bit Flip:
 | precision | done | 10 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:03 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (28): F25, F26, F27, F28, F29, F30, F31, F32, F33, F34, F35, Brightness Adjust, Cycle Angle, Aspect Ratio, Jump, New, On-Screen Keyboard, Presentation, Subtitle, To Do List, Xfer, Voice Command, Rotate Windows, Program function key, Rubout, Symbol Shift, Caps Shift, Keypad Clear.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/keyboard-key.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

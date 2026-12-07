@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_people_in_science",
+   "why": "Wikipedia page that names LGBTQ+ scientists across many fields, including computing figures such as Alan Turing and Lynn Conway. It is the closest list-style Wikipedia page these searches found. It is not limited to computing, so the script will need to filter by field."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:LGBTQ_scientists",
+   "why": "Top-level Wikipedia category for LGBTQ+ scientists. Its subcategories (gay, lesbian, transgender, non-binary, mathematicians and others) can be walked to collect names, then filtered for computing. These searches did not confirm a computing-specific subcategory."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Gay_scientists",
+   "why": "Wikipedia category of gay scientists. It includes computing people such as Alan Turing and Luca Trevisan."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Transgender_scientists",
+   "why": "Wikipedia category of transgender scientists, which should cover people like Lynn Conway and Sophie Wilson. This exact URL is inferred: the search said this subcategory exists but did not return its page."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Lesbian_scientists",
+   "why": "Wikipedia category of lesbian scientists, to be filtered for computing. This exact URL is inferred: the search said this subcategory exists but did not return its page."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:LGBT_mathematicians",
+   "why": "Wikipedia category of LGBTQ+ mathematicians. It overlaps with theoretical computer science (for example Alan Turing). This URL keeps the 'LGBT' spelling from the search result and may now redirect to an 'LGBTQ' title."
+  }
+ ]
+}

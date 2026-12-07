@@ -7,7 +7,7 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - strict consistency (auto)
 
 ## Works on my machine
-- Alpha memory model | DEC Alpha memory model
+- Alpha memory model | DEC Alpha memory model | DEC Alpha
 
 ## Null pointer exception
 - Java memory model | JMM | JSR-133 | Java memory model JSR-133 (auto)
@@ -20,9 +20,17 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - linearizability (auto)
 - SPARC TSO (auto)
 - JavaScript memory model | ECMAScript memory model (auto)
-- weak ordering (auto)
+- weak ordering | Weak Memory Ordering (WMO) | WMO | Weak consistency (auto)
 - release-acquire model (auto)
 - RC11 | Repaired C11 (auto)
+
+## Memory leak
+- ARMv7 (auto)
+- OpenMP memory model | OpenMP (auto)
+
+## Race condition
+- z/Architecture memory model (auto)
+- UPC memory consistency model | A Proposal for a UPC Memory Consistency Model (auto)
 
 ## Heisenbug
 - AMDGPU memory model (auto)
@@ -74,4 +82,8 @@ id: memory-consistency-model · domain: os-systems · status: approved
 - entry consistency
 
 ## Inbox
-- z/Architecture memory model (suggested: race)
+- Causal+ consistency | Causal+ consistency [ 21 ] [ 22 ] (suggested: race)
+- Delta consistency (suggested: race)
+- Fork consistency (suggested: race)
+- Strong consistency (suggested: npe)
+- Vector-field consistency (suggested: heisenbug)

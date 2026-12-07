@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Domain-specific_programming_languages",
+   "why": "Wikipedia category for domain-specific programming languages: about 71 language pages plus subcategories (audio programming, parser generators, proof assistants, robot programming, simulation, web programming), each with its own member list"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type",
+   "why": "Wikipedia list grouped by type, with domain sections such as hardware description languages (analog and digital), query languages and command-line interface languages"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Query_languages",
+   "why": "Wikipedia category of domain-specific languages built for database queries (SQL, SPARQL, XQuery and others)"
+  },
+  {
+   "url": "https://dbpedia.org/page/Category:Domain-specific_programming_languages",
+   "why": "Machine-readable DBpedia version of the Wikipedia DSL category, with links to its member pages; easy for a script to harvest"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2408.06219",
+   "why": "Survey paper '120 Domain-Specific Languages for Security', which lists and classifies 120 named security DSLs"
+  },
+  {
+   "url": "https://john.cs.olemiss.edu/~hcc/csci658/notes/localcopy/DSLAnnotatedBib.pdf",
+   "why": "Annotated bibliography by van Deursen, Klint and Visser that lists named DSLs across many application areas"
+  }
+ ]
+}

@@ -168,6 +168,10 @@ id: unix-command · domain: os-systems · status: approved
 - ex (auto)
 - nslookup (auto)
 - visudo (auto)
+- gunzip (auto)
+- fdisk (auto)
+- fsck (auto)
+- mkfs (auto)
 
 ## Memory leak
 - hardlink (auto)
@@ -205,6 +209,17 @@ id: unix-command · domain: os-systems · status: approved
 - mailx (auto)
 - gettext (auto)
 - uucp (auto)
+- bunzip2 (auto)
+- blockdev (auto)
+- cfdisk (auto)
+- fdformat (auto)
+- ionice (auto)
+- lastb (auto)
+- lslogins (auto)
+- sfdisk (auto)
+- taskset (auto)
+- agetty (auto)
+- getty (auto)
 
 ## Race condition
 - cpuset (auto)
@@ -233,6 +248,17 @@ id: unix-command · domain: os-systems · status: approved
 - uuidgen (auto)
 - chattr (auto)
 - sccs (auto)
+- addpart (auto)
+- delpart (auto)
+- fsck.cramfs (auto)
+- fsck.minix (auto)
+- isosize (auto)
+- mkfs.minix (auto)
+- partx (auto)
+- runuser (auto)
+- setterm (auto)
+- sulogin (auto)
+- utmpdump (auto)
 
 ## Heisenbug
 - blkpr (auto)
@@ -474,6 +500,12 @@ id: unix-command · domain: os-systems · status: approved
 - bits (auto)
 - kdump (auto)
 - runat (auto)
+- mkfs.bfs (auto)
+- mkfs.cramfs (auto)
+- raw (auto)
+- rename.ul (auto)
+- swaplabel (auto)
+- uclampset (auto)
 
 ## Bit Flip
 - pom
@@ -489,5 +521,7 @@ id: unix-command · domain: os-systems · status: approved
 - getopts (suggested: race)
 - jobs (suggested: npe)
 - ulimit (suggested: leak)
-- gunzip (suggested: npe)
-- bunzip2 (suggested: leak)
+- linux32 (suggested: leak)
+- linux64 (suggested: leak)
+- unalias | Delete Aliases (suggested: leak)
+- md5 (suggested: npe)

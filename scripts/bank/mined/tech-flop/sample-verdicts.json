@@ -1,0 +1,102 @@
+{
+ "Apple Newton": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Consumer hardware flop listed in the scope examples under off-by-one, not null pointer exception."
+ },
+ "LaserActive": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pioneer consumer console sourced in Home video game consoles and CD-ROM-based consoles; obscure enough for heisenbug."
+ },
+ "Concord": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Launched online game shut down after weeks, listed in List of commercial failures in video games. Widely known, so heisenbug is too deep."
+ },
+ "PSX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "PSX digital video recorder (Sony) sourced in Home video game consoles; obscure product, so heisenbug is plausible. Name is an alias of the kept entry's article title."
+ },
+ "Macintosh XL": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Apple Lisa-derived consumer computer that sold poorly and was discontinued; Wikipedia article exists. Specialist-obscure, heisenbug is plausible."
+ },
+ "IBM PCjr": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented commercial failure with a Wikipedia article. Known to computing specialists, so race condition fits."
+ },
+ "Action Max": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued VHS-based home video game console sourced in Home video game consoles; deep-obscure."
+ },
+ "Electronic Video Recording": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer video disc format that lost out, sourced in Video storage; EVR alias is an abbreviation of the entry. Obscure, so heisenbug fits."
+ },
+ "Virtual Boy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Listed in the scope examples as a commercial failure; sourced in Fifth-generation consoles. Null pointer exception matches the scope example."
+ },
+ "Google Bulletin": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Google hyperlocal news service sourced in List of Google products and shut down after a short run. Obscure, so heisenbug is plausible."
+ },
+ "CD Video": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Consumer optical video format that lost out, sourced in Audio storage and Video storage; CDV alias is an abbreviation. Deep-obscure."
+ },
+ "Neo Geo Pocket": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Discontinued handheld console sourced in Fifth-generation consoles; obscure enough for heisenbug."
+ },
+ "Cartrivision": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cartridge-based video system sourced in Video storage, discontinued. Deep-obscure, so heisenbug fits."
+ },
+ "IGTV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Instagram video service launched and later folded into Instagram; sourced in Smartphones and Social information processing. Well known, so null pointer exception is plausible."
+ },
+ "Apple Ping": {
+  "member": true,
+  "tier_ok": true,
+  "why": "iTunes Ping social service discontinued in 2012, documented by the Wikipedia article ITunes Ping; the name is a variant but the product is real. Race condition fits."
+ },
+ "Digital Audio Tape": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Consumer audio format that lost out, sourced in Audio storage. Known to audio and tech specialists, so race condition fits better than heisenbug."
+ },
+ "Friendster": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Named in the scope examples as a failed online service. Scope examples place it under heisenbug, not null pointer exception."
+ },
+ "Google Video": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Google's video platform, whose store was discontinued in 2012; sourced in List of Google products. Moderately well known, so heisenbug is too deep."
+ },
+ "Xohm": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Sprint WiMAX service sourced in Consumer electronics and shut down after a short run. Obscure, so heisenbug is plausible."
+ },
+ "iPhone Air": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Recent Apple phone reported to have sold poorly and been cut; sourced in Smartphones. Widely known, so heisenbug is too deep."
+ }
+}

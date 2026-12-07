@@ -1,0 +1,6805 @@
+# Missed-guess triage: network-protocol.md (2026-12-07)
+
+## network-protocol · Name a network protocol
+
+- Name (×1): **in the Inbox only: still rejected in play until promoted**
+- 1000BASE-SX (×1): **to the Inbox** as 1000BASE-SX (race): Gigabit Ethernet optical PHY specified in IEEE 802.3z.
+- 1000BASE-T (×1): **to the Inbox** as 1000BASE-T (leak): Gigabit Ethernet over copper PHY specified in IEEE 802.3ab.
+- 100BASE-FX (×1): **to the Inbox** as 100BASE-FX (race): Fast Ethernet over fibre PHY specified in IEEE 802.3u.
+- 100BASE-TX (×1): **to the Inbox** as 100BASE-TX (race): Fast Ethernet over twisted pair PHY specified in IEEE 802.3u.
+- 10BASE-T (×1): **to the Inbox** as 10BASE-T (leak): Original twisted-pair Ethernet PHY specified in IEEE 802.3i.
+- ARPA Registry (×1): not an answer: Not a protocol; an organisational registry name.
+- About (×1): not an answer: Website navigation text, not a protocol.
+- About RFC Editor (×1): not an answer: Website navigation text, not a protocol.
+- About Us (×1): not an answer: Website navigation text, not a protocol.
+- About Us About RFC Editor (×1): not an answer: Concatenated website navigation text, not a protocol.
+- Abuse Information (×1): not an answer: Website page text, not a protocol.
+- Application for Service Names and User Port Numbers (×1): not an answer: IANA page title for a registration process, not a protocol.
+- Archive (×1): not an answer: Website navigation text, not a protocol.
+- BThomas&f.bbn.com (×1): not an answer: Garbled email-style address, not a protocol.
+- Bernie Volz (×1): not an answer: A person's name (DHCP co-author), not a protocol.
+- Browse all RFCs (×1): not an answer: Website navigation text, not a protocol.
+- CAN bus (×1): **to the Inbox** as CAN bus (race): Controller Area Network serial bus protocol, originally specified by Bosch and later standardised as ISO 11898.
+- Comparison of file transfer protocols (×1): not an answer: Wikipedia article title, not a protocol.
+- Comparison of instant messaging protocols (×1): not an answer: Wikipedia article title, not a protocol.
+- Contact (×1): not an answer: Website navigation text, not a protocol.
+- Document Queue (×1): not an answer: Website page text, not a protocol.
+- Domain Names (×1): not an answer: Generic concept heading, not a named protocol.
+- Domains (×1): not an answer: Generic term, not a named protocol.
+- Download RFCs (×1): not an answer: Website page text, not a protocol.
+- Dynamic and/or Private Ports (×1): not an answer: Port number range heading, not a protocol.
+- Ed Cain (×1): not an answer: A person's name (an RFC author), not a protocol.
+- Eddie Kohler (×1): not an answer: A person's name, not a protocol.
+- Errata in RFCs (×1): not an answer: RFC Editor page text, not a protocol.
+- Expert Review (×1): not an answer: An IANA registration policy term, not a protocol.
+- File transfer (×1): not an answer: A generic category, not a named protocol.
+- For Authors How RFCs are created (×1): not an answer: Page text, not a protocol.
+- How RFCs are created (×1): not an answer: Page text, not a protocol.
+- How can I use RFCs? (×1): not an answer: Page text, not a protocol.
+- IDN Repository (×1): not an answer: An IANA resource, not a protocol.
+- IESG Approval (×1): not an answer: An IETF process term, not a protocol.
+- IETF Chair (×1): not an answer: An IETF role, not a protocol.
+- IETF Review (×1): not an answer: An IANA registration policy term, not a protocol.
+- INT Registry (×1): not an answer: The .int TLD registry, not a protocol.
+- IP IPv4 (×1): the model's name 'IPv4' is already in the bank: IPv4 is a named network protocol; the guess repeats the IP family name around it.
+- Independent Submissions (×1): not an answer: An RFC stream term, not a protocol.
+- Jon Postel (×1): not an answer: A person's name, not a protocol.
+- LLDP-MED (×1): **to the Inbox** as LLDP-MED (leak): A named extension of LLDP standardised by TIA-1057 for media endpoint devices.
+- Licensing Terms (×1): not an answer: Page text, not a protocol.
+- List of Bluetooth protocols (×1): not an answer: A Wikipedia list title, not a protocol.
+- List of IP protocol numbers (×1): not an answer: A list title, not a protocol.
+- List of TCP and UDP port numbers (×1): not an answer: A list title, not a protocol.
+- List of ad hoc routing protocols (×1): not an answer: A list title, not a protocol.
+- List of automation protocols (×1): not an answer: A list title, not a protocol.
+- List of network protocol stacks (×1): not an answer: A list title, not a protocol.
+- List of network protocols (×1): not an answer: A list title, not a protocol.
+- List of network scientists (×1): not an answer: A list page title, not a protocol.
+- List of routing protocols (×1): not an answer: A list page title, not a named protocol.
+- List of web service protocols (×1): not an answer: A list page title, not a named protocol.
+- MIKE.ACCETTA&cmu-cs-a.edu (×1): not an answer: An email address, not a protocol.
+- MKL&nisc.sri.com (×1): not an answer: An email address, not a protocol.
+- Mark Lottor (×1): not an answer: A person's name, not a protocol.
+- Mike Accetta (×1): not an answer: A person's name, not a protocol.
+- Modify a Port Number Assignment (×1): not an answer: IANA page text, not a protocol.
+- News (×1): not an answer: A generic word, not a named protocol (NNTP is the protocol).
+- Number Registries (×1): not an answer: IANA page text, not a protocol.
+- Number Resources (×1): not an answer: IANA page text, not a protocol.
+- Numbers (×1): not an answer: A generic word, not a protocol.
+- OSI protocols (×1): not an answer: A category of protocols, not a single named protocol.
+- Performance (×1): not an answer: A generic word, not a protocol.
+- Plan 9 (×1): not an answer: An operating system, not a protocol (its network protocol is 9P).
+- Portals (×1): not an answer: A generic word, not a protocol.
+- Privacy Statement (×1): not an answer: Website page text, not a protocol.
+- Protocol Registries (×1): not an answer: IANA page text, not a named protocol.
+- Protocol stacks (×1): not an answer: A general concept, not a named protocol.
+- Protocols (×1): not an answer: A generic word, not a named protocol.
+- Public Technical Identifiers (×1): not an answer: An ICANN/IANA term for identifiers, not a protocol.
+- RFC 1 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 10 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 100 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 1000 (×1): not an answer: An RFC document number (the RFC reference guide), not a protocol.
+- RFC 1000 , (×1): not an answer: An RFC number names a document, not a named protocol, and the trailing comma is typing debris.
+- RFC 10001 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 10001 , (×1): not an answer: An RFC number names a document, not a named protocol, and the trailing comma is typing debris.
+- RFC 1001 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1002 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1003 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1004 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1005 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1006 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1007 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1008 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1009 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 101 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1010 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 10102 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1011 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1012 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1013 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1014 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1015 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1016 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1017 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1018 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1019 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 102 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 1020 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1021 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1022 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1023 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1024 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1025 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1026 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1027 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1028 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1029 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 103 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1030 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1031 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1032 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1033 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1034 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1035 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1036 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1037 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1038 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1039 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 104 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1040 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1041 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1042 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1043 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1044 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1045 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1046 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1047 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1048 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1049 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 105 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1050 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1051 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1052 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1053 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1054 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1055 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1056 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1057 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1058 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1059 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 106 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1060 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1062 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1063 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1064 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1065 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1066 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 1067 (×1): the model's name 'SNMP' is already in the bank: RFC 1067 defines the original Simple Network Management Protocol (SNMPv1).
+- RFC 1068 (×1): **to the Inbox** as BFTP (heisenbug): RFC 1068 defines the Background File Transfer Program (BFTP).
+- RFC 1069 (×1): **to the Inbox** (judge unsure) as RFC 1069 (heisenbug): I believe it covers IP addressing guidelines for ISO networks, but I am not certain it names a protocol.
+- RFC 107 (×1): **to the Inbox** (judge unsure) as RFC 107 (heisenbug): Early 1971 RFC whose subject I cannot confidently recall.
+- RFC 1070 (×1): not an answer: Describes using the Internet as a subnetwork for OSI network layer experiments, not a named protocol.
+- RFC 1071 (×1): not an answer: Describes an algorithm for computing the Internet checksum, not a protocol.
+- RFC 1072 (×1): not an answer: Describes TCP extensions for long-delay paths, an option to TCP rather than a named protocol.
+- RFC 1073 (×1): not an answer: Defines a Telnet window size option, not a standalone protocol.
+- RFC 1074 (×1): **to the Inbox** as NSFNET IGP (heisenbug): RFC 1074 specifies the NSFNET backbone SPF-based Interior Gateway Protocol.
+- RFC 1075 (×1): the model's name 'DVMRP' is already in the bank: RFC 1075 defines the Distance Vector Multicast Routing Protocol (DVMRP).
+- RFC 1076 (×1): **to the Inbox** as HEMS (heisenbug): RFC 1076 defines HEMS, the High-level Entity Management System protocol.
+- RFC 1077 (×1): not an answer: Discusses critical issues for next-generation networking, not a protocol.
+- RFC 1078 (×1): the model's name 'TCPMUX' is already in the bank: RFC 1078 defines the TCP port service multiplexer (TCPMUX) protocol.
+- RFC 1079 (×1): not an answer: Defines a Telnet terminal speed option, not a standalone protocol.
+- RFC 108 (×1): **to the Inbox** (judge unsure) as RFC 108 (heisenbug): Early 1971 RFC whose subject I cannot confidently recall.
+- RFC 1080 (×1): not an answer: Defines a Telnet remote flow control option, not a standalone protocol.
+- RFC 1081 (×1): the model's name 'POP3' is already in the bank: RFC 1081 defines the Post Office Protocol, version 3 (POP3).
+- RFC 1082 (×1): **to the Inbox** (judge unsure) as RFC 1082 (heisenbug): I believe it is a POP3 extension document, which may not count as a separate named protocol.
+- RFC 1083 (×1): not an answer: IAB status document listing official protocol standards, not a protocol.
+- RFC 1084 (×1): not an answer: Defines BOOTP vendor information extensions, an extension rather than a named protocol.
+- RFC 1085 (×1): **to the Inbox** (judge unsure) as RFC 1085 (heisenbug): Covers ISO presentation services over TCP/IP, which may or may not count as a named protocol.
+- RFC 1086 (×1): **to the Inbox** (judge unsure) as RFC 1086 (heisenbug): Covers ISO transport services over TCP, but I am not certain of its exact scope or name.
+- RFC 1087 (×1): not an answer: Ethics statement about the Internet, not a protocol.
+- RFC 1088 (×1): **to the Inbox** (judge unsure) as RFC 1088 (heisenbug): Covers IP datagram transmission over NetBIOS, which may not count as a named protocol.
+- RFC 1089 (×1): **to the Inbox** as SNMP over Ethernet (heisenbug): RFC 1089 specifies SNMP over Ethernet as a documented protocol mapping.
+- RFC 109 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1090 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1091 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1092 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1093 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1094 (×1): not an answer: This is a document number, not the name of a protocol, though the document specifies NFS.
+- RFC 1095 (×1): not an answer: This is a document number, not the name of a protocol, though the document specifies CMOT.
+- RFC 1096 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1097 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1098 (×1): not an answer: This is a document number, not the name of a protocol, though the document specifies SNMP.
+- RFC 1099 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 11 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 110 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1100 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1101 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1102 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1103 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1104 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1105 (×1): not an answer: This is a document number, not the name of a protocol, though the document specifies BGP.
+- RFC 1106 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1107 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1108 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1109 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 111 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1110 (×1): not an answer: This is a document number, not the name of a protocol.
+- RFC 1111 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1112 (×1): not an answer: An RFC number identifies a document; RFC 1112 is a document, not a named protocol, though it specifies IGMP.
+- RFC 1113 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1114 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1115 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1116 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1117 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1118 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1119 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 112 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1120 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1121 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1122 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1123 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1124 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1125 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1126 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1127 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1128 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1129 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 113 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1130 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1131 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1132 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1133 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1134 (×1): the model's name 'PPP' is already in the bank: RFC 1134 is the original specification of the Point-to-Point Protocol (PPP).
+- RFC 1135 (×1): not an answer: RFC 1135 is an April Fools document, 'The Helminthiasis of the Internet', not a protocol.
+- RFC 1136 (×1): not an answer: RFC 1136 describes an administrative and routing domain model, not a protocol.
+- RFC 1137 (×1): not an answer: RFC 1137 specifies a mapping between X.400 and RFC-822 addressing, not a named protocol.
+- RFC 1138 (×1): not an answer: RFC 1138 is another X.400/RFC-822 mapping document, not a named protocol.
+- RFC 1139 (×1): not an answer: RFC 1139 defines an echo function extension for CLNP, a feature rather than a standalone protocol.
+- RFC 114 (×1): the model's name 'FTP' is already in the bank: RFC 114 is 'A File Transfer Protocol', an early specification of FTP.
+- RFC 1140 (×1): not an answer: RFC 1140 is the IAB Official Protocol Standards status list, a document rather than a protocol.
+- RFC 1141 (×1): not an answer: RFC 1141 covers incremental updating of the Internet checksum, a technique rather than a protocol.
+- RFC 1142 (×1): the model's name 'IS-IS' is already in the bank: RFC 1142 specifies the OSI IS-IS intra-domain routing protocol.
+- RFC 1143 (×1): not an answer: RFC 1143 describes a Q-method for TCP option negotiation, a technique rather than a protocol.
+- RFC 1144 (×1): the model's name 'CSLIP' is already in the bank: RFC 1144 specifies Compressed SLIP (CSLIP) using Van Jacobson TCP/IP header compression.
+- RFC 1145 (×1): not an answer: RFC 1145 describes a TCP alternate checksum option, not a standalone protocol.
+- RFC 1146 (×1): not an answer: RFC 1146 is a revision of the TCP alternate checksum options document, not a standalone protocol.
+- RFC 1147 (×1): not an answer: RFC 1147 is a catalogue of network management tools, not a protocol.
+- RFC 1148 (×1): not an answer: RFC 1148 specifies a mapping between X.400 and RFC-822, not a named protocol.
+- RFC 1149 (×1): not an answer: RFC 1149 is the April Fools standard for IP datagrams on avian carriers, a joke.
+- RFC 115 (×1): **to the Inbox** (judge unsure) as RFC 115 (heisenbug): I do not reliably recognise RFC 115's content, so it needs reviewer checking.
+- RFC 1150 (×1): not an answer: RFC 1150 is an FYI note about the FYI series, not a protocol.
+- RFC 1151 (×1): the model's name 'RDP' is already in the bank: RFC 1151 specifies version 2 of the Reliable Data Protocol (RDP).
+- RFC 1152 (×1): not an answer: RFC 1152 is a workshop report on very-high-speed networks, not a protocol.
+- RFC 1153 (×1): not an answer: RFC 1153 defines a digest message format for mail, a message format rather than a protocol.
+- RFC 1154 (×1): not an answer: RFC 1154 defines a header field encoding for messages, not a named protocol.
+- RFC 1155 (×1): not an answer: RFC 1155 defines the Structure of Management Information (SMI), a data specification rather than a protocol.
+- RFC 1156 (×1): not an answer: RFC 1156 defines MIB-I, a management information base rather than a protocol.
+- RFC 1157 (×1): the model's name 'SNMP' is already in the bank: RFC 1157 specifies SNMPv1, the Simple Network Management Protocol.
+- RFC 1158 (×1): not an answer: RFC 1158 is a management information base document (MIB-II), not a protocol.
+- RFC 1159 (×1): the model's name 'Message Send Protocol' is already in the bank: RFC 1159 defines the Message Send Protocol (MSP).
+- RFC 116 (×1): **to the Inbox** (judge unsure) as RFC 116 (heisenbug): I do not recognise the content of this early RFC well enough to classify it.
+- RFC 1160 (×1): not an answer: RFC 1160 concerns the Internet Activities Board, not a protocol.
+- RFC 1161 (×1): **to the Inbox** as SNMP over OSI (heisenbug): RFC 1161 specifies SNMP running over OSI transport.
+- RFC 1162 (×1): **to the Inbox** (judge unsure) as RFC 1162 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1163 (×1): the model's name 'BGP' is already in the bank: RFC 1163 defines the Border Gateway Protocol, version 1.
+- RFC 1164 (×1): not an answer: RFC 1164 is an application note on BGP, not a protocol.
+- RFC 1165 (×1): **to the Inbox** as NTP over OSI (heisenbug): RFC 1165 specifies NTP carried over the OSI Remote Operations Service.
+- RFC 1166 (×1): not an answer: RFC 1166 is the Internet Numbers document, not a protocol.
+- RFC 1167 (×1): **to the Inbox** (judge unsure) as RFC 1167 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1168 (×1): **to the Inbox** (judge unsure) as RFC 1168 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1169 (×1): not an answer: RFC 1169 is an explanatory document on GOSIP, not a protocol.
+- RFC 117 (×1): **to the Inbox** (judge unsure) as RFC 117 (heisenbug): I do not recognise the content of this early RFC well enough to classify it.
+- RFC 1170 (×1): **to the Inbox** (judge unsure) as RFC 1170 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1171 (×1): the model's name 'PPP' is already in the bank: RFC 1171 defines the Point-to-Point Protocol.
+- RFC 1172 (×1): **to the Inbox** (judge unsure) as RFC 1172 (heisenbug): It concerns PPP configuration options, and I am unsure whether it names a distinct protocol.
+- RFC 1173 (×1): not an answer: RFC 1173 covers responsibilities of network managers, not a protocol.
+- RFC 1174 (×1): not an answer: RFC 1174 is an IAB policy document, not a protocol.
+- RFC 1175 (×1): not an answer: RFC 1175 is a bibliography, not a protocol.
+- RFC 1176 (×1): **to the Inbox** as IMAP2 (race): RFC 1176 defines the Interactive Mail Access Protocol, version 2.
+- RFC 1177 (×1): **to the Inbox** (judge unsure) as RFC 1177 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1178 (×1): not an answer: RFC 1178 is a naming guide, not a protocol.
+- RFC 1179 (×1): the model's name 'LPD' is already in the bank: RFC 1179 defines the Line Printer Daemon Protocol.
+- RFC 118 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1180 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1181 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1183 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1184 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1185 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1186 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1187 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1188 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1189 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 119 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1190 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1191 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1192 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1193 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1194 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1195 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1196 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1197 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1198 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1199 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 12 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 120 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1200 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1201 (×1): not an answer: An RFC number identifies a specification document, not a named protocol.
+- RFC 1202 (×1): **to the Inbox** (judge unsure) as RFC 1202 (heisenbug): I believe it covers a directory assistance service, but I can't confirm it specifies a named protocol.
+- RFC 1203 (×1): **to the Inbox** as IMAP3 (race): RFC 1203 specifies Interactive Mail Access Protocol version 3 (IMAP3).
+- RFC 1204 (×1): **to the Inbox** as MPP (heisenbug): RFC 1204 specifies the Message Posting Protocol (MPP).
+- RFC 1205 (×1): **to the Inbox** (judge unsure) as RFC 1205 (heisenbug): I believe it concerns an 8-bit interface to network adapters, but I can't confirm it is a named protocol.
+- RFC 1206 (×1): not an answer: It is an FYI Q&A document for new Internet users, not a protocol.
+- RFC 1207 (×1): not an answer: It is an FYI Q&A document for experienced Internet users, not a protocol.
+- RFC 1208 (×1): not an answer: It is a glossary of networking terms, not a protocol.
+- RFC 1209 (×1): not an answer: It specifies IP transmission over the SMDS service, not a named protocol.
+- RFC 121 (×1): **to the Inbox** (judge unsure) as RFC 121 (heisenbug): I don't recognise this RFC number well enough to say what it specifies.
+- RFC 1210 (×1): **to the Inbox** (judge unsure) as RFC 1210 (heisenbug): I can't recall what this RFC specifies, so I can't confirm a named protocol.
+- RFC 1211 (×1): not an answer: It discusses problems with maintaining large mailing lists, not a protocol.
+- RFC 1212 (×1): not an answer: It defines concise MIB syntax, not a protocol.
+- RFC 1213 (×1): not an answer: It defines MIB-II, a management information base rather than a protocol.
+- RFC 1214 (×1): not an answer: It defines an OSI management information base, not a protocol.
+- RFC 1215 (×1): not an answer: It is a convention for defining SNMP traps, not a named protocol.
+- RFC 1216 (×1): not an answer: It is a discussion of gigabit network economics, not a protocol.
+- RFC 1217 (×1): not an answer: It is an IAB memo on architecture and oversight, not a protocol.
+- RFC 1218 (×1): **to the Inbox** (judge unsure) as RFC 1218 (heisenbug): I can't recall its subject well enough to confirm a named protocol.
+- RFC 1219 (×1): not an answer: It covers assigning subnet numbers, not a protocol.
+- RFC 122 (×1): **to the Inbox** (judge unsure) as RFC 122 (heisenbug): I don't recognise this RFC number well enough to say what it specifies.
+- RFC 1220 (×1): **to the Inbox** (judge unsure) as RFC 1220 (heisenbug): I believe it extends PPP for bridging, but I can't tell whether that counts as a named protocol.
+- RFC 1221 (×1): **to the Inbox** as HAP (heisenbug): RFC 1221 specifies the Host Access Protocol (HAP).
+- RFC 1222 (×1): not an answer: It concerns advancing NSFNET routing architecture, not a protocol.
+- RFC 1223 (×1): **to the Inbox** (judge unsure) as RFC 1223 (heisenbug): I can't recall its subject well enough to confirm a named protocol.
+- RFC 1224 (×1): not an answer: It covers techniques for managing asynchronously generated alerts, not a protocol.
+- RFC 1225 (×1): the model's name 'POP3' is already in the bank: RFC 1225 specifies Post Office Protocol version 3, an email retrieval protocol.
+- RFC 1226 (×1): the model's name 'AX.25' is already in the bank: RFC 1226 specifies encapsulating AX.25 amateur-radio link-layer frames in IP.
+- RFC 1227 (×1): **to the Inbox** as SNMP MUX (race): RFC 1227 specifies the SNMP MUX protocol, a multiplexing protocol for SNMP agents.
+- RFC 1228 (×1): **to the Inbox** as SNMP-DPI (race): RFC 1228 specifies SNMP-DPI, the Distributed Program Interface protocol for SNMP agents.
+- RFC 1229 (×1): not an answer: RFC 1229 is an Interface MIB extensions document, not a protocol.
+- RFC 123 (×1): **to the Inbox** (judge unsure) as RFC 123 (heisenbug): I do not recognise an RFC 123 or know what it specifies.
+- RFC 1230 (×1): not an answer: RFC 1230 is an IEEE 802.4 Token Bus MIB, a management information base rather than a protocol.
+- RFC 1231 (×1): not an answer: RFC 1231 is an IEEE 802.5 Token Ring MIB, not a protocol.
+- RFC 1232 (×1): not an answer: RFC 1232 is the DS1 interface MIB, not a protocol.
+- RFC 1233 (×1): not an answer: RFC 1233 is the DS3 interface MIB, not a protocol.
+- RFC 1234 (×1): the model's name 'IPX' is already in the bank: RFC 1234 specifies tunnelling Novell's IPX protocol through IP networks.
+- RFC 1235 (×1): the model's name 'CFDP' is already in the bank: RFC 1235 specifies the Coherent File Distribution Protocol.
+- RFC 1236 (×1): not an answer: RFC 1236 describes mapping IP addresses to X.121 addresses, a scheme rather than a named protocol.
+- RFC 1237 (×1): not an answer: RFC 1237 gives guidelines for allocating OSI NSAP addresses, not a protocol.
+- RFC 1238 (×1): not an answer: RFC 1238 is the CLNS MIB, a management information base rather than a protocol.
+- RFC 1239 (×1): not an answer: RFC 1239 covers reassigning experimental MIBs, not a protocol.
+- RFC 124 (×1): **to the Inbox** (judge unsure) as RFC 124 (heisenbug): I do not recognise an RFC 124 or know what it specifies.
+- RFC 1240 (×1): **to the Inbox** as OSI CLTS over UDP (race): RFC 1240 specifies OSI connectionless transport services carried over UDP.
+- RFC 1241 (×1): **to the Inbox** (judge unsure) as RFC 1241 (heisenbug): I am not confident what RFC 1241 specifies, so I cannot judge it as a protocol.
+- RFC 1242 (×1): not an answer: RFC 1242 is a benchmarking terminology document, not a protocol.
+- RFC 1243 (×1): not an answer: RFC 1243 describes BGP and OSPF interaction, not a new named protocol.
+- RFC 1244 (×1): not an answer: RFC 1244 is the Site Security Handbook, not a protocol.
+- RFC 1245 (×1): not an answer: RFC 1245 is an OSPF protocol analysis document, not a protocol itself.
+- RFC 1246 (×1): not an answer: RFC 1246 is an operational experience report on OSPF, not a protocol.
+- RFC 1247 (×1): the model's name 'OSPF' is already in the bank: RFC 1247 specifies OSPF Version 2, the Open Shortest Path First routing protocol.
+- RFC 1248 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1249 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 125 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1250 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1251 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1252 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1253 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1254 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1255 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1256 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1257 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1258 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1259 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 126 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1261 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1262 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1263 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1264 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1265 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1266 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1267 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1268 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1269 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 127 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1270 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1271 (×1): not an answer: An RFC document number, not a protocol name; the RFC covers RMON, but the guess doesn't name it.
+- RFC 1272 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1273 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1274 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1275 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1276 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1277 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1278 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1279 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 128 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1280 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1281 (×1): not an answer: An RFC document number, not a protocol name.
+- RFC 1282 (×1): **to the Inbox** as Rlogin (race): RFC 1282 specifies the BSD Rlogin remote login protocol.
+- RFC 1283 (×1): **to the Inbox** (judge unsure) as RFC 1283 (heisenbug): I cannot confidently identify which protocol RFC 1283 specifies.
+- RFC 1284 (×1): **to the Inbox** (judge unsure) as RFC 1284 (heisenbug): I cannot confidently identify which protocol RFC 1284 specifies.
+- RFC 1285 (×1): not an answer: RFC 1285 defines FDDI management objects (a MIB), not a named protocol.
+- RFC 1286 (×1): not an answer: RFC 1286 defines bridge management objects (a MIB), not a named protocol.
+- RFC 1287 (×1): not an answer: RFC 1287 is an architecture discussion document, not a named protocol.
+- RFC 1288 (×1): the model's name 'Finger' is already in the bank: RFC 1288 specifies the Finger User Information Protocol.
+- RFC 1289 (×1): **to the Inbox** (judge unsure) as RFC 1289 (heisenbug): I cannot confidently identify which protocol RFC 1289 specifies.
+- RFC 129 (×1): **to the Inbox** (judge unsure) as RFC 129 (heisenbug): I am not sure RFC 129 exists or what it specifies.
+- RFC 1290 (×1): **to the Inbox** (judge unsure) as RFC 1290 (heisenbug): I cannot confidently identify which protocol RFC 1290 specifies.
+- RFC 1291 (×1): **to the Inbox** (judge unsure) as RFC 1291 (heisenbug): I cannot confidently identify which protocol RFC 1291 specifies.
+- RFC 1292 (×1): not an answer: RFC 1292 is a catalog of X.500 implementations, not a named protocol.
+- RFC 1293 (×1): **to the Inbox** as Inverse ARP (race): RFC 1293 specifies Inverse ARP (InARP) for resolving protocol addresses from hardware addresses.
+- RFC 1294 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1295 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1296 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1297 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1298 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1299 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 13 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 130 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1300 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1301 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1302 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1303 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1304 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1305 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1306 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1307 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1308 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1309 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 131 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1310 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1311 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1312 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1313 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1314 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1315 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1316 (×1): not an answer: RFC 1316 covers character sets (ISO-10646 and UTF-1), not a communication protocol.
+- RFC 1317 (×1): not an answer: RFC 1317 defines MIB objects for RS-232-like hardware, not a communication protocol.
+- RFC 1318 (×1): not an answer: RFC 1318 defines MIB objects for parallel-printer-like hardware, not a communication protocol.
+- RFC 1319 (×1): not an answer: RFC 1319 specifies the MD2 hash algorithm, which is not a communication protocol.
+- RFC 132 (×1): **to the Inbox** (judge unsure) as RFC 132 (heisenbug): I cannot identify what RFC 132 specifies, so it goes to a reviewer.
+- RFC 1320 (×1): not an answer: RFC 1320 specifies the MD4 hash algorithm, which is not a communication protocol.
+- RFC 1321 (×1): not an answer: RFC 1321 specifies the MD5 hash algorithm, which is not a communication protocol.
+- RFC 1322 (×1): not an answer: RFC 1322 is an inter-domain routing position paper, not a named protocol.
+- RFC 1323 (×1): not an answer: RFC 1323 defines extensions to TCP rather than a separately named protocol.
+- RFC 1324 (×1): not an answer: RFC 1324 is an informational discussion of computer network conferencing, not a protocol.
+- RFC 1325 (×1): not an answer: RFC 1325 is a FAQ for Usenet newcomers, not a protocol.
+- RFC 1326 (×1): not an answer: RFC 1326 is an informational note on encapsulation, not a named protocol.
+- RFC 1327 (×1): not an answer: RFC 1327 is a mapping between X.400 and RFC 822 message formats, not a protocol.
+- RFC 1328 (×1): not an answer: RFC 1328 is an updated X.400 to RFC 822 mapping, not a protocol.
+- RFC 1329 (×1): not an answer: RFC 1329 is a note on address resolution for dual-MAC FDDI networks, not a named protocol.
+- RFC 133 (×1): **to the Inbox** (judge unsure) as RFC 133 (heisenbug): I cannot identify what RFC 133 specifies, so it goes to a reviewer.
+- RFC 1330 (×1): **to the Inbox** (judge unsure) as RFC 1330 (heisenbug): I am not sure of RFC 1330's subject, so it goes to a reviewer.
+- RFC 1331 (×1): the model's name 'PPP' is already in the bank: RFC 1331 defines the Point-to-Point Protocol (PPP) for multi-protocol datagrams.
+- RFC 1332 (×1): the model's name 'IPCP' is already in the bank: RFC 1332 specifies the PPP Internet Protocol Control Protocol (IPCP).
+- RFC 1333 (×1): **to the Inbox** as PPP Link Quality Monitoring (race): RFC 1333 specifies PPP Link Quality Monitoring.
+- RFC 1334 (×1): the model's name 'CHAP' is already in the bank: RFC 1334 specifies the PPP authentication protocols PAP and CHAP.
+- RFC 1335 (×1): not an answer: RFC 1335 proposes a two-tier address structure, which is an informational idea rather than a protocol.
+- RFC 1336 (×1): not an answer: RFC 1336 is a biographical directory of IAB, IESG and IRSG members, not a protocol.
+- RFC 1337 (×1): not an answer: RFC 1337 discusses TIME-WAIT assassination hazards in TCP, not a named protocol.
+- RFC 1338 (×1): not an answer: RFC 1338 describes CIDR supernetting as an address strategy, not a protocol.
+- RFC 1339 (×1): **to the Inbox** as RMCP (heisenbug): RFC 1339 specifies the Remote Mail Checking Protocol.
+- RFC 134 (×1): **to the Inbox** (judge unsure) as RFC 134 (heisenbug): I do not recognise a named protocol for this early RFC.
+- RFC 1340 (×1): not an answer: RFC 1340 is Assigned Numbers, a registry document rather than a protocol.
+- RFC 1341 (×1): **to the Inbox** as MIME (npe): RFC 1341 specifies MIME, a named extension to Internet mail.
+- RFC 1342 (×1): not an answer: RFC 1342 defines a header text encoding, not a communication protocol.
+- RFC 1343 (×1): not an answer: RFC 1343 is a user agent configuration mechanism, not a protocol.
+- RFC 1344 (×1): not an answer: RFC 1344 discusses MIME gateway implications, not a protocol.
+- RFC 1345 (×1): not an answer: RFC 1345 is a character set mnemonic reference, not a protocol.
+- RFC 1346 (×1): **to the Inbox** (judge unsure) as RFC 1346 (heisenbug): I cannot confidently identify a named protocol for RFC 1346.
+- RFC 1347 (×1): **to the Inbox** as TUBA (heisenbug): RFC 1347 is the TUBA proposal, a named experimental IP-layer protocol.
+- RFC 1348 (×1): **to the Inbox** (judge unsure) as RFC 1348 (heisenbug): I cannot confidently identify a named protocol for RFC 1348.
+- RFC 1349 (×1): not an answer: RFC 1349 redefines the IP Type of Service field, not a named protocol.
+- RFC 135 (×1): **to the Inbox** (judge unsure) as RFC 135 (heisenbug): I do not recognise a named protocol for this early RFC.
+- RFC 1350 (×1): the model's name 'TFTP' is already in the bank: RFC 1350 specifies the Trivial File Transfer Protocol.
+- RFC 1351 (×1): the model's name 'SNMP' is already in the bank: RFC 1351 covers the SNMP administrative model, which may or may not count as a named protocol.
+- RFC 1352 (×1): **to the Inbox** (judge unsure) as SNMP security protocols (race): RFC 1352 covers SNMP security, which may or may not count as a named protocol.
+- RFC 1353 (×1): not an answer: RFC 1353 defines MIB objects for SNMP administration, not a protocol.
+- RFC 1354 (×1): not an answer: RFC 1354 defines a MIB for IP forwarding tables, not a protocol.
+- RFC 1355 (×1): **to the Inbox** (judge unsure) as RFC 1355 (heisenbug): I cannot confidently identify a named protocol for RFC 1355.
+- RFC 1356 (×1): **to the Inbox** (judge unsure) as Multiprotocol Interconnect over X.25 and ISDN (race): RFC 1356 defines an encapsulation scheme that may or may not count as a named protocol.
+- RFC 1357 (×1): not an answer: RFC 1357 defines a format for emailing bibliographic records, not a protocol.
+- RFC 1358 (×1): **to the Inbox** (judge unsure) as RFC 1358 (heisenbug): I cannot confidently identify a named protocol for RFC 1358.
+- RFC 1359 (×1): not an answer: RFC 1359 is an informational guide on connecting to the Internet, not a protocol.
+- RFC 136 (×1): **to the Inbox** (judge unsure) as RFC 136 (heisenbug): I do not recognise a named protocol for this early RFC.
+- RFC 1360 (×1): not an answer: RFC 1360 is the IAB Official Protocol Standards status list, not a protocol.
+- RFC 1361 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1362 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1363 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1364 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1365 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1366 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1367 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1368 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1369 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 137 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1370 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1371 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1372 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1373 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1374 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1375 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1376 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1377 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1378 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1379 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 138 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1380 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1381 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1382 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1383 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 1384 (×1): not an answer: An RFC number, not a protocol name; this RFC is a naming-guidelines document.
+- RFC 1385 (×1): **to the Inbox** (judge unsure) as RFC 1385 (heisenbug): Possibly specifies EIP, but the guess is only an RFC number, so a reviewer should map it.
+- RFC 1386 (×1): **to the Inbox** (judge unsure) as RFC 1386 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 1387 (×1): **to the Inbox** (judge unsure) as RFC 1387 (race): Concerns RIP version 2 analysis, but the guess is only an RFC number, so a reviewer should decide.
+- RFC 1388 (×1): **to the Inbox** (judge unsure) as RFC 1388 (race): Concerns RIP version 2 extensions, but the guess is only an RFC number, so a reviewer should decide.
+- RFC 1389 (×1): **to the Inbox** (judge unsure) as RFC 1389 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 139 (×1): **to the Inbox** (judge unsure) as RFC 139 (heisenbug): An early RFC number I cannot confidently map to a named protocol.
+- RFC 1390 (×1): **to the Inbox** (judge unsure) as RFC 1390 (race): Concerns IP and ARP over FDDI, but the guess is only an RFC number, so a reviewer should decide.
+- RFC 1391 (×1): **to the Inbox** (judge unsure) as RFC 1391 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 1392 (×1): not an answer: An RFC number for the Internet Users' Glossary, which is not a protocol.
+- RFC 1393 (×1): **to the Inbox** (judge unsure) as RFC 1393 (race): Concerns traceroute via an IP option, but the guess is only an RFC number, so a reviewer should decide.
+- RFC 1394 (×1): **to the Inbox** (judge unsure) as RFC 1394 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 1395 (×1): **to the Inbox** (judge unsure) as RFC 1395 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 1396 (×1): not an answer: An RFC number for an organizational process document, not a protocol.
+- RFC 1397 (×1): **to the Inbox** (judge unsure) as RFC 1397 (heisenbug): Concerns BGP default routes, but the guess is only an RFC number, so a reviewer should decide.
+- RFC 1398 (×1): not an answer: An RFC number for an Ethernet MIB, which is a management information base, not a protocol.
+- RFC 1399 (×1): **to the Inbox** (judge unsure) as RFC 1399 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 140 (×1): **to the Inbox** (judge unsure) as RFC 140 (heisenbug): An early RFC number I cannot confidently map to a named protocol.
+- RFC 1400 (×1): not an answer: An RFC number for a registry transition document, not a protocol.
+- RFC 1401 (×1): not an answer: An RFC number for an IAB and DISA correspondence, not a protocol.
+- RFC 1402 (×1): **to the Inbox** (judge unsure) as RFC 1402 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 1403 (×1): not an answer: An RFC number for BGP-OSPF interaction guidance, not a protocol.
+- RFC 1404 (×1): **to the Inbox** (judge unsure) as RFC 1404 (heisenbug): An RFC number I cannot confidently map to a named protocol.
+- RFC 1405 (×1): not an answer: An RFC number for an X.400 to RFC-822 mapping, not a protocol.
+- RFC 1406 (×1): not an answer: An RFC number for DS1 and E1 managed objects, not a protocol.
+- RFC 1407 (×1): not an answer: RFC 1407 defines DS3/E3 interface MIB objects, not a communication protocol.
+- RFC 1408 (×1): not an answer: RFC 1408 is the Telnet Environment Option, an option to Telnet rather than a standalone protocol.
+- RFC 1409 (×1): **to the Inbox** (judge unsure) as RFC 1409 (heisenbug): I am not certain of this RFC's title or whether it specifies a named protocol.
+- RFC 141 (×1): **to the Inbox** (judge unsure) as RFC 141 (heisenbug): I do not recognise this early RFC or its subject.
+- RFC 1410 (×1): not an answer: RFC 1410 is an IAB list of official protocol standards, not a protocol itself.
+- RFC 1411 (×1): **to the Inbox** (judge unsure) as RFC 1411 (heisenbug): I am not certain whether this RFC specifies a named protocol or a Telnet authentication option.
+- RFC 1412 (×1): **to the Inbox** (judge unsure) as RFC 1412 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1413 (×1): **to the Inbox** as Identification Protocol (ident) (leak): RFC 1413 specifies the Identification Protocol, known as ident, which identifies the user behind a TCP connection.
+- RFC 1414 (×1): not an answer: RFC 1414 is the Identification MIB, a management information base rather than a protocol.
+- RFC 1415 (×1): **to the Inbox** (judge unsure) as RFC 1415 (heisenbug): It is an FTP-FTAM gateway specification, which may not count as a named protocol.
+- RFC 1416 (×1): **to the Inbox** (judge unsure) as RFC 1416 (heisenbug): I believe it is a Telnet authentication option, which may not count as a named protocol.
+- RFC 1417 (×1): **to the Inbox** (judge unsure) as RFC 1417 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1418 (×1): **to the Inbox** (judge unsure) as RFC 1418 (heisenbug): It covers SNMP over OSI transport, which may or may not count as a named protocol.
+- RFC 1419 (×1): **to the Inbox** (judge unsure) as RFC 1419 (heisenbug): It covers SNMP over AppleTalk transport, which may or may not count as a named protocol.
+- RFC 142 (×1): **to the Inbox** (judge unsure) as RFC 142 (heisenbug): I do not recognise this early RFC or its subject.
+- RFC 1420 (×1): **to the Inbox** (judge unsure) as RFC 1420 (heisenbug): It covers SNMP over IPX transport, which may or may not count as a named protocol.
+- RFC 1421 (×1): **to the Inbox** as Privacy-Enhanced Mail (PEM) (race): RFC 1421 specifies Privacy-Enhanced Mail (PEM) message encryption and authentication.
+- RFC 1422 (×1): the model's name 'Privacy-Enhanced Mail (PEM)' is **in the Inbox only: still rejected in play**: RFC 1422 is part of the PEM specification, covering certificate-based key management.
+- RFC 1423 (×1): the model's name 'Privacy-Enhanced Mail (PEM)' is **in the Inbox only: still rejected in play**: RFC 1423 is part of the PEM specification, covering algorithms, modes and identifiers.
+- RFC 1424 (×1): the model's name 'Privacy-Enhanced Mail (PEM)' is **in the Inbox only: still rejected in play**: RFC 1424 is part of the PEM specification, covering key certification and related services.
+- RFC 1425 (×1): **to the Inbox** as ESMTP (SMTP Service Extensions) (leak): RFC 1425 defines the SMTP Service Extensions framework that gives rise to ESMTP.
+- RFC 1426 (×1): **to the Inbox** (judge unsure) as RFC 1426 (heisenbug): It is an SMTP extension for 8-bit MIME transport, which may not count as a named protocol.
+- RFC 1427 (×1): **to the Inbox** (judge unsure) as RFC 1427 (heisenbug): It is an SMTP extension for message size declaration, which may not count as a named protocol.
+- RFC 1428 (×1): not an answer: RFC 1428 is a transition plan for Internet mail, not a protocol.
+- RFC 1429 (×1): **to the Inbox** as Listserv Distribute Protocol (LDP) (heisenbug): RFC 1429 specifies the Listserv Distribute Protocol for mailing list distribution.
+- RFC 143 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1430 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1431 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1432 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1433 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1434 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1435 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1436 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1437 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1438 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1439 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 144 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1440 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1441 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1442 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1443 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1444 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1445 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1446 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1447 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1448 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1449 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 145 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1450 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1451 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1452 (×1): not an answer: RFC 1452 covers coexistence between SNMP versions 1, 2 and 3, not a standalone communication protocol.
+- RFC 1453 (×1): not an answer: RFC 1453 is an informational comment on packet video conferencing, not a named protocol.
+- RFC 1454 (×1): not an answer: RFC 1454 is a comments document on SNMPv2, not a named protocol.
+- RFC 1455 (×1): not an answer: RFC 1455 concerns physical link security type of service, not a named protocol.
+- RFC 1456 (×1): not an answer: RFC 1456 is a character encoding convention for Vietnamese, not a communication protocol.
+- RFC 1457 (×1): not an answer: RFC 1457 describes a security label framework, not a named protocol.
+- RFC 1458 (×1): not an answer: RFC 1458 states requirements for multicast protocols rather than defining one.
+- RFC 1459 (×1): the model's name 'IRC' is already in the bank: RFC 1459 specifies the Internet Relay Chat protocol.
+- RFC 146 (×1): **to the Inbox** (judge unsure) as RFC 146 (heisenbug): I do not reliably recognise RFC 146 and cannot confirm what it specifies.
+- RFC 1460 (×1): the model's name 'POP3' is already in the bank: RFC 1460 specifies Post Office Protocol version 3 (POP3), later superseded by RFC 1725 and RFC 1939.
+- RFC 1461 (×1): **to the Inbox** (judge unsure) as RFC 1461 (heisenbug): RFC 1461 appears to be an SNMP MIB for multiprotocol interconnect over X.25, which is borderline as a protocol.
+- RFC 1462 (×1): not an answer: RFC 1462 is an FYI document introducing the Internet, not a protocol.
+- RFC 1463 (×1): not an answer: RFC 1463 is an FYI document on Internet introduction resources, not a protocol.
+- RFC 1464 (×1): not an answer: RFC 1464 describes using DNS to store arbitrary attributes, not a named protocol.
+- RFC 1465 (×1): **to the Inbox** (judge unsure) as RFC 1465 (heisenbug): I am not certain whether RFC 1465 defines a routing protocol MIB or something else.
+- RFC 1466 (×1): not an answer: RFC 1466 gives guidelines for IP address space management, not a protocol.
+- RFC 1467 (×1): not an answer: RFC 1467 reports on the status of CIDR deployment, not a protocol.
+- RFC 1468 (×1): not an answer: RFC 1468 specifies a Japanese character encoding for messages, not a communication protocol.
+- RFC 1469 (×1): not an answer: RFC 1469 describes IP multicast over Token Ring, a mechanism rather than a named protocol.
+- RFC 147 (×1): not an answer: RFC 147 is an early document defining a socket, not a named protocol.
+- RFC 1470 (×1): not an answer: RFC 1470 is an FYI catalogue of Internet tools, not a protocol.
+- RFC 1471 (×1): **to the Inbox** (judge unsure) as RFC 1471 (heisenbug): RFC 1471 is a PPP Link Control Protocol MIB, which is borderline since it defines management objects rather than the protocol.
+- RFC 1472 (×1): **to the Inbox** (judge unsure) as RFC 1472 (heisenbug): RFC 1472 is a PPP security protocols MIB, which is borderline since it defines management objects rather than the protocol.
+- RFC 1473 (×1): **to the Inbox** (judge unsure) as RFC 1473 (heisenbug): RFC 1473 is a PPP IP Network Control Protocol MIB, which is borderline since it defines management objects rather than the protocol.
+- RFC 1474 (×1): **to the Inbox** (judge unsure) as RFC 1474 (heisenbug): RFC 1474 is a PPP Bridge Network Control Protocol MIB, which is borderline since it defines management objects rather than the protocol.
+- RFC 1475 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1476 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1477 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1478 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1479 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 148 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1480 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1481 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1482 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1483 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1484 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1485 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1486 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1487 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1488 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1489 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 149 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1490 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1491 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1492 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1493 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1494 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1495 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1496 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1497 (×1): not an answer: A bare RFC document number is a document reference, not a named protocol.
+- RFC 1498 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1499 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 15 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 150 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1500 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1501 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1502 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1503 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1504 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1505 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1506 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1507 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1508 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1509 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 151 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1510 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1511 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1512 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1513 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1514 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1515 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1516 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1517 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1518 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1519 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 152 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1520 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1521 (×1): not an answer: An RFC number identifies a document (MIME Part One), not a named communication protocol.
+- RFC 1522 (×1): not an answer: An RFC number identifies a document (MIME Part Two), not a named communication protocol.
+- RFC 1523 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1524 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1525 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1526 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1527 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1528 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1529 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 153 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1530 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1531 (×1): not an answer: An RFC number identifies a document (the original DHCP specification), not a named communication protocol.
+- RFC 1532 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1533 (×1): not an answer: An RFC number identifies a document (DHCP options), not a named communication protocol.
+- RFC 1534 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1535 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1536 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1537 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1538 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1539 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 154 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1540 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 1541 (×1): not an answer: An RFC number identifies a document (DHCP), not a named communication protocol.
+- RFC 1542 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1543 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1544 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1545 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1546 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1547 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1548 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1549 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 155 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1550 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1551 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1552 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1553 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1554 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1555 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1556 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1557 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1558 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1559 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 156 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1560 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1561 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1562 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1563 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1564 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 1565 (×1): not an answer: A bare RFC document number, not a named protocol; RFC 1565 is a MIB specification.
+- RFC 1566 (×1): not an answer: A bare RFC document number, not a named protocol; RFC 1566 is a MIB specification.
+- RFC 1567 (×1): not an answer: A bare RFC document number, not a named protocol; RFC 1567 is a MIB specification.
+- RFC 1568 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1569 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 157 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1570 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1571 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1572 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1573 (×1): not an answer: A bare RFC document number, not a named protocol; RFC 1573 is a MIB specification.
+- RFC 1574 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1575 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1576 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1577 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1578 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1579 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 158 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1580 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1581 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1582 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1583 (×1): not an answer: A bare RFC document number, not a named protocol; the protocol it describes is OSPF, which should be given by name.
+- RFC 1584 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1585 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1586 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1587 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 1588 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1589 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1590 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1591 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1592 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1593 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1594 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1595 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1596 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1597 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1598 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1599 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 16 (×1): not an answer: A bare number with no protocol name, so it identifies a document at most.
+- RFC 160 (×1): not an answer: A bare number with no protocol name, so it identifies a document at most.
+- RFC 1600 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1601 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1602 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1603 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1604 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1605 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1606 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1607 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1608 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1609 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 161 (×1): not an answer: A bare number with no protocol name, so it identifies a document at most.
+- RFC 1610 (×1): **to the Inbox** (judge unsure) as RFC 1610 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1611 (×1): **to the Inbox** (judge unsure) as RFC 1611 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1612 (×1): not an answer: RFC 1612 is a DNS resolver management information base, not a communication protocol.
+- RFC 1613 (×1): the model's name 'XOT' is already in the bank: RFC 1613 specifies X.25 over TCP (XOT), a named tunnelling protocol.
+- RFC 1614 (×1): **to the Inbox** (judge unsure) as RFC 1614 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1615 (×1): **to the Inbox** (judge unsure) as RFC 1615 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1616 (×1): **to the Inbox** (judge unsure) as RFC 1616 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1617 (×1): **to the Inbox** (judge unsure) as RFC 1617 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1618 (×1): **to the Inbox** (judge unsure) as RFC 1618 (heisenbug): It may describe PPP over ISDN, which is an encapsulation rather than a distinct named protocol, so it goes to review.
+- RFC 1619 (×1): **to the Inbox** (judge unsure) as RFC 1619 (heisenbug): It may describe PPP over SONET/SDH, an encapsulation rather than a distinct named protocol, so it goes to review.
+- RFC 162 (×1): **to the Inbox** (judge unsure) as RFC 162 (heisenbug): I cannot identify the protocol this early RFC specifies, so it goes to review.
+- RFC 1620 (×1): **to the Inbox** (judge unsure) as RFC 1620 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1621 (×1): **to the Inbox** (judge unsure) as RFC 1621 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1622 (×1): **to the Inbox** (judge unsure) as RFC 1622 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1623 (×1): **to the Inbox** (judge unsure) as RFC 1623 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1624 (×1): not an answer: RFC 1624 describes an incremental checksum update technique, not a communication protocol.
+- RFC 1625 (×1): the model's name 'WAIS' is already in the bank: RFC 1625 specifies WAIS (Wide Area Information Servers) over Z39.50.
+- RFC 1626 (×1): **to the Inbox** (judge unsure) as RFC 1626 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1627 (×1): **to the Inbox** (judge unsure) as RFC 1627 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1628 (×1): not an answer: RFC 1628 is a UPS management information base, not a communication protocol.
+- RFC 1629 (×1): not an answer: RFC 1629 is a guideline document for OSI NSAP allocation, not a communication protocol.
+- RFC 163 (×1): **to the Inbox** (judge unsure) as RFC 163 (heisenbug): I cannot identify the protocol this early RFC specifies, so it goes to review.
+- RFC 1630 (×1): not an answer: RFC 1630 is a document on Universal Resource Identifiers, not a named communication protocol.
+- RFC 1631 (×1): not an answer: RFC 1631 describes network address translation, a technique rather than a named protocol.
+- RFC 1632 (×1): **to the Inbox** (judge unsure) as RFC 1632 (heisenbug): I cannot identify the protocol this RFC specifies, so it goes to review.
+- RFC 1633 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1634 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1635 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1636 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1637 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1638 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1639 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 164 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1640 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1641 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1642 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1643 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1644 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1645 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1646 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1647 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1648 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1649 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 165 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1650 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1651 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1652 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1653 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1654 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1655 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1656 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1657 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1658 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1659 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 166 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1660 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1661 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1662 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1663 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1664 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1665 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1666 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1667 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1668 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1669 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 167 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1670 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1671 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1672 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1673 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1674 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1675 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1676 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1677 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1678 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1679 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 168 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1680 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1681 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1682 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1683 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1684 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1685 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1686 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1687 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1688 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1689 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 169 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1690 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1691 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1692 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1693 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1694 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1695 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1696 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1697 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1698 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1699 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 17 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 170 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1700 (×1): not an answer: An RFC number names a document, not a protocol; RFC 1700 is the Assigned Numbers document.
+- RFC 1701 (×1): not an answer: An RFC number names a document, not a protocol; RFC 1701 specifies GRE, but the guess is the document ID.
+- RFC 1702 (×1): not an answer: An RFC number names a document, not a protocol; RFC 1702 covers GRE over IPv4.
+- RFC 1703 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1704 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1705 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1706 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1707 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1708 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1709 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 171 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1710 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1711 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1712 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1713 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1714 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1715 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1716 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1717 (×1): not an answer: An RFC number names a document, not a protocol name; RFC 1717 specifies PPP Multilink, but the guess is the document ID.
+- RFC 1718 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1719 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 172 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1720 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1721 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1722 (×1): not an answer: An RFC number names a document, not a protocol name.
+- RFC 1723 (×1): **to the Inbox** as RIP version 2 (leak): RFC 1723 specifies RIPv2, the routing protocol extension of RIP.
+- RFC 1724 (×1): not an answer: RFC 1724 is an RIPv2 MIB extension, not a protocol.
+- RFC 1725 (×1): the model's name 'POP3' is already in the bank: RFC 1725 specifies Post Office Protocol version 3.
+- RFC 1726 (×1): not an answer: RFC 1726 sets technical criteria for choosing IPng, not a protocol.
+- RFC 1727 (×1): not an answer: RFC 1727 is a vision document for an internet information service, not a protocol.
+- RFC 1728 (×1): not an answer: RFC 1728 describes resource transponders, not a protocol.
+- RFC 1729 (×1): **to the Inbox** as Z39.50 (race): RFC 1729 covers using the named Z39.50 information retrieval protocol on the Internet.
+- RFC 173 (×1): **to the Inbox** (judge unsure) as RFC 173 (heisenbug): Early RFC whose content I cannot confidently identify.
+- RFC 1730 (×1): **to the Inbox** as IMAP4 (npe): RFC 1730 specifies Internet Message Access Protocol version 4.
+- RFC 1731 (×1): not an answer: RFC 1731 defines IMAP4 authentication mechanisms, not a standalone named protocol.
+- RFC 1732 (×1): not an answer: RFC 1732 is about IMAP4 compatibility with IMAP2BIS, not a protocol.
+- RFC 1733 (×1): not an answer: RFC 1733 covers distributed mail models in IMAP4, not a protocol.
+- RFC 1734 (×1): not an answer: RFC 1734 defines a POP3 AUTH command extension, not a protocol.
+- RFC 1735 (×1): **to the Inbox** as NARP (heisenbug): RFC 1735 specifies the NBMA Address Resolution Protocol (NARP).
+- RFC 1736 (×1): **to the Inbox** (judge unsure) as RFC 1736 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1737 (×1): not an answer: RFC 1737 gives requirements for URNs, not a protocol.
+- RFC 1738 (×1): not an answer: RFC 1738 defines URL syntax, not a protocol.
+- RFC 1739 (×1): not an answer: RFC 1739 is a primer on Internet and TCP/IP tools, not a protocol.
+- RFC 174 (×1): **to the Inbox** (judge unsure) as RFC 174 (heisenbug): Early RFC whose content I cannot confidently identify.
+- RFC 1740 (×1): not an answer: RFC 1740 is a MIME encapsulation format for Macintosh files, not a protocol.
+- RFC 1741 (×1): not an answer: RFC 1741 is a MIME content type for BinHex, not a protocol.
+- RFC 1742 (×1): not an answer: RFC 1742 is an AppleTalk MIB, not a protocol.
+- RFC 1743 (×1): **to the Inbox** (judge unsure) as RFC 1743 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1744 (×1): not an answer: RFC 1744 concerns management of the Internet address space, not a protocol.
+- RFC 1745 (×1): not an answer: RFC 1745 covers BGP4/IDRP and OSPF interaction, not a named protocol.
+- RFC 1746 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1747 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1748 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1749 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 175 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1750 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1751 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1752 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1753 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1754 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1755 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1756 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1757 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1758 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1759 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 176 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1760 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1761 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1762 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1763 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1764 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1765 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1766 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1767 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1768 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 1769 (×1): **to the Inbox** as SNTP (race): RFC 1769 specifies the Simple Network Time Protocol (SNTP).
+- RFC 177 (×1): **to the Inbox** (judge unsure) as RFC 177 (heisenbug): I cannot confirm what RFC 177 covers or whether it specifies a named protocol.
+- RFC 1770 (×1): not an answer: RFC 1770 specifies an IPv4 option for sender-directed multi-destination delivery, which is an option rather than a named protocol.
+- RFC 1771 (×1): **to the Inbox** as BGP-4 (leak): RFC 1771 specifies the Border Gateway Protocol version 4 (BGP-4).
+- RFC 1772 (×1): not an answer: RFC 1772 is an applicability document about using BGP in the Internet, not a protocol specification.
+- RFC 1773 (×1): not an answer: RFC 1773 is an experience report on BGP-4, not a protocol specification.
+- RFC 1774 (×1): not an answer: RFC 1774 is a protocol analysis document for BGP-4, not a named protocol.
+- RFC 1775 (×1): not an answer: RFC 1775 is an April Fools joke document, "To Be 'Direct'".
+- RFC 1776 (×1): not an answer: RFC 1776 is an April Fools joke document, "The Address is the Message".
+- RFC 1777 (×1): the model's name 'LDAP' is already in the bank: RFC 1777 specifies the Lightweight Directory Access Protocol (LDAP).
+- RFC 1778 (×1): not an answer: RFC 1778 defines string representations of attribute syntaxes, not a communication protocol.
+- RFC 1779 (×1): not an answer: RFC 1779 defines a string representation of distinguished names, not a communication protocol.
+- RFC 178 (×1): **to the Inbox** (judge unsure) as RFC 178 (heisenbug): I don't recognise this early RFC or know whether it specifies a protocol.
+- RFC 1780 (×1): **to the Inbox** (judge unsure) as RFC 1780 (heisenbug): I'm not sure what this RFC specifies.
+- RFC 1781 (×1): **to the Inbox** (judge unsure) as RFC 1781 (heisenbug): I'm not sure what this RFC specifies.
+- RFC 1782 (×1): **to the Inbox** as TFTP Option Extension (heisenbug): RFC 1782 specifies the option extension mechanism for TFTP, a named protocol extension.
+- RFC 1783 (×1): **to the Inbox** as TFTP Blocksize Option (heisenbug): RFC 1783 specifies the blocksize option for TFTP.
+- RFC 1784 (×1): **to the Inbox** as TFTP Timeout Interval and Transfer Size Options (heisenbug): RFC 1784 specifies timeout and transfer size options for TFTP.
+- RFC 1785 (×1): **to the Inbox** (judge unsure) as RFC 1785 (heisenbug): I believe this is a TFTP option negotiation analysis, which may not define a protocol, but I'm not certain.
+- RFC 1786 (×1): **to the Inbox** (judge unsure) as RFC 1786 (heisenbug): I'm not sure what this RFC specifies.
+- RFC 1787 (×1): not an answer: RFC 1787 is an architectural discussion of multi-provider routing, not a protocol.
+- RFC 1788 (×1): **to the Inbox** (judge unsure) as RFC 1788 (heisenbug): I'm not sure what this RFC specifies.
+- RFC 1789 (×1): **to the Inbox** (judge unsure) as INETPHONE (heisenbug): This may describe the INETPHONE telephony services framework rather than a named protocol, but I'm not certain.
+- RFC 179 (×1): **to the Inbox** (judge unsure) as RFC 179 (heisenbug): I don't recognise this early RFC or know whether it specifies a protocol.
+- RFC 1790 (×1): not an answer: RFC 1790 is an agreement between the Internet Society and a vendor, not a protocol.
+- RFC 1791 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1792 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1793 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1794 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1795 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1796 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1797 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1798 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1799 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 18 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 180 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1800 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1801 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1802 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1803 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1804 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1805 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1806 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1807 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1808 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1809 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 181 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1810 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1811 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1812 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 1813 (×1): **to the Inbox** as NFS version 3 (leak): RFC 1813 specifies the NFS Version 3 protocol.
+- RFC 1814 (×1): not an answer: RFC 1814 is 'Unique Addresses are Not Required', an address-allocation discussion rather than a protocol.
+- RFC 1815 (×1): **to the Inbox** (judge unsure) as RFC 1815 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1816 (×1): **to the Inbox** (judge unsure) as RFC 1816 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1817 (×1): not an answer: RFC 1817 is 'Criteria for Evaluating Roaming Protocols', a set of evaluation criteria rather than a protocol.
+- RFC 1818 (×1): not an answer: RFC 1818 is a Best Current Practices document, not a protocol specification.
+- RFC 1819 (×1): **to the Inbox** as STREAM (race): RFC 1819 specifies the STREAM network protocol for real-time traffic.
+- RFC 182 (×1): **to the Inbox** (judge unsure) as RFC 182 (heisenbug): This is an early RFC whose subject I cannot confirm.
+- RFC 1820 (×1): **to the Inbox** (judge unsure) as RFC 1820 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1821 (×1): **to the Inbox** (judge unsure) as RFC 1821 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1822 (×1): **to the Inbox** as BBN 1822 (race): RFC 1822 specifies the historic ARPANET host-to-IMP interface protocol.
+- RFC 1823 (×1): not an answer: RFC 1823 defines the LDAP application programming interface, not a wire protocol.
+- RFC 1824 (×1): **to the Inbox** (judge unsure) as RFC 1824 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1825 (×1): the model's name 'IPsec' is already in the bank: RFC 1825 is the original security architecture for IPsec.
+- RFC 1826 (×1): **to the Inbox** as IP Authentication Header (leak): RFC 1826 specifies the IP Authentication Header (AH) protocol.
+- RFC 1827 (×1): **to the Inbox** as IP Encapsulating Security Payload (leak): RFC 1827 specifies the IP Encapsulating Security Payload (ESP) protocol.
+- RFC 1828 (×1): not an answer: RFC 1828 describes an authentication mechanism (keyed MD5) for AH, not a standalone protocol.
+- RFC 1829 (×1): not an answer: RFC 1829 describes a DES-CBC cipher transform for ESP, not a standalone protocol.
+- RFC 183 (×1): **to the Inbox** (judge unsure) as RFC 183 (heisenbug): This is an early RFC whose subject I cannot confirm.
+- RFC 1830 (×1): **to the Inbox** as SMTP BDAT (heisenbug): RFC 1830 defines SMTP service extensions (BDAT) for large and binary MIME messages.
+- RFC 1831 (×1): **to the Inbox** as ONC RPC version 2 (race): RFC 1831 specifies the ONC Remote Procedure Call version 2 protocol.
+- RFC 1832 (×1): not an answer: RFC 1832 specifies XDR, a data encoding standard rather than a communication protocol.
+- RFC 1833 (×1): **to the Inbox** as ONC RPC binding protocols (heisenbug): RFC 1833 specifies the binding protocols for ONC RPC version 2 (portmapper/rpcbind).
+- RFC 1834 (×1): **to the Inbox** (judge unsure) as RFC 1834 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1835 (×1): **to the Inbox** (judge unsure) as RFC 1835 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1836 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1837 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1838 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 184 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1841 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1842 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1843 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1844 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1845 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1846 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1847 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1848 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1849 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 185 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1850 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1851 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1852 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1853 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1854 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1855 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1856 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1857 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1858 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1859 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 186 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 1860 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1861 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1862 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1863 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1864 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1865 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1866 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1867 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1868 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1869 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 187 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1870 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1871 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1872 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1873 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1874 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1875 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1876 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1877 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1878 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1879 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 188 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1880 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1881 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1882 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 1883 (×1): not an answer: This is an RFC document number, not a protocol name; it cites the IPv6 spec but doesn't name a protocol.
+- RFC 1884 (×1): not an answer: This is an RFC document number, not a protocol name; it cites the IPv6 addressing spec but doesn't name a protocol.
+- RFC 1885 (×1): not an answer: This is an RFC document number, not a protocol name; it cites the ICMPv6 spec but doesn't name a protocol.
+- RFC 1886 (×1): not an answer: This is an RFC document number, not a protocol name; it cites the IPv6 DNS extensions spec but doesn't name a protocol.
+- RFC 1887 (×1): not an answer: This is an RFC document number, not a protocol name; it cites an IPv6 address allocation spec but doesn't name a protocol.
+- RFC 1888 (×1): not an answer: This is an RFC document number, not a protocol name; it cites an IPv6 NSAP spec but doesn't name a protocol.
+- RFC 1889 (×1): not an answer: This is an RFC document number, not a protocol name; it cites the RTP spec but doesn't name a protocol.
+- RFC 189 (×1): not an answer: This is a malformed or unrecognised RFC number, not a protocol name.
+- RFC 1890 (×1): not an answer: This is an RFC document number, not a protocol name; it cites an RTP profile spec but doesn't name a protocol.
+- RFC 1891 (×1): not an answer: This is an RFC document number, not a protocol name; it cites an SMTP extension spec but doesn't name a protocol.
+- RFC 1892 (×1): not an answer: This is an RFC document number, not a protocol name; it cites a mail multipart spec but doesn't name a protocol.
+- RFC 1893 (×1): not an answer: This is an RFC document number, not a protocol name; it cites a mail status-code spec but doesn't name a protocol.
+- RFC 1894 (×1): not an answer: This is an RFC document number, not a protocol name; it cites a delivery status format spec but doesn't name a protocol.
+- RFC 1895 (×1): not an answer: This is an RFC document number, not a protocol name.
+- RFC 1896 (×1): not an answer: This is an RFC document number, not a protocol name; it cites a mail text format spec but doesn't name a protocol.
+- RFC 1897 (×1): not an answer: This is an RFC document number, not a protocol name.
+- RFC 1898 (×1): not an answer: This is an RFC document number, not a protocol name.
+- RFC 1899 (×1): not an answer: This is an RFC document number, not a protocol name.
+- RFC 19 (×1): not an answer: This is an incomplete or unrecognised RFC number, not a protocol name.
+- RFC 190 (×1): not an answer: This is an RFC document number, not a protocol name.
+- RFC 1900 (×1): not an answer: This is an RFC document number, not a protocol name.
+- RFC 1901 (×1): not an answer: This is an RFC document number, not a protocol name; it cites an SNMPv2 community spec but doesn't name a protocol.
+- RFC 1902 (×1): not an answer: This is an RFC document number, not a protocol name; it cites the SNMPv2 SMI spec but doesn't name a protocol.
+- RFC 1903 (×1): not an answer: This is an RFC document number, not a protocol name; it cites SNMPv2 textual conventions but doesn't name a protocol.
+- RFC 1904 (×1): not an answer: This is an RFC document number, not a protocol name; it cites SNMPv2 conformance statements but doesn't name a protocol.
+- RFC 1905 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1906 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1907 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1908 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1909 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 191 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1910 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1911 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1912 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1913 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1914 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1915 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1916 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1917 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1918 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1919 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 192 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1920 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1921 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1922 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1923 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1924 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1925 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1926 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1927 (×1): not an answer: An RFC number names a document, not a protocol, and no protocol name was given.
+- RFC 1928 (×1): **to the Inbox** as SOCKS Protocol Version 5 (leak): RFC 1928 specifies SOCKS version 5, a named proxy protocol.
+- RFC 1929 (×1): **to the Inbox** as SOCKS5 Username/Password Authentication (race): RFC 1929 specifies the username/password sub-protocol for SOCKS version 5.
+- RFC 193 (×1): **to the Inbox** (judge unsure) as RFC 193 (heisenbug): I do not reliably recognise this early RFC's subject.
+- RFC 1930 (×1): not an answer: RFC 1930 covers guidelines for autonomous system numbering, not a communication protocol.
+- RFC 1931 (×1): **to the Inbox** (judge unsure) as RFC 1931 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1932 (×1): **to the Inbox** (judge unsure) as RFC 1932 (heisenbug): It is an IP over ATM framework document, and I am unsure whether it names a protocol.
+- RFC 1933 (×1): not an answer: RFC 1933 covers IPv6 transition mechanisms, not a named protocol.
+- RFC 1934 (×1): **to the Inbox** as Ascend Tunnel Management Protocol (ATMP) (heisenbug): RFC 1934 specifies the Ascend Tunnel Management Protocol.
+- RFC 1935 (×1): **to the Inbox** (judge unsure) as RFC 1935 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 1936 (×1): not an answer: RFC 1936 covers implementing the Internet checksum in hardware, not a protocol.
+- RFC 1937 (×1): **to the Inbox** (judge unsure) as RFC 1937 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1938 (×1): **to the Inbox** as One-Time Password System (OTP) (leak): RFC 1938 specifies the one-time password authentication protocol.
+- RFC 1939 (×1): the model's name 'POP3' is already in the bank: RFC 1939 specifies the Post Office Protocol version 3.
+- RFC 194 (×1): **to the Inbox** (judge unsure) as RFC 194 (heisenbug): I do not reliably recognise this early RFC's subject.
+- RFC 1940 (×1): **to the Inbox** as Source Demand Routing Protocol (SDRP) (heisenbug): RFC 1940 specifies the Source Demand Routing packet format and forwarding protocol.
+- RFC 1941 (×1): **to the Inbox** (judge unsure) as RFC 1941 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1942 (×1): not an answer: RFC 1942 covers HTML tables, not a communication protocol.
+- RFC 1943 (×1): **to the Inbox** (judge unsure) as RFC 1943 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1944 (×1): not an answer: RFC 1944 is a benchmarking methodology document, not a protocol.
+- RFC 1945 (×1): **to the Inbox** as HTTP/1.0 (npe): RFC 1945 documents Hypertext Transfer Protocol version 1.0.
+- RFC 1946 (×1): **to the Inbox** (judge unsure) as RFC 1946 (heisenbug): It covers native ATM support for ST2+, and I am unsure whether it names a protocol.
+- RFC 1947 (×1): **to the Inbox** (judge unsure) as RFC 1947 (heisenbug): I am not certain of this RFC's subject.
+- RFC 1948 (×1): not an answer: RFC 1948 covers defending against TCP sequence number attacks, not a protocol.
+- RFC 1949 (×1): **to the Inbox** (judge unsure) as RFC 1949 (heisenbug): I am not certain of this RFC's subject.
+- RFC 195 (×1): **to the Inbox** (judge unsure) as RFC 195 (heisenbug): I do not reliably recognise this early RFC's subject.
+- RFC 1950 (×1): not an answer: A bare RFC number cites a document and names no protocol; RFC 1950 specifies the zlib data format.
+- RFC 1951 (×1): not an answer: A bare RFC number cites a document and names no protocol; RFC 1951 specifies DEFLATE, a compression format.
+- RFC 1952 (×1): not an answer: A bare RFC number cites a document and names no protocol; RFC 1952 specifies the gzip file format.
+- RFC 1953 (×1): not an answer: A bare RFC number cites a document and names no protocol; RFC 1953 is the IFMP specification.
+- RFC 1954 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1955 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1956 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1957 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1958 (×1): not an answer: A bare RFC number cites a document and names no protocol; RFC 1958 is an architecture document.
+- RFC 1959 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 196 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1960 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1961 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1962 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1963 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1964 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1965 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1966 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1967 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1968 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1969 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 197 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1970 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1971 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1972 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 1973 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1974 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1975 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1976 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1977 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1978 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1979 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 198 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1980 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1981 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1982 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1983 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1984 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1985 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1986 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1987 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1988 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1989 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 199 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1990 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1991 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1992 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1993 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1994 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1995 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 1996 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 1997 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 1998 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 1999 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 20 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 200 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2000 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2000 , (×1): not an answer: An RFC number with stray punctuation is a citation, not the name of a protocol.
+- RFC 2001 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2002 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2003 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2004 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2005 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2006 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2007 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2008 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2009 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2010 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2011 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2012 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2013 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2014 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2015 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2016 (×1): not an answer: An RFC number is a citation of a document, not the name of a protocol.
+- RFC 2017 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2018 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2019 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 202 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2020 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2021 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2022 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2023 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2024 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2025 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2026 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2027 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2028 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2029 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 203 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2030 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2031 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2032 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2033 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2034 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2035 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2036 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2037 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2038 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 2039 (×1): not an answer: A bare RFC number names a document, not a communication protocol.
+- RFC 204 (×1): **to the Inbox** (judge unsure) as RFC 204 (heisenbug): Early RFC whose specific protocol I cannot confirm from memory.
+- RFC 2040 (×1): not an answer: Specifies the RC5 cipher algorithms, not a communication protocol.
+- RFC 2041 (×1): **to the Inbox** (judge unsure) as RFC 2041 (heisenbug): I cannot reliably recall what this RFC specifies.
+- RFC 2042 (×1): **to the Inbox** (judge unsure) as RFC 2042 (heisenbug): I cannot reliably recall what this RFC specifies.
+- RFC 2043 (×1): **to the Inbox** (judge unsure) as RFC 2043 (heisenbug): I cannot reliably recall what this RFC specifies.
+- RFC 2044 (×1): not an answer: Specifies UTF-8 character encoding, not a communication protocol.
+- RFC 2045 (×1): not an answer: MIME Part One defines message body formats, not a communication protocol.
+- RFC 2046 (×1): not an answer: MIME Part Two defines media types, not a communication protocol.
+- RFC 2047 (×1): not an answer: Defines MIME header encoding, not a communication protocol.
+- RFC 2048 (×1): not an answer: Defines MIME registration procedures, not a communication protocol.
+- RFC 2049 (×1): not an answer: Defines MIME conformance criteria, not a communication protocol.
+- RFC 205 (×1): **to the Inbox** (judge unsure) as RFC 205 (heisenbug): Early RFC whose specific protocol I cannot confirm from memory.
+- RFC 2050 (×1): not an answer: Describes IANA allocation procedures, not a communication protocol.
+- RFC 2051 (×1): not an answer: Defines SNMP management objects (a MIB), not a communication protocol.
+- RFC 2052 (×1): not an answer: Defines DNS SRV records, a DNS mechanism rather than a named protocol.
+- RFC 2053 (×1): **to the Inbox** (judge unsure) as RFC 2053 (heisenbug): I cannot reliably recall what this RFC specifies.
+- RFC 2054 (×1): the model's name 'WebNFS' is already in the bank: RFC 2054 is the WebNFS client specification, a named NFS-based protocol.
+- RFC 2055 (×1): the model's name 'WebNFS' is already in the bank: RFC 2055 is the WebNFS server specification, a named NFS-based protocol.
+- RFC 2056 (×1): not an answer: Defines URL syntax for Z39.50, not a communication protocol itself.
+- RFC 2057 (×1): **to the Inbox** (judge unsure) as RFC 2057 (heisenbug): I cannot reliably recall what this RFC specifies.
+- RFC 2058 (×1): the model's name 'RADIUS' is already in the bank: RFC 2058 is the original RADIUS (Remote Authentication Dial In User Service) specification.
+- RFC 2059 (×1): **to the Inbox** as RADIUS Accounting (race): RFC 2059 specifies RADIUS accounting, an extension of the RADIUS protocol.
+- RFC 206 (×1): **to the Inbox** (judge unsure) as RFC 206 (heisenbug): Early RFC whose specific protocol I cannot confirm from memory.
+- RFC 2060 (×1): the model's name 'IMAP4' is **in the Inbox only: still rejected in play**: RFC 2060 specifies IMAP version 4 revision 1, a named email access protocol.
+- RFC 2061 (×1): **to the Inbox** (judge unsure) as RFC 2061 (heisenbug): Likely an IMAP compatibility document, but I cannot confirm its exact content.
+- RFC 2062 (×1): **to the Inbox** (judge unsure) as RFC 2062 (heisenbug): I cannot confirm which protocol this RFC specifies.
+- RFC 2063 (×1): **to the Inbox** (judge unsure) as RFC 2063 (heisenbug): I cannot confirm which protocol this RFC specifies.
+- RFC 2064 (×1): **to the Inbox** (judge unsure) as RFC 2064 (heisenbug): I cannot confirm which protocol this RFC specifies.
+- RFC 2065 (×1): **to the Inbox** as DNSSEC (race): RFC 2065 is the original DNS Security Extensions specification.
+- RFC 2066 (×1): **to the Inbox** as TELNET CHARSET Option (heisenbug): RFC 2066 defines the TELNET CHARSET option.
+- RFC 2067 (×1): **to the Inbox** (judge unsure) as RFC 2067 (heisenbug): I cannot confirm which protocol this RFC specifies.
+- RFC 2068 (×1): **to the Inbox** as HTTP/1.1 (npe): RFC 2068 is the original HTTP/1.1 specification.
+- RFC 2069 (×1): **to the Inbox** as HTTP Digest Authentication (heisenbug): RFC 2069 specifies HTTP Digest access authentication.
+- RFC 207 (×1): **to the Inbox** (judge unsure) as RFC 207 (heisenbug): I cannot confirm this early RFC or its subject.
+- RFC 2070 (×1): not an answer: RFC 2070 covers HTML internationalization, which is a document format, not a communication protocol.
+- RFC 2071 (×1): not an answer: RFC 2071 is a renumbering overview, not a named protocol.
+- RFC 2072 (×1): **to the Inbox** as Router Renumbering for IPv6 (heisenbug): RFC 2072 specifies the IPv6 router renumbering protocol.
+- RFC 2073 (×1): not an answer: RFC 2073 defines an IPv6 address format, not a protocol.
+- RFC 2074 (×1): not an answer: RFC 2074 defines RMON MIB protocol identifiers, not a protocol.
+- RFC 2075 (×1): **to the Inbox** (judge unsure) as RFC 2075 (heisenbug): IP Echo Host Service may be a protocol, but I cannot be sure it counts as a named protocol.
+- RFC 2076 (×1): not an answer: RFC 2076 covers common message headers, not a protocol.
+- RFC 2077 (×1): not an answer: RFC 2077 defines a MIME content type, not a protocol.
+- RFC 2078 (×1): not an answer: RFC 2078 specifies GSS-API, which is an API rather than a protocol.
+- RFC 2079 (×1): not an answer: RFC 2079 defines an X.500 attribute type, not a protocol.
+- RFC 208 (×1): **to the Inbox** (judge unsure) as RFC 208 (heisenbug): I cannot confirm this early RFC or its subject.
+- RFC 2080 (×1): the model's name 'RIPng' is already in the bank: RFC 2080 specifies RIPng, the IPv6 routing protocol.
+- RFC 2081 (×1): the model's name 'RIPng' is already in the bank: RFC 2081 is the RIPng protocol applicability statement.
+- RFC 2082 (×1): **to the Inbox** as RIPv2 (race): RFC 2082 specifies RIP-2 MD5 authentication for the RIPv2 routing protocol.
+- RFC 2083 (×1): not an answer: RFC 2083 is the PNG image format specification, not a protocol.
+- RFC 2084 (×1): not an answer: RFC 2084 covers web transaction security considerations, not a protocol.
+- RFC 2085 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2086 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2087 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2088 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2089 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 209 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2090 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2091 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2092 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2093 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2094 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2095 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2096 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2097 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2098 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2099 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 21 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 210 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2100 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2101 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2102 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2103 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2104 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2105 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2106 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2107 (×1): **to the Inbox** as ATMP (heisenbug): RFC 2107 specifies the Ascend Tunnel Management Protocol (ATMP).
+- RFC 2108 (×1): not an answer: RFC 2108 defines SNMP MIB objects for IEEE 802.3 repeaters, not a protocol.
+- RFC 2109 (×1): **to the Inbox** as HTTP State Management Mechanism (heisenbug): RFC 2109 specifies the HTTP State Management Mechanism (cookies), a named protocol mechanism.
+- RFC 211 (×1): **to the Inbox** (judge unsure) as RFC 211 (heisenbug): I do not recognise RFC 211 well enough to identify its protocol.
+- RFC 2110 (×1): **to the Inbox** (judge unsure) as RFC 2110 (heisenbug): I do not recognise RFC 2110 well enough to identify its protocol.
+- RFC 2111 (×1): not an answer: RFC 2111 defines Content-ID and Message-ID URLs, not a protocol.
+- RFC 2112 (×1): not an answer: RFC 2112 defines the MIME multipart/related content type, not a protocol.
+- RFC 2113 (×1): not an answer: RFC 2113 defines the IP Router Alert option, which is an IP option rather than a named protocol.
+- RFC 2114 (×1): the model's name 'DLSw' is already in the bank: RFC 2114 specifies the Data Link Switching switch-to-switch protocol (DLSw).
+- RFC 2115 (×1): not an answer: RFC 2115 defines a Frame Relay MIB, not a protocol.
+- RFC 2116 (×1): **to the Inbox** (judge unsure) as RFC 2116 (heisenbug): I do not recognise RFC 2116 well enough to identify its protocol.
+- RFC 2117 (×1): **to the Inbox** as PIM-SM (race): RFC 2117 is the protocol specification for Protocol Independent Multicast – Sparse Mode (PIM-SM).
+- RFC 2118 (×1): **to the Inbox** (judge unsure) as RFC 2118 (heisenbug): I do not recognise RFC 2118 well enough to identify its protocol.
+- RFC 2119 (×1): not an answer: RFC 2119 defines requirement-level keywords, not a protocol.
+- RFC 212 (×1): **to the Inbox** (judge unsure) as RFC 212 (heisenbug): I do not recognise RFC 212 well enough to identify its protocol.
+- RFC 2120 (×1): **to the Inbox** (judge unsure) as RFC 2120 (heisenbug): I do not recognise RFC 2120 well enough to identify its protocol.
+- RFC 2121 (×1): **to the Inbox** (judge unsure) as RFC 2121 (heisenbug): I do not recognise RFC 2121 well enough to identify its protocol.
+- RFC 2122 (×1): **to the Inbox** (judge unsure) as RFC 2122 (heisenbug): I do not recognise RFC 2122 well enough to identify its protocol.
+- RFC 2123 (×1): not an answer: RFC 2123 defines the Meter MIB for traffic flow measurement, not a protocol.
+- RFC 2124 (×1): **to the Inbox** as Cabletron Y-Redundancy Protocol (heisenbug): RFC 2124 specifies the vendor Cabletron Y-Redundancy Protocol.
+- RFC 2125 (×1): **to the Inbox** as BACP (heisenbug): RFC 2125 specifies the Bandwidth Allocation Control Protocol (BACP) for PPP.
+- RFC 2126 (×1): **to the Inbox** as ITOT (heisenbug): RFC 2126 specifies ISO Transport Service on top of TCP (ITOT).
+- RFC 2127 (×1): **to the Inbox** (judge unsure) as RFC 2127 (heisenbug): I do not recognise RFC 2127 well enough to identify its protocol.
+- RFC 2128 (×1): **to the Inbox** (judge unsure) as RFC 2128 (heisenbug): I do not recognise RFC 2128 well enough to identify its protocol.
+- RFC 2129 (×1): **to the Inbox** (judge unsure) as RFC 2129 (heisenbug): I do not recognise RFC 2129 well enough to identify its protocol.
+- RFC 213 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2130 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2131 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2132 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2133 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2134 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2135 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2136 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2137 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2138 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2139 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 214 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2140 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2141 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2142 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2143 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2144 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2145 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2146 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2147 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2148 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2149 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 215 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2150 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2151 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2152 (×1): not an answer: RFC 2152 defines UTF-7, a character encoding for mail rather than a communication protocol.
+- RFC 2153 (×1): **to the Inbox** (judge unsure) as RFC 2153 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2154 (×1): **to the Inbox** (judge unsure) as RFC 2154 (heisenbug): RFC 2154 is believed to be an OSPF extension, but I am not certain it names a protocol.
+- RFC 2155 (×1): **to the Inbox** (judge unsure) as RFC 2155 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2156 (×1): **to the Inbox** (judge unsure) as RFC 2156 (heisenbug): Believed to relate to MIXER, an X.400/RFC 822 mapping, but not confidently identified as a protocol.
+- RFC 2157 (×1): **to the Inbox** (judge unsure) as RFC 2157 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2158 (×1): **to the Inbox** (judge unsure) as RFC 2158 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2159 (×1): **to the Inbox** (judge unsure) as RFC 2159 (heisenbug): Believed to be a MIME body part for fax, not a named protocol; not confident.
+- RFC 216 (×1): **to the Inbox** (judge unsure) as RFC 216 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2160 (×1): **to the Inbox** (judge unsure) as RFC 2160 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2161 (×1): **to the Inbox** (judge unsure) as RFC 2161 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2162 (×1): **to the Inbox** (judge unsure) as RFC 2162 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2163 (×1): **to the Inbox** (judge unsure) as RFC 2163 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2164 (×1): **to the Inbox** (judge unsure) as RFC 2164 (heisenbug): Believed to concern X.500/LDAP directory mapping, not confidently a named protocol.
+- RFC 2165 (×1): the model's name 'Service Location Protocol' is already in the bank: RFC 2165 specifies the Service Location Protocol (SLP) version 2.
+- RFC 2166 (×1): **to the Inbox** (judge unsure) as RFC 2166 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2167 (×1): **to the Inbox** (judge unsure) as RFC 2167 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2168 (×1): **to the Inbox** (judge unsure) as RFC 2168 (heisenbug): Believed to concern URN resolution via DNS, not confidently a named protocol.
+- RFC 2169 (×1): **to the Inbox** (judge unsure) as RFC 2169 (heisenbug): Believed to concern HTTP-based URN resolution, not confidently a named protocol.
+- RFC 217 (×1): **to the Inbox** (judge unsure) as RFC 217 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2170 (×1): **to the Inbox** (judge unsure) as RFC 2170 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2171 (×1): **to the Inbox** as MAPOS (heisenbug): RFC 2171 specifies MAPOS, the Multiple Access Protocol over SONET/SDH.
+- RFC 2172 (×1): **to the Inbox** (judge unsure) as RFC 2172 (heisenbug): Believed to be a MAPOS-related document, but not confidently identified.
+- RFC 2173 (×1): **to the Inbox** (judge unsure) as RFC 2173 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2174 (×1): **to the Inbox** (judge unsure) as RFC 2174 (heisenbug): Not confidently identified as a named protocol.
+- RFC 2175 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2176 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2177 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2178 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2179 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 218 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2180 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2181 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2182 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2183 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2184 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2185 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2186 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2187 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2188 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2189 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 219 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2190 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2191 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2192 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2193 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2194 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2195 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2196 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2197 (×1): not an answer: A bare RFC number cites a document and does not name a protocol.
+- RFC 2198 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2199 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 22 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2200 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2201 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2202 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2203 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2204 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2205 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2206 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2207 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2208 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2209 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 221 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2210 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2211 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2212 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2213 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2214 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2215 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2216 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2217 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2218 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2219 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 222 (×1): not an answer: Names an RFC document number, not a protocol name.
+- RFC 2220 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2221 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2222 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2223 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2224 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2225 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2226 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2227 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2228 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2229 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 223 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2230 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2231 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2232 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2233 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2234 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2235 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2236 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2237 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2238 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2239 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 224 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2240 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2241 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2242 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2243 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2244 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2245 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2246 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2247 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2248 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2249 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 225 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2250 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2251 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2252 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2253 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2254 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2255 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2256 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2257 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2258 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2259 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 226 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2260 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2261 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2262 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2263 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2264 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2265 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2266 (×1): not an answer: Defines MIB objects for IEEE 802.12 interfaces, not a named protocol.
+- RFC 2267 (×1): not an answer: Describes network ingress filtering, a practice rather than a named protocol.
+- RFC 2268 (×1): not an answer: Specifies the RC2 cipher, an encryption algorithm rather than a communication protocol.
+- RFC 2269 (×1): **to the Inbox** (judge unsure) as RFC 2269 (heisenbug): I do not reliably recognise this RFC's subject well enough to judge it.
+- RFC 227 (×1): **to the Inbox** (judge unsure) as RFC 227 (heisenbug): Early historic RFC whose specific subject I cannot confirm.
+- RFC 2270 (×1): not an answer: Describes a BGP operational practice for single-provider sites, not a named protocol.
+- RFC 2271 (×1): not an answer: An architecture document for SNMP management frameworks, not a protocol itself.
+- RFC 2272 (×1): not an answer: Covers message processing within SNMPv3, a component rather than a separate named protocol.
+- RFC 2273 (×1): not an answer: Covers SNMPv3 applications, a component rather than a separate named protocol.
+- RFC 2274 (×1): not an answer: Specifies the User-based Security Model for SNMPv3, a component rather than a named protocol.
+- RFC 2275 (×1): not an answer: Specifies the View-based Access Control Model for SNMP, a component rather than a named protocol.
+- RFC 2276 (×1): not an answer: Covers architectural principles for URN namespaces, not a communication protocol.
+- RFC 2277 (×1): not an answer: An IETF policy on character sets and languages, not a protocol.
+- RFC 2278 (×1): not an answer: Describes IANA charset registration procedures, not a protocol.
+- RFC 2279 (×1): not an answer: Defines UTF-8, a character encoding rather than a communication protocol.
+- RFC 228 (×1): **to the Inbox** (judge unsure) as RFC 228 (heisenbug): Early historic RFC whose specific subject I cannot confirm.
+- RFC 2280 (×1): not an answer: Defines the Routing Policy Specification Language, a language rather than a protocol.
+- RFC 2281 (×1): the model's name 'HSRP' is already in the bank: RFC 2281 documents Cisco's Hot Standby Router Protocol (HSRP).
+- RFC 2282 (×1): **to the Inbox** (judge unsure) as RFC 2282 (heisenbug): I cannot reliably recall this RFC's subject to judge it.
+- RFC 2283 (×1): **to the Inbox** (judge unsure) as RFC 2283 (race): Defines Multiprotocol Extensions for BGP-4, an extension rather than a standalone named protocol.
+- RFC 2284 (×1): the model's name 'EAP' is already in the bank: RFC 2284 specifies PPP Extensible Authentication Protocol (EAP).
+- RFC 2285 (×1): not an answer: Covers benchmarking terminology for LAN switching devices, not a protocol.
+- RFC 2286 (×1): not an answer: Provides test cases for HMAC authentication, not a communication protocol.
+- RFC 2287 (×1): **to the Inbox** (judge unsure) as RFC 2287 (heisenbug): I cannot reliably recall this RFC's subject to judge it.
+- RFC 2288 (×1): not an answer: Covers using bibliographic identifiers as URNs, not a protocol.
+- RFC 2289 (×1): not an answer: A bare RFC document number, not a protocol name; RFC 2289 documents the S/KEY one-time password system, but the guess does not name it.
+- RFC 229 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2290 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2291 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2292 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2293 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2294 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2295 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2296 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2297 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2298 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2299 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 23 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 230 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2300 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2301 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2302 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2303 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2304 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2305 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2306 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2307 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2308 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2309 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 231 (×1): not an answer: A bare RFC document number with no protocol named.
+- RFC 2310 (×1): not an answer: RFC 2310 is a document, not a named protocol; it defines the Safe Response Header Field.
+- RFC 2311 (×1): **to the Inbox** as S/MIME (race): RFC 2311 specifies S/MIME version 2 message format, a named email security protocol.
+- RFC 2312 (×1): the model's name 'S/MIME' is **in the Inbox only: still rejected in play**: RFC 2312 specifies S/MIME version 2 certificate handling, part of the named S/MIME protocol.
+- RFC 2313 (×1): not an answer: RFC 2313 is PKCS #1, an RSA cryptography standard rather than a communication protocol.
+- RFC 2314 (×1): not an answer: RFC 2314 is PKCS #10, a certification request syntax rather than a communication protocol.
+- RFC 2315 (×1): not an answer: RFC 2315 is PKCS #7, a cryptographic message syntax rather than a communication protocol.
+- RFC 2316 (×1): not an answer: RFC 2316 is an IAB report on security, not a named protocol.
+- RFC 2317 (×1): not an answer: RFC 2317 covers classless in-addr.arpa delegation, a DNS practice rather than a named protocol.
+- RFC 2318 (×1): **to the Inbox** (judge unsure) as RFC 2318 (heisenbug): I cannot reliably recall what RFC 2318 specifies.
+- RFC 2319 (×1): **to the Inbox** (judge unsure) as RFC 2319 (heisenbug): I cannot reliably recall what RFC 2319 specifies.
+- RFC 232 (×1): **to the Inbox** (judge unsure) as RFC 232 (heisenbug): I cannot identify RFC 232 or confirm it specifies a named protocol.
+- RFC 2320 (×1): **to the Inbox** (judge unsure) as RFC 2320 (heisenbug): I cannot reliably recall what RFC 2320 specifies.
+- RFC 2321 (×1): **to the Inbox** (judge unsure) as RFC 2321 (heisenbug): I cannot reliably recall what RFC 2321 specifies.
+- RFC 2322 (×1): **to the Inbox** (judge unsure) as RFC 2322 (heisenbug): I cannot reliably recall what RFC 2322 specifies.
+- RFC 2323 (×1): not an answer: RFC 2323 is an IETF identification and security guidelines document, not a named protocol.
+- RFC 2324 (×1): **to the Inbox** (judge unsure) as HTCPCP (heisenbug): RFC 2324 is an April Fools RFC specifying HTCPCP, so the reviewer should decide whether the joke spec qualifies.
+- RFC 2325 (×1): **to the Inbox** (judge unsure) as RFC 2325 (heisenbug): I cannot reliably recall what RFC 2325 specifies.
+- RFC 2326 (×1): the model's name 'RTSP' is already in the bank: RFC 2326 specifies the Real Time Streaming Protocol (RTSP).
+- RFC 2327 (×1): the model's name 'SDP' is already in the bank: RFC 2327 specifies the Session Description Protocol (SDP).
+- RFC 2328 (×1): the model's name 'OSPF' is already in the bank: RFC 2328 specifies OSPF Version 2, a named routing protocol.
+- RFC 2329 (×1): not an answer: RFC 2329 is the OSPF standardization report, not a named protocol specification.
+- RFC 233 (×1): **to the Inbox** (judge unsure) as RFC 233 (heisenbug): I cannot identify RFC 233 or confirm it specifies a named protocol.
+- RFC 2330 (×1): not an answer: RFC 2330 is the IP performance metrics framework, not a named protocol.
+- RFC 2331 (×1): not an answer: RFC 2331 concerns ATM signalling support for IP, not a single named protocol.
+- RFC 2332 (×1): the model's name 'NHRP' is already in the bank: RFC 2332 specifies the NBMA Next Hop Resolution Protocol (NHRP).
+- RFC 2333 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2334 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2335 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2336 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2337 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2338 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2339 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 234 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2340 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2341 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2342 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2343 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2344 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2345 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2346 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2347 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2348 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2349 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 235 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2350 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2351 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2352 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2353 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2354 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2355 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2356 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2357 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2358 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2359 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 236 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2360 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2361 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2362 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2363 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2364 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2365 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2366 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2367 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2368 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2369 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 237 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2370 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2371 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2372 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2373 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2374 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2375 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2376 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2377 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2378 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 2379 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 238 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2380 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2381 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2382 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2383 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2384 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2385 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2386 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2387 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2388 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2389 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 239 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2390 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2391 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2392 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2393 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2394 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2395 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2396 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2397 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2398 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2399 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 24 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 240 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2400 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2401 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2402 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2403 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2404 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2405 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2406 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2407 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2408 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2409 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 241 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2410 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2411 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2412 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2413 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2414 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2415 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2416 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2417 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2418 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2419 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 242 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2420 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2421 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2422 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 2423 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2424 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2425 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2426 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2427 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2428 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2429 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 243 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2430 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2431 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2432 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2433 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2434 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2435 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2436 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2437 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2438 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2439 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2440 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2441 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2442 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2443 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2444 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2445 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2446 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2447 (×1): **to the Inbox** as iMIP (heisenbug): RFC 2447 specifies iMIP, the iCalendar Message-Based Interoperability Protocol.
+- RFC 2448 (×1): **to the Inbox** (judge unsure) as RFC 2448 (heisenbug): I do not reliably recognise what RFC 2448 specifies.
+- RFC 2449 (×1): not an answer: RFC 2449 defines the POP3 extension mechanism (CAPA), not a standalone named protocol.
+- RFC 245 (×1): **to the Inbox** (judge unsure) as RFC 245 (heisenbug): I do not recognise RFC 245 or what it specifies.
+- RFC 2450 (×1): not an answer: RFC 2450 covers TLA and NID assignments, which is not a communication protocol.
+- RFC 2451 (×1): not an answer: RFC 2451 specifies ESP CBC-mode cipher algorithms, not a protocol.
+- RFC 2452 (×1): not an answer: RFC 2452 is a MIB definition for TCP over IPv6, not a protocol.
+- RFC 2453 (×1): the model's name 'RIP' is already in the bank: RFC 2453 specifies RIP version 2, the Routing Information Protocol.
+- RFC 2454 (×1): not an answer: RFC 2454 is a MIB definition for UDP over IPv6, not a protocol.
+- RFC 2455 (×1): not an answer: RFC 2455 is a MIB definition for APPN objects, not a protocol.
+- RFC 2456 (×1): **to the Inbox** (judge unsure) as RFC 2456 (heisenbug): I do not reliably recognise what RFC 2456 specifies.
+- RFC 2457 (×1): **to the Inbox** (judge unsure) as RFC 2457 (heisenbug): I do not reliably recognise what RFC 2457 specifies.
+- RFC 2458 (×1): **to the Inbox** (judge unsure) as RFC 2458 (heisenbug): I do not reliably recognise what RFC 2458 specifies.
+- RFC 2459 (×1): not an answer: RFC 2459 is the X.509 certificate and CRL profile, not a communication protocol.
+- RFC 246 (×1): **to the Inbox** (judge unsure) as RFC 246 (heisenbug): I do not recognise RFC 246 or what it specifies.
+- RFC 2460 (×1): the model's name 'IPv6' is already in the bank: RFC 2460 is the IPv6 specification, the Internet Protocol version 6.
+- RFC 2461 (×1): the model's name 'NDP' is already in the bank: RFC 2461 specifies IPv6 Neighbor Discovery Protocol.
+- RFC 2462 (×1): **to the Inbox** as SLAAC (race): RFC 2462 specifies IPv6 Stateless Address Autoconfiguration, a named mechanism.
+- RFC 2463 (×1): the model's name 'ICMPv6' is already in the bank: RFC 2463 specifies ICMPv6, the Internet Control Message Protocol for IPv6.
+- RFC 2464 (×1): not an answer: RFC 2464 covers IPv6 packet transmission over Ethernet, an encapsulation rather than a named protocol.
+- RFC 2465 (×1): not an answer: RFC 2465 is a MIB definition for IPv6, not a protocol.
+- RFC 2466 (×1): not an answer: RFC 2466 is a MIB definition for ICMPv6, not a protocol.
+- RFC 2467 (×1): not an answer: RFC 2467 covers IPv6 transmission over FDDI, an encapsulation rather than a named protocol.
+- RFC 2468 (×1): not an answer: RFC 2468 is the informational essay "I Remember IANA", not a protocol.
+- RFC 2469 (×1): **to the Inbox** (judge unsure) as RFC 2469 (heisenbug): I do not reliably recognise what RFC 2469 specifies.
+- RFC 247 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2470 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2471 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2472 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2473 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2474 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2475 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2476 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2477 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2478 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2479 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2480 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2481 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2482 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2483 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2484 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2485 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2486 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2487 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2488 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2489 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 249 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2490 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2491 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2492 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 2493 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2494 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2495 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2496 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2497 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2498 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2499 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 25 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 250 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2500 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2501 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2502 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2503 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2504 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2505 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2506 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2507 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2508 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2509 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 251 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2510 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2511 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2512 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2513 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2514 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 2515 (×1): not an answer: RFC 2515 defines ATM management MIB objects, not a communication protocol.
+- RFC 2516 (×1): the model's name 'PPPoE' is already in the bank: RFC 2516 specifies PPPoE, the Point-to-Point Protocol over Ethernet.
+- RFC 2517 (×1): **to the Inbox** (judge unsure) as RFC 2517 (heisenbug): I do not recognise which protocol, if any, RFC 2517 specifies.
+- RFC 2518 (×1): the model's name 'WebDAV' is already in the bank: RFC 2518 specifies WebDAV, the HTTP extensions for distributed authoring.
+- RFC 2519 (×1): not an answer: RFC 2519 is a framework for inter-domain route aggregation, not a named protocol.
+- RFC 252 (×1): **to the Inbox** (judge unsure) as RFC 252 (heisenbug): I do not recognise RFC 252 or what it specifies.
+- RFC 2520 (×1): **to the Inbox** (judge unsure) as RFC 2520 (heisenbug): I do not recognise which protocol, if any, RFC 2520 specifies.
+- RFC 2521 (×1): not an answer: RFC 2521 covers ICMP security failure messages, not a named protocol.
+- RFC 2522 (×1): the model's name 'Photuris' is already in the bank: RFC 2522 specifies Photuris, a session-key management protocol.
+- RFC 2523 (×1): not an answer: RFC 2523 extends Photuris with schemes and parameters rather than naming a new protocol.
+- RFC 2524 (×1): **to the Inbox** (judge unsure) as RFC 2524 (heisenbug): I do not recognise which protocol, if any, RFC 2524 specifies.
+- RFC 2525 (×1): not an answer: RFC 2525 catalogues known TCP implementation problems, not a protocol.
+- RFC 2526 (×1): not an answer: RFC 2526 reserves IPv6 subnet anycast addresses, not a protocol.
+- RFC 2527 (×1): not an answer: RFC 2527 is a certificate policy framework for X.509 PKI, not a communication protocol.
+- RFC 2528 (×1): not an answer: RFC 2528 covers X.509 PKI key-exchange representation, not a named protocol.
+- RFC 2529 (×1): **to the Inbox** as 6over4 (heisenbug): RFC 2529 specifies 6over4, a mechanism for carrying IPv6 over IPv4 domains.
+- RFC 253 (×1): **to the Inbox** (judge unsure) as RFC 253 (heisenbug): I do not recognise RFC 253 or what it specifies.
+- RFC 2530 (×1): not an answer: RFC 2530 concerns indicating media features in DSN and MDN, not a named protocol.
+- RFC 2531 (×1): not an answer: RFC 2531 defines a content feature schema for Internet fax, not a named protocol.
+- RFC 2532 (×1): not an answer: RFC 2532 describes extended facsimile using Internet mail, not a named protocol.
+- RFC 2533 (×1): not an answer: RFC 2533 is a syntax for describing media feature sets, not a protocol.
+- RFC 2534 (×1): not an answer: RFC 2534 defines media features for display, print, and fax, not a protocol.
+- RFC 2535 (×1): the model's name 'DNSSEC' is **in the Inbox only: still rejected in play**: RFC 2535 specifies DNSSEC, the DNS Security Extensions.
+- RFC 2536 (×1): not an answer: RFC 2536 covers DSA keys and signatures in DNS, not a communication protocol.
+- RFC 2537 (×1): not an answer: RFC 2537 covers RSA/MD5 keys and signatures in DNS, not a communication protocol.
+- RFC 2538 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers storing certificates in DNS.
+- RFC 2539 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers storing Diffie-Hellman keys in DNS.
+- RFC 254 (×1): **to the Inbox** (judge unsure) as RFC 254 (heisenbug): A bare RFC number with no recognised protocol name; I cannot tell what it specifies.
+- RFC 2540 (×1): **to the Inbox** (judge unsure) as RFC 2540 (heisenbug): A bare RFC number I cannot confidently map to a named protocol.
+- RFC 2541 (×1): **to the Inbox** (judge unsure) as RFC 2541 (heisenbug): A bare RFC number I cannot confidently map to a named protocol.
+- RFC 2542 (×1): **to the Inbox** (judge unsure) as RFC 2542 (heisenbug): A bare RFC number I cannot confidently map to a named protocol.
+- RFC 2543 (×1): not an answer: An RFC number names a document; the protocol it introduced (SIP) is not named in the guess.
+- RFC 2544 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers network benchmarking methodology.
+- RFC 2545 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers BGP-4 multiprotocol use for IPv6.
+- RFC 2546 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers 6bone routing practice.
+- RFC 2547 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers BGP/MPLS VPNs.
+- RFC 2548 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers vendor-specific RADIUS attributes.
+- RFC 2549 (×1): not an answer: An RFC number names a document, not a protocol, and this one is a humorous memo.
+- RFC 255 (×1): **to the Inbox** (judge unsure) as RFC 255 (heisenbug): A bare RFC number with no recognised protocol name; I cannot tell what it specifies.
+- RFC 2550 (×1): not an answer: An RFC number names a document, not a protocol, and this one is a humorous memo on Y10K.
+- RFC 2551 (×1): not an answer: An RFC number names a document, not a protocol, and this one is a directory roadmap.
+- RFC 2552 (×1): **to the Inbox** (judge unsure) as RFC 2552 (heisenbug): A bare RFC number I cannot confidently map to a named protocol.
+- RFC 2553 (×1): not an answer: An RFC number names a document, not a protocol, and this one is a programming API specification.
+- RFC 2554 (×1): not an answer: An RFC number names a document, not a protocol, though it specifies the SMTP AUTH extension.
+- RFC 2555 (×1): not an answer: An RFC number names a document, not a protocol, and this one is an anniversary memo about RFCs.
+- RFC 2556 (×1): **to the Inbox** (judge unsure) as RFC 2556 (heisenbug): A bare RFC number I cannot confidently map to a named protocol.
+- RFC 2557 (×1): not an answer: An RFC number names a document, not a protocol, and this one covers MIME encapsulation of aggregate documents.
+- RFC 2558 (×1): not an answer: An RFC number names a document, not a protocol, and this one defines managed objects for SONET/SDH.
+- RFC 2559 (×1): not an answer: An RFC number names a document, not a protocol, though it covers LDAP PKI operational protocols.
+- RFC 256 (×1): **to the Inbox** (judge unsure) as RFC 256 (heisenbug): A bare RFC number with no recognised protocol name; I cannot tell what it specifies.
+- RFC 2560 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2561 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2562 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2563 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2564 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2565 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2566 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2567 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2568 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2569 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2570 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2571 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2572 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2573 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2574 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2575 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2576 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2577 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2578 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2579 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2580 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2581 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2582 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2583 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2584 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a network protocol.
+- RFC 2585 (×1): not an answer: This is an RFC document number, not a named protocol; the RFC covers X.509 PKI operational protocols for FTP and HTTP.
+- RFC 2586 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2587 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2588 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2589 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2590 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2591 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2592 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2593 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2594 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2595 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2596 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2597 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2598 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2599 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2600 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2601 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2602 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2603 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2604 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2605 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2606 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2607 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2608 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document that specifies SLPv2 but does not itself name the protocol.
+- RFC 2609 (×1): not an answer: This is an RFC document number, not a named protocol; it refers to a document rather than naming a protocol.
+- RFC 2610 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2611 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2612 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2613 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2614 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2615 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2616 (×1): not an answer: An RFC number names a document, not a protocol; it specifies HTTP/1.1, but the guess itself is not a protocol name.
+- RFC 2617 (×1): not an answer: An RFC number names a document, not a protocol; it specifies HTTP authentication schemes.
+- RFC 2618 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2619 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2620 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2621 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2622 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2623 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2624 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2625 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2626 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2627 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2628 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2629 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 263 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 2630 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2631 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2632 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2633 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 2634 (×1): **to the Inbox** (judge unsure) as RFC 2634 (heisenbug): RFC 2634 appears to concern S/MIME security services, an extension rather than a named communication protocol, but I can't confirm it.
+- RFC 2635 (×1): not an answer: RFC 2635 is the humorous 'DON'T SPEW' guidelines on unsolicited bulk email, not a protocol.
+- RFC 2636 (×1): **to the Inbox** (judge unsure) as RFC 2636 (heisenbug): I don't recognise RFC 2636 well enough to identify a protocol it specifies.
+- RFC 2637 (×1): the model's name 'PPTP' is already in the bank: RFC 2637 specifies the Point-to-Point Tunneling Protocol (PPTP).
+- RFC 2638 (×1): not an answer: RFC 2638 describes the Two-bit Differentiated Services architecture, which is not a protocol.
+- RFC 2639 (×1): **to the Inbox** (judge unsure) as RFC 2639 (heisenbug): I don't recognise RFC 2639 well enough to identify a protocol it specifies.
+- RFC 264 (×1): **to the Inbox** as MTP (Mail Transfer Protocol) (heisenbug): RFC 264 is an early historic document specifying the Mail Transfer Protocol.
+- RFC 2640 (×1): the model's name 'FTP' is already in the bank: RFC 2640 specifies internationalisation of the File Transfer Protocol (FTP).
+- RFC 2641 (×1): **to the Inbox** (judge unsure) as RFC 2641 (heisenbug): I don't recognise RFC 2641 well enough to identify a protocol it specifies.
+- RFC 2642 (×1): **to the Inbox** (judge unsure) as RFC 2642 (heisenbug): I don't recognise RFC 2642 well enough to identify a protocol it specifies.
+- RFC 2643 (×1): **to the Inbox** (judge unsure) as RFC 2643 (heisenbug): I don't recognise RFC 2643 well enough to identify a protocol it specifies.
+- RFC 2644 (×1): not an answer: RFC 2644 covers changing the default for directed broadcasts in routers, which is not a protocol.
+- RFC 2645 (×1): **to the Inbox** as ODMR (On-Demand Mail Relay) (heisenbug): RFC 2645 specifies ODMR, an SMTP extension for on-demand mail relay.
+- RFC 2646 (×1): not an answer: RFC 2646 defines the text/plain format parameter for MIME, not a protocol.
+- RFC 2647 (×1): not an answer: RFC 2647 is benchmarking terminology for firewall performance, not a protocol.
+- RFC 2648 (×1): not an answer: RFC 2648 defines a URN namespace for IETF documents, not a protocol.
+- RFC 2649 (×1): not an answer: RFC 2649 defines an LDAP control and schema for operation signatures, which is an extension rather than a protocol.
+- RFC 265 (×1): **to the Inbox** (judge unsure) as RFC 265 (heisenbug): I don't recognise RFC 265 well enough to identify a protocol it specifies.
+- RFC 2650 (×1): **to the Inbox** (judge unsure) as RFC 2650 (heisenbug): I don't recognise RFC 2650 well enough to identify a protocol it specifies.
+- RFC 2651 (×1): **to the Inbox** (judge unsure) as RFC 2651 (heisenbug): I don't recognise RFC 2651 well enough to identify a protocol it specifies.
+- RFC 2652 (×1): not an answer: RFC 2652 defines MIME object formats for the Common Indexing Protocol, not the protocol itself.
+- RFC 2653 (×1): **to the Inbox** as CIP (Common Indexing Protocol) (heisenbug): RFC 2653 specifies transport protocols for the Common Indexing Protocol (CIP).
+- RFC 2654 (×1): not an answer: RFC 2654 defines a tagged index object, which is a data format rather than a protocol.
+- RFC 2655 (×1): not an answer: RFC 2655 defines an index object format for SOIF objects, which is a data format rather than a protocol.
+- RFC 2656 (×1): **to the Inbox** (judge unsure) as RFC 2656 (heisenbug): I don't recognise RFC 2656 well enough to identify a protocol it specifies.
+- RFC 2657 (×1): **to the Inbox** (judge unsure) as RFC 2657 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 2658 (×1): **to the Inbox** (judge unsure) as RFC 2658 (heisenbug): I believe it is an RFC payload format for a voice codec, not a protocol, but I am not certain.
+- RFC 2659 (×1): not an answer: It specifies security extensions for HTML, which is a document format rather than a communication protocol.
+- RFC 266 (×1): **to the Inbox** (judge unsure) as RFC 266 (heisenbug): I do not recognise this early RFC number or what it specifies.
+- RFC 2660 (×1): **to the Inbox** as S-HTTP (race): RFC 2660 specifies the Secure HyperText Transfer Protocol (S-HTTP).
+- RFC 2661 (×1): the model's name 'L2TP' is already in the bank: RFC 2661 specifies the Layer Two Tunneling Protocol (L2TP).
+- RFC 2662 (×1): **to the Inbox** (judge unsure) as RFC 2662 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 2663 (×1): not an answer: RFC 2663 is IP Network Address Translator terminology and considerations, not a protocol.
+- RFC 2664 (×1): **to the Inbox** (judge unsure) as RFC 2664 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 2665 (×1): not an answer: RFC 2665 defines SNMP MIB objects for Ethernet-like interfaces, not a protocol.
+- RFC 2666 (×1): not an answer: RFC 2666 defines SNMP MIB objects for IEEE 802.3 attachments, not a protocol.
+- RFC 2667 (×1): not an answer: RFC 2667 defines the IP Tunnel MIB, which is a management information base, not a protocol.
+- RFC 2668 (×1): not an answer: Defines MIB objects for IEEE 802.3 MAUs, a management-data document, not a named protocol.
+- RFC 2669 (×1): not an answer: Defines a DOCSIS cable device MIB, a management-data document, not a named protocol.
+- RFC 267 (×1): **to the Inbox** (judge unsure) as RFC 267 (heisenbug): Early RFC number I cannot confidently match to a named protocol.
+- RFC 2670 (×1): not an answer: Defines a DOCSIS radio frequency interface MIB, not a named protocol.
+- RFC 2671 (×1): **to the Inbox** as EDNS0 (race): Extension Mechanisms for DNS (EDNS0), a named extension to the DNS protocol specified in RFC 2671.
+- RFC 2672 (×1): not an answer: Specifies the DNAME record for non-terminal DNS name redirection, a record type rather than a protocol.
+- RFC 2673 (×1): not an answer: Specifies binary labels for DNS, a naming format rather than a protocol.
+- RFC 2674 (×1): not an answer: Defines MIB objects for bridges with VLAN and multicast filtering, not a named protocol.
+- RFC 2675 (×1): not an answer: Specifies IPv6 jumbograms, an option to IPv6 rather than a named protocol.
+- RFC 2676 (×1): not an answer: Covers QoS routing mechanisms and OSPF extensions, not a named protocol.
+- RFC 2677 (×1): **to the Inbox** (judge unsure) as RFC 2677 (heisenbug): I cannot confidently recall the named protocol this RFC specifies.
+- RFC 2678 (×1): not an answer: Defines IPPM connectivity metrics, not a named protocol.
+- RFC 2679 (×1): not an answer: Defines the one-way delay metric for IPPM, not a named protocol.
+- RFC 268 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2680 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2681 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2682 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2683 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2684 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2685 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2686 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2687 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2688 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2689 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 269 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2690 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2691 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2692 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2693 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2694 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2695 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2696 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2697 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2698 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2699 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 27 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 270 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2700 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 2701 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2702 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2703 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2704 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2705 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2706 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2707 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2708 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2709 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 271 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2710 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2711 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2712 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2713 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2714 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2715 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2716 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2717 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2718 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2719 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2720 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2721 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2722 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2723 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2724 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2725 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2726 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2727 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2728 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2729 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 273 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2730 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2731 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2732 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2733 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2734 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2735 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2736 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2737 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2738 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2739 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 274 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2740 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2741 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2742 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2743 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2744 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2745 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2746 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2747 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2748 (×1): **to the Inbox** as COPS (Common Open Policy Service) (heisenbug): RFC 2748 specifies COPS, a client-server policy protocol.
+- RFC 2749 (×1): **to the Inbox** (judge unsure) as RFC 2749 (heisenbug): I believe it is a COPS usage spec for RSVP, but I am not certain it names a distinct protocol.
+- RFC 2750 (×1): not an answer: RSVP policy-control extensions describe an extension to RSVP rather than a named protocol.
+- RFC 2751 (×1): **to the Inbox** (judge unsure) as RFC 2751 (heisenbug): I do not reliably recall this RFC's subject.
+- RFC 2752 (×1): not an answer: Identity Representation for RSVP is a policy-data format, not a named protocol.
+- RFC 2753 (×1): not an answer: A Framework for Policy-based Admission Control is an architectural framework, not a protocol.
+- RFC 2754 (×1): **to the Inbox** (judge unsure) as RFC 2754 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 2755 (×1): **to the Inbox** (judge unsure) as RFC 2755 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 2756 (×1): **to the Inbox** (judge unsure) as RFC 2756 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 2757 (×1): not an answer: Long Thin Networks is a design-considerations document, not a protocol.
+- RFC 2758 (×1): **to the Inbox** (judge unsure) as RFC 2758 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 2759 (×1): **to the Inbox** (judge unsure) as RFC 2759 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 276 (×1): **to the Inbox** (judge unsure) as RFC 276 (heisenbug): A bare early RFC number that I cannot confidently identify.
+- RFC 2760 (×1): not an answer: Ongoing TCP Research Problems is a research-status document, not a protocol.
+- RFC 2761 (×1): **to the Inbox** (judge unsure) as RFC 2761 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 2762 (×1): **to the Inbox** (judge unsure) as RFC 2762 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 2763 (×1): **to the Inbox** (judge unsure) as RFC 2763 (heisenbug): I do not reliably recognise this RFC's subject.
+- RFC 2764 (×1): not an answer: A Framework for IP-Based Virtual Private Networks is an architecture, not a protocol.
+- RFC 2765 (×1): **to the Inbox** as SIIT (Stateless IP/ICMP Translation) (heisenbug): RFC 2765 specifies SIIT, a named IPv4/IPv6 translation algorithm.
+- RFC 2766 (×1): **to the Inbox** as NAT-PT (Network Address Translation-Protocol Translation) (race): RFC 2766 specifies NAT-PT, a named IPv6 transition mechanism.
+- RFC 2767 (×1): **to the Inbox** as BIS (Dual Stack Hosts using Bump-in-the-Stack) (heisenbug): RFC 2767 defines the named Bump-in-the-Stack translation mechanism.
+- RFC 2768 (×1): not an answer: Network Policy and Services is an informational framework, not a protocol.
+- RFC 2769 (×1): **to the Inbox** as Routing Policy System Replication (heisenbug): RFC 2769 defines a named replication protocol for routing policy data.
+- RFC 2770 (×1): not an answer: GLOP addressing is an address-allocation scheme, not a protocol.
+- RFC 2771 (×1): not an answer: An Abstract API for Multicast Applications describes an API, not a protocol.
+- RFC 2772 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2773 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2774 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2775 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2776 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2777 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2778 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2779 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 278 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2780 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2781 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2782 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2783 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2784 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2785 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2786 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2787 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2788 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2789 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2790 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2791 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2792 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2793 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2794 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2795 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2796 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2797 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2798 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2799 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 28 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 280 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2800 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2801 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2802 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2803 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2804 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2805 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2806 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2807 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2808 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2809 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 281 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2810 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2811 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2812 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2813 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2814 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2815 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2816 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2817 (×1): not an answer: A bare RFC number cites a document rather than naming a protocol.
+- RFC 2818 (×1): the model's name 'HTTPS' is already in the bank: RFC 2818 defines HTTP over TLS, the standard basis of HTTPS.
+- RFC 2819 (×1): **to the Inbox** as RMON (race): RFC 2819 specifies RMON, the Remote Network Monitoring MIB, a named SNMP-based protocol.
+- RFC 282 (×1): **to the Inbox** (judge unsure) as RFC 282 (heisenbug): I cannot identify a named protocol for RFC 282.
+- RFC 2820 (×1): **to the Inbox** (judge unsure) as RFC 2820 (heisenbug): I am not certain what RFC 2820 specifies.
+- RFC 2821 (×1): the model's name 'SMTP' is already in the bank: RFC 2821 defines the Simple Mail Transfer Protocol (SMTP).
+- RFC 2822 (×1): not an answer: RFC 2822 defines the Internet Message Format, a message format rather than a communication protocol.
+- RFC 2823 (×1): **to the Inbox** (judge unsure) as RFC 2823 (heisenbug): I cannot confidently identify the protocol RFC 2823 specifies.
+- RFC 2824 (×1): **to the Inbox** (judge unsure) as RFC 2824 (heisenbug): I cannot confidently identify the protocol RFC 2824 specifies.
+- RFC 2825 (×1): not an answer: RFC 2825 is an informational document about internationalisation, not a protocol.
+- RFC 2826 (×1): not an answer: RFC 2826 is an IAB technical comment on the DNS root, not a protocol.
+- RFC 2827 (×1): not an answer: RFC 2827 is a best-current-practice on ingress filtering, not a protocol.
+- RFC 2828 (×1): not an answer: RFC 2828 is the Internet Security Glossary, not a protocol.
+- RFC 2829 (×1): not an answer: RFC 2829 specifies authentication methods for LDAP rather than a distinct protocol.
+- RFC 283 (×1): **to the Inbox** (judge unsure) as RFC 283 (heisenbug): I cannot identify a named protocol for RFC 283.
+- RFC 2830 (×1): **to the Inbox** as LDAP StartTLS (race): RFC 2830 specifies the StartTLS extension for LDAP v3.
+- RFC 2831 (×1): **to the Inbox** as DIGEST-MD5 (race): RFC 2831 defines the DIGEST-MD5 SASL authentication mechanism.
+- RFC 2832 (×1): **to the Inbox** (judge unsure) as RFC 2832 (heisenbug): I cannot confidently identify the protocol RFC 2832 specifies.
+- RFC 2833 (×1): not an answer: RFC 2833 is an RTP payload format for DTMF tones, not a standalone protocol.
+- RFC 2834 (×1): **to the Inbox** (judge unsure) as RFC 2834 (heisenbug): I cannot confidently identify the protocol RFC 2834 specifies.
+- RFC 2835 (×1): **to the Inbox** (judge unsure) as RFC 2835 (heisenbug): I cannot confidently identify the protocol RFC 2835 specifies.
+- RFC 2836 (×1): **to the Inbox** (judge unsure) as RFC 2836 (heisenbug): I cannot confidently identify the protocol RFC 2836 specifies.
+- RFC 2837 (×1): **to the Inbox** (judge unsure) as RFC 2837 (heisenbug): I cannot confidently identify the protocol RFC 2837 specifies.
+- RFC 2838 (×1): **to the Inbox** (judge unsure) as RFC 2838 (heisenbug): I cannot confidently identify the protocol RFC 2838 specifies.
+- RFC 2839 (×1): **to the Inbox** (judge unsure) as RFC 2839 (heisenbug): I cannot confidently identify the protocol RFC 2839 specifies.
+- RFC 2840 (×1): **to the Inbox** as TELNET KERMIT Option (heisenbug): RFC 2840 defines the TELNET KERMIT option, a named Telnet protocol extension.
+- RFC 2841 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2842 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2843 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2844 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2845 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2846 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2847 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2848 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2849 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 285 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2850 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2851 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2852 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2853 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2854 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2855 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2856 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2857 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2858 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2859 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 286 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2860 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2861 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2862 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2863 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 2864 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2865 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2866 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2867 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2868 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2869 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 287 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2870 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2871 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2872 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2873 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2874 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2875 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2876 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2877 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2878 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2879 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 288 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2880 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2881 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2882 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2883 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2884 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2885 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2886 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2887 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2888 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2889 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 289 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2890 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2891 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2892 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2893 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2894 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2895 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2896 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2897 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2898 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2899 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 29 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 290 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2900 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2901 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2902 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2903 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2904 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2905 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2906 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2907 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2908 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 2909 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 291 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2910 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2911 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2912 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2913 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2914 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2915 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2916 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2917 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2918 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2919 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 292 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2920 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2921 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2922 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2923 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2924 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2925 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2926 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2927 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2928 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2929 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 293 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2930 (×1): not an answer: An RFC number cites a document; it is not a named protocol.
+- RFC 2931 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2932 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2933 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2934 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2935 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2936 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2937 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2938 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2939 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 294 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2940 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2941 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2942 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2943 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2944 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2945 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2946 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2947 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2948 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2949 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 295 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2950 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2951 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2952 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2953 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 2954 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2955 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2956 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2957 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2958 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2959 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 296 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2960 (×1): not an answer: A bare RFC number names a document; the protocol it specifies (SCTP) is not named.
+- RFC 2961 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2962 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2963 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2964 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2965 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2966 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2967 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2968 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2969 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 297 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2970 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2971 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2972 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2973 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2974 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2975 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2976 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 2977 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2978 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2979 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 298 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2980 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2981 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2982 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2983 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2984 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2985 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2986 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2987 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2988 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2989 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 299 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2990 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2991 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2992 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2993 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2994 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2995 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2996 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2997 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2998 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 2999 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 30 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 300 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3000 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3000 , (×1): not an answer: A bare RFC number with stray punctuation names no protocol.
+- RFC 3001 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3002 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3003 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3004 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3005 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3006 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3007 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3008 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3009 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 301 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3010 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3011 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3012 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3013 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3014 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3015 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3016 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3017 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3018 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3019 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 302 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3020 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3021 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3022 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3023 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3024 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3025 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3026 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3027 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3028 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3029 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 303 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3030 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3031 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3032 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3033 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3034 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3035 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3036 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3037 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3038 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3039 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 304 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3040 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3041 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 3042 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3043 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3044 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3045 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3046 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3047 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3048 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3049 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 305 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3050 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3051 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3052 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3053 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3054 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3055 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3056 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3057 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3058 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3059 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 306 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3060 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3061 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3062 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3063 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3064 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3065 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3066 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3067 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3068 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3069 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 307 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3070 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3071 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3072 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3073 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3074 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3075 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3076 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3077 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3078 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3079 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 308 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3080 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3081 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3082 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3083 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3084 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3085 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3086 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3087 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3088 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3089 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 309 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3090 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3091 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3092 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3093 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3094 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3095 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3096 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3097 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3098 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3099 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 31 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 310 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3101 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3102 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3103 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3104 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3105 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3106 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3107 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3108 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3109 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 311 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3110 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3111 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3112 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3113 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3114 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3115 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3116 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3117 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3118 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3119 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 312 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3120 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3121 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3122 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3123 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3124 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3125 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3126 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3127 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3128 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3129 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 313 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3130 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3131 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3132 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3133 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3134 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3135 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3136 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3137 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3138 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3139 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 314 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3140 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3141 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3142 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3143 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3144 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3145 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3146 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3147 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3148 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3149 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 315 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3150 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3151 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3152 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3153 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3154 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3155 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 3156 (×1): not an answer: Specifies OpenPGP/MIME message formatting, a security format rather than a named communication protocol.
+- RFC 3157 (×1): **to the Inbox** (judge unsure) as RFC 3157 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3158 (×1): **to the Inbox** (judge unsure) as RFC 3158 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3159 (×1): **to the Inbox** (judge unsure) as RFC 3159 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 316 (×1): **to the Inbox** (judge unsure) as RFC 316 (heisenbug): Early RFC not recognised; needs a reviewer to check its content.
+- RFC 3160 (×1): **to the Inbox** (judge unsure) as RFC 3160 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3161 (×1): **to the Inbox** as Time-Stamp Protocol (race): RFC 3161 specifies the Internet X.509 PKI Time-Stamp Protocol (TSP).
+- RFC 3162 (×1): not an answer: Specifies RADIUS extensions for IPv6, a document about an existing protocol rather than a protocol name.
+- RFC 3163 (×1): **to the Inbox** (judge unsure) as RFC 3163 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3164 (×1): the model's name 'Syslog' is already in the bank: RFC 3164 documents the BSD syslog Protocol.
+- RFC 3165 (×1): **to the Inbox** (judge unsure) as RFC 3165 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3166 (×1): **to the Inbox** (judge unsure) as RFC 3166 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3167 (×1): **to the Inbox** (judge unsure) as RFC 3167 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3168 (×1): not an answer: Defines Explicit Congestion Notification, a mechanism using IP header bits rather than a standalone protocol.
+- RFC 3169 (×1): **to the Inbox** (judge unsure) as RFC 3169 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 317 (×1): **to the Inbox** (judge unsure) as RFC 317 (heisenbug): Early RFC not recognised; needs a reviewer to check its content.
+- RFC 3170 (×1): not an answer: Covers IP multicast applications and their challenges, not a named protocol.
+- RFC 3171 (×1): not an answer: Covers IANA guidelines for IPv4 multicast address assignments, not a named protocol.
+- RFC 3172 (×1): not an answer: Covers management guidelines for address allocation services, not a named protocol.
+- RFC 3173 (×1): **to the Inbox** as IPComp (heisenbug): RFC 3173 specifies the IP Payload Compression Protocol (IPComp).
+- RFC 3174 (×1): not an answer: Specifies the SHA-1 hash algorithm, not a communication protocol.
+- RFC 3175 (×1): not an answer: Covers aggregation of RSVP reservations, a technique rather than a named protocol.
+- RFC 3176 (×1): **to the Inbox** as sFlow (heisenbug): RFC 3176 documents sFlow, a traffic-sampling and monitoring protocol.
+- RFC 3177 (×1): not an answer: IAB/IESG recommendations on IPv6 address allocation, not a named protocol.
+- RFC 3178 (×1): **to the Inbox** (judge unsure) as RFC 3178 (heisenbug): Not recognised; needs a reviewer to check which protocol, if any, it specifies.
+- RFC 3179 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 318 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3180 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3181 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3182 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3183 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3184 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3185 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3186 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3187 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3188 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3189 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 319 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3190 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3191 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3192 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3193 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3194 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3195 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3196 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3197 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3198 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3199 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 32 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 320 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3201 (×1): **to the Inbox** (judge unsure) as RFC 3201 (heisenbug): I do not recognise which protocol RFC 3201 specifies, so this goes to review.
+- RFC 3202 (×1): **to the Inbox** (judge unsure) as RFC 3202 (heisenbug): I do not recognise which protocol RFC 3202 specifies, so this goes to review.
+- RFC 3203 (×1): **to the Inbox** (judge unsure) as RFC 3203 (heisenbug): I am not sure what RFC 3203 specifies, so this goes to review.
+- RFC 3204 (×1): not an answer: RFC 3204 defines MIME media types for ISUP and QSIG, not a communication protocol.
+- RFC 3205 (×1): not an answer: RFC 3205 is an applicability statement on using HTTP as a substrate, not a named protocol.
+- RFC 3206 (×1): not an answer: RFC 3206 defines the System Identification OID, not a communication protocol.
+- RFC 3207 (×1): **to the Inbox** as STARTTLS (leak): RFC 3207 specifies the STARTTLS extension for SMTP, a named TLS upgrade mechanism.
+- RFC 3208 (×1): **to the Inbox** as PGM (race): RFC 3208 is the PGM Reliable Transport Protocol specification (Pragmatic General Multicast).
+- RFC 3209 (×1): **to the Inbox** as RSVP-TE (leak): RFC 3209 specifies RSVP-TE, the RSVP extensions for LSP tunnels.
+- RFC 321 (×1): **to the Inbox** (judge unsure) as RFC 321 (heisenbug): I do not recognise which protocol RFC 321 specifies, so this goes to review.
+- RFC 3210 (×1): not an answer: RFC 3210 is an applicability statement for RSVP LSP tunnels, not a named protocol.
+- RFC 3211 (×1): not an answer: RFC 3211 covers password-based encryption for CMS, which is not a communication protocol.
+- RFC 3212 (×1): the model's name 'CR-LDP' is already in the bank: RFC 3212 specifies constraint-based LSP setup using LDP, known as CR-LDP.
+- RFC 3213 (×1): **to the Inbox** (judge unsure) as RFC 3213 (heisenbug): I am not sure what RFC 3213 specifies, so this goes to review.
+- RFC 3214 (×1): **to the Inbox** (judge unsure) as RFC 3214 (heisenbug): RFC 3214 appears to be a CR-LDP extension, but I am not certain, so this goes to review.
+- RFC 3215 (×1): **to the Inbox** (judge unsure) as RFC 3215 (heisenbug): I do not recognise which protocol RFC 3215 specifies, so this goes to review.
+- RFC 3216 (×1): **to the Inbox** (judge unsure) as RFC 3216 (heisenbug): I do not recognise which protocol RFC 3216 specifies, so this goes to review.
+- RFC 3217 (×1): **to the Inbox** (judge unsure) as RFC 3217 (heisenbug): I am not sure what RFC 3217 specifies, so this goes to review.
+- RFC 3218 (×1): **to the Inbox** (judge unsure) as RFC 3218 (heisenbug): I am not sure what RFC 3218 specifies, so this goes to review.
+- RFC 3219 (×1): **to the Inbox** as TRIP (heisenbug): RFC 3219 specifies TRIP, the Telephony Routing over IP protocol.
+- RFC 322 (×1): **to the Inbox** (judge unsure) as RFC 322 (heisenbug): I do not recognise which protocol RFC 322 specifies, so this goes to review.
+- RFC 3220 (×1): **to the Inbox** as Mobile IP (race): RFC 3220 is the IP Mobility Support for IPv4 specification (Mobile IP).
+- RFC 3221 (×1): **to the Inbox** (judge unsure) as RFC 3221 (heisenbug): I am not sure what RFC 3221 specifies, so this goes to review.
+- RFC 3222 (×1): **to the Inbox** (judge unsure) as RFC 3222 (heisenbug): I am not sure what RFC 3222 specifies, so this goes to review.
+- RFC 3224 (×1): **to the Inbox** (judge unsure) as RFC 3224 (heisenbug): I am not sure what RFC 3224 specifies, so this goes to review.
+- RFC 3225 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3226 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3227 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3228 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3229 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 323 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3230 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3231 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3232 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3233 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3234 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3235 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3236 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3237 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3238 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3239 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 324 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3240 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3241 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3242 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3243 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3244 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3245 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3246 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3247 (×1): not an answer: An RFC document number does not name a protocol.
+- RFC 3248 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3249 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 325 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3250 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3251 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3252 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3253 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3254 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3255 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3256 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3257 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3258 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3259 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 326 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3260 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3261 (×1): not an answer: An RFC number identifies a document; it specifies SIP but the guess does not name the protocol.
+- RFC 3262 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3263 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3264 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3265 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3266 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3267 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3268 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3269 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 327 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3270 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3271 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3272 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3273 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3274 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3275 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3276 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3277 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3278 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3279 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 328 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3280 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3281 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3282 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3283 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3284 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3285 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3286 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3287 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3288 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3289 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 329 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3290 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3291 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3292 (×1): not an answer: An RFC document number, not a named communication protocol.
+- RFC 3293 (×1): **to the Inbox** (judge unsure) as RFC 3293 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3294 (×1): **to the Inbox** (judge unsure) as RFC 3294 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3295 (×1): **to the Inbox** (judge unsure) as RFC 3295 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3296 (×1): **to the Inbox** (judge unsure) as RFC 3296 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3297 (×1): **to the Inbox** (judge unsure) as RFC 3297 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3298 (×1): **to the Inbox** (judge unsure) as RFC 3298 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3299 (×1): **to the Inbox** (judge unsure) as RFC 3299 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 33 (×1): the model's name 'NCP' is already in the bank: RFC 33 specifies the ARPANET New Host-Host Protocol (NCP), a documented historic protocol.
+- RFC 330 (×1): **to the Inbox** (judge unsure) as RFC 330 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3300 (×1): **to the Inbox** (judge unsure) as RFC 3300 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3301 (×1): **to the Inbox** (judge unsure) as RFC 3301 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3302 (×1): **to the Inbox** (judge unsure) as RFC 3302 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3303 (×1): **to the Inbox** (judge unsure) as RFC 3303 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3304 (×1): **to the Inbox** (judge unsure) as RFC 3304 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3305 (×1): **to the Inbox** (judge unsure) as RFC 3305 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3306 (×1): **to the Inbox** (judge unsure) as RFC 3306 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3307 (×1): **to the Inbox** (judge unsure) as RFC 3307 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3308 (×1): **to the Inbox** (judge unsure) as RFC 3308 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3309 (×1): **to the Inbox** (judge unsure) as RFC 3309 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 331 (×1): **to the Inbox** (judge unsure) as RFC 331 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3310 (×1): **to the Inbox** (judge unsure) as RFC 3310 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3311 (×1): **to the Inbox** (judge unsure) as RFC 3311 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3312 (×1): **to the Inbox** (judge unsure) as RFC 3312 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3313 (×1): **to the Inbox** (judge unsure) as RFC 3313 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3314 (×1): **to the Inbox** (judge unsure) as RFC 3314 (heisenbug): Cannot confirm which named protocol, if any, this RFC specifies.
+- RFC 3315 (×1): the model's name 'DHCPv6' is already in the bank: RFC 3315 specifies DHCPv6, the IPv6 Dynamic Host Configuration Protocol.
+- RFC 3316 (×1): **to the Inbox** (judge unsure) as RFC 3316 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3317 (×1): **to the Inbox** (judge unsure) as RFC 3317 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3318 (×1): **to the Inbox** (judge unsure) as RFC 3318 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3319 (×1): not an answer: Defines DHCPv6 options for SIP servers, an extension rather than a named protocol.
+- RFC 332 (×1): **to the Inbox** (judge unsure) as RFC 332 (heisenbug): Early RFC whose subject is not confidently recognised.
+- RFC 3320 (×1): **to the Inbox** as SigComp (heisenbug): RFC 3320 specifies Signaling Compression (SigComp).
+- RFC 3321 (×1): **to the Inbox** (judge unsure) as RFC 3321 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3322 (×1): **to the Inbox** (judge unsure) as RFC 3322 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3323 (×1): not an answer: Describes a privacy mechanism extension for SIP, not a named protocol.
+- RFC 3324 (×1): not an answer: Describes SIP network-asserted identity requirements, not a named protocol.
+- RFC 3325 (×1): not an answer: Defines SIP asserted-identity header extensions, not a standalone protocol.
+- RFC 3326 (×1): not an answer: Defines the Reason header field for SIP, not a standalone protocol.
+- RFC 3327 (×1): not an answer: Defines the SIP Path header extension, not a standalone protocol.
+- RFC 3329 (×1): not an answer: Defines a SIP security mechanism agreement extension, not a standalone protocol.
+- RFC 333 (×1): **to the Inbox** (judge unsure) as RFC 333 (heisenbug): Early RFC whose subject is not confidently recognised.
+- RFC 3330 (×1): not an answer: Lists special-use IPv4 address blocks, not a protocol.
+- RFC 3331 (×1): **to the Inbox** (judge unsure) as RFC 3331 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3332 (×1): **to the Inbox** (judge unsure) as RFC 3332 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3334 (×1): **to the Inbox** (judge unsure) as RFC 3334 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3335 (×1): **to the Inbox** (judge unsure) as RFC 3335 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3336 (×1): **to the Inbox** (judge unsure) as RFC 3336 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3337 (×1): **to the Inbox** (judge unsure) as RFC 3337 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3338 (×1): **to the Inbox** (judge unsure) as RFC 3338 (heisenbug): Not confidently recognised as a specification of a named protocol.
+- RFC 3339 (×1): not an answer: Specifies the date-time text format, not a communication protocol.
+- RFC 334 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3340 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3341 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3342 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3343 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3344 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3345 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3346 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3347 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3348 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3349 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 335 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3351 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3352 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3353 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3354 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3355 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3356 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3357 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3358 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3359 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 336 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3360 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3361 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3362 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3363 (×1): **to the Inbox** (judge unsure) as RFC 3363 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3364 (×1): **to the Inbox** (judge unsure) as RFC 3364 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3365 (×1): not an answer: Known as a security-requirements BCP for IETF protocols, not a named communication protocol.
+- RFC 3366 (×1): not an answer: Known as advice on link-layer ARQ, not a named communication protocol.
+- RFC 3367 (×1): **to the Inbox** (judge unsure) as RFC 3367 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3368 (×1): **to the Inbox** (judge unsure) as RFC 3368 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3369 (×1): not an answer: Known as the Cryptographic Message Syntax, a data format rather than a communication protocol.
+- RFC 3370 (×1): **to the Inbox** (judge unsure) as RFC 3370 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3371 (×1): **to the Inbox** (judge unsure) as RFC 3371 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3372 (×1): **to the Inbox** (judge unsure) as RFC 3372 (heisenbug): Possibly SIP for Telephones (SIP-T), but not confident enough to mark it a member.
+- RFC 3373 (×1): **to the Inbox** (judge unsure) as RFC 3373 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3374 (×1): **to the Inbox** (judge unsure) as RFC 3374 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3375 (×1): **to the Inbox** (judge unsure) as RFC 3375 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3376 (×1): **to the Inbox** as IGMPv3 (leak): RFC 3376 specifies the Internet Group Management Protocol, version 3.
+- RFC 3377 (×1): **to the Inbox** as LDAPv3 (leak): RFC 3377 is the LDAP v3 technical specification.
+- RFC 3378 (×1): **to the Inbox** (judge unsure) as RFC 3378 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3379 (×1): **to the Inbox** (judge unsure) as RFC 3379 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 338 (×1): **to the Inbox** (judge unsure) as RFC 338 (heisenbug): Could not confirm an RFC with this number or any protocol it specifies.
+- RFC 3380 (×1): **to the Inbox** (judge unsure) as RFC 3380 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3381 (×1): **to the Inbox** (judge unsure) as RFC 3381 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3382 (×1): **to the Inbox** (judge unsure) as RFC 3382 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3383 (×1): **to the Inbox** (judge unsure) as RFC 3383 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3384 (×1): **to the Inbox** (judge unsure) as RFC 3384 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3385 (×1): **to the Inbox** (judge unsure) as RFC 3385 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3386 (×1): **to the Inbox** (judge unsure) as RFC 3386 (heisenbug): Could not confirm which named protocol, if any, this RFC specifies.
+- RFC 3387 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3388 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3389 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 339 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3390 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3391 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3392 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3393 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3394 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3395 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3396 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3397 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3398 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 34 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 340 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3401 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3402 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3403 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3404 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3405 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3406 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3407 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3408 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3409 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3410 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3411 (×1): not an answer: An RFC number cites a document, not a named protocol; this one is the SNMP architecture spec.
+- RFC 3412 (×1): not an answer: An RFC number cites a document, not a named protocol; this one covers SNMP message processing.
+- RFC 3413 (×1): not an answer: An RFC number cites a document, not a named protocol; this one covers SNMP applications.
+- RFC 3414 (×1): not an answer: An RFC number cites a document, not a named protocol; this one covers the SNMPv3 user-based security model.
+- RFC 3415 (×1): not an answer: An RFC number cites a document, not a named protocol; this one covers SNMP view-based access control.
+- RFC 3416 (×1): not an answer: An RFC number cites a document, not a named protocol; this one covers SNMP protocol operations.
+- RFC 3417 (×1): not an answer: An RFC number cites a document, not a named protocol; this one covers SNMP transport mappings.
+- RFC 3418 (×1): not an answer: An RFC number cites a document, not a named protocol; this one is the SNMP MIB specification.
+- RFC 3419 (×1): not an answer: An RFC number cites a document, not a named protocol; this one defines textual conventions for SNMP transport addresses.
+- RFC 342 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3420 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3421 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3422 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3423 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3424 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3425 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3426 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3427 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3428 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3429 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 343 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3430 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3431 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3432 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3433 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3434 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3435 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3436 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3437 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3438 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3439 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 344 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3440 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3441 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3442 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3443 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3444 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3445 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3446 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3447 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3448 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3449 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 345 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3450 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3451 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3452 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3453 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3454 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3455 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3456 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3457 (×1): **to the Inbox** (judge unsure) as RFC 3457 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3458 (×1): **to the Inbox** (judge unsure) as RFC 3458 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3459 (×1): **to the Inbox** (judge unsure) as RFC 3459 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 346 (×1): **to the Inbox** (judge unsure) as RFC 346 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this early RFC specifies.
+- RFC 3460 (×1): **to the Inbox** (judge unsure) as RFC 3460 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3461 (×1): **to the Inbox** (judge unsure) as RFC 3461 (race): Probably the SMTP Delivery Status Notification extension, but the guess gives only the RFC number, not a protocol name.
+- RFC 3462 (×1): **to the Inbox** (judge unsure) as RFC 3462 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3463 (×1): **to the Inbox** (judge unsure) as RFC 3463 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3464 (×1): **to the Inbox** (judge unsure) as RFC 3464 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3465 (×1): **to the Inbox** (judge unsure) as RFC 3465 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3466 (×1): **to the Inbox** (judge unsure) as RFC 3466 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3467 (×1): **to the Inbox** (judge unsure) as RFC 3467 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3468 (×1): **to the Inbox** (judge unsure) as RFC 3468 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3469 (×1): **to the Inbox** (judge unsure) as RFC 3469 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 347 (×1): **to the Inbox** (judge unsure) as RFC 347 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this early RFC specifies.
+- RFC 3470 (×1): **to the Inbox** (judge unsure) as RFC 3470 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3471 (×1): **to the Inbox** (judge unsure) as RFC 3471 (race): Probably the GMPLS signaling functional description, but the guess gives only the RFC number, not a protocol name.
+- RFC 3472 (×1): **to the Inbox** (judge unsure) as RFC 3472 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3473 (×1): **to the Inbox** (judge unsure) as RFC 3473 (race): Probably the GMPLS RSVP-TE signaling extensions, but the guess gives only the RFC number, not a protocol name.
+- RFC 3474 (×1): **to the Inbox** (judge unsure) as RFC 3474 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3475 (×1): **to the Inbox** (judge unsure) as RFC 3475 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3476 (×1): **to the Inbox** (judge unsure) as RFC 3476 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3477 (×1): **to the Inbox** (judge unsure) as RFC 3477 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3478 (×1): **to the Inbox** (judge unsure) as RFC 3478 (heisenbug): An RFC number alone does not name a protocol, and I cannot confirm which protocol this RFC specifies.
+- RFC 3479 (×1): **to the Inbox** (judge unsure) as RFC 3479 (race): Possibly the LDP fault-tolerance extensions, but the guess gives only the RFC number, not a protocol name.
+- RFC 348 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3480 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3481 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3482 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3483 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3484 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3485 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3486 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3487 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3488 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3489 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 349 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3490 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3491 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3492 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3493 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3494 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3495 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3496 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3497 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3498 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3499 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 35 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 350 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3501 (×1): not an answer: RFC 3501 is the document specifying IMAP4rev1, but the guess names the document, not the protocol.
+- RFC 3502 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3503 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3504 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3505 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3506 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3507 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3508 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3509 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 351 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3510 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3511 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3512 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3513 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3514 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3515 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3516 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3517 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3518 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3519 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 352 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3520 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3521 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3522 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3523 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3524 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3525 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3526 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3527 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3528 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3529 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 353 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3530 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3531 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3532 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3533 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3534 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3535 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3536 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3537 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3538 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3539 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 354 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3540 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3541 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3542 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3543 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3544 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3545 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3546 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3547 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3548 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3549 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 355 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3550 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3551 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3552 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3553 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3554 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3555 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3556 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3557 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3558 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3559 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 356 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3560 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3561 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3562 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3563 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3564 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3565 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3566 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3567 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3568 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3569 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 357 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3570 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3571 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3572 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3573 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3574 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3575 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3576 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3577 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3578 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3579 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3580 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3581 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3582 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3583 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3584 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3585 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3586 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3587 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3588 (×1): **to the Inbox** (judge unsure) as RFC 3588 (off-by-one): A bare RFC number, though this document specifies Diameter, so a reviewer should decide whether the citation counts.
+- RFC 3589 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 359 (×1): not an answer: An RFC number cites a document, not a named protocol, and this is not a standard RFC-style citation.
+- RFC 3590 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3591 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3592 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3593 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 3594 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3595 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3596 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3597 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3598 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3599 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 36 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 360 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3600 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3601 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3602 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3603 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3604 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3605 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3606 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3607 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3608 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3609 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 361 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3610 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3611 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3612 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3613 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3614 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3615 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3616 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3617 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3618 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3619 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 362 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3620 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3621 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3622 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3623 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3624 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3625 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3626 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3627 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3628 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3629 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 363 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3630 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3631 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3632 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3633 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3634 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3635 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3636 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3637 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3638 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 3639 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 364 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3640 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3641 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3642 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3643 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3644 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3645 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3646 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3647 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3648 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3649 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 365 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3650 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3651 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3652 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3653 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3654 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3655 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3656 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3657 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3658 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3659 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 366 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3660 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3661 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3662 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3663 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3664 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3665 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3666 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3667 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3668 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3669 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 367 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3670 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3671 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3672 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3673 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3674 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3675 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3676 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3677 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3678 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3679 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 368 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3680 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3681 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3682 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3683 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 3684 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3685 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3686 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3687 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3688 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3689 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 369 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3690 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3691 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3692 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3693 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3694 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3695 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3696 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3697 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3698 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 37 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 370 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3700 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3701 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3702 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3703 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3704 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3705 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3706 (×1): not an answer: A bare RFC number is a document reference, not the name of a protocol.
+- RFC 3707 (×1): **to the Inbox** (judge unsure) as RFC 3707 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3708 (×1): **to the Inbox** (judge unsure) as RFC 3708 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3709 (×1): not an answer: RFC 3709 covers logotypes in X.509 certificates, which is not a communication protocol.
+- RFC 371 (×1): **to the Inbox** (judge unsure) as RFC 371 (heisenbug): I do not recognise this RFC number or what it specifies.
+- RFC 3710 (×1): **to the Inbox** (judge unsure) as RFC 3710 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3711 (×1): **to the Inbox** as SRTP (race): RFC 3711 specifies the Secure Real-time Transport Protocol (SRTP).
+- RFC 3712 (×1): **to the Inbox** (judge unsure) as RFC 3712 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3713 (×1): not an answer: RFC 3713 describes the Camellia cipher, which is an encryption algorithm rather than a communication protocol.
+- RFC 3714 (×1): **to the Inbox** (judge unsure) as RFC 3714 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3715 (×1): **to the Inbox** (judge unsure) as RFC 3715 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3716 (×1): **to the Inbox** (judge unsure) as RFC 3716 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3717 (×1): **to the Inbox** (judge unsure) as RFC 3717 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3718 (×1): **to the Inbox** (judge unsure) as RFC 3718 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3719 (×1): **to the Inbox** (judge unsure) as RFC 3719 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 372 (×1): **to the Inbox** (judge unsure) as RFC 372 (heisenbug): I do not recognise this RFC number or what it specifies.
+- RFC 3720 (×1): the model's name 'iSCSI' is already in the bank: RFC 3720 specifies the Internet Small Computer Systems Interface (iSCSI) protocol.
+- RFC 3721 (×1): **to the Inbox** (judge unsure) as RFC 3721 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3722 (×1): **to the Inbox** (judge unsure) as RFC 3722 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3723 (×1): **to the Inbox** (judge unsure) as RFC 3723 (heisenbug): I am not certain whether this RFC specifies a protocol or only security guidance.
+- RFC 3724 (×1): **to the Inbox** (judge unsure) as RFC 3724 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3725 (×1): **to the Inbox** (judge unsure) as RFC 3725 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3726 (×1): **to the Inbox** (judge unsure) as RFC 3726 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3727 (×1): **to the Inbox** (judge unsure) as RFC 3727 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3728 (×1): **to the Inbox** (judge unsure) as RFC 3728 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 3729 (×1): **to the Inbox** (judge unsure) as RFC 3729 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 373 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3730 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3731 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3732 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3733 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3734 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3735 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3736 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3737 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3738 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3739 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 374 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3740 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3741 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3742 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3743 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3744 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3745 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3746 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3747 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3748 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3749 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3750 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3751 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3752 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3753 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3754 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3755 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3756 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3757 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3758 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3759 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 376 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3760 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3761 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3762 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3763 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3764 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3765 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3766 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3767 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3768 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3769 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 377 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3770 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3771 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3772 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3773 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3774 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3775 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3776 (×1): not an answer: It is a usage profile of IPsec for Mobile IPv6 signaling, not a named protocol.
+- RFC 3777 (×1): not an answer: It defines the IAB and IESG nomination and confirmation process, not a communication protocol.
+- RFC 3778 (×1): **to the Inbox** (judge unsure) as RFC 3778 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3779 (×1): not an answer: It defines X.509 certificate extensions for IP address and AS identifiers, not a protocol.
+- RFC 378 (×1): **to the Inbox** (judge unsure) as RFC 378 (heisenbug): I do not recognise what this early RFC specifies.
+- RFC 3780 (×1): **to the Inbox** (judge unsure) as RFC 3780 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3781 (×1): **to the Inbox** (judge unsure) as RFC 3781 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3782 (×1): not an answer: It is a TCP fast-recovery algorithm modification (NewReno), not a standalone protocol.
+- RFC 3783 (×1): **to the Inbox** (judge unsure) as RFC 3783 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3784 (×1): not an answer: It is an extension to the IS-IS routing protocol for traffic engineering, not a named protocol.
+- RFC 3785 (×1): not an answer: It describes using IGP metrics for MPLS traffic engineering, not a protocol.
+- RFC 3786 (×1): not an answer: It extends IS-IS LSP fragment numbering, not a named protocol.
+- RFC 3787 (×1): not an answer: It gives operational recommendations for IS-IS in ISP networks, not a protocol.
+- RFC 3788 (×1): **to the Inbox** (judge unsure) as RFC 3788 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3789 (×1): **to the Inbox** (judge unsure) as RFC 3789 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 379 (×1): **to the Inbox** (judge unsure) as RFC 379 (heisenbug): I do not recognise what this early RFC specifies.
+- RFC 3790 (×1): **to the Inbox** (judge unsure) as RFC 3790 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3791 (×1): **to the Inbox** (judge unsure) as RFC 3791 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3792 (×1): **to the Inbox** (judge unsure) as RFC 3792 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3793 (×1): **to the Inbox** (judge unsure) as RFC 3793 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3794 (×1): **to the Inbox** (judge unsure) as RFC 3794 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3795 (×1): **to the Inbox** (judge unsure) as RFC 3795 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3796 (×1): **to the Inbox** (judge unsure) as RFC 3796 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3797 (×1): **to the Inbox** (judge unsure) as RFC 3797 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 3798 (×1): **to the Inbox** (judge unsure) as RFC 3798 (heisenbug): I do not recognise what this RFC specifies.
+- RFC 38 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3801 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3802 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3803 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3804 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3805 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3806 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3807 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3808 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3809 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 381 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3810 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3811 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3812 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3813 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3814 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3815 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3816 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3817 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3818 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3819 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 382 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3820 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3821 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3822 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 3823 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3824 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3825 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3826 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3827 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3828 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3829 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3830 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3831 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3832 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3833 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3834 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3835 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3836 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3837 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3838 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3839 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 384 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3840 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3841 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3842 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3843 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3844 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3845 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3846 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 3847 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3848 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3849 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 385 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3850 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3851 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3852 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3853 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3854 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3855 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3856 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3857 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3858 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3859 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 386 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3860 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3861 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3862 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3863 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3864 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3865 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3866 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3867 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3868 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 3869 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 387 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3870 (×1): not an answer: A bare RFC number names no protocol; RFC 3870 is a media-type registration, not a protocol.
+- RFC 3871 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3872 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3873 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3874 (×1): not an answer: A bare RFC number names no protocol; RFC 3874 specifies the SHA-224 hash function.
+- RFC 3875 (×1): not an answer: A bare RFC number names no protocol; RFC 3875 specifies CGI, which is an interface rather than a protocol.
+- RFC 3876 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3877 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3878 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3879 (×1): not an answer: A bare RFC number names no protocol; RFC 3879 deprecates site-local IPv6 addresses.
+- RFC 388 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3880 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3881 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3882 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3883 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3884 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3885 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3886 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3887 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3888 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 389 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3890 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3891 (×1): not an answer: A bare RFC number names no protocol; RFC 3891 defines the SIP Replaces header, not a protocol.
+- RFC 3892 (×1): not an answer: A bare RFC number names no protocol.
+- RFC 3893 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3894 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3895 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3896 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3897 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3898 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 39 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 390 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3901 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3902 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3903 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3904 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3905 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3906 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3909 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 391 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3910 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3911 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3912 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3913 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3914 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3915 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3916 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3917 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3918 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 3919 (×1): **to the Inbox** (judge unsure) as RFC 3919 (heisenbug): Not sure which protocol, if any, this RFC specifies.
+- RFC 392 (×1): **to the Inbox** (judge unsure) as RFC 392 (heisenbug): Early RFC whose subject I cannot confirm.
+- RFC 3920 (×1): the model's name 'XMPP' is already in the bank: RFC 3920 is XMPP Core, the Extensible Messaging and Presence Protocol.
+- RFC 3921 (×1): the model's name 'XMPP' is already in the bank: RFC 3921 specifies XMPP instant messaging and presence.
+- RFC 3922 (×1): not an answer: It is a mapping between XMPP and CPIM, not a standalone protocol.
+- RFC 3923 (×1): not an answer: It is an XMPP end-to-end security extension, not a standalone protocol.
+- RFC 3924 (×1): not an answer: It is an architecture document for lawful intercept, not a protocol.
+- RFC 3925 (×1): not an answer: It defines DHCP vendor options, an extension rather than a named protocol.
+- RFC 3926 (×1): **to the Inbox** as FLUTE (race): RFC 3926 specifies FLUTE, File Delivery over Unidirectional Transport.
+- RFC 3927 (×1): **to the Inbox** as IPv4 Link-Local (ZeroConf) (leak): RFC 3927 specifies dynamic IPv4 link-local address configuration, known as ZeroConf or APIPA.
+- RFC 3928 (×1): **to the Inbox** (judge unsure) as RFC 3928 (heisenbug): Not sure which protocol, if any, this RFC specifies.
+- RFC 3929 (×1): **to the Inbox** (judge unsure) as RFC 3929 (heisenbug): Not sure which protocol, if any, this RFC specifies.
+- RFC 393 (×1): **to the Inbox** (judge unsure) as RFC 393 (heisenbug): Early RFC whose subject I cannot confirm.
+- RFC 3930 (×1): **to the Inbox** (judge unsure) as RFC 3930 (heisenbug): Not sure which protocol, if any, this RFC specifies.
+- RFC 3931 (×1): the model's name 'L2TPv3' is already in the bank: RFC 3931 specifies Layer Two Tunneling Protocol Version 3.
+- RFC 3932 (×1): **to the Inbox** (judge unsure) as RFC 3932 (heisenbug): Not sure which protocol, if any, this RFC specifies.
+- RFC 3933 (×1): **to the Inbox** (judge unsure) as RFC 3933 (heisenbug): Not sure whether this RFC specifies a protocol.
+- RFC 3934 (×1): not an answer: It is an IETF process update to RFC 2026, not a protocol.
+- RFC 3935 (×1): not an answer: It is the IETF mission statement, not a protocol.
+- RFC 3936 (×1): not an answer: It describes IETF procedures for protocol extensions, not a protocol.
+- RFC 3937 (×1): **to the Inbox** (judge unsure) as RFC 3937 (heisenbug): Not sure whether this RFC specifies a protocol.
+- RFC 3938 (×1): **to the Inbox** (judge unsure) as RFC 3938 (heisenbug): Likely an ICE extension (ANAT), but not confident it counts as a named protocol.
+- RFC 3939 (×1): **to the Inbox** (judge unsure) as RFC 3939 (heisenbug): Not sure whether this RFC specifies a protocol.
+- RFC 394 (×1): **to the Inbox** (judge unsure) as RFC 394 (heisenbug): Early RFC whose subject I cannot confirm.
+- RFC 3940 (×1): **to the Inbox** (judge unsure) as RFC 3940 (heisenbug): Possibly NORM-related building blocks, but not confident it names a protocol.
+- RFC 3941 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3942 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3943 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3944 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3945 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3946 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3947 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3948 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3949 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 395 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3950 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3951 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3952 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3953 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3954 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3955 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3956 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3957 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3958 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3959 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 396 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3960 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3961 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3962 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3963 (×1): not an answer: An RFC number identifies a standards document, not a named protocol.
+- RFC 3964 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3965 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3966 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3967 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3968 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3969 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3970 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3971 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3972 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3973 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3974 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3975 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3976 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3977 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3978 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3979 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 398 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3980 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3981 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3982 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3983 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3984 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3985 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3986 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3987 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 3988 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3989 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 399 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3990 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3991 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3992 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3993 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3994 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3995 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3996 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3997 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 3998 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 40 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 400 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4001 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4001 , (×1): not an answer: An RFC number names a document, not a named protocol, and the trailing comma is junk.
+- RFC 4002 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4003 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4004 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4005 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4006 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4007 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4008 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4009 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 401 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4010 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4011 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4012 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4013 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4014 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4015 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4016 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4017 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4018 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4019 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 402 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4020 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4021 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4022 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4023 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4024 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4025 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4026 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4027 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4028 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4029 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 403 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4030 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4031 (×1): not an answer: A bare RFC document number is not a named protocol, and the guess does not name one.
+- RFC 4032 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4033 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4034 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4035 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4036 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4037 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4038 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4039 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 404 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4040 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4041 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4042 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4043 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4044 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4045 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4046 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4047 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4048 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4049 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 405 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4050 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4051 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4052 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4053 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4054 (×1): not an answer: An RFC document number is a citation, not a named protocol.
+- RFC 4055 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4056 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4057 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4058 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4059 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 406 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4060 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4061 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4062 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4063 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4064 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4065 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4066 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4067 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4068 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4069 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 407 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4070 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4071 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4072 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4073 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4074 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4075 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4076 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4077 (×1): not an answer: An RFC number, not the name of a communication protocol.
+- RFC 4078 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4079 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 408 (×1): not an answer: A bare RFC number, not a named protocol.
+- RFC 4080 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4081 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4082 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4083 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4084 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4085 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4086 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4087 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4088 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4089 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 409 (×1): not an answer: A bare RFC number, not a named protocol.
+- RFC 4090 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4091 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4092 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4093 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4094 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4095 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4096 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4097 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4098 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 41 (×1): not an answer: A bare, incomplete RFC number, not a named protocol.
+- RFC 410 (×1): not an answer: A bare RFC number, not a named protocol.
+- RFC 4101 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4102 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4103 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4104 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4105 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4106 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4107 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4108 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4109 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 411 (×1): not an answer: This is a bare RFC document number, not a named protocol.
+- RFC 4110 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4111 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4112 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4113 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4114 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4115 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4116 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4117 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4118 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4119 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 412 (×1): not an answer: This is a bare RFC document number, not a named protocol.
+- RFC 4120 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4121 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4122 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4123 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 4124 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4125 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4126 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4127 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4128 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4129 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 413 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4130 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4131 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4132 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4133 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4134 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4135 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4136 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4137 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4138 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4139 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 414 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4140 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4141 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4142 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4143 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4144 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4145 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4146 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 4147 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4148 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4149 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 415 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4150 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4151 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4152 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4153 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4154 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4155 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4156 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4157 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4158 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4159 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 416 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4160 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4161 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4162 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4163 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4164 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4165 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4166 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4167 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4168 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 4169 (×1): not an answer: An RFC document number is not a named protocol, and this entry names no protocol.
+- RFC 417 (×1): **to the Inbox** (judge unsure) as RFC 417 (heisenbug): Early RFC whose subject I cannot identify from the number alone.
+- RFC 4170 (×1): **to the Inbox** (judge unsure) as RFC 4170 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4171 (×1): the model's name 'iSNS' is already in the bank: RFC 4171 specifies the Internet Storage Name Service (iSNS) protocol.
+- RFC 4172 (×1): **to the Inbox** (judge unsure) as RFC 4172 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4173 (×1): **to the Inbox** (judge unsure) as RFC 4173 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4174 (×1): **to the Inbox** (judge unsure) as RFC 4174 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4175 (×1): **to the Inbox** (judge unsure) as RFC 4175 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4176 (×1): **to the Inbox** (judge unsure) as RFC 4176 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4177 (×1): **to the Inbox** (judge unsure) as RFC 4177 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4178 (×1): the model's name 'SPNEGO' is already in the bank: RFC 4178 specifies the Simple and Protected GSS-API Negotiation Mechanism (SPNEGO).
+- RFC 4179 (×1): **to the Inbox** (judge unsure) as RFC 4179 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 418 (×1): **to the Inbox** (judge unsure) as RFC 418 (heisenbug): Early RFC whose subject I cannot identify from the number alone.
+- RFC 4180 (×1): not an answer: RFC 4180 defines the CSV file format, which is not a communication protocol.
+- RFC 4181 (×1): not an answer: RFC 4181 gives guidelines for writing MIB documents, not a protocol.
+- RFC 4182 (×1): not an answer: RFC 4182 concerns MPLS explicit-null handling, not a named protocol.
+- RFC 4183 (×1): **to the Inbox** (judge unsure) as RFC 4183 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4184 (×1): **to the Inbox** (judge unsure) as RFC 4184 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4185 (×1): **to the Inbox** (judge unsure) as RFC 4185 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4186 (×1): **to the Inbox** as EAP-SIM (race): RFC 4186 specifies the EAP-SIM authentication protocol.
+- RFC 4187 (×1): **to the Inbox** as EAP-AKA (race): RFC 4187 specifies the EAP-AKA authentication protocol.
+- RFC 4188 (×1): not an answer: RFC 4188 defines MIB objects for bridges, not a protocol.
+- RFC 4189 (×1): **to the Inbox** (judge unsure) as RFC 4189 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 419 (×1): **to the Inbox** (judge unsure) as RFC 419 (heisenbug): Early RFC whose subject I cannot identify from the number alone.
+- RFC 4190 (×1): **to the Inbox** (judge unsure) as RFC 4190 (heisenbug): I cannot confidently identify the subject of this RFC.
+- RFC 4191 (×1): not an answer: RFC 4191 covers IPv6 default router preferences and routes, a mechanism rather than a named protocol.
+- RFC 4192 (×1): not an answer: RFC 4192 covers IPv6 renumbering procedures, not a named protocol.
+- RFC 4193 (×1): not an answer: RFC 4193 defines Unique Local IPv6 unicast addressing, not a protocol.
+- RFC 4194 (×1): **to the Inbox** (judge unsure) as RFC 4194 (heisenbug): I do not reliably recognise what RFC 4194 specifies.
+- RFC 4195 (×1): **to the Inbox** (judge unsure) as RFC 4195 (heisenbug): I do not reliably recognise what RFC 4195 specifies.
+- RFC 4196 (×1): **to the Inbox** (judge unsure) as RFC 4196 (heisenbug): I do not reliably recognise what RFC 4196 specifies.
+- RFC 4197 (×1): **to the Inbox** (judge unsure) as RFC 4197 (heisenbug): I do not reliably recognise what RFC 4197 specifies.
+- RFC 4198 (×1): **to the Inbox** (judge unsure) as RFC 4198 (heisenbug): I do not reliably recognise what RFC 4198 specifies.
+- RFC 42 (×1): **to the Inbox** (judge unsure) as RFC 42 (heisenbug): A bare RFC number with no known protocol; I cannot confirm its content.
+- RFC 420 (×1): **to the Inbox** (judge unsure) as RFC 420 (heisenbug): A bare RFC number with no known protocol; I cannot confirm its content.
+- RFC 4201 (×1): not an answer: RFC 4201 specifies link bundling for MPLS/GMPLS, not a named protocol.
+- RFC 4202 (×1): not an answer: RFC 4202 gives routing extensions for GMPLS, not a named protocol.
+- RFC 4203 (×1): not an answer: RFC 4203 gives OSPF extensions for GMPLS, not a named protocol.
+- RFC 4204 (×1): **to the Inbox** as Link Management Protocol (race): RFC 4204 specifies the Link Management Protocol (LMP).
+- RFC 4205 (×1): **to the Inbox** (judge unsure) as RFC 4205 (heisenbug): I do not reliably recognise what RFC 4205 specifies.
+- RFC 4206 (×1): not an answer: RFC 4206 describes LSP hierarchy with GMPLS, not a named protocol.
+- RFC 4207 (×1): **to the Inbox** (judge unsure) as RFC 4207 (heisenbug): I do not reliably recognise what RFC 4207 specifies.
+- RFC 4208 (×1): **to the Inbox** (judge unsure) as RFC 4208 (heisenbug): I do not reliably recognise what RFC 4208 specifies.
+- RFC 4209 (×1): **to the Inbox** (judge unsure) as RFC 4209 (heisenbug): I do not reliably recognise what RFC 4209 specifies.
+- RFC 421 (×1): **to the Inbox** (judge unsure) as RFC 421 (heisenbug): A bare RFC number with no known protocol; I cannot confirm its content.
+- RFC 4210 (×1): the model's name 'Certificate Management Protocol' is already in the bank: RFC 4210 specifies the Certificate Management Protocol (CMP).
+- RFC 4211 (×1): not an answer: RFC 4211 defines the Certificate Request Message Format, a message format rather than a protocol.
+- RFC 4212 (×1): **to the Inbox** (judge unsure) as RFC 4212 (heisenbug): I do not reliably recognise what RFC 4212 specifies.
+- RFC 4213 (×1): not an answer: RFC 4213 describes IPv6 transition mechanisms, not a named protocol.
+- RFC 4214 (×1): **to the Inbox** as ISATAP (race): RFC 4214 specifies ISATAP, the Intra-Site Automatic Tunnel Addressing Protocol.
+- RFC 4215 (×1): **to the Inbox** (judge unsure) as RFC 4215 (heisenbug): I do not reliably recognise what RFC 4215 specifies.
+- RFC 4216 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4217 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4218 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4219 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 422 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4220 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4221 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4222 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4223 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4224 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4225 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4226 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4227 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4228 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4229 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 423 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4230 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4231 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4233 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4234 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4235 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4236 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4237 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4238 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4239 (×1): not an answer: A bare RFC number is a citation, not a named protocol.
+- RFC 4240 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4241 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4242 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4243 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4244 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4245 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4246 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4247 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4248 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4249 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 425 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4250 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4251 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4252 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4253 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4254 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4255 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4256 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4257 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4258 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4259 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 426 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4260 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4261 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4262 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 4263 (×1): **to the Inbox** (judge unsure) as RFC 4263 (race): I don't recognise which protocol, if any, RFC 4263 specifies.
+- RFC 4264 (×1): **to the Inbox** (judge unsure) as RFC 4264 (race): I don't recognise which protocol, if any, RFC 4264 specifies.
+- RFC 4265 (×1): **to the Inbox** (judge unsure) as RFC 4265 (race): I don't recognise which protocol, if any, RFC 4265 specifies.
+- RFC 4266 (×1): **to the Inbox** (judge unsure) as RFC 4266 (race): I don't recognise which protocol, if any, RFC 4266 specifies.
+- RFC 4267 (×1): **to the Inbox** (judge unsure) as RFC 4267 (race): I don't recognise which protocol, if any, RFC 4267 specifies.
+- RFC 4268 (×1): **to the Inbox** (judge unsure) as RFC 4268 (race): I don't recognise which protocol, if any, RFC 4268 specifies.
+- RFC 4269 (×1): **to the Inbox** (judge unsure) as RFC 4269 (race): I don't recognise which protocol, if any, RFC 4269 specifies.
+- RFC 4270 (×1): **to the Inbox** (judge unsure) as RFC 4270 (race): I don't recognise which protocol, if any, RFC 4270 specifies.
+- RFC 4271 (×1): the model's name 'BGP-4' is **in the Inbox only: still rejected in play**: Border Gateway Protocol version 4, specified in RFC 4271.
+- RFC 4272 (×1): not an answer: RFC 4272 is a BGP security vulnerabilities analysis, not a protocol specification.
+- RFC 4273 (×1): not an answer: RFC 4273 defines a BGP management information base (MIB), not a protocol.
+- RFC 4274 (×1): not an answer: RFC 4274 is a BGP-4 MIB implementation survey, not a protocol specification.
+- RFC 4275 (×1): **to the Inbox** (judge unsure) as RFC 4275 (race): I don't recognise which protocol, if any, RFC 4275 specifies.
+- RFC 4276 (×1): **to the Inbox** (judge unsure) as RFC 4276 (race): I don't recognise which protocol, if any, RFC 4276 specifies.
+- RFC 4277 (×1): **to the Inbox** (judge unsure) as RFC 4277 (race): I don't recognise which protocol, if any, RFC 4277 specifies.
+- RFC 4278 (×1): **to the Inbox** (judge unsure) as RFC 4278 (race): I don't recognise which protocol, if any, RFC 4278 specifies.
+- RFC 4279 (×1): not an answer: RFC 4279 defines pre-shared key ciphersuites for TLS, not a named protocol.
+- RFC 4280 (×1): **to the Inbox** (judge unsure) as RFC 4280 (race): I don't recognise which protocol, if any, RFC 4280 specifies.
+- RFC 4281 (×1): **to the Inbox** (judge unsure) as RFC 4281 (race): I don't recognise which protocol, if any, RFC 4281 specifies.
+- RFC 4282 (×1): not an answer: RFC 4282 defines the Network Access Identifier, an identifier format rather than a protocol.
+- RFC 4283 (×1): **to the Inbox** (judge unsure) as RFC 4283 (race): I don't recognise which protocol, if any, RFC 4283 specifies.
+- RFC 4284 (×1): **to the Inbox** (judge unsure) as RFC 4284 (race): I don't recognise which protocol, if any, RFC 4284 specifies.
+- RFC 4285 (×1): **to the Inbox** (judge unsure) as RFC 4285 (race): I don't recognise which protocol, if any, RFC 4285 specifies.
+- RFC 4286 (×1): **to the Inbox** as Multicast Router Discovery (race): Multicast Router Discovery (MRD) protocol, specified in RFC 4286.
+- RFC 4287 (×1): not an answer: RFC 4287 defines the Atom Syndication Format, a data format rather than a protocol.
+- RFC 4288 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4289 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 429 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4290 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4291 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4292 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4293 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4294 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4295 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4296 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4297 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4298 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 43 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 430 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4301 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4302 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4303 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4304 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4305 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4306 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4307 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4308 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4309 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 431 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4310 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4311 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4312 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4313 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4314 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4315 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4316 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4317 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4318 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4319 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 432 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4320 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4321 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4322 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4323 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4324 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4325 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4326 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4327 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4328 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4329 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 433 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4330 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4331 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4332 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4333 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4334 (×1): **to the Inbox** (judge unsure) as RFC 4334 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4335 (×1): **to the Inbox** (judge unsure) as RFC 4335 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4336 (×1): **to the Inbox** (judge unsure) as RFC 4336 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4337 (×1): **to the Inbox** (judge unsure) as RFC 4337 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4338 (×1): **to the Inbox** (judge unsure) as RFC 4338 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4339 (×1): **to the Inbox** (judge unsure) as RFC 4339 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 434 (×1): **to the Inbox** (judge unsure) as RFC 434 (heisenbug): Early RFC number; the protocol it specifies is not confidently recalled.
+- RFC 4340 (×1): the model's name 'DCCP' is already in the bank: RFC 4340 specifies the Datagram Congestion Control Protocol (DCCP).
+- RFC 4341 (×1): **to the Inbox** (judge unsure) as RFC 4341 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4342 (×1): the model's name 'DCCP' is already in the bank: RFC 4342 specifies DCCP's TFRC congestion control profiles.
+- RFC 4343 (×1): the model's name 'DNS' is already in the bank: RFC 4343 clarifies DNS case insensitivity.
+- RFC 4344 (×1): the model's name 'SSH' is already in the bank: RFC 4344 specifies SSH transport-layer encryption modes.
+- RFC 4345 (×1): the model's name 'SSH' is already in the bank: RFC 4345 specifies improved Arcfour modes for SSH.
+- RFC 4346 (×1): the model's name 'TLS' is already in the bank: RFC 4346 specifies TLS 1.1.
+- RFC 4347 (×1): the model's name 'DTLS' is already in the bank: RFC 4347 specifies Datagram TLS (DTLS).
+- RFC 4348 (×1): **to the Inbox** (judge unsure) as RFC 4348 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4349 (×1): **to the Inbox** (judge unsure) as RFC 4349 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 435 (×1): **to the Inbox** (judge unsure) as RFC 435 (heisenbug): Early RFC number; the protocol it specifies is not confidently recalled.
+- RFC 4350 (×1): **to the Inbox** (judge unsure) as RFC 4350 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4351 (×1): **to the Inbox** (judge unsure) as RFC 4351 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4352 (×1): **to the Inbox** (judge unsure) as RFC 4352 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4353 (×1): **to the Inbox** (judge unsure) as RFC 4353 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4354 (×1): **to the Inbox** (judge unsure) as RFC 4354 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4355 (×1): **to the Inbox** (judge unsure) as RFC 4355 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4356 (×1): **to the Inbox** (judge unsure) as RFC 4356 (heisenbug): Document number only; the named protocol it specifies is not confidently recalled.
+- RFC 4357 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4358 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4359 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 436 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4360 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4361 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4362 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4363 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4364 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4365 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4366 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4367 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4368 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4369 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 437 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4370 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4371 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4372 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4373 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4374 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4375 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4376 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4377 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4378 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 4379 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 438 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4380 (×1): not an answer: A bare RFC number identifies a document; RFC 4380 specifies Teredo, but the guess does not name a protocol.
+- RFC 4381 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4382 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4383 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4384 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4385 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4386 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4387 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4388 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4389 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 439 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4390 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4391 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4392 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4393 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4394 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4395 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4396 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4397 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4398 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 44 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 440 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4401 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4402 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4403 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4404 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4405 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4406 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4407 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4408 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4409 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 441 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4410 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4411 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4412 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4413 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4414 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4415 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4416 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4417 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4418 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4419 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 442 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4420 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4421 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4422 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4423 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4424 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4425 (×1): not an answer: An RFC number alone does not name a communication protocol.
+- RFC 4426 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4427 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4428 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4429 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 443 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4430 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4431 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4432 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4433 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4434 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4435 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4436 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4437 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4438 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4439 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4440 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4441 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4442 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4443 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4444 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4445 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4446 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4447 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4448 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4449 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 445 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4450 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4451 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4452 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4453 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4454 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4455 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4456 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4457 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4458 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4459 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 446 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4460 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4461 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4462 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4463 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4464 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4465 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4466 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4467 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4468 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4469 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 447 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4470 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4471 (×1): not an answer: A bare RFC number cites a document; it does not name a protocol.
+- RFC 4472 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4473 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4474 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4475 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4476 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4477 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4478 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4479 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 448 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4480 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4481 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4482 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4483 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4484 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4485 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4486 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4487 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4488 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4489 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 449 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4490 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4491 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4492 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4493 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4494 (×1): not an answer: An RFC number names a document, not a communication protocol.
+- RFC 4495 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4496 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4497 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4498 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 45 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 450 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4501 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4502 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4503 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4504 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4505 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4506 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4507 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4508 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4509 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 451 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4510 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4511 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4512 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4513 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4514 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4515 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4516 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4517 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4518 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4519 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 452 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4520 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4521 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4522 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4523 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4524 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4525 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4526 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4527 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4528 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4529 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 453 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4530 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4531 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4532 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4533 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4534 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4535 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4536 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4537 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4538 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4539 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 454 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4540 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 4541 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4542 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4543 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4544 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4545 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4546 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4547 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4548 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4549 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 455 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4550 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4551 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4552 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4553 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4554 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4555 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4556 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4557 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4558 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4559 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 456 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4560 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4561 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4562 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4563 (×1): not an answer: A bare RFC number cites a document and names no protocol.
+- RFC 4564 (×1): **to the Inbox** (judge unsure) as RFC 4564 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4565 (×1): **to the Inbox** (judge unsure) as RFC 4565 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4566 (×1): the model's name 'SDP' is already in the bank: RFC 4566 specifies the Session Description Protocol (SDP).
+- RFC 4567 (×1): **to the Inbox** (judge unsure) as RFC 4567 (heisenbug): I'm not sure whether this RFC specifies a named protocol or only an extension.
+- RFC 4568 (×1): **to the Inbox** (judge unsure) as RFC 4568 (heisenbug): I'm not sure whether this RFC specifies a named protocol or a security mechanism.
+- RFC 4569 (×1): **to the Inbox** (judge unsure) as RFC 4569 (heisenbug): I don't reliably recognise this RFC as specifying a named protocol.
+- RFC 457 (×1): **to the Inbox** (judge unsure) as RFC 457 (heisenbug): I don't reliably recognise this early RFC or the protocol it specifies.
+- RFC 4570 (×1): **to the Inbox** (judge unsure) as RFC 4570 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4571 (×1): **to the Inbox** (judge unsure) as RFC 4571 (heisenbug): I'm not sure whether this RFC defines a named protocol or only a framing method.
+- RFC 4572 (×1): **to the Inbox** (judge unsure) as RFC 4572 (heisenbug): I'm not sure whether this RFC defines a named protocol or only an SDP extension.
+- RFC 4573 (×1): **to the Inbox** (judge unsure) as RFC 4573 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4574 (×1): **to the Inbox** (judge unsure) as RFC 4574 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4575 (×1): **to the Inbox** (judge unsure) as RFC 4575 (heisenbug): I'm not sure whether this RFC defines a named protocol or only an event package.
+- RFC 4576 (×1): **to the Inbox** (judge unsure) as RFC 4576 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4577 (×1): **to the Inbox** (judge unsure) as RFC 4577 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4578 (×1): **to the Inbox** (judge unsure) as RFC 4578 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4579 (×1): **to the Inbox** (judge unsure) as RFC 4579 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 458 (×1): **to the Inbox** (judge unsure) as RFC 458 (heisenbug): I believe this early RFC is historic, but I can't confirm the protocol it names.
+- RFC 4580 (×1): **to the Inbox** (judge unsure) as RFC 4580 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4581 (×1): **to the Inbox** (judge unsure) as RFC 4581 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4582 (×1): **to the Inbox** (judge unsure) as RFC 4582 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4583 (×1): **to the Inbox** (judge unsure) as RFC 4583 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4584 (×1): **to the Inbox** (judge unsure) as RFC 4584 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4585 (×1): **to the Inbox** (judge unsure) as RFC 4585 (heisenbug): I'm not sure whether this RFC defines a named protocol or only an RTP profile extension.
+- RFC 4586 (×1): **to the Inbox** (judge unsure) as RFC 4586 (heisenbug): I don't recognise this RFC as specifying a named protocol.
+- RFC 4587 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4588 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4589 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 459 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4590 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4591 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4592 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4593 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4594 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4595 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4596 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4597 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4598 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 46 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 460 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4601 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4602 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4603 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4604 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4605 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4606 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4607 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4608 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4609 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 461 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 4610 (×1): **to the Inbox** as Anycast-RP using PIM (heisenbug): RFC 4610 specifies Anycast-RP operation using Protocol Independent Multicast (PIM).
+- RFC 4611 (×1): the model's name 'MSDP' is already in the bank: RFC 4611 covers deployment scenarios for the Multicast Source Discovery Protocol (MSDP).
+- RFC 4612 (×1): **to the Inbox** (judge unsure) as RFC 4612 (heisenbug): I do not reliably recognise what RFC 4612 specifies.
+- RFC 4613 (×1): **to the Inbox** (judge unsure) as RFC 4613 (heisenbug): I do not reliably recognise what RFC 4613 specifies.
+- RFC 4614 (×1): **to the Inbox** (judge unsure) as RFC 4614 (heisenbug): I believe RFC 4614 is a TCP specification roadmap document, not a named protocol, but I am not certain.
+- RFC 4615 (×1): not an answer: RFC 4615 defines the AES-CMAC-PRF-128 algorithm for IKE, which is an algorithm rather than a communication protocol.
+- RFC 4616 (×1): **to the Inbox** as PLAIN (SASL) (race): RFC 4616 specifies the PLAIN SASL authentication mechanism.
+- RFC 4617 (×1): **to the Inbox** (judge unsure) as RFC 4617 (heisenbug): I do not reliably recognise what RFC 4617 specifies.
+- RFC 4618 (×1): **to the Inbox** (judge unsure) as RFC 4618 (heisenbug): I do not reliably recognise what RFC 4618 specifies.
+- RFC 4619 (×1): **to the Inbox** (judge unsure) as RFC 4619 (heisenbug): I do not reliably recognise what RFC 4619 specifies.
+- RFC 462 (×1): **to the Inbox** (judge unsure) as RFC 462 (heisenbug): This is an early RFC number whose content I do not reliably recognise.
+- RFC 4620 (×1): **to the Inbox** as IPv6 Node Information Queries (heisenbug): RFC 4620 specifies the IPv6 Node Information Queries protocol.
+- RFC 4621 (×1): **to the Inbox** as MOBIKE (heisenbug): RFC 4621 describes the design of MOBIKE, the IKEv2 mobility and multihoming protocol.
+- RFC 4622 (×1): **to the Inbox** (judge unsure) as RFC 4622 (heisenbug): I do not reliably recognise what RFC 4622 specifies.
+- RFC 4623 (×1): **to the Inbox** as PWE3 Fragmentation and Reassembly (heisenbug): RFC 4623 specifies fragmentation and reassembly for the PWE3 pseudowire emulation protocol.
+- RFC 4624 (×1): **to the Inbox** (judge unsure) as RFC 4624 (heisenbug): I do not reliably recognise what RFC 4624 specifies.
+- RFC 4625 (×1): **to the Inbox** (judge unsure) as RFC 4625 (heisenbug): I do not reliably recognise what RFC 4625 specifies.
+- RFC 4626 (×1): **to the Inbox** (judge unsure) as RFC 4626 (heisenbug): I do not reliably recognise what RFC 4626 specifies.
+- RFC 4627 (×1): not an answer: RFC 4627 defines the application/json media type for JSON, a data format rather than a communication protocol.
+- RFC 4628 (×1): **to the Inbox** (judge unsure) as RFC 4628 (heisenbug): I do not reliably recognise what RFC 4628 specifies.
+- RFC 4629 (×1): not an answer: RFC 4629 is an RTP payload format for H.263 video, which is a payload format rather than a named protocol.
+- RFC 463 (×1): **to the Inbox** (judge unsure) as RFC 463 (heisenbug): This is an early RFC number whose content I do not reliably recognise.
+- RFC 4630 (×1): **to the Inbox** as Duplicate Address Detection Proxy (heisenbug): RFC 4630 specifies a Duplicate Address Detection Proxy mechanism for IPv6.
+- RFC 4631 (×1): **to the Inbox** (judge unsure) as RFC 4631 (heisenbug): I do not reliably recognise what RFC 4631 specifies.
+- RFC 4632 (×1): not an answer: RFC 4632 defines Classless Inter-domain Routing (CIDR), an addressing and routing scheme rather than a communication protocol.
+- RFC 4633 (×1): **to the Inbox** (judge unsure) as RFC 4633 (heisenbug): Only an RFC number is given, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 4634 (×1): not an answer: RFC 4634 documents the SHA hash algorithms, not a communication protocol.
+- RFC 4635 (×1): not an answer: RFC 4635 defines HMAC-SHA algorithm identifiers for TSIG, not a protocol itself.
+- RFC 4636 (×1): **to the Inbox** (judge unsure) as RFC 4636 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4638 (×1): **to the Inbox** (judge unsure) as RFC 4638 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4639 (×1): **to the Inbox** (judge unsure) as RFC 4639 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 464 (×1): **to the Inbox** (judge unsure) as RFC 464 (heisenbug): An early RFC whose specified protocol I cannot confirm from the number alone.
+- RFC 4640 (×1): **to the Inbox** (judge unsure) as RFC 4640 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4641 (×1): not an answer: RFC 4641 covers DNSSEC operational practices, not a communication protocol.
+- RFC 4642 (×1): not an answer: RFC 4642 describes using TLS with existing protocols such as IMAP and POP3, not a new named protocol.
+- RFC 4643 (×1): not an answer: RFC 4643 is an authentication extension to NNTP, not a separately named protocol.
+- RFC 4644 (×1): **to the Inbox** (judge unsure) as RFC 4644 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4645 (×1): **to the Inbox** (judge unsure) as RFC 4645 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4646 (×1): not an answer: RFC 4646 defines language tags, not a communication protocol.
+- RFC 4647 (×1): not an answer: RFC 4647 specifies matching of language tags, not a communication protocol.
+- RFC 4648 (×1): not an answer: RFC 4648 defines Base16, Base32 and Base64 encodings, not a communication protocol.
+- RFC 4649 (×1): not an answer: RFC 4649 defines a DHCPv6 relay agent remote-ID option, not a standalone protocol.
+- RFC 4650 (×1): **to the Inbox** (judge unsure) as RFC 4650 (heisenbug): I cannot confirm a named protocol for this RFC number.
+- RFC 4651 (×1): **to the Inbox** (judge unsure) as RFC 4651 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4652 (×1): **to the Inbox** (judge unsure) as RFC 4652 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4653 (×1): **to the Inbox** (judge unsure) as RFC 4653 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4654 (×1): **to the Inbox** (judge unsure) as RFC 4654 (heisenbug): I cannot confirm a named protocol for this RFC number.
+- RFC 4655 (×1): **to the Inbox** (judge unsure) as RFC 4655 (heisenbug): I cannot confirm a named protocol for this RFC number.
+- RFC 4656 (×1): **to the Inbox** as OWAMP (heisenbug): RFC 4656 specifies the One-way Active Measurement Protocol (OWAMP), a named network measurement protocol.
+- RFC 4657 (×1): **to the Inbox** (judge unsure) as RFC 4657 (heisenbug): I do not recognise a named protocol for this RFC number.
+- RFC 4659 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 466 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4660 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4661 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4662 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4663 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4664 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4665 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4666 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4667 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4668 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4669 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 467 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4670 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4671 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4672 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4673 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4674 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4675 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4676 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4677 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4678 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4679 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 468 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4680 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4681 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4682 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4683 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4684 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4685 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4686 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4687 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4688 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4689 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 469 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4690 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4691 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4692 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4693 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4694 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4695 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4696 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4697 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4698 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 47 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 470 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4701 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4702 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4703 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4704 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 4705 (×1): **to the Inbox** (judge unsure) as RFC 4705 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4706 (×1): **to the Inbox** (judge unsure) as RFC 4706 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4707 (×1): **to the Inbox** (judge unsure) as RFC 4707 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4708 (×1): **to the Inbox** (judge unsure) as RFC 4708 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4709 (×1): **to the Inbox** (judge unsure) as RFC 4709 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 471 (×1): **to the Inbox** (judge unsure) as RFC 471 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4710 (×1): **to the Inbox** (judge unsure) as RFC 4710 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4711 (×1): **to the Inbox** (judge unsure) as RFC 4711 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4712 (×1): **to the Inbox** (judge unsure) as RFC 4712 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4713 (×1): **to the Inbox** (judge unsure) as RFC 4713 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4714 (×1): **to the Inbox** (judge unsure) as RFC 4714 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4715 (×1): **to the Inbox** (judge unsure) as RFC 4715 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4716 (×1): **to the Inbox** (judge unsure) as RFC 4716 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4717 (×1): **to the Inbox** (judge unsure) as RFC 4717 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4718 (×1): **to the Inbox** (judge unsure) as RFC 4718 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4719 (×1): **to the Inbox** (judge unsure) as RFC 4719 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 472 (×1): **to the Inbox** (judge unsure) as RFC 472 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4720 (×1): **to the Inbox** (judge unsure) as RFC 4720 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4721 (×1): **to the Inbox** (judge unsure) as RFC 4721 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4722 (×1): **to the Inbox** (judge unsure) as RFC 4722 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4723 (×1): **to the Inbox** (judge unsure) as RFC 4723 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4724 (×1): **to the Inbox** (judge unsure) as RFC 4724 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4725 (×1): **to the Inbox** (judge unsure) as RFC 4725 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4726 (×1): **to the Inbox** (judge unsure) as RFC 4726 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4727 (×1): **to the Inbox** (judge unsure) as RFC 4727 (heisenbug): A bare RFC number doesn't name a protocol, and I can't identify the protocol this one specifies.
+- RFC 4728 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4729 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 473 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4730 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4731 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4732 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4733 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4734 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4735 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4736 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4737 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4738 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4739 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 474 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4740 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4741 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4742 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4743 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4744 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4745 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4746 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4747 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4748 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4749 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 475 (×1): not an answer: This is a document number, not a named protocol.
+- RFC 4750 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4752 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4753 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4754 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4755 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4756 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4757 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4758 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4759 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 476 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4760 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4761 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4762 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4763 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4764 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4765 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4766 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4767 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4768 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4769 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 477 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4770 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4771 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4772 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4773 (×1): not an answer: A bare RFC number names a document, not a named protocol.
+- RFC 4774 (×1): **to the Inbox** (judge unsure) as RFC 4774 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4775 (×1): **to the Inbox** (judge unsure) as RFC 4775 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4776 (×1): **to the Inbox** (judge unsure) as RFC 4776 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4777 (×1): **to the Inbox** (judge unsure) as RFC 4777 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4778 (×1): **to the Inbox** (judge unsure) as RFC 4778 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4779 (×1): **to the Inbox** (judge unsure) as RFC 4779 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 478 (×1): **to the Inbox** (judge unsure) as RFC 478 (heisenbug): An early historic RFC number, not a protocol name, and I cannot tell what it specifies.
+- RFC 4780 (×1): **to the Inbox** (judge unsure) as RFC 4780 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4781 (×1): **to the Inbox** (judge unsure) as RFC 4781 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4782 (×1): **to the Inbox** (judge unsure) as RFC 4782 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4783 (×1): **to the Inbox** (judge unsure) as RFC 4783 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4784 (×1): **to the Inbox** (judge unsure) as RFC 4784 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4785 (×1): **to the Inbox** (judge unsure) as RFC 4785 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4786 (×1): **to the Inbox** (judge unsure) as RFC 4786 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4787 (×1): not an answer: An RFC reference to NAT behavioural requirements, which is not a named communication protocol.
+- RFC 4788 (×1): **to the Inbox** (judge unsure) as RFC 4788 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4789 (×1): **to the Inbox** (judge unsure) as RFC 4789 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 479 (×1): **to the Inbox** (judge unsure) as RFC 479 (heisenbug): An early historic RFC number, not a protocol name, and I cannot tell what it specifies.
+- RFC 4790 (×1): not an answer: An RFC reference to an internet application collation registry, which is not a communication protocol.
+- RFC 4791 (×1): **to the Inbox** as CalDAV (race): RFC 4791 specifies Calendaring Extensions to WebDAV (CalDAV), a named protocol, so the number identifies it.
+- RFC 4792 (×1): **to the Inbox** (judge unsure) as RFC 4792 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4793 (×1): **to the Inbox** (judge unsure) as RFC 4793 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4794 (×1): **to the Inbox** (judge unsure) as RFC 4794 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4795 (×1): the model's name 'LLMNR' is already in the bank: RFC 4795 specifies Link-Local Multicast Name Resolution (LLMNR), a named protocol, so the number identifies it.
+- RFC 4796 (×1): **to the Inbox** (judge unsure) as RFC 4796 (heisenbug): An RFC number, not a protocol name, and I do not recognise what this RFC specifies.
+- RFC 4797 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4798 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 48 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 480 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4801 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4802 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4803 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4804 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4805 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4806 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4807 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4808 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4809 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4810 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4811 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4812 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4813 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4814 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4815 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4816 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4817 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4818 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4819 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 482 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4820 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4821 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4822 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4823 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4824 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4825 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4826 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4827 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4828 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4829 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 483 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4830 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4831 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4832 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4833 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4834 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4835 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4836 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4837 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4838 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4839 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4840 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4841 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4842 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4843 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4844 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 4845 (×1): **to the Inbox** (judge unsure) as RFC 4845 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4846 (×1): **to the Inbox** (judge unsure) as RFC 4846 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4847 (×1): **to the Inbox** (judge unsure) as RFC 4847 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4848 (×1): **to the Inbox** (judge unsure) as RFC 4848 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4849 (×1): **to the Inbox** (judge unsure) as RFC 4849 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 485 (×1): **to the Inbox** (judge unsure) as RFC 485 (heisenbug): I don't recognise this early RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4850 (×1): **to the Inbox** (judge unsure) as RFC 4850 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4851 (×1): **to the Inbox** (judge unsure) as RFC 4851 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4852 (×1): **to the Inbox** (judge unsure) as RFC 4852 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4853 (×1): **to the Inbox** (judge unsure) as RFC 4853 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4854 (×1): **to the Inbox** (judge unsure) as RFC 4854 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4855 (×1): **to the Inbox** (judge unsure) as RFC 4855 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4856 (×1): **to the Inbox** (judge unsure) as RFC 4856 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4857 (×1): **to the Inbox** (judge unsure) as RFC 4857 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4858 (×1): **to the Inbox** (judge unsure) as RFC 4858 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4859 (×1): **to the Inbox** (judge unsure) as RFC 4859 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 486 (×1): **to the Inbox** (judge unsure) as RFC 486 (heisenbug): I don't recognise this early RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4860 (×1): **to the Inbox** (judge unsure) as RFC 4860 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4861 (×1): **to the Inbox** as Neighbor Discovery Protocol (race): RFC 4861 specifies the IPv6 Neighbor Discovery Protocol (NDP).
+- RFC 4862 (×1): **to the Inbox** as IPv6 Stateless Address Autoconfiguration (race): RFC 4862 specifies IPv6 Stateless Address Autoconfiguration (SLAAC), a named procedure built on NDP.
+- RFC 4863 (×1): **to the Inbox** (judge unsure) as RFC 4863 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4864 (×1): not an answer: RFC 4864 is a guidance document on local network protection for IPv6, not a named protocol.
+- RFC 4865 (×1): **to the Inbox** (judge unsure) as RFC 4865 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4866 (×1): **to the Inbox** (judge unsure) as RFC 4866 (heisenbug): I don't recognise this RFC's subject well enough to say whether it specifies a named protocol.
+- RFC 4867 (×1): not an answer: RFC 4867 defines an RTP payload format for AMR audio codecs, not a named communication protocol.
+- RFC 4868 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4869 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 487 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4870 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4871 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4872 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4873 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4874 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4875 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4876 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4877 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4878 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4879 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 488 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4880 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4881 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4882 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4883 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4884 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4885 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4886 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4887 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4888 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4889 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 489 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4890 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4891 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4892 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4893 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4894 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4895 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4896 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4897 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4898 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 49 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 490 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4901 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4902 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4903 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4904 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4905 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4906 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4907 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4908 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4909 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 491 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4910 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4911 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4912 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4913 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 4914 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4915 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4916 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4917 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4918 (×1): not an answer: An RFC number cites a document rather than naming a protocol (it specifies WebDAV, but the name was not given).
+- RFC 4919 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 492 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4920 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4923 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4924 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4925 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4926 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4927 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4928 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4929 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 493 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4930 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4931 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4932 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4933 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4934 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4935 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4936 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4937 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4938 (×1): not an answer: An RFC number cites a document rather than naming a protocol.
+- RFC 4939 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 494 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4940 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4941 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4942 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4943 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4944 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4945 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4946 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4947 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4948 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4949 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 495 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4950 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4951 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4952 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4953 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4954 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4955 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4956 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4957 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4958 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4959 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 496 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4960 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 4961 (×1): not an answer: RFC 4961 covers symmetric RTP/RTCP, a mode of an existing protocol rather than a separately named protocol.
+- RFC 4962 (×1): not an answer: RFC 4962 is AAA key management guidance, not a communication protocol.
+- RFC 4963 (×1): **to the Inbox** (judge unsure) as RFC 4963 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4964 (×1): not an answer: RFC 4964 defines the P-Answer-State SIP header extension, not a standalone protocol.
+- RFC 4965 (×1): **to the Inbox** (judge unsure) as RFC 4965 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4966 (×1): **to the Inbox** (judge unsure) as RFC 4966 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4967 (×1): not an answer: RFC 4967 defines a dial string parameter for SIP URIs, not a protocol.
+- RFC 4968 (×1): **to the Inbox** (judge unsure) as RFC 4968 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4969 (×1): **to the Inbox** (judge unsure) as RFC 4969 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 497 (×1): **to the Inbox** (judge unsure) as RFC 497 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4970 (×1): **to the Inbox** (judge unsure) as RFC 4970 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4971 (×1): **to the Inbox** (judge unsure) as RFC 4971 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4972 (×1): **to the Inbox** (judge unsure) as RFC 4972 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4973 (×1): **to the Inbox** (judge unsure) as RFC 4973 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4974 (×1): **to the Inbox** (judge unsure) as RFC 4974 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4975 (×1): **to the Inbox** as MSRP (leak): RFC 4975 specifies the Message Session Relay Protocol (MSRP).
+- RFC 4976 (×1): not an answer: RFC 4976 specifies relay extensions to MSRP, not a standalone protocol.
+- RFC 4977 (×1): **to the Inbox** (judge unsure) as RFC 4977 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4978 (×1): not an answer: RFC 4978 specifies the IMAP COMPRESS extension, not a standalone protocol.
+- RFC 4979 (×1): **to the Inbox** (judge unsure) as RFC 4979 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 498 (×1): **to the Inbox** (judge unsure) as RFC 498 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4980 (×1): **to the Inbox** (judge unsure) as RFC 4980 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4981 (×1): **to the Inbox** (judge unsure) as RFC 4981 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4982 (×1): **to the Inbox** (judge unsure) as RFC 4982 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4983 (×1): **to the Inbox** (judge unsure) as RFC 4983 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 4984 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4985 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4986 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4987 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4988 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 499 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4990 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4991 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4992 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4993 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4994 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4995 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4996 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4997 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 4998 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 50 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 500 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5000 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5000 , (×1): not an answer: A bare RFC number with stray punctuation identifies a document, not a named protocol.
+- RFC 5001 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5002 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5003 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5004 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5005 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5006 (×1): **to the Inbox** as IPv6 Router Advertisement DNS Configuration Option (race): RFC 5006 specifies the RDNSS option for distributing DNS servers in IPv6 router advertisements.
+- RFC 5007 (×1): **to the Inbox** as DHCPv6 Leasequery (race): RFC 5007 defines the DHCPv6 Leasequery protocol for querying lease state.
+- RFC 5008 (×1): **to the Inbox** (judge unsure) as RFC 5008 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5009 (×1): **to the Inbox** (judge unsure) as RFC 5009 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 501 (×1): **to the Inbox** (judge unsure) as RFC 501 (heisenbug): I do not reliably recognise the subject of this early RFC.
+- RFC 5010 (×1): **to the Inbox** (judge unsure) as RFC 5010 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5011 (×1): **to the Inbox** as Automated Updates of DNSSEC Trust Anchors (race): RFC 5011 specifies an in-band protocol for automatically updating DNSSEC trust anchors.
+- RFC 5012 (×1): **to the Inbox** (judge unsure) as RFC 5012 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5013 (×1): **to the Inbox** (judge unsure) as RFC 5013 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5014 (×1): not an answer: RFC 5014 defines a programming API for IPv6 source address selection, not a communication protocol.
+- RFC 5015 (×1): **to the Inbox** (judge unsure) as RFC 5015 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5016 (×1): **to the Inbox** (judge unsure) as RFC 5016 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5017 (×1): **to the Inbox** (judge unsure) as RFC 5017 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5018 (×1): **to the Inbox** (judge unsure) as RFC 5018 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5019 (×1): **to the Inbox** as The Lightweight OCSP Profile for High-Volume Environments (race): RFC 5019 specifies a lightweight profile of the OCSP certificate status protocol.
+- RFC 5020 (×1): **to the Inbox** (judge unsure) as RFC 5020 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5021 (×1): **to the Inbox** (judge unsure) as RFC 5021 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5022 (×1): **to the Inbox** (judge unsure) as RFC 5022 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5023 (×1): **to the Inbox** as Atom Publishing Protocol (leak): RFC 5023 specifies the Atom Publishing Protocol (AtomPub).
+- RFC 5024 (×1): **to the Inbox** (judge unsure) as RFC 5024 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5025 (×1): **to the Inbox** (judge unsure) as RFC 5025 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5026 (×1): **to the Inbox** (judge unsure) as RFC 5026 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5027 (×1): **to the Inbox** (judge unsure) as RFC 5027 (heisenbug): I believe it concerns Mobile IPv6 security, but I am not certain it specifies a protocol.
+- RFC 5028 (×1): **to the Inbox** (judge unsure) as RFC 5028 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 5029 (×1): **to the Inbox** (judge unsure) as RFC 5029 (heisenbug): I do not reliably recognise the subject of this RFC.
+- RFC 503 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5030 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5031 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5032 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5033 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5034 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5035 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5036 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5037 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5038 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5039 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 504 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5040 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5041 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5042 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5043 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5044 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5045 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5046 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5047 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5048 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5049 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 505 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5050 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5051 (×1): not an answer: An RFC number cites a document, not a named protocol.
+- RFC 5052 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5053 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5054 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5055 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5056 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5057 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5058 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5059 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 506 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5060 (×1): not an answer: An RFC number, not a protocol name; RFC 5060 specifies SIP, but the guess names no protocol.
+- RFC 5061 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5062 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5063 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5064 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5065 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5066 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5067 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5068 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5069 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5070 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5071 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5072 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5073 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5074 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5075 (×1): not an answer: An RFC number, not a protocol name.
+- RFC 5076 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5077 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5078 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5079 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 508 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5080 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5081 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5082 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5083 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5084 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5085 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5086 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5087 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5088 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5089 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 509 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5090 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5091 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5092 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5093 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5094 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5095 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5096 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5097 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5098 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 51 (×1): **to the Inbox** (judge unsure) as RFC 51 (heisenbug): Early RFC whose title I can't reliably recall, so I can't tell whether it specifies a named protocol.
+- RFC 510 (×1): **to the Inbox** (judge unsure) as RFC 510 (heisenbug): Early RFC whose title I can't reliably recall, so I can't tell whether it specifies a named protocol.
+- RFC 5101 (×1): the model's name 'IPFIX' is already in the bank: RFC 5101 specifies the IP Flow Information Export (IPFIX) protocol.
+- RFC 5102 (×1): not an answer: RFC 5102 defines an information model for IPFIX, not a communication protocol.
+- RFC 5103 (×1): not an answer: RFC 5103 is an extension to IPFIX for bidirectional flows, not a separately named protocol.
+- RFC 5104 (×1): not an answer: RFC 5104 defines codec control message extensions to RTP/AVPF rather than a named protocol.
+- RFC 5105 (×1): **to the Inbox** (judge unsure) as RFC 5105 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5106 (×1): **to the Inbox** (judge unsure) as RFC 5106 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5107 (×1): **to the Inbox** (judge unsure) as RFC 5107 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5109 (×1): not an answer: RFC 5109 is an RTP payload format for generic forward error correction, not a named protocol.
+- RFC 511 (×1): **to the Inbox** (judge unsure) as RFC 511 (heisenbug): Early RFC whose title I can't reliably recall, so I can't tell whether it specifies a named protocol.
+- RFC 5110 (×1): **to the Inbox** (judge unsure) as RFC 5110 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5111 (×1): **to the Inbox** (judge unsure) as RFC 5111 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5112 (×1): not an answer: RFC 5112 defines a static compression dictionary for SigComp, not a communication protocol.
+- RFC 5113 (×1): **to the Inbox** (judge unsure) as RFC 5113 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5114 (×1): not an answer: RFC 5114 defines additional Diffie-Hellman groups, which are cryptographic parameters, not a protocol.
+- RFC 5115 (×1): **to the Inbox** (judge unsure) as RFC 5115 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5116 (×1): not an answer: RFC 5116 defines an interface for authenticated encryption, not a communication protocol.
+- RFC 5117 (×1): not an answer: RFC 5117 describes RTP topologies, which are architectures rather than a named protocol.
+- RFC 5118 (×1): **to the Inbox** (judge unsure) as RFC 5118 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5119 (×1): **to the Inbox** (judge unsure) as RFC 5119 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 512 (×1): **to the Inbox** (judge unsure) as RFC 512 (heisenbug): Early RFC whose title I can't reliably recall, so I can't tell whether it specifies a named protocol.
+- RFC 5120 (×1): **to the Inbox** as M-ISIS (heisenbug): RFC 5120 specifies M-ISIS, multi-topology routing extensions to the IS-IS routing protocol.
+- RFC 5121 (×1): **to the Inbox** (judge unsure) as RFC 5121 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5122 (×1): **to the Inbox** (judge unsure) as RFC 5122 (heisenbug): I don't reliably recognise this RFC's subject, so I can't tell whether it names a protocol.
+- RFC 5123 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5124 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5125 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5126 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5127 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5128 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5129 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 513 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5130 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5131 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5132 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5133 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5134 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5135 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5136 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5137 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5138 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5139 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 514 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5140 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5141 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5142 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5143 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5144 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5145 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5146 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5147 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5148 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5149 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 515 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5150 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5151 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5152 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5153 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5154 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5155 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5156 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5157 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5158 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5159 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 516 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5160 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5161 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5162 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5163 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5164 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5165 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5166 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5167 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5168 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5169 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5170 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5171 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5172 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5173 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5174 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5175 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5176 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5177 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5178 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5179 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 518 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5180 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5181 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5182 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5183 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5184 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5185 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5186 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5187 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5188 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5189 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 519 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5190 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5191 (×1): not an answer: An RFC number is a document reference, not the name of a protocol.
+- RFC 5192 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5193 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5194 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5195 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5196 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5197 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5198 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 52 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 520 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5201 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5202 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5203 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5204 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5205 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5206 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5207 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5208 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5209 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 521 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5210 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5211 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5212 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5213 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5214 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5215 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5216 (×1): **to the Inbox** as EAP-TLS (leak): EAP-TLS Authentication Protocol, specified in RFC 5216.
+- RFC 5217 (×1): **to the Inbox** (judge unsure) as RFC 5217 (race): Not confident which protocol, if any, RFC 5217 specifies.
+- RFC 5218 (×1): not an answer: RFC 5218 is 'What Makes for a Successful Protocol', a memo about protocols rather than a protocol.
+- RFC 5219 (×1): **to the Inbox** (judge unsure) as RFC 5219 (race): Not confident which protocol, if any, RFC 5219 specifies.
+- RFC 522 (×1): **to the Inbox** (judge unsure) as RFC 522 (race): Not confident RFC 522 specifies a named communication protocol.
+- RFC 5220 (×1): **to the Inbox** (judge unsure) as RFC 5220 (race): Not confident which protocol, if any, RFC 5220 specifies.
+- RFC 5221 (×1): **to the Inbox** (judge unsure) as RFC 5221 (race): Not confident which protocol, if any, RFC 5221 specifies.
+- RFC 5222 (×1): **to the Inbox** (judge unsure) as RFC 5222 (race): Not confident which protocol, if any, RFC 5222 specifies.
+- RFC 5223 (×1): **to the Inbox** (judge unsure) as RFC 5223 (race): Not confident which protocol, if any, RFC 5223 specifies.
+- RFC 5224 (×1): **to the Inbox** (judge unsure) as RFC 5224 (race): Not confident which protocol, if any, RFC 5224 specifies.
+- RFC 5225 (×1): **to the Inbox** (judge unsure) as RFC 5225 (race): Not confident which protocol, if any, RFC 5225 specifies.
+- RFC 5226 (×1): not an answer: RFC 5226 is the IANA Considerations guidelines (BCP 26), not a protocol.
+- RFC 5227 (×1): **to the Inbox** as IPv4 Address Conflict Detection (heisenbug): IPv4 Address Conflict Detection (ACD) mechanism, specified in RFC 5227.
+- RFC 5228 (×1): not an answer: RFC 5228 defines Sieve, an email filtering language rather than a communication protocol.
+- RFC 5229 (×1): not an answer: RFC 5229 is a Sieve extension for variables, not a communication protocol.
+- RFC 523 (×1): **to the Inbox** (judge unsure) as RFC 523 (race): Not confident RFC 523 specifies a named communication protocol.
+- RFC 5230 (×1): not an answer: RFC 5230 is a Sieve extension for vacation responses, not a communication protocol.
+- RFC 5231 (×1): not an answer: RFC 5231 is a Sieve extension for relational tests, not a communication protocol.
+- RFC 5232 (×1): not an answer: RFC 5232 is a Sieve extension for IMAP flags, not a communication protocol.
+- RFC 5233 (×1): not an answer: RFC 5233 is a Sieve extension for subaddresses, not a communication protocol.
+- RFC 5234 (×1): not an answer: RFC 5234 defines ABNF, a syntax metalanguage, not a communication protocol.
+- RFC 5235 (×1): not an answer: RFC 5235 is a Sieve extension for spam and email address tests, not a communication protocol.
+- RFC 5236 (×1): not an answer: RFC 5236 is a Sieve extension for mailbox-related actions, not a communication protocol.
+- RFC 5237 (×1): not an answer: RFC 5237 is IANA allocation guidelines for a protocol field, not a protocol.
+- RFC 5238 (×1): **to the Inbox** (judge unsure) as RFC 5238 (race): Not confident which protocol, if any, RFC 5238 specifies.
+- RFC 5239 (×1): **to the Inbox** (judge unsure) as RFC 5239 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 524 (×1): **to the Inbox** (judge unsure) as RFC 524 (heisenbug): I cannot confirm which protocol, if any, this early RFC specifies.
+- RFC 5240 (×1): **to the Inbox** (judge unsure) as RFC 5240 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5241 (×1): **to the Inbox** (judge unsure) as RFC 5241 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5242 (×1): **to the Inbox** (judge unsure) as RFC 5242 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5243 (×1): **to the Inbox** (judge unsure) as RFC 5243 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5244 (×1): **to the Inbox** (judge unsure) as RFC 5244 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5245 (×1): **to the Inbox** as ICE (race): RFC 5245 specifies ICE (Interactive Connectivity Establishment).
+- RFC 5246 (×1): **to the Inbox** as TLS 1.2 (leak): RFC 5246 specifies TLS 1.2.
+- RFC 5247 (×1): **to the Inbox** (judge unsure) as RFC 5247 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5248 (×1): **to the Inbox** (judge unsure) as RFC 5248 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5249 (×1): **to the Inbox** (judge unsure) as RFC 5249 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 525 (×1): **to the Inbox** (judge unsure) as RFC 525 (heisenbug): I cannot confirm which protocol, if any, this early RFC specifies.
+- RFC 5250 (×1): **to the Inbox** (judge unsure) as RFC 5250 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5251 (×1): **to the Inbox** (judge unsure) as RFC 5251 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5252 (×1): **to the Inbox** (judge unsure) as RFC 5252 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5253 (×1): **to the Inbox** (judge unsure) as RFC 5253 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5254 (×1): **to the Inbox** (judge unsure) as RFC 5254 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5255 (×1): **to the Inbox** (judge unsure) as RFC 5255 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5256 (×1): **to the Inbox** (judge unsure) as RFC 5256 (heisenbug): I cannot confirm whether this RFC names a protocol or only an extension.
+- RFC 5257 (×1): **to the Inbox** (judge unsure) as RFC 5257 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5258 (×1): **to the Inbox** (judge unsure) as RFC 5258 (heisenbug): I cannot confirm whether this RFC names a protocol or only an extension.
+- RFC 5259 (×1): **to the Inbox** (judge unsure) as RFC 5259 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 526 (×1): **to the Inbox** (judge unsure) as RFC 526 (heisenbug): I cannot confirm which protocol, if any, this early RFC specifies.
+- RFC 5260 (×1): **to the Inbox** (judge unsure) as RFC 5260 (heisenbug): I cannot confirm which protocol, if any, this RFC specifies.
+- RFC 5261 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5262 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5263 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5264 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5265 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5266 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5267 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5268 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5269 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 527 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5270 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5271 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5272 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5273 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5274 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5275 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5276 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5277 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5278 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5279 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 528 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5280 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5281 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5282 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5283 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5284 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5285 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5286 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5287 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5288 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5289 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 529 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5290 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5291 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5292 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5293 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5294 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5295 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5296 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5297 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5298 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 53 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 530 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5301 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5302 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5303 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5304 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5305 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5306 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5307 (×1): not an answer: An RFC number, not a named protocol.
+- RFC 5308 (×1): not an answer: RFC 5308 extends IS-IS to IPv6 routing; it is an extension, not a separately named protocol.
+- RFC 5309 (×1): not an answer: RFC 5309 covers point-to-point operation over LAN for link-state routing protocols; it is an extension, not a named protocol.
+- RFC 531 (×1): **to the Inbox** (judge unsure) as RFC 531 (heisenbug): I do not recognise a protocol specified by RFC 531.
+- RFC 5310 (×1): not an answer: RFC 5310 defines IS-IS generic cryptographic authentication, a feature rather than a named protocol.
+- RFC 5311 (×1): **to the Inbox** (judge unsure) as RFC 5311 (heisenbug): I cannot confidently identify the protocol specified by RFC 5311.
+- RFC 5316 (×1): **to the Inbox** (judge unsure) as RFC 5316 (heisenbug): I cannot confidently identify the protocol specified by RFC 5316.
+- RFC 5317 (×1): **to the Inbox** (judge unsure) as RFC 5317 (heisenbug): I cannot confidently identify the protocol specified by RFC 5317.
+- RFC 5318 (×1): **to the Inbox** (judge unsure) as RFC 5318 (heisenbug): I cannot confidently identify the protocol specified by RFC 5318.
+- RFC 532 (×1): **to the Inbox** (judge unsure) as RFC 532 (heisenbug): I do not recognise a protocol specified by RFC 532.
+- RFC 5320 (×1): **to the Inbox** (judge unsure) as RFC 5320 (heisenbug): I cannot confidently identify the protocol specified by RFC 5320.
+- RFC 5321 (×1): the model's name 'SMTP' is already in the bank: RFC 5321 specifies the Simple Mail Transfer Protocol (SMTP).
+- RFC 5322 (×1): not an answer: RFC 5322 specifies the Internet Message Format, a message format rather than a communication protocol.
+- RFC 5323 (×1): **to the Inbox** as WebDAV SEARCH (heisenbug): RFC 5323 specifies the WebDAV SEARCH protocol extension.
+- RFC 5324 (×1): **to the Inbox** (judge unsure) as RFC 5324 (heisenbug): I cannot confidently identify the protocol specified by RFC 5324.
+- RFC 5325 (×1): **to the Inbox** (judge unsure) as RFC 5325 (heisenbug): I cannot confidently identify the protocol specified by RFC 5325.
+- RFC 5326 (×1): **to the Inbox** (judge unsure) as RFC 5326 (heisenbug): I cannot confidently identify the protocol specified by RFC 5326.
+- RFC 5327 (×1): **to the Inbox** (judge unsure) as RFC 5327 (heisenbug): I cannot confidently identify the protocol specified by RFC 5327.
+- RFC 5328 (×1): **to the Inbox** (judge unsure) as RFC 5328 (heisenbug): I cannot confidently identify the protocol specified by RFC 5328.
+- RFC 5329 (×1): not an answer: RFC 5329 defines traffic engineering extensions to OSPFv3, an extension rather than a named protocol.
+- RFC 533 (×1): **to the Inbox** (judge unsure) as RFC 533 (heisenbug): I do not recognise a protocol specified by RFC 533.
+- RFC 5330 (×1): **to the Inbox** (judge unsure) as RFC 5330 (heisenbug): I cannot confidently identify the protocol specified by RFC 5330.
+- RFC 5331 (×1): not an answer: RFC 5331 covers MPLS upstream label assignment, a mechanism rather than a named protocol.
+- RFC 5332 (×1): not an answer: RFC 5332 covers MPLS multicast encapsulations, not a named protocol.
+- RFC 5333 (×1): **to the Inbox** (judge unsure) as RFC 5333 (heisenbug): I cannot confidently identify the protocol specified by RFC 5333.
+- RFC 5334 (×1): not an answer: RFC 5334 defines Ogg media types, which are not a communication protocol.
+- RFC 5335 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5336 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5337 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5338 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5339 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 534 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5340 (×1): not an answer: A bare RFC number names a document; it specifies OSPFv3 but the guess itself is not a protocol name.
+- RFC 5341 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5342 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5343 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5344 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5345 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5346 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5347 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5348 (×1): not an answer: A bare RFC number names a document; it specifies TFRC but the guess itself is not a protocol name.
+- RFC 5349 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 535 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5350 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5351 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5352 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5353 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5354 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5355 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5356 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 5357 (×1): not an answer: A bare RFC number names a document; it specifies TWAMP but the guess itself is not a protocol name.
+- RFC 5358 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5359 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5360 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5361 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5362 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5363 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5364 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5365 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5366 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5367 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5368 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5369 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 537 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5370 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5371 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5372 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5373 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5374 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5375 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5376 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5377 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5378 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5379 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 538 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5380 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5381 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5382 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5383 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5384 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5385 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5386 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5387 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5388 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5389 (×1): not an answer: An RFC number names a document, not a named communication protocol, even though that RFC specifies STUN.
+- RFC 539 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5390 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5391 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5392 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5393 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5394 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5395 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5396 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5397 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5398 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 54 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5401 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5402 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5403 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5404 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5405 (×1): not an answer: An RFC number names a document, not a named communication protocol.
+- RFC 5406 (×1): not an answer: RFC 5406 is a guidelines document for specifying IPsec usage, not a communication protocol.
+- RFC 5407 (×1): **to the Inbox** (judge unsure) as RFC 5407 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5408 (×1): **to the Inbox** (judge unsure) as RFC 5408 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5409 (×1): **to the Inbox** (judge unsure) as RFC 5409 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5410 (×1): **to the Inbox** (judge unsure) as RFC 5410 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5411 (×1): **to the Inbox** (judge unsure) as RFC 5411 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5412 (×1): **to the Inbox** (judge unsure) as RFC 5412 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5413 (×1): **to the Inbox** (judge unsure) as RFC 5413 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5414 (×1): **to the Inbox** (judge unsure) as RFC 5414 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5415 (×1): the model's name 'CAPWAP' is already in the bank: RFC 5415 is the CAPWAP (Control And Provisioning of Wireless Access Points) protocol specification.
+- RFC 5416 (×1): the model's name 'CAPWAP' is already in the bank: RFC 5416 is the CAPWAP protocol binding for IEEE 802.11 wireless networks.
+- RFC 5417 (×1): not an answer: RFC 5417 is a CAPWAP DHCP option definition, not a standalone protocol.
+- RFC 5418 (×1): **to the Inbox** (judge unsure) as RFC 5418 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5419 (×1): **to the Inbox** (judge unsure) as RFC 5419 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 542 (×1): the model's name 'FTP' is already in the bank: RFC 542 is an early (1973) File Transfer Protocol specification.
+- RFC 5420 (×1): **to the Inbox** (judge unsure) as RFC 5420 (heisenbug): This appears to cover MPLS RSVP-TE attribute encoding rather than a communication protocol, but I am not certain.
+- RFC 5421 (×1): **to the Inbox** (judge unsure) as RFC 5421 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5422 (×1): **to the Inbox** (judge unsure) as RFC 5422 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5423 (×1): **to the Inbox** (judge unsure) as RFC 5423 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5424 (×1): the model's name 'Syslog' is already in the bank: RFC 5424 is the Syslog Protocol specification.
+- RFC 5425 (×1): **to the Inbox** as Syslog over TLS (race): RFC 5425 specifies the TLS transport mapping for Syslog.
+- RFC 5426 (×1): **to the Inbox** as Syslog over UDP (race): RFC 5426 specifies transmitting Syslog messages over UDP.
+- RFC 5427 (×1): not an answer: RFC 5427 defines textual conventions for Syslog management, not a protocol.
+- RFC 5428 (×1): **to the Inbox** (judge unsure) as RFC 5428 (heisenbug): I cannot confidently identify the protocol this RFC specifies.
+- RFC 5429 (×1): not an answer: RFC 5429 is a Sieve mail filtering language extension, not a communication protocol.
+- RFC 543 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5430 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5431 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5432 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5433 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5434 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5435 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5436 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5437 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5438 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5439 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 544 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5440 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5441 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5442 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5443 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5444 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5445 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5446 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5447 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5448 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5449 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 545 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5450 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5451 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5452 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5453 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5454 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5455 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5456 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5457 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5458 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5459 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 546 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5460 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5461 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5462 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5463 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5464 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5465 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5466 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5467 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5468 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5469 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 547 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5470 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5471 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5472 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5473 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5474 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 5475 (×1): **to the Inbox** (judge unsure) as RFC 5475 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5476 (×1): **to the Inbox** (judge unsure) as RFC 5476 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5477 (×1): **to the Inbox** (judge unsure) as RFC 5477 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5478 (×1): **to the Inbox** (judge unsure) as RFC 5478 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5479 (×1): **to the Inbox** (judge unsure) as RFC 5479 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 548 (×1): **to the Inbox** (judge unsure) as RFC 548 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5480 (×1): **to the Inbox** (judge unsure) as RFC 5480 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5481 (×1): **to the Inbox** (judge unsure) as RFC 5481 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5482 (×1): **to the Inbox** (judge unsure) as RFC 5482 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5483 (×1): **to the Inbox** (judge unsure) as RFC 5483 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5484 (×1): **to the Inbox** (judge unsure) as RFC 5484 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5485 (×1): **to the Inbox** (judge unsure) as RFC 5485 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5486 (×1): **to the Inbox** (judge unsure) as RFC 5486 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5487 (×1): **to the Inbox** (judge unsure) as RFC 5487 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5488 (×1): **to the Inbox** (judge unsure) as RFC 5488 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5489 (×1): **to the Inbox** (judge unsure) as RFC 5489 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 549 (×1): **to the Inbox** (judge unsure) as RFC 549 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5490 (×1): **to the Inbox** (judge unsure) as RFC 5490 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5491 (×1): **to the Inbox** (judge unsure) as RFC 5491 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5492 (×1): **to the Inbox** (judge unsure) as RFC 5492 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5493 (×1): **to the Inbox** (judge unsure) as RFC 5493 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5494 (×1): **to the Inbox** (judge unsure) as RFC 5494 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5495 (×1): **to the Inbox** (judge unsure) as RFC 5495 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5496 (×1): **to the Inbox** (judge unsure) as RFC 5496 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5497 (×1): **to the Inbox** (judge unsure) as RFC 5497 (heisenbug): A bare RFC number, and I cannot confirm which named protocol, if any, it specifies.
+- RFC 5498 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 55 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 550 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5501 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5502 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5503 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5504 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5505 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5506 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5507 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5508 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5509 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 551 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5510 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5511 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5512 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5513 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5514 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5515 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5516 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5517 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5518 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5519 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 552 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5520 (×1): not an answer: A bare RFC number identifies a document, not a named communication protocol.
+- RFC 5521 (×1): **to the Inbox** (judge unsure) as RFC 5521 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5522 (×1): **to the Inbox** (judge unsure) as RFC 5522 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5523 (×1): **to the Inbox** (judge unsure) as RFC 5523 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5524 (×1): **to the Inbox** (judge unsure) as RFC 5524 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5525 (×1): **to the Inbox** (judge unsure) as RFC 5525 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5526 (×1): **to the Inbox** (judge unsure) as RFC 5526 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5527 (×1): **to the Inbox** (judge unsure) as RFC 5527 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5528 (×1): **to the Inbox** (judge unsure) as RFC 5528 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5529 (×1): **to the Inbox** (judge unsure) as RFC 5529 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 553 (×1): **to the Inbox** (judge unsure) as RFC 553 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5530 (×1): **to the Inbox** (judge unsure) as RFC 5530 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5531 (×1): **to the Inbox** (judge unsure) as RFC 5531 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5532 (×1): **to the Inbox** (judge unsure) as RFC 5532 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5533 (×1): **to the Inbox** (judge unsure) as RFC 5533 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5534 (×1): **to the Inbox** (judge unsure) as RFC 5534 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5535 (×1): **to the Inbox** (judge unsure) as RFC 5535 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5536 (×1): **to the Inbox** (judge unsure) as RFC 5536 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5537 (×1): **to the Inbox** (judge unsure) as RFC 5537 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5538 (×1): **to the Inbox** (judge unsure) as RFC 5538 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5539 (×1): **to the Inbox** (judge unsure) as RFC 5539 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5540 (×1): **to the Inbox** (judge unsure) as RFC 5540 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5541 (×1): **to the Inbox** (judge unsure) as RFC 5541 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5542 (×1): **to the Inbox** (judge unsure) as RFC 5542 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5543 (×1): **to the Inbox** (judge unsure) as RFC 5543 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5544 (×1): **to the Inbox** (judge unsure) as RFC 5544 (heisenbug): I cannot identify a named protocol for this RFC number, and the guess gives no name.
+- RFC 5545 (×1): not an answer: Specifies iCalendar, a data format rather than a communication protocol.
+- RFC 5546 (×1): **to the Inbox** as iTIP (heisenbug): RFC 5546 specifies the iCalendar Transport-Independent Interoperability Protocol (iTIP).
+- RFC 5547 (×1): **to the Inbox** (judge unsure) as RFC 5547 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5548 (×1): **to the Inbox** (judge unsure) as RFC 5548 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5549 (×1): not an answer: Describes an extension to BGP, not a named protocol of its own.
+- RFC 555 (×1): **to the Inbox** (judge unsure) as RFC 555 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5550 (×1): **to the Inbox** (judge unsure) as RFC 5550 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5551 (×1): **to the Inbox** (judge unsure) as RFC 5551 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5552 (×1): **to the Inbox** (judge unsure) as RFC 5552 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5553 (×1): **to the Inbox** (judge unsure) as RFC 5553 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5554 (×1): **to the Inbox** (judge unsure) as RFC 5554 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5555 (×1): **to the Inbox** (judge unsure) as RFC 5555 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5556 (×1): **to the Inbox** (judge unsure) as RFC 5556 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5557 (×1): **to the Inbox** (judge unsure) as RFC 5557 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5558 (×1): **to the Inbox** (judge unsure) as RFC 5558 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5559 (×1): **to the Inbox** (judge unsure) as RFC 5559 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 556 (×1): **to the Inbox** (judge unsure) as RFC 556 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5560 (×1): **to the Inbox** (judge unsure) as RFC 5560 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5561 (×1): **to the Inbox** (judge unsure) as RFC 5561 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5562 (×1): **to the Inbox** (judge unsure) as RFC 5562 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5563 (×1): **to the Inbox** (judge unsure) as RFC 5563 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5564 (×1): **to the Inbox** (judge unsure) as RFC 5564 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5565 (×1): **to the Inbox** (judge unsure) as RFC 5565 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5566 (×1): **to the Inbox** (judge unsure) as RFC 5566 (heisenbug): I do not recognise which protocol this RFC specifies.
+- RFC 5567 (×1): **to the Inbox** (judge unsure) as RFC 5567 (heisenbug): I believe this RFC covers media server control but am not sure it names a communication protocol.
+- RFC 5568 (×1): not an answer: This is a document number, not a protocol name, although RFC 5568 itself specifies SIP call control transfer.
+- RFC 5569 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 557 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5570 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5571 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5572 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5573 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5574 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5575 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5576 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5577 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5578 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5579 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5580 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5581 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5582 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5583 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5584 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5585 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5586 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5587 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5588 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5589 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 559 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5590 (×1): not an answer: This is a document number, not a protocol name.
+- RFC 5591 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5592 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5593 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5594 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5595 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5596 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5597 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5598 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 56 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 560 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5601 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5602 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5603 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5604 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5605 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5606 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5607 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5608 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5609 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 561 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5610 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5611 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5612 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5613 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5614 (×1): not an answer: A bare RFC document number does not name a protocol.
+- RFC 5615 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5616 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5617 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5618 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5619 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 562 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5620 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5621 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5622 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5623 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5624 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5625 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5626 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5627 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5628 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5629 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 563 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5630 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5631 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5632 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5633 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5634 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5635 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5636 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5637 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5638 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5639 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5640 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5641 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5642 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5643 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5644 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5645 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5646 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5647 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5648 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5649 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 565 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5650 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5651 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5652 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5653 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5654 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5655 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5656 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5657 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5658 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5659 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 566 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5660 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5661 (×1): **to the Inbox** as NFSv4.1 (race): RFC 5661 specifies Network File System version 4.1.
+- RFC 5662 (×1): not an answer: RFC 5662 is the XDR encoding description for NFSv4.1, not a protocol in itself.
+- RFC 5663 (×1): not an answer: RFC 5663 is the pNFS block layout specification, not a standalone protocol.
+- RFC 5664 (×1): not an answer: RFC 5664 is the pNFS object-based layout specification, not a standalone protocol.
+- RFC 5665 (×1): **to the Inbox** (judge unsure) as RFC 5665 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5666 (×1): **to the Inbox** as RPC over RDMA (race): RFC 5666 specifies the RPC-over-RDMA transport for Remote Procedure Call.
+- RFC 5667 (×1): **to the Inbox** (judge unsure) as RFC 5667 (heisenbug): I believe this covers NFS direct data placement, but I am not certain.
+- RFC 5668 (×1): **to the Inbox** (judge unsure) as RFC 5668 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5669 (×1): **to the Inbox** (judge unsure) as RFC 5669 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 567 (×1): **to the Inbox** (judge unsure) as RFC 567 (heisenbug): I do not reliably recall what this early RFC specifies.
+- RFC 5670 (×1): **to the Inbox** (judge unsure) as RFC 5670 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5671 (×1): **to the Inbox** (judge unsure) as RFC 5671 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5672 (×1): **to the Inbox** (judge unsure) as RFC 5672 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5673 (×1): **to the Inbox** (judge unsure) as RFC 5673 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5674 (×1): **to the Inbox** (judge unsure) as RFC 5674 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5675 (×1): **to the Inbox** (judge unsure) as RFC 5675 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5676 (×1): **to the Inbox** (judge unsure) as RFC 5676 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5677 (×1): **to the Inbox** (judge unsure) as RFC 5677 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5678 (×1): **to the Inbox** (judge unsure) as RFC 5678 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5679 (×1): **to the Inbox** (judge unsure) as RFC 5679 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 568 (×1): **to the Inbox** (judge unsure) as RFC 568 (heisenbug): I do not reliably recall what this early RFC specifies.
+- RFC 5680 (×1): **to the Inbox** (judge unsure) as RFC 5680 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5681 (×1): not an answer: RFC 5681 specifies TCP congestion control, a mechanism within TCP rather than a separate protocol.
+- RFC 5682 (×1): not an answer: RFC 5682 specifies Forward RTO-Recovery, a TCP loss-recovery mechanism rather than a separate protocol.
+- RFC 5683 (×1): **to the Inbox** (judge unsure) as RFC 5683 (heisenbug): I do not reliably recall what this RFC specifies.
+- RFC 5684 (×1): **to the Inbox** (judge unsure) as RFC 5684 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5685 (×1): **to the Inbox** (judge unsure) as RFC 5685 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5686 (×1): **to the Inbox** (judge unsure) as RFC 5686 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5687 (×1): **to the Inbox** (judge unsure) as RFC 5687 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5688 (×1): **to the Inbox** (judge unsure) as RFC 5688 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5689 (×1): **to the Inbox** (judge unsure) as RFC 5689 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 569 (×1): **to the Inbox** (judge unsure) as RFC 569 (heisenbug): Early RFC number, not a protocol name; unclear whether it specifies a named protocol.
+- RFC 5690 (×1): **to the Inbox** (judge unsure) as RFC 5690 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5691 (×1): **to the Inbox** (judge unsure) as RFC 5691 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5692 (×1): **to the Inbox** (judge unsure) as RFC 5692 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5693 (×1): **to the Inbox** (judge unsure) as RFC 5693 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5694 (×1): **to the Inbox** (judge unsure) as RFC 5694 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5695 (×1): **to the Inbox** (judge unsure) as RFC 5695 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5696 (×1): **to the Inbox** (judge unsure) as RFC 5696 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5697 (×1): **to the Inbox** (judge unsure) as RFC 5697 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5698 (×1): **to the Inbox** (judge unsure) as RFC 5698 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 57 (×1): **to the Inbox** (judge unsure) as RFC 57 (heisenbug): Early RFC number, not a protocol name; unclear whether it specifies a named protocol.
+- RFC 570 (×1): **to the Inbox** (judge unsure) as RFC 570 (heisenbug): Early RFC number, not a protocol name; unclear whether it specifies a named protocol.
+- RFC 5701 (×1): **to the Inbox** (judge unsure) as RFC 5701 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5702 (×1): **to the Inbox** (judge unsure) as RFC 5702 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5703 (×1): **to the Inbox** (judge unsure) as RFC 5703 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5704 (×1): **to the Inbox** (judge unsure) as RFC 5704 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5705 (×1): **to the Inbox** (judge unsure) as RFC 5705 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5706 (×1): **to the Inbox** (judge unsure) as RFC 5706 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5707 (×1): **to the Inbox** (judge unsure) as RFC 5707 (heisenbug): Bare RFC number, not a protocol name; unclear whether this RFC specifies a named protocol.
+- RFC 5708 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5709 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 571 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5710 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5711 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5712 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5713 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5714 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5715 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5716 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5717 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5718 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5719 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5720 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5721 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5722 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5723 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5724 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5725 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5726 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5727 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5728 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5729 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 573 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5730 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 5731 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5732 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5733 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5734 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5735 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5736 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5737 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5738 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5739 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 574 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5740 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5741 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5742 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5743 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5744 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5745 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5746 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5747 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5748 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5749 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5750 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5751 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5752 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5753 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5754 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5755 (×1): not an answer: Attribute certificate profile for authorization, a PKI data format rather than a communication protocol.
+- RFC 5756 (×1): **to the Inbox** (judge unsure) as RFC 5756 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5757 (×1): **to the Inbox** (judge unsure) as RFC 5757 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5758 (×1): not an answer: Additional DSA and ECDSA algorithms for X.509 PKI, not a communication protocol.
+- RFC 5759 (×1): not an answer: Suite B certificate and CRL profile, a PKI profile rather than a protocol.
+- RFC 576 (×1): **to the Inbox** (judge unsure) as RFC 576 (heisenbug): A bare early RFC number I cannot confidently identify, so it needs review.
+- RFC 5760 (×1): **to the Inbox** (judge unsure) as RFC 5760 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5761 (×1): not an answer: Describes multiplexing RTP and RTCP on one port, a technique rather than a named protocol.
+- RFC 5762 (×1): **to the Inbox** (judge unsure) as RFC 5762 (heisenbug): Likely RTP over DCCP, a transport mapping; not certain it counts as a named protocol.
+- RFC 5763 (×1): not an answer: Framework for setting up secure RTP sessions via SDP, a framework rather than a protocol.
+- RFC 5764 (×1): **to the Inbox** as DTLS-SRTP (heisenbug): DTLS extension for establishing SRTP keys, a named protocol mechanism specified in an RFC.
+- RFC 5765 (×1): **to the Inbox** (judge unsure) as RFC 5765 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5766 (×1): **to the Inbox** as TURN (race): Traversal Using Relays around NAT, a named protocol specified in this RFC.
+- RFC 5767 (×1): **to the Inbox** (judge unsure) as RFC 5767 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5768 (×1): not an answer: Indicates ICE support in SIP, a signalling extension rather than a standalone protocol.
+- RFC 5769 (×1): not an answer: Test vectors for STUN, a test document rather than a protocol.
+- RFC 577 (×1): **to the Inbox** (judge unsure) as RFC 577 (heisenbug): A bare early RFC number I cannot confidently identify, so it needs review.
+- RFC 5770 (×1): **to the Inbox** (judge unsure) as RFC 5770 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5771 (×1): not an answer: IANA guidelines for IPv4 multicast address assignments, not a protocol.
+- RFC 5772 (×1): **to the Inbox** (judge unsure) as RFC 5772 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5773 (×1): **to the Inbox** (judge unsure) as RFC 5773 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5774 (×1): **to the Inbox** (judge unsure) as RFC 5774 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5775 (×1): the model's name 'ALC' is already in the bank: Asynchronous Layered Coding protocol instantiation, a named protocol specified in an RFC.
+- RFC 5776 (×1): **to the Inbox** (judge unsure) as RFC 5776 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5777 (×1): **to the Inbox** (judge unsure) as RFC 5777 (heisenbug): I do not reliably recall this RFC's subject, so it needs review.
+- RFC 5778 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5779 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 578 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5780 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5781 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5782 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5783 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5784 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5785 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5786 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5787 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5788 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5789 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 579 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5790 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5791 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5792 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5793 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5794 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5795 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5796 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5797 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5798 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 58 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 580 (×1): not an answer: An RFC number names a document, not a named protocol.
+- RFC 5801 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5802 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5803 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5804 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5805 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5806 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5807 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5808 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 581 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5810 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5811 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5812 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5813 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5814 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5815 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5816 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5817 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5818 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5819 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 582 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5820 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5824 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5825 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5826 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5827 (×1): not an answer: An RFC number names a specification document, not a protocol.
+- RFC 5828 (×1): **to the Inbox** (judge unsure) as RFC 5828 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5829 (×1): **to the Inbox** (judge unsure) as RFC 5829 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5830 (×1): **to the Inbox** (judge unsure) as RFC 5830 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5831 (×1): **to the Inbox** (judge unsure) as RFC 5831 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5832 (×1): **to the Inbox** (judge unsure) as RFC 5832 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5833 (×1): **to the Inbox** (judge unsure) as RFC 5833 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5834 (×1): **to the Inbox** (judge unsure) as RFC 5834 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5835 (×1): **to the Inbox** (judge unsure) as RFC 5835 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5836 (×1): **to the Inbox** (judge unsure) as RFC 5836 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5837 (×1): **to the Inbox** (judge unsure) as RFC 5837 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5838 (×1): **to the Inbox** (judge unsure) as RFC 5838 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5839 (×1): **to the Inbox** (judge unsure) as RFC 5839 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 584 (×1): **to the Inbox** (judge unsure) as RFC 584 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5840 (×1): **to the Inbox** (judge unsure) as RFC 5840 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5841 (×1): **to the Inbox** (judge unsure) as RFC 5841 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5842 (×1): **to the Inbox** (judge unsure) as RFC 5842 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5843 (×1): **to the Inbox** (judge unsure) as RFC 5843 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5844 (×1): **to the Inbox** (judge unsure) as RFC 5844 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5845 (×1): **to the Inbox** (judge unsure) as RFC 5845 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5846 (×1): **to the Inbox** (judge unsure) as RFC 5846 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5847 (×1): **to the Inbox** (judge unsure) as RFC 5847 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5848 (×1): **to the Inbox** (judge unsure) as RFC 5848 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5849 (×1): **to the Inbox** as OAuth 1.0 (race): OAuth 1.0 is specified in RFC 5849.
+- RFC 585 (×1): **to the Inbox** (judge unsure) as RFC 585 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5850 (×1): **to the Inbox** (judge unsure) as RFC 5850 (heisenbug): A bare RFC number, not a protocol name, and I cannot tell which protocol it specifies.
+- RFC 5851 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5852 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5853 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5854 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5855 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5856 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5857 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5858 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5859 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 586 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5860 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5861 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5862 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5863 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5864 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5865 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5866 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5867 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5868 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5869 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 587 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5870 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5871 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5872 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5873 (×1): not an answer: An RFC number names a standards document, not a protocol.
+- RFC 5874 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5875 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5876 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5877 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5878 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5879 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 588 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5880 (×1): not an answer: An RFC document number, not a named protocol; the name would have to be given.
+- RFC 5881 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5882 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5883 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5884 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5885 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5886 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5887 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5888 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5889 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 589 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5890 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5891 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5892 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5893 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5894 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5895 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5896 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 5897 (×1): **to the Inbox** (judge unsure) as RFC 5897 (heisenbug): Not confidently recalled; it may be a SIP service-identification extension rather than a standalone protocol.
+- RFC 5898 (×1): **to the Inbox** (judge unsure) as RFC 5898 (heisenbug): Not confidently recalled; possibly a connectivity-fault-management document, not a named protocol.
+- RFC 59 (×1): **to the Inbox** (judge unsure) as RFC 59 (heisenbug): Not a recognised RFC number; cannot identify it.
+- RFC 590 (×1): **to the Inbox** (judge unsure) as RFC 590 (heisenbug): Early 1970s RFC number I cannot identify with confidence.
+- RFC 5901 (×1): **to the Inbox** (judge unsure) as RFC 5901 (heisenbug): Not confidently recalled; cannot tell whether it specifies a named protocol.
+- RFC 5902 (×1): **to the Inbox** (judge unsure) as RFC 5902 (heisenbug): Not confidently recalled; cannot tell whether it specifies a named protocol.
+- RFC 5903 (×1): not an answer: Defines elliptic curve groups for IKE, a parameter specification rather than a communication protocol.
+- RFC 5904 (×1): **to the Inbox** (judge unsure) as RFC 5904 (heisenbug): Not confidently recalled; cannot tell whether it specifies a named protocol.
+- RFC 5905 (×1): the model's name 'NTP' is already in the bank: RFC 5905 specifies Network Time Protocol version 4 (NTPv4).
+- RFC 5906 (×1): **to the Inbox** (judge unsure) as RFC 5906 (heisenbug): Likely an NTP Autokey specification, an extension to NTP rather than a separate named protocol.
+- RFC 5907 (×1): **to the Inbox** (judge unsure) as RFC 5907 (heisenbug): Not confidently recalled; may be an NTP-related management document.
+- RFC 5908 (×1): not an answer: Defines an NTP server option for DHCPv6, a DHCP option rather than a protocol.
+- RFC 5909 (×1): **to the Inbox** (judge unsure) as RFC 5909 (heisenbug): Not confidently recalled; cannot tell whether it specifies a named protocol.
+- RFC 591 (×1): **to the Inbox** (judge unsure) as RFC 591 (heisenbug): Early 1970s RFC number I cannot identify with confidence.
+- RFC 5910 (×1): not an answer: Maps DNS security extensions onto EPP; an extension of an existing protocol, not a standalone protocol.
+- RFC 5911 (×1): not an answer: Defines ASN.1 modules for CMS and S/MIME, not a communication protocol.
+- RFC 5912 (×1): not an answer: Defines ASN.1 modules for PKIX, not a communication protocol.
+- RFC 5913 (×1): **to the Inbox** (judge unsure) as RFC 5913 (heisenbug): Not confidently recalled; cannot tell whether it specifies a named protocol.
+- RFC 5914 (×1): not an answer: Defines a trust anchor format, a data structure rather than a protocol.
+- RFC 5915 (×1): not an answer: Defines an elliptic curve private key format, not a communication protocol.
+- RFC 5916 (×1): **to the Inbox** (judge unsure) as RFC 5916 (heisenbug): Not confidently recalled; likely a certificate-format document rather than a protocol.
+- RFC 5917 (×1): **to the Inbox** (judge unsure) as RFC 5917 (heisenbug): Not confidently recalled; cannot tell whether it specifies a named protocol.
+- RFC 5918 (×1): **to the Inbox** (judge unsure) as RFC 5918 (heisenbug): Likely an LDP protocol extension; unsure whether it counts as a named protocol.
+- RFC 5919 (×1): **to the Inbox** (judge unsure) as RFC 5919 (heisenbug): Likely an LDP-related extension; unsure whether it counts as a named protocol.
+- RFC 592 (×1): **to the Inbox** (judge unsure) as RFC 592 (heisenbug): Early 1970s RFC number I cannot identify with confidence.
+- RFC 5920 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one is a security framework document.
+- RFC 5921 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one is an MPLS framework document.
+- RFC 5922 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers SIP domain certificates.
+- RFC 5923 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers SIP connection reuse.
+- RFC 5924 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers SIP extended key usage.
+- RFC 5925 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one specifies the TCP Authentication Option.
+- RFC 5926 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers ECC cryptographic algorithms.
+- RFC 5927 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers ICMP attacks against TCP.
+- RFC 5928 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers TURN resolution.
+- RFC 5929 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers TLS channel bindings.
+- RFC 593 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5930 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5931 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5932 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers Camellia cipher suites for TLS.
+- RFC 5933 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5934 (×1): not an answer: An RFC number identifies a document, not a named protocol; the protocol it specifies is TAMP, which the player did not name.
+- RFC 5935 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5936 (×1): not an answer: An RFC number identifies a document, not a named protocol; the protocol it specifies is AXFR, which the player did not name.
+- RFC 5937 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5938 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5939 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 594 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5940 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5941 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 5942 (×1): not an answer: An RFC number identifies a document, not a named protocol; this one covers IPv6 subnet models.
+- RFC 5943 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5944 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5945 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5946 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5947 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5948 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5949 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 595 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5950 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5951 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5952 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5953 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5954 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5955 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5956 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5957 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5958 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5959 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 596 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5960 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5961 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5962 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5963 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5964 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5965 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 5966 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5967 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5968 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5969 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 597 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5970 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5971 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5972 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5973 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5974 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5975 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5976 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5977 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5978 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5979 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 598 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5980 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5981 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5982 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5983 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5984 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5985 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5986 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5987 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5988 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 5989 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 599 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5990 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5991 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5992 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5993 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5994 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5995 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5996 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5997 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 5998 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 60 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 600 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6001 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6001 , (×1): not an answer: This is an RFC document number with stray punctuation, not the name of a protocol.
+- RFC 6002 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6003 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6004 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6005 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6006 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6007 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6008 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6009 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 601 (×1): not an answer: This is an RFC document number, not the name of a protocol.
+- RFC 6010 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6011 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6012 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6013 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6014 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6015 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6016 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6017 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6018 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6019 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 602 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6020 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6021 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6022 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6023 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6024 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6025 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6026 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6027 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6028 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6029 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 603 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6030 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6031 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6032 (×1): not an answer: An RFC number is a document reference, not a named communication protocol.
+- RFC 6033 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6034 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6035 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6036 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6037 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6038 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6039 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 604 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6040 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6041 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6042 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6043 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6044 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6045 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6046 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6047 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6048 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6049 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6050 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6051 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6052 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6053 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6054 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6055 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6056 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 6057 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6058 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6059 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 606 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6060 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6061 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6062 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6063 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6064 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6065 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6066 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6067 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6068 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6069 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 607 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6070 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6071 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6072 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6073 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6074 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6075 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6076 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6077 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6078 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6079 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 608 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6080 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6081 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6082 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6083 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6084 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6085 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6086 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6087 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6088 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6089 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 609 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6090 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6091 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6092 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6093 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6094 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6095 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6096 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6097 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6098 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 61 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 610 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6101 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6104 (×1): not an answer: A bare RFC number is a document identifier, not a named protocol.
+- RFC 6105 (×1): not an answer: RFC 6105 specifies IPv6 Router Advertisement Guard, a security mechanism rather than a named protocol.
+- RFC 6106 (×1): not an answer: RFC 6106 defines IPv6 Router Advertisement options for DNS configuration, an option within an existing protocol rather than a named protocol.
+- RFC 6107 (×1): **to the Inbox** (judge unsure) as RFC 6107 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6108 (×1): **to the Inbox** (judge unsure) as RFC 6108 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6109 (×1): **to the Inbox** (judge unsure) as RFC 6109 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 611 (×1): **to the Inbox** (judge unsure) as RFC 611 (heisenbug): I do not reliably recall this early RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6110 (×1): **to the Inbox** (judge unsure) as RFC 6110 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6111 (×1): **to the Inbox** (judge unsure) as RFC 6111 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6112 (×1): **to the Inbox** (judge unsure) as RFC 6112 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6113 (×1): not an answer: RFC 6113 is a generalized framework for Kerberos pre-authentication, not a named protocol itself.
+- RFC 6114 (×1): **to the Inbox** (judge unsure) as RFC 6114 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6115 (×1): **to the Inbox** (judge unsure) as RFC 6115 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6116 (×1): **to the Inbox** (judge unsure) as RFC 6116 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6117 (×1): **to the Inbox** (judge unsure) as RFC 6117 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6118 (×1): **to the Inbox** (judge unsure) as RFC 6118 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6119 (×1): not an answer: RFC 6119 updates IPv6 node requirements, a requirements document rather than a named protocol.
+- RFC 612 (×1): **to the Inbox** (judge unsure) as RFC 612 (heisenbug): I do not reliably recall this early RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6120 (×1): the model's name 'XMPP' is already in the bank: RFC 6120 is XMPP Core, the document that specifies the Extensible Messaging and Presence Protocol.
+- RFC 6121 (×1): not an answer: RFC 6121 covers XMPP instant messaging and presence extensions, not a standalone named protocol.
+- RFC 6122 (×1): not an answer: RFC 6122 specifies XMPP address format, a component of XMPP rather than a standalone named protocol.
+- RFC 6123 (×1): **to the Inbox** (judge unsure) as RFC 6123 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6124 (×1): **to the Inbox** (judge unsure) as RFC 6124 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6125 (×1): not an answer: RFC 6125 covers verifying domain-based service identity within TLS, a certificate practice rather than a named protocol.
+- RFC 6126 (×1): **to the Inbox** (judge unsure) as RFC 6126 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6127 (×1): **to the Inbox** (judge unsure) as RFC 6127 (heisenbug): I do not reliably recall this RFC's subject, so a reviewer should check whether it defines a named protocol.
+- RFC 6128 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6129 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 613 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6130 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6131 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6132 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6133 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6134 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6135 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6136 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6137 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6138 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6139 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 614 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6140 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6141 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6142 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6143 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6144 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6145 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6146 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6147 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6148 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6149 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 615 (×1): not an answer: An RFC document number, not the name of a communication protocol.
+- RFC 6150 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6151 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6152 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6153 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6154 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6155 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6156 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6157 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6158 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6159 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 616 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6160 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6161 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6162 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6163 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6164 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6165 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6166 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6167 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6168 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6169 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 617 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6170 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6171 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6172 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6173 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6174 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6175 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6176 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6177 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6178 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6179 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 618 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6180 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6181 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6182 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6183 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6184 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6185 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6186 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6187 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6188 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6189 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 619 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6190 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6191 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6192 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6193 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6194 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6195 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6196 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6197 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6198 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 62 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 620 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6201 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6202 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6203 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6204 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6205 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6206 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6207 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6208 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6209 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 621 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6210 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6211 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6212 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6213 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6214 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6215 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6216 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6217 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6218 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 6219 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 622 (×1): **to the Inbox** (judge unsure) as RFC 622 (heisenbug): I can't identify an RFC 622 that specifies a named protocol, so it goes to review.
+- RFC 6220 (×1): **to the Inbox** (judge unsure) as RFC 6220 (heisenbug): I can't identify a named protocol specified by RFC 6220, so it goes to review.
+- RFC 6221 (×1): **to the Inbox** (judge unsure) as RFC 6221 (heisenbug): I believe it defines a DHCPv6 relay-agent mechanism rather than a standalone protocol, but I'm not certain.
+- RFC 6222 (×1): **to the Inbox** (judge unsure) as RFC 6222 (heisenbug): I can't identify a named protocol specified by RFC 6222, so it goes to review.
+- RFC 6223 (×1): **to the Inbox** (judge unsure) as RFC 6223 (heisenbug): I can't identify a named protocol specified by RFC 6223, so it goes to review.
+- RFC 6224 (×1): **to the Inbox** (judge unsure) as RFC 6224 (heisenbug): I can't identify a named protocol specified by RFC 6224, so it goes to review.
+- RFC 6225 (×1): **to the Inbox** (judge unsure) as RFC 6225 (heisenbug): I believe it defines DHCP location options rather than a named protocol, but I'm not certain.
+- RFC 6226 (×1): **to the Inbox** (judge unsure) as RFC 6226 (heisenbug): I can't identify a named protocol specified by RFC 6226, so it goes to review.
+- RFC 6227 (×1): **to the Inbox** (judge unsure) as RFC 6227 (heisenbug): I can't identify a named protocol specified by RFC 6227, so it goes to review.
+- RFC 6228 (×1): **to the Inbox** (judge unsure) as RFC 6228 (heisenbug): I believe it defines a SIP response code rather than a named protocol, but I'm not certain.
+- RFC 6229 (×1): not an answer: It gives test vectors for the RC4 stream cipher, which is not a communication protocol.
+- RFC 623 (×1): **to the Inbox** (judge unsure) as RFC 623 (heisenbug): I can't identify a named protocol specified by RFC 623, so it goes to review.
+- RFC 6230 (×1): **to the Inbox** as Media Control Channel Framework (heisenbug): RFC 6230 specifies the Media Control Channel Framework (CFW), a named SIP-based media control protocol framework.
+- RFC 6231 (×1): **to the Inbox** (judge unsure) as RFC 6231 (heisenbug): I believe it is an IVR control package for the Media Control Channel Framework, but I'm not certain it counts as a named protocol.
+- RFC 6232 (×1): **to the Inbox** (judge unsure) as RFC 6232 (heisenbug): I believe it is an IS-IS TLV extension rather than a named protocol, but I'm not certain.
+- RFC 6233 (×1): **to the Inbox** (judge unsure) as RFC 6233 (heisenbug): I believe it is an IS-IS registry extension rather than a named protocol, but I'm not certain.
+- RFC 6234 (×1): not an answer: It specifies the US Secure Hash Algorithms (SHA and HMAC), which are not communication protocols.
+- RFC 6235 (×1): **to the Inbox** (judge unsure) as RFC 6235 (heisenbug): I can't confidently identify a named protocol specified by RFC 6235, so it goes to review.
+- RFC 6236 (×1): **to the Inbox** (judge unsure) as RFC 6236 (heisenbug): I can't identify a named protocol specified by RFC 6236, so it goes to review.
+- RFC 6237 (×1): **to the Inbox** (judge unsure) as RFC 6237 (heisenbug): I believe it is an IMAP4 multimailbox SEARCH extension rather than a named protocol, but I'm not certain.
+- RFC 6238 (×1): not an answer: It specifies TOTP, a one-time-password algorithm rather than a communication protocol.
+- RFC 6239 (×1): not an answer: It specifies Suite B cryptographic suites for SSH, not a separate communication protocol.
+- RFC 624 (×1): **to the Inbox** (judge unsure) as RFC 624 (heisenbug): I can't identify a named protocol specified by RFC 624, so it goes to review.
+- RFC 6240 (×1): **to the Inbox** (judge unsure) as RFC 6240 (heisenbug): I can't identify a named protocol specified by RFC 6240, so it goes to review.
+- RFC 6241 (×1): the model's name 'NETCONF' is already in the bank: RFC 6241 specifies the Network Configuration Protocol (NETCONF).
+- RFC 6242 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6243 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6244 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6245 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6246 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6247 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6248 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6249 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 625 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6250 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6251 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6252 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6253 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6254 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6255 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6256 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6257 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6258 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6259 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 626 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6260 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6261 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6262 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6263 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6264 (×1): not an answer: A bare RFC document number, not a protocol name.
+- RFC 6265 (×1): **to the Inbox** as HTTP cookies (leak): RFC 6265 specifies the HTTP State Management Mechanism (cookies), a named mechanism of HTTP.
+- RFC 6266 (×1): not an answer: RFC 6266 specifies the Content-Disposition header field for HTTP, not a named protocol.
+- RFC 6267 (×1): **to the Inbox** (judge unsure) as RFC 6267 (heisenbug): I do not recognise the subject of RFC 6267 well enough to classify it.
+- RFC 6268 (×1): **to the Inbox** (judge unsure) as RFC 6268 (heisenbug): I do not recognise the subject of RFC 6268 well enough to classify it.
+- RFC 6269 (×1): not an answer: RFC 6269 discusses IP address sharing issues, not a named protocol.
+- RFC 627 (×1): **to the Inbox** (judge unsure) as RFC 627 (heisenbug): Possibly a mistyped or obscure early RFC; I cannot tell what it specifies.
+- RFC 6270 (×1): **to the Inbox** (judge unsure) as RFC 6270 (heisenbug): I do not recognise the subject of RFC 6270 well enough to classify it.
+- RFC 6271 (×1): **to the Inbox** (judge unsure) as RFC 6271 (heisenbug): I do not recognise the subject of RFC 6271 well enough to classify it.
+- RFC 6272 (×1): not an answer: RFC 6272 is an overview of Internet protocols for the Smart Grid, not a single named protocol.
+- RFC 6273 (×1): not an answer: RFC 6273 is a threat analysis of SEND hashing, not a named protocol.
+- RFC 6274 (×1): not an answer: RFC 6274 is a security concerns document for IP tunneling, not a named protocol.
+- RFC 6275 (×1): **to the Inbox** as Mobile IPv6 (leak): RFC 6275 specifies Mobility Support in IPv6, i.e. Mobile IPv6.
+- RFC 6276 (×1): **to the Inbox** (judge unsure) as RFC 6276 (heisenbug): I do not recognise the subject of RFC 6276 well enough to classify it.
+- RFC 6277 (×1): not an answer: RFC 6277 covers algorithm agility for OCSP, an extension document rather than a named protocol.
+- RFC 6278 (×1): **to the Inbox** (judge unsure) as RFC 6278 (heisenbug): I do not recognise the subject of RFC 6278 well enough to classify it.
+- RFC 6279 (×1): **to the Inbox** (judge unsure) as RFC 6279 (heisenbug): I do not recognise the subject of RFC 6279 well enough to classify it.
+- RFC 628 (×1): **to the Inbox** (judge unsure) as RFC 628 (heisenbug): Possibly an obscure early RFC; I cannot tell what it specifies.
+- RFC 6280 (×1): not an answer: RFC 6280 is an architecture for location privacy, not a named protocol.
+- RFC 6281 (×1): not an answer: RFC 6281 describes Apple's Back to My Mac service, not a protocol specification.
+- RFC 6282 (×1): the model's name '6LoWPAN' is already in the bank: RFC 6282 specifies the 6LoWPAN IPv6 header compression format for IEEE 802.15.4 networks.
+- RFC 6283 (×1): **to the Inbox** (judge unsure) as RFC 6283 (heisenbug): I do not recognise the subject of RFC 6283 well enough to classify it.
+- RFC 6284 (×1): not an answer: RFC 6284 covers port mapping between RTP sessions, not a named protocol.
+- RFC 6285 (×1): not an answer: RFC 6285 describes a rapid acquisition method for multicast RTP, not a named protocol.
+- RFC 6286 (×1): not an answer: RFC 6286 defines a BGP identifier scheme, not a named protocol.
+- RFC 6287 (×1): **to the Inbox** (judge unsure) as OCRA (heisenbug): RFC 6287 specifies OCRA, an OATH challenge-response algorithm; unclear whether it counts as a protocol.
+- RFC 6288 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6289 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 629 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6290 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6291 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6292 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6293 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6294 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6295 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6296 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6297 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6298 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 63 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 630 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6301 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6302 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6303 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6304 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6305 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6306 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6307 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6308 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6309 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 631 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6310 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6311 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6312 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6313 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6314 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6315 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6316 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6317 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6318 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6319 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 632 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6320 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6321 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6322 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6323 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6324 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6325 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6326 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6327 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6328 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6329 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 633 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6330 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6331 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6332 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6333 (×1): not an answer: A bare RFC number names a document, not a protocol.
+- RFC 6334 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6335 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6336 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6337 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6338 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6339 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 634 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6340 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6341 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6342 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6343 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6344 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6345 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6346 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6347 (×1): not an answer: An RFC number is a document reference, not a named protocol; it specifies DTLS 1.2, but the player did not name that.
+- RFC 6348 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6349 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 635 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6350 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6351 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6352 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6353 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6354 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6355 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6356 (×1): not an answer: An RFC number is a document reference, not a named protocol; it specifies a congestion control mechanism, but the player did not name it.
+- RFC 6357 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6358 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6359 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 636 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6360 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6361 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6362 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6363 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6364 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6365 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6366 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6367 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6368 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6369 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 637 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6370 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6371 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6372 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6373 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6374 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6375 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6376 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6377 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6378 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 6379 (×1): not an answer: A bare RFC document number, not the name of a protocol.
+- RFC 638 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6380 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6381 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6382 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6383 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6384 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6385 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6386 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6387 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6388 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6389 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6390 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6391 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6392 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6393 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6394 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6395 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6396 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6397 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6398 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 64 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 640 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6401 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6402 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6403 (×1): not an answer: A bare RFC number identifies a document, not a named protocol.
+- RFC 6404 (×1): **to the Inbox** (judge unsure) as RFC 6404 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6405 (×1): **to the Inbox** (judge unsure) as RFC 6405 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6406 (×1): **to the Inbox** (judge unsure) as RFC 6406 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6407 (×1): **to the Inbox** (judge unsure) as RFC 6407 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6408 (×1): **to the Inbox** (judge unsure) as RFC 6408 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6409 (×1): **to the Inbox** as Message Submission (SMTP) (race): RFC 6409 specifies the SMTP message submission protocol.
+- RFC 6410 (×1): **to the Inbox** (judge unsure) as RFC 6410 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6411 (×1): **to the Inbox** (judge unsure) as RFC 6411 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6412 (×1): **to the Inbox** (judge unsure) as RFC 6412 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6413 (×1): **to the Inbox** (judge unsure) as RFC 6413 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6414 (×1): **to the Inbox** (judge unsure) as RFC 6414 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6415 (×1): **to the Inbox** (judge unsure) as RFC 6415 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6416 (×1): **to the Inbox** (judge unsure) as RFC 6416 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6417 (×1): **to the Inbox** (judge unsure) as RFC 6417 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6418 (×1): **to the Inbox** (judge unsure) as RFC 6418 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6419 (×1): **to the Inbox** (judge unsure) as RFC 6419 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 642 (×1): **to the Inbox** (judge unsure) as RFC 642 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6420 (×1): **to the Inbox** (judge unsure) as RFC 6420 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6421 (×1): **to the Inbox** (judge unsure) as RFC 6421 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6422 (×1): **to the Inbox** (judge unsure) as RFC 6422 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6423 (×1): **to the Inbox** (judge unsure) as RFC 6423 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6424 (×1): **to the Inbox** (judge unsure) as RFC 6424 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6425 (×1): **to the Inbox** (judge unsure) as RFC 6425 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6426 (×1): **to the Inbox** (judge unsure) as RFC 6426 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6427 (×1): **to the Inbox** (judge unsure) as RFC 6427 (heisenbug): I can't confirm this RFC specifies a named protocol.
+- RFC 6428 (×1): **to the Inbox** (judge unsure) as RFC 6428 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6429 (×1): **to the Inbox** (judge unsure) as RFC 6429 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 643 (×1): **to the Inbox** (judge unsure) as RFC 643 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6430 (×1): **to the Inbox** (judge unsure) as RFC 6430 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6431 (×1): **to the Inbox** (judge unsure) as RFC 6431 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6432 (×1): **to the Inbox** (judge unsure) as RFC 6432 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6433 (×1): **to the Inbox** (judge unsure) as RFC 6433 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6434 (×1): **to the Inbox** (judge unsure) as RFC 6434 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6435 (×1): **to the Inbox** (judge unsure) as RFC 6435 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6436 (×1): **to the Inbox** (judge unsure) as RFC 6436 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6437 (×1): **to the Inbox** (judge unsure) as RFC 6437 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6438 (×1): **to the Inbox** (judge unsure) as RFC 6438 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6439 (×1): **to the Inbox** (judge unsure) as RFC 6439 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 644 (×1): **to the Inbox** (judge unsure) as RFC 644 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6440 (×1): **to the Inbox** (judge unsure) as RFC 6440 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6441 (×1): **to the Inbox** (judge unsure) as RFC 6441 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6442 (×1): **to the Inbox** (judge unsure) as RFC 6442 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6443 (×1): **to the Inbox** (judge unsure) as RFC 6443 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6444 (×1): **to the Inbox** (judge unsure) as RFC 6444 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6445 (×1): **to the Inbox** (judge unsure) as RFC 6445 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6446 (×1): **to the Inbox** (judge unsure) as RFC 6446 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6447 (×1): **to the Inbox** (judge unsure) as RFC 6447 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6448 (×1): **to the Inbox** (judge unsure) as RFC 6448 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6449 (×1): **to the Inbox** (judge unsure) as RFC 6449 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 645 (×1): **to the Inbox** (judge unsure) as RFC 645 (heisenbug): A bare RFC number, and I cannot identify which named protocol, if any, it specifies.
+- RFC 6450 (×1): **to the Inbox** (judge unsure) as RFC 6450 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6451 (×1): **to the Inbox** (judge unsure) as RFC 6451 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6452 (×1): **to the Inbox** (judge unsure) as RFC 6452 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6453 (×1): **to the Inbox** (judge unsure) as RFC 6453 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6454 (×1): not an answer: Specifies the Web Origin concept, a security model rather than a named communication protocol.
+- RFC 6455 (×1): the model's name 'WebSocket' is already in the bank: RFC 6455 is the specification of the WebSocket protocol.
+- RFC 6456 (×1): **to the Inbox** (judge unsure) as RFC 6456 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6457 (×1): **to the Inbox** (judge unsure) as RFC 6457 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6458 (×1): **to the Inbox** (judge unsure) as RFC 6458 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6459 (×1): **to the Inbox** (judge unsure) as RFC 6459 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6460 (×1): **to the Inbox** (judge unsure) as RFC 6460 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6461 (×1): **to the Inbox** (judge unsure) as RFC 6461 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6462 (×1): **to the Inbox** (judge unsure) as RFC 6462 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6463 (×1): **to the Inbox** (judge unsure) as RFC 6463 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6464 (×1): **to the Inbox** (judge unsure) as RFC 6464 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6465 (×1): **to the Inbox** (judge unsure) as RFC 6465 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6466 (×1): **to the Inbox** (judge unsure) as RFC 6466 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6467 (×1): **to the Inbox** (judge unsure) as RFC 6467 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6468 (×1): **to the Inbox** (judge unsure) as RFC 6468 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6469 (×1): **to the Inbox** (judge unsure) as RFC 6469 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 647 (×1): **to the Inbox** (judge unsure) as RFC 647 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6470 (×1): **to the Inbox** (judge unsure) as RFC 6470 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6471 (×1): **to the Inbox** (judge unsure) as RFC 6471 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6472 (×1): **to the Inbox** (judge unsure) as RFC 6472 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6473 (×1): **to the Inbox** (judge unsure) as RFC 6473 (heisenbug): Unrecognised RFC; cannot tell whether it specifies a named protocol, and a bare number names none.
+- RFC 6474 (×1): **to the Inbox** (judge unsure) as RFC 6474 (heisenbug): I do not reliably recognise what RFC 6474 specifies, so it goes to review.
+- RFC 6475 (×1): **to the Inbox** (judge unsure) as RFC 6475 (heisenbug): I do not reliably recognise what RFC 6475 specifies, so it goes to review.
+- RFC 6476 (×1): **to the Inbox** (judge unsure) as RFC 6476 (heisenbug): I do not reliably recognise what RFC 6476 specifies, so it goes to review.
+- RFC 6477 (×1): **to the Inbox** (judge unsure) as RFC 6477 (heisenbug): I do not reliably recognise what RFC 6477 specifies, so it goes to review.
+- RFC 6478 (×1): **to the Inbox** (judge unsure) as RFC 6478 (heisenbug): I do not reliably recognise what RFC 6478 specifies, so it goes to review.
+- RFC 6479 (×1): **to the Inbox** (judge unsure) as RFC 6479 (heisenbug): I do not reliably recognise what RFC 6479 specifies, so it goes to review.
+- RFC 6480 (×1): not an answer: RFC 6480 describes the RPKI architecture, an infrastructure rather than a named communication protocol.
+- RFC 6481 (×1): not an answer: RFC 6481 is a profile for the ROA signed object format, not a communication protocol.
+- RFC 6482 (×1): not an answer: RFC 6482 is a profile for the ROA signed object format, not a communication protocol.
+- RFC 6483 (×1): not an answer: RFC 6483 covers route origin validation procedures, not a named communication protocol.
+- RFC 6484 (×1): **to the Inbox** (judge unsure) as RFC 6484 (heisenbug): I do not reliably recognise what RFC 6484 specifies, so it goes to review.
+- RFC 6485 (×1): not an answer: RFC 6485 is an algorithms and key-size profile for RPKI, not a communication protocol.
+- RFC 6486 (×1): not an answer: RFC 6486 defines the RPKI manifest signed object, not a communication protocol.
+- RFC 6487 (×1): not an answer: RFC 6487 is an X.509 certificate profile for RPKI, not a communication protocol.
+- RFC 6488 (×1): not an answer: RFC 6488 is a signed object template for RPKI, not a communication protocol.
+- RFC 6489 (×1): **to the Inbox** (judge unsure) as RFC 6489 (heisenbug): I do not reliably recognise what RFC 6489 specifies, so it goes to review.
+- RFC 6490 (×1): not an answer: RFC 6490 defines the RPKI trust anchor locator format, not a communication protocol.
+- RFC 6491 (×1): **to the Inbox** (judge unsure) as RFC 6491 (heisenbug): I do not reliably recognise what RFC 6491 specifies, so it goes to review.
+- RFC 6492 (×1): **to the Inbox** as RFC 6492 (RPKI Provisioning Protocol) (race): RFC 6492 specifies a named protocol for provisioning resource certificates in RPKI.
+- RFC 6493 (×1): not an answer: RFC 6493 defines the RPKI Ghostbusters record, a data object rather than a communication protocol.
+- RFC 6494 (×1): **to the Inbox** (judge unsure) as RFC 6494 (heisenbug): I do not reliably recognise what RFC 6494 specifies, so it goes to review.
+- RFC 6495 (×1): **to the Inbox** (judge unsure) as RFC 6495 (heisenbug): I do not reliably recognise what RFC 6495 specifies, so it goes to review.
+- RFC 6496 (×1): **to the Inbox** (judge unsure) as RFC 6496 (heisenbug): I do not reliably recognise what RFC 6496 specifies, so it goes to review.
+- RFC 6497 (×1): **to the Inbox** (judge unsure) as RFC 6497 (heisenbug): I do not reliably recognise what RFC 6497 specifies, so it goes to review.
+- RFC 6498 (×1): **to the Inbox** (judge unsure) as RFC 6498 (heisenbug): I do not reliably recognise what RFC 6498 specifies, so it goes to review.
+- RFC 65 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6501 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6502 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6503 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6504 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6505 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6506 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6507 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6508 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6509 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 651 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6510 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6511 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6512 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6513 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6514 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6515 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6516 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6517 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6518 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6519 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 652 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6520 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6521 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6522 (×1): not an answer: An RFC number is a document reference, not a named protocol.
+- RFC 6525 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6526 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6527 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6528 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6529 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 653 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6530 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6531 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6532 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6533 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6534 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6535 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6536 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6537 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6538 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6539 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 654 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6540 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6541 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6542 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6543 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6544 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6545 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6546 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6547 (×1): not an answer: An RFC document number, not a named protocol.
+- RFC 6548 (×1): **to the Inbox** (judge unsure) as RFC 6548 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6549 (×1): **to the Inbox** (judge unsure) as RFC 6549 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 655 (×1): **to the Inbox** (judge unsure) as RFC 655 (heisenbug): I cannot recall this early RFC's subject, so I cannot tell whether it specifies a named protocol.
+- RFC 6550 (×1): the model's name 'RPL' is already in the bank: RFC 6550 specifies RPL, the IPv6 routing protocol for low-power and lossy networks.
+- RFC 6551 (×1): not an answer: It defines routing metrics for RPL path calculation, not a protocol.
+- RFC 6552 (×1): not an answer: It defines Objective Function Zero, an RPL objective function rather than a protocol.
+- RFC 6553 (×1): not an answer: It defines an RPL option for data-plane datagrams, an extension rather than a protocol.
+- RFC 6554 (×1): not an answer: It defines an IPv6 routing header for source routes with RPL, a header format rather than a protocol.
+- RFC 6555 (×1): not an answer: It is Happy Eyeballs, a connection-setup algorithm rather than a named protocol.
+- RFC 6556 (×1): **to the Inbox** (judge unsure) as RFC 6556 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6557 (×1): **to the Inbox** (judge unsure) as RFC 6557 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6558 (×1): **to the Inbox** (judge unsure) as RFC 6558 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6559 (×1): **to the Inbox** (judge unsure) as RFC 6559 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 656 (×1): **to the Inbox** (judge unsure) as RFC 656 (heisenbug): I cannot recall this early RFC's subject, so I cannot tell whether it specifies a named protocol.
+- RFC 6560 (×1): **to the Inbox** (judge unsure) as RFC 6560 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6561 (×1): **to the Inbox** (judge unsure) as RFC 6561 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6562 (×1): **to the Inbox** (judge unsure) as RFC 6562 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6563 (×1): **to the Inbox** (judge unsure) as RFC 6563 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6564 (×1): **to the Inbox** (judge unsure) as RFC 6564 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6565 (×1): **to the Inbox** (judge unsure) as RFC 6565 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6566 (×1): **to the Inbox** (judge unsure) as RFC 6566 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6567 (×1): **to the Inbox** (judge unsure) as RFC 6567 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6568 (×1): **to the Inbox** (judge unsure) as RFC 6568 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 6569 (×1): **to the Inbox** (judge unsure) as RFC 6569 (heisenbug): I cannot recall this RFC's title, so I cannot tell whether it specifies a named protocol.
+- RFC 657 (×1): **to the Inbox** (judge unsure) as RFC 657 (heisenbug): I cannot recall this early RFC's subject, so I cannot tell whether it specifies a named protocol.
+- RFC 6570 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6571 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6572 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6573 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6574 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6575 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6576 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6577 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6578 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6579 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 658 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6580 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6581 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6582 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6583 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6584 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6585 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6586 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6587 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6588 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6589 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 659 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6590 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6591 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6592 (×1): not an answer: A bare RFC document number, not a named protocol.
+- RFC 6593 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6594 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6595 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6596 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6597 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6598 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 66 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 660 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 6601 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6602 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6603 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6604 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6605 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6606 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6607 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6608 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6609 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 661 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 6610 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6611 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6612 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6613 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6614 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6615 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6616 (×1): not an answer: A bare RFC document number that names no protocol.
+- RFC 6617 (×1): **to the Inbox** (judge unsure) as RFC 6617 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6618 (×1): **to the Inbox** (judge unsure) as RFC 6618 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6619 (×1): **to the Inbox** (judge unsure) as RFC 6619 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 662 (×1): **to the Inbox** (judge unsure) as RFC 662 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6620 (×1): **to the Inbox** (judge unsure) as RFC 6620 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6621 (×1): **to the Inbox** (judge unsure) as RFC 6621 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6622 (×1): **to the Inbox** (judge unsure) as RFC 6622 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6623 (×1): **to the Inbox** (judge unsure) as RFC 6623 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6624 (×1): **to the Inbox** (judge unsure) as RFC 6624 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6625 (×1): **to the Inbox** (judge unsure) as RFC 6625 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6626 (×1): **to the Inbox** (judge unsure) as RFC 6626 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6627 (×1): **to the Inbox** (judge unsure) as RFC 6627 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6628 (×1): **to the Inbox** (judge unsure) as RFC 6628 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6629 (×1): **to the Inbox** (judge unsure) as RFC 6629 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 663 (×1): **to the Inbox** (judge unsure) as RFC 663 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6630 (×1): **to the Inbox** (judge unsure) as RFC 6630 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6631 (×1): **to the Inbox** (judge unsure) as RFC 6631 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6632 (×1): not an answer: Believed to be an overview of network management standards, which names no single communication protocol.
+- RFC 6633 (×1): not an answer: Believed to deprecate ICMP Source Quench, which specifies no named protocol.
+- RFC 6635 (×1): **to the Inbox** (judge unsure) as RFC 6635 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6636 (×1): **to the Inbox** (judge unsure) as RFC 6636 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6637 (×1): not an answer: Believed to specify elliptic curve cryptography for OpenPGP, which is not a communication protocol.
+- RFC 6638 (×1): **to the Inbox** (judge unsure) as RFC 6638 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6639 (×1): **to the Inbox** as Multicast Mount Protocol (heisenbug): Believed to be the Multicast Mount Protocol (MMP) specified in RFC 6639.
+- RFC 6640 (×1): **to the Inbox** (judge unsure) as RFC 6640 (heisenbug): Not recognised; the RFC's specified protocol cannot be confirmed.
+- RFC 6641 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6642 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6643 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6644 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6645 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6646 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6647 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6648 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6649 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6650 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6651 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6652 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6653 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6654 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6655 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6656 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6657 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6658 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6659 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 666 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6660 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6661 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6662 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6663 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6664 (×1): not an answer: This is an RFC document number, not a named protocol.
+- RFC 6665 (×1): **to the Inbox** as SIP-Specific Event Notification (race): RFC 6665 defines the SIP event notification framework, a named signalling protocol extension.
+- RFC 6666 (×1): not an answer: RFC 6666 is 'A Discard Prefix for IPv6', an address-prefix convention rather than a communication protocol.
+- RFC 6667 (×1): **to the Inbox** (judge unsure) as RFC 6667 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6668 (×1): not an answer: RFC 6668 adds SHA-2 data integrity algorithms to SSH, a mechanism extension rather than a named protocol.
+- RFC 6669 (×1): **to the Inbox** (judge unsure) as RFC 6669 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 667 (×1): **to the Inbox** (judge unsure) as RFC 667 (heisenbug): I do not reliably recognise this RFC number or its subject, so it needs review.
+- RFC 6670 (×1): **to the Inbox** (judge unsure) as RFC 6670 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6671 (×1): **to the Inbox** (judge unsure) as RFC 6671 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6672 (×1): **to the Inbox** (judge unsure) as RFC 6672 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6673 (×1): **to the Inbox** (judge unsure) as RFC 6673 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6674 (×1): **to the Inbox** (judge unsure) as RFC 6674 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6675 (×1): not an answer: RFC 6675 is a SACK-based TCP loss recovery algorithm, a mechanism rather than a named protocol.
+- RFC 6676 (×1): **to the Inbox** (judge unsure) as RFC 6676 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6677 (×1): **to the Inbox** (judge unsure) as RFC 6677 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6678 (×1): **to the Inbox** (judge unsure) as RFC 6678 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6679 (×1): not an answer: RFC 6679 specifies ECN for RTP over UDP, a feature of an existing protocol rather than a named protocol.
+- RFC 6680 (×1): **to the Inbox** (judge unsure) as RFC 6680 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6681 (×1): **to the Inbox** (judge unsure) as RFC 6681 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6682 (×1): **to the Inbox** (judge unsure) as RFC 6682 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6683 (×1): **to the Inbox** (judge unsure) as RFC 6683 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6684 (×1): **to the Inbox** (judge unsure) as RFC 6684 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6685 (×1): **to the Inbox** (judge unsure) as RFC 6685 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6686 (×1): **to the Inbox** (judge unsure) as RFC 6686 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6687 (×1): **to the Inbox** (judge unsure) as RFC 6687 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6688 (×1): **to the Inbox** (judge unsure) as RFC 6688 (heisenbug): I do not reliably recognise this RFC's subject, so it needs review.
+- RFC 6689 (×1): **to the Inbox** (judge unsure) as RFC 6689 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 669 (×1): **to the Inbox** (judge unsure) as RFC 669 (heisenbug): Bare RFC number, and I cannot confirm a named protocol behind it.
+- RFC 6690 (×1): **to the Inbox** as CoRE Link Format (race): RFC 6690 specifies CoRE Link Format for resource discovery in CoAP.
+- RFC 6691 (×1): **to the Inbox** (judge unsure) as RFC 6691 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6692 (×1): **to the Inbox** (judge unsure) as RFC 6692 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6693 (×1): **to the Inbox** (judge unsure) as RFC 6693 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6694 (×1): **to the Inbox** (judge unsure) as RFC 6694 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6695 (×1): **to the Inbox** (judge unsure) as RFC 6695 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6696 (×1): **to the Inbox** (judge unsure) as RFC 6696 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6697 (×1): **to the Inbox** (judge unsure) as RFC 6697 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6698 (×1): **to the Inbox** as DANE (race): RFC 6698 specifies DANE (DNS-Based Authentication of Named Entities) and the TLSA record.
+- RFC 67 (×1): **to the Inbox** (judge unsure) as RFC 67 (heisenbug): Bare RFC number, and I cannot confirm it exists or names a protocol.
+- RFC 6701 (×1): **to the Inbox** (judge unsure) as RFC 6701 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6702 (×1): **to the Inbox** (judge unsure) as RFC 6702 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6703 (×1): **to the Inbox** (judge unsure) as RFC 6703 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6704 (×1): **to the Inbox** (judge unsure) as RFC 6704 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6705 (×1): **to the Inbox** (judge unsure) as RFC 6705 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6706 (×1): **to the Inbox** (judge unsure) as RFC 6706 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6707 (×1): **to the Inbox** (judge unsure) as RFC 6707 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6708 (×1): **to the Inbox** (judge unsure) as RFC 6708 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6709 (×1): **to the Inbox** (judge unsure) as RFC 6709 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 671 (×1): **to the Inbox** (judge unsure) as RFC 671 (heisenbug): Bare RFC number, and I cannot confirm a named protocol behind it.
+- RFC 6710 (×1): **to the Inbox** (judge unsure) as RFC 6710 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6711 (×1): **to the Inbox** (judge unsure) as RFC 6711 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6712 (×1): **to the Inbox** (judge unsure) as RFC 6712 (heisenbug): Bare RFC number, and I do not recognise which protocol it specifies.
+- RFC 6713 (×1): not an answer: RFC 6713 defines the application/zlib and application/gzip media types, not a protocol.
+- RFC 6714 (×1): not an answer: RFC 6714 is a relay extension to MSRP, not a standalone named protocol.
+- RFC 6715 (×1): **to the Inbox** (judge unsure) as RFC 6715 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6716 (×1): not an answer: RFC 6716 defines the Opus audio codec, not a communication protocol.
+- RFC 6717 (×1): **to the Inbox** (judge unsure) as RFC 6717 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6718 (×1): **to the Inbox** (judge unsure) as RFC 6718 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6719 (×1): **to the Inbox** (judge unsure) as RFC 6719 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 672 (×1): **to the Inbox** (judge unsure) as RFC 672 (heisenbug): Early ARPANET-era RFC whose specified protocol I cannot confirm.
+- RFC 6720 (×1): **to the Inbox** (judge unsure) as RFC 6720 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6721 (×1): **to the Inbox** (judge unsure) as RFC 6721 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6722 (×1): **to the Inbox** (judge unsure) as RFC 6722 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6723 (×1): **to the Inbox** (judge unsure) as RFC 6723 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6724 (×1): not an answer: RFC 6724 specifies IPv6 default address selection rules, not a named protocol.
+- RFC 6725 (×1): **to the Inbox** (judge unsure) as RFC 6725 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6726 (×1): the model's name 'FLUTE' is **in the Inbox only: still rejected in play**: RFC 6726 specifies FLUTE, File Delivery over Unidirectional Transport.
+- RFC 6727 (×1): **to the Inbox** (judge unsure) as RFC 6727 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6728 (×1): **to the Inbox** (judge unsure) as RFC 6728 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6729 (×1): **to the Inbox** (judge unsure) as RFC 6729 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6730 (×1): **to the Inbox** (judge unsure) as RFC 6730 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6731 (×1): **to the Inbox** (judge unsure) as RFC 6731 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6732 (×1): **to the Inbox** (judge unsure) as RFC 6732 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6733 (×1): the model's name 'Diameter' is already in the bank: RFC 6733 is the Diameter Base Protocol, a named AAA protocol.
+- RFC 6734 (×1): **to the Inbox** (judge unsure) as RFC 6734 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6735 (×1): **to the Inbox** (judge unsure) as RFC 6735 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6736 (×1): **to the Inbox** (judge unsure) as RFC 6736 (heisenbug): I do not recognise the protocol this RFC specifies.
+- RFC 6737 (×1): **to the Inbox** (judge unsure) as RFC 6737 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6738 (×1): **to the Inbox** (judge unsure) as RFC 6738 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6739 (×1): **to the Inbox** (judge unsure) as RFC 6739 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 674 (×1): **to the Inbox** as Procedure Call Protocol (heisenbug): RFC 674 documents the early ARPANET Procedure Call Protocol.
+- RFC 6740 (×1): **to the Inbox** (judge unsure) as RFC 6740 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6741 (×1): **to the Inbox** (judge unsure) as RFC 6741 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6742 (×1): **to the Inbox** (judge unsure) as RFC 6742 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6743 (×1): **to the Inbox** (judge unsure) as RFC 6743 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6744 (×1): **to the Inbox** (judge unsure) as RFC 6744 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6745 (×1): **to the Inbox** (judge unsure) as RFC 6745 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6746 (×1): **to the Inbox** (judge unsure) as RFC 6746 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6747 (×1): **to the Inbox** (judge unsure) as RFC 6747 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6748 (×1): not an answer: RFC 6748 specifies elliptic curves (Curve25519/Curve448), which are not a communication protocol.
+- RFC 6749 (×1): **to the Inbox** as OAuth 2.0 (npe): RFC 6749 is the OAuth 2.0 Authorization Framework, a named protocol.
+- RFC 675 (×1): the model's name 'TCP' is already in the bank: RFC 675 is the 1974 specification of the Internet Transmission Control Program (TCP).
+- RFC 6750 (×1): not an answer: RFC 6750 covers OAuth 2.0 Bearer Token Usage, a usage spec rather than a communication protocol.
+- RFC 6751 (×1): **to the Inbox** (judge unsure) as RFC 6751 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6752 (×1): **to the Inbox** (judge unsure) as RFC 6752 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6753 (×1): **to the Inbox** (judge unsure) as RFC 6753 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6754 (×1): **to the Inbox** (judge unsure) as RFC 6754 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6755 (×1): **to the Inbox** (judge unsure) as RFC 6755 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6756 (×1): **to the Inbox** (judge unsure) as RFC 6756 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6757 (×1): **to the Inbox** (judge unsure) as RFC 6757 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6758 (×1): **to the Inbox** (judge unsure) as RFC 6758 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6759 (×1): **to the Inbox** (judge unsure) as RFC 6759 (heisenbug): Cannot identify a named protocol from this RFC number.
+- RFC 6760 (×1): not an answer: Requirements document for a protocol to replace AppleTalk NBP, not a protocol itself.
+- RFC 6761 (×1): not an answer: RFC 6761 defines Special-Use Domain Names, a naming convention rather than a protocol.
+- RFC 6762 (×1): **to the Inbox** as Multicast DNS (mDNS) (leak): RFC 6762 specifies the Multicast DNS protocol.
+- RFC 6763 (×1): **to the Inbox** as DNS-Based Service Discovery (DNS-SD) (race): RFC 6763 specifies DNS-Based Service Discovery.
+- RFC 6764 (×1): not an answer: RFC 6764 describes a DNS-based locating procedure for CalDAV and CardDAV, not a standalone protocol.
+- RFC 6765 (×1): **to the Inbox** (judge unsure) as RFC 6765 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6766 (×1): **to the Inbox** (judge unsure) as RFC 6766 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6767 (×1): **to the Inbox** (judge unsure) as RFC 6767 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6768 (×1): **to the Inbox** (judge unsure) as RFC 6768 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6769 (×1): **to the Inbox** (judge unsure) as RFC 6769 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 677 (×1): **to the Inbox** (judge unsure) as RFC 677 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6770 (×1): **to the Inbox** (judge unsure) as RFC 6770 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6771 (×1): **to the Inbox** (judge unsure) as RFC 6771 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6772 (×1): **to the Inbox** (judge unsure) as RFC 6772 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6773 (×1): **to the Inbox** (judge unsure) as RFC 6773 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6774 (×1): **to the Inbox** (judge unsure) as RFC 6774 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6775 (×1): **to the Inbox** (judge unsure) as RFC 6775 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6776 (×1): **to the Inbox** (judge unsure) as RFC 6776 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6777 (×1): **to the Inbox** (judge unsure) as RFC 6777 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6778 (×1): **to the Inbox** (judge unsure) as RFC 6778 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6779 (×1): **to the Inbox** (judge unsure) as RFC 6779 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 678 (×1): **to the Inbox** (judge unsure) as RFC 678 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6780 (×1): **to the Inbox** (judge unsure) as RFC 6780 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6781 (×1): not an answer: RFC 6781 is DNSSEC operational practices guidance, not a protocol.
+- RFC 6782 (×1): **to the Inbox** (judge unsure) as RFC 6782 (heisenbug): I do not recognise this RFC's subject well enough to judge.
+- RFC 6783 (×1): **to the Inbox** (judge unsure) as RFC 6783 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6784 (×1): **to the Inbox** (judge unsure) as RFC 6784 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6785 (×1): **to the Inbox** (judge unsure) as RFC 6785 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6786 (×1): **to the Inbox** (judge unsure) as RFC 6786 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6787 (×1): **to the Inbox** (judge unsure) as RFC 6787 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6788 (×1): **to the Inbox** (judge unsure) as RFC 6788 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6789 (×1): **to the Inbox** (judge unsure) as RFC 6789 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 679 (×1): **to the Inbox** (judge unsure) as RFC 679 (heisenbug): Bare RFC number in the early series; I cannot identify the protocol it specifies.
+- RFC 6790 (×1): **to the Inbox** (judge unsure) as RFC 6790 (heisenbug): Bare RFC number; I believe it concerns MPLS entropy labels, which is a mechanism rather than a named protocol.
+- RFC 6791 (×1): **to the Inbox** (judge unsure) as RFC 6791 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6792 (×1): **to the Inbox** (judge unsure) as RFC 6792 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6793 (×1): the model's name 'BGP-4' is **in the Inbox only: still rejected in play**: RFC 6793 specifies the four-octet AS number extension to BGP-4.
+- RFC 6794 (×1): **to the Inbox** (judge unsure) as RFC 6794 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6795 (×1): **to the Inbox** (judge unsure) as RFC 6795 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6796 (×1): **to the Inbox** (judge unsure) as RFC 6796 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6797 (×1): **to the Inbox** as HSTS (race): RFC 6797 specifies HTTP Strict Transport Security.
+- RFC 6798 (×1): **to the Inbox** (judge unsure) as RFC 6798 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 68 (×1): **to the Inbox** (judge unsure) as RFC 68 (heisenbug): Bare RFC number in the early series; I cannot identify the protocol it specifies.
+- RFC 680 (×1): **to the Inbox** (judge unsure) as RFC 680 (heisenbug): Bare RFC number in the early series; I cannot identify the protocol it specifies.
+- RFC 6801 (×1): **to the Inbox** (judge unsure) as RFC 6801 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6802 (×1): **to the Inbox** (judge unsure) as RFC 6802 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6803 (×1): **to the Inbox** (judge unsure) as RFC 6803 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6804 (×1): **to the Inbox** (judge unsure) as RFC 6804 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6805 (×1): **to the Inbox** (judge unsure) as RFC 6805 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6806 (×1): **to the Inbox** (judge unsure) as RFC 6806 (heisenbug): Bare RFC number; I cannot identify the protocol it specifies.
+- RFC 6807 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6808 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6809 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 681 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6810 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6811 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6812 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6813 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6814 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6815 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6816 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6817 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6818 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 6819 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 683 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 684 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 685 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 686 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 687 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 688 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 689 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 69 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 690 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 691 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 692 (×1): not an answer: An RFC number identifies a document, not a named communication protocol.
+- RFC 694 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 695 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 696 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 697 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 698 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 699 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 7 (×1): not an answer: A truncated RFC number identifies no named protocol.
+- RFC 70 (×1): not an answer: A truncated RFC number identifies no named protocol.
+- RFC 700 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 7001 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 7001 , (×1): not an answer: Stray punctuation after an RFC number; still no named protocol.
+- RFC 701 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 702 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 703 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 704 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 705 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 706 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 707 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 708 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 71 (×1): not an answer: A truncated RFC number identifies no named protocol.
+- RFC 712 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 713 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 714 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 716 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 717 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 718 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 719 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 72 (×1): not an answer: A bare RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 720 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 721 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 722 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 724 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 725 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 726 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 727 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 728 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 729 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 73 (×1): not an answer: A bare RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 730 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 731 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 732 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 733 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 734 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 735 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 736 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 737 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 738 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 739 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 74 (×1): not an answer: A bare RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 740 (×1): not an answer: An RFC number names a document, not a protocol, so it does not name a communication protocol.
+- RFC 741 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 742 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 743 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 744 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 745 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 746 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 747 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 748 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 749 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 75 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 750 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 751 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 752 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 753 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 754 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 755 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 756 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 757 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 758 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 759 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 76 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 760 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 761 (×1): not an answer: An RFC document number, not the name of a protocol (it is the TCP specification, so "TCP" would be the answer).
+- RFC 762 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 763 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 764 (×1): the model's name 'Telnet' is already in the bank: RFC 764 is the 1980 Telnet protocol specification.
+- RFC 765 (×1): the model's name 'FTP' is already in the bank: RFC 765 is the 1980 File Transfer Protocol specification.
+- RFC 766 (×1): **to the Inbox** (judge unsure) as RFC 766 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 767 (×1): **to the Inbox** (judge unsure) as RFC 767 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 768 (×1): the model's name 'UDP' is already in the bank: RFC 768 specifies the User Datagram Protocol.
+- RFC 769 (×1): **to the Inbox** (judge unsure) as RFC 769 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 77 (×1): **to the Inbox** (judge unsure) as RFC 77 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 770 (×1): **to the Inbox** (judge unsure) as RFC 770 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 771 (×1): **to the Inbox** (judge unsure) as RFC 771 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 772 (×1): **to the Inbox** as Mail Transfer Protocol (leak): RFC 772 specifies the early Mail Transfer Protocol (MTP).
+- RFC 773 (×1): **to the Inbox** (judge unsure) as RFC 773 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 774 (×1): **to the Inbox** (judge unsure) as RFC 774 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 775 (×1): **to the Inbox** (judge unsure) as RFC 775 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 776 (×1): **to the Inbox** (judge unsure) as RFC 776 (heisenbug): I do not recognise whether this RFC specifies a protocol.
+- RFC 777 (×1): the model's name 'ICMP' is already in the bank: RFC 777 specifies the Internet Control Message Protocol.
+- RFC 778 (×1): **to the Inbox** (judge unsure) as RFC 778 (race): May be the DCNET Internet Clock Service, but I cannot confirm it is a named protocol.
+- RFC 779 (×1): not an answer: It is a Telnet option (Send-Logout), not a standalone protocol.
+- RFC 78 (×1): **to the Inbox** (judge unsure) as RFC 78 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 780 (×1): the model's name 'Mail Transfer Protocol' is **in the Inbox only: still rejected in play**: RFC 780 is a Mail Transfer Protocol specification from 1981.
+- RFC 781 (×1): not an answer: It defines the IP Timestamp option, not a standalone protocol.
+- RFC 782 (×1): **to the Inbox** (judge unsure) as RFC 782 (heisenbug): May be a Virtual Terminal Protocol document, but I cannot confirm it.
+- RFC 783 (×1): the model's name 'TFTP' is already in the bank: RFC 783 is the original Trivial File Transfer Protocol specification.
+- RFC 784 (×1): **to the Inbox** (judge unsure) as RFC 784 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 785 (×1): **to the Inbox** (judge unsure) as RFC 785 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 786 (×1): **to the Inbox** (judge unsure) as RFC 786 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 787 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 788 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 789 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 79 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 790 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 791 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 792 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 793 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 794 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 795 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 796 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 797 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 798 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 799 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 8 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 80 (×1): not an answer: An incomplete RFC number that names no protocol.
+- RFC 800 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 8000 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 8000 , (×1): not an answer: An RFC number with stray punctuation, naming no protocol.
+- RFC 801 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 802 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 803 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 804 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 805 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 806 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 807 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 808 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 809 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 81 (×1): not an answer: Not a protocol name; it is a bare, incomplete RFC reference.
+- RFC 810 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 811 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 812 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 8126 (×1): not an answer: An RFC number identifies a document, and RFC 8126 covers IANA considerations, not a protocol.
+- RFC 813 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 814 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 815 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 816 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 817 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 818 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 819 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 82 (×1): not an answer: Not a protocol name; it is a bare, incomplete RFC reference.
+- RFC 820 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 821 (×1): not an answer: An RFC number identifies a document; RFC 821 specifies SMTP, but the guess does not name it.
+- RFC 822 (×1): not an answer: An RFC number identifies a document; RFC 822 defines the message format, not a protocol, and the guess does not name one.
+- RFC 823 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 824 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 825 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 826 (×1): not an answer: An RFC number identifies a document; RFC 826 specifies ARP, but the guess does not name it.
+- RFC 827 (×1): not an answer: An RFC number identifies a document; RFC 827 specifies EGP, but the guess does not name it.
+- RFC 828 (×1): not an answer: An RFC number identifies a document, not a named protocol.
+- RFC 829 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 83 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 830 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 831 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 832 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 833 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 834 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 835 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 836 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 837 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 838 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 839 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 84 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 840 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 841 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 842 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 843 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 844 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 845 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 846 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 847 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 848 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 849 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 85 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 850 (×1): not an answer: This is an RFC document number, not a named communication protocol.
+- RFC 851 (×1): **to the Inbox** (judge unsure) as RFC 851 (heisenbug): I do not recognise this RFC's subject well enough to say whether it specifies a protocol.
+- RFC 852 (×1): **to the Inbox** (judge unsure) as RFC 852 (heisenbug): I do not recognise this RFC's subject well enough to say whether it specifies a protocol.
+- RFC 854 (×1): the model's name 'Telnet' is already in the bank: RFC 854 is the Telnet Protocol Specification.
+- RFC 855 (×1): not an answer: RFC 855 is the Telnet Option Specifications document, an extension to Telnet rather than a separate protocol.
+- RFC 856 (×1): not an answer: RFC 856 defines the Telnet Binary Transmission option, not a separate protocol.
+- RFC 857 (×1): not an answer: RFC 857 defines the Telnet Echo option, not a separate protocol.
+- RFC 858 (×1): not an answer: RFC 858 defines the Telnet Suppress Go Ahead option, not a separate protocol.
+- RFC 859 (×1): not an answer: RFC 859 defines the Telnet Status option, not a separate protocol.
+- RFC 86 (×1): **to the Inbox** (judge unsure) as RFC 86 (heisenbug): This is not a number I can confidently place as a protocol specification.
+- RFC 860 (×1): not an answer: RFC 860 defines the Telnet Timing Mark option, not a separate protocol.
+- RFC 861 (×1): not an answer: RFC 861 defines the Telnet Extended Options: List option, not a separate protocol.
+- RFC 862 (×1): the model's name 'Echo Protocol' is already in the bank: RFC 862 specifies the Echo Protocol.
+- RFC 863 (×1): the model's name 'Discard Protocol' is already in the bank: RFC 863 specifies the Discard Protocol.
+- RFC 864 (×1): the model's name 'Character Generator Protocol' is already in the bank: RFC 864 specifies the Character Generator (chargen) Protocol.
+- RFC 865 (×1): **to the Inbox** as Quote of the Day Protocol (heisenbug): RFC 865 specifies the Quote of the Day Protocol.
+- RFC 866 (×1): **to the Inbox** as Active Users Protocol (race): RFC 866 specifies the Active Users (systat) Protocol.
+- RFC 867 (×1): the model's name 'Daytime Protocol' is already in the bank: RFC 867 specifies the Daytime Protocol.
+- RFC 868 (×1): the model's name 'Time Protocol' is already in the bank: RFC 868 specifies the Time Protocol.
+- RFC 869 (×1): **to the Inbox** (judge unsure) as RFC 869 (heisenbug): I do not recognise this RFC's subject well enough to say whether it specifies a protocol.
+- RFC 87 (×1): **to the Inbox** (judge unsure) as RFC 87 (heisenbug): This is not a number I can confidently place as a protocol specification.
+- RFC 870 (×1): not an answer: RFC 870 is, to my knowledge, the Assigned Numbers document rather than a protocol.
+- RFC 871 (×1): not an answer: RFC 871 is a perspective paper on the ARPANET reference model, not a protocol.
+- RFC 872 (×1): not an answer: RFC 872 is a discussion of running TCP over a LAN, not a distinct protocol.
+- RFC 873 (×1): **to the Inbox** (judge unsure) as RFC 873 (heisenbug): I do not recognise this RFC's subject well enough to say whether it specifies a protocol.
+- RFC 874 (×1): not an answer: RFC 874 is a critique of X.25, not a protocol specification.
+- RFC 875 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 876 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 877 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 878 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 879 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 88 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 880 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 881 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 882 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 883 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 884 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 885 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 886 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 887 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 888 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 889 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 89 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 890 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 891 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 892 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 893 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 894 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 895 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 896 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 897 (×1): not an answer: An RFC number names a document, not a protocol.
+- RFC 898 (×1): **to the Inbox** (judge unsure) as RFC 898 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 899 (×1): **to the Inbox** (judge unsure) as RFC 899 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 9 (×1): not an answer: A bare low RFC number that is not a named protocol.
+- RFC 90 (×1): not an answer: A bare RFC number that is not a named protocol.
+- RFC 900 (×1): **to the Inbox** (judge unsure) as RFC 900 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 9000 (×1): the model's name 'QUIC' is already in the bank: RFC 9000 specifies the QUIC transport protocol.
+- RFC 9000 , (×1): the model's name 'QUIC' is already in the bank: Same as RFC 9000 with a stray comma; it specifies the QUIC transport protocol.
+- RFC 901 (×1): not an answer: This RFC lists official ARPA-Internet protocols rather than specifying a named protocol.
+- RFC 902 (×1): **to the Inbox** (judge unsure) as RFC 902 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 903 (×1): the model's name 'RARP' is already in the bank: RFC 903 specifies the Reverse Address Resolution Protocol.
+- RFC 904 (×1): the model's name 'EGP' is already in the bank: RFC 904 specifies the Exterior Gateway Protocol.
+- RFC 905 (×1): **to the Inbox** as ISO Transport Protocol (race): RFC 905 specifies the ISO transport protocol (TP4).
+- RFC 906 (×1): not an answer: It describes a bootstrap loading procedure using TFTP rather than a named protocol of its own.
+- RFC 907 (×1): the model's name 'HAP' is **in the Inbox only: still rejected in play**: RFC 907 specifies the Host Access Protocol.
+- RFC 908 (×1): the model's name 'RDP' is already in the bank: RFC 908 specifies the Reliable Data Protocol.
+- RFC 909 (×1): **to the Inbox** (judge unsure) as RFC 909 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 91 (×1): **to the Inbox** (judge unsure) as RFC 91 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 910 (×1): **to the Inbox** (judge unsure) as RFC 910 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 911 (×1): **to the Inbox** (judge unsure) as RFC 911 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 912 (×1): **to the Inbox** (judge unsure) as RFC 912 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 913 (×1): **to the Inbox** as SFTP (race): RFC 913 specifies the Simple File Transfer Protocol.
+- RFC 914 (×1): **to the Inbox** (judge unsure) as RFC 914 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 915 (×1): **to the Inbox** (judge unsure) as RFC 915 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 916 (×1): **to the Inbox** (judge unsure) as RFC 916 (heisenbug): I do not recognise which protocol, if any, this RFC specifies.
+- RFC 917 (×1): not an answer: It concerns Internet subnetting rather than a named protocol.
+- RFC 918 (×1): the model's name 'POP' is already in the bank: RFC 918 specifies the original Post Office Protocol, the predecessor of POP3.
+- RFC 919 (×1): not an answer: RFC 919 covers broadcasting Internet datagrams, not a named protocol.
+- RFC 920 (×1): not an answer: RFC 920 is Domain Requirements, a requirements document rather than a named protocol.
+- RFC 921 (×1): not an answer: RFC 921 is a domain name system implementation schedule, not a named protocol.
+- RFC 922 (×1): not an answer: RFC 922 covers broadcasting datagrams with subnets, not a named protocol.
+- RFC 923 (×1): **to the Inbox** (judge unsure) as RFC 923 (heisenbug): I do not recognise a named protocol for this RFC.
+- RFC 924 (×1): **to the Inbox** (judge unsure) as RFC 924 (heisenbug): I do not recognise a named protocol for this RFC.
+- RFC 925 (×1): **to the Inbox** as Multi-LAN Address Resolution (heisenbug): RFC 925 specifies a multi-LAN extension of ARP for address resolution.
+- RFC 926 (×1): **to the Inbox** (judge unsure) as RFC 926 (heisenbug): I believe it concerns a connectionless network service protocol but cannot confirm the name.
+- RFC 9260 (×1): the model's name 'SCTP' is already in the bank: RFC 9260 is the current specification of the Stream Control Transmission Protocol.
+- RFC 927 (×1): the model's name 'TACACS' is already in the bank: RFC 927 specifies TACACS, the Terminal Access Controller Access-Control System.
+- RFC 928 (×1): **to the Inbox** (judge unsure) as RFC 928 (heisenbug): I do not recognise a named protocol for this RFC.
+- RFC 929 (×1): **to the Inbox** (judge unsure) as RFC 929 (heisenbug): I do not recognise a named protocol for this RFC.
+- RFC 93 (×1): not an answer: A bare RFC number is not a protocol name.
+- RFC 930 (×1): **to the Inbox** (judge unsure) as RFC 930 (heisenbug): I believe it covers a Telnet terminal type option, which may not count as a named protocol.
+- RFC 931 (×1): the model's name 'Ident' is already in the bank: RFC 931 specifies the Identification Protocol (Ident), also called the Authentication Server protocol.
+- RFC 932 (×1): not an answer: RFC 932 concerns subnetwork addressing, not a named protocol.
+- RFC 933 (×1): **to the Inbox** (judge unsure) as RFC 933 (heisenbug): I believe it covers a Telnet output marking option, which may not count as a named protocol.
+- RFC 934 (×1): not an answer: RFC 934 covers message encapsulation for forwarding, not a named protocol.
+- RFC 935 (×1): **to the Inbox** (judge unsure) as RFC 935 (heisenbug): I do not recognise a named protocol for this RFC.
+- RFC 936 (×1): **to the Inbox** (judge unsure) as RFC 936 (heisenbug): I do not recognise a named protocol for this RFC.
+- RFC 937 (×1): the model's name 'POP3' is already in the bank: RFC 937 specifies Post Office Protocol version 3 (POP3).
+- RFC 938 (×1): **to the Inbox** as Internet Reliable Transaction Protocol (heisenbug): RFC 938 specifies the Internet Reliable Transaction Protocol (IRTP).
+- RFC 939 (×1): **to the Inbox** (judge unsure) as RFC 939 (heisenbug): I do not recognise a named protocol for this RFC.
+- RFC 94 (×1): not an answer: A bare RFC number is not a protocol name.
+- RFC 940 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 941 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 942 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 943 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 944 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 945 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 946 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 947 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 948 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 949 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 95 (×1): not an answer: An incomplete RFC document number, not the name of a protocol.
+- RFC 950 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 951 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 952 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 953 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 954 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 955 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 956 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 957 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 958 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 959 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 96 (×1): not an answer: An incomplete RFC document number, not the name of a protocol.
+- RFC 960 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 961 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 962 (×1): not an answer: An RFC document number, not the name of a protocol.
+- RFC 963 (×1): not an answer: Discusses problems in the military TCP specification and defines no named protocol.
+- RFC 964 (×1): not an answer: Discusses problems in a military standard spec and defines no named protocol.
+- RFC 965 (×1): **to the Inbox** (judge unsure) as RFC 965 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 966 (×1): not an answer: Proposes host group multicast extensions, not a named protocol.
+- RFC 967 (×1): **to the Inbox** (judge unsure) as RFC 967 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 968 (×1): not an answer: A humorous informational RFC, not a protocol specification.
+- RFC 969 (×1): **to the Inbox** (judge unsure) as RFC 969 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 97 (×1): **to the Inbox** (judge unsure) as RFC 97 (heisenbug): Very early RFC number; I cannot confirm what it specifies.
+- RFC 970 (×1): not an answer: A paper on packet switch storage, not a named protocol.
+- RFC 971 (×1): **to the Inbox** (judge unsure) as RFC 971 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 972 (×1): **to the Inbox** (judge unsure) as RFC 972 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 973 (×1): not an answer: A DNS changes and observations document, not a new named protocol.
+- RFC 974 (×1): not an answer: Covers mail routing and MX records, not a named protocol itself.
+- RFC 975 (×1): not an answer: Concerns autonomous network confederations, not a named protocol.
+- RFC 976 (×1): the model's name 'UUCP' is already in the bank: Likely the UUCP mail format standard, which would name UUCP, but I am not certain.
+- RFC 977 (×1): the model's name 'NNTP' is already in the bank: RFC 977 specifies the Network News Transfer Protocol (NNTP).
+- RFC 978 (×1): **to the Inbox** (judge unsure) as RFC 978 (heisenbug): Possibly a voice file transfer protocol proposal, but I cannot confirm.
+- RFC 979 (×1): not an answer: An ARPANET packet switch end-to-end spec, not a named protocol.
+- RFC 98 (×1): **to the Inbox** (judge unsure) as RFC 98 (heisenbug): Very early RFC number; I cannot confirm what it specifies.
+- RFC 980 (×1): not an answer: A protocol document ordering information list, not a protocol.
+- RFC 981 (×1): **to the Inbox** (judge unsure) as RFC 981 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 982 (×1): **to the Inbox** (judge unsure) as RFC 982 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 983 (×1): not an answer: Defines an ARPA Internet text message format, not a communication protocol.
+- RFC 984 (×1): **to the Inbox** (judge unsure) as RFC 984 (heisenbug): Obscure early RFC number; I cannot confirm what it specifies.
+- RFC 985 (×1): not an answer: Covers requirements for Internet gateways, not a named protocol.
+- RFC 986 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 987 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 988 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 989 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 99 (×1): not an answer: An incomplete RFC reference that names no protocol.
+- RFC 990 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 991 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 992 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 993 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 994 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 995 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 996 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 997 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 998 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC 999 (×1): not an answer: An RFC number names a document, not a protocol, and this entry names no protocol.
+- RFC Number (×1): not an answer: This is page text describing RFC numbering, not a protocol.
+- RFC Publication Process (×1): not an answer: This is a document-process topic, not a protocol.
+- RFC-ietf-emailcore-rfc5321bis-43 (×1): not an answer: This is an Internet-Draft filename revision, not a named protocol.
+- RFCs by Subject (×1): not an answer: This is page navigation text, not a protocol.
+- RIR Allocation Data (×1): not an answer: This is a dataset or page heading, not a protocol.
+- Randall Stewart (×1): not an answer: This is a person's name, not a protocol.
+- Reports (×1): not an answer: This is generic page text, not a protocol.
+- Rick Adams (×1): not an answer: This is a person's name, not a protocol.
+- Rina Nethaniel (×1): not an answer: This is a person's name, not a protocol.
+- Robert Thomas (×1): not an answer: This is a person's name, not a protocol.
+- Robert Ullmann (×1): not an answer: A person's name, not a protocol.
+- Root Zone Registry (×1): not an answer: A DNS administrative registry, not a communication protocol.
+- Routing (×1): not an answer: A generic concept, not a named protocol.
+- SONET/SDH (×1): **to the Inbox** as SONET/SDH (leak): ANSI SONET and ITU-T SDH are standardised synchronous optical transmission protocols.
+- Search (×1): not an answer: A generic word, not a named protocol.
+- Section 8.1.2 of RFC 6335 (×1): not an answer: A citation to a document section, not a protocol name.
+- Service Name (×1): not an answer: A field concept from RFC 6335, not a protocol.
+- Skip to content (×1): not an answer: Web page text.
+- Style Guide (×1): not an answer: Web page text, not a protocol.
+- Telecommunication (×1): not an answer: A generic field, not a named protocol.
+- Terms of Service (×1): not an answer: Web page text, not a protocol.
+- The Organization (×1): not an answer: Not a protocol.
+- The RFC Series What is an RFC? (×1): not an answer: Web page text, not a protocol.
+- Time Zone Database (×1): not an answer: A data resource, not a communication protocol.
+- Topic (×1): not an answer: A generic word, not a protocol.
+- User menu Theme (×1): not an answer: Web page UI text.
+- Web services (×1): not an answer: A broad category, not one named protocol.
+- What is an RFC? (×1): not an answer: Web page text, not a protocol.
+- adding citations to reliable sources (×1): not an answer: Wikipedia page text.
+- ariel&world.std.com (×1): not an answer: An email address, not a protocol.
+- books (×1): not an answer: A generic word, not a protocol.
+- cain&edn-unix.dca.mil (×1): not an answer: An email address, not a protocol.
+- chair&ietf.org (×1): not an answer: An email address, not a protocol.
+- citation needed (×1): not an answer: Wikipedia page text, not a protocol.
+- communication protocols (×1): not an answer: A generic category, not one named protocol.
+- computer networks (×1): not an answer: A field of study, not a named communication protocol.
+- data link layer (×1): not an answer: A layer of the OSI model, not a named protocol.
+- ftp-data (×1): not an answer: The data connection used by FTP (RFC 959), not a separate protocol.
+- graphics (×1): not an answer: Not a protocol.
+- iesg&ietf.org (×1): not an answer: An email address fragment, not a protocol.
+- improve this article (×1): not an answer: Wikipedia page text, not a protocol.
+- kohler&cs.ucla.edu (×1): not an answer: An email address, not a protocol.
+- layer (×1): not an answer: A generic term, not a named protocol.
+- list of lists (×1): not an answer: Wikipedia page text, not a protocol.
+- modems (×1): not an answer: Hardware devices, not a protocol.
+- more citations (×1): not an answer: Wikipedia page text, not a protocol.
+- mpm-flags (×1): not an answer: Not a communication protocol.
+- msg-auth (×1): not an answer: Not a recognisable communication protocol name.
+- nameserver (×1): not an answer: A server role, not a named protocol (DNS is the protocol).
+- news (×1): not an answer: Generic term; the Usenet protocol is NNTP and news is only a URI scheme.
+- newspapers (×1): not an answer: Not a protocol.
+- physical layer (×1): not an answer: A layer of the OSI model, not a named protocol.
+- postel&isi.edu (×1): not an answer: An email address, not a protocol.
+- protocols (×1): not an answer: A generic term, not a named protocol.
+- removed (×1): not an answer: Wikipedia page text, not a protocol.
+- rick&uunet.uu.net (×1): not an answer: An email address, not a protocol.
+- rrs&lakerest.net (×1): not an answer: An email address, not a protocol.
+- scholar (×1): not an answer: Not a protocol.
+- token passing (×1): not an answer: A channel access method used by Token Ring, not a named protocol.
+- volz&cisco.com (×1): not an answer: An email address, not a protocol.

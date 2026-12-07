@@ -7,7 +7,7 @@ id: volunteer-computing · domain: everyday-computing · status: draft
 - Folding@home | FAH | Folding at home | F@H | Folding (auto)
 
 ## Null pointer exception
-- BOINC | Berkeley Open Infrastructure for Network Computing | boinc-client | boinc.berkeley.edu (auto)
+- BOINC | Berkeley Open Infrastructure for Network Computing | boinc-client | boinc.berkeley.edu | BOINC Manager (auto)
 - Einstein@Home | Einstein at home | E@H (auto)
 - Rosetta@home | Rosetta at home | Rosetta (auto)
 - World Community Grid | WCG | IBM World Community Grid | worldcommunitygrid.org (auto)
@@ -24,6 +24,9 @@ id: volunteer-computing · domain: everyday-computing · status: draft
 
 ## Race condition
 - Leela Chess Zero | Lc0 (auto)
+- yoyo@home (auto)
+- MalariaControl.net (auto)
+- Distributed Folding (auto)
 
 ## Heisenbug
 - EOn (auto)
@@ -61,9 +64,9 @@ id: volunteer-computing · domain: everyday-computing · status: draft
 - CAS@home (auto)
 - Collatz Conjecture (auto)
 - DistrRTgen (auto)
-- Five or Bust (auto)
+- Five or Bust | 5 or Bust (auto)
 - MLC@Home (auto)
-- Muon1 Distributed Particle Accelerator Design (auto)
+- Muon1 Distributed Particle Accelerator Design | Muon1 (auto)
 - NFSNET (auto)
 - Primaboinca (auto)
 - Radioactive@home (auto)
@@ -77,7 +80,7 @@ id: volunteer-computing · domain: everyday-computing · status: draft
 - Wieferich@Home (auto)
 - SZTAKI Desktop Grid | SZDG (auto)
 - Fiocruz Genome Comparison Project (auto)
-- Eternity II (auto)
+- Eternity II | Eternity2 (auto)
 - ODLK (auto)
 - RNA World (auto)
 - AlmereGrid | AlmereGrid TestGrid (auto)
@@ -114,7 +117,7 @@ id: volunteer-computing · domain: everyday-computing · status: draft
 - WEP-M+2 Project (auto)
 - EDGeS@Home (auto)
 - TANPAKU (auto)
-- distributed.net | dnet (auto)
+- distributed.net | dnet | RC5-64 (auto)
 - Climateprediction.net | CPDN | climateprediction (auto)
 - LHC@home | vLHCathome | vLHC@home | LHC at home (auto)
 - Asteroids@home | Asteroids at home (auto)
@@ -156,6 +159,15 @@ id: volunteer-computing · domain: everyday-computing · status: draft
 - Enigma@Home (auto)
 - Clean Energy Project (auto)
 - Discovering Dengue Drugs – Together | DDDT (auto)
+- Science United (auto)
+- SubsetSum@home (auto)
+- Climate@Home (auto)
+- POGS | Skynet POGS (auto)
+- Seventeen or Bust | 17 or Bust (auto)
+- Mersenne.ru (auto)
+- XPulsar@home (auto)
+- Progress Thru Processors | Intel Progress Thru Processors (auto)
+- Smallpox Research Grid (auto)
 
 ## Bit Flip
 - MD5CRK
@@ -177,18 +189,4 @@ id: volunteer-computing · domain: everyday-computing · status: draft
 - Second Computing (suggested: heisenbug)
 - Surveill@Home (suggested: heisenbug)
 - Storage@home (suggested: heisenbug)
-- BOINC Manager (suggested: heisenbug)
-- Science United (suggested: heisenbug)
-- yoyo@home (suggested: race)
-- SubsetSum@home (suggested: heisenbug)
-- MalariaControl.net (suggested: race)
-- Climate@Home (suggested: heisenbug)
-- POGS | Skynet POGS (suggested: heisenbug)
-- Distributed Folding (suggested: race)
-- Seventeen or Bust (suggested: heisenbug)
-- Mersenne.ru (suggested: heisenbug)
-- RC5-64 (suggested: leak)
-- XPulsar@home (suggested: heisenbug)
-- Progress Thru Processors | Intel Progress Thru Processors (suggested: heisenbug)
-- Smallpox Research Grid (suggested: heisenbug)
 - Entropia (suggested: heisenbug)

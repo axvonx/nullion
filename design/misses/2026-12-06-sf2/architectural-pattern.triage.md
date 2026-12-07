@@ -1,0 +1,296 @@
+# Missed-guess triage: architectural-pattern.md (2026-12-06)
+
+## architectural-pattern · Name an architectural pattern
+
+- AI Disclaimer (×1): not an answer: Not a software architecture pattern; it is a disclaimer text.
+- API Composition (×1): not an answer: A query technique for microservices data, not a high-level system structure, so unsure.
+- API gateway (×1): **to the Inbox** as API Gateway (npe): Named microservices structural pattern in Richardson's pattern catalogue and Newman's book.
+- Abstraction (×1): not an answer: A general programming principle, not a named architectural pattern.
+- Access Token (×1): not an answer: A security credential, not an architectural pattern.
+- Addison-Wesley Professional (×1): not an answer: A book publisher imprint, not a pattern.
+- Agile development (×1): not an answer: A development methodology, not a system architecture pattern.
+- Anti-pattern (×1): not an answer: A general category of bad practice, not a named architectural pattern.
+- Application metrics (×1): not an answer: Monitoring data, not an architectural pattern.
+- ArchiMate (×1): not an answer: An enterprise modelling language, not a structure for organising a software system.
+- Architectural pattern (×1): not an answer: A generic category term, not a named instance.
+- Architectural style (×1): not an answer: A generic category term, not a named instance.
+- Architecture (×1): not an answer: A generic concept, not a named structure.
+- Architecture Tradeoff Analysis Method (×1): not an answer: An evaluation method, not an architectural structure.
+- Architecture description language (×1): not an answer: A category of modelling languages, not a pattern.
+- Architecture framework (×1): not an answer: A category of frameworks for describing architectures, not a pattern.
+- Archived (×1): not an answer: Not an architectural pattern.
+- Artificial intelligence (×1): not an answer: A field of computing, not an architectural pattern.
+- Aspect-oriented (×1): not an answer: A programming paradigm, not a named high-level system structure; unsure.
+- Asynchronous messaging (×1): not an answer: A generic communication style rather than a specifically named pattern; unsure.
+- Attribute-driven design (×1): not an answer: A design method from the SEI, not an architectural structure.
+- Audit logging (×1): not an answer: A logging practice, not an architectural pattern.
+- Backend for front-end (×1): **to the Inbox** as Backend for Frontends (leak): Named BFF pattern from Calçado and Newman's writing on microservice architecture.
+- Backends for Frontends (×1): the model's name 'Backend for Frontends' is **in the Inbox only: still rejected in play**: Named BFF pattern from Calçado and Newman's writing on microservice architecture.
+- Backends for frontends" pattern [ 5 ] (×1): the model's name 'Backend for Frontends' is **in the Inbox only: still rejected in play**: Stray citation text around the real BFF pattern name, which is clearly identifiable.
+- Backward compatibility (×1): not an answer: A property of interfaces, not a named architectural pattern.
+- Bandwidth is infinite (×1): not an answer: This is one of the fallacies of distributed computing, not a pattern.
+- Build automation (×1): not an answer: A build practice, not an architectural pattern.
+- Carnegie Mellon University (×1): not an answer: An institution, not a pattern.
+- Category (×1): not an answer: Too generic to be a named pattern.
+- Category Commons (×1): not an answer: A Wikimedia project, not a pattern.
+- Chris Richardson (×1): not an answer: A person, the author of microservices.io, not a pattern.
+- Circuit Breaker (×1): **to the Inbox** as Circuit Breaker (npe): A named resilience pattern in microservices.io and Nygard's Release It!.
+- Circuit Breaker [ 1 ] [ 2 ] [ 3 ] (×1): the model's name 'Circuit Breaker' is **in the Inbox only: still rejected in play**: Same pattern as Circuit Breaker, with citation markers attached.
+- Claim Check (×1): **to the Inbox** as Claim Check (leak): A named messaging pattern in Enterprise Integration Patterns.
+- Claim-Check pattern (×1): the model's name 'Claim Check' is **in the Inbox only: still rejected in play**: Same Enterprise Integration Patterns pattern as Claim Check.
+- Cleanroom (×1): not an answer: A development methodology, not an architectural pattern.
+- Click here for Chinese translation of the patterns (×1): not an answer: Website link text, not a pattern.
+- Click here for PDF (×1): not an answer: Website link text, not a pattern.
+- Client-side UI composition (×1): **to the Inbox** as Client-side UI composition (heisenbug): A named micro-frontends pattern in the microservices.io catalogue.
+- Client-side discovery (×1): **to the Inbox** as Client-side discovery (race): A named service-discovery pattern in the microservices.io catalogue.
+- Client–server model (×1): **to the Inbox** as Client–server model (off-by-one): A standard architectural style in the literature.
+- Command-side replica (×1): **to the Inbox** as Command-side replica (heisenbug): A named CQRS-related data pattern in the microservices.io catalogue.
+- Compatibility (×1): not an answer: Too generic to be a named pattern.
+- Compatibility Backward compatibility (×1): not an answer: A property of interfaces, not a named architectural pattern.
+- Compatibility layer (×1): not an answer: A general design idea, not a named pattern in a catalogue.
+- Compatibility mode (×1): not an answer: A runtime setting, not an architectural pattern.
+- Competing Consumers (×1): **to the Inbox** as Competing Consumers (race): A named messaging pattern in Enterprise Integration Patterns and microservices.io.
+- Competing Consumers pattern (×1): the model's name 'Competing Consumers' is **in the Inbox only: still rejected in play**: Same messaging pattern as Competing Consumers.
+- Compiler (×1): not an answer: A tool, not an architectural pattern.
+- Component-based software engineering (×1): not an answer: This names a software engineering discipline, not a structure for organising a system.
+- Computer architecture (×1): not an answer: This is a field of study, not a named architectural pattern.
+- Computer engineering (×1): not an answer: This is an academic discipline, not an architectural pattern.
+- Computer programming (×1): not an answer: This is an activity, not an architectural pattern.
+- Computer science (×1): not an answer: This is an academic field, not an architectural pattern.
+- Concepts (×1): not an answer: This is too generic to name any specific architectural pattern.
+- Configuration management (×1): not an answer: This is a practice for tracking system state, not an architectural structure.
+- Construction (×1): not an answer: This is a development phase, not an architectural pattern.
+- Consumer Health Privacy (×1): not an answer: This refers to a privacy concept or regulation, not a software architecture.
+- Consumer-driven contract test (×1): not an answer: This is a testing technique, not a high-level system structure.
+- Consumer-side contract test (×1): not an answer: This is a testing technique, not a high-level system structure.
+- Database per Service (×1): **to the Inbox** as Database per Service (leak): It is a named microservices data-management pattern in Chris Richardson's microservices.io pattern catalogue.
+- Debugger (×1): not an answer: This is a tool, not an architectural pattern.
+- Debugging (×1): not an answer: This is an activity, not an architectural pattern.
+- Decompose by business capability (×1): **to the Inbox** as Decompose by business capability (race): It is a named microservices decomposition pattern in the microservices.io catalogue.
+- Decompose by subdomain (×1): **to the Inbox** as Decompose by subdomain (heisenbug): It is a named microservices decomposition pattern in the microservices.io catalogue, based on domain-driven design.
+- Deployment (×1): not an answer: This is a process step, not an architectural pattern.
+- Deployment Stamps (×1): **to the Inbox** as Deployment Stamps (heisenbug): It is a named pattern in Microsoft's Azure Architecture Center catalogue.
+- Deployment management (×1): not an answer: This is an operational practice, not an architectural structure.
+- Developmental (×1): not an answer: This is an adjective, not a named architectural pattern.
+- Distributed Data Management Architecture (×1): **to the Inbox** as Distributed Data Management Architecture (heisenbug): It is IBM's published Distributed Data Management (DDM) architecture for remote data access.
+- Distributed Relational Database Architecture (×1): **to the Inbox** as Distributed Relational Database Architecture (heisenbug): It is IBM's published Distributed Relational Database Architecture (DRDA) standard, maintained under The Open Group.
+- Distributed tracing (×1): not an answer: This is an observability technique, not an architectural pattern.
+- Documentation (×1): not an answer: This is an artefact or activity, not an architectural pattern.
+- Documenting software architecture (×1): not an answer: This is a practice about architecture, not a named architectural pattern.
+- Domain event (×1): not an answer: A domain-driven design building block or messaging concept, not a high-level system structure in an architecture catalogue.
+- Domain-specific protocol (×1): not an answer: A generic description, not a named architectural pattern.
+- Electrical and electronics engineering (×1): not an answer: An engineering discipline, not a software architecture.
+- Empirical software engineering (×1): not an answer: A research field, not an architectural pattern.
+- Engage Chris (×1): not an answer: A joke or unrelated phrase.
+- Engineering (×1): not an answer: Too generic to be a named architectural pattern.
+- Enterprise architecture (×1): not an answer: A discipline or practice, not a named structure for organising a system.
+- Essential analysis (×1): not an answer: A requirements and systems analysis method, not an architectural pattern.
+- Eventuate.io platform (×1): not an answer: A commercial and open-source product, not a pattern.
+- Everything is a trade-off (×1): not an answer: A saying from architecture literature, not a named pattern.
+- Exception tracking (×1): not an answer: An error-monitoring practice, not a system structure.
+- Experimental software engineering (×1): not an answer: A research field, not an architectural pattern.
+- Explanation on IBM Developerworks (×1): not an answer: A description of an article, not a named pattern.
+- Externalized configuration (×1): not an answer: A configuration-management technique for cross-cutting concerns, not a high-level system structure.
+- Facing a tricky microservice architecture design problem? (×1): not an answer: A question or marketing phrase, not a pattern name.
+- Federated Identity (×1): **to the Inbox** as Federated Identity (leak): Named as a pattern in the Microsoft Azure Architecture Center cloud design patterns catalogue.
+- Forward compatibility (×1): not an answer: A property of software design, not a named architectural pattern.
+- Functional specification (×1): not an answer: A requirements document, not an architectural pattern.
+- Gateway Aggregation (×1): **to the Inbox** as Gateway Aggregation (race): Named in the Microsoft Azure Architecture Center cloud design patterns catalogue.
+- Gateway Offloading (×1): **to the Inbox** as Gateway Offloading (race): Named in the Microsoft Azure Architecture Center cloud design patterns catalogue.
+- Gateway Routing (×1): **to the Inbox** as Gateway Routing (leak): Named in the Microsoft Azure Architecture Center cloud design patterns catalogue as a gateway-based structure.
+- Get Help (×1): not an answer: A UI label, not an architectural pattern.
+- Health check API (×1): not an answer: An operational endpoint for monitoring, not a high-level system structure.
+- High contrast (×1): not an answer: An accessibility display setting, not an architectural pattern.
+- ISO/IEC standards (×1): not an answer: Standards documents, not an architectural pattern.
+- Idempotent Consumer (×1): not an answer: A messaging design pattern from enterprise integration, not a high-level architectural structure.
+- Inbox and outbox pattern (×1): not an answer: A data-consistency pattern (close to transactional outbox), too narrow to count as an architectural structure.
+- Incremental (×1): not an answer: A development process model, not an architectural pattern.
+- Incremental model (×1): not an answer: A software process model (SDLC), not an architectural pattern.
+- Index Table (×1): not an answer: A narrow data-access pattern, not a high-level system structure.
+- Information model (×1): not an answer: A data modelling artefact, not a pattern.
+- Information science (×1): not an answer: An academic field, not an architectural pattern.
+- Infrastructure as code (×1): not an answer: A operations practice, not an architectural pattern.
+- International (×1): not an answer: Not a software architecture term.
+- International Association of IT Architects (×1): not an answer: An organisation, not an architectural pattern.
+- Jackson Structured Programming (×1): not an answer: A program design method for code structure, not a system-level architecture.
+- JavaScript (×1): not an answer: A programming language, not an architectural pattern.
+- Latency is zero (×1): not an answer: A known fallacy of distributed computing, not an architectural pattern.
+- Leader Election (×1): not an answer: A distributed coordination mechanism, too narrow to be a high-level architecture.
+- Learn more (×1): not an answer: A web link phrase, not a term.
+- List of software architecture styles and patterns (×1): not an answer: A Wikipedia list article, not a single named pattern.
+- Log aggregation (×1): not an answer: An operations and observability technique, not an architectural pattern.
+- Log deployments and changes (×1): not an answer: A practice, not a named architectural pattern.
+- Maintenance (×1): not an answer: A general activity, not an architectural pattern.
+- Manning LiveProject (×1): not an answer: A Manning Publications learning product, not an architecture term.
+- Materialized View (×1): not an answer: A database concept, not a high-level system structure.
+- Messaging Bridge (×1): not an answer: A narrow integration pattern, not a high-level architectural structure.
+- Metamodeling (×1): not an answer: A modelling technique, not an architectural pattern.
+- Methodologies (×1): not an answer: A plural general term, not a named architectural pattern.
+- Microkernel architecture [ 1 ] (×1): the model's name 'Microkernel architecture' is already in the bank: A named architectural style in POSA and common architecture catalogues; the bracketed footnote is stripped.
+- Microservice chassis (×1): **to the Inbox** as Microservice chassis (leak): A named microservices pattern in the microservices.io catalogue, though a fairly niche one.
+- Model-driven engineering (×1): not an answer: A development approach, not a named architectural pattern.
+- Modeling language (×1): not an answer: A notation for describing systems, not an architectural pattern.
+- Modernization Help (×1): not an answer: Not a recognised architectural pattern.
+- Multiple service instances per host (×1): **to the Inbox** as Multiple service instances per host (race): A deployment pattern listed in the microservices.io catalogue, but rarely recalled by players.
+- National (×1): not an answer: Not a software architecture term.
+- Object orientation (×1): not an answer: A programming paradigm, not an architectural pattern.
+- Ontology (×1): not an answer: A knowledge-representation concept, not an architectural pattern.
+- Orientations (×1): not an answer: Not a recognised architectural pattern.
+- Part of a series on (×1): not an answer: Page boilerplate, not an architectural pattern.
+- Pipes and Filters (×1): **to the Inbox** as Pipes and Filters (npe): A classic named architectural pattern from POSA and the literature.
+- Pipes and Filters architecture [ 1 ] (×1): the model's name 'Pipes and Filters' is **in the Inbox only: still rejected in play**: The classic Pipes and Filters pattern, with a citation marker left in the guess.
+- Polling publisher (×1): not an answer: A messaging mechanism from microservices.io, not a high-level system structure.
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP (×1): not an answer: A list of development practices, not an architectural pattern.
+- Previous Versions (×1): not an answer: Not an architectural pattern.
+- Priority Queue (×1): not an answer: A data structure, not an architectural pattern.
+- Processes (×1): not an answer: Not a named architectural pattern.
+- Profiler (×1): not an answer: A performance tool, not an architectural pattern.
+- Programming languages (×1): not an answer: A category of tools, not an architectural pattern.
+- Programming languages C (×1): not an answer: Refers to a programming language, not an architectural pattern.
+- Programming paradigm (×1): not an answer: A style of programming, not an architectural pattern.
+- Project management (×1): not an answer: A management discipline, not an architectural pattern.
+- Prototyping (×1): not an answer: A development technique, not an architectural pattern.
+- Public versus Published Interfaces" [ 6 ] (×1): not an answer: A design concept about interfaces, not a named architectural pattern.
+- Quality assurance (×1): not an answer: A process discipline, not an architectural pattern.
+- Rate Limiting (×1): not an answer: A traffic-control technique, not a named high-level structure in a published architecture catalogue.
+- Release automation (×1): not an answer: A DevOps practice, not an architectural pattern.
+- Remote Procedure Invocation (×1): **to the Inbox** as Remote Procedure Invocation (leak): Named interprocess communication pattern in Chris Richardson's microservices.io pattern catalogue.
+- Request–response (×1): not an answer: A generic message exchange style, not a named architectural pattern.
+- Requirements (×1): not an answer: A software engineering artifact, not an architectural pattern.
+- Requirements are assigned to the identified components (×1): not an answer: A sentence fragment describing an activity, not a pattern name.
+- Requirements engineering (×1): not an answer: A discipline, not an architectural pattern.
+- Retry pattern [ 7 ] (×1): **to the Inbox** as Retry (leak): Named resilience pattern in Microsoft's cloud design patterns catalogue; the bracketed citation is not part of the name.
+- Round-trip engineering (×1): not an answer: A modelling and code-generation process, not an architectural pattern.
+- Rule-based (×1): not an answer: A generic adjective for systems, not a named architectural pattern.
+- Search-based software engineering (×1): not an answer: A research field, not an architectural pattern.
+- See code (×1): not an answer: Not an architectural pattern.
+- Self registration (×1): **to the Inbox** as Self registration (leak): Named service discovery pattern in the microservices.io pattern catalogue.
+- Self-contained Service (×1): not an answer: No clearly named architectural pattern by this name in a published catalogue.
+- Separation of concerns (×1): not an answer: A design principle, not a named architectural pattern.
+- Sequential Convoy (×1): **to the Inbox** as Sequential Convoy (race): Named messaging pattern in Microsoft's enterprise integration pattern documentation.
+- Server-side discovery (×1): **to the Inbox** as Server-side discovery (leak): Named service discovery pattern in the microservices.io pattern catalogue.
+- Server-side page fragment composition (×1): **to the Inbox** as Server-side page fragment composition (race): Named UI composition pattern in the microservices.io pattern catalogue.
+- Serverless deployment (×1): **to the Inbox** as Serverless deployment (leak): Named deployment pattern in the microservices.io pattern catalogue.
+- Service Template (×1): **to the Inbox** as Service Template (race): Named microservice pattern in the microservices.io catalogue for scaffolding new services.
+- Service component sest (×1): not an answer: Misspelled or meaningless phrase, not a pattern.
+- Service deployment platform (×1): **to the Inbox** as Service deployment platform (race): Named deployment pattern in the microservices.io pattern catalogue.
+- Service instance per Container (×1): **to the Inbox** as Service instance per Container (leak): Named deployment pattern in the microservices.io pattern catalogue.
+- Service instance per VM (×1): **to the Inbox** as Service instance per VM (leak): Named deployment pattern in the microservices.io pattern catalogue.
+- Service instance per host (×1): **to the Inbox** as Service instance per host (leak): Named deployment pattern in the microservices.io pattern catalogue, close to its 'multiple service instances per host' variant.
+- Service orientation (×1): the model's name 'Service-oriented architecture' is already in the bank: Service orientation is the paradigm behind the named service-oriented architecture style.
+- Service per team (×1): not an answer: This is an organisational practice, not a named architectural pattern.
+- Service per team new (×1): not an answer: Not a recognised architectural pattern.
+- Service registry (×1): not an answer: It is a component or discovery mechanism, not a high-level system organisation structure.
+- Service-based architecture" [ 1 ] (×1): the model's name 'Service-based architecture' is already in the bank: Service-based architecture is a named architecture style in Richards and Ford's catalogue of architecture styles.
+- Shared database (×1): **to the Inbox** as Shared database (leak): It is a named integration pattern in Fowler's and Richardson's catalogues, though often criticised as an anti-pattern.
+- Signup for the newsletter (×1): not an answer: A joke or unrelated phrase, not an architectural pattern.
+- Site reliability engineering (×1): not an answer: It is an operations discipline, not an architectural pattern.
+- Social software engineering (×1): not an answer: A research field, not an architectural pattern.
+- Software (×1): not an answer: Too generic to name a specific architectural pattern.
+- Software Architecture (×1): not an answer: The general field, not a specific pattern.
+- Software Architecture Analysis Method (×1): not an answer: An evaluation method, not an architectural pattern.
+- Software Architecture Real Life Case Studies (×1): not an answer: A book title or collection of case studies, not a pattern.
+- Software Engineering Institute (×1): not an answer: An organisation, not an architectural pattern.
+- Software archaeology (×1): not an answer: A practice of studying legacy code, not an architectural pattern.
+- Software architects (×1): not an answer: People, not an architectural pattern.
+- Software architecture (×1): not an answer: The general field, not a specific pattern.
+- Software architecture description (×1): not an answer: A documentation concept, not an architectural pattern.
+- Software architecture recovery (×1): not an answer: An analysis activity, not an architectural pattern.
+- Software architecture style (×1): not an answer: A generic category term, not a specific named style.
+- Software configuration management (×1): not an answer: A process discipline, not an architectural pattern.
+- Software deployment (×1): not an answer: A delivery activity, not an architectural pattern.
+- Software design pattern (×1): not an answer: A generic category, not a specific named pattern.
+- Software development (×1): not an answer: Too generic to name a specific architectural pattern.
+- Software development process/methodology (×1): not an answer: A process category, not an architectural pattern.
+- Software engineering (×1): not an answer: A discipline, not a named architectural structure.
+- Software incompatibility (×1): not an answer: A problem condition, not an architectural pattern.
+- Software maintenance (×1): not an answer: A lifecycle activity, not an architectural pattern.
+- Software quality (×1): not an answer: A property of software, not a named structure.
+- Software quality assurance (×1): not an answer: A process area, not an architectural pattern.
+- Software testing (×1): not an answer: A verification activity, not an architectural pattern.
+- Software verification and validation (×1): not an answer: A process concept, not an architectural pattern.
+- Stand-up (×1): not an answer: A team meeting format, not a software structure.
+- Static Content Hosting (×1): **to the Inbox** as Static Content Hosting (leak): Named pattern in Microsoft's Azure Architecture Center cloud design patterns catalogue.
+- Strangler Application (×1): the model's name 'Strangler Fig' is already in the bank: Fowler's migration pattern, catalogued by Microsoft under its earlier name Strangler Application.
+- Structured analysis (×1): not an answer: A analysis methodology, not a system architecture pattern.
+- Structured analysis Essential analysis (×1): not an answer: A requirements analysis method, not an architectural pattern.
+- Systems analysis (×1): not an answer: A general analysis activity, not a named architecture.
+- Systems architecture (×1): not an answer: A generic field term, not a specific named structure.
+- Systems engineering (×1): not an answer: A discipline, not an architectural pattern.
+- Terms of Use (×1): not an answer: A legal document, not software architecture.
+- The Mythical Man-Month (×1): not an answer: A book by Fred Brooks, not an architecture.
+- The Spiral Architecture Driven Development (×1): not an answer: No such recognised architectural pattern exists in catalogues or literature.
+- The network is secure (×1): not an answer: One of the Deutsch fallacies of distributed computing, not a pattern.
+- Throttling (×1): **to the Inbox** as Throttling (npe): Established pattern in the Azure cloud design patterns catalogue and in the resilience literature.
+- Time-triggered system (×1): **to the Inbox** as Time-Triggered Architecture (race): Named architecture from Kopetz's real-time systems literature.
+- Topology doesn't change (×1): not an answer: One of the Deutsch fallacies of distributed computing, not a pattern.
+- Transaction log tailing (×1): **to the Inbox** as Transaction log tailing (race): Named pattern in the microservices.io pattern catalogue.
+- Transactional outbox (×1): **to the Inbox** as Transactional outbox (leak): Named pattern in the microservices.io catalogue and in distributed systems literature.
+- University of California (×1): not an answer: A university system, not a software architecture.
+- Valet Key (×1): **to the Inbox** as Valet Key (race): Valet Key is a named cloud design pattern in Microsoft's Azure Architecture Center catalogue for granting limited direct access to a resource.
+- Want to know how to migrate your monolith to microservices? (×1): not an answer: This is a blog-style question, not a named architectural pattern.
+- Waterfall (×1): not an answer: Waterfall is a software development process model, not a high-level architectural structure.
+- When Good Architecture Goes Bad (×1): not an answer: This is an article or talk title, not an architectural pattern.
+- Who Needs an Architect? (×1): not an answer: This is an article title, not an architectural pattern.
+- Why is more important than how (×1): not an answer: This is a phrase, not a named architectural pattern.
+- Writing better problem reports (×1): not an answer: This is a phrase about documentation practice, not an architectural pattern.
+- Zachman Framework (×1): not an answer: The Zachman Framework is an enterprise information classification framework rather than a high-level structure for organising a software system.
+- abstraction (×1): not an answer: Abstraction is a general programming concept, not a named architectural pattern.
+- algorithms (×1): not an answer: Algorithms are step-by-step procedures, not architectural patterns.
+- analysis paralysis (×1): not an answer: This is a project-management anti-pattern, not an architectural pattern.
+- anti-patterns (×1): not an answer: This is a general category of bad practices, not a named architectural pattern.
+- application (×1): not an answer: This is a generic term, not a named architectural pattern.
+- architects (×1): not an answer: This refers to people, not an architectural pattern.
+- architectural pattern (×1): not an answer: This is the generic category itself, not a named instance.
+- architecture (×1): not an answer: This is a generic term, not a named architectural pattern.
+- architecture erosion (×1): not an answer: This describes architectural decay, not a named architectural pattern.
+- availability (×1): not an answer: Availability is a quality attribute, not an architectural pattern.
+- backward compatibility (×1): not an answer: This is a compatibility property, not an architectural pattern.
+- better source needed (×1): not an answer: This is a citation complaint, not an architectural pattern.
+- big design up front (×1): not an answer: This is a development approach or anti-pattern, not a named architectural structure.
+- business (×1): not an answer: This is a generic term, not an architectural pattern.
+- comments powered by Disqus (×1): not an answer: This is website footer text, not an architectural pattern.
+- components (×1): not an answer: This is a generic term, not a named architectural pattern.
+- computer science (×1): not an answer: This is a academic field, not an architectural pattern.
+- conceptual integrity (×1): not an answer: A design principle from Brooks, not a named architectural pattern.
+- continuously (×1): not an answer: An adverb, not an architectural structure.
+- customer satisfactions (×1): not an answer: A business outcome, not a software architecture.
+- diagrams (×1): not an answer: A documentation artifact, not an architectural pattern.
+- documentation (×1): not an answer: An activity or artifact, not an architectural pattern.
+- elicitation (×1): not an answer: A requirements activity, not an architectural pattern.
+- enterprise architecture (×1): not an answer: A discipline or practice, not a named high-level software structure.
+- extensibility (×1): not an answer: A quality attribute, not a pattern.
+- fault-tolerance (×1): not an answer: A quality attribute or tactic, not a named architectural pattern.
+- fitness functions (×1): not an answer: A verification mechanism in evolutionary architecture, not a pattern.
+- frameworks (×1): not an answer: A generic category of software, not a named architectural pattern.
+- granularity (×1): not an answer: A design property, not a pattern.
+- information (×1): not an answer: Too generic to be a named architectural pattern.
+- knowledge management (×1): not an answer: A business or organisational practice, not an architectural pattern.
+- maintainability (×1): not an answer: A quality attribute, not a pattern.
+- management (×1): not an answer: Too generic to be a named architectural pattern.
+- metaphor (×1): not an answer: The XP system metaphor is a practice, not a named architectural pattern in a catalogue.
+- negotiation (×1): not an answer: A requirements or process activity, not an architectural pattern.
+- patterns (×1): not an answer: A generic term for the category, not a named pattern.
+- project management (×1): not an answer: A management discipline, not a software architecture.
+- quality attributes (×1): not an answer: A category of non-functional properties, not a pattern.
+- reference architecture (×1): not an answer: A kind of architecture description, not a specific named pattern.
+- reliability (×1): not an answer: A quality attribute, not a pattern.
+- requirements (×1): not an answer: A set of needs, not an architectural pattern.
+- reverse engineering (×1): not an answer: An analysis activity, not an architectural pattern.
+- separation of concerns (×1): not an answer: It is a general design principle, not a named high-level architectural structure.
+- sociotechnical (×1): not an answer: It is an adjective describing a systems perspective, not a named architectural pattern.
+- software (×1): not an answer: It is a generic noun, not an architectural pattern.
+- software engineering (×1): not an answer: It is a discipline, not an architectural pattern.
+- software intelligence (×1): not an answer: It is an analytics concept, not an architectural pattern.
+- solution architecture (×1): not an answer: It is a practice or role, not a named architectural pattern.
+- specification (×1): not an answer: It is a document or artifact, not an architectural pattern.
+- stakeholder (×1): not an answer: It is a person or group involved in a project, not an architectural pattern.
+- stakeholders (×1): not an answer: It is a plural term for people involved in a project, not an architectural pattern.
+- static program analysis (×1): not an answer: It is an analysis technique, not an architectural pattern.
+- synergistic (×1): not an answer: It is an adjective, not an architectural pattern.
+- systems architecture (×1): not an answer: It is a field or discipline, not a specific named pattern.
+- technology (×1): not an answer: It is a generic noun, not an architectural pattern.
+- time-to-market (×1): not an answer: It is a business metric, not an architectural pattern.
+- tradeoffs (×1): not an answer: It is a general concept, not an architectural pattern.
+- validation (×1): not an answer: It is a process or check, not an architectural pattern.
+- © Microsoft 2026 (×1): not an answer: It is a copyright notice, not an architectural pattern.

@@ -66,11 +66,148 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## software-easter-egg
+_Name a software Easter egg_
+
+Works on my machine:
+- [ ] Konami Code
+- [ ] Chrome Dino
+- [ ] Diablo II cow level
+- [ ] Emacs M-x doctor
+- [ ] Diablo II secret cow level
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Book of Mozilla
+- [ ] Android Honeycomb Tron bumblebee
+- [ ] Emacs M-x doctor
+- [ ] Emacs M-x zone
+- [ ] Emacs M-x spook
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 22 |
+| harvest | done | 14 |
+| filter | done | 13 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 33 |
+| aliases | done | 3 |
+| recall | failed | 257 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Re-source report
+
+2026-12-06 23:52 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 9 -> 9 (0 added). Scope: existing.
+- Head recall (probe of 33): 6 -> 6 playable. Still missed (no source names them; add by hand if they belong): Adventure's secret room, Super Mario Bros. warp zone, Doom II secret level Grosse, Doom id Software developer room, Warcraft III hidden jokes, Excel 97 flight simulator, Word 97 Pinball, Excel 95 Hall of Tortured Souls, Photoshop hidden splash screens, Android Nougat Neko, Android Lollipop Flappy Bird clone, Windows 3.1 developer credits, Windows 98 hidden developer credits, Mac Finder Macintosh Classic Easter eggs, apt-get moo, Debian aptitude moo, Emacs M-x dunnet, Emacs M-x snake, Emacs M-x dissociated-press, Emacs M-x hanoi, Emacs M-x yow, do a barrel roll, Google Zerg Rush, Atari Breakout Google search, Google askew, Netscape about:mozilla, Firefox about:robots.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none.
+- Cost: 1 calls, 6,458 tokens in, 11,791 out; 52 s wall (memory 49s, sources 3s).
+
+### Added, by tier
+
+## software-easter-egg
+_Name a software Easter egg_
+
+Works on my machine:
+- [ ] Konami Code
+- [ ] Chrome Dino
+- [ ] Diablo II cow level
+- [ ] Emacs M-x doctor
+- [ ] Diablo II secret cow level
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Book of Mozilla
+- [ ] Android Honeycomb Tron bumblebee
+- [ ] Emacs M-x doctor
+- [ ] Emacs M-x zone
+- [ ] Emacs M-x spook
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 22 |
+| harvest | done | 14 |
+| filter | done | 13 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 33 |
+| aliases | done | 3 |
+| recall | failed | 213 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## software-easter-egg
+_Name a software Easter egg_
+
+Works on my machine:
+- [ ] Konami Code
+- [ ] Chrome Dino
+- [ ] Diablo II cow level
+- [ ] Emacs M-x doctor
+- [ ] Diablo II secret cow level
+- [ ] other: 
+
+Bit Flip:
+- [ ] The Book of Mozilla
+- [ ] Android Honeycomb Tron bumblebee
+- [ ] Emacs M-x doctor
+- [ ] Emacs M-x zone
+- [ ] Emacs M-x spook
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 22 |
+| harvest | done | 14 |
+| filter | done | 13 |
+| compare | done | 0 |
+| escalate | done | 11 |
+| merge | done | 33 |
+| aliases | done | 3 |
+| recall | failed | 148 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:52 UTC (Sonnet; precision check 6/9; flagged (stayed in the Inbox): Emacs M-x zone (zone is a documented, bundled screensaver-like Emacs command, not hidden on purpose; evidence is only a file name.); is google down (The list entry is a malformed fragment, and the 'is google down' search result is a plain informational response, not clearly a hidden egg; unsure it is a real egg.); Emacs dunnet (dunnet is a bundled text adventure game shipped openly with Emacs (in lisp/play), not a hidden egg; the source line is just a file name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Microsoft Access 97 developer credits, Vanquish Dancing Robots Easter Egg, apt-get moo, Do a barrel roll, gingerbread man, killer-robots.txt.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/software-easter-egg.md: 6.
+- Left for you in the Inbox: 83 (82 unsure, 1 titles to name, 0 clash with a tiered name).
+
 ## Pipeline report
 
-Generated 2026-12-06 19:41 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
+Generated 2026-12-07 15:22 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
-**INCOMPLETE RUN: stage recall failed: sonnet failed after 2 attempts: ValueError: expected a JSON list of 5 to 5 answer groups**
+**INCOMPLETE RUN: stage recall failed: sonnet failed after 2 attempts: ValueError: expected a JSON list of 3 to 7 answer groups**
 
 Needs a human look:
 - scripts/bank/plans/software-easter-egg.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -81,8 +218,8 @@ Needs a human look:
 | gate | result | detail |
 |---|---|---|
 | filter kept | PASS | pass A kept 8, pass B kept 12 of 770 harvested lines |
-| answer count | WARN | 9 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| answer count | WARN | 15 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | internet-meme: 2/15 (13%) already score there, e.g. diablo ii cow level, do a barrel roll |
 | picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
@@ -91,13 +228,13 @@ Needs a human look:
 |---|---|---|
 | Off-by-one | 3 | 3 |
 | Works on my machine | 1 | 0 |
-| Null pointer exception | 2 | 2 |
+| Null pointer exception | 5 | 5 |
 | Memory leak | 1 | 1 |
-| Race condition | 1 | 1 |
-| Heisenbug | 0 | 0 |
+| Race condition | 3 | 3 |
+| Heisenbug | 1 | 1 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 2.
+Inbox (never accepted in play): 83.
 
 ### Preliminary picks (confirm or swap)
 
@@ -146,8 +283,8 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 11 |
 | merge | done | 33 |
-| aliases | done | 3 |
-| recall | failed | 257 |
+| aliases | done | 7 |
+| recall | failed | 201 |
 | links | pending |  |
 | precision | pending |  |
 | search | pending |  |

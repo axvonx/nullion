@@ -86,3 +86,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/serialization-format.md: 0.
 - Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:12 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (42): XML-RPC, HL7, FHIR, EDI, 3MF, ANSI X12, FlexBuffers, Microsoft Bond, OpenStep, BUFR, CBOR Sequences, EXI, JSON Text Sequences, MARC, N-Quads, N-Triples, STEP Part 21, RDF/XML, SenML, TriG, jCard, xCard, KDL, XFDF, jCal, xCal, CBOR Sequence, iCalendar, Notation3, vCard, SOSI, Apache Arrow IPC File Format, Apache Arrow IPC Stream Format, PGN, GEDCOM, MiniSEED, SEED, DAG-CBOR, DAG-JSON, JCAMP-DX, WBXML, XMI.
+- Folded into an existing answer as an alias (1): SBE -> Simple Binary Encoding.
+- Rejected to design/inbox-rejected/serialization-format.md: 163.
+- Left for you in the Inbox: 182 (174 unsure, 8 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 10:49 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (19): MDF4, MIME, GeoJSON Text Sequence, SPARQL Results XML, Mason, MaxMind DB, LwM2M TLV encoding, MusicXML, Siren, pcap, URL-encoded form data, JSON Web Token, UN/EDIFACT, SPARQL Query Results XML Format, Apache Arrow IPC File, Apache Arrow IPC Stream, Apache Thrift Binary Protocol, Apache Thrift Compact Protocol, Binson.
+- Folded into an existing answer as an alias (2): ECMA-404 -> JSON, STD 67 -> XML.
+- Rejected to design/inbox-rejected/serialization-format.md: 1111.
+- Left for you in the Inbox: 285 (248 unsure, 37 titles to name, 0 clash with a tiered name).

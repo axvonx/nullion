@@ -1,0 +1,419 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## version-control-system · Name a version control system
+- ADO.NET Entity Framework · ×1
+- AIX · ×1
+- About · ×1
+- About IAMUCLA · ×1
+- Adobe PS · ×1
+- Amazon · ×1
+- Amazon Lumberyard · ×1
+- Android · ×1
+- Anjuta · ×1
+- Apache-2.0 · ×1
+- Apollo Computer · ×1
+- Apple · ×1
+- Applied Data Research · ×1
+- Atom · ×1
+- Atomic commit · ×1
+- Atomic commits · ×1
+- AutoCAD · ×1
+- Autodesk · ×1
+- Autodesk Inventor · ×1
+- Autodesk Maya · ×1
+- Autodesk Vault · ×1
+- Azure DevOps · ×1
+- Azure DevOps Server · ×1
+- Azure DevOps Services · ×1
+- BBEdit · ×1
+- BSD license · ×1
+- BSD-2-Clause · ×1
+- BSD-3-Clause · ×1
+- Baseline · ×1
+- BeOS · ×1
+- Bisection · ×1
+- Bitbucket · ×1
+- BookStack · ×1
+- Borland · ×1
+- Branch · ×1
+- Branch Trunk · ×1
+- Bugzilla · ×1
+- C# · ×1
+- C++ · ×1
+- CA Software Change Manager · ×1
+- CADES · ×1
+- CAPTCHA alternatives · ×1
+- CDDL · ×1
+- CMVC · ×1
+- CSS and Web Design · ×1
+- Cairo · ×1
+- Canonical · ×1
+- Canonical Ltd · ×1
+- Category · ×1
+- Changeset · ×1
+- Client–server · ×1
+- Cloud Computing · ×1
+- Codice Software · ×1
+- ColdFusion · ×1
+- Commit · ×1
+- Commit Gated · ×1
+- Commits are not atomic · ×1
+- Compaq · ×1
+- Comparison · ×1
+- Comparison charts · ×1
+- Comparison of open-source configuration management software · ×1
+- Comparison of source-code-hosting facilities · ×1
+- Comparison of version-control software · ×1
+- Compiz Fusion · ×1
+- Computer Associates · ×1
+- Concepts · ×1
+- Configuration management · ×1
+- CreativeThemes · ×1
+- Cross Browser Testing · ×1
+- D. Richard Hipp · ×1
+- DCOM · ×1
+- DSEE · ×1
+- Dat · ×1
+- Data version control · ×1
+- Delta compression · ×1
+- Delta compression Interleaved · ×1
+- Dependency hell · ×1
+- Deploying FileVault2 · ×1
+- DevOps Resources · ×1
+- Discontinued version control systems · ×1
+- Distributed · ×1
+- Distributed version control systems · ×1
+- Diversion · ×1
+- Django · ×1
+- DokuWiki · ×1
+- DragonFly BSD · ×1
+- Drupal · ×1
+- ELK Stack · ×1
+- ELinks · ×1
+- Eclipse · ×1
+- Eclipse Foundation · ×1
+- Emacs · ×1
+- End of line · ×1
+- Eric Python IDE · ×1
+- Ericsson · ×1
+- Excellent feature-set · ×1
+- Excellent tool support · ×1
+- Expensive · ×1
+- FTP · ×1
+- File comparison · ×1
+- FishEye · ×1
+- Fluxbox · ×1
+- Forgejo · ×1
+- Fork · ×1
+- Free version control software · ×1
+- FreeBSD · ×1
+- Future Expansion · ×1
+- GIT info · ×1
+- GNOME · ×1
+- GNU · ×1
+- GNU Core Utilities · ×1
+- GNU Emacs · ×1
+- GNU Multi-Precision Library · ×1
+- GNU Octave · ×1
+- GPL · ×1
+- GPL-2.0-only · ×1
+- GRUB2 · ×1
+- GTK · ×1
+- GUIs · ×1
+- Gated · ×1
+- Git and Version Control · ×1
+- Git/Server · ×1
+- GitHub · ×1
+- GitKraken · ×1
+- GitLab · ×1
+- Gitea · ×1
+- Gitfs · ×1
+- Gitolite · ×1
+- Gitoryx · ×1
+- Global Design Platform · ×1
+- Gmail · ×1
+- GnuPG · ×1
+- Google Chart API · ×1
+- Google Code Playground · ×1
+- Google Font API · ×1
+- Grep · ×1
+- HTTP · ×1
+- HTTPS · ×1
+- Haskell · ×1
+- Helix TeamHub · ×1
+- Hibernate · ×1
+- High performance · ×1
+- History of software configuration management · ×1
+- Huawei · ×1
+- IBM · ×1
+- IBM Rational Team Concert · ×1
+- IBM mainframe · ×1
+- IDEs · ×1
+- IMS · ×1
+- Integrity · ×1
+- Integrity [proprietary · ×1
+- Intel chipset · ×1
+- IntelliJ IDEA · ×1
+- Interleaved · ×1
+- Interleaved deltas · ×1
+- International Computers Limited · ×1
+- JDeveloper · ×1
+- Java · ×1
+- Java 6 Pages Java · ×1
+- Java Server Faces · ×1
+- JavaScript · ×1
+- Javascript · ×1
+- Junio Hamano · ×1
+- Jörg Schilling · ×1
+- KDE · ×1
+- KDevelop · ×1
+- Kallithea · ×1
+- Knowledge Base · ×1
+- Komodo IDE · ×1
+- LAN · ×1
+- LG · ×1
+- LGPL · ×1
+- LakeFS · ×1
+- Larry McVoy · ×1
+- Learn how and when to remove this message · ×1
+- Learning about CSS · ×1
+- LibreOffice · ×1
+- License · ×1
+- LinkedIn · ×1
+- Linus Torvalds · ×1
+- Linux · ×1
+- Linux kernel · ×1
+- List · ×1
+- List of applications/Utilities#Version control systems · ×1
+- List of version-control software · ×1
+- Local only · ×1
+- Lore · ×1
+- Lucene spans · ×1
+- MAPI · ×1
+- MD5 · ×1
+- MIT · ×1
+- MKS Integrity · ×1
+- MS-DOS · ×1
+- MSDN · ×1
+- MVFS · ×1
+- Mac OS X · ×1
+- Magit · ×1
+- Mapping Resources · ×1
+- Marc Rochkind · ×1
+- Markdown File .md · ×1
+- Matlab · ×1
+- MediaWiki · ×1
+- Mercurial Community · ×1
+- Merge · ×1
+- Micro Focus · ×1
+- Microsoft · ×1
+- Microsoft Access · ×1
+- Mobile Web Resources · ×1
+- Mono · ×1
+- MonoDevelop · ×1
+- Monorepo · ×1
+- Monotone [open · ×1
+- MySQL · ×1
+- MySQL Resources · ×1
+- NET Programming · ×1
+- NFS · ×1
+- Nazarian · ×1
+- NetBSD · ×1
+- NetBeans · ×1
+- Netflix · ×1
+- Network protocols · ×1
+- No atomic commits · ×1
+- Not portable · ×1
+- NuGet · ×1
+- OS/390 · ×1
+- OS/400 · ×1
+- OSXForum · ×1
+- Open-source / free · ×1
+- OpenBSD · ×1
+- OpenCV · ×1
+- OpenEmbedded · ×1
+- OpenJDK · ×1
+- OpenPGP · ×1
+- OpenText · ×1
+- Openbox · ×1
+- PDF File .pdf · ×1
+- PHP · ×1
+- PHP Commenting Style · ×1
+- PHP ODBC Setup Guide · ×1
+- PHP Resources · ×1
+- PHP and ODBC · ×1
+- PHP error reporting · ×1
+- POP3 · ×1
+- POSIX · ×1
+- Perforce Helix Core · ×1
+- Perforce P4 · ×1
+- Perl · ×1
+- Perl resources · ×1
+- Pidgin · ×1
+- Plain Text File .txt · ×1
+- Plone 4 Tips and Tricks · ×1
+- Plone CMS Resources · ×1
+- Polytron · ×1
+- Portable · ×1
+- Portable ZIP .zip · ×1
+- PostgreSQL · ×1
+- PostgreSQL Resources · ×1
+- Powerbuilder · ×1
+- Programming Securely · ×1
+- Programming and Web De · ×1
+- Programming language · ×1
+- Project hosting websites · ×1
+- Proprietary · ×1
+- Proprietary version control systems · ×1
+- PyCharm · ×1
+- Pyrex · ×1
+- Python · ×1
+- Python 2 · ×1
+- Python Resources · ×1
+- Python and SOAP · ×1
+- QVCS Enterprise · ×1
+- Qt · ×1
+- Qt Development Frameworks · ×1
+- Quma Version Control System · ×1
+- REBOL Resources · ×1
+- REST · ×1
+- Rational Software · ×1
+- Rational Team Concert · ×1
+- Razor · ×1
+- Regular Expressions · ×1
+- Relatively easy to use · ×1
+- Reply · ×1
+- Repository · ×1
+- Revision #7 · ×1
+- Revision Control · ×1
+- Revision Control Syste · ×1
+- Revision IDs · ×1
+- Revision tag · ×1
+- Revisions · ×1
+- Rollback · ×1
+- Ruby · ×1
+- Ruby on Rails · ×1
+- Ruby on Rails Resources · ×1
+- RunModule · ×1
+- SAML · ×1
+- SCM · ×1
+- SFTP · ×1
+- SHA-1 · ×1
+- SHA-256 · ×1
+- SHA-3 · ×1
+- SMB · ×1
+- SMTP · ×1
+- SOAP · ×1
+- SPML · ×1
+- SQL · ×1
+- SQL joins · ×1
+- SQLite · ×1
+- SSH · ×1
+- Samba · ×1
+- Sass versus LESS · ×1
+- Seapine Software · ×1
+- Serena Software · ×1
+- Server · ×1
+- Services · ×1
+- SharpForge · ×1
+- Shibboleth · ×1
+- Shibboleth For Plone · ×1
+- Signed · ×1
+- Skip to main content · ×1
+- Software · ×1
+- Software Change Manager · ×1
+- Solaris · ×1
+- Source Control Plug-in API · ×1
+- Sourceanywhere · ×1
+- Speed of unpack · ×1
+- Springloops · ×1
+- Symbolic links · ×1
+- Synergy · ×1
+- TSO · ×1
+- Tag · ×1
+- Tags · ×1
+- Tcl · ×1
+- Team Concert · ×1
+- Technical Cheat Sheets · ×1
+- TextMate · ×1
+- This list may not reflect recent changes · ×1
+- Timestamp · ×1
+- Tk · ×1
+- TortoiseBzr · ×1
+- TortoiseCVS · ×1
+- TortoiseDarcs · ×1
+- TortoiseGit · ×1
+- TortoiseSVN · ×1
+- Trac · ×1
+- Tru64 · ×1
+- Trunk · ×1
+- Twitter · ×1
+- UNIX · ×1
+- UX Resources · ×1
+- Unity · ×1
+- Unity Technologies · ×1
+- Unix · ×1
+- Unix-like · ×1
+- Unreal · ×1
+- Usability Testing · ×1
+- User Testing Tools · ×1
+- Vault · ×1
+- Version control · ×1
+- Version control GUI tools · ×1
+- Version control software · ×1
+- ViewVC · ×1
+- Visual Studio · ×1
+- VisualSVN · ×1
+- WSDL · ×1
+- WSRP · ×1
+- Web Services · ×1
+- WebDAV · ×1
+- WebStorm · ×1
+- What are Microformats? · ×1
+- What is Haskell? · ×1
+- What is SQLAlchemy · ×1
+- Why NoSQL Matters · ×1
+- Wikipedia:Version control · ×1
+- Wikis · ×1
+- WinCVS · ×1
+- Windows · ×1
+- Wine · ×1
+- Wing IDE · ×1
+- Wireshark · ×1
+- X.Org · ×1
+- XACML · ×1
+- XCB · ×1
+- XCode · ×1
+- XEmacs · ×1
+- XML · ×1
+- XML Resources · ×1
+- XML and Java · ×1
+- XML and Python · ×1
+- Xen · ×1
+- baz · ×1
+- cleanup · ×1
+- client · ×1
+- clients · ×1
+- commit · ×1
+- copy · ×1
+- diff · ×1
+- discuss · ×1
+- dubious · ×1
+- eduPerson · ×1
+- gcc · ×1
+- iOS Programming · ×1
+- jQuery · ×1
+- jQuery Tutorial · ×1
+- macOS · ×1
+- phpMyAdmin Security · ×1
+- programming · ×1
+- pubcookie · ×1
+- revert · ×1
+- robots.txt · ×1
+- rsh · ×1
+- rsync · ×1
+- servers · ×1
+- systems · ×1
+- url · ×1
+- wish · ×1
+- z/OS · ×1

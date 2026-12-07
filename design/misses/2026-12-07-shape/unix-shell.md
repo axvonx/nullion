@@ -1,0 +1,528 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## unix-shell · Name a Unix shell
+- #Alternative shells · ×1
+- #Configuration files · ×1
+- #POSIX compliant · ×1
+- $ENV · ×1
+- $PATH · ×1
+- %$FOOTER% · ×1
+- %$HEADER% · ×1
+- %$OFF% · ×1
+- %$ON% · ×1
+- /etc/.login · ×1
+- /etc/csh.cshrc · ×1
+- /etc/csh.login · ×1
+- /etc/ksh.kshrc · ×1
+- /etc/profile · ×1
+- /etc/sh.shrc · ×1
+- /etc/zlogin · ×1
+- /etc/zlogout · ×1
+- /etc/zprofile · ×1
+- /etc/zshenv · ×1
+- /etc/zshrc · ×1
+- 386BSD · ×1
+- 4DOS · ×1
+- 4OS2 · ×1
+- 72-page thesis · ×1
+- A/UX · ×1
+- AI Contribution Policy · ×1
+- AIX · ×1
+- ALGOL 68 · ×1
+- ANSI.SYS · ×1
+- APL · ×1
+- ASCII · ×1
+- Actions CI/CD and automation · ×1
+- Active / New POSIX Shells · ×1
+- Active Alternative Shell Languages · ×1
+- Ad Hoc Protocols in Unix · ×1
+- Add a custom footer · ×1
+- Add a custom sidebar · ×1
+- All gists · ×1
+- Alternative Regex Syntax · ×1
+- Alternative Shells · ×1
+- Another Mash Shell · ×1
+- Architecture of Various Interpreters · ×1
+- Assoc ­ iative arrays · ×1
+- Auto ­ correction · ×1
+- Autocompletion Use Cases · ×1
+- Automatic suggestions · ×1
+- BASIC · ×1
+- BASIC-PLUS · ×1
+- BSD · ×1
+- Back to GitHub · ×1
+- Bash#Configuration files · ×1
+- Blog by Ilya Sher · ×1
+- BootstrappingCaseStudies · ×1
+- Bourne shell 1977 version · ×1
+- Bourne shell current version · ×1
+- Bourne shell recent version · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C Shell on Wikipedia · ×1
+- CANDE MCS · ×1
+- CCP · ×1
+- CDDL · ×1
+- CHCP · ×1
+- CLAP Grammar Proposal · ×1
+- CLI · ×1
+- CMD · ×1
+- CMD.EXE · ×1
+- COMMAND · ×1
+- COMMAND.COM · ×1
+- CP/M · ×1
+- Can Oil Use Nix? · ×1
+- Change the default shell · ×1
+- Clone via HTTPS Clone using the web URL · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Colored directory listings · ×1
+- Command argument completion · ×1
+- Command name completion · ×1
+- Command substitution · ×1
+- Command vs Expression Mode · ×1
+- Command-line completion · ×1
+- Common Public License · ×1
+- Community · ×1
+- Compact AST Representation · ×1
+- Comparing Bash with the Windows Vista shell · ×1
+- Comparison of command shells · ×1
+- Compiler Engineer Job · ×1
+- Compiler Engineer Notes · ×1
+- Completion Chat November 2019 · ×1
+- Composable Distributed OS · ×1
+- Console redirection · ×1
+- Context sensitive help · ×1
+- Context-sensitive help · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Coprocess Language Support · ×1
+- Coprocess Protocol Proposal · ×1
+- Coprocess Protocol V2 · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DDT · ×1
+- DEBUG · ×1
+- DOS · ×1
+- DR-DOS · ×1
+- DSH / Dancer's Shell · ×1
+- DYNIX · ×1
+- Debugging Completion Scripts · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Developing Oil With Nix · ×1
+- Difference between Login Shell and Non-Login Shell? · ×1
+- Difficulties With Unix Signals · ×1
+- Directory history · ×1
+- Distributed Shell · ×1
+- Distributed Shells · ×1
+- Diversity in Command Line Syntax · ×1
+- Do not share my personal information · ×1
+- Documentation Strategy · ×1
+- Dormant/Historical · ×1
+- Download ZIP · ×1
+- EFI-SHELL · ×1
+- ESC/P · ×1
+- EULA · ×1
+- Embed Embed this gist in your website · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Evolution of shells in Linux · ×1
+- Evolution of shells in Linux on the IBM DeveloperWorks · ×1
+- Exception handling · ×1
+- Execute permission · ×1
+- Exhaustive Test Suite · ×1
+- Explicit Framing Protocol Proposal · ×1
+- Explore Trending repos · ×1
+- ExternalResources · ×1
+- F# · ×1
+- Feature Detection Is Better than Version Detection · ×1
+- Financial services · ×1
+- Firebug/Chromebug · ×1
+- Fish Oil Brainstorming · ×1
+- Flag Parsers in Various Languages · ×1
+- Fourth Grant Goals and Guidelines · ×1
+- GLOB · ×1
+- GNU · ×1
+- GNV · ×1
+- GPL · ×1
+- GSH · ×1
+- GUI · ×1
+- GW-BASIC · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- Gradually Upgrading Shell to Oil · ×1
+- Gradually Upgrading Shell to YSH · ×1
+- HP-UX · ×1
+- Hacker News Thread · ×1
+- Hamilton C shell · ×1
+- Headless Shell Protocol · ×1
+- How Interactive Shells Work · ×1
+- How Terminals Work · ×1
+- IBM · ×1
+- IDE · ×1
+- IRIX · ×1
+- ISO 8601 · ×1
+- Implementations of Shell Autocompletion · ×1
+- Implementer Lore About Garbage Collection · ×1
+- Implementing Debuggers · ×1
+- Implementing the Oil Expression Language · ×1
+- Implicit directory change · ×1
+- Inferno mash shell · ×1
+- Interactive Shell · ×1
+- Interactive Shells · ×1
+- Internal DSLs for Shell · ×1
+- JSTOR · ×1
+- Janet Shell · ×1
+- KSTACK · ×1
+- Keystroke stacking · ×1
+- LDAP · ×1
+- LGPL · ×1
+- Lambda functions · ×1
+- Language Composition Bestiary · ×1
+- Language Data Models · ×1
+- Language Design Principles · ×1
+- Language Design and Theory of Computation · ×1
+- Language Subsets · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Learn more about clone URLs · ×1
+- List of applications/Utilities#Terminal emulators · ×1
+- Little Languages · ×1
+- Lossless Syntax Tree Pattern · ×1
+- M by N Code Explosions · ×1
+- MATLAB · ×1
+- MCP · ×1
+- ME · ×1
+- MIT · ×1
+- MOS · ×1
+- MP/M · ×1
+- MS · ×1
+- Magritte · ×1
+- Making Pull Requests · ×1
+- Manage cookies · ×1
+- Mandatory argument prompt · ×1
+- Metaprogramming Use Cases · ×1
+- NDOS · ×1
+- NET · ×1
+- NGS · ×1
+- NIS · ×1
+- NTVDM · ×1
+- Named parameter § Optional parameters · ×1
+- OS/2 · ×1
+- OS/2 CMD.EXE · ×1
+- OSF/1 · ×1
+- OSH Compatibility Tips · ×1
+- OSH Optimization Log · ×1
+- OSH Word Evaluation Algorithm · ×1
+- October 2025 Posting · ×1
+- October 2025 Reply · ×1
+- Oil Blog Planning · ×1
+- Oil Dev Cheat Sheet · ×1
+- Oil Language Docs · ×1
+- Oil Language FAQ · ×1
+- Oil Native Quick Start · ×1
+- Oil Parser Generator Project · ×1
+- Oil Windows Port · ×1
+- Oil and the R Language · ×1
+- Oils Deployments · ×1
+- Oils Dev Cheat Sheet · ×1
+- Oils Packaging Guidelines · ×1
+- Oils Packaging Tips · ×1
+- Oils for Windows · ×1
+- P.I.P.S · ×1
+- PASE · ×1
+- PHP · ×1
+- POSIX · ×1
+- POSIX shell [ 6 ] · ×1
+- PWB · ×1
+- PWS/VSE-AF · ×1
+- Parsing Models Cheatsheet · ×1
+- Parsing Shell Quotes Requires Parsing the Whole Language · ×1
+- Parsing is Difficult · ×1
+- ParsingCaseStudies · ×1
+- Partial Evaluation · ×1
+- Patterns and Anti Patterns · ×1
+- Perlis Thompson Principle · ×1
+- Plan 9 · ×1
+- Platform-independent · ×1
+- Please reload this page · ×1
+- Polyglot Language Understanding · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Process Tracing Projects · ×1
+- Process Tracing Tips and Tools · ×1
+- Process substitution · ×1
+- Progress indicator · ×1
+- Projects Already Doing Something Like Shellac · ×1
+- Proprietary Shells · ×1
+- Pseudo ­ random number generation · ×1
+- Pull requests 48 · ×1
+- Python App Bundle · ×1
+- QNX · ×1
+- QSN · ×1
+- QTT · ×1
+- REAL/32 · ×1
+- REBOL · ×1
+- REXX · ×1
+- ROOT · ×1
+- RUNCOM · ×1
+- Recent Dev Friction · ×1
+- Recommended Reading · ×1
+- Recursive globbing · ×1
+- Related Languages · ×1
+- Research Questions · ×1
+- Resources Learn & Connect Documentation · ×1
+- Restricted shell subset · ×1
+- Revisions 1 · ×1
+- Rewriting YSH Only in Rust · ×1
+- Running Oils as build shell · ×1
+- Running Package Builds with OSH · ×1
+- Running ble.sh With Oil · ×1
+- Running ble.sh with OSH · ×1
+- SE · ×1
+- SHCOMP Protocol Proposal · ×1
+- SQL · ×1
+- SSH · ×1
+- SUSE · ×1
+- Safe data subset · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Share Copy sharable link for this gist · ×1
+- Shell Almost Has a JSON Analogue · ×1
+- Shell Autocompletion · ×1
+- Shell Programs That Run Under OSH · ×1
+- Shell Security Problems · ×1
+- Shell and Utilities · ×1
+- Shell/Python Hybrids · ×1
+- Shellac Protocol Proposal · ×1
+- Shellac Protocol Proposal V2 · ×1
+- Shellac Test Cases · ×1
+- Show 151 more pages… · ×1
+- Sign in to comment · ×1
+- Sign up for free · ×1
+- Signal Handling in Oil · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Startup Time Measurements · ×1
+- Structured Data Over Pipes · ×1
+- Structured Data in Oil · ×1
+- Support Customer support · ×1
+- Survey of Config Languages · ×1
+- Survey of FOSS Project Origins · ×1
+- Survey of Hosting Platforms aka Distributed OS · ×1
+- Survey of Integrated Language and OS Projects · ×1
+- Surveys and Comparisons · ×1
+- Syntax highlighting · ×1
+- TCC · ×1
+- TCP · ×1
+- TSV2 · ×1
+- TUI · ×1
+- TYPE · ×1
+- Take Command Console · ×1
+- Task Under NLNet Grant · ×1
+- Tasks Under NLNet Grant · ×1
+- Technical Writing · ×1
+- Testing the Interactive Shell · ×1
+- Text highlighting · ×1
+- The Biggest Shell Programs in the World · ×1
+- The Oils Repo Is Different From the Tarball Releases · ×1
+- The Single UNIX Specification · ×1
+- Tips on Reducing Bugs to Small Test Cases · ×1
+- Tips on Using pgen2 · ×1
+- Translating Oils to Rust · ×1
+- Translators / Transpilers · ×1
+- Travis CI for Oil · ×1
+- UDP · ×1
+- UNIX · ×1
+- UNIX Power Tools · ×1
+- UTF-8 · ×1
+- Unifying Make and Shell · ×1
+- Updating Causes of Aports Failures · ×1
+- Using OSH as a Default Shell · ×1
+- Using Zephyr ASDL · ×1
+- VMS DCL · ×1
+- VMS DCL [ 23 ] · ×1
+- Ways To Get Feedback Prioritized · ×1
+- What Is Expected to Run Under OSH · ×1
+- Where Contributors Have Problems · ×1
+- Where To Send Feedback · ×1
+- Why Create a New Unix Shell? · ×1
+- Why Lexing and Parsing Should Be Separate · ×1
+- Why a "login" shell over a "non-login" shell? · ×1
+- Wikipedia:Unix shell#Configuration files · ×1
+- Wildcard completion · ×1
+- Windows CMD.EXE [ nb 5 ] · ×1
+- YSH Editor Support · ×1
+- YSH FAQ · ×1
+- ZCPR · ×1
+- Zsh#Startup/Shutdown files · ×1
+- abs-lang.org · ×1
+- adding citations to reliable sources · ×1
+- alternative_shells.md · ×1
+- backward compatible · ×1
+- better source needed · ×1
+- builtin make functionality · ×1
+- case sensitivity · ×1
+- citation needed · ×1
+- clone · ×1
+- cmd.exe · ×1
+- command language · ×1
+- command substitution · ×1
+- command-line · ×1
+- command-line interface · ×1
+- command-line interpreter · ×1
+- commandlinefu.com · ×1
+- commands · ×1
+- comment by taviso · ×1
+- compatibility layers · ×1
+- condition-testing · ×1
+- configuration file · ×1
+- control flow structures · ×1
+- control structures · ×1
+- core utilities · ×1
+- cygwin · ×1
+- directory stacks · ×1
+- each Keyword in Oil · ×1
+- environment variable · ×1
+- environment variables · ×1
+- eval function · ×1
+- extended globbing · ×1
+- extended wildcards · ×1
+- file matching · ×1
+- file system · ×1
+- filename wildcarding · ×1
+- functional programming · ×1
+- gdb · ×1
+- globbing · ×1
+- graphical shell · ×1
+- hard link · ×1
+- here document · ×1
+- here documents · ×1
+- high-level · ×1
+- http://gondor.apana.org.au/~herbert/dash/ · ×1
+- http://mash-shell.org/ · ×1
+- http://shill.seas.harvard.edu/ · ×1
+- http://shok.io/ · ×1
+- http://skarnet.org/software/execline/ · ×1
+- http://web.mit.edu/~svalente/src/mash/mash.html · ×1
+- http://www.cs.jhu.edu/~seaborn/plash/html/ · ×1
+- http://www.kornshell.com · ×1
+- http://www.vitanuova.com/inferno/man/1/mash-make.html · ×1
+- http://www.vitanuova.com/inferno/man/1/mash.html · ×1
+- http://xiki.org/ · ×1
+- http://xon.sh/index.html · ×1
+- https://archive.fosdem.org/2019/schedule/event/ada_shell/ · ×1
+- https://doc.cat-v.org/plan_9/4th_edition/papers/rc · ×1
+- https://fishshell.com/ · ×1
+- https://github.com/BYVoid/Batsh · ×1
+- https://github.com/JNeitzel/v6shell · ×1
+- https://github.com/PowerShell/PowerShell · ×1
+- https://github.com/abs-lang/abs · ×1
+- https://github.com/alexst07/shell-plus-plus · ×1
+- https://github.com/dundalek/closh · ×1
+- https://github.com/elves/elvish · ×1
+- https://github.com/ergonomica/ergonomica · ×1
+- https://github.com/km-clay/shed · ×1
+- https://github.com/lmorg/murex · ×1
+- https://github.com/mdr/mash · ×1
+- https://github.com/michaelmacinnis/oh · ×1
+- https://github.com/modernish/modernish · ×1
+- https://github.com/neugram/ng/blob/master/docs/shell.md · ×1
+- https://github.com/nfomon/shok · ×1
+- https://github.com/nushell/nushell · ×1
+- https://github.com/nuta/nsh · ×1
+- https://github.com/oilshell/oil/wiki/Alternative-Shells · ×1
+- https://github.com/redox-os/ion · ×1
+- https://github.com/tdenniston/bish · ×1
+- https://gitlab.redox-os.org/redox-os/ion/ · ×1
+- https://ilya-sher.org/category/ngs/ · ×1
+- https://magicant.github.io/yash/ · ×1
+- https://murex.rocks/ · ×1
+- https://news.ycombinator.com/item?id=6978496 · ×1
+- https://ngs-lang.org/ · ×1
+- https://oils.pub/ · ×1
+- https://scsh.net/ · ×1
+- https://takoshell.org/ · ×1
+- https://wryun.github.io/es-shell/ · ×1
+- https://www.gnu.org/software/bash/ · ×1
+- https://www.marceltheshell.org/ · ×1
+- https://www.netfort.gr.jp/~dancer/software/dsh.html.en · ×1
+- https://www.nushell.sh · ×1
+- https://www.spinellis.gr/sw/dgsh/ · ×1
+- https://www.tcsh.org · ×1
+- https://www.zsh.org/ · ×1
+- important or relevant · ×1
+- improve it · ×1
+- improve this article · ×1
+- improve this section · ×1
+- inline citations · ×1
+- int." means a file is read if the shell is interactive · ×1
+- interactively · ×1
+- interpret · ×1
+- introductory document · ×1
+- iteration · ×1
+- job control · ×1
+- liljencrantz/crush · ×1
+- load drive · ×1
+- login" means a file is read if the shell is a login shell · ×1
+- logs in · ×1
+- man pages · ×1
+- more citations · ×1
+- newspapers · ×1
+- object-oriented · ×1
+- operating system · ×1
+- operating systems · ×1
+- original research · ×1
+- passwords · ×1
+- path hashing · ×1
+- program loader · ×1
+- programs · ×1
+- pushd and popd · ×1
+- read–eval–print loop · ×1
+- redirection · ×1
+- regular expressions · ×1
+- related repository · ×1
+- shell · ×1
+- shell script · ×1
+- sqsh · ×1
+- stream piping · ×1
+- symbolic link · ×1
+- synthesis · ×1
+- talk page · ×1
+- terminal emulator · ×1
+- the article about this · ×1
+- tilde notation · ×1
+- unix reimplementation · ×1
+- user · ×1
+- user database · ×1
+- user interface · ×1
+- variable · ×1
+- variables · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- windowing system · ×1
+- working directory context · ×1
+- yes" means a file is always read by a shell upon startup · ×1
+- ~/.bash_login · ×1
+- ~/.bash_logout · ×1
+- ~/.bash_profile · ×1
+- ~/.bashrc · ×1
+- ~/.cshrc · ×1
+- ~/.login · ×1
+- ~/.logout · ×1
+- ~/.profile · ×1
+- ~/.tcshrc · ×1
+- ~/.zlogin · ×1
+- ~/.zlogout · ×1
+- ~/.zprofile · ×1
+- ~/.zshenv · ×1
+- ~/.zshrc · ×1
+

@@ -1,0 +1,113 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## routing-protocol · Name a routing protocol
+- ABAM · ×1
+- ADMR · ×1
+- AMRIS · ×1
+- ARA · ×1
+- Acknowledgement · ×1
+- Ad Hoc Configuration Protocol · ×1
+- Ad hoc routing protocols · ×1
+- Advantage depends on depth of nesting and addressing scheme · ×1
+- Advantage depends on number of other nodes activated · ×1
+- Autonomous Systems · ×1
+- BGP runs over the Transmission Control Protocol · ×1
+- BLR · ×1
+- BRP · ×1
+- BSR · ×1
+- Backhaul Adaptation Protocol · ×1
+- Bird Internet routing daemon · ×1
+- CAMP · ×1
+- CBM · ×1
+- CEDAR · ×1
+- CHAMP · ×1
+- CSPF · ×1
+- CTP · ×1
+- Chapter "Routing Basics · ×1
+- Cisco · ×1
+- Constrained Shortest Path First · ×1
+- DART · ×1
+- DBF · ×1
+- DCMP · ×1
+- DDM · ×1
+- DDR · ×1
+- DSMLT · ×1
+- DSR-MB · ×1
+- Defunct · ×1
+- Destination Sequence Distance Vector · ×1
+- Diffusing update algorithm · ×1
+- Distance-vector routing protocol · ×1
+- Excessive flooding can lead to network clogging · ×1
+- Exterior gateway protocols · ×1
+- FGMP · ×1
+- FORP · ×1
+- FQMM · ×1
+- Freedomlayer Research Project · ×1
+- GB · ×1
+- GLS · ×1
+- GPSAL · ×1
+- GSR · ×1
+- General · ×1
+- Geographic routing · ×1
+- HARP · ×1
+- HSR · ×1
+- Hierarchical state routing · ×1
+- High latency time in route finding · ×1
+- Holddown · ×1
+- IARP · ×1
+- IERP · ×1
+- IMEP · ×1
+- IPv4 · ×1
+- IPv6 · ×1
+- ISAIAH · ×1
+- Interior gateway protocol · ×1
+- Interior gateway protocols · ×1
+- Internet Protocol · ×1
+- Internetwork Packet Exchange · ×1
+- LAM · ×1
+- LANMAR · ×1
+- LBM · ×1
+- LBR · ×1
+- LCA · ×1
+- LMR · ×1
+- LUNAR · ×1
+- Link-life base routing protocols [ 6 ] · ×1
+- Link-state routing protocol · ×1
+- Lollipop sequence numbering · ×1
+- Longest prefix match · ×1
+- MCEDAR · ×1
+- MMARP · ×1
+- MMRP · ×1
+- MOR · ×1
+- MRGR · ×1
+- MZR · ×1
+- Next Hop Resolution Protocol · ×1
+- PAMAS · ×1
+- PARO · ×1
+- PLBR · ×1
+- Path-vector routing protocol · ×1
+- Power-Aware DSR-based [ 5 ] · ×1
+- Quagga · ×1
+- R-SMLT · ×1
+- RDMAR · ×1
+- RFCs · ×1
+- Reaction to traffic demand depends on meshing parameters · ×1
+- Resource Public Key Infrastructure · ×1
+- Respective amount of data for maintenance · ×1
+- Routing · ×1
+- Routing for Mobile Wireless Sensor Networks · ×1
+- Routing protocol · ×1
+- Routing protocols · ×1
+- SCION · ×1
+- SMLT · ×1
+- SRMP · ×1
+- STAR · ×1
+- Slow reaction on restructuring and failures · ×1
+- Split horizon route advertisement · ×1
+- This list may not reflect recent changes · ×1
+- Tinc · ×1
+- Transmission Control Protocol · ×1
+- User Datagram Protocol · ×1
+- Virtual Router Redundancy Protocol · ×1
+- Virtual Switch Redundancy Protocol · ×1
+- XORP · ×1

@@ -1,0 +1,131 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## hypervisor · Name a hypervisor
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- ALGOL 68C · ×1
+- ARINC 653 · ×1
+- Apache CloudStack · ×1
+- Container Linux · ×1
+- Cooperative Linux · ×1
+- DRBD · ×1
+- DSP/BIOS · ×1
+- Fast Virtual Disk · ×1
+- GFS2 · ×1
+- GNOME Boxes · ×1
+- Ganeti Web Manager · ×1
+- HP 3000 · ×1
+- IBM AS/400 · ×1
+- IBM CP-40 · ×1
+- IBM M44/44X · ×1
+- IBM i · ×1
+- INTEGRITY · ×1
+- Install Arch Linux on WSL · ×1
+- LPAR2RRD · ×1
+- LXC · ×1
+- Linux containerization · ×1
+- Linux namespaces · ×1
+- MUSIC/SP · ×1
+- Paravirtualization · ×1
+- Physical-to-Virtual · ×1
+- Plan 9 · ×1
+- Progress Chef · ×1
+- Proxmox/Install Arch Linux as a guest · ×1
+- QEMU/Advanced networking · ×1
+- QEMU/Troubleshooting · ×1
+- QVD · ×1
+- Red Hat · ×1
+- Red Hat Cluster Suite · ×1
+- Red Hat Gluster Storage · ×1
+- Red Hat Virtualization · ×1
+- S/360-40 · ×1
+- SCOPE Alliance · ×1
+- SDS 940 · ×1
+- SPARC T3 · ×1
+- SPARC T4 · ×1
+- SVISTA 2004 · ×1
+- Sun xVM · ×1
+- Unix v6 · ×1
+- Unix v7 · ×1
+- User-mode Linux · ×1
+- VMware/Install Arch Linux as a guest · ×1
+- VirtualBox/Install Arch Linux as a guest · ×1
+- adding citations to reliable sources · ×1
+- backward compatibility · ×1
+- bare-metal · ×1
+- batch processing · ×1
+- by whom? · ×1
+- citation needed · ×1
+- compat layer · ×1
+- computer · ×1
+- computer system · ×1
+- containers · ×1
+- dynamic address translation · ×1
+- dynamic recompilation · ×1
+- embedded systems · ×1
+- emulate · ×1
+- emulator · ×1
+- emulators · ×1
+- firmware · ×1
+- full virtualization · ×1
+- hardware · ×1
+- hyperjacking · ×1
+- hypervisors · ×1
+- illumos distributions · ×1
+- improve it · ×1
+- improve this section · ×1
+- inline citations · ×1
+- kernel modules · ×1
+- kernel-space · ×1
+- logical partitioning · ×1
+- logical partitions · ×1
+- mainframe · ×1
+- memory management unit · ×1
+- memory protection · ×1
+- microcontrollers · ×1
+- microkernel · ×1
+- more citations · ×1
+- multiprocessor · ×1
+- namespaces · ×1
+- newspapers · ×1
+- open source · ×1
+- open-source · ×1
+- operating system · ×1
+- operating system-level virtualization · ×1
+- operating systems · ×1
+- original research · ×1
+- page-translation-table · ×1
+- paravirtualization · ×1
+- paravirtualized · ×1
+- partition · ×1
+- platform virtualization · ×1
+- privileged mode · ×1
+- real-time · ×1
+- real-time operating system · ×1
+- render farms · ×1
+- rootkits · ×1
+- self-booting disks · ×1
+- server farms · ×1
+- set category · ×1
+- software · ×1
+- software packages · ×1
+- subcategories · ×1
+- synthesis · ×1
+- system call · ×1
+- talk page · ×1
+- time-sharing · ×1
+- topic categories · ×1
+- user mode · ×1
+- user space · ×1
+- user-space · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- virtual · ×1
+- virtual appliances · ×1
+- virtual machine · ×1
+- virtual machines · ×1
+- virtual memory · ×1
+- virtual operating platform · ×1
+- virtualization · ×1
+- x86 virtualization · ×1
+- z LPARs · ×1
+

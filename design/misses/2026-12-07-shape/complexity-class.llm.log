@@ -1,0 +1,42 @@
+--- gemini call, 18s, exit 0, prompt 1698 chars, stdout 4705 chars
+nomial-time reductions."},
+  {"guess": "Greg Kuperberg", "member": false, "name": "Greg Kuperberg", "tier": "race", "why": "A mathematician and computer scientist, not a complexity class."},
+  {"guess": "Introductory Essay", "member": false, "name": "Introductory Essay", "tier": "race", "why": "A wiki article section, not a complexity class."},
+  {"guess": "Learn how and when to remove this message", "member": false, "name": "Learn how and when to remove this message", "tier": "race", "why": "Wikipedia maintenance template text, not a complexity class."},
+  {"guess": "List of complexity classes", "member": false, "name": "List of complexity classes", "tier": "race", "why": "A Wikipedia list article, not a complexity class."},
+  {"guess": "List of computability and complexity topics", "member": false, "name": "List of computability and complexity topics", "tier": "race", "why": "A Wikipedia list article, not a complexity class."},
+  {"guess": "MA=NEXP if and only if NEXP in P/poly", "member": false, "name": "MA=NEXP if and only if NEXP in P/poly", "tier": "race", "why": "A complexity-theoretic theorem/equivalence, not a complexity class."},
+  {"guess": "Mediawiki Help page", "member": false, "name": "Mediawiki Help page", "tier": "race", "why": "A wiki help page, not a complexity class."},
+  {"guess": "Merlin–Arthur protocol", "member": false, "name": "Merlin–Arthur protocol", "tier": "race", "why": "An interactive proof protocol; the corresponding complexity class is MA."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1559 chars, stdout 4848 chars
+a complexity class."},
+  {"guess": "Strongly-polynomial time", "member": false, "name": "Strongly-polynomial time", "tier": "off-by-one", "why": "Strongly-polynomial time is an algorithmic running-time property rather than a named complexity class."},
+  {"guess": "This list may not reflect recent changes", "member": false, "name": "This list may not reflect recent changes", "tier": "off-by-one", "why": "This is a Wikipedia notice string, not a complexity class."},
+  {"guess": "active", "member": false, "name": "active", "tier": "off-by-one", "why": "This is a generic word, not a complexity class."},
+  {"guess": "adding citations to reliable sources", "member": false, "name": "adding citations to reliable sources", "tier": "off-by-one", "why": "This is a Wikipedia maintenance banner string, not a complexity class."},
+  {"guess": "alternating Turing machines", "member": false, "name": "alternating Turing machines", "tier": "off-by-one", "why": "Alternating Turing machines are a computational model, not a complexity class."},
+  {"guess": "books", "member": false, "name": "books", "tier": "off-by-one", "why": "This is a generic noun, not a complexity class."},
+  {"guess": "category", "member": false, "name": "category", "tier": "off-by-one", "why": "This is a generic noun, not a complexity class."},
+  {"guess": "co-NP-complete", "member": true, "name": "co-NP-complete", "tier": "npe", "why": "co-NP-complete is the standard complexity class of problems complete for co-NP."}
+]
+```
+
+
+--- gemini call, 17s, exit 0, prompt 1476 chars, stdout 4039 chars
+ier": "heisenbug", "why": "Not a complexity class."},
+  {"guess": "oracle", "member": false, "name": "oracle", "tier": "heisenbug", "why": "A theoretical machine component, not a complexity class."},
+  {"guess": "para-", "member": false, "name": "para-", "tier": "heisenbug", "why": "A prefix used to form parameterized complexity classes, not a class itself."},
+  {"guess": "probabilistic Turing machines", "member": false, "name": "probabilistic Turing machines", "tier": "heisenbug", "why": "A model of computation, not a complexity class."},
+  {"guess": "removed", "member": false, "name": "removed", "tier": "heisenbug", "why": "Not a complexity class."},
+  {"guess": "scholar", "member": false, "name": "scholar", "tier": "heisenbug", "why": "Not a complexity class."},
+  {"guess": "signing up", "member": false, "name": "signing up", "tier": "heisenbug", "why": "Not a complexity class."},
+  {"guess": "static", "member": false, "name": "static", "tier": "heisenbug", "why": "Not a complexity class."},
+  {"guess": "this page", "member": false, "name": "this page", "tier": "heisenbug", "why": "Not a complexity class."},
+  {"guess": "traveling salesman problem", "member": false, "name": "traveling salesman problem", "tier": "heisenbug", "why": "A specific computational problem, not a complexity class."},
+  {"guess": "♯P-complete", "member": true, "name": "#P-complete", "tier": "race", "why": "The class of counting problems complete for #P, written here with a musical sharp symbol."}
+]
+
+

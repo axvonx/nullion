@@ -1,0 +1,423 @@
+# Missed-guess triage: matrix-factorization.md (2026-12-07)
+
+## matrix-factorization · Name a matrix factorization
+
+- A (×1): not an answer: A single letter is not a named matrix factorization.
+- ACM832 (×1): not an answer: This looks like an ACM TOMS algorithm number, not a matrix factorization.
+- ACM887 (×1): not an answer: This looks like an ACM TOMS algorithm number, not a matrix factorization.
+- ACM933 (×1): not an answer: This looks like an ACM TOMS algorithm number, not a matrix factorization.
+- AH12 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- AH16_1 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- AH16_2 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- AH16_3 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- AH16_4 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- AH16_5 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- AH16_6 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- AHR13 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- ARM (×1): not an answer: ARM is a CPU architecture, not a matrix factorization.
+- Affine and projective (×1): not an answer: This refers to geometry concepts, not a matrix factorization.
+- Affine coordinate system (×1): not an answer: This is a geometry concept, not a matrix factorization.
+- Affine geometry (×1): not an answer: This is a geometry field, not a matrix factorization.
+- Affine group (×1): not an answer: This is an algebraic structure, not a matrix factorization.
+- Affine space (×1): not an answer: This is a geometry concept, not a matrix factorization.
+- Affine transformation (×1): not an answer: This is a geometric mapping, not a matrix factorization.
+- Ahead of Time Compilation (×1): not an answer: This is a compilation technique, not a matrix factorization.
+- Antihermitian matrix (×1): not an answer: This is a matrix type, not a factorization.
+- Applicable to (×1): not an answer: This is a phrase, not a named matrix factorization.
+- Arrays with custom indices (×1): not an answer: This describes a data structure feature, not a matrix factorization.
+- Asynchronous Programming (×1): not an answer: This is a programming paradigm, not a matrix factorization.
+- B96 (×1): not an answer: I cannot identify this as a named matrix factorization.
+- BH83 (×1): not an answer: No known matrix factorization goes by this name.
+- BLAS (×1): not an answer: BLAS is a specification of basic linear algebra routines, not a factorization.
+- BLAS character arguments (×1): not an answer: This refers to an interface detail of BLAS, not a factorization.
+- Basic Linear Algebra Subprograms (×1): not an answer: This is the BLAS library specification, not a matrix factorization.
+- Basis transformation matrix (×1): not an answer: A change-of-basis matrix is a concept, not a named decomposition.
+- Binary distributions (×1): not an answer: This is a probability topic unrelated to matrix factorization.
+- Biosciences (×1): not an answer: This is a field of science, not a matrix factorization.
+- Block matrix (×1): not an answer: A block matrix is a partitioned matrix, not a named factorization.
+- Building Julia Building Julia (×1): not an answer: This is a documentation heading, not a matrix factorization.
+- C (×1): not an answer: C is a programming language, not a matrix factorization.
+- C Standard Library (×1): not an answer: This is a programming library, not a matrix factorization.
+- Calling C and Fortran Code (×1): not an answer: This is a programming topic, not a matrix factorization.
+- Calling Conventions (×1): not an answer: This is a programming concept, not a matrix factorization.
+- Cartesian coordinate system (×1): not an answer: This is a geometry concept, not a matrix factorization.
+- Category of vector spaces (×1): not an answer: This is a category-theory concept, not a matrix factorization.
+- Cauchy–Binet formula (×1): not an answer: It is a determinant identity, not a matrix factorization.
+- Cayley–Hamilton theorem (×1): not an answer: It is a theorem about matrices, not a factorization.
+- Change of basis (×1): not an answer: This is a concept, not a named matrix factorization.
+- Characteristic polynomial (×1): not an answer: It is a polynomial associated with a matrix, not a factorization.
+- Circulant matrix (×1): not an answer: A circulant matrix is a structured matrix type, not a factorization.
+- Clifford algebra (×1): not an answer: This is an algebraic structure, not a matrix factorization.
+- Code Formatting Guidelines (×1): not an answer: This is a documentation topic, not a matrix factorization.
+- Collections and Data Structures (×1): not an answer: This is a programming topic, not a matrix factorization.
+- Command-line Interface (×1): not an answer: This is a software interface, not a matrix factorization.
+- CompanionMatrix (×1): not an answer: A companion matrix is a structured matrix, not a factorization.
+- Comparison of linear algebra libraries (×1): not an answer: A comparison of software libraries, not a factorization.
+- Complex and Rational Numbers (×1): not an answer: Number systems, not a matrix factorization.
+- Component-free treatment of tensors (×1): not an answer: A coordinate-free approach to tensors, not a factorization.
+- Contributing to patch releases (×1): not an answer: A software release process, not a mathematical concept.
+- Contributor's Guide Code changes (×1): not an answer: A documentation heading, not a factorization.
+- Conversion and Promotion (×1): not an answer: A type-conversion concept, not a matrix factorization.
+- CoreNilpotentDecomposition (×1): not an answer: A real decomposition, but it writes a matrix as a sum, not a product of structured matrices.
+- Cramer's rule (×1): not an answer: A method for solving linear systems, not a factorization.
+- Custom LLVM Passes (×1): not an answer: A compiler-infrastructure topic, not a matrix factorization.
+- Cyclic subspace (×1): not an answer: A Krylov-subspace concept, not a factorization.
+- Demonstrations (×1): not an answer: Not a mathematical term.
+- Dense Symmetric/Hermitian (×1): not an answer: A matrix storage or structure category, not a named factorization.
+- Developer Documentation (×1): not an answer: A documentation category, not a factorization.
+- Diagonal matrix (×1): not an answer: A matrix type; it is not a factorization of a matrix.
+- DiagonalMatrix (×1): not an answer: A software type for diagonal matrices, not a factorization.
+- Dimension theorem for vector spaces (×1): not an answer: A theorem about vector spaces, not a factorization.
+- Distributed Computing (×1): not an answer: A computing field, not a matrix factorization.
+- Dot product (×1): not an answer: A vector operation, not a factorization.
+- Dual space (×1): not an answer: A vector-space concept, not a factorization.
+- Eigensystem (×1): not an answer: Refers to eigenvalues and eigenvectors generally; not clearly a named factorization.
+- Eigenvalues (×1): not an answer: Scalars associated with a matrix, not a factorization.
+- Eigenvectors (×1): not an answer: Vectors associated with a matrix, not a factorization.
+- Elementary operations (×1): not an answer: Row or column operations, not a named factorization.
+- Elementary row operations (×1): not an answer: Row-reduction steps, not a named factorization.
+- Environment Variables (×1): not an answer: A shell or OS concept, not a mathematical term.
+- Euclidean group (×1): not an answer: A group of isometries, not a matrix factorization.
+- Euclidean space (×1): not an answer: A geometric vector space, not a matrix factorization.
+- Eval of Julia code (×1): not an answer: A language feature, not a matrix factorization.
+- Examples of vector spaces (×1): not an answer: A topic in abstract algebra, not a matrix factorization.
+- Exterior algebra (×1): not an answer: An algebraic structure, not a matrix factorization.
+- External Profiler Support (×1): not an answer: A Julia tooling feature, not a matrix factorization.
+- F.D (×1): not an answer: Not a recognised matrix factorization.
+- F.L (×1): not an answer: Not a recognised matrix factorization.
+- F.P (×1): not an answer: Not a recognised matrix factorization.
+- F.Q (×1): not an answer: Not a recognised matrix factorization.
+- F.R (×1): not an answer: Not a recognised matrix factorization.
+- F.U (×1): not an answer: Not a recognised matrix factorization.
+- Facebook (×1): not an answer: A company, not a matrix factorization.
+- Fixing precompilation hangs due to open tasks or IO (×1): not an answer: A bug-fix topic, not a matrix factorization.
+- Floating-point arithmetic (×1): not an answer: A number representation topic, not a matrix factorization.
+- Frequently Asked Questions (×1): not an answer: A document type, not a matrix factorization.
+- FrobeniusDecomposition (×1): not an answer: Frobenius names a matrix norm, not a standard factorization.
+- FrobeniusReduce (×1): not an answer: Not a recognised matrix factorization.
+- Functions (×1): not an answer: Too generic and not a named matrix factorization.
+- GC Debug Build Tools (×1): not an answer: A garbage collector tooling topic, not a matrix factorization.
+- Galilean group (×1): not an answer: A group from physics, not a matrix factorization.
+- Gamas's theorem (×1): not an answer: Not a recognised matrix factorization or theorem.
+- Garbage Collection in Julia (×1): not an answer: A memory management topic, not a matrix factorization.
+- Gaussian elimination (×1): not an answer: A row-reduction algorithm rather than a named factorization, though it underlies LU.
+- Gauss–Jordan elimination (×1): not an answer: A row-reduction algorithm rather than a named factorization.
+- General non-square (×1): not an answer: A vague description of a matrix shape, not a named decomposition.
+- Generalized Schur decomposition (×1): **to the Inbox** as Generalized Schur decomposition (race): Also called the QZ decomposition, it factors a matrix pair into products of unitary and triangular matrices.
+- Generalized spectral decomposition (×1): not an answer: Not a standard named matrix factorization; the term is too vague to confirm.
+- Geometric algebra (×1): not an answer: A mathematical framework for geometry, not a matrix factorization.
+- Git workflow recommendations (×1): not an answer: Version-control advice, unrelated to linear algebra.
+- Gram–Schmidt process (×1): not an answer: An orthogonalization procedure; it underlies QR but is not itself a named decomposition.
+- H05 (×1): not an answer: Not a recognised term.
+- H87 (×1): not an answer: Not a recognised term.
+- Hamel basis (×1): not an answer: A vector-space basis concept, not a matrix factorization.
+- Hamel dimension (×1): not an answer: A vector-space dimension concept, not a matrix factorization.
+- Handling Operating System Variation (×1): not an answer: Unrelated to matrices; a software-portability phrase.
+- Hankel matrix (×1): not an answer: A structured matrix type, not a decomposition.
+- Haynsworth inertia additivity formula (×1): not an answer: A result about Schur complements and inertia, not a factorization.
+- Healthcare (×1): not an answer: Unrelated to matrix factorization.
+- HermiteDecomposition (×1): **to the Inbox** as Hermite decomposition (heisenbug): Writes an integer matrix as a unimodular matrix times a Hermite normal form; the name matches Wolfram's HermiteDecomposition function.
+- HermiteReduce (×1): not an answer: Not a recognised named decomposition, and unsure it exists as one.
+- Hermitian matrices (×1): not an answer: A class of matrices, not a factorization.
+- Hermitian matrix (×1): not an answer: A matrix property, not a factorization.
+- Hessenberg matrix (×1): not an answer: Names a matrix form; the Hessenberg decomposition is a different thing and is not named here.
+- Hessian matrix (×1): not an answer: A matrix of second derivatives, not a factorization.
+- High-level Overview of the Native-Code Generation Process (×1): not an answer: A compiler topic, unrelated to matrix factorization.
+- Higher-order singular value decomposition (×1): not an answer: A real tensor decomposition, but it factors tensors rather than matrices, so it falls outside the prompt.
+- Householder transformation (×1): not an answer: A reflection operator used inside QR, not itself a named factorization.
+- I (×1): not an answer: Not a recognised term; too vague to match.
+- Improper rotation (×1): not an answer: A geometric transformation, not a matrix factorization.
+- Improving documentation (×1): not an answer: Not a matrix factorization.
+- Indefinite orthogonal group (×1): not an answer: A matrix group, not a factorization.
+- Initialization of the Julia runtime (×1): not an answer: A language runtime topic, not a factorization.
+- Inner product space (×1): not an answer: An abstract vector space, not a factorization.
+- Instrumenting Julia with DTrace (×1): not an answer: A tracing topic, not a factorization.
+- Integers and Floating-Point Numbers (×1): not an answer: A numeric representation topic, not a factorization.
+- Interactive Utilities (×1): not an answer: A Julia utilities topic, not a factorization.
+- Iteration utilities (×1): not an answer: A programming utilities topic, not a factorization.
+- JIT Design and Implementation (×1): not an answer: A compiler design topic, not a factorization.
+- JordanDecomposition (×1): **to the Inbox** as Jordan decomposition (leak): Jordan normal form factors a matrix as P J P^-1 with structured Jordan matrix J; Wolfram's JordanDecomposition names it.
+- JordanMatrix (×1): not an answer: Names a structured matrix type, not a factorization.
+- JordanReduce (×1): not an answer: No standard decomposition by this name.
+- Julia Documentation (×1): not an answer: Documentation, not a factorization.
+- Julia Programming Language (×1): not an answer: A programming language, not a factorization.
+- Julia SSA-form IR (×1): not an answer: A compiler intermediate representation, not a factorization.
+- Julia Syntax Highlighting (×1): not an answer: An editor feature, not a factorization.
+- KY88 (×1): not an answer: Not a recognised matrix factorization.
+- KarhunenLoeveDecomposition (×1): not an answer: A stochastic process expansion; unsure it fits as a matrix factorization.
+- L (×1): not an answer: A single letter, not a named factorization.
+- LAPACK (×1): not an answer: A numerical library, not a factorization.
+- LAPACK functions (×1): not an answer: A set of library routines, not a single named factorization.
+- LDL (×1): the model's name 'LDL decomposition' is already in the bank: Factors a symmetric matrix as L D L^T with unit lower triangular L and diagonal D.
+- LQ (×1): the model's name 'LQ decomposition' is already in the bank: Factors a matrix as a lower triangular L times an orthogonal Q.
+- LU (×1): the model's name 'LU decomposition' is already in the bank: Factors a matrix into lower and upper triangular matrices, the most standard factorization.
+- LU reduction (×1): not an answer: Not a standard name; the intended answer is probably LU decomposition.
+- LatticeReduce (×1): not an answer: Lattice reduction is a basis-reduction procedure, not a named decomposition of a matrix into a product of structured matrices.
+- Least squares (×1): not an answer: Least squares is a problem type, not a factorization.
+- Level 1 BLAS functions (×1): not an answer: BLAS levels are routine categories for vector operations, not matrix factorizations.
+- Level 2 BLAS functions (×1): not an answer: BLAS levels are routine categories for matrix-vector operations, not matrix factorizations.
+- Level 3 BLAS functions (×1): not an answer: BLAS levels are routine categories for matrix-matrix operations, not matrix factorizations.
+- Linear Algebra Special matrices (×1): not an answer: This names a category of matrices, not a factorization.
+- Linear algebra (×1): not an answer: Linear algebra is the broad field, not a specific factorization.
+- Linear combination (×1): not an answer: A linear combination is a basic vector operation, not a factorization.
+- Linear equation (×1): not an answer: A linear equation is a mathematical object, not a factorization.
+- Linear equations (×1): not an answer: Systems of linear equations are a problem class, not a factorization.
+- Linear functional (×1): not an answer: A linear functional is a map concept, not a factorization.
+- Linear independence (×1): not an answer: Linear independence is a property of vectors, not a factorization.
+- Linear least squares (×1): not an answer: Linear least squares is a problem type, not a factorization.
+- Linear map (×1): not an answer: A linear map is an abstract concept, not a factorization.
+- Linear span (×1): not an answer: Linear span is a subspace concept, not a factorization.
+- Linear subspace (×1): not an answer: A linear subspace is an abstract concept, not a factorization.
+- LinkedIn (×1): not an answer: LinkedIn is a social network, unrelated to matrices.
+- List of matrices (×1): not an answer: This is a generic list, not a named factorization.
+- Low-level matrix operations (×1): not an answer: This describes a general category of operations, not a factorization.
+- LowerTriangularMatrix (×1): not an answer: A single lower triangular matrix is a structured matrix, not a decomposition into a product of matrices.
+- M (×1): not an answer: A single letter does not name any factorization.
+- Manual Getting Started (×1): not an answer: This is a generic documentation heading, not a factorization.
+- MathWorld (×1): not an answer: MathWorld is a reference website, not a factorization.
+- Mathematica (×1): not an answer: Mathematica is software, not a named factorization.
+- Mathematical Operations and Elementary Functions (×1): not an answer: This is a broad topic heading, not a specific factorization.
+- Matrices with special symmetries and structures (×1): not an answer: A broad topic about matrix classes, not a named factorization.
+- Matrix Analysis and Applied Linear Algebra (×1): not an answer: A textbook title, not a decomposition.
+- Matrix addition (×1): not an answer: An elementary operation that does not factor a matrix.
+- Matrix congruence (×1): not an answer: An equivalence relation between matrices, not a factorization.
+- Matrix consimilarity (×1): not an answer: An equivalence relation between matrices, not a factorization.
+- Matrix decomposition (×1): not an answer: A generic category, not a named instance.
+- Matrix decompositions (×1): not an answer: A generic category, not a named instance.
+- Matrix equivalence (×1): not an answer: An equivalence relation between matrices, not a factorization.
+- Matrix factorizations (×1): not an answer: A generic plural category, not a named instance.
+- Matrix multiplication (×1): not an answer: An operation that composes matrices, not a decomposition.
+- Matrix similarity (×1): not an answer: An equivalence relation between matrices, not a factorization.
+- Matrix splitting (×1): not an answer: Writes A as a sum or difference for iterative methods, not as a product.
+- Memory Management and Garbage Collection (×1): not an answer: A Julia documentation section, unrelated to linear algebra.
+- Memory layout of Julia Objects (×1): not an answer: A Julia documentation topic, unrelated to matrices.
+- Memory-mapped I/O (×1): not an answer: An I/O technique, unrelated to matrix factorization.
+- Modes of variation (×1): not an answer: A statistics term for principal components, not a named factorization.
+- More about types (×1): not an answer: A Julia documentation section, not a factorization.
+- Multi-processing and Distributed Computing (×1): not an answer: A computing topic, unrelated to matrix factorization.
+- Multilinear algebra (×1): not an answer: A field of mathematics, not a named factorization.
+- Multiplication order (×1): not an answer: A property of matrix products, not a named factorization.
+- N (×1): not an answer: A bare letter that names no factorization.
+- Networking and Streams (×1): not an answer: A Julia documentation section, unrelated to matrices.
+- Normed vector space (×1): not an answer: An analysis concept, not a factorization.
+- Noteworthy Differences from other Languages (×1): not an answer: A Julia documentation section, not a factorization.
+- Null space (×1): not an answer: A subspace of a matrix, not a factorization.
+- Null vector (×1): not an answer: A vector in a kernel, not a factorization.
+- Nullity theorem (×1): not an answer: A rank-nullity result, not a factorization.
+- Numerical linear algebra (×1): not an answer: A field of study, not a factorization.
+- Numerical stability (×1): not an answer: A property of algorithms, not a factorization.
+- Online Matrix Calculator (×1): not an answer: A generic tool name, not a named factorization.
+- OrderedSchurDecomposition (×1): not an answer: Unsure this is an established named factorization; the Schur decomposition itself is real but this identifier is not a usual name.
+- Orthogonal complement (×1): not an answer: A subspace concept, not a factorization.
+- Orthogonal group (×1): not an answer: A group of matrices, not a factorization.
+- Orthogonal matrices (×1): not an answer: A class of matrices, not a named factorization.
+- Orthogonal matrix (×1): not an answer: A single matrix type, not a factorization.
+- Orthogonal projection (×1): not an answer: A linear map concept, not a factorization.
+- OrthogonalMatrix (×1): not an answer: A matrix class name, not a factorization.
+- Outer product (×1): not an answer: A vector operation, not a factorization.
+- Outline Glossary Template:Matrix classes (×1): not an answer: Wiki template text, not a factorization.
+- Overcompleteness (×1): not an answer: A frame property, not a factorization.
+- Parallel Computing (×1): not an answer: A computing field, not a factorization.
+- Performance Tips (×1): not an answer: Generic advice, not a factorization.
+- Perron–Frobenius theorem (×1): not an answer: A theorem about eigenvalues, not a factorization.
+- Pivoting Strategies (×1): not an answer: A technique used within factorizations, not a named factorization itself.
+- Poincaré group (×1): not an answer: A symmetry group from physics, not a factorization.
+- Polynomial matrix spectral factorization (×1): **to the Inbox** as Polynomial matrix spectral factorization (race): Factors a para-Hermitian polynomial matrix into a polynomial matrix times its conjugate transpose; a named factorization from control and signal processing.
+- PolynomialHermiteDecomposition (×1): not an answer: Not a usual name; the Hermite form concept exists but this identifier is unverified.
+- PolynomialHermiteReduce (×1): not an answer: A reduction operation name, not a factorization.
+- PolynomialSmithDecomposition (×1): not an answer: Not a usual name; the Smith form concept exists but this identifier is unverified.
+- PolynomialSmithReduce (×1): not an answer: A reduction operation name, not a factorization.
+- PopovDecomposition (×1): not an answer: No standard named matrix factorization by this name; the Popov form in control theory is not a product decomposition.
+- Principal component analysis (×1): not an answer: PCA is a statistical procedure, usually computed via SVD or eigendecomposition, not a named factorization itself.
+- PrincipalComponents (×1): not an answer: A term for PCA outputs, not a named matrix factorization.
+- Proc. R. Soc. A (×1): not an answer: A journal title, not a matrix factorization.
+- Products (×1): not an answer: Generic word, not a named decomposition.
+- Projective geometry (×1): not an answer: A branch of geometry, not a matrix factorization.
+- Projective linear group (×1): not an answer: A group in algebra, not a matrix factorization.
+- Projective space (×1): not an answer: A geometric space, not a matrix factorization.
+- Projective transformation (×1): not an answer: A geometric mapping, not a matrix factorization.
+- Proper maintenance and care of multi-threading locks (×1): not an answer: A phrase about concurrency practice, not a matrix factorization.
+- Pseudo-Euclidean space (×1): not an answer: A geometric space, not a matrix factorization.
+- Q is a N-by-N orthogonal matrix, (×1): not an answer: A fragment describing a matrix, not a named factorization.
+- QR (×1): the model's name 'QR decomposition' is already in the bank: Writes a matrix as an orthogonal times upper-triangular product; a standard numerical linear algebra factorization that many players would know.
+- R (×1): not an answer: A single letter, not a named decomposition.
+- RISC-V (×1): not an answer: A processor instruction set architecture, not a matrix factorization.
+- RankDecomposition (×1): **to the Inbox** as Rank decomposition (leak): Full-rank factorization A = CF writes a matrix as a product of full-rank factors; a real named factorization that is fairly obscure.
+- Rank–nullity theorem (×1): not an answer: A theorem relating rank and nullity, not a factorization.
+- Reducing subspace (×1): not an answer: An operator-theory concept, not a matrix factorization.
+- Reflection and introspection (×1): not an answer: A programming concept, not a matrix factorization.
+- Relations and computations (×1): not an answer: Vague phrase, not a named decomposition.
+- Reporting and analyzing crashes (×1): not an answer: A software-debugging activity, not a matrix factorization.
+- Robust principal component analysis (×1): not an answer: RPCA splits a matrix into low-rank plus sparse parts as a sum, not a product of structured matrices, and is a procedure rather than a factorization.
+- Row and column spaces (×1): not an answer: Fundamental subspaces of a matrix, not a factorization.
+- Row equivalence (×1): not an answer: A relation between matrices, not a factorization.
+- Running External Programs (×1): not an answer: A programming topic, not a matrix factorization.
+- S (×1): not an answer: A single letter names no matrix factorization.
+- S03 (×1): not an answer: An arbitrary code with no matching factorization.
+- S84 (×1): not an answer: An arbitrary code with no matching factorization.
+- SHA (×1): not an answer: SHA is a hash family, not a matrix decomposition.
+- Sanitizer support (×1): not an answer: A compiler feature, not a matrix factorization.
+- Schur complement (×1): not an answer: A block-matrix construction, not a factorization (the Schur decomposition is a different thing).
+- Scope of Variables (×1): not an answer: A programming concept, not a matrix factorization.
+- Shear mapping (×1): not an answer: A geometric linear transformation, not a factorization.
+- Single- and multi-dimensional Arrays (×1): not an answer: A data structure concept, not a matrix factorization.
+- SingularValueList (×1): not an answer: Not a recognised factorization name; the singular value decomposition is named differently.
+- Sinkhorn's theorem (×1): not an answer: A result on doubly stochastic scaling, not a decomposition.
+- Skew-symmetric matrix (×1): not an answer: A matrix type, not a factorization.
+- SmithDecomposition (×1): **to the Inbox** as Smith normal form (race): Smith normal form writes an integer matrix as a product of unimodular and diagonal matrices, a named decomposition in numerical and computational linear algebra.
+- SmithReduce (×1): not an answer: Unsure it names a decomposition; it reads as a function name rather than a factorization.
+- Sorting and Related Functions (×1): not an answer: A programming topic, not a matrix factorization.
+- Sparse Symmetric/Hermitian (×1): not an answer: A matrix class, not a factorization.
+- Sparse matrix (×1): not an answer: A matrix type, not a factorization.
+- Spatial Analysis of Principal Components (×1): not an answer: A statistical method, not a named matrix factorization.
+- Special matrices (×1): not an answer: A broad category, not a specific factorization.
+- Spectral theorem (×1): not an answer: Names a theorem rather than a decomposition; the spectral decomposition is the factorization it underpins.
+- Springer Encyclopaedia of Mathematics » Matrix factorization (×1): not an answer: A reference-page title, not a named factorization.
+- Square root of a matrix (×1): not an answer: A matrix function, not a named factorization.
+- Squeeze mapping (×1): not an answer: A geometric linear transformation, not a factorization.
+- Standard Library (×1): not an answer: A software library, not a matrix factorization.
+- Standard Library ArgTools (×1): not an answer: A software library component, not a matrix factorization.
+- Standard functions (×1): not an answer: Not a matrix factorization.
+- Static analyzer annotations for GC correctness in C code (×1): not an answer: A programming-tool concept, not a matrix factorization.
+- Stochastic matrix (×1): not an answer: A type of matrix, not a factorization.
+- Strassen algorithm (×1): not an answer: A fast matrix multiplication algorithm, not a factorization.
+- Supported function (×1): not an answer: Not a matrix factorization.
+- Symbolic Cholesky decomposition (×1): not an answer: Refers to the symbolic phase of sparse Cholesky, not a named decomposition in its own right.
+- Symmetric algebra (×1): not an answer: An algebraic construction, not a matrix factorization.
+- Symmetric matrix (×1): not an answer: A matrix property, not a factorization.
+- Symmetric real tridiagonal (×1): not an answer: A matrix class, not a named decomposition.
+- Symplectic structure (×1): not an answer: A geometric structure, not a matrix factorization.
+- System Image Building (×1): not an answer: Not a matrix factorization.
+- System of linear equations (×1): not an answer: A problem type, not a factorization.
+- T (×1): not an answer: Not a named decomposition.
+- TOML (×1): not an answer: A configuration file format, not a matrix factorization.
+- Talking to the compiler (×1): not an answer: Not a matrix factorization.
+- TargetStructure (×1): not an answer: Not a matrix factorization.
+- Task scheduler wakeups (×1): not an answer: An operating-system concept, not a matrix factorization.
+- Template:Matrix classes (×1): not an answer: A wiki template name, not a factorization.
+- Tensor algebra (×1): not an answer: A field of mathematics, not a matrix factorization.
+- The World Age mechanism (×1): not an answer: A Lisp/Julia runtime concept, not a matrix factorization.
+- The uniform scaling operator (×1): not an answer: A scalar multiple operator, not a factorization.
+- This list may not reflect recent changes (×1): not an answer: Not a matrix factorization.
+- Toeplitz matrix (×1): not an answer: A structured matrix type, not a factorization.
+- Topological vector space (×1): not an answer: A functional analysis structure, not a matrix factorization.
+- Transposition operation (×1): not an answer: A basic matrix operation, not a factorization.
+- Triangle referencing (×1): not an answer: Not a matrix factorization; it is not a named decomposition in numerical linear algebra.
+- Triangular matrix (×1): not an answer: A matrix shape, not a factorization.
+- Tridiagonal matrix (×1): not an answer: A matrix shape, not a factorization.
+- U (×1): not an answer: A factor symbol, not a named decomposition.
+- U is a M-by-M orthogonal matrix, (×1): not an answer: A fragment of a definition, not a named factorization.
+- Uniform scaling operator (×1): not an answer: A linear operator, not a factorization.
+- Unitary matrix (×1): not an answer: A matrix class, not a factorization.
+- UnitaryMatrix (×1): not an answer: A Mathematica function for unitary matrices, not a factorization.
+- UpperTriangularMatrix (×1): not an answer: A matrix type, not a factorization.
+- Using AI agents to work on Julia (×1): not an answer: Unrelated to matrix factorizations.
+- Using Valgrind with Julia (×1): not an answer: Unrelated to matrix factorizations.
+- V (×1): not an answer: A factor symbol, not a named decomposition.
+- V is a P-by-P orthogonal matrix, (×1): not an answer: A fragment of a definition, not a named factorization.
+- Vandermonde matrix (×1): not an answer: A structured matrix, not a named factorization.
+- Vector space (×1): not an answer: An algebraic structure, not a factorization.
+- Vector spaces (×1): not an answer: An algebraic structure, not a factorization.
+- WSTPServer (×1): not an answer: A Wolfram server program, not a factorization.
+- Wayback Machine (×1): not an answer: A web archive, not a factorization.
+- WolframAlpha.com (×1): not an answer: A website, not a factorization.
+- WolframCloud.com (×1): not an answer: A website, not a factorization.
+- Wolfram|Alpha (×1): not an answer: A computational knowledge engine, not a factorization.
+- Wolfram|One (×1): not an answer: A software product bundle, not a factorization.
+- Woodbury matrix identity (×1): not an answer: An identity for matrix inverses, not a factorization.
+- Working with LLVM (×1): not an answer: Unrelated to matrix factorizations.
+- Writing jldoctests (×1): not an answer: Unrelated to matrix factorizations.
+- abs (×1): not an answer: Absolute value function, not a matrix factorization.
+- adjoint (×1): not an answer: Conjugate-transpose operation, not a factorization.
+- alg = DivideAndConquer (×1): not an answer: Algorithm option for SVD, not a named factorization.
+- alg = QRIteration (×1): not an answer: Algorithm option for eigen or SVD solvers, not a named factorization.
+- algebraic multiplicity (×1): not an answer: Property of an eigenvalue, not a factorization.
+- back substitution (×1): not an answer: Method for solving triangular systems, not a factorization.
+- block upper triangular (×1): not an answer: Matrix structure, not a factorization.
+- cbrt (×1): not an answer: Cube root function, not a factorization.
+- cispi (×1): not an answer: Complex exponential function, not a factorization.
+- collaborative filtering (×1): not an answer: Recommender technique, not a named decomposition.
+- complex conjugate (×1): not an answer: Scalar or matrix operation, not a factorization.
+- compute the Moore–Penrose pseudoinverse (×1): not an answer: Task description, not a named factorization.
+- conjugate transpose (×1): not an answer: Matrix operation, not a factorization.
+- convert (×1): not an answer: Generic type conversion, not a factorization.
+- copy (×1): not an answer: Generic copy operation, not a factorization.
+- copyto! (×1): not an answer: Julia in-place copy function, not a factorization.
+- det (×1): not an answer: Determinant, a scalar, not a factorization.
+- diag (×1): not an answer: Diagonal extraction, not a factorization.
+- diagind (×1): not an answer: Index helper function, not a factorization.
+- diagm (×1): not an answer: Diagonal matrix constructor, not a factorization.
+- dot (×1): not an answer: Dot product, not a factorization.
+- doubly stochastic (×1): not an answer: Matrix property, not a factorization.
+- eigen (×1): the model's name 'Eigendecomposition' is already in the bank: Writes a diagonalizable matrix as VΛV⁻¹, a standard named factorization; the guess is Julia's name for it.
+- eigenvalue equation (×1): not an answer: Defining equation Av = λv, not a factorization.
+- eigmax (×1): not an answer: Largest-eigenvalue function, not a factorization.
+- eigmin (×1): not an answer: Julia function returning the smallest eigenvalue, not a matrix factorization.
+- eigvals (×1): not an answer: Computes eigenvalues, which is not a factorization.
+- eigvecs (×1): not an answer: Computes eigenvectors, which is not a factorization.
+- eltype (×1): not an answer: Julia function returning an element type, unrelated to factorizations.
+- eps (×1): not an answer: Machine epsilon, a floating-point constant, not a factorization.
+- exp (×1): not an answer: Matrix exponential is a function, not a factorization.
+- gemm! (×1): not an answer: BLAS matrix-multiply routine, not a decomposition.
+- geometric multiplicity (×1): not an answer: Eigenvalue property, not a factorization.
+- givens (×1): **to the Inbox** as Givens QR (race): Givens rotations underpin the named Givens QR decomposition, though few players would name it directly.
+- if pivot == ColumnNorm (×1): not an answer: Code fragment from pivoted QR, not a named factorization.
+- integral operator (×1): not an answer: An analysis concept, not a matrix factorization.
+- inv (×1): not an answer: Matrix inverse, not a factorization.
+- isbits Union Optimizations (×1): not an answer: Julia compiler optimization topic, unrelated to factorizations.
+- isdiag (×1): not an answer: Predicate testing whether a matrix is diagonal, not a factorization.
+- iszero (×1): not an answer: Predicate testing for zero, not a factorization.
+- kron (×1): not an answer: Kronecker product is an operation, not a factorization.
+- ldiv! (×1): not an answer: In-place linear solve routine, not a factorization.
+- ldlt (×1): **to the Inbox** as LDLᵀ (leak): LDLᵀ is a named symmetric factorization, known to fairly few players beyond LU, QR and Cholesky.
+- linearly independent (×1): not an answer: Linear algebra property, not a factorization.
+- lmul! (×1): not an answer: In-place left-multiplication routine, not a factorization.
+- log (×1): not an answer: Matrix logarithm is a function, not a factorization.
+- logdet (×1): not an answer: Log-determinant computation, not a factorization.
+- lower triangular (×1): not an answer: Describes a matrix shape, not a named decomposition.
+- lower triangular matrix (×1): not an answer: Describes a matrix shape, not a named decomposition.
+- lq (×1): **to the Inbox** as LQ (race): LQ decomposition is a real named factorization, the row-wise counterpart of QR, and rarely recalled.
+- lu (×1): the model's name 'LU decomposition' is already in the bank: Factors a matrix into lower and upper triangular matrices, a standard numerical linear algebra decomposition.
+- lu! (×1): not an answer: Julia's in-place mutating wrapper around LU factorization, not a distinct decomposition.
+- matrix transpose (×1): not an answer: An operation that swaps rows and columns, not a factorization.
+- mul! (×1): not an answer: An in-place multiplication routine, not a factorization.
+- muladd (×1): not an answer: A fused multiply-add operation, not a factorization.
+- norm (×1): not an answer: A measure of size or length, not a factorization.
+- numerical analysis (×1): not an answer: A broad field of study, not a named decomposition.
+- numerically stable (×1): not an answer: A property of algorithms, not a named factorization.
+- oneunit (×1): not an answer: Julia's multiplicative identity function, not a factorization.
+- opnorm (×1): not an answer: The operator norm of a matrix, not a factorization.
+- orthogonal matrices (×1): not an answer: A class of matrices, not a factorization.
+- orthogonal matrix (×1): not an answer: A single matrix type, not a factorization.
+- otherwise F is a QR object (×1): not an answer: A code fragment, not a factorization name.
+- permutation matrix (×1): not an answer: A structured matrix that appears in factorizations but is not a factorization itself.
+- pinv (×1): not an answer: The Moore-Penrose pseudoinverse, not a factorization.
+- positive definite (×1): not an answer: A matrix property, not a factorization.
+- positive semidefinite (×1): not an answer: A matrix property, not a factorization.
+- pr1387 (×1): not an answer: Not a recognizable name for any factorization.
+- printf (×1): not an answer: A C output function, not a factorization.
+- qr (×1): the model's name 'QR decomposition' is already in the bank: Factors a matrix into an orthogonal matrix and an upper triangular matrix, a standard numerical linear algebra decomposition.
+- rank (×1): not an answer: A matrix invariant, not a factorization.
+- rdiv! (×1): not an answer: An in-place right-division routine, not a factorization.
+- rmul! (×1): not an answer: An in-place right-multiplication routine, not a factorization.
+- row echelon form (×1): not an answer: A form reached by Gaussian elimination, not a factorization.
+- schur (×1): the model's name 'Schur decomposition' is already in the bank: Factors a square matrix into a unitary times upper triangular times the conjugate transpose, a named numerical linear algebra decomposition.
+- side (×1): not an answer: Not a matrix factorization; it is not a named decomposition.
+- sign (×1): not an answer: The matrix sign function is not a factorization into structured matrices.
+- sincos (×1): not an answer: Not a named matrix factorization; it does not match any decomposition.
+- size (×1): not an answer: A dimension query, not a factorization.
+- sqrt (×1): not an answer: A matrix square root is a matrix function, not a product of structured matrices.
+- svdvals (×1): not an answer: Computes singular values only; it is not a factorization.
+- symmetric matrix (×1): not an answer: A matrix structure, not a named decomposition.
+- symplectic matrix (×1): not an answer: A matrix structure, not a named decomposition.
+- tr (×1): not an answer: The trace operation, not a factorization.
+- trans (×1): not an answer: The transpose operation, not a factorization.
+- triangular matrix (×1): not an answer: A matrix structure, not a named decomposition.
+- tril (×1): not an answer: Extracts the lower triangle; it is not a factorization.
+- triu (×1): not an answer: Extracts the upper triangle; it is not a factorization.
+- ul (×1): **to the Inbox** as UL decomposition (heisenbug): A real but rarely cited factorization A = UL, a variant of QR and QL.
+- unitary matrices (×1): not an answer: A matrix class, not a named decomposition.
+- uplo (×1): not an answer: A LAPACK argument selecting upper or lower storage, not a factorization.
+- upper triangular (×1): not an answer: A matrix structure, not a named decomposition.
+- upper triangular matrix (×1): not an answer: A matrix structure, not a named decomposition.
+- url (×1): not an answer: Not a matrix factorization.

@@ -1,0 +1,1496 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## aapi-computing-pioneer · Name an Asian American or Pacific Islander computing pioneer
+- 14th Connecticut Infantry Regiment · ×1
+- 1945–present · ×1
+- 1945–present Retreat to Taiwan · ×1
+- 20% of the computing workforce · ×1
+- 2PM · ×1
+- 3M · ×1
+- 5.7% of the U.S. population is AAPI · ×1
+- A Shot at Love with Tila Tequila · ×1
+- ABC · ×1
+- AIDS · ×1
+- About Us · ×1
+- Academy Awards for cinematography · ×1
+- Actresses · ×1
+- Administrative divisions · ×1
+- Administrative divisions Special municipalities · ×1
+- Advertise · ×1
+- Advertising Disclosure · ×1
+- Afghan · ×1
+- Africa · ×1
+- Afro-Asian · ×1
+- Agriculture · ×1
+- Akito Y. Kawahara · ×1
+- Albanian · ×1
+- Alex · ×1
+- Alexander Wu Chao · ×1
+- Algeria · ×1
+- Algerian · ×1
+- All-China Federation of Returned Overseas Chinese · ×1
+- Allergan · ×1
+- Alphabet · ×1
+- Amerasian · ×1
+- America · ×1
+- America's Best Dance Crew · ×1
+- America's Got Talent season 20 · ×1
+- America's Next Top Model · ×1
+- American Airlines Flight 11 · ×1
+- American Association for the Advancement of Science · ×1
+- American Canadian · ×1
+- American Chinese cuisine · ×1
+- American Film Foundation · ×1
+- American Physical Society · ×1
+- American social scientists of Asian descent · ×1
+- Americas · ×1
+- Amis · ×1
+- Amish · ×1
+- Amtrak · ×1
+- Ancestry.com · ×1
+- Anglo-Americans · ×1
+- Angola · ×1
+- Angolan · ×1
+- Animation · ×1
+- Anisfield-Wolf Book Award · ×1
+- Anti-Chinese discrimination · ×1
+- Anti-Chinese legislation · ×1
+- Apple · ×1
+- Aquaculture · ×1
+- Aquent · ×1
+- Arab · ×1
+- Architects · ×1
+- Architecture · ×1
+- Argentina · ×1
+- Argentine · ×1
+- Arizona State Legislature · ×1
+- Armenian · ×1
+- Army of the Republic of Vietnam · ×1
+- Art · ×1
+- Artists · ×1
+- Arts and Entertainment · ×1
+- Ash · ×1
+- Ashtekar variables · ×1
+- Asia · ×1
+- Asian · ×1
+- Asian American Journalists Association · ×1
+- Asian American Literary Awards · ×1
+- Asian Americans in arts and entertainment · ×1
+- Asian Americans in politics · ×1
+- Asian Americans in science and technology · ×1
+- Asian Americans in sports · ×1
+- Asian Hispanic and Latino · ×1
+- Asian Hispanic and Latino Punjabi Mexican · ×1
+- Asian Latin American · ×1
+- Asiatic Exclusion League · ×1
+- Asiatown · ×1
+- Assistant Secretary of Veterans Affairs · ×1
+- Associate in Computer Programming -t2 · ×1
+- Associate in Software Engineering · ×1
+- Association of Chinese Professionals · ×1
+- Association of Chinese Schools · ×1
+- Assyrian · ×1
+- Atayal · ×1
+- Athletes Unlimited Softball League · ×1
+- Atlanta · ×1
+- Attorney General of Connecticut · ×1
+- Attorney General of Hawaii · ×1
+- Austin · ×1
+- Australia · ×1
+- Australian · ×1
+- Austrian · ×1
+- Auxiliary Bishop of San Francisco · ×1
+- Avatar · ×1
+- Avon · ×1
+- Awkwafina · ×1
+- Awkward · ×1
+- Azerbaijani · ×1
+- Aziatix · ×1
+- Bachelor's Degree · ×1
+- Bachelor's in IT · ×1
+- Bahamian · ×1
+- Baháʼí · ×1
+- Baiyu · ×1
+- Bali · ×1
+- Baloch · ×1
+- Baltimore · ×1
+- Bangka-Belitung · ×1
+- Bangladesh · ×1
+- Bangladeshi · ×1
+- Bangladeshi-American · ×1
+- Banking · ×1
+- Banks · ×1
+- Barbadian · ×1
+- Baseball · ×1
+- Bashalde · ×1
+- Basque · ×1
+- Battle Hymn of the Tiger Mother · ×1
+- Beaches · ×1
+- Beautiful · ×1
+- Beef · ×1
+- Beer · ×1
+- Belarusian · ×1
+- Belgian · ×1
+- Belgium · ×1
+- Belize · ×1
+- Belizean · ×1
+- Bengali · ×1
+- Benihana · ×1
+- Beninese · ×1
+- Benjamin Minge Duggar · ×1
+- Berber · ×1
+- Berkeley · ×1
+- Bermudian · ×1
+- Berryessa Union School District · ×1
+- Berryessa Union School District Board · ×1
+- Better.com · ×1
+- Bhutanese · ×1
+- Big Four" professional leagues · ×1
+- Billy Elliot the Musical · ×1
+- Bishop · ×1
+- Bissau-Guinean · ×1
+- Bizaardvark · ×1
+- BlackBerry · ×1
+- Boise · ×1
+- Bolivian · ×1
+- Bonanza · ×1
+- Bosnian · ×1
+- Boston · ×1
+- Botswana · ×1
+- Bound · ×1
+- Boy Scouts of the Philippines · ×1
+- Braille · ×1
+- Brazil · ×1
+- Brazilian · ×1
+- Breakthrough Prize in Life Sciences · ×1
+- Breakthrough Prize in Mathematics · ×1
+- British · ×1
+- Broadcast journalism · ×1
+- Broadcom · ×1
+- Broadvision · ×1
+- Brocade Communications Systems · ×1
+- Brooke Army Medical Center · ×1
+- Brooklyn · ×1
+- Brunei · ×1
+- Bruneian · ×1
+- Buddhism · ×1
+- Bulgaria · ×1
+- Bulgarian · ×1
+- Bunun · ×1
+- Burmese · ×1
+- CBI · ×1
+- CDR · ×1
+- CEO · ×1
+- CIA · ×1
+- CNBC · ×1
+- CNET · ×1
+- CNN · ×1
+- CSI · ×1
+- Cabinet · ×1
+- Cajun · ×1
+- California · ×1
+- California Los Angeles · ×1
+- California State Assembly · ×1
+- California State Senator · ×1
+- California State Treasurer · ×1
+- California Supreme Court · ×1
+- California's 15th congressional district · ×1
+- Californio · ×1
+- Cambodia · ×1
+- Cambodian · ×1
+- Cameroon · ×1
+- Cameroonian · ×1
+- Canada · ×1
+- Canadian · ×1
+- Canarian · ×1
+- Captain · ×1
+- Capula Investment Management · ×1
+- Care.com · ×1
+- Caribbean · ×1
+- Caribbean Chinese cuisine · ×1
+- Catalan · ×1
+- Category · ×1
+- Category:American scientists · ×1
+- Cebu · ×1
+- Censorship · ×1
+- Central · ×1
+- Central District of California · ×1
+- Certifications · ×1
+- Challenger · ×1
+- Chamorros · ×1
+- Chandra X-ray Observatory · ×1
+- Charles J. Pedersen · ×1
+- Cherry Chevapravatdumrong · ×1
+- Chicago · ×1
+- Chicago Symphony Orchestra · ×1
+- Chief of Staff of the United States Army · ×1
+- Chifa · ×1
+- Chile · ×1
+- Chilean · ×1
+- China · ×1
+- Chinatown · ×1
+- Chinatown Lists of Chinatowns · ×1
+- Chinatowns · ×1
+- Chinese · ×1
+- Chinese American · ×1
+- Chinese American Citizens Alliance · ×1
+- Chinese American Museum DC · ×1
+- Chinese Community Center · ×1
+- Chinese Congress on World Evangelization · ×1
+- Chinese Consolidated Benevolent Association · ×1
+- Chinese Empire Reform Association · ×1
+- Chinese Exclusion Repeal Act · ×1
+- Chinese Fables and Folk Stories · ×1
+- Chinese Fuzhounese · ×1
+- Chinese Hand Laundry Alliance · ×1
+- Chinese Historical Society of America · ×1
+- Chinese Historical Society of Southern California · ×1
+- Chinese Latin American cuisine · ×1
+- Chinese Methodist Church in Australia · ×1
+- Chinese Music Society of North America · ×1
+- Chinese Society Halls on Maui · ×1
+- Chinese Staff and Workers' Association · ×1
+- Chinese Students and Scholars Association · ×1
+- Chinese as a foreign language · ×1
+- Chinese ethnicity · ×1
+- Chinese for Affirmative Action · ×1
+- Chinese intelligence activity abroad · ×1
+- Chinese police overseas service stations · ×1
+- Chinese–Hawaiian · ×1
+- Chippendales · ×1
+- Christianity · ×1
+- Christopher Savoie · ×1
+- Chuck · ×1
+- Cincinnati · ×1
+- Cinema · ×1
+- Cisco · ×1
+- Cities · ×1
+- Citigroup · ×1
+- Citizen Power Initiatives for China · ×1
+- City Attorney of San Francisco · ×1
+- City College of New York · ×1
+- City University of New York · ×1
+- Clara Elizabeth Chan Lee · ×1
+- Climate · ×1
+- Coding Bootcamps · ×1
+- Cognizant · ×1
+- Colombian · ×1
+- Colorado · ×1
+- Columbia · ×1
+- Community · ×1
+- Companies · ×1
+- Comptroller of New York City · ×1
+- Computer Associates International · ×1
+- Computer Information Researcher · ×1
+- Computer Programming Languages · ×1
+- Concertmaster · ×1
+- Confucius Institute Criticism · ×1
+- Congolese · ×1
+- Connecticut Attorney General · ×1
+- Connecticut House of Representatives · ×1
+- Connecticut State Senate · ×1
+- Conscription · ×1
+- Constitution · ×1
+- Constitution Additional Articles · ×1
+- Consumer Health Data Privacy Policy · ×1
+- Contact · ×1
+- Contributions to the Field · ×1
+- Cookie Settings · ×1
+- Coptic · ×1
+- Cornish · ×1
+- Cossack · ×1
+- Counties · ×1
+- Court of Appeals for the D.C. Circuit · ×1
+- Court of Appeals for the Fifth Circuit · ×1
+- Cranston · ×1
+- Crashlytics · ×1
+- Cravity · ×1
+- Crime · ×1
+- Criticism · ×1
+- Croatian · ×1
+- Cuba · ×1
+- Cuban · ×1
+- Cuisine · ×1
+- Cultural history Dance history · ×1
+- Culture · ×1
+- Cyber Civil Rights Initiative · ×1
+- Cybernary · ×1
+- Cypriot · ×1
+- Czech · ×1
+- DC · ×1
+- DNI · ×1
+- Dahon · ×1
+- Dallas-Fort Worth Richardson · ×1
+- Dance · ×1
+- Daniel Chonghan Hong · ×1
+- Danish · ×1
+- Danish Dominican Dominiquais Dutch Dutch West Indian · ×1
+- Data Science · ×1
+- Dawen · ×1
+- De-Sinicization · ×1
+- Deadpool · ×1
+- Deforestation · ×1
+- Deftones · ×1
+- Deliveroo · ×1
+- Deloitte · ×1
+- Democratic National Committee · ×1
+- Democratic Republic of Congo · ×1
+- Demographics · ×1
+- Denmark · ×1
+- Denver · ×1
+- Department of Veterans Affairs · ×1
+- Desire · ×1
+- Dessert · ×1
+- Detroit · ×1
+- Dexter · ×1
+- Diageo · ×1
+- Disqus · ×1
+- Distinguished Service Cross · ×1
+- Do Not Sell or Share My Personal Information · ×1
+- Doctorate Programs · ×1
+- Doctorate Programs in IT · ×1
+- Dollar · ×1
+- Dominican · ×1
+- Dominiquais · ×1
+- DoorDash · ×1
+- Downsizing · ×1
+- Dragnet · ×1
+- Dragon boat Dragon Boat Festival · ×1
+- Drama · ×1
+- Dutch · ×1
+- ER · ×1
+- Earthquakes · ×1
+- East · ×1
+- East and Southeast Asians · ×1
+- Eastern · ×1
+- Economy · ×1
+- Ecuadorian · ×1
+- Ecuadorian Egyptian English Equatoguinean Eritrean Estonian · ×1
+- Ed Lu · ×1
+- Edgemont · ×1
+- Edison · ×1
+- Edmonston · ×1
+- Education · ×1
+- Egypt · ×1
+- Egyptian · ×1
+- Elections · ×1
+- Eli Lilly Award in Biological Chemistry · ×1
+- Elle · ×1
+- Elmelindo Rodrigues Smith · ×1
+- Emblem · ×1
+- Emmy · ×1
+- Endemic species / Protected species · ×1
+- Energy · ×1
+- Eng Suey Sun Association · ×1
+- English · ×1
+- Enron · ×1
+- Equatoguinean · ×1
+- Eritrean · ×1
+- Estonian · ×1
+- Ethiopia · ×1
+- Ethnic · ×1
+- Europe · ×1
+- Events · ×1
+- Everything Everywhere All at Once · ×1
+- Executive Office of the President · ×1
+- Expats · ×1
+- Exports · ×1
+- EyeWire · ×1
+- F4 · ×1
+- FIDE · ×1
+- FRS · ×1
+- FTAs · ×1
+- FTX · ×1
+- Facebook · ×1
+- Faroese · ×1
+- Fashion · ×1
+- Fazlur Rahman Khan · ×1
+- FedEx · ×1
+- Federal Emergency Management Agency · ×1
+- Federal Reserve Bank of New York · ×1
+- Festivals · ×1
+- Fiji · ×1
+- Fijian · ×1
+- Filipino · ×1
+- Film · ×1
+- Finland · ×1
+- Finnish · ×1
+- Fisher College of Business · ×1
+- Fishing · ×1
+- Fitbit · ×1
+- Flags · ×1
+- FlashForward · ×1
+- Flex · ×1
+- Floriculture · ×1
+- Florida North Miami Beach · ×1
+- Florida State University · ×1
+- Flower · ×1
+- Fluoxetine · ×1
+- Flushing · ×1
+- Flyleaf · ×1
+- Football · ×1
+- Footballers · ×1
+- Forestry · ×1
+- Fortinet · ×1
+- France · ×1
+- Franklin Chang-Diaz · ×1
+- French · ×1
+- French-Canadian · ×1
+- Friends · ×1
+- Frisian · ×1
+- Fula · ×1
+- Fuzhou · ×1
+- Fuzhounese · ×1
+- GECAS · ×1
+- GFP · ×1
+- GOT7 · ×1
+- Gabonese · ×1
+- Gabriella Sarmiento Wilson · ×1
+- Galician · ×1
+- Gambian · ×1
+- Gambling · ×1
+- Gardena · ×1
+- Garifuna · ×1
+- Garmin · ×1
+- Gayle Garner Roski School of Art and Design · ×1
+- Geography · ×1
+- Geomagic · ×1
+- George I. Fujimoto · ×1
+- German · ×1
+- Germany · ×1
+- Ghana · ×1
+- Ghanaian · ×1
+- Girls Who Code · ×1
+- Glassdoor · ×1
+- Glee · ×1
+- Google · ×1
+- Gordon Pai'ea Chung-Hoon · ×1
+- Got7 · ×1
+- Government · ×1
+- Government Politics Economy · ×1
+- Greek · ×1
+- Greenlandic · ×1
+- Grenadian · ×1
+- Guam · ×1
+- Guatemalan · ×1
+- Guide Guide to Coding Bootcamp Programs August 9 · ×1
+- Guinean · ×1
+- Gujarati · ×1
+- Guyana · ×1
+- Guyanese · ×1
+- HLN · ×1
+- HTC · ×1
+- Haiti · ×1
+- Haitian · ×1
+- Hakka · ×1
+- Hakkas · ×1
+- Hanban · ×1
+- Hans · ×1
+- Har Gobind Khorana · ×1
+- Harish-Chandra · ×1
+- Harold & Kumar Go to White Castle · ×1
+- Hartford · ×1
+- Harvard · ×1
+- Harvard T.H. Chan School of Public Health · ×1
+- Hawaii · ×1
+- Hawaii Rainbow Wahine volleyball team · ×1
+- Health Information Technician · ×1
+- Healthcare · ×1
+- Heroes · ×1
+- Hindu · ×1
+- Hispanos · ×1
+- Historiography · ×1
+- History of Chinese Americans · ×1
+- Hmong · ×1
+- Hokkien · ×1
+- Hoklo · ×1
+- Hoklos · ×1
+- Hollywood · ×1
+- Home · ×1
+- Honduran · ×1
+- Hongkonger · ×1
+- Honolulu · ×1
+- Hook · ×1
+- Hotmail · ×1
+- House of Representatives · ×1
+- Houston · ×1
+- Hui Cao · ×1
+- Hulk · ×1
+- Hungarian · ×1
+- Hunting · ×1
+- IAMMEDIC · ×1
+- IBM · ×1
+- IFBB · ×1
+- Ibibio · ×1
+- Icelandic · ×1
+- Idaho · ×1
+- Igbo · ×1
+- Illinois · ×1
+- Illinois Department of Veterans Affairs · ×1
+- Immigration · ×1
+- Immigration and Nationality Act of 1965 · ×1
+- India · ×1
+- Indian · ×1
+- Indian Indo-Caribbean · ×1
+- Indian-American · ×1
+- Indiana Jones and the Temple of Doom · ×1
+- Indo-Caribbean · ×1
+- Indo-Fijian · ×1
+- Indonesia · ×1
+- Indonesia Benteng Chinese · ×1
+- Indonesian · ×1
+- Infantryman · ×1
+- Inseparable · ×1
+- Instacart · ×1
+- Institute for Defense Analyses · ×1
+- Insys · ×1
+- Intelligence · ×1
+- International Mathematical Olympiad · ×1
+- International Tennis Hall of Fame · ×1
+- International recognition of Taiwan · ×1
+- Internment of Japanese Americans · ×1
+- Inventions and discoveries · ×1
+- Iran · ×1
+- Iranian · ×1
+- Iraqi · ×1
+- Ireland · ×1
+- Irish · ×1
+- Islam · ×1
+- Islands · ×1
+- Israel · ×1
+- Israeli · ×1
+- Italian · ×1
+- Italy · ×1
+- Ivorian · ×1
+- JSTOR · ×1
+- Jabbawockeez · ×1
+- Jagdish Natwarlal Bhagwati · ×1
+- Jamaica · ×1
+- Jamaican · ×1
+- Jamaican Japanese Jews Jordanian · ×1
+- James Beard Foundation Award · ×1
+- Japan · ×1
+- Japanese · ×1
+- Japanese American internment · ×1
+- Japanese Baseball Hall of Fame · ×1
+- Japanese in Hawaii · ×1
+- Japanese-American · ×1
+- Jeopardy! · ×1
+- Jet Propulsion Laboratory · ×1
+- Jewish · ×1
+- Jews · ×1
+- Jobs in Computer Science · ×1
+- Jook-sing · ×1
+- Jordanian · ×1
+- Journal of Asian American Studies · ×1
+- Judaism · ×1
+- Judge Advocate General of the Army · ×1
+- Juilliard String Quartet · ×1
+- KARA · ×1
+- KMT · ×1
+- Kalmyk · ×1
+- Kam Wah Chung & Co. Museum · ×1
+- Kamonegi · ×1
+- Kanakanavu · ×1
+- Kansas House of Representatives · ×1
+- Kaposi's sarcoma-associated herpesvirus · ×1
+- Karen · ×1
+- Kashubian · ×1
+- Kavalan · ×1
+- Kazakh · ×1
+- Kazakhstan · ×1
+- Kelis · ×1
+- Kenya · ×1
+- Kenyan · ×1
+- Keshi · ×1
+- KeyKool · ×1
+- Kickstarter · ×1
+- Kiguma Jack Murata · ×1
+- Kleiner · ×1
+- Kokang · ×1
+- Kongsi · ×1
+- Korea · ×1
+- Korean · ×1
+- Korean American Journalists Association · ×1
+- Korean in Hawaii · ×1
+- Kurdish · ×1
+- Kuwaiti · ×1
+- Kyrgyz · ×1
+- Kyrgyzstan · ×1
+- Kyung J. Kwon-Chung · ×1
+- LGBT · ×1
+- LPGA · ×1
+- LTC · ×1
+- Laguna Woods church shooting · ×1
+- Lakes · ×1
+- Language and overseas Chinese communities · ×1
+- Laos · ×1
+- Laotian · ×1
+- Largest · ×1
+- Late Show with David Letterman · ×1
+- Latvian · ×1
+- Law · ×1
+- Learn More · ×1
+- Learn how and when to remove this message · ×1
+- Lebanese · ×1
+- LegalZoom · ×1
+- Legislation · ×1
+- Legislation on Chinese Indonesians · ×1
+- Lesotho · ×1
+- Liberian · ×1
+- Libya · ×1
+- Libyan · ×1
+- Liechtensteiner · ×1
+- Lieutenant Governor of Delaware · ×1
+- Lieutenant Governor of Guam · ×1
+- Lieutenant Governor of Hawaii · ×1
+- Life360 · ×1
+- Lime · ×1
+- Ling Qi · ×1
+- LinkExchange · ×1
+- LinkedIn · ×1
+- Linksys · ×1
+- List · ×1
+- List of Asian American astronauts · ×1
+- List of Asian American jurists · ×1
+- List of Asian-American writers · ×1
+- List of Bangladeshi Americans · ×1
+- List of British Chinese people · ×1
+- List of Burmese Americans · ×1
+- List of Cambodian Americans · ×1
+- List of Chinese American associations · ×1
+- List of Chinese Americans · ×1
+- List of Chinese diaspora people · ×1
+- List of Filipino Americans · ×1
+- List of Indian Americans · ×1
+- List of Indonesian Americans · ×1
+- List of Japanese Americans · ×1
+- List of Korean Americans · ×1
+- List of Laotian Americans · ×1
+- List of Malaysians of Chinese descent · ×1
+- List of Pakistani Americans · ×1
+- List of Sri Lankan Americans · ×1
+- List of Taiwanese Americans · ×1
+- List of Vietnamese Americans · ×1
+- List of administrative divisions · ×1
+- List of foreign politicians of Chinese descent · ×1
+- List of heads of state and government of Chinese descent · ×1
+- List of naturalised Olympic table tennis players from China · ×1
+- Lists · ×1
+- Literature · ×1
+- Lithuanian · ×1
+- Locke · ×1
+- London · ×1
+- Los Angeles Chinese massacre of 1871 · ×1
+- Los Angeles County Sheriff's Department · ×1
+- Los Angeles San Gabriel Valley · ×1
+- Lost · ×1
+- Louisiana · ×1
+- Love · ×1
+- Lucent · ×1
+- Lung Kong Tin Yee Association · ×1
+- Luxembourg · ×1
+- Lynching · ×1
+- Lynja · ×1
+- MADtv · ×1
+- MIS · ×1
+- MIT · ×1
+- MSNBC · ×1
+- MSS · ×1
+- MVP · ×1
+- Maangchi · ×1
+- Macanese · ×1
+- Macedonian · ×1
+- Machi · ×1
+- Madagascar · ×1
+- Mako · ×1
+- Malawi · ×1
+- Malawian · ×1
+- Malayali · ×1
+- Malaysia · ×1
+- Malaysian · ×1
+- Malden · ×1
+- Maldivian · ×1
+- Mali · ×1
+- Malian · ×1
+- Maltese · ×1
+- Maluku · ×1
+- Mandarin · ×1
+- Manhattan · ×1
+- Manx · ×1
+- Mark L. Polansky · ×1
+- Marshallese · ×1
+- Marvel · ×1
+- Marvell Technology Group · ×1
+- Maryland · ×1
+- Maryland Department of Labor · ×1
+- Maryland House of Delegates · ×1
+- Maryland Secretary of State · ×1
+- Masashi Yanagisawa · ×1
+- Masatsugu Suzuki · ×1
+- Massachusetts · ×1
+- Massachusetts Institute of Technology · ×1
+- Master's Degree · ×1
+- MasterCard · ×1
+- MasterChef · ×1
+- Materials Research Society · ×1
+- Mathematicians · ×1
+- Mauritanian · ×1
+- Mauritius · ×1
+- Medal for Distinguished Contribution to American Letters · ×1
+- Media · ×1
+- Melungeon · ×1
+- Member of the Legislative Yuan · ×1
+- Merkel cell polyomavirus · ×1
+- Metallica · ×1
+- Methodology · ×1
+- Mexican · ×1
+- Mexico · ×1
+- Michigan · ×1
+- Micronesian · ×1
+- Microsoft · ×1
+- Mien · ×1
+- Mighty Morphin Power Rangers · ×1
+- Mike Shinoda co-founder of Linkin Park · ×1
+- Military · ×1
+- Military History of Asian Americans · ×1
+- Military Intelligence Corps Hall of Fame · ×1
+- Mining · ×1
+- Miss California Outstanding Teen 2008 · ×1
+- Mississippi · ×1
+- Missouri · ×1
+- Model minority myth · ×1
+- Moldovan · ×1
+- Momoland · ×1
+- Mongolia · ×1
+- Mongolian · ×1
+- Montenegrin · ×1
+- Montville · ×1
+- Moroccan · ×1
+- Morocco · ×1
+- Most Diverse Computer Science Programs for 2022 · ×1
+- Most Influential Women in Computer Science · ×1
+- Motocross · ×1
+- Motorola · ×1
+- Mountains · ×1
+- Mozambique · ×1
+- Mulan · ×1
+- Multiracial Americans · ×1
+- Multiracial Americans Afro-Asian · ×1
+- Museum of Chinese in America · ×1
+- Museums · ×1
+- Music · ×1
+- Music Best-selling albums · ×1
+- Musicians · ×1
+- Myanmar · ×1
+- Métis · ×1
+- Māori · ×1
+- N.E.R.D · ×1
+- NASDAQ-100 · ×1
+- NBA · ×1
+- NBC · ×1
+- NCAA · ×1
+- NVIDIA · ×1
+- NY · ×1
+- NYU · ×1
+- Name · ×1
+- Namibia · ×1
+- Nanosys · ×1
+- NantHealth · ×1
+- Narinder Singh Kapany · ×1
+- Nathalie de Leon · ×1
+- National · ×1
+- National Academy of Sciences · ×1
+- National Air and Space Museum · ×1
+- National Book Award for Fiction · ×1
+- National Book Award for Young People's Literature · ×1
+- National Chung Hsing University · ×1
+- National Domestic Workers Alliance · ×1
+- National Football League · ×1
+- National Medal of Science · ×1
+- National Medal of Technology and Innovation · ×1
+- National Revolutionary Army · ×1
+- National Weather Service · ×1
+- National symbols People Society Culture · ×1
+- Natural language processing · ×1
+- Nautica · ×1
+- Naval Supply Systems Command · ×1
+- Ne-Yo · ×1
+- Nepalese · ×1
+- NerdWallet · ×1
+- Nergis Mavalvala · ×1
+- NetApp · ×1
+- NetScreen · ×1
+- Netherlands · ×1
+- Nevada · ×1
+- New Jersey General Assembly · ×1
+- New York City Comptroller · ×1
+- New York City Police Department · ×1
+- New York Philharmonic Orchestra · ×1
+- New York State Legislature · ×1
+- Newark · ×1
+- Newegg · ×1
+- Newsweek · ×1
+- Ngái · ×1
+- Nicaragua · ×1
+- Nicaraguan · ×1
+- Nichkhun · ×1
+- Nigeria · ×1
+- Nigerian · ×1
+- Nilanjan Chatterjee · ×1
+- No · ×1
+- Nobel Prize in Physics · ×1
+- Nobel Prize in Physiology or Medicine · ×1
+- Nokia · ×1
+- North · ×1
+- Northern · ×1
+- Norwegian · ×1
+- Nuevomexicano · ×1
+- Numbers · ×1
+- Nvidia · ×1
+- Nymphia · ×1
+- Nymphia Wind- Winner of RuPaul's drag race · ×1
+- O.A.R · ×1
+- OCA-Asian Pacific American Advocates · ×1
+- OIC · ×1
+- Oakland · ×1
+- Oceania · ×1
+- Octalysis · ×1
+- Okinawans in Hawaii · ×1
+- Olympic · ×1
+- One Country on Each Side · ×1
+- One in five · ×1
+- OpenTable · ×1
+- Opera · ×1
+- Opinion polling on Taiwanese identity · ×1
+- Oracle · ×1
+- Oregon · ×1
+- Oregon House of Representatives · ×1
+- Organic light-emitting diode · ×1
+- Organic solar cell · ×1
+- Organizations · ×1
+- Organizations for Asian American Students and Professionals · ×1
+- Oscar · ×1
+- Other · ×1
+- Others · ×1
+- Outline · ×1
+- Overseas Chinese Affairs Office · ×1
+- Overseas Chinese History Museum of China · ×1
+- Overseas Chinese University · ×1
+- Overseas Community Affairs Council · ×1
+- Overseas Taiwanese Australia · ×1
+- Overviews · ×1
+- Oz · ×1
+- P. F. Chang's China Bistro · ×1
+- Pacific Coast race riots of 1907 · ×1
+- Paiwan · ×1
+- Pakistan · ×1
+- Pakistani · ×1
+- Palau · ×1
+- Palauan · ×1
+- Palestinian · ×1
+- Panama · ×1
+- Panamanian · ×1
+- Panthay · ×1
+- Paperdoll · ×1
+- Papuan · ×1
+- Paraguayan · ×1
+- Paris · ×1
+- Parliament · ×1
+- Parsons School of Design · ×1
+- Pashtun · ×1
+- Pashu · ×1
+- Pearl Mitsu Sonoda · ×1
+- Pegula Sports and Entertainment · ×1
+- Pen15 · ×1
+- People · ×1
+- PepsiCo · ×1
+- Peranakan / Baba Nyonya / Straits Chinese · ×1
+- Peranakan / Baba Nyonya / Straits Chinese cuisine · ×1
+- Peru · ×1
+- Peruvian · ×1
+- Philadelphia · ×1
+- Philippines · ×1
+- Philosophy · ×1
+- Phoenix · ×1
+- Photographers · ×1
+- Photography · ×1
+- Pinkberry · ×1
+- Pinterest · ×1
+- Pittsburgh · ×1
+- Pittsburgh Squirrel Hill · ×1
+- Polish · ×1
+- Political status of Taiwan · ×1
+- Politics · ×1
+- Poreotics · ×1
+- Portal · ×1
+- Portland · ×1
+- Portugal · ×1
+- Portuguese · ×1
+- Power Rangers Lost Galaxy · ×1
+- Prehistory · ×1
+- Premier · ×1
+- President · ×1
+- President Office of the President · ×1
+- President pro tempore of the Senate · ×1
+- Primerica · ×1
+- Private · ×1
+- Propaganda · ×1
+- Prostitution · ×1
+- Providence · ×1
+- Pulitzer Prize for Music · ×1
+- Punjabi · ×1
+- Puyi · ×1
+- Puyuma · ×1
+- Qiaoxiang · ×1
+- Qualcomm · ×1
+- Quantum Hall effect · ×1
+- Queens · ×1
+- Quincy · ×1
+- Quora · ×1
+- R&B · ×1
+- Ramamurti Shankar · ×1
+- Rambo · ×1
+- RedOctane · ×1
+- Reddit · ×1
+- Regions · ×1
+- Religion · ×1
+- Resources · ×1
+- Richard K. Yamamoto · ×1
+- Richard Yuqi Zhao · ×1
+- Richardson · ×1
+- Rivers · ×1
+- Robinhood · ×1
+- Rock and Roll Hall of Fame · ×1
+- Rockville · ×1
+- Rodney James Takashi Yano · ×1
+- Roman Catholic Diocese of Orange · ×1
+- Romani · ×1
+- Romani Romanian Russian Rusyn · ×1
+- Romania · ×1
+- Romanian · ×1
+- Royal Society of Chemistry · ×1
+- RuPaul's · ×1
+- RuPaul's Drag Race season 16 · ×1
+- Rugrats · ×1
+- Rukai · ×1
+- Runt · ×1
+- Russia · ×1
+- Russia Soviet deportations · ×1
+- Russian · ×1
+- Rusyn · ×1
+- Réunion · ×1
+- S. R. Srinivasa Varadhan · ×1
+- SAT · ×1
+- SEAL · ×1
+- SNSD · ×1
+- STS-106 · ×1
+- STS-107 · ×1
+- STS-108 · ×1
+- STS-111 · ×1
+- STS-116 · ×1
+- STS-120 · ×1
+- STS-122 · ×1
+- STS-127 · ×1
+- STS-34 · ×1
+- STS-46 · ×1
+- STS-50 · ×1
+- STS-51-B · ×1
+- STS-51-C · ×1
+- STS-51-L · ×1
+- STS-60 · ×1
+- STS-61-C · ×1
+- STS-65 · ×1
+- STS-72 · ×1
+- STS-75 · ×1
+- STS-84 · ×1
+- STS-87 · ×1
+- STS-91 · ×1
+- STS-92 · ×1
+- STS-98 · ×1
+- SVP · ×1
+- Saaroa · ×1
+- Saisiyat · ×1
+- Sakizaya · ×1
+- Salem · ×1
+- Salon.com · ×1
+- Salvadoran · ×1
+- Sammarinese · ×1
+- Samoa · ×1
+- Samoan · ×1
+- Samuel C. C. Ting · ×1
+- Samuel Chao Chung Ting · ×1
+- San Antonio City Council · ×1
+- San Antonio City Councilor · ×1
+- San Francisco Bay San Francisco Chinatown · ×1
+- San Francisco Board of Supervisors · ×1
+- San Francisco Police Department · ×1
+- San Francisco riot of 1877 · ×1
+- SanDisk · ×1
+- Sangley · ×1
+- Saudi · ×1
+- Saweetie · ×1
+- Science and technology · ×1
+- Scientists · ×1
+- Scotch-Irish · ×1
+- Scottish · ×1
+- SeaTac · ×1
+- Seals · ×1
+- Seattle · ×1
+- Seattle-Tacoma · ×1
+- Second Lady of the United States · ×1
+- Secretary of State of California · ×1
+- Secretary of Transportation · ×1
+- Secretary of Veterans Affairs · ×1
+- Secretary-General · ×1
+- Secularism · ×1
+- Sedition · ×1
+- See All · ×1
+- Seediq · ×1
+- Selfie · ×1
+- Senegal · ×1
+- Senegalese · ×1
+- Serbia · ×1
+- Serbian · ×1
+- Severance · ×1
+- Seychelles · ×1
+- Shadowhunters · ×1
+- Shang-Chi and the Legend of the Ten Rings · ×1
+- Shiing-Shen Chern · ×1
+- Shing02 · ×1
+- Shinto · ×1
+- Shippoku · ×1
+- ShoeDazzle · ×1
+- Shunza · ×1
+- Sicilian · ×1
+- Silicon Storage Technology · ×1
+- Simon's Rock College of Bard · ×1
+- Sindhi · ×1
+- Singapore · ×1
+- Singapore Chinese nationals · ×1
+- Singaporean · ×1
+- Singers · ×1
+- Sinitic · ×1
+- Sino-Native · ×1
+- Sitemap · ×1
+- Slovak · ×1
+- Slovene · ×1
+- Smoking · ×1
+- Snakehead · ×1
+- Snapchat · ×1
+- Social Security Advisory Board · ×1
+- Society · ×1
+- Society of Photo-Optical Instrumentation Engineers · ×1
+- Solicitor General of Texas · ×1
+- Solicitor General of the United States · ×1
+- Somali · ×1
+- Sonoma Mountain Zen Center · ×1
+- Sony Pictures Entertainment · ×1
+- Sony Pictures Television · ×1
+- Sorbian · ×1
+- Soundgarden · ×1
+- South · ×1
+- Southeast · ×1
+- Southern · ×1
+- Southern District of California · ×1
+- Space Shuttle Challenger · ×1
+- Space Shuttle Columbia · ×1
+- Spain · ×1
+- Spanish · ×1
+- Special non-state-to-state relations · ×1
+- Spider-Man · ×1
+- Spokane · ×1
+- Sports · ×1
+- Squatting · ×1
+- Stanford · ×1
+- Star Trek V-The Final Frontier · ×1
+- Starbucks · ×1
+- Starliner Crewed Flight Test · ×1
+- Steel · ×1
+- Stereotypes East and Southeast Asians · ×1
+- Subrahmanyan Chandrasekhar · ×1
+- Sudanese · ×1
+- Superlatives · ×1
+- Superstitions · ×1
+- Superstitions Kuai Kuai culture · ×1
+- Supreme Court of California · ×1
+- Surfing · ×1
+- Surgeon General of the United States · ×1
+- Suriname · ×1
+- Surinamese · ×1
+- Survivor · ×1
+- Sweden · ×1
+- Swedish · ×1
+- Swiss · ×1
+- Sybase · ×1
+- Symphony Technology Group · ×1
+- Synnex · ×1
+- Syntel · ×1
+- Syrian · ×1
+- Systems Analyst · ×1
+- T-Beauty · ×1
+- TIME · ×1
+- TLC · ×1
+- Tacoma · ×1
+- Tagged · ×1
+- Taiwan · ×1
+- Taiwan Semiconductor Manufacturing Company · ×1
+- Taiwan independence movement · ×1
+- Taiwan under Japanese rule · ×1
+- Taiwan under Japanese rule resistance · ×1
+- Taiwanese · ×1
+- Taiwanese indigenous peoples · ×1
+- Taiwanese indigenous peoples List · ×1
+- Taiwanese television history · ×1
+- Tajik · ×1
+- Takashi Hoshizaki · ×1
+- Tallahassee · ×1
+- Tamil · ×1
+- Tammy · ×1
+- Tanzania · ×1
+- Tanzanian · ×1
+- Taxation · ×1
+- Taylor Gun-Jin Wang · ×1
+- Tea · ×1
+- Tejanos · ×1
+- Telecommunications · ×1
+- Television · ×1
+- Television Golden Bell Awards · ×1
+- Telugu · ×1
+- Terms of Service · ×1
+- Texas · ×1
+- Texas House of Representatives · ×1
+- Textile · ×1
+- Thai · ×1
+- Thailand · ×1
+- Thao · ×1
+- The Bonesetter's Daughter · ×1
+- The Collected Schizophrenias · ×1
+- The Fast and the Furious · ×1
+- The Hartford Financial Services Group · ×1
+- The People I've Slept With · ×1
+- TheMuslimGuy · ×1
+- Theater · ×1
+- This list may not reflect recent changes · ×1
+- Tiananmen Square protests of 1989 · ×1
+- Tibetan · ×1
+- Time · ×1
+- Timeline · ×1
+- Timor-Leste · ×1
+- Timorese · ×1
+- Today · ×1
+- Togolese · ×1
+- Toichiro Kinoshita · ×1
+- Tong · ×1
+- Tonga · ×1
+- Tongan · ×1
+- Tongmenghui · ×1
+- Tony · ×1
+- Topics · ×1
+- Toronto · ×1
+- Tourism · ×1
+- Transamerica Corporation · ×1
+- Transformers · ×1
+- Transnational lawfare by China · ×1
+- Transnational repression by China · ×1
+- Transportation · ×1
+- Triad · ×1
+- Triads · ×1
+- Trinh Xuan Thuan · ×1
+- Trinidadian and Tobagonian · ×1
+- Trivium · ×1
+- Tsou · ×1
+- Tu Chen · ×1
+- Tunisian · ×1
+- Turkey · ×1
+- Turkish · ×1
+- Turkmen · ×1
+- Twitch · ×1
+- Twitter · ×1
+- U-KISS · ×1
+- U.S. Attorney for the District of Columbia · ×1
+- U.S. Deputy Secretary of Labor · ×1
+- U.S. Figure Skating Championships · ×1
+- U.S. Immigration and Customs Enforcement · ×1
+- U.S. Marine Corps Reserves · ×1
+- U.S. Public Health Service · ×1
+- U.S. Secretary of Transportation · ×1
+- U.S. Special Operations Command · ×1
+- UCLA · ×1
+- USC · ×1
+- Uganda · ×1
+- Ugandan · ×1
+- Ugandan Ukrainian Uruguayan Uzbek Uyghur · ×1
+- Ukrainian · ×1
+- Unbreakable Kimmy Schmidt · ×1
+- Uncategorized Best Online Coding Bootcamps August 6 · ×1
+- Under Secretary of Defense for Personnel and Readiness · ×1
+- Under Secretary of Defense for Research and Engineering · ×1
+- Unfabulous · ×1
+- United International Bank · ×1
+- United Nations Economic and Social Council · ×1
+- United States Ambassador to China · ×1
+- United States American-born Chinese · ×1
+- United States Army Air Forces · ×1
+- United States Army Reserve · ×1
+- United States Assistant Attorney General · ×1
+- United States Association of Chinese Schools · ×1
+- United States Attorney for the District of New Mexico · ×1
+- United States Circuit Judge · ×1
+- United States Coast Guard Academy · ×1
+- United States Court of Appeals for the Federal Circuit · ×1
+- United States Court of Appeals for the Fifth Circuit · ×1
+- United States Court of Appeals for the Ninth Circuit · ×1
+- United States Cyber Command · ×1
+- United States Fourth Fleet · ×1
+- United States Naval Academy · ×1
+- United States Pacific Command · ×1
+- United States Secretary of Commerce · ×1
+- United States Secretary of Energy · ×1
+- United States Secretary of Labor · ×1
+- United States Secretary of the Navy · ×1
+- United States Trade Representative · ×1
+- United States Under Secretary of the Navy · ×1
+- United States district court · ×1
+- United States national team · ×1
+- United States v. Wong Kim Ark · ×1
+- University of California · ×1
+- University of Illinois at Chicago · ×1
+- University of Illinois at Urbana–Champaign · ×1
+- University of Louisville Brandeis School of Law · ×1
+- University of North Carolina at Chapel Hill · ×1
+- University of Texas Southwestern Medical Center · ×1
+- Uruguay · ×1
+- Uruguayan · ×1
+- Utah House of Representatives · ×1
+- Uyghur · ×1
+- Uzbek · ×1
+- V.I.P · ×1
+- Vancouver · ×1
+- Vaudeville · ×1
+- Venezuela · ×1
+- Venezuelan · ×1
+- Venezuelan Vietnamese Vincentian Virgin Islander · ×1
+- Venkatesh Narayanamurti · ×1
+- Venkatraman Ramakrishnan · ×1
+- Vice President of the Republic of China · ×1
+- Vietnam · ×1
+- Vietnam Veterans Memorial · ×1
+- Vietnamese · ×1
+- ViewSonic · ×1
+- Vijay Balasubramanian · ×1
+- Villainous · ×1
+- Vimeo · ×1
+- Vincentian · ×1
+- ViolaWWW · ×1
+- Virgin Galactic Unity 22 · ×1
+- Virginia · ×1
+- Virginia Secretary of Commerce · ×1
+- Vizio · ×1
+- Volcanoes · ×1
+- WCBS-TV · ×1
+- WPIX-TV · ×1
+- WWE · ×1
+- Waishengren · ×1
+- Washington · ×1
+- Washington House of Representatives · ×1
+- Water supply and sanitation · ×1
+- Wayfair · ×1
+- Wayne State University Law School · ×1
+- WeWork · ×1
+- Wealthiest · ×1
+- WebEx · ×1
+- Webex · ×1
+- Weeds · ×1
+- Welsh · ×1
+- West · ×1
+- Western · ×1
+- Westminster · ×1
+- Whiplash · ×1
+- Whisky · ×1
+- White House Office of Health Reform · ×1
+- Wichita · ×1
+- WilmerHale · ×1
+- Wine · ×1
+- Winnemucca · ×1
+- Witchblade · ×1
+- Wolf Prize in Mathematics · ×1
+- Woman Airforce Service Pilot · ×1
+- Women · ×1
+- Women Airforce Service Pilot · ×1
+- Women in Computer Science · ×1
+- Worcester Foundation for Experimental Biology · ×1
+- Workday · ×1
+- Writers · ×1
+- X-Men · ×1
+- XFL · ×1
+- Xenophobia and racism related to the COVID-19 pandemic · ×1
+- Yahoo · ×1
+- Yahoo! · ×1
+- Yami · ×1
+- Yellapragada Subbarow · ×1
+- Yemeni · ×1
+- Yoruba · ×1
+- YouTube · ×1
+- Yugoslav · ×1
+- Yukiko Yamashita · ×1
+- Zambia · ×1
+- Zappos · ×1
+- Zappos.com · ×1
+- Zimbabwe · ×1
+- Zimbabwean · ×1
+- Zoom · ×1
+- Zoom Video Communications · ×1
+- Zscaler · ×1
+- Zuora · ×1
+- a 2009 speech · ×1
+- adding citations to reliable sources · ×1
+- adenosine triphosphate · ×1
+- admiral · ×1
+- articles · ×1
+- artificial intelligence · ×1
+- atomoxetine · ×1
+- banjo · ×1
+- beta-endorphin · ×1
+- biochemist · ×1
+- bioorganic · ×1
+- bodybuilder · ×1
+- books · ×1
+- brigadier general · ×1
+- by city and state · ×1
+- by location · ×1
+- cancer · ×1
+- captain · ×1
+- carbohydrate · ×1
+- cell · ×1
+- chaplain · ×1
+- chemistry · ×1
+- chief economist · ×1
+- chlortetracycline · ×1
+- choreographer · ×1
+- cinematographer · ×1
+- classical pianist · ×1
+- colonel · ×1
+- combined oral contraceptive pill · ×1
+- comic book artist · ×1
+- communicator · ×1
+- computer scientist · ×1
+- concertmaster · ×1
+- condensed matter physics · ×1
+- conscript · ×1
+- cuisine · ×1
+- current · ×1
+- cytochrome c · ×1
+- dapoxetine · ×1
+- data science · ×1
+- die in the line of duty · ×1
+- director · ×1
+- director of the National Security Agency · ×1
+- diversity in computer science · ×1
+- duloxetine · ×1
+- dynamic list · ×1
+- editing the page · ×1
+- electro house · ×1
+- evangelist · ×1
+- f · ×1
+- fashion designer · ×1
+- federal judge · ×1
+- feticide · ×1
+- fighter ace · ×1
+- fighter pilot · ×1
+- film producer · ×1
+- first birth control pill · ×1
+- first lieutenant · ×1
+- flag · ×1
+- flag officer · ×1
+- founded AI4ALL · ×1
+- fractional Quantum Hall effect · ×1
+- general · ×1
+- general officer · ×1
+- green fluorescent protein · ×1
+- growth hormone · ×1
+- gunnery sergeant · ×1
+- harmonic analysis · ×1
+- iiO · ×1
+- ill-fated · ×1
+- improve this article · ×1
+- in vitro fertilisation · ×1
+- investigative journalist · ×1
+- kung fu · ×1
+- laser cooling · ×1
+- lieutenant · ×1
+- lieutenant colonel · ×1
+- lieutenant general · ×1
+- lieutenant governor of New York State · ×1
+- loop quantum cosmology · ×1
+- loop quantum gravity · ×1
+- luteinizing hormone · ×1
+- major · ×1
+- major general · ×1
+- martial arts · ×1
+- mathematician · ×1
+- methotrexate · ×1
+- molecular beam epitaxy · ×1
+- more citations · ×1
+- mtvU · ×1
+- national · ×1
+- news · ×1
+- news reporter · ×1
+- newspapers · ×1
+- non-diffusing subcategory · ×1
+- objector · ×1
+- organic electronics · ×1
+- organic light-emitting diode · ×1
+- organic photovoltaic cell · ×1
+- overseas department · ×1
+- particle physics · ×1
+- physicist · ×1
+- pilot's license · ×1
+- pipa · ×1
+- poker · ×1
+- politics · ×1
+- population geneticist · ×1
+- prestressed concrete · ×1
+- private · ×1
+- private first class · ×1
+- proposed · ×1
+- quantum cascade lasers · ×1
+- radio journalist · ×1
+- rear admiral · ×1
+- reliable sources · ×1
+- removed · ×1
+- representation theory · ×1
+- resistance · ×1
+- restaurants · ×1
+- scholar · ×1
+- season 3 · ×1
+- second class · ×1
+- second lieutenant · ×1
+- sedition · ×1
+- semisimple Lie groups · ×1
+- sergeant first class · ×1
+- sergeant major · ×1
+- sheriff · ×1
+- shipping magnate · ×1
+- since 2002 · ×1
+- smooth jazz · ×1
+- soba · ×1
+- sociology · ×1
+- southeast Asian American · ×1
+- space tourist · ×1
+- staff sergeant · ×1
+- state governor · ×1
+- state senate · ×1
+- stem cell · ×1
+- stock car racing · ×1
+- sub-orbital · ×1
+- synthetic chemistry · ×1
+- tea culture · ×1
+- technical sergeant · ×1
+- technician fifth grade · ×1
+- topoisomerases · ×1
+- turntablist · ×1
+- two months earlier · ×1
+- woman of color · ×1
+- wrongly accused for espionage and then acquitted · ×1
+

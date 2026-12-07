@@ -1,0 +1,16 @@
+# Rejected from the numerical-root-finding-method Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Heron's method | Heron of Alexandria (suggested: leak) — Square-root method; plain Newton instance, which the scope excludes.
+- Horner's method (suggested: race) — Polynomial evaluation and deflation, not a root-finding method itself.
+- QR algorithm (suggested: race) — Eigenvalue algorithm; companion-matrix root finding is excluded.
+
+## 2026-12-07
+
+- evaluation with preprocessing (suggested: heisenbug) — Generic technique phrase, not a named method.
+- https://doi.org/10.1090/S0025-5718-1973-0329236-7 (suggested: heisenbug) — A DOI URL, not a method name.
+- https://doi.org/10.1145/321850.321860 (suggested: heisenbug) — A DOI URL, not a method name.
+- https://doi.org/10.1145/363067.363115 (suggested: heisenbug) — A DOI URL, not a method name.

@@ -1,0 +1,75 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## cms · Name a CMS or website builder
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- AndreaBreanna · ×1
+- AntoinefromPimcore · ×1
+- Archives · ×1
+- BLOX CMS · ×1
+- Computhink · ×1
+- Computing · ×1
+- Content management system · ×1
+- CorporateM · ×1
+- DB2 · ×1
+- GNU LGPL · ×1
+- Greenman · ×1
+- Haides.di · ×1
+- IBM Db2 · ×1
+- IBM FileNet Content Management · ×1
+- Jackmcbarn · ×1
+- List of content management frameworks · ×1
+- List of content management systems · ×1
+- List of web content management systems · ×1
+- MSSQL · ×1
+- NearlyFreeSpeech · ×1
+- PHP · ×1
+- Pimcore GitHub repository · ×1
+- PostgreSQL · ×1
+- ShalokShalom · ×1
+- Shaoshiva · ×1
+- Software · ×1
+- Template:Editnotices/Page/List of content management systems · ×1
+- Template:October · ×1
+- User:AntoinefromPimcore · ×1
+- Uziel302 · ×1
+- WP:COIRESPONSE · ×1
+- WP:PAID · ×1
+- WikiProjects · ×1
+- category · ×1
+- computers · ×1
+- computing · ×1
+- conflict of interest · ×1
+- content assessment · ×1
+- content management frameworks · ×1
+- content management system · ×1
+- contribs · ×1
+- digital asset management systems · ×1
+- edit request · ×1
+- editnotice · ×1
+- factual accuracy · ×1
+- http://livestreetcms.com/ · ×1
+- http://www.ilch.de/ · ×1
+- http://www.novius-os.org/en/ · ×1
+- http://zotonic.com/docs/0.9/dev/releasenotes/rel_0.9.4.html · ×1
+- https://en.wikipedia.org/wiki/TYPO3#Neos · ×1
+- https://github.com/livestreet/livestreet · ×1
+- https://www.neos.io/ · ×1
+- information technology · ×1
+- merged · ×1
+- mod perl · ×1
+- open-source software · ×1
+- project page · ×1
+- project's importance scale · ×1
+- proprietary software · ×1
+- provide attribution · ×1
+- servers · ×1
+- systems · ×1
+- systems science · ×1
+- talk · ×1
+- talk page · ×1
+- the discussion · ×1
+- this article · ×1
+- undeletion request · ×1
+- unsigned · ×1
+- web content management systems · ×1
+

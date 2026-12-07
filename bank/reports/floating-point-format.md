@@ -167,3 +167,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/floating-point-format.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): PMBus Linear-11, FP4, FP6.
+- Folded into an existing answer as an alias (8): x87 80-bit extended precision -> x87 extended, Quadruple precision -> binary128, __hip_fp8_e4m3 -> FP8 E4M3, __hip_fp8_e5m2 -> FP8 E5M2, x87 extended precision -> x87 extended, float16 -> binary16, float32 -> binary32, float64 -> binary64.
+- Rejected to design/inbox-rejected/floating-point-format.md: 6.
+- Left for you in the Inbox: 6 (3 unsure, 3 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): IEEE 754-2008 binary256, Double-extended.
+- Folded into an existing answer as an alias (4): IEEE 754-2008 binary128 -> binary128, IEEE 754-2008 binary16 -> binary16, IEEE 754-2008 decimal32 -> decimal32, IEEE 754-2008 decimal64 -> decimal64.
+- Rejected to design/inbox-rejected/floating-point-format.md: 14.
+- Left for you in the Inbox: 19 (4 unsure, 15 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,827 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## web-browser · Name a web browser
+- 1990s · ×1
+- 2000s · ×1
+- 2010s · ×1
+- 2020s · ×1
+- 2D Canvas · ×1
+- 3.1x · ×1
+- 3D Markup Language for Web · ×1
+- AI browser · ×1
+- ALIWEB · ×1
+- ALynx · ×1
+- AMSD Ariadna · ×1
+- AMosaic · ×1
+- AMosaic 1.0 · ×1
+- ANT Fresco · ×1
+- AOL · ×1
+- AOL Explorer · ×1
+- APNG · ×1
+- ARPANET · ×1
+- ASCII · ×1
+- AT&T Pogo · ×1
+- AT&T Yahoo! · ×1
+- About URI scheme · ×1
+- Access keys · ×1
+- Acid3 · ×1
+- Activate · ×1
+- Active · ×1
+- ActiveX · ×1
+- ActiveX Development Kit · ×1
+- Ad filtering · ×1
+- Address bar · ×1
+- Agora · ×1
+- AirMosaic · ×1
+- AirMosaic Internet in a Box · ×1
+- America Online · ×1
+- Amiga · ×1
+- AmigaOS · ×1
+- AmigaOS 4.x · ×1
+- Android · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Apple Macintosh · ×1
+- Apple Safari 9–10 · ×1
+- Arachne 1.0 · ×1
+- Arc 0.46–0.81 · ×1
+- Arc 0.85–1.21 · ×1
+- Arc 1.10-1.21.0 · ×1
+- Arc 1.21.1-Current · ×1
+- Arc 1.25–1.74 · ×1
+- Arc 1.77–1.126 · ×1
+- Argo · ×1
+- Ariadna · ×1
+- Asperger syndrome · ×1
+- Associative browsing · ×1
+- Atlas · ×1
+- Atom · ×1
+- Augmented browsing · ×1
+- Avast · ×1
+- Avast Software · ×1
+- BITNET · ×1
+- BMP · ×1
+- BOLT Browser · ×1
+- BSD · ×1
+- BSD-2-Clause · ×1
+- BSD-3-Clause · ×1
+- BT · ×1
+- Babel · ×1
+- Baidu · ×1
+- Baidu Browser · ×1
+- Baidu Mobile Browser · ×1
+- BeOS · ×1
+- Berners-Lee · ×1
+- BitTorrent · ×1
+- Blink · ×1
+- Blink -based · ×1
+- Bookmark · ×1
+- Bookmarks · ×1
+- Brand-X Browsers · ×1
+- Brave 0.13–0.19 · ×1
+- Brave 0.20–0.60 · ×1
+- Brave 0.61–1.1 · ×1
+- Brave 0.7–0.12 · ×1
+- Brave 1.19–1.33 · ×1
+- Brave 1.2–1.18 · ×1
+- Brave 1.34–1.46 · ×1
+- Brave 1.47–1.61 · ×1
+- Brave 1.62–1.73 · ×1
+- Brave 1.74–1.85 · ×1
+- Brave 1.86– · ×1
+- Browser · ×1
+- Browser engines · ×1
+- Browser extensions · ×1
+- Browser games · ×1
+- Browser security · ×1
+- Browser sniffing · ×1
+- Browser toolbar · ×1
+- Browser wars · ×1
+- Byte serving · ×1
+- CCleaner Browser · ×1
+- CERN · ×1
+- CM · ×1
+- CSS · ×1
+- CSS2.1 · ×1
+- Cake · ×1
+- Camino for macOS · ×1
+- Canvas fingerprinting · ×1
+- Caret navigation · ×1
+- Cascading Style Sheets · ×1
+- Category · ×1
+- ChatGPT Atlas · ×1
+- Chrome 108–120.0.6099.129 · ×1
+- Chrome 109–120 · ×1
+- Chrome 120–Current · ×1
+- Chrome 121–131 · ×1
+- Chrome 132–143 · ×1
+- Chrome 144– · ×1
+- Chrome 17–23 · ×1
+- Chrome 24–31 · ×1
+- Chrome 2–3 · ×1
+- Chrome 32–39 · ×1
+- Chrome 40–47 · ×1
+- Chrome 48–55 · ×1
+- Chrome 4–8 · ×1
+- Chrome 56–63 · ×1
+- Chrome 64–71 · ×1
+- Chrome 72–79 · ×1
+- Chrome 80–87 · ×1
+- Chrome 88–96 · ×1
+- Chrome 97–107 · ×1
+- Chrome 97–108 · ×1
+- Chrome 9–16 · ×1
+- Chromium Free and open source Beaker · ×1
+- Cobrowsing · ×1
+- Comodo Dragon · ×1
+- Comodo Dragon [ 8 ] · ×1
+- Comodo IceDragon · ×1
+- Comparison · ×1
+- Comparison lightweight · ×1
+- Comparison lightweight History List for Unix Usage share · ×1
+- Comparison of browser engines · ×1
+- Comparison of download managers · ×1
+- Comparison of lightweight web browsers · ×1
+- Comparison of web browsers · ×1
+- CompuServe · ×1
+- Cookies · ×1
+- Cookies third-party · ×1
+- Cornell Law School · ×1
+- Cross-browser testing · ×1
+- Cross-site leaks · ×1
+- Cyberjack · ×1
+- DOM · ×1
+- DOS Applications for Internet Use · ×1
+- DR-WebSpyder · ×1
+- DS · ×1
+- DS Lite · ×1
+- Daniel R. Tobias · ×1
+- Debian · ×1
+- Deepfish · ×1
+- Deepnet · ×1
+- Deepnet Explorer · ×1
+- Devices · ×1
+- Discontinued · ×1
+- DoD Secure Kiosk · ×1
+- DoH · ×1
+- DocZilla · ×1
+- Download management · ×1
+- DuckDuckGo · ×1
+- DuckDuckGo browser for macOS [ 6 ] · ×1
+- DuckDuckGo for Android and Windows · ×1
+- ECMAScript · ×1
+- EV · ×1
+- Ecosia · ×1
+- Ecosia Browser 1.0.0.31–Current · ×1
+- Edge Legacy · ×1
+- Edge [Legacy] · ×1
+- EdgeHTML · ×1
+- Elm · ×1
+- Email · ×1
+- Embrowser · ×1
+- Encryption · ×1
+- Eric Bina · ×1
+- Extensions · ×1
+- FOSS · ×1
+- FTP · ×1
+- Facebook · ×1
+- Features · ×1
+- File Transfer Protocol · ×1
+- Firefox 1.5 · ×1
+- Firefox 108–121.0 · ×1
+- Firefox 109–121 · ×1
+- Firefox 10–17 · ×1
+- Firefox 122–133 · ×1
+- Firefox 122–Current · ×1
+- Firefox 134–146 · ×1
+- Firefox 147– · ×1
+- Firefox 18–26 · ×1
+- Firefox 2 · ×1
+- Firefox 27–34 · ×1
+- Firefox 3 · ×1
+- Firefox 3.5 · ×1
+- Firefox 3.6 · ×1
+- Firefox 35–43 · ×1
+- Firefox 44–50 · ×1
+- Firefox 4–9 · ×1
+- Firefox 51–57 · ×1
+- Firefox 58–64 · ×1
+- Firefox 65–71 · ×1
+- Firefox 72–84 · ×1
+- Firefox 85–95 · ×1
+- Firefox 96–107 · ×1
+- Firefox 96–108 · ×1
+- Firefox ESR · ×1
+- Firefox Lite · ×1
+- Firefox for Android · ×1
+- Flock since version 3.0 · ×1
+- Flow · ×1
+- Flow browser · ×1
+- Fluid · ×1
+- Fooz Kids · ×1
+- Fork · ×1
+- Frames · ×1
+- Frecency · ×1
+- Free web browsers · ×1
+- Full text search · ×1
+- GIF · ×1
+- GNOME · ×1
+- GNU · ×1
+- GPL · ×1
+- GPL-2.0-only · ×1
+- GPL-3.0-only · ×1
+- GUI · ×1
+- Gazelle · ×1
+- Gears · ×1
+- Gecko · ×1
+- Gecko -based · ×1
+- General · ×1
+- Gnuzilla · ×1
+- Goanna-based · ×1
+- Gollum browser · ×1
+- Google · ×1
+- Google TV · ×1
+- Gopher · ×1
+- HEIF · ×1
+- HP-UX · ×1
+- HTML · ×1
+- HTML 5 form elements · ×1
+- HTML audio supported audio coding formats · ×1
+- HTML v5 · ×1
+- HTML video browser support · ×1
+- HTTP · ×1
+- HTTP Encryption · ×1
+- HTTP/2 · ×1
+- HTTP/3 · ×1
+- Haiku · ×1
+- HaikuOS · ×1
+- Happy Macintosh Developing Team · ×1
+- Headless browser · ×1
+- Helium · ×1
+- Helsinki University of Technology · ×1
+- History of the Internet · ×1
+- History of the World Wide Web · ×1
+- History of the web browser · ×1
+- History of web browsers · ×1
+- Home · ×1
+- HotJava · ×1
+- HtmlUnit · ×1
+- Huawei · ×1
+- HyTelnet · ×1
+- HyperCard · ×1
+- Hyperlinks · ×1
+- Hypertext Editing System · ×1
+- Håkon Wium Lie · ×1
+- IBM · ×1
+- IBM Home Page Reader · ×1
+- ICO · ×1
+- IDN · ×1
+- IE Mac · ×1
+- IE Tab · ×1
+- IE10 · ×1
+- IE9 · ×1
+- ILoo · ×1
+- INRIA · ×1
+- IPv6 · ×1
+- IRC · ×1
+- IceDragon · ×1
+- Iceape · ×1
+- Incremental search · ×1
+- IndexedDB · ×1
+- Intelligence Quotient · ×1
+- Internet Channel · ×1
+- Internet Explorer 1 · ×1
+- Internet Explorer 1.x · ×1
+- Internet Explorer 10 · ×1
+- Internet Explorer 11 · ×1
+- Internet Explorer 2 · ×1
+- Internet Explorer 3 · ×1
+- Internet Explorer 4 · ×1
+- Internet Explorer 4.0 · ×1
+- Internet Explorer 5 · ×1
+- Internet Explorer 5 for Macintosh · ×1
+- Internet Explorer 5.0 · ×1
+- Internet Explorer 6 · ×1
+- Internet Explorer 7 · ×1
+- Internet Explorer 8 · ×1
+- Internet Explorer 9 · ×1
+- Internet Explorer for Mac · ×1
+- Internet Explorer shell · ×1
+- Internet filter · ×1
+- Internet in a Box · ×1
+- Internet protocols · ×1
+- Iris · ×1
+- JPEG · ×1
+- Java · ×1
+- JavaScript · ×1
+- JavaScript Style Sheets · ×1
+- JavaScript WebAssembly · ×1
+- JioPages · ×1
+- K-Meleon with the IE Tab extension · ×1
+- K-MeleonCCF ME · ×1
+- K-Ninja · ×1
+- KDE · ×1
+- KHTML · ×1
+- KidZui · ×1
+- Kirix Strata · ×1
+- Konqueror 4 · ×1
+- Konqueror Embedded · ×1
+- LGPL · ×1
+- Layout engine · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Legal Information Institute · ×1
+- License · ×1
+- Line Mode · ×1
+- Line Mode Browser libwww · ×1
+- Links 2.0 · ×1
+- Links ELinks · ×1
+- Linux · ×1
+- List · ×1
+- List Comparison Category · ×1
+- List for Unix · ×1
+- List of augmented browsing software · ×1
+- List of search engines · ×1
+- List of web browsers · ×1
+- Lotus · ×1
+- Lua · ×1
+- Lunascape 6.0.1 · ×1
+- Lunascape 6.10–6.12 · ×1
+- Lunascape 6.13–6.15 · ×1
+- Lunascape 6.5 · ×1
+- Lunascape 6.7 · ×1
+- Lunascape 6.9 · ×1
+- Lunascape [ 3 ] · ×1
+- Lynx 2 · ×1
+- Lynx 2.0 · ×1
+- MIT · ×1
+- MPL-2.0 · ×1
+- MSHTML · ×1
+- MSHTML -based · ×1
+- MSN Explorer · ×1
+- MSN Program Viewer · ×1
+- Mac OS 8 · ×1
+- Mac OS 9 · ×1
+- Mac OS X · ×1
+- MacWWW · ×1
+- MacWeb · ×1
+- Maemo · ×1
+- Main article · ×1
+- Marc Andreessen · ×1
+- MathML · ×1
+- Maxthon 2 · ×1
+- Maxthon 3 · ×1
+- Maxthon 3.4 · ×1
+- Maxthon International Limited · ×1
+- Maxthon from version 3.0 to 5.0 · ×1
+- Me · ×1
+- MediaBrowser · ×1
+- Mercurial Communications · ×1
+- Mercury · ×1
+- Metabrowsing · ×1
+- Michael Bernadi · ×1
+- MicroB · ×1
+- Microsoft · ×1
+- Microsoft Edge 108–120.0.2210.61 · ×1
+- Microsoft Edge 109–120 · ×1
+- Microsoft Edge 121–131 · ×1
+- Microsoft Edge 121–Current · ×1
+- Microsoft Edge 132–143 · ×1
+- Microsoft Edge 144– · ×1
+- Microsoft Edge 20 · ×1
+- Microsoft Edge 38 · ×1
+- Microsoft Edge 40 · ×1
+- Microsoft Edge 42–44 · ×1
+- Microsoft Edge 44 · ×1
+- Microsoft Edge 79–87 · ×1
+- Microsoft Edge 88–96 · ×1
+- Microsoft Edge 97–107 · ×1
+- Microsoft Edge 97–108 · ×1
+- Microsoft Edge [ 9 ] · ×1
+- Microsoft Edge [Legacy] · ×1
+- Microsoft Edge [Legacy] [ 11 ] · ×1
+- Microsoft Research · ×1
+- Microsoft Windows · ×1
+- Microsoft [New] Edge · ×1
+- Midori before acquisition by Astian Foundation · ×1
+- Minuet · ×1
+- Miro · ×1
+- Mobile · ×1
+- Mobile browser · ×1
+- Mobile web browsers · ×1
+- MorphOS · ×1
+- Mosaic-CK · ×1
+- Mosaic/Mosaic Netscape/Netscape Navigator · ×1
+- Mothra · ×1
+- Mouse gesture · ×1
+- Mozilla · ×1
+- Mozilla 1.0 · ×1
+- Mozilla Firefox with the IE Tab extension · ×1
+- Mozilla Foundation · ×1
+- Mullvad · ×1
+- Multi- engine · ×1
+- Multimodal browser · ×1
+- NCSA · ×1
+- NCSA Telnet · ×1
+- NLS · ×1
+- NNTP · ×1
+- NPAPI · ×1
+- National Center for Supercomputing Applications · ×1
+- Navigator · ×1
+- Navipress · ×1
+- NeXT Computer · ×1
+- NeXTSTEP · ×1
+- NeoPlanet · ×1
+- NetCaptor · ×1
+- NetPositive · ×1
+- NetShark · ×1
+- NetSurf 1.2 · ×1
+- NetSurf 2.5 · ×1
+- NetSurf 2.9 · ×1
+- NetSurf 3.1 · ×1
+- Netscape 6 · ×1
+- Netscape 7 · ×1
+- Netscape Browser · ×1
+- Netscape Browser 8 · ×1
+- Netscape Browser 8 to Netscape Navigator 9 · ×1
+- Netscape Communications Corporation · ×1
+- Netscape Navigator 2 · ×1
+- Netscape Navigator 3 · ×1
+- Netscape Navigator 9 · ×1
+- Nicola Pellow · ×1
+- Nightingale · ×1
+- Nintendo · ×1
+- Nintendo DS Browser · ×1
+- No · ×1
+- No cost · ×1
+- Noah Wardrip-Fruin · ×1
+- Nokia Symbian · ×1
+- OCSP · ×1
+- OEMs · ×1
+- OS/2 · ×1
+- OS/2 Warp · ×1
+- OmniWeb 3 · ×1
+- OmniWeb 4 · ×1
+- OpenStep · ×1
+- OpenVMS · ×1
+- Opera 106-Current · ×1
+- Opera 107–115 · ×1
+- Opera 10–10.63 · ×1
+- Opera 116–125 · ×1
+- Opera 11–11.64 · ×1
+- Opera 126– · ×1
+- Opera 12–12.17 · ×1
+- Opera 15–18 · ×1
+- Opera 19–26 · ×1
+- Opera 2 · ×1
+- Opera 2.0 · ×1
+- Opera 2.1 · ×1
+- Opera 27–34 · ×1
+- Opera 3.0 · ×1
+- Opera 3.5–3.62 · ×1
+- Opera 35–42 · ×1
+- Opera 3–3.21 · ×1
+- Opera 43–49 · ×1
+- Opera 4–4.02 · ×1
+- Opera 50–57 · ×1
+- Opera 58–65 · ×1
+- Opera 5–5.12 · ×1
+- Opera 66–73 · ×1
+- Opera 6–6.1 · ×1
+- Opera 7 · ×1
+- Opera 7.5–7.55 · ×1
+- Opera 74–82 · ×1
+- Opera 7–7.3 · ×1
+- Opera 8 · ×1
+- Opera 83–93 · ×1
+- Opera 83–94 · ×1
+- Opera 8–8.54 · ×1
+- Opera 9.5–9.64 · ×1
+- Opera 94–106.0.4998.19 · ×1
+- Opera 95–106 · ×1
+- Opera 9–9.27 · ×1
+- Opera Neon · ×1
+- Opera Software · ×1
+- Opera [ 10 ] · ×1
+- Oracle PowerBrowser · ×1
+- Origyn · ×1
+- Orion · ×1
+- Orion Browser · ×1
+- Other · ×1
+- Otter · ×1
+- PDF · ×1
+- PNG · ×1
+- POSIX web browsers · ×1
+- Page zooming · ×1
+- Pale Moon 15.4–24.2 · ×1
+- Pale Moon 24.3–25.1 · ×1
+- Pale Moon 25.2–25.8 · ×1
+- Pale Moon 26.0–27.0 · ×1
+- Pale Moon 27.1–27.6 · ×1
+- Pale Moon 27.7–28.2 · ×1
+- Pale Moon 28.3–28.8 · ×1
+- Pale Moon 28.9–28.17 · ×1
+- Pale Moon 29.0–29.4 · ×1
+- Pale Moon 3.6 · ×1
+- Pale Moon 3.6.29–3.6.32 · ×1
+- Pale Moon 30.0–31.4 · ×1
+- Pale Moon 32.0–32.5 · ×1
+- Pale Moon 33.0–33.5 · ×1
+- Pale Moon 33.6–33.9 · ×1
+- Pale Moon 34.0– · ×1
+- Pale Moon 4–8 · ×1
+- PhantomJS · ×1
+- PirateBrowser · ×1
+- Plan 9 from Bell Labs · ×1
+- Pogo · ×1
+- Polyfill · ×1
+- Pop-up · ×1
+- PowerBrowser · ×1
+- PowerPC · ×1
+- Presto · ×1
+- Privacy mode · ×1
+- Private browsing · ×1
+- Prodigy · ×1
+- Prodigy Classic · ×1
+- Proprietary · ×1
+- Proprietary Amazon Silk · ×1
+- Protocols · ×1
+- Proxies · ×1
+- Proxy · ×1
+- Proxy auto-config · ×1
+- Public domain · ×1
+- Puffin · ×1
+- Pwn2Own · ×1
+- QQ · ×1
+- QUIC · ×1
+- Qihoo · ×1
+- Qihoo 360 mobile browsers · ×1
+- Qt WebEngine · ×1
+- Qt WebEngine Dooble · ×1
+- QtWebEngine · ×1
+- RISC OS web browsers · ×1
+- RSS · ×1
+- Redcore · ×1
+- Related topics · ×1
+- Rich editing · ×1
+- Rockmelt · ×1
+- SGML · ×1
+- SRWare · ×1
+- SSL · ×1
+- SVG · ×1
+- Safari 10 · ×1
+- Safari 10–11 · ×1
+- Safari 11 · ×1
+- Safari 11–12 · ×1
+- Safari 12 · ×1
+- Safari 12–13 · ×1
+- Safari 13 · ×1
+- Safari 13–14 · ×1
+- Safari 14 · ×1
+- Safari 15 · ×1
+- Safari 15.4–16.2 · ×1
+- Safari 16 · ×1
+- Safari 16.3–17.2 · ×1
+- Safari 17 · ×1
+- Safari 17.3–Current · ×1
+- Safari 18 · ×1
+- Safari 2 · ×1
+- Safari 26 · ×1
+- Safari 3 · ×1
+- Safari 4 · ×1
+- Safari 5 · ×1
+- Safari 6 · ×1
+- Safari 7 · ×1
+- Safari 8 · ×1
+- Safari 9 · ×1
+- Sailfish Browser · ×1
+- SalamWeb · ×1
+- Samsung · ×1
+- SeaMonkey 1.1 · ×1
+- SeaMonkey 2.0 · ×1
+- SeaMonkey 2.15–2.22 · ×1
+- SeaMonkey 2.1–2.4 · ×1
+- SeaMonkey 2.23–2.31 · ×1
+- SeaMonkey 2.32–2.39 · ×1
+- SeaMonkey 2.46–2.49 · ×1
+- SeaMonkey 2.53 · ×1
+- SeaMonkey 2.53.10.2 · ×1
+- Search engine · ×1
+- Search plugin · ×1
+- See what parts of DOM your browser supports · ×1
+- SerenityOS · ×1
+- Server 2003 · ×1
+- Server 2008 · ×1
+- Server 2008 R2 · ×1
+- Server 2012 · ×1
+- Server 2012 R2 · ×1
+- Server 2016 · ×1
+- Server 2019 · ×1
+- Server 2022 · ×1
+- Server 2025 · ×1
+- Servo · ×1
+- Silk · ×1
+- Site-specific browser · ×1
+- Site-specific browsing · ×1
+- Skweezer · ×1
+- SlimBrowser · ×1
+- SlimBrowser since version 10.0 · ×1
+- SlipKnot · ×1
+- SlipKnot 1.0 · ×1
+- Smart bookmark · ×1
+- Smart bookmarks · ×1
+- Solaris · ×1
+- Songbird · ×1
+- SpaceTime · ×1
+- Spatial navigation · ×1
+- Spell checking · ×1
+- Sputnik · ×1
+- Spyglass · ×1
+- StatCounter · ×1
+- Steel · ×1
+- Strata · ×1
+- Supermium · ×1
+- SurfWatch · ×1
+- Swiftfox · ×1
+- Symbian · ×1
+- System 7 · ×1
+- TCP · ×1
+- TCP/Connect II · ×1
+- TIFF · ×1
+- Tabbed browsing · ×1
+- Tabbing navigation · ×1
+- Tasman · ×1
+- Tcl · ×1
+- Ted Nelson · ×1
+- Teletext · ×1
+- Telnet · ×1
+- TenFourFox · ×1
+- Terms are defined below · ×1
+- Text-based web browser · ×1
+- Text-based web browsers · ×1
+- Text-to-speech · ×1
+- The NetSurf Developers · ×1
+- The Omni Group · ×1
+- Thomas R. Bruce · ×1
+- Tim Berners-Lee · ×1
+- Timeline · ×1
+- Timeline of web browsers · ×1
+- Tkhtml · ×1
+- Tor · ×1
+- Torch · ×1
+- Torch Browser · ×1
+- Tri-license · ×1
+- Trident · ×1
+- Tweet · ×1
+- Twitter · ×1
+- UC · ×1
+- USD · ×1
+- UUCP · ×1
+- UdiWWW · ×1
+- Uniform Resource Identifier · ×1
+- Unix · ×1
+- Usage share · ×1
+- Usage share of web browsers · ×1
+- Usenet · ×1
+- VMS · ×1
+- VMS Mosaic · ×1
+- Variant object · ×1
+- Verizon · ×1
+- Version · ×1
+- Version history for TLS/SSL support in web browsers · ×1
+- Version targeting · ×1
+- Videotex · ×1
+- View-source URI scheme · ×1
+- Viewdata · ×1
+- Virtual Reality Markup Language · ×1
+- Vision · ×1
+- Vista · ×1
+- Vivaldi 1.14–2.2 · ×1
+- Vivaldi 1.7–1.13 · ×1
+- Vivaldi 2.10–3.5 · ×1
+- Vivaldi 2.11–3.5 · ×1
+- Vivaldi 2.2–2.10 · ×1
+- Vivaldi 2.3–2.10 · ×1
+- Vivaldi 3.6–5.0 · ×1
+- Vivaldi 5.1–5.6 · ×1
+- Vivaldi 5.7–6.5 · ×1
+- Vivaldi 6.6-Current · ×1
+- Vivaldi 6.6–7.0 · ×1
+- Vivaldi 7.1–7.7 · ×1
+- Vivaldi 7.8– · ×1
+- Vivaldi Beta 3–1.6 · ×1
+- Vivaldi Technical Preview 1–Beta 2 · ×1
+- Vivaldi Technologies · ×1
+- Voice browser · ×1
+- Voice control · ×1
+- Voyager · ×1
+- W3C · ×1
+- WapTV · ×1
+- Waterfox 56.0–56.2 · ×1
+- Waterfox 60.1–68.0a2 · ×1
+- Waterfox Classic · ×1
+- Web · ×1
+- Web Archive · ×1
+- Web IDL · ×1
+- Web browser · ×1
+- Web browser comparisons · ×1
+- Web browser#Business models · ×1
+- Web browsers · ×1
+- Web browsing history · ×1
+- Web page · ×1
+- Web security exploits · ×1
+- Web standards · ×1
+- Web storage · ×1
+- WebAssembly · ×1
+- WebGL · ×1
+- WebGPU · ×1
+- WebKit · ×1
+- WebKit -based · ×1
+- WebKitGTK+ · ×1
+- WebP · ×1
+- WebPositive · ×1
+- WebRTC · ×1
+- WebShark · ×1
+- WebSocket · ×1
+- WebView · ×1
+- Whale · ×1
+- Whale 1.4–1.5 · ×1
+- Whole Internet User's Guide and Catalog · ×1
+- Wii · ×1
+- Windows · ×1
+- Windows 10 · ×1
+- Windows 3.1 · ×1
+- Windows 7 · ×1
+- Windows Mobile · ×1
+- Windows Server 2003 · ×1
+- Windows Server 2008 · ×1
+- Windows Vista · ×1
+- Windows XP · ×1
+- X.25 · ×1
+- X11 · ×1
+- XBM · ×1
+- XHTML · ×1
+- XMLHttpRequest · ×1
+- XP · ×1
+- XPCOM · ×1
+- XPath · ×1
+- XSLT · ×1
+- XUL · ×1
+- Xcitium · ×1
+- Yahoo! · ×1
+- Yandex 16 · ×1
+- Yandex 17 · ×1
+- Yandex 18 · ×1
+- Yandex 19 · ×1
+- Yandex 20 · ×1
+- Yandex 21 · ×1
+- Yandex 22 · ×1
+- Yandex 23 · ×1
+- Yandex 24 · ×1
+- Yandex 25 · ×1
+- YapBrowser · ×1
+- Year · ×1
+- ZAC · ×1
+- ZAC Browser · ×1
+- Zen · ×1
+- ZuiTube · ×1
+- antitrust · ×1
+- autism · ×1
+- blogging · ×1
+- branch · ×1
+- compiled · ×1
+- data:URI · ×1
+- dialogs · ×1
+- discuss · ×1
+- dubious · ×1
+- eWorld Web Browser · ×1
+- emulation · ×1
+- engine · ×1
+- evolt.org · ×1
+- evolt.org Browser Archive · ×1
+- for Unix · ×1
+- fork · ×1
+- forks · ×1
+- framework · ×1
+- hyperlinked · ×1
+- iCab 2.5 · ×1
+- iCab since version 4 · ×1
+- iOS · ×1
+- libwww · ×1
+- lightpen · ×1
+- lightweight · ×1
+- macOS · ×1
+- macOS 10 · ×1
+- modal · ×1
+- pop-ups · ×1
+- relate · ×1
+- reliable · ×1
+- shareware · ×1
+- synthesis · ×1
+- tcpCONNECT4 · ×1
+- third-party · ×1
+- v5 · ×1
+- verifying · ×1
+- xB · ×1
+- xB Browser · ×1
+- xxxterm · ×1

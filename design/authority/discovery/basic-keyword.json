@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.c64-wiki.com/wiki/token",
+   "why": "A full table that converts tokens to keywords for Commodore BASIC V2: 68 keywords and 8 operators (codes $80-$CB)"
+  },
+  {
+   "url": "https://www.commodore.ca/manuals/funet/cbm/programming/cbm-basic-tokens.txt",
+   "why": "The PETCAT token list for Commodore BASIC 2.0, 3.5, 4.0 and 7.0, plus third-party extensions. It is a plain-text table that a script can parse easily."
+  },
+  {
+   "url": "https://www.c64-wiki.com/wiki/Category:BASIC_keywords",
+   "why": "A wiki category page that indexes every C64 BASIC keyword, one article per keyword"
+  },
+  {
+   "url": "https://sources.debian.org/data/main/p/pcbasic/2.0.7-9/docs/source/reference.html",
+   "why": "The PC-BASIC language reference, which lists every GW-BASIC (Microsoft) statement and function"
+  },
+  {
+   "url": "https://calormen.com/jsbasic/reference.html",
+   "why": "An Applesoft BASIC quick reference that lists all its statements and functions"
+  },
+  {
+   "url": "https://www.callapple.org/vintage-apple-computers/apple-ii/applesoft-tokens/",
+   "why": "The Applesoft II token chart, which lists every keyword with its token value"
+  }
+ ]
+}

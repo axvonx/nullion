@@ -3,7 +3,9 @@
  "Solitaire": "Solitaire stream cipher Schneier",
  "ChaCha20": "ChaCha20 stream cipher",
  "one-time pad": "one-time pad cipher",
+ "Lorenz cipher": "Lorenz cipher WWII teleprinter stream cipher",
  "FISH": "FISH stream cipher Bletchley Park",
+ "XChaCha20": "XChaCha20 stream cipher",
  "SNOW 2.0": "SNOW 2.0 stream cipher",
  "WAKE": "WAKE word auto key encryption stream cipher",
  "Phelix": "Phelix stream cipher",
@@ -50,7 +52,6 @@
  "XSalsa20": "XSalsa20 stream cipher",
  "ChaCha8": "ChaCha8 stream cipher",
  "ChaCha12": "ChaCha12 stream cipher",
- "XChaCha20": "XChaCha20 stream cipher",
  "Py": "Py stream cipher eSTREAM",
  "LEX": "LEX stream cipher AES",
  "NLS": "NLS stream cipher",
@@ -83,6 +84,8 @@
  "Turing": "Turing stream cipher",
  "Pypy": "Pypy stream cipher",
  "ORYX": "ORYX stream cipher",
- "Lorenz cipher": "Lorenz cipher WWII teleprinter stream cipher",
+ "MAG": "MAG stream cipher",
+ "TPy": "TPy stream cipher",
+ "TPy6": "TPy6 stream cipher",
  "Content Scramble System": "Content Scramble System DVD stream cipher"
 }

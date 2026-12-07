@@ -1,0 +1,72 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## graphics-api · Name a graphics API
+- 3D engines · ×1
+- A-Frame · ×1
+- APIs · ×1
+- ARToolKit · ×1
+- Allegro · ×1
+- ArkGraphics 3D · ×1
+- BRender · ×1
+- Babylon.js · ×1
+- Blend2D · ×1
+- Blend4Web · ×1
+- Cairo · ×1
+- Canvas element · ×1
+- Chromium · ×1
+- ClanLib · ×1
+- Construct · ×1
+- CopperLicht · ×1
+- Core · ×1
+- CyberGraphX · ×1
+- DevIL · ×1
+- DirectFB · ×1
+- Game engine · ×1
+- GraphicsMagick · ×1
+- Grok · ×1
+- Horde3D · ×1
+- ImageMagick · ×1
+- J2K-Codec · ×1
+- JMonkey Engine · ×1
+- Kakadu · ×1
+- Khronos · ×1
+- LibGDX · ×1
+- LibRaw · ×1
+- LibTIFF · ×1
+- Libart · ×1
+- Libjpeg · ×1
+- Libpng · ×1
+- Librsvg · ×1
+- Libx · ×1
+- Low level · ×1
+- Mesa · ×1
+- MiniGL · ×1
+- MiniGLX · ×1
+- MuPDF · ×1
+- Netpbm · ×1
+- OpenGL SC · ×1
+- OpenImageIO · ×1
+- OpenJPEG · ×1
+- Panda3D · ×1
+- PlayCanvas · ×1
+- PlayStation 2 · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- Plotutils · ×1
+- Pygame · ×1
+- Pyxplot · ×1
+- Quartz 2D · ×1
+- QuickDraw · ×1
+- QuickDraw 3D · ×1
+- Raylib · ×1
+- Redline · ×1
+- RenderMan · ×1
+- RenderWare · ×1
+- SVGALib · ×1
+- Skia · ×1
+- Three.js · ×1
+- Verge3D · ×1
+- Warp3D · ×1
+- WebCL · ×1
+- WinG · ×1
+- YaDICs · ×1

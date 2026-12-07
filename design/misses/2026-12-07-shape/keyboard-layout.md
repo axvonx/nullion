@@ -1,0 +1,636 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## keyboard-layout · Name a keyboard layout
+- + c → ç · ×1
+- + vowel → vowel with grave accent · ×1
+- /listing/extra/xkeyboard-config/ · ×1
+- 2-touch input · ×1
+- 2-touch input [ ja ] · ×1
+- ASCII keyboards · ×1
+- AUR · ×1
+- Additional Latin letters · ×1
+- Alt and Win behavior · ×1
+- Alt key · ×1
+- Alternative keyboard layouts · ×1
+- Arabic Intellark · ×1
+- Arch Linux · ×1
+- Arch Linux Home · ×1
+- Armenian Eastern · ×1
+- Armenian Phonetic · ×1
+- Armenian Typewriter · ×1
+- Armenian Western · ×1
+- Av Pág · ×1
+- Azerbaijani Cyrillic · ×1
+- Azerbaijani Latin · ×1
+- Battleship · ×1
+- Big list of various layouts · ×1
+- British and American · ×1
+- Canadian Multilingual Standard · ×1
+- Caps Lock behavior · ×1
+- Central Atlas Tamazight · ×1
+- Cherokee Phonetic · ×1
+- Chorded keyboards · ×1
+- Classical Latin alphabet · ×1
+- Compatibility options · ×1
+- Consumer Health Privacy · ×1
+- Ctrl position · ×1
+- Currency signs · ×1
+- Current standards · ×1
+- Czech Programmers · ×1
+- DESCRIPTION · ×1
+- DIN 91379 · ×1
+- Diacritics Palaeography · ×1
+- Divehi Typewriter · ×1
+- Download · ×1
+- Download Microsoft Keyboard Layout Creator · ×1
+- Ergonomic keyboard · ×1
+- Esperanto letters with superscripts · ×1
+- FILES · ×1
+- Finnish with Sami · ×1
+- For mobile devices · ×1
+- Forums · ×1
+- Function keys · ×1
+- GNU/Linux · ×1
+- GPL-3.0 · ×1
+- GitLab · ×1
+- Hindi Traditional · ×1
+- Historical standards · ×1
+- History Spread Romanization Roman numerals Ligatures · ×1
+- Home · ×1
+- Hungarian 101-key · ×1
+- IBM Enhanced Keyboard · ×1
+- IBM Model M · ×1
+- IBM PS/2 · ×1
+- IBM Personal Computer · ×1
+- ISO 8859-1 · ×1
+- ISO 9995 · ×1
+- ISO basic Latin alphabet · ×1
+- ISO/IEC 646 · ×1
+- ISO/IEC 8859 · ×1
+- ISO/IEC 9995 · ×1
+- ISO/IEC 9995-7 · ×1
+- International Phonetic Alphabet · ×1
+- Internet Letter Layout DB · ×1
+- Introduction to keyboards · ×1
+- Japanese keyboard options · ×1
+- Key sequence to kill the X server · ×1
+- Key to choose the 2nd level · ×1
+- Key to choose the 3rd level · ×1
+- Key to choose the 5th level · ×1
+- Keyboard layouts · ×1
+- Keyboard layouts category · ×1
+- Korean Hangul/Hanja keys · ×1
+- Kʼ ĸ · ×1
+- LAYOUTS · ×1
+- Last updated on 2026-09-28 · ×1
+- Layout · ×1
+- Layout of numeric keypad · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- Letters of the ISO basic Latin alphabet · ×1
+- Letters used in mathematics · ×1
+- List of Latin-script keyboard layouts · ×1
+- List of typographical symbols and punctuation marks · ×1
+- Lithuanian Standard · ×1
+- MODELS · ×1
+- Matrix layout · ×1
+- Microsoft Windows · ×1
+- Miscellaneous options · ×1
+- Model · ×1
+- Mongolian Cyrillic · ×1
+- Most Ergonomic and efficient keyboard · ×1
+- NAME · ×1
+- Nico Touch [ ja ] · ×1
+- Non-Latin script · ×1
+- Non-breaking space input · ×1
+- Norwegian with Sami · ×1
+- Num Lock behavior · ×1
+- Numeric keypad Delete behavior · ×1
+- OPTIONS · ×1
+- Old Solaris keycodes compatibility · ×1
+- Option · ×1
+- Packages · ×1
+- Phonetic alphabets International Phonetic Alphabet · ×1
+- Physical keyboard layout · ×1
+- Position of Compose key · ×1
+- Precomposed Latin characters in Unicode · ×1
+- Previous Versions · ×1
+- Printing Telegraph · ×1
+- Question about keyboard layouts and scancodes · ×1
+- Re Pág · ×1
+- Region-specific layouts · ×1
+- Sami Extended Finland-Sweden · ×1
+- Sami Extended Norway · ×1
+- Security · ×1
+- Sesotho sa Leboa · ×1
+- Shena'Fu's touch keyboard layouts · ×1
+- Some chording keyboard layouts · ×1
+- Sorbian Extended · ×1
+- Sorbian Standard · ×1
+- Spanish Variation · ×1
+- Spelling alphabet · ×1
+- Swedish with Sami · ×1
+- Switching to another layout · ×1
+- THE CUSTOM LAYOUT · ×1
+- Tai Le · ×1
+- Tenkeyless · ×1
+- Traditional Mongolian · ×1
+- Try Keyboard Layouts in Browser · ×1
+- US · ×1
+- US English Table for IBM Arabic 238_L · ×1
+- United Kingdom Extended · ×1
+- United States-Dvorak · ×1
+- United States-Dvorak for left hand · ×1
+- United States-Dvorak for right hand · ×1
+- United States-International · ×1
+- Unix · ×1
+- Use keyboard LED to indicate modifiers · ×1
+- Use keyboard LED to show alternative layout · ×1
+- Western Latin character sets · ×1
+- Wiki · ×1
+- X Window System · ×1
+- XKB DATA FILES LOAD PATHS · ×1
+- XKEYBOARD-CONFIG · ×1
+- ^ + vowel → vowel with circumflex accent · ×1
+- a4_rfkb23 · ×1
+- a4techKB21 · ×1
+- a4techKBS8 · ×1
+- acer_c300 · ×1
+- acer_ferrari4k · ×1
+- acer_laptop · ×1
+- acute accent · ×1
+- acute accents · ×1
+- adding citations to reliable sources · ×1
+- ady · ×1
+- alternate action · ×1
+- altwin:alt_super_win · ×1
+- altwin:alt_win · ×1
+- altwin:ctrl_alt_win · ×1
+- altwin:ctrl_rwin · ×1
+- altwin:ctrl_win · ×1
+- altwin:hyper_win · ×1
+- altwin:left_meta_win · ×1
+- altwin:menu · ×1
+- altwin:menu_win · ×1
+- altwin:meta_alt · ×1
+- altwin:meta_win · ×1
+- altwin:prtsc_rwin · ×1
+- altwin:swap_alt_win · ×1
+- altwin:swap_lalt_lwin · ×1
+- altwin:swap_ralt_rwin · ×1
+- apostrophe · ×1
+- apple:alupckeys · ×1
+- apple:jp_oadg109a · ×1
+- apple:jp_pc106 · ×1
+- applealu_ansi · ×1
+- applealu_iso · ×1
+- applealu_jis · ×1
+- archmanweb · ×1
+- asus_laptop · ×1
+- autocorrection · ×1
+- azonaRF2300 · ×1
+- backslash · ×1
+- backtick · ×1
+- below · ×1
+- benqx730 · ×1
+- benqx800 · ×1
+- better source needed · ×1
+- blackberry-key2 · ×1
+- books · ×1
+- braces · ×1
+- breve · ×1
+- btc5113rf · ×1
+- btc5126t · ×1
+- btc6301urf · ×1
+- btc9000a · ×1
+- btc9001ah · ×1
+- btc9019u · ×1
+- btc9116u · ×1
+- caps:backspace · ×1
+- caps:capslock · ×1
+- caps:ctrl_modifier · ×1
+- caps:ctrl_shifted_capslock · ×1
+- caps:digits_row · ×1
+- caps:digits_row_independent_lock · ×1
+- caps:escape · ×1
+- caps:escape_shifted_capslock · ×1
+- caps:hyper · ×1
+- caps:internal · ×1
+- caps:internal_nocancel · ×1
+- caps:menu · ×1
+- caps:none · ×1
+- caps:numlock · ×1
+- caps:return · ×1
+- caps:shift · ×1
+- caps:shift_nocancel · ×1
+- caps:shift_shifted_capslock · ×1
+- caps:shiftlock · ×1
+- caps:super · ×1
+- caps:swapescape · ×1
+- caret · ×1
+- caron · ×1
+- cedilha · ×1
+- cedilla · ×1
+- cent sign · ×1
+- centavo · ×1
+- changing directories · ×1
+- character sets · ×1
+- cherryblue · ×1
+- cherrybluea · ×1
+- cherryblueb · ×1
+- cherrybunlim · ×1
+- cherrycmexpert · ×1
+- cherrycyboard · ×1
+- chicony0108 · ×1
+- chicony0420 · ×1
+- chicony9885 · ×1
+- chromebook · ×1
+- circumflex · ×1
+- circumflex accent · ×1
+- citation needed · ×1
+- cite · ×1
+- clarification needed · ×1
+- code point · ×1
+- comma below · ×1
+- comma diacritic · ×1
+- compalfl90 · ×1
+- compaqeak8 · ×1
+- compaqik13 · ×1
+- compaqik18 · ×1
+- compaqik7 · ×1
+- compose key · ×1
+- compose:102 · ×1
+- compose:102-altgr · ×1
+- compose:caps · ×1
+- compose:caps-altgr · ×1
+- compose:ins · ×1
+- compose:lctrl · ×1
+- compose:lctrl-altgr · ×1
+- compose:lwin · ×1
+- compose:lwin-altgr · ×1
+- compose:menu · ×1
+- compose:menu-altgr · ×1
+- compose:paus · ×1
+- compose:prsc · ×1
+- compose:ralt · ×1
+- compose:rctrl · ×1
+- compose:rctrl-altgr · ×1
+- compose:rwin · ×1
+- compose:rwin-altgr · ×1
+- compose:sclk · ×1
+- control panel · ×1
+- create a new article · ×1
+- creativedw7000 · ×1
+- cruzeiro · ×1
+- ctrl:aa_ctrl · ×1
+- ctrl:ac_ctrl · ×1
+- ctrl:grouptoggle_capscontrol · ×1
+- ctrl:hyper_capscontrol · ×1
+- ctrl:lctrl_meta · ×1
+- ctrl:menu_rctrl · ×1
+- ctrl:nocaps · ×1
+- ctrl:ralt_rctrl · ×1
+- ctrl:rctrl_ralt · ×1
+- ctrl:swap_lalt_lctl · ×1
+- ctrl:swap_lalt_lctl_lwin · ×1
+- ctrl:swap_lwin_lctl · ×1
+- ctrl:swap_ralt_rctl · ×1
+- ctrl:swap_rwin_rctl · ×1
+- ctrl:swapcaps · ×1
+- cursor keys · ×1
+- custom:types · ×1
+- cymotionlinux · ×1
+- dashes · ×1
+- dead key · ×1
+- dead keys · ×1
+- degree sign · ×1
+- dellsk8125 · ×1
+- dellsk8135 · ×1
+- dellusbmm · ×1
+- diacritical · ×1
+- diacritics · ×1
+- diaeresis · ×1
+- diaeresis or umlaut · ×1
+- discussion page · ×1
+- dot below · ×1
+- double acute accents · ×1
+- dzs · ×1
+- eau · ×1
+- emachines · ×1
+- ennyah_dkb1008 · ×1
+- enter key · ×1
+- equals sign · ×1
+- ergonomic · ×1
+- esperanto:colemak · ×1
+- esperanto:dvorak · ×1
+- esperanto:qwerty · ×1
+- euro sign · ×1
+- euro symbol · ×1
+- eurosign:2 · ×1
+- eurosign:4 · ×1
+- eurosign:5 · ×1
+- eurosign:E · ×1
+- eurosign:e · ×1
+- extra/xkeyboard-config · ×1
+- fkeys:basic_13-24 · ×1
+- florin sign · ×1
+- fscaa1667g · ×1
+- function keys · ×1
+- geniuscomfy · ×1
+- geniuscomfy2 · ×1
+- geniuskb19e · ×1
+- geniuskkb2050hs · ×1
+- glyph · ×1
+- grab:break_actions · ×1
+- grab:debug · ×1
+- grave accent · ×1
+- grave accents · ×1
+- grp:alt_altgr_toggle · ×1
+- grp:alt_caps_toggle · ×1
+- grp:alt_shift_toggle · ×1
+- grp:alt_shift_toggle_bidir · ×1
+- grp:alt_space_toggle · ×1
+- grp:alts_toggle · ×1
+- grp:caps_select · ×1
+- grp:caps_switch · ×1
+- grp:caps_toggle · ×1
+- grp:ctrl_alt_toggle · ×1
+- grp:ctrl_alt_toggle_bidir · ×1
+- grp:ctrl_select · ×1
+- grp:ctrl_shift_toggle · ×1
+- grp:ctrl_shift_toggle_bidir · ×1
+- grp:ctrl_space_toggle · ×1
+- grp:ctrls_toggle · ×1
+- grp:lalt_lshift_toggle · ×1
+- grp:lalt_toggle · ×1
+- grp:lctrl_lalt_toggle · ×1
+- grp:lctrl_lshift_toggle · ×1
+- grp:lctrl_lwin_rctrl_menu · ×1
+- grp:lctrl_lwin_toggle · ×1
+- grp:lctrl_toggle · ×1
+- grp:lshift_toggle · ×1
+- grp:lswitch · ×1
+- grp:lwin_switch · ×1
+- grp:lwin_toggle · ×1
+- grp:menu_switch · ×1
+- grp:menu_toggle · ×1
+- grp:ralt_rshift_toggle · ×1
+- grp:rctrl_ralt_toggle · ×1
+- grp:rctrl_rshift_toggle · ×1
+- grp:rctrl_switch · ×1
+- grp:rctrl_toggle · ×1
+- grp:rshift_toggle · ×1
+- grp:rwin_switch · ×1
+- grp:rwin_toggle · ×1
+- grp:sclk_toggle · ×1
+- grp:shift_caps_toggle · ×1
+- grp:shifts_toggle · ×1
+- grp:switch · ×1
+- grp:toggle · ×1
+- grp:win_menu_select · ×1
+- grp:win_space_toggle · ×1
+- grp:win_switch · ×1
+- grp_led:caps · ×1
+- grp_led:num · ×1
+- grp_led:scroll · ×1
+- guillemet · ×1
+- gyration · ×1
+- honeywell_euroboard · ×1
+- hook · ×1
+- horn · ×1
+- hpmini110 · ×1
+- hpnx9020 · ×1
+- hpxt1000 · ×1
+- hpzt11xx · ×1
+- hyper:mod2 · ×1
+- hyper:mod3 · ×1
+- hyper:mod4 · ×1
+- hyper:mod5 · ×1
+- ibm_spacesaver · ×1
+- ij · ×1
+- improve it · ×1
+- improve this article · ×1
+- improve this section · ×1
+- inline citations · ×1
+- inspiron · ×1
+- interpunct · ×1
+- inverted question and exclamation marks · ×1
+- ja · ×1
+- japan:hztg_escape · ×1
+- japan:kana_lock · ×1
+- japan:nicola_f_bs · ×1
+- junk · ×1
+- keyboard controller · ×1
+- keyboard layout · ×1
+- keyboard layouts · ×1
+- keyboard shortcut · ×1
+- keyboard shortcuts · ×1
+- keypad:atm · ×1
+- keypad:future · ×1
+- keypad:future_wang · ×1
+- keypad:hex · ×1
+- keypad:legacy · ×1
+- keypad:legacy_wang · ×1
+- keypad:oss · ×1
+- keypad:oss_wang · ×1
+- keypad:pointerkeys · ×1
+- korean:ralt_hangul · ×1
+- korean:ralt_hanja · ×1
+- korean:rctrl_hangul · ×1
+- korean:rctrl_hanja · ×1
+- kpdl:comma · ×1
+- kpdl:commaoss · ×1
+- kpdl:dot · ×1
+- kpdl:dotoss · ×1
+- kpdl:dotoss_latin9 · ×1
+- kpdl:kposs · ×1
+- kpdl:momayyezoss · ×1
+- kpdl:semi · ×1
+- laptops · ×1
+- latitude · ×1
+- legends · ×1
+- list · ×1
+- loanwords · ×1
+- localization · ×1
+- logiaccess · ×1
+- logicd_it · ×1
+- logicd_nav · ×1
+- logicd_opt · ×1
+- logicink · ×1
+- logiclx300 · ×1
+- logidinovo · ×1
+- logidinovoedge · ×1
+- logiex110 · ×1
+- logii350 · ×1
+- logiinkse · ×1
+- logiinkseusb · ×1
+- logitech_base · ×1
+- logitech_g15 · ×1
+- logiultrax · ×1
+- logiultraxc · ×1
+- lv2:lsgt_switch · ×1
+- lv3:alt_switch · ×1
+- lv3:bksl_switch · ×1
+- lv3:bksl_switch_latch · ×1
+- lv3:caps_switch · ×1
+- lv3:caps_switch_capslock_with_ctrl · ×1
+- lv3:caps_switch_latch · ×1
+- lv3:enter_switch · ×1
+- lv3:lalt_switch · ×1
+- lv3:lsgt_switch · ×1
+- lv3:lsgt_switch_latch · ×1
+- lv3:lwin_switch · ×1
+- lv3:menu_switch · ×1
+- lv3:ralt_alt · ×1
+- lv3:ralt_switch · ×1
+- lv3:ralt_switch_multikey · ×1
+- lv3:rwin_switch · ×1
+- lv3:switch · ×1
+- lv3:win_switch · ×1
+- lv5:caps_switch · ×1
+- lv5:lsgt_switch · ×1
+- lv5:lsgt_switch_lock · ×1
+- lv5:lwin_switch_lock · ×1
+- lv5:menu_switch · ×1
+- lv5:ralt_switch · ×1
+- lv5:ralt_switch_lock · ×1
+- lv5:rctrl_switch · ×1
+- lv5:rwin_switch_lock · ×1
+- macOS · ×1
+- macrons · ×1
+- mechanical layout · ×1
+- meta:mod2 · ×1
+- meta:mod3 · ×1
+- meta:mod4 · ×1
+- meta:mod5 · ×1
+- micro- · ×1
+- microsoft · ×1
+- microsoft4000 · ×1
+- microsoft7000 · ×1
+- microsoftccurve2k · ×1
+- microsoftelite · ×1
+- microsoftinet · ×1
+- microsoftmult · ×1
+- microsoftoffice · ×1
+- microsoftpro · ×1
+- microsoftprooem · ×1
+- microsoftprose · ×1
+- microsoftprousb · ×1
+- microsoftsurface · ×1
+- misc:apl · ×1
+- misc:typo · ×1
+- mnemonic · ×1
+- mod_led:compose · ×1
+- modifier keys · ×1
+- multilingual · ×1
+- nbsp:level2 · ×1
+- nbsp:level3 · ×1
+- nbsp:level3n · ×1
+- nbsp:level4 · ×1
+- nbsp:level4n · ×1
+- nbsp:level4nl · ×1
+- nbsp:none · ×1
+- nbsp:zwnj2 · ×1
+- nbsp:zwnj2nb3 · ×1
+- nbsp:zwnj2nb3nnb4 · ×1
+- nbsp:zwnj2nb3zwj4 · ×1
+- nbsp:zwnj2zwj3 · ×1
+- nbsp:zwnj2zwj3nb4 · ×1
+- nbsp:zwnj3zwj4 · ×1
+- news · ×1
+- newspapers · ×1
+- non-breaking space · ×1
+- number keys are shifted · ×1
+- numeric keypad · ×1
+- numpad:mac · ×1
+- numpad:microsoft · ×1
+- numpad:numlock_only · ×1
+- numpad:pc · ×1
+- numpad:shift3 · ×1
+- omnikey101 · ×1
+- ordinal indicator · ×1
+- ordinal indicators · ×1
+- ordinal numbers · ×1
+- ordinals · ×1
+- original research · ×1
+- orthography · ×1
+- ough · ×1
+- overdots · ×1
+- overrings · ×1
+- pc104alt · ×1
+- pilcrow · ×1
+- precision_m · ×1
+- precomposed characters · ×1
+- predictive text · ×1
+- presario · ×1
+- primary sources · ×1
+- programmers · ×1
+- propeller · ×1
+- quotation marks · ×1
+- rapidaccess · ×1
+- rapidaccess2 · ×1
+- real · ×1
+- removed · ×1
+- rupeesign:4 · ×1
+- samsung4500 · ×1
+- samsung4510 · ×1
+- sanwaskbkg3 · ×1
+- scancodes · ×1
+- scholar · ×1
+- scorpius · ×1
+- scrolllock:mod3 · ×1
+- secondary or tertiary sources · ×1
+- section sign · ×1
+- shah · ×1
+- shift · ×1
+- shift key · ×1
+- shift:both_capslock · ×1
+- shift:both_capslock_cancel · ×1
+- shift:both_shiftlock · ×1
+- shift:breaks_caps · ×1
+- signing in · ×1
+- silvercrest · ×1
+- solaris:sun_compat · ×1
+- sources · ×1
+- srvrkeys:none · ×1
+- staggering · ×1
+- sun_type6_euro_usb · ×1
+- sun_type6_jp · ×1
+- sun_type6_jp_usb · ×1
+- sun_type6_unix_usb · ×1
+- sun_type6_usb · ×1
+- sun_type7_euro_usb · ×1
+- sun_type7_jp_usb · ×1
+- sun_type7_unix_usb · ×1
+- sun_type7_usb · ×1
+- tab · ×1
+- talk page · ×1
+- targa_v811 · ×1
+- terminate:ctrl_alt_bksp · ×1
+- thinkpad · ×1
+- thinkpad60 · ×1
+- thinkpadz60 · ×1
+- thorn · ×1
+- thumb-shift · ×1
+- tilde · ×1
+- tm2030PS2 · ×1
+- tm2030USB · ×1
+- tm2030USB-102 · ×1
+- tm2030USB-106 · ×1
+- toshiba_s3000 · ×1
+- trust_slimline · ×1
+- underdots · ×1
+- unitekkb1925 · ×1
+- uses the same 26-letter alphabet · ×1
+- verifying · ×1
+- vsonku306 · ×1
+- which? · ×1
+- why? · ×1
+- word processors · ×1
+- worldwide view · ×1
+- xkeyboard-config 2.49 · ×1
+- yogh · ×1
+- © Microsoft 2026 · ×1
+- đồng · ×1
+- ↵ Invio · ×1
+

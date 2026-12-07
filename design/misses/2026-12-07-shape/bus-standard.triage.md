@@ -1,0 +1,297 @@
+# Missed-guess triage: bus-standard.md (2026-12-07)
+
+## bus-standard · Name a computer bus or peripheral interface standard
+
+- Coherent Accelerator Processor Interface (×1): already in the bank
+- Intel QuickPath Interconnect (×1): already in the bank
+- Intel Ultra Path Interconnect (×1): already in the bank
+- /doc (×1): not an answer: A Unix-style path, not a bus or peripheral standard.
+- 100G AUI (×1): not an answer: A chip-to-module Ethernet interface, not a computer bus or peripheral standard.
+- 128b/130b (×1): not an answer: A line-encoding scheme used by PCIe 3.0, not a bus standard itself.
+- 56k line (×1): not an answer: A telephone-line modem connection, not a bus or peripheral standard.
+- 64b/66b (×1): not an answer: A line-encoding scheme used by Ethernet, not a bus standard.
+- 64b/66b encoding (×1): not an answer: A line-encoding scheme used by Ethernet, not a bus standard.
+- 802.3ah (×1): not an answer: An Ethernet in the First Mile networking standard, not a bus or peripheral interface.
+- 8b/10b (×1): not an answer: A line-encoding scheme used by SATA and PCIe, not a bus standard itself.
+- 8b/10b encoding (×1): not an answer: A line-encoding scheme used by SATA and PCIe, not a bus standard itself.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A sequence of letters, not a standard.
+- ADSL2 ITU G.992.3/4 (×1): not an answer: A DSL broadband standard, not a bus or peripheral interface.
+- ADSL2+ ITU G.992.5 (×1): not an answer: A DSL broadband standard, not a bus or peripheral interface.
+- Acorn system bus (×1): **to the Inbox** (judge unsure) as Acorn System Bus (heisenbug): Possibly an Acorn computer expansion bus, but I cannot confirm the name.
+- CDMA2000 1×RTT (×1): not an answer: A cellular radio standard, not a bus or peripheral interface.
+- Category:Storage area networks (×1): not an answer: A Wikipedia category page title, not a standard.
+- Converged network adapter (×1): not an answer: A generic class of network hardware, not a named standard.
+- DOCSIS 1.0 (×1): not an answer: A cable modem standard, not a bus or peripheral interface.
+- DOCSIS 1.0 [ 13 ] (×1): not an answer: Page text with a citation marker, not a standard name.
+- DOCSIS 2.0 (×1): not an answer: A cable modem standard, not a bus or peripheral interface.
+- DOCSIS 2.0 [ 14 ] (×1): not an answer: Page text with a citation marker, not a standard name.
+- DOCSIS 3.0 (×1): not an answer: A cable modem standard, not a bus or peripheral interface.
+- DOCSIS 3.0 [ 16 ] (×1): not an answer: Page text with a citation marker, not a standard name.
+- DOCSIS 3.1 (×1): not an answer: A cable modem standard, not a bus or peripheral interface.
+- DOCSIS 3.1 [ 18 ] (×1): not an answer: Page text with a citation marker, not a standard name.
+- DOCSIS 4.0 (×1): not an answer: A cable modem standard, not a bus or peripheral interface.
+- DS1 / T1 (×1): not an answer: These are telecom carrier signal standards, not computer bus or peripheral interfaces.
+- DS3 / T3 (×1): not an answer: These are telecom carrier signal standards, not computer bus or peripheral interfaces.
+- Digital Storage Systems Interconnect (×1): the model's name 'DSSI' is already in the bank: DSSI was Digital Equipment Corporation's SCSI-based storage interconnect bus for VAX and Alpha systems.
+- EDO DRAM (×1): not an answer: EDO DRAM is a memory chip type, not a bus or peripheral interface.
+- Enhanced Small Disk Interface (×1): the model's name 'ESDI' is already in the bank: ESDI is a disk drive interface standard that succeeded ST-506.
+- Eurocard (×1): not an answer: Eurocard is a mechanical board format standard, not a bus or interface standard.
+- FPM DRAM (×1): not an answer: FPM DRAM is a memory chip type, not a bus or peripheral interface.
+- Fibre Channel over Ethernet (×1): **to the Inbox** as Fibre Channel over Ethernet (leak): FCoE is a standardized storage interface that carries Fibre Channel frames over Ethernet.
+- GDDR5 [ 55 ] (×1): not an answer: GDDR5 is a graphics memory standard, not a bus or peripheral interface.
+- GDDR5X [ 56 ] (×1): not an answer: GDDR5X is a graphics memory standard, not a bus or peripheral interface.
+- GDDR6X [ 57 ] (×1): not an answer: GDDR6X is a graphics memory standard, not a bus or peripheral interface.
+- HBM [ 58 ] (×1): not an answer: HBM is a stacked memory standard, not a bus or peripheral interface.
+- HBM2 [ 58 ] (×1): not an answer: HBM2 is a stacked memory standard, not a bus or peripheral interface.
+- HBM3 [ 59 ] [ 60 ] (×1): not an answer: HBM3 is a stacked memory standard, not a bus or peripheral interface.
+- HBM3E [ 59 ] [ 60 ] (×1): not an answer: HBM3E is a stacked memory standard, not a bus or peripheral interface.
+- HBM4 [ 61 ] (×1): not an answer: HBM4 is a stacked memory standard, not a bus or peripheral interface.
+- HDMI 1.0 [ 64 ] (×1): **to the Inbox** as HDMI 1.0 (leak): HDMI 1.0 is the original revision of the HDMI audio/video connection standard for devices.
+- HDMI 1.3 [ 66 ] (×1): **to the Inbox** as HDMI 1.3 (leak): HDMI 1.3 is a named revision of the HDMI audio/video connection standard.
+- HDMI 2.0 [ 67 ] (×1): **to the Inbox** as HDMI 2.0 (leak): HDMI 2.0 is a named revision of the HDMI audio/video connection standard.
+- HDMI 2.1 [ 68 ] (×1): **to the Inbox** as HDMI 2.1 (leak): HDMI 2.1 is a named revision of the HDMI audio/video connection standard.
+- HDMI 2.2 [ 70 ] (×1): **to the Inbox** (judge unsure) as HDMI 2.2 (race): I cannot confirm HDMI 2.2 as a published revision, so it goes to a reviewer.
+- HP GSC-1X (×1): **to the Inbox** as HP GSC-1X (heisenbug): GSC-1X is a named variant of HP's GSC expansion bus used in PA-RISC workstations.
+- HP GSC-2X (×1): **to the Inbox** as HP GSC-2X (heisenbug): GSC-2X is a named variant of HP's GSC expansion bus used in PA-RISC workstations.
+- HyperTransport Infinity Fabric (×1): not an answer: This merges two separate names, HyperTransport and AMD's Infinity Fabric, into one non-standard term.
+- IBM AT (×1): **to the Inbox** as AT bus (leak): The AT bus is the 16-bit expansion bus of the IBM PC/AT, later standardized as ISA.
+- IBM PC (×1): not an answer: A computer product line, not a bus or peripheral interface standard.
+- IEEE 1901 (×1): not an answer: A powerline networking standard, not a computer bus or peripheral interface.
+- IEEE 802.11 (×1): not an answer: A wireless networking standard (Wi-Fi), not a computer bus or peripheral interface.
+- IEEE 802.16 (×1): not an answer: A wireless metropolitan networking standard (WiMAX), not a computer bus or peripheral interface.
+- Intelligent Peripheral Interface (×1): **to the Inbox** as Intelligent Peripheral Interface (race): A real ANSI peripheral interface standard (IPI) for disk and tape storage.
+- Internet Storage Name Service (×1): not an answer: A storage discovery protocol (iSNS), not a bus or peripheral interface.
+- List of device bit rates § Computer buses (×1): not an answer: A Wikipedia page section title, not a named standard.
+- List of interface bit rates (×1): not an answer: A Wikipedia list article title, not a named standard.
+- Logical unit number masking (×1): not an answer: A storage access-control technique, not a named bus or interface standard.
+- OC-12 / STM-4 (×1): not an answer: A SONET/SDH telecom transmission rate, not a computer bus or peripheral interface.
+- OC-1536 / STM-512 (×1): not an answer: A SONET/SDH telecom transmission rate, not a computer bus or peripheral interface.
+- OC-192 / STM-64 (×1): not an answer: A SONET/SDH telecom transmission rate, not a computer bus or peripheral interface.
+- OC-3 / STM-1 (×1): not an answer: A SONET/SDH telecom transmission rate, not a computer bus or peripheral interface.
+- OC-3072 / STM-1024 (×1): not an answer: A SONET/SDH telecom transmission rate, not a computer bus or peripheral interface.
+- OC-48 / STM-16 (×1): not an answer: A SONET/SDH telecom transmission rate, not a computer bus or peripheral interface.
+- OC-768 / STM-256 (×1): not an answer: A SONET/SDH telecom transmission rate, not a computer bus or peripheral interface.
+- PC-100 SDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-133 SDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-1600 DDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-2100 DDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-2700 DDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-3200 DDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-3500 DDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-3700 DDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-4000 DDR SDRAM (×1): not an answer: A memory module rating, not a bus or peripheral interface standard.
+- PC-4200 DDR SDRAM (×1): not an answer: A DIMM speed-grade label for DDR memory modules, not a bus or peripheral interface standard.
+- PC-4400 DDR SDRAM (×1): not an answer: A DIMM speed-grade label for DDR memory modules, not a bus or peripheral interface standard.
+- PC-4800 DDR SDRAM (×1): not an answer: A DIMM speed-grade label for DDR memory modules, not a bus or peripheral interface standard.
+- PC-66 SDR SDRAM (×1): not an answer: A memory module speed-grade label for SDR SDRAM, not a bus or peripheral interface standard.
+- PC2-10000 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-3200 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-4200 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-5300 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-6000 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-6400 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-7200 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-8000 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-8500 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-8800 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-9200 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC2-9600 DDR2 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR2 memory modules, not a bus or peripheral interface standard.
+- PC3-10600 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-11000 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-12800 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-13000 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-14400 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-14900 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-16000 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-17000 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-17600 DDR3 SDRAM (×1): not an answer: A DIMM speed-grade label for DDR3 memory modules, not a bus or peripheral interface standard.
+- PC3-19200 DDR3 SDRAM (×1): not an answer: A DDR3 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC3-21300 DDR3 SDRAM (×1): not an answer: A DDR3 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC3-24000 DDR3 SDRAM (×1): not an answer: A DDR3 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC3-6400 DDR3 SDRAM (×1): not an answer: A DDR3 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC3-8500 DDR3 SDRAM (×1): not an answer: A DDR3 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC4-17000 DDR4 SDRAM (×1): not an answer: A DDR4 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC4-19200 DDR4 SDRAM (×1): not an answer: A DDR4 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC4-21300 DDR4 SDRAM (×1): not an answer: A DDR4 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC4-24000 DDR4 SDRAM (×1): not an answer: A DDR4 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC4-25600 DDR4 SDRAM (×1): not an answer: A DDR4 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC5-41600 DDR5 SDRAM (×1): not an answer: A DDR5 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC5-44800 DDR5 SDRAM (×1): not an answer: A DDR5 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC5-51200 DDR5 SDRAM (×1): not an answer: A DDR5 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC5-57600 DDR5 SDRAM (×1): not an answer: A DDR5 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC5-64000 DDR5 SDRAM (×1): not an answer: A DDR5 memory module speed grade, not a computer bus or peripheral interface standard.
+- PC5-70400 DDR5 SDRAM (×1): not an answer: A DDR5 memory module speed grade, not a computer bus or peripheral interface standard.
+- PCI Express ×1 slot (×1): the model's name 'PCI Express' is already in the bank: PCI Express is a named expansion bus standard, and the ×1 slot is one of its form factors.
+- PCI Express ×16 slot (×1): the model's name 'PCI Express' is already in the bank: PCI Express is a named expansion bus standard, and the ×16 slot is one of its form factors.
+- PCI-32/33 (×1): **to the Inbox** as PCI 32-bit/33 MHz (npe): This is the original 32-bit, 33 MHz PCI expansion bus configuration.
+- PCI-X 133 (×1): **to the Inbox** as PCI-X 133 (leak): PCI-X 133 is a named 133 MHz variant of the PCI-X expansion bus standard.
+- PCI-X DDR (×1): **to the Inbox** as PCI-X DDR (race): PCI-X DDR is a double-data-rate variant of the PCI-X expansion bus standard.
+- PCI-X QDR (×1): **to the Inbox** as PCI-X QDR (heisenbug): PCI-X QDR is a quad-data-rate variant of the PCI-X expansion bus standard.
+- RIMM-1200 RDRAM (×1): not an answer: A Rambus memory module speed grade, not a computer bus or peripheral interface standard.
+- RIMM-1400 RDRAM (×1): not an answer: A Rambus memory module speed grade, not a computer bus or peripheral interface standard.
+- RIMM-1600 RDRAM (×1): not an answer: A Rambus memory module speed grade, not a computer bus or peripheral interface standard.
+- RIMM-2100 RDRAM (×1): the model's name 'RDRAM' is already in the bank: RDRAM is Rambus's named memory bus interface, and RIMM-2100 is its module speed grade.
+- RIMM-2400 RDRAM (×1): the model's name 'RDRAM' is already in the bank: RDRAM is Rambus's named memory bus interface, and RIMM-2400 is its module speed grade.
+- SHDSL ITU G.991.2 (×1): not an answer: It is a telecom DSL line standard, not a computer bus or peripheral interface.
+- SMPTE 2110 (×1): not an answer: It is a broadcast video-over-IP standard, not a computer bus or peripheral interface.
+- SMPTE 292M (×1): not an answer: It is a broadcast serial digital video interface, not a computer bus or peripheral interface.
+- SMPTE 424M (×1): not an answer: It is a broadcast 3G-SDI video interface, not a computer bus or peripheral interface.
+- ST-506/ST-412 (×1): **to the Inbox** as ST-506/ST-412 (leak): ST-506 is Seagate's named hard-disk controller interface, a peripheral interface standard.
+- STS-1 / OC-1 / STM-0 (×1): not an answer: These are SONET/SDH telecom transmission rates, not computer buses or peripheral interfaces.
+- Serial Storage Architecture (×1): **to the Inbox** as Serial Storage Architecture (race): IBM's Serial Storage Architecture (SSA) is a named serial disk peripheral interface standard.
+- Subpages of this template (×1): not an answer: This is wiki page text, not a bus or interface standard.
+- Template:Computer bus/doc (×1): not an answer: This is a wiki documentation page title, not a bus or interface standard.
+- This list may not reflect recent changes (×1): not an answer: This is wiki page text, not a bus or interface standard.
+- USB mass storage device class (×1): **to the Inbox** as USB Mass Storage Class (leak): It is a named USB device class specification for storage peripherals over the USB peripheral interface.
+- VDSL ITU G.993.1 (×1): not an answer: It is a telecom DSL line standard, not a computer bus or peripheral interface.
+- VDSL2 ITU G.993.2 (×1): not an answer: It is a telecom DSL line standard, not a computer bus or peripheral interface.
+- access point (×1): not an answer: It is a generic networking device term, not a named bus or peripheral interface standard.
+- actual effective throughput (×1): not an answer: This is a generic performance concept, not a named standard.
+- adding citations to reliable sources (×1): not an answer: This is wiki page text, not a bus or interface standard.
+- address multiplexing (×1): not an answer: This is a generic memory addressing technique, not a named standard.
+- address spaces (×1): not an answer: This is a generic concept, not a named standard.
+- aligned (×1): not an answer: This is an ordinary word, not a named standard.
+- async (×1): not an answer: This is a generic programming or transfer mode term, not a named standard.
+- avionic data buses (×1): not an answer: This is a generic category, not a single named bus standard.
+- avionic systems (×1): not an answer: This is a generic category of systems, not a named standard.
+- backplane (×1): not an answer: This is a generic hardware term, not a named standard.
+- bandwidth throttling (×1): not an answer: A traffic-control technique, not a named bus or interface standard.
+- baud (×1): not an answer: A unit of signalling rate, not a bus or peripheral standard.
+- bits per second (×1): not an answer: A unit of data rate, not a named standard.
+- books (×1): not an answer: Not a computing bus or interface standard.
+- bus contention (×1): not an answer: A concept describing competing bus access, not a named standard.
+- bus slots (×1): not an answer: A generic term for expansion slots, not a named standard.
+- busbar (×1): not an answer: An electrical power conductor, not a computer bus standard.
+- busbars (×1): not an answer: Plural of an electrical conductor, not a computer bus standard.
+- buses (×1): not an answer: A generic plural term, not a named standard.
+- bytes per second (×1): not an answer: A unit of data rate, not a named standard.
+- cable modem (×1): not an answer: A device for internet access, not a bus or peripheral interface standard.
+- card edge (×1): not an answer: A generic connector type, not a named bus or interface standard.
+- category (×1): not an answer: A generic word, not a named standard.
+- channel controllers (×1): not an answer: A generic hardware role, not a named standard.
+- channels (×1): not an answer: A generic term, not a named standard.
+- characters per second (×1): not an answer: A unit of throughput, not a named standard.
+- circuit board (×1): not an answer: A physical component, not a bus or interface standard.
+- citation needed (×1): not an answer: Wikipedia page text, not a standard.
+- cite (×1): not an answer: A word meaning to reference, not a standard.
+- communication protocols (×1): not an answer: A generic category, not a named standard.
+- computer (×1): not an answer: A general device, not a bus or interface standard.
+- computer architecture (×1): not an answer: A broad design field, not a named standard.
+- computer bus (×1): not an answer: A generic category, not a specific named standard.
+- computer buses (×1): not an answer: A generic plural category, not a specific named standard.
+- computer memory (×1): not an answer: A component category, not a bus or interface standard.
+- congested (×1): not an answer: An adjective describing traffic, not a bus or interface standard.
+- create (×1): not an answer: A generic verb, not a named bus or interface standard.
+- cross-bar switches (×1): not an answer: Crossbar switches are a switching fabric topology, not a named bus or peripheral standard.
+- crosstalk (×1): not an answer: Signal interference between wires, not a bus or interface standard.
+- daisy chain (×1): not an answer: A wiring or topology technique for connecting devices, not a named standard.
+- daisy-chain (×1): not an answer: A wiring or topology technique for connecting devices, not a named standard.
+- data (×1): not an answer: A generic term, not a named bus or interface standard.
+- data center (×1): not an answer: A facility for computing equipment, not a bus or interface standard.
+- data link layer (×1): not an answer: An OSI model layer, not a bus or peripheral interface standard.
+- data words (×1): not an answer: A generic term for units of data, not a named standard.
+- de facto standards (×1): not an answer: A general phrase, not a specific named standard.
+- decimal prefixes (×1): not an answer: Unit prefixes like kilo and mega, not a bus or interface standard.
+- differential drivers (×1): not an answer: A signalling circuit technique, not a named bus or interface standard.
+- digital bandwidth capacity (×1): not an answer: A general measurement concept, not a named standard.
+- direct memory access (×1): not an answer: A transfer technique, not a named bus or peripheral interface standard.
+- disk drive (×1): not an answer: A storage device, not an interface standard.
+- documentation (×1): not an answer: A generic term, not a bus or interface standard.
+- double pump (×1): not an answer: A data transfer technique used on buses, not a named standard.
+- downstream (×1): not an answer: A direction term for data flow, not a named standard.
+- duplex (×1): not an answer: A communication mode, not a named bus or interface standard.
+- embedded systems (×1): not an answer: A category of computer systems, not a bus or interface standard.
+- error-correcting codes (×1): not an answer: A class of data integrity techniques, not a bus or interface standard.
+- expansion bus (×1): not an answer: A generic category of bus, not a named standard.
+- expansion card (×1): not an answer: A physical add-in board, not a named bus or interface standard.
+- expansion cards (×1): not an answer: A physical add-in board, not a named bus or interface standard.
+- field buses (×1): not an answer: A generic category of industrial networks, not a named standard.
+- goodput (×1): not an answer: A throughput metric, not a bus or interface standard.
+- graphics processing units (×1): not an answer: A hardware component, not a bus or interface standard.
+- gross bit rate (×1): not an answer: A transmission rate metric, not a standard.
+- half duplex (×1): not an answer: A communication mode, not a named standard.
+- hard drive enclosure (×1): not an answer: A physical enclosure product, not an interface standard.
+- hardware (×1): not an answer: A generic term, not a named standard.
+- improve this article (×1): not an answer: Wikipedia page text, not a standard.
+- improve this section (×1): not an answer: Wikipedia page text, not a standard.
+- information transfer rate (×1): not an answer: A generic rate metric, not a named standard.
+- interconnect (×1): not an answer: A generic term; only specific named interconnects would count.
+- interfaces (×1): not an answer: A generic plural term, not a named standard.
+- interference (×1): not an answer: A signal phenomenon, not a standard.
+- interrupted (×1): not an answer: An ordinary word, not a standard.
+- interrupts (×1): not an answer: A CPU concept, not a bus or interface standard.
+- jumbo frames (×1): not an answer: An Ethernet frame size feature, not a bus or interface standard.
+- jumpers (×1): not an answer: A hardware component, not a standard.
+- latency (×1): not an answer: A performance metric, not a standard.
+- line codes (×1): not an answer: Signal encoding schemes, not bus or interface standards.
+- line rate (×1): not an answer: A transmission rate metric, not a standard.
+- main memory (×1): not an answer: A memory component, not a bus or interface standard.
+- mapped peripherals (×1): not an answer: A concept (memory-mapped I/O), not a named standard.
+- media (×1): not an answer: A generic term, not a standard.
+- memory (×1): not an answer: A generic component, not a standard.
+- memory controller (×1): not an answer: A hardware component, not a bus or interface standard.
+- memory latency (×1): not an answer: A performance metric for memory access, not a bus or interface standard.
+- microcomputer (×1): not an answer: A class of computer, not a bus or peripheral interface standard.
+- microcomputers (×1): not an answer: A plural class of computers, not a bus or peripheral interface standard.
+- minicomputers (×1): not an answer: A class of computers, not a bus or peripheral interface standard.
+- mirror (×1): not an answer: A storage redundancy technique, not a bus or interface standard.
+- modem (×1): not an answer: A device, not a named bus or peripheral interface standard.
+- modems (×1): not an answer: Plural of a device, not a named bus or peripheral interface standard.
+- more citations (×1): not an answer: Page text, not a computing standard.
+- network (×1): not an answer: A generic concept, not a named bus or interface standard.
+- news (×1): not an answer: Not a computing standard; a general word.
+- newspapers (×1): not an answer: Not a computing standard; a general word.
+- noise (×1): not an answer: Not a computing standard; a general word.
+- open source hardware (×1): not an answer: A development philosophy, not a named bus or interface standard.
+- open standard (×1): not an answer: A generic category of standards, not a named one.
+- optical disc drive (×1): not an answer: A storage device category, not a bus or interface standard.
+- optical disk drive (×1): not an answer: A storage device category, not a bus or interface standard.
+- optical fiber (×1): not an answer: A transmission medium, not a named bus or interface standard.
+- overhead (×1): not an answer: A general term, not a named bus or interface standard.
+- packets (×1): not an answer: A data unit, not a named bus or interface standard.
+- parallel (×1): **to the Inbox** (judge unsure) as parallel (npe): Ambiguous; may mean the parallel port (IEEE 1284), but alone it is not a named standard.
+- parallel buses (×1): not an answer: A generic bus design category, not a named standard.
+- peripheral buses (×1): not an answer: A generic category, not a named standard.
+- peripherals (×1): not an answer: A general category of devices, not a named standard.
+- physical address (×1): not an answer: A memory addressing concept, not a bus or interface standard.
+- physical layer (×1): not an answer: An OSI model layer, not a named bus or peripheral interface standard.
+- prefetch buffer (×1): not an answer: A CPU cache or memory mechanism, not a bus or peripheral interface standard.
+- processor (×1): not an answer: A hardware component, not a bus or interface standard.
+- protocols (×1): not an answer: A generic term for communication rules, not a named standard.
+- purge (×1): not an answer: An operation or action, not a bus or interface standard.
+- radio clock (×1): not an answer: A time-keeping device receiving broadcast signals, not a bus or peripheral interface.
+- rate limiting (×1): not an answer: A software technique for controlling request frequency, not an interface standard.
+- removed (×1): not an answer: Not a computing term for a bus or interface standard.
+- scholar (×1): not an answer: A person, not a bus or interface standard.
+- serial (×1): not an answer: A generic adjective, not a single named standard.
+- serial buses (×1): not an answer: A generic category of buses, not a named standard.
+- serial communication (×1): not an answer: A generic method of data transfer, not a named standard.
+- serializer/deserializers (×1): not an answer: A generic circuit type (SerDes), not a named bus or interface standard.
+- simplex (×1): not an answer: A communication direction mode, not a named standard.
+- software (×1): not an answer: Not a bus or interface standard.
+- solid-state drive (×1): not an answer: A storage device, not an interface standard.
+- sources (×1): not an answer: Not a bus or interface standard.
+- switched fabrics (×1): not an answer: A generic network topology concept, not a named standard.
+- switches (×1): not an answer: Network or hardware devices, not a bus or interface standard.
+- system bus (×1): not an answer: A generic concept, not a specific named standard.
+- system buses (×1): not an answer: A generic plural concept, not a specific named standard.
+- tape drive (×1): not an answer: A storage device, not an interface standard.
+- telecommunications device for the deaf (×1): not an answer: A telephone device for the deaf, not a bus or peripheral interface.
+- telecommunications networks (×1): not an answer: A generic category of networks, not a bus or interface standard.
+- telephone (×1): not an answer: A communication device, not a bus or interface standard.
+- throughput (×1): not an answer: A performance measure, not a bus or interface standard.
+- timing skew (×1): not an answer: A timing concept (clock signal offset), not a named bus or peripheral standard.
+- transcluded (×1): not an answer: Wiki markup jargon for embedding one page in another, not a bus or interface.
+- video cards (×1): not an answer: A generic hardware category, not a named standard.
+- view (×1): not an answer: A generic word with no bus or interface meaning.
+- wait state (×1): not an answer: A memory-timing concept, not a named bus or interface standard.
+- waiting in a loop (×1): not an answer: A description of a programming pattern, not a standard.
+- wired (×1): not an answer: A generic adjective meaning physically connected, not a named standard.
+- word (×1): not an answer: A generic term for a CPU data unit, not a named bus standard.
+- word machines (×1): not an answer: Not a recognised bus or interface standard.
+- wpm (×1): not an answer: An abbreviation for words per minute, a typing-speed measure.
+- { { 802.11 network standards } } (×1): not an answer: Unfilled wiki template text, and 802.11 is a wireless LAN family, not a bus or peripheral interface.
+- { { Automation protocols } } (×1): not an answer: Unfilled wiki template text, not a bus or peripheral standard.
+- { { DRAM } } (×1): not an answer: Unfilled wiki template text; DRAM is a memory technology, not a bus.
+- { { Processor technologies } } (×1): not an answer: Unfilled wiki template text, not a bus or peripheral standard.
+- { { Solid-state drive } } (×1): not an answer: Unfilled wiki template text; a drive is a storage device, not a bus standard.

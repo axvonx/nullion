@@ -1,0 +1,308 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## compiler-optimization · Name a compiler optimization
+- -function-attrs · ×1
+- @pradyunsg · ×1
+- A guide to Dockerfiles for building LLVM · ×1
+- AMDGPU Asynchronous Operations · ×1
+- AMDGPU Execution Synchronization · ×1
+- AMDGPU Instruction Syntax · ×1
+- AMDGPU Instructions Notation · ×1
+- Advanced Build Configurations · ×1
+- Ahead-of-time · ×1
+- Aligned Instruction Bundling · ×1
+- All Instructions must be embedded into a basic block · ×1
+- Allow Location Descriptions on the DWARF Expression Stack · ×1
+- Architecture & Platform Information for Compiler Writers · ×1
+- Architecture and Design of DXIL Support in LLVM · ×1
+- Assumes BasicBlocks are dead unless proven otherwise · ×1
+- Assumes values are constant unless proven otherwise · ×1
+- Auto-Vectorization in LLVM · ×1
+- Both of a binary operator’s parameters are of the same type · ×1
+- Building LLVM with CMake · ×1
+- Building a Distribution of LLVM · ×1
+- Bytecode · ×1
+- Chaitin's algorithm · ×1
+- Code Transformation Metadata · ×1
+- CommandLine 2.0 Library Manual · ×1
+- Compiling CUDA with clang · ×1
+- Content Addressable Storage · ×1
+- Control Flow Verification Tool Design Document · ×1
+- Convergence And Uniformity · ×1
+- Convergent Operation Semantics · ×1
+- Creating an LLVM Project · ×1
+- DTLTO · ×1
+- DTLTO Toggle navigation of DTLTO · ×1
+- DWARF Extensions For Heterogeneous Debugging · ×1
+- Data-flow · ×1
+- Debug Info Assignment Tracking · ×1
+- Debugging · ×1
+- Dependence Graphs in LLVM · ×1
+- Design and Usage of the InAlloca Attribute · ×1
+- Design using good algorithms · ×1
+- Developer Guideline for AMDGPU · ×1
+- Discourse Migration Guide · ×1
+- Ensure your data structures match the algorithms · ×1
+- Exception Handling in LLVM · ×1
+- Executable · ×1
+- Execution · ×1
+- FaultMaps and implicit checks · ×1
+- Frequently Asked Questions · ×1
+- Function Chunking · ×1
+- Function call argument types match the function prototype · ×1
+- Functional · ×1
+- Functions cannot take a void-typed parameter · ×1
+- Fuzzing LLVM libraries and tools · ×1
+- Garbage Collection Safepoints in LLVM · ×1
+- Garbage Collection with LLVM · ×1
+- Getting Started with the LLVM System · ×1
+- Getting Started/Tutorials · ×1
+- Global Instruction Selection · ×1
+- How To Add A Constrained Floating-Point Intrinsic · ×1
+- How To Release LLVM To The Public · ×1
+- How To Use Instruction Mappings · ×1
+- How To Validate a New Release · ×1
+- How to Cross Compile Compiler-rt Builtins For Arm · ×1
+- How to Update Debug Info · ×1
+- How to Update Unicode Tables · ×1
+- How to build Windows Itanium applications · ×1
+- How to cross-compile Clang/LLVM using Clang/LLVM · ×1
+- How to set up LLVM-style RTTI for your class hierarchy · ×1
+- How to start LLVM Social in your town · ×1
+- How to submit an LLVM bug report · ×1
+- Identify the troublesome areas · ×1
+- Implement using clear straightforward code · ×1
+- InstCombine contributor guide · ×1
+- Instruction referencing for debug info · ×1
+- Instrumentation Profile Format · ×1
+- Interpreter · ×1
+- It is illegal to specify a name for a void value · ×1
+- JITLink and ORC’s ObjectLinkingLayer · ×1
+- Just-in-time · ×1
+- Key Instructions debug info in LLVM and Clang · ×1
+- LLVM · ×1
+- LLVM 24.0.0git Release Notes · ×1
+- LLVM Alias Analysis Infrastructure · ×1
+- LLVM Atomic Instructions and Concurrency Guide · ×1
+- LLVM Bitcode File Format · ×1
+- LLVM Block Frequency Terminology · ×1
+- LLVM Branch Weight Metadata · ×1
+- LLVM CoC Incident Reporting Guide · ×1
+- LLVM Code Coverage Mapping Format · ×1
+- LLVM Code-Review Policy and Practices · ×1
+- LLVM Community Code of Conduct · ×1
+- LLVM Community Support Policy · ×1
+- LLVM Extensions Toggle navigation of LLVM Extensions · ×1
+- LLVM GitHub Actions Runners · ×1
+- LLVM IR Undefined Behavior · ×1
+- LLVM Interface Export Annotations · ×1
+- LLVM Language Reference Manual · ×1
+- LLVM Link Time Optimization · ×1
+- LLVM PC Sections Metadata · ×1
+- LLVM Programmer’s Manual · ×1
+- LLVM Qualification Group · ×1
+- LLVM Security Group Transparency Reports · ×1
+- LLVM Security Response Group · ×1
+- LLVM Testing Infrastructure Guide · ×1
+- LLVM’s Analysis and Transform Passes · ×1
+- LLVM’s Analysis and Transform Passes Introduction · ×1
+- LLVM’s Optional Rich Disassembly Output · ×1
+- Lightweight Fault Isolation · ×1
+- Loop Terminology for Rotated Loops · ×1
+- MCJIT Design and Implementation · ×1
+- MIR Patterns in TableGen · ×1
+- Markdown Quickstart Template · ×1
+- Memory Model Relaxation Annotations · ×1
+- Meta-tracing · ×1
+- Microcode · ×1
+- Microsoft · ×1
+- Moving LLVM Projects to GitHub · ×1
+- My First Language Frontend with LLVM Tutorial · ×1
+- NP-complete · ×1
+- Notable compilers and toolchains · ×1
+- ORC Design and Implementation · ×1
+- Objective-C · ×1
+- PHI nodes must have at least one entry · ×1
+- Peephole optimizations · ×1
+- Performance Tips for Frontend Authors · ×1
+- Pipelines · ×1
+- Policies on git repositories · ×1
+- Porting GlobalISel to A New Target · ×1
+- Precompilation · ×1
+- Present and Deleted Bit Vectors · ×1
+- Previous Writing an LLVM Pass · ×1
+- Proves conditional branches to be unconditional · ×1
+- Recompilation · ×1
+- Redesign and re-implement these problem areas · ×1
+- Reduction In Strength · ×1
+- Removes basic blocks with no predecessors · ×1
+- Root Signatures Toggle navigation of Root Signatures · ×1
+- Scheduling Information for RISC-V VCIX Instructions · ×1
+- Scudo Hardened Allocator · ×1
+- Segmented Stacks in LLVM · ×1
+- Short-circuiting · ×1
+- Skipping over a comment · ×1
+- Skipping white space during lexical analysis · ×1
+- Source Level Debugging with LLVM · ×1
+- Source code Object code Bytecode Machine code Microcode · ×1
+- Speculative Load Hardening · ×1
+- Sphinx Quickstart Template · ×1
+- Stack maps and patch points in LLVM · ×1
+- Structure using modules with clean simple interfaces · ×1
+- Support for AArch64 Scalable Matrix Extension in LLVM · ×1
+- Symbolizer Markup Format · ×1
+- Syntax of AMDGPU Instruction Modifiers · ×1
+- Syntax of AMDGPU Instruction Operands · ×1
+- Tail-recursive · ×1
+- Telemetry framework in LLVM · ×1
+- The LLVM Instrumentor Pass · ×1
+- The LLVM Target-Independent Code Generator · ×1
+- The Module Information Stream · ×1
+- The Often Misunderstood GEP Instruction · ×1
+- The PDB Global Symbol Stream · ×1
+- The PDB Public Symbol Stream · ×1
+- The PDB Serialized Hash Table Format · ×1
+- The PDB TPI and IPI Streams · ×1
+- The code is in valid SSA form · ×1
+- The entry node to a function must not have predecessors · ×1
+- Trampolines · ×1
+- Transcompilation · ×1
+- Translation · ×1
+- User Guide for AMDGPU Backend · ×1
+- User Guide for NVPTX Back-end · ×1
+- User Guide for RISC-V Target · ×1
+- User Guide for SPIR-V Target · ×1
+- User Guide for the DirectX Target · ×1
+- Using -opt-bisect-limit to debug optimization errors · ×1
+- Using ARM NEON instructions in big-endian mode · ×1
+- Using the New Pass Manager · ×1
+- Vector Predication Roadmap · ×1
+- XRay Flight Data Recorder Trace Format · ×1
+- aa-eval · ×1
+- aggressive-instcombine · ×1
+- always-inline · ×1
+- argpromotion · ×1
+- array access analysis · ×1
+- basic-aa · ×1
+- basiccg · ×1
+- block-placement · ×1
+- break-crit-edges · ×1
+- clang-tblgen · ×1
+- codegenprepare · ×1
+- compiler optimization article · ×1
+- constmerge · ×1
+- da · ×1
+- dead code · ×1
+- deadargelim · ×1
+- domfrontier · ×1
+- domtree · ×1
+- dot-callgraph · ×1
+- dot-cfg · ×1
+- dot-dom · ×1
+- dsymutil · ×1
+- extract-blocks · ×1
+- function · ×1
+- function-attrs · ×1
+- globals-aa · ×1
+- help make it better · ×1
+- indvars · ×1
+- inline · ×1
+- instcount · ×1
+- instnamer · ×1
+- internalize · ×1
+- iv-users · ×1
+- kernel-info · ×1
+- lazy-value-info · ×1
+- lint · ×1
+- lit · ×1
+- llc · ×1
+- lldb-tblgen · ×1
+- lli · ×1
+- llubi · ×1
+- llvm-addr2line · ×1
+- llvm-ar · ×1
+- llvm-as · ×1
+- llvm-bcanalyzer · ×1
+- llvm-calc-occupancy · ×1
+- llvm-cgdata · ×1
+- llvm-config · ×1
+- llvm-cov · ×1
+- llvm-cxxfilt · ×1
+- llvm-cxxmap · ×1
+- llvm-diff · ×1
+- llvm-dis · ×1
+- llvm-dwarfdump · ×1
+- llvm-dwarfutil · ×1
+- llvm-exegesis · ×1
+- llvm-extract · ×1
+- llvm-gsymutil · ×1
+- llvm-ifs · ×1
+- llvm-ir2vec · ×1
+- llvm-lib · ×1
+- llvm-link · ×1
+- llvm-lipo · ×1
+- llvm-locstats · ×1
+- llvm-mc · ×1
+- llvm-mca · ×1
+- llvm-nm · ×1
+- llvm-objcopy · ×1
+- llvm-objdump · ×1
+- llvm-offload-binary · ×1
+- llvm-opt-report · ×1
+- llvm-otool · ×1
+- llvm-pdbutil · ×1
+- llvm-profdata · ×1
+- llvm-profgen · ×1
+- llvm-ranlib · ×1
+- llvm-readelf · ×1
+- llvm-readobj · ×1
+- llvm-reduce · ×1
+- llvm-remarkutil · ×1
+- llvm-size · ×1
+- llvm-stress · ×1
+- llvm-strings · ×1
+- llvm-strip · ×1
+- llvm-tblgen · ×1
+- llvm-tli-checker · ×1
+- llvm.callgraph Section Layout · ×1
+- loop terminology section for the LCSSA form · ×1
+- loop-reduce · ×1
+- loop-rotate · ×1
+- loop-simplify · ×1
+- loops · ×1
+- lower-atomic · ×1
+- lower-global-dtors · ×1
+- lower-switch · ×1
+- memcpyopt · ×1
+- memdep · ×1
+- mergefunc · ×1
+- mlir-tblgen · ×1
+- module · ×1
+- opt · ×1
+- partial-inliner · ×1
+- postdomtree · ×1
+- print-callgraph · ×1
+- print-callgraph-sccs · ×1
+- print<alias-sets> · ×1
+- print<cfg-sccs> · ×1
+- print<module-debuginfo> · ×1
+- reg2mem · ×1
+- regions · ×1
+- relevant discussion · ×1
+- scalar-evolution · ×1
+- scev-aa · ×1
+- sink · ×1
+- space-time tradeoff · ×1
+- stack-safety · ×1
+- strip · ×1
+- strip-dead-debug-info · ×1
+- strip-dead-prototypes · ×1
+- tailcallelim · ×1
+- tblgen · ×1
+- this · ×1
+- transform-warning · ×1
+- verify · ×1
+- view-cfg · ×1
+- view-dom · ×1
+- view-post-dom · ×1
+- yaml2obj · ×1

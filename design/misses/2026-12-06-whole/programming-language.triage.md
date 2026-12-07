@@ -1,0 +1,100 @@
+# Missed-guess triage: programming-language.md (2026-12-06)
+
+## programming-language · Name a programming language
+
+- Abbreviations (×1): not an answer: A generic word for shortened forms, not a programming language.
+- AdaPower.com (×1): not an answer: A website, not a programming language.
+- Alan (×1): **to the Inbox** as ALAN (heisenbug): ALAN is a text-adventure authoring language for interactive fiction.
+- Alloy (×1): not an answer: Alloy is a declarative specification and modeling language, not a general programming language, and I'm unsure it qualifies.
+- Alphabetical Categorical Chronological Generational (×1): not an answer: A list of sorting or classification schemes, not a language.
+- Anagrams (×1): not an answer: A word-play concept, not a programming language.
+- Available in (×1): not an answer: A phrase, not a programming language.
+- Centum (×1): not an answer: I can't identify a programming language by this name.
+- Combinations (×1): not an answer: A mathematical concept, not a programming language.
+- Comments (×1): not an answer: Source-code annotations, not a programming language.
+- Computer Sciences Corporation (×1): not an answer: A company, not a programming language.
+- Content license (×1): not an answer: A legal term, not a programming language.
+- Corn (×1): not an answer: Not a programming language.
+- Current status (×1): not an answer: A phrase, not a programming language.
+- Death Star (×1): not an answer: A fictional space station, not a programming language.
+- Definitions (×1): not an answer: A generic word, not a programming language.
+- Dot product (×1): not an answer: A vector operation, not a programming language.
+- Dragon curve (×1): not an answer: A fractal curve, not a programming language.
+- ERights.Org (×1): not an answer: A website that documents the E language; the website itself is not a language.
+- Elf (×1): not an answer: I can't identify a programming language by this name; ELF is an executable file format.
+- Factorials (×1): not an answer: A mathematical concept, not a programming language.
+- FizzBuzz (×1): not an answer: A programming exercise, not a language.
+- FoxBase/FoxPro (×1): the model's name 'FoxPro' is already in the bank: FoxPro, descended from FoxBase, is an xBase-family database programming language.
+- GFDL (×1): not an answer: The GNU Free Documentation License, not a programming language.
+- Galton box (×1): not an answer: A probability demonstration device, not a programming language.
+- Gamma function (×1): not an answer: A mathematical function, not a programming language.
+- General Purpose Simulation System (×1): the model's name 'GPSS' is already in the bank: GPSS is a real IBM simulation programming language from the 1960s.
+- G�del (×1): the model's name 'Gödel' is already in the bank: Gödel is a real logic programming language from the 1990s, named after the logician.
+- ISO/IEC 8652 (×1): not an answer: This is the standard number for Ada, not a language name.
+- Infinity (×1): not an answer: Not a programming language.
+- J15 (×1): not an answer: Not a recognised programming language name.
+- Kobol (×1): not an answer: Kobol is a fictional planet from Battlestar Galactica, not a programming language.
+- LIFE (×1): **to the Inbox** as LIFE (heisenbug): LIFE is an obscure early programming language from the 1960s.
+- Ladder (×1): the model's name 'Ladder Logic' is already in the bank: Ladder logic is a graphical PLC programming language in IEC 61131-3.
+- Launched (×1): not an answer: Not a programming language.
+- List of hello world programs (×1): not an answer: A Wikipedia list, not a programming language.
+- List of programming languages for artificial intelligence (×1): not an answer: A Wikipedia list, not a programming language.
+- Lucas numbers (×1): not an answer: A mathematical sequence, not a programming language.
+- MASM Microsoft Assembly x86 (×1): the model's name 'MASM' is already in the bank: MASM is Microsoft's macro assembler for x86 assembly language.
+- Machine code (×1): not an answer: A generic category of low-level code, not a named language.
+- Macsyma (×1): not an answer: Macsyma is a computer algebra system, not a programming language.
+- Mandelbrot set (×1): not an answer: A mathematical fractal, not a programming language.
+- MaxScript internal language 3D Studio Max (×1): the model's name 'MAXScript' is already in the bank: MAXScript is the built-in scripting language of 3ds Max.
+- Media (×1): not an answer: Not a programming language.
+- MediaWiki (×1): not an answer: Wiki software, not a programming language.
+- Mersenne primes (×1): not an answer: A class of prime numbers, not a programming language.
+- Miraheze (×1): not an answer: A wiki hosting service, not a programming language.
+- Morse code (×1): not an answer: A telegraph encoding, not a programming language.
+- NeoBook (×1): **to the Inbox** as NeoBook (heisenbug): NeoBook is a multimedia authoring language from the 1990s.
+- Perfect numbers (×1): not an answer: A number-theory concept, not a programming language.
+- Permutations (×1): not an answer: A combinatorics concept, not a programming language.
+- Phantom (×1): not an answer: No known programming language by this name; unsure, so not a member.
+- PiXCL (×1): not an answer: No known programming language by this name; unsure, so not a member.
+- Prime numbers (×1): not an answer: A mathematical concept, not a programming language.
+- Primorial (×1): not an answer: A mathematical function, not a programming language.
+- Programming languages (×1): not an answer: A generic category, not a named language.
+- Quaternions (×1): not an answer: A mathematical number system, not a programming language.
+- Quine (×1): not an answer: A self-reproducing program concept, not a named language.
+- Quotations (×1): not an answer: Not a programming language.
+- RPL/2 (×1): **to the Inbox** as RPL/2 (heisenbug): A real HP calculator stack-based language used on the HP 48 and later models.
+- Random numbers (×1): not an answer: A general concept, not a programming language.
+- Resources (×1): not an answer: Not a programming language.
+- Roman numerals (×1): not an answer: A numeral system, not a programming language.
+- Roots of unity (×1): not an answer: A mathematical concept, not a programming language.
+- Rosetta Stone (×1): not an answer: An ancient artifact, not a programming language.
+- Rosetta@home (×1): not an answer: A distributed computing project, not a programming language.
+- Rot13 (×1): not an answer: A simple substitution cipher, not a programming language.
+- SEDOLs (×1): not an answer: Stock identifiers, not a programming language.
+- SPITBOL (×1): **to the Inbox** as SPITBOL (heisenbug): A historical high-performance implementation of the SNOBOL4 string-processing language.
+- Semiprimes (×1): not an answer: A mathematical concept, not a programming language.
+- Sourceforge (×1): not an answer: A code hosting website, not a programming language.
+- Statistics (×1): not an answer: A field of study, not a programming language.
+- Sudoku (×1): not an answer: A number puzzle, not a programming language.
+- Taxicab numbers (×1): not an answer: A mathematical concept, not a programming language.
+- TempleOS (×1): not an answer: An operating system, not a programming language, though it uses HolyC.
+- Tensilica (×1): not an answer: Tensilica is a processor company, and its TIE is an extension language, not a standalone programming language.
+- Textbooks (×1): not an answer: Textbooks are not a programming language.
+- Theta (×1): not an answer: No well-known named programming language matches this, so I am unsure.
+- Tic-tac-toe (×1): not an answer: Tic-tac-toe is a game, not a programming language.
+- Tower of Hanoi (×1): not an answer: The Tower of Hanoi is a puzzle, not a programming language.
+- Ulam spiral (×1): not an answer: The Ulam spiral is a number-theory visualization, not a programming language.
+- UniComal (×1): **to the Inbox** as UniComal (race): UniComal is a real 1980s dialect of the COMAL educational language.
+- Vampire numbers (×1): not an answer: Vampire numbers are a mathematical concept, not a programming language.
+- Visual Basic (×1): **to the Inbox** as Visual Basic (npe): Visual Basic is a widely used Microsoft programming language, historically significant.
+- Website (×1): not an answer: A website is not a programming language.
+- Wikifunctions (×1): not an answer: Wikifunctions is a Wikimedia wiki platform for functions, not a named programming language.
+- WinBatch (×1): **to the Inbox** as WinBatch (race): WinBatch is a real Windows scripting language from Wilson WindowWare.
+- Winbatch (×1): already added to the Inbox earlier in this run: WinBatch is a real Windows scripting language; this is a casing variant.
+- Written in (×1): not an answer: This is a phrase, not a programming language.
+- XMOS architecture (×1): not an answer: XMOS architecture names a chip family, not a programming language.
+- XST (×1): not an answer: XST is Xilinx's synthesis tool, not a programming language.
+- Zebra Puzzle (×1): not an answer: The Zebra Puzzle is a logic puzzle, not a programming language.
+- cT (×1): not an answer: No well-known named programming language matches this, so I am unsure.
+- classic (×1): not an answer: Classic is a generic word, not a specific programming language.
+- elastiC (×1): not an answer: No well-known named programming language matches this, so I am unsure.
+- ooRexx (×1): **to the Inbox** as ooRexx (race): ooRexx (Open Object Rexx) is a real object-oriented REXX programming language.

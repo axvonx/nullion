@@ -1,0 +1,102 @@
+{
+ "5K": {
+  "member": true,
+  "tier_ok": false,
+  "why": "UHD/K standard named in the Wikipedia display resolution list. Scope spec ranks 5K as race, not Null pointer exception."
+ },
+ "HVGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Half-VGA graphics standard in the Wikipedia display resolution list. VGA-family variant, obscure enough for Heisenbug."
+ },
+ "SXGA": {
+  "member": true,
+  "tier_ok": false,
+  "why": "VGA-family standard in the Wikipedia list. Scope spec ranks SXGA as leak, not Heisenbug."
+ },
+ "576p": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 'p' video resolution in the Wikipedia video formats category. Niche SD PAL format, so deep tier is plausible."
+ },
+ "XGA+": {
+  "member": false,
+  "tier_ok": true,
+  "why": "Differs from XGA only by a plus sign, so it is a punctuation alias of XGA under the membership rule, not a new entry."
+ },
+ "FWXGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named wide XGA variant in the Wikipedia display resolution list and in the VGA-family widescreen scope. Deep tier fits."
+ },
+ "480p": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named 'p' SD video resolution in the Wikipedia video formats and television terminology categories."
+ },
+ "QUXGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "High-end QXGA-line standard in the Wikipedia list. Scope spec ranks it Heisenbug."
+ },
+ "WQXGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "High-end QXGA-line wide standard in the Wikipedia list. Scope spec ranks it Heisenbug."
+ },
+ "DVGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named VGA-derived mode in the Wikipedia display resolution list and a disambiguation page. Deep tier fits."
+ },
+ "WQVGA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wide quarter-VGA standard in the Wikipedia display resolution list. Deep tier fits."
+ },
+ "WSXGA": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Widescreen SXGA standard in the Wikipedia list. It is comparable to WUXGA (leak), so Heisenbug is too deep."
+ },
+ "UWQHD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Ultra-wide QHD name in the Wikipedia display resolution list. Deeper than WQHD, so Heisenbug is plausible."
+ },
+ "4K": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Core UHD/K name, with Ultra HD and UHD evidence in the computer display standards category. Scope spec ranks it off-by-one."
+ },
+ "DUHD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named UHD-line entry in the Wikipedia display resolution list. Deep tier fits."
+ },
+ "1080i": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named HD video resolution in the Wikipedia video formats and television terminology categories. Common enough for Null pointer exception."
+ },
+ "576i": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named SD interlaced video resolution in the Wikipedia video formats and television terminology categories. Niche, so Heisenbug fits."
+ },
+ "Hercules": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Legacy graphics mode standard (Hercules Graphics Card) in the Wikipedia computer display standards category. Scope spec ranks it race, not Heisenbug."
+ },
+ "DFHD": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named dual-FHD-line entry in the Wikipedia display resolution list. Deep tier fits."
+ },
+ "VGA": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Core legacy graphics standard with Video Graphics Array evidence. Scope spec ranks VGA as off-by-one, not Null pointer exception."
+ }
+}

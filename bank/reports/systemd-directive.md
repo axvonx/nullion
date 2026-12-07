@@ -299,3 +299,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/systemd-directive.md: 4.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:13 UTC (Sonnet; precision check 0/2; flagged (stayed in the Inbox): MountImage (The documented systemd.exec keys are MountImages= (plural) and MountImagePolicy=. The singular looks like a truncation or variant of MountImages=, and the evidence line is only a reconstructed fragment.); RootDirectoryFileDescriptor (I don't know of a unit-file key with this name. It looks like a D-Bus/API-level property, which the scope excludes, and the evidence is only a reconstructed line, so I can't confirm it exists as a directive.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/systemd-directive.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:48 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): RootDirectoryFileDescriptor (The source line shows only the name, no trailing '='. I recall RootDirectoryFileDescriptor as a D-Bus property or exec context field for transient units, not a unit-file directive, and the scope excludes D-Bus property names. No settable key by that name appears in systemd.exec, so I can't confirm it exists as a directive.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): MountImage.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/systemd-directive.md: 4.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

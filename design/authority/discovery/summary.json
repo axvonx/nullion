@@ -10,6 +10,39 @@
   "candidates": 3,
   "status": "approved"
  },
+ "aapi-computing-pioneer": {
+  "best": {
+   "bank": 25,
+   "bank_total": 119,
+   "head": 26,
+   "head_total": 49,
+   "url": "https://en.wikipedia.org/wiki/List_of_Asian_Americans"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "acpi-table": {
+  "best": {
+   "bank": 60,
+   "bank_total": 61,
+   "head": 19,
+   "head_total": 19,
+   "url": "https://uefi.org/specs/ACPI/6.5/05_ACPI_Software_Programming_Model.html"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "apple-macintosh-model": {
+  "best": {
+   "bank": 64,
+   "bank_total": 67,
+   "head": 51,
+   "head_total": 52,
+   "url": "https://en.wikipedia.org/wiki/List_of_Mac_models"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
  "approximate-nearest-neighbor-index": {
   "best": {
    "bank": 18,
@@ -21,26 +54,169 @@
   "candidates": 5,
   "status": "approved"
  },
+ "arcade-game": {
+  "best": {
+   "bank": 24,
+   "bank_total": 309,
+   "head": 8,
+   "head_total": 118,
+   "url": "https://en.wikipedia.org/wiki/Category:Arcade_video_games"
+  },
+  "candidates": 0,
+  "status": "draft"
+ },
+ "arcade-system-board": {
+  "best": {
+   "bank": 7,
+   "bank_total": 22,
+   "head": 4,
+   "head_total": 8,
+   "url": "https://en.wikipedia.org/wiki/List_of_Sega_arcade_system_boards"
+  },
+  "candidates": 1,
+  "status": "draft"
+ },
+ "architectural-pattern": {
+  "best": {
+   "bank": 15,
+   "bank_total": 70,
+   "head": 20,
+   "head_total": 52,
+   "url": "https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "arm-core": {
+  "best": {
+   "bank": 92,
+   "bank_total": 94,
+   "head": 52,
+   "head_total": 52,
+   "url": "https://en.wikipedia.org/wiki/List_of_ARM_processors"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "assistive-technology": {
+  "best": {
+   "bank": 21,
+   "bank_total": 102,
+   "head": 18,
+   "head_total": 50,
+   "url": "https://en.wikipedia.org/wiki/List_of_screen_readers"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "basic-keyword": {
+  "best": {
+   "bank": 79,
+   "bank_total": 99,
+   "head": 54,
+   "head_total": 59,
+   "url": "https://www.c64-wiki.com/wiki/token"
+  },
+  "candidates": 3,
+  "status": "draft"
+ },
+ "black-computing-pioneer": {
+  "best": {
+   "bank": 26,
+   "bank_total": 41,
+   "head": 13,
+   "head_total": 15,
+   "url": "https://en.wikipedia.org/wiki/List_of_African-American_women_in_STEM_fields"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
  "block-cipher": {
   "best": {
-   "bank": 30,
-   "bank_total": 56,
-   "head": 28,
-   "head_total": 37,
+   "bank": 34,
+   "bank_total": 112,
+   "head": 27,
+   "head_total": 35,
    "url": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html"
   },
   "candidates": 1,
   "status": "approved"
  },
+ "bluetooth-profile": {
+  "best": {
+   "bank": 33,
+   "bank_total": 56,
+   "head": 17,
+   "head_total": 17,
+   "url": "https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "bootloader": {
+  "best": {
+   "bank": 24,
+   "bank_total": 64,
+   "head": 19,
+   "head_total": 24,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_bootloaders"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
  "bug": {
   "best": {
    "bank": 8,
-   "bank_total": 109,
+   "bank_total": 120,
    "head": 13,
-   "head_total": 78,
+   "head_total": 84,
    "url": "https://www.nist.gov/itl/ai/ai-standards-and-guidelines-group/taxonomy-software-flaws"
   },
   "candidates": 0,
+  "status": "approved"
+ },
+ "bug-tracker": {
+  "best": {
+   "bank": 22,
+   "bank_total": 61,
+   "head": 23,
+   "head_total": 38,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "build-tool": {
+  "best": {
+   "bank": 33,
+   "bank_total": 79,
+   "head": 33,
+   "head_total": 50,
+   "url": "https://en.wikipedia.org/wiki/List_of_build_automation_software"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "bus-standard": {
+  "best": {
+   "bank": 54,
+   "bank_total": 83,
+   "head": 65,
+   "head_total": 75,
+   "url": "https://en.wikipedia.org/wiki/List_of_interface_bit_rates"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "cache-replacement-policy": {
+  "best": {
+   "bank": 25,
+   "bank_total": 60,
+   "head": 17,
+   "head_total": 20,
+   "url": "https://en.wikipedia.org/wiki/Cache_replacement_policies"
+  },
+  "candidates": 4,
   "status": "approved"
  },
  "cad-software": {
@@ -54,6 +230,72 @@
   "candidates": 3,
   "status": "approved"
  },
+ "character-encoding": {
+  "best": {
+   "bank": 104,
+   "bank_total": 432,
+   "head": 48,
+   "head_total": 58,
+   "url": "https://docs.python.org/3/library/codecs.html#standard-encodings"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "chatbot": {
+  "best": {
+   "bank": 40,
+   "bank_total": 61,
+   "head": 34,
+   "head_total": 42,
+   "url": "https://en.wikipedia.org/wiki/List_of_chatbots"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "cheat-code": {
+  "best": {
+   "bank": 4,
+   "bank_total": 19,
+   "head": 4,
+   "head_total": 13,
+   "url": "https://www.complex.com/pop-culture/a/miguel-concepcion/the-50-greatest-cheats-in-video-games"
+  },
+  "candidates": 0,
+  "status": "draft"
+ },
+ "chess-engine": {
+  "best": {
+   "bank": 57,
+   "bank_total": 61,
+   "head": 29,
+   "head_total": 31,
+   "url": "https://www.chessprogramming.org/Engines"
+  },
+  "candidates": 4,
+  "status": "draft"
+ },
+ "ci-service": {
+  "best": {
+   "bank": 31,
+   "bank_total": 61,
+   "head": 30,
+   "head_total": 37,
+   "url": "https://raw.githubusercontent.com/watson/ci-info/master/vendors.json"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "classic-ai-program": {
+  "best": {
+   "bank": 40,
+   "bank_total": 175,
+   "head": 30,
+   "head_total": 70,
+   "url": "https://en.wikipedia.org/wiki/List_of_artificial_intelligence_projects"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
  "clustering-algorithm": {
   "best": {
    "bank": 34,
@@ -63,6 +305,39 @@
    "url": "https://en.wikipedia.org/wiki/Cluster_analysis"
   },
   "candidates": 5,
+  "status": "approved"
+ },
+ "cms": {
+  "best": {
+   "bank": 81,
+   "bank_total": 157,
+   "head": 49,
+   "head_total": 90,
+   "url": "https://en.wikipedia.org/wiki/List_of_content_management_systems"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "code-formatter": {
+  "best": {
+   "bank": 133,
+   "bank_total": 150,
+   "head": 55,
+   "head_total": 59,
+   "url": "https://github.com/hougesen/mdsf"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "code-smell": {
+  "best": {
+   "bank": 50,
+   "bank_total": 112,
+   "head": 37,
+   "head_total": 61,
+   "url": "https://luzkan.github.io/smells"
+  },
+  "candidates": 2,
   "status": "approved"
  },
  "collision-detection-algorithm": {
@@ -111,10 +386,10 @@
  },
  "compiler": {
   "best": {
-   "bank": 33,
-   "bank_total": 70,
-   "head": 38,
-   "head_total": 71,
+   "bank": 143,
+   "bank_total": 213,
+   "head": 56,
+   "head_total": 91,
    "url": "https://en.wikipedia.org/wiki/List_of_compilers"
   },
   "candidates": 2,
@@ -122,10 +397,10 @@
  },
  "compiler-optimization": {
   "best": {
-   "bank": 28,
-   "bank_total": 90,
-   "head": 42,
-   "head_total": 56,
+   "bank": 43,
+   "bank_total": 108,
+   "head": 46,
+   "head_total": 61,
    "url": "https://en.wikipedia.org/wiki/Optimizing_compiler"
   },
   "candidates": 2,
@@ -164,6 +439,39 @@
   "candidates": 0,
   "status": "approved"
  },
+ "computer-film": {
+  "best": {
+   "bank": 70,
+   "bank_total": 161,
+   "head": 53,
+   "head_total": 105,
+   "url": "https://en.wikipedia.org/wiki/List_of_artificial_intelligence_films"
+  },
+  "candidates": 1,
+  "status": "draft"
+ },
+ "computer-port": {
+  "best": {
+   "bank": 41,
+   "bank_total": 113,
+   "head": 37,
+   "head_total": 60,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_connectors"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "computing-benchmark": {
+  "best": {
+   "bank": 53,
+   "bank_total": 235,
+   "head": 42,
+   "head_total": 129,
+   "url": "https://en.wikipedia.org/wiki/Category:Benchmarks_(computing)"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
  "concurrency-control-protocol": {
   "best": {
    "bank": 10,
@@ -197,13 +505,46 @@
   "candidates": 1,
   "status": "approved"
  },
+ "copy-protection": {
+  "best": {
+   "bank": 43,
+   "bank_total": 91,
+   "head": 30,
+   "head_total": 49,
+   "url": "https://en.wikipedia.org/wiki/Digital_rights_management"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
  "cpu-side-channel-attack": {
   "best": {
-   "bank": 30,
-   "bank_total": 59,
-   "head": 29,
-   "head_total": 43,
+   "bank": 33,
+   "bank_total": 69,
+   "head": 28,
+   "head_total": 40,
    "url": "https://arxiv.org/html/2505.04896v1"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "cpu-socket": {
+  "best": {
+   "bank": 75,
+   "bank_total": 78,
+   "head": 43,
+   "head_total": 44,
+   "url": "https://en.wikipedia.org/wiki/CPU_socket"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "cryptographic-attack": {
+  "best": {
+   "bank": 61,
+   "bank_total": 111,
+   "head": 43,
+   "head_total": 58,
+   "url": "https://en.wikipedia.org/wiki/Category:Cryptographic_attacks"
   },
   "candidates": 2,
   "status": "approved"
@@ -221,11 +562,22 @@
  },
  "cryptographic-hash-function": {
   "best": {
-   "bank": 41,
-   "bank_total": 53,
+   "bank": 54,
+   "bank_total": 78,
    "head": 38,
    "head_total": 41,
    "url": "https://en.wikipedia.org/wiki/Comparison_of_cryptographic_hash_functions"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "css-framework": {
+  "best": {
+   "bank": 24,
+   "bank_total": 69,
+   "head": 19,
+   "head_total": 29,
+   "url": "https://github.com/troxler/awesome-css-frameworks"
   },
   "candidates": 2,
   "status": "approved"
@@ -252,6 +604,105 @@
   "candidates": 3,
   "status": "approved"
  },
+ "debugger": {
+  "best": {
+   "bank": 27,
+   "bank_total": 85,
+   "head": 26,
+   "head_total": 49,
+   "url": "https://en.wikipedia.org/wiki/List_of_debuggers"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "dec-computer": {
+  "best": {
+   "bank": 101,
+   "bank_total": 191,
+   "head": 33,
+   "head_total": 47,
+   "url": "https://en.wikipedia.org/wiki/List_of_VAX_computers"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "defunct-computer-company": {
+  "best": {
+   "bank": 172,
+   "bank_total": 534,
+   "head": 48,
+   "head_total": 81,
+   "url": "https://en.wikipedia.org/wiki/List_of_computer_system_manufacturers"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "dependency-injection-framework": {
+  "best": {
+   "bank": 37,
+   "bank_total": 151,
+   "head": 22,
+   "head_total": 43,
+   "url": "https://awesome.ecosyste.ms/topics/dependency-injection"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "design-pattern": {
+  "best": {
+   "bank": 141,
+   "bank_total": 144,
+   "head": 111,
+   "head_total": 115,
+   "url": "https://java-design-patterns.com/patterns/"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "design-principle": {
+  "best": {
+   "bank": 22,
+   "bank_total": 74,
+   "head": 26,
+   "head_total": 56,
+   "url": "https://en.wikipedia.org/wiki/List_of_software_development_philosophies"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "device-jailbreak": {
+  "best": {
+   "bank": 43,
+   "bank_total": 51,
+   "head": 19,
+   "head_total": 22,
+   "url": "https://theapplewiki.com/wiki/Category:Jailbreaks"
+  },
+  "candidates": 1,
+  "status": "draft"
+ },
+ "disassembler": {
+  "best": {
+   "bank": 22,
+   "bank_total": 61,
+   "head": 15,
+   "head_total": 28,
+   "url": "https://en.wikibooks.org/wiki/X86_Disassembly/Disassemblers_and_Decompilers"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "display-technology": {
+  "best": {
+   "bank": 33,
+   "bank_total": 76,
+   "head": 29,
+   "head_total": 34,
+   "url": "https://en.wikipedia.org/wiki/Template:Display_technology"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
  "distributed-hash-table": {
   "best": {
    "bank": 12,
@@ -265,13 +716,35 @@
  },
  "dns-record-type": {
   "best": {
-   "bank": 68,
-   "bank_total": 68,
-   "head": 53,
-   "head_total": 53,
+   "bank": 91,
+   "bank_total": 91,
+   "head": 46,
+   "head_total": 46,
    "url": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml"
   },
   "candidates": 6,
+  "status": "approved"
+ },
+ "documentation-generator": {
+  "best": {
+   "bank": 19,
+   "bank_total": 69,
+   "head": 26,
+   "head_total": 45,
+   "url": "https://github.com/pengqun/awesome-documentation"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "domain-specific-language": {
+  "best": {
+   "bank": 92,
+   "bank_total": 354,
+   "head": 64,
+   "head_total": 157,
+   "url": "https://en.wikipedia.org/wiki/List_of_programming_languages_by_type"
+  },
+  "candidates": 0,
   "status": "approved"
  },
  "dynamic-programming-problem": {
@@ -281,6 +754,72 @@
    "head": 26,
    "head_total": 57,
    "url": "https://en.wikipedia.org/wiki/Category:Dynamic_programming"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "elf-section": {
+  "best": {
+   "bank": 26,
+   "bank_total": 72,
+   "head": 20,
+   "head_total": 24,
+   "url": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "elliptic-curve": {
+  "best": {
+   "bank": 43,
+   "bank_total": 68,
+   "head": 12,
+   "head_total": 13,
+   "url": "https://github.com/openssl/openssl/blob/master/crypto/ec/ec_curve.c"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "emulator": {
+  "best": {
+   "bank": 32,
+   "bank_total": 91,
+   "head": 34,
+   "head_total": 50,
+   "url": "https://en.wikipedia.org/wiki/List_of_video_game_console_emulators"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "environment-variable": {
+  "best": {
+   "bank": 19,
+   "bank_total": 31,
+   "head": 18,
+   "head_total": 26,
+   "url": "https://en.wikipedia.org/wiki/Environment_variable"
+  },
+  "candidates": 1,
+  "status": "draft"
+ },
+ "error-code": {
+  "best": {
+   "bank": 27,
+   "bank_total": 90,
+   "head": 23,
+   "head_total": 35,
+   "url": "https://en.wikipedia.org/wiki/List_of_algebraic_coding_theory_topics"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "exploit-mitigation": {
+  "best": {
+   "bank": 15,
+   "bank_total": 63,
+   "head": 13,
+   "head_total": 28,
+   "url": "https://github.com/nccgroup/exploit_mitigations/blob/main/linux_mitigations.md"
   },
   "candidates": 0,
   "status": "approved"
@@ -296,65 +835,164 @@
   "candidates": 2,
   "status": "approved"
  },
+ "fictional-hacker": {
+  "best": {
+   "bank": 33,
+   "bank_total": 48,
+   "head": 13,
+   "head_total": 16,
+   "url": "https://en.wikipedia.org/wiki/List_of_fictional_hackers"
+  },
+  "candidates": 2,
+  "status": "draft"
+ },
+ "file-sharing": {
+  "best": {
+   "bank": 50,
+   "bank_total": 74,
+   "head": 33,
+   "head_total": 37,
+   "url": "https://en.wikipedia.org/wiki/List_of_P2P_protocols"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
  "filesystem": {
   "best": {
-   "bank": 63,
-   "bank_total": 101,
-   "head": 68,
-   "head_total": 69,
+   "bank": 118,
+   "bank_total": 165,
+   "head": 69,
+   "head_total": 70,
    "url": "https://en.wikipedia.org/wiki/List_of_file_systems"
   },
   "candidates": 4,
   "status": "approved"
  },
+ "floating-point-format": {
+  "best": {
+   "bank": 19,
+   "bank_total": 60,
+   "head": 11,
+   "head_total": 12,
+   "url": "https://en.wikipedia.org/wiki/Minifloat"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "frontend-ui-library": {
+  "best": {
+   "bank": 26,
+   "bank_total": 78,
+   "head": 30,
+   "head_total": 72,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "fuzzer": {
+  "best": {
+   "bank": 19,
+   "bank_total": 77,
+   "head": 18,
+   "head_total": 24,
+   "url": "https://github.com/secfigo/Awesome-Fuzzing"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "game-ai-technique": {
+  "best": {
+   "bank": 24,
+   "bank_total": 95,
+   "head": 23,
+   "head_total": 48,
+   "url": "https://andrewaltimit.github.io/Documentation/docs/ai-ml/game-ai.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
  "game-engine": {
   "best": {
-   "bank": 41,
-   "bank_total": 64,
-   "head": 56,
-   "head_total": 59,
+   "bank": 142,
+   "bank_total": 171,
+   "head": 67,
+   "head_total": 68,
    "url": "https://en.wikipedia.org/wiki/List_of_game_engines"
   },
   "candidates": 2,
   "status": "approved"
  },
+ "game-of-life-pattern": {
+  "best": {
+   "bank": 17,
+   "bank_total": 17,
+   "head": 10,
+   "head_total": 10,
+   "url": "https://sites.cs.ucsb.edu/~gilbert/cs111/matlab/exm/lexicon.txt"
+  },
+  "candidates": 1,
+  "status": "draft"
+ },
  "garbage-collection-algorithm": {
   "best": {
-   "bank": 11,
-   "bank_total": 48,
-   "head": 16,
-   "head_total": 47,
+   "bank": 9,
+   "bank_total": 44,
+   "head": 14,
+   "head_total": 45,
    "url": "https://www.cs.kent.ac.uk/people/staff/rej/gcbook/toc.html"
   },
   "candidates": 0,
   "status": "approved"
  },
+ "git-hosting-service": {
+  "best": {
+   "bank": 25,
+   "bank_total": 58,
+   "head": 23,
+   "head_total": 38,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_source-code-hosting_facilities"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
  "git-subcommand": {
   "best": {
-   "bank": 161,
-   "bank_total": 161,
-   "head": 94,
-   "head_total": 94,
+   "bank": 159,
+   "bank_total": 159,
+   "head": 88,
+   "head_total": 88,
    "url": "https://man7.org/linux/man-pages/man1/git.1.html"
   },
   "candidates": 4,
   "status": "approved"
  },
+ "gpu-microarchitecture": {
+  "best": {
+   "bank": 20,
+   "bank_total": 73,
+   "head": 24,
+   "head_total": 37,
+   "url": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
  "gradient-based-optimizer": {
   "best": {
-   "bank": 31,
-   "bank_total": 58,
-   "head": 30,
-   "head_total": 44,
+   "bank": 42,
+   "bank_total": 69,
+   "head": 28,
+   "head_total": 40,
    "url": "https://optax.readthedocs.io/en/latest/api/optimizers.html"
   },
-  "candidates": 1,
+  "candidates": 2,
   "status": "approved"
  },
  "graph-algorithm": {
   "best": {
-   "bank": 31,
-   "bank_total": 56,
+   "bank": 39,
+   "bank_total": 80,
    "head": 41,
    "head_total": 46,
    "url": "https://en.wikipedia.org/wiki/List_of_algorithms"
@@ -362,15 +1000,81 @@
   "candidates": 4,
   "status": "approved"
  },
- "historical-cipher": {
+ "graphics-api": {
   "best": {
-   "bank": 21,
-   "bank_total": 37,
-   "head": 34,
+   "bank": 13,
+   "bank_total": 32,
+   "head": 22,
    "head_total": 45,
-   "url": "https://www.wikipedia.com/wiki/Classical_cipher"
+   "url": "https://en.wikipedia.org/wiki/Category:Graphics_libraries"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "graphics-card": {
+  "best": {
+   "bank": 109,
+   "bank_total": 307,
+   "head": 61,
+   "head_total": 95,
+   "url": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units"
   },
   "candidates": 2,
+  "status": "approved"
+ },
+ "hardware-description-language": {
+  "best": {
+   "bank": 35,
+   "bank_total": 60,
+   "head": 14,
+   "head_total": 14,
+   "url": "https://en.wikipedia.org/wiki/Hardware_description_language"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "hardware-flaw": {
+  "best": {
+   "bank": 0,
+   "bank_total": 0,
+   "head": 0,
+   "head_total": 0,
+   "url": "https://en.wikipedia.org/wiki/Hardware_bug"
+  },
+  "candidates": 0,
+  "status": "draft"
+ },
+ "hispanic-latino-computing-pioneer": {
+  "best": {
+   "bank": 4,
+   "bank_total": 43,
+   "head": 5,
+   "head_total": 11,
+   "url": "https://en.wikipedia.org/wiki/Category:Hispanic_and_Latino_American_scientists"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "historical-cipher": {
+  "best": {
+   "bank": 38,
+   "bank_total": 85,
+   "head": 33,
+   "head_total": 47,
+   "url": "https://www.wikipedia.com/wiki/Classical_cipher"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "home-computer-1980s": {
+  "best": {
+   "bank": 50,
+   "bank_total": 72,
+   "head": 48,
+   "head_total": 56,
+   "url": "https://en.wikipedia.org/wiki/List_of_home_computers"
+  },
+  "candidates": 4,
   "status": "approved"
  },
  "http-status-code": {
@@ -384,15 +1088,103 @@
   "candidates": 4,
   "status": "approved"
  },
+ "hypervisor": {
+  "best": {
+   "bank": 33,
+   "bank_total": 61,
+   "head": 35,
+   "head_total": 38,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "ide": {
+  "best": {
+   "bank": 48,
+   "bank_total": 71,
+   "head": 75,
+   "head_total": 82,
+   "url": "https://en.wikipedia.org/wiki/List_of_integrated_development_environments"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "ieee-802-standard": {
+  "best": {
+   "bank": 100,
+   "bank_total": 324,
+   "head": 52,
+   "head_total": 93,
+   "url": "https://en.wikipedia.org/wiki/IEEE_802.11"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "image-file-format": {
+  "best": {
+   "bank": 59,
+   "bank_total": 80,
+   "head": 44,
+   "head_total": 45,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_graphics_file_formats"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "image-filter": {
+  "best": {
+   "bank": 15,
+   "bank_total": 79,
+   "head": 15,
+   "head_total": 38,
+   "url": "https://scikit-image.org/docs/stable/api/skimage.filters.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "instant-messenger": {
+  "best": {
+   "bank": 67,
+   "bank_total": 86,
+   "head": 45,
+   "head_total": 47,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_user_features_of_messaging_platforms"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
  "instruction-set-architecture": {
   "best": {
-   "bank": 41,
-   "bank_total": 61,
-   "head": 48,
-   "head_total": 53,
+   "bank": 147,
+   "bank_total": 177,
+   "head": 63,
+   "head_total": 68,
    "url": "https://en.everybodywiki.com/List_of_instruction_sets"
   },
   "candidates": 4,
+  "status": "approved"
+ },
+ "integer-sequence": {
+  "best": {
+   "bank": 100,
+   "bank_total": 258,
+   "head": 41,
+   "head_total": 52,
+   "url": "https://en.wikipedia.org/wiki/List_of_integer_sequences"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "intel-microarchitecture": {
+  "best": {
+   "bank": 62,
+   "bank_total": 66,
+   "head": 39,
+   "head_total": 39,
+   "url": "https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures"
+  },
+  "candidates": 2,
   "status": "approved"
  },
  "it-outage": {
@@ -406,56 +1198,199 @@
   "candidates": 0,
   "status": "approved"
  },
+ "javascript-engine": {
+  "best": {
+   "bank": 31,
+   "bank_total": 44,
+   "head": 17,
+   "head_total": 18,
+   "url": "https://handwiki.org/wiki/Software:List_of_ECMAScript_engines"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "join-algorithm": {
+  "best": {
+   "bank": 4,
+   "bank_total": 53,
+   "head": 7,
+   "head_total": 26,
+   "url": "https://en.wikipedia.org/wiki/Category:Join_algorithms"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "keyboard-layout": {
+  "best": {
+   "bank": 29,
+   "bank_total": 58,
+   "head": 19,
+   "head_total": 19,
+   "url": "https://man.archlinux.org/man/xkeyboard-config"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
  "kubernetes-resource-kind": {
   "best": {
-   "bank": 67,
-   "bank_total": 67,
-   "head": 56,
-   "head_total": 56,
+   "bank": 70,
+   "bank_total": 70,
+   "head": 53,
+   "head_total": 53,
    "url": "https://kubernetes.io/docs/reference/kubernetes-api/group-versions/"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "language-designer": {
+  "best": {
+   "bank": 87,
+   "bank_total": 139,
+   "head": 69,
+   "head_total": 76,
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_programming_languages"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "language-feature": {
+  "best": {
+   "bank": 15,
+   "bank_total": 58,
+   "head": 29,
+   "head_total": 100,
+   "url": "https://rosettacode.org/wiki/Language_Comparison_Table"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "lgbtq-person-in-computing": {
+  "best": {
+   "bank": 3,
+   "bank_total": 18,
+   "head": 6,
+   "head_total": 11,
+   "url": "https://en.wikipedia.org/wiki/LGBTQ_people_in_science"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "linux-boot-parameter": {
+  "best": {
+   "bank": 145,
+   "bank_total": 150,
+   "head": 80,
+   "head_total": 85,
+   "url": "https://docs.kernel.org/admin-guide/kernel-parameters.html"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "linux-capability": {
+  "best": {
+   "bank": 41,
+   "bank_total": 41,
+   "head": 27,
+   "head_total": 27,
+   "url": "https://man7.org/linux/man-pages/man7/capabilities.7.html"
   },
   "candidates": 5,
   "status": "approved"
  },
  "linux-device-node": {
   "best": {
-   "bank": 111,
-   "bank_total": 114,
-   "head": 71,
-   "head_total": 74,
+   "bank": 110,
+   "bank_total": 112,
+   "head": 62,
+   "head_total": 65,
    "url": "https://docs.kernel.org/admin-guide/devices.html"
   },
-  "candidates": 1,
+  "candidates": 2,
   "status": "approved"
  },
  "linux-errno": {
   "best": {
-   "bank": 131,
+   "bank": 124,
    "bank_total": 152,
-   "head": 48,
-   "head_total": 48,
-   "url": "https://chromium.org/chromium-os/developer-library/reference/linux-constants/errnos"
+   "head": 81,
+   "head_total": 81,
+   "url": "https://man7.org/linux/man-pages/man3/errno.3.html"
   },
   "candidates": 3,
-  "status": "draft"
+  "status": "approved"
  },
- "linux-system-call": {
+ "linux-kernel-config-option": {
   "best": {
-   "bank": 430,
-   "bank_total": 440,
-   "head": 136,
-   "head_total": 137,
-   "url": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html"
+   "bank": 19,
+   "bank_total": 232,
+   "head": 18,
+   "head_total": 147,
+   "url": "https://cateee.net/lkddb/web-lkddb/index_E.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "linux-kernel-thread": {
+  "best": {
+   "bank": 5,
+   "bank_total": 60,
+   "head": 5,
+   "head_total": 18,
+   "url": "https://docs.kernel.org/admin-guide/kernel-per-CPU-kthreads.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "linux-network-interface-type": {
+  "best": {
+   "bank": 46,
+   "bank_total": 68,
+   "head": 28,
+   "head_total": 35,
+   "url": "https://man.archlinux.org/man/ip-link.8.en"
   },
   "candidates": 6,
   "status": "approved"
  },
+ "linux-perf-event": {
+  "best": {
+   "bank": 19,
+   "bank_total": 62,
+   "head": 16,
+   "head_total": 31,
+   "url": "https://android.googlesource.com/kernel/common/+/e113eb454e92/include/uapi/linux/perf_event.h"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "linux-sysctl-key": {
+  "best": {
+   "bank": 13,
+   "bank_total": 81,
+   "head": 11,
+   "head_total": 40,
+   "url": "https://docs.kernel.org/admin-guide/sysctl/vm.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "linux-system-call": {
+  "best": {
+   "bank": 460,
+   "bank_total": 499,
+   "head": 133,
+   "head_total": 134,
+   "url": "https://www.man7.org/linux/man-pages/man2/syscalls.2.html"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
  "linux-tracing-tool": {
   "best": {
-   "bank": 21,
-   "bank_total": 207,
+   "bank": 22,
+   "bank_total": 206,
    "head": 27,
-   "head_total": 59,
+   "head_total": 57,
    "url": "https://jvns.ca/blog/2017/07/05/linux-tracing-systems"
   },
   "candidates": 0,
@@ -464,7 +1399,7 @@
  "lock": {
   "best": {
    "bank": 15,
-   "bank_total": 108,
+   "bank_total": 117,
    "head": 14,
    "head_total": 66,
    "url": "https://documentation.ubuntu.com/real-time/latest/explanation/locks"
@@ -472,26 +1407,114 @@
   "candidates": 0,
   "status": "approved"
  },
+ "logging-library": {
+  "best": {
+   "bank": 17,
+   "bank_total": 73,
+   "head": 20,
+   "head_total": 42,
+   "url": "https://awesome.ecosyste.ms/topics/logging?page=1"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
  "lossless-compression-algorithm": {
   "best": {
-   "bank": 28,
-   "bank_total": 49,
-   "head": 36,
-   "head_total": 45,
+   "bank": 61,
+   "bank_total": 107,
+   "head": 41,
+   "head_total": 51,
    "url": "https://en.wikipedia.org/wiki/Lossless_compression"
   },
   "candidates": 1,
   "status": "approved"
  },
+ "macos-version": {
+  "best": {
+   "bank": 58,
+   "bank_total": 78,
+   "head": 32,
+   "head_total": 37,
+   "url": "https://en.wikipedia.org/wiki/Classic_Mac_OS"
+  },
+  "candidates": 6,
+  "status": "draft"
+ },
+ "malware-family": {
+  "best": {
+   "bank": 223,
+   "bank_total": 727,
+   "head": 59,
+   "head_total": 105,
+   "url": "https://attack.mitre.org/software/"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
  "map-projection": {
   "best": {
    "bank": 41,
-   "bank_total": 126,
-   "head": 41,
-   "head_total": 44,
+   "bank_total": 114,
+   "head": 12,
+   "head_total": 13,
    "url": "https://en.wikipedia.com/wiki/List_of_Map_Projections"
   },
   "candidates": 5,
+  "status": "retired"
+ },
+ "map-software": {
+  "best": {
+   "bank": 63,
+   "bank_total": 317,
+   "head": 48,
+   "head_total": 125,
+   "url": "https://en.wikipedia.org/wiki/List_of_geographic_information_systems_software"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "markup-language": {
+  "best": {
+   "bank": 54,
+   "bank_total": 192,
+   "head": 49,
+   "head_total": 76,
+   "url": "https://en.wikipedia.org/wiki/List_of_document_markup_languages"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "matrix-factorization": {
+  "best": {
+   "bank": 20,
+   "bank_total": 56,
+   "head": 18,
+   "head_total": 20,
+   "url": "https://en.wikipedia.org/wiki/Matrix_decomposition"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "mcmc-sampling-algorithm": {
+  "best": {
+   "bank": 21,
+   "bank_total": 67,
+   "head": 12,
+   "head_total": 13,
+   "url": "https://blackjax-devs.github.io/blackjax/"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "media-player": {
+  "best": {
+   "bank": 56,
+   "bank_total": 145,
+   "head": 43,
+   "head_total": 53,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_video_player_software"
+  },
+  "candidates": 2,
   "status": "approved"
  },
  "memory-allocator": {
@@ -505,89 +1528,474 @@
   "candidates": 0,
   "status": "approved"
  },
+ "memory-consistency-model": {
+  "best": {
+   "bank": 16,
+   "bank_total": 61,
+   "head": 11,
+   "head_total": 27,
+   "url": "https://en.wikipedia.org/wiki/Consistency_model"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "memory-technology": {
+  "best": {
+   "bank": 41,
+   "bank_total": 46,
+   "head": 69,
+   "head_total": 71,
+   "url": "https://en.wikipedia.org/wiki/Computer_memory"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "microprocessor": {
+  "best": {
+   "bank": 158,
+   "bank_total": 291,
+   "head": 72,
+   "head_total": 100,
+   "url": "https://en.wikipedia.org/wiki/Microprocessor_chronology"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "mobile-operating-system": {
+  "best": {
+   "bank": 54,
+   "bank_total": 77,
+   "head": 44,
+   "head_total": 45,
+   "url": "https://en.wikipedia.org/wiki/Mobile_operating_system"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "monitoring-system": {
+  "best": {
+   "bank": 23,
+   "bank_total": 67,
+   "head": 32,
+   "head_total": 62,
+   "url": "https://github.com/Enapiuz/awesome-monitoring"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "multiplication-algorithm": {
+  "best": {
+   "bank": 13,
+   "bank_total": 61,
+   "head": 7,
+   "head_total": 11,
+   "url": "https://en.wikipedia.org/wiki/Multiplication_algorithm"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "music-software": {
+  "best": {
+   "bank": 129,
+   "bank_total": 187,
+   "head": 25,
+   "head_total": 28,
+   "url": "https://en.wikipedia.org/wiki/List_of_music_software"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "named-graph": {
+  "best": {
+   "bank": 68,
+   "bank_total": 377,
+   "head": 47,
+   "head_total": 112,
+   "url": "https://networkx.org/documentation/stable/reference/generators.html"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
  "network-protocol": {
   "best": {
-   "bank": 88,
-   "bank_total": 156,
-   "head": 82,
-   "head_total": 102,
+   "bank": 278,
+   "bank_total": 592,
+   "head": 135,
+   "head_total": 169,
    "url": "https://www.ietf.org/rfc/rfc-index.txt"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "neural-network-architecture": {
+  "best": {
+   "bank": 37,
+   "bank_total": 113,
+   "head": 37,
+   "head_total": 54,
+   "url": "https://en.wikipedia.org/wiki/Category:Neural_network_architectures"
   },
   "candidates": 3,
   "status": "approved"
  },
  "non-cryptographic-hash-function": {
   "best": {
-   "bank": 32,
-   "bank_total": 75,
-   "head": 32,
-   "head_total": 42,
+   "bank": 40,
+   "bank_total": 87,
+   "head": 36,
+   "head_total": 47,
    "url": "https://en.wikipedia.org/wiki/List_of_hash_functions"
   },
   "candidates": 2,
   "status": "approved"
  },
+ "numerical-quadrature-rule": {
+  "best": {
+   "bank": 18,
+   "bank_total": 64,
+   "head": 13,
+   "head_total": 13,
+   "url": "https://en.wikipedia.org/wiki/Numerical_integration"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "numerical-root-finding-method": {
+  "best": {
+   "bank": 26,
+   "bank_total": 57,
+   "head": 14,
+   "head_total": 15,
+   "url": "https://en.wikipedia.org/wiki/Polynomial_root-finding_algorithms"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "ode-solver": {
+  "best": {
+   "bank": 38,
+   "bank_total": 73,
+   "head": 20,
+   "head_total": 26,
+   "url": "https://docs.sciml.ai/DiffEqDocs/v6.19/solvers/ode_solve/"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "online-shopping-site": {
+  "best": {
+   "bank": 22,
+   "bank_total": 273,
+   "head": 14,
+   "head_total": 60,
+   "url": "https://en.wikipedia.org/wiki/List_of_largest_Internet_companies"
+  },
+  "candidates": 0,
+  "status": "draft"
+ },
  "operating-system": {
   "best": {
-   "bank": 618,
-   "bank_total": 2260,
-   "head": 186,
-   "head_total": 367,
+   "bank": 609,
+   "bank_total": 2181,
+   "head": 165,
+   "head_total": 324,
    "url": "https://en.wikipedia.org/wiki/List_of_operating_systems"
   },
   "candidates": 1,
   "status": "approved"
  },
- "post-quantum-signature-scheme": {
+ "orm": {
+  "best": {
+   "bank": 21,
+   "bank_total": 63,
+   "head": 21,
+   "head_total": 49,
+   "url": "https://en.wikipedia.org/wiki/List_of_object%E2%80%93relational_mapping_software"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "package-manager": {
+  "best": {
+   "bank": 44,
+   "bank_total": 73,
+   "head": 54,
+   "head_total": 75,
+   "url": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "parser-generator": {
   "best": {
    "bank": 38,
-   "bank_total": 46,
-   "head": 28,
-   "head_total": 34,
+   "bank_total": 63,
+   "head": 21,
+   "head_total": 28,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "parsing-algorithm": {
+  "best": {
+   "bank": 19,
+   "bank_total": 40,
+   "head": 19,
+   "head_total": 21,
+   "url": "https://www.wikipedia.org/wiki/List_of_parser_generators"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "payment-system": {
+  "best": {
+   "bank": 127,
+   "bank_total": 406,
+   "head": 65,
+   "head_total": 94,
+   "url": "https://en.wikipedia.org/wiki/Mobile_payment"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "penetration-testing-tool": {
+  "best": {
+   "bank": 50,
+   "bank_total": 67,
+   "head": 45,
+   "head_total": 55,
+   "url": "https://raw.githubusercontent.com/BlackArch/blackarch-site/master/data/tools"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "physics-engine": {
+  "best": {
+   "bank": 24,
+   "bank_total": 62,
+   "head": 14,
+   "head_total": 24,
+   "url": "https://en.wikipedia.org/wiki/Physics_engine"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "portable-media-player": {
+  "best": {
+   "bank": 33,
+   "bank_total": 47,
+   "head": 23,
+   "head_total": 26,
+   "url": "https://en.wikipedia.org/wiki/Category:Digital_audio_players"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "post-quantum-signature-scheme": {
+  "best": {
+   "bank": 48,
+   "bank_total": 57,
+   "head": 29,
+   "head_total": 35,
    "url": "https://en.wikipedia.com/wiki/Post-Quantum_Cryptography_Standardization"
   },
   "candidates": 2,
   "status": "approved"
  },
+ "procedural-noise-function": {
+  "best": {
+   "bank": 8,
+   "bank_total": 38,
+   "head": 12,
+   "head_total": 16,
+   "url": "https://docs.rs/crate/noise/0.4.0"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "process-vm": {
+  "best": {
+   "bank": 25,
+   "bank_total": 81,
+   "head": 36,
+   "head_total": 57,
+   "url": "https://en.wikipedia.org/wiki/P-code"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "profiler": {
+  "best": {
+   "bank": 22,
+   "bank_total": 80,
+   "head": 26,
+   "head_total": 51,
+   "url": "https://github.com/msaroufim/awesome-profiling"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "programming-contest": {
+  "best": {
+   "bank": 30,
+   "bank_total": 33,
+   "head": 30,
+   "head_total": 33,
+   "url": "https://en.wikipedia.org/wiki/Category:Programming_contests"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
  "programming-language": {
   "best": {
-   "bank": 659,
-   "bank_total": 1875,
-   "head": 216,
-   "head_total": 344,
+   "bank": 705,
+   "bank_total": 1868,
+   "head": 224,
+   "head_total": 338,
    "url": "https://en.wikipedia.org/wiki/List_of_programming_languages"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "programming-paradigm": {
+  "best": {
+   "bank": 52,
+   "bank_total": 86,
+   "head": 35,
+   "head_total": 42,
+   "url": "https://en.wikipedia.org/wiki/Category:Programming_paradigms"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "proof-system": {
+  "best": {
+   "bank": 2,
+   "bank_total": 83,
+   "head": 2,
+   "head_total": 18,
+   "url": "https://arxiv.org/pdf/2502.07063"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "pseudorandom-number-generator": {
+  "best": {
+   "bank": 43,
+   "bank_total": 77,
+   "head": 25,
+   "head_total": 29,
+   "url": "https://en.wikipedia.org/wiki/List_of_random_number_generators"
   },
   "candidates": 1,
   "status": "approved"
  },
  "python-stdlib-module": {
   "best": {
-   "bank": 262,
-   "bank_total": 267,
-   "head": 180,
+   "bank": 312,
+   "bank_total": 321,
+   "head": 178,
    "head_total": 180,
    "url": "https://docs.python.org/py-modindex.html"
   },
   "candidates": 4,
   "status": "approved"
  },
+ "quantum-algorithm": {
+  "best": {
+   "bank": 17,
+   "bank_total": 60,
+   "head": 10,
+   "head_total": 10,
+   "url": "https://arxiv.org/html/2407.05178v1"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "refactoring": {
+  "best": {
+   "bank": 67,
+   "bank_total": 76,
+   "head": 65,
+   "head_total": 73,
+   "url": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "removable-storage": {
+  "best": {
+   "bank": 25,
+   "bank_total": 91,
+   "head": 25,
+   "head_total": 45,
+   "url": "https://en.wikipedia.org/wiki/Template:Optical_storage_media"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
  "riscv-extension": {
   "best": {
-   "bank": 75,
-   "bank_total": 86,
-   "head": 39,
-   "head_total": 45,
+   "bank": 76,
+   "bank_total": 78,
+   "head": 40,
+   "head_total": 40,
    "url": "https://sources.debian.org/src/llvm-toolchain-19/1%3A19.1.7-3/llvm/docs/RISCVUsage.rst"
   },
   "candidates": 1,
   "status": "approved"
  },
+ "routing-protocol": {
+  "best": {
+   "bank": 20,
+   "bank_total": 76,
+   "head": 15,
+   "head_total": 24,
+   "url": "https://en.wikipedia.org/wiki/Category:Routing_protocols"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "rust-crate": {
+  "best": {
+   "bank": 27,
+   "bank_total": 879,
+   "head": 19,
+   "head_total": 292,
+   "url": "https://static.crates.io/db-dump.tar.gz"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "scheduling-algorithm": {
+  "best": {
+   "bank": 37,
+   "bank_total": 130,
+   "head": 37,
+   "head_total": 58,
+   "url": "https://en.wikipedia.org/wiki/Scheduling_(computing)"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "search-engine": {
+  "best": {
+   "bank": 85,
+   "bank_total": 123,
+   "head": 47,
+   "head_total": 52,
+   "url": "https://en.wikipedia.org/wiki/List_of_search_engines"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
  "serialization-format": {
   "best": {
-   "bank": 26,
-   "bank_total": 31,
-   "head": 45,
-   "head_total": 54,
+   "bank": 49,
+   "bank_total": 71,
+   "head": 50,
+   "head_total": 67,
    "url": "https://en.wikipedia.org/wiki/Comparison_of_data-serialization_formats"
   },
   "candidates": 2,
@@ -596,75 +2004,427 @@
  "shading-technique": {
   "best": {
    "bank": 12,
-   "bank_total": 81,
+   "bank_total": 99,
    "head": 19,
-   "head_total": 46,
+   "head_total": 48,
    "url": "https://en.wikipedia.org/wiki/List_of_common_shading_algorithms"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "sigint-codename": {
+  "best": {
+   "bank": 76,
+   "bank_total": 96,
+   "head": 22,
+   "head_total": 29,
+   "url": "https://Www.Wikipedia.org/wiki/ANT_catalog"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "simd-extension": {
+  "best": {
+   "bank": 31,
+   "bank_total": 77,
+   "head": 26,
+   "head_total": 31,
+   "url": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "single-board-computer": {
+  "best": {
+   "bank": 25,
+   "bank_total": 86,
+   "head": 15,
+   "head_total": 32,
+   "url": "https://techinfodepot.shoutwiki.com/wiki/List_of_Single-board_computers"
+  },
+  "candidates": 0,
+  "status": "draft"
+ },
+ "social-network": {
+  "best": {
+   "bank": 122,
+   "bank_total": 207,
+   "head": 77,
+   "head_total": 85,
+   "url": "https://en.wikipedia.org/wiki/List_of_social_networking_services"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "socket-address-family": {
+  "best": {
+   "bank": 44,
+   "bank_total": 62,
+   "head": 16,
+   "head_total": 17,
+   "url": "https://github.com/torvalds/linux/blob/master/include/linux/socket.h"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "software-easter-egg": {
+  "best": {
+   "bank": 4,
+   "bank_total": 9,
+   "head": 4,
+   "head_total": 7,
+   "url": "https://en.wikipedia.org/wiki/List_of_Google_Easter_eggs"
+  },
+  "candidates": 2,
+  "status": "draft"
+ },
+ "software-failure": {
+  "best": {
+   "bank": 9,
+   "bank_total": 53,
+   "head": 12,
+   "head_total": 41,
+   "url": "https://en.wikipedia.org/wiki/List_of_software_bugs"
   },
   "candidates": 0,
   "status": "approved"
  },
  "software-license": {
   "best": {
-   "bank": 430,
-   "bank_total": 432,
-   "head": 91,
-   "head_total": 91,
+   "bank": 499,
+   "bank_total": 502,
+   "head": 90,
+   "head_total": 90,
    "url": "https://spdx.org/licenses/"
   },
-  "candidates": 2,
+  "candidates": 3,
+  "status": "approved"
+ },
+ "software-metric": {
+  "best": {
+   "bank": 9,
+   "bank_total": 80,
+   "head": 11,
+   "head_total": 51,
+   "url": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition"
+  },
+  "candidates": 0,
   "status": "approved"
  },
  "sorting-algorithm": {
   "best": {
-   "bank": 42,
-   "bank_total": 51,
-   "head": 40,
-   "head_total": 43,
+   "bank": 57,
+   "bank_total": 66,
+   "head": 41,
+   "head_total": 44,
    "url": "https://en.wikipedia.org/wiki/List_of_sorting_algorithms"
   },
   "candidates": 2,
   "status": "approved"
  },
+ "spreadsheet-function": {
+  "best": {
+   "bank": 165,
+   "bank_total": 170,
+   "head": 111,
+   "head_total": 111,
+   "url": "https://support.google.com/docs/table/25273?hl=en"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "state-management-library": {
+  "best": {
+   "bank": 32,
+   "bank_total": 61,
+   "head": 21,
+   "head_total": 36,
+   "url": "https://github.com/olegrjumin/awesome-react-state-management"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "static-analysis-tool": {
+  "best": {
+   "bank": 80,
+   "bank_total": 116,
+   "head": 75,
+   "head_total": 77,
+   "url": "https://github.com/analysis-tools-dev/static-analysis"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "static-site-generator": {
+  "best": {
+   "bank": 352,
+   "bank_total": 371,
+   "head": 46,
+   "head_total": 47,
+   "url": "https://jamstack.org/generators/"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "storage-engine": {
+  "best": {
+   "bank": 20,
+   "bank_total": 66,
+   "head": 12,
+   "head_total": 31,
+   "url": "https://mariadb.com/kb/en/storage-engines/"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
  "stream-cipher": {
   "best": {
-   "bank": 36,
-   "bank_total": 56,
-   "head": 25,
+   "bank": 57,
+   "bank_total": 86,
+   "head": 23,
    "head_total": 35,
    "url": "https://en.wikipedia.org/wiki/ESTREAM"
   },
   "candidates": 2,
   "status": "approved"
  },
+ "stream-processing-system": {
+  "best": {
+   "bank": 33,
+   "bank_total": 63,
+   "head": 20,
+   "head_total": 24,
+   "url": "https://github.com/manuzhang/awesome-streaming"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "streaming-device": {
+  "best": {
+   "bank": 14,
+   "bank_total": 33,
+   "head": 7,
+   "head_total": 9,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_digital_media_players"
+  },
+  "candidates": 3,
+  "status": "draft"
+ },
+ "string-matching-algorithm": {
+  "best": {
+   "bank": 18,
+   "bank_total": 58,
+   "head": 10,
+   "head_total": 10,
+   "url": "https://en.wikipedia.org/wiki/String-searching_algorithm"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "string-similarity-measure": {
+  "best": {
+   "bank": 21,
+   "bank_total": 60,
+   "head": 19,
+   "head_total": 19,
+   "url": "https://raw.githubusercontent.com/life4/textdistance/master/README.md"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "supercomputer-pre-2000": {
+  "best": {
+   "bank": 22,
+   "bank_total": 88,
+   "head": 23,
+   "head_total": 36,
+   "url": "https://en.wikipedia.org/wiki/Cray"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "system-on-chip": {
+  "best": {
+   "bank": 179,
+   "bank_total": 540,
+   "head": 96,
+   "head_total": 136,
+   "url": "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "systemd-directive": {
+  "best": {
+   "bank": 505,
+   "bank_total": 505,
+   "head": 92,
+   "head_total": 92,
+   "url": "https://github.com/systemd/systemd/blob/main/src/core/load-fragment-gperf.gperf.in"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
  "tcp-congestion-control-algorithm": {
   "best": {
-   "bank": 24,
-   "bank_total": 31,
+   "bank": 35,
+   "bank_total": 42,
    "head": 30,
    "head_total": 36,
    "url": "https://en.wikipedia.org/wiki/TCP_congestion_control"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "tech-conference": {
+  "best": {
+   "bank": 109,
+   "bank_total": 480,
+   "head": 29,
+   "head_total": 115,
+   "url": "https://en.wikipedia.org/wiki/List_of_computer_science_conferences"
+  },
+  "candidates": 0,
+  "status": "approved"
+ },
+ "tech-flop": {
+  "best": {
+   "bank": 28,
+   "bank_total": 155,
+   "head": 14,
+   "head_total": 55,
+   "url": "https://www.github.com/codyogden/killedbygoogle/blob/main/graveyard.json"
+  },
+  "candidates": 0,
+  "status": "draft"
+ },
+ "template-engine": {
+  "best": {
+   "bank": 47,
+   "bank_total": 69,
+   "head": 35,
+   "head_total": 40,
+   "url": "https://github.com/sshailabh/awesome-template-engine"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "terminal-emulator": {
+  "best": {
+   "bank": 45,
+   "bank_total": 77,
+   "head": 57,
+   "head_total": 62,
+   "url": "https://awesome.ecosyste.ms/lists/dakotac1994%2Fawesome-terminal"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "test-framework": {
+  "best": {
+   "bank": 45,
+   "bank_total": 79,
+   "head": 57,
+   "head_total": 73,
+   "url": "https://en.wikipedia.org/wiki/List_of_unit_testing_frameworks"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "testing-technique": {
+  "best": {
+   "bank": 77,
+   "bank_total": 114,
+   "head": 72,
+   "head_total": 98,
+   "url": "https://en.wikipedia.org/wiki/Category:Software_testing"
   },
   "candidates": 2,
   "status": "approved"
  },
  "text-editor": {
   "best": {
-   "bank": 84,
-   "bank_total": 150,
-   "head": 61,
-   "head_total": 77,
+   "bank": 106,
+   "bank_total": 204,
+   "head": 65,
+   "head_total": 81,
    "url": "https://en.wikipedia.org/wiki/List_of_text_editors"
   },
   "candidates": 3,
   "status": "approved"
  },
+ "texture-compression-format": {
+  "best": {
+   "bank": 23,
+   "bank_total": 37,
+   "head": 12,
+   "head_total": 13,
+   "url": "https://registry.khronos.org/DataFormat/specs/1.4/dataformat.1.4.html"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "time-series-database": {
+  "best": {
+   "bank": 28,
+   "bank_total": 58,
+   "head": 15,
+   "head_total": 25,
+   "url": "https://github.com/xephonhq/awesome-time-series-database"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "timekeeping-bug": {
+  "best": {
+   "bank": 5,
+   "bank_total": 15,
+   "head": 7,
+   "head_total": 15,
+   "url": "https://en.wikipedia.org/wiki/Time_formatting_and_storage_bugs"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "top-level-domain": {
+  "best": {
+   "bank": 372,
+   "bank_total": 381,
+   "head": 81,
+   "head_total": 81,
+   "url": "https://www.iana.org/domains/root/db"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "turing-award-winner": {
+  "best": {
+   "bank": 81,
+   "bank_total": 81,
+   "head": 78,
+   "head_total": 78,
+   "url": "https://en.wikipedia.org/wiki/Turing_Award"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "typeface": {
+  "best": {
+   "bank": 336,
+   "bank_total": 2730,
+   "head": 118,
+   "head_total": 174,
+   "url": "https://en.wikipedia.org/wiki/List_of_typefaces"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
  "unix-command": {
   "best": {
-   "bank": 162,
-   "bank_total": 419,
-   "head": 139,
-   "head_total": 211,
+   "bank": 173,
+   "bank_total": 461,
+   "head": 144,
+   "head_total": 225,
    "url": "https://www.wikipedia.com/wiki/List_of_GNU_Core_Utilities_commands"
   },
   "candidates": 4,
@@ -672,13 +2432,233 @@
  },
  "unix-daemon": {
   "best": {
-   "bank": 64,
-   "bank_total": 1208,
-   "head": 63,
-   "head_total": 180,
+   "bank": 63,
+   "bank_total": 1174,
+   "head": 60,
+   "head_total": 177,
    "url": "https://cdn.jsdelivr.net/npm/arch-wiki-md-repo@0.10.84/wiki/_content/english/Daemons.md"
   },
   "candidates": 0,
+  "status": "approved"
+ },
+ "unix-shell": {
+  "best": {
+   "bank": 25,
+   "bank_total": 48,
+   "head": 33,
+   "head_total": 45,
+   "url": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells"
+  },
+  "candidates": 6,
+  "status": "approved"
+ },
+ "unix-signal": {
+  "best": {
+   "bank": 36,
+   "bank_total": 56,
+   "head": 52,
+   "head_total": 52,
+   "url": "https://man7.org/linux/man-pages/man7/signal.7.html"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "vaporware": {
+  "best": {
+   "bank": 27,
+   "bank_total": 103,
+   "head": 5,
+   "head_total": 19,
+   "url": "https://en.wikipedia.org/wiki/Category:Vaporware"
+  },
+  "candidates": 0,
+  "status": "draft"
+ },
+ "version-control-system": {
+  "best": {
+   "bank": 36,
+   "bank_total": 58,
+   "head": 25,
+   "head_total": 28,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_version-control_software"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "video-codec": {
+  "best": {
+   "bank": 63,
+   "bank_total": 110,
+   "head": 45,
+   "head_total": 46,
+   "url": "https://en.wikipedia.org/wiki/List_of_codecs"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "video-game-console": {
+  "best": {
+   "bank": 139,
+   "bank_total": 202,
+   "head": 92,
+   "head_total": 99,
+   "url": "https://en.wikipedia.org/wiki/Home_video_game_console_generations"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "video-game-console-1990s": {
+  "best": {
+   "bank": 21,
+   "bank_total": 35,
+   "head": 19,
+   "head_total": 23,
+   "url": "https://en.wikipedia.org/wiki/Fifth_generation_of_video_game_consoles"
+  },
+  "candidates": 4,
+  "status": "approved"
+ },
+ "web-attack": {
+  "best": {
+   "bank": 22,
+   "bank_total": 86,
+   "head": 25,
+   "head_total": 46,
+   "url": "https://owasp.org/www-community/attacks/"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "web-browser": {
+  "best": {
+   "bank": 114,
+   "bank_total": 131,
+   "head": 50,
+   "head_total": 53,
+   "url": "https://en.wikipedia.org/wiki/List_of_web_browsers"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "web-framework": {
+  "best": {
+   "bank": 40,
+   "bank_total": 130,
+   "head": 56,
+   "head_total": 111,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_server-side_web_frameworks"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "web-server": {
+  "best": {
+   "bank": 39,
+   "bank_total": 90,
+   "head": 39,
+   "head_total": 51,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_web_server_software"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "wiki": {
+  "best": {
+   "bank": 53,
+   "bank_total": 99,
+   "head": 47,
+   "head_total": 63,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software"
+  },
+  "candidates": 3,
+  "status": "approved"
+ },
+ "win32-api-function": {
+  "best": {
+   "bank": 47,
+   "bank_total": 122,
+   "head": 44,
+   "head_total": 67,
+   "url": "https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec"
+  },
+  "candidates": 2,
+  "status": "approved"
+ },
+ "window-manager": {
+  "best": {
+   "bank": 57,
+   "bank_total": 82,
+   "head": 32,
+   "head_total": 35,
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_X_window_managers"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "windows-service": {
+  "best": {
+   "bank": 52,
+   "bank_total": 65,
+   "head": 37,
+   "head_total": 42,
+   "url": "https://learn.microsoft.com/en-us/windows/iot/iot-enterprise/optimize/services"
+  },
+  "candidates": 5,
+  "status": "draft"
+ },
+ "windows-version": {
+  "best": {
+   "bank": 57,
+   "bank_total": 62,
+   "head": 47,
+   "head_total": 47,
+   "url": "https://en.wikipedia.org/wiki/List_of_Microsoft_Windows_versions"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "woman-in-computing": {
+  "best": {
+   "bank": 33,
+   "bank_total": 85,
+   "head": 17,
+   "head_total": 22,
+   "url": "https://en.wikipedia.org/wiki/Timeline_of_women_in_computing"
+  },
+  "candidates": 1,
+  "status": "approved"
+ },
+ "x86-cpu-feature-flag": {
+  "best": {
+   "bank": 79,
+   "bank_total": 85,
+   "head": 49,
+   "head_total": 51,
+   "url": "https://en.wikipedia.org/wiki/CPUID"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "x86-instruction": {
+  "best": {
+   "bank": 622,
+   "bank_total": 1045,
+   "head": 78,
+   "head_total": 81,
+   "url": "https://github.com/HJLebbink/x86doc"
+  },
+  "candidates": 5,
+  "status": "approved"
+ },
+ "xr-headset": {
+  "best": {
+   "bank": 37,
+   "bank_total": 51,
+   "head": 31,
+   "head_total": 34,
+   "url": "https://en.wikipedia.org/wiki/List_of_virtual_reality_headsets"
+  },
+  "candidates": 5,
   "status": "approved"
  }
 }

@@ -38,7 +38,9 @@
   "key-range lock": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
   "local lock": "https://docs.kernel.org/locking/locktypes.html",
   "lockmgr lock": "https://man.freebsd.org/cgi/man.cgi?query=lockmgr&sektion=9",
+  "locks with ordered sharing": "https://en.wikipedia.org/wiki/Locks_with_ordered_sharing",
   "mandatory lock": "https://en.wikipedia.org/wiki/File_locking#Mandatory_locking",
+  "multiple granularity locking": "https://en.wikipedia.org/wiki/Multiple_granularity_locking",
   "mutex": "https://en.wikipedia.org/wiki/Mutual_exclusion",
   "named mutex": "https://learn.microsoft.com/en-us/windows/win32/sync/mutex-objects",
   "optimistic lock": "https://en.wikipedia.org/wiki/Optimistic_concurrency_control",
@@ -70,8 +72,6 @@
   "ticket lock": "https://en.wikipedia.org/wiki/Ticket_lock",
   "two-phase locking": "https://en.wikipedia.org/wiki/Two-phase_locking",
   "update lock": "https://learn.microsoft.com/en-us/sql/relational-databases/sql-server-transaction-locking-and-row-versioning-guide",
-  "ww mutex": "https://docs.kernel.org/locking/ww-mutex-design.html",
-  "locks with ordered sharing": "https://en.wikipedia.org/wiki/Locks_with_ordered_sharing",
-  "multiple granularity locking": "https://en.wikipedia.org/wiki/Multiple_granularity_locking"
+  "ww mutex": "https://docs.kernel.org/locking/ww-mutex-design.html"
  }
 }

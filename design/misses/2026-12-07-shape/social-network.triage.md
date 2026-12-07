@@ -1,0 +1,405 @@
+# Missed-guess triage: social-network.md (2026-12-07)
+
+## social-network · Name a social network, current or dead
+
+- micro.blog (×1): already in the bank
+- tribe.net (×1): already in the bank
+- /m/06h0c8 (×1): **to the Inbox** (judge unsure) as /m/06h0c8 (heisenbug): Unrecognised Freebase-style identifier, so it cannot be matched to a social network.
+- 0294035-internetove-socialni-site (×1): not an answer: A page slug or identifier, not the name of a social network.
+- 0e181e21-dcb8-4972-8db4-63cbe5a87dfa (×1): not an answer: A UUID, not a social network name.
+- 2channel (×1): not an answer: An anonymous imageboard and bulletin board, which counts as forum software rather than a social networking service.
+- 360voice (×1): **to the Inbox** (judge unsure) as 360voice (heisenbug): Not a name I can place as a social networking service.
+- 8tracks.com (×1): **to the Inbox** as 8tracks (leak): 8tracks was a social music-sharing site with followers and comments, so it counts as a defunct social network.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A string of letters, not a social network.
+- ACM Classification Code (×1): not an answer: A library classification scheme, not a social network.
+- Algorithmic amplification (×1): not an answer: A concept about content distribution, not a named service.
+- Algorithmic radicalization (×1): not an answer: A concept about recommendation effects, not a named service.
+- Amansan nkitahodie dwumadie (×1): not an answer: Appears to be a Twi phrase, likely a translation of 'social networking', not a named service.
+- Animal Crossing Plaza (×1): not an answer: A location within a video game, not a social network.
+- Art & Architecture Thesaurus ID (×1): not an answer: A vocabulary identifier property, not a social network.
+- BBC News topic ID (×1): not an answer: An identifier property, not a social network.
+- BBC Things (×1): not an answer: Matches a BBC identifier property rather than a social network.
+- BBC Things ID (×1): not an answer: An identifier property, not a social network.
+- C2988957881 (×1): not an answer: An identifier code, not a social network.
+- Categoria:Redes sociais (×1): not an answer: A Wikipedia category page, not a named social network.
+- Category:Social networking services (×1): not an answer: A Wikipedia category page, not a named social network.
+- Collaborative consumption (×1): not an answer: An economic concept, not a named service.
+- Commons category (×1): not an answer: A Wikimedia Commons category type, not a social network.
+- Comparison of free blog hosting services (×1): not an answer: A comparison article, not a named social network.
+- Comparison of microblogging and similar services (×1): not an answer: A comparison article, not a named social network.
+- Comparison of social networking software (×1): not an answer: A comparison article, not a named social network.
+- Conservatism in the United States (×1): not an answer: A political topic, not a social network.
+- Cultureel Woordenboek ID (×1): not an answer: An authority-file identifier, not a social network.
+- Cybersectarianism (×1): not an answer: A concept term, not a social networking service.
+- Decentralized Social Networking Protocol (×1): not an answer: A protocol specification (DSNP), not a social networking service.
+- Defunct social networking services (×1): not an answer: A generic category phrase, not a named service.
+- Distributed Social Networking Protocol (×1): not an answer: A protocol specification (DSNP), not a social networking service.
+- Distributed social network (×1): not an answer: A generic concept, not a named instance.
+- Društvena mreža (×1): not an answer: Croatian/Serbian for 'social network', a generic term.
+- Dịch vụ mạng xã hội (×1): not an answer: Vietnamese for 'social network service', a generic term.
+- Encyclopædia Britannica Online ID (×1): not an answer: An identifier, not a social network.
+- English (×1): not an answer: A natural language, not a social network.
+- Enterprise social networking (×1): not an answer: A generic category, not a named service.
+- Enterprise social software (×1): not an answer: A generic category, not a named service.
+- FAST ID (×1): not an answer: A subject-heading identifier, not a social network.
+- FFFFOUND! (×1): **to the Inbox** (judge unsure) as FFFFOUND! (race): A defunct image-bookmarking site with social features; whether it counts as a social networking service is unclear.
+- FOLDOC ID (×1): not an answer: An identifier for the Free Online Dictionary of Computing, not a social network.
+- Freebase ID (×1): not an answer: An identifier, not a social network.
+- French Wikipedia (×1): not an answer: A wiki encyclopedia, not a social network.
+- Geosocial networking (×1): not an answer: A generic category, not a named service.
+- GitLab.com topic ID (×1): not an answer: An identifier, not a social network.
+- Gossipreport.com (×1): **to the Inbox** (judge unsure) as Gossipreport.com (heisenbug): I don't recognise this site; it may be an obscure gossip website and needs review.
+- Great Russian Encyclopedia Online ID (×1): not an answer: An identifier, not a social network.
+- Great Russian Encyclopedia portal ID (×1): not an answer: An identifier, not a social network.
+- Gwasanaeth rhwydweithio cymdeithasol (×1): not an answer: Welsh for 'social networking service', a generic term.
+- Hospitality exchange service (×1): not an answer: A generic category, not a named service.
+- Hospitality exchange services (×1): not an answer: A generic category, not a named service.
+- IAB code (×1): not an answer: An advertising industry classification code, not a social network.
+- IATE entry ID (×1): not an answer: An EU terminology database identifier, not a social network.
+- INAPP Thesaurus ID (×1): not an answer: A thesaurus identifier, not a social network.
+- Ijtimoiy tarmoq (×1): not an answer: Uzbek for the generic term 'social network', not a named instance.
+- Influence-for-hire (×1): not an answer: A marketing practice term, not a social network.
+- Intercpunetfull4.gif (×1): not an answer: A filename-like string, not a social network.
+- Internet (×1): not an answer: The global network itself, not a social networking service.
+- Iowa State University Library Vocabularies ID (×1): not an answer: A library vocabulary identifier, not a social network.
+- Issues relating to social networking services (×1): not an answer: Wikipedia category or page text, not a social network.
+- J9U entity ID (×1): not an answer: A catalogue identifier, not a social network.
+- JSTOR topic ID (×1): not an answer: A JSTOR identifier, not a social network.
+- L'Humanité topic ID (×1): not an answer: A newspaper topic identifier, not a social network.
+- LBRY (×1): **to the Inbox** (judge unsure) as LBRY (leak): A blockchain-based video and content-sharing platform with some social features; borderline, so it needs review.
+- LGBTQ social networking services (×1): not an answer: A category heading, not a named social network.
+- Language (×1): not an answer: A general word, not a social network.
+- Layanan jejaring sosial (×1): not an answer: Indonesian for 'social networking services', a generic term rather than a named instance.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a social network.
+- Library of Congress Authorities ID (×1): not an answer: A library authority identifier, not a social network.
+- List of defunct social networking services (×1): not an answer: A list page title, not a single social network.
+- List of most popular social platforms (×1): not an answer: A list page title, not a single social network.
+- List of most-played mobile games by player count (×1): not an answer: A list page title about games, not a social network.
+- List of social bookmarking websites (×1): not an answer: A list page title, not a single social network.
+- List of social gaming networks (×1): not an answer: A list page title, not a single social network.
+- List of social networking services (×1): not an answer: A list page title, not a single social network.
+- List of virtual communities (×1): not an answer: A list page title, not a single social network.
+- List of virtual communities with more than 1 million users (×1): not an answer: This is a Wikipedia list title, not a named social network.
+- MOSH (×1): **to the Inbox** (judge unsure) as MOSH (heisenbug): I don't recognise this as a social network, so it goes to review.
+- Microblogging services (×1): not an answer: This is a category, not a named service.
+- Mobile social software (×1): not an answer: This is a generic description, not a named instance.
+- Mtandao wa kijamii (×1): not an answer: This is Swahili for 'social network', a generic term rather than a named instance.
+- NDL Authority ID (×1): not an answer: This is a library authority identifier field, not a social network.
+- NL CR AUT ID (×1): not an answer: This is a library authority identifier field, not a social network.
+- Name as of Special:PermanentLink/9033 (×1): not an answer: This is wiki page text, not a social network.
+- National Library of Israel (×1): not an answer: This is a library, not a social network.
+- National Library of Spain SpMaBN ID (×1): not an answer: This is a library authority identifier field, not a social network.
+- Nettsamfunn (×1): not an answer: This is Norwegian for 'online community', a generic term rather than a named service.
+- Networking social (×1): not an answer: This is a generic phrase, not a named service.
+- New York Post topic ID (×1): not an answer: This is a newspaper topic identifier field, not a social network.
+- Online dating comparison (×1): not an answer: This is a generic phrase, not a social network.
+- Online dating services (×1): not an answer: This is a category, not a named service.
+- Online health communities (×1): not an answer: This is a category, not a named service.
+- OpenAlex (×1): not an answer: This is a bibliographic database, not a social network.
+- OpenAlex ID (×1): not an answer: This is an identifier field, not a social network.
+- Organizational network analysis (×1): not an answer: This is an analysis method, not a social network.
+- Out tag ID (×1): not an answer: This is an identifier field, not a social network.
+- Oxford Reference overview ID (×1): not an answer: This is an identifier field, not a social network.
+- Perkhidmatan rangkaian sosial (×1): not an answer: This is Malay for 'social network service', a generic term rather than a named instance.
+- Personal knowledge networking (×1): not an answer: This is a generic practice, not a named service.
+- Pixiv Encyclopedia ID (×1): not an answer: This is an identifier field for Pixiv's encyclopedia, not the social network itself.
+- Platteforma social (×1): not an answer: This is a generic French-style phrase for 'social platform', not a named service.
+- Privacy concerns with social networking services (×1): not an answer: A topic about social networks, not a named service.
+- Problematic social media use (×1): not an answer: A behaviour or concept, not a named service.
+- Q3198 (×1): **to the Inbox** (judge unsure) as Q3198 (heisenbug): Looks like a Wikidata identifier, and I can't tell what it refers to.
+- Quora topic ID (×1): not an answer: A database field label, not a service name.
+- Rede social virtual (×1): not an answer: Portuguese generic phrase for 'virtual social network', not a named instance.
+- Ret social (×1): not an answer: Misspelling of the generic phrase 'réseau social'.
+- ReverbNation.com (×1): the model's name 'ReverbNation' is already in the bank: A named social networking site for musicians, launched in 2006.
+- Réseau social (×1): not an answer: French generic term for 'social network', not a named instance.
+- Réseaux sociaux (×1): not an answer: French generic plural, not a named instance.
+- SNS (×1): not an answer: Abbreviation for the generic term 'social networking service'.
+- SVKKL authority ID (×1): not an answer: A database field label, not a service name.
+- Sare sozialak (×1): not an answer: Basque generic term for 'social networks', not a named instance.
+- ScienceDirect topic ID (×1): not an answer: A database field label, not a service name.
+- Semantically Interlinked Online Communities (×1): not an answer: The expansion of SIOC, an ontology for online communities rather than a service.
+- Servei de xarxa social (×1): not an answer: Catalan generic phrase for 'social network service', not a named instance.
+- Servicio de red social (×1): not an answer: Spanish generic phrase for 'social network service', not a named instance.
+- Servis za društveno umrežavanje (×1): not an answer: Serbian generic phrase for 'social networking service', not a named instance.
+- Servìsio de rete sociałe (×1): not an answer: Garbled mix of generic phrases, not a named instance.
+- Serwis społecznościowy (×1): not an answer: Polish generic phrase for 'social network service', not a named instance.
+- Shazoo tag ID (×1): not an answer: A database field label, not a service name.
+- Shërbimi i rrjeteve shoqërore (×1): not an answer: Albanian generic phrase for 'social network service', not a named instance.
+- Six degrees of separation (×1): not an answer: A concept in network theory; the 1997 site SixDegrees.com shares the name but this guess is the concept.
+- Siā-kûn bāng-chām (×1): not an answer: Taiwanese Hokkien generic term for 'social network', not a named instance.
+- Sociaalnetwerksite (×1): not an answer: Dutch generic term for 'social network site', not a named instance.
+- Social aspects of television (×1): not an answer: A media-studies topic, not a social network.
+- Social bookmarking (×1): not an answer: A practice or category of sites, not a named social networking service.
+- Social cataloging applications (×1): not an answer: A category of apps, not a named instance.
+- Social media and psychology (×1): not an answer: A research topic, not a service.
+- Social media and suicide (×1): not an answer: A research topic, not a service.
+- Social media intelligence (×1): not an answer: A discipline, not a named service.
+- Social media optimization (×1): not an answer: A marketing practice, not a service.
+- Social network (×1): not an answer: The generic term itself, not a named instance.
+- Social network advertising (×1): not an answer: An advertising practice, not a service.
+- Social network analysis software (×1): not an answer: Analysis tools for studying networks, not social networking services.
+- Social network hosting service (×1): not an answer: A generic category, not a named service.
+- Social network service (×1): not an answer: The generic term itself, not a named instance.
+- Social networking language-learning websites (×1): not an answer: A category of sites, not a named instance.
+- Social networking mobile apps (×1): not an answer: A category of apps, not a named instance.
+- Social networking potential (×1): not an answer: A phrase with no named service.
+- Social networking service (×1): not an answer: The generic term itself, not a named instance.
+- Social networking service stubs (×1): not an answer: Wikipedia stub-article templates, not a service.
+- Social networking services (×1): not an answer: The generic plural term, not a named instance.
+- Social networking services.jpg (×1): not an answer: A filename, not a service.
+- Social networking websites (×1): not an answer: A generic category, not a named service.
+- Social networks for social change (×1): not an answer: A cause or project theme, not a named service.
+- Social nätverkstjänst (×1): not an answer: Swedish for the generic term 'social network service'.
+- Social planning websites (×1): not an answer: A generic category, not a named service.
+- Social-Media-Platforms (×1): not an answer: A generic category, not a named service.
+- Socialine verk (×1): **to the Inbox** (judge unsure) as Socialine verk (heisenbug): Unrecognised phrase, possibly Lithuanian or Latvian; not a known named service, so sent for review.
+- Socialinis tinklas (×1): not an answer: Lithuanian for the generic term 'social network'.
+- Sociallıq tarmaq (×1): not an answer: Generic Azerbaijani phrase meaning 'social network', not a named service.
+- Sociálna sieť (×1): not an answer: Generic Slovak phrase meaning 'social network', not a named service.
+- Sociální sítě (×1): not an answer: Generic Czech phrase meaning 'social networks', not a named service.
+- Sociální síť (×1): not an answer: Generic Czech phrase meaning 'social network', not a named service.
+- Sosial nettverkstjeneste (×1): not an answer: Generic Norwegian phrase meaning 'social network service', not a named service.
+- Sosial şəbəkə (×1): not an answer: Generic Azerbaijani phrase meaning 'social network', not a named service.
+- Sosial şəbəkə xidmətləri (×1): not an answer: Generic Azerbaijani phrase meaning 'social network services', not a named service.
+- Sosial şəbəkələr (×1): not an answer: Generic Azerbaijani plural meaning 'social networks', not a named service.
+- Sosyal ağ hizmeti (×1): not an answer: Generic Turkish phrase meaning 'social network service', not a named service.
+- Soziale Netzweak-Portale (×1): not an answer: Garbled German generic phrase, not a named service.
+- Soziales Netzwerk (×1): not an answer: Generic German phrase meaning 'social network', not a named service.
+- Special:PermanentLink/9033 (×1): not an answer: Wikipedia page URL text, not a social network.
+- Spletno družbeno omrežje (×1): not an answer: Generic Slovene phrase meaning 'online social network', not a named service.
+- Suhtlusvõrgustik (×1): not an answer: Generic Estonian word meaning 'social network', not a named service.
+- Suicide and the Internet (×1): not an answer: A paper or book title on a topic, not a social network.
+- TDKIV Wikibase ID (×1): not an answer: Database identifier label, not a social network.
+- TDKIV term ID (×1): not an answer: Database identifier label, not a social network.
+- Template:Online social networking (×1): not an answer: Wikipedia template page title, not a service.
+- Template:Triller (×1): not an answer: Wikipedia template page text; the Triller service itself is not what was typed.
+- The Guardian topic ID (×1): not an answer: Identifier label for a content field, not a social network.
+- This list may not reflect recent changes (×1): not an answer: Wikipedia page notice text, not a social network.
+- Tiešsaistes sociālais tīkls (×1): not an answer: Generic Latvian phrase meaning 'online social network', not a named service.
+- Travel Companion Exchange (×1): **to the Inbox** (judge unsure) as Travel Companion Exchange (race): A travel-companion matching site that may or may not count as a social networking service; needs review.
+- Treccani ID (×1): not an answer: Identifier label for an encyclopedia entry, not a social network.
+- UOL K (×1): not an answer: Incomplete fragment that does not name a social network.
+- User profile Online identity (×1): not an answer: A generic concept, not a named social networking service.
+- Vampirefreaks.com (×1): **to the Inbox** as Vampirefreaks.com (race): A real goth-community social networking site founded in 2000.
+- Vikidia article ID (×1): not an answer: An identifier field, not a service.
+- Virtual collective consciousness (×1): not an answer: A generic phrase, not a named service.
+- Virtual reality communities (×1): not an answer: A generic category, not a named service.
+- Virtual world communities (×1): not an answer: A generic category, not a named service.
+- Web 2.0 Suicide Machine (×1): not an answer: A tool for deleting social network accounts, not a social network itself.
+- Wellcome Collection concept ID (×1): not an answer: An identifier field, not a service.
+- White-label services Ning (×1): the model's name 'Ning' is already in the bank: Ning was a real platform for building social networks, now defunct as a free service.
+- Wikibase TDKIV (×1): not an answer: Not a recognisable social networking service.
+- Wikimedia import URL (×1): not an answer: A URL field, not a service.
+- WriteAPrisoner.com (×1): **to the Inbox** (judge unsure) as WriteAPrisoner.com (race): A real prisoner pen-pal site, but it is unclear whether it counts as a social network.
+- XHTML Friends Network (×1): not an answer: A microformat for marking up relationships in HTML, not a service.
+- XX4790535 (×1): not an answer: An identifier-like string, not a service.
+- Yhteisöpalvelu (×1): not an answer: The Finnish generic term for a community service, not a named instance.
+- Zhihu topic ID (×1): not an answer: An identifier field, not a service.
+- adding citations to reliable sources (×1): not an answer: A Wikipedia editing instruction, not a service.
+- animal rights (×1): not an answer: A topic, not a social network.
+- anwiki Ret social (×1): not an answer: Wiki page text, not a service.
+- archive URL (×1): not an answer: A generic field name, not a service.
+- archive date (×1): not an answer: A generic field name, not a service.
+- arwiki خدمة شبكة اجتماعية (×1): not an answer: Wiki page text meaning generic 'social network service', not a named instance.
+- arzwiki مواقع التواصل الاجتماعى (×1): not an answer: Wiki page text meaning generic 'social media sites', not a named instance.
+- author name string (×1): not an answer: A generic field name, not a service.
+- azwiki Sosial şəbəkə xidmətləri (×1): not an answer: Wiki page text meaning generic 'social network services', not a named instance.
+- azwikibooks Sosial şəbəkələr (×1): not an answer: Azerbaijani Wikibooks page text meaning 'social networks', not a named service.
+- azwikiquote Sosial şəbəkə (×1): not an answer: Azerbaijani Wikiquote page text meaning 'social network', not a named service.
+- baby boomers (×1): not an answer: A demographic generation, not a social network.
+- barwiki Soziale Netzweak-Portale (×1): not an answer: Garbled Wiki page text, not a social network.
+- based on (×1): not an answer: A phrase, not a social network.
+- be_x_oldwiki Сацыяльная сетка (×1): not an answer: Belarusian Wikipedia page text meaning 'social network', not a named service.
+- bewiki Сацыяльная сетка (×1): not an answer: Belarusian Wikipedia page text meaning 'social network', not a named service.
+- bgwiki Онлайн социална мрежа (×1): not an answer: Bulgarian Wikipedia page text meaning 'online social network', not a named service.
+- bianca.com (×1): **to the Inbox** (judge unsure) as bianca.com (heisenbug): Possibly a defunct early website, but I cannot confirm it is a social network.
+- bicycle touring (×1): not an answer: A hobby, not a social network.
+- c06zd0703kwt (×1): not an answer: An opaque identifier string, not a social network.
+- category (×1): not an answer: A generic word, not a social network.
+- cawiki Servei de xarxa social (×1): not an answer: Catalan Wikipedia page text meaning 'social network service', not a named service.
+- cebwiki Social network service (×1): not an answer: Cebuano Wikipedia page text, not a named service.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not a social network.
+- ckbwiki خزمەتگوزاریی تۆڕە کۆمەڵایەتییەکان (×1): not an answer: Central Kurdish Wikipedia page text meaning 'social network services', not a named service.
+- comparison (×1): not an answer: A generic word, not a social network.
+- computer-science/social-network-site (×1): not an answer: A category path, not a named service.
+- computer-science/social-networking-site (×1): not an answer: A category path, not a named service.
+- concept/2e317329-9ef2-4c63-9ee0-8f7ff3ab96f4 (×1): not an answer: An identifier URI, not a social network.
+- cryptocurrency (×1): not an answer: A category of money, not a social network.
+- cswiki Sociální síť (×1): not an answer: Czech Wikipedia page text meaning 'social network', not a named service.
+- cswikiquote Sociální sítě (×1): not an answer: Czech Wikiquote page text meaning 'social networks', not a named service.
+- cywiki Gwasanaeth rhwydweithio cymdeithasol (×1): not an answer: Welsh Wikipedia page text meaning 'social networking service', not a named service.
+- default for all languages (×1): not an answer: A configuration phrase, not a social network.
+- dewiki Soziales Netzwerk (×1): not an answer: Interwiki page title for the generic concept, not a named social network.
+- different from (×1): not an answer: Wikidata property label, not a social network.
+- enwiki Social networking service (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- es:Red_social (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- eswiki Servicio de red social (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- etwiki Suhtlusvõrgustik (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- euwiki Sare sozialak (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- fawiki خدمات شبکه‌های اجتماعی (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- fiwiki Yhteisöpalvelu (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- fr:Réseau_social (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- frwiki Réseau social (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- frwikiquote Réseaux sociaux (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- has part (×1): not an answer: Wikidata property label, not a social network.
+- hewiki רשת חברתית מקוונת (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- hewikiquote רשת חברתית מקוונת (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- hiwiki सामाजिक नेटवर्किंग सेवाएं (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- hospitality (×1): not an answer: Unrelated word, not a social network.
+- hrwiki Društvena mreža (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- https://bereal.com/ (×1): the model's name 'BeReal' is already in the bank: BeReal is a real, current social networking app.
+- https://divine.video/ (×1): **to the Inbox** as Divine (race): Divine is a real short-video social app, the 2025 Vine-archive revival.
+- https://splus.ir/ (×1): **to the Inbox** (judge unsure) as S Plus (race): Appears to be an Iranian social network site, but I cannot confirm it from memory.
+- https://www.baratikor.com/ (×1): **to the Inbox** (judge unsure) as Baratikor (heisenbug): I do not recognise this name, so it needs reviewer checking.
+- hywiki Սոցիալական ցանց (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- iawiki Platteforma social (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- idwiki Layanan jejaring sosial (×1): not an answer: Wiki page title for the generic concept, not a named instance.
+- image (×1): not an answer: Not a social networking service; it is a generic word for a picture.
+- imported from Wikimedia project (×1): not an answer: Wikipedia page text, not a social network.
+- improve this article (×1): not an answer: Wikipedia maintenance text, not a social network.
+- inferred from (×1): not an answer: Wikipedia page text, not a social network.
+- interested in (×1): not an answer: A phrase, not a social network.
+- italki.com (×1): not an answer: A language-tutoring marketplace with community features, not primarily a social networking service.
+- itwiki Social network (×1): not an answer: Interlanguage link text from Wikipedia, not a social network.
+- jawiki ソーシャル・ネットワーキング・サービス (×1): not an answer: Japanese Wikipedia interlanguage link text for 'social networking service', not a specific network.
+- jet set (×1): not an answer: A social class term, not a social network.
+- kaawiki Sociallıq tarmaq (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- kkwiki Әлеуметтік желі (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- knowledge market (×1): not an answer: A general concept, not a named social network.
+- knwiki ಸಾಮಾಜಿಕ ತಾಣ (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- kowiki 소셜 네트워크 서비스 (×1): not an answer: Korean Wikipedia interlanguage link text, not a specific network.
+- kywiki Социалдык тармак (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- legal age (×1): not an answer: A phrase, not a social network.
+- lip syncing (×1): not an answer: A performance activity, not a social network.
+- ltwiki Socialinis tinklas (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- lvwiki Tiešsaistes sociālais tīkls (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- media/sociale-netwerksite (×1): not an answer: Category or markup text, not a social network.
+- media/socialnetworking (×1): not an answer: Category or markup text, not a social network.
+- mkwiki Социјално вмрежување (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- mnwiki Сошиал сүлжээ үйлчилгээ (×1): not an answer: Wikipedia interlanguage link text, not a social network.
+- mobikade (×1): **to the Inbox** (judge unsure) as Mobikade (race): I am not certain whether Mobikade is a real social network, so it goes to review.
+- more citations (×1): not an answer: Wikipedia maintenance text, not a social network.
+- mrwiki सोशल नेटवर्किंग (×1): not an answer: Marathi Wikipedia page text for 'social networking', not a named service.
+- mswiki Perkhidmatan rangkaian sosial (×1): not an answer: Malay Wikipedia page text for 'social network service', not a named service.
+- newspapers (×1): not an answer: A category of media, not a social networking service.
+- nlwiki Sociaalnetwerksite (×1): not an answer: Dutch Wikipedia page text for 'social network site', not a named service.
+- nnwikiquote Nettsamfunn (×1): not an answer: Norwegian Nynorsk Wikiquote text for 'online community', not a named service.
+- nowiki Sosial nettverkstjeneste (×1): not an answer: Norwegian Wikipedia page text for 'social network service', not a named service.
+- official app (×1): not an answer: A generic phrase, not a named service.
+- online dating services (×1): not an answer: A generic category of services, not a named social network.
+- open source software (×1): not an answer: A software licensing category, not a social network.
+- part of (×1): not an answer: A Wikidata property label, not a social network.
+- partially coincident with (×1): not an answer: A Wikidata property label, not a social network.
+- pawiki ਸਮਾਜਿਕ ਮੇਲ-ਜੋਲ ਸੇਵਾ (×1): not an answer: Punjabi Wikipedia page text for 'social networking service', not a named service.
+- ph553933 (×1): not an answer: An identifier code, not the name of a social network.
+- plwiki Serwis społecznościowy (×1): not an answer: Polish Wikipedia page text for 'social networking service', not a named service.
+- post (×1): not an answer: A generic word for a content item, not a social network.
+- poster (×1): not an answer: A generic word, not a social network.
+- properties for this type (×1): not an answer: Wikidata interface text, not a social network.
+- pswiki د ټولنیزو شبکو خدمتونه (×1): not an answer: Pashto Wikipedia page text for 'social network services', not a named service.
+- psychology/social-networking-site (×1): not an answer: A Wikidata-style subject path, not a named social network.
+- ptwiki Rede social virtual (×1): not an answer: Portuguese Wikipedia page text for 'virtual social network', not a named service.
+- ptwikinews Categoria:Redes sociais (×1): not an answer: Portuguese Wikinews category page text, not a named service.
+- quarterlife (×1): **to the Inbox** as Quarterlife (race): Quarterlife was a social networking site for twentysomethings, launched in 2007 and shut down in 2008.
+- reason for deprecated rank (×1): not an answer: Wikidata property label, not a social network.
+- reference URL (×1): not an answer: Wikidata property label, not a social network.
+- reseaux-sociaux (×1): not an answer: French for 'social networks', a category label rather than a named service.
+- retrieved (×1): not an answer: A generic English word, not a social network.
+- rowiki Networking social (×1): not an answer: Interwiki-style page text, not a named service.
+- ruwiki Социальная сеть (×1): not an answer: Wiki page title text meaning 'social network', not a named service.
+- ruwikinews Категория:Социальные сети (×1): not an answer: Wiki category page text, not a named service.
+- sahwiki Түмэт-ситим (×1): not an answer: Wiki page text, not a named service.
+- schematic (×1): not an answer: A diagram term, not a social network.
+- service on Internet (×1): not an answer: A generic description, not a named service.
+- sh2006006990 (×1): not an answer: An identifier-like string, not a named service.
+- shwiki Servis za društveno umrežavanje (×1): not an answer: Wiki page text meaning 'social networking service', not a named service.
+- simplewiki Social network service (×1): not an answer: Wiki page text, not a named service.
+- siwiki සමාජ ජාල සේවා (×1): not an answer: Wiki page text meaning 'social network services', not a named service.
+- skwiki Sociálna sieť (×1): not an answer: Wiki page text meaning 'social network', not a named service.
+- slwiki Spletno družbeno omrežje (×1): not an answer: Wiki page text meaning 'online social network', not a named service.
+- social bookmarking (×1): not an answer: A category of service, not a named instance.
+- social media (×1): not an answer: A generic category, not a named service.
+- social media account (×1): not an answer: A generic concept, not a named service.
+- social media analytics (×1): not an answer: A field of practice, not a named service.
+- social media marketer (×1): not an answer: A job role, not a named service.
+- social media platform (×1): not an answer: A generic category, not a named service.
+- social media site (×1): not an answer: A generic category, not a named service.
+- social media website (×1): not an answer: A generic category, not a named service.
+- social network (×1): not an answer: A generic category, not a named instance.
+- social network platform (×1): not an answer: A generic category, not a named service.
+- social network service (×1): not an answer: A generic category, not a named service.
+- social network services (×1): not an answer: A generic category in plural, not a named service.
+- social network site (×1): not an answer: Generic phrase for the category, not a named social network.
+- social network website (×1): not an answer: Generic phrase for the category, not a named social network.
+- social networking platform (×1): not an answer: Generic phrase for the category, not a named social network.
+- social networking service (×1): not an answer: Generic phrase for the category, not a named social network.
+- social networking services (×1): not an answer: Generic phrase for the category, not a named social network.
+- social networking site (×1): not an answer: Generic phrase for the category, not a named social network.
+- social networking website (×1): not an answer: Generic phrase for the category, not a named social network.
+- social relationships (×1): not an answer: A sociological concept, not a social network service.
+- social+network (×1): not an answer: Search-query text for the generic category, not a named service.
+- social+network+site (×1): not an answer: Search-query text for the generic category, not a named service.
+- social+networks (×1): not an answer: Search-query text for the generic category, not a named service.
+- social-network (×1): not an answer: Generic category term, not a named service.
+- social-networking (×1): not an answer: Generic category term, not a named service.
+- social-networks (×1): not an answer: Generic category term, not a named service.
+- socnet (×1): not an answer: Abbreviation of the generic category, not a named service.
+- sotsial-nye-seti-2c7a27 (×1): **to the Inbox** (judge unsure) as sotsial-nye-seti-2c7a27 (heisenbug): Looks like a transliterated Russian category term with a hash suffix, not a recognisable named service.
+- sqwiki Shërbimi i rrjeteve shoqërore (×1): not an answer: Albanian label for the generic category 'social network service', not a named service.
+- srwiki Услуга друштвеног умрежавања (×1): not an answer: Serbian label for the generic category 'social networking service', not a named service.
+- stated in (×1): not an answer: Wikidata property text, not a social network.
+- studied by (×1): not an answer: Wikidata property text, not a social network.
+- subclass of (×1): not an answer: Wikidata property text, not a social network.
+- subject named as (×1): not an answer: Wikidata property text, not a social network.
+- svwiki Social nätverkstjänst (×1): not an answer: Swedish label for the generic category 'social network service', not a named service.
+- swwiki Mtandao wa kijamii (×1): not an answer: Swahili label for the generic category 'social network', not a named service.
+- tawiki சமூக வலைத் தளம் (×1): not an answer: Tamil label for the generic category 'social networking site', not a named service.
+- tgwiki Хадамоти шабакаҳои иҷтимоӣ (×1): not an answer: Interlanguage wiki page title, not a social network.
+- thwiki บริการเครือข่ายสังคม (×1): not an answer: Interlanguage wiki page title, not a social network.
+- tlwiki Social networking service (×1): not an answer: Interlanguage wiki page title, not a social network.
+- topic has template (×1): not an answer: Wiki or metadata text, not a social network.
+- topic's main category (×1): not an answer: Wiki or metadata text, not a social network.
+- topic/social-network (×1): not an answer: Path-style category identifier, not a named service.
+- trwiki Sosyal ağ hizmeti (×1): not an answer: Interlanguage wiki page title, not a social network.
+- twwiki Amansan nkitahodie dwumadie (×1): not an answer: Interlanguage wiki page title, not a social network.
+- ukwiki Соціальна мережа (×1): not an answer: Interlanguage wiki page title, not a social network.
+- ukwikiquote Соціальна мережа (×1): not an answer: Interlanguage wiki page title, not a social network.
+- urwiki سماجی رابطہ کاری خدمات (×1): not an answer: Interlanguage wiki page title, not a social network.
+- used by (×1): not an answer: Wiki or metadata phrase, not a social network.
+- user-generated content platform (×1): not an answer: Generic category description, not a named service.
+- uzwiki Ijtimoiy tarmoq (×1): not an answer: Interlanguage wiki page title, not a social network.
+- vecwiki Servìsio de rete sociałe (×1): not an answer: Interlanguage wiki page title, not a social network.
+- vepwiki Socialine verk (×1): not an answer: Interlanguage wiki page title, not a social network.
+- video games (×1): not an answer: Generic category, not a social network.
+- virtual communities (×1): not an answer: Generic concept in plural, not a named service.
+- virtual community (×1): not an answer: Generic concept, not a named service.
+- viwiki Dịch vụ mạng xã hội (×1): not an answer: Interlanguage wiki page title, not a social network.
+- w35zdk25 (×1): not an answer: Random string, not a social network.
+- wag008 (×1): not an answer: Random string, not a social network.
+- webmasters (×1): not an answer: Job role, not a social network.
+- website (×1): not an answer: Generic term, not a named social network.
+- wikipedia:ar:ملحق:قائمة مواقع شبكات اجتماعية (×1): not an answer: Wikipedia page title, not a social network.
+- wikipedia:bn:সামাজিক যোগাযোগ মাধ্যমের তালিকা (×1): not an answer: Bengali Wikipedia page title for a list of social networking media, not a single named network.
+- wikipedia:en:List of social networking websites (×1): not an answer: English Wikipedia page title for a list of social networks, not a single named network.
+- wikipedia:fa:فهرست خدمات شبکه‌های اجتماعی (×1): not an answer: Persian Wikipedia page title for a list of social network services, not a single named network.
+- wikipedia:hi:सामाजिक नेट्वर्किंग साइट्स की सूची (×1): not an answer: Hindi Wikipedia page title for a list of social networking sites, not a single named network.
+- wikipedia:hr:Motivacija za priključivanje virtualnom društvu (×1): not an answer: Croatian Wikipedia page about motivation for joining virtual communities, not a named network.
+- wikipedia:hu:Közösségi portálok listája (×1): not an answer: Hungarian Wikipedia page title for a list of community portals, not a single named network.
+- wikipedia:hy:Սոցիալական ցանցերի ցանկ (×1): not an answer: Armenian Wikipedia page title for a list of social networks, not a single named network.
+- wikipedia:id:Daftar situs jaringan sosial (×1): not an answer: Indonesian Wikipedia page title for a list of social network sites, not a single named network.
+- wikipedia:ja:ソーシャル・ネットワーキング・サービスの一覧 (×1): not an answer: Japanese Wikipedia page title for a list of social networking services, not a single named network.
+- wikipedia:ko:소셜 네트워크 서비스 목록 (×1): not an answer: Korean Wikipedia page title for a list of social network services, not a single named network.
+- wikipedia:ml:സാമൂഹ്യക്കൂട്ടായ്മ വെബ്‌സൈറ്റുകളുടെ പട്ടിക (×1): not an answer: Malayalam Wikipedia page title for a list of social community websites, not a single named network.
+- wikipedia:ms:Senarai laman perangkaian sosial (×1): not an answer: Malay Wikipedia page title for a list of social network sites, not a single named network.
+- wikipedia:pt:Anexo:Lista de redes sociais (×1): not an answer: This is a Portuguese Wikipedia list page, not a social network.
+- wikipedia:ru:Список социальных сетей (×1): not an answer: This is a Russian Wikipedia list page, not a social network.
+- wikipedia:uk:Список соціальних мереж (×1): not an answer: This is a Ukrainian Wikipedia list page, not a social network.
+- wikipedia:zh:社交网络网站列表 (×1): not an answer: This is a Chinese Wikipedia list page, not a social network.
+- wuuwiki 社交网络服务 (×1): not an answer: This is the generic phrase 'social networking service', not a named instance.
+- xmfwiki სოციალური რშვილი (×1): not an answer: This is a garbled generic phrase meaning 'social network', not a named instance.
+- zh_classicalwiki 交遊網絡 (×1): not an answer: This is the generic term 'social network' in Classical Chinese, not a named instance.
+- zh_min_nanwiki Siā-kûn bāng-chām (×1): not an answer: This is the generic Min Nan phrase for 'social networking site', not a named instance.
+- zh_yuewiki 社交網絡服務 (×1): not an answer: This is the generic phrase 'social networking service', not a named instance.
+- zhwiki 社交網路服務 (×1): not an answer: This is the generic phrase 'social networking service', not a named instance.
+- ‎ComputerLanguage.com definition (×1): not an answer: This is a dictionary-style definition page, not a social network.
+- ‎Yale LUX ID (×1): not an answer: This is a Yale library catalogue identifier, not a social network.

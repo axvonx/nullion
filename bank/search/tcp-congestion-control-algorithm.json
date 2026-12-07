@@ -5,6 +5,11 @@
  "TCP Tahoe": "TCP Tahoe congestion control algorithm",
  "NewReno": "TCP NewReno congestion control algorithm",
  "CUBIC": "CUBIC TCP congestion control algorithm",
+ "Generalized FAST TCP": "Generalized FAST TCP congestion control",
+ "XCP": "XCP eXplicit Control Protocol congestion control",
+ "HSTCP-LP": "HSTCP-LP HighSpeed TCP Low Priority congestion control",
+ "HyStart++": "HyStart++ TCP slow start congestion control",
+ "C2TCP": "C2TCP flexible cellular TCP delay",
  "TCP-NV": "TCP-NV congestion control algorithm",
  "TCP-LP": "TCP-LP low priority congestion control algorithm",
  "Veno": "TCP Veno congestion control algorithm",
@@ -40,5 +45,11 @@
  "TCP Prague": "TCP Prague ECN congestion control",
  "Agile-SD": "Agile-SD TCP congestion control algorithm",
  "CDG": "CDG CAIA delay-gradient TCP congestion control algorithm",
+ "VCP": "VCP Variable-structure Congestion Control Protocol",
+ "MaxNet": "MaxNet congestion control protocol",
+ "Limited Slow-Start": "Limited Slow-Start TCP congestion control",
+ "TCP ABE": "TCP ABE congestion control",
+ "TCP-FIT": "TCP-FIT congestion control",
+ "D-TCP": "D-TCP TCP congestion control",
  "LEDBAT": "LEDBAT low extra delay background transport congestion control"
 }

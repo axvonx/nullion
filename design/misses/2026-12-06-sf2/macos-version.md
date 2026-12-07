@@ -1,0 +1,944 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## macos-version · Name a macOS or classic Mac OS version
+- #AppleToo · ×1
+- AIM alliance · ×1
+- APPLE TV · ×1
+- APPLE WATCH · ×1
+- AVFoundation · ×1
+- About · ×1
+- About Macworld · ×1
+- Accessories · ×1
+- Acquisitions · ×1
+- Activity Monitor · ×1
+- Ad Choices · ×1
+- Address Book · ×1
+- Adobe · ×1
+- Advertise · ×1
+- Advertising · ×1
+- Advertising " 1984 · ×1
+- Air · ×1
+- AirDrop · ×1
+- AirPods · ×1
+- AirPods Max · ×1
+- AirPort · ×1
+- AirPort Utility · ×1
+- AirTag · ×1
+- Akamai · ×1
+- Al Eisenstat · ×1
+- Alan Dye · ×1
+- Alex Gorsky · ×1
+- Alias · ×1
+- Alto · ×1
+- Amiga · ×1
+- Andrea Jung · ×1
+- Andy Hertzfeld · ×1
+- Angela Ahrendts · ×1
+- Anobit · ×1
+- Aperture · ×1
+- App · ×1
+- App Store · ×1
+- App Store macOS · ×1
+- AppKit · ×1
+- Appearance Manager · ×1
+- Apple · ×1
+- Apple Account · ×1
+- Apple Breakfast · ×1
+- Apple Computer · ×1
+- Apple DOS · ×1
+- Apple Desktop Bus · ×1
+- Apple Discussions · ×1
+- Apple File System · ×1
+- Apple HD SC Setup · ×1
+- Apple II · ×1
+- Apple II Apple DOS · ×1
+- Apple III · ×1
+- Apple III SOS · ×1
+- Apple IMC · ×1
+- Apple Inc · ×1
+- Apple Intelligence · ×1
+- Apple Lisa · ×1
+- Apple Maps · ×1
+- Apple Media Tool · ×1
+- Apple Park · ×1
+- Apple Pay · ×1
+- Apple Qmaster · ×1
+- Apple Remote Desktop · ×1
+- Apple SOS · ×1
+- Apple Software Update · ×1
+- Apple Studios · ×1
+- Apple TV · ×1
+- Apple Vision Pro · ×1
+- Apple Watch · ×1
+- Apple menu · ×1
+- Apple silicon · ×1
+- Apple silicon Macs · ×1
+- AppleCare+ · ×1
+- AppleMasters · ×1
+- AppleScript · ×1
+- AppleShare · ×1
+- AppleTalk · ×1
+- AppleWorks · ×1
+- Applications · ×1
+- Apps · ×1
+- Aqua · ×1
+- Aqua interface · ×1
+- Aqua user interface · ×1
+- Arcade · ×1
+- Architecture · ×1
+- Architecture of macOS · ×1
+- Architectures · ×1
+- Archive Utility · ×1
+- Archived · ×1
+- Arm · ×1
+- Arthur D. Levinson · ×1
+- Arthur Levinson · ×1
+- At Ease · ×1
+- Audio MIDI Setup · ×1
+- Audio Units · ×1
+- AuthenTec · ×1
+- Automator · ×1
+- Avie Tevanian · ×1
+- BIS Records · ×1
+- BSD-based · ×1
+- Back To School · ×1
+- Baidu · ×1
+- Balloon help · ×1
+- Basilisk II · ×1
+- BeOS · ×1
+- Beats · ×1
+- Beats Pill · ×1
+- Beddit · ×1
+- Bento · ×1
+- Bertrand Serlet · ×1
+- Best Mac VPN · ×1
+- Best Picks · ×1
+- Bill Atkinson · ×1
+- BinHex · ×1
+- Black Friday · ×1
+- Bluetooth File Exchange · ×1
+- Board chairs · ×1
+- Bomb error · ×1
+- Bonjour · ×1
+- Books · ×1
+- Books Store · ×1
+- Boot Camp · ×1
+- Boot loader · ×1
+- BootX · ×1
+- Braeburn Capital · ×1
+- BrandPosts · ×1
+- Browse Terms · ×1
+- Bruce Horn · ×1
+- Bruce Sewell · ×1
+- Brushed metal · ×1
+- Built-in apps · ×1
+- Bundle · ×1
+- Bundled · ×1
+- Burrell Smith · ×1
+- Bus error · ×1
+- CEOs · ×1
+- Calculator · ×1
+- Calendar · ×1
+- California · ×1
+- Cancelled Star Trek · ×1
+- Car project · ×1
+- CarPlay · ×1
+- Carbon · ×1
+- Carbon API · ×1
+- Card · ×1
+- Category · ×1
+- Certifications · ×1
+- ChatGPT · ×1
+- Chooser · ×1
+- Cinema Tools · ×1
+- Claris · ×1
+- Classic · ×1
+- Classic Environment · ×1
+- Classic Mac OS · ×1
+- Classroom · ×1
+- Click Wheel · ×1
+- Clips · ×1
+- Closed source · ×1
+- CloudKit · ×1
+- Cocoa · ×1
+- Codenames · ×1
+- Color · ×1
+- ColorSync · ×1
+- Command key · ×1
+- Command-line interface · ×1
+- Commercial software · ×1
+- Communication · ×1
+- Community · ×1
+- Community AppleMasters · ×1
+- Companies · ×1
+- Comparison · ×1
+- Components · ×1
+- Compressor · ×1
+- Computer network · ×1
+- Configurator · ×1
+- Connect · ×1
+- Connectix · ×1
+- Console · ×1
+- Consumer · ×1
+- Contact · ×1
+- Contacts · ×1
+- Context switch · ×1
+- Control Center · ×1
+- Control Panel · ×1
+- Control Strip · ×1
+- Control block · ×1
+- Cookie Policy · ×1
+- Cooperative · ×1
+- Copland Nukernel · ×1
+- Core Animation · ×1
+- Core Audio · ×1
+- Core Darwin XNU · ×1
+- Core Data · ×1
+- Core Foundation · ×1
+- Core Image · ×1
+- Core OpenGL · ×1
+- Core Text · ×1
+- Core Video · ×1
+- Core applications · ×1
+- Cover Flow · ×1
+- Craig Federighi · ×1
+- Crash Reporter · ×1
+- Creator Studio · ×1
+- Creator code · ×1
+- Criticism · ×1
+- Cue · ×1
+- Current · ×1
+- Czech Republic · ×1
+- DVD Player · ×1
+- DVD Studio Pro · ×1
+- Dan Riccio · ×1
+- Darwin · ×1
+- Darwin operating system · ×1
+- Dashboard · ×1
+- Dashcode · ×1
+- David Nagel · ×1
+- Deals · ×1
+- Default user interface · ×1
+- Defragmentation · ×1
+- Deirdre O'Brien · ×1
+- Deprecated · ×1
+- Design · ×1
+- Design and marketing · ×1
+- Desktop PCs · ×1
+- Developer · ×1
+- Developer App · ×1
+- Developer Tools · ×1
+- Device driver · ×1
+- Device file · ×1
+- DiDi · ×1
+- Dictionary · ×1
+- Different Think · ×1
+- Digital Ocean · ×1
+- DigitalColor Meter · ×1
+- Directors · ×1
+- Directory Utility · ×1
+- Discontinued · ×1
+- Disk · ×1
+- Disk First Aid · ×1
+- Disk Utility · ×1
+- Display PostScript · ×1
+- Distributed · ×1
+- Dock · ×1
+- Dogcow · ×1
+- Drive Setup · ×1
+- Duo · ×1
+- Duo 2300 · ×1
+- EU tax dispute · ×1
+- Ecosystem · ×1
+- Eddy Cue · ×1
+- EditGrid · ×1
+- Edition · ×1
+- Education · ×1
+- Eldim · ×1
+- Ellen Hancock · ×1
+- Emagic · ×1
+- Embedded · ×1
+- Employee antitrust · ×1
+- Employees · ×1
+- Environment · ×1
+- Epic Games · ×1
+- Events · ×1
+- Executor · ×1
+- Exokernel · ×1
+- Exposé · ×1
+- Extensions · ×1
+- Extensions Manager · ×1
+- FBI encryption dispute · ×1
+- FaceTime · ×1
+- FaceTime Walkie-Talkie · ×1
+- Facebook · ×1
+- Fast user switching · ×1
+- Fifth Avenue · ×1
+- File Server · ×1
+- File attribute · ×1
+- File system · ×1
+- File system Virtual · ×1
+- FileMaker · ×1
+- FileVault · ×1
+- Final Cut Express · ×1
+- Final Cut Pro · ×1
+- Final Cut Pro Motion · ×1
+- Final Cut Studio · ×1
+- Final release · ×1
+- Financial · ×1
+- Find My · ×1
+- Finder · ×1
+- Finder [ 24 ] · ×1
+- FingerWorks · ×1
+- FireWire · ×1
+- Fitness · ×1
+- Folklore.org · ×1
+- Font Book · ×1
+- Fonts · ×1
+- Forensic engineering · ×1
+- Former · ×1
+- Foundation · ×1
+- FoundationDB · ×1
+- Founders · ×1
+- Foundry Careers · ×1
+- Fred D. Anderson · ×1
+- Freeform · ×1
+- Front Row · ×1
+- GNUstep · ×1
+- Game Center · ×1
+- GarageBand · ×1
+- Gatekeeper · ×1
+- GeForce2 · ×1
+- General · ×1
+- Genius Bar · ×1
+- Get a Mac · ×1
+- Gil Amelio · ×1
+- Grab · ×1
+- Grand Central Dispatch · ×1
+- Grapher · ×1
+- Graphical · ×1
+- Graphing Calculator · ×1
+- Greg Joswiak · ×1
+- Guerrino De Luca · ×1
+- HEVC video · ×1
+- HFS Plus · ×1
+- HOT TOPICS · ×1
+- Happy Mac · ×1
+- Hard Disk 20 · ×1
+- Hardware · ×1
+- Health monitoring · ×1
+- Help Center · ×1
+- Help Viewer · ×1
+- Hera · ×1
+- Hermès · ×1
+- Hewlett-Packard · ×1
+- High Sierra Camps · ×1
+- Historical · ×1
+- History Car project · ×1
+- History NeXTSTEP · ×1
+- Hobbyist · ×1
+- Home · ×1
+- HomeKit · ×1
+- HomePod · ×1
+- HomePod Mini · ×1
+- HomeView · ×1
+- HomeView software · ×1
+- How To · ×1
+- Hybrid · ×1
+- HyperCard · ×1
+- IDg · ×1
+- IIci · ×1
+- IIsi · ×1
+- Image Capture · ×1
+- Imagination · ×1
+- InVisage Technologies · ×1
+- Infinite Loop · ×1
+- Initial release · ×1
+- Inkwell · ×1
+- Inode · ×1
+- Inside Macintosh · ×1
+- Installer · ×1
+- Instruments · ×1
+- Intel · ×1
+- Intel processors · ×1
+- Intel x86 · ×1
+- Intel-based Mac systems · ×1
+- Intel-based Macs · ×1
+- Interface Builder · ×1
+- International · ×1
+- Internet · ×1
+- Interrupt · ×1
+- Intrinsity · ×1
+- Invites · ×1
+- Isabel Ge Mahe · ×1
+- Java · ×1
+- Jef Raskin · ×1
+- Jennifer Newstead · ×1
+- John Browett · ×1
+- John Giannandrea · ×1
+- John Sculley · ×1
+- John Ternus · ×1
+- Johny Srouji · ×1
+- Jon Rubinstein · ×1
+- Jony Ive · ×1
+- Journal · ×1
+- Just enough · ×1
+- Kaleida Labs · ×1
+- Karen Haslam · ×1
+- Katherine Adams · ×1
+- Kernel · ×1
+- Kernel panic · ×1
+- Kernel type · ×1
+- Kevan Parekh · ×1
+- Keychain · ×1
+- Keychain Access · ×1
+- Keynote · ×1
+- Knowledge Navigator · ×1
+- Labels · ×1
+- Labor and unions · ×1
+- Lala · ×1
+- LaserWriter · ×1
+- Launchpad · ×1
+- License · ×1
+- LinkedIn · ×1
+- Linux · ×1
+- Linux kernel · ×1
+- Liquid Glass · ×1
+- Lisa · ×1
+- Lisa Jackson · ×1
+- Lisa Lisa OS · ×1
+- Lisa OS · ×1
+- List · ×1
+- List by CPU type · ×1
+- List of Mac software · ×1
+- List of built-in apps · ×1
+- List • Category · ×1
+- Litigation · ×1
+- Live CD · ×1
+- Live USB · ×1
+- Loadable kernel module · ×1
+- Logic Express · ×1
+- Logic Pro · ×1
+- Logic Pro MainStage · ×1
+- Logic Studio · ×1
+- Luca Maestri · ×1
+- MAC MINI · ×1
+- MFi Program · ×1
+- Mac · ×1
+- Mac 68k emulator · ×1
+- Mac App Store · ×1
+- Mac II · ×1
+- Mac IIcx · ×1
+- Mac IIx · ×1
+- Mac OS · ×1
+- Mac OS 9.0.2 / 9.0.3 · ×1
+- Mac OS 9.2.1 · ×1
+- Mac OS X · ×1
+- Mac OS X 10.5 Leopard · ×1
+- Mac OS X 10.7 Lion · ×1
+- Mac OS nanokernel · ×1
+- Mac SE/30 · ×1
+- Mac clone · ×1
+- Mac computers · ×1
+- Mac mini · ×1
+- Mac operating system · ×1
+- Mac operating systems · ×1
+- MacBinary · ×1
+- MacBook · ×1
+- MacBook Air · ×1
+- MacDraw · ×1
+- MacInTalk · ×1
+- MacPaint · ×1
+- MacProject · ×1
+- MacTerminal · ×1
+- MacWorks · ×1
+- MacWorks XL · ×1
+- MacWrite · ×1
+- Mach · ×1
+- Mach kernel · ×1
+- Mach microkernel · ×1
+- Mach-O · ×1
+- Macintosh · ×1
+- Macintosh 128K · ×1
+- Macintosh 512K · ×1
+- Macintosh 512Ke · ×1
+- Macintosh Classic · ×1
+- Macintosh Classic II · ×1
+- Macintosh File System · ×1
+- Macintosh Finder · ×1
+- Macintosh II · ×1
+- Macintosh II series · ×1
+- Macintosh IIcx · ×1
+- Macintosh IIfx · ×1
+- Macintosh IIx · ×1
+- Macintosh LC · ×1
+- Macintosh LC II · ×1
+- Macintosh Plus · ×1
+- Macintosh Portable · ×1
+- Macintosh SE · ×1
+- Macintosh SE/30 · ×1
+- Macintosh Toolbox · ×1
+- Macintosh clone · ×1
+- Macintosh clone program · ×1
+- Macintosh clones · ×1
+- Macintosh line · ×1
+- MacsBug · ×1
+- Mail · ×1
+- MainStage · ×1
+- Management · ×1
+- Managers · ×1
+- Maps · ×1
+- Marina Bay Sands · ×1
+- Mark Papermaster · ×1
+- Marketing · ×1
+- Marketing target · ×1
+- Max · ×1
+- Media · ×1
+- Memoji · ×1
+- Memory · ×1
+- Memory management · ×1
+- Menu extra · ×1
+- Messages · ×1
+- Metaio · ×1
+- Metal · ×1
+- Metal 2 · ×1
+- Metal API · ×1
+- Michael Scott · ×1
+- Michael Spindler · ×1
+- Michigan Avenue · ×1
+- Microkernel · ×1
+- Microsoft · ×1
+- Microsoft Cairo · ×1
+- Microsoft Windows · ×1
+- Migration Assistant · ×1
+- Mike Markkula · ×1
+- Mini · ×1
+- Mission Control · ×1
+- MkLinux · ×1
+- Mobile · ×1
+- MobileMe · ×1
+- Monica Lozano · ×1
+- Monolithic · ×1
+- More Color · ×1
+- Motion · ×1
+- Motorola · ×1
+- Motorola 68000 · ×1
+- Motorola 68020 · ×1
+- Motorola 68k · ×1
+- MultiFinder · ×1
+- Multikernel · ×1
+- Multitasking · ×1
+- Museum of Modern Art · ×1
+- Music · ×1
+- Music App · ×1
+- Nancy R. Heinen · ×1
+- Nano · ×1
+- National · ×1
+- NeXT · ×1
+- NeXT Computer · ×1
+- NeXTSTEP · ×1
+- Neo · ×1
+- Network · ×1
+- Network Browser · ×1
+- Network Utility · ×1
+- New World ROM · ×1
+- News · ×1
+- Newsletters · ×1
+- Newsweek · ×1
+- Newton · ×1
+- Newton OS · ×1
+- Night Shift · ×1
+- Non-Apple distributions · ×1
+- Notes · ×1
+- Nothing Real · ×1
+- Notification Center · ×1
+- Novell · ×1
+- NuBus · ×1
+- Nukernel · ×1
+- Numbers · ×1
+- ODBC Administrator · ×1
+- OS X 10 beta · ×1
+- OS X 10.0 · ×1
+- OS X 10.1 · ×1
+- OS X 10.2 · ×1
+- OS X 10.3 · ×1
+- OS X 10.4 · ×1
+- OS X 10.5 · ×1
+- OS X 10.6 · ×1
+- OS X 10.8 Mountain Lion · ×1
+- OS family · ×1
+- OSF Research Institute · ×1
+- OSType · ×1
+- Object-oriented · ×1
+- Objective-C · ×1
+- Offices Apple Park · ×1
+- Official website · ×1
+- Old World ROM · ×1
+- One · ×1
+- Online Store · ×1
+- Open Brand UNIX 03 · ×1
+- OpenCL · ×1
+- OpenDarwin · ×1
+- OpenStep · ×1
+- OpenStep GNUstep · ×1
+- Operating systems · ×1
+- Opinion · ×1
+- Option key · ×1
+- Other · ×1
+- Other executives · ×1
+- Other projects · ×1
+- Others · ×1
+- Outline · ×1
+- P.A. Semi · ×1
+- Pages · ×1
+- Paging · ×1
+- Part of a series on · ×1
+- Partition · ×1
+- Partnerships · ×1
+- Passwords · ×1
+- Paul Deneve · ×1
+- Pay · ×1
+- People · ×1
+- Per C · ×1
+- Peter Oppenheimer · ×1
+- Phil Schiller · ×1
+- Photo Booth · ×1
+- Photomator · ×1
+- Photos · ×1
+- PictureViewer · ×1
+- Pill · ×1
+- Pink · ×1
+- Pioneer Place · ×1
+- Pirate · ×1
+- Pirouette · ×1
+- Pixelmator · ×1
+- Pixelmator Classic · ×1
+- Pixelmator Pro · ×1
+- Platinum · ×1
+- Plus · ×1
+- Podcasts · ×1
+- Power Computing · ×1
+- Power Macintosh · ×1
+- Power Macintosh G3 · ×1
+- Power Macintosh G4s · ×1
+- PowerBook · ×1
+- PowerBook 100 · ×1
+- PowerOpen Environment · ×1
+- PowerPC · ×1
+- PowerPC G3 · ×1
+- PowerPC G4 · ×1
+- PowerTalk · ×1
+- Powerbooks · ×1
+- Predecessors · ×1
+- Preemptive · ×1
+- Preference Pane · ×1
+- Preview · ×1
+- Price-fixing ebooks · ×1
+- Prime Day · ×1
+- PrimeSense · ×1
+- Pro · ×1
+- ProDOS · ×1
+- Process · ×1
+- Product Red · ×1
+- Product version · ×1
+- Products · ×1
+- Professional · ×1
+- Property list · ×1
+- Protection · ×1
+- Protection ring · ×1
+- PureDarwin · ×1
+- Python · ×1
+- Quadra · ×1
+- Quartz · ×1
+- Quartz Composer · ×1
+- Quartz Extreme · ×1
+- Quick Look · ×1
+- QuickDraw · ×1
+- QuickTime · ×1
+- QuickTime Player · ×1
+- Quizzes · ×1
+- Radeon · ×1
+- Random Term · ×1
+- Read full bio · ×1
+- Real-time · ×1
+- Related · ×1
+- Related articles · ×1
+- Release · ×1
+- Reminders · ×1
+- Remote Install Mac OS X · ×1
+- ResEdit · ×1
+- Resource fork · ×1
+- Retail · ×1
+- Reviews · ×1
+- Right to repair · ×1
+- Rockstar Consortium · ×1
+- Ron Johnson · ×1
+- Ronald Sugar · ×1
+- Ronald Wayne · ×1
+- Rosetta · ×1
+- Rosetta 2 · ×1
+- Ross Perot · ×1
+- Round-robin · ×1
+- Rumors · ×1
+- Rump kernel · ×1
+- SMART ANSWERS · ×1
+- SPARCstation · ×1
+- Sabih Khan · ×1
+- Safari · ×1
+- San Francisco · ×1
+- SceneKit · ×1
+- Scheduling · ×1
+- Scott Forstall · ×1
+- Scrapbook · ×1
+- Script Editor · ×1
+- Search · ×1
+- Segmentation fault · ×1
+- September Event · ×1
+- Server · ×1
+- Server 1.0 · ×1
+- Services · ×1
+- Shake · ×1
+- Shazam · ×1
+- SheepShaver · ×1
+- Shell · ×1
+- Sherlock · ×1
+- Shipped A/ROSE · ×1
+- Shortcuts · ×1
+- Shortest job next · ×1
+- Shuffle · ×1
+- Sierra Nevada · ×1
+- Sign in with Apple · ×1
+- Silicon · ×1
+- SimpleText · ×1
+- Sina Tamaddon · ×1
+- Siri · ×1
+- Siri AI · ×1
+- Siri AI, · ×1
+- Smalltalk · ×1
+- Smart Answers · ×1
+- Smart Folders · ×1
+- Software · ×1
+- Software Update · ×1
+- Solaris · ×1
+- Sosumi sound · ×1
+- Soundtrack Pro · ×1
+- Source model · ×1
+- Spaces · ×1
+- Speakable items · ×1
+- Sport · ×1
+- Spotlight · ×1
+- Stacks · ×1
+- Star Trek · ×1
+- Star Trek project · ×1
+- Startup sequence · ×1
+- Stay Foolish · ×1
+- Steve Capps · ×1
+- Steve Jobs · ×1
+- Steve Lemay · ×1
+- Steve Wozniak · ×1
+- Stickies · ×1
+- Storage · ×1
+- Store · ×1
+- Store Fifth Avenue · ×1
+- Studio · ×1
+- Subsidiaries · ×1
+- Succeeded by · ×1
+- Sun · ×1
+- Sun Microsystems · ×1
+- SuperDrive · ×1
+- Supercomputer · ×1
+- Supply chain · ×1
+- Support · ×1
+- Support status · ×1
+- Supported platforms · ×1
+- Supreme Court case · ×1
+- Susan Kare · ×1
+- Susan Wagner · ×1
+- Swift · ×1
+- Switcher · ×1
+- System 7 / Mac OS 7.6 · ×1
+- System 7 Mac OS 7 · ×1
+- System 7 Tuner · ×1
+- System 7.0.1P · ×1
+- System 7.1 Pro · ×1
+- System 7.1.2P · ×1
+- System 7.1P · ×1
+- System 7.1P1 · ×1
+- System 7.1P2 · ×1
+- System 7.1P3 · ×1
+- System 7.1P4 · ×1
+- System 7.1P5 · ×1
+- System 7.1P6 · ×1
+- System 7.5.3 Revision 2 · ×1
+- System 7.5.3L · ×1
+- System Folder · ×1
+- System Information · ×1
+- System Preferences · ×1
+- System Settings · ×1
+- System Software 2 · ×1
+- System Software 5 · ×1
+- System Version [ 5 ] · ×1
+- System extensions · ×1
+- System folder · ×1
+- System resource · ×1
+- System software · ×1
+- System suitcase · ×1
+- System version [ 24 ] · ×1
+- System version [ 33 ] · ×1
+- Systems 2 · ×1
+- TV Software · ×1
+- TV Software 4 · ×1
+- TV Software 4 5 6 7 · ×1
+- Tahoe 26 · ×1
+- Taligent · ×1
+- Technologies · ×1
+- Technology · ×1
+- Terminal · ×1
+- Terms · ×1
+- Terms of Use · ×1
+- TestFlight · ×1
+- TextEdit · ×1
+- Texture · ×1
+- The Keyboard Company · ×1
+- The Macalope · ×1
+- The Vintage Mac Museum · ×1
+- Think different · ×1
+- Thread · ×1
+- Thread Control block · ×1
+- Tim Cook · ×1
+- Time Machine · ×1
+- Time-sharing · ×1
+- Timeline · ×1
+- Tony Fadell · ×1
+- Tools · ×1
+- Topsy · ×1
+- Touch · ×1
+- Tower Theatre · ×1
+- Transition to PowerPC · ×1
+- TrueType · ×1
+- Type code · ×1
+- Typography · ×1
+- U.S. government · ×1
+- Ultra · ×1
+- Uniform Type Identifier · ×1
+- Unikernel · ×1
+- United States · ×1
+- Universal Access · ×1
+- Universal binary · ×1
+- University · ×1
+- Unix · ×1
+- Unix-like · ×1
+- Up Next · ×1
+- Usage share · ×1
+- User interface · ×1
+- Utilities · ×1
+- VISION PRO · ×1
+- Vanguard · ×1
+- Variants · ×1
+- Version · ×1
+- Version history · ×1
+- Versions · ×1
+- Virtual · ×1
+- Virtual tape library · ×1
+- Vision Pro · ×1
+- VoiceOver · ×1
+- Walkie-Talkie · ×1
+- Wallet · ×1
+- Wanda Austin · ×1
+- Watch · ×1
+- Wayback Machine · ×1
+- WebKit · ×1
+- WebObjects · ×1
+- Windows · ×1
+- Windows 3.0 · ×1
+- Windows 95 · ×1
+- Wolfe · ×1
+- Working state · ×1
+- WorldScript · ×1
+- X Window System · ×1
+- XQuartz · ×1
+- Xcode · ×1
+- Xerox · ×1
+- Xerox Alto · ×1
+- Xerox PARC · ×1
+- Xgrid · ×1
+- Xsan · ×1
+- Yosemite National Park · ×1
+- YouTube · ×1
+- access controls · ×1
+- audioOS · ×1
+- audioOS 13.4 · ×1
+- audioOS version history · ×1
+- bridgeOS · ×1
+- by CPU type · ×1
+- classic Mac OS · ×1
+- code named · ×1
+- expansion card · ×1
+- file deletion · ×1
+- first Macintosh · ×1
+- generative AI · ×1
+- iAd Producer · ×1
+- iBooks · ×1
+- iBooks Author · ×1
+- iCal · ×1
+- iChat · ×1
+- iCloud · ×1
+- iDVD · ×1
+- iFund · ×1
+- iLife · ×1
+- iLife GarageBand · ×1
+- iMac · ×1
+- iMac Pro · ×1
+- iMessage · ×1
+- iMessage App · ×1
+- iMovie · ×1
+- iOS · ×1
+- iOS 4 · ×1
+- iOS app approvals · ×1
+- iOS derivatives · ×1
+- iOS history · ×1
+- iOS version history · ×1
+- iPad · ×1
+- iPadOS · ×1
+- iPadOS history · ×1
+- iPadOS version history · ×1
+- iPhone · ×1
+- iPhone 18 · ×1
+- iPhone Air 2 · ×1
+- iPhone OS · ×1
+- iPhone OS 1 · ×1
+- iPhone OS 1 2 3 · ×1
+- iPhoto · ×1
+- iPod · ×1
+- iPod Hi-Fi · ×1
+- iPod Touch · ×1
+- iPod software · ×1
+- iSync · ×1
+- iTunes · ×1
+- iTunes Store · ×1
+- iTunes history · ×1
+- iWeb · ×1
+- iWork · ×1
+- iWork Keynote · ×1
+- look and feel · ×1
+- macOS · ×1
+- macOS 10.12 Sierra · ×1
+- macOS 11 Big Sur · ×1
+- macOS 13 Ventura · ×1
+- macOS 26 Tahoe · ×1
+- macOS History · ×1
+- macOS version history · ×1
+- menu bar · ×1
+- on Windows · ×1
+- open source · ×1
+- original Macintosh · ×1
+- trash can · ×1
+- tvOS · ×1
+- tvOS 9 · ×1
+- tvOS version history · ×1
+- user interface · ×1
+- vMac · ×1
+- virtual memory · ×1
+- visionOS · ×1
+- watchOS · ×1
+- watchOS version history · ×1

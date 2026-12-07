@@ -1,0 +1,341 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## bluetooth-profile · Name a Bluetooth profile
+- 3D Synchronization Profile · ×1
+- 3G · ×1
+- 3G-324M · ×1
+- A/V Control Transport Protocol · ×1
+- A/V Distribution Transport Protocol · ×1
+- A/V Remote Control Profile · ×1
+- A4 · ×1
+- A5 · ×1
+- A6 · ×1
+- A7 · ×1
+- A8 · ×1
+- AAC · ×1
+- ATRAC · ×1
+- ATT/GATT Privacy · ×1
+- AVDTP · ×1
+- About Bluetooth security · ×1
+- About Bluetooth® LE Audio · ×1
+- About Bluetooth® Mesh Networking · ×1
+- About us Expand Who we are · ×1
+- Account Member login · ×1
+- Alert Notification Service · ×1
+- Ambient Light Sensor NLC Profile · ×1
+- Annual reports · ×1
+- Archived · ×1
+- Asset Tracking Profile · ×1
+- Assigned Numbers · ×1
+- Assigned numbers · ×1
+- Audio Input Control Service · ×1
+- Audio Stream Control Service · ×1
+- Auracast ™ broadcast audio · ×1
+- Authorization Control Profile · ×1
+- Authorization Control Service · ×1
+- Automation IO Profile · ×1
+- Automation IO Service · ×1
+- Automotive blueprint · ×1
+- Awards and recognition · ×1
+- BL20 · ×1
+- BMW · ×1
+- BR/EDR Connection Handover Profile · ×1
+- Basic Lightness Controller NLC Profile · ×1
+- Basic Scene Selector NLC Profile · ×1
+- Battery Service · ×1
+- BenQ-Siemens · ×1
+- Binary Sensor Profile · ×1
+- Binary Sensor Service · ×1
+- BlackBerry · ×1
+- Blog posts · ×1
+- Blood Pressure Service · ×1
+- Bluetooth · ×1
+- Bluetooth Low Energy · ×1
+- Bluetooth Network Encapsulation Protocol · ×1
+- Bluetooth enforcement program · ×1
+- Bluetooth range · ×1
+- Bluetooth reliability · ×1
+- Bluetooth security Expand · ×1
+- Bluetooth security Expand About Bluetooth security · ×1
+- Bluetooth technology overview · ×1
+- Bluetooth® Channel Sounding · ×1
+- Bluetooth® Electronic Shelf Labels · ×1
+- Bluetooth® High Data Throughput · ×1
+- Bluetooth® LE Audio Expand About Bluetooth® LE Audio · ×1
+- Bluetooth® LE Audio resources for developers · ×1
+- Bluetooth® LE Audio specifications · ×1
+- Bluetooth® Mesh Networking FAQs · ×1
+- Bluetooth® Mesh Networking glossary of terms · ×1
+- Bluetooth® NLC to DALI Gateway · ×1
+- Bluetooth® Networked Lighting Control · ×1
+- Bluetooth® market dashboard · ×1
+- Board of directors · ×1
+- Body Composition Service · ×1
+- Bond Management Service · ×1
+- Brand your product Expand · ×1
+- Brand your product Expand Overview · ×1
+- Broadcast Audio Scan Service · ×1
+- Broadcast Audio Uniform Resource Identifier · ×1
+- Build your product Expand · ×1
+- Build your product Expand Overview · ×1
+- C1-01 · ×1
+- C81 · ×1
+- CSR · ×1
+- CVSDM · ×1
+- Calendar Tasks and Notes Profile · ×1
+- Case studies · ×1
+- Channel Sounding Inline Phase Correction Term Transfer · ×1
+- Common Audio Service · ×1
+- Communicating Bluetooth® functionality · ×1
+- Communicator · ×1
+- Company information Who we are · ×1
+- Constant Tone Extension Service · ×1
+- Continuous Glucose Monitoring Service · ×1
+- Cookware Profile · ×1
+- Cookware Service · ×1
+- Coordinated Set Identification Profile · ×1
+- Coordinated Set Identification Service · ×1
+- Copyright policy · ×1
+- Core Running Out of Bits · ×1
+- Core Specification · ×1
+- Core Specification Addendum · ×1
+- Core specification overviews · ×1
+- Creating a better world Expand Accessibility · ×1
+- Current Time Service · ×1
+- Cycling Power Profile · ×1
+- Cycling Power Service · ×1
+- Cycling Speed and Cadence Service · ×1
+- DPOF · ×1
+- DaimlerChrysler · ×1
+- Developer forums · ×1
+- Device Identification Profile · ×1
+- Device Information Service · ×1
+- Device Properties · ×1
+- Device Time Profile · ×1
+- Device Time Service · ×1
+- Device properties · ×1
+- Dimming Control NLC Profile · ×1
+- Document Name · ×1
+- Documents and resources · ×1
+- Dynamic Stream Adaptation · ×1
+- E50 · ×1
+- E71 · ×1
+- EL71 · ×1
+- ETSI · ×1
+- Elapsed Time Service · ×1
+- Electronic Shelf Label Profile · ×1
+- Electronic Shelf Label Service · ×1
+- Emergency Configuration Service · ×1
+- Emergency Profile · ×1
+- Energy Monitor NLC Profile · ×1
+- Environmental Sensing Service · ×1
+- Exchange of Mute Status Information Between AG and HF · ×1
+- Executive team · ×1
+- Expert talks · ×1
+- FastStream · ×1
+- Feature enhancements Expand Overview · ×1
+- Features in development · ×1
+- Firmware · ×1
+- Fitness Machine Profile · ×1
+- Fitness Machine Service · ×1
+- Fujifilm · ×1
+- GATT Specification Supplement · ×1
+- GATT specification supplement · ×1
+- GD510 · ×1
+- GSM · ×1
+- GT-I8150 Galaxy W · ×1
+- GT-I9000 Galaxy S · ×1
+- GT-I9001 Galaxy S plus · ×1
+- GT-I9300 Galaxy S III · ×1
+- GT-I9505 Galaxy S IV · ×1
+- GT-N7000 Galaxy Note · ×1
+- GT-N7100 Galaxy Note II · ×1
+- GT-P1000 Galaxy Tab · ×1
+- GT-S5570 Galaxy mini · ×1
+- GTC · ×1
+- Galaxy S II Plus · ×1
+- Gaming Audio Profile · ×1
+- Generic A/V Distribution Profile · ×1
+- Generic Health Sensor Profile · ×1
+- Generic Health Sensor Service · ×1
+- Generic PIM Profile · ×1
+- Global Navigation Satellite System Profile · ×1
+- Glucose Service · ×1
+- Governing documents · ×1
+- Groups and committees Expand Overview · ×1
+- H.263 · ×1
+- HDT PHY for LE Audio · ×1
+- HE-AAC · ×1
+- HID Over GATT Profile · ×1
+- HID Service Specification · ×1
+- HID over GATT Profile · ×1
+- HTC · ×1
+- HTTP Proxy Service · ×1
+- Health Thermometer Service · ×1
+- Health plan disclosures · ×1
+- Healthcare & wellness blueprint · ×1
+- Hearing Access Service · ×1
+- Heart Rate Service · ×1
+- High Data Throughput · ×1
+- Human Interface Device Service · ×1
+- IOP test events · ×1
+- IP Link Protocol · ×1
+- ISDN · ×1
+- ITU-T · ×1
+- Immediate Alert Service · ×1
+- Indoor Positioning Service · ×1
+- Industrial & manufacturing blueprint · ×1
+- Industrial Measurement Device Profile · ×1
+- Industrial Measurement Device Service · ×1
+- Informational publications · ×1
+- Insignia · ×1
+- Insulin Delivery Profile · ×1
+- Insulin Delivery Service · ×1
+- Internet · ×1
+- Internet Protocol Support Profile · ×1
+- Interoperability tools · ×1
+- Interoperable Product Testing · ×1
+- IrDA Interoperability · ×1
+- Join the SIG Expand · ×1
+- Key attributes Expand · ×1
+- Key attributes Expand Bluetooth range · ×1
+- LAN · ×1
+- LC3-SWB · ×1
+- LDAC · ×1
+- LE Isochronous Parameter Fast Update · ×1
+- LG · ×1
+- Learn about Bluetooth Expand Bluetooth technology overview · ×1
+- Learn more · ×1
+- Link Loss Service · ×1
+- Location and Navigation Service · ×1
+- Low Complexity Communication Codec · ×1
+- M75 · ×1
+- MP2 · ×1
+- MP3 · ×1
+- MPEG-4 · ×1
+- Manufacturer · ×1
+- Market blueprints Expand Overview · ×1
+- Matsushita · ×1
+- Media Control Profile · ×1
+- Media Control Service · ×1
+- Media center · ×1
+- Member benefits · ×1
+- Member directory · ×1
+- Member promotion program · ×1
+- Member support · ×1
+- Mercedes-Benz · ×1
+- Mesh Binary Large Object Transfer Model · ×1
+- Mesh Configuration Database Profile · ×1
+- Mesh Device Firmware Update Model · ×1
+- Mesh Model · ×1
+- Mesh Profile · ×1
+- Mesh Protocol · ×1
+- Microphone Control Profile · ×1
+- Microphone Control Service · ×1
+- Multi Profile Specification · ×1
+- Multi-Channel Adaptation Protocol · ×1
+- N71 · ×1
+- New use cases Expand Auracast ™ broadcast audio · ×1
+- Next DST Change Service · ×1
+- O2 · ×1
+- OBEX · ×1
+- Object Transfer Profile · ×1
+- Object Transfer Service · ×1
+- Occupancy Sensor NLC Profile · ×1
+- Origin of the name · ×1
+- Out-of-Band Pairing Uniform Resource Identifier · ×1
+- PPP · ×1
+- PTS test coverage · ×1
+- Personal area network · ×1
+- Phone Alert Status Service · ×1
+- Physical Activity Monitor Profile · ×1
+- Physical Activity Monitor Service · ×1
+- Plug-and-play · ×1
+- Point-to-Point Protocol · ×1
+- Product testing · ×1
+- Profile Tuning Suite · ×1
+- Published Audio Capabilities Service · ×1
+- Pulse Oximeter Service · ×1
+- Q3 · ×1
+- Q5 · ×1
+- Q7 · ×1
+- Qualification Process quick start guide · ×1
+- Qualification consultants · ×1
+- Qualification test facilities · ×1
+- Qualification test tools Expand · ×1
+- Qualification test tools Expand Profile Tuning Suite · ×1
+- Qualified products · ×1
+- Qualify your product Expand · ×1
+- Qualify your product Expand Overview · ×1
+- RAYTEL · ×1
+- RFCOMM · ×1
+- RS-232 · ×1
+- Randomized RPA Updates · ×1
+- Ranging Profile · ×1
+- Ranging Service · ×1
+- Reconnection Configuration Profile · ×1
+- Reconnection Configuration Service · ×1
+- Reference Time Update Service · ×1
+- Reporting security vulnerabilities · ×1
+- Reset Filters · ×1
+- Resources Expand · ×1
+- Resources Expand Blog posts · ×1
+- Running Speed and Cadence Service · ×1
+- S65 · ×1
+- SBC · ×1
+- SCMS-T · ×1
+- SCO · ×1
+- SDO collaboration · ×1
+- SDP · ×1
+- SEAT · ×1
+- SGH-i900 · ×1
+- Scan Parameters Service · ×1
+- Scroll to top · ×1
+- Skip to content · ×1
+- Specification · ×1
+- Specification development process · ×1
+- Specifications Expand Specifications and documents · ×1
+- Specifications and documents · ×1
+- Study guides · ×1
+- Submit an idea for a specification · ×1
+- Support for hearing assistance · ×1
+- T-Mobile · ×1
+- TCS · ×1
+- Telephone Bearer Service · ×1
+- Terms of use · ×1
+- Test Case Reference List · ×1
+- Tire Pressure Monitoring System Profile · ×1
+- Tire Pressure Monitoring System Service · ×1
+- Training videos · ×1
+- Transport Discovery Service · ×1
+- Treo Pro Smartphone · ×1
+- Tx Power Service · ×1
+- USB · ×1
+- User Data Service · ×1
+- Validated & recognized test systems · ×1
+- Vodafone · ×1
+- Voice Assistant Profile · ×1
+- Voice Assistant Service · ×1
+- Volkswagen · ×1
+- Volume Control Service · ×1
+- Volume Offset Control Service · ×1
+- WAN · ×1
+- Weight Scale Profile · ×1
+- Weight Scale Service · ×1
+- Who we are · ×1
+- Working Group events calendar · ×1
+- X2 · ×1
+- X5 · ×1
+- X6 · ×1
+- Z4 · ×1
+- appointment details · ×1
+- aptX Low Latency · ×1
+- cochlear implant · ×1
+- fixed-line phone · ×1
+- operating system · ×1
+- operating systems · ×1
+- pulse-code modulation · ×1
+- serial protocols · ×1
+- virtual COM port · ×1
+- virtual business cards · ×1
+- ​​HVAC Integration NLC Profile​ · ×1

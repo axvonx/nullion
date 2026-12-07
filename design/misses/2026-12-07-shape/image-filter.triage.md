@@ -1,0 +1,454 @@
+# Missed-guess triage: image-filter.md (2026-12-07)
+
+## image-filter · Name an image filter
+
+- Unsharp masking (×1): already in the bank
+- minimum (×1): already in the bank
+- phase stretch transform (×1): already in the bank
+- 10.1002/9780470050118.ecse603 (×1): not an answer: A DOI string, not a filter name.
+- 10.5201/ipol.2012.gjmr-lsd (×1): not an answer: A DOI string for an IPOL paper on line segment detection, not a filter.
+- API reference (×1): not an answer: Page text, not a filter.
+- About (×1): not an answer: Page text, not a filter.
+- Active Contour Model (×1): not an answer: A segmentation energy model (snakes), not an image filter.
+- Adapting gray-scale filters to RGB images (×1): not an answer: A paper or section title, not a filter name.
+- Affine invariant feature detection (×1): not an answer: A general topic, not a named filter.
+- Affine shape adaptation Harris affine Hessian affine (×1): not an answer: Feature detector names and a title, not filters.
+- All versions (×1): not an answer: Page text, not a filter.
+- Assemble images with simple image stitching (×1): not an answer: A tutorial title, not a filter.
+- BORDER_CONSTANT (×1): not an answer: An OpenCV border-handling constant, not a filter.
+- BORDER_DEFAULT (×1): not an answer: An OpenCV border-handling constant, not a filter.
+- BORDER_REFLECT_101 (×1): not an answer: An OpenCV border-handling constant, not a filter.
+- BORDER_REPLICATE (×1): not an answer: An OpenCV border-handling constant, not a filter.
+- BORDER_WRAP (×1): not an answer: An OpenCV border-handling constant, not a filter.
+- Band-pass filtering by Difference of Gaussians (×1): the model's name 'Difference of Gaussians' is already in the bank: A named band-pass filter formed by subtracting two Gaussian-blurred images, used in edge and blob detection.
+- Bootstrap (×1): not an answer: A CSS framework or statistical method, not an image filter.
+- Butterworth Filters (×1): the model's name 'Butterworth filter' is already in the bank: A named frequency-domain filter from image and signal processing literature.
+- CV_16SC1 (×1): not an answer: An OpenCV matrix type constant, not a filter.
+- CV_16U/CV_16S (×1): not an answer: OpenCV depth type constants, not a filter.
+- CV_32F (×1): not an answer: An OpenCV depth type constant, not a filter.
+- CV_64F (×1): not an answer: An OpenCV depth type constant, not a filter.
+- CV_8U (×1): not an answer: An OpenCV depth type constant, not a filter.
+- CV_PI (×1): not an answer: An OpenCV math constant, not a filter.
+- Choose a type of connectivity (×1): not an answer: Page text or a UI prompt, not a filter.
+- Colocalization metrics (×1): not an answer: A family of statistical measures for co-occurrence of signals, not an image filter.
+- Community (×1): not an answer: A generic word with no image-filter meaning.
+- Comparing edge-based and region-based segmentation (×1): not an answer: A paper title about segmentation methods, not a named filter.
+- Comparison of segmentation and superpixel algorithms (×1): not an answer: A paper title or survey topic, not a named filter.
+- Complete C++ open source project (×1): not an answer: A description of software, not a filter name.
+- Convolution in mathematics (×1): not an answer: A general mathematical operation and page heading, not a named image filter.
+- Convolution § Applications (×1): not an answer: Wikipedia section text, not a named filter.
+- DOI:10.1002/9781119994398 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1002/cyto.a.20022 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1006/cgip.1993.1040 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1007/978-3-319-16811-1_40 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1007/BFb0056195 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1016/0031-3203 (×1): not an answer: An incomplete citation identifier, not a filter name.
+- DOI:10.1016/S0031-3203 (×1): not an answer: An incomplete citation identifier, not a filter name.
+- DOI:10.1016/S0167-8655 (×1): not an answer: An incomplete citation identifier, not a filter name.
+- DOI:10.1016/S1361-8415 (×1): not an answer: An incomplete citation identifier, not a filter name.
+- DOI:10.1080/2151237X.2007.10129236 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1109/83.366472 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1109/TIP.2004.823819 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1109/TPAMI.1986.4767851 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1109/TSMC.1978.4310039 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1111/j.1749-6632.1965.tb11715.x (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1117/1.1631315 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.1177/25.7.70454 (×1): not an answer: A citation identifier, not a filter name.
+- DOI:10.6688/JISE.2001.17.5.1 (×1): not an answer: A citation identifier, not a filter name.
+- Development (×1): not an answer: A generic word from a documentation page, not a named image filter.
+- Documentation (×1): not an answer: A generic word from a documentation page, not a named image filter.
+- Edge Detection for Image Processing (×1): not an answer: A book or page title describing a topic, not a named filter.
+- Edge Detection using FPGA (×1): not an answer: A page title about an implementation topic, not a named filter.
+- Edge detection using MATLAB (×1): not an answer: A page title about a software tool, not a named filter.
+- Edge detection using Prewitt (×1): the model's name 'Prewitt' is already in the bank: The Prewitt operator is a named gradient-based edge-detecting convolution filter.
+- Edge operators (×1): not an answer: A generic category name, not a specific named filter.
+- Edge-preserving filtering (×1): not an answer: A generic category name, not a specific named filter.
+- Encyclopedia of Mathematics (×1): not an answer: A reference work title, not an image filter.
+- Entropy (×1): not an answer: The entropy filter is a local texture filter, outside the convolution, edge-preserving, or edge-detecting scope.
+- Evaluating segmentation metrics (×1): not an answer: A page title about evaluation metrics, not a filter.
+- Examples (×1): not an answer: A generic word from a documentation page, not a named filter.
+- Examples using skimage.filters.rank.autolevel (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.autolevel_percentile (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.enhance_contrast (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.entropy (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.equalize (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.gradient (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.maximum (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.mean (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.mean_bilateral (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.mean_percentile (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.median (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.minimum (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.otsu (×1): not an answer: Documentation page title, not a filter name.
+- Examples using skimage.filters.rank.windowed_histogram (×1): not an answer: Documentation page title for a histogram function, not a named image filter.
+- Expand segmentation labels without overlap (×1): not an answer: Description text from a segmentation utility, not a filter name.
+- FAST (×1): not an answer: Features from Accelerated Segment Test is a corner detector, not an edge-detecting filter.
+- FILTER_SCHARR Python (×1): the model's name 'Scharr filter' is already in the bank: Scharr is a named derivative edge-detecting filter, exposed as FILTER_SCHARR in OpenCV's Python bindings.
+- Find Regular Segments Using Compact Watershed (×1): not an answer: Paper or documentation title for a segmentation method, not an image filter.
+- Find the intersection of two segmentations (×1): not an answer: Description of a segmentation operation, not a named filter.
+- Flood Fill (×1): not an answer: Region-filling algorithm or paint tool, not a named image filter.
+- GLOH (×1): not an answer: Gradient Location-Orientation Histogram is a feature descriptor, not a filter.
+- GLSL (×1): not an answer: OpenGL Shading Language, not an image filter.
+- GLSL Demonstration of 3x3 Convolution Kernels (×1): not an answer: Tutorial title, not a named filter.
+- Gabor filter banks for texture classification (×1): the model's name 'Gabor filter' is already in the bank: Gabor filter is a named oriented filter used for edge and texture analysis; the rest of the guess is descriptive wording.
+- Gallery (×1): not an answer: Not an image filter.
+- Gaussian blur 3 × 3 (×1): the model's name 'Gaussian blur' is already in the bank: Gaussian blur is a standard named convolution filter; the kernel size is extra detail.
+- Gaussian blur 5 × 5 (×1): the model's name 'Gaussian blur' is already in the bank: Gaussian blur is a standard named convolution filter; the kernel size is extra detail.
+- Generalized Hough transform (×1): not an answer: Shape-detection voting method, not an edge-detecting or convolution filter.
+- Generalized structure tensor (×1): not an answer: A tensor construction used for orientation analysis, not a named filter.
+- GitHub (×1): not an answer: Software hosting service, not an image filter.
+- HOG (×1): not an answer: Histogram of Oriented Gradients is a feature descriptor, not a filter.
+- Hessian feature strength measures (×1): not an answer: A family of measures based on the Hessian, not a single named filter.
+- Hierarchical Merging of Region Boundary RAGs (×1): not an answer: Documentation title for a region-merging method, not a filter.
+- Hough transform Generalized Hough transform (×1): not an answer: Shape-detection method, not an image filter.
+- Hysteresis thresholding (×1): **to the Inbox** as Hysteresis thresholding (race): The edge-linking step of Canny edge detection, exposed as a filter in scikit-image (apply_hysteresis_threshold).
+- ISBN (×1): not an answer: Book identifier, not an image filter.
+- Identity (×1): **to the Inbox** as Identity (leak): The identity kernel is a named convolution kernel listed among standard image-processing kernels.
+- Image Convolution (×1): not an answer: Generic operation, not a specific named filter.
+- Image Processing (×1): not an answer: A general field name, not a named filter.
+- Image Processing using 2D-Convolution (×1): not an answer: A tutorial or document title, not a named filter.
+- Implementing 2d convolution on FPGA (×1): not an answer: A project title, not a named filter.
+- Installation (×1): not an answer: Page text, not a filter.
+- Kernel (×1): not an answer: A generic concept, not a named filter.
+- Kirsch operator for edge detection in the compass directions (×1): the model's name 'Kirsch operator' is already in the bank: A named compass-gradient edge-detecting operator from image processing literature, described in the guess.
+- LPIFilter2D (×1): **to the Inbox** (judge unsure) as LPIFilter2D (heisenbug): I cannot confirm this as a named filter from the literature.
+- LPIFilter2D LPIFilter2D.__init__ (×1): not an answer: A code path or docstring fragment, not a filter name.
+- LPIFilter2D.__init__ (×1): not an answer: A constructor reference, not a filter name.
+- LSD (×1): **to the Inbox** (judge unsure) as LSD (race): Line Segment Detector is a real line-detection algorithm, but it may not count as an edge-detecting filter.
+- Label image regions (×1): not an answer: A task description, not a filter.
+- Learn how and when to remove this message (×1): not an answer: Page text, not a filter.
+- Li thresholding (×1): not an answer: A thresholding method, not a convolution, edge-preserving or edge-detecting filter.
+- License (×1): not an answer: Page text, not a filter.
+- Local Histogram Equalization (×1): not an answer: A contrast enhancement method, not a convolution, edge-preserving or edge-detecting filter.
+- MORPH_BLACKHAT Python (×1): not an answer: An OpenCV constant for a morphological operation, not a convolution or edge filter.
+- MORPH_CLOSE Python (×1): not an answer: An OpenCV constant for a morphological operation, not a convolution or edge filter.
+- MORPH_CROSS Python (×1): not an answer: An OpenCV structuring-element shape, not a filter.
+- MORPH_DIAMOND Python (×1): not an answer: Not a real OpenCV constant and not a filter.
+- MORPH_DILATE Python (×1): not an answer: An OpenCV constant for a morphological operation, not a convolution or edge filter.
+- MORPH_ELLIPSE Python (×1): not an answer: An OpenCV structuring-element shape, not a filter.
+- MORPH_ERODE Python (×1): not an answer: An OpenCV constant for a morphological operation, not a convolution or edge filter.
+- MORPH_GRADIENT Python (×1): the model's name 'Morphological gradient' is already in the bank: Dilation minus erosion is a named edge-detecting morphological operator from the image processing literature.
+- MORPH_HITMISS Python (×1): not an answer: The hit-or-miss transform is a shape-matching morphological operation, not an edge filter.
+- MORPH_OPEN (×1): not an answer: An OpenCV constant for a morphological operation, not a convolution or edge filter.
+- MORPH_OPEN Python (×1): not an answer: OpenCV constant for a morphological opening, not a named convolution, edge-preserving or edge-detecting filter, and the 'Python' suffix is not part of a name.
+- MORPH_RECT Python (×1): not an answer: OpenCV constant selecting a rectangular structuring element, not a filter, with a stray 'Python' suffix.
+- MORPH_TOPHAT Python (×1): not an answer: Top-hat is a morphological operation outside the convolution, edge-preserving and edge-detecting categories, with a stray 'Python' suffix.
+- Machine learning (×1): not an answer: A broad field, not a named image filter.
+- Markers for watershed transform (×1): not an answer: A step in watershed segmentation, not a filter.
+- Mat cv::getGaborKernel (×1): the model's name 'Gabor filter' is already in the bank: OpenCV function that builds a Gabor kernel, i.e. the named Gabor filter used for edge and texture detection.
+- Mat cv::getGaussianKernel (×1): the model's name 'Gaussian filter' is already in the bank: OpenCV function that builds a Gaussian kernel, i.e. the named Gaussian convolution filter.
+- Mat cv::getStructuringElement (×1): not an answer: Creates a morphological structuring element, which is not itself a filter.
+- Maximally stable extremal regions (×1): not an answer: A region and feature detector, not an image filter.
+- Mean filters (×1): the model's name 'Mean filter' is already in the bank: The named averaging (arithmetic mean) convolution filter from image processing texts such as Gonzalez and Woods.
+- Measure fluorescence intensity at the nuclear envelope (×1): not an answer: A microscopy measurement task, not a filter.
+- Measure region properties (×1): not an answer: A region analysis step, such as skimage regionprops, not a filter.
+- Module (×1): not an answer: Too generic to name a specific image filter.
+- Multi-Otsu Thresholding (×1): not an answer: A thresholding segmentation method, not a convolution, edge-preserving or edge-detecting filter.
+- Multidimensional discrete convolution (×1): not an answer: A general mathematical operation rather than a named filter.
+- Niblack and Sauvola Thresholding (×1): not an answer: Local adaptive thresholding methods, not filters in the requested categories.
+- Operation (×1): not an answer: Too generic to name a specific image filter.
+- OutputArrayOfArrays (×1): not an answer: An OpenCV parameter type, not a filter.
+- PCBR (×1): not an answer: Principal Curvature-Based Region detector, a feature detector rather than an image filter.
+- PyData Sphinx Theme (×1): not an answer: A documentation theme, not an image filter.
+- PyPI (×1): not an answer: The Python package index, not an image filter.
+- Rank filters (×1): the model's name 'Rank filter' is **in the Inbox only: still rejected in play**: A named class of nonlinear image filters (min, max, median) from image processing literature.
+- Region Boundary based Region adjacency graphs (×1): not an answer: A segmentation graph structure, not a filter.
+- Release notes (×1): not an answer: Documentation, not an image filter.
+- Remove points from North (×1): not an answer: A joke or page text, not an image filter.
+- Removing objects (×1): not an answer: A task description, not a named filter.
+- Restore spotted cornea image with inpainting (×1): not an answer: A task description, not a named filter.
+- Ridge (×1): **to the Inbox** as Ridge filter (leak): Ridge filters are a named class of ridge-detecting filters in image processing literature.
+- Ridge operators (×1): **to the Inbox** as Ridge operator (race): Ridge operators (Koenderink and van Doorn, Lindeberg) are named ridge-detecting filters in scale-space literature.
+- Ridge or edge detection (×1): not an answer: A pair of general categories, not a single named filter.
+- SIFT (×1): not an answer: A feature detector and descriptor, not an image filter.
+- SIFT SURF GLOH HOG (×1): not an answer: A list of feature descriptors, not a filter.
+- SNR (×1): not an answer: Signal-to-noise ratio is a metric, not a filter.
+- SURF (×1): not an answer: A feature descriptor, not an image filter.
+- SUSAN (×1): **to the Inbox** as SUSAN (heisenbug): SUSAN (Smith and Brady) is a named edge-preserving, edge- and corner-detecting filter.
+- Scale-space axioms Implementation details Pyramids (×1): not an answer: Page text or section headings, not a filter name.
+- Segment human cells (×1): not an answer: A task description, not a named filter.
+- Shapiro (×1): **to the Inbox** (judge unsure) as Shapiro (heisenbug): I do not recognise this as a named image filter.
+- Sharpen (×1): **to the Inbox** as Sharpen (off-by-one): Sharpen is a standard named convolution kernel used in image processing.
+- Show Source (×1): not an answer: Interface text, not a filter.
+- Skip to main content (×1): not an answer: Web page text, not a filter.
+- Sliding window histogram (×1): **to the Inbox** (judge unsure) as Sliding window histogram (race): A descriptive phrase for local histogram filtering; I am unsure whether it counts as a named filter.
+- Source (×1): not an answer: Page text, not a filter.
+- Sphinx (×1): not an answer: Sphinx is a speech recognition toolkit, not an image filter.
+- Structure tensor Generalized structure tensor (×1): **to the Inbox** as Structure tensor (race): The structure tensor is a named operator used for edge detection and anisotropic filtering in image processing literature.
+- Subpixel edge detection using Matlab (×1): not an answer: A task or page title, not a filter name.
+- Symmetric convolution (×1): not an answer: A boundary-handling technique for convolution, not a named filter.
+- TermCriteria::EPS (×1): not an answer: An OpenCV enum value, not a filter.
+- TermCriteria::MAX_ITER (×1): not an answer: An OpenCV enum value, not a filter.
+- The Marr-Hildreth edge detector (×1): the model's name 'Marr-Hildreth edge detector' is already in the bank: The Marr-Hildreth detector is a named Laplacian-of-Gaussian edge-detecting filter from Marr and Hildreth (1980).
+- The matrix operation (×1): not an answer: A generic description of a linear-algebra operation, not a named image filter.
+- Thresholding (×1): not an answer: A point-wise segmentation operation, not a convolution or edge-preserving or edge-detecting filter.
+- Tinting gray-scale images (×1): not an answer: A description of an effect, not a named filter.
+- Track solidification of a metallic alloy (×1): not an answer: A materials-science phrase, not an image filter.
+- Use pixel graphs to find an object’s geodesic center (×1): not an answer: A task description, not a named filter.
+- User guide (×1): not an answer: Documentation page text, not a filter.
+- Using Polar and Log-Polar Transformations for Registration (×1): not an answer: A paper title about registration, not a filter.
+- Using window functions with images (×1): not an answer: A phrase describing a technique, not a named filter.
+- abstract cell complex (×1): not an answer: A topological data structure used in image analysis, not a filter.
+- anchor (×1): not an answer: A generic term, not a named filter.
+- angiographic image (×1): not an answer: A type of medical image, not a filter.
+- apply_hysteresis_threshold (×1): the model's name 'Hysteresis thresholding' is **in the Inbox only: still rejected in play**: A real scikit-image function from the Canny edge-detection pipeline, but unclear whether a thresholding step counts as an edge-detecting filter.
+- autolevel (×1): **to the Inbox** (judge unsure) as Autolevel (race): A real scikit-image rank filter for local contrast stretching, but it falls outside the convolution, edge-preserving and edge-detecting categories.
+- autolevel_percentile (×1): **to the Inbox** (judge unsure) as Autolevel percentile (race): A real scikit-image percentile rank filter for local contrast stretching, but it falls outside the stated categories.
+- autolevel_percentile autolevel_percentile (×1): not an answer: A duplicated, malformed entry.
+- better source needed (×1): not an answer: Wikipedia maintenance template text, not a filter.
+- blur (×1): not an answer: A generic family of effects; a specific named filter such as Gaussian blur would be needed.
+- change detection (×1): not an answer: A task, not a filter.
+- changes in material properties and (×1): not an answer: A truncated phrase, not a filter.
+- citation needed (×1): not an answer: Wikipedia maintenance template text, not a filter.
+- combinations (×1): not an answer: A generic word, not a filter.
+- computer vision (×1): not an answer: A field of study, not a filter.
+- connectivity (×1): not an answer: A generic concept, not a named filter.
+- curves (×1): not an answer: A tone-adjustment tool, not a convolution or edge filter.
+- cv::ALGO_HINT_DEFAULT (×1): not an answer: An OpenCV enum constant, not a filter.
+- cv::FILTER_SCHARR (×1): the model's name 'Scharr filter' is already in the bank: The Scharr operator is a named edge-detecting derivative filter, and OpenCV exposes it as a kernel option.
+- cv::GaussianBlur (×1): the model's name 'Gaussian blur' is already in the bank: Gaussian blur is a named convolution filter for smoothing images.
+- cv::MORPH_BLACKHAT (×1): not an answer: It is a morphological operation constant (black-hat transform), not a convolution, edge-preserving, or edge-detecting filter.
+- cv::MORPH_DIAMOND (×1): not an answer: It is a structuring-element shape constant, not a filter.
+- cv::MORPH_DILATE (×1): not an answer: Dilation is a morphological operation, not a convolution, edge-preserving, or edge-detecting filter.
+- cv::MORPH_ELLIPSE (×1): not an answer: It is a structuring-element shape constant, not a filter.
+- cv::MORPH_GRADIENT (×1): the model's name 'morphological gradient' is already in the bank: The morphological gradient is a named edge-detecting operator, the difference between dilation and erosion.
+- cv::MORPH_HITMISS (×1): not an answer: The hit-or-miss transform is a shape-matching morphological operation, not a convolution, edge-preserving, or edge-detecting filter.
+- cv::MORPH_TOPHAT (×1): not an answer: The top-hat transform is a morphological operation, not a convolution, edge-preserving, or edge-detecting filter.
+- cv::SpecialFilter (×1): **to the Inbox** (judge unsure) as SpecialFilter (heisenbug): I do not recognise this as a named image filter and cannot confirm what it refers to in OpenCV.
+- cv::bilateralFilter (×1): the model's name 'bilateral filter' is already in the bank: The bilateral filter is a named edge-preserving smoothing filter.
+- cv::blur (×1): the model's name 'box blur' is already in the bank: cv::blur is OpenCV's normalized box filter, a named mean convolution filter.
+- cv::buildPyramid (×1): not an answer: It builds an image pyramid, a multiresolution structure rather than a named filter.
+- cv::dilate (×1): not an answer: Dilation is a morphological operation, not a convolution, edge-preserving, or edge-detecting filter.
+- cv::erode (×1): not an answer: Erosion is a morphological operation, not a convolution, edge-preserving, or edge-detecting filter.
+- cv::getDerivKernels (×1): not an answer: It returns derivative kernels as a utility function and is not itself a named filter.
+- cv::getGaborKernel (×1): the model's name 'Gabor filter' is already in the bank: The Gabor filter is a named convolution filter used for edge and texture detection.
+- cv::getGaussianKernel (×1): not an answer: It generates a 1-D Gaussian kernel as a utility function and is not itself a named filter.
+- cv::getStructuringElement (×1): not an answer: It creates a morphological structuring element and is not a filter.
+- cv::morphologyDefaultBorderValue (×1): not an answer: It returns a border-value constant and is not a filter.
+- cv::morphologyEx (×1): not an answer: It is a generic function dispatching morphological operations, not a named filter.
+- cv::pyrMeanShiftFiltering (×1): **to the Inbox** as mean shift filter (race): Mean shift filtering is a named edge-preserving smoothing filter, here applied in a pyramid.
+- cv::spatialGradient (×1): **to the Inbox** as spatial gradient (race): The spatial gradient is a named edge-detecting operator that computes first-order image derivatives with Sobel kernels.
+- cv::sqrBoxFilter (×1): **to the Inbox** as squared box filter (heisenbug): It is a named box convolution applied to the squared image, used for local variance.
+- ddepth (×1): not an answer: It is an OpenCV parameter name for destination depth, not a filter.
+- delta (×1): not an answer: Not a named image filter; 'delta' is a generic term for a Dirac or difference kernel.
+- depth-of-field (×1): not an answer: A camera or rendering effect, not a named convolution, edge-preserving or edge-detecting filter.
+- dft (×1): not an answer: The discrete Fourier transform is a transform, not a named image filter.
+- differential edge detector (×1): not an answer: A generic class of edge detectors, not a single named instance.
+- digital image (×1): not an answer: A data object, not a filter.
+- dilate (×1): not an answer: Morphological dilation is a max-type operator, not a convolution, edge-preserving or edge-detecting filter.
+- directional derivative (×1): not an answer: A mathematical concept, not a named filter.
+- discontinuities (×1): not an answer: A concept describing features that edge detectors find, not a filter.
+- discontinuities in depth, (×1): not an answer: Phrase fragment describing a feature type, not a filter.
+- discontinuities in surface orientation, (×1): not an answer: Phrase fragment describing a feature type, not a filter.
+- doi (×1): not an answer: Digital Object Identifier, unrelated to image filtering.
+- dst (×1): not an answer: The discrete sine transform is a transform, not a named image filter.
+- dstsize (×1): not an answer: A parameter name in OpenCV-style APIs, not a filter.
+- dx (×1): not an answer: A derivative-order parameter, not a filter.
+- dy (×1): not an answer: A derivative-order parameter, not a filter.
+- edge detection (×1): not an answer: A general task category, not a named filter.
+- enhance_contrast (×1): **to the Inbox** (judge unsure) as enhance_contrast (heisenbug): A scikit-image rank-filter contrast enhancer, but it falls outside the listed convolution, edge-preserving and edge-detecting classes, so a reviewer should decide.
+- enhance_contrast enhance_contrast (×1): not an answer: Duplicated text, not a filter name.
+- enhance_contrast_percentile (×1): **to the Inbox** (judge unsure) as enhance_contrast_percentile (heisenbug): A scikit-image percentile rank-filter contrast enhancer, outside the listed classes, so a reviewer should decide.
+- enhance_contrast_percentile enhance_contrast_percentile (×1): not an answer: Duplicated text, not a filter name.
+- entropy (×1): **to the Inbox** (judge unsure) as entropy (race): A scikit-image local entropy rank filter, outside the listed classes, so a reviewer should decide.
+- entropy entropy (×1): not an answer: Duplicated text, not a filter name.
+- enum (×1): not an answer: A programming keyword, not a filter.
+- enum cv::MorphShapes (×1): not an answer: An OpenCV enum of structuring-element shapes, not a filter.
+- enum cv::MorphTypes (×1): not an answer: An OpenCV enum of morphology operation types, not a filter.
+- enum cv::SpecialFilter (×1): not an answer: An OpenCV enum type, not a filter.
+- equalize (×1): not an answer: Histogram equalization is a point contrast operation, not a convolution, edge-preserving or edge-detecting filter.
+- equalize equalize (×1): not an answer: Repeated word, not a filter name.
+- erode (×1): **to the Inbox** (judge unsure) as erode (npe): Morphological erosion is a named image operation, but it is unclear whether it fits the convolution or edge categories.
+- error function (×1): not an answer: A mathematical special function, not an image filter.
+- exponential filters (×1): **to the Inbox** (judge unsure) as exponential filters (race): Recursive exponential filters appear in edge-detection literature (e.g. Deriche), but the phrase is generic.
+- feature detection (×1): not an answer: A generic task category, not a named filter.
+- feature extraction (×1): not an answer: A generic task category, not a named filter.
+- first-order derivative expression (×1): not an answer: A generic description of a mathematical form, not a named filter.
+- flip (×1): not an answer: A geometric transform, not a filter.
+- gamma (×1): not an answer: Gamma correction is a tonal point operation, not a filter in the accepted categories.
+- general references (×1): not an answer: Page text, not a filter.
+- geometric_mean (×1): **to the Inbox** as geometric mean filter (race): A named nonlinear smoothing filter in Gonzalez and Woods' image processing text.
+- geometric_mean geometric_mean (×1): not an answer: Repeated term, not a filter name.
+- getGaussianKernel (×1): not an answer: An OpenCV function that builds a Gaussian kernel; it is not itself a filter.
+- getStructuringElement (×1): not an answer: An OpenCV function that creates a morphological structuring element, not a filter.
+- gradient (×1): **to the Inbox** (judge unsure) as gradient (npe): Gradient operators are edge-detecting, but the bare term is too generic to confirm as a named filter.
+- gradient gradient (×1): not an answer: Repeated word, not a filter name.
+- gradient_percentile (×1): **to the Inbox** (judge unsure) as gradient percentile (race): I do not recognise this as a named filter, so it needs review.
+- gradient_percentile gradient_percentile (×1): not an answer: Repeated term, not a filter name.
+- hdl (×1): not an answer: Usually means hardware description language, not an image filter.
+- hint (×1): not an answer: Not a filter name.
+- http://fiji.sc/wiki/index.php/Auto_Threshold (×1): not an answer: A URL to a thresholding page, not a filter name.
+- http://imagej.net/plugins/download/Multi_OtsuThreshold.java (×1): not an answer: A download URL, not a filter name.
+- https://doi.org/10.1098/rspb.1980.0020 (×1): not an answer: A DOI link, not a filter name.
+- https://en.wikipedia.org/wiki/Butterworth_filter (×1): the model's name 'Butterworth filter' is already in the bank: Named frequency-domain image filter (low-pass/high-pass) from standard image processing texts, linked by this page.
+- https://en.wikipedia.org/wiki/Entropy_ (×1): not an answer: Links to a general entropy article, not to a named image filter.
+- https://en.wikipedia.org/wiki/Gabor_filter (×1): the model's name 'Gabor filter' is already in the bank: Named convolution filter used for edge and texture detection in image processing, linked by this page.
+- https://en.wikipedia.org/wiki/Otsu’s_Method (×1): not an answer: Otsu's method is a thresholding/segmentation technique, not a filter.
+- https://en.wikipedia.org/wiki/Otsu’s_method (×1): not an answer: Otsu's method is a thresholding/segmentation technique, not a filter.
+- https://en.wikipedia.org/wiki/Sobel_operator (×1): the model's name 'Sobel operator' is already in the bank: Well-known named convolution edge-detection filter, linked by this page.
+- https://en.wikipedia.org/wiki/Two_dimensional_window_design (×1): not an answer: Describes a method for designing 2D FIR filters, not a single named image filter.
+- https://en.wikipedia.org/wiki/Unsharp_masking (×1): the model's name 'Unsharp masking' is already in the bank: Named sharpening filter built from a blur-and-subtract convolution, linked by this page.
+- https://ftp.iis.sinica.edu.tw/JISE/2001/200109_01.pdf (×1): **to the Inbox** (judge unsure) as https://ftp.iis.sinica.edu.tw/JISE/2001/200109_01.pdf (race): Unidentified 2001 paper; cannot tell from the URL whether it names an image filter.
+- https://scikit-image.org/docs/dev/user_guide/data_types.html (×1): not an answer: Documentation page on data types, not a filter.
+- https://underdestruction.com/2004/02/25/stackblur-2004 (×1): the model's name 'Stackblur' is already in the bank: Named fast approximate Gaussian blur algorithm published by Mario Klingemann in 2004.
+- hysteresis (×1): not an answer: Hysteresis thresholding is a step within Canny edge detection, not a named filter.
+- image (×1): not an answer: Generic term, not a named filter.
+- image analysis (×1): not an answer: Broad field, not a named filter.
+- image brightness (×1): not an answer: Image property, not a named filter.
+- image derivatives (×1): not an answer: General concept, not a named filter.
+- image gradient (×1): not an answer: General concept, not a named filter.
+- image mask (×1): not an answer: General concept, not a named filter.
+- image processing (×1): not an answer: Field of study, not a filter.
+- improve this article (×1): not an answer: Wikipedia interface text, not a filter.
+- inline citations (×1): not an answer: Wikipedia page text, not a filter.
+- integral (×1): not an answer: Mathematical term; the integral image is a data structure, not a named filter.
+- iterations (×1): not an answer: Generic term, not a named filter.
+- kernel (×1): not an answer: Generic concept (convolution kernel), not a named filter.
+- ksize (×1): not an answer: Parameter name for kernel size, not a filter.
+- ktype (×1): not an answer: A parameter name (e.g. OpenCV's ktype), not a filter.
+- kx (×1): not an answer: A kernel-size parameter name, not a filter.
+- ky (×1): not an answer: A kernel-size parameter name, not a filter.
+- lambd (×1): not an answer: A Gabor-kernel parameter (lambda), not a filter.
+- line (×1): not an answer: A generic word, not a named filter.
+- machine vision (×1): not an answer: A field of study, not a filter.
+- majority (×1): **to the Inbox** (judge unsure) as Majority filter (leak): A rank/mode-type raster filter, but it falls outside the convolution, edge-preserving or edge-detecting scope, so a reviewer should decide.
+- majority majority (×1): not an answer: A repeated word, not a filter name.
+- mathematical (×1): not an answer: An adjective, not a named filter.
+- mathematical convolution (×1): not an answer: A generic description of convolution, not a named filter.
+- matrix (×1): not an answer: Refers to a kernel or data structure generally, not a named filter.
+- maximum (×1): not an answer: A morphological rank filter, outside the convolution, edge-preserving or edge-detecting scope.
+- maximum maximum (×1): not an answer: A repeated word, not a filter name.
+- maxlevel (×1): not an answer: A parameter name (e.g. wavelet decomposition level), not a filter.
+- mean (×1): the model's name 'Mean filter' is already in the bank: The mean (box) filter is a named uniform-kernel convolution smoothing filter.
+- mean mean (×1): not an answer: A repeated word, not a filter name.
+- mean_bilateral (×1): not an answer: A code-style identifier, not a recognised named filter.
+- mean_bilateral mean_bilateral (×1): not an answer: A repeated identifier, not a filter name.
+- mean_percentile (×1): not an answer: A code-style identifier, not a recognised named filter.
+- mean_percentile mean_percentile (×1): not an answer: A repeated identifier, not a filter name.
+- median (×1): the model's name 'Median filter' is already in the bank: The median filter is a classic named edge-preserving smoothing filter.
+- median median (×1): not an answer: A repeated word, not a filter name.
+- minimum minimum (×1): not an answer: A repeated word, not a filter name.
+- modal (×1): **to the Inbox** (judge unsure) as Modal filter (leak): A mode-type rank filter, outside the convolution, edge-preserving or edge-detecting scope, so a reviewer should decide.
+- modal modal (×1): not an answer: A repeated word, not a filter name.
+- morphologyDefaultBorderValue (×1): not an answer: It is an OpenCV function identifier for morphology border handling, not a named image filter.
+- noise (×1): not an answer: A generic term for image artefacts, not a named filter.
+- noise reduction (×1): not an answer: A general goal or category of processing, not a named filter.
+- noise_filter (×1): not an answer: A generic descriptive identifier, not a named filter in the literature.
+- noise_filter noise_filter (×1): not an answer: A repeated generic identifier, not a named filter.
+- normalize (×1): not an answer: A contrast-stretching operation or OpenCV function, not a named filter.
+- object recognition (×1): not an answer: A computer vision task, not an image filter.
+- op (×1): not an answer: Not a recognisable filter name.
+- opencv2/imgproc.hpp (×1): not an answer: A header file path, not a filter.
+- otsu (×1): not an answer: Otsu's method is a thresholding technique, not a convolution, edge-preserving or edge-detecting filter.
+- otsu otsu (×1): not an answer: A repeated term that does not name a filter.
+- penumbral blur (×1): not an answer: A descriptive optics phrase for a blur effect, not a named image filter.
+- percentile (×1): **to the Inbox** as Percentile filter (race): A named rank-order filter in image processing, e.g. scipy.ndimage.percentile_filter, generalising the median filter.
+- percentile percentile (×1): not an answer: A repeated word that does not name a filter.
+- pixels (×1): not an answer: The basic picture elements, not a filter.
+- point spread function (×1): not an answer: An imaging concept describing system response, not a named filter.
+- pop (×1): not an answer: Not a recognisable filter name.
+- pop pop (×1): not an answer: Not a recognisable filter name.
+- pop_bilateral (×1): not an answer: Not a recognised filter; it appears to be a corrupted variant of the bilateral filter.
+- pop_bilateral pop_bilateral (×1): not an answer: A repeated non-filter string.
+- pop_percentile (×1): not an answer: Not a recognised filter; it appears to be a corrupted variant of percentile filter.
+- pop_percentile pop_percentile (×1): not an answer: A repeated non-filter string.
+- psi (×1): not an answer: A Greek letter, not a named filter.
+- rate of change (×1): not an answer: A mathematical concept behind gradients, not a named filter.
+- refractive index (×1): not an answer: An optics property of materials, not an image filter.
+- ridge detector (×1): **to the Inbox** as Ridge detector (leak): Lindeberg's ridge detection is a named edge/ridge-detecting filter from scale-space image analysis.
+- roof edges (×1): not an answer: A roof edge is a type of edge feature, not a named filter.
+- scale (×1): not an answer: A single word for a parameter or concept, not a filter.
+- scale space representation (×1): not an answer: A multiscale representation framework, not a named filter.
+- scipy.ndimage.gaussian_filter (×1): the model's name 'Gaussian filter' is already in the bank: Gaussian smoothing is a named convolution filter, here as SciPy's implementation.
+- scipy.ndimage.median_filter (×1): the model's name 'Median filter' is already in the bank: The median filter is a named nonlinear, edge-preserving filter, as in SciPy.
+- second-order derivative expression (×1): not an answer: A generic mathematical term, not a named filter.
+- shading (×1): not an answer: A rendering concept, not an image filter.
+- shading at a smooth object (×1): not an answer: A phrase describing shading, not a named filter.
+- shading language (×1): not an answer: A graphics programming language category, not a filter.
+- shape (×1): not an answer: A generic word, not a named filter.
+- sigma (×1): not an answer: A parameter symbol (standard deviation), not a filter.
+- skimage.exposure.histogram (×1): not an answer: Computes an intensity histogram; it is not a filter.
+- skimage.feature.blob_dog (×1): the model's name 'Difference of Gaussians' is already in the bank: This is scikit-image's blob detector built on the Difference of Gaussians band-pass filter.
+- skimage.filters.median (×1): the model's name 'Median filter' is already in the bank: The median filter, as exposed by scikit-image's filters module.
+- skimage.filters.rank.autolevel (×1): the model's name 'Autolevel' is **in the Inbox only: still rejected in play**: A local histogram-based contrast-stretching rank filter in scikit-image.
+- skimage.filters.rank.autolevel_percentile (×1): **to the Inbox** as Percentile autolevel (heisenbug): The percentile-based variant of scikit-image's autolevel rank filter.
+- skimage.filters.rank.enhance_contrast (×1): the model's name 'Enhance contrast' is **in the Inbox only: still rejected in play**: A local rank filter for contrast enhancement in scikit-image.
+- skimage.filters.rank.enhance_contrast_percentile (×1): **to the Inbox** as Percentile enhance contrast (heisenbug): The percentile-based variant of scikit-image's enhance_contrast rank filter.
+- skimage.filters.rank.entropy (×1): **to the Inbox** as Entropy filter (race): A local entropy rank filter in scikit-image.
+- skimage.filters.rank.equalize (×1): **to the Inbox** as Equalize (race): A local histogram equalization rank filter in scikit-image.
+- skimage.filters.rank.geometric_mean (×1): the model's name 'Geometric mean filter' is **in the Inbox only: still rejected in play**: The geometric mean filter is a named nonlinear smoothing filter, here as a scikit-image rank filter.
+- skimage.filters.rank.gradient (×1): **to the Inbox** as Local gradient (race): A local gradient rank filter that detects edges, in scikit-image.
+- skimage.filters.rank.gradient_percentile (×1): **to the Inbox** as Percentile gradient (heisenbug): The percentile-based variant of scikit-image's local gradient rank filter.
+- skimage.filters.rank.majority (×1): the model's name 'Majority filter' is **in the Inbox only: still rejected in play**: A local mode (majority) rank filter in scikit-image.
+- skimage.filters.rank.maximum (×1): **to the Inbox** as Maximum filter (leak): Named grey-scale maximum (dilation-style) rank filter in scikit-image and the image processing literature.
+- skimage.filters.rank.mean (×1): the model's name 'Mean filter' is already in the bank: Local mean (averaging) filter, a standard smoothing filter, implemented as a rank filter in scikit-image.
+- skimage.filters.rank.mean_bilateral (×1): the model's name 'Bilateral filter' is already in the bank: Edge-preserving bilateral mean filter (Tomasi and Manduchi) implemented in scikit-image.
+- skimage.filters.rank.mean_percentile (×1): **to the Inbox** as Percentile mean filter (race): Rank-based mean filter restricted to a percentile range, a named variant in scikit-image.
+- skimage.filters.rank.median (×1): the model's name 'Median filter' is already in the bank: Classic edge-preserving median filter (Tukey), implemented as a rank filter in scikit-image.
+- skimage.filters.rank.minimum (×1): the model's name 'Minimum filter' is already in the bank: Grey-scale minimum (erosion-style) rank filter in scikit-image and the image processing literature.
+- skimage.filters.rank.modal (×1): the model's name 'Modal filter' is **in the Inbox only: still rejected in play**: Mode filter returning the most frequent value in each neighbourhood, a named rank filter in scikit-image.
+- skimage.filters.rank.noise_filter (×1): **to the Inbox** as Noise filter (heisenbug): Documented scikit-image rank filter that flags pixels deviating from their local neighbourhood as noise.
+- skimage.filters.rank.otsu (×1): not an answer: Local Otsu thresholding is a binarisation method, not an image filter.
+- skimage.filters.rank.percentile (×1): the model's name 'Percentile filter' is **in the Inbox only: still rejected in play**: Rank filter returning a chosen percentile of neighbourhood values, a named filter in scikit-image and the literature.
+- skimage.filters.rank.pop (×1): **to the Inbox** as Population filter (heisenbug): Rank filter counting neighbourhood population in scikit-image, a named local-histogram filter.
+- skimage.filters.rank.pop_bilateral (×1): **to the Inbox** as Bilateral population filter (heisenbug): Bilateral-range variant of the population rank filter in scikit-image.
+- skimage.filters.rank.pop_percentile (×1): **to the Inbox** as Percentile population filter (heisenbug): Percentile-range variant of the population rank filter in scikit-image.
+- skimage.filters.rank.subtract_mean (×1): **to the Inbox** as Subtract mean filter (heisenbug): Local-mean subtraction rank filter in scikit-image, a high-pass or local-contrast filter.
+- skimage.filters.rank.subtract_mean_percentile (×1): **to the Inbox** as Percentile subtract-mean filter (heisenbug): Percentile-restricted subtract-mean rank filter in scikit-image.
+- skimage.filters.rank.sum (×1): **to the Inbox** as Sum filter (heisenbug): Local sum rank filter in scikit-image, a neighbourhood-accumulation filter.
+- skimage.filters.rank.sum_bilateral (×1): **to the Inbox** as Bilateral sum filter (heisenbug): Bilateral-range variant of the local sum rank filter in scikit-image.
+- skimage.filters.rank.sum_percentile (×1): **to the Inbox** as Percentile sum filter (heisenbug): Percentile-restricted local sum rank filter in scikit-image.
+- skimage.filters.rank.threshold (×1): not an answer: Local thresholding produces a binary mask rather than being an image filter.
+- skimage.filters.rank.threshold_percentile (×1): not an answer: Percentile-based local thresholding is binarisation, not an image filter.
+- skimage.filters.rank.windowed_histogram (×1): not an answer: Returns per-pixel histograms as a helper output, not a filtered image.
+- skimage.filters.threshold_otsu (×1): not an answer: Global Otsu threshold value selection, a thresholding method rather than an image filter.
+- skimage.morphology.dilation (×1): the model's name 'Dilation' is already in the bank: Grey-scale morphological dilation, a standard morphological filter in scikit-image and the literature.
+- skimage.morphology.erosion (×1): the model's name 'Erosion' is already in the bank: Grey-scale morphological erosion, a standard morphological filter in scikit-image and the literature.
+- sp (×1): not an answer: Fragment that names no image filter.
+- sr (×1): not an answer: An abbreviation with no recognised named image filter behind it.
+- src (×1): not an answer: Means 'source' in code and is not a named image filter.
+- static Scalar cv::morphologyDefaultBorderValue (×1): not an answer: An OpenCV function signature for border handling, not a filter.
+- step detection (×1): not an answer: A generic description of edge type, not a named filter.
+- subtract_mean (×1): not an answer: A generic preprocessing operation, not a named filter.
+- subtract_mean subtract_mean (×1): not an answer: Repeated token with no named filter behind it.
+- subtract_mean_percentile (×1): not an answer: Not a named filter in the image processing literature.
+- subtract_mean_percentile subtract_mean_percentile (×1): not an answer: Repeated token with no named filter behind it.
+- sum (×1): not an answer: A generic arithmetic operation, not a named filter.
+- sum sum (×1): not an answer: Repeated token with no named filter behind it.
+- sum_bilateral (×1): **to the Inbox** (judge unsure) as sum bilateral (heisenbug): I do not recognise this as a named filter, so it goes to review.
+- sum_bilateral sum_bilateral (×1): not an answer: Repeated token with no named filter behind it.
+- sum_percentile (×1): not an answer: Not a named filter; percentile filters exist but not under this name.
+- sum_percentile sum_percentile (×1): not an answer: Repeated token with no named filter behind it.
+- termcrit (×1): not an answer: An OpenCV termination-criteria variable, not a filter.
+- theta (×1): not an answer: A parameter name or angle symbol, not a filter.
+- threshold (×1): not an answer: Thresholding is a generic operation, not a named convolution or edge filter.
+- threshold threshold (×1): not an answer: Repeated token with no named filter behind it.
+- threshold_percentile (×1): not an answer: Not a named filter in the image processing literature.
+- threshold_percentile threshold_percentile (×1): not an answer: Repeated token with no named filter behind it.
+- thresholding (×1): not an answer: A generic operation, not a named filter.
+- time stretch dispersive Fourier transform (×1): not an answer: An optical measurement technique, not an image filter.
+- vImage Programming Guide (×1): not an answer: Apple documentation title, not a filter.
+- variations in scene illumination (×1): not an answer: A description of lighting conditions, not a filter.
+- void (×1): not an answer: A C keyword, not a filter.
+- void cv::GaussianBlur (×1): the model's name 'Gaussian blur' is already in the bank: Gaussian blur is a standard convolution filter; this is OpenCV's function for it.
+- void cv::Laplacian (×1): the model's name 'Laplacian filter' is already in the bank: The Laplacian is a standard second-derivative edge-detecting filter; this is OpenCV's function for it.
+- void cv::bilateralFilter (×1): the model's name 'Bilateral filter' is already in the bank: The bilateral filter is a named edge-preserving filter (Tomasi and Manduchi); this is OpenCV's function for it.
+- void cv::blur (×1): the model's name 'Box blur' is already in the bank: This OpenCV function applies a normalized box (mean) filter, a named convolution.
+- void cv::boxFilter (×1): the model's name 'Box filter' is already in the bank: The box filter is a named convolution filter; this is OpenCV's general form of it.
+- void cv::buildPyramid (×1): not an answer: It builds a multi-resolution image pyramid rather than being a named filter.
+- void cv::dilate (×1): not an answer: Dilation is a morphological operation, outside the convolution, edge-preserving and edge-detecting categories asked for.
+- void cv::erode (×1): not an answer: Erosion is a morphological operation, outside the convolution, edge-preserving and edge-detecting categories asked for.
+- void cv::filter2D (×1): not an answer: It is a generic 2D convolution API call, not a specific named filter.
+- void cv::getDerivKernels (×1): not an answer: It returns derivative kernels for other filters rather than being a named filter itself.
+- void cv::medianBlur (×1): the model's name 'Median filter' is already in the bank: The median filter is a named, edge-preserving nonlinear filter; this is OpenCV's function for it.
+- void cv::morphologyEx (×1): not an answer: It is a generic morphology API that applies operations such as opening and closing, outside the asked categories.
+- void cv::pyrDown (×1): not an answer: It downsamples an image by Gaussian pyramid reduction, which is a resampling step rather than a named filter.
+- void cv::pyrMeanShiftFiltering (×1): **to the Inbox** as Mean shift filtering (leak): Mean shift filtering (Comaniciu and Meer) is a named edge-preserving filter; this is OpenCV's pyramid variant.
+- void cv::sepFilter2D (×1): not an answer: It is a generic separable convolution API call, not a specific named filter.
+- void cv::spatialGradient (×1): not an answer: It is a generic gradient API wrapper around Sobel-style kernels, not a distinct named filter.
+- void cv::sqrBoxFilter (×1): not an answer: It is an internal-style helper computing squared box sums, not a named image filter.
+- void cv::stackBlur (×1): the model's name 'Stack blur' is already in the bank: Stack blur is a named fast approximation of Gaussian blur (Mario Klingemann); this is OpenCV's function for it.
+- weighted sum (×1): not an answer: A weighted sum is a generic operation, not a named image filter.
+- windowed_histogram (×1): not an answer: This is not a recognised named image filter.
+- windowed_histogram windowed_histogram (×1): not an answer: This is not a recognised named image filter and is a duplicated phrase.
+- zero-crossing (×1): **to the Inbox** as Zero-crossing (leak): Zero-crossing detection (Marr and Hildreth) is a named edge-detecting method based on Laplacian responses.

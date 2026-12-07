@@ -1,0 +1,392 @@
+# Missed-guess triage: consensus-protocol.md (2026-12-07)
+
+## consensus-protocol · Name a consensus protocol
+
+- 10.1137/S0097539796307698 (×1): not an answer: A DOI for a journal article, not a protocol name.
+- Abd-El-Malek et al (×1): the model's name 'Q/U' is already in the bank: Abd-El-Malek et al. introduced the Q/U Byzantine fault-tolerant protocol.
+- Abraham et al. [ 28 ] (×1): not an answer: Bracketed reference-number page text, not a protocol name.
+- Acceptors can accept multiple values (×1): not an answer: A descriptive sentence about Paxos, not a protocol name.
+- Agbo et al (×1): **to the Inbox** (judge unsure) as Agbo et al (heisenbug): Unrecognised author citation; cannot tell which protocol, if any, it refers to.
+- Aguilera and Toueg (×1): **to the Inbox** (judge unsure) as Aguilera and Toueg (heisenbug): Known authors of failure-detector and consensus work, but I cannot identify a specific named protocol.
+- Amir et al (×1): **to the Inbox** (judge unsure) as Amir et al (race): Could map to a Yair Amir protocol such as Prime, but the citation is ambiguous.
+- Androulaki et al (×1): **to the Inbox** (judge unsure) as Androulaki et al (race): Cites the Hyperledger Fabric paper, which has pluggable ordering rather than a single consensus protocol.
+- Apache Cassandra (×1): **to the Inbox** as Apache Cassandra (leak): Cassandra's lightweight transactions use Paxos to agree on values.
+- Apache ZooKeeper (×1): **to the Inbox** as Apache ZooKeeper (leak): ZooKeeper agrees on an ordered log via the ZAB protocol.
+- Arun et al (×1): **to the Inbox** (judge unsure) as Arun et al (heisenbug): Unrecognised author citation; cannot identify a named protocol.
+- Atomic Broadcast (×1): **to the Inbox** as Atomic Broadcast (leak): Atomic broadcast is equivalent to consensus and yields agreement on a totally ordered log.
+- Attiya and Welch (×1): not an answer: Authors of a distributed computing textbook, not a named protocol.
+- Aublin et al (×1): the model's name 'RBFT' is already in the bank: Aublin et al. proposed RBFT, a redundant Byzantine fault-tolerant protocol.
+- Ayub Khan et al (×1): **to the Inbox** (judge unsure) as Ayub Khan et al (heisenbug): Unrecognised author citation; cannot identify a named protocol.
+- BEAT0 (×1): **to the Inbox** as BEAT0 (heisenbug): BEAT0 is one of the asynchronous BFT protocol variants in the BEAT paper.
+- BEAT1 (×1): **to the Inbox** as BEAT1 (heisenbug): BEAT1 is one of the asynchronous BFT protocol variants in the BEAT paper.
+- BEAT2 (×1): **to the Inbox** as BEAT2 (heisenbug): BEAT2 is one of the asynchronous BFT protocol variants in the BEAT paper.
+- BEAT3 (×1): **to the Inbox** as BEAT3 (heisenbug): BEAT3 is one of the asynchronous BFT protocol variants in the BEAT paper.
+- BEAT4 (×1): **to the Inbox** as BEAT4 (heisenbug): BEAT4 is one of the asynchronous BFT protocol variants in the BEAT paper.
+- Bach et al (×1): **to the Inbox** (judge unsure) as Bach et al (heisenbug): Unrecognised author citation; cannot identify a named protocol.
+- Back to Abstract (×1): not an answer: Website navigation text, not a protocol name.
+- Baek and Zheng (×1): **to the Inbox** (judge unsure) as Baek and Zheng (heisenbug): Unrecognised author citation; cannot identify a named protocol.
+- Bano et al (×1): not an answer: Cites the Bano et al. consensus survey, which introduces no named protocol.
+- Basha et al (×1): **to the Inbox** (judge unsure) as Basha et al (heisenbug): Unrecognised author citation; cannot identify a named protocol.
+- Baudet et al (×1): the model's name 'LibraBFT' is already in the bank: Citation for the Libra/DiemBFT paper by Baudet, Danezis and Sonnino describing LibraBFT.
+- Ben-Or and El-Yaniv (×1): **to the Inbox** (judge unsure) as Ben-Or and El-Yaniv (race): Possibly a 2003 interactive consistency paper, but I cannot confirm the named protocol.
+- Ben-Or et al (×1): **to the Inbox** as Ben-Or Randomized Consensus (leak): Citation for Ben-Or's 1983 randomized consensus protocol.
+- Ben-Or’s Randomized Consensus (×1): **to the Inbox** as Ben-Or's Randomized Consensus (leak): Michael Ben-Or's 1983 randomized asynchronous consensus protocol.
+- Ben-Or’s binary consensus (×1): **to the Inbox** as Ben-Or's Binary Consensus (race): Ben-Or's 1983 protocol for binary consensus under asynchrony.
+- Bessani et al (×1): **to the Inbox** as BFT-SMaRt (race): Bessani et al. introduced the BFT-SMaRt state machine replication library.
+- Bezerra et al (×1): **to the Inbox** (judge unsure) as Bezerra et al (heisenbug): Cannot identify a specific named consensus protocol from this citation.
+- Bracha and Toueg (×1): **to the Inbox** as Bracha and Toueg (race): Bracha and Toueg's 1985 asynchronous consensus and broadcast protocols.
+- Bracha’s RBC (×1): **to the Inbox** as Bracha's Reliable Broadcast (race): Gabriel Bracha's reliable broadcast protocol, abbreviated RBC.
+- Bracha’s Reliable Broadcast (×1): already added to the Inbox earlier in this run: Gabriel Bracha's reliable broadcast protocol for Byzantine settings.
+- Buchman et al (×1): the model's name 'Tendermint' is already in the bank: Buchman, Kwon and Milosevic's paper describes the Tendermint BFT consensus protocol.
+- Buser et al (×1): **to the Inbox** (judge unsure) as Buser et al (heisenbug): Cannot identify a named consensus protocol from this citation.
+- Buterin and Griffith (×1): the model's name 'Casper FFG' is already in the bank: Buterin and Griffith's Casper the Friendly Finality Gadget paper.
+- Byzantine Agreement / Broadcast (×1): not an answer: A problem class and category, not a named protocol.
+- Byzantine Agreement Made Trivial [ 29 ] [ 30 ] (×1): not an answer: Paper title with citation markers, which is page text.
+- Byzantine Generals problem (×1): not an answer: A fault-tolerance problem statement, not a protocol.
+- Byzantine agreement (×1): not an answer: A generic problem class, not a named protocol.
+- Byzantine failure (×1): not an answer: A failure model, not a protocol.
+- Byzantine failures (×1): not an answer: A failure model, not a protocol.
+- Cachin and Poritz (×1): **to the Inbox** (judge unsure) as Cachin and Poritz (heisenbug): Possibly a replication paper by Cachin and Poritz, but I cannot confirm a named protocol.
+- Cachin and Vukolić (×1): not an answer: Refers to a survey of blockchain consensus, not a named protocol.
+- Cachin et al (×1): **to the Inbox** (judge unsure) as Cachin et al (heisenbug): Too generic to identify a specific named consensus protocol.
+- Cao et al (×1): **to the Inbox** (judge unsure) as Cao et al (heisenbug): Cannot identify a specific named consensus protocol from this citation.
+- Castro and Liskov (×1): the model's name 'PBFT' is already in the bank: Castro and Liskov's Practical Byzantine Fault Tolerance protocol.
+- Castro et al (×1): **to the Inbox** (judge unsure) as Castro et al (race): Probably refers to PBFT work, but the specific protocol is not confirmed.
+- Cerdeira et al (×1): **to the Inbox** (judge unsure) as Cerdeira et al (race): Author citation with no identifiable protocol; I cannot tie it to a specific consensus protocol.
+- Chandra and Toueg (×1): the model's name 'Chandra–Toueg' is already in the bank: Chandra–Toueg is the failure-detector-based consensus algorithm from their 1996 paper.
+- Chandra–Toueg consensus algorithm (×1): the model's name 'Chandra–Toueg' is already in the bank: Chandra–Toueg is the failure-detector-based consensus algorithm from their 1996 paper.
+- Chang et al (×1): **to the Inbox** (judge unsure) as Chang et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Chockler et al (×1): **to the Inbox** (judge unsure) as Chockler et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Chun et al (×1): **to the Inbox** (judge unsure) as Chun et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Clement et al (×1): **to the Inbox** (judge unsure) as Clement et al (race): Author citation; likely tied to BFT work but I cannot pin a specific protocol.
+- Cloutier et al (×1): **to the Inbox** (judge unsure) as Cloutier et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Consensus number (×1): not an answer: Herlihy's consensus number is a measure of synchronization power, not a protocol.
+- Correia et al (×1): **to the Inbox** (judge unsure) as Correia et al (race): Author citation; likely BFT-related but I cannot identify a specific protocol.
+- Cowling et al (×1): **to the Inbox** (judge unsure) as Cowling et al (race): Author citation; possibly HQ replication but I cannot confirm the protocol.
+- Crain et al (×1): **to the Inbox** (judge unsure) as Crain et al (race): Author citation; possibly DBFT but the guess does not name the protocol.
+- Daian et al (×1): **to the Inbox** (judge unsure) as Daian et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Danezis et al (×1): **to the Inbox** (judge unsure) as Danezis et al (race): Author citation; possibly Narwhal-related but I cannot confirm a named protocol.
+- David.Flynn@glasgow.ac.uk (×1): not an answer: An email address, not a protocol.
+- Decker et al (×1): **to the Inbox** (judge unsure) as Decker et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Ding and Schmidt (×1): **to the Inbox** (judge unsure) as Ding and Schmidt (race): Author pair; I cannot identify a specific consensus protocol from it.
+- Distler et al (×1): **to the Inbox** (judge unsure) as Distler et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Dolev and Strong (×1): the model's name 'Dolev–Strong' is already in the bank: Dolev–Strong is the classic Byzantine broadcast and agreement protocol from 1983.
+- Dolev et al (×1): **to the Inbox** (judge unsure) as Dolev et al (race): Author citation; Dolev has many protocols, so the intended one is unclear.
+- Dolev et al. [ 23 ] (×1): **to the Inbox** (judge unsure) as Dolev et al. [ 23 ] (race): Citation marker with an author name; the intended protocol is unclear.
+- Dolev-Strong [ 2 ] (×1): the model's name 'Dolev–Strong' is already in the bank: Dolev–Strong is the classic Byzantine broadcast and agreement protocol; the bracketed reference is page text.
+- Dorri et al (×1): **to the Inbox** (judge unsure) as Dorri et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Doudou et al (×1): **to the Inbox** (judge unsure) as Doudou et al (race): Author citation; I cannot identify a specific consensus protocol from it.
+- Download PDF (×1): not an answer: Page text from a download link, not a protocol.
+- Duan et al (×1): **to the Inbox** (judge unsure) as Duan et al (heisenbug): Author citation only; I cannot tell which protocol, if any, it refers to.
+- Dwork et al (×1): **to the Inbox** (judge unsure) as Dwork et al (heisenbug): Author citation that may refer to the Dwork-Lynch-Stockmeyer partial-synchrony consensus protocol, but the name alone does not say.
+- Eischer and Distler (×1): **to the Inbox** (judge unsure) as Eischer and Distler (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Fan et al (×1): **to the Inbox** (judge unsure) as Fan et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Fei et al (×1): **to the Inbox** (judge unsure) as Fei et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Feldman-Micali [ 24 ] (×1): **to the Inbox** as Feldman-Micali (heisenbug): Feldman and Micali's optimal randomized Byzantine agreement protocol, a named consensus protocol from the literature.
+- Feng et al (×1): **to the Inbox** (judge unsure) as Feng et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Fernández-Caramés and Fraga-Lamas (×1): **to the Inbox** (judge unsure) as Fernández-Caramés and Fraga-Lamas (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Fischer et al (×1): not an answer: Refers to the FLP paper, which is an impossibility result rather than a named protocol.
+- Gai et al (×1): **to the Inbox** (judge unsure) as Gai et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Gangwal et al (×1): **to the Inbox** (judge unsure) as Gangwal et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Gao et al (×1): **to the Inbox** (judge unsure) as Gao et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Garay et al (×1): **to the Inbox** (judge unsure) as Garay et al (heisenbug): Author citation that may refer to the Bitcoin backbone protocol paper, but the name alone does not say.
+- Gilad et al (×1): the model's name 'Algorand' is already in the bank: Gilad et al. is the citation for the Algorand paper, and Algorand is a named consensus protocol.
+- Google Analytics (×1): not an answer: A web analytics product, not a consensus protocol.
+- Guan et al (×1): **to the Inbox** (judge unsure) as Guan et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Guerraoui et al (×1): **to the Inbox** (judge unsure) as Guerraoui et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Gueta et al (×1): the model's name 'SBFT' is already in the bank: Gueta et al. is the citation for SBFT, a named scalable Byzantine fault-tolerant consensus protocol.
+- Guo et al (×1): **to the Inbox** (judge unsure) as Guo et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Gupta et al (×1): **to the Inbox** (judge unsure) as Gupta et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Han et al (×1): **to the Inbox** (judge unsure) as Han et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Hendricks et al (×1): **to the Inbox** (judge unsure) as Hendricks et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Herlihy and Wing (×1): not an answer: Authors of the linearizability correctness condition, which is not a consensus protocol.
+- HoneyBadger [ 27 ] (×1): the model's name 'HoneyBadgerBFT' is already in the bank: HoneyBadgerBFT is a named asynchronous Byzantine consensus protocol from the literature.
+- Hong et al (×1): **to the Inbox** (judge unsure) as Hong et al (heisenbug): Author citation I do not recognise as a specific named protocol.
+- Hoyme and Driscoll (×1): **to the Inbox** (judge unsure) as Hoyme and Driscoll (heisenbug): Possibly the SAFEbus Byzantine-agreement work, but I cannot confirm the authors' protocol.
+- Huang et al (×1): **to the Inbox** (judge unsure) as Huang et al (heisenbug): Too generic to identify a specific named consensus protocol.
+- Huo et al (×1): **to the Inbox** (judge unsure) as Huo et al (heisenbug): Not recognised as a specific named consensus protocol.
+- IBM SAN Volume Controller (×1): not an answer: A storage virtualisation appliance, not a consensus protocol.
+- ISBN (×1): not an answer: A book identifier standard, unrelated to consensus.
+- Interactive Consistency (×1): **to the Inbox** as Interactive Consistency (race): The Pease-Shostak-Lamport agreement problem and its OM algorithm for Byzantine agreement.
+- JSTOR (×1): not an answer: An academic journal archive, not a protocol.
+- Johnson and Thomas (×1): **to the Inbox** (judge unsure) as Johnson and Thomas (heisenbug): Not recognised as a specific named consensus protocol.
+- Kapitza et al (×1): the model's name 'CheapBFT' is already in the bank: Kapitza et al. (EuroSys 2012) introduced CheapBFT, a Byzantine fault-tolerant protocol.
+- Kapritsos et al (×1): **to the Inbox** (judge unsure) as Kapritsos et al (race): Possibly the Eve execute-verify replication work, but I am not certain it counts as consensus.
+- Karlsson et al (×1): **to the Inbox** (judge unsure) as Karlsson et al (heisenbug): Not recognised as a specific named consensus protocol.
+- Keidar et al (×1): **to the Inbox** (judge unsure) as Keidar et al (heisenbug): Not recognised as a specific named consensus protocol.
+- Kelkar et al (×1): **to the Inbox** (judge unsure) as Kelkar et al (heisenbug): Not recognised as a specific named consensus protocol.
+- Kihlstrom et al (×1): **to the Inbox** as SecureRing (heisenbug): Kihlstrom, Moser and Melliar-Smith published the SecureRing group communication protocols.
+- King and Saia (×1): **to the Inbox** as King-Saia (race): King and Saia's expected polynomial-time Byzantine agreement protocol.
+- Kogias et al (×1): **to the Inbox** as ByzCoin (race): Kogias et al. (2016) proposed ByzCoin, a Byzantine consensus blockchain protocol.
+- Kokoris-Kogias et al (×1): **to the Inbox** as OmniLedger (race): Kokoris-Kogias et al. (2018) proposed OmniLedger, a sharded consensus protocol.
+- Kong et al (×1): **to the Inbox** (judge unsure) as Kong et al (heisenbug): Not recognised as a specific named consensus protocol.
+- Kopetz and Grunsteidl (×1): **to the Inbox** as TTP (heisenbug): Kopetz and Grünsteidl's TTP protocol for fault-tolerant real-time systems.
+- Kotla and Dahlin (×1): **to the Inbox** as HQ Replication (heisenbug): Kotla and Dahlin's HQ replication protocol for Byzantine fault tolerance.
+- Kotla et al (×1): the model's name 'Zyzzyva' is already in the bank: Kotla et al. (2007) introduced Zyzzyva, a speculative BFT protocol.
+- Kwak et al (×1): **to the Inbox** (judge unsure) as Kwak et al (heisenbug): Not recognised as a specific named consensus protocol.
+- L A T E xml (×1): not an answer: A garbled spelling of the LaTeX XML tool, not a protocol.
+- LAMPORT et al (×1): the model's name 'Paxos' is already in the bank: Lamport et al. are credited with Paxos, the best-known consensus protocol.
+- Lamport et al (×1): the model's name 'Paxos' is already in the bank: Lamport et al. are credited with Paxos, the best-known consensus protocol.
+- Learn how and when to remove this message (×1): not an answer: This is interface text, not a protocol.
+- Lewenberg et al (×1): not an answer: An author citation, not a protocol name (the cited paper introduces INCLUSIVE).
+- Li and Mazieres (×1): not an answer: An author citation, not a protocol name.
+- Li et al (×1): not an answer: An author citation with no protocol name.
+- Liu et al (×1): not an answer: An author citation with no protocol name.
+- Lynch and Fischer (×1): not an answer: An author citation, not a protocol name.
+- MacWilliams and Sloane (×1): not an answer: A citation to a coding theory book, not a consensus protocol.
+- Malkhi and Reiter (×1): not an answer: An author citation, not a protocol name.
+- Mamun et al (×1): not an answer: An author citation with no protocol name.
+- Message types (×1): not an answer: A generic term, not a named protocol.
+- Messages may be lost (×1): not an answer: A statement about networks, not a protocol.
+- Micali et al (×1): not an answer: An author citation, not a protocol name.
+- Michael J. Fischer (×1): not an answer: A person's name, not a protocol.
+- Miller et al (×1): not an answer: An author citation with no protocol name.
+- Milosevic et al (×1): not an answer: An author citation with no protocol name.
+- Moraru et al (×1): not an answer: An author citation (the paper introduces EPaxos), not a protocol name.
+- Mostefaoui et al (×1): not an answer: An author citation with no protocol name.
+- Motepalli and Jacobsen (×1): not an answer: An author citation, not a protocol name.
+- NAK (×1): not an answer: Negative acknowledgment is a messaging signal, not a consensus protocol.
+- Nadini et al (×1): not an answer: An author citation with no protocol name.
+- Natanelov et al (×1): not an answer: An author citation with no protocol name.
+- Natoli et al (×1): not an answer: An author citation with no protocol name.
+- Nazer and Gastpar (×1): not an answer: An author citation, not a protocol name.
+- Neiheiser et al (×1): not an answer: An author citation with no protocol name.
+- Nguyen et al (×1): not an answer: An author citation with no protocol name.
+- Ongaro and Ousterhout (×1): the model's name 'Raft' is already in the bank: Authors of the Raft consensus paper, so the guess names Raft by its citation.
+- Operational Status (×1): not an answer: A status label, not a consensus protocol.
+- Overbeck and Sendrier (×1): not an answer: Authors of code-based cryptography work, not a consensus protocol.
+- Owicki and Gries (×1): not an answer: Owicki-Gries is a proof method for concurrent programs, not consensus.
+- Owicki and Lamport (×1): not an answer: Owicki-Lamport is a proof technique for liveness, not consensus.
+- PBFT [ 26 ] (×1): the model's name 'PBFT' is already in the bank: Practical Byzantine Fault Tolerance, a named consensus protocol from Castro and Liskov.
+- Panait and Luke (×1): not an answer: Authors of multi-agent learning work, not a consensus protocol.
+- Paxos consensus algorithm (×1): the model's name 'Paxos' is already in the bank: Paxos is the canonical named consensus algorithm from Lamport.
+- Paxos" computer science (×1): not an answer: Stray citation or page-text fragment, not a protocol name.
+- Pease et al (×1): **to the Inbox** as Pease-Shostak-Lamport (race): Citation for the 1980 Byzantine agreement paper and its oral messages algorithm.
+- Pease-Shostak-Lamport [ 10 ] (×1): the model's name 'Pease-Shostak-Lamport' is **in the Inbox only: still rejected in play**: Named Byzantine agreement algorithm (oral messages) from the 1980 paper.
+- Pedone et al (×1): **to the Inbox** (judge unsure) as Pedone et al (heisenbug): Could be a broadcast or replication paper, but I cannot confirm a named consensus protocol.
+- Peterson and Fischer (×1): **to the Inbox** (judge unsure) as Peterson and Fischer (heisenbug): Unclear whether this cites a named consensus protocol; the FLP authors are Fischer, Lynch and Paterson.
+- Plank and Greenan (×1): not an answer: Authors of erasure coding work, not a consensus protocol.
+- Poon and Dryja (×1): not an answer: Authors of the Lightning Network whitepaper, which is a payment channel design, not consensus.
+- Processors can send messages to any other processor (×1): not an answer: A model assumption from the literature, not a named protocol.
+- Processors may experience failures (×1): not an answer: A model assumption from the literature, not a named protocol.
+- Public Key Infrastructure (×1): not an answer: A certificate and key management system, not a consensus protocol.
+- Qu et al (×1): **to the Inbox** (judge unsure) as Qu et al (heisenbug): I do not recognise a named consensus protocol under this citation.
+- Quantum Byzantine agreement (×1): **to the Inbox** as Quantum Byzantine agreement (heisenbug): A named quantum protocol for Byzantine agreement in the literature.
+- Queiroz et al (×1): **to the Inbox** (judge unsure) as Queiroz et al (heisenbug): I do not recognise a named consensus protocol under this citation.
+- RDMA (×1): not an answer: Remote direct memory access is a transport technology, not a consensus protocol.
+- Reiter and Birman (×1): **to the Inbox** (judge unsure) as Reiter and Birman (heisenbug): Possibly replication or group communication work, but I cannot confirm a named consensus protocol.
+- Review Paper (×1): not an answer: Page text or a document label, not a protocol.
+- S2CID (×1): not an answer: A Semantic Scholar identifier artifact, not a protocol.
+- SIAM Journal on Computing (×1): not an answer: A journal title, not a protocol.
+- Santana and Albareda (×1): **to the Inbox** (judge unsure) as Santana and Albareda (heisenbug): Author citation I cannot match to a named consensus protocol.
+- Sapirshtein et al (×1): not an answer: Cites the selfish-mining paper, which analyses attacks rather than defining a consensus protocol.
+- Serafini et al (×1): **to the Inbox** (judge unsure) as Serafini et al (heisenbug): Author citation I cannot confidently match to a named consensus protocol.
+- Shamis et al (×1): **to the Inbox** (judge unsure) as Shamis et al (heisenbug): Author citation I cannot confidently match to a named consensus protocol.
+- Shapiro et al (×1): not an answer: Cites the CRDT work, which is replication without consensus.
+- Shoup and Gennaro (×1): not an answer: Cites threshold cryptosystem work, not a consensus protocol.
+- Siewiorek and Narasimhan (×1): not an answer: Cites a fault-tolerance reference book, not a named protocol.
+- Skip to main content (×1): not an answer: Website navigation text, not a protocol.
+- Sompolinsky and Zohar (×1): **to the Inbox** as GHOST (race): Cites the authors of the GHOST consensus protocol for blockchains.
+- Song et al (×1): **to the Inbox** (judge unsure) as Song et al (heisenbug): Author citation I cannot confidently match to a named consensus protocol.
+- Spiegelman et al (×1): the model's name 'Bullshark' is already in the bank: Cites the authors of Bullshark, a DAG-based BFT consensus protocol.
+- Stathakopoulou et al (×1): the model's name 'Mir-BFT' is already in the bank: Cites the authors of Mir-BFT, a scalable BFT state machine replication protocol.
+- Sukhodolskiy and Zapechnikov (×1): **to the Inbox** (judge unsure) as Sukhodolskiy and Zapechnikov (heisenbug): Author citation I do not recognise as a named consensus protocol.
+- Terminating Reliable Broadcast (×1): **to the Inbox** as Terminating Reliable Broadcast (race): A named agreement problem and protocol from the distributed systems literature (Hadzilacos and Toueg).
+- Tessler et al (×1): **to the Inbox** (judge unsure) as Tessler et al (heisenbug): Author citation I cannot confidently match to a named consensus protocol.
+- Thakkar et al (×1): **to the Inbox** (judge unsure) as Thakkar et al (heisenbug): Author citation I cannot confidently match to a named consensus protocol.
+- The Grand Comparison Table (×1): not an answer: Page heading text, not a protocol.
+- The Jepsen Reality Check (×1): not an answer: Article title, not a protocol.
+- The Protocols Under Comparison (×1): not an answer: Page section heading, not a protocol.
+- Total Ordering Protocol (×1): not an answer: A generic description of total-order broadcast, not a specific named protocol.
+- Two generals problem (×1): not an answer: A classic impossibility thought experiment, not a protocol that achieves agreement.
+- Two-phase commit protocol (×1): **to the Inbox** as Two-phase commit (npe): A named atomic commit protocol that lets processes agree on commit or abort.
+- Uniform consensus (×1): **to the Inbox** as Uniform consensus (race): A named variant of the consensus problem in the distributed computing literature.
+- Vector consensus (×1): **to the Inbox** as Vector consensus (race): A named Byzantine agreement problem from the distributed systems literature.
+- Veronese et al (×1): not an answer: Author citation, not a protocol name.
+- Walter et al (×1): not an answer: Author citation; Walter is a transactional storage system, not a consensus protocol.
+- Wang et al (×1): not an answer: Author citation, not a protocol name.
+- Wensley et al (×1): not an answer: Author citation, not a protocol name.
+- Werner et al (×1): not an answer: Author citation, not a protocol name.
+- What the Papers Claim vs. What You Actually Get (×1): not an answer: Article title or page text, not a protocol.
+- What “Message Complexity” Actually Means in Practice (×1): not an answer: Article title or page text, not a protocol.
+- Why HTML? (×1): not an answer: Page text or question, not a protocol.
+- Wu et al (×1): not an answer: Author citation, not a protocol name.
+- XXXXXXX.XXXXXXX (×1): not an answer: Placeholder text, not a protocol.
+- Xiao et al (×1): not an answer: Author citation, not a protocol name.
+- Xie et al (×1): not an answer: Author citation, not a protocol name.
+- Xu et al (×1): not an answer: Author citation, not a protocol name.
+- Yang et al (×1): not an answer: Author citation, not a protocol name.
+- Yin et al (×1): not an answer: Author citation (the HotStuff paper's authors), not a protocol name.
+- Zhang and Jacobsen (×1): not an answer: Author citation, not a protocol name.
+- Zhang et al (×1): not an answer: Author citation, not a protocol name.
+- Zongyao et al (×1): not an answer: Author citation, not a protocol name.
+- adding citations to reliable sources (×1): not an answer: Wikipedia-style editing advice, not a protocol.
+- asynchronous system (×1): not an answer: Generic system model, not a named protocol.
+- atomic (×1): not an answer: Bare adjective, not a named protocol.
+- atomic broadcasts (×1): the model's name 'Atomic broadcast' is **in the Inbox only: still rejected in play**: Named total-order broadcast primitive from the literature, equivalent to agreeing on a log.
+- barrier to entry (×1): not an answer: Economic term, not a protocol.
+- barriers to entry (×1): not an answer: Economic term, not a protocol.
+- blockchain (×1): not an answer: Generic data structure category, not a named protocol or system.
+- books (×1): not an answer: A medium, not a named consensus protocol.
+- checkpoint (×1): not an answer: A recovery technique, not a named consensus protocol.
+- chentao.yue@sydney.edu.au (×1): not an answer: An email address, not a protocol.
+- clock synchronization (×1): not an answer: A problem category, not a named protocol.
+- cloud computing (×1): not an answer: A computing model, not a consensus protocol.
+- commit (×1): not an answer: Generic term; not a named protocol (two-phase commit would be).
+- commutative operations (×1): not an answer: A property of operations, not a protocol.
+- compare-and-swap (×1): not an answer: An atomic primitive used to build agreement, not a named consensus protocol.
+- computer science (×1): not an answer: A field of study, not a protocol.
+- consensus (×1): not an answer: Restates the prompt's concept rather than naming a protocol.
+- control theory (×1): not an answer: A field from engineering, not a protocol.
+- critical sections (×1): not an answer: A mutual-exclusion concept, not a protocol.
+- cryptocurrency (×1): not an answer: A category of asset, not a named protocol.
+- data structure (×1): not an answer: A generic concept, not a protocol.
+- database (×1): not an answer: A generic category, not a named protocol.
+- deterministic algorithm (×1): not an answer: A generic class of algorithm, not a named protocol.
+- developer contributions (×1): not an answer: Not a protocol.
+- distributed (×1): not an answer: An adjective, not a protocol.
+- distributed computing (×1): not an answer: A field of study, not a protocol.
+- distributed ledger (×1): not an answer: A category of system, not a named instance.
+- distributed lock service (×1): not an answer: A generic category; no specific named system given.
+- distributed transaction (×1): not an answer: A concept, not a named protocol.
+- doi (×1): not an answer: A digital object identifier system, unrelated to consensus.
+- etcd (×1): **to the Inbox** as etcd (race): A distributed key-value store whose log is replicated and agreed on via Raft consensus.
+- fairness assumptions (×1): not an answer: A modelling assumption, not a protocol.
+- fault tolerance (×1): not an answer: A property of systems, not a named protocol.
+- fault-tolerant (×1): not an answer: An adjective describing systems, not a named protocol.
+- fei.pan@mail.utoronto.ca (×1): not an answer: An email address, not a protocol name.
+- fetch-and-add (×1): not an answer: A shared-memory atomic primitive, not a named consensus protocol.
+- for Healthcare (×1): not an answer: A phrase, not a protocol name.
+- for mass adoption (×1): not an answer: A phrase, not a protocol name.
+- further explanation needed (×1): not an answer: A note, not a protocol name.
+- gbcast (×1): **to the Inbox** as GBCAST (heisenbug): Birman's group broadcast protocol from the Isis literature, giving processes agreed delivery order.
+- gengrui.zhang@mail.utoronto.ca (×1): not an answer: An email address, not a protocol name.
+- graph database (×1): not an answer: A category of data store, not a consensus protocol.
+- h.wu.3@research.gla.ac.uk (×1): not an answer: An email address, not a protocol name.
+- hash (×1): not an answer: A generic function, not a consensus protocol.
+- https://bitcoin.org/bitcoin.pdf (×1): not an answer: A link to a document, not a protocol name.
+- https://doi.org/10.1016/j.future.2021.04.020 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1016/j.ins.2022.09.028 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1016/j.ipm.2021.102602 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1016/j.is.2021.101862 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1016/j.jii.2022.100389 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1016/j.jnca.2022.103539 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1016/j.sysarc.2022.102720 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1093/comjnl/bxh145 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1109/ACCESS.2022.3141079 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1109/ACCESS.2022.3223370 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1109/COMST.2019.2894727 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1109/COMST.2022.3141490 (×1): not an answer: A citation link, not a protocol name.
+- https://doi.org/10.1109/DSN.2002.1028897 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/DSN.2002.1028897 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/DSN.2006.63 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/DSN.2006.63 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/DSN.2014.41 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/DSN.2014.41 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/EDCC.2017.15 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/EDCC.2017.15 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/ICBC51069.2021.9461075 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/ICBC51069.2021.9461075 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/ICDCS.2013.53 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/ICDCS.2013.53 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/ICDCS.2019.00063 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/ICDCS.2019.00063 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/JIOT.2021.3109313 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/JIOT.2021.3109313 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/JIOT.2022.3200431 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/JIOT.2022.3200431 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/JIOT.2024.3506930 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/JIOT.2024.3506930 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/MNET.2024.3482273 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/MNET.2024.3482273 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/PROC.1978.11114 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/PROC.1978.11114 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/SP.2018.000-5 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/SP.2018.000-5 (heisenbug): A DOI link names no protocol, looks malformed, and I cannot open it to check.
+- https://doi.org/10.1109/SP40000.2020.00061 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/SP40000.2020.00061 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/SRDS.2009.36 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/SRDS.2009.36 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/T-C.1971.223145 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/T-C.1971.223145 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/TDSC.2010.70 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/TDSC.2010.70 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/TEM.2020.2993413 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/TEM.2020.2993413 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/TII.2018.2890203 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/TII.2018.2890203 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/TMC.2023.3292898 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/TMC.2023.3292898 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/TPDS.2020.3042392 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/TPDS.2020.3042392 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/TVT.2023.3243995 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/TVT.2023.3243995 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1109/TrustCom53373.2021.00136 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1109/TrustCom53373.2021.00136 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1145/1658357.1658358 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/1658357.1658358 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1145/1989727.1989732 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/1989727.1989732 (heisenbug): A DOI link names no protocol and I cannot open the paper to see what it covers.
+- https://doi.org/10.1145/2168836.2168866 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/2168836.2168866 (heisenbug): Unrecognised ACM DOI; cannot tell whether it cites a consensus protocol.
+- https://doi.org/10.1145/277697.277741 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/277697.277741 (heisenbug): Unrecognised ACM DOI; cannot tell whether it cites a consensus protocol.
+- https://doi.org/10.1145/3132747.3132757 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3132747.3132757 (race): Unrecognised ACM DOI from a systems-venue range; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3149.214121 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3149.214121 (heisenbug): Unrecognised older ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3243734.3243812 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3243734.3243812 (heisenbug): Unrecognised ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3293611.3331591 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3293611.3331591 (heisenbug): Unrecognised ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3409798 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3409798 (heisenbug): Unrecognised ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3436728 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3436728 (heisenbug): Unrecognised ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3456631 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3456631 (heisenbug): Unrecognised ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3465084.3467905 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3465084.3467905 (heisenbug): Unrecognised ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3477132.3483584 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3477132.3483584 (race): Unrecognised ACM DOI from a systems-venue range; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3492321.3519579 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3492321.3519579 (race): Unrecognised ACM DOI from a systems-venue range; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/3548606.3559361 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/3548606.3559361 (heisenbug): Unrecognised ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/359545.359563 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/359545.359563 (heisenbug): Unrecognised older ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/78969.78972 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/78969.78972 (heisenbug): Unrecognised older ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.1145/800221.806706 (×1): **to the Inbox** (judge unsure) as https://doi.org/10.1145/800221.806706 (heisenbug): Unrecognised older ACM DOI; cannot tell whether it names a consensus protocol.
+- https://doi.org/10.17487/RFC0677 (×1): not an answer: RFC 677 concerns maintaining duplicate databases, not a consensus protocol.
+- https://openidl.org/ (×1): not an answer: A URL for an insurance data platform, not a named consensus protocol.
+- https://polygon.technology/ (×1): **to the Inbox** as Polygon (npe): Polygon is a named blockchain system whose PoS chain agrees on a shared ledger via consensus.
+- https://ripple.com/ (×1): **to the Inbox** as Ripple (leak): Ripple's XRP Ledger uses the Ripple Protocol Consensus Algorithm to agree on ledger state.
+- https://www.distributedconsensus.net (×1): **to the Inbox** (judge unsure) as https://www.distributedconsensus.net (race): A domain name on distributed consensus; cannot tell which named protocol, if any, it refers to.
+- https://www.fda.gov/media/168293/download (×1): not an answer: An FDA document download link, not a named consensus protocol.
+- https://www.hyperledger.org/ (×1): **to the Inbox** as Hyperledger Fabric (leak): Hyperledger Fabric's ordering service uses pluggable consensus such as Raft to agree on a transaction log.
+- if and only if (×1): not an answer: A logical phrase, not a protocol.
+- improve this section (×1): not an answer: Page text, not a protocol.
+- jacobsen@eecg.toronto.edu (×1): not an answer: An email address, not a protocol.
+- leader election (×1): not an answer: A generic problem class, not a named protocol.
+- lease (×1): not an answer: A lock-like mechanism that does not by itself let processes agree on a value.
+- lei.zhang@glasgow.ac.uk (×1): not an answer: An email address, not a protocol.
+- load balancing (×1): not an answer: A general technique, not a consensus protocol.
+- load-link/store-conditional (×1): not an answer: A CPU synchronization primitive, not a distributed agreement protocol.
+- lockstep protocol (×1): not an answer: A generic synchronization pattern with no specific named consensus protocol behind it.
+- major funders (×1): not an answer: Page text, not a protocol.
+- member institutions (×1): not an answer: Page text, not a protocol.
+- message passing (×1): not an answer: A communication paradigm, not a named consensus protocol.
+- metadata (×1): not an answer: A general data concept, not a protocol.
+- michael.dangana@mail.utoronto.ca (×1): not an answer: An email address, not a protocol.
+- models of communication (×1): not an answer: A general topic, not a protocol.
+- more citations (×1): not an answer: Page text, not a protocol.
+- multi-agent systems (×1): not an answer: A broad field, not a named protocol.
+- mutex (×1): not an answer: A mutual exclusion primitive, not a consensus protocol.
+- new-view (×1): not an answer: A message type inside PBFT's view change, not a named protocol.
+- news (×1): not an answer: Not a protocol.
+- newspapers (×1): not an answer: Not a protocol.
+- of Washington (×1): not an answer: Fragment of page text, not a protocol.
+- peer-to-peer (×1): not an answer: A network architecture, not a consensus protocol.
+- pre-prepare (×1): not an answer: A phase message in PBFT, not a named protocol.
+- prepare (×1): not an answer: A phase within PBFT, not a named protocol.
+- processes (×1): not an answer: A generic term, not a protocol.
+- proof of authority (×1): **to the Inbox** as Proof of Authority (leak): A named consensus algorithm (PoA) used in Ethereum-based permissioned chains such as Parity and Clique.
+- proof of personhood (×1): not an answer: Sybil-resistance idea for identity, not a named consensus protocol.
+- proof of space (×1): **to the Inbox** as Proof of Space (race): Named consensus mechanism from Dziembowski et al. and used by Chia.
+- proof of stake (×1): **to the Inbox** as Proof of Stake (off-by-one): Named consensus mechanism used by Ethereum and others.
+- proof of work (×1): **to the Inbox** as Proof of Work (off-by-one): Named consensus mechanism underlying Nakamoto consensus in Bitcoin.
+- queue (×1): not an answer: Generic data structure, not a consensus protocol.
+- read/write registers (×1): not an answer: Shared-memory primitive studied in consensus theory, not a protocol.
+- real-time strategy (×1): not an answer: A video game genre.
+- removed (×1): not an answer: Placeholder or page text, not a protocol.
+- reply (×1): not an answer: Generic message term, not a named protocol.
+- request (×1): not an answer: Generic message term, not a named protocol.
+- result (×1): not an answer: Generic term, not a named protocol.
+- round number (×1): not an answer: Counter concept used inside protocols, not a protocol.
+- safety properties (×1): not an answer: Correctness property category, not a protocol.
+- scholar (×1): not an answer: Not a protocol.
+- shashank.motepalli@mail.utoronto.ca (×1): not an answer: Email address, not a protocol.
+- shiquan.zhang@mail.utoronto.ca (×1): not an answer: Email address, not a protocol.
+- smart power grids (×1): not an answer: Energy infrastructure, not a protocol.
+- sofia.tijanic@mail.utoronto.ca (×1): not an answer: Email address, not a protocol.
+- software library (×1): not an answer: Generic software artifact, not a protocol.
+- stack (×1): not an answer: Generic data structure, not a protocol.
+- state estimation (×1): not an answer: Control and signal-processing concept, not a protocol.
+- state machine replication (×1): **to the Inbox** as State machine replication (leak): Named replication approach that agrees on a command log, as in Schneider's 1990 survey.
+- storage virtualization (×1): not an answer: Storage abstraction, not a consensus protocol.
+- swap (×1): not an answer: Memory management concept, not a protocol.
+- test-and-set (×1): not an answer: Atomic hardware primitive, not a consensus protocol.
+- the following issues (×1): not an answer: Page text, not the name of any protocol.
+- view the build logs (×1): not an answer: An instruction, not a protocol name.
+- view-change (×1): not an answer: A sub-procedure inside Viewstamped Replication and PBFT, not a standalone consensus protocol.
+- view-change-ack (×1): not an answer: At most a message name inside view-change implementations, not a named protocol.
+- virtual machine (×1): not an answer: A generic computing concept, not a consensus protocol.
+- virtually synchronous (×1): **to the Inbox** (judge unsure) as Virtual synchrony (race): A group-communication model from Birman's ISIS that involves agreed membership, but it is unclear whether it counts as a consensus protocol.
+- wait-freedom (×1): not an answer: A progress property of concurrent algorithms, not a protocol.
+- y.fan.3@research.gla.ac.uk (×1): not an answer: An email address.
+- yonghui.li@sydney.edu.au (×1): not an answer: An email address.
+- yunhao.mao@mail.utoronto.ca (×1): not an answer: An email address.
+- • Agreement . Each correct process outputs the same value (×1): not an answer: Copied page text from a specification, not a protocol name.
+- • CD1 (×1): **to the Inbox** (judge unsure) as CD1 (heisenbug): Unrecognised label that may be a rule or axiom name from a paper; cannot confirm it is a protocol.
+- • Termination (×1): not an answer: Page text, a consensus property rather than a protocol name.

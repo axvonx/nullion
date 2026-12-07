@@ -1,0 +1,102 @@
+{
+ "BIT": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented NMOS mnemonic in the scope's arithmetic/logic list; the cited evidence is namesake or unrelated, but the scope itself confirms it. Race matches the scope's BIT example."
+ },
+ "PLX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "65C02 addition listed in scope; cc65 ca65 registry line names it. Heisenbug is plausible, since STZ is the scope's heisenbug example for 65C02 additions."
+ },
+ "SRE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Undocumented NMOS mnemonic listed in scope; cc65 ca65 registry line names it. LSE is an alternate name, merged as an alias. Heisenbug matches DCP/ISC."
+ },
+ "TAX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented register-transfer mnemonic in scope; cc65 ca65 registry line names it. The alias 'transfer a to x' is a description, not a name, but does not affect membership. Leak is in line with TXS."
+ },
+ "BNE": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented branch mnemonic; cc65 ca65 registry line names it. Null pointer exception matches the scope's BNE example."
+ },
+ "CLC": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented flag mnemonic in scope; cc65 ca65 registry line names it. Null pointer exception is plausible for a common flag instruction."
+ },
+ "CLV": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented flag mnemonic in scope; cc65 ca65 registry line names it. Race is in line with CLD and SED."
+ },
+ "RRA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Undocumented NMOS mnemonic listed in scope; cc65 ca65 registry line names it. Heisenbug matches DCP/ISC."
+ },
+ "BCS": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented branch mnemonic; cc65 ca65 registry line names it. Null pointer exception matches BNE and BEQ."
+ },
+ "AND": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented arithmetic/logic mnemonic listed in scope. The cited Wikipedia lines are weak matches, but the scope confirms it. The alias 'logical and' is a description, not a separate name. Leak is in line with EOR."
+ },
+ "INY": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented register increment mnemonic; cc65 ca65 registry line names it. Off-by-one matches INX."
+ },
+ "LDA": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented load mnemonic; cc65 ca65 registry line names it and the scope lists it as an off-by-one example."
+ },
+ "SEI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented flag mnemonic; cc65 ca65 registry line names it. Race matches the scope's SEI example."
+ },
+ "SED": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented flag mnemonic; cc65 ca65 registry line names it. Race matches the scope's CLD example. The cited Wikipedia article is a namesake."
+ },
+ "EOR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented arithmetic/logic mnemonic; cc65 ca65 registry line names it. Leak matches the scope's EOR example."
+ },
+ "BEQ": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented branch mnemonic; cc65 ca65 registry line names it. Null pointer exception matches BNE."
+ },
+ "WAI": {
+  "member": true,
+  "tier_ok": true,
+  "why": "WDC 65C02 addition documented for 65C02 parts, which the scope includes; cc65 ca65 registry line names it. It is not in the scope's enumerated list, so membership rests on the 'including' clause. Race is plausible for a specialist instruction."
+ },
+ "LSR": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented shift mnemonic in scope; cc65 ca65 registry line names it. Leak matches the scope's shift examples. The alias 'logical shift right' is a description, not a name."
+ },
+ "CPX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented comparison mnemonic; cc65 ca65 registry line names it. Null pointer exception matches CMP."
+ },
+ "DEX": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Documented register decrement mnemonic; cc65 ca65 registry line names it. Off-by-one matches INX."
+ }
+}

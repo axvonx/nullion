@@ -1,0 +1,370 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## named-graph · Name a named graph or graph family
+- 18,342 Entries · ×1
+- 24-fullerene · ×1
+- 70-fullerene · ×1
+- AS graph · ×1
+- About MathWorld · ×1
+- Acyclic Graphs · ×1
+- Alkane Graphs · ×1
+- Amenable Graphs · ×1
+- Antelope Graphs · ×1
+- Aperiodic graph · ×1
+- Apex Graphs · ×1
+- Atlas · ×1
+- Balaban 3-10-cage · ×1
+- Balaban 3-11-cage · ×1
+- Barbell Graphs · ×1
+- Beineke Graphs · ×1
+- Biclique-free graph · ×1
+- Bicubic Graphs · ×1
+- Biplanar Graphs · ×1
+- Bishop Graphs · ×1
+- Block Graphs · ×1
+- Book Graphs · ×1
+- Bouwer Graphs · ×1
+- Bridged Graphs · ×1
+- Bruhat Graphs · ×1
+- C 3 · ×1
+- C 4 · ×1
+- C 5 · ×1
+- C 6 · ×1
+- Cactus Graphs · ×1
+- Cage Graphs · ×1
+- Camel Graphs · ×1
+- Cameron Graphs · ×1
+- Category:Graph operations · ×1
+- Category:Graphs · ×1
+- Caveman Graphs · ×1
+- Cayley Graphs · ×1
+- Chordal Graphs · ×1
+- Class 1 Graphs · ×1
+- Class 2 Graphs · ×1
+- Classic · ×1
+- Complete Graphs · ×1
+- Cone Graphs · ×1
+- Configs · ×1
+- Coprime Graphs · ×1
+- Crown Graphs · ×1
+- Cube n = 8 · ×1
+- Cubic Graphs · ×1
+- Cubical graph · ×1
+- Cuboctahedral graph · ×1
+- Cycle Graphs · ×1
+- Cyclic Graphs · ×1
+- Dark · ×1
+- Degree Sequence · ×1
+- Directed acyclic graphs · ×1
+- Disperser · ×1
+- Dodecahedron n = 20 · ×1
+- Domination perfect graph · ×1
+- Doob Graphs · ×1
+- Drawing · ×1
+- Edge connectivity · ×1
+- Ego Graph · ×1
+- Empty Graphs · ×1
+- Euler's polyhedron formula · ×1
+- Eulerian Graphs · ×1
+- Extractor · ×1
+- Families of sets · ×1
+- Fan Graphs · ×1
+- Flexible Graphs · ×1
+- Flower Snarks · ×1
+- Flower snark J · ×1
+- Forbidden graph characterization · ×1
+- Forest Graphs · ×1
+- Foster 5-5-cage · ×1
+- Foster census · ×1
+- Fritsch graph · ×1
+- Fusene Graphs · ×1
+- Gallery · ×1
+- Gallery of named graphs · ×1
+- Gear Graphs · ×1
+- Geodetic Graphs · ×1
+- Giraffe Graphs · ×1
+- GitHub · ×1
+- Glossary of graph theory · ×1
+- Glossary of graph theory terms · ×1
+- Goldberg Graphs · ×1
+- Graceful Graphs · ×1
+- Graph Theory · ×1
+- Graph families · ×1
+- Graph theory · ×1
+- Graph types · ×1
+- Graphs by number of vertices · ×1
+- Grid Graphs · ×1
+- Guides · ×1
+- Haar Graphs · ×1
+- Hadamard Graphs · ×1
+- Halin Graphs · ×1
+- Hamming Graphs · ×1
+- Hanoi Graphs · ×1
+- Harary Graph · ×1
+- Harary Graphs · ×1
+- Harborth graph · ×1
+- Heawood 3-6-cage graph · ×1
+- Helm Graphs · ×1
+- Hexagonal truncated trapezohedron · ×1
+- Hoffman–Singleton 7-5-cage graph · ×1
+- Hofman Graph H · ×1
+- Home Page · ×1
+- I Graphs · ×1
+- Icosahedron n = 12 · ×1
+- Icosidodecahedral graph · ×1
+- Identity Graphs · ×1
+- Infinite Graphs · ×1
+- Install · ×1
+- Integral Graphs · ×1
+- Intersection classes of graphs · ×1
+- Iofinova-Ivanov-110-vertex graph · ×1
+- Jahangir Graphs · ×1
+- Johnson Graphs · ×1
+- K 1 · ×1
+- K 2 · ×1
+- K 3 · ×1
+- K 4 · ×1
+- K 6 · ×1
+- K 7 · ×1
+- K 8 · ×1
+- KC Graphs · ×1
+- KP Graphs · ×1
+- Keller Graphs · ×1
+- King Graphs · ×1
+- Kneser Graphs · ×1
+- Knight Graphs · ×1
+- Knoedel Graphs · ×1
+- LCF Graphs · ×1
+- Ladder Graphs · ×1
+- Laman Graphs · ×1
+- Last Updated · ×1
+- Lattice · ×1
+- Leaper Graphs · ×1
+- Light · ×1
+- Line Graphs · ×1
+- Line graph of a hypergraph · ×1
+- Linear algebra · ×1
+- List of graphs · ×1
+- List of graphs by edges and vertices · ×1
+- Lobster Graphs · ×1
+- Local Graphs · ×1
+- Lollipop Graphs · ×1
+- Map Graphs · ×1
+- MathWorld Book · ×1
+- Mathon Graphs · ×1
+- Maverick Graphs · ×1
+- Median Graphs · ×1
+- Meringer 5-5-cage graph · ×1
+- Metelsky Graphs · ×1
+- Meyniel Graphs · ×1
+- Moore Graphs · ×1
+- Necklace Graphs · ×1
+- Nonempty Graphs · ×1
+- Number Theory · ×1
+- Nut Graphs · ×1
+- Octahedron · ×1
+- Octahedron n = 6 · ×1
+- Octic Graphs · ×1
+- Odd Graphs · ×1
+- Ore Graphs · ×1
+- Paley Graphs · ×1
+- Pan Graphs · ×1
+- Panconnectivity · ×1
+- Parametric families of graphs · ×1
+- Path Graphs · ×1
+- Paulus Graphs · ×1
+- Peisert Graphs · ×1
+- Pell Graphs · ×1
+- Perfect Graphs · ×1
+- Perfect graphs · ×1
+- Petersen 3-5-cage graph · ×1
+- Platonic Graphs · ×1
+- Platypus Graphs · ×1
+- Polyhex Graphs · ×1
+- Pretzel Graphs · ×1
+- Prism Graphs · ×1
+- Quartic Graphs · ×1
+- Queen Graphs · ×1
+- Quintic Graphs · ×1
+- Random Entry · ×1
+- Random Graphs · ×1
+- Regular Graphs · ×1
+- Regular graphs · ×1
+- Rhombicosidodecahedral graph · ×1
+- Rhombicuboctahedral graph · ×1
+- Rigid Graphs · ×1
+- Robertson 4-5-cage graph · ×1
+- Robertson–Wegner 5-5-cage graph · ×1
+- Rook Graphs · ×1
+- Root Graphs · ×1
+- Schlegel representations · ×1
+- Schurian Graphs · ×1
+- Septic Graphs · ×1
+- Sextic Graphs · ×1
+- Simplex graph · ×1
+- Small · ×1
+- Snub cubical graph · ×1
+- Snub dodecahedral graph · ×1
+- Social Networks · ×1
+- Sphinx · ×1
+- Spider Graphs · ×1
+- Split Graphs · ×1
+- Spoke Graphs · ×1
+- Square · ×1
+- Star Graphs · ×1
+- Sudoku · ×1
+- Sun Graphs · ×1
+- Sunlet Graphs · ×1
+- System Settings · ×1
+- Tadpole Graphs · ×1
+- Taylor Graphs · ×1
+- Terms of Use · ×1
+- Ternary Graphs · ×1
+- Tetrahedral graph · ×1
+- The Rado graph · ×1
+- Theta Graphs · ×1
+- This list may not reflect recent changes · ×1
+- Thomsen graph · ×1
+- Time Series · ×1
+- Toroidal Graphs · ×1
+- Tree Graphs · ×1
+- Triads · ×1
+- Triameter · ×1
+- Tripod Graphs · ×1
+- Truncated cubical graph · ×1
+- Truncated cuboctahedral graph · ×1
+- Truncated dodecahedral graph · ×1
+- Truncated icosidodecahedral graph · ×1
+- Truncated octahedral graph · ×1
+- Truncated tetrahedral graph · ×1
+- Turan Graphs · ×1
+- Tutte 3-12-cage · ×1
+- Tutte 3-8-cage graph · ×1
+- Tutte's fragment · ×1
+- Vertex connectivity · ×1
+- Weak Snarks · ×1
+- Web Graphs · ×1
+- Well-colored graph · ×1
+- Wheel Graphs · ×1
+- Windmill Graphs · ×1
+- Wong 5-5-cage graph · ×1
+- Wreath Graphs · ×1
+- Zebra Graphs · ×1
+- Zero Two Graphs · ×1
+- binomial_graph · ×1
+- binomial_tree · ×1
+- bridgeless · ×1
+- caveman_graph · ×1
+- chordal_cycle_graph · ×1
+- chromatic number · ×1
+- circular_ladder_graph · ×1
+- complete_multipartite_graph · ×1
+- connected_caveman_graph · ×1
+- connected_watts_strogatz_graph · ×1
+- cube · ×1
+- cubical_graph · ×1
+- davis_southern_women_graph · ×1
+- degree_sequence_tree · ×1
+- dense_gnm_random_graph · ×1
+- directed_configuration_model · ×1
+- directed_havel_hakimi_graph · ×1
+- directed_joint_degree_graph · ×1
+- dodecahedral · ×1
+- dorogovtsev_goltsev_mendes_graph · ×1
+- dual_barabasi_albert_graph · ×1
+- duplication_divergence_graph · ×1
+- edge coloring · ×1
+- ego_graph · ×1
+- expected_degree_graph · ×1
+- extended_barabasi_albert_graph · ×1
+- fast_gnp_random_graph · ×1
+- florentine_families_graph · ×1
+- forbidden graph characterization · ×1
+- full_rary_tree · ×1
+- fullerene · ×1
+- fullgen · ×1
+- gaussian_random_partition_graph · ×1
+- general_random_intersection_graph · ×1
+- geographical_threshold_graph · ×1
+- geometric_edges · ×1
+- geometric_soft_configuration_graph · ×1
+- girth · ×1
+- gn_graph · ×1
+- gnc_graph · ×1
+- gnm_random_graph · ×1
+- gnp_random_graph · ×1
+- gnr_graph · ×1
+- graph automorphism · ×1
+- graph theory · ×1
+- graph_atlas · ×1
+- graph_atlas_g · ×1
+- graphs · ×1
+- grid_2d_graph · ×1
+- havel_hakimi_graph · ×1
+- hexagonal_lattice_graph · ×1
+- hkn_harary_graph · ×1
+- hnm_harary_graph · ×1
+- house_graph · ×1
+- house_x_graph · ×1
+- hypercube graphs · ×1
+- inverse_line_graph · ×1
+- is_regular_expander · ×1
+- is_valid_directed_joint_degree · ×1
+- is_valid_joint_degree · ×1
+- joint_degree_graph · ×1
+- k_random_intersection_graph · ×1
+- les_miserables_graph · ×1
+- margulis_gabber_galil_graph · ×1
+- maybe_regular_expander · ×1
+- moebius_kantor_graph · ×1
+- name · ×1
+- navigable_small_world_graph · ×1
+- newman_watts_strogatz_graph · ×1
+- nonisomorphic_trees · ×1
+- number_of_nonisomorphic_trees · ×1
+- partial_duplication_graph · ×1
+- planted_partition_graph · ×1
+- polyhedral graph · ×1
+- polytopes · ×1
+- powerlaw_cluster_graph · ×1
+- prism · ×1
+- radius · ×1
+- random_clustered_graph · ×1
+- random_cograph · ×1
+- random_degree_sequence_graph · ×1
+- random_internet_as_graph · ×1
+- random_k_lift · ×1
+- random_k_out_graph · ×1
+- random_kernel_graph · ×1
+- random_labeled_rooted_forest · ×1
+- random_labeled_rooted_tree · ×1
+- random_labeled_tree · ×1
+- random_lobster_graph · ×1
+- random_partition_graph · ×1
+- random_powerlaw_tree · ×1
+- random_powerlaw_tree_sequence · ×1
+- random_regular_expander_graph · ×1
+- random_shell_graph · ×1
+- random_unlabeled_rooted_forest · ×1
+- random_unlabeled_rooted_tree · ×1
+- random_unlabeled_tree · ×1
+- relaxed_caveman_graph · ×1
+- ring_of_cliques · ×1
+- sedgewick_maze_graph · ×1
+- simplices · ×1
+- soft_random_geometric_graph · ×1
+- spectral_graph_forge · ×1
+- squaregraphs · ×1
+- stochastic_graph · ×1
+- tetrahedral_graph · ×1
+- tetrahedron · ×1
+- thresholded_random_geometric_graph · ×1
+- triad_graph · ×1
+- triangular_lattice_graph · ×1
+- trivial_graph · ×1
+- truncated icosahedral · ×1
+- truncated_cube_graph · ×1
+- truncated_tetrahedron_graph · ×1
+- uniform_random_intersection_graph · ×1
+- visibility_graph · ×1
+- waxman_graph · ×1

@@ -1,0 +1,177 @@
+# Missed-guess triage: pseudorandom-number-generator.md (2026-12-07)
+
+## pseudorandom-number-generator · Name a pseudorandom number generator
+
+- /dev/random (×1): not an answer: A kernel device file for entropy, not a deterministic named generator.
+- 64-bit (×1): not an answer: A word size, not a generator.
+- Acknowledgements (×1): not an answer: Section heading from the GSL manual, not a generator.
+- Autoconf Macros (×1): not an answer: GSL manual section on build macros, not a generator.
+- Auxiliary random number generator functions (×1): not an answer: GSL manual section heading, not a named generator.
+- Auxiliary random number generator functions gsl_rng_name (×1): not an answer: GSL manual section heading with a function name, not a named generator.
+- BLAS Support (×1): not an answer: GSL manual section heading, not a generator.
+- Basis Splines (×1): not an answer: GSL manual section on spline functions, not a generator.
+- Chebyshev Approximations (×1): not an answer: GSL manual section on approximation methods, not a generator.
+- Combinations (×1): not an answer: GSL manual section on combinatorics, not a generator.
+- Complementary-multiply-with-carry (×1): **to the Inbox** as Complementary multiply-with-carry (race): Marsaglia's CMWC is a named deterministic PRNG family, though fairly obscure.
+- Complex Numbers (×1): not an answer: GSL manual section on complex arithmetic, not a generator.
+- Contributors to GSL (×1): not an answer: GSL manual section listing people, not a generator.
+- Copying random number generator state (×1): not an answer: GSL manual section heading, not a generator.
+- Copying random number generator state gsl_rng_memcpy (×1): not an answer: GSL manual section heading with a function name, not a generator.
+- Debugging Numerical Programs (×1): not an answer: GSL manual section heading, not a generator.
+- Digital Filtering (×1): not an answer: GSL manual section on signal processing, not a generator.
+- Discrete Hankel Transforms (×1): not an answer: GSL manual section on transforms, not a generator.
+- Eigensystems (×1): not an answer: GSL manual section on linear algebra, not a generator.
+- Error Handling (×1): not an answer: GSL manual section heading, not a generator.
+- Examples (×1): not an answer: Generic section heading, not a generator.
+- Fast Fourier Transforms (×1): not an answer: GSL manual section on transforms, not a generator.
+- GNU Free Documentation License (×1): not an answer: A license, not a generator.
+- GNU General Public License (×1): not an answer: A license, not a generator.
+- GSL (×1): not an answer: GNU Scientific Library is a library containing generators, not a generator itself.
+- GSL CBLAS Library (×1): not an answer: A GNU Scientific Library BLAS interface for linear algebra, not a random number generator.
+- GSL_EINVAL (×1): not an answer: A GSL error code for invalid arguments, not a random number generator.
+- GSL_ENOMEM (×1): not an answer: A GSL error code for out-of-memory conditions, not a random number generator.
+- GSL_RNG_SEED (×1): not an answer: A GSL environment variable that sets a seed, not a generator itself.
+- GSL_RNG_TYPE (×1): not an answer: A GSL environment variable that selects a generator type, not a generator itself.
+- General comments on random numbers (×1): not an answer: A section heading in the GSL manual, not a named generator.
+- Histograms (×1): not an answer: A GSL manual chapter on histogramming, not a random number generator.
+- IEEE floating-point arithmetic (×1): not an answer: A number representation standard, not a random number generator.
+- Interpolation (×1): not an answer: A numerical technique and GSL manual chapter, not a random number generator.
+- Introduction (×1): not an answer: A generic section heading, not a named generator.
+- Linear Algebra (×1): not an answer: A mathematical field and GSL manual chapter, not a random number generator.
+- Linear Least-Squares Fitting (×1): not an answer: A fitting method and GSL manual chapter, not a random number generator.
+- Mathematical Functions (×1): not an answer: A generic GSL manual chapter, not a random number generator.
+- Monte Carlo Integration (×1): not an answer: A numerical integration method, not a random number generator.
+- Moving Window Statistics (×1): not an answer: A statistics technique and GSL manual chapter, not a random number generator.
+- Multidimensional Minimization (×1): not an answer: A numerical optimisation topic and GSL manual chapter, not a random number generator.
+- Multidimensional Root-Finding (×1): not an answer: A numerical method and GSL manual chapter, not a random number generator.
+- Multisets (×1): not an answer: A combinatorial data structure and GSL manual chapter, not a random number generator.
+- N-tuples (×1): not an answer: A data structure and GSL manual chapter, not a random number generator.
+- Next (×1): not an answer: A page navigation link label, not a random number generator.
+- Nonlinear Least-Squares Fitting (×1): not an answer: A fitting method and GSL manual chapter, not a random number generator.
+- Numerical Differentiation (×1): not an answer: A numerical method and GSL manual chapter, not a random number generator.
+- Numerical Integration (×1): not an answer: A numerical method and GSL manual chapter, not a random number generator.
+- One Dimensional Minimization (×1): not an answer: A numerical optimisation topic and GSL manual chapter, not a random number generator.
+- One Dimensional Root-Finding (×1): not an answer: A numerical method and GSL manual chapter, not a random number generator.
+- Ordinary Differential Equations (×1): not an answer: A mathematical topic, not a random number generator.
+- Other random number generators (×1): not an answer: Generic phrase from GSL page text, not a named generator.
+- Other random number generators gsl_rng_ranf (×1): not an answer: Page text plus gsl_rng_ranf, which is a sampling function rather than a generator.
+- Performance (×1): not an answer: Generic word, not a generator.
+- Permutations (×1): not an answer: A combinatorics concept, not a generator.
+- Physical Constants (×1): not an answer: Not a random number generator.
+- Polynomials (×1): not an answer: A mathematical concept, not a named generator.
+- Previous (×1): not an answer: Navigation text, not a generator.
+- Quasi-Random Sequences (×1): not an answer: A category of low-discrepancy sequences, not a pseudorandom generator.
+- Random Number Distributions (×1): not an answer: Page heading for distributions, not a generator.
+- Random Number Generation (×1): not an answer: A general topic, not a named generator.
+- Random Number Generation General comments on random numbers (×1): not an answer: GSL documentation page text, not a generator.
+- Random number environment variables (×1): not an answer: Documentation heading, not a generator.
+- Random number environment variables GSL_RNG_TYPE (×1): not an answer: GSL_RNG_TYPE is an environment variable, not a generator.
+- Random number generator algorithms (×1): not an answer: Generic heading, not a named generator.
+- Random number generator algorithms gsl_rng_mt19937 (×1): **to the Inbox** as Mersenne Twister (MT19937) (off-by-one): The embedded gsl_rng_mt19937 names the real Mersenne Twister generator, despite the page-text prefix.
+- Random number generator initialization (×1): not an answer: Documentation heading, not a generator.
+- Random number generator initialization gsl_rng_alloc (×1): not an answer: gsl_rng_alloc is an allocation function, not a generator.
+- Read the Docs (×1): not an answer: A documentation hosting service, not a generator.
+- Reading and writing random number generator state (×1): not an answer: Documentation heading, not a generator.
+- References and Further Reading (×1): not an answer: Page section heading, not a generator.
+- Rule 30 (×1): **to the Inbox** as Rule 30 (race): Wolfram's Rule 30 cellular automaton is documented in A New Kind of Science as a deterministic pseudorandom bit generator.
+- Running Statistics (×1): not an answer: A statistics topic, not a generator.
+- Sampling from a random number generator (×1): not an answer: Describes an activity, not a named generator.
+- Sampling from a random number generator gsl_rng_get (×1): not an answer: gsl_rng_get is a function that draws values, not a generator.
+- Series Acceleration (×1): not an answer: A numerical technique for speeding up convergence of series, not a random number generator.
+- Simulated Annealing (×1): not an answer: A probabilistic optimization algorithm, not a named pseudorandom number generator.
+- Sorting (×1): not an answer: A general category of algorithms, not a random number generator.
+- Sparse BLAS Support (×1): not an answer: A GSL manual section heading about sparse linear algebra, not a generator.
+- Sparse Linear Algebra (×1): not an answer: A mathematical topic, not a random number generator.
+- Sparse Matrices (×1): not an answer: A data structure topic, not a random number generator.
+- Special Functions (×1): not an answer: A GSL manual section heading about mathematical functions, not a generator.
+- Sphinx (×1): not an answer: A documentation generator, not a random number generator.
+- Statistics (×1): not an answer: A broad field, not a random number generator.
+- The Random Number Generator Interface (×1): not an answer: A GSL manual chapter title, which is page text rather than a named generator.
+- The Random Number Generator Interface gsl_rng_type (×1): not an answer: GSL manual page text naming an interface type, not a specific generator.
+- Unix random number generators (×1): not an answer: A GSL manual section heading for a family of generators, not one named generator.
+- Unix random number generators gsl_rng_rand (×1): **to the Inbox** as gsl_rng_rand (heisenbug): GSL's gsl_rng_rand is a named generator that wraps the Unix rand() function, though the guess includes page text.
+- Using the Library (×1): not an answer: A GSL manual section heading, not a random number generator.
+- Vectors and Matrices (×1): not an answer: A GSL manual section heading, not a random number generator.
+- View page source (×1): not an answer: Web page UI text, not a random number generator.
+- Wavelet Transforms (×1): not an answer: A signal processing technique, not a random number generator.
+- citation needed (×1): not an answer: Wikipedia page text or a joke, not a random number generator.
+- counter mode (×1): not an answer: A block cipher mode of operation; the generic idea is not a named generator.
+- counter-based (×1): not an answer: A generic class of RNGs; the named members (Philox, Threefry) are not given.
+- cryptography (×1): not an answer: A broad field, not a named random number generator.
+- dest (×1): not an answer: A word fragment or variable name, not a random number generator.
+- engineering (×1): not an answer: A broad field, not a random number generator.
+- gambling (×1): not an answer: An activity, not a random number generator.
+- game servers (×1): not an answer: A type of software system, not a random number generator.
+- gsl_rng (×1): not an answer: This is GSL's generic generator type name, not a specific generator.
+- gsl_rng_alloc (×1): not an answer: This is a GSL allocation function, not a generator.
+- gsl_rng_borosh13 (×1): the model's name 'Borosh13' is already in the bank: GSL implements the Borosh-Niederreiter 13 multiple recursive generator as gsl_rng_borosh13.
+- gsl_rng_clone (×1): not an answer: This is a GSL function that copies a generator state, not a generator.
+- gsl_rng_cmrg (×1): the model's name 'CMRG' is already in the bank: GSL's combined multiple recursive generator, a named L'Ecuyer design in the GSL library.
+- gsl_rng_coveyou (×1): **to the Inbox** as Coveyou (heisenbug): GSL implements Coveyou's linear congruential generator as gsl_rng_coveyou.
+- gsl_rng_default (×1): not an answer: This is a GSL variable pointing to the default generator type, not a named generator.
+- gsl_rng_default_seed (×1): not an answer: This is a GSL seed variable, not a generator.
+- gsl_rng_env_setup (×1): not an answer: This is a GSL function that reads environment variables, not a generator.
+- gsl_rng_fishman18 (×1): **to the Inbox** as Fishman18 (heisenbug): GSL implements Fishman's 1978 multiplicative generator as gsl_rng_fishman18.
+- gsl_rng_fishman20 (×1): **to the Inbox** as Fishman20 (heisenbug): GSL implements Fishman's multiplicative generator with a 20-bit variant as gsl_rng_fishman20.
+- gsl_rng_fishman2x (×1): **to the Inbox** as Fishman2x (heisenbug): GSL implements Fishman's combined multiplicative generator as gsl_rng_fishman2x.
+- gsl_rng_fread (×1): not an answer: This is a GSL function for reading generator state from a file, not a generator.
+- gsl_rng_free (×1): not an answer: This is a GSL function that frees a generator, not a generator.
+- gsl_rng_fwrite (×1): not an answer: This is a GSL function for writing generator state to a file, not a generator.
+- gsl_rng_get (×1): not an answer: This is a GSL function that returns the next random value, not a generator.
+- gsl_rng_gfsr4 (×1): **to the Inbox** as GFSR4 (heisenbug): GSL implements a four-tap generalized feedback shift register generator as gsl_rng_gfsr4.
+- gsl_rng_knuthran (×1): **to the Inbox** as Knuth ran (race): GSL implements Knuth's ran generator from The Art of Computer Programming as gsl_rng_knuthran.
+- gsl_rng_knuthran2 (×1): **to the Inbox** as Knuth ran2 (heisenbug): GSL implements Knuth's second-generation ran2 generator as gsl_rng_knuthran2.
+- gsl_rng_knuthran2002 (×1): **to the Inbox** as Knuth ran2002 (heisenbug): GSL implements Knuth's 2002 ran2 revision as gsl_rng_knuthran2002.
+- gsl_rng_lecuyer21 (×1): **to the Inbox** as L'Ecuyer21 (heisenbug): GSL implements L'Ecuyer's 21-bit combined generator as gsl_rng_lecuyer21.
+- gsl_rng_max (×1): not an answer: This is a GSL function returning the maximum output value, not a generator.
+- gsl_rng_memcpy (×1): not an answer: This is a GSL function that copies generator state, not a generator.
+- gsl_rng_min (×1): not an answer: This is a GSL function returning the minimum output value, not a generator.
+- gsl_rng_minstd (×1): the model's name 'MINSTD' is already in the bank: GSL implements the Park-Miller minimal standard linear congruential generator as gsl_rng_minstd.
+- gsl_rng_mrg (×1): **to the Inbox** as gsl_rng_mrg (race): GNU Scientific Library's MRG multiple recursive generator (L'Ecuyer), a named library generator.
+- gsl_rng_mt19937 (×1): the model's name 'MT19937' is already in the bank: GNU Scientific Library's Mersenne Twister implementation, the standard MT19937 generator.
+- gsl_rng_name (×1): not an answer: GSL function that returns a generator's name, not a generator.
+- gsl_rng_r250 (×1): the model's name 'R250' is already in the bank: GNU Scientific Library's R250 shift-register generator.
+- gsl_rng_rand (×1): already added to the Inbox earlier in this run: GNU Scientific Library's rand generator, an ANSI C-style linear congruential generator.
+- gsl_rng_rand48 (×1): **to the Inbox** as rand48 (leak): GNU Scientific Library's rand48 generator, the drand48 family.
+- gsl_rng_random_bsd (×1): **to the Inbox** as random_bsd (heisenbug): GNU Scientific Library's wrapper of the BSD random() generator.
+- gsl_rng_random_glibc2 (×1): **to the Inbox** as random_glibc2 (heisenbug): GNU Scientific Library's wrapper of the glibc 2 random() generator.
+- gsl_rng_random_libc5 (×1): **to the Inbox** as random_libc5 (heisenbug): GNU Scientific Library's wrapper of the libc5 random() generator.
+- gsl_rng_randu (×1): the model's name 'RANDU' is already in the bank: GNU Scientific Library's RANDU, the notoriously poor IBM linear congruential generator.
+- gsl_rng_ranf (×1): **to the Inbox** as ranf (heisenbug): GNU Scientific Library's ranf generator, from the CRAY random number routine.
+- gsl_rng_ranlux (×1): the model's name 'RANLUX' is already in the bank: GNU Scientific Library's RANLUX generator by Lüscher.
+- gsl_rng_ranlux389 (×1): **to the Inbox** as RANLUX389 (heisenbug): GNU Scientific Library's RANLUX389 variant of the Lüscher generator.
+- gsl_rng_ranlxd1 (×1): **to the Inbox** as RANLUX-D1 (heisenbug): GNU Scientific Library's double-precision RANLUX level 1 generator.
+- gsl_rng_ranlxd2 (×1): **to the Inbox** as RANLUX-D2 (heisenbug): GNU Scientific Library's double-precision RANLUX level 2 generator.
+- gsl_rng_ranlxs0 (×1): **to the Inbox** as RANLUX-S0 (heisenbug): GNU Scientific Library's single-precision RANLUX level 0 generator.
+- gsl_rng_ranlxs1 (×1): **to the Inbox** as RANLUX-S1 (heisenbug): GNU Scientific Library's single-precision RANLUX level 1 generator.
+- gsl_rng_ranlxs2 (×1): **to the Inbox** as RANLUX-S2 (heisenbug): GNU Scientific Library's single-precision RANLUX level 2 generator.
+- gsl_rng_ranmar (×1): the model's name 'RANMAR' is already in the bank: GNU Scientific Library's RANMAR generator by Marsaglia and Zaman.
+- gsl_rng_set (×1): not an answer: GSL function that seeds a generator, not a generator.
+- gsl_rng_size (×1): not an answer: GSL function that returns a generator's state size, not a generator.
+- gsl_rng_slatec (×1): **to the Inbox** as SLATEC (heisenbug): GNU Scientific Library's SLATEC generator from the SLATEC Fortran library.
+- gsl_rng_state (×1): not an answer: GSL function that returns a generator's internal state, not a generator.
+- gsl_rng_taus (×1): the model's name 'taus' is already in the bank: GNU Scientific Library's taus Tausworthe generator (L'Ecuyer).
+- gsl_rng_taus2 (×1): **to the Inbox** as taus2 (heisenbug): GNU Scientific Library's taus2 combined Tausworthe generator (L'Ecuyer).
+- gsl_rng_transputer (×1): **to the Inbox** as transputer (heisenbug): A named GSL generator for the Inmos transputer's built-in random source.
+- gsl_rng_tt800 (×1): **to the Inbox** as TT800 (heisenbug): A named GSL generator, the TT800 twisted generalized feedback shift-register generator.
+- gsl_rng_type (×1): not an answer: This is the GSL struct type name, not a generator.
+- gsl_rng_types_setup (×1): not an answer: This is a GSL function that lists the generator types, not a generator.
+- gsl_rng_uni (×1): **to the Inbox** as uni (heisenbug): A named GSL generator (uni) in its generator list.
+- gsl_rng_uni32 (×1): **to the Inbox** as uni32 (heisenbug): A named GSL generator (uni32) in its generator list.
+- gsl_rng_uniform (×1): not an answer: This is the GSL function returning a uniform deviate, not a generator.
+- gsl_rng_uniform_int (×1): not an answer: This is a GSL function for uniform integers, not a generator.
+- gsl_rng_uniform_pos (×1): not an answer: This is a GSL function returning a positive uniform deviate, not a generator.
+- gsl_rng_vax (×1): **to the Inbox** as VAX (heisenbug): A named GSL generator reproducing the VAX random number routine.
+- gsl_rng_waterman14 (×1): **to the Inbox** as Waterman14 (heisenbug): A named GSL generator based on Waterman's 14-word design.
+- gsl_rng_zuf (×1): **to the Inbox** as ZUF (heisenbug): A named GSL generator, the ZUF generator.
+- http://csrc.nist.gov/rng/ (×1): not an answer: This is a URL to NIST RNG pages, not a generator name.
+- http://stat.fsu.edu/pub/diehard/ (×1): not an answer: This is a URL to the Diehard test suite, not a generator.
+- http://www.iro.umontreal.ca/~lecuyer/papers.html (×1): not an answer: This is a URL to L'Ecuyer's papers page, not a generator.
+- mathematical (×1): not an answer: This is a generic word, not a named generator.
+- physics (×1): not an answer: This is a generic word, not a named generator.
+- pseudorandom number generators (×1): not an answer: This restates the category, not a named instance.
+- src (×1): not an answer: This is a directory name, not a generator.
+- stream (×1): not an answer: This is a generic word, not a named generator.
+- systems supporting it in hardware (×1): not an answer: This is page text, not a generator name.
+- theme (×1): not an answer: This is a generic word, not a named generator.
+- xorshiftr+ (×1): **to the Inbox** (judge unsure) as xorshiftr+ (race): No known generator has this exact name; it may be a garbled xorshift128+ or xoroshiro, so a reviewer should check.

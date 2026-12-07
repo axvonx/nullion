@@ -1,0 +1,107 @@
+[
+ {
+  "name": "SYS",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "TEMPO",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "INSTR",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SCREEN",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "EQV",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "CONT",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "HPLOT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "READ",
+  "aliases": [
+   "read statement"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SCRN",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ASC",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "OUT",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "EXIT",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "SCRATCH",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FILTER",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "HGR",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "LOCATE",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "FOR",
+  "aliases": [
+   "for next",
+   "for loop"
+  ],
+  "tier": "Off-by-one"
+ },
+ {
+  "name": "TRON",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "GSHAPE",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "SWAP",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

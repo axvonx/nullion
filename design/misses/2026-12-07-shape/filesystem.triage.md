@@ -1,0 +1,226 @@
+# Missed-guess triage: filesystem.md (2026-12-07)
+
+## filesystem · Name a filesystem
+
+- ALTERED (×1): not an answer: Not a filesystem; it is an ordinary word.
+- Allocate-on-flush (×1): not an answer: A write-allocation strategy, not a named filesystem.
+- Annotate (×1): not an answer: An ordinary verb, not a filesystem.
+- BAD (×1): not an answer: Not a filesystem; it is an ordinary word.
+- BlueStore/CephFS (×1): the model's name 'CephFS' is already in the bank: CephFS is a real distributed filesystem; BlueStore is Ceph's storage backend, not a filesystem.
+- CF card (×1): not an answer: A flash storage medium, not a filesystem.
+- DATA (×1): not an answer: A generic word, not a named filesystem.
+- DCLEAR (×1): not an answer: Not a recognised filesystem name.
+- DFOUND (×1): **to the Inbox** (judge unsure) as DFOUND (heisenbug): Not a name I recognise as a filesystem, so it needs review.
+- DOS 3.x (×1): not an answer: An operating system version, not a filesystem.
+- DSTATE (×1): not an answer: Not a filesystem; it looks like a state or flag name.
+- DUP (×1): not an answer: Not a filesystem; it is a btrfs RAID profile name.
+- DUPS (×1): not an answer: Not a filesystem; it is a plural word.
+- Download (×1): not an answer: An ordinary word, not a filesystem.
+- E2FS_REV0 (×1): not an answer: An ext2 revision constant, not a filesystem.
+- EXT2FS_DIRSIZ (×1): not an answer: A directory-entry size macro, not a filesystem.
+- EXT2F_INCOMPAT_FTYPE (×1): not an answer: An ext2 feature flag, not a filesystem.
+- EXT2_FIRSTINO (×1): not an answer: An ext2 inode constant, not a filesystem.
+- EXT2_FT_DIR (×1): not an answer: An ext2 file-type constant, not a filesystem.
+- EXT2_ROOTINO (×1): not an answer: An ext2 root-inode constant, not a filesystem.
+- FAT12 / FAT16 / FAT32 (×1): **to the Inbox** as FAT12 / FAT16 / FAT32 (npe): All three are real, named FAT filesystem variants.
+- FAT16 / FAT16B / FAT16X (×1): **to the Inbox** as FAT16 / FAT16B / FAT16X (leak): FAT16 and FAT16B are real FAT variants; FAT16X is doubtful but the answer includes a real one.
+- FCLEAR (×1): not an answer: Not a recognised filesystem name.
+- FFS/FFS2 (×1): **to the Inbox** as FFS / FFS2 (leak): FFS is the Berkeley Fast File System and FFS2 is its UFS2 successor.
+- FSCK_EXIT_CHECK_FAILED (×1): not an answer: An fsck exit-code name, not a filesystem.
+- FSTATE (×1): **to the Inbox** (judge unsure) as FSTATE (heisenbug): I don't recognise this as a filesystem name, so it goes to review.
+- GPL v2 (×1): not an answer: GPL v2 is a software license, not a filesystem.
+- GPL v3 (×1): not an answer: GPL v3 is a software license, not a filesystem.
+- Home (×1): not an answer: Home is a directory concept or environment variable, not a named filesystem.
+- IFDIR (×1): not an answer: IFDIR is a POSIX stat macro (S_IFDIR) for directory mode bits, not a filesystem.
+- IFMT (×1): not an answer: IFMT is a POSIX stat mask macro (S_IFMT), not a filesystem.
+- ISO 9660 [ 134 ] (×1): the model's name 'ISO 9660' is already in the bank: ISO 9660 is the standard CD-ROM filesystem, listed on Wikipedia's comparison page; the bracketed text is a citation artifact.
+- KEEPON (×1): **to the Inbox** (judge unsure) as KEEPON (heisenbug): I don't recognise this as a filesystem name, so it goes to review.
+- Line # (×1): not an answer: Line # is an editor or page-text label, not a filesystem.
+- MAXPATHLEN (×1): not an answer: MAXPATHLEN is a C constant for maximum path length, not a filesystem.
+- MINDIRSIZE (×1): not an answer: MINDIRSIZE reads as a size constant, not a named filesystem.
+- MISRA C (×1): not an answer: MISRA C is a coding standard, not a filesystem.
+- MapR FS (×1): **to the Inbox** as MapR FS (leak): A real distributed file system from MapR, documented in its product docs and on Wikipedia.
+- POHMELFS (×1): **to the Inbox** as POHMELFS (race): A real network file system in the Linux kernel sources (fs/pohmelfs, formerly staging).
+- Plan 9 (×1): not an answer: Plan 9 is an operating system, not a named file system, though it has file servers like cwfs.
+- RADIX-50 (×1): not an answer: A character encoding, not a file system, though RT-11 used it for file names.
+- Red Hat (×1): not an answer: A company name, not a file system.
+- SD card (×1): not an answer: A storage hardware format, not a file system; it usually holds FAT or exFAT.
+- SECURITY (×1): not an answer: A bare word; securityfs is a kernel pseudo-file system, but the guess does not name it.
+- Software:Rubberhose (×1): the model's name 'Rubberhose' is already in the bank: Rubberhose is a deniable-encryption file system listed on Wikipedia; the 'Software:' prefix is a wiki namespace artifact.
+- UFS/UFS2 (×1): **to the Inbox** as UFS/UFS2 (leak): UFS is the Unix File System and UFS2 its FreeBSD successor, both in BSD sources and on Wikipedia.
+- USTATE (×1): **to the Inbox** (judge unsure) as USTATE (heisenbug): I do not recognise this as a file system name, so a reviewer should check where it was found.
+- __RCSID (×1): not an answer: A C macro used to embed RCS version strings, not a file system.
+- access control lists (×1): not an answer: A permissions concept, not a named file system.
+- adding missing items (×1): not an answer: Page text or a joke, not a file system.
+- again (×1): not an answer: A common English word, not a filesystem.
+- allocdir (×1): not an answer: A directory-allocation term, not a named filesystem.
+- and (×1): not an answer: A common English word, not a filesystem.
+- bcachefs [ 44 ] (×1): the model's name 'bcachefs' is already in the bank: A copy-on-write filesystem in the Linux kernel since 6.7; the bracketed number is a Wikipedia citation artifact.
+- blksort (×1): not an answer: Not a filesystem I know of; it is not a recognised filesystem name.
+- block storage (×1): not an answer: A storage concept, not a named filesystem.
+- changeino (×1): not an answer: Not a filesystem name; it reads as a made-up word.
+- chk1 (×1): not an answer: A checkpoint or tool label, not a filesystem.
+- chk2 (×1): not an answer: A checkpoint or tool label, not a filesystem.
+- citation needed (×1): not an answer: Wikipedia page text, not a filesystem.
+- ckinode (×1): not an answer: Not a recognised filesystem name.
+- compact discs (×1): not an answer: A media type; the filesystem on it would be ISO 9660, not the disc itself.
+- computer clusters (×1): not an answer: A hardware concept, not a filesystem.
+- cooperative cache (×1): not an answer: A caching technique, not a named filesystem.
+- cooperative storage cloud (×1): not an answer: A generic storage concept, not a named filesystem.
+- curino (×1): not an answer: A surname, likely Carlo Curino the researcher, not a filesystem.
+- data integrity (×1): not an answer: A general property, not a filesystem.
+- dino (×1): not an answer: Not a filesystem I know of; it is not a recognised filesystem name.
+- direct-access storage devices (×1): not an answer: A hardware category, not a filesystem.
+- direrror (×1): not an answer: A misspelling of nothing; not a filesystem.
+- dirp (×1): not an answer: A C variable name for a directory pointer, not a filesystem.
+- distributed data store (×1): not an answer: A generic concept, not a named filesystem.
+- distributed file system (×1): not an answer: A generic category, not a named instance.
+- distributed transactions (×1): not an answer: A database concept, not a filesystem.
+- dp (×1): not an answer: Not a recognised filesystem name.
+- e2d_ino (×1): not an answer: Field name from an ext2 directory-entry struct, not a filesystem.
+- e2d_name (×1): not an answer: Field name from an ext2 directory-entry struct, not a filesystem.
+- e2d_namlen (×1): not an answer: Field name from an ext2 directory-entry struct, not a filesystem.
+- e2d_reclen (×1): not an answer: Field name from an ext2 directory-entry struct, not a filesystem.
+- e2d_type (×1): not an answer: Field name from an ext2 directory-entry struct, not a filesystem.
+- e2di_blocks (×1): not an answer: Field name from an ext2 inode struct, not a filesystem.
+- e2di_mode (×1): not an answer: Field name from an ext2 inode struct, not a filesystem.
+- e2di_nlink (×1): not an answer: Field name from an ext2 inode struct, not a filesystem.
+- e2fs (×1): not an answer: Internal identifier from e2fsprogs code, not a named filesystem.
+- e2fs_bsize (×1): not an answer: Field name from the ext2 superblock struct, not a filesystem.
+- e2fs_features_incompat (×1): not an answer: Field name from the ext2 superblock struct, not a filesystem.
+- e2fs_rev (×1): not an answer: Field name from the ext2 superblock struct, not a filesystem.
+- embedded systems (×1): not an answer: A category of computing systems, not a filesystem.
+- entrysize (×1): not an answer: Generic variable or field name, not a filesystem.
+- erasure code (×1): not an answer: Data-protection technique, not a filesystem.
+- erasure coding (×1): not an answer: Data-protection technique, not a filesystem.
+- errexit (×1): not an answer: Shell option name (set -e), not a filesystem.
+- errmsg (×1): not an answer: Generic variable name, not a filesystem.
+- error detection and correction (×1): not an answer: General concept, not a filesystem.
+- exit (×1): not an answer: Shell and C command, not a filesystem.
+- exitvalues.h (×1): not an answer: Header file name, not a filesystem.
+- ext ext2 (×1): **to the Inbox** (judge unsure) as ext ext2 (off-by-one): Two real filesystems typed together as one answer; reviewer should decide how to treat it.
+- ext2 [ 49 ] (×1): not an answer: Real filesystem name with copied Wikipedia citation marker, which is page text.
+- ext2fs_dinode (×1): not an answer: libext2fs struct name, not a filesystem.
+- ext2fs_direct (×1): not an answer: libext2fs struct name, not a filesystem.
+- ext2fs_dirtemplate (×1): not an answer: An internal e2fsprogs symbol name, not a filesystem.
+- ext3 [ 49 ] (×1): the model's name 'ext3' is already in the bank: ext3 is a named Linux journaling filesystem; the bracketed citation marker is page text.
+- ext4 [ 49 ] (×1): the model's name 'ext4' is already in the bank: ext4 is a named Linux filesystem; the bracketed citation marker is page text.
+- extern.h (×1): not an answer: A C header file name, not a filesystem.
+- fault tolerance (×1): not an answer: A general concept, not a named filesystem.
+- fault tolerant (×1): not an answer: An adjective, not a named filesystem.
+- file systems (×1): not an answer: A generic plural term, not a named implementation.
+- fileerror (×1): not an answer: A generic error-type name, not a filesystem.
+- flash memory (×1): not an answer: A storage hardware type, not a named filesystem.
+- flat file system (×1): not an answer: A generic description of a design, not a specific named implementation.
+- freeino (×1): **to the Inbox** (judge unsure) as freeino (heisenbug): Unrecognised name that looks like a function or symbol in filesystem tool sources, not a filesystem.
+- fs2h16 (×1): not an answer: A byte-order conversion macro from BSD UFS/FFS sources, not a filesystem.
+- fs2h32 (×1): not an answer: A byte-order conversion macro from BSD UFS/FFS sources, not a filesystem.
+- fsck.h (×1): not an answer: A header file name, not a filesystem.
+- fsck_ext2fs (×1): not an answer: A filesystem checker tool for ext2fs, not a filesystem itself.
+- fsutil.h (×1): not an answer: A header file name, not a filesystem.
+- getinoinfo (×1): not an answer: A function name from filesystem tool code, not a filesystem.
+- getpathname (×1): not an answer: A function name, not a filesystem.
+- ginode (×1): not an answer: A function name from fsck code, not a filesystem.
+- h2fs16 (×1): not an answer: A byte-order conversion macro from BSD UFS/FFS sources, not a filesystem.
+- h2fs32 (×1): not an answer: A byte-order conversion macro from BSD UFS/FFS sources, not a filesystem.
+- high availability (×1): not an answer: A system property, not a named filesystem.
+- high-availability cluster (×1): not an answer: A system architecture, not a named filesystem.
+- high-availability clusters (×1): not an answer: A system architecture, not a named filesystem.
+- high-performance computing (×1): not an answer: A field of computing, not a filesystem.
+- host-side wear leveling (×1): not an answer: A flash-management technique, not a named filesystem.
+- i_blks (×1): not an answer: An inode field name, not a filesystem.
+- i_dotdot (×1): not an answer: An internal inode field name, not a filesystem.
+- i_isize (×1): not an answer: An internal inode field name, not a filesystem.
+- i_number (×1): not an answer: An internal inode field name, not a filesystem.
+- i_numblks (×1): not an answer: An internal inode field name, not a filesystem.
+- i_parent (×1): not an answer: An internal inode field name, not a filesystem.
+- id_dirp (×1): not an answer: An internal struct field name, not a filesystem.
+- id_entryno (×1): not an answer: An internal struct field name, not a filesystem.
+- id_func (×1): not an answer: An internal struct field name, not a filesystem.
+- id_number (×1): not an answer: An internal struct field name, not a filesystem.
+- id_parent (×1): not an answer: An internal struct field name, not a filesystem.
+- id_type (×1): not an answer: An internal struct field name, not a filesystem.
+- idesc (×1): not an answer: A fsck-internal struct name, not a filesystem.
+- information dispersal algorithms (×1): not an answer: A class of coding algorithms, not a filesystem.
+- ino_t (×1): not an answer: A POSIX inode number typedef, not a filesystem.
+- inodesc (×1): not an answer: A fsck-internal struct name, not a filesystem.
+- inodirty (×1): not an answer: A fsck-internal function name, not a filesystem.
+- inoinfo (×1): not an answer: A fsck-internal struct name, not a filesystem.
+- inossize (×1): not an answer: An internal size field name, not a filesystem.
+- inot2ext2dt (×1): **to the Inbox** (judge unsure) as inot2ext2dt (heisenbug): Not recognised as a filesystem or known code name, so sent for review.
+- inp (×1): not an answer: A generic variable or pointer name, not a filesystem.
+- inpend (×1): not an answer: A generic pointer name, not a filesystem.
+- inplast (×1): not an answer: A generic pointer name, not a filesystem.
+- inpp (×1): not an answer: A generic pointer name, not a filesystem.
+- inpp1 (×1): **to the Inbox** (judge unsure) as inpp1 (heisenbug): Not a filesystem I can identify; it may be an obscure internal name, so it goes to review.
+- inpp2 (×1): **to the Inbox** (judge unsure) as inpp2 (heisenbug): Not a filesystem I can identify; it may be an obscure internal name, so it goes to review.
+- inpsort (×1): not an answer: Reads as a sorting routine name, not a filesystem.
+- journaling file system (×1): not an answer: A generic category of filesystem, not a named implementation.
+- leader election (×1): not an answer: A distributed-systems algorithm, not a filesystem.
+- lint (×1): not an answer: A static-analysis tool, not a filesystem.
+- lncntp (×1): **to the Inbox** (judge unsure) as lncntp (heisenbug): Not a filesystem I can identify; it may be an obscure internal name, so it goes to review.
+- log-structured file system (×1): not an answer: A generic design category; named instances like LFS or NILFS would count instead.
+- makeentry (×1): not an answer: Reads as a function name, not a filesystem.
+- maxino (×1): **to the Inbox** (judge unsure) as maxino (heisenbug): Not a filesystem I can identify; it may be an obscure name, so it goes to review.
+- memcpy (×1): not an answer: A C library memory-copy function, not a filesystem.
+- memset (×1): not an answer: A C library memory-fill function, not a filesystem.
+- namebuf (×1): not an answer: Reads as a buffer variable name, not a filesystem.
+- network protocols (×1): not an answer: A category of communication rules, not a filesystem.
+- object storage (×1): not an answer: A generic storage model, not a named filesystem.
+- object storage device (×1): not an answer: A generic storage component term, not a named filesystem.
+- object storage devices (×1): not an answer: A generic storage component term, not a named filesystem.
+- object store (×1): not an answer: A generic storage concept, not a named filesystem.
+- operating system (×1): not an answer: A system software category, not a filesystem.
+- operating systems (×1): not an answer: A system software category, not a filesystem.
+- or (×1): not an answer: A logical operator, not a filesystem.
+- parallel file system (×1): not an answer: A generic category; named instances like Lustre or GPFS would count instead.
+- pass2 (×1): not an answer: Reads as a compiler or checker pass name, not a filesystem.
+- pass2.c (×1): not an answer: A source filename, not a filesystem.
+- pass2check (×1): not an answer: Reads as a checker program name, not a filesystem.
+- pathbuf (×1): not an answer: A Rust standard library type for paths, not a filesystem.
+- pfatal (×1): not an answer: A error-reporting helper function in patch utilities, not a filesystem.
+- preen (×1): not an answer: A fsck option for automatic repair mode, not a filesystem.
+- printf (×1): not an answer: A C standard library output function, not a filesystem.
+- propagate (×1): not an answer: A generic programming verb, not a filesystem.
+- proprietary software (×1): not an answer: A software licensing category, not a filesystem.
+- proto (×1): not an answer: A generic abbreviation for prototype, not a filesystem.
+- pwarn (×1): not an answer: A warning-reporting helper in fsck sources, not a filesystem.
+- qsort (×1): not an answer: A C standard library sorting function, not a filesystem.
+- record-oriented file systems (×1): not an answer: A general category of file organization, not a named filesystem.
+- reliable autonomic distributed object store (×1): not an answer: Ceph's distributed object store, which underlies CephFS but is not itself a filesystem.
+- reply (×1): not an answer: A generic word for a response, not a filesystem.
+- ret (×1): not an answer: An assembly return instruction mnemonic, not a filesystem.
+- roundup (×1): not an answer: A C macro or arithmetic helper, not a filesystem.
+- sbin (×1): not an answer: A Unix directory for system binaries, not a filesystem.
+- sblock (×1): not an answer: A superblock structure name in filesystem code, not a filesystem.
+- sccsid (×1): not an answer: A version-tag variable in BSD sources, not a filesystem.
+- secure shell (×1): not an answer: A network protocol, not a filesystem.
+- size_t (×1): not an answer: A C unsigned integer type, not a filesystem.
+- soft updates (×1): not an answer: A metadata-consistency technique used by some filesystems, not a filesystem itself.
+- solid-state drive (×1): not an answer: A storage hardware type, not a filesystem.
+- special entries (×1): not an answer: A generic phrase for special directory entries, not a named filesystem.
+- src (×1): not an answer: A common directory name for source code, not a filesystem.
+- statemap (×1): not an answer: A generic data structure term, not a filesystem.
+- stdio.h (×1): not an answer: A C standard library header file, not a filesystem.
+- stdlib.h (×1): not an answer: A C standard library header, not a filesystem.
+- storage area network (×1): not an answer: A storage network architecture, not a filesystem.
+- strcmp (×1): not an answer: A C string comparison function.
+- string.h (×1): not an answer: A C standard library header, not a filesystem.
+- strlcpy (×1): not an answer: A C string copy function.
+- strncmp (×1): not an answer: A C string comparison function.
+- sys/cdefs.h (×1): not an answer: A BSD system header, not a filesystem.
+- sys/param.h (×1): not an answer: A BSD system header, not a filesystem.
+- sys/time.h (×1): not an answer: A system header for time types, not a filesystem.
+- transaction logging (×1): not an answer: A technique (journaling), not a named filesystem.
+- typemap (×1): not an answer: A type-mapping concept, not a filesystem.
+- u_long (×1): not an answer: An unsigned long integer type, not a filesystem.
+- ufs/ext2fs/ext2fs.h (×1): not an answer: A header path in BSD sources, not a filesystem name.
+- ufs/ext2fs/ext2fs_dinode.h (×1): not an answer: A header path in BSD sources, not a filesystem name.
+- ufs/ext2fs/ext2fs_dir.h (×1): not an answer: A header path in BSD sources, not a filesystem name.
+- ufs/ufs/dinode.h (×1): not an answer: A header path in BSD sources, not a filesystem name.
+- union mount (×1): the model's name 'UnionFS' is already in the bank: Union mounting refers to the UnionFS union filesystem implemented in NetBSD and FreeBSD sources.
+- versioning file system (×1): **to the Inbox** (judge unsure) as versioning file system (race): A generic category; a named versioning filesystem such as VersionFS may exist, so a reviewer should check.
+- virtual file system (×1): not an answer: The VFS abstraction layer, not a named filesystem implementation.
+- wear leveling (×1): not an answer: A flash-management technique, not a filesystem.
+- write once read many (×1): not an answer: A storage media access model, not a named filesystem.
+- xref (×1): not an answer: A cross-reference tool or concept, not a filesystem.

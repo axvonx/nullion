@@ -1,0 +1,30 @@
+{
+ "ip6gre / ip6gretap": [
+  {
+   "source": "https://man.archlinux.org/man/ip-link.8.en",
+   "text": "IP6GRE/IP6GRETAP Type Support",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+   "text": "IP6GRE/IP6GRETAP Type Support",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "macvlan / macvtap": [
+  {
+   "source": "https://man.archlinux.org/man/ip-link.8.en",
+   "text": "MACVLAN and MACVTAP Support",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://manpages.debian.org/unstable/iproute2/ip-link.8.en.html",
+   "text": "MACVLAN and MACVTAP Support",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

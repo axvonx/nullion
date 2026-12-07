@@ -1,0 +1,239 @@
+# Missed-guess triage: bug-tracker.md (2026-12-06)
+
+## bug-tracker · Name a bug tracker
+
+- AGPL (×1): not an answer: A software license, not a bug tracker.
+- ASP (×1): not an answer: A web technology family, not a defect tracker, and too ambiguous to match.
+- AccuRev (×1): not an answer: A source control system, not a bug tracker.
+- Analytics (×1): not an answer: A generic term, not a named software system.
+- Android (×1): not an answer: A mobile operating system, not a bug tracker.
+- Apache (×1): not an answer: A foundation and web server family, not a named bug tracker.
+- Apache Bloodhound (×1): **to the Inbox** as Apache Bloodhound (race): An Apache project that was a Trac-based issue and bug tracker.
+- Apache License 2.0 (×1): not an answer: A software license, not a bug tracker.
+- Assembla Tickets (×1): **to the Inbox** as Assembla Tickets (race): Assembla's hosted ticket tracking feature for recording and tracking issues.
+- Atlassian (×1): not an answer: A company, not a named bug tracking system; its product Jira would be the answer.
+- Atom (×1): not an answer: A text editor, not a bug tracker.
+- Automation (×1): not an answer: A generic term, not a named software system.
+- Axosoft (×1): **to the Inbox** as Axosoft (race): A company whose OnTime product includes bug and issue tracking.
+- Azure DevOps Server (×1): **to the Inbox** as Azure DevOps Server (npe): Microsoft's self-hosted suite whose Azure Boards tracks work items and bugs.
+- Azure DevOps Services (×1): **to the Inbox** as Azure DevOps Services (npe): Microsoft's hosted suite whose Azure Boards tracks work items and bugs.
+- BSD (×1): not an answer: An operating system family and license, not a bug tracker.
+- Back to top (×1): not an answer: A web page navigation phrase, not a software system.
+- Bazaar (×1): not an answer: A version control system, not a bug tracker.
+- Berkeley DB (×1): not an answer: An embedded database library, not a bug tracker.
+- Blogging Platforms (×1): not an answer: A category of software, not a named bug tracker.
+- BoldDesk (×1): not an answer: A help desk product for customer support, not a defect tracker, so unsure.
+- Booking and Scheduling (×1): not an answer: A generic category, not a named bug tracker.
+- Borland (×1): not an answer: A company name, not a named bug tracking system.
+- Bug tracking system (×1): not an answer: A generic description, not a named software system.
+- Bug tracking systems (×1): not an answer: A generic plural description, not a named software system.
+- Bugherd.com (×1): the model's name 'BugHerd' is already in the bank: BugHerd is a hosted visual feedback and bug-tracking tool for websites.
+- C# (×1): not an answer: C# is a programming language, not a bug tracker.
+- C++ (×1): not an answer: C++ is a programming language, not a bug tracker.
+- CAS (×1): not an answer: CAS usually refers to a computer algebra system or an authentication service, not a bug tracker.
+- CLI (×1): not an answer: CLI is a generic term for command-line interfaces, not a bug tracker.
+- CSV (×1): not an answer: CSV is a file format, not a bug tracker.
+- CVS (×1): not an answer: CVS is a version control system, not a defect tracker.
+- Calendar & Contacts (×1): not an answer: This is a generic category of personal information apps, not a bug tracker.
+- Canonical Ltd (×1): not an answer: Canonical Ltd is a company, not a software system.
+- Category (×1): not an answer: Category is a generic term, not a bug tracker.
+- Category Comparison (×1): not an answer: This is a generic phrase, not a named bug tracker.
+- ClearCase (×1): not an answer: ClearCase is IBM's version control system, not a defect tracker.
+- Client-server (×1): not an answer: Client-server is an architecture pattern, not a bug tracker.
+- Codeberg (×1): not an answer: Codeberg is a code hosting forge, and issue tracking is only a secondary feature.
+- Communication (×1): not an answer: Communication is a generic term, not a bug tracker.
+- Comparison (×1): not an answer: Comparison is a generic term, not a bug tracker.
+- Conference Management (×1): not an answer: This is a generic category of event software, not a bug tracker.
+- Confluence (×1): not an answer: Confluence is Atlassian's wiki and collaboration tool, not a bug tracker.
+- Crystal Reports (×1): not an answer: Crystal Reports is a reporting tool, not a bug tracker.
+- Darcs (×1): not an answer: Darcs is a version control system, not a defect tracker.
+- Database Management (×1): not an answer: This is a generic category of database software, not a bug tracker.
+- Debian (×1): not an answer: Debian is a Linux distribution, and its separate bug tracking system is not Debian itself.
+- Defect tracking (×1): not an answer: Defect tracking is a generic activity, not a named bug tracker.
+- Derby (×1): not an answer: Derby is a relational database, not a bug tracker.
+- Distributed (×1): not an answer: Distributed is a generic adjective, not a bug tracker.
+- Document Management (×1): not an answer: A generic category of software, not a named system.
+- DokuWiki (×1): not an answer: A wiki engine, not a defect or issue tracker.
+- Dolibarr (×1): not an answer: An ERP/CRM suite; its ticket module is not primarily a defect tracker.
+- E-commerce (×1): not an answer: A category of business activity, not a named system.
+- Easy8 (×1): not an answer: No known bug tracker by this name.
+- Edit conflict (×1): not an answer: A concurrency concept, not a named system.
+- Email (×1): not an answer: A communication medium, not a bug tracker.
+- Facebook (×1): not an answer: A social network, not a defect tracker.
+- Faveo Helpdesk (×1): **to the Inbox** as Faveo Helpdesk (heisenbug): A named open-source PHP helpdesk system that tracks support tickets and issues.
+- Feed Readers (×1): not an answer: A category of software for reading feeds, not a bug tracker.
+- File Transfer (×1): not an answer: A generic activity or category, not a named system.
+- Flat file (×1): not an answer: A data storage format, not a bug tracker.
+- Forgejo (×1): **to the Inbox** as Forgejo (leak): A self-hostable Git forge (Gitea fork) with a built-in issue tracker.
+- Form based (×1): not an answer: A generic description of an interface style, not a named system.
+- Fossil (×1): **to the Inbox** as Fossil (race): A distributed version control system that includes a built-in bug tracker and ticketing.
+- Frappe Helpdesk (×1): **to the Inbox** as Frappe Helpdesk (heisenbug): A named open-source helpdesk ticketing system built on the Frappe framework.
+- Free software (×1): not an answer: A philosophy or category of software, not a named system.
+- FreeBSD (×1): not an answer: An operating system; it uses separate bug trackers, but is not one itself.
+- FreeScout (×1): **to the Inbox** as FreeScout (heisenbug): A named open-source help desk and ticketing system for tracking customer issues.
+- Full-text search (×1): not an answer: A search technique, not a named system.
+- FusionForge (×1): **to the Inbox** as FusionForge (heisenbug): A named collaborative development forge (SourceForge fork) that includes a tracker module for bugs.
+- GLPI (×1): **to the Inbox** as GLPI (leak): A named open-source IT service management system with a helpdesk module for tracking incidents and issues.
+- GPL (×1): not an answer: A software license, not a bug tracker.
+- GPLv2 (×1): not an answer: A software license, not a bug tracker.
+- GUI (×1): not an answer: A type of user interface, not a named system.
+- Gantt charts (×1): not an answer: A chart type for project scheduling, not a defect tracking system.
+- Genealogy (×1): not an answer: A field of study about family descent, not software.
+- Git (×1): not an answer: A distributed version control system; it does not record and track defect reports.
+- GitHub (×1): **to the Inbox** as GitHub (npe): GitHub Issues is a hosted system for recording, assigning, and tracking bug reports.
+- GitKraken (×1): not an answer: A Git client GUI, not an issue or bug tracker.
+- GitLab (×1): **to the Inbox** as GitLab (leak): GitLab includes issue tracking for bugs, hosted or self-hosted.
+- Gitee (×1): **to the Inbox** as Gitee (race): Gitee is a code hosting platform with built-in issue tracking for defects.
+- Glitch (×1): not an answer: An online coding platform and remixing site, not a bug tracker.
+- GlitchTip (×1): **to the Inbox** as GlitchTip (heisenbug): Open-source error tracker that groups exceptions into assignable issues, Sentry-compatible.
+- Google (×1): not an answer: A company name; its issue tracker is not named just Google.
+- Google Moderator (×1): not an answer: A question-and-voting tool for public Q&A, not defect tracking.
+- Groupware (×1): not an answer: A generic software category, not a named system.
+- HP Quality Center (×1): **to the Inbox** as HP Quality Center (race): HP's test and defect management tool, which included defect tracking.
+- Health and Fitness (×1): not an answer: A software category or app genre, not a bug tracker.
+- Helix ALM (×1): **to the Inbox** as Helix ALM (heisenbug): Perforce's application lifecycle management tool with defect tracking.
+- Help desk software (×1): not an answer: A generic category, not a named system.
+- Helpdesk (×1): not an answer: A generic term for support desks, not a named defect tracker.
+- Hewlett-Packard (×1): not an answer: A company name, not a software system.
+- Hibernate (×1): not an answer: A Java object-relational mapping framework, not a bug tracker.
+- Identity Management (×1): not an answer: A generic security discipline, not a named system.
+- Indexed (×1): not an answer: Not a named software system.
+- IntelliJ IDEA (×1): not an answer: A Java IDE, not a defect tracker.
+- Internet of Things (×1): not an answer: A technology concept, not software.
+- Inventory Management (×1): not an answer: A generic business software category, not a bug tracker.
+- JSTOR (×1): not an answer: An academic journal archive, not defect tracking software.
+- Java (×1): not an answer: A programming language, not a bug tracker.
+- JavaScript (×1): not an answer: A programming language, not a bug tracker.
+- JetBrains (×1): not an answer: A company; its tracker YouTrack is a separate product, and the bare name isn't one.
+- KB (×1): not an answer: Generic term for knowledge base, not a named bug tracker.
+- Kayako (×1): not an answer: Helpdesk and support-ticket software, not primarily a defect tracker.
+- Kerberos (×1): not an answer: A network authentication protocol.
+- Kotlin (×1): not an answer: A programming language.
+- LDAP (×1): not an answer: A directory access protocol.
+- LGPL (×1): not an answer: A software license.
+- Learning and Courses (×1): not an answer: Not a named software system.
+- Libredesk (×1): not an answer: Customer support and helpdesk software, not a defect tracker.
+- License (×1): not an answer: Generic term, not a bug tracker.
+- Linux (×1): not an answer: An operating system kernel.
+- Loggly (×1): not an answer: A log management service, not a defect tracker.
+- Lucene (×1): not an answer: A search library.
+- Luciq (×1): **to the Inbox** as Luciq (heisenbug): Mobile bug-reporting and in-app feedback platform, formerly Instabug, that records and tracks defect reports.
+- MIT (×1): not an answer: A software license.
+- MPL (×1): not an answer: A software license.
+- Manufacturing (×1): not an answer: Not a named software system.
+- MariaDB (×1): not an answer: A database server.
+- Media Management (×1): not an answer: Not a named software system.
+- Media Streaming (×1): not an answer: Not a named software system.
+- MediaWiki (×1): not an answer: A wiki engine, not a bug tracker.
+- Mercurial (×1): not an answer: A version control system.
+- Mercury Interactive (×1): not an answer: A former company, not a software system; its Quality Center product is the tracker.
+- Microsoft (×1): not an answer: A company, not a bug tracking system.
+- Microsoft 365 (×1): not an answer: A productivity suite, not a defect tracker.
+- Microsoft Dynamics CRM (×1): not an answer: A customer relationship management product, not a defect tracker.
+- Microsoft Excel (×1): not an answer: A spreadsheet application.
+- Microsoft SQL Server (×1): not an answer: A relational database server.
+- Miscellaneous (×1): not an answer: A generic category, not a named system.
+- Mobile Web (×1): not an answer: A general concept, not a named bug tracker.
+- Mobile web (×1): not an answer: A general concept, not a named bug tracker.
+- MongoDB (×1): not an answer: A document database.
+- Monotone (×1): not an answer: A version control system, not a defect tracker.
+- Mozilla Foundation (×1): not an answer: An organization; its tracker is Bugzilla, not the foundation itself.
+- MySQL (×1): not an answer: A relational database system.
+- Mylyn (×1): **to the Inbox** as Mylyn (leak): An Eclipse task-management framework that connects to and tracks bugs in systems like Bugzilla and JIRA.
+- NET (×1): not an answer: Ambiguous and, as .NET, a software framework rather than a tracker.
+- Network Utilities (×1): not an answer: A generic category, not a named system.
+- Networked Help Desk (×1): not an answer: Unsure whether this is a known, named issue-tracking system.
+- Next Time Tracking (×1): not an answer: Not a recognised named bug tracker.
+- Node.js (×1): not an answer: A JavaScript runtime environment.
+- Note-taking & Editors (×1): not an answer: A generic category, not a named system.
+- OAuth (×1): not an answer: An authorization protocol.
+- OSDN (×1): not an answer: A software hosting platform, not primarily a bug tracker.
+- OSS through Java (×1): not an answer: Not a recognised named bug tracker.
+- OTRS (×1): **to the Inbox** as OTRS (race): Open Ticket Request System, a ticketing system used to record and track issues.
+- Office Suites (×1): not an answer: A generic category, not a named system.
+- Open Software License (×1): not an answer: A software license, not a tracker.
+- OpenID (×1): not an answer: OpenID is an authentication standard, not a bug tracker.
+- OpenProject (×1): **to the Inbox** as OpenProject (leak): OpenProject is an open-source project management tool with built-in issue and bug tracking.
+- OpenText Quality Center (×1): **to the Inbox** as OpenText Quality Center (race): Quality Center (formerly HP Quality Center, now OpenText ALM) includes defect tracking for test management.
+- Oracle (×1): not an answer: Oracle is a company name, not a named defect-tracking system.
+- Oracle Database (×1): not an answer: Oracle Database is a relational database, not a bug tracker.
+- PDF (×1): not an answer: PDF is a document file format.
+- PHP (×1): not an answer: PHP is a programming language.
+- Password Managers (×1): not an answer: Password managers are a category of software, not a named system.
+- Pastebins (×1): not an answer: Pastebins are a category of text-sharing sites, not bug trackers.
+- Perforce (×1): not an answer: Perforce is primarily known as a version control system and company, and the bug tracker (Helix ALM) is not the usual referent.
+- Perforce Software (×1): not an answer: Perforce Software is a company name, not a named bug tracker.
+- Perl (×1): not an answer: Perl is a programming language.
+- Personal Dashboards (×1): not an answer: Personal dashboards are a generic UI concept, not a named system.
+- Phabricator (×1): **to the Inbox** as Phabricator (leak): Phabricator included the Maniphest bug and task tracker alongside code review tools.
+- Photo Galleries (×1): not an answer: Photo galleries are a generic category, not a bug tracker.
+- Polls and Events (×1): not an answer: Polls and events are generic features, not a named bug tracker.
+- PostgreSQL (×1): not an answer: PostgreSQL is a relational database system with no defect tracking function.
+- Proprietary (×1): not an answer: Proprietary is a licensing adjective, not a named system.
+- Public key cryptography (×1): not an answer: Public key cryptography is a technique, not a bug tracker.
+- Python (×1): not an answer: Python is a programming language.
+- Qt5 (×1): not an answer: Qt5 is a GUI framework, though Qt's separate JIRA instance is the tracker.
+- REST (×1): not an answer: REST is an architectural style for web APIs.
+- RSS (×1): not an answer: RSS is a web feed format.
+- Razor (×1): not an answer: Razor is a markup syntax for ASP.NET views, not a bug tracker.
+- Recipe Management (×1): not an answer: Recipe management is a generic application category, not a bug tracker.
+- Remote Access (×1): not an answer: A general concept, not a defect-tracking system.
+- Resource Planning (×1): not an answer: A general business concept, not a defect-tracking system.
+- Ruby (×1): not an answer: A programming language, not a bug tracker.
+- Ruby on Rails (×1): not an answer: A web framework, not a bug tracker.
+- SAML (×1): not an answer: An authentication standard, not a bug tracker.
+- SOAP (×1): not an answer: A messaging protocol, not a bug tracker.
+- SQL Server (×1): not an answer: A database system, not a bug tracker.
+- SQL Server Express (×1): not an answer: A database edition, not a bug tracker.
+- SQLite (×1): not an answer: An embedded database, not a bug tracker.
+- SSO (×1): not an answer: An authentication approach, not a bug tracker.
+- SaaS (×1): not an answer: A delivery model, not a bug tracker.
+- SaaS -only (×1): not an answer: A delivery model description, not a bug tracker.
+- Search Engines (×1): not an answer: A category of software, not a bug tracker.
+- Self-hosting Solutions (×1): not an answer: A category, not a named bug tracker.
+- Shibboleth (×1): not an answer: A single sign-on system, not a bug tracker.
+- Software (×1): not an answer: Too generic to name a bug tracker.
+- Software Development (×1): not an answer: A general field, not a bug tracker.
+- Source Code (×1): not an answer: A generic concept, not a bug tracker.
+- Source code (×1): not an answer: A generic concept, not a bug tracker.
+- SourceForge (×1): **to the Inbox** as SourceForge (npe): A hosting platform that includes built-in bug and ticket trackers for projects.
+- StarTeam (×1): **to the Inbox** as StarTeam (leak): A commercial ALM tool from Borland (now Micro Focus) that includes change request and defect tracking.
+- Static Site Generators (×1): not an answer: A category of tools, not a bug tracker.
+- Subversion (×1): not an answer: A version control system, not a bug tracker.
+- Support ticket (×1): not an answer: A generic concept, not a named software system.
+- Supportworks (×1): not an answer: Primarily a help desk and service management tool, and it is unclear it is a defect tracker.
+- Surround SCM (×1): not an answer: It is a version control system, not a defect or issue tracker.
+- Sybase (×1): not an answer: It is a database vendor, not a bug tracking system.
+- Syncfusion (×1): not an answer: It is a UI component vendor, not a bug tracking system.
+- SysAid (×1): **to the Inbox** as SysAid (race): It is an IT service management product whose ticketing module records and tracks issues.
+- SysAid Technologies (×1): not an answer: This names the vendor company rather than the software system.
+- System (×1): not an answer: It is a generic word, not a named bug tracking system.
+- TeamForge (×1): **to the Inbox** as TeamForge (heisenbug): CollabNet TeamForge includes a tracker module for recording and assigning defects and issues.
+- Teamwork (×1): not an answer: It is primarily a project management tool, not a dedicated bug tracker.
+- Ticketing (×1): not an answer: It is a generic term, not a named software system.
+- Tiki Wiki CMS Groupware (×1): not an answer: It is a wiki and CMS whose tracker feature is incidental, not a dedicated bug tracker.
+- Time Tracking (×1): not an answer: It is a generic activity, not a named bug tracking system.
+- Travel Organization (×1): not an answer: It is unrelated to bug tracking.
+- Trello (×1): not an answer: It is a general kanban board, not a dedicated bug tracker.
+- Twitter (×1): not an answer: It is a social media platform, not a bug tracker.
+- Two-factor (×1): not an answer: It is an authentication method, not a bug tracking system.
+- Twproject (×1): not an answer: It is a project management tool, and I am unsure it is a dedicated bug tracker.
+- URL Shorteners (×1): not an answer: It is a category of web services, not a bug tracker.
+- VSS (×1): not an answer: Visual SourceSafe is a version control system, not a bug tracker.
+- Vault Sourcegear (×1): not an answer: Vault is a version control system, not a bug tracker.
+- Video Surveillance (×1): not an answer: It is unrelated to bug tracking.
+- Visual Intercept (×1): not an answer: I am unsure this is a known bug tracking system.
+- Visual Studio (×1): not an answer: It is an IDE, not a dedicated bug tracking system.
+- Web (×1): not an answer: It is a generic term, not a named bug tracking system.
+- Web Servers (×1): not an answer: It is a category of software, not a bug tracker.
+- Windows (×1): not an answer: It is an operating system, not a bug tracker.
+- Wrike (×1): not an answer: Wrike is a work-management platform whose issue tracking is secondary to project management, so it is not clearly a bug tracker.
+- XML (×1): not an answer: XML is a markup language, not a software system for tracking defects.
+- XMLRPC (×1): not an answer: XML-RPC is a remote procedure call protocol, not a defect-tracking system.
+- XMPP (×1): not an answer: XMPP is a messaging protocol, not a defect-tracking system.
+- XWiki (×1): not an answer: XWiki is a wiki platform; its issue management is an add-on rather than its defining purpose.
+- Xapian (×1): not an answer: Xapian is a search engine library, not a defect-tracking system.
+- Zammad (×1): not an answer: Zammad is a customer support ticketing system rather than a defect tracker.
+- iOS (×1): not an answer: iOS is a mobile operating system, not a defect-tracking system.
+- iPhone (×1): not an answer: iPhone is a hardware device, not a defect-tracking system.
+- macOS (×1): not an answer: macOS is a desktop operating system, not a defect-tracking system.

@@ -1,0 +1,1844 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## computational-geometry-algorithm · Name a computational geometry algorithm
+- 2D computer graphics · ×1
+- 3D reconstruction · ×1
+- A hybrid BFGS-Like method · ×1
+- A hybrid HS–LS conjugate · ×1
+- A* search algorithm · ×1
+- A-law algorithm · ×1
+- AC-3 algorithm · ×1
+- ACM Computing Classification System · ×1
+- ACM Computing Surveys · ×1
+- ACM Transactions on Graphics · ×1
+- ACORN generator · ×1
+- AKS primality test · ×1
+- Absolute · ×1
+- Abstract · ×1
+- Abstract algebra · ×1
+- Access control · ×1
+- Accessibility · ×1
+- Acta Informatica · ×1
+- Actor-critic algorithm · ×1
+- AdaBoost · ×1
+- Adaptive Huffman coding · ×1
+- Adaptive histogram equalization · ×1
+- Adaptive replacement cache · ×1
+- Adaptive-additive algorithm · ×1
+- Addition-chain exponentiation · ×1
+- Adler-32 · ×1
+- Advanced Encryption Standard · ×1
+- Advances in Geometry · ×1
+- Aharonov–Jones–Landau algorithm · ×1
+- Aho–Corasick string matching algorithm · ×1
+- Algebra Linear algebra · ×1
+- Algebra of physical space · ×1
+- Algebraic · ×1
+- Algebraic Arithmetic · ×1
+- Algebraic Numerical-Algebraic · ×1
+- Algebraic geometry · ×1
+- Algebraic structures · ×1
+- Algorithm Implementation · ×1
+- Algorithm X · ×1
+- Algorithm design · ×1
+- Algorithm engineering · ×1
+- Algorithmic efficiency · ×1
+- Algorithmica · ×1
+- Algorithms · ×1
+- Algorithms and algorithmic paradigms · ×1
+- Algorithms for Recovery and Isolation Exploiting Semantics · ×1
+- Algorithms for calculating variance · ×1
+- Almeida–Pineda recurrent backpropagation · ×1
+- Alpha max plus beta min algorithm · ×1
+- AlphaDev · ×1
+- AlphaEvolve · ×1
+- AlphaGo Zero · ×1
+- AlphaTensor · ×1
+- AlphaZero · ×1
+- Alpha–beta pruning · ×1
+- Alternating decision tree · ×1
+- Altitude · ×1
+- Ambient occlusion · ×1
+- Amortized analysis · ×1
+- Amplitude amplification · ×1
+- Analysis · ×1
+- Analysis of algorithms · ×1
+- Analytic · ×1
+- Analytical mechanics · ×1
+- Analytical mechanics Lagrangian · ×1
+- Animation · ×1
+- Ant colony optimization · ×1
+- Ant colony optimization algorithms · ×1
+- Apollonius · ×1
+- Application security · ×1
+- Applied computing · ×1
+- Approximate counting algorithm · ×1
+- Approximation algorithm · ×1
+- Approximation theory · ×1
+- Apriori algorithm · ×1
+- Arbitrary-precision arithmetic · ×1
+- Archimedes · ×1
+- Arithmetic · ×1
+- Arithmetic and diophantine geometry · ×1
+- Arithmetic coding · ×1
+- Arnoldi iteration · ×1
+- Ars Combinatoria · ×1
+- Artificial General Intelligence · ×1
+- Artificial intelligence · ×1
+- Artificial intelligence Automated theorem proving · ×1
+- Artificial intelligence algorithms · ×1
+- Aryabhata · ×1
+- Association learning · ×1
+- Association rule learning · ×1
+- Associative array · ×1
+- Asymmetric · ×1
+- Atiyah Gromov · ×1
+- Audio help · ×1
+- Automata theory · ×1
+- Automated planning and scheduling · ×1
+- Automated reasoning · ×1
+- Automated theorem proving · ×1
+- Average-linkage clustering · ×1
+- Axiomatic system · ×1
+- B-splines · ×1
+- BCH Codes · ×1
+- BCJR algorithm · ×1
+- BFGS method · ×1
+- BHT algorithm · ×1
+- BKM algorithm · ×1
+- Baby-step giant-step · ×1
+- Backpropagation · ×1
+- Backtracking · ×1
+- Backward Euler method · ×1
+- Backward chaining · ×1
+- Bailey–Borwein–Plouffe formula · ×1
+- Baillie–PSW primality test · ×1
+- Banker's algorithm · ×1
+- Barnes–Hut simulation · ×1
+- Basic Local Alignment Search Tool · ×1
+- Basin-hopping · ×1
+- Baudhayana · ×1
+- Baum–Welch algorithm · ×1
+- Bayes' theorem · ×1
+- Bayesian optimization · ×1
+- Bayesian statistics · ×1
+- Bead sort · ×1
+- Beam search · ×1
+- Beam stack search · ×1
+- Bees algorithm · ×1
+- Belief propagation · ×1
+- Bellman–Ford algorithm · ×1
+- Benson's algorithm · ×1
+- Berkeley algorithm · ×1
+- Berlekamp's root finding algorithm · ×1
+- Berlekamp–Massey algorithm · ×1
+- Bernstein–Vazirani algorithm · ×1
+- Best bin first · ×1
+- Best-first search · ×1
+- Biconjugate gradient method · ×1
+- Bicubic interpolation · ×1
+- Bidirectional search · ×1
+- Big data · ×1
+- Bilinear interpolation · ×1
+- Binary GCD algorithm · ×1
+- Binary search · ×1
+- Binary search algorithm · ×1
+- Binary search tree · ×1
+- Binary space partitioning · ×1
+- Binary splitting · ×1
+- Bio-inspired methods · ×1
+- Bioinformatics · ×1
+- Biologically-inspired computing · ×1
+- Birkhoff interpolation · ×1
+- Bisection method · ×1
+- Bitap algorithm · ×1
+- Bitonic sorter · ×1
+- Bitonic tour · ×1
+- Blind deconvolution · ×1
+- Block Truncation Coding · ×1
+- Block nested loop · ×1
+- Bloom Filter · ×1
+- Blossom algorithm · ×1
+- Blowfish · ×1
+- Bluestein's FFT algorithm · ×1
+- Blum Blum Shub · ×1
+- Bogosort · ×1
+- Boolean algebra · ×1
+- Boolean function · ×1
+- Boolean operations on polygons · ×1
+- Boolean satisfiability problem · ×1
+- Boosting · ×1
+- Booth's multiplication algorithm · ×1
+- Bootstrap aggregating · ×1
+- Borwein's algorithm · ×1
+- Borůvka's algorithm · ×1
+- Boson sampling · ×1
+- Bounding sphere · ×1
+- Bounding volume · ×1
+- Boyer–Moore string-search algorithm · ×1
+- Boyer–Moore–Horspool algorithm · ×1
+- Brahmagupta · ×1
+- Branch and bound · ×1
+- Branch and cut · ×1
+- Branches · ×1
+- Breadth-first search · ×1
+- Bregman divergence · ×1
+- Brent's algorithm · ×1
+- Bresenham's line algorithm · ×1
+- Bron–Kerbosch algorithm · ×1
+- BrownBoost · ×1
+- Bruss algorithm · ×1
+- Brute-force search · ×1
+- Bruun's FFT algorithm · ×1
+- Brzozowski's algorithm · ×1
+- Bubble sort · ×1
+- Buchberger's algorithm · ×1
+- Bucket sort · ×1
+- Buddy memory allocation · ×1
+- Bug Debugging · ×1
+- Bug algorithm · ×1
+- Bully algorithm · ×1
+- Burrows–Wheeler transform · ×1
+- Burstsort · ×1
+- Buzen's algorithm · ×1
+- Byte pair encoding · ×1
+- Byte-pair encoding · ×1
+- Bézier curves · ×1
+- C3 linearization · ×1
+- C4.5 algorithm · ×1
+- CHS conversion · ×1
+- CN2 algorithm · ×1
+- CYK algorithm · ×1
+- Cache algorithms · ×1
+- Calculus · ×1
+- Cannon's algorithm · ×1
+- Canny edge detector · ×1
+- Canonical LR parser · ×1
+- Canopy clustering algorithm · ×1
+- Cantor–Zassenhaus algorithm · ×1
+- Category · ×1
+- Category Mathematics portal / outline / topics list · ×1
+- Category theory · ×1
+- Category:Graph algorithms · ×1
+- Category:History of geometry · ×1
+- Cellular automata · ×1
+- Centroid · ×1
+- Centroidal Voronoi tessellation · ×1
+- ChaCha20 · ×1
+- ChaCha20 updated variant of Salsa20 · ×1
+- Chaff algorithm · ×1
+- Chain matrix multiplication · ×1
+- Chaitin's algorithm · ×1
+- Chakravala method · ×1
+- Chandra–Toueg consensus algorithm · ×1
+- Chandy–Lamport algorithm · ×1
+- Chaos theory · ×1
+- Charles E. Leiserson · ×1
+- Chemistry · ×1
+- Cheney's algorithm · ×1
+- Cheney's copying algorithm · ×1
+- Chien search · ×1
+- Chinese whispers · ×1
+- Cholesky decomposition · ×1
+- Chomsky normal form · ×1
+- Christofides algorithm · ×1
+- Chudnovsky algorithm · ×1
+- Cipolla's algorithm · ×1
+- Circular · ×1
+- Circular Reuleaux · ×1
+- Circumference · ×1
+- Classical · ×1
+- Classical algebraic geometry · ×1
+- Classification · ×1
+- Clifford Stein · ×1
+- Clifford algebra · ×1
+- Clifford analysis · ×1
+- Clifford analysis Clifford algebra · ×1
+- Clipping · ×1
+- Clock synchronization · ×1
+- Clock with Adaptive Replacement · ×1
+- Closest pair of points · ×1
+- Closest pair of points problem · ×1
+- Closest pair problem · ×1
+- Cloud computing · ×1
+- Clustering · ×1
+- Clustering algorithms · ×1
+- Cocke–Younger–Kasami algorithm · ×1
+- Cocktail shaker sort · ×1
+- Code-excited linear prediction · ×1
+- Coding theory · ×1
+- Coin graph · ×1
+- Collision detection · ×1
+- Collision problem · ×1
+- Coloring algorithm · ×1
+- Comb sort · ×1
+- Combination · ×1
+- Combinatorial algorithms · ×1
+- Combinatorial computational geometry topics · ×1
+- Combinatorial optimization · ×1
+- Combinatorics · ×1
+- Communications of the ACM · ×1
+- Commutative · ×1
+- Compiler · ×1
+- Compiler Compiler theory · ×1
+- Compiler theory · ×1
+- Complete-linkage clustering · ×1
+- Complex analysis · ×1
+- Computability theory · ×1
+- Computation of π · ×1
+- Computational · ×1
+- Computational Geometry · ×1
+- Computational Geometry Lab · ×1
+- Computational Geometry Pages · ×1
+- Computational biology · ×1
+- Computational biology Bioinformatics · ×1
+- Computational chemistry · ×1
+- Computational complexity · ×1
+- Computational complexity theory · ×1
+- Computational engineering · ×1
+- Computational finance · ×1
+- Computational geometry · ×1
+- Computational group theory · ×1
+- Computational healthcare · ×1
+- Computational information geometry · ×1
+- Computational intelligence · ×1
+- Computational learning theory · ×1
+- Computational linguistics · ×1
+- Computational logic · ×1
+- Computational mathematics · ×1
+- Computational medicine · ×1
+- Computational neuroscience · ×1
+- Computational number theory · ×1
+- Computational physics · ×1
+- Computational problem · ×1
+- Computational science · ×1
+- Computational social science · ×1
+- Computational statistics · ×1
+- Computational topology · ×1
+- Computer Aided Geometric Design · ×1
+- Computer Graphics World · ×1
+- Computer Graphics and Applications · ×1
+- Computer Vision · ×1
+- Computer Vision Grabcut based on Graph cuts · ×1
+- Computer algebra · ×1
+- Computer architecture · ×1
+- Computer architecture Microarchitecture · ×1
+- Computer engineering · ×1
+- Computer graphics · ×1
+- Computer graphics algorithms · ×1
+- Computer memory · ×1
+- Computer programming · ×1
+- Computer representation of surfaces · ×1
+- Computer science · ×1
+- Computer vision · ×1
+- Computer-aided design · ×1
+- Computing in Geometry and Topology · ×1
+- Computing platform · ×1
+- Concepts · ×1
+- Concurrency · ×1
+- Concurrent computing · ×1
+- Cone tracing · ×1
+- Conformal · ×1
+- Congruence · ×1
+- Congruence of squares · ×1
+- Conjugate gradient · ×1
+- Conjugate gradient method · ×1
+- Conjugate gradient methods · ×1
+- Connected-component labeling · ×1
+- Consensus · ×1
+- Constraint algorithm · ×1
+- Constraint programming · ×1
+- Constraint satisfaction · ×1
+- Constraint satisfaction Constraint programming · ×1
+- Constructing skill trees · ×1
+- Constructive · ×1
+- Context tree weighting · ×1
+- Contour lines · ×1
+- Control flow · ×1
+- Control method · ×1
+- Control theory · ×1
+- Convex Hull · ×1
+- Convex hull · ×1
+- Convex hull algorithms · ×1
+- Convex hull of a simple polygon · ×1
+- Cooley–Tukey FFT algorithm · ×1
+- Coordinate system · ×1
+- Coppersmith–Winograd algorithm · ×1
+- Counting sort · ×1
+- Crank–Nicolson method · ×1
+- Criss-cross algorithm · ×1
+- Cristian's algorithm · ×1
+- Cross-entropy method · ×1
+- Cryptographic hash functions · ×1
+- Cryptographically secure pseudo-random number generators · ×1
+- Cryptography · ×1
+- Cubic interpolation · ×1
+- Curve Geodesic · ×1
+- Curve fitting · ×1
+- Cuthill–McKee algorithm · ×1
+- Cutting-plane method · ×1
+- Cyber-physical system · ×1
+- Cyberwarfare · ×1
+- Cycle sort · ×1
+- Cyclic redundancy check · ×1
+- Cylinder · ×1
+- Czech Republic · ×1
+- DDA line algorithm · ×1
+- DPLL algorithm · ×1
+- Daitch–Mokotoff Soundex · ×1
+- Damerau–Levenshtein distance · ×1
+- Damm algorithm · ×1
+- Dancing Links · ×1
+- Dantzig–Wolfe decomposition · ×1
+- Data Encryption Standard · ×1
+- Data compression · ×1
+- Data mining · ×1
+- Data science · ×1
+- Data science Big data · ×1
+- Data structure · ×1
+- Data structures · ×1
+- Database · ×1
+- Database Database management · ×1
+- Database management · ×1
+- Database theory · ×1
+- Davis–Putnam algorithm · ×1
+- Davis–Putnam–Logemann–Loveland algorithm · ×1
+- De Boor algorithm · ×1
+- Debugging · ×1
+- Decision Trees · ×1
+- Decision Trees C4.5 algorithm · ×1
+- Decision sciences · ×1
+- Decision sciences Game theory · ×1
+- Decision support · ×1
+- Decision tree learning · ×1
+- Deep learning · ×1
+- Dekker's algorithm · ×1
+- Delaunay triangulation · ×1
+- Delayed column generation · ×1
+- Delta encoding · ×1
+- Demo as Flash swf · ×1
+- Demon algorithm · ×1
+- Dependability · ×1
+- Depth-first search · ×1
+- Descartes · ×1
+- Detection of Process Termination Dijkstra-Scholten algorithm · ×1
+- Deutsch–Jozsa algorithm · ×1
+- Diagonal · ×1
+- Diameter · ×1
+- Dice's coefficient · ×1
+- Dictionary coders · ×1
+- Dictionary coders Byte pair encoding · ×1
+- Difference map algorithm · ×1
+- Differentiable computing · ×1
+- Differential · ×1
+- Differential Riemannian · ×1
+- Differential equation · ×1
+- Differential equations · ×1
+- Differential equations Ordinary differential equations · ×1
+- Differential evolution · ×1
+- Differential forms · ×1
+- Differential geometry · ×1
+- Differential geometry Differential forms · ×1
+- Differential geometry and topology · ×1
+- Differential geometry topics · ×1
+- Diffie–Hellman key exchange · ×1
+- Diffusion map · ×1
+- Digital art · ×1
+- Digital geometry · ×1
+- Digital image processing · ×1
+- Digital library · ×1
+- Digital marketing · ×1
+- Digital signal processing · ×1
+- Digital signatures · ×1
+- Dijkstra's algorithm · ×1
+- Dijkstra-Scholten algorithm · ×1
+- Dimension · ×1
+- Dimension 2D · ×1
+- Dimensionality reduction · ×1
+- Dinic's algorithm · ×1
+- Diophantine · ×1
+- Diophantine geometry · ×1
+- Discrete · ×1
+- Discrete & Computational Geometry · ×1
+- Discrete Fourier transform · ×1
+- Discrete Green's theorem · ×1
+- Discrete differential · ×1
+- Discrete geometry · ×1
+- Discrete logarithm · ×1
+- Discrete mathematics · ×1
+- Discrete mathematics Graph theory · ×1
+- Discrete/Combinatorial Digital · ×1
+- Distance · ×1
+- Distributed · ×1
+- Distributed algorithm · ×1
+- Distributed computing · ×1
+- Distributed database · ×1
+- Distributed systems · ×1
+- Distributions · ×1
+- Dithering · ×1
+- Dithering and half-toning Error diffusion · ×1
+- Divide and conquer · ×1
+- Division algorithms · ×1
+- Dixon's algorithm · ×1
+- Document management · ×1
+- Dodecahedron · ×1
+- Domain-specific language · ×1
+- Dominance-based rough set approach · ×1
+- Doomsday algorithm · ×1
+- Double Metaphone · ×1
+- Double dabble · ×1
+- Dynamic Markov compression · ×1
+- Dynamic Programming · ×1
+- Dynamic convex hull · ×1
+- Dynamic programming · ×1
+- Dynamic time warping · ×1
+- Dynamic window approach · ×1
+- Dynamical systems · ×1
+- Dynamical systems Chaos theory · ×1
+- E-commerce · ×1
+- ESC algorithm · ×1
+- Earley parser · ×1
+- Earliest deadline first scheduling · ×1
+- Easter algorithms · ×1
+- Eclat algorithm · ×1
+- Edge computing · ×1
+- Edmonds' algorithm · ×1
+- Edmonds–Karp algorithm · ×1
+- Educational technology · ×1
+- Educational technology Gamification · ×1
+- Effective · ×1
+- Eigenvalue algorithms · ×1
+- Electronic design automation · ×1
+- Electronic publishing · ×1
+- Electronic voting · ×1
+- Elementary · ×1
+- Elevator algorithm · ×1
+- Ellipsoid method · ×1
+- Elliptic · ×1
+- Elliptic curve · ×1
+- Elliptic curve cryptography · ×1
+- Elliptic-curve Diffie–Hellman · ×1
+- Embedded Zerotree Wavelet · ×1
+- Embedded system · ×1
+- Engineering mathematics · ×1
+- Ensemble learning · ×1
+- Enterprise information · ×1
+- Enterprise software · ×1
+- Entropy coding with known entropy characteristics · ×1
+- Entropy encoding · ×1
+- Error detection and correction · ×1
+- Error diffusion · ×1
+- Error-driven learning · ×1
+- Espresso heuristic logic minimizer · ×1
+- Estimation Theory · ×1
+- Euclid's Elements · ×1
+- Euclidean · ×1
+- Euclidean algorithm · ×1
+- Euclidean distance transform · ×1
+- Euclidean geometry · ×1
+- Euclidean minimum spanning tree · ×1
+- Euclidean shortest path · ×1
+- Euclidean space · ×1
+- Euler integration · ×1
+- Euler method · ×1
+- Evolution strategy · ×1
+- Evolutionary computation · ×1
+- Evolutionary multimodal optimization · ×1
+- Exact cover · ×1
+- Exact cover problem · ×1
+- Expectation-maximization algorithm · ×1
+- Expectation–maximization algorithm · ×1
+- Expectiminimax · ×1
+- Exponential backoff · ×1
+- Exponential-Golomb coding · ×1
+- Exponentiating by squaring · ×1
+- Extended Euclidean algorithm · ×1
+- Extended reality · ×1
+- Extended reality augmented · ×1
+- Exterior · ×1
+- Extrapolation · ×1
+- Eytzinger binary search · ×1
+- FLAME clustering · ×1
+- FP-growth algorithm · ×1
+- Fair-share scheduling · ×1
+- False nearest neighbor algorithm · ×1
+- False position method · ×1
+- Farthest pair of points · ×1
+- Fast Cosine Transform algorithms · ×1
+- Fast Efficient & Lossless Image Compression System · ×1
+- Fast Fourier transform · ×1
+- Fast folding algorithm · ×1
+- Fast multipole method · ×1
+- Fast-clipping · ×1
+- Faugère F4 algorithm · ×1
+- Fault tolerance · ×1
+- Featherstone's algorithm · ×1
+- Feature detection · ×1
+- Features · ×1
+- Federated learning · ×1
+- Fenwick tree · ×1
+- Fermat primality test · ×1
+- Fermat's factorization method · ×1
+- Feynman integral · ×1
+- Fibonacci coding · ×1
+- Fibonacci numbers · ×1
+- Fibonacci search technique · ×1
+- Field theory · ×1
+- Field theory Classical · ×1
+- Films about mathematicians · ×1
+- Filtered back-projection · ×1
+- Finite difference method · ×1
+- Finite element analysis · ×1
+- Fisher–Yates shuffle · ×1
+- Fitness proportionate selection · ×1
+- Fixed-radius near neighbors · ×1
+- Flashsort · ×1
+- Fletcher's checksum · ×1
+- Flood fill · ×1
+- Flow networks · ×1
+- Floyd's cycle-finding algorithm · ×1
+- Floyd–Steinberg dithering · ×1
+- Floyd–Warshall algorithm · ×1
+- Force-based algorithms · ×1
+- Ford–Fulkerson algorithm · ×1
+- Formal language · ×1
+- Formal methods · ×1
+- Formal semantics · ×1
+- Formal verification · ×1
+- Formulas in Riemannian geometry · ×1
+- Formulas in elementary geometry · ×1
+- Forward chaining · ×1
+- Forward error correction · ×1
+- Forward–backward algorithm · ×1
+- Foundations · ×1
+- Foundations of geometry · ×1
+- Fourier analysis · ×1
+- Fowler–Noll–Vo hash function · ×1
+- Fractal compression · ×1
+- Franco P. Preparata · ×1
+- Frank–Wolfe algorithm · ×1
+- Freivalds' algorithm · ×1
+- Fréchet distance · ×1
+- Function representation · ×1
+- Functional analysis · ×1
+- Functional analysis Operator algebra · ×1
+- Fundamental Concepts · ×1
+- Further information · ×1
+- Fuzzy c-means · ×1
+- Fuzzy clustering · ×1
+- Fáry's theorem · ×1
+- Fürer's algorithm · ×1
+- G. T. Toussaint · ×1
+- GLR parser · ×1
+- Gale–Shapley algorithm · ×1
+- Game play · ×1
+- Game theory · ×1
+- Game-tree search · ×1
+- Gamification · ×1
+- Garbage collectors · ×1
+- Gauge theory · ×1
+- Gaussian elimination · ×1
+- Gauss–Jordan elimination · ×1
+- Gauss–Legendre algorithm · ×1
+- Gauss–Newton algorithm · ×1
+- Gauss–Seidel method · ×1
+- Gene expression programming · ×1
+- General Problem Solver · ×1
+- General number field sieve · ×1
+- Generalised Hough transform · ×1
+- Generalized · ×1
+- Generalized Hebbian algorithm · ×1
+- Generational garbage collector · ×1
+- Genetic Algorithm for Rule Set Production · ×1
+- Genetic algorithm · ×1
+- Genetic algorithms · ×1
+- Genetic programming · ×1
+- Geodesic · ×1
+- Geographic information · ×1
+- Geographic information systems · ×1
+- Geombinatorics · ×1
+- Geometers · ×1
+- Geometriae Dedicata · ×1
+- Geometric · ×1
+- Geometric algebra · ×1
+- Geometric algorithms · ×1
+- Geometric analysis · ×1
+- Geometric design · ×1
+- Geometric group theory · ×1
+- Geometric intersection · ×1
+- Geometric measure theory · ×1
+- Geometric median · ×1
+- Geometric modeling · ×1
+- Geometric primitive · ×1
+- Geometric spanner · ×1
+- Geometry · ×1
+- Geometry In Action · ×1
+- Geometry of numbers · ×1
+- Geometry topics · ×1
+- Geoscience · ×1
+- Gerchberg–Saxton algorithm · ×1
+- Gibbs sampling · ×1
+- Gift wrapping algorithm in C# · ×1
+- Gift wrapping algorithm or Jarvis march · ×1
+- Gilbert–Pollak conjecture · ×1
+- Girvan–Newman algorithm · ×1
+- Glauber dynamics · ×1
+- Global illumination · ×1
+- Glossaries · ×1
+- Glossary · ×1
+- Glossary of artificial intelligence · ×1
+- Gnome sort · ×1
+- Goertzel algorithm · ×1
+- Golden-section search · ×1
+- Goldschmidt division · ×1
+- Golomb coding · ×1
+- Gordon–Newell theorem · ×1
+- Gosper's algorithm · ×1
+- Gouraud shading · ×1
+- Gradient boosting · ×1
+- Gradient descent · ×1
+- Gradient pattern analysis · ×1
+- Graham & Yao · ×1
+- Gram–Schmidt process · ×1
+- Graph algorithm · ×1
+- Graph cuts · ×1
+- Graph drawing · ×1
+- Graph search algorithm · ×1
+- Graph theory · ×1
+- Graph traversal · ×1
+- Graphics · ×1
+- Graphics processing unit · ×1
+- Graphplan · ×1
+- Gray code · ×1
+- Great circle · ×1
+- Greedy randomized adaptive search procedure · ×1
+- Green computing · ×1
+- Grid Search · ×1
+- Ground state · ×1
+- Ground state approximation Variational method Ritz method · ×1
+- Group theory · ×1
+- Grover's algorithm · ×1
+- GrowCut algorithm · ×1
+- Growing self-organizing map · ×1
+- Gröbner basis · ×1
+- HHL algorithm · ×1
+- Hadamard test · ×1
+- Hadamard transform · ×1
+- Halley's method · ×1
+- Hamiltonian · ×1
+- Hamiltonian simulation · ×1
+- Hamming code · ×1
+- Hamming codes · ×1
+- Hamming distance · ×1
+- Hamming weight · ×1
+- Hardware · ×1
+- Hardware acceleration · ×1
+- Hardware security · ×1
+- Harmonic analysis · ×1
+- Harmonic analysis Fourier analysis · ×1
+- Harmony search · ×1
+- Hash function · ×1
+- Hash join · ×1
+- Hash table · ×1
+- Heap's permutation generation algorithm · ×1
+- Heapsort · ×1
+- Herbert Bay · ×1
+- Hermite interpolation · ×1
+- Heuristic · ×1
+- Hidden Markov model · ×1
+- Hidden linear function problem · ×1
+- Hidden shift problem · ×1
+- Hidden subgroup problem · ×1
+- Hidden-surface removal · ×1
+- Hierarchical RBF · ×1
+- Hierarchical clustering · ×1
+- Hill climbing · ×1
+- Hindley–Milner type inference algorithm · ×1
+- Hirschberg's algorithm · ×1
+- Histogram equalization · ×1
+- History Timeline · ×1
+- History Timeline Future Lists Glossary · ×1
+- Homological · ×1
+- Homotopy theory · ×1
+- Hopcroft's algorithm · ×1
+- Hopcroft–Karp algorithm · ×1
+- Hopfield net · ×1
+- Hough transform · ×1
+- Huang's algorithm · ×1
+- Hubs and authorities · ×1
+- Huffman coding · ×1
+- Human- centered computing · ×1
+- Human–computer interaction · ×1
+- Hungarian algorithm · ×1
+- Hungarian method · ×1
+- Hybrid Flashsort · ×1
+- Hybrid Monte Carlo · ×1
+- Hyperbolic · ×1
+- Hyperbolic Ideal · ×1
+- Hypercube · ×1
+- Hypercube Tesseract · ×1
+- Hyperlink-Induced Topic Search · ×1
+- Hypotenuse · ×1
+- I/O scheduling · ×1
+- ID3 algorithm · ×1
+- IDistance · ×1
+- IEEE Transactions on Computers · ×1
+- IEEE Transactions on Graphics · ×1
+- ITP method · ×1
+- Icosahedron · ×1
+- Image compression · ×1
+- Image processing · ×1
+- Image-based lighting · ×1
+- Incidence · ×1
+- Incremental encoding · ×1
+- Index calculus algorithm · ×1
+- Industrial and applied mathematics · ×1
+- Informal mathematics · ×1
+- Information · ×1
+- Information Processing Letters · ×1
+- Information geometry · ×1
+- Information retrieval · ×1
+- Information security · ×1
+- Information storage · ×1
+- Information systems · ×1
+- Information technology · ×1
+- Information theory · ×1
+- Information visualization · ×1
+- Input/output · ×1
+- Insertion sort · ×1
+- Inside-outside algorithm · ×1
+- Integer factorization · ×1
+- Integer linear programming · ×1
+- Integrated circuit · ×1
+- Integrated development environment · ×1
+- Interaction design · ×1
+- Interactive geometry software · ×1
+- Interior-point method · ×1
+- International · ×1
+- International Council for Industrial and Applied Mathematics · ×1
+- Internet · ×1
+- Interpolation · ×1
+- Interpreter · ×1
+- Intersection algorithm · ×1
+- Introduction to Algorithms · ×1
+- Introselect · ×1
+- Introsort · ×1
+- Intrusion detection system · ×1
+- Inverse iteration · ×1
+- Isosurfaces · ×1
+- Iterative deepening A* · ×1
+- Iterative deepening depth-first search · ×1
+- JTS Topology Suite · ×1
+- Jaccard index · ×1
+- Jacobi method · ×1
+- Japan Society for Industrial and Applied Mathematics · ×1
+- Jaro–Winkler distance · ×1
+- Johnson's algorithm · ×1
+- Join algorithms · ×1
+- Join algorithms Block nested loop · ×1
+- Jones polynomial · ×1
+- Joseph O'Rourke · ×1
+- Journal of Algorithms · ×1
+- Journal of Combinatorial Theory · ×1
+- Journal of Computational Geometry · ×1
+- Journal of Computer and System Sciences · ×1
+- Journal of Differential Geometry · ×1
+- Journal of the ACM · ×1
+- Jump point search · ×1
+- Jump search · ×1
+- Jump-and-Walk algorithm · ×1
+- Jyeṣṭhadeva · ×1
+- KHOPCA clustering algorithm · ×1
+- Kabsch algorithm · ×1
+- Kadane's algorithm · ×1
+- Kahan summation algorithm · ×1
+- Kalman filter · ×1
+- Karatsuba algorithm · ×1
+- Karger's algorithm · ×1
+- Karmarkar's algorithm · ×1
+- Karn's algorithm · ×1
+- Karplus-Strong string synthesis · ×1
+- Katchalski-Katzir algorithm · ×1
+- Kernel principal component analysis · ×1
+- Key derivation functions · ×1
+- Key exchange · ×1
+- Key exchange Diffie–Hellman key exchange · ×1
+- Kirkpatrick · ×1
+- Knight's tour · ×1
+- Knot theory topics · ×1
+- Knowledge representation and reasoning · ×1
+- Knuth–Bendix completion algorithm · ×1
+- Knuth–Morris–Pratt algorithm · ×1
+- Kosaraju's algorithm · ×1
+- Krauss matching wildcards algorithm · ×1
+- Kruskal's algorithm · ×1
+- Kātyāyana · ×1
+- LL parser · ×1
+- LR parser · ×1
+- LZ77 and LZ78 · ×1
+- Lagged Fibonacci generator · ×1
+- Lagrange interpolation · ×1
+- Lagrange polynomials · ×1
+- Lagrangian · ×1
+- Lamport ordering · ×1
+- Lamport's Bakery algorithm · ×1
+- Lamport's Distributed Mutual Exclusion Algorithm · ×1
+- Lanczos iteration · ×1
+- Lanczos resampling · ×1
+- Large language model · ×1
+- Largest empty circle · ×1
+- Largest empty rectangle · ×1
+- Largest empty sphere · ×1
+- Lattice theory · ×1
+- Lax–Wendroff · ×1
+- Lax–Wendroff for wave equations · ×1
+- Leader election · ×1
+- Learning vector quantization · ×1
+- Least slack time scheduling · ×1
+- Lempel–Ziv Jeff Bonwick · ×1
+- Lempel–Ziv Ross Williams · ×1
+- Lempel–Ziv–Markov chain algorithm · ×1
+- Lempel–Ziv–Oberhumer · ×1
+- Lempel–Ziv–Stac · ×1
+- Lempel–Ziv–Welch · ×1
+- Lenstra elliptic curve factorization · ×1
+- Lenstra–Lenstra–Lovász algorithm · ×1
+- Lesk algorithm · ×1
+- Level set method · ×1
+- Levenberg–Marquardt algorithm · ×1
+- Levenshtein coding · ×1
+- Levenshtein distance · ×1
+- Levenshtein edit distance · ×1
+- Levinson recursion · ×1
+- Lexical analysis · ×1
+- Lexicographic breadth-first search · ×1
+- Library sort · ×1
+- Linde–Buzo–Gray algorithm · ×1
+- Line Line segment · ×1
+- Line clipping · ×1
+- Line drawing · ×1
+- Line fitting · ×1
+- Line search · ×1
+- Line segment · ×1
+- Line segment intersection · ×1
+- Line-cylinder intersection · ×1
+- Linear Multilinear · ×1
+- Linear algebra · ×1
+- Linear congruential generator · ×1
+- Linear interpolation · ×1
+- Linear multistep methods · ×1
+- Linear predictive coding · ×1
+- Linear programming · ×1
+- Linear search · ×1
+- Linear-feedback shift register · ×1
+- Line–line intersection · ×1
+- Line–plane intersection · ×1
+- Line–sphere intersection · ×1
+- Linked list · ×1
+- List of algorithm general topics · ×1
+- List of algorithms · ×1
+- List of algorithms for automated planning · ×1
+- List of algorithms § Geometry · ×1
+- List of artificial intelligence algorithms · ×1
+- List of artificial intelligence journals · ×1
+- List of books in computational geometry · ×1
+- List of combinatorial computational geometry topics · ×1
+- List of compression algorithms · ×1
+- List of cryptographic algorithms · ×1
+- List of data structures · ×1
+- List of data structures List of algorithms · ×1
+- List of geometers · ×1
+- List of information graphics software · ×1
+- List of interactive geometry software · ×1
+- List of machine learning algorithms · ×1
+- List of numerical analysis topics · ×1
+- List of numerical computational geometry topics · ×1
+- List of pathfinding algorithms · ×1
+- List of pseudorandom number generators · ×1
+- List of quantum algorithms · ×1
+- List of uniform polyhedra · ×1
+- List scheduling · ×1
+- Lists of geometry topics · ×1
+- Lists of open-source artificial intelligence software · ×1
+- Lobachevsky · ×1
+- Local feature size · ×1
+- Local outlier factor · ×1
+- Local search · ×1
+- Locality-sensitive hashing · ×1
+- Logic gate · ×1
+- Logic in computer science · ×1
+- Logic in computer science Computational logic · ×1
+- Logic learning machine · ×1
+- Logistic regression · ×1
+- LogitBoost · ×1
+- Long division · ×1
+- Longest common subsequence problem · ×1
+- Longest common substring problem · ×1
+- Longest increasing subsequence problem · ×1
+- Longest path problem · ×1
+- Longitudinal redundancy check · ×1
+- Lossless compression algorithms · ×1
+- Lossy compression algorithms · ×1
+- Lucas primality test · ×1
+- Luhn algorithm · ×1
+- Luhn mod N algorithm · ×1
+- Luleå algorithm · ×1
+- MISER algorithm · ×1
+- Machine learning · ×1
+- Maekawa's Algorithm · ×1
+- Main article · ×1
+- Management Science · ×1
+- Manifold · ×1
+- Manifold alignment · ×1
+- Manning Criteria · ×1
+- Manning Criteria for irritable bowel syndrome · ×1
+- Marc van Kreveld · ×1
+- Mark Overmars · ×1
+- Mark and sweep · ×1
+- Mark de Berg · ×1
+- Mark-compact algorithm · ×1
+- Markov chain Monte Carlo · ×1
+- Markov decision process · ×1
+- Marr–Hildreth algorithm · ×1
+- Marzullo's algorithm · ×1
+- Masaru Tomita · ×1
+- Match rating approach · ×1
+- Matching wildcards · ×1
+- MathWorld · ×1
+- Mathematical analysis · ×1
+- Mathematical analysis Multivariate analysis · ×1
+- Mathematical biology · ×1
+- Mathematical chemistry · ×1
+- Mathematical economics · ×1
+- Mathematical finance · ×1
+- Mathematical geology · ×1
+- Mathematical linguistics · ×1
+- Mathematical logic · ×1
+- Mathematical optimization · ×1
+- Mathematical physics · ×1
+- Mathematical psychology · ×1
+- Mathematical sociology · ×1
+- Mathematical software · ×1
+- Mathematical statistics · ×1
+- Mathematicians · ×1
+- Mathematicians lists · ×1
+- Mathematics · ×1
+- Mathematics and art · ×1
+- Mathematics education · ×1
+- Mathematics of computing · ×1
+- Mathematics portal · ×1
+- Mathematics portal / outline / topics list · ×1
+- Mathematics portal Category Commons WikiProject · ×1
+- Matrix multiplication algorithms · ×1
+- MaxCliqueDyn maximum clique algorithm · ×1
+- Maximum parsimony · ×1
+- Measure theory · ×1
+- Median filtering · ×1
+- Medical algorithms · ×1
+- Medical informatics · ×1
+- Memetic algorithm · ×1
+- Merge algorithm · ×1
+- Merge sort · ×1
+- Mersenne Twister · ×1
+- Mesh generation · ×1
+- Message authentication codes · ×1
+- Metamathematics · ×1
+- Metaphone · ×1
+- Methods of computing square roots · ×1
+- Metropolis light transport · ×1
+- Metropolis–Hastings algorithm · ×1
+- Middleware · ×1
+- Midpoint circle algorithm · ×1
+- Miller–Rabin primality test · ×1
+- Min conflicts algorithm · ×1
+- Minggatu · ×1
+- Minimax used in game programming · ×1
+- Minimum bounding box · ×1
+- Minimum bounding box algorithms · ×1
+- Minimum bounding rectangle · ×1
+- Minimum degree algorithm · ×1
+- Minimum redundancy feature selection · ×1
+- Minimum spanning tree · ×1
+- Minimum spanning tree Borůvka's algorithm · ×1
+- Minimum-diameter spanning tree · ×1
+- Minkowski · ×1
+- Minkowski addition · ×1
+- Mixed reality · ×1
+- Mobile computing · ×1
+- Model of computation · ×1
+- Model of computation Stochastic · ×1
+- Modeling language · ×1
+- Modular square root · ×1
+- Monotone cubic interpolation · ×1
+- Monotone polygon · ×1
+- Monte Carlo method · ×1
+- Monte Carlo simulations · ×1
+- Monte Carlo tree search · ×1
+- Montgomery reduction · ×1
+- Moore's algorithm · ×1
+- More spoken articles · ×1
+- Motion planning · ×1
+- Mu-law algorithm · ×1
+- Muller's method · ×1
+- Multi level feedback queue · ×1
+- Multi-task · ×1
+- Multigrid methods · ×1
+- Multilinear · ×1
+- Multilinear algebra · ×1
+- Multilinear algebra Exterior · ×1
+- Multimedia information · ×1
+- Multiple line segment intersection · ×1
+- Multiplication algorithms · ×1
+- Multiplicative inverse Algorithms · ×1
+- Multiprocessing · ×1
+- Multithreading · ×1
+- Multivariable calculus · ×1
+- Multivariable calculus Exterior · ×1
+- Multivariate analysis · ×1
+- Multivariate division algorithm · ×1
+- Multivariate interpolation · ×1
+- Mutual exclusion · ×1
+- NTRUEncrypt · ×1
+- Nagle's algorithm · ×1
+- Naimi-Trehel's log · ×1
+- Naive Bayes classifier · ×1
+- National · ×1
+- Natural language processing · ×1
+- Nearest neighbor search · ×1
+- Nearest-neighbor interpolation · ×1
+- Needleman–Wunsch algorithm · ×1
+- Nelder–Mead method · ×1
+- Nested loop join · ×1
+- Nested sampling algorithm · ×1
+- Nesting algorithm · ×1
+- Network architecture · ×1
+- Network components · ×1
+- Network congestion · ×1
+- Network congestion Exponential backoff · ×1
+- Network performance evaluation · ×1
+- Network protocol · ×1
+- Network scheduler · ×1
+- Network security · ×1
+- Network service · ×1
+- Network theory · ×1
+- Networks · ×1
+- Neural Network · ×1
+- Neural learning · ×1
+- Neural models · ×1
+- Neural networks · ×1
+- Neural networks Biologically-inspired computing · ×1
+- Neuromorphic computing · ×1
+- Neville's algorithm · ×1
+- Newell's algorithm · ×1
+- Newton's method · ×1
+- Newton's method in optimization · ×1
+- Newton–Raphson division · ×1
+- Non-Archimedean · ×1
+- Non-Archimedean geometry · ×1
+- Non-Euclidean · ×1
+- Non-Euclidean Elliptic Spherical · ×1
+- Non-Euclidean geometry · ×1
+- Non-Euclidean space · ×1
+- Non-comparison sorts Bead sort · ×1
+- Non-local quantum computation · ×1
+- Non-negative matrix factorization · ×1
+- Non-restoring division · ×1
+- Nonblocking minimal spanning switch · ×1
+- Noncommutative · ×1
+- Noncommutative algebraic geometry · ×1
+- Noncommutative geometry · ×1
+- Noncommutative geometry Noncommutative algebraic geometry · ×1
+- Nonlinear optimization · ×1
+- Number Large · ×1
+- Number theory · ×1
+- Numerical analysis · ×1
+- Numerical analysis Numerical linear algebra · ×1
+- Numerical computational geometry topics · ×1
+- Numerical integration · ×1
+- Numerical libraries · ×1
+- Numerical linear algebra · ×1
+- Numerical methods for ordinary differential equations · ×1
+- Numerical methods for partial differential equations · ×1
+- Numerical-analysis software · ×1
+- Octahedron · ×1
+- Odds algorithm · ×1
+- Odd–even sort · ×1
+- Odlyzko–Schönhage algorithm · ×1
+- One-attribute rule · ×1
+- One-dimensional · ×1
+- One-dimensional Line Line segment Ray Curve Geodesic Length · ×1
+- Open source · ×1
+- Open source model · ×1
+- Operating system · ×1
+- Operating systems · ×1
+- Operations research · ×1
+- Operator algebra · ×1
+- Operator theory · ×1
+- Operator-precedence parser · ×1
+- Optimization · ×1
+- Optimization software · ×1
+- Order theory · ×1
+- Ordered dithering · ×1
+- Ordered subset expectation maximization · ×1
+- Ordinary differential equations · ×1
+- Organizations · ×1
+- Orthogonal convex hull · ×1
+- Orthogonality · ×1
+- Otfried Schwarzkopf · ×1
+- Other Bitonic sorter · ×1
+- Other applications · ×1
+- Other kinds of geometry · ×1
+- Other machine learning · ×1
+- Outline Glossaries Unsolved problems Category · ×1
+- Outline of algorithms · ×1
+- Outline of artificial intelligence · ×1
+- Outline of geometry · ×1
+- Package-merge algorithm · ×1
+- Packrat parser · ×1
+- Page replacement algorithms · ×1
+- PageRank · ×1
+- PagedAttention · ×1
+- Painter's algorithm · ×1
+- Pancake sorting · ×1
+- Parallel · ×1
+- Parallel computing · ×1
+- Parallelogram · ×1
+- Parallelogram Rectangle · ×1
+- Parameshvara · ×1
+- Pareto distribution · ×1
+- Pareto interpolation · ×1
+- Partial differential equation · ×1
+- Partial differential equations · ×1
+- Partial least squares regression · ×1
+- Particle physics and representation theory · ×1
+- Particle swarm · ×1
+- Particle swarm optimization · ×1
+- Path integral · ×1
+- Path planning · ×1
+- Path tracing · ×1
+- Path-based strong component algorithm · ×1
+- Pathfinding · ×1
+- Patience sorting · ×1
+- Pattern Recognition · ×1
+- Pattern Recognition Letters · ×1
+- Pattern recognition · ×1
+- Paxos algorithm · ×1
+- Pearson hashing · ×1
+- Pell's equation · ×1
+- Perceptron · ×1
+- Peripheral · ×1
+- Permutation · ×1
+- Perpendicular · ×1
+- Perturbation theory · ×1
+- Perturbation theory in quantum mechanics · ×1
+- Peterson's algorithm · ×1
+- Peterson–Gorenstein–Zierler algorithm · ×1
+- Petri net · ×1
+- Petrick's method · ×1
+- Philosophy of · ×1
+- Philosophy of mathematics · ×1
+- Phonetic algorithms · ×1
+- Phong shading · ×1
+- Photograph manipulation · ×1
+- Photon mapping · ×1
+- Pigeonhole sort · ×1
+- Planar straight-line graph · ×1
+- Plane geometry · ×1
+- Plane–plane intersection · ×1
+- Platonic solid · ×1
+- Pohlig–Hellman algorithm · ×1
+- Poincaré · ×1
+- Point in polygon · ×1
+- Point location · ×1
+- Point location problem · ×1
+- Point set registration · ×1
+- Poisson algebra · ×1
+- Policy gradient method · ×1
+- Pollard's kangaroo algorithm · ×1
+- Pollard's p − 1 algorithm · ×1
+- Pollard's rho algorithm · ×1
+- Pollard's rho algorithm for logarithms · ×1
+- Poly1305 · ×1
+- Polygon Simple · ×1
+- Polygon clipping Sutherland–Hodgman · ×1
+- Polygon triangulation · ×1
+- Polygons · ×1
+- Polyhedron · ×1
+- Polynomial interpolation · ×1
+- Polynomial interpolation Neville's algorithm · ×1
+- Polynomial long division · ×1
+- Polytope · ×1
+- Post-quantum cryptography · ×1
+- Postman sort · ×1
+- Potential theory · ×1
+- Power iteration · ×1
+- Powerset construction · ×1
+- Pratt parser · ×1
+- Prediction by partial matching · ×1
+- Predictive search · ×1
+- Prefrontal cortex basal ganglia working memory · ×1
+- Preparata · ×1
+- Present day · ×1
+- Prim's algorithm · ×1
+- Primality tests · ×1
+- Prime-factor FFT algorithm · ×1
+- Principal component analysis · ×1
+- Printed circuit board · ×1
+- Probabilistic roadmap · ×1
+- Probability · ×1
+- Probability theory · ×1
+- Process control · ×1
+- Process scheduler · ×1
+- Process synchronization · ×1
+- Processor · ×1
+- Programming language · ×1
+- Programming language theory · ×1
+- Programming language theory Programming language · ×1
+- Programming paradigm · ×1
+- Programming team · ×1
+- Projecting · ×1
+- Projecting a sphere to a plane · ×1
+- Projective · ×1
+- Proof assistants · ×1
+- Proof-of-work algorithms · ×1
+- Proximal policy optimization · ×1
+- Proximity problems · ×1
+- Prüfer coding · ×1
+- Prüfer sequence · ×1
+- Pseudorandom number generators · ×1
+- Psychology · ×1
+- Pulmonary embolism · ×1
+- Pulmonary embolism diagnostic algorithms · ×1
+- Pulse-coupled neural networks · ×1
+- Push–relabel algorithm · ×1
+- Pythagoras · ×1
+- Pythagorean theorem · ×1
+- Q-learning · ×1
+- QR algorithm · ×1
+- Quadratic sieve · ×1
+- Quadratic unconstrained binary optimization · ×1
+- Quadrilateral · ×1
+- Quantum Fourier transform · ×1
+- Quantum algorithm · ×1
+- Quantum annealing · ×1
+- Quantum artificial life · ×1
+- Quantum computing · ×1
+- Quantum computing Quantum information science · ×1
+- Quantum counting algorithm · ×1
+- Quantum group · ×1
+- Quantum information science · ×1
+- Quantum optimization algorithms · ×1
+- Quantum phase estimation algorithm · ×1
+- Quantum singular value transformation · ×1
+- Quantum sort · ×1
+- Quantum walk · ×1
+- Quantum walk search · ×1
+- Quasi-Newton method · ×1
+- Quasitriangulation · ×1
+- Quaternion algebra · ×1
+- Queuing theory · ×1
+- Quickprop · ×1
+- Quickselect · ×1
+- Quicksort · ×1
+- Quine–McCluskey algorithm · ×1
+- Rabin–Karp string search algorithm · ×1
+- Rader's FFT algorithm · ×1
+- Radial basis function network · ×1
+- Radiosity · ×1
+- Radius Diameter Circumference Disk Area · ×1
+- Radix sort · ×1
+- Radon transform · ×1
+- Rainflow-counting algorithm · ×1
+- Random Search · ×1
+- Random forest · ×1
+- Random walker algorithm · ×1
+- Random-restart hill climbing · ×1
+- Randomized · ×1
+- Randomized algorithm · ×1
+- Randomized algorithms · ×1
+- Randomized weighted majority algorithm · ×1
+- Range encoding · ×1
+- Range searching · ×1
+- Rapidly-exploring random tree · ×1
+- Rate-monotonic scheduling · ×1
+- Ray casting · ×1
+- Ray tracing · ×1
+- Rayleigh quotient iteration · ×1
+- Raymond's Algorithm · ×1
+- Real analysis · ×1
+- Real-time computing · ×1
+- Recreational mathematics · ×1
+- Rectangle · ×1
+- Rectangle packing · ×1
+- Rectilinear Steiner tree · ×1
+- Recurrent neural network · ×1
+- Recursion · ×1
+- Recursive descent parser · ×1
+- Redundancy checks · ×1
+- Redundancy checks Adler-32 · ×1
+- Reed–Solomon error correction · ×1
+- Reference counting · ×1
+- Region growing · ×1
+- Reinforcement · ×1
+- Reinforcement learning · ×1
+- Related topics · ×1
+- Relational database · ×1
+- Relevance vector machine · ×1
+- Relevance-Vector Machine · ×1
+- Rendering · ×1
+- Renormalization group · ×1
+- Requirements analysis · ×1
+- Researchers in geometric algorithms · ×1
+- Resolution · ×1
+- Restoring division · ×1
+- Rete algorithm · ×1
+- Reuleaux · ×1
+- Reverse engineering · ×1
+- Reverse-delete algorithm · ×1
+- Rhomboid · ×1
+- Ricart–Agrawala Algorithm · ×1
+- Rice coding · ×1
+- Rich Salz · ×1
+- Richardson–Lucy deconvolution · ×1
+- Ridder's method · ×1
+- Riemann zeta function · ×1
+- Riemannian · ×1
+- Riemannian and metric geometry · ×1
+- Riemersma dithering · ×1
+- Rijndael · ×1
+- Risch algorithm · ×1
+- Ritz method · ×1
+- Robotics · ×1
+- Robust geometric computation · ×1
+- Ronald Graham · ×1
+- Ronald L. Rivest · ×1
+- Root-finding · ×1
+- Root-finding algorithm · ×1
+- Round-robin scheduling · ×1
+- Rounding functions · ×1
+- Run-length encoding · ×1
+- Runge's phenomenon · ×1
+- Runge–Kutta methods · ×1
+- Runge–Kutta methods Euler integration · ×1
+- Ruzzo–Tompa algorithm · ×1
+- S.J. Hong · ×1
+- SEQUITUR algorithm · ×1
+- SIAM Journal on Computing · ×1
+- SIGACT News · ×1
+- SMAWK Algorithm · ×1
+- SRT division · ×1
+- Samplesort · ×1
+- Scale-invariant feature transform · ×1
+- Scanline rendering · ×1
+- Scheduling · ×1
+- Schensted algorithm · ×1
+- Schreier–Sims algorithm · ×1
+- Schönhage–Strassen algorithm · ×1
+- Scoring algorithm · ×1
+- Seam carving · ×1
+- Search methodology · ×1
+- Secant method · ×1
+- Secret sharing · ×1
+- Security · ×1
+- Security hacker · ×1
+- Security services · ×1
+- Segmentation · ×1
+- Selection algorithm · ×1
+- Selection sort · ×1
+- Self-improving artificial intelligence · ×1
+- Self-organizing map · ×1
+- Selim Akl · ×1
+- Semantics · ×1
+- Semantics Formal semantics · ×1
+- Semi-space collector · ×1
+- Sequence alignment algorithms · ×1
+- Sequences · ×1
+- Serverless computing · ×1
+- Set Partitioning in Hierarchical Trees · ×1
+- Set theory · ×1
+- Sethi-Ullman algorithm · ×1
+- Shamir's secret sharing · ×1
+- Shannon–Fano coding · ×1
+- Shannon–Fano–Elias coding · ×1
+- Shell sort · ×1
+- Shoelace algorithm · ×1
+- Shoelace formula · ×1
+- Shor's algorithm · ×1
+- Shortest common supersequence problem · ×1
+- Shortest job next · ×1
+- Shortest path problem · ×1
+- Shortest remaining time · ×1
+- Shortest seek first · ×1
+- Shunting-yard algorithm · ×1
+- Sieve of Atkin · ×1
+- Sieve of Eratosthenes · ×1
+- Sieve of Sundaram · ×1
+- Signal processing · ×1
+- Similarity · ×1
+- Simon's problem · ×1
+- Simple LR parser · ×1
+- Simple merge algorithm · ×1
+- Simple precedence parser · ×1
+- Simplex 5-cell · ×1
+- Simplex algorithm · ×1
+- Simulated annealing · ×1
+- Single-linkage clustering · ×1
+- Skill chaining · ×1
+- Slowsort · ×1
+- Smith–Waterman algorithm · ×1
+- Smoothsort · ×1
+- Snapshot algorithm · ×1
+- Social choice theory · ×1
+- Social computing · ×1
+- Social information · ×1
+- Society for Industrial and Applied Mathematics · ×1
+- Sociology · ×1
+- Société de Mathématiques Appliquées et Industrielles · ×1
+- Soft computing · ×1
+- Software architecture · ×1
+- Software configuration management · ×1
+- Software construction · ×1
+- Software deployment · ×1
+- Software design · ×1
+- Software development · ×1
+- Software development process · ×1
+- Software engineering · ×1
+- Software engineering Software verification · ×1
+- Software framework · ×1
+- Software library · ×1
+- Software maintenance · ×1
+- Software notations · ×1
+- Software organization · ×1
+- Software quality · ×1
+- Software repository · ×1
+- Software testing · ×1
+- Software verification · ×1
+- Software-defined networking · ×1
+- Solid modeling · ×1
+- Solid of revolution · ×1
+- Sort-Merge Join · ×1
+- Sorted lists · ×1
+- Sorting algorithm · ×1
+- Sorting by signed reversals · ×1
+- Space partitioning · ×1
+- Spacetime algebra · ×1
+- Spaghetti sort · ×1
+- Sparse PCA · ×1
+- Sparse matrix · ×1
+- Spatial database · ×1
+- Spatial query · ×1
+- Special functions · ×1
+- Special number field sieve · ×1
+- Spectral · ×1
+- Spectral layout · ×1
+- Speech recognition · ×1
+- Speech synthesis · ×1
+- Speeded Up Robust Features · ×1
+- Sphere Great circle · ×1
+- Sphere Great circle Cylinder Cone · ×1
+- Spherical · ×1
+- Spigot algorithm · ×1
+- Spline interpolation · ×1
+- Springer-Verlag · ×1
+- Star-shaped polygon · ×1
+- State space search · ×1
+- Static program analysis · ×1
+- Statistical · ×1
+- Statistical classification · ×1
+- Statistical inference · ×1
+- Statistical software · ×1
+- Statistics · ×1
+- Steiner tree problem · ×1
+- Steinhaus–Johnson–Trotter algorithm · ×1
+- Stemming algorithm · ×1
+- Stencil jumping · ×1
+- Stochastic · ×1
+- Stochastic differential equations · ×1
+- Stochastic gradient descent · ×1
+- Stochastic process · ×1
+- Stochastic process Stochastic differential equations · ×1
+- Stochastic processes · ×1
+- Stochastic processes / analysis · ×1
+- Stochastic tunneling · ×1
+- Stochastic universal sampling · ×1
+- Stochastic variational calculus · ×1
+- Stone's method · ×1
+- Stooge sort · ×1
+- Straightedge and compass constructions · ×1
+- Strand sort · ×1
+- Strassen algorithm · ×1
+- Streaming · ×1
+- String metrics · ×1
+- String theory · ×1
+- String theory Bosonic · ×1
+- String-searching · ×1
+- Strongly connected components · ×1
+- Strongly connected components Kosaraju's algorithm · ×1
+- Structured SVM · ×1
+- Structured kNN · ×1
+- Subgraph isomorphism problem · ×1
+- Subsequence · ×1
+- Subset sum · ×1
+- Subset sum algorithm · ×1
+- Substring search · ×1
+- Substrings · ×1
+- Successive over-relaxation · ×1
+- Sukhotin's algorithm · ×1
+- Summed-area table · ×1
+- Superalgebra · ×1
+- Supersymmetric quantum mechanics · ×1
+- Supersymmetric theory of stochastic dynamics · ×1
+- Supersymmetry · ×1
+- Supersymmetry Supersymmetric quantum mechanics · ×1
+- Supersymmetry algebra · ×1
+- Supervised · ×1
+- Supervised learning · ×1
+- Support Vector Machine · ×1
+- Support vector machine · ×1
+- Surface Plane · ×1
+- Surface area · ×1
+- Surface-to-surface intersection problem · ×1
+- Sutherland–Hodgman · ×1
+- Swap test · ×1
+- Swarm intelligence · ×1
+- Swarm intelligence Ant colony optimization · ×1
+- Sweep and prune · ×1
+- Symbolic Cholesky decomposition · ×1
+- Symmetric · ×1
+- Symmetrization methods · ×1
+- Symmetry · ×1
+- Symplectic · ×1
+- Symplectic geometry · ×1
+- Synthetic · ×1
+- System on a chip · ×1
+- Systems architecture · ×1
+- Systems organization · ×1
+- Systems science · ×1
+- Systems science Control theory · ×1
+- T-distributed stochastic neighbor embedding · ×1
+- TD-Gammon · ×1
+- Tabu search · ×1
+- Tarjan's off-line lowest common ancestors algorithm · ×1
+- Tarjan's strongly connected components algorithm · ×1
+- Tarski–Kuratowski algorithm · ×1
+- Temporal difference learning · ×1
+- Tensor software · ×1
+- Ternary search · ×1
+- Tesseract · ×1
+- Tetrahedron · ×1
+- Tetrahedron Reuleaux · ×1
+- Texas Medication Algorithm Project · ×1
+- The Chase · ×1
+- The Visual Computer · ×1
+- Theoretical Computer Science · ×1
+- Theoretical computer science · ×1
+- Theoretical computer science Computational problem · ×1
+- Theory of computation · ×1
+- Theory of computing · ×1
+- This audio file · ×1
+- This list may not reflect recent changes · ×1
+- Thomas H. Cormen · ×1
+- Three-dimensional Surface area Volume · ×1
+- Threefish · ×1
+- Tiger tree hashes · ×1
+- Timeline · ×1
+- Tiny Encryption Algorithm · ×1
+- Todd–Coxeter algorithm · ×1
+- Toeplitz matrix · ×1
+- Tomasulo algorithm · ×1
+- Tonelli–Shanks algorithm · ×1
+- Toom–Cook multiplication · ×1
+- Top-nodes algorithm · ×1
+- Topics in cryptography · ×1
+- Topological · ×1
+- Topological sort · ×1
+- Topological sorting · ×1
+- Topology · ×1
+- Toroidal · ×1
+- Tournament selection · ×1
+- Transfer learning · ×1
+- Transform coding · ×1
+- Transitive closure · ×1
+- Trapezoid · ×1
+- Trapezoidal rule · ×1
+- Traveling salesman problem · ×1
+- Traveling salesman problem Christofides algorithm · ×1
+- Tree sort · ×1
+- Trial division · ×1
+- Triangle · ×1
+- Triangulation · ×1
+- Tricomplex number · ×1
+- Tricubic interpolation · ×1
+- Tridiagonal matrix algorithm · ×1
+- Trigonometric interpolation · ×1
+- Trigonometry · ×1
+- Trigonometry Spherical · ×1
+- Trigram search · ×1
+- Tropical · ×1
+- Truncated binary encoding · ×1
+- Truncated binary exponential backoff · ×1
+- Truncation selection · ×1
+- TrustRank · ×1
+- TurboQuant · ×1
+- Two-dimensional · ×1
+- Type theory · ×1
+- Ubiquitous computing · ×1
+- Ukkonen's algorithm · ×1
+- Unary coding · ×1
+- Unicode collation algorithm · ×1
+- Uniform binary search · ×1
+- Uniform-cost search · ×1
+- Universal codes · ×1
+- Unknown class Samplesort · ×1
+- Unrestricted algorithm · ×1
+- Unsolved problems · ×1
+- Unsupervised · ×1
+- VEGAS algorithm · ×1
+- Validated numerics · ×1
+- Variational calculus · ×1
+- Variational method · ×1
+- Variational quantum eigensolver · ×1
+- Vector Field Histogram · ×1
+- Vector calculus · ×1
+- Vector clocks · ×1
+- Vector quantization · ×1
+- Vehicle routing problem · ×1
+- Vehicle routing problem Clarke and Wright Saving algorithm · ×1
+- Velocity obstacle · ×1
+- Verhoeff algorithm · ×1
+- Verlet integration · ×1
+- Vertex enumeration problem · ×1
+- Very-large-scale integration · ×1
+- Video compression · ×1
+- Video games · ×1
+- Vincenty's formulae · ×1
+- Virasena · ×1
+- Virtual machine · ×1
+- Visibility polygon · ×1
+- Visualization · ×1
+- Viterbi algorithm · ×1
+- Voronoi diagram · ×1
+- Voronoi diagrams · ×1
+- WACA clustering algorithm · ×1
+- Wake-sleep algorithm · ×1
+- Wang and Landau algorithm · ×1
+- Ward's method · ×1
+- Warnsdorff's rule · ×1
+- Warped Linear Predictive Coding · ×1
+- Watchman route problem · ×1
+- Watershed transformation · ×1
+- Wavelet compression · ×1
+- Weighted Voronoi diagram · ×1
+- Weighted majority algorithm · ×1
+- Weisstein · ×1
+- Wiener connector · ×1
+- WikiProject · ×1
+- Wikiversity:Computer-aided geometric design · ×1
+- Wikiversity:Topic:Computational geometry · ×1
+- Winnow algorithm · ×1
+- Wireless sensor network · ×1
+- Word processing · ×1
+- World Wide Web · ×1
+- X-Ray diffraction · ×1
+- Xiaolin Wu's line algorithm · ×1
+- Xor swap algorithm · ×1
+- Yamartino method · ×1
+- Yang Hui · ×1
+- Yarrow algorithm · ×1
+- Young tableaux · ×1
+- Zeller's congruence · ×1
+- Zero-attribute rule · ×1
+- Zero-dimensional Point · ×1
+- Zhu–Takaoka string matching algorithm · ×1
+- Ziggurat algorithm · ×1
+- Zobrist hashing · ×1
+- affine transformation · ×1
+- al-Yasamin · ×1
+- algorithmic paradigms · ×1
+- all pairs shortest path · ×1
+- analytical hierarchy · ×1
+- arithmetic coding · ×1
+- arithmetical hierarchy · ×1
+- assignment problem · ×1
+- asymptotic complexity · ×1
+- best-first search · ×1
+- by period BCE · ×1
+- clarification needed · ×1
+- closest pair problem · ×1
+- collision detection · ×1
+- computer graphics · ×1
+- computer science · ×1
+- conjunctive normal form · ×1
+- constrained Delaunay triangulations · ×1
+- context-free grammar · ×1
+- context-free grammars · ×1
+- cubic interpolation · ×1
+- cuboid Cube · ×1
+- de Bruijn graphs · ×1
+- descriptive geometry · ×1
+- deterministic automaton · ×1
+- distributed algorithm · ×1
+- divide and conquer · ×1
+- dynamic convex hull · ×1
+- dynamic data structures · ×1
+- dynamic problems · ×1
+- dynamic range searching · ×1
+- elementary functions · ×1
+- fractal dimension · ×1
+- geometric modeling · ×1
+- gradient algorithm · ×1
+- greatest common divisor · ×1
+- image compression · ×1
+- importance sampling · ×1
+- in quantum mechanics · ×1
+- integrated circuit · ×1
+- k-means clustering · ×1
+- k-nearest neighbors · ×1
+- k-way merge algorithm · ×1
+- level-set method · ×1
+- linear classifier · ×1
+- linear interpolation · ×1
+- linear programming · ×1
+- logistic regression · ×1
+- lossless compression · ×1
+- lowest common ancestors · ×1
+- mark-sweep algorithm · ×1
+- mathematical constant · ×1
+- matrix multiplication · ×1
+- maximum likelihood · ×1
+- microcanonical ensemble · ×1
+- modular arithmetic · ×1
+- n -body problems · ×1
+- n th root algorithm · ×1
+- nearest neighbor search · ×1
+- nonlinear optimization · ×1
+- numerical integration · ×1
+- online algorithm · ×1
+- optimal substructure · ×1
+- overlapping subproblems · ×1
+- parametric curves · ×1
+- parametric surfaces · ×1
+- partial ordering · ×1
+- password hashing · ×1
+- perfect matching · ×1
+- permutation group · ×1
+- phonetic algorithm · ×1
+- point spread function · ×1
+- random variables · ×1
+- sequence alignment · ×1
+- sequence assembly · ×1
+- spectral envelope · ×1
+- stable matching problem · ×1
+- strong generating set · ×1
+- strongly polynomial · ×1
+- supervised learning · ×1
+- symmetric sparse matrix · ×1
+- telephone exchange · ×1
+- transitive closure · ×1
+- transposition tables · ×1
+- unsupervised learning · ×1
+- vAttention · ×1
+- vector optimization · ×1
+- vector quantization · ×1
+- výpočetní geometrie</span>"}]]}'> Czech Republic · ×1
+- § Dynamic problems · ×1

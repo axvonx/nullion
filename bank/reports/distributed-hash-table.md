@@ -169,3 +169,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Distributed sloppy hash table (DSHT) -> Coral.
 - Rejected to design/inbox-rejected/distributed-hash-table.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): ScyllaDB, OpenStack Swift ring, BATON, P-Grid, TomP2P, Kad network.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/distributed-hash-table.md: 4.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:18 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/distributed-hash-table.md: 0.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).

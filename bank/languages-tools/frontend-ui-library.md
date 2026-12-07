@@ -28,6 +28,7 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - styled-components (auto)
 - Bulma | Bulma CSS (auto)
 - Chakra UI (auto)
+- React-Admin (auto)
 
 ## Memory leak
 - Nuxt | Nuxt.js (auto)
@@ -72,6 +73,17 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Stimulus | Stimulus.js (auto)
 - Recoil | Recoil.js (auto)
 - Backbone.Marionette | Marionette.js | Marionette (auto)
+- Blaze (auto)
+- Elm (auto)
+- OpenUI5 (auto)
+- Qwik (auto)
+- Vaadin (auto)
+- Webix (auto)
+- jQWidgets (auto)
+- jQuery Mobile (auto)
+- ng-admin (auto)
+- Meteor (auto)
+- Google Web Toolkit | GWT (auto)
 
 ## Race condition
 - Inferno | Inferno.js (auto)
@@ -79,6 +91,18 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Lit (auto)
 - Remix (auto)
 - Astro (auto)
+- Closure Library | Closure (auto)
+- Framework7 (auto)
+- OpenLaszlo (auto)
+- qooxdoo (auto)
+- SproutCore (auto)
+- WebSharper (auto)
+- WinJS (auto)
+- UIkit (auto)
+- JointJS (auto)
+- ASP.NET AJAX (auto)
+- Echo | Echo for Ajax servlets (auto)
+- Quasar | Quasar Framework (auto)
 
 ## Heisenbug
 - Angular Gridster (auto)
@@ -90,7 +114,27 @@ id: frontend-ui-library · domain: languages-tools · status: approved
 - Chosen | Chosen.js (auto)
 - Polymer (auto)
 - ChocolateChip-JS (auto)
+- Analog (auto)
+- Apache Royale (auto)
+- Enyo (auto)
+- Glow (auto)
+- JavaScriptMVC (auto)
+- Lively Kernel (auto)
+- MochiKit (auto)
+- Spry (auto)
+- uiw (auto)
+- AJAX.OOP (auto)
+- Google Closure Library (auto)
 
 ## Bit Flip
 - Hyperapp
   note: Hyperapp shipped a complete view layer with a virtual DOM and state management in about 1 kB of minified, gzipped JavaScript.
+
+## Inbox
+- Mojito (suggested: heisenbug)
+- Wakanda (suggested: race)
+- Eclipse Scout (suggested: race)
+- JackBe enterprise Ajax framework (suggested: heisenbug)
+- JsRender/JsViews (suggested: race)
+- Angular Components (suggested: race)
+- Expanz (suggested: heisenbug)

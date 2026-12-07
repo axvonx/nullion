@@ -163,3 +163,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/string-matching-algorithm.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:27 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Cole-Gottlieb-Lewenstein (No source; Cole-Gottlieb-Lewenstein is a paper on dictionary matching with k differences, not a clearly named algorithm. Unsure it exists as a named method.))
+
+- Accepted into their suggested tiers as (auto), no source names them (19): Apostolico–Crochemore algorithm, Backward Nondeterministic DAWG Matching algorithm, Backward Oracle Matching algorithm, Berry–Ravindran algorithm, Colussi algorithm, Forward DAWG Matching algorithm, Galil–Giancarlo algorithm, KMP Skip Search, Maximal Shift algorithm, Not So Naive algorithm, Optimal Mismatch algorithm, Reverse Colussi algorithm, Reverse Factor algorithm, Skip Search algorithm, String Matching on Ordered Alphabets, Tuned Boyer-Moore algorithm, Turbo-BM algorithm, Turbo Reverse Factor algorithm, Zhu-Takaoka algorithm.
+- Folded into an existing answer as an alias (3): Morris–Pratt algorithm -> Knuth-Morris-Pratt, Quick Search algorithm -> Quick Search, Shift-Or algorithm -> Shift-Or.
+- Rejected to design/inbox-rejected/string-matching-algorithm.md: 5.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; precision check 0/1; flagged (stayed in the Inbox): Simon algorithm (Simon's algorithm is a quantum algorithm (Simon's problem), not a string matching method. The Wikipedia article is a namesake. No source line lists it, and it isn't in the scope spec.))
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/string-matching-algorithm.md: 2.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

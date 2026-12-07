@@ -1,0 +1,341 @@
+# Missed-guess triage: test-framework.md (2026-12-07)
+
+## test-framework · Name a test framework
+
+- AVA (×1): already in the bank
+- 1.6k forks (×1): not an answer: GitHub page text, not a test framework.
+- API Sanity Checker (×1): **to the Inbox** (judge unsure) as API Sanity Checker (race): A real C/C++ API test-generation tool, but not clearly a general test framework for writing tests.
+- About (×1): not an answer: Page navigation text.
+- Accessibility Insights (×1): not an answer: Microsoft accessibility-checking tool, not a framework for writing automated tests in a programming language.
+- Actions (×1): not an answer: GitHub page text.
+- Actions CI/CD and automation (×1): not an answer: GitHub page text.
+- Active Server Pages (×1): not an answer: Microsoft web scripting technology, not a test framework.
+- Activity (×1): not an answer: GitHub page text.
+- Alcyone SQL Unit (×1): **to the Inbox** (judge unsure) as Alcyone SQL Unit (race): Unrecognised name, possibly an SQL unit-testing tool.
+- All Features (×1): not an answer: GitHub page text.
+- Another XSLTUnit (×1): not an answer: Phrase, not a name; the underlying XSLTUnit is a real XSLT test framework but this guess reads as list text.
+- Automated Testing Tools (×1): not an answer: Generic category, not a named tool.
+- Awesome Test Automation (×1): not an answer: A curated GitHub list, not a test framework.
+- Azure DevOps Server (×1): not an answer: Microsoft DevOps platform, not a test framework.
+- Blog (×1): not an answer: Page navigation text.
+- Boost Test Library (×1): the model's name 'Boost.Test' is already in the bank: Boost.Test is a real, named C++ unit-testing framework.
+- Branches (×1): not an answer: GitHub page text.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub page text.
+- Build Build with Copilot (×1): not an answer: GitHub page text.
+- Build with Copilot (×1): not an answer: GitHub page text.
+- Business insights (×1): not an answer: GitHub page text.
+- Businesses By Stage Enterprises (×1): not an answer: GitHub page text.
+- By Industry Healthcare (×1): not an answer: GitHub page text.
+- C Sharp (×1): not an answer: A programming language, not a test framework.
+- CATCH-VC6 (×1): the model's name 'Catch' is already in the bank: A Catch-based C++ test framework variant, the VC6-targeted build of Catch.
+- CODE_OF_CONDUCT.md (×1): not an answer: A repository documentation file, not a test framework.
+- CONTRIBUTING.md (×1): not an answer: A repository documentation file, not a test framework.
+- Certifications (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Changelog (×1): not an answer: A generic term for a release-notes file, not a test framework.
+- Code (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Code Quality Quality analysis (×1): not an answer: GitHub product page text, not a test framework.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub product page text, not a test framework.
+- Code Tester for Oracle (×1): **to the Inbox** as Code Tester for Oracle (race): A named Quest/Oracle tool for writing and running unit tests for PL/SQL code.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product page text, not a test framework.
+- Community (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Community Forum (×1): not an answer: Page text for a discussion forum, not a test framework.
+- Company About (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Contact (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Contract Testing Tools (×1): not an answer: A generic category of tools, not a single named test framework.
+- Contributing (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Contribution (×1): not an answer: A generic term, not a test framework.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub product page text, not a test framework.
+- Custom properties (×1): not an answer: GitHub settings page text, not a test framework.
+- Customer Stories (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Customer support (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Customize Copilot (×1): not an answer: GitHub product page text, not a test framework.
+- CyberTiggyr Test (×1): **to the Inbox** (judge unsure) as CyberTiggyr Test (heisenbug): I do not recognise this name as a known test framework; it may be a joke or an obscure tool.
+- Developer articles (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Developers Learn Documentation (×1): not an answer: Page text from a website navigation menu, not a test framework.
+- Discussions (×1): not an answer: GitHub page text, not a test framework.
+- Do not share my personal information (×1): not an answer: Page text, not a test framework.
+- Docs (×1): not an answer: Generic word for documentation, not a test framework.
+- Documentation (×1): not an answer: Generic word for documentation, not a test framework.
+- ETAS § ASCET (×1): not an answer: ASCET is an ETAS model-based development tool, not a test framework.
+- Enterprises (×1): not an answer: Page text, not a test framework.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a test framework.
+- Events & webinars (×1): not an answer: Page text, not a test framework.
+- Explore Trending repos (×1): not an answer: Page text, not a test framework.
+- Extreme programming (×1): not an answer: A development methodology, not a library or tool.
+- F Sharp (×1): not an answer: A programming language, not a test framework.
+- Financial services (×1): not an answer: Page text, not a test framework.
+- FluentAssertions (×1): **to the Inbox** as FluentAssertions (leak): A .NET assertion library used for writing automated tests alongside xUnit or NUnit.
+- Fork 0 (×1): not an answer: Page text, not a test framework.
+- Fork 1.6k (×1): not an answer: Page text, not a test framework.
+- Fork 7 (×1): not an answer: Page text, not a test framework.
+- Francisco Partners (×1): not an answer: A private equity firm, not a test framework.
+- GNU GPL (×1): not an answer: A software license, not a test framework.
+- GNU LGPL (×1): not an answer: A software license, not a test framework.
+- GPL 2.0 (×1): not an answer: A software license, not a test framework.
+- General Resources (×1): not an answer: Page text, not a test framework.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Page text for a GitHub product, not a test framework.
+- GitHub Repository hosting (×1): not an answer: Page text, not a test framework.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a test framework.
+- GitHub Status (×1): not an answer: GitHub's service status page, not a test framework.
+- Google Lighthouse (×1): not an answer: A web page audit tool, not a framework for writing and running tests.
+- Google Testing Blog (×1): not an answer: A blog about testing, not a test framework.
+- Government (×1): not an answer: Not a test framework.
+- Healthcare (×1): not an answer: Not a test framework.
+- IBM Db2 (×1): not an answer: A database product, not a test framework.
+- IBM RPG (×1): not an answer: A programming language, not a test framework.
+- Insights (×1): not an answer: Not a test framework.
+- Integration Testing (×1): not an answer: A testing level or practice, not a named framework.
+- Integrations (×1): not an answer: Not a test framework.
+- Issues 50 (×1): not an answer: Not a test framework.
+- I’m a consumer of API and I don’t want to test API manually (×1): not an answer: A sentence of complaint, not a framework.
+- Java EE (×1): not an answer: An application platform, not a test framework.
+- LBRTW UT (×1): **to the Inbox** (judge unsure) as LBRTW UT (heisenbug): I do not recognise this as a named testing library or tool.
+- Learning Resources (×1): not an answer: Not a test framework.
+- List of unit testing frameworks (×1): not an answer: A list page about frameworks, not a single named framework.
+- Load Testing Tools (×1): not an answer: A category of tools, not a named framework.
+- Lombardi's MUnit (×1): not an answer: Garbled name; MUnit is a MuleSoft testing framework and has no Lombardi link.
+- Manage cookies (×1): not an answer: A web page control, not a test framework.
+- Manufacturing (×1): not an answer: Not a test framework.
+- Microsoft Research (×1): not an answer: A research organisation, not a test framework.
+- Ministry of Testing (×1): not an answer: A testing community, not a test framework.
+- Mobile Testing Tools (×1): not an answer: A category of tools, not a named framework.
+- Mocking & Stubbing (×1): not an answer: A technique, not a named framework.
+- Mutation testing (×1): not an answer: A testing technique, not a named framework.
+- Name (×1): not an answer: Not a test framework.
+- Nonprofits (×1): not an answer: Not a test framework.
+- Notifications (×1): not an answer: Page UI text, not a test framework.
+- OWASP (×1): not an answer: A security foundation, not a test framework.
+- OWASP ZAP (×1): not an answer: A web security scanner, not a library for writing tests in a programming language.
+- ObjexxFTK:UnitTest (×1): **to the Inbox** (judge unsure) as ObjexxFTK UnitTest (heisenbug): Possibly the unit-test module in the ObjexxFTK Fortran library, but I cannot confirm it.
+- Panaya Test Dynamix (×1): not an answer: A codeless SAP test automation product, not a programming-language test framework.
+- Parasoft C/C++test (×1): **to the Inbox** as Parasoft C/C++test (race): A commercial tool for writing and running unit tests in C and C++.
+- Partners (×1): not an answer: Website navigation text, not a test framework.
+- Penetration Testing Tools (×1): not an answer: A generic category, not a named test framework.
+- Performance & Load Testing (×1): not an answer: A generic category, not a named test framework.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text, not a test framework.
+- Pricing (×1): not an answer: Website navigation text, not a test framework.
+- Privacy (×1): not an answer: Website navigation text, not a test framework.
+- Procedural language (×1): not an answer: A programming paradigm, not a test framework.
+- Pull requests 143 (×1): not an answer: GitHub page UI text, not a test framework.
+- QA Systems Cantata (×1): **to the Inbox** as QA Systems Cantata (heisenbug): A commercial C and C++ unit and integration testing tool from QA Systems.
+- Quality Gate One Studio (×1): **to the Inbox** (judge unsure) as Quality Gate One Studio (heisenbug): Possibly a commercial test automation product, but I cannot confirm it.
+- README (×1): not an answer: A documentation file, not a test framework.
+- README.md (×1): not an answer: A documentation file, not a test framework.
+- RK Test (×1): **to the Inbox** (judge unsure) as RK Test (heisenbug): I do not recognise this as a named test framework.
+- React Native Testing Library (×1): **to the Inbox** as React Native Testing Library (leak): A JavaScript library for testing React Native components.
+- Readme (×1): not an answer: A documentation file, not a test framework.
+- Related Awesome Lists (×1): not an answer: Page UI text, not a test framework.
+- Reload (×1): not an answer: A browser action, not a test framework.
+- Report repository (×1): not an answer: Page UI text, not a test framework.
+- Resource center (×1): not an answer: Website navigation text, not a test framework.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a test framework.
+- Robot Framework Solidity Testing Toolkit (×1): the model's name 'Robot Framework' is already in the bank: Robot Framework is a real keyword-driven test automation framework; the appended text is page clutter.
+- SQL PL (×1): not an answer: SQL PL is IBM's procedural language for Db2, not a testing tool.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Product marketing text, not a test framework.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Product marketing text, not a test framework.
+- Security (×1): not an answer: Generic topic, not a named test framework.
+- Security Testing (×1): not an answer: Generic testing category, not a named tool.
+- Security and quality (×1): not an answer: Generic phrase, not a named tool.
+- See all industries (×1): not an answer: Website navigation text.
+- Selenium WebDriver (×1): **to the Inbox** as Selenium WebDriver (npe): Selenium is a widely used browser test automation tool and WebDriver is its API.
+- Service virtualization (×1): not an answer: A testing technique, not a named tool.
+- Sign up (×1): not an answer: Website UI text.
+- Skip to content (×1): not an answer: Website accessibility link text.
+- Small and medium teams (×1): not an answer: Marketing text, not a test framework.
+- Software Testing Fundamentals (×1): not an answer: A course or topic title, not a test framework.
+- Software testing (×1): not an answer: Generic topic, not a named tool.
+- Star 0 (×1): not an answer: GitHub UI counter text.
+- Star 12 (×1): not an answer: GitHub UI counter text.
+- Star 7.2k (×1): not an answer: GitHub UI counter text.
+- Startups (×1): not an answer: Marketing text, not a test framework.
+- Status (×1): not an answer: Website navigation text.
+- Steven Feuerstein (×1): not an answer: A person (PL/SQL author), not a test framework.
+- Support Customer support (×1): not an answer: Website navigation text.
+- Tags (×1): not an answer: Website navigation text.
+- Terms (×1): not an answer: Website footer text.
+- Test Anything Protocol (×1): not an answer: TAP is a test output protocol, not a framework or tool for writing and running tests.
+- Test Automation University (×1): not an answer: It is a training website, not a testing tool.
+- Test Observability Tools (×1): not an answer: A generic category, not a named tool.
+- Test-driven development (×1): not an answer: A development practice, not a tool or library.
+- Test::Class::Moose (×1): **to the Inbox** as Test::Class::Moose (heisenbug): A real Perl CPAN module for writing xUnit-style test classes with Moose.
+- Test::Unit::Lite (×1): **to the Inbox** as Test::Unit::Lite (heisenbug): A real lightweight xUnit-style Perl testing module on CPAN.
+- Testing JavaScript by Kent C. Dodds (×1): not an answer: It is a course, not a testing tool.
+- Testing Tools by Language (×1): not an answer: This is page text or a listing, not a named tool.
+- The Testing Library (×1): **to the Inbox** as Testing Library (leak): A real family of JavaScript libraries for testing UI components, from testing-library.com.
+- This list may not reflect recent changes (×1): not an answer: This is page text, not a tool.
+- Time Partition Testing (×1): not an answer: It is a test design technique, not a tool or framework.
+- Time Partition Testing: (×1): not an answer: It is a test design technique, not a tool or framework.
+- Topaz for Total Test (×1): **to the Inbox** as Topaz for Total Test (heisenbug): A real Compuware/Micro Focus automated testing tool for mainframe applications.
+- Training (×1): not an answer: A generic word, not a tool.
+- Trending repos (×1): not an answer: This is GitHub page text.
+- Trust Center (×1): not an answer: This is page text, not a tool.
+- Typemock Isolator (×1): **to the Inbox** as Typemock Isolator (heisenbug): A real .NET isolation and mocking tool used with test frameworks.
+- Typemock Isolator++ (×1): **to the Inbox** as Typemock Isolator++ (heisenbug): A real C++ isolation and mocking tool from the Typemock family.
+- Unified Functional Testing (×1): **to the Inbox** as Unified Functional Testing (leak): The real Micro Focus automated testing product (UFT), formerly QuickTest Professional.
+- View all files (×1): not an answer: This is GitHub UI text.
+- Visual Studio Lab Management (×1): not an answer: A real Microsoft environment-provisioning feature, not a test framework.
+- WAPT (×1): **to the Inbox** (judge unsure) as WAPT (heisenbug): A real web load-testing tool, but unclear whether it counts as writing automated tests in a language.
+- WAVE (×1): not an answer: A real web accessibility checker, not a framework for writing tests.
+- WHITE (×1): **to the Inbox** as WHITE (heisenbug): A real UI automation testing framework (TestStack.White / WHITE).
+- Web Accessibility Testing (×1): not an answer: A generic category, not a named tool.
+- Web3 and Blockchain Testing Tools (×1): not an answer: A category heading, not a named test framework.
+- White box testing (×1): not an answer: A testing technique, not a library or tool.
+- Why GitHub (×1): not an answer: A phrase with no connection to test tooling.
+- WiteBox for iPhone (×1): not an answer: No known test framework by this name.
+- Z3 constraint solver (×1): not an answer: An SMT solver, not a test framework.
+- ZoranPandovski / awesome-testing-tools (×1): not an answer: A GitHub repository of links, not a test framework.
+- android (×1): not an answer: A mobile platform, not a test framework.
+- atinfo (×1): **to the Inbox** (judge unsure) as atinfo (heisenbug): Unrecognised name; cannot confirm it is a test framework.
+- automation-and-testing-as-service.md (×1): not an answer: A filename, not a tool name.
+- awelist/awesome-lists-template (×1): not an answer: A repository template, not a test framework.
+- awesome (×1): not an answer: A generic word for curated lists, not a test framework.
+- awesome-list (×1): not an answer: A generic term for curated lists, not a test framework.
+- awesome-lists.json (×1): not an answer: A data file, not a test framework.
+- awesome-test-automation (×1): not an answer: A curated list of resources, not a test framework.
+- awesome-testing Public Sponsor (×1): not an answer: Page text, not a test framework.
+- awesome-testing-tools (×1): not an answer: A curated list of tools, not a single test framework.
+- blog (×1): not an answer: A generic word, not a test framework.
+- bodnar-dev (×1): **to the Inbox** (judge unsure) as bodnar-dev (heisenbug): Looks like a developer or account name; cannot confirm a test framework.
+- build-automation (×1): not an answer: A category of tooling, not a test framework.
+- c# test automation (×1): not an answer: A general category, not a named framework.
+- c#-test-automation.md (×1): not an answer: A filename, not a tool name.
+- c-sharp (×1): not an answer: A programming language, not a test framework.
+- check_readme_links.py (×1): not an answer: A script filename, not a test framework.
+- clean up the lists (×1): not an answer: An instruction, not a test framework.
+- code coverage (×1): not an answer: A metric, not a test framework.
+- code duplication (×1): not an answer: A code-quality concept, not a test tool.
+- code refactoring (×1): not an answer: A development practice, not a test tool.
+- code-of-conduct.md (×1): not an answer: A project documentation file, not a test tool.
+- combinator library (×1): not an answer: A generic category of library, not a named test framework.
+- command-line interface (×1): not an answer: A generic interface type, not a test framework.
+- consumer driven contract testing (×1): not an answer: A testing technique, not a named tool (Pact is the named tool).
+- continuous integration (×1): not an answer: A practice, not a test framework.
+- contributing.md (×1): not an answer: A project documentation file, not a test tool.
+- contribution guide (×1): not an answer: A project document, not a test tool.
+- data generators (×1): not an answer: A generic concept, not a named test framework.
+- embedded lists (×1): not an answer: A data-structure concept, not a test tool.
+- framework (×1): not an answer: A generic word, not a named test framework.
+- general purpose test automation tools (×1): not an answer: A generic category, not a named tool.
+- general-purpose-test-automation-tools.md (×1): not an answer: A file name, not a test tool.
+- gitignore (×1): not an answer: A Git configuration file, not a test tool.
+- go test (×1): **to the Inbox** as go test (npe): Go's built-in command and testing package for writing and running tests in Go.
+- http://appium.io/ (×1): the model's name 'Appium' is **in the Inbox only: still rejected in play**: An open-source automation tool for testing mobile apps.
+- http://goconvey.co/ (×1): the model's name 'GoConvey' is already in the bank: A Go testing framework with a BDD-style web UI.
+- http://jmeter.apache.org/ (×1): **to the Inbox** as Apache JMeter (leak): A Java-based open-source tool for automated load and functional testing.
+- http://json-schema.org/ (×1): not an answer: A schema vocabulary for validating JSON, not a test framework.
+- http://robolectric.org/ (×1): the model's name 'Robolectric' is **in the Inbox only: still rejected in play**: A Java unit-testing framework for Android that runs tests on the JVM.
+- http://watir.com/ (×1): **to the Inbox** as Watir (race): A Ruby library for automating browser-based tests.
+- http://www.robotframework.org/ (×1): the model's name 'Robot Framework' is already in the bank: An open-source keyword-driven framework for automated acceptance testing.
+- http://www.telerik.com/ (×1): not an answer: A software company's homepage, not a specific test framework.
+- https://athena-oss.github.io/ (×1): **to the Inbox** (judge unsure) as Athena (heisenbug): Likely an open-source test automation framework, but I can't confirm it, so it goes to review.
+- https://automated-testing.info (×1): not an answer: This is a URL for an informational website, not a named test framework or tool.
+- https://bugbug.io (×1): **to the Inbox** as BugBug (race): BugBug is a commercial low-code web test automation tool.
+- https://callstack.github.io/react-native-testing-library/ (×1): the model's name 'React Native Testing Library' is **in the Inbox only: still rejected in play**: A testing library by Callstack for writing tests of React Native components.
+- https://codecept.io/ (×1): the model's name 'CodeceptJS' is already in the bank: CodeceptJS is an open-source end-to-end testing framework for Node.js.
+- https://dapp.tools/ (×1): the model's name 'Dapptools' is **in the Inbox only: still rejected in play**: Dapptools is a toolkit for Ethereum development that includes DSTest, a Solidity test framework.
+- https://devexpress.github.io/testcafe/ (×1): the model's name 'TestCafe' is already in the bank: TestCafe is an open-source end-to-end testing framework for web applications.
+- https://docs.cucumber.io/ (×1): the model's name 'Cucumber' is already in the bank: Cucumber is a behaviour-driven development testing framework that runs Gherkin specifications.
+- https://docs.pact.io/ (×1): the model's name 'Pact' is **in the Inbox only: still rejected in play**: Pact is an open-source consumer-driven contract testing framework.
+- https://experitest.com/ (×1): the model's name 'Experitest' is **in the Inbox only: still rejected in play**: Experitest makes SeeTest, a commercial tool for automated mobile and web testing.
+- https://gatling.io/ (×1): the model's name 'Gatling' is **in the Inbox only: still rejected in play**: Gatling is an open-source load and performance testing tool with Scala-based scripts.
+- https://github.com/avajs/ava (×1): the model's name 'AVA' is already in the bank: AVA is a JavaScript test runner that runs tests concurrently.
+- https://github.com/foundry-rs/foundry (×1): the model's name 'Foundry' is **in the Inbox only: still rejected in play**: Foundry is an Ethereum development toolkit whose Forge component runs Solidity tests.
+- https://github.com/karatelabs/karate (×1): the model's name 'Karate' is already in the bank: Karate is an open-source framework for API test automation written in a Gherkin-like DSL.
+- https://github.com/restqa/restqa (×1): **to the Inbox** as RestQA (heisenbug): RestQA is an open-source tool for writing and running API tests in YAML.
+- https://hardhat.org/ (×1): **to the Inbox** as Hardhat (race): Hardhat is an Ethereum development environment with a built-in test runner.
+- https://httpd.apache.org/docs/2.4/programs/ab.html (×1): **to the Inbox** as ApacheBench (race): ApacheBench (ab) is Apache's command-line HTTP load-testing tool.
+- https://jestjs.io/ (×1): the model's name 'Jest' is already in the bank: Jest is a widely used JavaScript testing framework from Meta.
+- https://junit.org/ (×1): the model's name 'JUnit' is already in the bank: JUnit is the best-known unit testing framework for Java.
+- https://k6.io (×1): the model's name 'k6' is **in the Inbox only: still rejected in play**: k6 is an open-source load testing tool with JavaScript test scripts.
+- https://karma-runner.github.io (×1): the model's name 'Karma' is already in the bank: Karma is a JavaScript test runner that executes tests in real browsers.
+- https://locust.io/ (×1): the model's name 'Locust' is **in the Inbox only: still rejected in play**: Locust is an open-source load testing tool whose test scenarios are written in Python.
+- https://mochajs.org/ (×1): the model's name 'Mocha' is already in the bank: Mocha is a widely used JavaScript test framework for Node.js and browsers.
+- https://nmap.org/ (×1): not an answer: Nmap is a network scanner and security tool, not a test framework.
+- https://phpstan.org (×1): not an answer: PHPStan is a static analyser for PHP, not a test framework.
+- https://phpunit.de/ (×1): the model's name 'PHPUnit' is already in the bank: PHPUnit is the standard unit testing framework for PHP.
+- https://playwright.dev/ (×1): the model's name 'Playwright' is already in the bank: Microsoft's end-to-end browser testing framework for JavaScript, Python, Java, and .NET.
+- https://portswigger.net/burp/ (×1): not an answer: A web security testing tool, not a framework for writing automated tests in a programming language.
+- https://psalm.dev (×1): not an answer: A PHP static analyser, not a test framework.
+- https://puppetry.app/ (×1): **to the Inbox** (judge unsure) as Puppetry (heisenbug): I do not recognise this as a test framework and cannot tell what it is.
+- https://robotium.com/pages/free-trial (×1): the model's name 'Robotium' is already in the bank: An Android UI test automation framework for writing black-box tests in Java.
+- https://site.mockito.org (×1): **to the Inbox** as Mockito (leak): A Java mocking library widely used for writing unit tests.
+- https://smartbear.com/ (×1): not an answer: A company homepage, not a named test tool.
+- https://smartbear.com/product/ready-api (×1): **to the Inbox** as ReadyAPI (heisenbug): SmartBear's commercial tool for automated API and functional testing.
+- https://software.microfocus.com/ (×1): not an answer: A company homepage, not a named test tool.
+- https://testing-library.com/ (×1): the model's name 'Testing Library' is **in the Inbox only: still rejected in play**: A family of JavaScript libraries for writing tests of UI components in the way users interact with them.
+- https://testomat.io (×1): not an answer: A test management platform, not a framework for writing and running tests in code.
+- https://testomat.io/ (×1): not an answer: A test management platform, not a framework for writing and running tests in code.
+- https://trufflesuite.com/ (×1): **to the Inbox** (judge unsure) as Truffle Suite (race): Ethereum development tooling that includes testing, but this homepage does not clearly show a test framework.
+- https://trufflesuite.com/ganache/ (×1): not an answer: A local personal blockchain for testing Ethereum apps, not a test framework.
+- https://v2.nightwatchjs.org (×1): the model's name 'Nightwatch.js' is already in the bank: A JavaScript end-to-end testing framework for web applications.
+- https://vrest.io (×1): **to the Inbox** (judge unsure) as VRest (race): I do not recognise this name and cannot confirm it is a test tool.
+- https://www.aircrack-ng.org/ (×1): not an answer: A Wi-Fi password cracking suite, not a test framework.
+- https://www.blazemeter.com/ (×1): not an answer: A cloud load-testing platform, not a framework for writing tests in a programming language.
+- https://www.checkbot.io/ (×1): not an answer: A website auditing service, not a test framework.
+- https://www.cypress.io/ (×1): the model's name 'Cypress' is already in the bank: A JavaScript end-to-end testing framework for web applications.
+- https://www.datadoghq.com/ (×1): not an answer: A monitoring and observability platform, not a test framework.
+- https://www.froglogic.com/ (×1): not an answer: A company homepage; its Squish tool is a test product, but this is not a named test tool.
+- https://www.instancio.org/ (×1): **to the Inbox** (judge unsure) as Instancio (heisenbug): A Java library for generating test data, which may count as a testing tool, so I am not sure.
+- https://www.kali.org/ (×1): not an answer: A Linux distribution for security auditing, not a test framework.
+- https://www.katalon.com/ (×1): the model's name 'Katalon Studio' is **in the Inbox only: still rejected in play**: A test automation platform for web, API, and mobile testing.
+- https://www.lambdatest.com/ (×1): **to the Inbox** as LambdaTest (leak): Cloud platform for running automated browser and mobile tests at scale.
+- https://www.loadtestingtool.com/ (×1): **to the Inbox** (judge unsure) as Load Testing Tool (heisenbug): Generic domain; I cannot identify a specific named testing tool behind it.
+- https://www.metasploit.com/ (×1): not an answer: Metasploit is a penetration-testing framework, not a tool for writing automated tests.
+- https://www.microfocus.com/en-us/products/silk-test/overview (×1): the model's name 'Silk Test' is **in the Inbox only: still rejected in play**: Commercial functional test automation tool from Micro Focus (now OpenText).
+- https://www.mobile.dev/ (×1): **to the Inbox** as Maestro (leak): mobile.dev is the maker of Maestro, a mobile UI test automation framework.
+- https://www.netsparker.com/ (×1): not an answer: Netsparker is a web application security scanner, not a test framework.
+- https://www.openwall.com/john/ (×1): not an answer: John the Ripper is a password cracker, not a test framework.
+- https://www.owasp.org/ (×1): not an answer: OWASP is a security organisation, not a test framework.
+- https://www.panaya.com/testing/ (×1): **to the Inbox** (judge unsure) as Panaya (heisenbug): Likely a test automation vendor for ERP systems, but I cannot confirm it fits.
+- https://www.parrotsec.org/ (×1): not an answer: Parrot is a security-focused Linux distribution, not a test framework.
+- https://www.runforesight.com (×1): **to the Inbox** (judge unsure) as Foresight (heisenbug): Possibly a test automation or analytics platform, but I do not recognise it well enough to decide.
+- https://www.seleniumhq.org/download/ (×1): **to the Inbox** as Selenium (npe): Browser automation library widely used to write and run automated tests.
+- https://www.soapui.org/ (×1): the model's name 'SoapUI' is **in the Inbox only: still rejected in play**: API and web service testing tool from SmartBear.
+- https://www.testim.io/ (×1): the model's name 'Testim' is **in the Inbox only: still rejected in play**: AI-assisted test automation platform for web applications.
+- https://www.wireshark.org/ (×1): not an answer: Wireshark is a network protocol analyser, not a test framework.
+- https://zapple.tech (×1): **to the Inbox** (judge unsure) as Zapple (heisenbug): I do not recognise this name, so I cannot tell whether it is a testing tool.
+- ios (×1): not an answer: iOS is a mobile operating system, not a test framework.
+- java (×1): not an answer: Java is a programming language, not a test framework.
+- java test automation (×1): not an answer: A generic phrase, not a named test framework.
+- java-test-automation.md (×1): not an answer: A filename, not a test framework.
+- javascript (×1): not an answer: JavaScript is a programming language, not a test framework.
+- javascript test automation (×1): not an answer: A generic phrase, not a named test framework.
+- javascript-test-automation.md (×1): not an answer: A filename, not a test framework.
+- kotlin (×1): not an answer: Kotlin is a programming language, not a test framework.
+- kotlin test automation (×1): not an answer: A generic phrase, not a named test framework.
+- kotlin-test-automation.md (×1): not an answer: A filename, not a named test framework.
+- language-oriented programming (×1): not an answer: A programming paradigm, not a test tool.
+- like (×1): not an answer: A common word, not a test framework.
+- lnktr.net/awesome (×1): not an answer: A URL, not a test framework.
+- load-testing (×1): not an answer: A testing activity, not a named tool.
+- media (×1): not an answer: A generic word, not a test framework.
+- mobile (×1): not an answer: A generic word, not a test framework.
+- mobile-test-automation.md (×1): not an answer: A filename, not a named test framework.
+- mock object (×1): not an answer: A testing concept, not a named framework or library.
+- object-oriented programming (×1): not an answer: A programming paradigm, not a test tool.
+- open source (×1): not an answer: A licensing concept, not a test framework.
+- performance-testing (×1): not an answer: A testing activity, not a named tool.
+- php (×1): not an answer: A programming language, not a test framework.
+- php test automation (×1): not an answer: A generic phrase, not a named test framework.
+- php-test-automation.md (×1): not an answer: A filename, not a named test framework.
+- practical test automation by examples (×1): not an answer: Reads as a book title, not a test framework.
+- programming languages (×1): not an answer: A general category, not a test framework.
+- python (×1): not an answer: A programming language, not a test framework.
+- python test automation (×1): not an answer: A generic phrase, not a named test framework.
+- python-test-automation.md (×1): not an answer: A filename, not a named test framework.
+- readme.md (×1): not an answer: A filename, not a test framework.
+- ruby (×1): not an answer: A programming language, not a test framework.
+- ruby test automation (×1): not an answer: A generic phrase, not a named test framework.
+- ruby-test-automation.md (×1): not an answer: A filename, not a named test framework.
+- software-quality (×1): not an answer: A general concept, not a test framework.
+- software-testing (×1): not an answer: A general field of practice, not a named framework or tool.
+- source code (×1): not an answer: Refers to program text, not a test framework.
+- test automation and software testing as services (×1): not an answer: A generic service category, not a named tool.
+- test automation frameworks (×1): not an answer: A generic category, not a specific named framework.
+- test-automation (×1): not an answer: A generic term for the practice, not a named tool.
+- testing-tools (×1): not an answer: A generic category, not a named tool.
+- testomat.io (×1): **to the Inbox** (judge unsure) as Testomat.io (race): A real test management platform that integrates with test frameworks, but it is not clearly a framework for writing and running tests.
+- unit testing (×1): not an answer: A testing practice, not a named framework.
+- validators (×1): not an answer: A generic term for checking code, not a named test framework.
+- watch (×1): not an answer: A generic command or concept, not a test framework.
+- white paper (×1): not an answer: A document type, not a test framework.

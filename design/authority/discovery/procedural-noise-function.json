@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://scribblethink.org/Work/LLCDDELPZ10SPNF.pdf",
+   "why": "Lagae et al., 'A Survey of Procedural Noise Functions' (2010), the most complete reference: lists lattice gradient/value (Perlin, simplex), explicit (wavelet, anisotropic) and sparse convolution noises (Gabor, spot, Worley/cellular), among others"
+  },
+  {
+   "url": "https://hal.archives-ouvertes.fr/hal-00920177",
+   "why": "Open-access HAL record of the same survey (a fallback source for the full list of noise functions)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Gradient_noise",
+   "why": "Wikipedia page listing gradient noise variants (Perlin, simplex, OpenSimplex) with links to related noise articles"
+  },
+  {
+   "url": "https://dev.epicgames.com/documentation/unreal-engine/API/Runtime/Engine/ENoiseFunction",
+   "why": "Unreal Engine ENoiseFunction enum: a source-code table of named noise functions (simplex, gradient, fast gradient, value, Voronoi/Worley, Perlin variants)"
+  },
+  {
+   "url": "https://docs.godotengine.org/en/stable/classes/class_fastnoiselite.html",
+   "why": "Godot FastNoiseLite reference listing the NoiseType enum (Simplex/OpenSimplex2, Simplex Smooth/OpenSimplex2S, Cellular, Perlin, Value Cubic, Value) and the cellular distance and return types"
+  },
+  {
+   "url": "https://docs.rs/crate/noise/0.4.0",
+   "why": "Rust noise crate docs listing the noise generator modules it implements (Perlin, OpenSimplex, Worley, value, Billow, RidgedMulti, fBm, etc.)"
+  }
+ ]
+}

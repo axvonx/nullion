@@ -29,3 +29,21 @@ In the bank file but not scored: access exclusive lock, access share lock, adapt
 ### Added, by tier
 
 - **Heisenbug** (1): room synchronization
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:24 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (2): local_lock_t -> local lock, rwlock_t -> read-write lock.
+- Rejected to design/inbox-rejected/lock.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:16 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Robust Mutex, Sleeping lock.
+- Folded into an existing answer as an alias (4): raw_spinlock_t -> spinlock, Generic Mutex Subsystem -> mutex, Lightweight PI-futex -> futex, Per-CPU read-write semaphores -> percpu rwsem.
+- Rejected to design/inbox-rejected/lock.md: 7.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

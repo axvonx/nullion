@@ -1,0 +1,254 @@
+# Missed-guess triage: cryptographic-attack.md (2026-12-06)
+
+## cryptographic-attack · Name a cryptographic attack
+
+- Adaptive (×1): not an answer: Describes a property of an attack, not a named attack on its own.
+- Adaptive chosen-ciphertext attack (×1): **to the Inbox** as Adaptive chosen-ciphertext attack (leak): A named attack (CCA2) that breaks the security of encryption schemes such as RSA-based ones.
+- Adversary (×1): not an answer: A model of an attacker, not a named attack.
+- Aircrack-ng (×1): not an answer: A software suite that implements WEP/WPA cracking, not a named attack itself.
+- Argon2 (×1): not an answer: A password hashing function, not an attack.
+- Attack model (×1): not an answer: A formal concept for classifying attacks, not a named attack.
+- Attack models (×1): not an answer: A formal concept for classifying attacks, not a named attack.
+- Attacks (×1): not an answer: Too generic to name a specific attack.
+- Attacks on public-key cryptosystems (×1): not an answer: A broad topic title, not a single named attack.
+- Attacks-iSec (×1): not an answer: A project or wiki name, not a named attack.
+- Authenticated encryption (×1): not an answer: A security goal or construction, not an attack.
+- Authenticated encryption modes (×1): not an answer: A class of constructions, not an attack.
+- Authentication protocol (×1): not an answer: A generic category of protocol, not a named attack.
+- Avalanche effect (×1): not an answer: A desirable property of ciphers, not an attack.
+- Balloon (×1): not an answer: A memory-hard password hashing function, not an attack.
+- Bell telephone (×1): not an answer: Unrelated to cryptographic attacks.
+- BhargavanDFPS14 (×1): not an answer: A citation key for a 2014 paper, not a named attack.
+- Blinding (×1): not an answer: A defensive technique against side-channel attacks, not an attack.
+- Block cipher (×1): not an answer: A primitive type, not an attack.
+- Brumley03 (×1): not an answer: A citation key for a 2003 paper, not a named attack.
+- CAESAR Competition (×1): not an answer: A cryptography competition, not an attack.
+- CBC-Attack (×1): not an answer: Not a recognised standard name for a specific attack.
+- COSADE Workshop (×1): not an answer: A workshop, not an attack.
+- CVE (×1): not an answer: A vulnerability identifier system, not an attack.
+- Category (×1): not an answer: Generic word, not a named attack.
+- Category:Computer security exploits (×1): not an answer: A Wikipedia category name, not a named cryptographic attack.
+- Catena (×1): not an answer: Catena is a password-hashing scheme, not an attack.
+- ChaCha20-Poly1305 (×1): not an answer: An authenticated encryption construction, not an attack.
+- Chosen-ciphertext Adaptive (×1): the model's name 'Adaptive chosen-ciphertext attack' is **in the Inbox only: still rejected in play**: A recognised attack model (CCA2) that weakens encryption schemes.
+- Chosen-plaintext Adaptive (×1): **to the Inbox** as Adaptive chosen-plaintext attack (leak): A recognised attack model (CPA-adaptive) that weakens encryption schemes.
+- Chosen-plaintext attacks (×1): the model's name 'Chosen-plaintext attack' is already in the bank: A standard named attack class where the attacker picks plaintexts to recover information about the cipher.
+- Ciphertext (×1): not an answer: Encrypted data, not an attack.
+- Classical cipher (×1): not an answer: A category of encryption algorithms, not an attack.
+- Clock drift (×1): not an answer: A timing phenomenon, not a named cryptographic attack.
+- Codetext (×1): not an answer: A cryptography term for coded text, not an attack.
+- Common functions (×1): not an answer: Not a named cryptographic attack.
+- Comparison (×1): not an answer: Not a named cryptographic attack.
+- Computer and network surveillance (×1): not an answer: A general activity, not a named cryptographic attack.
+- Contact analysis (×1): not an answer: Not a recognised named cryptographic attack.
+- Covert channel (×1): not an answer: A information-leak concept, not a named cryptographic attack.
+- Cross-Protocol (×1): **to the Inbox** as Cross-protocol attack (leak): A named attack class, exemplified by DROWN, that breaks TLS using another protocol.
+- Cryptanalysis (×1): not an answer: The general field of breaking ciphers, not a named attack.
+- Cryptanalytic computer (×1): not an answer: A machine for code-breaking, not a named attack.
+- Cryptanalytic software (×1): not an answer: A category of tools, not a named attack.
+- CryptoLocker (×1): not an answer: A ransomware family, not a cryptographic attack on algorithms or protocols.
+- Cryptocurrency (×1): not an answer: A digital currency, not an attack.
+- Cryptographic Side-Channels from Low-power Cache Memory (×1): not an answer: A paper title rather than a named attack.
+- Cryptographic attack (×1): not an answer: Generic term, not a specific named attack.
+- Cryptographic hash function (×1): not an answer: A primitive, not an attack.
+- Cryptographic hash functions (×1): not an answer: A primitive, not an attack.
+- Cryptographic nonce (×1): not an answer: A nonce is a cryptographic building block, not an attack.
+- Cryptographic primitive (×1): not an answer: A primitive is a building block of cryptography, not an attack.
+- Cryptographic protocol (×1): not an answer: A protocol is a category of system, not a named attack.
+- Cryptographic protocol Authentication protocol (×1): not an answer: This describes protocol types, not a named attack.
+- Cryptographically secure pseudorandom number generator (×1): not an answer: A CSPRNG is a cryptographic primitive, not an attack.
+- Cryptography (×1): not an answer: Cryptography is the field itself, not an attack.
+- Cryptosystem (×1): not an answer: A cryptosystem is a complete crypto scheme, not an attack.
+- Cryptovirology (×1): not an answer: Cryptovirology is a field of study about malware using cryptography, not a named attack.
+- CubeHash (×1): not an answer: CubeHash is a hash function, not an attack.
+- Custom hardware attack (×1): not an answer: This is a generic category, not a specific named attack.
+- Data remanence (×1): not an answer: Data remanence is a storage property that can enable recovery, not a named attack.
+- Decryption (×1): not an answer: Decryption is a generic operation, not a named attack.
+- Delignat14 (×1): not an answer: This looks like a citation key for a 2014 paper, not a named attack.
+- Design (×1): not an answer: Design is not a named cryptographic attack.
+- Differential equations of addition (×1): not an answer: This is a mathematical concept, not a named attack.
+- Digital signature (×1): not an answer: A digital signature is a cryptographic mechanism, not an attack.
+- Distinguishing attack (×1): not an answer: This is a generic class of cryptanalysis goal, not a specific named attack.
+- Distributed.net (×1): not an answer: Distributed.net is a distributed computing project, not an attack.
+- ElcomSoft (×1): not an answer: ElcomSoft is a software company that sells password recovery tools, not an attack.
+- Electromagnetic attack (×1): **to the Inbox** as Electromagnetic attack (leak): Electromagnetic analysis is a named side-channel attack that recovers secrets from electromagnetic emanations of implementations.
+- Encryption (×1): not an answer: Encryption is a generic operation, not an attack.
+- End-to-end encryption (×1): not an answer: End-to-end encryption is a security design, not an attack.
+- Fredkin gates (×1): not an answer: Fredkin gates are reversible logic gates, not an attack.
+- Fugue (×1): not an answer: Fugue is a hash function, not an attack.
+- Garlic routing (×1): not an answer: Garlic routing is an anonymity technique used by I2P, not an attack.
+- General (×1): not an answer: Generic word, not a named cryptographic attack.
+- General purpose key derivation functions (×1): not an answer: A category of primitives, not an attack.
+- Georgiev2012 (×1): not an answer: A 2012 paper on SSL certificate validation, not a named attack.
+- Grøstl (×1): not an answer: A hash function, not an attack.
+- HAIFA construction (×1): not an answer: A hash function design framework, not an attack.
+- Hamming weight (×1): not an answer: A mathematical measure, not an attack.
+- Hardware backdoor (×1): not an answer: A generic concept, not a named attack on a specific algorithm or protocol.
+- Harvest now (×1): not an answer: Harvest-now-decrypt-later is a threat model, not a named attack that breaks or weakens a system.
+- Hash collision (×1): not an answer: A generic concept, not a named attack.
+- Hash function (×1): not an answer: A primitive, not an attack.
+- Hash function Cryptographic hash function (×1): not an answer: A primitive, not an attack.
+- Hash-based cryptography (×1): not an answer: A family of cryptographic schemes, not an attack.
+- History of cryptography (×1): not an answer: A subject area, not an attack.
+- Index of coincidence (×1): not an answer: A statistical cryptanalysis measure rather than a named attack.
+- Indiana University (×1): not an answer: A university, not an attack.
+- Information-theoretic security (×1): not an answer: A security notion, not an attack.
+- Insecure channel (×1): not an answer: A generic model term, not a named attack.
+- Intel SGX (×1): not an answer: A hardware technology, not an attack.
+- John Herivel (×1): not an answer: A person, not an attack.
+- Kademlia (×1): not an answer: A distributed hash table protocol, not an attack.
+- Kappa test (×1): not an answer: A statistical cryptanalysis test rather than a named attack.
+- Keccak (×1): not an answer: A hash function, not an attack.
+- Key (×1): not an answer: A generic concept, not an attack.
+- Key derivation function (×1): not an answer: A primitive, not an attack.
+- Key exchange (×1): not an answer: A generic protocol category, not an attack.
+- Key generator (×1): not an answer: A key generator is a component, not an attack.
+- Key schedule (×1): not an answer: The key schedule is a cipher component, not an attack.
+- Key stretching (×1): not an answer: Key stretching is a defence technique, not an attack.
+- Key-based routing (×1): not an answer: Key-based routing is a peer-to-peer networking concept, not a cryptographic attack.
+- Key-recovery attack (×1): not an answer: This is a generic category of attack, not a specific named instance.
+- Keygen (×1): not an answer: A keygen is a software-cracking tool, not a named cryptographic attack.
+- Keylogger (×1): not an answer: A keylogger is spyware that records keystrokes, not a cryptographic attack.
+- Kleptography (×1): not an answer: Kleptography is a field studying subverted cryptosystems, not a specific named attack.
+- Known attacks (×1): not an answer: This is a generic phrase, not a named attack.
+- Known-key (×1): **to the Inbox** as Known-key attack (race): Known-key distinguishing attacks on block ciphers are a named class in the cryptanalysis literature.
+- Kupyna (×1): not an answer: Kupyna is a hash function standard, not an attack.
+- Lane (×1): not an answer: Lane is a hash function, not an attack.
+- List (×1): not an answer: This is not a named cryptographic attack.
+- List Comparison Known attacks (×1): not an answer: This is not a recognised named cryptographic attack.
+- LogicLocker (×1): not an answer: LogicLocker is a hardware logic-locking tool, not a cryptographic attack.
+- Lunchtime (×1): **to the Inbox** as Lunchtime attack (heisenbug): The lunchtime attack is a named non-adaptive chosen-ciphertext attack (CCA1) on public-key encryption.
+- Lyra2 (×1): not an answer: Lyra2 is a password hashing function, not an attack.
+- MAC functions (×1): not an answer: MAC functions are primitives, not attacks.
+- MD5CRK (×1): not an answer: MD5CRK was a distributed brute-force effort rather than a named attack that broke MD5, so I'm unsure it qualifies.
+- Machines (×1): not an answer: This is not a named cryptographic attack.
+- Makwa (×1): not an answer: Makwa is a password hashing scheme, not an attack.
+- Man-in-the-middle attack (×1): **to the Inbox** as Man-in-the-middle attack (off-by-one): A man-in-the-middle attack is a well-known attack that breaks or weakens protocols such as key exchange.
+- Mathematics (×1): not an answer: This is a field of study, not an attack.
+- Merkle tree (×1): not an answer: A Merkle tree is a data structure, not an attack.
+- Merkle–Damgård construction (×1): not an answer: This is a hash construction, not an attack.
+- Message authentication (×1): not an answer: A general security goal, not a named attack.
+- Message authentication code (×1): not an answer: A cryptographic primitive, not an attack.
+- Message forgery (×1): not an answer: A generic goal or attack category, not a specific named attack on an algorithm.
+- Metasploit (×1): not an answer: A penetration-testing framework, not a cryptographic attack.
+- Microsoft Office password protection (×1): not an answer: A product feature, not a named attack.
+- Microsoft Research (×1): not an answer: An organisation, not an attack.
+- Military Cryptanalytics (×1): not an answer: A book, not an attack.
+- Mix network (×1): not an answer: An anonymity system, not an attack.
+- N-hash (×1): not an answer: A hash function, not an attack.
+- NIST hash function competition (×1): not an answer: A standardisation process, not an attack.
+- NSA Suite B (×1): not an answer: A cryptographic algorithm suite, not an attack.
+- Nadi (×1): not an answer: Not a cryptographic attack.
+- New side channel attack techniques (×1): not an answer: A generic phrase, not a specific named attack.
+- Nist.gov (×1): not an answer: A website, not an attack.
+- Onion routing (×1): not an answer: An anonymity technique, not an attack.
+- Open key models Related-key (×1): the model's name 'Related-key attack' is already in the bank: The garbled text contains 'Related-key', a real named attack that exploits keys with known differences.
+- Other functions (×1): not an answer: Not a named attack.
+- Outline of cryptography (×1): not an answer: A Wikipedia article, not an attack.
+- Passive attack (×1): not an answer: A broad category (eavesdropping), not a specific named attack.
+- Password Hashing Competition (×1): not an answer: A competition, not an attack.
+- Password cracking (×1): **to the Inbox** as Password cracking (npe): A named attack that breaks weakly protected password hashes.
+- Password cracking software (×1): not an answer: Tools, not a named attack.
+- Password hashing/ key stretching functions (×1): not an answer: Defensive primitives, not attacks.
+- Pepper (×1): not an answer: A defence concept, not an attack.
+- Peter Wright (×1): not an answer: A person (author of Spycatcher), not an attack.
+- Piling-up lemma (×1): not an answer: A mathematical lemma used as a tool in linear cryptanalysis, not a named attack itself.
+- Plaintext (×1): not an answer: Unencrypted data, not an attack.
+- Poly1305 (×1): not an answer: A message authentication code, not an attack.
+- Post-quantum cryptography (×1): not an answer: A field of cryptographic algorithms, not an attack.
+- Power Analysis Attacks (×1): **to the Inbox** as Power analysis attack (leak): A named family of side-channel attacks (SPA/DPA) that recovers secret keys from implementations by measuring power consumption.
+- Power-monitoring attack (×1): not an answer: A generic descriptive phrase for power analysis rather than a distinct named attack.
+- Proof of work (×1): not an answer: A computational-cost scheme used in consensus and anti-spam, not an attack.
+- Pseudorandom noise (×1): not an answer: A signal-processing concept, not a cryptographic attack.
+- Public-key cryptography (×1): not an answer: A cryptographic paradigm, not an attack.
+- Quantum cryptography (×1): not an answer: A field of cryptography, not an attack.
+- Quantum key distribution (×1): not an answer: A key-exchange protocol, not an attack.
+- RC4 (×1): not an answer: A stream cipher, which is the target of attacks rather than an attack.
+- RC4-Attack-AlF (×1): **to the Inbox** as AlFardan RC4 attack (race): The AlFardan et al. (2013) attack exploiting RC4 keystream biases to recover cookies in TLS.
+- RC4-Attack-FMS (×1): **to the Inbox** as Fluhrer-Mantin-Shamir attack (leak): The 2001 FMS attack exploiting weak key scheduling in RC4, famously used against WEP.
+- RC4-Attack-Man (×1): **to the Inbox** as Mantin attack (heisenbug): Itsik Mantin's RC4 keystream-bias attack, a real named attack on RC4.
+- RC4-Attack-Pau (×1): **to the Inbox** as Paul-Preneel attack (heisenbug): Paul and Preneel's 2004 analysis of RC4 keystream predictive states, a named attack on RC4.
+- RFC4347 (×1): not an answer: The DTLS 1.0 specification, not an attack.
+- RFC5246 (×1): not an answer: The TLS 1.2 specification, not an attack.
+- RFC5288 (×1): not an answer: Specifies AES-GCM cipher suites for TLS, not an attack.
+- RFC5705 (×1): not an answer: Specifies TLS keying material exporters, not an attack.
+- RFC5746 (×1): not an answer: Specifies the TLS renegotiation indication extension, a fix rather than an attack.
+- RFC5929 (×1): not an answer: Specifies TLS channel bindings, not an attack.
+- RFC6347 (×1): not an answer: The DTLS 1.2 specification, not an attack.
+- RFC6797 (×1): not an answer: Specifies HTTP Strict Transport Security, not an attack.
+- RFC6989 (×1): not an answer: Specifies additional Diffie-Hellman tests for TLS, not an attack.
+- RFC7258 (×1): not an answer: RFC 7258 is an IETF policy document on pervasive monitoring, not a named cryptographic attack.
+- RFC7366 (×1): not an answer: RFC 7366 describes encrypt-then-MAC for TLS, a defensive protocol design rather than an attack.
+- ROCA vulnerability (×1): **to the Inbox** as ROCA (leak): ROCA (CVE-2017-15361) is a named flaw in RSA key generation on Infineon chips that weakens the implementation.
+- RadioGatún (×1): not an answer: RadioGatún is a cryptographic hash function design, not an attack.
+- Random number generation (×1): not an answer: This is a general process, not a named attack.
+- Random numbers (×1): not an answer: This is a general concept, not a named attack.
+- Ransomware (×1): not an answer: Ransomware is a malware category that uses encryption as a weapon, not a cryptographic attack on an algorithm or protocol.
+- Red Button (×1): not an answer: I don't recognise this as a named cryptographic attack.
+- Related-key (×1): the model's name 'Related-key attack' is already in the bank: A related-key attack is a recognised cryptanalytic attack class that exploits relationships between keys to weaken a cipher.
+- Replay attack (×1): **to the Inbox** as Replay attack (npe): A replay attack re-sends captured messages to defeat a protocol's freshness guarantees, weakening authentication.
+- Riverbank Publications (×1): not an answer: This is a publisher, not an attack.
+- SHA-3 finalists (×1): not an answer: This refers to a group of hash algorithms in a NIST competition, not an attack.
+- SSL-Stripping (×1): **to the Inbox** as SSL stripping (leak): SSL stripping downgrades HTTPS connections to plaintext HTTP by intercepting traffic, weakening the protocol's protection.
+- Salt (×1): not an answer: A salt is a password-hashing input, not an attack.
+- SciEngines GmbH (×1): not an answer: This is a company, not an attack.
+- Secure Hash Algorithms (×1): not an answer: This is a family of hash functions, not an attack.
+- Secure channel (×1): not an answer: This is a concept for protected communication, not an attack.
+- Selectric (×1): not an answer: The IBM Selectric is a typewriter, not a cryptographic attack.
+- Self-service password reset (×1): not an answer: This is an account-recovery feature, not an attack.
+- Shabal (×1): not an answer: Shabal is a hash function, not an attack.
+- Shamir (×1): not an answer: Shamir alone names a person and a scheme (secret sharing), not a specific attack I can confirm.
+- Shared secret (×1): not an answer: A shared secret is a concept in key exchange, not an attack.
+- Side effect (×1): not an answer: This is a general term, not a named cryptographic attack.
+- Side-channel (×1): the model's name 'Side-channel attack' is already in the bank: Side-channel attacks exploit physical leakage such as timing or power use to recover secrets from implementations.
+- Side-channel attacks (×1): the model's name 'Side-channel attack' is already in the bank: Side-channel attacks exploit physical leakage such as timing or power use to recover secrets from implementations.
+- Sinkov statistic (×1): **to the Inbox** as Sinkov statistic (heisenbug): A statistical cryptanalysis test from Sinkov's work used to attack classical substitution ciphers.
+- SipHash (×1): not an answer: A keyed hash/PRF design, not an attack.
+- Skein (×1): not an answer: A hash function, not an attack.
+- Snefru (×1): not an answer: A hash function, not an attack.
+- Soviet (×1): not an answer: Not a cryptographic attack.
+- Sponge function (×1): not an answer: A construction used in hashing, not an attack.
+- Standardization (×1): not an answer: A process, not an attack.
+- Steganalysis (×1): not an answer: The field of detecting hidden messages, not a specific named attack.
+- Steganography (×1): not an answer: A technique for hiding messages, not an attack on cryptography.
+- Stream cipher (×1): not an answer: A class of cipher, not an attack.
+- Stream cipher attacks (×1): not an answer: A general category rather than a single named attack.
+- Streebog (×1): not an answer: A Russian hash function standard, not an attack.
+- Subliminal channel (×1): not an answer: A covert channel technique, not an attack that breaks or weakens a scheme.
+- Supply chain attack (×1): not an answer: A general software-security attack, not specific to cryptography.
+- Symmetric-key algorithm (×1): not an answer: A category of algorithm, not an attack.
+- TIME (×1): **to the Inbox** as TIME (race): A 2013 named side-channel attack that recovers secrets via compression sizes in TLS/HTTPS.
+- Table of costs of operations in elliptic curves (×1): not an answer: A reference table of operation costs, not an attack.
+- Tel Aviv University (×1): not an answer: A university, not an attack.
+- TeslaCrypt (×1): not an answer: A ransomware family, not a cryptographic attack.
+- This list may not reflect recent changes (×1): not an answer: Not a cryptographic attack; it is a stray phrase.
+- Tiger (×1): not an answer: A hash function, not an attack.
+- Timing attacks (×1): the model's name 'Timing attack' is already in the bank: A named side-channel attack class that exploits execution-time differences in cryptographic implementations.
+- Traffic analysis (×1): **to the Inbox** as Traffic analysis (leak): A named attack that infers secrets or identities from encrypted traffic patterns, weakening protocol privacy such as in Tor.
+- Trapdoor function (×1): not an answer: A cryptographic primitive concept, not an attack.
+- Trusted execution environments (×1): not an answer: A hardware security feature, not an attack.
+- Trusted timestamping (×1): not an answer: A timestamping service, not an attack.
+- Unicity distance (×1): not an answer: A cryptanalysis concept, not a named attack.
+- Utilization (×1): not an answer: Not a cryptographic attack.
+- Van Eck phreaking (×1): not an answer: An electromagnetic eavesdropping technique, not specifically a named attack on a cryptographic algorithm or protocol.
+- Watermarking attack (×1): not an answer: Targets watermarking schemes, which are not cryptographic algorithms or protocols.
+- Weak key (×1): not an answer: A property of a key, not a named attack.
+- Whirlpool (×1): not an answer: A hash function, not an attack.
+- Whitelist (×1): not an answer: An access-control list, not an attack.
+- WiFi (×1): not an answer: A wireless networking standard, not an attack.
+- Wire data (×1): not an answer: Not a named cryptographic attack.
+- Zendian problem (×1): not an answer: A cryptanalysis puzzle, not a named attack that breaks a system.
+- Zygalski sheets (×1): **to the Inbox** as Zygalski sheets (race): A WWII Polish cryptanalytic technique that exploited Enigma's message keys.
+- acoustic emissions (×1): not an answer: A physical signal, not a named attack.
+- asynchronous CPUs (×1): not an answer: A processor design, not an attack.
+- computer security (×1): not an answer: A broad field, not a specific attack.
+- constant-weight code (×1): not an answer: A coding-theory construct, not an attack.
+- cryptographic key (×1): not an answer: A cryptographic primitive, not an attack.
+- key derivation functions (×1): not an answer: A cryptographic primitive, not an attack.
+- key stretching (×1): not an answer: A defensive technique, not an attack.
+- machine learning (×1): not an answer: A field of study, not an attack.
+- message authentication codes (×1): not an answer: A cryptographic primitive, not an attack.
+- radio waves (×1): not an answer: A physical phenomenon, not an attack.
+- social engineering (×1): not an answer: A non-cryptographic attack category that does not target an algorithm or protocol.
+- table lookups (×1): not an answer: A programming operation, not an attack.
+- v t e Cryptography (×1): not an answer: A Wikipedia navbox artifact, not an attack.

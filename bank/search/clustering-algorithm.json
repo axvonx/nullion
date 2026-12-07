@@ -10,7 +10,12 @@
  "fuzzy c-means": "fuzzy c-means clustering algorithm",
  "OPTICS": "OPTICS density-based clustering algorithm",
  "mean shift": "Mean Shift clustering algorithm",
+ "Consensus clustering": "consensus clustering ensemble of partitions",
  "self-organizing map": "self-organizing map clustering neural network",
+ "LEACH": "LEACH Low Energy Adaptive Clustering Hierarchy",
+ "HCS clustering algorithm": "HCS clustering Highly Connected Subgraphs algorithm",
+ "Correlation clustering": "correlation clustering machine learning",
+ "Web-scale k-means clustering": "Web-scale k-means clustering Sculley mini-batch",
  "Elkan's k-means": "Elkan's k-means clustering algorithm",
  "CLARANS": "CLARANS clustering algorithm",
  "ROCK": "ROCK categorical clustering algorithm",
@@ -66,5 +71,8 @@
  "HCS clustering": "HCS clustering Highly Connected Subgraphs algorithm",
  "latent class analysis": "Latent class analysis statistical clustering",
  "possibilistic c-means": "Possibilistic c-means clustering",
+ "Nearest-neighbor chain algorithm": "nearest-neighbor chain algorithm hierarchical clustering",
+ "Normalized cut": "normalized cut Shi Malik spectral clustering",
+ "Genie": "Genie hierarchical clustering algorithm Gagolewski",
  "BIRCH": "BIRCH hierarchical clustering algorithm"
 }

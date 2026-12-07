@@ -6,7 +6,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - compact disc | CD | Compact Disk | CD-DA (auto)
 - CD-ROM | Compact Disc Read-Only Memory (auto)
 - DVD | DVD-Video | Digital Versatile Disc | Digital Video Disc (auto)
-- Blu-ray | Blu-ray Disc | BD (auto)
+- Blu-ray | Blu-ray Disc | BD | BD-R XL | BD-RE XL (auto)
 - CD-R | CD Recordable (auto)
 - floppy disk | Diskette | Floppy | Floppy disc (auto)
 - 3.5-inch floppy disk | 3.5in floppy (auto)
@@ -33,7 +33,7 @@ id: removable-storage · domain: everyday-computing · status: approved
 - M-DISC (auto)
 - MiniDisc (auto)
 - CD-i (auto)
-- LaserDisc (auto)
+- LaserDisc | Hi-Vision LaserDisc | Hi-Vision LD (auto)
 - Super Audio CD | SACD (auto)
 
 ## Race condition
@@ -48,6 +48,21 @@ id: removable-storage · domain: everyday-computing · status: approved
 - VideoNow (auto)
 - DIVX | DIVX disc (auto)
 - BD-XL (auto)
+- Disk pack (auto)
+- MIL-CD (auto)
+- UDO (auto)
+- VMD (auto)
+- Clik! (auto)
+- Iomega Clik! (auto)
+- DEC RX01 (auto)
+- DEC RX02 (auto)
+- DEC RX50 (auto)
+- HD DVD-R (auto)
+- HD DVD-RAM (auto)
+- HD DVD-RW (auto)
+- IBM 33FD (auto)
+- IBM 43FD (auto)
+- IBM 53FD (auto)
 
 ## Heisenbug
 - MD Data (auto)
@@ -103,13 +118,19 @@ id: removable-storage · domain: everyday-computing · status: approved
 - Quick Disk (auto)
 - Stacked Volumetric Optical Disc (auto)
 - CD-ROM XA (auto)
+- Nintendo 64DD disk (auto)
+- Caleb UHD144 (auto)
+- PDD (auto)
+- MD Data 2 (auto)
+- ProData (auto)
 
 ## Bit Flip
 - DiscoVision
   note: DiscoVision was MCA's brand for the first consumer optical video disc, the format later sold as LaserDisc, and its first North American title was Jaws in December 1978.
 
 ## Inbox
-- MD Data 2 (suggested: heisenbug)
-- Iomega Clik! (suggested: race)
 - Famicom Disk System disk (suggested: heisenbug)
-- Nintendo 64DD disk (suggested: heisenbug)
+- Famicom Disk System (suggested: leak)
+- MGT (SAM Coupé) (suggested: race)
+- WORM (suggested: npe)
+- LS-120/LS-240 (suggested: leak)

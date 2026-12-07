@@ -1,0 +1,554 @@
+# Missed-guess triage: it-outage.md (2026-12-07)
+
+## it-outage · Name a famous IT outage
+
+- + jobj.items[x].headline + (×1): not an answer: Code fragment, not an outage.
+- + jobj.items[x].kickername + (×1): not an answer: Code fragment, not an outage.
+- +a.location+' '+a.value+" "+getAPILabel (×1): not an answer: Code fragment, not an outage.
+- - pts chevron_right (×1): not an answer: UI text, not an outage.
+- 100,000 malicious endpoints (×1): not an answer: A count describing an attack, not a named outage.
+- 17,000 passengers on international flights (×1): not an answer: A passenger count, not a named outage.
+- 32-bit (×1): not an answer: A architecture term, not an outage.
+- 76% of Biggest Creators Stay on Top (×1): not an answer: Page text, not an outage.
+- A/B Test Calculator (×1): not an answer: A statistics tool, not an outage.
+- A2LL (×1): **to the Inbox** (judge unsure) as A2LL (heisenbug): Not recognised as any known IT outage; needs reviewer check.
+- AI (×1): not an answer: A technology field, not a named outage.
+- AI Custom Research (×1): not an answer: Page text, not an outage.
+- AMP Validator (×1): not an answer: A web tool, not an outage.
+- AT&T (×1): not an answer: A company name without a specific outage, and AT&T had several.
+- AWS (×1): not an answer: A company name without a specific outage, and AWS had several.
+- About (×1): not an answer: Page text, not an outage.
+- About G2 (×1): not an answer: Page text, not an outage.
+- About Us (×1): not an answer: Page text, not an outage.
+- Academy (×1): not an answer: Page text, not an outage.
+- Add your product/service (×1): not an answer: Page text, not an outage.
+- Advertising Disclosure (×1): not an answer: Page text, not an outage.
+- Airbus A350 (×1): not an answer: An aircraft model, not an outage.
+- All currencies (×1): not an answer: Page text, not an outage.
+- Android (×1): not an answer: An operating system, not an outage.
+- Apple (×1): not an answer: A company name without a specific outage.
+- Ariane 4 (×1): not an answer: A rocket model, not a named outage.
+- Ariane 5 (×1): **to the Inbox** as Ariane 5 Flight 501 (npe): The 1996 Ariane 5 Flight 501 failure, caused by a software integer overflow, is a classic computing failure.
+- Ariane flight V88 (×1): **to the Inbox** (judge unsure) as Ariane flight V88 (heisenbug): An Ariane launch failure whose cause I cannot confirm as a software or IT outage.
+- Asean+ (×1): not an answer: ASEAN+ is a diplomatic grouping, not an outage.
+- Athletics (×1): not an answer: A sport, not an outage.
+- Atomy Malaysia marks 10 years as Carnival draws large crowds (×1): not an answer: Page text, not an outage.
+- Audio (×1): not an answer: A generic term, not an outage.
+- Bad Reviews (×1): not an answer: Page text, not an outage.
+- Badminton (×1): not an answer: A sport, not an outage.
+- Bank of Queensland (×1): **to the Inbox** (judge unsure) as Bank of Queensland (heisenbug): A bank; I cannot confirm any famous IT outage attributed to it.
+- Become a partner (×1): not an answer: Page text, not an outage.
+- Becton Dickinson (×1): not an answer: A medical device company with no known famous IT outage.
+- Beresheet (×1): not an answer: An Israeli lunar lander crash, not an IT outage.
+- Big Data (×1): not an answer: A concept, not an outage.
+- Biggest IT outages in history at a glance (×1): not an answer: Page heading, not a specific outage.
+- Billing Info (×1): not an answer: Page text, not an outage.
+- Blog (×1): not an answer: A generic term, not an outage.
+- Boeing 737 Next Generation (×1): not an answer: An aircraft model, not an outage.
+- Boeing 787 Dreamliner (×1): not an answer: An aircraft model; its famous problems were battery fires, not IT outages.
+- Bombardier CRJ-200 (×1): not an answer: An aircraft model, not an outage.
+- Bonus (×1): not an answer: A generic term, not an outage.
+- Book my briefing (×1): not an answer: Page text, not an outage.
+- Bookmark (×1): not an answer: A generic term, not an outage.
+- Bookmarks (×1): not an answer: A generic term, not an outage.
+- Brevo (×1): not an answer: An email platform company with no known famous outage.
+- British Post Office scandal (×1): not an answer: A miscarriage-of-justice scandal over faulty Horizon software, not an outage or crash.
+- Bubble Bobble Revolution (×1): not an answer: A video game title, not an outage.
+- Build Your Brand Website (×1): not an answer: Page text, not an outage.
+- Bursa Overview (×1): not an answer: Page text, not an outage.
+- Business (×1): not an answer: Generic word, not an outage.
+- Business News (×1): not an answer: Page text, not an outage.
+- Buyer Intent (×1): not an answer: Marketing term, not an outage.
+- CBS News (×1): not an answer: A news organisation, not an outage.
+- CD (×1): not an answer: A storage medium, not an outage.
+- CMO (×1): not an answer: Job title abbreviation, not an outage.
+- CRM (×1): not an answer: A software category, not a specific outage.
+- CRO (×1): not an answer: Marketing abbreviation, not an outage.
+- Can You Work as a Freelancer With Just Free Software? (×1): not an answer: Article headline, not an outage.
+- Canada Revenue Agency (×1): not an answer: A government agency, not an outage.
+- CardX (×1): not an answer: Not a known outage.
+- CareFusion (×1): not an answer: A medical device company, not an outage.
+- Careers (×1): not an answer: Page text, not an outage.
+- Category:Computer security exploits (×1): not an answer: A Wikipedia category page, not an outage.
+- Cause (×1): not an answer: Generic word, not an outage.
+- Change Password (×1): not an answer: UI text, not an outage.
+- Cheat Sheets (×1): not an answer: Page text, not an outage.
+- Chinook (×1): not an answer: A helicopter or sample database, not an outage.
+- Classifieds (×1): not an answer: Page text, not an outage.
+- Cloud (×1): not an answer: A general technology term, not a specific outage.
+- Collins Aerospace (×1): **to the Inbox** as Collins Aerospace (race): A 2025 ransomware attack disabled its MUSE check-in system and disrupted several European airports.
+- Columnists (×1): not an answer: A page section label, not an IT outage.
+- Community Guidelines (×1): not an answer: Website policy text, not an IT outage.
+- Community Sports (×1): not an answer: Not an IT outage.
+- Compress PNG/JPG (×1): not an answer: A tool function, not an outage.
+- Computer Weekly (×1): not an answer: A publication, not an outage.
+- Conner Forrest (×1): not an answer: A person (journalist), not an outage.
+- Contact Sales (×1): not an answer: Website page text, not an outage.
+- Contact Support (×1): not an answer: Website page text, not an outage.
+- Content Marketing Subscription (×1): not an answer: Marketing page text, not an outage.
+- Content Usage Guidelines (×1): not an answer: Website policy text, not an outage.
+- Cookie Policy (×1): not an answer: Website policy text, not an outage.
+- Cookie Preferences (×1): not an answer: Website UI text, not an outage.
+- Copyright Complaint Policy (×1): not an answer: Website policy text, not an outage.
+- Corrupted Blood incident (×1): not an answer: A World of Warcraft game-bug event, not a computer system or service outage, crash, or overload.
+- Cost Breakdown by Error Type (×1): not an answer: Looks like a report or page heading, not an outage.
+- Coupons 99+ Website Builders Wix (×1): not an answer: Spam or page text, not an outage.
+- Credit Card Processing (×1): not an answer: A generic service category, not an outage.
+- Credit Card Processing Paysafe (×1): not an answer: A payment service category, not an outage.
+- CryoSat-1 (×1): not an answer: A satellite whose 2005 loss was a launch failure, not an IT outage.
+- Customer Marketing (×1): not an answer: Generic marketing text, not an outage.
+- Customer Stories (×1): not an answer: Website page text, not an outage.
+- DMCA Policy (×1): not an answer: Website policy text, not an outage.
+- Data Center Knowledge (×1): not an answer: A publication, not an outage.
+- Data Solutions (×1): not an answer: A generic service category, not an outage.
+- Debian (×1): not an answer: A Linux distribution, not an outage.
+- Demand Generation (×1): not an answer: Marketing term, not an IT outage.
+- Department of Environment (×1): not an answer: Government body, not an IT outage.
+- Deutsch (×1): not an answer: The German language, not an IT outage.
+- Dharan barracks (×1): not an answer: Military site, associated with the 1996 bombing, not an IT outage.
+- Digital Agency (×1): not an answer: Government body, not an IT outage.
+- Disclosure (×1): not an answer: Generic term, not an IT outage.
+- Dividends (×1): not an answer: Financial term, not an IT outage.
+- Do Not Sell My Data (×1): not an answer: Privacy opt-out link text, not an IT outage.
+- Do Not Sell My Information (×1): not an answer: Privacy opt-out link text, not an IT outage.
+- Domain Expiration Checker (×1): not an answer: Web tool, not an IT outage.
+- Download now! (×1): not an answer: Page text, not an IT outage.
+- Dummy Image Generator (×1): not an answer: Placeholder image tool, not an IT outage.
+- ESG (×1): not an answer: Investment criteria acronym, not an IT outage.
+- Eating Out (×1): not an answer: Everyday phrase, not an IT outage.
+- Editorial Policy (×1): not an answer: Publishing term, not an IT outage.
+- Education (×1): not an answer: Generic term, not an IT outage.
+- Education News (×1): not an answer: News section label, not an IT outage.
+- Edwards Air Force Base (×1): not an answer: Military base, not an IT outage.
+- Entertainment & Style (×1): not an answer: Page section label, not an IT outage.
+- Environment (×1): not an answer: Generic term, not an IT outage.
+- Español (×1): not an answer: The Spanish language, not an IT outage.
+- Ether (×1): not an answer: Cryptocurrency or classical term, not an IT outage.
+- European Space Agency (×1): not an answer: Space agency, not an IT outage.
+- Eve Online (×1): **to the Inbox** (judge unsure) as EVE Online (race): Real online game with server downtime, but I cannot confirm a famous outage named after it.
+- Events (×1): not an answer: Generic term, not an IT outage.
+- Exchange Rates (×1): not an answer: A financial concept, not an IT outage.
+- F-22 Raptors (×1): not an answer: A fighter aircraft, not an IT outage.
+- FAQs (×1): not an answer: A generic web page type, not an outage.
+- Facebook facebook (×1): not an answer: Names the company without a specific outage or year, and Facebook has had several outages.
+- Favicon Generator (×1): not an answer: A web tool, not an outage.
+- Financial Results (×1): not an answer: A business report, not an outage.
+- Focus (×1): not an answer: A generic word, not a named outage.
+- Food (×1): not an answer: Not an IT outage.
+- Food Food News (×1): not an answer: Not an IT outage.
+- Food News (×1): not an answer: Not an IT outage.
+- Food for Thought (×1): not an answer: Not an IT outage.
+- Football (×1): not an answer: A sport, not an IT outage.
+- For You (×1): not an answer: A generic feed label, not an outage.
+- Forbes (×1): not an answer: A magazine, not an IT outage.
+- Forums (×1): not an answer: A generic web feature, not an outage.
+- Français (×1): not an answer: A language name, not an IT outage.
+- Free QR Code Generator (×1): not an answer: A web tool, not an outage.
+- G2 Advertising (×1): not an answer: A product area of G2, not an outage.
+- G2 MCP (×1): not an answer: A G2 product feature, not an outage.
+- G2 Scoring Methodologies (×1): not an answer: A G2 documentation topic, not an outage.
+- G2 Tea newsletter (×1): not an answer: A G2 newsletter, not an outage.
+- G2 University (×1): not an answer: A G2 learning resource, not an outage.
+- G2 for Emerging Brands (×1): not an answer: A G2 marketing program, not an outage.
+- G2 for Enterprise (×1): not an answer: A G2 product offering, not an outage.
+- G2 for Marketing (×1): not an answer: A G2 product offering, not an outage.
+- G2 for Sales (×1): not an answer: This is a G2 software product listing, not an IT outage.
+- G2 for Services (×1): not an answer: This is a G2 software product listing, not an IT outage.
+- Gemini 4 (×1): not an answer: Gemini is an AI model family, and this names no outage.
+- Gemini 5 (×1): not an answer: Gemini is an AI model family, and this names no outage.
+- GetResponse (×1): not an answer: GetResponse is an email marketing company with no famous outage.
+- Global Tech Outages (×1): not an answer: This is a generic category, not a named instance of an outage.
+- Go Premium (×1): not an answer: This is a product or subscription label, not an outage.
+- Golf (×1): not an answer: Golf is a sport and not a computing outage.
+- Google (×1): not an answer: Google had several outages, so a bare company name lacks the year needed to identify one.
+- Guitar Hero II (×1): not an answer: This is a video game, not an outage.
+- Gzip Compression (×1): not an answer: This is a compression technique, not an outage.
+- Hacker News (×1): not an answer: Hacker News is a website, and the name alone identifies no famous outage.
+- Harshita Tewari (×1): not an answer: This is a person's name with no link to an IT outage.
+- Health & Family (×1): not an answer: This is a generic section or category name, not an outage.
+- Heartbleed (×1): not an answer: Heartbleed is a security vulnerability in OpenSSL, not an outage.
+- Hickam AFB (×1): not an answer: Hickam Air Force Base is a military installation, not an outage.
+- Hitomi (×1): not an answer: Hitomi was a satellite lost in 2016, which is a spacecraft failure rather than a computer system outage.
+- Hockey (×1): not an answer: Hockey is a sport and not a computing outage.
+- Home (×1): not an answer: This is a generic word, not a named outage.
+- HostArmada (×1): not an answer: HostArmada is a hosting company with no famous outage.
+- Hostinger (×1): not an answer: Hostinger is a web hosting company, and the name alone identifies no famous outage.
+- Hostinger Website Builder (×1): not an answer: This is a hosting product, not a named outage.
+- House of Lords (×1): not an answer: The House of Lords is a legislative chamber, and this names no IT outage.
+- How AI Is Judging You (×1): not an answer: This is a title or headline, not an outage.
+- Hrvatski (×1): not an answer: Hrvatski is the Croatian word for Croatian, not an outage.
+- I Reviewed G2's 7 Best Patch Management Software (×1): not an answer: This is a listicle page title, not an IT outage.
+- I mpact (×1): not an answer: A garbled word with no outage behind it.
+- IONOS (×1): not an answer: A hosting company name with no famous outage.
+- IONOS Website Builder (×1): not an answer: A product, not an outage.
+- IPO (×1): not an answer: A financial term, not an outage.
+- Impact (×1): not an answer: A generic word, not an outage.
+- In Other Media (×1): not an answer: A generic phrase, not an outage.
+- Indonesia (×1): not an answer: A country name that does not identify a specific outage.
+- Industry Insights (×1): not an answer: A generic phrase, not an outage.
+- Insight (×1): not an answer: A generic word, not an outage.
+- InterServer (×1): not an answer: A hosting company with no famous outage.
+- International Date Line (×1): not an answer: A geographic concept, not an IT outage.
+- Investor Relations (×1): not an answer: A business function, not an outage.
+- Iraqi Al-Husayn missile (×1): not an answer: A military weapon, not a computer system outage.
+- Italiano (×1): not an answer: A language name, not an outage.
+- JS & CSS Minifier (×1): not an answer: A developer tool, not an outage.
+- Jennifer Gregory (×1): not an answer: A person's name, not an outage.
+- Jet Set Willy (×1): not an answer: A 1984 video game, not an outage.
+- Jira (×1): not an answer: A project-tracking product, not an outage.
+- Job Opportunities (×1): not an answer: A generic phrase, not an outage.
+- Kadena Air Base (×1): not an answer: A military base, not an IT outage.
+- Kentik (×1): not an answer: A network observability company with no famous outage.
+- Knight Capital Group (×1): **to the Inbox** as Knight Capital Group (race): Its 2012 trading software deployment failure lost about $440M in 45 minutes.
+- Kuali (×1): not an answer: An open-source software suite for universities, not an outage.
+- Landing Page Creators (×1): not an answer: A generic phrase, not an outage.
+- Landing Page Creators Wix (×1): not an answer: Page text for a website builder's landing page feature, not an outage.
+- Latest (×1): not an answer: A generic word, not an outage.
+- Leaders Merchant Services (×1): not an answer: A payments company, not an outage.
+- Legal (×1): not an answer: A generic word, not an outage.
+- Legal Terms (×1): not an answer: Website footer text, not an outage.
+- Let me help (×1): not an answer: Chat widget text, not an outage.
+- Letters (×1): not an answer: A generic word, not an outage.
+- Lifestyle (×1): not an answer: A generic word, not an outage.
+- Lifestyle Entertainment & Style (×1): not an answer: Website navigation text, not an outage.
+- Lime (×1): not an answer: A fruit or a scooter company, not an outage.
+- Load more (×1): not an answer: Button text, not an outage.
+- Local Business (×1): not an answer: A generic phrase, not an outage.
+- Lockheed YF-22 (×1): not an answer: An aircraft prototype, not an outage.
+- Log Out (×1): not an answer: Button text, not an outage.
+- Login In Now (×1): not an answer: Page text, not an outage.
+- London Ambulance Service § Innovation (×1): not an answer: A Wikipedia section heading, not a named outage.
+- Lorem Ipsum Generator (×1): not an answer: A placeholder-text tool, not an outage.
+- Magyar (×1): not an answer: The Hungarian language, not an outage.
+- Manage For You (×1): not an answer: Page text, not an outage.
+- Manage Logins (×1): not an answer: Page text, not an outage.
+- Manual of Style for standalone lists (×1): not an answer: A Wikipedia style guideline page, not an outage.
+- Market Intelligence (×1): not an answer: A generic business phrase, not an outage.
+- Market Movers (×1): not an answer: A financial-news term, not an outage.
+- Market Watch (×1): not an answer: A financial news site, not an outage.
+- Market Watch Bursa Overview (×1): not an answer: A financial market page, not an outage.
+- Markets (×1): not an answer: A generic word, not a named outage.
+- Mars Climate Orbiter (×1): **to the Inbox** (judge unsure) as Mars Climate Orbiter (leak): A spacecraft lost in 1999 to a units mismatch in its software, which is a famous software failure but not clearly an outage of a computer system or online service.
+- Mars Global Surveyor (×1): not an answer: A Mars orbiter mission, not an IT outage.
+- Mars Pathfinder (×1): not an answer: A Mars lander mission, not an IT outage.
+- Mars Polar Lander (×1): not an answer: A Mars lander mission that was lost, not an IT outage.
+- Medtronic (×1): not an answer: A medical device company, not an outage.
+- Methodology (×1): not an answer: A generic word, not a named outage.
+- Metro (×1): not an answer: A news publication, not an outage.
+- Metro Metro News (×1): not an answer: Page or site text, not an outage.
+- Metro News (×1): not an answer: A news publication, not an outage.
+- Minus World (×1): not an answer: A game glitch level, not an IT outage.
+- MissingNo (×1): not an answer: A Pokémon glitch, not an IT outage.
+- More Classifieds (×1): not an answer: Page or site text, not an outage.
+- More Stories (×1): not an answer: Page text, not an outage.
+- Motorsport (×1): not an answer: A sport, not an outage.
+- Multidata Systems International (×1): not an answer: A company, not an outage.
+- Multiple URL Opener (×1): not an answer: A software tool, not an outage.
+- My Portfolio (×1): not an answer: Generic page text, not an outage.
+- My screen resolution (×1): not an answer: A display setting, not an outage.
+- NASA (×1): not an answer: An agency, not a specific outage.
+- Nation (×1): not an answer: A generic word, not an outage.
+- Nederlands (×1): not an answer: The Dutch word for language, not an outage.
+- News (×1): not an answer: A generic word, not an outage.
+- News & Insights (×1): not an answer: Page text, not an outage.
+- News Latest (×1): not an answer: Page text, not an outage.
+- Newsstand (×1): not an answer: Not an IT outage; a page or section name.
+- Nintendo DS (×1): not an answer: A handheld console, not an outage.
+- Norsk bokmål (×1): not an answer: A Norwegian written language, not an outage.
+- Northeast blackout of 2003 (×1): **to the Inbox** (judge unsure) as Northeast blackout of 2003 (race): A real 2003 power blackout partly caused by a software race condition in an alarm system, but it is primarily a power outage, so the category fit is unclear.
+- OpenSSL (×1): not an answer: A cryptography library; it was involved in Heartbleed, a vulnerability, not an outage.
+- Operational tools My screen resolution (×1): not an answer: Page text, not an outage.
+- Opinion (×1): not an answer: Page text, not an outage.
+- Opinion Columnists (×1): not an answer: Page text, not an outage.
+- Other Sports (×1): not an answer: Page text, not an outage.
+- Our Rate Card (×1): not an answer: Page text, not an outage.
+- Our Writers Meet the people behind the words (×1): not an answer: Page text, not an outage.
+- Pac-Man (×1): not an answer: An arcade game, not an outage.
+- Package & Pricing (×1): not an answer: Page text, not an outage.
+- PaymentCloud (×1): not an answer: A payment processing company, not a named outage.
+- Payroll (×1): not an answer: Not an outage; a general term.
+- Paysafe (×1): not an answer: A payments company, not a named outage.
+- People & Living (×1): not an answer: Page text, not an outage.
+- Performance tools Gzip Compression (×1): not an answer: Page text, not an outage.
+- Phobos 1 (×1): not an answer: A Soviet spacecraft lost in 1988 after a software error; a mission failure, not a computer system outage.
+- Phobos program (×1): not an answer: A Soviet space program, not an outage.
+- Photos (×1): not an answer: Not an outage; a general term or app.
+- Pinterest pinterest (×1): not an answer: Names a service but no specific outage.
+- PlayStation 2 (×1): not an answer: A console, not an outage.
+- PlayStation Underground (×1): not an answer: A Sony program or magazine, not an outage.
+- Pokémon (×1): not an answer: A franchise, not an outage.
+- Pokémon Red and Blue (×1): not an answer: A pair of video games, not an IT outage.
+- Polski (×1): not an answer: The Polish language, not an IT outage.
+- Popular tools (×1): not an answer: Generic page text, not an IT outage.
+- Popular tools Compress PNG/JPG (×1): not an answer: Website navigation text, not an IT outage.
+- Portfolio Website (×1): not an answer: A generic website type, not an IT outage.
+- Português (×1): not an answer: The Portuguese language, not an IT outage.
+- Preksha Buttan (×1): not an answer: A personal name, not an IT outage.
+- Press (×1): not an answer: Generic page text, not an IT outage.
+- Privacy Statement (×1): not an answer: A legal document type, not an IT outage.
+- Product Marketing (×1): not an answer: A business function, not an IT outage.
+- Profile (×1): not an answer: Generic page text, not an IT outage.
+- Project Management (×1): not an answer: A discipline, not an IT outage.
+- Project Management Software (×1): not an answer: A software category, not an IT outage.
+- Project Management Software monday.com (×1): not an answer: A software product, not an IT outage.
+- Prompt Engineering (×1): not an answer: A discipline, not an IT outage.
+- RSS Feeds (×1): not an answer: A web technology, not an IT outage.
+- RSS rss (×1): not an answer: A web technology, not an IT outage.
+- Redirect Checker (×1): not an answer: A web tool, not an IT outage.
+- Remote Support (×1): not an answer: A service category, not an IT outage.
+- Report a mistake (×1): not an answer: Generic page text, not an IT outage.
+- Resource Library (×1): not an answer: Generic page text, not an IT outage.
+- Responsive Checker (×1): not an answer: A web tool, not an IT outage.
+- Revenue/Marketing Operations (×1): not an answer: A business function, not an IT outage.
+- Reviews (×1): not an answer: Generic page text, not an IT outage.
+- Robots.txt Checker (×1): not an answer: A web tool, not an IT outage.
+- Rokot (×1): not an answer: Rokot is a Russian launch vehicle, not an IT outage.
+- Română (×1): not an answer: A Romanian word or page text, not an IT outage.
+- RuneScape (×1): not an answer: An online game, named without any specific outage.
+- Russian Space Research Institute (×1): not an answer: An organisation, not an outage.
+- S/MIME (×1): not an answer: An email security standard, not an outage.
+- SCMP (×1): not an answer: The South China Morning Post, a newspaper, not an outage.
+- SQUARESPACE STARTER GUIDE (×1): not an answer: Page text, not an outage.
+- SQUARESPACE STARTER GUIDE Portfolio Website (×1): not an answer: Page text, not an outage.
+- SSH (×1): not an answer: A network protocol, not an outage.
+- SSL (×1): not an answer: A security protocol, not an outage.
+- SSL Checker (×1): not an answer: A tool, not an outage.
+- Sagar Joshi (×1): not an answer: A person's name, not an outage.
+- Say What (×1): not an answer: A phrase or joke, not an outage.
+- Schiaparelli Mars lander (×1): not an answer: A spacecraft that crashed on landing, not an IT outage.
+- Search (×1): not an answer: A generic word or UI label, not an outage.
+- See All Tools (×1): not an answer: UI text, not an outage.
+- Select Location (×1): not an answer: UI text, not an outage.
+- Select your language en Dansk (×1): not an answer: UI text, not an outage.
+- Share Link Creator (×1): not an answer: A tool, not an outage.
+- Shopify (×1): not an answer: An e-commerce company, not an outage.
+- Show more related posts (×1): not an answer: UI text, not an outage.
+- Site Down or Not (×1): not an answer: A site-checking tool, not an outage.
+- Site Help & Feedback (×1): not an answer: UI text, not an outage.
+- Site Map (×1): not an answer: A page or website structure, not an outage.
+- SiteGround (×1): not an answer: A web hosting company, not an outage.
+- Sitemap (×1): not an answer: A sitemap is a web file format, not an outage.
+- Skip (×1): not an answer: A generic word, not an outage.
+- Smart ship USS Yorktown (×1): **to the Inbox** as USS Yorktown (race): In 1997 the USS Yorktown's propulsion failed after a divide-by-zero error in its shipboard software.
+- Smartsheet (×1): not an answer: A work-management software company with no famous outage of this name.
+- Sony BMG (×1): not an answer: A record company; the name alone does not identify an outage.
+- Sony BMG copy protection rootkit scandal (×1): not an answer: A 2005 security scandal over installed rootkits, not an outage, crash or overload.
+- South China Morning Post (×1): not an answer: A newspaper, not an outage.
+- Spirit (×1): not an answer: Too generic to identify a famous outage.
+- Sport (×1): not an answer: A generic word, not an outage.
+- Sport Football (×1): not an answer: Not an outage.
+- SpringBoard (×1): not an answer: The iOS app launcher, not an outage.
+- Squarespace (×1): not an answer: A website builder company with no famous outage of this name.
+- Squarespace Starter Guide (×1): not an answer: A help document, not an outage.
+- StarCherish.com (×1): not an answer: A website name, not a known outage.
+- StarPicks (×1): not an answer: Not a known outage.
+- StarPlus (×1): not an answer: A streaming service name, not a known outage.
+- Start Here (×1): not an answer: Page text, not an outage.
+- Stax (×1): not an answer: Not a known outage.
+- Steam (×1): not an answer: A platform name; it has had outages but no specific famous one is named.
+- Submit a Pitch Use this easy form to submit a content idea (×1): not an answer: Page text, not an outage.
+- Subscribe (×1): not an answer: Page text, not an outage.
+- Subscription Info (×1): not an answer: Page text, not an outage.
+- Subscriptions (×1): not an answer: Generic term, not an outage.
+- Suomi (×1): not an answer: The Finnish name for Finland, not an outage.
+- Super Mario Bros (×1): not an answer: A video game, not an outage.
+- Svenska (×1): not an answer: Swedish word for a language, not an IT outage.
+- TLS (×1): not an answer: A cryptographic protocol, not a named outage.
+- Teamwork (×1): not an answer: A project-management software product, not an outage.
+- Tech (×1): not an answer: A generic word, not a specific outage.
+- Tech Tech Thoughts (×1): not an answer: Blog or site name, not an outage.
+- Tech Thoughts (×1): not an answer: Blog or site name, not an outage.
+- TechBlend A collection of the best tech news and content (×1): not an answer: Site description, not an outage.
+- TechRepublic Academy (×1): not an answer: Training product from a tech publisher, not an outage.
+- TechRepublic Forums (×1): not an answer: Website forum, not an outage.
+- TechRepublic Premium (×1): not an answer: Subscription product, not an outage.
+- Technology (×1): not an answer: A generic word, not a specific outage.
+- Tennis (×1): not an answer: A sport, not an IT outage.
+- Terms (×1): not an answer: Generic word, not an outage.
+- Terms & Conditions (×1): not an answer: Legal document, not an outage.
+- Terms and Conditions (×1): not an answer: Legal document, not an outage.
+- Terms of Use (×1): not an answer: Legal document, not an outage.
+- Testing Methodology (×1): not an answer: A general concept, not an outage.
+- The AI-Ready Workplace Hub (×1): not an answer: Marketing page text, not an outage.
+- The Anatomy of a Modern Tech Failure (×1): not an answer: An article title, not a named outage.
+- The DAO (×1): not an answer: A smart-contract project whose 2016 incident was an exploit, not an outage.
+- The Enterprise Guide to Scalable AI (×1): not an answer: Guide title, not an outage.
+- The Guardian (×1): not an answer: A newspaper, not an IT outage.
+- The IRIS Reality Check (×1): not an answer: Page or report title, not an outage.
+- The Star Digital Access (×1): not an answer: Newspaper subscription product, not an outage.
+- The Star ePaper (×1): not an answer: Newspaper digital edition, not an outage.
+- The biggest IT outages in history by year (×1): not an answer: This is a page title for a list, not a specific outage.
+- The outage lasted about 5.5 hours (×1): not an answer: This is a descriptive sentence, not a named outage.
+- Therac-25 (×1): **to the Inbox** as Therac-25 (race): The Therac-25 radiation machine's software faults caused fatal malfunctions in 1985-87, a well-documented computing failure.
+- Time formatting and storage bugs (×1): not an answer: This is a generic category of bugs, not a specific outage.
+- Tiếng Việt (×1): not an answer: This is the Vietnamese language name.
+- Toggle navigation (×1): not an answer: This is a website UI element label.
+- Tools Glossary Website Builder Glossary (×1): not an answer: This is website navigation text.
+- Top Products (×1): not an answer: This is website page text.
+- Tor (×1): not an answer: Tor is an anonymity network, not an outage.
+- Toyota's electronic throttle control system (×1): not an answer: This is an automotive system, and its unintended-acceleration investigation is not an IT outage.
+- Transactions (×1): not an answer: This is a generic term, not a specific outage.
+- Travel & Culture (×1): not an answer: This is website category text.
+- Trends Across Time (×1): not an answer: This is website page text.
+- Trinity patch (×1): **to the Inbox** (judge unsure) as Trinity patch (heisenbug): I do not recognise a famous IT outage called the Trinity patch, so it needs a reviewer.
+- True or Not (×1): not an answer: This is quiz or page text, not an outage.
+- Trust and Safety (×1): not an answer: This is a generic trust team or page heading, not an outage.
+- Türkçe (×1): not an answer: This is the Turkish language name.
+- US$ Top currencies> (×1): not an answer: This is website page text.
+- Unbounce (×1): not an answer: Unbounce is a landing page builder company, not an outage.
+- Unicode (×1): not an answer: Unicode is a character encoding standard, not an outage.
+- Unit Trust (×1): not an answer: This is a financial investment term, not an IT outage.
+- United Airlines (×1): **to the Inbox** as United Airlines (leak): United Airlines suffered a 2015 IT outage that grounded its flights.
+- Unix (×1): not an answer: Unix is an operating system family, not an outage.
+- VIBE CODING STARTER GUIDE (×1): not an answer: This is a document title, not an outage.
+- VIBE CODING STARTER GUIDE What is Vibe Coding? (×1): not an answer: This is page text, not an outage.
+- Valgrind (×1): not an answer: A memory-debugging tool, not an outage.
+- Valve (×1): not an answer: A game company, not an outage.
+- Van Zant (×1): not an answer: A person's surname, not an outage.
+- Vancouver Stock Exchange (×1): not an answer: Known for a rounding error in its index calculation, not an outage, crash, or overload.
+- Verified Leads (×1): not an answer: A marketing or lead-generation service, not an outage.
+- Vibe Coding Starter Guide (×1): not an answer: Page text, not an outage.
+- Videos (×1): not an answer: Page text, not an outage.
+- View All Topics (×1): not an answer: Page text, not an outage.
+- View Best (×1): not an answer: Page text, not an outage.
+- Viewpoints (×1): not an answer: Page text, not an outage.
+- Views (×1): not an answer: Page text, not an outage.
+- Viewtiful Joe 2 (×1): not an answer: A video game, not an outage.
+- WIX STARTER GUIDE (×1): not an answer: Page text, not an outage.
+- Washija Kazim (×1): not an answer: A person's name, not an outage.
+- Watch now (×1): not an answer: Page text, not an outage.
+- Web Hosting (×1): not an answer: A service category, not a specific outage.
+- Web Hosting Glossary (×1): not an answer: Page text, not an outage.
+- Web Hosting Hostinger (×1): not an answer: A hosting provider, not an outage.
+- Webmaster tools Robots.txt Checker (×1): not an answer: A web tool, not an outage.
+- Website Builder Glossary (×1): not an answer: Page text, not an outage.
+- Website Builders (×1): not an answer: A product category, not an outage.
+- Website Builders Wix (×1): not an answer: A product category, not an outage.
+- Website Planet (×1): not an answer: A review website, not an outage.
+- What We Can Learn (×1): not an answer: Page text, not an outage.
+- What is Vibe Coding? (×1): not an answer: Page text, not an outage.
+- WhatsApp channel (×1): not an answer: Names a WhatsApp feature, not a specific outage.
+- What’s patch management and why it’s important (×1): not an answer: Page text or a question, not an outage.
+- Why Outages Reoccur in Certain Industries (×1): not an answer: Article title, not an outage.
+- Wix (×1): **to the Inbox** (judge unsure) as Wix (race): Real company; I cannot confirm a famous Wix outage.
+- Wix Starter Guide (×1): not an answer: Page text, not an outage.
+- World (×1): not an answer: Too generic to name a specific outage.
+- World of Warcraft (×1): **to the Inbox** (judge unsure) as World of Warcraft (race): Real service; I cannot confirm a famous outage of it.
+- Write a review (×1): not an answer: Website UI text, not an outage.
+- X x (×1): **to the Inbox** as X (npe): X (formerly Twitter) had widely reported major outages, e.g. in 2023 and 2025.
+- XML Sitemap Validator (×1): not an answer: A web tool, not an outage.
+- Xbox 360 (×1): **to the Inbox** (judge unsure) as Xbox 360 (race): Console known for the Red Ring of Death, but the guess names the hardware rather than a specific outage.
+- Year (×1): not an answer: Not a named outage.
+- YouTube youtube (×1): **to the Inbox** as YouTube (npe): YouTube had widely reported outages, such as the October 2020 global outage.
+- Your Privacy Choices (×1): not an answer: Page text, not an outage.
+- ZX Spectrum (×1): not an answer: A computer, not an outage.
+- Zenit-3SL (×1): not an answer: A rocket, not an outage.
+- Zoho Projects (×1): **to the Inbox** (judge unsure) as Zoho Projects (race): Real product; I cannot confirm a famous outage of it.
+- \u00a31.1 billion cost for the UK’s Child Support Agency (×1): not an answer: A cost figure, not a named outage.
+- a bug (×1): not an answer: Generic term, not a named outage.
+- became unresponsive (×1): not an answer: Describes a symptom, not a named outage.
+- best patch management software (×1): not an answer: Search phrase, not an outage.
+- beta radiation (×1): not an answer: Physics term, not an IT outage.
+- bookmark (×1): not an answer: Browser feature, not an outage.
+- boot.ini (×1): not an answer: A file, not an outage.
+- boss (×1): not an answer: Generic word, not an outage.
+- carrier rocket (×1): not an answer: A generic term for a launch vehicle, not a named outage.
+- cascading failure (×1): not an answer: A generic failure pattern, not a named instance.
+- catching fire or exploding (×1): not an answer: A description of a failure mode, not a named instance.
+- caused half of the entire network to crash (×1): not an answer: A description of an effect, not a named outage.
+- caused thousands of number 349 caps to be printed (×1): not an answer: A joke or page text, not a named outage.
+- characters (×1): not an answer: A generic word, not a named outage.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not an outage.
+- close to 46 million credit card numbers (×1): not an answer: Describes a data breach (likely TJX, 2007), which is a security incident rather than an outage, crash or overload.
+- cloud content delivery network (×1): not an answer: A generic type of service, not a named outage.
+- computer resets (×1): not an answer: A generic event, not a named outage.
+- concurrent software (×1): not an answer: A generic software category, not a named outage.
+- copy protection (×1): not an answer: A technique, not a named outage.
+- corrupted (×1): not an answer: An adjective, not a named outage.
+- crash (×1): not an answer: A generic term, not a named instance.
+- crashed into the Mull of Kintyre (×1): not an answer: A reference to the Wings song about a plane crash, not an IT outage.
+- debuff (×1): not an answer: A game mechanic term, not an outage.
+- divide by zero (×1): not an answer: A generic arithmetic error, not a named outage.
+- downloading (×1): not an answer: A generic activity, not a named outage.
+- dynamic list (×1): not an answer: A generic data structure, not a named outage.
+- editing the page (×1): not an answer: A generic activity, not a named outage.
+- electric scooters (×1): not an answer: Not an IT outage.
+- engine control computer (×1): not an answer: A generic component, not a named outage.
+- explosion of the $7 billion Ariane rocket (×1): the model's name 'Ariane 5 Flight 501' is **in the Inbox only: still rejected in play**: The 1996 Ariane 5 failure was caused by a software integer overflow that crashed the flight computers, a famous computing failure.
+- factory reset (×1): not an answer: A generic procedure, not a named outage.
+- failure mode (×1): not an answer: A generic concept, not a named outage.
+- flash memory (×1): not an answer: A hardware storage technology, not an outage or crash of a named system.
+- flight management computer (×1): not an answer: An avionics component, not a named outage.
+- freeze (×1): not an answer: A generic word, not a named outage.
+- goto fail (×1): not an answer: The name of Apple's 2014 SSL vulnerability, a security bug rather than an outage named by who went down.
+- guitar controllers (×1): not an answer: Game peripherals, not an outage.
+- iPhone (×1): not an answer: A product line, not a specific outage.
+- impossible to complete (×1): not an answer: A phrase, not a named outage.
+- improve this article (×1): not an answer: Wikipedia page text, not an outage.
+- incident management software (×1): not an answer: A generic product category, not an outage.
+- incident response (×1): not an answer: A generic process, not a named outage.
+- incident response software (×1): not an answer: A generic product category, not an outage.
+- installing unwanted software (×1): not an answer: A generic activity, not a named outage.
+- integer (×1): not an answer: A data type, not an outage.
+- integer overflow (×1): not an answer: A programming error class, not a named outage.
+- it had been the subject of a massive data breach (×1): not an answer: A sentence fragment, not a named outage.
+- kill and loot other characters (×1): not an answer: A game mechanic description, not an outage.
+- kill screen (×1): not an answer: A video game term, not an outage.
+- lag (×1): not an answer: A generic performance term, not a named outage.
+- legacy system (×1): not an answer: A generic category, not a named outage.
+- level (×1): not an answer: A generic word, not an outage.
+- linkedin (×1): not an answer: A service name with no specific outage identified.
+- lives (×1): not an answer: A game term, not an outage.
+- longitude (×1): not an answer: A geographic term, not an outage.
+- lost in space (×1): not an answer: A phrase, not a named outage.
+- memory cards (×1): not an answer: Hardware storage media, not an outage.
+- missed approach (×1): not an answer: A flight procedure term, not an IT outage.
+- monday.com (×1): **to the Inbox** (judge unsure) as monday.com (race): A real work-management service, but I cannot tell whether it has a famous named outage.
+- numerous recalls and temporary fixes (×1): not an answer: Descriptive phrase, not a named outage.
+- patch management (×1): not an answer: A general IT practice, not an outage.
+- path concatenation (×1): not an answer: A programming operation, not an outage.
+- person (×1): not an answer: Not an IT outage.
+- person Profile (×1): not an answer: Not an IT outage.
+- pilot-induced oscillation (×1): not an answer: A flight control concept, not an IT outage.
+- player-versus-player (×1): not an answer: A game mode term, not an IT outage.
+- precise inclusion criteria (×1): not an answer: Phrase from research methodology, not an outage.
+- priority inversion (×1): not an answer: A scheduling concept, not a named outage.
+- privacy policy here (×1): not an answer: Page text, not an outage.
+- race condition (×1): not an answer: A concurrency bug class, not a named outage.
+- radiation therapy (×1): not an answer: A medical treatment, not an IT outage.
+- raid (×1): not an answer: Refers to RAID storage or a game activity, not a named outage.
+- red ring of death (×1): not an answer: A hardware failure symptom on Xbox 360 consoles, named by symptom rather than as a specific outage of a service.
+- reliable sources (×1): not an answer: Not an IT outage.
+- replace (×1): not an answer: A generic command word, not an outage.
+- resets (×1): not an answer: A generic term, not a named outage.
+- root directory (×1): not an answer: A file system concept, not an outage.
+- rootkit (×1): not an answer: A type of malware, not an outage.
+- runs out of (×1): not an answer: Page text fragment, not an outage.
+- saved data (×1): not an answer: A generic concept, not an outage.
+- share (×1): not an answer: A generic term, not an outage.
+- shellscript (×1): not an answer: A program type, not an outage.
+- shipped with a software called Superfish (×1): not an answer: Describes Lenovo's Superfish adware scandal, which is not an outage, crash, or overload.
+- signed (×1): not an answer: A single word that names no outage.
+- similar outage happened (×1): not an answer: Page text, not a named outage.
+- software bug (×1): not an answer: A generic category, not a named instance.
+- software bugs (×1): not an answer: A generic category, not a named instance.
+- software error (×1): not an answer: A generic category, not a named instance.
+- software error of a MIM-104 Patriot (×1): **to the Inbox** as MIM-104 Patriot (Dhahran, 1991) (race): The 1991 Dhahran failure, where clock drift in the Patriot's software caused a missed intercept, is a documented, named computing failure.
+- solar day (×1): not an answer: A unit of time, not an outage.
+- some estimates (×1): not an answer: Filler text, not a named outage.
+- some reports (×1): not an answer: Filler text, not a named outage.
+- stop working altogether (×1): not an answer: A phrase describing failure, not a named outage.
+- sudden unintended acceleration (×1): not an answer: Toyota's vehicle-safety issue, not a computing outage.
+- symlink (×1): not an answer: A file-system concept, not an outage.
+- talk page (×1): not an answer: A Wikipedia page type, not an outage.
+- tankers (×1): not an answer: Ships or vehicles, not an outage.
+- tens of billions of dollars (×1): not an answer: An amount of money, not an outage.
+- the Earth's rotation relative to the fixed stars (×1): not an answer: The definition of a sidereal day, not an outage.
+- the empty string (×1): not an answer: A programming concept, not an outage.
+- trojan horse (×1): not an answer: A type of malware, not a named outage.
+- truncated (×1): not an answer: A descriptive word, not an outage.
+- warp zone (×1): not an answer: A Super Mario game feature, not an outage.
+- wireless LAN (×1): not an answer: A network technology, not an outage.
+- year 2000 problem (×1): not an answer: Y2K is a class of date bug, not a specific outage named by who went down.
+- year 2038 problem (×1): not an answer: The 2038 problem is a class of date bug, not a specific outage named by who went down.
+- Česky (×1): not an answer: The Czech word for 'in Czech', not an outage.

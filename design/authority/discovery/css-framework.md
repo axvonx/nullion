@@ -1,0 +1,12 @@
+# Authority discovery: css-framework (Name a CSS framework)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://github.com/troxler/awesome-css-frameworks: head 19/29, bank 24/69, 160 list items. The main maintained awesome-list of CSS frameworks. It is grouped by base/reset, class-less, very lightweight, general purpose, material design, utility-based, 
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- ★ candidate https://github.com/gabrielizalo/Awesome-CSS-Frameworks-and-UI-Libraries: head 17/29, bank 12/69, 146 list items. Large categorized list of CSS frameworks and UI libraries, with a 'big ones' section and a 'no longer maintained' section. Its last update was January 2024.
+  - new to the bank (examples): Build & Ship Actions CI/CD and automation, Code Quality Quality analysis, Codespaces Cloud development environments, Secure Code Security Vulnerability detection and remediation, Secret Protection Secret scanning and leak prevention, Developers Learn Documentation, Training, Certifications, Build Build with Copilot, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Businesses By Stage Enterprises, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services
+- · https://en.wikipedia.org/wiki/CSS_framework: head 9/29, bank 7/69, 48 list items. Wikipedia's 'List of notable CSS frameworks' table, which gives each framework's name, latest release, license and grid details. Entries are limited to framewor
+- · https://en.wikipedia.org/wiki/Category:CSS_frameworks: head 7/29, bank 5/69, 13 list items. Wikipedia category that indexes every CSS framework with its own article.
+- · https://github.com/dbohdan/classless-css: head 0/29, bank 14/69, 167 list items. Curated alphabetical list of classless CSS themes and frameworks such as Almond.CSS, awsm.css, Bamboo, BareCSS, MVP.css and Simple.css.
+- ✗ https://repos.ecosyste.ms/hosts/GitHub/topics/css-framework: HTTPError: HTTP Error 410: Gone

@@ -1,0 +1,5938 @@
+{
+ "simd-extension": {
+  "/vsib": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/vsib"
+   }
+  ],
+  "1-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1-bit"
+   }
+  ],
+  "12-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "12-bit"
+   }
+  ],
+  "128-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "128-bit"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "128-bit"
+   }
+  ],
+  "15-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "15-bit"
+   }
+  ],
+  "16-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "16-bit"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "16-bit"
+   }
+  ],
+  "16-bit → 32-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "16-bit → 32-bit"
+   }
+  ],
+  "16-bit → 64-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "16-bit → 64-bit"
+   }
+  ],
+  "24-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "24-bit"
+   }
+  ],
+  "256-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "256-bit"
+   }
+  ],
+  "2x fp64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2x fp64"
+   }
+  ],
+  "2x int64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2x int64"
+   }
+  ],
+  "32-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32-bit"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32-bit"
+   }
+  ],
+  "32-bit → 16-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32-bit → 16-bit"
+   }
+  ],
+  "32-bit → 64-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32-bit → 64-bit"
+   }
+  ],
+  "32-bit → 8-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32-bit → 8-bit"
+   }
+  ],
+  "4-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4-bit"
+   }
+  ],
+  "48-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "48-bit"
+   }
+  ],
+  "4x int32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4x int32"
+   }
+  ],
+  "512-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "512-bit"
+   }
+  ],
+  "64-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64-bit"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64-bit"
+   }
+  ],
+  "64-bit → 16-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64-bit → 16-bit"
+   }
+  ],
+  "64-bit → 32-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64-bit → 32-bit"
+   }
+  ],
+  "64-bit → 8-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64-bit → 8-bit"
+   }
+  ],
+  "68/69</code>*\"}},\"i\":0}},\" \"]}'> 68/69 *": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "68/69</code>*\"}},\"i\":0}},\" \"]}'> 68/69 *"
+   }
+  ],
+  "78/79</code>*\"}},\"i\":0}},\" \"]}'> 78/79 *": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "78/79</code>*\"}},\"i\":0}},\" \"]}'> 78/79 *"
+   }
+  ],
+  "8-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "8-bit"
+   }
+  ],
+  "8-bit → 32-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "8-bit → 32-bit"
+   }
+  ],
+  "8-bit → 64-bit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "8-bit → 64-bit"
+   }
+  ],
+  "AI accelerator": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AI accelerator"
+   }
+  ],
+  "AMD \"Bobcat": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD \"Bobcat\""
+   }
+  ],
+  "AMD \"Jaguar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD \"Jaguar\""
+   }
+  ],
+  "AMD Excavator processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Excavator processors"
+   }
+  ],
+  "AMD FX \"Bulldozer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD FX \"Bulldozer\""
+   }
+  ],
+  "AMD FX \"Excavator": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD FX \"Excavator\""
+   }
+  ],
+  "AMD FX \"Piledriver": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD FX \"Piledriver\""
+   }
+  ],
+  "AMD K10": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD K10"
+   }
+  ],
+  "AMD K6": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD K6"
+   }
+  ],
+  "AMD Software": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Software"
+   }
+  ],
+  "AMD Wraith": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Wraith"
+   }
+  ],
+  "AMD Zen": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Zen"
+   }
+  ],
+  "AMD Zen 4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Zen 4"
+   }
+  ],
+  "AMD Zen 5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Zen 5"
+   }
+  ],
+  "AMD Zen 6": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Zen 6"
+   }
+  ],
+  "AMD Zen 6 processors and newer. [ 39 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD Zen 6 processors and newer. [ 39 ]"
+   }
+  ],
+  "AMD-Vi / VT-d": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD-Vi / VT-d"
+   }
+  ],
+  "AMT versions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMT versions"
+   }
+  ],
+  "AMX subset": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMX subset"
+   }
+  ],
+  "APX Advanced Performance Extensions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "APX Advanced Performance Extensions"
+   }
+  ],
+  "Abstract machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Abstract machine"
+   }
+  ],
+  "Active Management Technology": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active Management Technology"
+   }
+  ],
+  "Active Management Technology AMT versions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Active Management Technology AMT versions"
+   }
+  ],
+  "Add packed integers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Add packed integers"
+   }
+  ],
+  "Added with SSE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSE"
+   }
+  ],
+  "Added with SSE 4.2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSE 4.2"
+   }
+  ],
+  "Added with SSE and MMX+": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSE and MMX+"
+   }
+  ],
+  "Added with SSE2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSE2"
+   }
+  ],
+  "Added with SSE3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSE3"
+   }
+  ],
+  "Added with SSE4.1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSE4.1"
+   }
+  ],
+  "Added with SSE4a": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSE4a"
+   }
+  ],
+  "Added with SSSE3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Added with SSSE3"
+   }
+  ],
+  "Address decoder": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Address decoder"
+   }
+  ],
+  "Address generation unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Address generation unit"
+   }
+  ],
+  "Addressing modes": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Addressing modes"
+   }
+  ],
+  "Advanced Programmable Interrupt Controller": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Advanced Programmable Interrupt Controller"
+   }
+  ],
+  "Alder Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alder Lake"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alder Lake"
+   }
+  ],
+  "Algorithms": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Algorithms"
+   }
+  ],
+  "All-pairs shortest path": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All-pairs shortest path"
+   }
+  ],
+  "Alpha MVI": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alpha MVI"
+   }
+  ],
+  "Amdahl's law": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Amdahl's law"
+   }
+  ],
+  "Apple Computer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Apple Computer"
+   }
+  ],
+  "Application-specific": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Application-specific"
+   }
+  ],
+  "Architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Architecture"
+   }
+  ],
+  "Archived": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Archived"
+   }
+  ],
+  "Arithmetic logic unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arithmetic logic unit"
+   }
+  ],
+  "Array processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Array processing"
+   }
+  ],
+  "Arrow Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arrow Lake"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arrow Lake"
+   }
+  ],
+  "Arrow Lake desktop processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arrow Lake desktop processors"
+   }
+  ],
+  "Arrow Lake-S": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Arrow Lake-S"
+   }
+  ],
+  "Associative processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Associative processing"
+   }
+  ],
+  "Ateji PX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ateji PX"
+   }
+  ],
+  "Athlon 64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Athlon 64"
+   }
+  ],
+  "Athlon 64 \"Venice": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Athlon 64 \"Venice\""
+   }
+  ],
+  "Athlon XP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Athlon XP"
+   }
+  ],
+  "BMI ABM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BMI ABM"
+   }
+  ],
+  "Barrel shifter": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Barrel shifter"
+   }
+  ],
+  "Baseband processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Baseband processor"
+   }
+  ],
+  "Basic operation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Basic operation"
+   }
+  ],
+  "Belt machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Belt machine"
+   }
+  ],
+  "Beowulf cluster": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Beowulf cluster"
+   }
+  ],
+  "Bfloat16": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bfloat16"
+   }
+  ],
+  "Bill Dally": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bill Dally"
+   }
+  ],
+  "Binary decoder": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Binary decoder"
+   }
+  ],
+  "Bit Bit-serial": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit Bit-serial"
+   }
+  ],
+  "Bit-serial": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit-serial"
+   }
+  ],
+  "Branch prediction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Branch prediction"
+   }
+  ],
+  "Branch predictor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Branch predictor"
+   }
+  ],
+  "Branch target predictor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Branch target predictor"
+   }
+  ],
+  "Breadth-first search": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Breadth-first search"
+   }
+  ],
+  "Bulldozer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bulldozer"
+   }
+  ],
+  "By application": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "By application"
+   }
+  ],
+  "C++ AMP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C++ AMP"
+   }
+  ],
+  "CDC Star-100": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CDC Star-100"
+   }
+  ],
+  "CPU cache": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU cache"
+   }
+  ],
+  "Cache CPU cache": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cache CPU cache"
+   }
+  ],
+  "Cache coherence": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cache coherence"
+   }
+  ],
+  "Cache hierarchy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cache hierarchy"
+   }
+  ],
+  "Cache invalidation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cache invalidation"
+   }
+  ],
+  "Cache stampede": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cache stampede"
+   }
+  ],
+  "Cannon Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cannon Lake"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cannon Lake"
+   }
+  ],
+  "Cascade Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cascade Lake"
+   }
+  ],
+  "Cascade Lake-SP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cascade Lake-SP"
+   }
+  ],
+  "Category": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Category"
+   }
+  ],
+  "Cell processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cell processor"
+   }
+  ],
+  "Cell processor's": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cell processor's"
+   }
+  ],
+  "Cellular": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cellular"
+   }
+  ],
+  "Cellular automaton": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cellular automaton"
+   }
+  ],
+  "Central processing unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Central processing unit"
+   }
+  ],
+  "Centrino": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Centrino"
+   }
+  ],
+  "Centrino 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Centrino 2"
+   }
+  ],
+  "Chip carrier": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Chip carrier"
+   }
+  ],
+  "Circuitry": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Circuitry"
+   }
+  ],
+  "Classic RISC pipeline": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Classic RISC pipeline"
+   }
+  ],
+  "ClearSpeed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ClearSpeed"
+   }
+  ],
+  "Clipper architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clipper architecture"
+   }
+  ],
+  "Clock gating": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clock gating"
+   }
+  ],
+  "Clock rate": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clock rate"
+   }
+  ],
+  "Clock signal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clock signal"
+   }
+  ],
+  "Cloud computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cloud computing"
+   }
+  ],
+  "Clustered multi-thread": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clustered multi-thread"
+   }
+  ],
+  "Coarray Fortran": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coarray Fortran"
+   }
+  ],
+  "Cognitive": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cognitive"
+   }
+  ],
+  "Combinational": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Combinational"
+   }
+  ],
+  "Comparison": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comparison"
+   }
+  ],
+  "Components": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Components"
+   }
+  ],
+  "Computer cluster": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Computer cluster"
+   }
+  ],
+  "Computer network": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Computer network"
+   }
+  ],
+  "Concurrency": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Concurrency"
+   }
+  ],
+  "Connection Machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Connection Machine"
+   }
+  ],
+  "Control unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Control unit"
+   }
+  ],
+  "Cool'n'Quiet": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cool'n'Quiet"
+   }
+  ],
+  "Cooper Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cooper Lake"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cooper Lake"
+   }
+  ],
+  "Cooperative": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cooperative"
+   }
+  ],
+  "Coordination": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coordination"
+   }
+  ],
+  "Coprocessor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coprocessor"
+   }
+  ],
+  "Core count": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core count"
+   }
+  ],
+  "Cost efficiency": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cost efficiency"
+   }
+  ],
+  "Cray 1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cray 1"
+   }
+  ],
+  "Cryptographic": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cryptographic"
+   }
+  ],
+  "Cycles per instruction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cycles per instruction"
+   }
+  ],
+  "Cypress PSoC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cypress PSoC"
+   }
+  ],
+  "Cyrix 6x86": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cyrix 6x86"
+   }
+  ],
+  "DEC Alpha": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEC Alpha"
+   }
+  ],
+  "DWORD- and QWORD-granularity": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DWORD- and QWORD-granularity"
+   }
+  ],
+  "DWORD- and QWORD-granularity any-to-any permutes": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DWORD- and QWORD-granularity any-to-any permutes"
+   }
+  ],
+  "Data Vector": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data Vector"
+   }
+  ],
+  "Data buffer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data buffer"
+   }
+  ],
+  "Data cache": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data cache"
+   }
+  ],
+  "Data dependency": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Data dependency"
+   }
+  ],
+  "Dataflow": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dataflow"
+   }
+  ],
+  "Dataflow architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dataflow architecture"
+   }
+  ],
+  "Dataflow programming": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dataflow programming"
+   }
+  ],
+  "Datapath": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Datapath"
+   }
+  ],
+  "Deadlock": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deadlock"
+   }
+  ],
+  "Demultiplexer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Demultiplexer"
+   }
+  ],
+  "Description": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Description"
+   }
+  ],
+  "Deterministic algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deterministic algorithm"
+   }
+  ],
+  "Diamond Rapids": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diamond Rapids"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diamond Rapids"
+   }
+  ],
+  "Diamond Rapids Xeon processors and newer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Diamond Rapids Xeon processors and newer"
+   }
+  ],
+  "Digital electronics": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Digital electronics"
+   }
+  ],
+  "Direct3D": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Direct3D"
+   }
+  ],
+  "Discontinued": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Discontinued"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Discontinued"
+   }
+  ],
+  "Distributed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed"
+   }
+  ],
+  "Distributed computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Distributed computing"
+   }
+  ],
+  "DragonFly BSD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DragonFly BSD"
+   }
+  ],
+  "Duncan's Taxonomy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Duncan's Taxonomy"
+   }
+  ],
+  "Duncan's taxonomy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Duncan's taxonomy"
+   }
+  ],
+  "Dynamic voltage scaling": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic voltage scaling"
+   }
+  ],
+  "ECMAScript": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ECMAScript"
+   }
+  ],
+  "EDGE TRIPS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EDGE TRIPS"
+   }
+  ],
+  "ETRAX CRIS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ETRAX CRIS"
+   }
+  ],
+  "EVEX prefix": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EVEX prefix"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EVEX prefix"
+   }
+  ],
+  "EVEX prefixes": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EVEX prefixes"
+   }
+  ],
+  "EXTRQ xmm,xmm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXTRQ xmm,xmm"
+   }
+  ],
+  "Eden X4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Eden X4"
+   }
+  ],
+  "Einstein@Home": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Einstein@Home"
+   }
+  ],
+  "Elements": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Elements"
+   }
+  ],
+  "EmEditor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EmEditor"
+   }
+  ],
+  "Embarrassingly parallel": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Embarrassingly parallel"
+   }
+  ],
+  "Embedded system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Embedded system"
+   }
+  ],
+  "Endianness": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Endianness"
+   }
+  ],
+  "Epiphany architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Epiphany architecture"
+   }
+  ],
+  "Excavator": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Excavator"
+   }
+  ],
+  "Execution": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Execution"
+   }
+  ],
+  "Explicit parallelism": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explicit parallelism"
+   }
+  ],
+  "F16C instruction set extension": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F16C instruction set extension"
+   }
+  ],
+  "F2 0F 6F /r": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F2 0F 6F /r"
+   }
+  ],
+  "F2 0F 7F /r": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F2 0F 7F /r"
+   }
+  ],
+  "FMA instruction set": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FMA instruction set"
+   }
+  ],
+  "FMA3 Fused Multiply-Add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FMA3 Fused Multiply-Add"
+   }
+  ],
+  "FP32 → uint64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FP32 → uint64"
+   }
+  ],
+  "FP64 → int64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FP64 → int64"
+   }
+  ],
+  "FP64 → uint32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FP64 → uint32"
+   }
+  ],
+  "FP64 → uint64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FP64 → uint64"
+   }
+  ],
+  "False sharing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "False sharing"
+   }
+  ],
+  "Family 15h": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Family 15h"
+   }
+  ],
+  "Finite-state machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Finite-state machine"
+   }
+  ],
+  "Flat Assembler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flat Assembler"
+   }
+  ],
+  "Float32x4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Float32x4"
+   }
+  ],
+  "Floating-point Add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Floating-point Add"
+   }
+  ],
+  "Floating-point Divide": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Floating-point Divide"
+   }
+  ],
+  "Floating-point Multiply": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Floating-point Multiply"
+   }
+  ],
+  "Floating-point Subtract": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Floating-point Subtract"
+   }
+  ],
+  "Floating-point unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Floating-point unit"
+   }
+  ],
+  "Flynn's 1972 taxonomy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flynn's 1972 taxonomy"
+   }
+  ],
+  "Flynn's Taxonomy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flynn's Taxonomy"
+   }
+  ],
+  "Flynn's taxonomy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flynn's taxonomy"
+   }
+  ],
+  "Flynn's taxonomy SISD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flynn's taxonomy SISD"
+   }
+  ],
+  "Free Pascal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free Pascal"
+   }
+  ],
+  "Freescale Semiconductor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Freescale Semiconductor"
+   }
+  ],
+  "Functional units": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Functional units"
+   }
+  ],
+  "Fused Multiply-Add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fused Multiply-Add"
+   }
+  ],
+  "GCC 4.9 and newer [ 35 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GCC 4.9 and newer [ 35 ]"
+   }
+  ],
+  "GNU Assembler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Assembler"
+   }
+  ],
+  "GNU C Compiler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU C Compiler"
+   }
+  ],
+  "GNU Compiler Collection": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU Compiler Collection"
+   }
+  ],
+  "Galois field": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Galois field"
+   }
+  ],
+  "General-purpose registers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General-purpose registers"
+   }
+  ],
+  "Geode LX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Geode LX"
+   }
+  ],
+  "Global Arrays": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Global Arrays"
+   }
+  ],
+  "Grand Ridge special-purpose processors and newer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Grand Ridge special-purpose processors and newer"
+   }
+  ],
+  "Granite Rapids": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Granite Rapids"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Granite Rapids"
+   }
+  ],
+  "Grid computer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Grid computer"
+   }
+  ],
+  "Gustafson's law": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gustafson's law"
+   }
+  ],
+  "Half-Precision": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Half-Precision"
+   }
+  ],
+  "Hardware": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware"
+   }
+  ],
+  "Hardware acceleration": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware acceleration"
+   }
+  ],
+  "Hardware accelerators": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware accelerators"
+   }
+  ],
+  "Hardware scout": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware scout"
+   }
+  ],
+  "Hardwired control unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardwired control unit"
+   }
+  ],
+  "Harvard modified": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Harvard modified"
+   }
+  ],
+  "Haswell microarchitecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Haswell microarchitecture"
+   }
+  ],
+  "Heterogeneous": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Heterogeneous"
+   }
+  ],
+  "Hewlett-Packard": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hewlett-Packard"
+   }
+  ],
+  "Hierarchical": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hierarchical"
+   }
+  ],
+  "High-bandwidth Digital Content Protection": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "High-bandwidth Digital Content Protection"
+   }
+  ],
+  "Host Embedded Controller Interface": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Host Embedded Controller Interface"
+   }
+  ],
+  "Hyper-threading": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hyper-threading"
+   }
+  ],
+  "Hypercomputation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hypercomputation"
+   }
+  ],
+  "Hyperthreading": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hyperthreading"
+   }
+  ],
+  "ICC 15.0.1 and newer [ 36 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ICC 15.0.1 and newer [ 36 ]"
+   }
+  ],
+  "ILLIAC IV": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ILLIAC IV"
+   }
+  ],
+  "INSERTQ xmm,xmm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INSERTQ xmm,xmm"
+   }
+  ],
+  "Ice Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ice Lake"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ice Lake"
+   }
+  ],
+  "Image processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Image processor"
+   }
+  ],
+  "Implicit parallelism": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Implicit parallelism"
+   }
+  ],
+  "Instruction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction"
+   }
+  ],
+  "Instruction Description": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction Description"
+   }
+  ],
+  "Instruction cache": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction cache"
+   }
+  ],
+  "Instruction decoder": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction decoder"
+   }
+  ],
+  "Instruction description": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction description"
+   }
+  ],
+  "Instruction pipelining": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction pipelining"
+   }
+  ],
+  "Instruction set": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction set"
+   }
+  ],
+  "Instruction sets": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction sets"
+   }
+  ],
+  "Instruction unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction unit"
+   }
+  ],
+  "Instruction window": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instruction window"
+   }
+  ],
+  "Instructions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instructions"
+   }
+  ],
+  "Instructions per cycle": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instructions per cycle"
+   }
+  ],
+  "Instructions per second": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Instructions per second"
+   }
+  ],
+  "Integrated circuit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Integrated circuit"
+   }
+  ],
+  "Integrated circuit 3D": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Integrated circuit 3D"
+   }
+  ],
+  "Intel Alder Lake processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Alder Lake processors"
+   }
+  ],
+  "Intel Atom \"Bonnell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Atom \"Bonnell\""
+   }
+  ],
+  "Intel Atom \"Gracemont": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Atom \"Gracemont\""
+   }
+  ],
+  "Intel Atom \"Silvermont": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Atom \"Silvermont\""
+   }
+  ],
+  "Intel C++ Compiler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel C++ Compiler"
+   }
+  ],
+  "Intel Communication Streaming Architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Communication Streaming Architecture"
+   }
+  ],
+  "Intel Core \"Yonah": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Core \"Yonah\""
+   }
+  ],
+  "Intel Core 2 \"Penryn": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Core 2 \"Penryn\""
+   }
+  ],
+  "Intel Core i7 \"Haswell": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Core i7 \"Haswell\""
+   }
+  ],
+  "Intel Core i7 \"Nehalem": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Core i7 \"Nehalem\""
+   }
+  ],
+  "Intel Ice Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Ice Lake"
+   }
+  ],
+  "Intel Intrinsics Guide": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Intrinsics Guide"
+   }
+  ],
+  "Intel MPX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel MPX"
+   }
+  ],
+  "Intel Play": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Play"
+   }
+  ],
+  "Intel Xeon Phi x200": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel Xeon Phi x200"
+   }
+  ],
+  "Intel i860 XP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel i860 XP"
+   }
+  ],
+  "Ivy Bridge": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ivy Bridge"
+   }
+  ],
+  "KMOVD r32,k": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KMOVD r32,k"
+   }
+  ],
+  "KMOVQ r64,k [ c ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KMOVQ r64,k [ c ]"
+   }
+  ],
+  "KSHIFTLD k,k,imm8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KSHIFTLD k,k,imm8"
+   }
+  ],
+  "KSHIFTLQ k,k,imm8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KSHIFTLQ k,k,imm8"
+   }
+  ],
+  "KSHIFTRD k,k,imm8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KSHIFTRD k,k,imm8"
+   }
+  ],
+  "KSHIFTRQ k,k,imm8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KSHIFTRQ k,k,imm8"
+   }
+  ],
+  "Karp–Flatt metric": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Karp–Flatt metric"
+   }
+  ],
+  "Knights Landing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Knights Landing"
+   }
+  ],
+  "Knights Mill": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Knights Mill"
+   }
+  ],
+  "Load–store": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Load–store"
+   }
+  ],
+  "Load–store unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Load–store unit"
+   }
+  ],
+  "Lockheed Martin": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lockheed Martin"
+   }
+  ],
+  "Logic gate": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Logic gate"
+   }
+  ],
+  "Logic gate Quantum": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Logic gate Quantum"
+   }
+  ],
+  "Lunar Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lunar Lake"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lunar Lake"
+   }
+  ],
+  "Lunar Lake mobile processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lunar Lake mobile processors"
+   }
+  ],
+  "MIMD SPMD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MIMD SPMD"
+   }
+  ],
+  "MIPS16e ASE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MIPS16e ASE"
+   }
+  ],
+  "MMX and iwMMXt": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MMX and iwMMXt"
+   }
+  ],
+  "MOVHPS x,m64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MOVHPS x,m64"
+   }
+  ],
+  "MOVLPS x,m64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MOVLPS x,m64"
+   }
+  ],
+  "MOVQ mm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MOVQ mm"
+   }
+  ],
+  "Mandelbrot set": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mandelbrot set"
+   }
+  ],
+  "Manycore": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manycore"
+   }
+  ],
+  "Manycore processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manycore processor"
+   }
+  ],
+  "MapReduce": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MapReduce"
+   }
+  ],
+  "Martin Marietta": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Martin Marietta"
+   }
+  ],
+  "Massively parallel": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Massively parallel"
+   }
+  ],
+  "Matrix multiplication": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Matrix multiplication"
+   }
+  ],
+  "MediaGXm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MediaGXm"
+   }
+  ],
+  "Memory access": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory access"
+   }
+  ],
+  "Memory access NUMA": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory access NUMA"
+   }
+  ],
+  "Memory address register": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory address register"
+   }
+  ],
+  "Memory buffer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory buffer"
+   }
+  ],
+  "Memory coherence": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory coherence"
+   }
+  ],
+  "Memory hierarchy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory hierarchy"
+   }
+  ],
+  "Memory management unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory management unit"
+   }
+  ],
+  "Memory shared": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Memory shared"
+   }
+  ],
+  "Meteor Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Meteor Lake"
+   }
+  ],
+  "Meteor Lake mobile processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Meteor Lake mobile processors"
+   }
+  ],
+  "MicroBlaze": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MicroBlaze"
+   }
+  ],
+  "Microarchitecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microarchitecture"
+   }
+  ],
+  "Microcode": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microcode"
+   }
+  ],
+  "Microcontroller": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microcontroller"
+   }
+  ],
+  "Microprocessor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microprocessor"
+   }
+  ],
+  "Microsoft": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft"
+   }
+  ],
+  "Microsoft Macro Assembler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Macro Assembler"
+   }
+  ],
+  "Microsoft Teams": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Teams"
+   }
+  ],
+  "Microsoft Visual Studio 2017 C++ Compiler [ 37 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Microsoft Visual Studio 2017 C++ Compiler [ 37 ]"
+   }
+  ],
+  "Minimum spanning trees": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Minimum spanning trees"
+   }
+  ],
+  "Mixed-signal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mixed-signal"
+   }
+  ],
+  "Mobile Module Connector MMC-1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mobile Module Connector MMC-1"
+   }
+  ],
+  "Motorola": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Motorola"
+   }
+  ],
+  "Motorola 68000 series": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Motorola 68000 series"
+   }
+  ],
+  "Multi-chip module": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multi-chip module"
+   }
+  ],
+  "Multi-core": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multi-core"
+   }
+  ],
+  "MultiProcessor Specification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MultiProcessor Specification"
+   }
+  ],
+  "Multiple data streams": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiple data streams"
+   }
+  ],
+  "Multiplexer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiplexer"
+   }
+  ],
+  "Multiplier": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiplier"
+   }
+  ],
+  "Multiplier CPU": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiplier CPU"
+   }
+  ],
+  "Multiprocessing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiprocessing"
+   }
+  ],
+  "Multiprocessor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multiprocessor"
+   }
+  ],
+  "Multithreading": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multithreading"
+   }
+  ],
+  "Nano QuadCore C4000": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nano QuadCore C4000"
+   }
+  ],
+  "Netwide Assembler 2.11 and newer [ 14 ]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Netwide Assembler 2.11 and newer [ 14 ]"
+   }
+  ],
+  "Network on a chip": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network on a chip"
+   }
+  ],
+  "Network processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Network processor"
+   }
+  ],
+  "Neuromorphic": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Neuromorphic"
+   }
+  ],
+  "Non-blocking algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Non-blocking algorithm"
+   }
+  ],
+  "Note 1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Note 1"
+   }
+  ],
+  "Nova Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nova Lake"
+   }
+  ],
+  "Obsolete": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Obsolete"
+   }
+  ],
+  "Omni-Path": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Omni-Path"
+   }
+  ],
+  "OpenHMPP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenHMPP"
+   }
+  ],
+  "OpenRISC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenRISC"
+   }
+  ],
+  "Operand forwarding": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Operand forwarding"
+   }
+  ],
+  "Out-of-order": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Out-of-order"
+   }
+  ],
+  "PEM model": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PEM model"
+   }
+  ],
+  "PRAM model": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PRAM model"
+   }
+  ],
+  "Package on a package": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Package on a package"
+   }
+  ],
+  "Packed blend": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packed blend"
+   }
+  ],
+  "Packed integer compare": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packed integer compare"
+   }
+  ],
+  "Packed integer test": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packed integer test"
+   }
+  ],
+  "Packed left-rotate": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packed left-rotate"
+   }
+  ],
+  "Packed multiply-add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packed multiply-add"
+   }
+  ],
+  "Packed right-rotate": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Packed right-rotate"
+   }
+  ],
+  "Parallel Extensions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parallel Extensions"
+   }
+  ],
+  "Parallel algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parallel algorithm"
+   }
+  ],
+  "Parallel computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parallel computing"
+   }
+  ],
+  "Parallel slowdown": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parallel slowdown"
+   }
+  ],
+  "Parallelism": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parallelism"
+   }
+  ],
+  "Part of a series on": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Part of a series on"
+   }
+  ],
+  "PathScale": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PathScale"
+   }
+  ],
+  "PathScale supports via the": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PathScale supports via the"
+   }
+  ],
+  "Pentium 4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pentium 4"
+   }
+  ],
+  "Pentium II": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pentium II"
+   }
+  ],
+  "Pentium III": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pentium III"
+   }
+  ],
+  "Pentium M": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pentium M"
+   }
+  ],
+  "Pentium MMX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pentium MMX"
+   }
+  ],
+  "Performance per watt": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Performance per watt"
+   }
+  ],
+  "Physics processing unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Physics processing unit"
+   }
+  ],
+  "Piledriver": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Piledriver"
+   }
+  ],
+  "Pin grid array": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pin grid array"
+   }
+  ],
+  "Pipeline": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipeline"
+   }
+  ],
+  "Pipeline stall": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipeline stall"
+   }
+  ],
+  "Pipelined processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipelined processing"
+   }
+  ],
+  "Pipelined processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipelined processor"
+   }
+  ],
+  "Pipelining": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipelining"
+   }
+  ],
+  "Pipelining Scalar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipelining Scalar"
+   }
+  ],
+  "Platform Environment Control Interface": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Platform Environment Control Interface"
+   }
+  ],
+  "Platforms": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Platforms"
+   }
+  ],
+  "PlayStation 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PlayStation 2"
+   }
+  ],
+  "Post–Turing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Post–Turing"
+   }
+  ],
+  "Power ISA": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Power ISA"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Power ISA"
+   }
+  ],
+  "Power ISA VMX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Power ISA VMX"
+   }
+  ],
+  "Power POWER": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Power POWER"
+   }
+  ],
+  "Power management": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Power management"
+   }
+  ],
+  "PowerNow!": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PowerNow!"
+   }
+  ],
+  "PowerPlay": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PowerPlay"
+   }
+  ],
+  "PowerTune": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PowerTune"
+   }
+  ],
+  "Preemptive": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Preemptive"
+   }
+  ],
+  "Problems": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Problems"
+   }
+  ],
+  "Processor design": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processor design"
+   }
+  ],
+  "Processor performance": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processor performance"
+   }
+  ],
+  "Processor register": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processor register"
+   }
+  ],
+  "Processor technologies": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processor technologies"
+   }
+  ],
+  "Program counter": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Program counter"
+   }
+  ],
+  "Programming": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Programming"
+   }
+  ],
+  "Queue automaton": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Queue automaton"
+   }
+  ],
+  "QuickTime": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "QuickTime"
+   }
+  ],
+  "RAD studio": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RAD studio"
+   }
+  ],
+  "Race condition": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Race condition"
+   }
+  ],
+  "Random-access": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Random-access"
+   }
+  ],
+  "Rapid Storage Technology": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rapid Storage Technology"
+   }
+  ],
+  "Re-order buffer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Re-order buffer"
+   }
+  ],
+  "Register file": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Register file"
+   }
+  ],
+  "Register machines": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Register machines"
+   }
+  ],
+  "Register renaming": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Register renaming"
+   }
+  ],
+  "Register/memory": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Register/memory"
+   }
+  ],
+  "Registers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Registers"
+   }
+  ],
+  "Reservation station": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reservation station"
+   }
+  ],
+  "Rocket Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rocket Lake"
+   }
+  ],
+  "Ryzen AI": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ryzen AI"
+   }
+  ],
+  "SAT solvers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SAT solvers"
+   }
+  ],
+  "SIMD Array processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SIMD Array processing"
+   }
+  ],
+  "SIMD MIMD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SIMD MIMD"
+   }
+  ],
+  "SIMD architectures": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SIMD architectures"
+   }
+  ],
+  "SIMD within a register": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SIMD within a register"
+   }
+  ],
+  "SISD MISD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SISD MISD"
+   }
+  ],
+  "SPMD MPMD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SPMD MPMD"
+   }
+  ],
+  "SSE instruction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSE instruction"
+   }
+  ],
+  "SSSE3 Supplemental SSE3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSSE3 Supplemental SSE3"
+   }
+  ],
+  "STTILECFG m512": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STTILECFG m512"
+   }
+  ],
+  "Sandy Bridge": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sandy Bridge"
+   }
+  ],
+  "Sapphire Rapids": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sapphire Rapids"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sapphire Rapids"
+   }
+  ],
+  "Scalability": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scalability"
+   }
+  ],
+  "Scalable Vector Extension for ARM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scalable Vector Extension for ARM"
+   }
+  ],
+  "Scalar multiply-add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scalar multiply-add"
+   }
+  ],
+  "Scoreboarding": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scoreboarding"
+   }
+  ],
+  "Scratchpad memory": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scratchpad memory"
+   }
+  ],
+  "Secondary storage": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secondary storage"
+   }
+  ],
+  "Secure cryptoprocessor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secure cryptoprocessor"
+   }
+  ],
+  "Security and cryptography": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security and cryptography"
+   }
+  ],
+  "Sequential": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sequential"
+   }
+  ],
+  "Serial Digital Video Out": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Serial Digital Video Out"
+   }
+  ],
+  "Sierra Forest": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sierra Forest"
+   }
+  ],
+  "Silicon Optix": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Silicon Optix"
+   }
+  ],
+  "Simultaneous": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Simultaneous"
+   }
+  ],
+  "Single data stream": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single data stream"
+   }
+  ],
+  "Single instruction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single instruction"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single instruction"
+   }
+  ],
+  "Single program": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single program"
+   }
+  ],
+  "Single-core": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Single-core"
+   }
+  ],
+  "Skulltrail": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skulltrail"
+   }
+  ],
+  "Skylake-SP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skylake-SP"
+   }
+  ],
+  "Skylake-X": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skylake-X"
+   }
+  ],
+  "Slowdown": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Slowdown"
+   }
+  ],
+  "Snow Leopard": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Snow Leopard"
+   }
+  ],
+  "Soft microprocessor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Soft microprocessor"
+   }
+  ],
+  "Software": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software"
+   }
+  ],
+  "Software lockout": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software lockout"
+   }
+  ],
+  "Speculative": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Speculative"
+   }
+  ],
+  "SpeedStep": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SpeedStep"
+   }
+  ],
+  "SpiderMonkey": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SpiderMonkey"
+   }
+  ],
+  "Stack machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stack machine"
+   }
+  ],
+  "Stack register": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stack register"
+   }
+  ],
+  "Stanford MIPS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stanford MIPS"
+   }
+  ],
+  "Starvation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Starvation"
+   }
+  ],
+  "Status register": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Status register"
+   }
+  ],
+  "Store MXCSR to memory": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Store MXCSR to memory"
+   }
+  ],
+  "Stored-program computer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stored-program computer"
+   }
+  ],
+  "Stream processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stream processing"
+   }
+  ],
+  "Structural": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Structural"
+   }
+  ],
+  "Sum-addressed decoder": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sum-addressed decoder"
+   }
+  ],
+  "Superscalar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Superscalar"
+   }
+  ],
+  "Superscalar processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Superscalar processor"
+   }
+  ],
+  "Suspended extensions' dates are struck through": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Suspended extensions' dates are struck through"
+   }
+  ],
+  "Synchronization": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Synchronization"
+   }
+  ],
+  "System in a package": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System in a package"
+   }
+  ],
+  "System on a chip": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System on a chip"
+   }
+  ],
+  "System/3x0 S/360": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System/3x0 S/360"
+   }
+  ],
+  "Systems on chip": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Systems on chip"
+   }
+  ],
+  "Systolic array": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Systolic array"
+   }
+  ],
+  "TILELOADD tmm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TILELOADD tmm"
+   }
+  ],
+  "TILESTORED mem": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TILESTORED mem"
+   }
+  ],
+  "TILEZERO tmm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TILEZERO tmm"
+   }
+  ],
+  "Task Thread": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Task Thread"
+   }
+  ],
+  "Technology": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Technology"
+   }
+  ],
+  "Temporal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Temporal"
+   }
+  ],
+  "Tensor Processing Unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tensor Processing Unit"
+   }
+  ],
+  "TensorFlow": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TensorFlow"
+   }
+  ],
+  "TeraScale": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TeraScale"
+   }
+  ],
+  "Tesseract OCR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tesseract OCR"
+   }
+  ],
+  "Texas Instruments ASC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Texas Instruments ASC"
+   }
+  ],
+  "Thinking Machines": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thinking Machines"
+   }
+  ],
+  "Thunderbolt": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thunderbolt"
+   }
+  ],
+  "Tick–tock model": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tick–tock model"
+   }
+  ],
+  "Tiger Lake": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tiger Lake"
+   }
+  ],
+  "Tile processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tile processor"
+   }
+  ],
+  "Tilera ISA": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tilera ISA"
+   }
+  ],
+  "Tomasulo's algorithm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tomasulo's algorithm"
+   }
+  ],
+  "Transactions per second": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transactions per second"
+   }
+  ],
+  "Transistor count": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transistor count"
+   }
+  ],
+  "Transmeta Crusoe": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transmeta Crusoe"
+   }
+  ],
+  "Transmeta Efficeon": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transmeta Efficeon"
+   }
+  ],
+  "Transport-triggered": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transport-triggered"
+   }
+  ],
+  "Turbo Boost": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Turbo Boost"
+   }
+  ],
+  "Turbo Core": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Turbo Core"
+   }
+  ],
+  "Turing machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Turing machine"
+   }
+  ],
+  "Ultra-low-voltage": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ultra-low-voltage"
+   }
+  ],
+  "UltraSPARC I": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UltraSPARC I"
+   }
+  ],
+  "Ultrabook": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ultrabook"
+   }
+  ],
+  "Universal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Universal"
+   }
+  ],
+  "Upcoming": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Upcoming"
+   }
+  ],
+  "VCVTBIASPH2[B,H]F8[,S]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VCVTBIASPH2[B,H]F8[,S]"
+   }
+  ],
+  "VCVT[,2]PH2[B,H]F8[,S]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VCVT[,2]PH2[B,H]F8[,S]"
+   }
+  ],
+  "VEX prefix": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VEX prefix"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VEX prefix"
+   }
+  ],
+  "VIA C3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA C3"
+   }
+  ],
+  "VIA C7": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA C7"
+   }
+  ],
+  "VIA Nano": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA Nano"
+   }
+  ],
+  "VISC architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VISC architecture"
+   }
+  ],
+  "VLIW EPIC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VLIW EPIC"
+   }
+  ],
+  "VMASKMOVPD m256,ymm,ymm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VMASKMOVPD m256,ymm,ymm"
+   }
+  ],
+  "VMASKMOVPS m256,ymm,ymm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VMASKMOVPS m256,ymm,ymm"
+   }
+  ],
+  "VMOVDQU32</code>": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VMOVDQU32</code>"
+   }
+  ],
+  "VMOVDQU8</code>": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VMOVDQU8</code>"
+   }
+  ],
+  "VPANDNQ</code>{{zwsp}}": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPANDNQ</code>{{zwsp}}"
+   }
+  ],
+  "VPANDQ</code>{{zwsp}}": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPANDQ</code>{{zwsp}}"
+   }
+  ],
+  "VPDPB[SU,UU,SS]D[,S]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPDPB[SU,UU,SS]D[,S]"
+   }
+  ],
+  "VPDPW[SU,US,UU]D[,S]": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPDPW[SU,US,UU]D[,S]"
+   }
+  ],
+  "VPMASKMOVD m256,ymm,ymm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPMASKMOVD m256,ymm,ymm"
+   }
+  ],
+  "VPMASKMOVQ m256,ymm,ymm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPMASKMOVQ m256,ymm,ymm"
+   }
+  ],
+  "VPMULLQ</code>": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPMULLQ</code>"
+   }
+  ],
+  "VPORQ</code>": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPORQ</code>"
+   }
+  ],
+  "VPSRAQ z,z/m512,imm8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPSRAQ z,z/m512,imm8"
+   }
+  ],
+  "VPXORQ</code>": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VPXORQ</code>"
+   }
+  ],
+  "Vector Byte Shuffle": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector Byte Shuffle"
+   }
+  ],
+  "Vector Pascal": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector Pascal"
+   }
+  ],
+  "Vector bitwise AND": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector bitwise AND"
+   }
+  ],
+  "Vector bitwise AND-NOT": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector bitwise AND-NOT"
+   }
+  ],
+  "Vector bitwise OR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector bitwise OR"
+   }
+  ],
+  "Vector bitwise XOR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector bitwise XOR"
+   }
+  ],
+  "Vector compress/expand": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector compress/expand"
+   }
+  ],
+  "Vector processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector processor"
+   }
+  ],
+  "Vector scatter": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector scatter"
+   }
+  ],
+  "Vector shuffle/permute": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector shuffle/permute"
+   }
+  ],
+  "Vector supercomputers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vector supercomputers"
+   }
+  ],
+  "Virtual memory": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Virtual memory"
+   }
+  ],
+  "Virtualization": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Virtualization"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Virtualization"
+   }
+  ],
+  "Vision processing unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vision processing unit"
+   }
+  ],
+  "Von Neumann": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Von Neumann"
+   }
+  ],
+  "Vortex86": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vortex86"
+   }
+  ],
+  "Wayback Machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wayback Machine"
+   }
+  ],
+  "WebAssembly": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WebAssembly"
+   }
+  ],
+  "Wide-issue": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wide-issue"
+   }
+  ],
+  "Windows 10": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows 10"
+   }
+  ],
+  "Windows 7": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows 7"
+   }
+  ],
+  "Windows XP": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Windows XP"
+   }
+  ],
+  "Word size": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Word size"
+   }
+  ],
+  "Write buffer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Write buffer"
+   }
+  ],
+  "XDNA Ryzen AI": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XDNA Ryzen AI"
+   }
+  ],
+  "Xeon Phi ER": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xeon Phi ER"
+   }
+  ],
+  "Xilinx ISE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xilinx ISE"
+   }
+  ],
+  "Zen 4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zen 4"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zen 4"
+   }
+  ],
+  "Zen 5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zen 5"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zen 5"
+   }
+  ],
+  "Zen 6": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zen 6"
+   }
+  ],
+  "Zeno machine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Zeno machine"
+   }
+  ],
+  "ZhangJiang": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZhangJiang"
+   }
+  ],
+  "^Note 1": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "^Note 1"
+   }
+  ],
+  "addressing mode": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "addressing mode"
+   }
+  ],
+  "alignment": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "alignment"
+   }
+  ],
+  "assembly language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "assembly language"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "assembly language"
+   }
+  ],
+  "asymmetric": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "asymmetric"
+   }
+  ],
+  "asymmetric encryption": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "asymmetric encryption"
+   }
+  ],
+  "auto-vectorize": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "auto-vectorize"
+   }
+  ],
+  "bfloat16": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bfloat16"
+   }
+  ],
+  "bit manipulation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit manipulation"
+   }
+  ],
+  "bit slicing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bit slicing"
+   }
+  ],
+  "bitwise AND": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bitwise AND"
+   }
+  ],
+  "bitwise OR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bitwise OR"
+   }
+  ],
+  "bitwise XOR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bitwise XOR"
+   }
+  ],
+  "central processing unit": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "central processing unit"
+   }
+  ],
+  "coherence": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "coherence"
+   }
+  ],
+  "complex numbers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "complex numbers"
+   }
+  ],
+  "concurrency": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "concurrency"
+   }
+  ],
+  "context switches": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "context switches"
+   }
+  ],
+  "cryptography": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cryptography"
+   }
+  ],
+  "data level parallelism": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "data level parallelism"
+   }
+  ],
+  "dav1d": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dav1d"
+   }
+  ],
+  "deinterlacing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "deinterlacing"
+   }
+  ],
+  "development tools": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "development tools"
+   }
+  ],
+  "digital audio": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "digital audio"
+   }
+  ],
+  "digital image": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "digital image"
+   }
+  ],
+  "digital media": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "digital media"
+   }
+  ],
+  "digital signal processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "digital signal processor"
+   }
+  ],
+  "discuss": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "discuss"
+   }
+  ],
+  "distributed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed"
+   }
+  ],
+  "distributed shared": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "distributed shared"
+   }
+  ],
+  "dubious": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dubious"
+   }
+  ],
+  "dynamic dispatch": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamic dispatch"
+   }
+  ],
+  "extensions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "extensions"
+   }
+  ],
+  "factual accuracy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "factual accuracy"
+   }
+  ],
+  "failed verification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "failed verification"
+   }
+  ],
+  "floating-point": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "floating-point"
+   }
+  ],
+  "four 64-bit double-precision floating-point numbers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "four 64-bit double-precision floating-point numbers"
+   }
+  ],
+  "fp32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fp32"
+   }
+  ],
+  "fp32 scalar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fp32 scalar"
+   }
+  ],
+  "fp64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fp64"
+   }
+  ],
+  "fp64 packed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fp64 packed"
+   }
+  ],
+  "fp64 scalar": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fp64 scalar"
+   }
+  ],
+  "fused multiply-accumulate": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fused multiply-accumulate"
+   }
+  ],
+  "fused multiply-add": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fused multiply-add"
+   }
+  ],
+  "graphics cards": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "graphics cards"
+   }
+  ],
+  "gravitational waves": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gravitational waves"
+   }
+  ],
+  "half-precision": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "half-precision"
+   }
+  ],
+  "hardware threads": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "hardware threads"
+   }
+  ],
+  "high half": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high half"
+   }
+  ],
+  "high-definition television": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "high-definition television"
+   }
+  ],
+  "i32→fp32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i32→fp32"
+   }
+  ],
+  "i32→i32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i32→i32"
+   }
+  ],
+  "i64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i64"
+   }
+  ],
+  "i64→fp64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i64→fp64"
+   }
+  ],
+  "i64→i64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "i64→i64"
+   }
+  ],
+  "instruction set": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "instruction set"
+   }
+  ],
+  "instruction set architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "instruction set architecture"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "instruction set architecture"
+   }
+  ],
+  "int64 → FP64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "int64 → FP64"
+   }
+  ],
+  "integer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "integer"
+   }
+  ],
+  "intrinsic functions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "intrinsic functions"
+   }
+  ],
+  "intrinsics": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "intrinsics"
+   }
+  ],
+  "its own page": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "its own page"
+   }
+  ],
+  "libm": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libm"
+   }
+  ],
+  "libraries": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libraries"
+   }
+  ],
+  "local store": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "local store"
+   }
+  ],
+  "macOS Ventura": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "macOS Ventura"
+   }
+  ],
+  "massively parallel processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "massively parallel processing"
+   }
+  ],
+  "matrix": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "matrix"
+   }
+  ],
+  "matrix multiplication": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "matrix multiplication"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "matrix multiplication"
+   }
+  ],
+  "matrix multiplications": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "matrix multiplications"
+   }
+  ],
+  "microprocessors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "microprocessors"
+   }
+  ],
+  "modified": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "modified"
+   }
+  ],
+  "module": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "module"
+   }
+  ],
+  "multimedia": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "multimedia"
+   }
+  ],
+  "multiple instruction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "multiple instruction"
+   }
+  ],
+  "multiple processing elements": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "multiple processing elements"
+   }
+  ],
+  "noise reduction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "noise reduction"
+   }
+  ],
+  "non-uniform memory access": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "non-uniform memory access"
+   }
+  ],
+  "opcode": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "opcode"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "opcode"
+   }
+  ],
+  "operating system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operating system"
+   }
+  ],
+  "operator overloading": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "operator overloading"
+   }
+  ],
+  "opmask registers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "opmask registers"
+   }
+  ],
+  "others": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "others"
+   }
+  ],
+  "others variable": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "others variable"
+   }
+  ],
+  "parallel computing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "parallel computing"
+   }
+  ],
+  "personal computer": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "personal computer"
+   }
+  ],
+  "predicated": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"predicated\""
+   }
+  ],
+  "programming library": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "programming library"
+   }
+  ],
+  "pthreads": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthreads"
+   }
+  ],
+  "register file": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "register file"
+   }
+  ],
+  "registers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "registers"
+   }
+  ],
+  "replacement policies": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "replacement policies"
+   }
+  ],
+  "s16*u16": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s16*u16"
+   }
+  ],
+  "s32→fp32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s32→fp32"
+   }
+  ],
+  "s32→fp64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s32→fp64"
+   }
+  ],
+  "s32→i64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s32→i64"
+   }
+  ],
+  "s64→fp32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s64→fp32"
+   }
+  ],
+  "s64→fp64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s64→fp64"
+   }
+  ],
+  "s64→i32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s64→i32"
+   }
+  ],
+  "s64→i64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s64→i64"
+   }
+  ],
+  "s8*s8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s8*s8"
+   }
+  ],
+  "s8*u8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s8*u8"
+   }
+  ],
+  "shaders": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shaders"
+   }
+  ],
+  "shared": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "shared"
+   }
+  ],
+  "signed saturation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "signed saturation"
+   }
+  ],
+  "simdjson": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "simdjson"
+   }
+  ],
+  "single instruction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "single instruction"
+   }
+  ],
+  "single-precision": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "single-precision"
+   }
+  ],
+  "software threads": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software threads"
+   }
+  ],
+  "standard library": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "standard library"
+   }
+  ],
+  "std::simd library": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "std::simd library"
+   }
+  ],
+  "subroutine": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "subroutine"
+   }
+  ],
+  "supercomputers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "supercomputers"
+   }
+  ],
+  "supp": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "supp"
+   }
+  ],
+  "supported": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "supported"
+   }
+  ],
+  "symmetric": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "symmetric"
+   }
+  ],
+  "template parameters": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "template parameters"
+   }
+  ],
+  "truth table": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "truth table"
+   }
+  ],
+  "u16*s16": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "u16*s16"
+   }
+  ],
+  "u16*u16": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "u16*u16"
+   }
+  ],
+  "u8*u8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "u8*u8"
+   }
+  ],
+  "uint32 → FP64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uint32 → FP64"
+   }
+  ],
+  "uint64 → FP32": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uint64 → FP32"
+   }
+  ],
+  "uint64 → FP64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uint64 → FP64"
+   }
+  ],
+  "unreliable source?": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unreliable source?"
+   }
+  ],
+  "variable": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "variable"
+   }
+  ],
+  "vector processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vector processing"
+   }
+  ],
+  "vector processors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vector processors"
+   }
+  ],
+  "vector shifts": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vector shifts"
+   }
+  ],
+  "video compression": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "video compression"
+   }
+  ],
+  "video game console": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "video game console"
+   }
+  ],
+  "video games": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "video games"
+   }
+  ],
+  "video processing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "video processing"
+   }
+  ],
+  "voltage droop": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "voltage droop"
+   }
+  ],
+  "web browsing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "web browsing"
+   }
+  ],
+  "with datapath": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "with datapath"
+   }
+  ],
+  "x86": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86"
+   }
+  ],
+  "x86 Assembly Language Reference Manual": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86 Assembly Language Reference Manual"
+   }
+  ],
+  "x86 Ecosystem Advisory Group": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86 Ecosystem Advisory Group"
+   }
+  ],
+  "x86 instruction listings": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86 instruction listings"
+   }
+  ],
+  "x86-64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86-64"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86-64"
+   }
+  ],
+  "x86-simd-sort": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86-simd-sort"
+   }
+  ],
+  "x87": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_x86_SIMD_instructions",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x87"
+   }
+  ],
+  "z/Architecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+    "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "z/Architecture"
+   }
+  ]
+ }
+}

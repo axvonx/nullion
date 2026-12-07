@@ -1,0 +1,502 @@
+{
+ "3rd Party Registration": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "3rd party registration",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "API Gateway": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "API gateway",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ambassador": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Ambassador",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Asynchronous Request-Reply": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Asynchronous Request-Reply",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Backend for Frontends": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Backend for front-end",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bulkhead": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Bulkhead",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Cache-Aside": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Cache-Aside",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Choreography": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Choreography",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Circuit Breaker": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Circuit Breaker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Circuit Breaker",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Claim Check": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Claim Check",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Client-side UI composition": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Client-side UI composition",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Client-side discovery": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Client-side discovery",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Command-side replica": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Command-side replica",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Compensating Transaction": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Compensating Transaction",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Competing Consumers": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Competing Consumers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Compute Resource Consolidation": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Compute Resource Consolidation",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Data lakehouse": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Database per Service": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Database per Service",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Decompose by business capability": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Decompose by business capability",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Decompose by subdomain": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Decompose by subdomain",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Deployment Stamps": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Deployment Stamps",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Distributed Data Management Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Architectural_pattern",
+   "text": "Distributed Data Management Architecture",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Distributed Relational Database Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Architectural_pattern",
+   "text": "Distributed Relational Database Architecture",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "External Configuration Store": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "External Configuration Store",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Federated Identity": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Federated Identity",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gatekeeper": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Gatekeeper",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gateway Aggregation": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Gateway Aggregation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gateway Offloading": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Gateway Offloading",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gateway Routing": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Gateway Routing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Geode": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Geode",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Health Endpoint Monitoring": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Health Endpoint Monitoring",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Messaging": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Messaging",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Microservice chassis": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Microservice chassis",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Multiple service instances per host": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Multiple service instances per host",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Primary-replica": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Queue-Based Load Leveling": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Queue-Based Load Leveling",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Rate Limiting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns",
+   "text": "Rate limiting",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Remote Procedure Invocation": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Remote Procedure Invocation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Saga": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Saga",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Saga",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Scheduler Agent Supervisor": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Scheduler Agent Supervisor",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Self registration": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Self registration",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sequential Convoy": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Sequential Convoy",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Server-side discovery": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Server-side discovery",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Server-side page fragment composition": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Server-side page fragment composition",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Serverless deployment": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Serverless deployment",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Service Template": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Service Template",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Service deployment platform": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Service deployment platform",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Service instance per Container": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Service instance per Container",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Service instance per VM": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Service instance per VM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Service instance per host": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Service instance per host",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sharding": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Sharding",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Shared database": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Shared database",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Sidecar": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Sidecar",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Static Content Hosting": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Static Content Hosting",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Time-Triggered Architecture": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Architectural_pattern",
+   "text": "Time-triggered system",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Transaction log tailing": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Transaction log tailing",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Transactional outbox": [
+  {
+   "source": "https://microservices.io/patterns/",
+   "text": "Transactional outbox",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Valet Key": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Valet Key",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "client-server": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_architecture_styles_and_patterns",
+   "text": "Client–server model",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "pipe and filter": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Pipes and Filters",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "publish–subscribe": [
+  {
+   "source": "https://learn.microsoft.com/azure/architecture/patterns/",
+   "text": "Publisher-Subscriber",
+   "via": "authority-finds.py (architectural-pattern.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

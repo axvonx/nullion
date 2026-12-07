@@ -1,0 +1,255 @@
+# Missed-guess triage: refactoring.md (2026-12-07)
+
+## refactoring · Name a refactoring
+
+- 25% Faster (×1): not an answer: Performance claim, not a named behaviour-preserving transformation.
+- About (×1): not an answer: Generic word, not a refactoring.
+- Accepting Bugs (×1): not an answer: Not a refactoring; no such entry in the catalogue.
+- Actions (×1): not an answer: Generic word, not a refactoring.
+- Activity (×1): not an answer: Generic word, not a refactoring.
+- Adapter (×1): not an answer: A GoF design pattern, not a refactoring in Fowler's catalogue.
+- Agile (×1): not an answer: Software methodology, not a refactoring.
+- Anzeneering (×1): not an answer: Misspelling or joke; not a refactoring.
+- Architecture (×1): not an answer: Generic term, not a refactoring.
+- Assessment (×1): not an answer: Generic word, not a refactoring.
+- BGG (×1): not an answer: Abbreviation for BoardGameGeek, not a refactoring.
+- Bargain Hunting (×1): not an answer: Not a refactoring in Fowler's catalogue or any known catalogue.
+- Be Quick (×1): not an answer: Phrase, not a refactoring.
+- Bloaters (×1): not an answer: A category of code smells in Fowler's catalogue, not a transformation.
+- Blog (×1): not an answer: Generic word, not a refactoring.
+- Bluesky (×1): not an answer: Social network, not a refactoring.
+- Books (×1): not an answer: Generic word, not a refactoring.
+- Branches (×1): not an answer: Version-control concept, not a named refactoring.
+- Bridge (×1): not an answer: A GoF design pattern, not a refactoring.
+- Bug (×1): not an answer: Generic term, not a refactoring.
+- Builder (×1): not an answer: A GoF design pattern, not a refactoring.
+- C# (×1): not an answer: Programming language, not a refactoring.
+- C++ (×1): not an answer: Programming language, not a refactoring.
+- Canvases (×1): not an answer: Generic term, not a refactoring.
+- Careers (×1): not an answer: Generic word, not a refactoring.
+- Case Studies (×1): not an answer: A documentation or write-up genre, not a code transformation.
+- Catalog (×1): not an answer: Names the refactoring catalogue itself, not one transformation in it.
+- Certifications (×1): not an answer: Not a code transformation.
+- Changelog (×1): not an answer: A project record, not a refactoring.
+- Cheat Sheets (×1): not an answer: A reference aid, not a code transformation.
+- Coaching (×1): not an answer: Not a code transformation.
+- Code (×1): not an answer: Too generic to name a specific refactoring.
+- Code Katas (×1): not an answer: Practice exercises, not refactorings.
+- Code Smells (×1): not an answer: Problems that refactorings address, not transformations themselves.
+- Collaboration (×1): not an answer: Not a code transformation.
+- Command (×1): not an answer: A design pattern; the catalogue's refactoring is 'Replace Command with Function', not 'Command'.
+- Commands (×1): not an answer: Plural of a design pattern name, not a refactoring.
+- Comments (×1): not an answer: Code is sometimes flagged for comments, but this is not a named transformation.
+- Community (×1): not an answer: Not a code transformation.
+- Company (×1): not an answer: Not a code transformation.
+- Compose Method (×1): **to the Inbox** (judge unsure) as Compose Method (race): Likely the name of Fowler's 'Composing Methods' group or Beck's pattern, not a single transformation; a reviewer should check.
+- Composite (×1): not an answer: A design pattern, not a refactoring.
+- Contact (×1): not an answer: Not a code transformation.
+- Content (×1): not an answer: Not a code transformation.
+- Couplers (×1): not an answer: A code smell category in Fowler's catalogue, not a refactoring.
+- DSL (×1): not an answer: A language design concept, not a refactoring.
+- Data (×1): not an answer: Too generic; 'Data Class' is a smell, not a refactoring.
+- Decorator (×1): not an answer: A design pattern, not a refactoring.
+- Delivery (×1): not an answer: Not a code transformation.
+- Disclosures (×1): not an answer: Not a code transformation.
+- Discord (×1): not an answer: A chat platform, not a code transformation.
+- Discussions (×1): not an answer: A GitHub feature or generic word, not a refactoring.
+- Dispensables (×1): not an answer: Fowler's name for a category of code smells, not a refactoring.
+- Docs (×1): not an answer: Generic word for documentation, not a refactoring.
+- Documentation (×1): not an answer: Generic word, not a refactoring.
+- Drive Out Fear (×1): not an answer: A management principle from Deming, not a code transformation.
+- Engineering (×1): not an answer: Generic word, not a refactoring.
+- English (×1): not an answer: A natural language, not a refactoring.
+- Enterprises (×1): not an answer: Generic word, not a refactoring.
+- Español (×1): not an answer: A natural language, not a refactoring.
+- Evolution (×1): not an answer: Generic word, not a named refactoring.
+- Extract Adapter (×1): **to the Inbox** (judge unsure) as Extract Adapter (race): Not one I can confirm in Fowler's catalogue; it sounds plausible but I cannot verify it.
+- Facade (×1): not an answer: A Gang of Four design pattern, not a refactoring.
+- Fast (×1): not an answer: Generic word, not a refactoring.
+- Fast Feedback (×1): not an answer: An agile or development practice, not a code transformation.
+- Flyweight (×1): not an answer: A Gang of Four design pattern, not a refactoring.
+- Fork 1 (×1): not an answer: Not a refactoring; it reads as a repository fork or a page label.
+- Fragments (×1): not an answer: Generic word, not a refactoring.
+- Français (×1): not an answer: A natural language, not a refactoring.
+- Go (×1): not an answer: A programming language, not a refactoring.
+- Government (×1): not an answer: Generic word, not a refactoring.
+- Healthcare (×1): not an answer: Generic word, not a refactoring.
+- Home (×1): not an answer: Generic word or page label, not a refactoring.
+- How to Survive (×1): not an answer: Not a refactoring; it reads as a book title or page text.
+- IL Academy (×1): not an answer: Not a refactoring; it reads as an institution name.
+- IL Bootcamp (×1): not an answer: A training programme, not a code transformation.
+- Insights (×1): not an answer: A generic word, not a refactoring.
+- Integrations (×1): not an answer: A generic word, not a refactoring.
+- Isolate-Improve-Inline (×1): not an answer: Not an entry in Fowler's catalogue or any standard refactoring catalogue I know of.
+- It's On Us (×1): not an answer: A campaign against sexual assault, not a refactoring.
+- Iterator (×1): not an answer: A Gang of Four design pattern, not a behaviour-preserving code transformation.
+- Java (×1): not an answer: A programming language, not a refactoring.
+- Know Better (×1): not an answer: Not a refactoring.
+- Leadership (×1): not an answer: Not a refactoring.
+- Legacy Code (×1): not an answer: A term and book title, not a named code transformation.
+- LinkedIn (×1): not an answer: A social network, not a refactoring.
+- Live Events (×1): not an answer: Not a refactoring.
+- Login (×1): not an answer: A feature, not a refactoring.
+- Lump (×1): not an answer: Not a named refactoring in any catalogue I know.
+- Manufacturing (×1): not an answer: Not a refactoring.
+- Mastodon (×1): not an answer: A social network, not a refactoring.
+- Mediator (×1): not an answer: A Gang of Four design pattern, not a behaviour-preserving code transformation.
+- MeetUps (×1): not an answer: Not a refactoring.
+- Memento (×1): not an answer: A Gang of Four design pattern, not a refactoring.
+- Microservices (×1): not an answer: An architectural style, not a refactoring.
+- Microtesting (×1): not an answer: A testing practice, not a refactoring.
+- Modern Agile (×1): not an answer: A project-management philosophy, not a refactoring.
+- Muscling It (×1): not an answer: Not a refactoring.
+- Name (×1): not an answer: Too generic; the catalogue entries are 'Rename Method' and 'Rename Variable', not 'Name'.
+- Nonprofits (×1): not an answer: Not a refactoring.
+- Notifications (×1): not an answer: A general feature or UI concept, not a named refactoring.
+- Observer (×1): not an answer: A design pattern from the Gang of Four book, not a refactoring in Fowler's catalogue.
+- One Defect (×1): not an answer: A phrase from agile or XP practice, not a code transformation.
+- Overview (×1): not an answer: A generic word for a summary, not a refactoring.
+- PHP (×1): not an answer: A programming language, not a refactoring.
+- PairDraw (×1): not an answer: Not a named refactoring in Fowler's catalogue or any published refactoring catalogue I know.
+- Partners (×1): not an answer: A generic word, not a refactoring.
+- Patterns & XP (×1): not an answer: A combination of practice names, not a single refactoring.
+- Patterns Poker (×1): not an answer: An estimation or workshop game, not a refactoring.
+- People (×1): not an answer: A generic word, not a refactoring.
+- Photography (×1): not an answer: Unrelated to code transformation.
+- Podcasts (×1): not an answer: Unrelated to code transformation.
+- Polski (×1): not an answer: The Polish word for Polish, not a refactoring.
+- Pricing (×1): not an answer: A business term, not a refactoring.
+- Privacy (×1): not an answer: A general concept, not a refactoring.
+- Product (×1): not an answer: A generic word, not a refactoring.
+- Projects (×1): not an answer: A generic word, not a refactoring.
+- Prototype (×1): not an answer: A design pattern from the Gang of Four book, not a refactoring.
+- Proxy (×1): not an answer: A design pattern, not a refactoring in Fowler's catalogue.
+- Psych Safety (×1): not an answer: A team-culture concept, not a refactoring.
+- Python (×1): not an answer: A programming language, not a refactoring.
+- README (×1): not an answer: A documentation file, not a refactoring.
+- README.md (×1): not an answer: A documentation file, not a refactoring.
+- RSS (×1): not an answer: A web feed format, not a refactoring.
+- Radar (×1): not an answer: A generic word or tech radar, not a refactoring.
+- Readme (×1): not an answer: A documentation file, not a code transformation.
+- Redefining Done (×1): not an answer: An Agile process idea, not a code transformation.
+- Refactoring (×1): not an answer: The general practice, not a named transformation.
+- Refactoring.Guru (×1): not an answer: A website about refactoring, not a transformation.
+- Refactorings (×1): not an answer: A plural of the general practice, not a specific named transformation.
+- Reload (×1): not an answer: A runtime action, not a refactoring.
+- Ruby (×1): not an answer: A programming language.
+- Rust (×1): not an answer: A programming language.
+- Safe Releases (×1): not an answer: A release-management idea, not a code transformation.
+- Save Your Game (×1): not an answer: A game feature, not a refactoring.
+- Scatter-Gather (×1): not an answer: An enterprise integration pattern from Hohpe and Woolf, not a refactoring.
+- Security (×1): not an answer: A general topic, not a refactoring.
+- Sessions (×1): not an answer: A web or runtime concept, not a refactoring.
+- Shifting Gears (×1): not an answer: Not a refactoring.
+- Sign up (×1): not an answer: A user action, not a refactoring.
+- Singleton (×1): not an answer: A creational design pattern from the Gang of Four, not a refactoring.
+- Small Things (×1): not an answer: Not a refactoring.
+- Songs (×1): not an answer: Not a refactoring.
+- SprintMojis (×1): not an answer: Not a known refactoring; reads as a joke or invented term.
+- Star 7 (×1): not an answer: Not a refactoring.
+- Startups (×1): not an answer: Not a refactoring.
+- State (×1): not an answer: A design pattern; the refactoring is 'Replace Type Code with State/Strategy', and the bare name is not one.
+- Status (×1): not an answer: Not a refactoring.
+- Stories (×1): not an answer: An Agile planning item, not a refactoring.
+- Story Points (×1): not an answer: An estimation unit, not a refactoring.
+- Strategy (×1): not an answer: Strategy is a design pattern, not a refactoring.
+- Suddenly (×1): not an answer: An English adverb, not a code transformation.
+- Swift (×1): not an answer: A programming language, not a refactoring.
+- TDD (×1): not an answer: Test-driven development is a development practice, not a named refactoring.
+- Tags (×1): not an answer: A generic word, not a named refactoring in any catalogue.
+- Tech Safety (×1): not an answer: Not a refactoring name.
+- Technical (×1): not an answer: An adjective, not a refactoring.
+- Terms (×1): not an answer: A generic word, not a refactoring.
+- Test Objects (×1): not an answer: Not a named refactoring in Fowler's catalogue.
+- Testing (×1): not an answer: A general activity, not a refactoring.
+- Thoughtworks (×1): not an answer: A consultancy, not a refactoring.
+- Training (×1): not an answer: A general word, not a refactoring.
+- TypeScript (×1): not an answer: A programming language, not a refactoring.
+- Value Squares (×1): not an answer: Not a refactoring name.
+- Videos (×1): not an answer: Not a refactoring.
+- Visitor (×1): not an answer: Visitor is a design pattern, not a refactoring in the catalogue.
+- Waste Snake (×1): not an answer: Not a refactoring name.
+- We Want A Doing (×1): not an answer: Not a refactoring name.
+- XP War (×1): not an answer: Not a refactoring name.
+- a brief description of the motivation for the refactoring (×1): not an answer: This is catalogue page text, not a refactoring name.
+- a template repository (×1): not an answer: A repository type, not a refactoring.
+- catalog (×1): not an answer: The word for the reference list itself, not a named refactoring.
+- change-function-declaration @ 2631aca (×1): the model's name 'Change Function Declaration' is already in the bank: Fowler's refactoring; the '@ 2631aca' suffix is a commit reference and is ignored.
+- change-reference-to-value @ b055464 (×1): the model's name 'Change Reference to Value' is already in the bank: Fowler's refactoring; the '@ b055464' suffix is a commit reference and is ignored.
+- change-value-to-reference @ 2d2e3b3 (×1): the model's name 'Change Value to Reference' is already in the bank: Fowler's refactoring; the '@ 2d2e3b3' suffix is a commit reference and is ignored.
+- collapse-hierarchy @ f05e251 (×1): the model's name 'Collapse Hierarchy' is already in the bank: Fowler's catalogue refactoring for merging a superclass and subclass when they become too similar.
+- combine-functions-into-class @ b442769 (×1): the model's name 'Combine Functions into Class' is already in the bank: Fowler's catalogue refactoring that groups functions sharing data into a class.
+- combine-functions-into-transform @ 4dbd0eb (×1): the model's name 'Combine Functions into Transform' is already in the bank: Fowler's catalogue refactoring that gathers derived-data functions into a transform.
+- commands (×1): not an answer: A generic word, not a named refactoring.
+- consolidate-conditional-expression @ ac441bf (×1): the model's name 'Consolidate Conditional Expression' is already in the bank: Fowler's catalogue refactoring that merges conditionals with the same result into one.
+- decompose-conditional @ c242a72 (×1): the model's name 'Decompose Conditional' is already in the bank: Fowler's catalogue refactoring that extracts the condition and branches into named functions.
+- developed (×1): not an answer: A plain English word, not a refactoring.
+- eCoaching (×1): not an answer: A training term, not a code refactoring.
+- eLearning (×1): not an answer: An education term, not a code refactoring.
+- eXPlanations (×1): not an answer: Not a code refactoring.
+- eXPosures (×1): not an answer: Not a code refactoring.
+- encapsulate-collection @ 9d533e6 (×1): the model's name 'Encapsulate Collection' is already in the bank: Fowler's catalogue refactoring that returns read-only collection views behind accessors.
+- encapsulate-record @ da7b382 (×1): the model's name 'Encapsulate Record' is already in the bank: Fowler's catalogue refactoring that replaces a raw record with an object exposing accessors.
+- encapsulate-variable @ 8c1caa9 (×1): the model's name 'Encapsulate Variable' is already in the bank: Fowler's catalogue refactoring that wraps a data variable in getter and setter functions.
+- extract-class @ 0a7cd83 (×1): the model's name 'Extract Class' is already in the bank: Fowler's catalogue refactoring that moves part of a class into a new class; one of the most widely known.
+- extract-function @ 1cba8dd (×1): the model's name 'Extract Function' is already in the bank: Fowler's catalogue refactoring that turns a code fragment into a named function; one of the most widely known.
+- extract-superclass @ 41a1d4f (×1): the model's name 'Extract Superclass' is already in the bank: Fowler's catalogue refactoring that moves shared features from classes into a new superclass.
+- extract-variable @ efc7c88 (×1): the model's name 'Extract Variable' is already in the bank: Fowler's catalogue refactoring that names an expression with a local variable.
+- git submodules (×1): not an answer: A git feature, not a refactoring.
+- github (×1): not an answer: A hosting platform, not a refactoring.
+- gitmodules (×1): not an answer: A git config file, not a refactoring.
+- here (×1): not an answer: A plain English word, not a refactoring.
+- hide-delegate @ 49815cf (×1): the model's name 'Hide Delegate' is already in the bank: Fowler's catalogue refactoring that creates delegate methods so clients don't touch an object's internals.
+- inline-class @ 922a24e (×1): the model's name 'Inline Class' is already in the bank: Fowler's catalogue refactoring that merges a class's features into another class.
+- inline-function @ 04608ed (×1): the model's name 'Inline Function' is already in the bank: Fowler's catalogue refactoring that replaces a function call with the function's body.
+- inline-variable @ 4e0f5b9 (×1): the model's name 'Inline Variable' is already in the bank: Fowler's catalogue includes Inline Variable, a behaviour-preserving substitution of a variable's expression for its uses.
+- introduce-assertion @ 5a74f53 (×1): the model's name 'Introduce Assertion' is already in the bank: Fowler's catalogue includes Introduce Assertion, which makes a code assumption explicit without changing behaviour.
+- introduce-parameter-object @ f4450f7 (×1): the model's name 'Introduce Parameter Object' is already in the bank: Fowler's catalogue includes Introduce Parameter Object, which groups parameters into a single object.
+- introduce-special-case @ 9f74abb (×1): the model's name 'Introduce Special Case' is already in the bank: Fowler's catalogue includes Introduce Special Case, which replaces repeated checks with a special-case object such as a Null Object.
+- javascript (×1): not an answer: A programming language, not a refactoring.
+- kaiosilveira (×1): not an answer: A person's username, not a refactoring.
+- martinfowler.com (×1): not an answer: A website, not a refactoring.
+- move-field @ 599fae7 (×1): the model's name 'Move Field' is already in the bank: Fowler's catalogue includes Move Field, which moves a field to another class without changing behaviour.
+- move-function @ 54cf236 (×1): the model's name 'Move Function' is already in the bank: Fowler's catalogue includes Move Function, which moves a function to another context.
+- move-statements-into-callers @ e45f5df (×1): the model's name 'Move Statements to Callers' is already in the bank: Fowler's catalogue includes Move Statements to Callers, which relocates repeated statements from a function into its callers.
+- move-statements-into-function @ 66f8bb3 (×1): the model's name 'Move Statements into Function' is already in the bank: Fowler's catalogue includes Move Statements into Function, which folds repeated caller statements into the function.
+- online catalog (×1): not an answer: A generic description of a source, not a named refactoring.
+- parameterize-function @ f650057 (×1): the model's name 'Parameterize Function' is already in the bank: Fowler's catalogue includes Parameterize Function, which creates one function that takes parameters in place of similar functions.
+- part of martinfowler.com (×1): not an answer: Page text describing a source, not a refactoring.
+- preserve-whole-object @ 3349373 (×1): the model's name 'Preserve Whole Object' is already in the bank: Fowler's catalogue includes Preserve Whole Object, which passes a whole object instead of its extracted fields.
+- published (×1): not an answer: A generic word, not a refactoring.
+- pull-up-constructor-body @ 917cd38 (×1): the model's name 'Pull Up Constructor Body' is already in the bank: Fowler's catalogue includes Pull Up Constructor Body, which moves shared constructor code into a superclass.
+- pull-up-field @ 4e155d6 (×1): the model's name 'Pull Up Field' is already in the bank: Fowler's catalogue includes Pull Up Field, which moves a field from subclasses to their superclass.
+- pull-up-method @ 92c58e2 (×1): the model's name 'Pull Up Method' is already in the bank: Fowler's catalogue includes Pull Up Method, which moves a method from subclasses to their superclass.
+- push-down-method @ beba10f (×1): the model's name 'Push Down Method' is already in the bank: Fowler's catalogue includes Push Down Method, which moves a method from a superclass to its subclasses.
+- refactoring (×1): not an answer: The generic term itself, not a named refactoring.
+- remove-dead-code @ ef5a6d5 (×1): the model's name 'Remove Dead Code' is already in the bank: Fowler's catalogue includes Remove Dead Code, which deletes unused code without changing behaviour.
+- remove-flag-argument @ 50655e9 (×1): the model's name 'Remove Flag Argument' is already in the bank: Fowler's catalogue includes Remove Flag Argument, which replaces a boolean flag parameter with explicit functions.
+- remove-middle-man @ 5333150 (×1): the model's name 'Remove Middle Man' is already in the bank: Fowler's catalogue includes Remove Middle Man, which removes delegating methods so clients call the target directly.
+- remove-setting-method @ 74d45d9 (×1): the model's name 'Remove Setting Method' is already in the bank: Fowler's catalogue includes Remove Setting Method, which makes a field read-only by removing its setter.
+- remove-subclass @ 0f2bfd9 (×1): the model's name 'Remove Subclass' is already in the bank: Possibly a Fowler catalogue entry, but I cannot confirm it in the catalogue.
+- rename-field @ 0c607d9 (×1): the model's name 'Rename Field' is already in the bank: Fowler's catalogue includes Rename Field under Organizing Data.
+- rename-variable @ 36561b2 (×1): the model's name 'Rename Variable' is already in the bank: Fowler's catalogue includes Rename Variable under Composing Methods.
+- replace-command-with-function @ 7492c61 (×1): the model's name 'Replace Command with Function' is already in the bank: Fowler's catalogue includes this refactoring under Simplifying Conditional Logic and Making Method Calls Simpler.
+- replace-conditional-with-polymorphism @ 233280e (×1): the model's name 'Replace Conditional with Polymorphism' is already in the bank: A standard Fowler refactoring under Simplifying Conditional Logic.
+- replace-constructor-with-factory-function @ a8177a3 (×1): the model's name 'Replace Constructor with Factory Function' is already in the bank: Fowler's catalogue includes this under Organizing Data.
+- replace-derived-variable-with-query @ 0b8645f (×1): the model's name 'Replace Derived Variable with Query' is already in the bank: Fowler's catalogue includes this under Composing Methods.
+- replace-function-with-command @ ebbd2a5 (×1): the model's name 'Replace Function with Command' is already in the bank: Fowler's catalogue includes this under Making Method Calls Simpler.
+- replace-inline-code-with-function-call @ 497951e (×1): the model's name 'Replace Inline Code with Function Call' is already in the bank: Fowler's catalogue includes this under Composing Methods.
+- replace-loop-with-pipeline @ f7b93d6 (×1): the model's name 'Replace Loop with Pipeline' is already in the bank: Fowler's catalogue includes this under Composing Methods.
+- replace-nested-conditional-with-guard-clauses @ d4e4dd8 (×1): the model's name 'Replace Nested Conditional with Guard Clauses' is already in the bank: A standard Fowler refactoring under Simplifying Conditional Logic.
+- replace-parameter-with-query @ 7a202ac (×1): the model's name 'Replace Parameter with Query' is already in the bank: Fowler's catalogue includes this under Making Method Calls Simpler.
+- replace-primitive-with-object @ fa8da2c (×1): the model's name 'Replace Primitive with Object' is already in the bank: Fowler's catalogue includes this under Organizing Data.
+- replace-query-with-parameter @ 7362d50 (×1): the model's name 'Replace Query with Parameter' is already in the bank: Fowler's catalogue includes this under Making Method Calls Simpler.
+- replace-subclass-with-delegate @ 43ad8e7 (×1): the model's name 'Replace Subclass with Delegate' is already in the bank: Fowler's catalogue includes this under Dealing with Generalization.
+- replace-superclass-with-delegate @ 676cc0f (×1): the model's name 'Replace Superclass with Delegate' is already in the bank: Fowler's catalogue includes this under Dealing with Generalization.
+- replace-temp-with-query @ 3e7e096 (×1): the model's name 'Replace Temp with Query' is already in the bank: Fowler's catalogue includes this under Composing Methods.
+- replace-type-code-with-subclasses @ 6cda63c (×1): the model's name 'Replace Type Code with Subclasses' is already in the bank: Fowler's catalogue includes this under Organizing Data and Dealing with Generalization.
+- separate-query-from-modifier @ 30111f0 (×1): the model's name 'Separate Query from Modifier' is already in the bank: Fowler's catalogue includes this under Making Method Calls Simpler.
+- slide-statements @ e7592d0 (×1): the model's name 'Slide Statements' is already in the bank: Fowler's catalogue includes this under Moving Features.
+- split-loop @ 64d1f14 (×1): the model's name 'Split Loop' is already in the bank: Fowler's catalogue includes this under Composing Methods.
+- split-phase @ 96773de (×1): the model's name 'Split Phase' is already in the bank: Fowler's catalogue includes this under Organizing Code.
+- split-variable @ 842c72b (×1): the model's name 'Split Variable' is already in the bank: Fowler's catalogue includes this under Composing Methods.
+- substitute-algorithm @ 9d913cb (×1): the model's name 'Substitute Algorithm' is already in the bank: Fowler's catalogue includes this under Composing Methods.
+- this link (×1): not an answer: This is page text, not a refactoring.
+- yEd (×1): not an answer: yEd is yWorks' graph-diagram editor, a software product, not a named refactoring.

@@ -147,6 +147,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/chatbot.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (38): Julia, Nina, Einstein Bots, AliGenie, BlackBerry Assistant, Braina, BuddhaBot, CarynAI, Chai, ChatGLM, Duer, Evi, FreeHAL, Google Now, Harvey, Jasper Chat, Kagi Assistant, Lumo, My Friend Cayla, Mya, Negobot, OpenAssistant, OpenClaw, Perplexity, Qwen, Speaktoit Assistant, Tencent Yuanbao, True Knowledge, Verbot, Vlingo, Butler in a Box, Celia, Charlix, Infobot, Jeeney AI, Lenny, Mistral Vibe, Muse Spark.
+- Folded into an existing answer as an alias (3): Sydney -> Microsoft Copilot, GPT-3 -> ChatGPT, Kuki -> Kuki AI.
+- Rejected to design/inbox-rejected/chatbot.md: 2.
+- Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:25 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Amazon Q Business (The found line is a page heading, not a clean name; Amazon Q Business is a real enterprise assistant but the evidence name is a prose fragment and it overlaps with Amazon Q, so it is best treated as an alias of Amazon Q.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): M, Ms. Dewey, Lyra, Jibo, Sergeant STAR, Stephanie.
+- Folded into an existing answer as an alias (1): GPT -> ChatGPT.
+- Rejected to design/inbox-rejected/chatbot.md: 10.
+- Left for you in the Inbox: 30 (30 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## chatbot
 _Name a chatbot or AI assistant_
 

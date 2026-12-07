@@ -1,0 +1,98 @@
+--- gemini call, 13s, exit 0, prompt 1630 chars, stdout 4260 chars
+tier": "", "why": "A localized wiki subpage, not a bootloader."},
+  {"guess": "EFI stub/hu", "member": false, "name": "EFI stub/hu", "tier": "", "why": "A localized wiki subpage, not a bootloader."},
+  {"guess": "EFI stub/ja", "member": false, "name": "EFI stub/ja", "tier": "", "why": "A localized wiki subpage, not a bootloader."},
+  {"guess": "Early Userspace in Arch Linux", "member": false, "name": "Early Userspace in Arch Linux", "tier": "", "why": "A wiki article about initramfs and early userspace, not a bootloader."},
+  {"guess": "Embedded Handbook/Bootloaders", "member": false, "name": "Embedded Handbook/Bootloaders", "tier": "", "why": "A wiki page title, not a bootloader."},
+  {"guess": "Embedded Handbook/Bootloaders/Das U-Boot", "member": false, "name": "Embedded Handbook/Bootloaders/Das U-Boot", "tier": "", "why": "A wiki page path rather than the bootloader name itself."},
+  {"guess": "Embedded Handbook/Bootloaders/NeTTrom", "member": false, "name": "Embedded Handbook/Bootloaders/NeTTrom", "tier": "", "why": "A wiki page path rather than the bootloader name itself."},
+  {"guess": "Embedded Handbook/Bootloaders/RedBoot", "member": false, "name": "Embedded Handbook/Bootloaders/RedBoot", "tier": "", "why": "A wiki page path rather than the bootloader name itself."},
+  {"guess": "Embedded Handbook/Bootloaders/SH-LILO", "member": false, "name": "Embedded Handbook/Bootloaders/SH-LILO", "tier": "", "why": "A wiki page path rather than the bootloader name itself."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1448 chars, stdout 3909 chars
+ame": "GRUB/Configuration variables", "tier": "", "why": "A wiki subpage title about GRUB, not a bootloader."},
+  {"guess": "GRUB/EFI examples", "member": false, "name": "GRUB/EFI examples", "tier": "", "why": "A wiki subpage title about GRUB, not a bootloader."},
+  {"guess": "GRUB/Tips and tricks", "member": false, "name": "GRUB/Tips and tricks", "tier": "", "why": "A wiki subpage title about GRUB, not a bootloader."},
+  {"guess": "GRUB/Troubleshooting", "member": false, "name": "GRUB/Troubleshooting", "tier": "", "why": "A wiki subpage title about GRUB, not a bootloader."},
+  {"guess": "GRUB2 Migration/cs", "member": false, "name": "GRUB2 Migration/cs", "tier": "", "why": "A translated wiki page title, not a bootloader."},
+  {"guess": "GRUB2 Migration/en", "member": false, "name": "GRUB2 Migration/en", "tier": "", "why": "A translated wiki page title, not a bootloader."},
+  {"guess": "GRUB2 Migration/es", "member": false, "name": "GRUB2 Migration/es", "tier": "", "why": "A translated wiki page title, not a bootloader."},
+  {"guess": "GRUB2 Migration/fr", "member": false, "name": "GRUB2 Migration/fr", "tier": "", "why": "A translated wiki page title, not a bootloader."},
+  {"guess": "GRUB2 Migration/hu", "member": false, "name": "GRUB2 Migration/hu", "tier": "", "why": "A translated wiki page title, not a bootloader."},
+  {"guess": "GRUB2 Migration/ja", "member": false, "name": "GRUB2 Migration/ja", "tier": "", "why": "A translated wiki page title, not a bootloader."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1599 chars, stdout 4411 chars
+ "heisenbug", "why": "Disk partitioning scheme, not a bootloader."},
+  {"guess": "IBM PC", "member": false, "name": "IBM PC", "tier": "heisenbug", "why": "Personal computer hardware platform, not a bootloader."},
+  {"guess": "ISO 9660", "member": false, "name": "ISO 9660", "tier": "heisenbug", "why": "Optical disc filesystem standard, not a bootloader."},
+  {"guess": "Inside the Linux boot process", "member": false, "name": "Inside the Linux boot process", "tier": "heisenbug", "why": "Article title, not a named bootloader program."},
+  {"guess": "LGPL-2.1-or-later", "member": false, "name": "LGPL-2.1-or-later", "tier": "heisenbug", "why": "Software license identifier, not a bootloader."},
+  {"guess": "LGPL-3.0-or-later", "member": false, "name": "LGPL-3.0-or-later", "tier": "heisenbug", "why": "Software license identifier, not a bootloader."},
+  {"guess": "LVM or encryption can not be used for root volume", "member": false, "name": "LVM or encryption can not be used for root volume", "tier": "heisenbug", "why": "Error or documentation message, not a bootloader."},
+  {"guess": "Learn how and when to remove these messages", "member": false, "name": "Learn how and when to remove these messages", "tier": "heisenbug", "why": "Wiki maintenance banner text, not a bootloader."},
+  {"guess": "Learn how and when to remove this message", "member": false, "name": "Learn how and when to remove this message", "tier": "heisenbug", "why": "Wiki maintenance banner text, not a bootloader."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1769 chars, stdout 4924 chars
+-by-one", "why": "This refers to a device-specific page for U-Boot rather than a distinct bootloader."},
+  {"guess": "UEFI Dual boot with Windows 7/8", "member": false, "name": "UEFI Dual boot with Windows 7/8", "tier": "off-by-one", "why": "This is a tutorial title, not a bootloader."},
+  {"guess": "UEFI file system drivers", "member": false, "name": "UEFI file system drivers", "tier": "off-by-one", "why": "These are firmware drivers, not a bootloader."},
+  {"guess": "UEFI specification version 2.11", "member": false, "name": "UEFI specification version 2.11", "tier": "off-by-one", "why": "This is a firmware specification, not a bootloader."},
+  {"guess": "Unified Extensible Firmware Interface", "member": false, "name": "Unified Extensible Firmware Interface", "tier": "off-by-one", "why": "UEFI is a firmware interface specification, not a bootloader."},
+  {"guess": "Unified kernel image", "member": false, "name": "Unified kernel image", "tier": "off-by-one", "why": "A UKI is a combined kernel/initrd executable image format, not a bootloader."},
+  {"guess": "User:Egberts/Drafts/Libvirt/QEMU guest", "member": false, "name": "User:Egberts/Drafts/Libvirt/QEMU guest", "tier": "off-by-one", "why": "This is a wiki user draft page title, not a bootloader."},
+  {"guess": "User:Pietinger/Tutorials/Boot kernel via UEFI", "member": false, "name": "User:Pietinger/Tutorials/Boot kernel via UEFI", "tier": "off-by-one", "why": "This is a wiki user tutorial page title, not a bootloader."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1416 chars, stdout 3834 chars
+."},
+  {"guess": "category", "member": false, "name": "category", "tier": "", "why": "A generic word, not a bootloader."},
+  {"guess": "causes issues", "member": false, "name": "causes issues", "tier": "", "why": "A descriptive phrase, not a bootloader."},
+  {"guess": "chain loading", "member": false, "name": "chain loading", "tier": "", "why": "A booting technique rather than a named bootloader program."},
+  {"guess": "cpio", "member": false, "name": "cpio", "tier": "", "why": "An archive utility and file format, not a bootloader."},
+  {"guess": "desktop environment", "member": false, "name": "desktop environment", "tier": "", "why": "A type of graphical user interface, not a bootloader."},
+  {"guess": "device mapper", "member": false, "name": "device mapper", "tier": "", "why": "A Linux kernel framework for block devices, not a bootloader."},
+  {"guess": "display manager", "member": false, "name": "display manager", "tier": "", "why": "A graphical login manager, not a bootloader."},
+  {"guess": "dracut", "member": false, "name": "dracut", "tier": "", "why": "An initramfs generator rather than a bootloader."},
+  {"guess": "español", "member": false, "name": "español", "tier": "", "why": "A language name, not a bootloader."},
+  {"guess": "français", "member": false, "name": "français", "tier": "", "why": "A language name, not a bootloader."},
+  {"guess": "fsck", "member": false, "name": "fsck", "tier": "", "why": "A filesystem consistency check utility, not a bootloader."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1382 chars, stdout 4093 chars
+"name": "microcode in separate initramfs files", "tier": "", "why": "This is a descriptive phrase about microcode loading, not a named bootloader."},
+  {"guess": "officially supported kernels", "member": false, "name": "officially supported kernels", "tier": "", "why": "This is a descriptive phrase, not a bootloader."},
+  {"guess": "original research", "member": false, "name": "original research", "tier": "", "why": "This is a Wikipedia policy term, not a bootloader."},
+  {"guess": "pam", "member": false, "name": "pam", "tier": "", "why": "PAM (Pluggable Authentication Modules) is an authentication framework, not a bootloader."},
+  {"guess": "persistent block device names", "member": false, "name": "persistent block device names", "tier": "", "why": "This is a descriptive phrase for storage device naming, not a bootloader."},
+  {"guess": "pinning", "member": false, "name": "pinning", "tier": "", "why": "Pinning refers to package or memory pinning, not a bootloader."},
+  {"guess": "polski", "member": false, "name": "polski", "tier": "", "why": "Polski is the Polish language name, not a bootloader."},
+  {"guess": "power-on self-test", "member": false, "name": "power-on self-test", "tier": "", "why": "POST is a firmware hardware diagnostic routine run before the bootloader, not a bootloader."},
+  {"guess": "provide an accessible overview", "member": false, "name": "provide an accessible overview", "tier": "", "why": "This is a Wikipedia editing phrase, not a bootloader."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1369 chars, stdout 3467 chars
+name": "udev", "tier": null, "why": "A device manager for the Linux kernel, not a bootloader."},
+  {"guess": "unified kernel images", "member": false, "name": "unified kernel images", "tier": null, "why": "An executable image format combining kernel and initrd, not a named bootloader."},
+  {"guess": "verifiably mention", "member": false, "name": "verifiably mention", "tier": null, "why": "A generic phrase, not a bootloader."},
+  {"guess": "virtio", "member": false, "name": "virtio", "tier": null, "why": "A virtualization I/O interface standard, not a bootloader."},
+  {"guess": "virtual terminal", "member": false, "name": "virtual terminal", "tier": null, "why": "A console abstraction, not a bootloader."},
+  {"guess": "vmlinux image", "member": false, "name": "vmlinux image", "tier": null, "why": "The Linux kernel executable itself, not a bootloader."},
+  {"guess": "volume boot record", "member": false, "name": "volume boot record", "tier": null, "why": "A generic partition boot sector rather than a named bootloader program."},
+  {"guess": "window manager", "member": false, "name": "window manager", "tier": null, "why": "A GUI component that manages application windows, not a bootloader."},
+  {"guess": "xinit", "member": false, "name": "xinit", "tier": null, "why": "A program that initializes the X Window System, not a bootloader."},
+  {"guess": "xinitrc", "member": false, "name": "xinitrc", "tier": null, "why": "A startup configuration script for xinit, not a bootloader."}
+]
+
+

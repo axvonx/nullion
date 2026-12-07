@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://mariadb.com/kb/en/storage-engines/",
+   "why": "Official MariaDB index of pluggable storage engines (InnoDB, Aria, MyISAM, MyRocks, Mroonga, Spider, S3, CONNECT, OQGRAPH, SEQUENCE, VIDEX\u2026) with links to legacy engines"
+  },
+  {
+   "url": "https://mariadb.com/docs/server/server-usage/storage-engines/choosing-the-right-storage-engine",
+   "why": "MariaDB guide that groups engines by purpose and includes an alphabetical list of engines"
+  },
+  {
+   "url": "https://dev.mysql.com/doc/refman/en/storage-engines.html",
+   "why": "Official MySQL Reference Manual chapter on storage engines, with a table of contents listing every engine (InnoDB, MyISAM, MEMORY, CSV, ARCHIVE, BLACKHOLE, NDB, MERGE, FEDERATED, EXAMPLE)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Key%E2%80%93value_database",
+   "why": "Wikipedia article on key-value databases, with a list of key-value stores and embedded engines"
+  },
+  {
+   "url": "https://db-engines.com/en/ranking/key-value+store/all",
+   "why": "DB-Engines ranking that lists all key-value stores, including embedded ones, as a maintained registry"
+  },
+  {
+   "url": "https://github.com/pditommaso/awesome-db",
+   "why": "Curated awesome-db list whose key-value/embedded section lists storage backends (LevelDB, RocksDB, LMDB, MapDB, PalDB\u2026)"
+  }
+ ]
+}

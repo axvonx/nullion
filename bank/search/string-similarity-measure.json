@@ -9,9 +9,13 @@
  "LCSseq": "LCSseq longest common subsequence string similarity",
  "Sorensen-Dice coefficient": "Sorensen-Dice coefficient bigram string similarity",
  "Editex": "Editex phonetic string distance",
- "Trigram similarity": "trigram similarity string matching measure",
+ "Jaccard distance": "Jaccard distance string similarity",
+ "Longest common subsequence distance": "longest common subsequence distance string similarity",
+ "TF–IDF distance": "TF-IDF distance text similarity",
  "Needleman-Wunsch": "Needleman-Wunsch global sequence alignment algorithm",
  "Smith-Waterman": "Smith-Waterman local sequence alignment algorithm",
+ "Manhattan distance": "Manhattan distance string similarity",
+ "Fuzzy score": "fuzzy score string matching",
  "Lee distance": "Lee distance sequence metric",
  "Gotoh's affine-gap alignment": "Gotoh affine gap sequence alignment",
  "Braun-Blanquet coefficient": "Braun-Blanquet similarity coefficient",
@@ -58,5 +62,7 @@
  "simple matching coefficient": "simple matching coefficient similarity",
  "Ratcliff/Obershelp": "Ratcliff/Obershelp pattern matching string similarity",
  "Strike a Match": "Strike a Match string similarity algorithm bigram",
+ "Trigram similarity": "trigram similarity string matching measure",
+ "Most frequent k characters": "most frequent k characters string distance",
  "normalized compression distance": "normalized compression distance NCD string similarity"
 }

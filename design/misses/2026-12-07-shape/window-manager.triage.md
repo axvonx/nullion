@@ -1,0 +1,257 @@
+# Missed-guess triage: window-manager.md (2026-12-07)
+
+## window-manager · Name a window manager
+
+- COSMIC (×1): **in the Inbox only: still rejected in play until promoted**
+- A Memory Comparison of Light Linux Desktops (×1): not an answer: Page title of a comparison article, not a window manager.
+- About (×1): not an answer: Wiki navigation text, not a window manager.
+- Arch Linux forum discussion (×1): not an answer: Forum page text, not a window manager.
+- Architectures (×1): not an answer: Wiki navigation text, not a window manager.
+- Archives (×1): not an answer: Wiki navigation text, not a window manager.
+- Awesome Wayland projects (×1): not an answer: Page text for a list of projects, not a single window manager.
+- Backlight#Color correction (×1): not an answer: Wiki section anchor, not a window manager.
+- Berry [ citation needed ] (×1): the model's name 'Berry' is already in the bank: Berry is a real, named window manager; the citation tag is page text.
+- Bugs (×1): not an answer: Wiki navigation text, not a window manager.
+- Bugs 74 (×1): not an answer: Page text, not a window manager.
+- CC-BY-SA-4.0 (×1): not an answer: License identifier, not a window manager.
+- Category:Dynamic window managers (×1): not an answer: Category page title, not a single window manager.
+- Category:Stacking window managers (×1): not an answer: Category page title, not a single window manager.
+- Category:Tiling window managers (×1): not an answer: Category page title, not a single window manager.
+- Cinnamon#Starting (×1): not an answer: Section anchor of a desktop environment, not a window manager.
+- Common Desktop Environment (×1): not an answer: A desktop environment, not a window manager, though it includes one (dtwm).
+- Comparison of X Window System desktop environments (×1): not an answer: Comparison article title, not a window manager.
+- Comparison of X window managers (×1): not an answer: Comparison article title, not a window manager.
+- Comparison of desktop environments (×1): not an answer: Comparison article title, not a window manager.
+- Comparison of extensible window managers (×1): not an answer: Comparison article title, not a window manager.
+- Comparison of tiling window managers (×1): not an answer: Comparison article title, not a window manager.
+- Compositor shortcuts inhibit protocol (×1): not an answer: A Wayland protocol, not a window manager.
+- Contact (×1): not an answer: Wiki navigation text, not a window manager.
+- DRM KMS (×1): not an answer: Kernel graphics subsystem, not a window manager.
+- EXWM [ citation needed ] (×1): the model's name 'EXWM' is already in the bank: EXWM (Emacs X Window Manager) is a real, named X11 window manager; the citation tag is page text.
+- Efsane II: (×1): not an answer: Stray page text; not a window manager.
+- Extended Window Manager Hints (×1): not an answer: EWMH is an X11 specification, not a window manager.
+- Fedora:How to debug Wayland problems (×1): not an answer: Documentation page title, not a window manager.
+- Forums (×1): not an answer: Website navigation text, not a window manager.
+- Free and open-source software portal (×1): not an answer: Wikipedia portal link text, not a window manager.
+- GBM (×1): not an answer: Generic Buffer Management is a Mesa buffer API, not a window manager.
+- GDM (×1): not an answer: GNOME Display Manager is a login manager, not a window manager.
+- GNOME (×1): not an answer: GNOME is a desktop environment; its window manager is Mutter or Metacity.
+- GNOME 1 (×1): not an answer: A desktop environment release, not a window manager.
+- GNOME 51 (×1): not an answer: A desktop environment version, not a window manager.
+- GPL-2.0-or-later (×1): not an answer: License identifier, not a window manager.
+- GPL-3.0-or-later (×1): not an answer: License identifier, not a window manager.
+- GTK since release 3.22.18 (×1): not an answer: Changelog text about a toolkit, not a window manager.
+- GTK#Wayland backend (×1): not an answer: Wiki section heading, not a window manager.
+- Gentoo Name and Logo Usage Guidelines (×1): not an answer: Page title, not a window manager.
+- Get Gentoo! (×1): not an answer: Website link text, not a window manager.
+- Graphics processing unit (×1): not an answer: Hardware term, not a window manager.
+- Home (×1): not an answer: Website navigation text, not a window manager.
+- How can I tell if an application is using XWayland (×1): not an answer: Question title, not a window manager.
+- IRIX Interactive Desktop (×1): not an answer: A desktop environment whose window manager is 4Dwm, not a window manager itself.
+- Infra Status (×1): not an answer: Website page title, not a window manager.
+- Input remap utilities (×1): not an answer: Category heading for input tools, not a window manager.
+- Interface WM: (×1): not an answer: Form label text, not a window manager.
+- KDE (×1): not an answer: KDE is a desktop environment; its window manager is KWin.
+- KDE SC (×1): not an answer: KDE Software Compilation is a desktop environment suite; its window manager is KWin.
+- KDE SC 1 (×1): not an answer: KDE Software Compilation is a desktop suite, not a window manager.
+- KDE#KWin debug console (×1): not an answer: A debugging tool inside KWin, not a window manager itself.
+- KDE#Starting Plasma (×1): not an answer: Page heading text, not a window manager.
+- KDE#X11 shortcuts conflict on Wayland (×1): not an answer: Page heading text, not a window manager.
+- KMS (×1): not an answer: Kernel mode setting is a kernel display feature, not a window manager.
+- Kernel mode setting (×1): not an answer: A kernel display feature, not a window manager.
+- Keyboard shortcuts inhibit (×1): not an answer: A Wayland protocol, not a window manager.
+- Kwin KDE#X11 shortcuts conflict on Wayland (×1): not an answer: Page heading text, not a window manager.
+- LGPL-2.1-or-later (×1): not an answer: A software licence identifier, not a window manager.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a window manager.
+- List of Wayland compositors (×1): not an answer: A page title, not a window manager.
+- Maintainers (×1): not an answer: Page text, not a window manager.
+- NVIDIA (×1): not an answer: A GPU vendor, not a window manager.
+- OLWM/OLVWM (×1): **to the Inbox** as OLWM/OLVWM (race): Historic X11 window managers from Sun's OPEN LOOK desktop: OLWM and its virtual-desktop variant OLVWM.
+- Official repository (×1): not an answer: Page text, not a window manager.
+- Other Desktops page (×1): not an answer: Page text, not a window manager.
+- Outdated 10 (×1): not an answer: Page text, not a window manager.
+- Packages (×1): not an answer: Page text, not a window manager.
+- Planet (×1): not an answer: Page text, not a window manager.
+- Plasma Login Manager (×1): not an answer: A KDE display/login manager, not a window manager.
+- PlayWM [ citation needed ] (×1): **to the Inbox** (judge unsure) as PlayWM (heisenbug): The citation-needed tag is page text, and I cannot confirm PlayWM as a real window manager.
+- Pointer constraints protocol (×1): not an answer: A Wayland protocol, not a window manager.
+- Prior to version 0.29.2 (×1): not an answer: Page text, not a window manager.
+- Pull requests 2 (×1): not an answer: Page text, not a window manager.
+- Relative pointer protocol (×1): not an answer: A Wayland protocol, not a window manager.
+- SDDM (×1): not an answer: SDDM is a display manager (login screen), not a window manager.
+- SDL3 (×1): not an answer: SDL3 is a multimedia library, not a window manager.
+- SSH (×1): not an answer: SSH is a remote login protocol and tool, not a window manager.
+- Screen capture#Screencasting (×1): not an answer: This is a Wikipedia section link, not a window manager.
+- Screen capture#Wayland (×1): not an answer: This is a Wikipedia section link, not a window manager.
+- Security 0 (×1): not an answer: This is not the name of any window manager.
+- SithWM Archived 2022-03-26 at the Wayback Machine (×1): the model's name 'SithWM' is already in the bank: SithWM is a real minimal X11 window manager; the rest is archive citation text.
+- Sources (×1): not an answer: This is a page section heading, not a window manager.
+- Stabilization 6 (×1): not an answer: This is not the name of any window manager.
+- TWM/VTWM (×1): the model's name 'TWM' is already in the bank: TWM (Tab Window Manager) is a historic X11 window manager, and VTWM is a variant of it.
+- The Basics (×1): not an answer: This is a generic page heading, not a window manager.
+- The Comprehensive List of Window Managers for Unix (×1): not an answer: This is a page title, not a window manager.
+- The Window Manager Report (×1): not an answer: This is a page title, not a window manager.
+- This list may not reflect recent changes (×1): not an answer: This is a page notice, not a window manager.
+- USE flags (×1): not an answer: USE flags are Gentoo build options, not a window manager.
+- Universal Wayland Session Manager (×1): not an answer: uwsm launches Wayland compositors as a session manager; it does not manage window placement itself.
+- Unix-like (×1): not an answer: Unix-like is an OS family, not a window manager.
+- WMFS [ citation needed ] (×1): the model's name 'WMFS' is already in the bank: WMFS (Window Manager From Scratch) is a real tiling window manager; the bracketed text is citation markup.
+- Wayland documentation online (×1): not an answer: This refers to documentation, not a window manager.
+- Wayland#Compositors (×1): not an answer: This is a Wikipedia section link, not a window manager.
+- We are Wayland now! (×1): not an answer: This is a title or joke, not a window manager.
+- Wiki (×1): not an answer: This is a generic word, not a window manager.
+- Wikipedia:Comparison of X window managers (×1): not an answer: This is a reference article about window managers, not one.
+- Window manager#Types (×1): not an answer: This is a Wikipedia section link, not a window manager.
+- Window managers (×1): not an answer: This is the generic category, not a named window manager.
+- Wingo [ citation needed ] (×1): the model's name 'Wingo' is already in the bank: Wingo is a real Scheme-based tiling window manager, and the appended citation text is page debris.
+- X Resources (×1): not an answer: Xresources is a configuration mechanism for X, not a window manager.
+- X Window System (×1): not an answer: This is the windowing system itself, not a window manager.
+- X window managers extensible by scripting (×1): not an answer: This is a description of a category, not a named program.
+- X.desktop (×1): not an answer: A .desktop file is a freedesktop launcher format, not a window manager.
+- X11 (×1): not an answer: X11 is the display protocol and window system, not a window manager.
+- Xwayland keyboard grabbing protocol (×1): not an answer: This is a protocol extension, not a window manager.
+- aewm [ citation needed ] (×1): the model's name 'aewm' is already in the bank: aewm is a real minimal X11 window manager, and the appended citation text is page debris.
+- application launcher (×1): not an answer: This is a generic category of software, not a window manager.
+- application-specific exceptions (×1): not an answer: This is a generic concept, not a window manager.
+- bspwm [ citation needed ] (×1): the model's name 'bspwm' is already in the bank: bspwm is a real tiling X11 window manager based on binary space partitioning, and the appended citation text is page debris.
+- citation needed (×1): not an answer: This is page text, not a window manager.
+- comparison between Wayland and Xorg on Wikipedia (×1): not an answer: This is a Wikipedia page title, not a window manager.
+- compositing window managers (×1): not an answer: This is a category of window managers, not a named one.
+- desktop environment (×1): not an answer: This is a general concept, not a named program.
+- display managers (×1): not an answer: This is a category of login managers, not a named window manager.
+- display server (×1): not an answer: This is a general concept, not a named window manager.
+- environment variable (×1): not an answer: This is a general concept unrelated to window managers.
+- evilwm [ 16 ] (×1): the model's name 'evilwm' is already in the bank: evilwm is a real, minimalist X11 window manager; the bracketed number is a citation marker.
+- fifo-v1 protocol (×1): not an answer: This is a Wayland protocol extension, not a window manager.
+- file manager (×1): not an answer: This is a category of program that does not manage window placement.
+- ftp.x.org/contrib/window_managers/tvtwm.pl11.tar.gz (×1): not an answer: This is a file URL, not a name, though it points to the real tvtwm window manager.
+- gentoo.org sites (×1): not an answer: This is a website reference, not a window manager.
+- gnome-flashback-herbstluftwm (×1): the model's name 'herbstluftwm' is already in the bank: This names a GNOME Flashback session that runs the real tiling window manager herbstluftwm.
+- gnome-remote-desktop (×1): not an answer: This is a remote desktop server for GNOME, not a window manager.
+- graphical user interface (×1): not an answer: A general concept (GUI), not a named window manager.
+- http://incise.org/tinywm.html (×1): the model's name 'TinyWM' is already in the bank: A minimal educational X11 window manager written by Nick Welch.
+- http://porneia.free.fr/larswm/larswm.html (×1): the model's name 'LarsWM' is already in the bank: A small historic X11 window manager with its own project page.
+- http://www.afterstep.org/ (×1): the model's name 'AfterStep' is already in the bank: A long-running X11 window manager derived from FVWM.
+- http://www.jfc.org.uk/software/lwm.html (×1): the model's name 'LWM' is already in the bank: The Lightweight Window Manager, a small historic X11 WM.
+- https://bitbucket.org/natemaia/dk/src/master/ (×1): the model's name 'dk' is already in the bank: A dynamic tiling X11 window manager by natemaia.
+- https://blogs.gnome.org/metacity/ (×1): the model's name 'Metacity' is already in the bank: The former default GNOME window manager, now succeeded by Mutter.
+- https://code.google.com/archive/p/eggwm/ (×1): the model's name 'eggwm' is already in the bank: A small historic X11 window manager hosted on Google Code.
+- https://codeberg.org/dwl/dwl (×1): the model's name 'dwl' is already in the bank: A dwm-like tiling Wayland compositor and window manager built on wlroots.
+- https://codeberg.org/ideasman42/IonWL (×1): **to the Inbox** as IonWL (heisenbug): A Wayland tiling window manager in the Ion lineage by ideasman42.
+- https://codeberg.org/river/river-classic (×1): the model's name 'river-classic' is already in the bank: The classic-layout version of the River Wayland window manager.
+- https://codeberg.org/thomasadam/hikari (×1): the model's name 'hikari' is already in the bank: A Wayland stacking and tiling compositor by Thomas Adam.
+- https://cudiph.github.io/cwc/apidoc/ (×1): the model's name 'cwc' is already in the bank: I am not confident this is a named window manager or compositor I can verify.
+- https://docs.xfce.org/xfce/xfwm4/start (×1): the model's name 'xfwm4' is already in the bank: The default window manager of the Xfce desktop environment.
+- https://dwm.suckless.org/ (×1): the model's name 'dwm' is already in the bank: The suckless dynamic tiling X11 window manager.
+- https://fastestcode.org/emwm.html (×1): the model's name 'emwm' is already in the bank: The Motif Window Manager, a historic X11 window manager.
+- https://flwm.sourceforge.net/ (×1): the model's name 'FLWM' is already in the bank: The Fast Light Window Manager, a small X11 window manager built on FLTK.
+- https://git.sr.ht/~brocellous/wlrctl (×1): not an answer: A command-line control utility for wlroots compositors, not a window manager.
+- https://git.yoctoproject.org/matchbox-window-manager/ (×1): the model's name 'matchbox-window-manager' is already in the bank: The Matchbox window manager from the Yocto Project for embedded X11 use.
+- https://github.com/9wm/9wm (×1): the model's name '9wm' is already in the bank: A Plan 9-style X11 window manager.
+- https://github.com/BurntSushi/wingo (×1): the model's name 'wingo' is already in the bank: A window manager for X11 written in Go by BurntSushi.
+- https://github.com/DiogenesN/woodland (×1): **to the Inbox** (judge unsure) as woodland (heisenbug): I do not recognise this project well enough to confirm it is a window manager.
+- https://github.com/ReimuNotMoe/ydotool (×1): not an answer: A generic input automation tool, not a window manager.
+- https://github.com/WillPower3309/swayfx (×1): the model's name 'SwayFX' is already in the bank: A fork of the Sway Wayland window manager adding visual effects.
+- https://github.com/Yazeed1s/zwm (×1): the model's name 'zwm' is **in the Inbox only: still rejected in play**: I do not recognise this project well enough to confirm it is a window manager.
+- https://github.com/alper-han/CrossMacro (×1): not an answer: A mouse and keyboard automation tool, not a window manager.
+- https://github.com/atx/wtype (×1): not an answer: A Wayland text-typing tool, not a window manager.
+- https://github.com/baskerville/bspwm (×1): the model's name 'bspwm' is already in the bank: bspwm is a tiling X11 window manager based on binary space partitioning.
+- https://github.com/bbidulock/blackboxwm (×1): the model's name 'Blackbox' is already in the bank: Blackbox is a historic X11 window manager by Brad Hughes, continued as blackboxwm.
+- https://github.com/boppreh/keyboard (×1): not an answer: A Python keyboard hook library, not a window manager.
+- https://github.com/boppreh/mouse (×1): not an answer: A Python mouse hook library, not a window manager.
+- https://github.com/codic12/worm (×1): **to the Inbox** (judge unsure) as https://github.com/codic12/worm (heisenbug): I do not recognise this project well enough to confirm it is a window manager.
+- https://github.com/conformal/spectrwm/ (×1): the model's name 'spectrwm' is already in the bank: spectrwm is a dynamic tiling X11 window manager originally from Conformal.
+- https://github.com/dylanaraps/sowm (×1): the model's name 'sowm' is already in the bank: sowm is a tiny minimalist X11 window manager by Dylan Araps.
+- https://github.com/elementary/gala (×1): the model's name 'Gala' is already in the bank: Gala is the window manager and compositor of the elementary OS Pantheon desktop.
+- https://github.com/emacs-exwm/exwm (×1): the model's name 'EXWM' is already in the bank: EXWM is the Emacs X Window Manager, a window manager written inside Emacs.
+- https://github.com/fluxbox/fluxbox (×1): the model's name 'Fluxbox' is already in the bank: Fluxbox is a stacking X11 window manager forked from Blackbox.
+- https://github.com/frankhale/aewmpp (×1): the model's name 'aewm++' is already in the bank: aewm++ is a C++ port of the minimal aewm X11 window manager.
+- https://github.com/igalmarino/pila (×1): **to the Inbox** (judge unsure) as https://github.com/igalmarino/pila (heisenbug): I do not recognise this project, so I cannot tell whether it is a window manager.
+- https://github.com/jcs/progman (×1): **to the Inbox** (judge unsure) as https://github.com/jcs/progman (heisenbug): I do not recognise this project, so I cannot tell whether it is a window manager.
+- https://github.com/jefbed/jbwm (×1): the model's name 'JBWM' is already in the bank: JBWM is a small X11 window manager.
+- https://github.com/labwc/labwc (×1): the model's name 'labwc' is already in the bank: labwc is a Wayland stacking window manager inspired by Openbox.
+- https://github.com/leahneukirchen/cwm (×1): the model's name 'cwm' is already in the bank: cwm is the Calm Window Manager, an OpenBSD window manager maintained here by Leah Neukirchen.
+- https://github.com/linuxmint/muffin (×1): the model's name 'Muffin' is already in the bank: Muffin is the window manager used by Linux Mint's Cinnamon desktop, forked from Mutter.
+- https://github.com/linuxmint/muffin/ (×1): the model's name 'Muffin' is already in the bank: Muffin is the window manager used by Linux Mint's Cinnamon desktop, forked from Mutter.
+- https://github.com/mahkoh/jay (×1): the model's name 'jay' is already in the bank: jay is a Wayland compositor and tiling window manager written in Rust.
+- https://github.com/mangowm/mango (×1): **to the Inbox** (judge unsure) as https://github.com/mangowm/mango (heisenbug): I am not sure of this project's details, so I cannot confirm it is a window manager.
+- https://github.com/mate-desktop/marco (×1): the model's name 'Marco' is already in the bank: Marco is the window manager of the MATE desktop.
+- https://github.com/michaelforney/velox (×1): the model's name 'velox' is already in the bank: velox is a tiling X11 window manager by Michael Forney.
+- https://github.com/miracle-wm-org/miracle-wm (×1): the model's name 'Miracle WM' is already in the bank: Miracle WM is a tiling Wayland window manager built on Mir.
+- https://github.com/nickgravgaard/windowlab (×1): the model's name 'windowlab' is already in the bank: Windowlab is a small X11 window manager on GitHub.
+- https://github.com/niri-wm/niri (×1): the model's name 'niri' is already in the bank: Niri is a scrollable-tiling Wayland compositor and window manager.
+- https://github.com/pinnacle-comp/pinnacle (×1): the model's name 'Pinnacle' is already in the bank: Pinnacle is a Smithay-based Wayland compositor with configurable window management.
+- https://github.com/pop-os/cosmic-comp (×1): the model's name 'COSMIC Comp' is already in the bank: cosmic-comp is System76's Wayland compositor and window manager for the COSMIC desktop.
+- https://github.com/project-repo/cagebreak (×1): the model's name 'Cagebreak' is already in the bank: Cagebreak is a tiling Wayland compositor inspired by ratpoison, aimed at kiosk-style use.
+- https://github.com/qtile/qtile (×1): the model's name 'Qtile' is already in the bank: Qtile is a tiling window manager written in Python for X11 and Wayland.
+- https://github.com/roblillack/canoe (×1): **to the Inbox** as Canoe (heisenbug): Canoe is a small window manager project by Rob Lillack, though it is obscure.
+- https://github.com/seanpringle/goomwwm (×1): the model's name 'goomwwm' is already in the bank: goomwwm is a minimal X11 window manager by Sean Pringle.
+- https://github.com/sulami/FrankenWM (×1): the model's name 'FrankenWM' is already in the bank: I do not recognise this project well enough to confirm it is a window manager.
+- https://github.com/swaywm/sway (×1): the model's name 'Sway' is already in the bank: Sway is the i3-compatible tiling Wayland compositor.
+- https://github.com/venam/2bwm (×1): the model's name '2bwm' is already in the bank: 2bwm is a minimalist X11 window manager written in C.
+- https://github.com/werererer/japokwm (×1): the model's name 'japokwm' is already in the bank: japokwm is a dwm-inspired tiling Wayland compositor.
+- https://github.com/wizbright/waybox (×1): the model's name 'Waybox' is already in the bank: Waybox is a Wayland stacking compositor modelled on Openbox.
+- https://gitlab.com/Rubo/wio (×1): **to the Inbox** (judge unsure) as wio (heisenbug): I do not recognise this project well enough to confirm it is a window manager.
+- https://gitlab.freedesktop.org/wayland/weston (×1): the model's name 'Weston' is **in the Inbox only: still rejected in play**: Weston is the reference Wayland compositor.
+- https://gitlab.freedesktop.org/xorg/app/twm/ (×1): the model's name 'twm' is already in the bank: twm (Tab Window Manager) is the historic default X11 window manager.
+- https://gitlab.gnome.org/GNOME/gnome-kiosk (×1): the model's name 'GNOME Kiosk' is **in the Inbox only: still rejected in play**: GNOME Kiosk is a minimal Wayland compositor for kiosk sessions.
+- https://gitlab.gnome.org/GNOME/mutter (×1): the model's name 'Mutter' is already in the bank: Mutter is GNOME's window manager and compositor.
+- https://gitlab.gnome.org/World/Phosh/phoc (×1): the model's name 'phoc' is already in the bank: phoc is the wlroots-based Wayland compositor behind Phosh.
+- https://herbstluftwm.org (×1): the model's name 'herbstluftwm' is already in the bank: herbstluftwm is a manual tiling window manager for X11.
+- https://hypr.land (×1): the model's name 'Hyprland' is already in the bank: Hyprland is a dynamic tiling Wayland compositor.
+- https://isaacfreund.com/software/river/ (×1): the model's name 'river' is already in the bank: river is a dynamic tiling Wayland compositor by Isaac Freund.
+- https://joewing.net/projects/jwm/ (×1): the model's name 'JWM' is already in the bank: JWM (Joe's Window Manager) is a lightweight X11 window manager.
+- https://karmen.sourceforge.net/ (×1): the model's name 'Karmen' is already in the bank: I am not sure whether this is a window manager or something else.
+- https://launchpad.net/compiz (×1): the model's name 'Compiz' is already in the bank: Compiz is a compositing window manager for X11.
+- https://noctalia.dev/umbriel (×1): **to the Inbox** (judge unsure) as Noctalia (heisenbug): I don't recognise this as a window manager and cannot confirm it from the page name alone.
+- https://phkaeser.github.io/wlmaker/ (×1): the model's name 'wlmaker' is already in the bank: wlmaker is a real Wayland compositor and window manager by Philipp Kaeser.
+- https://sawfish.wikia.com/wiki/Main_Page (×1): the model's name 'Sawfish' is already in the bank: Sawfish is a real, historic X11 window manager configured in Lisp.
+- https://sourceforge.net/projects/motif/ (×1): the model's name 'mwm' is already in the bank: The Motif project includes mwm, the Motif Window Manager, a real X11 window manager.
+- https://stumpwm.github.io/ (×1): the model's name 'StumpWM' is already in the bank: StumpWM is a real tiling window manager written in Common Lisp.
+- https://udeproject.sourceforge.net/ (×1): **to the Inbox** (judge unsure) as UDE (heisenbug): I cannot tell whether the UDE project includes a named window manager.
+- https://userbase.kde.org/KWin (×1): the model's name 'KWin' is already in the bank: KWin is the real window manager and compositor of KDE Plasma.
+- https://wayback.freedesktop.org/ (×1): not an answer: This is a freedesktop.org archive site, not a window manager.
+- https://wayfire.org/ (×1): the model's name 'Wayfire' is already in the bank: Wayfire is a real Wayland compositor with window management and 3D effects.
+- https://windowmaker.org/ (×1): the model's name 'Window Maker' is already in the bank: Window Maker is a real X11 window manager that mimics the NeXTSTEP interface.
+- https://www.6809.org.uk/evilwm/ (×1): the model's name 'evilwm' is already in the bank: evilwm is a real minimalist X11 window manager by Ciaran Anscomb.
+- https://www.all-day-breakfast.com/wm2/ (×1): the model's name 'wm2' is already in the bank: wm2 is a real minimalist X11 window manager hosted on all-day-breakfast.com.
+- https://www.all-day-breakfast.com/wmx/ (×1): the model's name 'wmx' is already in the bank: wmx is a real small X11 window manager hosted on all-day-breakfast.com.
+- https://www.enlightenment.org/ (×1): the model's name 'Enlightenment' is already in the bank: Enlightenment is a real window manager and desktop environment for X11 and Wayland.
+- https://www.enlightenment.org/e16 (×1): **to the Inbox** as Enlightenment (E16) (leak): E16 is a real, historic release of the Enlightenment window manager.
+- https://www.hjdskes.nl/projects/cage/ (×1): the model's name 'Cage' is **in the Inbox only: still rejected in play**: Cage is a real Wayland kiosk compositor that manages window placement, usually fullscreen.
+- https://www.nongnu.org/ratpoison/ (×1): the model's name 'ratpoison' is already in the bank: ratpoison is a real keyboard-driven tiling window manager from the GNU project.
+- improve it (×1): not an answer: This is an instruction, not the name of a window manager.
+- inline citations (×1): not an answer: This is a writing term, not a window manager.
+- integrate graphical applications with systemd (×1): not an answer: This is a phrase about systemd, not a window manager.
+- is running under XWayland (×1): not an answer: This is a sentence about XWayland, not a window manager.
+- jdk-openjdk-wakefield (×1): not an answer: This is a jumble of JDK-related terms, not a window manager.
+- list of Wayland compositors (×1): not an answer: This describes a list, not a single named window manager.
+- nearly identical performance (×1): not an answer: This is a performance phrase, not a window manager.
+- notification daemon (×1): not an answer: A notification daemon shows notifications and does not manage windows.
+- nvidia-390xx-dkms (×1): not an answer: A kernel driver package, not a window manager.
+- nvidia-470xx-dkms (×1): not an answer: A kernel driver package, not a window manager.
+- official documentation (×1): not an answer: A generic phrase, not a named program.
+- operating systems (×1): not an answer: A generic category, not a named program.
+- original research (×1): not an answer: Wikipedia policy text, not a window manager.
+- providing the protocol wp-surface-scale (×1): not an answer: Fragment of text naming a protocol, not a window manager.
+- since release 3.28 (×1): not an answer: A version phrase, not a window manager.
+- software (×1): not an answer: A generic word, not a named program.
+- source code (×1): not an answer: A generic phrase, not a named program.
+- spectrwm [ citation needed ] (×1): the model's name 'spectrwm' is already in the bank: spectrwm is a real tiling X11 window manager; the citation marker is page text.
+- steamcompmgr [ citation needed ] (×1): **to the Inbox** as steamcompmgr (race): steamcompmgr is a real X11 compositing window manager used for Steam; the citation marker is page text.
+- swm PDF document (×1): the model's name 'swm' is already in the bank: swm is a real historic virtual window manager for X11; the trailing text is page noise.
+- system software (×1): not an answer: A generic category, not a named program.
+- talk page (×1): not an answer: Wikipedia page text, not a window manager.
+- user unit (×1): not an answer: A systemd concept, not a window manager.
+- verifiably mention (×1): not an answer: Page text, not a window manager.
+- wallpaper setter (×1): not an answer: A generic description of a tool type, not a named window manager.
+- wayland-protocols (×1): not an answer: A protocol collection, not a window manager.
+- window manager (×1): not an answer: The generic category itself, not a named instance.
+- window managers (×1): not an answer: The generic category itself, not a named instance.
+- windowing system (×1): not an answer: A generic category, not a named window manager.
+- windows (×1): not an answer: Generic plural word; not a named X11 or Wayland window manager.
+- wlr output management protocol (×1): not an answer: A Wayland protocol, not a window manager.
+- wlr output power management protocol (×1): not an answer: A Wayland protocol, not a window manager.
+- wlroots documentation (×1): not an answer: Documentation for a library, not a window manager.
+- wlroots renderer (×1): not an answer: wlroots is a compositor library, and its renderer is a component of it, not a named window manager.
+- wlroots supports relative-pointer and pointer-constraints (×1): not an answer: This is a feature statement about wlroots, not the name of a window manager.

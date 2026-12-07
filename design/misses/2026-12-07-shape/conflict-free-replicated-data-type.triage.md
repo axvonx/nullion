@@ -1,0 +1,245 @@
+# Missed-guess triage: conflict-free-replicated-data-type.md (2026-12-07)
+
+## conflict-free-replicated-data-type · Name a conflict-free replicated data type
+
+- + contender_text + (×1): not an answer: Page text, not a CRDT.
+- + div_text + (×1): not an answer: Page text, not a CRDT.
+- // Contents (×1): not an answer: Page text, not a CRDT.
+- A collection of resources and papers on CRDTs (×1): not an answer: A description of a reference list, not a named CRDT.
+- About CRDTs (×1): not an answer: Page text, not a named CRDT.
+- Actual (×1): not an answer: Ordinary word, not a CRDT.
+- Akka actor framework (×1): not an answer: An actor framework, not a CRDT design; its distributed-data module is a separate matter.
+- AntidoteDB (×1): **to the Inbox** as AntidoteDB (leak): A published database that implements CRDTs as its replicated data types.
+- Apple (×1): not an answer: A company name, not a CRDT.
+- Archbee (×1): not an answer: A documentation tool, not a CRDT.
+- Atom (×1): **to the Inbox** (judge unsure) as Atom (leak): Atom's collaboration layer may use CRDT-like techniques, but I cannot confirm it is a named CRDT.
+- Atom text editor (×1): **to the Inbox** (judge unsure) as Atom text editor (leak): Same uncertainty as Atom; the editor's collaboration internals are unclear to me.
+- Automerge (×1): **to the Inbox** as Automerge (off-by-one): A well-known published CRDT library for collaborative documents.
+- Bet365 (×1): not an answer: A betting company, not a CRDT.
+- Braid-HTTP (×1): not an answer: A synchronisation protocol spec that can carry CRDT or OT updates, not a CRDT design itself.
+- Byzantine faults (×1): not an answer: A failure model, not a CRDT.
+- C++ implementation (×1): not an answer: A generic phrase, not a named CRDT.
+- CAP theorem (×1): not an answer: A distributed-systems theorem, not a CRDT.
+- CRDT Glossary (×1): not an answer: A reference page, not a named CRDT.
+- CRDT.Cv.GCounter (×1): the model's name 'G-Counter' is already in the bank: The grow-only counter CRDT, here in a CRDT library module.
+- CRDT.Cv.LwwElementSet (×1): the model's name 'LWW-Element-Set' is already in the bank: The last-writer-wins element set CRDT, here in a CRDT library module.
+- CRDT.Cv.PNCounter (×1): the model's name 'PN-Counter' is already in the bank: The positive-negative counter CRDT, here in a CRDT library module.
+- CRDT.LWW (×1): the model's name 'LWW-Register' is already in the bank: Likely the last-writer-wins register CRDT in a CRDT library.
+- CRDT.LamportClock (×1): not an answer: A Lamport clock is a logical clock used alongside CRDTs, not a CRDT.
+- CRDT.LamportClock.Simulation (×1): not an answer: A simulation of a Lamport clock, not a CRDT.
+- Capstone (×1): **to the Inbox** (judge unsure) as Capstone (heisenbug): I do not recognise this as a named CRDT design, library, or paper.
+- Cattaz (×1): **to the Inbox** (judge unsure) as Cattaz (heisenbug): I do not recognise this as a named CRDT design, library, or paper.
+- Centenary Bank (×1): not an answer: A bank, not a CRDT.
+- Cobox (×1): **to the Inbox** (judge unsure) as Cobox (heisenbug): I do not recognise this as a named CRDT design, library, or paper.
+- Collaborative real-time editors (×1): not an answer: A category of application, not a named CRDT instance.
+- Collabs (×1): **to the Inbox** as Collabs (race): Collabs is a named TypeScript framework for building collaborative apps on CRDTs.
+- Community (×1): not an answer: A generic word, not a CRDT.
+- Conclave text editor (×1): **to the Inbox** (judge unsure) as Conclave text editor (heisenbug): I do not recognise this as a named CRDT text editor.
+- Concordant (×1): **to the Inbox** (judge unsure) as Concordant (heisenbug): I do not recognise this as a named CRDT design, library, or paper.
+- Conflict-free Replicated Data Types (×1): not an answer: This is the general concept the prompt asks about, not a named instance.
+- Consistency models (×1): not an answer: A general category of distributed consistency, not a named CRDT.
+- Cosmos DB (×1): not an answer: A database service whose conflict resolution is not a named CRDT design.
+- Create issue (×1): not an answer: Page text, not a CRDT.
+- DOI (×1): not an answer: A document identifier scheme, not a CRDT.
+- Dat (×1): not an answer: A data sync protocol, not a named CRDT design.
+- Data synchronization (×1): not an answer: A general concept, not a named CRDT.
+- Data.Semilattice (×1): **to the Inbox** (judge unsure) as Data.Semilattice (heisenbug): I cannot tell whether this is a named CRDT module or an unrelated library.
+- Demo (×1): not an answer: A generic word, not a CRDT.
+- Diamond Types is a CRDT for plain text (×1): **to the Inbox** as Diamond Types (race): Diamond Types is a named CRDT library for plain text by Seph Gentle.
+- Ditto (×1): **to the Inbox** as Ditto (leak): Ditto is a named mobile data-sync database built on CRDTs.
+- Ditto uses CRDTs for data sync between mobile devices (×1): the model's name 'Ditto' is **in the Inbox only: still rejected in play**: Ditto is a named mobile data-sync database built on CRDTs.
+- Docsy Jekyll (×1): not an answer: A documentation theme, not a CRDT.
+- Dynomite (×1): not an answer: Netflix's Dynamo-based proxy, not a CRDT.
+- Edit this page (×1): not an answer: Page text, not a CRDT.
+- Eips (×1): not an answer: Not a CRDT; likely a reference to Ethereum Improvement Proposals.
+- ElectricSQL (×1): **to the Inbox** (judge unsure) as ElectricSQL (leak): A local-first sync system; I cannot confirm that it is a CRDT design or implementation.
+- Elixir (×1): not an answer: A programming language, not a CRDT.
+- Elmerfs (×1): **to the Inbox** (judge unsure) as Elmerfs (heisenbug): I do not recognise it well enough to confirm a CRDT link.
+- Eric Brewer (×1): not an answer: A person (CAP theorem), not a CRDT.
+- Erlang implementation (×1): not an answer: Generic description with no named CRDT instance.
+- Erlang implementation of CRDTs from the Lasp system (×1): **to the Inbox** as Lasp CRDT library (race): The CRDT library shipped with the Lasp system is a published Erlang implementation.
+- Eventuate (×1): not an answer: An event-sourcing framework, not a CRDT.
+- Evolu (×1): **to the Inbox** (judge unsure) as Evolu (heisenbug): A local-first library; I cannot confirm that it is a CRDT design or implementation.
+- Facebook (×1): not an answer: A company, not a CRDT.
+- Facebook’s internal Apollo database supports CRDT storage (×1): **to the Inbox** (judge unsure) as Facebook’s internal Apollo database supports CRDT storage (leak): A claim about an internal system, not a named CRDT, and I cannot verify it.
+- Figma (×1): **to the Inbox** (judge unsure) as Figma (npe): Its multiplayer is CRDT-inspired, but it is not clearly a named CRDT design or implementation.
+- Fluid Framework (×1): **to the Inbox** as Fluid Framework (leak): Microsoft's Fluid Framework ships CRDT-based distributed data structures.
+- GUN (×1): **to the Inbox** as GUN (race): GUN is a published decentralized database that uses CRDT-style conflict resolution.
+- GitHub (×1): not an answer: A company and platform, not a CRDT.
+- Global Data Network (×1): **to the Inbox** (judge unsure) as Global Data Network (heisenbug): I do not recognise this name as a CRDT.
+- HarperDB (×1): not an answer: A database that does not use a CRDT design as its core.
+- Hazelcast (×1): **to the Inbox** as Hazelcast (leak): Hazelcast ships CRDT types such as a PN counter.
+- Hyper Hyper Space (×1): **to the Inbox** (judge unsure) as Hyper Hyper Space (heisenbug): I believe it is a CRDT-based library, but I cannot confirm it.
+- IPFS (×1): not an answer: A content-addressed storage protocol, not a CRDT.
+- Implementations (×1): not an answer: A generic word, not a named instance.
+- JoeDocs (×1): **to the Inbox** (judge unsure) as JoeDocs (heisenbug): I do not recognise this name well enough to judge it.
+- JoeDocs is an open collaborative wiki (×1): **to the Inbox** (judge unsure) as JoeDocs is an open collaborative wiki (heisenbug): A description rather than a name, and I cannot confirm a CRDT link.
+- JupyterLab (×1): not an answer: A notebook environment, not a CRDT.
+- LSEQ CRDT (×1): the model's name 'LSEQ' is already in the bank: LSEQ is a published sequence CRDT design from the literature.
+- LamportClockSimT (×1): not an answer: Not a named CRDT; it resembles a Lamport clock simulation, which is not a CRDT.
+- League of Legends (×1): not an answer: A video game, not a CRDT.
+- Legion (×1): **to the Inbox** (judge unsure) as Legion (heisenbug): I don't recognise this as a CRDT design or implementation.
+- Libra (×1): not an answer: A blockchain and cryptocurrency project, not a CRDT.
+- Logux (×1): not an answer: A client-server sync protocol for optimistic UI, not a CRDT design.
+- Loro (×1): **to the Inbox** as Loro (race): Loro is a published Rust CRDT library.
+- MUTE (×1): not an answer: A peer-to-peer anonymity project, not a CRDT.
+- Mapeo (×1): **to the Inbox** (judge unsure) as Mapeo (heisenbug): I can't confirm whether this is a CRDT-based system.
+- Microsoft (×1): not an answer: A company, not a CRDT.
+- Microsoft Azure CosmosDB (×1): not an answer: A cloud database service, not a CRDT.
+- NetWare (×1): not an answer: A network operating system, not a CRDT.
+- NextGraph (×1): **to the Inbox** as NextGraph (race): NextGraph is a published peer-to-peer system built on CRDTs.
+- Nimbus Note (×1): **to the Inbox** (judge unsure) as Nimbus Note (heisenbug): I can't confirm whether this app uses a CRDT design.
+- Nimbus Note is a note-taking app by Nimbus Web (×1): not an answer: A descriptive sentence copied from page text, not a CRDT name.
+- NoSQL (×1): not an answer: A category of databases, not a named CRDT.
+- Novell (×1): not an answer: A company, not a CRDT.
+- OpenR (×1): **to the Inbox** (judge unsure) as OpenR (heisenbug): I don't recognise this as a CRDT design or implementation.
+- Operational transformation (×1): not an answer: A different collaboration technique, not a CRDT.
+- Optimistic replication (×1): not an answer: A general replication concept, not a named CRDT.
+- OrbitDB (×1): **to the Inbox** as OrbitDB (race): OrbitDB is a published peer-to-peer database whose data models use CRDT-style merging.
+- Papers (×1): not an answer: A reference manager app, not a CRDT.
+- PayPal (×1): not an answer: A payments company, not a CRDT.
+- PeerPad (×1): **to the Inbox** (judge unsure) as PeerPad (heisenbug): I can't confirm whether this is a CRDT-based system.
+- Phoenix (×1): not an answer: A web framework, not a CRDT.
+- PixelPusher (×1): not an answer: Not a CRDT design or implementation.
+- Pixelboard (×1): **to the Inbox** (judge unsure) as Pixelboard (heisenbug): I don't recognise this as a CRDT design or implementation.
+- Pluxbox RadioManager (×1): **to the Inbox** (judge unsure) as Pluxbox RadioManager (heisenbug): I don't recognise this as a CRDT design or implementation, so it goes to review.
+- PushPin (×1): not an answer: PushPin is a realtime API proxy (Fanout), not a CRDT.
+- Readings in conflict-free replicated data types (×1): not an answer: This is the title of a reading list or text about CRDTs, not a CRDT itself.
+- Redis (×1): **to the Inbox** as Redis (leak): Redis Enterprise's Active-Active geo-replication is built on CRDTs, and Redis Labs published a CRDT module for Redis.
+- Redis Enterprise (×1): **to the Inbox** as Redis Enterprise (race): Its Active-Active (CRDB) replication is built on CRDTs.
+- Relm (×1): not an answer: Relm is a Rust GUI library, not a CRDT.
+- Replayable Event Graph (×1): **to the Inbox** (judge unsure) as Replayable Event Graph (heisenbug): I think this is a published CRDT-like sequence design, but I can't confirm it, so it goes to review.
+- Replicache (×1): not an answer: Replicache is a server-authoritative sync framework, not a CRDT.
+- Replicated Object Notation (×1): **to the Inbox** as Replicated Object Notation (race): RON (Gritzko) is a published CRDT-based data format using LWW registers and RGA sequences.
+- Resources (×1): not an answer: This is a generic word, not a named CRDT.
+- RetroShare (×1): not an answer: RetroShare is a friend-to-friend network with no CRDT design.
+- Riak (×1): **to the Inbox** as Riak (leak): Riak has shipped CRDT data types (counters, sets, maps) since version 2.0.
+- Rich-CRDTs (×1): **to the Inbox** as Rich-CRDTs (race): A named CRDT design from the literature that enriches CRDTs with richer operations.
+- Room.sh (×1): **to the Inbox** (judge unsure) as Room.sh (heisenbug): I do not recognise this as a CRDT design or implementation.
+- RxDB (×1): **to the Inbox** as RxDB (leak): A JavaScript database with a published CRDT plugin for conflict-free replication.
+- Schism (×1): **to the Inbox** as Schism (heisenbug): A named Clojure library implementing several CRDTs.
+- Schism is a Clojure implementation of several CRDTs (×1): the model's name 'Schism' is **in the Inbox only: still rejected in play**: This describes the Schism Clojure CRDT library, which is a named instance.
+- Self-stabilizing algorithms (×1): not an answer: A class of distributed fault-tolerance algorithms, not a CRDT.
+- SoundCloud (×1): not an answer: A music streaming company, not a CRDT; its CRDT work is under the name Roshi.
+- Soundcloud’s Roshi (×1): **to the Inbox** as Roshi (race): SoundCloud's published time-series store built on a last-write-wins element set CRDT.
+- State machine replication (×1): not an answer: A general replication technique, not a named CRDT.
+- StoryArk (×1): **to the Inbox** (judge unsure) as StoryArk (heisenbug): I do not recognise this as a CRDT design or implementation.
+- SwarmDB (×1): **to the Inbox** (judge unsure) as SwarmDB (heisenbug): I do not recognise this as a CRDT design or implementation.
+- Sybil attacks (×1): not an answer: A security attack on peer networks, not a data type.
+- SyncedStore (×1): **to the Inbox** as SyncedStore (leak): A published JavaScript library for shared state built on Yjs CRDTs.
+- Tandem (×1): **to the Inbox** (judge unsure) as Tandem (race): I cannot confirm a CRDT named Tandem, so it goes to review.
+- Teletype package (×1): **to the Inbox** (judge unsure) as Teletype package (race): Atom's Teletype was a collaboration package, but I am not sure it used a CRDT design.
+- TomTom (×1): not an answer: TomTom is a navigation company, not a CRDT.
+- Trellis (×1): **to the Inbox** (judge unsure) as Trellis (race): I do not recognise a CRDT named Trellis, so it goes to review.
+- Trello (×1): not an answer: Trello is a kanban board app, not a CRDT.
+- WebRTC (×1): not an answer: WebRTC is a real-time communication protocol, not a CRDT.
+- Yjs (×1): **to the Inbox** as Yjs (leak): Yjs is a published CRDT framework for shared editing.
+- Yorkie (×1): **to the Inbox** as Yorkie (race): Yorkie is a CRDT-based document store for collaborative applications.
+- Zed (×1): **to the Inbox** as Zed (race): The Zed editor's collaboration uses a CRDT-based text buffer.
+- a CRDT (×1): not an answer: This is the generic term itself, not a named design or instance.
+- add (×1): not an answer: This is an operation name, not a named CRDT.
+- advance (×1): not an answer: This is an ordinary verb, not a CRDT.
+- an approach inspired by CRDTs (×1): not an answer: This is descriptive text, not a named design.
+- apply (×1): not an answer: This is an operation name, not a named CRDT.
+- arXiv (×1): not an answer: arXiv is a preprint server, not a CRDT.
+- assign (×1): not an answer: This is an operation name, not a named CRDT.
+- associative (×1): not an answer: This is a mathematical property, not a named CRDT.
+- assocs (×1): not an answer: This is not a named CRDT.
+- automerge (×1): already added to the Inbox earlier in this run: Automerge is a published CRDT library for collaborative documents.
+- automerge-repo (×1): **to the Inbox** (judge unsure) as automerge-repo (race): It is a sync and storage layer built on Automerge, and I am unsure whether it counts as a CRDT implementation.
+- bib (×1): not an answer: This is a bibliography file format, not a CRDT.
+- blog post (×1): not an answer: This is a kind of page text, not a CRDT.
+- boolean (×1): not an answer: This is a data type, not a CRDT.
+- built upon CRDTs (×1): not an answer: This is descriptive text, not a named design.
+- causal order (×1): not an answer: This is a concept, not a named CRDT.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not a CRDT.
+- cola (×1): **to the Inbox** as Cola (race): Cola is a published Rust CRDT library for collaborative text editing by nomad.
+- collaborative real-time editor (×1): not an answer: A generic description of an application type, not a named CRDT.
+- collaborative text editing (×1): not an answer: A generic description of a use case, not a named CRDT.
+- communication middleware (×1): not an answer: A generic software category, not a CRDT.
+- commutative (×1): not an answer: A mathematical property that CRDT operations need, not a named CRDT.
+- concurrent (×1): not an answer: A general adjective, not a named CRDT.
+- concurrently (×1): not an answer: An adverb, not a named CRDT.
+- coordinating (×1): not an answer: A verb, not a named CRDT.
+- crdt-benchmarks (×1): not an answer: A benchmark suite for comparing CRDTs, not a CRDT design or implementation.
+- crdt-merge (×1): **to the Inbox** (judge unsure) as crdt-merge (race): Possibly a library for merging CRDT state, but I can't confirm it is a named CRDT.
+- crdt.el (×1): **to the Inbox** as crdt.el (heisenbug): crdt.el is a published Emacs package implementing a CRDT for collaborative editing.
+- data integrity (×1): not an answer: A general property of data, not a named CRDT.
+- data store (×1): not an answer: A generic category, not a named CRDT.
+- data structure (×1): not an answer: A generic category, not a named CRDT.
+- decrement (×1): not an answer: An operation, not a named CRDT.
+- delete (×1): not an answer: An operation, not a named CRDT.
+- demo video (×1): not an answer: Not a CRDT.
+- directed acyclic graph (×1): not an answer: A general graph structure, not a named CRDT.
+- distributed computing (×1): not an answer: A general field, not a named CRDT.
+- distributed databases (×1): not an answer: A general category, not a named CRDT.
+- edit the file on GitHub (×1): not an answer: Page text, not a CRDT.
+- elements (×1): not an answer: A generic word, not a named CRDT.
+- empty (×1): not an answer: A generic word, not a named CRDT.
+- eventually (×1): not an answer: An adverb from 'eventual consistency', not a named CRDT.
+- getRealLocalTime (×1): not an answer: A function name, not a CRDT design.
+- gossip protocol (×1): not an answer: A dissemination protocol used alongside CRDTs, not a CRDT itself.
+- header files (×1): not an answer: C/C++ source files, not a data type.
+- http (×1): not an answer: A transport protocol, not a CRDT.
+- http://coronavirustechhandbook.com/ (×1): not an answer: A URL, not a CRDT.
+- idempotent (×1): not an answer: A property of operations, not a named CRDT.
+- implemented in Erlang (×1): not an answer: A phrase about implementation language, not a CRDT name.
+- in BibTeX format (×1): not an answer: A phrase about citation format, not a CRDT.
+- in-memory database (×1): not an answer: A generic category of database, not a CRDT.
+- inconsistencies (×1): not an answer: A general word, not a CRDT.
+- increment (×1): not an answer: An operation, not a named CRDT (a G-Counter is a CRDT, but bare 'increment' is not).
+- initial (×1): not an answer: A general word, not a CRDT.
+- initialize (×1): not an answer: A general verb, not a CRDT.
+- insert (×1): not an answer: An operation, not a named CRDT.
+- join (×1): not an answer: A lattice operation used in CRDTs, not a named CRDT.
+- json-joy (×1): **to the Inbox** as json-joy (race): A published JavaScript library implementing JSON CRDTs.
+- just-right consistency (×1): not an answer: Not a recognised CRDT; a loose phrase.
+- kappa-db (×1): **to the Inbox** (judge unsure) as Kappa-DB (heisenbug): A peer-to-peer database tied to the Kappa architecture, which is CRDT-adjacent, but I cannot confirm it is a CRDT design or implementation.
+- linearizability (×1): not an answer: A consistency model, not a CRDT.
+- load (×1): not an answer: A general word, not a CRDT.
+- lookup (×1): not an answer: An operation, not a named CRDT.
+- m-ld (×1): **to the Inbox** as m-ld (heisenbug): A published real-time data-sharing framework (mld) built on CRDTs.
+- member (×1): not an answer: A set operation, not a named CRDT.
+- merge (×1): not an answer: An operation used by CRDTs, not a named CRDT.
+- mobile computing (×1): not an answer: A general field, not a CRDT.
+- monotone (×1): not an answer: Monotonicity is a property CRDTs rely on, not a named CRDT design.
+- negative (×1): not an answer: A fragment with no named CRDT; the PN-counter needs 'positive' and 'negative' together.
+- network (×1): not an answer: A generic term, not a named CRDT design.
+- online chat (×1): not an answer: An application type, not a CRDT.
+- online gambling (×1): not an answer: Not a computing data type; a joke answer.
+- open an issue or PR (×1): not an answer: Page text or a joke, not a CRDT.
+- operational transformation (×1): not an answer: A rival approach to CRDTs for collaborative editing, not a CRDT itself.
+- optimistic replication (×1): not an answer: A general replication strategy, not a named CRDT.
+- ordered set (×1): **to the Inbox** (judge unsure) as Ordered set (leak): Could be read as a set-type CRDT, but it is not a recognised named design, so a reviewer should check.
+- pack (×1): not an answer: Not a CRDT; no named design matches.
+- paper (×1): not an answer: Generic word for a publication, not a CRDT name.
+- paper 1 (×1): not an answer: Not a named CRDT design.
+- paper 2 (×1): not an answer: Not a named CRDT design.
+- partial order (×1): not an answer: A mathematical concept underlying CRDTs, not a named CRDT.
+- pdf (×1): not an answer: A file format, not a CRDT.
+- peer-to-peer (×1): not an answer: A network topology, not a CRDT.
+- positive (×1): not an answer: A fragment; only the full PN-counter name is a CRDT.
+- precedes (×1): not an answer: A relation word, not a named CRDT.
+- query (×1): not an answer: An operation, not a named CRDT.
+- real-time web (×1): not an answer: A general category of application, not a CRDT.
+- remove (×1): not an answer: An operation; only named variants such as remove-wins sets would count.
+- replicated (×1): not an answer: A generic adjective, not a named CRDT.
+- runLamportClockSim (×1): not an answer: A code identifier for a Lamport clock simulation; Lamport clocks are not CRDTs.
+- runLamportClockSimT (×1): not an answer: A code identifier for a Lamport clock simulation; Lamport clocks are not CRDTs.
+- semilattice (×1): not an answer: A mathematical structure underlying state-based CRDTs, not a named design.
+- several languages (×1): not an answer: Not a CRDT; it is a vague phrase about programming languages.
+- singleton (×1): not an answer: A design pattern, not a CRDT.
+- sql_crdt (×1): **to the Inbox** as sql_crdt (race): A published CRDT library (Dart/pub.dev, cachapa/sql_crdt) that stores CRDT state in SQL databases.
+- state machine replication (×1): not an answer: A general replication technique, not a named CRDT design.
+- strong eventual consistency (×1): not an answer: A consistency property that CRDTs provide, not a named CRDT.
+- talk (×1): not an answer: Not a CRDT; a generic word.
+- this series of blog posts about Yjs (×1): not an answer: Page text, not a CRDT.
+- time (×1): not an answer: Not a CRDT; a generic word.
+- tudo (×1): not an answer: Portuguese for 'everything'; not a CRDT.
+- unpack (×1): not an answer: A generic verb, not a CRDT.
+- uses CRDTs internally (×1): not an answer: A descriptive phrase, not a named CRDT.
+- value (×1): not an answer: Too generic to name a CRDT design.
+- various other languages (×1): not an answer: Not a CRDT; a vague phrase.
+- version (×1): not an answer: Too generic; version vectors are a related mechanism, not a named CRDT.
+- vertices (×1): not an answer: A graph term, not a CRDT.
+- web framework (×1): not an answer: A category of software, not a CRDT.

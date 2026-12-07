@@ -1,0 +1,276 @@
+# Missed-guess triage: supercomputer-pre-2000.md (2026-12-06)
+
+## supercomputer-pre-2000 · Name a supercomputer built before 2000
+
+- AN/FSQ-7 (×1): **to the Inbox** as AN/FSQ-7 (leak): IBM's 1950s SAGE air-defense computer, one of the largest computers ever built.
+- ASCI White (×1): not an answer: IBM system was deployed at Lawrence Livermore in 2000, so it is not clearly built before 2000.
+- ASICs (×1): not an answer: Application-specific integrated circuits are a chip category, not a named supercomputer.
+- Acquisitions (×1): not an answer: A business term, not a computer system.
+- Alias Research (×1): not an answer: A software company, not a supercomputer.
+- Alpha (×1): not an answer: DEC Alpha is a processor architecture, not a named supercomputer system.
+- Altix (×1): not an answer: SGI Altix was introduced in 2003, after 2000.
+- Antonio Neri (×1): not an answer: A person (HPE CEO), not a computer system.
+- Apollo (×1): not an answer: Apollo workstations and the Apollo Guidance Computer are not supercomputers.
+- ArcSight (×1): not an answer: A security software product, not a supercomputer.
+- Aruba Networks (×1): not an answer: A networking company, not a supercomputer.
+- Atalla (×1): not an answer: A security hardware company, not a supercomputer.
+- Atlas (×1): **to the Inbox** as Atlas (race): The 1962 Manchester Atlas is recognized as one of the first supercomputers.
+- Berlin (×1): not an answer: A city, not a computer system.
+- BladeSystem (×1): not an answer: HP BladeSystem was introduced in 2006, after 2000.
+- Bletchley Park (×1): not an answer: A place where the Colossus computers were used, not a named computer.
+- Blue Gene/L (×1): not an answer: Introduced in 2004, after 2000.
+- Blue Gene/Q (×1): not an answer: Introduced around 2011, after 2000.
+- Blue Waters (×1): not an answer: Deployed in 2012, after 2000.
+- Boulder (×1): not an answer: A city, not a computer system.
+- CDC (×1): not an answer: Control Data Corporation is a company, not a specific system.
+- CDC 8600 (×1): not an answer: A planned Control Data successor to the 6600 that was cancelled and never built.
+- CM-5/1024 (×1): **to the Inbox** as CM-5/1024 (race): A 1024-processor Thinking Machines Connection Machine CM-5 from the early 1990s.
+- CP-PACS (×1): **to the Inbox** as CP-PACS (heisenbug): University of Tsukuba's 1996 massively parallel supercomputer, ranked number one on the TOP500 list.
+- CRC Press (×1): not an answer: A publisher, not a computer system.
+- Canada (×1): not an answer: A country, not a computer system.
+- Challenge (×1): **to the Inbox** as SGI Challenge (race): SGI Challenge was a named high-performance multiprocessor server line from 1991, so it fits before 2000.
+- Challenge M (×1): **to the Inbox** as SGI Challenge M (heisenbug): A deskside variant of the SGI Challenge line from the early 1990s.
+- Chapter 11 (×1): not an answer: A bankruptcy term, not a computer system.
+- China (×1): not an answer: A country, not a computer system.
+- Chippewa Falls (×1): not an answer: A city where Cray Research was based, not a computer system.
+- Cloud Cruiser (×1): not an answer: Cloud cost-management software from the 2010s, not a computer system.
+- CloudSystem (×1): not an answer: A generic cloud term, not a named pre-2000 computer system.
+- Cold War (×1): not an answer: A historical period, not a computer system.
+- Communications Res. Lab (×1): not an answer: A research organisation, not a computer system.
+- Company (×1): not an answer: Not a named computer system.
+- Convex Computer (×1): not an answer: The name of a manufacturer, not a specific system.
+- Cornell Theory Center (×1): not an answer: A computing centre that operated systems, not a system itself.
+- Cray (×1): not an answer: A brand or manufacturer name, not a specific named system.
+- Cray APP (×1): not an answer: Not a system I can confidently identify.
+- Cray CS6400 (×1): **to the Inbox** as Cray CS6400 (race): A SPARC-based multiprocessor server from Cray Research Superservers, released in the mid-1990s.
+- Cray CX1 (×1): not an answer: A deskside system from around 2008, after 2000.
+- Cray CX1000 (×1): not an answer: A cluster line from the late 2000s or later, after 2000.
+- Cray EL90 (×1): **to the Inbox** as Cray EL90 (heisenbug): A Cray Research deskside system from the 1990s.
+- Cray Inc (×1): not an answer: A company name, not a computer system.
+- Cray MTA-2 (×1): not an answer: Its release date is likely around or after 2001, so I can't confirm it is pre-2000.
+- Cray Red Storm (×1): not an answer: A system from around 2004, after 2000.
+- Cray Research (×1): not an answer: A company name, not a specific system.
+- Cray S-MP (×1): **to the Inbox** as Cray S-MP (heisenbug): A symmetric multiprocessor super-minicomputer from Cray Research in the early 1990s.
+- Cray SX-6 (×1): not an answer: The SX-6 is a NEC design from around 2001, so it probably postdates 2000.
+- Cray XC30 (×1): not an answer: Introduced around 2013, well after 2000.
+- Cray XC40 (×1): not an answer: Introduced around 2014, well after 2000.
+- Cray XC50 (×1): not an answer: Introduced around 2016, well after 2000.
+- Cray XD1 (×1): not an answer: Introduced around 2004, after 2000.
+- Cray XE6 (×1): not an answer: Introduced around 2010, after 2000.
+- Cray XK6 (×1): not an answer: Introduced around 2011, after 2000.
+- Cray XK7 (×1): not an answer: Introduced around 2012, after 2000.
+- Cray XMS (×1): not an answer: Not a recognised named Cray system I can confirm.
+- Cray XMT (×1): not an answer: Introduced around 2007, after 2000.
+- Cray XT3 (×1): not an answer: Introduced around 2004, after 2000.
+- Cray XT4 (×1): not an answer: Introduced around 2006, after 2000.
+- Cray XT5 (×1): not an answer: Introduced around 2008, after 2000.
+- Cray XT6 (×1): not an answer: Introduced around 2009, after 2000.
+- Crimson (×1): not an answer: Not a named high-performance computer system.
+- DXC Technology (×1): not an answer: A company, not a computer system.
+- David J. Brown (×1): not an answer: A person, not a computer system.
+- Defense Research Agency (×1): not an answer: An agency, not a computer system.
+- Development over Time (×1): not an answer: Not a computer system.
+- Discover (×1): not an answer: NASA's Discover system exists, but its pre-2000 manufacture is not established.
+- Divestitures (×1): not an answer: Not a computer system.
+- Divisions (×1): not an answer: Not a computer system.
+- ENIAC (×1): **to the Inbox** as ENIAC (npe): Named 1945 electronic computer that was the fastest machine of its era, widely cited as an early supercomputer.
+- ERA 1103 (×1): **to the Inbox** as ERA 1103 (race): Named 1950s Engineering Research Associates scientific computer, a pre-2000 high-performance machine.
+- Earth Simulator (×1): not an answer: Built 1999–2002 and entered service in 2002, so not clearly manufactured before 2000.
+- El Capitan (×1): not an answer: LLNL exascale system from 2024, well after 2000.
+- Elan (×1): not an answer: No known pre-2000 supercomputer by this name; it is not a named HPC system.
+- Enscribe (×1): not an answer: Enscribe is a file system and record-management layer for HP/Tandem systems, not a computer.
+- Erich Strohmaier (×1): not an answer: A person, co-creator of the TOP500 list, not a system.
+- EuroHPC (×1): not an answer: An EU joint initiative, not a computer system.
+- Extreme (×1): not an answer: Too generic to name a supercomputer; Extreme Networks makes network equipment.
+- FLOPS (×1): not an answer: A unit of performance, not a system.
+- Ferranti International (×1): not an answer: A company, not a named computer system.
+- Finland (×1): not an answer: A country, not a computer system.
+- Flops (×1): not an answer: A unit of performance, not a system.
+- Ford Motor Company (×1): not an answer: A car manufacturer, not a computer system.
+- Fortran (×1): not an answer: A programming language, not a system.
+- Founded (×1): not an answer: Not a computer system or name.
+- Founder (×1): not an answer: Not a computer system or name.
+- Fuel (×1): not an answer: Not a computer system or name.
+- Fugaku (×1): not an answer: A real named supercomputer, but it was built around 2020, not before 2000.
+- Fuji Heavy Industries (×1): not an answer: A car manufacturer, now Subaru, not a computer system.
+- Fujitsu (×1): not an answer: A company, not a named system.
+- Geometry Engine (×1): not an answer: A graphics geometry chip from SGI, not a high-performance computer system.
+- Germany (×1): not an answer: A country, not a computer system.
+- Green500 November 2026 (×1): not an answer: A ranking list edition, not a system, and dated after 2000.
+- HPE Cray (×1): not an answer: A brand name for a company line, not a pre-2000 system.
+- HPE Networking (×1): not an answer: A networking business unit, not a computer system.
+- Hans Werner Meuer (×1): not an answer: A person, co-creator of the TOP500 list, not a system.
+- Hardware (×1): not an answer: A general term, not a named system.
+- Headquarters (×1): not an answer: Not a computer system or name.
+- Helion (×1): not an answer: Helion is a fusion energy company, not a computer system.
+- Herb Kuta (×1): not an answer: Herb Kuta is a person, a Silicon Graphics engineer, not a computer system.
+- Hewlett-Packard (×1): not an answer: Hewlett-Packard is a company, not a named system.
+- Historical Charts (×1): not an answer: This is not a computer system.
+- Hitachi (×1): not an answer: Hitachi is a manufacturer, not a named supercomputer system.
+- Hokkaido University (×1): not an answer: Hokkaido University is an institution, not a computer system.
+- IBM (×1): not an answer: IBM is a company, not a named system.
+- IPS (×1): not an answer: IPS is not a known named supercomputer.
+- Image format (×1): not an answer: This is a generic term, not a computer system.
+- Impact (×1): not an answer: Impact is not a known named supercomputer.
+- Indigo (×1): not an answer: SGI Indigo was a workstation, not a high-performance computer system.
+- Indigo2 (×1): not an answer: SGI Indigo2 was a workstation, not a high-performance computer system.
+- Indy (×1): not an answer: SGI Indy was a workstation, not a high-performance computer system.
+- InfiniteReality (×1): not an answer: InfiniteReality was an SGI graphics subsystem, not a complete computer system.
+- Intel (×1): not an answer: Intel is a company, not a named system.
+- International (×1): not an answer: This is a generic word, not a computer system.
+- IrisVision (×1): not an answer: IrisVision is not a known named supercomputer.
+- Itanium (×1): not an answer: Itanium is a processor family, not a computer system.
+- Jaguar (×1): not an answer: The Cray XT Jaguar at ORNL was manufactured after 2000.
+- James H. Clark (×1): not an answer: James H. Clark is a person, the co-founder of Silicon Graphics.
+- Japan (×1): not an answer: Japan is a country, not a computer system.
+- June 2005 Highlights (×1): not an answer: This is a TOP500 list summary, not a computer system.
+- June 2006 Highlights (×1): not an answer: This is a TOP500 list summary, not a computer system.
+- June 2007 Highlights (×1): not an answer: This is a TOP500 list summary, not a computer system.
+- June 2008 Highlights (×1): not an answer: This is a TOP500 list summary, not a computer system.
+- June 2009 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2010 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2011 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2012 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2013 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2014 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2015 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2016 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2017 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2018 Highlights (×1): not an answer: A TOP500 newsletter page title, not a computer system.
+- June 2020 Press Release (×1): not an answer: A document title, not a computer system.
+- Junos OS (×1): not an answer: A Juniper network operating system, not a supercomputer.
+- K computer (×1): not an answer: A real named supercomputer, but built around 2011-2012, after 2000.
+- Kajaani (×1): not an answer: A Finnish city, not a computer system.
+- Key people (×1): not an answer: A generic phrase, not a computer system.
+- Konrad Zuse (×1): not an answer: A computer pioneer, not a named supercomputer.
+- Kroyer Films (×1): not an answer: An animation studio, not a computer system.
+- Kurt Akeley (×1): not an answer: A computer graphics researcher, not a computer system.
+- Kyoto University (×1): not an answer: A university, not a named computer system.
+- LINPACK benchmarks (×1): not an answer: A benchmark suite, not a computer system.
+- Lawrence Livermore (×1): not an answer: A research laboratory, not a named computer system.
+- Leadership (×1): not an answer: A generic word, not a computer system.
+- Leibniz Rechenzentrum (×1): not an answer: A computing centre, not a named computer system.
+- Linux (×1): not an answer: An operating system kernel, not a supercomputer.
+- Los Alamos (×1): not an answer: A research laboratory, not a named computer system.
+- MIPS (×1): not an answer: A processor architecture and company, not a named computer system.
+- MapR (×1): not an answer: A big-data software company founded in 2009, not a pre-2000 system.
+- Marc Hannah (×1): not an answer: A person's name, not a computer system.
+- McGuire Air Force Base (×1): not an answer: A military base, not a computer system.
+- Meteorological Office (×1): not an answer: An organization that operated supercomputers, not a named system.
+- Microsoft (×1): not an answer: A company, not a computer system.
+- Minneapolis (×1): not an answer: A city, not a computer system.
+- Monitors (×1): not an answer: A generic hardware category, not a named system.
+- Motorola 68000 (×1): not an answer: A microprocessor, not a high-performance computer system.
+- NEC (×1): not an answer: A company name, not a specific named system.
+- NUMAlink (×1): not an answer: An interconnect technology, not a computer system.
+- National (×1): not an answer: Too vague to name a specific computer system.
+- Net income (×1): not an answer: A financial term, not a computer system.
+- Networking (×1): not an answer: A general field, not a named computer system.
+- Nimble Storage (×1): not an answer: A storage company founded in 2008, not a pre-2000 system.
+- Nintendo 64 (×1): not an answer: A video game console, not a high-performance computer system.
+- NonStop (×1): **to the Inbox** as Tandem NonStop (race): A named line of high-availability, high-throughput Tandem systems sold from 1976 onward.
+- NonStop SQL (×1): not an answer: A database software product, not a computer system.
+- Nvidia (×1): not an answer: A company, not a computer system.
+- Octane (×1): **to the Inbox** as SGI Octane (race): A named high-performance graphics workstation from Silicon Graphics, released in 1996.
+- Onyx (×1): **to the Inbox** as SGI Onyx (race): A named high-end graphics and visualization system from Silicon Graphics, released in 1993.
+- Onyx 3000 (×1): not an answer: The Onyx3000 was introduced around 2001, after the cutoff.
+- Onyx2 (×1): **to the Inbox** as SGI Onyx2 (race): A named high-end visualization supercomputer from Silicon Graphics, released in 1996.
+- OpenACC (×1): not an answer: A programming standard introduced in 2011, not a computer system.
+- OpenCall (×1): not an answer: A telephony software product, not a computer system.
+- OpenGL (×1): not an answer: It is a graphics API, not a computer system.
+- OpenLDI (×1): not an answer: No such computer system is known; it appears to be a misspelling of OpenLDAP, which is software.
+- OpenMP (×1): not an answer: It is a parallel programming API, not a computer system.
+- Opteron (×1): not an answer: It is an AMD processor line, not a named computer system.
+- Origin 200 (×1): **to the Inbox** as Origin 200 (race): SGI's Origin 200 was a named high-performance server system released in 1996.
+- Origin 2000 (×1): **to the Inbox** as Origin 2000 (leak): SGI's Origin 2000 was a named high-performance system from 1996, widely used in supercomputing centers.
+- Origin 3000 (×1): not an answer: SGI's Origin 3000 was introduced in 2000, so it is unlikely to count as built before 2000.
+- Paragon XP/S 140 (×1): **to the Inbox** as Paragon XP/S 140 (race): Intel's Paragon XP/S 140 was a named massively parallel supercomputer from the early 1990s.
+- Parent (×1): not an answer: It is a generic word, not a computer system.
+- Patricia Russo (×1): not an answer: She is a businesswoman, not a computer system.
+- Paul Haeberli (×1): not an answer: He is a graphics researcher, not a computer system.
+- People (×1): not an answer: It is a generic word, not a computer system.
+- Performance Development (×1): not an answer: It is a generic phrase, not a computer system.
+- Petroleum Company (×1): not an answer: It is a generic phrase, not a computer system.
+- Plessey Co (×1): not an answer: It is an electronics company, not a named high-performance computer system.
+- PowerPC (×1): not an answer: It is a processor architecture, not a computer system.
+- Prism (×1): not an answer: No named pre-2000 high-performance computer system by this name is known.
+- ProLiant (×1): not an answer: It is a server product family, not a specific named high-performance system.
+- Products (×1): not an answer: It is a generic word, not a computer system.
+- RealityEngine (×1): not an answer: It is an SGI graphics subsystem, not a complete computer system.
+- Red Storm (×1): not an answer: Sandia's Red Storm was built around 2004, after 2000.
+- Related (×1): not an answer: It is a generic word, not a computer system.
+- Remington Rand (×1): not an answer: It is a company, not a named computer system.
+- Revenue (×1): not an answer: It is a generic word, not a computer system.
+- Rhythm & Hues (×1): not an answer: It is a visual effects studio, not a computer system.
+- Rick Belluzzo (×1): not an answer: A person (former Silicon Graphics executive), not a computer system.
+- SGI Origin 2000 (×1): **to the Inbox** as SGI Origin 2000 (leak): A named Silicon Graphics high-performance server system released in 1996.
+- SGI Origin 3000 (×1): not an answer: Announced in 2000 and shipped in 2001, so not clearly manufactured before 2000.
+- SRC Computers (×1): not an answer: A company name, not a named computer system.
+- SX architecture (×1): not an answer: An architecture family, not a named system instance.
+- SX-3/44 (×1): **to the Inbox** as NEC SX-3/44 (heisenbug): A named NEC supercomputer model from the early 1990s.
+- Saint Paul (×1): not an answer: A city, not a computer system.
+- ScreenOS (×1): not an answer: A Juniper firewall operating system, not a supercomputer.
+- Seattle (×1): not an answer: A city, not a computer system.
+- Sequoia (×1): not an answer: The IBM Sequoia system dates from 2011, after 2000.
+- Servers (×1): not an answer: A generic category, not a named system.
+- Services (×1): not an answer: A generic category, not a named system.
+- Seymour Cray (×1): not an answer: A person (supercomputer designer), not a system.
+- Softimage 3D (×1): not an answer: A 3D animation software package, not a computer system.
+- Software (×1): not an answer: A generic term, not a named system.
+- Solaris (×1): not an answer: An operating system, not a supercomputer.
+- Steve Chen (×1): not an answer: A person (Cray supercomputer engineer), not a system.
+- Storage (×1): not an answer: A generic term, not a named system.
+- Sublist Generator (×1): not an answer: A software routine concept, not a named computer system.
+- Subsidiary (×1): not an answer: A generic business term, not a computer system.
+- Summit (×1): not an answer: The IBM Summit system dates from 2018, after 2000.
+- Sunway TaihuLight (×1): not an answer: Commissioned in 2016, after 2000.
+- Supercomputers (×1): not an answer: A generic category, not a named system.
+- Superdome (×1): not an answer: HP Superdome was introduced around 2000, not clearly before it.
+- Supertek (×1): **to the Inbox** as Supertek S-1 (heisenbug): The Supertek S-1 was a Cray-compatible supercomputer from the 1980s.
+- TOP500 Certificates (×1): not an answer: This is a TOP500 website or documentation term, not a computer system.
+- TOP500 Description (×1): not an answer: This is a TOP500 website or documentation term, not a computer system.
+- TOP500 Logo Usage (×1): not an answer: This is a TOP500 website or documentation term, not a computer system.
+- TOP500 description (×1): not an answer: This is a TOP500 website or documentation term, not a computer system.
+- Tezro (×1): not an answer: I am unsure of any named supercomputer by this name.
+- The Linpack Benchmark (×1): not an answer: This is a benchmark program, not a computer system.
+- Thinking Machines (×1): not an answer: This is a company name, not a specific system (its machines, like the CM-5, would be).
+- Tianhe-1A (×1): not an answer: Built around 2010, so not before 2000.
+- Tianhe-2 (×1): not an answer: Built around 2013, so not before 2000.
+- TippingPoint (×1): not an answer: This is a network security product line, not a supercomputer.
+- Titan (×1): not an answer: The well-known Titan supercomputer dates from 2012, so not before 2000.
+- Tohoku University (×1): not an answer: This is an institution, not a computer system.
+- Tommy Flowers (×1): not an answer: This is a person (designer of Colossus), not a computer system.
+- Total assets (×1): not an answer: This is an accounting term, not a computer system.
+- Total equity (×1): not an answer: This is an accounting term, not a computer system.
+- Type (×1): not an answer: This is a generic word, not a computer system.
+- UNIVAC (×1): **to the Inbox** as UNIVAC (leak): UNIVAC was a pre-2000 computer line, and the UNIVAC LARC was a high-performance system, though most players would not think of it as a supercomputer.
+- United Kingdom (×1): not an answer: This is a country, not a computer system.
+- United States (×1): not an answer: This is a country, not a computer system.
+- University of Alaska (×1): not an answer: This is an institution, not a computer system.
+- University of Edinburgh (×1): not an answer: This is an institution, not a computer system.
+- University of Tokyo (×1): not an answer: This is an institution, not a computer system.
+- University of Tsukuba (×1): not an answer: This is an institution, not a computer system.
+- Unixes (×1): not an answer: This refers to operating systems, not a computer system.
+- Unmatched (×1): not an answer: This is a generic word, not a computer system.
+- Urika-GD (×1): not an answer: Cray Urika-GD is a graph analytics appliance from the 2010s, not a pre-2000 supercomputer.
+- Urika-XA (×1): not an answer: Cray Urika-XA is a post-2000 analytics appliance, not a pre-2000 supercomputer.
+- VP2600/10 (×1): **to the Inbox** as Fujitsu VP2600/10 (heisenbug): Fujitsu VP2600/10 was a 1990-era vector supercomputer, though few players would recall it.
+- VPro (×1): not an answer: Intel vPro is a business CPU technology, not a supercomputer.
+- Virtu (×1): not an answer: Virtu is not a supercomputer; it names virtualization and trading products.
+- Warsaw Pact (×1): not an answer: The Warsaw Pact is a 1955 military alliance, not a computer.
+- Website (×1): not an answer: A website is a set of web pages, not a computer system.
+- Whirlwind I (×1): not an answer: Whirlwind I was an early MIT computer, and it is unclear whether it counts as a high-performance system.
+- WorkSpace (×1): not an answer: WorkSpace is a generic term or a later cloud desktop service, not a pre-2000 supercomputer.
+- X-MP/4 (×1): **to the Inbox** as Cray X-MP/4 (leak): The Cray X-MP/4 was a 1980s multiprocessor supercomputer, known to fairly few players.
+- XT5h (×1): not an answer: The Cray XT5h dates from around 2008, after 2000.
+- Xeon (×1): not an answer: Xeon is an Intel server CPU line, not a supercomputer.
+- Xilinx (×1): not an answer: Xilinx is a chip company that makes FPGAs, not a supercomputer.
+- Xsgi (×1): not an answer: Xsgi is not a known supercomputer; it appears to be a misspelling of SGI or an X11 tool.
+- Y-MP/832 (×1): **to the Inbox** as Cray Y-MP/832 (race): The Cray Y-MP/832 was a late-1980s supercomputer, a rare variant of the Y-MP line.
+- Year (×1): not an answer: Year is a unit of time, not a computer.
+- Z1 (×1): not an answer: The Zuse Z1 was a 1938 mechanical calculator, not a supercomputer.
+- Z2 (×1): not an answer: The Zuse Z2 was an early relay calculator, not a supercomputer.
+- Z3 (×1): not an answer: The Zuse Z3 was a 1941 early computer, not a high-performance system.
+- Zerto (×1): not an answer: Zerto is a disaster recovery software company, not a supercomputer.
+- kIPS (×1): not an answer: kIPS is a unit of speed (thousands of instructions per second), not a computer.
+- nPartition (×1): not an answer: nPartition is an HP server partitioning feature, not a named supercomputer.

@@ -1,0 +1,220 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## git-hosting-service · Name a git hosting service
+- 2.1. Overview · ×1
+- 2.2. GitHub · ×1
+- 2.3. GitLab · ×1
+- 2.6. UZH GitHub · ×1
+- 3.3.1. Issues · ×1
+- 3.3.4. Labels · ×1
+- 4.2.1. Workflow · ×1
+- 8. Exercise · ×1
+- A2Hosting · ×1
+- AGPLv3+ · ×1
+- AccuRev SCM · ×1
+- Ad-supported · ×1
+- Advocacy · ×1
+- Alioth/Git · ×1
+- Android apps · ×1
+- Apache · ×1
+- Arch · ×1
+- Artistic · ×1
+- Atlassian · ×1
+- Audio · ×1
+- Azure DevOps · ×1
+- Baseline · ×1
+- Bazaar · ×1
+- Beerware · ×1
+- BerliOS · ×1
+- Betavine · ×1
+- Bioinformatics · ×1
+- BitKeeper · ×1
+- Branch · ×1
+- Branch Trunk · ×1
+- Breezy · ×1
+- Buddy · ×1
+- Canonical · ×1
+- Category · ×1
+- Challenges · ×1
+- Changeset · ×1
+- CiviHosting · ×1
+- ClearCase · ×1
+- Client–server · ×1
+- CloudForge · ×1
+- Code Co-op · ×1
+- CodeHaus · ×1
+- Codecs · ×1
+- Codesion · ×1
+- CollabNet · ×1
+- Commercial · ×1
+- Commit · ×1
+- Commit Gated · ×1
+- Community · ×1
+- Comparison · ×1
+- Comparison of licenses · ×1
+- Comunes Collective · ×1
+- Concepts · ×1
+- Confluence · ×1
+- Copyleft · ×1
+- Creative Commons · ×1
+- Darcs · ×1
+- Debian · ×1
+- Debian Wiki · ×1
+- Delta compression · ×1
+- Dimensions CM · ×1
+- Distributed · ×1
+- Drivers Graphics · ×1
+- Drupal · ×1
+- E-commerce · ×1
+- Events · ×1
+- Fedora Hosted · ×1
+- Fedora Project · ×1
+- File comparison · ×1
+- Forge · ×1
+- Fork · ×1
+- Forking · ×1
+- Formerly open-source · ×1
+- Formerly proprietary · ×1
+- Fossil · ×1
+- Free · ×1
+- Free Software · ×1
+- Free license · ×1
+- Free software · ×1
+- Free software movement · ×1
+- Freedesktop.org · ×1
+- GIT/En · ×1
+- GIT/Fr · ×1
+- GNU Bazaar · ×1
+- GNU Manifesto · ×1
+- GNU Savannah · ×1
+- GNU arch · ×1
+- GNU software · ×1
+- GPL compatible · ×1
+- Gated · ×1
+- General · ×1
+- GerritForge · ×1
+- Git · ×1
+- Git and GitHub · ×1
+- Git hosting · ×1
+- Git support · ×1
+- GitKraken · ×1
+- GitServer · ×1
+- Gna! · ×1
+- Graphics · ×1
+- Health · ×1
+- Hg · ×1
+- Innova Host · ×1
+- Integrity · ×1
+- Interleaved · ×1
+- Kernel.org · ×1
+- License proliferation · ×1
+- Licenses · ×1
+- Linux · ×1
+- List · ×1
+- Local only · ×1
+- Long-term support · ×1
+- Lore · ×1
+- Mathematics · ×1
+- Mercurial · ×1
+- Merge · ×1
+- Microsoft · ×1
+- Microsoft Delta · ×1
+- Microsoft Visual Studio · ×1
+- MilesWeb.com · ×1
+- Monorepo · ×1
+- Monotone · ×1
+- Mozdev.org · ×1
+- Mozilla · ×1
+- Name · ×1
+- NotABug · ×1
+- Office suites · ×1
+- Open Collective · ×1
+- Open-core model · ×1
+- Open-source hardware · ×1
+- Open-source license · ×1
+- Open-source software · ×1
+- Operating systems · ×1
+- Organisations · ×1
+- Ourproject.org · ×1
+- Outline · ×1
+- Pages · ×1
+- Panvalet · ×1
+- Perforce · ×1
+- Perforce Helix · ×1
+- Perforce Software · ×1
+- Perforce TeamHub · ×1
+- Plastic SCM · ×1
+- Portal · ×1
+- Portal Category · ×1
+- PostgreSQL · ×1
+- ProjectHut.com · ×1
+- Proprietary · ×1
+- Proprietary firmware · ×1
+- Proprietary software · ×1
+- Provider · ×1
+- Public domain · ×1
+- Python · ×1
+- QVCS Enterprise · ×1
+- RailsTips · ×1
+- Related topics · ×1
+- Repository · ×1
+- Revolution OS · ×1
+- RocketGit · ×1
+- Roland weblog · ×1
+- RoseHosting · ×1
+- Routing · ×1
+- RubyForge · ×1
+- SCO/Linux controversies · ×1
+- SEUL.org · ×1
+- SSHControl.com · ×1
+- SaaS-Secure.com · ×1
+- Server · ×1
+- Service Name · ×1
+- Services · ×1
+- Slashdot Media · ×1
+- Sleepycat · ×1
+- Software Change Manager · ×1
+- Software packages · ×1
+- Software patents · ×1
+- Software security · ×1
+- Source code escrow · ×1
+- SourceForge.JP · ×1
+- SourceRepo · ×1
+- StarTeam · ×1
+- Subversion · ×1
+- Suggest edit · ×1
+- Surround SCM · ×1
+- Synergy · ×1
+- Tag · ×1
+- Team Concert · ×1
+- TeamWare · ×1
+- Television · ×1
+- The Librarian · ×1
+- Tigris.org · ×1
+- Timeline · ×1
+- Tivoization · ×1
+- Trac · ×1
+- Trunk · ×1
+- Trusted Computing · ×1
+- TuxFamily · ×1
+- Types and standards · ×1
+- Unix · ×1
+- Unlicense · ×1
+- UsingGit · ×1
+- VPS Hosting · ×1
+- Vault · ×1
+- Version control · ×1
+- Video games · ×1
+- Visual SourceSafe · ×1
+- Web applications · ×1
+- Weblate · ×1
+- Wireless · ×1
+- Woodpecker CI · ×1
+- X Window System · ×1
+- XP-Dev.com · ×1
+- documentation · ×1
+- git-scm.com/doc · ×1
+- git.debian.org · ×1
+- git.kernel.org · ×1
+- git.sv.gnu.org · ×1
+- iOS apps · ×1

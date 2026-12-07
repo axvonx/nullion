@@ -1,0 +1,64 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## vaporware · Name a piece of vaporware
+- 3G · ×1
+- Commercial software Retail software · ×1
+- Deceptive and/or illicit · ×1
+- Digital rights management · ×1
+- Doom 3 · ×1
+- E3 2004 · ×1
+- E3 2009 · ×1
+- E3 2015 · ×1
+- E3 2017 · ×1
+- E3 2021 · ×1
+- Free and open-source software · ×1
+- Freely redistributable software · ×1
+- Intellivision Entertainment · ×1
+- List of failed and overbudget custom software projects · ×1
+- Mod DB · ×1
+- Neo Geo · ×1
+- Pay what you want Careware · ×1
+- Permissive software license · ×1
+- Potentially unwanted program · ×1
+- S.T.A.L.K.E.R · ×1
+- Second Battle of Fallujah · ×1
+- Shaq Fu · ×1
+- Software based on their license · ×1
+- Software license manager · ×1
+- Software protection dongle · ×1
+- Software release life cycle · ×1
+- Source-available software · ×1
+- Wii U · ×1
+- arcade game · ×1
+- augmented reality · ×1
+- category · ×1
+- code name · ×1
+- controversy · ×1
+- crowdfunded · ×1
+- crowdfunding · ×1
+- development cycle · ×1
+- development hell · ×1
+- early access · ×1
+- eighth-generation · ×1
+- first-person shooter · ×1
+- greenlit · ×1
+- hardware · ×1
+- high fidelity · ×1
+- initial development · ×1
+- intellectual property · ×1
+- list · ×1
+- modding · ×1
+- ninth-generation · ×1
+- office suite · ×1
+- product development · ×1
+- pump and dump · ×1
+- puzzle · ×1
+- real-time strategy · ×1
+- reboot · ×1
+- remake · ×1
+- road shows · ×1
+- series · ×1
+- software · ×1
+- tactical shooter · ×1
+- the novel of the same name · ×1
+

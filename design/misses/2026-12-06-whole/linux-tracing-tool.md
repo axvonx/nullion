@@ -1,0 +1,183 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## linux-tracing-tool · Name a Linux tracing tool
+- 1. Introduction · ×1
+- 2. Clocks events · ×1
+- 2. Using Event Tracing · ×1
+- 3. Enabling Events · ×1
+- 3. Page allocation · ×1
+- 3. Power domains events · ×1
+- 4. Event Filtering · ×1
+- 4. Event formats · ×1
+- 4. PM QoS events · ×1
+- 5. Event filtering · ×1
+- 6. Event triggers · ×1
+- A couple special cases · ×1
+- API Reference · ×1
+- About · ×1
+- Actions and Handlers · ×1
+- Additional Tracing · ×1
+- Administration · ×1
+- Alabaster 0.7.16 · ×1
+- Architectures Supported · ×1
+- Archives · ×1
+- BPF-tools · ×1
+- BTF arguments · ×1
+- Basic histograms · ×1
+- Blog · ×1
+- Bluesky · ×1
+- Books · ×1
+- Brendan Gregg · ×1
+- Build system · ×1
+- Bus and Subdevices · ×1
+- CPU architectures · ×1
+- Catapult · ×1
+- Code of conduct · ×1
+- Concepts · ×1
+- Configuring Kprobes · ×1
+- Core API · ×1
+- Counting · ×1
+- DTraceToolkit · ×1
+- Data sources · ×1
+- Deleting · ×1
+- Deprecated Features · ×1
+- Deterministic Automata · ×1
+- Development process · ×1
+- Development tools · ×1
+- Driver APIs · ×1
+- DtkshDemos · ×1
+- Error conditions · ×1
+- Event Histograms · ×1
+- Event Profiling · ×1
+- Event Tracing · ×1
+- Example · ×1
+- Example Code · ×1
+- Examples · ×1
+- Fault injection · ×1
+- Favorites · ×1
+- Filter commands · ×1
+- Firmware · ×1
+- Firmware and Devicetree · ×1
+- Frontends · ×1
+- Function Tracer Design · ×1
+- Github · ×1
+- Hacking guide · ×1
+- Histogram Design Notes · ×1
+- Homepage · ×1
+- Host Debugger Mode · ×1
+- How Mmiotrace Works · ×1
+- IRQ stacktrace · ×1
+- Implementation Details · ×1
+- Instances · ×1
+- Intel · ×1
+- Introduction · ×1
+- Julia Evans · ×1
+- Kernel Boot Parameter · ×1
+- Kernel Probes · ×1
+- Kprobes Example · ×1
+- Kretprobes Example · ×1
+- LWN article · ×1
+- Latency trace format · ×1
+- Licensing rules · ×1
+- Limitations · ×1
+- Livepatching · ×1
+- Locking · ×1
+- MIPI SyS-T over STP · ×1
+- MSR Trace Events · ×1
+- Maintainer handbook · ×1
+- Mastodon · ×1
+- Memory mapping setup · ×1
+- Monitor wip · ×1
+- Monitor wwnr · ×1
+- NMI Trace Events · ×1
+- Nested writes · ×1
+- OSNOISE Tracer Usage · ×1
+- Output format: · ×1
+- Overview · ×1
+- Page source · ×1
+- Preparation · ×1
+- Prerequisites · ×1
+- Probe Overhead · ×1
+- Projects · ×1
+- Protect your callback · ×1
+- Purpose of tracepoints · ×1
+- Quick example · ×1
+- Recurse Center · ×1
+- Registering · ×1
+- Reporting issues · ×1
+- Runtime Verification · ×1
+- Rust · ×1
+- Scheduler monitors · ×1
+- Show Source · ×1
+- Single thread tracing · ×1
+- Snapshot · ×1
+- Software Sinks · ×1
+- Specials · ×1
+- Sphinx 5.3.0 · ×1
+- Stack trace · ×1
+- Status · ×1
+- Submitting patches · ×1
+- Subsystem Trace Points · ×1
+- Subsystems · ×1
+- Suchakra · ×1
+- System Trace Module · ×1
+- System calls · ×1
+- Talks · ×1
+- Testing guide · ×1
+- The File System · ×1
+- The Generic Ring Buffer · ×1
+- The Linux Kernel · ×1
+- The Tracers · ×1
+- The callback function · ×1
+- The ftrace FLAGS · ×1
+- The ftrace context · ×1
+- The missed counter · ×1
+- The usage of fprobe · ×1
+- Timerlat tracer Usage · ×1
+- Tools for Developers · ×1
+- Trace Buffer Extension · ×1
+- Trace Log Format · ×1
+- Tracer Configuration · ×1
+- Tracer Options · ×1
+- Tracer options · ×1
+- Tracing · ×1
+- Translations · ×1
+- Tune · ×1
+- Types · ×1
+- UltraSoc · ×1
+- Unregistering · ×1
+- Unsorted documentation · ×1
+- Usage · ×1
+- Usage Quick Reference · ×1
+- Usage examples · ×1
+- User Memory Access · ×1
+- User frontends · ×1
+- User-space interface · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- Using trace_printk · ×1
+- Variables · ×1
+- Vector · ×1
+- When to Start · ×1
+- Writing Data · ×1
+- Writing documentation · ×1
+- Zines · ×1
+- article on LWN · ×1
+- blogs I love · ×1
+- books I've read · ×1
+- ftrace.txt · ×1
+- ftrace_enabled · ×1
+- home · ×1
+- nmi_handler · ×1
+- perf ftrace · ×1
+- register_kprobe · ×1
+- source · ×1
+- stm_console · ×1
+- stm_ftrace · ×1
+- stm_source · ×1
+- the Python docs · ×1
+- this blog post · ×1
+- this file · ×1
+- timestamps · ×1
+- trace_options · ×1
+- trace_pipe · ×1

@@ -1,260 +1,176 @@
 {
  "game-developer": [
   {
-   "name": "Dan Salvato",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Doki Doki Literature Club creator"
-  },
-  {
-   "name": "Evan Wells",
-   "aliases": [],
-   "judge": "race",
-   "why": "Naughty Dog designer, Jak director"
-  },
-  {
-   "name": "Holly Liu",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Kabam cofounder, unclear credit"
-  },
-  {
-   "name": "Tommy Refenes",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Super Meat Boy programmer"
-  },
-  {
-   "name": "Philip Oliver",
-   "aliases": [
-    "Oliver Twins"
-   ],
-   "judge": "race",
-   "why": "Dizzy programmer"
-  },
-  {
-   "name": "Andrew Oliver",
-   "aliases": [
-    "Oliver Twins"
-   ],
-   "judge": "race",
-   "why": "Dizzy programmer"
-  },
-  {
-   "name": "Ste Pickford",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Credited designer, Pickford brothers"
-  },
-  {
-   "name": "John Pickford",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Credited programmer, Zee-3"
-  },
-  {
-   "name": "Tim Stamper",
-   "aliases": [
-    "Stamper brothers"
-   ],
-   "judge": "race",
-   "why": "Ultimate/Rare game designer"
-  },
-  {
-   "name": "Chris Stamper",
-   "aliases": [
-    "Stamper brothers"
-   ],
-   "judge": "race",
-   "why": "Ultimate/Rare programmer"
-  },
-  {
-   "name": "Bart Bonte",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Indie puzzle game designer"
-  },
-  {
-   "name": "Benjamin Rivers",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Home creator, indie designer"
-  },
-  {
-   "name": "Dan Paladin",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Castle Crashers art lead"
-  },
-  {
-   "name": "David Szymanski",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Dusk solo developer"
-  },
-  {
-   "name": "Greg Lobanov",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Wandersong creator"
-  },
-  {
-   "name": "Greg Wohlwend",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Ridiculous Fishing designer"
-  },
-  {
-   "name": "Jonatan Söderström",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Cactus, indie designer"
-  },
-  {
-   "name": "Jordan Magnuson",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Indie designer, The Killer"
-  },
-  {
-   "name": "Karoliina Korppoo",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Indie developer, uncertain credit"
-  },
-  {
-   "name": "Andrew Bradfield",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
-  },
-  {
-   "name": "Bruce Carver",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
-  },
-  {
-   "name": "Carlos Abril",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
-  },
-  {
    "name": "Christina Curlee",
    "aliases": [
     "Phazero"
    ],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "why": "Game programmer; credits unverified"
   },
   {
    "name": "Donald Brown",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "why": "Ambiguous name; game credit unclear"
   },
   {
-   "name": "Eric Eve",
+   "name": "David Crane",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Interactive fiction author"
+   "judge": "npe",
+   "why": "Pitfall! designer and programmer"
   },
   {
-   "name": "Gordon J. Key",
+   "name": "Ray Muzyka",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Baldur's Gate and Mass Effect designer"
+  },
+  {
+   "name": "Akihiko Yoshida",
+   "aliases": [],
+   "judge": "race",
+   "why": "Directed Final Fantasy XIV"
+  },
+  {
+   "name": "Hajime Tabata",
+   "aliases": [],
+   "judge": "race",
+   "why": "Directed Crisis Core and Type-0"
+  },
+  {
+   "name": "Hidetaka Suehiro",
+   "aliases": [],
+   "judge": "race",
+   "why": "Directed Deadly Premonition"
+  },
+  {
+   "name": "Junichi Masuda",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Pokémon Red and Blue designer"
+  },
+  {
+   "name": "Shigesato Itoi",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Directed EarthBound"
+  },
+  {
+   "name": "Takashi Tokita",
+   "aliases": [],
+   "judge": "race",
+   "why": "Mother series director"
+  },
+  {
+   "name": "Takumi Nakazawa",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Japanese director; specific credit unclear"
+  },
+  {
+   "name": "Muriel Tramis",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "why": "1980s adventure designer; credits unverified"
   },
   {
-   "name": "James Lambert",
+   "name": "David Perry",
+   "aliases": [],
+   "judge": "npe",
+   "why": "Earthworm Jim designer and programmer"
+  },
+  {
+   "name": "Sam Lake",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Max Payne creative director"
+  },
+  {
+   "name": "Daniel Vávra",
+   "aliases": [],
+   "judge": "race",
+   "why": "Directed Mafia II and Kingdom Come"
+  },
+  {
+   "name": "Kara Stone",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "why": "Indie developer; game credits unverified"
   },
   {
-   "name": "José Rafael Marcano",
+   "name": "Rami Ismail",
+   "aliases": [],
+   "judge": "race",
+   "why": "Vlambeer co-founder; Nuclear Throne"
+  },
+  {
+   "name": "Hideo Yoshizawa",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "why": "Japanese director; game credit unclear"
   },
   {
-   "name": "Ken Demarest",
+   "name": "Hideki Konno",
    "aliases": [],
-   "judge": "heisenbug",
+   "judge": "race",
+   "why": "Mario Kart series director"
+  },
+  {
+   "name": "Hiroshi Minagawa",
+   "aliases": [],
+   "judge": "race",
    "confidence": "low",
-   "why": "Origin-era programmer, unverified"
+   "why": "Nintendo designer; specific credit unclear"
   },
   {
-   "name": "Ken Kalish",
+   "name": "Genyo Takeda",
    "aliases": [],
-   "judge": "heisenbug",
+   "judge": "race",
+   "why": "Metroid series director"
+  },
+  {
+   "name": "Katsura Hashino",
+   "aliases": [],
+   "judge": "race",
+   "why": "Directed Persona 5"
+  },
+  {
+   "name": "Hiroyuki Ito",
+   "aliases": [],
+   "judge": "race",
    "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "why": "Designer; specific game credit unclear"
   },
   {
-   "name": "Lucy Gilbert",
+   "name": "Drew Karpyshyn",
    "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "judge": "race",
+   "why": "Mass Effect and KOTOR writer-designer"
   },
   {
-   "name": "Marco Corbetta",
+   "name": "Randy Farmer",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Credited game programmer"
+   "judge": "race",
+   "why": "Habitat co-designer"
   },
   {
-   "name": "Suki Lee",
+   "name": "Chip Morningstar",
    "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "judge": "race",
+   "why": "Habitat co-designer"
   },
   {
-   "name": "Thomas Jakobsen",
+   "name": "Navid Khonsari",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Hitman physics programmer"
-  },
-  {
-   "name": "Veda Hlubinka-Cook",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
-  },
-  {
-   "name": "Amanda Wixted",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
-  },
-  {
-   "name": "Alex Balfanz",
-   "aliases": [],
-   "judge": "heisenbug",
-   "why": "Roblox Jailbreak creator"
-  },
-  {
-   "name": "Brent Erickson",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Obscure programmer, unverified"
+   "judge": "race",
+   "why": "Directed 1979 Revolution: Black Friday"
   }
  ]
 }

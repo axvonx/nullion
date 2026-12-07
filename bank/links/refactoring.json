@@ -1,10 +1,11 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/Code_refactoring",
  "answers": {
+  "encapsulate field": "https://en.wikipedia.org/wiki/Field_encapsulation",
+  "extract class": "https://en.wikipedia.org/wiki/Code_refactoring",
+  "introduce null object": "https://en.wikipedia.org/wiki/Null_object_pattern",
   "remove dead code": "https://en.wikipedia.org/wiki/Dead_code",
   "replace magic literal": "https://en.wikipedia.org/wiki/Magic_number_(programming)",
-  "introduce null object": "https://en.wikipedia.org/wiki/Null_object_pattern",
-  "encapsulate field": "https://en.wikipedia.org/wiki/Field_encapsulation",
   "strangler fig": "https://en.wikipedia.org/wiki/Strangler_fig_pattern"
  }
 }

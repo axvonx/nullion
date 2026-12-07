@@ -266,3 +266,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): tribit, zettabit, yottabit, ronnabit, quettabit, pebibit, exbibit, zebibit, yobibit.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/information-unit.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

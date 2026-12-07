@@ -1,0 +1,612 @@
+# Missed-guess triage: computational-model.md (2026-12-06)
+
+## computational-model · Name a computational model
+
+- 2D computer graphics (×1): not an answer: A graphics subfield, not a model of computation.
+- ACM Computing Classification System (×1): not an answer: A subject taxonomy, not a formal model of computation.
+- Abstract machine (×1): **to the Inbox** as Abstract machine (npe): Abstract machines are a standard class of formal computational models in the theory literature.
+- Abstract machines (×1): the model's name 'Abstract machine' is **in the Inbox only: still rejected in play**: Plural of the abstract machine model class in the theory literature.
+- Abstract rewriting systems (×1): **to the Inbox** as Abstract rewriting system (leak): A named rewriting-system model of computation studied in theory texts.
+- Access control (×1): not an answer: A security concept, not a model of computation.
+- Accumulator machine (×1): **to the Inbox** as Accumulator machine (heisenbug): A named register-style machine model in the computability literature.
+- Actor model and process calculi (×1): the model's name 'Actor model' is already in the bank: The actor model is a named formal model of concurrent computation; process calculi are also valid, though the answer combines two items.
+- Acyclic finite (×1): not an answer: Not a named model; an incomplete fragment of a term.
+- Agent-based model (×1): not an answer: A simulation paradigm, not a formal model of computation from theory literature.
+- Algebra Linear algebra (×1): not an answer: A mathematics subject, not a computational model.
+- Algebra of physical space (×1): not an answer: A geometric-algebra topic in physics, not a model of computation.
+- Algebraic structures (×1): not an answer: A mathematical concept, not a model of computation.
+- Algorithm characterizations (×1): not an answer: A general topic, not a named model.
+- Algorithm design (×1): not an answer: A general practice area, not a named model.
+- Algorithmic efficiency (×1): not an answer: A property of algorithms, not a model of computation.
+- Algorithms design (×1): not an answer: A general practice area, not a named model.
+- Alternating tree automata (×1): the model's name 'Alternating tree automaton' is already in the bank: A real, named automaton model from automata theory.
+- An Introduction to Cybernetics (×1): not an answer: A book title, not a model of computation.
+- Analysis of algorithms (×1): not an answer: A field of study, not a named model.
+- Analytical mechanics (×1): not an answer: A physics subject, not a model of computation.
+- Analytical mechanics Lagrangian (×1): not an answer: A physics formalism, not a model of computation.
+- Application security (×1): not an answer: A security discipline, not a model of computation.
+- Applied computing (×1): not an answer: A broad field label, not a named model.
+- Approximation algorithm (×1): not an answer: A general class of algorithms, not a named model of computation.
+- Approximation theory (×1): not an answer: A mathematical field, not a computational model.
+- Arbitrary-precision arithmetic (×1): not an answer: A numeric technique, not a formal model.
+- Architecture Neutral Distribution Format (×1): not an answer: A program distribution format, not a model of computation.
+- Artificial General Intelligence (×1): not an answer: A goal in AI research, not a formal model.
+- Artificial intelligence (×1): not an answer: A broad field, not a formal model.
+- Artificial intelligence Automated theorem proving (×1): not an answer: Two fields run together, not a formal model.
+- Asynchronous circuit (×1): not an answer: A hardware design style, not a named formal model; unsure.
+- Atomic formula (×1): not an answer: A logic syntax term, not a computational model.
+- Augmented marked graph (×1): **to the Inbox** as Augmented marked graph (race): A named subclass of Petri nets from concurrency theory literature.
+- Automata (×1): not an answer: A generic plural class, not a specific named model; unsure.
+- Automata theory (×1): not an answer: The field of study, not a specific model.
+- Automated planning and scheduling (×1): not an answer: An AI subfield, not a formal model.
+- Automated reasoning (×1): not an answer: A field or task, not a formal model.
+- Automated theorem proving (×1): not an answer: A task or field, not a formal model.
+- Automatic sequence (×1): not an answer: A class of sequences, not a model of computation.
+- Big data (×1): not an answer: A data-scale concept, not a formal model.
+- Binomial options pricing model (×1): not an answer: A finance model, not a computational model.
+- Biological computing (×1): not an answer: A paradigm, not a named formal model.
+- Biologically-inspired computing (×1): not an answer: A paradigm, not a named formal model.
+- BnF data (×1): not an answer: Library catalogue data, not a computational model.
+- Boolean algebra (×1): not an answer: An algebraic structure, not a computational model.
+- Boolean differential calculus (×1): **to the Inbox** as Boolean differential calculus (heisenbug): A named calculus from Boolean function theory literature (Bochmann/Steinbach).
+- Bug Debugging (×1): not an answer: A software activity, not a model.
+- CARDboard Illustrative Aid to Computation (×1): **to the Inbox** as CARDIAC (heisenbug): A named educational machine model (a simple paper-based CPU simulator).
+- CIP-Tool (×1): not an answer: Not a recognised computational model.
+- Cache-oblivious algorithm (×1): not an answer: An algorithm design class, not a model of computation.
+- Cache-oblivious distribution sort (×1): not an answer: A specific sorting algorithm, not a model.
+- Cambridge University Press (×1): not an answer: A publisher.
+- Cartesian closed category (×1): not an answer: A categorical structure used to give semantics to models, not itself a named computational model.
+- Category Mathematics portal / outline / topics list (×1): not an answer: A Wikipedia navigation page, not a model.
+- Category theory (×1): not an answer: A branch of mathematics, not a computational model.
+- Category:Types of visual programming languages (×1): not an answer: A Wikipedia category page, not a model.
+- Chaos computing (×1): not an answer: A loose computing paradigm rather than a named formal model in theory literature.
+- Chaos theory (×1): not an answer: A field of dynamical systems, not a computational model.
+- Chapman & Hall (×1): not an answer: A publisher.
+- Chomsky hierarchy (×1): **to the Inbox** as Chomsky hierarchy (npe): A named classification of formal grammars, each class matched to an automaton or machine model.
+- Clarendon Press (×1): not an answer: A publisher.
+- Claude Shannon (×1): not an answer: A person, not a model.
+- Clifford algebra (×1): not an answer: An algebraic structure, not a computational model.
+- Clifford analysis (×1): not an answer: A mathematical field, not a computational model.
+- Clifford analysis Clifford algebra (×1): not an answer: Not a named computational model.
+- Cloud computing (×1): not an answer: An infrastructure paradigm, not a formal model.
+- Coding theory (×1): not an answer: A field on error-correcting codes, not a computational model.
+- Combinatorial optimization (×1): not an answer: A field of optimization problems, not a model.
+- Communicating X-machine (×1): **to the Inbox** as Communicating X-machine (heisenbug): A real extension of Eilenberg's X-machine formal model for communicating systems.
+- Compiler Compiler theory (×1): not an answer: Not a named computational model.
+- Compiler theory (×1): not an answer: A field of language implementation, not a model.
+- Complementation of Büchi automaton (×1): not an answer: A construction on automata, not a named model.
+- Complementation of automata (×1): not an answer: An operation on automata, not a named model.
+- Complexity and Real Computation (×1): not an answer: A book title, not a model.
+- Computability theory (×1): not an answer: A research field, not a named model of computation.
+- Computation and automata (×1): not an answer: A subject area or book title, not a single named model.
+- Computation tree logic (×1): not an answer: A temporal logic for model checking, not a model of computation.
+- Computational (×1): not an answer: An incomplete adjective with no specific model named.
+- Computational biology (×1): not an answer: An applied scientific field, not a model of computation.
+- Computational biology Bioinformatics (×1): not an answer: Two applied fields listed together, not a model of computation.
+- Computational chemistry (×1): not an answer: An applied scientific field, not a model of computation.
+- Computational complexity (×1): not an answer: A field of study about resource bounds, not a named model.
+- Computational complexity theory (×1): not an answer: A field of study, not a named model of computation.
+- Computational engineering (×1): not an answer: An applied field, not a model of computation.
+- Computational finance (×1): not an answer: An applied field, not a model of computation.
+- Computational geometry (×1): not an answer: A field of algorithms for geometric problems, not a named model.
+- Computational group theory (×1): not an answer: A field combining algebra and computing, not a named model.
+- Computational healthcare (×1): not an answer: An applied field, not a model of computation.
+- Computational intelligence (×1): not an answer: A broad field of AI methods, not a named formal model.
+- Computational learning theory (×1): not an answer: A field studying learnability, not a named model of computation.
+- Computational linguistics (×1): not an answer: An interdisciplinary field, not a named model of computation.
+- Computational logic (×1): not an answer: A broad field of logic in computing, not a specific named model.
+- Computational mathematics (×1): not an answer: A broad field, not a named model of computation.
+- Computational medicine (×1): not an answer: An applied field, not a model of computation.
+- Computational model (×1): not an answer: A generic phrase, not a named model as the prompt requires.
+- Computational models (×1): not an answer: A generic plural phrase, not a named model.
+- Computational neuroscience (×1): not an answer: An applied field, not a model of computation.
+- Computational number theory (×1): not an answer: A field of algorithmic number theory, not a named model.
+- Computational physics (×1): not an answer: An applied field, not a model of computation.
+- Computational problem (×1): not an answer: A problem to be solved, not a model of computation.
+- Computational social science (×1): not an answer: A research field applying computing to social science, not a formal model.
+- Computer algebra (×1): not an answer: A field of symbolic mathematics software, not a formal model of computation.
+- Computer architecture (×1): not an answer: A hardware design discipline, not a formal model of computation.
+- Computer architecture Microarchitecture (×1): not an answer: Two hardware design terms combined, not a formal model of computation.
+- Computer engineering (×1): not an answer: An engineering discipline, not a formal model of computation.
+- Computer memory (×1): not an answer: A hardware component, not a formal model of computation.
+- Computer programming (×1): not an answer: The activity of writing software, not a formal model.
+- Computer science (×1): not an answer: The broad academic discipline, not a named model.
+- Computer vision (×1): not an answer: A field of machine perception, not a formal model of computation.
+- Computing platform (×1): not an answer: A generic term for hardware or software environments, not a formal model.
+- Computing with memory (×1): not an answer: A general paradigm of in-memory computing, not a specifically named formal model.
+- Concurrent computing (×1): not an answer: A general paradigm, not a named formal model.
+- Conference on Implementation and Application of Automata (×1): not an answer: An academic conference about automata, not a model itself.
+- Constraint programming (×1): not an answer: A programming paradigm, not a specifically named formal model.
+- Constraint satisfaction (×1): not an answer: A class of problems, not a formal model of computation.
+- Constraint satisfaction Constraint programming (×1): not an answer: Two related terms combined, not a formal model of computation.
+- Construction and Analysis of Distributed Processes (×1): not an answer: The CADP verification toolbox, a software tool rather than a model.
+- Context-free grammar (×1): **to the Inbox** as Context-free grammar (npe): A named formal grammar in the Chomsky hierarchy, equivalent to pushdown automata and a string rewriting system.
+- Control flow (×1): not an answer: A program execution concept, not a formal model.
+- Control method (×1): not an answer: A generic term from control engineering, not a formal model.
+- Control theory (×1): not an answer: A field of engineering mathematics, not a formal model of computation.
+- Cyber-physical system (×1): not an answer: An engineered system class, not a formal model of computation.
+- Czech Republic (×1): not an answer: A country, not a computational model.
+- DNA computing (×1): not an answer: A broad paradigm covering many proposals, not one specifically named formal model.
+- Dana Scott (×1): not an answer: A person (logician), not a model of computation.
+- Data compression (×1): not an answer: A field of study, not a computational model.
+- Data mining (×1): not an answer: A data-analysis practice, not a computational model.
+- Data science (×1): not an answer: An interdisciplinary field, not a computational model.
+- Data science Big data (×1): not an answer: Not a named model; it refers to a field and a data concept.
+- Data structure (×1): not an answer: A way of organising data, not a model of computation.
+- Data-driven model (×1): not an answer: A generic phrase, not a named formal model.
+- Database Database management (×1): not an answer: Not a named model; it refers to a software category.
+- Database management (×1): not an answer: A software and administration discipline, not a model of computation.
+- Database theory (×1): not an answer: A research area, not a named formal model.
+- David T. Barnard (×1): not an answer: Unclear person name, not a model of computation.
+- De Bruijn graph (×1): not an answer: A graph data structure used in bioinformatics, not a computational model.
+- Decision field theory (×1): not an answer: A psychological decision model, not a model of computation.
+- Decision sciences (×1): not an answer: A field of study, not a computational model.
+- Decision sciences Game theory (×1): not an answer: Refers to fields, not a named computational model.
+- Decision support (×1): not an answer: A category of information systems, not a model of computation.
+- Denotational semantics (×1): not an answer: A framework for giving meaning to programs, not a named model of computation.
+- Description number (×1): not an answer: A Gödel/Turing numbering concept, not a model of computation.
+- Deterministic Büchi automaton (×1): **to the Inbox** as Deterministic Büchi automaton (race): A named automaton over infinite words from automata theory, though rarely thought of.
+- Deterministic Turing Machine (×1): **to the Inbox** as Deterministic Turing machine (npe): A standard variant of the Turing machine, a well-known named model.
+- Deterministic automaton (×1): the model's name 'Deterministic finite automaton' is already in the bank: Refers to the DFA, a common named automaton model.
+- Deterministic context-free (×1): **to the Inbox** as Deterministic context-free automaton (race): Refers to the deterministic pushdown automaton (DPDA), a named model, though the guess is incomplete.
+- Deterministic pushdown (×1): the model's name 'Deterministic pushdown automaton' is already in the bank: The deterministic pushdown automaton (DPDA), a named model from formal language theory, though rarely recalled.
+- Differentiable computing (×1): not an answer: A broad paradigm, not a specific named formal model from theory.
+- Differential equations (×1): not an answer: A mathematical topic, not a model of computation.
+- Differential equations Ordinary differential equations (×1): not an answer: A mathematical subject, not a named model of computation.
+- Differential forms (×1): not an answer: A geometric concept, not a computational model.
+- Differential geometry (×1): not an answer: A mathematical field, not a computational model.
+- Differential geometry Differential forms (×1): not an answer: Mathematical topics, not a computational model.
+- Digital art (×1): not an answer: An artistic practice, not a computational model.
+- Digital library (×1): not an answer: An information system, not a formal model of computation.
+- Digital marketing (×1): not an answer: A business practice, not a computational model.
+- Discrete geometry (×1): not an answer: A mathematical field, not a computational model.
+- Discrete mathematics (×1): not an answer: A broad mathematical field, not a named computational model.
+- Discrete mathematics Graph theory (×1): not an answer: Mathematical fields, not a named computational model.
+- Discrete system (×1): not an answer: A generic category, not a named formal model.
+- Distributed computing (×1): not an answer: A field of study, not a named model.
+- Distributed database (×1): not an answer: A system type, not a formal model of computation.
+- Distributed stream processing (×1): not an answer: A processing paradigm, not a named formal model.
+- Document management (×1): not an answer: A business function, not a computational model.
+- Domain-specific language (×1): not an answer: A general class of languages, not a named model.
+- Dynamical systems (×1): not an answer: A mathematical framework, not a named computational model.
+- Dynamical systems Chaos theory (×1): not an answer: Mathematical topics, not a named computational model.
+- E-LOTOS (×1): **to the Inbox** as E-LOTOS (heisenbug): Extended LOTOS, an ISO process-algebra specification language (ISO/IEC 15437), so a process calculus.
+- Edge computing (×1): not an answer: A deployment architecture, not a formal model.
+- Educational abstract machines (×1): not an answer: A generic category, not a single named model.
+- Educational technology (×1): not an answer: A field of practice, not a computational model.
+- Educational technology Gamification (×1): not an answer: Practice areas, not a computational model.
+- Edward F. Moore (×1): not an answer: A person; the Moore machine is named after him, but he is not a model.
+- Edward Fredkin (×1): not an answer: A person; the Fredkin gate is named after him, but he is not a model.
+- Effective fragment potential method (×1): not an answer: A computational chemistry method, not a model of computation.
+- Elaine Rich (×1): not an answer: A person, not a computational model.
+- Elasticity (×1): not an answer: A physical property, not a computational model.
+- Electronic design automation (×1): not an answer: An industry category of software tools, not a computational model.
+- Electronic publishing (×1): not an answer: A publishing practice, not a computational model.
+- Electronic voting (×1): not an answer: A voting method, not a computational model.
+- Embedded pushdown (×1): the model's name 'Embedded pushdown automaton' is already in the bank: A named automaton model from formal language theory, a variant of the pushdown automaton.
+- Embedded system (×1): not an answer: A hardware-software system category, not a formal computational model.
+- Enterprise information (×1): not an answer: A business and IT concept, not a computational model.
+- Enterprise software (×1): not an answer: A category of business applications, not a computational model.
+- Event-driven finite-state machine (×1): not an answer: A software design pattern rather than a named model from theory literature, so unsure.
+- Evolutionary computation (×1): not an answer: A family of optimization heuristics, not a formal model of computation.
+- Extended reality (×1): not an answer: A umbrella term for immersive technologies, not a computational model.
+- Extended reality augmented (×1): not an answer: Not a computational model; a garbled variant of an XR technology term.
+- External memory algorithm (×1): not an answer: Describes a class of algorithms rather than a named model; the named model is the external memory model.
+- External memory model (×1): **to the Inbox** as External memory model (race): The Aggarwal-Vitter external memory (I/O) model is a named model of computation from algorithms theory.
+- Factor oracle (×1): **to the Inbox** as Factor oracle (heisenbug): A named acyclic automaton used for string pattern matching, described in the algorithms literature.
+- Fault tolerance (×1): not an answer: A reliability property, not a computational model.
+- Federated learning (×1): not an answer: A machine learning training setup, not a formal model of computation.
+- Feynman integral (×1): not an answer: A physics integral, not a computational model.
+- Field theory (×1): not an answer: A physics and mathematics framework, not a computational model.
+- Field theory Classical (×1): not an answer: A physics concept, not a computational model.
+- Finite element analysis (×1): not an answer: A numerical engineering method, not a computational model from theory literature.
+- Finite-state machines (×1): the model's name 'Finite-state machine' is already in the bank: A standard formal model of computation in automata theory.
+- Formal grammar (×1): **to the Inbox** as Formal grammar (npe): A named generative formal system from formal language theory, such as Chomsky grammars.
+- Formal language (×1): not an answer: A formal language is a set of strings, not a model of computation.
+- Formal languages (×1): not an answer: A formal language is a set of strings, not a model of computation.
+- Formal methods (×1): not an answer: Formal methods are a family of verification practices, not a computational model.
+- Formal semantics (×1): not an answer: Formal semantics is a way of specifying program meaning, not a named computational model.
+- Formal system (×1): not an answer: A formal system is a logical framework, not a named model of computation.
+- Formal verification (×1): not an answer: Formal verification is a process for proving correctness, not a computational model.
+- Formation rule (×1): not an answer: A formation rule defines well-formed expressions and is not a named computational model.
+- Fourier analysis (×1): not an answer: Fourier analysis is a mathematical technique, not a computational model.
+- Functional analysis (×1): not an answer: Functional analysis is a branch of mathematics, not a computational model.
+- Functional analysis Operator algebra (×1): not an answer: This is a mathematics topic, not a computational model.
+- Funnelsort (×1): not an answer: Funnelsort is a sorting algorithm, not a computational model.
+- Game theory (×1): not an answer: Game theory studies strategic interaction and is not a computational model.
+- Gauge theory (×1): not an answer: Gauge theory is a physics framework, not a computational model.
+- General recursive functions (×1): **to the Inbox** as General recursive functions (race): Kleene's general recursive functions are a named formalism for computability in the theory literature, though rarely recalled by players.
+- Generalized Büchi automaton (×1): **to the Inbox** as Generalized Büchi automaton (heisenbug): A generalized Büchi automaton is a named automaton model for infinite words, known mainly to specialists.
+- Generalized star-height problem (×1): not an answer: This is an open problem about regular expressions, not a computational model.
+- Geographic information (×1): not an answer: Geographic information is a data domain, not a computational model.
+- Geometric analysis (×1): not an answer: Geometric analysis is a branch of mathematics, not a computational model.
+- Glossary of quantum computing (×1): not an answer: A glossary is a reference list of terms, not a computational model.
+- Graph algorithm (×1): not an answer: A graph algorithm is a procedure, not a named computational model.
+- Graph theory (×1): not an answer: Graph theory is a branch of mathematics, not a computational model.
+- Graphics processing unit (×1): not an answer: A GPU is a hardware device, not a theoretical computational model.
+- Green computing (×1): not an answer: Green computing concerns energy-efficient practice, not a computational model.
+- Ground expression (×1): not an answer: A ground expression is a term without variables, not a named computational model.
+- Hardware acceleration (×1): not an answer: Hardware acceleration is an engineering technique, not a computational model.
+- Hardware security (×1): not an answer: A security field, not a computational model.
+- Harmonic analysis (×1): not an answer: A branch of mathematics, not a computational model.
+- Harmonic analysis Fourier analysis (×1): not an answer: A mathematical topic, not a computational model.
+- Human- centered computing (×1): not an answer: A research field, not a formal model.
+- Human–computer interaction (×1): not an answer: A research field, not a formal model.
+- Igor Aleksander (×1): not an answer: A person's name, not a named model.
+- Image compression (×1): not an answer: A technique area, not a computational model.
+- Image processing (×1): not an answer: A technique area, not a computational model.
+- Implication table (×1): not an answer: A tabular method, not a named model of computation.
+- Indexed * (×1): not an answer: Ambiguous and incomplete; unsure, so not accepted.
+- Industrial and applied mathematics (×1): not an answer: A field of mathematics, not a computational model.
+- Information fluctuation complexity (×1): not an answer: A complexity measure, not a computational model.
+- Information geometry (×1): not an answer: A mathematical field, not a computational model.
+- Information retrieval (×1): not an answer: A field of study, not a computational model.
+- Information security (×1): not an answer: A security field, not a computational model.
+- Information storage (×1): not an answer: A general concept, not a computational model.
+- Information systems (×1): not an answer: A field of study, not a computational model.
+- Information technology (×1): not an answer: A broad field, not a computational model.
+- Information theory (×1): not an answer: A mathematical theory, not a computational model.
+- Information visualization (×1): not an answer: A field of study, not a computational model.
+- Integrated circuit (×1): not an answer: A hardware component, not a named formal model.
+- Integrated development environment (×1): not an answer: A software tool category, not a computational model.
+- Interaction design (×1): not an answer: A design discipline, not a computational model.
+- Interactive geometry software (×1): not an answer: A software category, not a computational model.
+- International Council for Industrial and Applied Mathematics (×1): not an answer: An organisation, not a computational model.
+- Intersection non-emptiness problem (×1): not an answer: A decision problem, not a named model of computation.
+- Introduction to Automata Theory (×1): not an answer: A textbook title, not a model.
+- Introduction to the Theory of Computation (×1): not an answer: A textbook title, not a model.
+- Intrusion detection system (×1): not an answer: A security system, not a formal model of computation.
+- James P. Schmeiser (×1): not an answer: A person's name, not a model.
+- James Sakoda (×1): not an answer: A person's name, not a model.
+- Japan Society for Industrial and Applied Mathematics (×1): not an answer: An organisation, not a model.
+- John Conway (×1): not an answer: A person's name; his Game of Life is a model, but the name itself is not.
+- John M. Howie (×1): not an answer: A person's name, not a model.
+- John von Neumann (×1): not an answer: A person's name; the von Neumann architecture is not named as a formal model here.
+- K-regular sequence (×1): not an answer: A class of sequences defined via automata, not a model of computation itself.
+- Kim Guldstrand Larsen (×1): not an answer: A person's name, not a model.
+- Knowledge representation and reasoning (×1): not an answer: A field of AI, not a model of computation.
+- Konrad Zuse (×1): not an answer: A person's name, not a model.
+- Korn–Kreer–Lenssen model (×1): not an answer: Unsure whether this is a computational model from theory literature.
+- Language of Temporal Ordering Specification (×1): **to the Inbox** as LOTOS (heisenbug): LOTOS is a process-algebra-based formal specification language, a named formal model in the literature.
+- Large language model (×1): not an answer: A machine learning system, not a formal model of computation from theory literature.
+- Lattice model (×1): not an answer: Too generic and ambiguous to be a specific named model of computation.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia interface text, not a model.
+- Linear algebra (×1): not an answer: A branch of mathematics, not a model of computation.
+- Linear context-free rewriting language (×1): **to the Inbox** as Linear context-free rewriting systems (race): Linear context-free rewriting systems are a named formal grammar model from formal language theory.
+- Linear context-free rewriting systems (×1): already added to the Inbox earlier in this run: A named formal rewriting model from formal language theory and computational linguistics.
+- Linear temporal logic to Büchi automaton (×1): not an answer: A translation construction between formalisms, not a named model itself.
+- Logic gate (×1): not an answer: A circuit component; the named model would be the Boolean circuit, not the gate.
+- Logic gates (×1): not an answer: A circuit component; the named model would be the Boolean circuit, not the gates.
+- Logic gates and digital circuits (×1): not an answer: A broad hardware topic, not a named formal model.
+- Logic in computer science (×1): not an answer: A field of study, not a named model.
+- Logic in computer science Computational logic (×1): not an answer: A field of study, not a named model.
+- MATSim (×1): not an answer: An agent-based transport simulation tool, not a model from theory literature.
+- MCRL2 (×1): not an answer: A model-checking toolset, not a computational model.
+- Machine learning (×1): not an answer: A broad field of study, not a named formal model.
+- Marvin Minsky (×1): not an answer: A person, not a model (the Minsky machine is a model, but the name alone is not).
+- Mathematical analysis (×1): not an answer: A branch of mathematics, not a model.
+- Mathematical analysis Multivariate analysis (×1): not an answer: Mathematical topics, not a model.
+- Mathematical economics (×1): not an answer: An economics discipline, not a computational model.
+- Mathematical finance (×1): not an answer: A finance discipline, not a computational model.
+- Mathematical linguistics (×1): not an answer: A field of study, not a named model.
+- Mathematical logic (×1): not an answer: A field of study, not a named model.
+- Mathematical notation (×1): not an answer: A notation system, not a computational model.
+- Mathematical physics (×1): not an answer: A field of study, not a computational model.
+- Mathematical software (×1): not an answer: A category of software, not a model.
+- Mathematics of computing (×1): not an answer: A broad subject area, not a named model.
+- Mathematics portal (×1): not an answer: A web portal, not a model.
+- Mathematics portal / outline / topics list (×1): not an answer: A navigation page, not a model.
+- McNaughton's theorem (×1): not an answer: A theorem about automata, not a named model itself.
+- Medical informatics (×1): not an answer: An applied field, not a computational model.
+- Membrane computing (×1): **to the Inbox** as Membrane computing (leak): A natural-computing paradigm whose formal model is the P system (Păun).
+- Michael O. Rabin (×1): not an answer: A person, not a model.
+- Mixed reality (×1): not an answer: A technology category, not a computational model.
+- Mobile computing (×1): not an answer: A field of computing practice, not a named formal model.
+- Model of computation (×1): not an answer: Generic phrase describing a category, not a named model.
+- Model of computation Stochastic (×1): not an answer: Not a recognised named formal model; it is a descriptive phrase.
+- Modeling language (×1): not an answer: A specification language category, not a model of computation.
+- Multidimensional Turing Machine (×1): **to the Inbox** as Multidimensional Turing machine (race): A named Turing machine variant studied in automata theory literature.
+- Multilinear algebra (×1): not an answer: A branch of mathematics, not a computational model.
+- Multilinear algebra Exterior (×1): not an answer: A mathematical topic, not a computational model.
+- Multimedia information (×1): not an answer: Refers to media content, not a computational model.
+- Multivariable calculus (×1): not an answer: Analysis topic; the calculi in question are formal lambda-style systems, not this.
+- Multivariable calculus Exterior (×1): not an answer: Analysis topic, not a computational model.
+- Multivariate analysis (×1): not an answer: Statistics topic, not a computational model.
+- Myhill–Nerode theorem (×1): not an answer: A theorem about regular languages, not a model itself.
+- Natural language processing (×1): not an answer: A research field, not a formal model.
+- Nested stack (×1): not an answer: Incomplete; the model is a nested stack automaton, and the bare phrase is not a named model.
+- Nested word (×1): not an answer: Incomplete; nested words are a structure used in nested word automata, not a named model on their own.
+- Network architecture (×1): not an answer: General networking term, not a formal model.
+- Network components (×1): not an answer: General networking term, not a formal model.
+- Network performance evaluation (×1): not an answer: Networking topic, not a computational model.
+- Network protocol (×1): not an answer: Communication rule set, not a model of computation.
+- Network scheduler (×1): not an answer: Systems component, not a formal model.
+- Network security (×1): not an answer: Security field, not a computational model.
+- Network service (×1): not an answer: Systems concept, not a formal model.
+- Neural networks (×1): not an answer: A broad class of models without a single named formal model from theory literature.
+- Neural networks Biologically-inspired computing (×1): not an answer: Descriptive field phrase, not a named formal model.
+- Neuromorphic computing (×1): not an answer: A hardware and design paradigm, not a named formal model.
+- Noam Chomsky (×1): not an answer: A person, not a computational model.
+- Noncommutative signal-flow graph (×1): not an answer: Signal-flow graphs model linear systems rather than computation, and this variant is not an established named computational model.
+- Nondeterministic Büchi automaton (×1): **to the Inbox** as Nondeterministic Büchi automaton (leak): A named automaton for omega-regular languages, standard in automata theory.
+- Nondeterministic Push Down Automaton (×1): **to the Inbox** as Nondeterministic pushdown automaton (npe): A standard named automaton model from formal language theory.
+- Nondeterministic pushdown (×1): the model's name 'Nondeterministic pushdown automaton' is **in the Inbox only: still rejected in play**: Shorthand for the nondeterministic pushdown automaton, a standard named model.
+- Nondeterministic/Deterministic finite-state machine (×1): the model's name 'Finite-state machine' is already in the bank: Refers to the finite automaton model (deterministic or nondeterministic), a core named model.
+- Norbert Wiener (×1): not an answer: A person, not a computational model.
+- Number theory (×1): not an answer: A mathematical field, not a computational model.
+- Numerical analysis (×1): not an answer: A mathematical field, not a computational model.
+- Numerical analysis Numerical linear algebra (×1): not an answer: Names fields of mathematics, not a computational model.
+- Numerical libraries (×1): not an answer: Software libraries, not a computational model.
+- Numerical linear algebra (×1): not an answer: A field of mathematics, not a computational model.
+- Numerical methods for ordinary differential equations (×1): not an answer: A class of numerical algorithms, not a computational model.
+- Numerical methods for partial differential equations (×1): not an answer: A class of numerical algorithms, not a computational model.
+- Numerical-analysis software (×1): not an answer: Software category, not a computational model.
+- Oblivious RAM (×1): **to the Inbox** as Oblivious RAM (race): A named RAM-based model from the cryptography and computation literature (Goldreich-Ostrovsky), though it is more often treated as a primitive.
+- One-instruction set computer (×1): **to the Inbox** as One-instruction set computer (race): A named minimal machine model (such as subleq) used in theory of computation.
+- Open source (×1): not an answer: A licensing and development philosophy, not a computational model.
+- Open source model (×1): not an answer: Refers to licensing or AI model releases, not a formal computational model.
+- Operating system (×1): not an answer: A category of software, not a computational model.
+- Operations research (×1): not an answer: A field of applied mathematics, not a computational model.
+- Operator algebra (×1): not an answer: A branch of functional analysis, not a computational model.
+- Operator theory (×1): not an answer: A branch of mathematics, not a computational model.
+- Optical computing (×1): not an answer: A hardware paradigm rather than a named formal model of computation.
+- Optimization software (×1): not an answer: Software category, not a computational model.
+- Ordinary differential equations (×1): not an answer: A mathematical subject, not a computational model.
+- Other applications (×1): not an answer: Not a named computational model.
+- Outline Glossaries Unsolved problems Category (×1): not an answer: Website navigation text, not a model.
+- PTIME Turing Machine (×1): **to the Inbox** as Polynomial-time Turing machine (leak): A named resource-bounded Turing machine variant used in complexity theory.
+- Parallel computing (×1): not an answer: A general paradigm, not a named formal model.
+- Parasitic computing (×1): not an answer: Unsure whether it is a named model in theory literature.
+- Parity automaton (×1): **to the Inbox** as Parity automaton (leak): A named automaton with parity acceptance condition from omega-automata theory.
+- Part of a series on (×1): not an answer: Wikipedia boilerplate, not a model.
+- Partial combinatory algebra (×1): **to the Inbox** as Partial combinatory algebra (race): A named algebraic model of computability (Feferman's PCA) from the literature.
+- Partial differential equations (×1): not an answer: A branch of mathematics, not a computational model.
+- Particle physics and representation theory (×1): not an answer: A physics and mathematics topic, not a computational model.
+- Path integral (×1): not an answer: A physics concept, not a computational model.
+- Pattern recognition (×1): not an answer: A task or field, not a named formal model.
+- Peptide computing (×1): not an answer: Unsure whether it is a named model in theory literature.
+- Persistence (×1): not an answer: A general concept, not a computational model.
+- Perturbation theory (×1): not an answer: A mathematical method, not a computational model.
+- Perturbation theory in quantum mechanics (×1): not an answer: A physics method, not a computational model.
+- Petri net unfoldings (×1): not an answer: An analysis technique on Petri nets, not a distinct model.
+- Philosophy of (×1): not an answer: Incomplete category heading, not a model.
+- Photograph manipulation (×1): not an answer: An image-editing activity, not a computational model.
+- Poisson algebra (×1): not an answer: An algebraic structure from mathematical physics, not a computational model.
+- Positive range concatenation (×1): **to the Inbox** as Positive range concatenation grammar (race): A named grammar formalism (PRCG) from formal language theory.
+- Positive range concatenation * (×1): the model's name 'Positive range concatenation grammar' is **in the Inbox only: still rejected in play**: Same formalism as the unstarred form, with a stray asterisk.
+- Post machines (×1): **to the Inbox** as Post machine (leak): A named model of computation introduced by Emil Post.
+- Post–Turing machines (×1): the model's name 'Post–Turing machine' is already in the bank: A named Turing-equivalent model from the computability literature.
+- Potential theory (×1): not an answer: A branch of mathematical analysis, not a computational model.
+- Predicate logic (×1): not an answer: A logical system, not a model of computation.
+- Printed circuit board (×1): not an answer: Physical hardware, not a formal model.
+- Probability theory (×1): not an answer: A mathematical field, not a computational model.
+- Process calculi (×1): the model's name 'Process calculus' is already in the bank: Plural of process calculus, a named formal model such as CCS or the pi-calculus.
+- Process control (×1): not an answer: An engineering discipline, not a formal model.
+- Programming language (×1): not an answer: A broad notation category, not a named formal model of computation.
+- Programming language theory (×1): not an answer: A research field, not a named model.
+- Programming language theory Programming language (×1): not an answer: Garbled text, not a model.
+- Programming paradigm (×1): not an answer: A style classification, not a formal model.
+- Programming paradigms (×1): not an answer: A style classification, not a formal model.
+- Programming team (×1): not an answer: A group of people, not a model.
+- Proof assistants (×1): not an answer: Software tools, not computational models.
+- Propositional calculus (×1): not an answer: A logic system, not a model of computation.
+- Q is a set of states , (×1): not an answer: A fragment of a definition, not a named model.
+- Quantum capacity (×1): not an answer: An information-theoretic measure, not a model.
+- Quantum computing (×1): not an answer: A field of study; the named models are quantum circuits or quantum Turing machines.
+- Quantum computing Quantum information science (×1): not an answer: Garbled text, not a model.
+- Quantum group (×1): not an answer: An algebraic structure, not a computational model.
+- Quantum information science (×1): not an answer: A research field, not a model.
+- Quantum random circuits (×1): not an answer: Not a standard named model; unsure.
+- Quantum volume (×1): not an answer: A hardware benchmark metric, not a model.
+- Quaternion algebra (×1): not an answer: A mathematical structure, not a computational model.
+- Rabin automaton (×1): **to the Inbox** as Rabin automaton (race): A named automaton from theory, used for infinite words with Rabin acceptance.
+- Random-access machines (×1): the model's name 'Random-access machine' is already in the bank: The RAM model, a standard formal model of computation in algorithm analysis.
+- Randomized algorithm (×1): not an answer: A class of algorithms, not a named computational model.
+- Ranked alphabet (×1): not an answer: A ranked alphabet is a formal-language building block for tree automata, not a named computational model.
+- Rational set (×1): not an answer: Rational sets are a concept in automata and monoid theory, not a named model of computation.
+- Real computation (×1): not an answer: This is a general field of study, not a specific named model; the named model would be the Blum-Shub-Smale machine.
+- Real-time computing (×1): not an answer: Real-time computing is a systems paradigm about timing constraints, not a formal model of computation.
+- Realization (×1): not an answer: Realization is a generic term with no specific meaning as a named computational model.
+- Recognizable set (×1): not an answer: A recognizable set is a class of languages or sets, not a named model of computation.
+- Recursively enumerable (×1): not an answer: Recursively enumerable is a class of languages, not a model of computation.
+- Register machines Random-access machines (×1): the model's name 'Register machine' is already in the bank: Register machines and random-access machines are both named models from computability theory, though the guess lists two.
+- Regular expression (×1): not an answer: Regular expressions are a formalism for describing languages rather than a machine-style model of computation, so I am unsure.
+- Regular numerical predicate (×1): not an answer: This is a concept from automatic structures and logic, not a named computational model.
+- Relational database (×1): not an answer: A relational database is a practical data system, not a formal model of computation in theory literature.
+- Renormalization group (×1): not an answer: The renormalization group is a concept from physics, not computing theory.
+- Reo Coordination Language (×1): **to the Inbox** as Reo (heisenbug): Reo is a named channel-based coordination model with formal semantics via constraint automata.
+- Requirements analysis (×1): not an answer: This is a software engineering activity, not a computational model.
+- Reverse engineering (×1): not an answer: This is a software analysis practice, not a computational model.
+- Reversible computing (×1): not an answer: Reversible computing is a paradigm; its named models would be reversible Turing machines or circuits.
+- Richards controller (×1): not an answer: The Richards controller is a benchmark program, not a theory model of computation.
+- Road coloring theorem (×1): not an answer: The road coloring theorem is a result about synchronizing automata, not a model itself.
+- Sea of nodes (×1): not an answer: Sea of nodes is a compiler intermediate representation, not a formal model of computation from theory literature.
+- Search methodology (×1): not an answer: This is a general research approach, not a named computational model.
+- Security hacker (×1): not an answer: A security hacker is a person, not a computational model.
+- Security services (×1): not an answer: Security services are a general category of protections, not a computational model.
+- Self-improving artificial intelligence (×1): not an answer: This is a general concept; the named formal model would be the Gödel machine, which the guess does not name.
+- Semantics Formal semantics (×1): not an answer: Formal semantics is a field of study, not a specific named model of computation.
+- Semi-deterministic Büchi automaton (×1): **to the Inbox** as Semi-deterministic Büchi automaton (heisenbug): This is a named restricted class of Büchi automata studied in automata theory, a formal model of computation.
+- Sequential composition (×1): not an answer: An operation on programs or processes, not a named model of computation.
+- Sequential logic (×1): not an answer: A hardware circuit concept, not a named formal model from theory literature.
+- Serverless computing (×1): not an answer: A cloud deployment paradigm, not a formal model of computation.
+- Shape Modeling International (×1): not an answer: A conference, not a model of computation.
+- Signal transition graphs (×1): the model's name 'Signal transition graph' is already in the bank: A named Petri-net-style formal model for specifying asynchronous circuits, used in the theory literature.
+- Social choice theory (×1): not an answer: A field of economics and mathematics, not a computational model.
+- Social computing (×1): not an answer: A broad research field, not a named formal model.
+- Social information (×1): not an answer: A general concept, not a named model of computation.
+- Society for Industrial and Applied Mathematics (×1): not an answer: A professional organisation, not a model of computation.
+- Société de Mathématiques Appliquées et Industrielles (×1): not an answer: A professional organisation, not a model of computation.
+- Soft computing (×1): not an answer: An umbrella term for approximate methods, not a specific formal model.
+- Software architecture (×1): not an answer: A software engineering discipline, not a model of computation.
+- Software configuration management (×1): not an answer: A software engineering practice, not a model of computation.
+- Software construction (×1): not an answer: A software engineering activity, not a model of computation.
+- Software deployment (×1): not an answer: A software engineering activity, not a model of computation.
+- Software design (×1): not an answer: A software engineering activity, not a model of computation.
+- Software development (×1): not an answer: A broad activity, not a model of computation.
+- Software development process (×1): not an answer: A software engineering concept, not a model of computation.
+- Software engineering (×1): not an answer: A discipline, not a model of computation.
+- Software engineering Software verification (×1): not an answer: Two unrelated software engineering topics run together, not a model of computation.
+- Software framework (×1): not an answer: A software artifact type, not a formal model of computation.
+- Software library (×1): not an answer: A software artifact type, not a formal model of computation.
+- Software maintenance (×1): not an answer: A software engineering activity, not a model of computation.
+- Software notations (×1): not an answer: A vague term, not a named model of computation.
+- Software organization (×1): not an answer: A general organisational concept, not a model of computation.
+- Software quality (×1): not an answer: A software-engineering concept, not a computational model.
+- Software repository (×1): not an answer: A software-engineering artifact, not a computational model.
+- Software testing (×1): not an answer: A software-engineering practice, not a computational model.
+- Software verification (×1): not an answer: A software-engineering practice, not a computational model.
+- Software-defined networking (×1): not an answer: A networking architecture, not a computational model.
+- Solid modeling (×1): not an answer: A CAD/geometry technique, not a computational model.
+- Spacetime algebra (×1): not an answer: A geometric algebra for physics, not a computational model.
+- Speech recognition (×1): not an answer: An application area, not a computational model.
+- Speech synthesis (×1): not an answer: An application area, not a computational model.
+- Stack machines (×1): the model's name 'Stack machine' is already in the bank: Stack machines are a named abstract machine model in automata theory and compiler literature.
+- Star height problem (×1): not an answer: A open problem about regular expressions, not a model.
+- Star-free language (×1): not an answer: A class of languages, not a computational model.
+- State (×1): not an answer: Too generic to name a specific computational model.
+- State diagram (×1): not an answer: A visual notation, not a computational model.
+- State encoding for low power (×1): not an answer: A hardware design technique, not a computational model.
+- State space (×1): not an answer: A general concept, not a named computational model.
+- State-transition table (×1): not an answer: A representation of an automaton, not a model itself.
+- Static program analysis (×1): not an answer: A program analysis technique, not a computational model.
+- Statistical software (×1): not an answer: A category of software, not a computational model.
+- Stephen Cole Kleene (×1): not an answer: A person, not a computational model.
+- Stochastic differential equations (×1): not an answer: A mathematical tool, not a computational model.
+- Stochastic probe (×1): not an answer: Not a recognised computational model.
+- Stochastic process (×1): not an answer: A probability concept, not a named computational model.
+- Stochastic process Stochastic differential equations (×1): not an answer: A concatenation of two non-model terms.
+- Stochastic processes (×1): not an answer: A probability concept, not a named computational model.
+- Stochastic processes / analysis (×1): not an answer: A broad mathematical topic, not a named model of computation.
+- Stochastic variational calculus (×1): not an answer: Not a recognised named computational model; it is a mathematical field.
+- Stream processing (×1): not an answer: A programming paradigm or engineering practice, not a named formal model from theory.
+- Streett automaton (×1): **to the Inbox** as Streett automaton (race): A named automaton from theory (Streett, 1982) that accepts omega-regular languages.
+- String theory (×1): not an answer: A physics theory, not a computational model.
+- String theory Bosonic (×1): not an answer: A physics theory, not a computational model.
+- Structured program theorem (×1): not an answer: A theorem (Böhm–Jacopini), not a named model of computation.
+- Subshift of finite type (×1): not an answer: An object from symbolic dynamics, not a computational model.
+- Supersymmetric quantum mechanics (×1): not an answer: A physics model, not a model of computation.
+- Supersymmetric theory of stochastic dynamics (×1): not an answer: A physics framework, not a model of computation.
+- Supersymmetry Supersymmetric quantum mechanics (×1): not an answer: A physics topic, not a model of computation.
+- Supersymmetry algebra (×1): not an answer: A physics concept, not a model of computation.
+- Swarm intelligence (×1): not an answer: A field of bio-inspired optimisation, not a named formal model from theory.
+- Synchronous circuit (×1): not an answer: A hardware design category, not a named formal model of computation.
+- Syntax analysis (×1): not an answer: A compiler phase (parsing), not a named model.
+- System on a chip (×1): not an answer: A hardware product category, not a computational model.
+- Systems architecture (×1): not an answer: A general design discipline, not a named model.
+- Systems organization (×1): not an answer: A generic phrase, not a named model.
+- Tensor software (×1): not an answer: Refers to software libraries, not a model of computation.
+- The Human Use of Human Beings (×1): not an answer: A book by Norbert Wiener, not a computational model.
+- Theoretical computer science (×1): not an answer: The name of a field, not a specific model.
+- Theoretical computer science Computational problem (×1): not an answer: A field plus a generic concept, not a named model.
+- Theory of computing (×1): not an answer: The name of a field, not a specific model.
+- This list may not reflect recent changes (×1): not an answer: A phrase unrelated to computational models.
+- Time loop logic (×1): not an answer: No recognised named computational model by this name.
+- Topological quantum computer (×1): **to the Inbox** as Topological quantum computer (race): Topological quantum computation is a named model of quantum computing from the theory literature, based on anyonic braiding.
+- Transfer learning (×1): not an answer: A machine-learning technique, not a model of computation.
+- Transition system (×1): **to the Inbox** as Transition system (leak): A standard formal model of concurrent and reactive systems in theory texts.
+- Transition systems (×1): the model's name 'Transition system' is **in the Inbox only: still rejected in play**: Plural of the standard formal model of transition systems.
+- Trinomial tree (×1): not an answer: A financial option-pricing lattice, not a computational model.
+- Turing completeness (×1): not an answer: A property of systems, not a named model.
+- Turing machine equivalents (×1): not an answer: A vague class description, not a single named model.
+- Type theory (×1): not an answer: A broad foundational field rather than a specific named model of computation.
+- Types of visual programming languages (×1): not an answer: A category of software tools, not a named model.
+- UML state machine (×1): **to the Inbox** as UML state machine (leak): A named variant of Harel statecharts, a formal state-machine model.
+- Ubiquitous computing (×1): not an answer: A computing paradigm or vision, not a formal model.
+- Unbounded nondeterminism (×1): not an answer: A concept describing behaviour, not a named model.
+- Unidirectional data flow (×1): not an answer: A software architecture pattern, not a model of computation.
+- United States (×1): not an answer: A country, not a computational model.
+- Unsolved problems (×1): not an answer: Not a model of any kind.
+- Validated numerics (×1): not an answer: A numerical-analysis approach, not a model of computation.
+- Variational calculus (×1): not an answer: The calculus of variations is a mathematical field, not a computational model.
+- Very-large-scale integration (×1): not an answer: A chip-fabrication technique, not a model of computation.
+- Video games (×1): not an answer: Software entertainment, not a computational model.
+- Virtual finite-state machine (×1): not an answer: Not a recognised named model in the theory literature.
+- Virtual machine (×1): not an answer: A generic software abstraction, not a named formal model of computation.
+- Visibly pushdown (×1): **to the Inbox** as Visibly pushdown automaton (race): Visibly pushdown automata are a named subclass of pushdown automata from Alur and Madhusudan.
+- Visual programming language (×1): not an answer: A style of programming interface, not a formal model.
+- W. Ross Ashby (×1): not an answer: A person, not a model.
+- WDR paper computer (×1): not an answer: Not confidently identified as a named model in the theory literature.
+- Weak Büchi automaton (×1): **to the Inbox** as Weak Büchi automaton (race): A named restriction of the Büchi automaton for infinite words, studied in automata theory.
+- Well-formed formula (×1): not an answer: A syntactic notion from logic, not a model of computation.
+- Wireless sensor network (×1): not an answer: A networking system, not a theoretical computational model.
+- Word processing (×1): not an answer: A software activity, not a computational model.
+- World Wide Web (×1): not an answer: An information system, not a computational model.
+- Yale LUX (×1): not an answer: A Yale library catalogue, not a computational model.
+- a series (×1): not an answer: A mathematical sequence of terms, not a computational model.
+- abstract algebra (×1): not an answer: A branch of mathematics, not a computational model.
+- abstract machines (×1): not an answer: A generic category rather than a single named model.
+- accessible to patrons with print disabilities (×1): not an answer: A library accessibility phrase, not a computational model.
+- alternating automata (×1): **to the Inbox** as Alternating automaton (leak): A named automaton model from automata theory with universal and existential branching.
+- analog automata (×1): not an answer: Not an established, named model in the theory literature; unsure.
+- analysis of algorithms (×1): not an answer: A field of study, not a computational model.
+- artificial intelligence (×1): not an answer: A field of study, not a computational model.
+- artificial life (×1): not an answer: A field of study, not a computational model.
+- categories of groupoids (×1): not an answer: A mathematical structure, not a computational model.
+- citation needed (×1): not an answer: A joke or editorial tag, not a computational model.
+- cognitive science (×1): not an answer: A field of study, not a computational model.
+- combinational logic (×1): not an answer: A digital-design term; the theory model it corresponds to is the Boolean circuit, which is not named here.
+- compiler construction (×1): not an answer: A field of software engineering, not a computational model.
+- computability theory (×1): not an answer: A field of study, not a computational model.
+- computational complexity (×1): not an answer: A field of study, not a computational model.
+- computational problems (×1): not an answer: A general concept, not a computational model.
+- computer science (×1): not an answer: A discipline, not a computational model.
+- computing device (×1): not an answer: A generic phrase, not a named computational model.
+- context-free languages (×1): not an answer: A class of languages, not a named model of computation (the models are pushdown automata and context-free grammars).
+- context-sensitive languages (×1): not an answer: A class of languages, not a named model of computation.
+- continuous automata (×1): not an answer: No established named model under this term that I can confirm.
+- deterministic automaton (×1): **to the Inbox** as Deterministic automaton (npe): The generic name for the deterministic finite automaton (DFA), a standard model of computation.
+- deterministic context-free languages (×1): not an answer: A class of languages, not a named model of computation.
+- differential calculus (×1): not an answer: A branch of analysis, not a computational model.
+- digital circuits (×1): not an answer: A generic hardware category rather than a named formal model (Boolean circuits are the formal counterpart).
+- effective algorithms (×1): not an answer: A generic phrase, not a named model.
+- electronic lock (×1): not an answer: Unrelated to computation theory.
+- finite fields (×1): not an answer: An algebraic structure, not a model of computation.
+- formal grammars (×1): the model's name 'Formal grammar' is **in the Inbox only: still rejected in play**: Formal grammars (e.g. Chomsky grammars) are generative rewriting systems used as named models in theory literature.
+- formal language (×1): not an answer: A set of strings, not a model of computation.
+- formal languages (×1): not an answer: A set of strings, not a model of computation.
+- formal verification (×1): not an answer: A technique for checking systems, not a computational model.
+- geometric automata (×1): not an answer: No established named model under this term that I can confirm.
+- groupoid categories (×1): not an answer: An abstract algebraic/categorical concept, not a computational model.
+- hardware design (×1): not an answer: A practice, not a named model of computation.
+- human languages (×1): not an answer: Natural languages, not a formal model of computation.
+- hybrid discrete-continuous automata (×1): the model's name 'Hybrid automaton' is already in the bank: Hybrid automata (Henzinger) combine discrete and continuous dynamics and are a named model in the literature.
+- improve this article (×1): not an answer: A Wikipedia editing prompt, not a model.
+- in quantum mechanics (×1): not an answer: A physics phrase, not a named model of computation.
+- induction of regular languages (×1): not an answer: A learning task over regular languages, not a model.
+- information systems (×1): not an answer: A business/IT field, not a computational model.
+- irreducible polynomials (×1): not an answer: An algebraic object, not a model of computation.
+- linear bounded automata (×1): the model's name 'Linear bounded automaton' is already in the bank: A linear bounded automaton is a named machine model, a restricted Turing machine with linear tape bound.
+- log-space transducer (×1): **to the Inbox** as log-space transducer (race): A named model from complexity theory, used for log-space reductions and transformations.
+- mathematical function (×1): not an answer: A general mathematical concept, not a named computational model.
+- mathematical logic (×1): not an answer: A field of study, not a named computational model.
+- metric automata (×1): not an answer: Not a recognised named model in the theory literature that I can confirm.
+- monoidal categories (×1): not an answer: A categorical structure used in semantics, not a computational model in itself.
+- programming languages (×1): not an answer: A broad category of artefacts, not a named model of computation.
+- proper subset (×1): not an answer: A set-theory relation, not a computational model.
+- pumping lemma for regular languages (×1): not an answer: A theorem about regular languages, not a model of computation.
+- quantum finite automata (×1): **to the Inbox** as quantum finite automata (race): A named automata model from quantum computing theory, such as measure-once and measure-many variants.
+- queue machine (×1): the model's name 'queue automaton' is already in the bank: A named model from formal language theory whose storage is a queue, studied as an extension of pushdown automata.
+- random variables (×1): not an answer: A probability concept, not a computational model.
+- range concatenation (×1): **to the Inbox** as range concatenation grammar (heisenbug): A named grammar formalism from the literature on mildly context-sensitive languages, and grammars count as formal models.
+- recognizable languages (×1): not an answer: A class of languages, not a model of computation.
+- recursively enumerable languages (×1): not an answer: A class of languages, not a model of computation.
+- regular languages (×1): not an answer: A class of languages, not a model of computation.
+- restricted Tree stack automaton (×1): not an answer: Not a model I can confirm as named in the theory literature, so I am unsure.
+- sequential machines (×1): **to the Inbox** as sequential machine (race): A named model from switching and automata theory, equivalent to Mealy and Moore machines.
+- set theory (×1): not an answer: A branch of mathematics, not a computational model.
+- state diagram (×1): not an answer: A visual notation for a machine, not a named model itself.
+- symbolic language (×1): not an answer: A generic phrase, not a named model of computation.
+- systems theory (×1): not an answer: A general field, not a computational model.
+- teorie automatů</span>"}]]}'> Czech Republic (×1): not an answer: Czech for 'automata theory', a field name rather than a model, with stray markup attached.
+- text processing (×1): not an answer: A general activity, not a computational model.
+- theoretical computer science (×1): not an answer: A field of study, not a computational model.
+- theory of computation (×1): not an answer: A field of study, not a specific computational model.
+- topics list (×1): not an answer: A generic data structure, not a named formal model of computation.
+- transition function (×1): not an answer: A component of automata definitions, not a named model itself.
+- tree of symbols (×1): not an answer: A generic data structure, not a named formal model of computation.
+- two-way finite automata (×1): **to the Inbox** as two-way finite automata (leak): Two-way finite automata (2DFA/2NFA) are a standard named automaton model in automata theory texts.
+- universal gate set (×1): not an answer: A set of logic gates used to build circuits, not a named computational model.
+- Černy conjecture (×1): not an answer: A conjecture about synchronizing automata, not a computational model.
+- ω-limit languages (×1): not an answer: Not confidently a named model of computation in standard theory literature.
+- ω-regular languages (×1): not an answer: A class of languages recognized by Büchi automata, not a model of computation itself.

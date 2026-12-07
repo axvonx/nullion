@@ -1,0 +1,366 @@
+# Missed-guess triage: timekeeping-bug.md (2026-12-07)
+
+## timekeeping-bug · Name a timekeeping bug
+
+- year 1900 problem (×1): already in the bank
+- 32-bit signed integer (×1): not an answer: A data type, not a named timekeeping bug; it is only the cause of the Y2038 problem.
+- 86-DOS 0.42 (×1): not an answer: An operating system version, not a timekeeping bug.
+- Actions (×1): not an answer: A generic word, not a named bug.
+- Acura (×1): not an answer: A car brand.
+- Addshore (×1): not an answer: A Wikimedia developer's username, not a bug.
+- Agabi10 (×1): not an answer: A Wikidata user handle, not a bug.
+- Akihito (×1): not an answer: A personal name, not a bug.
+- Aklapper (×1): not an answer: A Wikimedia contributor's username, not a bug.
+- Allow time values more precise than day on Wikidata (×1): not an answer: A Wikidata feature request title, not a named bug.
+- Apr 17 2019 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Apr 2 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Apr 20 2018 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Apr 23 2025 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Apr 29 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Apr 4 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Apr 7 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Arduino (×1): not an answer: A microcontroller platform, not a bug.
+- Arian_Bozorg (×1): not an answer: A Wikimedia user handle, not a bug.
+- Aug 12 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Aug 17 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Aug 25 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Aug 3 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Aug 4 2021 (×1): not an answer: A bare date, not a named timekeeping bug.
+- Aug 5 2016 (×1): not an answer: A bare date, not a named timekeeping bug.
+- BC (×1): not an answer: A dating era label, not a bug.
+- BC dates in Primary Sources tool (×1): **to the Inbox** (judge unsure) as BC dates in Primary Sources tool (race): Could be a real date-handling bug in the Primary Sources tool, but I can't verify that report exists.
+- Bell Bay (×1): not an answer: A place in Tasmania, not a timekeeping bug.
+- Bitcoin (×1): not an answer: A cryptocurrency, not a named timekeeping bug.
+- Bodhisattwa (×1): not an answer: A personal name, not a bug.
+- Bugreporter (×1): not an answer: A role or username, not a bug.
+- Bugs related to time datatype (×1): not an answer: A generic category, not a named instance.
+- CC-BY-SA (×1): not an answer: A licence, not a bug.
+- Close As Duplicate (×1): not an answer: A tracker UI action, not a bug.
+- Code of Conduct (×1): not an answer: A project policy document, not a bug.
+- Conny (×1): not an answer: A personal name, not a bug.
+- Create Subtask (×1): not an answer: A tracker UI action, not a bug.
+- Create Task (×1): not an answer: A tracker UI action, not a bug.
+- Credits (×1): not an answer: A page or section name, not a bug.
+- DOS 7.0 (×1): not an answer: An operating system version, not a named timekeeping bug.
+- Danny_B (×1): not an answer: A username, not a bug.
+- Date 0s for the decade is shown as 0 CE instead of 0s CE (×1): **to the Inbox** (judge unsure) as Date 0s for the decade is shown as 0 CE instead of 0s CE (race): Reads like a specific date-display bug report, but I can't confirm which project it comes from.
+- Datepicker should support non-english month names (×1): not an answer: A localisation feature request, not a timekeeping bug.
+- Dec 14 2022 (×1): not an answer: A calendar date, not a named bug.
+- Dec 22 2022 (×1): not an answer: A calendar date, not a named bug.
+- Dec 27 2022 (×1): not an answer: A calendar date, not a named bug.
+- Dec 6 2017 (×1): not an answer: A calendar date, not a named bug.
+- Dec 8 2022 (×1): not an answer: A calendar date, not a named bug.
+- Decimal or BCD storage related (×1): not an answer: A generic category of storage issue, not a named instance.
+- Disclaimer (×1): not an answer: A legal notice, not a bug.
+- Documentation of year 0 and negative years (×1): **to the Inbox** (judge unsure) as Documentation of year 0 and negative years (race): Could refer to a real year-zero handling issue in some project's docs, but it is too vague to confirm.
+- Domain/OS (×1): not an answer: A domain/OS pairing is not a named timekeeping bug.
+- Duplication of dates due to different encode (×1): not an answer: A generic description of an encoding problem, not a named instance of a timekeeping bug.
+- Earth (×1): not an answer: A planet, not a bug.
+- Eclipse (×1): not an answer: An IDE, not a timekeeping bug.
+- Edit Commits (×1): not an answer: A UI action label, not a timekeeping bug.
+- Edit Mocks (×1): not an answer: A UI action label, not a timekeeping bug.
+- Edit Parent Tasks (×1): not an answer: A UI action label, not a timekeeping bug.
+- Edit Related Objects (×1): not an answer: A UI action label, not a timekeeping bug.
+- Edit Related Tasks (×1): not an answer: A UI action label, not a timekeeping bug.
+- Edit Subtasks (×1): not an answer: A UI action label, not a timekeeping bug.
+- Edit Task (×1): not an answer: A UI action label, not a timekeeping bug.
+- Epoch (×1): not an answer: The Unix epoch is a reference time concept, not a named bug.
+- Esc3300 (×1): **to the Inbox** (judge unsure) as Esc3300 (heisenbug): I do not recognise this as a named timekeeping bug, so it needs review.
+- Excel (×1): the model's name 'Excel 1900 leap year bug' is already in the bank: Excel wrongly treats 1900 as a leap year, a well-known date bug.
+- Feb 18 2016 (×1): not an answer: A calendar date, not a named bug.
+- Feb 20 2023 (×1): not an answer: A calendar date, not a named bug.
+- February 29 (×1): not an answer: A calendar date, not a specific named bug.
+- Freescale (×1): not an answer: A semiconductor company, not a bug.
+- GPL (×1): not an answer: A software licence, not a bug.
+- Gmail (×1): not an answer: An email service, not a named timekeeping bug.
+- Gregorian (×1): not an answer: A calendar system, not a bug.
+- HP 3000 (×1): **to the Inbox** (judge unsure) as HP 3000 (heisenbug): A real HP computer line, but I cannot confirm a named timekeeping bug tied to it, so it needs review.
+- Have a calendar converter for input dates at wikidata (×1): not an answer: A sentence describing a tool, not a timekeeping bug.
+- Heisenbug (×1): not an answer: A general term for elusive bugs, not a named timekeeping bug.
+- Hexadecimal storage related (×1): not an answer: A vague description, not a named timekeeping bug.
+- Hirohito (×1): not an answer: A Japanese emperor, not a timekeeping bug.
+- Hjfocs (×1): **to the Inbox** (judge unsure) as Hjfocs (heisenbug): Unrecognised name that looks like a username, so I cannot tell whether it is a timekeeping bug.
+- Home Phabricator (×1): not an answer: Phabricator is a bug tracker, and this is not a time bug.
+- Honda (×1): not an answer: A car manufacturer, not a timekeeping bug.
+- IBM Z (×1): not an answer: A mainframe product line, not a named timekeeping bug.
+- INT 21h (×1): not an answer: A DOS interrupt vector, not a timekeeping bug.
+- ISO 9660 (×1): not an answer: A CD-ROM filesystem standard, not a timekeeping bug.
+- ISO date format has leading and trailing zeros (×1): not an answer: A description of a format, not a named bug.
+- Illegal dates in date type (×1): not an answer: A generic phrase, not a named bug instance.
+- In Wikibase 31 07 2009 can be parsed but 31/07/2009 can not (×1): **to the Inbox** (judge unsure) as In Wikibase 31 07 2009 can be parsed but 31/07/2009 can not (heisenbug): A specific-sounding Wikibase date parsing bug report that may be real, but I cannot verify it.
+- Incorrect default month and day for WbTime (×1): **to the Inbox** (judge unsure) as Incorrect default month and day for WbTime (heisenbug): A specific-sounding Wikibase WbTime bug report that may be real, but I cannot verify it.
+- Izno (×1): not an answer: A Wikimedia editor's username, not a bug.
+- Jan 11 2016 (×1): not an answer: A calendar date, not a named bug.
+- Jan 13 2025 (×1): not an answer: A calendar date, not a named bug.
+- Jan 16 2019 (×1): not an answer: A calendar date, not a named bug.
+- Jan 17 2016 (×1): not an answer: A calendar date, not a named bug.
+- Jan 27 2020 (×1): not an answer: A calendar date, not a named bug.
+- Jan 28 2015 (×1): not an answer: A calendar date, not a named bug.
+- Jan 5 2017 (×1): not an answer: A calendar date, not a named bug.
+- Jan 9 2020 (×1): not an answer: A calendar date, not a named bug.
+- JanZerebecki (×1): not an answer: A Wikidata contributor's username, not a bug.
+- JavaScript (×1): not an answer: A programming language, not a timekeeping bug.
+- Jc3s5h (×1): not an answer: A Stack Exchange user handle, not a bug.
+- Jul 16 2016 (×1): not an answer: A calendar date, not a named bug.
+- Jul 26 2017 (×1): not an answer: A calendar date, not a named bug.
+- Jul 4 2017 (×1): not an answer: A date string, not a named timekeeping bug.
+- Jul 5 2024 (×1): not an answer: A date string, not a named timekeeping bug.
+- Jul 6 2016 (×1): not an answer: A date string, not a named timekeeping bug.
+- Jul 6 2024 (×1): not an answer: A date string, not a named timekeeping bug.
+- Jul 7 2016 (×1): not an answer: A date string, not a named timekeeping bug.
+- JulesWinnfield-hu (×1): not an answer: A username, not a bug.
+- Julian calendar § Leap year error (×1): **to the Inbox** as Julian calendar leap year error (race): The Julian calendar's leap-year rule over-counted days, causing drift that the Gregorian reform corrected.
+- Jun 22 2022 (×1): not an answer: A date string, not a named timekeeping bug.
+- Jun 22 2024 (×1): not an answer: A date string, not a named timekeeping bug.
+- Jun 28 2017 (×1): not an answer: A date string, not a named timekeeping bug.
+- Jun 5 2023 (×1): not an answer: A date string, not a named timekeeping bug.
+- Juno (×1): not an answer: No known timekeeping bug by this name.
+- Kodak (×1): not an answer: A company name, not a bug.
+- Leap year § Gregorian calendar (×1): not an answer: A section reference to the Gregorian leap-year rule, which is a fix, not a bug.
+- Limit leap seconds to [0..61] (×1): not an answer: Reads as a commit or validation message, not a named bug.
+- Liuxinyu970226 (×1): not an answer: A username, not a bug.
+- Localization of dates BCE on repo depends on precision (×1): **to the Inbox** (judge unsure) as Localization of dates BCE on repo depends on precision (heisenbug): Looks like a Wikibase/Wikidata issue title about date display, which I cannot verify.
+- Log In to Comment (×1): not an answer: Website page text, not a bug.
+- Lokal_Profil (×1): not an answer: A username, not a bug.
+- Lotus 1-2-3 (×1): **to the Inbox** as Lotus 1-2-3 (race): Lotus 1-2-3 treated 1900 as a leap year, the origin of the 1900 leap-year bug Excel later kept for compatibility.
+- Ltrlg (×1): not an answer: Nonsense string, not a bug.
+- Lucas_Werkmeister_WMDE (×1): not an answer: A username, not a bug.
+- Lucie (×1): not an answer: A first name, not a bug.
+- Luo123n (×1): not an answer: A username, not a bug.
+- Lydia_Pintscher (×1): not an answer: A person's name, not a bug.
+- Mac (×1): not an answer: A platform name, not a named timekeeping bug.
+- Make TimeValue represent an interval always (×1): not an answer: A development task description, not a named bug.
+- Make low year numbers less ambiguous (×1): not an answer: A development task description, not a named bug.
+- Make use of before and after in Time datatype (×1): not an answer: A development task description, not a named bug.
+- Maniphest (×1): not an answer: Phabricator's task tracker, not a timekeeping bug.
+- Mar 1 2023 (×1): not an answer: A calendar date, not a named bug.
+- Mar 15 2017 (×1): not an answer: A calendar date, not a named bug.
+- Mar 20 2018 (×1): not an answer: A calendar date, not a named bug.
+- Mar 21 2025 (×1): not an answer: A calendar date, not a named bug.
+- Mar 28 2024 (×1): not an answer: A calendar date, not a named bug.
+- Mar 3 2024 (×1): not an answer: A calendar date, not a named bug.
+- May 13 2020 (×1): not an answer: A calendar date, not a named bug.
+- May 2 2019 (×1): not an answer: A calendar date, not a named bug.
+- May 21 2024 (×1): not an answer: A calendar date, not a named bug.
+- May 23 2018 (×1): not an answer: A calendar date, not a named bug.
+- May 28 2018 (×1): not an answer: A calendar date, not a named bug.
+- May 3 2023 (×1): not an answer: A calendar date, not a named bug.
+- May 30 2016 (×1): not an answer: A calendar date, not a named bug.
+- May 30 2018 (×1): not an answer: A calendar date, not a named bug.
+- May 8 2026 (×1): not an answer: A calendar date, not a named bug.
+- Meade (×1): not an answer: A surname or company name, not a timekeeping bug.
+- Mentions (×1): not an answer: A notification feature name, not a timekeeping bug.
+- Merge Duplicates In (×1): not an answer: A UI label or task phrase, not a named bug.
+- Michael (×1): not an answer: A personal name, not a timekeeping bug.
+- Microsoft Azure (×1): not an answer: A cloud platform, not a timekeeping bug.
+- Microsoft Excel (×1): not an answer: Names a spreadsheet program, not a timekeeping bug (its 1900 leap-year bug is not what was typed).
+- Mike_Peel (×1): not an answer: A person's username, not a bug.
+- More flexible parsing of centuries and other date precisions (×1): not an answer: A feature request, not a named bug.
+- Mute Notifications (×1): not an answer: A UI feature, not a date or time bug.
+- Nantes (×1): not an answer: A French city, not a bug.
+- Naruhito (×1): not an answer: A person (Japanese emperor), not a bug.
+- Nikki (×1): not an answer: A given name, not a bug.
+- Nokia (×1): not an answer: A company name, not a named timekeeping bug.
+- Non standard calandar model breaks JS UI (×1): not an answer: A descriptive phrase, not a named bug.
+- Norway (×1): not an answer: A country, not a bug.
+- Nov 16 2015 (×1): not an answer: A calendar date, not a named bug.
+- Nov 18 2020 (×1): not an answer: A calendar date, not a named bug.
+- Nov 3 2015 (×1): not an answer: A calendar date, not a named bug.
+- Numerals for years are not converted in date statements (×1): not an answer: A descriptive phrase, not a named bug.
+- Oct 15 2018 (×1): not an answer: A calendar date, not a named bug.
+- Oct 18 2015 (×1): not an answer: A calendar date, not a named bug.
+- Oct 19 2017 (×1): not an answer: A calendar date, not a named bug.
+- Oct 21 2017 (×1): not an answer: A calendar date, not a named bug.
+- Oct 23 2017 (×1): not an answer: A calendar date, not a named bug.
+- Oct 27 2024 (×1): not an answer: A calendar date, not a named bug.
+- Oct 4 2016 (×1): not an answer: A calendar date, not a named bug.
+- Oct 6 2019 (×1): not an answer: A calendar date, not a named bug.
+- Oct 7 2016 (×1): not an answer: A calendar date, not a named bug.
+- Office Open XML (×1): not an answer: A file format standard, not a bug.
+- OpenSSH (×1): not an answer: A software project, not a named timekeeping bug.
+- Oracle (×1): not an answer: A database vendor, not a timekeeping bug.
+- PC DOS (×1): not an answer: An operating system, not a timekeeping bug.
+- Page Menu (×1): not an answer: Interface text, not a timekeeping bug.
+- Page Menu Home Phabricator Search Configure Global Search (×1): not an answer: Page navigation text, not a timekeeping bug.
+- Palm OS (×1): not an answer: An operating system, not a named timekeeping bug.
+- Parkeon (×1): not an answer: A parking-equipment company, not a bug.
+- Pixpro (×1): not an answer: A camera brand, not a bug.
+- PlayStation 3 (×1): not an answer: A console; the bug itself is needed, not the device name.
+- PlayStation 3 § Leap year bug (×1): **to the Inbox** as PlayStation 3 leap year bug (leak): A documented date bug in the PS3 (Wikipedia section) where the console mishandled the leap-day date rollover.
+- Please provide human readable timestamps in api response (×1): not an answer: A feature request, not a bug.
+- PokestarFan (×1): not an answer: A username, not a bug.
+- ProDOS (×1): not an answer: An operating system, not a timekeeping bug.
+- Protect as security issue (×1): not an answer: Issue-tracker phrasing, not a bug name.
+- Public (×1): not an answer: A generic word, not a bug.
+- Punith.nyk (×1): not an answer: A personal name or handle, not a bug.
+- Python (×1): not an answer: A programming language, not a named timekeeping bug.
+- RISC OS (×1): not an answer: An operating system, not a named timekeeping bug.
+- RPI2026F1 (×1): not an answer: An identifier with no known timekeeping bug.
+- Reiwa (×1): not an answer: A Japanese era name, not a named bug.
+- Remove time conversion logic from JavaScript code (×1): not an answer: A commit or ticket title, not a bug name.
+- Remove wrong "Gregorian" display from diff views (×1): not an answer: A commit or ticket title, not a bug name.
+- Rename TimeParser (×1): not an answer: A refactoring task, not a bug name.
+- Rical (×1): not an answer: Not a known timekeeping bug.
+- Rust (×1): not an answer: A programming language, not a named timekeeping bug.
+- SAP S/4HANA (×1): not an answer: An ERP software suite, not a named timekeeping bug.
+- Sannita (×1): not an answer: Not a timekeeping bug or rollover problem; reads as a name or misspelling.
+- Search (×1): not an answer: A generic UI word, not a timekeeping bug.
+- Sep 13 2016 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 17 2016 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 18 2018 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 21 2019 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 21 2021 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 22 2016 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 4 2018 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 5 2016 (×1): not an answer: A bare date, not a named date or time bug.
+- Sep 5 2017 (×1): not an answer: A bare date, not a named date or time bug.
+- Show Older Changes (×1): not an answer: UI link text, not a bug.
+- Signatur (×1): not an answer: German word for signature, not a timekeeping bug.
+- Snaterlicious (×1): not an answer: A joke or nonsense word, not a timekeeping bug.
+- Some date inputs without a day are parsed as having a day (×1): not an answer: A description of a class of bug, not a named instance.
+- Subscribe (×1): not an answer: Page text, not a bug.
+- Sun (×1): not an answer: Refers to the company or star, not a timekeeping bug.
+- Support dates with unknown year but known month/day (×1): not an answer: A feature request, not a named bug.
+- Suunto (×1): not an answer: A watch manufacturer, not a timekeeping bug.
+- T.seppelt (×1): not an answer: Reads as a username or handle, not a timekeeping bug.
+- T104749 (×1): **to the Inbox** (judge unsure) as T104749 (heisenbug): Looks like a ticket number; I cannot tell which bug, if any, it refers to.
+- T104750 (×1): **to the Inbox** (judge unsure) as T104750 (heisenbug): Looks like a ticket number; I cannot tell which bug, if any, it refers to.
+- T106922 (×1): **to the Inbox** (judge unsure) as T106922 (heisenbug): Looks like a ticket number; I cannot tell which bug, if any, it refers to.
+- T123888 (×1): **to the Inbox** (judge unsure) as T123888 (heisenbug): Looks like a ticket number; I cannot tell which bug, if any, it refers to.
+- T131593 (×1): **to the Inbox** (judge unsure) as T131593 (heisenbug): Looks like a ticket number; I cannot tell which bug, if any, it refers to.
+- T131625 (×1): **to the Inbox** (judge unsure) as T131625 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T142852 (×1): **to the Inbox** (judge unsure) as T142852 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T145898 (×1): **to the Inbox** (judge unsure) as T145898 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T148280 (×1): **to the Inbox** (judge unsure) as T148280 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T206973 (×1): **to the Inbox** (judge unsure) as T206973 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T225912 (×1): **to the Inbox** (judge unsure) as T225912 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T289939 (×1): **to the Inbox** (judge unsure) as T289939 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T310981 (×1): **to the Inbox** (judge unsure) as T310981 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T351060 (×1): **to the Inbox** (judge unsure) as T351060 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T364553 (×1): **to the Inbox** (judge unsure) as T364553 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T367637 (×1): **to the Inbox** (judge unsure) as T367637 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T368197 (×1): **to the Inbox** (judge unsure) as T368197 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T425766 (×1): **to the Inbox** (judge unsure) as T425766 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T59704 (×1): **to the Inbox** (judge unsure) as T59704 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- T95532 (×1): **to the Inbox** (judge unsure) as T95532 (heisenbug): Looks like a Phabricator task ID, and I cannot tell which timekeeping bug, if any, it refers to.
+- Taiwan (×1): not an answer: A country and island, not a timekeeping bug.
+- Task Graph (×1): not an answer: A generic programming structure, not a timekeeping bug.
+- Terms of Use (×1): not an answer: Legal text, not a timekeeping bug.
+- Time computing problems Epoch (×1): not an answer: A generic category heading, not a named instance of a timekeeping bug.
+- Time formatting and storage bugs (×1): not an answer: A general category description, not a named instance.
+- Time-Parser should detect most likely calendar (×1): not an answer: A feature request title, not a named timekeeping bug.
+- Tiwai Point (×1): not an answer: A place in New Zealand, not a timekeeping bug.
+- Tobi_WMDE_SW (×1): not an answer: A username, not a timekeeping bug.
+- TomTom (×1): not an answer: A navigation device company, not a timekeeping bug.
+- Tracking-Neverending (×1): not an answer: A tracking label, not a timekeeping bug.
+- UI broken for Julian calendar model dates (×1): **to the Inbox** (judge unsure) as UI broken for Julian calendar model dates (heisenbug): Reads like a specific Wikidata bug-tracker title, but I cannot identify it as a named instance.
+- UTC (×1): not an answer: Coordinated Universal Time is a time standard, not a bug.
+- Unix (×1): not an answer: Unix is an operating system, not a timekeeping bug.
+- Unix-like (×1): not an answer: A family of operating systems, not a timekeeping bug.
+- Use existing $dateFormats to format dates on Wikidata (×1): not an answer: A task description, not a named bug.
+- ValueView:Make precision values for time input translatable (×1): not an answer: A task title for localisation, not a bug.
+- View All 12 Subscribers (×1): not an answer: UI text, not a bug.
+- View Herald Transcript (×1): not an answer: UI text, not a bug.
+- View Standalone Graph (×1): not an answer: UI text, not a bug.
+- Vy (×1): not an answer: Not a recognisable timekeeping bug or term.
+- WMDE-leszek (×1): not an answer: A username, not a bug.
+- WWE 2K20 (×1): not an answer: A video game, not a timekeeping bug.
+- WbTime comparison is incorrect (×1): **to the Inbox** (judge unsure) as WbTime comparison is incorrect (heisenbug): Refers to the Wikibase WbTime class, but it is a generic description, not a named bug I can identify.
+- Wikidata (×1): not an answer: A knowledge base project, not a bug.
+- Wikidata does not accept dates with the year first (×1): **to the Inbox** (judge unsure) as Wikidata does not accept dates with the year first (heisenbug): A specific-sounding Wikidata date issue, but not a named bug I can identify.
+- Wikidata parses dates incorrectly (×1): not an answer: A generic description, not a named instance.
+- Wikidata time DataType should emit HTML <time> (×1): not an answer: A feature request, not a bug.
+- Wikimedia Foundation (×1): not an answer: An organisation, not a bug.
+- Windows (×1): not an answer: An operating system, not a timekeeping bug.
+- Windows C++ (×1): not an answer: A programming environment, not a timekeeping bug.
+- Wrong parsing of centuries and millennia (×1): not an answer: A generic description of a bug class, not a named instance.
+- Wrong time parsing of ISO dates with day 00 (×1): not an answer: A generic description of a bug class, not a named instance.
+- Xqt (×1): not an answer: A developer handle, not a bug.
+- Yamaha5 (×1): not an answer: Not a timekeeping bug or recognisable term.
+- Year 2000 problem § On 29 February and 1 March 2000 (×1): the model's name 'Year 2000 problem' is already in the bank: The Y2K bug's Wikipedia section on leap-day and 1 March 2000 date-handling failures.
+- Years 32,768 and 65,536 problems (×1): **to the Inbox** (judge unsure) as Years 32,768 and 65,536 problems (heisenbug): Refers to a plausible 2^15/2^16 year-field wraparound class, but I cannot confirm a specific named instance.
+- Years are not in Persian in Wikidata (×1): not an answer: Page text, not a timekeeping bug.
+- Zune 30 (×1): **to the Inbox** as Zune 30 leap-year freeze (leak): The Zune 30GB leap-day freeze of 31 December 2008 is the accepted Zune leap-year freeze.
+- abdicated (×1): not an answer: Not a bug.
+- adding citations to reliable sources (×1): not an answer: Page text, not a bug.
+- aluminum smelting (×1): not an answer: Not a bug.
+- application software (×1): not an answer: Not a bug.
+- ar (×1): not an answer: Unix archive format, not a timekeeping bug.
+- arithmetic overflow (×1): not an answer: A general bug class, not a named timekeeping instance.
+- backward compatibility (×1): not an answer: Not a bug.
+- bit (×1): not an answer: Not a bug.
+- calendar conversion of dates (×1): not an answer: A general task, not a named bug.
+- cash registers (×1): not an answer: Not a bug.
+- citation needed (×1): not an answer: Wikipedia template text, not a bug.
+- cite (×1): not an answer: Not a bug.
+- clarification needed (×1): not an answer: Wikipedia template text, not a bug.
+- computer science (×1): not an answer: A field, not a bug.
+- crashed (×1): not an answer: Not a named bug.
+- creation date stamp (×1): not an answer: Not a named bug.
+- daniel (×1): not an answer: A name, not a bug.
+- data type (×1): not an answer: A concept, not a bug.
+- date in claim diff formatted as timestamp (×1): not an answer: Wikidata diff text, not a named bug.
+- digital (×1): not an answer: Not a bug.
+- directory entry (×1): not an answer: Not a bug.
+- driver (×1): not an answer: Not a bug.
+- email client (×1): not an answer: Generic software category, not a timekeeping bug.
+- endless loops (×1): not an answer: Generic programming bug class, not a date or time problem.
+- epoch (×1): not an answer: Bare concept, not a named date or time bug.
+- era names (×1): **to the Inbox** (judge unsure) as era names (heisenbug): Era-name changes can affect date display, but no specific named bug is given.
+- eranroz (×1): **to the Inbox** (judge unsure) as eranroz (heisenbug): Unrecognised name; cannot tell if it refers to a time bug.
+- exception (×1): not an answer: Generic programming term, not a timekeeping bug.
+- ext4 (×1): not an answer: A filesystem, not a named timekeeping bug.
+- far in the future (×1): not an answer: Vague phrase, not a named bug.
+- figure out and fix current state of time storage and display (×1): not an answer: Looks like issue or page text, not an answer.
+- file deletion date stamp (×1): not an answer: File metadata field, not a bug.
+- file system (×1): not an answer: Generic component, not a timekeeping bug.
+- firmware (×1): not an answer: Generic component, not a timekeeping bug.
+- freeze (×1): **to the Inbox** (judge unsure) as freeze (heisenbug): May be shorthand for the Zune freeze, but the bare word does not name a specific bug.
+- hoo (×1): **to the Inbox** (judge unsure) as hoo (heisenbug): Unrecognised term; cannot tell what it refers to.
+- improve this section (×1): not an answer: Page text, not an answer.
+- kaldari (×1): not an answer: A person's username, not a timekeeping bug.
+- karapayneWMDE (×1): not an answer: A person's username, not a timekeeping bug.
+- last access date stamp (×1): not an answer: File metadata field, not a bug.
+- last modification date stamp (×1): not an answer: File metadata field, not a bug.
+- leap second (×1): **to the Inbox** as leap second (npe): Leap-second handling has caused well-known time bugs, such as the 2012 Linux incident.
+- leap year (×1): **to the Inbox** as leap year (npe): Leap-year handling has caused real date bugs, such as the Zune freeze.
+- leap years (×1): **to the Inbox** as leap years (npe): Same leap-year date bug class as the singular form.
+- lifetime of the universe (×1): not an answer: Joke or cosmic phrase, not a bug.
+- localize display of time values (×1): not an answer: Feature request, not a bug.
+- malware-scanning (×1): not an answer: Unrelated to timekeeping.
+- matej_suchanek (×1): not an answer: A person's name, not a timekeeping bug.
+- metadata (×1): not an answer: Data about data, not a named time bug.
+- nanoseconds (×1): not an answer: A unit of time, not a bug.
+- needs update (×1): not an answer: Page text, not a bug name.
+- nibble (×1): not an answer: A four-bit unit, not a time bug.
+- off-by-one problems (×1): not an answer: A generic bug class, not a named timekeeping instance.
+- optical disc (×1): not an answer: Storage hardware, not a time bug.
+- optical-disc (×1): not an answer: Storage hardware, not a time bug.
+- overflow (×1): not an answer: A generic term, not a named timekeeping bug.
+- pandas (×1): not an answer: A data library, not a time bug.
+- people over 100 years old (×1): not an answer: A joke or phrase, not a bug.
+- point-in-time formatting for Croatian (×1): not an answer: A locale formatting topic, not a named bug.
+- potlines (×1): not an answer: Not a bug.
+- program error (×1): not an answer: A generic term, not a named timekeeping bug.
+- purposely implemented (×1): not an answer: A phrase, not a bug.
+- real-time clocks (×1): not an answer: Clock hardware, which is excluded.
+- removed (×1): not an answer: Not a bug.
+- rogue value (×1): not an answer: A generic term, not a named timekeeping bug.
+- runtime libraries (×1): not an answer: Software components, not a bug.
+- scp (×1): not an answer: A file-transfer tool, not a time bug.
+- signed (×1): not an answer: A generic word, not a named time bug.
+- software bugs (×1): not an answer: A generic category, not a named time bug.
+- sources (×1): not an answer: Not a bug.
+- spec of how timevalue works and is supposed to work (×1): not an answer: A description of a specification, not a bug.
+- string (×1): not an answer: A data type, not a time bug.
+- strptime (×1): not an answer: It is a C library parsing function, not a timekeeping bug.
+- support for additional calendar models (×1): not an answer: It is a feature request phrase, not a named bug.
+- thiemowmde (×1): not an answer: It is a username, not a bug.
+- tidal acceleration (×1): not an answer: It is an astronomical effect that lengthens the day, not a computing bug.
+- time and date (×1): not an answer: It is a generic phrase, not a named bug.
+- unable to handle the leap year (×1): not an answer: It is a descriptive phrase, not a named instance; it most likely points to the Zune freeze already on the list.
+- uninitialized variables (×1): not an answer: It is a general bug class, not a timekeeping bug.
+- unsigned (×1): not an answer: It is a type qualifier, not a named timekeeping bug.
+- virtual machines (×1): not an answer: It is a computing concept, not a timekeeping bug.
+- • Jonas (×1): not an answer: It is a person's name with list-bullet page text, not a bug.
+- • Manuel (×1): not an answer: It is a person's name with list-bullet page text, not a bug.

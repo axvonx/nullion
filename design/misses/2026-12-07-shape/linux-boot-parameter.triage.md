@@ -1,0 +1,85 @@
+# Missed-guess triage: linux-boot-parameter.md (2026-12-07)
+
+## linux-boot-parameter · Name a Linux kernel boot parameter
+
+- Administration (×1): not an answer: A docs section heading in the kernel admin guide, not a boot parameter.
+- Administration General guides to kernel administration (×1): not an answer: Page text from the docs index, not a boot parameter.
+- Alabaster 0.7.16 (×1): not an answer: A Sphinx documentation theme version string, not a kernel boot parameter.
+- All development-process docs (×1): not an answer: Page text describing a documentation group, not a boot parameter.
+- Block-layer and filesystem administration (×1): not an answer: A docs section title, not a kernel command-line option.
+- Blog (×1): not an answer: A website navigation word, not a boot parameter.
+- Bluesky (×1): not an answer: A social network, not a kernel boot parameter.
+- Boot Configuration (×1): not an answer: The name of a docs section and a kernel feature, not a single kernel command-line parameter.
+- Booting the kernel (×1): not an answer: A docs section heading, not a boot parameter.
+- Booting the kernel Boot Configuration (×1): not an answer: Concatenated docs headings, not a boot parameter.
+- Borislav Petkov (×1): not an answer: A kernel maintainer, a person rather than a boot parameter.
+- Build system (×1): not an answer: A docs section about kernel building, not a boot parameter.
+- CPU architectures (×1): not an answer: A docs section title, not a boot parameter.
+- Code of conduct (×1): not an answer: A community policy document, not a boot parameter.
+- Core API (×1): not an answer: A docs section for kernel internal APIs, not a boot parameter.
+- Core-kernel subsystems (×1): not an answer: A docs section title, not a boot parameter.
+- Development process (×1): not an answer: A docs section title, not a boot parameter.
+- Development tools (×1): not an answer: A docs section title, not a boot parameter.
+- Device-specific guides (×1): not an answer: A docs section title, not a boot parameter.
+- Discord (×1): not an answer: A chat platform, not a kernel boot parameter.
+- Docs (×1): not an answer: A generic website navigation word, not a boot parameter.
+- Documentation (×1): not an answer: A generic word for the docs, not a boot parameter.
+- Download (×1): not an answer: A website navigation word, not a boot parameter.
+- Driver APIs (×1): not an answer: A docs section title for driver interfaces, not a boot parameter.
+- Everything else (×1): not an answer: A catch-all phrase, not a boot parameter.
+- Eye filled Watch Watching Watch (×1): not an answer: GitHub page UI text, not a kernel boot parameter.
+- Fault injection (×1): not an answer: A kernel feature area; its boot options are named individually, such as failslab=, but the phrase itself is not one.
+- Firmware (×1): not an answer: A general topic; the real parameters are named forms like firmware_class.path=, not this bare word.
+- Firmware and Devicetree (×1): not an answer: A documentation section heading, not a parameter.
+- Fork (×1): not an answer: A process-creation concept with no kernel boot parameter of this name.
+- General guides to kernel administration (×1): not an answer: Documentation page text, not a parameter.
+- Hacking guide (×1): not an answer: A kernel documentation title, not a parameter.
+- IRC (×1): not an answer: A chat protocol, unrelated to kernel boot options.
+- Issues Issues (×1): not an answer: GitHub navigation text, not a parameter.
+- Italian (×1): not an answer: A natural language, not a kernel boot parameter.
+- Join now (×1): not an answer: Website button text, not a parameter.
+- Licensing rules (×1): not an answer: A documentation section title, not a parameter.
+- Livepatching (×1): not an answer: A kernel feature name, not a boot option.
+- Locking (×1): not an answer: A general concept; the actual related options, such as lockdep-style names, are not bare Locking.
+- Maintainer handbook (×1): not an answer: A documentation title, not a parameter.
+- Open raw file (×1): not an answer: GitHub page UI text, not a parameter.
+- Overview Overview (×1): not an answer: Page heading text, not a parameter.
+- Page source (×1): not an answer: Browser or website UI text, not a parameter.
+- Pipelines Pipelines (×1): not an answer: GitHub navigation text, not a parameter.
+- Portuguese (×1): not an answer: A natural language, not a kernel boot parameter.
+- Pulls Pulls (×1): not an answer: GitHub navigation text, not a parameter.
+- Reporting issues (×1): not an answer: Documentation page title, not a parameter.
+- Rust (×1): not an answer: A programming language; kernel Rust support is a build config, not a boot parameter.
+- Show Source (×1): not an answer: Documentation page UI text, not a parameter.
+- Source (×1): not an answer: A generic word, not a kernel boot parameter.
+- Sphinx 5.3.0 (×1): not an answer: A documentation generator version number, not a kernel command-line option.
+- Star Starred Star (×1): not an answer: Page text from the GitHub interface, not a kernel parameter.
+- Status (×1): not an answer: A generic word, not a documented kernel boot parameter.
+- Submitting patches (×1): not an answer: A documentation page title, not a kernel command-line option.
+- Subsystems (×1): not an answer: A documentation section heading, not a kernel command-line option.
+- Terms of Service (×1): not an answer: Legal page text, not a kernel parameter.
+- Testing guide (×1): not an answer: A documentation page title, not a kernel command-line option.
+- The EFI Boot Stub (×1): not an answer: A documentation page about the boot stub, not a command-line option.
+- The Linux Kernel (×1): not an answer: The project name, not a kernel command-line option.
+- The Linux/x86 Boot Protocol (×1): not an answer: A documentation page on the boot protocol, not a command-line option.
+- The kernel’s command-line parameters (×1): not an answer: The title of the parameters list itself, not an individual parameter.
+- Tracing (×1): not an answer: A general subsystem or documentation topic, not a specific boot parameter.
+- Tracking down and identifying problems (×1): not an answer: A documentation section title, not a kernel parameter.
+- Translations (×1): not an answer: A documentation section title, not a kernel command-line option.
+- Unsorted documentation (×1): not an answer: A documentation section title, not a kernel parameter.
+- Userspace API (×1): not an answer: A documentation section title, not a kernel command-line option.
+- Userspace tools (×1): not an answer: A documentation section title, not a kernel parameter.
+- Using the initial RAM disk (×1): not an answer: A documentation page title, not a kernel command-line option.
+- Workload analysis (×1): not an answer: A documentation topic, not a kernel command-line option.
+- Writing documentation (×1): not an answer: A documentation page title, not a kernel parameter.
+- X/Twitter (×1): not an answer: A social media service, not a kernel parameter.
+- admin-guide (×1): not an answer: A documentation directory name, not a kernel command-line option.
+- f690e078 (×1): not an answer: A commit hash, not a kernel command-line option.
+- git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git (×1): not an answer: A repository URL, not a kernel command-line option.
+- kernel (×1): not an answer: A generic word; no kernel command-line option is named simply 'kernel'.
+- linux (×1): not an answer: Names the kernel itself, not a command-line parameter.
+- os (×1): not an answer: A generic abbreviation, not a kernel boot parameter in the admin-guide list.
+- security@tangled.org (×1): not an answer: An email address, not a kernel parameter.
+- team@tangled.org (×1): not an answer: An email address, not a kernel parameter.
+- tjh.dev (×1): not an answer: A domain name, not a kernel parameter.
+- v6.19 (×1): not an answer: A kernel version number, not a command-line option.

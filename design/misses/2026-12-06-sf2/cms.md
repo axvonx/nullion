@@ -1,0 +1,391 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## cms · Name a CMS or website builder
+- AFL Ver. 3 · ×1
+- AFNIC · ×1
+- AGPLv3 · ×1
+- AOLserver · ×1
+- AS400 · ×1
+- ASP.NET · ×1
+- ATutor · ×1
+- AWS Aurora · ×1
+- Abstract management software · ×1
+- Adobe Business Catalyst · ×1
+- Adobe Experience Cloud · ×1
+- Afilias · ×1
+- Alfresco · ×1
+- Alfresco Cloud · ×1
+- Alfresco Community Edition · ×1
+- AlternC · ×1
+- Altitude3.Net · ×1
+- Analytics · ×1
+- Apache · ×1
+- Apache 2.0 · ×1
+- Apache Jackrabbit · ×1
+- Apache License · ×1
+- Apache Sling · ×1
+- Apache Sling CMS · ×1
+- Apache Subversion · ×1
+- ApexKB · ×1
+- AusRegistry · ×1
+- AxKit · ×1
+- BSD · ×1
+- BSD 3-clause · ×1
+- BSL 1.1 · ×1
+- Backup · ×1
+- Berkeley DB · ×1
+- Black Walnut · ×1
+- Blog software · ×1
+- Bloomreach Experience Manager · ×1
+- Bluehost · ×1
+- BuddyPress · ×1
+- CIRA · ×1
+- CNNIC · ×1
+- CPAL · ×1
+- CZ.NIC · ×1
+- CcHost · ×1
+- CentralNic · ×1
+- Ceros · ×1
+- Click analytics · ×1
+- Click tracking · ×1
+- Clustered · ×1
+- ColdFusion · ×1
+- Collaborative software · ×1
+- Common Source Data Base · ×1
+- Comparison of web frameworks · ×1
+- Comparison of wiki software · ×1
+- Component content management system · ×1
+- Concepts · ×1
+- Content Management Interface · ×1
+- Content Management Interoperability Services · ×1
+- Content as a service · ×1
+- Content delivery platform · ×1
+- Content intelligence · ×1
+- Content inventory · ×1
+- Content management · ×1
+- Content management system · ×1
+- Content management system stubs · ×1
+- Content management systems · ×1
+- Content repository · ×1
+- Content repository API for Java · ×1
+- Contentverse · ×1
+- CoreMedia Content Cloud · ×1
+- DENIC · ×1
+- DNS Belgium · ×1
+- DSpace · ×1
+- Dashboard · ×1
+- Data proliferation · ×1
+- David Gerard · ×1
+- Day · ×1
+- Derby · ×1
+- Digital asset management · ×1
+- Digital marketing system · ×1
+- DirectAdmin · ×1
+- Django · ×1
+- Document management system · ×1
+- Document management systems · ×1
+- Docuverse · ×1
+- DokuWiki · ×1
+- Domain Technologie Control · ×1
+- Domain name · ×1
+- Domain name managers · ×1
+- Domain name managers and registrars · ×1
+- Domainz · ×1
+- Donuts · ×1
+- Doxia · ×1
+- DreamHost · ×1
+- Drupal-club · ×1
+- Dynadot · ×1
+- ENQUIRE · ×1
+- EPL · ×1
+- EPrints · ×1
+- EURid · ×1
+- Elcom Technology · ×1
+- Electronic document and records management system · ×1
+- Electronic lab notebook · ×1
+- Elium · ×1
+- EllisLab · ×1
+- Enom · ×1
+- Enterprise content integration · ×1
+- Enterprise content management · ×1
+- Enterprise report management · ×1
+- Epik · ×1
+- Episerver CMS · ×1
+- Erlang · ×1
+- Executive Technologies · ×1
+- Exponent CMS · ×1
+- FastCGI · ×1
+- Feb 2007 · ×1
+- Feb 2010 · ×1
+- Fedora Commons · ×1
+- FileMaker · ×1
+- Flat-file database · ×1
+- Flok · ×1
+- Folio Corporation · ×1
+- Foswiki · ×1
+- Free content management systems · ×1
+- Freenom · ×1
+- Froxlor · ×1
+- GMO Internet · ×1
+- GNU · ×1
+- GNU Affero GPL · ×1
+- GNU GPL · ×1
+- GNU GPLv2 · ×1
+- GNU GPLv2+ · ×1
+- GNU GPLv3 · ×1
+- GNU General Public License · ×1
+- GNUPanel · ×1
+- Gandi · ×1
+- Geospatial content management system · ×1
+- Git · ×1
+- Global Information Governance Day · ×1
+- GlowHost · ×1
+- GoDaddy · ×1
+- Google Domains · ×1
+- H2 · ×1
+- HCL Connections · ×1
+- HSQL · ×1
+- HSQLDB · ×1
+- Hammerkit · ×1
+- Headless commerce · ×1
+- Headless content management system · ×1
+- Hosting · ×1
+- Hosting control panels · ×1
+- Hostinger · ×1
+- Hover · ×1
+- Hyland Software · ×1
+- Hypersonic SQL · ×1
+- IBM Enterprise Content Management · ×1
+- IBM Lotus Domino · ×1
+- IPM · ×1
+- ISPConfig · ×1
+- Identity Digital · ×1
+- Ikiwiki · ×1
+- Infomaniak · ×1
+- Information governance · ×1
+- Information lifecycle management · ×1
+- Information repository · ×1
+- InterWorx · ×1
+- JCR · ×1
+- JPRS · ×1
+- Jahia Community Distribution · ×1
+- Jahia Enterprise Distribution · ×1
+- Japan Registry Services · ×1
+- Java · ×1
+- JavaScript · ×1
+- Jive · ×1
+- Joint Staff Information Management Division · ×1
+- KE Software · ×1
+- KISA · ×1
+- Kloxo · ×1
+- LGPL · ×1
+- LGPLv3 · ×1
+- List of LocalWikis · ×1
+- List of PHP software and tools · ×1
+- List of content management systems · ×1
+- Lists · ×1
+- LocalWiki · ×1
+- LogicalDOC · ×1
+- LogicalDOC Community Edition · ×1
+- Low · ×1
+- Lucee · ×1
+- MDN Web Docs · ×1
+- MIT · ×1
+- MPL · ×1
+- Marc Kupper · ×1
+- MariaDB · ×1
+- Matjung · ×1
+- May 2009 · ×1
+- Mayan EDMS · ×1
+- MediaWiki · ×1
+- Melbourne IT · ×1
+- Mercurial · ×1
+- Micro Focus Content Manager · ×1
+- Microsoft 365 · ×1
+- Microsoft Azure SQL · ×1
+- Microsoft SQL Server · ×1
+- Microsoft SharePoint · ×1
+- Midgard CMS · ×1
+- Mixedink · ×1
+- Mobile content management system · ×1
+- Mobile web analytics · ×1
+- MoinMoin · ×1
+- MongoDB · ×1
+- Mozilla Public License · ×1
+- Mozilla Public License 2.0 · ×1
+- Mr · ×1
+- MrOllie · ×1
+- MrX · ×1
+- Museum Domain Management Association · ×1
+- MySQL · ×1
+- Mysql · ×1
+- NIC México · ×1
+- Name · ×1
+- Name.com · ×1
+- NameSilo · ×1
+- Namecheap · ×1
+- Neos Flow · ×1
+- Net4 · ×1
+- Netlify CMS · ×1
+- Network Solutions · ×1
+- Neustar · ×1
+- NoSQL · ×1
+- Node.js · ×1
+- Nominet · ×1
+- Nov 2004 · ×1
+- Nuxeo EP · ×1
+- O3Spaces · ×1
+- OSL Ver. 3 · ×1
+- OVH · ×1
+- OWL · ×1
+- Okh2019 · ×1
+- Omni CMS · ×1
+- Open Semantic Framework · ×1
+- Open Software License 3.0 · ×1
+- OpenACS · ×1
+- OpenKM · ×1
+- OpenKM Cloud [ 138 ] · ×1
+- OpenKM Cloud [ 157 ] · ×1
+- OpenKM Community Edition · ×1
+- OpenText · ×1
+- OpenText Teamsite · ×1
+- OpenWGA · ×1
+- Oracle · ×1
+- Oracle Content Management · ×1
+- Oracle WebCenter Content · ×1
+- Overselling · ×1
+- PDF/UA · ×1
+- PENS · ×1
+- PHP · ×1
+- PIR · ×1
+- Peer-to-peer · ×1
+- Perceptive Software · ×1
+- Percona · ×1
+- Percona Server · ×1
+- Perl · ×1
+- Personalization management system · ×1
+- PhpWebLog · ×1
+- PhpWiki · ×1
+- Plesk · ×1
+- PmWiki · ×1
+- Porkbun · ×1
+- PostgreSQL · ×1
+- Preservation metadata · ×1
+- Project Xanadu · ×1
+- ProjectWise · ×1
+- Proprietary · ×1
+- Public Interest Registry · ×1
+- Publication management software · ×1
+- Python · ×1
+- RDF · ×1
+- Railo · ×1
+- Read more · ×1
+- Records management · ×1
+- Register.com · ×1
+- Reply · ×1
+- Ruby on Rails · ×1
+- SPIDER · ×1
+- SQL Azure · ×1
+- SQL CE · ×1
+- SQL Server · ×1
+- SQL Server Express · ×1
+- SQLite · ×1
+- Secure Electronic Delivery · ×1
+- Self-hosting · ×1
+- Sellerdeck · ×1
+- Sellerdeck eCommerce · ×1
+- SharePoint · ×1
+- Shopware Community Edition · ×1
+- Sitefinity · ×1
+- Smarty · ×1
+- SoftSolutions · ×1
+- Static website generators · ×1
+- Stfg · ×1
+- Storyhunter · ×1
+- Strapi [ de · ×1
+- Submission management system · ×1
+- Supported databases · ×1
+- Systems · ×1
+- Systems science portal · ×1
+- TWiki · ×1
+- Talk · ×1
+- Tcl · ×1
+- Template:ContentBox Modular CMS version · ×1
+- Template:Dotclear version · ×1
+- Template:EZ Platform version · ×1
+- Template:Enonic XP version · ×1
+- Template:Grav · ×1
+- Template:ImpressCMS version · ×1
+- Template:Jamroom version · ×1
+- Template:NopCommerce version · ×1
+- Template:OpenCart version · ×1
+- Template:ProcessWire version · ×1
+- Terms of Use · ×1
+- The Elcom Platform · ×1
+- This list may not reflect recent changes · ×1
+- TiddlyWiki · ×1
+- Tinderbox · ×1
+- Top-level domain · ×1
+- Top-level domain registries · ×1
+- Traction TeamPage · ×1
+- Translation management system · ×1
+- Tryton · ×1
+- Tucows · ×1
+- TypeScript · ×1
+- UK2 · ×1
+- Umbraco Cloud · ×1
+- Uniregistry · ×1
+- Usermin · ×1
+- Verisign · ×1
+- Version control systems · ×1
+- Vialect · ×1
+- Video hosting software · ×1
+- Virtual · ×1
+- WWW · ×1
+- Web application framework · ×1
+- Web cache · ×1
+- Web content · ×1
+- Web content lifecycle · ×1
+- Web content management system · ×1
+- Web document · ×1
+- Web hosting control panels · ×1
+- Web hosting service · ×1
+- Web server · ×1
+- Web tracking · ×1
+- Web tracking Click tracking · ×1
+- Web.com · ×1
+- Webcentral · ×1
+- Webmaster · ×1
+- Webmin · ×1
+- Website governance · ×1
+- Widget management systems · ×1
+- Wiki software · ×1
+- Wiki.js · ×1
+- WikiProject Computing · ×1
+- WikiProject Lists · ×1
+- WikiProject Software · ×1
+- WikiProject Systems · ×1
+- Wikimedia Foundation · ×1
+- Windows Live · ×1
+- XML · ×1
+- XWiki · ×1
+- Xerox DocuShare · ×1
+- Yoast SEO · ×1
+- Zope · ×1
+- Zotonic · ×1
+- auDA · ×1
+- cPanel · ×1
+- comparison · ×1
+- de · ×1
+- dotCMS Cloud [ 137 ] · ×1
+- dotCMS Cloud [ 156 ] · ×1
+- free · ×1
+- freeware · ×1
+- i-MSCP · ×1
+- list · ×1
+- list pages on Wikipedia · ×1
+- mod_perl · ×1
+- nopCommerce · ×1
+- phpWebLog · ×1
+- proprietary · ×1
+- registrars · ×1

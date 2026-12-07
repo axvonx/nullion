@@ -1,0 +1,133 @@
+# Missed-guess triage: bug-tracker.md (2026-12-07)
+
+## bug-tracker · Name a bug tracker
+
+- Apache Bloodhound (×1): already in the bank
+- Azure DevOps Server (×1): already in the bank
+- Azure DevOps Services (×1): **in the Inbox only: still rejected in play until promoted**
+- Forgejo (×1): already in the bank
+- Fossil (×1): already in the bank
+- GLPI (×1): **in the Inbox only: still rejected in play until promoted**
+- OTRS (×1): **in the Inbox only: still rejected in play until promoted**
+- /doc (×1): not an answer: A URL path or directory name rather than a bug tracker.
+- AGPL-3.0 (×1): not an answer: A free software license, not a bug tracking system.
+- Apache Software Foundation (×1): not an answer: An open-source software foundation, not a bug tracker.
+- Archiving and Digital Preservation (×1): not an answer: A software category rather than a named bug tracker.
+- Backup (×1): not an answer: A general computing concept and software category, not a bug tracker.
+- Bookmarks and Link Sharing (×1): not an answer: A software category rather than a bug tracker.
+- Bug and issue tracking software (×1): not an answer: A generic category description rather than a named system.
+- Bug tracking system (×1): not an answer: A generic term for the category itself, not a specific named system.
+- Bug tracking systems (×1): not an answer: A generic plural term for the category itself, not a named system.
+- BugPin (×1): not an answer: Not a recognized named bug tracking system.
+- CC-BY-SA 3.0 (×1): not an answer: A Creative Commons license, not a bug tracker.
+- Category Comparison (×1): not an answer: A wiki or directory heading, not a bug tracker.
+- Clients (×1): not an answer: A generic term, not a named bug tracker.
+- Community-Supported Agriculture (×1): not an answer: An agricultural model, not a bug tracking system.
+- Comparison of help desk issue tracking software (×1): not an answer: A reference article title rather than a bug tracker.
+- Comparison of issue-tracking systems (×1): not an answer: A Wikipedia article title rather than a bug tracker.
+- Comparison of project management software (×1): not an answer: A Wikipedia article title rather than a bug tracker.
+- Content Management Systems (×1): not an answer: A software category, not a bug tracker.
+- Customer Relationship Management (×1): not an answer: A software category, not a bug tracker.
+- DNS (×1): not an answer: The Domain Name System protocol, not a bug tracker.
+- Demo (×1): not an answer: A generic term, not a named bug tracker.
+- Distributed bug tracking systems (×1): not an answer: A category of bug trackers rather than a specific named system.
+- Docker (×1): not an answer: A containerization platform, not a bug tracker.
+- Endeavour Software Project Management (×1): **to the Inbox** as Endeavour Software Project Management (heisenbug): An open-source project management and defect-tracking system.
+- Federated Identity & Authentication (×1): not an answer: A software category, not a bug tracker.
+- File Transfer & Synchronization (×1): not an answer: This is a software category heading, not a bug tracker.
+- Free Software Foundation (×1): not an answer: The Free Software Foundation is a non-profit organization, not a bug tracker.
+- GPL-2.0 (×1): not an answer: GPL-2.0 is a software license, not a bug tracker.
+- GPL-3.0 (×1): not an answer: GPL-3.0 is a software license, not a bug tracker.
+- Games (×1): not an answer: This is a general category, not a bug tracker.
+- Generative Artificial Intelligence (×1): not an answer: This is a field of AI, not a bug tracker.
+- Go (×1): not an answer: Go is a programming language, not a bug tracker.
+- HP Application Lifecycle Management (×1): **to the Inbox** as HP Application Lifecycle Management (race): HP Application Lifecycle Management is an enterprise software suite that includes defect and issue tracking.
+- Human Resources Management (×1): not an answer: This is a business domain/category, not a bug tracker.
+- IBM Db2 (×1): not an answer: IBM Db2 is a database management system, not a bug tracker.
+- ITFlow (×1): not an answer: ITFlow is an IT documentation and helpdesk ticketing system rather than a software bug tracker.
+- If not (×1): not an answer: This is a phrase, not a bug tracker.
+- Ikiwiki (×1): not an answer: Ikiwiki is a wiki engine, not a bug tracker.
+- K8S (×1): not an answer: K8S (Kubernetes) is a container orchestration system, not a bug tracker.
+- Knowledge Management Tools (×1): not an answer: This is a software category, not a bug tracker.
+- Learn how and when to remove these messages (×1): not an answer: This is Wikipedia maintenance template text, not a bug tracker.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance template text, not a bug tracker.
+- List of personal information managers (×1): not an answer: This is a Wikipedia list article title, not a bug tracker.
+- MIT (×1): not an answer: MIT is a university or a software license, not a bug tracker.
+- MPL-2.0 (×1): not an answer: MPL-2.0 is a software license, not a bug tracker.
+- Maps and Global Positioning System (×1): not an answer: This is a software category, not a bug tracker.
+- Money (×1): not an answer: This is a general topic, not a bug tracker.
+- Monitoring & Status Pages (×1): not an answer: This is a software category, not a bug tracker.
+- New BSD (×1): not an answer: New BSD is a software license, not a bug tracker.
+- Nodejs (×1): not an answer: Node.js is a JavaScript runtime, not a bug tracker.
+- OTOBO (×1): **to the Inbox** as OTOBO (heisenbug): OTOBO is an open-source ticketing and issue-tracking system forked from OTRS.
+- Org-mode (×1): not an answer: Org-mode is an Emacs mode for notes, planning, and authoring, not a bug tracker.
+- PHP (×1): not an answer: PHP is a programming language, not a bug tracker.
+- Perl (×1): not an answer: Perl is a programming language, not a bug tracker.
+- Previous Task Management & To-do Lists (×1): not an answer: This is Wikipedia navigation text rather than a bug tracker.
+- Proxy (×1): not an answer: Proxy is a generic networking concept, not a bug tracker.
+- Python (×1): not an answer: Python is a programming language, not a bug tracker.
+- Ruby (×1): not an answer: Ruby is a programming language, not a bug tracker.
+- Rust (×1): not an answer: Rust is a programming language, not a bug tracker.
+- Rustrak (×1): not an answer: Uncertain whether Rustrak refers to a real, established bug tracker.
+- Subpages of this template (×1): not an answer: This is Wikipedia template boilerplate, not a bug tracker.
+- Task Management & To-do Lists (×1): not an answer: This is a generic category label rather than a named bug tracker.
+- Template:Bug tracking systems/doc (×1): not an answer: This is a Wikipedia template documentation page, not a bug tracker.
+- This list may not reflect recent changes (×1): not an answer: This is a Wikipedia disclaimer notice, not a bug tracker.
+- Ticketing Software BugPin (×1): not an answer: Uncertain whether this is a real, established bug tracking system.
+- TrackerSuite.Net (×1): **to the Inbox** as TrackerSuite.Net (heisenbug): TrackerSuite.Net is a commercial web-based project and issue-tracking suite.
+- VPN (×1): not an answer: VPN is a generic networking technology, not a bug tracker.
+- Visual Studio Lab Management (×1): not an answer: Visual Studio Lab Management is a virtual test-environment management tool rather than a bug tracker.
+- Website (×1): not an answer: Website is a generic term, not a bug tracker.
+- Wikis (×1): not an answer: Wikis are collaborative documentation systems, not a named bug tracker.
+- Years indicate the date of first stable release (×1): not an answer: This is a Wikipedia table note, not a bug tracker.
+- ZPL-2.0 (×1): not an answer: ZPL-2.0 is the Zope Public License, not a bug tracker.
+- Zammad (×1): **to the Inbox** as Zammad (race): Zammad is an open-source helpdesk and issue-tracking system.
+- adding citations to reliable sources (×1): not an answer: This is Wikipedia maintenance text, not a bug tracker.
+- asset management (×1): not an answer: Asset management is a generic software category, not a named bug tracker.
+- awesome-selfhosted (×1): not an answer: A curated list of self-hosted software on GitHub, not a bug tracker.
+- books (×1): not an answer: A generic noun, not a named bug tracker.
+- bug (×1): not an answer: A generic term for a software defect, not a bug tracker.
+- bug tracking systems (×1): not an answer: A generic category name rather than a specific bug tracker.
+- bugs (×1): not an answer: A generic plural noun, not a named bug tracker.
+- burn down charts (×1): not an answer: A project management visualization, not a bug tracker.
+- category (×1): not an answer: A generic noun, not a named bug tracker.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not a bug tracker.
+- create (×1): not an answer: A generic verb, not a named bug tracker.
+- deb (×1): not an answer: The Debian binary package format, not a bug tracker.
+- documentation (×1): not an answer: A generic noun, not a named bug tracker.
+- furo (×1): not an answer: A Sphinx documentation theme, not a bug tracker.
+- hecat (×1): not an answer: A self-hosted cataloger and archiving tool, not a bug tracker.
+- help desk (×1): not an answer: A generic software category, not a named bug tracker.
+- improve it (×1): not an answer: A generic phrase, not a named bug tracker.
+- improve this article (×1): not an answer: A Wikipedia editing prompt, not a bug tracker.
+- index of all projects (×1): not an answer: A generic phrase, not a named bug tracker.
+- inline citations (×1): not an answer: A referencing concept, not a bug tracker.
+- integrated Asset Management (×1): not an answer: A generic IT management concept, not a named bug tracker.
+- issue (×1): not an answer: A generic noun, not a named bug tracker.
+- issue tracking systems (×1): not an answer: A generic category name rather than a specific bug tracker.
+- knowledge base (×1): not an answer: A generic software category, not a named bug tracker.
+- mirror (×1): not an answer: A generic term, not a named bug tracker.
+- more citations (×1): not an answer: A Wikipedia maintenance tag, not a bug tracker.
+- news (×1): not an answer: A generic noun, not a named bug tracker.
+- newspapers (×1): not an answer: A generic noun for publications, not a bug tracker.
+- open source (×1): not an answer: A software development and licensing model, not a bug tracker.
+- org-mode (×1): not an answer: An Emacs mode for notes and outlining, not a bug tracker.
+- original research (×1): not an answer: A research or Wikipedia policy concept, not a bug tracker.
+- php (×1): not an answer: A programming language, not a bug tracker.
+- purge (×1): not an answer: A generic action or verb, not a bug tracker.
+- raw data (×1): not an answer: A generic data term, not a bug tracker.
+- relate (×1): not an answer: A generic verb, not a bug tracker.
+- removed (×1): not an answer: A generic word, not a bug tracker.
+- reporting (×1): not an answer: A generic activity, not a bug tracker.
+- scholar (×1): not an answer: A generic noun, not a bug tracker.
+- service desk (×1): not an answer: A generic IT support term rather than a specific named bug tracker.
+- software bugs (×1): not an answer: The subject tracked by bug trackers, not a bug tracker itself.
+- software development (×1): not an answer: A broad engineering field, not a bug tracker.
+- sphinx (×1): not an answer: A documentation generator, not a bug tracker.
+- synthesis (×1): not an answer: A generic concept, not a bug tracker.
+- talk page (×1): not an answer: A wiki discussion feature, not a bug tracker.
+- transcluded (×1): not an answer: A templating or wiki inclusion concept, not a bug tracker.
+- verifiably mention (×1): not an answer: A generic phrase, not a bug tracker.
+- verifying (×1): not an answer: A generic verb, not a bug tracker.
+- view (×1): not an answer: A generic term, not a bug tracker.
+- wizard (×1): not an answer: A generic UI pattern, not a bug tracker.

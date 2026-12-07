@@ -1,0 +1,298 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## disassembler · Name a disassembler or decompiler
+- 1.2k forks · ×1
+- A Comb for Decompiled C Code · ×1
+- A Human-Centric Approach For Binary Code Decompilation · ×1
+- AFL++ · ×1
+- AI-based Decompilation · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Advanced Compiler Design and Implementation · ×1
+- Advanced Topics · ×1
+- Advanced Topics Search-Based Decompilation · ×1
+- All Features · ×1
+- Art of Software Security Assessment · ×1
+- Automated Malware Detection · ×1
+- Automated Reverse Engineering · ×1
+- Automated Vulnerability Detection · ×1
+- Awesome Reversing · ×1
+- Awesome Reversing Books · ×1
+- Awesome-Binary-Analysis-Automation · ×1
+- Binary Auditing Course · ×1
+- Binary Feature Extraction · ×1
+- Binary-Source Matching · ×1
+- Blackhat Training · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Bytecode Analysis · ×1
+- Bytecode Visualizer · ×1
+- C++ Decompilation · ×1
+- CODE_OF_CONDUCT.md · ×1
+- Cerbero Profiler · ×1
+- Cerbero Profiler // Lite PE Insider · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Checksec · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Control-Flow Reconstruction · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Corelan Training · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cwe_checker · ×1
+- DECAF · ×1
+- Data Flow Analysis · ×1
+- Decompilation Pipeline · ×1
+- Decompilation Pipeline General · ×1
+- Decompiler · ×1
+- Decompilers and beyond · ×1
+- Decompilers/ Disassemblers · ×1
+- DeepState · ×1
+- Dependency-check · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Didier's PDF Tools · ×1
+- Disassembler · ×1
+- Disassemblers · ×1
+- Disassemblers at Curlie lists a huge number of disassemblers · ×1
+- Disassembly · ×1
+- Disassembly Examples → · ×1
+- Do not share my personal information · ×1
+- Document Analysis · ×1
+- Documentation · ×1
+- Dr. Fu's Malware Analysis · ×1
+- Dynamic Analysis · ×1
+- Emulation and Fuzzing · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Evolving Exact Decompilation · ×1
+- Exploitdb · ×1
+- Explore Trending repos · ×1
+- FASER · ×1
+- Financial services · ×1
+- Firmadyne · ×1
+- Firmwalker · ×1
+- Firmware-Mod-Kit · ×1
+- Flare-on Challenges · ×1
+- Fork 54 · ×1
+- Function Comparison and Diffing · ×1
+- Fuzzing for Software Security · ×1
+- Fwanalyzer · ×1
+- GTIRB · ×1
+- General Overview · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Github CTF Archives · ×1
+- Government · ×1
+- Gray Hat Hacking · ×1
+- Healthcare · ×1
+- Helping Johnny to Analyze Malware · ×1
+- Hex-Rays microcode · ×1
+- IDA Plugin Contest · ×1
+- IDC Functions Doc · ×1
+- Identifier Recovery · ×1
+- Import Reconstruction · ×1
+- Improved Memory-Access Analysis for x86 Executables · ×1
+- Inside Windows Debugging · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intermediate Representation · ×1
+- Introduction to IDA Python · ×1
+- Issues 1 · ×1
+- JPEXS Flash Decompiler · ×1
+- Java decompilers · ×1
+- LICENSE · ×1
+- LIEF · ×1
+- Legend of Random · ×1
+- Lenas Reversing for Newbies · ×1
+- LibFuzzer · ×1
+- Malware Analyst's Cookbook · ×1
+- Malware Blacklist · ×1
+- Malware-Traffic-Analysis · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Mobius Resources · ×1
+- Modern Binary Exploitation · ×1
+- Netwide Assembler · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Objective-See Utilities · ×1
+- Offensive Security · ×1
+- Offensive and Defensive Android Reversing · ×1
+- Open Security Training · ×1
+- Other disassemblers with multi-platform support · ×1
+- Partners · ×1
+- Polymorphic Type Inference for Machine Code · ×1
+- Practical Malware Analysis · ×1
+- Practical Reverse Engineering · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Principles of Program Analysis · ×1
+- Process Explorer · ×1
+- Program Analysis · ×1
+- Program transformation wiki · ×1
+- Projects · ×1
+- Pull requests 19 · ×1
+- Pull requests 3 · ×1
+- README · ×1
+- README.md · ×1
+- RPISEC Malware Course · ×1
+- RTS Trick · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Retargetable Analysis of Machine Code · ×1
+- Reverse Compilation Techniques · ×1
+- Reverse Engineering Challenges · ×1
+- Reverse Engineering for Beginners · ×1
+- Reverse engineering and Re-engineering Roadmap · ×1
+- SANS FOR 610 GREM · ×1
+- Search-Based Decompilation · ×1
+- Searchsploit · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Star 682 · ×1
+- Startups · ×1
+- Static Single Assignment for Decompilation · ×1
+- Support Customer support · ×1
+- The Antivirus Hacker's Handbook · ×1
+- The Art of Assembly Language · ×1
+- The Art of Memory Forensics · ×1
+- The Beginner's Guide to IDA Python · ×1
+- The IDA Pro Book · ×1
+- The Rootkit Arsenal · ×1
+- This list may not reflect recent changes · ×1
+- TiGa's Video Tutorials · ×1
+- Tools Decompilers/ Disassemblers · ×1
+- Top 5 books Programming Books · ×1
+- Top Hacking Books · ×1
+- Top Machine learning Books · ×1
+- Top Reverse Engineering Books · ×1
+- Towards Neural Decompilation · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Type Reconstruction · ×1
+- University of Queensland Binary Translator · ×1
+- Using IDAPython to Make your Life Easier · ×1
+- Using Recurrent Neural Networks for Decompilation · ×1
+- View all files · ×1
+- Why GitHub · ×1
+- Wikipedia · ×1
+- Windows Internals Part 1 · ×1
+- Windows Internals Part 1 Part 2 · ×1
+- XCode Instruments · ×1
+- Yara First Presentation · ×1
+- a parameter after the call instruction · ×1
+- active project · ×1
+- assembler · ×1
+- assembly language · ×1
+- automation · ×1
+- awesome-decompilation · ×1
+- binary-analysis · ×1
+- calculated jumps · ×1
+- category · ×1
+- check spelling · ×1
+- codesign · ×1
+- computer program · ×1
+- cover.gif · ×1
+- decompiler · ×1
+- dtrace recipes · ×1
+- edit source · ×1
+- editorconfig · ×1
+- fs_usage · ×1
+- gitattributes · ×1
+- high level language · ×1
+- http://bastard.sourceforge.net/ · ×1
+- http://boomerang.sourceforge.net/ · ×1
+- http://code.google.com/p/dissy/ · ×1
+- http://dsmhelp.narod.ru/ · ×1
+- http://github.com/SimonKagstrom/emilpro · ×1
+- http://home.hccnet.nl/a.w.m.van.der.horst/ciasdis.html · ×1
+- http://hte.sourceforge.net/ · ×1
+- http://lida.sourceforge.net · ×1
+- http://ragestorm.net/distorm/ · ×1
+- http://sharpdisasm.codeplex.com/ · ×1
+- http://sourceforge.net/projects/crudasm9/ · ×1
+- http://sourceforge.net/projects/decompiler · ×1
+- http://sourceforge.net/projects/exetoc · ×1
+- http://udis86.sourceforge.net/ · ×1
+- http://www.agner.org/optimize/#objconv · ×1
+- http://www.arkdasm.com/ · ×1
+- http://www.backerstreet.com/rec/rec.htm · ×1
+- http://www.c4decompiler.com · ×1
+- http://www.caesum.com/ · ×1
+- http://www.capstone-engine.org/ · ×1
+- http://www.crackmes.de/ · ×1
+- http://www.datarescue.be/idafreeware/freeida43.exe · ×1
+- http://www.digitalmars.com/ctg/obj2asm.html · ×1
+- http://www.duxcore.com/products.html · ×1
+- http://www.heaventools.com/PE_Explorer_disassembler.htm · ×1
+- http://www.hex-rays.com/idapro/ · ×1
+- http://www.hex-rays.com/products/decompiler/index.shtml · ×1
+- http://www.hopperapp.com · ×1
+- http://www.ollydbg.de/ · ×1
+- http://www.ollydbg.de/odbg64.html · ×1
+- http://www.onlinedisassembler.com · ×1
+- http://www.openrce.org/downloads/browse/OllyDbg_Plugins · ×1
+- http://www.pespin.com/ · ×1
+- http://www.simtel.net/product.php · ×1
+- http://www.themel.com/idafree.zip · ×1
+- http://www.tucows.com/preview/59983/LDasm · ×1
+- https://binary.ninja/ · ×1
+- https://derevenets.com · ×1
+- https://github.com/BeaEngine/beaengine · ×1
+- https://github.com/Vector35/deprecated-binaryninja-python · ×1
+- https://github.com/avast/retdec · ×1
+- https://github.com/eteran/edb-debugger · ×1
+- https://github.com/iba2000/Disassembler-Borg2 · ×1
+- https://github.com/icsharpcode/ILSpy · ×1
+- https://github.com/opsxcq/disassembler-borg · ×1
+- https://github.com/uxmal/reko · ×1
+- https://github.com/zyantific/zydis · ×1
+- https://www.relyze.com/overview.html · ×1
+- https://www.scummvm.org/frs/extras/IDA/idafree50.exe · ×1
+- iOS Reverse Engineering · ×1
+- machine language · ×1
+- machine-learning · ×1
+- malware-analysis · ×1
+- malwr.com · ×1
+- onehawt IDA Plugin List · ×1
+- oss-fuzz-gen · ×1
+- package.json · ×1
+- pefile Python Library · ×1
+- rev.ng-c · ×1
+- reverse-engineering · ×1
+- search for "disassemble" at SourceForge · ×1
+- standard prolog and epilog · ×1
+- the LLVM blog · ×1
+- travis.yml · ×1
+- user1342 · ×1
+- vulnerability-research · ×1
+- x86 Disassembly · ×1
+- xorpd Advanced Assembly Exercises · ×1
+- ← Assemblers and Compilers · ×1
+- ☆ QEMU · ×1
+- ☆ Unicorn Engine · ×1
+- ☆ bin2ml · ×1
+

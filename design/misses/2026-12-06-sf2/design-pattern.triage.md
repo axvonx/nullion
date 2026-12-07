@@ -1,0 +1,483 @@
+# Missed-guess triage: design-pattern.md (2026-12-06)
+
+## design-pattern · Name a design pattern
+
+- A Pattern Language (×1): not an answer: Names Alexander's book (the pattern language itself), not a single reusable pattern within it.
+- ADR (×1): not an answer: Usually means Architecture Decision Record, not a design pattern.
+- About (×1): not an answer: Not a design pattern.
+- About us (×1): not an answer: Not a design pattern.
+- Abstraction principle (×1): not an answer: A general design principle, not a named reusable pattern.
+- Action–domain–responder (×1): **to the Inbox** as Action–Domain–Responder (race): Named web architecture pattern published by Paul M. Jones as an alternative to MVC.
+- Actor Model (×1): not an answer: A concurrency computation model, not a design pattern.
+- Ada (×1): not an answer: A programming language.
+- Add Parameter (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Addison-Wesley (×1): not an answer: A publisher.
+- Addison–Wesley (×1): not an answer: A publisher.
+- Advent of Code 2026 (×1): not an answer: A programming puzzle event, not a design pattern.
+- Aggregate pattern (×1): **to the Inbox** as Aggregate (leak): Named Domain-Driven Design tactical pattern from Evans and Vernon.
+- Aggregation (×1): not an answer: A UML/OO relationship type, not a named design pattern.
+- Agile (×1): not an answer: A software development methodology family, not a design pattern.
+- Alexander (×1): not an answer: A person (Christopher Alexander), not a pattern.
+- Algorithmic skeleton (×1): not an answer: A parallel programming pattern, not object-oriented, so it falls outside the accepted scope.
+- Anti-pattern (×1): not an answer: A category of bad solutions, not a design pattern.
+- Anti-patterns (×1): not an answer: A category of bad solutions, not a design pattern.
+- Application Controller (×1): **to the Inbox** as Application Controller (race): Named enterprise architecture pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Applicative functor (×1): not an answer: A functional programming abstraction, not an OO design pattern.
+- Apress (×1): not an answer: A publisher.
+- Architectural pattern (×1): not an answer: A generic category term, not a specific named pattern.
+- Architectural patterns (×1): not an answer: A generic category term, not a specific named pattern.
+- Architecture (×1): not an answer: A general concept, not a named design pattern.
+- Arrange/Act/Assert (×1): not an answer: A unit-test structuring convention, not a GoF or published pattern-language design pattern.
+- Artificial intelligence (×1): not an answer: A field of study, not a design pattern.
+- AspectJ (×1): not an answer: An aspect-oriented programming language extension, not a design pattern.
+- Association Table Mapping (×1): **to the Inbox** as Association Table Mapping (race): Named object-relational structural pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Association for Computing Machinery (×1): not an answer: A professional organisation, not a design pattern.
+- Author (×1): not an answer: A person who writes, not a design pattern.
+- Backpressure (×1): not an answer: A flow-control concept in streaming systems, not a named pattern in a catalogue.
+- Balking pattern (×1): the model's name 'Balking' is already in the bank: Named concurrency pattern in the POSA2 pattern language, where an operation is abandoned if the object is not in a suitable state.
+- Beck (×1): not an answer: A person's surname (Kent Beck), not a design pattern.
+- Behavioral (×1): not an answer: A GoF pattern category, not a specific pattern.
+- Behavioral Patterns (×1): not an answer: The GoF category name for a group of patterns, not a single pattern.
+- Behavioral pattern (×1): not an answer: The GoF category name for a group of patterns, not a single pattern.
+- Binding properties (×1): not an answer: A UI framework feature, not a named design pattern.
+- Binding properties pattern (×1): not an answer: No such named pattern exists in the GoF catalogue or a published pattern language.
+- Black box (×1): not an answer: A general testing or systems concept, not a named design pattern.
+- Blackboard (×1): **to the Inbox** as Blackboard (race): Named architectural pattern in the POSA pattern language, for problem-solving with a shared knowledge store.
+- Bloaters (×1): not an answer: A code smell from Fowler's refactoring catalogue, not a design pattern.
+- Bluesky (×1): not an answer: A social network, not a design pattern.
+- Board Games (×1): not an answer: Games played on a board, not a design pattern.
+- Book (×1): not an answer: A bound publication, not a design pattern.
+- Books (×1): not an answer: Plural of a bound publication, not a design pattern.
+- Boolean (×1): not an answer: A data type, not a design pattern.
+- Brinch Hansen (×1): not an answer: A person's name (Per Brinch Hansen), not a design pattern.
+- Broker (×1): **to the Inbox** as Broker (race): Named distributed-systems architectural pattern in the POSA pattern language, which mediates requests between clients and servers.
+- Broker pattern (×1): the model's name 'Broker' is **in the Inbox only: still rejected in play**: Named distributed-systems architectural pattern in the POSA pattern language, which mediates requests between clients and servers.
+- Bulkhead pattern (×1): the model's name 'Bulkhead' is already in the bank: A named stability pattern from Michael Nygard's published Release It! pattern collection.
+- Business delegate pattern (×1): the model's name 'Business Delegate' is already in the bank: A named J2EE pattern in Sun's published Core J2EE Patterns catalogue.
+- Bytecode (×1): not an answer: A compiled instruction format, not a design pattern.
+- C# (×1): not an answer: A programming language, not a design pattern.
+- C++ (×1): not an answer: A programming language, not a design pattern.
+- CPU atomic operation (×1): not an answer: A hardware-level operation, not a design pattern.
+- Caching (×1): not an answer: A general technique rather than a specific named pattern from a catalogue.
+- Callback (×1): not an answer: A general programming idiom rather than a named pattern from a catalogue.
+- Canonical model (×1): **to the Inbox** as Canonical Data Model (heisenbug): A named integration pattern in Hohpe and Woolf's Enterprise Integration Patterns.
+- Canonical protocol pattern (×1): not an answer: Unable to confirm it as a named pattern in a published catalogue.
+- Careers (×1): not an answer: Not a design pattern.
+- Catalog (×1): not an answer: Not a design pattern.
+- Centralized digital thread (×1): not an answer: A manufacturing and lifecycle-data term, not a design pattern.
+- Change Preventers (×1): not an answer: A code smell from Fowler's Refactoring, not a design pattern.
+- Christopher Alexander (×1): not an answer: A person who originated patterns, not a pattern.
+- Circuit breaker design pattern (×1): the model's name 'Circuit Breaker' is already in the bank: A named resilience pattern from Michael Nygard's published Release It! collection.
+- Class Table Inheritance (×1): **to the Inbox** as Class Table Inheritance (heisenbug): A named data-mapping pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Class diagrams (×1): not an answer: A UML notation, not a design pattern.
+- Clean Architecture (×1): not an answer: An architectural style from Robert C. Martin, not a named pattern from a catalogue.
+- Clean code (×1): not an answer: A book and coding-style guide, not a design pattern.
+- Coarse-Grained Lock (×1): **to the Inbox** as Coarse-Grained Lock (heisenbug): A named concurrency pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Code Complete (×1): not an answer: A book, not a design pattern.
+- Code Examples (×1): not an answer: Not a design pattern.
+- Code Examples C# (×1): not an answer: Not a design pattern.
+- Code Smells (×1): not an answer: A concept describing poor code, not a design pattern.
+- Collapse Hierarchy (×1): not an answer: It is a Fowler refactoring, not a GoF or pattern-language design pattern.
+- Combinator (×1): not an answer: Combinators are a functional-programming concept, not a named OO design pattern in the GoF catalogue.
+- Commander (×1): not an answer: Not a recognised pattern name; it appears to be a loose variant of the GoF Command pattern.
+- Comments (×1): not an answer: Code comments are not a design pattern.
+- Communities (×1): not an answer: Not a design pattern.
+- Component (×1): not an answer: A generic term used as a role in other patterns, not a named reusable pattern in its own right.
+- Composing Methods (×1): not an answer: Fowler's refactoring category for methods, not a design pattern.
+- Composite entity pattern (×1): the model's name 'Composite Entity' is already in the bank: A named J2EE pattern from Alur, Crupi and Malks's Core J2EE Patterns catalogue.
+- Composition filters (×1): not an answer: Composition Filters is an OO language model by Aksit, not a reusable design pattern.
+- Composition over inheritance (×1): not an answer: A design principle from the GoF introduction, not a named pattern.
+- Compute kernel (×1): not an answer: A GPU/parallel computing term, not an OO design pattern.
+- Concrete Table Inheritance (×1): **to the Inbox** as Concrete Table Inheritance (heisenbug): A named persistence mapping pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Concurrency pattern (×1): not an answer: A generic category, not a single named pattern.
+- Concurrency patterns (×1): not an answer: A generic category, not a single named pattern.
+- Content Index (×1): not an answer: A search or database index term, not a design pattern.
+- Content Usage Policy (×1): not an answer: A policy document, not a design pattern.
+- Converter (×1): not an answer: Not a named pattern in the GoF catalogue; it is closer to an Adapter variant.
+- Convolutional neural network (×1): not an answer: A machine-learning model architecture, not an OO design pattern.
+- Coplien (×1): not an answer: A person's surname (Jim Coplien), not a pattern.
+- Copy-on-write (×1): not an answer: An optimisation technique rather than a named OO design pattern from GoF or a pattern language.
+- Core J2EE Patterns (×1): not an answer: The title of a pattern catalogue book, not a single named pattern.
+- Couplers (×1): not an answer: Not a recognised design pattern.
+- Couplers Feature Envy (×1): not an answer: Feature Envy is a code smell, and the rest is not a pattern name.
+- Creational (×1): not an answer: A GoF classification category, not a single named pattern.
+- Creational Patterns (×1): not an answer: A GoF classification category, not a single named pattern.
+- Creational pattern (×1): not an answer: A category of patterns, not a single named pattern.
+- Creational patterns (×1): not an answer: A category of patterns, not a single named pattern.
+- Criticism of patterns (×1): not an answer: A critique of patterns, not a pattern.
+- Currying (×1): not an answer: A functional-programming technique, not an OO design pattern.
+- DAO Factory (×1): **to the Inbox** as DAO Factory (race): Data Access Object Factory is a named pattern in Core J2EE Patterns.
+- Data (×1): not an answer: Too generic to be a named design pattern.
+- Data Bus (×1): not an answer: Unsure it is a catalogued OO design pattern.
+- Data Class (×1): not an answer: A code smell, not a design pattern.
+- Data Clumps (×1): not an answer: A code smell, not a design pattern.
+- Database Session State (×1): **to the Inbox** as Database Session State (race): Named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Dead Code (×1): not an answer: A code smell, not a design pattern.
+- Debugging pattern (×1): not an answer: Vague term, not a named OO design pattern.
+- Debugging patterns (×1): not an answer: Vague term, not a named OO design pattern.
+- Decompose Conditional (×1): not an answer: A refactoring, not a design pattern.
+- Delegation (×1): **to the Inbox** as Delegation pattern (npe): Delegation is a named object-oriented design pattern, documented in references such as Wikipedia.
+- Delegation pattern (×1): already added to the Inbox earlier in this run: Delegation is a named object-oriented design pattern, documented in references such as Wikipedia.
+- Delivery (×1): not an answer: Not a design pattern.
+- Delphi (×1): not an answer: A programming language and IDE, not a design pattern.
+- Dependency inversion principle (×1): not an answer: A SOLID principle, not a design pattern.
+- Dependent Mapping (×1): **to the Inbox** as Dependent Mapping (heisenbug): Named object-relational behavioral pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Design Patterns (×1): not an answer: Refers to the field or book, not a specific pattern.
+- Design Patterns eBook (×1): not an answer: A book format, not a design pattern.
+- Design pattern (×1): not an answer: Generic term, not a specific named pattern.
+- Design patterns (×1): not an answer: Generic term, not a specific named pattern.
+- Dewey Decimal (×1): not an answer: A library classification system, not a design pattern.
+- Differentiated service (×1): not an answer: A network QoS model, not an object-oriented design pattern.
+- Disclosures (×1): not an answer: Not a design pattern; the word does not name any software design solution.
+- Discord (×1): not an answer: A chat application, not a design pattern.
+- Dispensables (×1): not an answer: A Fowler refactoring-catalogue code-smell category, not a design pattern.
+- Dispensables Comments (×1): not an answer: A code-smell label from refactoring literature, not a design pattern.
+- Dispose pattern (×1): **to the Inbox** as Dispose pattern (leak): Documented in Microsoft's .NET guidance as a named pattern for releasing unmanaged resources via IDisposable.
+- Distributed design patterns (×1): not an answer: A generic phrase, not a specific named pattern or catalogue.
+- Divergent Change (×1): not an answer: A Fowler code smell, not a design pattern.
+- Dmitry Zhart (×1): not an answer: A person's name, not a design pattern.
+- Douglas Schmidt (×1): not an answer: A person's name, not a design pattern.
+- Duplicate Code (×1): not an answer: A code smell, not a design pattern.
+- Duplicate Observed Data (×1): not an answer: A Fowler refactoring, not a design pattern.
+- Dylan (×1): not an answer: A programming language, not a design pattern.
+- ECS (×1): **to the Inbox** as Entity component system (leak): A named architectural design pattern for composing game and simulation objects from entities, components, and systems.
+- EJB Design Patterns (×1): not an answer: A book title, not a single named pattern or pattern language.
+- Effective Java (×1): not an answer: A programming book, not a design pattern.
+- Eiffel (×1): not an answer: A programming language, not a design pattern.
+- Embedded Value (×1): **to the Inbox** as Embedded Value (heisenbug): A named enterprise architecture pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Encapsulate Collection (×1): not an answer: A Fowler refactoring, not a design pattern.
+- Encapsulate Field (×1): not an answer: A Fowler refactoring, not a design pattern.
+- Engineering (×1): not an answer: A general discipline, not a design pattern.
+- English (×1): not an answer: A natural language, not a design pattern.
+- Enterprise Integration Patterns (×1): **to the Inbox** as Enterprise Integration Patterns (race): Hohpe and Woolf's published pattern language for messaging-based system integration.
+- Enterprise architecture framework (×1): not an answer: A governance framework such as TOGAF or Zachman, not a design pattern.
+- Entity component system (×1): already added to the Inbox earlier in this run: A named architectural design pattern for composing objects from entities, components, and systems.
+- Erich Gamma (×1): not an answer: A person (a GoF co-author), not a pattern.
+- Español (×1): not an answer: A language, not a design pattern.
+- Event-Based Asynchronous (×1): the model's name 'Event-based Asynchronous Pattern' is already in the bank: A named .NET design pattern documented by Microsoft for asynchronous operations.
+- Event-Driven Architecture (×1): not an answer: An architectural style, not an OO design pattern.
+- Event-based asynchronous (×1): the model's name 'Event-based Asynchronous Pattern' is already in the bank: A named .NET design pattern documented by Microsoft for asynchronous operations.
+- Exception chaining (×1): not an answer: An error-handling idiom, not a named design pattern.
+- Extract Class (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Extract Interface (×1): not an answer: A refactoring, not a design pattern.
+- Extract Method (×1): not an answer: A refactoring, not a design pattern.
+- Extract Subclass (×1): not an answer: A refactoring, not a design pattern.
+- Extract Superclass (×1): not an answer: A refactoring, not a design pattern.
+- Extract Variable (×1): not an answer: A refactoring, not a design pattern.
+- Fallback (×1): not an answer: A resilience technique without a clear named pattern entry in the accepted sources; unsure.
+- Fan-Out/Fan-In (×1): not an answer: A concurrency/dataflow technique, not clearly an OO design pattern; unsure.
+- Feature Envy (×1): not an answer: A code smell, not a design pattern.
+- Feature Toggle (×1): not an answer: A deployment technique, not clearly an OO design pattern; unsure.
+- Federated digital thread (×1): not an answer: Systems-engineering jargon, not a design pattern.
+- Filter (×1): not an answer: Too ambiguous to identify a specific named pattern; unsure.
+- Filterer (×1): not an answer: Not a named design pattern.
+- Foreign Key Mapping (×1): **to the Inbox** as Foreign Key Mapping (race): A named object-relational mapping pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Form Template Method (×1): **to the Inbox** as Form Template Method (heisenbug): A named presentation pattern in Fowler's Patterns of Enterprise Application Architecture, a variant of Template Method.
+- Fowler (×1): not an answer: A person (Martin Fowler), not a pattern.
+- Fragments (×1): not an answer: A UI/framework concept, not a named design pattern.
+- Français (×1): not an answer: A language, not a design pattern.
+- Function Composition (×1): not an answer: A functional-programming concept, not an OO design pattern.
+- Functor (×1): not an answer: A functional-programming abstraction, not a named OO design pattern from the GoF catalogue or a pattern language.
+- GND (×1): not an answer: Not a design pattern; it is an unrelated abbreviation.
+- GPU (×1): not an answer: Hardware, not a design pattern.
+- GRASP (×1): **to the Inbox** as GRASP (leak): A published set of named object-design patterns (General Responsibility Assignment Software Patterns) from Craig Larman.
+- Gabriel (×1): not an answer: Refers to Richard Gabriel, an author, not a pattern.
+- Gamma (×1): not an answer: Refers to Erich Gamma, a GoF author, not a pattern.
+- Gang of Four patterns (×1): not an answer: A collective name for the catalogue, not a single named pattern.
+- Generation gap (×1): **to the Inbox** as Generation Gap (race): A named design pattern from John Vlissides's Pattern Hatching for separating generated code from hand-written code.
+- Get the E-Book (×1): not an answer: A marketing phrase, not a pattern.
+- Go (×1): not an answer: A programming language, not a design pattern.
+- Grady Booch (×1): not an answer: A person, not a pattern.
+- Guard clause (×1): not an answer: A coding idiom, not a named pattern in the GoF catalogue or a pattern language.
+- Guttag (×1): not an answer: Refers to John Guttag, an author, not a pattern.
+- Hannemann & Kiczales (×1): not an answer: Refers to the authors of a paper on implementing GoF patterns, not a pattern.
+- Head–body pattern (×1): not an answer: Not confidently a named pattern from the GoF catalogue or a published pattern language.
+- Health Check (×1): **to the Inbox** as Health Check (leak): A named cloud and microservices design pattern (Health Endpoint Monitoring / Health Check API) in published pattern catalogues.
+- Helm (×1): not an answer: A Kubernetes package manager, not a design pattern.
+- Helper class (×1): not an answer: A generic code structure, not a named design pattern.
+- Hide Delegate (×1): not an answer: A Fowler refactoring, not a GoF pattern or pattern-language entry.
+- Hide Method (×1): not an answer: A refactoring, not a design pattern.
+- History of patterns (×1): not an answer: A topic, not a named pattern.
+- Holub (×1): not an answer: Refers to Allen Holub, an author, not a pattern.
+- Home (×1): not an answer: Not a design pattern.
+- How to refactor (×1): not an answer: A phrase about refactoring, not a named pattern.
+- IEEE (×1): not an answer: A standards body, not a design pattern.
+- ISBN (×1): not an answer: An International Standard Book Number, not a software design pattern.
+- Identity Field (×1): **to the Inbox** as Identity Field (race): A named object-relational pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Identity map pattern (×1): the model's name 'Identity Map' is already in the bank: A named object-relational pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Iglberger (×1): not an answer: A person's surname (Klaus Iglberger, C++ author), not a pattern.
+- Immutable (×1): not an answer: Immutability is a general property or idiom, not a named design pattern.
+- Implicit Lock (×1): not an answer: A synchronization concept, not a named design pattern.
+- Inappropriate Intimacy (×1): not an answer: A code smell from Fowler's refactoring catalogue, not a design pattern.
+- Inbox and outbox pattern (×1): **to the Inbox** as Transactional Inbox/Outbox (race): A named messaging pattern documented in Chris Richardson's microservices pattern catalogue.
+- Industrial experience with design patterns (×1): not an answer: A phrase about experience, not a named pattern.
+- Inheritance Mappers (×1): not an answer: Fowler's section heading for inheritance mapping patterns, not a single named pattern.
+- Initialization-on-demand holder idiom (×1): **to the Inbox** as Initialization-on-demand holder idiom (race): A named Java singleton idiom with a documented OO design solution.
+- Inline Class (×1): not an answer: A refactoring, not a design pattern.
+- Inline Method (×1): not an answer: A refactoring, not a design pattern.
+- Inline Temp (×1): not an answer: A refactoring, not a design pattern.
+- Insights (×1): not an answer: Not a named design pattern.
+- Interaction design pattern (×1): not an answer: A generic UX term, not a named pattern.
+- Interaction diagrams (×1): not an answer: UML diagrams, not design patterns.
+- Intercepting filter pattern (×1): the model's name 'Intercepting Filter' is already in the bank: A named J2EE pattern in the Core J2EE Patterns catalogue.
+- Interceptor (×1): **to the Inbox** as Interceptor (race): A named pattern in the POSA2 pattern language.
+- Interceptor pattern (×1): the model's name 'Interceptor' is **in the Inbox only: still rejected in play**: A named pattern in the POSA2 pattern language.
+- Interlocked (×1): not an answer: A .NET threading class, not a design pattern.
+- International (×1): not an answer: Not a named design pattern.
+- Introduce Assertion (×1): not an answer: A refactoring, not a design pattern.
+- Introduce Null Object (×1): not an answer: A refactoring that applies the Null Object pattern, not a pattern itself.
+- Inversion of control (×1): not an answer: A design principle rather than a named design pattern.
+- Israel (×1): not an answer: A country, not a design pattern.
+- JSP model 1 architecture (×1): not an answer: A web-page architecture style, not a named OO design pattern from the GoF catalogue or a published pattern language.
+- JSP model 2 architecture (×1): not an answer: An MVC-style web architecture, not clearly a GoF or pattern-language design pattern, so unsure.
+- Java (×1): not an answer: A programming language, not a design pattern.
+- Java Design Patterns (×1): not an answer: A title or resource collection, not a single named pattern.
+- JavaBeans (×1): not an answer: A Java component specification, not a design pattern.
+- Jim Coplien (×1): not an answer: A person (pattern author), not a pattern.
+- John Vlissides (×1): not an answer: A person (GoF co-author), not a pattern.
+- John Wiley & Sons (×1): not an answer: A publisher, not a pattern.
+- Johnson (×1): not an answer: A surname (GoF co-author Ralph Johnson), not a pattern.
+- Join (×1): not an answer: Not a named pattern on its own; too vague to count.
+- Join-pattern (×1): not an answer: A concurrency language construct from join calculus, not clearly a GoF or pattern-language design pattern, so unsure.
+- Kawasaki (×1): not an answer: A surname or unrelated term, not a design pattern.
+- Kent Beck (×1): not an answer: A person (pattern author), not a pattern.
+- Keynote Speech (×1): not an answer: A conference talk, not a design pattern.
+- Kiczales (×1): not an answer: A surname (Gregor Kiczales, AOP), not a pattern.
+- LCHH architecture (×1): not an answer: Not a recognised named pattern or architecture.
+- Large Class (×1): not an answer: A code smell (anti-pattern), not a reusable design solution.
+- Larman (×1): not an answer: A surname (Craig Larman, author of GRASP), not a pattern.
+- Layer Supertype (×1): **to the Inbox** as Layer Supertype (race): A named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Layered Architecture (×1): **to the Inbox** as Layered Architecture (npe): A named architectural pattern (Layers) in POSA's pattern language.
+- Lazy Class (×1): not an answer: A code smell (anti-pattern), not a reusable design solution.
+- Lazy Load (×1): **to the Inbox** as Lazy Load (leak): A named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Linda Rising (×1): not an answer: A person (pattern writer), not a pattern.
+- LinkedIn (×1): not an answer: A website, not a design pattern.
+- Liskov (×1): not an answer: Liskov Substitution Principle is a design principle, not a named design pattern.
+- Lisp (×1): not an answer: Lisp is a programming language, not a design pattern.
+- List of software anti-patterns (×1): not an answer: This is a list article, not a single pattern.
+- List of software architecture styles and patterns (×1): not an answer: This is a list article, not a single pattern.
+- List of software development philosophies (×1): not an answer: This is a list article, not a single pattern.
+- List of software engineering topics (×1): not an answer: This is a list article, not a single pattern.
+- Lock (×1): not an answer: A lock is a concurrency primitive, not a named GoF or pattern-language design pattern.
+- Lockable Object (×1): not an answer: Not a recognised named pattern in the GoF catalogue or a published pattern language.
+- Long Method (×1): not an answer: Long Method is a code smell, not a design pattern.
+- Long Parameter List (×1): not an answer: Long Parameter List is a code smell, not a design pattern.
+- Map (×1): not an answer: Map is a data structure, not a design pattern.
+- MapReduce (×1): not an answer: MapReduce is a distributed programming model, not an OO design pattern from GoF or a pattern language.
+- Mapper (×1): the model's name 'Data Mapper' is already in the bank: Data Mapper is a named enterprise pattern from Fowler's Patterns of Enterprise Application Architecture; the guess is a shortened form.
+- Marker (×1): not an answer: Too ambiguous on its own; the named pattern is Marker interface pattern.
+- Marker interface pattern (×1): **to the Inbox** as Marker interface pattern (leak): A named Java/OO design idiom listed among design patterns, though not in GoF.
+- Martin (×1): not an answer: A person's name, not a design pattern.
+- Martin Fowler (×1): not an answer: A person, not a design pattern.
+- Mastodon (×1): not an answer: Mastodon is a social network platform, not a design pattern.
+- Matrix multiplication (×1): not an answer: Matrix multiplication is a mathematical operation, not a design pattern.
+- McConnell (×1): not an answer: A person's name (Steve McConnell), not a design pattern.
+- Message Chains (×1): not an answer: Message Chains is a code smell, not a design pattern.
+- Message broker (×1): **to the Inbox** as Message Broker (race): Message Broker is a named pattern in Hohpe and Woolf's Enterprise Integration Patterns.
+- Messaging design pattern (×1): not an answer: Too generic; it names a family of patterns rather than one specific named pattern.
+- Meyer & Arnout (×1): not an answer: Authors' names, not a named design pattern.
+- Micro frontend (×1): not an answer: Micro frontends is an architectural style, not a GoF or pattern-language design pattern.
+- Microservices (×1): not an answer: A bare architectural style, not a specific named pattern.
+- Microservices API Gateway (×1): the model's name 'API Gateway' is already in the bank: Named pattern in Chris Richardson's microservices pattern language.
+- Microservices Aggregator (×1): **to the Inbox** as Aggregator (race): Named pattern in Chris Richardson's microservices pattern language.
+- Microservices Client-Side UI Composition (×1): **to the Inbox** as Client-Side UI Composition (heisenbug): Named pattern in Chris Richardson's microservices pattern language.
+- Microservices Distributed Tracing (×1): **to the Inbox** as Distributed Tracing (race): Named pattern in Chris Richardson's microservices pattern language.
+- Microservices Idempotent Consumer (×1): the model's name 'Idempotent Consumer' is already in the bank: Named messaging pattern from Hohpe's Enterprise Integration Patterns, also in the microservices pattern language.
+- Microservices Log Aggregation (×1): **to the Inbox** as Log Aggregation (race): Named pattern in Chris Richardson's microservices pattern language.
+- Microservices Messaging (×1): not an answer: Vague category label rather than a specific named pattern.
+- Microservices Pattern (×1): not an answer: Generic phrase, not a specific named pattern.
+- Microsoft Press (×1): not an answer: A publisher, not a design pattern.
+- Middle Man (×1): not an answer: A code smell from Fowler's refactoring catalogue, not a design pattern.
+- Mixin (×1): **to the Inbox** as Mixin (leak): Named OO reuse technique widely described as a design pattern in OO literature.
+- Mock object (×1): **to the Inbox** as Mock Object (leak): Named testing pattern from the xUnit Test Patterns and Mock Roles literature.
+- Model–view–adapter (×1): **to the Inbox** as Model–view–adapter (race): Named architectural pattern from the Taligent MVA paper, a published pattern.
+- Modular programming (×1): not an answer: A programming paradigm, not a named design pattern.
+- Module (×1): not an answer: Too generic; not a specific named pattern on its own.
+- Module pattern (×1): **to the Inbox** as Module pattern (leak): Named JavaScript design pattern popularised by Ben Cherry and Addy Osmani.
+- Monad (×1): not an answer: A functional-programming concept, not an OO design pattern.
+- Monolithic Architecture (×1): **to the Inbox** as Monolithic Architecture (leak): Named architecture pattern in Chris Richardson's microservices pattern language.
+- Move Field (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Move Method (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Multitier architecture (×1): not an answer: A general architecture style, not a named design pattern.
+- Multiton pattern (×1): **to the Inbox** as Multiton pattern (race): Named generalisation of the Singleton pattern, used in OO design literature.
+- Mute Idiom (×1): not an answer: Not a recognised named design pattern.
+- Mutex (×1): not an answer: A concurrency primitive, not a named OO design pattern.
+- Name (×1): not an answer: Generic word, not a design pattern.
+- National (×1): not an answer: Not a design pattern.
+- Non-virtual interface pattern (×1): **to the Inbox** as Non-Virtual Interface (race): Named C++ design idiom (NVI) from Herb Sutter's published writing, though obscure outside C++ circles.
+- Notification (×1): not an answer: Generic term, not a named pattern.
+- O'Reilly Media (×1): not an answer: Publisher, not a pattern.
+- OOPSLA (×1): not an answer: Conference, not a pattern.
+- Object pool pattern (×1): the model's name 'Object Pool' is already in the bank: Well-known named creational pattern in pattern literature for reusing expensive objects.
+- Object-oriented (×1): not an answer: Programming paradigm, not a pattern.
+- Observer or Publish/subscribe (×1): the model's name 'Observer' is already in the bank: Observer is a Gang of Four pattern; the publish/subscribe alternative is a related pattern-style name.
+- Onion Architecture (×1): not an answer: Architectural style from a blog post, not from the GoF catalogue or a published pattern language.
+- Organizing Data (×1): not an answer: Generic phrase, not a named pattern.
+- Other (×1): not an answer: Not a pattern name.
+- Other Smells (×1): not an answer: Refers to code smells, not a pattern.
+- Other patterns (×1): not an answer: Not a specific named pattern.
+- Oxford University Press (×1): not an answer: Publisher, not a pattern.
+- POSA2 (×1): not an answer: Book (Pattern-Oriented Software Architecture vol. 2), not a pattern.
+- Pages (×1): not an answer: Not a pattern.
+- Parameterize Method (×1): not an answer: Refactoring from Fowler's catalogue, not a GoF or pattern-language design pattern.
+- Partial Response (×1): not an answer: Not a recognised design pattern.
+- Pattern Languages of Programming (×1): not an answer: Conference/book series, not a pattern.
+- Pattern language (×1): not an answer: General concept, not a specific pattern.
+- Pattern theory (×1): not an answer: Concept from Alexander's theory, not a design pattern.
+- Pattern-Oriented Software Architecture (×1): not an answer: Book series title, not a pattern.
+- Patterns (×1): not an answer: Generic plural, not a specific pattern.
+- Patterns for Parallel Programming (×1): not an answer: Book title, not a pattern.
+- Patterns of Enterprise Application Architecture (×1): not an answer: This is a book title, not a named pattern.
+- Patterns of Software (×1): not an answer: This is a book title by Richard Gabriel, not a named pattern.
+- Paul Graham (×1): not an answer: This is a person, not a pattern.
+- Paul Graham's (×1): not an answer: This is a possessive form of a person's name, not a pattern.
+- Pedagogical patterns (×1): not an answer: This is a generic category of patterns, not a single named pattern.
+- People (×1): not an answer: This is a generic word, not a named pattern.
+- Pessimistic Offline Lock (×1): **to the Inbox** as Pessimistic Offline Lock (race): It is a named concurrency pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Peter Norvig (×1): not an answer: This is a person, not a pattern.
+- Photography (×1): not an answer: This is an unrelated subject, not a pattern.
+- Plugin (×1): not an answer: This is a general architecture term, not a specific named pattern in a catalogue.
+- Point of delivery (×1): not an answer: Unsure whether this is an established named pattern in a published catalogue.
+- Polling Pub/Sub (×1): not an answer: Not an established named pattern; it is a blend of terms.
+- Polski (×1): not an answer: This is the Polish language, not a pattern.
+- Portland Pattern Repository (×1): not an answer: This is a wiki site, not a pattern.
+- Português Brasileiro (×1): not an answer: This is the Brazilian Portuguese language, not a pattern.
+- Premium Content (×1): not an answer: This is a generic term, not a pattern.
+- Prentice–Hall (×1): not an answer: This is a publisher, not a pattern.
+- Preserve Whole Object (×1): **to the Inbox** as Preserve Whole Object (heisenbug): It is a named refactoring-style pattern from Kent Beck's Smalltalk Best Practice Patterns.
+- Primitive Obsession (×1): not an answer: This is a code smell, not a design pattern.
+- Principles (×1): not an answer: This is a generic word, not a named pattern.
+- Proactor (×1): **to the Inbox** as Proactor (race): It is a named asynchronous event-handling pattern in Pattern-Oriented Software Architecture Vol. 2.
+- Proactor pattern (×1): the model's name 'Proactor' is **in the Inbox only: still rejected in play**: It is a named asynchronous event-handling pattern in Pattern-Oriented Software Architecture Vol. 2.
+- Process patterns (×1): not an answer: This is a generic category, not a single named pattern.
+- Programming idiom (×1): not an answer: Idioms are language-level conventions, not named design patterns.
+- Promise (×1): **to the Inbox** as Promise (leak): It is a named concurrency pattern (futures and promises) widely cited in the pattern literature.
+- Property (×1): not an answer: No such named pattern in the GoF catalogue or a standard pattern language.
+- Provider model (×1): not an answer: A general architectural idea, not a named pattern from the GoF catalogue or a pattern language.
+- Publication date (×1): not an answer: A piece of metadata, not a design pattern.
+- Publication place (×1): not an answer: A piece of metadata, not a design pattern.
+- Publisher (×1): not an answer: The role in the Publish-Subscribe pattern, not a pattern name.
+- Publish–subscribe pattern (×1): the model's name 'Publish–Subscribe' is already in the bank: A named pattern in Buschmann et al.'s POSA pattern language.
+- Pull Up Field (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Pull Up Method (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Push Down Field (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Push Down Method (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Python (×1): not an answer: A programming language, not a design pattern.
+- Query Object (×1): **to the Inbox** as Query Object (leak): A named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Radar (×1): not an answer: Not a design pattern.
+- Ralph Johnson (×1): not an answer: A person, one of the GoF authors, not a pattern.
+- Rate Limiting (×1): not an answer: A cloud-architecture pattern, not a GoF or pattern-language design pattern, so unsure.
+- Reactor pattern (×1): the model's name 'Reactor' is already in the bank: A named event-handling pattern in the POSA2 pattern language.
+- Read Online (×1): not an answer: Not a design pattern.
+- Read-write lock (×1): **to the Inbox** as Readers–Writer Lock (leak): The usual name for the Readers–Writer Lock pattern in POSA2.
+- Readers–writer lock (×1): already added to the Inbox earlier in this run: A named concurrency pattern in the POSA2 pattern language.
+- Read–write lock (×1): already added to the Inbox earlier in this run: The usual name for the Readers–Writer Lock pattern in POSA2.
+- Record Set (×1): **to the Inbox** as Record Set (heisenbug): A named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Reentrant mutex (×1): not an answer: A locking primitive, not a named design pattern.
+- Refactoring (×1): not an answer: A practice from Fowler's book, not a design pattern.
+- Refactoring Course (×1): not an answer: Not a design pattern.
+- Refactorings (×1): not an answer: Refactorings from Fowler's catalogue, not design patterns.
+- Refused Bequest (×1): not an answer: A code smell from Fowler's refactoring catalogue, not a design pattern.
+- Remote Facade (×1): **to the Inbox** as Remote Facade (race): Named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Remove Control Flag (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Remove Middle Man (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Remove Parameter (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Remove Setting Method (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Rename Method (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Replace Temp with Query (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Retry (×1): **to the Inbox** as Retry (npe): Named retry pattern in Microsoft's published cloud design patterns catalogue.
+- Richard Helm (×1): not an answer: A person (GoF co-author), not a pattern.
+- Robert C. Martin (×1): not an answer: A person, not a pattern.
+- Robert Martin (×1): not an answer: A person, not a pattern.
+- Row Data Gateway (×1): **to the Inbox** as Row Data Gateway (race): Named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Row data gateway (×1): already added to the Inbox earlier in this run: Named pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Ruby (×1): not an answer: A programming language, not a design pattern.
+- Rule Engine (×1): not an answer: A general architectural concept, not a named pattern in the GoF or a published pattern language.
+- Rust (×1): not an answer: A programming language, not a design pattern.
+- SIGPLAN (×1): not an answer: An ACM special interest group, not a design pattern.
+- Safe Concurrency with Exclusive Ownership (×1): not an answer: Not a recognised named pattern in the GoF or a published pattern language.
+- Scheduled-task pattern (×1): not an answer: Not a recognised named pattern in the GoF or a published pattern language.
+- Scheduler (×1): not an answer: A generic component, not a named design pattern.
+- Scheduling (×1): not an answer: A generic concept, not a named design pattern.
+- Schmidt (×1): not an answer: A person (Douglas Schmidt, POSA co-author), not a pattern.
+- Self Encapsulate Field (×1): not an answer: A refactoring from Fowler's catalogue, not a design pattern.
+- Semaphore (×1): not an answer: A synchronisation primitive, not a design pattern.
+- Serialized Entity (×1): not an answer: Not a recognised named design pattern in the GoF catalogue or in Fowler's PoEAA.
+- Server Session State (×1): **to the Inbox** as Server Session State (race): Named pattern in Fowler's Patterns of Enterprise Application Architecture, a published pattern catalogue.
+- Service handler pattern (×1): not an answer: No established named pattern by this name in the standard catalogues.
+- Service locator pattern (×1): the model's name 'Service Locator' is already in the bank: Named pattern in Core J2EE Patterns and widely used in enterprise design.
+- Service-oriented architecture (×1): not an answer: An architectural style, not an object-oriented design pattern.
+- Shard (×1): not an answer: Refers to a data partition; the named pattern is Sharding, not Shard.
+- Sharding (×1): **to the Inbox** as Sharding (leak): Named pattern in Microsoft's cloud design pattern catalogue.
+- Shop Now! (×1): not an answer: A web button label, not a design pattern.
+- Shotgun Surgery (×1): not an answer: A code smell from Fowler's Refactoring, not a design solution.
+- Sierra (×1): not an answer: Not a design pattern.
+- Single-serving visitor pattern (×1): **to the Inbox** as Single Serving Visitor (race): Named variant of the Visitor pattern in the published visitor-pattern literature.
+- Skip to main content (×1): not an answer: A web accessibility link label, not a design pattern.
+- Smalltalk (×1): not an answer: A programming language, not a design pattern.
+- Snippets (×1): not an answer: Short code fragments, not a design pattern.
+- Software architectural model (×1): not an answer: A generic term, not a named pattern.
+- Software architecture pattern (×1): not an answer: A generic category, not a named pattern.
+- Software architecture style (×1): not an answer: A generic category, not a named pattern.
+- Software design pattern (×1): not an answer: A generic category, not a named pattern.
+- Software design patterns (×1): not an answer: A generic category, not a named pattern.
+- Software development methodology (×1): not an answer: A process framework, not a design pattern.
+- Software frameworks (×1): not an answer: A generic category, not a named pattern.
+- Spain (×1): not an answer: A country, not a design pattern.
+- Specification pattern (×1): the model's name 'Specification' is already in the bank: Named domain pattern from Evans and Fowler's Domain-Driven Design literature.
+- Speculative Generality (×1): not an answer: A code smell from Fowler's Refactoring, not a design pattern.
+- Store-passing style (×1): not an answer: A programming technique from functional style, not an OO design pattern.
+- Strangler fig pattern (×1): **to the Inbox** as Strangler Fig pattern (leak): Named migration pattern from Martin Fowler's writing and published cloud pattern catalogues, though it is architectural rather than strictly OO design.
+- Strongly typed identifier (×1): not an answer: A general technique, not a named pattern from any catalogue.
+- Structural (×1): not an answer: A category of GoF patterns, not a specific named pattern.
+- Structural Patterns (×1): not an answer: A category of GoF patterns, not a specific named pattern.
+- Structural pattern (×1): not an answer: A category of GoF patterns, not a specific named pattern.
+- Structural patterns (×1): not an answer: A category of GoF patterns, not a specific named pattern.
+- Subject (×1): not an answer: A participant role in the Observer pattern, not a pattern itself.
+- Substitute Algorithm (×1): not an answer: A refactoring from Fowler's Refactoring catalogue, not a design pattern.
+- Substitution failure is not an error (×1): not an answer: The C++ SFINAE principle, a language rule rather than a design pattern.
+- Swift (×1): not an answer: A programming language, not a design pattern.
+- Switch Statements (×1): not an answer: A code smell in Fowler's refactoring catalogue, not a design pattern.
+- Table Data Gateway (×1): **to the Inbox** as Table Data Gateway (race): Named data-access pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Table Inheritance (×1): not an answer: Not an exact pattern name; the catalogue names are Single, Class, and Concrete Table Inheritance.
+- Table data gateway (×1): already added to the Inbox earlier in this run: Named data-access pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Technical debt (×1): not an answer: A software development metaphor, not a design pattern.
+- Temporary Field (×1): not an answer: A code smell in Fowler's refactoring catalogue, not a design pattern.
+- Terms & Conditions (×1): not an answer: A legal document, not a design pattern.
+- Test double (×1): **to the Inbox** as Test Double (race): Named test pattern in Meszaros's xUnit Test Patterns catalogue.
+- Testing (×1): not an answer: A general activity, not a named design pattern.
+- The Hillside Group (×1): not an answer: The organisation that runs pattern-language conferences, not a pattern.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer phrase, not a design pattern.
+- Thoughtworks (×1): not an answer: A software consultancy, not a design pattern.
+- Thread-Pool Executor (×1): not an answer: A Java class name, not the name of a pattern; the pattern itself is Thread Pool, and the guess is too uncertain to accept.
+- Throttling (×1): **to the Inbox** as Throttling (leak): Named pattern in Microsoft's published cloud design pattern catalogue.
+- Transform View (×1): **to the Inbox** as Transform View (heisenbug): Named presentation pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Twin [ 24 ] (×1): not an answer: Looks like a citation marker, not a named design pattern.
+- Twin pattern (×1): not an answer: Unsure of any established Twin design pattern in the GoF catalogue or a published pattern language.
+- Two Step View (×1): **to the Inbox** as Two Step View (race): Named presentation pattern in Fowler's Patterns of Enterprise Application Architecture.
+- Type tunnel (×1): not an answer: Not a recognised design pattern.
+- TypeScript (×1): not an answer: A programming language, not a design pattern.
+- UI data binding (×1): not an answer: A general technique or concept rather than a specific named pattern in a catalogue.
+- United States (×1): not an answer: A country, not a design pattern.
+- Videos (×1): not an answer: Media, not a design pattern.
+- Visual Basic (×1): not an answer: A programming language, not a design pattern.
+- Vlissides (×1): not an answer: John Vlissides is a GoF co-author, a person rather than a pattern.
+- Ward Cunningham (×1): not an answer: A person, not a design pattern.
+- What is Refactoring (×1): not an answer: A question or concept, not a named design pattern.
+- What is a Pattern (×1): not an answer: A question, not a named design pattern.
+- When to refactor (×1): not an answer: A question or practice, not a named design pattern.
+- Wikidata (×1): not an answer: A knowledge base, not a design pattern.
+- Workflow pattern (×1): not an answer: Workflow patterns are a process-modelling catalogue, not OO design patterns, and the guess is generic.
+- Yale LUX (×1): not an answer: A library search system, not a design pattern.
+- aspect-oriented programming language (×1): not an answer: A kind of language or paradigm, not a named design pattern.
+- best practices (×1): not an answer: A generic concept, not a named design pattern.
+- business logic (×1): not an answer: A generic concept, not a named design pattern.
+- citation needed (×1): not an answer: A Wikipedia editing tag, not a design pattern.
+- connection pool (×1): **to the Inbox** as Connection Pool (leak): Named pooling pattern in the pattern-language literature, closely related to Object Pool.
+- information visualization (×1): not an answer: A field of study, not a design pattern.
+- loose coupling (×1): not an answer: A design principle, not a named reusable pattern.
+- software reuse (×1): not an answer: A general practice, not a named design pattern.
+- source code (×1): not an answer: Source code is a software artifact, not a named reusable design solution.
+- the original (×1): not an answer: This is a vague phrase, not a named design pattern from the GoF catalogue or a published pattern language.
+- user interface (×1): not an answer: A user interface is a product component, not a named object-oriented design pattern.
+- web design (×1): not an answer: Web design is a discipline, not a named reusable object-oriented design solution.

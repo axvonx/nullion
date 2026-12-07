@@ -145,6 +145,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/woman-in-computing.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:21 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (87): Kathleen McNulty, Lisa Su, Adele Goldstine, Ann Nicholson, Anne Trefethen, Anne-Marie Imafidon, Anne-Marie Kermarrec, Annie Easley, Augusta H. Teller, Beatrice Worsley, Bettina Speckmann, Carla P. Gomes, Carla Meninsky, Carol Reiley, Carol Shaw, Carole Goble, Casey Fiesler, Chieko Asakawa, Chrysanthi Avgerou, Christiane Floyd, Coraline Ada Ehmke, Donna Dubinsky, Elizabeth Feinler, Ellen Spertus, Enid Mumford, Eva Galperin, Evelyn Boyd Granville, Farida Bedwei, Frances Brazier, Frances Spence, Gertrude Blanch, Gladys West, Helen Hastie, Irma Wyman, Jacquelyn Ford Morie, Jane Hillston, Jean Bacon, Jeri Ellsworth, Jessie MacWilliams, Joëlle Coutaz, Kate Devlin, Kateryna Yushchenko, Kathleen Antonelli, Lixia Zhang, Liz Bacon, Lois Haibt, Lorinda Cherry, Lucia Specia, Lydia Kavraki, Maja Matarić, Manuela Veloso, Margaret Boden, Margaret Burnett, Margaret Masterman, Maria Petrou, Marlyn Meltzer, Mary Lee Woods, Mary Tsingou, Melanie Rieback, Meral Özsoyoğlu, Mirella Lapata, Montse Maritxalar, Muffy Calder, Nancy Leveson, Nicola Pellow, Noriko H. Arai, Patricia Selinger, Phyllis Fox, Ruchi Sanghvi, Ruth Aylett, Ruth M. Davis, Rózsa Péter, Sally Fincher, Sally Floyd, Shikoh Gitau, Sophie Vandebroek, Sue Sentance, Susan Hockey, Thelma Estrin, Ursula Martin, Xiaoyun Wang, Yoëlle Maarek, Julie Ann McCann, Karen Petrie, Lillian Achom, Lucy Joan Slater, Myra Wilson.
+- Folded into an existing answer as an alias (2): Frances Holberton -> Betty Holberton, Frances E. Allen -> Frances Allen.
+- Rejected to design/inbox-rejected/woman-in-computing.md: 1.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:13 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Steve Shirley (Same person as Stephanie Shirley (Steve is her nickname), so this is a duplicate alias.))
+
+- Accepted into their suggested tiers as (auto), no source names them (36): Audrey Tang, Lucy Sanders, Marissa Mayer, Michelle Simmons, Abigail Morrison, Lilith Wittmann, Alexandra Illmer Forsythe, Alicia Troncoso Lora, Allison Gardner, Amina Doumane, Ani Nenkova, Belén Clarisa Velutini, Bianca Schroeder, Catherine Kiguru, Christine Paulin-Mohring, Stephanie Shirley, Diana Vicezar, Elham Tabassi, Fatmah Baothman, Betty Snyder Holberton, Jennie Si, Julia Lawall, Latafat Gardashova, Latifa Al-Abdulkarim, Lourdes Muñoz Santamaría, Maja Vuković, Marie-France Sagot, Marine Carpuat, María Cecilia Rivara, Mihaela Ulieru, Nazanin Daneshvar, Nicola Dell, Petra Isenberg, Sara L. Uckelman, Sihem Amer-Yahia, Sister Mary Kenneth Keller.
+- Folded into an existing answer as an alias (2): Kay McNulty -> Kathleen Antonelli, Marlyn Wescoff -> Marlyn Meltzer.
+- Rejected to design/inbox-rejected/woman-in-computing.md: 1.
+- Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## woman-in-computing
 _Name a woman in computing_
 

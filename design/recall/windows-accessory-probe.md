@@ -1,0 +1,139 @@
+# Head-recall probe: windows-accessory (Name a program that came with Windows)
+
+Head (61 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 87% playable, bar 80%. All depths: 97 of 121 real probe answers are playable (80%); 0 only in the Inbox; 24 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- accessories and editors: Paintbrush, Object Packager, Private Character Editor, Imaging
+- bundled Store-era apps: Microsoft To Do, Skype, Xbox Game Bar, Reading List, Scan, Food & Drink
+- bundled games: Internet Backgammon, Internet Checkers, Internet Spades, Internet Reversi
+- communication and internet: Microsoft Chat, MSN Explorer, Personal Web Server
+- desktop gadgets and helpers: Windows Sidebar, Math Input Panel, 3D Pipes
+- multimedia: Voice Recorder
+- system utilities users run directly: Settings, System Monitor, QBasic
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Paintbrush (×1): **to the Inbox** as Paintbrush (race): Paint program bundled with Windows 3.x, the predecessor of MS Paint.
+- Object Packager (×1): **to the Inbox** as Object Packager (heisenbug): OLE packaging accessory bundled with Windows 3.x through XP.
+- Private Character Editor (×1): **to the Inbox** as Private Character Editor (heisenbug): Bundled font glyph editor (eudcedit) in Windows NT/XP and later.
+- Imaging (×1): **to the Inbox** as Imaging (heisenbug): Image viewer and annotation tool bundled with Windows 95/98/2000.
+- Internet Backgammon (×1): **to the Inbox** as Internet Backgammon (race): Online game bundled with Windows XP and Me.
+- Internet Checkers (×1): **to the Inbox** as Internet Checkers (race): Online game bundled with Windows XP and Me.
+- Internet Spades (×1): **to the Inbox** as Internet Spades (race): Online game bundled with Windows XP and Me.
+- Internet Reversi (×1): **to the Inbox** as Internet Reversi (race): Online game bundled with Windows XP and Me.
+- Microsoft Chat (×1): **to the Inbox** as Microsoft Chat (heisenbug): Comic Chat IRC client shipped with Internet Explorer and Windows 98.
+- MSN Explorer (×1): **to the Inbox** as MSN Explorer (race): MSN client bundled with Windows XP.
+- Personal Web Server (×1): **to the Inbox** as Personal Web Server (heisenbug): Optional web server component shipped on the Windows 98 CD.
+- Voice Recorder (×1): **to the Inbox** as Voice Recorder (leak): Windows 10 bundled app that replaced Sound Recorder.
+- Settings (×1): **to the Inbox** as Settings (npe): Bundled Settings app of Windows 8, 10 and 11.
+- System Monitor (×1): **to the Inbox** as System Monitor (race): Performance monitoring utility bundled with Windows 9x.
+- QBasic (×1): **to the Inbox** as QBasic (race): BASIC interpreter on the Windows 95 CD (OLDMSDOS) and MS-DOS.
+- Microsoft To Do (×1): **to the Inbox** as Microsoft To Do (leak): Bundled Store-era app, listed in the scope spec.
+- Skype (×1): **to the Inbox** as Skype (leak): Preinstalled with Windows 8 and 10.
+- Xbox Game Bar (×1): **to the Inbox** as Xbox Game Bar (leak): Built-in gaming overlay in Windows 10 and 11.
+- Reading List (×1): **to the Inbox** as Reading List (heisenbug): Bundled app in Windows 8.
+- Scan (×1): **to the Inbox** as Scan (heisenbug): Bundled scanning app in Windows 8 and later.
+- Food & Drink (×1): **to the Inbox** as Food & Drink (heisenbug): Bundled Bing app in Windows 8.
+- Windows Sidebar (×1): **to the Inbox** as Windows Sidebar (race): Gadget host program bundled with Windows Vista.
+- Math Input Panel (×1): **to the Inbox** as Math Input Panel (heisenbug): Handwriting math input accessory in Windows 7 and later.
+- 3D Pipes (×1): **to the Inbox** as 3D Pipes (race): Screensaver bundled with Windows NT, 95 and later.
+
+## Covered
+- Notepad
+- Paint
+- Calculator
+- WordPad
+- Snipping Tool
+- Sticky Notes
+- Character Map
+- Write
+- Paint 3D
+- Snip & Sketch
+- Cardfile
+- Minesweeper
+- Solitaire
+- FreeCell
+- Hearts
+- Space Cadet Pinball
+- Spider Solitaire
+- Reversi
+- Chess Titans
+- Mahjong Titans
+- Purble Place
+- InkBall
+- Microsoft Solitaire Collection
+- Internet Explorer
+- Microsoft Edge
+- Outlook Express
+- Windows Messenger
+- HyperTerminal
+- NetMeeting
+- Phone Dialer
+- Windows Mail
+- Telnet
+- Remote Desktop Connection
+- Windows Fax and Scan
+- Windows Messaging
+- Direct Cable Connection
+- Windows Address Book
+- Windows Media Player
+- Windows Movie Maker
+- Sound Recorder
+- Windows Media Center
+- Windows Photo Gallery
+- Groove Music
+- Windows Photo Viewer
+- Windows DVD Maker
+- Movies & TV
+- CD Player
+- Volume Control
+- Windows Picture and Fax Viewer
+- Media Player 6.4
+- Task Manager
+- File Explorer
+- Control Panel
+- Command Prompt
+- Registry Editor
+- Windows Terminal
+- PowerShell
+- Disk Defragmenter
+- ping
+- ipconfig
+- Disk Cleanup
+- ScanDisk
+- Backup
+- System Restore
+- Resource Monitor
+- System Configuration
+- Windows Defender
+- chkdsk
+- xcopy
+- robocopy
+- Program Manager
+- File Manager
+- Dr. Watson
+- DriveSpace
+- MS-DOS Editor
+- Mail
+- Calendar
+- Maps
+- Photos
+- Clock
+- Weather
+- Xbox
+- Microsoft Store
+- Cortana
+- Phone Link
+- Camera
+- People
+- OneDrive
+- Narrator
+- On-Screen Keyboard
+- Magnifier
+- Windows Calendar
+- Windows Speech Recognition
+- Clipboard Viewer
+- Windows Journal
+- Windows Easy Transfer
+- Utility Manager

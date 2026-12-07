@@ -3,7 +3,7 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 > Any named algorithm for multiplying integers, polynomials or matrices, including asymptotic and practical variants.
 
 ## Off-by-one
-- long multiplication | column multiplication | grade-school multiplication (auto)
+- long multiplication | column multiplication | grade-school multiplication | Schoolbook long multiplication (auto)
 
 ## Works on my machine
 - Harvey-van der Hoeven algorithm
@@ -14,11 +14,18 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Booth's algorithm | Booth's multiplication algorithm | Booth algorithm | Booth multiplication | Booth's multiplication | Booth recoding (auto)
 - Russian peasant multiplication | Russian peasant | peasant multiplication | Russian multiplication | doubling and halving (auto)
 
+## Memory leak
+- Trachtenberg system (auto)
+- Shift-and-add algorithm | Shift-and-add algorithms (auto)
+- Schönhage–Strassen (auto)
+- grid method (auto)
+
 ## Race condition
 - FOIL method | First Outer Inner Last (auto)
 - Montgomery multiplication (auto)
 - Schönhage–Strassen algorithm | Schönhage-Strassen algorithm (auto)
 - Napier's bones (auto)
+- Preparata–Sarwate algorithm (auto)
 
 ## Heisenbug
 - Comba multiplication | Comba method (auto)
@@ -71,6 +78,14 @@ id: multiplication-algorithm · domain: data-graphics-algorithms · status: appr
 - Chinese-remainder-theorem multiplication | CRT multiplication (auto)
 - Systolic array multiplier (auto)
 - CORDIC-based multiplication | CORDIC multiplication (auto)
+- Prosthaphaeresis (auto)
 
 ## Bit Flip
 - Genaille–Lucas rulers
+
+## Inbox
+- Harvey–Hoeven algorithm (suggested: heisenbug)
+- Mixed-level Toom–Cook (suggested: heisenbug)
+- Number-theoretic transform (suggested: leak)
+- FEE method (suggested: heisenbug)
+- Schönhage (suggested: race)

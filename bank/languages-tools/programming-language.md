@@ -24,7 +24,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Haskell
 - Lisp
 - Fortran
-- COBOL
+- COBOL | Flexus COBOL
 - Lua | Lua language (auto)
 - BASIC | BASIC programming language | Beginners’ All-purpose Symbolic Instruction Code | Symbolic Instruction Code | BASIC Programming (auto)
 - assembly language | assembly | asm | assembler language | assembly code (auto)
@@ -101,6 +101,7 @@ id: programming-language · domain: languages-tools · status: approved
 - Bend (auto)
 - ColdFusion (auto)
 - Luau | Roblox Lua (auto)
+- Visual Basic (auto)
 
 ## Memory leak
 - Erlang
@@ -112,7 +113,7 @@ id: programming-language · domain: languages-tools · status: approved
 - PL/SQL | Procedural Language/Structured Query Language (auto)
 - Scilab (auto)
 - QBasic (auto)
-- REXX | Restructured Extended Executor (auto)
+- REXX | Restructured Extended Executor | ooRexx (auto)
 - XQuery (auto)
 - Apache Ant | Ant (auto)
 - AutoIt (auto)
@@ -471,6 +472,9 @@ id: programming-language · domain: languages-tools · status: approved
 - High Level Assembly | HLA | High Level Assembler (auto)
 - HolyC (auto)
 - Dark | Darklang (auto)
+- UniComal (auto)
+- WinBatch (auto)
+- Grasshopper (auto)
 
 ## Heisenbug
 - BCPL
@@ -1881,6 +1885,14 @@ id: programming-language · domain: languages-tools · status: approved
 - Actor-Based Concurrent Language | ABCL (auto)
 - Artemis (auto)
 - Easy Programming Language | kobo programming language | kobo | Kid’s Programming Language (auto)
+- ALAN (auto)
+- RPL/2 (auto)
+- SPITBOL (auto)
+- LLL (auto)
+- LIFE (auto)
+- Bigwig | The <bigwig> Project (auto)
+- Elf | The Elf Meta-Language (auto)
+- cT | The cT Programming Language Archives (auto)
 
 ## Bit Flip
 - Plankalkül | plankalkul
@@ -1888,15 +1900,17 @@ id: programming-language · domain: languages-tools · status: approved
 
 ## Inbox
 - DAX (suggested: leak)
-- Grasshopper (suggested: race)
 - LIL (suggested: heisenbug)
-- LLL (suggested: heisenbug)
 - Maxima (suggested: race)
 - SPL (suggested: leak)
-- YQL (suggested: heisenbug)
 - LETA (AI assistant) | Leta CAI Technology | LETA legal AI (suggested: heisenbug)
 - ARTEMIS (pentest platform) | ARTEMIS CAI | ARTEMIS Hunt Reveal Strike | Scanope (suggested: heisenbug)
 - AEGIS (SIEM platform) | AEGIS CAI | AEGIS SOC (suggested: heisenbug)
 - Notify Hub (messaging gateway) | Notify Hub CAI (suggested: heisenbug)
 - IRIS (AI orchestrator) | IRIS CAI (suggested: heisenbug)
 - JANUS (AI control threshold) | CAI JANUS | JANUS CAI | JANUS prompt firewall (suggested: heisenbug)
+- NeoBook (suggested: heisenbug)
+- Business Rules! (suggested: heisenbug)
+- CORN | CORN Programming language (suggested: heisenbug)
+- Phantom | Phantom Home Page (suggested: heisenbug)
+- elastiC World (suggested: heisenbug)

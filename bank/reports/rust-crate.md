@@ -1041,3 +1041,10 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/rust-crate.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:23 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (12): ar, bv, bw, bx, by, bz, c0, c1, c2, c3, c4, db-dump.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/rust-crate.md: 1.
+- Left for you in the Inbox: 43 (43 unsure, 0 titles to name, 0 clash with a tiered name).

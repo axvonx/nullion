@@ -1,0 +1,1806 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## hispanic-latino-computing-pioneer · Name a Hispanic or Latino computing pioneer
+- 1991– present · ×1
+- 2016–present · ×1
+- 2Slimey · ×1
+- 51-star flag · ×1
+- A. B. Quintanilla III · ×1
+- APA International Humanitarian Award · ×1
+- ASL · ×1
+- ATF · ×1
+- AZ · ×1
+- Abortion · ×1
+- Adelita Grijalva · ×1
+- Adolfo Fernández Cavada · ×1
+- Adolfo Figueroa-Viñas · ×1
+- Adriano Espaillat · ×1
+- Advanced Micro Devices · ×1
+- Affluence · ×1
+- Afghan · ×1
+- African · ×1
+- African American · ×1
+- African Americans · ×1
+- African-American · ×1
+- African-American Jews · ×1
+- Afroboricua · ×1
+- Aging · ×1
+- Agriculture · ×1
+- Agriculture commissioner · ×1
+- Agustín Stahl · ×1
+- Air Force · ×1
+- Albania · ×1
+- Albanian · ×1
+- Albert Hammond Jr · ×1
+- Albita Rodríguez · ×1
+- Alexander Argüelles · ×1
+- Alexandria · ×1
+- Alexandria Ocasio-Cortez · ×1
+- Alfonso Gomez-Rejon · ×1
+- Alfredo Quiñones-Hinojosa · ×1
+- Algerian · ×1
+- Algerian computer scientists · ×1
+- Ali · ×1
+- Ali Guarneros Luna · ×1
+- Amber L. Hollibaugh · ×1
+- Ambrosio José Gonzales · ×1
+- America's Next Top Model · ×1
+- American Century · ×1
+- American Chemical Society · ×1
+- American Civil War · ×1
+- American Dream · ×1
+- American English · ×1
+- American Psychological Association · ×1
+- American Red Cross · ×1
+- American Revolution · ×1
+- American Revolution War · ×1
+- American Southwest · ×1
+- American computer scientists · ×1
+- American frontier · ×1
+- Americana · ×1
+- Amish · ×1
+- Amri Hernandez-Pellerano · ×1
+- Amri Hernández-Pellerano · ×1
+- Anacani · ×1
+- Andrew Jolivétte · ×1
+- Angel G. Luévano · ×1
+- Angel M. Marchand · ×1
+- Anglo-Americans · ×1
+- Angolan · ×1
+- Anjelica Gonzalez · ×1
+- Anna Paulina Luna · ×1
+- Anthony D'Esposito · ×1
+- Anti-Americanism · ×1
+- Antiguan and Barbudan · ×1
+- Antonia Coello Novello · ×1
+- Antonio A. Mignucci-Giannoni · ×1
+- Antonio Fernós-Isern · ×1
+- Antonio Martínez · ×1
+- Antonio Villaraigosa · ×1
+- Antonio de la Torre · ×1
+- Appalachian · ×1
+- Aquatic · ×1
+- Arab · ×1
+- Aracely Quispe Neira · ×1
+- Archbishop · ×1
+- Architecture · ×1
+- Arecibo Observatory · ×1
+- Argentina · ×1
+- Argentine · ×1
+- Argentine American · ×1
+- Argentine Americans · ×1
+- Argentine computer scientists · ×1
+- Ariel Lugo · ×1
+- Arkansas · ×1
+- Armed Forces · ×1
+- Armed Forces Army · ×1
+- Armenian · ×1
+- Army · ×1
+- Army Dental Corps · ×1
+- Articles of Confederation · ×1
+- Articles of Confederation Perpetual Union · ×1
+- Artificial intelligence researchers by nationality · ×1
+- Asian · ×1
+- Asian Americans · ×1
+- Asian Hispanic and Latino Americans · ×1
+- Assassination of John F. Kennedy · ×1
+- Associate Justices · ×1
+- Association of Hispanic Arts · ×1
+- Assyrian · ×1
+- Atlanta · ×1
+- Atlanta Silverbacks · ×1
+- Atlético Morelia · ×1
+- Attack on Pearl Harbor · ×1
+- Attack on Pearl Harbor World War II · ×1
+- Attorney general · ×1
+- Auditor/Comptroller · ×1
+- Augie & Margo Rodriguez · ×1
+- Augusto Rodríguez · ×1
+- Australia · ×1
+- Australian · ×1
+- Australian computer scientists · ×1
+- Austria · ×1
+- Austrian · ×1
+- Austrian computer scientists · ×1
+- Automotive industry · ×1
+- Aventura · ×1
+- Aviation · ×1
+- Azerbaijan · ×1
+- Azerbaijani · ×1
+- Azerbaijani computer scientists · ×1
+- Añasco · ×1
+- B-Real · ×1
+- Babel · ×1
+- Bahamian · ×1
+- Baldemar Velasquez · ×1
+- Baloch · ×1
+- Bangladesh · ×1
+- Bangladeshi · ×1
+- Bangladeshi computer scientists · ×1
+- Banking · ×1
+- Barbadian · ×1
+- Bashalde · ×1
+- Basque · ×1
+- Battery · ×1
+- Bay of Pigs Invasion · ×1
+- Bayamón · ×1
+- Before 1890 · ×1
+- Before 1890 1890–1945 1946–1991 1991– present · ×1
+- Belarusian · ×1
+- Belarusian computer scientists · ×1
+- Belgian · ×1
+- Belgian computer scientists · ×1
+- Belizean · ×1
+- Bengali · ×1
+- Beninese · ×1
+- Benjamin Alire Sáenz · ×1
+- Berber · ×1
+- Bermudian · ×1
+- Bhutanese · ×1
+- Big Pun · ×1
+- Bill of Rights · ×1
+- Bill of Rights civil liberties · ×1
+- Biochemistry Laboratory · ×1
+- Biography portal · ×1
+- Biology · ×1
+- Birth control · ×1
+- Bishop · ×1
+- Bissau-Guinean · ×1
+- Black Hispanic and Latino Americans · ×1
+- Blanco 4m · ×1
+- Blaxican · ×1
+- Bolivian · ×1
+- Bolivian American · ×1
+- Bolivian Americans · ×1
+- Bosnian · ×1
+- Brazil · ×1
+- Brazilian · ×1
+- Brazilian American · ×1
+- Brazilian Americans · ×1
+- Brazilian computer scientists · ×1
+- Britain · ×1
+- Britain England · ×1
+- British · ×1
+- British computer scientists · ×1
+- Brokeback Mountain · ×1
+- Brooklyn · ×1
+- Bulgarian · ×1
+- Burmese · ×1
+- By country or region · ×1
+- By event · ×1
+- By nationality · ×1
+- By occupation · ×1
+- By period · ×1
+- By sector · ×1
+- By sector Agriculture · ×1
+- By topic · ×1
+- Byzantine Empire · ×1
+- C.D. Guadalajara · ×1
+- CBP · ×1
+- CBP USBP · ×1
+- CERN · ×1
+- CIA · ×1
+- CMS experiment · ×1
+- CNN · ×1
+- COVID-19 pandemic · ×1
+- Cabinet · ×1
+- Cajun · ×1
+- California · ×1
+- California State University · ×1
+- Californio · ×1
+- Cambodian · ×1
+- Cameroonian · ×1
+- Canada · ×1
+- Canadian · ×1
+- Canadian computer scientists · ×1
+- Canarian · ×1
+- Candice Michelle · ×1
+- Capital punishment · ×1
+- Capitol Police · ×1
+- Caribbean · ×1
+- Carlos A. Giménez · ×1
+- Carlos Albizu Miranda · ×1
+- Carlos Albizu University · ×1
+- Carlos Bocanegra · ×1
+- Carlos Del Castillo · ×1
+- Carlos E. Chardón · ×1
+- Carlos I. Noriega · ×1
+- Carlos López Estrada · ×1
+- Carmen Contreras-Bozak · ×1
+- Carmen Dominicci · ×1
+- Carmen M. Pursifull · ×1
+- Carolina Herrera · ×1
+- Carolina RailHawks · ×1
+- Case Western · ×1
+- Catalan · ×1
+- Category · ×1
+- Category:American scientists · ×1
+- Category:American scientists by state or territory · ×1
+- Category:American women scientists · ×1
+- Category:Hispanic and Latino American scientists · ×1
+- Category:People by occupation · ×1
+- Category:Scientists by field and nationality · ×1
+- Catherine Cortez Masto · ×1
+- Catherine Espaillat · ×1
+- Cayey · ×1
+- Cedric Bixler-Zavala · ×1
+- Celia Alvarez Muñoz · ×1
+- Central · ×1
+- Central Intelligence Agency · ×1
+- Cesar A. Perales · ×1
+- Chamorros · ×1
+- Charlie Valencia · ×1
+- Charlie Villanueva · ×1
+- Charter · ×1
+- Chavo Guerrero Jr · ×1
+- Chayanne · ×1
+- Chi Chi Rodriguez · ×1
+- Chicano · ×1
+- Chicano Blaxican · ×1
+- Chicano Movement · ×1
+- Chief Justice · ×1
+- Chief justices · ×1
+- Chile · ×1
+- Chilean · ×1
+- Chilean American · ×1
+- Chilean Americans · ×1
+- Chilean computer scientists · ×1
+- China · ×1
+- China inventions · ×1
+- Chinese · ×1
+- Chinese computer scientists · ×1
+- Christian Jimenez · ×1
+- Christianne Meneses Jacobs · ×1
+- Christina Aguilera · ×1
+- Christina Hernández · ×1
+- Christina Milian · ×1
+- Christopher Badano · ×1
+- Christopher Columbus · ×1
+- Christopher Loria · ×1
+- Christy Turlington · ×1
+- Ciencia Puerto Rico · ×1
+- Cinema · ×1
+- Cinema Major film studios · ×1
+- Cities · ×1
+- City commission government · ×1
+- City council · ×1
+- City manager · ×1
+- Civil War · ×1
+- Civil rights movement 1865–1896 · ×1
+- Civil service · ×1
+- Classification · ×1
+- Claudia Benitez-Nelson · ×1
+- Clerk · ×1
+- Climate change · ×1
+- Coast Guard · ×1
+- Coco Lopez · ×1
+- Coconut industry · ×1
+- Code of Federal Regulations · ×1
+- Cold War · ×1
+- Cold War Korean War · ×1
+- Colombia · ×1
+- Colombian · ×1
+- Colombian American · ×1
+- Colombian Americans · ×1
+- Colonial era · ×1
+- Colonial era Stamp Act Congress · ×1
+- Colorado · ×1
+- Columbia · ×1
+- Columbia University · ×1
+- Communications · ×1
+- Communities · ×1
+- Communities with Latino majority · ×1
+- Companies · ×1
+- Comparison of governments · ×1
+- Computer scientists by country · ×1
+- Computer scientists from Mexico · ×1
+- Computer specialists by nationality · ×1
+- Confederate Army · ×1
+- Confederation period · ×1
+- Congolese · ×1
+- Congressional Budget Office · ×1
+- Congressional Hispanic Caucus · ×1
+- Congressional Hispanic Conference · ×1
+- Conquistador · ×1
+- Conquistadores · ×1
+- Conquistadors · ×1
+- Consolidated city-county · ×1
+- Constitution · ×1
+- Constitution drafting and ratification · ×1
+- Constitution federalism · ×1
+- Contiguous United States · ×1
+- Continental Association · ×1
+- Continental Congress · ×1
+- Coptic · ×1
+- Cornish · ×1
+- Corruption · ×1
+- Corsican immigration to Puerto Rico · ×1
+- Cossack · ×1
+- Costa Rican American · ×1
+- Costa Rican Americans · ×1
+- Coterminous municipality · ×1
+- Cotton industry · ×1
+- Council–manager government · ×1
+- Countries portal · ×1
+- County · ×1
+- County executive · ×1
+- County police departments · ×1
+- Courts of appeals · ×1
+- Courts of appeals list of judges · ×1
+- Cretaceous-Tertiary extinction event · ×1
+- Crime · ×1
+- Crime incarceration · ×1
+- Cristina Saralegui · ×1
+- Criticism of government · ×1
+- Croatia · ×1
+- Croatian · ×1
+- Crossing Borders · ×1
+- Crossover Dreams · ×1
+- Crypto-Judaism · ×1
+- Cuauhtemoc Blanco · ×1
+- Cuba · ×1
+- Cuban · ×1
+- Cuisine · ×1
+- Cultural diversity in Puerto Rico · ×1
+- Culture · ×1
+- Currency · ×1
+- Cynthia de las Fuentes · ×1
+- Cypriot · ×1
+- Czech · ×1
+- Czech Republic · ×1
+- Czech computer scientists · ×1
+- Cóbana Negra · ×1
+- D.C. National Guard · ×1
+- DEA · ×1
+- DJ Kane · ×1
+- DNA · ×1
+- Dance · ×1
+- Daniel Hernandez · ×1
+- Danish · ×1
+- Danish Dominican Dominiquais Dutch Dutch West Indian · ×1
+- Danish computer scientists · ×1
+- Dawn of the Dead · ×1
+- Declaration of Independence · ×1
+- Deftones · ×1
+- Democratic · ×1
+- Democratic National Committee · ×1
+- Democratic backsliding · ×1
+- Demographic · ×1
+- Demographics · ×1
+- Denmark · ×1
+- Development · ×1
+- Devendra Banhart · ×1
+- Diego E. Hernández · ×1
+- Diego R. Solís · ×1
+- Diplomatic Security · ×1
+- Director of National Intelligence · ×1
+- Disability · ×1
+- Discoveries · ×1
+- Discoveries chemistry · ×1
+- Discrimination · ×1
+- Discrimination affirmative action · ×1
+- District attorney · ×1
+- District attorney list · ×1
+- District courts · ×1
+- District courts / Territorial courts list of courts · ×1
+- Dominican · ×1
+- Dominican American · ×1
+- Dominican Americans · ×1
+- Dominiquais · ×1
+- Dr. Juan A. Rivero Zoo · ×1
+- Driving · ×1
+- Dryden Flight Research Center · ×1
+- Dutch · ×1
+- Dutch West Indian · ×1
+- Dutch computer scientists · ×1
+- Earthquakes · ×1
+- East Coast · ×1
+- Eastern · ×1
+- Economic · ×1
+- Economic issues · ×1
+- Economic issues affluence · ×1
+- Economy · ×1
+- Ecuadorian · ×1
+- Ecuadorian American · ×1
+- Ecuadorian Americans · ×1
+- Ecuadorian Egyptian English Equatoguinean Eritrean Estonian · ×1
+- Edgar Eduardo Castillo · ×1
+- Eduardo Santiago Delpín · ×1
+- Education · ×1
+- Education attainment · ×1
+- Educational attainment · ×1
+- Edward James Olmos · ×1
+- Egypt · ×1
+- Egyptian · ×1
+- Egyptian computer scientists · ×1
+- Egyptian cotton · ×1
+- El Paso · ×1
+- Elections · ×1
+- Elections Electoral College · ×1
+- Electoral College · ×1
+- Elias Gabriel Galvan · ×1
+- Elisa Marina Alvarado · ×1
+- Elizabeth Avellán · ×1
+- Elizabeth Vargas · ×1
+- Elmelindo Rodrigues Smith · ×1
+- Elsa Salazar Cade · ×1
+- Enectalí Figueroa-Feliciano · ×1
+- Energy · ×1
+- Energy policy · ×1
+- England · ×1
+- English · ×1
+- Environment · ×1
+- Environmental issues · ×1
+- Environmental issues Environmental movement · ×1
+- Environmental movement · ×1
+- Equatoguinean · ×1
+- Eritrean · ×1
+- Ernesto Gonzalez · ×1
+- Estelle Anna Lewis · ×1
+- Estonian · ×1
+- Estonian computer scientists · ×1
+- Ethiopian computer scientists · ×1
+- European Space Agency · ×1
+- Executive · ×1
+- Executive Office · ×1
+- Executive departments · ×1
+- Explorer mission · ×1
+- Exports · ×1
+- External videos · ×1
+- Extreme points · ×1
+- FBI · ×1
+- Fabolous · ×1
+- Family · ×1
+- Faroese · ×1
+- Fashion · ×1
+- Fat Joe · ×1
+- Federal · ×1
+- Federal District · ×1
+- Federal Reserve System · ×1
+- Federal budget · ×1
+- Federal holidays · ×1
+- Federal law enforcement agencies · ×1
+- Federal law enforcement agencies ATF · ×1
+- Federalist Era · ×1
+- Federally recognized Alaska Native tribes · ×1
+- Federally recognized tribes · ×1
+- Federico Fernández Cavada · ×1
+- Felix Soto Toro · ×1
+- Feminist Movement · ×1
+- Fergie · ×1
+- Fermín Tangüis · ×1
+- Fernando Cabrera · ×1
+- Fernando Caldeiro · ×1
+- Fernando E. Rodríguez Vargas · ×1
+- Fernando López Tuero · ×1
+- Fijian · ×1
+- Filipino · ×1
+- Financial position · ×1
+- Finnish · ×1
+- Finnish computer scientists · ×1
+- Flag · ×1
+- Flag list · ×1
+- Floridanos · ×1
+- Folklore · ×1
+- Food safety · ×1
+- Foreign relations · ×1
+- Foreign relations foreign policy · ×1
+- Founding Fathers · ×1
+- France · ×1
+- France A. Córdova · ×1
+- Francisco García · ×1
+- Francisco Goldman · ×1
+- Franck de Las Mercedes · ×1
+- Franklin Chang-Diaz · ×1
+- Fray Angelico Chavez · ×1
+- Frederick Lois Riefkohl · ×1
+- French · ×1
+- French Polynesian · ×1
+- French computer scientists · ×1
+- French immigration to Puerto Rico · ×1
+- French-Canadian · ×1
+- Frisian · ×1
+- From Dusk till Dawn · ×1
+- Fula · ×1
+- Fusarium vasinfectum · ×1
+- Fuzhou · ×1
+- Félix Enríquez Alcalá · ×1
+- G-Unit · ×1
+- Gabonese · ×1
+- Gabriel Traversari · ×1
+- Gabrieleño · ×1
+- Galician · ×1
+- Gambian · ×1
+- Garifuna · ×1
+- Genaro Hernandez · ×1
+- Geography · ×1
+- George A. Romero · ×1
+- George Santayana · ×1
+- Georgina Garcia Riedel · ×1
+- Geovanny Vicente · ×1
+- Gerard Roland Vela · ×1
+- German · ×1
+- German computer scientists · ×1
+- German immigration to Puerto Rico · ×1
+- Germany · ×1
+- Ghanaian · ×1
+- Ghanaian computer scientists · ×1
+- Giannina Braschi · ×1
+- Gilbert Melendez · ×1
+- Gilberto Santa Rosa · ×1
+- Gilded Age · ×1
+- Girlicious · ×1
+- Giselle Fernández · ×1
+- Glenn Research Center · ×1
+- Goddard Space Flight Center · ×1
+- Government Accountability Office · ×1
+- Government Publishing Office · ×1
+- Government of Puerto Rico · ×1
+- Governor · ×1
+- Governor list · ×1
+- Governor of Maryland · ×1
+- Governor of Nevada · ×1
+- Governor of New Mexico · ×1
+- Grammy · ×1
+- Great Depression · ×1
+- Great Plains · ×1
+- Great Recession · ×1
+- Greece · ×1
+- Greek · ×1
+- Greek computer scientists · ×1
+- Greenhouse gas emissions by the United States · ×1
+- Greenlandic · ×1
+- Grenadian · ×1
+- Groo the Wanderer · ×1
+- Gualberto Ruaño · ×1
+- Guatemalan · ×1
+- Guatemalan American · ×1
+- Guatemalan Americans · ×1
+- Guatemalan computer scientists · ×1
+- Guillermina Lozano · ×1
+- Guillermo Linares · ×1
+- Guillermo Rigondeaux · ×1
+- Guinean · ×1
+- Gujarati · ×1
+- Gulf · ×1
+- Gulf War · ×1
+- Gun politics · ×1
+- Gustavo C. Garcia · ×1
+- Gustavo Santaolalla · ×1
+- Guyanese · ×1
+- HI-SEAS · ×1
+- Haitian · ×1
+- Hakka · ×1
+- Hale–Bopp Comet · ×1
+- Halifax Resolves · ×1
+- Hampton · ×1
+- Hawaiian home land · ×1
+- Health · ×1
+- Health Aging · ×1
+- Health care finance · ×1
+- Health care finance Health insurance costs · ×1
+- Health care prices · ×1
+- Health insurance · ×1
+- Health insurance costs · ×1
+- Healthcare · ×1
+- Healthcare Abortion · ×1
+- Hector P. Garcia · ×1
+- Helen Arteaga Landaverde · ×1
+- Helen Rodríguez Trías · ×1
+- Helen Rodríguez-Trías · ×1
+- Hispanic · ×1
+- Hispanic and Latino · ×1
+- Hispanic and Latino Admirals in the United States Navy · ×1
+- Hispanic and Latino American physicists · ×1
+- Hispanic and Latino American social scientists · ×1
+- Hispanic and Latino American women scientists · ×1
+- Hispanic and Latino American writers · ×1
+- Hispanic and Latino Americans · ×1
+- Hispanics and Latinos in the American Civil War · ×1
+- Hispanics and Latinos in the United States Air Force · ×1
+- Hispanics and Latinos in the United States Coast Guard · ×1
+- Hispanics and Latinos in the United States Marine Corps · ×1
+- Hispanics and Latinos in the United States Navy · ×1
+- Hispanos · ×1
+- Historic inventions · ×1
+- Historic inventions Sub-Saharan African · ×1
+- History of Mexican Americans · ×1
+- History of United States patent law · ×1
+- History of women in Puerto Rico · ×1
+- Hmong · ×1
+- Hoklo · ×1
+- Holidays · ×1
+- Holidays Federal holidays · ×1
+- Homelessness · ×1
+- Homeownership · ×1
+- Honduran · ×1
+- Honduran American · ×1
+- Honduran Americans · ×1
+- Hongkonger · ×1
+- Hospice care · ×1
+- House of Representatives · ×1
+- House of Representatives current members · ×1
+- Household income · ×1
+- Housing · ×1
+- Human rights · ×1
+- Humbert Roque Versace · ×1
+- Hungarian · ×1
+- Hungarian computer scientists · ×1
+- Hunger · ×1
+- Hutchinson · ×1
+- Héctor Andrés Negroni · ×1
+- Héctor Santiago-Colón · ×1
+- IBF · ×1
+- ICE · ×1
+- Ibibio · ×1
+- Icelandic · ×1
+- Icelandic computer scientists · ×1
+- Ideologies · ×1
+- Ideologies Anti-Americanism · ×1
+- Igbo · ×1
+- Immigrant health care · ×1
+- Immigration · ×1
+- Immigration illegal · ×1
+- Imperial presidency · ×1
+- Imperialism · ×1
+- Income inequality · ×1
+- Independent Spirit John Cassavetes Award · ×1
+- Independent agencies · ×1
+- Independent city · ×1
+- India · ×1
+- Indian · ×1
+- Indian Wars · ×1
+- Indian computer scientists · ×1
+- Indian reservation · ×1
+- Indian reservation list · ×1
+- Indian reservations · ×1
+- Indigenous languages · ×1
+- Indigenous languages of Latin America · ×1
+- Indo-Caribbean · ×1
+- Indo-Fijian · ×1
+- Indonesia · ×1
+- Indonesian · ×1
+- Indonesian computer scientists · ×1
+- Indus Valley · ×1
+- Information theorists by nationality · ×1
+- Ingrid Montes · ×1
+- Inspectors general · ×1
+- Institute of Electrical and Electronics Engineers · ×1
+- Insurance · ×1
+- Insurance commissioner · ×1
+- Intelligence Community · ×1
+- Intelligence Community Director of National Intelligence · ×1
+- International Council on Systems Engineering · ×1
+- International Federation of the Red Cross · ×1
+- International Space Station · ×1
+- Intocable · ×1
+- Inventions · ×1
+- Inventors · ×1
+- Iranian · ×1
+- Iranian computer scientists · ×1
+- Iraq War · ×1
+- Iraqi · ×1
+- Ireland · ×1
+- Irish · ×1
+- Irish Travellers · ×1
+- Irish computer scientists · ×1
+- Irish immigration to Puerto Rico · ×1
+- Isaac González Martínez · ×1
+- Islamophobia · ×1
+- Islands · ×1
+- Isleño · ×1
+- Isleños of Louisiana · ×1
+- Ismael Valenzuela · ×1
+- Israeli · ×1
+- Israeli computer scientists · ×1
+- Issues · ×1
+- Italian · ×1
+- Italian computer scientists · ×1
+- Italy · ×1
+- Iu Mien · ×1
+- Ivorian · ×1
+- Iván González Cancel · ×1
+- JSTOR · ×1
+- Jacqueline Alemany · ×1
+- Jamaica · ×1
+- Jamaican · ×1
+- Jamaican Japanese Jews Jordanian · ×1
+- Jane's Addiction · ×1
+- Japan · ×1
+- Japanese · ×1
+- Japanese computer scientists · ×1
+- Jaslene Gonzalez · ×1
+- Jaume Collet-Serra · ×1
+- Jean-Michel Basquiat · ×1
+- Jeannie Ortega singer · ×1
+- Jennifer Fuentes · ×1
+- Jennifer Holmgren · ×1
+- Jessica Hagedorn · ×1
+- Jesús Salvador Treviño · ×1
+- Jews · ×1
+- Jimmy Santiago Baca · ×1
+- Jo-Ann Feigofsky Burdian · ×1
+- John August Swanson · ×1
+- Johnson Space Center · ×1
+- Jonathan Bornstein · ×1
+- Jordanian · ×1
+- Jose "Pepi" Diaz · ×1
+- Jose "Piculin" Ortiz · ×1
+- Jose Burciaga Jr · ×1
+- Jose Diaz-Balart · ×1
+- Jose Luis Valenzuela · ×1
+- Joseline Peña-Melnyk · ×1
+- Joseph A. Unanue · ×1
+- Joseph B. Avilés · ×1
+- Joseph H. De Castro · ×1
+- Joseph M. Acaba · ×1
+- Joseph O. Prewitt Díaz · ×1
+- José Agustín Quintero · ×1
+- José Antonio Páez · ×1
+- José F. Cordero · ×1
+- José Francisco Torres · ×1
+- José Leandro Montalvo Guenard · ×1
+- José Luis Jair Soria · ×1
+- José M. Cabanillas · ×1
+- José Manuel Hernández · ×1
+- Juan A. Rivero · ×1
+- Juan Manuel Lopez · ×1
+- Juan Pablo Montoya · ×1
+- Juan Ponce de León · ×1
+- Juan Ponce de León II · ×1
+- Juan R. Cruz · ×1
+- Juanes · ×1
+- Judicial · ×1
+- Judith Ortiz Cofer · ×1
+- Julio Hernández Cordón · ×1
+- Julissa Ferreras · ×1
+- Julius Peter Garesché · ×1
+- Kalmyk · ×1
+- Karen · ×1
+- Karl-Anthony Towns · ×1
+- Kashubian · ×1
+- Kazakh · ×1
+- Kellie Ann Jurado · ×1
+- Kellogg Foundation National Fellowship · ×1
+- Kenyan · ×1
+- Kenyan computer scientists · ×1
+- Killed by their own invention · ×1
+- Kimberly Guilfoyle · ×1
+- Kittian and Nevisian · ×1
+- Korea · ×1
+- Korea North Korea · ×1
+- Korean · ×1
+- Korean War · ×1
+- Kumbia All Starz · ×1
+- Kurdish · ×1
+- Kuwaiti · ×1
+- Kyrgyz · ×1
+- LGBTQ Movement · ×1
+- LGBTQ rights · ×1
+- LHC · ×1
+- LIDOM · ×1
+- LULAC · ×1
+- LVBP · ×1
+- La Lupe · ×1
+- Labor unions · ×1
+- Lactobacillus · ×1
+- Ladrón que roba a ladrón · ×1
+- Langley Research Center · ×1
+- Languages American English · ×1
+- Laotian · ×1
+- Latin music in the United States · ×1
+- Latino American politics · ×1
+- Latino Americans · ×1
+- Latvian · ×1
+- Latvian computer scientists · ×1
+- Laurie Hernandez · ×1
+- Law · ×1
+- Lawrence · ×1
+- Learn how and when to remove this message · ×1
+- Lebanese · ×1
+- Lebanese computer scientists · ×1
+- Lee Resolution · ×1
+- Legislative · ×1
+- Leidos · ×1
+- Lemelson Foundation · ×1
+- Lemelson–MIT Prize · ×1
+- Lester Martínez López · ×1
+- Liberian · ×1
+- Libraries · ×1
+- Library of Congress · ×1
+- Libyan · ×1
+- Liechtensteiner · ×1
+- Lieutenant Governor of Florida · ×1
+- Lieutenant Governor of New Mexico · ×1
+- Lieutenant Governor of New York · ×1
+- Lieutenant Governor of Rhode Island · ×1
+- Lieutenant governor · ×1
+- Lieutenant governor list · ×1
+- Life expectancy · ×1
+- Lil Rob · ×1
+- Linda Chavez-Thompson · ×1
+- Linda García Cubero · ×1
+- Lissette Martinez · ×1
+- List of African American inventors and scientists · ×1
+- List of Argentine Americans · ×1
+- List of Bolivian Americans · ×1
+- List of Brazilian Americans · ×1
+- List of Colombian Americans · ×1
+- List of Cuban Americans · ×1
+- List of Dominican Americans · ×1
+- List of Hispanic and Latin American Britons · ×1
+- List of Hispanic and Latino American actors · ×1
+- List of Hispanic and Latino Americans · ×1
+- List of Hispanic and Latino Medal of Honor recipients · ×1
+- List of Latin Americans · ×1
+- List of Major League Baseball players from Puerto Rico · ×1
+- List of Mexican Americans · ×1
+- List of Nicaraguan Americans · ×1
+- List of Puerto Ricans · ×1
+- List of Puerto Ricans in the United States Space Program · ×1
+- List of Salvadoran Americans · ×1
+- List of Spanish Americans · ×1
+- List of Stateside Puerto Ricans · ×1
+- List of Venezuelan Americans · ×1
+- List of counties and county equivalents · ×1
+- List of inventors killed by their own inventions · ×1
+- List of legislators · ×1
+- List of legislatures · ×1
+- List of prolific inventors · ×1
+- Lists of Americans · ×1
+- Literature · ×1
+- Lithuanian · ×1
+- Lithuanian American · ×1
+- Lloyd Monserratt · ×1
+- Local · ×1
+- Longest rivers Arkansas · ×1
+- Loreta Janeta Velazquez · ×1
+- Lori Chavez-DeRemer · ×1
+- Lorraine Cortés-Vázquez · ×1
+- Los Lonely Boys R&B · ×1
+- Lost inventions · ×1
+- Louisiana Creole · ×1
+- Louisiana Isleños · ×1
+- Louisiana State University · ×1
+- Lourdes Portillo · ×1
+- Lowrider · ×1
+- Luis Walter Alvarez · ×1
+- Luis de la Garza · ×1
+- Lumidee · ×1
+- Lunar Module Eagle · ×1
+- Luxembourg · ×1
+- Lydia Villa-Komaroff · ×1
+- M. Angélica Salazar Aguilar · ×1
+- MALDEF · ×1
+- MEChA · ×1
+- MLB · ×1
+- MLS · ×1
+- MacArthur Fellow · ×1
+- Macedonian · ×1
+- Magdalena Bezanilla · ×1
+- Maggie Rodriguez · ×1
+- Maggie Rodriguez television journalist · ×1
+- Major League Soccer · ×1
+- Major film studios · ×1
+- Malawian · ×1
+- Malawian computer scientists · ×1
+- Malayali · ×1
+- Malaysia · ×1
+- Malaysian · ×1
+- Maldivian · ×1
+- Maldivian computer scientists · ×1
+- Malian · ×1
+- Maltese · ×1
+- Manuel Martínez Maldonado · ×1
+- Manufacturing · ×1
+- Manx · ×1
+- Margaret Werner-Washburne · ×1
+- Margaret Zoila Dominguez · ×1
+- Maria Elena Lagomasino · ×1
+- Maria Elvira Salazar · ×1
+- Maria Vizcarrondo-De Soto · ×1
+- Mariana J. Kaplan · ×1
+- Mariani family · ×1
+- Mariano A. Garcia-Blanco · ×1
+- Marie Gluesenkamp Perez · ×1
+- Marine Corps · ×1
+- Mario Díaz-Balart · ×1
+- Marion Frederic Ramírez de Arellano · ×1
+- Maritza Sáenz Ryan · ×1
+- Marshallese · ×1
+- Marshals · ×1
+- Martha E. Bernal · ×1
+- Martika · ×1
+- Maryland House of Delegates · ×1
+- María Antonieta Collins · ×1
+- María Celeste Arrarás · ×1
+- María Cordero Hardy · ×1
+- María Elena Salinas · ×1
+- María Elvira Salazar · ×1
+- María Inés Ortiz · ×1
+- Mass shootings · ×1
+- Massachusetts House of Representatives · ×1
+- Matthew Randazzo V · ×1
+- Mauritanian · ×1
+- Mayagüez · ×1
+- Mayda Velasco · ×1
+- Mayor · ×1
+- Mayor–council government · ×1
+- McDonald's · ×1
+- McDonnell Douglas · ×1
+- McKelvey School of Engineering · ×1
+- Media · ×1
+- Media journalism · ×1
+- Medical deserts · ×1
+- Medieval Islamic · ×1
+- Medium · ×1
+- Melanie Iglesias · ×1
+- Melba J. T. Vasquez · ×1
+- Melolonthinae · ×1
+- Melungeon · ×1
+- Mercedes · ×1
+- Mercedes O. Cubria · ×1
+- Mercedes Reaves · ×1
+- Mercedes de Acosta · ×1
+- MetOp · ×1
+- Metallica · ×1
+- Metropolitan Museum of Art · ×1
+- Mexican · ×1
+- Mexican American · ×1
+- Mexican Americans · ×1
+- Mexican computer programmers · ×1
+- Mexican computer scientists · ×1
+- Mexican women computer scientists · ×1
+- Mexican-American War · ×1
+- Mexican–American War · ×1
+- Mexico · ×1
+- Miami · ×1
+- Michael Carbajal · ×1
+- Michael Orozco Fiscal · ×1
+- Michelle Lujan Grisham · ×1
+- Michelle Rodriguez · ×1
+- Microbial · ×1
+- Microbiologist · ×1
+- Micronesian · ×1
+- Mid-Atlantic · ×1
+- Middle class · ×1
+- Midwestern · ×1
+- Miguel A. De La Torre · ×1
+- Miguel del Aguila · ×1
+- Military · ×1
+- Military history of Puerto Rico · ×1
+- Mining · ×1
+- Minor divisions · ×1
+- Miriam Rodon-Naveira · ×1
+- Mississippi · ×1
+- Missouri · ×1
+- Moctezuma Esparza · ×1
+- Moderate Resolution Imaging Spectroradiometer · ×1
+- Moldovan · ×1
+- Moldovan computer scientists · ×1
+- Mongolian · ×1
+- Monica De La Cruz · ×1
+- Monica Ponce de Leon · ×1
+- Monserrate Román · ×1
+- Montenegrin · ×1
+- Monterrey · ×1
+- Moroccan · ×1
+- Moroccan computer scientists · ×1
+- Mount Rushmore · ×1
+- Mountains · ×1
+- Mountains peaks · ×1
+- Multiracial Hispanic and Latino Americans · ×1
+- Municipal and local police departments · ×1
+- Municipal and local police departments list · ×1
+- Music · ×1
+- Métis · ×1
+- Māori · ×1
+- N.O.R.E · ×1
+- NALEO · ×1
+- NALFO · ×1
+- NASA · ×1
+- NASA spin-off technologies · ×1
+- NASA spinoff · ×1
+- NASCAR · ×1
+- NBA · ×1
+- NFL · ×1
+- NOAA Corps · ×1
+- NPB · ×1
+- NSHMBA · ×1
+- Names · ×1
+- Namibian computer scientists · ×1
+- Nanette Barragán · ×1
+- National Council of La Raza · ×1
+- National Design Award · ×1
+- National Exposure Research Laboratory · ×1
+- National Guard · ×1
+- National Hispanic Institute · ×1
+- National Institute for Latino Policy · ×1
+- National Institutes of Health · ×1
+- National Inventors Hall of Fame · ×1
+- National Oceanic and Atmospheric Administration · ×1
+- National Park Service · ×1
+- National Park Service National Parks · ×1
+- National Parks · ×1
+- National Reconnaissance Office · ×1
+- National Register of Historic Places listings in Puerto Rico · ×1
+- National Science Board · ×1
+- National Science Foundation · ×1
+- National Security Agency · ×1
+- National anthem · ×1
+- National security · ×1
+- National security Terrorism · ×1
+- National symbols · ×1
+- National symbols Columbia · ×1
+- Nationalist · ×1
+- Native American · ×1
+- Native American contributions · ×1
+- Native American recognition in the United States · ×1
+- Native Americans · ×1
+- Native genocide · ×1
+- Navy · ×1
+- Neil deGrasse Tyson · ×1
+- Nepalese · ×1
+- Netherlands · ×1
+- Netherlands inventions · ×1
+- New Age · ×1
+- New England · ×1
+- New England Revolution · ×1
+- New World · ×1
+- New York City Council · ×1
+- New York Film Festival · ×1
+- New York State Assembly · ×1
+- New Zealand · ×1
+- New Zealand computer scientists · ×1
+- Nicaraguan · ×1
+- Nicaraguan American · ×1
+- Nicaraguan Americans · ×1
+- Nicole Malliotakis · ×1
+- Nigerian · ×1
+- Nigerian computer scientists · ×1
+- Night of the Living Dead · ×1
+- Nitza Margarita Cintrón · ×1
+- Nomar Garciaparra · ×1
+- North American · ×1
+- North Carolina Central University School of Law · ×1
+- North Carolina State University · ×1
+- North Korea · ×1
+- Northeastern · ×1
+- Northern · ×1
+- Northwestern · ×1
+- Northwestern University · ×1
+- Norwegian · ×1
+- Norwegian computer scientists · ×1
+- Nuevomexicano · ×1
+- Nuyorican · ×1
+- Nuyorican Poets Café · ×1
+- Obesity · ×1
+- Oceanic and Aboriginal · ×1
+- Odón Betanzos Palacios · ×1
+- Ohio Women's Hall of Fame · ×1
+- Olga D. González-Sanabria · ×1
+- Omar Quintanilla · ×1
+- Omar Rodríguez-López · ×1
+- Opioid epidemic · ×1
+- Origins and communities National origins · ×1
+- Orlando Canizales · ×1
+- Orlando Figueroa · ×1
+- Orrin Hatch · ×1
+- Oscar · ×1
+- Oscar De La Hoya · ×1
+- Oscar de la Renta · ×1
+- Oscars · ×1
+- Other tribunals · ×1
+- Outline · ×1
+- Outline Category Portal · ×1
+- Outline of Puerto Rico · ×1
+- Outline of U.S. history · ×1
+- P.O.D · ×1
+- Pablo Clemente-Colon · ×1
+- Pachuca · ×1
+- Pachuco · ×1
+- Pacific · ×1
+- Pakistan · ×1
+- Pakistani · ×1
+- Pakistani computer scientists · ×1
+- Palauan · ×1
+- Palestinian · ×1
+- Panamanian · ×1
+- Panamanian American · ×1
+- Panamanian Americans · ×1
+- Papuan · ×1
+- Paraguayan · ×1
+- Paraguayan American · ×1
+- Paraguayan Americans · ×1
+- Part of a series on · ×1
+- Parties · ×1
+- Parties Democratic · ×1
+- Pashtun · ×1
+- Passaic · ×1
+- Patricia Santos Marcantonio · ×1
+- Patricio G. Espinoza · ×1
+- Patrick Valenzuela · ×1
+- Paul Rodriguez Jr · ×1
+- Pedro Albizu Campos · ×1
+- Pedro Beauchamp · ×1
+- Pedro Rodríguez · ×1
+- Pee Wee · ×1
+- People · ×1
+- Perpetual Union · ×1
+- Personal income · ×1
+- Peru · ×1
+- Peruvian · ×1
+- Peruvian American · ×1
+- Peruvian Americans · ×1
+- Peter John Ramos · ×1
+- Philippines · ×1
+- Philosophy · ×1
+- Phyllophaga · ×1
+- Physician shortage · ×1
+- Pitbull · ×1
+- Piñero · ×1
+- Playboy · ×1
+- Poetry · ×1
+- Poland · ×1
+- Polish · ×1
+- Polish computer scientists · ×1
+- Political ideologies · ×1
+- Politics · ×1
+- Ponce · ×1
+- Porsche · ×1
+- Portal · ×1
+- Portugal · ×1
+- Portugal inventions · ×1
+- Portuglish · ×1
+- Portuguese · ×1
+- Portuguese computer scientists · ×1
+- Post-Cold War · ×1
+- Postal · ×1
+- Poverty · ×1
+- Poverty and health · ×1
+- Pre-colonial era · ×1
+- Prenatal care · ×1
+- Prescription drug prices · ×1
+- President · ×1
+- President of Venezuela · ×1
+- President of the United States · ×1
+- President pro tempore · ×1
+- Presidential Citizen's Medal · ×1
+- Prima J · ×1
+- Primera Division de Mexico · ×1
+- Prince and The Revolution · ×1
+- Princeton University · ×1
+- Pro Football Hall of Fame · ×1
+- Progressive Era · ×1
+- Providence · ×1
+- Provisional Government of Cuba · ×1
+- Psychology · ×1
+- Public Health Service Commissioned Corps · ×1
+- Public Health Service Corps · ×1
+- Public debt · ×1
+- Public policy · ×1
+- Public transportation · ×1
+- Public utilities commission · ×1
+- Puerto Rican · ×1
+- Puerto Rican Americans · ×1
+- Puerto Rican Americans Afroboricua · ×1
+- Puerto Rican Flag · ×1
+- Puerto Rican Jews · ×1
+- Puerto Rican citizenship · ×1
+- Puerto Rican women scientists · ×1
+- Puerto Ricans · ×1
+- Puerto Rico · ×1
+- Puerto Rico portal · ×1
+- Punjabi · ×1
+- Punjabi Chicanos · ×1
+- Purdue University · ×1
+- Queen of the South · ×1
+- Question Mark & the Mysterians · ×1
+- RNHA · ×1
+- Race · ×1
+- Race and health · ×1
+- Rachel Campos-Duffy · ×1
+- Racial achievement gap · ×1
+- Racial inequality · ×1
+- Racial inequality Racial achievement gap · ×1
+- Racial wage gap · ×1
+- Rafael Celestino Benítez · ×1
+- Rafael L. Bras · ×1
+- Rafael O'Ferrall · ×1
+- Rage Against the Machine · ×1
+- Rail transportation · ×1
+- Ramón E. López · ×1
+- Ramón López Irizarry · ×1
+- Ramón M. Suárez Calderon · ×1
+- Rationing · ×1
+- Raul J. Fernandez · ×1
+- Read Only Memory · ×1
+- Reconstruction era · ×1
+- Red · ×1
+- Red states and blue states · ×1
+- Regions · ×1
+- Regions East Coast · ×1
+- Regis University · ×1
+- Religion · ×1
+- Republican · ×1
+- Rhode Island House of Representatives · ×1
+- Ricardo Alegría · ×1
+- Richard A. Tapia · ×1
+- Richard Velazquez · ×1
+- Rio Grande · ×1
+- Roaring Twenties · ×1
+- Robert Rodríguez · ×1
+- Roberto Clemente · ×1
+- Roberto Goizueta · ×1
+- Roberto Guerrero · ×1
+- Roboticists by nationality · ×1
+- Rocky · ×1
+- Rodolfo · ×1
+- Rodolfo Gonzales · ×1
+- Rolando Blackman · ×1
+- Romani · ×1
+- Romani Romanian Russian Rusyn · ×1
+- Romanian · ×1
+- Romanian computer scientists · ×1
+- Romany · ×1
+- Ronald "Ron" Rivera · ×1
+- Rosa Gumataotao Rios · ×1
+- Rosa Maria Calles · ×1
+- Royal Decree of Graces of 1815 · ×1
+- Rudolph W. Riefkohl · ×1
+- Russia · ×1
+- Russian · ×1
+- Russian computer scientists · ×1
+- Rusyn · ×1
+- Río Piedras · ×1
+- S. J. Main Muñoz · ×1
+- SHPE · ×1
+- STS-119 · ×1
+- Salvador E. Felices · ×1
+- Salvadoran · ×1
+- Salvadoran American · ×1
+- Salvadoran Americans · ×1
+- Sammarinese · ×1
+- Samoan · ×1
+- San German · ×1
+- San Jose Earthquakes · ×1
+- San Juan · ×1
+- Sandra Diaz-Twine · ×1
+- Santa Clara County Board of Supervisors · ×1
+- Santurce · ×1
+- Saudi · ×1
+- Scandals · ×1
+- Scarlin Hernandez · ×1
+- School district · ×1
+- School district list · ×1
+- School of Tropical Medicine · ×1
+- School of Tropical Medicine of Puerto Rico · ×1
+- Science · ×1
+- Science and technology · ×1
+- Science and technology in the United States · ×1
+- Science and technology of the United States of America · ×1
+- Science portal · ×1
+- Scientists · ×1
+- Scotch-Irish · ×1
+- Scotland · ×1
+- Scottish · ×1
+- Secret Service · ×1
+- Secretary of State of New York · ×1
+- Secretary of state · ×1
+- Sedgwick Memorial Medal · ×1
+- Selena · ×1
+- Senate · ×1
+- Senate current members · ×1
+- Senegalese · ×1
+- Senegalese computer scientists · ×1
+- Separation of church and state · ×1
+- September 11 attacks · ×1
+- Serbia · ×1
+- Serbian · ×1
+- Serbian computer scientists · ×1
+- Serena Auñón-Chancellor · ×1
+- Sexuality · ×1
+- Shakira · ×1
+- Sheriff's offices · ×1
+- Sheriff's offices County police departments · ×1
+- Siberian · ×1
+- Sicilian · ×1
+- Sidney M. Gutierrez · ×1
+- Sierra Nevada · ×1
+- Silicon Valley · ×1
+- Sindhi · ×1
+- Singapore · ×1
+- Singaporean · ×1
+- Singaporean computer scientists · ×1
+- Sixto González · ×1
+- Slayer · ×1
+- Slovak · ×1
+- Slovak computer scientists · ×1
+- Slovene · ×1
+- Slovenian computer scientists · ×1
+- Smoking · ×1
+- Social class · ×1
+- Social welfare programs · ×1
+- Society · ×1
+- Somali · ×1
+- Sonny Guadarrama · ×1
+- Sonny Sandoval lead singer of P.O.D · ×1
+- Soraida Martinez · ×1
+- Sorbian · ×1
+- South Africa · ×1
+- South African computer scientists · ×1
+- South Asia tsunami · ×1
+- South Korea · ×1
+- South Korean computer scientists · ×1
+- South Park Mexican · ×1
+- Southeastern · ×1
+- Southern · ×1
+- Southern Hemisphere · ×1
+- Southwestern · ×1
+- Soviet computer scientists · ×1
+- Space Age · ×1
+- Space Force · ×1
+- Space Lab 2 · ×1
+- Space Race · ×1
+- Space Shuttle · ×1
+- Space Shuttle Challenger · ×1
+- Space Shuttle Columbia · ×1
+- Space Shuttle Discovery · ×1
+- Spain · ×1
+- Spanglish · ×1
+- Spanish · ×1
+- Spanish American · ×1
+- Spanish Americans · ×1
+- Spanish colonial government · ×1
+- Spanish colonization of the Americas · ×1
+- Spanish computer scientists · ×1
+- Spanish–American War · ×1
+- Speaker · ×1
+- Speaker of the California State Assembly · ×1
+- Special district · ×1
+- Sports · ×1
+- Sports history · ×1
+- Spurious inventions · ×1
+- Sri Lankan computer scientists · ×1
+- St. John's University · ×1
+- Stahlia · ×1
+- Stamp Act Congress · ×1
+- Standard of living · ×1
+- State · ×1
+- State constitutions · ×1
+- State police and highway patrol · ×1
+- State police and highway patrol list · ×1
+- State-recognized tribes · ×1
+- Stateside Puerto Ricans · ×1
+- Stateside Puerto Ricans Nuyorican · ×1
+- Statue of Liberty · ×1
+- Statutory codes · ×1
+- Stephen Vincent Benét · ×1
+- Steven C. Melendez · ×1
+- Studies · ×1
+- Sub-Saharan African · ×1
+- Sudanese · ×1
+- Sugar industry · ×1
+- Suomi-NPP · ×1
+- Supreme Court · ×1
+- Supreme Court Chief Justice · ×1
+- Supreme courts · ×1
+- Supreme courts Chief justices · ×1
+- Surgeon General of the United States · ×1
+- Surinamese · ×1
+- Survivor · ×1
+- Swedish · ×1
+- Swedish computer scientists · ×1
+- Swiss · ×1
+- Swiss computer scientists · ×1
+- Switzerland · ×1
+- Syrian · ×1
+- Syrian computer scientists · ×1
+- T-Bone · ×1
+- TSA · ×1
+- Taboo · ×1
+- Taiwan · ×1
+- Taiwanese computer scientists · ×1
+- Tajik · ×1
+- Tamil · ×1
+- Tanzanian · ×1
+- Taxation · ×1
+- Taínos · ×1
+- Technological and industrial · ×1
+- Technological and industrial history · ×1
+- Technological and industrial history of the United States · ×1
+- Tejano · ×1
+- Tejanos · ×1
+- Telugu · ×1
+- Teresa Leger Fernandez · ×1
+- Territorial · ×1
+- Territorial courts · ×1
+- Territorial evolution · ×1
+- Territory · ×1
+- Territory Contiguous United States · ×1
+- Terrorism · ×1
+- Thai · ×1
+- Thai computer scientists · ×1
+- Thailand · ×1
+- Thalía · ×1
+- The Amazing Race 11 · ×1
+- The Amazing Race 2 · ×1
+- The Blair Witch Project · ×1
+- The Celebrity Apprentice · ×1
+- The House on Mango Street · ×1
+- The Incredible Hulk · ×1
+- The Lunar Module Eagle ascending from the Moon in July 1969 · ×1
+- The Sugar Babies · ×1
+- The Walt Disney Company · ×1
+- Theater · ×1
+- Theresa A. Maldonado · ×1
+- Third parties · ×1
+- Thirteen Colonies · ×1
+- This article is part of a series on the · ×1
+- This list may not reflect recent changes · ×1
+- Tibetan · ×1
+- Time · ×1
+- Timeline · ×1
+- Timeline of United States discoveries · ×1
+- Timeline of United States inventions · ×1
+- Timorese · ×1
+- Togolese · ×1
+- Tongan · ×1
+- Tourism · ×1
+- Town meeting · ×1
+- Township · ×1
+- Trade · ×1
+- Transformers · ×1
+- Transport · ×1
+- Transport Aviation · ×1
+- Transportation · ×1
+- Transportation Automotive industry · ×1
+- Transportation policy · ×1
+- Transportation safety · ×1
+- Treasurer · ×1
+- Treasurer of the United States · ×1
+- Treaty of Paris · ×1
+- Tribal · ×1
+- Tribal sovereignty · ×1
+- Trinidadian and Tobagonian · ×1
+- Trucking industry · ×1
+- Tucson · ×1
+- Tunisian · ×1
+- Turkish · ×1
+- Turkish computer scientists · ×1
+- Turkmen · ×1
+- U.S. Army · ×1
+- U.S. Secretary of Housing and Urban Development · ×1
+- U.S. Secretary of Labor · ×1
+- U.S. Secretary of State · ×1
+- U.S. Secretary of the Interior · ×1
+- U.S. attorney · ×1
+- UFC · ×1
+- UFW · ×1
+- UK English · ×1
+- UNICEF · ×1
+- US African-American · ×1
+- US Army · ×1
+- US ethnic groups · ×1
+- USAID · ×1
+- USBP · ×1
+- USHCC · ×1
+- USL First Division · ×1
+- USL Premier Development League · ×1
+- Ugandan · ×1
+- Ugandan Ukrainian Uruguayan Uzbek Uyghur · ×1
+- Ukrainian · ×1
+- Ukrainian computer scientists · ×1
+- Uncle Sam · ×1
+- Unemployment · ×1
+- Uniform act · ×1
+- Uniformed · ×1
+- United Colonies · ×1
+- United Farm Workers · ×1
+- United Methodist Church · ×1
+- United Nations' Appropriate Technology Handbook · ×1
+- United States · ×1
+- United States Army · ×1
+- United States Coast Guard · ×1
+- United States Code · ×1
+- United States Navy · ×1
+- United States Patent and Trademark Office · ×1
+- United States Senate · ×1
+- United States Spanish · ×1
+- United States inventions before 1890 · ×1
+- United States patent law · ×1
+- United States portal · ×1
+- Universidad de Puerto Rico · ×1
+- University of Louisville · ×1
+- University of Pittsburgh · ×1
+- University of Puerto Rico · ×1
+- University of Puerto Rico at Mayagüez · ×1
+- Uruguayan · ×1
+- Uruguayan American · ×1
+- Uruguayan Americans · ×1
+- Uruguayan computer scientists · ×1
+- Uyghur · ×1
+- Uzbek · ×1
+- V. Ashley Villar · ×1
+- Valentina L. Garza · ×1
+- Venezuelan · ×1
+- Venezuelan American · ×1
+- Venezuelan Americans · ×1
+- Venezuelan Vietnamese Vincentian Virgin Islander · ×1
+- Venezuelan computer scientists · ×1
+- Veronica Escobar · ×1
+- Vice President · ×1
+- Vicente Gonzalez · ×1
+- Victor Manuel Blanco · ×1
+- Victoria DeFrancesco Soto · ×1
+- Video games · ×1
+- Vietnam · ×1
+- Vietnam War · ×1
+- Vietnamese · ×1
+- Vincentian · ×1
+- Virgil Rasmuss Miller · ×1
+- Virginia · ×1
+- Visible Infrared Imaging Radiometer Suite · ×1
+- Visual art · ×1
+- Voices of Theory · ×1
+- WNBA · ×1
+- WWE · ×1
+- Wales · ×1
+- Wall Street · ×1
+- Wallops Flight Facility · ×1
+- Walter Clement Alvarez · ×1
+- War · ×1
+- War in Afghanistan · ×1
+- War of 1812 · ×1
+- War on Terror · ×1
+- War on Terror War in Afghanistan · ×1
+- Washington Capitals · ×1
+- Washington Mystics · ×1
+- Washington University in St. Louis · ×1
+- Washington Wizards · ×1
+- Water supply and sanitation · ×1
+- Welsh · ×1
+- West Coast · ×1
+- West Indian manatee · ×1
+- West Lafayette · ×1
+- Western · ×1
+- White Hispanic and Latino Americans · ×1
+- William A. Fraker · ×1
+- William Douglas Lansford · ×1
+- William Lantigua · ×1
+- William Richard Cumpiano · ×1
+- William S. Rosecrans · ×1
+- Women computer scientists by nationality · ×1
+- Women's reproductive health · ×1
+- Women's suffrage · ×1
+- World Heritage Sites · ×1
+- World War I · ×1
+- World War II · ×1
+- Worldwide · ×1
+- Worldwide Killed by their own invention · ×1
+- Xbox · ×1
+- Xenophobia · ×1
+- Yajaira Sierra Sastre · ×1
+- Yankee ingenuity · ×1
+- Yauco · ×1
+- Ydanis Rodríguez · ×1
+- Yemeni · ×1
+- Yemeni Yoruba Yugoslav · ×1
+- Yemeni computer scientists · ×1
+- Yoruba · ×1
+- Yugoslav · ×1
+- Yukon · ×1
+- Yuriorkis Gamboa · ×1
+- Zack de la Rocha · ×1
+- Zimbabwean · ×1
+- acronym · ×1
+- activist · ×1
+- affirmative action · ×1
+- affluence · ×1
+- after 1991 · ×1
+- agronomist · ×1
+- allergy · ×1
+- amphibians · ×1
+- anemia · ×1
+- anthropology · ×1
+- anti-war · ×1
+- antisemitism · ×1
+- archeologist · ×1
+- arthritis · ×1
+- asteroid-impact · ×1
+- astronaut · ×1
+- attainment · ×1
+- bacteriology · ×1
+- beetles · ×1
+- before 1890 · ×1
+- better source needed · ×1
+- bilharzia · ×1
+- biodegradable · ×1
+- biography of a living person · ×1
+- books · ×1
+- braille · ×1
+- by state · ×1
+- cane sugar · ×1
+- cardiologist · ×1
+- cataracts · ×1
+- category · ×1
+- chafers · ×1
+- chef · ×1
+- chemical bonds · ×1
+- chemical education · ×1
+- chemist · ×1
+- chemistry · ×1
+- cinematographer · ×1
+- citation needed · ×1
+- citations · ×1
+- civil liberties · ×1
+- civil rights · ×1
+- colonel · ×1
+- computer science · ×1
+- computer scientists · ×1
+- container category · ×1
+- cosmic · ×1
+- cosmology · ×1
+- cotton gin · ×1
+- counties · ×1
+- covalent · ×1
+- cuatro · ×1
+- current members · ×1
+- dark matter · ×1
+- dental caries · ×1
+- discoveries · ×1
+- drafting and ratification · ×1
+- dynamic list · ×1
+- eclipse · ×1
+- editing the page · ×1
+- editor · ×1
+- electrocardiography · ×1
+- electronics engineer · ×1
+- environmental issues · ×1
+- epidemiologist · ×1
+- ethnology · ×1
+- eviction · ×1
+- exceptionalism · ×1
+- explorations · ×1
+- eye lens · ×1
+- eye surgeons · ×1
+- federal district · ×1
+- federal enclaves · ×1
+- federalism · ×1
+- film director · ×1
+- flag officer · ×1
+- foreign policy · ×1
+- freak folk · ×1
+- gay icon · ×1
+- genus · ×1
+- germination · ×1
+- ginger · ×1
+- global warming · ×1
+- goalkeeper · ×1
+- heart rheumatism · ×1
+- heart transplant · ×1
+- here · ×1
+- homeownership · ×1
+- household income · ×1
+- https://hispanicexecutive.com/latina-scientists/ · ×1
+- hydroclimatology · ×1
+- hydrogeologist · ×1
+- hydrometeorology · ×1
+- illegal · ×1
+- illegally entering the country · ×1
+- immunology · ×1
+- in vitro fertilization · ×1
+- in-vitro · ×1
+- incarceration · ×1
+- income inequality · ×1
+- independent film · ×1
+- insular zones · ×1
+- internet · ×1
+- intersex rights · ×1
+- inventions · ×1
+- journalism · ×1
+- leprosy · ×1
+- libelous · ×1
+- list · ×1
+- list of courts · ×1
+- list of judges · ×1
+- literacy · ×1
+- lithium silver vanadium oxide batteries · ×1
+- lute · ×1
+- luthiery · ×1
+- macromolecule · ×1
+- major general · ×1
+- mechanical engineer · ×1
+- medical technology · ×1
+- microbes · ×1
+- middle class · ×1
+- military history · ×1
+- minor outlying islands · ×1
+- mixed martial arts · ×1
+- molecule · ×1
+- mucous membranes · ×1
+- multiple discoveries · ×1
+- nationalism · ×1
+- nationality · ×1
+- nephrologist · ×1
+- news · ×1
+- newspapers · ×1
+- non-diffusing subcategory · ×1
+- odontologist · ×1
+- organometallic chemistry · ×1
+- parasitology · ×1
+- peaks · ×1
+- perfect game · ×1
+- personal income · ×1
+- plastics · ×1
+- polymers · ×1
+- populated places · ×1
+- poverty · ×1
+- powers · ×1
+- preemption · ×1
+- proteins · ×1
+- punk rock · ×1
+- racism · ×1
+- radiation · ×1
+- radio · ×1
+- radio frequency antennas · ×1
+- radio telescope · ×1
+- radioisotope · ×1
+- ranges · ×1
+- rechargeable · ×1
+- reliable sources · ×1
+- remote sensing · ×1
+- resident commissioner · ×1
+- rivers · ×1
+- rocket scientist · ×1
+- rubella · ×1
+- satellite · ×1
+- scarab · ×1
+- scholar · ×1
+- science · ×1
+- screenwriter · ×1
+- separation of powers · ×1
+- soft drink · ×1
+- solar sail · ×1
+- spina bifida · ×1
+- standard of living · ×1
+- states · ×1
+- structural units · ×1
+- subcategories · ×1
+- sugar canes · ×1
+- taxa · ×1
+- television · ×1
+- the National Aeronautics and Space Administration · ×1
+- treasure buried · ×1
+- typhoid fever · ×1
+- urologist · ×1
+- v t e · ×1
+- verification · ×1
+- wealth · ×1
+- when? · ×1
+- white grub · ×1
+- working class · ×1
+- zoologist · ×1
+- zoology · ×1
+- Ángel Rivero Méndez · ×1
+

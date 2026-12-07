@@ -1,0 +1,406 @@
+{
+ "basic-keyword": [
+  {
+   "name": "GOTO",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "IF",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "THEN",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ELSE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DO",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LOOP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WHILE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "EXIT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "INPUT",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "READ",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "DATA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "RESTORE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CHR$",
+   "aliases": [
+    "CHR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "STR$",
+   "aliases": [
+    "STR"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "VAL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ASC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "INSTR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "INKEY$",
+   "aliases": [
+    "INKEY"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "PEEK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CALL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "WAIT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "POP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ONERR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRACE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NOTRACE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HIMEM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LOMEM",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HTAB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "VTAB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PDL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SCRN",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SPC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TAB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "HOME",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NORMAL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "INVERSE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "FLASH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LPRINT",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DEL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STORE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RECALL",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GET",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "NEW",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "STOP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CONT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TRON",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TROFF",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RESUME",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "WINDOW",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RENUMBER",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "MONITOR",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RREG",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SOUND",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PLAY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TEMPO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ENVELOPE",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  },
+  {
+   "name": "FILTER",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "VOL",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CIRCLE",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DRAW",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BOX",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "COLOR",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "PAINT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SCALE",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SSHAPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "GSHAPE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DSAVE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DLOAD",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DIRECTORY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SCRATCH",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "COLLECT",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DVERIFY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "HEADER",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BACKUP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JOY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PRINT",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "UNTIL",
+   "aliases": [],
+   "judge": "race"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ },
+ "_context": {
+  "basic-keyword": [
+   "BASIC"
+  ]
+ }
+}

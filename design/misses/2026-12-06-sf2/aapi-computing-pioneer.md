@@ -1,0 +1,2672 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## aapi-computing-pioneer · Name an Asian American or Pacific Islander computing pioneer
+- 17th Assembly District · ×1
+- 5-hour Energy · ×1
+- 75th Division · ×1
+- 80-20 Initiative · ×1
+- A Corpse in Kensington · ×1
+- A Magazine · ×1
+- A. R. Rahman · ×1
+- A123 Systems · ×1
+- ABC News · ×1
+- ATP Tour · ×1
+- Aaron Yoo · ×1
+- Aasif Mandvi · ×1
+- Abhay Ashtekar · ×1
+- Abraham Verghese · ×1
+- Abraxis BioScience · ×1
+- Academia Sinica · ×1
+- Academy Award · ×1
+- Addison Russell · ×1
+- Additional Articles · ×1
+- Adeline Yen Mah · ×1
+- Adena Ishii · ×1
+- Adobe Systems · ×1
+- Adrian Chen · ×1
+- Advanced Micro Devices · ×1
+- Aeon Flux · ×1
+- Aerospace industry · ×1
+- Afong Moy · ×1
+- African Americans · ×1
+- African-American Jews · ×1
+- Aftab Pureval · ×1
+- Agents of S.H.I.E.L.D · ×1
+- Agriculture Aquaculture · ×1
+- Ai-jen Poo · ×1
+- Ailsa Chang · ×1
+- Aimee Nezhukumatathil · ×1
+- Ajay Banga · ×1
+- Akiko Iwasaki · ×1
+- Al Jazeera America · ×1
+- Al Leong · ×1
+- Al Young · ×1
+- Alabama Creoles · ×1
+- Alain Nu · ×1
+- Alan Chin · ×1
+- Alan Ming-ta Wu · ×1
+- Alan Yang · ×1
+- Albert Chao · ×1
+- Albert Cheng · ×1
+- Albert Lin · ×1
+- Albert Saijo · ×1
+- Albert Tsai · ×1
+- Alex Compton · ×1
+- Alex Ko · ×1
+- Alex Shibutani · ×1
+- Alex Tizon · ×1
+- Alex Wan · ×1
+- Alexander Massialas · ×1
+- Alexander Wang · ×1
+- Alexi Grewal · ×1
+- Alfred Chuang · ×1
+- Alfred Lin · ×1
+- Alfred Y. Cho · ×1
+- Alfredo Alcala · ×1
+- Ali Velshi · ×1
+- Ali Wong · ×1
+- Alice K. Kurashige · ×1
+- Alice Lee · ×1
+- Alice S. Huang · ×1
+- Alice Wu · ×1
+- All Elite Wrestling · ×1
+- Allan Fung · ×1
+- Allan M. Ohata · ×1
+- Allan Pineda · ×1
+- Allen Chao · ×1
+- Allen K. Ono · ×1
+- Allen Ma · ×1
+- Alphabet Energy · ×1
+- Alysa Liu · ×1
+- Amanda Nguyễn · ×1
+- Amar Bose · ×1
+- Amartya Sen · ×1
+- Amazon Studios · ×1
+- Amber Josephine Liu · ×1
+- Amber Liu · ×1
+- America This Morning · ×1
+- America's Got Talent · ×1
+- America's Junior Miss · ×1
+- American Book Award · ×1
+- American Born Chinese · ×1
+- American Civil War · ×1
+- American Idol · ×1
+- American Superconductor · ×1
+- American University · ×1
+- American-born Chinese · ×1
+- Amerie Mi Marie Rogers · ×1
+- Amkor Technology · ×1
+- Amos Yong · ×1
+- Amy Chow · ×1
+- Amy Chua · ×1
+- Amy Tan · ×1
+- Anatolio B. Cruz · ×1
+- Anchee Min · ×1
+- Anderson Paak · ×1
+- Andrea Jung · ×1
+- Andrea Wong · ×1
+- Andrew Cherng · ×1
+- Andrew Chin · ×1
+- Andrew Chou · ×1
+- Andrew Cunanan · ×1
+- Andrew Kim · ×1
+- Andrew Le · ×1
+- Andrew Lih · ×1
+- Andrew S. Park · ×1
+- Andrew T.F. Ing · ×1
+- Andrew Yang · ×1
+- Andy Fang · ×1
+- Andy On · ×1
+- Andy Sadhwani · ×1
+- Aneesh Raman · ×1
+- Anette Hosoi · ×1
+- Ang Lee · ×1
+- Angel Chang · ×1
+- Angela Lee Duckworth · ×1
+- Angela Warnick Buchdahl · ×1
+- Angela Yee · ×1
+- Angelica Hale · ×1
+- Angelin Chang · ×1
+- Angie Chen Button · ×1
+- Anh "Joseph" Cao · ×1
+- Anjali Sud · ×1
+- Ankur Singh · ×1
+- Ann Curry · ×1
+- Ann Lee · ×1
+- Anna Chao Pai · ×1
+- Anna Chen Chennault · ×1
+- Anna May Wong · ×1
+- Anna Sui · ×1
+- Annabel Chong · ×1
+- Annie Lin · ×1
+- Anthems national · ×1
+- Anthony Chan · ×1
+- Anthony Kim · ×1
+- Anthony Neely · ×1
+- Anthony Volpe · ×1
+- Anthony Yuen · ×1
+- Anthony Zee · ×1
+- Anti-Chinese sentiment · ×1
+- Anti-Coolie Act · ×1
+- Antiguan and Barbudan · ×1
+- Antonio B. Won Pat · ×1
+- Antonio Taguba · ×1
+- Anya Wu · ×1
+- Aparna Nancherla · ×1
+- Apex Digital · ×1
+- Apolo Anton Ohno · ×1
+- Apoorva Mehta · ×1
+- Aramis Knight · ×1
+- Arati Prabhakar · ×1
+- Archaeological sites · ×1
+- Archie Kao · ×1
+- Arden Cho · ×1
+- Argyle Street · ×1
+- Ariel Hsing · ×1
+- Arista Networks · ×1
+- Arizona Diamondbacks · ×1
+- Arjun Yodh · ×1
+- Army National Guard · ×1
+- Arsalan Iftikhar · ×1
+- Arthur Chin · ×1
+- Arthur Chu · ×1
+- Arthur Sze · ×1
+- Aruna Miller · ×1
+- Arunan Arulampalam · ×1
+- Arvin Chen · ×1
+- As the World Turns · ×1
+- Asa Akira · ×1
+- Ashley Argota · ×1
+- Ashley Park · ×1
+- Asia portal · ×1
+- Asian American · ×1
+- Asian American studies · ×1
+- Asian Americans · ×1
+- Asian Man Records · ×1
+- Astrid S. Tuminez · ×1
+- Atheros Communications · ×1
+- Atlanta City Council · ×1
+- Au Pairs · ×1
+- Aubrey Anderson-Emmons · ×1
+- Auliʻi Cravalho · ×1
+- Australia cuisine · ×1
+- Automotive industry · ×1
+- Avery Fisher Prize · ×1
+- Avon Products · ×1
+- Aziz Ansari · ×1
+- B2M Entertainment · ×1
+- BD Wong · ×1
+- BEA Systems · ×1
+- Bai Ling · ×1
+- Baiju Bhatt · ×1
+- Bailey Sok · ×1
+- Bangladesh portal · ×1
+- Banking List of banks · ×1
+- Barney F. Hajiro · ×1
+- Battlestar Galactica · ×1
+- Bay Area Reporter · ×1
+- Bear Stearns · ×1
+- Bee Vang · ×1
+- Bei Bei Shuai · ×1
+- Beijing Ducks · ×1
+- Ben Calhoun · ×1
+- Ben Cayetano · ×1
+- Ben Chiu · ×1
+- Ben Fee · ×1
+- Ben Fong-Torres · ×1
+- Ben Kuroki · ×1
+- Ben Silbermann · ×1
+- Ben Wang · ×1
+- Bengali Beauty · ×1
+- Benigno G. Tabora · ×1
+- Benjamin W. Lee · ×1
+- Benny Agbayani · ×1
+- Benteng Chinese · ×1
+- Bernice Bing · ×1
+- Bertha Bay-Sa Pan · ×1
+- Best-selling albums · ×1
+- Betsy Arakawa · ×1
+- Bette Bao Lord · ×1
+- Better Luck Tomorrow · ×1
+- Betty Lee Sung · ×1
+- Betty Liu · ×1
+- Betty Ong · ×1
+- Bhagat Singh Thind · ×1
+- Bhante Dharmawara · ×1
+- Bharat Desai · ×1
+- Bib Gourmand · ×1
+- Biden Administration · ×1
+- Big Brother · ×1
+- Biker Boyz · ×1
+- Bill Clinton · ×1
+- Bill Demong · ×1
+- Billy Crawford · ×1
+- Bin Yu · ×1
+- Bing Kong Tong · ×1
+- Bing Yeh · ×1
+- Bionic Woman · ×1
+- Bishop of Reno · ×1
+- BlackBerry Limited · ×1
+- Bloom Energy · ×1
+- Bloomberg Television · ×1
+- Blue Bloods · ×1
+- Blue Eye Samurai · ×1
+- Blue Man Group · ×1
+- Blue Origin NS-26 · ×1
+- Blue Origin NS-30 · ×1
+- Blue Origin NS-31 · ×1
+- Blue Scholars · ×1
+- Bob Chinn · ×1
+- Bob Matsui · ×1
+- Bobby Balcena · ×1
+- Bobby Jindal · ×1
+- Bobby Lee · ×1
+- Bobby Murphy · ×1
+- Body of Proof · ×1
+- Boeing Starliner · ×1
+- Booboo Stewart · ×1
+- Born Confused · ×1
+- Bose Corporation · ×1
+- Boston Public · ×1
+- Boston Quincy · ×1
+- Bow Kum · ×1
+- Bowen Yang · ×1
+- Brandon Chillar · ×1
+- Brandon Jermaine Yun · ×1
+- Brandon Lee · ×1
+- Brandon Vera · ×1
+- Brenda Song · ×1
+- Brian Ching · ×1
+- Brian L. Losey · ×1
+- Brian Lee · ×1
+- Brian Puspos · ×1
+- Brian Sun · ×1
+- Brian Tee · ×1
+- Brigadier General · ×1
+- Bright Sheng · ×1
+- Bristol Myers Squib · ×1
+- British Columbia · ×1
+- Brokeback Mountain · ×1
+- Bruce Harrell · ×1
+- Bruce Lee · ×1
+- Bruce Reyes-Chow · ×1
+- Bruce Yamashita · ×1
+- Bruno Mars · ×1
+- Bryan Clay · ×1
+- Bryan Thao Worra · ×1
+- Buffalo Bills · ×1
+- Bus 44 · ×1
+- Buu Nygren · ×1
+- By U.S. state · ×1
+- By ethnicity · ×1
+- Byron Mann · ×1
+- C. S. Lee · ×1
+- C. S. Song · ×1
+- C.-T. James Huang · ×1
+- C.K. Yang · ×1
+- CA Technologies · ×1
+- CBS News · ×1
+- CNN International · ×1
+- Cabinet Premier · ×1
+- Cabinet Secretary · ×1
+- Cable Act · ×1
+- Cadence Design Systems · ×1
+- Cai Guo-Qiang · ×1
+- California Dreams · ×1
+- California Los Angeles · ×1
+- California State Senate · ×1
+- Cambodia cuisine · ×1
+- Cambodia portal · ×1
+- Camille Chen · ×1
+- Canada cuisine · ×1
+- Candie Kung · ×1
+- Cape Verde · ×1
+- Cape Verdean · ×1
+- Carlos Bulosan · ×1
+- Carmit Bachar · ×1
+- Carnegie Mellon · ×1
+- Carol E. Reiley · ×1
+- Carol Lam · ×1
+- Carol Lim · ×1
+- Carol Lin · ×1
+- Carolina Panthers · ×1
+- Caroline Zhang · ×1
+- Carolyn Lei-Lanilau · ×1
+- Carrie Ann Inaba · ×1
+- Cary-Hiroyuki Tagawa · ×1
+- Casandra Ventura · ×1
+- Catalina Yue · ×1
+- Category Portal Outline · ×1
+- Cathay Bank · ×1
+- Catherine Fox · ×1
+- Catherine Giudici · ×1
+- Cecilia Chiang · ×1
+- Celeste Ng · ×1
+- Celina Jade · ×1
+- Central Asian · ×1
+- Central bank · ×1
+- Chad Hugo · ×1
+- Chai Vang · ×1
+- Chanel Iman · ×1
+- Chanel Miller · ×1
+- Chang Yi Wang · ×1
+- Chang and Eng Bunker · ×1
+- Chang-Lin Tien · ×1
+- Charles B. Wang · ×1
+- Charles Djou · ×1
+- Charles Goodall Lee · ×1
+- Charles J. Pedersen · ×1
+- Charles K. Kao · ×1
+- Charles Melton · ×1
+- Charles Mingus · ×1
+- Charles Ng · ×1
+- Charles Wang · ×1
+- Charles Yu · ×1
+- Charlie Yin · ×1
+- Charlie's Angels · ×1
+- Chau Giang · ×1
+- Cheech & Chong · ×1
+- Chen Ning Yang · ×1
+- Chen Wen-Chi · ×1
+- Chen Wen-ch'i · ×1
+- Chen Wen-chen · ×1
+- Cheng Pei-pei · ×1
+- Cher Calvin · ×1
+- Cher Wang · ×1
+- Chern classes · ×1
+- Chern-Simons theory · ×1
+- Chern-Weil theory · ×1
+- Cheryl Hayashi · ×1
+- Chester See · ×1
+- Chi Cheng · ×1
+- Chi-Huey Wong · ×1
+- Chia-Chiao Lin · ×1
+- Chia-Kun Chu · ×1
+- Chiang Nan · ×1
+- Chiba Lotte Marines · ×1
+- Chicago Argyle Street · ×1
+- Chicago Med · ×1
+- Chieko Okazaki · ×1
+- Chien-Ming Wang · ×1
+- Chien-Shiung Wu · ×1
+- Chihchun Chi-sun Lee · ×1
+- Children's Book Award · ×1
+- Chiling Tong · ×1
+- Chin Haw · ×1
+- Chin Lin Sou · ×1
+- Chin Yang Lee · ×1
+- Chin-Sen Ting · ×1
+- China Chow · ×1
+- China Digital Times · ×1
+- China Initiative · ×1
+- China Mac · ×1
+- China portal · ×1
+- Chinaman's chance · ×1
+- Chinatown bus lines · ×1
+- Chinese American · ×1
+- Chinese American Museum · ×1
+- Chinese American church · ×1
+- Chinese Americans · ×1
+- Chinese Bridge · ×1
+- Chinese Exclusion Act · ×1
+- Chinese Freemasons · ×1
+- Chinese Muslim · ×1
+- Chinese New Year · ×1
+- Chinese Taipei · ×1
+- Chinese emigration · ×1
+- Chinese nationalism · ×1
+- Chinese nationals · ×1
+- Chinese restaurant · ×1
+- Chinese restaurant List · ×1
+- Chinese school · ×1
+- Chinese schools · ×1
+- Chinese unification · ×1
+- Ching Chun Li · ×1
+- Ching He Huang · ×1
+- Ching Ho Cheng · ×1
+- Ching W. Tang · ×1
+- Ching Wan Tang · ×1
+- Chino Moreno · ×1
+- Chloe Bennet · ×1
+- Chloe Dao · ×1
+- Chloe Kim · ×1
+- Cho-Liang Lin · ×1
+- Choh Hao Li · ×1
+- Chol Soo Lee · ×1
+- Chou Wen-chung · ×1
+- Chow Leung · ×1
+- Chow test · ×1
+- Chris Chan Lee · ×1
+- Chris Hulls · ×1
+- Chris Lu · ×1
+- Chris Tashima · ×1
+- Chris Wong Won · ×1
+- Chrissy Teigen · ×1
+- Christina Chang · ×1
+- Christina Gao · ×1
+- Christine Chen · ×1
+- Christine Ha · ×1
+- Christine Ko · ×1
+- Christine Liang · ×1
+- Christine Poon · ×1
+- Christopher Makoto Yogi · ×1
+- Chuck Sun · ×1
+- Chung Ching Yee · ×1
+- Chunichi Dragons · ×1
+- Chuti Tiu · ×1
+- Cindy Hsu · ×1
+- Cindy Yen · ×1
+- Cisco Meraki · ×1
+- Cisco Systems · ×1
+- Cisco Webex · ×1
+- Citi Private Bank · ×1
+- City Guys · ×1
+- Civil defense · ×1
+- Claire Chennault · ×1
+- Clare Yu · ×1
+- Clarence Jey · ×1
+- Clarissa Chun · ×1
+- Clay Research Award · ×1
+- Cleveland Asiatown · ×1
+- CoCo Lee · ×1
+- Cobra Kai · ×1
+- Cogent Systems · ×1
+- Colleen Hanabusa · ×1
+- Collin Morikawa · ×1
+- Colorado Rockies · ×1
+- Columbia Law School · ×1
+- Columbia University · ×1
+- Come Drink with Me · ×1
+- Committee of 100 · ×1
+- Companies Largest · ×1
+- Confucius Institute · ×1
+- Connie Chung · ×1
+- Connie Young Yu · ×1
+- Conrado Gempesaw · ×1
+- Constance Wu · ×1
+- Construction industry · ×1
+- Coral Wong Pietsch · ×1
+- Corbin Carroll · ×1
+- Corrie Lothrop · ×1
+- Costa Rica · ×1
+- Costa Rican · ×1
+- Crafoord Prize · ×1
+- Crazy Rich Asians · ×1
+- Credit Karma · ×1
+- Crime Organized crime · ×1
+- Cristeta Comerford · ×1
+- Cross-Strait relations · ×1
+- Crossing Jordan · ×1
+- Crouching Tiger · ×1
+- Crying Freeman · ×1
+- Crystal Lee · ×1
+- Cuisine Beer · ×1
+- Cultural history · ×1
+- Cung Le · ×1
+- Cynthia Gouw · ×1
+- Cynthia Kadohata · ×1
+- Cynthia Sakai · ×1
+- Cynthia Wu · ×1
+- Cyrus Tang · ×1
+- Czech Republic · ×1
+- DC Comics · ×1
+- DJ Rhettmatic · ×1
+- Daewon Song · ×1
+- Dai Sil Kim-Gibson · ×1
+- Dai-Keong Lee · ×1
+- Daisuke Tsuji · ×1
+- Dale Minami · ×1
+- Dalip Singh Saund · ×1
+- Dallas Liu · ×1
+- Dallas Stars · ×1
+- Dallas-Fort Worth · ×1
+- Dallas–Fort Worth · ×1
+- Dan Choi · ×1
+- Dan Kwong · ×1
+- Dan Lin · ×1
+- Dana Tai Soon Burgess · ×1
+- Dance history · ×1
+- Dancing with the Stars · ×1
+- Dang Guo · ×1
+- Daniel Akaka · ×1
+- Daniel C. Tsui · ×1
+- Daniel Chee Tsui · ×1
+- Daniel Dae Kim · ×1
+- Daniel Ha · ×1
+- Daniel Henney · ×1
+- Daniel Inouye · ×1
+- Daniel M. Tani · ×1
+- Daniel Nakamura · ×1
+- Daniel Tsui · ×1
+- Daniel Wu · ×1
+- Daniel Yoo · ×1
+- Danielle Kang · ×1
+- Danny Chen · ×1
+- Danny Pang · ×1
+- Danny Pudi · ×1
+- Danqi Chen · ×1
+- Dante Basco · ×1
+- Darren Criss · ×1
+- Darshana Patel · ×1
+- Dat Nguyen · ×1
+- Dat Phan · ×1
+- Dave Bautista · ×1
+- Dave Roberts · ×1
+- Dave Shoji · ×1
+- David Bautista · ×1
+- David Callaham · ×1
+- David Chang · ×1
+- David Chiu · ×1
+- David Choe · ×1
+- David Chu · ×1
+- David D. Ho · ×1
+- David Henry Hwang · ×1
+- David Ho · ×1
+- David Ige · ×1
+- David Ji · ×1
+- David Jung-Kuang Chiu · ×1
+- David Lam · ×1
+- David Lat · ×1
+- David Lee · ×1
+- David Lim · ×1
+- David Ren · ×1
+- David S. C. Chu · ×1
+- David S. Chang · ×1
+- David Sun · ×1
+- David T. Hon · ×1
+- David T. Wong · ×1
+- David Tao · ×1
+- David Wong Louie · ×1
+- David Wu · ×1
+- Dawen Wang · ×1
+- Daya Vaidya · ×1
+- Dayyan Eng · ×1
+- Dean Cain · ×1
+- Deb Liu · ×1
+- Debby Soo · ×1
+- Debra Wong Yang · ×1
+- Deep Blue · ×1
+- Defense industry · ×1
+- Delbert Wong · ×1
+- Dennis Kim · ×1
+- Dennis Oh · ×1
+- Dennis Ruowei Cao · ×1
+- Denny Chin · ×1
+- Department of Navy · ×1
+- Derek Ho · ×1
+- Derek Lam · ×1
+- Derek Nguyen · ×1
+- Desert Eagle · ×1
+- Deserving Design · ×1
+- Design Star · ×1
+- Desktop Metal · ×1
+- Destin Daniel Cretton · ×1
+- Devil Inside · ×1
+- Devon Aoki · ×1
+- Dhairya Dand · ×1
+- Dhar Mann · ×1
+- Dia Frampton · ×1
+- Diana Eng · ×1
+- Dilshad Vadsaria · ×1
+- Dim Mak Records · ×1
+- Dion Basco · ×1
+- Dion Lim · ×1
+- Distinguished Professor · ×1
+- District of Columbia · ×1
+- District of Maryland · ×1
+- District of Minnesota · ×1
+- District of New Mexico · ×1
+- Dith Pran · ×1
+- Do Won Chang · ×1
+- Dolly M. Gee · ×1
+- Dominic Mai Thanh Lương · ×1
+- Dominic Ng · ×1
+- Dominican Republic · ×1
+- Don Figueroa · ×1
+- Don Yee · ×1
+- Donald Tang · ×1
+- Donkey Kong · ×1
+- Doo-Ri Chung · ×1
+- Doris Matsui · ×1
+- Dorothy Chin Brandt · ×1
+- Doualy Xaykaothao · ×1
+- Doug Chiang · ×1
+- Doug Chin · ×1
+- Dr. Haing S. Ngor · ×1
+- Dr. Pimple Popper · ×1
+- Dragon Boat Festival · ×1
+- Dragon boat · ×1
+- Drama 2000 to 2010 · ×1
+- Dreamwave Entertainment · ×1
+- Duke Aiona · ×1
+- Duke University · ×1
+- Dustin Nguyen · ×1
+- Dutch Formosa · ×1
+- Dutch West Indian · ×1
+- Dyana Liu · ×1
+- Early Chinese contact · ×1
+- East Asian · ×1
+- East Downtown · ×1
+- East West Bank · ×1
+- East West Players · ×1
+- Eat Drink Man Woman · ×1
+- Economic history · ×1
+- Ed Chau · ×1
+- Ed Jew · ×1
+- Ed Lee · ×1
+- Ed Lin · ×1
+- Ed Lu · ×1
+- Ed Wang · ×1
+- Eddie Adam's photograph · ×1
+- Eddie Huang · ×1
+- Eddie Van Halen · ×1
+- Eddy Zheng · ×1
+- Edsel Ford Fong · ×1
+- Educational history · ×1
+- Edward Lu · ×1
+- Edward Michael Law-Yone · ×1
+- Edward Soriano · ×1
+- Edward Wong · ×1
+- Ehren Watada · ×1
+- Eileen Chang · ×1
+- Eileen Gu · ×1
+- Eileen Tabios · ×1
+- Eiman Jahangir · ×1
+- El Paso · ×1
+- Elaine Chao · ×1
+- Elaine Kao · ×1
+- Eldon Regua · ×1
+- Eleanor Mariano · ×1
+- Eleanor Valentin · ×1
+- Eli Kim · ×1
+- Elisa Chan · ×1
+- Ellen Pao · ×1
+- Ellen Young · ×1
+- Elliot Rodger · ×1
+- Ellison Onizuka · ×1
+- Elyse Umemoto · ×1
+- Emily Chang · ×1
+- Emily Cross · ×1
+- Emily Kim · ×1
+- Emily in Paris · ×1
+- Emmy Award · ×1
+- Endemic species · ×1
+- Enrique Iglesias · ×1
+- Ephraim Rabin · ×1
+- Eric Byler · ×1
+- Eric Koston · ×1
+- Eric Liu · ×1
+- Eric Ly · ×1
+- Eric Nam · ×1
+- Eric S. Yuan · ×1
+- Eric Sato · ×1
+- Eric Shinseki · ×1
+- Erik Shoji · ×1
+- Erik Spoelstra · ×1
+- Erin Li · ×1
+- Ernie Chan · ×1
+- Ernie Reyes Jr · ×1
+- Ervin Yen · ×1
+- Esmé Weijun Wang · ×1
+- Esther Eng · ×1
+- Eswar Prasad · ×1
+- Ethan Allen · ×1
+- Eugene Cordero · ×1
+- Eugene H. Trinh · ×1
+- Eugene Trinh · ×1
+- Eugenia Yuan · ×1
+- Eugenie Clark · ×1
+- Euna Lee · ×1
+- Eunice Sato · ×1
+- Europa Report · ×1
+- Eva Chen · ×1
+- Eva Noblezada · ×1
+- Evelyn Kawamoto · ×1
+- Everything Before Us · ×1
+- Evonne Hsu · ×1
+- Expedition 10 · ×1
+- Expedition 14 · ×1
+- Expedition 16 · ×1
+- Expedition 32 · ×1
+- Expedition 44 · ×1
+- Expedition 7 · ×1
+- Expedition 71 · ×1
+- Fala Chen · ×1
+- Family Guy · ×1
+- Fan Chung · ×1
+- Fan Tchunpi · ×1
+- Fan-Wei Qi · ×1
+- Fang Wong · ×1
+- Fang-Yi Sheu · ×1
+- Far East Movement · ×1
+- Faran Tahir · ×1
+- Fareed Zakaria · ×1
+- Fareed Zakaria GPS · ×1
+- Farooq Kathwari · ×1
+- Fast & Furious · ×1
+- Fast & Furious 6 · ×1
+- Fast Five · ×1
+- Fats Navarro · ×1
+- Fazlur Rahman Khan · ×1
+- Fei Xiang · ×1
+- Feodor Chin · ×1
+- Festivals Film · ×1
+- Fields Medal · ×1
+- Finding Cleveland · ×1
+- First Lady of Hawaii · ×1
+- Flags current · ×1
+- Flora Chan · ×1
+- Florence Choe · ×1
+- Florence Y. Pan · ×1
+- Flossie Wong-Staal · ×1
+- Flying Dragons · ×1
+- Flying Tigers · ×1
+- Folk beliefs · ×1
+- Ford Konno · ×1
+- Foreign relations · ×1
+- Forever 21 · ×1
+- Formosan languages · ×1
+- Formosan languages Amis · ×1
+- Fort Minor · ×1
+- Fortune 500 · ×1
+- Forward Party · ×1
+- Foung Hawj · ×1
+- Fox News Channel · ×1
+- Foxy Brown · ×1
+- France Paris · ×1
+- Frances Yao · ×1
+- Francesca Fiorentini · ×1
+- Francie Lin · ×1
+- Francis B. Wai · ×1
+- Francis Chan · ×1
+- Francis Lam · ×1
+- Francisco D'Souza · ×1
+- Frank Chin · ×1
+- Frank Chu · ×1
+- Frank H. Ono · ×1
+- Frank H. Wu · ×1
+- Frank Shu · ×1
+- Frank Wong · ×1
+- Frank Wu · ×1
+- Frankie Gaw · ×1
+- Franklin & Bash · ×1
+- Franklin Chang-Diaz · ×1
+- François Chau · ×1
+- Fred Chang · ×1
+- Fred Korematsu · ×1
+- Fred Ohr · ×1
+- Freda Foh Shen · ×1
+- Freddie Wong · ×1
+- Free Tibet · ×1
+- Freedom of religion · ×1
+- Freida Lee Mock · ×1
+- French Polynesian · ×1
+- Fresh Off the Boat · ×1
+- Friend of the World · ×1
+- Funny People · ×1
+- Fuzhounese Americans · ×1
+- G.I. Joe · ×1
+- Galactic 07 · ×1
+- Galleon Group · ×1
+- Gamechanger Films · ×1
+- Gap Inc · ×1
+- Garrett Wang · ×1
+- Garry Kasparov · ×1
+- Gary Kuo · ×1
+- Gary Locke · ×1
+- Gary R. Mar · ×1
+- Gary Wang · ×1
+- Gay rights · ×1
+- Geary Act · ×1
+- Geling Yan · ×1
+- Gene Luen Yang · ×1
+- Gene Wu · ×1
+- General Hospital · ×1
+- Geoffrey Arend · ×1
+- George Ariyoshi · ×1
+- George Fan · ×1
+- George H. King · ×1
+- George Hu · ×1
+- George Kurian · ×1
+- George Lee · ×1
+- George Shibata · ×1
+- George T. Sakato · ×1
+- George Takei · ×1
+- George W. Bush · ×1
+- Georgia Lee · ×1
+- Gerald Chan · ×1
+- Gerald Tsai · ×1
+- Germany Nazi era · ×1
+- Gerrit W. Gong · ×1
+- Ghost Shadows · ×1
+- Gianni Versace · ×1
+- Gideon Yu · ×1
+- Gilbert Chu · ×1
+- Gilmore Girls · ×1
+- Gin Family Association · ×1
+- Gina Ortiz Jones · ×1
+- Gish Jen · ×1
+- Global Commerce Bank · ×1
+- Glove puppetry · ×1
+- Gobind Behari Lal · ×1
+- Goh Choo San · ×1
+- Gold medal · ×1
+- Golden Bell Awards · ×1
+- Goo Kim Fui · ×1
+- Goodwin Liu · ×1
+- Google China · ×1
+- Gordon H. Sato · ×1
+- Government and politics · ×1
+- Governor of Hawaii · ×1
+- Governor of Washington · ×1
+- Grace Lee Boggs · ×1
+- Grace Lin · ×1
+- Grace Meng · ×1
+- Grace Park · ×1
+- Grace Wong · ×1
+- Grammy Award · ×1
+- Great Barrington · ×1
+- Green Bay Packers · ×1
+- Greenliant Systems · ×1
+- Greg Tseng · ×1
+- Gregg Araki · ×1
+- Gregory Chow · ×1
+- Grey's Anatomy · ×1
+- Griffin Gluck · ×1
+- Guam Legislature · ×1
+- Guamanian Jews · ×1
+- Guanbi policy · ×1
+- Guiding Light · ×1
+- Guitar Hero · ×1
+- Gus Lee · ×1
+- Guy Aoki · ×1
+- Guy Kawasaki · ×1
+- Gwendoline Yeo · ×1
+- Gyo Obata · ×1
+- Ha Jin · ×1
+- Hae Jong Kim · ×1
+- Haing S. Ngor · ×1
+- Hakka Americans · ×1
+- Hale ‘Aina Award · ×1
+- Haley Ishimatsu · ×1
+- Han Hsiang-ning · ×1
+- Han Ong · ×1
+- Hank Chen · ×1
+- Hank Chien · ×1
+- Hans Hoklos · ×1
+- Hao Huang · ×1
+- Happy Days · ×1
+- Happy Tree Friends · ×1
+- Har Gobind Khorana · ×1
+- Harold Hongju Koh · ×1
+- Harold Sakata · ×1
+- Harry B. Harris Jr · ×1
+- Harry Lee · ×1
+- Harry Shum · ×1
+- Harry Shum Jr · ×1
+- Harry Wu · ×1
+- Haruki Nakamura · ×1
+- Harvard Corporation · ×1
+- Harvard University · ×1
+- Harvey Itano · ×1
+- Hasan Minhaj · ×1
+- Haven Lin-Kirk · ×1
+- Hawaii Five-0 · ×1
+- Hawaii Supreme Court · ×1
+- Hayley Kiyoko · ×1
+- Hazel Ying Lee · ×1
+- Heather Fong · ×1
+- Heidi Shyu · ×1
+- Helen Zia · ×1
+- Hells Canyon Massacre · ×1
+- Henry C. Lee · ×1
+- Henry Cho · ×1
+- Henry Liu · ×1
+- Henry T. Yang · ×1
+- Herbert Choy · ×1
+- Hikaru Nakamura · ×1
+- Hikaru Utada · ×1
+- Him Mark Lai · ×1
+- Himalaya Capital · ×1
+- Hines Ward · ×1
+- Hip Sing Association · ×1
+- Hip Sing Tong · ×1
+- Hiram Fong · ×1
+- Hiram L. Fong · ×1
+- Hiro Murai · ×1
+- Hiroaki Aoki · ×1
+- Hiroshi Miyamura · ×1
+- Hisaye Yamamoto · ×1
+- Hispanic and Latino · ×1
+- Hiu Lui Ng · ×1
+- Hoa Nùng · ×1
+- Hoang Kieu · ×1
+- Hofstra University · ×1
+- Hoklo Americans · ×1
+- Hon Chew Hee · ×1
+- Hong Chau · ×1
+- Hong Kong · ×1
+- Hong Kong Americans · ×1
+- Hong Kong Australians · ×1
+- Hong Kong Diaspora · ×1
+- Hong Yen Chang · ×1
+- Hong-Yee Chiu · ×1
+- Hongkun Park · ×1
+- Hop Sing · ×1
+- Horng-Tzer Yau · ×1
+- Hot springs · ×1
+- Houston Dynamo · ×1
+- Houston East Downtown · ×1
+- Howard G. Chua-Eoan · ×1
+- Howard Shu · ×1
+- Hsiao Bi-khim · ×1
+- Hsu Wei-ning · ×1
+- Huajian Gao · ×1
+- Huan Nguyen · ×1
+- Hubert Vo · ×1
+- Hudson Yang · ×1
+- Human Genome Project · ×1
+- Human Giant · ×1
+- Human rights · ×1
+- Human rights LGBT · ×1
+- Humberto Leon · ×1
+- Hung Cao · ×1
+- Hung Huynh · ×1
+- Hung Liu · ×1
+- Hung Wai Ching · ×1
+- Hunter College · ×1
+- Huping Ling · ×1
+- Hwa Chong Institution · ×1
+- Hyphenated American · ×1
+- I Corps · ×1
+- I Love You · ×1
+- I. M. Pei · ×1
+- IBM Deep Blue · ×1
+- IDW Publishing · ×1
+- IM Pei · ×1
+- Ian Chen · ×1
+- Ichiji Tasaki · ×1
+- Ida Liu · ×1
+- Ignatius C. Wang · ×1
+- Image Comics · ×1
+- Immigration Act of 1924 · ×1
+- Imperial Japanese Army · ×1
+- India cuisine · ×1
+- India portal · ×1
+- Indian American · ×1
+- Indra Nooyi · ×1
+- Inspector General · ×1
+- International Examiner · ×1
+- International rankings · ×1
+- Into the Badlands · ×1
+- Iraq War · ×1
+- Irell & Manella · ×1
+- Irene Diamond · ×1
+- Irene Mei Zhi Shum · ×1
+- Irene Ng · ×1
+- Iris Chang · ×1
+- Iris Kyle · ×1
+- Irish Travellers · ×1
+- Iron Chef America · ×1
+- Iron Lung · ×1
+- Isabel Preysler · ×1
+- Iu Mien · ×1
+- Iva Toguri · ×1
+- Ivan Dorschner · ×1
+- Ivan Linn · ×1
+- Ivan Menezes · ×1
+- Ivan Shaw · ×1
+- Ivana Hong · ×1
+- Iwen Chu · ×1
+- J. J. Sakurai · ×1
+- JPMorgan Chase · ×1
+- Jack Hsu · ×1
+- Jack Soo · ×1
+- Jacksonville Jaguars · ×1
+- Jacqueline Mates-Muchin · ×1
+- Jade Snow Wong · ×1
+- Jade Wu · ×1
+- Jaegwon Kim · ×1
+- Jaiden Animations · ×1
+- Jake Cuenca · ×1
+- Jake Fitisemanu · ×1
+- Jakusho Kwong · ×1
+- James Beard Foundation · ×1
+- James C. Ho · ×1
+- James C. Wang · ×1
+- James Chu · ×1
+- James Duval · ×1
+- James Fujimoto · ×1
+- James Hiroyuki Liao · ×1
+- James Ho · ×1
+- James Holzhauer · ×1
+- James Hong · ×1
+- James Iha · ×1
+- James Jean · ×1
+- James K. Okubo · ×1
+- James Kealoha · ×1
+- James Kim · ×1
+- James Kyson Lee · ×1
+- James Park · ×1
+- James S.C. Chao · ×1
+- James Shigeta · ×1
+- James Sun · ×1
+- James Wong Howe · ×1
+- James Yee · ×1
+- James Yuan Chao · ×1
+- Jameson Hsu · ×1
+- Jamie Chung · ×1
+- Jan C. Ting · ×1
+- Jane Kim · ×1
+- Jane Luu · ×1
+- Jane Magazine · ×1
+- Jane Ng · ×1
+- Janel Parrish · ×1
+- Janet Hsieh · ×1
+- Janet Lee · ×1
+- Janet Yang · ×1
+- Janice Chen · ×1
+- Janice Kawaye · ×1
+- Janice Mirikitani · ×1
+- Janice Zahn · ×1
+- Janie Tsao · ×1
+- Janina Gavankar · ×1
+- Japan Cuisine · ×1
+- Japan portal · ×1
+- Japanese American · ×1
+- Jasmine Trias · ×1
+- Jason Chen · ×1
+- Jason Jung · ×1
+- Jason Robertson · ×1
+- Jason Scott Lee · ×1
+- Jason Wu · ×1
+- Jawed Karim · ×1
+- Jay Chern · ×1
+- Jay Kochi · ×1
+- Jay Manuel · ×1
+- Jay Park · ×1
+- Jaycee Chan · ×1
+- Jean Kwok · ×1
+- Jeanette Lee · ×1
+- Jeff Chang · ×1
+- Jeff Kashiwa · ×1
+- Jeff Ng · ×1
+- Jeff Yang · ×1
+- Jefferson Parish · ×1
+- Jeffrey Yi-Lin Forrest · ×1
+- Jen Kao · ×1
+- Jen Sheen · ×1
+- Jenn Tran · ×1
+- Jenna Ushkowitz · ×1
+- Jennie Kwan · ×1
+- Jennifer 8. Lee · ×1
+- Jennifer Chow · ×1
+- Jennifer Tilly · ×1
+- Jennifer Yee · ×1
+- Jennifer Yu · ×1
+- Jennifer Yuh Nelson · ×1
+- Jenny Lin · ×1
+- Jenny Tinghui Zhang · ×1
+- Jenny Yang · ×1
+- Jenny Zhang · ×1
+- Jeong H. Kim · ×1
+- Jeremy Lin · ×1
+- Jerry Hsu · ×1
+- Jerry L. Ross · ×1
+- Jerry Lo · ×1
+- Jessica Jung · ×1
+- Jessica Pegula · ×1
+- Jessica Sanchez · ×1
+- Jessica Yu · ×1
+- Jessie K. Liu · ×1
+- Jessie Liu · ×1
+- Jessika Van · ×1
+- Jet Tila · ×1
+- Jhené Aiko · ×1
+- Jhumpa Lahiri · ×1
+- Ji-young Yoo · ×1
+- Jian Tan · ×1
+- Jianlin Cheng · ×1
+- Jianqing Fan · ×1
+- Jiaoying Summers · ×1
+- Jill Tokuda · ×1
+- Jim Chen · ×1
+- Jim Cheng · ×1
+- Jim Lee · ×1
+- Jim Toy · ×1
+- Jimmy Choo · ×1
+- Jimmy Choo Ltd · ×1
+- Jimmy Meng · ×1
+- Jimmy Ouyang · ×1
+- Jimmy Wong · ×1
+- Jimmy Yu · ×1
+- Jin Au-yeung · ×1
+- Jo Koy · ×1
+- Jo Ling Kent · ×1
+- Joan Chen · ×1
+- Joanna Wang · ×1
+- Jocelyn Enriquez · ×1
+- Jodi Long · ×1
+- Joe Allen Hong · ×1
+- Joe Fong · ×1
+- Joe Hayashi · ×1
+- Joe Hin Tjio · ×1
+- Joe M. Nishimoto · ×1
+- Joe Seo · ×1
+- Joe Zee · ×1
+- Joey Wong · ×1
+- Jogesh Pati · ×1
+- John Aiso · ×1
+- John C. Young · ×1
+- John Chiang · ×1
+- John Cho · ×1
+- John Chuang · ×1
+- John Hancock Center · ×1
+- John J. Sie · ×1
+- John Juanda · ×1
+- John Kapoor · ×1
+- John Lennon · ×1
+- John Liu · ×1
+- John Liu Fugh · ×1
+- John Lone · ×1
+- John R. D'Araujo Jr · ×1
+- John S. Chen · ×1
+- John Tu · ×1
+- John Yang · ×1
+- Johnny "Onionhead" Eng · ×1
+- Johnny Chan · ×1
+- Johnny Damon · ×1
+- Johnny Kan · ×1
+- Johnny Tsunami · ×1
+- Johnny Yong Bosch · ×1
+- Johnson & Johnson · ×1
+- Jon Jang · ×1
+- Jon M. Chu · ×1
+- Jonah Hex · ×1
+- Jonathan A. Yuen · ×1
+- Jonathan Klinsmann · ×1
+- Jonathan Koon · ×1
+- Jonathan Park · ×1
+- Jonny Kim · ×1
+- Jordan Clarkson · ×1
+- Jorge Cham · ×1
+- Jose Calugas · ×1
+- Jose Garcia Villa · ×1
+- Joseph Caravalho · ×1
+- Joseph Hahn · ×1
+- Joseph Heco · ×1
+- Joseph Lin · ×1
+- Joseph Pierce · ×1
+- Josie Natori · ×1
+- José B. Nísperos · ×1
+- Joy Burke · ×1
+- Joy Ride · ×1
+- Joyce Chen · ×1
+- Joyce Kennard · ×1
+- Joyce L. Kennard · ×1
+- Joyce Wong · ×1
+- JuJu Chan · ×1
+- Judy Chu · ×1
+- Judy Yung · ×1
+- Julia Kato · ×1
+- Julia Ling · ×1
+- Julia Nickson · ×1
+- Julia Nickson-Soul · ×1
+- Julie Chen Moonves · ×1
+- Julie Chu · ×1
+- Julie Su · ×1
+- Julie Wu · ×1
+- June Huh · ×1
+- Juniper Networks · ×1
+- Junying Yu · ×1
+- Juris Doctor · ×1
+- Justin Chon · ×1
+- Justin Jones · ×1
+- Justin Kan · ×1
+- Justin Lin · ×1
+- Justin Lo · ×1
+- Justin Nozuka · ×1
+- Jōdo Shinshū · ×1
+- K. Connie Kang · ×1
+- K. R. Sridhar · ×1
+- K. W. Lee · ×1
+- KPop Demon Hunters · ×1
+- Kah Kyung Cho · ×1
+- Kahr Arms · ×1
+- Kai Huang · ×1
+- Kaiji Tang · ×1
+- Kaisik Wong · ×1
+- Kaitlyn Chen · ×1
+- Kaity Tong · ×1
+- Kal Penn · ×1
+- Kalei Mau · ×1
+- Kaleo Moylan · ×1
+- Kalpana Chawla · ×1
+- Kamala Harris · ×1
+- Kamala Lopez · ×1
+- Kamila Shamsie · ×1
+- Kang Zhang · ×1
+- Kang-i Sun Chang · ×1
+- Kanoa Igarashi · ×1
+- Kansas City Royals · ×1
+- Kansen Chu · ×1
+- Kaoru Moto · ×1
+- Karan Soni · ×1
+- Karate Kid · ×1
+- Karen Chen · ×1
+- Karen Goh · ×1
+- Karen Kwan · ×1
+- Karen O · ×1
+- Karen Tei Yamashita · ×1
+- Karenina Sunny Halim · ×1
+- Karin Anna Cheung · ×1
+- Karlee Perez · ×1
+- Kat Zhang · ×1
+- Kate Liu · ×1
+- Katherine Tai · ×1
+- Kathryn Doi Todd · ×1
+- Katie Chang · ×1
+- Katrina Law · ×1
+- Katrina Leung · ×1
+- Katy Tang · ×1
+- Kawika Shoji · ×1
+- Kay Kinoshita · ×1
+- Kayla Blake · ×1
+- Kaylani Lei · ×1
+- Kayo Hatta · ×1
+- Kazuo Otani · ×1
+- Ke Huy Quan · ×1
+- Keanu Reeves · ×1
+- Kei Kobayashi · ×1
+- Keiiti Aki · ×1
+- Keiko Agena · ×1
+- Keith Yamamoto · ×1
+- Kelis Rogers · ×1
+- Kelly Hu · ×1
+- Kelly Lin · ×1
+- Kelly Marie Tran · ×1
+- Kelsey Chow · ×1
+- Kelsey Merritt · ×1
+- Kelvin Han Yee · ×1
+- Kelvin Yu · ×1
+- Ken Hoang · ×1
+- Ken Hom · ×1
+- Ken Jeong · ×1
+- Ken Kashiwahara · ×1
+- Ken Leung · ×1
+- Ken Lin · ×1
+- Ken San Jose · ×1
+- Ken Wu · ×1
+- Kenji Uchino · ×1
+- Kenn Navarro · ×1
+- Kenneth Choi · ×1
+- Kenneth K. Tanaka · ×1
+- Kenneth Lin · ×1
+- Kenneth P. Moritsugu · ×1
+- Kenneth Tse · ×1
+- Kent Ninomiya · ×1
+- Keone Young · ×1
+- Kero One · ×1
+- Kevin Cheng · ×1
+- Kevin Tan · ×1
+- Kevin Tsujihara · ×1
+- Kevin Wong · ×1
+- Kevin Woo · ×1
+- Kevin Wu · ×1
+- Keye Luke · ×1
+- Khalil Fong · ×1
+- Ki Hong Lee · ×1
+- Kiana Tom · ×1
+- Kiki Wong · ×1
+- Kill Bill · ×1
+- Killing of Akai Gurley · ×1
+- Killing of Vincent Chin · ×1
+- Kim Ng · ×1
+- Kim Pegula · ×1
+- Kim Thayil · ×1
+- Kimberly Yee · ×1
+- Kimiko Glenn · ×1
+- Kimora Lee Simmons · ×1
+- Kingdom of Middag · ×1
+- Kingdom of Tungning · ×1
+- Kingston Technologies · ×1
+- Kingston Technology · ×1
+- Kinjiro Matsudaira · ×1
+- Kiran Chetry · ×1
+- Kirk Hammett · ×1
+- Kittian and Nevisian · ×1
+- Kiyoshi K. Muranaga · ×1
+- Kjell N. Lindgren · ×1
+- Know My Name · ×1
+- Kodi Lee · ×1
+- Kolten Wong · ×1
+- Korea cuisine · ×1
+- Korean American · ×1
+- Kris Dim · ×1
+- Kristen Kish · ×1
+- Kristi Yamaguchi · ×1
+- Kristie Lu Stout · ×1
+- Kristina Wong · ×1
+- Krystal Jung · ×1
+- Kuai Kuai culture · ×1
+- Kumail Nanjiani · ×1
+- Kumar Barve · ×1
+- Kumar Malavalli · ×1
+- Kung Fu Panda 2 · ×1
+- Kurt Lee · ×1
+- Kurt Moylan · ×1
+- Kurt Suzuki · ×1
+- Kwan Um School of Zen · ×1
+- Kwang-Ping Hsu · ×1
+- Kyla Ross · ×1
+- Kyle Larson · ×1
+- Kármán line · ×1
+- LA Galaxy · ×1
+- LGBTQ history · ×1
+- LPGA Tour · ×1
+- Labor movement · ×1
+- Lalaine Vergara-Paras · ×1
+- Lam M. Nguyen · ×1
+- Lam Research · ×1
+- Lan Samantha Chang · ×1
+- Lance Ito · ×1
+- Lance Krall · ×1
+- Lanhee Chen · ×1
+- Laos portal · ×1
+- Laotian Civil War · ×1
+- Lara Veronin · ×1
+- Larissa Lam · ×1
+- Larry Asera · ×1
+- Larry Hama · ×1
+- Larry Ramos · ×1
+- Larry Wu-tai Chin · ×1
+- Las Vegas · ×1
+- Last Comic Standing · ×1
+- Lau Sing Kee · ×1
+- Laura Chang · ×1
+- Laura Ling · ×1
+- Laura Shigihara · ×1
+- Lauren Tom · ×1
+- Laurence Yep · ×1
+- Law & Order · ×1
+- Law and Order · ×1
+- Law enforcement · ×1
+- Lawrence Kao · ×1
+- Lawson Fusao Inada · ×1
+- Laxman Narasimhan · ×1
+- Lay Nam Chang · ×1
+- Leah Dizon · ×1
+- Leana Wen · ×1
+- Leandro Aragoncillo · ×1
+- Lee Hoi-chuen · ×1
+- Lee Kiefer · ×1
+- Lee Tung Foo · ×1
+- Lee Yuk-Wing · ×1
+- Leehom Wang · ×1
+- Leland Yee · ×1
+- Lena Park · ×1
+- Lenhard Ng · ×1
+- Lenore Chinn · ×1
+- Leon Chua · ×1
+- Leonard Wu · ×1
+- Leroy Chiao · ×1
+- Lew Hing · ×1
+- Li Lu · ×1
+- Liane Sato · ×1
+- Lieutenant Colonel · ×1
+- Lilan Bowden · ×1
+- Lily Lee Chen · ×1
+- Lily Qi · ×1
+- Lily Wu · ×1
+- Lily Zhang · ×1
+- Lin He · ×1
+- Lin Yutang · ×1
+- Linda Park · ×1
+- Linda Sue Park · ×1
+- Lindsay Price · ×1
+- Lindy Li · ×1
+- Ling Ling Chang · ×1
+- Ling Ma · ×1
+- Linkin Park · ×1
+- Lip-Bu Tan · ×1
+- Lisa Furukawa · ×1
+- Lisa Ling · ×1
+- Lisa Onodera · ×1
+- Lisa See · ×1
+- Lisa Wang · ×1
+- List of Hmong Americans · ×1
+- List of banks · ×1
+- Lists of Americans · ×1
+- Lists of Chinatowns · ×1
+- Little Pete · ×1
+- Liu Jipiao · ×1
+- Liu Kwang-ching · ×1
+- Liu Yifei · ×1
+- Living Stream Ministry · ×1
+- Liza Lapira · ×1
+- Lizzie McGuire · ×1
+- Long Beach · ×1
+- Look Tin Eli · ×1
+- Lori Tan Chinn · ×1
+- Los Angeles · ×1
+- Los Angeles Dodgers · ×1
+- Los Angeles Times · ×1
+- Los Angeles Wildcats · ×1
+- Lou Diamond Phillips · ×1
+- Lou Pai · ×1
+- Louis Ozawa Changchien · ×1
+- Louisiana Creole · ×1
+- Louisiana Isleños · ×1
+- Louvre Pyramid · ×1
+- Love Boat · ×1
+- Love boat · ×1
+- Lu Jeu Sham · ×1
+- Lucia Hwong · ×1
+- Lucy Liu · ×1
+- Lue Gim Gong · ×1
+- Lulu Antariksa · ×1
+- Lulu Wang · ×1
+- Luly Yang · ×1
+- Lynda Barry · ×1
+- Lynn Chen · ×1
+- M Butterfly · ×1
+- MC Jin · ×1
+- MICHELIN Guide · ×1
+- Ma Dunjing · ×1
+- Ma Hongkui · ×1
+- Mabel Ping-Hua Lee · ×1
+- MacArthur Fellow · ×1
+- MacArthur Fellowship · ×1
+- MacArthur Foundation · ×1
+- Madhur Jaffrey · ×1
+- Madison Hu · ×1
+- Mae Yih · ×1
+- Magdalen Hsu-Li · ×1
+- Maggie Gee · ×1
+- Maggie Q · ×1
+- Magistrates and mayors · ×1
+- Mai-mai Sze · ×1
+- Maia Shibutani · ×1
+- Major League Baseball · ×1
+- Malan Breton · ×1
+- Malaysia cuisine · ×1
+- Malaysian Americans · ×1
+- Malaysian Chinese · ×1
+- Malese Jow · ×1
+- Malinda Lo · ×1
+- Mandarin policy · ×1
+- Manhattan Project · ×1
+- Manick Sorcar · ×1
+- Manjul Bhargava · ×1
+- Manoj Bhargava · ×1
+- Mara Huling Langevin · ×1
+- March Fong Eu · ×1
+- Margaret Chin · ×1
+- Margaret Cho · ×1
+- Margaret Chung · ×1
+- Maria Ho · ×1
+- Maria Kannon Zen Center · ×1
+- Marie Lu · ×1
+- Marie Matiko · ×1
+- Marie Morisawa · ×1
+- Marilyn Chin · ×1
+- Marilyn Strickland · ×1
+- Maritime industries · ×1
+- Marjorie Wong Hee · ×1
+- Mark Chung · ×1
+- Mark Dacascos · ×1
+- Mark Fischbach · ×1
+- Mark Foo · ×1
+- Mark L. Polansky · ×1
+- Mark Takai · ×1
+- Mark Takano · ×1
+- Mark Tuan · ×1
+- Mark-Paul Gosselaar · ×1
+- Martha Graham · ×1
+- Martial law · ×1
+- Martin Nievera · ×1
+- Martin Wong · ×1
+- Martin Yan · ×1
+- Marvel Comics · ×1
+- Mary Anne Franks · ×1
+- Mary Ping · ×1
+- Mary Tape · ×1
+- Masako Katsura · ×1
+- Masako Morishita · ×1
+- Masato Nakae · ×1
+- Masatoshi Nei · ×1
+- Masi Oka · ×1
+- Matal v. Tam · ×1
+- Match Group · ×1
+- Mathew Dumba · ×1
+- Matsu dialect · ×1
+- Matt Heafy · ×1
+- Matthew K. Fong · ×1
+- Matthew Libatique · ×1
+- Matthew Moy · ×1
+- Matthew Yang King · ×1
+- Maulik Pancholy · ×1
+- Maxine Hong Kingston · ×1
+- May Pang · ×1
+- May Sun · ×1
+- Maya Erskine · ×1
+- Maya Lin · ×1
+- Mayor of Boston · ×1
+- Mayor of New York City · ×1
+- Mayor of Wichita · ×1
+- Mazie Hirono · ×1
+- McKinsey & Company · ×1
+- McSam Hotel Group · ×1
+- Medal of Honor · ×1
+- Medical Corps · ×1
+- Mee Moua · ×1
+- Meg & Dia · ×1
+- Meg Tilly · ×1
+- Megan Lawless · ×1
+- Mei Melancon · ×1
+- Meiling Melançon · ×1
+- Mel Chin · ×1
+- Melissa Chan · ×1
+- Melissa Doi · ×1
+- Melissa Lee · ×1
+- Melissa Miranda · ×1
+- Melissa Ng · ×1
+- Melissa de la Cruz · ×1
+- Merrill's Marauders · ×1
+- Mervyn Dymally · ×1
+- Metro Detroit · ×1
+- Metropolitan areas · ×1
+- Mia Gregerson · ×1
+- Miami Heat · ×1
+- Miami Marlins · ×1
+- Michael Chang · ×1
+- Michael Copon · ×1
+- Michael K. Nagata · ×1
+- Michael Kang · ×1
+- Michael Paul Chan · ×1
+- Michael Stevenson · ×1
+- Michael Wong · ×1
+- Michael Yamashita · ×1
+- Michaela Conlin · ×1
+- Michelle Branch · ×1
+- Michelle Jin · ×1
+- Michelle Krusiec · ×1
+- Michelle Kwan · ×1
+- Michelle Lee · ×1
+- Michelle Malkin · ×1
+- Michelle Steel · ×1
+- Michelle Waterson-Gomez · ×1
+- Michelle Wie · ×1
+- Michelle Wu · ×1
+- Michelle Ye · ×1
+- Michelle Yeoh · ×1
+- Michi Weglyn · ×1
+- Michigan Legislature · ×1
+- Michiko Kakutani · ×1
+- Michio Itō · ×1
+- Michio Kaku · ×1
+- Microchip Technology · ×1
+- Micron Technology · ×1
+- Midori Gotō · ×1
+- Mike Honda · ×1
+- Mike Lum · ×1
+- Mike Magpayo · ×1
+- Mike Park · ×1
+- Mike Relm · ×1
+- Mike Shinoda · ×1
+- Miki Gorman · ×1
+- Mikio Hasemoto · ×1
+- Military history · ×1
+- Mimi So · ×1
+- Min Chiu Li · ×1
+- Min Chueh Chang · ×1
+- Min H. Kao · ×1
+- Min Kao · ×1
+- Min Zhu · ×1
+- Mina Kimes · ×1
+- Minae Noji · ×1
+- Mindy Kaling · ×1
+- Ming Chang · ×1
+- Ming Chin · ×1
+- Ming Freeman · ×1
+- Ming Sen Shiue · ×1
+- Ming Tsai · ×1
+- Ming-Na Wen · ×1
+- Minh Hương · ×1
+- Minoru Yamasaki · ×1
+- Minoru Yasui · ×1
+- Mira Nair · ×1
+- Mirai Nagasu · ×1
+- Miranda Kwok · ×1
+- Miriam Weeks · ×1
+- Miss America 2014 · ×1
+- Miss Chinatown USA · ×1
+- Miss Ko · ×1
+- Mississippi Delta · ×1
+- Miya Cech · ×1
+- Miyoshi Umeki · ×1
+- Mochi Media · ×1
+- Mock Duck · ×1
+- Mohini Bhardwaj · ×1
+- Molly Yeh · ×1
+- Mong Wong · ×1
+- Monika Chiang · ×1
+- Monique Lhuillier · ×1
+- Monster Cable · ×1
+- Monterey Park · ×1
+- Moon Bloodgood · ×1
+- Moon Kook-jin · ×1
+- Morgan Chu · ×1
+- Morris Chang · ×1
+- Mountain Brothers · ×1
+- Ms. Marvel · ×1
+- Mu-Tao Wang · ×1
+- Mun Charn Wong · ×1
+- Muslim Chaplain · ×1
+- Mutsuko Soma · ×1
+- Myanmar Kokang · ×1
+- Mynette Louie · ×1
+- Mysterious Skin · ×1
+- NASA Astronaut Group · ×1
+- NASA Astronaut Group 13 · ×1
+- NASA Astronaut Group 15 · ×1
+- NASA Astronaut Group 16 · ×1
+- NASA Astronaut Group 17 · ×1
+- NASA Astronaut Group 20 · ×1
+- NASA Astronaut Group 22 · ×1
+- NASA Astronaut Group 8 · ×1
+- NASA Astronaut Group 9 · ×1
+- NBC News · ×1
+- NBC Nightly News · ×1
+- NCAA Division I · ×1
+- NYPD Blue · ×1
+- Nadia Ali · ×1
+- Nadiya Anderson · ×1
+- Naeem Khan · ×1
+- Nai Phuan Ong · ×1
+- Nai-Chang Yeh · ×1
+- Nan Quan Ma Ma · ×1
+- Nan Zhang · ×1
+- Nancy Kwan · ×1
+- Nancy McDonie · ×1
+- Nancy Wang Yuen · ×1
+- Nancy Zhou · ×1
+- Nancy-Ann DeParle · ×1
+- Naomi Osaka · ×1
+- Nargis Fakhri · ×1
+- Natalie Anderson · ×1
+- Natalie Coughlin · ×1
+- Natalie Nakase · ×1
+- Natasha Kai · ×1
+- Nathan Adrian · ×1
+- Nathan Chen · ×1
+- National Hockey League · ×1
+- National Public Radio · ×1
+- National parks · ×1
+- National symbols · ×1
+- Native American · ×1
+- Native Hawaiian · ×1
+- Navajo Nation · ×1
+- Navi Rawat · ×1
+- Navy Cross · ×1
+- Navy SEAL · ×1
+- Nazi era · ×1
+- Neal Mohan · ×1
+- Neiman Marcus · ×1
+- New England Patriots · ×1
+- New Hampshire · ×1
+- New Jersey · ×1
+- New Jersey Edison · ×1
+- New Orleans · ×1
+- New York · ×1
+- New York City · ×1
+- New York City Ballet · ×1
+- New York City Council · ×1
+- New York City Manhattan · ×1
+- New York Islanders · ×1
+- New York Knicks · ×1
+- New York Mets · ×1
+- New York State Assembly · ×1
+- New York State Senate · ×1
+- New York State Senator · ×1
+- New York Supreme Court · ×1
+- New York Times · ×1
+- New York Yankees · ×1
+- New Zealand · ×1
+- New Zealand cuisine · ×1
+- New immigrants · ×1
+- Newbery Honor · ×1
+- Newbery Medal · ×1
+- Ngo Quang Truong · ×1
+- Nguyễn Ngọc Loan · ×1
+- Nichkhun Horvejkul · ×1
+- Nick Manabat · ×1
+- Nicki Minaj · ×1
+- Nicole Jung · ×1
+- Nicole Scherzinger · ×1
+- Nicole Shanahan · ×1
+- Night markets · ×1
+- Niki Nakayama · ×1
+- Nikki Haley · ×1
+- Niniane Wang · ×1
+- Ninth Circuit · ×1
+- Niraj Shah · ×1
+- No Doubt · ×1
+- Nobel Prize · ×1
+- Nobel Prize in Physics · ×1
+- Nobu McCarthy · ×1
+- Nobuaki Iwatake · ×1
+- Noel Francisco · ×1
+- Noel Lee · ×1
+- Nora Lum · ×1
+- Norah Jones · ×1
+- Norm Chow · ×1
+- Norman Bay · ×1
+- Norman Liu · ×1
+- Norman Mineta · ×1
+- North African · ×1
+- North Carolina · ×1
+- North Miami Beach · ×1
+- North–South divide · ×1
+- Notable individuals · ×1
+- Noureen DeWulf · ×1
+- Nylon Magazine · ×1
+- Nymphia Wind · ×1
+- Ocean Vuong · ×1
+- Office of the President · ×1
+- Oklahoma City · ×1
+- Oklahoma Senate · ×1
+- Old Stock · ×1
+- Olivia Munn · ×1
+- Olivia Rodrigo · ×1
+- Olympic flagbearers · ×1
+- One Hundred Years · ×1
+- Only Won · ×1
+- Operation Fox Hunt · ×1
+- Operation Sky Net · ×1
+- Oregon State Senate · ×1
+- Organized crime · ×1
+- Oscar A. Solis · ×1
+- Oscar Hilman · ×1
+- Oscar Tang · ×1
+- Overseas Chinese · ×1
+- Overseas Chinese banks · ×1
+- Overseas Taiwanese · ×1
+- Pacific theater · ×1
+- Padma Kuppa · ×1
+- Padma Lakshmi · ×1
+- Padmasree Warrior · ×1
+- Paeng Nepomuceno · ×1
+- Pai Hsien-yung · ×1
+- Pakistan cuisine · ×1
+- Pakistan portal · ×1
+- Palo Alto · ×1
+- Palo Alto Networks · ×1
+- Panda Express · ×1
+- Paolo Montalban · ×1
+- Papua New Guinea · ×1
+- Parks and Recreation · ×1
+- Parry Shen · ×1
+- Particle Physicist · ×1
+- Pat Morita · ×1
+- Pat Suzuki · ×1
+- Patrick Chung · ×1
+- Patrick Soon-Shiong · ×1
+- Patsy Takemoto Mink · ×1
+- Patti Yasutake · ×1
+- Patty Hou · ×1
+- Paul Anka · ×1
+- Paul C. W. Chu · ×1
+- Paul C. Yang · ×1
+- Paul Kuroda · ×1
+- Paul M. Nakasone · ×1
+- Paul Matsudaira · ×1
+- Paul Tanaka · ×1
+- Paul Terasaki · ×1
+- Peabody Award · ×1
+- Pedram Javaheri · ×1
+- Peggy Cherng · ×1
+- Pehong Chen · ×1
+- Pei-Yuan Wei · ×1
+- Peidong Yang · ×1
+- Peng Zhao · ×1
+- Peranakan Chinese · ×1
+- Performing arts · ×1
+- Perry Chen · ×1
+- Person of the Year · ×1
+- Peru Chifa · ×1
+- Peter Aduja · ×1
+- Peter Bacho · ×1
+- Peter C. Phan · ×1
+- Peter Chong · ×1
+- Peter Chung · ×1
+- Peter Ho · ×1
+- Peter Koo · ×1
+- Peter Kwong · ×1
+- Peter Mui · ×1
+- Peter Som · ×1
+- Peyton Elizabeth Lee · ×1
+- PhD Comics · ×1
+- Pharmaceutical industry · ×1
+- Philip Ahn · ×1
+- Philip Jaisohn · ×1
+- Philippine Army · ×1
+- Philippines cuisine · ×1
+- Philippines portal · ×1
+- Phillip King · ×1
+- Phillip Lim · ×1
+- Phuket Baba · ×1
+- Ping Chong · ×1
+- Ping Fu · ×1
+- Ping On · ×1
+- Ping Tom · ×1
+- Pittsburgh Steelers · ×1
+- Planned Parenthood · ×1
+- Plants vs. Zombies · ×1
+- Political issues · ×1
+- Political parties · ×1
+- Ponzi scheme · ×1
+- Pop music · ×1
+- Portia Li · ×1
+- Portia Wu · ×1
+- Poy Gum Lee · ×1
+- Prabal Gurung · ×1
+- Pran Nath · ×1
+- Preeta D. Bansal · ×1
+- Princeton University · ×1
+- Priscilla Chan · ×1
+- Project Runway · ×1
+- Protected species · ×1
+- Public holidays · ×1
+- Public housing · ×1
+- Puerto Rican · ×1
+- Puerto Rican Jews · ×1
+- Puerto Rico · ×1
+- Puerto Rico cuisine · ×1
+- Pulitzer Prize · ×1
+- Punit Renjen · ×1
+- Punjabi Mexican · ×1
+- Purple Heart · ×1
+- Pussycat Dolls · ×1
+- Qian Julie Wang · ×1
+- Qian Xuesen · ×1
+- Qing dynasty · ×1
+- Qingtianese diaspora · ×1
+- Qualcomm Atheros · ×1
+- Quang X. Pham · ×1
+- Quentin Lee · ×1
+- Quest Crew · ×1
+- Qui Nguyen · ×1
+- R. F. Kuang · ×1
+- Rachel Paulose · ×1
+- Raees Warsi · ×1
+- Rafael Kayanan · ×1
+- Raghuram Rajan · ×1
+- Rahsaan Noor · ×1
+- Raj Bhakta · ×1
+- Raj Bhavsar · ×1
+- Raj Chetty · ×1
+- Raj Rajaratnam · ×1
+- Raj Subramaniam · ×1
+- Raja Chari · ×1
+- Raja Fenske · ×1
+- Raja Kumari · ×1
+- Rajat Gupta · ×1
+- Rajeev Ram · ×1
+- Rajeev Suri · ×1
+- Rajé Shwari · ×1
+- Ram Shriram · ×1
+- Ramani Ayer · ×1
+- Ramon Ibanga Jr · ×1
+- Ramon S. Subejano · ×1
+- Randall Duk Kim · ×1
+- Randall Park · ×1
+- Randolph Roque Calvo · ×1
+- Randy Romero · ×1
+- Raquel C. Bono · ×1
+- Ravi Kapoor · ×1
+- Ravi Shankar · ×1
+- Ray Chang · ×1
+- Ray Gallardo · ×1
+- Raymond Chen · ×1
+- Raymond Kwok Chow · ×1
+- Raymond Wu · ×1
+- Reagan Louie · ×1
+- Rear Admiral · ×1
+- Rebecca Schaeffer · ×1
+- Red Azalea · ×1
+- Regie Cabico · ×1
+- Regions of Taiwan · ×1
+- Reiko Aylesworth · ×1
+- Reina Maruyama · ×1
+- Related groups · ×1
+- Relic Hunter · ×1
+- Religion Baháʼí · ×1
+- Rena Inoue · ×1
+- Rene Gube · ×1
+- Republic of China · ×1
+- Republic of Congo · ×1
+- Republic of Formosa · ×1
+- Republic of Korea · ×1
+- Republican Party · ×1
+- Reservation Dogs · ×1
+- Retreat to Taiwan · ×1
+- Revathi Advaithi · ×1
+- Richard Chai · ×1
+- Richard Chang · ×1
+- Richard Chen · ×1
+- Richard Chew · ×1
+- Richard Lin · ×1
+- Richard Lui · ×1
+- Richard On · ×1
+- Richard Pan · ×1
+- Richard Quitevis · ×1
+- Richmond District · ×1
+- Rick Yune · ×1
+- Rickie Fowler · ×1
+- Rina Banerjee · ×1
+- Ritu Raj · ×1
+- Rob Bonta · ×1
+- Rob Schneider · ×1
+- Robert A. Nakamura · ×1
+- Robert C. T. Lee · ×1
+- Robert Campman · ×1
+- Robert Chen · ×1
+- Robert Ito · ×1
+- Robert John Bardo · ×1
+- Robert K. Hur · ×1
+- Robert T. Huang · ×1
+- Robert T. Kuroda · ×1
+- Robin Shou · ×1
+- Rock Springs massacre · ×1
+- Rockefeller University · ×1
+- Rodney Kageyama · ×1
+- Roger Fan · ×1
+- Roger H. Chen · ×1
+- Roger Lee · ×1
+- Roger Tsien · ×1
+- Roger Wang · ×1
+- Roger Y. Tsien · ×1
+- Rolling Stone · ×1
+- Romeo Tanghal · ×1
+- Romesh T. Wadhwani · ×1
+- Ron Chew · ×1
+- Ron J. MacLaren · ×1
+- Ron Yuan · ×1
+- Ronald Lew · ×1
+- Ronald Reagan · ×1
+- Ronald Takaki · ×1
+- Ronny Chieng · ×1
+- Rosalie Chiang · ×1
+- Rosalind Chao · ×1
+- Rose Zhang · ×1
+- Ross Butler · ×1
+- Roy Choi · ×1
+- Roy Matsumoto · ×1
+- Roy Yamaguchi · ×1
+- Royal Lao Army · ×1
+- Ruben A. Aquino · ×1
+- Ruben Habito · ×1
+- Ruby Yang · ×1
+- Rudolph Davila · ×1
+- Rudy Gunawan · ×1
+- Rui Xu · ×1
+- Rupert Jee · ×1
+- Russell Wong · ×1
+- Ruth Chan Jang · ×1
+- Ryan Higa · ×1
+- Ryan Potter · ×1
+- Réunion 1 · ×1
+- S. I. Hayakawa · ×1
+- SHI International Corp · ×1
+- Sab Shimono · ×1
+- Sachiko Tsuruta · ×1
+- Sacramento Kings · ×1
+- Sada Cumber · ×1
+- Sadao Munemori · ×1
+- Saghir Tahir · ×1
+- Saint Lucian · ×1
+- Salma Arastu · ×1
+- Salt Lake City · ×1
+- Sam Chang · ×1
+- Sam Chu Lin · ×1
+- Sam Milby · ×1
+- Sam Tsui · ×1
+- Sam Wang · ×1
+- Samantha Win · ×1
+- Sameer Bhattacharya · ×1
+- Sammy Lee · ×1
+- Samuel C. C. Ting · ×1
+- Samuel C.C. Ting · ×1
+- Samuel Ting · ×1
+- San Antonio · ×1
+- San Diego · ×1
+- San Francisco · ×1
+- San Francisco 49ers · ×1
+- San Francisco Bay · ×1
+- San Francisco Chinatown · ×1
+- San Francisco Chronicle · ×1
+- San Francisco Giants · ×1
+- San Gabriel Valley · ×1
+- San Jose · ×1
+- San Jose City Councilor · ×1
+- Sanbō Kyōdan · ×1
+- Sandeep Mathrani · ×1
+- Sandra Lee · ×1
+- Sandra Oh · ×1
+- Sandra Ung · ×1
+- Sang Hyun Lee · ×1
+- Sanjay Gupta · ×1
+- Sanjaya Malakar · ×1
+- Sanjit Biswas · ×1
+- Santa J. Ono · ×1
+- Santa Ono · ×1
+- Satoshi Hirayama · ×1
+- Saturday Night Live · ×1
+- Sau Lan Wu · ×1
+- Saumitra Saxena · ×1
+- Saved by the Bell · ×1
+- Saving Face · ×1
+- Scenic areas · ×1
+- Scott Jung · ×1
+- Scott Kawasaki · ×1
+- Scott Sassa · ×1
+- Scripps College · ×1
+- Sean Davis · ×1
+- Sean Lennon · ×1
+- Sean Reyes · ×1
+- Seattle riot of 1886 · ×1
+- Seattle-Tacoma Seattle · ×1
+- Sebastian Seung · ×1
+- Second Lieutenant · ×1
+- Secretary of Commerce · ×1
+- Secretary of Energy · ×1
+- Secretary of Guam · ×1
+- Secretary of Labor · ×1
+- Sei Fujii · ×1
+- Seiji Ozawa · ×1
+- Semiconductor industry · ×1
+- Sendhil Ramamurthy · ×1
+- Seong Moy · ×1
+- September 11 attacks · ×1
+- Sequoia Capital · ×1
+- Sessue Hayakawa · ×1
+- Seung Sahn · ×1
+- Seung-Hui Cho · ×1
+- Sewell Chan · ×1
+- Sex trafficking · ×1
+- Seyoon Kim · ×1
+- Shaffer Chimere Smith · ×1
+- Shahid Khan · ×1
+- Shane Victorino · ×1
+- Shanghai Kiss · ×1
+- Shannon Lee · ×1
+- Shannyn Sossamon · ×1
+- Shar Dubey · ×1
+- Sharon Leal · ×1
+- Sharon Tay · ×1
+- Shaw Prize · ×1
+- Shawn Wasabi · ×1
+- Shawn Wong · ×1
+- Shawna Yang Ryan · ×1
+- Shay Mitchell · ×1
+- Shayna Baszler · ×1
+- Sheetal Sheth · ×1
+- Sheila Lirio Marcelo · ×1
+- Shelly Hwang · ×1
+- Shen Wei · ×1
+- Sheng Thao · ×1
+- Sheng Yen · ×1
+- Sherman Wu · ×1
+- Sherry Chen · ×1
+- Sheryl WuDunn · ×1
+- Shi Yan Ming · ×1
+- Shien Biau Woo · ×1
+- Shih-Chun Wang · ×1
+- Shiing-Shen Chern · ×1
+- Shin Koyamada · ×1
+- Shin Lim · ×1
+- Shing-Tung Yau · ×1
+- Shinya Inoué · ×1
+- Shinyei Nakamine · ×1
+- Shizuya Hayashi · ×1
+- Short Round · ×1
+- Shoucheng Zhang · ×1
+- Shuji Nakamura · ×1
+- Shunryu Suzuki · ×1
+- Sichan Siv · ×1
+- Sierra Leonean · ×1
+- Sign Language · ×1
+- Silver Star · ×1
+- Simi Valley · ×1
+- Simon Cho · ×1
+- Simon Tam · ×1
+- Singaporean Americans · ×1
+- Sinitic Mandarin · ×1
+- Sirisha Bandla · ×1
+- Skankin Pickle · ×1
+- Slippery Rock · ×1
+- Smashing Pumpkins · ×1
+- Social issues · ×1
+- Society portal · ×1
+- Soleil Ho · ×1
+- Somen Banerjee · ×1
+- Sonia Syngal · ×1
+- Sonja Sohn · ×1
+- Sono Osato · ×1
+- Sonya Thomas · ×1
+- Soo Yong · ×1
+- Soon Yu · ×1
+- Sophia Yan · ×1
+- South Africa · ×1
+- South African · ×1
+- South Asian · ×1
+- South Asians · ×1
+- South Sudanese · ×1
+- South Vietnam · ×1
+- Southeast Asian · ×1
+- Soviet deportations · ×1
+- Sow-Hsin Chen · ×1
+- Soyuz MS-27 · ×1
+- Soyuz TMA-05M · ×1
+- Soyuz TMA-17M · ×1
+- Soyuz TMA-2 · ×1
+- Soyuz TMA-5 · ×1
+- SpaceX Crew-3 · ×1
+- SpaceX Crew-4 · ×1
+- SpaceX Crew-9 · ×1
+- Spanish Formosa · ×1
+- Spark Matsunaga · ×1
+- Special municipalities · ×1
+- Sports Baseball · ×1
+- Squirrel Hill · ×1
+- Sri Lanka · ×1
+- Sri Lankan · ×1
+- St. Louis · ×1
+- Staff Secretary · ×1
+- Standard of living · ×1
+- Stanford University · ×1
+- Stanley Huang · ×1
+- Stanley Tang · ×1
+- Star Trek · ×1
+- Star Wars · ×1
+- Stargate Universe · ×1
+- Starz Inc · ×1
+- State senator · ×1
+- State-owned enterprises · ×1
+- Staten Island · ×1
+- Stella Abrera · ×1
+- Stephanie Chang · ×1
+- Stephanie Hsu · ×1
+- Stephanie Lin · ×1
+- Stephanie Trong · ×1
+- Stephen Chao · ×1
+- Stephen Shing-Toung Yau · ×1
+- Stephen Tse · ×1
+- Stephen Z.D. Cheng · ×1
+- Steve Aoki · ×1
+- Steve Banerjee · ×1
+- Steve Byrne · ×1
+- Steve Chan · ×1
+- Steve Nguyen · ×1
+- Steve Park · ×1
+- Steve Sanghi · ×1
+- Steven Chu · ×1
+- Steven Ho · ×1
+- Steven Universe · ×1
+- Steven Yeun · ×1
+- Stock exchange · ×1
+- Story of Your Life · ×1
+- Straits-Born Chinese · ×1
+- Street Fighter · ×1
+- String Cheese Incident · ×1
+- Stuart Fairchild · ×1
+- Su Bong · ×1
+- Subir Sachdev · ×1
+- Subrah Iyar · ×1
+- Sue Mi Terry · ×1
+- Sui Sin Far · ×1
+- Sumiko Hennessy · ×1
+- Sun Microsystems · ×1
+- Sun-Yung Alice Chang · ×1
+- Sung Kang · ×1
+- Sung Kim · ×1
+- SungWon Cho · ×1
+- Sunisa Lee · ×1
+- Sunita Williams · ×1
+- Sunny Garcia · ×1
+- Sunny Lee · ×1
+- Sunset District · ×1
+- Super Bowl XL · ×1
+- Susan Ahn Cuddy · ×1
+- Susan C. Lee · ×1
+- Susan K. Mashiko · ×1
+- Susumu Ito · ×1
+- Susumu Ohno · ×1
+- Suzanne Vares-Lum · ×1
+- Suzie Yeung · ×1
+- Syrian Jews · ×1
+- Syukuro Manabe · ×1
+- Sán Dìu · ×1
+- Sōyū Matsuoka · ×1
+- T. K. Seung · ×1
+- T. V. Carpio · ×1
+- T. Y. Lin International · ×1
+- T.H. Chan · ×1
+- TIBCO Software · ×1
+- TJ Cox · ×1
+- Tabitha Yim · ×1
+- Tacoma riot of 1885 · ×1
+- Tadashi Fukami · ×1
+- Taguba Report · ×1
+- Taiwan Diaspora · ×1
+- Taiwan Miracle · ×1
+- Taiwan articles History · ×1
+- Taiwan studies · ×1
+- Taiwan under Qing rule · ×1
+- Taiwanese Americans · ×1
+- Taiwanese Australians · ×1
+- Taiwanese Hokkien · ×1
+- Taiwanese nationalism · ×1
+- Taiwanese people · ×1
+- Taiwanese wave · ×1
+- Take the Lead · ×1
+- Takeshi Oka · ×1
+- Tam Pham · ×1
+- Tamlyn Tomita · ×1
+- Tammy Duckworth · ×1
+- Tammy and Victor Jih · ×1
+- Tan Dun · ×1
+- Tan Hock Eng · ×1
+- Tanuja Desai Hidier · ×1
+- Tao Lin · ×1
+- Tape v. Hurley · ×1
+- Taro Yashima · ×1
+- Tatyana Ali · ×1
+- Taylor Gun-Jin Wang · ×1
+- Taylor Wang · ×1
+- Tea tea culture · ×1
+- Ted Chiang · ×1
+- Ted Fu · ×1
+- Ted Fujita · ×1
+- Ted Lieu · ×1
+- Ted T. Tanouye · ×1
+- Ted Wong · ×1
+- Tedy Bruschi · ×1
+- Teen Wolf · ×1
+- Telesforo Trinidad · ×1
+- Telly Leung · ×1
+- Temmie Chang · ×1
+- Temple University · ×1
+- Teng Ssu-yu · ×1
+- Tennessee Titans · ×1
+- Terence Chi-Shen Tao · ×1
+- Terence Tao · ×1
+- Teresa H. Meng · ×1
+- Terry Teruo Kawamura · ×1
+- Teru Hayashi · ×1
+- Tessa Hulls · ×1
+- Texas A&M University · ×1
+- Texas Austin · ×1
+- Texas Legislature · ×1
+- Thai Lee · ×1
+- Thailand Chin Haw · ×1
+- Thailand portal · ×1
+- Thalia Tran · ×1
+- The Amazing Race · ×1
+- The Amazing Race 14 · ×1
+- The Amazing Race 15 · ×1
+- The Amazing Race 17 · ×1
+- The Amazing Race 28 · ×1
+- The American Legion · ×1
+- The Apprentice 2 · ×1
+- The Apprentice 6 · ×1
+- The Ashleys · ×1
+- The Bachelor · ×1
+- The Bachelorette · ×1
+- The Black Eyed Peas · ×1
+- The Bling Ring · ×1
+- The Daily Show · ×1
+- The Darkest Minds · ×1
+- The Debut · ×1
+- The Doom Generation · ×1
+- The Early Show · ×1
+- The Hangover · ×1
+- The Honest Company · ×1
+- The Interview · ×1
+- The Joy Luck Club · ×1
+- The Karate Kid · ×1
+- The Karate Kid Part II · ×1
+- The Killing Fields · ×1
+- The Kitchen God's Wife · ×1
+- The Last Emperor · ×1
+- The Last Samurai · ×1
+- The Maze Runner · ×1
+- The Mentalist · ×1
+- The Neptunes · ×1
+- The New York Times · ×1
+- The New Yorker · ×1
+- The O.C · ×1
+- The Office · ×1
+- The Poppy War · ×1
+- The Pussycat Dolls · ×1
+- The Rape of Nanking · ×1
+- The Real World · ×1
+- The Slants · ×1
+- The Smashing Pumpkins · ×1
+- The Specials · ×1
+- The Vampire Diaries · ×1
+- The Walking Dead · ×1
+- The Wall Street Journal · ×1
+- The Whale · ×1
+- The Wire · ×1
+- The Woman Warrior · ×1
+- The Yellow Dress · ×1
+- Thelma Buchholdt · ×1
+- Theodore Kanamine · ×1
+- Theodore Kim · ×1
+- Theodore Ku-DiPietro · ×1
+- Theodore Kuwana · ×1
+- This American Life · ×1
+- Thomas Tang · ×1
+- Thomas Zacharia · ×1
+- Thuy Trang · ×1
+- Thích Thiên-Ân · ×1
+- Tia Carrere · ×1
+- Tian Gang · ×1
+- Tiffany Ann Hsu · ×1
+- Tiffany Chin · ×1
+- Tiffany Espensen · ×1
+- Tiffany Hwang · ×1
+- Tiffany Limos · ×1
+- Tiger Woods · ×1
+- Tila Tequila · ×1
+- Tim Chantarangsu · ×1
+- Tim Chen · ×1
+- Tim Chiou · ×1
+- Tim Cone · ×1
+- Tim Kang · ×1
+- Tim Lincecum · ×1
+- Tim Wu · ×1
+- Timothy C. Wong · ×1
+- Timothy Wang · ×1
+- Tina Chen · ×1
+- Tina Huang · ×1
+- Tina Tchen · ×1
+- Ting Tsung Chao · ×1
+- Toby Dawson · ×1
+- Todd Haberkorn · ×1
+- Todd Kim · ×1
+- Tokyo Rose · ×1
+- Tom Cross · ×1
+- Tommy Chong · ×1
+- Tommy Edman · ×1
+- Tommy Kono · ×1
+- Tommy Pham · ×1
+- Tong Tong Wars · ×1
+- Tong Wars · ×1
+- Tony Award · ×1
+- Tony DeZuniga · ×1
+- Tony Gunawan · ×1
+- Tony Hsieh · ×1
+- Tony Hwang · ×1
+- Tony Kanal · ×1
+- Tony Khan · ×1
+- Tony Lam · ×1
+- Tony Xu · ×1
+- Top Chef · ×1
+- Tora Harris · ×1
+- Toshiko Akiyoshi · ×1
+- Tourist attractions · ×1
+- Trading Spaces · ×1
+- Travis Ishikawa · ×1
+- Trend Micro · ×1
+- Trinidad and Tobago · ×1
+- Trish Thuy Trang · ×1
+- True Jackson · ×1
+- Truman State University · ×1
+- Tsung-Dao Lee · ×1
+- Tsung-dao Lee · ×1
+- Tsuru Aoki · ×1
+- Tulsi Gabbard · ×1
+- Tung Hua Lin · ×1
+- Tung-Yen Lin · ×1
+- Turing Award · ×1
+- Tushar Shah · ×1
+- Two Chinas · ×1
+- Tyrus Wong · ×1
+- Tyson Beckford · ×1
+- Tyson Mao · ×1
+- Tze Chun · ×1
+- Tzi Ma · ×1
+- U.S. Air Force · ×1
+- U.S. Army Air Corps · ×1
+- U.S. Army Dental Corps · ×1
+- U.S. Army Reserve · ×1
+- U.S. Attorney · ×1
+- U.S. Cabinet · ×1
+- U.S. Congress · ×1
+- U.S. Congressman · ×1
+- U.S. Navy · ×1
+- U.S. Representative · ×1
+- U.S. Secretary of Labor · ×1
+- U.S. Senate · ×1
+- U.S. Senator · ×1
+- UC Hastings · ×1
+- UC Riverside · ×1
+- UC Santa Barbara · ×1
+- UCLA Bruins · ×1
+- US Representative · ×1
+- US Senator · ×1
+- USA PATRIOT Act · ×1
+- Uma Pemmaraju · ×1
+- Uniform Invoice · ×1
+- United Arab Emirates · ×1
+- United Chinese Society · ×1
+- United Kingdom · ×1
+- United Kingdom cuisine · ×1
+- United States · ×1
+- United States Air Force · ×1
+- United States Army · ×1
+- United States Attorney · ×1
+- United States Navy · ×1
+- United States portal · ×1
+- University of Dayton · ×1
+- University of Michigan · ×1
+- Until Dawn · ×1
+- Upendra J. Chivukula · ×1
+- Urban planning · ×1
+- Usha Vance · ×1
+- VIA Technologies · ×1
+- Van Halen · ×1
+- Van Tran · ×1
+- Vanessa Anne Hudgens · ×1
+- Vanessa Hua · ×1
+- Vanessa Minnillo · ×1
+- Vang Pao · ×1
+- Vania King · ×1
+- Vanness Wu · ×1
+- Vera Wang · ×1
+- Vern Yip · ×1
+- Veronica De La Cruz · ×1
+- Vice President · ×1
+- Vicente Lim · ×1
+- Vicky Cayetano · ×1
+- Victor Ho · ×1
+- Victor Jih · ×1
+- Victor Sen Yung · ×1
+- Victor Tsao · ×1
+- Victor Wong · ×1
+- Victoria Chang · ×1
+- Victoria Draves · ×1
+- Vienna Teng · ×1
+- Viet D. Dinh · ×1
+- Viet Xuan Luong · ×1
+- Vietnam Minh Hương · ×1
+- Vietnam War · ×1
+- Vietnam portal · ×1
+- Vietnamese American · ×1
+- Vietnamese Americans · ×1
+- Vijay Iyer · ×1
+- Vijay Singh · ×1
+- Vikram Pandit · ×1
+- Vince Fong · ×1
+- Vincent Jen Chin · ×1
+- Vinita Nair · ×1
+- Virgin Islander · ×1
+- Virginia Tech shooting · ×1
+- Vishal Garg · ×1
+- Visual Communications · ×1
+- Vivienne Tam · ×1
+- WTA Tour · ×1
+- Wah Chang · ×1
+- Wah Kau Kong · ×1
+- Waiting Alone · ×1
+- Wallace Loh · ×1
+- Wally Yonamine · ×1
+- Wang Leehom · ×1
+- Warner Bros · ×1
+- Warner Bros. Pictures · ×1
+- Washington State · ×1
+- Waste management · ×1
+- Wataru Misaka · ×1
+- Watson Pharmaceuticals · ×1
+- Way Kuo · ×1
+- Wayne Chang · ×1
+- Wayne Lin · ×1
+- Wayne Lo · ×1
+- Wayne Ting · ×1
+- Wayne Wang · ×1
+- Wayne's World · ×1
+- Wayne's World 2 · ×1
+- Wei Zhang · ×1
+- Weijia Jiang · ×1
+- Welly Yang · ×1
+- Wen Ho Lee · ×1
+- Wen Tsing Chow · ×1
+- Wendy Law-Yone · ×1
+- Wendy Suzuki · ×1
+- Wendy Wu · ×1
+- Wenjian Liu · ×1
+- Wenlan Chia · ×1
+- Wesley So · ×1
+- Westlake Chemical · ×1
+- Whilce Portacio · ×1
+- White House · ×1
+- White Terror · ×1
+- Wildstorm Productions · ×1
+- Will Pan · ×1
+- Will Shu · ×1
+- Will Tiao · ×1
+- Will Yun Lee · ×1
+- William C. Hsiao · ×1
+- William F. Lee · ×1
+- William Hung · ×1
+- William Joseph Williams · ×1
+- William K. Nakamura · ×1
+- William Kwai-sun Chow · ×1
+- William Marr · ×1
+- William S. Richardson · ×1
+- William Tong · ×1
+- William Wang · ×1
+- William Y. Chang · ×1
+- Willis Tower · ×1
+- Wilma Chan · ×1
+- Wing Luke Museum · ×1
+- Wing Yeung Chan · ×1
+- Wing-tsit Chan · ×1
+- Witness Lee · ×1
+- Wo Hing Museum · ×1
+- Wo Hop To · ×1
+- Wolf Prize · ×1
+- Wolf Prize in Chemistry · ×1
+- Wolf Prize in Physics · ×1
+- Wong Chin Foo · ×1
+- Wong Fu Productions · ×1
+- Wong Kim Ark · ×1
+- World News Now · ×1
+- World Trade Center · ×1
+- World War II · ×1
+- X-Men Origins · ×1
+- Xaivian Lee · ×1
+- Xander Schauffele · ×1
+- Xiao Qiang · ×1
+- Xiaodong Wang · ×1
+- Xiaoliang Sunney Xie · ×1
+- Xiaowei Zhuang · ×1
+- Xiaoxing Xi · ×1
+- Xinyi Yuan · ×1
+- Xiong Yan · ×1
+- Xu Bing · ×1
+- Xu Xi · ×1
+- Yale Law School · ×1
+- Yan Can Cook · ×1
+- Yan Huo · ×1
+- Yang Lien-sheng · ×1
+- Yang Yang · ×1
+- Yang–Mills theory · ×1
+- Yao's principle · ×1
+- Yatin Patel · ×1
+- Yau-Man Chan · ×1
+- Yee Leng Xiong · ×1
+- Yeiki Kobashigawa · ×1
+- Yellow Peril · ×1
+- Yemeni Yoruba Yugoslav · ×1
+- Yeohlee Teng · ×1
+- Yet-Ming Chiang · ×1
+- Yiaway Yeh · ×1
+- Yick Wo v. Hopkins · ×1
+- Ying On Association · ×1
+- Yitang Zhang · ×1
+- Yiyun Li · ×1
+- Yo-Yo Ma · ×1
+- Yoichiro Nambu · ×1
+- Yoko Ono · ×1
+- Yomiuri Giants · ×1
+- Yoshinobu Oyakawa · ×1
+- Yoshitaka Hatta · ×1
+- Youlin Chen · ×1
+- Young Jean Lee · ×1
+- Young Kim · ×1
+- Young Mazino · ×1
+- Young-Kee Kim · ×1
+- Young-Oak Kim · ×1
+- Younghoe Koo · ×1
+- Yu Tsai · ×1
+- Yu Xie · ×1
+- Yu Ying-shih · ×1
+- Yu-kai Chou · ×1
+- Yuan Chang · ×1
+- Yuan T. Lee · ×1
+- Yuan Tseh Lee · ×1
+- Yuan-Cheng Fung · ×1
+- Yuanyuan Zhou · ×1
+- Yuet Wai Kan · ×1
+- Yuh-Line Niou · ×1
+- Yuji Okumoto · ×1
+- Yukio Okutsu · ×1
+- Yul Kwon · ×1
+- Yul Moldauer · ×1
+- Yuri Kochiyama · ×1
+- Yvonne Elliman · ×1
+- Zach King · ×1
+- Zain Verjee · ×1
+- Zenobia Shroff · ×1
+- Zhao Suikang · ×1
+- Zhao Yuanren · ×1
+- Zhe Zeng · ×1
+- Zhijian Chen · ×1
+- Zhou Long · ×1
+- Zohran Mamdani · ×1
+- Zoë Chao · ×1
+- Zubin Mehta · ×1
+- from Hong Kong · ×1
+- from Malaysia · ×1
+- from Singapore · ×1
+- from Taiwan · ×1
+- human rights in China · ×1
+- in Hawaii · ×1
+- mainland United States · ×1
+- the Association · ×1
+- treasurer of Wisconsin · ×1
+- ‡ Born in Taiwan · ×1

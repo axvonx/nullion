@@ -1,0 +1,42 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## bug · Name a type of bug
+- became unresponsive · ×1
+- beta radiation · ×1
+- carrier rocket · ×1
+- cascading failure · ×1
+- citation needed · ×1
+- computer resets · ×1
+- concurrent software · ×1
+- copy protection · ×1
+- dynamic list · ×1
+- editing the page · ×1
+- electric scooters · ×1
+- engine control computer · ×1
+- factory reset · ×1
+- failure mode · ×1
+- flash memory · ×1
+- goto fail · ×1
+- guitar controllers · ×1
+- impossible to complete · ×1
+- improve this article · ×1
+- kill screen · ×1
+- legacy system · ×1
+- memory cards · ×1
+- missed approach · ×1
+- path concatenation · ×1
+- radiation therapy · ×1
+- red ring of death · ×1
+- reliable sources · ×1
+- root directory · ×1
+- runs out of · ×1
+- saved data · ×1
+- software bug · ×1
+- software bugs · ×1
+- software error · ×1
+- solar day · ×1
+- stop working altogether · ×1
+- talk page · ×1
+- the empty string · ×1
+- trojan horse · ×1
+- warp zone · ×1

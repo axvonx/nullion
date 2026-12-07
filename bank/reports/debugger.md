@@ -227,3 +227,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/debugger.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:16 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): Mono Debugger (Evidence only shows 'Mono' on the Memory debugger page and a disambiguation page, which is the runtime/namesake, not a debugger named 'Mono'. The alias 'Mono' is too generic (a common word). Not confirmed as the Mono Debugger (mdb) from the evidence.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): CodeXL, DDT, ODT, radare2.
+- Folded into an existing answer as an alias (1): Undo LiveRecorder -> UndoDB.
+- Rejected to design/inbox-rejected/debugger.md: 17.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:01 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Mono Debugger, CA/EZTEST, Debugging Tools for Windows, Time Travel Debugging (TTD).
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/debugger.md: 12.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

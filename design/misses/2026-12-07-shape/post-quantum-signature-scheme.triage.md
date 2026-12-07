@@ -1,0 +1,566 @@
+# Missed-guess triage: post-quantum-signature-scheme.md (2026-12-07)
+
+## post-quantum-signature-scheme · Name a post-quantum signature scheme
+
+- -DBUILD_SHARED_LIBS=ON (×1): not an answer: A CMake build flag, not a signature scheme.
+- 0rlych1kk4/round3@3965b56 (×1): not an answer: A repository and commit reference, not a scheme.
+- 1,852 Commits (×1): not an answer: GitHub page text.
+- 3WISE by Daniel Smith-Tone [ 90 ] (×1): **to the Inbox** as 3WISE (race): 3WISE is a real multivariate signature scheme by Daniel Smith-Tone, submitted to NIST's additional signatures process; the rest is citation residue.
+- AIMer [ 101 ] (×1): **to the Inbox** as AIMer (race): AIMer is a real post-quantum signature candidate in NIST's additional signatures process; the bracketed number is citation residue.
+- ALGORITHMS.md (×1): not an answer: A documentation filename.
+- ALTEQ [ 103 ] (×1): the model's name 'ALTEQ' is already in the bank: ALTEQ is a real post-quantum signature candidate in NIST's additional signatures process; the bracketed number is citation residue.
+- About CSRC Expand or Collapse (×1): not an answer: Website navigation text.
+- About NIST About Us Leadership (×1): not an answer: Website navigation text.
+- About Us (×1): not an answer: Website navigation text.
+- About our project (×1): not an answer: Website navigation text.
+- About our project News (×1): not an answer: Website navigation text.
+- Accessibility (×1): not an answer: Website navigation text.
+- Acknowledgements (×1): not an answer: Page section heading, not a scheme.
+- Actions CI/CD and automation (×1): not an answer: GitHub page text.
+- Actively maintained (×1): not an answer: Repository status text.
+- Activities & Products (×1): not an answer: Website navigation text.
+- Activity (×1): not an answer: Generic page text.
+- Advanced Encryption Standard process (×1): not an answer: Refers to the AES standardization process, which is not a signature scheme.
+- Advanced communications (×1): not an answer: Generic page text.
+- Algorithm family (×1): not an answer: A generic category label, not a named scheme.
+- Algorithms (×1): not an answer: A generic heading, not a named scheme.
+- Algorithms BIKE (×1): not an answer: BIKE is a post-quantum key encapsulation mechanism, not a signature scheme.
+- All Features (×1): not an answer: GitHub page text.
+- All Public Drafts (×1): not an answer: Website navigation text.
+- All Topics (×1): not an answer: A UI navigation label, not a signature scheme.
+- Anthropic (×1): not an answer: A company name, not a signature scheme.
+- Applications (×1): not an answer: A generic word, not a signature scheme.
+- Applications and protocols (×1): not an answer: A generic category heading, not a signature scheme.
+- Applications and protocols TLS (×1): not an answer: Page text about TLS, not a signature scheme.
+- Applied Cybersecurity Division (×1): not an answer: An organisational unit, not a signature scheme.
+- Authenticated encryption (×1): not an answer: A general security concept, not a named signature scheme.
+- Authentication protocol (×1): not an answer: A generic category, not a named signature scheme.
+- BIG QUAKE (×1): **to the Inbox** as BIG QUAKE (race): A code-based digital signature candidate submitted to NIST's additional signatures on-ramp.
+- BIKE [ 46 ] (×1): not an answer: BIKE is a post-quantum key encapsulation mechanism, not a signature scheme.
+- Benchmarking (×1): not an answer: A process, not a signature scheme.
+- Bioscience (×1): not an answer: A field of science, not a signature scheme.
+- Biscuit [ 91 ] (×1): the model's name 'Biscuit' is already in the bank: A multivariate post-quantum signature candidate in NIST's additional signatures on-ramp.
+- Biscuit by Charles Bouillaguet [ 113 ] (×1): the model's name 'Biscuit' is already in the bank: The Biscuit signature scheme by Bouillaguet et al., a NIST on-ramp candidate.
+- Block cipher (×1): not an answer: A cipher category, not a signature scheme.
+- Books (×1): not an answer: Not a signature scheme.
+- Braid group (×1): not an answer: A mathematical structure, not a named signature scheme.
+- Branches (×1): not an answer: Not a signature scheme.
+- Budget & Planning (×1): not an answer: Not a signature scheme.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text about CI/CD, not a signature scheme.
+- Build Build with Copilot (×1): not an answer: Page text, not a signature scheme.
+- Build with Copilot (×1): not an answer: A product feature, not a signature scheme.
+- Buildings and construction (×1): not an answer: Not a signature scheme.
+- Business insights (×1): not an answer: Not a signature scheme.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a signature scheme.
+- By Industry Healthcare (×1): not an answer: Navigation text from a NIST web page, not a signature scheme.
+- C API documentation (×1): not an answer: Documentation heading, not a signature scheme.
+- C example code (×1): not an answer: Page text, not a signature scheme.
+- C example code Encapsulation and decapsulation (×1): not an answer: Page text about KEM operations, not a signature scheme.
+- CAESAR Competition (×1): not an answer: A NIST authenticated-encryption competition, not a signature scheme.
+- CHIPS for America Initiative (×1): not an answer: A US government semiconductor program, not a signature scheme.
+- CMS and S/MIME (×1): not an answer: Classical message-signing standards, not post-quantum.
+- CMake Tools (×1): not an answer: A build tool, not a signature scheme.
+- CMake/CMakeDependentOption.cmake (×1): not an answer: A CMake script file, not a signature scheme.
+- CMakeLists.txt (×1): not an answer: A CMake build file, not a signature scheme.
+- CNST NanoFab (×1): not an answer: A NIST nanofabrication facility, not a signature scheme.
+- CODE_OF_CONDUCT.md (×1): not an answer: A repository file, not a signature scheme.
+- CONFIGURE.md (×1): not an answer: A repository file, not a signature scheme.
+- CONTRIBUTING.md (×1): not an answer: A repository file, not a signature scheme.
+- CONTRIBUTORS (×1): not an answer: A repository file, not a signature scheme.
+- CROSS [ 79 ] (×1): the model's name 'CROSS' is already in the bank: CROSS is a code-based post-quantum signature scheme; the bracketed number is a citation marker.
+- CROSS-signature/CROSS-lib-oqs@ce9933c (×1): the model's name 'CROSS' is already in the bank: A liboqs codebase path for the CROSS post-quantum signature implementation.
+- CRYPTOGAMS license (×1): not an answer: A license for OpenSSL assembly code, not a signature scheme.
+- CRYSTALS-Dilithium [ 39 ] (×1): the model's name 'CRYSTALS-Dilithium' is already in the bank: CRYSTALS-Dilithium is a lattice-based post-quantum signature scheme, standardised by NIST as ML-DSA.
+- CRYSTALS-Kyber [ 39 ] (×1): not an answer: Kyber is a post-quantum key encapsulation mechanism, not a signature scheme.
+- CSRC MENU (×1): not an answer: Navigation text from the NIST CSRC site, not a signature scheme.
+- CSWP (×1): not an answer: NIST Cybersecurity White Papers series, not a signature scheme.
+- Calibration Services (×1): not an answer: A NIST service offering, not a signature scheme.
+- Call for Proposals (×1): not an answer: Page text, not a signature scheme.
+- Careers Student programs (×1): not an answer: Page text, not a signature scheme.
+- Certifications (×1): not an answer: Generic word for certificates, not a signature scheme.
+- Changelog (×1): not an answer: A document of project changes, not a scheme.
+- Chemistry (×1): not an answer: A science field, not a cryptographic scheme.
+- Chemistry WebBook (×1): not an answer: A NIST chemical data website, not a scheme.
+- Classic McEliece (×1): not an answer: A real post-quantum scheme, but it is a key encapsulation mechanism, not a signature scheme.
+- Classic McEliece + NTS- KEM (×1): not an answer: Two separate code-based KEMs joined together; not a single signature scheme.
+- Classical cipher (×1): not an answer: A generic term for pre-modern ciphers, not quantum-resistant.
+- Claude Mythos (×1): not an answer: Not a post-quantum signature scheme.
+- Code Quality Quality analysis (×1): not an answer: GitHub feature page text, not a scheme.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub feature page text, not a scheme.
+- Code of conduct (×1): not an answer: Project governance document, not a scheme.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product page text, not a scheme.
+- Commerce.gov (×1): not an answer: A US government website, not a scheme.
+- Communications Technology Laboratory (×1): not an answer: A NIST laboratory, not a scheme.
+- Community (×1): not an answer: A generic word, not a scheme.
+- Community Forum (×1): not an answer: A discussion forum, not a scheme.
+- Compact LWE (×1): not an answer: A lattice-based post-quantum scheme, but designed for encryption, not signatures.
+- Company About (×1): not an answer: Website page text, not a scheme.
+- Computer Security Division (×1): not an answer: A NIST division, not a scheme.
+- Computer Security Resource Center (×1): not an answer: A NIST website, not a scheme.
+- Conference Papers (×1): not an answer: Website section text, not a scheme.
+- Congressionally Identified Project Program (×1): not an answer: A funding program name, not a scheme.
+- Contributing (×1): not an answer: Project documentation heading, not a scheme.
+- Contributing Guide (×1): not an answer: Project documentation, not a scheme.
+- Contributors to liboqs (×1): not an answer: Project page text listing people, not a scheme.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A commercial AI product feature, not a signature scheme.
+- Copyright & Disclaimers (×1): not an answer: Page heading text, not a signature scheme.
+- Copyrights (×1): not an answer: Legal concept, not a signature scheme.
+- Cross compilation (×1): not an answer: Compiler technique, not a signature scheme.
+- Cryptographic Technology (×1): not an answer: Generic field name, not a signature scheme.
+- Cryptographic Technology Group (×1): not an answer: A NIST group, not a signature scheme.
+- Cryptographic hash function (×1): not an answer: A primitive class, not a named signature scheme.
+- Cryptographic nonce (×1): not an answer: A one-time value, not a signature scheme.
+- Cryptographic primitive (×1): not an answer: A generic category, not a named signature scheme.
+- Cryptographic protocol (×1): not an answer: A generic category, not a signature scheme.
+- Cryptographic protocol Authentication protocol (×1): not an answer: Generic protocol category, not a signature scheme.
+- Cryptographically secure pseudorandom number generator (×1): not an answer: A randomness primitive, not a signature scheme.
+- Custom properties (×1): not an answer: Metadata feature, not a signature scheme.
+- Customer Stories (×1): not an answer: Website section, not a signature scheme.
+- Customer support (×1): not an answer: Service function, not a signature scheme.
+- Customize Copilot (×1): not an answer: Product UI text, not a signature scheme.
+- Cybersecurity and Privacy (×1): not an answer: A field or journal name, not a signature scheme.
+- Cybersecurity and Privacy Applications (×1): not an answer: A field or journal name, not a signature scheme.
+- DAGS by Elise Barelli and Alain Couvreur [ 30 ] (×1): not an answer: DAGS is a code-based key encapsulation mechanism, not a signature scheme; the cited work is an attack paper.
+- DRS by Yang Yu and Léo Ducas [ 29 ] (×1): the model's name 'DRS' is **in the Inbox only: still rejected in play**: DRS (Diagonal Reduction Signature) is a lattice-based signature scheme, later broken by Yu and Ducas.
+- Daniel J. Bernstein (×1): not an answer: A person's name, not a signature scheme.
+- Data Chemistry WebBook (×1): not an answer: A chemistry database, not a signature scheme.
+- Developer articles (×1): not an answer: Website section, not a signature scheme.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a signature scheme.
+- Digital signature (×1): not an answer: A generic concept, not a named post-quantum scheme.
+- Ding Key Exchange (×1): not an answer: A post-quantum key exchange, not a signature scheme.
+- Discrete logarithm (×1): not an answer: A mathematical problem, not a named signature scheme.
+- Discrete logarithm cryptography (×1): not an answer: A classical cryptographic family, not post-quantum.
+- Discussions (×1): not an answer: Not a cryptographic scheme.
+- Do not share my personal information (×1): not an answer: Page text, not a scheme.
+- Documentation (×1): not an answer: Page text, not a scheme.
+- Drafts for Public Comment (×1): not an answer: Page text, not a scheme.
+- ECDH X25519 (×1): not an answer: A classical key agreement, not a post-quantum signature scheme.
+- EHTv3 and EHTv4 (×1): **to the Inbox** as EHTv3, EHTv4 (race): Two NIST additional-round post-quantum signature candidates.
+- EMBLEM and R.EMBLEM (×1): **to the Inbox** as EMBLEM, R.EMBLEM (race): Post-quantum signature candidates from the NIST additional-signature process.
+- EagleSign by Mehdi Tibouchi [ 104 ] (×1): the model's name 'EagleSign' is already in the bank: A real post-quantum signature scheme; the attribution given may be wrong but the name is correct.
+- EdDSA Ed25519 (×1): not an answer: A classical elliptic-curve signature scheme, not post-quantum.
+- Edon-K by Matthieu Lequesne and Jean-Pierre Tillich [ 31 ] (×1): **to the Inbox** as Edon-K (heisenbug): A real post-quantum signature proposal by Lequesne and Tillich.
+- Educational Resources (×1): not an answer: Page text, not a scheme.
+- ElGamal signature scheme (×1): not an answer: A classical signature scheme, not post-quantum.
+- Electronics (×1): not an answer: Not a cryptographic scheme.
+- Elliptic-curve cryptography (×1): not an answer: A classical cryptographic family, not a post-quantum scheme.
+- Email List (×1): not an answer: Page text, not a scheme.
+- Encapsulation and decapsulation (×1): not an answer: A KEM operation, not a signature scheme.
+- End-to-end encryption (×1): not an answer: A concept, not a signature scheme.
+- Engineering Laboratory (×1): not an answer: Not a cryptographic scheme.
+- Enhanced pqsigRM (×1): **to the Inbox** as Enhanced pqsigRM (race): A NIST additional-round post-quantum signature candidate.
+- Enterprises (×1): not an answer: Page text, not a scheme.
+- Environment (×1): not an answer: Page text, not a scheme.
+- Environmental Policy (×1): not an answer: Page text, not a scheme.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a signature scheme.
+- Events (×1): not an answer: Website navigation text, not a signature scheme.
+- Events & webinars (×1): not an answer: Website navigation text, not a signature scheme.
+- Example Files (×1): not an answer: Generic page or file text, not a signature scheme.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a signature scheme.
+- External users of OQS (×1): not an answer: Page text about users of a library, not a signature scheme.
+- FAEST HAWK* MAYO (×1): not an answer: Run-together fragments of several schemes, not one named scheme.
+- FAEST [ 102 ] (×1): the model's name 'FAEST' is already in the bank: FAEST is a NIST additional-round post-quantum signature scheme based on AES; the bracketed number is a reference marker.
+- FALCON [ 45 ] (×1): the model's name 'Falcon' is already in the bank: Falcon is a NIST-selected lattice-based post-quantum signature scheme (standardised as FN-DSA); the bracketed number is a reference marker.
+- FIPS (×1): not an answer: A NIST standards series, not a signature scheme.
+- FOIA (×1): not an answer: A US freedom-of-information law, not a signature scheme.
+- Facebook (×1): not an answer: A company and website, not a signature scheme.
+- Feature Stories (×1): not an answer: Website or page text, not a signature scheme.
+- Feedback (×1): not an answer: Generic word, not a signature scheme.
+- Fiat–Shamir heuristic (×1): not an answer: A general transform for making interactive proofs non-interactive, not a named signature scheme itself.
+- Final Pubs (×1): not an answer: Page text, not a signature scheme.
+- Financial services (×1): not an answer: An industry, not a signature scheme.
+- Forensic science (×1): not an answer: A field of study, not a signature scheme.
+- Fork 829 (×1): not an answer: Page text, not a signature scheme.
+- FrodoKEM (×1): not an answer: FrodoKEM is a post-quantum key encapsulation mechanism, not a signature scheme.
+- FrodoKEM [ 40 ] (×1): not an answer: FrodoKEM is a post-quantum key encapsulation mechanism, not a signature scheme.
+- FuLeeca [ 80 ] (×1): the model's name 'FuLeeca' is already in the bank: FuLeeca is a code-based post-quantum signature scheme submitted to NIST's additional signature process; the bracketed number is a reference marker.
+- FuLeeca by Felicitas Hörmann and Wessel van Woerden [ 115 ] (×1): the model's name 'FuLeeca' is already in the bank: FuLeeca is a code-based post-quantum signature scheme by Hörmann and van Woerden; the bracketed number is a reference marker.
+- GOVERNANCE.md (×1): not an answer: A repository file name, not a signature scheme.
+- Garlic routing (×1): not an answer: An anonymity routing technique used by I2P, not a signature scheme.
+- GeMSS [ 53 ] (×1): the model's name 'GeMSS' is already in the bank: GeMSS is a multivariate hash-and-sign signature scheme submitted to the NIST PQC standardization process.
+- Getting started (×1): not an answer: Generic documentation or navigation text, not a signature scheme.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: GitHub product marketing text, not a signature scheme.
+- GitHub Repository hosting (×1): not an answer: GitHub product description, not a signature scheme.
+- GitHub Sponsors (×1): not an answer: GitHub feature name, not a signature scheme.
+- GitHub Status (×1): not an answer: GitHub service status page, not a signature scheme.
+- Glossary (×1): not an answer: Generic reference page title, not a signature scheme.
+- Government (×1): not an answer: Generic category word, not a signature scheme.
+- Guess Again (×1): not an answer: Page text or game label, not a signature scheme.
+- Guess Again by Lorenz Panny [ 22 ] (×1): not an answer: Page text with a citation marker, not a signature scheme.
+- HAETAE [ 73 ] (×1): the model's name 'HAETAE' is already in the bank: HAETAE is a lattice-based signature scheme submitted to the NIST PQC additional signatures process.
+- HAWK [ 74 ] (×1): the model's name 'HAWK' is already in the bank: HAWK is a lattice-based signature scheme submitted to the NIST PQC additional signatures process.
+- HK17 by Daniel J. Bernstein and Tanja Lange [ 25 ] (×1): **to the Inbox** (judge unsure) as HK17 by Daniel J. Bernstein and Tanja Lange [ 25 ] (heisenbug): I cannot confidently identify HK17 as a named post-quantum signature scheme, so a reviewer should check it.
+- HQC [ 47 ] (×1): not an answer: HQC is a post-quantum key encapsulation mechanism, not a signature scheme.
+- Hardware Security Group (×1): not an answer: Organization or group name, not a signature scheme.
+- Harvest now (×1): not an answer: Fragment of the 'harvest now, decrypt later' phrase, not a scheme.
+- Hash function (×1): not an answer: Generic primitive category, not a signature scheme.
+- Hash function Cryptographic hash function (×1): not an answer: Generic primitive category, not a signature scheme.
+- Hash-Based Signatures (×1): not an answer: A general class of signatures rather than one named scheme (SPHINCS+, XMSS and LMS are named instances).
+- Hash-based cryptography (×1): not an answer: A broad field of cryptography, not one named signature scheme.
+- Healthcare (×1): not an answer: Application domain word, not a signature scheme.
+- History NIST Digital Archives (×1): not an answer: Website navigation text, not a signature scheme.
+- History of cryptography (×1): not an answer: Topic title, not a signature scheme.
+- HuFu [ 75 ] (×1): **to the Inbox** (judge unsure) as HuFu [ 75 ] (race): HuFu may be a signature proposal by Saarinen, but I cannot confirm it, so a reviewer should check it.
+- HuFu by Markku-Juhani O. Saarinen [ 123 ] (×1): **to the Inbox** (judge unsure) as HuFu by Markku-Juhani O. Saarinen [ 123 ] (race): HuFu may be a signature proposal by Saarinen, but I cannot confirm it, so a reviewer should check it.
+- IEEE P1363 (×1): not an answer: It is an IEEE standard for public-key cryptography, not a named post-quantum signature scheme.
+- IR (×1): not an answer: Not a signature scheme; the abbreviation has no post-quantum signature meaning.
+- ITL Bulletins (×1): not an answer: NIST publication series, not a signature scheme.
+- Identity-based cryptography (×1): not an answer: A cryptographic paradigm, not a named signature scheme.
+- Image Gallery (×1): not an answer: Not a cryptographic scheme.
+- Information Quality Standards (×1): not an answer: A policy document category, not a signature scheme.
+- Information Technology Laboratory (×1): not an answer: The NIST lab that runs the PQC standardisation, not a scheme.
+- Information technology (×1): not an answer: A broad field, not a signature scheme.
+- Information-theoretic security (×1): not an answer: A security notion, not a named signature scheme.
+- Infrastructure (×1): not an answer: Generic term, not a signature scheme.
+- Insecure channel (×1): not an answer: A model of communication, not a signature scheme.
+- Insights (×1): not an answer: Generic word, not a cryptographic scheme.
+- Instagram (×1): not an answer: A social media app, not a signature scheme.
+- Integer factorization (×1): not an answer: A mathematical problem, not a signature scheme.
+- Integrations (×1): not an answer: Generic term, not a signature scheme.
+- Issues 110 (×1): not an answer: Looks like a tracker or page label, not a scheme.
+- Journal Articles (×1): not an answer: Page or category text, not a signature scheme.
+- Just the Docs (×1): not an answer: A Jekyll documentation theme, not a signature scheme.
+- Key derivation function (×1): not an answer: A primitive category, not a named signature scheme.
+- Key encapsulation mechanisms (×1): not an answer: A class of key-establishment schemes, not signatures.
+- Key exchange (×1): not an answer: A generic protocol category, not a signature scheme.
+- Key generator (×1): not an answer: A generic component, not a named signature scheme.
+- Key schedule (×1): not an answer: A block cipher component, not a signature scheme.
+- Key size (×1): not an answer: A property of keys, not a scheme.
+- Key stretching (×1): not an answer: A technique for passwords, not a signature scheme.
+- Key-based routing (×1): not an answer: A networking concept, not a signature scheme.
+- LESS [ 81 ] (×1): the model's name 'LESS' is already in the bank: LESS is a code-equivalence-based signature scheme in NIST's additional signatures process.
+- LESS by the LESS team (×1): the model's name 'LESS' is already in the bank: LESS is a code-equivalence-based signature scheme in NIST's additional signatures process.
+- LICENSE.txt (×1): not an answer: A license file name, not a signature scheme.
+- LUOV [ 54 ] (×1): the model's name 'LUOV' is already in the bank: LUOV is a multivariate signature scheme submitted to NIST's additional signatures process.
+- Laboratories (×1): not an answer: Not a signature scheme.
+- Laboratory Accreditation (×1): not an answer: Not a signature scheme.
+- Laboratory Programs (×1): not an answer: Not a signature scheme.
+- Language wrappers (×1): not an answer: A software binding concept, not a signature scheme.
+- Lattice-based cryptography (×1): not an answer: A family of schemes, not a named scheme.
+- Lattice/SVP/CVP / LWE / SIS (×1): not an answer: Hard problems underlying schemes, not a named scheme.
+- Laws & Regulations (×1): not an answer: Not a signature scheme.
+- Leadership (×1): not an answer: Not a signature scheme.
+- Learning with errors (×1): not an answer: A hard problem underlying schemes, not a named scheme.
+- License & Patents (×1): not an answer: Not a signature scheme.
+- Limitations and Security (×1): not an answer: Not a signature scheme.
+- Limitations and Security Platform limitations (×1): not an answer: Not a signature scheme.
+- LinkedIn (×1): not an answer: A social network, not a signature scheme.
+- Linkedin (×1): not an answer: A social network, not a signature scheme.
+- Linux Foundation (×1): not an answer: An organisation, not a signature scheme.
+- Linux and Mac (×1): not an answer: Operating systems, not a signature scheme.
+- MAYO [ 93 ] (×1): the model's name 'MAYO' is already in the bank: MAYO is a multivariate signature scheme in NIST's additional signatures process.
+- MEDS [ 82 ] (×1): the model's name 'MEDS' is already in the bank: MEDS is a matrix code equivalence signature scheme in NIST's additional signatures process.
+- MIRA [ 84 ] (×1): the model's name 'MIRA' is already in the bank: MIRA is a signature scheme submitted to NIST's additional signatures process.
+- MQDSS [ 55 ] (×1): the model's name 'MQDSS' is already in the bank: MQDSS is a multivariate quadratic signature scheme submitted to NIST's additional signatures process.
+- MQOM [ 86 ] (×1): the model's name 'MQOM' is already in the bank: MQOM is a multivariate-quadratic post-quantum signature candidate from NIST's additional signatures process; the bracketed number is a citation marker.
+- Mailing List (×1): not an answer: Page text, not a signature scheme.
+- Major Programs (×1): not an answer: Page text, not a signature scheme.
+- Major Programs CHIPS for America Initiative (×1): not an answer: Page text about a government program, not a signature scheme.
+- Manage cookies (×1): not an answer: Website interface text, not a signature scheme.
+- Manufacturing (×1): not an answer: Generic word, not a signature scheme.
+- Manufacturing Extension Partnership (×1): not an answer: NIST outreach program, not a signature scheme.
+- Manufacturing USA (×1): not an answer: US government manufacturing institute network, not a signature scheme.
+- Material Measurement Laboratory (×1): not an answer: NIST laboratory, not a signature scheme.
+- Materials (×1): not an answer: Generic word, not a signature scheme.
+- Mathematics and statistics (×1): not an answer: Academic field, not a signature scheme.
+- Measurements and Standards (×1): not an answer: Generic topic, not a signature scheme.
+- Media Contacts (×1): not an answer: Page text, not a signature scheme.
+- Message authentication code (×1): not an answer: A MAC is a different primitive, not a digital signature scheme.
+- Metrology (×1): not an answer: Field of measurement science, not a signature scheme.
+- MiRitH [ 85 ] (×1): **to the Inbox** as MIRITH (race): MIRITH is a post-quantum signature candidate from NIST's additional signatures process; the bracketed number is a citation marker.
+- Migration to Post-Quantum Cryptography | NCCoE (×1): not an answer: NIST project page about migrating to PQC, not a signature scheme.
+- Mix network (×1): not an answer: Anonymity network architecture, not a signature scheme.
+- NIST Center for Neutron Research (×1): not an answer: NIST research facility, not a signature scheme.
+- NIST Digital Archives (×1): not an answer: NIST archive resource, not a signature scheme.
+- NIST Headquarters (×1): not an answer: NIST building, not a signature scheme.
+- NIST IR 8610 (×1): not an answer: NIST report identifier, not a signature scheme.
+- NIST In Focus (×1): not an answer: NIST publication series, not a signature scheme.
+- NIST Internal Report (×1): not an answer: NIST publication series, not a signature scheme.
+- NIST Museum (×1): not an answer: NIST exhibit space, not a signature scheme.
+- NIST Research Library (×1): not an answer: A reference website, not a signature scheme.
+- NIST and the Nobel (×1): not an answer: Page text or a topic title, not a signature scheme.
+- NIST hash function competition (×1): not an answer: A standardization process, not a signature scheme.
+- NIST's official Website on the standardization process (×1): not an answer: A website, not a signature scheme.
+- NSA Suite B (×1): not an answer: A cryptographic algorithm suite, not a post-quantum signature scheme.
+- NTRU Prime (×1): not an answer: A post-quantum key encapsulation mechanism, not a signature scheme.
+- NTRU Prime [ 42 ] (×1): not an answer: Citation-marked text for NTRU Prime, a key encapsulation mechanism, not a signature scheme.
+- NTRU-Prime (×1): not an answer: Variant spelling of NTRU Prime, a key encapsulation mechanism, not a signature scheme.
+- NTRUEncrypt [ 15 ] (×1): not an answer: An encryption scheme, not a signature scheme, with citation text attached.
+- NTS-KEM [ 50 ] (×1): not an answer: A code-based key encapsulation mechanism, not a signature scheme, with citation text attached.
+- Naccache–Stern knapsack cryptosystem (×1): not an answer: An encryption system, not a signature scheme.
+- Nanotechnology (×1): not an answer: Unrelated to cryptography.
+- National Cybersecurity Center of Excellence (×1): not an answer: An organization, not a signature scheme.
+- National Initiative for Cybersecurity Education (×1): not an answer: An education programme, not a signature scheme.
+- National Vulnerability Database (×1): not an answer: A vulnerability database, not a signature scheme.
+- Neutron research (×1): not an answer: Physics, not a signature scheme.
+- NewHope [ 41 ] (×1): not an answer: A post-quantum key exchange scheme, not a signature scheme, with citation text attached.
+- News & Events News (×1): not an answer: Page navigation text.
+- News & Updates (×1): not an answer: Page navigation text.
+- No Fear Act Policy (×1): not an answer: A US federal policy, not a signature scheme.
+- No active maintenance (×1): not an answer: Page text, not a signature scheme.
+- Non-commutative cryptography (×1): not an answer: A research field, not a specific signature scheme.
+- Nonprofits (×1): not an answer: Not a signature scheme.
+- Notifications (×1): not an answer: UI text, not a signature scheme.
+- OQS tier (×1): not an answer: Not a named signature scheme; OQS is a library project.
+- OQS_ALGS_ENABLED (×1): not an answer: A liboqs build configuration flag, not a signature scheme.
+- Odd Manhattan (×1): not an answer: Not a cryptographic signature scheme.
+- Office of Advanced Manufacturing (×1): not an answer: A NIST office, not a signature scheme.
+- Office of Weights and Measures (×1): not an answer: A government office, not a signature scheme.
+- Onion routing (×1): not an answer: An anonymity networking technique, not a signature scheme.
+- Open Quantum Safe (×1): not an answer: A project that implements PQ schemes, not a scheme itself.
+- OpenPGP card (×1): not an answer: A hardware token format, not a signature scheme.
+- OpenSSL 3 Provider (×1): not an answer: A software plugin interface, not a signature scheme.
+- Organization Structure (×1): not an answer: Not a cryptographic signature scheme.
+- Our Other Offices (×1): not an answer: Page text, not a signature scheme.
+- Outline of cryptography (×1): not an answer: A Wikipedia article title, not a signature scheme.
+- Overview (×1): not an answer: Generic page heading, not a signature scheme.
+- PERK [ 87 ] (×1): the model's name 'PERK' is already in the bank: PERK is a code-based post-quantum signature scheme from the NIST additional signatures process; the bracketed number is a citation.
+- PLATFORMS.md (×1): not an answer: A documentation filename, not a signature scheme.
+- PQC Standardization (×1): not an answer: The NIST standardization process, not a signature scheme.
+- PQCLAB-SNOVA/S@9b29c1e (×1): the model's name 'SNOVA' is already in the bank: A pinned codebase commit implementing the SNOVA post-quantum multivariate signature scheme.
+- PQCMayo/MAYO-C@74de637 (×1): the model's name 'MAYO' is already in the bank: A pinned C implementation of the MAYO post-quantum multivariate signature scheme.
+- PQClean/PQClean@1eacfda (×1): not an answer: The PQClean collection of implementations, not a single signature scheme.
+- PQClean/PQClean@4c9e5a3 (×1): not an answer: The PQClean collection of implementations, not a single signature scheme.
+- PROV [ 94 ] (×1): **to the Inbox** (judge unsure) as PROV (heisenbug): I do not recognise this as a named post-quantum signature scheme, so it needs review.
+- Partners (×1): not an answer: Generic page text, not a signature scheme.
+- Performance excellence (×1): not an answer: Generic phrase, not a signature scheme.
+- Physical Measurement Laboratory (×1): not an answer: A NIST laboratory, not a signature scheme.
+- Physical Reference Data (×1): not an answer: A NIST data program, not a signature scheme.
+- Picnic [ 57 ] (×1): the model's name 'Picnic' is already in the bank: Picnic is a post-quantum signature scheme built on zero-knowledge proofs; the bracketed number is a citation.
+- Platform limitations (×1): not an answer: Page text, not a signature scheme.
+- Post-Quantum Cryptography (×1): not an answer: A field of study, not a named signature scheme.
+- Post-Quantum Cryptography Alliance (×1): not an answer: An organisation, not a signature scheme.
+- Post-Quantum Cryptography Standardization (×1): not an answer: A NIST standardisation project, not a signature scheme.
+- Post-quantum cryptography (×1): not an answer: A field of study, not a named signature scheme.
+- Post-quantum cryptography website (×1): not an answer: A website, not a signature scheme.
+- Post-quantum cryptography website by djb (×1): not an answer: A website, not a signature scheme.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing page text, not a signature scheme.
+- Privacy Program (×1): not an answer: An organisational programme, not a signature scheme.
+- Project Descriptions (×1): not an answer: Page text, not a signature scheme.
+- Projects (×1): not an answer: Page navigation text, not a signature scheme.
+- Pseudorandom noise (×1): not an answer: A concept from signal processing, not a signature scheme.
+- Public safety (×1): not an answer: Not a cryptographic scheme.
+- Public-key cryptography (×1): not an answer: A broad category, not a named signature scheme.
+- Publications (×1): not an answer: Page navigation text, not a signature scheme.
+- Publications Expand or Collapse (×1): not an answer: Page UI text, not a signature scheme.
+- Pull requests 48 (×1): not an answer: Page UI text, not a signature scheme.
+- QC-MDPC KEM (×1): not an answer: A key encapsulation mechanism for encryption, not a signature scheme.
+- QR-UOV [ 95 ] (×1): the model's name 'QR-UOV' is already in the bank: A real post-quantum multivariate signature scheme (a UOV variant) from NIST's additional-signature round; the bracketed number is a citation artifact.
+- Quality System (×1): not an answer: Not a cryptographic scheme.
+- Quantum cryptography (×1): not an answer: A broad field, not a named signature scheme.
+- Quantum information science (×1): not an answer: A broad field, not a named signature scheme.
+- Quantum key distribution (×1): not an answer: A key-exchange protocol, not a signature scheme.
+- Quickstart (×1): not an answer: Documentation heading, not a signature scheme.
+- Quickstart Linux and Mac (×1): not an answer: Documentation heading, not a signature scheme.
+- README.md (×1): not an answer: A documentation file name, not a signature scheme.
+- RELEASE.md (×1): not an answer: A documentation file name, not a signature scheme.
+- RQC [ 51 ] (×1): not an answer: RQC is a post-quantum code-based key encapsulation mechanism, not a signature scheme.
+- RSA problem (×1): not an answer: The RSA problem is a hardness assumption, not a post-quantum signature scheme.
+- RSS Feed (×1): not an answer: A web feed format, not a cryptographic scheme.
+- RVB by Lorenz Panny [ 23 ] (×1): **to the Inbox** (judge unsure) as RVB by Lorenz Panny [ 23 ] (heisenbug): I do not recognise a signature scheme called RVB by Lorenz Panny, so a reviewer should check the cited source.
+- RYDE [ 88 ] (×1): the model's name 'RYDE' is already in the bank: RYDE is a code-based post-quantum signature candidate in NIST's additional signatures process.
+- Raccoon [ 76 ] [ 77 ] (×1): the model's name 'Raccoon' is already in the bank: Raccoon is a lattice-based post-quantum threshold signature scheme.
+- Random number generation (×1): not an answer: A general topic, not a signature scheme.
+- Random numbers (×1): not an answer: A general topic, not a signature scheme.
+- Report repository (×1): not an answer: Page text, not a signature scheme.
+- Research (×1): not an answer: Page text, not a signature scheme.
+- Research Projects (×1): not an answer: Page text, not a signature scheme.
+- Research Test Beds (×1): not an answer: Page text, not a signature scheme.
+- Resilience (×1): not an answer: A general concept, not a signature scheme.
+- Resource center (×1): not an answer: Page text, not a signature scheme.
+- Resources Learn & Connect Documentation (×1): not an answer: Page text, not a signature scheme.
+- Rick Doble (×1): not an answer: A person's name, not a signature scheme.
+- Round 1 Additional Signatures (×1): not an answer: A NIST process stage label, not a scheme.
+- Round 2 Additional Signatures (×1): not an answer: A NIST process stage label, not a scheme.
+- Round 3 Additional Signatures (×1): not an answer: A NIST process stage label, not a scheme.
+- Round 3 candidates (×1): not an answer: A NIST process stage label, not a scheme.
+- SABER [ 43 ] (×1): not an answer: SABER is a lattice-based key encapsulation mechanism, not a signature scheme.
+- SDitH [ 89 ] (×1): the model's name 'SDitH' is already in the bank: SDitH (Syndrome Decoding in the Head) is a post-quantum signature candidate in NIST's additional signatures process.
+- SECURITY.md (×1): not an answer: A documentation file name, not a signature scheme.
+- SIKE [ 56 ] (×1): not an answer: SIKE is a post-quantum key encapsulation mechanism, not a signature scheme, and it was broken in 2022.
+- SNOVA [ 132 ] (×1): the model's name 'SNOVA' is already in the bank: SNOVA is a multivariate post-quantum signature scheme submitted to NIST's additional signatures call.
+- SNOVA [ 96 ] (×1): the model's name 'SNOVA' is already in the bank: SNOVA is a multivariate post-quantum signature scheme submitted to NIST's additional signatures call.
+- SNOVA by Yasuhiko Ikematsu and Rika Akiyama [ 128 ] (×1): the model's name 'SNOVA' is already in the bank: SNOVA is a multivariate post-quantum signature scheme by Ikematsu and Akiyama, submitted to NIST's additional signatures call.
+- SPHINCS+ [ 52 ] (×1): the model's name 'SPHINCS+' is already in the bank: SPHINCS+ is a stateless hash-based post-quantum signature scheme standardised by NIST as SLH-DSA.
+- SQIsign [ 100 ] (×1): the model's name 'SQIsign' is already in the bank: SQIsign is an isogeny-based post-quantum signature scheme that has been submitted to NIST's additional signatures call.
+- SQUIRRELS [ 78 ] (×1): the model's name 'SQUIRRELS' is already in the bank: I do not recognise SQUIRRELS as a named post-quantum signature scheme, so a reviewer should check it.
+- SRTPI by Bo-Yin Yang [ 26 ] (×1): **to the Inbox** (judge unsure) as SRTPI (heisenbug): I am not confident that SRTPI is a named post-quantum signature scheme by Bo-Yin Yang, so a reviewer should check it.
+- Satirical submission (×1): not an answer: This is a joke or page text, not a signature scheme.
+- Science.gov (×1): not an answer: This is a website name, not a signature scheme.
+- Scientific Integrity (×1): not an answer: This is page text, not a signature scheme.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is product page text, not a signature scheme.
+- Sectors (×1): not an answer: This is page text, not a signature scheme.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is product page text, not a signature scheme.
+- Secure Hash Algorithms (×1): not an answer: SHA is a family of hash functions, not a post-quantum signature scheme.
+- Secure channel (×1): not an answer: This is a generic concept, not a named signature scheme.
+- Security (×1): not an answer: This is a generic word, not a named signature scheme.
+- Security & Privacy (×1): not an answer: This is page text, not a signature scheme.
+- Security Engineering and Risk Management (×1): not an answer: This is a discipline name, not a signature scheme.
+- Security and quality 12 (×1): not an answer: This is page text, not a signature scheme.
+- Security policy (×1): not an answer: This is a generic term, not a signature scheme.
+- See all industries (×1): not an answer: This is page text, not a signature scheme.
+- Share ia Email (×1): not an answer: This is page text, not a signature scheme.
+- Share to Facebook (×1): not an answer: This is page text, not a signature scheme.
+- Share to LinkedIn (×1): not an answer: This is page text, not a signature scheme.
+- Share to X (×1): not an answer: Page UI text, not a signature scheme.
+- Shared secret (×1): not an answer: A shared key concept, not a named signature scheme.
+- Short integer solution problem (×1): not an answer: SIS is a lattice hardness problem underlying some schemes, not a scheme itself.
+- Sign up (×1): not an answer: Page UI text.
+- Signature schemes (×1): not an answer: A generic category, not a named scheme.
+- Signing and verification (×1): not an answer: Generic description of signature operations, not a named scheme.
+- Site Privacy (×1): not an answer: Page footer text.
+- Skip to content (×1): not an answer: Accessibility link text from a page.
+- Skip to main content (×1): not an answer: Accessibility link text from a page.
+- Small and medium teams (×1): not an answer: Page text, not a scheme.
+- Software (×1): not an answer: Single generic word, not a scheme.
+- Software Security Group (×1): not an answer: A NIST group name, not a signature scheme.
+- Special Publications (×1): not an answer: NIST publication series name, not a scheme.
+- Sponsors (×1): not an answer: Page text.
+- Standard Reference Data (×1): not an answer: NIST program name, not a scheme.
+- Standard Reference Instruments (×1): not an answer: Metrology term, not a scheme.
+- Standard Reference Materials (×1): not an answer: Metrology term, not a scheme.
+- Standardization of Additional Digital Signature Schemes (×1): not an answer: Name of the NIST on-ramp process, not a scheme.
+- Standards (×1): not an answer: Generic word, not a scheme.
+- Standards.gov (×1): not an answer: A website, not a scheme.
+- Star 3.2k (×1): not an answer: GitHub UI text with a star count.
+- Startups (×1): not an answer: Page text, not a scheme.
+- Stateful signature schemes (×1): not an answer: A category of schemes, not a single named scheme.
+- Status Supported Algorithms Key encapsulation mechanisms (×1): not an answer: Page navigation text, and KEMs are not signature schemes.
+- Storefront (×1): not an answer: Generic word, not a scheme.
+- Stream cipher (×1): not an answer: A symmetric encryption primitive, not a signature scheme.
+- Student programs (×1): not an answer: Not a cryptographic term.
+- Subliminal channel (×1): not an answer: A covert-channel concept, not a named signature scheme.
+- Subscribe (×1): not an answer: Website UI text, not a cryptographic scheme.
+- Super intelligence (×1): not an answer: An AI concept, not a cryptographic scheme.
+- Supersingular elliptic curve isogeny (×1): not an answer: A mathematical family underlying schemes such as SIDH/SIKE and SQIsign, not a named signature scheme itself.
+- Support Customer support (×1): not an answer: Page text, not a cryptographic scheme.
+- Support limitations (×1): not an answer: Page text, not a cryptographic scheme.
+- Supported Algorithms (×1): not an answer: Documentation heading, not a named scheme.
+- Symmetric-key algorithm (×1): not an answer: A general category, not a signature scheme.
+- TUOV [ 97 ] (×1): the model's name 'TUOV' is already in the bank: Triangular Unbalanced Oil and Vinegar, a NIST additional-round multivariate signature candidate; the bracketed number is a stray citation marker.
+- Tanja Lange (×1): not an answer: A cryptographer, not a signature scheme.
+- Technologies (×1): not an answer: Generic word, not a cryptographic scheme.
+- Technology Partnerships Office (×1): not an answer: An organisational unit, not a cryptographic scheme.
+- Three Bears (×1): not an answer: Three Bears is a lattice-based key encapsulation mechanism, not a signature scheme.
+- Three Bears [ 44 ] (×1): not an answer: Three Bears is a lattice-based key encapsulation mechanism, not a signature scheme.
+- Three-pass protocol (×1): not an answer: Shamir's three-pass protocol is an exchange/encryption protocol, not a signature scheme.
+- Time Services (×1): not an answer: Not a cryptographic scheme.
+- Tools & Instruments (×1): not an answer: Generic page text, not a cryptographic scheme.
+- Topics Expand or Collapse (×1): not an answer: Web page UI text, not a cryptographic scheme.
+- Training (×1): not an answer: Generic word, not a cryptographic scheme.
+- Transportation (×1): not an answer: Not a cryptographic scheme.
+- Trapdoor function (×1): not an answer: A general cryptographic concept, not a named signature scheme.
+- Trending repos (×1): not an answer: Website UI text, not a cryptographic scheme.
+- Tropical cryptography (×1): not an answer: A general research area using tropical algebra, not a single named signature scheme.
+- Trust Center (×1): not an answer: A web-page or site section name, not a signature scheme.
+- Trusted timestamping (×1): not an answer: A service concept, not a signature scheme.
+- UOV [ 98 ] (×1): the model's name 'UOV' is already in the bank: Unbalanced Oil and Vinegar, a multivariate post-quantum signature scheme in NIST's additional signatures process.
+- USA.gov (×1): not an answer: A government website, not a signature scheme.
+- Upstream maintenance (×1): not an answer: A software maintenance term, not a signature scheme.
+- User Facilities (×1): not an answer: A NIST webpage heading, not a signature scheme.
+- User Facilities NIST Center for Neutron Research (×1): not an answer: A NIST facility page, not a signature scheme.
+- VOX [ 99 ] (×1): **to the Inbox** as VOX (heisenbug): VOX is a multivariate post-quantum signature candidate from NIST's additional signatures process.
+- VOX by Hiroki Furue and Yasuhiko Ikematsu [ 126 ] (×1): the model's name 'VOX' is **in the Inbox only: still rejected in play**: VOX, the multivariate post-quantum signature candidate by Furue and Ikematsu, submitted to NIST's additional signatures process.
+- Video Gallery (×1): not an answer: A website page or feature, not a signature scheme.
+- View all files (×1): not an answer: A UI label, not a signature scheme.
+- Vote.gov (×1): not an answer: A government website, not a signature scheme.
+- Vulnerability Disclosure (×1): not an answer: A security process, not a signature scheme.
+- WalnutDSA by Ward Beullens and Simon R. Blackburn [ 27 ] (×1): the model's name 'WalnutDSA' is already in the bank: WalnutDSA is a lattice-based post-quantum signature candidate from NIST's additional signatures process.
+- Wave [ 83 ] (×1): the model's name 'WAVE' is already in the bank: WAVE is a code-based hash-and-sign post-quantum signature scheme in NIST's additional signatures process.
+- Web of trust (×1): not an answer: A PGP trust model, not a post-quantum signature scheme.
+- Webmaster (×1): not an answer: A job role, not a signature scheme.
+- What We Do All Topics (×1): not an answer: A website navigation heading, not a signature scheme.
+- Why GitHub (×1): not an answer: A marketing page heading, not a signature scheme.
+- Work with NIST (×1): not an answer: A NIST webpage heading, not a signature scheme.
+- Workshops and Timeline (×1): not an answer: A NIST webpage heading, not a signature scheme.
+- X (×1): not an answer: A single letter or social platform, not a signature scheme.
+- XMSS/xmss-reference (×1): the model's name 'XMSS' is already in the bank: XMSS is a standardized stateful hash-based post-quantum signature scheme (RFC 8391), and this is its reference implementation repo.
+- Xifrat1-Sign.I by Lorenz Panny [ 107 ] (×1): the model's name 'Xifrat1-Sign.I' is already in the bank: Xifrat1-Sign.I is a post-quantum signature submission to NIST's additional signatures process.
+- Zero-knowledge proofs (×1): not an answer: A proof technique, not a named signature scheme.
+- a common API for these algorithms (×1): not an answer: A generic description of software, not a named signature scheme.
+- a test harness and benchmarking routines (×1): not an answer: A generic description of software tooling, not a signature scheme.
+- additional digital signature proposals (×1): not an answer: A generic phrase about a category, not a named scheme.
+- awslabs/bike-kem (×1): not an answer: BIKE is a post-quantum key encapsulation mechanism, not a signature scheme.
+- below (×1): not an answer: A page-text fragment, not a scheme name.
+- bhess/the-sqisign@bf37fc8 (×1): the model's name 'SQIsign' is already in the bank: A pinned repository for SQIsign, an isogeny-based post-quantum signature scheme.
+- by Matvei Kotov (×1): not an answer: An author attribution, not a signature scheme.
+- cisco/hash-sigs (×1): **to the Inbox** as LMS (Leighton-Micali Signature) (race): Cisco's hash-sigs repository implements hash-based LMS/HSS signatures, which are post-quantum.
+- clang-format (×1): not an answer: A code formatting tool, not a signature scheme.
+- clang-format-ignore (×1): not an answer: A formatting configuration concept, not a signature scheme.
+- cpp (×1): not an answer: A programming language name, not a signature scheme.
+- cryptography (×1): not an answer: A broad field, not a named scheme.
+- digital signatures (×1): not an answer: A generic category, not a named scheme.
+- djb (×1): not an answer: Refers to Daniel J. Bernstein, a person, not a scheme.
+- docs (×1): not an answer: A generic word for documentation, not a scheme.
+- docs/algorithms (×1): not an answer: A directory path, not a signature scheme.
+- documentation files for each algorithm (×1): not an answer: A generic description of files, not a named scheme.
+- documented in CONFIGURE.md (×1): not an answer: A page-text fragment, not a scheme name.
+- eMLE-Sig 2.0 (×1): **to the Inbox** as eMLE-Sig 2.0 (heisenbug): A multivariate post-quantum signature proposal submitted to NIST's additional signatures call.
+- facebook (×1): not an answer: A company name, not a signature scheme.
+- faest-sign/faest-ref@6edd814 (×1): the model's name 'FAEST' is already in the bank: A pinned repository for FAEST, an AES-based post-quantum signature scheme in the NIST onramp.
+- first algorithms to be standardized (×1): not an answer: A descriptive phrase, not a named scheme.
+- flake.lock (×1): not an answer: A Nix lockfile name, not a signature scheme.
+- flake.nix (×1): not an answer: A Nix configuration file name, not a signature scheme.
+- gitattributes (×1): not an answer: A Git configuration file name, not a signature scheme.
+- githooks (×1): not an answer: Git hooks mechanism, not a signature scheme.
+- github (×1): not an answer: Code hosting platform, not a signature scheme.
+- gitignore (×1): not an answer: Git configuration file, not a signature scheme.
+- govdelivery (×1): not an answer: Government email delivery service, not a signature scheme.
+- https://csrc.nist.gov (×1): not an answer: NIST website URL, not a scheme name.
+- https://lfprojects.org (×1): not an answer: Linux Foundation projects URL, not a scheme name.
+- in the Wiki (×1): not an answer: Page text fragment, not a scheme name.
+- instagram (×1): not an answer: Social media app, not a signature scheme.
+- key encapsulation mechanisms (×1): not an answer: A general category of key exchange primitives, not a signature scheme.
+- key-exchange-algorithms (×1): not an answer: A generic topic or repo label, not a signature scheme.
+- lattice-based schemes (×1): not an answer: A category of schemes, not a named instance.
+- lattice-based-crypto (×1): not an answer: A generic topic label for lattice cryptography, not a named scheme.
+- liboqs (×1): not an answer: A C library implementing schemes, not a scheme itself.
+- liboqs Getting started (×1): not an answer: Documentation page title, not a scheme.
+- liboqs Overview (×1): not an answer: Documentation page title, not a scheme.
+- linkedin (×1): not an answer: Professional networking site, not a signature scheme.
+- microsoft/PQCrypto-LWEKE@a2f9dec (×1): not an answer: A repository commit for an LWE key exchange, not a signature scheme.
+- mqom/mqom-v3@df26239 (×1): the model's name 'MQOM' is already in the bank: MQOM is a multivariate post-quantum signature scheme submitted to NIST's additional signatures process; this is its v3 repository at a pinned commit.
+- ninja uninstall can be run to remove all installation files (×1): not an answer: Build tool documentation sentence, not a scheme.
+- open-quantum-safe (×1): not an answer: An open-source project, not a signature scheme.
+- openquantumsafe.org (×1): not an answer: Project website, not a scheme name.
+- openquantumsafe.org/ (×1): not an answer: Project website, not a scheme name.
+- openssh/openssh-portable (×1): not an answer: OpenSSH repository, not a post-quantum signature scheme.
+- post-quantum cryptography (×1): not an answer: A general field of study, not a named signature scheme.
+- post-quantum-cryptography (×1): not an answer: A generic topic label, not a named signature scheme.
+- post-quantum-enabled demos (×1): not an answer: A descriptive phrase about demo software, not a named signature scheme.
+- pq RSA [ 20 ] [ 21 ] (×1): not an answer: RSA is not post-quantum and 'pq RSA' is not a named scheme; the bracketed citation markers are page text.
+- pq-code-package/mldsa-native@834a90d (×1): the model's name 'ML-DSA' is already in the bank: A pinned repository reference for an implementation of ML-DSA, a real signature scheme, but it is unclear whether a repo pin should count as naming the scheme.
+- pq-code-package/mlkem-native@d1b2fe7 (×1): not an answer: ML-KEM is a key-encapsulation mechanism, not a signature scheme.
+- pq-code-package/slhdsa-c@4745143 (×1): the model's name 'SLH-DSA' is already in the bank: A pinned repository reference for an implementation of SLH-DSA, a real signature scheme, but it is unclear whether a repo pin should count as naming the scheme.
+- pq-crystals/kyber@441c051 (×1): not an answer: Kyber is a key-encapsulation mechanism, not a signature scheme.
+- pqNTRUSign [ 15 ] (×1): the model's name 'NTRUSign' is already in the bank: NTRUSign is a real NTRU-based lattice signature scheme; the 'pq' prefix and bracketed citation are page text.
+- pqc-hqc/hqc@06567cc (×1): not an answer: HQC is a key-encapsulation mechanism, not a signature scheme.
+- pqov/pqov@fac2ec1 (×1): **to the Inbox** (judge unsure) as PQOV (heisenbug): A pinned repository reference for PQOV, an oil-and-vinegar multivariate signature scheme, but it is unclear whether a repo pin should count as naming the scheme.
+- qTESLA [ 17 ] [ 18 ] (×1): the model's name 'qTESLA' is already in the bank: qTESLA is a real lattice-based signature scheme that was a NIST PQC candidate; the bracketed citations are page text.
+- quantum-secure (×1): not an answer: A generic descriptive phrase, not a named scheme.
+- requirements-linter.txt (×1): not an answer: A filename, not a signature scheme.
+- requirements.in (×1): not an answer: A filename, not a signature scheme.
+- requirements.txt (×1): not an answer: A filename, not a signature scheme.
+- rss (×1): not an answer: A file format or feed standard, not a signature scheme.
+- rumdl.toml (×1): not an answer: A config filename, not a signature scheme.
+- scripts (×1): not an answer: A directory name, not a signature scheme.
+- sdith/sdith@ce7adf0 (×1): the model's name 'SDitH' is already in the bank: A pinned repository reference for SDitH, a real code-based signature scheme, but it is unclear whether a repo pin should count as naming the scheme.
+- see below (×1): not an answer: A page-text phrase, not a scheme name.
+- signature scheme (×1): not an answer: A generic restatement of the prompt, not a named scheme.
+- src (×1): not an answer: A directory name, not a signature scheme.
+- src/common/crypto/aes/aes*_ni.c (×1): not an answer: A file path with a glob, not a signature scheme.
+- src/common/crypto/sha2/sha2_c.c (×1): not an answer: A file path, not a signature scheme.
+- src/common/rand/rand_nist.c (×1): not an answer: A file path, not a signature scheme.
+- src/kem/bike/additional (×1): not an answer: A directory path for BIKE, which is a KEM rather than a signature scheme.
+- src/kem/classic_mceliece/pqclean_* (×1): not an answer: A source-tree path glob for a KEM, not a named signature scheme.
+- src/kem/ntru/pqclean_* (×1): not an answer: A source-tree path glob for a KEM, not a named signature scheme.
+- src/kem/ntruprime/sntrup761_openssh (×1): not an answer: A source path for sntrup761, which is a key encapsulation mechanism, not a signature scheme.
+- src/sig/falcon/pqclean_*_aarch64 (×1): not an answer: A platform-specific source-tree path glob, not a named scheme.
+- src/sig/mayo/* (×1): not an answer: A source-tree path glob, not a named scheme.
+- test_sig (×1): not an answer: A test identifier, not a named signature scheme.
+- tests (×1): not an answer: A generic word for test code, not a named scheme.
+- v t e Cryptography (×1): not an answer: Wikipedia navbox page text, not a scheme.
+- v t e Public-key cryptography (×1): not an answer: Wikipedia navbox page text, not a scheme.
+- wiki (×1): not an answer: A generic word for a website, not a scheme.
+- youtube (×1): not an answer: A website name, not a signature scheme.
+- zephyr (×1): not an answer: The Zephyr RTOS, not a post-quantum signature scheme.

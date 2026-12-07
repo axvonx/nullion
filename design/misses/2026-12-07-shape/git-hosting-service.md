@@ -1,0 +1,190 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## git-hosting-service · Name a git hosting service
+- 1. Remote Services · ×1
+- 1.1. Non-Exhaustive Overview of Hosting Services · ×1
+- 2. Popular Remotes · ×1
+- 2. Popular Remotes 2.1. Overview · ×1
+- 2.4. I-MATH GitLab Server · ×1
+- 2.5. UZH GitLab Server · ×1
+- 3. Remote Features · ×1
+- 3. Remote Features 3.1. Universal Features · ×1
+- 3.1. Universal Features · ×1
+- 3.2. Web Interface · ×1
+- 3.3. Collaboration Tools · ×1
+- 3.3. Collaboration Tools 3.3.1. Issues · ×1
+- 3.3.2. Merge/Pull Requests · ×1
+- 3.3.3. Milestones · ×1
+- 3.3.5. Activity Tracking · ×1
+- 3.3.5. Activity Tracking 3.3.5.1. News Feed ⚡ History · ×1
+- 3.3.5.1. News Feed ⚡ History · ×1
+- 3.3.6. A Note on Collaboration · ×1
+- 3.4. Access Control · ×1
+- 3.5. Continuous Integration & Continuous Deployment · ×1
+- 4. Project Management · ×1
+- 4. Project Management 4.1. + Remote Tools Interactions · ×1
+- 4.1. + Remote Tools Interactions · ×1
+- 4.2. Feature Branch Approach · ×1
+- 5. Organizing Projects · ×1
+- 5. Organizing Projects 5.1. Challenges in Research Groups · ×1
+- 5.1. Challenges in Research Groups · ×1
+- 5.2. GitHub ’s Organization Structure · ×1
+- 5.2. GitHub ’s Organization Structure 5.2.1. Key Elements · ×1
+- 5.2.1. Key Elements · ×1
+- 5.2.2. Setting up a GitHub Organization · ×1
+- 5.3. GitLab ’s Organization Structure · ×1
+- 5.3. GitLab ’s Organization Structure 5.3.1. Key Elements · ×1
+- 5.3.1. Key Elements · ×1
+- 5.3.2. Setting up an Organization · ×1
+- 5.4. Differences Between GitHub and GitLab · ×1
+- 6. Contributing to 🔓 Open Source Repositories · ×1
+- 6.1. Step-by-Step · ×1
+- 7. Further Topics Not Covered · ×1
+- A comparison of free and paid Git hosting · ×1
+- AFL · ×1
+- APSL · ×1
+- Alternative terms for free software · ×1
+- Awesome GitHub Alternatives · ×1
+- BSD · ×1
+- BZR · ×1
+- Bitbucket [ 2 ] · ×1
+- CDDL · ×1
+- CMVC · ×1
+- CVS · ×1
+- CVSNT · ×1
+- Collaborative development environment · ×1
+- Comparison of open-source and closed-source software · ×1
+- Comparison of source code hosting facilities · ×1
+- Comparison of source code hosting facilities at Wikipedia · ×1
+- Comparison of source-code-hosting facilities · ×1
+- Comparison of version-control software · ×1
+- Configuration management · ×1
+- Contributor License Agreement · ×1
+- DCVS · ×1
+- DSEE · ×1
+- Debian Free Software Guidelines · ×1
+- Debian Weekly News #34 · ×1
+- Dedicated Server hosting · ×1
+- Definition of Free Cultural Works · ×1
+- Delta compression Interleaved · ×1
+- Digital rights management · ×1
+- Distributed version control · ×1
+- Dr Nic · ×1
+- Drew Blas on Codebase and Github · ×1
+- EPL · ×1
+- Free Software Foundation · ×1
+- Free Software Foundation GNU GPL · ×1
+- Free Software Movement of India · ×1
+- Free and open-source software · ×1
+- Free and open-source software portal · ×1
+- Free software project directories · ×1
+- Free/open-source · ×1
+- GNU AGPL · ×1
+- GNU GPL · ×1
+- GNU LGPL · ×1
+- Git and GitHub on RailsTips by John Nunemaker · ×1
+- Git for Rubyforge accounts · ×1
+- GitHub Discussion · ×1
+- GitLab [ 2 ] · ×1
+- Gitorious engine · ×1
+- ISC · ×1
+- Infrastructure/git · ×1
+- JIRA · ×1
+- Learn how and when to remove this message · ×1
+- List of free software project directories · ×1
+- List of government takedown requests · ×1
+- List of version-control software · ×1
+- MIT · ×1
+- MPL · ×1
+- Microsoft Open Specification Promise · ×1
+- Mozilla software rebranding · ×1
+- OSDN · ×1
+- OW2 · ×1
+- Open-source software development · ×1
+- Open-source-software movement · ×1
+- PVCS · ×1
+- Paul Dowman » Blog Archive » Got Git · ×1
+- Permissive software license · ×1
+- Proprietary device drivers · ×1
+- Python Software Foundation License · ×1
+- QVCS · ×1
+- RCS · ×1
+- Rails on the Run · ×1
+- SCCS · ×1
+- SEUL · ×1
+- SVN · ×1
+- Shared Source Initiative · ×1
+- Skip to main content · ×1
+- Source code escrow for closed-source software · ×1
+- Source-available software · ×1
+- SourceForge.net software development site · ×1
+- SourceHut software development platform · ×1
+- TFVC · ×1
+- The Cathedral and the Bazaar · ×1
+- The Free Software Definition · ×1
+- The Open Source Definition · ×1
+- The Top 10 GitHub Alternatives · ×1
+- VPS · ×1
+- Version control software · ×1
+- Visual Studio Team Services · ×1
+- WTFPL · ×1
+- Web applications E-commerce · ×1
+- bug tracking system · ×1
+- cairo · ×1
+- cgit · ×1
+- clean-up branch of Savane · ×1
+- client · ×1
+- closed-source software · ×1
+- collaborative development environment · ×1
+- diff · ×1
+- disroot · ×1
+- document.write · ×1
+- edit source · ×1
+- expanding it · ×1
+- export restrictions · ×1
+- forge · ×1
+- free content · ×1
+- free culture · ×1
+- free software · ×1
+- freedesktop.org · ×1
+- git.debian.org Debian specific · ×1
+- git.kernel.org Official Kernel git repository · ×1
+- gitweb · ×1
+- gitweb fork · ×1
+- gitweb.freedesktop.org · ×1
+- http://code.google.com/archive/ · ×1
+- http://git.postgresql.org/ · ×1
+- improve it · ×1
+- inline citations · ×1
+- integrated tickets · ×1
+- java.net · ×1
+- mailing lists · ×1
+- md · ×1
+- middleware · ×1
+- mozdev.org · ×1
+- next 2. Popular Remotes · ×1
+- open source · ×1
+- open-source software · ×1
+- original research · ×1
+- pdf · ×1
+- previous 1. Remote Services · ×1
+- public alpha · ×1
+- relate · ×1
+- release management · ×1
+- repositories · ×1
+- repositoryhosting.com · ×1
+- salsa.debian.org · ×1
+- savannah.nongnu.org · ×1
+- server · ×1
+- source code · ×1
+- synthesis · ×1
+- talk page · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- version control · ×1
+- web pages · ×1
+- wiki · ×1
+- zlib · ×1
+- ↑ "The Top 10 GitHub Alternatives" . 2023 · ×1
+- ↑ a b "Awesome GitHub Alternatives · ×1
+

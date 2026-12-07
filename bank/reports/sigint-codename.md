@@ -257,3 +257,28 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 00:18 UTC (Sonnet; precision check 5/10, second sample 4/10; flagged (stayed in the Inbox): Smurf Suite (No source line names it. Smurf is a generic network attack name, and I cannot confirm a leaked NSA or GCHQ program by this name.); WHITETAMALE (No source line names it, and I am unsure it exists as a leaked NSA or GCHQ program.); EXPLODINGCAN (No source line names it, and I am unsure it exists as a leaked NSA or GCHQ program.); EducatedScholar (No source line names it, and I am unsure it exists as a leaked NSA or GCHQ program.); WINDSTOP (No source line names it, and I cannot confirm from memory that it is a leaked NSA or GCHQ program, so it is unsupported.); TRACKER SMURF (The only evidence is a Wikipedia article of that title about WARRIOR PRIDE, a namesake, not this subject, so existence is unsupported.); BLACKPEARL (No source line names it, and I cannot confirm an NSA or GCHQ program by this name, so existence is unsupported.); INCENSER (No source line names it, and I am unsure it is a leaked NSA or GCHQ program.); EclipsedWing (No source line names it, and I cannot confirm it as a leaked NSA or GCHQ program.); FLATLIQUID (No source line names it, and I am unsure it is a leaked NSA or GCHQ program.); AURORAGOLD (No source line names it, and I cannot confirm it as a leaked NSA or GCHQ program, so existence is unsupported.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/sigint-codename.md: 2.
+- Left for you in the Inbox: 79 (79 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:09 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (77): WINDSTOP, BLACKPEARL, SHELLTRUMPET, SILVERZEPHYR, NUCLEON, ANCHORY, TRACFIN, MUTANT BROTH, TURMOIL, QUANTUMTHEORY, QUANTUMHAND, QUANTUMSQUIRREL, GENIE, VALIDATOR, GUMFISH, CAPTIVATEDAUDIENCE, EternalRomance, EternalChampion, EternalSynergy, DanderSpritz, EsteemAudit, ErraticGopher, UNITEDRAKE, SECONDDATE, Edgehill, CHEESY NAME, FLYING PIG, LONGHAUL, CO-TRAVELER, HAPPYFOOT, AURORAGOLD, PRINTAURA, HACIENDA, HAMMERSTEIN, ANGRY PIRATE, Ambassadors Reception, EXPLODINGCAN, INCENSER, GHOSTMACHINE, Black Hole, TUTELAGE, EGOTISTICALGIRAFFE, QUANTUMCOOKIE, EXTRABACON, EducatedScholar, EclipsedWing, EnglishmanDentist, EPICBANANA, EGREGIOUSBLUNDER, ZippyBeer, Sentry Raven, FASCIA, RAGTIME-P, PREFER, DANCINGOASIS, YACHTSHOP, ORANGECRUSH, QUANTUMSKY, QUANTUMCOPPER, EmeraldThread, SOMALGET, Irritant Horn, HAMMERCHANT, FLATLIQUID, WHITETAMALE, CACTUSTUTU, CHUCKWAGON, DRIZZLECHAIR, DRTBOX, PROPHET, SLOTSCREAMER, SHOTGIANT, TreasureMap, Wellspring, WILLOWVIXEN, PORCUPINEMASQUERADE, TINYALAMO.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/sigint-codename.md: 12.
+- Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): LIFESAVER, PREDATORS FACE, ECHELON, LEVITICUS.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/sigint-codename.md: 8.
+- Left for you in the Inbox: 27 (27 unsure, 0 titles to name, 0 clash with a tiered name).

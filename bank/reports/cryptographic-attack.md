@@ -250,3 +250,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/cryptographic-attack.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:11 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Hill climbing cryptanalysis (Generic optimisation technique for classical ciphers, not a distinct named attack in the literature; no article or source, unsure it exists as a named attack.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Adaptive chosen-ciphertext attack, Cross-protocol attack, Electromagnetic attack, Known-key attack, Power analysis attack, AlFardan RC4 attack, Fluhrer-Mantin-Shamir attack, Mantin attack, Paul-Preneel attack, TIME.
+- Folded into an existing answer as an alias (2): Adaptive chosen-plaintext attack -> chosen-plaintext attack, Lunchtime attack -> chosen-ciphertext attack.
+- Rejected to design/inbox-rejected/cryptographic-attack.md: 4.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Hill climbing cryptanalysis, SSL stripping, Zygalski sheets.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cryptographic-attack.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

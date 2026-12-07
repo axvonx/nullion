@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://docs.kernel.org/admin-guide/kernel-per-CPU-kthreads.html",
+   "why": "Official kernel docs page with sections for each per-CPU kthread type (ksoftirqd/N, kworker/N:M, migration/N, rcuc/N, rcuop/N, rcuos/N, rcu_preempt/rcu_sched grace-period kthreads, watchdog/N, etc.) and what each does"
+  },
+  {
+   "url": "https://www.kernel.org/doc/html/v7.4-rc2/admin-guide/kernel-per-CPU-kthreads.html",
+   "why": "Newest versioned copy of the same per-CPU kthreads list, to check for added or renamed threads"
+  },
+  {
+   "url": "https://docs.kernel.org/5.17/admin-guide/kernel-per-CPU-kthreads.html",
+   "why": "Older versioned copy of the per-CPU kthreads list, to catch thread names that have since been removed"
+  },
+  {
+   "url": "https://elixir.bootlin.com/linux/latest/C/ident/kthread_run",
+   "why": "Not from my searches: Bootlin Elixir's standard page for the kthread_run symbol, which lists every call site in the kernel source. The name-string argument at each site is a kernel thread name, so this is the most complete source. I didn't check this exact URL"
+  },
+  {
+   "url": "https://elixir.bootlin.com/linux/latest/C/ident/kthread_create",
+   "why": "Not from my searches: Bootlin Elixir's page for the kthread_create symbol, listing its call sites. Covers threads created without kthread_run. I didn't check this exact URL"
+  },
+  {
+   "url": "https://www.scribd.com/document/716511220/The-Linux-Process-Journey",
+   "why": "Lower authority: a sample ps listing that names kernel threads such as kthreadd, kswapd, kcompactd, khugepaged, jbd2, watchdogd, oom_reaper and kauditd"
+  }
+ ]
+}

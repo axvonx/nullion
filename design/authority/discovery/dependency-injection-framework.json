@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://github.com/Col-E/Useful-Things/blob/master/libs/dependency-injection.md",
+   "why": "A curated list of dependency injection libraries (mostly JVM/Java) with names and links"
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/topics/dependency-injection",
+   "why": "An auto-maintained index of projects tagged dependency-injection from awesome lists, covering many languages (Go wire/dig, Koin, python-dependency-injector, PHP-DI, etc.)"
+  },
+  {
+   "url": "https://awesome.ecosyste.ms/projects/github.com%2Fsfermigier%2Fawesome-dependency-injection-in-python",
+   "why": "The awesome-dependency-injection-in-python list: current Python DI frameworks, DI parts of web frameworks, and archived or unmaintained ones"
+  },
+  {
+   "url": "https://www.hanselman.com/blog/ListOfNETDependencyInjectionContainersIOC",
+   "why": "A list of .NET DI/IoC containers (Castle Windsor, StructureMap, Spring.NET, Autofac, Unity, Ninject, etc.), including historical ones"
+  },
+  {
+   "url": "https://wiki.python.org/moin/DependencyInjectionPattern",
+   "why": "The Python wiki page on DI, which lists Python DI/IoC frameworks, many of them historical"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dependency_injection",
+   "why": "Wikipedia's DI article, whose frameworks section names CDI/Weld, Spring, Guice, Dagger, HK2, Salta, MEF, Play and others (a short list but an authoritative source)"
+  }
+ ]
+}

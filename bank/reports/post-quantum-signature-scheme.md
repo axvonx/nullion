@@ -52,3 +52,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): WalnutDSA, Xifrat1-Sign.I, Limbo, pqNTRUSign.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:13 UTC (Sonnet; precision check 6/8; flagged (stayed in the Inbox): HuFu [ 75 ] (The name is HuFu, a real lattice-based submission listed on the Wikipedia page, but the entry carries a citation marker '[ 75 ]'. It is a spelling variant, so it should be stored as HuFu.); DRS (No source line names it; only a disambiguation page. I can't confirm a post-quantum signature scheme called DRS, so I can't say it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): AIMer, Enhanced pqsigRM, MIRITH, PROV, VOX, eMLE-Sig 2.0.
+- Folded into an existing answer as an alias (2): HuFu by Markku-Juhani O. Saarinen [ 123 ] -> HuFu, PQOV -> UOV.
+- Rejected to design/inbox-rejected/post-quantum-signature-scheme.md: 7.
+- Left for you in the Inbox: 6 (5 unsure, 1 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,150 @@
+[
+ {
+  "name": "treemap",
+  "aliases": [
+   "treemapping",
+   "treemap chart"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "scree plot",
+  "aliases": [
+   "scree chart"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "funnel chart",
+  "aliases": [
+   "funnel",
+   "funnel graph",
+   "sales funnel chart",
+   "funnel plot chart"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "choropleth map",
+  "aliases": [
+   "choropleth",
+   "choropleth chart",
+   "shaded map",
+   "filled map"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "log–log plot",
+  "aliases": [
+   "log-log plot",
+   "log-log graph"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "contour boxplot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "bean plot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Hertzsprung–Russell diagram",
+  "aliases": [
+   "Hertzsprung-Russell diagram",
+   "HR diagram"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "regression control chart",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "burndown chart",
+  "aliases": [
+   "burndown",
+   "sprint burndown chart"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "gauge chart",
+  "aliases": [
+   "gauge",
+   "speedometer chart",
+   "dial chart",
+   "gauge graph",
+   "gauge plot"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Renko chart",
+  "aliases": [
+   "Renko"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "partial regression plot",
+  "aliases": [
+   "added-variable plot"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "isopach map",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "volcano plot",
+  "aliases": [
+   "Volcano plot (statistics)"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Eadie–Hofstee diagram",
+  "aliases": [
+   "Eadie-Hofstee diagram",
+   "Eadie-Hofstee plot"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Ramachandran plot",
+  "aliases": [
+   "Ramachandran diagram"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "2D histogram",
+  "aliases": [
+   "histogram2d",
+   "bivariate histogram",
+   "two-dimensional histogram"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Logan plot",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "sunburst chart",
+  "aliases": [
+   "sunburst",
+   "sunburst diagram"
+  ],
+  "tier": "Memory leak"
+ }
+]

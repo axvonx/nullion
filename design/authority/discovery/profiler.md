@@ -1,0 +1,12 @@
+# Authority discovery: profiler (Name a profiler)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://github.com/msaroufim/awesome-profiling: head 26/51, bank 22/80, 161 list items. Curated awesome-list of about 71 profiling tools, grouped into general, continuous profiling, Python, Ruby, Java, C++, PyTorch and GPU sections
+  - new to the bank (examples): Training, Certifications, Integrations, GitHub Sponsors, Startups, Nonprofits, Manufacturing, Government, Trust Center, Resource center, Blog, Community Forum, GitHub Status, Company About, Partners, Changelog, Pricing, Code, Issues, Pull requests 3
+- ★ candidate https://en.wikipedia.org/wiki/List_of_performance_analysis_tools: head 25/51, bank 28/80, 223 list items. Wikipedia's main list of profilers and performance analysis tools, grouped by language and platform: gprof, Valgrind, perf, OProfile, VTune, AMD uProf, Instrume
+  - new to the bank (examples): BlackFire.io, Dbg, Applications Manager by ManageEngine, AQtime by SmartBear Software, DevPartner by Borland / Micro Focus, DTrace by Sun Microsystems, Dynatrace, FusionReactor, GlowCode by Electric Software, HWPMC, Instana, LTTng, Oracle Solaris Studio Performance Analyzer, Superluminal, Windows Performance Analysis Toolkit by Microsoft, VisualSim, more citations, removed, "List of performance analysis tools", news
+- · https://docs.google.com/spreadsheets/d/1cVcHofphkQqk1yGeuBPVTit8HQ0oa5SlRM6gkHIagtw/edit: head 24/51, bank 28/80, 1 list items. Spreadsheet that the search results connected to Profilerpedia, listing profilers in table form. Check that it is the right sheet before harvesting
+- · https://en.wikipedia.org/wiki/Category:Profilers: head 16/51, bank 18/80, 27 list items. Wikipedia category page that lists articles about named profilers, current and historical. URL not seen in search results
+- · https://github.com/adriannovegil/awesome-profiling: head 7/51, bank 7/80, 142 list items. Another awesome-list of profilers, grouped into system, runtime platform and application sections (includes Bytehound and gprof2dot). Last updated 2022
+- · https://github.com/mhansen/profilerpedia: head 1/51, bank 1/80, 105 list items. Profilerpedia, a maintained catalogue of profilers, profile data formats, converters and profile viewers. Its content/en/_index.md file has a table of tools tha

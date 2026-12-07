@@ -1,0 +1,138 @@
+# Missed-guess triage: ide.md (2026-12-07)
+
+## ide · Name an IDE
+
+- Basic-256 (×1): already in the bank
+- DialogOS (×1): **in the Inbox only: still rejected in play until promoted**
+- DrRacket (×1): already in the bank
+- GAMA Platform (×1): **in the Inbox only: still rejected in play until promoted**
+- Greenfoot (×1): already in the bank
+- JGRASP (×1): already in the bank
+- Microsoft Small Basic (×1): already in the bank
+- Open Roberta (×1): already in the bank
+- ScratchJr (×1): **in the Inbox only: still rejected in play until promoted**
+- VX-REXX (×1): already in the bank
+- eric (×1): already in the bank
+- spacemacs (×1): **in the Inbox only: still rejected in play until promoted**
+- Actor-Lab (×1): **to the Inbox** (judge unsure) as Actor-Lab (race): I don't recognise this as an IDE, so a reviewer should check it.
+- Adobe ColdFusion Builder (×1): **to the Inbox** as Adobe ColdFusion Builder (leak): A real Eclipse-based IDE for CFML development.
+- AgentCubes (×1): **to the Inbox** as AgentCubes (heisenbug): A real 3D end-user programming environment for building and running agent-based programs.
+- AgentSheets (×1): **to the Inbox** as AgentSheets (heisenbug): A real visual programming environment for building and running agent-based programs.
+- Aptana Studio with integrated RadRails plugin (×1): the model's name 'Aptana Studio' is already in the bank: Aptana Studio is a real Eclipse-based IDE; the trailing plugin text is extra.
+- BlackBox Component Builder (×1): **to the Inbox** as BlackBox Component Builder (heisenbug): A real IDE for Component Pascal and Oberon development.
+- By JetBrains IntelliJ IDEA (×1): the model's name 'IntelliJ IDEA' is already in the bank: IntelliJ IDEA is a real IDE; the 'By JetBrains' prefix is page byline text.
+- CPN-AMI (×1): **to the Inbox** (judge unsure) as CPN-AMI (race): I believe this is a Petri net tool, but I can't confirm it is an IDE.
+- Catrobat (×1): **to the Inbox** (judge unsure) as Catrobat (heisenbug): Catrobat's Pocket Code is a mobile visual programming app; I can't confirm it counts as an IDE.
+- CodeMonkey (×1): not an answer: CodeMonkey is a children's coding-learning platform, not an IDE.
+- Collaborative development environment (×1): not an answer: This is a generic category, not a named IDE.
+- Comparison of assemblers (×1): not an answer: This is a Wikipedia page title, not an IDE.
+- Comparison of integrated development environments (×1): not an answer: This is a Wikipedia page title, not a named IDE.
+- Comparison of text editors (×1): not an answer: This is a Wikipedia page title, not an IDE.
+- Comparison of text editors and list of text editors (×1): not an answer: This is page text for a list, not a named IDE.
+- Desktop database application development tools (×1): not an answer: This is a generic category, not a named IDE.
+- Eclipse -based CodeWarrior (×1): the model's name 'CodeWarrior' is already in the bank: CodeWarrior is a real Eclipse-based IDE; the 'Eclipse-based' text is descriptive.
+- Eclipse DLTK Ruby Plugin (×1): not an answer: This is a plugin for Eclipse, not a standalone named IDE.
+- Eclipse w/ AonixADT [ 1 ] (×1): the model's name 'Eclipse' is already in the bank: Eclipse is a real IDE; the AonixADT and citation text is extra.
+- Embarcadero Technologies (×1): not an answer: This is a company name, not an IDE, though its products such as RAD Studio are IDEs.
+- FastTrack Automation Studio (×1): **to the Inbox** (judge unsure) as FastTrack Automation Studio (heisenbug): I don't recognise this as a known IDE, so a reviewer should check it.
+- Free integrated development environments (×1): not an answer: This is a category or list title, not a named IDE.
+- GNU General Public License (×1): not an answer: This is a software license, not an IDE.
+- Graphical user interface builder (×1): not an answer: This is a generic category, not a named IDE.
+- IBM Rational Business Developer (×1): **to the Inbox** as IBM Rational Business Developer (heisenbug): A real Eclipse-based IDE for COBOL and PL/I development.
+- IBM Rational Software Architect (×1): **to the Inbox** as IBM Rational Software Architect (leak): IBM's Eclipse-based modelling and development IDE, which generates and edits code.
+- Illumination Software Creator (×1): **to the Inbox** (judge unsure) as Illumination Software Creator (race): Not recognised as a known IDE; needs reviewer checking.
+- Infinite Monkeys Appy Pie (×1): not an answer: Garbled joke; Appy Pie is a no-code app builder, not a programming IDE.
+- Integrated Project Support Environment (×1): **to the Inbox** as Integrated Project Support Environment (race): Historical Ada IPSE project environment that integrated editing, building and debugging.
+- Integrated development environment (×1): not an answer: Generic term for the category, not a named instance.
+- Integrated development environments (×1): not an answer: Generic plural category, not a named instance.
+- Integrated development environments that use GTK (×1): not an answer: Category description, not a named instance.
+- IntelliJ IDEA Community Edition (×1): **to the Inbox** as IntelliJ IDEA Community Edition (npe): Free edition of JetBrains' IntelliJ IDEA.
+- IntelliJ IDEA Community Edition Android Studio (×1): not an answer: Run-together of two product names, not a single named IDE.
+- IntelliJ IDEA Ultimate Edition (×1): **to the Inbox** as IntelliJ IDEA Ultimate Edition (npe): Commercial edition of JetBrains' IntelliJ IDEA.
+- Kodu Game Lab (×1): **to the Inbox** as Kodu Game Lab (leak): Microsoft's visual programming environment for building games, with editing and running built in.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance banner text, not an IDE.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text, not an IDE.
+- Linux integrated development environments (×1): not an answer: Category description, not a named instance.
+- List of AI-assisted software development tools (×1): not an answer: Article title, not a named instance.
+- List of Java software and tools (×1): not an answer: Article title, not a named instance.
+- List of Kotlin software and tools (×1): not an answer: Article title, not a named instance.
+- List of Lisp software and tools (×1): not an answer: Article title, not a named instance.
+- List of Rust software and tools (×1): not an answer: Article title, not a named instance.
+- List of Swift software and tools (×1): not an answer: Article title, not a named instance.
+- List of integrated development environments (×1): not an answer: Article title, not a named instance.
+- List of online integrated development environments (×1): not an answer: Article title, not a named instance.
+- List of source code editors for Erlang (×1): not an answer: Article title, not a named instance.
+- Lists of programming software development tools (×1): not an answer: Article title, not a named instance.
+- MCU 8051 IDE (×1): **to the Inbox** as MCU 8051 IDE (race): Free IDE for editing, building and debugging 8051 microcontroller code.
+- Metrowerks CodeWarrior Pro for Java (×1): **to the Inbox** as Metrowerks CodeWarrior Pro for Java (leak): A commercial Java-focused IDE variant of the CodeWarrior suite.
+- Microsoft Robotics Developer Studio (×1): **to the Inbox** as Microsoft Robotics Developer Studio (race): A Microsoft development environment for robotics programming, with editing, running and debugging tools.
+- Online integrated development environment (×1): not an answer: A generic category, not a named instance.
+- Online integrated development environments (×1): not an answer: A generic category, not a named instance.
+- Pedagogic integrated development environments (×1): not an answer: A generic category, not a named instance.
+- Python Tools for Visual Studio (×1): not an answer: A Python extension for Visual Studio, not a standalone IDE.
+- R Tools for Visual Studio (×1): not an answer: An R extension for Visual Studio, not a standalone IDE.
+- Rational Application Developer (×1): **to the Inbox** as IBM Rational Application Developer (race): An Eclipse-based IBM IDE for building enterprise applications.
+- Rational Software Architect (×1): the model's name 'IBM Rational Software Architect' is **in the Inbox only: still rejected in play**: An Eclipse-based IBM tool for modeling and building software, with code generation and development support.
+- Rational Software Modeler (×1): **to the Inbox** (judge unsure) as IBM Rational Software Modeler (heisenbug): A real IBM UML modeling tool, but I am unsure it bundles the editing, building and debugging an IDE needs.
+- SAP NetWeaver Developer Studio (×1): **to the Inbox** as SAP NetWeaver Developer Studio (race): An Eclipse-based IDE for developing SAP applications.
+- SOFA (×1): **to the Inbox** (judge unsure) as SOFA (heisenbug): I cannot confirm an IDE by this name; it may refer to a component framework.
+- Source code editors for Erlang (×1): not an answer: A generic category, not a named instance.
+- StarLogo (×1): **to the Inbox** as StarLogo (heisenbug): A named educational programming environment for writing and running agent-based models.
+- Sybase Open Watcom Public License (×1): not an answer: A software license, not an IDE.
+- Test & Performance Tools Platform (×1): not an answer: An Eclipse testing and profiling framework, not an IDE.
+- This list may not reflect recent changes (×1): not an answer: Page text, not a software name.
+- ToonTalk (×1): **to the Inbox** as ToonTalk (heisenbug): A named visual programming environment for children.
+- Turtlestitch (×1): **to the Inbox** as Turtlestitch (heisenbug): A named block-based, browser-based programming environment.
+- URBI (×1): **to the Inbox** (judge unsure) as URBI (heisenbug): A real robotics platform and language, but I am unsure it counts as an IDE.
+- Unknown Worlds Entertainment (×1): not an answer: A game studio, not a development environment.
+- Visual Logic (×1): **to the Inbox** as Visual Logic (heisenbug): A named educational flowchart-based programming environment.
+- Visual Studio Code [ 25 ] (×1): the model's name 'Visual Studio Code' is already in the bank: Microsoft's widely used code editor with build and debug support; the bracketed number is a citation marker.
+- Visual Studio Code [ 44 ] (×1): the model's name 'Visual Studio Code' is already in the bank: Microsoft's widely used code editor with build and debug support; the bracketed number is a citation marker.
+- Visual Studio Express for Windows Phone (×1): **to the Inbox** as Visual Studio Express for Windows Phone (race): A free Microsoft Visual Studio edition for building Windows Phone apps.
+- Visual Studio via Oxygene (×1): the model's name 'Visual Studio' is already in the bank: Visual Studio is a named IDE; Oxygene was a language that plugged into it, so the guess is a garbled mix of the two.
+- Visual Web Developer Express (×1): **to the Inbox** as Visual Web Developer Express (race): A historical Microsoft IDE for web development, shipped as part of Visual Studio Express editions.
+- Wikipedia development environment (×1): not an answer: Not a real IDE; it is a joke or a non-IDE phrase.
+- Windows integrated development environments (×1): not an answer: A generic category of IDEs, not a single named instance.
+- Xerox Development Environment (×1): **to the Inbox** as Xerox Development Environment (heisenbug): A historical Xerox programming environment (XDE) for Mesa development, covering editing and debugging.
+- adding citations to reliable sources (×1): not an answer: Wikipedia page text, not an IDE.
+- binary code (×1): not an answer: A programming concept, not an IDE.
+- books (×1): not an answer: Not an IDE; a generic word.
+- category (×1): not an answer: Wikipedia page text, not an IDE.
+- citation needed (×1): not an answer: Wikipedia page text, not an IDE.
+- computer-aided software engineering (×1): not an answer: A category of tools (CASE), not a named IDE.
+- direct manipulation (×1): not an answer: An HCI interaction concept, not an IDE.
+- fact or opinion? (×1): not an answer: Wikipedia page text, not an IDE.
+- flame graph (×1): not an answer: A profiling visualization, not an IDE.
+- free (×1): not an answer: Not an IDE; a generic word.
+- freeware (×1): not an answer: A software licensing category, not an IDE.
+- git (×1): not an answer: A version control system, not an IDE.
+- improve it (×1): not an answer: Wikipedia page text, not an IDE.
+- improve this article (×1): not an answer: Wikipedia page text, not an IDE.
+- inline citations (×1): not an answer: Wikipedia page text, not an IDE.
+- integrated development environment (×1): not an answer: The generic term itself, not a named instance.
+- list of text editors (×1): not an answer: Wikipedia page text, not an IDE.
+- listed sources (×1): not an answer: Wikipedia page text, not an IDE.
+- mixed-license (×1): not an answer: A licensing term, not an IDE.
+- more citations (×1): not an answer: Wikipedia page text, not an IDE.
+- news (×1): not an answer: A common word for reporting, not an IDE.
+- newspapers (×1): not an answer: A printed publication, not an IDE.
+- open-core (×1): not an answer: A software business model, not an IDE.
+- open-source software (×1): not an answer: A licensing category, not a named IDE.
+- original research (×1): not an answer: An academic concept, not an IDE.
+- pair programming (×1): not an answer: A development practice, not a tool.
+- proprietary software (×1): not an answer: A licensing category, not a named IDE.
+- public domain (×1): not an answer: A copyright status, not an IDE.
+- relate (×1): not an answer: An ordinary verb, not an IDE.
+- release (×1): not an answer: A software distribution event, not an IDE.
+- reliable (×1): not an answer: An adjective, not an IDE.
+- removed (×1): not an answer: An ordinary past-tense verb, not an IDE.
+- scholar (×1): not an answer: Refers to a person or Google Scholar search, not an IDE.
+- source code (×1): not an answer: The text of a program, not an IDE.
+- source-available software (×1): not an answer: A licensing category, not a named IDE.
+- synthesis (×1): not an answer: A general word for combining parts, not a known IDE.
+- talk page (×1): not an answer: A Wikipedia discussion page, not an IDE.
+- toolchain (×1): not an answer: A set of build tools, not a single IDE.
+- verifiably mention (×1): not an answer: Not a name; it reads as page text or a joke.
+- verifying (×1): not an answer: An ordinary verb, not an IDE.
+- vi (×1): not an answer: A text editor, not an IDE that bundles building and debugging.
+- web (×1): not an answer: A general term; the IDEs with similar names (such as WebStorm) do not match it.

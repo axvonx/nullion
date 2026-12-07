@@ -1,0 +1,188 @@
+# Missed-guess triage: integer-sequence.md (2026-12-06)
+
+## integer-sequence · Name an integer sequence
+
+- Absolute (×1): not an answer: Not a named integer sequence; 'absolute' names a value operation, not a rule-defined list.
+- Ackermann's sequence (×1): not an answer: The Ackermann function is a function that generates numbers, which the prompt excludes.
+- Advanced (×1): not an answer: Not a sequence name.
+- Alternating (×1): not an answer: Generic adjective, not a named integer sequence.
+- Alternating series (×1): not an answer: A general class of series, not a named integer sequence.
+- Amicable triple (×1): not an answer: Amicable pairs are named, but 'amicable triple' is not an established named integer sequence.
+- Arithmetic progression (×1): not an answer: A general family of sequences, not one named instance.
+- Arithmetico-geometric sequence (×1): not an answer: A general family of sequences, not one named instance.
+- Audioactive sequences (×1): the model's name 'Audioactive sequence' is already in the bank: Conway's name for the look-and-say sequence, a named integer sequence defined by a rule (OEIS A005150).
+- Baire space (×1): not an answer: A topological space of infinite sequences, not an integer sequence.
+- Ban number (×1): **to the Inbox** as Ban number (heisenbug): Numbers whose English names contain no letter 'e', a named integer sequence (OEIS A030...).
+- Base-dependent integer sequences (×1): not an answer: A broad category, not a named sequence.
+- Bell numbers ''n''</sub>"}},"i":0}}]}'/> B n (×1): the model's name 'Bell numbers' is already in the bank: Counts set partitions and is a named integer sequence (OEIS A000110).
+- Bernoulli number (×1): not an answer: Bernoulli numbers are rational, not integers.
+- Bernoulli numbers (×1): not an answer: Bernoulli numbers are rational, not integers.
+- Bernoulli numbers ''n''</sub>"}},"i":0}}]}'/> B n (×1): not an answer: Bernoulli numbers are rational, not integers.
+- Binary sequences (×1): not an answer: A generic class of sequences, not a named instance.
+- Binomial (×1): not an answer: Refers to a coefficient function, not a named integer sequence.
+- Binomial coefficient (×1): not an answer: A function that generates integers, which the prompt excludes.
+- Boustrophedon transform (×1): not an answer: A transform operation on sequences, not a named sequence itself.
+- Calkin–Wilf tree (×1): not an answer: Enumerates rationals, not integers.
+- Carol numbers (×1): **to the Inbox** as Carol numbers (heisenbug): Numbers of the form (2^n−1)^2−2, a named integer sequence (OEIS A093112).
+- Catalan numbers ''n''</sub>"}},"i":0}}]}'/> C n (×1): the model's name 'Catalan numbers' is already in the bank: A famous named integer sequence defined by a counting rule, and the prompt's own example.
+- Category (×1): not an answer: A mathematical concept, not an integer sequence.
+- Cauchy condensation (×1): not an answer: A convergence test technique, not a named integer sequence.
+- Cauchy sequence (×1): not an answer: A Cauchy sequence is a general convergence concept for sequences in metric spaces, not a named integer sequence.
+- Collatz conjecture (×1): not an answer: This names an unproven conjecture, not a specific named list of integers.
+- Complete sequence (×1): not an answer: This is a property of sets of integers in additive number theory, not a named sequence.
+- Conditional (×1): not an answer: This is not a sequence of any kind.
+- Constant-recursive sequence (×1): not an answer: This is a broad class of sequences, not a single named instance.
+- Convergence (×1): not an answer: This is a concept about limits, not a named integer sequence.
+- Convergent (×1): not an answer: This is a property of sequences or series, not a named integer sequence.
+- Coordination sequence (×1): not an answer: This is a class of sequences defined per graph or lattice, not one named integer sequence.
+- Coprimality sequences (×1): not an answer: This is too vague to name a specific integer sequence.
+- Coprime sequences (×1): not an answer: This is too vague to name a specific integer sequence.
+- Cube numbers 3</sup>"}},"i":0}}]}'/> n 3 (×1): the model's name 'Cube numbers' is already in the bank: The cube numbers n^3 form a standard named integer sequence, though the typed guess contains stray markup.
+- Cubic number (×1): the model's name 'Cube numbers' is already in the bank: Cubic numbers are the same standard sequence n^3 under another name.
+- Cullen numbers ''n''</sub>"}},"i":0}}]}'/> C n (×1): the model's name 'Cullen numbers' is already in the bank: Cullen numbers n·2^n+1 are a named integer sequence, though the typed guess contains stray markup.
+- Derangement (×1): the model's name 'Derangement numbers' is already in the bank: Derangement numbers count permutations with no fixed points and form a named integer sequence.
+- Direct comparison (×1): not an answer: This is a convergence test for series, not an integer sequence.
+- Dirichlet series (×1): not an answer: A Dirichlet series is a series of functions, not a named list of integers.
+- Dirichlet series inversion (×1): not an answer: This is an operation on Dirichlet series, not a named integer sequence.
+- Dirichlet's (×1): not an answer: This is an incomplete name that could refer to many things, not a named integer sequence.
+- Divergent (×1): not an answer: This is a property of sequences or series, not a named integer sequence.
+- Divisibility sequence (×1): not an answer: This is a class of sequences, not one named instance.
+- Divisibility sequences (×1): not an answer: This is a class of sequences, not one named instance.
+- Divisor function (×1): **to the Inbox** as Divisor function (leak): The divisor function d(n), counting divisors of n, is a named integer sequence.
+- Divisor function σ (×1): **to the Inbox** as Divisor function σ (leak): The sum-of-divisors function σ(n) gives a named integer sequence.
+- Divisor sum identities (×1): not an answer: These are identities about divisor sums, not a named integer sequence.
+- Egyptian fraction (×1): not an answer: An Egyptian fraction is a representation of a rational number, not an integer sequence.
+- Eighth power (×1): **to the Inbox** as Eighth powers (race): The eighth powers n^8 form a named integer sequence (OEIS A001016).
+- Erdős–Nicolas number (×1): the model's name 'Erdős–Nicolas numbers' is **in the Inbox only: still rejected in play**: A named integer sequence of numbers n with a specific divisor-sum property (OEIS A194472).
+- Ergodic sequence (×1): not an answer: Not a recognised named integer sequence; the term refers to a dynamical-systems concept.
+- Euler zigzag numbers ''n''</sub>"}},"i":0}}]}'/> E n (×1): the model's name 'Euler zigzag numbers' is already in the bank: The Euler (up/down) zigzag numbers are a named integer sequence (OEIS A000111).
+- Euler's totient function (×1): not an answer: This is a function that generates numbers, which the prompt excludes.
+- Euler's totient function φ (×1): not an answer: This is a function that generates numbers, which the prompt excludes.
+- Explicit series (×1): not an answer: Not a named integer sequence; it is a generic term for a series expression.
+- Factorials n ! (×1): the model's name 'Factorials' is already in the bank: The factorial numbers n! form a famous named integer sequence (OEIS A000142).
+- Farey sequence (×1): not an answer: The Farey sequence is a sequence of non-integer fractions, which the prompt excludes.
+- Farey sequence denominators (×1): not an answer: Derived from the excluded Farey fractions, so it is unclear whether it counts as a named instance.
+- Farey sequence numerators (×1): not an answer: Derived from the excluded Farey fractions, so it is unclear whether it counts as a named instance.
+- Fermat numbers ''n''</sub>"}},"i":0}}]}'/> F n (×1): the model's name 'Fermat numbers' is already in the bank: The Fermat numbers 2^(2^n)+1 are a named integer sequence (OEIS A000215).
+- Fibonacci numbers F (×1): the model's name 'Fibonacci numbers' is already in the bank: The Fibonacci numbers are the canonical named integer sequence (OEIS A000045).
+- Fifth power (×1): **to the Inbox** as Fifth powers (race): The fifth powers n^5 form a named integer sequence (OEIS A000584).
+- Fifth powers (×1): already added to the Inbox earlier in this run: The fifth powers n^5 form a named integer sequence (OEIS A000584).
+- Formal power series (×1): not an answer: A general algebraic object, not a named integer sequence.
+- Fourier series (×1): not an answer: A series of trigonometric functions, not a named integer sequence.
+- Fourth power (×1): **to the Inbox** as Fourth powers (race): The fourth powers n^4 form a named integer sequence (OEIS A000583).
+- Fractal sequence (×1): **to the Inbox** as Fractal sequence (heisenbug): Hofstadter's fractal sequence is a named integer sequence defined by a rule (OEIS A005206).
+- Gauss congruence (×1): not an answer: A number-theoretic congruence relation, not a named integer sequence.
+- Generalizations of Fibonacci numbers (×1): not an answer: A family of sequences, not one named instance.
+- Generalized hypergeometric series (×1): not an answer: A series of functions, not a named integer sequence.
+- Generating series (×1): not an answer: A generic term for a formal series, not a named integer sequence.
+- Geometric (×1): not an answer: Too vague; it names a family of sequences, not a specific named list.
+- Geometric progression (×1): not an answer: A general family of sequences, not one specific named list.
+- Goodstein's theorem (×1): not an answer: It names a theorem about Goodstein sequences, not a sequence itself.
+- Gregory coefficients (×1): not an answer: The Gregory coefficients are rational numbers, not integers.
+- Harmonic progression (×1): not an answer: Its terms are generally non-integer rationals.
+- Harshad numbers in base 10 (×1): the model's name 'Harshad numbers' is already in the bank: Integers divisible by their digit sum, a named rule-defined sequence (also called Niven numbers).
+- Hausdorff gap (×1): not an answer: A set-theoretic construction, not a sequence of integers.
+- Hermite number (×1): not an answer: Not a standard named integer sequence; unsure.
+- Hilbert number (×1): **to the Inbox** as Hilbert numbers (race): The integers of the form 4n+1, a named rule-defined sequence.
+- Hooley's delta function (×1): not an answer: It is an arithmetic function known mainly through its formal definition, not a recognised named sequence.
+- Hypergeometric function of a matrix argument (×1): not an answer: A matrix-valued special function, not an integer sequence.
+- Hypergeometric series (×1): not an answer: A series of functions or numbers, not a named integer sequence.
+- Index to OEIS (×1): not an answer: A reference work about sequences, not a sequence.
+- Infinite arithmetic series (×1): not an answer: A series, not a named integer sequence.
+- Integer sequence (×1): not an answer: A generic category, not a named instance.
+- Integer sequences (×1): not an answer: A generic category, not a named instance.
+- Integral (×1): not an answer: A calculus operation, not a sequence.
+- Journal of Integer Sequences (×1): not an answer: A journal, not a sequence.
+- K-regular sequence (×1): **to the Inbox** as k-regular sequence (race): A named class of integer sequences defined by a finite-kernel rule (Allouche and Shallit).
+- Kinds of series (×1): not an answer: A generic topic, not a named sequence.
+- Kostka number (×1): not an answer: A two-index family of counts over partitions, not a single named integer sequence.
+- Lambek–Moser theorem (×1): not an answer: A theorem about complementary sequences, not a sequence.
+- Landau's function (×1): **to the Inbox** as Landau's function (race): g(n), the maximal order of a permutation of n elements, is a named integer sequence defined by a rule.
+- Large set (×1): not an answer: A set-theoretic concept, not a sequence.
+- Laurent series (×1): not an answer: A series expansion, not an integer sequence.
+- Lauricella hypergeometric series (×1): not an answer: A multivariable series of functions, not an integer sequence.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a sequence.
+- Limit comparison (×1): not an answer: A convergence test for series, not a named integer sequence.
+- List of integer sequences (×1): not an answer: A category of sequences, not a single named sequence.
+- List of mathematical series (×1): not an answer: A category of series, not a named integer sequence.
+- List of prime numbers (×1): the model's name 'Prime numbers' is already in the bank: This list article refers to the named integer sequence of primes, defined by a rule.
+- Lucas chain (×1): not an answer: A class of addition chains rather than a specific named integer sequence.
+- Lucas numbers L (×1): the model's name 'Lucas numbers' is already in the bank: The Lucas numbers L(n) are a named integer sequence defined by a recurrence.
+- Lunar arithmetic (×1): not an answer: Not a sequence; it is a rarely used name for a number system.
+- Magic constant (×1): not an answer: A single number, which the prompt excludes.
+- Magic constants (×1): not an answer: Single numbers, which the prompt excludes.
+- Magic number (×1): not an answer: A single number or programming idiom, not a sequence.
+- Magic numbers (×1): not an answer: A programming idiom, not a named integer sequence.
+- Manual of Style (×1): not an answer: A style guide, not an integer sequence.
+- Mersenne number (×1): the model's name 'Mersenne numbers' is already in the bank: The Mersenne numbers 2^n − 1 form a named integer sequence defined by a rule.
+- Mersenne prime exponents (×1): **to the Inbox** as Mersenne prime exponents (race): The exponents p for which 2^p − 1 is prime form a named integer sequence.
+- Modular hypergeometric series (×1): not an answer: A series of functions, not an integer sequence.
+- Monotonic function (×1): not an answer: A general class of functions, not an integer sequence.
+- Multiplicative digital root (×1): **to the Inbox** as Multiplicative digital root (heisenbug): The multiplicative digital roots of n form a named integer sequence defined by a rule.
+- Multiplicative partition (×1): not an answer: Refers to factorization sets rather than a specific named integer sequence.
+- Multiplicity sequences (×1): not an answer: Too vague to name a specific integer sequence.
+- Ménage problem (×1): not an answer: The name of a combinatorial problem, not of an integer sequence.
+- Narayana's cows (×1): **to the Inbox** as Narayana's cows (race): Narayana's cows sequence is a named integer sequence defined by a recurrence.
+- Number of groups of a given order (×1): not an answer: A descriptive counting function, not a named integer sequence.
+- OEIS core sequences (×1): not an answer: A category label in a database, not a single sequence.
+- On-Line Encyclopedia of Integer Sequences (×1): not an answer: A database of sequences, not a sequence itself.
+- Partition numbers ''n''</sub>"}},"i":0}}]}'/> P n (×1): the model's name 'Partition numbers' is already in the bank: The partition numbers p(n) form a named integer sequence; the rest of the input is malformed markup.
+- Pascal's triangle (×1): **to the Inbox** as Pascal's triangle (npe): Its entries, read row by row, form the integer sequence OEIS A007318, defined by the binomial rule.
+- Pell numbers ''n''</sub>"}},"i":0}}]}'/> P n (×1): the model's name 'Pell numbers' is already in the bank: Named integer sequence defined by the recurrence P(n) = 2P(n-1) + P(n-2).
+- Periodic sequence (×1): not an answer: A generic category of sequences, not a specific named integer sequence.
+- Perrin numbers ''n''</sub>"}},"i":0}}]}'/> P n (×1): the model's name 'Perrin numbers' is already in the bank: Named integer sequence defined by the recurrence P(n) = P(n-2) + P(n-3).
+- Pi prime (×1): not an answer: Not a recognised name for a specific integer sequence.
+- Pillai sequence (×1): not an answer: Pillai's function is a named arithmetic function, and I am unsure 'Pillai sequence' is a standard sequence name.
+- Plastic ratio (×1): not an answer: A real number constant (about 1.3247), not a list of integers.
+- Polyominoes (×1): not an answer: Names a class of shapes; the count of them is a sequence, but the name does not denote a list of integers.
+- Polytrees (×1): not an answer: Names a class of graphs, not a named list of integers.
+- Power series (×1): not an answer: A series expansion concept, not a named list of integers.
+- Powers of three (×1): **to the Inbox** as Powers of three (leak): The integers 1, 3, 9, 27, ... are defined by the rule 3^n and are a standard named sequence.
+- Prime knots (×1): not an answer: Names a class of knots, not a list of integers.
+- Prime numbers ''n''</sub>"}},"i":0}}]}'/> p n (×1): the model's name 'Prime numbers' is already in the bank: The primes are the canonical named integer sequence, defined by the rule of having exactly two divisors.
+- Prime omega function (×1): not an answer: A function that generates numbers, which the prompt excludes.
+- Primefree sequences (×1): not an answer: A class of sequences defined by a property, not a specific named integer list.
+- Primitive permutation group (×1): not an answer: A group-theoretic object, not a list of integers.
+- Primitive semiperfect number (×1): **to the Inbox** as Primitive semiperfect numbers (heisenbug): A named set of integers (OEIS A006036) defined by the primitive semiperfect rule.
+- Primorials ''n''</sub>#"}},"i":0}}]}'/> p n # (×1): the model's name 'Primorials' is already in the bank: Named integer sequence of products of the first n primes (OEIS A002110), defined by a rule.
+- Properties of sequences (×1): not an answer: A topic about sequences, not a named list of integers.
+- Properties of series (×1): not an answer: A topic about series, not a named list of integers.
+- Puiseux series (×1): not an answer: A series of fractional-exponent terms, not a list of integers.
+- Radical of an integer (×1): not an answer: The radical is a function that generates numbers, which the prompt excludes.
+- Ramanujan primes (×1): **to the Inbox** as Ramanujan primes (race): A named integer sequence (OEIS A104272) defined by Ramanujan's prime-counting rule.
+- Ramanujan tau function (×1): not an answer: A function that generates numbers, which the prompt excludes.
+- Rauzy fractal (×1): not an answer: A geometric fractal set, not a list of integers.
+- Recurrence relations (×1): not an answer: A general technique, not a named integer sequence.
+- Riemann's differential equation (×1): not an answer: A differential equation, not an integer sequence.
+- Riordan number (×1): **to the Inbox** as Riordan numbers (race): Riordan numbers are a named integer sequence defined by a recurrence (OEIS A005043).
+- Rough number (×1): the model's name 'Rough numbers' is **in the Inbox only: still rejected in play**: k-rough numbers are a named class of integers with no prime factors below k.
+- Schröder–Hipparchus number (×1): the model's name 'Schröder–Hipparchus numbers' is already in the bank: Schröder–Hipparchus numbers are a named integer sequence (OEIS A001003).
+- Sequences (×1): not an answer: Generic term, not a named sequence.
+- Sequences with a gap (×1): not an answer: Generic phrase, not a named integer sequence.
+- Seventh power (×1): **to the Inbox** as Seventh powers (race): Seventh powers n^7 are a named integer sequence defined by a rule.
+- Singly and doubly even (×1): not an answer: Ambiguous classification with no clear single named integer sequence.
+- Sixth power (×1): **to the Inbox** as Sixth powers (race): Sixth powers n^6 are a named integer sequence defined by a rule.
+- Solution to Stepping Stone Puzzle (×1): not an answer: A puzzle solution, not a named integer sequence.
+- Sorting number (×1): **to the Inbox** as Sorting numbers (heisenbug): Sorting numbers are a named integer sequence counting comparisons for sorting (OEIS A001143).
+- Sparsely totient number (×1): the model's name 'Sparsely totient numbers' is **in the Inbox only: still rejected in play**: Sparsely totient numbers are a named class of integers defined by the totient function.
+- Spt function (×1): not an answer: A function that generates numbers, which the prompt excludes.
+- Square numbers 2</sup>"}},"i":0}}]}'/> n 2 (×1): not an answer: Garbled text, not a recognisable named sequence as typed.
+- Sum of proper divisors (×1): not an answer: An arithmetic function that generates numbers, which the prompt excludes.
+- Sum of proper divisors s (×1): not an answer: An arithmetic function that generates numbers, which the prompt excludes.
+- Taylor series (×1): not an answer: An expansion of functions, not a named integer sequence.
+- Telescoping (×1): not an answer: A summation technique, not a named integer sequence.
+- Tests of convergence (×1): not an answer: Analysis criteria, not an integer sequence.
+- Tetrahedral numbers T (×1): the model's name 'Tetrahedral numbers' is already in the bank: Tetrahedral numbers are a named integer sequence defined by a rule (OEIS A000292).
+- The zero sequence (×1): **to the Inbox** as The zero sequence (heisenbug): The zero sequence is a named integer sequence of all zeros (OEIS A000004).
+- Theta hypergeometric series (×1): not an answer: A series of functions, not an integer sequence.
+- This list may not reflect recent changes (×1): not an answer: A note, not a sequence.
+- Triangles of numbers (×1): not an answer: Generic phrase, not a single named integer sequence.
+- Triangular number array (×1): not an answer: A 2D arrangement of numbers, not a named list of integers defined by a rule.
+- Triangular numbers t (×1): the model's name 'Triangular numbers' is already in the bank: The triangular numbers n(n+1)/2 are a named integer sequence; the trailing 't' is a stray character.
+- Trigonometric series (×1): not an answer: A family of real-valued series built from sine and cosine, not a named integer sequence.
+- Wagstaff primes (×1): **to the Inbox** as Wagstaff primes (race): Primes of the form (2^p + 1)/3 for prime p, a named integer sequence defined by a rule.
+- Wilson primes (×1): **to the Inbox** as Wilson primes (heisenbug): Primes p with p^2 dividing (p-1)! + 1, a named integer sequence defined by a rule.
+- Wolstenholme primes (×1): **to the Inbox** as Wolstenholme primes (heisenbug): Primes p for which the binomial coefficient C(2p-1, p-1) is congruent to 1 mod p^4, a named integer sequence.
+- exponents (×1): not an answer: A general mathematical concept, not a named list of integers.
+- neutrons (×1): not an answer: A physics particle, not an integer sequence.
+- nucleons (×1): not an answer: A physics term for protons and neutrons, not an integer sequence.

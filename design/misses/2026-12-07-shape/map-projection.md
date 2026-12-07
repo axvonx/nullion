@@ -1,0 +1,74 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## map-projection · Name a map projection
+- 10.3133/pp1395 · ×1
+- 10.3133/pp1453 · ×1
+- Algebra · ×1
+- Apian I · ×1
+- Axonometry · ×1
+- CM: · ×1
+- Cartography · ×1
+- Colatitude · ×1
+- Contribute · ×1
+- EPSG · ×1
+- EPSG code: · ×1
+- EPSG: · ×1
+- ESRI: · ×1
+- Eckert-Greifendorff · ×1
+- False southing: · ×1
+- False westing: · ×1
+- GS50 · ×1
+- Geometry · ×1
+- Hotine_Oblique_Mercator_Two_Point_Center · ×1
+- Hotine_Oblique_Mercator_Two_Point_Natural_Origin · ×1
+- ISCCP · ×1
+- ISEA · ×1
+- K: · ×1
+- La Hire · ×1
+- Latitude · ×1
+- Longitude · ×1
+- Loxodrome · ×1
+- Mercator_Auxiliary_Sphere · ×1
+- Meridian · ×1
+- NADCON · ×1
+- NGS · ×1
+- NTv1 · ×1
+- NTv2 · ×1
+- NetCDF: · ×1
+- None · ×1
+- OGC: · ×1
+- Proj4: · ×1
+- Pseudocylindrical · ×1
+- RASI · ×1
+- Stereographic_North_Pole · ×1
+- Stereographic_South_Pole · ×1
+- Topology · ×1
+- Vertical Offset · ×1
+- cylindrical equal-area · ×1
+- dS: · ×1
+- doi · ×1
+- dynamic list · ×1
+- editing the page · ×1
+- emblem · ×1
+- equidistant cylindrical · ×1
+- grid_north_pole_latitude: · ×1
+- grid_north_pole_longitude: · ×1
+- grid_south_pole_angle: · ×1
+- grid_south_pole_latitude: · ×1
+- grid_south_pole_longitude: · ×1
+- interrupted · ×1
+- map projections · ×1
+- north_pole_grid_longitude: · ×1
+- notable · ×1
+- panoramic photography · ×1
+- rX: · ×1
+- rY: · ×1
+- rZ: · ×1
+- reliable sources · ×1
+- rhumb lines · ×1
+- tX: · ×1
+- tY: · ×1
+- tZ: · ×1
+- wolfram.com · ×1
+- § Key · ×1
+

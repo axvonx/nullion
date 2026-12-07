@@ -1,424 +1,482 @@
 [
  {
-  "name": "2001: A Space Odyssey",
-  "a": {
-   "name": "2001: A Space Odyssey",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "2001: A Space Odyssey (Wikipedia Category:Films about computing (article titles))"
-  },
-  "b": {
-   "name": "2001: A Space Odyssey",
-   "aliases": [
-    "2001"
-   ],
-   "judge": "npe",
-   "evidence": "2001: A Space Odyssey (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "FeardotCom",
-  "a": {
-   "name": "FeardotCom",
-   "aliases": [],
-   "judge": "heisenbug",
-   "evidence": "FeardotCom (Wikipedia Category:Films about computing (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Live Free or Die Hard",
-  "a": {
-   "name": "Live Free or Die Hard",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Live Free or Die Hard (Wikipedia Category:Films about computing (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Ralph Breaks the Internet",
-  "a": {
-   "name": "Ralph Breaks the Internet",
-   "aliases": [],
-   "judge": "leak",
-   "evidence": "Ralph Breaks the Internet (Wikipedia Category:Films about computing (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Scorpion",
-  "a": {
-   "name": "Scorpion",
-   "aliases": [
-    "Scorpion (TV series)"
-   ],
-   "judge": "race",
-   "evidence": "Scorpion (TV series) (Wikipedia Category:Television series about computing (article titles))"
-  },
-  "b": null,
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Virtuosity",
-  "a": {
-   "name": "Virtuosity",
-   "aliases": [
-    "Virtuosity (film)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Virtuosity (film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "b": {
-   "name": "Virtuosity",
-   "aliases": [
-    "Virtuosity (film)"
-   ],
-   "judge": "leak",
-   "evidence": "Virtuosity (film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Weird Science",
-  "a": {
-   "name": "Weird Science",
-   "aliases": [
-    "Weird Science (film)",
-    "Weird Science (TV series)"
-   ],
-   "judge": "race",
-   "evidence": "Weird Science (TV series) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "b": {
-   "name": "Weird Science",
-   "aliases": [
-    "Weird Science (film)",
-    "Weird Science (TV series)"
-   ],
-   "judge": "npe",
-   "evidence": "Weird Science (TV series) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
   "name": "Blade Runner",
-  "a": null,
-  "b": {
+  "a": {
    "name": "Blade Runner",
-   "aliases": [
-    "Blade Runner 2049"
-   ],
+   "aliases": [],
    "judge": "npe",
    "evidence": "Blade Runner (Wikipedia Category:Films about computing (article titles))"
   },
+  "b": null,
   "batch": "batch-00.txt"
  },
  {
-  "name": "Ra.One",
-  "a": null,
-  "b": {
-   "name": "Ra.One",
+  "name": "Westworld",
+  "a": {
+   "name": "Westworld",
+   "aliases": [
+    "Westworld (film)"
+   ],
+   "judge": "npe",
+   "evidence": "Westworld (film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Surrogates",
+  "a": {
+   "name": "Surrogates",
    "aliases": [],
    "judge": "leak",
-   "evidence": "Ra.One (Wikipedia Category:Films about computing (article titles))"
+   "evidence": "Surrogates (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Robot & Frank",
+  "a": {
+   "name": "Robot & Frank",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Robot & Frank (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Hardware",
+  "a": {
+   "name": "Hardware",
+   "aliases": [
+    "Hardware (film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Hardware (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "I.T.",
+  "a": {
+   "name": "I.T.",
+   "aliases": [
+    "I.T. (film)"
+   ],
+   "judge": "race",
+   "evidence": "I.T. (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ron's Gone Wrong",
+  "a": {
+   "name": "Ron's Gone Wrong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ron's Gone Wrong (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Finch",
+  "a": {
+   "name": "Finch",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Finch (Wikipedia page: List of artificial intelligence films (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Zoe",
+  "a": {
+   "name": "Zoe",
+   "aliases": [
+    "Zoe (2018 film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Zoe (2018 film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Vice",
+  "a": {
+   "name": "Vice",
+   "aliases": [
+    "Vice (2015 film)"
+   ],
+   "judge": "race",
+   "evidence": "Vice (2015 film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "CTRL",
+  "a": {
+   "name": "CTRL",
+   "aliases": [
+    "CTRL (film)"
+   ],
+   "judge": "race",
+   "evidence": "CTRL (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mother/Android",
+  "a": {
+   "name": "Mother/Android",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Mother/Android (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Morgan",
+  "a": {
+   "name": "Morgan",
+   "aliases": [
+    "Morgan (2016 film)"
+   ],
+   "judge": "race",
+   "evidence": "Morgan (2016 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Simulant",
+  "a": {
+   "name": "Simulant",
+   "aliases": [
+    "Simulant (film)"
+   ],
+   "judge": "race",
+   "evidence": "Simulant (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Mars Express",
+  "a": {
+   "name": "Mars Express",
+   "aliases": [
+    "Mars Express (film)"
+   ],
+   "judge": "race",
+   "evidence": "Mars Express (film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Eve of Destruction",
+  "a": {
+   "name": "Eve of Destruction",
+   "aliases": [
+    "Eve of Destruction (film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Eve of Destruction (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Deadly Friend",
+  "a": {
+   "name": "Deadly Friend",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Deadly Friend (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Knight Rider",
+  "a": {
+   "name": "Knight Rider",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Knight Rider (2008 film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Runaway",
+  "a": {
+   "name": "Runaway",
+   "aliases": [
+    "Runaway (1984 American film)"
+   ],
+   "judge": "race",
+   "evidence": "Runaway (1984 American film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Questor Tapes",
+  "a": {
+   "name": "The Questor Tapes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Questor Tapes (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Creation of the Humanoids",
+  "a": {
+   "name": "The Creation of the Humanoids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Creation of the Humanoids (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "R.U.R.",
+  "a": {
+   "name": "R.U.R.",
+   "aliases": [
+    "R.U.R. (film)"
+   ],
+   "judge": "race",
+   "evidence": "R.U.R. (film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Paprika",
+  "a": {
+   "name": "Paprika",
+   "aliases": [
+    "Paprika (2006 film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Paprika (2006 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Animatrix",
+  "a": {
+   "name": "The Animatrix",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Animatrix (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": {
+   "name": "The Animatrix",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "The Animatrix (Wikipedia Category:Films about computing (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Tetris",
+  "name": "The Singularity",
+  "a": {
+   "name": "The Singularity",
+   "aliases": [
+    "The Singularity (film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Singularity (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Wisdom of the Crowd",
+  "a": {
+   "name": "Wisdom of the Crowd",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Wisdom of the Crowd (Wikipedia Category:Television series about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Cilada.com",
+  "a": {
+   "name": "Cilada.com",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cilada.com (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Anon",
+  "a": {
+   "name": "Anon",
+   "aliases": [
+    "Anon (film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Anon (film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "I'm Here",
+  "a": {
+   "name": "I'm Here",
+   "aliases": [
+    "I'm Here (film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "I'm Here (film) (Wikipedia Category:Films about artificial intelligence (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Natural City",
+  "a": {
+   "name": "Natural City",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Natural City (Wikipedia Category:Films about computing (article titles))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Ghost in the Machine",
   "a": null,
   "b": {
-   "name": "Tetris",
+   "name": "Ghost in the Machine",
    "aliases": [
-    "Tetris (film)"
+    "Ghost in the Machine (1993 film)"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Ghost in the Machine (1993 film) (Wikipedia Category:Films about computing (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Kill Command",
+  "a": null,
+  "b": {
+   "name": "Kill Command",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Kill Command (Wikipedia Category:Films about computing (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Net 2.0",
+  "a": null,
+  "b": {
+   "name": "The Net 2.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Net 2.0 (Wikipedia Category:Films about computing (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "Enemy of the State",
+  "a": null,
+  "b": {
+   "name": "Enemy of the State",
+   "aliases": [
+    "Enemy of the State (film)"
    ],
    "judge": "leak",
-   "evidence": "Tetris (film) (Wikipedia Category:Films about computing (article titles))"
+   "evidence": "Enemy of the State (film) (Wikipedia Category:Films about computing (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "D.A.R.Y.L.",
+  "name": "Scooby-Doo and the Cyber Chase",
   "a": null,
   "b": {
-   "name": "D.A.R.Y.L.",
-   "aliases": [
-    "DARYL"
-   ],
-   "judge": "race",
-   "evidence": "D.A.R.Y.L. (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Smart House",
-  "a": null,
-  "b": {
-   "name": "Smart House",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Smart House (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Track Down",
-  "a": null,
-  "b": {
-   "name": "Track Down",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Track Down (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Open Windows",
-  "a": null,
-  "b": {
-   "name": "Open Windows",
-   "aliases": [
-    "Open Windows (film)"
-   ],
-   "judge": "race",
-   "evidence": "Open Windows (film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "I Am Mother",
-  "a": null,
-  "b": {
-   "name": "I Am Mother",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "I Am Mother (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Subservience",
-  "a": null,
-  "b": {
-   "name": "Subservience",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "Subservience (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Companion",
-  "a": null,
-  "b": {
-   "name": "Companion",
-   "aliases": [
-    "Companion (film)"
-   ],
-   "judge": "race",
-   "evidence": "Companion (film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Atlas",
-  "a": null,
-  "b": {
-   "name": "Atlas",
-   "aliases": [
-    "Atlas (2024 film)"
-   ],
-   "judge": "race",
-   "evidence": "Atlas (2024 film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Mercy",
-  "a": null,
-  "b": {
-   "name": "Mercy",
-   "aliases": [
-    "Mercy (2026 film)"
-   ],
-   "judge": "race",
-   "evidence": "Mercy (2026 film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Next",
-  "a": null,
-  "b": {
-   "name": "Next",
-   "aliases": [
-    "Next (2020 TV series)"
-   ],
-   "judge": "race",
-   "evidence": "Jumanji: The Next Level (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "A.I. Rising",
-  "a": null,
-  "b": {
-   "name": "A.I. Rising",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "A.I. Rising (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "After Yang",
-  "a": null,
-  "b": {
-   "name": "After Yang",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "After Yang (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Autómata",
-  "a": null,
-  "b": {
-   "name": "Autómata",
-   "aliases": [
-    "Automata"
-   ],
-   "judge": "race",
-   "evidence": "Autómata (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Jung E",
-  "a": null,
-  "b": {
-   "name": "Jung E",
-   "aliases": [
-    "JUNG_E"
-   ],
-   "judge": "race",
-   "evidence": "Jung E (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "The Artifice Girl",
-  "a": null,
-  "b": {
-   "name": "The Artifice Girl",
-   "aliases": [],
-   "judge": "race",
-   "evidence": "The Artifice Girl (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Bigbug",
-  "a": null,
-  "b": {
-   "name": "Bigbug",
-   "aliases": [
-    "Big Bug"
-   ],
-   "judge": "race",
-   "evidence": "Bigbug (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Love Me",
-  "a": null,
-  "b": {
-   "name": "Love Me",
-   "aliases": [
-    "Love Me (2024 American film)"
-   ],
-   "judge": "race",
-   "evidence": "Love Me (2024 American film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "Humans in the Loop",
-  "a": null,
-  "b": {
-   "name": "Humans in the Loop",
-   "aliases": [
-    "Humans in the Loop (film)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Humans in the Loop (film) (Wikipedia Category:Films about computing (article titles))"
-  },
-  "batch": "batch-00.txt"
- },
- {
-  "name": "My Holo Love",
-  "a": null,
-  "b": {
-   "name": "My Holo Love",
+   "name": "Scooby-Doo and the Cyber Chase",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "My Holo Love (Wikipedia Category:Television series about computing (article titles))"
+   "evidence": "Scooby-Doo and the Cyber Chase (Wikipedia Category:Films about computing (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Nirvana",
+  "name": "I'm Your Man",
   "a": null,
   "b": {
-   "name": "Nirvana",
-   "aliases": [
-    "Nirvana (1997 film)"
-   ],
-   "judge": "heisenbug",
-   "evidence": "Nirvana (1997 film) (Wikipedia Category:Films about computing (article titles))"
+   "name": "I'm Your Man",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "I'm Your Man (Wikipedia page: List of artificial intelligence films (list entries))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Bedwin Hacker",
+  "name": "Klara and the Sun",
   "a": null,
   "b": {
-   "name": "Bedwin Hacker",
+   "name": "Klara and the Sun",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Bedwin Hacker (Wikipedia Category:Films about computing (article titles))"
+   "evidence": "Klara and the Sun (Wikipedia page: List of artificial intelligence films (list entries))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "Dark Web: Cicada 3301",
+  "name": "Soulm8te",
   "a": null,
   "b": {
-   "name": "Dark Web: Cicada 3301",
+   "name": "Soulm8te",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Dark Web: Cicada 3301 (Wikipedia Category:Films about computing (article titles))"
+   "evidence": "Soulm8te (Wikipedia Category:Films about artificial intelligence (article titles))"
   },
   "batch": "batch-00.txt"
  },
  {
-  "name": "ReBoot",
+  "name": "Gundam Build Divers",
   "a": null,
   "b": {
-   "name": "ReBoot",
-   "aliases": [
-    "ReBoot: Daemon Rising",
-    "ReBoot: My Two Bobs"
-   ],
-   "judge": "race",
-   "evidence": "ReBoot: Daemon Rising (Wikipedia Category:Films about computing (article titles))"
+   "name": "Gundam Build Divers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gundam Build Divers (Wikipedia Category:Television series about computing (article titles))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "The Amazing Digital Circus",
+  "a": null,
+  "b": {
+   "name": "The Amazing Digital Circus",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The Amazing Digital Circus (Wikipedia Category:Television series about computing (article titles))"
   },
   "batch": "batch-00.txt"
  }

@@ -1,0 +1,263 @@
+# Missed-guess triage: profiler.md (2026-12-06)
+
+## profiler · Name a profiler
+
+- 3. Application (×1): not an answer: Not a profiler; it is a numbered list fragment.
+- 4. Database (×1): not an answer: Not a profiler; it is a numbered list fragment.
+- 4.2BSD (×1): not an answer: A BSD Unix release, not a profiling tool.
+- 5. Security (×1): not an answer: Not a profiler; it is a numbered list fragment.
+- 7. References (×1): not an answer: Not a profiler; it is a numbered list fragment.
+- 8. License (×1): not an answer: Not a profiler; it is a numbered list fragment.
+- 9. Contributing (×1): not an answer: Not a profiler; it is a numbered list fragment.
+- AIX (×1): not an answer: An IBM operating system, not a profiling tool, though it bundles tprof.
+- AMD (×1): not an answer: A chip company; not a named profiler on its own.
+- AQtime by SmartBear Software (×1): the model's name 'AQtime' is already in the bank: AQtime is a commercial performance and memory profiler from SmartBear.
+- ARM (×1): not an answer: A processor architecture, not a profiler.
+- ARM profiling (×1): not an answer: A generic activity, not a named tool.
+- ASP.NET (×1): not an answer: A web framework, not a profiler.
+- AWS (×1): not an answer: A cloud platform, not a named profiler.
+- About (×1): not an answer: Not a computing tool.
+- Actions (×1): not an answer: Not a profiler; a generic term such as GitHub Actions.
+- Activity (×1): not an answer: An Android component, not a profiler.
+- Ajax (×1): not an answer: A web technique, not a profiler.
+- All Features (×1): not an answer: Not a profiler.
+- Android (×1): not an answer: A mobile OS, not a profiler, though Android Studio includes one.
+- Apache (×1): not an answer: A web server, not a profiler.
+- AppDynamics (×1): **to the Inbox** as AppDynamics (leak): AppDynamics is a commercial APM tool that does code-level performance profiling.
+- Application Performance Management (×1): not an answer: A product category, not a named tool.
+- Applications Manager by ManageEngine (×1): not an answer: Primarily an monitoring suite; not clearly a tool that profiles where a program spends time.
+- Arthas (×1): **to the Inbox** as Arthas (heisenbug): Arthas is Alibaba's open-source Java diagnostic tool with a built-in profiler command.
+- Arthas MVEL (×1): not an answer: Arthas is a Java diagnostic tool with a profiler command, but 'MVEL' is an expression language and the combined string is not a real tool name.
+- Azure (×1): not an answer: Azure is a cloud platform, not a named profiler; Azure Profiler would need to be named explicitly.
+- BSD (×1): not an answer: BSD is an operating system family, not a profiling tool.
+- BitDive (×1): not an answer: Unsure whether this is a real profiling tool, so marked false.
+- BlackFire.io (×1): the model's name 'Blackfire' is already in the bank: Blackfire is a real PHP profiler that measures where request time and memory go.
+- Blog (×1): not an answer: A blog is a website format, not a profiler.
+- Borland (×1): not an answer: Borland is a software company, not a named profiling tool.
+- Branches (×1): not an answer: Branches are version-control or code-path concepts, not a profiler.
+- C# (×1): not an answer: C# is a programming language, not a profiler.
+- C++ (×1): not an answer: C++ is a programming language, not a profiler.
+- CC0-1.0 license (×1): not an answer: CC0-1.0 is a license, not a profiler.
+- CDDL (×1): not an answer: CDDL is a software license, not a profiler.
+- CICS (×1): not an answer: CICS is IBM's transaction processing server, not a profiler.
+- CLR (×1): not an answer: CLR is the .NET runtime; the Microsoft CLR Profiler is a separate named tool that the guess does not name.
+- CUDA (×1): not an answer: CUDA is NVIDIA's GPU computing platform, not a profiler, though separate NVIDIA tools profile it.
+- Cassandra (×1): not an answer: Apache Cassandra is a database, not a profiler.
+- Certifications (×1): not an answer: Certifications are credentials, not a profiler.
+- Changelog (×1): not an answer: A changelog is a project record, not a profiler.
+- Chrome profiler (×1): **to the Inbox** as Chrome DevTools (npe): Chrome DevTools' Performance panel is a real profiler that records where a page's JavaScript and rendering time goes.
+- Cisco (×1): not an answer: Cisco is a networking company, not a profiler.
+- Clojure (×1): not an answer: Clojure is a programming language, not a profiler.
+- Cocoa (×1): not an answer: Cocoa is an Apple application framework; Apple's profiler is Instruments, not Cocoa.
+- Code (×1): not an answer: 'Code' is too generic to name a profiler.
+- Code of conduct (×1): not an answer: A code of conduct is a community document, not a profiler.
+- CodeAnalyst (×1): **to the Inbox** as CodeAnalyst (heisenbug): AMD CodeAnalyst was a real historical profiler for analyzing where code spends time on AMD processors.
+- ColdFusion (×1): not an answer: A web application platform and language, not a profiler.
+- Community (×1): not an answer: Not a tool; a generic word.
+- Community Forum (×1): not an answer: A discussion site, not a profiler.
+- Company About (×1): not an answer: A web page label, not a tool.
+- Contact (×1): not an answer: A web page label, not a tool.
+- Crystal (×1): not an answer: A programming language, not a profiler.
+- DLLs (×1): not an answer: Dynamic link libraries, not a profiling tool.
+- DTrace by Sun Microsystems (×1): the model's name 'DTrace' is already in the bank: Sun's dynamic tracing framework, widely used to profile running programs.
+- Dbg (×1): not an answer: Not a recognised profiling tool.
+- Delphi (×1): not an answer: A programming language and IDE, not a profiler.
+- DevPartner (×1): **to the Inbox** as DevPartner (race): Compuware's historical suite that included a performance profiler and memory leak detection.
+- DevPartner by Borland / Micro Focus (×1): the model's name 'DevPartner' is **in the Inbox only: still rejected in play**: The same historical Compuware/Borland suite with profiling, later owned by Micro Focus.
+- Diago (×1): not an answer: Not a known profiling tool.
+- Docs (×1): not an answer: Documentation, not a tool.
+- Documentation (×1): not an answer: Documentation, not a tool.
+- Dynatrace (×1): **to the Inbox** as Dynatrace (npe): A commercial APM platform with code-level profiling of where time is spent.
+- ETW (×1): **to the Inbox** as ETW (leak): Event Tracing for Windows, used with tools like WPA to sample and profile running code.
+- Elasticsearch (×1): not an answer: A search engine, not a profiler.
+- Enterprises (×1): not an answer: Not a tool; a generic word.
+- FPGA (×1): not an answer: Field-programmable gate array hardware, not a profiler.
+- Firefox (×1): not an answer: A web browser; its built-in profiler is a feature, not the named tool.
+- Flame Graphs (×1): not an answer: A visualization technique for profile data, not a tool that measures.
+- Flame Scope (×1): not an answer: A visualizer for existing profile data, not a profiler itself.
+- Fortran (×1): not an answer: A programming language, not a profiler.
+- FreeBSD (×1): not an answer: An operating system, not a profiler.
+- Freeware (×1): not an answer: A software licensing category, not a named profiler.
+- FusionReactor (×1): not an answer: Primarily an APM monitoring product, and I am unsure it counts as a profiler.
+- GC (×1): not an answer: Refers to garbage collection, a runtime mechanism, not a tool.
+- GPL (×1): not an answer: A software license, not a profiler.
+- GPU View (×1): **to the Inbox** as GPUView (heisenbug): Microsoft's ETW-based tool that visualizes GPU timing and scheduling of running programs.
+- GUI (×1): not an answer: A user interface type, not a profiler.
+- GitHub Sponsors (×1): not an answer: GitHub's funding feature, not a tool for measuring programs.
+- GitHub Status (×1): not an answer: A service status page for GitHub, not a profiler.
+- GlowCode by Electric Software (×1): **to the Inbox** as GlowCode (race): A Windows C++ development suite from Electric Software that includes a profiler.
+- Go (×1): not an answer: A programming language, though it ships profiling tools like pprof.
+- Government (×1): not an answer: Not a computing tool.
+- HBase (×1): not an answer: A distributed database, not a profiler.
+- HP/UX (×1): not an answer: An operating system, not a profiler.
+- HTML5 (×1): not an answer: A markup language standard, not a profiler.
+- HWPMC (×1): **to the Inbox** as HWPMC (heisenbug): The FreeBSD hardware performance monitoring counter driver, used with pmcstat for profiling programs.
+- Hadoop (×1): not an answer: A distributed data processing framework, not a profiler.
+- Hardware performance counter (×1): not an answer: A generic CPU hardware feature, not a named tool.
+- Haskell (×1): not an answer: A programming language, not a profiler.
+- Healthcare (×1): not an answer: Not a computing tool.
+- Ingero (×1): not an answer: I am unsure of this tool's purpose, so I cannot confirm it is a profiler.
+- Insights (×1): not an answer: A generic word, not a named profiler.
+- Instana (×1): not an answer: An observability platform, and I am unsure it is a profiler.
+- Integrations (×1): not an answer: A generic term, not a profiler.
+- Intel (×1): not an answer: A hardware company, not a profiler.
+- Intel GPA (×1): **to the Inbox** as Intel GPA (race): Intel's Graphics Performance Analyzers, a tool that profiles where graphics workloads spend time.
+- Intel Parallel Studio (×1): not an answer: A development suite that bundles the VTune profiler, but the suite itself is not a profiler.
+- Intel oneAPI Base Toolkit (×1): not an answer: A development toolkit that includes VTune, but the toolkit itself is not a profiler.
+- Issues (×1): not an answer: A generic word for a GitHub feature, not a profiling tool.
+- JConsole (×1): **to the Inbox** as JConsole (race): A bundled JDK monitoring tool that shows CPU, memory, and thread usage of a running Java program.
+- JDK (×1): not an answer: The Java Development Kit, not a profiling tool.
+- JSTOR (×1): not an answer: A digital library of academic journals.
+- JScript (×1): not an answer: A scripting language, not a profiling tool.
+- JVM (×1): not an answer: The Java Virtual Machine runtime, not a profiling tool.
+- Java (×1): not an answer: A programming language, not a profiling tool.
+- Java visual VM (×1): the model's name 'VisualVM' is already in the bank: A visual tool for monitoring and profiling Java applications, bundled with the JDK historically.
+- JavaScript (×1): not an answer: A programming language, not a profiling tool.
+- Kafka (×1): not an answer: Apache Kafka is a distributed event streaming platform, not a profiler.
+- Kotlin (×1): not an answer: A programming language, not a profiling tool.
+- LICENSE (×1): not an answer: A license file, not a profiling tool.
+- LTTng (×1): **to the Inbox** as LTTng (heisenbug): A Linux tracing toolkit used to measure where programs spend time, though it is primarily a tracer.
+- Lawrence Livermore National Laboratory (×1): not an answer: A research laboratory, not a profiling tool.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not a profiling tool.
+- Linux (×1): not an answer: An operating system kernel, not a profiling tool.
+- List of performance analysis tools (×1): not an answer: A list article, not a single named tool.
+- MPI (×1): not an answer: The Message Passing Interface standard, not a profiling tool.
+- Magic Trace (×1): **to the Inbox** as magic-trace (heisenbug): Jane Street's tool that captures execution traces of running programs using Intel Processor Trace.
+- Manage cookies (×1): not an answer: A web browser UI phrase, not a profiling tool.
+- ManageEngine (×1): not an answer: A software vendor name, not a specific profiling tool I can confirm.
+- Manufacturing (×1): not an answer: A general industry term, not a profiling tool.
+- Microsoft (×1): not an answer: A company name, not a specific profiling tool.
+- MongoDB (×1): not an answer: A database, not a profiling tool.
+- NET (×1): not an answer: Ambiguous; .NET is a framework, and no profiler is named just NET.
+- NVIDIA tools (×1): not an answer: Too vague to name one specific profiler (Nsight would be needed).
+- Name (×1): not an answer: Not a tool name.
+- NetBeans (×1): **to the Inbox** as NetBeans (race): The NetBeans IDE includes a built-in profiler for CPU and memory analysis.
+- Nginx (×1): not an answer: A web server, not a profiler.
+- Node.js (×1): not an answer: A runtime; its built-in profiling flags are not a named profiler.
+- Nonprofits (×1): not an answer: Not a computing tool.
+- Notifications (×1): not an answer: Not a computing tool.
+- ObjectiveC (×1): not an answer: A programming language, not a profiler.
+- Omniperf (×1): **to the Inbox** as Omniperf (heisenbug): AMD's open-source GPU kernel profiler for ROCm workloads.
+- OpenCL (×1): not an answer: A parallel computing API, not a profiler.
+- OpenMP (×1): not an answer: A parallel programming API, not a profiler.
+- Oracle Solaris Studio Performance Analyzer (×1): **to the Inbox** as Oracle Solaris Studio Performance Analyzer (heisenbug): Oracle's named profiling tool for collecting and analysing program performance data.
+- OverOps (×1): not an answer: An exception and error analysis tool, not a time or memory profiler.
+- PHP (×1): not an answer: A programming language, not a profiler.
+- Parasoft (×1): not an answer: A testing vendor whose tools are not profilers.
+- Partners (×1): not an answer: Not a computing tool.
+- Performance Analysis Tools (×1): not an answer: A generic category, not a named tool.
+- Performance Analyzer (×1): not an answer: Too generic to identify one named profiler.
+- PlayStation (×1): not an answer: A games console, not a profiler.
+- Plumbr (×1): **to the Inbox** as Plumbr (heisenbug): A commercial Java monitoring tool that detects memory leaks and performance problems.
+- Pricing (×1): not an answer: Not a computing tool.
+- Privacy (×1): not an answer: Not a computing tool.
+- Process Hacker (×1): not an answer: A process viewer showing per-process usage, not code-level profiling.
+- Profiling (×1): not an answer: A generic activity, not a named tool.
+- Projects (×1): not an answer: A generic word, not a profiler.
+- Pull requests (×1): not an answer: A GitHub feature, not a profiler.
+- Pull requests 3 (×1): not an answer: A GitHub page label, not a profiler.
+- README (×1): not an answer: A documentation file, not a profiler.
+- README.md (×1): not an answer: A documentation file, not a profiler.
+- ROC profiler (×1): **to the Inbox** as ROCProfiler (race): AMD's ROCm tool that profiles GPU kernel performance.
+- Readme (×1): not an answer: A documentation file, not a profiler.
+- Reload (×1): not an answer: A browser action, not a profiler.
+- Renderdoc (×1): not an answer: A graphics frame debugger, not a tool that measures where time or memory is spent.
+- Resource center (×1): not an answer: A generic phrase, not a profiler.
+- Ruby (×1): not an answer: A programming language, not a profiler.
+- Rust (×1): not an answer: A programming language, not a profiler.
+- SDK (×1): not an answer: A generic kit term, not a profiler.
+- SIMD (×1): not an answer: A processor technique, not a profiler.
+- Samply (×1): **to the Inbox** as samply (heisenbug): A sampling profiler for Rust and other native programs, by Markus Stange.
+- Scala (×1): not an answer: A programming language, not a profiler.
+- Scalene (×1): **to the Inbox** as Scalene (leak): A Python profiler that reports CPU, GPU, and memory usage per line.
+- Security (×1): not an answer: A generic term, not a profiler.
+- Skip to content (×1): not an answer: A web accessibility link, not a profiler.
+- SlowJam (×1): not an answer: Not a known profiling tool.
+- Solaris (×1): not an answer: An operating system, not a profiler.
+- Star 211 (×1): not an answer: A GitHub star count, not a profiler.
+- Startups (×1): not an answer: A generic word, not a profiler.
+- Status (×1): not an answer: A generic word, not a profiler.
+- Superluminal (×1): **to the Inbox** as Superluminal (race): Superluminal is a commercial sampling profiler for games and native applications.
+- Swift (×1): not an answer: Swift is a programming language, not a profiler.
+- SystemC (×1): not an answer: SystemC is a hardware modeling library, not a profiler.
+- Tags (×1): not an answer: Tags is not a profiling tool.
+- Terms (×1): not an answer: Terms is not a profiling tool.
+- The Portland Group (×1): not an answer: The Portland Group was a compiler vendor, not a profiler.
+- This list may not reflect recent changes (×1): not an answer: This is interface text, not a tool.
+- Training (×1): not an answer: Training is not a profiling tool.
+- Trending repos (×1): not an answer: Trending repos is a GitHub page, not a profiler.
+- Trust Center (×1): not an answer: Trust Center is a Microsoft Office settings page, not a profiler.
+- Unity profiler (×1): **to the Inbox** as Unity Profiler (npe): Unity Profiler is the built-in tool in the Unity engine that measures CPU, GPU, and memory use.
+- VBScript (×1): not an answer: VBScript is a scripting language, not a profiler.
+- VJTools (×1): not an answer: I cannot identify a profiling tool by this name.
+- View all files (×1): not an answer: This is interface text, not a tool.
+- Visual Studio Team System Profiler (×1): **to the Inbox** as Visual Studio Team System Profiler (race): This was Microsoft's built-in profiler in Visual Studio Team System, a historical tool.
+- VisualSim (×1): not an answer: VisualSim is a system simulation tool, not a profiler.
+- Why GitHub (×1): not an answer: Why GitHub is a marketing page, not a profiler.
+- Win32 (×1): not an answer: Win32 is a Windows API, not a profiler.
+- Windows (×1): not an answer: Windows is an operating system, not a profiler.
+- Windows Performance Analysis Toolkit by Microsoft (×1): **to the Inbox** as Windows Performance Analyzer (race): Windows Performance Analyzer, part of Microsoft's Windows Performance Toolkit, analyzes CPU sampling and other performance traces.
+- Xcode (×1): not an answer: Xcode is an IDE; its profiling comes from the separate Instruments tool.
+- Xdebug (×1): **to the Inbox** as Xdebug (leak): Xdebug is a PHP extension that provides profiling output in addition to debugging.
+- adriannovegil (×1): not an answer: This looks like a GitHub username, not a profiler.
+- austin-python (×1): **to the Inbox** as Austin (heisenbug): Austin is a frame-stack sampling profiler for Python, and austin-python is its repository name.
+- awesome-list (×1): not an answer: awesome-list is a generic term for curated lists, not a profiler.
+- books (×1): not an answer: A book is not a named profiling tool.
+- cache misses (×1): not an answer: This is a hardware performance event or metric, not a named tool.
+- code coverage (×1): not an answer: Coverage measures which code ran, not where time or memory is spent, and is not a named tool.
+- collectl (×1): not an answer: It is a system-wide resource collector rather than a profiler of where a program spends time or memory.
+- contributing.md (×1): not an answer: This is a documentation file, not a tool.
+- echo-pprof (×1): not an answer: I cannot confirm it as a known, named profiling tool.
+- editorconfig (×1): not an answer: EditorConfig is a formatting convention file, not a profiler.
+- flamebearer (×1): not an answer: It renders flamegraphs from existing profile data but does not itself measure where a program spends time.
+- floating point (×1): not an answer: This is a number representation, not a tool.
+- gcc (×1): not an answer: GCC is a compiler, not a profiler, though it has a profiling flag.
+- gitattributes (×1): not an answer: This is a Git configuration file, not a profiler.
+- gitignore (×1): not an answer: This is a Git configuration file, not a profiler.
+- htop (×1): not an answer: It is an interactive process monitor showing CPU and memory use per process, not a profiler of where code spends time.
+- iOS (×1): not an answer: This is a mobile operating system, not a profiler.
+- illumos (×1): not an answer: This is an operating system kernel, not a profiler.
+- inspectIT (×1): not an answer: It is an application performance monitoring platform rather than a clearly named profiler.
+- kernel (×1): not an answer: This is a generic operating system component, not a profiler.
+- lycheeignore (×1): not an answer: This is a link-checker ignore file, not a profiler.
+- macOS (×1): not an answer: This is an operating system, not a profiler.
+- memory debugger (×1): not an answer: This is a generic category, not a named tool.
+- memory leaks (×1): not an answer: This is a bug category, not a tool.
+- more citations (×1): not an answer: This is not a tool name.
+- msaroufim (×1): not an answer: This is a person's handle, not a tool.
+- news (×1): not an answer: This is not a tool.
+- oneAPI (×1): not an answer: It is a programming toolkit suite; its profiler component is separate and the suite itself is not a profiler.
+- oracletrace (×1): not an answer: No well-known profiler by this name that I can cite.
+- palanteer (×1): **to the Inbox** as Palanteer (heisenbug): Palanteer is a C++ instrumentation profiler aimed at real-time and game code.
+- parca (×1): **to the Inbox** as Parca (leak): Parca is an open-source continuous profiling system.
+- parca-agent (×1): **to the Inbox** as Parca Agent (race): Parca Agent is the eBPF-based collector component of the Parca profiler.
+- patched (×1): not an answer: A plain word, not a profiler.
+- pdb (×1): not an answer: Python's debugger, not a profiler.
+- plugins (×1): not an answer: A generic word, not a profiler.
+- pprofile (×1): **to the Inbox** as pprofile (race): pprofile is a deterministic and statistical line profiler for Python.
+- procfs (×1): not an answer: A Linux pseudo-filesystem exposing process data, not a profiler.
+- profiling (×1): not an answer: A generic activity, not a named tool.
+- psutil (×1): not an answer: A process and system monitoring library that reports resource use, not where code spends time.
+- py-perf (×1): not an answer: Not a profiler I can confidently cite.
+- pycallgraph (×1): **to the Inbox** as pycallgraph (race): pycallgraph traces Python calls and renders call graphs, and is often used for profiling.
+- pyinstrument (×1): **to the Inbox** as pyinstrument (leak): pyinstrument is a statistical sampling profiler for Python.
+- pynvml (×1): not an answer: Python bindings for NVIDIA GPU management, not a profiler.
+- pyreverse (×1): not an answer: A UML diagram generator from Pylint, not a profiler.
+- rbperf (×1): not an answer: Not a profiler I can confidently cite.
+- rbspy (×1): **to the Inbox** as rbspy (race): rbspy is a sampling profiler for Ruby written in Rust.
+- removed (×1): not an answer: A plain word, not a profiler.
+- scalene (×1): already added to the Inbox earlier in this run: Scalene is a Python CPU, GPU, and memory profiler.
+- scalene talk (×1): not an answer: Not a profiler; it refers to a talk about Scalene.
+- scholar (×1): not an answer: A plain word, not a profiler.
+- snakeviz (×1): not an answer: A viewer for cProfile output that visualizes profiles rather than measuring them.
+- soda-sql (×1): not an answer: A data quality testing tool, not a profiler.
+- source code (×1): not an answer: A generic term, not a named tool.
+- time (×1): not an answer: The time command reports elapsed run time but does not show where a program spends its time, so it is not a profiler.
+- vernier (×1): not an answer: I can't confirm a named profiling tool by this name, so I'm not sure it qualifies.
+- virtual memory (×1): not an answer: Virtual memory is an operating-system memory mechanism, not a named tool.
+- viztracer (×1): **to the Inbox** as VizTracer (heisenbug): VizTracer is a Python tracing and profiling tool that records function calls and visualizes them on a timeline.
+- x86 (×1): not an answer: x86 is a processor architecture, not a profiling tool.
+- x86-64 (×1): not an answer: x86-64 is a processor architecture, not a profiling tool.
+- yappi (×1): **to the Inbox** as yappi (race): yappi (Yet Another Python Profiler) is a named Python profiler that measures where time is spent in running code.
+- zLinux (×1): not an answer: zLinux is an operating system for IBM mainframes, not a profiler.
+- zOS (×1): not an answer: z/OS is an IBM mainframe operating system, not a profiler.

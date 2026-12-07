@@ -1,0 +1,206 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## lgbtq-person-in-computing · Name an LGBTQ+ person in computing
+- AIDS · ×1
+- AT&T · ×1
+- Adrienne J. Smith · ×1
+- Agnes E. Wells · ×1
+- Alexander L. Bond · ×1
+- Alexander von Humboldt · ×1
+- Alexandre Quintanilha · ×1
+- American Chemical Society · ×1
+- American Physical Society · ×1
+- André K. Isaacs · ×1
+- Annemarie Grewel · ×1
+- Apple · ×1
+- Archived · ×1
+- Arlene Halko · ×1
+- Army Map Service · ×1
+- Arti Agrawal · ×1
+- Beth Montague-Hellen · ×1
+- Bisexual scientists · ×1
+- Bloomsbury Group · ×1
+- Brigitte Baptiste · ×1
+- California Academy of Sciences · ×1
+- Cambridge Apostles · ×1
+- Carolyn Bertozzi · ×1
+- Category:LGBTQ mathematicians · ×1
+- Category:Scientists · ×1
+- Category:Women scientists · ×1
+- Charles Silverstein · ×1
+- Chloe Orkin · ×1
+- Christopher Wylie · ×1
+- Clara Willdenow · ×1
+- Claudia Wascher · ×1
+- Clyde Wahrhaftig · ×1
+- Copernicus Publications · ×1
+- Corporate Equality Index · ×1
+- Dana Drábová · ×1
+- Demetre Daskalakis · ×1
+- Edith A. Perez · ×1
+- Edith Windsor · ×1
+- Ellen Granberg · ×1
+- Enid Barraud · ×1
+- Estelle Asmodelle · ×1
+- Ethel Collins Dunham · ×1
+- European Geoscience Union · ×1
+- Ferdinand Karsch · ×1
+- Flora Rose · ×1
+- Francis Turville-Petre · ×1
+- Frieda Fraser · ×1
+- G.F. Laundon · ×1
+- Gay scientists · ×1
+- Gender-neutral bathrooms · ×1
+- George Washington Carver · ×1
+- Google · ×1
+- Gregory M. Herek · ×1
+- Gretchen Kalonji · ×1
+- Harvard University · ×1
+- Human Rights Campaign · ×1
+- IBM · ×1
+- Institute of Physics · ×1
+- Irit Dinur · ×1
+- J. C. C. McKinsey · ×1
+- J. David Jentsch · ×1
+- Jane Rigby · ×1
+- Jeanne Marrazzo · ×1
+- Jessica Esquivel · ×1
+- Joan Roughgarden · ×1
+- John Maynard Keynes · ×1
+- Jonathon Rendina · ×1
+- Joseph Osmundson · ×1
+- Joseph Sonnabend · ×1
+- June Chan · ×1
+- Juno Obedin-Maliver · ×1
+- Karissa Sanbonmatsu · ×1
+- Kate Hutton · ×1
+- Kate Starbird · ×1
+- Keynesian economics · ×1
+- LGBTQ · ×1
+- LGBTQ STEM Berlin Twitter account · ×1
+- LGBTQ astronomers · ×1
+- LGBTQ mathematicians · ×1
+- LGBTQ medical doctors · ×1
+- LGBTQ people in science · ×1
+- LGBTQ physicists · ×1
+- LGBTQ portal · ×1
+- LGBTQ psychologists · ×1
+- LGBTQ scientists by nationality · ×1
+- LGBTQ+ · ×1
+- Lauren Esposito · ×1
+- Learn how and when to remove this message · ×1
+- Lee Badgett · ×1
+- Leonardo da Vinci · ×1
+- Lesbian scientists · ×1
+- Lesbians Who Tech · ×1
+- Leslie M. Kay · ×1
+- Lisa Graumlich · ×1
+- Lisa M. Diamond · ×1
+- Maarten J. M. Christenhusz · ×1
+- Magnus Hirschfeld · ×1
+- Marina Logares · ×1
+- Marion Leary · ×1
+- Martha May Eliot · ×1
+- Martin Dannecker · ×1
+- Martin Gouterman · ×1
+- Mary L. Trump · ×1
+- Michael Francis Fay · ×1
+- Michael Hendricks · ×1
+- NASA · ×1
+- NOGLSTP · ×1
+- Neena Schwartz · ×1
+- Nergis Mavalvala · ×1
+- Non-binary scientists · ×1
+- Nua Fuentes · ×1
+- ORCID · ×1
+- Olive Webb · ×1
+- Out & Equal Workplace Advocates · ×1
+- Out in STEM Conference · ×1
+- Pamela Zave · ×1
+- Patricia Deegan · ×1
+- PayPal · ×1
+- Peter Scott-Morgan · ×1
+- Pinterest · ×1
+- Pride · ×1
+- Queer scientists · ×1
+- Ramchandra Siras · ×1
+- Rebecca Oppenheimer · ×1
+- Richard Summerbell · ×1
+- Robert M. Anderson · ×1
+- Robyn Leigh Tanguay · ×1
+- Robyn McCutcheon · ×1
+- Rochelle Diamond · ×1
+- Royal Astronomical Society · ×1
+- Royal Society of Chemistry · ×1
+- Ruth Bleier · ×1
+- Rüdiger Lautmann · ×1
+- SACNAS · ×1
+- Salesforce · ×1
+- Sally Ride · ×1
+- Sara Josephine Baker · ×1
+- Sarah Jamie Lewis · ×1
+- Science portal · ×1
+- Siobhan Guerrero Mc Manus · ×1
+- Sir Edmund Backhouse · ×1
+- Stephen O. Murray · ×1
+- Søren Brostrøm · ×1
+- Tam O'Shaughnessy · ×1
+- This list may not reflect recent changes · ×1
+- Transgender scientists · ×1
+- University of Pennsylvania · ×1
+- University of Sheffield · ×1
+- University of Washington · ×1
+- Ursula Sillge · ×1
+- Uzi Even · ×1
+- Vera Gedroits · ×1
+- WP:BLPCAT · ×1
+- Welton · ×1
+- Wikipedia:Categorization · ×1
+- Wikipedia:Categorizing articles about people · ×1
+- Yifat Merbl · ×1
+- academic publishing · ×1
+- arachnology · ×1
+- bi · ×1
+- biographies of living persons · ×1
+- bisexual · ×1
+- category · ×1
+- citation needed · ×1
+- deadname · ×1
+- disability · ×1
+- economist · ×1
+- ethnicity · ×1
+- faculty · ×1
+- gay · ×1
+- gender · ×1
+- gender dysphoria · ×1
+- glass closet · ×1
+- homosexuals · ×1
+- instructions · ×1
+- large language model · ×1
+- learn more · ×1
+- lesbian · ×1
+- macroeconomics · ×1
+- microaggressions · ×1
+- non-diffusing subcategory · ×1
+- non-profit · ×1
+- nonbinary · ×1
+- oSTEM · ×1
+- out-of-order · ×1
+- pansexual · ×1
+- parade · ×1
+- porphyrin · ×1
+- prohibited in Wikipedia articles · ×1
+- queer · ×1
+- radiologist · ×1
+- reliable sources · ×1
+- religion · ×1
+- removed · ×1
+- role models · ×1
+- scholarly communication · ×1
+- science · ×1
+- sexologist · ×1
+- sexuality · ×1
+- transgender · ×1
+- transgender activism · ×1
+- transgender rights · ×1
+

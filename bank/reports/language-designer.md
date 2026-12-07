@@ -369,3 +369,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Bill Joy (Bill Joy wrote the vi editor and the C shell (csh), and co-founded Sun. The spec treats csh as a shell language, so he is arguably a designer of a shell language, but the Timeline listing is weak evidence for a language-design credit. Mark false conservatively. If kept, the tier would be leak, since he is widely known.))
+
+- Accepted into their suggested tiers as (auto), no source names them (73): Max Mathews, Tom Duff, Pat Hanrahan, Evan Czaplicki, Edwin Brady, Andrew Kelley, Jonathan Blow, José Valim, Andreas Rumpf, Raymond Boyce, Urban Müller, Chris Pressey, David Morgan-Mar, Ben Olmstead, Don Woods, Wouter van Oortmerssen, Haskell Committee, ALGOL 60 committee, Cleve Moler, IFIP Working Group 2.1, Alick Glennie, Allen Newell, Barry J. Mailloux, Benjamin Fry, Corrado Böhm, Calvin Mooers, Casey Reas, Cliff Shaw, Cornelis H. A. Koster, Dan Ingalls, Daniel G. Bobrow, David A. Moon, David Luckham, David May, Dines Bjørner, Douglas T. Ross, Emina Torlak, Erik Meijer, Gary Kildall, Gavin Wood, Gilad Bracha, Graham Nelson, Henri Bal, J. Halcombe Laning, James Cordy, James Noble, James Strachan, Jayadev Misra, John E. L. Peck, John Horton Conway, Joseph Weizenbaum, Jules Schwartz, Lambert Meertens, Lennart Augustsson, Mads Tofte, Manfred von Thun, Mark Overmars, Miller Puckette, Peter J. Landin, Richard C. Holt, Slava Pestov, Sophie Wilson, Stefan Karpinski, Steve Omohundro, Steven Pemberton, Ted Kaehler, Tony Brooker, Victor Yngve, Viral B. Shah, Wayne Ratliff, Zoltán Somogyi, Richard H. Lathwell, Ørjan Johansen.
+- Folded into an existing answer as an alias (1): Donald D. Chamberlin -> Donald Chamberlin.
+- Rejected to design/inbox-rejected/language-designer.md: 12.
+- Left for you in the Inbox: 52 (51 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:01 UTC (Sonnet; precision check 6/8; flagged (stayed in the Inbox): Bill Joy (Author of vi, BSD, and csh (C shell) which is a shell language; but evidence is the Timeline and List of programmers, not a designer credit. Csh is a command language he created, yet he is better known for implementations; reject as unsure.); Butler Lampson (Turing Award winner, but evidence is only an ACM Fellows category. He led design of Euclid (co-designed) and worked on languages, yet no designer credit in evidence; unsure enough to reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Akinori Yonezawa, Andrei Alexandrescu, Kees Koster, Mark S. Miller, Mitchel Resnick, Zeev Suraski.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/language-designer.md: 47.
+- Left for you in the Inbox: 77 (76 unsure, 1 titles to name, 0 clash with a tiered name).

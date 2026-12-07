@@ -1,0 +1,473 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## compiler · Name a compiler
+- A86 · ×1
+- ACK · ×1
+- AI Engineering · ×1
+- AIX · ×1
+- ALGOL 60 · ×1
+- ALGOL 68 · ×1
+- ALGOL 68-R R · ×1
+- ALGOL 68C C · ×1
+- ALGOL 68RS RS · ×1
+- ALGOL 68S S · ×1
+- ALGOL 68s specification and implementation timeline · ×1
+- AMD · ×1
+- AOCC · ×1
+- ARexx · ×1
+- About · ×1
+- Acorn · ×1
+- Acorn Archimedes · ×1
+- Acorn C · ×1
+- ActiveState · ×1
+- ActiveTcl · ×1
+- Ada · ×1
+- Ada Core Technologies · ×1
+- Alan Snyder · ×1
+- Alan Snyder's Portable C Compiler · ×1
+- Algol68toC [ 2 ] [ better source needed ] · ×1
+- Amdahl’s law · ×1
+- Amiga · ×1
+- Amiga ARexx · ×1
+- AmigaOS · ×1
+- Anders Magnusson · ×1
+- Andrew Tanenbaum · ×1
+- Android · ×1
+- Apache · ×1
+- Apache 2.0 · ×1
+- Apache License · ×1
+- AppGameKit · ×1
+- Apple · ×1
+- Apple Inc · ×1
+- Arm · ×1
+- Assembler · ×1
+- Atari · ×1
+- Atari ST · ×1
+- Atlast [ 86 ] · ×1
+- Aubrey Jaffer · ×1
+- BASIC interpreter · ×1
+- BCL · ×1
+- BSD · ×1
+- BSD 2-Clause · ×1
+- BSD 3-Clause · ×1
+- BSD C · ×1
+- BSD licenses · ×1
+- Bare machine · ×1
+- BeBox · ×1
+- Benoît Minisini · ×1
+- Bjarne Stroustrup · ×1
+- Boost · ×1
+- Borland · ×1
+- Burroughs · ×1
+- Byte · ×1
+- C Programming · ×1
+- C++ · ×1
+- C++11 · ×1
+- C++14 · ×1
+- C++17 · ×1
+- C++20 · ×1
+- C++23 · ×1
+- C++Builder · ×1
+- C11 · ×1
+- C17 · ×1
+- C89 · ×1
+- C99 · ×1
+- CANDE · ×1
+- CERN · ×1
+- CLI · ×1
+- CMS · ×1
+- COBOL · ×1
+- COBOL 2002 · ×1
+- COSMOS · ×1
+- CP/M · ×1
+- CP/M-86 · ×1
+- Carnegie Mellon University · ×1
+- Ceriel Jacobs · ×1
+- Ch · ×1
+- Charles H. Moore · ×1
+- Chipmunk Basic · ×1
+- Chris Fraser · ×1
+- Cincom Systems · ×1
+- Clang C/C++/Objective-C Compiler · ×1
+- Classic Mac OS · ×1
+- Code::Blocks · ×1
+- CodeGear · ×1
+- CodeWarrior · ×1
+- Codemist · ×1
+- Codeplay · ×1
+- Comeau Computing · ×1
+- Commodore · ×1
+- Common Language Infrastructure · ×1
+- Comparison of integrated development environments · ×1
+- Compiler · ×1
+- Copyright · ×1
+- Crown Copyright · ×1
+- Cygwin · ×1
+- DCL · ×1
+- DDC-I · ×1
+- DIBOL · ×1
+- DIBOL [ 77 ] · ×1
+- DMS Software Reengineering Toolkit · ×1
+- DOS · ×1
+- DSA Cheatsheet · ×1
+- David Hanson · ×1
+- Deep Learning · ×1
+- Delphi Prism · ×1
+- Dev-C++ · ×1
+- Devsense · ×1
+- Digital · ×1
+- Digital Equipment Corporation · ×1
+- Digital Research · ×1
+- Digital Research C [ 11 ] [ better source needed ] · ×1
+- Digital Unix · ×1
+- DotGNU · ×1
+- DrRacket · ×1
+- ECMA-55 Minimal BASIC compiler [ 4 ] · ×1
+- EComStation · ×1
+- EDG C++ Front End · ×1
+- ELLA · ×1
+- EPL · ×1
+- Easy-ISLisp [ 90 ] · ×1
+- Eclipse · ×1
+- EiffelStudio · ×1
+- Embarcadero · ×1
+- FLACC · ×1
+- FPGA C · ×1
+- Fabrice Bellard · ×1
+- Fortran · ×1
+- Framework · ×1
+- Frank Ostrowski · ×1
+- FreeBASIC [Basic] [DOS/Linux/Windows] · ×1
+- FreeBSD · ×1
+- Freeware · ×1
+- Full BASIC · ×1
+- FutureBASIC · ×1
+- GCC Rust [ 93 ] · ×1
+- GDC · ×1
+- GEMDOS · ×1
+- GFA BASIC · ×1
+- GNU Assembler · ×1
+- GNU Guile · ×1
+- GNU Project · ×1
+- GNU Smalltalk · ×1
+- GPL · ×1
+- GPLv2 · ×1
+- GPLv2+ · ×1
+- GPLv3 · ×1
+- GPLv3+ · ×1
+- Galleon · ×1
+- Gambas · ×1
+- Gauche · ×1
+- Gc · ×1
+- Geany · ×1
+- Glasgow University · ×1
+- Google · ×1
+- Green Hills Software · ×1
+- HOME · ×1
+- HP · ×1
+- HP 9000 · ×1
+- HP-C · ×1
+- HP-UX · ×1
+- HackEdit · ×1
+- Haiku · ×1
+- Hewlett-Packard · ×1
+- Home · ×1
+- IAR Systems · ×1
+- IBM · ×1
+- IBM i · ×1
+- IBM mainframe · ×1
+- ICL · ×1
+- ICL 1900 · ×1
+- IDE · ×1
+- INRIA · ×1
+- IOS · ×1
+- IPL · ×1
+- IRIX · ×1
+- ISC · ×1
+- ISC license · ×1
+- Incremental compilation · ×1
+- Intel · ×1
+- Intel C++ Compiler Classic · ×1
+- Intel Fortran Compiler Classic · ×1
+- Intel oneAPI DPC++/C++ Compiler · ×1
+- Interactive Compilation Interface · ×1
+- Intermetrics · ×1
+- Interpreter · ×1
+- IronPython · ×1
+- IronRuby · ×1
+- IronScheme · ×1
+- JIT · ×1
+- JRuby · ×1
+- JSTOR · ×1
+- JScheme · ×1
+- JVM · ×1
+- JWasm Assembler [ 3 ] · ×1
+- James E. Hendrix · ×1
+- Jan Jones · ×1
+- Java · ×1
+- Jobs · ×1
+- John Walker · ×1
+- Kdevelop · ×1
+- Keil · ×1
+- LGPL · ×1
+- LGPLv2.1 · ×1
+- Lawrence Livermore National Laboratory · ×1
+- Lazarus · ×1
+- Learn how and when to remove this message · ×1
+- Level I BASIC · ×1
+- Level II BASIC · ×1
+- Level III BASIC · ×1
+- Lifeboat Associates · ×1
+- Linux · ×1
+- Lisp · ×1
+- LispWorks · ×1
+- List of BASIC dialects · ×1
+- List of C to HDL compilers · ×1
+- List of C++ compilers · ×1
+- List of ECMAScript engines · ×1
+- List of Python implementations · ×1
+- List of Smalltalk implementations · ×1
+- List of command-line interpreters · ×1
+- List of compilers · ×1
+- List of integrated development environments · ×1
+- List of open-source compilers and assemblers · ×1
+- List of open-source programming languages · ×1
+- Local C compiler · ×1
+- Local C compiler [C] [Linux · ×1
+- MCP COBOL · ×1
+- MIT · ×1
+- MIT License · ×1
+- MIT license · ×1
+- MIT/GNU Scheme · ×1
+- MKS · ×1
+- MPL · ×1
+- MPW · ×1
+- MS-DOS · ×1
+- MSYS2 · ×1
+- MVS · ×1
+- Mac OS · ×1
+- Megamax C · ×1
+- Mentor · ×1
+- Merge Sort in C · ×1
+- Microsoft · ×1
+- Microsoft MACRO-80 · ×1
+- Microsoft Macro Assembler · ×1
+- Microsoft Research · ×1
+- MinGW · ×1
+- Modified GPLv2 · ×1
+- Modula-2 · ×1
+- Ms-PL · ×1
+- NCSA · ×1
+- NET · ×1
+- NOS/VE · ×1
+- NetBeans · ×1
+- Netwide Assembler · ×1
+- NewDos/80 · ×1
+- NonStop Kernel · ×1
+- NonStop OS · ×1
+- Noncommercial · ×1
+- Numerical Algorithms Group · ×1
+- Nvidia · ×1
+- OS 2200 · ×1
+- OS 2200 COBOL · ×1
+- OS/2 · ×1
+- ObjectRexx · ×1
+- Objective-C · ×1
+- Objective-C++ · ×1
+- Odra · ×1
+- Odra ALGOL 68 [ citation needed ] · ×1
+- One Liner · ×1
+- Open Object Rexx · ×1
+- Open VMS · ×1
+- Open sourced · ×1
+- OpenBSD · ×1
+- OpenCobolIDE · ×1
+- OpenGenus IQ · ×1
+- OpenLisp · ×1
+- OpenVMS · ×1
+- Operating system · ×1
+- Oracle · ×1
+- Oracle C · ×1
+- Oracle Developer Studio · ×1
+- Other · ×1
+- Otterkit [ 69 ] [ 70 ] · ×1
+- PGI · ×1
+- PL/I · ×1
+- PS2 · ×1
+- PS3 · ×1
+- PSFL · ×1
+- PathScale · ×1
+- Paul Cockshott · ×1
+- Petite Chez Scheme · ×1
+- Pharo · ×1
+- Phoenix optimization and analysis framework by Microsoft · ×1
+- Photran · ×1
+- Portable C Compiler [C] [Unix-like] · ×1
+- Power · ×1
+- Prometheus · ×1
+- Proprietary · ×1
+- Proxima software · ×1
+- Psyco · ×1
+- Public Domained · ×1
+- Public domain · ×1
+- Python · ×1
+- QBasic · ×1
+- QNX · ×1
+- QtCreator · ×1
+- R. Kent Dybvig · ×1
+- RANDOM · ×1
+- RISC OS · ×1
+- ROSE · ×1
+- RSTS/E · ×1
+- RSX-11 · ×1
+- RSX-11M · ×1
+- RT-11 · ×1
+- RTEMS · ×1
+- Racket · ×1
+- Randall Hyde · ×1
+- Raspberry Pi OS · ×1
+- Read More · ×1
+- RealView Compilation Tools · ×1
+- Release candidate · ×1
+- RemObjects · ×1
+- Retro Forth [ 82 ] · ×1
+- Richard T. Russell · ×1
+- Rocky Mountain BASIC · ×1
+- Ron Caine · ×1
+- Ruby · ×1
+- Ruby License · ×1
+- Rust Foundation · ×1
+- RyuJIT · ×1
+- S-algol · ×1
+- SAS Institute · ×1
+- SAS/C C++ · ×1
+- SCM · ×1
+- SCORE C++ · ×1
+- SGI · ×1
+- SISC · ×1
+- SPARC · ×1
+- STORY · ×1
+- STklos · ×1
+- Sandeep Dutta · ×1
+- Scheme 48 · ×1
+- Segger Microcontroller · ×1
+- SharpDevelop · ×1
+- Siemens · ×1
+- Silicon Graphics · ×1
+- Silver · ×1
+- Silverfrost · ×1
+- Simon Tatham · ×1
+- Simply Fortran · ×1
+- Sinclair QL · ×1
+- SmallBASIC · ×1
+- Smalltalk MT · ×1
+- Solaris · ×1
+- Soviet · ×1
+- Stephen C. Johnson · ×1
+- Sun Microsystems · ×1
+- Sun-3 · ×1
+- SunOS · ×1
+- SuperBASIC · ×1
+- Swift [Apple OSes · ×1
+- SwiftForth [ 81 ] · ×1
+- Sybase · ×1
+- Sybase Open Watcom Public License · ×1
+- Symbolics · ×1
+- Synergy DBL · ×1
+- Synergy DBL [ 78 ] [ 79 ] [ 80 ] · ×1
+- TACL · ×1
+- TI BASIC · ×1
+- TI Extended BASIC · ×1
+- TI-990 · ×1
+- TOPS-20 · ×1
+- TPG Capital · ×1
+- TRS-80 · ×1
+- TRSDOS · ×1
+- Tandem C++ [ 54 ] [ 55 ] · ×1
+- Tandem Computers · ×1
+- Tandem Fortran [ 75 ] · ×1
+- Tandem Pascal [ 75 ] · ×1
+- Tclsh · ×1
+- Telefunken · ×1
+- TenDRA Project · ×1
+- TenDRA [C/C++] [Unix-like] · ×1
+- Texas Instruments · ×1
+- The LLVM Compiler Infrastructure · ×1
+- The Portland Group · ×1
+- Tiny C Compiler [C] [Linux · ×1
+- TinyScheme · ×1
+- Top Posts · ×1
+- Tsinghua University · ×1
+- Turbo Assembler · ×1
+- Twitter · ×1
+- UNICOS · ×1
+- Ubuntu · ×1
+- Ultrix-32 · ×1
+- Unisys · ×1
+- Unity Technologies · ×1
+- Unix · ×1
+- Unix-like · ×1
+- UoI/NCSA · ×1
+- VAX BASIC · ×1
+- VAX-11 · ×1
+- VAX/VMS · ×1
+- VM · ×1
+- VMS · ×1
+- VMS Software Inc · ×1
+- Visual Studio · ×1
+- VisualWorks · ×1
+- Volker Barthelmann · ×1
+- VxWorks · ×1
+- WSL · ×1
+- Watcom C · ×1
+- Web browser · ×1
+- WebAssembly · ×1
+- Whitesmiths Ltd · ×1
+- Wind River Systems · ×1
+- Wind River Workbench · ×1
+- Windows NT · ×1
+- Wirth's Law · ×1
+- Wish · ×1
+- X11/MIT · ×1
+- XL C/C++ · ×1
+- XPL · ×1
+- Xamarin · ×1
+- Xcode · ×1
+- YARV · ×1
+- Yabasic · ×1
+- Yukihiro Matsumoto · ×1
+- Z80 · ×1
+- Zeus Assembler · ×1
+- Zlib License · ×1
+- assembler · ×1
+- books · ×1
+- bytecode · ×1
+- colorForth · ×1
+- compiler · ×1
+- gcj · ×1
+- gpc · ×1
+- here · ×1
+- iOS · ×1
+- incomplete · ×1
+- interpreter · ×1
+- iolevel · ×1
+- javac OpenJDK · ×1
+- larsbrinkhoff · ×1
+- macOS · ×1
+- news · ×1
+- newspapers · ×1
+- noForth [ 88 ] · ×1
+- pccm · ×1
+- prototyping · ×1
+- removed · ×1
+- scholar · ×1
+- shareware · ×1
+- shell · ×1
+- software · ×1
+- x86 · ×1
+- x86-32 · ×1
+- x86-64 · ×1
+- z/OS · ×1
+- z/VM · ×1
+- z/VSE · ×1
+- zlib License · ×1

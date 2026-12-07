@@ -707,3 +707,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): LDADD, CAS, BTI, BRAA, RETAA, IT, CPSID, CPSIE, UDF, SB, VADD, VMUL, VLD1, VPUSH, VPOP.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/arm-instruction.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

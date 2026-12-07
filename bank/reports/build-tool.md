@@ -193,3 +193,21 @@ Bit Flip:
 | links | done | 75 |
 | precision | done | 43 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:19 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): BitBake, zc.buildout, DUB, FASTBuild, Phing, xbuild, B2, build2.
+- Folded into an existing answer as an alias (3): GNU Autotools -> Autoconf, MPW Make -> make, slibtool -> Libtool.
+- Rejected to design/inbox-rejected/build-tool.md: 2.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Maak, Altair FlowTracer, OpenMake Meister, Autotools, netsurf-buildsystem.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/build-tool.md: 0.
+- Left for you in the Inbox: 7 (7 unsure, 0 titles to name, 0 clash with a tiered name).

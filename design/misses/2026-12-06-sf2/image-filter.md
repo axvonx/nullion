@@ -1,0 +1,178 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## image-filter · Name an image filter
+- Affine shape adaptation · ×1
+- Alfred Bruckstein · ×1
+- AlgorithmHint · ×1
+- Archived · ×1
+- Blob detection · ×1
+- BorderTypes · ×1
+- Corner detection · ×1
+- Deriche · ×1
+- Determinant of Hessian · ×1
+- Differential · ×1
+- Edge detection · ×1
+- Enumerations · ×1
+- Enumerator · ×1
+- Feature description · ×1
+- Feature detection · ×1
+- Frei–Chen operator · ×1
+- Functions · ×1
+- Gaussian kernel · ×1
+- Haralick · ×1
+- Harris affine · ×1
+- Harris operator · ×1
+- Hessian affine · ×1
+- Hough transform · ×1
+- Hough transforms · ×1
+- Image Tools Effects · ×1
+- Image derivative · ×1
+- Image noise reduction · ×1
+- Implementation details · ×1
+- Input depth · ×1
+- InputArray · ×1
+- John Canny · ×1
+- Laplacian · ×1
+- Level curve curvature · ×1
+- Log Gabor filter · ×1
+- Mach bands · ×1
+- Mat · ×1
+- Mat::convertTo · ×1
+- MorphShapes · ×1
+- MorphTypes · ×1
+- Otherwise · ×1
+- OutputArray · ×1
+- Phase congruency · ×1
+- Phase stretch transform · ×1
+- Point · ×1
+- Pyramids · ×1
+- Python: · ×1
+- Ridge detection · ×1
+- Robinson · ×1
+- Ron Kimmel · ×1
+- Scalar · ×1
+- Scalar::all · ×1
+- Scale space · ×1
+- Scale-space axioms · ×1
+- Scharr · ×1
+- Shi and Tomasi · ×1
+- Size · ×1
+- St Paul's Cathedral · ×1
+- Structure tensor · ×1
+- TermCriteria · ×1
+- Unsharp masking · ×1
+- Vladimir A. Kovalevsky · ×1
+- borderType · ×1
+- borderValue · ×1
+- cartToPolar · ×1
+- convolution · ×1
+- correlate_sparse · ×1
+- cv::Laplacian · ×1
+- cv::MORPH_CLOSE · ×1
+- cv::MORPH_CROSS · ×1
+- cv::MORPH_ERODE · ×1
+- cv::MORPH_OPEN · ×1
+- cv::MORPH_RECT · ×1
+- cv::MorphShapes · ×1
+- cv::MorphTypes · ×1
+- cv::Scharr · ×1
+- cv::Sobel · ×1
+- cv::boxFilter · ×1
+- cv::filter2D · ×1
+- cv::medianBlur · ×1
+- cv::pyrDown · ×1
+- cv::pyrUp · ×1
+- cv::sepFilter2D · ×1
+- cv::stackBlur · ×1
+- ellisdg/frangi3d · ×1
+- farid · ×1
+- farid_h · ×1
+- farid_v · ×1
+- filter2D · ×1
+- filter_forward · ×1
+- filter_inverse · ×1
+- frangi · ×1
+- gabor_kernel · ×1
+- gaussian · ×1
+- generic · ×1
+- getDerivKernels · ×1
+- hessian · ×1
+- introducing · ×1
+- isodata · ×1
+- kernelX · ×1
+- kernelY · ×1
+- laplace · ×1
+- li · ×1
+- matchTemplate · ×1
+- maxLevel · ×1
+- mean · ×1
+- median · ×1
+- meijering · ×1
+- minimum · ×1
+- morphologyEx · ×1
+- normalized · ×1
+- numpy.pad · ×1
+- object · ×1
+- otsu · ×1
+- prewitt_h · ×1
+- prewitt_v · ×1
+- rank · ×1
+- rank_order · ×1
+- roberts · ×1
+- roberts_neg_diag · ×1
+- roberts_pos_diag · ×1
+- sato · ×1
+- scharr · ×1
+- scharr_h · ×1
+- scharr_v · ×1
+- scikit-image · ×1
+- scipy.ndimage.convolve · ×1
+- scipy.ndimage.correlate · ×1
+- sepFilter2D · ×1
+- sigmaColor · ×1
+- sigmaSpace · ×1
+- sigmaX · ×1
+- sigmaY · ×1
+- skimage · ×1
+- skimage.color · ×1
+- skimage.data · ×1
+- skimage.draw · ×1
+- skimage.exposure · ×1
+- skimage.feature · ×1
+- skimage.feature.canny · ×1
+- skimage.filters · ×1
+- skimage.filters.rank · ×1
+- skimage.future · ×1
+- skimage.graph · ×1
+- skimage.io · ×1
+- skimage.measure · ×1
+- skimage.metrics · ×1
+- skimage.morphology · ×1
+- skimage.registration · ×1
+- skimage.restoration · ×1
+- skimage.segmentation · ×1
+- skimage.transform · ×1
+- skimage.transform.warp · ×1
+- skimage.util · ×1
+- sobel_h · ×1
+- sobel_v · ×1
+- static Scalar · ×1
+- threshold_isodata · ×1
+- threshold_li · ×1
+- threshold_local · ×1
+- threshold_mean · ×1
+- threshold_minimum · ×1
+- threshold_multiotsu · ×1
+- threshold_niblack · ×1
+- threshold_otsu · ×1
+- threshold_sauvola · ×1
+- threshold_triangle · ×1
+- threshold_yen · ×1
+- triangle · ×1
+- try_all_threshold · ×1
+- void cv::Scharr · ×1
+- void cv::Sobel · ×1
+- void cv::pyrUp · ×1
+- wiener · ×1
+- window · ×1
+- yen · ×1

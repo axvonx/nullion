@@ -1,0 +1,202 @@
+# Missed-guess triage: orm.md (2026-12-06)
+
+## orm · Name an ORM
+
+- About (×1): not an answer: A generic web page label, not an ORM.
+- ActionScript 2 (×1): not an answer: A programming language, not an ORM.
+- Advertise (×1): not an answer: A generic word, not an ORM.
+- Advisories (×1): not an answer: A generic word, not an ORM.
+- Alpha 24 (×1): not an answer: Not a named ORM.
+- Analogue ORM (×1): not an answer: Not a recognised named ORM.
+- Apache License (×1): not an answer: A software license, not an ORM.
+- Apple (×1): not an answer: A company, not an ORM.
+- Archives (×1): not an answer: A generic word, not an ORM.
+- Ardent (×1): not an answer: Not a recognised ORM.
+- Articles (×1): not an answer: A generic word, not an ORM.
+- Artistic License (×1): not an answer: A software license, not an ORM.
+- AutoMapper (×1): not an answer: A .NET object-to-object mapper, not a database row-to-object ORM.
+- Awesome (×1): not an answer: A generic word, not an ORM.
+- BSD licenses (×1): not an answer: Software licenses, not an ORM.
+- Beta 36 (×1): not an answer: Not a named ORM.
+- Blog (×1): not an answer: A generic word, not an ORM.
+- Bookshelf (×1): **to the Inbox** as Bookshelf (race): Bookshelf.js is a Node.js ORM built on Knex, mapping database rows to models.
+- Build Tools 2 (×1): not an answer: Not an ORM.
+- Business 3 (×1): not an answer: Not an ORM.
+- CakePHP (×1): **to the Inbox** as CakePHP (leak): CakePHP is a PHP framework whose built-in ORM maps database rows to objects.
+- Canonical Ltd (×1): not an answer: A company, not an ORM.
+- Case Studies (×1): not an answer: A generic phrase, not an ORM.
+- Chinese (×1): not an answer: A language, not an ORM.
+- ChromeOS 61 (×1): not an answer: An operating system version, not an ORM.
+- Clear Filters (×1): not an answer: Not an ORM; it is a UI or spreadsheet action.
+- CodeIgniter (×1): not an answer: A PHP web framework whose database layer is a query builder, not an ORM.
+- Commits (×1): not an answer: A version-control concept, not an ORM.
+- Compilers 1 (×1): not an answer: Not an ORM; it is a category or number, not a named library.
+- Contact (×1): not an answer: Not an ORM.
+- Create (×1): not an answer: Not an ORM; it is a generic verb.
+- Cross-platform (×1): not an answer: Not an ORM; it is a general property, not a named library.
+- DBIx::Class (×1): **to the Inbox** as DBIx::Class (race): A named Perl ORM that maps database rows to objects, but niche outside Perl circles.
+- DBvolution (×1): **to the Inbox** as DBvolution (heisenbug): A named Java database ORM library, but very obscure.
+- Dashboards (×1): not an answer: Not an ORM.
+- Database 50 (×1): not an answer: Not an ORM; it is a category with a number.
+- Debuggers 1 (×1): not an answer: Not an ORM; it is a category with a number.
+- Delphi/Kylix 1 (×1): not an answer: Not an ORM; it is a development environment with a number.
+- Dependabot (×1): not an answer: A dependency-update bot, not an ORM.
+- Design 1 (×1): not an answer: Not an ORM; it is a category with a number.
+- Diff (×1): not an answer: Not an ORM; it is a file-comparison tool or concept.
+- Digest (×1): not an answer: Not an ORM; it is a hash or summary concept.
+- Django (×1): **to the Inbox** as Django (npe): A Python web framework whose built-in ORM maps database rows to model objects, and it is widely known.
+- Docker (×1): not an answer: A container platform, not an ORM.
+- Drizzle ORM (×1): **to the Inbox** as Drizzle ORM (leak): A named TypeScript ORM that maps database rows to typed objects, fairly well known in the JS community.
+- Eclipse Public License (×1): not an answer: A software license, not an ORM.
+- Ecosyste.ms (×1): not an answer: A package-metadata service, not an ORM.
+- Education 1 (×1): not an answer: Not an ORM; it is a category with a number.
+- English 57 (×1): not an answer: Not an ORM.
+- Enterprise JavaBeans (×1): not an answer: A Java component framework; its entity-bean persistence was an ORM-like feature, but EJB as a whole is not an ORM.
+- Enterprise Objects (×1): **to the Inbox** as Enterprise Objects Framework (leak): Apple WebObjects' Enterprise Objects Framework (EOF) is a named ORM that maps database rows to Objective-C objects.
+- Flex 1 (×1): not an answer: Not an ORM; it is not a named object-relational mapping library or framework.
+- For Vendors (×1): not an answer: Not an ORM; it does not name an object-relational mapping library or framework.
+- Frameworks 46 (×1): not an answer: Not an ORM; it is a count-style entry, not a named mapping library.
+- Free Pascal 1 (×1): not an answer: Not an ORM; Free Pascal is a compiler, and the trailing number is not part of any name.
+- FreeSql (×1): **to the Inbox** as FreeSql (heisenbug): FreeSql is a real .NET ORM library that maps database rows to C# objects, though it is obscure.
+- French 10 (×1): not an answer: Not an ORM; it is a language name with a stray number.
+- FuelPHP (×1): not an answer: FuelPHP is primarily a PHP web framework, and its ORM is only a component, so it is unclear it qualifies.
+- Funds (×1): not an answer: Not an ORM; it is an unrelated word.
+- GPL (×1): not an answer: Not an ORM; it is a software license.
+- German 5 (×1): not an answer: Not an ORM; it is a language name with a stray number.
+- GitHub (×1): not an answer: Not an ORM; it is a code hosting platform.
+- Go 11 (×1): not an answer: Not an ORM; it is a programming language name with a stray number.
+- Groovy 2 (×1): not an answer: Not an ORM; it is a programming language name with a stray number.
+- Habanero (×1): not an answer: A .NET ORM by this name may exist, but it is too obscure to confirm, so it is treated as unsure.
+- Haskell 1 (×1): not an answer: Not an ORM; it is a programming language name with a stray number.
+- Home (×1): not an answer: Not an ORM; it is an unrelated word.
+- Inactive 2 (×1): not an answer: Not an ORM; it is an unrelated word with a stray number.
+- Internet 7 (×1): not an answer: Not an ORM; it is an unrelated word with a stray number.
+- Issues (×1): not an answer: Not an ORM; it is an unrelated word.
+- Italian 3 (×1): not an answer: Not an ORM; it is a language name with a stray number.
+- JPA (×1): **to the Inbox** as JPA (npe): The Java Persistence API is a named specification for mapping database rows to Java objects, implemented by ORMs such as Hibernate.
+- Japanese 4 (×1): not an answer: Not an ORM; it is a language name with a stray number.
+- Java (×1): not an answer: Not an ORM; it is a programming language.
+- Java 92 (×1): not an answer: Not an ORM; it is a programming language name with a stray number.
+- Java Persistence API (×1): **to the Inbox** as Java Persistence API (npe): JPA is the standard Java ORM specification, implemented by Hibernate and others.
+- JavaScript 18 (×1): not an answer: A version label for a language, not an ORM.
+- Join (×1): not an answer: A SQL operation, not an ORM.
+- Join/Login (×1): not an answer: Not an ORM.
+- Kode Monkey (×1): not an answer: A video game, not an ORM.
+- Kodo (×1): **to the Inbox** as Kodo (heisenbug): Kodo was a commercial Java object persistence product (JDO/JPA) from Solarmetric and BEA.
+- Korean 1 (×1): not an answer: Not an ORM.
+- Kotlin 1 (×1): not an answer: A language version label, not an ORM.
+- LGPL (×1): not an answer: A software license, not an ORM.
+- LINQ (×1): not an answer: A .NET query language feature, not itself an ORM.
+- Laminas (×1): not an answer: A PHP framework without an ORM of its own.
+- Laravel (×1): not an answer: A PHP web framework; its ORM is Eloquent, but Laravel itself is not one.
+- Last Updated (×1): not an answer: Not an ORM.
+- Lazarus 2 (×1): not an answer: An IDE and version label, not an ORM.
+- Libraries 27 (×1): not an answer: Not an ORM.
+- Linux 170 (×1): not an answer: Not an ORM.
+- Login (×1): not an answer: Not an ORM.
+- MIT License (×1): not an answer: A software license, not an ORM.
+- Mac 160 (×1): not an answer: Not an ORM.
+- Mac OS X (×1): not an answer: An operating system, not an ORM.
+- Mature 6 (×1): not an answer: Not an ORM.
+- Mobile 1 (×1): not an answer: Not an ORM.
+- Most Popular (×1): not an answer: Not an ORM.
+- MssCF (×1): not an answer: Not a recognised ORM.
+- MyBatis (×1): **to the Inbox** as MyBatis (leak): MyBatis is a named Java persistence framework that maps SQL results to objects.
+- MyBatis / iBATIS (×1): the model's name 'MyBatis' is **in the Inbox only: still rejected in play**: MyBatis (formerly iBATIS) is a named Java SQL-mapping framework that maps result rows to objects.
+- NET (×1): not an answer: Refers to the .NET platform, not a named ORM.
+- Name (×1): not an answer: Not an ORM; a generic word.
+- Next (×1): not an answer: Not an ORM; a generic word.
+- Norwegian 1 (×1): not an answer: Not an ORM; not a recognisable name.
+- ORM frameworks (×1): not an answer: A generic category, not a named instance.
+- Obfuscators 1 (×1): not an answer: Not an ORM; a different kind of tool.
+- Object Pascal 1 (×1): not an answer: A programming language, not an ORM.
+- Odoo (×1): not an answer: An ERP suite with an internal ORM, not a standalone named ORM library or framework.
+- Open Source (×1): not an answer: A licensing concept, not an ORM.
+- Open source (×1): not an answer: A licensing concept, not an ORM.
+- OpenRecord (×1): not an answer: Unsure it is a known named ORM.
+- Opt Out (×1): not an answer: Not an ORM; a generic phrase.
+- Orator (×1): **to the Inbox** as Orator (heisenbug): Orator is a named PHP ORM, Eloquent-inspired, in the Orator framework.
+- Other License 5 (×1): not an answer: Not an ORM; a licence-related label.
+- Packages (×1): not an answer: Not an ORM; a generic word.
+- Papers (×1): not an answer: Not an ORM; a generic word.
+- Pascal 1 (×1): not an answer: A programming language, not an ORM.
+- Planning 17 (×1): not an answer: Not an ORM; a generic word.
+- Portuguese 3 (×1): not an answer: Not an ORM; a language name.
+- Pre-Alpha 26 (×1): not an answer: Not an ORM; a release stage.
+- Previous (×1): not an answer: Not an ORM; a generic word.
+- Privacy (×1): not an answer: Not an ORM; a generic concept.
+- Proprietary software (×1): not an answer: A licensing concept, not an ORM.
+- Public Domain 2 (×1): not an answer: A licensing concept, not an ORM.
+- Python (×1): not an answer: Python is a programming language, not an ORM.
+- Python 12 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- QA Automation 1 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Qcodo (×1): **to the Inbox** as Qcodo (race): Qcodo is a PHP framework whose code generator includes an object-relational mapping layer.
+- Rating (×1): not an answer: A generic word, not an ORM.
+- RedBeanPHP (×1): **to the Inbox** as RedBeanPHP (leak): RedBeanPHP is a PHP ORM library with documentation and a public codebase.
+- Redbean (×1): not an answer: Unsure whether this refers to RedBeanPHP or the unrelated Redbean web server, so not counted.
+- Repositories (×1): not an answer: A design pattern or generic term, not a named ORM.
+- Ruby (×1): not an answer: Ruby is a programming language, not an ORM.
+- Ruby 1 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Runtimes 1 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Russian 9 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Rust 1 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Scala 3 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- See Project (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Site Status (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Skipper (×1): not an answer: Not a recognised ORM I can confirm.
+- Software (×1): not an answer: A generic word, not an ORM.
+- Spanish 6 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Sponsors (×1): not an answer: A generic word, not an ORM.
+- Status (×1): not an answer: A generic word, not an ORM.
+- Summary (×1): not an answer: A generic word, not an ORM.
+- Support (×1): not an answer: A generic word, not an ORM.
+- Support Request (×1): not an answer: A generic phrase, not an ORM.
+- Swift 1 (×1): not an answer: Not a recognised ORM or any named ORM library.
+- Team (×1): not an answer: A generic word, not an ORM.
+- Terms (×1): not an answer: A generic word, not an ORM.
+- Text Editors 1 (×1): not an answer: Not an ORM; a stray list label.
+- Timeline (×1): not an answer: A generic word, not an ORM.
+- TopLink by Oracle (×1): the model's name 'Oracle TopLink' is already in the bank: Oracle's Java persistence framework that maps database rows to objects.
+- Tryton (×1): not an answer: An ERP application platform, not an ORM library.
+- Turkish 1 (×1): not an answer: Not an ORM; a stray list label.
+- TypeScript 3 (×1): not an answer: A programming language version, not an ORM.
+- User Interface (×1): not an answer: A generic concept, not an ORM.
+- WebObjects (×1): **to the Inbox** as WebObjects (race): Apple's framework whose Enterprise Objects layer is an ORM.
+- Windows 182 (×1): not an answer: Not an ORM; a stray list label.
+- Yii (×1): not an answer: A PHP web framework; its ActiveRecord is a component, not a named ORM.
+- awesome (×1): not an answer: A generic word, not an ORM.
+- beego (×1): **to the Inbox** as beego (race): The Go web framework's separately documented beego/orm package is an ORM.
+- beeorm (×1): **to the Inbox** as BeeORM (heisenbug): A Go ORM library by latolukasz.
+- bob (×1): **to the Inbox** as Bob (heisenbug): A Go SQL query builder and ORM by stephenafamo.
+- d-tsuji (×1): not an answer: A developer name, not an ORM.
+- db (×1): not an answer: A generic abbreviation, not a named ORM.
+- dbtpl (×1): not an answer: A template-based code generator, not an ORM.
+- django-cacheops (×1): not an answer: A caching library for Django's ORM, not an ORM itself.
+- ecosyste.ms (×1): not an answer: A package-metadata service, not an ORM.
+- fmgVen (×1): not an answer: Not a recognisable ORM; likely a typo.
+- go (×1): not an answer: The Go language toolchain, not an ORM.
+- go.mod (×1): not an answer: A Go module file, not an ORM.
+- go.sum (×1): not an answer: A Go checksum file, not an ORM.
+- gormt (×1): not an answer: It is a code generator that produces GORM models from a schema, not an ORM that maps rows to objects.
+- gorp (×1): **to the Inbox** as gorp (race): go-gorp is a real Go library that maps database rows to structs.
+- iBATIS (×1): **to the Inbox** as iBATIS (leak): iBATIS is a real Java persistence framework that maps SQL results to objects, and it is the predecessor of MyBatis.
+- iOS (×1): not an answer: It is Apple's mobile operating system, not an ORM.
+- jOOQ (×1): not an answer: It is a type-safe SQL builder that its own docs say is not an ORM.
+- jet (×1): not an answer: go-jet is a SQL query builder that explicitly is not an ORM.
+- lore (×1): not an answer: It is not a known ORM.
+- main.go (×1): not an answer: It is a conventional Go source filename, not an ORM.
+- marlow (×1): not an answer: It is not a known ORM; Marlow is a Haskell project unrelated to object-relational mapping.
+- orm (×1): not an answer: It is the generic abbreviation for the concept, not a named library.
+- orms (×1): not an answer: It is a plural of the generic term, not a named library.
+- pg (×1): not an answer: node-postgres is a database driver, not an ORM.
+- pggen (×1): not an answer: It generates Go code from SQL queries and is not an ORM.
+- pop (×1): **to the Inbox** as Pop (race): Pop (gobuffalo/pop) is a real Go ORM.
+- qbs (×1): **to the Inbox** as qbs (heisenbug): qbs is a real Go ORM by coocood.
+- ranking (×1): not an answer: It is a generic word, not an ORM.
+- reform (×1): **to the Inbox** as reform (heisenbug): go-reform is a real Go ORM.
+- rel (×1): **to the Inbox** as rel (heisenbug): Fs02/rel is a real Go data-mapper ORM library.
+- sqlc (×1): not an answer: It generates type-safe Go code from SQL and is not an ORM.
+- sqlx (×1): **to the Inbox** as sqlx (race): sqlx is a real Go library that maps query rows to structs.
+- stars (×1): not an answer: It is a generic word, not an ORM.
+- xUtils3 (×1): **to the Inbox** as xUtils3 (heisenbug): xUtils3 is a real Android/Java utility library whose db module provides ORM-style annotations.
+- zoom (×1): not an answer: It is not a known ORM.

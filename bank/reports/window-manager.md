@@ -279,3 +279,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/window-manager.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:31 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (50): 2bwm, BadWM, Budgie WM, Cagebreak, EXWM, GWM, LeftWM, MIWM, Maewm, MangoWM, Niri, PWM, SwayFX, WMFS, Waimea, aewm, aewm++, Berry, dwl, echinus, eggwm, emwm, FrankenWM, goomwwm, hikari, japokwm, jay, Miracle-WM, Oroborus, piewm, Pinnacle, river-classic, sowm, subtle, sxwm, TinyWM, w9wm, Waybox, WMX, PyWM:, QLWM:, QuarkWM:, Ragnar, SithWM, XWEM:, atrium, cwc, dk, jbwm, karmen.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/window-manager.md: 1.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Weston, Cage, matwm2, dkwm, IonWL, woodland, wio.
+- Folded into an existing answer as an alias (1): Enlightenment (E16) -> Enlightenment.
+- Rejected to design/inbox-rejected/window-manager.md: 1.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).

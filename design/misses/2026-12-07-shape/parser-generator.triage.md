@@ -1,0 +1,374 @@
+# Missed-guess triage: parser-generator.md (2026-12-07)
+
+## parser-generator · Name a parser generator
+
+- Hime Parser Generator (×1): already in the bank
+- IronMeta (×1): already in the bank
+- cl-peg (×1): already in the bank
+- parboiled (×1): **in the Inbox only: still rejected in play until promoted**
+- A Parsing Machine for PEGs (×1): not an answer: This describes a parsing technique, not a named parser generator.
+- ANTLR4 Wiki (×1): not an answer: This is the documentation site for ANTLR4, not the tool itself.
+- APG [ citation needed ] (×1): **to the Inbox** as APG (race): APG is an ABNF-based parser generator by Lowe, and the citation tag is page junk.
+- Actions CI/CD and automation (×1): not an answer: This is GitHub Actions page text, not a parser generator.
+- Activity (×1): not an answer: A generic UI label, not a parser generator.
+- Alessandro Warth (×1): not an answer: A person, not a tool.
+- All 546 (×1): not an answer: A count from page text, not a tool.
+- All Features (×1): not an answer: Page navigation text, not a tool.
+- Apache License 2.0 (×1): not an answer: A software license, not a parser generator.
+- Arpeggio (×1): **to the Inbox** as Arpeggio (race): Arpeggio is a Python PEG parser library that builds parsers from grammar definitions.
+- BITES instead of FIRST for Parsing Expression Grammar (×1): not an answer: This is a paper title about a grammar technique, not a tool.
+- Beaver [ 4 ] [ 5 ] (×1): **to the Inbox** as Beaver (race): Beaver is a LALR parser generator for Java, and the bracketed references are page junk.
+- Better Extensibility through Modular Syntax (×1): not an answer: This is a paper title, not a tool.
+- Boolean grammar (×1): not an answer: This is a grammar formalism, not a named parser generator.
+- Boolean grammars (×1): not an answer: This is a grammar formalism, not a named parser generator.
+- Branches (×1): not an answer: A generic repository term, not a tool.
+- Bryan Ford (×1): not an answer: A person, not a tool.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: This is GitHub page text, not a parser generator.
+- Build Build with Copilot (×1): not an answer: This is GitHub page text, not a parser generator.
+- Build with Copilot (×1): not an answer: This is GitHub page text, not a parser generator.
+- Business insights (×1): not an answer: Page navigation text, not a tool.
+- Businesses By Stage Enterprises (×1): not an answer: Page navigation text, not a tool.
+- By Industry Healthcare (×1): not an answer: Page navigation text, not a tool.
+- C 47 (×1): not an answer: A language name with a count from page text, not a parser generator.
+- C# 37 (×1): not an answer: A language name with a count from page text, not a parser generator.
+- C# Flex (×1): not an answer: A lexer (scanner) generator, not a parser generator.
+- C# Lex (×1): not an answer: A lexer (scanner) generator, not a parser generator.
+- C++ 67 (×1): not an answer: Not a parser generator; no such tool.
+- CL-Yacc [ 6 ] [ 7 ] (×1): **to the Inbox** as CL-Yacc (race): Common Lisp port of the Yacc LALR parser generator.
+- CS&P 2009 (×1): not an answer: A conference/workshop, not a tool.
+- CS&P'2006 (×1): not an answer: A conference/workshop, not a tool.
+- CUP [ 10 ] [ 11 ] (×1): the model's name 'CUP' is already in the bank: LALR parser generator for Java, from Princeton's Java CUP project.
+- CYK (×1): not an answer: A parsing algorithm, not a named parser generator tool.
+- Certifications (×1): not an answer: Not a parser generator.
+- Changelog (×1): not an answer: Not a parser generator.
+- Chart Left corner (×1): not an answer: A parsing technique (left-corner chart parsing), not a tool.
+- Chomsky Type 2 (×1): not an answer: A grammar class, not a tool.
+- Chomsky Type 3 (×1): not an answer: A grammar class, not a tool.
+- Chris Seaton (×1): not an answer: A person, not a tool.
+- Code Quality Quality analysis (×1): not an answer: A GitHub feature, not a parser generator.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub feature, not a parser generator.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub feature, not a parser generator.
+- Collections (×1): not an answer: Not a parser generator.
+- Common Lisp (×1): not an answer: A programming language, not a parser generator.
+- Community (×1): not an answer: Not a parser generator.
+- Community Forum (×1): not an answer: Not a parser generator.
+- Company About (×1): not an answer: Website page text, not a parser generator.
+- Compiler-compiler (×1): not an answer: A generic term for the category, not a named tool.
+- Context-Free (×1): not an answer: A grammar class, not a tool.
+- Context-free languages (×1): not an answer: A class of formal languages, not a tool.
+- Converting regexes to Parsing Expression Grammars (×1): not an answer: A paper title about a conversion technique, not a parser generator.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Marketing page text, not a parser generator.
+- CppCC [ 8 ] [ 9 ] (×1): **to the Inbox** (judge unsure) as CppCC (heisenbug): Possibly a real C++ compiler-compiler, but the citation markers suggest scraped reference text and I cannot verify it.
+- Customer Stories (×1): not an answer: Website navigation text, not a parser generator.
+- Customer support (×1): not an answer: Website navigation text, not a parser generator.
+- Customize Copilot (×1): not an answer: Product UI text, not a parser generator.
+- DCGs + Memoing = Packrat Parsing (×1): not an answer: A paper title describing a technique, not a named tool.
+- DLS 2007 (×1): not an answer: A conference edition, not a parser generator.
+- DSL (×1): not an answer: Domain-specific language is a general concept, not a named tool.
+- Definite clause grammar (×1): **to the Inbox** as Definite clause grammar (race): Prolog's DCG notation is translated into parser predicates from a grammar specification, so it fits as a named mechanism.
+- Deterministic parsing (×1): not an answer: A general parsing concept, not a named tool.
+- Developer articles (×1): not an answer: Website navigation text, not a parser generator.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a parser generator.
+- Direct Left-Recursive Parsing Expression Grammars (×1): not an answer: A paper title about a grammar formalism, not a tool.
+- Discussions (×1): not an answer: Website navigation text, not a parser generator.
+- Do not share my personal information (×1): not an answer: Page text, not a parser generator.
+- Documentation (×1): not an answer: Website navigation text, not a parser generator.
+- Dynamic programming (×1): not an answer: An algorithmic technique, not a named tool.
+- EBNF (×1): not an answer: A grammar notation, not a tool that produces parsers.
+- Enterprises (×1): not an answer: Website navigation text, not a parser generator.
+- Essence [ 14 ] (×1): **to the Inbox** (judge unsure) as Essence (heisenbug): The citation marker suggests scraped reference text, and I do not recognise a parser generator by this name.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a parser generator.
+- Events & webinars (×1): not an answer: Website navigation text, not a parser generator.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a parser generator.
+- Fewest forks (×1): not an answer: Website filter text, not a parser generator.
+- Fewest stars (×1): not an answer: A GitHub sorting option, not a parser generator.
+- Financial services (×1): not an answer: An industry sector, not a parser generator.
+- Fork 0 (×1): not an answer: A GitHub repository count, not a parser generator.
+- From Regular Expressions to Parsing Expression Grammars (×1): not an answer: A paper title by Bryan Ford, not a tool.
+- GNU Emacs (×1): not an answer: A text editor, not a parser generator.
+- GNU LGPL (×1): not an answer: A software license, not a parser generator.
+- GOLD [ 16 ] (×1): the model's name 'GOLD Parser' is already in the bank: GOLD Parser is a long-standing parser generator that builds LALR parsers from grammar files.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A GitHub product, not a parser generator.
+- GitHub Repository hosting (×1): not an answer: A GitHub service, not a parser generator.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a parser generator.
+- GitHub Status (×1): not an answer: A GitHub status page, not a parser generator.
+- Go 21 (×1): not an answer: Not a parser generator; it reads as a version of the Go language.
+- Government (×1): not an answer: An industry sector, not a parser generator.
+- Grammar Name (×1): not an answer: A generic placeholder, not a parser generator.
+- Healthcare (×1): not an answer: An industry sector, not a parser generator.
+- Hyacc [ 18 ] (×1): **to the Inbox** as Hyacc (race): Hyacc is a Yacc/Bison-compatible LALR(1) parser generator.
+- Ian Piumarta (×1): not an answer: A person, not a parser generator, though he wrote the peg/leg tool.
+- If not (×1): not an answer: A phrase, not a parser generator.
+- Information and Control (×1): not an answer: A journal title, not a parser generator.
+- Insights (×1): not an answer: A GitHub analytics page, not a parser generator.
+- Integrations (×1): not an answer: A GitHub settings page, not a parser generator.
+- IronText Library (×1): **to the Inbox** as IronText (heisenbug): IronText is a .NET library that generates parsers from grammar definitions.
+- Java 53 (×1): not an answer: Not a parser generator; it reads as a Java version number.
+- JavaCC [ 19 ] [ 20 ] (×1): the model's name 'JavaCC' is already in the bank: JavaCC (Java Compiler Compiler) generates Java parsers from grammar specifications.
+- JavaScript (×1): not an answer: A programming language, not a parser generator.
+- JavaScript 36 (×1): not an answer: Not a parser generator; it is not a recognised tool or name.
+- John Meacham (×1): not an answer: A person, not a parser generator.
+- Kathleen Fisher (×1): not an answer: A person, not a parser generator.
+- Kotlin 11 (×1): not an answer: A programming language version, not a parser generator.
+- LALR (×1): not an answer: A parsing algorithm (LALR(1)), not a named tool.
+- LICENSE (×1): not an answer: A repository file name, not a parser generator.
+- LL (×1): not an answer: A parsing algorithm class, not a named tool.
+- LR (×1): not an answer: A parsing algorithm class, not a named tool.
+- LR Simple (×1): not an answer: Not a named tool; it describes a parsing technique.
+- LRSTAR [ 27 ] (×1): not an answer: Looks like a citation fragment or page text, not a tool name.
+- Lambda PEG (×1): **to the Inbox** (judge unsure) as Lambda PEG (heisenbug): Possibly a PEG-based tool, but I do not recognise it well enough to confirm.
+- Laurence Tratt (×1): not an answer: A person (researcher behind grmtools/lrpar), not a parser generator.
+- Least recently updated (×1): not an answer: A GitHub sort option, not a parser generator.
+- Left corner (×1): not an answer: A parsing technique, not a named tool.
+- Logical Methods in Computer Science (×1): not an answer: A journal, not a parser generator.
+- MIT license (×1): not an answer: A software license, not a parser generator.
+- Manage cookies (×1): not an answer: Page UI text, not a parser generator.
+- Manufacturing (×1): not an answer: A generic word or topic label, not a parser generator.
+- Modular Syntax Demands Verification (×1): not an answer: A paper title, not a parser generator.
+- Most forks (×1): not an answer: A GitHub sort option, not a parser generator.
+- Most stars (×1): not an answer: A GitHub sort option, not a parser generator.
+- Nonprofits (×1): not an answer: A GitHub filter or topic label, not a parser generator.
+- Notifications (×1): not an answer: Page UI text, not a parser generator.
+- Object Pascal (×1): not an answer: A programming language, not a parser generator.
+- Operator Shunting-yard (×1): not an answer: An expression-parsing algorithm, not a named tool.
+- Orlando Hill (×1): **to the Inbox** (judge unsure) as Orlando Hill (heisenbug): Not recognised as a parser generator; may be a person or an unrelated name.
+- Output languages (×1): not an answer: Generic phrase, not a named tool.
+- PADL '08 (×1): not an answer: A conference workshop, not a parser generator.
+- PEG (×1): **to the Inbox** (judge unsure) as PEG (npe): Usually the parsing formalism, though Piumarta's peg/leg tool shares the name; ambiguous.
+- PEG Template Library (×1): **to the Inbox** as PEGTL (race): PEGTL is a C++ library whose grammars are compiled into parsers at build time.
+- PEG paper (×1): not an answer: A paper, not a tool.
+- PEGTL [ 39 ] (×1): the model's name 'PEGTL' is **in the Inbox only: still rejected in play**: PEGTL is the PEG Template Library; the bracketed citation is page-text noise.
+- PEPM '08 (×1): not an answer: A conference, not a parser generator.
+- Packrat Parsing (×1): not an answer: A parsing technique, not a named tool.
+- Packrat Parsing in Scala (×1): not an answer: A paper on an implementation technique, not a tool.
+- Packrat parsers can support left recursion (×1): not an answer: A statement, not a tool name.
+- Packrat parsing support (×1): not an answer: A feature description, not a tool.
+- Parrot bytecode (×1): not an answer: Bytecode format, not a parser generator.
+- Parrot virtual machine (×1): not an answer: A virtual machine, not a parser generator.
+- Parse [ 36 ] (×1): not an answer: Citation fragment from page text, not a tool.
+- Parse tree (×1): not an answer: A data structure, not a parser generator.
+- Parser Grammar Engine (×1): **to the Inbox** as Parrot Grammar Engine (race): PGE is Parrot's grammar engine that compiles rules into parsers; the guess has a slightly wrong expansion.
+- Parser Objects (×1): **to the Inbox** (judge unsure) as Parser Objects (heisenbug): Not recognised as a named parser generator.
+- Parser generator (×1): not an answer: Generic category, not a named tool.
+- Parser generator LALR (×1): not an answer: Generic category, not a named tool.
+- Parsing Algorithm Name (×1): not an answer: Placeholder text, not a tool.
+- Parsing Expression Grammars for Structured Data (×1): not an answer: A paper title, not a tool.
+- Parsing algorithms (×1): not an answer: Generic category, not a named tool.
+- Parsing algorithms with backtrack (×1): not an answer: Generic category, not a named tool.
+- Partners (×1): not an answer: Unrelated word, not a parser generator.
+- Peggy [ 38 ] (×1): the model's name 'Peggy' is already in the bank: Peggy is a PEG parser generator for JavaScript; the bracketed number is citation residue.
+- Precedence Simple (×1): not an answer: Simple precedence is a parsing technique, not a named tool.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is vendor page text, not a tool.
+- Projects (×1): not an answer: This is GitHub page navigation text.
+- Pull requests (×1): not an answer: This is GitHub page navigation text.
+- PyPy rlib (×1): **to the Inbox** (judge unsure) as PyPy rlib (race): rlib.parsing in PyPy's RPython toolchain includes a grammar-based parser generator, but it is unclear whether it counts as a named tool.
+- Python 66 (×1): not an answer: This is a page artifact or version string, not a tool.
+- README (×1): not an answer: This is a repository file name, not a tool.
+- README.md (×1): not an answer: This is a repository file name, not a tool.
+- REX [ 30 ] (×1): **to the Inbox** (judge unsure) as REX (race): I do not recognise a parser generator called REX, so it goes to review.
+- Ralph Becket (×1): not an answer: This is a person's name, not a tool.
+- Recently updated (×1): not an answer: This is GitHub page text.
+- Recursive ascent (×1): not an answer: Recursive ascent is a parsing technique, not a named tool.
+- Recursive descent (×1): not an answer: Recursive descent is a parsing technique, not a named tool.
+- Regular languages (×1): not an answer: This is a class of formal languages, not a tool.
+- Related topics (×1): not an answer: This is GitHub page text.
+- Report repository (×1): not an answer: This is GitHub page text.
+- Resource center (×1): not an answer: This is vendor page text.
+- Resources Learn & Connect Documentation (×1): not an answer: This is vendor page text.
+- Robert Grimm (×1): not an answer: This is a person's name; the tool he wrote, Rats!, is not what was typed.
+- Roberto Ierusalimschy (×1): not an answer: This is a person's name, not a tool.
+- Roman R. Redziejowski (×1): not an answer: This is a person's name, not a tool.
+- Roman Redziejowski (×1): not an answer: This is a person's name, not a tool.
+- Runtime-extensible (×1): not an answer: This is a property description, not a tool.
+- Rust 50 (×1): not an answer: This is a page artifact, not a tool.
+- SDF /SGLR (×1): **to the Inbox** as SDF/SGLR (race): Syntax Definition Formalism whose grammars are compiled into parsers run by the SGLR engine in Spoofax.
+- SLK [ 31 ] (×1): **to the Inbox** (judge unsure) as SLK [ 31 ] (heisenbug): Could be an obscure parser generator, but the bracketed citation looks like page text and I can't verify it.
+- SLY [ 33 ] (×1): the model's name 'SLY' is already in the bank: Sly Lex Yacc, David Beazley's Python library that builds lexers and LALR parsers from grammar rules.
+- Scannerless GLR (×1): not an answer: A parsing technique rather than a named tool; the related named tool is SGLR.
+- Scannerless parsing (×1): not an answer: A general parsing technique, not a named tool that generates a parser.
+- Scheme 48 (×1): not an answer: A Scheme implementation, not a parser generator.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing page text, not a tool.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing page text, not a tool.
+- Security (×1): not an answer: Page navigation text, not a tool.
+- Security and quality (×1): not an answer: Page text, not a tool.
+- See all industries (×1): not an answer: Page navigation text, not a tool.
+- Sign up (×1): not an answer: Page navigation text, not a tool.
+- Skip to content (×1): not an answer: Page navigation text, not a tool.
+- Small and medium teams (×1): not an answer: Page text, not a tool.
+- Smalltalk (×1): not an answer: A programming language, not a parser generator.
+- Some Aspects of Parsing Expression Grammar (×1): not an answer: A thesis title on parsing expression grammars, not a tool.
+- Star 1.1k (×1): not an answer: GitHub star counter text, not a tool.
+- Star 1.6k (×1): not an answer: GitHub star counter text, not a tool.
+- Star 19.1k (×1): not an answer: GitHub star counter text, not a tool.
+- Star 3.5k (×1): not an answer: GitHub star counter text, not a tool.
+- Star 319 (×1): not an answer: GitHub star counter text, not a tool.
+- Star 342 (×1): not an answer: GitHub star counter text, not a tool.
+- Star 4.9k (×1): not an answer: GitHub star counter text, not a tool.
+- Star 405 (×1): not an answer: GitHub star counter text, not a tool.
+- Star 413 (×1): not an answer: GitHub star counter text, not a tool.
+- Star 414 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 415 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 423 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 451 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 465 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 489 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 495 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 570 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 634 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 8 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 808 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Star 924 (×1): not an answer: A GitHub-style star count, not a parser generator.
+- Startups (×1): not an answer: A plural noun for companies, not a parser generator.
+- Support Customer support (×1): not an answer: Customer-service wording, not a parser generator.
+- Sweet Parser (×1): **to the Inbox** (judge unsure) as Sweet Parser (heisenbug): I don't recognise this as a parser generator, so it needs review.
+- Sylvain Schmitz (×1): not an answer: A person's name, not a tool.
+- Sérgio Medeiros (×1): not an answer: A person's name, not a tool.
+- TP Yacc (×1): **to the Inbox** as TP Yacc (race): A Yacc-style parser generator written for Turbo Pascal.
+- Tail recursive (×1): not an answer: A programming technique, not a parser generator.
+- Terence Parr (×1): not an answer: A person (creator of ANTLR), not a tool.
+- The PEG Mailing List (×1): not an answer: A mailing list, not a parser generator.
+- The TMG Recognition Schema (×1): **to the Inbox** as TMG Recognition Schema (heisenbug): A historical backtracking parsing schema from the TMG compiler-compiler lineage (Birman and Ullman).
+- Todd Millstein (×1): not an answer: A person's name, not a tool.
+- Top-down (×1): not an answer: A parsing strategy, not a named parser generator.
+- Toy Parser Generator (×1): **to the Inbox** as Toy Parser Generator (race): TPG, a small Python parser generator by Christophe Delord.
+- Training (×1): not an answer: Generic word, not a parser generator.
+- Tree-Sitter [ 34 ] (×1): the model's name 'Tree-sitter' is already in the bank: Real incremental parser generator; the bracketed citation marker is page-text noise.
+- Trending (×1): not an answer: GitHub page text, not a tool.
+- Trending repos (×1): not an answer: GitHub page text, not a tool.
+- Trust Center (×1): not an answer: Page text, not a parser generator.
+- Tunnel Grammar Studio (×1): **to the Inbox** (judge unsure) as Tunnel Grammar Studio (heisenbug): Unfamiliar name; could be a grammar tool but I cannot confirm it.
+- Tunnel Parsing (×1): **to the Inbox** (judge unsure) as Tunnel Parsing (heisenbug): Unfamiliar name; unclear whether it is a named parser generator.
+- Turbo Pascal (×1): not an answer: Borland's Pascal compiler/IDE, not a parser generator.
+- TypeScript 29 (×1): not an answer: TypeScript is a language, not a parser generator; the number is page text.
+- Updated Aug 21 (×1): not an answer: Page text, not a tool.
+- Updated Aug 22 (×1): not an answer: Page text, not a tool.
+- Updated Aug 27 (×1): not an answer: Page text, not a tool.
+- Updated Dec 6 (×1): not an answer: Page text, not a tool.
+- Updated Jul 10 (×1): not an answer: Page text, not a tool.
+- Updated Jun 29 (×1): not an answer: Page text, not a tool.
+- Updated Jun 4 (×1): not an answer: Page text, not a tool.
+- Updated May 30 (×1): not an answer: Page text, not a tool.
+- Updated May 9 (×1): not an answer: Page text, not a tool.
+- Updated Nov 23 (×1): not an answer: Page text, not a tool.
+- Updated Nov 24 (×1): not an answer: Page text, not a tool.
+- Updated Nov 27 (×1): not an answer: Page text, not a tool.
+- Updated Nov 30 (×1): not an answer: Page text, not a tool.
+- Updated Nov 6 (×1): not an answer: Page text, not a tool.
+- Updated Nov 8 (×1): not an answer: Page text, not a tool.
+- Updated Oct 19 (×1): not an answer: Page text, not a tool.
+- Updated Oct 25 (×1): not an answer: Page text, not a tool.
+- Updated Sep 3 (×1): not an answer: Page text, not a tool.
+- View all files (×1): not an answer: Page UI text, not a tool.
+- Visual BNF (×1): **to the Inbox** (judge unsure) as Visual BNF (heisenbug): Unclear whether this is a grammar notation or a parser generator; I cannot confirm it is a tool.
+- Visual BNF [ 35 ] (×1): not an answer: Wikipedia footnote artifact, not a tool name.
+- Visual Basic (×1): not an answer: A programming language and IDE, not a parser generator.
+- Visual Basic .NET (×1): not an answer: A programming language, not a parser generator.
+- Visual C++ (×1): not an answer: A compiler and IDE, not a parser generator.
+- Visual Studio (×1): not an answer: An IDE, not a parser generator.
+- Water-Melon (×1): not an answer: Not a known parser generator.
+- Wayback Machine (×1): not an answer: A web archive, not a parser generator.
+- Whale Calf (×1): not an answer: Not a parser generator.
+- Why GitHub (×1): not an answer: Page text, not a tool.
+- Wikipedia (×1): not an answer: An encyclopedia, not a parser generator.
+- Zoltan Somogyi (×1): not an answer: A person, not a tool.
+- a portable packrat parser library for Scheme (×1): not an answer: A description rather than a named tool.
+- abstract-syntax-tree (×1): not an answer: A data structure, not a parser generator.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not a tool.
+- arpeggio_ (×1): already added to the Inbox earlier in this run: Arpeggio is a Python PEG parser library that builds parsers from grammar definitions.
+- big-parsers-generators-comparison (×1): not an answer: A comparison page or repo name, not a tool.
+- chilon (×1): **to the Inbox** (judge unsure) as chilon (heisenbug): I do not recognise this as a parser generator, so it needs review.
+- citation needed (×1): not an answer: Wikipedia maintenance text, not a tool.
+- clarification needed (×1): not an answer: Wikipedia maintenance text, not a tool.
+- comparison (×1): not an answer: A generic word, not a named tool.
+- compiler-compiler (×1): not an answer: A generic term for the class of tools, not a named instance.
+- conjunctive grammar (×1): not an answer: A grammar formalism, not a named tool that generates parsers.
+- conjunctive grammars (×1): not an answer: A grammar formalism, not a named tool that generates parsers.
+- context-free grammar (×1): not an answer: A grammar formalism, not a named tool.
+- context-sensitive grammar (×1): not an answer: A grammar formalism, not a named tool.
+- context-sensitive grammars (×1): not an answer: A grammar formalism, not a named tool.
+- deterministic context-free languages (×1): not an answer: A class of languages, not a named tool.
+- deterministic finite automaton (×1): not an answer: A theoretical machine model, not a named tool.
+- deterministic pushdown automata (×1): not an answer: A theoretical machine model, not a named tool.
+- documentation here (×1): not an answer: Page text, not a tool name.
+- domain-specific-language (×1): not an answer: A general concept, not a named parser generator.
+- eXTensible C (×1): not an answer: An extensible C compiler framework (xtc), not a parser generator itself.
+- examples (×1): not an answer: Generic page text, not a tool name.
+- experiments (×1): not an answer: Generic word, not a tool name.
+- expression-parser (×1): not an answer: A generic kind of thing, not a named parser generator.
+- eyapp [ 15 ] (×1): the model's name 'Eyapp' is already in the bank: Parse::Eyapp is a Perl parser generator, an extension of yapp; the bracketed number is a citation artifact.
+- generated-parser (×1): not an answer: Describes output, not a named tool.
+- genturfa'i (×1): **to the Inbox** (judge unsure) as genturfa'i (heisenbug): Not a name I can place as a parser generator; sent for review.
+- github.com/topics/parsing (×1): not an answer: A GitHub topic page URL, not a tool name.
+- gitignore (×1): not an answer: A file format for ignoring paths, not a parser generator.
+- grammar-interpreter (×1): not an answer: A generic kind of thing, not a named parser generator.
+- grammar-specification (×1): not an answer: The input description, not a named tool.
+- grammar::peg (×1): **to the Inbox** as grammar::peg (heisenbug): A Tcl package in tcllib that generates PEG-based parsers from grammars.
+- http://www.dabeaz.com/ply/ (×1): **to the Inbox** as PLY (Python Lex-Yacc) (leak): The URL points to David Beazley's PLY, a Python lex/yacc-style parser generator.
+- https://docs.python.org/3/library/re.html (×1): not an answer: Python's re module docs; a regex engine, not a parser generator.
+- https://fdik.org/pyPEG/ (×1): the model's name 'pyPEG' is **in the Inbox only: still rejected in play**: pyPEG is a Python PEG-based parser generator/library, and the URL points to its project page.
+- https://github.com/antlr/antlr4 (×1): the model's name 'ANTLR' is already in the bank: ANTLR is a well-known parser generator that builds parsers from grammar files.
+- https://github.com/cesbit/pyleri (×1): the model's name 'Pyleri' is **in the Inbox only: still rejected in play**: Pyleri is a Python library that generates parsers from grammar definitions.
+- https://github.com/erikrose/parsimonious (×1): **to the Inbox** as Parsimonious (leak): Parsimonious is a Python PEG parser library that builds parsers from grammar notation.
+- https://github.com/lark-parser/lark (×1): the model's name 'Lark' is already in the bank: Lark is a Python parsing toolkit that generates parsers from EBNF-style grammars.
+- https://github.com/neogeny/TatSu (×1): the model's name 'TatSu' is already in the bank: TatSu is a Python parser generator that compiles EBNF-like grammars into parsers.
+- https://github.com/pyparsing/pyparsing (×1): **to the Inbox** as PyParsing (leak): PyParsing is a Python library that builds parsers from grammar expressions, though the grammar is written in code.
+- https://github.com/r1chardj0n3s/parse (×1): not an answer: The parse library extracts values from strings using format-like patterns and does not generate parsers from a grammar.
+- https://github.com/textX/Arpeggio (×1): the model's name 'Arpeggio' is **in the Inbox only: still rejected in play**: Arpeggio is a Python PEG parser library that builds parsers from grammar rules.
+- https://github.com/textX/textX (×1): the model's name 'textX' is already in the bank: textX is a Python meta-language that generates parsers from grammar definitions.
+- https://github.com/waxeye-org/waxeye (×1): the model's name 'Waxeye' is already in the bank: Waxeye is a PEG parser generator that produces parsers in several languages from grammar files.
+- https://github.com/we-like-parsers/pegen (×1): the model's name 'Pegen' is already in the bank: Pegen is the PEG parser generator used to build CPython's parser from a grammar file.
+- https://parsley.readthedocs.io/en/latest/ (×1): **to the Inbox** as Parsley (race): Parsley is a Python parser generator library that builds parsers from PEG-style grammars.
+- https://pypi.org/project/lrparsing/ (×1): **to the Inbox** as lrparsing (race): lrparsing is a Python package that generates LR parsers from grammar definitions.
+- https://pypi.org/project/regex/ (×1): not an answer: The regex package is a regular expression engine, not a parser generator.
+- https://sly.readthedocs.io/en/latest/sly.html#sly-overview (×1): the model's name 'SLY' is already in the bank: SLY is a Python implementation of lex and yacc that builds lexers and parsers from specifications.
+- improve this article (×1): not an answer: This is wiki page text, not the name of a tool.
+- intellij-plugin-v4 (×1): **to the Inbox** as ANTLR v4 IntelliJ plugin (heisenbug): The IntelliJ plugin for ANTLR v4 generates parsers from ANTLR grammars inside the IDE.
+- lalr-parser-generator (×1): not an answer: This is a generic description of a class of tools, not a named instance.
+- language-recognition (×1): not an answer: This is a generic phrase, not a named parser generator.
+- lexer generators (×1): not an answer: This is a generic category of tools, not a named instance.
+- lrparsing (×1): already added to the Inbox earlier in this run: lrparsing is a Python package that generates LR parsers from grammar definitions.
+- lrparsing_ (×1): already added to the Inbox earlier in this run: This is the lrparsing package name with a stray trailing underscore.
+- mathematical-parser (×1): not an answer: This is a generic description, not a named parser generator.
+- more citations (×1): not an answer: This is wiki page text, not the name of a tool.
+- nez [ 37 ] (×1): not an answer: This is pasted page text with a citation marker, not a clean tool name.
+- nondeterministic finite automaton (×1): not an answer: A theoretical automaton model, not a named parser generator.
+- packrat parsing paper (×1): not an answer: Refers to a paper and a technique, not a named tool that generates parsers.
+- parser generators (×1): not an answer: A generic category, not a named tool.
+- parser-combinators (×1): not an answer: A technique, not a named tool.
+- parser-generator (×1): not an answer: A generic category, not a named tool.
+- parsiminious (×1): the model's name 'Parsimonious' is **in the Inbox only: still rejected in play**: Misspelling of Parsimonious, a Python PEG library that builds parsers from grammar definitions.
+- parsimonious_ (×1): already added to the Inbox earlier in this run: Probably Parsimonious with a stray underscore, but it could be a module or path fragment.
+- parsimonious_/ (×1): already added to the Inbox earlier in this run: Looks like a path fragment containing Parsimonious; unclear whether it is meant as the tool.
+- parsing expression grammars (×1): not an answer: A formalism, not a named tool.
+- parsing-expression-grammars (×1): not an answer: A formalism, not a named tool.
+- pattern-matching (×1): not an answer: A general concept, not a named tool.
+- peg-parser (×1): not an answer: A generic description of a PEG parser, not a specific named tool.
+- peg.rkt (×1): **to the Inbox** (judge unsure) as peg.rkt (heisenbug): Filename that may refer to a Racket PEG module, but I cannot confirm it as a named parser generator.
+- peg/leg (×1): **to the Inbox** as peg/leg (heisenbug): Ian Piumarta's peg/leg, a recursive-descent parser generator for C.
+- poetry.lock (×1): not an answer: A lockfile for Poetry, a dependency manager, not a parser generator.
+- programming-language (×1): not an answer: A generic category, not a named tool.
+- public domain (×1): not an answer: A licensing term, not a tool.
+- pyparsing (×1): already added to the Inbox earlier in this run: A Python library that builds parsers from grammars written in code; it is usually grouped with parser generators and combinator libraries.
+- pyproject.toml (×1): not an answer: A Python project configuration file, not a parser generator.
+- racc [ 28 ] (×1): not an answer: Contains a citation marker pasted from page text, so it is not a clean answer even though Racc is a real Ruby parser generator.
+- reactive-programming (×1): not an answer: A programming paradigm, not a parser generator.
+- recursive-descent-parser (×1): not an answer: A parsing technique, not a named tool.
+- refactoring-tools (×1): not an answer: A generic category of developer tools, not a parser generator.
+- regular expression (×1): not an answer: A pattern notation, not a parser generator.
+- regular grammar (×1): not an answer: A class of formal grammar, not a named tool.
+- regular-expressions (×1): not an answer: A notation for patterns, not a named parser generator.
+- relational-algebra (×1): not an answer: A formal query-model concept, not a parser generator.
+- reverse-engineering (×1): not an answer: A general activity, not a named tool.
+- semantic-analysis (×1): not an answer: A compiler phase, not a named tool.
+- source-to-source (×1): not an answer: A category of translation, not a named parser generator.
+- standard-library (×1): not an answer: A generic term, not a parser generator.
+- syntax-parser (×1): not an answer: A generic description of a component, not a named tool.
+- syntax-parsing (×1): not an answer: A process, not a named tool.
+- template-language (×1): not an answer: A category of text-generation language, not a parser generator.
+- the LPeg pattern-matching library (×1): the model's name 'LPeg' is **in the Inbox only: still rejected in play**: A Lua library that builds parsers from parsing expression grammars, documented by Ierusalimschy (2008).
+- the Wikipedia entry on PEGs (×1): not an answer: Page text about parsing expression grammars, not a tool.
+- vembyr (×1): **to the Inbox** (judge unsure) as vembyr (heisenbug): I do not recognise this as a parser generator, so it needs review.
+- x86 assembly language (×1): not an answer: A machine-level language, not a parser generator.
+- xnuinside (×1): not an answer: A developer handle, not a tool.
+- xtc (×1): **to the Inbox** (judge unsure) as xtc (heisenbug): A compiler toolkit from NYU that bundles the Rats! parser generator, but I cannot confirm that xtc itself is a parser generator.
+- yapp [ 15 ] (×1): the model's name 'Yapps' is already in the bank: Yapps (Yet Another Python Parser System) is a real Python parser generator; the bracketed citation marker is page-text residue.

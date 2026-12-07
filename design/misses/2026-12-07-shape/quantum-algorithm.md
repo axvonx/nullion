@@ -1,0 +1,1092 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## quantum-algorithm · Name a quantum algorithm
+- A Classification table · ×1
+- AA Amplitude Amplification · ×1
+- AA [ 34 ] · ×1
+- ACM SIGACT News · ×1
+- ACM Transactions on Algorithms · ×1
+- ACM Transactions on Quantum Computing · ×1
+- AMS · ×1
+- Abelian Hidden Subgroup · ×1
+- Abelian hidden subgroup · ×1
+- Abelian hidden subgroup problem · ×1
+- About · ×1
+- Abstract · ×1
+- Accessibility · ×1
+- Acknowledgments · ×1
+- Adiabatic Algorithms · ×1
+- Advances in Cryptology · ×1
+- Advances in Neural Information Processing Systems · ×1
+- Alejandro Pozas-Kerstjens · ×1
+- Alessandro Cosentino · ×1
+- Alexis Fimeyer · ×1
+- Algebra · ×1
+- Algebraic & Number Theoretic · ×1
+- Algebraically Structured Lattice Problems · ×1
+- Algo. Algorithm · ×1
+- Algorithmica · ×1
+- Algorithms · ×1
+- Algorithms: · ×1
+- Andrew Childs · ×1
+- Andriyan Suksmono · ×1
+- Annals of Mathematics · ×1
+- Approximation and Simulation · ×1
+- Aram Harrow · ×1
+- Armando Bellante · ×1
+- BS Boson Sampling · ×1
+- BS [ 56 ] · ×1
+- Back to Abstract · ×1
+- Bacon and van Dam · ×1
+- Barry Sanders · ×1
+- Benjamin Tokgöz · ×1
+- Bernstein–Vazirani and Goldreich–Levin · ×1
+- Block Encoding [ 49 ] · ×1
+- Cedric Lin · ×1
+- Charles Greathouse · ×1
+- Chicago Journal of Theoretical Computer Science · ×1
+- Childs · ×1
+- Childs and van Dam · ×1
+- Cirq · ×1
+- Class Group · ×1
+- Classiq · ×1
+- Communications Physics · ×1
+- Communications in Mathematical Physics · ×1
+- Computational Complexity · ×1
+- Computing the Principal Eigenvector · ×1
+- Contact · ×1
+- Convex Optimization · ×1
+- Copyright · ×1
+- Corrected arXiv version · ×1
+- Correction · ×1
+- Cryptology ePrint Archive · ×1
+- Dalzell et al · ×1
+- Dan Boneh · ×1
+- Daniel Lidar · ×1
+- David Cornwell · ×1
+- Designs · ×1
+- Diego Garcia Martin · ×1
+- Disclaimer · ×1
+- Divide-and-Conquer Algorithms · ×1
+- Donny Greenberg · ×1
+- Dorit Aharonov · ×1
+- Download PDF · ×1
+- Eduin H. Serna · ×1
+- Electronic Colloquium on Computational Complexity · ×1
+- Environmental Policy Statement · ×1
+- Erratum · ×1
+- EuDML · ×1
+- F 2 · ×1
+- Final_table.pdf · ×1
+- Formula Evaluation · ×1
+- Forum of Mathematics · ×1
+- Frameworks for Quantum Algorithms · ×1
+- Francisca Góis · ×1
+- Français · ×1
+- Freedom of Information Act · ×1
+- French · ×1
+- Full text · ×1
+- GBS Gaussian Boson Sampling · ×1
+- Geometric Science of Information · ×1
+- Geordie Rose · ×1
+- Gradient Estimation · ×1
+- Gradient Estimation and Learning Polynomials · ×1
+- HHL Harrow-Hassidim-Lloyd · ×1
+- HSs [ 46 · ×1
+- Hamiltonian simulation · ×1
+- Hidden Nonlinear Structures · ×1
+- IACR Transactions on Symmetric Cryptology · ×1
+- IACR ePrint 2019/215 · ×1
+- IACR ePrint 2019/234 · ×1
+- IACR ePrint 2020/1081 · ×1
+- IACR ePrint 2024/555 · ×1
+- IACR ePrint 2026/1591 · ×1
+- IACR ePrint 2026/1693 · ×1
+- IACR ePrint Archive Report 2017/1122 · ×1
+- IACR eprint 2011/474 · ×1
+- IEEE Transactions on Information Theory · ×1
+- IEEE Xplore · ×1
+- Igor Shparlinski · ×1
+- Information Processing Letters · ×1
+- Jack Hidary · ×1
+- Japanese · ×1
+- Jeremy Singer · ×1
+- Jeremy Wright · ×1
+- José Ignacio Espinoza Camacho · ×1
+- Journal of Computer and System Sciences · ×1
+- Journal of High Energy Physics · ×1
+- Journal of Machine Learning Research · ×1
+- Journal of Mathematical Cryptology · ×1
+- Journal of Mathematical Physics · ×1
+- Journal of Physics A · ×1
+- Journal of the ACM · ×1
+- Juani Bermejo-Vega · ×1
+- Kane QC · ×1
+- Keith Britt · ×1
+- Kevin Lui · ×1
+- Kunal Marwaha · ×1
+- L A T E xml · ×1
+- LCU Linear Combination of Unitaries · ×1
+- Lattice Problems by Filtering · ×1
+- Lean formalization · ×1
+- License · ×1
+- Linear Systems · ×1
+- Lov Grover · ×1
+- Luis Kowada · ×1
+- Machine Learning · ×1
+- Marek Gluza · ×1
+- Martin Ekerå · ×1
+- Martin Larocca · ×1
+- Martin Schwarz · ×1
+- Mathematics of Computation · ×1
+- Montanaro · ×1
+- Mosca · ×1
+- NIST Information Quality Standards · ×1
+- NMR QC · ×1
+- Nature · ×1
+- Nature Communications · ×1
+- Nature Physics · ×1
+- New Journal of Physics · ×1
+- Nicola Vitucci · ×1
+- Nielsen and Chuang · ×1
+- Nikhil Vyas · ×1
+- No Fear Act Policy · ×1
+- Numpy · ×1
+- Operational Status · ×1
+- Optimization · ×1
+- Optimization & Numerics · ×1
+- Oracles · ×1
+- Oracular · ×1
+- PDF · ×1
+- PQC Pro · ×1
+- PRX Quantum · ×1
+- Papers · ×1
+- Pattern matching · ×1
+- PennyLane · ×1
+- Phys. Rev. A · ×1
+- Phys. Rev. Research · ×1
+- Physical Review A · ×1
+- Physical Review D · ×1
+- Physical Review Letters · ×1
+- Physical Review Research · ×1
+- Physical Review X · ×1
+- Popular Primitives · ×1
+- Post-Quantum Cryptography · ×1
+- Preprint · ×1
+- Preskill · ×1
+- Principal Component Analysis and Recommendation Systems · ×1
+- Principal Ideal · ×1
+- Privacy · ×1
+- Privacy policy / security notice / accessibility statement · ×1
+- Proceedings of APPROX/RANDOM 2015 · ×1
+- Proceedings of ISAAC 2020 · ×1
+- Proceedings of PQCrypto 2017 · ×1
+- Proceedings of SODA 2024 · ×1
+- Proceedings of Workshop on Quantum and Classical Complexity · ×1
+- Proceedings of the National Academy of Sciences · ×1
+- Properties of Probability Distributions · ×1
+- Q. Quantum · ×1
+- QA Q. Adiabatic · ×1
+- QA [ 37 ] · ×1
+- QAE Q. Amplitude Estimation · ×1
+- QAOA Q. Approximate Optimization Algo · ×1
+- QFT Q. Fourier Transform · ×1
+- QFT [ 31 ] · ×1
+- QITE Q. Imaginary-Time Evolution · ×1
+- QPE Q. Phase Estimation · ×1
+- QSDP Q. Semi-Definite Programming · ×1
+- QSP Q. Signal Processing · ×1
+- QSVD Q. Singular-Value Decomposition · ×1
+- QSVT Q. Singular-Value Transformation · ×1
+- QUBO Quadratic Unconstrained Binary uuuuu Optimization · ×1
+- Qibo · ×1
+- Qrisp · ×1
+- Qrisp/Pennylane · ×1
+- Quantum · ×1
+- Quantum Chaos and Dynamical Correlations · ×1
+- Quantum Computer Algorithms · ×1
+- Quantum Cryptanalysis · ×1
+- Quantum Field Theory Simulation · ×1
+- Quantum Information & Computation · ×1
+- Quantum Information Processing · ×1
+- Quantum Information and Computation · ×1
+- Quantum information processing in continuous time · ×1
+- Quartic Reader · ×1
+- Regression and Data Fitting · ×1
+- Rich Schroeppel · ×1
+- Robin Kothari · ×1
+- Rosetta · ×1
+- SIAM Journal on Computing · ×1
+- STACS 2002 · ×1
+- Sarah Kaiser · ×1
+- Science Advances · ×1
+- Scientific Reports · ×1
+- Search · ×1
+- Searching · ×1
+- Selected Areas in Cryptography · ×1
+- Semidefinite Programming · ×1
+- Seongbin Park · ×1
+- Shelby Kimmel · ×1
+- Simulating Quantum Hamiltonian Dynamics · ×1
+- Simulation · ×1
+- Skip to main content · ×1
+- Spatial Search and Quantum Walks · ×1
+- Springer · ×1
+- Srinivasa Prasannaa V · ×1
+- Stacey Jeffery · ×1
+- String Compression and Edit Distance · ×1
+- Subscribe · ×1
+- Substring and String Rotation Problems · ×1
+- Swap Test [ 59 ] · ×1
+- T 1 · ×1
+- T 2 · ×1
+- Tensor Principal Component Analysis and Planted Inference · ×1
+- The Journal of Chemical Physics · ×1
+- Theory of Computing · ×1
+- Theory of Computing Systems · ×1
+- Tim Stevens · ×1
+- Timothy Chase · ×1
+- Topological Data Analysis · ×1
+- Uses · ×1
+- VQE Variational Q. Eigensolver · ×1
+- VQE [ 40 ] · ×1
+- Vincent Danos · ×1
+- Vincenzo Savona · ×1
+- Vladimir Korepin · ×1
+- Why HTML? · ×1
+- Wikipedia article · ×1
+- Will Cook · ×1
+- Wim van Dam · ×1
+- Xiang Li · ×1
+- Xujie Song · ×1
+- Yann Tal · ×1
+- Yansong Feng · ×1
+- Yi-Kai Liu · ×1
+- Yuan Su · ×1
+- Zafer Gedik · ×1
+- Zoo · ×1
+- abelian · ×1
+- acknowledged · ×1
+- adiabatic algorithms · ×1
+- algorithm · ×1
+- algorithms · ×1
+- amplifier · ×1
+- ansatz state · ×1
+- arXiv:0704.2988 · ×1
+- arXiv:0704.3628 · ×1
+- arXiv:0705.1180 · ×1
+- arXiv:0705.2784 · ×1
+- arXiv:0706.1219 · ×1
+- arXiv:0707.1260 · ×1
+- arXiv:0707.2831 · ×1
+- arXiv:0707.3479 · ×1
+- arXiv:0708.2584 · ×1
+- arXiv:0708.3396 · ×1
+- arXiv:0710.2630 · ×1
+- arXiv:0710.5794 · ×1
+- arXiv:0712.1008 · ×1
+- arXiv:0801.0497 · ×1
+- arXiv:0801.2986 · ×1
+- arXiv:0801.4833 · ×1
+- arXiv:0804.1109 · ×1
+- arXiv:0804.1571 · ×1
+- arXiv:0805.0007 · ×1
+- arXiv:0805.0040 · ×1
+- arXiv:0805.1214 · ×1
+- arXiv:0807.1412 · ×1
+- arXiv:0809.0847 · ×1
+- arXiv:0809.2307 · ×1
+- arXiv:0809.2445 · ×1
+- arXiv:0810.4968 · ×1
+- arXiv:0811.0416 · ×1
+- arXiv:0811.0562 · ×1
+- arXiv:0811.0596 · ×1
+- arXiv:0811.3171 · ×1
+- arXiv:0811.3208 · ×1
+- arXiv:0812.4423 · ×1
+- arXiv:0904.2759 · ×1
+- arXiv:0905.2199 · ×1
+- arXiv:0907.0854 · ×1
+- arXiv:0907.1622 · ×1
+- arXiv:0907.1623 · ×1
+- arXiv:0907.3920 · ×1
+- arXiv:0908.0022 · ×1
+- arXiv:0908.1921 · ×1
+- arXiv:0908.3066 · ×1
+- arXiv:0909.4766 · ×1
+- arXiv:0911.0996 · ×1
+- arXiv:0911.3635 · ×1
+- arXiv:0911.4724 · ×1
+- arXiv:0912.0583 · ×1
+- arXiv:0912.0746 · ×1
+- arXiv:0912.4807 · ×1
+- arXiv:1001.0608 · ×1
+- arXiv:1001.3855 · ×1
+- arXiv:1002.2419 · ×1
+- arXiv:1003.0923 · ×1
+- arXiv:1005.1601 · ×1
+- arXiv:1009.0416 · ×1
+- arXiv:1010.0009 · ×1
+- arXiv:1010.2745 · ×1
+- arXiv:1010.3654 · ×1
+- arXiv:1010.4458 · ×1
+- arXiv:1011.1443 · ×1
+- arXiv:1011.3245 · ×1
+- arXiv:1012.3174 · ×1
+- arXiv:1012.4019 · ×1
+- arXiv:1101.0796 · ×1
+- arXiv:1101.0797 · ×1
+- arXiv:1102.1360 · ×1
+- arXiv:1102.2389 · ×1
+- arXiv:1103.0842 · ×1
+- arXiv:1103.1345 · ×1
+- arXiv:1103.3017 · ×1
+- arXiv:1104.1410 · ×1
+- arXiv:1105.3310 · ×1
+- arXiv:1105.3986 · ×1
+- arXiv:1105.4024 · ×1
+- arXiv:1106.0739 · ×1
+- arXiv:1108.3022 · ×1
+- arXiv:1109.0325 · ×1
+- arXiv:1109.5135 · ×1
+- arXiv:1110.2494 · ×1
+- arXiv:1111.1462 · ×1
+- arXiv:1111.3633 · ×1
+- arXiv:1112.0548 · ×1
+- arXiv:1112.3333 · ×1
+- arXiv:1112.4833 · ×1
+- arXiv:1112.5855 · ×1
+- arXiv:1202.5822 · ×1
+- arXiv:1203.2603 · ×1
+- arXiv:1204.1527 · ×1
+- arXiv:1204.2318 · ×1
+- arXiv:1204.5242 · ×1
+- arXiv:1205.1534 · ×1
+- arXiv:1206.6528 · ×1
+- arXiv:1207.2485 · ×1
+- arXiv:1208.3757 · ×1
+- arXiv:1210.1014 · ×1
+- arXiv:1210.1148 · ×1
+- arXiv:1210.1199 · ×1
+- arXiv:1210.1550 · ×1
+- arXiv:1211.4050 · ×1
+- arXiv:1301.2340 · ×1
+- arXiv:1301.6176 · ×1
+- arXiv:1302.7316 · ×1
+- arXiv:1304.5773 · ×1
+- arXiv:1305.1021 · ×1
+- arXiv:1305.1327 · ×1
+- arXiv:1305.1543 · ×1
+- arXiv:1306.1147 · ×1
+- arXiv:1306.2301 · ×1
+- arXiv:1307.0401 · ×1
+- arXiv:1307.0411 · ×1
+- arXiv:1307.0471 · ×1
+- arXiv:1307.3595 · ×1
+- arXiv:1308.1415 · ×1
+- arXiv:1308.5424 · ×1
+- arXiv:1309.7713 · ×1
+- arXiv:1310.3898 · ×1
+- arXiv:1310.4127 · ×1
+- arXiv:1310.6238 · ×1
+- arXiv:1310.7766 · ×1
+- arXiv:1310.7903 · ×1
+- arXiv:1311.1851 · ×1
+- arXiv:1311.6474 · ×1
+- arXiv:1311.6777 · ×1
+- arXiv:1312.1414 · ×1
+- arXiv:1312.2579 · ×1
+- arXiv:1401.2142 · ×1
+- arXiv:1401.2430 · ×1
+- arXiv:1401.4997 · ×1
+- arXiv:1402.0660 · ×1
+- arXiv:1402.7359 · ×1
+- arXiv:1403.1539 · ×1
+- arXiv:1403.2228 · ×1
+- arXiv:1403.2975 · ×1
+- arXiv:1403.5861 · ×1
+- arXiv:1404.7115 · ×1
+- arXiv:1405.7479 · ×1
+- arXiv:1405.7552 · ×1
+- arXiv:1406.0190 · ×1
+- arXiv:1407.0085 · ×1
+- arXiv:1408.1816 · ×1
+- arXiv:1408.3106 · ×1
+- arXiv:1409.3435 · ×1
+- arXiv:1409.5876 · ×1
+- arXiv:1410.1434 · ×1
+- arXiv:1411.4028 · ×1
+- arXiv:1411.5729 · ×1
+- arXiv:1412.0750 · ×1
+- arXiv:1412.3489 · ×1
+- arXiv:1412.4687 · ×1
+- arXiv:1412.6062 · ×1
+- arXiv:1501.01715 · ×1
+- arXiv:1501.07071 · ×1
+- arXiv:1503.06319 · ×1
+- arXiv:1503.08121 · ×1
+- arXiv:1504.06987 · ×1
+- arXiv:1505.00113 · ×1
+- arXiv:1505.03424 · ×1
+- arXiv:1505.06552 · ×1
+- arXiv:1507.00432 · ×1
+- arXiv:1507.03126 · ×1
+- arXiv:1508.00570 · ×1
+- arXiv:1508.01327 · ×1
+- arXiv:1509.02374 · ×1
+- arXiv:1509.05806 · ×1
+- arXiv:1509.09271 · ×1
+- arXiv:1510.05836 · ×1
+- arXiv:1510.07825 · ×1
+- arXiv:1511.01937 · ×1
+- arXiv:1511.02235 · ×1
+- arXiv:1511.02306 · ×1
+- arXiv:1511.04385 · ×1
+- arXiv:1512.00859 · ×1
+- arXiv:1512.03416 · ×1
+- arXiv:1512.03929 · ×1
+- arXiv:1512.04965 · ×1
+- arXiv:1512.05903 · ×1
+- arXiv:1601.01744 · ×1
+- arXiv:1601.02036 · ×1
+- arXiv:1601.04212 · ×1
+- arXiv:1601.07823 · ×1
+- arXiv:1602.04799 · ×1
+- arXiv:1602.06271 · ×1
+- arXiv:1602.07674 · ×1
+- arXiv:1603.02940 · ×1
+- arXiv:1603.06985 · ×1
+- arXiv:1603.07856 · ×1
+- arXiv:1603.08675 · ×1
+- arXiv:1603.09383 · ×1
+- arXiv:1604.01384 · ×1
+- arXiv:1605.03590 · ×1
+- arXiv:1605.05370 · ×1
+- arXiv:1606.02685 · ×1
+- arXiv:1606.03443 · ×1
+- arXiv:1606.06301 · ×1
+- arXiv:1607.00932 · ×1
+- arXiv:1607.03236 · ×1
+- arXiv:1607.06473 · ×1
+- arXiv:1607.08121 · ×1
+- arXiv:1608.02005 · ×1
+- arXiv:1608.02184 · ×1
+- arXiv:1609.05537 · ×1
+- arXiv:1609.07786 · ×1
+- arXiv:1610.00581 · ×1
+- arXiv:1610.06546 · ×1
+- arXiv:1611.05484 · ×1
+- arXiv:1611.05543 · ×1
+- arXiv:1611.06999 · ×1
+- arXiv:1611.08104 · ×1
+- arXiv:1611.09347 · ×1
+- arXiv:1612.08958 · ×1
+- arXiv:1612.09512 · ×1
+- arXiv:1701.03684 · ×1
+- arXiv:1701.03990 · ×1
+- arXiv:1701.06806 · ×1
+- arXiv:1703.00454 · ×1
+- arXiv:1704.04992 · ×1
+- arXiv:1704.06174 · ×1
+- arXiv:1704.06774 · ×1
+- arXiv:1705.01843 · ×1
+- arXiv:1706.06752 · ×1
+- arXiv:1710.02581 · ×1
+- arXiv:1711.00465 · ×1
+- arXiv:1711.02038 · ×1
+- arXiv:1711.02616 · ×1
+- arXiv:1711.04006 · ×1
+- arXiv:1711.05394 · ×1
+- arXiv:1711.10460 · ×1
+- arXiv:1711.11025 · ×1
+- arXiv:1711.11336 · ×1
+- arXiv:1712.00446 · ×1
+- arXiv:1712.03193 · ×1
+- arXiv:1712.06239 · ×1
+- arXiv:1801.03922 · ×1
+- arXiv:1802.03856 · ×1
+- arXiv:1802.10124 · ×1
+- arXiv:1803.00745 · ×1
+- arXiv:1803.07128 · ×1
+- arXiv:1804.11326 · ×1
+- arXiv:1805.00109 · ×1
+- arXiv:1805.00582 · ×1
+- arXiv:1805.00675 · ×1
+- arXiv:1806.01838 · ×1
+- arXiv:1806.09660 · ×1
+- arXiv:1806.11463 · ×1
+- arXiv:1807.04271 · ×1
+- arXiv:1807.05209 · ×1
+- arXiv:1807.05957 · ×1
+- arXiv:1808.10378 · ×1
+- arXiv:1809.00643 · ×1
+- arXiv:1809.01731 · ×1
+- arXiv:1809.02622 · ×1
+- arXiv:1811.00414 · ×1
+- arXiv:1812.03089 · ×1
+- arXiv:1812.03584 · ×1
+- arXiv:1812.04219 · ×1
+- arXiv:1812.07554 · ×1
+- arXiv:1901.00564 · ×1
+- arXiv:1901.00961 · ×1
+- arXiv:1901.07653 · ×1
+- arXiv:1902.00814 · ×1
+- arXiv:1902.07890 · ×1
+- arXiv:1903.07493 · ×1
+- arXiv:1903.08807 · ×1
+- arXiv:1904.03180 · ×1
+- arXiv:1905.09749 · ×1
+- arXiv:1906.07115 · ×1
+- arXiv:1906.11213 · ×1
+- arXiv:1907.09418 · ×1
+- arXiv:1907.12724 · ×1
+- arXiv:1908.03903 · ×1
+- arXiv:1908.04171 · ×1
+- arXiv:1909.04613 · ×1
+- arXiv:1909.05500 · ×1
+- arXiv:1909.13528 · ×1
+- arXiv:1910.06151 · ×1
+- arXiv:1910.09756 · ×1
+- arXiv:1911.01117 · ×1
+- arXiv:1911.07306 · ×1
+- arXiv:1912.04233 · ×1
+- arXiv:1912.06133 · ×1
+- arXiv:2002.04016 · ×1
+- arXiv:2002.07868 · ×1
+- arXiv:2002.11146 · ×1
+- arXiv:2004.06516 · ×1
+- arXiv:2004.11086 · ×1
+- arXiv:2004.13234 · ×1
+- arXiv:2005.03791 · ×1
+- arXiv:2006.02660 · ×1
+- arXiv:2007.08285 · ×1
+- arXiv:2007.14451 · ×1
+- arXiv:2008.07133 · ×1
+- arXiv:2009.07268 · ×1
+- arXiv:2010.01801 · ×1
+- arXiv:2010.02174 · ×1
+- arXiv:2010.12122 · ×1
+- arXiv:2010.12629 · ×1
+- arXiv:2011.01938 · ×1
+- arXiv:2011.02165 · ×1
+- arXiv:2011.03185 · ×1
+- arXiv:2011.06475 · ×1
+- arXiv:2011.06492 · ×1
+- arXiv:2011.06571 · ×1
+- arXiv:2011.06576 · ×1
+- arXiv:2011.08611 · ×1
+- arXiv:2011.09823 · ×1
+- arXiv:2012.00020 · ×1
+- arXiv:2012.06283 · ×1
+- arXiv:2012.09376 · ×1
+- arXiv:2101.04023 · ×1
+- arXiv:2102.12655 · ×1
+- arXiv:2105.05608 · ×1
+- arXiv:2105.10941 · ×1
+- arXiv:2105.11105 · ×1
+- arXiv:2107.00011 · ×1
+- arXiv:2108.11015 · ×1
+- arXiv:2109.02115 · ×1
+- arXiv:2109.14214 · ×1
+- arXiv:2110.05708 · ×1
+- arXiv:2110.06942 · ×1
+- arXiv:2110.09696 · ×1
+- arXiv:2110.13086 · ×1
+- arXiv:2110.14206 · ×1
+- arXiv:2110.15587v2 · ×1
+- arXiv:2111.00405 · ×1
+- arXiv:2111.00433 · ×1
+- arXiv:2111.08152 · ×1
+- arXiv:2111.09787 · ×1
+- arXiv:2111.11139 · ×1
+- arXiv:2112.08451 · ×1
+- arXiv:2201.05674 · ×1
+- arXiv:2201.13450 · ×1
+- arXiv:2202.01054 · ×1
+- arXiv:2202.12965 · ×1
+- arXiv:2203.08882 · ×1
+- arXiv:2204.02063 · ×1
+- arXiv:2205.01141 · ×1
+- arXiv:2205.14023 · ×1
+- arXiv:2206.11772 · ×1
+- arXiv:2206.14736 · ×1
+- arXiv:2207.08643 · ×1
+- arXiv:2208.06909 · ×1
+- arXiv:2208.07544 · ×1
+- arXiv:2208.11060 · ×1
+- arXiv:2208.13492 · ×1
+- arXiv:2209.05048 · ×1
+- arXiv:2209.12887 · ×1
+- arXiv:2209.13581 · ×1
+- arXiv:2210.06419 · ×1
+- arXiv:2210.06539 · ×1
+- arXiv:2210.14936 · ×1
+- arXiv:2211.15945 · ×1
+- arXiv:2212.01513 · ×1
+- arXiv:2212.09328 · ×1
+- arXiv:2212.14030 · ×1
+- arXiv:2212.14781 · ×1
+- arXiv:2301.03763 · ×1
+- arXiv:2302.03394 · ×1
+- arXiv:2302.10796 · ×1
+- arXiv:2302.11454 · ×1
+- arXiv:2303.01029 · ×1
+- arXiv:2303.01471 · ×1
+- arXiv:2303.01492 · ×1
+- arXiv:2303.13012 · ×1
+- arXiv:2303.18224 · ×1
+- arXiv:2304.04932 · ×1
+- arXiv:2306.00061 · ×1
+- arXiv:2306.02826 · ×1
+- arXiv:2307.08851 · ×1
+- arXiv:2308.01582 · ×1
+- arXiv:2308.02342 · ×1
+- arXiv:2308.07956 · ×1
+- arXiv:2308.09701 · ×1
+- arXiv:2309.16596 · ×1
+- arXiv:2310.20651 · ×1
+- arXiv:2311.00811 · ×1
+- arXiv:2311.01793 · ×1
+- arXiv:2311.03215 · ×1
+- arXiv:2311.09207 · ×1
+- arXiv:2311.16401 · ×1
+- arXiv:2312.03057 · ×1
+- arXiv:2312.05371 · ×1
+- arXiv:2312.08867 · ×1
+- arXiv:2401.06240 · ×1
+- arXiv:2401.08355 · ×1
+- arXiv:2401.17255 · ×1
+- arXiv:2402.10362 · ×1
+- arXiv:2402.18714 · ×1
+- arXiv:2403.09187 · ×1
+- arXiv:2404.15407 · ×1
+- arXiv:2405.02027 · ×1
+- arXiv:2405.10416 · ×1
+- arXiv:2405.14765 · ×1
+- arXiv:2406.16023 · ×1
+- arXiv:2406.19378 · ×1
+- arXiv:2407.03833 · ×1
+- arXiv:2407.06290 · ×1
+- arXiv:2407.17649 · ×1
+- arXiv:2407.21775 · ×1
+- arXiv:2408.03987 · ×1
+- arXiv:2408.08292 · ×1
+- arXiv:2408.16934 · ×1
+- arXiv:2409.04550 · ×1
+- arXiv:2410.06808 · ×1
+- arXiv:2410.21258 · ×1
+- arXiv:2411.05208 · ×1
+- arXiv:2411.12553 · ×1
+- arXiv:2411.13161 · ×1
+- arXiv:2412.04554 · ×1
+- arXiv:2501.12378 · ×1
+- arXiv:2502.05094 · ×1
+- arXiv:2502.20253 · ×1
+- arXiv:2503.12789 · ×1
+- arXiv:2504.01065 · ×1
+- arXiv:2504.01077 · ×1
+- arXiv:2504.02115 · ×1
+- arXiv:2504.06376 · ×1
+- arXiv:2504.11049 · ×1
+- arXiv:2505.01763 · ×1
+- arXiv:2505.03111 · ×1
+- arXiv:2505.07929 · ×1
+- arXiv:2505.22405 · ×1
+- arXiv:2508.09422 · ×1
+- arXiv:2509.00913 · ×1
+- arXiv:2509.19966 · ×1
+- arXiv:2509.24757 · ×1
+- arXiv:2509.24796 · ×1
+- arXiv:2510.03061 · ×1
+- arXiv:2510.04973 · ×1
+- arXiv:2510.05588 · ×1
+- arXiv:2510.06097 · ×1
+- arXiv:2510.06603 · ×1
+- arXiv:2510.07273 · ×1
+- arXiv:2510.07298 · ×1
+- arXiv:2510.07913 · ×1
+- arXiv:2510.08494 · ×1
+- arXiv:2510.20745 · ×1
+- arXiv:2602.08120 · ×1
+- arXiv:2602.10366 · ×1
+- arXiv:2606.06287 · ×1
+- arXiv:2607.29453 · ×1
+- arXiv:2610.42069 · ×1
+- arXiv:2611.09773 · ×1
+- arXiv:2611.12795 · ×1
+- arXiv:2611.24640 · ×1
+- arXiv:2611.41799 · ×1
+- arXiv:cond-mat/0012334 · ×1
+- arXiv:cond-mat/9804280 · ×1
+- arXiv:cs/0101004 · ×1
+- arXiv:cs/0304005 · ×1
+- arXiv:cs/0703129 · ×1
+- arXiv:math/0411623 · ×1
+- arXiv:quant-ph/0001108 · ×1
+- arXiv:quant-ph/0005055 · ×1
+- arXiv:quant-ph/0007016 · ×1
+- arXiv:quant-ph/0008059 · ×1
+- arXiv:quant-ph/0008124 · ×1
+- arXiv:quant-ph/0010077 · ×1
+- arXiv:quant-ph/0011023 · ×1
+- arXiv:quant-ph/0011049 · ×1
+- arXiv:quant-ph/0011065v2 · ×1
+- arXiv:quant-ph/0011067 · ×1
+- arXiv:quant-ph/0102014 · ×1
+- arXiv:quant-ph/0102078 · ×1
+- arXiv:quant-ph/0104129 · ×1
+- arXiv:quant-ph/0107015 · ×1
+- arXiv:quant-ph/0108095 · ×1
+- arXiv:quant-ph/0108110 · ×1
+- arXiv:quant-ph/0201031 · ×1
+- arXiv:quant-ph/0201117 · ×1
+- arXiv:quant-ph/0206003 · ×1
+- arXiv:quant-ph/0207131 · ×1
+- arXiv:quant-ph/0208135 · ×1
+- arXiv:quant-ph/0209131 · ×1
+- arXiv:quant-ph/0211091 · ×1
+- arXiv:quant-ph/0211124 · ×1
+- arXiv:quant-ph/0211140 · ×1
+- arXiv:quant-ph/0301023 · ×1
+- arXiv:quant-ph/0301141 · ×1
+- arXiv:quant-ph/0302112 · ×1
+- arXiv:quant-ph/0303041 · ×1
+- arXiv:quant-ph/0303131 · ×1
+- arXiv:quant-ph/0303169 · ×1
+- arXiv:quant-ph/0304052 · ×1
+- arXiv:quant-ph/0306054 · ×1
+- arXiv:quant-ph/0308164 · ×1
+- arXiv:quant-ph/0309059 · ×1
+- arXiv:quant-ph/0309064 · ×1
+- arXiv:quant-ph/0310038 · ×1
+- arXiv:quant-ph/0310134 · ×1
+- arXiv:quant-ph/0311001 · ×1
+- arXiv:quant-ph/0311038 · ×1
+- arXiv:quant-ph/0401053 · ×1
+- arXiv:quant-ph/0401083 · ×1
+- arXiv:quant-ph/0401091 · ×1
+- arXiv:quant-ph/0402107 · ×1
+- arXiv:quant-ph/0405081 · ×1
+- arXiv:quant-ph/0405098 · ×1
+- arXiv:quant-ph/0405146 · ×1
+- arXiv:quant-ph/0406151 · ×1
+- arXiv:quant-ph/0409035 · ×1
+- arXiv:quant-ph/0411037 · ×1
+- arXiv:quant-ph/0412033 · ×1
+- arXiv:quant-ph/0501096 · ×1
+- arXiv:quant-ph/0503205 · ×1
+- arXiv:quant-ph/0504012 · ×1
+- arXiv:quant-ph/0504083 · ×1
+- arXiv:quant-ph/0505007 · ×1
+- arXiv:quant-ph/0506265 · ×1
+- arXiv:quant-ph/0507190 · ×1
+- arXiv:quant-ph/0507193 · ×1
+- arXiv:quant-ph/0508139 · ×1
+- arXiv:quant-ph/0508205 · ×1
+- arXiv:quant-ph/0509206 · ×1
+- arXiv:quant-ph/0510027 · ×1
+- arXiv:quant-ph/0511096 · ×1
+- arXiv:quant-ph/0512159 · ×1
+- arXiv:quant-ph/0601001 · ×1
+- arXiv:quant-ph/0603069 · ×1
+- arXiv:quant-ph/0603175 · ×1
+- arXiv:quant-ph/0604172 · ×1
+- arXiv:quant-ph/0604193 · ×1
+- arXiv:quant-ph/0605181 · ×1
+- arXiv:quant-ph/0606114 · ×1
+- arXiv:quant-ph/0606140 · ×1
+- arXiv:quant-ph/0606229 · ×1
+- arXiv:quant-ph/0608026 · ×1
+- arXiv:quant-ph/0608161 · ×1
+- arXiv:quant-ph/0610235 · ×1
+- arXiv:quant-ph/0612101 · ×1
+- arXiv:quant-ph/0701235 · ×1
+- arXiv:quant-ph/0702008 · ×1
+- arXiv:quant-ph/0702144 · ×1
+- arXiv:quant-ph/0702160 · ×1
+- arXiv:quant-ph/0702241 · ×1
+- arXiv:quant-ph/0703015 · ×1
+- arXiv:quant-ph/0703023 · ×1
+- arXiv:quant-ph/0703037 · ×1
+- arXiv:quant-ph/0703223 · ×1
+- arXiv:quant-ph/0703231 · ×1
+- arXiv:quant-ph/9508005 · ×1
+- arXiv:quant-ph/9508027 · ×1
+- arXiv:quant-ph/9603026 · ×1
+- arXiv:quant-ph/9603028 · ×1
+- arXiv:quant-ph/9605043 · ×1
+- arXiv:quant-ph/9607014 · ×1
+- arXiv:quant-ph/9701001 · ×1
+- arXiv:quant-ph/9701019 · ×1
+- arXiv:quant-ph/9703054 · ×1
+- arXiv:quant-ph/9705002 · ×1
+- arXiv:quant-ph/9705041 · ×1
+- arXiv:quant-ph/9802049 · ×1
+- arXiv:quant-ph/9804066 · ×1
+- arXiv:quant-ph/9805082 · ×1
+- arXiv:quant-ph/9807009 · ×1
+- arXiv:quant-ph/9807027 · ×1
+- arXiv:quant-ph/9807029 · ×1
+- arXiv:quant-ph/9812070 · ×1
+- arXiv:quant-ph/9901059 · ×1
+- arXiv:quant-ph/9909094 · ×1
+- author's homepage · ×1
+- bibtex · ×1
+- black-box · ×1
+- black-box group · ×1
+- bosons · ×1
+- bus · ×1
+- category · ×1
+- channel · ×1
+- circuit · ×1
+- citation needed · ×1
+- clique · ×1
+- cloud-based · ×1
+- cluster state · ×1
+- commutative · ×1
+- computer · ×1
+- computing · ×1
+- convex optimization · ×1
+- cryptography · ×1
+- developer contributions · ×1
+- dihedral group · ×1
+- doi · ×1
+- doi:10.1007/11533719_43 · ×1
+- doi:10.1007/11809678_15 · ×1
+- doi:10.1007/3-540-44750-4_34 · ×1
+- doi:10.1007/978-3-642-38348-9_35 · ×1
+- doi:10.1007/BF02650179 · ×1
+- doi:10.1007/BF03037306 · ×1
+- doi:10.1007/BFb0054319 · ×1
+- doi:10.1007/s00145-006-0406-9 · ×1
+- doi:10.1007/s002000050134 · ×1
+- doi:10.1007/s00220-023-04638-4 · ×1
+- doi:10.1007/s002200200635 · ×1
+- doi:10.1007/s00453-016-0267-z · ×1
+- doi:10.1007/s00453-016-0273-1 · ×1
+- doi:10.1007/s10994-012-5316-5 · ×1
+- doi:10.1016/0009-2614 · ×1
+- doi:10.1016/j.ipl.2007.02.019 · ×1
+- doi:10.1016/j.ipl.2008.11.006 · ×1
+- doi:10.1016/j.jco.2003.08.019 · ×1
+- doi:10.1017/S0305004100049252 · ×1
+- doi:10.1023/A:1019868924061 · ×1
+- doi:10.1038/s41467-022-29887-0 · ×1
+- doi:10.1038/s41534-021-00369-3 · ×1
+- doi:10.1038/srep09981 · ×1
+- doi:10.1063/1.2995837 · ×1
+- doi:10.1080/13647830.2019.1626025 · ×1
+- doi:10.1088/2058-9565/ac546a · ×1
+- doi:10.1098/rspa.1985.0070 · ×1
+- doi:10.1098/rspa.1992.0167 · ×1
+- doi:10.1103/PhysRevLett.108.230506 · ×1
+- doi:10.1103/PhysRevLett.117.130501 · ×1
+- doi:10.1103/PhysRevLett.80.2473 · ×1
+- doi:10.1103/PhysRevResearch.6.013135 · ×1
+- doi:10.1137/1.9781611973099.116 · ×1
+- doi:10.1137/1.9781611974331.ch64 · ×1
+- doi:10.1137/S0097539704412910 · ×1
+- doi:10.1137/S0097539796298637 · ×1
+- doi:10.1142/S1230161223500105 · ×1
+- doi:10.1142/S1230161223500142 · ×1
+- doi:10.1145/1060590.1060660 · ×1
+- doi:10.1145/1060590.1060661 · ×1
+- doi:10.1145/1206035.1206039 · ×1
+- doi:10.1145/1273496.1273497 · ×1
+- doi:10.1145/1536414.1536425 · ×1
+- doi:10.1145/167088.167097 · ×1
+- doi:10.1145/2488608.2488720 · ×1
+- doi:10.1145/258533.258548 · ×1
+- doi:10.1145/2591796.2591860 · ×1
+- doi:10.1145/3186893 · ×1
+- doi:10.1145/335305.335392 · ×1
+- doi:10.1145/800116.803749 · ×1
+- doi:10.2514/1.J055896 · ×1
+- dynamics · ×1
+- electronics · ×1
+- entanglement-assisted · ×1
+- exponential sum · ×1
+- factoring · ×1
+- finite automata · ×1
+- fulltext · ×1
+- github · ×1
+- gnu · ×1
+- graph collision · ×1
+- graph sparsification · ×1
+- group isomorphism · ×1
+- hal-02070778 · ×1
+- here · ×1
+- http://computetube.de/#quantum · ×1
+- http://dx.doi.org/10.1007/JHEP05 · ×1
+- http://dx.doi.org/10.1007/s00220-006-0150-x · ×1
+- http://dx.doi.org/10.1007/s00220-009-0930-1 · ×1
+- http://dx.doi.org/10.1007/s11128-012-0432-5 · ×1
+- http://dx.doi.org/10.1007/s11128-019-2249-y · ×1
+- http://dx.doi.org/10.1007/s11128-019-2565-2 · ×1
+- http://dx.doi.org/10.1007/s42484-019-00001-w · ×1
+- http://dx.doi.org/10.1016/j.physletb.2023.138000 · ×1
+- http://dx.doi.org/10.1038/ncomms5213 · ×1
+- http://dx.doi.org/10.1038/nphoton.2015.153 · ×1
+- http://dx.doi.org/10.1038/nphys1157 · ×1
+- http://dx.doi.org/10.1038/s41534-021-00379-1 · ×1
+- http://dx.doi.org/10.1038/s41534-023-00705-9 · ×1
+- http://dx.doi.org/10.1038/s42254-021-00348-9 · ×1
+- http://dx.doi.org/10.1038/srep43048 · ×1
+- http://dx.doi.org/10.1088/1361-6633/ab85b8 · ×1
+- http://dx.doi.org/10.1090/conm/305/05215 · ×1
+- http://dx.doi.org/10.1093/acrefore/9780190871994.013.31 · ×1
+- http://dx.doi.org/10.1098/rspa.2015.0301 · ×1
+- http://dx.doi.org/10.1103/PhysRevA.103.032433 · ×1
+- http://dx.doi.org/10.1103/PhysRevA.81.052306 · ×1
+- http://dx.doi.org/10.1103/PhysRevA.88.063853 · ×1
+- http://dx.doi.org/10.1103/PhysRevA.98.012322 · ×1
+- http://dx.doi.org/10.1103/PhysRevA.98.032310 · ×1
+- http://dx.doi.org/10.1103/PhysRevA.99.062304 · ×1
+- http://dx.doi.org/10.1103/PhysRevD.103.034027 · ×1
+- http://dx.doi.org/10.1103/PhysRevD.49.6920 · ×1
+- http://dx.doi.org/10.1103/PhysRevE.101.022134 · ×1
+- http://dx.doi.org/10.1103/PhysRevLett.113.100502 · ×1
+- http://dx.doi.org/10.1103/PhysRevLett.118.010501 · ×1
+- http://dx.doi.org/10.1103/PhysRevLett.120.210501 · ×1
+- http://dx.doi.org/10.1103/PhysRevLett.121.030503 · ×1
+- http://dx.doi.org/10.1103/PhysRevResearch.1.033062 · ×1
+- http://dx.doi.org/10.1126/science.abb9811 · ×1
+- http://dx.doi.org/10.1137/16M1087072 · ×1
+- http://dx.doi.org/10.1137/S0097539795293172 · ×1
+- http://dx.doi.org/10.1142/S0219749921500398 · ×1
+- http://dx.doi.org/10.1145/3498331 · ×1
+- http://dx.doi.org/10.1515/spma-2020-0132 · ×1
+- http://dx.doi.org/10.26421/QIC12.1-2 · ×1
+- http://dx.doi.org/10.26421/QIC12.11-12 · ×1
+- http://dx.doi.org/10.3389/fphy.2014.00005 · ×1
+- http://www.jstor.org/stable/2033649 · ×1
+- https://api.semanticscholar.org/CorpusID:102352512 · ×1
+- https://api.semanticscholar.org/CorpusID:2700333 · ×1
+- https://api.semanticscholar.org/CorpusID:4614529 · ×1
+- https://dl.acm.org/doi/10.1145/237814.237866 · ×1
+- https://doi.org/10.1007%2F978-3-662-53008-5_8 · ×1
+- https://doi.org/10.1007%2Fbfb0055105 · ×1
+- https://doi.org/10.1007%2Fs00220-006-0150-x · ×1
+- https://doi.org/10.1007/BF02650179 · ×1
+- https://doi.org/10.1021/jz501649m · ×1
+- https://doi.org/10.1038%2Fnature23474 · ×1
+- https://doi.org/10.1038%2Fnphoton.2013.112 · ×1
+- https://doi.org/10.1038%2Fnphys3029 · ×1
+- https://doi.org/10.1038%2Fs41534-019-0130-6 · ×1
+- https://doi.org/10.1038%2Fs41567-019-0704-4 · ×1
+- https://doi.org/10.1038%2Fs41567-023-02133-0 · ×1
+- https://doi.org/10.1038%2Fs41586-023-06095-4 · ×1
+- https://doi.org/10.1038/ncomms10138 · ×1
+- https://doi.org/10.1038/s41598-021-95801-1 · ×1
+- https://doi.org/10.1038/srep00444 · ×1
+- https://doi.org/10.1103%2Fphysreva.101.062310 · ×1
+- https://doi.org/10.1103%2Fphysreva.94.022342 · ×1
+- https://doi.org/10.1103%2Fphysrevapplied.9.044036 · ×1
+- https://doi.org/10.1103%2Fphysreve.101.022134 · ×1
+- https://doi.org/10.1103%2Fphysrevlett.103.150502 · ×1
+- https://doi.org/10.1103%2Fphysrevlett.126.062001 · ×1
+- https://doi.org/10.1103%2Fprxquantum.3.020364 · ×1
+- https://doi.org/10.1137/16M1087072 · ×1
+- https://doi.org/10.1137/S009753970343141X · ×1
+- https://doi.org/10.1137/S0097539705447311 · ×1
+- https://doi.org/10.1137/S0097539796300921 · ×1
+- https://doi.org/10.1137/S0097539796302452 · ×1
+- https://doi.org/10.1142%2F9789814425988_0003 · ×1
+- https://doi.org/10.1142/S0219749921500398 · ×1
+- https://doi.org/10.1145/1132516.1132579 · ×1
+- https://doi.org/10.1145/1273496.1273497 · ×1
+- https://doi.org/10.1145/167088.167097 · ×1
+- https://doi.org/10.1145/1993636.1993682 · ×1
+- https://doi.org/10.1145/3125571.3125585 · ×1
+- https://doi.org/10.1145/3313276.3316366 · ×1
+- https://doi.org/10.1145/3406306 · ×1
+- https://doi.org/10.1145/357980.358017 · ×1
+- https://doi.org/10.1145/509907.510001 · ×1
+- https://doi.org/10.1209%2F0295-5075%2F119%2F60002 · ×1
+- https://doi.org/10.1287/opre.2022.2341 · ×1
+- https://doi.org/10.22331%2Fq-2019-05-13-140 · ×1
+- https://doi.org/10.22331/q-2019-05-13-140 · ×1
+- https://doi.org/10.22331/q-2020-03-26-248 · ×1
+- https://doi.org/10.22331/q-2020-11-11-361 · ×1
+- https://doi.org/10.22331/q-2022-12-07-873 · ×1
+- https://epubs.siam.org/doi/10.1137/S0097539796298637 · ×1
+- https://github.com/Evi-Ksn/Typology-of-Quantum-Algorithms · ×1
+- https://link.aps.org/doi/10.1103/PhysRevA.65.042308 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevA.67.052307 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevA.94.022342 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.102.180501 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.103.150502 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.109.050505 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.113.130503 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.114.140501 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.120.050502 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.120.210501 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevLett.126.230504 · ×1
+- https://link.aps.org/doi/10.1103/PhysRevResearch.4.023006 · ×1
+- https://link.aps.org/doi/10.1103/RevModPhys.90.015002 · ×1
+- https://link.springer.com/article/10.1007/s42514-022-00090-3 · ×1
+- https://quantum-journal.org/papers/q-2018-08-06-79/ · ×1
+- https://quantumalgorithmzoo.org/ · ×1
+- https://www.nature.com/articles/npjqi201523 · ×1
+- https://www.nature.com/articles/s41534-017-0018-2 · ×1
+- https://www.pnas.org/doi/abs/10.1073/pnas.2026805118 · ×1
+- https://www.science.org/doi/abs/10.1126/sciadv.aax1950 · ×1
+- https://www.science.org/doi/abs/10.1126/science.abb9811 · ×1
+- imaging · ×1
+- information · ×1
+- least-squares classification · ×1
+- libquantum · ×1
+- linear search · ×1
+- linear systems · ×1
+- little-o · ×1
+- logic · ×1
+- logic clock · ×1
+- logic gate · ×1
+- machine · ×1
+- major funders · ×1
+- many others · ×1
+- measurement · ×1
+- member institutions · ×1
+- metamaterial · ×1
+- network · ×1
+- neural network · ×1
+- non-Abelian hidden subgroup · ×1
+- npj Quantum Information · ×1
+- optics · ×1
+- oracle · ×1
+- other protocols · ×1
+- partition functions · ×1
+- permanent · ×1
+- phase kick-back · ×1
+- polynomial time · ×1
+- post-quantum · ×1
+- principal ideal · ×1
+- programming · ×1
+- quantum circuit · ×1
+- quantum computer · ×1
+- quantum gates · ×1
+- quantum graph · ×1
+- quantum jump · ×1
+- quantum network · ×1
+- quantum walks · ×1
+- qubits · ×1
+- random walk · ×1
+- reduced · ×1
+- regression · ×1
+- repository · ×1
+- ring · ×1
+- sensing · ×1
+- simulator · ×1
+- sparse · ×1
+- spj.jordan@gmail.com · ×1
+- stabilizer · ×1
+- symmetric group · ×1
+- teleportation · ×1
+- the following issues · ×1
+- this · ×1
+- timeline · ×1
+- undecidable · ×1
+- unitarity · ×1
+- van Dam and Sasaki · ×1
+- view the build logs · ×1
+

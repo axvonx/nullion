@@ -1,0 +1,322 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## search-engine · Name a search engine
+- 123people · ×1
+- 1980s · ×1
+- 1990s · ×1
+- 2000s · ×1
+- 2010s · ×1
+- 2020s · ×1
+- 2020–present · ×1
+- A well-established · ×1
+- AOL · ×1
+- ARPANET · ×1
+- Actions CI/CD and automation · ×1
+- Active Search Results · ×1
+- All the Internet · ×1
+- Archie comic book · ×1
+- Archie search engine · ×1
+- Artificial intelligence · ×1
+- Audio search engine · ×1
+- Bibliographic database · ×1
+- Bibliographical Resources · ×1
+- Bjarne Stroustrup · ×1
+- Brave web browser · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- BuildingSearchEngines.md · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- Carnegie Mellon University · ×1
+- Category:Search engine software · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Collaborative search engine · ×1
+- Comparison Full list · ×1
+- Comparison of search engines · ×1
+- Comparison of webmail providers · ×1
+- Comparison of webmail providers § Digital rights · ×1
+- Compiler construction · ×1
+- Computer science · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Cost per impression · ×1
+- Creative Commons · ×1
+- Cross-language information retrieval · ×1
+- Culture and the arts · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cốc Cốc Search [ vi ] · ×1
+- Database search engine · ×1
+- David A. Huffman · ×1
+- Definitions · ×1
+- Defunct or acquired search engines · ×1
+- Desktop search engine · ×1
+- Desktop search engine – · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Direct Hit Technologies · ×1
+- Distributed search engine · ×1
+- Distributed web crawling · ×1
+- Do not share my personal information · ×1
+- Domain Specific Coding · ×1
+- Douglas Engelbart · ×1
+- DuckDuckGo [ 10 ] · ×1
+- DuckDuckGo [ 10 ] [ 14 ] · ×1
+- EB-eye EMBL-EBI's Search engine · ×1
+- Early computer science · ×1
+- Edsger W. Dijkstra · ×1
+- Electronic journal · ×1
+- Elizabeth Feinler · ×1
+- Enterprise search engine · ×1
+- Eric Hoffer · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Fast Search & Transfer · ×1
+- File Transfer Protocol · ×1
+- Financial services · ×1
+- Fork 5 · ×1
+- Formerly sayhello. ↩ · ×1
+- Free and open-source software · ×1
+- GNU Affero General Public License · ×1
+- GPL v3 · ×1
+- GPL-2.0-or-later · ×1
+- General reference · ×1
+- General-purpose CPUs · ×1
+- Geography and places · ×1
+- Getit Infoservices Private Limited · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- Glossary of computer science · ×1
+- Google Answers · ×1
+- Google Cloud Platform · ×1
+- Google Hummingbird · ×1
+- Graphical user interface · ×1
+- Guido van Rossum · ×1
+- HTTP tracking cookies · ×1
+- HTTPS · ×1
+- Hardware 1960s to present · ×1
+- Health and fitness · ×1
+- Henry David Thoreau · ×1
+- Herman Melville · ×1
+- History and events · ×1
+- History of computing · ×1
+- Human flesh search engine · ×1
+- Human search engine · ×1
+- Hypertext technology · ×1
+- IBM STAIRS · ×1
+- Image search Image meta search · ×1
+- Information sharing · ×1
+- Intelligent medical search engine · ×1
+- Internet Archive Scholar · ×1
+- Internet conflicts · ×1
+- Internet encyclopedia · ×1
+- Internet privacy · ×1
+- It appears to have stagnated to a large extent. ↩ · ×1
+- J. Presper Eckert · ×1
+- John Vincent Atanasoff · ×1
+- John von Neumann · ×1
+- Jonathon Fletcher · ×1
+- Kathleen Antonelli · ×1
+- Klára Dán von Neumann · ×1
+- LGPL v2 · ×1
+- LICENSE · ×1
+- Learn how and when to remove this message · ×1
+- Lemur Toolkit & Indri Search Engine · ×1
+- List Of Search Engines · ×1
+- List of Search Engines · ×1
+- List of academic databases and search engines · ×1
+- List of digital library projects · ×1
+- List of metasearch engines · ×1
+- List of online databases · ×1
+- List of online dictionaries · ×1
+- List of online encyclopedias · ×1
+- List of online magazines · ×1
+- List of open-access journals · ×1
+- List of search engine software · ×1
+- List of search engines · ×1
+- List of search engines by popularity · ×1
+- Lists of academic journals · ×1
+- Lotus Magellan · ×1
+- MSN · ×1
+- MUSCULAR · ×1
+- MWMBL · ×1
+- Machine learning · ×1
+- Margaret Hamilton · ×1
+- Mathematics and logic · ×1
+- McGill University · ×1
+- Media · ×1
+- Media from Commons · ×1
+- Metasearch engine · ×1
+- Michael Loren Mauldin · ×1
+- Most popular Internet search engines · ×1
+- Myriad Search · ×1
+- Natural and physical sciences · ×1
+- Natural language search engine · ×1
+- Norwegian University of Science and Technology · ×1
+- October/November · ×1
+- Online dictionary · ×1
+- Open Directory Project · ×1
+- OpenSourceSearchEngines.md · ×1
+- Operating systems · ×1
+- Operating systems DOS family · ×1
+- Oracle Secure Enterprise Search 10g · ×1
+- Organic search engine · ×1
+- Oscar Nierstrasz · ×1
+- Outline of Google · ×1
+- Outline of search engines · ×1
+- Outline of the Internet · ×1
+- Outline of the Internet Outline of Google · ×1
+- Overture Services Inc · ×1
+- PRISM · ×1
+- Personal computers · ×1
+- Philosophy and thinking · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Programming languages · ×1
+- Prominent pioneers · ×1
+- Quantum computing and communication · ×1
+- Quotations · ×1
+- Quotations from Wikiquote · ×1
+- README · ×1
+- Religion and belief systems · ×1
+- Report repository · ×1
+- Representational State Transfer · ×1
+- Resources · ×1
+- Resources Learn & Connect Documentation · ×1
+- Resources from Wikiversity · ×1
+- Robots exclusion standard · ×1
+- Search Engines · ×1
+- Search Plus Your World · ×1
+- Search aggregator · ×1
+- Search algorithm · ×1
+- Search analytics · ×1
+- Search engine image protection · ×1
+- Search engine indexing · ×1
+- Search engine marketing · ×1
+- Search engine optimization · ×1
+- Search engine optimization copywriting · ×1
+- Search engine privacy · ×1
+- Search engine results page · ×1
+- Search engine software · ×1
+- Search engine submission · ×1
+- Search engine technology · ×1
+- Search oriented architecture · ×1
+- Search-based application · ×1
+- Search/Retrieve Web Service · ×1
+- SearchFrontEnd.md · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secret Search Engine Labs · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Server Side Public License · ×1
+- Sign up · ×1
+- Small and medium teams · ×1
+- Social search engine · ×1
+- Society and social sciences · ×1
+- Software configuration management · ×1
+- Software engineering · ×1
+- Star 31 · ×1
+- Sun Microsystems · ×1
+- Support Customer support · ×1
+- Taganode Local Search Engine · ×1
+- Techcrunch has a nice writeup on Andi . ↩ · ×1
+- Technology and applied sciences · ×1
+- Textbooks · ×1
+- Textbooks from Wikibooks · ×1
+- Texts · ×1
+- Texts from Wikisource · ×1
+- The Best Search Engines of 2019 · ×1
+- The Search Engine Map · ×1
+- The Search Engine Map . Mojeek · ×1
+- The Search Engines · ×1
+- Thomas McGuane · ×1
+- Timeline of Google Search · ×1
+- Timeline of computing · ×1
+- Timelines of computing · ×1
+- Top 10 Search Engines in the World · ×1
+- University of Geneva · ×1
+- University of Minnesota · ×1
+- University of Washington · ×1
+- Video search engine · ×1
+- Virtualization development · ×1
+- Visual search engine · ×1
+- Web query classification · ×1
+- Web search engine · ×1
+- Web search engines · ×1
+- Web search engines Active Dedicated AOL · ×1
+- Website mirroring software · ×1
+- Wide Area Information Server · ×1
+- Wiki · ×1
+- Wiki List of wikis · ×1
+- Wikia Search · ×1
+- Wikipedia Engines · ×1
+- Wikipedia outlines · ×1
+- Wikipedia outlines General reference · ×1
+- Wikipedia's List of Search Engines · ×1
+- Wikipedia:List of online newspaper archives · ×1
+- William von Meister · ×1
+- Women in computing · ×1
+- World Wide Web Wanderer · ×1
+- World Wide Web Worm · ×1
+- World-Wide Web Worm · ×1
+- Yahoo! Directory · ×1
+- Yahoo! search engine · ×1
+- awesome-search-engines · ×1
+- before 1950 · ×1
+- citation needed · ×1
+- clarification needed · ×1
+- computer system · ×1
+- crawler · ×1
+- crawlers · ×1
+- database · ×1
+- desktop search · ×1
+- digital rights · ×1
+- domains · ×1
+- emphasis on privacy · ×1
+- filter bubble · ×1
+- free software · ×1
+- history of web search engines · ×1
+- improve it · ×1
+- information retrieval system · ×1
+- inline citations · ×1
+- internet privacy · ×1
+- metasearch engine · ×1
+- metasearch engines · ×1
+- more timelines · ×1
+- nice writeup on Andi · ×1
+- nofollow · ×1
+- online databases · ×1
+- original research · ×1
+- outline · ×1
+- privacy · ×1
+- proprietary software · ×1
+- relate · ×1
+- released its source code as open source · ×1
+- scrapers · ×1
+- search engine · ×1
+- search engine optimization · ×1
+- search engines · ×1
+- selection-based search · ×1
+- sister projects · ×1
+- source code · ×1
+- specific-engines · ×1
+- substack · ×1
+- synthesis · ×1
+- talk page · ×1
+- transformer models · ×1
+- user interface · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- vertical market · ×1
+- vertical search · ×1
+- vi · ×1
+- web portal · ×1
+- web portals · ×1
+- web robot · ×1
+- web search engines · ×1
+

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://mrob.com/pub/math/floatformats.html",
+   "why": "Survey of Floating-Point Formats: a long table of historical and modern formats, including vendor ones like VAX F/D/G/H, IBM hex, CDC and Cray, each with its bit width and precision"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/IEEE_754",
+   "why": "Lists the standard's binary and decimal interchange formats (binary16/32/64/128/256, decimal32/64/128) and links to other formats through its floating-point navbox"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Minifloat",
+   "why": "Lists small and low-precision formats (FP8 E4M3/E5M2, FP6, FP4 E2M1, bfloat16-related and other named minifloats) with their (S,E,M,B) parameters"
+  },
+  {
+   "url": "https://www.opencompute.org/wp-content/uploads/2026/10/OCP_MicroXcaling_Spec_v1.1.0.pdf",
+   "why": "Official OCP Microscaling spec v1.1.0, dated October 2026: defines MXFP8 (E4M3/E5M2), MXFP6 (E2M3/E3M2), MXFP4 (E2M1), MXINT8 and the E8M0 scale format"
+  },
+  {
+   "url": "https://rocm.docs.amd.com/en/latest/reference/precision-support.html",
+   "why": "Vendor table of supported data types: float32/16, bfloat16, tensorfloat32, FP8 FNUZ and OCP variants, FP6, FP4 and others, by hardware"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2606.09686",
+   "why": "Golden Ruler: a catalog of numeric formats (FP8 variants, BF16, MXFP4, microscaling formats) with bit-exact conformance vectors"
+  }
+ ]
+}

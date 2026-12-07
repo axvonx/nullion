@@ -1,0 +1,858 @@
+{
+ "python-builtin": [
+  {
+   "name": "print",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "print (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "len",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "len (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "range",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "range (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "int",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "int (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "list",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "List (abstract data type) (Wikipedia Category:Data types (article titles))"
+  },
+  {
+   "name": "float",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "float (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "bool",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "bool (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "input",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "input (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "max",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "max (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "min",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "min (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "sum",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "sum (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "abs",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "abs (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "type",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Abstract data type (Wikipedia Category:Data types (article titles))"
+  },
+  {
+   "name": "zip",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "zip (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "None",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "None (src/cpython-builtins-rst/Doc/builtins/constants.rst (registry lines))"
+  },
+  {
+   "name": "True",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "True (src/cpython-builtins-rst/Doc/builtins/constants.rst (registry lines))"
+  },
+  {
+   "name": "False",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "False (src/cpython-builtins-rst/Doc/builtins/constants.rst (registry lines))"
+  },
+  {
+   "name": "str",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "str (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "dict",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "dict (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "set",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Set (abstract data type) (Wikipedia Category:Data types (article titles))"
+  },
+  {
+   "name": "tuple",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "tuple (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "bytes",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "bytes (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "object",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Character large object (Wikipedia Category:Data types (article titles))"
+  },
+  {
+   "name": "super",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "super (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "property",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "property (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "isinstance",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "isinstance (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "sorted",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "sorted (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "map",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "map (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "filter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "filter (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "reversed",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "reversed (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "round",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "round (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "repr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "repr (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "iter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "iter (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "next",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "next (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "complex",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Complex data type (Wikipedia Category:Data types (article titles))"
+  },
+  {
+   "name": "getattr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "getattr (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "hasattr",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "hasattr (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "format",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Advanced Scientific Data Format (Wikipedia Category:Data types (article titles))"
+  },
+  {
+   "name": "open",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "open (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "memoryview",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "memoryview (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "enumerate",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "enumerate (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "slice",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "slice (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "staticmethod",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "staticmethod (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "classmethod",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "classmethod (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "vars",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "vars (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "globals",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "globals (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "locals",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "locals (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "compile",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "compile (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "exec",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "exec (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "eval",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "eval (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "divmod",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "divmod (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "pow",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "pow (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "hex",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hex (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "oct",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "oct (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "bin",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bin (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "ord",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ord (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "chr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "chr (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "ascii",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ascii (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "callable",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "callable (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "dir",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "dir (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "id",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "id (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "hash",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "hash (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "delattr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "delattr (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "setattr",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "setattr (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "issubclass",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "issubclass (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "bytearray",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "bytearray (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "KeyError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "KeyError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "StopIteration",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "StopIteration (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "BaseException",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BaseException (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "Exception",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "BaseException (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ValueError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ValueError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "TypeError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "TypeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "IndexError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "IndexError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "AttributeError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AttributeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "NameError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NameError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ZeroDivisionError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ZeroDivisionError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "NotImplementedError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "NotImplementedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "AssertionError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "AssertionError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "RuntimeError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "RuntimeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "SyntaxError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "SyntaxError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ImportError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ImportError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ModuleNotFoundError",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "ModuleNotFoundError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "OSError",
+   "aliases": [
+    "IOError",
+    "EnvironmentError",
+    "WindowsError"
+   ],
+   "judge": "npe",
+   "evidence": "BlockingIOError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "FileNotFoundError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FileNotFoundError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "FileExistsError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "FileExistsError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "PermissionError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "PermissionError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ConnectionError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ConnectionError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "TimeoutError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "TimeoutError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "UnicodeDecodeError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnicodeDecodeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "UnicodeEncodeError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnicodeEncodeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "UnicodeError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "UnicodeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "MemoryError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "MemoryError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "RecursionError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RecursionError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "GeneratorExit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "GeneratorExit (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "SystemExit",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "SystemExit (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "KeyboardInterrupt",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "KeyboardInterrupt (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "LookupError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "LookupError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ArithmeticError",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "ArithmeticError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "Warning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "BytesWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "UserWarning",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "UserWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "DeprecationWarning",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "DeprecationWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "RuntimeWarning",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "RuntimeWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "aiter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "aiter (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "anext",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "memory (no source)"
+  },
+  {
+   "name": "breakpoint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "breakpoint (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "NotImplemented",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "NotImplemented (src/cpython-builtins-rst/Doc/builtins/constants.rst (registry lines))"
+  },
+  {
+   "name": "ExceptionGroup",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BaseExceptionGroup (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ResourceWarning",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ResourceWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "PendingDeprecationWarning",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "PendingDeprecationWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "StopAsyncIteration",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "StopAsyncIteration (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "UnboundLocalError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "UnboundLocalError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ReferenceError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ReferenceError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "BufferError",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "BufferError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "Ellipsis",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Ellipsis (src/cpython-builtins-rst/Doc/builtins/constants.rst (registry lines))"
+  },
+  {
+   "name": "frozenset",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "frozenset (src/cpython-builtins-rst/Doc/builtins/functions.rst (registry lines))"
+  },
+  {
+   "name": "BaseExceptionGroup",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BaseExceptionGroup (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "EncodingWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EncodingWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "PythonFinalizationError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "PythonFinalizationError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "BytesWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BytesWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ImportWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ImportWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "FutureWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FutureWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "SyntaxWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SyntaxWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "UnicodeWarning",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnicodeWarning (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "UnicodeTranslateError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "UnicodeTranslateError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ConnectionAbortedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConnectionAbortedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ConnectionResetError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConnectionResetError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ConnectionRefusedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ConnectionRefusedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "BrokenPipeError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BrokenPipeError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ChildProcessError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ChildProcessError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "ProcessLookupError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "ProcessLookupError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "InterruptedError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "InterruptedError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "BlockingIOError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "BlockingIOError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "IsADirectoryError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IsADirectoryError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "NotADirectoryError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "NotADirectoryError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "FloatingPointError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "FloatingPointError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "TabError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "TabError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "IndentationError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "IndentationError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "SystemError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "SystemError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "EOFError",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "EOFError (src/cpython-builtins-rst/Doc/builtins/exceptions.rst (registry lines))"
+  },
+  {
+   "name": "__debug__",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "__debug__ (src/cpython-builtins-rst/Doc/builtins/constants.rst (registry lines))"
+  }
+ ],
+ "womm_candidates": [
+  "memoryview",
+  "frozenset",
+  "NotImplemented"
+ ],
+ "bitflip_candidates": [
+  "__debug__",
+  "BaseExceptionGroup",
+  "PythonFinalizationError"
+ ]
+}

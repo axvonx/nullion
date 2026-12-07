@@ -3,8 +3,9 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 > Any named algorithm that turns a token stream or string into a syntax tree or recognizes a grammar.
 
 ## Off-by-one
-- LL parser | LL(1) | LL parsing | LL(1) parser | LL(1) parsing (auto)
+- LL parser | LL(1) | LL parsing | LL(1) parser | LL(1) parsing | LL (auto)
 - recursive descent parser | recursive descent | recursive descent parsing | descent parsing (auto)
+- LR (auto)
 
 ## Works on my machine
 - Pratt parsing | Pratt parser | Pratt | TDOP | Top-down operator precedence
@@ -22,10 +23,18 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - LR(k) parsing | LR(k) parser | LR(k) (auto)
 - shunting yard algorithm | shunting-yard (auto)
 - predictive parsing (auto)
+- Predictive parser (auto)
+
+## Memory leak
+- Simple precedence parser | Precedence Simple (auto)
 
 ## Race condition
 - Marpa | Marpa parser | Marpa algorithm (auto)
 - Earley parser | Earley | Earley parsing | Earley algorithm (auto)
+- Bounded-context parser (auto)
+- Canonical LR(1) parser | Canonical LR (auto)
+- GLL | GGLL (auto)
+- ALL(*) | basis of ANTLR 4 (auto)
 
 ## Heisenbug
 - tail recursive parser (auto)
@@ -50,7 +59,23 @@ id: parsing-algorithm · domain: data-graphics-algorithms · status: approved
 - IELR(1) parsing | IELR | IELR(1) parser | Inadequacy elimination LR (auto)
 - packrat parser | packrat parsing (auto)
 - GLL parser | GLL parsing (auto)
+- Left-corner chart parser | Chart Left corner (auto)
 
 ## Bit Flip
 - parsing with derivatives | Derivative parsing | Brzozowski derivative parsing
   note: Matt Might and David Darais extended Brzozowski's 1964 regular-expression derivatives to context-free grammars and first posted the work in 2010 under the provocative title "Yacc is dead"; it became the 2011 ICFP functional pearl "Parsing with Derivatives".
+
+## Inbox
+- Graph-structured stack (suggested: race)
+- Tomita parser | Masaru Tomita (suggested: race)
+- PEG (parsing expression grammar) | PEG (suggested: leak)
+- SLL (suggested: race)
+- Scannerless GLR (suggested: race)
+- Generalized LR parsing | Generalised LR parsing algorithms (suggested: race)
+- SGLR | SDF /SGLR (suggested: race)
+- SPPF-Style Parsing from Earley Recognisers (suggested: race)
+- Scannerless Boolean Parser (suggested: heisenbug)
+- Scannerless generalized LR parsing (suggested: race)
+- Backtracking parser | backtracking (suggested: npe)
+- Augmented transition network | simulates augmented recursive transition networks (suggested: heisenbug)
+- YAEP (suggested: heisenbug)

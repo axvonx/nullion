@@ -148,3 +148,95 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/game-engine.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:27 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (115): Sim RPG Maker, Future Pinball, Ambient, Amethyst, AnKi 3D Engine, Ardor3D, Armory3D, Away3D, Cafu Engine, Castle Game Engine, Ceramic, Chrome Engine 6, CopperCube, CopperLicht, Corange, Corgi Engine, ct.js, Cube, Cube 2, Dagon, Drag[en]gine, Duality, Egret, Engo, Evergine, Excalibur.js, FIFE, FXGL, Flame, FlatRedBall, Flax Engine, Flixel, FreeSpace Open, Fyrox, G3N, GB Studio, Galacean, GameGuru, Gamestudio, GateEngine, Gideros, Halley, HaxeFlixel, HaxePunk, Hazel, Heaps, Hilo3D, Impact, Insomniac Engine, Kaboom.js, KlayGE, KorGE, LayaAir, Lina Engine, LiteScene.js, LittleJS, LumixEngine, Lumos Engine, Luxe, Mach Engine, Magnum, Minko, Moai SDK, Monofoxe, MxEngine, Nau Engine, Nazara Engine, Nebula Device, NeoAxis, Northlight Engine, Nu Game Engine, Nuake, Oasis Engine, OpenMW, Oryol, Ouzel, Polycode, Pyrogenesis, REDengine 3, RavEngine, Razix Engine, Rootex, Skylicht Engine, Spartan Engine, TIC-80, Torque, Tribes Engine, Turso3D, UPBGE, UntoldEngine, Urho3D, V-Play, VRAGE, Visionaire Studio, Warscape Engine, Wicked Engine, WorldForge, ezEngine, melonJS, microStudio, nCine, ZDoom, Citrus Engine, QICI Engine, Superpowers, Crown Engine, Doriax, Hork-Source, Imagine Engine, Infinite Reality Engine, Parin, RPG in a Box, Retro Engine, Vicarious Visions Alchemy, ÖbEngine.
+- Folded into an existing answer as an alias (3): AnvilNext 2.0 -> Anvil, Luminous Studio -> Luminous Engine, id Tech 6 / id Tech 7 -> id Tech.
+- Rejected to design/inbox-rejected/game-engine.md: 18.
+- Left for you in the Inbox: 51 (51 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:08 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): Mach (Listed on awesome-game-engine-dev as a Zig game engine (Mach engine), so it is a real engine, but the bare name is ambiguous with the Mach kernel; the list evidence supports it exists.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Disrupt Engine, Ebitengine, SPARTAN, 🔒 Enigma.
+- Folded into an existing answer as an alias (1): id Tech 1 -> id Tech.
+- Rejected to design/inbox-rejected/game-engine.md: 21.
+- Left for you in the Inbox: 25 (24 unsure, 0 titles to name, 1 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 8/10, second sample 7/9; flagged (stayed in the Inbox): Pyxel (Pyxel is a retro game engine for Python per its own description, listed on awesome-game-engines; but it is a Python library/framework akin to Pygame, which the scope excludes. Marked false cautiously.); IW 7.0 (IW 7.0 is a version of the IW engine (Infinity Ward), so it is an engine version, which is out of scope; the base entry would be IW engine.); 🎉 OSRE (Source line includes an emoji marker; the engine is OSRE (Open Source Render Engine), and the decorated form is a variant, not a clean name.); ⭐ FWK (Source line includes an emoji marker; the engine is FWK, and the starred form is a spelling variant with decoration, not a clean name.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): ioquake3 -> id Tech.
+- Rejected to design/inbox-rejected/game-engine.md: 12.
+- Left for you in the Inbox: 39 (39 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## Pipeline report
+
+Generated 2026-12-07 02:28 UTC by scripts/bank/pipeline.py (stages built by pipeline v0 (unversioned) + v1). Status stays `approved`: approval is the owner's call.
+
+**INCOMPLETE RUN: stage aliases failed: `/opt/homebrew/opt/python@3.15/bin/python3.15 -I /Users/axvon/nullion/scripts/bank/alias-pass.py game-engine` exited 1: game-engine: FAILED: haiku exited 1: CLI error {"subtype": "success", "api_error_status": 429, "terminal_reason": "api_error", "result": "You've hit your 5-hour limit · resets 12am**
+
+Needs a human look:
+- scripts/bank/plans/game-engine.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
+- scripts/bank/obvious-draft/game-engine.json was drafted by an LLM: glance at it (approval moves it to scripts/bank/obvious/)
+
+### Gates
+
+| gate | result | detail |
+|---|---|---|
+| obvious coverage | PASS | 35/35 obvious answers accepted |
+| duplicates | PASS | 0 likely duplicate pairs |
+| filter kept | PASS | pass A kept 66, pass B kept 114 of 1179 harvested lines |
+| link coverage | PASS | 125/170 answers have an article (1 found now) (74%); score.py looks up the rest itself |
+| head recall (re-source: no drop) | PASS | 34/53 -> 42/53 probe answers playable; misses: BigWorld, Flax Engine, Genesis3D, NeoAxis, Nebula Device, Glacier, Infernal Engine, Bitsy, Visual Novel Maker, TADS, ADRIFT |
+| precision (added answers) | PASS | 10/10 sampled additions are members |
+| answer count | PASS | 286 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | no existing category shares 10% of its answers |
+| picks (owner) | PASS | 1 Bit Flip, 1 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
+
+### Tiers
+
+| tier | answers | unconfirmed (auto) |
+|---|---|---|
+| Off-by-one | 2 | 2 |
+| Works on my machine | 1 | 0 |
+| Null pointer exception | 12 | 12 |
+| Memory leak | 29 | 29 |
+| Race condition | 82 | 82 |
+| Heisenbug | 159 | 159 |
+| Bit Flip | 1 | 0 |
+
+Inbox (never accepted in play): 51.
+
+### Bit Flip / Works on my machine shortlists
+
+Proposed by the filter passes (picks-sheet.py format). Nothing is pinned: choose one of each, pin it in the bank file, then approve.
+
+```
+## game-engine
+_Name a game engine_
+
+Works on my machine:
+- [ ] other: 
+
+Bit Flip:
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 12 |
+| harvest | done | 1 |
+| filter | done | 102 |
+| compare | done | 0 |
+| escalate | done | 41 |
+| merge | done | 10 |
+| aliases | failed | 50 |
+| recall | pending |  |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |

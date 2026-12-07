@@ -1,0 +1,598 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## keyboard-layout · Name a keyboard layout
+- 5-Tiles · ×1
+- ABNT · ×1
+- ADLaM · ×1
+- AI Disclaimer · ×1
+- ANSI · ×1
+- ASCII · ×1
+- Aa · ×1
+- Adyghe · ×1
+- Afrikaans · ×1
+- Albanian · ×1
+- Alphabets · ×1
+- Alt · ×1
+- AltGr · ×1
+- AltGr+[ same as AltGr+2 · ×1
+- AltGr+] same as AltGr+# · ×1
+- American keyboard · ×1
+- Apple · ×1
+- Apple Keyboard · ×1
+- Apple Keyboards · ×1
+- Arabic Intellark · ×1
+- Aragonese · ×1
+- Archived · ×1
+- Argentina · ×1
+- Armenian · ×1
+- Assamese · ×1
+- Asset · ×1
+- Asturian · ×1
+- Australia · ×1
+- Austria-Hungary · ×1
+- Azerbaijani · ×1
+- BAT · ×1
+- Bangla · ×1
+- Bangladesh · ×1
+- Bashkir · ×1
+- Basque · ×1
+- Bb · ×1
+- Belarusian · ×1
+- Belgian · ×1
+- Belgian French · ×1
+- Bengali · ×1
+- Bloc Num · ×1
+- Bloc Scorr · ×1
+- Blog · ×1
+- Bloq Despl · ×1
+- Bloq Mayús · ×1
+- Bloq Num · ×1
+- Bosnian · ×1
+- Brazil · ×1
+- British English · ×1
+- British Standard · ×1
+- British and American · ×1
+- British and American keyboards · ×1
+- Buginese · ×1
+- Bulgarian · ×1
+- CJK scripts · ×1
+- CSA Group · ×1
+- CSC · ×1
+- Canada · ×1
+- Canadian multilingual standard keyboard · ×1
+- Canc · ×1
+- Caps Lock · ×1
+- Caps Lock state · ×1
+- Caribbean · ×1
+- Catalan · ×1
+- Cc · ×1
+- Central · ×1
+- Central Kurdish · ×1
+- Ch · ×1
+- Cherokee Nation · ×1
+- Chinese · ×1
+- Chorded keyboards · ×1
+- ChromeOS · ×1
+- Colmak-DH · ×1
+- Contribute · ×1
+- CyKey · ×1
+- Cyrillic · ×1
+- Czech · ×1
+- Danish · ×1
+- Danish keyboard · ×1
+- Dark · ×1
+- Dd · ×1
+- Dead keys · ×1
+- Devanagari · ×1
+- Diacritics · ×1
+- Digraphs · ×1
+- Divehi Phonetic · ×1
+- Dutch · ×1
+- Dutch layout · ×1
+- Dz · ×1
+- Dž · ×1
+- E.161 · ×1
+- E.161 iTap · ×1
+- EBCDIC · ×1
+- Ee · ×1
+- English · ×1
+- Esc is Échap · ×1
+- Estonia · ×1
+- Estonian · ×1
+- Estonian alphabet · ×1
+- Eth · ×1
+- Ethiopic · ×1
+- EurKEY Colemak-DH · ×1
+- EurKEY as European standard · ×1
+- FUTO · ×1
+- Faeroese · ×1
+- Faroe Islands · ×1
+- Faroese · ×1
+- Ff · ×1
+- Fin · ×1
+- Fine · ×1
+- Finland · ×1
+- Finnish · ×1
+- Finnish multilingual · ×1
+- Finnish–Swedish keyboard · ×1
+- Fleksy · ×1
+- Flick input · ×1
+- FlorisBoard · ×1
+- For mobile devices · ×1
+- France · ×1
+- Francophone · ×1
+- French · ×1
+- French-speakers · ×1
+- FrogPad · ×1
+- Futhark · ×1
+- Galician · ×1
+- Gboard · ×1
+- German · ×1
+- Germany · ×1
+- Gg · ×1
+- Gh · ×1
+- Gothic · ×1
+- Graffiti · ×1
+- Greek Latin · ×1
+- Greek Polytonic · ×1
+- Greenlandic · ×1
+- Guarani · ×1
+- Gujarati · ×1
+- Hausa · ×1
+- Hawaiian · ×1
+- HeliBoard · ×1
+- Hh · ×1
+- High contrast · ×1
+- Historical · ×1
+- Hong Kong · ×1
+- Hungarian · ×1
+- IBM · ×1
+- IBM PC keyboard · ×1
+- IJ · ×1
+- INCITS · ×1
+- Igbo · ×1
+- Ii · ×1
+- Impr Pant / PetSis · ×1
+- Inari Sámi · ×1
+- India · ×1
+- Indic scripts · ×1
+- Inicio · ×1
+- Inizio or ⬉ · ×1
+- Insert · ×1
+- Insular Celtic languages · ×1
+- Intro · ×1
+- Inuktitut · ×1
+- Ireland · ×1
+- Irish · ×1
+- Irish language · ×1
+- Italian · ×1
+- Italian label · ×1
+- Italy · ×1
+- JSTOR · ×1
+- Japanese · ×1
+- Javanese · ×1
+- Jj · ×1
+- Kalaallisut · ×1
+- Kannada · ×1
+- Kazakh · ×1
+- Keyboard layouts · ×1
+- Kingdom of Denmark · ×1
+- Kk · ×1
+- Korean · ×1
+- Kyrgyz Cyrillic · ×1
+- Languages of Canada · ×1
+- Languages of Spain · ×1
+- Lao · ×1
+- Latin · ×1
+- Latin American · ×1
+- Latin American Spanish · ×1
+- Latin alphabet · ×1
+- Latin script · ×1
+- Latin-script · ×1
+- Latvian · ×1
+- Layout · ×1
+- Learn how and when to remove this message · ×1
+- LetterWise · ×1
+- Letters · ×1
+- Ligatures · ×1
+- Light · ×1
+- Linotype · ×1
+- Linux · ×1
+- List of Latin-script keyboard layouts · ×1
+- List of QWERTY keyboard language variants · ×1
+- Lists · ×1
+- Lisu · ×1
+- Lithuanian · ×1
+- Lithuanian IBM · ×1
+- Lj · ×1
+- Ll · ×1
+- Lule Sámi · ×1
+- Luxembourgish · ×1
+- Ly · ×1
+- M is moved from the right of N to the right of L ; · ×1
+- MES-2 · ×1
+- MS Windows · ×1
+- Macedonian · ×1
+- Macintosh · ×1
+- Malayalam · ×1
+- Malaysia · ×1
+- Maltese · ×1
+- Maltese 47-Key · ×1
+- Maltese 48-Key · ×1
+- Maltese language · ×1
+- Maltron · ×1
+- Maori · ×1
+- Marathi · ×1
+- Meitei · ×1
+- Mexico · ×1
+- Microsoft Windows · ×1
+- Microwriter · ×1
+- Mm · ×1
+- Mobile phones with an integrated hardware keyboard · ×1
+- Modern Greek · ×1
+- Mongolian · ×1
+- Multi-tap · ×1
+- Multigraphs · ×1
+- Multilingual · ×1
+- Multilingual variants · ×1
+- Myanmar · ×1
+- NBR · ×1
+- NZ Aotearoa · ×1
+- Nepali · ×1
+- Netherlands · ×1
+- New Tai Lue · ×1
+- New Zealand · ×1
+- Nh · ×1
+- Nico Touch · ×1
+- Nico Touch [ ja ] · ×1
+- Nj · ×1
+- Nn · ×1
+- Non-Latin script · ×1
+- Nordic · ×1
+- Northern Ireland · ×1
+- Northern Sámi · ×1
+- Norwegian · ×1
+- Norwegian keyboard · ×1
+- Norwegian keyboards · ×1
+- Norwegian languages · ×1
+- Ny · ×1
+- N’Ko · ×1
+- OS/2 · ×1
+- Occitan · ×1
+- Odia · ×1
+- Off · ×1
+- Ogham · ×1
+- Ol Chiki · ×1
+- Old English · ×1
+- Old Italic · ×1
+- On · ×1
+- One handed · ×1
+- Oo · ×1
+- Option · ×1
+- Osage · ×1
+- Osmanya · ×1
+- Other · ×1
+- Other original layouts and layout design software · ×1
+- Pag🠕 · ×1
+- Pag🠗 · ×1
+- Pakistan · ×1
+- Palaeography · ×1
+- Palantype · ×1
+- Paraguay · ×1
+- Pashto · ×1
+- Pausa · ×1
+- Pausa / Inter · ×1
+- Persian · ×1
+- Phags-pa · ×1
+- Physical · ×1
+- Polish · ×1
+- Portugal · ×1
+- Portuguese · ×1
+- Portuguese keyboard layout · ×1
+- Pp · ×1
+- Printing Telegraph · ×1
+- Privacy · ×1
+- Punjabi · ×1
+- QWERTY-like · ×1
+- QWERTZ German · ×1
+- QWPR · ×1
+- Qq · ×1
+- Roman numerals · ×1
+- Romani language · ×1
+- Romanian-specific characters · ×1
+- Romanization · ×1
+- Rr · ×1
+- Russian · ×1
+- Sakha · ×1
+- Scots language · ×1
+- Scottish Gaelic · ×1
+- Scottish Gaelic alphabet · ×1
+- Serbian · ×1
+- Setswana · ×1
+- Sh · ×1
+- ShapeWriter · ×1
+- Shift · ×1
+- Shift & right Alt · ×1
+- Shift keys · ×1
+- Singapore · ×1
+- Sinhala · ×1
+- Skolt Sámi · ×1
+- Slovak · ×1
+- Slovakia · ×1
+- Slovenian · ×1
+- Sora · ×1
+- South Africa · ×1
+- South America · ×1
+- Southern Sámi · ×1
+- Soviet Union · ×1
+- Spanish · ×1
+- Spanish label · ×1
+- Spread · ×1
+- Ss · ×1
+- Stamp · ×1
+- Standard · ×1
+- Standards · ×1
+- Stenotype · ×1
+- Supr · ×1
+- SureType · ×1
+- Svorak · ×1
+- Swedish · ×1
+- Swedish keyboard · ×1
+- Swedish language · ×1
+- Swedish layout · ×1
+- Swedish-speaking Finns · ×1
+- SwiftKey · ×1
+- Swiss French · ×1
+- Swype · ×1
+- Syriac · ×1
+- Syriac Phonetic · ×1
+- Sz · ×1
+- Sámi · ×1
+- Sámi languages · ×1
+- T9 · ×1
+- Tajik · ×1
+- Tamil · ×1
+- Tamil Anjal · ×1
+- Tatar · ×1
+- Telephone · ×1
+- Telugu · ×1
+- Terms of Use · ×1
+- Tetragraphs · ×1
+- Th · ×1
+- Thai Kedmanee · ×1
+- Thai Pattachote · ×1
+- The euro sign can be entered by pressing AltGr + E · ×1
+- The ± § key is added on the left of the ! 1 key · ×1
+- This list may not reflect recent changes · ×1
+- Thumb board · ×1
+- Tibetan · ×1
+- Tifinagh · ×1
+- TouchPal · ×1
+- Trademarks · ×1
+- Trigraphs · ×1
+- Tt · ×1
+- Turkey · ×1
+- Turkish · ×1
+- Turkmen · ×1
+- Two handed · ×1
+- Typewise · ×1
+- US · ×1
+- US ANSI-standard QWERTY keyboard · ×1
+- US International · ×1
+- USB · ×1
+- Unicode · ×1
+- United Kingdom · ×1
+- United States · ×1
+- Uruguay · ×1
+- Uu · ×1
+- Uyghur · ×1
+- Uzbek Cyrillic · ×1
+- Various · ×1
+- Velotype · ×1
+- Vietnamese · ×1
+- Vietnamese language and computers · ×1
+- Virtual · ×1
+- Vista · ×1
+- Vv · ×1
+- Wales · ×1
+- Wayback Machine · ×1
+- Wayland · ×1
+- Welsh · ×1
+- Welsh alphabet · ×1
+- Windows · ×1
+- Windows 8 · ×1
+- Windows XP SP2 · ×1
+- Wolof · ×1
+- Workman keyboard layout · ×1
+- Ww · ×1
+- X-SAMPA · ×1
+- X11 · ×1
+- XT9 · ×1
+- Xx · ×1
+- Yoruba · ×1
+- Yy · ×1
+- Zz · ×1
+- af · ×1
+- airkey · ×1
+- al · ×1
+- am · ×1
+- apex300 · ×1
+- apple · ×1
+- ara · ×1
+- armada · ×1
+- at · ×1
+- au · ×1
+- az · ×1
+- ba · ×1
+- bd · ×1
+- be · ×1
+- benqx · ×1
+- bg · ×1
+- br · ×1
+- brai · ×1
+- brother · ×1
+- bt · ×1
+- btc5090 · ×1
+- btc9000 · ×1
+- bw · ×1
+- by · ×1
+- ca · ×1
+- cd · ×1
+- ch · ×1
+- chicony · ×1
+- cm · ×1
+- cn · ×1
+- custom · ×1
+- cz · ×1
+- de · ×1
+- dell · ×1
+- dell101 · ×1
+- dellm65 · ×1
+- dexxa · ×1
+- diamond · ×1
+- dk · ×1
+- dtk2000 · ×1
+- dz · ×1
+- ee · ×1
+- eg · ×1
+- epo · ×1
+- es · ×1
+- et · ×1
+- everex · ×1
+- fi · ×1
+- flexpro · ×1
+- fo · ×1
+- fr · ×1
+- gb · ×1
+- ge · ×1
+- genius · ×1
+- gh · ×1
+- gn · ×1
+- gr · ×1
+- hhk · ×1
+- hp250x · ×1
+- hp500fa · ×1
+- hp5xx · ×1
+- hp6000 · ×1
+- hpdv5 · ×1
+- hpi6 · ×1
+- hpxe3gc · ×1
+- hpxe3gf · ×1
+- hr · ×1
+- hu · ×1
+- iPod Touch · ×1
+- iTap · ×1
+- id · ×1
+- ie · ×1
+- il · ×1
+- in · ×1
+- ipaq · ×1
+- iq · ×1
+- ir · ×1
+- is · ×1
+- it · ×1
+- itouch · ×1
+- jp · ×1
+- jp106 · ×1
+- ke · ×1
+- kg · ×1
+- kh · ×1
+- kinesis · ×1
+- kr · ×1
+- kr106 · ×1
+- kz · ×1
+- la · ×1
+- languages of Finland · ×1
+- languages of the European Union · ×1
+- latam · ×1
+- lk · ×1
+- logicd · ×1
+- logicda · ×1
+- logiik · ×1
+- logiitc · ×1
+- logimel · ×1
+- lt · ×1
+- lv · ×1
+- ma · ×1
+- mandoc · ×1
+- md · ×1
+- me · ×1
+- mk · ×1
+- ml · ×1
+- mm · ×1
+- mn · ×1
+- mt · ×1
+- mv · ×1
+- mx1998 · ×1
+- mx2500 · ×1
+- mx2750 · ×1
+- my · ×1
+- ng · ×1
+- nl · ×1
+- no · ×1
+- not QWERTY-like · ×1
+- np · ×1
+- nz · ×1
+- olpc · ×1
+- oretec · ×1
+- parts of Scotland · ×1
+- pc101 · ×1
+- pc102 · ×1
+- pc104 · ×1
+- pc105 · ×1
+- pc86 · ×1
+- pc98 · ×1
+- ph · ×1
+- pk · ×1
+- pl · ×1
+- ppkb · ×1
+- pt · ×1
+- qtronix · ×1
+- raw · ×1
+- ro · ×1
+- rs · ×1
+- ru · ×1
+- se · ×1
+- si · ×1
+- sk · ×1
+- sk1300 · ×1
+- sk2500 · ×1
+- sk6200 · ×1
+- sk7100 · ×1
+- sn · ×1
+- sp_inet · ×1
+- standard US · ×1
+- sven · ×1
+- sven303 · ×1
+- sy · ×1
+- symplon · ×1
+- teck227 · ×1
+- teck229 · ×1
+- tg · ×1
+- th · ×1
+- tj · ×1
+- tm · ×1
+- tm2020 · ×1
+- tr · ×1
+- trust · ×1
+- trustda · ×1
+- tw · ×1
+- two standard keyboard layouts for Maltese · ×1
+- txt · ×1
+- tz · ×1
+- ua · ×1
+- us · ×1
+- uz · ×1
+- vn · ×1
+- winbook · ×1
+- yahoo · ×1
+- za · ×1
+- § French · ×1
+- § US-International · ×1
+- § US-International in the Netherlands · ×1
+- § United Kingdom · ×1
+- ŪGJRMV · ×1
+- ↩ Return · ×1
+- ↵ Enter is ↵ Entrée . [ 12 ] · ×1
+- ⇧ Maiusc · ×1
+- ⇪ Bloc Maiusc · ×1

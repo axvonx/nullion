@@ -1,0 +1,1074 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## chess-engine · Name a chess engine
+- /vendor/chessground/LICENSE · ×1
+- 2'505'748 games · ×1
+- 4-CPU engines · ×1
+- 40/2 FRC · ×1
+- 4kc 9.0 64-bit · ×1
+- 4ku 4.0 64-bit · ×1
+- 7-zip · ×1
+- 8-CPU engines · ×1
+- :Category:Various Engine Classifications · ×1
+- ALChess 1.84 · ×1
+- Abbess 2022B · ×1
+- Abrok 5.0 · ×1
+- Absolute Zero 2.4.7.2 64-bit · ×1
+- Abyssal 1.0.0 64-bit · ×1
+- Achillees 1.0 64-bit · ×1
+- Aconcagua 5.2.0 64-bit · ×1
+- AdaChess 4.0 64-bit · ×1
+- Adam 3.3 · ×1
+- Admete 1.9.0 64-bit · ×1
+- AdroitChess 0.4 · ×1
+- Aestra 2.1.0 64-bit · ×1
+- Aice 0.99.2 · ×1
+- Ajedrez Tactico 2.73b · ×1
+- Alaric 707 · ×1
+- Alarm 0.93.1 · ×1
+- Alex 2.14a 64-bit · ×1
+- Alexandria 9.0.0 64-bit 4CPU · ×1
+- Alf 1.09 · ×1
+- Alfil 15.7 64-bit 4CPU · ×1
+- AliChess 4.25 · ×1
+- All engines · ×1
+- All games are compressed with 7-zip · ×1
+- All pages · ×1
+- Alpha I · ×1
+- Altair 7.0.0 64-bit 4CPU · ×1
+- Amateur 2.82 · ×1
+- Amira 1.82 64-bit · ×1
+- Amoeba 3.4 64-bit 4CPU · ×1
+- Amundsen 0.80 · ×1
+- Amy 0.9.7 64-bit · ×1
+- Amyan 1.72 · ×1
+- AnMon 5.75 · ×1
+- Anaconda 2.0.1 · ×1
+- Anaconda or Anaconda Chess · ×1
+- Anatoli 0.35k · ×1
+- Andrés Manzanares Campillo · ×1
+- Andscacs 0.95 64-bit 4CPU · ×1
+- Anechka 0.08 · ×1
+- Anka 0.6.3 64-bit · ×1
+- Annie 1.2 64-bit · ×1
+- Anodos 1.3.0 64-bit · ×1
+- Ant 2006-F · ×1
+- Anubis 3.06 64-bit · ×1
+- Apep 0.1.0 · ×1
+- Apollo 1.2.1 64-bit · ×1
+- Apotheosis 4.0.1 64-bit · ×1
+- Arabian Knight 1.55 64-bit · ×1
+- Aramis 1.4.0 64-bit · ×1
+- Arasan 25.2 64-bit 4CPU · ×1
+- Arcanum 2.8 64-bit · ×1
+- Ares 5.45 64-bit · ×1
+- Ares by Charles Roberson · ×1
+- Ares by Frans van Gool and Erik Leenders · ×1
+- Arion 1.7 · ×1
+- Aristarch 4.50 · ×1
+- Armageddon 2.308 · ×1
+- Arminius 2018-12-23 64-bit · ×1
+- Askaig 20260811 64-bit · ×1
+- Aspen 2.3.0 64-bit · ×1
+- Asterisk 0.6 · ×1
+- Astra 7.0 64-bit 4CPU · ×1
+- Asymptote 0.8 64-bit 4CPU · ×1
+- Atak 6.8 · ×1
+- Atlas 4.35 64-bit · ×1
+- Atlas by Andrés Manzanares Campillo · ×1
+- Aurora 1.28.1 64-bit · ×1
+- Austerlitz 1.4.7 64-bit · ×1
+- Australian rules football · ×1
+- Authors and programs. The compiled list · ×1
+- Avalanche 5.0.0 64-bit · ×1
+- Averno 0.81 · ×1
+- Axolotl 1.9 64-bit · ×1
+- Ayito 0.2.994 · ×1
+- BACE 4.6 · ×1
+- BBChess 1.3b · ×1
+- BBChess by Borko Bošković · ×1
+- BBchess by Bernard Brioit · ×1
+- BSC 3.9 · ×1
+- Back to CCRL 40/15 · ×1
+- Bagatur 5.3 64-bit · ×1
+- Baislicka 1.0 64-bit · ×1
+- Barbarossa 0.7.0 64-bit · ×1
+- Bayeselo · ×1
+- BeLL 0.0.41 64-bit · ×1
+- BeRoChess 1.00 32-bit · ×1
+- Bearded N44.5 64-bit · ×1
+- Beef 0.3.6 64-bit · ×1
+- Belette 3.0.0 64-bit · ×1
+- Beowulf 2.4a 64-bit · ×1
+- Berserk 14 64-bit 4CPU · ×1
+- Bestia 0.90 · ×1
+- Betsabe II 2023 64-bit · ×1
+- BibiChess 0.5 · ×1
+- Bienchen 1.0 64-bit · ×1
+- BigLion 2.23w · ×1
+- BikJump 3.1 64-bit · ×1
+- Bills Bare Bones Chess aka Basic-Chess · ×1
+- Bishop and knight checkmate · ×1
+- Bison 9.11 64-bit · ×1
+- Bit-Genie 9 64-bit · ×1
+- Bitfoot 1.0.d9aeb43 64-bit · ×1
+- Bitfox 3.0.0 64-bit · ×1
+- Black Marlin 9.0 64-bit 4CPU · ×1
+- BlackBishop 1.0 · ×1
+- BlackCore 6.0 64-bit 4CPU · ×1
+- BlackMamba 2.0 64-bit 4CPU · ×1
+- Blitz 2+1 · ×1
+- Blitz Archive · ×1
+- Blitzkrieg rev337 64-bit · ×1
+- Blocky 2.0.0 64-bit · ×1
+- Blunder 8.5.5 64-bit · ×1
+- Bobby Fischer Teaches Chess · ×1
+- Bobcat 8.0 64-bit 4CPU · ×1
+- Bodo 0.2b · ×1
+- Booot 7.4 64-bit 4CPU · ×1
+- Bouquet 1.8 64-bit 4CPU · ×1
+- Boychesser 1.0 64-bit · ×1
+- Bread 4.0.0 64-bit · ×1
+- Bright 0.4a 4CPU · ×1
+- Bruja 1.9.1 64-bit · ×1
+- Brutus 8.05 64-bit · ×1
+- Bubble 1.5 · ×1
+- BugChess by Erik van het Hof and Hermen Reitsma · ×1
+- BugChess2 1.9 64-bit 4CPU · ×1
+- BugChess2 by by François Karr and Jean-Philippe Karr · ×1
+- Bullitchess 1.0 64-bit · ×1
+- Bumblebee 1.0 64-bit · ×1
+- Butcher 1.61 64-bit · ×1
+- Buzz 0.08 64-bit · ×1
+- CC BY-SA 3.0 · ×1
+- CCCP the Columbia Computer Chess Program · ×1
+- CCRL · ×1
+- CDrill 1800 build 4 · ×1
+- CHEKMO-II · ×1
+- CT800 1.45 64-bit · ×1
+- Cadie 2.1 64-bit · ×1
+- Caipora 3.8 64-bit · ×1
+- Caissa 2.0 64-bit 4CPU · ×1
+- Caligula 8.0 64-bit · ×1
+- Caligula by Gerardo Castaño Recio · ×1
+- Caligula by Pedro Castro · ×1
+- Calvin 6.1.1 64-bit 4CPU · ×1
+- Camel 1.6.0 64-bit · ×1
+- Capivara LK 0.09b02f 64-bit · ×1
+- Carballo 1.7 64-bit · ×1
+- Carp 3.0.0 64-bit 4CPU · ×1
+- Casanchess 2.1 64-bit · ×1
+- Casper rev4 64-bit · ×1
+- Catalyst 3.1.0 64-bit · ×1
+- Cataphract 1.5.1 64-bit 4CPU · ×1
+- Categories · ×1
+- Category:Chess engines from Wikipedia · ×1
+- CeeChess 2.2 64-bit · ×1
+- Ceibo 1.10 64-bit · ×1
+- Celeris 2.0 64-bit · ×1
+- Cepimetheus 17.0.0 64-bit · ×1
+- Cerebro 3.03d · ×1
+- CeylonDemon 3.3 64-bit · ×1
+- Chafitz Modular Game System · ×1
+- Chal 2.0.0 64-bit · ×1
+- ChandraChess 2.0 64-bit · ×1
+- Chaturanga 2.4.3 · ×1
+- Chaturanga by John Poduska Jr · ×1
+- Chaturanga by Stefano Malloggi · ×1
+- Cheating in chess doping · ×1
+- Cheers 1.0.0 64-bit · ×1
+- Cheese 3.2.0 64-bit · ×1
+- Chenard 2018.03.06 64-bit · ×1
+- Cheng 4.48 64-bit 4CPU · ×1
+- Chesley r323 64-bit · ×1
+- Chess 0.5 by Larry Atkin and Peter W. Frey · ×1
+- Chess 0.5X by Wim Elsenaar · ×1
+- Chess 7.0 by Larry Atkin · ×1
+- Chess Champion Pocket Chess · ×1
+- Chess Champion Super System III · ×1
+- Chess Christy by Bruno Bras · ×1
+- Chess Engine List from Ron Murawski's Computer-Chess Wiki · ×1
+- Chess Programming Wiki · ×1
+- Chess System Tal 2.00 Elo 64-bit 4CPU · ×1
+- Chess Tiger 2007.1 · ×1
+- Chess Variants · ×1
+- Chess books opening books · ×1
+- Chess engine from Wikipedia · ×1
+- Chess in the arts early literature · ×1
+- Chess museums Bobby Fischer Center · ×1
+- Chess notation algebraic · ×1
+- Chess-3 4.0 64-bit · ×1
+- Chess324 · ×1
+- ChessAlex 2.0r4 · ×1
+- ChessBin.com = ChessCore · ×1
+- ChessBrainVB 3.74 4CPU · ×1
+- ChessGM 0.7.0 64-bit · ×1
+- ChessKISS 1.8d 64-bit · ×1
+- ChessMaster aka Chess Champion Super System III · ×1
+- ChessMind 0.82 · ×1
+- Chessatron 1.3.14159 64-bit · ×1
+- Chessmaster 11 Archangel · ×1
+- Chessnix 1.4 64-bit · ×1
+- ChessterfieldCL i5a · ×1
+- Chezzz 1.0.3 · ×1
+- Chiron 5 64-bit 4CPU · ×1
+- Chispa 4.0.3 · ×1
+- Chronos 1.9.9 32-bit · ×1
+- Cicada 0.1 64-bit · ×1
+- Cinder 0.6.1 64-bit 4CPU · ×1
+- Cinnamon 2.5 64-bit · ×1
+- Clarabit 1.00 32-bit · ×1
+- Clarity 7.2.0 64-bit 4CPU · ×1
+- Clever Girl r160 64-bit · ×1
+- Clockwork dev-20260611 64-bit · ×1
+- Clover 9.0 64-bit 4CPU · ×1
+- Clovis III 64-bit · ×1
+- Clueless 1.4 · ×1
+- Cmcchess 2.6 64-bit · ×1
+- Coco 1.5.1 64-bit · ×1
+- Coda 0.9.4 64-bit 4CPU · ×1
+- Coiled 1.1 · ×1
+- Colossus 2026c 64-bit · ×1
+- Combusken 2.0.0 64-bit 4CPU · ×1
+- Comet B68 · ×1
+- Company · ×1
+- Comparison of chess video games · ×1
+- Complete Chess System II · ×1
+- Complete list · ×1
+- Computer chess championships CCC · ×1
+- Conic X · ×1
+- Constellation = Novag Constellation · ×1
+- Cosette 5.1 64-bit · ×1
+- Counter 5.0 64-bit 4CPU · ×1
+- Crafty 25.2 64-bit 4CPU · ×1
+- Credits · ×1
+- Critter 1.6a 64-bit 4CPU · ×1
+- Crossroads Guitar Festival 2007 · ×1
+- Crownd 1.0 64-bit · ×1
+- Crustik 0.5.0 64-bit · ×1
+- CuckooChess 1.12 32-bit · ×1
+- Cupcake 1.1a 64-bit · ×1
+- Cwtch 7.1 64-bit · ×1
+- CyberPagno 3.0 64-bit · ×1
+- Cyrano 0.6b17 32-bit · ×1
+- DGT Pi · ×1
+- Dabbaba 5.67 · ×1
+- Daly CP · ×1
+- Damas 9 · ×1
+- DanaSah 9.1 64-bit · ×1
+- Dark Toga 1.1 64-bit · ×1
+- Darky 0.5d · ×1
+- Daydreamer 1.75 64-bit · ×1
+- Dedicated · ×1
+- Deep Blue versus Kasparov · ×1
+- Deep Junior 13 64-bit 4CPU · ×1
+- Deep Shredder 14 64-bit 4CPU · ×1
+- Deep Sjeng 3.6 a107 64-bit · ×1
+- DeepBrutePos » PuppetMaster · ×1
+- Deepov 0.4.1 64-bit · ×1
+- Defenchess 2.2 64-bit 4CPU · ×1
+- Delfi 5.4 · ×1
+- Delocto 200419 64-bit · ×1
+- Delphil 3.2 64-bit 4CPU · ×1
+- Demolito 2021-10-04 64-bit · ×1
+- Der Bringer 1.9 · ×1
+- Detroid 1.0.1 64-bit · ×1
+- Deus X · ×1
+- Deuterium 2019.2.37.73 64-bit · ×1
+- Devel 3.8.4 · ×1
+- Devre 7.0 64-bit 4CPU · ×1
+- Diablo 0.5.1 · ×1
+- Didactic · ×1
+- Dimitri 4.99 · ×1
+- Dirty Urusel 64-bit · ×1
+- DisasterArea 1.65 64-bit 4CPU · ×1
+- DiscoCheck 5.2 64-bit · ×1
+- Disney's Aladdin Chess Adventures · ×1
+- Djinn 1.021 64-bit · ×1
+- Dog 4.10.2 64-bit · ×1
+- Dolphin 2.2 64-bit · ×1
+- Donna 4.0 64-bit · ×1
+- Dorky 5.1 64-bit · ×1
+- Dorpsgek Eve's Temptation 64-bit · ×1
+- Download Engines hosted by Ed Schröder 2 · ×1
+- Downloads from RWBC by Günther Simon · ×1
+- Downloads from sdchess.ru · ×1
+- Dragon / Accelerated Dragon · ×1
+- Dragon 4.6 · ×1
+- Dragon by Komodo 3.3 64-bit 4CPU · ×1
+- Dragon of MORS 0.2.0 64-bit · ×1
+- Dreamer 0.3.0 64-bit · ×1
+- Drofa 4.0.0 64-bit 4CPU · ×1
+- Drosophila 1.6 64-bit · ×1
+- Dual 0.4.3 64-bit · ×1
+- Dumb 2.3 64-bit · ×1
+- Dynamic Lists Chess Variants · ×1
+- E.T. Chess 13.01.08 · ×1
+- ECE 26.10 64-bit · ×1
+- ECO statistics · ×1
+- EXchess 7.97b 64-bit 4CPU · ×1
+- Ecce 1.0 · ×1
+- Echekinator 1.3 64-bit · ×1
+- Echo 1.0.2 64-bit · ×1
+- Eeyore 1.52 64-bit · ×1
+- Eggnog-Dev · ×1
+- Eia 0.3 · ×1
+- Eidolon 1.0.0 64-bit · ×1
+- Eleanor 4.1 64-bit 4CPU · ×1
+- Elixir 3.0 64-bit 4CPU · ×1
+- Ember 1.4.0 64-bit · ×1
+- Embla 2.0.7 64-bit · ×1
+- Endspiel 2.0.0 64-bit · ×1
+- Engine Download List from Ron Murawski's Computer-Chess Wiki · ×1
+- Engine Hardware · ×1
+- Engines written in which programming language? · ×1
+- Enigma 1.1.4 · ×1
+- EnkoChess 290818 · ×1
+- Eonego 0.1.0 64-bit · ×1
+- Equinox 3.20 64-bit 4CPU · ×1
+- Equisetum 1.0 64-bit · ×1
+- Erebus 2.2.7 64-bit · ×1
+- Erinn 2.0 64-bit · ×1
+- Esc 1.16 · ×1
+- Ethereal 14.25 64-bit 4CPU · ×1
+- Etude 0.1.2 · ×1
+- Eubos 4.5 64-bit · ×1
+- Eunoia v1 64-bit · ×1
+- Euwe 2.1.0 64-bit · ×1
+- EveAnn 9.0 64-bit · ×1
+- Exacto 0.e 64-bit · ×1
+- Excalibur Alexandra The Great · ×1
+- Excalibur Ivan II The Conqueror · ×1
+- Excalibur Ivan The Terrible · ×1
+- Experimental · ×1
+- Expositor 2BR17 64-bit 4CPU · ×1
+- External Links Chess Engines · ×1
+- FPS MMOFPS · ×1
+- FabChess 1.16 64-bit 4CPU · ×1
+- Facon 1.8-Cabo 64-bit · ×1
+- Faile 1.4.4 · ×1
+- Fatalii 0.10.0 64-bit · ×1
+- Feuerstein 0.4.6.1 · ×1
+- Fidelity Ultimate Chess Challenge · ×1
+- Fire 9.3 64-bit 4CPU · ×1
+- FireFly 2.7.2 64-bit · ×1
+- Fischerle 0.9.80 SE 64-bit · ×1
+- Fizbo 2 64-bit 4CPU · ×1
+- Floyd 0.9 64-bit · ×1
+- Flux 2.2.1 64-bit · ×1
+- Fornax 4.0 64-bit · ×1
+- FoxChess 1.2 64-bit · ×1
+- FoxSEE 8.2 64-bit · ×1
+- Francesca MAD 0.34a 64-bit · ×1
+- FrankWalter 2.4.0 64-bit · ×1
+- Franky 1.0 64-bit · ×1
+- Free 4-CPU engines · ×1
+- Free 8-CPU engines · ×1
+- Free engines · ×1
+- Free multi-CPU engines · ×1
+- Free single-CPU engines · ×1
+- Frenzee 3.5.19 64-bit · ×1
+- Freyr 1.068 64-bit · ×1
+- Fridolin 4.00 64-bit · ×1
+- Fritz 20 64-bit 4CPU · ×1
+- Frolic 1.9 64-bit · ×1
+- Frozenight 6.0.0 64-bit 4CPU · ×1
+- Fructosita 3.3.0 64-bit · ×1
+- GChess IV 0.2.0 · ×1
+- GK 2100 · ×1
+- GNU Chess 5.60 64-bit · ×1
+- GOOB 2.1 64-bit · ×1
+- Gaia 4.4.3 64-bit 4CPU · ×1
+- Galjoen 0.40 64-bit · ×1
+- Games by ECO · ×1
+- Games by engine · ×1
+- Games by month · ×1
+- Games by opening · ×1
+- Gandalf 7 64-bit · ×1
+- GarboChess 3.0 64-bit · ×1
+- Gaviota 1.0 64-bit 4CPU · ×1
+- Gecko 0.40 64-bit · ×1
+- Genesis by Claudio Bollini · ×1
+- Genesis by Eric van Riet Paap · ×1
+- Geography of chess Africa South Africa · ×1
+- Ghost 3.1 64-bit 4CPU · ×1
+- Gibbon 2.60a 64-bit · ×1
+- Gilipol 2.00 64-bit · ×1
+- Ginkgo 5.40 64-bit 4CPU · ×1
+- Giraffe 20150908 64-bit · ×1
+- Glass 2.0 64-bit · ×1
+- Glaurung 2.2 64-bit 4CPU · ×1
+- GnuCheese 1.00 64-bit · ×1
+- Godel 7.0 64-bit · ×1
+- Gogobello 2.2 64-bit 4CPU · ×1
+- Goldfish 1.13.0 64-bit · ×1
+- Googleplex Starthinker 1.6 64-bit · ×1
+- GopherCheck 0.2.3 64-bit · ×1
+- Gosu 0.16 · ×1
+- Graduate Chess = Mini Chess · ×1
+- Grail 3.0.0 64-bit · ×1
+- GreKo 2021.08 64-bit · ×1
+- Green Light Chess 3.01.2.2 · ×1
+- Greenblatt Chess Program · ×1
+- Greenblatt Chess Program = Mac Hack · ×1
+- Grizzly 1.40.1b · ×1
+- Gull 3 64-bit 4CPU · ×1
+- Gunborg 1.35 64-bit · ×1
+- Gyatso 1.6.0 64-bit · ×1
+- Gökyay Association Chess Museum · ×1
+- HIARCS 15.3.1 64-bit 4CPU · ×1
+- Hakkapeliitta TCEC v2 64-bit · ×1
+- Halogen 16 64-bit 4CPU · ×1
+- Hamsters 0.7.1 4CPU · ×1
+- Hannibal 1.7 64-bit 4CPU · ×1
+- Hardfiskur rev-cdeec8a 64-bit · ×1
+- Hedgehog 2.6 64-bit · ×1
+- Heimdall 1.5.2 64-bit · ×1
+- Heracles 0.6.16 · ×1
+- Hermann 2.8 64-bit · ×1
+- History of chess engines · ×1
+- Hobbes 4.0 64-bit 4CPU · ×1
+- Hokus-Pokus 0.6.3 · ×1
+- Homer 2.01 · ×1
+- Honzovy Sachy 2 64-bit · ×1
+- Horizon 4.4 · ×1
+- Horsie 1.1 64-bit 4CPU · ×1
+- Houdini 6 64-bit 4CPU · ×1
+- Hussar 0.4 · ×1
+- Hyperia v2 64-bit · ×1
+- IQ23.00 · ×1
+- Icarus 1.1.1 64-bit 4CPU · ×1
+- Ifrit m1.8 64-bit · ×1
+- Igel 3.7.0 64-bit 4CPU · ×1
+- Illumina 3.0 64-bit · ×1
+- Inanis 1.6.0 64-bit · ×1
+- Index of /chess/engines/Jim Ablett · ×1
+- Indian Defence Benoni Defence · ×1
+- Infrared 2.0.2 64-bit · ×1
+- Initiative first-move advantage · ×1
+- Integral v8 64-bit 4CPU · ×1
+- Intelligent Chess = SciSys Intelligent Chess · ×1
+- Intelligent Chess Software · ×1
+- Internet Correspondence Games Server · ×1
+- Internet chess server list · ×1
+- Invictus r382 64-bit 4CPU · ×1
+- Iris 2.0 64-bit · ×1
+- Irregular Bongcloud Attack · ×1
+- Isa 4.5 64-bit · ×1
+- J. Biit · ×1
+- JSBam 0.52 · ×1
+- Jabba 1.0 64-bit · ×1
+- Jackal 2.0.0 64-bit · ×1
+- Jacky Chess 25.12 64-bit · ×1
+- Javelin 3.0.0 64-bit · ×1
+- Jazz 840 64-bit 4CPU · ×1
+- Jellyfish 1.1 64-bit 4CPU · ×1
+- Jester by Stéphane Nguyen · ×1
+- Jet 1.2 64-bit · ×1
+- JikChess 0.02 64-bit · ×1
+- Joker 1.1.14 · ×1
+- Joker by Harm Geert Muller · ×1
+- Joker by Marc-François Baudot and Jean-Christophe Weill · ×1
+- Joker2 0.7.7 64-bit · ×1
+- Jonny 4.00 4CPU · ×1
+- Juggernaut 1.57 64-bit · ×1
+- Jumbo 0.7.0 64-bit · ×1
+- Junior Chess = Mini Chess · ×1
+- JustBot 0.5.0 64-bit · ×1
+- K2 0.99 · ×1
+- KMTChess 1.2.1 64-bit · ×1
+- Kanguruh 1.93 · ×1
+- Kasparov Sparc = Saitek Sparc · ×1
+- Kasparov versus the World · ×1
+- Keele 1.0 64-bit · ×1
+- KhepriChess 4.0.1 64-bit · ×1
+- Kimbo 1.0.0 64-bit · ×1
+- King of Kings 2.56 · ×1
+- King's Out 0.2.42 64-bit · ×1
+- Kingfisher 1.1.1 64-bit · ×1
+- Kiwi 0.6d 32-bit · ×1
+- KnightDreamer 3.3 · ×1
+- KnightX 5.0 64-bit · ×1
+- KnockOut 0.7.1 · ×1
+- Knur 20240903 64-bit · ×1
+- Kobra 2.1 64-bit · ×1
+- Kociolek 2.3 64-bit · ×1
+- Koivisto 9.0 64-bit 4CPU · ×1
+- Kreveta 2.3.1 64-bit · ×1
+- Ktulu 9 · ×1
+- Kuma 1.2 64-bit · ×1
+- Kurt 0.9.2.2 64-bit · ×1
+- LOS color legend: · ×1
+- LOS matrix All engines · ×1
+- La Dame Blanche 2.0c · ×1
+- La Máquina Preservadora. Programas de Ajedrez · ×1
+- Lambergar 1.5 64-bit · ×1
+- Laser 1.7 64-bit 4CPU · ×1
+- Laurifer 1.0 · ×1
+- Lc0 0.28.0 w744204 64-bit 4CPU · ×1
+- Leaf 1.0.1 64-bit · ×1
+- Learn how and when to remove this message · ×1
+- Leorik 3.2 64-bit · ×1
+- Lime 66 · ×1
+- Lishex 1.1.1 64-bit · ×1
+- List of "killed" engines · ×1
+- List of Internet chess servers · ×1
+- List of chess players amateurs · ×1
+- List of chess software · ×1
+- List of chess software from Wikipedia · ×1
+- List of strong chess tournaments · ×1
+- Lists of video games by genre · ×1
+- Little Goliath Evolution 3.16 64-bit · ×1
+- Little Wing 0.7.0 64-bit · ×1
+- LittleThought 1.052 64-bit · ×1
+- Lizard 11.2 64-bit 4CPU · ×1
+- Lodocase 240208 · ×1
+- Loki 3.5.0 64-bit · ×1
+- Loop M1-T 64-bit 4CPU · ×1
+- Lozza 11.0 64-bit · ×1
+- Luminex 5.15.0 64-bit · ×1
+- Luna 2.0.0 64-bit · ×1
+- Lunar 0.4.0 64-bit · ×1
+- Lux 5.0 64-bit · ×1
+- Lynx 1.11.0 64-bit · ×1
+- MACE-Kraken v1 64-bit · ×1
+- MIDA 2.3 64-bit · ×1
+- MMO MUD · ×1
+- MOBMAT 0.903d 64-bit · ×1
+- MORA 1.0.0 · ×1
+- MSCP 1.6h · ×1
+- MSU CP · ×1
+- Mac Chess Engines Repository · ×1
+- MadChess 3.4 64-bit · ×1
+- Madeleine 0.2 · ×1
+- Maelstrom 3.3.0 64-bit · ×1
+- MagicTree 3.5 64-bit · ×1
+- Mango Paola Ajedrez 4.1 · ×1
+- Mantissa 3.7.2 64-bit 4CPU · ×1
+- Mario Carbonell Martinez · ×1
+- Marvin 6.3.0 64-bit 4CPU · ×1
+- MatMoi 7.15.0-cct 32-bit · ×1
+- Matacz 1.4 · ×1
+- Matant 5.04 · ×1
+- Matheus 2.3 · ×1
+- Matilde 2008 64-bit · ×1
+- Maverick 1.5 64-bit · ×1
+- Maxwell 3.1-3 64-bit · ×1
+- Mediocre 0.4 · ×1
+- Meltdown 1.11 64-bit · ×1
+- Mephisto Gideon Professional · ×1
+- Merlin from Vienna University of Technology · ×1
+- Mess 0.3.0 64-bit · ×1
+- Micah 1.0 64-bit · ×1
+- Micro-Max 4.8 · ×1
+- Midnight 9 64-bit 4CPU · ×1
+- Minic 3.41 64-bit 4CPU · ×1
+- MinimalChess 0.6 64-bit · ×1
+- Minke 7.0.0 64-bit · ×1
+- MinkoChess 1.3 64-bit 4CPU · ×1
+- Mint 2.3 · ×1
+- Molybdenum 4.1 64-bit · ×1
+- Monarch 1.7 · ×1
+- Monik 2.2.3 32-bit · ×1
+- Monochrome · ×1
+- Monolith 3 64-bit · ×1
+- Morphy with Gruenfeld and Capablanca » Applied Concepts · ×1
+- Motor 0.9.0 64-bit · ×1
+- Movei 00.8.438 · ×1
+- Mr Bob · ×1
+- Mr Bob 2.0.0 64-bit · ×1
+- Multi-CPU engines · ×1
+- Murka 3 64-bit · ×1
+- Muse 0.953 64-bit · ×1
+- Mustang 4.97 · ×1
+- Myrddin 0.96 64-bit · ×1
+- Mythos 1.0.0 64-bit · ×1
+- N2 0.4 64-bit · ×1
+- NARC Next 4.1 64-bit · ×1
+- NG-Play 9.87 64-bit · ×1
+- NGN 0.3.0 64-bit · ×1
+- NN · ×1
+- NagaSkaki 5.12 · ×1
+- Nalwald 19 64-bit · ×1
+- Napoleon 1.8 64-bit · ×1
+- Naraku 1.4 · ×1
+- Native Engine List from Ron Murawski's Computer-Chess Wiki · ×1
+- Natwarlal 0.14 · ×1
+- Naum 4.6 64-bit 4CPU · ×1
+- Nawito 26.09 64-bit · ×1
+- Nebula 2.0 64-bit 4CPU · ×1
+- Needle 0.531 · ×1
+- Nemeton 1.8 4CPU · ×1
+- Nemo 1.0.1 64-bit · ×1
+- Nemorino 6.00 64-bit 4CPU · ×1
+- Neurosis 2.3 · ×1
+- Nightmare by Joost Buijs · ×1
+- Nightmare by Reinhold Gellner and Gaby von Rekowski · ×1
+- NikeeAI V-3 64-bit · ×1
+- Nimzo 8 · ×1
+- Nimzowitsch–Larsen Attack · ×1
+- NirvanaChess 2.5 64-bit 4CPU · ×1
+- NoC 4.20 64-bit · ×1
+- Noggin 2.1 64-bit · ×1
+- NoraGrace 2.0 64-bit · ×1
+- Novag Constellation = Constellation · ×1
+- Novag X · ×1
+- Nu-chess 1.0 64-bit 4CPU · ×1
+- Nullstar 032 64-bit · ×1
+- OBender 03.2016 64-bit · ×1
+- Oberon 0.04 · ×1
+- Obsidian 16.0 64-bit 4CPU · ×1
+- Octochess r5506 64-bit 4CPU · ×1
+- Odonata 1.1.0 64-bit · ×1
+- OliThink 5.11.9 64-bit · ×1
+- Olympics Olympic Esports Series · ×1
+- On naming one's chess program · ×1
+- Onno 1.2.70 64-bit 4CPU · ×1
+- Onslaught 2.1 64-bit · ×1
+- Onyx 2.0 64-bit · ×1
+- Open Game Four Knights Game · ×1
+- Open file Half-open file · ×1
+- Open source 4-CPU engines · ×1
+- Open source 8-CPU engines · ×1
+- Open source engines · ×1
+- Open source multi-CPU engines · ×1
+- Open source single-CPU engines · ×1
+- Opening statistics · ×1
+- Operating System · ×1
+- Opposite-coloured bishops · ×1
+- Orion 0.9 64-bit 4CPU · ×1
+- Other namespaces · ×1
+- Other world championships Women · ×1
+- Oxidation 0.7.2 64-bit · ×1
+- Oxide 3.0.0 64-bit · ×1
+- PLP 1661571 · ×1
+- PZChessBot 7.1 64-bit 4CPU · ×1
+- Pacque Expert by Bruno Bras · ×1
+- Panda 2.0 64-bit · ×1
+- Parrot 07.07.22 · ×1
+- PasKnight 2.0.0 64-bit · ×1
+- Patricia 5.1 64-bit · ×1
+- Patzer 3.80 · ×1
+- Patzer by Roland Pfister · ×1
+- Patzer by Werner Koch and Thomas Schäfer · ×1
+- Pawny 1.2 64-bit · ×1
+- Pea 10.0.0 64-bit · ×1
+- Peacekeeper 3.01 64-bit 4CPU · ×1
+- Pedantic 2.1.0 64-bit · ×1
+- Pepito 1.59.2 64-bit · ×1
+- Peras 3.6.0 64-bit · ×1
+- Perseus 1.1 64-bit · ×1
+- Petir 4.39 · ×1
+- Phalanx XXV · ×1
+- Pharaon 3.5.1 4CPU · ×1
+- Philemon C · ×1
+- Philou 3.7.1 64-bit · ×1
+- Pigeon 1.5.1 64-bit · ×1
+- Pingu 5.0.0 64-bit · ×1
+- Pirarucu 2.7.4 64-bit 4CPU · ×1
+- PlentyChess 7.0.0 64-bit 4CPU · ×1
+- Plisk 0.2.7d 64-bit · ×1
+- Pluto 1.0.0 64-bit · ×1
+- PolarChess 1.3 · ×1
+- Polaris 1.8.1 64-bit · ×1
+- Pooky 2.7 · ×1
+- Popochin 4.3 64-bit · ×1
+- Portrait of Chess Players · ×1
+- PostModernist 1016 · ×1
+- Potential Unlocked 64-bit · ×1
+- Pounce 3.0.0 64-bit · ×1
+- Predateur 2.2 64-bit · ×1
+- Prelude 2.1 64-bit · ×1
+- Presbyter 1.3.0 64-bit · ×1
+- Priessnitz 2.0.1 64-bit · ×1
+- Princhess 0.22.0 64-bit · ×1
+- Private · ×1
+- ProChess 1.02AD · ×1
+- ProChess by Edoardo Manino · ×1
+- Problem · ×1
+- Programming A Javascript Chess Engine · ×1
+- Programming Language · ×1
+- Programs competing at ICGA Tournaments · ×1
+- Prophet 5.2 64-bit · ×1
+- Protector 1.9.0 64-bit 4CPU · ×1
+- Protej dev_20251228a 64-bit · ×1
+- Protocol · ×1
+- Prune 4.0.1 64-bit · ×1
+- Pseudo 1.1 64-bit 4CPU · ×1
+- Publius 1.1 64-bit · ×1
+- Puffin 5.0 64-bit · ×1
+- Pulsar 2009-9b · ×1
+- Pulse 1.6.1 64-bit · ×1
+- PuppetMaster » DeepBrutePos · ×1
+- Pupsi2 0.09 64-bit · ×1
+- Qapla 0.4.0 64-bit · ×1
+- Quanticade Cronus 3.0 64-bit 4CPU · ×1
+- Quark 2.35 · ×1
+- Quazar 0.4 64-bit · ×1
+- Queen 4.05 64-bit · ×1
+- Queen and pawn vs. queen · ×1
+- Quirky 3.0 64-bit · ×1
+- RTS MMORTS · ×1
+- RWBC XB/UCI chronology from RWBC by Günther Simon · ×1
+- Radiance 5.0 64-bit · ×1
+- Rainman 0.7.5 · ×1
+- RamJet 0.13 · ×1
+- Random page · ×1
+- Ranita 2.4 · ×1
+- Raphael 4.2 64-bit 4CPU · ×1
+- Raptor by Frédéric Louguet · ×1
+- RataAeroespacial 0.2.1 · ×1
+- Rating system world rankings · ×1
+- Ratsu 2.1.0 64-bit · ×1
+- RattateChess 1.0 Nosferatu · ×1
+- Ravager 3.0 64-bit · ×1
+- Raven 1.30 64-bit · ×1
+- Razer 0.0 64-bit · ×1
+- Rebel 16.3 64-bit 4CPU · ×1
+- Reckless 0.9.0 64-bit 4CPU · ×1
+- RedQueen 1.1.98 64-bit 4CPU · ×1
+- Reger 0.09 · ×1
+- Renegade 1.2.0 64-bit 4CPU · ×1
+- Rengar 2.1.1 64-bit · ×1
+- Results matrix All engines · ×1
+- Revenge 4.0 64-bit 4CPU · ×1
+- Revolver 2.0 64-bit · ×1
+- Reyna 1.0 64-bit · ×1
+- Rhetoric 1.4.3 64-bit · ×1
+- Rice 8.0.0 64-bit · ×1
+- Rival 1.0.1 64-bit · ×1
+- Robin 0.983 · ×1
+- Robocide 20170718 64-bit · ×1
+- Robot · ×1
+- Roce 0.0390 · ×1
+- Rodent V 1.2 64-bit · ×1
+- Rodin 8.0 · ×1
+- RomiChess P3n 64-bit · ×1
+- Rook and bishop vs. rook · ×1
+- Rook and pawn vs. rook Lucena position · ×1
+- RookieMonster 1.9.9 64-bit · ×1
+- Root · ×1
+- Rose 1.0.1 64-bit · ×1
+- Rotor 0.7a · ×1
+- Roxie 0.6.4 64-bit · ×1
+- RubiChess 20240817 64-bit 4CPU · ×1
+- Rudim 3.0.5 64-bit · ×1
+- Ruffian 2.1.0 · ×1
+- RukChess 4.2.0 64-bit · ×1
+- Rusty-Rival 1.0.29 64-bit · ×1
+- RuthIron 21.9.6.7 64-bit · ×1
+- Ruthorin 1.9.9 64-bit · ×1
+- RuyDos 1.1.9 64-bit · ×1
+- Rybka 4 64-bit 4CPU · ×1
+- SC 1 · ×1
+- SC 2 · ×1
+- SOS 5.1 · ×1
+- SSSimpler 2.0.0 64-bit · ×1
+- STRO4K 5.0 64-bit · ×1
+- Sable 3.0.0 64-bit · ×1
+- Sacrifice Queen sacrifice · ×1
+- Sage 3.53 · ×1
+- Saitek Sparc = Kasparov Sparc · ×1
+- Sapeli 1.02 64-bit · ×1
+- Sapling 1.2.7 64-bit · ×1
+- Saruman 2017.08.10 64-bit · ×1
+- Saturn 1.3 64-bit · ×1
+- Sayuri 2018.03.06 64-bit · ×1
+- Scarlet 2.0 64-bit · ×1
+- Schach by Matthias Engelbach and Thomas Kreitmair · ×1
+- Schach by Rolf C. Smith and Franklin D. Ceruti · ×1
+- Schneckbert 3.0 64-bit · ×1
+- Schoenemann 0.5.0 64-bit · ×1
+- Schola 1.1.0 64-bit · ×1
+- Schooner 2.2 64-bit 4CPU · ×1
+- SciSys Graduate Chess = Mini Chess · ×1
+- SciSys Intelligent Chess · ×1
+- SciSys Intelligent Chess = Intelligent Chess · ×1
+- SciSys Junior Chess = Mini Chess · ×1
+- SciSys Mini Chess = Mini Chess · ×1
+- SciSys President = President Chess · ×1
+- SciSys Sensor Chess = Sensor Chess · ×1
+- SciSys Superstar = Superstar · ×1
+- SciSys Turbostar = Turbostar · ×1
+- Scorpio 2.8 64-bit 4CPU · ×1
+- SdBC 0.5.15.1 · ×1
+- Search · ×1
+- Seawall 20250322 64-bit · ×1
+- Seer 2.8.0 64-bit 4CPU · ×1
+- Senpai 3.0.2 64-bit · ×1
+- Sentinel 2.0 64-bit · ×1
+- Seredina 1.2c 64-bit · ×1
+- Serendipity 1.0 64-bit · ×1
+- Shadow 0.3 64-bit · ×1
+- ShakeyBot 2.1.0 64-bit · ×1
+- Shallow 5 64-bit · ×1
+- Shallow Blue 2.0.0 64-bit · ×1
+- Shallow Guess 1.1.0 64-bit · ×1
+- Shane's Chess Information Database · ×1
+- Shen Yu 2.0.1 64-bit · ×1
+- Shield 2.1 64-bit 4CPU · ×1
+- Sierżant was a predecessor of Porucznik · ×1
+- Simbelmyne 1.10.0 64-bit · ×1
+- SimpleChess 3.5.0 64-bit · ×1
+- Simplex 0.9.8 32-bit · ×1
+- Single-CPU engines · ×1
+- Sirius 9.0 64-bit 4CPU · ×1
+- Sissa 2.0 · ×1
+- Sjakk 2.2 64-bit · ×1
+- Skiull 0.3 64-bit · ×1
+- Slate 0.5.3 64-bit · ×1
+- Slibo 0.5.1 · ×1
+- Sloppy 0.2.2 64-bit · ×1
+- Sloth 2.3 64-bit · ×1
+- SlowChess Blitz 2.9 64-bit 4CPU · ×1
+- Small Potato 0.7.0 64-bit · ×1
+- Smallbrain 7.0 64-bit 4CPU · ×1
+- SmarThink 1.98 64-bit · ×1
+- Smash 1.0.3a 64-bit · ×1
+- Snitch 1.6.2 · ×1
+- Snowy 0.2 64-bit · ×1
+- SoFCheck 0.9 beta 64-bit · ×1
+- Soft Jacqueline Bras by Bruno Bras · ×1
+- Software License · ×1
+- Software for handling chess problems · ×1
+- Soldat III 0.187 64-bit · ×1
+- Solo 2.2.0 64-bit · ×1
+- Soomi 1.2.0b 64-bit · ×1
+- Sorgenkind 0.4 · ×1
+- SpaceDog 0.97.7 64-bit · ×1
+- Spaghet BologNNese 1.0 64-bit 4CPU · ×1
+- Spark 1.0 64-bit 4CPU · ×1
+- Spartan 1.0 · ×1
+- Special games · ×1
+- SpiderChess 070603 · ×1
+- Spike 1.4 Leiden 4CPU · ×1
+- Squared-chess 1.3.0 64-bit · ×1
+- Starzix 6.0 64-bit 4CPU · ×1
+- Stash 37.0 64-bit 4CPU · ×1
+- Stellar 1.4.3 64-bit · ×1
+- StockDory Koi 0.3 64-bit · ×1
+- StockNemo 5.7.0.0 64-bit · ×1
+- Stockfish 19 64-bit 4CPU · ×1
+- Storm 0.6 · ×1
+- Storm by Theo van der Storm · ×1
+- Stormphrax 8.0.0 64-bit 4CPU · ×1
+- Strelka 5.5 64-bit · ×1
+- Strong Malt 2.0 64-bit · ×1
+- Sturddle 2.7.0 64-bit · ×1
+- Sungorus 1.4 64-bit · ×1
+- Supernova 2.4 64-bit · ×1
+- Superultra 2.0 64-bit 4CPU · ×1
+- Surprise 4.3b13 · ×1
+- Svart 6 64-bit · ×1
+- Swedish Chess Computer Association · ×1
+- Sykora 4.0 64-bit · ×1
+- TBS MMOTBS · ×1
+- THE CHESS PORTAL · ×1
+- TJchess 1.3 64-bit · ×1
+- TSCP 1.81 · ×1
+- Taltos rev118 64-bit · ×1
+- Tantabus 2.0.0 64-bit · ×1
+- Tao 5.6 · ×1
+- Tarnished 6.0-Eternal 64-bit 4CPU · ×1
+- Tcheran 12.0 64-bit 4CPU · ×1
+- Tech 2 · ×1
+- Tech 3 · ×1
+- Tech 3 by Alexander Szabo · ×1
+- Teki 2 64-bit · ×1
+- Terra 3.4 · ×1
+- Testing · ×1
+- Texel 1.12 64-bit 4CPU · ×1
+- The Baron 3.44 64-bit 4CPU · ×1
+- The Bernstein Chess Program · ×1
+- The Fox · ×1
+- The Turk by Yngvi Björnsson and Andreas Junghanns · ×1
+- Thesis · ×1
+- Thinker 5.4c Inert 64-bit 4CPU · ×1
+- This list may not reflect recent changes · ×1
+- Thom 1.1.0 64-bit · ×1
+- Thor's Hammer 2.28 · ×1
+- Thrawn 3.3 64-bit · ×1
+- Tie-breaking in Swiss-system tournaments · ×1
+- Tigran 2.4n 64-bit · ×1
+- Timeline Versus de scachis · ×1
+- Tiny Chess 1.46 64-bit · ×1
+- Titan 1.1.0 64-bit 4CPU · ×1
+- Toad 3.0.0 64-bit · ×1
+- Toledo = Toledo 2000 by Gerardo Castaño Recio · ×1
+- Toledo by Óscar Toledo Gutiérrez · ×1
+- Tom Thumb 0.2 64-bit · ×1
+- Topple 0.8.1 64-bit 4CPU · ×1
+- Torch v4d 64-bit 4CPU · ×1
+- Tornado 9.0 64-bit · ×1
+- Trace 1.36 · ×1
+- Transgender people in chess · ×1
+- Trinity 1.0.0 64-bit · ×1
+- Trinket 3.5.0 64-bit · ×1
+- Triumviratus 8.0 64-bit 4CPU · ×1
+- Truncator 1.0 64-bit · ×1
+- Tucano 12.00 64-bit 4CPU · ×1
+- Tunguska 2.2 64-bit · ×1
+- Turbo Chess by Chris A. Thornton · ×1
+- Turbo Chess by Kaare Danielsen · ×1
+- Turbulence 0.0.8 64-bit · ×1
+- Twisted Logic 20100131x 64-bit · ×1
+- Typhoon 1.00-348 · ×1
+- Tytan 9.3 · ×1
+- UCI and Winboard download page · ×1
+- USC CP · ×1
+- Ufim 8.02 · ×1
+- Uralochka 3.42a 64-bit 4CPU · ×1
+- Ursus 1.1.0 64-bit · ×1
+- Vajolet2 3.2 64-bit · ×1
+- VanillaChess 2.6g · ×1
+- Various Engine Classifications · ×1
+- Velvet 8.1.1 64-bit 4CPU · ×1
+- Vengeance 3.0.0 64-bit · ×1
+- VeryChess 0.11.0 64-bit · ×1
+- Vice 1.0 64-bit · ×1
+- Video assistant referee system · ×1
+- Vienna University of Technology · ×1
+- Viridithas 20.0.0 64-bit 4CPU · ×1
+- WChess 1.06 · ×1
+- Wahoo 4.0.0 64-bit · ×1
+- Warrior 1.0.3 · ×1
+- Wasp 6.50 64-bit 4CPU · ×1
+- Waxman 2022 · ×1
+- Weak 1.0.0 64-bit · ×1
+- Website engines by Ed Schröder · ×1
+- Weiawaga 6.0 64-bit · ×1
+- Weini 0.0.23 64-bit · ×1
+- Weiss 2.0 64-bit 4CPU · ×1
+- What is the purpose of chess engines? · ×1
+- What separates the top engines from the rest? · ×1
+- WhiteCore 0.2 64-bit · ×1
+- Why Not · ×1
+- WildCat 8 · ×1
+- Willow 4.0 64-bit · ×1
+- Wilted 1.0.0.0 64-bit · ×1
+- Winter 4.0 64-bit 4CPU · ×1
+- World Chess Championship · ×1
+- World Chess Championship List · ×1
+- World Chess Hall of Fame · ×1
+- World Computer Chess Championship · ×1
+- Wowl 1.3.8 · ×1
+- Wuttang r2 64-bit · ×1
+- WyldChess 1.51 64-bit · ×1
+- Xiphos 0.6 64-bit 4CPU · ×1
+- Xpdnt 091007 · ×1
+- Yace 0.99.87 · ×1
+- Yakka 1.6 64-bit · ×1
+- Ynode 0234 64-bit 4CPU · ×1
+- Yukari 2025.11.1 64-bit · ×1
+- ZCT 0.3.2451 · ×1
+- Zahak 10.0 64-bit 4CPU · ×1
+- Zangdar 5.00.02 64-bit 4CPU · ×1
+- Zappa Mexico II 64-bit 4CPU · ×1
+- ZeroG 1.0.2 64-bit · ×1
+- Zeta Dva 0301 64-bit · ×1
+- Zeus 1.27 · ×1
+- Zeus by Gerardo Castaño Recio · ×1
+- Zevra 2.7 64-bit · ×1
+- ZigQueen 6.6.0 64-bit · ×1
+- Ziggurat 0.18 64-bit · ×1
+- Ziggurat by David Norris · ×1
+- Ziggy by Henk Kuyer and Auke Punter · ×1
+- Ziggy by Hrafn Eiríksson · ×1
+- Zoidberg 0.1 · ×1
+- Zoomies 5.2 64-bit · ×1
+- Zukertort Opening King's Indian Attack · ×1
+- Zurichess Neuchatel 64-bit · ×1
+- adding citations to reliable sources · ×1
+- akimbo 1.0.0 64-bit · ×1
+- algebraic · ×1
+- amateurs · ×1
+- annotation symbols · ×1
+- backward · ×1
+- bitbit 1.7 64-bit · ×1
+- books · ×1
+- by agreement · ×1
+- byte-knight 4.0.0 64-bit · ×1
+- c4ke 3.0 64-bit · ×1
+- category · ×1
+- chess engine · ×1
+- chess-at-nite · ×1
+- chess.cpp 4.10 64-bit · ×1
+- chess22k · ×1
+- chess22k 1.14 64-bit · ×1
+- chess4j · ×1
+- chessground · ×1
+- chessplusplus 1.2.0 64-bit · ×1
+- clone · ×1
+- clrsrc 1.4.0 64-bit · ×1
+- command-line interface · ×1
+- connected · ×1
+- consider supporting us · ×1
+- contributors · ×1
+- crem · ×1
+- descriptive · ×1
+- doping · ×1
+- doubled · ×1
+- early literature · ×1
+- endgame literature · ×1
+- engines · ×1
+- female · ×1
+- film · ×1
+- first-move advantage · ×1
+- fortress · ×1
+- glossary · ×1
+- grandmasters · ×1
+- graphical user interface · ×1
+- graphical user interfaces · ×1
+- iCE 4.0 64-bit 4CPU · ×1
+- ice4 v6.1 64-bit · ×1
+- improve this article · ×1
+- iota · ×1
+- isolated · ×1
+- joke chess · ×1
+- lichess.org · ×1
+- list · ×1
+- m1.0 · ×1
+- mainframes · ×1
+- matches · ×1
+- monty 1.0.0 64-bit · ×1
+- more citations · ×1
+- nanoSzachy 4.0 64-bit · ×1
+- news · ×1
+- newspapers · ×1
+- norms · ×1
+- novels · ×1
+- opening books · ×1
+- opposition · ×1
+- p4wn · ×1
+- paintings · ×1
+- passed · ×1
+- paulchen332 · ×1
+- paulchen332 0.1.1 64-bit · ×1
+- paw · ×1
+- pawn 4.0 64-bit 4CPU · ×1
+- pawno · ×1
+- pawnocchio 2.0.1 64-bit 4CPU · ×1
+- personal computers · ×1
+- pgnutil · ×1
+- pikoSzachy 4.1 · ×1
+- play strength · ×1
+- poetry · ×1
+- removed · ×1
+- rofChade 3.1 64-bit 4CPU · ×1
+- scholar · ×1
+- sdchess.ru · ×1
+- short stories · ×1
+- sireButItsAnEngine 1.1 64-bit · ×1
+- smartphones · ×1
+- smol.cs 1.61 64-bit · ×1
+- software · ×1
+- squared-chess · ×1
+- standard protocols · ×1
+- supercomputers · ×1
+- tablet computers · ×1
+- the exchange · ×1
+- tomitankChess 7.0 64-bit · ×1
+- triangulation · ×1
+- video game consoles · ×1
+- world rankings · ×1
+

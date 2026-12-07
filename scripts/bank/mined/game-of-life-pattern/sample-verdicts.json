@@ -1,0 +1,102 @@
+{
+ "Aircraft carrier": {
+  "member": false,
+  "tier_ok": false,
+  "why": "Not a Life pattern; an ordinary noun with no LifeWiki or Life-specific evidence."
+ },
+ "Crab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Crab is a named LifeWiki spaceship; kept from memory, with only a generic Wikipedia title as evidence. Specialist tier fits."
+ },
+ "Pond": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Pond is a named LifeWiki still life. Null pointer tier matches the boat/loaf group in the scope examples."
+ },
+ "toad": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Toad (period 2) is a LifeWiki oscillator, confirmed by the source line. The scope spec lists toad as off-by-one, not npe."
+ },
+ "4-engine Cordership": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named Cordership spaceship in LifeWiki's Cordership family; kept from memory. Race tier fits a specialist spaceship."
+ },
+ "Tumbler": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Tumbler is a named LifeWiki oscillator, kept from memory. Memory leak suggests systems people, but it is a specialist Life name, so race fits better."
+ },
+ "Canoe": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Canoe is a named LifeWiki still life, kept from memory. Race is a reasonable tier for an obscure still life."
+ },
+ "Barge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Barge is a named LifeWiki still life, kept from memory. Race is a reasonable tier for a less common still life."
+ },
+ "OTCA metapixel": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as an In example (a large named construction). OTCA is its LifeWiki short form. Heisenbug fits the spec's example tier."
+ },
+ "Eater": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Eater (Eater 1, 2, ...) is a named LifeWiki reaction pattern that consumes gliders, kept from memory. Memory leak is the wrong group; race fits a specialist name better."
+ },
+ "Loafer": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as a spaceship and as a race example. In scope."
+ },
+ "Coe ship": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Coe ship is a named LifeWiki spaceship, kept from memory. It is a specialist name, not deep internals, so heisenbug is too deep; race fits."
+ },
+ "pi-heptomino": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as a methuselah and a race example. π-heptomino is a spelling variant, which the rule treats as an alias."
+ },
+ "beehive": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Beehive is a named LifeWiki still life, quoted in the source line. The scope spec lists beehive as off-by-one, not npe."
+ },
+ "Copperhead": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as a spaceship and as a race example."
+ },
+ "loaf": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Loaf is a named LifeWiki still life, confirmed by the source line. The scope spec lists loaf as npe, not heisenbug."
+ },
+ "Snake": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Snake is a named LifeWiki still life, kept from memory. Race is a reasonable tier for an obscure still life."
+ },
+ "Weekender": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as a spaceship and as a race example."
+ },
+ "Rabbits": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Named in the scope spec as a methuselah. The source line is only a weak art-category hit, but the spec settles existence. Memory leak fits the methuselah group."
+ },
+ "Kok's galaxy": {
+  "member": true,
+  "tier_ok": true,
+  "why": "A named large still life in LifeWiki, kept from memory. Race fits a specialist name."
+ }
+}

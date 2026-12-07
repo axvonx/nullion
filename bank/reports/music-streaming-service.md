@@ -202,3 +202,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): Spinner, GhostTunes, Mixcrate, PeopleSound, Zedwap, Baboom, Resso, Muve Music, Juke, Ruckus, 8tracks, LAUNCHcast, Imeem, Myspace Music, Lala, Xiami Music, Wynk Music, Kuwo, Hungama Music, Zvuk, Jamendo, Audius, Apple Music Classical, Naxos Music Library, Nugs.net.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/music-streaming-service.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

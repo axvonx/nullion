@@ -1,0 +1,314 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## domain-specific-language · Name a domain-specific language
+- 1100/2200 series · ×1
+- 16-bit x86 · ×1
+- 36-bit computers 1101 · ×1
+- Ada 95 · ×1
+- Atom · ×1
+- Browse using · ×1
+- Browse using OpenLink Faceted Browser · ×1
+- C Sharp · ×1
+- COBOL [ 22 ] [ 23 ] [ 24 ] · ×1
+- Compiler-compiler · ×1
+- Concept · ×1
+- Creative Commons Attribution-ShareAlike 4.0 International · ×1
+- Domain-specific programming languages · ×1
+- Embedded: · ×1
+- F Sharp · ×1
+- Faceted Browser · ×1
+- Formats · ×1
+- Formats RDF: · ×1
+- Kategorie op Wikimedia · ×1
+- Kategoriya ning Wikimedia · ×1
+- Keysight VEE · ×1
+- LODmilla Browser · ×1
+- LodLive Browser · ×1
+- Microdata: · ×1
+- N-Triples · ×1
+- Non-English-based · ×1
+- OData: · ×1
+- OpenLink Faceted Browser · ×1
+- OpenLink Structured Data Editor · ×1
+- Other: · ×1
+- Pencil Code · ×1
+- Perl 5 · ×1
+- Property · ×1
+- Query languages · ×1
+- Sparql Endpoint · ×1
+- Sterling/Informatics · ×1
+- Tcl Tea · ×1
+- Turtle · ×1
+- Viciméid catagóir · ×1
+- Vikimedya kategorisi · ×1
+- Vikimédia ñemohenda · ×1
+- Vikipidiya:Shopni · ×1
+- Web programming · ×1
+- Wikimedia category · ×1
+- Wikimedia kategooria · ×1
+- Wikimedia projekta kategorija · ×1
+- Wikimedia категориясы · ×1
+- Wikimedia-Kategorie · ×1
+- Wikimedia-bólkur · ×1
+- Wikimedia-categorie · ×1
+- Wikimedia-kategori · ×1
+- Wikimedia-kategorie · ×1
+- Wikimedia-kategoriija · ×1
+- Wikimedia-kategory · ×1
+- Wikimedia-luokka · ×1
+- Wikimedia:Kategorija · ×1
+- Wikimedia:Klassys · ×1
+- Wikimedia:Ronnaghys · ×1
+- Wikimedia:ကဏ္ဍခွဲခြင်း · ×1
+- Wikimediako kategoria · ×1
+- Wikimédia-kategória · ×1
+- Wikipedia · ×1
+- Wîkîmediya:Kategorî · ×1
+- adding missing information · ×1
+- aspect-oriented · ×1
+- assembler · ×1
+- assembly language · ×1
+- authoring language · ×1
+- bytecode · ×1
+- categoria Vicimediorum · ×1
+- categoria Wikimedia · ×1
+- categoria de Wikimedia · ×1
+- categoria de um projeto da Wikimedia · ×1
+- categoria di un progetto Wikimedia · ×1
+- categorie în cadrul unui proiect Wikimedia · ×1
+- category · ×1
+- categoría de Wikimedia · ×1
+- categurìa 'e nu pruggette Wikimedia · ×1
+- catigurìa di nu pruggettu Wikimedia · ×1
+- citation needed · ×1
+- class-based · ×1
+- communicating sequential processes · ×1
+- compile time · ×1
+- compilers · ×1
+- concatenative programming language · ×1
+- concurrency · ×1
+- concurrent · ×1
+- constraint · ×1
+- constraint programming · ×1
+- constraints · ×1
+- context-free grammars · ×1
+- cross-platform · ×1
+- csh tcsh · ×1
+- curly brackets · ×1
+- data-structured language · ×1
+- database · ×1
+- dataflow · ×1
+- dataflow programming · ×1
+- dbc :Audio_programming_languages · ×1
+- dbc :Avionics_programming_languages · ×1
+- dbc :Computer_algebra_systems · ×1
+- dbc :Educational_programming_languages · ×1
+- dbc :Fourth-generation_programming_languages · ×1
+- dbc :Knowledge_representation_languages · ×1
+- dbc :Logic_programming_languages · ×1
+- dbc :MUMPS_programming_language_family · ×1
+- dbc :Numerical_programming_languages · ×1
+- dbc :Page_description_languages · ×1
+- dbc :Parser_generators · ×1
+- dbc :Programming_language_classification · ×1
+- dbc :Programming_languages · ×1
+- dbc :Proof_assistants · ×1
+- dbc :Query_languages · ×1
+- dbc :Robot_programming_languages · ×1
+- dbc :Scripting_languages · ×1
+- dbc :Simulation_programming_languages · ×1
+- dbc :Statistical_programming_languages · ×1
+- dbc :Systems_programming_languages · ×1
+- dbc :Typesetting_programming_languages · ×1
+- dbc :Web_programming · ×1
+- dbo · ×1
+- dbp · ×1
+- dbpedia.org · ×1
+- dbr :APT_ · ×1
+- dbr :AWK · ×1
+- dbr :Abstract-Type_and_Scheme-Definition_Language · ×1
+- dbr :Apple_Media_Tool · ×1
+- dbr :BANCStar_programming_language · ×1
+- dbr :BEFLIX · ×1
+- dbr :Bash_ · ×1
+- dbr :Bayesian_inference_using_Gibbs_sampling · ×1
+- dbr :CLIPS · ×1
+- dbr :CSMP_III · ×1
+- dbr :ColdFusion_Markup_Language · ×1
+- dbr :Collaborative_human_interpreter · ×1
+- dbr :Comet_ · ×1
+- dbr :Compiler-compiler · ×1
+- dbr :Cryptol · ×1
+- dbr :DYNAMO_ · ×1
+- dbr :Distributed_Application_Specification_Language · ×1
+- dbr :Domain-specific_entertainment_language · ×1
+- dbr :Domain-specific_language · ×1
+- dbr :EMML_ · ×1
+- dbr :Elm_ · ×1
+- dbr :Embedded_style_language · ×1
+- dbr :Emios · ×1
+- dbr :Enterprise_Mashup_Markup_Language · ×1
+- dbr :Fuzzy_Control_Language · ×1
+- dbr :G-code · ×1
+- dbr :Game_Oriented_Assembly_Lisp · ×1
+- dbr :Generative_Modelling_Language · ×1
+- dbr :Geometric_Description_Language · ×1
+- dbr :GrGen · ×1
+- dbr :Grammar-oriented_programming · ×1
+- dbr :Graphics_Layout_Engine · ×1
+- dbr :HILO_HDL · ×1
+- dbr :HyperCard · ×1
+- dbr :HyperFun · ×1
+- dbr :HyperTalk · ×1
+- dbr :IEEE_1855 · ×1
+- dbr :Inform · ×1
+- dbr :Interface_description_language · ×1
+- dbr :Judoscript · ×1
+- dbr :Keysight_VEE · ×1
+- dbr :LabWindows/CVI · ×1
+- dbr :Logo_ · ×1
+- dbr :MATLAB · ×1
+- dbr :M_Sharp · ×1
+- dbr :Macaulay2 · ×1
+- dbr :MetaPost · ×1
+- dbr :Net.Data · ×1
+- dbr :ObjectPAL · ×1
+- dbr :OpenSCAD · ×1
+- dbr :Oracle_Media_Objects · ×1
+- dbr :PLEXIL · ×1
+- dbr :PLEX_ · ×1
+- dbr :POSXML · ×1
+- dbr :POV-Ray · ×1
+- dbr :Pencil_Code_ · ×1
+- dbr :Programmable_Macro_Language · ×1
+- dbr :Psake · ×1
+- dbr :QuakeC · ×1
+- dbr :RTML · ×1
+- dbr :Red_ · ×1
+- dbr :Relevance_Language · ×1
+- dbr :Robot_Battle · ×1
+- dbr :SYCL · ×1
+- dbr :Sanguino3_G-Code · ×1
+- dbr :Sawzall_ · ×1
+- dbr :Scene_description_language · ×1
+- dbr :Solidity · ×1
+- dbr :Spacecraft_command_language · ×1
+- dbr :Stan_ · ×1
+- dbr :TACPOL_ · ×1
+- dbr :TADS · ×1
+- dbr :TREE-META · ×1
+- dbr :Text_Adventure_Development_System · ×1
+- dbr :VHDL · ×1
+- dbr :Verilog · ×1
+- dbr :XProc · ×1
+- dbt :Cat_main · ×1
+- dbt :Category_see_also · ×1
+- dbt :Commons_category · ×1
+- dct · ×1
+- declarative programming · ×1
+- disputed · ×1
+- distributed · ×1
+- domain-specific programming languages · ×1
+- embedded systems · ×1
+- esoteric programming language · ×1
+- expressions · ×1
+- file inclusion · ×1
+- foreign function interface · ×1
+- function composition · ×1
+- functional · ×1
+- functional programming · ×1
+- functions · ×1
+- game consoles · ×1
+- generators · ×1
+- generic functions · ×1
+- hardware description language · ×1
+- hexadecimal · ×1
+- high-level programming languages · ×1
+- higher-dimensional arrays · ×1
+- http://dbpedia.org · ×1
+- hygienic macros · ×1
+- imperative · ×1
+- imperative paradigm · ×1
+- imperative programming · ×1
+- improve this article · ×1
+- indentation · ×1
+- instruction sets · ×1
+- interpreter · ×1
+- invariants · ×1
+- is dbo · ×1
+- is dct · ×1
+- is skos · ×1
+- jamii ya Wikimedia · ×1
+- juxtaposition · ×1
+- kategori Wikimedia · ×1
+- kategori Wikimédia · ×1
+- kategori e Wikimedias · ×1
+- kategoria projektu Wikimedia · ×1
+- kategoria ti Wikimedia · ×1
+- kategorie na projektech Wikimedia · ×1
+- kategorija Wikimedie · ×1
+- kategorija na Wikimediji · ×1
+- kategorija w projektach Wikimedije · ×1
+- kategorio en Vikimedio · ×1
+- kategorya ng Wikimedia · ×1
+- kategória projektov Wikimedia · ×1
+- kawan Wikimèdia · ×1
+- lexical analyzers · ×1
+- logic-based · ×1
+- logical resolution · ×1
+- machine code · ×1
+- machine language · ×1
+- matrices · ×1
+- multiple dispatch · ×1
+- object-oriented · ×1
+- object-oriented programming · ×1
+- occam occam-π · ×1
+- operating system kernels · ×1
+- page de catégorie d'un projet Wikimedia · ×1
+- pajenn rummata eus Wikimedia · ×1
+- point-free · ×1
+- pointcut · ×1
+- postconditions · ×1
+- preconditions · ×1
+- preprocess · ×1
+- programmable logic controller · ×1
+- programming · ×1
+- programming language · ×1
+- programming languages · ×1
+- programming paradigm · ×1
+- protected mode · ×1
+- prototype-based · ×1
+- prov · ×1
+- quality standards · ×1
+- queries · ×1
+- rdf · ×1
+- rdfs · ×1
+- realtime systems · ×1
+- reliably sourced · ×1
+- relocatable · ×1
+- run time · ×1
+- seventh generation · ×1
+- sh ksh · ×1
+- shading language · ×1
+- shared memory · ×1
+- single dispatch · ×1
+- skos · ×1
+- skos :Concept · ×1
+- software agents · ×1
+- standard library · ×1
+- static analysis · ×1
+- stored procedure · ×1
+- string literal · ×1
+- symbolic constants · ×1
+- system programming language · ×1
+- systems programming · ×1
+- talk page · ×1
+- template metaprogramming · ×1
+- thể loại Wikimedia · ×1
+- tudalen categori Wikimedia · ×1
+- tumbung Wikimedia · ×1
+- x86 assembly · ×1
+- κατηγορία εγχειρημάτων Wikimedia · ×1
+- π-calculus · ×1
+- ẹ̀ka Wikimedia · ×1
+

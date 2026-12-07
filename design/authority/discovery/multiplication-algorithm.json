@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Multiplication_algorithm",
+   "why": "Main overview of integer multiplication algorithms: long/grade-school, lattice, peasant/binary, quarter-square, Karatsuba, Toom\u2013Cook, Sch\u00f6nhage\u2013Strassen, F\u00fcrer, Harvey\u2013van der Hoeven, complex multiplication (Gauss), polynomial multiplication"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Computational_complexity_of_mathematical_operations",
+   "why": "Complexity tables that name the multiplication algorithms for integers, polynomials and matrices (schoolbook, Karatsuba, Toom\u2013Cook, Sch\u00f6nhage\u2013Strassen, F\u00fcrer, Harvey\u2013van der Hoeven, Strassen, Coppersmith\u2013Winograd, and more)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Computational_complexity_of_matrix_multiplication",
+   "why": "Table of matrix multiplication algorithms and the bounds on the exponent \u03c9 (Strassen, Pan, Bini, Sch\u00f6nhage, Coppersmith\u2013Winograd, Stothers, Williams, Le Gall, Alman\u2013Williams, Duan\u2013Wu\u2013Zhou, and later work). The table may be out of date; check the live page"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Matrix_multiplication_algorithm",
+   "why": "Practical and asymptotic matrix multiplication algorithms: iterative, divide-and-conquer, Strassen, Winograd variant, cache-oblivious, parallel/distributed (Cannon, Fox, 2.5D), AlphaTensor"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Computer_arithmetic_algorithms",
+   "why": "Wikipedia category of arbitrary-precision arithmetic algorithm articles, including multiplication ones such as Booth's algorithm, Karatsuba and Toom\u2013Cook. Members can be harvested directly"
+  },
+  {
+   "url": "https://algorithm-wiki.csail.mit.edu/wiki/Family:Multiplication",
+   "why": "MIT Algorithm Wiki's maintained list of multiplication algorithms, with years and complexities"
+  }
+ ]
+}

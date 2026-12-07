@@ -1,0 +1,2474 @@
+{
+ "linux-capability": {
+  "/ include": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/ include"
+   }
+  ],
+  "/ linux": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/ linux"
+   }
+  ],
+  "/ uapi": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "/ uapi"
+   }
+  ],
+  "About": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   }
+  ],
+  "About Manpages": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About Manpages"
+   }
+  ],
+  "Actions": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions"
+   }
+  ],
+  "Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions CI/CD and automation"
+   }
+  ],
+  "All Features": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All Features"
+   }
+  ],
+  "Ambient": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ambient"
+   }
+  ],
+  "Ariel Otilibili": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ariel Otilibili"
+   }
+  ],
+  "Blame": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blame"
+   }
+  ],
+  "Blog": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   },
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   }
+  ],
+  "Bluesky": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bluesky"
+   }
+  ],
+  "Bounding": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bounding"
+   }
+  ],
+  "Build & Ship Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build & Ship Actions CI/CD and automation"
+   }
+  ],
+  "Build Build with Copilot": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build Build with Copilot"
+   }
+  ],
+  "Build with Copilot": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build with Copilot"
+   }
+  ],
+  "Business insights": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Business insights"
+   }
+  ],
+  "Businesses By Stage Enterprises": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Businesses By Stage Enterprises"
+   }
+  ],
+  "By Industry Healthcare": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "By Industry Healthcare"
+   }
+  ],
+  "COLOPHON": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COLOPHON"
+   }
+  ],
+  "Capabilities": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Capabilities"
+   }
+  ],
+  "Certifications": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Certifications"
+   }
+  ],
+  "Changelog": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Changelog"
+   }
+  ],
+  "Code": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code"
+   }
+  ],
+  "Code Quality Quality analysis": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Quality Quality analysis"
+   }
+  ],
+  "Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "Codespaces Cloud development environments": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codespaces Cloud development environments"
+   }
+  ],
+  "Community": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community"
+   }
+  ],
+  "Community Forum": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community Forum"
+   }
+  ],
+  "Company About": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Company About"
+   }
+  ],
+  "Contact": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contact"
+   }
+  ],
+  "Converted to HTML:": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Converted to HTML:"
+   }
+  ],
+  "Copilot for business Enterprise-grade AI features": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copilot for business Enterprise-grade AI features"
+   }
+  ],
+  "Customer Stories": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer Stories"
+   }
+  ],
+  "Customer support": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer support"
+   }
+  ],
+  "Customize Copilot": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customize Copilot"
+   }
+  ],
+  "DESCRIPTION": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DESCRIPTION"
+   }
+  ],
+  "Deutsch": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deutsch"
+   }
+  ],
+  "Developer articles": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developer articles"
+   }
+  ],
+  "Developers Learn Documentation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developers Learn Documentation"
+   }
+  ],
+  "Discord": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Discord"
+   }
+  ],
+  "Do not share my personal information": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do not share my personal information"
+   }
+  ],
+  "Docs": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Docs"
+   },
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Docs"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "Download": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Download"
+   }
+  ],
+  "Effective": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Effective"
+   }
+  ],
+  "Effective :": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Effective :"
+   }
+  ],
+  "English": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "English"
+   }
+  ],
+  "Enterprises": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Enterprises"
+   }
+  ],
+  "Evaluate GitHub Why GitHub": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Evaluate GitHub Why GitHub"
+   }
+  ],
+  "Events & webinars": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Events & webinars"
+   }
+  ],
+  "Explore Trending repos": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explore Trending repos"
+   }
+  ],
+  "Eye filled Watch Watching Watch": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Eye filled Watch Watching Watch"
+   }
+  ],
+  "FS_IOC_SETFLAGS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FS_IOC_SETFLAGS"
+   }
+  ],
+  "Financial services": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Financial services"
+   }
+  ],
+  "Fork": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fork"
+   }
+  ],
+  "GitHub Advanced Security Enterprise-grade code security": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Advanced Security Enterprise-grade code security"
+   }
+  ],
+  "GitHub Repository hosting": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Repository hosting"
+   }
+  ],
+  "GitHub Sponsors": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Sponsors"
+   }
+  ],
+  "GitHub Status": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Status"
+   }
+  ],
+  "Government": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Government"
+   }
+  ],
+  "Healthcare": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Healthcare"
+   }
+  ],
+  "IRC": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IRC"
+   }
+  ],
+  "Inheritable": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Inheritable"
+   }
+  ],
+  "Insights": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insights"
+   }
+  ],
+  "Integrations": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Integrations"
+   }
+  ],
+  "Issues Issues": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Issues Issues"
+   }
+  ],
+  "Join now": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Join now"
+   }
+  ],
+  "KEYCTL_CHOWN": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KEYCTL_CHOWN"
+   }
+  ],
+  "Linux/UNIX system programming training": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linux/UNIX system programming training"
+   }
+  ],
+  "MANPAGES Skip Quicknav Index": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MANPAGES Skip Quicknav Index"
+   }
+  ],
+  "Manage cookies": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manage cookies"
+   }
+  ],
+  "Manufacturing": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manufacturing"
+   }
+  ],
+  "Michael Kerrisk": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Michael Kerrisk"
+   }
+  ],
+  "NAME": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME"
+   }
+  ],
+  "NAME | DESCRIPTION | STANDARDS | NOTES | SEE ALSO | COLOPHON": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NAME | DESCRIPTION | STANDARDS | NOTES | SEE ALSO | COLOPHON"
+   }
+  ],
+  "NOTES": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NOTES"
+   }
+  ],
+  "Nonprofits": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nonprofits"
+   }
+  ],
+  "Open raw file": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Open raw file"
+   }
+  ],
+  "Overview Overview": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overview Overview"
+   }
+  ],
+  "POSIX.1e draft standard": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "POSIX.1e draft standard"
+   }
+  ],
+  "PR_GET_KEEPCAPS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PR_GET_KEEPCAPS"
+   }
+  ],
+  "PR_GET_SECUREBITS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PR_GET_SECUREBITS"
+   }
+  ],
+  "PR_SET_DUMPABLE": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PR_SET_DUMPABLE"
+   }
+  ],
+  "PR_SET_KEEPCAPS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PR_SET_KEEPCAPS"
+   }
+  ],
+  "PR_SET_PDEATHSIG": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PR_SET_PDEATHSIG"
+   }
+  ],
+  "PR_SET_SECUREBITS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PR_SET_SECUREBITS"
+   }
+  ],
+  "Partners": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Partners"
+   }
+  ],
+  "Permitted": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Permitted"
+   }
+  ],
+  "Pipelines Pipelines": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pipelines Pipelines"
+   }
+  ],
+  "Premium Support Enterprise-grade 24/7 support": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Premium Support Enterprise-grade 24/7 support"
+   }
+  ],
+  "Pricing": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pricing"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "Projects": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Projects"
+   }
+  ],
+  "Pulls Pulls": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pulls Pulls"
+   }
+  ],
+  "Raw": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Raw"
+   }
+  ],
+  "Reload": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reload"
+   }
+  ],
+  "Resource center": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resource center"
+   }
+  ],
+  "Resources Learn & Connect Documentation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resources Learn & Connect Documentation"
+   }
+  ],
+  "SECBIT_NO_CAP_AMBIENT_RAISE": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SECBIT_NO_CAP_AMBIENT_RAISE"
+   }
+  ],
+  "STANDARDS": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STANDARDS"
+   }
+  ],
+  "Scroll to navigation": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scroll to navigation"
+   }
+  ],
+  "Secret Protection Secret scanning and leak prevention": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secret Protection Secret scanning and leak prevention"
+   }
+  ],
+  "Secure Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secure Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "Security": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security"
+   }
+  ],
+  "Security and quality": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security and quality"
+   }
+  ],
+  "See all industries": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "See all industries"
+   }
+  ],
+  "Service Information": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Service Information"
+   }
+  ],
+  "Sign up": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sign up"
+   }
+  ],
+  "Skip Quicknav": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Quicknav"
+   }
+  ],
+  "Skip to content": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to content"
+   }
+  ],
+  "Small and medium teams": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Small and medium teams"
+   }
+  ],
+  "Source": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source"
+   }
+  ],
+  "Source file:": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source file:"
+   }
+  ],
+  "Source last updated:": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source last updated:"
+   }
+  ],
+  "Star Starred Star": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Star Starred Star"
+   }
+  ],
+  "Startups": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Startups"
+   }
+  ],
+  "Status": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Status"
+   },
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Status"
+   }
+  ],
+  "Support Customer support": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Support Customer support"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "Terms of Service": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms of Service"
+   }
+  ],
+  "The Linux Programming Interface": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Programming Interface"
+   }
+  ],
+  "Training": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Training"
+   }
+  ],
+  "Trending repos": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trending repos"
+   }
+  ],
+  "Trust Center": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trust Center"
+   }
+  ],
+  "Why GitHub": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why GitHub"
+   }
+  ],
+  "X/Twitter": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "X/Twitter"
+   }
+  ],
+  "adjtimex": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adjtimex"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "adjtimex"
+   }
+  ],
+  "bpf-helpers": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bpf-helpers"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "bpf-helpers"
+   }
+  ],
+  "cap_clear": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_clear"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_clear"
+   }
+  ],
+  "cap_copy_ext": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_copy_ext"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_copy_ext"
+   }
+  ],
+  "cap_from_text": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_from_text"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_from_text"
+   }
+  ],
+  "cap_get_file": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_get_file"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_get_file"
+   }
+  ],
+  "cap_get_proc": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_get_proc"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_get_proc"
+   }
+  ],
+  "cap_init": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_init"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_init"
+   }
+  ],
+  "cap_launch": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_launch"
+   }
+  ],
+  "cap_set_fd": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_set_fd"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_set_fd"
+   }
+  ],
+  "cap_set_file": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_set_file"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_set_file"
+   }
+  ],
+  "cap_set_proc": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_set_proc"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cap_set_proc"
+   }
+  ],
+  "capng_apply": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_apply"
+   }
+  ],
+  "capng_apply_caps_fd": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_apply_caps_fd"
+   }
+  ],
+  "capng_capability_to_name": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_capability_to_name"
+   }
+  ],
+  "capng_change_id": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_change_id"
+   }
+  ],
+  "capng_clear": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_clear"
+   }
+  ],
+  "capng_fill": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_fill"
+   }
+  ],
+  "capng_get_caps_fd": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_get_caps_fd"
+   }
+  ],
+  "capng_get_caps_process": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_get_caps_process"
+   }
+  ],
+  "capng_get_rootid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_get_rootid"
+   }
+  ],
+  "capng_have_capabilities": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_have_capabilities"
+   }
+  ],
+  "capng_have_capability": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_have_capability"
+   }
+  ],
+  "capng_lock": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_lock"
+   }
+  ],
+  "capng_name_to_capability": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_name_to_capability"
+   }
+  ],
+  "capng_print_caps_numeric": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_print_caps_numeric"
+   }
+  ],
+  "capng_print_caps_text": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_print_caps_text"
+   }
+  ],
+  "capng_restore_state": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_restore_state"
+   }
+  ],
+  "capng_save_state": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_save_state"
+   }
+  ],
+  "capng_set_rootid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_set_rootid"
+   }
+  ],
+  "capng_setpid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_setpid"
+   }
+  ],
+  "capng_stage_additional_groups": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_stage_additional_groups"
+   }
+  ],
+  "capng_update": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_update"
+   }
+  ],
+  "capng_updatev": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "capng_updatev"
+   }
+  ],
+  "cdd73b16": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cdd73b16"
+   }
+  ],
+  "credentials": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "credentials"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "credentials"
+   }
+  ],
+  "delete_module": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "delete_module"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "delete_module"
+   }
+  ],
+  "fanotify_init": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fanotify_init"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fanotify_init"
+   }
+  ],
+  "français": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "français"
+   }
+  ],
+  "get_robust_list": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "get_robust_list"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "get_robust_list"
+   }
+  ],
+  "getauxval": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getauxval"
+   }
+  ],
+  "getgroups": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getgroups"
+   }
+  ],
+  "getpcaps": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getpcaps"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getpcaps"
+   }
+  ],
+  "getpriority": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getpriority"
+   }
+  ],
+  "getrlimit": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getrlimit"
+   }
+  ],
+  "gettimeofday": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gettimeofday"
+   }
+  ],
+  "getxattr": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getxattr"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "getxattr"
+   }
+  ],
+  "git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git"
+   }
+  ],
+  "https://archive.org/details/posix_1003.1e-990310": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://archive.org/details/posix_1003.1e-990310"
+   }
+  ],
+  "https://git.kernel.org/pub/scm/libs/libcap/libcap.git/refs/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://git.kernel.org/pub/scm/libs/libcap/libcap.git/refs/"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://git.kernel.org/pub/scm/libs/libcap/libcap.git/refs/"
+   }
+  ],
+  "https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/"
+   }
+  ],
+  "https://www.kernel.org/doc/man-pages/": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://www.kernel.org/doc/man-pages/"
+   }
+  ],
+  "include": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include"
+   },
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include"
+   }
+  ],
+  "init_module": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "init_module"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "init_module"
+   }
+  ],
+  "ioprio_set": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ioprio_set"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ioprio_set"
+   }
+  ],
+  "jambit GmbH": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "jambit GmbH"
+   }
+  ],
+  "kernel": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kernel"
+   }
+  ],
+  "kexec_load": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kexec_load"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "kexec_load"
+   }
+  ],
+  "language-indep link": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "language-indep link"
+   }
+  ],
+  "libdrop_ambient": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libdrop_ambient"
+   }
+  ],
+  "linux": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux"
+   },
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux"
+   }
+  ],
+  "lookup_dcookie": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lookup_dcookie"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lookup_dcookie"
+   }
+  ],
+  "lxc.container.conf": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lxc.container.conf"
+   }
+  ],
+  "man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man-pages"
+   }
+  ],
+  "man7.org": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org"
+   }
+  ],
+  "man7.org > Linux > man-pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "man7.org > Linux > man-pages"
+   }
+  ],
+  "manpages": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "manpages"
+   }
+  ],
+  "manpages 6.20-2": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "manpages 6.20-2"
+   }
+  ],
+  "memfd_create": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memfd_create"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "memfd_create"
+   }
+  ],
+  "migrate_pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "migrate_pages"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "migrate_pages"
+   }
+  ],
+  "mlockall": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mlockall"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mlockall"
+   }
+  ],
+  "mount.fuse3": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mount.fuse3"
+   }
+  ],
+  "mount_setattr": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mount_setattr"
+   }
+  ],
+  "move_pages": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "move_pages"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "move_pages"
+   }
+  ],
+  "mq_overview": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mq_overview"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mq_overview"
+   }
+  ],
+  "namespaces": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "namespaces"
+   }
+  ],
+  "netdevice": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "netdevice"
+   }
+  ],
+  "nfsservctl": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nfsservctl"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nfsservctl"
+   }
+  ],
+  "open_by_handle_at": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "open_by_handle_at"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "open_by_handle_at"
+   }
+  ],
+  "os": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "os"
+   }
+  ],
+  "package tracker": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "package tracker"
+   }
+  ],
+  "pam_systemd": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pam_systemd"
+   }
+  ],
+  "path_resolution": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "path_resolution"
+   }
+  ],
+  "pciconfig_read": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pciconfig_read"
+   }
+  ],
+  "perf_event_open": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf_event_open"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "perf_event_open"
+   }
+  ],
+  "pid_namespaces": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pid_namespaces"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pid_namespaces"
+   }
+  ],
+  "pivot_root": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pivot_root"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pivot_root"
+   }
+  ],
+  "português": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "português"
+   }
+  ],
+  "proc_pid_status": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proc_pid_status"
+   }
+  ],
+  "proc_sys_kernel": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "proc_sys_kernel"
+   }
+  ],
+  "process_madvise": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process_madvise"
+   }
+  ],
+  "process_vm_readv": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process_vm_readv"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process_vm_readv"
+   }
+  ],
+  "process_vm_writev": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process_vm_writev"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "process_vm_writev"
+   }
+  ],
+  "procps_misc": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "procps_misc"
+   }
+  ],
+  "pthread_create": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthread_create"
+   }
+  ],
+  "pthreads": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthreads"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pthreads"
+   }
+  ],
+  "quotactl": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "quotactl"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "quotactl"
+   }
+  ],
+  "raw man page": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "raw man page"
+   }
+  ],
+  "request_key": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "request_key"
+   }
+  ],
+  "rpm-spec": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rpm-spec"
+   }
+  ],
+  "sched_setaffinity": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setaffinity"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setaffinity"
+   }
+  ],
+  "sched_setattr": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setattr"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setattr"
+   }
+  ],
+  "sched_setparam": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setparam"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setparam"
+   }
+  ],
+  "sched_setscheduler": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setscheduler"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sched_setscheduler"
+   }
+  ],
+  "sd_bus_add_object": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sd_bus_add_object"
+   }
+  ],
+  "sd_bus_creds_get_pid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sd_bus_creds_get_pid"
+   }
+  ],
+  "sd_bus_query_sender_creds": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sd_bus_query_sender_creds"
+   }
+  ],
+  "security@tangled.org": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "security@tangled.org"
+   }
+  ],
+  "setdomainname": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setdomainname"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setdomainname"
+   }
+  ],
+  "setfsgid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setfsgid"
+   }
+  ],
+  "setfsuid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setfsuid"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setfsuid"
+   }
+  ],
+  "sethostname": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sethostname"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sethostname"
+   }
+  ],
+  "setpriority": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setpriority"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setpriority"
+   }
+  ],
+  "setresuid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setresuid"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setresuid"
+   }
+  ],
+  "setreuid": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setreuid"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setreuid"
+   }
+  ],
+  "setrlimit": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setrlimit"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setrlimit"
+   }
+  ],
+  "setsockopt": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setsockopt"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setsockopt"
+   }
+  ],
+  "settimeofday": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "settimeofday"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "settimeofday"
+   }
+  ],
+  "setxattr": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setxattr"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "setxattr"
+   }
+  ],
+  "spu_create": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "spu_create"
+   }
+  ],
+  "systemd-analyze": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemd-analyze"
+   }
+  ],
+  "systemd-nspawn": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemd-nspawn"
+   }
+  ],
+  "systemd-system.conf": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemd-system.conf"
+   }
+  ],
+  "systemd.exec": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemd.exec"
+   }
+  ],
+  "systemd.journal-fields": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemd.journal-fields"
+   }
+  ],
+  "systemd.nspawn": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemd.nspawn"
+   }
+  ],
+  "systemd.unit": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "systemd.unit"
+   }
+  ],
+  "team@tangled.org": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "team@tangled.org"
+   }
+  ],
+  "testing 6.20-2": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "testing 6.20-2"
+   }
+  ],
+  "tjh.dev": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tjh.dev"
+   }
+  ],
+  "tmpfiles.d": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "tmpfiles.d"
+   }
+  ],
+  "torvalds": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "torvalds"
+   }
+  ],
+  "trixie 6.9.1-1": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trixie 6.9.1-1"
+   }
+  ],
+  "uapi": [
+   {
+    "source": "https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uapi"
+   },
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "uapi"
+   }
+  ],
+  "unstable": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unstable"
+   }
+  ],
+  "unstable 6.20-2": [
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "unstable 6.20-2"
+   }
+  ],
+  "user_namespaces": [
+   {
+    "source": "https://man7.org/linux/man-pages/man7/capabilities.7.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user_namespaces"
+   },
+   {
+    "source": "https://manpages.debian.org/unstable/manpages/capabilities.7.en.html",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "user_namespaces"
+   }
+  ],
+  "v6.17": [
+   {
+    "source": "https://tangled.org/tjh.dev/kernel/blob/v6.17/include/uapi/linux/capability.h",
+    "via": "authority-finds.py (linux-capability.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "v6.17"
+   }
+  ]
+ }
+}

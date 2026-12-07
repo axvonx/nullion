@@ -1,0 +1,132 @@
+# Missed-guess triage: software-failure.md (2026-12-06)
+
+## software-failure · Name a software failure
+
+- About AdChoices (×1): not an answer: A web advertising disclosure link, not a software failure.
+- About Us (×1): not an answer: A generic website page label, not a software failure.
+- Airbus A350 (×1): not an answer: An aircraft model, not a software failure.
+- Ariane 4 (×1): not an answer: A rocket family that had no famous software failure; the failure was Ariane 5.
+- Ariane flight V88 (×1): the model's name 'Ariane 5 Flight 501' is already in the bank: V88 was the designation of the 1996 Ariane 5 Flight 501, whose software failure destroyed the rocket.
+- Artificial Intelligence (×1): not an answer: A field of computing, not a named failure.
+- Augmented Reality (×1): not an answer: A technology category, not a failure.
+- Bank of Queensland (×1): not an answer: A bank, and any outage would fall under the excluded service-outage category.
+- Becton Dickinson (×1): not an answer: A medical technology company, not a software failure.
+- Beresheet (×1): not an answer: A 2019 lunar lander crash mainly attributed to hardware and IMU problems, not a documented software failure.
+- Black Monday of 1987 (×1): not an answer: A stock market crash; program trading was a factor but it is a market event, not a software failure.
+- Boeing 737 Next Generation (×1): not an answer: An aircraft model; the software failure was MCAS on the 737 MAX, not this model.
+- Boeing 787 Dreamliner (×1): not an answer: An aircraft model, not a software failure.
+- Bombardier CRJ-200 (×1): not an answer: An aircraft model, not a software failure.
+- British Post Office scandal (×1): the model's name 'Post Office Horizon scandal' is **in the Inbox only: still rejected in play**: A documented scandal where faulty Horizon accounting software led to wrongful prosecutions of sub-postmasters.
+- Bubble Bobble Revolution (×1): not an answer: A video game, not a software failure.
+- Buyer’s Guides (×1): not an answer: A type of consumer publication, not a failure.
+- CIO (×1): not an answer: A job title, not a software failure.
+- CSO (×1): not an answer: A job title, not a software failure.
+- Canada Revenue Agency (×1): not an answer: A government agency with no named software failure of its own.
+- CareFusion (×1): not an answer: A medical device company, not a named software failure.
+- Category:Computer security exploits (×1): not an answer: A Wikipedia category page, not a failure.
+- Cloud Computing (×1): not an answer: A technology model, not a failure.
+- Collaboration Software (×1): not an answer: A software category, not a named failure.
+- Collins Aerospace (×1): not an answer: An aerospace company; its 2023 airport system attack was a service outage, which is excluded.
+- Commercial Content (×1): not an answer: A generic content category, not a named software failure.
+- Computer Weekly (×1): not an answer: A trade publication, not a software failure.
+- Cookie Policy (×1): not an answer: A website policy document, not a software failure.
+- Copyright Notice (×1): not an answer: A legal notice, not a software failure.
+- Corrupted Blood incident (×1): **to the Inbox** as Corrupted Blood incident (leak): A documented 2005 World of Warcraft bug whose unintended spread became a famous named event studied in epidemiology papers.
+- CryoSat-1 (×1): **to the Inbox** as CryoSat-1 (race): The 2005 Rockot launch loss, attributed by ESA's inquiry to a flight-software error, is a documented named failure.
+- Data Center (×1): not an answer: A generic facility type, not a named failure.
+- Dharan barracks (×1): **to the Inbox** as Dhahran Patriot failure (npe): The 1991 Patriot missile failure at Dhahran, caused by a clock-drift software bug, is a documented named incident (the guess misspells Dhahran).
+- Editorial Ethics Policy (×1): not an answer: A publication policy, not a software failure.
+- Edwards Air Force Base (×1): not an answer: A military installation, not a software failure.
+- Emerging Technology (×1): not an answer: A generic category, not a software failure.
+- Enterprise Applications (×1): not an answer: A generic software category, not a failure.
+- European Space Agency (×1): not an answer: An organization, not a software failure.
+- Eve Online (×1): not an answer: A video game with no named software failure attached to it.
+- F-22 Raptors (×1): **to the Inbox** as F-22 Raptors date line failure (race): The 2007 F-22 fleet computer crash when crossing the International Date Line is a documented named software failure.
+- Foundry Careers (×1): not an answer: A careers page, not a software failure.
+- Gemini 4 (×1): not an answer: A NASA crewed mission with no software failure story.
+- Gemini 5 (×1): not an answer: Not a real named software failure.
+- Generative AI (×1): not an answer: A technology category, not a failure.
+- Google News (×1): not an answer: A news aggregator service with no named failure.
+- Guitar Hero II (×1): not an answer: A video game, not a software failure.
+- Hickam AFB (×1): not an answer: A military base, not a software failure.
+- House of Lords (×1): not an answer: A legislative body, not a software failure.
+- Hybrid and Remote Work (×1): not an answer: A work arrangement, not a software failure.
+- IT Leadership (×1): not an answer: A job role or topic, not a software failure.
+- IT Management (×1): not an answer: A job function or discipline, not a named software failure.
+- IT Operations (×1): not an answer: A job function or discipline, not a named software failure.
+- International Date Line (×1): not an answer: A geographic convention, not a software failure.
+- Iraqi Al-Husayn missile (×1): not an answer: A modified Scud missile; its failure is not a documented software failure.
+- Jet Set Willy (×1): not an answer: A video game, not a failure.
+- Kadena Air Base (×1): not an answer: A military air base, not a named software failure.
+- Knight Capital Group (×1): **to the Inbox** as Knight Capital Group (npe): The 2012 trading software deployment failure that lost about $440 million in 45 minutes.
+- Lockheed YF-22 (×1): not an answer: An aircraft prototype with no documented software failure of its own.
+- London Ambulance Service § Innovation (×1): **to the Inbox** as London Ambulance Service CAD system failure (leak): The 1992 computer-aided dispatch system failure that caused widespread ambulance delays.
+- Manual of Style for standalone lists (×1): not an answer: A Wikipedia style guideline, not a software failure.
+- Mars Global Surveyor (×1): **to the Inbox** as Mars Global Surveyor (leak): The 1999 spacecraft loss caused by a software command error in its thruster control.
+- Mars Pathfinder (×1): **to the Inbox** as Mars Pathfinder (npe): The 1997 rover's priority inversion bug on VxWorks, a well-known software failure story.
+- Matt Lake (×1): not an answer: A person's name, not a software failure.
+- Medtronic (×1): not an answer: A medical device company, not a named software failure.
+- Member Preferences (×1): not an answer: A generic phrase, not a named software failure.
+- Minus World (×1): **to the Inbox** as Minus World (leak): A named glitch level in Super Mario Bros. with its own documented story.
+- MissingNo (×1): **to the Inbox** as MissingNo. (npe): A famous glitch Pokémon in Pokémon Red and Blue with its own documented story.
+- Moth in the machine (×1): **to the Inbox** as Moth in the machine (npe): The 1947 Harvard Mark II relay failure caused by a moth, the origin of the term bug.
+- Multidata Systems International (×1): not an answer: A company, not a named software failure.
+- Network World (×1): not an answer: A publication, not a software failure.
+- New Zealand (×1): not an answer: A country, not a software failure.
+- Nintendo DS (×1): not an answer: A handheld console, not a software failure.
+- Office Suites (×1): not an answer: A product category, not a named software failure.
+- Open Source (×1): not an answer: A licensing and development model, not a software failure.
+- Operating Systems (×1): not an answer: A category of software, not a named software failure.
+- Phobos program (×1): not an answer: Names a space program rather than a specific failure, and the Phobos-Grunt software story is too ambiguous to credit.
+- PlayStation 2 (×1): not an answer: A games console, not a failure.
+- PlayStation Underground (×1): not an answer: A Sony media service, not a failure.
+- Pokémon Red and Blue (×1): not an answer: A video game, not a failure.
+- Privacy Settings (×1): not an answer: A generic software feature, not a named failure.
+- Productivity Software (×1): not an answer: A generic software category, not a named failure.
+- Read full bio (×1): not an answer: Not a software failure.
+- RuneScape (×1): not an answer: A video game, not a failure.
+- Russian Space Research Institute (×1): not an answer: An organisation, not a failure.
+- Schiaparelli Mars lander (×1): **to the Inbox** as Schiaparelli Mars lander (race): The 2016 ESA lander crash was traced to a flight software and sensor-data error, a documented named failure.
+- Smart ship USS Yorktown (×1): **to the Inbox** as USS Yorktown smart ship incident (leak): The 1998 incident, in which a software divide-by-zero disabled the ship's propulsion, is a documented named failure.
+- Sony BMG (×1): not an answer: A record company, not a failure; only the scandal named separately counts.
+- Sony BMG copy protection rootkit scandal (×1): **to the Inbox** as Sony BMG copy protection rootkit scandal (leak): The 2005 XCP rootkit scandal is a documented, named software failure with its own story.
+- Spanair crash of 2008 (×1): not an answer: The crash is mainly attributed to maintenance failures, so software is not clearly the named failure.
+- SpringBoard (×1): not an answer: The iOS home-screen software, not a failure.
+- Super Mario Bros (×1): not an answer: A video game, not a failure.
+- Terms of Service (×1): not an answer: A legal document, not a failure.
+- Time formatting and storage bugs (×1): not an answer: A general bug category, which the prompt excludes.
+- Toyota's electronic throttle control system (×1): **to the Inbox** as Toyota unintended acceleration (leak): The electronic throttle control software was investigated as the cause of the named Toyota unintended acceleration failures.
+- Trinity patch (×1): not an answer: No documented named software failure matches this.
+- United Kingdom (×1): not an answer: A country, not a failure.
+- United States (×1): not an answer: A country, not a failure.
+- Valgrind (×1): not an answer: A debugging tool, not a failure.
+- Van Zant (×1): not an answer: A surname or band name, not a failure.
+- Vancouver Stock Exchange (×1): **to the Inbox** as Vancouver Stock Exchange index rounding error (race): The early-1980s index truncation bug is a documented, named software failure with its own story.
+- Vendors and Providers (×1): not an answer: A generic phrase, not a software failure.
+- Viewtiful Joe 2 (×1): not an answer: A video game, not a failure.
+- World of Warcraft (×1): not an answer: A video game, not a failure.
+- Xbox 360 (×1): not an answer: A console product, not a failure; its named failure is the Red Ring of Death.
+- ZX Spectrum (×1): not an answer: A home computer, not a failure.
+- Zenit-3SL (×1): not an answer: A rocket, not a failure.
+- became unresponsive (×1): not an answer: A generic description of a symptom, not a named failure.
+- cascading failure (×1): not an answer: A general bug or failure type, not a named instance.
+- concurrent software (×1): not an answer: A software category, not a failure.
+- crashed into the Mull of Kintyre (×1): not an answer: A joke referencing the Wings song, not a software failure.
+- editing the page (×1): not an answer: A generic phrase, not a software failure.
+- electric scooters (×1): not an answer: A vehicle type, not a software failure.
+- engine control computer (×1): not an answer: A hardware component, not a named failure.
+- guitar controllers (×1): not an answer: A type of peripheral, not a failure.
+- he alerted Intel (×1): not an answer: A phrase with no named failure behind it.
+- impossible to complete (×1): not an answer: A generic phrase, not a named failure.
+- improve this article (×1): not an answer: A Wikipedia interface phrase, not a failure.
+- integer overflow (×1): not an answer: A general bug type, not a named instance.
+- path concatenation (×1): not an answer: A programming operation, not a failure.
+- priority inversion (×1): not an answer: A general concurrency bug type, not a named instance.
+- radiation therapy (×1): not an answer: A medical treatment; the Therac-25 failure is a separate answer.
+- red ring of death (×1): **to the Inbox** as Red Ring of Death (leak): A documented, named Xbox 360 computer hardware failure indicated by three red lights.
+- reliable sources (×1): not an answer: A Wikipedia policy phrase, not a failure.
+- software error of a MIM-104 Patriot (×1): **to the Inbox** as Dhahran Patriot missile failure (race): A documented 1991 software error in a MIM-104 Patriot at Dhahran that caused a missed interception.
+- stop working altogether (×1): not an answer: A generic description of failure, not a named instance.
+- the Earth's rotation relative to the fixed stars (×1): not an answer: This is a astronomical reference-frame concept, not a documented software failure.
+- the empty string (×1): not an answer: This is a programming concept, not a named, documented software failure.
+- © 2026 FoundryCo (×1): not an answer: This is a copyright notice, not a software failure.

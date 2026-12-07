@@ -164,3 +164,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/fft-algorithm.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:12 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Bruun's algorithm, Radix-3, Split-radix.
+- Folded into an existing answer as an alias (2): Radix-2 decimation in time FFT -> Cooley-Tukey, Danielson-Lanczos -> Cooley-Tukey.
+- Rejected to design/inbox-rejected/fft-algorithm.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:19 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Hexagonal fast Fourier transform, Sparse FFT, cache-oblivious FFT.
+- Folded into an existing answer as an alias (1): Chirp-z algorithm -> Bluestein's algorithm.
+- Rejected to design/inbox-rejected/fft-algorithm.md: 10.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

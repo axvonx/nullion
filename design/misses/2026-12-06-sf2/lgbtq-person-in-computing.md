@@ -1,0 +1,114 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## lgbtq-person-in-computing · Name an LGBTQ+ person in computing
+- A. W. Peet · ×1
+- Abhik Ghosh · ×1
+- Adam C. Levine · ×1
+- Alan L. Hart · ×1
+- Alex Hanna · ×1
+- Alexia Massalin · ×1
+- Alfredo Corell · ×1
+- Amanda Simpson · ×1
+- Amita Kuttner · ×1
+- Amy J. Ko · ×1
+- Andrew Goodwin · ×1
+- Andrew Mattison · ×1
+- Angela Clayton · ×1
+- Anne Lawrence · ×1
+- Ashawna Hailey · ×1
+- Autumn Kent · ×1
+- Ben Barres · ×1
+- Ben Britton · ×1
+- Benjamin Neale · ×1
+- Bjørn Lomborg · ×1
+- Bob Wong · ×1
+- Brian Kennedy · ×1
+- Brian Mustanski · ×1
+- Brianna Titone · ×1
+- Carlo Masi · ×1
+- Chasing Coral · ×1
+- Christa Muth · ×1
+- Clara Barker · ×1
+- Claude Schwob · ×1
+- Colin Turnbull · ×1
+- Dania Gutiérrez · ×1
+- David Hull · ×1
+- David K. Smith · ×1
+- David Smith · ×1
+- Dinesh Bhugra · ×1
+- Elio Di Rupo · ×1
+- Elke Mackenzie · ×1
+- Emily Gorcenski · ×1
+- Equality Act · ×1
+- Eric Anderson · ×1
+- Evan Davis · ×1
+- Frank Kameny · ×1
+- G.F. Laundon · ×1
+- Gregg Gonsalves · ×1
+- Hallard Croft · ×1
+- Hannah Cairo · ×1
+- Hiraga Gennai · ×1
+- IOP Publishing · ×1
+- Jack Andraka · ×1
+- Jaia Syvitski · ×1
+- James Cantor · ×1
+- Jamie Raines · ×1
+- Jan J. Eldridge · ×1
+- Jase Daniels · ×1
+- Jay Keasling · ×1
+- Jeremy Yoder · ×1
+- Jesse Bering · ×1
+- Jessica Mink · ×1
+- John Thorp · ×1
+- Judith Juanhuix · ×1
+- Julia Durzyńska · ×1
+- Julia Serano · ×1
+- Kei Koizumi · ×1
+- LGBT pride · ×1
+- LGBTQ history · ×1
+- LGBTQ people · ×1
+- Laud Humphreys · ×1
+- Lauren Esposito · ×1
+- Lavender Scare · ×1
+- Lex Watson · ×1
+- Lydia Lopokova · ×1
+- Manil Suri · ×1
+- Mary Mallon · ×1
+- Matilda Simon · ×1
+- Megan Povey · ×1
+- Michael Dillon · ×1
+- Michael King · ×1
+- Mika Tosca · ×1
+- Mona Lisa · ×1
+- Nate Silver · ×1
+- Neil Divine · ×1
+- Nua Fuentes · ×1
+- Olaf Sleijpen · ×1
+- Oliver Sacks · ×1
+- Omer Blaes · ×1
+- Out to Innovate · ×1
+- Paisley Currah · ×1
+- Paul Rosenfels · ×1
+- Penny Whetton · ×1
+- Pride in STEM · ×1
+- R. H. Barlow · ×1
+- Rachael Padman · ×1
+- Raewyn Connell · ×1
+- Raphael Miranda · ×1
+- Rebecca Allison · ×1
+- Riley Black · ×1
+- Roger Brown · ×1
+- Royal Society · ×1
+- Ruth Gates · ×1
+- Sally Ride · ×1
+- Scott Gaudi · ×1
+- Sigmund Freud · ×1
+- Simon LeVay · ×1
+- Sophie Zhang · ×1
+- Steven Epstein · ×1
+- The Guardian · ×1
+- Tom Boellstorff · ×1
+- Uzi Even · ×1
+- Wayback Machine · ×1
+- William Leap · ×1
+- Wouter den Haan · ×1

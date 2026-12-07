@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://man7.org/linux/man-pages/man7/signal.7.html",
+   "why": "Canonical Linux signal(7) page. It has tables of the standard signals (POSIX.1-1990, SUSv2/POSIX.1-2001, and others such as SIGPWR, SIGSTKFLT, SIGIOT, SIGEMT, SIGINFO, SIGLOST, SIGUNUSED) and of the real-time signals (SIGRTMIN to SIGRTMAX), with per-architecture numbers."
+  },
+  {
+   "url": "https://man7.org/linux/man-pages/man0/signal.h.0p.html",
+   "why": "POSIX.1-2017 <signal.h> specification. It gives the full table of required signal macros with their default actions and descriptions."
+  },
+  {
+   "url": "https://www.opengroup.org/onlinepubs/007904875/basedefs/signal.h.html",
+   "why": "Open Group Base Specifications page for <signal.h>. It is the official POSIX list of signal names, including the XSI signals (SIGPOLL, SIGPROF, SIGSYS, SIGTRAP, SIGVTALRM, SIGXCPU, SIGXFSZ)."
+  },
+  {
+   "url": "https://man.freebsd.org/signal(3)",
+   "why": "FreeBSD signal(3) page. Its table lists all FreeBSD signals with default actions, including the BSD-specific SIGINFO, SIGTHR, SIGLIBRT and SIGEMT."
+  },
+  {
+   "url": "https://cgit.freebsd.org/src/plain/include/signal.h",
+   "why": "Raw FreeBSD header source, which a script can parse. The actual #define table of signal names is in sys/sys/signal.h, which this file includes."
+  },
+  {
+   "url": "https://docs.oracle.com/cd/E88353_01/html/E37842/signal.h-3head.html",
+   "why": "Solaris/illumos signal.h(3HEAD) page. It lists the platform-specific signals (SIGLWP, SIGFREEZE, SIGTHAW, SIGCANCEL, SIGWAITING, SIGXRES, SIGJVM1/2, SIGINFO) and the real-time range."
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_screen_readers",
+   "why": "Wikipedia 'List of' page. Its comparison tables cover current and discontinued screen readers (JAWS, NVDA, VoiceOver, Narrator, Orca, etc.) with creator, platform and license. The talk page warns that some entries are really text-to-speech programs."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Assistive_technology",
+   "why": "Wikipedia category index. It holds many pages (one mirror counts 161) on assistive technologies and products, plus subcategories such as screen readers and screen magnifiers. Recurse into the subcategories to find more. It also includes some non-product pages, such as Assistive Technology Acts."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Computer_accessibility",
+   "why": "Wikipedia overview of software and hardware accessibility tools: screen readers, magnifiers, braille displays, Sticky/Slow/Mouse Keys, switch access, speech recognition and similar."
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Accessibility",
+   "why": "Maintained wiki page listing Linux accessibility software and features: screen readers, magnifiers, braille (BRLTTY), AccessX Sticky/Slow/Bounce keys and more."
+  },
+  {
+   "url": "https://www.washington.edu/doit/node/4902",
+   "why": "UW DO-IT reference listing the accessibility features built into Windows (Narrator, Magnifier, Sticky/Toggle/Filter Keys, Mouse Keys, and more)."
+  },
+  {
+   "url": "https://www.washington.edu/doit/node/4903",
+   "why": "UW DO-IT reference listing the accessibility features built into macOS (VoiceOver, Zoom, Sticky Keys, Slow Keys, Mouse Keys, and more)."
+  }
+ ]
+}

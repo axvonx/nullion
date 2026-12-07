@@ -1,0 +1,55 @@
+# Rejected from the parsing-algorithm Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- ANTLR (suggested: leak) — ANTLR is a parser generator, explicitly out of scope.
+- APG | APG [ citation needed ] (suggested: race) — APG is a parser generator tool.
+- Backtracking (suggested: leak) — Backtracking is a generic technique, not a named parsing algorithm.
+- GOLD Parser | GOLD (suggested: heisenbug) — GOLD Parser is a parser generator tool.
+- Grako (suggested: heisenbug) — Grako is a parser generator tool.
+- Happy (suggested: heisenbug) — Happy is a Haskell parser generator.
+- Hime Parser Generator (suggested: heisenbug) — Hime is a parser generator.
+- Hyacc | Hyacc [ 18 ] (suggested: heisenbug) — Hyacc is a parser generator.
+- IronMeta (suggested: heisenbug) — IronMeta is a parser generator tool.
+- IronText | IronText Library (suggested: heisenbug) — IronText is a parsing library/tool.
+- OMeta (suggested: race) — OMeta is a language/parser tool, not an algorithm.
+- Shift-reduce (suggested: npe) — Shift-reduce alone names a technique family, excluded by scope.
+- Shift-reduce parser (suggested: npe) — Shift-reduce parser names a technique family, excluded by scope.
+- SmaCC (suggested: race) — SmaCC is a parser generator.
+- Boost.Spirit | Spirit (suggested: race) — Boost.Spirit is a parser library/framework.
+- TinyPG (suggested: race) — TinyPG is a parser generator.
+- Yacc (suggested: npe) — Yacc is a parser generator, explicitly out.
+- Yacc++ (suggested: leak) — Yacc++ is a parser generator.
+- Yapps (suggested: race) — Yapps is a parser generator.
+- Grammar::Peg (suggested: heisenbug) — grammar::peg is a Tcl library, not an algorithm.
+- ocamlyacc (suggested: leak) — ocamlyacc is a parser generator.
+- Parboiled (suggested: race) — Parboiled is a parsing library.
+- ACCENT (suggested: heisenbug) — ACCENT is a parser generator.
+- Astir (suggested: heisenbug) — Astir is a parser generator tool.
+- Aurochs (suggested: heisenbug) — Aurochs is a parser generator tool.
+
+## 2026-12-07
+
+- Definite clause grammar (suggested: leak) — Grammar formalism (Prolog), not a parsing algorithm per se
+- Top-down parsing | Top-down (suggested: npe) — Generic family name, not one named algorithm
+- Asti (suggested: heisenbug) — Place name; not a parsing algorithm
+- LRSTAR | LRSTAR [ 27 ] (suggested: heisenbug) — LRSTAR is a parser generator tool
+- MLH (suggested: heisenbug) — Not a parsing algorithm; likely a paper-title fragment
+- REX | REX [ 30 ] (suggested: heisenbug) — REX is a parser generator tool
+- SLK | SLK [ 31 ] (suggested: heisenbug) — SLK is a parser generator tool
+- TMG recognition schema | The tmg recognition schema (suggested: heisenbug) — TMG is a compiler-compiler language; not a standard parsing algorithm
+- Unifying LL and LR parsing (suggested: heisenbug) — Paper title, not an algorithm name
+- Bottom-up parsing (suggested: npe) — Generic family name, not one named algorithm
+- byacc (suggested: race) — byacc is a parser generator tool
+- lug (suggested: heisenbug) — lug is a parser generator tool
+- olex (suggested: heisenbug) — olex is a lexer generator tool
+- parsepp (suggested: heisenbug) — parsepp is a parser library/tool
+- pegc (suggested: heisenbug) — pegc is a parser generator tool
+- pest (suggested: race) — pest is a parser generator tool
+- Racc | racc [ 28 ] (suggested: race) — Racc is a parser generator tool
+- supports any context-free grammar (suggested: heisenbug) — Descriptive fragment, not an algorithm name
+- Tree-sitter (suggested: race) — Tree-sitter is a parser generator tool
+- yapp [ 15 ] (suggested: heisenbug) — yapp is a parser generator tool
+- yecc (suggested: heisenbug) — yecc is a parser generator tool

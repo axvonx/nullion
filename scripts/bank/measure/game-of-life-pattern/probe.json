@@ -1,0 +1,525 @@
+[
+ {
+  "name": "block",
+  "aliases": [
+   "the block"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "common"
+ },
+ {
+  "name": "beehive",
+  "aliases": [
+   "bee hive"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "mid"
+ },
+ {
+  "name": "loaf",
+  "aliases": [
+   "bread loaf"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "mid"
+ },
+ {
+  "name": "boat",
+  "aliases": [
+   "the boat"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "mid"
+ },
+ {
+  "name": "tub",
+  "aliases": [
+   "the tub"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "mid"
+ },
+ {
+  "name": "pond",
+  "aliases": [
+   "the pond"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "mid"
+ },
+ {
+  "name": "ship",
+  "aliases": [
+   "the ship"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "mid"
+ },
+ {
+  "name": "aircraft carrier",
+  "aliases": [
+   "carrier"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "deep"
+ },
+ {
+  "name": "barge",
+  "aliases": [
+   "the barge"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "deep"
+ },
+ {
+  "name": "mango",
+  "aliases": [
+   "the mango"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "deep"
+ },
+ {
+  "name": "eater",
+  "aliases": [
+   "eater1",
+   "fishhook",
+   "fish hook"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "deep"
+ },
+ {
+  "name": "snake",
+  "aliases": [
+   "the snake"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "deep"
+ },
+ {
+  "name": "canoe",
+  "aliases": [
+   "the canoe"
+  ],
+  "sub_kind": "still lifes",
+  "depth": "deep"
+ },
+ {
+  "name": "blinker",
+  "aliases": [
+   "the blinker"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "common"
+ },
+ {
+  "name": "pulsar",
+  "aliases": [
+   "the pulsar"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "common"
+ },
+ {
+  "name": "toad",
+  "aliases": [
+   "the toad"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "mid"
+ },
+ {
+  "name": "beacon",
+  "aliases": [
+   "the beacon"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "mid"
+ },
+ {
+  "name": "pentadecathlon",
+  "aliases": [
+   "penta-decathlon",
+   "pentadeca"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "mid"
+ },
+ {
+  "name": "clock",
+  "aliases": [
+   "the clock"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "mid"
+ },
+ {
+  "name": "figure eight",
+  "aliases": [
+   "figure-eight",
+   "figure 8"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "deep"
+ },
+ {
+  "name": "Kok's galaxy",
+  "aliases": [
+   "Koks galaxy",
+   "galaxy"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "deep"
+ },
+ {
+  "name": "queen bee shuttle",
+  "aliases": [
+   "queen bee",
+   "queen bee shuttle oscillator"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "deep"
+ },
+ {
+  "name": "tumbler",
+  "aliases": [
+   "the tumbler"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "deep"
+ },
+ {
+  "name": "pre-pulsar",
+  "aliases": [
+   "prepulsar",
+   "pre pulsar"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "deep"
+ },
+ {
+  "name": "airforce",
+  "aliases": [
+   "air force"
+  ],
+  "sub_kind": "oscillators",
+  "depth": "deep"
+ },
+ {
+  "name": "glider",
+  "aliases": [
+   "the glider",
+   "Life glider"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "common"
+ },
+ {
+  "name": "lightweight spaceship",
+  "aliases": [
+   "LWSS",
+   "lightweight ship"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "mid"
+ },
+ {
+  "name": "middleweight spaceship",
+  "aliases": [
+   "MWSS",
+   "middleweight ship"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "mid"
+ },
+ {
+  "name": "heavyweight spaceship",
+  "aliases": [
+   "HWSS",
+   "heavyweight ship"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "mid"
+ },
+ {
+  "name": "Copperhead",
+  "aliases": [
+   "copper head"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "mid"
+ },
+ {
+  "name": "Loafer",
+  "aliases": [
+   "the loafer"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "deep"
+ },
+ {
+  "name": "Weekender",
+  "aliases": [
+   "the weekender"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "deep"
+ },
+ {
+  "name": "Dragon",
+  "aliases": [
+   "the dragon"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "deep"
+ },
+ {
+  "name": "Turtle",
+  "aliases": [
+   "the turtle"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "deep"
+ },
+ {
+  "name": "Coe ship",
+  "aliases": [
+   "Coe's ship",
+   "Coeship"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "deep"
+ },
+ {
+  "name": "Crab",
+  "aliases": [
+   "the crab"
+  ],
+  "sub_kind": "spaceships",
+  "depth": "deep"
+ },
+ {
+  "name": "R-pentomino",
+  "aliases": [
+   "r pentomino",
+   "rpentomino"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "mid"
+ },
+ {
+  "name": "acorn",
+  "aliases": [
+   "the acorn"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "mid"
+ },
+ {
+  "name": "diehard",
+  "aliases": [
+   "die hard"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "mid"
+ },
+ {
+  "name": "pi-heptomino",
+  "aliases": [
+   "pi heptomino",
+   "pi-hepto"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "mid"
+ },
+ {
+  "name": "rabbits",
+  "aliases": [
+   "the rabbits"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "mid"
+ },
+ {
+  "name": "B-heptomino",
+  "aliases": [
+   "b heptomino",
+   "bheptomino"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "deep"
+ },
+ {
+  "name": "thunderball",
+  "aliases": [
+   "thunder ball"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "deep"
+ },
+ {
+  "name": "bunnies",
+  "aliases": [
+   "the bunnies"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "deep"
+ },
+ {
+  "name": "Lidka",
+  "aliases": [
+   "lidka methuselah"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "deep"
+ },
+ {
+  "name": "Iwona",
+  "aliases": [
+   "iwona methuselah"
+  ],
+  "sub_kind": "methuselahs",
+  "depth": "deep"
+ },
+ {
+  "name": "Gosper glider gun",
+  "aliases": [
+   "Gosper gun",
+   "glider gun",
+   "gosper"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "common"
+ },
+ {
+  "name": "Simkin glider gun",
+  "aliases": [
+   "Simkin gun",
+   "simkin"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "mid"
+ },
+ {
+  "name": "Blinker puffer",
+  "aliases": [
+   "blinker puffer 1",
+   "blinker puffer train"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "deep"
+ },
+ {
+  "name": "Max",
+  "aliases": [
+   "max puffer"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "deep"
+ },
+ {
+  "name": "space rake",
+  "aliases": [
+   "spacerake",
+   "rake"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "deep"
+ },
+ {
+  "name": "backrake",
+  "aliases": [
+   "back rake",
+   "back-rake"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "deep"
+ },
+ {
+  "name": "Breeder 1",
+  "aliases": [
+   "breeder1",
+   "Gosper breeder"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "deep"
+ },
+ {
+  "name": "Bi-gun",
+  "aliases": [
+   "bigun",
+   "bi gun"
+  ],
+  "sub_kind": "guns, puffers and breeders",
+  "depth": "deep"
+ },
+ {
+  "name": "Gemini",
+  "aliases": [
+   "Gemini spaceship"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "mid"
+ },
+ {
+  "name": "OTCA metapixel",
+  "aliases": [
+   "OTCAMP",
+   "metapixel",
+   "OTCA"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "mid"
+ },
+ {
+  "name": "Caterpillar",
+  "aliases": [
+   "the caterpillar"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "deep"
+ },
+ {
+  "name": "Sir Robin",
+  "aliases": [
+   "sirrobin"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "deep"
+ },
+ {
+  "name": "Snark",
+  "aliases": [
+   "snark reflector",
+   "the snark"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "deep"
+ },
+ {
+  "name": "Spacefiller",
+  "aliases": [
+   "space filler"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "deep"
+ },
+ {
+  "name": "0E0P metacell",
+  "aliases": [
+   "0E0P",
+   "OTCA successor"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "deep"
+ },
+ {
+  "name": "Orthogonoid",
+  "aliases": [
+   "the orthogonoid"
+  ],
+  "sub_kind": "large named constructions",
+  "depth": "deep"
+ }
+]

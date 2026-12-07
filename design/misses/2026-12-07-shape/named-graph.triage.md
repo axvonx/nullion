@@ -1,0 +1,311 @@
+# Missed-guess triage: named-graph.md (2026-12-07)
+
+## named-graph · Name a named graph or graph family
+
+- 1-Trees (×1): **to the Inbox** as 1-Tree (race): A 1-tree is a tree, the base case of the named k-tree family.
+- 120-cell (×1): **to the Inbox** as 120-cell graph (race): The 1-skeleton of the 120-cell polytope is a named graph.
+- 2-Trees (×1): **to the Inbox** as 2-Tree (race): 2-trees are a named family from the k-tree hierarchy.
+- 3-Trees (×1): **to the Inbox** as 3-Tree (race): 3-trees are a named family from the k-tree hierarchy.
+- 4-Trees (×1): **to the Inbox** as 4-Tree (race): 4-trees are a named family from the k-tree hierarchy.
+- Abelian Group Graphs (×1): **to the Inbox** (judge unsure) as Abelian Group Graphs (heisenbug): Possibly a term from Cayley-graph literature, but I cannot confirm it is a standard named family.
+- Accordion Graphs (×1): **to the Inbox** (judge unsure) as Accordion Graphs (heisenbug): I do not recognise this as a standard named graph family.
+- Algebra (×1): not an answer: A branch of mathematics, not a graph or graph family.
+- Algorithms (×1): not an answer: Algorithms are excluded by the prompt.
+- Almost Controllable Graphs (×1): **to the Inbox** (judge unsure) as Almost Controllable Graphs (heisenbug): Possibly a control-theory term, but I cannot confirm it is a standard named family.
+- Almost Hamiltonian Graphs (×1): **to the Inbox** (judge unsure) as Almost Hamiltonian Graphs (heisenbug): Possibly a term from Hamiltonicity literature, but I cannot confirm it is a standard named family.
+- Almost Hypohamiltonian Graphs (×1): **to the Inbox** (judge unsure) as Almost Hypohamiltonian Graphs (heisenbug): Possibly a term from hypohamiltonian literature, but I cannot confirm it is a standard named family.
+- Almost Planar Graphs (×1): **to the Inbox** (judge unsure) as Almost Planar Graphs (heisenbug): Possibly a term from planarity literature, but I cannot confirm it is a standard named family.
+- Alphabetical Index (×1): not an answer: A book index, not a graph.
+- Alternating Group Cayley Graphs (×1): **to the Inbox** as Alternating Group Cayley Graph (race): Cayley graphs of the alternating group are a named construction.
+- Alternating Group Graphs (×1): **to the Inbox** as Alternating Group Graph (race): The alternating group graph AG_n is a named interconnection-network family.
+- Andrasfai Graphs (×1): the model's name 'Andrásfai Graph' is already in the bank: Andrásfai graphs are a named family of triangle-free circulant graphs.
+- Antipodal Graphs (×1): **to the Inbox** as Antipodal Graph (race): The antipodal graph is a named graph construction, and antipodal graphs form a named class.
+- Antiprism Graphs (×1): the model's name 'Antiprism Graph' is already in the bank: Antiprism graphs are a named family from polyhedral graph theory.
+- Apollonian Graphs (×1): the model's name 'Apollonian Network' is already in the bank: Apollonian graphs are a named family of maximal planar graphs.
+- Applied Mathematics (×1): not an answer: A field of study, not a graph.
+- Arc-Transitive Graphs (×1): the model's name 'Arc-Transitive Graph' is already in the bank: Arc-transitive graphs are a named class defined by symmetry.
+- Archimedean Dual Graphs (×1): **to the Inbox** as Archimedean Dual Graph (heisenbug): Graphs of the duals of Archimedean solids (Catalan solids) are a named family.
+- Archimedean Graphs (×1): the model's name 'Archimedean Graph' is already in the bank: Graphs of the Archimedean solids form a named family.
+- Arrangement Graphs (×1): the model's name 'Arrangement Graph' is already in the bank: Arrangement graphs are a named interconnection-network family from Day and Tripathi.
+- Backends (×1): not an answer: A generic term for server-side components, not a graph.
+- Banana Tree Graphs (×1): **to the Inbox** as Banana Tree Graph (race): A named tree-like graph family listed in graph reference works such as MathWorld.
+- Bi-Cayley Graphs (×1): **to the Inbox** as Bi-Cayley Graph (heisenbug): A named generalisation of Cayley graphs from the algebraic graph theory literature.
+- Bicirculant Graphs (×1): **to the Inbox** as Bicirculant Graph (heisenbug): A named family of graphs with a two-orbit cyclic automorphism, studied in the literature.
+- Bicolorable Graphs (×1): **to the Inbox** as Bicolorable Graph (race): Another name for bipartite graphs, the 2-colourable family.
+- Biconnected Graphs (×1): the model's name 'Biconnected Graph' is already in the bank: A named property class of graphs, also called 2-connected graphs.
+- Bipartite Graphs (×1): the model's name 'Bipartite Graph' is already in the bank: A standard named graph family whose vertices split into two independent sets.
+- Bipartite Kneser Graphs (×1): **to the Inbox** as Bipartite Kneser Graph (heisenbug): A named variant of Kneser graphs defined in the combinatorics literature.
+- Black Bishop Graphs (×1): **to the Inbox** (judge unsure) as Black Bishop Graphs (heisenbug): Not a term I recognise; it may refer to a chessboard bishop-move graph, but I cannot confirm it.
+- Braced Polygon Graphs (×1): **to the Inbox** (judge unsure) as Braced Polygon Graphs (heisenbug): Not a term I recognise, so I cannot confirm it as a named graph family.
+- Bridgeless Graphs (×1): **to the Inbox** as Bridgeless Graph (leak): A named class of graphs containing no bridge edges, used in graph theory.
+- Calculus and Analysis (×1): not an answer: A mathematics subject area, not a graph.
+- Caterpillar Graphs (×1): **to the Inbox** as Caterpillar Graph (race): A named tree family in which removing the leaves leaves a path.
+- Centipede Graphs (×1): **to the Inbox** as Centipede Graph (race): A named graph formed by attaching a pendant edge to each vertex of a path.
+- Chordless Graphs (×1): **to the Inbox** (judge unsure) as Chordless Graphs (race): Possibly a class of graphs with no chords, but I cannot confirm it as an established named family.
+- Chromatically Nonunique Graphs (×1): **to the Inbox** (judge unsure) as Chromatically Nonunique Graphs (heisenbug): The complement of the established chromatically unique class; I cannot confirm it as a named family.
+- Chromatically Unique Graphs (×1): **to the Inbox** as Chromatically Unique Graph (heisenbug): A named class of graphs determined uniquely by their chromatic polynomial.
+- Circulant Graphs (×1): the model's name 'Circulant Graph' is already in the bank: A standard named family whose adjacency is invariant under cyclic shifts.
+- Claw-Free Graphs (×1): the model's name 'Claw-Free Graph' is already in the bank: A named family of graphs with no induced K(1,3) subgraph.
+- Cocktail Party Graphs (×1): **to the Inbox** as Cocktail Party Graph (race): A named graph equal to a complete graph minus a perfect matching.
+- Cographs (×1): the model's name 'Cograph' is already in the bank: A named family of graphs built from single vertices by disjoint union and join.
+- Cographs References (×1): not an answer: Page text or a bibliography label, not a graph family.
+- Community (×1): not an answer: A general term for clustered vertices, not a named graph or family.
+- Comparability Graphs (×1): the model's name 'Comparability Graph' is already in the bank: A named graph family defined by transitive orientations of the edges.
+- Complete Bipartite Graphs (×1): the model's name 'Complete Bipartite Graph' is already in the bank: A standard named family K(m,n) joining every vertex in one part to every vertex in the other.
+- Complete Tree Graphs (×1): **to the Inbox** (judge unsure) as Complete Tree Graph (race): Possibly a complete k-ary tree family, but the phrasing is not a standard named graph.
+- Complete Tripartite Graphs (×1): **to the Inbox** as Complete Tripartite Graph (race): K(a,b,c) is a standard named family of complete multipartite graphs.
+- Complete Tripartite Minus Perfect Matching Graphs (×1): **to the Inbox** (judge unsure) as Complete Tripartite Minus Perfect Matching Graph (heisenbug): A K(n,n,n) variant with a perfect matching removed; I don't recognise it as a standard named family.
+- Complete k-Partite Graphs (×1): the model's name 'Complete Multipartite Graph' is already in the bank: Standard name for the complete k-partite graph family.
+- Completely Regular Graphs (×1): **to the Inbox** as Completely Regular Graph (heisenbug): A named class in algebraic graph theory (distance-regular in a strong sense).
+- Conference Graphs (×1): the model's name 'Conference Graph' is already in the bank: A named class of strongly regular graphs linked to conference matrices.
+- Conformally Rigid Graphs (×1): **to the Inbox** (judge unsure) as Conformally Rigid Graph (heisenbug): I don't recognise this as a standard named graph class.
+- Connected Graphs (×1): not an answer: Connectivity is a generic property, not a named graph or family.
+- Contribute (×1): not an answer: Not a graph; it is an instruction or page text.
+- Controllable Graphs (×1): **to the Inbox** (judge unsure) as Controllable Graph (heisenbug): Structural controllability appears in network control theory, but I can't confirm it as a named graph family.
+- Converting to and from other data formats (×1): not an answer: Page text, not a graph.
+- Cossidente-Penttila Graphs (×1): **to the Inbox** as Cossidente-Penttila Graph (heisenbug): A named family of strongly regular graphs from finite geometry.
+- Critical Nonplanar Graphs (×1): **to the Inbox** (judge unsure) as Critical Nonplanar Graph (heisenbug): Relates to Kuratowski-type criticality, but I don't recognise it as a named family.
+- Crossed Prism Graphs (×1): **to the Inbox** as Crossed Prism Graph (heisenbug): A named small graph described in standard references such as MathWorld.
+- Cube (×1): the model's name 'Cube Graph' is already in the bank: The 3-cube graph, equal to the hypercube Q3.
+- Cube-Connected Cycle Graphs (×1): the model's name 'Cube-Connected Cycles' is already in the bank: A standard named interconnection network graph family.
+- Cycle Complement Graphs (×1): **to the Inbox** as Cycle Complement Graph (heisenbug): The complement of a cycle is a named graph in standard references.
+- Cyclic Group Graphs (×1): **to the Inbox** (judge unsure) as Cyclic Group Graph (race): Could mean Cayley graphs of cyclic groups, which is too generic to confirm as a named family.
+- Cyclotomic Graphs (×1): **to the Inbox** as Cyclotomic Graph (heisenbug): A named Cayley-type graph family built from cyclotomic classes.
+- Determined By Resistance Graphs (×1): **to the Inbox** (judge unsure) as Determined by Resistance Graph (heisenbug): Resistance-determined graphs are discussed in the literature, but I can't confirm a standard named family.
+- Determined by Spectrum Graphs (×1): **to the Inbox** as Determined by Spectrum Graph (heisenbug): DS graphs are a named class in spectral graph theory.
+- Developer (×1): not an answer: Not a graph; it is a role or page text.
+- Diagonal Intersection Graphs (×1): **to the Inbox** (judge unsure) as Diagonal Intersection Graph (heisenbug): I don't recognise this as a standard named graph family.
+- Dihedral Group Graphs (×1): **to the Inbox** (judge unsure) as Dihedral Group Graph (race): Could mean Cayley graphs of dihedral groups, which is too generic to confirm as a named family.
+- Dipyramid Graphs (×1): **to the Inbox** as Dipyramid Graph (race): Bipyramid graphs are standard polyhedral graph families.
+- Directed (×1): the model's name 'Directed Graph' is already in the bank: Directed graphs are a standard named class of graphs, comparable to the accepted DAG.
+- Disconnected Graphs (×1): **to the Inbox** as Disconnected Graph (npe): Disconnected graphs are a standard named class of graphs defined by connectivity.
+- Discrete Mathematics (×1): not an answer: This is a field of mathematics, not a graph or graph family.
+- Distance Hereditary Graphs (×1): the model's name 'Distance-Hereditary Graph' is already in the bank: Distance-hereditary graphs are a named graph class from the graph theory literature (Howorka, 1981).
+- Distance-Regular Graphs (×1): the model's name 'Distance-Regular Graph' is already in the bank: Distance-regular graphs are a well-known named family in algebraic graph theory.
+- Distance-Transitive Graphs (×1): the model's name 'Distance-Transitive Graph' is already in the bank: Distance-transitive graphs are a named family studied in algebraic graph theory and listed in the Brouwer tables.
+- Dominating Nonunique Graphs (×1): **to the Inbox** (judge unsure) as Dominating Nonunique Graphs (heisenbug): I do not recognise this as a named graph family, so it goes to review.
+- Dominating Unique Graphs (×1): **to the Inbox** (judge unsure) as Dominating Unique Graphs (heisenbug): I do not recognise this as a named graph family, so it goes to review.
+- Dorogovtsev-Goltsev-Mendes Graphs (×1): the model's name 'Dorogovtsev–Goltsev–Mendes Graph' is already in the bank: DGM graphs are a named deterministic scale-free graph model from Dorogovtsev, Goltsev and Mendes (2002).
+- Double Cone Graphs (×1): **to the Inbox** (judge unsure) as Double Cone Graphs (heisenbug): I cannot tell whether this is an established named graph family, so it goes to review.
+- Double Toroidal Graphs (×1): **to the Inbox** (judge unsure) as Double Toroidal Graphs (heisenbug): I cannot tell whether this is an established named graph family, so it goes to review.
+- Doublecross Graphs (×1): **to the Inbox** (judge unsure) as Doublecross Graphs (heisenbug): I do not recognise this as a named graph family, so it goes to review.
+- Duplication Divergence (×1): **to the Inbox** (judge unsure) as Duplication-Divergence Model (race): This is a named random graph generation model used in network biology, but whether it counts as a graph family is unclear, so it goes to review.
+- Dutch Windmill Graphs (×1): **to the Inbox** as Dutch Windmill Graph (leak): The Dutch windmill graph is a named windmill-type graph family in the graph theory literature and MathWorld.
+- Edge-Transitive Graphs (×1): the model's name 'Edge-Transitive Graph' is already in the bank: Edge-transitive graphs are a named class defined by automorphism symmetry, as in the vertex-transitive family.
+- Erected Polygon Graphs (×1): **to the Inbox** (judge unsure) as Erected Polygon Graphs (heisenbug): I do not recognise this as a named graph family, so it goes to review.
+- Exceptions (×1): not an answer: This is a programming or error concept, not a graph.
+- Expanders (×1): the model's name 'Expander Graph' is already in the bank: Expander graphs are a well-known named family of sparse, highly connected graphs.
+- Fibonacci Cube Graphs (×1): the model's name 'Fibonacci Cube' is already in the bank: Fibonacci cubes are a named graph family defined on Fibonacci strings (Hsu, 1993).
+- Firecracker Graphs (×1): **to the Inbox** as Firecracker Graph (race): Firecracker graphs are a named graph family from the literature on graph decomposition and domination.
+- Fiveleaper Graphs (×1): **to the Inbox** (judge unsure) as Fiveleaper Graph (heisenbug): It resembles the leaper graph family, but I cannot confirm this specific name, so it goes to review.
+- Folded Cube Graphs (×1): the model's name 'Folded Cube Graph' is already in the bank: Folded cube graphs are a named family obtained from the hypercube by identifying antipodal vertices.
+- Foundations of Mathematics (×1): not an answer: This is a branch of mathematical logic, not a graph.
+- Fullerene Graphs (×1): the model's name 'Fullerene Graph' is already in the bank: Fullerene graphs are a named family of cubic planar graphs modelling carbon cage molecules.
+- Fully Forested Graphs (×1): **to the Inbox** (judge unsure) as Fully Forested Graphs (heisenbug): I do not recognise this as a named graph family, so it goes to review.
+- Fully Reconstructible C1 Graphs (×1): **to the Inbox** (judge unsure) as Fully Reconstructible C1 Graphs (race): I can't place this class in the reconstruction literature, so it goes to a reviewer.
+- Fully Reconstructible C2 Graphs (×1): **to the Inbox** (judge unsure) as Fully Reconstructible C2 Graphs (race): I can't place this class in the reconstruction literature, so it goes to a reviewer.
+- Fully Reconstructible C3 Graphs (×1): **to the Inbox** (judge unsure) as Fully Reconstructible C3 Graphs (race): I can't place this class in the reconstruction literature, so it goes to a reviewer.
+- Functions (×1): not an answer: Functions are a general mathematical concept, not a named graph or family.
+- Generalized Keller Graphs (×1): **to the Inbox** as Generalized Keller Graphs (heisenbug): Generalized Keller graphs are a named family from the Keller's conjecture literature.
+- Generalized Petersen Graphs (×1): **to the Inbox** as Generalized Petersen Graphs (leak): GP(n,k) is a standard named family that generalizes the Petersen graph.
+- Generalized Polygon Graphs (×1): **to the Inbox** as Generalized Polygon Graphs (heisenbug): Incidence graphs of generalized polygons are a named family in incidence geometry.
+- Geometric (×1): not an answer: A bare adjective that does not name a graph or family on its own.
+- Geometric Graphs (×1): **to the Inbox** as Geometric Graphs (npe): Geometric graphs (such as unit disk graphs) are a standard named graph family.
+- Geometry (×1): not an answer: Geometry is a field of mathematics, not a graph or graph family.
+- Glossary (×1): not an answer: A glossary is page text, not a graph.
+- Goethals Seidel Block Design Graphs (×1): **to the Inbox** as Goethals–Seidel block design graphs (heisenbug): Goethals–Seidel graphs are a named construction from block design and spectral graph theory.
+- Graph generators (×1): not an answer: Graph generators are tools or programs, not a graph or graph family.
+- Graph generators graph_atlas (×1): not an answer: This refers to a software function or library module, not a graph.
+- Grassmann Graphs (×1): **to the Inbox** as Grassmann graphs (race): Grassmann graphs J_q(n,d) are a standard named family from finite geometry.
+- H Star Connected Graphs (×1): **to the Inbox** (judge unsure) as H-star connected graphs (heisenbug): I can't confirm this is an established class, so it goes to a reviewer.
+- Half-Arc-Transitive Graphs (×1): **to the Inbox** as Half-arc-transitive graphs (race): Half-arc-transitive graphs are a named class in algebraic graph theory.
+- Halved Cube Graphs (×1): **to the Inbox** as Halved cube graphs (race): The halved n-cube is a standard named graph family.
+- Hamilton Decomposable Graphs (×1): **to the Inbox** as Hamilton-decomposable graphs (heisenbug): Hamilton-decomposable graphs are a named class that can be partitioned into Hamiltonian cycles.
+- Hamilton-Connected Graphs (×1): **to the Inbox** as Hamilton-connected graphs (race): Hamilton-connected graphs are a named graph class.
+- Hamilton-Laceable Graphs (×1): **to the Inbox** as Hamilton-laceable graphs (heisenbug): Hamilton-laceable graphs are a named bipartite class from Hamiltonicity theory.
+- Hamiltonian Graphs (×1): **to the Inbox** as Hamiltonian graphs (leak): Hamiltonian graphs are a standard named graph class.
+- Harary Graph References (×1): not an answer: This is reference or page text, not a graph.
+- Hexagonal Grid Graphs (×1): **to the Inbox** as Hexagonal grid graphs (leak): Hexagonal grid graphs (hexagonal lattice graphs) are a standard named family.
+- Highly Irregular Graphs (×1): **to the Inbox** as Highly irregular graphs (heisenbug): Highly irregular graphs are a named class introduced by Alavi and coauthors.
+- History and Terminology (×1): not an answer: Not a graph or graph family; it reads as a section heading.
+- Honeycomb Toroidal Graphs (×1): **to the Inbox** as Honeycomb Toroidal Graphs (race): A named family of toroidal hexagonal-lattice graphs studied in the literature.
+- Hypercube Graphs (×1): **to the Inbox** as Hypercube Graphs (npe): Hypercube graph Q_n is a standard named family and is cited in the prompt.
+- Hypohamiltonian Graphs (×1): **to the Inbox** as Hypohamiltonian Graphs (race): A named graph class: non-Hamiltonian graphs where deleting any vertex leaves a Hamiltonian graph.
+- Hypotraceable Graphs (×1): **to the Inbox** as Hypotraceable Graphs (heisenbug): A named graph class in the theory of traceable graphs.
+- Imperfect Graphs (×1): **to the Inbox** as Imperfect Graphs (race): A named class of graphs: those that are not perfect.
+- Incidence Graphs (×1): **to the Inbox** (judge unsure) as Incidence Graphs (race): Could be a named bipartite incidence graph or just a generic term; not sure which.
+- Intersection (×1): not an answer: A bare word, not a named graph; intersection graphs would need a qualifier.
+- Intrinsically Linked Graphs (×1): **to the Inbox** as Intrinsically Linked Graphs (heisenbug): A named graph class in topological graph theory, linked by Robertson–Seymour–Thomas results.
+- Introduction (×1): not an answer: A section title, not a graph.
+- Irregular Graphs (×1): **to the Inbox** as Irregular Graphs (leak): A named class of graphs in which no two vertices share the same degree.
+- Johnson Skeleton Graphs (×1): **to the Inbox** (judge unsure) as Johnson Skeleton Graphs (heisenbug): I don't recognise this name; it may relate to Johnson graphs but I can't confirm it.
+- Joint Degree Sequence (×1): not an answer: A degree-correlation concept, not a named graph or family.
+- Kayak Paddle Graphs (×1): **to the Inbox** as Kayak Paddle Graphs (heisenbug): A named graph in the Wolfram MathWorld graph catalogue.
+- Kempe Counterexample Graphs (×1): **to the Inbox** (judge unsure) as Kempe Counterexample Graphs (heisenbug): Kempe counterexamples are a four-colour-theorem concept, but I can't confirm a named graph family by this name.
+- Kuratowski Graphs (×1): **to the Inbox** as Kuratowski Graphs (race): Named after Kuratowski's theorem; the term denotes the forbidden graphs K5 and K3,3.
+- LCF_graph (×1): not an answer: A function name (networkx LCF_graph), which is excluded.
+- LFR_benchmark_graph (×1): not an answer: A function name (networkx LFR_benchmark_graph), which is excluded.
+- Ladder Rung Graphs (×1): **to the Inbox** (judge unsure) as Ladder Rung Graphs (heisenbug): Possibly a MathWorld entry, but I'm not certain it is a named graph family.
+- Lindgren Sousselier Graphs (×1): **to the Inbox** (judge unsure) as Lindgren Sousselier Graphs (heisenbug): I believe a Lindgren–Sousselier graph exists as a named cubic graph, but I can't confirm it.
+- Linklessly Embeddable Graphs (×1): **to the Inbox** as Linklessly Embeddable Graphs (heisenbug): A named graph class in topological graph theory, characterised by the Robertson–Seymour–Thomas forbidden minors.
+- Locally Petersen Graphs (×1): **to the Inbox** as Locally Petersen Graphs (heisenbug): A named class of graphs in which every vertex neighbourhood induces a Petersen graph.
+- Lucas Cube Graphs (×1): **to the Inbox** as Lucas Cube Graphs (heisenbug): A named family of graphs built from Fibonacci-like binary strings, the Lucas cubes.
+- Matchstick Graphs (×1): **to the Inbox** as Matchstick Graphs (race): A named class of planar unit-distance graphs, the matchstick graphs.
+- MathWorld Classroom (×1): not an answer: A website section name, not a graph.
+- Maximally Nonhamiltonian Graphs (×1): **to the Inbox** as Maximally nonhamiltonian graph (heisenbug): A studied class in Hamiltonicity research (maximal non-Hamiltonian graphs), though few players would name it.
+- Menger Sponge Graphs (×1): **to the Inbox** (judge unsure) as Menger Sponge Graphs (heisenbug): Fractal-based construction; not sure it is an established named graph family.
+- Middle Layer Graphs (×1): **to the Inbox** as Middle layer graph (race): Middle levels graph of the Boolean lattice, central to Mitchell's middle levels conjecture.
+- Minimally Curvy Graphs (×1): **to the Inbox** (judge unsure) as Minimally Curvy Graphs (heisenbug): Unrecognised term; cannot place it as a named graph family.
+- Moebius Ladder Graphs (×1): **to the Inbox** as Möbius ladder graph (npe): Standard named circulant graph, a ladder closed with a half-twist.
+- Mongolian Tent Graphs (×1): **to the Inbox** (judge unsure) as Mongolian Tent Graphs (heisenbug): Possibly a named triangulated graph, but not confident it is an established family.
+- Multigraphic Graphs (×1): not an answer: Refers to degree sequences realisable by multigraphs, not a family of graphs.
+- Mycielski (×1): the model's name 'Mycielski graph' is already in the bank: Mycielski construction yielding triangle-free graphs of high chromatic number, e.g. the Grötzsch graph.
+- Mycielski Graphs (×1): the model's name 'Mycielski graph' is already in the bank: Mycielski construction yielding triangle-free graphs of high chromatic number, e.g. the Grötzsch graph.
+- New in MathWorld (×1): not an answer: Page text, not a graph family.
+- No Perfect Matching Graphs (×1): not an answer: Descriptive property class, not a named family.
+- Non Isomorphic Trees (×1): not an answer: Descriptive phrase, not a named family.
+- Nonabelian Group Graphs (×1): not an answer: Descriptive phrase, not a named graph family.
+- Noncayley Graphs (×1): **to the Inbox** as Non-Cayley graphs (race): Recognised class of vertex-transitive graphs that are not Cayley graphs; the Petersen graph is a classic example.
+- Noneulerian Graphs (×1): **to the Inbox** (judge unsure) as Noneulerian Graphs (heisenbug): Negation-style class; unclear whether it is an established named family.
+- Nongeometric Graphs (×1): **to the Inbox** (judge unsure) as Nongeometric Graphs (heisenbug): Possibly a term from geometric graph theory, but not confident it is a named family.
+- Nonhamiltonian Graphs (×1): **to the Inbox** as Nonhamiltonian graphs (leak): Widely studied class of graphs with no Hamiltonian cycle.
+- Nonperfect Group Graphs (×1): not an answer: Descriptive phrase, not a named graph family.
+- Nonplanar Graphs (×1): **to the Inbox** as Nonplanar graphs (npe): Established class of graphs that cannot be drawn in the plane, tied to Kuratowski's theorem.
+- Nonsimple Group Graphs (×1): not an answer: Descriptive phrase, not a named graph family.
+- Nonsolvable Group Graphs (×1): not an answer: Descriptive phrase, not a named graph family.
+- Not Determined By Resistance Graphs (×1): **to the Inbox** (judge unsure) as Not Determined By Resistance Graphs (heisenbug): Resistance-distance research term; unclear whether it is an established named family.
+- Not Determined by Spectrum Graphs (×1): **to the Inbox** (judge unsure) as Not Determined by Spectrum Graphs (race): Relates to the known notion of graphs not determined by their spectrum (NDS), but unsure it is a named family.
+- Not Uniquely Embeddable Graphs (×1): **to the Inbox** (judge unsure) as Not Uniquely Embeddable Graphs (heisenbug): Related to uniquely embeddable graphs in embedding theory; unsure it is an established named family.
+- Nuciferous Graphs (×1): not an answer: A joke word meaning nut-bearing, not a graph family.
+- Outer-Cylindrical Forbidden Minor Graphs (×1): **to the Inbox** (judge unsure) as Outer-Cylindrical Forbidden Minor Graphs (heisenbug): I cannot confirm this as a named forbidden-minor family.
+- Outer-Cylindrical Graphs (×1): **to the Inbox** (judge unsure) as Outer-Cylindrical Graphs (race): I cannot confirm this as a named graph class.
+- Outerplanar Graphs (×1): the model's name 'Outerplanar graph' is already in the bank: Graphs that embed in the plane with all vertices on the outer face, a standard class in graph theory.
+- Pancyclic Graphs (×1): the model's name 'Pancyclic graph' is already in the bank: A graph containing cycles of every length from 3 up to its order, a standard named class.
+- Pasechnik Graphs (×1): **to the Inbox** as Pasechnik graph (heisenbug): A named family from the literature on strongly regular and association-scheme graphs.
+- Path Complement Graphs (×1): **to the Inbox** as Path complement graph (leak): The complement of a path graph, a named graph in standard references.
+- Pathwidth 1 Forbidden Minor Graphs (×1): **to the Inbox** as Pathwidth 1 forbidden minor graphs (heisenbug): The minor-minimal obstructions to pathwidth at most 1, a known named set in graph minor theory.
+- Pathwidth 2 Forbidden Minor Graphs (×1): **to the Inbox** as Pathwidth 2 forbidden minor graphs (heisenbug): The minor-minimal obstructions to pathwidth at most 2, a known named set in graph minor theory.
+- Perfect Group Graphs (×1): **to the Inbox** (judge unsure) as Perfect Group Graphs (race): I do not recognise this as a named graph family.
+- Perfect Matching Graphs (×1): **to the Inbox** as Perfect matching graph (leak): Graphs that have a perfect matching, a recognised class defined by that property.
+- Perfectly Hamiltonian Graphs (×1): **to the Inbox** (judge unsure) as Perfectly Hamiltonian Graphs (race): I cannot confirm this as a standard named class.
+- Perihamiltonian Graphs (×1): **to the Inbox** (judge unsure) as Perihamiltonian Graphs (heisenbug): I cannot confirm this as a standard named class.
+- Permutation Star Graphs (×1): **to the Inbox** as Permutation star graph (race): A Cayley-graph interconnection network family built on permutations, named in the literature.
+- Petersen Colorable Graphs (×1): **to the Inbox** (judge unsure) as Petersen Colorable Graphs (race): I cannot confirm this as a named class, though it may relate to Petersen colouring research.
+- Petersen Family Graphs (×1): the model's name 'Petersen family' is already in the bank: The seven graphs obtained from K6 by Delta-Y transformations, minimal for linkless embedding.
+- Petersen Uncolorable Graphs (×1): **to the Inbox** (judge unsure) as Petersen Uncolorable Graphs (heisenbug): I cannot confirm this as a named class.
+- Pineapple Graphs (×1): **to the Inbox** (judge unsure) as Pineapple Graphs (race): I am not sure this is an established named family.
+- Plummer Toft Graphs (×1): **to the Inbox** as Plummer-Toft graph (heisenbug): A named family of non-Hamiltonian cubic graphs from the Hamiltonicity literature.
+- Polyhedral Graphs (×1): the model's name 'Polyhedral graph' is already in the bank: The graphs of convex polyhedra, equivalently 3-connected planar graphs.
+- Polyiamond Graphs (×1): **to the Inbox** as Polyiamond graph (heisenbug): Adjacency graphs of polyiamonds, a named polyform-based family in combinatorics.
+- Polyomino Graphs (×1): **to the Inbox** as Polyomino graph (heisenbug): Cell-adjacency graphs of polyominoes, a named family in combinatorics and chemistry.
+- Probability and Statistics (×1): not an answer: A mathematical field, not a graph or graph family.
+- Projective Planar Forbidden Topological Minor Graphs (×1): **to the Inbox** as Projective planar forbidden topological minor graphs (heisenbug): The known finite set of topological obstructions to embedding in the projective plane.
+- Projective Planar Graphs (×1): **to the Inbox** as Projective planar graph (leak): Graphs that embed in the projective plane, a standard named class.
+- Pseudoforest Graphs (×1): the model's name 'Pseudoforest' is already in the bank: Graphs in which each connected component contains at most one cycle.
+- Pseudotree Graphs (×1): **to the Inbox** as Pseudotree Graphs (leak): Pseudotrees are a named class of connected graphs with exactly one cycle, used in graph theory literature.
+- Ptolemaic Graphs (×1): **to the Inbox** as Ptolemaic Graphs (race): Ptolemaic graphs are a named graph class (chordal and distance-hereditary) with a standard place in graph theory.
+- PyData Sphinx Theme (×1): not an answer: A documentation theme for Sphinx, not a graph or graph family.
+- Quadratically Embeddable Graphs (×1): **to the Inbox** (judge unsure) as Quadratically Embeddable Graphs (heisenbug): I do not recognise this as an established graph family, so it goes to review.
+- Quasi-Regular Graphs (×1): **to the Inbox** (judge unsure) as Quasi-Regular Graphs (heisenbug): Unclear whether this is an established named family or an informal near-regular description, so it goes to review.
+- Random Clustered (×1): **to the Inbox** as Random Clustered Graphs (race): Random clustered graphs are a named random graph model (Newman's clustered networks).
+- Random Graph Models (×1): not an answer: A general topic covering many models, not one named graph or family.
+- Randomness (×1): not an answer: An abstract concept, not a graph or graph family.
+- Reading and writing graphs (×1): not an answer: A documentation heading about I/O, not a graph family.
+- Reconstructible Graphs (×1): **to the Inbox** (judge unsure) as Reconstructible Graphs (heisenbug): Possibly a class from reconstruction-conjecture literature, but I cannot confirm it is a named family, so it goes to review.
+- Recreational Mathematics (×1): not an answer: A field of mathematics, not a graph or graph family.
+- Reference (×1): not an answer: A generic documentation word, not a graph.
+- Regular Polychoron Graphs (×1): **to the Inbox** (judge unsure) as Regular Polychoron Graphs (heisenbug): Possibly graphs of regular 4-polytopes, but I cannot confirm a standard name, so it goes to review.
+- Relabeling nodes (×1): not an answer: An operation on graphs, not a graph family.
+- Releases (×1): not an answer: A software release listing, not a graph.
+- Rook Complement Graphs (×1): **to the Inbox** as Rook Complement Graphs (heisenbug): The complement of the rook's graph is a named graph in Wolfram MathWorld's graph catalogue.
+- Schrijver Graphs (×1): **to the Inbox** as Schrijver Graphs (race): Schrijver graphs are a named family of vertex-critical subgraphs of Kneser graphs.
+- Self-Complementary Graphs (×1): **to the Inbox** as Self-Complementary Graphs (leak): Self-complementary graphs are a named class, isomorphic to their own complement.
+- Self-Dual Graphs (×1): **to the Inbox** as Self-Dual Graphs (race): Self-dual graphs are a named class of planar graphs whose dual is isomorphic to the graph itself.
+- Semisymmetric Graphs (×1): **to the Inbox** as Semisymmetric Graphs (race): Semisymmetric graphs are a named class: edge-transitive but not vertex-transitive, and bipartite regular.
+- Series Reduced Graphs (×1): **to the Inbox** (judge unsure) as Series Reduced Graphs (heisenbug): Series-reduced is a term from enumeration literature, but the general graph version is not clear to me, so it goes to review.
+- Series-Reduced Trees (×1): **to the Inbox** as Series-Reduced Trees (heisenbug): Series-reduced trees, trees with no vertices of degree two, are a named class in enumeration literature.
+- Sierpinski Carpet Graphs (×1): **to the Inbox** as Sierpiński Carpet Graphs (race): Sierpiński carpet graphs are finite graph approximations of the Sierpiński carpet, studied in the literature.
+- Sierpinski Gasket Graphs (×1): **to the Inbox** as Sierpiński Gasket Graphs (race): Sierpiński graphs are a named family, also called Sierpiński gasket graphs, from fractal graph theory.
+- Sierpinski Tetrahedron Graphs (×1): **to the Inbox** as Sierpiński Tetrahedron Graphs (heisenbug): Sierpiński tetrahedron graphs are the three-dimensional generalisation of Sierpiński graphs, named in the literature.
+- Simple Group Graphs (×1): **to the Inbox** (judge unsure) as Simple Group Graphs (heisenbug): Possibly Cayley-style graphs of simple groups, but I cannot confirm it is an established named family.
+- Singlecross Graphs (×1): **to the Inbox** (judge unsure) as Singlecross Graphs (heisenbug): I cannot confirm this as an established named graph family.
+- Skip to main content (×1): not an answer: This is web page navigation text, not a graph family.
+- Small World Graphs (×1): the model's name 'Small-world graph' is already in the bank: Small-world graphs, such as the Watts-Strogatz model, are a well-known named class of graphs.
+- Smallest Cubic Crossing Graphs (×1): **to the Inbox** as Smallest cubic crossing graph (race): A named extremal graph, the smallest cubic graph with a given crossing number, catalogued in graph theory references.
+- Smallest Fully Forested Graphs (×1): **to the Inbox** (judge unsure) as Smallest Fully Forested Graphs (heisenbug): I do not recognise this term as an established named graph.
+- Smallest Quartic Crossing Graphs (×1): **to the Inbox** as Smallest quartic crossing graph (race): A named extremal graph, the smallest 4-regular graph with a given crossing number, catalogued in graph theory references.
+- Snarks (×1): the model's name 'Snark' is already in the bank: Snarks are a named class of cubic graphs, including the Petersen graph, studied in graph theory.
+- Solvable Group Graphs (×1): **to the Inbox** (judge unsure) as Solvable Group Graphs (heisenbug): I cannot confirm this as an established named graph family.
+- Spectral (×1): not an answer: A single word naming a field or property of graphs, not a named graph or family.
+- Sporadic Group Graphs (×1): **to the Inbox** (judge unsure) as Sporadic Group Graphs (heisenbug): I cannot confirm this as an established named graph family.
+- Square-Free Graphs (×1): **to the Inbox** (judge unsure) as Square-Free Graphs (heisenbug): Likely means C4-free graphs, but I cannot confirm it as an established named family.
+- Stacked Book Graphs (×1): **to the Inbox** as Stacked book graph (heisenbug): A named graph family in graph theory references, built from stacked copies of book graphs.
+- Stacked Prism Graphs (×1): **to the Inbox** as Stacked prism graph (heisenbug): A named graph family in graph theory references, built from stacked prism graphs.
+- Stochastic (×1): not an answer: An adjective for random processes, not a named graph or family.
+- Strongly Perfect Graphs (×1): **to the Inbox** as Strongly perfect graph (race): A named class of graphs in graph theory, defined via perfect induced subgraphs with perfect colourings.
+- Strongly Regular Graphs (×1): the model's name 'Strongly regular graph' is already in the bank: A named graph family defined by regularity parameters, widely catalogued in graph theory.
+- Subhamiltonian Graphs (×1): the model's name 'Subhamiltonian graph' is already in the bank: A named class of graphs that are subgraphs of Hamiltonian planar graphs.
+- Sudoku References (×1): not an answer: Not a graph or graph family.
+- Switchable Graphs (×1): **to the Inbox** (judge unsure) as Switchable Graphs (heisenbug): Possibly related to switching classes, but I cannot confirm it as a named graph family.
+- Symmetric Graphs (×1): the model's name 'Symmetric graph' is already in the bank: A named class of graphs, the arc-transitive graphs, in standard graph theory references.
+- Symmetric Group Graphs (×1): **to the Inbox** (judge unsure) as Symmetric Group Graphs (heisenbug): Likely Cayley graphs of the symmetric group, such as star or pancake graphs, but not confirmed as a named family.
+- Tetrahedral Graphs (×1): the model's name 'Tetrahedral graph' is already in the bank: A named graph, the complete graph K4, which is the skeleton of a tetrahedron.
+- Tetrahedron-Free Graphs (×1): **to the Inbox** as K4-free graph (race): A named forbidden-subgraph class of graphs with no tetrahedron (K4) subgraph.
+- Topological Graphs (×1): **to the Inbox** as Topological graph (race): A named class of graphs drawn with curved edges, studied in computational geometry.
+- Topology (×1): not an answer: Topology is a branch of mathematics, not a named graph or graph family.
+- Torus Grid Graphs (×1): **to the Inbox** as Torus Grid Graph (leak): Toroidal grid graphs are a standard named family (Wolfram MathWorld, Mathematica's GraphData).
+- Torus Triangulation Graphs (×1): **to the Inbox** (judge unsure) as Torus Triangulation Graph (heisenbug): Triangulations of the torus are a real topic, but I cannot confirm this exact name as an established graph family.
+- Traceable Graphs (×1): **to the Inbox** as Traceable Graph (leak): A traceable graph is a graph containing a Hamiltonian path, a standard class in graph theory.
+- Transmission-Minimal Cubic Graphs (×1): **to the Inbox** (judge unsure) as Transmission-Minimal Cubic Graph (heisenbug): Transmission in graphs is a real research topic, but I do not recognise this exact class name.
+- Transmission-Minimal Quartic Graphs (×1): **to the Inbox** (judge unsure) as Transmission-Minimal Quartic Graph (heisenbug): Transmission in graphs is a real research topic, but I do not recognise this exact class name.
+- Transmission-Regular Graphs (×1): **to the Inbox** as Transmission-Regular Graph (race): Transmission-regular graphs are a named class in the graph-theory literature on the Wiener index and transmission.
+- Transposition Graphs (×1): **to the Inbox** as Transposition Graph (leak): Transposition graphs are Cayley graphs of the symmetric group generated by transpositions, a standard named family.
+- Trapezohedron Graphs (×1): **to the Inbox** as Trapezohedral Graph (leak): The trapezohedral graph is the named polyhedral graph of a trapezohedron, listed in MathWorld.
+- Triangle-Free Graphs (×1): the model's name 'Triangle-Free Graph' is already in the bank: Triangle-free graphs form a well-known named class studied in graph theory.
+- Triangular Graphs (×1): **to the Inbox** as Triangular Graph (leak): The triangular graph T(n) is the line graph of the complete graph K_n, a standard named family.
+- Triangular Grid Graphs (×1): **to the Inbox** as Triangular Grid Graph (leak): Triangular grid graphs are a standard named family, as in Mathematica and MathWorld.
+- Triangular Honeycomb Acute Knight Graphs (×1): **to the Inbox** (judge unsure) as Triangular Honeycomb Acute Knight Graph (heisenbug): This looks like a chess-move graph family on a triangular honeycomb board, but I do not recognise the name.
+- Triangular Honeycomb Bishop Graphs (×1): **to the Inbox** (judge unsure) as Triangular Honeycomb Bishop Graph (race): This looks like a chess-move graph family on a triangular honeycomb board, but I do not recognise the name.
+- Triangular Honeycomb King Graphs (×1): **to the Inbox** (judge unsure) as Triangular Honeycomb King Graph (race): This looks like a chess-move graph family on a triangular honeycomb board, but I do not recognise the name.
+- Triangular Honeycomb Obtuse Knight Graphs (×1): **to the Inbox** (judge unsure) as Triangular Honeycomb Obtuse Knight Graph (heisenbug): This looks like a chess-move graph family on a triangular honeycomb board, but I do not recognise the name.
+- Triangular Honeycomb Queen Graphs (×1): **to the Inbox** (judge unsure) as Triangular Honeycomb Queen Graph (race): This looks like a chess-move graph family on a triangular honeycomb board, but I do not recognise the name.
+- Triangular Honeycomb Rook Graphs (×1): **to the Inbox** (judge unsure) as Triangular Honeycomb Rook Graph (race): This looks like a chess-move graph family on a triangular honeycomb board, but I do not recognise the name.
+- Triangular Snake Graphs (×1): **to the Inbox** as Triangular Snake Graph (race): Triangular snake graphs are a named family in the graph-labelling literature, such as Gallian's survey.
+- Triangular Tiling (×1): **to the Inbox** as Triangular Lattice (leak): The triangular tiling's 1-skeleton is the named triangular lattice graph.
+- Triangulated Graphs (×1): **to the Inbox** as Triangulated Graph (leak): Triangulated graph is a standard alternative name for chordal graphs.
+- Truncated Square Lattice Graphs (×1): **to the Inbox** as Truncated Square Tiling Graph (race): This is the 1-skeleton of the truncated square tiling (4.8.8), a named Archimedean lattice graph.
+- Tutorial (×1): not an answer: A tutorial is a teaching document, not a graph.
+- Twisted Isaacs Graphs (×1): **to the Inbox** (judge unsure) as Twisted Isaacs Graph (heisenbug): Isaacs graphs (flower snarks) are real, but I do not recognise a twisted variant by this name.
+- Two-Regular Graphs (×1): **to the Inbox** as 2-Regular Graph (leak): A 2-regular graph, a disjoint union of cycles, is a standard named class of graphs.
+- Ungraceful Graphs (×1): **to the Inbox** as Ungraceful Graphs (race): Graphs that admit no graceful labelling form a studied class in graph labelling surveys.
+- Unicyclic Graphs (×1): **to the Inbox** as Unicyclic Graphs (leak): Connected graphs with exactly one cycle, a standard named graph class.
+- Uniform Skeleton Graphs (×1): **to the Inbox** (judge unsure) as Uniform Skeleton Graphs (race): I do not recognise this as a named graph family.
+- Unigraphic Graphs (×1): **to the Inbox** as Unigraphic Graphs (heisenbug): Unigraphs are graphs uniquely realising their degree sequence, a studied class.
+- Uniquely Colorable Graphs (×1): **to the Inbox** as Uniquely Colorable Graphs (race): Uniquely k-colourable graphs are a named class with a substantial literature.
+- Uniquely Embeddable Graphs (×1): **to the Inbox** (judge unsure) as Uniquely Embeddable Graphs (race): The phrase may refer to a topological graph theory class, but I cannot confirm it as a named family.
+- Uniquely Graceful Graphs (×1): **to the Inbox** (judge unsure) as Uniquely Graceful Graphs (heisenbug): I cannot confirm this as an established named graph family.
+- Uniquely Hamiltonian Graphs (×1): **to the Inbox** as Uniquely Hamiltonian Graphs (race): Graphs with exactly one Hamiltonian cycle are a named class in the literature.
+- Uniquely Pancyclic Graphs (×1): **to the Inbox** (judge unsure) as Uniquely Pancyclic Graphs (heisenbug): Pancyclic graphs are named, but I cannot confirm a 'uniquely pancyclic' family.
+- Unit-Distance Forbidden Subgraphs (×1): not an answer: This names a characterisation topic rather than a specific graph or family.
+- Unit-Distance Graphs (×1): **to the Inbox** as Unit-Distance Graphs (leak): Unit-distance graphs are a well-known named family, e.g. the Moser spindle and Hadwiger–Nelson problem.
+- Unswitchable Graphs (×1): **to the Inbox** (judge unsure) as Unswitchable Graphs (heisenbug): Switching is a real concept, but I cannot confirm 'unswitchable graphs' as a named family.
+- Untraceable Graphs (×1): **to the Inbox** as Untraceable Graphs (race): Graphs with no Hamiltonian path are a named class in graph theory.
+- Utilities (×1): the model's name 'Utility Graph' is already in the bank: The utility graph is K3,3, a standard named graph.
+- Vertex-Transitive Graphs (×1): **to the Inbox** as Vertex-Transitive Graphs (leak): Vertex-transitive graphs are a standard named family.
+- Weakly Perfect Graphs (×1): **to the Inbox** as Weakly Perfect Graphs (race): Weakly perfect graphs are a named class defined by Berge's conjecture context.
+- Weakly Regular Graphs (×1): **to the Inbox** (judge unsure) as Weakly Regular Graphs (heisenbug): I cannot confirm this as an established named graph family.
+- Well Covered Graphs (×1): **to the Inbox** as Well-Covered Graphs (race): Well-covered graphs, where all maximal independent sets have equal size, are a named class.
+- Wheel Complement Graphs (×1): **to the Inbox** as Wheel Complement Graphs (race): Complements of wheel graphs are a named family studied in graph theory.
+- White Bishop Graphs (×1): **to the Inbox** (judge unsure) as White Bishop Graphs (heisenbug): Bishop graphs on chessboards exist, but I cannot confirm a named 'white bishop' graph.
+- Wolfram for Education (×1): not an answer: This is a software product, not a graph.
+- Zero Symmetric Graphs (×1): **to the Inbox** as Zero-Symmetric Graphs (heisenbug): Zero-symmetric graphs are a named class of vertex-transitive graphs studied in the literature.
+- chromatic index (×1): not an answer: This is a graph invariant, not a graph or family.
+- diameter (×1): not an answer: This is a graph invariant, not a graph or family.
+- graph theory (×1): not an answer: This names a field of study, not a graph.
+- graphs (×1): not an answer: Generic plural word, not a named graph or family.
+- k-Partite Graphs (×1): the model's name 'k-partite graph' is already in the bank: k-partite graphs are a standard named family, generalising bipartite graphs.
+- k-Trees (×1): the model's name 'k-tree' is already in the bank: k-trees are a named graph family from Rose (1974) and Harary's graph theory texts.
+- regular tilings of the plane (×1): not an answer: A tessellation concept, not a named graph or graph family.
+- wolfram.com (×1): not an answer: A website address, not a graph.
+- ©1999– Wolfram Research (×1): not an answer: Copyright page text, not a graph.
+- ©1999–2026 Wolfram Research (×1): not an answer: Copyright page text, not a graph.

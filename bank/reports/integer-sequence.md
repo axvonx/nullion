@@ -475,3 +475,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:16 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Narayana's cows sequence (Duplicate/variant of Narayana's cows (listed on List of integer sequences); keep the shorter listed form.))
+
+- Accepted into their suggested tiers as (auto), no source names them (44): Integer complexity, natural numbers, Ménage numbers, Erdős–Nicolas numbers, Sparsely totient numbers, Central binomial coefficients, Sophie Germain primes, Safe primes, Wieferich primes, Proth primes, Möbius function sequence, Number of divisors sequence, Liouville lambda sequence, Mertens function sequence, Ramanujan tau function sequence, Van Eck's sequence, Hofstadter G-sequence, Aliquot sequence, Stern's diatomic sequence, Ruler function, Josephus numbers, Sprague-Grundy nim-sequence, Divisor sum sigma sequence, Hofstadter Figure-Figure sequences, Ban number, Carol numbers, Eighth powers, Fifth powers, Fourth powers, Hilbert numbers, Landau's function, Mersenne prime exponents, Multiplicative digital root, Narayana's cows, Powers of three, Primitive semiperfect numbers, Ramanujan primes, Riordan numbers, Seventh powers, Sixth powers, Sorting numbers, Wagstaff primes, Wilson primes, Wolstenholme primes.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/integer-sequence.md: 0.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 10:31 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (40): Rough numbers, Narayana's cows sequence, LFSR output sequence, Mersenne Twister output, Divisor function, Pascal's triangle, Zero sequence, Number of divisors, Number of partitions into distinct parts, Euler totient function, Nonsquares, Mersenne exponents, Tetranacci numbers, free polyominoes, 1's-counting sequence, Binary partition numbers of 2n, Double factorials of even numbers, Labeled rooted trees (n^(n-1)), Franel numbers, Tangent numbers, lower Wythoff sequence, Planar partitions, Powers of 3, Sets of lists, Odd part of n, Powers of 4, Schröder's fourth problem, Numerators of Bernoulli numbers B_2n, Arrangements, Sum of odd divisors, Ramanujan tau function, Irreducible chord diagrams, Self-conjugate partitions, Partitions of n into parts of 2 kinds, Aliquot sums, Double factorials of odd numbers, Primorial numbers, Radical of n, Bernoulli number numerators, Ulam sequence.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/integer-sequence.md: 1053.
+- Left for you in the Inbox: 60 (54 unsure, 6 titles to name, 0 clash with a tiered name).

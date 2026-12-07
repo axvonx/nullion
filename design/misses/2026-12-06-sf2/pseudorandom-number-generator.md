@@ -1,0 +1,56 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## pseudorandom-number-generator · Name a pseudorandom number generator
+- 128-bit arithmetic · ×1
+- 16-bit CPUs · ×1
+- ACORN generator · ×1
+- AES · ×1
+- AES block cipher · ×1
+- AES-NI · ×1
+- Advanced Randomization System · ×1
+- Block ciphers · ×1
+- C++ · ×1
+- C++11 · ×1
+- CUDA · ×1
+- Camellia · ×1
+- Cipher · ×1
+- Collatz mappings · ×1
+- CryptGenRandom · ×1
+- Cryptographic hash functions · ×1
+- D. H. Lehmer · ×1
+- Diceware · ×1
+- Diehard tests · ×1
+- Excel · ×1
+- Generator · ×1
+- HC-128 · ×1
+- Hardware random number generator · ×1
+- Intel · ×1
+- J. von Neumann · ×1
+- John von Neumann · ×1
+- Maximally periodic reciprocals · ×1
+- Microsoft Windows · ×1
+- Middle-Square Weyl Sequence RNG · ×1
+- Monte Carlo · ×1
+- NIST · ×1
+- Naor–Reingold pseudorandom function · ×1
+- Non-uniform random variate generation · ×1
+- Park-Miller generator · ×1
+- Python language · ×1
+- RANDOM.org · ×1
+- RDRAND · ×1
+- Random number generator attack · ×1
+- Random number generators · ×1
+- Randomness · ×1
+- S-box · ×1
+- SP800-90 series on Random Number Generation · ×1
+- Serpent · ×1
+- Source code to read data from a TrueRNG V2 hardware TRNG · ×1
+- Stream ciphers · ×1
+- TestU01 · ×1
+- Threefish · ×1
+- TwoFish · ×1
+- Unix-like · ×1
+- Weyl sequence · ×1
+- Weyl sequences · ×1
+- Wichmann–Hill generator · ×1
+- cryptographic hashes · ×1

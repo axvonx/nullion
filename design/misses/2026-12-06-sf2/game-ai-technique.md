@@ -1,0 +1,1035 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## game-ai-technique · Name a game AI technique
+- 2024–2025 SAG-AFTRA video game strike · ×1
+- 3D Graphics & Rendering · ×1
+- A K Peters · ×1
+- A variety of board games in the Computer Olympiad · ×1
+- AAA game · ×1
+- ACT-R · ×1
+- AI · ×1
+- AI & ML Overview · ×1
+- AI Cold War · ×1
+- AI Deep Dive · ×1
+- AI Dungeon 2 · ×1
+- AI Foundations · ×1
+- AI Fundamentals · ×1
+- AI Game Development · ×1
+- AI Game Programming Wisdom · ×1
+- AI Game Programming Wisdom on aiwisdom.com · ×1
+- AI Mathematics · ×1
+- AI agent · ×1
+- AI algorithms · ×1
+- AI bubble · ×1
+- AI data center · ×1
+- AI effect · ×1
+- AI in government · ×1
+- AI infrastructure · ×1
+- AI literacy · ×1
+- AI projects · ×1
+- AI safety · ×1
+- AI takeover · ×1
+- AI warfare · ×1
+- AI winter · ×1
+- AI-assisted algorithm discovery · ×1
+- AI-assisted geometry · ×1
+- AI-assisted mathematical discovery · ×1
+- AI-assisted reverse engineering · ×1
+- AI-assisted software development · ×1
+- AI-assisted software development tools · ×1
+- AI/ML Documentation Hub · ×1
+- AI/ML Overview · ×1
+- AI2U · ×1
+- API Patterns · ×1
+- ARC Raiders · ×1
+- AWS · ×1
+- AWS Compute · ×1
+- Accessory · ×1
+- Achievement · ×1
+- Action point · ×1
+- Action selection · ×1
+- Action selection AutoGPT · ×1
+- Actions per minute · ×1
+- Activation · ×1
+- Activation Softmax · ×1
+- Activities · ×1
+- Activity · ×1
+- Actor-critic algorithm · ×1
+- Adaptive music · ×1
+- Advance and secure · ×1
+- Advanced Patterns · ×1
+- Advanced Techniques · ×1
+- Advanced Testing · ×1
+- Advanced Topics · ×1
+- Advergame · ×1
+- Adversary · ×1
+- Advertising in video games · ×1
+- Advertising in video games in-game · ×1
+- Age of Empires · ×1
+- Agent situation · ×1
+- Agent2Agent protocol · ×1
+- AiLive · ×1
+- Aidan Gomez · ×1
+- Akinator · ×1
+- Alan Turing · ×1
+- Alex Graves · ×1
+- Alex Hanna · ×1
+- Alex Krizhevsky · ×1
+- AlexNet · ×1
+- Algorithms · ×1
+- Algorithms & Big O · ×1
+- Algorithms and Networking for Computer Games · ×1
+- Alignment · ×1
+- All Documentation · ×1
+- Allen Newell · ×1
+- AlphaFold · ×1
+- AlphaGo · ×1
+- Andrej Karpathy · ×1
+- Andrew Ng · ×1
+- Andrew's Notebook · ×1
+- Anti-AI movement · ×1
+- Any angle · ×1
+- Applications · ×1
+- Applications of artificial intelligence · ×1
+- Arcade cabinet · ×1
+- Archived · ×1
+- Arimaa · ×1
+- Arms race · ×1
+- Art game · ×1
+- Arthur Samuel · ×1
+- Artificial Intelligence · ×1
+- Artificial Intelligence for Computer Games · ×1
+- Artificial Intelligence for Games · ×1
+- Artificial general intelligence · ×1
+- Artificial human companion · ×1
+- Artificial intelligence · ×1
+- Artificial intelligence art · ×1
+- Artificial intelligence for video surveillance · ×1
+- Artificial intelligence in architecture · ×1
+- Artificial intelligence in education · ×1
+- Artificial intelligence in fraud detection · ×1
+- Artificial intelligence in government · ×1
+- Artificial intelligence in healthcare · ×1
+- Artificial intelligence in hiring · ×1
+- Artificial intelligence in industry · ×1
+- Artificial intelligence in marketing · ×1
+- Artificial intelligence in video games · ×1
+- Artificial neural network · ×1
+- Artificial neural network Deep learning · ×1
+- Artificial superintelligence · ×1
+- Artist · ×1
+- Ashish Vaswani · ×1
+- Association for Computational Linguistics · ×1
+- Astronomy · ×1
+- Async & Events · ×1
+- Atari · ×1
+- Atari 8-bit · ×1
+- Attention · ×1
+- Attract mode · ×1
+- Audio–visual · ×1
+- Augmentation · ×1
+- Aurora · ×1
+- AutoGPT · ×1
+- Autoencoder · ×1
+- Automap · ×1
+- Automated machine learning · ×1
+- Automated planning · ×1
+- Automated reasoning · ×1
+- Automated theorem proving · ×1
+- Autoregression · ×1
+- Avatar · ×1
+- Backpropagation · ×1
+- Balance · ×1
+- Base Models Comparison · ×1
+- Batchnorm · ×1
+- Battle pass · ×1
+- Behavior · ×1
+- Bernard Widrow · ×1
+- Best Practices · ×1
+- Bethesda Softworks · ×1
+- Bias–variance tradeoff · ×1
+- Big Walk · ×1
+- Black & White · ×1
+- Blended AI · ×1
+- Blondie24 · ×1
+- Bonus stage · ×1
+- Boss · ×1
+- Bot · ×1
+- Branches · ×1
+- Branching Strategies · ×1
+- Buff · ×1
+- Business and finance · ×1
+- Button mashing · ×1
+- Buy-to-play · ×1
+- Buy-to-play AAA game · ×1
+- CI/CD Overview · ×1
+- CLARION · ×1
+- CM · ×1
+- CPU Optimization · ×1
+- CPU vs. CPU · ×1
+- Camping · ×1
+- Capcom · ×1
+- Capture the flag · ×1
+- Capture the flag Advance and secure · ×1
+- Casual · ×1
+- Category · ×1
+- Category & Type Theory · ×1
+- Censorship · ×1
+- Censorship Content rating · ×1
+- Certifications · ×1
+- Challenge run · ×1
+- Changelog · ×1
+- Character class · ×1
+- Character class Healer · ×1
+- Character creation · ×1
+- Characters · ×1
+- Charles River Media · ×1
+- ChatGPT · ×1
+- Chatbot · ×1
+- Cheating · ×1
+- Cheating Wallhacking · ×1
+- China · ×1
+- Chongqing · ×1
+- Chris Crawford · ×1
+- Christopher D. Manning · ×1
+- Christopher Strachey · ×1
+- Circle strafing · ×1
+- Civilization · ×1
+- Civilization V · ×1
+- Clair Obscur · ×1
+- Clan · ×1
+- Classical Mechanics · ×1
+- Classical Physics · ×1
+- Claude · ×1
+- Claude Shannon · ×1
+- Client-Side Consistency · ×1
+- Cliff Shaw · ×1
+- Clone · ×1
+- Cloud gaming · ×1
+- Clustering · ×1
+- Co-op board · ×1
+- Cognitive architectures · ×1
+- Collision detection · ×1
+- Combinatorial search · ×1
+- Combo · ×1
+- ComfyUI Guide · ×1
+- Command Cheat Sheets · ×1
+- Command Reference · ×1
+- Community · ×1
+- Comp Phys · ×1
+- Companies · ×1
+- Competition · ×1
+- Competitions · ×1
+- Computational Physics · ×1
+- Computational chemistry · ×1
+- Computational creativity · ×1
+- Computer Arimaa · ×1
+- Computer Go · ×1
+- Computer Olympiad · ×1
+- Computer Othello · ×1
+- Computer board games competitions · ×1
+- Computer bridge · ×1
+- Computer checkers · ×1
+- Computer chess · ×1
+- Computer draughts players · ×1
+- Computer players of Scrabble · ×1
+- Computer poker player · ×1
+- Computer poker players · ×1
+- Computer shogi · ×1
+- Computer vision · ×1
+- Computer vision R-CNN · ×1
+- ConceptNet · ×1
+- Concepts · ×1
+- Condensed Matter · ×1
+- Conjugate gradient method · ×1
+- Console · ×1
+- Console Accessory · ×1
+- Constraint satisfaction · ×1
+- Consumer Reports · ×1
+- Container Runtimes · ×1
+- Content rating · ×1
+- Context steering · ×1
+- Continue · ×1
+- Convolution · ×1
+- Convolutional neural network · ×1
+- Cooldown · ×1
+- Copy protection · ×1
+- Core Concepts · ×1
+- Cost Optimization · ×1
+- Cover system · ×1
+- Creation system · ×1
+- Creatures · ×1
+- Critical hit · ×1
+- Crowd control · ×1
+- Crowdfunding · ×1
+- Custom engines · ×1
+- Cutscene · ×1
+- Cybersecurity Overview · ×1
+- DALL-E · ×1
+- DB · ×1
+- DBpedia · ×1
+- Damage / touch · ×1
+- Damage over time · ×1
+- Damage per second · ×1
+- Daniel Kokotajlo · ×1
+- Data mining · ×1
+- Database Crash Course · ×1
+- Datasets · ×1
+- Datasets Augmentation · ×1
+- David Silver · ×1
+- Deathmatch · ×1
+- Deathmatch Gun Game · ×1
+- Debug · ×1
+- Decisional · ×1
+- Deductive classifiers · ×1
+- Deep Blue · ×1
+- Deep Learning Super Sampling · ×1
+- Deep learning · ×1
+- DeepStack · ×1
+- Deepfake · ×1
+- Demis Hassabis · ×1
+- Demo · ×1
+- Deployment Strategies · ×1
+- Design · ×1
+- Design Level design · ×1
+- Design Patterns · ×1
+- Designer · ×1
+- Destructible environment · ×1
+- Detour crowd · ×1
+- DevOps & CI/CD · ×1
+- Developer · ×1
+- Developer Designer · ×1
+- Development · ×1
+- Dialogue tree · ×1
+- Dietrich Prinz · ×1
+- Differentiable neural computer · ×1
+- Difficulty level · ×1
+- Diffusion · ×1
+- Digital archaeology · ×1
+- Digital card games · ×1
+- Digital rights management · ×1
+- Distributed Systems · ×1
+- Distribution · ×1
+- Docker Essentials · ×1
+- Dockerfiles & CI/CD · ×1
+- Documentation · ×1
+- Doom · ×1
+- Double descent · ×1
+- Double jump · ×1
+- Downloadable content · ×1
+- Dragon Quest IV · ×1
+- Dream Machine · ×1
+- Drug discovery · ×1
+- Dynamic difficulty · ×1
+- E3 · ×1
+- EU AI Act · ×1
+- EXtreme Gammon · ×1
+- Earl Weaver Baseball · ×1
+- Early access · ×1
+- Eastern Front · ×1
+- Eaton · ×1
+- Echo state network · ×1
+- Education · ×1
+- Edugame · ×1
+- Effects · ×1
+- Elections · ×1
+- ElevenLabs · ×1
+- Embark Studios · ×1
+- Emily M. Bender · ×1
+- Engine · ×1
+- Engineering · ×1
+- Enterprise Patterns · ×1
+- Enterprises · ×1
+- Environment · ×1
+- Environmental impact · ×1
+- Epic Games · ×1
+- Episodic video game · ×1
+- Erotic · ×1
+- Ethics of AI · ×1
+- Eurogamer · ×1
+- Evaluation function · ×1
+- Exergame · ×1
+- Expansion pack · ×1
+- Experience point · ×1
+- Expert systems · ×1
+- Explainable AI · ×1
+- Expressive Intelligence Studio · ×1
+- F.E.A.R · ×1
+- FLUX Guide · ×1
+- Facial recognition · ×1
+- Failure Detection · ×1
+- Fallout 4 · ×1
+- Far away · ×1
+- Fast travel · ×1
+- Façade · ×1
+- Feedback · ×1
+- Fei-Fei Li · ×1
+- Ferranti Mark 1 · ×1
+- FidelityFX Super Resolution · ×1
+- Finishing move · ×1
+- Firefly · ×1
+- First Queen · ×1
+- Fluid Mechanics · ×1
+- Flux · ×1
+- Fog of war · ×1
+- Frag · ×1
+- Frank Rosenblatt · ×1
+- François Chollet · ×1
+- Free-to-play · ×1
+- GLtron · ×1
+- GPT Image · ×1
+- GPU Optimization · ×1
+- Galaxian · ×1
+- Game & Real-Time · ×1
+- Game Description Language · ×1
+- Game Developers Conference · ×1
+- Game Development · ×1
+- Game journalism · ×1
+- Game over · ×1
+- Game studies · ×1
+- Game theory · ×1
+- GameSpot · ×1
+- Garry Kasparov · ×1
+- Gated recurrent unit · ×1
+- Gating · ×1
+- General game playing · ×1
+- General video game playing · ×1
+- Generative AI · ×1
+- Generative adversarial network · ×1
+- Generative artificial intelligence · ×1
+- Generative design · ×1
+- Generative engine optimization · ×1
+- Genie · ×1
+- Geoffrey Hinton · ×1
+- Georgios N. Yannakakis · ×1
+- Georgios N. Yannakakis and Julian Togelius · ×1
+- Geralt · ×1
+- Getting Started · ×1
+- Ghost · ×1
+- Gib · ×1
+- Git Crash Course · ×1
+- Git Internals · ×1
+- Glossary · ×1
+- Go · ×1
+- Gold sink · ×1
+- Gomocup · ×1
+- Goofspiel · ×1
+- Google DeepMind · ×1
+- Gotcha · ×1
+- Government · ×1
+- Gradient descent · ×1
+- Gradient descent SGD · ×1
+- Grand Theft Auto V · ×1
+- Graph neural network · ×1
+- Graphics · ×1
+- Griefer · ×1
+- Grinding · ×1
+- Gun Game · ×1
+- HUD · ×1
+- HWR · ×1
+- Hailuo AI · ×1
+- Half-Life · ×1
+- Hallucination · ×1
+- Halo · ×1
+- Hanabi · ×1
+- Healer · ×1
+- Health · ×1
+- Healthcare · ×1
+- Herbert A. Simon · ×1
+- Herzog Zwei · ×1
+- Hierarchical FSM · ×1
+- Highway network · ×1
+- History timeline · ×1
+- Hitscan · ×1
+- Horizon effect · ×1
+- Hotseat · ×1
+- House House · ×1
+- Human image synthesis · ×1
+- Human versus computer matches · ×1
+- Humanity's Last Exam · ×1
+- Hunt the Wumpus · ×1
+- Hyperparameter · ×1
+- Hypothetical Artificial general intelligence · ×1
+- IBM · ×1
+- IBM Watson · ×1
+- IBM Watson IBM Watsonx · ×1
+- IBM Watsonx · ×1
+- ISBN · ×1
+- Ian Goodfellow · ×1
+- Ideogram · ×1
+- Ilya Sutskever · ×1
+- Imagen · ×1
+- Imitation · ×1
+- Implementations · ×1
+- In architecture · ×1
+- In education · ×1
+- In fiction · ×1
+- In healthcare · ×1
+- In healthcare psychosis · ×1
+- In marketing · ×1
+- In video games · ×1
+- In visual art · ×1
+- In-context learning · ×1
+- In-game currency · ×1
+- Independent Games Festival · ×1
+- Indie · ×1
+- Industry · ×1
+- Inference engines · ×1
+- Infinite Craft · ×1
+- Infrastructure as Code · ×1
+- Inpainting & Editing · ×1
+- Insights · ×1
+- Instance dungeon · ×1
+- Institutions · ×1
+- Integrations · ×1
+- Intellectual property protection · ×1
+- Intellectual property protection Digital rights management · ×1
+- Intelligent agent · ×1
+- Intelligent agent AI agent · ×1
+- Intelligent tutoring system · ×1
+- Interactive movie · ×1
+- Interactivity · ×1
+- Invisible wall · ×1
+- Items · ×1
+- James Goodnight · ×1
+- Jan Leike · ×1
+- Japan · ×1
+- Jensen Huang · ×1
+- Jeopardy! · ×1
+- John Hopfield · ×1
+- John McCarthy · ×1
+- John Schulman · ×1
+- John Wiley & Sons · ×1
+- John von Neumann · ×1
+- Joseph Weizenbaum · ×1
+- Jun Takeuchi · ×1
+- Jürgen Schmidhuber · ×1
+- Kaplan · ×1
+- Karate Champ · ×1
+- Kill stealing · ×1
+- Kinect · ×1
+- King of the hill · ×1
+- Kingmaker scenario · ×1
+- Kiting · ×1
+- Kiting Crowd control · ×1
+- Kling · ×1
+- Knowledge bases · ×1
+- Knowledge representation · ×1
+- Knowledge-based systems · ×1
+- Kubernetes Fundamentals · ×1
+- Kunihiko Fukushima · ×1
+- Kynapse · ×1
+- LICENSE.md · ×1
+- LIDA · ×1
+- LLM post-training · ×1
+- LLaMA · ×1
+- Language and online services · ×1
+- Language model · ×1
+- Language model Large · ×1
+- Large · ×1
+- Last man standing · ×1
+- Latent diffusion model · ×1
+- Learn how and when to remove this message · ×1
+- Lethal autonomous weapons · ×1
+- Level · ×1
+- Level design · ×1
+- Libratus · ×1
+- Life · ×1
+- Line of sight · ×1
+- List of emerging technologies · ×1
+- List of game AI middleware · ×1
+- List of large language models · ×1
+- List of video game developers · ×1
+- List of video game developers Indie · ×1
+- List of video game industry people · ×1
+- List of video game magazines · ×1
+- List of video game publishers · ×1
+- List of video game websites · ×1
+- Lists Algorithms · ×1
+- Live service game · ×1
+- Live service game Cloud gaming · ×1
+- LoRA Training · ×1
+- Localization · ×1
+- Logic programs · ×1
+- Logistello · ×1
+- Long short-term memory · ×1
+- Loot box · ×1
+- Loot box gacha · ×1
+- Looting · ×1
+- Loss functions · ×1
+- Lotfi A. Zadeh · ×1
+- Ludus Coriovalli · ×1
+- Lusory attitude · ×1
+- MLOps & Production · ×1
+- Machine learning · ×1
+- Machine learning In-context learning · ×1
+- Machine learning in bioinformatics · ×1
+- Machine learning in earth sciences · ×1
+- Machine learning in physics · ×1
+- Machine learning in video games · ×1
+- Machine translation · ×1
+- Macromanagement · ×1
+- Madden Football · ×1
+- Magic · ×1
+- Magic circle · ×1
+- Mahjong and artificial intelligence · ×1
+- Mamba · ×1
+- Manufacturing · ×1
+- Maphack · ×1
+- Mario Kart World · ×1
+- Markets · ×1
+- Markets China · ×1
+- Marvin Minsky · ×1
+- Materials informatics · ×1
+- Mathematics · ×1
+- Mathematics and artificial intelligence · ×1
+- Meaningful play · ×1
+- Media and entertainment · ×1
+- Memory Optimization · ×1
+- Metacritic · ×1
+- Metrics & Monitoring · ×1
+- Micromanagement · ×1
+- Microtransactions In-game currency · ×1
+- Midjourney · ×1
+- Military applications · ×1
+- Military applications AI warfare · ×1
+- Military applications of artificial intelligence · ×1
+- Min-maxing · ×1
+- Minecraft · ×1
+- Mini-map · ×1
+- Mini-map Automap · ×1
+- Minigame · ×1
+- Mob · ×1
+- Model Compression · ×1
+- Model Context Protocol · ×1
+- Model Types · ×1
+- Modes · ×1
+- Monitoring & Messaging · ×1
+- Monorepo Architecture · ×1
+- Monorepo Tooling · ×1
+- Monster infighting · ×1
+- Morgan Kaufmann · ×1
+- Multilayer perceptron · ×1
+- Multimodal AI · ×1
+- Multiplayer · ×1
+- Multiplayer Hotseat · ×1
+- Music · ×1
+- Music and artificial intelligence · ×1
+- Music generation · ×1
+- Music generation Riffusion · ×1
+- Muska & Lipman · ×1
+- Mustafa Suleyman · ×1
+- NMT · ×1
+- Namco · ×1
+- Nathaniel Rochester · ×1
+- Nationalism · ×1
+- NetEase · ×1
+- Networking Overview · ×1
+- Neural Turing machine · ×1
+- Neural network architectures · ×1
+- Neuro-symbolic AI · ×1
+- New Game Plus · ×1
+- New Riders · ×1
+- New York University · ×1
+- Nim · ×1
+- Noam Shazeer · ×1
+- Non-game · ×1
+- Non-player character · ×1
+- Non-player character Artificial Intelligence · ×1
+- Non-player characters · ×1
+- Nonlinear gameplay · ×1
+- Nonprofits · ×1
+- Nonviolent · ×1
+- Normalization · ×1
+- Normalization Batchnorm · ×1
+- North Korea · ×1
+- Notifications · ×1
+- O'Reilly & Associates · ×1
+- OCR · ×1
+- Oasis · ×1
+- Off screen · ×1
+- Oliver Selfridge · ×1
+- On screen · ×1
+- One agent · ×1
+- Online creation · ×1
+- Open world · ×1
+- Open-source · ×1
+- Open-source AI · ×1
+- Open-source AI software · ×1
+- OpenAI Five · ×1
+- OpenCog · ×1
+- Opposition to AI data centers · ×1
+- Optimal or winning play · ×1
+- Optimization Guide · ×1
+- Oriol Vinyals · ×1
+- Outline of artificial intelligence · ×1
+- Output Formats · ×1
+- Overfitting · ×1
+- Overworld · ×1
+- PC Gamer · ×1
+- Pac-Man · ×1
+- Paper doll · ×1
+- Parameter · ×1
+- Parameter Hyperparameter · ×1
+- Part of a series on the · ×1
+- Partners · ×1
+- Party · ×1
+- Pathfinding · ×1
+- Paul Werbos · ×1
+- People · ×1
+- Permadeath · ×1
+- Persistent world · ×1
+- Physical artificial intelligence · ×1
+- Physics Formulas · ×1
+- Physics Overview · ×1
+- Physics-informed neural networks · ×1
+- Piracy · ×1
+- Platform Tuning · ×1
+- Player character · ×1
+- Player-experience modeling · ×1
+- Please Build · ×1
+- Ply · ×1
+- Point of no return · ×1
+- Policy gradient · ×1
+- Political · ×1
+- Pong · ×1
+- Pony & Finetunes · ×1
+- Power spike · ×1
+- Power-up · ×1
+- Powergaming · ×1
+- Precautionary principle · ×1
+- Probability of kill · ×1
+- Procedural Generation · ×1
+- Procedural content generation · ×1
+- Procedural reasoning systems · ×1
+- Procedural-content generation · ×1
+- Producer · ×1
+- Production Pipelines · ×1
+- Programmer · ×1
+- Programming · ×1
+- Programming Engine · ×1
+- Programming Game AI By Example · ×1
+- Progress Quest · ×1
+- Project Debater · ×1
+- Project Milo · ×1
+- Projects · ×1
+- Prompt engineering · ×1
+- Propaganda · ×1
+- Proprietary · ×1
+- Proteus · ×1
+- Publishing · ×1
+- Pursuit · ×1
+- Puzzle · ×1
+- PvE · ×1
+- PvP · ×1
+- QFT · ×1
+- QM · ×1
+- Quantum & Modern · ×1
+- Quantum Computing · ×1
+- Quantum Computing Hub · ×1
+- Quantum Field Theory · ×1
+- Quantum Mechanics · ×1
+- Quantum machine learning · ×1
+- Quasi-Newton method · ×1
+- Quest · ×1
+- Quick time event · ×1
+- Quicksaving · ×1
+- Quoc V. Le · ×1
+- Qwak · ×1
+- R-CNN · ×1
+- RAG · ×1
+- README.md · ×1
+- REST · ×1
+- RLHF · ×1
+- RPG · ×1
+- Raid · ×1
+- Random dungeon · ×1
+- Random encounter · ×1
+- Real-time · ×1
+- Real-time strategy · ×1
+- Reasoning · ×1
+- Reasoning systems · ×1
+- Recraft · ×1
+- Rectifier · ×1
+- Recurrent neural network · ×1
+- Recursive self-improvement · ×1
+- Red Dead Redemption 2 · ×1
+- Reference Guide · ×1
+- Reflection · ×1
+- Registry & Distribution · ×1
+- Regression · ×1
+- Regression Bias–variance tradeoff · ×1
+- Regularization · ×1
+- Regulation of AI · ×1
+- Regulation of AI US · ×1
+- Reinforcement learning Q-learning · ×1
+- Related Game studies Game journalism · ×1
+- Replay value · ×1
+- Replication Strategies · ×1
+- Research Hub · ×1
+- Resident Evil Requiem · ×1
+- Residual neural network · ×1
+- Resilience Patterns · ×1
+- Respecing · ×1
+- Rest of World · ×1
+- Reversi · ×1
+- Riffusion · ×1
+- Roblox · ×1
+- RoboCup · ×1
+- Robot control · ×1
+- Robot learning · ×1
+- Robotics and transportation · ×1
+- Rocket jumping · ×1
+- Rockstar Games · ×1
+- Rog-O-Matic · ×1
+- Rogue · ×1
+- Rule-based systems · ×1
+- Rules · ×1
+- Runway Gen · ×1
+- Rush · ×1
+- SD3 Guide · ×1
+- SDXL Guide · ×1
+- SGD · ×1
+- Sandfall Interactive · ×1
+- Saved game · ×1
+- Saved game Quicksaving · ×1
+- Science · ×1
+- Score · ×1
+- Scrabble software · ×1
+- Season pass · ×1
+- Season pass Battle pass · ×1
+- Secret of Mana · ×1
+- Security · ×1
+- Seedance · ×1
+- Self-driving car · ×1
+- Self-supervised learning · ×1
+- Semantic reasoners · ×1
+- Seppo Linnainmaa · ×1
+- Sequence breaking · ×1
+- Serious · ×1
+- Serious Art game · ×1
+- Service Discovery · ×1
+- Seymour Papert · ×1
+- Shun'ichi Amari · ×1
+- Sid Meier · ×1
+- Sigmoid · ×1
+- Simulated reality · ×1
+- Single-player · ×1
+- Situated approach · ×1
+- Six degrees of freedom · ×1
+- Skip to content · ×1
+- Smart grid · ×1
+- Soar · ×1
+- Social and economic · ×1
+- Softmax · ×1
+- Software Open-source · ×1
+- Software Testing & QA · ×1
+- Software and computing · ×1
+- Sokoban · ×1
+- Solved games · ×1
+- Sora · ×1
+- Sound effects · ×1
+- South Korea · ×1
+- Sovereign AI · ×1
+- Space Invaders · ×1
+- Spacewar! · ×1
+- Spam · ×1
+- Spawn point · ×1
+- Spawning · ×1
+- Spawning Spawn point · ×1
+- Special Interest Group on Artificial Intelligence @IGDA · ×1
+- Special attack · ×1
+- Speech recognition · ×1
+- Speech recognition Whisper · ×1
+- Speech synthesis · ×1
+- Speech synthesis 15.ai · ×1
+- Speed Race · ×1
+- Speedrunning · ×1
+- Splash damage · ×1
+- Spray and pray · ×1
+- Stable Diffusion · ×1
+- Star Trek · ×1
+- StarCraft II · ×1
+- Starcraft · ×1
+- Startups · ×1
+- Stat Mech · ×1
+- State & Modules · ×1
+- Statistical Mechanics · ×1
+- Stats · ×1
+- Status effect · ×1
+- Steam · ×1
+- Stephen Grossberg · ×1
+- Storage & Security · ×1
+- Strafing · ×1
+- Strafing bunny hop · ×1
+- String Theory · ×1
+- Sudden death · ×1
+- Suno · ×1
+- Super Mario · ×1
+- Survival · ×1
+- Symbolic AI · ×1
+- Synthetic media · ×1
+- Systems · ×1
+- Taito · ×1
+- Takeo Kanade · ×1
+- Tank · ×1
+- Tank controls · ×1
+- Tap · ×1
+- Team killing · ×1
+- Team knowledge · ×1
+- Technology Overview · ×1
+- Technology tree · ×1
+- Tencent · ×1
+- Terraform Core Concepts · ×1
+- Testing · ×1
+- Text · ×1
+- Text-to-image model · ×1
+- Text-to-image models · ×1
+- Text-to-image models Aurora · ×1
+- Text-to-video model · ×1
+- Text-to-video models · ×1
+- Text-to-video models Dream Machine · ×1
+- The AI Con · ×1
+- The Elder Scrolls V · ×1
+- The Witcher 3 · ×1
+- This list may not reflect recent changes · ×1
+- Tim Sweeney · ×1
+- Time attack · ×1
+- Time sink · ×1
+- Time trial · ×1
+- Time trial Time attack · ×1
+- Timekeeping · ×1
+- Timekeeping Real-time · ×1
+- Todd Howard · ×1
+- Token systems · ×1
+- Tom Clancy's Ghost Recon Wildlands · ×1
+- Tony La Russa Baseball · ×1
+- Tool-assisted speedrun · ×1
+- Topic Map · ×1
+- Training · ×1
+- Training & Tools · ×1
+- Transformer · ×1
+- Transformer Vision transformer · ×1
+- Trickjump · ×1
+- Turn-based · ×1
+- Turtling · ×1
+- Twinking · ×1
+- Twitch gameplay · ×1
+- U.S · ×1
+- US · ×1
+- Ubisoft · ×1
+- Udio · ×1
+- Uncanny valley · ×1
+- Unit & Integration · ×1
+- Unity engine · ×1
+- University of California · ×1
+- University of Manchester · ×1
+- University of the Witwatersrand · ×1
+- Unreal Engine · ×1
+- Unreal Engine 5 · ×1
+- Unwinnable · ×1
+- VR / AR Development · ×1
+- Valve · ×1
+- Variation · ×1
+- Variational autoencoder · ×1
+- Velocity obstacles · ×1
+- Veo · ×1
+- Version Control · ×1
+- Vibe coding · ×1
+- Video game · ×1
+- Video game bot · ×1
+- Video game industry · ×1
+- Video games portal · ×1
+- Virtual economy · ×1
+- Virtual economy Gold sink · ×1
+- Virtual politician · ×1
+- Vision transformer · ×1
+- Wall jump · ×1
+- Wallhacking · ×1
+- Walter Pitts · ×1
+- Warp · ×1
+- Warp Fast travel · ×1
+- Warren Sturgis McCulloch · ×1
+- Watson · ×1
+- WaveNet · ×1
+- Wayback Machine · ×1
+- Weight initialization · ×1
+- Where Winds Meet · ×1
+- Whisper · ×1
+- Wikidata · ×1
+- Word embedding · ×1
+- Wordware Publishing · ×1
+- Workloads & Storage · ×1
+- Workplace impact · ×1
+- World models · ×1
+- World models Genie · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- YAGO · ×1
+- Yann LeCun · ×1
+- Yellow paint · ×1
+- Yoshua Bengio · ×1
+- Zero-player game · ×1
+- action RPG · ×1
+- adventure game · ×1
+- artificial intelligence · ×1
+- artificial life · ×1
+- better source needed · ×1
+- bunny hop · ×1
+- central processing unit · ×1
+- citation needed · ×1
+- computer graphics · ×1
+- computer science · ×1
+- control theory · ×1
+- data set · ×1
+- dialogue tree · ×1
+- difficulty level · ×1
+- diffusion models · ×1
+- discrete logic · ×1
+- dungeon crawler · ×1
+- emergent behavior · ×1
+- encyclopedic tone · ×1
+- evolutionary algorithm · ×1
+- fighting games · ×1
+- finite-state machines · ×1
+- first-person shooter · ×1
+- fog of war · ×1
+- gRPC & Protobuf · ×1
+- game design · ×1
+- game engine · ×1
+- game mechanics · ×1
+- game mods · ×1
+- game studies · ×1
+- generative AI · ×1
+- gesture recognition · ×1
+- hash functions · ×1
+- id Software · ×1
+- large language model · ×1
+- light gun shooter · ×1
+- maze games · ×1
+- musical score · ×1
+- neural networks · ×1
+- non-player character · ×1
+- non-player characters · ×1
+- paranormal creatures · ×1
+- pathfinding algorithm · ×1
+- playable character · ×1
+- procedural generation · ×1
+- prohibited in Wikipedia articles · ×1
+- psychological horror · ×1
+- puzzle game · ×1
+- racing video game · ×1
+- real-time strategy · ×1
+- review bombed · ×1
+- scene graph · ×1
+- single player · ×1
+- speech synthesis · ×1
+- strike in 2023 · ×1
+- strong AI · ×1
+- survival horror · ×1
+- tactical shooter · ×1
+- vibe coding · ×1
+- video game design · ×1
+- video games · ×1
+- video games industry · ×1
+- video upscaling · ×1

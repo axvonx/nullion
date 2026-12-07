@@ -1,0 +1,376 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## instruction-set-architecture · Name an instruction set architecture
+- 1100/2200 series · ×1
+- AMD 29000 · ×1
+- AMD Athlon · ×1
+- AMD/NexGen K6 · ×1
+- ARM architecture [ 14 ] ARMv1 · ×1
+- ARMv5 Extensions Thumb [ 15 ] · ×1
+- ARMv6 Extensions Thumb-2 [ 17 ] · ×1
+- ARMv7 Extensions Thumb-2 · ×1
+- Acknowledgements · ×1
+- Advanced Encryption Standard · ×1
+- All in a Day's Work, · ×1
+- Allen Baum · ×1
+- Alternating Turing machine · ×1
+- Apollo Guidance Computer · ×1
+- Apollo entry in workstation processor section · ×1
+- Application-specific · ×1
+- B2000/B3000/B4000 series · ×1
+- B5000 series and B6000/B7000 series · ×1
+- Barbara Zivkov · ×1
+- Bill Worley · ×1
+- Binary decoder Address decoder · ×1
+- Bob Supnik · ×1
+- Bob Supnik's CVAX description · ×1
+- Bob Supnik's NVAX description · ×1
+- Bob Supnik's Rigel description · ×1
+- Bob Supnik's microVAX description · ×1
+- Bob Supnik's v11 description · ×1
+- Book E · ×1
+- Bruce Lightner · ×1
+- By application Microprocessor · ×1
+- CDC 6000 Central Processor · ×1
+- CDC 6000 Peripheral Processor · ×1
+- CDC 924 · ×1
+- CEVA-XC4000 · ×1
+- CEVA-XM4 · ×1
+- Cache performance metrics · ×1
+- Cell Broadband Engine Architecture · ×1
+- CompactRISC · ×1
+- Comparison Addressing modes · ×1
+- Comparison of CPU microarchitectures · ×1
+- Computer Engineering · ×1
+- Computer performance by orders of magnitude · ×1
+- Considerations about the list · ×1
+- Culler-7 web page · ×1
+- CyberMuseum for Digital Equipment Corp · ×1
+- DDP Series 16 model 316 and 516 · ×1
+- DEC StrongARM StrongARM 110 · ×1
+- DEC entry in minicomputer section · ×1
+- DEC entry in workstation section · ×1
+- DECSYSTEM-20 · ×1
+- DG Nova · ×1
+- DSP processors · ×1
+- DSP56800 · ×1
+- DSP56800 [ 123 ] · ×1
+- DSPs HiFi Audio and Voice DSPs · ×1
+- Dave Ditzel · ×1
+- Dave Patterson and Wayne Rosing · ×1
+- David Shippy · ×1
+- Dead Supercomputer Society · ×1
+- Design Of A Computer · ×1
+- Designing an Alpha Processor, · ×1
+- Deterministic finite automaton · ×1
+- Developing the AMD-K5 Architecture, · ×1
+- Digital signal processor · ×1
+- Dynamic frequency scaling · ×1
+- ECLIPSE/MV · ×1
+- ETA Systems Hardware Technologies · ×1
+- Edithistory:List of instruction sets · ×1
+- Embedded processors · ×1
+- Engineer's Orientation Manual · ×1
+- Eric Smith's list of papers on the 432 · ×1
+- Evaluation of a Commercial Microprocessor, · ×1
+- F2MC Series F2MC-16 Family · ×1
+- Finite-state machine with datapath · ×1
+- Floating-point arithmetic · ×1
+- Floating-point operations per second · ×1
+- Functional units Arithmetic logic unit · ×1
+- G. Bell · ×1
+- G. Bell and W. Strecker · ×1
+- G4 · ×1
+- General Electric section · ×1
+- Getting It Right, · ×1
+- Gordon Bell's talk on Cray · ×1
+- Graphics processing unit · ×1
+- HIS Series 60 Level 66 and Level 66/DPS · ×1
+- HP 2100 · ×1
+- HP 3000 · ×1
+- HP Journal April 1995 issue · ×1
+- HP Journal August 1997 issue · ×1
+- HP Journal February 1996 issue · ×1
+- HP Journal June 1997 issue · ×1
+- HT RISC · ×1
+- Hardware security module · ×1
+- Heterogeneous architecture · ×1
+- HiFi Audio and Voice DSPs · ×1
+- Historical background for HP/Intel EPIC and IA-64 · ×1
+- History of general-purpose CPUs · ×1
+- Hypercomputation · ×1
+- IBM 1130 / IBM 1800 · ×1
+- IBM 1130 /IBM 1800 · ×1
+- IBM 1400 series / IBM 7010 · ×1
+- IBM 1400 series/IBM 7010 · ×1
+- IBM 1620 / IBM 1710 · ×1
+- IBM 1620/IBM 1710 · ×1
+- IBM 650 · ×1
+- IBM 701 · ×1
+- IBM 702 · ×1
+- IBM 702 /IBM 705/ IBM 7080 · ×1
+- IBM 702/IBM 705/IBM 7080 · ×1
+- IBM 704 · ×1
+- IBM 704 / IBM 709 / IBM 7090 /IBM 7094/ IBM 7040 / IBM 7044 · ×1
+- IBM 704/IBM 709/IBM 7090/IBM 7094/IBM 7040/IBM 7044 · ×1
+- IBM 7070 /IBM 7072/ IBM 7074 · ×1
+- IBM 7070/IBM 7072/IBM 7074 · ×1
+- IBM 709 · ×1
+- IBM ACS [ca. 1967] · ×1
+- IBM Stretch [ca. 1960] · ×1
+- IBM System/38/IBM AS/400/ IBM System i MI code [ 68 ] [ 69 ] · ×1
+- IBM hexadecimal floating-point · ×1
+- IBM icon of progress · ×1
+- IBM page on 701 team · ×1
+- IBM page on NORC team · ×1
+- IBM's 360 and Early 370 Systems · ×1
+- IBM's Early Computers · ×1
+- IEEE Micro article · ×1
+- IEEE Micro special issue on IA-64 · ×1
+- Independence architecture processors · ×1
+- Instruction pipelining Pipeline stall · ×1
+- Instruction set architecture · ×1
+- Instruction set architectures · ×1
+- Integrated memory controller · ×1
+- Intel Itanium Processor Core · ×1
+- Intel StrongArm page · ×1
+- Itanium microarchitecture · ×1
+- Java processor section · ×1
+- Java processors · ×1
+- Joe Circello · ×1
+- Joe Smith's PDP-10 site · ×1
+- Joel Birnbaum's talk · ×1
+- Keith Diefendorff · ×1
+- Kevin McGrath · ×1
+- LISP processors · ×1
+- LLNL S1 · ×1
+- Learn how and when to remove this message · ×1
+- List of Synology products · ×1
+- List of USB video class devices · ×1
+- List of common microcontrollers · ×1
+- List of free and open-source EDA software · ×1
+- MIL-STD-1750A · ×1
+- MIPS II · ×1
+- MIPS V · ×1
+- MIPS architecture MIPS I · ×1
+- MMX extensions · ×1
+- MV/8000 background material used for CPSC 3300 at Clemson · ×1
+- Mainframe processors · ×1
+- Marc Tremblay · ×1
+- Marvin Denman · ×1
+- Memory dependence prediction · ×1
+- Memory hierarchy Virtual memory · ×1
+- Metaflow web page · ×1
+- Michael Mahon · ×1
+- Microarchitecture · ×1
+- Microcomputer processors · ×1
+- Microprocessor chronology · ×1
+- Mike Shebanow · ×1
+- Minicomputer and Superminicomputer processors · ×1
+- Minisupercomputer processors · ×1
+- Motorola MC1431x0 · ×1
+- Multics Repository at Stratus Computer · ×1
+- Multiflow Computer · ×1
+- Multimedia processors · ×1
+- NEC ACOS System 1500 [ 136 ] · ×1
+- NS320xx [ 128 ] [ 129 ] [ 130 ] · ×1
+- Nondeterministic Turing machine · ×1
+- O · ×1
+- Orthogonal instruction set · ×1
+- Other language-based processors · ×1
+- Other language-directed processors · ×1
+- P6 background material used for CPSC 3300 at Clemson · ×1
+- PA 8500 · ×1
+- PA-RISC 1.1 MAX-1 SIMD extensions · ×1
+- PA-RISC 2.0 MAX-2 SIMD extensions · ×1
+- PA-RISC PA-RISC 1.0 · ×1
+- PDP-4 / PDP-7 / PDP-9 / PDP-15 · ×1
+- PDP-5 / PDP-8 / PDP-12 · ×1
+- PDP-5 [ 29 ] PDP-8 [ 30 ] · ×1
+- PDP-6 / PDP-10 / DECSYSTEM-20 · ×1
+- PIC microcontroller Mid-range PIC [ 47 ] · ×1
+- PR release · ×1
+- Peter Hsu · ×1
+- Phil Hester · ×1
+- Phil Koopman's description of the NC4016 · ×1
+- Phil Koopman's description of the RTX 2000 · ×1
+- Power ISA Power ISA v2.03 · ×1
+- Probabilistic Turing machine · ×1
+- Processor technologies Models Abstract machine · ×1
+- Quantum cellular automaton · ×1
+- Random-access stored program · ×1
+- Real Machines · ×1
+- Reconfigurable Processor · ×1
+- Register machines Counter · ×1
+- Register–Register · ×1
+- Renesas Electronics Corporation · ×1
+- Revision history · ×1
+- Richard Brunner · ×1
+- Ruby Lee · ×1
+- SC3900FP · ×1
+- SH2A-FPU · ×1
+- SH4AL-DSP · ×1
+- SPARC [ 194 ] [ 195 ] SPARC-V7 [ 196 ] · ×1
+- SPARC-V8 [ 196 ] · ×1
+- Selected early workstations · ×1
+- Selected game processors · ×1
+- Semiconductor device fabrication · ×1
+- Series 200 model 200/1200/2200 · ×1
+- Simultaneous Hyperthreading · ×1
+- Simultaneous and heterogenous · ×1
+- Stack processors · ×1
+- Stardent · ×1
+- Stephen Morse · ×1
+- Stephen Undy · ×1
+- StrongARM · ×1
+- StrongARM 1100 · ×1
+- Such a CAD!, · ×1
+- Sun JavaChips · ×1
+- SuperH RISC engine Family · ×1
+- Supercomputer processors · ×1
+- Swordfish · ×1
+- Swordfish web page · ×1
+- Synaptic updates per second · ×1
+- System/360 System/370 System/390 z/Architecture · ×1
+- Teak Series Teak DSP Core · ×1
+- The Anatomy of a High-Performance Microprocessor · ×1
+- The CDC 6600 Project · ×1
+- The Demise of ETA Systems", · ×1
+- The ECLIPSE MV/8000 microsequencer · ×1
+- The ETA Saga", · ×1
+- The Pentium Chronicles · ×1
+- The Soul of a New Machine · ×1
+- Things CPU Architects Need To Think About · ×1
+- Three Rivers PERQ entry in workstation processor section · ×1
+- Tom Van Vleck's MULTICS pages · ×1
+- Tomasulo algorithm Reservation station · ×1
+- Tomasulo's algorithm Reservation station · ×1
+- Translation lookaside buffer · ×1
+- Transport-triggered · ×1
+- Transputer archive · ×1
+- TriMedia · ×1
+- Turing machine Alternating Turing machine · ×1
+- Turing machine Universal · ×1
+- Ultra-low-voltage · ×1
+- Unisys History Newsletter by George Gray · ×1
+- Univ. of Pittsburg article on Colwell and P6 concept team · ×1
+- V810/V830 · ×1
+- VAX OpenVMS at 20 · ×1
+- VIS 2 · ×1
+- VIS 3 · ×1
+- VLIW processor section · ×1
+- VLIW processors · ×1
+- VelociTI" VLIW architecture · ×1
+- Wintel processor section · ×1
+- Wintel processors · ×1
+- Workstation processors · ×1
+- Xerox entry in workstation processor section · ×1
+- Z8000 · ×1
+- a 1995 interview with D. Allison · ×1
+- accumulator-based architecture · ×1
+- adding to it · ×1
+- additional modes · ×1
+- address registers · ×1
+- addressing modes · ×1
+- analysis of the problems in the IBM Stretch project · ×1
+- announce · ×1
+- announces · ×1
+- article "List of instruction sets" is from Wikipedia · ×1
+- automotive · ×1
+- bi-endian · ×1
+- big endian · ×1
+- binary compatibility · ×1
+- bit slicing · ×1
+- branch predictor · ×1
+- byte machine · ×1
+- clarify the section · ×1
+- coherence · ×1
+- comparison · ×1
+- comparison addressing modes · ×1
+- computer · ×1
+- computing · ×1
+- confusing or unclear · ×1
+- data types · ×1
+- delay slots · ×1
+- described · ×1
+- division · ×1
+- double precision · ×1
+- embedded processor section · ×1
+- exponent · ×1
+- floating-point arithmetic · ×1
+- fused multiply-add · ×1
+- general-purpose-register · ×1
+- hardware · ×1
+- i960 CA/MM/JX comparison · ×1
+- iAPX 432 [ 96 ] [ 97 ] [ 98 ] [ 99 ] · ×1
+- independence arch. processor section · ×1
+- input/output · ×1
+- instruction set · ×1
+- instruction set architecture · ×1
+- instruction set § Number of operands · ×1
+- instruction sets · ×1
+- interface · ×1
+- interlock · ×1
+- last updated · ×1
+- little endian · ×1
+- load/store architecture · ×1
+- load–store · ×1
+- machine designs admired by computer architects · ×1
+- machine instructions · ×1
+- machine language · ×1
+- main memory · ×1
+- mainframe · ×1
+- mantissa · ×1
+- memory consistency · ×1
+- microarchitecture · ×1
+- minicomputer · ×1
+- mode [ 19 ] [ 20 ] · ×1
+- modified · ×1
+- multimedia processor section · ×1
+- multiplication · ×1
+- nines' complement · ×1
+- offset binary · ×1
+- ones' complement · ×1
+- online · ×1
+- opcode prefixes · ×1
+- operands · ×1
+- oral history · ×1
+- orthogonal instruction set · ×1
+- others variable · ×1
+- performance · ×1
+- picture of "PDP-6 Design Team · ×1
+- pipeline · ×1
+- power of two · ×1
+- programmer · ×1
+- register files · ×1
+- register renaming · ×1
+- register windows · ×1
+- register-banks · ×1
+- registers · ×1
+- replacement policies · ×1
+- representations · ×1
+- sandpile.org · ×1
+- saturation arithmetic · ×1
+- selected April 1995 comp.arch traffic discussing the 432 · ×1
+- selected game processor section · ×1
+- sign-magnitude · ×1
+- single precision · ×1
+- software · ×1
+- stack machine · ×1
+- stack processors · ×1
+- supercomputer · ×1
+- supercomputer processor section · ×1
+- synchronous pipeline · ×1
+- ten's complement · ×1
+- the talk page · ×1
+- two's complement · ×1
+- variable · ×1
+- variable-length instuction set · ×1
+- vector processor · ×1
+- where are they now?, · ×1
+- with datapath · ×1
+- word machine · ×1
+- workstation processor section · ×1
+- x86 instruction listings · ×1
+- μCOM-87 Family μCOM-87 Series · ×1
+

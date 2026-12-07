@@ -135,6 +135,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/windows-version.md: 0.
 - Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (44): Windows CE .NET, Windows Embedded Industry, Windows Automotive, Windows Embedded CE 6.0, Windows Embedded Compact 7, Windows Home Server 2011, Nashville, Pocket PC 2000, Pocket PC 2002, Windows Essential Business Server 2008, Windows Small Business Server 2000, Windows Mobile Smartphone 2002, Windows Mobile Smartphone 2003, Windows 2.1, Windows 3.11, Windows CE 1.0, Windows CE 2.0, Windows CE 3.0, Windows CE 4.0, Windows CE 4.1, Windows CE 4.2, Windows CE 5.0, Windows Compute Cluster Server 2003, Windows Embedded 8, Windows Embedded 8.1, Windows Embedded Standard 2009, Windows Embedded Standard 7, Windows Essential Business Server, Windows Fundamentals for Legacy PCs, Windows HPC Server 2008, Windows HPC Server 2008 R2, Windows IoT, Windows Mobile 2003 Second Edition, Windows Mobile 5, Windows Mobile 6, Windows MultiPoint Server, Windows MultiPoint Server 2010, Windows MultiPoint Server 2011, Windows MultiPoint Server 2012, Windows NT Embedded 4.0, Windows Phone 7.8, Windows Pocket PC 2000, Windows Pocket PC 2002, Windows for Pen Computing.
+- Folded into an existing answer as an alias (38): Anniversary Update -> Windows 10, April 2018 Update -> Windows 10, Blue -> Windows 8.1, Creators Update -> Windows 10, Fall Creators Update -> Windows 10, Interface Manager -> Windows 10, Longhorn Server -> Windows Server 2008, Mango -> Windows Phone 7, Redstone -> Windows 10, Sun Valley -> Windows 11, Threshold -> Windows 10, Whistler -> Windows XP, Windows 1.01 -> Windows 10, Windows 1.02 -> Windows 10, Windows 1.03 -> Windows 10, Windows 1.04 -> Windows 10, Windows 10 April 2018 Update -> Windows 10, Windows 10 Creators Update -> Windows 10, Windows 10 Fall Creators Update -> Windows 10, Windows 10 version 1507 -> Windows 10, Windows 10 version 1511 -> Windows 10, Windows 10 version 1607 -> Windows 10, Windows 10 version 1703 -> Windows 10, Windows 10 version 1709 -> Windows 10, Windows 10 version 1803 -> Windows 10, Windows 2.03 -> Windows 2.0, Windows NT 3.5 Server -> Windows NT 3.5, Windows NT 3.5 Workstation -> Windows NT 3.5, Windows NT 3.51 Server -> Windows NT 3.51, Windows NT 3.51 Workstation -> Windows NT 3.51, Windows NT 4.0 Server -> Windows NT 4.0, Windows NT 4.0 Server, Enterprise Edition -> Windows NT 4.0, Windows NT 4.0 Terminal Server Edition -> Windows NT 4.0, Windows NT 4.0 Workstation -> Windows NT 4.0, Windows Server 8 -> Windows Server 2012, Windows Server IoT 2019 -> Windows Server 2019, Windows Server IoT 2022 -> Windows Server 2022, Windows Server IoT 2025 -> Windows Server 2025.
+- Rejected to design/inbox-rejected/windows-version.md: 2.
+- Left for you in the Inbox: 51 (51 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:13 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Windows NT (Names the product family, not a specific released version (NT 3.1, 4.0 etc. are the versions); generic family name, not a distinct version.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Windows 2.11, Windows CE 2.1, Windows CE 2.11, Windows CE 2.12, Windows NT 4.0 Embedded, Windows RT 8.1.
+- Folded into an existing answer as an alias (7): Windows 10 version 20H2 -> Windows 10, Windows 10 version 21H1 -> Windows 10, Windows 10 version 21H2 -> Windows 10, Windows 11 version 22H2 -> Windows 11, Windows 11 version 23H2 -> Windows 11, Windows 11 version 24H2 -> Windows 11, Windows 11 version 25H2 -> Windows 11.
+- Rejected to design/inbox-rejected/windows-version.md: 9.
+- Left for you in the Inbox: 50 (50 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## windows-version
 _Name a Windows version_
 

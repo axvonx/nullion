@@ -1,0 +1,3722 @@
+{
+ "static-analysis-tool": {
+  "+ events[evnt].name +": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "' + events[evnt].name + '"
+   }
+  ],
+  "+ item.title +": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\" + item.title + \""
+   }
+  ],
+  "+ menu.title +": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\" + menu.title + \""
+   }
+  ],
+  "1.5k forks": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1.5k forks"
+   }
+  ],
+  "A Comparison of Bug Finding Tools for Java": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"A Comparison of Bug Finding Tools for Java\""
+   }
+  ],
+  "ABOUT": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ABOUT"
+   }
+  ],
+  "AIP's security specific coverage is here": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AIP's security specific coverage is here"
+   }
+  ],
+  "ANSI/ISO C Specification Language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ANSI/ISO C Specification Language"
+   }
+  ],
+  "ASL 2": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ASL 2"
+   }
+  ],
+  "AWS CloudFormation Guard": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AWS CloudFormation Guard"
+   }
+  ],
+  "Ability to run against binaries": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ability to run against binaries"
+   }
+  ],
+  "Ability to understand the libraries/frameworks you need": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ability to understand the libraries/frameworks you need"
+   }
+  ],
+  "About": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   }
+  ],
+  "About NIST About Us Leadership": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About NIST About Us Leadership"
+   }
+  ],
+  "Accept": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Accept"
+   }
+  ],
+  "Access control issues": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Access control issues"
+   }
+  ],
+  "Accuracy": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Accuracy"
+   }
+  ],
+  "Actions": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions"
+   }
+  ],
+  "Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions CI/CD and automation"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Actions CI/CD and automation"
+   }
+  ],
+  "Activity": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Activity"
+   }
+  ],
+  "All Features": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All Features"
+   }
+  ],
+  "All required code": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All required code"
+   }
+  ],
+  "Ansible": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ansible"
+   }
+  ],
+  "ApexSec Security Console": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ApexSec Security Console"
+   }
+  ],
+  "AppScan Source": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AppScan Source"
+   }
+  ],
+  "Appendix A": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Appendix A"
+   }
+  ],
+  "Application Inspector": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Application Inspector"
+   }
+  ],
+  "Application Security on Cloud": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Application Security on Cloud"
+   }
+  ],
+  "ApplicationInspector": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ApplicationInspector"
+   }
+  ],
+  "Availability as a plugin into preferred developer IDEs": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Availability as a plugin into preferred developer IDEs"
+   }
+  ],
+  "Awesome Lists": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Awesome Lists"
+   }
+  ],
+  "Awesome Static Analysis": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Awesome Static Analysis"
+   }
+  ],
+  "BECOME A MEMBER": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BECOME A MEMBER"
+   }
+  ],
+  "Become a corporate supporter": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Become a corporate supporter"
+   }
+  ],
+  "Benchmark": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Benchmark"
+   }
+  ],
+  "Blog": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Blog"
+   }
+  ],
+  "BlueClosure BC Detect": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BlueClosure BC Detect"
+   }
+  ],
+  "Branches": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Branches"
+   }
+  ],
+  "Build & Ship Actions CI/CD and automation": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build & Ship Actions CI/CD and automation"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build & Ship Actions CI/CD and automation"
+   }
+  ],
+  "Build Build with Copilot": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build Build with Copilot"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build Build with Copilot"
+   }
+  ],
+  "Build with Copilot": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build with Copilot"
+   }
+  ],
+  "Buildings and construction": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Buildings and construction"
+   }
+  ],
+  "Business insights": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Business insights"
+   }
+  ],
+  "Businesses By Stage Enterprises": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Businesses By Stage Enterprises"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Businesses By Stage Enterprises"
+   }
+  ],
+  "By Industry Healthcare": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "By Industry Healthcare"
+   }
+  ],
+  "C/C++": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C/C++"
+   }
+  ],
+  "CAST AIP": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CAST AIP"
+   }
+  ],
+  "CAST Application Intelligence Platform": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CAST Application Intelligence Platform"
+   }
+  ],
+  "CC-BY-3.0": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CC-BY-3.0"
+   }
+  ],
+  "CHAPTERS": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHAPTERS"
+   }
+  ],
+  "CHECK": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHECK"
+   }
+  ],
+  "CHIPS for America Initiative": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CHIPS for America Initiative"
+   }
+  ],
+  "CNAME": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CNAME"
+   }
+  ],
+  "CONTACT": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CONTACT"
+   }
+  ],
+  "CONTRIBUTING.md": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CONTRIBUTING.md"
+   }
+  ],
+  "CSS": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CSS"
+   }
+  ],
+  "CSS/SASS/SCSS": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CSS/SASS/SCSS"
+   }
+  ],
+  "CSV": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CSV"
+   }
+  ],
+  "Can it be integrated into the developer's IDE?": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Can it be integrated into the developer's IDE?"
+   }
+  ],
+  "Can it be run continuously and automatically?": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Can it be run continuously and automatically?"
+   }
+  ],
+  "Can it run against binaries instead of source?": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Can it run against binaries instead of source?"
+   }
+  ],
+  "Careers Student programs": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Careers Student programs"
+   }
+  ],
+  "Certifications": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Certifications"
+   }
+  ],
+  "Changelog": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Changelog"
+   }
+  ],
+  "Code": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code"
+   }
+  ],
+  "Code Dx": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Dx"
+   }
+  ],
+  "Code Quality Checker Tools For PHP Projects": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Quality Checker Tools For PHP Projects"
+   }
+  ],
+  "Code Quality Quality analysis": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Quality Quality analysis"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Quality Quality analysis"
+   }
+  ],
+  "Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Security Vulnerability detection and remediation"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "CodeSonar from GrammaTech": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CodeSonar from GrammaTech"
+   }
+  ],
+  "Codesake Dawn": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codesake Dawn"
+   }
+  ],
+  "Codespaces Cloud development environments": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codespaces Cloud development environments"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Codespaces Cloud development environments"
+   }
+  ],
+  "CoffeeScript": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CoffeeScript"
+   }
+  ],
+  "Communications Technology Laboratory": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Communications Technology Laboratory"
+   }
+  ],
+  "Community": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community"
+   }
+  ],
+  "Community Forum": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Community Forum"
+   }
+  ],
+  "Company About": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Company About"
+   }
+  ],
+  "Compilation instructions": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compilation instructions"
+   }
+  ],
+  "Computer Security Division": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Computer Security Division"
+   }
+  ],
+  "Computer Security Resource Center": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Computer Security Resource Center"
+   }
+  ],
+  "Conditionally free for FOSS": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Conditionally free for FOSS"
+   }
+  ],
+  "Configuration Management": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Configuration Management"
+   }
+  ],
+  "Congressionally Identified Project Program": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Congressionally Identified Project Program"
+   }
+  ],
+  "Contact": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contact"
+   }
+  ],
+  "Contrast Assess": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contrast Assess"
+   }
+  ],
+  "Contributing": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contributing"
+   }
+  ],
+  "Contribution Guidelines": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contribution Guidelines"
+   }
+  ],
+  "Contributors": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contributors"
+   }
+  ],
+  "Copilot for business Enterprise-grade AI features": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copilot for business Enterprise-grade AI features"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copilot for business Enterprise-grade AI features"
+   }
+  ],
+  "Coverity Code Advisor": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coverity Code Advisor"
+   }
+  ],
+  "Crystal": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Crystal"
+   }
+  ],
+  "Customer Stories": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer Stories"
+   }
+  ],
+  "Customer support": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer support"
+   }
+  ],
+  "Customize Copilot": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customize Copilot"
+   }
+  ],
+  "Cybersecurity and Privacy": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cybersecurity and Privacy"
+   }
+  ],
+  "DAST Tools": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DAST Tools"
+   },
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DAST Tools"
+   }
+  ],
+  "Dart": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dart"
+   }
+  ],
+  "DatabaseConsistency": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DatabaseConsistency"
+   }
+  ],
+  "Deep Dive": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deep Dive"
+   }
+  ],
+  "Developer articles": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developer articles"
+   }
+  ],
+  "Developers Learn Documentation": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developers Learn Documentation"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Developers Learn Documentation"
+   }
+  ],
+  "Do not share my personal information": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do not share my personal information"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do not share my personal information"
+   }
+  ],
+  "Dockerfile": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dockerfile"
+   }
+  ],
+  "Dockerfilelint": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dockerfilelint"
+   }
+  ],
+  "Dockerlint": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dockerlint"
+   }
+  ],
+  "Docs": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Docs"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "Does it require a fully buildable set of source?": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Does it require a fully buildable set of source?"
+   }
+  ],
+  "Does it understand the libraries/frameworks you use?": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Does it understand the libraries/frameworks you use?"
+   }
+  ],
+  "Dynamic program analysis": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic program analysis"
+   }
+  ],
+  "EPUB": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EPUB"
+   }
+  ],
+  "EPUBCheck": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EPUBCheck"
+   }
+  ],
+  "EVENTS": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EVENTS"
+   }
+  ],
+  "Ease of setup/use": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ease of setup/use"
+   }
+  ],
+  "EasyCodingStandard": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EasyCodingStandard"
+   }
+  ],
+  "Edit on GitHub": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit on GitHub"
+   }
+  ],
+  "Elixir": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Elixir"
+   }
+  ],
+  "Elm": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Elm"
+   }
+  ],
+  "Embedded C Coding Standard": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Embedded C Coding Standard"
+   }
+  ],
+  "English": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "English"
+   }
+  ],
+  "Enterprises": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Enterprises"
+   }
+  ],
+  "Env": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Env"
+   }
+  ],
+  "Erlang": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Erlang"
+   }
+  ],
+  "Evaluate GitHub Why GitHub": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Evaluate GitHub Why GitHub"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Evaluate GitHub Why GitHub"
+   }
+  ],
+  "Events & webinars": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Events & webinars"
+   }
+  ],
+  "Explore Trending repos": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Explore Trending repos"
+   }
+  ],
+  "Financial services": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Financial services"
+   }
+  ],
+  "FindSecurityBugs": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FindSecurityBugs"
+   }
+  ],
+  "Flawfinder Flawfinder": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flawfinder Flawfinder"
+   }
+  ],
+  "Flawfinder site has links to other tools": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Flawfinder site has links to other tools"
+   }
+  ],
+  "Fork 118": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fork 118"
+   }
+  ],
+  "Fortify Static Code Analyzer": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fortify Static Code Analyzer"
+   }
+  ],
+  "Free for Open Source Application Security Tools": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free for Open Source Application Security Tools"
+   },
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Free for Open Source Application Security Tools"
+   }
+  ],
+  "GPL v3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GPL v3"
+   }
+  ],
+  "General Disclaimer": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "General Disclaimer"
+   }
+  ],
+  "GitGuardian for Internal Repositories Monitoring": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitGuardian for Internal Repositories Monitoring"
+   }
+  ],
+  "GitHub": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub"
+   }
+  ],
+  "GitHub Advanced Security Enterprise-grade code security": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Advanced Security Enterprise-grade code security"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Advanced Security Enterprise-grade code security"
+   }
+  ],
+  "GitHub Repository hosting": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Repository hosting"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Repository hosting"
+   }
+  ],
+  "GitHub Sponsors": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Sponsors"
+   }
+  ],
+  "GitHub Status": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GitHub Status"
+   }
+  ],
+  "Go": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Go"
+   }
+  ],
+  "Google CodeSearchDiggity": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google CodeSearchDiggity"
+   }
+  ],
+  "Google's Closure Compiler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Google's Closure Compiler"
+   }
+  ],
+  "Government": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Government"
+   }
+  ],
+  "GraphQL": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GraphQL"
+   }
+  ],
+  "Groovy": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Groovy"
+   }
+  ],
+  "HCL Security AppScan Source": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HCL Security AppScan Source"
+   }
+  ],
+  "HOME": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HOME"
+   }
+  ],
+  "HTML": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HTML"
+   }
+  ],
+  "HasMySecretLeaked": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HasMySecretLeaked"
+   }
+  ],
+  "Haskell": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Haskell"
+   }
+  ],
+  "Haskell Dockerfile Linter": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Haskell Dockerfile Linter"
+   }
+  ],
+  "Haxe": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Haxe"
+   }
+  ],
+  "Hdiv Detection": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hdiv Detection"
+   }
+  ],
+  "Healthcare": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Healthcare"
+   }
+  ],
+  "High numbers of false positives": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "High numbers of false positives"
+   },
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "High numbers of false positives"
+   }
+  ],
+  "History NIST Digital Archives": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "History NIST Digital Archives"
+   }
+  ],
+  "How hard is it to setup/use?": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How hard is it to setup/use?"
+   }
+  ],
+  "IEC 61131-3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEC 61131-3"
+   }
+  ],
+  "ISO 26262": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO 26262"
+   }
+  ],
+  "Information Quality Standards": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Information Quality Standards"
+   }
+  ],
+  "Information Technology Laboratory": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Information Technology Laboratory"
+   }
+  ],
+  "Insecure use of cryptography": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insecure use of cryptography"
+   }
+  ],
+  "Insights": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Insights"
+   }
+  ],
+  "Integrated development environment": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Integrated development environment"
+   }
+  ],
+  "Integrations": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Integrations"
+   }
+  ],
+  "Issues 5": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Issues 5"
+   }
+  ],
+  "Java": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Java"
+   }
+  ],
+  "JavaScript": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JavaScript"
+   }
+  ],
+  "Join": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Join"
+   }
+  ],
+  "Kotlin": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kotlin"
+   }
+  ],
+  "LICENSE.md": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LICENSE.md"
+   }
+  ],
+  "Laboratory Accreditation": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Laboratory Accreditation"
+   }
+  ],
+  "Language Agnostic": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Language Agnostic"
+   }
+  ],
+  "LintHTML": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LintHTML"
+   }
+  ],
+  "Linters": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linters"
+   }
+  ],
+  "Linters Language Agnostic": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linters Language Agnostic"
+   }
+  ],
+  "List of software development philosophies": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of software development philosophies"
+   }
+  ],
+  "List of tools for static code analysis": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "List of tools for static code analysis"
+   }
+  ],
+  "Lua": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lua"
+   }
+  ],
+  "MAKE A DONATION": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MAKE A DONATION"
+   }
+  ],
+  "Major Programs CHIPS for America Initiative": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Major Programs CHIPS for America Initiative"
+   }
+  ],
+  "Manage cookies": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manage cookies"
+   }
+  ],
+  "Manufacturing": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manufacturing"
+   }
+  ],
+  "Manufacturing Extension Partnership": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manufacturing Extension Partnership"
+   }
+  ],
+  "Markdown": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Markdown"
+   }
+  ],
+  "Material Measurement Laboratory": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Material Measurement Laboratory"
+   }
+  ],
+  "Mathematics and statistics": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mathematics and statistics"
+   }
+  ],
+  "Measurements and Standards": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Measurements and Standards"
+   }
+  ],
+  "MegaLinter": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MegaLinter"
+   }
+  ],
+  "Meziantou.Analyzer": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Meziantou.Analyzer"
+   }
+  ],
+  "Mini-review of Java Bug Finders": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"Mini-review of Java Bug Finders\""
+   }
+  ],
+  "Misspelled Words In Context": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Misspelled Words In Context"
+   }
+  ],
+  "NET Security Guard": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NET Security Guard"
+   }
+  ],
+  "NIST Center for Neutron Research": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NIST Center for Neutron Research"
+   }
+  ],
+  "NIST's list of Source Code Security Analysis Tools": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NIST's list of Source Code Security Analysis Tools"
+   }
+  ],
+  "NIST’s list of Source Code Security Analysis Tools": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NIST’s list of Source Code Security Analysis Tools"
+   }
+  ],
+  "Name": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Name"
+   }
+  ],
+  "National Institute of Standards and Technology": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "National Institute of Standards and Technology"
+   }
+  ],
+  "National Vulnerability Database": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "National Vulnerability Database"
+   }
+  ],
+  "Nonprofits": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nonprofits"
+   }
+  ],
+  "Notifications": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Notifications"
+   }
+  ],
+  "Nu Html Checker": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nu Html Checker"
+   }
+  ],
+  "OSSTMM": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OSSTMM"
+   }
+  ],
+  "OWASP Benchmark score": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP Benchmark score"
+   }
+  ],
+  "OWASP LAPSE Project": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP LAPSE Project"
+   }
+  ],
+  "OWASP O2 Platform": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP O2 Platform"
+   }
+  ],
+  "OWASP Orizon Project": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP Orizon Project"
+   }
+  ],
+  "OWASP SonarQube Project": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP SonarQube Project"
+   }
+  ],
+  "OWASP Source Code Analysis Tools": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP Source Code Analysis Tools"
+   }
+  ],
+  "OWASP Top Ten": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP Top Ten"
+   },
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP Top Ten"
+   }
+  ],
+  "OWASP WAP-Web Application Protection": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OWASP WAP-Web Application Protection"
+   }
+  ],
+  "Objective-C": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Objective-C"
+   }
+  ],
+  "Office of Advanced Manufacturing": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Office of Advanced Manufacturing"
+   }
+  ],
+  "Office of Weights and Measures": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Office of Weights and Measures"
+   }
+  ],
+  "OpenStack": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenStack"
+   }
+  ],
+  "OpenStaticAnalyzer": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenStaticAnalyzer"
+   }
+  ],
+  "Other criteria such as": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other criteria such as"
+   }
+  ],
+  "PHP": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PHP"
+   }
+  ],
+  "PHP Coding Standards Fixer": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PHP Coding Standards Fixer"
+   }
+  ],
+  "PHP Mess Detector": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PHP Mess Detector"
+   }
+  ],
+  "PHP Refactoring Browser ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PHP Refactoring Browser ⚠️"
+   }
+  ],
+  "PHP Semantic Versioning Checker": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PHP Semantic Versioning Checker"
+   }
+  ],
+  "PITSS.CON": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PITSS.CON"
+   }
+  ],
+  "PRIVACY": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PRIVACY"
+   }
+  ],
+  "PROJECTS": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PROJECTS"
+   }
+  ],
+  "PT Application Inspector": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PT Application Inspector"
+   },
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PT Application Inspector"
+   },
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PT Application Inspector"
+   }
+  ],
+  "Parasoft Test": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Parasoft Test"
+   }
+  ],
+  "Partners": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Partners"
+   }
+  ],
+  "Perl": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perl"
+   }
+  ],
+  "Perltidy": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perltidy"
+   }
+  ],
+  "Physical Measurement Laboratory": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Physical Measurement Laboratory"
+   }
+  ],
+  "Polymer": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Polymer"
+   }
+  ],
+  "Polymer-analyzer": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Polymer-analyzer"
+   }
+  ],
+  "Premium Support Enterprise-grade 24/7 support": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Premium Support Enterprise-grade 24/7 support"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Premium Support Enterprise-grade 24/7 support"
+   }
+  ],
+  "Prerequisite": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Prerequisite"
+   }
+  ],
+  "Pricing": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pricing"
+   }
+  ],
+  "Privacy": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy"
+   }
+  ],
+  "Program Verification Systems": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Program Verification Systems"
+   }
+  ],
+  "Project Wallace CSS Analyzer": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Project Wallace CSS Analyzer"
+   }
+  ],
+  "Pug": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pug"
+   }
+  ],
+  "Pull requests 25": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pull requests 25"
+   }
+  ],
+  "Puma Scan": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Puma Scan"
+   }
+  ],
+  "Puma Scan Professional": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Puma Scan Professional"
+   }
+  ],
+  "Puppet": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Puppet"
+   }
+  ],
+  "Python": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python"
+   }
+  ],
+  "Qualys Container Security": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Qualys Container Security"
+   }
+  ],
+  "Quantum information science": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quantum information science"
+   }
+  ],
+  "README": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "README"
+   }
+  ],
+  "README.md": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "README.md"
+   }
+  ],
+  "RIPS Code Analysis": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RIPS Code Analysis"
+   }
+  ],
+  "Readme": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Readme"
+   }
+  ],
+  "Red-Database-Security": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Red-Database-Security"
+   }
+  ],
+  "Rego": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rego"
+   }
+  ],
+  "Reload": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reload"
+   }
+  ],
+  "Report repository": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Report repository"
+   }
+  ],
+  "Requirement for buildable source code": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Requirement for buildable source code"
+   }
+  ],
+  "Resource Standard Metrics": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resource Standard Metrics"
+   }
+  ],
+  "Resource center": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resource center"
+   }
+  ],
+  "Resources Learn & Connect Documentation": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resources Learn & Connect Documentation"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resources Learn & Connect Documentation"
+   }
+  ],
+  "Ruby": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Ruby"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "RustSec Advisory Database": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RustSec Advisory Database"
+   }
+  ],
+  "SAMATE-Source Code Security Analyzers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SAMATE-Source Code Security Analyzers"
+   }
+  ],
+  "SARIF": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SARIF"
+   }
+  ],
+  "SITEMAP": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SITEMAP"
+   }
+  ],
+  "SQL": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SQL"
+   }
+  ],
+  "SQL injection flaws": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SQL injection flaws"
+   }
+  ],
+  "SaltStack": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SaltStack"
+   }
+  ],
+  "Sass": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sass"
+   }
+  ],
+  "Scala": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scala"
+   }
+  ],
+  "Scanmycode CE": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scanmycode CE"
+   }
+  ],
+  "Secret Protection Secret scanning and leak prevention": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secret Protection Secret scanning and leak prevention"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secret Protection Secret scanning and leak prevention"
+   }
+  ],
+  "Secure Code Security Vulnerability detection and remediation": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secure Code Security Vulnerability detection and remediation"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secure Code Security Vulnerability detection and remediation"
+   }
+  ],
+  "Security": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security"
+   }
+  ],
+  "Security and quality": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security and quality"
+   }
+  ],
+  "See all industries": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "See all industries"
+   }
+  ],
+  "Sentinel Source": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sentinel Source"
+   }
+  ],
+  "Shell": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Shell"
+   }
+  ],
+  "Sign up": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sign up"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sign up"
+   }
+  ],
+  "Sink Tank": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sink Tank"
+   }
+  ],
+  "Skip to content": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to content"
+   }
+  ],
+  "Small and medium teams": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Small and medium teams"
+   }
+  ],
+  "SmartDec Scanner": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SmartDec Scanner"
+   }
+  ],
+  "SonarAnalyzer.CSharp": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SonarAnalyzer.CSharp"
+   }
+  ],
+  "Source Code Security Analysis": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source Code Security Analysis"
+   }
+  ],
+  "Source Code documentation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source Code documentation"
+   }
+  ],
+  "Source Patrol": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source Patrol"
+   }
+  ],
+  "Source code analysis": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source code analysis"
+   },
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Source code analysis"
+   }
+  ],
+  "Standard Reference Instruments": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Reference Instruments"
+   }
+  ],
+  "Standard Reference Materials": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Standard Reference Materials"
+   }
+  ],
+  "Star": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Star"
+   }
+  ],
+  "Star 1.1k": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Star 1.1k"
+   }
+  ],
+  "Startups": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Startups"
+   }
+  ],
+  "Static Source Code Analysis Tools for C": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Static Source Code Analysis Tools for C"
+   }
+  ],
+  "Status": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Status"
+   }
+  ],
+  "Store": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Store"
+   }
+  ],
+  "Support Customer support": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Support Customer support"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Support Customer support"
+   }
+  ],
+  "Swift": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Swift"
+   }
+  ],
+  "Tags": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tags"
+   }
+  ],
+  "Technology Partnerships Office": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Technology Partnerships Office"
+   }
+  ],
+  "Template-Languages": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Template-Languages"
+   }
+  ],
+  "Terms": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms"
+   }
+  ],
+  "Thunderscan SAST": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thunderscan SAST"
+   }
+  ],
+  "Training": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Training"
+   }
+  ],
+  "Trending repos": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trending repos"
+   }
+  ],
+  "Trust Center": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Trust Center"
+   }
+  ],
+  "Tsunami Security Scanner": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tsunami Security Scanner"
+   }
+  ],
+  "Tuli ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tuli ⚠️"
+   }
+  ],
+  "TypeScript": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TypeScript"
+   }
+  ],
+  "Unlicense": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unlicense"
+   }
+  ],
+  "Unlicense license": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unlicense license"
+   }
+  ],
+  "User Facilities NIST Center for Neutron Research": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Facilities NIST Center for Neutron Research"
+   }
+  ],
+  "User-specified assertions": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User-specified assertions"
+   }
+  ],
+  "Veracode Static Analysis": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Veracode Static Analysis"
+   }
+  ],
+  "Verilog/SystemVerilog": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Verilog/SystemVerilog"
+   }
+  ],
+  "View all files": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "View all files"
+   }
+  ],
+  "Visual Studio Code extension": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Visual Studio Code extension"
+   }
+  ],
+  "VisualCodeGrepper": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VisualCodeGrepper"
+   }
+  ],
+  "Vulnerability Disclosure": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vulnerability Disclosure"
+   }
+  ],
+  "Watch": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Watch"
+   }
+  ],
+  "WhiteHat Application Security Platform": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WhiteHat Application Security Platform"
+   }
+  ],
+  "Why GitHub": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Why GitHub"
+   }
+  ],
+  "YAML": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "YAML"
+   }
+  ],
+  "abstract interpretation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "abstract interpretation"
+   }
+  ],
+  "alex ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "alex ⚠️"
+   }
+  ],
+  "analysis-tools-dev": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "analysis-tools-dev"
+   }
+  ],
+  "analysis-tools.dev": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "analysis-tools.dev"
+   }
+  ],
+  "awesome-dynamic-analysis": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "awesome-dynamic-analysis"
+   }
+  ],
+  "awesome-linters.hugomartins.io/": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "awesome-linters.hugomartins.io/"
+   }
+  ],
+  "beautification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "beautification"
+   }
+  ],
+  "brittany ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "brittany ⚠️"
+   }
+  ],
+  "cargo udeps": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cargo udeps"
+   }
+  ],
+  "cargo-semver-checks": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cargo-semver-checks"
+   }
+  ],
+  "cargo-spellcheck": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cargo-spellcheck"
+   }
+  ],
+  "cfn_nag ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cfn_nag ⚠️"
+   }
+  ],
+  "code analysis": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code analysis"
+   }
+  ],
+  "code comparing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code comparing"
+   }
+  ],
+  "code inspection": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code inspection"
+   }
+  ],
+  "code smells": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "code smells"
+   }
+  ],
+  "cohesion ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cohesion ⚠️"
+   }
+  ],
+  "comparison of integrated development environments": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "comparison of integrated development environments"
+   }
+  ],
+  "composer-dependency-analyser": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "composer-dependency-analyser"
+   }
+  ],
+  "constraint satisfaction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "constraint satisfaction"
+   }
+  ],
+  "contribution criteria": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "contribution criteria"
+   }
+  ],
+  "conventional commit format": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "conventional commit format"
+   }
+  ],
+  "cpp-linter-action": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cpp-linter-action"
+   }
+  ],
+  "cqmetrics ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cqmetrics ⚠️"
+   }
+  ],
+  "dataflow analyzer": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dataflow analyzer"
+   }
+  ],
+  "deadcode ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "deadcode ⚠️"
+   }
+  ],
+  "deductive verification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "deductive verification"
+   }
+  ],
+  "dephpend ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dephpend ⚠️"
+   }
+  ],
+  "description": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "description"
+   }
+  ],
+  "directed graphs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "directed graphs"
+   }
+  ],
+  "ember-template-lint": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ember-template-lint"
+   }
+  ],
+  "es6-plato ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "es6-plato ⚠️"
+   }
+  ],
+  "exakat ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "exakat ⚠️"
+   }
+  ],
+  "examines source code to": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "examines source code to"
+   }
+  ],
+  "fixes common static analysis issues": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "fixes common static analysis issues"
+   }
+  ],
+  "formal methods": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "formal methods"
+   }
+  ],
+  "gawk --lint": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gawk --lint"
+   }
+  ],
+  "go tool vet --shadow": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "go tool vet --shadow"
+   }
+  ],
+  "go vet": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "go vet"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "go vet"
+   }
+  ],
+  "gochecknoglobals ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gochecknoglobals ⚠️"
+   }
+  ],
+  "gofmt -s": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "gofmt -s"
+   }
+  ],
+  "google-java-format": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "google-java-format"
+   }
+  ],
+  "graphql-schema-linter": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "graphql-schema-linter"
+   }
+  ],
+  "http://csvlint.io": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "http://csvlint.io"
+   }
+  ],
+  "https://protofire.io": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://protofire.io"
+   }
+  ],
+  "https://vuln.go.dev": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://vuln.go.dev"
+   }
+  ],
+  "impact analysis": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "impact analysis"
+   }
+  ],
+  "ineffassign ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ineffassign ⚠️"
+   }
+  ],
+  "instructions how to enable JavaScript in your web browser": [
+   {
+    "source": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "instructions how to enable JavaScript in your web browser"
+   }
+  ],
+  "ionide-analyzers": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ionide-analyzers"
+   }
+  ],
+  "keep it organized": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "keep it organized"
+   }
+  ],
+  "laser ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "laser ⚠️"
+   }
+  ],
+  "limited security/data flow analysis": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "limited security/data flow analysis"
+   }
+  ],
+  "lll ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lll ⚠️"
+   }
+  ],
+  "mdformat ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mdformat ⚠️"
+   }
+  ],
+  "metadata-json-lint": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "metadata-json-lint"
+   }
+  ],
+  "minification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "minification"
+   }
+  ],
+  "misspell ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "misspell ⚠️"
+   }
+  ],
+  "mlint ©️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mlint ©️"
+   }
+  ],
+  "model checking": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "model checking"
+   }
+  ],
+  "more than 1 in 6 of the top 1000 most-downloaded crates": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "more than 1 in 6 of the top 1000 most-downloaded crates"
+   }
+  ],
+  "nakedret ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nakedret ⚠️"
+   }
+  ],
+  "nargs ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nargs ⚠️"
+   }
+  ],
+  "nimfmt ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "nimfmt ⚠️"
+   }
+  ],
+  "npm-package-json-lint": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "npm-package-json-lint"
+   }
+  ],
+  "permissive": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "permissive"
+   }
+  ],
+  "php-static-analysis-tools": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "php-static-analysis-tools"
+   }
+  ],
+  "php7cc ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "php7cc ⚠️"
+   }
+  ],
+  "phpca ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "phpca ⚠️"
+   }
+  ],
+  "phpcpd ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "phpcpd ⚠️"
+   }
+  ],
+  "phpcs-security-audit": [
+   {
+    "source": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "phpcs-security-audit"
+   }
+  ],
+  "phpdcd ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "phpdcd ⚠️"
+   }
+  ],
+  "phpsa ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "phpsa ⚠️"
+   }
+  ],
+  "plato ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "plato ⚠️"
+   }
+  ],
+  "post-conditions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "post-conditions"
+   }
+  ],
+  "postconditions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "postconditions"
+   }
+  ],
+  "postcss-bem-linter": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "postcss-bem-linter"
+   }
+  ],
+  "pre": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pre"
+   }
+  ],
+  "pre-commit-config.yaml": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "pre-commit-config.yaml"
+   }
+  ],
+  "program assertions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "program assertions"
+   }
+  ],
+  "program slicer": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "program slicer"
+   }
+  ],
+  "race conditions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "race conditions"
+   }
+  ],
+  "rails_best_practices": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rails_best_practices"
+   }
+  ],
+  "range checking": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "range checking"
+   }
+  ],
+  "rco ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rco ⚠️"
+   }
+  ],
+  "reStructuredText": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reStructuredText"
+   }
+  ],
+  "reStructuredText Lint": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "reStructuredText Lint"
+   }
+  ],
+  "redundant code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "redundant code"
+   }
+  ],
+  "regular algebra": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "regular algebra"
+   }
+  ],
+  "ruby-lint ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ruby-lint ⚠️"
+   }
+  ],
+  "run time errors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "run time errors"
+   }
+  ],
+  "runtime": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "runtime"
+   }
+  ],
+  "runtime errors": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "runtime errors"
+   }
+  ],
+  "runtime monitoring": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "runtime monitoring"
+   }
+  ],
+  "rust-toolchain.toml": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rust-toolchain.toml"
+   }
+  ],
+  "scsslint ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "scsslint ⚠️"
+   }
+  ],
+  "software analyzers": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software analyzers"
+   }
+  ],
+  "sound": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sound"
+   }
+  ],
+  "source code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "source code"
+   }
+  ],
+  "static analysis tools": [
+   {
+    "source": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "static analysis tools"
+   }
+  ],
+  "static program analysis": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "static program analysis"
+   }
+  ],
+  "static-analysis Public Sponsor": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "static-analysis Public Sponsor"
+   }
+  ],
+  "static-analyzers": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "static-analyzers"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "static-analyzers"
+   }
+  ],
+  "static-code-analysis": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "static-code-analysis"
+   }
+  ],
+  "stc ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stc ⚠️"
+   }
+  ],
+  "syntax checker": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "syntax checker"
+   }
+  ],
+  "terraform-compliance": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "terraform-compliance"
+   }
+  ],
+  "test cases": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "test cases"
+   }
+  ],
+  "theorem proving": [
+   {
+    "source": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "theorem proving"
+   }
+  ],
+  "this issue": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "this issue"
+   }
+  ],
+  "trial version": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trial version"
+   }
+  ],
+  "twig-lint ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "twig-lint ⚠️"
+   }
+  ],
+  "vscode-verilog-hdl-support": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "vscode-verilog-hdl-support"
+   }
+  ],
+  "wartRemover": [
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wartRemover"
+   }
+  ],
+  "wasm-language-tools": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wasm-language-tools"
+   }
+  ],
+  "wemake-python-styleguide": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wemake-python-styleguide"
+   },
+   {
+    "source": "https://github.com/caramelomartins/awesome-linters",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "wemake-python-styleguide"
+   }
+  ],
+  "xenon ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "xenon ⚠️"
+   }
+  ],
+  "yardstick ⚠️": [
+   {
+    "source": "https://github.com/analysis-tools-dev/static-analysis",
+    "via": "authority-finds.py (static-analysis-tool.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "yardstick ⚠️"
+   }
+  ]
+ }
+}

@@ -1,0 +1,235 @@
+# Missed-guess triage: software-metric.md (2026-12-07)
+
+## software-metric · Name a software metric
+
+- 100% means that the file only contains comment lines (×1): not an answer: A sentence describing a value, not the name of a software metric.
+- A = 0 or more info risks (×1): not an answer: A rating-rule fragment, not a named metric.
+- A case clause of a switch statement (×1): not an answer: A programming language construct, not a metric.
+- A conditional expression (×1): not an answer: A programming language construct, not a metric.
+- A control statement such as (×1): not an answer: An incomplete phrase describing a language construct, not a metric.
+- A lambda expression definition (×1): not an answer: A programming language construct, not a metric.
+- A loop (×1): not an answer: A programming language construct, not a metric.
+- A short-circuit (×1): not an answer: An evaluation concept, not a named metric.
+- A switch case or switch expression arm (×1): not an answer: A programming language construct, not a metric.
+- A switch statement keyword such as (×1): not an answer: An incomplete phrase about language keywords, not a metric.
+- A ternary conditional expression (×1): not an answer: A programming language construct, not a metric.
+- A throw or a catch statement (×1): not an answer: A programming language construct, not a metric.
+- A ≤ 5% to 0% (×1): not an answer: A rating-band range, not a named metric.
+- AC/DC (×1): not an answer: A rock band or electrical current term, not a software metric.
+- ALSO (×1): not an answer: An ordinary English word, not a software metric.
+- ALTER (×1): not an answer: An SQL keyword, not a metric.
+- AND (×1): not an answer: A logical operator, not a metric.
+- Agile (×1): not an answer: A development methodology, not a quantitative measure.
+- Alerting on critical security findings with Security Alerts (×1): not an answer: A feature description, not a named metric.
+- An if or (×1): not an answer: An incomplete phrase about a language construct, not a metric.
+- AndAlso (×1): not an answer: A VB.NET short-circuit operator, not a metric.
+- B (×1): not an answer: A bare letter grade, not a named metric.
+- B = at least one low risks (×1): not an answer: A rating-rule fragment, not a named metric.
+- B = total number of conditions (×1): not an answer: A fragment describing a term, not a named metric; the ABC metric's B is branches, not conditions.
+- B ≥ 5% to <10% (×1): not an answer: A rating-band range, not a named metric.
+- Bugs (×1): **to the Inbox** (judge unsure) as Bugs (off-by-one): A bug count is a plausible metric, but the bare word is not clearly a named, published measure.
+- C = at least one medium risk (×1): not an answer: This is rating-grid text, not a named metric.
+- C ≥ 10% to <20% (×1): not an answer: This is a threshold band from a rating grid, not a named metric.
+- CATCH (×1): not an answer: CATCH is a keyword in Java and C++, not a software metric.
+- COBOL (×1): not an answer: COBOL is a programming language.
+- CREATE TRIGGER (×1): not an answer: CREATE TRIGGER is an SQL statement.
+- Case (×1): not an answer: Case is a language construct or a tooling term, not a metric.
+- Changing the maintainability rating grid (×1): not an answer: This is a phrase describing an action, not a metric.
+- Cleanroom (×1): not an answer: Cleanroom is a development methodology, not a metric.
+- Code cyclomatic and cognitive complexities (×1): the model's name 'Cyclomatic complexity' is already in the bank: It names two real metrics, and cyclomatic complexity (McCabe) is the first and most established.
+- Code metrics (×1): not an answer: This is a general category, not a named measure.
+- Code size (×1): **to the Inbox** (judge unsure) as Code size (off-by-one): It may be a loose way of saying lines of code, but it is not a named metric on its own.
+- Cognitive Complexity white paper (×1): the model's name 'Cognitive complexity' is already in the bank: The SonarSource white paper publishes the definition of the cognitive complexity metric.
+- Cohesion (×1): **to the Inbox** (judge unsure) as Cohesion (npe): Cohesion is a design property with metrics such as LCOM, but the bare term is not clearly a named measure.
+- Comment lines (×1): **to the Inbox** as Comment lines (leak): Counting comment lines is a standard line-count measure, used in LOC standards and tools such as SonarQube.
+- Compiler (×1): not an answer: A compiler is a tool, not a metric.
+- Complexity (×1): **to the Inbox** (judge unsure) as Complexity (npe): It could mean cyclomatic or another complexity metric, but the bare word is too general to be a named measure.
+- Connected mode (×1): not an answer: Connected mode is a SonarLint feature, not a metric.
+- Construction (×1): not an answer: Construction is a development phase, not a metric.
+- Cost to develop one line of code (×1): **to the Inbox** (judge unsure) as Cost per line of code (race): It resembles a derived cost-per-SLOC measure, but it is not a named metric.
+- Coupling (×1): **to the Inbox** (judge unsure) as Coupling (npe): Coupling has named metrics such as CBO, but the bare word is a design concept rather than a named measure.
+- Coverage (×1): the model's name 'Code coverage' is already in the bank: Code coverage (statement and branch) is a standard, named quantitative measure of test completeness.
+- Cppdepend (×1): not an answer: CppDepend is a static analysis tool, not a metric.
+- D = at least one high risk (×1): not an answer: This is rating-grid text, not a named metric.
+- DEPENDING (×1): not an answer: DEPENDING is an SQL/COBOL keyword (as in OCCURS DEPENDING ON), not a metric.
+- DO (×1): not an answer: A keyword or abbreviation, not a software metric.
+- Debugger (×1): not an answer: A tool, not a quantitative measure.
+- Debugging (×1): not an answer: An activity, not a named quantitative measure.
+- Deployment (×1): not an answer: A process stage, not a metric.
+- Design (×1): not an answer: A development phase, not a metric.
+- DevOps (×1): not an answer: A culture and practice, not a metric.
+- Discovering SonarQube Server (×1): not an answer: Page text, not a metric.
+- Do (×1): not an answer: A common word, not a metric.
+- Documentation (×1): not an answer: A general artefact, not a named quantitative measure.
+- Duplicated lines and blocks (×1): **to the Inbox** as Duplicated Lines and Blocks (leak): SonarQube's named duplication measures (duplicated lines and duplicated blocks), defined in its documentation.
+- Duplications (×1): **to the Inbox** as Duplicated Lines (leak): Refers to SonarQube's duplication measure, defined in its documentation.
+- E = at least one blocker risk (×1): **to the Inbox** (judge unsure) as E = at least one blocker risk (heisenbug): Unrecognised fragment; cannot tell which metric, if any, it denotes.
+- E ≥ 50% (×1): **to the Inbox** (judge unsure) as E ≥ 50% (heisenbug): Unrecognised threshold fragment; cannot tell which metric, if any, it denotes.
+- EL (×1): **to the Inbox** (judge unsure) as EL (heisenbug): Bare abbreviation without context; cannot tell which metric it denotes.
+- EL = total number of executable lines (×1): **to the Inbox** as Executable Lines of Code (ELOC) (race): A named line-count measure (executable lines of code) with a published definition in the literature.
+- ELSEIF (×1): not an answer: A language keyword, not a metric.
+- ELSIF (×1): not an answer: A language keyword, not a metric.
+- END_OF_PAGE (×1): not an answer: A mainframe language keyword, not a metric.
+- ENTRY (×1): not an answer: A language keyword, not a metric.
+- EOP (×1): not an answer: A marker or keyword, not a metric.
+- EXCEPTION (×1): not an answer: A language keyword, not a metric.
+- EXEC CICS HANDLE (×1): not an answer: A CICS command, not a metric.
+- EXEC CICS LINK (×1): not an answer: A CICS command, not a metric.
+- EXEC CICS RETURN (×1): not an answer: A CICS command, not a metric.
+- EXEC CICS XCTL (×1): not an answer: A CICS command, not a metric.
+- EXIT (×1): not an answer: A control-flow keyword or program-termination term, not a software metric.
+- End (×1): not an answer: A generic word or keyword, not a named quantitative measure.
+- Engineering (×1): not an answer: A broad discipline name, not a specific metric.
+- Error (×1): not an answer: A generic term; no specific named metric is given.
+- Exit (×1): not an answer: A control-flow or termination term, not a metric.
+- Extension guide (×1): not an answer: Documentation, not a quantitative measure.
+- FORALL (×1): not an answer: A language construct, not a metric.
+- FORLOOP (×1): not an answer: A loop construct, not a metric.
+- For (×1): not an answer: A loop keyword, not a metric.
+- ForEach (×1): not an answer: A loop construct, not a metric.
+- GO TO (×1): not an answer: A control-flow statement, not a metric.
+- GOBACK (×1): not an answer: A COBOL return statement, not a metric.
+- GOTO (×1): not an answer: A control-flow statement, not a metric.
+- GQM+Strategies (×1): not an answer: A goal-driven measurement framework, not itself a quantitative measure.
+- Gcov (×1): not an answer: A coverage tool; it reports metrics but is not a metric.
+- GoTo (×1): not an answer: A control-flow statement, not a metric.
+- Home (×1): not an answer: A generic web or navigation term, not a metric.
+- Homepage (×1): not an answer: A web page, not a metric.
+- IF (×1): not an answer: A conditional keyword, not a metric.
+- INVALID (×1): not an answer: A status or error value, not a metric.
+- ISO 9001 (×1): not an answer: A quality management standard, not a quantitative measure.
+- If (×1): not an answer: A conditional keyword, not a metric.
+- Incremental (×1): not an answer: A development model adjective, not a named metric.
+- Introduction (×1): not an answer: A section heading, not a metric.
+- Issues (×1): not an answer: A generic word; no specific named metric is given.
+- JArchitect (×1): not an answer: JArchitect is a Java static-analysis tool that reports metrics, not a metric itself.
+- Java (×1): not an answer: Java is a programming language, not a software metric.
+- JavaScript (×1): not an answer: JavaScript is a programming language, not a software metric.
+- Kanban (×1): not an answer: Kanban is a workflow method, not a quantitative measure.
+- LC (×1): **to the Inbox** (judge unsure) as LC (race): The abbreviation is ambiguous and not a standard metric name, so a reviewer should check it.
+- LC = covered lines = lines_to_cover (×1): **to the Inbox** as Line coverage (npe): Line coverage (covered lines out of lines to cover) is a standard test metric, though the guess is written as a SonarQube-style key.
+- LOC definition (×1): the model's name 'Lines of code (LOC)' is **in the Inbox only: still rejected in play**: Lines of code is a standard size metric, and the guess asks for its definition.
+- LOOP (×1): not an answer: LOOP is a programming construct, not a published software metric.
+- LOOPAT (×1): not an answer: LOOPAT matches no known software metric and looks like an ABAP-style statement.
+- LeSS (×1): not an answer: LeSS (Large-Scale Scrum) is a scaling framework, not a metric.
+- Lean SD (×1): not an answer: Lean software development is a methodology, not a quantitative measure.
+- Libraries.io (×1): not an answer: Libraries.io is a package-tracking service, not a metric.
+- Loop (×1): not an answer: Loop is a programming construct, not a published software metric.
+- Maintainability (×1): **to the Inbox** (judge unsure) as Maintainability (npe): This may mean the Maintainability Index, but the bare word names a quality attribute rather than a quantitative measure.
+- Maintenance (×1): not an answer: Maintenance is an activity, not a quantitative measure.
+- Managing Security Hotspots (×1): not an answer: This is SonarQube documentation page text, not a metric.
+- Managing issues (×1): not an answer: This is SonarQube documentation page text, not a metric.
+- Methodologies (×1): not an answer: Methodologies is a generic plural, not a named metric.
+- Migrating security hotspots to vulnerabilities (×1): not an answer: This is SonarQube documentation page text, not a metric.
+- Monitoring code metrics Introduction (×1): not an answer: This is documentation page text, not a named metric.
+- NASA.gov (×1): not an answer: NASA.gov is a website, not a metric.
+- NDepend (×1): not an answer: NDepend is a .NET static-analysis tool, not a metric.
+- OR (×1): not an answer: OR is a logical operator, not a software metric.
+- OVERFLOW (×1): not an answer: OVERFLOW is a runtime error or attack type, not a metric.
+- On Error (×1): not an answer: On Error is a VBA statement, not a metric.
+- One of the following statements (×1): not an answer: Page text from a quiz prompt, not a metric.
+- One of these expressions (×1): not an answer: Page text from a quiz prompt, not a metric.
+- OrElse (×1): not an answer: A short-circuit boolean operator in Ada and VB, not a metric.
+- Overview (×1): not an answer: Generic page heading, not a metric.
+- PROC (×1): not an answer: A SAS procedure keyword, not a metric.
+- PROCEDURE (×1): not an answer: A generic programming construct, not a metric.
+- PROVIDE (×1): not an answer: A generic verb or keyword, not a metric.
+- Perl (×1): not an answer: A programming language, not a metric.
+- Processes (×1): not an answer: A generic term for activities, not a named metric.
+- Profiler (×1): not an answer: A tool category that collects measurements, not a named metric.
+- Prototyping (×1): not an answer: A development technique, not a metric.
+- Python (×1): not an answer: A programming language, not a metric.
+- Quality gates (×1): not an answer: A SonarQube feature that sets thresholds on metrics, not a metric itself.
+- Quality standards administration (×1): not an answer: A SonarQube admin page label, not a metric.
+- Quality standards and new code (×1): not an answer: A SonarQube page label, not a metric.
+- RAISE (×1): not an answer: A formal specification method, not a metric.
+- Related pages (×1): not an answer: Page text, not a metric.
+- Reliability (×1): not an answer: A quality characteristic, not a named quantitative measure.
+- Requirements (×1): not an answer: A development artefact, not a metric.
+- Resume (×1): not an answer: A generic word or command, not a metric.
+- Rust (×1): not an answer: A programming language, not a metric.
+- SAFe (×1): not an answer: The Scaled Agile Framework, a process framework, not a metric.
+- SELECT…ENDSELECT (×1): not an answer: An ABAP statement pair, not a metric.
+- SIZE (×1): **to the Inbox** (judge unsure) as Size (npe): Could mean a size measure such as lines of code, but it is too generic to tell whether a specific named metric is meant.
+- SQuORE (×1): not an answer: A commercial analytics tool that computes metrics, not a metric.
+- STOP (×1): not an answer: A word from the game's own prompt-style text, not a software metric.
+- Scheduling (×1): not an answer: A generic project-management activity, not a named quantitative measure.
+- Scrum (×1): not an answer: An agile process framework, not a metric.
+- Security (×1): not an answer: A generic quality attribute with no named quantitative definition.
+- Security review (×1): not an answer: A review activity, not a metric.
+- Server installation and setup (×1): not an answer: Page navigation text, not a metric.
+- Server update and maintenance (×1): not an answer: Page navigation text, not a metric.
+- Severity (×1): not an answer: A defect classification scale, not a named quantitative software metric.
+- Severity at the software quality level (×1): not an answer: Garbled or page-derived text, not a named metric.
+- Size (×1): not an answer: Too generic to be a named metric; no specific published definition is implied.
+- Skip to content (×1): not an answer: Web page accessibility link text, not a metric.
+- Sonar (×1): not an answer: The name of a code-quality product family, not a metric.
+- Sonar Community (×1): not an answer: A SonarQube edition name, not a metric.
+- SonarQube Cloud (×1): not an answer: A hosted product name, not a metric.
+- SonarQube Community Build (×1): not an answer: A SonarQube edition name, not a metric.
+- SonarQube Development Tools (×1): not an answer: A product or IDE-integration name, not a metric.
+- Sourcetrail (×1): not an answer: A source code visualisation tool, not a metric.
+- Spiral (×1): not an answer: A software process lifecycle model, not a metric.
+- Stand-up (×1): not an answer: A daily team meeting practice, not a metric.
+- Start Free (×1): not an answer: Website button text, not a metric.
+- Stop (×1): not an answer: A duplicate of STOP, not a metric.
+- TIMES (×1): **to the Inbox** (judge unsure) as TIMES (heisenbug): Possibly a software reliability modelling tool rather than a metric, but I cannot confirm it, so it goes to review.
+- TRY (×1): not an answer: Not a software metric; a plain word with no metric meaning.
+- Tcov (×1): not an answer: A test coverage tool, not a quantitative metric itself.
+- Technical debt (×1): **to the Inbox** (judge unsure) as Technical debt (npe): A concept with related quantitative measures such as the SQALE technical debt ratio, but the bare term may not count as a named metric.
+- Testing (×1): not an answer: A testing activity, not a named quantitative measure.
+- The main PL/SQL anonymous block (×1): not an answer: A PL/SQL code construct, not a metric.
+- Throw (×1): not an answer: An exception keyword, not a metric.
+- Tools (×1): not an answer: A generic category of software, not a named metric.
+- Try (×1): not an answer: An exception-handling keyword, not a metric.
+- Try out SonarQube Server (×1): not an answer: Documentation page text, not a metric.
+- UNTIL (×1): not an answer: A loop keyword in some languages, not a metric.
+- USE (×1): not an answer: A statement keyword, not a metric.
+- Understand (×1): not an answer: A commercial code-analysis tool, not a named metric.
+- Understanding SonarQube key metrics (×1): not an answer: Documentation page title, not a metric.
+- Understanding measures and metrics (×1): not an answer: Documentation page title, not a metric.
+- Understanding quality gates (×1): not an answer: Documentation page title, not a metric.
+- User guide (×1): not an answer: Documentation page text, not a metric.
+- User guide Connected mode (×1): not an answer: Documentation page text, not a metric.
+- V model (×1): not an answer: A development process model, not a metric.
+- VARYING (×1): not an answer: A SQL keyword, not a metric.
+- VB.NET (×1): not an answer: A programming language, not a metric.
+- Viewing reports (×1): not an answer: Documentation page text, not a metric.
+- WHEN (×1): not an answer: A SQL/control keyword, not a metric.
+- WHILE (×1): not an answer: A loop keyword, not a metric.
+- WHILELOOP (×1): not an answer: A loop construct, not a metric.
+- Waterfall (×1): not an answer: A development process model, not a metric.
+- Web API (×1): not an answer: An interface type, not a metric.
+- While (×1): not an answer: A loop keyword, not a metric.
+- a method or constructor declaration (×1): not an answer: A code construct description, not a metric.
+- accessors (×1): not an answer: Accessor methods are a code construct, not a named quantitative measure.
+- basic LOOP (×1): not an answer: A PL/SQL loop construct, not a metric.
+- case (×1): not an answer: A language keyword, not a metric.
+- category (×1): not an answer: A generic word, not a named metric.
+- computer science (×1): not an answer: A field of study, not a metric.
+- conditional expressions (×1): not an answer: A programming construct, not a named metric.
+- constructors (×1): not an answer: An object-oriented construct, not a metric.
+- cursor FOR LOOP (×1): not an answer: A PL/SQL loop construct, not a metric.
+- debugging (×1): not an answer: A activity, not a quantitative measure.
+- deprecated (×1): not an answer: A status label, not a named metric.
+- development (×1): not an answer: A process in general, not a named metric.
+- development estimation software (×1): not an answer: A category of tools, not a named metric.
+- exception handler (×1): not an answer: A code construct, not a metric.
+- for (×1): not an answer: A language keyword, not a metric.
+- if (×1): not an answer: A language keyword, not a metric.
+- if statement or collection (×1): not an answer: Not a named metric; it is a construct plus an unclear phrase.
+- if-null assignments (×1): not an answer: A coding idiom, not a metric.
+- llms.txt (×1): not an answer: A file convention for LLMs, not a software metric.
+- loop (×1): not an answer: A generic construct, not a named metric.
+- methods (×1): not an answer: Code units, not a named metric.
+- null-aware operators (×1): not an answer: A language feature, not a metric.
+- performance optimization (×1): not an answer: A practice, not a named quantitative measure.
+- product starting in Enterprise (×1): not an answer: Not a metric; reads as a joke or page text.
+- propagating cascades (×1): **to the Inbox** (judge unsure) as propagating cascades (race): May loosely describe change propagation (propagation cost), but no recognised named metric matches this phrasing.
+- quantitative measurements (×1): not an answer: A generic description of metrics, not a named one.
+- software engineering (×1): not an answer: A discipline, not a quantitative measure of a software artefact or process.
+- software system (×1): not an answer: A software artefact, not a measure of one.
+- technical debt (×1): not an answer: A metaphorical concept; its quantified forms (such as the SQALE technical debt ratio) are the named metrics, not the concept itself.
+- top-level function expressions (×1): not an answer: A code construct, not a metric.
+- top-level functions (×1): not an answer: A code construct, not a metric.
+- while (×1): not an answer: A loop keyword in programming languages, not a metric.

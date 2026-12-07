@@ -186,3 +186,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): TF-IDF cosine similarity -> Cosine similarity.
 - Rejected to design/inbox-rejected/string-similarity-measure.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:26 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Manhattan distance, Jaccard distance, Longest common subsequence distance, TF–IDF distance, Most frequent k characters.
+- Folded into an existing answer as an alias (7): Jaro–Winkler similarity -> Jaro-Winkler, Levenshtein detailed distance -> Levenshtein distance, Needleman–Wunsch algorithm -> Needleman-Wunsch, Smith–Waterman algorithm -> Smith-Waterman, Sørensen–Dice coefficient -> Sorensen-Dice coefficient, Wagner–Fischer algorithm -> Levenshtein distance, adist -> Levenshtein distance.
+- Rejected to design/inbox-rejected/string-similarity-measure.md: 2.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): Van der Loo (The stringdist page lists it, but it is the author's name for a measure, not a named kind: stringdist's 'Van der Loo' is a 2014 paper's measure? Unsure it has its own name as a string measure. Listed on stringdist metrics page, which supports existence, so reconsider: it is a named string distance (van der Loo's 'stringdist' package metric). I lean to keep it as a real named measure, but evidence is just a source line, so member true is safer under existence rules.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Fuzzy score.
+- Folded into an existing answer as an alias (1): Block distance -> Manhattan distance.
+- Rejected to design/inbox-rejected/string-similarity-measure.md: 5.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,413 @@
+# Rejected from the image-file-format Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- ANI (suggested: race) — Windows animated cursor format; animation container, not a single picture
+- DXF | AutoCAD DXF (suggested: leak) — CAD exchange format, explicitly out of scope
+- FIG (suggested: leak) — FIG is Xfig vector format; ambiguous but recognized
+- WMF / EMF (suggested: leak) — Two formats combined in one entry.
+- Clip Studio Paint | image/vnd.clip (suggested: race) — Program name, not the format
+- DWG | image/vnd.dwg (suggested: race) — CAD drawing format, out of scope
+- DWF | vnd.dwf (suggested: race) — Design Web Format is CAD/drawing document format
+- Gerber RS-274X | vnd.rs-274x (suggested: race) — PCB manufacturing format, CAD-like
+- image/jaii (suggested: heisenbug) — Raw media type string, not a typeable name
+- image/jais (suggested: heisenbug) — Raw media type string, not a typeable name
+
+## 2026-12-07
+
+- DrawingML | DrawingML —used in Office Open XML documents (suggested: race) — Markup language embedded in Office documents, not a standalone image file.
+- Gerber (suggested: race) — PCB/CAD manufacturing exchange format, which scope excludes.
+- image/jphc (suggested: heisenbug) — MIME type string, not a typeable format name.
+- image/prs.aimg (suggested: heisenbug) — MIME type string, not a typeable format name.
+- image/prs.pti (suggested: heisenbug) — MIME type string, not a typeable format name.
+- image/vnd.fst (suggested: heisenbug) — MIME type string, not a typeable format name.
+- image/vnd.mix (suggested: heisenbug) — MIME type string, not a typeable format name.
+- prs.aimg (suggested: heisenbug) — MIME subtype fragment, not a format name.
+- prs.pti (suggested: heisenbug) — MIME subtype fragment, not a format name.
+- vnd.cel (suggested: heisenbug) — MIME subtype fragment, not a format name.
+- vnd.clip (suggested: heisenbug) — MIME subtype fragment, not a format name.
+- vnd.xiff (suggested: heisenbug) — MIME subtype fragment, not a format name.
+- Hannes Scheidler (suggested: heisenbug) — Person's name, not a format.
+- Hans Busch (suggested: heisenbug) — Person's name, not a format.
+- Hans-Dieter A. Hiep (suggested: heisenbug) — Person's name, not a format.
+- Harms Moeller (suggested: heisenbug) — Person's name, not a format.
+- Heikki Vesalainen (suggested: heisenbug) — Person's name, not a format.
+- Heiko Recktenwald (suggested: heisenbug) — Person's name, not a format.
+- Heinz-Peter Schütz (suggested: heisenbug) — Person's name, not a format.
+- Hemant Thakkar (suggested: heisenbug) — Person's name, not a format.
+- Henrik Andersson (suggested: heisenbug) — Person's name, not a format.
+- Henry Flurry (suggested: heisenbug) — Person's name, not a format.
+- Hervé Kasparian (suggested: heisenbug) — Person's name, not a format.
+- Heungsub Lee (suggested: heisenbug) — Person's name, not a format.
+- Hidekazu Enjo (suggested: heisenbug) — Person's name, not a format.
+- Hiroaki Takahashi (suggested: heisenbug) — Person's name, not a format.
+- Hiroyoshi Mori (suggested: heisenbug) — Person's name, not a format.
+- Horia Cristian Slusanschi (suggested: heisenbug) — Person's name, not a format.
+- Howard Lukk (suggested: heisenbug) — Person's name, not a format.
+- Lost Idea Experiments (suggested: heisenbug) — Organisation name, not a format.
+- MediBang (suggested: heisenbug) — MediBang is a painting program, not a format.
+- PBM/PGM/PPM/PNM (suggested: leak) — Combined list of four formats, not a single answer.
+- PostScript (suggested: npe) — PostScript is a page description language, out of scope.
+- RFC 10013 (suggested: heisenbug) — RFC number, not a format.
+- RFC 10034 (suggested: heisenbug) — RFC number, not a format.
+- RFC 10049 (suggested: heisenbug) — RFC number, not a format.
+- RFC 10070 (suggested: heisenbug) — RFC number, not a format.
+- RFC 1314 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3302 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3362 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3367 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3391 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3420 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3625 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3680 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3745 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3801 (suggested: heisenbug) — RFC number, not a format.
+- RFC 3802 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 3823 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 3842 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 3858 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4348 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4351 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4352 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4354 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4374 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4393 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4396 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4424 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4425 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4536 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4539 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4587 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4598 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4612 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4613 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4661 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4707 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4708 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4709 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4723 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4730 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4735 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4745 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4788 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4826 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 4855 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5022 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5147 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5188 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5215 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5219 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5261 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5941 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5955 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5967 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 5993 (suggested: heisenbug) — RFC reference number, not a format name
+- RFC 6015 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6030 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6063 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6129 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6185 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6207 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6208 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6231 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6262 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6295 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6354 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6416 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6469 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6481 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6493 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6502 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6503 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6505 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6522 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6597 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6682 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6721 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6739 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6796 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6884 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6910 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6917 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6922 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 6940 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7061 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7071 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7114 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7193 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7200 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7265 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7310 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7351 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7655 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7736 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7763 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7846 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7852 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7865 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7903 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7940 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 7991 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8072 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8075 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8098 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8118 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8130 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8147 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8148 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8181 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8255 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8331 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8351 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8427 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 8450 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9553 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9559 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9569 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9578 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9582 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9584 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9594 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9595 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9607 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9628 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9635 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9636 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9639 (suggested: heisenbug) — RFC number; the namesake is FLAC audio, not an image
+- RFC 9649 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9691 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9695 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9701 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9770 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9781 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9782 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9806 (suggested: heisenbug) — RFC reference number, not an image format name
+- RFC 9811 (suggested: heisenbug) — RFC number, not an image format
+- RFC 9820 (suggested: heisenbug) — RFC number, not an image format
+- RFC 9828 (suggested: heisenbug) — RFC number, not an image format
+- RFC 9850 (suggested: heisenbug) — RFC number, not an image format
+- application/ATF (suggested: heisenbug) — Media type for non-image data
+- application/ATXML (suggested: heisenbug) — Media type for non-image data
+- application/DII (suggested: heisenbug) — Media type, not an image format
+- application/DIT (suggested: heisenbug) — Media type, not an image format
+- application/LXF (suggested: heisenbug) — Media type, not an image format
+- application/dec-dx (suggested: heisenbug) — DEC document interchange media type, not an image format
+- InkML | application/inkml+xml (suggested: heisenbug) — Digital ink markup, not a picture format
+- application/prs.alvestrand.titrax-sheet (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.bwtc32key (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.cww (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.cyn (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.ktb+zip (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.mayfile (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.nprend (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.sclt (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.xsf+xml (suggested: heisenbug) — Vendor media type for non-image data
+- application/prs.zbook (suggested: heisenbug) — Vendor media type for non-image data
+- application/vemmi (suggested: heisenbug) — Medical messaging media type, not an image format
+- application/vnd.1ob (suggested: heisenbug) — Vendor media type, not a known image format
+- application/vnd.Kinar (suggested: heisenbug) — Vendor media type, not an image format
+- application/vnd.apexlang (suggested: heisenbug) — API language media type, not an image format
+- application/vnd.aplextor.warrp+json (suggested: heisenbug) — JSON vendor media type, not an image format
+- application/vnd.apple.steering-list (suggested: heisenbug) — Streaming steering list, not an image format
+- application/vnd.arastra.swi (suggested: heisenbug) — Switch software image, not a picture format
+- application/vnd.artisan+json (suggested: heisenbug) — Coffee roasting JSON data, not an image format
+- application/vnd.artsquare (suggested: heisenbug) — Vendor media type, not a known image format
+- application/vnd.astraea-software.iota (suggested: heisenbug) — Vendor media type, not an image format
+- application/vnd.audiograph (suggested: heisenbug) — Vendor media type, not an image format
+- application/vnd.aumtrix.aum (suggested: heisenbug) — Vendor media type, not an image format
+- application/vnd.bekitzur-stech+json (suggested: heisenbug) — JSON vendor media type, not an image format
+- application/vnd.belightsoft.lhzd+zip (suggested: heisenbug) — Lighting software zip media type, not an image format
+- application/vnd.belightsoft.lhzl+zip (suggested: heisenbug) — Lighting software zip media type, not an image format
+- application/vnd.ciedi (suggested: heisenbug) — CIEDI is not an image format; MIME type string
+- application/vnd.cloanto.rp9 (suggested: heisenbug) — Amiga emulator package, not an image format
+- application/vnd.codynamicslab.latch (suggested: heisenbug) — Document/app MIME type, not an image format
+- application/vnd.codynamicslab.latchdoc (suggested: heisenbug) — Document MIME type, not an image format
+- application/vnd.colabox.fppd+json (suggested: heisenbug) — JSON app data MIME type
+- application/vnd.commerce-battelle (suggested: heisenbug) — Not an image format
+- application/vnd.commonspace (suggested: heisenbug) — Document format MIME type, not an image format
+- application/vnd.contact.cmsg (suggested: heisenbug) — Message format MIME type
+- application/vnd.cosmocaller (suggested: heisenbug) — Phone application MIME type
+- application/vnd.cxtf (suggested: heisenbug) — Not an image format
+- application/vnd.cxzip (suggested: heisenbug) — Archive-type MIME string, not an image format
+- application/vnd.cyan.dean.root+xml (suggested: heisenbug) — XML app data MIME type
+- application/vnd.data-vision.rdz (suggested: heisenbug) — Report file MIME type
+- application/vnd.dcmp+xml (suggested: heisenbug) — XML data MIME type
+- application/vnd.deckyard.deck (suggested: heisenbug) — Presentation deck, not an image format
+- application/vnd.denovo.fcselayout-link (suggested: heisenbug) — Layout link MIME type
+- application/vnd.deut+json (suggested: heisenbug) — JSON app data MIME type
+- application/vnd.dir-bi.plate-dl-nosuffix (suggested: heisenbug) — Not an image format
+- application/vnd.dm.delegation+xml (suggested: heisenbug) — XML delegation MIME type
+- application/vnd.doremir.scorecloud-binary-document (suggested: heisenbug) — Music score document
+- CD+G | application/vnd.easykaraoke.cdgdownload (suggested: race) — Karaoke disc graphics plus audio, not a single-image format
+- application/vnd.ecip.rlp (suggested: heisenbug) — Not an image format
+- application/vnd.edulith.edux+json (suggested: heisenbug) — JSON education data
+- application/vnd.efi.img (suggested: heisenbug) — EFI disk image, not a picture format
+- application/vnd.emirian.blueprint (suggested: heisenbug) — Not an established image format
+- application/vnd.enliven (suggested: heisenbug) — Interactive document MIME type
+- application/vnd.epson.esf (suggested: heisenbug) — Epson software format, not an image format
+- application/vnd.epson.msf (suggested: heisenbug) — Epson multimedia format, not an image format
+- application/vnd.epson.quickanime (suggested: heisenbug) — Animation format, not a single-image format
+- application/vnd.epson.salt (suggested: heisenbug) — Epson software MIME type
+- application/vnd.epson.ssf (suggested: heisenbug) — Epson software MIME type
+- EZPix Album | application/vnd.ezpix-album (suggested: race) — Photo album package, not an image format
+- EZPix Package | application/vnd.ezpix-package (suggested: race) — Package container, not an image format
+- application/vnd.ffsns (suggested: heisenbug) — Not an image format
+- application/vnd.ficlab.flb+zip (suggested: heisenbug) — Zip-based fiction document
+- application/vnd.filmit.zfc (suggested: heisenbug) — Video project/container format
+- application/vnd.fluxtime.clip (suggested: heisenbug) — Flux Time clip is multimedia, not an image format.
+- application/vnd.foritech.container (suggested: heisenbug) — Generic container media type, not an image format.
+- application/vnd.frogans.fnc (suggested: heisenbug) — Frogans network application format, not an image.
+- application/vnd.frogans.ltf (suggested: heisenbug) — Frogans layout/tool file, not an image format.
+- HBPL | application/vnd.fujixerox.HBPL (suggested: heisenbug) — Printer language, not an image format.
+- DDD | application/vnd.fujixerox.ddd (suggested: heisenbug) — Fuji Xerox document description data, not an image format.
+- application/vnd.geocube+xml (suggested: heisenbug) — Geocube XML data, not an image format.
+- application/vnd.geospace (suggested: heisenbug) — GeoSpace data, not an image format.
+- application/vnd.hp-hpid (suggested: heisenbug) — HP printer ID data, not an image format.
+- application/vnd.hp-hps (suggested: heisenbug) — HP printing service data, not an image format.
+- application/vnd.hsl (suggested: heisenbug) — Not an image format.
+- application/vnd.httphone (suggested: heisenbug) — Telephony-related type, not an image format.
+- application/vnd.hydrostatix.sof-data (suggested: heisenbug) — Hydrostatix survey data, not an image format.
+- application/vnd.igloader (suggested: heisenbug) — Loader/application data, not an image format.
+- INSORS IGM | application/vnd.insors.igm (suggested: heisenbug) — INSORS collaboration data, not an image format.
+- application/vnd.is-xpr (suggested: race) — Infoseek Express data, not an image format.
+- application/vnd.isac.fcs (suggested: heisenbug) — Flow cytometry data, not an image format.
+- application/vnd.jam (suggested: race) — Not an image format.
+- application/vnd.jisp (suggested: heisenbug) — Not an image format.
+- application/vnd.klypix+zip (suggested: heisenbug) — Zip-based package, not an image format.
+- application/vnd.kodak-descriptor (suggested: heisenbug) — Descriptor metadata, not an image format.
+- application/vnd.logipipe.circuit+zip (suggested: heisenbug) — Circuit package, not an image format.
+- application/vnd.lukuid.package+zip (suggested: heisenbug) — Zip package, not an image format.
+- application/vnd.majikah.bundle (suggested: heisenbug) — Bundle container, not an image format.
+- application/vnd.majikah.mjksig (suggested: heisenbug) — Signature file, not an image format.
+- application/vnd.majikah.mjksmap (suggested: heisenbug) — Map data file, not an image format.
+- Micrografx FLO | application/vnd.micrografx.flo (suggested: heisenbug) — Flowchart document, not an image format.
+- application/vnd.micrografx.igx (suggested: heisenbug) — iGrafx diagram document, not an image format.
+- application/vnd.mohnetic (suggested: heisenbug) — Not an image format.
+- application/vnd.motorola.iprm (suggested: heisenbug) — Motorola data, not an image format.
+- application/vnd.ms-ims (suggested: heisenbug) — Microsoft IMS package, not an image format.
+- application/vnd.ms-lrm (suggested: heisenbug) — Microsoft Reader resource format, not an image.
+- application/vnd.mseq (suggested: heisenbug) — Mobius sequencing data, not an image format.
+- application/vnd.msign (suggested: heisenbug) — Media type string for a signing format, not an image format
+- application/vnd.mynfc (suggested: heisenbug) — NFC application media type, not an image format
+- application/vnd.nacamar.ybrid+json (suggested: heisenbug) — Audio/streaming JSON media type, not an image
+- application/vnd.nanorix.auditproof+json (suggested: heisenbug) — Audit proof JSON, not an image
+- application/vnd.ncd.control (suggested: heisenbug) — Control data media type, not an image
+- application/vnd.ncd.reference (suggested: heisenbug) — Reference data media type, not an image
+- application/vnd.nearst.inv+json (suggested: heisenbug) — Inventory JSON, not an image
+- application/vnd.nebumind.line (suggested: heisenbug) — Line data media type, not an image
+- application/vnd.nervana (suggested: heisenbug) — Vendor application media type, not an image
+- application/vnd.neurolanguage.nlu (suggested: heisenbug) — Language data media type, not an image
+- application/vnd.ngdtuanh.abook+zip (suggested: heisenbug) — Audiobook zip package, not an image
+- nimn | application/vnd.nimn (suggested: heisenbug) — Data serialization format, not an image
+- NNU profile JSON | application/vnd.nnu.profile+json (suggested: heisenbug) — Profile JSON, not an image
+- NobleNet directory | application/vnd.noblenet-directory (suggested: heisenbug) — Network directory media type, not an image
+- NobleNet sealer | application/vnd.noblenet-sealer (suggested: heisenbug) — Sealer media type, not an image
+- NobleNet web | application/vnd.noblenet-web (suggested: heisenbug) — Web media type, not an image
+- Nokia NCD | application/vnd.nokia.ncd (suggested: heisenbug) — Nokia configuration data, not an image
+- Nokia PCD | application/vnd.nokia.pcd+wbxml (suggested: heisenbug) — Nokia provisioning WBXML, not an image
+- OpenDocument Graphics Template (OTG) | application/vnd.oasis.opendocument.graphics-template (suggested: heisenbug) — Template of a document format, not an image format
+- OpenDocument Image Template (OTI) | application/vnd.oasis.opendocument.image-template (suggested: heisenbug) — Template of a document format, not an image format
+- application/vnd.patentdive (suggested: heisenbug) — Patent data media type, not an image
+- application/vnd.pawaafile (suggested: heisenbug) — Vendor file type, not an image
+- application/vnd.pcos (suggested: heisenbug) — Vendor media type, not an image
+- application/vnd.penguin-pn.theuip (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.pg.format (suggested: heisenbug) — Vendor format, not an image
+- application/vnd.pg.osasli (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.preminet (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.rapid (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.sar (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.sbm.cid (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.sema (suggested: heisenbug) — Healthcare messaging type, not an image
+- application/vnd.semd (suggested: heisenbug) — Healthcare document type, not an image
+- application/vnd.semf (suggested: heisenbug) — Healthcare message type, not an image
+- application/vnd.sirtx.vmv0 (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.sketchometry (suggested: heisenbug) — Geometry app file, not a named image format
+- application/vnd.sri (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.sss-cod (suggested: heisenbug) — Vendor application type, not an image
+- application/vnd.sss-dtf (suggested: heisenbug) — Vendor application media type, not an image format.
+- application/vnd.sss-ntf (suggested: heisenbug) — Vendor application media type, not an image format.
+- application/vnd.street-stream (suggested: heisenbug) — Vendor application media type, not an image format.
+- superfile.super | application/vnd.superfile.super (suggested: heisenbug) — Application media type, not a known image format.
+- SVD | application/vnd.svd (suggested: race) — Application media type, not an image format.
+- Sycle | application/vnd.sycle+xml (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.vcx (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.vd-study (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.vel+json (suggested: heisenbug) — JSON application media type, not an image format.
+- application/vnd.vertifile.pvf (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.vimina.vma (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.visionary (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.vsf (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.vuq (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.wantverse (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.wasmflow.wafl (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.webturbo (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.wiredwebservices.wws (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.wmap (suggested: heisenbug) — Application media type, not an image format.
+- application/vnd.wqd (suggested: heisenbug) — Application media type, not an image format.
+- Xarin CPJ | application/vnd.xarin.cpj (suggested: heisenbug) — Application media type, not an image format.
+- Xcdn | application/vnd.xcdn (suggested: heisenbug) — Application media type, not an image format.
+- Yamaha OSFPVG | application/vnd.yamaha.openscoreformat.osfpvg+xml (suggested: heisenbug) — Music score format, not an image.
+- DWF (suggested: heisenbug) — Design review/CAD publishing format, out of scope.
+- DWG (suggested: race) — CAD drawing format, out of scope.
+- DXF (suggested: race) — CAD exchange format, explicitly out of scope.
+- FLT (suggested: heisenbug) — Ambiguous; OpenFlight is a 3D format, out of scope.
+- RALCGM (suggested: race) — RALCGM is a CGM renderer program, not a format.
+- video/lottie+json (suggested: race) — Lottie is a video/animation media type, out of scope.
+- vnd.4SB (suggested: heisenbug) — vnd.4SB is an audio media type.
+- vnd.aethel.package (suggested: heisenbug) — Package/application type, not an image format.
+- vnd.agentmug.agent+json (suggested: heisenbug) — JSON agent descriptor, not an image format.
+- vnd.agtp.identity+json (suggested: heisenbug) — JSON identity document, not an image format.
+- vnd.agtp.identity+yaml (suggested: heisenbug) — YAML identity document, not an image format.
+- vnd.aplextor.warrp+json (suggested: heisenbug) — JSON data type, not an image format.
+- vnd.astraea-software.iota (suggested: heisenbug) — Application media type, not an image format.
+- vnd.bekitzur-stech+json (suggested: heisenbug) — JSON data type, not an image format.
+- vnd.belightsoft.lhzd+zip (suggested: heisenbug) — Zip-based application package, not an image format.
+- vnd.belightsoft.lhzl+zip (suggested: heisenbug) — Zip-based application package, not an image format.
+- vnd.blockfact.facta (suggested: heisenbug) — Application media type, not an image format.
+- vnd.blockfact.facti (suggested: heisenbug) — Application media type, not an image format.
+- vnd.blockfact.facts (suggested: heisenbug) — Application media type, not an image format.
+- vnd.blockfact.factv (suggested: heisenbug) — Application media type, not an image format.
+- vnd.blueice.multipass (suggested: heisenbug) — Application media type, not an image format.
+- vnd.capasystems-pg+json (suggested: heisenbug) — JSON data type, not an image format.
+- vnd.codynamicslab.latch (suggested: heisenbug) — Application media type, not an image format.
+- vnd.codynamicslab.latchdoc (suggested: heisenbug) — Application document type, not an image format.
+- vnd.colabox.fppd+json (suggested: heisenbug) — JSON data type, not an image format.
+- vnd.commerce-battelle (suggested: heisenbug) — Application media type, not an image format.
+- vnd.contact.cmsg (suggested: heisenbug) — Messaging application type, not an image format.
+- vnd.cyan.dean.root+xml (suggested: heisenbug) — XML application type, not an image format.
+- vnd.data-vision.rdz (suggested: heisenbug) — Report application type, not an image format.
+- vnd.deckyard.deck (suggested: heisenbug) — Application media type, not an image format.
+- vnd.denovo.fcselayout-link (suggested: heisenbug) — Application link type, not an image format.
+- vnd.digital-winds (suggested: heisenbug) — Audio media type, not an image format.
+- vnd.dir-bi.plate-dl-nosuffix (suggested: heisenbug) — Application media type, not an image format.
+- vnd.dm.delegation+xml (suggested: heisenbug) — XML delegation document, not an image
+- vnd.fluxtime.clip (suggested: race) — Multimedia clip format, not a picture format
+- vnd.foritech.container (suggested: heisenbug) — Generic container, not an image
+- vnd.fujifilm.fb.jfi+xml (suggested: heisenbug) — Fujifilm XML job info, not an image
+- vnd.fujitsu.oasysgp (suggested: heisenbug) — Fujitsu Oasys office data, not an image
+- vnd.fujitsu.oasysprs (suggested: heisenbug) — Fujitsu Oasys presentation data, not an image
+- Fuji Xerox HBPL | vnd.fujixerox.HBPL (suggested: heisenbug) — Printer language, not an image format
+- vnd.nacamar.ybrid+json (suggested: heisenbug) — JSON audio streaming metadata
+- vnd.nanorix.auditproof+json (suggested: heisenbug) — JSON audit data
+- vnd.ncd.reference (suggested: heisenbug) — Reference file, not an image
+- vnd.nearst.inv+json (suggested: heisenbug) — JSON inventory data
+- vnd.nebumind.line (suggested: heisenbug) — Not an image format
+- vnd.neurolanguage.nlu (suggested: heisenbug) — Not an image format
+- vnd.ngdtuanh.abook+zip (suggested: heisenbug) — Audiobook zip
+- vnd.ngdtuanh.abookproj+zip (suggested: heisenbug) — Audiobook project zip
+- vnd.nila.protobuf-bundle+zip (suggested: heisenbug) — Protobuf bundle, not an image
+- vnd.nnu.profile+json (suggested: heisenbug) — JSON profile data
+- vnd.noblenet-directory (suggested: heisenbug) — Not an image format
+- vnd.noblenet-sealer (suggested: heisenbug) — Not an image format
+- vnd.noblenet-web (suggested: heisenbug) — Not an image format
+- vnd.nubaltec.nudoku-game (suggested: heisenbug) — Sudoku game file
+- vnd.pwg-multiplexed (suggested: race) — Print job multiplexing, not an image
+- vnd.quobject-quoxdocument (suggested: heisenbug) — Document format, not an image
+- vnd.smintio.portals.archive (suggested: heisenbug) — Archive format
+- vnd.snesdev-page-table (suggested: heisenbug) — SNES dev data, not an image
+- vnd.street-stream (suggested: heisenbug) — Not an image format
+- vnd.superfile.super (suggested: heisenbug) — Not an image format
+- vnd.triscape.mxs (suggested: heisenbug) — Map/3D viewer data, not an image
+- vnd.vertifile.pvf (suggested: heisenbug) — Verified document file, not an image

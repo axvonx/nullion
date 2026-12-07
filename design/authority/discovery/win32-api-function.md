@@ -1,0 +1,11 @@
+# Authority discovery: win32-api-function (Name a Windows API function)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://source.winehq.org/WineAPI/kernel32.html: head 44/67, bank 44/122, 331 list items. WineHQ API reference listing all kernel32.dll exports (about 1,536 total). The same site has pages for other system DLLs, such as kernelbase.html.
+  - new to the bank (examples): VxDCall0, VxDCall1, VxDCall2, VxDCall3, VxDCall4, VxDCall5, VxDCall6, VxDCall7, VxDCall8, k32CharToOemA, k32CharToOemBuffA, k32OemToCharA, k32OemToCharBuffA, k32LoadStringA, k32wsprintfA, k32wvsprintfA, CommonUnimpStub, GetProcessDword, DosFileHandleToWin32Handle, Win32HandleToDosFileHandle
+- ★ candidate https://goma.googlesource.com/wine/+/refs/heads/work/dlls/kernel32/kernel32.spec: head 44/67, bank 47/122, 11 list items. Wine's kernel32.spec source table. Each line is one exported function name with its ordinal, calling convention and target; the matching dlls/<dll>/<dll>.spec f
+- · https://geoffchappell.com/studies/windows/win32/ntdll/api/index.htm: head 28/67, bank 44/122, 2733 list items. Master table of all 2,500+ NTDLL exports (native API: Nt/Zw/Rtl/Ldr and others), with documentation status and version history.
+- · https://mingw.googlesource.com/mingw-w64/+/4ade15926ba7512b2d53949225e94049b899a8d4/mingw-w64-crt/lib-common/ntdll.def.in: head 26/67, bank 43/122, 11 list items. mingw-w64 import-library .def file. It is a plain export list of ntdll.dll names, and the same lib-common folder has .def files for kernel32, user32, gdi32, adv
+- · https://learn.microsoft.com/windows/win32/apiindex/windows-api-list: head 1/67, bank 1/122, 313 list items. Microsoft's official Win32 API index. It is grouped by technology area and links to the reference pages for each function.
+- · https://msdn.microsoft.com/de-de/library/aa383688.aspx: head 0/67, bank 0/122, 42 list items. Legacy MSDN 'Functions in Alphabetical Order' page (2010). It is a flat A–Z list of documented Windows API functions and is easy to harvest.

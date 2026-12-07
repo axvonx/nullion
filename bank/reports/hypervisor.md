@@ -280,3 +280,28 @@ Bit Flip:
 | links | done | 27 |
 | precision | done | 21 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): SubVirt (SubVirt is a proof-of-concept VM-based rootkit, not a general hypervisor, though listed on the Hypervisor page; malware, not a hypervisor product.))
+
+- Accepted into their suggested tiers as (auto), no source names them (22): KQEMU, Blue Pill, CHARON, CP/CMS, Cooperative Linux, HP Integrity Virtual Machines, Oracle VM Server for SPARC, Microsoft Hyper-V Server, Microsoft Virtual Server 2005 R2, Oracle VM Server for x86, PR/SM, Parallels Server for Mac, Parallels Workstation Extreme, Proxmox VE, RTS Hypervisor, TRANGO Virtual Processors, VM/XA, Virtual PC 7 for Mac, Virtual Server 2005 R2, VirtualLogix VLX, Wind River Hypervisor, XenClient.
+- Folded into an existing answer as an alias (12): Connectix Virtual PC -> Windows Virtual PC, VM/CMS -> VM/370, VMware ESX Server 2.5.3 -> VMware ESXi, VMware ESX Server 3.0 -> VMware ESXi, VMware ESX Server 4.0 -> VMware ESXi, VMware ESXi 5.5 -> VMware ESXi, VMware Fusion 2.0 -> VMware Fusion, VMware Player 15.0 -> VMware Player, VMware Workstation 5.5 -> VMware Workstation, VMware Workstation 6.0 -> VMware Workstation, VMware Workstation 7.0 and 8.0 -> VMware Workstation, Virtual PC 2007 -> Windows Virtual PC.
+- Rejected to design/inbox-rejected/hypervisor.md: 3.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:21 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (5): Hyper-V Server 2008 R2 -> Hyper-V, Microsoft Hyper-V Server 2008 R2 -> Hyper-V, Microsoft Hyper-V Server 2012 R2 -> Hyper-V, Microsoft Hyper-V Server 2012 -> Hyper-V, Microsoft Hyper-V Server 2016 -> Hyper-V.
+- Rejected to design/inbox-rejected/hypervisor.md: 0.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:18 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): User Mode Linux, IBM CP-40, IBM M44/44X.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hypervisor.md: 0.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).

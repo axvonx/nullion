@@ -333,3 +333,21 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (48): Emacs Lisp bytecode, mruby, V8's Ignition, QuickJS, Hermes, Duktape, LLInt, Squeak, Racket BC, Pharo, Self, Smalltalk-80, Wasmer, WasmEdge, wasm3, wasmi, WAMR, uBPF, rbpf, Solana sBPF, Algorand AVM, TON Virtual Machine, Cairo VM, Java Card VM, Guile VM, Zing, Cog, wazero, eBPF for Windows, Pawn AMX, .NET nanoFramework, TADS VM, Apple SWEET16, Blackdown Java, CACAO, Portable.NET, Inferno, MSJVM, Nashorn, P-Code, Scheme 48, Spin interpreter, Sun CVM, TIMI, VMKit, Waba, XS, O-code machine.
+- Folded into an existing answer as an alias (4): HotSpot JVM -> HotSpot, .NET -> CLR, .NET Core -> CoreCLR, .NET Framework -> CLR.
+- Rejected to design/inbox-rejected/process-vm.md: 7.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:45 UTC (Sonnet; precision check 4/5; flagged (stayed in the Inbox): SWI-Prolog (SWI-Prolog is a Prolog system whose runtime uses a VM, but the name is mainly the language implementation. The source (a comparison of application virtualization) is weak evidence, and the scope favors naming the VM, not the language system. Reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (4): Squeak Cog, Azul Platform Prime, LibJS, UCSD Pascal P-machine.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/process-vm.md: 0.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).

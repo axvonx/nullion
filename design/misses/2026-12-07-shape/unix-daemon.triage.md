@@ -1,0 +1,80 @@
+# Missed-guess triage: unix-daemon.md (2026-12-07)
+
+## unix-daemon · Name a Unix daemon
+
+- ACTIVATION (×1): not an answer: Not a daemon; it is an uppercase heading or word, not a program name.
+- About Manpages (×1): not an answer: Website navigation text, not a daemon.
+- Converted to HTML: (×1): not an answer: Page text from a conversion notice, not a daemon.
+- DAEMON (×1): not an answer: The generic word for a background process, not a named daemon.
+- DESCRIPTION (×1): not an answer: A man page section heading, not a daemon.
+- Deutsch (×1): not an answer: Language selector text, not a daemon.
+- Documentation Home (×1): not an answer: Website navigation text, not a daemon.
+- English (×1): not an answer: Language selector text, not a daemon.
+- FTP (×1): **to the Inbox** (judge unsure) as FTP (npe): A protocol name; the matching daemon is ftpd, so a reviewer should decide whether the protocol name counts.
+- INTEGRATION WITH SYSTEMD (×1): not an answer: A section heading from a document, not a daemon.
+- JSTOR (×1): not an answer: An academic journal archive, not a daemon.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance boilerplate, not a daemon.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a daemon.
+- List of POSIX commands (×1): not an answer: A page title, not a daemon.
+- List of Unix daemons (×1): not an answer: A page title, not a single daemon.
+- MANPAGES (×1): not an answer: A site heading, not a daemon.
+- MANPAGES Skip Quicknav Index (×1): not an answer: Website navigation text, not a daemon.
+- NAME (×1): not an answer: A man page section heading, not a daemon.
+- NFS (×1): **to the Inbox** (judge unsure) as NFS (npe): A protocol name; the matching daemons are nfsd and rpc.nfsd, so a reviewer should decide.
+- NIS (×1): **to the Inbox** (judge unsure) as NIS (npe): A directory service name; the matching daemons are ypserv and ypbind, so a reviewer should decide.
+- NOTES (×1): not an answer: A man page section heading, not a daemon.
+- Name (×1): not an answer: A man page section heading, not a daemon.
+- Network Time Protocol (×1): **to the Inbox** (judge unsure) as Network Time Protocol (npe): A protocol name; the matching daemon is ntpd, so a reviewer should decide.
+- Next (×1): not an answer: Pagination navigation text, not a daemon.
+- ONC RPC (×1): **to the Inbox** (judge unsure) as ONC RPC (leak): An RPC protocol name; the related daemon is rpcbind or portmap, so a reviewer should decide.
+- PLACING DAEMON DATA (×1): not an answer: A phrase from page text, not a named daemon.
+- PORTING EXISTING DAEMONS (×1): not an answer: A phrase from page text, not a named daemon.
+- Previous (×1): not an answer: A navigation label, not a daemon.
+- SMTP (×1): not an answer: A protocol, not a named service program.
+- Scroll to navigation (×1): not an answer: Web page UI text, not a daemon.
+- Secure Shell (×1): not an answer: A protocol name; the daemon is sshd, not 'Secure Shell'.
+- Service Information (×1): not an answer: Generic phrase, not a daemon.
+- Skip Quicknav (×1): not an answer: Web page UI text, not a daemon.
+- Source file: (×1): not an answer: Page text label, not a daemon.
+- Source last updated: (×1): not an answer: Page text label, not a daemon.
+- Unix-like (×1): not an answer: A description of systems, not a daemon.
+- Web server (×1): not an answer: A generic category, not a named program.
+- X11 (×1): not an answer: A windowing system standard, not a daemon.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not a daemon.
+- autoconf (×1): not an answer: A build tool, not a daemon.
+- automake (×1): not an answer: A build tool, not a daemon.
+- biod [ 3 ] (×1): **to the Inbox** as biod (race): NFS block I/O daemon documented in biod(8), historically on BSD and SunOS.
+- crond [ 1 ] (×1): the model's name 'crond' is already in the bank: The cron scheduler daemon, named crond on many Linux distributions.
+- file systems (×1): not an answer: A generic concept, not a daemon.
+- file-hierarchy (×1): not an answer: A man page on filesystem layout (file-hierarchy(7)), not a daemon.
+- finger protocol (×1): not an answer: A protocol name; the daemon is fingerd, not the protocol.
+- ftpd [ 1 ] (×1): the model's name 'ftpd' is already in the bank: The FTP server daemon, documented in ftpd(8) on BSD and many other systems.
+- improve it (×1): not an answer: Wikipedia maintenance text, not a daemon.
+- inetd [ 4 ] (×1): the model's name 'inetd' is already in the bank: The internet superserver daemon, documented in inetd(8).
+- init [ 1 ] (×1): the model's name 'init' is already in the bank: PID 1 system manager, commonly counted as a daemon and documented in init(8).
+- job scheduler (×1): not an answer: A generic description of a role, not a named program.
+- language-indep link (×1): not an answer: Page text from a package or man page listing, not a daemon.
+- man pages section 1M (×1): not an answer: Man page section label, not a daemon.
+- more citations (×1): not an answer: Wikipedia interface text, not a daemon.
+- nfsd [ 3 ] (×1): the model's name 'nfsd' is already in the bank: nfsd is the NFS server daemon on Unix-like systems; the bracketed number is a citation marker.
+- package tracker (×1): not an answer: A generic description, not a named daemon.
+- raw man page (×1): not an answer: Man page view text, not a daemon.
+- sd-daemon (×1): not an answer: A systemd library API documented in sd-daemon(3), not a background service.
+- sd_listen_fds (×1): not an answer: A libsystemd function, not a daemon.
+- sd_notify (×1): not an answer: A libsystemd function, not a daemon.
+- systemctl (×1): not an answer: A control utility for systemd, not a daemon.
+- systemd 263~rc2-1 (×1): the model's name 'systemd' is already in the bank: systemd is the init and service-manager daemon (PID 1); the version string is package noise.
+- systemd-journald.service (×1): the model's name 'systemd-journald' is already in the bank: systemd-journald is the logging daemon; the .service suffix is the unit name.
+- systemd.device (×1): not an answer: A man page on device unit configuration, not a service program.
+- systemd.exec (×1): not an answer: A man page on unit execution settings, not a daemon.
+- systemd.path (×1): not an answer: A man page on path unit configuration, not a daemon.
+- systemd.service (×1): not an answer: A man page describing the unit file format, not a service program.
+- systemd.socket (×1): not an answer: A man page on socket unit configuration, not a daemon.
+- systemd.special (×1): not an answer: A man page on special unit targets, not a daemon.
+- systemd.timer (×1): not an answer: A man page on timer unit configuration, not a daemon.
+- systemd.unit (×1): not an answer: A man page on common unit configuration, not a daemon.
+- talk page (×1): not an answer: Wikipedia interface text, not a daemon.
+- testing 262.2-1 (×1): not an answer: A Debian suite name with a package version, not a daemon.
+- trixie 257.13-1~deb13u1 (×1): not an answer: A Debian release name with a package version, not a daemon.
+- unstable (×1): not an answer: A Debian suite name, not a daemon.
+- unstable 263~rc2-1 (×1): not an answer: This is a Debian suite name plus a package version string, not the name of any background service program.

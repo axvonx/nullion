@@ -1,0 +1,113 @@
+--- gemini call, 15s, exit 0, prompt 1562 chars, stdout 4057 chars
+r manufacturer, not a port or connector."},
+  {"guess": "DDR-SDRAM", "member": false, "name": "DDR-SDRAM", "tier": null, "why": "A memory standard; internal bus/memory slots are excluded."},
+  {"guess": "DIN 1.0/2.3", "member": false, "name": "DIN 1.0/2.3", "tier": null, "why": "A miniature RF/broadcast coaxial connector rather than a standard computer port."},
+  {"guess": "DMS-59 LFH", "member": true, "name": "DMS-59", "tier": "race", "why": "A 59-pin graphics card connector (based on Molex LFH) used to drive two monitors from one port."},
+  {"guess": "DVI-I/DVI-D", "member": true, "name": "DVI", "tier": "npe", "why": "Digital Visual Interface variants commonly used for computer video output."},
+  {"guess": "Decompilation on Steroids", "member": false, "name": "Decompilation on Steroids", "tier": null, "why": "An article title, not a port or connector."},
+  {"guess": "Dick Perron's pages", "member": false, "name": "Dick Perron's pages", "tier": null, "why": "A website name, not a port or connector."},
+  {"guess": "Discuss", "member": false, "name": "Discuss", "tier": null, "why": "A website navigation label, not a port or connector."},
+  {"guess": "Downloads Software Essentials", "member": false, "name": "Downloads Software Essentials", "tier": null, "why": "A website section title, not a port or connector."},
+  {"guess": "Drivers", "member": false, "name": "Drivers", "tier": null, "why": "Device driver software (or a website link), not a physical port or connector."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1573 chars, stdout 4476 chars
+is a personal computer, not a port or connector."},
+  {"guess": "IBM RISC", "member": false, "name": "IBM RISC", "tier": "", "why": "This refers to an IBM computer architecture/system, not a port or connector."},
+  {"guess": "Joakim Ogren's hardware book", "member": false, "name": "Joakim Ogren's hardware book", "tier": "", "why": "This is a reference to a book, not a computer port or connector."},
+  {"guess": "Join TechSpot Elite", "member": false, "name": "Join TechSpot Elite", "tier": "", "why": "This is a website membership prompt, not a computer port or connector."},
+  {"guess": "LEMO 00", "member": true, "name": "LEMO 00", "tier": "heisenbug", "why": "LEMO 00 is a specific series of miniature push-pull circular coaxial and multipole connectors."},
+  {"guess": "MIL-DTL-24308", "member": true, "name": "MIL-DTL-24308", "tier": "heisenbug", "why": "MIL-DTL-24308 is the military specification for D-subminiature rack-and-panel connectors."},
+  {"guess": "MIL-SPEC", "member": false, "name": "MIL-SPEC", "tier": "", "why": "MIL-SPEC is a generic term for military specifications rather than a specific named port or connector."},
+  {"guess": "Mac SCSI port", "member": false, "name": "Mac SCSI port", "tier": "", "why": "This is a generic description of a SCSI port on a Mac rather than a distinct named connector standard."},
+  {"guess": "Mac ports", "member": false, "name": "Mac ports", "tier": "", "why": "This is a generic plural phrase, not a specific named port or connector."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1363 chars, stdout 4244 chars
+name": "Reviews Outstanding", "tier": "off-by-one", "why": "Reviews Outstanding is web UI text, not a port or connector."},
+  {"guess": "Ryzen", "member": false, "name": "Ryzen", "tier": "off-by-one", "why": "Ryzen is an AMD processor brand, not a port or connector."},
+  {"guess": "SMPTE 259M", "member": false, "name": "SMPTE 259M", "tier": "off-by-one", "why": "SMPTE 259M is a serial digital video signal standard rather than a physical port or connector."},
+  {"guess": "SMPTE 274M", "member": false, "name": "SMPTE 274M", "tier": "off-by-one", "why": "SMPTE 274M is a high-definition video signal standard rather than a physical port or connector."},
+  {"guess": "Search A search icon", "member": false, "name": "Search A search icon", "tier": "off-by-one", "why": "Search A search icon is web UI alt text, not a port or connector."},
+  {"guess": "Sign up for free", "member": false, "name": "Sign up for free", "tier": "off-by-one", "why": "Sign up for free is web UI text, not a port or connector."},
+  {"guess": "Software Essentials", "member": false, "name": "Software Essentials", "tier": "off-by-one", "why": "Software Essentials is web UI text, not a port or connector."},
+  {"guess": "TI-99/4A", "member": false, "name": "TI-99/4A", "tier": "off-by-one", "why": "The TI-99/4A is a home computer, not a port or connector."},
+  {"guess": "Tech DB", "member": false, "name": "Tech DB", "tier": "off-by-one", "why": "Tech DB is a website or database label, not a port or connector."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1591 chars, stdout 4293 chars
+h iPad Model to Get?", "member": false, "name": "Which iPad Model to Get?", "tier": "", "why": "Article title, not a physical computer port or connector."},
+  {"guess": "YP B P R", "member": false, "name": "YP B P R", "tier": "", "why": "Component video color-space signal (YPbPr), not a physical connector."},
+  {"guess": "adding citations to reliable sources", "member": false, "name": "adding citations to reliable sources", "tier": "", "why": "Wikipedia editing notice text, not a physical computer port or connector."},
+  {"guess": "advertising opportunities", "member": false, "name": "advertising opportunities", "tier": "", "why": "Website footer text, not a physical computer port or connector."},
+  {"guess": "audio speakers", "member": false, "name": "audio speakers", "tier": "", "why": "Output peripheral devices, not a physical computer port or connector."},
+  {"guess": "big ugly dongle", "member": false, "name": "big ugly dongle", "tier": "", "why": "Informal joke phrase, not a named computer port or connector."},
+  {"guess": "books", "member": false, "name": "books", "tier": "", "why": "Not a physical computer port or connector."},
+  {"guess": "breakout connector", "member": false, "name": "breakout connector", "tier": "", "why": "Generic term for a multi-lead adapter, not a specific named port or connector."},
+  {"guess": "broadcast video", "member": false, "name": "broadcast video", "tier": "", "why": "Video domain/format, not a physical computer port or connector."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1513 chars, stdout 4020 chars
+ {"guess": "data signals", "member": false, "name": "data signals", "tier": "", "why": "Electrical signals, not a physical port or connector."},
+  {"guess": "dial-up internet access", "member": false, "name": "dial-up internet access", "tier": "", "why": "An internet access service, not a physical port or connector."},
+  {"guess": "differential voltages", "member": false, "name": "differential voltages", "tier": "", "why": "An electrical signaling technique, not a physical port or connector."},
+  {"guess": "download", "member": false, "name": "download", "tier": "", "why": "A data transfer action, not a physical port or connector."},
+  {"guess": "electrical connector", "member": false, "name": "electrical connector", "tier": "", "why": "A generic class of hardware, not a specific named port or connector."},
+  {"guess": "electrical connectors", "member": false, "name": "electrical connectors", "tier": "", "why": "A generic class of hardware, not a specific named port or connector."},
+  {"guess": "electromagnetic interference", "member": false, "name": "electromagnetic interference", "tier": "", "why": "A physical phenomenon, not a physical port or connector."},
+  {"guess": "fault tolerance", "member": false, "name": "fault tolerance", "tier": "", "why": "A system reliability property, not a physical port or connector."},
+  {"guess": "game consoles", "member": false, "name": "game consoles", "tier": "", "why": "Gaming hardware devices, not physical ports or connectors."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1473 chars, stdout 4308 chars
+"why": "This describes a chipset rather than a physical port or connector."},
+  {"guess": "matrix", "member": false, "name": "matrix", "tier": "", "why": "A matrix is not a physical computer port or connector."},
+  {"guess": "microwave towers", "member": false, "name": "microwave towers", "tier": "", "why": "Microwave towers are wireless telecommunications infrastructure, not computer ports or connectors."},
+  {"guess": "modem", "member": false, "name": "modem", "tier": "", "why": "A modem is a networking device, not a physical port or connector."},
+  {"guess": "more citations", "member": false, "name": "more citations", "tier": "", "why": "This is Wikipedia maintenance template text, not a computer port or connector."},
+  {"guess": "multi-track recording", "member": false, "name": "multi-track recording", "tier": "", "why": "Multi-track recording is an audio production technique, not a port or connector."},
+  {"guess": "multitrack recording", "member": false, "name": "multitrack recording", "tier": "", "why": "Multitrack recording is an audio production technique, not a port or connector."},
+  {"guess": "network equipment", "member": false, "name": "network equipment", "tier": "", "why": "Network equipment is a general category of hardware, not a specific port or connector."},
+  {"guess": "network interface cards", "member": false, "name": "network interface cards", "tier": "", "why": "Network interface cards are expansion adapters, not physical ports or connectors."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1483 chars, stdout 3889 chars
+ false, "name": "rotary", "tier": "off-by-one", "why": "Not a named computer port or connector."},
+  {"guess": "satellite", "member": false, "name": "satellite", "tier": "off-by-one", "why": "Not a computer port or connector."},
+  {"guess": "scholar", "member": false, "name": "scholar", "tier": "off-by-one", "why": "Not a computer port or connector."},
+  {"guess": "serial", "member": true, "name": "Serial port", "tier": "npe", "why": "A classic physical communication port (such as RS-232) found on computers."},
+  {"guess": "signal", "member": false, "name": "signal", "tier": "off-by-one", "why": "Not a computer port or connector."},
+  {"guess": "single-board computers", "member": false, "name": "single-board computers", "tier": "off-by-one", "why": "A class of computer, not a port or connector."},
+  {"guess": "solid state drives", "member": false, "name": "solid state drives", "tier": "off-by-one", "why": "A storage device, not a port or connector."},
+  {"guess": "sound cards", "member": false, "name": "sound cards", "tier": "off-by-one", "why": "An expansion card, not a port or connector."},
+  {"guess": "st0{fill-rule:evenodd;clip-rule:evenodd;}", "member": false, "name": "st0{fill-rule:evenodd;clip-rule:evenodd;}", "tier": "off-by-one", "why": "A CSS/SVG style rule, not a computer port or connector."},
+  {"guess": "stereophonic sound", "member": false, "name": "stereophonic sound", "tier": "off-by-one", "why": "An audio reproduction format, not a port or connector."}
+]
+```
+
+
+--- gemini call, 7s, exit 0, prompt 1203 chars, stdout 1488 chars
+```json
+[
+  {"guess": "surround sound", "member": false, "name": "surround sound", "tier": "off-by-one", "why": "Surround sound is an audio reproduction system/format, not a physical computer port or connector."},
+  {"guess": "talk page", "member": false, "name": "talk page", "tier": "off-by-one", "why": "A talk page is a wiki discussion page, not a computer port or connector."},
+  {"guess": "television", "member": false, "name": "television", "tier": "off-by-one", "why": "A television is a display/broadcast device, not a computer port or connector."},
+  {"guess": "the CPU", "member": false, "name": "the CPU", "tier": "off-by-one", "why": "The CPU is a processor component, not a physical port or connector."},
+  {"guess": "the rest of my site", "member": false, "name": "the rest of my site", "tier": "off-by-one", "why": "This is a phrase, not a computer port or connector."},
+  {"guess": "through hole plated", "member": false, "name": "through hole plated", "tier": "off-by-one", "why": "Plated through-hole is a PCB manufacturing technique rather than a named computer port or connector."},
+  {"guess": "uninterruptible power supply", "member": false, "name": "uninterruptible power supply", "tier": "off-by-one", "why": "An uninterruptible power supply (UPS) is a backup power device, not a port or connector."},
+  {"guess": "you can trust", "member": false, "name": "you can trust", "tier": "off-by-one", "why": "This is a phrase, not a computer port or connector."}
+]
+```
+
+

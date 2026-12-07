@@ -1,23 +1,19 @@
 [
  {
-  "name": "Crab Grab",
+  "name": "Green House",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "20Q",
-  "aliases": [
-   "20 Questions",
-   "Twenty Q",
-   "20Q game"
-  ],
-  "tier": "Race condition"
+  "name": "Tonies",
+  "aliases": [],
+  "tier": "Memory leak"
  },
  {
-  "name": "LeapPad",
+  "name": "Giga Pet",
   "aliases": [
-   "LeapPad Explorer",
-   "LeapFrog LeapPad"
+   "Giga Pets",
+   "Tiger Giga Pet"
   ],
   "tier": "Memory leak"
  },
@@ -39,24 +35,27 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "Speak & Read",
-  "aliases": [
-   "Speak and Read"
-  ],
-  "tier": "Race condition"
- },
- {
-  "name": "Electronic Quarterback",
+  "name": "Roboboa",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Rain Shower",
+  "name": "Donkey Kong Circus",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "LeapFrog Tag",
+  "name": "Sifteo Cubes",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Judge",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "My Friend Cayla",
   "aliases": [],
   "tier": "Race condition"
  },
@@ -69,57 +68,50 @@
   "tier": "Null pointer exception"
  },
  {
-  "name": "Watchimals",
+  "name": "Donkey Kong II",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Teen Talk Barbie",
+  "name": "Nintendo Mini Classics",
   "aliases": [],
-  "tier": "Race condition"
+  "tier": "Heisenbug"
  },
  {
-  "name": "Vermin",
+  "name": "Speak & Read",
   "aliases": [
-   "The Exterminator"
+   "Speak and Read"
   ],
-  "tier": "Heisenbug"
+  "tier": "Race condition"
  },
  {
-  "name": "Safebuster",
+  "name": "Astro Wars",
   "aliases": [],
   "tier": "Heisenbug"
  },
  {
-  "name": "Pixter",
+  "name": "Donkey Kong Hockey",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Tandy-12",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Gold Cliff",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Skannerz",
   "aliases": [],
   "tier": "Race condition"
  },
  {
-  "name": "Pleo",
+  "name": "Poo-Chi",
   "aliases": [],
   "tier": "Memory leak"
- },
- {
-  "name": "Dungeons & Dragons Computer Fantasy Game",
-  "aliases": [],
-  "tier": "Race condition"
- },
- {
-  "name": "R-Zone",
-  "aliases": [],
-  "tier": "Heisenbug"
- },
- {
-  "name": "AIBO",
-  "aliases": [
-   "ERS-7"
-  ],
-  "tier": "Memory leak"
- },
- {
-  "name": "Roboreptile",
-  "aliases": [],
-  "tier": "Race condition"
  }
 ]

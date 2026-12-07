@@ -1,0 +1,106 @@
+# Missed-guess triage: markup-language.md (2026-12-07)
+
+## markup-language · Name a markup language
+
+- **bold text** (×1): not an answer: This is formatting example text, not a named markup language.
+- //italic text// (×1): not an answer: This is formatting example text, not a named markup language.
+- < b > bold text < / b > (×1): not an answer: This is an HTML-like snippet, not a named language.
+- ASCII Art (×1): not an answer: ASCII art is a visual art form, not a markup language.
+- AST 2.0 (×1): **to the Inbox** (judge unsure) as AST 2.0 (heisenbug): I cannot identify a markup language by this name, so it needs review.
+- Annotation Ranges (×1): not an answer: This reads as a documentation topic heading, not a language name.
+- Artistic License (×1): not an answer: This is a software license, not a markup language.
+- Blocks & Attributes (×1): not an answer: This reads as a documentation topic heading, not a language name.
+- CC BY-SA (×1): not an answer: This is a Creative Commons license, not a markup language.
+- Character Language (×1): not an answer: This is a generic phrase, not a named markup language.
+- Coming from Markdown (×1): not an answer: This is a documentation heading, not a language name.
+- Command line and lint (×1): not an answer: This is a documentation heading, not a language name.
+- Comment Classification (×1): not an answer: This is a generic topic phrase, not a markup language.
+- Compare Implementations (×1): not an answer: This is a documentation heading, not a language name.
+- Comparison Methodology (×1): not an answer: This is a documentation heading, not a language name.
+- Console browsers (×1): not an answer: This refers to a category of software, not a markup language.
+- Container Ownership (×1): not an answer: This is a generic topic phrase, not a markup language.
+- Content Profiles (×1): not an answer: This is a generic topic phrase, not a markup language.
+- Description lists (×1): not an answer: This is a markup feature, not a named language.
+- Diagrams & Charts (×1): not an answer: This is a documentation heading, not a language name.
+- Divergence from Djot (×1): not an answer: This is a documentation heading, not a language name.
+- Divs and admonitions (×1): not an answer: This is a markup feature, not a named language.
+- Emacs Lisp (×1): not an answer: Emacs Lisp is a programming language, not a markup language.
+- Extension Contract (×1): not an answer: This is a generic topic phrase, not a markup language.
+- Extensions and tabs (×1): not an answer: This is a documentation heading, not a language name.
+- Extreme minimalism (×1): not an answer: A design philosophy, not a markup language.
+- Feature Design Notes (×1): not an answer: A generic document title, not a named markup language.
+- File Inclusion Rules (×1): not an answer: A generic phrase about file handling, not a markup language.
+- Format Conversion (×1): not an answer: A generic process description, not a markup language.
+- Geographic information (×1): not an answer: A topic phrase that does not name a language; the matching language would be GML, which is not named here.
+- Google Code (×1): not an answer: Google's code-hosting service, not a markup language.
+- HTML Import Contract (×1): not an answer: A generic phrase about an HTML feature, not a separate markup language.
+- Implementing Carve (×1): not an answer: Not a markup language.
+- Language Code (×1): not an answer: A generic term, not a named markup language.
+- Leaf Extension Line (×1): not an answer: Not a named markup language.
+- Lists and task items (×1): not an answer: A description of markup features, not a named language.
+- Man page (×1): not an answer: A document type; the underlying markup is roff, which is not named here.
+- Markdown Extra (×1): **to the Inbox** as Markdown Extra (leak): PHP Markdown Extra is a documented extended dialect of Markdown.
+- Markup language (×1): not an answer: The category itself, not a named instance.
+- Nested Braced Emphasis (×1): **to the Inbox** (judge unsure) as Nested Braced Emphasis (heisenbug): I do not recognise this as a named markup language and cannot verify it.
+- Page description (×1): not an answer: A generic category; named page description languages such as PostScript are not markup.
+- Parsed Document JSON (×1): not an answer: JSON is a data format, not markup, and this is not a named language.
+- Personal knowledge base (×1): not an answer: A generic concept, not a markup language.
+- Processor options (×1): not an answer: A generic phrase, not a markup language.
+- Public Domain (×1): not an answer: A copyright status, not a markup language.
+- Python documentation (×1): not an answer: Documentation for a programming language, not a markup language.
+- Qt Help (×1): not an answer: A documentation framework from Qt; it is not a markup language.
+- Reversible Tree Patches (×1): not an answer: Not a markup language.
+- Revision Metadata (×1): not an answer: A generic phrase, not a named markup language.
+- Source Locations (×1): not an answer: A generic compiler concept, not a markup language.
+- Specification History (×1): not an answer: A documentation section heading, not a markup language.
+- Static Output Recipes (×1): not an answer: A phrase about build output, not a markup language.
+- Supported CLI Paths (×1): not an answer: A command-line phrase, not a markup language.
+- Syntax Edge Cases (×1): not an answer: A generic phrase about syntax, not a named markup language.
+- Table Preservation (×1): not an answer: A feature phrase, not a markup language.
+- Tables and captions (×1): not an answer: A markup feature, not a named language.
+- Technical Rationale (×1): not an answer: A document heading, not a markup language.
+- The AST 2.0 tree (×1): not an answer: A data structure, not a markup language.
+- Three-way Tree Merge (×1): not an answer: A version-control operation, not a markup language.
+- Upgrade from 0.1 (×1): not an answer: A release-notes heading, not a markup language.
+- Upgrading from 0.1 (×1): not an answer: A release-notes heading, not a markup language.
+- User interface (×1): not an answer: A general concept, not a markup language.
+- Vector graphics (×1): not an answer: A graphics concept, not a named markup language.
+- Versioning & Changelog (×1): not an answer: A documentation heading, not a markup language.
+- What's new in 0.2 (×1): not an answer: A release-notes heading, not a markup language.
+- Write an Extension (×1): not an answer: A how-to heading, not a markup language.
+- __bold text__ (×1): not an answer: Sample page text, not a markup language.
+- ad hoc (×1): not an answer: A common phrase, not a markup language.
+- adding missing information (×1): not an answer: A generic phrase, not a markup language.
+- application (×1): not an answer: A general term, not a markup language.
+- as of? (×1): not an answer: A question fragment, not a markup language.
+- clarification needed (×1): not an answer: A review note, not a markup language.
+- definition needed (×1): not an answer: A review note, not a markup language.
+- description/definition list (×1): not an answer: A markup construct in some formats, not a named markup language.
+- document (×1): not an answer: A generic word, not a markup language.
+- document markup language (×1): not an answer: A generic category, not a named markup language.
+- document markup languages (×1): not an answer: A generic plural category, not a named language.
+- document type definition (×1): not an answer: DTD is a schema declaration language that describes markup, not a markup language itself.
+- file format (×1): not an answer: A generic concept, not a named language.
+- http://example.com (×1): not an answer: A URL, not a language.
+- hypertext (×1): not an answer: A generic concept, not a named language.
+- improve it (×1): not an answer: Not a language name.
+- inline citations (×1): not an answer: A Wikipedia-style editorial concept, not a language.
+- lightweight markup languages (×1): not an answer: A generic plural category, not a single named language.
+- linguistic (×1): not an answer: An adjective, not a named language.
+- literary (×1): not an answer: An adjective, not a named language.
+- markup language (×1): not an answer: Restates the prompt's category without naming a specific language.
+- markup languages (×1): not an answer: Restates the prompt's category without naming a specific language.
+- meta-language (×1): not an answer: A generic concept, not a named markup language.
+- metalanguage (×1): not an answer: A generic concept, not a named markup language.
+- monospace text (×1): not an answer: A font style, not a language.
+- original research (×1): not an answer: Wikipedia policy text, not a language.
+- plain text (×1): not an answer: The format the prompt describes, not a markup language.
+- scripting (×1): not an answer: A generic activity, not a named language.
+- technical documents (×1): not an answer: A generic category of documents, not a language.
+- text box (×1): not an answer: A UI element, not a language.
+- text editor (×1): not an answer: A software category, not a language.
+- vector graphics (×1): not an answer: A graphics concept, not a markup language.
+- vector image format (×1): not an answer: A generic category of file formats, not a markup language.
+- … [ Text ][] … [ Text ] (×1): not an answer: Wiki link syntax pasted as page text, not a language name.
+- … [Text] … [ Text ] (×1): not an answer: This is placeholder page text with brackets, not the name of any markup language.
+- … anchor:id … xref:id (×1): not an answer: These are inline reference syntax fragments from AsciiDoc, not a named markup language.

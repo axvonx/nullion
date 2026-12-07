@@ -155,3 +155,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Polynomial Karatsuba -> Karatsuba.
 - Rejected to design/inbox-rejected/multiplication-algorithm.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Trachtenberg system.
+- Folded into an existing answer as an alias (1): Schoolbook long multiplication -> long multiplication.
+- Rejected to design/inbox-rejected/multiplication-algorithm.md: 5.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): Number-theoretic transform (A transform used inside multiplication (e.g. Schönhage–Strassen), not itself a multiplication algorithm; it is a DFT over a ring. Listed on the Multiplication algorithm page as a component.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Preparata–Sarwate algorithm, Shift-and-add algorithm, Prosthaphaeresis, Schönhage–Strassen, grid method.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/multiplication-algorithm.md: 22.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,343 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## map-software · Name a map app or GIS program
+- 2GIS / Urbi · ×1
+- 3D landmarks · ×1
+- AJAX · ×1
+- AMP · ×1
+- API available · ×1
+- ARC Macro Language · ×1
+- Abu Dhabi · ×1
+- Address Point · ×1
+- Advertising · ×1
+- AfriGIS Maps · ×1
+- Afrikaans · ×1
+- Alphabet · ×1
+- Alphabet Google Maps · ×1
+- Altair Guide · ×1
+- Android · ×1
+- Apple · ×1
+- Apple Maps [ 26 ] · ×1
+- ArangoDB · ×1
+- ArcGIS Engine · ×1
+- ArcGIS Urban · ×1
+- ArcGIS extension · ×1
+- Archived · ×1
+- Army Corps of Engineers · ×1
+- Asturias · ×1
+- AutoCAD · ×1
+- AutoNavi · ×1
+- Autodesk · ×1
+- Availability · ×1
+- Azerbaijan · ×1
+- Azure Maps API · ×1
+- BSD · ×1
+- Baato Maps · ×1
+- Backend · ×1
+- Bahasa Melayu · ×1
+- Bahrain · ×1
+- Bahrain Locator · ×1
+- Balad [ 3 ] [ 4 ] [ 5 ] · ×1
+- Bentley Systems · ×1
+- Bing · ×1
+- Blom · ×1
+- Blue Marble Geographics · ×1
+- Boeing's Spatial Query Server · ×1
+- Bureau of Land Management · ×1
+- C# · ×1
+- CIETmap · ×1
+- CSW · ×1
+- Cadcorp · ×1
+- Caliper · ×1
+- Caliper Corporation · ×1
+- Canadian Geographic Information System · ×1
+- CarPlay · ×1
+- CartoDB · ×1
+- Cartopedia · ×1
+- Clark University · ×1
+- Comparison of geographic information systems software · ×1
+- Conform · ×1
+- Craigslist · ×1
+- Crime concentration · ×1
+- Crnogorski · ×1
+- Crop to print · ×1
+- DBMS · ×1
+- DPS Map · ×1
+- DaaS · ×1
+- Data · ×1
+- Daum · ×1
+- Daum Map · ×1
+- DeLorme · ×1
+- Deutsch · ×1
+- Dialogue-Assisted Visual Environment for Geoinformation · ×1
+- Digimap · ×1
+- Digital Cadastral DataBase · ×1
+- DigitalGlobe · ×1
+- Directions · ×1
+- Dragon/ips · ×1
+- Dubai Municipality · ×1
+- ECW · ×1
+- EagleView Technologies · ×1
+- Ecosystem Management Decision Support · ×1
+- English · ×1
+- Eniro.se · ×1
+- Entity · ×1
+- Esperanto · ×1
+- Esri · ×1
+- Esri software · ×1
+- Estonian Land Board · ×1
+- FES · ×1
+- FME Cloud · ×1
+- FME Cloud [ 21 ] · ×1
+- Feature · ×1
+- Fish & Wildlife Service · ×1
+- Fosm.org · ×1
+- Foursquare · ×1
+- Free GIS software · ×1
+- Free software · ×1
+- Freedom of Information Act · ×1
+- French territory · ×1
+- Frysk · ×1
+- GIS · ×1
+- GIS Live DVD · ×1
+- GIS for Dummies · ×1
+- GIS software · ×1
+- GIS software companies · ×1
+- GPS integration · ×1
+- GameSim · ×1
+- GeaBios · ×1
+- GeoBase · ×1
+- GeoMOLG · ×1
+- GeoMedia WebMap · ×1
+- GeoNames · ×1
+- GeoRSS · ×1
+- GeoSTAC · ×1
+- GeoTime · ×1
+- Geographic information system · ×1
+- Geographic information system software · ×1
+- Geoserver map portal · ×1
+- Geosoft · ×1
+- Geospatial · ×1
+- Geosrbija · ×1
+- GfK GeoMarketing · ×1
+- Global Forest · ×1
+- GoMap.Az · ×1
+- Golden Software · ×1
+- Google Earth Plugin · ×1
+- Google Earth#Google_Earth_Engine · ×1
+- Google Maps JavaScript API version 3 [ 22 ] · ×1
+- Google Maps [ 27 ] · ×1
+- Google+ · ×1
+- Green Kenue · ×1
+- Gàidhlig · ×1
+- HERE · ×1
+- HTML5 · ×1
+- HTTP server · ×1
+- Here · ×1
+- Here Here WeGo · ×1
+- Here Maps · ×1
+- Here Maps JavaScript API version [ 23 ] · ×1
+- Here Maps [ 28 ] · ×1
+- Hitta.se · ×1
+- Howard T. Fisher · ×1
+- ICEBlock · ×1
+- INSPIRE Geoportal · ×1
+- ISRO · ×1
+- Ido · ×1
+- Ina-Geoportal · ×1
+- Informix · ×1
+- Interactive Scenario Builder · ×1
+- Intergraph · ×1
+- Intermap · ×1
+- Internet · ×1
+- JAXA · ×1
+- Java · ×1
+- JavaScript · ×1
+- KML · ×1
+- Kalypso · ×1
+- Kongsberg Gallium Ltd · ×1
+- Kreyòl ayisyen · ×1
+- Kuwait · ×1
+- Lagos State · ×1
+- Land allocation decision support system · ×1
+- Landviewer · ×1
+- Leica Photogrammetry Suite · ×1
+- Libre Map Project · ×1
+- License · ×1
+- Linux · ×1
+- Location · ×1
+- Longdo Map · ×1
+- Lëtzebuergesch · ×1
+- MS-DOS · ×1
+- Mac OS X · ×1
+- Mail.Ru · ×1
+- Map types · ×1
+- Map zoom · ×1
+- MapBasic · ×1
+- MapFan · ×1
+- MapQuest Maps · ×1
+- Mapcreator · ×1
+- Mappls · ×1
+- Maps Blog · ×1
+- MapsLore · ×1
+- Maptitude Online · ×1
+- MetaCarta · ×1
+- MicroStation · ×1
+- Microsoft · ×1
+- Microsoft Bing Geocode Dataflow API [ 24 ] · ×1
+- Microsoft Bing Maps [ 30 ] · ×1
+- Microsoft SQL Server · ×1
+- Microsoft Windows · ×1
+- MinView · ×1
+- Ministry of Water · ×1
+- Mobile · ×1
+- Molly Burhans · ×1
+- Monaco · ×1
+- MySQL · ×1
+- NASA · ×1
+- NAVTEQ · ×1
+- NOSTRA Map · ×1
+- NZGB Gazetteer · ×1
+- Name · ×1
+- National mapping agency · ×1
+- Naver · ×1
+- Naver Maps · ×1
+- Navicom · ×1
+- Navteq · ×1
+- Nederlands · ×1
+- Notes · ×1
+- ODbL · ×1
+- OS Maps · ×1
+- Oman · ×1
+- OneMap · ×1
+- Open Geospatial Consortium · ×1
+- Open Source Geospatial Foundation · ×1
+- Open source · ×1
+- OpenStreetMap Mapbox · ×1
+- OpenStreetMap [ 29 ] · ×1
+- Ordnance Survey · ×1
+- OrientDB · ×1
+- Other · ×1
+- Other languages · ×1
+- Output · ×1
+- Overpass · ×1
+- PaaS · ×1
+- Palestine · ×1
+- Personalization · ×1
+- PostgreSQL · ×1
+- Print option · ×1
+- Printing · ×1
+- Proprietary · ×1
+- Python · ×1
+- Qatar · ×1
+- RegioGraph · ×1
+- Roadtrippers · ×1
+- Rosreestr · ×1
+- SAGA GIS [8] · ×1
+- SAP HANA · ×1
+- SK Telecom · ×1
+- SLD · ×1
+- SQL · ×1
+- SQLite · ×1
+- SaaS · ×1
+- Save maps · ×1
+- Scale to print · ×1
+- Searching · ×1
+- Sedris · ×1
+- Send to device · ×1
+- SensorThings API · ×1
+- SensorUp · ×1
+- Seznam · ×1
+- Seznam Mapy.com · ×1
+- Seznam.cz · ×1
+- Shapefiles · ×1
+- Shareable maps · ×1
+- Site Recorder · ×1
+- Skyviews · ×1
+- Sogou · ×1
+- Sogou Map by Sogou · ×1
+- Solaris · ×1
+- Spatial database · ×1
+- Spatial join · ×1
+- Stadia Maps · ×1
+- SuperMap Inc · ×1
+- Swisstopo · ×1
+- T Map by SK Telecom · ×1
+- Tactician Corporation · ×1
+- Tagalog · ×1
+- Tele Atlas · ×1
+- Teradata · ×1
+- TerraServer-USA · ×1
+- Tesla · ×1
+- The National Map · ×1
+- This list may not reflect recent changes · ×1
+- Thunderforest Maps · ×1
+- Tiếng Việt · ×1
+- TomTom Bing Maps · ×1
+- TransModeler · ×1
+- TripAdvisor · ×1
+- Types of map · ×1
+- Türkçe · ×1
+- U.S. Army Corps of Engineers · ×1
+- US Census · ×1
+- US Census Geocoder [ 25 ] · ×1
+- United States · ×1
+- United States Geological Survey · ×1
+- University of Michigan · ×1
+- University of Minnesota · ×1
+- University of Washington · ×1
+- Unix · ×1
+- Urbi · ×1
+- User created · ×1
+- Vector overlay · ×1
+- Vietbando Maps · ×1
+- Vinalo Maps · ×1
+- WCS · ×1
+- WFS · ×1
+- WMC · ×1
+- WMS · ×1
+- WalOnMap · ×1
+- Walla! · ×1
+- Walla! Maps · ×1
+- Wayback Machine · ×1
+- Weather · ×1
+- Web Map Service · ×1
+- Web Map Tile Service · ×1
+- Web Processing Service · ×1
+- Whereis · ×1
+- Whitebox GAT · ×1
+- Wi-fi location · ×1
+- Wikipedia · ×1
+- Windows · ×1
+- Windows Maps · ×1
+- World Bank · ×1
+- World Wide Web · ×1
+- Yahoo! Japan · ×1
+- Yahoo! Japan Maps · ×1
+- Yandex · ×1
+- Yelp · ×1
+- Yes · ×1
+- Zazaki · ×1
+- català · ×1
+- dansk · ×1
+- drawing · ×1
+- eesti · ×1
+- español · ×1
+- euskara · ×1
+- galego · ×1
+- gvSIG Desktop · ×1
+- iOS · ×1
+- iPhoto · ×1
+- kurdî · ×1
+- magyar · ×1
+- norsk · ×1
+- occitan · ×1
+- polski · ×1
+- română · ×1
+- sardu · ×1
+- shqip · ×1
+- srpski · ×1
+- suomi · ×1
+- svenska · ×1
+- tiles · ×1
+- čeština · ×1

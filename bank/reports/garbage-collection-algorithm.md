@@ -76,3 +76,20 @@ In the bank file but not scored: none
 
 ### Added, by tier
 
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Appel-Ellis-Li real-time concurrent collection, Baker's real-time copying collection, Bartlett's mostly-copying collection, Goldberg's tagless garbage collection, One-bit reference counting.
+- Folded into an existing answer as an alias (1): Treadmill garbage collection -> Baker's algorithm.
+- Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:51 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/garbage-collection-algorithm.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

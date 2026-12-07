@@ -1,0 +1,528 @@
+# Missed-guess triage: unix-shell.md (2026-12-07)
+
+## unix-shell · Name a Unix shell
+
+- Hamilton C shell (×1): **in the Inbox only: still rejected in play until promoted**
+- #Alternative shells (×1): not an answer: A section-heading phrase, not the name of any shell.
+- #Configuration files (×1): not an answer: A topic label, not a shell.
+- #POSIX compliant (×1): not an answer: A property description, not a named shell.
+- $ENV (×1): not an answer: A shell environment variable, not a shell.
+- $PATH (×1): not an answer: A shell environment variable, not a shell.
+- %$FOOTER% (×1): not an answer: A template placeholder, not a shell.
+- %$HEADER% (×1): not an answer: A template placeholder, not a shell.
+- %$OFF% (×1): not an answer: A template placeholder, not a shell.
+- %$ON% (×1): not an answer: A template placeholder, not a shell.
+- /etc/.login (×1): not an answer: A system configuration file, not a shell.
+- /etc/csh.cshrc (×1): not an answer: A system configuration file, not a shell.
+- /etc/csh.login (×1): not an answer: A system configuration file, not a shell.
+- /etc/ksh.kshrc (×1): not an answer: A system configuration file, not a shell.
+- /etc/profile (×1): not an answer: A system configuration file, not a shell.
+- /etc/sh.shrc (×1): not an answer: A system configuration file, not a shell.
+- /etc/zlogin (×1): not an answer: A system configuration file, not a shell.
+- /etc/zlogout (×1): not an answer: A system configuration file, not a shell.
+- /etc/zprofile (×1): not an answer: A system configuration file, not a shell.
+- /etc/zshenv (×1): not an answer: A system configuration file, not a shell.
+- /etc/zshrc (×1): not an answer: A system configuration file, not a shell.
+- 386BSD (×1): not an answer: A Unix-like operating system, not a shell.
+- 4DOS (×1): not an answer: A DOS command processor, not a Unix-like shell.
+- 4OS2 (×1): not an answer: An OS/2 command shell, not a Unix-like shell.
+- 72-page thesis (×1): not an answer: A document description, not a shell.
+- A/UX (×1): not an answer: Apple's Unix operating system, not a shell.
+- AI Contribution Policy (×1): not an answer: Documentation page title, not a shell.
+- AIX (×1): not an answer: IBM Unix operating system, not a shell.
+- ALGOL 68 (×1): not an answer: Programming language, not a shell.
+- ANSI.SYS (×1): not an answer: DOS console driver, not a Unix shell.
+- APL (×1): not an answer: Programming language, not a shell.
+- ASCII (×1): not an answer: Character encoding, not a shell.
+- Actions CI/CD and automation (×1): not an answer: Page text, not a shell.
+- Active / New POSIX Shells (×1): not an answer: Page text heading, not a named shell.
+- Active Alternative Shell Languages (×1): not an answer: Page text heading, not a named shell.
+- Ad Hoc Protocols in Unix (×1): not an answer: Page text, not a shell.
+- Add a custom footer (×1): not an answer: Page text, not a shell.
+- Add a custom sidebar (×1): not an answer: Page text, not a shell.
+- All gists (×1): not an answer: Page text, not a shell.
+- Alternative Regex Syntax (×1): not an answer: Page text, not a shell.
+- Alternative Shells (×1): not an answer: Generic phrase, not a named shell.
+- Another Mash Shell (×1): **to the Inbox** (judge unsure) as Mash (race): Possibly refers to the Mash shell, but I cannot confirm it and the phrasing looks like page text.
+- Architecture of Various Interpreters (×1): not an answer: Page text, not a shell.
+- Assoc ­ iative arrays (×1): not an answer: Page text about a feature, not a shell.
+- Auto ­ correction (×1): not an answer: Page text about a feature, not a shell.
+- Autocompletion Use Cases (×1): not an answer: Page text, not a shell.
+- Automatic suggestions (×1): not an answer: Page text, not a shell.
+- BASIC (×1): not an answer: Programming language, not a shell.
+- BASIC-PLUS (×1): not an answer: DEC programming language, not a shell.
+- BSD (×1): not an answer: Unix operating system family, not a shell.
+- Back to GitHub (×1): not an answer: Navigation text, not a shell.
+- Bash#Configuration files (×1): the model's name 'Bash' is already in the bank: Bash is a well-known Unix shell; the trailing section fragment is page text.
+- Blog by Ilya Sher (×1): not an answer: Page text for a blog, not a shell.
+- BootstrappingCaseStudies (×1): not an answer: Page text, not a shell.
+- Bourne shell 1977 version (×1): the model's name 'Bourne shell' is already in the bank: The Bourne shell (sh) is a historic Unix shell; the version qualifier is extra text.
+- Bourne shell current version (×1): the model's name 'Bourne shell' is already in the bank: The Bourne shell (sh) is a historic Unix shell; the version qualifier is extra text.
+- Bourne shell recent version (×1): the model's name 'Bourne shell' is already in the bank: The Bourne shell (sh) is a historic Unix shell; the version qualifier is extra text.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text for a CI/CD feature, not a shell.
+- Build Build with Copilot (×1): not an answer: Page text, not a shell.
+- Build with Copilot (×1): not an answer: Page text, not a shell.
+- Business insights (×1): not an answer: Page text, not a shell.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a shell.
+- By Industry Healthcare (×1): not an answer: Page text, not a shell.
+- C Shell on Wikipedia (×1): the model's name 'C shell' is already in the bank: The C shell (csh) is a historic Unix shell; the trailing 'on Wikipedia' is page text.
+- CANDE MCS (×1): not an answer: CANDE is a Unisys MCP environment, not a shell on a Unix-like system.
+- CCP (×1): not an answer: The CP/M Console Command Processor is not a Unix-like shell.
+- CDDL (×1): not an answer: A software license, not a shell.
+- CHCP (×1): not an answer: A Windows code page command, not a shell.
+- CLAP Grammar Proposal (×1): not an answer: Not a shell.
+- CLI (×1): not an answer: A generic category, not a named shell.
+- CMD (×1): not an answer: Windows command interpreter, not on a Unix-like system.
+- CMD.EXE (×1): not an answer: Windows command interpreter, not on a Unix-like system.
+- COMMAND (×1): not an answer: Not a named shell; DOS command processor naming, not Unix.
+- COMMAND.COM (×1): not an answer: DOS command interpreter, not on a Unix-like system.
+- CP/M (×1): not an answer: An operating system, not a Unix shell.
+- Can Oil Use Nix? (×1): not an answer: A question title, not a shell.
+- Change the default shell (×1): not an answer: This is an action, not the name of a shell.
+- Clone via HTTPS Clone using the web URL (×1): not an answer: This is a Git clone instruction, not a shell.
+- Code Quality Quality analysis (×1): not an answer: This is a GitHub product feature, not a shell.
+- Code Security Vulnerability detection and remediation (×1): not an answer: This is a GitHub product feature, not a shell.
+- Codespaces Cloud development environments (×1): not an answer: This is a GitHub product, not a shell.
+- Colored directory listings (×1): not an answer: This describes an ls output feature, not a shell.
+- Command argument completion (×1): not an answer: This is a shell feature, not a named shell.
+- Command name completion (×1): not an answer: This is a shell feature, not a named shell.
+- Command substitution (×1): not an answer: This is a shell feature, not a named shell.
+- Command vs Expression Mode (×1): not an answer: This is a parsing or language mode concept, not a shell.
+- Command-line completion (×1): not an answer: This is a shell feature, not a named shell.
+- Common Public License (×1): not an answer: This is a software license, not a shell.
+- Community (×1): not an answer: This is a generic word, not a shell.
+- Compact AST Representation (×1): not an answer: This is a compiler data structure, not a shell.
+- Comparing Bash with the Windows Vista shell (×1): not an answer: This is a page title, not a shell.
+- Comparison of command shells (×1): not an answer: This is an article title, not a shell.
+- Compiler Engineer Job (×1): not an answer: This is a job title, not a shell.
+- Compiler Engineer Notes (×1): not an answer: This is not a shell.
+- Completion Chat November 2019 (×1): not an answer: This is a chat or event name, not a shell.
+- Composable Distributed OS (×1): not an answer: This is an operating system description, not a shell.
+- Console redirection (×1): not an answer: This is an I/O feature, not a shell.
+- Context sensitive help (×1): not an answer: This is a UI feature, not a shell.
+- Context-sensitive help (×1): not an answer: This is a UI feature, not a shell.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: This is a GitHub product feature, not a shell.
+- Coprocess Language Support (×1): not an answer: This is a shell feature, not a named shell.
+- Coprocess Protocol Proposal (×1): not an answer: A protocol proposal document, not a named shell.
+- Coprocess Protocol V2 (×1): not an answer: A protocol specification, not a command interpreter.
+- Customer Stories (×1): not an answer: Website page text, not a shell.
+- Customer support (×1): not an answer: Website page text, not a shell.
+- Customize Copilot (×1): not an answer: A UI or page label, not a shell.
+- DDT (×1): not an answer: A DEC debugger, not a Unix shell.
+- DEBUG (×1): not an answer: An MS-DOS debugger utility, not a Unix shell.
+- DOS (×1): not an answer: MS-DOS is not a Unix-like system.
+- DR-DOS (×1): not an answer: A DOS operating system, not a Unix shell.
+- DSH / Dancer's Shell (×1): **to the Inbox** as Dancer's Shell (heisenbug): Dancer's Shell (dsh) is a historic, niche Unix command interpreter.
+- DYNIX (×1): not an answer: A Unix operating system variant, not a shell.
+- Debugging Completion Scripts (×1): not an answer: A topic about shell completion scripts, not a named shell.
+- Developer articles (×1): not an answer: Website page text, not a shell.
+- Developers Learn Documentation (×1): not an answer: Website page text, not a shell.
+- Developing Oil With Nix (×1): not an answer: A article title about developing the Oil shell, not a shell itself.
+- Difference between Login Shell and Non-Login Shell? (×1): not an answer: A question about shell types, not a named shell.
+- Difficulties With Unix Signals (×1): not an answer: A topic title about signals, not a shell.
+- Directory history (×1): not an answer: A shell feature, not a named shell.
+- Distributed Shell (×1): not an answer: A parallel remote-execution tool, not a command interpreter.
+- Distributed Shells (×1): not an answer: A category of remote-execution tools, not a command interpreter.
+- Diversity in Command Line Syntax (×1): not an answer: A topic title, not a named shell.
+- Do not share my personal information (×1): not an answer: Website page text, not a shell.
+- Documentation Strategy (×1): not an answer: Page text, not a shell.
+- Dormant/Historical (×1): not an answer: A category label, not a named shell.
+- Download ZIP (×1): not an answer: A UI button label, not a shell.
+- EFI-SHELL (×1): not an answer: The UEFI Shell is a real command interpreter, but it runs on firmware rather than a Unix-like system.
+- ESC/P (×1): not an answer: ESC/P is Epson's printer control language, not a shell.
+- EULA (×1): not an answer: EULA is a software license agreement, not a shell.
+- Embed Embed this gist in your website (×1): not an answer: This is GitHub Gist page text, not a shell.
+- Evaluate GitHub Why GitHub (×1): not an answer: This is GitHub marketing page text, not a shell.
+- Events & webinars (×1): not an answer: This is website navigation text, not a shell.
+- Evolution of shells in Linux (×1): not an answer: This is an article title about shells, not a named shell.
+- Evolution of shells in Linux on the IBM DeveloperWorks (×1): not an answer: This is an article title about shells, not a named shell.
+- Exception handling (×1): not an answer: Exception handling is a programming concept, not a shell.
+- Execute permission (×1): not an answer: Execute permission is a file-system attribute, not a shell.
+- Exhaustive Test Suite (×1): not an answer: This is a testing concept or suite, not a shell.
+- Explicit Framing Protocol Proposal (×1): not an answer: This is a protocol proposal, not a shell.
+- Explore Trending repos (×1): not an answer: This is GitHub navigation text, not a shell.
+- ExternalResources (×1): not an answer: This is a page section label, not a shell.
+- F# (×1): not an answer: F# is a programming language; its REPL, F# Interactive, is not a Unix shell.
+- Feature Detection Is Better than Version Detection (×1): not an answer: This is a web development article title, not a shell.
+- Financial services (×1): not an answer: This is website navigation text, not a shell.
+- Firebug/Chromebug (×1): not an answer: Firebug and Chromebug are debugging tools, not shells.
+- Fish Oil Brainstorming (×1): not an answer: This is not a shell.
+- Flag Parsers in Various Languages (×1): not an answer: This is an article title about command-line flag parsing, not a shell.
+- Fourth Grant Goals and Guidelines (×1): not an answer: This is a document title, not a shell.
+- GLOB (×1): not an answer: Glob is a shell pattern-matching feature, not a named command interpreter.
+- GNU (×1): not an answer: GNU is a project name, not a shell.
+- GNV (×1): not an answer: GNV (GNU's Not VMS) is a POSIX-like environment for OpenVMS, not a Unix shell.
+- GPL (×1): not an answer: GPL is a software license, not a shell.
+- GSH (×1): **to the Inbox** as Gerbil Shell (gsh) (heisenbug): A Unix-style shell written in Gerbil Scheme, distributed as gsh.
+- GUI (×1): not an answer: Graphical user interface, not a command interpreter.
+- GW-BASIC (×1): not an answer: A BASIC interpreter from Microsoft, not a shell.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A GitHub product description, not a shell.
+- GitHub Repository hosting (×1): not an answer: A hosting service description, not a shell.
+- Gradually Upgrading Shell to Oil (×1): the model's name 'Oil Shell' is already in the bank: Describes the Oil shell project, a Unix shell with a bash-compatible upgrade path.
+- Gradually Upgrading Shell to YSH (×1): **to the Inbox** as YSH (Oil shell) (race): YSH is the newer language dialect of the Oil shell.
+- HP-UX (×1): not an answer: A Unix operating system, not a shell.
+- Hacker News Thread (×1): not an answer: A discussion thread, not a shell.
+- Headless Shell Protocol (×1): not an answer: A protocol concept, not a named command interpreter.
+- How Interactive Shells Work (×1): not an answer: An article title, not a shell.
+- How Terminals Work (×1): not an answer: An article title, not a shell.
+- IBM (×1): not an answer: A company, not a shell.
+- IDE (×1): not an answer: Integrated development environment, not a shell.
+- IRIX (×1): not an answer: A Unix operating system, not a shell.
+- ISO 8601 (×1): not an answer: A date and time standard, not a shell.
+- Implementations of Shell Autocompletion (×1): not an answer: A topic title, not a shell.
+- Implementer Lore About Garbage Collection (×1): not an answer: A talk or article title, not a shell.
+- Implementing Debuggers (×1): not an answer: A book or article title, not a shell.
+- Implementing the Oil Expression Language (×1): not an answer: An article title, not a shell name.
+- Implicit directory change (×1): not an answer: A shell feature (autocd), not a named shell.
+- Inferno mash shell (×1): **to the Inbox** as mash (Inferno shell) (heisenbug): mash is the command shell of the Inferno operating system, which runs hosted on Unix.
+- Interactive Shell (×1): not an answer: A generic term, not a named shell.
+- Interactive Shells (×1): not an answer: A generic term, not a named shell.
+- Internal DSLs for Shell (×1): not an answer: A title about domain-specific languages, not a shell.
+- JSTOR (×1): not an answer: JSTOR is an academic journal archive, not a shell.
+- Janet Shell (×1): **to the Inbox** (judge unsure) as Janet Shell (heisenbug): Janet is a Lisp-like language with a REPL, but I cannot confirm a named Unix shell by this name.
+- KSTACK (×1): not an answer: KSTACK names a kernel stack concept, not a shell.
+- Keystroke stacking (×1): not an answer: Keystroke stacking is an input concept, not a shell.
+- LDAP (×1): not an answer: LDAP is a directory protocol, not a shell.
+- LGPL (×1): not an answer: LGPL is a software license, not a shell.
+- Lambda functions (×1): not an answer: Lambda functions are a programming construct, not a shell.
+- Language Composition Bestiary (×1): not an answer: This is a title of a reference text, not a shell.
+- Language Data Models (×1): not an answer: This is a general topic, not a shell.
+- Language Design Principles (×1): not an answer: This is a general topic, not a shell.
+- Language Design and Theory of Computation (×1): not an answer: This is a general academic topic, not a shell.
+- Language Subsets (×1): not an answer: This is a general topic, not a shell.
+- Learn how and when to remove these messages (×1): not an answer: This is Wikipedia page text, not a shell.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia page text, not a shell.
+- Learn more about clone URLs (×1): not an answer: This is page text about Git URLs, not a shell.
+- List of applications/Utilities#Terminal emulators (×1): not an answer: This is a wiki link fragment, not a shell.
+- Little Languages (×1): not an answer: This refers to a general concept or book, not a shell.
+- Lossless Syntax Tree Pattern (×1): not an answer: This is a parsing design pattern, not a shell.
+- M by N Code Explosions (×1): not an answer: This is a phrase with no matching shell.
+- MATLAB (×1): not an answer: MATLAB is a numerical computing environment, not a Unix shell.
+- MCP (×1): not an answer: MCP is the Model Context Protocol, not a shell.
+- ME (×1): not an answer: ME does not name a Unix shell.
+- MIT (×1): not an answer: MIT is a university or license, not a shell.
+- MOS (×1): not an answer: MOS names a chip family or a non-Unix OS, not a Unix shell.
+- MP/M (×1): not an answer: MP/M is a multiuser CP/M-derived OS, not a Unix shell.
+- MS (×1): not an answer: MS is an abbreviation for Microsoft or MS-DOS, not a Unix shell.
+- Magritte (×1): not an answer: Magritte is a painter, not a shell.
+- Making Pull Requests (×1): not an answer: This is a development task, not a shell.
+- Manage cookies (×1): not an answer: This is a browser task, not a shell.
+- Mandatory argument prompt (×1): not an answer: This describes a UI prompt, not a shell.
+- Metaprogramming Use Cases (×1): not an answer: This is a topic or page title, not a shell.
+- NDOS (×1): not an answer: NDOS is a DOS command processor, not a Unix shell.
+- NET (×1): not an answer: NET is a Windows networking command, not a shell.
+- NGS (×1): **to the Inbox** as NGS (race): NGS (Next Generation Shell) is a real shell that runs on Unix-like systems.
+- NIS (×1): not an answer: NIS is the Network Information Service, not a shell.
+- NTVDM (×1): not an answer: NTVDM is the Windows NT virtual DOS machine, not a shell.
+- Named parameter § Optional parameters (×1): not an answer: This is a section heading from page text, not a shell.
+- OS/2 (×1): not an answer: OS/2 is an operating system, not a Unix shell.
+- OS/2 CMD.EXE (×1): not an answer: CMD.EXE is an OS/2 command interpreter, not a Unix-like shell.
+- OSF/1 (×1): not an answer: OSF/1 is a Unix operating system, not a shell.
+- OSH Compatibility Tips (×1): not an answer: This is a documentation page title, not a shell name.
+- OSH Optimization Log (×1): not an answer: This is a log or page title, not a shell name.
+- OSH Word Evaluation Algorithm (×1): not an answer: This is a documentation topic, not a shell name.
+- October 2025 Posting (×1): not an answer: This is a dated post title, not a shell.
+- October 2025 Reply (×1): not an answer: This is a dated reply title, not a shell.
+- Oil Blog Planning (×1): not an answer: This is a planning page title, not a shell name.
+- Oil Dev Cheat Sheet (×1): not an answer: This is a documentation page title, not a shell name.
+- Oil Language Docs (×1): not an answer: This is a documentation page title, not a shell name.
+- Oil Language FAQ (×1): not an answer: This is a FAQ page title, not a shell name.
+- Oil Native Quick Start (×1): not an answer: This is a quick-start page title, not a shell name.
+- Oil Parser Generator Project (×1): not an answer: A project page for a parser generator, not a shell.
+- Oil Windows Port (×1): not an answer: A documentation page about a port, not a named shell.
+- Oil and the R Language (×1): not an answer: A blog post title, not a shell.
+- Oils Deployments (×1): not an answer: A documentation page, not a shell.
+- Oils Dev Cheat Sheet (×1): not an answer: A documentation page, not a shell.
+- Oils Packaging Guidelines (×1): not an answer: A documentation page, not a shell.
+- Oils Packaging Tips (×1): not an answer: A documentation page, not a shell.
+- Oils for Windows (×1): not an answer: A distribution page for a Windows build, not a separate Unix shell.
+- P.I.P.S (×1): **to the Inbox** (judge unsure) as P.I.P.S (heisenbug): I do not recognise this as a shell name, so it goes to review.
+- PASE (×1): not an answer: AIX Portable Application Solutions Environment is a runtime environment on IBM systems, not a named shell.
+- PHP (×1): not an answer: A scripting language with an interactive mode, not a Unix shell.
+- POSIX (×1): not an answer: A standards specification, not a named shell.
+- POSIX shell [ 6 ] (×1): not an answer: Page text with a citation marker, not a shell name.
+- PWB (×1): the model's name 'PWB shell' is already in the bank: The PWB shell was a historic Bourne-style shell from Programmer's Workbench Unix.
+- PWS/VSE-AF (×1): not an answer: An IBM VSE-related product, not a Unix shell.
+- Parsing Models Cheatsheet (×1): not an answer: A documentation page, not a shell.
+- Parsing Shell Quotes Requires Parsing the Whole Language (×1): not an answer: A blog post title, not a shell.
+- Parsing is Difficult (×1): not an answer: A phrase or essay title, not a shell.
+- ParsingCaseStudies (×1): not an answer: A documentation page name, not a shell.
+- Partial Evaluation (×1): not an answer: A programming language technique, not a shell.
+- Patterns and Anti Patterns (×1): not an answer: A software design topic, not a shell.
+- Perlis Thompson Principle (×1): not an answer: A design principle about languages, not a shell.
+- Plan 9 (×1): not an answer: An operating system, not a Unix shell, though it has the rc shell.
+- Platform-independent (×1): not an answer: A generic adjective, not a shell.
+- Please reload this page (×1): not an answer: Page text, not a shell.
+- Polyglot Language Understanding (×1): not an answer: Not a shell; it is a phrase with no shell referent.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing page text, not a shell.
+- Process Tracing Projects (×1): not an answer: Not a shell; a phrase about process tracing.
+- Process Tracing Tips and Tools (×1): not an answer: Page text, not a shell.
+- Process substitution (×1): not an answer: A shell feature, not a shell.
+- Progress indicator (×1): not an answer: A UI concept, not a shell.
+- Projects Already Doing Something Like Shellac (×1): not an answer: Page text, not a shell.
+- Proprietary Shells (×1): not an answer: A generic category, not a named shell.
+- Pseudo ­ random number generation (×1): not an answer: A concept, not a shell.
+- Pull requests 48 (×1): not an answer: Page text, not a shell.
+- Python App Bundle (×1): not an answer: A packaging format, not a shell.
+- QNX (×1): not an answer: A real-time OS, not a shell.
+- QSN (×1): **to the Inbox** (judge unsure) as QSN (heisenbug): Unrecognised name; could not verify it as a Unix shell.
+- QTT (×1): **to the Inbox** (judge unsure) as QTT (heisenbug): Unrecognised name; could not verify it as a Unix shell.
+- REAL/32 (×1): **to the Inbox** (judge unsure) as REAL/32 (heisenbug): Unsure whether this is a Unix-like shell or an operating system.
+- REBOL (×1): not an answer: A programming language, not a shell.
+- REXX (×1): not an answer: A scripting language, not a shell.
+- ROOT (×1): not an answer: A CERN analysis framework, not a shell.
+- RUNCOM (×1): not an answer: A startup-file name, not a shell.
+- Recent Dev Friction (×1): not an answer: Page text, not a shell.
+- Recommended Reading (×1): not an answer: Page text, not a shell.
+- Recursive globbing (×1): not an answer: A shell feature, not a shell.
+- Related Languages (×1): not an answer: Page text, not a shell.
+- Research Questions (×1): not an answer: Page text, not a shell.
+- Resources Learn & Connect Documentation (×1): not an answer: Page text, not a shell.
+- Restricted shell subset (×1): not an answer: A generic description of restricted mode, not a named shell.
+- Revisions 1 (×1): not an answer: Not a shell; looks like page or revision text.
+- Rewriting YSH Only in Rust (×1): not an answer: A talk or article title, not a shell.
+- Running Oils as build shell (×1): not an answer: A talk or article title, not a shell.
+- Running Package Builds with OSH (×1): not an answer: A talk or article title, not a shell.
+- Running ble.sh With Oil (×1): not an answer: A title about a bash plugin, not a shell.
+- Running ble.sh with OSH (×1): not an answer: A title about a bash plugin, not a shell.
+- SE (×1): not an answer: Not a recognised shell name.
+- SHCOMP Protocol Proposal (×1): not an answer: A proposal document, not a shell.
+- SQL (×1): not an answer: A query language, not a command interpreter for Unix.
+- SSH (×1): not an answer: A network protocol and client, not a shell interpreter.
+- SUSE (×1): not an answer: A Linux distribution, not a shell.
+- Safe data subset (×1): not an answer: Page text, not a shell.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Page text, not a shell.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Page text, not a shell.
+- Security (×1): not an answer: A generic topic, not a shell.
+- Security and quality (×1): not an answer: A generic topic, not a shell.
+- See all industries (×1): not an answer: Page text, not a shell.
+- Share Copy sharable link for this gist (×1): not an answer: Page text, not a shell.
+- Shell Almost Has a JSON Analogue (×1): not an answer: A blog post title, not a shell.
+- Shell Autocompletion (×1): not an answer: A shell feature, not a named shell.
+- Shell Programs That Run Under OSH (×1): not an answer: A talk or article title, not a shell.
+- Shell Security Problems (×1): not an answer: A topic title, not a shell.
+- Shell and Utilities (×1): not an answer: A generic topic, not a named shell.
+- Shell/Python Hybrids (×1): not an answer: A general concept, not a named shell.
+- Shellac Protocol Proposal (×1): not an answer: Page title from the Oil wiki, not a shell.
+- Shellac Protocol Proposal V2 (×1): not an answer: Page title from the Oil wiki, not a shell.
+- Shellac Test Cases (×1): not an answer: Documentation page title, not a shell.
+- Show 151 more pages… (×1): not an answer: Wiki pagination text, not a shell.
+- Sign in to comment (×1): not an answer: Website UI text, not a shell.
+- Sign up for free (×1): not an answer: Website UI text, not a shell.
+- Signal Handling in Oil (×1): not an answer: Documentation page title, not a shell.
+- Skip to content (×1): not an answer: Website UI text, not a shell.
+- Small and medium teams (×1): not an answer: Website page text, not a shell.
+- Startup Time Measurements (×1): not an answer: Documentation page title, not a shell.
+- Structured Data Over Pipes (×1): not an answer: Design topic title, not a shell.
+- Structured Data in Oil (×1): not an answer: Documentation page title, not a shell.
+- Support Customer support (×1): not an answer: Website navigation text, not a shell.
+- Survey of Config Languages (×1): not an answer: Documentation page title, not a shell.
+- Survey of FOSS Project Origins (×1): not an answer: Documentation page title, not a shell.
+- Survey of Hosting Platforms aka Distributed OS (×1): not an answer: Documentation page title, not a shell.
+- Survey of Integrated Language and OS Projects (×1): not an answer: Documentation page title, not a shell.
+- Surveys and Comparisons (×1): not an answer: Documentation index title, not a shell.
+- Syntax highlighting (×1): not an answer: Feature name, not a shell.
+- TCC (×1): not an answer: Take Command is a Windows shell, not Unix; TCC is also the Tiny C Compiler.
+- TCP (×1): not an answer: A network protocol, not a shell.
+- TSV2 (×1): not an answer: A data format, not a shell.
+- TUI (×1): not an answer: Abbreviation for text user interface, not a shell.
+- TYPE (×1): not an answer: A DOS/Windows command, not a Unix shell.
+- Take Command Console (×1): not an answer: Windows-only JP Software product, not a Unix shell.
+- Task Under NLNet Grant (×1): not an answer: A grant-related phrase from the Oils project, not a shell.
+- Tasks Under NLNet Grant (×1): not an answer: A grant-related phrase from the Oils project, not a shell.
+- Technical Writing (×1): not an answer: A general topic, not a shell.
+- Testing the Interactive Shell (×1): not an answer: A description of an activity, not a named shell.
+- Text highlighting (×1): not an answer: A text-display feature, not a shell.
+- The Biggest Shell Programs in the World (×1): not an answer: A page title, not a named shell.
+- The Oils Repo Is Different From the Tarball Releases (×1): not an answer: A documentation sentence, not a shell.
+- The Single UNIX Specification (×1): not an answer: A standards document, not a shell.
+- Tips on Reducing Bugs to Small Test Cases (×1): not an answer: A page title about debugging, not a shell.
+- Tips on Using pgen2 (×1): not an answer: A page title about a parser generator, not a shell.
+- Translating Oils to Rust (×1): not an answer: A page title about a translation project, not a shell.
+- Translators / Transpilers (×1): not an answer: A general category of tools, not a shell.
+- Travis CI for Oil (×1): not an answer: A CI setup page, not a shell.
+- UDP (×1): not an answer: A network protocol, not a shell.
+- UNIX (×1): not an answer: An operating system family name, not a shell.
+- UNIX Power Tools (×1): not an answer: A book title, not a shell.
+- UTF-8 (×1): not an answer: A character encoding, not a shell.
+- Unifying Make and Shell (×1): not an answer: A page title about build tools, not a shell.
+- Updating Causes of Aports Failures (×1): not an answer: A page title about package failures, not a shell.
+- Using OSH as a Default Shell (×1): not an answer: A how-to phrase; it names OSH but is not itself the shell name.
+- Using Zephyr ASDL (×1): not an answer: A page title about a language description tool, not a shell.
+- VMS DCL (×1): not an answer: DCL is a command interpreter, but it runs on VMS, which is not Unix-like.
+- VMS DCL [ 23 ] (×1): not an answer: DCL is a VMS command interpreter, not Unix-like; the bracketed number is page text.
+- Ways To Get Feedback Prioritized (×1): not an answer: A page title about feedback, not a shell.
+- What Is Expected to Run Under OSH (×1): not an answer: A page title question, not a shell.
+- Where Contributors Have Problems (×1): not an answer: A documentation page heading, not a shell.
+- Where To Send Feedback (×1): not an answer: A documentation page heading, not a shell.
+- Why Create a New Unix Shell? (×1): not an answer: An essay or FAQ title, not a shell.
+- Why Lexing and Parsing Should Be Separate (×1): not an answer: An essay title, not a shell.
+- Why a "login" shell over a "non-login" shell? (×1): not an answer: A question about shell types, not a shell.
+- Wikipedia:Unix shell#Configuration files (×1): not an answer: A wiki page link with an anchor, not a shell.
+- Wildcard completion (×1): not an answer: A shell feature, not a shell.
+- Windows CMD.EXE [ nb 5 ] (×1): not an answer: Citation markup for cmd.exe, which is a Windows interpreter, not a Unix shell.
+- YSH Editor Support (×1): not an answer: A documentation topic about editor support, not a shell.
+- YSH FAQ (×1): not an answer: A documentation page for the YSH shell, not a shell itself.
+- ZCPR (×1): not an answer: A command processor for CP/M and Z-System, not a Unix-like system.
+- Zsh#Startup/Shutdown files (×1): not an answer: A wiki section anchor, not a shell.
+- abs-lang.org (×1): not an answer: A website domain, not a shell.
+- adding citations to reliable sources (×1): not an answer: Wikipedia maintenance text, not a shell.
+- alternative_shells.md (×1): not an answer: A filename, not a shell.
+- backward compatible (×1): not an answer: A general phrase, not a shell.
+- better source needed (×1): not an answer: Wikipedia maintenance text, not a shell.
+- builtin make functionality (×1): not an answer: A feature description, not a shell.
+- case sensitivity (×1): not an answer: A general concept, not a shell.
+- citation needed (×1): not an answer: Wikipedia maintenance text, not a shell.
+- clone (×1): not an answer: A general term, not a shell.
+- cmd.exe (×1): not an answer: The Windows command interpreter, not a Unix shell.
+- command language (×1): not an answer: A general concept, not a shell.
+- command substitution (×1): not an answer: A shell feature, not a shell.
+- command-line (×1): not an answer: A general interface term, not a shell.
+- command-line interface (×1): not an answer: A general concept for text-based user interaction, not a named shell.
+- command-line interpreter (×1): not an answer: A generic description of what shells do, not a specific named shell.
+- commandlinefu.com (×1): not an answer: A website that shares command-line snippets, not a shell.
+- commands (×1): not an answer: A generic term, not a named shell.
+- comment by taviso (×1): not an answer: A comment attribution, not a shell.
+- compatibility layers (×1): not an answer: A generic category of software, not a named shell.
+- condition-testing (×1): not an answer: A shell feature (test/[ ]), not a shell.
+- configuration file (×1): not an answer: A generic file type, not a shell.
+- control flow structures (×1): not an answer: A generic programming concept, not a shell.
+- control structures (×1): not an answer: A generic programming concept, not a shell.
+- core utilities (×1): not an answer: The GNU coreutils set of commands, not a command interpreter.
+- cygwin (×1): not an answer: A POSIX compatibility environment for Windows that provides shells but is not itself a shell.
+- directory stacks (×1): not an answer: A shell feature (pushd/popd), not a shell.
+- each Keyword in Oil (×1): not an answer: A language keyword phrase, not the name of a shell.
+- environment variable (×1): not an answer: A generic concept, not a shell.
+- environment variables (×1): not an answer: A generic concept, not a shell.
+- eval function (×1): not an answer: A shell builtin (eval), not a shell.
+- extended globbing (×1): not an answer: A shell pattern-matching feature, not a shell.
+- extended wildcards (×1): not an answer: A shell pattern-matching feature, not a shell.
+- file matching (×1): not an answer: A generic concept, not a shell.
+- file system (×1): not an answer: A generic concept, not a shell.
+- filename wildcarding (×1): not an answer: A shell pattern-matching feature, not a shell.
+- functional programming (×1): not an answer: A programming paradigm, not a shell.
+- gdb (×1): not an answer: The GNU debugger, not a shell.
+- globbing (×1): not an answer: A shell pattern-matching feature, not a shell.
+- graphical shell (×1): not an answer: A generic description of a kind of shell, not a named instance.
+- hard link (×1): not an answer: A filesystem concept, not a shell.
+- here document (×1): not an answer: A shell syntax feature, not a shell.
+- here documents (×1): not an answer: A shell syntax feature, not a shell.
+- high-level (×1): not an answer: A vague adjective, not a named shell.
+- http://gondor.apana.org.au/~herbert/dash/ (×1): the model's name 'dash' is already in the bank: dash (Debian Almquist Shell) is a real POSIX shell, and it is Debian's default /bin/sh.
+- http://mash-shell.org/ (×1): the model's name 'Mash' is **in the Inbox only: still rejected in play**: I cannot confirm this project or its shell from memory.
+- http://shill.seas.harvard.edu/ (×1): **to the Inbox** as Shill (heisenbug): Shill is a secure shell scripting language from Harvard SEAS, described in a published OSDI paper.
+- http://shok.io/ (×1): **to the Inbox** (judge unsure) as Shok (heisenbug): I do not recognise this shell well enough to confirm it.
+- http://skarnet.org/software/execline/ (×1): the model's name 'execline' is **in the Inbox only: still rejected in play**: execline is a real, documented scripting language and shell-like interpreter by Laurent Bercot at skarnet.org.
+- http://web.mit.edu/~svalente/src/mash/mash.html (×1): the model's name 'Mash' is **in the Inbox only: still rejected in play**: I cannot confirm this MIT-hosted mash implementation from memory.
+- http://www.cs.jhu.edu/~seaborn/plash/html/ (×1): **to the Inbox** (judge unsure) as Plash (heisenbug): Plash is a real project by Mark Seaborn, but I am unsure whether it is a shell rather than a sandboxing tool.
+- http://www.kornshell.com (×1): the model's name 'KornShell' is already in the bank: KornShell (ksh) is a well-known POSIX-compatible Unix shell.
+- http://www.vitanuova.com/inferno/man/1/mash-make.html (×1): not an answer: This page documents mash-make, a build tool for Inferno's mash, not a shell.
+- http://www.vitanuova.com/inferno/man/1/mash.html (×1): the model's name 'mash' is **in the Inbox only: still rejected in play**: mash is the command shell of the Inferno operating system, documented in its man pages.
+- http://xiki.org/ (×1): **to the Inbox** (judge unsure) as Xiki (heisenbug): Xiki is a real command-line environment, but I am unsure whether it counts as a shell.
+- http://xon.sh/index.html (×1): the model's name 'xonsh' is already in the bank: xonsh is a real Python-based shell documented at xon.sh.
+- https://archive.fosdem.org/2019/schedule/event/ada_shell/ (×1): **to the Inbox** (judge unsure) as Ada shell (heisenbug): This is a FOSDEM 2019 talk page, and I cannot confirm which Ada shell it covers.
+- https://doc.cat-v.org/plan_9/4th_edition/papers/rc (×1): the model's name 'rc' is already in the bank: rc is the Plan 9 shell, documented in the Plan 9 4th Edition papers and also ported to Unix.
+- https://fishshell.com/ (×1): the model's name 'fish' is already in the bank: fish is a well-known interactive Unix shell.
+- https://github.com/BYVoid/Batsh (×1): not an answer: Batsh is a language that compiles to Bash and Batch, not a shell itself.
+- https://github.com/JNeitzel/v6shell (×1): **to the Inbox** as v6shell (heisenbug): v6shell is a reimplementation of the historic Unix Version 6 shell.
+- https://github.com/PowerShell/PowerShell (×1): the model's name 'PowerShell' is already in the bank: PowerShell is a real shell that runs on Linux and macOS, though it is mostly associated with Windows.
+- https://github.com/abs-lang/abs (×1): **to the Inbox** (judge unsure) as ABS (heisenbug): ABS is a shell-like scripting language, but I am unsure whether it counts as a shell.
+- https://github.com/alexst07/shell-plus-plus (×1): **to the Inbox** (judge unsure) as Shell++ (heisenbug): Shell++ is a shell-like scripting language, but I am unsure whether it counts as a shell.
+- https://github.com/dundalek/closh (×1): the model's name 'closh' is already in the bank: Clojure-flavoured Unix shell with its own GitHub project.
+- https://github.com/elves/elvish (×1): the model's name 'Elvish' is already in the bank: Elvish is a named, documented interactive shell for Unix-like systems.
+- https://github.com/ergonomica/ergonomica (×1): the model's name 'Ergonomica' is already in the bank: Ergonomica is a named experimental shell project on GitHub.
+- https://github.com/km-clay/shed (×1): **to the Inbox** as shed (heisenbug): shed is a named Rust-based Unix shell project.
+- https://github.com/lmorg/murex (×1): the model's name 'murex' is already in the bank: murex is a named shell with its own documentation and releases.
+- https://github.com/mdr/mash (×1): the model's name 'Mash' is **in the Inbox only: still rejected in play**: Mash is a named structured-data shell project.
+- https://github.com/michaelmacinnis/oh (×1): **to the Inbox** as Oh (heisenbug): Oh (Oh My Shell, not the framework) is a named Unix shell written in Go.
+- https://github.com/modernish/modernish (×1): not an answer: Modernish is a library for writing POSIX sh scripts, not a shell itself.
+- https://github.com/neugram/ng/blob/master/docs/shell.md (×1): **to the Inbox** as Neugram (heisenbug): Neugram is a named language whose shell mode is documented in this file.
+- https://github.com/nfomon/shok (×1): **to the Inbox** (judge unsure) as https://github.com/nfomon/shok (heisenbug): I do not recognise this shell well enough to confirm it.
+- https://github.com/nushell/nushell (×1): the model's name 'Nushell' is already in the bank: Nushell is a widely known named shell with a large community.
+- https://github.com/nuta/nsh (×1): the model's name 'nsh' is already in the bank: nsh is a named small shell implementation by nuta.
+- https://github.com/oilshell/oil/wiki/Alternative-Shells (×1): not an answer: This is a wiki page listing shells, not a named shell.
+- https://github.com/redox-os/ion (×1): the model's name 'Ion' is already in the bank: Ion is the named default shell of the Redox OS project.
+- https://github.com/tdenniston/bish (×1): **to the Inbox** (judge unsure) as https://github.com/tdenniston/bish (heisenbug): I cannot confirm this as a named shell from memory.
+- https://gitlab.redox-os.org/redox-os/ion/ (×1): the model's name 'Ion' is already in the bank: Same Ion shell as the Redox OS GitHub mirror.
+- https://ilya-sher.org/category/ngs/ (×1): the model's name 'NGS' is **in the Inbox only: still rejected in play**: NGS (Next Generation Shell) is a named shell by Ilya Sher.
+- https://magicant.github.io/yash/ (×1): the model's name 'yash' is already in the bank: yash (Yet Another Shell) is a named POSIX-compliant shell.
+- https://murex.rocks/ (×1): the model's name 'murex' is already in the bank: murex's official site for the named shell.
+- https://news.ycombinator.com/item?id=6978496 (×1): not an answer: This is a discussion thread link, not a named shell.
+- https://ngs-lang.org/ (×1): the model's name 'NGS' is **in the Inbox only: still rejected in play**: NGS (Next Generation Shell) official site.
+- https://oils.pub/ (×1): the model's name 'Oils' is already in the bank: Oils (OSH/YSH) is a named shell project and the successor to Oil shell.
+- https://scsh.net/ (×1): the model's name 'scsh' is already in the bank: scsh (Scheme Shell) is a named Scheme-based Unix shell.
+- https://takoshell.org/ (×1): the model's name 'Xonsh' is already in the bank: takoshell is the named Python-based shell project.
+- https://wryun.github.io/es-shell/ (×1): the model's name 'es' is already in the bank: es (es shell) is a named rc-derived shell with functional features.
+- https://www.gnu.org/software/bash/ (×1): the model's name 'Bash' is already in the bank: GNU Bash is the default shell on most Linux distributions and macOS-era systems.
+- https://www.marceltheshell.org/ (×1): the model's name 'Marcel' is already in the bank: Marcel is a Python-based object-oriented Unix shell.
+- https://www.netfort.gr.jp/~dancer/software/dsh.html.en (×1): the model's name "dsh (Dancer's Shell)" is **in the Inbox only: still rejected in play**: dsh is a small Unix shell written by Dancer and hosted on his netfort.gr.jp page.
+- https://www.nushell.sh (×1): the model's name 'Nushell' is already in the bank: Nushell is a modern structured-data shell written in Rust.
+- https://www.spinellis.gr/sw/dgsh/ (×1): **to the Inbox** as dgsh (Directed Graph Shell) (heisenbug): dgsh is a Unix shell extension for directed graph pipelines by Diomidis Spinellis.
+- https://www.tcsh.org (×1): the model's name 'tcsh' is already in the bank: tcsh is an enhanced C shell widely used on BSD and other Unix systems.
+- https://www.zsh.org/ (×1): the model's name 'zsh' is already in the bank: zsh is a widely used Bourne-compatible interactive shell.
+- important or relevant (×1): not an answer: Page text, not a shell name.
+- improve it (×1): not an answer: Page text, not a shell name.
+- improve this article (×1): not an answer: Page text, not a shell name.
+- improve this section (×1): not an answer: Page text, not a shell name.
+- inline citations (×1): not an answer: Page text, not a shell name.
+- int." means a file is read if the shell is interactive (×1): not an answer: Manual-page text fragment, not a shell name.
+- interactively (×1): not an answer: Adverb, not a shell name.
+- interpret (×1): not an answer: Verb, not a shell name.
+- introductory document (×1): not an answer: Generic phrase, not a shell name.
+- iteration (×1): not an answer: Programming concept, not a shell name.
+- job control (×1): not an answer: Shell feature, not a shell name.
+- liljencrantz/crush (×1): **to the Inbox** as Crush (race): Crush is a structured-data shell by Axel Liljencrantz, hosted at liljencrantz/crush.
+- load drive (×1): not an answer: Not a shell name.
+- login" means a file is read if the shell is a login shell (×1): not an answer: Manual-page text fragment, not a shell name.
+- logs in (×1): not an answer: Phrase, not a shell name.
+- man pages (×1): not an answer: Documentation term, not a shell name.
+- more citations (×1): not an answer: Page text, not a shell name.
+- newspapers (×1): not an answer: Common noun, not a shell name.
+- object-oriented (×1): not an answer: A programming paradigm, not a named shell.
+- operating system (×1): not an answer: A generic category of software, not a named shell.
+- operating systems (×1): not an answer: A generic category of software, not a named shell.
+- original research (×1): not an answer: A Wikipedia content-policy term, not a shell.
+- passwords (×1): not an answer: An authentication concept, not a shell.
+- path hashing (×1): not an answer: A caching technique some shells use internally, not a named shell.
+- program loader (×1): not an answer: A generic OS component, not a shell.
+- programs (×1): not an answer: A generic term, not a named shell.
+- pushd and popd (×1): not an answer: Shell builtin commands, not a shell itself.
+- read–eval–print loop (×1): not an answer: A generic interactive-interpreter pattern, not a named shell.
+- redirection (×1): not an answer: A shell feature, not a named shell.
+- regular expressions (×1): not an answer: A pattern-matching formalism, not a shell.
+- related repository (×1): not an answer: Page or site text, not a shell.
+- shell (×1): not an answer: The generic word itself, not a named instance.
+- shell script (×1): not an answer: A script file, not a command interpreter.
+- sqsh (×1): **to the Inbox** as sqsh (heisenbug): A niche interactive command-line SQL shell for Sybase and MS SQL Server that runs on Unix-like systems and can run scripts.
+- stream piping (×1): not an answer: A shell feature, not a named shell.
+- symbolic link (×1): not an answer: A filesystem object, not a shell.
+- synthesis (×1): not an answer: A generic term, not a shell.
+- talk page (×1): not an answer: A wiki page type, not a shell.
+- terminal emulator (×1): not an answer: A program that displays a terminal, not a command interpreter.
+- the article about this (×1): not an answer: Page text, not a shell.
+- tilde notation (×1): not an answer: A path-expansion syntax, not a shell.
+- unix reimplementation (×1): not an answer: A generic description, not a named shell.
+- user (×1): not an answer: A generic term, not a shell.
+- user database (×1): not an answer: A database concept, not a command interpreter.
+- user interface (×1): not an answer: A general UI concept, not a shell.
+- variable (×1): not an answer: A programming concept, not a shell.
+- variables (×1): not an answer: A programming concept, not a shell.
+- verifiably mention (×1): not an answer: Not a shell; the phrase is not a name.
+- verifying (×1): not an answer: A verb, not a shell.
+- windowing system (×1): not an answer: A generic category of software, not a named shell.
+- working directory context (×1): not an answer: A shell-adjacent concept, not a named shell.
+- yes" means a file is always read by a shell upon startup (×1): not an answer: A sentence fragment of page text, not a shell.
+- ~/.bash_login (×1): not an answer: A startup config file, not a shell.
+- ~/.bash_logout (×1): not an answer: A logout config file, not a shell.
+- ~/.bash_profile (×1): not an answer: A startup config file, not a shell.
+- ~/.bashrc (×1): not an answer: A Bash config file, not a shell.
+- ~/.cshrc (×1): not an answer: A C shell config file, not a shell.
+- ~/.login (×1): not an answer: A C shell login config file, not a shell.
+- ~/.logout (×1): not an answer: A C shell logout config file, not a shell.
+- ~/.profile (×1): not an answer: A login config file, not a shell.
+- ~/.tcshrc (×1): not an answer: A tcsh config file, not a shell.
+- ~/.zlogin (×1): not an answer: A Zsh config file, not a shell.
+- ~/.zlogout (×1): not an answer: A Zsh config file, not a shell.
+- ~/.zprofile (×1): not an answer: A Zsh config file, not a shell.
+- ~/.zshenv (×1): not an answer: A Zsh config file, not a shell.
+- ~/.zshrc (×1): not an answer: A Zsh config file, not a shell.

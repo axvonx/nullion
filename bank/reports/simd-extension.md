@@ -132,3 +132,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/simd-extension.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 4/4)
+
+- Accepted into their suggested tiers as (auto), no source names them (4): MIPS MDMX, MVI, MXU, PA-RISC MAX.
+- Folded into an existing answer as an alias (2): MIPS SIMD -> MSA, SSE4 -> SSE4.2.
+- Rejected to design/inbox-rejected/simd-extension.md: 3.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:51 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): Alpha MVI.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/simd-extension.md: 2.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

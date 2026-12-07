@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Device Management Enrollment Service",
+  "aliases": [
+   "DmEnrollmentSvc"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "BitLocker Drive Encryption Service",
+  "aliases": [
+   "BitLocker",
+   "BDESVC"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "EventSystem",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Windows Store Service",
+  "aliases": [
+   "WSService"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Recommended Troubleshooting Service",
+  "aliases": [
+   "TroubleshootingSvc"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Storage Tiers Management",
+  "aliases": [
+   "TieringEngineService"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DHCP Server",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Windows Update Medic Service",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Application Identity",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ActiveX Installer",
+  "aliases": [
+   "AxInstSV"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "DHCP Client",
+  "aliases": [
+   "dhcpcsvc",
+   "Dhcp"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Bluetooth Support Service",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "swprv",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows Push Notifications User Service",
+  "aliases": [
+   "WpnUserService"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "IP Translation Configuration Service",
+  "aliases": [
+   "IpxlatCfgSvc"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Hyper-V PowerShell Direct Service",
+  "aliases": [
+   "vmicvmsession"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "ehRecvr",
+  "aliases": [
+   "Windows Media Center Receiver Service"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "DCOM Server Process Launcher",
+  "aliases": [
+   "DcomLaunch"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Removable Storage",
+  "aliases": [
+   "NtmsSvc"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Netman",
+  "aliases": [],
+  "tier": "Race condition"
+ }
+]

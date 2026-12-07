@@ -1,0 +1,1428 @@
+{
+ "compiler-optimization": {
+  "1. Building a JIT": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1. Building a JIT"
+   }
+  ],
+  "1. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1. Kaleidoscope"
+   }
+  ],
+  "10. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "10. Kaleidoscope"
+   }
+  ],
+  "2. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2. Kaleidoscope"
+   }
+  ],
+  "3. Building a JIT": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "3. Building a JIT"
+   }
+  ],
+  "3. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "3. Kaleidoscope"
+   }
+  ],
+  "4. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4. Kaleidoscope"
+   }
+  ],
+  "5. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5. Kaleidoscope"
+   }
+  ],
+  "7. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7. Kaleidoscope"
+   }
+  ],
+  "8. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "8. Kaleidoscope"
+   }
+  ],
+  "9. Kaleidoscope": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "9. Kaleidoscope"
+   }
+  ],
+  "ALUs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ALUs"
+   }
+  ],
+  "AMDGPU DMA Operations": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMDGPU DMA Operations"
+   }
+  ],
+  "AMDGPU Memory Model": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMDGPU Memory Model"
+   }
+  ],
+  "Analysis Passes": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Analysis Passes"
+   }
+  ],
+  "BEAM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BEAM"
+   }
+  ],
+  "BLISS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BLISS"
+   }
+  ],
+  "Back to top": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Back to top"
+   }
+  ],
+  "Benchmarking tips": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Benchmarking tips"
+   }
+  ],
+  "Bisecting LLVM code": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bisecting LLVM code"
+   }
+  ],
+  "C++": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C++"
+   }
+  ],
+  "CISC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CISC"
+   }
+  ],
+  "CMake Primer": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CMake Primer"
+   }
+  ],
+  "CPU": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU"
+   }
+  ],
+  "CPython": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPython"
+   }
+  ],
+  "Clang": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Clang"
+   }
+  ],
+  "Code": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code"
+   }
+  ],
+  "CodeView Symbol Records": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CodeView Symbol Records"
+   }
+  ],
+  "CodeView Type Records": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CodeView Type Records"
+   }
+  ],
+  "Common Attributes": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Common Attributes"
+   }
+  ],
+  "Contributing to LLVM": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Contributing to LLVM"
+   }
+  ],
+  "Core Pipeline": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core Pipeline"
+   }
+  ],
+  "Coroutines in LLVM": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coroutines in LLVM"
+   }
+  ],
+  "DXIL Resource Handling": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DXIL Resource Handling"
+   }
+  ],
+  "Debug info migration": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debug info migration"
+   }
+  ],
+  "Debugging JIT-ed Code": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging JIT-ed Code"
+   }
+  ],
+  "Debugging LLVM": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging LLVM"
+   }
+  ],
+  "Debugging with XRay": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging with XRay"
+   }
+  ],
+  "Dependence Analysis": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dependence Analysis"
+   }
+  ],
+  "DirectX Container": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DirectX Container"
+   }
+  ],
+  "Dynamic Debugging": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic Debugging"
+   }
+  ],
+  "Edit this page": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edit this page"
+   }
+  ],
+  "Extending LLVM": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extending LLVM"
+   }
+  ],
+  "FPUs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FPUs"
+   }
+  ],
+  "FatLTO": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FatLTO"
+   }
+  ],
+  "FileCheck": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FileCheck"
+   }
+  ],
+  "Furo": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Furo"
+   }
+  ],
+  "Future work": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Future work"
+   }
+  ],
+  "GCC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GCC"
+   }
+  ],
+  "GCC Command Options": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GCC Command Options"
+   }
+  ],
+  "GWP-ASan": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GWP-ASan"
+   }
+  ],
+  "Generic Machine IR": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Generic Machine IR"
+   }
+  ],
+  "Generic Opcodes": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Generic Opcodes"
+   }
+  ],
+  "Getting Involved": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Getting Involved"
+   }
+  ],
+  "Global": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Global"
+   }
+  ],
+  "How To Build On ARM": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How To Build On ARM"
+   }
+  ],
+  "How To Use Attributes": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "How To Use Attributes"
+   }
+  ],
+  "IRTranslator": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IRTranslator"
+   }
+  ],
+  "InstructionSelect": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "InstructionSelect"
+   }
+  ],
+  "Intel": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel"
+   }
+  ],
+  "Introduction": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Introduction"
+   }
+  ],
+  "JIT": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JIT"
+   }
+  ],
+  "Java": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Java"
+   }
+  ],
+  "KernelInfo": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "KernelInfo"
+   }
+  ],
+  "Known Bits Analysis": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Known Bits Analysis"
+   }
+  ],
+  "LLVM": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM"
+   }
+  ],
+  "LLVM AI Tool Use Policy": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM AI Tool Use Policy"
+   }
+  ],
+  "LLVM Admin Tasks": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Admin Tasks"
+   }
+  ],
+  "LLVM Bug Life Cycle": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Bug Life Cycle"
+   }
+  ],
+  "LLVM CI Best Practices": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM CI Best Practices"
+   }
+  ],
+  "LLVM Coding Standards": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Coding Standards"
+   }
+  ],
+  "LLVM Command Guide": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Command Guide"
+   }
+  ],
+  "LLVM Cycle Terminology": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Cycle Terminology"
+   }
+  ],
+  "LLVM Developer Policy": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Developer Policy"
+   }
+  ],
+  "LLVM Extensions": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Extensions"
+   }
+  ],
+  "LLVM GitHub User Guide": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM GitHub User Guide"
+   }
+  ],
+  "LLVM Loop Terminology": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Loop Terminology"
+   }
+  ],
+  "LLVM Tutorial": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LLVM Tutorial"
+   }
+  ],
+  "Legalizer": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Legalizer"
+   }
+  ],
+  "Linking": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Linking"
+   }
+  ],
+  "Lisp": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lisp"
+   }
+  ],
+  "Loop": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Loop"
+   }
+  ],
+  "Loop Fusion in LLVM": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Loop Fusion in LLVM"
+   }
+  ],
+  "Loop Terminology": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Loop Terminology"
+   }
+  ],
+  "LuaJIT": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LuaJIT"
+   }
+  ],
+  "ML": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ML"
+   }
+  ],
+  "MSVC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MSVC"
+   }
+  ],
+  "Machine IR": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Machine IR"
+   }
+  ],
+  "Machine Learning": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Machine Learning"
+   }
+  ],
+  "MemPGO": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MemPGO"
+   }
+  ],
+  "MemTagSanitizer": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MemTagSanitizer"
+   }
+  ],
+  "MemorySSA": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MemorySSA"
+   }
+  ],
+  "MergeFunctions pass": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MergeFunctions pass"
+   }
+  ],
+  "Misexpect": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Misexpect"
+   }
+  ],
+  "Mono": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mono"
+   }
+  ],
+  "MyFirstTypoFix": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MyFirstTypoFix"
+   }
+  ],
+  "Next KernelInfo": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Next KernelInfo"
+   }
+  ],
+  "Node.js": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Node.js"
+   }
+  ],
+  "On-Disk Format": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "On-Disk Format"
+   }
+  ],
+  "Opaque Pointers": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Opaque Pointers"
+   }
+  ],
+  "Open64": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Open64"
+   }
+  ],
+  "Options Controlling the Kind of Output": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Options Controlling the Kind of Output"
+   }
+  ],
+  "Options for Debugging Your Program": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Options for Debugging Your Program"
+   }
+  ],
+  "Other": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Other"
+   }
+  ],
+  "PL/I": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PL/I"
+   }
+  ],
+  "Pointer Authentication": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pointer Authentication"
+   }
+  ],
+  "Program Instrumentation Options": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Program Instrumentation Options"
+   }
+  ],
+  "Project Governance": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Project Governance"
+   }
+  ],
+  "PyPy": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PyPy"
+   }
+  ],
+  "RISC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RISC"
+   }
+  ],
+  "RISC-V Vector Extension": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RISC-V Vector Extension"
+   }
+  ],
+  "Reference": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reference"
+   }
+  ],
+  "RegBankSelect": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RegBankSelect"
+   }
+  ],
+  "Remarks": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Remarks"
+   }
+  ],
+  "Request For Comment": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Request For Comment"
+   }
+  ],
+  "Resources": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resources"
+   }
+  ],
+  "Response Guide": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Response Guide"
+   }
+  ],
+  "Root Signatures": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Root Signatures"
+   }
+  ],
+  "SGI": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SGI"
+   }
+  ],
+  "SSA": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SSA"
+   }
+  ],
+  "Sandbox IR": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sandbox IR"
+   }
+  ],
+  "Scope": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scope"
+   }
+  ],
+  "Semantic Signatures": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Semantic Signatures"
+   }
+  ],
+  "Space": [
+   {
+    "source": "https://en.wikibooks.org/wiki/Compiler_Construction/Optimization",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Space"
+   }
+  ],
+  "Sphinx": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx"
+   }
+  ],
+  "Stack Safety Analysis": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stack Safety Analysis"
+   }
+  ],
+  "Structures": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Structures"
+   }
+  ],
+  "Support Library": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Support Library"
+   }
+  ],
+  "Swift": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Swift"
+   }
+  ],
+  "System Library": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "System Library"
+   }
+  ],
+  "TableGen BackEnds": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TableGen BackEnds"
+   }
+  ],
+  "TableGen Fundamentals": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TableGen Fundamentals"
+   }
+  ],
+  "TableGen Overview": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TableGen Overview"
+   }
+  ],
+  "Test-Suite Extensions": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Test-Suite Extensions"
+   }
+  ],
+  "The LLVM Lexicon": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The LLVM Lexicon"
+   }
+  ],
+  "The LLVM gold plugin": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The LLVM gold plugin"
+   }
+  ],
+  "The MSF File Format": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The MSF File Format"
+   }
+  ],
+  "The PDB DBI": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The PDB DBI"
+   }
+  ],
+  "The PDB File Format": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The PDB File Format"
+   }
+  ],
+  "The PDB Info Stream": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The PDB Info Stream"
+   }
+  ],
+  "The Sandbox Vectorizer": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Sandbox Vectorizer"
+   }
+  ],
+  "Transform Passes": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transform Passes"
+   }
+  ],
+  "Transform Passes adce": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transform Passes adce"
+   }
+  ],
+  "Type Metadata": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Type Metadata"
+   }
+  ],
+  "User Guides": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User Guides"
+   }
+  ],
+  "Utility Passes": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Utility Passes"
+   }
+  ],
+  "V8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "V8"
+   }
+  ],
+  "Variable Names Plan": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Variable Names Plan"
+   }
+  ],
+  "Vectorization Plan": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vectorization Plan"
+   }
+  ],
+  "When is a Volatile Object Accessed?": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "When is a Volatile Object Accessed?"
+   }
+  ],
+  "Wikipedia": [
+   {
+    "source": "https://en.wikibooks.org/wiki/Compiler_Construction/Optimization",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Wikipedia"
+   }
+  ],
+  "Writing an LLVM Backend": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing an LLVM Backend"
+   }
+  ],
+  "Writing an LLVM Pass": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing an LLVM Pass"
+   }
+  ],
+  "XOR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XOR"
+   }
+  ],
+  "XRay Instrumentation": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "XRay Instrumentation"
+   }
+  ],
+  "YAML I/O": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "YAML I/O"
+   }
+  ],
+  "add X": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "add X"
+   }
+  ],
+  "blocks": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "blocks"
+   }
+  ],
+  "cache": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cache"
+   }
+  ],
+  "crt0": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "crt0"
+   }
+  ],
+  "debug information": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "debug information"
+   }
+  ],
+  "documented separately": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "documented separately"
+   }
+  ],
+  "edit source": [
+   {
+    "source": "https://en.wikibooks.org/wiki/Compiler_Construction/Optimization",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "edit source"
+   }
+  ],
+  "https://github.com/google/autofdo": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://github.com/google/autofdo"
+   }
+  ],
+  "https://perfwiki.github.io/main/": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://perfwiki.github.io/main/"
+   }
+  ],
+  "libFuzzer": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libFuzzer"
+   }
+  ],
+  "linked": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linked"
+   }
+  ],
+  "llvm-extract-bundle-entry": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "llvm-extract-bundle-entry"
+   }
+  ],
+  "macro": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "macro"
+   }
+  ],
+  "names for virtual registers": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "names for virtual registers"
+   }
+  ],
+  "rel-lookup-table-converter": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rel-lookup-table-converter"
+   }
+  ],
+  "stack": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "stack"
+   }
+  ],
+  "symbols for internal globals and functions": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "symbols for internal globals and functions"
+   }
+  ],
+  "test-suite Guide": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "test-suite Guide"
+   }
+  ],
+  "threads": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "threads"
+   }
+  ],
+  "x86": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Optimizing_compiler",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86"
+   }
+  ],
+  "zero ’ Initialize automatic variables with zeroes": [
+   {
+    "source": "https://gcc.gnu.org/onlinedocs/gcc/Optimize-Options.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "‘ zero ’ Initialize automatic variables with zeroes"
+   }
+  ],
+  "… etc": [
+   {
+    "source": "https://www.llvm.org/docs/Passes.html",
+    "via": "authority-finds.py (compiler-optimization.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "… etc"
+   }
+  ]
+ }
+}

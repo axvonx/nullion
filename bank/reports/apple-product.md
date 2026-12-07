@@ -304,3 +304,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:06 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): Nike+iPod, Apple IIc Memory Expansion, Xserve, Apple HomeView, Apple TV 4K, Apple III Plus, Newton MessagePad 2000, Apple USB Mouse, Apple Pro Mouse, Apple Extended Keyboard, Apple Adjustable Keyboard, Apple Desktop Bus Mouse, AppleCD 300, AirPort Card.
+- Folded into an existing answer as an alias (2): iPod Photo -> iPod, iPod U2 Special Edition -> iPod.
+- Rejected to design/inbox-rejected/apple-product.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

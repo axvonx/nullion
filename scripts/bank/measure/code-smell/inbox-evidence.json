@@ -1,0 +1,120 @@
+{
+ "Ambiguous Viewpoint": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Ambiguous viewpoint",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Busy waiting": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Busy waiting",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 65",
+   "text": "Busy waiting",
+   "under": "Wikipedia Category:Anti-patterns (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Clever Code": [
+  {
+   "source": "https://github.com/Luzkan/smells",
+   "text": "Clever Code",
+   "via": "authority-finds.py (code-smell.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Coding by Exception": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Coding by exception",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Indirect Testing": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Input Kluge": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Lazy Test": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Magic Strings": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Magic strings",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Object Cesspool": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Object cesspool",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Premature Optimization": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Premature optimization",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Programming by permutation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Programming by permutation",
+   "via": "authority-finds.py (code-smell.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Reinventing the square wheel": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Reinventing the square wheel",
+   "via": "authority-finds.py (code-smell.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "comments as deodorant": [
+  {
+   "source": "https://refactoring.guru/refactoring/smells",
+   "text": "Dispensables Comments",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "copy-paste programming": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "text": "Copy and paste programming",
+   "via": "authority-finds.py (code-smell.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

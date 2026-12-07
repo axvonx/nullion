@@ -1,0 +1,34 @@
+--- haiku call, 13s, exit 0, prompt 1256 chars, stdout 3210 chars
+ganisation, not a command."},
+{"guess": "IceCat", "member": false, "name": "IceCat", "tier": null, "why": "A web browser, not a command."},
+{"guess": "India", "member": false, "name": "India", "tier": null, "why": "A country, not a command."},
+{"guess": "Jami", "member": false, "name": "Jami", "tier": null, "why": "A messaging application, not a command."},
+{"guess": "License", "member": false, "name": "License", "tier": null, "why": "Not a command; a legal term."},
+{"guess": "Macros", "member": false, "name": "Macros", "tier": null, "why": "A programming concept, not an executable."},
+{"guess": "Options", "member": false, "name": "Options", "tier": null, "why": "Command-line arguments, not a command."},
+{"guess": "POSIX", "member": false, "name": "POSIX", "tier": null, "why": "A standard, not an executable program."},
+{"guess": "Repeat", "member": false, "name": "Repeat", "tier": null, "why": "Not a standard Unix command; zsh's repeat is a shell builtin outside the listed toolsets."},
+{"guess": "Rust", "member": false, "name": "Rust", "tier": null, "why": "A programming language, not a command."},
+{"guess": "SELinux", "member": false, "name": "SELinux", "tier": null, "why": "A security framework, not a command."},
+{"guess": "Toybox", "member": true, "name": "Toybox", "tier": "heisenbug", "why": "A multi-call binary of Unix commands, documented in toybox(1)."},
+{"guess": "Ubuntu", "member": false, "name": "Ubuntu", "tier": null, "why": "A Linux distribution, not a command."}]
+stderr: usage: 2289 in, 2415 out
+--- haiku call, 14s, exit 0, prompt 1276 chars, stdout 3595 chars
+},
+{"guess": "fsck.cramfs", "member": true, "name": "fsck.cramfs", "tier": "race", "why": "Checker for cramfs images with its own man page (fsck.cramfs(8))."},
+{"guess": "fsck.minix", "member": true, "name": "fsck.minix", "tier": "race", "why": "Checker for Minix filesystems with its own man page (fsck.minix(8))."},
+{"guess": "getty", "member": true, "name": "getty", "tier": "leak", "why": "Terminal login process spawner with a man page (getty(8))."},
+{"guess": "i386", "member": false, "name": "i386", "tier": "", "why": "Not a separate command; it is an architecture alias for setarch."},
+{"guess": "ionice", "member": true, "name": "ionice", "tier": "leak", "why": "util-linux tool to set I/O scheduling class and priority (ionice(1))."},
+{"guess": "isosize", "member": true, "name": "isosize", "tier": "race", "why": "util-linux tool that reports ISO 9660 filesystem size (isosize(8))."},
+{"guess": "lastb", "member": true, "name": "lastb", "tier": "leak", "why": "Shows failed login attempts, documented in its own man page (lastb(1))."},
+{"guess": "linux32", "member": true, "name": "linux32", "tier": "leak", "why": "util-linux personality wrapper to run as a 32-bit Linux (linux32(8))."},
+{"guess": "linux64", "member": true, "name": "linux64", "tier": "leak", "why": "util-linux personality wrapper to run as a 64-bit Linux (linux64(8))."},
+{"guess": "lslogins", "member": true, "name": "lslogins", "tier": "leak", "why": "util-linux tool that lists user login accounts (lslogins(1))."}]
+stderr: usage: 2278 in, 2993 out
+--- haiku call, 13s, exit 0, prompt 1291 chars, stdout 3568 chars
+uess": "s390", "member": false, "name": "s390", "tier": "", "why": "Not a Unix command; it names a processor architecture."}, {"guess": "s390x", "member": false, "name": "s390x", "tier": "", "why": "Not a Unix command; it names a processor architecture."}, {"guess": "scols-filter", "member": false, "name": "scols-filter", "tier": "", "why": "Not a command I can confidently cite in a standard Unix toolset."}, {"guess": "sections", "member": false, "name": "sections", "tier": "", "why": "Not a standard Unix command."}, {"guess": "setterm", "member": true, "name": "setterm", "tier": "race", "why": "Sets terminal attributes; util-linux command documented in setterm(1)."}, {"guess": "sfdisk", "member": true, "name": "sfdisk", "tier": "leak", "why": "Scriptable partition table manipulator; util-linux command documented in sfdisk(8)."}, {"guess": "shiftwidth", "member": false, "name": "shiftwidth", "tier": "", "why": "A vim option, not an executable program."}, {"guess": "showmatch", "member": false, "name": "showmatch", "tier": "", "why": "A vim option, not an executable program."}, {"guess": "showmode", "member": false, "name": "showmode", "tier": "", "why": "A vim option, not an executable program."}, {"guess": "slowopen", "member": false, "name": "slowopen", "tier": "", "why": "A vi/ex option, not an executable program."}, {"guess": "sulogin", "member": true, "name": "sulogin", "tier": "race", "why": "Single-user mode login prompt; util-linux command documented in sulogin(8)."}]
+stderr: usage: 2291 in, 3024 out
+--- haiku call, 12s, exit 0, prompt 1219 chars, stdout 2503 chars
+y commands like tput or stty."}, {"guess": "terse", "member": false, "name": "terse", "why": "Not a standard Unix command; it is an English adjective."}, {"guess": "uclampset", "member": true, "name": "uclampset", "tier": "heisenbug", "why": "util-linux command that sets utilization clamp values for a process, documented in uclampset(1)."}, {"guess": "unalias", "member": false, "name": "unalias", "why": "A shell builtin rather than a standalone executable program."}, {"guess": "unstable", "member": false, "name": "unstable", "why": "Not a Unix command; it is an English adjective."}, {"guess": "utmpdump", "member": true, "name": "utmpdump", "tier": "race", "why": "util-linux tool that dumps utmp/wtmp login records in readable form, documented in utmpdump(1)."}, {"guess": "warn", "member": false, "name": "warn", "why": "Not a standard Unix command; warning output is handled by echo or printf."}, {"guess": "window", "member": false, "name": "window", "why": "Not a Unix command; it is a generic term or a terminal-multiplexer concept."}, {"guess": "wrapmargin", "member": false, "name": "wrapmargin", "why": "A Vim option, not an executable program."}, {"guess": "wrapscan", "member": false, "name": "wrapscan", "why": "A Vim option, not an executable program."}, {"guess": "writeany", "member": false, "name": "writeany", "why": "Not a real Unix command in any standard toolset."}, {"guess": "x86_64", "member": false, "name": "x86_64", "why": "An CPU architecture name, not a command."}]
+stderr: usage: 2237 in, 2161 out

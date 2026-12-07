@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Root-finding_algorithms",
+   "why": "Wikipedia category of about 37 articles on named root-finding methods (Newton, Halley, Brent, bisection, Ridders, Muller, etc.)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Root-finding_algorithm",
+   "why": "Main overview article that lists bracketing, interpolation and iterative methods (bisection, false position, ITP, secant, Muller, inverse quadratic interpolation, Brent, Newton, Householder, Halley, Steffensen, etc.) with links"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Polynomial_root-finding_algorithms",
+   "why": "Lists named polynomial root-finders: Laguerre, Jenkins\u2013Traub, Durand\u2013Kerner/Weierstrass, Aberth\u2013Ehrlich, Bairstow, Graeffe/Dandelin, Lehmer\u2013Schur, Sturm/Vincent methods, companion-matrix eigenvalue methods, MPSolve, etc."
+  },
+  {
+   "url": "https://mathworld.wolfram.com/Root-FindingAlgorithm.html",
+   "why": "MathWorld entry with a cross-linked list of named root-finding methods"
+  },
+  {
+   "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.root_scalar.html",
+   "why": "SciPy's list of supported method names (a source-code table): bisect, brentq, brenth, ridder, toms748, newton, secant, halley"
+  },
+  {
+   "url": "https://calculus.subwiki.org/wiki/Category:Root-finding_algorithms",
+   "why": "Calculus wiki category of root-finding algorithms (small list, only 3 pages, so low priority)"
+  }
+ ]
+}

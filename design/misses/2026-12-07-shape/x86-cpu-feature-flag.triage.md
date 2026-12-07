@@ -1,0 +1,380 @@
+# Missed-guess triage: x86-cpu-feature-flag.md (2026-12-07)
+
+## x86-cpu-feature-flag · Name an x86 CPU feature flag
+
+- 00H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 01H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 02H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 03H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 04H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 05H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 06H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 07H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 08H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 09H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 0AH (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 0BH (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 0CH (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 0DH (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 0EH (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 0F A2 (×1): not an answer: Opcode bytes of the CPUID instruction, not a feature flag.
+- 0FH (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 0H (×1): not an answer: Bare number, not a CPUID flag or named feature.
+- 1. The Linux/x86 Boot Protocol (×1): not an answer: Numbered section heading from kernel documentation, not a feature flag.
+- 10. Zero Page (×1): not an answer: Numbered section heading from kernel documentation, not a feature flag.
+- 10H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 11. The TLB (×1): not an answer: Numbered section heading from kernel documentation, not a feature flag.
+- 11H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 12. MTRR (×1): not an answer: Numbered heading copied from documentation; the bare flag mtrr is real, but this entry is page text.
+- 12H (×1): not an answer: CPUID leaf number (EAX input value), not a feature flag.
+- 13. PAT (×1): the model's name 'PAT' is already in the bank: Page Attribute Table; reported as the "pat" flag in CPUID and /proc/cpuinfo.
+- 13H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 14H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 15. Control-flow Enforcement Technology (×1): **to the Inbox** as Control-flow Enforcement Technology (race): Intel CET; reported via the "ibt" and "user_shstk" flags in /proc/cpuinfo.
+- 15H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 16. x86 IOMMU Support (×1): not an answer: A descriptive phrase for an IOMMU, which is not a CPU feature flag in CPUID or /proc/cpuinfo.
+- 16H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 17. Intel (×1): not an answer: A vendor name, not a feature flag.
+- 17H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 18. Debugging AMD Zen systems (×1): not an answer: A joke or page-text phrase, not a feature flag.
+- 18H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 19. AMD Memory Encryption (×1): **to the Inbox** as AMD Secure Memory Encryption (race): AMD SME, reported via the "sme" flag in /proc/cpuinfo.
+- 19H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 1=supervisor-state (×1): not an answer: A garbled phrase that matches no real x86 feature flag.
+- 1AH (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 1BH (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 1CH (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 1DH (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 1EH (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 1FH (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 2. DeviceTree Booting (×1): not an answer: A DeviceTree boot concept for non-x86 systems, not an x86 CPU feature flag.
+- 20. AMD HSMP interface (×1): not an answer: A real AMD management interface, but not a CPUID or /proc/cpuinfo feature flag.
+- 20H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 21H (×1): not an answer: A bare hex number; at most a CPUID leaf index, not a feature flag name.
+- 22. Intel Trust Domain Extensions (×1): **to the Inbox** as Intel Trust Domain Extensions (race): Intel TDX, reported as the "tdx_guest" flag in Linux /proc/cpuinfo on TDX guests.
+- 22H (×1): not an answer: A hex-style token, not a flag reported by CPUID or /proc/cpuinfo.
+- 23. Page Table Isolation (×1): **to the Inbox** as PTI (leak): Kernel page table isolation is reported in /proc/cpuinfo as the pti flag.
+- 23H (×1): not an answer: A hex-style token, not a flag reported by CPUID or /proc/cpuinfo.
+- 24. Microarchitectural Data Sampling (×1): not an answer: MDS names a vulnerability class, not a flag; the related md_clear flag is not called this.
+- 24H (×1): not an answer: A hex-style token, not a flag reported by CPUID or /proc/cpuinfo.
+- 25. The Linux Microcode Loader (×1): not an answer: A kernel subsystem, not a CPU feature flag.
+- 25H (×1): not an answer: A hex-style token, not a flag reported by CPUID or /proc/cpuinfo.
+- 26. TSX Async Abort (×1): not an answer: A hardware vulnerability name, not a feature flag.
+- 27. Bus lock detection and handling (×1): **to the Inbox** as bus_lock_detect (race): Bus lock detection is reported in /proc/cpuinfo as the bus_lock_detect flag.
+- 28. USB Legacy support (×1): not an answer: A firmware/BIOS feature, not a CPU feature flag.
+- 29. i386 Support (×1): not an answer: An architecture name, not a CPU feature flag.
+- 29H (×1): not an answer: A hex-style token, not a flag reported by CPUID or /proc/cpuinfo.
+- 2CH (×1): not an answer: A hex-style token, not a flag reported by CPUID or /proc/cpuinfo.
+- 3. x86 Feature Flags (×1): not an answer: The general topic itself, not a specific flag.
+- 30. x86_64 Support (×1): not an answer: An architecture name, not a specific CPU feature flag.
+- 30H (×1): not an answer: A hex-style token, not a flag reported by CPUID or /proc/cpuinfo.
+- 31. In-Field Scan (×1): **to the Inbox** as IFS (heisenbug): In-Field Scan is reported in /proc/cpuinfo as the ifs flag.
+- 32. Shared Virtual Addressing (×1): not an answer: A platform addressing technique with no CPUID or cpuinfo flag of this name.
+- 33. Software Guard eXtensions (×1): the model's name 'SGX' is already in the bank: Software Guard Extensions is reported by CPUID and in /proc/cpuinfo as the sgx flag.
+- 34. Feature status on x86 architecture (×1): not an answer: A documentation page title, not a feature flag.
+- 35. x86-specific ELF Auxiliary Vectors (×1): not an answer: An ELF loader concept, not a CPU feature flag.
+- 36-bit page size extension (×1): the model's name 'PSE-36' is already in the bank: 36-bit Page Size Extension is reported in /proc/cpuinfo as the pse36 flag.
+- 36. Using XSTATE features in user space applications (×1): not an answer: A documentation page title, not a feature flag.
+- 4-operand fused multiply-add instructions (×1): the model's name 'FMA4' is already in the bank: Four-operand FMA is reported in /proc/cpuinfo as the fma4 flag on AMD processors.
+- 4. x86 Topology (×1): not an answer: A documentation topic about core layout, not a feature flag.
+- 40000000H − 4FFFFFFFH (×1): not an answer: This is a reserved CPUID hypervisor leaf range, not a named feature flag.
+- 40H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 41H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 42H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 43H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 44H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 45H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 46H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 47H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 48H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 49H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 4AH (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 4BH (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 4CH (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 4DH (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 4EH (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 4FH (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 5. Kernel level exception handling (×1): not an answer: A numbered phrase describing a kernel concept, not a CPU feature flag.
+- 50H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 51H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 52H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 55H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 56H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 57H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 59H (×1): not an answer: A bare hex number, not a named CPU feature flag.
+- 5AH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 5BH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 5CH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 5DH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 6. Kernel Stacks (×1): not an answer: A numbered section heading from document text, not a CPU feature flag.
+- 60H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 61H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 63H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 64H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 66H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 67H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 68H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 6AH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 6BH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 6CH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 6DH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 7. Kernel Entries (×1): not an answer: A numbered section heading from document text, not a CPU feature flag.
+- 70H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 71H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 72H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 76H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 78H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 79H (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 7AH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 7BH (×1): not an answer: A bare hex value with an H suffix is a CPUID-style number, not a named feature flag.
+- 7CH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 7DH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 7FH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 8. Early Printk (×1): not an answer: Numbered list item naming a kernel boot option (earlyprintk), not a CPU feature flag.
+- 80000000H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000001H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000002H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000003H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000004H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000005H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000006H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000007H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80000008H (×1): not an answer: A CPUID extended leaf number, not a named feature flag.
+- 80H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 82H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 83H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 84H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 85H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 86H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 87H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- 9. ORC unwinder (×1): not an answer: Numbered list item naming a kernel stack unwinder (ORC), not a CPU feature flag.
+- A0H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- AMD K5 (×1): not an answer: A processor model, not a CPU feature flag.
+- AMD K6 (×1): not an answer: A processor model, not a CPU feature flag.
+- AMD K7 (×1): not an answer: A processor model, not a CPU feature flag.
+- AMD K8 (×1): not an answer: K8 is an AMD microarchitecture, not a CPU feature flag.
+- ARC architecture (×1): not an answer: ARC is a non-x86 processor family, not a feature flag.
+- ARM Architecture (×1): not an answer: ARM is a non-x86 architecture, not a feature flag.
+- ARM NEON (×1): not an answer: NEON is an ARM SIMD extension, not an x86 feature flag.
+- ARM64 Architecture (×1): not an answer: ARM64 is a non-x86 architecture, not a feature flag.
+- About (×1): not an answer: A generic UI label, not a CPU feature flag.
+- Administration (×1): not an answer: A generic term, not a CPU feature flag.
+- Alabaster 0.7.16 (×1): not an answer: Alabaster is a Sphinx documentation theme, not a CPU feature flag.
+- All development-process docs (×1): not an answer: This is page text, not a CPU feature flag.
+- B0H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- B1H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- B2H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- B3H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- B4H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- B5H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- B6H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- BAH (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- Basic CPUID Information (×1): not an answer: This names a CPUID leaf 0 section, not a feature flag.
+- Bit # (×1): not an answer: A generic label, not a named CPU feature flag.
+- Brand Index (×1): not an answer: This is a CPUID leaf 1 field, not a feature flag.
+- Build system (×1): not an answer: A software build tool concept, not a CPU feature flag.
+- C0H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- C1H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- C2H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- C3H (×1): not an answer: A bare hex literal, not a named CPU feature flag.
+- C4H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- CAH (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- CPU architectures (×1): not an answer: A general topic, not a specific feature flag.
+- CPU architectures ARC architecture (×1): not an answer: A phrase about architectures, not an x86 feature flag.
+- CPUID (×1): not an answer: CPUID is the instruction used to query flags, not a flag itself.
+- Code of conduct (×1): not an answer: A project policy document, not a CPU feature.
+- Core API (×1): not an answer: A software interface term, not an x86 feature flag.
+- D0H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- D1H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- D2H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- D6H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- D7H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- D8H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- DCH (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- DDH (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- DEBSOURCES (×1): not an answer: A Debian package-source reference, not a CPU feature.
+- DEH (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- December 2023 (×1): not an answer: A date, not a CPU feature flag.
+- Descriptor Value (×1): not an answer: A generic term for a descriptor field, not a named feature flag.
+- Development process (×1): not an answer: A general software process term, not a CPU feature.
+- Development tools (×1): not an answer: A general category, not a CPU feature flag.
+- Documentation (×1): not an answer: A general term, not a CPU feature flag.
+- Driver APIs (×1): not an answer: A software interface category, not a CPU feature flag.
+- Dual processor (×1): not an answer: A hardware configuration, not a named feature flag.
+- E2H (×1): not an answer: A bare hex value, not a named x86 feature flag.
+- E3H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- E4H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- EAH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- EAX Input Value (×1): not an answer: A CPUID register or table column label, not a feature flag.
+- EBH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- ECH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- EL2S4 (×1): **to the Inbox** (judge unsure) as EL2S4 (heisenbug): I do not recognise this as an x86 CPUID or /proc/cpuinfo flag name, so it needs review.
+- Extended Function CPUID Information (×1): not an answer: A descriptive section or leaf heading, not a feature flag.
+- Extended Topology Enumeration Leaf (×1): not an answer: A CPUID leaf (0BH) name, not a feature flag.
+- F0H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- F1H (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- FEH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- FFH (×1): not an answer: A bare hex value, not a named CPU feature flag.
+- Family (×1): not an answer: A CPUID field for processor family, not a feature flag.
+- Fault injection (×1): not an answer: A kernel debugging facility, not a CPU feature flag in /proc/cpuinfo or CPUID.
+- Figure 3-10 (×1): not an answer: A figure reference from documentation text.
+- Figure 3-6 (×1): not an answer: A figure reference from documentation text.
+- Figure 3-7 (×1): not an answer: A figure reference from documentation text.
+- Figure 3-7 and Table 3-10 show encodings for ECX (×1): not an answer: Copied documentation text, not a feature flag.
+- Figure 3-8 (×1): not an answer: A figure reference from documentation text.
+- Figure 3-8 and Table 3-11 show encodings for EDX (×1): not an answer: Copied documentation text, not a feature flag.
+- Figure 3-9 (×1): not an answer: A figure reference from documentation text.
+- Firmware (×1): not an answer: A general category, not a CPU feature flag.
+- Firmware and Devicetree (×1): not an answer: A general category or doc heading, not a CPU feature flag.
+- GNU AGPLv3+ (×1): not an answer: A software license identifier, not a CPU feature flag.
+- Git (×1): not an answer: Git is a version control system, not a CPU feature flag.
+- HAMMER TIME (×1): not an answer: A pop-culture reference, not a CPU feature flag.
+- HELLO KITTY (×1): not an answer: A brand name, not a CPU feature flag.
+- Hacking guide (×1): not an answer: A documentation title, not a CPU feature flag.
+- Home (×1): not an answer: A generic web page label, not a CPU feature flag.
+- IA32_HWP_CAPABILITIES (×1): not an answer: An MSR (model-specific register), not a CPUID or /proc/cpuinfo feature flag.
+- IA32_HWP_REQUEST (×1): not an answer: An MSR (model-specific register), not a CPUID or /proc/cpuinfo feature flag.
+- IA32_HW_FEEDBACK_PTR (×1): not an answer: An MSR (model-specific register), not a CPUID or /proc/cpuinfo feature flag.
+- IA32_HW_FEEDBACK_THREAD_CONFIG (×1): not an answer: An MSR (model-specific register), not a CPUID or /proc/cpuinfo feature flag.
+- IA32_PKG_HDC_CTL (×1): not an answer: An MSR (model-specific register), not a CPUID or /proc/cpuinfo feature flag.
+- IA32_THREAD_FEEDBACK_CHAR (×1): not an answer: An MSR (model-specific register), not a CPUID or /proc/cpuinfo feature flag.
+- IA32_THREAD_STALL (×1): not an answer: An MSR (model-specific register), not a CPUID or /proc/cpuinfo feature flag.
+- Initial EAX Value (×1): not an answer: A CPUID input value concept, not a feature flag.
+- Initial EAX Value AX (×1): not an answer: A CPUID input value concept, not a feature flag.
+- Intel OverDrive ® Processor (×1): not an answer: A product line name, not a CPU feature flag.
+- Intel reserved (×1): not an answer: A label for reserved register bits, not a feature flag.
+- Key Locker Leaf (×1): not an answer: The CPUID leaf 0x19 for Key Locker, not a feature flag itself (the flag is kl/keylocker).
+- Licensing rules (×1): not an answer: A generic legal or documentation topic, not a CPU feature flag.
+- Livepatching (×1): not an answer: A Linux kernel feature, not an x86 CPU feature flag.
+- Locking (×1): not an answer: A general concurrency concept, not a CPU feature flag.
+- LoongArch Architecture (×1): not an answer: A non-x86 CPU architecture, not an x86 feature flag.
+- MBE1C-PC (×1): **to the Inbox** (judge unsure) as MBE1C-PC (heisenbug): Unrecognised code, with no known x86 feature flag by this name.
+- MIPS MDMX (×1): not an answer: A MIPS SIMD extension, not an x86 feature flag.
+- MIPS SIMD (×1): not an answer: A MIPS architecture concept, not an x86 feature flag.
+- MIPS-specific Documentation (×1): not an answer: A documentation heading for MIPS, not a CPU feature flag.
+- MONITOR/MWAIT Leaf (×1): not an answer: This names a CPUID leaf (05H) for MONITOR/MWAIT, not a feature flag.
+- MONOCUB (×1): not an answer: Not a recognised x86 feature flag or CPUID term.
+- Maintainer handbook (×1): not an answer: This is documentation page text, not a CPU feature flag.
+- Model (×1): not an answer: 'model' is a /proc/cpuinfo field, not a feature flag.
+- Nios II Specific Documentation (×1): not an answer: This is documentation page text and refers to a non-x86 Altera processor.
+- No longer updated (×1): not an answer: This is page text, not a CPU feature flag.
+- No longer updated → use Intel documentation (×1): not an answer: This is page text, not a CPU feature flag.
+- Op/En (×1): not an answer: This is an Intel SDM instruction-table column heading, not a feature flag.
+- Opcode (×1): not an answer: An opcode is an instruction encoding, not a CPU feature flag.
+- OpenRISC Architecture (×1): not an answer: OpenRISC is a non-x86 architecture.
+- Original OEM Processor (×1): not an answer: This is a processor-type description, not a feature flag reported by CPUID or /proc/cpuinfo.
+- PA-RISC Architecture (×1): not an answer: PA-RISC is a non-x86 architecture.
+- PA-RISC MAX (×1): not an answer: PA-RISC MAX is a non-x86 extension.
+- PTS (×1): **to the Inbox** as PTS (heisenbug): The Linux /proc/cpuinfo flag 'pts' denotes Intel Package Thermal Status (CPUID.06H:EAX bit 6).
+- Page source (×1): not an answer: This is web-page text, not a CPU feature flag.
+- Processor Type (×1): not an answer: This is a generic label, not a named feature flag.
+- RISC-V architecture (×1): not an answer: RISC-V is a non-x86 architecture.
+- Reporting issues (×1): not an answer: This is page text, not a CPU feature flag.
+- Rust (×1): not an answer: Rust is a programming language, not a CPU feature flag.
+- SPARC VIS (×1): not an answer: VIS is a SPARC extension, not x86.
+- STMicroelectronics (×1): not an answer: This is a company name, not a CPU feature flag.
+- Search (×1): not an answer: This is page UI text, not a CPU feature flag.
+- Show Source (×1): not an answer: This is page UI text, not a CPU feature flag.
+- Skip Quicknav (×1): not an answer: This is page UI text, not a CPU feature flag.
+- Sparc Architecture (×1): not an answer: SPARC is a non-x86 architecture.
+- Sphinx 5.3.0 (×1): not an answer: A documentation-tool version number, not a CPU feature flag.
+- Stats (×1): not an answer: A generic word, not a CPU feature flag.
+- Submitting patches (×1): not an answer: A Linux kernel documentation page title, not a CPU feature flag.
+- Subsystems (×1): not an answer: A generic kernel documentation heading, not a CPU feature flag.
+- SuperH Interfaces Guide (×1): not an answer: A Linux documentation title for the SuperH architecture, not an x86 feature flag.
+- Table 3-10 (×1): not an answer: A table reference from a manual, not a CPU feature flag.
+- Table 3-11 (×1): not an answer: A table reference from a manual, not a CPU feature flag.
+- Table 3-12 (×1): not an answer: A table reference from a manual, not a CPU feature flag.
+- Table 3-13 (×1): not an answer: A table reference from a manual, not a CPU feature flag.
+- Table 3-14 (×1): not an answer: A table reference from a manual, not a CPU feature flag.
+- Table 3-8 (×1): not an answer: A table reference from a manual, not a CPU feature flag.
+- Table 3-9 (×1): not an answer: A table reference from a manual, not a CPU feature flag.
+- Testing guide (×1): not an answer: A kernel documentation page title, not a CPU feature flag.
+- The Debsources developers (×1): not an answer: A group of people, not a CPU feature flag.
+- The Linux Kernel (×1): not an answer: The name of an operating system kernel, not a CPU feature flag.
+- Thermal and Power Management Leaf (×1): not an answer: A CPUID leaf category (leaf 6), not an individual feature flag.
+- Tile Palette 1 Sub-leaf (×1): not an answer: A CPUID sub-leaf (leaf 0x1D), not an individual feature flag.
+- Tracing (×1): not an answer: A generic kernel subsystem name, not a CPU feature flag.
+- Translations (×1): not an answer: A generic documentation term, not a CPU feature flag.
+- Type (×1): not an answer: A generic word, not a CPU feature flag.
+- UMC UMC UMC (×1): not an answer: A repeated string; UMC is an AMD memory controller, not a CPU feature flag.
+- Unimplemented CPUID Leaf Functions (×1): not an answer: A description of CPUID behaviour, not a named feature flag.
+- Unsorted documentation (×1): not an answer: A Linux documentation category heading, not a CPU feature flag.
+- Userspace API (×1): not an answer: A Linux documentation section, not a CPU feature flag.
+- Userspace tools (×1): not an answer: A Linux documentation section, not a CPU feature flag.
+- VCS (×1): not an answer: An abbreviation for version control system, not an x86 CPU feature flag.
+- VIA C3 (×1): not an answer: A VIA processor family, not a feature flag.
+- VIA C7 (×1): not an answer: A VIA processor family, not a feature flag.
+- Writing documentation (×1): not an answer: Page text, not a CPU feature flag.
+- Xtensa Architecture (×1): not an answer: Tensilica's non-x86 processor architecture, not an x86 feature flag.
+- ZO (×1): not an answer: Not a recognised CPUID or /proc/cpuinfo flag.
+- arch (×1): not an answer: A generic word, not a named x86 feature flag.
+- area (×1): not an answer: A generic word, not a CPU feature flag.
+- asm (×1): not an answer: Short for assembly, not a CPU feature flag.
+- assembly language (×1): not an answer: A programming language category, not a CPU feature flag.
+- better source needed (×1): not an answer: Page text, not a CPU feature flag.
+- by page (×1): not an answer: Page text, not a CPU feature flag.
+- cache associativity (×1): not an answer: A cache design property, not a feature flag reported by CPUID or cpuinfo.
+- coherency line size (×1): not an answer: A cache-line size value, not a feature flag.
+- compare-and-swap (×1): not an answer: A general concept; the related flag is cx8 or cx16, not this name.
+- context switching (×1): not an answer: An OS concept, not a CPU feature flag.
+- copyright and licenses (×1): not an answer: Page text, not a CPU feature flag.
+- download (×1): not an answer: A generic word, not a CPU feature flag.
+- duplicates (×1): not an answer: A generic word, not a CPU feature flag.
+- dynamic binary translation (×1): not an answer: A software technique, not a CPU feature flag.
+- file content (×1): not an answer: Page text, not a CPU feature flag.
+- in 2013 (×1): not an answer: Page text, not a CPU feature flag.
+- in suites (×1): not an answer: Page text, not a CPU feature flag.
+- include (×1): not an answer: A C preprocessor keyword, not a CPU feature flag.
+- lib- (×1): not an answer: A fragment of a library name, not a CPU feature flag.
+- lib1 (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- lib2 (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- lib3 (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- lib6 (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- liba (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libb (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libc (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it is the C library's name, not a CPU flag.
+- libd (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libe (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libf (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libg (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libh (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libi (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libj (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libk (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libl (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libm (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it is the math library's name, not a CPU flag.
+- libn (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libo (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libp (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libq (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libr (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libs (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libt (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libu (×1): not an answer: Not a CPUID feature bit or /proc/cpuinfo flag; it looks like a library filename.
+- libv (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- libw (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- libx (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- liby (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- libz (×1): not an answer: A compression library (zlib), not a CPU feature flag.
+- links (×1): not an answer: A text-mode web browser, not a CPU feature flag.
+- linux (×1): not an answer: An operating system kernel, not a CPU feature flag.
+- m68k Architecture (×1): not an answer: A Motorola 68000-family architecture, not an x86 feature flag.
+- make it understandable to non-experts (×1): not an answer: An instruction phrase, not a CPU feature flag.
+- microarchitecture (×1): not an answer: A general design concept, not a named CPU feature flag.
+- model-specific registers (×1): not an answer: A category of CPU registers, not a feature flag.
+- parent folder (×1): not an answer: A filesystem term, not a CPU feature flag.
+- powerpc (×1): not an answer: A non-x86 processor architecture, not an x86 feature flag.
+- processor supplementary instruction (×1): not an answer: A descriptive phrase, not a named CPU feature flag.
+- processor topology identification (×1): not an answer: A descriptive phrase for a CPUID function, not a feature flag name.
+- qa-debsources@lists.alioth.debian.org (×1): not an answer: An email address for a mailing list, not a CPU feature flag.
+- s390 Architecture (×1): not an answer: An IBM mainframe architecture, not an x86 feature flag.
+- share a physical processor (×1): not an answer: A descriptive phrase, not a CPU feature flag.
+- size (×1): not an answer: A generic word, not a CPU feature flag.
+- sources (×1): not an answer: A generic word, not a CPU feature flag.
+- trusted execution environment (×1): not an answer: A general security concept, not a named CPU feature flag.
+- use Intel documentation (×1): not an answer: An instruction phrase, not a CPU feature flag.
+- view license information (×1): not an answer: An interface instruction, not a CPU feature flag.
+- x86 (×1): not an answer: The architecture family itself, not a specific feature flag.
+- x86-specific Documentation (×1): not an answer: A documentation phrase, not a CPU feature flag.
+- x86-specific Documentation 1. The Linux/x86 Boot Protocol (×1): not an answer: This is a section heading from the Linux kernel's x86 boot documentation, not a CPU feature flag.

@@ -1,0 +1,213 @@
+# Missed-guess triage: online-shopping-site.md (2026-12-07)
+
+## online-shopping-site · Name an online shopping site
+
+- 10-15% fees to seller (×1): not an answer: A fee description, not a site.
+- 10-15% of the project value [ 3 ] (×1): not an answer: A fragment of text, not a site.
+- 35% mark-up (×1): not an answer: A pricing term, not a site.
+- 360networks (×1): not an answer: A telecom network company, not a shop.
+- 58.com (×1): **to the Inbox** as 58.com (race): A major Chinese classifieds marketplace, which the prompt includes.
+- @Home Network (×1): not an answer: A former broadband ISP, not a shop.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: An alphabet string, not a site.
+- ANGI Homeservices Inc (×1): not an answer: A home-services booking marketplace, not an online goods shop.
+- AOL (×1): not an answer: An ISP and portal, not primarily a shopping site.
+- AWS (×1): not an answer: A cloud platform, not a shop.
+- Access to legal advice for consumers. [ 8 ] (×1): not an answer: A text fragment, not a site.
+- Akamai Technologies (×1): not an answer: A content delivery network company, not a shop.
+- Amazon.com Home Services (×1): not an answer: A service feature within Amazon, not a separate shopping site.
+- As seen on TV (×1): **to the Inbox** (judge unsure) as As Seen on TV (race): A product brand with an online store, but unclear whether it counts as a notable site.
+- Automated Housing Referral Network (×1): not an answer: A housing referral system, not a shop.
+- B2B e-commerce (×1): not an answer: A generic business model, not a named site.
+- B2C (×1): not an answer: A generic business model, not a named site.
+- B2W (×1): **to the Inbox** as B2W (race): B2W Digital ran major Brazilian online retailers like Submarino and Shoptime.
+- Baby Bob (×1): not an answer: Not a known shopping site.
+- Bob Davis (×1): not an answer: A person's name, not a site.
+- Booking Holdings (×1): not an answer: A travel booking company, not a goods shop.
+- Brent Hoberman (×1): not an answer: A person's name, not a site.
+- CBS (×1): not an answer: A television network, not a shop.
+- CKS Group (×1): not an answer: An advertising agency, not a shop.
+- CareerArc Social Recruiting (×1): not an answer: A recruiting service, not a shop.
+- Category:Freelance marketplace websites (×1): not an answer: A Wikipedia category title, not a named shopping site.
+- Charging service provider for increased access to leads (×1): not an answer: A description of a business model, not a named site.
+- Chely Wright (×1): not an answer: A country singer, not a website.
+- City of Industry (×1): not an answer: A city in California, not a website.
+- Cobalt Networks (×1): not an answer: A server appliance company, not a shopping site.
+- Commerce One (×1): **to the Inbox** (judge unsure) as Commerce One (race): Late-1990s B2B procurement software firm that ran a business marketplace, so it is borderline and not clearly a consumer shopping site.
+- Companies with an annual revenue of over US$4 billion (×1): not an answer: A category description, not a named site.
+- DSL (×1): not an answer: A broadband connection technology, not a website.
+- Daniel Aegerter (×1): not an answer: A person's name, not a website.
+- Daum Communications Corporation (×1): not an answer: A Korean internet portal company, not primarily a shopping site.
+- David Bohnett (×1): not an answer: A person (GeoCities founder), not a website.
+- David Filo (×1): not an answer: A person (Yahoo co-founder), not a website.
+- David Perry (×1): not an answer: A person (game developer), not a website.
+- Dial A Vet (×1): not an answer: A veterinary service, not a goods shopping site.
+- Digital Insight (×1): not an answer: An online banking software company, not a shopping site.
+- Disney Streaming (×1): not an answer: A video streaming service, not a shopping site.
+- Dixie Chicks (×1): not an answer: A music group, not a website.
+- Donald E Brown (×1): not an answer: A person's name, not a website.
+- EHealthInsurance (×1): not an answer: An online insurance broker, not a goods shopping site.
+- Endurance International Group (×1): not an answer: A web hosting company, not a shopping site.
+- Eric Brewer (×1): not an answer: A person (computer scientist), not a website.
+- Evan Thornley (×1): not an answer: A person (Australian tech entrepreneur), not a website.
+- Exela Technologies (×1): not an answer: A business process automation company, not a shopping site.
+- F.Y (×1): not an answer: An incomplete fragment that names no shopping site.
+- Faith Hill (×1): not an answer: A singer, not a website.
+- Fees charged to campground owners (×1): not an answer: Describes a fee, not a shopping site.
+- Fees charged to contractors and employer (×1): not an answer: Describes fees, not a shopping site.
+- Fees charged to veterinarians and pet owners (×1): not an answer: Describes fees, not a shopping site.
+- Fees for upgraded ads and featured placements (×1): not an answer: Describes advertising fees, not a shopping site.
+- Fees to upgrade ad listing (×1): not an answer: Describes advertising fees, not a shopping site.
+- Fiverr charges a flat 20% fee to the Seller (×1): not an answer: Page text about fees; the named platform sells freelance services rather than goods.
+- Freelance marketplace websites (×1): not an answer: A generic category, not a named site.
+- Global Crossing (×1): not an answer: A telecommunications company, not a shopping site.
+- Global Electronic Music Marketplace (×1): **to the Inbox** (judge unsure) as Global Electronic Music Marketplace (heisenbug): Not recognised as a notable online store; likely a trade event or B2B marketplace.
+- Gumroad charges a flat 10% fee to the Seller (×1): not an answer: Page text about fees rather than a site name.
+- Howard Jonas (×1): not an answer: A person, the IAC executive, not a shopping site.
+- Hum Mart (×1): **to the Inbox** (judge unsure) as Hum Mart (heisenbug): Not recognised as a known online store.
+- IAC (×1): not an answer: A holding company, not primarily an online shop.
+- IBM (×1): not an answer: A technology company, not an online shop.
+- IGE (×1): **to the Inbox** (judge unsure) as IGE (race): Possibly the IGE virtual-goods marketplace, but not certain.
+- Interactive Intelligence (×1): not an answer: A software company, not a shopping site.
+- Internet service provider (×1): not an answer: A generic category, not a named site.
+- Internet service providers (×1): not an answer: A generic category, not a named site.
+- JSTOR (×1): not an answer: An academic journal archive, not a shopping site.
+- James H. Clark (×1): not an answer: A person, the Netscape founder, not a shopping site.
+- Jason Olim (×1): not an answer: A person, a CDnow co-founder, not a site.
+- Jerry Yang (×1): not an answer: A person, the Yahoo co-founder, not a shopping site.
+- Jim Rutt (×1): not an answer: A person, not a shopping site.
+- Joe Kraus (×1): not an answer: A person, an Excite co-founder, not a shopping site.
+- Joseph Park (×1): not an answer: A person name, not a shopping site.
+- Kevin O'Leary (×1): not an answer: A person (TV personality and investor), not a shopping site.
+- LBRY (×1): not an answer: A decentralised content-sharing platform, not a shop.
+- Larry Augustin (×1): not an answer: A person (tech executive), not a site.
+- Las Vegas (×1): not an answer: A city.
+- LeAnn Rimes (×1): not an answer: A person (singer), not a site.
+- Lead generation (×1): not an answer: A marketing concept, not a site.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance page text, not a site.
+- Liquid Audio (×1): **to the Inbox** (judge unsure) as Liquid Audio (race): Mainly a music software company; it ran an online music store, so the fit is borderline.
+- List of companies affected by the dot-com bubble (×1): not an answer: A Wikipedia list page, not a shop.
+- List of largest United States–based employers globally (×1): not an answer: A Wikipedia list page, not a shop.
+- List of largest companies by revenue (×1): not an answer: A Wikipedia list page, not a shop.
+- List of largest employers (×1): not an answer: A Wikipedia list page, not a shop.
+- List of largest manufacturing companies by revenue (×1): not an answer: A Wikipedia list page, not a shop.
+- List of largest technology companies by revenue (×1): not an answer: A Wikipedia list page, not a shop.
+- List of online marketplaces (×1): not an answer: A list page, not a named site.
+- Maker's Row (×1): **to the Inbox** as Maker's Row (race): A US online marketplace connecting brands with apparel manufacturers.
+- Mark Cuban (×1): not an answer: A person (entrepreneur), not a site.
+- Marketplace for creative digital services (×1): not an answer: A generic description, not a named site.
+- Marketplace for teachers to create and offer courses (×1): not an answer: A generic description, not a named site.
+- Martha Lane Fox (×1): not an answer: A person (Lastminute.com co-founder), not a site.
+- MovieTickets.com (×1): **to the Inbox** (judge unsure) as MovieTickets.com (race): A real online ticket seller, but tickets are not clearly goods, so the fit is borderline.
+- Natalie Cole (×1): not an answer: A person (singer), not a site.
+- Naveen Jain (×1): not an answer: A person (tech entrepreneur), not a site.
+- Nettement Chic (×1): **to the Inbox** (judge unsure) as Nettement Chic (heisenbug): I don't recognise this name; it may be a small online boutique but I can't confirm it.
+- Nortel Networks Corporation (×1): not an answer: A telecom equipment company, not a shop.
+- NorthPoint Communications (×1): not an answer: A DSL internet service provider, not an online shopping site.
+- Online auction websites of the United States (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Australia (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Bangladesh (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Canada (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of China (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of France (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Germany (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of India (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Indonesia (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Iran (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Japan (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of New Zealand (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Nigeria (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Portugal (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Russia (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Singapore (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of South Africa (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of South Korea (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of Spain (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of the Netherlands (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of the United Kingdom (×1): not an answer: A generic category, not a named website.
+- Online marketplaces of the United States (×1): not an answer: A generic category, not a named website.
+- Online trading community (×1): not an answer: A generic category, not a named website.
+- Oracle Corporation (×1): not an answer: An enterprise software company, not an online shopping site.
+- PCM (×1): **to the Inbox** as PCM (leak): PCM (PC Mall, Inc.) ran PCMall.com, a notable online computer retailer.
+- PLX Technology (×1): not an answer: A semiconductor company, not an online shop.
+- Paramount Streaming (×1): not an answer: A video streaming service, not a shopping site.
+- Pete Musser (×1): not an answer: A person's name, not a website.
+- Premium subscription for attorneys. [ 7 ] (×1): not an answer: Page text with a citation marker, not a site name.
+- Private electronic market (×1): not an answer: A generic description of a B2B marketplace model, not a named instance.
+- Robert Levitan (×1): not an answer: A person's name, not a website.
+- Roblox Corporation (×1): not an answer: A gaming platform company, not an online shop.
+- SAP (×1): not an answer: An enterprise software company, not an online shop.
+- SERVIZ (×1): **to the Inbox** (judge unsure) as SERVIZ (heisenbug): I do not recognise this as a shopping site, so it needs review.
+- SaaS-Enabled Marketplace model (×1): not an answer: A generic business-model description, not a named site.
+- Sabre Corporation (×1): not an answer: A travel technology company, not an online shop.
+- South Korea (×1): not an answer: A country, not a website.
+- Steel Connect (×1): not an answer: A supply-chain and direct-marketing company, not an online shop.
+- Steve Kirsch (×1): not an answer: A person's name, not a website.
+- StorageTreasures.com (×1): **to the Inbox** as StorageTreasures.com (heisenbug): An online auction marketplace for self-storage unit contents.
+- Sugar Ray (×1): not an answer: A rock band, not a website.
+- Surplus Record Machinery & Equipment Directory (×1): **to the Inbox** (judge unsure) as Surplus Record Machinery & Equipment Directory (heisenbug): A used-equipment directory that may be a classifieds marketplace, but I cannot confirm an online store.
+- TIBCO Software (×1): not an answer: An enterprise software company, not an online shop.
+- Terra Networks (×1): not an answer: An internet service provider and portal company, not an online shop.
+- The Brian Setzer Orchestra (×1): not an answer: A band, not a website.
+- Think Tools (×1): not an answer: Not a recognised online shopping site.
+- This list may not reflect recent changes (×1): not an answer: Page text, not a site name.
+- Timothy Koogle (×1): not an answer: A person's name, not a website.
+- Todd Wagner (×1): not an answer: A person's name, not a website.
+- Tony Bennett (×1): not an answer: A singer, not an online shopping site.
+- UUNET (×1): not an answer: An early internet service provider, not an online shop.
+- United Online (×1): not an answer: An internet service and email company, not an online shop.
+- United States (×1): not an answer: A country.
+- Unity Technologies (×1): not an answer: A game engine company, not an online shop.
+- VHX (×1): not an answer: A video streaming platform, not an online shop.
+- VK (×1): not an answer: A social network, not an online shop.
+- Walter Buckley (×1): not an answer: A person, not an online shop.
+- Warner Bros. Discovery (×1): not an answer: A media company, not an online shop.
+- WebChat Broadcasting System (×1): not an answer: An early online chat and broadcasting service, not an online shop.
+- Whoopi Goldberg (×1): not an answer: An actress, not an online shop.
+- World Online (×1): not an answer: An internet service provider, not an online shop.
+- adding citations to reliable sources (×1): not an answer: Wikipedia page text, not a website.
+- adding missing items (×1): not an answer: Edit-summary text, not a website.
+- billionaires (×1): not an answer: A group of people, not a website.
+- books (×1): not an answer: A generic product category, not a named site.
+- broadband (×1): not an answer: A technology, not a website.
+- broker (×1): not an answer: A generic role, not a named site.
+- business-to-business (×1): not an answer: A business model, not a website.
+- category (×1): not an answer: A generic concept, not a website.
+- citation needed (×1): not an answer: Wikipedia template text, not a website.
+- compact discs (×1): not an answer: A physical media format, not a website.
+- corporate spin-off (×1): not an answer: A business term, not a website.
+- digital currency (×1): not an answer: A concept, not a website.
+- direct bank (×1): not an answer: A generic type of bank, not a named online shop.
+- documentary film (×1): not an answer: A film genre, not a website or app.
+- dot-com bubble (×1): not an answer: A historical market event, not a shopping site.
+- dot-com companies (×1): not an answer: A generic category, not a named site.
+- dot-com party (×1): not an answer: A joke or social event, not a website.
+- dynamic list (×1): not an answer: A programming data-structure term, not a site.
+- editing the page (×1): not an answer: Wikipedia page text, not a site.
+- improve this article (×1): not an answer: Wikipedia page text, not a site.
+- incomplete (×1): not an answer: A generic word, not a site.
+- information technology (×1): not an answer: A field of study, not a website.
+- inktomi (×1): not an answer: A search and infrastructure software company that did not run a shopping site.
+- internet (×1): not an answer: A network, not a shopping site.
+- internet service providers (×1): not an answer: A generic category of companies, not a shopping site.
+- list of largest technology companies by revenue (×1): not an answer: A Wikipedia list title, not a site.
+- market capitalization (×1): not an answer: A finance metric, not a site.
+- more citations (×1): not an answer: Wikipedia page text, not a site.
+- news (×1): not an answer: A generic word, not a shopping site.
+- newspapers (×1): not an answer: A media category, not a shopping site.
+- online auction (×1): not an answer: A generic format, not a named site.
+- online marketplaces (×1): not an answer: A generic category, not a named site.
+- online music stores (×1): not an answer: A generic category, not a named site.
+- online shopping (×1): not an answer: The concept itself, not a named site.
+- personal computer (×1): not an answer: A hardware category, not a site.
+- reliable sources (×1): not an answer: Wikipedia page text, not a site.
+- removed (×1): not an answer: A generic word, not a site.
+- revenue (×1): not an answer: A finance term, not a site.
+- scholar (×1): not an answer: Scholar is a academic search engine, not an online shopping site.
+- social networking service (×1): not an answer: This is a generic category of website, not a named online shopping site.
+- stock split (×1): not an answer: This is a financial term for a share-count adjustment, not a shopping site.
+- storage area network (×1): not an answer: This is a networking architecture, not an online shopping site.
+- trade magazine (×1): not an answer: This is a type of publication, not an online shopping site.
+- videotelephony (×1): not an answer: This is a technology for video calls, not an online shopping site.
+- web development (×1): not an answer: This is a discipline for building websites, not an online shopping site.
+- web portal (×1): not an answer: A web portal is a category of gateway site, not a named online shopping site.
+- wework (×1): not an answer: WeWork is a coworking and office-space company, not an online shopping site.

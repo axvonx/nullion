@@ -1,0 +1,963 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## database · Name a database
+- /rdb · ×1
+- 1010data · ×1
+- AGPLv3 · ×1
+- AIX · ×1
+- API · ×1
+- Actian · ×1
+- Altibase [ 158 ] · ×1
+- AmigaOS · ×1
+- Android · ×1
+- AnzoGraph DB · ×1
+- Apache · ×1
+- Apache License · ×1
+- Apache License 2.0 · ×1
+- Arango · ×1
+- Aria · ×1
+- Attribute-based access control · ×1
+- B+ tree · ×1
+- B- · ×1
+- BSD · ×1
+- BigchainDB [ 35 ] · ×1
+- Binary · ×1
+- Bitmap · ×1
+- Blobs · ×1
+- Boolean · ×1
+- Brute-force protection · ×1
+- CORAL · ×1
+- CQL++ · ×1
+- CQLite · ×1
+- CSQL · ×1
+- CSV Comp DB · ×1
+- CUBRID [ 160 ] · ×1
+- Carnegie Mellon Database Group · ×1
+- Cedalio · ×1
+- CedarDB · ×1
+- ChaiSQL · ×1
+- Cheetah · ×1
+- CheetahDB · ×1
+- ChromoDB · ×1
+- Chronicle Map · ×1
+- Chronix · ×1
+- ChronoVec · ×1
+- ClearDB · ×1
+- ClickHouse Cloud · ×1
+- CloseVector · ×1
+- Cloud BigTable · ×1
+- Cloud Memorystore · ×1
+- Cloud SQL · ×1
+- CloudSearch · ×1
+- Cloudant · ×1
+- Cloudberry · ×1
+- CloverDB · ×1
+- Clustrix DB · ×1
+- Clustrix DB [ 159 ] · ×1
+- CoGaDB · ×1
+- CodernityDB · ×1
+- CogDB · ×1
+- Coherence · ×1
+- Column · ×1
+- Common table expressions · ×1
+- Compass · ×1
+- CompleteDB · ×1
+- ComposeDB · ×1
+- ComputeDB · ×1
+- ConceptBase.cc · ×1
+- Concourse · ×1
+- Condensation · ×1
+- ConfluxDB · ×1
+- Consus · ×1
+- Contact · ×1
+- CoreObject · ×1
+- CozoDB · ×1
+- Crescando · ×1
+- CrossDB · ×1
+- CrowdDB · ×1
+- CruzDB · ×1
+- Cubrick · ×1
+- CurioDB · ×1
+- CursusDB · ×1
+- D. Richard Hipp · ×1
+- DATAllegro · ×1
+- DB-Engines Ranking of Relational DBMS · ×1
+- DB4IoT · ×1
+- DB5 · ×1
+- DB9 · ×1
+- DBIX · ×1
+- DBMS-20 · ×1
+- DBMaker · ×1
+- DBreeze · ×1
+- DBx1000 · ×1
+- DDL · ×1
+- DIRECT · ×1
+- DMBS comparison by SQL Workbench · ×1
+- DMSII · ×1
+- Daffodil DB · ×1
+- DalmatinerDB · ×1
+- Dare-DB · ×1
+- Data domain · ×1
+- DataBlitz · ×1
+- DataFusion · ×1
+- DataScript · ×1
+- DataStax · ×1
+- Database Name · ×1
+- Datacom · ×1
+- Datahike · ×1
+- Datalevin · ×1
+- Datascope · ×1
+- Dataupia · ×1
+- DeepDB · ×1
+- DefraDB · ×1
+- DegDB · ×1
+- Delta Lake · ×1
+- DensoDB · ×1
+- DeveelDB · ×1
+- DeviceSQL · ×1
+- DiceDB · ×1
+- DiggyDB · ×1
+- DittoBitto · ×1
+- Djondb · ×1
+- Dnaerys · ×1
+- DocumentDB · ×1
+- Doxa · ×1
+- Dqlite · ×1
+- Dragonfly · ×1
+- Dremio · ×1
+- DriftDB · ×1
+- Drill · ×1
+- DruideDB · ×1
+- DuctileDB · ×1
+- DyBASE · ×1
+- DynomiteDB · ×1
+- ENEA AB · ×1
+- EPL · ×1
+- EVCache · ×1
+- EXASOL AG · ×1
+- Earthstar · ×1
+- EaseDB · ×1
+- EasyDB · ×1
+- EchoDB · ×1
+- EcoDB · ×1
+- Edis · ×1
+- EffiProz · ×1
+- Egres · ×1
+- EiB · ×1
+- EinsteinDB · ×1
+- ElaSQL · ×1
+- Elara DB · ×1
+- ElephantDB · ×1
+- Elevator · ×1
+- EliasDB · ×1
+- Embarcadero Technologies · ×1
+- EmbedDB · ×1
+- Encompass · ×1
+- Endatabas · ×1
+- Endeca · ×1
+- Endee · ×1
+- Engram · ×1
+- Engula · ×1
+- EnnoDB · ×1
+- Epsilla · ×1
+- EraDB · ×1
+- Espresso · ×1
+- Essentia · ×1
+- EuclidOLAP · ×1
+- EuclidesDB · ×1
+- Eva · ×1
+- EventQL · ×1
+- EventSourcingDB · ×1
+- EvolvSQL · ×1
+- Except · ×1
+- Express · ×1
+- Expression · ×1
+- ExtendDB · ×1
+- EyeDB · ×1
+- FASTER · ×1
+- FBase · ×1
+- Falcon · ×1
+- Fallen-8 · ×1
+- FastDB · ×1
+- FastObjects · ×1
+- FatDB · ×1
+- FathomDB · ×1
+- FaunaDB · ×1
+- FeatureForm · ×1
+- FerresDB · ×1
+- FerretDB · ×1
+- Ferrite · ×1
+- FileDB · ×1
+- FileDb · ×1
+- FileMaker [ 161 ] · ×1
+- FiloDB · ×1
+- FinchDB · ×1
+- FineDB · ×1
+- Firebase · ×1
+- Firebird [ 162 ] · ×1
+- Fireproof · ×1
+- FirstSQL/J · ×1
+- Fjall · ×1
+- FlashDB · ×1
+- FlashFiler · ×1
+- FleetDB · ×1
+- Floating point · ×1
+- Floe · ×1
+- Fongo · ×1
+- ForestDB · ×1
+- FramerD · ×1
+- Freeware · ×1
+- Frigatebird · ×1
+- FrostDB · ×1
+- FuelDB · ×1
+- Full-text · ×1
+- Function · ×1
+- FusionDB · ×1
+- GDBM · ×1
+- GIN · ×1
+- GIS Federal · ×1
+- GNU SQL Server · ×1
+- GOLD STAR · ×1
+- GOODS · ×1
+- GPL · ×1
+- GRACE · ×1
+- GUI · ×1
+- Gadfly · ×1
+- Gaffer · ×1
+- Gaia · ×1
+- Gamma · ×1
+- Garnet · ×1
+- Gel · ×1
+- Genesis DB · ×1
+- GenieDB · ×1
+- GenomicsDB · ×1
+- GenosDB · ×1
+- GeoSpock DB · ×1
+- Geode · ×1
+- GhostDB · ×1
+- GiB · ×1
+- GiST · ×1
+- GigaBASE · ×1
+- GitDB · ×1
+- GitHub · ×1
+- GlareDB · ×1
+- GlobalsDB · ×1
+- Glowdust · ×1
+- Gnocchi · ×1
+- GoatDB · ×1
+- GoldenDB · ×1
+- Goldilocks · ×1
+- Google · ×1
+- Google F1 · ×1
+- Google Trends · ×1
+- GoshawkDB · ×1
+- Grafeo · ×1
+- GraphLite · ×1
+- GrapheekDB · ×1
+- GrapheneDB · ×1
+- Graphik · ×1
+- Graviton · ×1
+- GreatSQL · ×1
+- Groonga · ×1
+- H-Store · ×1
+- HAWQ · ×1
+- HCL Technologies · ×1
+- HPE NonStop SQL · ×1
+- HSQLDB [ 163 ] · ×1
+- HStreamDB · ×1
+- HTTP · ×1
+- Hadapt · ×1
+- Hadoop · ×1
+- HailDB · ×1
+- Haixun · ×1
+- HaloDB · ×1
+- HaloDB Revive · ×1
+- HampusDB · ×1
+- HanoiDB · ×1
+- HarperDB · ×1
+- Hash · ×1
+- HaystackDB · ×1
+- HeavyDB · ×1
+- Hekaton · ×1
+- HelinDB · ×1
+- HelixDB · ×1
+- HerdDB · ×1
+- Hewlett Packard Enterprise · ×1
+- HexaDB · ×1
+- HexxlaDB · ×1
+- HiRDB · ×1
+- HighContext · ×1
+- Histore · ×1
+- Hive · ×1
+- HollowDB · ×1
+- HoraeDB · ×1
+- HorizonDB · ×1
+- HugeGraph · ×1
+- Husky · ×1
+- HyPer · ×1
+- HydrAIDE · ×1
+- Hydra · ×1
+- HydraDB · ×1
+- HyperDB · ×1
+- HyperDex · ×1
+- HyperbyteDB · ×1
+- Hyrise · ×1
+- IQ · ×1
+- IQrypt · ×1
+- IRIS · ×1
+- ISO/IEC 9075-9 · ×1
+- IceFireDB · ×1
+- Icecoal · ×1
+- Illustra · ×1
+- ImmortalDB · ×1
+- Immutable · ×1
+- Impala · ×1
+- InMemory.Net · ×1
+- Indeed · ×1
+- IndraDB · ×1
+- InfiniSQL · ×1
+- Infinity · ×1
+- Infino · ×1
+- InfoFrame · ×1
+- InfoGrid · ×1
+- Informix Dynamic Server [ 164 ] · ×1
+- Ingres [ 165 ] · ×1
+- Inner joins · ×1
+- InnoDB · ×1
+- Instant · ×1
+- InstantDB · ×1
+- Integer · ×1
+- InterSystems IRIS Data Platform · ×1
+- Intersect · ×1
+- IonDB · ×1
+- Irmin · ×1
+- IssunDB · ×1
+- JSDB · ×1
+- JSON · ×1
+- JSONBin.io · ×1
+- JSqlDb · ×1
+- JabrDB · ×1
+- Jackrabbit · ×1
+- JameSQL · ×1
+- Jazz · ×1
+- Jena · ×1
+- JinDB · ×1
+- Joedb · ×1
+- JoinBase · ×1
+- JuliaDB · ×1
+- JunoDB · ×1
+- Just Logic/SQL · ×1
+- JustOneDB · ×1
+- JustinDB · ×1
+- KVDB · ×1
+- KVdb · ×1
+- KahaDB · ×1
+- Kai · ×1
+- KantoDB · ×1
+- Kappa · ×1
+- KarelDB · ×1
+- KekeDB · ×1
+- KektorDB · ×1
+- KenobiDB · ×1
+- Kerf · ×1
+- KeyVal · ×1
+- KingDB · ×1
+- Kinto · ×1
+- KirbyBase · ×1
+- KitaroDB · ×1
+- KiviDB · ×1
+- Kognitio · ×1
+- Krati · ×1
+- Kronicler · ×1
+- Kronotop · ×1
+- Kubl · ×1
+- Kudu · ×1
+- Kunlun · ×1
+- Kvrocks · ×1
+- Kyoto Cabinet · ×1
+- Kyuubi · ×1
+- LEAP · ×1
+- LGPL · ×1
+- LINCKS · ×1
+- LadybugDB · ×1
+- LanceDB · ×1
+- Lazer · ×1
+- LazyDB · ×1
+- Lealone · ×1
+- LeanStore · ×1
+- Learn how and when to remove this message · ×1
+- LesbianDB · ×1
+- LightCloud · ×1
+- LightDB · ×1
+- LinDB · ×1
+- LineairDB · ×1
+- LingoDB · ×1
+- LinkedIn · ×1
+- LintDB · ×1
+- Linter SQL RDBMS 10 · ×1
+- Linux · ×1
+- Linux on IBM Z · ×1
+- List of NoSQL software and tools · ×1
+- List of relational database management systems · ×1
+- LittleD · ×1
+- LlamaDB · ×1
+- LocalSQL · ×1
+- LocustDB · ×1
+- LogicBlox · ×1
+- LogosDB · ×1
+- LokiVector · ×1
+- LonaDB · ×1
+- LotusDB · ×1
+- LowDB · ×1
+- Lucene · ×1
+- LungoDB · ×1
+- MDBM · ×1
+- MDBMS · ×1
+- MLDB · ×1
+- MMAP · ×1
+- MMKV · ×1
+- MPL · ×1
+- MUFFIN · ×1
+- Machbase · ×1
+- Magma · ×1
+- MammothDB · ×1
+- MangoDB · ×1
+- Manhattan · ×1
+- MapR-DB · ×1
+- MarcelloDB · ×1
+- MariaDB Community · ×1
+- MariaDB Corporation · ×1
+- MariaDB [ 166 ] · ×1
+- Mariposa · ×1
+- Materialize · ×1
+- Materialized view · ×1
+- Matisse · ×1
+- Mckoi SQL Database · ×1
+- MemCP · ×1
+- Memstate · ×1
+- Mentat · ×1
+- MenteDB · ×1
+- Merge joins · ×1
+- MetalBase · ×1
+- Microsoft · ×1
+- Microsoft Access Access Database Engine · ×1
+- Microsoft Azure Cosmos DB · ×1
+- Microsoft Azure SQL Database · ×1
+- Microsoft SQL Server Compact · ×1
+- Microsoft SQL Server [ 167 ] · ×1
+- MillenniumDB · ×1
+- Mimir · ×1
+- Mobile · ×1
+- MobyDB · ×1
+- Mondrian · ×1
+- MongoDB Atlas · ×1
+- Mongrel · ×1
+- MonographDB · ×1
+- Monotone · ×1
+- MorphOS · ×1
+- MotherDuck · ×1
+- Multigres · ×1
+- Multiversion concurrency control · ×1
+- MuopDB · ×1
+- Mussel · ×1
+- MyISAM · ×1
+- MySQL Workbench · ×1
+- MySQL [ 159 ] · ×1
+- MyScaleDB · ×1
+- NDB Cluster · ×1
+- NDatabase · ×1
+- NEO · ×1
+- NamiDB · ×1
+- Nanolat · ×1
+- Napa · ×1
+- NarayanaDB · ×1
+- NavDB · ×1
+- NeDB · ×1
+- NeoDatis ODB · ×1
+- Neon · ×1
+- Neoview · ×1
+- Neptune · ×1
+- Netlify Database · ×1
+- Neug · ×1
+- NeuroDB · ×1
+- Newts · ×1
+- Nexir · ×1
+- Nile · ×1
+- Ninja Database · ×1
+- Nitrite · ×1
+- NoKV · ×1
+- NoSQL Object Database · ×1
+- NodeDB · ×1
+- NoisePage · ×1
+- Noms · ×1
+- NornicDB · ×1
+- Note · ×1
+- NuDB · ×1
+- NucliaDB · ×1
+- Numstore · ×1
+- NunDB · ×1
+- NutsDB · ×1
+- O2 · ×1
+- OasysDB · ×1
+- Object database · ×1
+- ObsessionDB · ×1
+- OceanBase [ 18 ] · ×1
+- Ocelot · ×1
+- Ochi · ×1
+- OctaneDB · ×1
+- OctoSQL · ×1
+- OctopusDB · ×1
+- Official website · ×1
+- OlegDB · ×1
+- OliverDB · ×1
+- Omnigraph · ×1
+- OnceDB · ×1
+- OneDB · ×1
+- OpenBase SQL · ×1
+- OpenLink Virtuoso Universal Server · ×1
+- OpenLink Virtuoso [ 169 ] · ×1
+- OpenOffice.org Base HSQLDB · ×1
+- OpenViking · ×1
+- Opteryx · ×1
+- Optimistic locking · ×1
+- Oracle Corporation · ×1
+- Oracle NoSQL · ×1
+- Oracle RAC · ×1
+- Oracle [ 170 ] · ×1
+- OrbitDB · ×1
+- OrioleDB · ×1
+- Outer joins · ×1
+- Ovrimos · ×1
+- Oxia · ×1
+- OxidSQL · ×1
+- Oxigraph · ×1
+- Oxla · ×1
+- P*TIME · ×1
+- PL/SQL · ×1
+- PNUTS · ×1
+- PRISMA · ×1
+- Pail · ×1
+- PalDB · ×1
+- PancakeDB · ×1
+- Paper · ×1
+- ParAccel · ×1
+- ParStream · ×1
+- ParadeDB · ×1
+- Paradise · ×1
+- Partial · ×1
+- PearlDB · ×1
+- Pebble · ×1
+- Percona · ×1
+- Pervasive PSQL · ×1
+- Peterlee Relational Test Vehicle · ×1
+- PhotonDB · ×1
+- PicoDB · ×1
+- Picodata · ×1
+- Pika · ×1
+- Pilosa · ×1
+- Pincaster · ×1
+- PinusDB · ×1
+- Pixeltable · ×1
+- PocketBase · ×1
+- Pogocache · ×1
+- Pogreb · ×1
+- PolarDB · ×1
+- Polars · ×1
+- PoloDB · ×1
+- PolyDB · ×1
+- Polybase · ×1
+- Polyhedra [ 172 ] · ×1
+- Polypheny · ×1
+- PosDB · ×1
+- PostgreSQL [ 173 ] · ×1
+- PostgreSQL [ 80 ] · ×1
+- Postgres License · ×1
+- PranaDB · ×1
+- Predator · ×1
+- PrestoDB · ×1
+- PrimeBase · ×1
+- Prisma · ×1
+- Procedure · ×1
+- ProfaneDB · ×1
+- Progress Software Corporation · ×1
+- Proteus · ×1
+- Proton · ×1
+- ProtonBase · ×1
+- ProvenDB · ×1
+- Public domain · ×1
+- PuffinDB · ×1
+- PumpkinDB · ×1
+- PupDB · ×1
+- PysonDB · ×1
+- QLDB · ×1
+- QUEL · ×1
+- Qizx · ×1
+- Qserv · ×1
+- Quadcap Embeddable Database · ×1
+- Quadrable · ×1
+- Quickbase · ×1
+- Quickstep · ×1
+- Quickwit · ×1
+- QuineDB · ×1
+- Quokka · ×1
+- R+ tree · ×1
+- R- · ×1
+- RBAC · ×1
+- RDBMS · ×1
+- ROMA · ×1
+- RadonDB · ×1
+- RageDB · ×1
+- RaimaDB · ×1
+- RainStor · ×1
+- RamSQL · ×1
+- Raphtory · ×1
+- RapidsDB · ×1
+- Rapto · ×1
+- RawTree · ×1
+- Rdb/VMS · ×1
+- ReadySet · ×1
+- Reality · ×1
+- Red Brick · ×1
+- RedDatabase · ×1
+- Redcon · ×1
+- Redgate · ×1
+- RediSQL · ×1
+- Redict · ×1
+- RedisGraph · ×1
+- RedixDB · ×1
+- RedoxQL · ×1
+- Redwood · ×1
+- RefineDB · ×1
+- RegattaDB · ×1
+- ReifyDB · ×1
+- Rel · ×1
+- Relate · ×1
+- Relational Database Service · ×1
+- Relational database management system · ×1
+- RelationalAI · ×1
+- RelationalCloud · ×1
+- RelativeDB · ×1
+- Relatude.DB · ×1
+- Relaxo · ×1
+- ResilientDB · ×1
+- RetractorDB · ×1
+- Reverse · ×1
+- RexDB · ×1
+- RhizomeDB · ×1
+- Riffle · ×1
+- RisingLight · ×1
+- Rockall-DB · ×1
+- RonDB · ×1
+- RoseDB · ×1
+- Rosebase · ×1
+- RubatoDB · ×1
+- RudraDB · ×1
+- RushDB · ×1
+- RxDB · ×1
+- Rya · ×1
+- SAP AG · ×1
+- SAP Adaptive Server · ×1
+- SAP Adaptive Server Enterprise · ×1
+- SDB · ×1
+- SDD-1 · ×1
+- SKDB · ×1
+- SKSQL · ×1
+- SQL · ×1
+- SQL Anywhere [ 83 ] · ×1
+- SQL dialects reference · ×1
+- SQL/DS · ×1
+- SQLflex · ×1
+- SQLite [ 174 ] · ×1
+- SQLite.Cloud · ×1
+- SQream · ×1
+- SQream DB [ 175 ] · ×1
+- SRCH² · ×1
+- SSDB · ×1
+- SableDb · ×1
+- Salvobase · ×1
+- Sanakirja · ×1
+- SapphireDb · ×1
+- Satori · ×1
+- ScalarDB · ×1
+- ScaleBase · ×1
+- ScaleDB · ×1
+- ScalienDB · ×1
+- SchemaJS · ×1
+- SchemafreeSQL · ×1
+- SchoonerSQL · ×1
+- ScimoreDB · ×1
+- ScopeDB · ×1
+- ScramDB · ×1
+- ScratchDB · ×1
+- Scuba · ×1
+- Scylla · ×1
+- Seafowl · ×1
+- SedonaDB · ×1
+- SeekDB · ×1
+- Sequins · ×1
+- SereneDB · ×1
+- Serenity · ×1
+- Sesame · ×1
+- ShannonBase · ×1
+- ShardingSphere · ×1
+- ShareBase · ×1
+- SharedDB · ×1
+- Shore · ×1
+- Shore-MT · ×1
+- SignalDB · ×1
+- Silo · ×1
+- SimpleDB · ×1
+- Siodb · ×1
+- Sir.DB · ×1
+- Sirius · ×1
+- SirixDB · ×1
+- Skeg · ×1
+- SkeletonDB · ×1
+- Sklad · ×1
+- SkyDB · ×1
+- Skyrise · ×1
+- SlateDB · ×1
+- Sled · ×1
+- SleekDB · ×1
+- SlicingDice · ×1
+- SlopDB · ×1
+- SlothDB · ×1
+- Slumber DB · ×1
+- SlyceIO · ×1
+- SmithDB · ×1
+- Sneller · ×1
+- Snowflake Cloud Data Warehouse · ×1
+- SochDB · ×1
+- Software AG · ×1
+- SolarSystemDB · ×1
+- Solaris · ×1
+- SoloDB · ×1
+- Sonnerie · ×1
+- Sophia · ×1
+- Spark SQL · ×1
+- Sparkey · ×1
+- SparrowDB · ×1
+- Spatial · ×1
+- Speedy · ×1
+- SpiceDB · ×1
+- SpiralDB · ×1
+- SplinterDB · ×1
+- SpreadsheetDB · ×1
+- Sqrrl · ×1
+- Squirreling · ×1
+- Stack Overflow · ×1
+- StarRocks [ 25 ] · ×1
+- Starskey · ×1
+- StellarSQL · ×1
+- StereoDB · ×1
+- Stig · ×1
+- StoneDB · ×1
+- Stoolap · ×1
+- StormDB · ×1
+- StormiDB · ×1
+- Streambase · ×1
+- String · ×1
+- StrixDB · ×1
+- StromaDB · ×1
+- Suggest System · ×1
+- SummitDB · ×1
+- Supabase · ×1
+- Superbase NG · ×1
+- Supra Server SQL · ×1
+- Swarm64 · ×1
+- SwarnDB · ×1
+- SwellDB · ×1
+- Swytch · ×1
+- SylvaDB · ×1
+- SylvieJS · ×1
+- SynapCores · ×1
+- SynnoDB · ×1
+- System 1022 · ×1
+- System G · ×1
+- System R · ×1
+- System-versioned tables · ×1
+- TDSQL · ×1
+- TDbf · ×1
+- TDengine [ 16 ] · ×1
+- TIMBER · ×1
+- TOTAL · ×1
+- TabDB · ×1
+- Tablespace · ×1
+- TaffyDB · ×1
+- Tajo · ×1
+- TalaDB · ×1
+- Tamino · ×1
+- Tantivy · ×1
+- Tanzu GemFire · ×1
+- TayzGrid · ×1
+- Tdbengine · ×1
+- Tendis · ×1
+- TensorBase · ×1
+- Tera · ×1
+- Terrastore · ×1
+- Tesora · ×1
+- The SQL92 standard · ×1
+- Theseus · ×1
+- ThinkSQL · ×1
+- ThreadDB · ×1
+- ThruDB · ×1
+- TiKV · ×1
+- TidesDB · ×1
+- TieredMemDB · ×1
+- TigerBeetle · ×1
+- Tigris · ×1
+- Tigris [ 45 ] · ×1
+- Tile38 · ×1
+- TileDB · ×1
+- Timbala · ×1
+- Timestream · ×1
+- TingoDB · ×1
+- TinyBase · ×1
+- TinyDB · ×1
+- Tinybird · ×1
+- Titan · ×1
+- TokuDB · ×1
+- TokuMX · ×1
+- Tokyo Cabinet · ×1
+- TomP2P · ×1
+- Tonbo · ×1
+- TonicDB · ×1
+- TopK · ×1
+- ToplingDB · ×1
+- ToroDB · ×1
+- TrailDB · ×1
+- Transactions · ×1
+- Transwarp ArgoDB · ×1
+- Transwarp Hippo · ×1
+- Transwarp KunDB · ×1
+- Transwarp StellarDB · ×1
+- Traverse · ×1
+- TreodeDB · ×1
+- Trousseau · ×1
+- TuGraph · ×1
+- TukDB · ×1
+- TurboImage · ×1
+- Turso · ×1
+- Twig · ×1
+- Type inference · ×1
+- Type system · ×1
+- Typhon · ×1
+- Typhoon · ×1
+- UDS/SQL · ×1
+- UNICOM Global · ×1
+- UNIX · ×1
+- Ultralite · ×1
+- UnQLite · ×1
+- Unbounded · ×1
+- UniSQL · ×1
+- Unicode · ×1
+- Unify · ×1
+- Union · ×1
+- UnisonDB · ×1
+- UnumDB · ×1
+- Upscaledb · ×1
+- VAST Database · ×1
+- Valentina Database · ×1
+- Valthree · ×1
+- VanillaDB · ×1
+- Vearch · ×1
+- Vector · ×1
+- VectorDB · ×1
+- VectorSQL · ×1
+- Vedis · ×1
+- VelarixDB · ×1
+- VeloDB · ×1
+- VelocityDB · ×1
+- Velox · ×1
+- VeloxDB · ×1
+- Venice · ×1
+- VennDB · ×1
+- Versioning · ×1
+- VertexDB · ×1
+- VillageSQL · ×1
+- Vitesse DB · ×1
+- ViyaDB · ×1
+- VulcanDB · ×1
+- WarehousePG · ×1
+- WhiteDB · ×1
+- Windowing functions · ×1
+- Windows · ×1
+- WiredTiger · ×1
+- WonderDB · ×1
+- XAP · ×1
+- XDB Enterprise Server · ×1
+- XPRS · ×1
+- Xata · ×1
+- Xodus · ×1
+- Yaacomo · ×1
+- YantrikDB · ×1
+- Yanza · ×1
+- YaraDB · ×1
+- YouTrackDB · ×1
+- Zentropy · ×1
+- ZeptoDB · ×1
+- ZeroDB · ×1
+- ZippyDB · ×1
+- ZooDB · ×1
+- Zookeeper · ×1
+- Zu · ×1
+- Zvec · ×1
+- average · ×1
+- bugfruit · ×1
+- chaozzDB · ×1
+- chromem-go · ×1
+- cubeSQL · ×1
+- dashDB · ×1
+- dbeel · ×1
+- discodb · ×1
+- e6data · ×1
+- ekoDB · ×1
+- evitaDB · ×1
+- eyros · ×1
+- hipsterDB · ×1
+- hss.db · ×1
+- iOS · ×1
+- jasonisnthappy · ×1
+- jsonstore.io · ×1
+- k4 · ×1
+- ksqlDB · ×1
+- lakeql · ×1
+- libSQL · ×1
+- libmdbx · ×1
+- lnx · ×1
+- macOS · ×1
+- madIS · ×1
+- mcdb · ×1
+- mkdb · ×1
+- mnestic · ×1
+- mutable · ×1
+- mvBase · ×1
+- nessDB · ×1
+- nubmq · ×1
+- open-gpdb · ×1
+- pickleDB · ×1
+- picoSQL · ×1
+- piladb · ×1
+- pocketSQL · ×1
+- qikkDB · ×1
+- ql · ×1
+- qlever · ×1
+- redb · ×1
+- rqlite · ×1
+- sboxdb · ×1
+- shsql · ×1
+- sones GraphDB · ×1
+- tiedot · ×1
+- tinySQL · ×1
+- toyDB · ×1
+- ts-sql · ×1
+- tsink · ×1
+- turbopuffer · ×1
+- upscaledb · ×1
+- vFabric SQLFire · ×1
+- vecdb · ×1
+- voidDB · ×1
+- vsql · ×1
+- vyhodb · ×1
+- z/OS · ×1
+- zeeSQL · ×1

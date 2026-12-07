@@ -1,0 +1,506 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## ide · Name an IDE
+- ADvantage Framework · ×1
+- AGPL · ×1
+- AIX · ×1
+- ANTLR Studio · ×1
+- ASLv2 · ×1
+- AWS Cloud9 IDE · ×1
+- Absoft · ×1
+- ActionScript · ×1
+- ActiveState · ×1
+- Actor-Lab · ×1
+- Ada · ×1
+- Adobe · ×1
+- Adobe Animate · ×1
+- Adobe Dreamweaver · ×1
+- Adobe Flash Builder · ×1
+- Adobe Systems · ×1
+- AgentCubes · ×1
+- AgentSheets · ×1
+- Alice · ×1
+- Allegro Common Lisp · ×1
+- AmigaOS · ×1
+- Android · ×1
+- Android app development · ×1
+- Anywhere Software · ×1
+- AonixADT · ×1
+- Apache · ×1
+- Apache 2.0 · ×1
+- Apache Cordova · ×1
+- Apache License · ×1
+- Apache License 2.0 · ×1
+- Apache License v2.0 · ×1
+- AppCode · ×1
+- Appcelerator · ×1
+- Apple Dylan · ×1
+- Aptana · ×1
+- Aptana Studio · ×1
+- Architect · ×1
+- Assemblers · ×1
+- Assembly language · ×1
+- Atom · ×1
+- Auto-complete · ×1
+- Autocomplete · ×1
+- BASIC · ×1
+- BBEdit · ×1
+- BON · ×1
+- BSD · ×1
+- Basic-256 · ×1
+- Basic4GL · ×1
+- Basic4android · ×1
+- Basic4ppc · ×1
+- Bazaar · ×1
+- Benoît Minisini · ×1
+- Bloodshed Software · ×1
+- Borland C++ · ×1
+- Brackets · ×1
+- Bricx Command Center · ×1
+- By JetBrains AppCode · ×1
+- C · ×1
+- C Sharp · ×1
+- C compiler · ×1
+- C# · ×1
+- C++ · ×1
+- C++ compiler · ×1
+- CA-Realizer · ×1
+- CA-Telon · ×1
+- CLI · ×1
+- CLR · ×1
+- CODESYS · ×1
+- CPL · ×1
+- CSPro · ×1
+- CSS · ×1
+- CVS · ×1
+- Cactus Framework · ×1
+- Category · ×1
+- Catrobat · ×1
+- Ch · ×1
+- ChromeOS · ×1
+- Chromium · ×1
+- Cincom · ×1
+- Class browser · ×1
+- Cloud IDE · ×1
+- Cloud9 IDE · ×1
+- CoCalc · ×1
+- Cocoa · ×1
+- Cocoa Touch · ×1
+- Code Formatting · ×1
+- Code completion · ×1
+- Code coverage · ×1
+- Code refactoring · ×1
+- CodeCharge Studio · ×1
+- CodeMonkey · ×1
+- CodePen · ×1
+- CodeSandbox · ×1
+- CodeWright · ×1
+- Codeanywhere · ×1
+- Codelobster · ×1
+- Common Lisp · ×1
+- Comparison · ×1
+- Comparison Category · ×1
+- Comparison of compilers · ×1
+- Compilers · ×1
+- Component Pascal · ×1
+- Cross-platform · ×1
+- Cubic IDE · ×1
+- Cygwin · ×1
+- D · ×1
+- D for Xcode · ×1
+- DMD · ×1
+- DOS · ×1
+- DartPad · ×1
+- DataGrip · ×1
+- DataSpell · ×1
+- Debugger · ×1
+- Decoda · ×1
+- Delphi Community · ×1
+- Dev-Pascal · ×1
+- DevEco Studio · ×1
+- Developer · ×1
+- DialogOS · ×1
+- Discontinued · ×1
+- Django · ×1
+- DrRacket · ×1
+- DragonFly BSD · ×1
+- EPL · ×1
+- EPL? · ×1
+- ESS extension · ×1
+- EUPL · ×1
+- Eclipse CDT · ×1
+- Eclipse Che · ×1
+- Eclipse DLTK · ×1
+- Eclipse EPIC · ×1
+- Eclipse Foundation · ×1
+- Eclipse GDT · ×1
+- Eclipse JDT · ×1
+- Eclipse PDT · ×1
+- Eclipse Public License · ×1
+- Eclipse StatET · ×1
+- Eclipse Theia · ×1
+- Eclipse Web Tools · ×1
+- EclipseFP plugin · ×1
+- Editor · ×1
+- Eiffel · ×1
+- Emacs · ×1
+- Emacs / spacemacs · ×1
+- Emacs Lisp · ×1
+- Embedded systems · ×1
+- Enterprise Architect · ×1
+- Enyo · ×1
+- Eric · ×1
+- Erlang · ×1
+- Etoys · ×1
+- Export to Mobile · ×1
+- Express for Desktop · ×1
+- Express for Web · ×1
+- Express for Windows · ×1
+- F Sharp · ×1
+- Fantaisie Software · ×1
+- Felgo · ×1
+- Firebase Studio · ×1
+- Flash · ×1
+- Flash Builder · ×1
+- FlashDevelop · ×1
+- Flat Assembler · ×1
+- Flowcode · ×1
+- Fortran · ×1
+- Free Pascal · ×1
+- Free Pascal IDE · ×1
+- FreeBSD · ×1
+- Freeware · ×1
+- Fresh · ×1
+- FutureBASIC · ×1
+- GAMA Platform · ×1
+- GAS · ×1
+- GCC · ×1
+- GDC · ×1
+- GLBasic · ×1
+- GNAVI · ×1
+- GNU Emacs · ×1
+- GNU Octave IDE · ×1
+- GNU linking exception · ×1
+- GPL · ×1
+- GPL2 · ×1
+- GPLv3 · ×1
+- GTK# · ×1
+- GTK+ · ×1
+- GUI based design · ×1
+- GUI builder · ×1
+- GUI-based design · ×1
+- Gambas · ×1
+- Game Boy Advance · ×1
+- GeneXus · ×1
+- Genera · ×1
+- Git · ×1
+- GitHub · ×1
+- GitHub Codespaces · ×1
+- Go · ×1
+- Google AI Studio · ×1
+- Google Antigravity · ×1
+- Google Cloud Shell · ×1
+- Google Colab · ×1
+- Greenfoot · ×1
+- Groovy · ×1
+- Guido van Rossum · ×1
+- HP-UX · ×1
+- HTML · ×1
+- Hackety Hack · ×1
+- Haiku · ×1
+- Haskell · ×1
+- Haxe · ×1
+- HiAsm · ×1
+- High Level Assembly · ×1
+- Hollywood · ×1
+- HyperEdit · ×1
+- IBM · ×1
+- IDE · ×1
+- IDEs · ×1
+- INRIA · ×1
+- IRIX · ×1
+- InForm · ×1
+- Integrated toolchain · ×1
+- IronPython · ×1
+- JCreator · ×1
+- JDoodle · ×1
+- JSTOR · ×1
+- JVM · ×1
+- Java · ×1
+- Java Swing · ×1
+- JavaScript · ×1
+- JetBrains · ×1
+- JetBrains IDEs · ×1
+- Julia · ×1
+- Julia extension · ×1
+- JupyterLab · ×1
+- Justinmind · ×1
+- KDE · ×1
+- KDevelop Team · ×1
+- Kaggle Notebooks · ×1
+- Kakoune · ×1
+- Kate · ×1
+- Kodu Game Lab · ×1
+- Kojo · ×1
+- Komodo Edit · ×1
+- Komodo IDE · ×1
+- Komodo IDE / Edit · ×1
+- LDC · ×1
+- LGPL · ×1
+- LLVM · ×1
+- LabVIEW · ×1
+- LabWindows/CVI · ×1
+- Language workbench · ×1
+- LiClipse · ×1
+- Liberty BASIC · ×1
+- LibertyEiffel · ×1
+- License · ×1
+- Light Table · ×1
+- Linux · ×1
+- Linux Assembly · ×1
+- Lisp · ×1
+- LispWorks · ×1
+- LiveCode · ×1
+- Lua · ×1
+- MASM · ×1
+- MIT · ×1
+- MIT App Inventor · ×1
+- MIT License · ×1
+- MPL · ×1
+- MSEide · ×1
+- Mac · ×1
+- Mac OS 7 · ×1
+- Macros · ×1
+- Maemo · ×1
+- Maestro I · ×1
+- Mama · ×1
+- Mercurial · ×1
+- Microsoft · ×1
+- Microsoft Small Basic · ×1
+- Microsoft Visual C++ · ×1
+- Microsoft Windows · ×1
+- MoSync · ×1
+- Mobiles · ×1
+- Mono · ×1
+- Mono-D · ×1
+- Morfik · ×1
+- MorphOS · ×1
+- Mozilla · ×1
+- Mule · ×1
+- MyEclipse · ×1
+- NASM · ×1
+- NET · ×1
+- NS Basic · ×1
+- NetBSD · ×1
+- NetBeans C/C++ pack · ×1
+- NetBeans-D · ×1
+- NetLogo · ×1
+- Nintendo DS · ×1
+- Nintendo Wii · ×1
+- OS/2 · ×1
+- OS/390 Assembly · ×1
+- OSI Approved · ×1
+- Object Pascal · ×1
+- Objective-C · ×1
+- Objective-C++ · ×1
+- Omnis Studio · ×1
+- Omnitracker · ×1
+- Online · ×1
+- Open Cobalt · ×1
+- Open Roberta · ×1
+- Open core · ×1
+- Open source · ×1
+- OpenBSD · ×1
+- OpenIndiana · ×1
+- OpenVMS · ×1
+- OpenWatcom · ×1
+- OptimalJ · ×1
+- Oracle · ×1
+- Oracle Corporation · ×1
+- Oracle Developer Studio · ×1
+- Oracle Forms · ×1
+- Oracle Solaris Studio · ×1
+- Other platforms · ×1
+- Oxygene · ×1
+- PBASIC · ×1
+- PBASIC Stamp Editor · ×1
+- PHP · ×1
+- PHPEclipse · ×1
+- PHPEdit · ×1
+- PIDA · ×1
+- POP-11 · ×1
+- PSFL · ×1
+- Padre · ×1
+- Parallax Inc · ×1
+- Pascal · ×1
+- PascalABC.NET · ×1
+- Pelles C IDE · ×1
+- PeopleTools · ×1
+- Perforce · ×1
+- Perl · ×1
+- Permissive · ×1
+- Phar Lap ETS · ×1
+- Platform · ×1
+- Poplog · ×1
+- PowerBuilder · ×1
+- Powerflasher FDT · ×1
+- Profiler · ×1
+- Profiling · ×1
+- Proprietary · ×1
+- PureBasic · ×1
+- PyDev · ×1
+- PyDev / LiClipse · ×1
+- PyQt · ×1
+- PyScripter · ×1
+- PySide · ×1
+- Pylint · ×1
+- Python · ×1
+- PythonAnywhere · ×1
+- QDevelop · ×1
+- Qt · ×1
+- Qt5 · ×1
+- Qt6 · ×1
+- QuickBASIC · ×1
+- QuickC · ×1
+- QuickPascal · ×1
+- R · ×1
+- Racket · ×1
+- RadRails · ×1
+- Rapid PHP Editor · ×1
+- RapidQ · ×1
+- Raptor · ×1
+- Rational R1000 · ×1
+- Refactoring · ×1
+- Refactoring support · ×1
+- RemObjects Software · ×1
+- Retail · ×1
+- Rider [ 26 ] · ×1
+- Ruby · ×1
+- Rust · ×1
+- RustRover · ×1
+- SASM · ×1
+- SLIME · ×1
+- SPARC · ×1
+- SVN · ×1
+- SWI-Prolog · ×1
+- SWT · ×1
+- Scala · ×1
+- Scratch · ×1
+- ScratchJr · ×1
+- ScriptX · ×1
+- SdlBasic · ×1
+- Sense · ×1
+- SharpDevelop · ×1
+- Simply Fortran · ×1
+- Sleepycat · ×1
+- SlickEdit · ×1
+- SmallBASIC · ×1
+- Smalltalk · ×1
+- Snap! · ×1
+- Snippets · ×1
+- Softbench · ×1
+- Softwell Maker · ×1
+- Solar2D · ×1
+- Solaris · ×1
+- Source code in database · ×1
+- Source editor · ×1
+- Source-code editor · ×1
+- SourceLair · ×1
+- SourceLair [ 4 ] · ×1
+- Stamp Editor · ×1
+- StarLogo · ×1
+- Stardraw · ×1
+- Static code analysis · ×1
+- Static program analysis · ×1
+- Sublime Text · ×1
+- Subversion · ×1
+- Sun Java Studio Creator · ×1
+- Sun Microsystems · ×1
+- Swift Playground · ×1
+- Swift Playgrounds · ×1
+- Swing · ×1
+- Symbian · ×1
+- Tcl · ×1
+- Text editor · ×1
+- Textadept · ×1
+- The Portland Group · ×1
+- TheIDE · ×1
+- ThingLab · ×1
+- Titanium SDK · ×1
+- Tkinter · ×1
+- Toad · ×1
+- Together · ×1
+- ToolBook · ×1
+- Toolbox · ×1
+- Toolchain · ×1
+- ToonTalk · ×1
+- Topincs · ×1
+- Tru64 UNIX · ×1
+- Turbo C++ · ×1
+- Turbo Delphi · ×1
+- Turtlestitch · ×1
+- TxtWeb · ×1
+- Tynker · ×1
+- TypeScript · ×1
+- U++ TheIDE · ×1
+- UML class diagramming · ×1
+- Understand · ×1
+- Uniface · ×1
+- Unix · ×1
+- Unix-like · ×1
+- VCS Support · ×1
+- VS Code [ 40 ] · ×1
+- VX-REXX · ×1
+- Valgrind · ×1
+- Version control system · ×1
+- Vi · ×1
+- Video game IDE · ×1
+- Vim · ×1
+- Virtual Pascal · ×1
+- Visual Basic · ×1
+- Visual Basic .NET · ×1
+- Visual Basic Express · ×1
+- Visual C# Express · ×1
+- Visual C++ Express · ×1
+- Visual Café · ×1
+- Visual Eiffel · ×1
+- Visual InterDev · ×1
+- Visual J# Express · ×1
+- Visual J++ · ×1
+- Visual LANSA · ×1
+- Visual Logic · ×1
+- Visual Prolog · ×1
+- Visual Studio Community · ×1
+- VisualAge · ×1
+- VisualD · ×1
+- VisualEditor · ×1
+- VisualFBEditor · ×1
+- VisualFBEditor / WinFBE · ×1
+- VxWorks · ×1
+- WPF · ×1
+- Web framework · ×1
+- WebAssembly · ×1
+- Widget toolkit · ×1
+- Windows · ×1
+- Windows App Studio · ×1
+- Windows CE · ×1
+- Windows Forms · ×1
+- Wing · ×1
+- Wing IDE · ×1
+- Written in · ×1
+- XML · ×1
+- XUL · ×1
+- Xamarin · ×1
+- Xelfi · ×1
+- Xojo · ×1
+- Zed · ×1
+- Zend · ×1
+- Zend Studio · ×1
+- ZeroBrane Studio · ×1
+- ZeroBrane Studio [ 3 ] · ×1
+- generic JVM · ×1
+- iOS · ×1
+- jGRASP · ×1
+- macOS · ×1
+- online IDEs · ×1
+- wxWidget · ×1

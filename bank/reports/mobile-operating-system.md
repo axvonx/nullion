@@ -180,6 +180,27 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/mobile-operating-system.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:19 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): LiMo (LiMo was a Linux Mobile foundation and platform; it is a real mobile Linux platform but evidence is only a disambiguation page and memory. It is an alliance/platform rather than a clearly named OS, so unsure it qualifies.))
+
+- Accepted into their suggested tiers as (auto), no source names them (10): /e/OS, Baidu Yi, Capyloon, DebianN900, HarmonyOS NEXT, JingOS, Kin OS, MontaVista MotoMAGX, OpenEZX, QtMoko.
+- Folded into an existing answer as an alias (28): Android 3.0 Honeycomb -> Android, Android 4.0 Ice Cream Sandwich -> Android, Android 5.0 Lollipop -> Android, Android 7.0 Nougat -> Android, Android 8.0 Oreo -> Android, EPOC32 -> EPOC, iOS 10 -> iOS, iOS 11 -> iOS, iOS 12 -> iOS, iOS 13 -> iOS, iOS 14 -> iOS, iOS 15 -> iOS, iOS 16 -> iOS, iOS 17 -> iOS, iOS 18 -> iOS, iOS 26 -> iOS, iOS 4 -> iOS, KDE Plasma Mobile -> Plasma Mobile, Pocket PC -> Windows CE, Symbian^3 -> Symbian, iOS 5 -> iOS, iOS 6 -> iOS, iOS 7 -> iOS, iOS 8 -> iOS, iOS 9 -> iOS, iPhone OS 2 -> iOS, iPhone OS 3 -> iOS, webOS OSE -> webOS.
+- Rejected to design/inbox-rejected/mobile-operating-system.md: 0.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 3/4; flagged (stayed in the Inbox): LiMo (LiMo (Linux Mobile Foundation) was a Linux-based mobile platform/foundation, not a distinct OS name people use; no source line, only a disambiguation page, so existence as an OS is uncertain. Unsure, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Nokia X software platform, Series 60, Smart Feature OS.
+- Folded into an existing answer as an alias (2): Android Go -> Android, iOS 27 -> iOS.
+- Rejected to design/inbox-rejected/mobile-operating-system.md: 4.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:13 UTC (Sonnet; precision check 1/2; flagged (stayed in the Inbox): LiMo (LiMo (Linux Mobile Foundation) was a platform/foundation for mobile Linux, not a single named OS; no source line supports it and the Wikipedia hit is only a disambiguation page. Unsure it counts, so rejected.))
+
+- Accepted into their suggested tiers as (auto), no source names them (1): QuantumSTEP.
+- Folded into an existing answer as an alias (4): B2G OS -> Firefox OS, Maemo 5 -> Maemo, MeeGo Harmattan -> MeeGo, PenGEOS -> GEOS.
+- Rejected to design/inbox-rejected/mobile-operating-system.md: 5.
+- Left for you in the Inbox: 11 (11 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 19/20 also have an acceptable tier. Not members: none.

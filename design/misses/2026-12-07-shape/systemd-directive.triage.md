@@ -1,0 +1,598 @@
+# Missed-guess triage: systemd-directive.md (2026-12-07)
+
+## systemd-directive · Name a systemd unit directive
+
+- / core (×1): not an answer: A path-like string, not a systemd unit directive.
+- / src (×1): not an answer: A path-like string, not a systemd unit directive.
+- /ETC/CRYPTTAB (×1): not an answer: A config file path (crypttab), not a unit directive.
+- About (×1): not an answer: Website navigation text, not a directive.
+- About Manpages (×1): not an answer: Manpage site navigation text, not a directive.
+- Actions (×1): not an answer: Website navigation text, not a directive.
+- Actions CI/CD and automation (×1): not an answer: Web page text, not a directive.
+- All Features (×1): not an answer: Web page text, not a directive.
+- Blame (×1): not an answer: Not a unit directive; at most a systemd-analyze subcommand or git command.
+- Blog (×1): not an answer: Website navigation text, not a directive.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Web page text, not a directive.
+- Build Build with Copilot (×1): not an answer: Web page text, not a directive.
+- Build with Copilot (×1): not an answer: Web page text, not a directive.
+- Business insights (×1): not an answer: Web page text, not a directive.
+- Businesses By Stage Enterprises (×1): not an answer: Web page text, not a directive.
+- By Industry Healthcare (×1): not an answer: Web page text, not a directive.
+- COLOPHON (×1): not an answer: A manpage section heading, not a directive.
+- COMMAND LINE OPTIONS (×1): not an answer: A manpage section heading, not a directive.
+- CONSTANTS (×1): not an answer: A manpage section heading, not a directive.
+- Code (×1): not an answer: Website navigation text, not a directive.
+- Code Quality Quality analysis (×1): not an answer: Web page text, not a directive.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Web page text, not a directive.
+- Codespaces Cloud development environments (×1): not an answer: Web page text, not a directive.
+- Community Forum (×1): not an answer: Web page text, not a directive.
+- Company About (×1): not an answer: Web page text, not a directive.
+- Contact (×1): not an answer: Website navigation text, not a systemd unit directive.
+- Converted to HTML: (×1): not an answer: Page text from a converter tool, not a systemd unit directive.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Marketing page text, not a systemd unit directive.
+- Customer Stories (×1): not an answer: Website navigation text, not a systemd unit directive.
+- Customer support (×1): not an answer: Website navigation text, not a systemd unit directive.
+- Customize Copilot (×1): not an answer: Product UI text, not a systemd unit directive.
+- D-BUS INTERFACES (×1): not an answer: A section heading in systemd man pages, not a unit directive.
+- D-BUS METHODS (×1): not an answer: A section heading in systemd man pages, not a unit directive.
+- D-BUS PROPERTIES (×1): not an answer: A section heading in systemd man pages, not a unit directive.
+- D-BUS SIGNALS (×1): not an answer: A section heading in systemd man pages, not a unit directive.
+- DNS RESOURCE RECORD TYPES (×1): not an answer: A section heading in systemd-resolved docs, not a unit directive.
+- Deutsch (×1): not an answer: A language name (German), not a systemd unit directive.
+- Developer articles (×1): not an answer: Website navigation text, not a systemd unit directive.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a systemd unit directive.
+- Directives (×1): not an answer: A generic word, not a specific systemd unit directive name.
+- Do not share my personal information (×1): not an answer: Website privacy text, not a systemd unit directive.
+- Docs (×1): not an answer: Website navigation text, not a systemd unit directive.
+- EFI VARIABLES (×1): not an answer: A section heading in systemd-boot docs, not a unit directive.
+- ENVIRONMENT VARIABLES (×1): not an answer: A section heading in systemd man pages, not a unit directive.
+- English (×1): not an answer: A language name, not a systemd unit directive.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a systemd unit directive.
+- Events & webinars (×1): not an answer: Website navigation text, not a systemd unit directive.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a systemd unit directive.
+- FILES AND DIRECTORIES (×1): not an answer: A section heading in systemd man pages, not a unit directive.
+- Financial services (×1): not an answer: Website navigation text, not a systemd unit directive.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Marketing text from GitHub's site, not a systemd unit setting.
+- GitHub Repository hosting (×1): not an answer: Marketing text from GitHub's site, not a systemd unit setting.
+- GitHub Sponsors (×1): not an answer: A GitHub feature name, not a systemd unit setting.
+- GitHub Status (×1): not an answer: A GitHub web page label, not a systemd unit setting.
+- HOME AREA/USER ACCOUNT DIRECTIVES (×1): not an answer: A man-page section heading, not a single setting name.
+- Issues 2.9k (×1): not an answer: GitHub navigation text with a count, not a systemd unit setting.
+- JOURNAL FIELDS (×1): not an answer: A man-page section heading, not a unit file setting.
+- Linux/UNIX system programming training (×1): not an answer: Training course advertising text, not a systemd unit setting.
+- MANPAGES (×1): not an answer: Website page text, not a systemd unit setting.
+- MANPAGES Skip Quicknav Index (×1): not an answer: Website navigation text, not a systemd unit setting.
+- MISCELLANEOUS OPTIONS AND DIRECTIVES (×1): not an answer: A man-page section heading, not a single setting name.
+- Manage cookies (×1): not an answer: A website cookie banner label, not a systemd unit setting.
+- Michael Kerrisk (×1): not an answer: The author of the man-pages project, not a systemd unit setting.
+- NAME (×1): not an answer: A standard man-page section heading, not a unit setting.
+- NETWORK DIRECTIVES (×1): not an answer: A man-page section heading, not a single setting name.
+- OPTIONS ON THE KERNEL COMMAND LINE (×1): not an answer: A man-page section heading, not a unit file setting.
+- PAM CONFIGURATION DIRECTIVES (×1): not an answer: A man-page section heading, not a unit file setting.
+- PROGRAM CONFIGURATION OPTIONS (×1): not an answer: A man-page section heading, not a unit file setting.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text from GitHub's site, not a systemd unit setting.
+- Pricing (×1): not an answer: Website navigation text, not a systemd unit setting.
+- Privacy (×1): not an answer: Website footer text, not a systemd unit setting.
+- Pull requests 596 (×1): not an answer: GitHub navigation text with a count, not a systemd unit setting.
+- Raw (×1): not an answer: A GitHub file-view button label, not a systemd unit setting.
+- Reload (×1): not an answer: A browser or page button label; the real settings are ExecReload= and similar, not this bare word.
+- Resource center (×1): not an answer: Website navigation text, not a systemd unit setting.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a unit directive.
+- SD_ELF_NOTE_DLOPEN (×1): not an answer: A systemd source macro for ELF notes, not a unit file setting.
+- SMBIOS TYPE 11 VARIABLES (×1): not an answer: An SMBIOS firmware table term, not a systemd unit directive.
+- SPECIFIERS (×1): not an answer: A section heading in systemd.unit(5) describing %-specifiers, not a setting name.
+- SYSTEM CREDENTIALS (×1): not an answer: A manual section heading about credentials, not a unit directive.
+- SYSTEMD.DIRECTIVES (×1): not an answer: The name of the systemd.directives(7) index page, not a directive itself.
+- SYSTEMD.NSPAWN (×1): not an answer: The name of the systemd.nspawn(5) manual page, not a unit directive.
+- Scroll to navigation (×1): not an answer: Web page UI text.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing text from a GitHub page.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing text from a GitHub page.
+- Security and quality 19 (×1): not an answer: Web page UI text with a count, not a directive.
+- See all industries (×1): not an answer: Web page navigation text.
+- Service Information (×1): not an answer: A generic heading, not a unit file setting.
+- Sign up (×1): not an answer: Web page button text.
+- Skip Quicknav (×1): not an answer: Web accessibility link text.
+- Skip to content (×1): not an answer: Web accessibility link text.
+- Small and medium teams (×1): not an answer: Web page marketing text.
+- Source file: (×1): not an answer: Web page metadata label, not a directive.
+- Source last updated: (×1): not an answer: Web page metadata label, not a directive.
+- Status (×1): not an answer: Not a directive name; the related setting is StatusText=, not bare Status.
+- Support Customer support (×1): not an answer: Web page navigation text.
+- Terms (×1): not an answer: Web page footer link text.
+- The Linux Programming Interface (×1): not an answer: A book title, not a unit directive.
+- Trending repos (×1): not an answer: Web page navigation text.
+- Trust Center (×1): not an answer: Web page navigation text.
+- UDEV DIRECTIVES (×1): not an answer: This is a category label for udev rule keys, not a systemd unit-file setting name.
+- UNIT DIRECTIVES (×1): not an answer: This is a category label, not the name of a specific setting.
+- Why GitHub (×1): not an answer: This is a joke or page text, not a setting name.
+- binfmt.d (×1): not an answer: This is a configuration directory for binfmt_misc, not a unit-file directive.
+- bootctl (×1): not an answer: This is a command-line tool, not a unit-file directive.
+- bootup (×1): not an answer: This is the name of a conceptual man page (bootup(7)) about the boot process, not a setting.
+- busctl (×1): not an answer: This is a command-line tool, not a unit-file directive.
+- capsule@.service (×1): not an answer: This is a unit template file name, not a setting name.
+- clonetab (×1): not an answer: I know of no systemd setting or page by this name, so it does not match the prompt.
+- core (×1): not an answer: This is a generic term for a core dump, not a unit-file directive.
+- coredump.conf (×1): not an answer: This is a configuration file, not a unit-file directive.
+- coredumpctl (×1): not an answer: This is a command-line tool, not a unit-file directive.
+- crypttab (×1): not an answer: This is a configuration file format, not a unit-file directive.
+- daemon (×1): not an answer: This is a generic term for a background process, not a setting.
+- dnssec-trust-anchors.d (×1): not an answer: This is a configuration directory, not a unit-file directive.
+- environment.d (×1): not an answer: This is a configuration directory for environment variables, not a unit-file directive.
+- file-hierarchy (×1): not an answer: This is a man page (file-hierarchy(7)) describing filesystem layout, not a setting.
+- here (×1): not an answer: This is not a computing term or setting name.
+- homectl (×1): not an answer: This is a command-line tool, not a unit-file directive.
+- homed.conf (×1): not an answer: This is a configuration file, not a unit-file directive.
+- hostname (×1): not an answer: This is a generic system name or command, not a unit-file directive.
+- hostnamectl (×1): not an answer: This is a command-line tool, not a unit-file directive.
+- http://www.freedesktop.org/wiki/Software/systemd (×1): not an answer: This is a URL, not a setting name.
+- http://www.freedesktop.org/wiki/Software/systemd/#bugreports (×1): not an answer: This is a URL, not a setting name.
+- https://github.com/systemd/systemd.git (×1): not an answer: This is a repository URL, not a setting name.
+- hwdb (×1): not an answer: Hardware database managed by systemd-hwdb, not a unit file setting.
+- importctl (×1): not an answer: A systemd command-line tool, not a unit directive.
+- integritytab (×1): not an answer: A configuration file (/etc/integritytab), not a unit directive.
+- iocost.conf (×1): not an answer: Not a unit directive; cgroup I/O cost settings are io.cost.* controller files, not this name.
+- jambit GmbH (×1): not an answer: A company name, not a systemd setting.
+- journal-remote.conf (×1): not an answer: A configuration file name, not a unit directive.
+- journal-upload.conf (×1): not an answer: A configuration file name, not a unit directive.
+- journalctl (×1): not an answer: A command-line tool for reading the journal, not a unit directive.
+- journald.conf (×1): not an answer: A configuration file, not a unit directive.
+- kernel-command-line (×1): not an answer: Names a manual page (systemd.kernel-command-line), not a unit directive.
+- kernel-install (×1): not an answer: A systemd command, not a unit directive.
+- language-indep link (×1): not an answer: Page text from a manual or web page, not a systemd setting.
+- libsystemd (×1): not an answer: A shared library, not a unit directive.
+- libudev (×1): not an answer: A shared library, not a unit directive.
+- loader.conf (×1): not an answer: A systemd-boot configuration file, not a unit directive.
+- locale.conf (×1): not an answer: A configuration file (/etc/locale.conf), not a unit directive.
+- localectl (×1): not an answer: A command-line tool, not a unit directive.
+- localtime (×1): not an answer: A timezone symlink (/etc/localtime), not a unit directive.
+- loginctl (×1): not an answer: A command-line tool, not a unit directive.
+- logind.conf (×1): not an answer: A configuration file, not a unit directive.
+- machine-id (×1): not an answer: An identifier file (/etc/machine-id), not a unit directive.
+- machine-info (×1): not an answer: A configuration file (/etc/machine-info), not a unit directive.
+- machinectl (×1): not an answer: A command-line tool, not a unit directive.
+- man-pages (×1): not an answer: A documentation package, not a systemd setting.
+- man7.org (×1): not an answer: A website, not a systemd setting.
+- man7.org > Linux > man-pages (×1): not an answer: A manual-page website path, not a systemd unit directive.
+- modules-load.d (×1): not an answer: A configuration directory documented in modules-load.d(5), not a unit file setting.
+- networkctl (×1): not an answer: A command-line tool, not a unit file directive.
+- networkd.conf (×1): not an answer: A configuration file documented in networkd.conf(5), not a directive.
+- nss-myhostname (×1): not an answer: An NSS plugin module, not a unit directive.
+- nss-mymachines (×1): not an answer: An NSS plugin module, not a unit directive.
+- nss-resolve (×1): not an answer: An NSS plugin module, not a unit directive.
+- nss-systemd (×1): not an answer: An NSS plugin module, not a unit directive.
+- oomctl (×1): not an answer: A command-line tool, not a unit file directive.
+- oomd.conf (×1): not an answer: A configuration file documented in oomd.conf(5), not a directive.
+- org.freedesktop.LogControl1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.home1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.hostname1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.import1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.locale1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.login1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.machine1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.network1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.oom1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.portable1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.resolve1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.systemd1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.sysupdate1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.timedate1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- org.freedesktop.timesync1 (×1): not an answer: A D-Bus interface name, not a unit file directive.
+- os-release (×1): not an answer: A system identification file (os-release(5)), not a unit file setting.
+- package tracker (×1): not an answer: Not a systemd setting name; it is a generic phrase.
+- pam_systemd (×1): not an answer: A PAM module, not a unit file directive.
+- pam_systemd_home (×1): not an answer: A PAM module, not a unit file directive.
+- pam_systemd_loadkey (×1): not an answer: A PAM module, not a unit file directive.
+- portablectl (×1): not an answer: A command-line tool, not a unit directive.
+- poweroff (×1): not an answer: A command (and a target name), not a unit directive.
+- pstore.conf (×1): not an answer: A configuration file, not a unit file setting.
+- raw man page (×1): not an answer: Not a systemd setting; it describes a documentation format.
+- repart.d (×1): not an answer: A configuration directory for systemd-repart, not a unit directive.
+- resolvectl (×1): not an answer: A command-line tool, not a unit directive.
+- resolved.conf (×1): not an answer: A configuration file for systemd-resolved, not a unit file setting.
+- run0 (×1): not an answer: A command, not a unit directive.
+- runlevel (×1): not an answer: A SysV init command, not a systemd unit directive.
+- sd-bus (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-bus-errors (×1): not an answer: A libsystemd error API page, not a unit file directive.
+- sd-daemon (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-device (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-dlopen (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-event (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-hwdb (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-id128 (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-journal (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-json (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-login (×1): not an answer: A libsystemd API, not a unit file directive.
+- sd-path (×1): not an answer: A libsystemd C API man page, not a unit file directive.
+- sd-varlink (×1): not an answer: A libsystemd C API man page, not a unit file directive.
+- sd_booted (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_add_match (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_add_node_enumerator (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_add_object (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_add_object_manager (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_attach_event (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_call (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_call_method (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_can_send (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_close (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_creds_get_pid (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_creds_new_from_pid (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_default (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_emit_signal (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_enqueue_for_read (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_error (×1): not an answer: A libsystemd C API type, not a unit file directive.
+- sd_bus_error_add_map (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_get_current_handler (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_get_fd (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_get_n_queued_read (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_get_name_creds (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_get_name_machine_id (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_interface_name_is_valid (×1): not an answer: A libsystemd C API function, not a unit file directive.
+- sd_bus_is_open (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_list_names (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_append (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_append_array (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_append_basic (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_append_string_memfd (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_append_strv (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_at_end (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_copy (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_dump (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_get_cookie (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_get_monotonic_usec (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_get_signature (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_get_type (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_new (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_new_method_call (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_new_method_error (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_new_signal (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_open_container (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_read (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_read_array (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_read_basic (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_read_strv (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_rewind (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_seal (×1): not an answer: A libsystemd sd-bus C API function, not a unit file directive.
+- sd_bus_message_sensitive (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_message_set_destination (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_message_set_expect_reply (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_message_skip (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_message_verify_type (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_negotiate_fds (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_new (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_path_encode (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_pending_method_calls (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_process (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_query_sender_creds (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_reply_method_error (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_reply_method_return (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_request_name (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_send (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_address (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_close_on_exit (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_connected_signal (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_description (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_exit_on_disconnect (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_fd (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_method_call_timeout (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_property (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_sender (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_server (×1): not an answer: It is a libsystemd sd-bus C API function, not a unit file setting.
+- sd_bus_set_watch_bind (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_slot_get_bus (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_slot_ref (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_slot_set_description (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_slot_set_destroy_callback (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_slot_set_floating (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_slot_set_userdata (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_start (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_track_add_name (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_track_new (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_bus_wait (×1): not an answer: A libsystemd C API function for sd-bus, not a unit file setting.
+- sd_device_enumerator_add_match_parent (×1): not an answer: A libsystemd C API function for sd-device, not a unit file setting.
+- sd_device_enumerator_get_device_first (×1): not an answer: A libsystemd C API function for sd-device, not a unit file setting.
+- sd_device_enumerator_new (×1): not an answer: A libsystemd C API function for sd-device, not a unit file setting.
+- sd_device_get_syspath (×1): not an answer: A libsystemd C API function for sd-device, not a unit file setting.
+- sd_device_ref (×1): not an answer: A libsystemd C API function for sd-device, not a unit file setting.
+- sd_event_add_child (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_add_defer (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_add_inotify (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_add_io (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_add_memory_pressure (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_add_signal (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_add_time (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_exit (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_get_fd (×1): not an answer: A libsystemd C API function for sd-event, not a unit file setting.
+- sd_event_new (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_now (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_run (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_set_exit_on_idle (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_set_signal_exit (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_set_watchdog (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_get_event (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_get_pending (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_description (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_destroy_callback (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_enabled (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_exit_on_failure (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_floating (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_prepare (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_priority (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_ratelimit (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_set_userdata (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_source_unref (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_event_wait (×1): not an answer: A libsystemd sd-event C API function, not a unit file setting.
+- sd_get_seats (×1): not an answer: A libsystemd sd-login C API function, not a unit file setting.
+- sd_hwdb_get (×1): not an answer: A libsystemd sd-hwdb C API function, not a unit file setting.
+- sd_hwdb_new (×1): not an answer: A libsystemd sd-hwdb C API function, not a unit file setting.
+- sd_id128_get_machine (×1): not an answer: A libsystemd sd-id128 C API function, not a unit file setting.
+- sd_id128_randomize (×1): not an answer: A libsystemd sd-id128 C API function, not a unit file setting.
+- sd_id128_to_string (×1): not an answer: A libsystemd sd-id128 C API function, not a unit file setting.
+- sd_is_fifo (×1): not an answer: A libsystemd C API function, not a unit file setting.
+- sd_journal_add_match (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_enumerate_fields (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_catalog (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_cursor (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_cutoff_realtime_usec (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_data (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_fd (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_realtime_usec (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_seqnum (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_get_usage (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_has_runtime_files (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_next (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_open (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_print (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_query_unique (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_seek_head (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_journal_stream_fd (×1): not an answer: A libsystemd journal C API function, not a unit file setting.
+- sd_json_dispatch_string (×1): not an answer: A libsystemd JSON C API function, not a unit file setting.
+- sd_json_parse (×1): not an answer: A libsystemd JSON C API function, not a unit file setting.
+- sd_listen_fds (×1): not an answer: A libsystemd C API function for socket activation, not a unit file setting.
+- sd_login_monitor_new (×1): not an answer: A libsystemd login C API function, not a unit file setting.
+- sd_machine_get_class (×1): not an answer: A libsystemd machine C API function, not a unit file setting.
+- sd_notify (×1): not an answer: A libsystemd C API function; the related unit setting is NotifyAccess=, not sd_notify.
+- sd_path_lookup (×1): not an answer: A libsystemd C API function, not a unit file setting.
+- sd_pid_get_owner_uid (×1): not an answer: This is a libsystemd C API function, not a unit file directive.
+- sd_pidfd_get_inode_id (×1): not an answer: This is a libsystemd C API function, not a unit file directive.
+- sd_seat_get_active (×1): not an answer: This is a libsystemd C API function, not a unit file directive.
+- sd_session_is_active (×1): not an answer: This is a libsystemd C API function, not a unit file directive.
+- sd_uid_get_state (×1): not an answer: This is a libsystemd C API function, not a unit file directive.
+- sd_varlink_call_and_upgrade (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_connect_address (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_is_connected (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_push_fd (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_reply_and_upgrade (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_send (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_server_listen_address (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_server_new (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_set_description (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_varlink_set_relative_timeout (×1): not an answer: This is a libsystemd Varlink C API function, not a unit file directive.
+- sd_watchdog_enabled (×1): not an answer: This is a libsystemd C API function, not a unit file directive.
+- shutdown (×1): not an answer: This is a systemctl verb and command, not a unit file setting.
+- smbios-type-11 (×1): not an answer: This names an SMBIOS table type used for OEM strings, not a unit file directive.
+- src (×1): not an answer: This is not a systemd unit file directive; the closest real setting is SourcePath=, which is not this.
+- storagectl (×1): not an answer: This is not a systemd unit file directive or a known systemd tool name.
+- sysctl.d (×1): not an answer: This is a configuration directory described in sysctl.d(5), not a unit file directive.
+- sysext.conf (×1): not an answer: This is a systemd-sysext configuration file, not a unit file directive.
+- systemctl (×1): not an answer: This is a command-line tool, not a unit file directive.
+- systemd (×1): not an answer: This is the name of the init system itself, not a unit file directive.
+- systemd 257.13-1~deb13u1 (×1): not an answer: This is a package version string, not a unit file directive.
+- systemd-ac-power (×1): not an answer: A helper utility, not a unit file setting.
+- systemd-analyze (×1): not an answer: A command-line tool, not a unit file setting.
+- systemd-ask-password (×1): not an answer: A command-line tool, not a unit file setting.
+- systemd-ask-password-console.service (×1): not an answer: A unit name, not a directive.
+- systemd-backlight@.service (×1): not an answer: A template unit name, not a directive.
+- systemd-battery-check.service (×1): not an answer: A unit name, not a directive.
+- systemd-binfmt.service (×1): not an answer: A unit name, not a directive.
+- systemd-bless-boot-generator (×1): not an answer: A generator binary, not a directive.
+- systemd-bless-boot.service (×1): not an answer: A unit name, not a directive.
+- systemd-boot (×1): not an answer: A bootloader, not a unit directive.
+- systemd-boot-check-no-failures.service (×1): not an answer: A unit name, not a directive.
+- systemd-boot-clear-sysfail.service (×1): not an answer: A unit name, not a directive.
+- systemd-boot-random-seed.service (×1): not an answer: A unit name, not a directive.
+- systemd-bsod.service (×1): not an answer: A unit name, not a directive.
+- systemd-cat (×1): not an answer: A command-line tool, not a unit file setting.
+- systemd-cgls (×1): not an answer: A command-line tool, not a unit file setting.
+- systemd-cgtop (×1): not an answer: A command-line tool, not a unit file setting.
+- systemd-clonesetup (×1): **to the Inbox** (judge unsure) as systemd-clonesetup (heisenbug): I don't recognise this as a systemd unit or tool, and it is not a directive.
+- systemd-clonesetup-generator (×1): **to the Inbox** (judge unsure) as systemd-clonesetup-generator (heisenbug): I don't recognise this as a systemd generator, and it is not a directive.
+- systemd-coredump (×1): not an answer: A service and binary, not a unit file setting.
+- systemd-creds (×1): not an answer: A command-line tool, not a unit file setting.
+- systemd-cryptenroll (×1): not an answer: A command-line tool, not a unit file setting.
+- systemd-cryptsetup (×1): not an answer: A helper binary, not a unit file setting.
+- systemd-cryptsetup-generator (×1): not an answer: A generator binary, not a unit file setting.
+- systemd-cryptsetup@.service (×1): not an answer: A template unit name, not a directive.
+- systemd-debug-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-delta (×1): not an answer: A diagnostic tool that reports overridden unit files, not a directive.
+- systemd-detect-virt (×1): not an answer: A command that detects virtualisation, not a unit-file setting.
+- systemd-dissect (×1): not an answer: A command for inspecting disk images, not a unit-file setting.
+- systemd-environment-d-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-escape (×1): not an answer: A command for escaping unit names, not a unit-file setting.
+- systemd-factory-reset (×1): not an answer: A command for factory reset, not a unit-file setting.
+- systemd-factory-reset-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-firstboot (×1): not an answer: A command for first-boot configuration, not a unit-file setting.
+- systemd-fsck@.service (×1): not an answer: A unit name (template), not a directive.
+- systemd-fstab-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-getty-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-gpt-auto-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-hibernate-resume-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-hibernate-resume.service (×1): not an answer: A unit name, not a directive.
+- systemd-homed.service (×1): not an answer: A unit name, not a directive.
+- systemd-hostnamed.service (×1): not an answer: A unit name, not a directive.
+- systemd-hwdb (×1): not an answer: A command for the hardware database, not a unit-file setting.
+- systemd-id128 (×1): not an answer: A command for printing 128-bit IDs, not a unit-file setting.
+- systemd-imds (×1): not an answer: A tool or command name, not a unit-file directive.
+- systemd-imds-generator (×1): not an answer: A generator name, not a unit-file directive.
+- systemd-imdsd@.service (×1): not an answer: A unit name (template), not a directive.
+- systemd-import-generator (×1): not an answer: A generator executable, not a unit-file directive.
+- systemd-importd.service (×1): not an answer: A unit name, not a directive.
+- systemd-inhibit (×1): not an answer: A command for inhibiting actions, not a unit-file setting.
+- systemd-initctl.service (×1): not an answer: A unit name, not a setting name documented in the unit-file manual pages.
+- systemd-integritysetup-generator (×1): not an answer: A generator program name, not a unit-file directive.
+- systemd-integritysetup@.service (×1): not an answer: A template unit name, not a unit-file directive.
+- systemd-journal-gatewayd.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-journal-remote.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-journal-upload.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-journald.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-keyutil (×1): not an answer: A program name, not a unit-file directive.
+- systemd-localed.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-logind.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-loop@.service (×1): not an answer: A template unit name, not a unit-file directive.
+- systemd-machine-id-commit.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-machine-id-setup (×1): not an answer: A program name, not a unit-file directive.
+- systemd-machine-tag@.service (×1): not an answer: A template unit name, not a unit-file directive.
+- systemd-machined.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-makefs@.service (×1): not an answer: A template unit name, not a unit-file directive.
+- systemd-measure (×1): not an answer: A tool name, not a unit-file directive.
+- systemd-modules-load.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-mount (×1): not an answer: A command name, not a unit-file directive.
+- systemd-mountfsd.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-mstack (×1): not an answer: A hyphenated program-style name, not a unit-file directive.
+- systemd-mute-console (×1): not an answer: A program name, not a unit-file directive.
+- systemd-network-generator.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-networkd-wait-online.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-networkd.service (×1): not an answer: A unit name, not a unit-file directive.
+- systemd-notify (×1): not an answer: It is a command (sd_notify helper), not a unit file setting.
+- systemd-nspawn (×1): not an answer: It is a container-running command, not a unit file directive.
+- systemd-nsresourced.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-oomd.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-path (×1): not an answer: It is a command that prints search paths, not a unit file directive.
+- systemd-pcrlock (×1): not an answer: It is a command-line tool, not a unit file directive.
+- systemd-pcrphase.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-portabled.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-poweroff.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-pstore.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-pty-forward (×1): not an answer: It is a command-line tool, not a unit file directive.
+- systemd-quotacheck.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-quotacheck@.service (×1): not an answer: It is a template unit name, not a setting name.
+- systemd-random-seed.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-rc-local-generator (×1): not an answer: It is a generator program, not a unit file directive.
+- systemd-remount-fs.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-repart (×1): not an answer: It is a command for repartitioning disks, not a unit file directive.
+- systemd-report (×1): not an answer: It is a reporting command, not a unit file directive.
+- systemd-report-files@.service (×1): not an answer: It is a template unit name, not a setting name.
+- systemd-report-sign-plain@.service (×1): not an answer: It is a template unit name, not a setting name.
+- systemd-report-sign-tpm2@.service (×1): not an answer: It is a template unit name, not a setting name.
+- systemd-report-sign-tsm@.service (×1): not an answer: It is a template unit name, not a setting name.
+- systemd-resolved.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-rfkill.service (×1): not an answer: It is a unit name, not a setting name.
+- systemd-run (×1): not an answer: It is a command for running transient units, not a unit file directive.
+- systemd-run-generator (×1): not an answer: It names a generator program, not a setting in a unit-file manual page.
+- systemd-sbsign (×1): not an answer: It names a signing tool, not a unit-file directive.
+- systemd-sleep.conf (×1): not an answer: It names a configuration file, not a directive.
+- systemd-socket-activate (×1): not an answer: It names a command, not a unit-file directive.
+- systemd-socket-proxyd (×1): not an answer: It names a helper binary, not a unit-file directive.
+- systemd-soft-reboot.service (×1): not an answer: It names a unit, not a setting within a unit file.
+- systemd-ssh-generator (×1): not an answer: It names a generator program, not a unit-file directive.
+- systemd-ssh-issue (×1): not an answer: It names a program, not a unit-file directive.
+- systemd-ssh-proxy (×1): not an answer: It names a command, not a unit-file directive.
+- systemd-stdio-bridge (×1): not an answer: It names a command, not a unit-file directive.
+- systemd-storage-block@.service (×1): not an answer: It names a unit template, not a setting.
+- systemd-storage-fs@.service (×1): not an answer: It names a unit template, not a setting.
+- systemd-storagetm.service (×1): not an answer: It names a unit, not a setting.
+- systemd-stub (×1): not an answer: It names an EFI stub program, not a unit-file directive.
+- systemd-suspend.service (×1): not an answer: It names a unit, not a setting.
+- systemd-sysctl.service (×1): not an answer: It names a unit, not a setting.
+- systemd-sysext (×1): not an answer: It names a command, not a unit-file directive.
+- systemd-sysinstall (×1): not an answer: It names no systemd directive or tool I know of.
+- systemd-system-update-generator (×1): not an answer: It names a generator program, not a unit-file directive.
+- systemd-system.conf (×1): not an answer: It names a configuration file, not a directive.
+- systemd-sysupdate (×1): not an answer: It names a command, not a unit-file directive.
+- systemd-sysupdated.service (×1): not an answer: It names a unit, not a setting.
+- systemd-sysusers (×1): not an answer: It names a command, not a unit-file directive.
+- systemd-sysv-generator (×1): not an answer: It names a generator program, not a unit-file directive.
+- systemd-time-wait-sync.service (×1): not an answer: It names a unit, not a setting.
+- systemd-timedated.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-timesyncd.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-tmpfiles (×1): not an answer: This is a command, not a unit-file setting name.
+- systemd-tpm2-clear.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-tpm2-generator (×1): not an answer: This is a generator binary, not a unit-file setting name.
+- systemd-tpm2-setup.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-tpm2-swtpm.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-tty-ask-password-agent (×1): not an answer: This is a command, not a unit-file setting name.
+- systemd-udev-settle.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-udevd.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-update-done.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-update-utmp.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-user-sessions.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-userdbd.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-validatefs@.service (×1): not an answer: This is a template unit name, not a setting name documented in the unit-file manual pages.
+- systemd-vconsole-setup.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-veritysetup-generator (×1): not an answer: This is a generator binary, not a unit-file setting name.
+- systemd-veritysetup@.service (×1): not an answer: This is a template unit name, not a setting name documented in the unit-file manual pages.
+- systemd-vmspawn (×1): not an answer: This is a command, not a unit-file setting name.
+- systemd-volatile-root.service (×1): not an answer: This is a unit name, not a setting name documented in the unit-file manual pages.
+- systemd-vpick (×1): not an answer: This is a helper binary, not a unit-file setting name.
+- systemd-xdg-autostart-generator (×1): not an answer: This is a generator binary, not a unit-file setting name.
+- systemd.automount (×1): not an answer: This is a manual page title for automount units, not a setting name.
+- systemd.device (×1): not an answer: This is a manual page title for device units, not a setting name.
+- systemd.dns-delegate (×1): not an answer: This is a manual page title, not a setting name documented within a unit-file page.
+- systemd.dnssd (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.environment-generator (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.exec (×1): not an answer: This is the name of a man page that documents directives, not a directive itself.
+- systemd.generator (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.image-filter (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.image-policy (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.index (×1): not an answer: This is the man page index, not a unit setting name.
+- systemd.journal-fields (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.kill (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.link (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.mount (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.mstack (×1): **to the Inbox** (judge unsure) as systemd.mstack (heisenbug): I do not recognise this as a systemd man page or setting name.
+- systemd.net-naming-scheme (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.netdev (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.network (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.nspawn (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.offline-updates (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.path (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.pcrlock (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.preset (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.resource-control (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.rr (×1): **to the Inbox** (judge unsure) as systemd.rr (heisenbug): I do not recognise this as a systemd man page or setting name.
+- systemd.scope (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.service (×1): not an answer: This is the name of a man page for unit files, not a setting name.
+- systemd.slice (×1): not an answer: This is a man page name, not a unit setting name.
+- systemd.socket (×1): not an answer: Names a man page (systemd.socket(5)), not a setting name.
+- systemd.special (×1): not an answer: Names a man page (systemd.special(7)), not a setting name.
+- systemd.swap (×1): not an answer: Names a man page (systemd.swap(5)), not a setting name.
+- systemd.system-credentials (×1): not an answer: Names a man page (systemd.system-credentials(7)), not a setting name.
+- systemd.target (×1): not an answer: Names a man page (systemd.target(5)), not a setting name.
+- systemd.time (×1): not an answer: Names a man page (systemd.time(7)), not a setting name.
+- systemd.timer (×1): not an answer: Names a man page (systemd.timer(5)), not a setting name.
+- systemd.unit (×1): not an answer: Names a man page (systemd.unit(5)), not a setting name.
+- systemd.v (×1): not an answer: No such systemd manual page or setting exists.
+- sysupdate.components (×1): not an answer: A systemd-sysupdate subcommand, not a unit file setting.
+- sysupdate.d (×1): not an answer: Names a configuration directory (sysupdate.d(5)), not a setting.
+- sysupdate.features (×1): not an answer: Not a documented unit file setting.
+- sysusers.d (×1): not an answer: Names a configuration directory (sysusers.d(5)), not a setting.
+- telinit (×1): not an answer: A SysV init compatibility command, not a unit setting.
+- testing (×1): not an answer: A Debian suite name, not a systemd setting.
+- testing 262.2-1 (×1): not an answer: A package version string, not a systemd setting.
+- timedatectl (×1): not an answer: A command-line tool, not a unit setting.
+- timesyncd.conf (×1): not an answer: Names a configuration file (timesyncd.conf(5)), not a setting.
+- tmpfiles.d (×1): not an answer: Names a configuration directory (tmpfiles.d(5)), not a setting.
+- trixie (×1): not an answer: A Debian release codename, not a systemd setting.
+- trixie 257.13-1~deb13u1 (×1): not an answer: A Debian package version string, not a systemd setting.
+- udev (×1): not an answer: A device manager daemon, not a unit file setting.
+- udev.conf (×1): not an answer: Names a configuration file (udev.conf(5)), not a setting.
+- udev_device_get_syspath (×1): not an answer: A libudev C function, not a unit file setting.
+- udev_device_has_tag (×1): not an answer: A libudev C function, not a unit file setting.
+- udev_device_new_from_syspath (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_enumerate_add_match_subsystem (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_enumerate_new (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_enumerate_scan_devices (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_list_entry (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_monitor_filter_update (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_monitor_new_from_netlink (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_monitor_receive_device (×1): not an answer: A libudev C API function, not a unit file directive.
+- udev_new (×1): not an answer: A libudev C API function, not a unit file directive.
+- udevadm (×1): not an answer: A command-line tool for udev, not a unit file directive.
+- ukify (×1): not an answer: The systemd tool for building unified kernel images, not a unit directive.
+- unstable (×1): not an answer: A distribution release channel name, not a systemd setting.
+- unstable 263~rc2-1 (×1): not an answer: A package version string, not a systemd setting.
+- updatectl (×1): not an answer: Not a systemd unit directive; it is at most a tool name.
+- user@.service (×1): not an answer: A templated unit file name, not a directive within one.
+- userdbctl (×1): not an answer: A systemd command-line tool, not a unit file directive.
+- varlinkctl (×1): not an answer: A systemd command-line tool, not a unit file directive.
+- vconsole.conf (×1): not an answer: A configuration file name, not a unit file directive.
+- veritytab (×1): not an answer: A configuration file name, not a unit file directive.

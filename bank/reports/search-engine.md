@@ -220,6 +220,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/search-engine.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (77): A9, Adzuna, AlltheWeb, Andi, BTDigg, BackRub, Bing News, Bing Videos, Blackle, Blekko, ChaCha Search, DeepPeep, Deja News, EB-eye, Empas, EntireWeb, Eurekster, ExactSeek, FindSounds, Forestle, GenieKnows, Gibiru, GlobalSpec, GoPubMed, Google Dataset Search, Google Shopping, Grams, Grokker, Jubii, LeapFish, Lexxe, Lilo, LookSmart, Mocavo, Mullvad Leta, OpenText, Oscobo, Overture, PeekYou, Phind, Pipilika, Powerset, PubGene, SAPO, SearchEncrypt, SearchMe, SearchMedica, SeeqPod, Sesam, Singingfish, Soso, SpeechBot, Tafiti, Taptu, TorrentSpy, Torrentz, Viewzi, Vivisimo, Volunia, Wiby, Wikia Search, Wikiseek, WiseNut, World Wide Web Worm, Yahoo! JAPAN, Youdao, ZapMeta, blinkx, eTools, grep.app, mozDex, CiteAb, Gruble, ImHalal, InfinitySearch, Otalo.com, Pronto.com.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/search-engine.md: 3.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (23): Cốc Cốc, Direct Hit, Disconnect Search, Entrez, FAST Search & Transfer, Go.com, Indeed, isoHunt, Kelkoo, Mamma.com, Mobissimo, mySimon, PriceGrabber, PriceRunner, Spokeo, Yioop, ZabaSearch, iWon, Groovle, 123People, Internet Archive Scholar, Mwmbl, Myriad Search.
+- Folded into an existing answer as an alias (1): QwantJunior -> Qwant.
+- Rejected to design/inbox-rejected/search-engine.md: 4.
+- Left for you in the Inbox: 16 (16 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## search-engine
 _Name a search engine_
 

@@ -1,0 +1,224 @@
+# Missed-guess triage: css-framework.md (2026-12-06)
+
+## css-framework · Name a CSS framework
+
+- 7.css (×1): **to the Inbox** as 7.css (race): A real CSS library that recreates Windows 7-era UI styling with predefined classes.
+- 98.css (×1): **to the Inbox** as 98.css (race): A real CSS library, by the same author as 7.css, that recreates Windows 98 UI styling.
+- AI Interfaces (×1): not an answer: Not a named CSS framework.
+- About (×1): not an answer: A generic website page label, not a CSS framework.
+- Actions (×1): not an answer: A generic UI or GitHub feature, not a CSS framework.
+- Actions CI/CD and automation (×1): not an answer: A GitHub feature description, not a CSS framework.
+- Activity (×1): not an answer: A generic word, not a CSS framework.
+- All Features (×1): not an answer: A generic phrase, not a CSS framework.
+- Almond.CSS (×1): not an answer: Unsure whether this is a real published CSS framework.
+- Ant Design (×1): **to the Inbox** as Ant Design (npe): A widely used React UI library that ships predefined styled components and CSS.
+- Awesome CSS Frameworks (×1): not an answer: A curated list of frameworks, not a framework itself.
+- BSD (×1): not an answer: A software license and operating system family, not a CSS framework.
+- Bahunya (×1): not an answer: Unsure whether this is a real published CSS framework.
+- BareCSS (×1): **to the Inbox** as BareCSS (heisenbug): A real, minimal CSS framework with predefined classes for common components.
+- Barrel.css (×1): not an answer: Unsure whether this is a real published CSS framework.
+- Base / Reset / Normalize (×1): not an answer: A category of stylesheet resets, not a single named framework.
+- Basic.css (×1): not an answer: Unsure whether this is a real published CSS framework.
+- Blades (×1): not an answer: Unsure whether this is a real published CSS framework.
+- Blaze UI (×1): not an answer: Unsure whether this is a real published CSS framework.
+- Blog (×1): not an answer: A generic word, not a CSS framework.
+- Blueprint (×1): **to the Inbox** as Blueprint (leak): A real CSS framework (Blueprint CSS), and also a known React UI toolkit.
+- Bojler (×1): not an answer: Not a known CSS framework.
+- Bolt.css (×1): not an answer: Unsure whether this is a real published CSS framework.
+- Bourbon (×1): **to the Inbox** as Bourbon (race): A real, published Sass mixin library for styling, closely tied to the Neat grid framework.
+- Branches (×1): not an answer: A git term, not a CSS framework.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A GitHub menu item, not a CSS framework.
+- Build Build with Copilot (×1): not an answer: A GitHub product label, not a CSS framework.
+- Build with Copilot (×1): not an answer: A GitHub product label, not a CSS framework.
+- Business insights (×1): not an answer: A generic business term, not a CSS framework.
+- Businesses By Stage Enterprises (×1): not an answer: A GitHub menu label, not a CSS framework.
+- By Industry Healthcare (×1): not an answer: A GitHub menu label, not a CSS framework.
+- CSS Remedy (×1): not an answer: A CSS reset stylesheet without predefined components or classes, so it does not fit the prompt.
+- CSS box model (×1): not an answer: A CSS layout concept, not a named framework.
+- CSS framework (×1): not an answer: The generic category itself, not a named instance.
+- CSS frameworks (×1): not an answer: The generic category itself, not a named instance.
+- Carbon Components (×1): the model's name 'Carbon Design System' is already in the bank: IBM's published design system with a CSS framework and predefined components, formerly shipped as carbon-components.
+- Certifications (×1): not an answer: A GitHub menu label, not a CSS framework.
+- Chakra UI (×1): **to the Inbox** as Chakra UI (leak): A published React component library with a styling system and predefined components.
+- Changelog (×1): not an answer: A generic term, not a CSS framework.
+- ChimeraCSS (×1): not an answer: I cannot confirm a published CSS framework by this name.
+- Cirrus (×1): not an answer: I am not certain enough to confirm it as a published CSS framework.
+- Class-less (×1): not an answer: A design approach, not a named stylesheet library.
+- Class-light (×1): not an answer: Not a named stylesheet library.
+- Classless (×1): not an answer: A generic concept, not a specific named library.
+- Classless CSS (×1): **to the Inbox** as Classless CSS (race): A named, published classless stylesheet that styles plain HTML elements by default.
+- Classless.css (×1): already added to the Inbox earlier in this run: The same named, published classless stylesheet as Classless CSS.
+- Code (×1): not an answer: A generic term, not a CSS framework.
+- Code Quality Quality analysis (×1): not an answer: A GitHub menu label, not a CSS framework.
+- Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub menu label, not a CSS framework.
+- Codespaces Cloud development environments (×1): not an answer: A GitHub product, not a CSS framework.
+- Community (×1): not an answer: A generic word, not a CSS framework.
+- Community Forum (×1): not an answer: Not a CSS framework.
+- Company About (×1): not an answer: A website navigation label, not a CSS framework.
+- Components (×1): not an answer: A generic word, not a named framework.
+- Concise CSS (×1): **to the Inbox** as Concise CSS (leak): A lightweight, named CSS framework, though fairly obscure.
+- Contact (×1): not an answer: A website navigation label, not a CSS framework.
+- Contributing (×1): not an answer: A generic word, not a CSS framework.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A GitHub marketing label, not a CSS framework.
+- Customer Stories (×1): not an answer: A website navigation label, not a CSS framework.
+- Customer support (×1): not an answer: A website navigation label, not a CSS framework.
+- Customize Copilot (×1): not an answer: A GitHub UI label, not a CSS framework.
+- Demo (×1): not an answer: A generic word, not a CSS framework.
+- Developer articles (×1): not an answer: A website navigation label, not a CSS framework.
+- Developers Learn Documentation (×1): not an answer: A website navigation label, not a CSS framework.
+- Do not share my personal information (×1): not an answer: A privacy notice text, not a CSS framework.
+- Docs (×1): not an answer: A generic word, not a CSS framework.
+- Documentation (×1): not an answer: A generic word, not a CSS framework.
+- Downstyler (×1): not an answer: Not a known CSS framework.
+- Enterprises (×1): not an answer: A website navigation label, not a CSS framework.
+- Evaluate GitHub Why GitHub (×1): not an answer: A website navigation label, not a CSS framework.
+- Events & webinars (×1): not an answer: A website navigation label, not a CSS framework.
+- Explore Trending repos (×1): not an answer: A website navigation label, not a CSS framework.
+- Financial services (×1): not an answer: A website navigation label, not a CSS framework.
+- Float Label CSS (×1): not an answer: A single-purpose floating-label stylesheet, not a general CSS framework, and too uncertain to accept.
+- Fluent UI (×1): **to the Inbox** as Fluent UI (npe): Microsoft's named design system with predefined styled components, though it is primarily a component library rather than a pure CSS framework.
+- Fork 500 (×1): not an answer: Not a CSS framework or stylesheet library.
+- Fylgja (×1): not an answer: A Norse spirit concept, not a stylesheet library.
+- General Purpose (×1): not an answer: A generic phrase, not a named CSS framework.
+- GeneralPurpose (×1): not an answer: A generic phrase, not a named CSS framework.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A GitHub security product, not a stylesheet library.
+- GitHub Repository hosting (×1): not an answer: A GitHub service, not a stylesheet library.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a stylesheet library.
+- GitHub Status (×1): not an answer: A GitHub status page, not a stylesheet library.
+- Government (×1): not an answer: A generic word, not a CSS framework.
+- Grid (×1): not an answer: CSS Grid is a layout module, not a named framework.
+- Gutenberg (×1): not an answer: The WordPress block editor, not a CSS framework.
+- Headless UI (×1): not an answer: Provides unstyled behavioral components, so it does not supply predefined styling.
+- Healthcare (×1): not an answer: A generic word, not a CSS framework.
+- HiQ (×1): not an answer: Not a known CSS framework.
+- Insights (×1): not an answer: A generic word, not a CSS framework.
+- Integrations (×1): not an answer: A generic word, not a CSS framework.
+- Issues (×1): not an answer: A GitHub feature or generic word, not a CSS framework.
+- Issues 1 (×1): not an answer: Not a CSS framework.
+- Issues 3 (×1): not an answer: Not a CSS framework.
+- JQuery UI (×1): **to the Inbox** as jQuery UI (npe): A published jQuery library whose docs describe a CSS framework of ui-* classes and themes for predefined widgets.
+- JSTOR (×1): not an answer: A digital library service, not a stylesheet library.
+- JavaScript (×1): not an answer: A programming language, not a CSS framework.
+- LatexCSS (×1): not an answer: Not a recognised published CSS framework.
+- Less (×1): not an answer: A CSS preprocessor, not a framework with predefined components or classes.
+- License (×1): not an answer: A generic word, not a CSS framework.
+- Lightbox (×1): not an answer: A lightbox is a UI pattern or JavaScript plugin, not a CSS framework.
+- Lightweight (×1): not an answer: This is an adjective, not a named CSS framework.
+- MIT license (×1): not an answer: This is a software license, not a CSS framework.
+- Makefile (×1): not an answer: A Makefile is a build-automation file, not a styling library.
+- Manage cookies (×1): not an answer: This describes a browser task, not a CSS framework.
+- Mantine (×1): **to the Inbox** as Mantine (race): Mantine is a React component library with its own styling system and predefined components, which fits the broad definition.
+- Manufacturing (×1): not an answer: This is an industry word, not a CSS framework.
+- Markdown CSS (×1): **to the Inbox** as Markdown CSS (heisenbug): It is a published stylesheet for styling Markdown-rendered web pages, though it is narrow in scope.
+- Marx (×1): **to the Inbox** as Marx (race): Marx is a minimal, published CSS framework (marxcss).
+- Material Components Web (×1): **to the Inbox** as Material Components Web (leak): Google's MDC Web is a published CSS and JS library implementing Material Design components.
+- Material Design (×1): not an answer: This is a design specification, not a specific named CSS framework.
+- Material Design for Bootstrap v5 & v4 (×1): **to the Inbox** as Material Design for Bootstrap (race): MDB is a published Bootstrap-based CSS framework implementing Material Design.
+- Material-UI / MUI Core (×1): **to the Inbox** as MUI (npe): MUI (formerly Material-UI) is a widely used published component and styling library, though it is React-based.
+- MaterialDesign (×1): not an answer: This is a design specification, not a specific named CSS framework.
+- Materialize Original (×1): the model's name 'Materialize CSS' is already in the bank: Materialize CSS is a published Material Design CSS framework; the guess appears to refer to it.
+- MercuryCSS (×1): not an answer: I cannot confidently identify this as a real published CSS framework.
+- Name (×1): not an answer: This is a generic word, not a CSS framework.
+- Natural Selection (×1): not an answer: This is a game or biology concept, not a CSS framework.
+- NextUI (×1): **to the Inbox** as NextUI (heisenbug): NextUI is a published React component library styled with Tailwind, which fits the broad definition.
+- No Longer Maintained (×1): not an answer: This is a status phrase, not a CSS framework.
+- Nonprofits (×1): not an answer: This is an organization type, not a CSS framework.
+- Notifications (×1): not an answer: This is a generic UI concept, not a named CSS framework.
+- Official Site (×1): not an answer: This is a generic phrase, not a CSS framework.
+- Open Props (×1): **to the Inbox** as Open Props (race): Open Props is a published library of CSS custom properties for styling web pages.
+- Orbit (×1): not an answer: I cannot confidently identify this as a real published CSS framework.
+- Partners (×1): not an answer: A generic web page label, not a CSS framework.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: A marketing phrase, not a CSS framework.
+- Pricing (×1): not an answer: A generic web page label, not a CSS framework.
+- Privacy (×1): not an answer: A generic web page label, not a CSS framework.
+- Pull requests (×1): not an answer: A GitHub navigation label, not a CSS framework.
+- Pull requests 2 (×1): not an answer: A GitHub navigation label, not a CSS framework.
+- Pull requests 3 (×1): not an answer: A GitHub navigation label, not a CSS framework.
+- README.md (×1): not an answer: A documentation filename, not a CSS framework.
+- README.md.njk (×1): not an answer: A template filename, not a CSS framework.
+- React-Bootstrap (×1): not an answer: A React component library that depends on Bootstrap's stylesheet rather than being a stylesheet library itself.
+- ReactAdmin (×1): not an answer: A React framework for admin interfaces, not a CSS framework.
+- Readme (×1): not an answer: A generic documentation label, not a CSS framework.
+- Reload (×1): not an answer: A browser action, not a CSS framework.
+- Repo (×1): not an answer: A generic word for a repository, not a CSS framework.
+- Report repository (×1): not an answer: A GitHub page label, not a CSS framework.
+- Repository (×1): not an answer: A generic word for a repository, not a CSS framework.
+- Resource center (×1): not an answer: A generic web page label, not a CSS framework.
+- Resources Learn & Connect Documentation (×1): not an answer: A generic web page label, not a CSS framework.
+- Responsive Boilerplate (×1): not an answer: An obscure starter template, and I'm unsure it is a recognised CSS framework.
+- Return to Categories (×1): not an answer: A generic navigation label, not a CSS framework.
+- Sass (×1): not an answer: A CSS preprocessor language, not a stylesheet library with predefined components.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: A marketing phrase, not a CSS framework.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: A marketing phrase, not a CSS framework.
+- Security (×1): not an answer: A generic web page label, not a CSS framework.
+- Security and quality (×1): not an answer: A generic web page label, not a CSS framework.
+- See all industries (×1): not an answer: A website navigation label, not a CSS framework.
+- Shields (×1): not an answer: shields.io is a badge service, not a stylesheet library.
+- Skip to content (×1): not an answer: An accessibility link label, not a CSS framework.
+- Small and medium teams (×1): not an answer: A marketing phrase, not a CSS framework.
+- Specialized (×1): not an answer: A generic word, not a CSS framework.
+- Stacks (×1): **to the Inbox** as Stacks (race): Stack Overflow's published Stacks design system is a CSS library distributed on npm.
+- Stalled Development (×1): not an answer: A repository status label, not a CSS framework.
+- Star 160 (×1): not an answer: A GitHub star count, not a CSS framework.
+- Star 2.4k (×1): not an answer: A GitHub star count, not a CSS framework.
+- Star 9.6k (×1): not an answer: A GitHub star count, not a CSS framework.
+- Startups (×1): not an answer: A generic business term, not a CSS framework.
+- Status (×1): not an answer: A generic term, not a CSS framework.
+- Stylize.css (×1): not an answer: Unsure whether this is a published stylesheet library.
+- Support Customer support (×1): not an answer: A website navigation label, not a CSS framework.
+- System.css (×1): **to the Inbox** as System.css (race): A published CSS framework that recreates the classic Mac OS System 7 look.
+- Tags (×1): not an answer: A generic term, not a CSS framework.
+- Terms (×1): not an answer: A website navigation label, not a CSS framework.
+- The Big Ones (×1): not an answer: A phrase, not a CSS framework.
+- Tiny.css (×1): not an answer: Unsure whether this is a real published stylesheet library.
+- Training (×1): not an answer: A generic term, not a CSS framework.
+- Trending repos (×1): not an answer: A GitHub page label, not a CSS framework.
+- Trust Center (×1): not an answer: A website navigation label, not a CSS framework.
+- Tufte CSS (×1): **to the Inbox** as Tufte CSS (race): A published stylesheet inspired by Edward Tufte's design principles.
+- TuiCss (×1): **to the Inbox** as TuiCSS (heisenbug): A published CSS framework for terminal-style user interfaces.
+- U.S. Web Design System (×1): **to the Inbox** as U.S. Web Design System (leak): The USWDS is a published government CSS design system, widely used in web development.
+- UI Component Libraries (×1): not an answer: A generic category description, not a named stylesheet library.
+- Unsplash (×1): not an answer: A stock photo service, not a CSS framework.
+- Utility-based (×1): not an answer: A generic description of a design approach, not a named framework.
+- Very Lightweight (×1): not an answer: A descriptive phrase, not a named framework.
+- View all files (×1): not an answer: A UI or file-browser phrase, not a stylesheet library.
+- W3C Core Styles (×1): **to the Inbox** as W3C Core Styles (race): A published W3C stylesheet collection with predefined classes for styling specification documents.
+- Website (×1): not an answer: A generic term, not a named CSS framework.
+- Why GitHub (×1): not an answer: Not a stylesheet library.
+- Wing (×1): not an answer: Not a recognised CSS framework.
+- Writ (×1): not an answer: Not a recognised CSS framework.
+- XP.css (×1): **to the Inbox** as XP.css (leak): A published CSS library that recreates the Windows XP look with predefined components.
+- YUI Library (×1): **to the Inbox** as YUI Library (race): Yahoo's YUI library includes published CSS foundations such as Grids and Fonts with predefined classes.
+- YoRHa (×1): not an answer: The NieR-themed name is not a recognised CSS framework.
+- attriCSS (×1): not an answer: Unsure whether this is a published stylesheet library, so not counted.
+- awesome (×1): not an answer: Not a named CSS framework; Font Awesome is an icon font, not matched by this word.
+- awsm.css (×1): **to the Inbox** as awsm.css (leak): A published classless CSS framework that styles plain HTML elements.
+- axist (×1): not an answer: Not a recognised CSS framework.
+- bullframe.css (×1): **to the Inbox** as bullframe.css (heisenbug): A small published CSS framework with predefined classes.
+- classless (×1): not an answer: A generic term for a style category, not a single named library.
+- classless-css (×1): not an answer: A descriptive category label rather than a clearly named library.
+- classless-theme (×1): not an answer: A generic phrase, not a named framework.
+- css (×1): not an answer: The language itself, not a framework.
+- daisyUI (×1): **to the Inbox** as daisyUI (npe): A published component library and plugin for Tailwind CSS with predefined classes.
+- data (×1): not an answer: Not a stylesheet library.
+- dbohdan (×1): not an answer: A developer's GitHub username, not a CSS framework.
+- dev.css (×1): not an answer: I can't confirm a published CSS framework by this name.
+- github (×1): not an answer: GitHub is a company and platform, not a named stylesheet library.
+- gitignore (×1): not an answer: A Git ignore file, not a stylesheet library.
+- holiday.css (×1): not an answer: I can't confirm a published CSS framework by this name.
+- list (×1): not an answer: A generic word, not a named stylesheet library.
+- magick.css (×1): **to the Inbox** as Magick.css (heisenbug): A minimal classless CSS framework that I believe is published on GitHub, though I'm not fully certain.
+- matcha.css (×1): **to the Inbox** as Matcha.css (heisenbug): A classless CSS framework that I believe is published on GitHub, though I'm not fully certain.
+- mi.css (×1): **to the Inbox** as Mi.css (heisenbug): A minimal CSS framework that I believe is published on GitHub, though I'm not fully certain.
+- mono (×1): not an answer: A generic word, not a named stylesheet library.
+- nimble.css (×1): not an answer: I can't confirm a published CSS framework by this name.
+- no-class.css (×1): not an answer: I can't confirm a published CSS framework by this name.
+- package.json (×1): not an answer: A Node.js manifest file, not a stylesheet library.
+- ress (×1): not an answer: A CSS reset with no predefined components or classes, so not a framework.
+- ridge.css (×1): not an answer: I can't confirm a published CSS framework by this name.
+- screenshot (×1): not an answer: A generic term, not a stylesheet library.
+- scss (×1): not an answer: A Sass preprocessor syntax, not a framework with predefined components.
+- style.css (×1): not an answer: A generic filename, not a named library.
+- thumbnail (×1): not an answer: A generic term; Bootstrap has a class by this name, but it is not a framework.
+- troxler (×1): not an answer: Not a recognizable CSS framework.
+- tty.css (×1): not an answer: I can't confirm a published CSS framework by this name.

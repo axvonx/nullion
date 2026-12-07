@@ -1,0 +1,75 @@
+# Missed-guess triage: distributed-hash-table.md (2026-12-07)
+
+## distributed-hash-table · Name a distributed hash table
+
+- 10.1109/COMST.2005.1610546 (×1): not an answer: This is a DOI string, not a DHT name.
+- 1337x (×1): not an answer: It is a torrent index website, not a DHT.
+- 1553-877X (×1): not an answer: This is an ISSN-style serial number, not a DHT.
+- AI infrastructure (×1): not an answer: This is a generic category, not a named DHT.
+- Bootstrapping node (×1): not an answer: This is a generic DHT concept, not a named design.
+- Clustered file system (×1): not an answer: This is a generic category, not a named DHT.
+- Cryptocurrencies (×1): not an answer: This is a category of systems, not a named DHT.
+- Distributed data store (×1): not an answer: This is a generic category, not a named DHT.
+- Distributed data stores (×1): not an answer: This is a generic category, not a named DHT.
+- Distributed hash table (×1): not an answer: This restates the prompt's category rather than naming an instance.
+- Distributed networking (×1): not an answer: This is a generic field, not a named DHT.
+- File sharing networks (×1): not an answer: This is a generic category, not a named DHT.
+- Friend-to-friend (×1): not an answer: This is a network trust model category, not a named DHT.
+- Key-based routing (×1): not an answer: KBR is a common API abstraction for overlays, not a named DHT design.
+- Open Compute Project (×1): not an answer: This is a hardware standards consortium, not a DHT.
+- PAST storage utility (×1): the model's name 'PAST' is already in the bank: PAST is a named P2P storage system built on the Pastry DHT (Rowstron and Druschel, 2001).
+- Prefix hash tree (×1): **to the Inbox** (judge unsure) as Prefix hash tree (race): A prefix hash tree is a named range-query index layered on DHTs (Chawathe et al., 2005), which is borderline for an overlay design.
+- Red Hat Gluster Storage (×1): not an answer: This is a commercial distributed file system product, not a DHT.
+- Superdistribution (×1): not an answer: This is a software distribution concept, not a DHT.
+- Upload components (×1): not an answer: This is not a DHT name.
+- anonymous (×1): not an answer: This is not a DHT name.
+- anycast (×1): not an answer: This is a routing method, not a named DHT.
+- bandwidth (×1): not an answer: This is a generic measure, not a DHT.
+- bucket sort (×1): not an answer: This is a sorting algorithm, not a DHT.
+- churn (×1): not an answer: This is a generic concept about node turnover, not a DHT.
+- comparison (×1): not an answer: A generic word, not a named DHT.
+- content-addressable storage (×1): not an answer: A general concept; the named DHT is CAN, which this does not name.
+- data (×1): not an answer: A generic word, not a named DHT.
+- degree (×1): not an answer: A graph-theory term, not a DHT.
+- diameter (×1): not an answer: A graph-theory term, not a DHT.
+- distributed data sharing (×1): not an answer: A generic description, not a named DHT.
+- distributed data storage (×1): not an answer: A generic description, not a named DHT.
+- distributed file systems (×1): not an answer: A category of systems, not a named DHT.
+- documents (×1): not an answer: A generic word, not a named DHT.
+- doi (×1): not an answer: The Digital Object Identifier system, not a DHT.
+- etree (×1): **to the Inbox** (judge unsure) as etree (heisenbug): I do not recognise this as a named DHT, so it goes to review.
+- file sharing (×1): not an answer: A generic activity, not a named DHT.
+- file sharing networks (×1): not an answer: A category of networks, not a named DHT.
+- file-sharing (×1): not an answer: A generic activity, not a named DHT.
+- graph theory (×1): not an answer: A mathematical field, not a DHT.
+- hard disk (×1): not an answer: A hardware device, not a DHT.
+- hash table (×1): not an answer: A local data structure, not a distributed named design.
+- heuristic (×1): not an answer: A generic technique, not a DHT.
+- hops (×1): not an answer: A routing metric, not a DHT.
+- kademlia.scs.cs.nyu.edu (×1): not an answer: A URL that points to Kademlia's site, not the protocol name itself.
+- keyspace (×1): not an answer: A concept used within DHTs, not a named DHT.
+- libtorrent (×1): not an answer: A BitTorrent library that uses DHTs, not a DHT itself.
+- links (×1): not an answer: A generic word, not a named DHT.
+- maximum degree (×1): not an answer: A graph-theory term, not a DHT.
+- microblogging (×1): not an answer: A social media category, not a DHT.
+- multicast (×1): not an answer: Group-delivery networking technique, not a named DHT or overlay.
+- network latency (×1): not an answer: Generic performance metric, not a DHT.
+- node (×1): not an answer: Generic term for a participant in any network, not a named DHT.
+- opentracker (×1): not an answer: BitTorrent tracker software, not a DHT.
+- overlay network (×1): not an answer: Generic category; the prompt asks for a named instance.
+- partitioning (×1): not an answer: Generic data-distribution concept, not a named DHT.
+- peer to peer (×1): not an answer: Generic network model, not a named DHT.
+- peer-to-peer (×1): not an answer: Generic network model, not a named DHT.
+- peer-to-peer file sharing (×1): not an answer: Generic application category, not a named DHT.
+- query flooding (×1): not an answer: Unstructured search technique used by Gnutella, not a DHT.
+- random walk (×1): not an answer: Generic search or sampling technique, not a named DHT.
+- range queries (×1): not an answer: Generic query type, not a named DHT.
+- routing table (×1): not an answer: Generic DHT component, not a named DHT.
+- scale (×1): not an answer: Not a DHT.
+- search engine (×1): not an answer: Generic category, not a DHT.
+- secure (×1): not an answer: Adjective, not a DHT.
+- strings (×1): not an answer: Generic data type, not a DHT.
+- t411 (×1): not an answer: French private BitTorrent tracker site, not a DHT.
+- usage share (×1): not an answer: Not a DHT.
+- vague (×1): not an answer: Adjective, not a DHT.
+- web caching (×1): not an answer: Generic technique, not a DHT.

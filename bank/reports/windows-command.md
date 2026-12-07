@@ -405,3 +405,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 7/7)
+
+- Accepted into their suggested tiers as (auto), no source names them (7): command.com, sleep, tee, uptime, power, dosshell, bootrec.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/windows-command.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

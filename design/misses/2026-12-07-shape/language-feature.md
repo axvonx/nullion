@@ -1,0 +1,261 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## language-feature · Name a programming language feature
+- ACL2 · ×1
+- ALGOL 68 · ×1
+- ALGOL W · ×1
+- ANSI · ×1
+- Abstract data types · ×1
+- ActionScript · ×1
+- Ada · ×1
+- AlexScript · ×1
+- AmbientTalk · ×1
+- Anaphoric macro · ×1
+- Array slicing · ×1
+- Arturo · ×1
+- Assignment operations · ×1
+- AutoHotkey · ×1
+- AutoIt · ×1
+- BASIC · ×1
+- Binding time · ×1
+- Blade · ×1
+- Boolean algebra · ×1
+- Business object · ×1
+- C# · ×1
+- C++ · ×1
+- C++11 · ×1
+- C++98 · ×1
+- C89 · ×1
+- C90 · ×1
+- C99 · ×1
+- COBOL · ×1
+- COMEFROM · ×1
+- Call by object reference · ×1
+- Chapel · ×1
+- Clean · ×1
+- Clojure · ×1
+- ColdFusion · ×1
+- Comparison of dependently typed programming languages · ×1
+- Comparison of individual programming languages · ×1
+- Comparison of multi-paradigm programming languages · ×1
+- Comparison of programming languages · ×1
+- Comparison of programming languages by type system · ×1
+- Concurrent ML · ×1
+- Context-free language reachability · ×1
+- Control flow · ×1
+- Dao · ×1
+- Data type · ×1
+- Data types · ×1
+- Delphi · ×1
+- Dyalect · ×1
+- Dylan · ×1
+- Dynamic variable · ×1
+- ECMA · ×1
+- ERRE · ×1
+- Ecstasy · ×1
+- Eiffel · ×1
+- Ela · ×1
+- Elena · ×1
+- Elm · ×1
+- Erlang · ×1
+- Evaluation strategy · ×1
+- Exception handling syntax · ×1
+- Execution method/Compiled · ×1
+- Execution method/Compiled/Bytecode · ×1
+- Execution method/Compiled/Machine code · ×1
+- Execution method/Interpreted · ×1
+- Extend · ×1
+- Factor · ×1
+- Fat comma · ×1
+- Forth · ×1
+- Fortran · ×1
+- FreeMat · ×1
+- FutureBasic · ×1
+- GOST 27974-88 · ×1
+- Gambas · ×1
+- Garbage collection/Allowed · ×1
+- Go · ×1
+- Gosu · ×1
+- Groovy · ×1
+- Haskell · ×1
+- Hazard pointer · ×1
+- Here document · ×1
+- Huginn · ×1
+- ISO · ×1
+- ISO 10206:1991 · ×1
+- ISO 7185:1990 · ×1
+- ISO/IEC 11756:1999 · ×1
+- ISO/IEC 15145:1997 · ×1
+- Icon · ×1
+- Immediately invoked function expression · ×1
+- Index notation · ×1
+- Insitux · ×1
+- Io · ×1
+- Iteration in programming · ×1
+- JS · ×1
+- JVM · ×1
+- Java · ×1
+- JavaScript · ×1
+- Joy · ×1
+- Kabap · ×1
+- Keg · ×1
+- Kotlin · ×1
+- LDPL · ×1
+- LFE · ×1
+- Language · ×1
+- Language Reference Manual · ×1
+- Late binding · ×1
+- Linear syntax · ×1
+- Lisp · ×1
+- List of abstractions · ×1
+- Load-link/store-conditional · ×1
+- Logo · ×1
+- Lua · ×1
+- Lucid · ×1
+- Luck · ×1
+- MATLAB · ×1
+- MAXScript · ×1
+- MUMPS · ×1
+- Mathematica · ×1
+- Microsoft-specific exception handling mechanisms · ×1
+- Modula-3 · ×1
+- Monkey patch · ×1
+- Name binding · ×1
+- Neuro-linguistic programming concepts and methods · ×1
+- Nial · ×1
+- Nim · ×1
+- OCaml · ×1
+- Oberon-2 · ×1
+- Objeck · ×1
+- Objective-C · ×1
+- Occurs check · ×1
+- Octave · ×1
+- Outline of the Java programming language · ×1
+- Overlapped I/O · ×1
+- Oz · ×1
+- PARI/GP · ×1
+- PHP · ×1
+- Paradigm · ×1
+- Parameter passing/By reference · ×1
+- Parameter passing/By value · ×1
+- Pascal · ×1
+- Path expression · ×1
+- Perl · ×1
+- Phix · ×1
+- Pike · ×1
+- Pop11 · ×1
+- Programming constructs · ×1
+- Programming language concepts · ×1
+- Programming paradigm/Concatenative · ×1
+- Programming paradigm/Concurrent · ×1
+- Programming paradigm/Declarative · ×1
+- Programming paradigm/Distributed · ×1
+- Programming paradigm/Dynamic · ×1
+- Programming paradigm/Event-driven · ×1
+- Programming paradigm/Functional · ×1
+- Programming paradigm/Functional/Flow Based · ×1
+- Programming paradigm/Generic · ×1
+- Programming paradigm/Imperative · ×1
+- Programming paradigm/Logic Programming · ×1
+- Programming paradigm/Object-oriented · ×1
+- Programming paradigm/Procedural · ×1
+- Programming paradigm/Reflective · ×1
+- Programming paradigm/Tacit · ×1
+- Prolog · ×1
+- Pure · ×1
+- Pyramid of doom · ×1
+- Python · ×1
+- R 5 RS · ×1
+- R 6 RS · ×1
+- REXX · ×1
+- Ra · ×1
+- Racket · ×1
+- Raku · ×1
+- RapidQ · ×1
+- Reserved word · ×1
+- Ruby · ×1
+- Run-time type information · ×1
+- Rust · ×1
+- SML '97 · ×1
+- SPARK · ×1
+- Scala · ×1
+- Scheme · ×1
+- Seed7 · ×1
+- Sidef · ×1
+- SkookumScript · ×1
+- Slate · ×1
+- Smalltalk · ×1
+- Strong key · ×1
+- Swift · ×1
+- TL;DR · ×1
+- TMG · ×1
+- Tagged pointer · ×1
+- Tcl · ×1
+- Template:Comparison of programming languages · ×1
+- The Computer Language Benchmarks Game · ×1
+- The Scala Language Specification Version 2.9 · ×1
+- This list may not reflect recent changes · ×1
+- Transd · ×1
+- Trith · ×1
+- Two-dimensional pattern matching · ×1
+- Type aliasing · ×1
+- Type punning · ×1
+- Type systems · ×1
+- Typing · ×1
+- Typing/Checking · ×1
+- Typing/Checking/Dynamic · ×1
+- Typing/Checking/Static · ×1
+- Typing/Compatibility · ×1
+- Typing/Compatibility/Duck · ×1
+- Typing/Compatibility/Nominative · ×1
+- Typing/Compatibility/Structural · ×1
+- Typing/Expression · ×1
+- Typing/Expression/Explicit · ×1
+- Typing/Expression/Implicit · ×1
+- Typing/Expression/Partially implicit · ×1
+- Typing/Safe · ×1
+- Typing/Strong · ×1
+- Typing/Unsafe · ×1
+- Typing/Weak · ×1
+- Unicon · ×1
+- V · ×1
+- Variable hoisting · ×1
+- Wikipedia · ×1
+- Wren · ×1
+- array · ×1
+- aspect-oriented · ×1
+- category · ×1
+- classless · ×1
+- co-expressions · ×1
+- communicating event loops · ×1
+- concatenative · ×1
+- concurrent · ×1
+- control constructs · ×1
+- control flow · ×1
+- dataflow · ×1
+- declarative · ×1
+- distributed · ×1
+- dynamic · ×1
+- eC · ×1
+- event-driven · ×1
+- extensions · ×1
+- functional · ×1
+- generic · ×1
+- icon · ×1
+- imperative · ×1
+- jq · ×1
+- language reference · ×1
+- language specification · ×1
+- object-capability · ×1
+- object-oriented · ×1
+- official documentation · ×1
+- preliminary language specification · ×1
+- procedural · ×1
+- processes · ×1
+- real-time · ×1
+- reflective · ×1
+- search for languages · ×1
+- stack · ×1
+- structured · ×1
+- tacit · ×1
+

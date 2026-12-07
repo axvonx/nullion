@@ -8,6 +8,8 @@
  "AF_NETBIOS": "AF_NETBIOS NetBIOS socket address family",
  "AF_VSOCK": "AF_VSOCK virtual machine socket address family",
  "AF_ALG": "AF_ALG Linux kernel crypto API socket address family",
+ "AF_BRIDGE": "AF_BRIDGE Linux socket address family",
+ "AF_XDP": "AF_XDP eXpress Data Path socket address family",
  "AF_RXRPC": "AF_RXRPC RxRPC socket address family",
  "AF_PHONET": "AF_PHONET Phonet socket address family",
  "AF_MCTP": "AF_MCTP Management Component Transport Protocol socket address family",
@@ -39,7 +41,6 @@
  "AF_ROUTE": "AF_ROUTE routing socket address family",
  "AF_IPX": "AF_IPX IPX Novell socket address family",
  "AF_LINK": "AF_LINK link-level socket address family",
- "AF_XDP": "AF_XDP eXpress Data Path socket address family",
  "AF_X25": "AF_X25 X.25 socket address family",
  "AF_APPLETALK": "AF_APPLETALK AppleTalk socket address family",
  "AF_DECnet": "AF_DECnet DECnet socket address family",
@@ -60,5 +61,6 @@
  "AF_ATM": "AF_ATM Asynchronous Transfer Mode socket address family",
  "AF_NETGRAPH": "AF_NETGRAPH Netgraph socket address family",
  "AF_QIPCRTR": "AF_QIPCRTR Qualcomm IPC router socket address family",
+ "AF_MPLS": "AF_MPLS Multiprotocol Label Switching socket family",
  "AF_CHAOS": "AF_CHAOS Chaosnet socket address family"
 }

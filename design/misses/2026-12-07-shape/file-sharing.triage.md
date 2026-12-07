@@ -1,0 +1,238 @@
+# Missed-guess triage: file-sharing.md (2026-12-07)
+
+## file-sharing · Name a file-sharing network or program
+
+- I2P (×1): already in the bank
+- XDCC (×1): **in the Inbox only: still rejected in play until promoted**
+- libtorrent (×1): **in the Inbox only: still rejected in play until promoted**
+- / ˈ z oʊ l ɒ k s / (×1): **to the Inbox** (judge unsure) as / ˈ z oʊ l ɒ k s / (heisenbug): Phonetic transcription of a name I do not recognise as a file-sharing network or program.
+- 1337x (×1): **to the Inbox** as 1337x (leak): Well-known torrent index site for BitTorrent file sharing.
+- A topic titled FDM 6 on the General forum (×1): not an answer: Forum page text, not a network, protocol or client.
+- Additional Vuze Features (×1): not an answer: Page heading about a feature set, not a named network or client.
+- Advanced Direct Connect (×1): **to the Inbox** as Advanced Direct Connect (race): Advanced Direct Connect (ADC) is a real peer-to-peer hub protocol.
+- Advanced Peer-to-Peer Networking (×1): not an answer: IBM's APPN is a general networking architecture, not a file-sharing network.
+- Android Downloads (×1): not an answer: Generic page or section title, not a named file-sharing program.
+- Announcements » μTorrent 1.7 Release Candidate 6 (×1): not an answer: Page text with a release announcement, not a name.
+- BEP 11 (×1): not an answer: A BitTorrent spec number for Peer Exchange, an extension rather than a separate network, protocol or client.
+- BEP 14 (×1): not an answer: A BitTorrent spec number for Local Service Discovery, an extension rather than a separate protocol.
+- BEP 15 (×1): not an answer: A BitTorrent spec number for the UDP tracker protocol, not a separately named protocol.
+- BEP 16 (×1): not an answer: A BitTorrent spec number for superseeding, an extension rather than a separate protocol.
+- BEP 18 (×1): **to the Inbox** (judge unsure) as BEP 18 (heisenbug): A BitTorrent spec number I cannot confidently identify.
+- BEP 28 (×1): **to the Inbox** (judge unsure) as BEP 28 (heisenbug): A BitTorrent spec number I cannot confidently identify.
+- BEP 36 (×1): **to the Inbox** (judge unsure) as BEP 36 (heisenbug): A BitTorrent spec number I cannot confidently identify.
+- BEP 5 (×1): the model's name 'Mainline DHT' is **in the Inbox only: still rejected in play**: BEP 5 specifies the Mainline DHT, a real peer-to-peer distributed network used by BitTorrent.
+- BEP 53 (×1): not an answer: A BitTorrent spec number for file selection, an extension rather than a separate protocol.
+- BEP 55 (×1): not an answer: A BitTorrent spec number for the holepunch extension, not a separately named protocol.
+- BEP 9 (×1): not an answer: A BitTorrent spec number for metadata exchange, an extension rather than a separate protocol.
+- BSD (×1): not an answer: An operating system family, not a file-sharing network or program.
+- BitComet Command Line (×1): the model's name 'BitComet' is already in the bank: BitComet is a real BitTorrent client, and this names its command-line version.
+- BitTorrent Open Source License (×1): not an answer: A software license, not a network, protocol or client.
+- BitTorrent client (×1): the model's name 'BitTorrent' is already in the bank: Refers to BitTorrent, the real peer-to-peer protocol and client.
+- BitTorrent clients (×1): not an answer: A generic plural category, not a single named instance.
+- BitTorrent issues (×1): not an answer: A generic phrase about problems, not a named network or client.
+- BitTorrent library (×1): not an answer: A generic category of software, not a named network, protocol or client.
+- BitTorrent protocol (×1): **to the Inbox** as BitTorrent protocol (off-by-one): BitTorrent is the named peer-to-peer file-sharing protocol and is the prompt's own example.
+- BitTorrent protocol encryption (×1): not an answer: A feature of the BitTorrent protocol rather than a separate network, protocol or client.
+- BitTorrent tracker (×1): not an answer: A server component of BitTorrent rather than a named network, protocol or client.
+- BitTorrent- Torrent Downloads (×1): not an answer: Looks like a website page title, not a named instance of the asked-for thing.
+- By country or region Canada Japan Singapore UK USA (×1): not an answer: Page text, not a named file-sharing thing.
+- COPYING in trunk (×1): not an answer: A licence file in a source tree, not a file-sharing network or program.
+- Category Commons (×1): not an answer: Wiki page text, not a file-sharing network or program.
+- Chris Sutcliffe (×1): not an answer: A person's name, not a file-sharing network or program.
+- Command Line Options (×1): not an answer: A documentation heading, not a file-sharing network or program.
+- Comparison of Advanced Direct Connect software (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of BitTorrent clients (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of BitTorrent sites (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of BitTorrent tracker software (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of G2 software (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of Gnutella software (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of IRC clients (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of Usenet newsreaders (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of download managers (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of file sharing applications (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of file transfer protocols (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of file-sharing applications (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparison of gnutella software (×1): not an answer: A Wikipedia list page title, not a named instance.
+- Comparisons of clients (×1): not an answer: A page title with no specific named instance.
+- DCC (×1): **to the Inbox** as DCC (leak): Direct Client-to-Client is a file-transfer protocol used for sharing files over IRC.
+- DarkMX HTTPS over Tor Protocol (×1): **to the Inbox** (judge unsure) as DarkMX HTTPS over Tor Protocol (race): DarkMX may be a Tor-based file-sharing network, but I cannot confirm it or its protocol name.
+- Deluge 2.2.0 Release (×1): the model's name 'Deluge' is already in the bank: Deluge is a real BitTorrent client, and this is a version of it.
+- Deluge BitTorrent client gets uTP support (×1): not an answer: This is a news headline about a feature, not a name of a network or client.
+- Discontinued Gnutella Clients (×1): not an answer: This is a category heading, not a named instance.
+- Distributed hash table (×1): not an answer: A DHT is a general technique, not a named network or program.
+- Distributed hash tables (×1): not an answer: This is the plural of a general technique, not a named instance.
+- Download FrostWire (×1): not an answer: This is an instruction phrase, not a name.
+- Embedded tracker (×1): not an answer: This is a generic concept, not a named instance.
+- File sharing and online piracy (×1): not an answer: This is a topic, not a named network or program.
+- File sharing in Canada (×1): not an answer: This is a topic, not a named network or program.
+- File-hosting services (×1): not an answer: This is a category, and file-hosting services are cloud storage, which is out.
+- Fopnu Peer Networking Protocol (×1): the model's name 'Fopnu' is already in the bank: Fopnu may be a real peer-to-peer network, but I do not recognise this protocol name well enough to confirm it.
+- Free Download Manager (×1): **to the Inbox** (judge unsure) as Free Download Manager (leak): Free Download Manager includes BitTorrent support, but it is primarily a download manager rather than a file-sharing client.
+- Friend-to-friend (×1): not an answer: Friend-to-friend is a network design concept, not a named instance.
+- FrostWire 5.7.2 (×1): the model's name 'FrostWire' is already in the bank: FrostWire is a real file-sharing client, and this is a version of it.
+- FrostWire 7.1.2 build 334 (×1): the model's name 'FrostWire' is already in the bank: FrostWire is a real file-sharing client, and this is a build of it.
+- GNU AGPLv3 or later (×1): not an answer: This is a software licence, not a network or program.
+- GNU GPL (×1): not an answer: This is a software licence, not a network or program.
+- GPL (×1): not an answer: This is a software licence, not a network or program.
+- GPL-2.0-or-later (×1): not an answer: This is a licence identifier, not a network or program.
+- GPL-3.0-or-later (×1): not an answer: This is a licence identifier, not a network or program.
+- Game and video sharing (×1): not an answer: This is a category, not a named instance.
+- Gene Kan (×1): not an answer: This is a person, not a network or program.
+- Getright Webseeding spec (×1): **to the Inbox** (judge unsure) as GetRight Webseeding spec (heisenbug): This refers to a GetRight-style HTTP webseeding extension, which I cannot confirm as a named peer-to-peer protocol.
+- Gnutella crawler (×1): not an answer: A crawler is a generic type of tool, not a named Gnutella program.
+- HTTP/FTP WebSeeding Method for BitTorrent (×1): **to the Inbox** as HTTP/FTP web seeding for BitTorrent (race): Named BitTorrent extension (BEP 19 web seeding) for serving pieces over HTTP/FTP.
+- How To Encrypt BitTorrent Traffic (×1): not an answer: A how-to page title, not a named network, protocol or client.
+- How to Disable Ads in uTorrent (×1): not an answer: A how-to page title, not a named network, protocol or client.
+- How to use RSS & BitTorrent to download TV shows (×1): not an answer: A how-to page title, not a named network, protocol or client.
+- IRC (×1): not an answer: Internet Relay Chat is a chat protocol, not a file-sharing network.
+- Internal technologies (×1): not an answer: Generic phrase, not a named file-sharing instance.
+- Internet Archive (×1): not an answer: A digital library and archive service, not a peer-to-peer file-sharing network.
+- Java 6 (×1): not an answer: A Java platform version, not a file-sharing program.
+- Justin Frankel (×1): not an answer: A person (Winamp and Gnutella developer), not a network or program.
+- Latest release version (×1): not an answer: Generic page text, not a named instance.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance text, not a named instance.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not a named instance.
+- List of P2P protocols (×1): not an answer: A list page title, not a single named protocol.
+- List of file-sharing programs for Linux and BSD (×1): not an answer: A list page title, not a single named program.
+- Local Peer Discovery (×1): **to the Inbox** as Local Peer Discovery (race): BitTorrent's local peer discovery mechanism (BEP 14) for finding peers on the LAN.
+- MLDonkey 3.1.3 release notes (×1): not an answer: Release-notes page text, not a named instance.
+- MP3 Rocket (×1): **to the Inbox** as MP3 Rocket (leak): An early 2000s Napster-style music file-sharing program.
+- Magnet URI scheme (×1): **to the Inbox** as Magnet URI scheme (leak): The magnet: link scheme used to share BitTorrent and other P2P content by hash.
+- Micro Transport Protocol (×1): **to the Inbox** as Micro Transport Protocol (race): Also known as µTP, BitTorrent's UDP-based transport protocol.
+- Microsoft Defender Antivirus (×1): not an answer: A security product, not a file-sharing program.
+- Mutella development site (×1): not an answer: A website reference, not the Mutella client itself.
+- NAT Port Mapping Protocol (×1): not an answer: A general networking protocol (NAT-PMP), not a file-sharing protocol.
+- NAT traversal (×1): not an answer: A general networking technique, not a named file-sharing instance.
+- Oink's Pink Palace (×1): **to the Inbox** as Oink's Pink Palace (heisenbug): A well-known private BitTorrent tracker site.
+- Online video platform (×1): not an answer: A generic category, not a file-sharing instance.
+- Open Music Model (×1): **to the Inbox** (judge unsure) as Open Music Model (race): I don't recognise this as a named P2P network or client, so it needs review.
+- Open music model (×1): already added to the Inbox earlier in this run: Same as the capitalised form; I can't confirm it is a named P2P system.
+- Opera 9.5 Beta 1 for Windows Changelog (×1): not an answer: This is release-note page text, not a network or program name.
+- Opera web browser (×1): not an answer: Opera is a web browser; its old BitTorrent feature does not make it a file-sharing program.
+- Opera web browser no longer includes P2P functionality (×1): not an answer: This is a descriptive sentence, not a named instance.
+- Operating system (×1): not an answer: This is a generic category, not a file-sharing program.
+- Overlay network (×1): not an answer: This is a generic concept that P2P systems use, not a named network.
+- Part of a series on (×1): not an answer: This is website boilerplate text.
+- Participatory Culture Foundation (×1): not an answer: This is the nonprofit behind Miro, an organisation rather than a file-sharing network or program.
+- Peer-to-peer file sharing (×1): not an answer: This is the generic category the prompt describes, not a named instance.
+- Programming language (×1): not an answer: This is an unrelated generic category.
+- Protocol encryption (×1): not an answer: This is a generic feature, not a named network, protocol or client.
+- Query flooding (×1): not an answer: This is a search technique used by Gnutella, not a named network.
+- RISC OS (×1): not an answer: This is an operating system, not a file-sharing program.
+- Release 0.16.29 (×1): not an answer: This is a version string, not a program name.
+- Release 1.2.19 (×1): not an answer: This is a version string, not a program name.
+- Setting up μTorrent for your internet connection (×1): not an answer: This is a how-to page title, not a program name.
+- Shareaza-2.7.10.2 (×1): the model's name 'Shareaza' is already in the bank: Shareaza is a real P2P client, and the trailing version number does not change that.
+- Sharing software (×1): not an answer: This is a generic category, not a named program.
+- Spencer Kimball (×1): not an answer: He is a GIMP developer, not a file-sharing network or program.
+- Stream Torrents (×1): **to the Inbox** (judge unsure) as Stream Torrents (race): I don't recognise this as a named P2P client or network, so it needs review.
+- Systems Network Architecture (×1): not an answer: This is IBM's networking architecture, not a file-sharing network.
+- TLS (×1): not an answer: TLS is a general security protocol, not a file-sharing one.
+- That magnet uri ticket thing reincarnated (×1): not an answer: This is a joke description, not a named instance.
+- Tiger Tree hash (×1): not an answer: This is a hash algorithm used by P2P networks, not a network, protocol or client.
+- Timeline of file sharing (×1): not an answer: A historical article about file sharing, not a named network, protocol or client.
+- Tom Pepper (×1): not an answer: A personal name with no connection to file-sharing software.
+- Tracker software (×1): not an answer: A generic category of software, not a named instance.
+- Transmission 2.30 (×1): the model's name 'Transmission' is already in the bank: Transmission is a BitTorrent client; 2.30 is only a version number.
+- Transmission-Qt (×1): **to the Inbox** as Transmission-Qt (race): The Qt graphical frontend of the Transmission BitTorrent client.
+- UDP hole punching (×1): not an answer: A NAT traversal technique used by P2P software, not a named network, protocol or client.
+- UNIX (×1): not an answer: An operating system family with no file-sharing network role.
+- Video watching sites 123Movies PeerTube Putlocker (×1): **to the Inbox** as PeerTube (race): PeerTube is a federated video platform that uses peer-to-peer delivery via WebTorrent; 123Movies and Putlocker are streaming sites and do not count.
+- Vuze Torrent Downloader application for Android (×1): the model's name 'Vuze' is already in the bank: Vuze (formerly Azureus) is a BitTorrent client, and this is its Android app.
+- WebTorrent Desktop (×1): **to the Inbox** as WebTorrent Desktop (race): A desktop BitTorrent client built on the WebTorrent library.
+- WinMX Peer Networking Protocol (×1): the model's name 'WinMX' is already in the bank: WinMX was a peer-to-peer file-sharing client and network, and this guess names its protocol.
+- a series (×1): not an answer: A generic phrase, not a named network or program.
+- adding citations to reliable sources (×1): not an answer: A Wikipedia editing task, not a file-sharing network.
+- adware (×1): not an answer: A category of unwanted software, not a file-sharing network or program.
+- ambiguous (×1): not an answer: An ordinary adjective, not a file-sharing name.
+- bash (×1): not an answer: A shell, not a file-sharing network or program.
+- books (×1): not an answer: A generic noun, not a file-sharing name.
+- citation needed (×1): not an answer: Wikipedia page text, not a file-sharing name.
+- cite web (×1): not an answer: Wikipedia citation template text, not a file-sharing name.
+- clients (×1): not an answer: A generic term, not a named instance.
+- client–server model (×1): not an answer: A general architecture pattern, not a named network or program.
+- communications protocol (×1): not an answer: A generic category, not a named protocol.
+- comparison (×1): not an answer: A generic word, not a file-sharing name.
+- comparison of BitTorrent clients (×1): not an answer: A Wikipedia article title, not a single named instance.
+- comparison of download managers (×1): not an answer: A Wikipedia article title, not a single named instance.
+- computer programs (×1): not an answer: Generic category, not a named file-sharing network or program.
+- daemon (×1): not an answer: Generic term for a background process, not a named file-sharing program.
+- digital media (×1): not an answer: Generic category, not a named program or network.
+- download managers (×1): not an answer: Generic category of software, not a named instance.
+- electronically stored information (×1): not an answer: A legal/records phrase, not a file-sharing network or program.
+- etree (×1): **to the Inbox** (judge unsure) as eTree (race): Possibly the etree live-recording trading network, but I cannot confirm it fits the file-sharing criteria.
+- file sharing (×1): not an answer: Generic activity, not a named network or program.
+- forks (×1): not an answer: Generic term from software development, not a named program.
+- freeware (×1): not an answer: A software licensing category, not a named program.
+- frostwire-android-2.9.4-build-746 Latest (×1): the model's name 'FrostWire' is already in the bank: FrostWire is a real BitTorrent-based file-sharing client, here its Android build.
+- gui (×1): not an answer: Generic term for a user interface, not a named program.
+- historical clients (×1): not an answer: Generic phrase, not a named client.
+- http://wiki.vuze.com/w/ChangeLog (×1): the model's name 'Vuze' is already in the bank: The URL points to the changelog of Vuze, a real BitTorrent client (formerly Azureus).
+- http://yangtai.xunlei.com/?p=11648 (×1): the model's name 'Xunlei' is already in the bank: Xunlei (Thunder) is a real peer-to-peer download client, and the URL is its page.
+- https://app.mi.com/details?id=com.xunlei.downloadprovider (×1): the model's name 'Xunlei' is already in the bank: The package ID is the Xunlei download app, a real P2P download client.
+- https://github.com/Tribler/tribler/releases (×1): the model's name 'Tribler' is already in the bank: Tribler is a real anonymous peer-to-peer BitTorrent client.
+- https://github.com/arvidn/libtorrent/releases/tag/v2.1.3 (×1): the model's name 'libtorrent' is **in the Inbox only: still rejected in play**: libtorrent is a real, widely used BitTorrent protocol implementation library.
+- https://invent.kde.org/network/ktorrent/-/tags/v25.08.0 (×1): the model's name 'KTorrent' is already in the bank: KTorrent is a real BitTorrent client from KDE.
+- https://www.bittorrent.com/blog/releases/windows/ (×1): the model's name 'BitTorrent' is already in the bank: BitTorrent is the well-known P2P protocol and client, here its Windows release page.
+- https://www.bittorrent.com/de/downloads/mac/ (×1): the model's name 'BitTorrent' is already in the bank: BitTorrent is the well-known P2P protocol and client, here its macOS download page.
+- improve it (×1): not an answer: Page-editing text, not a named program.
+- improve this article (×1): not an answer: Wikipedia editing prompt text, not a named program.
+- imule (×1): **to the Inbox** as iMule (heisenbug): iMule is a real eMule-derived peer-to-peer client.
+- indexing service (×1): not an answer: Windows search indexing component, not a file-sharing program.
+- inline citations (×1): not an answer: Wiki-writing term, not a file-sharing network or program.
+- iphex (×1): **to the Inbox** (judge unsure) as iphex (heisenbug): Not a name I recognise as a P2P network, protocol or client, so it goes to review.
+- lftp (×1): not an answer: A command-line file transfer client for FTP, HTTP and SFTP, not a peer-to-peer or file-sharing client.
+- libtorrent manual (×1): not an answer: Refers to documentation, not a named network, protocol or client.
+- link (×1): not an answer: Generic word, not a named instance.
+- local peer discovery (×1): not an answer: A BitTorrent mechanism (BEP 14), not a named network, protocol or client.
+- magnet (×1): not an answer: A link or URI scheme, not a named network, protocol or client.
+- magnet download not verified for existing data (×1): not an answer: Page text, not a named instance.
+- making_torrents_with_bitcomet (×1): not an answer: Looks like a page or article title, not a named network, protocol or client.
+- more citations (×1): not an answer: Page text, not a named instance.
+- news (×1): not an answer: Generic word, not a named instance.
+- online piracy (×1): not an answer: A general activity, not a named instance.
+- open-source software (×1): not an answer: A general category, not a named instance.
+- opentracker (×1): **to the Inbox** as opentracker (race): An open-source BitTorrent tracker, a real named piece of P2P software.
+- original research (×1): not an answer: Page text, not a named instance.
+- peer-to-peer (×1): not an answer: A generic category, not a named instance.
+- peer-to-peer file sharing (×1): not an answer: A generic category, not a named instance.
+- peers (×1): not an answer: Generic term, not a named instance.
+- qBittorrent Official Website (×1): not an answer: Refers to a website, not the client itself.
+- qBittorrent v5.3.1 (×1): the model's name 'qBittorrent' is already in the bank: Names the real qBittorrent BitTorrent client; the version suffix is extra.
+- relate (×1): not an answer: Not a named instance.
+- release 2.0.9 (×1): not an answer: A version string with no program name.
+- removed (×1): not an answer: Generic word, not a named instance.
+- scholar (×1): not an answer: Refers to Google Scholar or similar, not a file-sharing network.
+- server (×1): not an answer: Generic term, not a named instance.
+- shareware (×1): not an answer: A software distribution model, not a network, protocol or client.
+- sig2dat (×1): **to the Inbox** (judge unsure) as sig2dat (heisenbug): Unfamiliar name; may be a niche file-sharing or signature tool, so it needs review.
+- specify (×1): not an answer: A verb, not a named file-sharing program.
+- spyware (×1): not an answer: A malware category, not a file-sharing network or program.
+- squid (×1): not an answer: A caching web proxy, not a file-sharing network or client.
+- swarm (×1): not an answer: A generic BitTorrent concept, not a named instance.
+- synthesis (×1): not an answer: A general word, not a file-sharing program.
+- t411 (×1): **to the Inbox** as T411 (race): A real French private BitTorrent tracker and file-sharing site.
+- talk page (×1): not an answer: A wiki discussion page, not file-sharing.
+- task #4401 SOCKS proxy (×1): not an answer: Ticket text naming a proxy protocol, not a file-sharing network.
+- the conventional meaning (×1): not an answer: Phrase, not a program.
+- the original (×1): not an answer: Phrase, not a program.
+- tracker (×1): not an answer: A generic BitTorrent component, not a named instance.
+- transmission/libtransmission/peer-msgs.c (×1): not an answer: A source file path, not a name.
+- uTorrent 1.7 Stable Finally Released (×1): not an answer: Release headline text, not a name.
+- usage share (×1): not an answer: A statistics term, not a program.
+- user interfaces (×1): not an answer: A general concept, not a program.
+- verifiably mention (×1): not an answer: Phrase, not a program.
+- verifying (×1): not an answer: A verb, not a program.
+- web browser (×1): not an answer: A software category, not a file-sharing program.
+- when? (×1): not an answer: Not a program.
+- www.xolox.nl was the Official Website. Dead since June 2007 (×1): not an answer: Page text, not a name.
+- µTorrent 1.9 alpha 15380 (×1): the model's name 'uTorrent' is already in the bank: A versioned build of the uTorrent BitTorrent client.
+- µTorrent Downloads for Mac (×1): not an answer: Page title text, not a name.
+- μTorrent 1.6 released (×1): not an answer: Release headline text, not a name.
+- μTorrent 1.8 released (×1): not an answer: Release headline text, not a name.
+- μTorrent 3.13 Apk For Android (×1): the model's name 'μTorrent' is already in the bank: μTorrent (uTorrent) is a BitTorrent client; the version and APK text is extra.
+- ↑ "A topic titled FDM 6 on the General forum (×1): not an answer: This is forum page text, not a program name.
+- ↑ "Release 1.2.19" . 22 May 2023 . Retrieved 5 June 2023 (×1): not an answer: This is a citation line from page text, not a program name.
+- ↑ "Release 6.0" . 5 April 2013 . Retrieved 18 October 2018 (×1): not an answer: This is a citation line from page text, not a program name.
+- ↑ "Shareaza-2.7.10.2" . 18 September 2017 (×1): not an answer: This is a citation line from page text; it names a Shareaza release, but the typed guess is not a bare program name.
+- ↑ "release 2.0.9" . 22 May 2023 . Retrieved 22 May 2023 (×1): not an answer: This is a citation line from page text, not a program name.

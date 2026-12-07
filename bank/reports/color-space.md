@@ -166,3 +166,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/color-space.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:12 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): SECAM (SECAM is an analog TV broadcast system/standard, not a color space per se; the colour-science file pal_secam is an RGB colourspace named PAL/SECAM, so SECAM alone is an alias/partial of that, and tier of null pointer exception is too common.))
+
+- Accepted into their suggested tiers as (auto), no source names them (32): British Standard Colour, CIECAM02, CAM16, CIE 1931 color space, CIE 1964 color space, CMY, ColorADD, Coloroid, HCL, HSLuv, LMS, Munsell color system, NTSC-J, Natural Color System, Ostwald color system, PCCS, RYB, Rec. ITU-R BT.2100, TSL, CIE 1964 UVW, Wide-gamut RGB, YCoCg, YDbDr, ECI-RGB, iCAM, sYCC, xvYCC, TSL color space, CIE 1976 UCS, Hexachrome, YJK, CIECAM16.
+- Folded into an existing answer as an alias (2): HSL and HSV -> HSL, RGBA -> RGB.
+- Rejected to design/inbox-rejected/color-space.md: 4.
+- Left for you in the Inbox: 15 (13 unsure, 2 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 12:41 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (67): NCS, Pantone Matching System, RAL, DIC Color Guide, Federal Standard 595, HKS color system, Spot Matching System, CAM02-LCD, CAM02-SCD, CAM16-LCD, CAM16-SCD, ACES2065-1, ACEScc, ACESproxy, ARRI Wide Gamut 3, ARRI Wide Gamut 4, Blackmagic Wide Gamut, Rec. 2020 (BT.2020), Rec. 709 (BT.709), Cinema Gamut, Dragon Color, Dragon Color 2, EBU Tech 3213-E, ERIMM RGB, FilmLight E-Gamut, F-Gamut, F-Gamut C, H.273 Generic Film, NTSC 1987, GoPro Protune Native, RED Color, RED Color 2, RED Color 3, RED Color 4, RED Wide Gamut RGB, Sharp RGB, Sony S-Gamut, Sony S-Gamut3, Sony S-Gamut3.Cine, Sony Venice S-Gamut3, Venice S-Gamut3.Cine, Izazbz, ACEScct, ARRI LogC3, Apple Log, Canon Log, Canon Log 2, Canon Log 3, Cineon, F-Log, F-Log2, RED Log3G10, Log3G12, Mi Log, N-Log, OPPO OLog, Panalog, REDLog, REDLogFilm, S-Log, S-Log2, S-Log3, V-Log, Viper Log, LLog, Log3G10, rg chromaticity.
+- Folded into an existing answer as an alias (3): YDbDr (SECAM) -> YDbDr, YUV (PAL) -> YUV, DCI-P3 D65 -> DCI-P3.
+- Rejected to design/inbox-rejected/color-space.md: 35.
+- Left for you in the Inbox: 57 (54 unsure, 3 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,633 @@
+# Missed-guess triage: home-computer-1980s.md (2026-12-06)
+
+## home-computer-1980s · Name a home computer from the 1980s
+
+- 380Z (×1): not an answer: Research Machines 380Z was a 1979 business and education microcomputer, not a home machine from the 1980s.
+- 480Z (×1): not an answer: Research Machines 480Z was a business and education machine aimed at schools, not home users.
+- 6502B (×1): not an answer: A CPU variant, not a computer.
+- 65C02 (×1): not an answer: A CPU, not a computer.
+- 65C816 (×1): not an answer: A CPU, not a computer.
+- 80386SX (×1): not an answer: A CPU, not a computer.
+- A7000 (×1): not an answer: Acorn A7000 was released in 1991, outside the 1980s.
+- ABC 80 (×1): not an answer: Luxor ABC 80 was first released in 1978, before 1980.
+- ABC 800 (×1): not an answer: Luxor ABC 800 was aimed mainly at business and education, not home users.
+- ABC 800 series (×1): not an answer: A product line aimed mainly at business and education, not home users.
+- ABC80 (×1): not an answer: Luxor ABC 80 was first released in 1978, before 1980.
+- ACT Apricot (×1): not an answer: A business-oriented computer, not marketed for home use.
+- AGA (×1): not an answer: Amiga chipset, not a computer.
+- AGAT-9 (×1): not an answer: Soviet Agat-9 was aimed at schools and institutions, and home marketing is unclear.
+- AI Computer (×1): not an answer: Generic phrase, not a named computer.
+- ANTIC (×1): not an answer: An Atari graphics chip, not a computer.
+- APA (×1): not an answer: Not a computer; an acronym for all points addressable graphics.
+- APF Electronics (×1): not an answer: A company name, not a computer.
+- APF Imagination Machine (×1): not an answer: Released in 1979, before 1980.
+- APF-MP1000 (×1): not an answer: The MP-1000 was released in 1979, before 1980.
+- ASCII (×1): not an answer: A character encoding standard, not a computer.
+- ASIC (×1): not an answer: A category of chip, not a computer.
+- Aamber Pegasus (×1): not an answer: A business-oriented IBM PC clone, not marketed for home use.
+- Ace (×1): the model's name 'Jupiter Ace' is already in the bank: Likely the Jupiter Ace, a 1982 UK home computer, though the bare name is ambiguous.
+- Acorn (×1): not an answer: Acorn is a company name, not a specific computer.
+- Acorn BBC Model B (×1): **to the Inbox** as BBC Micro Model B (npe): Acorn's 1982 BBC Micro Model B was sold for home and education use.
+- Acorn Computers (×1): not an answer: This is a company name, not a specific computer.
+- Acorn Eurocard systems (×1): not an answer: Eurocard systems were industrial modules, not home computers.
+- Acorn RiscPC (×1): not an answer: The RiscPC was released in 1994, outside the 1980s.
+- Acorn System 1 (×1): not an answer: The System 1 was a 1979 hobbyist kit, not marketed for home use.
+- Adam (×1): the model's name 'Coleco Adam' is already in the bank: Coleco's Adam was a 1983 home computer, though it is fairly obscure.
+- Agat series (×1): the model's name 'Agat' is already in the bank: Agat was a 1980s Soviet home computer, but the series name is very obscure.
+- Agnus (×1): not an answer: Agnus is an Amiga custom chip, not a computer.
+- Alphatronic (×1): not an answer: Alphatronic was a business-oriented maker; I am unsure of a home model.
+- Amico 2000 (×1): not an answer: I am unsure this was a released home computer.
+- Amiga Series (×1): the model's name 'Amiga' is already in the bank: The Amiga line began with the 1985 Amiga 1000, a home computer.
+- Amstrad (×1): not an answer: Amstrad is a company name, not a specific computer.
+- Apple Computer (×1): not an answer: This is a company name, not a specific computer.
+- Apple II [ 39 ] (×1): not an answer: The Apple II was first released in 1977, and the bracketed text is a citation artifact.
+- Apple II clones (×1): not an answer: This refers to a category of machines, not a specific computer.
+- Apple II family (×1): not an answer: The Apple II was first released in 1977, and this names a family, not an instance.
+- Apple III (×1): not an answer: The Apple III was a 1980 business machine, not marketed for home use.
+- Apple IIc Plus (×1): **to the Inbox** as Apple IIc Plus (race): Apple's 1988 IIc Plus was a home and education computer.
+- Apple Lisa (×1): not an answer: The Lisa was a 1983 business computer, not a home machine.
+- Applix 1616 (×1): not an answer: I am unsure this was a released home computer.
+- Apricot (×1): not an answer: Apricot machines were business-oriented, not home computers.
+- Aquarius (×1): the model's name 'Mattel Aquarius' is already in the bank: Mattel's 1983 Aquarius was a home computer.
+- Archimedes (×1): the model's name 'Acorn Archimedes' is already in the bank: Acorn's 1987 Archimedes was marketed to home and education users.
+- Aster CT-80 (×1): not an answer: I am unsure this was a released home computer.
+- Atari (×1): not an answer: Atari is a company name, not a specific computer.
+- Atari 2600 (×1): not an answer: A 1977 video game console, not a home computer.
+- Atari 600XL (×1): **to the Inbox** as Atari 600XL (leak): A 1983 Atari home computer, though less familiar than the 800.
+- Atari 600XL and 800XL (×1): not an answer: Names two machines at once rather than a single instance.
+- Atari 8-bit computers (×1): not an answer: A product family name, not a single machine.
+- Atari Corporation (×1): not an answer: A company, not a computer.
+- Atari Falcon (×1): not an answer: Released in 1992, outside the 1980s.
+- Atari Portfolio (×1): not an answer: A 1989 palmtop aimed at business and mobile use, not marketed for home use.
+- Atari TT (×1): not an answer: A 1990 workstation-class computer, outside the 1980s.
+- Atmos (×1): **to the Inbox** as Oric Atmos (race): A 1985 home computer from Oric, known by a rarer name.
+- Atmos Review of Atmos (×1): not an answer: Not a computer name; looks like a page title.
+- Atom (×1): the model's name 'Acorn Atom' is already in the bank: A 1980 Acorn home computer, though not widely known.
+- Australia (×1): not an answer: A country.
+- BASIC (×1): not an answer: A programming language, not a computer.
+- BCS3 (×1): not an answer: Not confidently identified as a 1980s home computer.
+- BCS3 [ 33 ] (×1): not an answer: Contains a citation marker and is not a valid name.
+- BK-0010 (×1): **to the Inbox** as BK-0010 (heisenbug): A 1985 Soviet home computer, very obscure outside its region.
+- BTX (×1): not an answer: A videotex service, not a computer.
+- Back to Home Page (×1): not an answer: Web navigation text, not a computer.
+- Backward compatible (×1): not an answer: A general concept, not a computer.
+- Bally Astrocade (×1): not an answer: First released in 1977, before the 1980s.
+- Bally Consumer Products (×1): not an answer: A company, not a computer.
+- Belgium (×1): not an answer: A country.
+- Brazil (×1): not an answer: A country.
+- Bulgaria (×1): not an answer: A country.
+- By Maker (×1): not an answer: Navigation text, not a computer.
+- By Name (×1): not an answer: A menu label or field name, not a computer.
+- By Year Launched (×1): not an answer: A sorting option or field name, not a computer.
+- C-Lab (×1): not an answer: I cannot identify a home computer by this name.
+- C-One (×1): not an answer: I cannot identify a home computer by this name.
+- CC-40 (×1): not an answer: A Casio pocket computer, not a home microcomputer.
+- CCE MC-1000 (×1): **to the Inbox** as CCE MC-1000 (heisenbug): A Brazilian Z80 home computer released by CCE in 1985.
+- CDP 1861 (×1): not an answer: A video display chip, not a computer.
+- CDP 1864 (×1): not an answer: A video display chip, not a computer.
+- CGA (×1): not an answer: A graphics adapter standard, not a computer.
+- COMX 35 (×1): **to the Inbox** as COMX 35 (race): A Dutch home microcomputer marketed from 1983.
+- COMX COMX 35 (×1): the model's name 'COMX 35' is **in the Inbox only: still rejected in play**: A repeated form of the COMX 35 home microcomputer from 1983.
+- COMX-35 (×1): already added to the Inbox earlier in this run: A hyphenated spelling of the Dutch COMX 35 home microcomputer from 1983.
+- COSMAC VIP (×1): not an answer: A hobbyist board first released in 1976, not a 1980s home computer.
+- CP-200 (×1): not an answer: I cannot identify a home computer by this name.
+- CP-300 (×1): not an answer: I cannot identify a home computer by this name.
+- CPLD (×1): not an answer: A programmable logic device, not a computer.
+- CT-80 (×1): not an answer: I cannot identify a home computer by this name.
+- CTIA/GTIA (×1): not an answer: Atari video interface chips, not computers.
+- Cambridge Computer Z88 (×1): not an answer: A portable notebook computer marketed as portable rather than for home use.
+- Camputers (×1): not an answer: A manufacturer name, not a specific computer.
+- Casio (×1): not an answer: A manufacturer name, not a specific computer.
+- Casio FX 790P (×1): not an answer: A programmable calculator, not a home microcomputer.
+- Casio FX-9000P (×1): not an answer: A pocket computer, not a home microcomputer.
+- Cassette recorders (×1): not an answer: A storage peripheral category, not a computer.
+- Ceefax (×1): not an answer: A teletext service, not a computer.
+- Chiclet keyboard (×1): not an answer: This is a keyboard key style, not a computer.
+- China (×1): not an answer: This is a country, not a named computer.
+- Cobra 1 (×1): not an answer: Unsure this is a named 1980s home computer.
+- Codimex CD-6809 (×1): not an answer: Unsure this is a named 1980s home computer.
+- Coleco (×1): not an answer: This is a company name, not a specific computer.
+- Colour Computer 1 (×1): the model's name 'TRS-80 Color Computer' is already in the bank: The original Tandy Color Computer, released in 1980 and marketed for home use.
+- Colour Computer 3 (×1): **to the Inbox** as TRS-80 Color Computer 3 (leak): The Tandy Color Computer 3, released in 1986 for home use.
+- Colour Genie (×1): **to the Inbox** as Colour Genie (leak): EACA's Colour Genie, a home computer released in 1982.
+- Commodore (×1): not an answer: This is a company name, not a specific computer.
+- Commodore 16 and 116 (×1): the model's name 'Commodore 16' is already in the bank: The Commodore 16 and its 116 variant were home computers released in 1984.
+- Commodore 64x (×1): not an answer: Not a distinct 1980s release; unsure it is a named computer.
+- Commodore 65 (×1): not an answer: A prototype that was never released in the 1980s.
+- Commodore CBM-II (×1): not an answer: The CBM-II series was marketed mainly for business use, not home.
+- Commodore CBM-II Series (×1): not an answer: The CBM-II series was marketed mainly for business use, not home.
+- Commodore PET 2001 (×1): not an answer: The PET 2001 was first released in 1977, outside the 1980-1989 range.
+- Commodore SX-64 (×1): **to the Inbox** as Commodore SX-64 (race): A portable Commodore 64 variant released in 1984 and marketed for home use.
+- Compis (×1): not an answer: The Compis was an educational computer aimed at schools, not home.
+- Compucolor II (×1): not an answer: Unsure whether it was marketed for home use.
+- Compukit (×1): not an answer: A hobbyist kit first released in 1979, outside the range.
+- Compukit UK 101 (×1): not an answer: A hobbyist kit first released in 1979, outside the range.
+- Compukit UK101 (×1): not an answer: A hobbyist kit first released in 1979, outside the range.
+- Computers Page (×1): not an answer: This is not a named computer.
+- Comx-35 (×1): already added to the Inbox earlier in this run: A UK-designed home computer released in 1983.
+- Comx-35 and clones (×1): the model's name 'COMX 35' is **in the Inbox only: still rejected in play**: The COMX 35 home computer, released in 1983, along with its clones.
+- Cortex (×1): not an answer: Unsure this is a named 1980s home computer.
+- Croatia (×1): not an answer: A country, not a computer.
+- Custom 6502 (×1): not an answer: Not a named home computer; it is a generic label for a 6502-based machine.
+- CyberVision 2001 (×1): not an answer: Not a home computer I can confidently identify, so treated as unsure.
+- Czechoslovakia (×1): not an answer: A former country, not a computer.
+- DAI (×1): **to the Inbox** as DAI Personal Computer (race): Short name for the DAI Personal Computer, a 1981 US home and education micro.
+- DAI Dragon 32 » Review (×1): the model's name 'Dragon 32' is already in the bank: Garbled review-page title for the 1982 Dragon 32; the 'DAI' maker prefix and the suffix are wrong.
+- DAI Personal Computer (×1): already added to the Inbox earlier in this run: A 1981 home and education microcomputer from Data Applications Inc.
+- Datapoint 2200 (×1): not an answer: A 1970 terminal-computer, not a 1980s home computer.
+- Denise (×1): not an answer: An Amiga custom video chip, not a computer.
+- Dick Smith (×1): not an answer: A person and retail brand, not a computer.
+- Dick Smith VZ200 (×1): **to the Inbox** as Dick Smith VZ200 (race): A 1982 Australian home computer sold by Dick Smith Electronics.
+- Dick Smith VZ300 (×1): **to the Inbox** as Dick Smith VZ300 (race): A 1983 Australian home computer sold by Dick Smith Electronics.
+- Didaktik (×1): **to the Inbox** as Didaktik (heisenbug): A 1980s Czechoslovak ZX Spectrum-style home computer line (Didaktik M, Gama, 80).
+- Digi-Comp I (×1): not an answer: A 1963 mechanical toy logic kit, not a 1980s home computer.
+- Digi-Comp II (×1): not an answer: A 1960s mechanical toy logic kit, not a 1980s home computer.
+- Display list (×1): not an answer: An Atari graphics concept, not a computer.
+- Dragon 32/64 (×1): the model's name 'Dragon 32' is already in the bank: The 1982 Dragon 32, which was followed by the Dragon 64 in 1984.
+- Dragon Data (×1): not an answer: The company that made the Dragon, not a computer.
+- Dubna 48K (×1): not an answer: A Soviet Spectrum clone whose release date I cannot confirm, so treated as unsure.
+- Durango F-85 (×1): **to the Inbox** as Durango F-85 (race): A mid-1980s Spanish Z80 home computer.
+- EACA (×1): not an answer: Not a home computer I can confidently identify, so treated as unsure.
+- ECS (×1): not an answer: Amiga's Enhanced Chip Set, not a computer.
+- EDUC-8 (×1): not an answer: Not a 1980s home computer I can confidently identify, so treated as unsure.
+- EF9345 (×1): not an answer: A Thomson video chip, not a computer.
+- EGA (×1): not an answer: A display adapter standard, not a computer.
+- EXL 100 (×1): **to the Inbox** as EXL 100 (race): A 1983 Exelvision home computer, a real named microcomputer released within the 1980s.
+- East Germany (×1): not an answer: A country, not a computer.
+- Educ-8 (×1): not an answer: Unsure whether this is a real, named 1980s home microcomputer.
+- Electronics portal (×1): not an answer: A website or category, not a computer.
+- Electronika BK (×1): **to the Inbox** as Elektronika BK (leak): A Soviet BK-0010 home and educational microcomputer first released in 1985.
+- Elektor Junior Computer (×1): **to the Inbox** as Elektor Junior Computer (race): A 1983 Dutch 6502-based computer published in Elektor magazine for hobbyists, which is borderline for home use.
+- Elektronika (×1): not an answer: A generic Soviet brand covering many products, not one specific computer.
+- Enterprise (×1): the model's name 'Enterprise 64' is already in the bank: Bare name for the Enterprise 64 home computer released in 1984.
+- Enterprise 64 [ 124 ] (×1): the model's name 'Enterprise 64' is already in the bank: The Enterprise 64 home computer from 1984, with a stray Wikipedia citation marker.
+- Enterprise 64 and 128 (×1): **to the Inbox** as Enterprise 64/128 (leak): The Enterprise 64 and 128 home computers, released in 1984 and 1985.
+- Enterprise Computers (×1): not an answer: The manufacturer's company name, not a specific computer.
+- Epson HX-20 (×1): not an answer: Primarily marketed as a portable or notebook computer rather than for home use.
+- Euro PC (×1): **to the Inbox** as Schneider Euro PC (race): A 1986 Schneider home computer, with the brand name usually included.
+- Exelvision (×1): not an answer: A company name rather than a specific computer.
+- Exidy (×1): not an answer: A company name, not a specific computer.
+- Exidy Sorcerer (×1): not an answer: Released in 1979, before the 1980 to 1989 window.
+- FIFO (×1): not an answer: A data structure, not a computer.
+- FPGA (×1): not an answer: A type of programmable chip, not a computer.
+- FX 790P (×1): not an answer: A Casio programmable calculator, not a home computer.
+- FX790P (×1): not an answer: A Casio programmable calculator, not a home computer.
+- Fairchild F8 (×1): not an answer: A microprocessor, not a home computer.
+- Falcon (×1): not an answer: Ambiguous, and the Atari Falcon was released in 1992, outside the window.
+- Falcon 030 (×1): not an answer: The Atari Falcon030, first released in 1992, outside the window.
+- Falcon FX790P (×1): not an answer: Not a real home computer; it combines an unrelated Casio calculator model with the Falcon name.
+- Ferguson Big Board (×1): not an answer: A hobbyist CP/M single-board computer, not clearly marketed for home use.
+- France (×1): not an answer: A country, not a computer.
+- Fujitsu (×1): not an answer: A company name, not a specific computer.
+- G7480 (×1): not an answer: Not a recognised 1980s home computer.
+- GDR (×1): not an answer: East Germany, not a computer.
+- GEM (×1): not an answer: A GUI environment, not a computer.
+- GTIA (×1): not an answer: An Atari chip, not a computer.
+- Galaksija (×1): **to the Inbox** as Galaksija (race): Yugoslav 1983 home computer sold as a DIY kit or assembled unit.
+- Galeb (×1): **to the Inbox** as Galeb (heisenbug): Yugoslav 1980s microcomputer marketed in the home-computer segment.
+- Geneve 9640 (×1): **to the Inbox** as Geneve 9640 (heisenbug): Myarc's 1986 enhanced TI-99/4A-compatible home computer.
+- Geniac (×1): not an answer: A 1955 educational computer kit, not a 1980s home computer.
+- Genie I (×1): **to the Inbox** as Genie I (heisenbug): EACA's early-1980s TRS-80-style home computer sold in Brazil.
+- Genie Mark I (×1): not an answer: Not confidently identified as a real 1980s home computer.
+- Genie Mk1 (×1): not an answer: Not confidently identified as a real 1980s home computer.
+- Germany (×1): not an answer: A country, not a computer.
+- Gradiente (×1): not an answer: A company name, not a specific computer.
+- Gradiente Expert (×1): **to the Inbox** as Gradiente Expert (heisenbug): Brazilian MSX-compatible home computer from the 1980s.
+- Grandstand Tutor (×1): not an answer: Not confidently identified as a 1980s home computer.
+- Grundy NewBrain (×1): **to the Inbox** as Grundy NewBrain (race): British 1981 home computer from Grundy.
+- Grundy Newbrain (×1): already added to the Inbox earlier in this run: Same British 1981 home computer, spelled with different capitalisation.
+- HC (×1): not an answer: Too ambiguous to identify a specific computer.
+- HH Tiger (×1): not an answer: Not confidently identified as a real computer.
+- HP Integral PC (×1): not an answer: A business-oriented HP portable, not marketed for home use.
+- HP-71B (×1): not an answer: A handheld business computer, not marketed for home use.
+- HP-75 (×1): not an answer: A business handheld computer, not marketed for home use.
+- HX 20 (×1): **to the Inbox** as Epson HX-20 (race): Epson's 1981 portable computer marketed for home and personal use.
+- HX-20 (×1): already added to the Inbox earlier in this run: Epson's 1981 portable computer, marketed as a home and portable machine.
+- Heathkit H11 (×1): not an answer: Hobbyist PDP-11 replica kit, not clearly marketed for home use in the 1980s.
+- Heathkit H8 (×1): not an answer: Hobbyist kit computer from the late 1970s, not a home computer released in the 1980s.
+- Hector 1 (×1): not an answer: Unable to confirm this as a named home computer; unsure.
+- Hercules (×1): not an answer: Hercules is a graphics card maker, not a computer.
+- Hercules Graphics Card (×1): not an answer: A graphics card, not a computer.
+- Hewlett Packard HP-75 (×1): not an answer: Professional handheld computer, not marketed for home use.
+- Hewlett-Packard (×1): not an answer: A company, not a computer.
+- Hewlett-Packard 71B (×1): not an answer: Professional handheld computer, not marketed for home use.
+- History of Computers (×1): not an answer: A topic, not a computer.
+- Hobbit (×1): not an answer: A book or game, not a computer.
+- Hobby ZR-84 (×1): not an answer: Not a recognised named computer; unsure.
+- Home Page (×1): not an answer: A web page concept, not a computer.
+- Home computer (×1): not an answer: A generic category, not a named instance.
+- Home computer magazines (×1): not an answer: Publications, not a computer.
+- Home computer remakes (×1): not an answer: Software ports, not a computer.
+- Home computer software (×1): not an answer: Software category, not a computer.
+- Home computers (×1): not an answer: Generic plural category, not a named instance.
+- Homebrew Computer Club (×1): not an answer: A hobbyist club, not a computer.
+- Homebuilt computer (×1): not an answer: A generic category, not a named product.
+- Honeywell (×1): not an answer: A company, not a home computer.
+- Hong Kong (×1): not an answer: A place, not a computer.
+- Hungary (×1): not an answer: A country, not a computer.
+- IBM (×1): not an answer: A company, not a specific computer.
+- IBM 5150 (×1): not an answer: The IBM PC was marketed mainly for business, not home use.
+- IBM 5150 PC (×1): not an answer: Marketed mainly for business use, not home use.
+- IBM PC (×1): not an answer: Marketed mainly for business use, not home use.
+- IBM PC Junior (×1): the model's name 'IBM PCjr' is already in the bank: A 1984 IBM home computer marketed for home use.
+- IBM PC compatible (×1): not an answer: A category of machines, not a single named instance.
+- IBM PCjr & Tandy 1000 (×1): not an answer: Combines two machines in one guess, so it is not a single named instance.
+- IBM PS/1 (×1): not an answer: Released in 1990, outside the 1980s.
+- IBM-PC (×1): not an answer: Marketed mainly for business use, not home use.
+- ICL One Per Desk (×1): not an answer: A business-oriented PC, not marketed for home use.
+- IMKO-1 (×1): not an answer: Unsure of a home-marketed 1980s release.
+- IMSAI 8080 (×1): not an answer: A 1975 hobbyist kit, not a home computer of the 1980s.
+- IQ 151 (×1): not an answer: Unsure of a home-marketed 1980s microcomputer by this name.
+- Imagination Machine (×1): **to the Inbox** as Imagination Machine (heisenbug): A 1983 home computer from Imagineering.
+- Integral PC (×1): **to the Inbox** as Integral PC (heisenbug): A 1983 home and educational microcomputer from Integral Data Systems.
+- Intel 8275 (×1): not an answer: A CRT controller chip, not a computer.
+- Interact Home Computer (×1): **to the Inbox** as Interact Model One (heisenbug): A 1982 American home computer sold by Interact.
+- International Computers (×1): not an answer: A company name, not a computer.
+- Intertec Superbrain II (×1): not an answer: A business-oriented CP/M machine, not a home computer.
+- Iskra-1030 (×1): not an answer: Unsure of a home-marketed 1980s release.
+- Ivel Ultra (×1): **to the Inbox** as Ivel Ultra (heisenbug): A 1983 British home computer from Ivel Systems.
+- Ivel Z3 (×1): **to the Inbox** as Ivel Z3 (heisenbug): A 1983 British home computer from Ivel Systems.
+- Japan (×1): not an answer: A country, not a computer.
+- Jupiter Cantab (×1): the model's name 'Jupiter Ace' is already in the bank: The Jupiter Ace, a 1982 British home computer made by Jupiter Cantab.
+- KB (×1): not an answer: Too ambiguous to identify a specific computer.
+- KC 85 (×1): **to the Inbox** as KC 85 (heisenbug): A 1980s East German Robotron home computer.
+- KC 85/3 (×1): **to the Inbox** as KC 85/3 (heisenbug): A mid-1980s East German Robotron home computer.
+- KC 85/4 (×1): **to the Inbox** as KC 85/4 (heisenbug): East German VEB Mikroelektronik home computer released in 1987.
+- KC 87 (×1): **to the Inbox** as KC 87 (heisenbug): East German Robotron/VEB home computer variant of the KC 85 line, released in 1987.
+- Kaypro (×1): not an answer: Kaypro is a company name, and its machines were aimed at business and portable use rather than home use.
+- Kaypro II series (×1): not an answer: The Kaypro II was marketed as a portable business computer, not a home computer.
+- Kenbak-1 (×1): not an answer: Released in 1971, before the 1980 start of the accepted range.
+- Kenbak-1 Kim 1 (×1): not an answer: Mixes two unrelated machines; the KIM-1 dates from 1975 and the Kenbak-1 from 1971.
+- Komputer 2086 (×1): not an answer: Not a computer I can confirm exists.
+- LC80 (×1): **to the Inbox** as LC-80 (heisenbug): Polish LC-80 microcomputer kit from 1984, sold for home and educational use.
+- LINK 480Z (×1): not an answer: Not a computer I can confirm exists.
+- LNW-80 (×1): **to the Inbox** as LNW-80 (heisenbug): LNW Research TRS-80-compatible computer released in 1982, marketed to home and small-business users.
+- LOBO MAX-80 (×1): **to the Inbox** as Lobo MAX-80 (race): Lobo Systems TRS-80-compatible Z80 home computer that shipped around 1980.
+- LZ Color 64 (×1): not an answer: Not a computer I can confirm exists.
+- Lambda 8300 (×1): not an answer: I am not sure enough of its origin or release details to confirm it.
+- Laser 200 (×1): **to the Inbox** as Laser 200 (race): Video Technology home computer released in 1984, a Dragon-family machine.
+- Light pen (×1): not an answer: A pointing input device, not a computer.
+- Lisa (×1): not an answer: Apple Lisa was an expensive business computer, not a home computer.
+- List of TRS-80 clones (×1): not an answer: A list article, not a single computer.
+- List of ZX80/81 clones (×1): not an answer: A list article, not a single computer.
+- List of home computers (×1): not an answer: A list article, not a single computer.
+- Lola 8 (×1): not an answer: I am not sure enough of its origin or release details to confirm it.
+- Luxor (×1): not an answer: Luxor is a company name; its ABC 80 machine is the specific model that would qualify.
+- Lynx (×1): the model's name 'Camputers Lynx' is already in the bank: British home computer from 1983; the Atari Lynx is a handheld console, not a computer.
+- Lynx Review of Lynx 1 (×1): not an answer: Not a recognisable computer name.
+- M5 (×1): the model's name 'Sord M5' is already in the bank: Japanese Sord home computer released in 1982.
+- MAX Machine (×1): not an answer: Not a specific computer I can confirm.
+- MAŤO (×1): not an answer: No known 1980s home computer by this name.
+- MC6845 (×1): not an answer: A CRT controller chip, not a computer.
+- MC6847 (×1): not an answer: A video display generator chip, not a computer.
+- MDA (×1): not an answer: Monochrome Display Adapter, a display card rather than a computer.
+- MGT SAM Coupe (×1): **to the Inbox** as SAM Coupé (race): Miles Gordon Technology's home computer, first released in 1989.
+- MITS Altair 8800 (×1): not an answer: Released in 1975 and not marketed as a home computer.
+- MK 14 (×1): not an answer: Science of Cambridge MK14 dates from 1977, before the 1980s.
+- MK 14 Peripherals (×1): not an answer: Peripherals for the MK14, not a computer, and it predates the 1980s.
+- MK14 (×1): not an answer: Science of Cambridge MK14 dates from 1977, before the 1980s.
+- MO5 (×1): **to the Inbox** as Thomson MO5 (leak): French home computer released in 1984.
+- MO6 (×1): **to the Inbox** as Thomson MO6 (leak): French home computer released in 1986.
+- MOS KIM 1 (×1): not an answer: A 1975 single-board training computer, outside the 1980s.
+- MOS Technology KIM 1 (×1): not an answer: A 1975 single-board training computer, outside the 1980s.
+- MSX Group (×1): not an answer: The MSX standards consortium, not a computer.
+- MSX Group MSX Range (×1): not an answer: Refers to a standard and a company, not a specific computer.
+- MSX Range (×1): not an answer: MSX names a standard family of machines, not one specific computer.
+- MSX1 (×1): not an answer: A standard generation, not one specific computer.
+- MTX 500 (×1): **to the Inbox** as Memotech MTX500 (race): Memotech's home computer, released in 1983.
+- MTX-500 (×1): already added to the Inbox earlier in this run: Memotech's home computer, released in 1983.
+- MUPID (×1): not an answer: No known computer by this name.
+- MZ 700 Review of MZ 700 (×1): the model's name 'Sharp MZ-700' is already in the bank: Sharp's home computer released in 1982; the trailing text is ignored.
+- MZ 80K (×1): not an answer: Sharp MZ-80K was released in 1978–1979, before the 1980s.
+- MZ series (×1): not an answer: A product line of several models, not one named instance.
+- MZ-700 [ 188 ] (×1): the model's name 'Sharp MZ-700' is already in the bank: Sharp's home computer released in 1982; the bracketed text is a citation artifact.
+- MZ-80K (×1): not an answer: Sharp MZ-80K was released in 1978–1979, before the 1980s.
+- Macintosh XL (×1): not an answer: A business-oriented Lisa-derived machine, not marketed for home use.
+- Magnavox Odyssey 2 (×1): not an answer: A game console first released in 1978, before the 1980-1989 window.
+- Mark-8 (×1): not an answer: A 1974 hobbyist kit computer, not a 1980s home computer.
+- Matra (×1): not an answer: A company name, not a specific computer.
+- Matra Alice (×1): **to the Inbox** as Matra Alice (race): A French home computer released in 1983.
+- Matra Alice 32/90 (×1): **to the Inbox** as Matra Alice 32/90 (heisenbug): A variant of the Matra Alice home computer line from the early 1980s.
+- Matsushita JR series (×1): **to the Inbox** as Matsushita JR series (race): National/Matsushita's JR-100 and JR-200 home computers, released in 1981 and 1983.
+- Mattel (×1): not an answer: A company name, not a specific computer.
+- Mattel Aquarius II (×1): not an answer: Unsure it was ever released; the Aquarius itself is the real 1983 machine.
+- Memotech (×1): not an answer: A company name, not a specific computer.
+- Memotech MTX-500 series (×1): the model's name 'Memotech MTX500' is **in the Inbox only: still rejected in play**: A British home/educational microcomputer released in 1983.
+- Memotech MTX500 (×1): already added to the Inbox earlier in this run: A British home/educational microcomputer released in 1983.
+- Mera-Elzab Meritum (×1): **to the Inbox** as Mera-Elzab Meritum (heisenbug): A Polish 8-bit home computer from the mid-1980s by Mera-Elzab.
+- Micral (×1): not an answer: A 1973 French microcomputer aimed at business and science, not home use in the 1980s.
+- Micro-Professor I (×1): **to the Inbox** as Micro-Professor MPF-I (race): A 1981 educational and home microcomputer by Multitech.
+- Micro-Professor II (×1): **to the Inbox** as Micro-Professor MPF-II (race): The 1983-era follow-up to the MPF-I by Multitech.
+- Micro-Professor MPF-I (×1): already added to the Inbox earlier in this run: A 1981 educational and home microcomputer by Multitech.
+- MicroAce (×1): **to the Inbox** as Sord Micro Ace (heisenbug): A Japanese Z80 home computer by Sord from the mid-1980s.
+- MicroBee (×1): **to the Inbox** as MicroBee (race): An Australian home and education microcomputer released in 1982.
+- Microbee Systems (×1): not an answer: The company that made the MicroBee, not a computer.
+- Microdigital Eletronica (×1): not an answer: A Brazilian company name, not a specific computer.
+- Microdigital Eletrônica (×1): not an answer: A Brazilian company name, not a specific computer.
+- Microprofessor II (×1): already added to the Inbox earlier in this run: The 1983-era follow-up to the MPF-I by Multitech.
+- Microprofessor III (×1): **to the Inbox** as Micro-Professor MPF-III (heisenbug): A later Micro-Professor model from Multitech, released in the mid-1980s.
+- Microtan 65 (×1): not an answer: Released in 1979, before the 1980-1989 window.
+- Miles Gordon Technology (×1): not an answer: This is a company that made add-on hardware, not a home computer.
+- Mindset (×1): **to the Inbox** as Mindset (race): The Mindset Computer was a 1984 personal computer marketed for home and office use.
+- Minivac 601 (×1): not an answer: This is a 1961 educational electromechanical kit, outside the 1980s and not a home computer.
+- Montgomery Ward (×1): not an answer: This is a retailer, not a computer.
+- Multitech (×1): not an answer: This is a company name, not a specific computer.
+- NASCOM (×1): not an answer: This is a brand name for hobbyist kits first released in 1978-1979, outside the 1980s.
+- NASCOM 1 (×1): not an answer: The Nascom 1 was first released in 1978, before the 1980s.
+- NASCOM 3 (×1): not an answer: I am not confident of its release details or that it was marketed for home use.
+- NEC (×1): not an answer: This is a company name, not a specific computer.
+- NEC Home Electronics (×1): not an answer: This is a company subsidiary, not a computer.
+- NEC V20 (×1): not an answer: This is a CPU chip, not a computer.
+- NTSC (×1): not an answer: This is a television broadcast standard, not a computer.
+- Nascom (×1): not an answer: This is a brand name for hobbyist kits first released in 1978-1979, outside the 1980s.
+- Nascom 1 and Nascom 2 (×1): not an answer: These were first released in 1978 and 1979, outside the 1980s, and the guess names two machines.
+- Netherlands (×1): not an answer: This is a country.
+- New Zealand (×1): not an answer: This is a country.
+- Newbear 77-68 (×1): not an answer: This is a late-1970s hobbyist microcomputer, outside the 1980s.
+- Newbrain (×1): **to the Inbox** as Newbrain (leak): The Grundy NewBrain was a 1981 UK home and educational microcomputer.
+- Nimbus PC-186 (×1): not an answer: I am unsure it was marketed for home use, so I cannot confirm it meets the criteria.
+- Norway (×1): not an answer: This is a country.
+- Noval 760 (×1): not an answer: I cannot identify this as a known home computer.
+- OCS (×1): not an answer: This is the Amiga's Original Chip Set, a chipset rather than a computer.
+- OPD (×1): not an answer: I cannot identify this as a known computer.
+- OSI C4P (×1): not an answer: The Challenger 4P was a late-1970s business and education machine, not a 1980s home computer.
+- OSI Superboard II (×1): not an answer: The Superboard II was a hobbyist single-board computer first released in 1979.
+- One Per Desk (×1): not an answer: Olivetti office-oriented desktop machine, not marketed for home use.
+- OoCities.org (×1): not an answer: A website, not a computer.
+- Orao (×1): **to the Inbox** as Orao (heisenbug): Yugoslav 1984 home microcomputer, known mainly in its region.
+- Organiser (×1): not an answer: Psion handheld organiser, not a home computer.
+- Organiser 1 (×1): not an answer: Psion handheld organiser, not a home computer.
+- Oric 1 [ 128 ] (×1): the model's name 'Oric-1' is already in the bank: 1983 British home computer; the bracketed suffix is extraneous.
+- Oric Atmos (×1): already added to the Inbox earlier in this run: 1984 British home computer, successor to the Oric-1.
+- Oric Int'l (×1): not an answer: A company name, not a computer.
+- Oric Products (×1): not an answer: A company name, not a computer.
+- Origin (×1): not an answer: A games company name, not a computer.
+- Osborne Executive (×1): not an answer: Business-oriented portable, not marketed for home use.
+- Osborne Vixen (×1): not an answer: Not a recognised computer model.
+- Oscom NANO (×1): not an answer: Not a recognised computer model.
+- P2000 (×1): **to the Inbox** as Philips P2000 (race): 1980 Dutch home and hobby microcomputer.
+- P2000T (×1): **to the Inbox** as Philips P2000T (race): Variant of the 1980s Philips P2000 home microcomputer line.
+- P2000T [ 252 ] (×1): the model's name 'Philips P2000T' is **in the Inbox only: still rejected in play**: Same Philips P2000T machine; the bracketed suffix is extraneous.
+- PAL (×1): not an answer: A video standard or logic device, not a computer.
+- PC 1500 (×1): not an answer: Sharp pocket computer, portable rather than home-marketed.
+- PC 200 (×1): not an answer: Not a recognised computer model.
+- PC Junior (×1): the model's name 'PCjr' is already in the bank: IBM PCjr, a 1984 machine marketed for home use.
+- PC-6000 series (×1): **to the Inbox** as PC-6000 series (heisenbug): NEC Japanese home computer family of the early 1980s.
+- PC-8000 series (×1): **to the Inbox** as PC-8000 series (heisenbug): NEC Japanese home microcomputer family, with 1980s members such as the PC-8801.
+- PC-8001 (×1): not an answer: Released in 1979, outside the 1980-1989 window.
+- PC-8800 series (×1): **to the Inbox** as PC-8800 series (heisenbug): NEC Japanese home computer family from 1981 onward.
+- PC-9800 series (×1): not an answer: NEC business-oriented line, not marketed for home use.
+- PC1512 (×1): **to the Inbox** as PC1512 (race): Amstrad PC1512, a 1986 IBM-compatible marketed for home and home-office use.
+- PCG (×1): not an answer: No 1980s home computer by this name is known.
+- PCW (×1): **to the Inbox** as PCW (leak): Amstrad PCW, a 1985 home and small-office word-processing computer.
+- PET (×1): not an answer: Commodore PET was first released in 1977, outside the 1980-1989 window.
+- PETSCII (×1): not an answer: It is a character set used by Commodore machines, not a computer.
+- PLD (×1): not an answer: A programmable logic device, not a home computer.
+- PMD 85 (×1): **to the Inbox** as PMD 85 (heisenbug): Tesla PMD 85, a 1985 Czechoslovak 8-bit microcomputer sold for home and school use.
+- PSI Comp 80 (×1): not an answer: Unable to confirm this as a real named 1980s home computer.
+- Palette support (×1): not an answer: A display feature, not a computer.
+- Panasonic JR-100 (×1): **to the Inbox** as Panasonic JR-100 (leak): National/Panasonic JR-100, a 1982 Japanese home computer.
+- Panasonic JR-200 (×1): **to the Inbox** as Panasonic JR-200 (leak): Panasonic JR-200, a 1983 Japanese home computer succeeding the JR-100.
+- Panasonic JR-800 (×1): **to the Inbox** as Panasonic JR-800 (heisenbug): Panasonic JR-800, a 1980s Japanese home computer in the JR series.
+- Pecom 32 (×1): **to the Inbox** as Pecom 32 (heisenbug): Pecom 32, an early-1980s Latin American 8-bit home computer.
+- Pecom 64 (×1): **to the Inbox** as Pecom 64 (heisenbug): Pecom 64, a mid-1980s Latin American 8-bit home computer.
+- Pencil 2 (×1): not an answer: Unable to confirm this as a real named 1980s home computer.
+- Peripherals (×1): not an answer: A generic term for hardware add-ons, not a specific computer.
+- Philips (×1): not an answer: A company name, not a computer.
+- Philips :YES (×1): **to the Inbox** as Philips :YES (heisenbug): Philips :YES, a mid-1980s European home computer.
+- Philips P2000 (×1): already added to the Inbox earlier in this run: Philips P2000, a 1980 home computer from the Netherlands.
+- Philips VG5000 (×1): **to the Inbox** as Philips VG5000 (race): Philips VG 5000, a 1982 home computer.
+- Pied Piper (×1): not an answer: A fictional company from the TV series Silicon Valley.
+- Poly-1 (×1): **to the Inbox** as Poly-1 (heisenbug): Poly-1, a 1980s microcomputer made by Polycorp.
+- Polycorp Poly-1 (×1): the model's name 'Poly-1' is **in the Inbox only: still rejected in play**: Poly-1 from Polycorp, a 1980s microcomputer.
+- Popular Electronics (×1): not an answer: A magazine, not a computer.
+- Portfolio (×1): not an answer: Atari Portfolio was a 1989 palmtop aimed at business travellers, not home use.
+- Portugal (×1): not an answer: A country, not a computer.
+- Portugal/ Poland (×1): not an answer: Two countries, not a computer.
+- Powertran Cortex (×1): **to the Inbox** as Powertran Cortex (race): A Z80-based UK home computer from the early 1980s, sold by Powertran.
+- Pravetz (×1): **to the Inbox** as Pravetz (leak): The Bulgarian Pravetz line of 1980s Apple II clones, sold for home and education use.
+- Pravetz 8D (×1): **to the Inbox** as Pravetz 8D (race): A 1980s Bulgarian Apple II clone in the Pravetz 8 family, aimed at home and school users.
+- Pravetz series 8 (×1): the model's name 'Pravetz 8' is already in the bank: The Pravetz 8 series of 1980s Bulgarian Apple II clones.
+- Prestel (×1): not an answer: A videotex information service, not a computer.
+- Prológica CP-400 (×1): **to the Inbox** as Prológica CP-400 (race): A 1980s Brazilian TRS-80 Model I clone marketed for home and educational use.
+- Prológica computers (×1): not an answer: A plural reference to a manufacturer's range, not one specific computer.
+- Psion (×1): not an answer: A company name, and its products were handheld organisers.
+- Psion Organiser 1 (×1): not an answer: A pocket organiser, not a home microcomputer.
+- Psion Organiser Model 1 (×1): not an answer: A pocket organiser, not a home microcomputer.
+- QL (×1): the model's name 'Sinclair QL' is already in the bank: Sinclair's 1984 microcomputer, marketed for home and small business use.
+- R2E Micral (×1): not an answer: A French business and CP/M microcomputer, not marketed for home use.
+- RAM (×1): not an answer: A memory type, not a computer.
+- RCA (×1): not an answer: A company name, not a computer.
+- RCA CDP1861 (×1): not an answer: A video display chip, not a computer.
+- RF modulator (×1): not an answer: A signal-conversion component, not a computer.
+- RML 380Z (×1): not an answer: A business and education microcomputer, not marketed for home use.
+- RML 480Z (×1): not an answer: A business and education microcomputer, not marketed for home use.
+- ROM cartridges (×1): not an answer: Storage media, not a computer.
+- ROMs (×1): not an answer: Memory chips, not a computer.
+- Rabbit RX83 (×1): not an answer: Not a computer I can identify as real.
+- Radio Shack (×1): not an answer: A retailer and company name, not a specific computer.
+- Regency Systems R2C (×1): not an answer: Not a computer I can identify as real.
+- Replica 1 (×1): not an answer: Apple's 1976 kit computer, released before the 1980s.
+- Research Machines 380Z (×1): not an answer: Released in 1979, before the 1980s, and aimed at schools and business.
+- Research Machines 480Z (×1): not an answer: Marketed mainly to schools and business rather than for home use.
+- Research Machines Ltd (×1): not an answer: A company, not a computer.
+- Review (×1): not an answer: Not a named computer.
+- Review 1 (×1): not an answer: Not a named computer.
+- Review 2 (×1): not an answer: Not a named computer.
+- Review of '64 (×1): not an answer: Not a named computer; the 'Review of' prefix is not part of any computer's name.
+- Review of 99/4 (×1): not an answer: Not a named computer; the 'Review of' prefix is not part of any computer's name.
+- Review of Ace 1 (×1): not an answer: Not a named computer; the 'Review of' prefix is not part of any computer's name.
+- Review of Ace 2 (×1): not an answer: Not a named computer; the 'Review of' prefix is not part of any computer's name.
+- Review of Aquarius (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Archimedes (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Atmos (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of CC 40 (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of CoCo 1 (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Dragon (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Enterprise (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Genie (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Integral PC (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Lynx 1 (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Lynx 2 (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of MPF-II (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of MTX-500 (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of MZ 700 (×1): not an answer: Not a named computer as typed; the 'Review of' prefix is not part of the name.
+- Review of Microtan (×1): not an answer: A review title, not a computer name; the Microtan 65 itself dates from 1979.
+- Review of NASCOMs (×1): not an answer: A review title, not a computer name.
+- Review of Portable (×1): not an answer: A review title, not a named computer.
+- Review of Spectrum (×1): not an answer: A review title, not a computer name.
+- Review of System 1 (×1): not an answer: A review title, not a named computer.
+- Review of System 3 (×1): not an answer: A review title, not a named computer.
+- Review of TX8000 (×1): not an answer: A review title, not a computer name.
+- Review of Tiger (×1): not an answer: A review title, not a computer name.
+- Review of ZX80 (×1): not an answer: A review title, not a computer name.
+- Review of ZX81 (×1): not an answer: A review title, not a computer name.
+- Robik (×1): not an answer: A Hungarian cube puzzle brand, not a computer.
+- Robotron 1715 (×1): not an answer: An East German business PC, not marketed for home use.
+- Robotron KC 85 /2 (×1): **to the Inbox** as Robotron KC 85/2 (race): East German VEB Robotron home/hobby computer released in 1985.
+- Robotron KC 87 (×1): **to the Inbox** as Robotron KC 87 (heisenbug): East German VEB Robotron home computer released in 1987.
+- Robotron Z1013 (×1): **to the Inbox** as Robotron Z1013 (heisenbug): East German VEB Robotron hobby/home kit computer from the mid-1980s.
+- Romania (×1): not an answer: A country, not a computer.
+- SAA5050 (×1): not an answer: A Mullard teletext chip, not a computer.
+- SAA5243 (×1): not an answer: A teletext chip, not a computer.
+- SAM Coupe (×1): already added to the Inbox earlier in this run: British home computer released in 1989 by MGT.
+- SAM Coupé (×1): already added to the Inbox earlier in this run: British home computer released in 1989 by MGT.
+- SCELBI (×1): not an answer: The SCELBI-8H was a 1974 hobbyist microcomputer, outside the 1980s.
+- SOL-20 (×1): not an answer: The Processor Technology SOL-20 dates from 1976, outside the 1980s.
+- SPC-1000 (×1): **to the Inbox** as Samsung SPC-1000 (race): Samsung home computer released in 1983.
+- ST Series (×1): the model's name 'Atari ST' is already in the bank: The Atari ST line of home computers, first released in 1985.
+- SV 318 (×1): the model's name 'Spectravideo SV-318' is already in the bank: Spectravideo home computer released in 1983.
+- SV 318 & SV 328 (×1): the model's name 'Spectravideo SV-318' is already in the bank: Spectravideo SV-318 and SV-328 are real 1983 home computers; this guess names both at once.
+- SV 328 (×1): **to the Inbox** as Spectravideo SV-328 (leak): The Spectravideo SV-328 was a real 1983 home computer.
+- SV-318 (×1): the model's name 'Spectravideo SV-318' is already in the bank: The Spectravideo SV-318 was a real 1983 home computer.
+- SV-328 (×1): already added to the Inbox earlier in this run: The Spectravideo SV-328 was a real 1983 home computer.
+- SVI-728 (×1): **to the Inbox** as Spectravideo SVI-728 (race): The SVI-728 was a real MSX-compatible home computer from 1985.
+- SVI-738 (×1): **to the Inbox** as Spectravideo SVI-738 (race): The SVI-738 X'Press was a real MSX-compatible home computer from 1985.
+- SWTPC (×1): not an answer: SWTPC is a company name, not a specific home computer.
+- SWTPC 6800 (×1): not an answer: The SWTPC 6800 was a 1978 hobbyist kit, not an 1980s home computer.
+- Salora Fellow (×1): **to the Inbox** as Salora Fellow (race): The Salora Fellow was a real Finnish home computer from the early 1980s.
+- Salora Manager (×1): **to the Inbox** as Salora Manager (race): The Salora Manager was a real Finnish home computer from the 1980s.
+- Sam Coupe (×1): already added to the Inbox earlier in this run: The SAM Coupé was a real British home computer released in 1989.
+- Samsung (×1): not an answer: Samsung is a company name, not a specific home computer.
+- Sanyo PHC (×1): not an answer: PHC alone is an incomplete model name; the bare series label does not identify one computer.
+- Sanyo PHC-10 (×1): **to the Inbox** as Sanyo PHC-10 (race): The Sanyo PHC-10 was a real MSX home computer from 1983.
+- Sanyo PHC-20 (×1): **to the Inbox** as Sanyo PHC-20 (race): The Sanyo PHC-20 was a real MSX home computer from 1983.
+- Sanyo PHC-25 (×1): **to the Inbox** as Sanyo PHC-25 (race): The Sanyo PHC-25 was a real MSX home computer from 1984.
+- Sanyo PHC-28 (×1): **to the Inbox** as Sanyo PHC-28 (race): The Sanyo PHC-28 was a real MSX home computer from 1984.
+- Schneider Euro PC (×1): already added to the Inbox earlier in this run: The Schneider Euro PC was a real home computer released in 1985.
+- Sega (×1): not an answer: Sega is a company name, not a specific home computer.
+- Sega AI Computer (×1): **to the Inbox** as Sega AI Computer (race): The Sega AI Computer was a real Japanese home computer from 1986.
+- Seltron 200 (×1): not an answer: I cannot confirm a real home computer by this name.
+- Serbia (×1): not an answer: Serbia is a country, not a computer.
+- Sharp (×1): not an answer: Sharp is a company name, not a specific home computer.
+- Sharp MZ (×1): **to the Inbox** as Sharp MZ series (race): The Sharp MZ series includes real home computers, such as the MZ-700 from 1982.
+- Sharp MZ-700 Series (×1): the model's name 'Sharp MZ-700' is already in the bank: The Sharp MZ-700 was a real Japanese home computer released in 1982.
+- Sharp MZ-80K (×1): **to the Inbox** as Sharp MZ-80K (leak): A 1982 Sharp home microcomputer, though it is little known outside Japan and Europe.
+- Sharp PC1500 (×1): not an answer: It is a pocket computer and programmable calculator, not a home microcomputer.
+- Simon (×1): not an answer: It is a handheld electronic game, not a computer.
+- Sinclair PC200 (×1): **to the Inbox** as Sinclair PC200 (heisenbug): A 1987 IBM PC-compatible marketed to home and small-business users.
+- Sinclair Research (×1): not an answer: It is a company, not a computer.
+- Sinclair Spectrum 128 (×1): **to the Inbox** as Sinclair ZX Spectrum 128 (npe): A 1986 home computer from Sinclair's ZX Spectrum line.
+- Sinclair ZX80 kit (×1): the model's name 'Sinclair ZX80' is already in the bank: The 1980 home computer, sold as a kit and as an assembled unit.
+- Single-board computer (×1): not an answer: It is a generic category, not a named instance.
+- Sol-20 (×1): not an answer: It was released in 1976, outside the 1980s range.
+- Sony SMC-70 (×1): **to the Inbox** as Sony SMC-70 (race): A 1982 Sony home microcomputer released in Japan.
+- Sorcerer (×1): not an answer: The Exidy Sorcerer was first released in 1979, outside the 1980s range.
+- South Korea (×1): not an answer: It is a country, not a computer.
+- Spectravideo (×1): not an answer: It is a company name, not a specific computer.
+- Spectrum +2 (×1): **to the Inbox** as ZX Spectrum +2 (leak): A 1986 Sinclair home computer in the ZX Spectrum line.
+- Spectrum +2/+3 (×1): **to the Inbox** as ZX Spectrum +2/+3 (leak): Names two real 1980s ZX Spectrum home computer models, the +2 (1986) and the +3 (1987).
+- Spectrum 128 (×1): **to the Inbox** as ZX Spectrum 128 (npe): A 1986 home computer from the ZX Spectrum line.
+- Spectrum 128K (×1): the model's name 'ZX Spectrum 128' is **in the Inbox only: still rejected in play**: The 128K model is the 1986 ZX Spectrum 128.
+- Spectrum 16K/48K (×1): **to the Inbox** as ZX Spectrum 16K/48K (npe): Names the 16K and 48K models of the 1982 ZX Spectrum home computer.
+- Spectrum 48K (×1): the model's name 'ZX Spectrum 48K' is already in the bank: The 1982 ZX Spectrum 48K, a widely known home computer.
+- Superbrain II (×1): not an answer: The Intertec Superbrain was a business-oriented machine, not a home computer.
+- Sweden (×1): not an answer: It is a country, not a computer.
+- System 1 (×1): not an answer: I cannot identify a specific 1980s home computer by this name.
+- System name (×1): not an answer: It is a generic phrase, not a computer.
+- TEA1002 (×1): not an answer: I cannot identify it as a 1980s home computer.
+- TEC-1 (×1): not an answer: It was a hobbyist single-board kit, not marketed for home use.
+- TED (×1): not an answer: TED is the Plus/4's video and sound chip, not a computer.
+- TI (×1): not an answer: Too ambiguous to identify a specific computer; it's just a company abbreviation.
+- TI 99/4 (×1): the model's name 'TI-99/4A' is already in the bank: The TI-99/4A was a Texas Instruments home computer first sold in 1981, the 99/4's 1980s successor.
+- TI 99/4 Review of 99/4 (×1): not an answer: Contains a non-name suffix that makes it not a valid computer name.
+- TI CC-40 (×1): not an answer: A portable marketed mainly for business and professional use, not home use.
+- TI-99/4 (×1): the model's name 'TI-99/4A' is already in the bank: The TI-99/4A was a Texas Instruments home computer first sold in 1981, the 99/4's 1980s successor.
+- TIM-011 (×1): not an answer: Unsure of its release date and home-market status.
+- TK82C (×1): **to the Inbox** as TK82C (race): A Brazilian ZX81 clone by Microdigital, sold as a home computer in the early 1980s.
+- TK90X (×1): **to the Inbox** as TK90X (race): A Brazilian ZX Spectrum clone by Microdigital, sold as a home computer in the mid-1980s.
+- TMS9900 (×1): not an answer: A CPU chip used in the TI-99/4A, not a computer.
+- TMS9918 (×1): not an answer: A video display chip, not a computer.
+- TO7 (×1): **to the Inbox** as Thomson TO7 (race): A French home computer from Thomson, released in 1984.
+- TO8 (×1): **to the Inbox** as Thomson TO8 (race): A French home computer from Thomson, released in 1986.
+- TO9+ (×1): **to the Inbox** as Thomson TO9+ (race): A French home computer from Thomson, released in the mid-1980s.
+- TRS-80 (×1): not an answer: The original TRS-80 was released in 1977, outside the 1980s.
+- TRS-80 MC-10 (×1): **to the Inbox** as TRS-80 MC-10 (race): A Tandy home microcomputer first released in 1983.
+- TRS-80 Model 4 (×1): not an answer: Marketed for business and professional use, not home use.
+- TV Typewriter (×1): not an answer: A 1973 hobbyist kit, not a 1980s home computer.
+- TVC (×1): **to the Inbox** as Videoton TVC (race): A Hungarian home computer from Videoton, released in 1984.
+- TX8000 (×1): not an answer: Unsure of any real computer by this name.
+- TX8000 Review of TX8000 (×1): not an answer: Contains a non-name suffix and no identifiable computer.
+- Taiwan (×1): not an answer: A country, not a computer.
+- Tandy 2000 (×1): not an answer: An IBM PC-compatible business computer, not marketed for home use.
+- Tandy 3000 (×1): not an answer: A business-oriented computer, not marketed for home use.
+- Tandy Radio Shack (×1): not an answer: A company name, not a computer.
+- Tandy TRS-80 Model I (×1): not an answer: First released in 1977, before the 1980-1989 window.
+- Tangerine (×1): not an answer: Names a company, not a specific computer.
+- Tangerine MICROTAN 65 (×1): not an answer: Released in 1979 as a kit, not a 1980s home computer.
+- Tangerine Microtan 65 (×1): not an answer: Released in 1979 as a kit, not a 1980s home computer.
+- Tatung (×1): not an answer: Names a company, not a specific computer.
+- Technosys (×1): not an answer: Unsure of any home computer by this name.
+- Teletext (×1): not an answer: A broadcast information service, not a computer.
+- Telmac 1800 (×1): not an answer: A mid-1970s kit computer, outside the 1980-1989 window.
+- Telmac TMC-600 (×1): **to the Inbox** as Telmac TMC-600 (heisenbug): A Canadian home computer from about 1982.
+- Tesla (×1): not an answer: Names a company, not a specific home computer.
+- Texas Instruments (×1): not an answer: Names a company, not a specific computer.
+- Texet TX8000 (×1): **to the Inbox** as Texet TX-8000 (heisenbug): A British home computer from the early 1980s.
+- Text (×1): not an answer: A generic word, not a computer.
+- Text mode (×1): not an answer: A display mode, not a computer.
+- Text semigraphics (×1): not an answer: A display technique, not a computer.
+- Thomson (×1): not an answer: Names a company, not a specific computer.
+- Thomson MO5 (×1): already added to the Inbox earlier in this run: A French home computer released in 1984.
+- Thomson MO6 (×1): already added to the Inbox earlier in this run: A French home computer released in 1986.
+- Thomson TO16 (×1): not an answer: Unsure whether this was released as a home computer.
+- Thomson TO7 (×1): already added to the Inbox earlier in this run: A French home computer released in 1982.
+- Thomson computers (×1): not an answer: A generic phrase, not a specific computer.
+- Thomson systems MO6 (×1): the model's name 'Thomson MO6' is **in the Inbox only: still rejected in play**: Refers to the Thomson MO6, a French home computer from 1986.
+- Tiger (×1): not an answer: Refers to Tiger Electronics handhelds, not a home computer.
+- Tiger Review of Tiger (×1): not an answer: Not a recognizable computer.
+- Tiki 100 (×1): **to the Inbox** as Tiki 100 (heisenbug): A Norwegian home and school computer from about 1981.
+- Timex Computer 2048 (×1): **to the Inbox** as Timex Computer 2048 (race): A 1983 Timex home computer, the 2048 variant of the Sinclair ZX81 line.
+- Timex Computer 2068 (×1): **to the Inbox** as Timex Computer 2068 (race): A 1983 Timex home computer, the 2068 variant of the Sinclair ZX Spectrum line.
+- Timex Computer 3256 (×1): **to the Inbox** as Timex Computer 3256 (race): A mid-1980s Timex home computer from the Timex Sinclair family.
+- Timex Sinclair (×1): **to the Inbox** as Timex Sinclair (npe): The Timex Sinclair brand produced 1980s home computers such as the TS1000 and TS2068.
+- Timex Sinclair 2048 (×1): **to the Inbox** as Timex Sinclair 2048 (race): A 1983 Timex home computer, the US-market version of the 2048.
+- Timex/Sinclair TS2068 (×1): **to the Inbox** as Timex Sinclair TS2068 (leak): A 1983 Timex home computer based on the ZX Spectrum.
+- Titus Mark-8 (×1): not an answer: Not a real 1980s home computer; the Mark-8 was a 1974 Intel 8008 kit.
+- Tomy (×1): not an answer: A toy company name, not a specific computer.
+- Tomy Tutor (×1): **to the Inbox** as Tomy Tutor (race): A 1983 Japanese home computer marketed by Tomy.
+- Tomy Tutor/Pyuuta (×1): the model's name 'Tomy Tutor' is **in the Inbox only: still rejected in play**: The Tomy Tutor, sold in Japan as the Pyuuta, a 1983 home computer.
+- Torch (×1): not an answer: Too ambiguous to confirm as a named 1980s home computer.
+- Torch Computers Torch (×1): not an answer: Not confidently a named 1980s home computer.
+- Transam Triton (×1): not an answer: Not confidently a 1980s computer marketed for home use.
+- Triumph Adler (×1): not an answer: A German typewriter and office-equipment maker, not a home computer.
+- UK (×1): not an answer: Not a computer; a country code.
+- UK 101 (×1): not an answer: The Compukit UK101 was a 1979 hobbyist kit, so it was not first released in the 1980s.
+- UK101 (×1): not an answer: The Compukit UK101 was a 1979 hobbyist kit, so it was not first released in the 1980s.
+- ULA (×1): not an answer: A Ferranti uncommitted logic array chip, not a computer.
+- USA (×1): not an answer: A country, not a computer.
+- USA/ UK/ Portugal (×1): not an answer: Countries, not a computer.
+- USSR (×1): not an answer: A country, not a computer.
+- Unisys ICON (×1): not an answer: A mid-1980s business microcomputer, not marketed for home use.
+- VDC (×1): not an answer: Not a named 1980s home computer.
+- VEB Robotron (×1): not an answer: An East German company name, not a specific computer.
+- VG5000 (×1): the model's name 'Philips VG 5000' is **in the Inbox only: still rejected in play**: A 1983 Philips home computer marketed in Europe.
+- VGA (×1): not an answer: VGA is a display standard, not a computer.
+- VIC (×1): the model's name 'Commodore VIC-20' is already in the bank: VIC is the common short name for the Commodore VIC-20, a 1980 home computer.
+- VIC-II (×1): not an answer: VIC-II is the graphics chip in the Commodore 64, not a computer.
+- VIC-III (×1): not an answer: VIC-III is a video chip, and the machine it was meant for was never released.
+- VIDC1 (×1): not an answer: VIDC1 is a video controller chip used in Acorn machines, not a computer.
+- VIDC20 (×1): not an answer: VIDC20 is a video controller chip, not a computer.
+- VLSI (×1): not an answer: VLSI is a chip-design concept, not a computer.
+- VRAM (×1): not an answer: VRAM is video memory, not a computer.
+- VTech CreatiVision (×1): **to the Inbox** as VTech CreatiVision (race): The CreatiVision was a VTech home computer and games system from the early 1980s.
+- VTech Laser 200 (×1): **to the Inbox** as VTech Laser 200 (race): The Laser 200 was a VTech home computer released in 1984.
+- VTech Laser 310 (×1): **to the Inbox** as VTech Laser 310 (race): The Laser 310 was a VTech home computer released around 1983 to 1984.
+- Various (×1): not an answer: Various is not a named computer.
+- Vector-06C (×1): **to the Inbox** as Vector-06C (heisenbug): The Vector-06C is a Soviet home computer released in the late 1980s.
+- Video Genie (×1): **to the Inbox** as Video Genie (race): The Video Genie was a TRS-80 compatible home computer released around 1980 to 1981.
+- Video tweaking (×1): not an answer: Video tweaking is an activity, not a computer.
+- Videoton TV-Computer (×1): **to the Inbox** as Videoton TV-Computer (heisenbug): The Videoton TV-Computer was a Hungarian home computer released in 1984.
+- Wave Mate Bullet (×1): not an answer: The Wave Mate Bullet was marketed as a business microcomputer, not for home use.
+- West PC-800 (×1): not an answer: Unsure whether this is a real 1980s home computer, so not accepted.
+- Xerox Alto (×1): not an answer: The Xerox Alto was a 1973 research workstation, not a home computer.
+- Yamaha V9938 (×1): not an answer: The V9938 is an MSX video display chip, not a computer.
+- Yamaha V9958 (×1): not an answer: The V9958 is an MSX video display chip, not a computer.
+- Z 1013 (×1): the model's name 'Robotron Z1013' is **in the Inbox only: still rejected in play**: The Z1013 was an East German hobby and home computer released in the mid-1980s.
+- Z1013 (×1): the model's name 'Robotron Z1013' is **in the Inbox only: still rejected in play**: The Z1013 was an East German hobby and home computer released in the mid-1980s.
+- Z80 (×1): not an answer: The Z80 is a microprocessor, not a computer.
+- ZX 80 Review of ZX80 (×1): the model's name 'Sinclair ZX80' is already in the bank: The Sinclair ZX80 was a UK home computer released in 1980, though the guess includes extra text.
+- ZX 81 Review of ZX81 (×1): not an answer: Contains extra non-name text, so it is not a clean instance name even though it refers to the ZX81.
+- ZX Spectrum Next (×1): not an answer: A 2017 FPGA reimplementation, not a microcomputer first released in the 1980s.
+- ZX8301 (×1): not an answer: A custom ULA chip used in the Sinclair QL, not a computer.
+- font ROM (×1): not an answer: A character-generator memory component found inside some computers, not a computer.

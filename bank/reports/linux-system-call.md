@@ -491,3 +491,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/linux-system-call.md: 0.
 - Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:17 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): set_tls, bfin_spinlock, dma_memcpy, sram_alloc, sram_free, metag_get_tls, metag_set_fpu_flags, metag_set_tls, metag_setglobalbit.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/linux-system-call.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:46 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): syscall, old_getrlimit, oldumount, osf_getdtablesize, ARM_breakpoint, ARM_cacheflush, ARM_get_tls, ARM_set_tls, ARM_usr26, ARM_usr32, sched_rr_get_interval_time64.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/linux-system-call.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

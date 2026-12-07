@@ -7,7 +7,7 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - PuTTY | putty terminal (auto)
 
 ## Works on my machine
-- st | suckless st | simple terminal
+- st | suckless st | simple terminal | st-rs-git | st-rs | https://codeberg.org/ideasman42/st-rs
 
 ## Null pointer exception
 - Guake | Guake terminal (auto)
@@ -35,11 +35,24 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Cmder (auto)
 - Tabby | Terminus | Tabby terminal (auto)
 - rxvt-unicode | urxvt (auto)
-- cool-retro-term | Cool Retro Term app (auto)
+- cool-retro-term | Cool Retro Term app | https://crt.no/ (auto)
 - Ghostty | Ghostty terminal (auto)
 
 ## Memory leak
 - Console2 (auto)
+- Darktile (auto)
+- Electerm (auto)
+- MacTerm (auto)
+- SyncTERM (auto)
+- Termux (auto)
+- eDEX-UI (auto)
+- Shell In A Box (auto)
+- tn3270 (auto)
+- WeTTY (auto)
+- wsltty (auto)
+- Kermit (auto)
+- IBM Personal Communications (auto)
+- Termius | https://termius.com (auto)
 
 ## Race condition
 - Yakuake | Yakuake terminal (auto)
@@ -56,6 +69,26 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - Contour | contour-terminal (auto)
 - Terminology (auto)
 - libvterm | emacs-libvterm (auto)
+- AbsoluteTelnet (auto)
+- Blink Shell (auto)
+- Extraterm (auto)
+- Kermit 95 (auto)
+- MacTerminal (auto)
+- Red Ryder (auto)
+- TN3270 Plus (auto)
+- Termite (auto)
+- Wave Terminal (auto)
+- a-Shell (auto)
+- Cutefish Terminal (auto)
+- evilvte (auto)
+- mtm (auto)
+- tn5250 (auto)
+- Ajaxterm | ajaxterm 1 (auto)
+- Anyterm | anyterm 1 (auto)
+- Lirios Terminal | https://github.com/lirios/terminal (auto)
+- CoreTerminal | https://gitlab.com/cubocore/coreapps/coreterminal (auto)
+- Maui Station | https://mauikit.org/apps/station/ (auto)
+- jQuery Terminal | jQuery Terminal Emulator (auto)
 
 ## Heisenbug
 - mlterm (auto)
@@ -89,6 +122,38 @@ id: terminal-emulator · domain: languages-tools · status: approved
 - ROXTerm (auto)
 - VTE | vte3 | VteTerminal (auto)
 - Blackbox Terminal | Blackbox (auto)
+- ConsoleZ (auto)
+- Fyne Terminal (auto)
+- Liri Terminal (auto)
+- TotalTerminal (auto)
+- Wayst (auto)
+- Velocitty (auto)
+- AnderShell 3000 (auto)
+- PComm (auto)
+- ProTERM (auto)
+- QMLKonsole (auto)
+- CuteCom (auto)
+- VTM | https://vtm.netxs.online/ (auto)
 
 ## Bit Flip
 - x3270
+
+## Inbox
+- iSH (suggested: race)
+- AgentBox (suggested: heisenbug)
+- Conterm (suggested: heisenbug)
+- Kaku (suggested: heisenbug)
+- https://apps.kde.org/kwi/ (suggested: heisenbug)
+- https://github.com/endaaman/tym/ (suggested: heisenbug)
+- Deepin Terminal (GTK) | https://github.com/martyr-deepin/deepin-terminal-gtk (suggested: race)
+- https://gitlab.com/dphillips/paramano (suggested: heisenbug)
+- https://gt5.sourceforge.net (suggested: heisenbug)
+- https://maxmcd.github.io/webtty/ (suggested: heisenbug)
+- Moro | https://moro.js.org/ (suggested: heisenbug)
+- Odytty | https://odytty.unfinished-works.com/ (suggested: heisenbug)
+- OnePilot | https://onepilotapp.com (suggested: heisenbug)
+- xavionsfcronq | https://sites.google.com/site/xavionsfcronq/ (suggested: heisenbug)
+- https://vanitty.dev (suggested: heisenbug)
+- https://wess.io/sinclair/ (suggested: heisenbug)
+- https://www.muppetlabs.com/~breadbox/software/chd.html (suggested: heisenbug)
+- https://www.nongnu.org/gap/terminal/ (suggested: heisenbug)

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://refactoring.com/catalog/",
+   "why": "Martin Fowler's official online catalogue of the refactorings in Refactoring, 2nd edition, with each name, aliases and a summary"
+  },
+  {
+   "url": "https://refactoring.guru/refactoring/techniques",
+   "why": "Refactoring.Guru's index of about 66 Fowler-style refactorings in six groups, including Composing Methods, Organizing Data and Dealing with Generalization"
+  },
+  {
+   "url": "https://www.industriallogic.com/xp/refactoring/catalog.html",
+   "why": "Joshua Kerievsky's catalogue of the 27 refactorings in Refactoring to Patterns, a separate published catalogue"
+  },
+  {
+   "url": "https://www.martinfowler.com/articles/refactoring-2nd-changes.html",
+   "why": "Fowler's list of what happened to each of the 68 first-edition refactorings in the 2nd edition (kept, renamed, merged or dropped), so older names can be added as aliases"
+  },
+  {
+   "url": "https://www.cs.uoi.gr/~zarras/RefactoringsArchipelagoWEB/ArchipelagoOfRefactorings.html",
+   "why": "Academic map that names every refactoring in Fowler's catalogue"
+  },
+  {
+   "url": "https://github.com/kaiosilveira/refactoring",
+   "why": "GitHub repo with one entry per refactoring in Fowler's 2nd-edition catalogue, so the names are easy to scrape"
+  }
+ ]
+}

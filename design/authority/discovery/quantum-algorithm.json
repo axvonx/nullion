@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://quantumalgorithmzoo.org/",
+   "why": "Quantum Algorithm Zoo, maintained by Stephen Jordan: a catalogue of quantum algorithms with hundreds of references, sorted by problem type (algebraic and number-theoretic, oracular, approximation and simulation, optimization). It names algorithms such as Shor's, Grover's and HHL."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Quantum_algorithms",
+   "why": "Wikipedia category of named quantum algorithm articles, 31 pages in a cached snapshot, e.g. HHL algorithm, Quantum counting, Quantum phase estimation, Quantum annealing."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Quantum_algorithm",
+   "why": "Wikipedia overview article with sections for many named algorithms (Deutsch\u2013Jozsa, Bernstein\u2013Vazirani, Simon's, Shor's, Grover's, quantum walk algorithms, BQP-complete problems, variational algorithms)."
+  },
+  {
+   "url": "https://quantumoutpost.pages.dev/zoo",
+   "why": "Unofficial table version of the Quantum Algorithm Zoo entries. It may be easier to parse but is not authoritative, so check it against quantumalgorithmzoo.org."
+  },
+  {
+   "url": "https://arxiv.org/html/2407.05178v1",
+   "why": "'A typology of quantum algorithms' (2024), a survey that sorts many named quantum algorithms into a typology and uses the Zoo's 435 references."
+  },
+  {
+   "url": "https://arxiv.org/pdf/2310.03011",
+   "why": "'Quantum algorithms: a survey of applications and end-to-end complexities', a broad survey naming many algorithms and primitives (e.g. QAOA, VQE, QSVT, amplitude estimation)."
+  }
+ ]
+}

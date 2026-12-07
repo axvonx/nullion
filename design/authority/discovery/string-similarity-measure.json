@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/String_metric",
+   "why": "Wikipedia 'List of string metrics' section: Levenshtein, Damerau-Levenshtein, Hamming, Jaro-Winkler, S\u00f8rensen-Dice, Jaccard, Monge-Elkan, Smith-Waterman, Needleman-Wunsch, tau metric, TF-IDF and other named measures"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/life4/textdistance/master/README.md",
+   "why": "TextDistance README with tables of 30+ algorithms grouped by type: edit-based, token-based, sequence-based, compression-based (NCD variants), phonetic and simple measures"
+  },
+  {
+   "url": "https://search.r-project.org/CRAN/refmans/stringdist/html/stringdist-metrics.html",
+   "why": "R stringdist reference listing its methods: osa, lv, dl, hamming, lcs, qgram, cosine, jaccard, jw, soundex"
+  },
+  {
+   "url": "https://pypi.org/project/strsim/",
+   "why": "strsim (java-string-similarity port) README listing Levenshtein, normalized Levenshtein, weighted Levenshtein, Damerau, OSA, Jaro-Winkler, LCS, metric LCS, N-Gram, Q-Gram, Cosine, Jaccard, Sorensen-Dice, Ratcliff-Obershelp"
+  },
+  {
+   "url": "https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/similarity/package-summary.html",
+   "why": "Apache Commons Text similarity package class index: Cosine, Hamming, Jaccard, Jaro-Winkler, Levenshtein, LongestCommonSubsequence, FuzzyScore and related classes"
+  },
+  {
+   "url": "https://arxiv.org/pdf/2304.14395",
+   "why": "string2string library paper listing alignment algorithms (Needleman-Wunsch, Smith-Waterman, Hirschberg, DTW, edit distances) plus lexical and semantic similarity measures (Jaccard, Jaro, BERTScore, BARTScore)"
+  }
+ ]
+}

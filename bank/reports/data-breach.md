@@ -239,3 +239,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (20): Cutout.Pro, Dedalus Biologie, 2026 FBI data breach, IRS Get Transcript, US voter database leak, Aadhaar data leak, COMELEC leak, Israel voter registry leak, Badoo, Codecov, Mailchimp, Blackbaud, Anti Public, Exploit.in, BreachCompilation, Mother of All Breaches, Naz.API, Cit0day, ALIEN TXTBASE, Hacking Team.
+- Folded into an existing answer as an alias (1): Collections #2-5 -> Collection #1.
+- Rejected to design/inbox-rejected/data-breach.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -169,3 +169,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/time-series-database.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:15 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): BigGraphite, Heroic, Khronus, LinDB, Metrictank, Tgres, Vaultaire, Xephon-K, Catena, Sidewinder.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/time-series-database.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 7/9; flagged (stayed in the Inbox): https://github.com/mattbostock/timbala (This is a URL, not a name. The project is Timbala, a real Prometheus-compatible TSDB, which should be entered as 'Timbala'. Heisenbug would fit that name.); https://github.com/pinusdb/pinusdb (This is a URL, not a name. The project is PinusDB, a real time-series DB, which should be entered as 'PinusDB'. Heisenbug would fit that name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Newts, Machbase, Axibase Time Series Database, Vulcan, Seriesly, RedisTimeSeries, TempoIQ.
+- Folded into an existing answer as an alias (1): M3 -> M3DB.
+- Rejected to design/inbox-rejected/time-series-database.md: 2.
+- Left for you in the Inbox: 18 (18 unsure, 0 titles to name, 0 clash with a tiered name).

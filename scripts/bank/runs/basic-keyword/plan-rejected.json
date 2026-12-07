@@ -1,0 +1,42 @@
+{
+ "error": "GATE FAILED: filter kept: pass A kept 0, pass B kept 0 of 93 harvested lines: the plan's sources don't name this kind of thing; write a plan that points at a list of them (listings or extract), then rerun with --from harvest",
+ "plan": {
+  "wiki": [
+   "Category:BASIC compilers",
+   "Category:BASIC interpreters"
+  ],
+  "context": [
+   "BASIC"
+  ],
+  "covers": {
+   "statements and control flow": [
+    "Category:BASIC compilers",
+    "Category:BASIC interpreters"
+   ],
+   "clause words": [
+    "Category:BASIC compilers",
+    "Category:BASIC interpreters"
+   ],
+   "immediate-mode commands": [
+    "Category:BASIC compilers",
+    "Category:BASIC interpreters"
+   ],
+   "built-in functions": [
+    "Category:BASIC compilers",
+    "Category:BASIC interpreters"
+   ],
+   "machine and memory access": [
+    "Category:BASIC compilers",
+    "Category:BASIC interpreters"
+   ],
+   "screen, sound and graphics words from a dialect": [
+    "Category:BASIC compilers",
+    "Category:BASIC interpreters"
+   ],
+   "QBasic structure words": [
+    "Category:BASIC compilers",
+    "Category:BASIC interpreters"
+   ]
+  }
+ }
+}

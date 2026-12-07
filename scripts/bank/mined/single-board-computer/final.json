@@ -1,0 +1,445 @@
+{
+ "single-board-computer": [
+  {
+   "name": "Raspberry Pi",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Raspberry Pi 4",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Arduino",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Arduino Uno",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "Arduino Nano",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Intel Galileo",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Intel Edison",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BeagleBoard",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Banana Pi",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Orange Pi",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ODROID",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Nano Pi",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Nvidia Jetson",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "Tinker Board",
+   "aliases": [
+    "Asus Tinker Board"
+   ],
+   "judge": "npe"
+  },
+  {
+   "name": "KIM-1",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "SYM-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AIM-65",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Acorn System 1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Altair 8800",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Apple I",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PandaBoard",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "LattePanda",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "micro:bit",
+   "aliases": [
+    "Micro Bit"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "Calliope mini",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Rascal",
+   "aliases": [
+    "Rascal (single-board computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Snowball",
+   "aliases": [
+    "Snowball (single-board computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Cotton Candy",
+   "aliases": [
+    "Cotton Candy (single-board computer)"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "CuBox",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Cubieboard",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "CHIP",
+   "aliases": [
+    "CHIP (computer)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Arndale Board",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "IGEPv2",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "OLinuXino",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Trim-Slice",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Utilite",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "VoCore",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Fit-PC",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "Fit-PC3",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Red Pitaya",
+   "aliases": [
+    "Red Pitaya (computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "AVR Butterfly",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MK14",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "MYCRO-1",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Motorola 68000 Educational Computer Board",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Elektor Junior Computer",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "COSMAC Elf",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ELF II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LC80",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TEC-1",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Micro-Professor MPF-I",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Microprofessor II",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Compukit UK101",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Nascom",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TK-80",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PMI-80",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Ferguson Big Board",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Tangerine Microtan 65",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "MEK6800D2",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Newbear 77-68",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Explorer/85",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "IOIO",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Imagination Creator",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SheevaPlug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "DreamPlug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "GuruPlug",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "NE-Z80",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Patinho Feio",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Arduboy",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low"
+  },
+  {
+   "name": "Gumstix",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "HiFive Unleashed",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "COSMAC VIP",
+   "aliases": [],
+   "judge": "race",
+   "pin": "bitflip"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": [
+   {
+    "a": "Raspberry Pi",
+    "b": "Raspberry Pi 4",
+    "score": 1.04,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Arduino",
+    "b": "Arduino Uno",
+    "score": 1.09,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Arduino",
+    "b": "Arduino Nano",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Arduino Uno",
+    "b": "Arduino Nano",
+    "score": 1.0,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Rascal",
+    "b": "Snowball",
+    "score": 0.35,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Rascal",
+    "b": "Cotton Candy",
+    "score": 0.3,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Snowball",
+    "b": "Cotton Candy",
+    "score": 0.34,
+    "vetted": null,
+    "same": false
+   },
+   {
+    "a": "Fit-PC",
+    "b": "Fit-PC3",
+    "score": 1.02,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Micro-Professor MPF-I",
+    "b": "Microprofessor II",
+    "score": 0.99,
+    "vetted": null,
+    "same": false
+   }
+  ]
+ },
+ "_context": {
+  "single-board-computer": [
+   "single-board computer",
+   "development board"
+  ]
+ }
+}

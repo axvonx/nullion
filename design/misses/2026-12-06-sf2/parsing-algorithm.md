@@ -1,0 +1,357 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## parsing-algorithm · Name a parsing algorithm
+- # computerscience · ×1
+- ABNF · ×1
+- ACCENT · ×1
+- ANTLR · ×1
+- APG [ citation needed ] · ×1
+- APaGeD · ×1
+- AST · ×1
+- AT&T · ×1
+- ActionScript · ×1
+- Ada · ×1
+- Ada95 · ×1
+- Alex · ×1
+- AnnoFlex · ×1
+- Apache · ×1
+- Apache License 2.0 · ×1
+- Archived · ×1
+- Artistic · ×1
+- Astir · ×1
+- Aurochs · ×1
+- AustenX · ×1
+- B → c ∣ c d · ×1
+- BNF · ×1
+- BNFlite · ×1
+- BSD · ×1
+- Backtracking · ×1
+- Backus–Naur form · ×1
+- Beaver [ 4 ] [ 5 ] · ×1
+- Bernard Lang · ×1
+- Bison · ×1
+- Boolean grammar · ×1
+- Boolean grammars · ×1
+- Boost · ×1
+- Bottom-up · ×1
+- Bottom-up parsing · ×1
+- Bounded-context parser · ×1
+- BtYacc · ×1
+- C → d f ∣ e g · ×1
+- C# · ×1
+- C++ · ×1
+- C++11 · ×1
+- C++17 · ×1
+- CDDL · ×1
+- CFG · ×1
+- CFGs · ×1
+- CL-Yacc [ 6 ] [ 7 ] · ×1
+- CL-peg · ×1
+- CPL · ×1
+- CPOL · ×1
+- Canonical · ×1
+- Canonical LR · ×1
+- Canopy · ×1
+- Category · ×1
+- CeCILL · ×1
+- Chart · ×1
+- Chart Left corner · ×1
+- Chomsky Type 2 · ×1
+- Chomsky Type 3 · ×1
+- Coco/R · ×1
+- Code of Conduct · ×1
+- Combinator · ×1
+- Common Lisp · ×1
+- Comparison of parser generators · ×1
+- Context-free languages · ×1
+- CookCC · ×1
+- Copy link · ×1
+- CppCC [ 8 ] [ 9 ] · ×1
+- Cygwin · ×1
+- DEV Challenges · ×1
+- DEV Community · ×1
+- DEV Help · ×1
+- DEV Shop · ×1
+- DEV Showcase · ×1
+- DFA · ×1
+- DParser · ×1
+- DSL · ×1
+- Dart · ×1
+- Dec 30 '20 · ×1
+- Definite clause grammar · ×1
+- Definite clause grammar parsers [ 11 ] · ×1
+- Delphi · ×1
+- Deterministic parsing · ×1
+- Dolphin · ×1
+- Don Knuth · ×1
+- Drat! · ×1
+- Dynamic programming · ×1
+- Dypgen · ×1
+- E3 · ×1
+- EBNF · ×1
+- ECMAScript · ×1
+- EPL · ×1
+- Earley's algorithm · ×1
+- Education EE · ×1
+- Efficient LL · ×1
+- Eiffel · ×1
+- Elkhound · ×1
+- Erlang · ×1
+- Essence [ 14 ] · ×1
+- F# · ×1
+- Flex · ×1
+- Frank DeRemer · ×1
+- Frisby · ×1
+- GDK · ×1
+- GGLL · ×1
+- GNU Emacs · ×1
+- GOLD · ×1
+- GWT · ×1
+- Generalized · ×1
+- Generalized LL parsing · ×1
+- Go · ×1
+- Grako · ×1
+- Graph-structured stack · ×1
+- Guy Steele talk · ×1
+- HTML · ×1
+- Happy · ×1
+- Haskell · ×1
+- Haxe · ×1
+- Helix · ×1
+- Hime Parser Generator · ×1
+- History of compiler construction · ×1
+- Hyacc [ 18 ] · ×1
+- IDE · ×1
+- Inside–outside algorithm · ×1
+- IronMeta · ×1
+- IronText Library · ×1
+- JFLAP · ×1
+- JFlex · ×1
+- JLex · ×1
+- JS/CC · ×1
+- JSON · ×1
+- JSTOR · ×1
+- JScript · ×1
+- JVM · ×1
+- Java · ×1
+- JavaCC · ×1
+- JavaCC [ 19 ] [ 20 ] · ×1
+- JavaScript · ×1
+- Jay Earley · ×1
+- JetPAG · ×1
+- Jison · ×1
+- Joined Aug 21 · ×1
+- Joined Jul 10 · ×1
+- KDE · ×1
+- KDevelop-PG-Qt · ×1
+- Kelbt · ×1
+- LGPL · ×1
+- LISA · ×1
+- LL · ×1
+- LL parsers · ×1
+- LLLPG · ×1
+- LLgen · ×1
+- LLnextgen · ×1
+- LPG · ×1
+- LPeg · ×1
+- LR · ×1
+- LR Simple · ×1
+- Laja · ×1
+- Lambda PEG · ×1
+- Lapce · ×1
+- Lapg · ×1
+- Lark · ×1
+- Lemon · ×1
+- Lex · ×1
+- Lexer · ×1
+- License · ×1
+- Lime · ×1
+- Lisp · ×1
+- Look-ahead · ×1
+- Lua · ×1
+- MIT · ×1
+- ML · ×1
+- ML-Yacc · ×1
+- MS-DOS · ×1
+- MTP · ×1
+- Markdown · ×1
+- Masaru Tomita · ×1
+- Memoization · ×1
+- Menhir · ×1
+- Mixed · ×1
+- ModelCC · ×1
+- Modula-2 · ×1
+- Monkey · ×1
+- Mono · ×1
+- Mouse · ×1
+- Msta · ×1
+- MyParser · ×1
+- NET · ×1
+- NFA · ×1
+- NLT · ×1
+- NPEG · ×1
+- Name · ×1
+- Narwhal · ×1
+- Nearley · ×1
+- Nemerle · ×1
+- Nemerle.Peg · ×1
+- Neovim · ×1
+- Node.js · ×1
+- Norvig · ×1
+- OCaml · ×1
+- OMeta · ×1
+- Oberon · ×1
+- Object Pascal · ×1
+- Objective-C · ×1
+- Operator · ×1
+- Operator Shunting-yard · ×1
+- Operator-precedence grammar · ×1
+- Output languages · ×1
+- P3 · ×1
+- P4 · ×1
+- PCCTS · ×1
+- PEG · ×1
+- PEG.js · ×1
+- PHP · ×1
+- PLY · ×1
+- POSIX · ×1
+- PRECC · ×1
+- PackCC · ×1
+- Packrat · ×1
+- Pappy · ×1
+- Parlanse · ×1
+- Parrot bytecode · ×1
+- Parrot virtual machine · ×1
+- Parse [ 36 ] · ×1
+- Parse tree · ×1
+- Parsec · ×1
+- Parser Grammar Engine · ×1
+- Parser Objects · ×1
+- Parser generator · ×1
+- Parser generator LALR · ×1
+- Parsing · ×1
+- Parsing algorithms · ×1
+- Parsnip · ×1
+- Pascal · ×1
+- Patterns · ×1
+- Pegasus · ×1
+- Peggy [ 38 ] · ×1
+- Perl · ×1
+- PetitParser · ×1
+- PlyPlus · ×1
+- Precedence Simple · ×1
+- Predictive parser · ×1
+- Product · ×1
+- Proprietary · ×1
+- Pruning · ×1
+- PyPy · ×1
+- PyPy rlib · ×1
+- Python · ×1
+- QLALR · ×1
+- QPL · ×1
+- Quex · ×1
+- RE/flex · ×1
+- Racket · ×1
+- Ragel · ×1
+- Rats! · ×1
+- Recursive descent Tail recursive · ×1
+- Regular languages · ×1
+- Related topics · ×1
+- Report Abuse · ×1
+- Report abuse · ×1
+- Ruby · ×1
+- Ruby on Rails · ×1
+- Rust · ×1
+- SDF · ×1
+- SLL · ×1
+- SP · ×1
+- SPARK · ×1
+- SableCC · ×1
+- Scala · ×1
+- Scannerless GLR · ×1
+- Scannerless parsing · ×1
+- Scheme · ×1
+- Scheme 48 · ×1
+- Share Post via · ×1
+- Shift-reduce · ×1
+- Shift-reduce parser · ×1
+- Simple · ×1
+- Simple precedence parser · ×1
+- Skip to content · ×1
+- SmaCC · ×1
+- Smalltalk · ×1
+- Spirit · ×1
+- Spirit2 · ×1
+- Squeak · ×1
+- Statistical · ×1
+- Styx · ×1
+- Sun · ×1
+- Sweet Parser · ×1
+- Swift · ×1
+- Syntax · ×1
+- Tail recursive · ×1
+- Tap · ×1
+- Tcl · ×1
+- Terence Parr · ×1
+- Terms of Use · ×1
+- TextTransformer · ×1
+- This list may not reflect recent changes · ×1
+- TinyPG · ×1
+- Tom · ×1
+- Tomita · ×1
+- Top-down · ×1
+- Top-down parsing · ×1
+- Toy Parser Generator · ×1
+- Tree-Sitter · ×1
+- Tree-Sitter [ 34 ] · ×1
+- Treetop · ×1
+- Tunnel Grammar Studio · ×1
+- Tunnel Parsing · ×1
+- Turbo Pascal · ×1
+- TypeScript · ×1
+- Typical parse tree for A = B + C*2 · ×1
+- UltraGram · ×1
+- UniCC · ×1
+- Unicon · ×1
+- UrchinCC · ×1
+- Visual BNF · ×1
+- Visual BNF [ 35 ] · ×1
+- Visual Basic · ×1
+- Visual Basic .NET · ×1
+- Visual C++ · ×1
+- Visual Studio · ×1
+- Waxeye · ×1
+- Wayback Machine · ×1
+- WebAssembly · ×1
+- Whale Calf · ×1
+- Windows · ×1
+- Wormhole · ×1
+- X-SAIGA · ×1
+- XML · ×1
+- XQuery · ×1
+- XSLT · ×1
+- YACC · ×1
+- Yacc · ×1
+- Yacc++ · ×1
+- Yapps · ×1
+- Yard · ×1
+- YooParse · ×1
+- Zed · ×1
+- accommodate ambiguity and left recursion · ×1
+- assembly · ×1
+- backtracking · ×1
+- basis of yacc/bison · ×1
+- complexity zoology · ×1
+- generate fake emails · ×1
+- grammar::peg · ×1
+- graph-structured stack · ×1
+- lars::Parser · ×1
+- much more efficient · ×1
+- newspapers · ×1
+- ocamlyacc · ×1
+- parboiled · ×1
+- proprietary · ×1
+- sLL · ×1
+- scannerless · ×1
+- syntactic · ×1
+- uses FIRST · ×1

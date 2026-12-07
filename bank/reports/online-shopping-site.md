@@ -322,11 +322,223 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## online-shopping-site
+_Name an online shopping site_
+
+Works on my machine:
+- [ ] Pets.com
+- [ ] Webvan
+- [ ] Zappos
+- [ ] Kozmo.com
+- [ ] eToys
+- [ ] Boo.com
+- [ ] Silk Road
+- [ ] other: 
+
+Bit Flip:
+- [ ] Cyberian Outpost
+- [ ] Kozmo.com
+- [ ] Value America
+- [ ] Urbanfetch
+- [ ] Yihaodian
+- [ ] Hayneedle
+- [ ] OpenBazaar
+- [ ] Endless.com
+- [ ] The Farmer's Market
+- [ ] Krrb
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 0 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 29 |
+| aliases | done | 82 |
+| recall | failed | 6 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Re-source report
+
+2026-12-06 23:51 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 269 -> 269 (0 added). Scope: existing.
+- Head recall (probe of 65): 45 -> 45 playable. Still missed (no source names them; add by hand if they belong): Overstock, Zalando, Coupang, Tmall, Allegro, Takealot, Ozon, Pinduoduo, Digi-Key, Mouser, Marktplaats, Depop, Trade Me, IndiaMART, Global Sources, DHgate, Made-in-China, GOG, Humble Store, Nintendo eShop.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none; scope Main sources written: Defunct websites, Online retailers of the United States, Discount stores of the United States, Online marketplaces of the United States, Superstores in the United States.
+- Cost: 1 calls, 6,032 tokens in, 10,141 out; 39 s wall (memory 38s, sources 1s).
+
+### Added, by tier
+
+## online-shopping-site
+_Name an online shopping site_
+
+Works on my machine:
+- [ ] Pets.com
+- [ ] Webvan
+- [ ] Zappos
+- [ ] Kozmo.com
+- [ ] eToys
+- [ ] Boo.com
+- [ ] Silk Road
+- [ ] other: 
+
+Bit Flip:
+- [ ] Cyberian Outpost
+- [ ] Kozmo.com
+- [ ] Value America
+- [ ] Urbanfetch
+- [ ] Yihaodian
+- [ ] Hayneedle
+- [ ] OpenBazaar
+- [ ] Endless.com
+- [ ] The Farmer's Market
+- [ ] Krrb
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 0 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 29 |
+| aliases | done | 82 |
+| recall | failed | 108 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## online-shopping-site
+_Name an online shopping site_
+
+Works on my machine:
+- [ ] Pets.com
+- [ ] Webvan
+- [ ] Zappos
+- [ ] Kozmo.com
+- [ ] eToys
+- [ ] Boo.com
+- [ ] Silk Road
+- [ ] other: 
+
+Bit Flip:
+- [ ] Cyberian Outpost
+- [ ] Kozmo.com
+- [ ] Value America
+- [ ] Urbanfetch
+- [ ] Yihaodian
+- [ ] Hayneedle
+- [ ] OpenBazaar
+- [ ] Endless.com
+- [ ] The Farmer's Market
+- [ ] Krrb
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 0 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 29 |
+| aliases | done | 82 |
+| recall | failed | 25 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:22 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (105): Depop, Discogs, Bonanza, Coupang, Zalando, Shopee, Tmall, Lazada, Tokopedia, Allegro, Tesco, Argos, Menards, John Lewis, Digi-Key, Mouser, ASOS, McMaster-Carr, Grainger, Farnell, Marktplaats, Trade Me, IndiaMART, DHgate, Global Sources, Made-in-China.com, 1688.com, GOG, Humble Bundle, Nintendo eShop, Desura, Fogdog, Redbubble, StockX, Grailed, Society6, Pinduoduo, Otto, Jumia, Trendyol, Myntra, Snapdeal, Ozon, Wildberries, Cdiscount, Bol.com, Takealot, Meesho, Noon, Staples, Office Depot, Sephora, Newark, RS Components, Banggood, Allied Electronics, Shpock, Carousell, Milanuncios, TradeIndia, Faire, EC21, iTunes Store, Battle.net, Ubisoft Connect, Direct2Drive, Mothernature.com, Fab.com, Streamline.com, Living.com, Artspace, Artsy, Autotrader.com, Beezid, Carvana, Catawiki, Coolblue, DoneDeal, Farfetch, Farmigo, Freeads.co.uk, Gmarket, Geebo, Gumroad, Hepsiburada, Houzz, Huuto.net, IndieBox, Liquidity Services, MadBid, Oodle, Polyvore, Raise, Shift Technologies, Shoptiques, Soko Glam, Stitch Fix, Suning.com, Swoopo, Grommet, Tradera, Tradus, VarageSale, Yandex Market, Yardsellr.
+- Folded into an existing answer as an alias (1): Amazon Business -> Amazon.
+- Rejected to design/inbox-rejected/online-shopping-site.md: 6.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:58 UTC (Sonnet; precision check 8/10, second sample 6/9; flagged (stayed in the Inbox): CarGurus (CarGurus is an automotive listings and price-comparison site; it connects buyers with dealers and isn't mainly a goods store. Listed in the marketplaces category, but the comparison/lead-gen model puts it out of scope.); Commerce One (Commerce One was B2B e-commerce software, not a shop or marketplace operator itself; it's out of scope as software, though listed in the dot-com bubble article.); Walgreens (Primarily a pharmacy chain; no source line, memory only. Walgreens.com exists but the brand is chiefly an in-person chain, so not accepted as a shopping site.); StubHub (A ticket resale marketplace. The scope excludes pure ticketing services with no goods for sale.); Cars.com (Listed in the Online marketplaces of the US category. It is a car-listing classifieds site, which the scope accepts as classifieds, so it counts. Leak tier fits.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/online-shopping-site.md: 1.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## online-shopping-site
+_Name an online shopping site_
+
+Works on my machine:
+- [ ] Pets.com
+- [ ] Webvan
+- [ ] Zappos
+- [ ] Kozmo.com
+- [ ] eToys
+- [ ] Boo.com
+- [ ] Silk Road
+- [ ] other: 
+
+Bit Flip:
+- [ ] Cyberian Outpost
+- [ ] Kozmo.com
+- [ ] Value America
+- [ ] Urbanfetch
+- [ ] Yihaodian
+- [ ] Hayneedle
+- [ ] OpenBazaar
+- [ ] Endless.com
+- [ ] The Farmer's Market
+- [ ] Krrb
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 19 |
+| harvest | done | 0 |
+| filter | done | 49 |
+| compare | done | 0 |
+| escalate | done | 32 |
+| merge | done | 29 |
+| aliases | done | 57 |
+| recall | done | 15 |
+| links | done | 0 |
+| precision | done | 26 |
+| search | done | 2 |
+| report | running |  |
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 14/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-06 01:34 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 24/34 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 58/91 (64%); 33 Inbox-only, 0 added to the Inbox; misses: Depop, Discogs, Bonanza, Coupang, Zalando, Shopee, Tmall, Lazada, Tokopedia, Allegro, Tesco, Argos ... (design/recall/onli**
+Generated 2026-12-07 05:08 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/online-shopping-site.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -339,8 +551,10 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 262, pass B kept 270 of 3130 harvested lines |
 | obvious coverage | PASS | 30/30 obvious answers accepted |
-| head recall | FAIL | head 24/34 well-known probe answers playable (71%, bar 80% for claude-sonnet-5-5); all depths 58/91 (64%); 33 Inbox-only, 0 added to the Inbox; misses: Depop, Discogs, Bonanza, Coupang, Zalando, Shopee, Tmall, Lazada, Tokopedia, Allegro, Tesco, Argos ... (design/recall/online-shopping-site-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 269 tiered answers (roadmap admission test: at least 40) |
+| head recall | PASS | head 48/50 well-known probe answers playable (96%, bar 80% for claude-sonnet-5-5); all depths 156/160 (98%); 4 Inbox-only, 0 added to the Inbox; misses: Walgreens, CVS, Subito, Origin (design/recall/online-shopping-site-probe.md) |
+| link coverage | PASS | 237/378 answers have an article (0 found now) (63%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 14/20 with acceptable tier |
+| answer count | PASS | 378 tiered answers (roadmap admission test: at least 40) |
 | overlap with existing categories | PASS | no existing category shares 10% of its answers |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
@@ -348,17 +562,17 @@ Needs a human look:
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 3 | 3 |
+| Off-by-one | 2 | 2 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 31 | 31 |
-| Memory leak | 52 | 52 |
-| Race condition | 120 | 120 |
-| Heisenbug | 62 | 62 |
+| Null pointer exception | 49 | 49 |
+| Memory leak | 35 | 35 |
+| Race condition | 61 | 61 |
+| Heisenbug | 230 | 230 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 33.
+Inbox (never accepted in play): 20.
 
-Source gaps (report only, adopting a source is the owner's call): 33 listed answers the bank lacks; 20 proposed sources exist (design/source-audit/online-shopping-site.md).
+Source gaps (report only, adopting a source is the owner's call): 5 listed answers the bank lacks; 17 proposed sources exist (design/source-audit/online-shopping-site.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -413,9 +627,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 32 |
 | merge | done | 29 |
-| aliases | done | 82 |
-| recall | failed | 6 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 57 |
+| recall | done | 45 |
+| links | done | 1 |
+| precision | done | 0 |
+| search | done | 6 |
+| report | running |  |

@@ -1,0 +1,327 @@
+# Missed-guess triage: code-formatter.md (2026-12-07)
+
+## code-formatter · Name a code formatter
+
+- Nickel (×1): **in the Inbox only: still rejected in play until promoted**
+- Terraform (×1): **in the Inbox only: still rejected in play until promoted**
+- Tidy (×1): **in the Inbox only: still rejected in play until promoted**
+- Unibeautify (×1): **in the Inbox only: still rejected in play until promoted**
+- crystal tool format (×1): **in the Inbox only: still rejected in play until promoted**
+- formatR (×1): **in the Inbox only: still rejected in play until promoted**
+- pydocstringformatter (×1): **in the Inbox only: still rejected in play until promoted**
+- reorder-python-imports (×1): **in the Inbox only: still rejected in play until promoted**
+- v fmt (×1): **in the Inbox only: still rejected in play until promoted**
+- 1,537 Commits (×1): not an answer: This is GitHub page text, not a code formatter.
+- API (×1): not an answer: An API is an interface, not a code formatter.
+- ATS (×1): not an answer: ATS is a programming language (Applied Type System), not a formatter.
+- AUR (×1): not an answer: The Arch User Repository is a package repository, not a formatter.
+- AWK (×1): not an answer: AWK is a text-processing language, not a code formatter.
+- About (×1): not an answer: This is page text, not a code formatter.
+- Acknowledgement (×1): not an answer: This is page text, not a code formatter.
+- Actions (×1): not an answer: This is GitHub page text, not a code formatter.
+- Actions CI/CD and automation (×1): not an answer: This is page text, not a code formatter.
+- Activity (×1): not an answer: This is page text, not a code formatter.
+- All Features (×1): not an answer: This is page text, not a code formatter.
+- Alternatives to mdsf (×1): not an answer: This is page text referring to a tool, not a formatter name.
+- Angular (×1): not an answer: Angular is a web framework, not a code formatter.
+- Ansible (×1): not an answer: Ansible is an automation tool, not a code formatter.
+- Arduino (×1): not an answer: Arduino is a hardware platform, not a code formatter.
+- Assembly (×1): not an answer: Assembly is a low-level language family, not a code formatter.
+- Astrojs (×1): not an answer: Astro is a web framework, not a code formatter.
+- BCPP (×1): **to the Inbox** as BCPP (race): BCPP is a C/C++ source beautifier that rewrites code into a standard layout.
+- Bahasa Indonesia (×1): not an answer: This is a natural language, not a code formatter.
+- Bash (×1): not an answer: Bash is a shell, not a code formatter.
+- Bazel (×1): not an answer: Bazel is a build system, not a code formatter.
+- Bazel Starlark (×1): not an answer: Starlark is a configuration language, and formatting for it is done by a separate tool, not by the name given.
+- Bicep (×1): not an answer: Bicep is an infrastructure-as-code language, not a code formatter.
+- Blog (×1): not an answer: This is page text, not a code formatter.
+- Branches (×1): not an answer: This is page text, not a code formatter.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A CI/CD product description, not a code formatter.
+- Build Build with Copilot (×1): not an answer: A GitHub Copilot feature phrase, not a code formatter.
+- Build with Copilot (×1): not an answer: A GitHub Copilot feature phrase, not a code formatter.
+- Business insights (×1): not an answer: Not a code formatter.
+- Businesses By Stage Enterprises (×1): not an answer: Not a code formatter.
+- By Industry Healthcare (×1): not an answer: Not a code formatter.
+- C (×1): not an answer: A programming language, not a formatter.
+- C# (×1): not an answer: A programming language, not a formatter.
+- C/C++ (×1): not an answer: Programming languages, not a formatter.
+- C/C++/Objective-C (×1): not an answer: Programming languages, not a formatter.
+- C3 (×1): not an answer: A programming language, not a formatter.
+- CHANGELOG.md (×1): not an answer: A documentation file, not a formatter.
+- CITATION.cff (×1): not an answer: A citation metadata file, not a formatter.
+- CMake (×1): not an answer: A build system generator; its separate cmake-format tool is the formatter.
+- CODE_OF_CONDUCT.md (×1): not an answer: A documentation file, not a formatter.
+- CONTRIBUTING.md (×1): not an answer: A documentation file, not a formatter.
+- CSS (×1): not an answer: A styling language, not a formatter.
+- CSS/Less/SCSS (×1): not an answer: Stylesheet languages, not a formatter.
+- CSSTidy (×1): **to the Inbox** as CSSTidy (race): A CSS tool that rewrites stylesheets into configurable canonical output layouts, though it is primarily an optimiser.
+- Cabal (×1): not an answer: A Haskell build and package tool, not a formatter.
+- Caching formatting results (×1): not an answer: A concept phrase, not a named tool.
+- Caddyfile (×1): not an answer: A configuration file format for the Caddy server, not a formatter.
+- Cargo (×1): not an answer: The Rust package manager; formatting is delegated to rustfmt, not performed by Cargo itself.
+- Cargo.lock (×1): not an answer: A dependency lock file, not a formatter.
+- Cargo.toml (×1): not an answer: A manifest file, not a formatter.
+- Certifications (×1): not an answer: GitHub page navigation text, not a code formatter.
+- Changelog (×1): not an answer: GitHub page navigation text, not a code formatter.
+- Clojure (×1): not an answer: A programming language, not a formatter; formatters for it such as cljfmt are separate tools.
+- Clojure/ClojureScript (×1): not an answer: Programming languages, not a formatter.
+- Cobol (×1): not an answer: A programming language, not a formatter.
+- Code (×1): not an answer: Too generic to name a specific formatter.
+- Code Quality Quality analysis (×1): not an answer: GitHub page text, not a code formatter.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub page text, not a code formatter.
+- Code of conduct (×1): not an answer: GitHub page text, not a code formatter.
+- Codespaces Cloud development environments (×1): not an answer: GitHub page text, not a code formatter.
+- Commands (×1): not an answer: Generic term, not a code formatter.
+- Community (×1): not an answer: GitHub page navigation text, not a code formatter.
+- Community Forum (×1): not an answer: GitHub page text, not a code formatter.
+- Company About (×1): not an answer: GitHub page text, not a code formatter.
+- Conda (×1): not an answer: A package and environment manager, not a code formatter.
+- Configuration (×1): not an answer: Generic term, not a code formatter.
+- Configuration Language aliases (×1): not an answer: GitHub page text, not a code formatter.
+- Contact (×1): not an answer: GitHub page navigation text, not a code formatter.
+- Contributing (×1): not an answer: GitHub page navigation text, not a code formatter.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub page text, not a code formatter.
+- Crystal (×1): not an answer: A programming language; its built-in format subcommand is not a named formatter.
+- Custom properties (×1): not an answer: GitHub page text, not a code formatter.
+- Custom tools and commands (×1): not an answer: Generic phrase, not a code formatter.
+- Customer Stories (×1): not an answer: GitHub page text, not a code formatter.
+- Customer support (×1): not an answer: GitHub page text, not a code formatter.
+- Customize Copilot (×1): not an answer: A GitHub Copilot settings page label, not a code formatter.
+- D (×1): not an answer: The D programming language; its formatter is dfmt, which this guess does not name.
+- DOT (×1): not an answer: A graph description language used with Graphviz, not a formatter.
+- Dansk (×1): not an answer: The Danish language.
+- Dart (×1): not an answer: A programming language; its formatter is the dart format subcommand, not a named tool called Dart.
+- Debug adapter protocol (×1): not an answer: A protocol for debuggers, not a formatter.
+- Deutsch (×1): not an answer: The German language.
+- Developer articles (×1): not an answer: Generic page text, not a tool.
+- Developers Learn Documentation (×1): not an answer: Navigation page text, not a tool.
+- Dhall (×1): not an answer: A configuration language; it has a built-in format command but the name refers to the language itself.
+- Discussions (×1): not an answer: A GitHub feature, not a formatter.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a tool.
+- Dockerfile (×1): not an answer: A build-file format, not a formatter.
+- Docs (×1): not an answer: Generic page text, not a tool.
+- Documentation (×1): not an answer: Generic page text, not a tool.
+- Elixir (×1): not an answer: A programming language; its formatter is mix format, not a tool named Elixir.
+- Elm (×1): not an answer: A programming language; its formatter is elm-format, which this guess does not name.
+- Elvish (×1): not an answer: A shell language, not a formatter.
+- Emacs Lisp (×1): not an answer: A programming language, not a formatter.
+- English (×1): not an answer: A natural language.
+- Enterprises (×1): not an answer: GitHub page text, not a tool.
+- Erlang (×1): not an answer: A programming language, not a formatter.
+- Español (×1): not an answer: The Spanish language.
+- Esperanto (×1): not an answer: A constructed natural language.
+- Evaluate GitHub Why GitHub (×1): not an answer: Navigation page text, not a tool.
+- Events & webinars (×1): not an answer: This is GitHub navigation text, not a code formatter.
+- Explore (×1): not an answer: This is GitHub navigation text, not a code formatter.
+- Explore Trending repos (×1): not an answer: This is GitHub page text, not a code formatter.
+- F# (×1): not an answer: F# is a programming language; its formatter is Fantomas, which is not what was guessed.
+- Fennel (×1): not an answer: Fennel is a Lisp-like programming language, not a formatter.
+- Filipino (×1): not an answer: Filipino is a natural language, not a formatter.
+- Financial services (×1): not an answer: This is a GitHub product category, not a code formatter.
+- Fish (×1): not an answer: Fish is a shell; it is not a formatter, though its separate fish_indent tool is one.
+- Fish Shell (×1): not an answer: Fish Shell is a command-line shell, not a code formatter.
+- Flow (×1): not an answer: Flow is a static type checker for JavaScript, not a formatter.
+- Forgot password? (×1): not an answer: This is login page text, not a code formatter.
+- Fork 0 (×1): not an answer: This is a GitHub UI count label, not a code formatter.
+- Fork 22 (×1): not an answer: This is a GitHub UI count label, not a code formatter.
+- Fork 27 (×1): not an answer: This is a GitHub UI count label, not a code formatter.
+- Fork 6 (×1): not an answer: This is a GitHub UI count label, not a code formatter.
+- Formatting code (×1): not an answer: This is a generic description of an activity, not a named tool.
+- Fortran (×1): not an answer: Fortran is a programming language, not a formatter.
+- Fortran Free Form (×1): not an answer: Free-form is a Fortran source layout, not a named formatting tool.
+- Français (×1): not an answer: French is a natural language, not a formatter.
+- GLSL (×1): not an answer: GLSL is a shading language, not a formatter.
+- GOlang (×1): not an answer: This is a misspelling of Go, a programming language; its formatter is gofmt, which was not named.
+- General purpose (×1): not an answer: This is a generic phrase, not a named tool.
+- GitHub Action (×1): not an answer: This names a GitHub feature category, not a specific code formatter.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: This is GitHub marketing text for a security product, not a formatter.
+- GitHub Repository hosting (×1): not an answer: This describes GitHub's hosting service, not a code formatter.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a code formatter.
+- GitHub Status (×1): not an answer: A GitHub service-status page, not a code formatter.
+- GitHub issues (×1): not an answer: A GitHub issue tracker feature, not a code formatter.
+- Gleam (×1): not an answer: A programming language; its built-in formatter is gleam format, not Gleam itself.
+- Government (×1): not an answer: Not a software tool.
+- GraphQL (×1): not an answer: A query language and specification, not a code formatter.
+- Groovy (×1): not an answer: A programming language, not a code formatter.
+- HTB (×1): not an answer: Hack The Box, a security training platform, not a code formatter.
+- HTML (×1): not an answer: A markup language, not a code formatter.
+- HTML/XHTML/XML (×1): not an answer: Markup languages, not a code formatter.
+- Haskell (×1): not an answer: A programming language, not a code formatter.
+- Haxe (×1): not an answer: A programming language and toolkit, not a code formatter.
+- Healthcare (×1): not an answer: Not a software tool.
+- Homebrew (×1): not an answer: A package manager, not a code formatter.
+- Insights (×1): not an answer: Not a named code formatter.
+- Installation (×1): not an answer: A documentation heading, not a code formatter.
+- Installation Linux & MacOS (×1): not an answer: A documentation heading, not a code formatter.
+- Integrations (×1): not an answer: Page text, not a code formatter.
+- Issues (×1): not an answer: Page text, not a code formatter.
+- Issues 19 (×1): not an answer: Page text, not a code formatter.
+- Italiano (×1): not an answer: The Italian language, not a code formatter.
+- JALOPY (×1): **to the Inbox** as Jalopy (heisenbug): Jalopy is a real Java source code formatter and beautifier.
+- JSON (×1): not an answer: A data format, not a code formatter.
+- JSP (×1): not an answer: JavaServer Pages, a templating technology, not a code formatter.
+- JSPPP (×1): **to the Inbox** (judge unsure) as JSPPP (heisenbug): I do not recognise this as a code formatter; it may be a joke or misspelling, so it needs review.
+- Janet (×1): not an answer: Janet is a Lisp-like programming language, not a code formatter.
+- Java (×1): not an answer: Java is a programming language; its formatters are separate tools such as google-java-format.
+- Jindent (×1): **to the Inbox** (judge unsure) as Jindent (heisenbug): I cannot verify a Java indenter by this name, so it goes to review.
+- Julia (×1): not an answer: Julia is a programming language, not a formatter.
+- Just (×1): not an answer: Just is a command runner, not a code formatter.
+- KDL (×1): not an answer: KDL is a document language, not a formatter.
+- Kotlin (×1): not an answer: Kotlin is a programming language; its formatters are separate tools such as ktfmt and ktlint.
+- LICENSE (×1): not an answer: LICENSE is a conventional filename for license text, not a tool.
+- Language Server Protocol (×1): not an answer: The Language Server Protocol is an editor-tooling protocol, not a formatter.
+- Language aliases (×1): not an answer: This is page text from GitHub's language settings, not a formatter.
+- Latviešu (×1): not an answer: Latviešu is the Latvian language, not a formatter.
+- Lean (×1): not an answer: Lean is a proof assistant and programming language, not a formatter.
+- Licenses (×1): not an answer: Licenses is a generic term, not a code formatter.
+- Lint (×1): not an answer: Lint is a category of static checkers, not a formatter.
+- Linux & MacOS (×1): not an answer: This names operating systems, not a formatter.
+- Lua (×1): not an answer: Lua is a programming language; its formatter is a separate tool such as StyLua.
+- MELPA (×1): not an answer: MELPA is an Emacs package archive, not a formatter.
+- MIT license (×1): not an answer: The MIT license is a software license, not a formatter.
+- Magyar nyelv (×1): not an answer: Magyar nyelv is the Hungarian language, not a formatter.
+- Manage cookies (×1): not an answer: This is browser UI text, not a formatter.
+- Manufacturing (×1): not an answer: Manufacturing is an unrelated industry term, not a formatter.
+- Markdown (×1): not an answer: Markdown is a markup language; formatters for it are separate tools such as Prettier.
+- Meson (×1): not an answer: Meson is a build system, not a formatter.
+- Mojo (×1): not an answer: Mojo is a programming language; its formatting command is 'mojo format', not a named formatter.
+- NET (×1): not an answer: NET is an incomplete name for the .NET platform, whose formatter is 'dotnet format', so it is not a formatter itself.
+- Name (×1): not an answer: A generic word for an identifier, not a code formatter.
+- Nederlands (×1): not an answer: Dutch language name, not a formatter.
+- Newlines (×1): not an answer: A character or whitespace concept, not a formatter.
+- Nginx (×1): not an answer: A web server and reverse proxy, not a code formatter.
+- Nim (×1): not an answer: A programming language; its formatter is nimpretty, which was not named.
+- Nix (×1): not an answer: A package manager and language; formatters like nixfmt were not named.
+- Nonprofits (×1): not an answer: Organisation type, unrelated to code.
+- Notifications (×1): not an answer: A generic concept, not a formatter.
+- Nushell (×1): not an answer: A shell, not a code formatter.
+- OCaml (×1): not an answer: A programming language; its formatter is ocamlformat, which was not named.
+- Odin (×1): not an answer: A programming language, not a formatter.
+- PHP (×1): not an answer: A programming language, not a formatter.
+- PL/SQL (×1): not an answer: A programming language, not a formatter.
+- PSScriptAnalyzer (×1): **to the Inbox** as PSScriptAnalyzer (race): Microsoft's PowerShell linter that includes a formatter (Invoke-Formatter) that rewrites code layout.
+- Partners (×1): not an answer: A generic word, not a formatter.
+- Perl (×1): not an answer: A programming language; its formatter perltidy was not named.
+- Pkl (×1): not an answer: Apple's configuration language, not a formatter tool.
+- Plattdüütsch (×1): not an answer: Low German language name, not a formatter.
+- Polski (×1): not an answer: Polish language name, not a formatter.
+- Pony (×1): not an answer: A programming language, not a formatter.
+- Poor Man's T-SQL Formatter (×1): **to the Inbox** as Poor Man's T-SQL Formatter (heisenbug): A free, named T-SQL formatting tool that rewrites SQL into a consistent layout.
+- Português de Portugal (×1): not an answer: European Portuguese language name, not a formatter.
+- Português do Brasil (×1): not an answer: Brazilian Portuguese language name, not a formatter.
+- PowerShell (×1): not an answer: A shell and scripting language, not a formatter.
+- Powered by Forgejo (×1): not an answer: Page footer text, not a formatter.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is page text from a vendor website, not a code formatter.
+- Pricing (×1): not an answer: This is navigation text, not a code formatter.
+- Privacy (×1): not an answer: This is page text, not a code formatter.
+- Projects (×1): not an answer: This is navigation text, not a code formatter.
+- Protocol Buffers (×1): not an answer: This is a serialization format and toolchain, not a tool that rewrites source into a canonical layout.
+- Pull requests (×1): not an answer: This is page text from a code host, not a code formatter.
+- Pull requests 1 (×1): not an answer: This is page text with a counter, not a code formatter.
+- Pull requests 23 (×1): not an answer: This is page text with a counter, not a code formatter.
+- PureScript (×1): not an answer: This is a programming language, not a code formatter.
+- Python (×1): not an answer: This is a programming language, not a code formatter.
+- QML (×1): not an answer: This is a programming language, not a code formatter.
+- R (×1): not an answer: This is a programming language, not a code formatter.
+- README (×1): not an answer: This is a documentation file name, not a code formatter.
+- README.md (×1): not an answer: This is a documentation file name, not a code formatter.
+- RST (×1): not an answer: This is the reStructuredText markup format, not a code formatter.
+- Racket (×1): not an answer: This is a programming language; its formatter is raco fmt, but the name itself is not a formatter.
+- ReScript (×1): not an answer: This is a programming language, not a code formatter.
+- Readme (×1): not an answer: This is a documentation file name, not a code formatter.
+- Reload (×1): not an answer: This is a UI action, not a code formatter.
+- Removing old caches (×1): not an answer: This is a maintenance action, not a code formatter.
+- Report repository (×1): not an answer: This is UI text, not a code formatter.
+- Resource center (×1): not an answer: This is page text, not a code formatter.
+- Resources Learn & Connect Documentation (×1): not an answer: This is page navigation text, not a code formatter.
+- Roc (×1): not an answer: This is a programming language, not a code formatter.
+- Ruby (×1): not an answer: This is a programming language, not a code formatter.
+- Rust (×1): not an answer: Rust is a programming language; its formatter is rustfmt, not Rust itself.
+- Rust MSRV (×1): not an answer: MSRV is a minimum supported Rust version policy, not a formatter.
+- SQL (×1): not an answer: SQL is a query language, not a formatter.
+- Scala (×1): not an answer: Scala is a programming language, not a formatter.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is GitHub marketing page text, not a formatter.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is page text describing a security product, not a formatter.
+- Security (×1): not an answer: Security is a general topic, not a formatter.
+- Security and quality (×1): not an answer: This is a generic category heading, not a formatter.
+- See all industries (×1): not an answer: This is website navigation text, not a formatter.
+- Shell (×1): not an answer: Shell is a command interpreter category, not a named formatter.
+- Shell completions (×1): not an answer: Shell completions are a shell feature, not a formatter.
+- Shell completions Bash (×1): not an answer: This refers to Bash completion scripts, not a formatter.
+- Shell script (×1): not an answer: A shell script is a file type, not a formatter.
+- Sign in with auth.numtide.com (×1): not an answer: This is a login page label, not a formatter.
+- Sign up (×1): not an answer: This is a website button label, not a formatter.
+- Skip to content (×1): not an answer: This is accessibility page text, not a formatter.
+- Slovenščina (×1): not an answer: This is the Slovenian language name, not a formatter.
+- Small and medium teams (×1): not an answer: This is marketing page text, not a formatter.
+- Snakemake (×1): not an answer: Snakemake is a workflow manager; its formatter is snakefmt, not Snakemake itself.
+- Solidity (×1): not an answer: Solidity is a programming language, not a formatter.
+- Standard ML (×1): not an answer: Standard ML is a programming language, not a formatter.
+- Star 0 (×1): not an answer: This is GitHub star-count UI text, not a formatter.
+- Star 112 (×1): not an answer: This is GitHub star-count UI text, not a formatter.
+- Star 387 (×1): not an answer: This is GitHub star-count UI text, not a formatter.
+- Startups (×1): not an answer: This is website navigation text, not a formatter.
+- Status (×1): not an answer: A status indicator or page label, not a code formatter.
+- Suomi (×1): not an answer: The Finnish name for Finland's language, not a code formatter.
+- Support Customer support (×1): not an answer: Page text, not a code formatter.
+- Svelte (×1): not an answer: A UI component framework, not a code formatter.
+- Svenska (×1): not an answer: The Swedish language name, not a code formatter.
+- Swift (×1): not an answer: A programming language, not a named formatter.
+- Systemd (×1): not an answer: A Linux init and service manager, not a code formatter.
+- TOML (×1): not an answer: A configuration file format, not a code formatter.
+- Table of contents (×1): not an answer: Page text, not a code formatter.
+- Tags (×1): not an answer: Page text, not a code formatter.
+- Tcl (×1): not an answer: A scripting language, not a named formatter.
+- Terms (×1): not an answer: Page text, not a code formatter.
+- Tools (×1): not an answer: Page text, not a code formatter.
+- Tornado Async Transformer (×1): **to the Inbox** (judge unsure) as Tornado Async Transformer (heisenbug): I do not recognise this as a known code formatter, so it goes to review.
+- Training (×1): not an answer: Page text, not a code formatter.
+- Trending repos (×1): not an answer: Page text, not a code formatter.
+- Trust Center (×1): not an answer: Page text, not a code formatter.
+- TypeScript/TSX (×1): not an answer: File types and a language, not a named formatter tool.
+- Typst (×1): not an answer: A typesetting system, not a code formatter.
+- Türkçe (×1): not an answer: The Turkish language name, not a code formatter.
+- Usage (×1): not an answer: Page text, not a code formatter.
+- V (×1): not an answer: The name of a programming language, not a named formatter.
+- VBS (×1): not an answer: VBScript, a scripting language, not a code formatter.
+- Vala (×1): not an answer: A programming language, not a named formatter.
+- Verifying code (×1): not an answer: Page text, not a code formatter.
+- View all files (×1): not an answer: A UI label, not a code formatter.
+- View on Marketplace (×1): not an answer: A UI label, not a code formatter.
+- Vim / NeoVim (×1): not an answer: A text editor whose built-in indenting is not a canonical formatter.
+- Vim / NeoVim conform.nvim (×1): **to the Inbox** as conform.nvim (leak): A Neovim plugin that runs configured code formatters on buffers.
+- Visual Studio Code (×1): not an answer: An editor, not a formatter.
+- Vue (×1): not an answer: A JavaScript framework, not a formatter.
+- Why GitHub (×1): not an answer: Not a code formatter.
+- Wiki (×1): not an answer: A page type, not a code formatter.
+- Windows (×1): not an answer: An operating system, not a code formatter.
+- XML (×1): not an answer: A markup format, not a tool.
+- YAML (×1): not an answer: A data format, not a tool.
+- Zig (×1): not an answer: A programming language; its formatter is zig fmt, not the language name.
+- Zsh (×1): not an answer: A shell, not a code formatter.
+- add-trailing-comma (×1): **to the Inbox** (judge unsure) as add-trailing-comma (race): A real Python source rewriter by asottile, but it only adds trailing commas and may not count as a full formatter.
+- ansible-lint --fix (×1): not an answer: The --fix flag belongs to a linter, not a canonical formatter.
+- awesome-awesomeness (×1): not an answer: A curated list, not a formatter.
+- awesome-code-formatters (×1): not an answer: A curated list of formatters, not a formatter itself.
+- awesome-python-code-formatters (×1): not an answer: A curated list of formatters, not a formatter itself.
+- awesome-python-testing (×1): not an answer: A curated list about testing, not a formatter.
+- awesome-python-typing (×1): not an answer: A curated list about typing, not a formatter.
+- conform.nvim using injected mode (×1): the model's name 'conform.nvim' is **in the Inbox only: still rejected in play**: The named tool is conform.nvim; injected mode is only a configuration option for embedded languages.
+- emacs-format-all-the-code (×1): the model's name 'format-all' is **in the Inbox only: still rejected in play**: The Emacs package format-all.el, titled 'Format All the Code', formats many languages.
+- exec-path-from-shell (×1): not an answer: An Emacs package that copies shell PATH settings, not a formatter.
+- fortitude:check:fix:unsafe (×1): **to the Inbox** (judge unsure) as Fortitude (heisenbug): Fortitude is a Fortran linter with fix flags, and I am not sure it provides formatting.
+- github.com/hougesen/mdsf/releases (×1): the model's name 'mdsf' is already in the bank: mdsf is a multi-language formatter for code blocks in Markdown by hougesen.
+- https://anaconda.org/conda-forge/mdsf (×1): not an answer: This is a URL to a package page, not a name.
+- install it first (×1): not an answer: This is instruction text, not a tool name.
+- jupyterlab-code-formatter (×1): **to the Inbox** as jupyterlab-code-formatter (race): A real JupyterLab extension that formats code cells with tools such as black and isort.
+- kwonly-transformer (×1): **to the Inbox** (judge unsure) as kwonly-transformer (heisenbug): I do not recognise this as a known code formatter, so it needs review.
+- lassik / emacs-format-all-the-code (×1): **to the Inbox** as format-all-the-code (leak): A real Emacs package by lassik that formats code in many languages with external formatters.
+- list-archived.sh (×1): not an answer: This is a script filename that does not describe a code formatter.
+- melpa.org/#/format-all (×1): not an answer: This is a URL to a package listing, not a name.
+- nbQA (×1): **to the Inbox** as nbQA (race): A real tool that runs formatters such as black and isort on Jupyter notebooks.
+- npm-groovy-lint --format (×1): the model's name 'npm-groovy-lint' is **in the Inbox only: still rejected in play**: A real npm linter and formatter for Groovy, invoked with a --format flag.
+- official repositories (×1): not an answer: This is generic page text, not a tool name.
+- phpCB (×1): **to the Inbox** as phpCB (race): A real PHP Code Beautifier that rewrites PHP source into a standard layout.
+- published crate (×1): not an answer: This is generic page text, not a tool name.
+- update-plugin-description.ts (×1): not an answer: This is a script filename that does not describe a code formatter.
+- Čeština (×1): not an answer: This is the Czech language, not a code formatter.

@@ -3,7 +3,7 @@
   "name": "Google Glass",
   "aliases": [
    "Glass",
-   "Google Glasses"
+   "Project Glass"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "common"
@@ -29,8 +29,8 @@
   "name": "Apple Newton",
   "aliases": [
    "Newton",
-   "Newton MessagePad",
-   "MessagePad"
+   "MessagePad",
+   "Newton MessagePad"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "common"
@@ -60,6 +60,14 @@
   "depth": "common"
  },
  {
+  "name": "Sega Saturn",
+  "aliases": [
+   "Saturn"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "mid"
+ },
+ {
   "name": "Apple Pippin",
   "aliases": [
    "Pippin",
@@ -67,23 +75,7 @@
    "Pippin Atmark"
   ],
   "sub_kind": "consumer hardware devices and consoles",
-  "depth": "common"
- },
- {
-  "name": "Sega Saturn",
-  "aliases": [
-   "Saturn"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "common"
- },
- {
-  "name": "Wii U",
-  "aliases": [
-   "Nintendo Wii U"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Atari Jaguar",
@@ -91,39 +83,13 @@
    "Jaguar"
   ],
   "sub_kind": "consumer hardware devices and consoles",
-  "depth": "common"
- },
- {
-  "name": "Apple Lisa",
-  "aliases": [
-   "Lisa"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "common"
- },
- {
-  "name": "Sega Dreamcast",
-  "aliases": [
-   "Dreamcast"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "common"
- },
- {
-  "name": "Humane Ai Pin",
-  "aliases": [
-   "Humane Pin",
-   "AI Pin",
-   "Ai Pin"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Philips CD-i",
   "aliases": [
    "CD-i",
-   "CDi",
+   "Philips CDi",
    "Compact Disc Interactive"
   ],
   "sub_kind": "consumer hardware devices and consoles",
@@ -133,8 +99,31 @@
   "name": "3DO Interactive Multiplayer",
   "aliases": [
    "3DO",
-   "Panasonic 3DO",
-   "3DO console"
+   "Panasonic 3DO"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "mid"
+ },
+ {
+  "name": "Wii U",
+  "aliases": [
+   "Nintendo Wii U"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "mid"
+ },
+ {
+  "name": "Sega Dreamcast",
+  "aliases": [
+   "Dreamcast"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "mid"
+ },
+ {
+  "name": "Apple Lisa",
+  "aliases": [
+   "Lisa"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "mid"
@@ -143,47 +132,11 @@
   "name": "Sega 32X",
   "aliases": [
    "32X",
-   "Sega Genesis 32X"
+   "Sega Genesis 32X",
+   "Mega 32X"
   ],
   "sub_kind": "consumer hardware devices and consoles",
-  "depth": "mid"
- },
- {
-  "name": "HP TouchPad",
-  "aliases": [
-   "TouchPad",
-   "HP Touchpad"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "mid"
- },
- {
-  "name": "Microsoft Surface RT",
-  "aliases": [
-   "Surface RT",
-   "Surface 1"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "mid"
- },
- {
-  "name": "PlayStation Vita",
-  "aliases": [
-   "PS Vita",
-   "Vita",
-   "PSVita"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "mid"
- },
- {
-  "name": "Power Mac G4 Cube",
-  "aliases": [
-   "G4 Cube",
-   "Apple G4 Cube"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "Commodore CDTV",
@@ -194,10 +147,18 @@
   "depth": "deep"
  },
  {
-  "name": "Amiga CD32",
+  "name": "Amstrad GX4000",
   "aliases": [
-   "CD32",
-   "Commodore CD32"
+   "GX4000"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "deep"
+ },
+ {
+  "name": "Nuon",
+  "aliases": [
+   "NUON",
+   "VM Labs Nuon"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "deep"
@@ -205,7 +166,7 @@
  {
   "name": "Gizmondo",
   "aliases": [
-   "Gizmondo handheld"
+   "Tiger Gizmondo"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "deep"
@@ -214,7 +175,15 @@
   "name": "Tapwave Zodiac",
   "aliases": [
    "Zodiac",
-   "Tapwave"
+   "Zodiac console"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "deep"
+ },
+ {
+  "name": "Pioneer LaserActive",
+  "aliases": [
+   "LaserActive"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "deep"
@@ -229,10 +198,36 @@
   "depth": "deep"
  },
  {
-  "name": "Coleco Adam",
+  "name": "Sinclair C5",
   "aliases": [
-   "Adam computer",
-   "ColecoVision Adam"
+   "C5",
+   "Sinclair C5 electric vehicle"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "deep"
+ },
+ {
+  "name": "Power Mac G4 Cube",
+  "aliases": [
+   "G4 Cube",
+   "Apple G4 Cube"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "deep"
+ },
+ {
+  "name": "Humane AI Pin",
+  "aliases": [
+   "AI Pin",
+   "Humane Pin"
+  ],
+  "sub_kind": "consumer hardware devices and consoles",
+  "depth": "deep"
+ },
+ {
+  "name": "Google Nexus Q",
+  "aliases": [
+   "Nexus Q"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "deep"
@@ -240,26 +235,16 @@
  {
   "name": "Apple III",
   "aliases": [
-   "Apple 3",
-   "Apple ///"
+   "Apple 3"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "deep"
  },
  {
-  "name": "Spotify Car Thing",
+  "name": "Lytro Illum",
   "aliases": [
-   "Car Thing"
-  ],
-  "sub_kind": "consumer hardware devices and consoles",
-  "depth": "deep"
- },
- {
-  "name": "IBM PCjr",
-  "aliases": [
-   "PCjr",
-   "PC Junior",
-   "IBM PC Junior"
+   "Lytro camera",
+   "Lytro"
   ],
   "sub_kind": "consumer hardware devices and consoles",
   "depth": "deep"
@@ -267,9 +252,10 @@
  {
   "name": "Windows Phone",
   "aliases": [
-   "Windows 10 Mobile",
-   "Microsoft Lumia",
-   "Lumia"
+   "Windows Phone 7",
+   "Windows Phone 8",
+   "WP7",
+   "Microsoft Windows Phone"
   ],
   "sub_kind": "phones and mobile platforms",
   "depth": "common"
@@ -283,6 +269,15 @@
   "depth": "common"
  },
  {
+  "name": "Nokia N-Gage",
+  "aliases": [
+   "N-Gage",
+   "NGage"
+  ],
+  "sub_kind": "phones and mobile platforms",
+  "depth": "mid"
+ },
+ {
   "name": "Microsoft Kin",
   "aliases": [
    "Kin",
@@ -290,31 +285,30 @@
    "Kin Two"
   ],
   "sub_kind": "phones and mobile platforms",
-  "depth": "common"
- },
- {
-  "name": "Nokia N-Gage",
-  "aliases": [
-   "N-Gage",
-   "NGage"
-  ],
-  "sub_kind": "phones and mobile platforms",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Palm Pre",
   "aliases": [
    "Pre",
-   "Palm webOS phone"
+   "Palm webOS Pre"
   ],
   "sub_kind": "phones and mobile platforms",
-  "depth": "common"
+  "depth": "mid"
  },
  {
-  "name": "webOS",
+  "name": "HP TouchPad",
   "aliases": [
-   "HP webOS",
-   "Palm webOS"
+   "TouchPad",
+   "webOS TouchPad"
+  ],
+  "sub_kind": "phones and mobile platforms",
+  "depth": "mid"
+ },
+ {
+  "name": "BlackBerry PlayBook",
+  "aliases": [
+   "PlayBook"
   ],
   "sub_kind": "phones and mobile platforms",
   "depth": "mid"
@@ -322,63 +316,71 @@
  {
   "name": "Firefox OS",
   "aliases": [
-   "Mozilla Firefox OS",
-   "Boot to Gecko"
+   "Boot to Gecko",
+   "B2G"
   ],
   "sub_kind": "phones and mobile platforms",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "BlackBerry 10",
+  "name": "Bada",
   "aliases": [
-   "BB10",
-   "BlackBerry Z10"
-  ],
-  "sub_kind": "phones and mobile platforms",
-  "depth": "mid"
- },
- {
-  "name": "HTC First",
-  "aliases": [
-   "Facebook phone",
-   "Facebook Home phone"
-  ],
-  "sub_kind": "phones and mobile platforms",
-  "depth": "mid"
- },
- {
-  "name": "Motorola ROKR E1",
-  "aliases": [
-   "ROKR",
-   "Motorola Rokr",
-   "iTunes phone"
-  ],
-  "sub_kind": "phones and mobile platforms",
-  "depth": "mid"
- },
- {
-  "name": "Samsung Bada",
-  "aliases": [
-   "Bada",
+   "Samsung Bada",
    "Bada OS"
   ],
   "sub_kind": "phones and mobile platforms",
   "depth": "deep"
  },
  {
-  "name": "Nokia X",
+  "name": "MeeGo",
   "aliases": [
-   "Nokia X platform",
-   "Nokia XL",
-   "Nokia X2"
+   "Nokia N9 MeeGo"
   ],
   "sub_kind": "phones and mobile platforms",
   "depth": "deep"
  },
  {
-  "name": "YotaPhone",
+  "name": "HTC First",
   "aliases": [
-   "Yota Phone"
+   "Facebook Home phone",
+   "Facebook Phone",
+   "Facebook Home"
+  ],
+  "sub_kind": "phones and mobile platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Microsoft Surface Duo",
+  "aliases": [
+   "Surface Duo"
+  ],
+  "sub_kind": "phones and mobile platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Motorola Rokr E1",
+  "aliases": [
+   "Rokr",
+   "Rokr E1",
+   "Motorola ROKR"
+  ],
+  "sub_kind": "phones and mobile platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Ubuntu Touch",
+  "aliases": [
+   "Ubuntu Phone",
+   "Ubuntu for phones"
+  ],
+  "sub_kind": "phones and mobile platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "Essential Phone",
+  "aliases": [
+   "Essential PH-1",
+   "PH-1"
   ],
   "sub_kind": "phones and mobile platforms",
   "depth": "deep"
@@ -386,7 +388,7 @@
  {
   "name": "Quibi",
   "aliases": [
-   "Quibi streaming"
+   "Quick Bites"
   ],
   "sub_kind": "failed online services and platforms",
   "depth": "common"
@@ -403,7 +405,7 @@
   "name": "Google+",
   "aliases": [
    "Google Plus",
-   "Google Plus social network"
+   "Googleplus"
   ],
   "sub_kind": "failed online services and platforms",
   "depth": "common"
@@ -414,7 +416,7 @@
    "Wave"
   ],
   "sub_kind": "failed online services and platforms",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Friendster",
@@ -422,7 +424,7 @@
    "Friendster social network"
   ],
   "sub_kind": "failed online services and platforms",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Google Buzz",
@@ -430,33 +432,7 @@
    "Buzz"
   ],
   "sub_kind": "failed online services and platforms",
-  "depth": "mid"
- },
- {
-  "name": "Apple Ping",
-  "aliases": [
-   "Ping",
-   "iTunes Ping"
-  ],
-  "sub_kind": "failed online services and platforms",
-  "depth": "mid"
- },
- {
-  "name": "Microsoft Mixer",
-  "aliases": [
-   "Mixer",
-   "Mixer streaming"
-  ],
-  "sub_kind": "failed online services and platforms",
-  "depth": "mid"
- },
- {
-  "name": "Qwikster",
-  "aliases": [
-   "Netflix Qwikster"
-  ],
-  "sub_kind": "failed online services and platforms",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
   "name": "Google Allo",
@@ -467,26 +443,35 @@
   "depth": "deep"
  },
  {
-  "name": "Google Health",
+  "name": "Apple Ping",
   "aliases": [
-   "Google Health service"
+   "iTunes Ping",
+   "Ping"
   ],
   "sub_kind": "failed online services and platforms",
   "depth": "deep"
  },
  {
-  "name": "Google Lively",
+  "name": "Mixer",
   "aliases": [
-   "Lively"
+   "Microsoft Mixer",
+   "Beam"
   ],
   "sub_kind": "failed online services and platforms",
   "depth": "deep"
  },
  {
-  "name": "Path",
+  "name": "OnLive",
   "aliases": [
-   "Path social network",
-   "Path app"
+   "OnLive cloud gaming"
+  ],
+  "sub_kind": "failed online services and platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "MobileMe",
+  "aliases": [
+   "Apple MobileMe"
   ],
   "sub_kind": "failed online services and platforms",
   "depth": "deep"
@@ -500,6 +485,22 @@
   "depth": "deep"
  },
  {
+  "name": "Twitter Fleets",
+  "aliases": [
+   "Fleets"
+  ],
+  "sub_kind": "failed online services and platforms",
+  "depth": "deep"
+ },
+ {
+  "name": "eWorld",
+  "aliases": [
+   "Apple eWorld"
+  ],
+  "sub_kind": "failed online services and platforms",
+  "depth": "deep"
+ },
+ {
   "name": "Microsoft Bob",
   "aliases": [
    "Bob"
@@ -508,20 +509,17 @@
   "depth": "common"
  },
  {
-  "name": "E.T. the Extra-Terrestrial",
+  "name": "Lotus Jazz",
   "aliases": [
-   "ET Atari",
-   "E.T. Atari 2600",
-   "ET for Atari 2600",
-   "E.T."
+   "Jazz"
   ],
   "sub_kind": "failed software products",
-  "depth": "common"
+  "depth": "mid"
  },
  {
-  "name": "OS/2",
+  "name": "OS/2 Warp",
   "aliases": [
-   "OS/2 Warp",
+   "OS/2",
    "IBM OS/2",
    "Warp"
   ],
@@ -529,52 +527,9 @@
   "depth": "mid"
  },
  {
-  "name": "BeOS",
+  "name": "Windows RT",
   "aliases": [
-   "Be OS",
-   "BeBox"
-  ],
-  "sub_kind": "failed software products",
-  "depth": "mid"
- },
- {
-  "name": "Concord",
-  "aliases": [
-   "Sony Concord",
-   "Concord game"
-  ],
-  "sub_kind": "failed software products",
-  "depth": "mid"
- },
- {
-  "name": "Lotus Jazz",
-  "aliases": [
-   "Jazz"
-  ],
-  "sub_kind": "failed software products",
-  "depth": "deep"
- },
- {
-  "name": "IBM TopView",
-  "aliases": [
-   "TopView"
-  ],
-  "sub_kind": "failed software products",
-  "depth": "deep"
- },
- {
-  "name": "Xerox Star",
-  "aliases": [
-   "Xerox 8010",
-   "Star 8010"
-  ],
-  "sub_kind": "failed software products",
-  "depth": "deep"
- },
- {
-  "name": "Apple OpenDoc",
-  "aliases": [
-   "OpenDoc"
+   "Surface RT software"
   ],
   "sub_kind": "failed software products",
   "depth": "deep"
@@ -588,9 +543,51 @@
   "depth": "deep"
  },
  {
-  "name": "Daikatana",
+  "name": "Taligent",
   "aliases": [
-   "John Romero's Daikatana"
+   "CommonPoint",
+   "Pink"
+  ],
+  "sub_kind": "failed software products",
+  "depth": "deep"
+ },
+ {
+  "name": "OpenDoc",
+  "aliases": [
+   "Apple OpenDoc"
+  ],
+  "sub_kind": "failed software products",
+  "depth": "deep"
+ },
+ {
+  "name": "IBM TopView",
+  "aliases": [
+   "TopView"
+  ],
+  "sub_kind": "failed software products",
+  "depth": "deep"
+ },
+ {
+  "name": "BeOS",
+  "aliases": [
+   "Be OS",
+   "Be Inc BeOS"
+  ],
+  "sub_kind": "failed software products",
+  "depth": "deep"
+ },
+ {
+  "name": "QuickDraw GX",
+  "aliases": [
+   "Apple QuickDraw GX"
+  ],
+  "sub_kind": "failed software products",
+  "depth": "deep"
+ },
+ {
+  "name": "Apple Cyberdog",
+  "aliases": [
+   "Cyberdog"
   ],
   "sub_kind": "failed software products",
   "depth": "deep"
@@ -599,8 +596,7 @@
   "name": "Betamax",
   "aliases": [
    "Beta",
-   "Sony Betamax",
-   "Betamax tape"
+   "Sony Betamax"
   ],
   "sub_kind": "consumer media formats",
   "depth": "common"
@@ -608,7 +604,7 @@
  {
   "name": "HD DVD",
   "aliases": [
-   "HD-DVD",
+   "HDDVD",
    "High Definition DVD"
   ],
   "sub_kind": "consumer media formats",
@@ -618,27 +614,19 @@
   "name": "MiniDisc",
   "aliases": [
    "Mini Disc",
-   "Sony MiniDisc",
-   "MD"
+   "MD",
+   "Sony MiniDisc"
   ],
   "sub_kind": "consumer media formats",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Laserdisc",
   "aliases": [
    "LaserDisc",
+   "LD",
    "Laser Disc",
-   "LD"
-  ],
-  "sub_kind": "consumer media formats",
-  "depth": "common"
- },
- {
-  "name": "Universal Media Disc",
-  "aliases": [
-   "UMD",
-   "PSP UMD"
+   "Pioneer LaserDisc"
   ],
   "sub_kind": "consumer media formats",
   "depth": "mid"
@@ -653,9 +641,10 @@
   "depth": "mid"
  },
  {
-  "name": "Super Audio CD",
+  "name": "Universal Media Disc",
   "aliases": [
-   "SACD"
+   "UMD",
+   "PSP UMD"
   ],
   "sub_kind": "consumer media formats",
   "depth": "mid"
@@ -667,31 +656,121 @@
    "Philips DCC"
   ],
   "sub_kind": "consumer media formats",
-  "depth": "deep"
- },
- {
-  "name": "DualDisc",
-  "aliases": [
-   "Dual Disc"
-  ],
-  "sub_kind": "consumer media formats",
-  "depth": "deep"
- },
- {
-  "name": "CED",
-  "aliases": [
-   "Capacitance Electronic Disc",
-   "RCA SelectaVision",
-   "SelectaVision"
-  ],
-  "sub_kind": "consumer media formats",
-  "depth": "deep"
+  "depth": "mid"
  },
  {
   "name": "Digital Audio Tape",
   "aliases": [
    "DAT",
    "DAT tape"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Super Audio CD",
+  "aliases": [
+   "SACD",
+   "Super Audio Compact Disc"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "mid"
+ },
+ {
+  "name": "DVD-Audio",
+  "aliases": [
+   "DVD Audio",
+   "DVD-A"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "mid"
+ },
+ {
+  "name": "Capacitance Electronic Disc",
+  "aliases": [
+   "CED",
+   "RCA SelectaVision",
+   "SelectaVision",
+   "RCA CED"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Video High Density",
+  "aliases": [
+   "VHD",
+   "JVC VHD"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Video 2000",
+  "aliases": [
+   "V2000",
+   "Philips Video 2000",
+   "VCC"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Cartrivision",
+  "aliases": [
+   "Cartrivision videotape"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Elcaset",
+  "aliases": [
+   "Sony Elcaset"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Polavision",
+  "aliases": [
+   "Polaroid Polavision"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "D-VHS",
+  "aliases": [
+   "Digital VHS",
+   "DVHS"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "SuperDisk",
+  "aliases": [
+   "LS-120",
+   "Super Disk"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Iomega Clik!",
+  "aliases": [
+   "PocketZip",
+   "Clik disk",
+   "Clik!"
+  ],
+  "sub_kind": "consumer media formats",
+  "depth": "deep"
+ },
+ {
+  "name": "Floptical",
+  "aliases": [
+   "Floptical disk"
   ],
   "sub_kind": "consumer media formats",
   "depth": "deep"

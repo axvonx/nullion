@@ -255,3 +255,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:58 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (24): David DiFrancesco, Eric Veach, Jim Arvo, Arthur Appel, Wolfgang Straßer, Kenneth Torrance, Gary Hodgman, Paul Heckbert, Paul de Casteljau, Gerald Farin, Charles Loop, Tony DeRose, Richard Riesenfeld, Malcolm Sabin, Larry Gritz, Brian Karis, Inigo Quilez, Chris Hecker, Lillian Schwartz, Vera Molnár, Frieder Nake, Georg Nees, Larry Cuba, Yoichiro Kawaguchi.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/graphics-pioneer.md: 0.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).

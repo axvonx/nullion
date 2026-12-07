@@ -1192,3 +1192,6 @@ id: unix-daemon · domain: os-systems · status: approved
 ## Bit Flip
 - endlessh
   note: Endlessh (Chris Wellons, 2019) is an SSH tarpit that sends an endless, randomly generated SSH banner very slowly, a line every 10 seconds by default, trapping automated SSH scanners for hours or days.
+
+## Inbox
+- biod | biod [ 3 ] (suggested: race)

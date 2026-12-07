@@ -1,0 +1,170 @@
+# Missed-guess triage: physics-engine.md (2026-12-06)
+
+## physics-engine · Name a physics engine
+
+- AGX Multiphysics (×1): **to the Inbox** as AGX Multiphysics (race): Algoryx's commercial multibody and contact simulation engine, formerly AGX Dynamics.
+- AGX Multiphysics by Algoryx Simulation AB (×1): the model's name 'AGX Multiphysics' is **in the Inbox only: still rejected in play**: Algoryx's commercial multibody and contact simulation engine, formerly AGX Dynamics.
+- About (×1): not an answer: A website navigation link, not a physics engine.
+- Actions (×1): not an answer: A generic UI or CI term, not a physics engine.
+- Advanced Simulation Library (×1): not an answer: A parallel numerical and HPC library, not a physics engine.
+- Ageia (×1): the model's name 'Ageia PhysX' is already in the bank: Ageia developed the PhysX physics engine, later acquired by Nvidia.
+- Algodoo (×1): not an answer: A 2D physics sandbox application, not an engine or library.
+- Algodoo by Algoryx Simulation AB (×1): not an answer: A 2D physics sandbox application, not an engine or library.
+- Algoryx Simulation AB (×1): not an answer: A company, not a physics engine.
+- BeamZ (×1): not an answer: No known physics engine by this name.
+- Blog (×1): not an answer: A website section, not a physics engine.
+- Box2D [ 7 ] (×1): the model's name 'Box2D' is already in the bank: A widely used open-source 2D rigid-body physics engine by Erin Catto.
+- Box3D [ 8 ] (×1): the model's name 'Box3D' is already in the bank: Erin Catto's 3D rigid-body physics engine, successor to Box2D.
+- Brownian motion (×1): not an answer: A physical phenomenon, not a simulation engine.
+- Bullet [ 9 ] (×1): the model's name 'Bullet Physics' is already in the bank: A widely used open-source physics engine for 3D rigid and soft bodies.
+- Cell microprocessor (×1): not an answer: A hardware processor, not a physics engine.
+- Chaos by Epic Games (×1): the model's name 'Chaos' is already in the bank: Epic Games' physics and destruction engine built into Unreal Engine.
+- Chipmunk physics engine (×1): the model's name 'Chipmunk Physics' is already in the bank: Scott Lembcke's open-source 2D rigid-body physics library, Chipmunk2D.
+- Chipmunk physics engine [ 10 ] (×1): the model's name 'Chipmunk Physics' is already in the bank: Scott Lembcke's open-source 2D rigid-body physics library, Chipmunk2D.
+- Close to Metal (×1): not an answer: AMD's low-level GPU API, not a physics engine.
+- Code (×1): not an answer: A generic term, not a physics engine.
+- Collision detection (×1): not an answer: A technique within physics simulation, not a named engine.
+- Compute Unified Device Architecture (×1): not an answer: Nvidia's GPU computing platform, not a physics engine.
+- Contact (×1): not an answer: A generic term, not a physics engine.
+- Criterion Software (×1): not an answer: A game middleware company, not a physics engine.
+- CryPhysics by CryTek (×1): **to the Inbox** as CryPhysics (race): CryEngine's built-in physics engine, a real named engine, though obscure outside CryEngine circles.
+- CryTek (×1): not an answer: A game studio, not a physics engine.
+- Docs (×1): not an answer: A generic word for documentation, not an engine.
+- Dynamical simulation (×1): not an answer: A general concept, not a named library or engine.
+- Dynamical system simulation (×1): not an answer: A general concept, not a named library or engine.
+- EMpy (×1): not an answer: An electromagnetics modelling library, not a rigid- or soft-body physics engine.
+- Epic Games (×1): not an answer: A company, not a physics engine.
+- Featherstone's algorithm (×1): not an answer: An algorithm for multibody dynamics, not a named engine or library.
+- Finite Element Analysis (×1): not an answer: A numerical method, not a named engine.
+- Free / open source (×1): not an answer: A licensing description, not an engine.
+- Game engine (×1): not an answer: A generic category, not a named physics engine.
+- Game physics (×1): not an answer: A generic topic, not a named engine.
+- GeForce 8 series (×1): not an answer: A GPU product line, not a physics engine.
+- General-purpose computing on graphics processing units (×1): not an answer: A computing paradigm, not a physics engine.
+- Gravity (×1): not an answer: A physical force, not a named simulation library.
+- Gravity and collision detection (×1): not an answer: A description of physics features, not a named engine.
+- Ipion Virtual Physics (×1): **to the Inbox** as Ipion Virtual Physics (race): A historical commercial game physics SDK from Ipion, rarely recalled today.
+- Jolt Physics [ 11 ] (×1): the model's name 'Jolt Physics' is already in the bank: A real open-source rigid-body physics engine by Jorrit Rouwe, used in several recent games.
+- Learn how and when to remove this message (×1): not an answer: A Wikipedia maintenance notice, not an engine.
+- Linear complementarity problem (×1): not an answer: A mathematical problem class, not a named engine.
+- MathEngine (×1): **to the Inbox** as MathEngine (race): The MathEngine physics SDK from MathEngine plc, a real historical rigid-body engine.
+- MathEngine Karma (×1): the model's name 'Karma' is already in the bank: Karma was a real physics engine built on MathEngine technology, used in games and film.
+- Name (×1): not an answer: A placeholder word, not an engine.
+- NaturalMotion (×1): not an answer: A company, though its Karma engine is a physics engine.
+- Newton Game Dynamics [ 12 ] (×1): the model's name 'Newton Game Dynamics' is already in the bank: A real open-source physics engine by Julio Jerez, historically used in games.
+- Next Limit Technologies (×1): not an answer: A software company (RealFlow, Maxwell), not a named physics engine or simulation library.
+- NovodeX Physics (×1): the model's name 'NovodeX' is already in the bank: NovodeX was the original company and name of the PhysX physics engine.
+- NovodeX physics (×1): the model's name 'NovodeX' is already in the bank: NovodeX was the original company and name of the PhysX physics engine.
+- Optics (×1): not an answer: A branch of physics, not a named simulation engine.
+- Particle system (×1): not an answer: A generic technique, not a named library or engine.
+- Phun (×1): **to the Inbox** as Phun (heisenbug): Phun is a named 2D physics sandbox and rigid-body simulator by Archimedes Software.
+- Physically based animation (×1): not an answer: A general animation technique, not a named engine.
+- Physics Engines List (×1): not an answer: A list of engines, not a single named engine.
+- Physics engine (×1): not an answer: The generic category itself, not a named instance.
+- Physics engines (×1): not an answer: The generic category itself, not a named instance.
+- Physics for Game Developers (×1): not an answer: A book by David Bourg, not a simulation library or engine.
+- Physics processing unit (×1): not an answer: A hardware category, not a named simulation library or engine.
+- Pricing (×1): not an answer: Not a computing term for a physics engine.
+- Privacy (×1): not an answer: Not a physics engine.
+- Procedural animation (×1): not an answer: A generic animation technique, not a named engine.
+- Proprietary (×1): not an answer: A licensing adjective, not a named engine.
+- Psi4 (×1): not an answer: A quantum chemistry package, not a physics simulation engine.
+- QMsolve (×1): not an answer: A quantum mechanics solver, not a rigid-body or soft-body engine.
+- Qubi (×1): not an answer: Not a recognised physics engine.
+- RFactor 2 (×1): not an answer: A racing simulation game, not a physics library or engine.
+- RMG-Py (×1): not an answer: A chemical reaction mechanism generator, not a physics engine.
+- Ragdoll physics (×1): not an answer: A technique, not a named engine.
+- Reactor (×1): not an answer: Too ambiguous to identify a specific named physics engine.
+- Readme (×1): not an answer: A documentation file, not a physics engine.
+- Related topics (×1): not an answer: A wiki navigation heading, not a physics engine.
+- Reload (×1): not an answer: Not a physics engine; it's a game-related term.
+- Rigid body dynamics (×1): not an answer: A general concept, not a named library or engine.
+- Rockstar Advanced Game Engine (×1): not an answer: A general game engine, not a named physics engine.
+- Rubikon by Valve Corporation (×1): not an answer: No known physics engine by this name.
+- Rust (×1): not an answer: A programming language, not a physics engine.
+- Scivra (×1): not an answer: Unable to verify it as a named physics engine.
+- Second Life (×1): not an answer: A virtual world platform, not a physics engine.
+- Siconos (×1): **to the Inbox** as Siconos (race): Open-source library for simulating nonsmooth dynamical systems and rigid-body contact, cited in papers.
+- Soft body dynamics (×1): not an answer: A general concept, not a named library or engine.
+- Soft-body dynamics (×1): not an answer: A general concept, not a named library or engine.
+- Sound (×1): not an answer: Not a physics engine.
+- Source (×1): not an answer: Ambiguous; refers to a game engine, not a physics engine.
+- Source Engine (×1): not an answer: A game engine by Valve, not a named physics engine.
+- Star Wars (×1): not an answer: A franchise, not a physics engine.
+- Status (×1): not an answer: Not a physics engine.
+- Sweep and prune (×1): not an answer: A broad-phase collision algorithm, not a named engine.
+- Tags (×1): not an answer: Not a physics engine.
+- Terms (×1): not an answer: Not a physics engine.
+- This list may not reflect recent changes (×1): not an answer: Not a physics engine.
+- Tire model (×1): not an answer: A vehicle dynamics concept, not a named engine.
+- Tokamak Physics (×1): the model's name 'Tokamak Physics Engine' is already in the bank: Real rigid-body physics engine by David Lam.
+- Tokamak Physics [ 19 ] (×1): the model's name 'Tokamak Physics Engine' is already in the bank: Real rigid-body physics engine by David Lam; the bracketed footnote is stray text.
+- Unigine (×1): not an answer: A general game engine, not a named physics engine.
+- Unreal Engine 2 (×1): not an answer: A game engine, not a named physics engine.
+- Unreal Engine 3 (×1): not an answer: A game engine, not a named physics engine.
+- Valve Corporation (×1): not an answer: A game company, not a physics engine.
+- VisSim (×1): not an answer: A block-diagram control-systems simulator, not a rigid- or soft-body physics engine.
+- artiq (×1): not an answer: A physics experiment control system for trapped-ion labs, not a physics simulation engine.
+- astrophysics (×1): not an answer: A generic field of study, not a named engine.
+- astropy (×1): not an answer: An astronomy Python library, not a rigid-body or soft-body engine.
+- awesome-list (×1): not an answer: A generic name for curated link lists, not a physics engine.
+- awesome-physics (×1): not an answer: A curated list of physics resources, not a simulation engine.
+- burnman (×1): not an answer: A geophysical thermodynamics toolkit, not a rigid- or soft-body engine.
+- cantera (×1): not an answer: A chemical kinetics and thermodynamics toolkit, not a mechanical physics engine.
+- em (×1): not an answer: Too ambiguous to name a specific physics engine.
+- euclider (×1): not an answer: No known physics engine by this name.
+- flavio (×1): not an answer: A particle-physics phenomenology library, not a rigid- or soft-body engine.
+- fluids (×1): not an answer: A generic term, not a named simulation engine.
+- gala (×1): not an answer: A galactic dynamics Python package, not a rigid- or soft-body engine.
+- galpy (×1): not an answer: A galactic dynamics library, not a rigid- or soft-body engine.
+- geophysics (×1): not an answer: A generic field of study, not a named engine.
+- gprMax (×1): not an answer: An electromagnetic FDTD simulator for ground-penetrating radar, not a rigid- or soft-body engine.
+- hepdata (×1): not an answer: A repository of high-energy physics data, not a simulation engine.
+- id Software (×1): not an answer: A game developer company, not a physics engine.
+- id Tech 4 (×1): not an answer: A general-purpose game engine whose named purpose is not physics simulation.
+- lfm-physics (×1): not an answer: No known physics engine by this name.
+- lightpipes (×1): not an answer: An optical beam propagation library, not a rigid- or soft-body engine.
+- mechanics (×1): not an answer: A generic field of study, not a named engine.
+- meep (×1): not an answer: An electromagnetic FDTD simulator, not a rigid- or soft-body engine.
+- mujoco-py (×1): **to the Inbox** as mujoco-py (leak): Python bindings for the MuJoCo rigid-body physics engine, so a named simulation library.
+- myphysicslab (×1): not an answer: It is an educational physics-simulation site and library, not a rigid-body or soft-body engine.
+- ncollide (×1): not an answer: It is a collision-detection library, not a rigid-body or soft-body simulation engine.
+- newton-dynamics (×1): the model's name 'Newton Game Dynamics' is already in the bank: Newton Game Dynamics is a real open-source rigid-body physics engine.
+- nphysics (×1): **to the Inbox** as nphysics (race): nphysics is a real Rust rigid-body physics engine by Sébastien Crozet.
+- odak (×1): not an answer: It is a Python library for optics and photonics, not a physics engine.
+- openEMS (×1): not an answer: It is an electromagnetic FDTD simulator, not a rigid-body or soft-body engine.
+- openmeeg (×1): not an answer: It is a bioelectromagnetic forward-modelling library, not a physics engine.
+- optics (×1): not an answer: It is a generic word, not a named physics engine.
+- opticspy (×1): not an answer: It is a Python optics library, not a physics engine.
+- physics (×1): not an answer: It is a generic word, not a named physics engine.
+- poppy (×1): not an answer: It is a robotics platform, not a physics engine.
+- pyRT (×1): not an answer: It is not a known physics engine.
+- pycbc (×1): not an answer: It is a gravitational-wave data-analysis toolkit, not a physics engine.
+- pydy (×1): not an answer: It is a multibody-dynamics equation-generation toolkit rather than a rigid-body or soft-body simulation engine.
+- pymunk (×1): **to the Inbox** as Pymunk (leak): Pymunk is a real Python rigid-body physics library wrapping Chipmunk2D.
+- pynbody (×1): not an answer: It is an astrophysics N-body analysis package, not a physics engine.
+- pypdt (×1): not an answer: It is a particle data table library, not a physics engine.
+- pyrocko (×1): not an answer: It is a seismology toolkit, not a physics engine.
+- pysph (×1): not an answer: It is a smoothed-particle hydrodynamics framework for fluids, not a rigid-body or soft-body engine.
+- quantum-physics (×1): not an answer: It is a generic phrase, not a named physics engine.
+- qutip (×1): not an answer: It is a quantum-optics toolbox, not a physics engine.
+- radis (×1): not an answer: It is a spectroscopy package, not a physics engine.
+- rayopt (×1): not an answer: It is an optics ray-tracing tool, not a physics engine.
+- raysect (×1): not an answer: It is a ray-tracing optics framework, not a physics engine.
+- relativity (×1): not an answer: It is a generic word, not a named physics engine.
+- scattpy (×1): not an answer: Not a known physics engine or simulation library.
+- scikit-beam (×1): not an answer: A synchrotron and neutron beam-science toolkit, not a rigid- or soft-body simulator.
+- scikit-hep (×1): not an answer: A high-energy physics data-analysis ecosystem, not a physics engine.
+- scikit-rf (×1): not an answer: An RF and microwave network analysis library, not a physics engine.
+- scikit-spectra (×1): not an answer: Not a known physics engine or simulation library.
+- scuff-em (×1): not an answer: An electromagnetic scattering solver, not a rigid- or soft-body simulator.
+- simpeg (×1): not an answer: A geophysical inversion framework, not a physics engine.
+- space-atlas (×1): not an answer: Not a known physics engine or simulation library.
+- spirit (×1): not an answer: A spin-dynamics simulation code, not a rigid- or soft-body engine.
+- sunpy (×1): not an answer: A solar physics data library, not a physics engine.
+- sw4 (×1): not an answer: A seismic wave propagation code, not a rigid- or soft-body simulator.
+- thermo (×1): not an answer: A chemical thermodynamics library, not a physics engine.
+- thermodynamics (×1): not an answer: A generic science topic, not a named physics engine.
+- thermopy (×1): not an answer: Not a known physics engine; thermodynamics-related at most.
+- wbierbower (×1): not an answer: Appears to be a personal name, not a physics engine.
+- webgl-ripples (×1): not an answer: A WebGL water-ripple visual effect, not a physics engine.

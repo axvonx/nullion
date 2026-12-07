@@ -14,6 +14,7 @@
  "lightmapping": "lightmapping baked lighting computer graphics",
  "volumetric lighting": "volumetric lighting computer graphics rendering",
  "color bleeding": "color bleeding global illumination rendering",
+ "Microfacet model": "microfacet reflectance model rendering",
  "deferred shading": "deferred shading rendering G-buffer",
  "shadow mapping": "shadow mapping computer graphics depth map",
  "parallax mapping": "parallax mapping computer graphics texture",
@@ -28,6 +29,9 @@
  "stipple shading": "stipple shading non-photorealistic rendering",
  "Phong reflection model": "Phong reflection model computer graphics lighting",
  "shadow volume": "shadow volumes real-time rendering",
+ "global illumination": "global illumination rendering",
+ "Ward anisotropic model": "Ward anisotropic reflectance model BRDF",
+ "Hanrahan–Krueger": "Hanrahan-Krueger subsurface scattering model rendering",
  "visibility buffer": "visibility buffer rendering deferred shading",
  "spherical harmonic lighting": "spherical harmonic lighting computer graphics",
  "Minnaert shading": "Minnaert reflectance model shading",
@@ -84,7 +88,6 @@
  "screen-space reflections": "screen-space reflections rendering",
  "reflective shadow maps": "reflective shadow maps global illumination",
  "per-pixel lighting": "per-pixel lighting shading computer graphics",
- "global illumination": "global illumination rendering",
  "ray-traced ambient occlusion": "ray traced ambient occlusion rendering",
  "polynomial texture mapping": "polynomial texture mapping PTM computer graphics",
  "horizon mapping": "horizon mapping bump shadowing computer graphics",
@@ -97,5 +100,6 @@
  "Irregular z-buffer": "irregular z-buffer computer graphics rendering",
  "bidirectional path tracing": "bidirectional path tracing rendering",
  "horizon-based ambient occlusion": "Horizon-based ambient occlusion HBAO rendering",
+ "Hanrahan–Krueger model": "Hanrahan Krueger subsurface scattering model",
  "Lommel-Seeliger": "Lommel-Seeliger reflectance model shading"
 }

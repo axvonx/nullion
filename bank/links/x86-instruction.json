@@ -1,10 +1,21 @@
 {
  "prompt": "https://en.wikipedia.org/wiki/X86_instruction_listings",
  "answers": {
+  "CPUID": "https://en.wikipedia.org/wiki/CPUID",
   "ENDBR32": "https://en.wikipedia.org/wiki/Control-flow_integrity",
   "ENDBR64": "https://en.wikipedia.org/wiki/Control-flow_integrity",
+  "HLT": "https://en.wikipedia.org/wiki/HLT_(x86_instruction)",
+  "INT n": "https://en.wikipedia.org/wiki/INT_(x86_instruction)",
+  "JMP": "https://en.wikipedia.org/wiki/JMP_(x86_instruction)",
+  "LOADALL": "https://en.wikipedia.org/wiki/LOADALL",
+  "MFENCE": "https://en.wikipedia.org/wiki/Memory_barrier",
+  "MOVAPD": "https://en.wikipedia.org/wiki/MOVAPD",
+  "MOVDDUP": "https://en.wikipedia.org/wiki/MOVDDUP",
+  "MOVHPD": "https://en.wikipedia.org/wiki/MOVHPD",
   "NOP": "https://en.wikipedia.org/wiki/NOP_(code)",
+  "PCLMULQDQ": "https://en.wikipedia.org/wiki/CLMUL_instruction_set",
   "POPCNT": "https://en.wikipedia.org/wiki/X86_Bit_manipulation_instruction_set",
-  "RSM": "https://en.wikipedia.org/wiki/System_Management_Mode"
+  "RSM": "https://en.wikipedia.org/wiki/System_Management_Mode",
+  "TEST": "https://en.wikipedia.org/wiki/TEST_(x86_instruction)"
  }
 }

@@ -1,0 +1,369 @@
+# Missed-guess triage: macos-version.md (2026-12-07)
+
+## macos-version · Name a macOS or classic Mac OS version
+
+- Mac OS X 10.0 "Cheetah (×1): already in the bank
+- Mac OS X 10.1 "Puma (×1): already in the bank
+- Mac OS X 10.2 "Jaguar (×1): already in the bank
+- Mac OS X 10.3 "Panther (×1): already in the bank
+- Mac OS X 10.4 " Tiger (×1): already in the bank
+- Mac OS X 10.5 " Leopard (×1): already in the bank
+- Mac OS X 10.6 " Snow Leopard (×1): already in the bank
+- Mac OS X 10.7 " Lion (×1): already in the bank
+- OS X 10.8 " Mountain Lion (×1): already in the bank
+- 32-bit (×1): not an answer: A word size, not a macOS or Mac OS release.
+- 6.0.8L (×1): **to the Inbox** as System 6.0.8L (race): A real localized classic Mac OS release, a version-number alias for System 6.
+- 64-bit (×1): not an answer: A word size, not a release.
+- 68k (×1): not an answer: A processor family, not an OS release.
+- 68k to Power Macintosh transition (×1): not an answer: A hardware transition, not a named release.
+- A/ROSE (×1): not an answer: Apple's real-time OS, not macOS or classic Mac OS.
+- A/UX (×1): not an answer: Apple's separate System V Unix, not a macOS or classic Mac OS release.
+- AASP (×1): **to the Inbox** (judge unsure) as AASP (heisenbug): I do not recognise this as a Mac OS release, so it needs review.
+- ACCESSORIES (×1): not an answer: Desk accessories are software add-ons, not OS releases.
+- AI (×1): not an answer: Not an OS release.
+- AIM alliance Kaleida Labs (×1): not an answer: A computer industry alliance and a company, not an OS release.
+- AIRPODS (×1): not an answer: An Apple accessory, not an OS release.
+- AIX for Apple Network Servers (×1): not an answer: IBM's Unix for Apple servers, not a macOS or Mac OS release.
+- API (×1): not an answer: Not an OS release.
+- ARM (×1): not an answer: A processor architecture, not an OS release.
+- ATSUI (×1): not an answer: A text rendering library, not an OS release.
+- App Store antitrust case (×1): not an answer: A legal case, not an OS release.
+- Apple Account Sign in with Apple (×1): not an answer: An account service, not an OS release.
+- Apple Human Interface Guidelines (×1): not an answer: A design document, not an OS release.
+- Apple Macintosh before System 7 (×1): not an answer: A vague period, not a named release.
+- Apple Public Source License (×1): not an answer: A software license, not an OS release.
+- Apple Push Notification service (×1): not an answer: A notification service, not an OS release.
+- Apple Real-time Operating System Environment (×1): not an answer: The expansion of A/ROSE, a non-Mac OS real-time system.
+- Apple smart glasses (×1): not an answer: A hardware product, not an OS release.
+- At Ease (×1): not an answer: A desktop launcher application for Mac OS, not an OS release.
+- BIOS (×1): not an answer: Firmware standard for PC boot, not a macOS or classic Mac OS release.
+- BSD (×1): not an answer: A Unix family that macOS derives from, not a macOS version.
+- BYTE Magazine September 1986 (×1): not an answer: A magazine issue, not an operating system release.
+- Best Mac Antivirus (×1): not an answer: A security product or article, not a Mac OS version.
+- C++ (×1): not an answer: A programming language.
+- CUPS (×1): not an answer: A printing system, not a Mac OS version.
+- Carnegie Mellon University (×1): not an answer: A university, not an operating system.
+- Click on General (×1): not an answer: Interface instruction text, not an OS version.
+- Click on Software Update (×1): not an answer: Interface instruction text, not an OS version.
+- Comparison of operating systems (×1): not an answer: A article title about operating systems in general, not a specific version.
+- Copyright Notice (×1): not an answer: Page text, not an OS version.
+- Creator Studio Final Cut Pro Compressor (×1): not an answer: An Apple app bundle, not a macOS version.
+- Criticism iOS app approvals (×1): not an answer: Article heading about iOS, not a macOS version.
+- DR-DOS (×1): not an answer: A DOS operating system, not a macOS or classic Mac OS release.
+- Digital Magazine (×1): not an answer: A publication, not an OS version.
+- DiskImageMounter (×1): not an answer: A macOS system component, not a version.
+- Editorial Ethics Policy (×1): not an answer: Page text, not an OS version.
+- Enterprise Objects Framework (×1): not an answer: A developer framework, not a macOS release.
+- Epic Games Supreme Court case (×1): not an answer: A legal case, not an OS version.
+- European Privacy Settings (×1): not an answer: A settings category, not an OS version.
+- External links [ edit ] Official website (×1): not an answer: Page text, not an OS version.
+- Find My (×1): not an answer: An Apple app and service, not a macOS version.
+- Fixed-priority preemptive (×1): not an answer: A scheduling concept, not an OS version.
+- Fixes for Macs that won’t update (×1): not an answer: Page text, not an OS version.
+- Forks from iOS with TV Software 4 (×1): not an answer: Page text about tvOS, which is not a macOS or classic Mac OS version.
+- Forks from tvOS with audioOS 13.4 (×1): not an answer: Describes a fork of tvOS and audioOS, which are excluded Apple OS versions, not a macOS release.
+- GND (×1): not an answer: Ground signal or abbreviation, not a macOS or classic Mac OS release.
+- GS/OS (×1): not an answer: Apple IIGS operating system, an other Apple OS rather than a Mac OS release.
+- GUI (×1): not an answer: Generic term for graphical user interfaces, not a specific Mac OS release.
+- General protection fault (×1): not an answer: Generic error type, not a macOS release.
+- HAL (×1): not an answer: Hardware Abstraction Layer or HAL 9000, not a macOS release.
+- HFS (×1): not an answer: Hierarchical File System, a file system format rather than an OS release.
+- HFS+ (×1): not an answer: Mac OS Extended file system, a file system format rather than an OS release.
+- HOMEPOD (×1): not an answer: HomePod is a device; its software is an excluded Apple OS, not macOS.
+- HP (×1): not an answer: Hewlett-Packard, a company and not a macOS release.
+- HP-UX (×1): not an answer: Hewlett-Packard Unix operating system, not a macOS or classic Mac OS release.
+- Hierarchical File System (×1): not an answer: File system concept, not an OS release.
+- History Architecture Built-in apps Server Software (×1): not an answer: Page text or a heading fragment, not a named macOS release.
+- History Marketing Outline (×1): not an answer: Page text or a heading fragment, not a named macOS release.
+- History of the graphical user interface (×1): not an answer: Article title about GUI history, not a macOS release.
+- How Ventura and Monterey compare (×1): not an answer: Question or page title, not a single named macOS release.
+- How long do Macs and MacBooks last? (×1): not an answer: Question about hardware lifespan, not a macOS release.
+- How to update macOS (×1): not an answer: Instruction phrase, not a named macOS release.
+- IBM (×1): not an answer: Company name, not a macOS release.
+- III (×1): not an answer: Roman numeral alone, not a named macOS release.
+- IMAC (×1): not an answer: iMac is a hardware product, not an OS release.
+- IOS (×1): not an answer: iOS is an excluded Apple OS, not macOS or classic Mac OS.
+- IPAD (×1): not an answer: iPad is a hardware product, and its OS is excluded.
+- IPHONE (×1): not an answer: iPhone is a hardware product, and its OS is excluded.
+- Inter-process communication (×1): not an answer: Generic OS concept, not a macOS release.
+- JSTOR (×1): not an answer: JSTOR is an academic journal archive, not an Apple operating system.
+- Java programming language (×1): not an answer: Java is a programming language, not a macOS or classic Mac OS release.
+- LC (×1): not an answer: LC is a Macintosh hardware model name, not an operating system release.
+- LC II (×1): not an answer: LC II is a Macintosh hardware model, not an operating system release.
+- LLM (×1): not an answer: LLM stands for large language model, which is unrelated to Mac OS.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance template text, not an OS version.
+- Legal issues / labor relations (×1): not an answer: This is a section heading, not an operating system release.
+- Licensing & Eprints (×1): not an answer: This is not an operating system release.
+- Lisa OS (×1): not an answer: Lisa OS is an Apple OS for the Lisa, which the prompt excludes as an other Apple OS.
+- List of Apple II application software (×1): not an answer: This is a list page for Apple II software, not a Mac OS release.
+- List of Apple operating systems (×1): not an answer: This is a list article title, not a single macOS or classic Mac OS release.
+- List of Classic Mac OS software (×1): not an answer: This is a list of software, not an OS release.
+- List of built-in macOS apps (×1): not an answer: This is a list of applications, not an OS release.
+- List of compatible games (×1): not an answer: This is a generic list heading, not an OS release.
+- List of compatible software (×1): not an answer: This is a generic list heading, not an OS release.
+- List of macOS components § Classic (×1): not an answer: This is a section of a component list, not a release.
+- Litigation 2024 US antitrust case (×1): not an answer: This is a legal case, not an operating system release.
+- Live CD (×1): not an answer: A live CD is a boot medium type, not a macOS or Mac OS release.
+- MAC (×1): not an answer: MAC is an abbreviation for Macintosh, not a specific release.
+- MAC PRO (×1): not an answer: Mac Pro is a hardware model, not an operating system release.
+- MACBOOK (×1): not an answer: MacBook is a hardware product line, not an operating system release.
+- MACOS (×1): not an answer: This names the macOS family in general, not a specific release.
+- MACWORLD PODCAST (×1): not an answer: This is a podcast, not an operating system release.
+- MAE (×1): not an answer: MAE (Macintosh Application Environment) is a compatibility layer, not a Mac OS release.
+- MAGAZINE (×1): not an answer: A magazine is not an operating system release.
+- MLS (×1): not an answer: Major League Soccer or a generic acronym, not a macOS release.
+- MMU (×1): not an answer: Memory Management Unit, a hardware component, not an OS.
+- MS-DOS (×1): not an answer: Microsoft's operating system, not an Apple release.
+- Mac OS (×1): **to the Inbox** (judge unsure) as Mac OS (off-by-one): Names the classic Mac OS family rather than a specific release, so a reviewer should decide whether it is accepted.
+- Mac OS X Server version history (×1): not an answer: A page title describing a history, not a named release.
+- Macintosh Application Environment (×1): not an answer: A Unix-hosted compatibility environment, not a Mac OS release.
+- Macintosh Programmer's Workshop (×1): not an answer: MPW, a development environment, not an operating system release.
+- Macintosh System 1 in your browser (×1): not an answer: Web emulator page text, not a release name.
+- Macintosh System 7 in your browser (×1): not an answer: Web emulator page text, not a release name.
+- Macintosh System Software (×1): not an answer: A generic term for the classic system software, not a specific release.
+- Macintosh operating systems (×1): not an answer: A plural category, not a single release.
+- Multilevel feedback queue (×1): not an answer: A CPU scheduling algorithm.
+- Multiprocessing Services (×1): not an answer: A Mac OS API component, not an OS release.
+- Multitasking Cooperative (×1): not an answer: A concept (cooperative multitasking), not a release.
+- NEWSLETTER (×1): not an answer: Not an operating system.
+- OPENSTEP (×1): not an answer: NeXT's operating system, the base of Mac OS X but not itself a macOS release.
+- OS X (×1): **to the Inbox** (judge unsure) as OS X (off-by-one): The marketing name of the 10.8 to 10.11 line, but without a version it may be only a family name, so a reviewer should decide.
+- OS X 10.10 " Yosemite (×1): the model's name 'OS X Yosemite' is already in the bank: OS X 10.10 Yosemite is a real macOS release.
+- OS X 10.11 " El Capitan (×1): the model's name 'OS X El Capitan' is already in the bank: OS X 10.11 El Capitan is a real macOS release.
+- OS X 10.9 " Mavericks (×1): the model's name 'OS X Mavericks' is already in the bank: OS X 10.9 Mavericks is a real macOS release.
+- OS X OS X 10.8 Mountain Lion (×1): the model's name 'OS X Mountain Lion' is already in the bank: OS X 10.8 Mountain Lion is a real macOS release; the duplicated prefix is a typo.
+- OS/2 (×1): not an answer: An IBM and Microsoft operating system, not Apple.
+- Open System Settings (×1): not an answer: A menu item in newer macOS, not a release.
+- PA-RISC (×1): not an answer: An HP processor architecture.
+- PCI (×1): not an answer: A computer bus standard, not an OS.
+- PICT (×1): not an answer: PICT is a graphics metafile format, not an OS release.
+- PMMU (×1): not an answer: PMMU is a paged memory management hardware unit, not an OS release.
+- POSIX (×1): not an answer: POSIX is a portable OS interface standard, not a macOS or classic Mac OS release.
+- Pixelmator Pro Photomator (×1): not an answer: These are image-editing applications, not OS versions.
+- Portable Document Format (×1): not an answer: PDF is a document file format, not an OS release.
+- Power Mac G4 Quicksilver (×1): not an answer: This is a hardware model, not an OS version.
+- Preboot Execution Environment (×1): not an answer: PXE is a network boot standard, not an OS release.
+- Privacy Settings (×1): not an answer: This is generic settings page text, not an OS release.
+- Privacy and Cookie Settings (×1): not an answer: This is web page text, not an OS release.
+- QEMU (×1): not an answer: QEMU is an open-source emulator, not an Apple OS release.
+- RAM (×1): not an answer: RAM is a memory type, not an OS release.
+- ROM (×1): not an answer: ROM is a memory type, not an OS release.
+- Reader Preferences (×1): not an answer: This is generic settings text, not an OS release.
+- SCSI (×1): not an answer: SCSI is a storage interface standard, not an OS release.
+- SE (×1): not an answer: SE refers to a Macintosh hardware model, not an OS version.
+- SECURITY (×1): not an answer: This is a generic word, not an OS release.
+- SIM (×1): not an answer: SIM is a subscriber identity module, not an OS release.
+- SOFTWARE (×1): not an answer: This is a generic word, not an OS release.
+- SOS (×1): not an answer: SOS was an Apple III OS, not a macOS or classic Mac OS release.
+- SPARC (×1): not an answer: SPARC is a CPU architecture from Sun, not an Apple OS.
+- Shazam Entertainment Limited (×1): not an answer: This is a company name, not an OS release.
+- Shell Command-line interface (×1): not an answer: This describes a generic shell concept, not an OS release.
+- Show external content from podigee.com (×1): not an answer: This is web page UI text, not an OS release.
+- Single UNIX Specification (×1): not an answer: This is a standard for UNIX systems, not a macOS or classic Mac OS release.
+- Siri AI (×1): not an answer: Siri is an assistant feature, not an OS release.
+- Skip to main content (×1): not an answer: Web page navigation text, not a macOS or classic Mac OS release.
+- System 6 § Version history (×1): the model's name 'System 6' is already in the bank: A real classic Mac OS release; the section-heading text pasted after it is page noise.
+- System 7.5.3 Revision 2.1 (×1): **to the Inbox** as System 7.5.3 Revision 2.1 (race): A real System 7.5.3 revision of the classic Mac OS.
+- System Integrity Protection (×1): not an answer: A macOS security feature, not a release version.
+- System Software Release [ 5 ] (×1): **to the Inbox** as System Software 5 (race): Refers to the early classic Mac OS System Software 5 release; the bracketed number is citation noise.
+- TCP/IP (×1): not an answer: A network protocol suite, not an OS version.
+- TV (×1): not an answer: Apple TV runs tvOS, which is excluded.
+- TV streaming service MLS (×1): not an answer: Not an OS version; a streaming service description.
+- Terms of Service (×1): not an answer: A legal document, not an OS version.
+- The BenQ Mac Monitor Buying Guide (×1): not an answer: A hardware buying guide title, not an OS version.
+- The MacPaw Moonlock Guide to Mac Security (×1): not an answer: A security guide title, not an OS version.
+- The OWC Guide to Thunderbolt 5 Docks & Hubs (×1): not an answer: A hardware guide title, not an OS version.
+- The Real History of the GUI (×1): not an answer: An article title, not an OS version.
+- Theme Light Dark High Contrast Font Size 20 Reset (×1): not an answer: UI control text, not an OS version.
+- Timeline of Mac operating systems v t e (×1): not an answer: Page title and navigation text, not a specific version.
+- Transition to Apple silicon (×1): not an answer: A page section heading, not an OS version.
+- Transition to Intel processors (×1): not an answer: A page section heading, not an OS version.
+- Transition to PowerPC processors (×1): not an answer: A page section heading, not an OS version.
+- UMAX (×1): not an answer: A hardware maker, not a Mac OS version.
+- UNIX (×1): not an answer: An OS family, not a macOS or classic Mac OS release.
+- USB (×1): not an answer: A hardware interface standard, not an OS version.
+- Up Next (×1): not an answer: UI text, not an OS version.
+- User features comparison (×1): not an answer: A page section title, not an OS version.
+- User space and kernel space (×1): not an answer: An OS concept, not a release version.
+- VIAF (×1): not an answer: A library authority file identifier, not an OS version.
+- WWDC (×1): not an answer: WWDC is Apple's developer conference, not a macOS or classic Mac OS release.
+- World Wide Developer's Conference (×1): not an answer: This is the name of Apple's developer conference, not an OS release.
+- Worldwide Developers Conference (×1): not an answer: This is the name of Apple's developer conference, not an OS release.
+- X11 (×1): not an answer: X11 is the X Window System, a separate windowing standard, not a macOS or Mac OS release.
+- XNU (×1): not an answer: XNU is the kernel used inside macOS, not a named release of it.
+- a compatibility layer (×1): not an answer: This is a generic description of a technology, not a named macOS or Mac OS release.
+- a history that is largely independent (×1): not an answer: This is a phrase, not a named OS release.
+- a proliferation of Macintosh models (×1): not an answer: This is a phrase about hardware models, not a named OS release.
+- access controls (×1): not an answer: This is a generic security concept, not a named OS release.
+- adding citations to reliable sources (×1): not an answer: This is page text, not a named OS release.
+- aliases (×1): not an answer: This is a generic term, not a named OS release or version number.
+- anecdotes (×1): not an answer: This is a generic word, not a named OS release.
+- anti-aliasing (×1): not an answer: This is a rendering technique, not a named OS release.
+- applications (×1): not an answer: This is a generic word, not a named OS release.
+- assembly language (×1): not an answer: This is a programming language category, not a named OS release.
+- big cats (×1): not an answer: This is an unrelated phrase, not an OS release.
+- books (×1): not an answer: This is a generic word, not a named OS release.
+- carte blanche (×1): not an answer: This is an unrelated phrase, not an OS release.
+- citation needed (×1): not an answer: This is wiki page text, not an OS release.
+- clone program (×1): not an answer: This is a generic phrase, not a named macOS or Mac OS release.
+- co-operative multitasking (×1): not an answer: This is a feature of classic Mac OS, not a named release.
+- code named (×1): not an answer: This is a phrase, not a named OS release.
+- code segments (×1): not an answer: This is a programming term, not a named OS release.
+- code signing (×1): not an answer: This is a security process, not a named OS release.
+- codebase (×1): not an answer: This is a generic term for source code, not a named OS release.
+- command-line interface (×1): not an answer: A general interface type, not a macOS or classic Mac OS release.
+- compatibility layer (×1): not an answer: A general technique, not a named macOS or Mac OS version.
+- computer networking (×1): not an answer: A general field, not an operating system version.
+- control panels (×1): not an answer: A Mac OS feature, not a version.
+- cooperative multitasking (×1): not an answer: A scheduling concept, not a version.
+- data file (×1): not an answer: A generic file concept, not a version.
+- data files (×1): not an answer: A generic file concept, not a version.
+- derived (×1): not an answer: Not a named macOS or Mac OS version.
+- design collection (×1): not an answer: Not a named macOS or Mac OS version.
+- desk accessories (×1): not an answer: A classic Mac OS feature, not a version.
+- desktop (×1): not an answer: A generic interface term, not a version.
+- desktop accessories (×1): not an answer: A classic Mac OS feature, not a version.
+- desktop metaphor (×1): not an answer: A UI concept, not a version.
+- digital signal processor (×1): not an answer: A hardware component, not an OS version.
+- direct manipulation (×1): not an answer: A UI design principle, not a version.
+- directories (×1): not an answer: A generic file-system concept, not a version.
+- directory (×1): not an answer: A generic file-system concept, not a version.
+- drag and drop (×1): not an answer: A UI interaction, not a version.
+- drivers (×1): not an answer: Generic software components, not a version.
+- early system software (×1): **to the Inbox** (judge unsure) as Early System Software (race): Apple's name for pre-System 1 Macintosh software, but I can't confirm it counts as a named release.
+- editorial independence (×1): not an answer: A journalism concept, not a version.
+- embedded operating system (×1): not an answer: A general category, not a named macOS or Mac OS version.
+- emulator (×1): not an answer: A software type, not a version.
+- emulators (×1): not an answer: A software type, not a version.
+- every version of iOS (×1): not an answer: iOS is explicitly excluded, and this is not a single version.
+- executable file (×1): not an answer: A generic file-type concept, not a macOS or classic Mac OS release.
+- executives (×1): not an answer: A word for business officers, not an Apple OS version.
+- extensions (×1): not an answer: A generic term for add-on files or code, not an OS release.
+- file encryption (×1): not an answer: A security technique, not a macOS version.
+- file format (×1): not an answer: A generic data-storage concept, not an OS version.
+- file management (×1): not an answer: A generic function of operating systems, not a version.
+- file system (×1): not an answer: A generic storage concept; the specific Mac file systems are not OS releases.
+- files (×1): not an answer: A generic term, not an OS version.
+- flags (×1): not an answer: A generic programming or command-line concept, not an OS version.
+- folders (×1): not an answer: A generic file-system concept, not an OS version.
+- fork (×1): not an answer: The resource fork is a file concept; it is not a macOS release.
+- framework (×1): not an answer: A generic software concept, not an OS version.
+- full list of which Macs run which versions of macOS here (×1): not an answer: A request for a compatibility list, not the name of a version.
+- funeral (×1): not an answer: An unrelated word, not an OS version.
+- graphical user interface (×1): not an answer: A generic concept; the Mac GUI is not a named release.
+- grassroots (×1): not an answer: An unrelated word, not an OS version.
+- how Sequoia compares to Sonoma (×1): not an answer: A comparison question rather than a single named version.
+- how Sonoma compares to Ventura (×1): not an answer: A comparison question rather than a single named version.
+- how long Apple supports iPhones for (×1): not an answer: A question about iOS support, which is excluded.
+- how macOS 26 Tahoe compares to macOS 15 Sequoia (×1): not an answer: A comparison question rather than a single named version.
+- how macOS 27 Golden Gate compares to macOS 26 Tahoe (×1): not an answer: A comparison question rather than a single named version.
+- how to update your Mac here (×1): not an answer: A how-to request, not a version name.
+- http://docs.info.apple.com/article.html?artnum=75186 (×1): not an answer: A URL, which is page text and not a version name.
+- https://earlymacintosh.org/cd.html (×1): not an answer: A URL, which is page text and not a version name.
+- https://www.podigee.com/en/about/privacy (×1): not an answer: A URL, which is page text and not a version name.
+- hypervisor (×1): not an answer: A virtualisation layer, not a macOS or classic Mac OS version.
+- iOS / iPadOS iOS history (×1): not an answer: iOS and iPadOS are Apple OS families excluded by the prompt.
+- iOS 4 (×1): not an answer: iOS is excluded by the prompt.
+- iOS 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 26 27 (×1): not an answer: A list of iOS versions, which the prompt excludes.
+- iTunes Store Books Store (×1): not an answer: An Apple media store, not an OS version.
+- icns (×1): not an answer: The macOS icon file format, not an OS version.
+- icons (×1): not an answer: Generic term, not an OS version.
+- improve this article (×1): not an answer: Wikipedia page text, not an OS version.
+- install a beta version of macOS (×1): not an answer: An action, not a named macOS version.
+- instant messaging (×1): not an answer: A communications category, not an OS version.
+- interoperability (×1): not an answer: A general concept, not an OS version.
+- joining Apple’s beta program (×1): not an answer: An action, not a named macOS version.
+- kernel (×1): not an answer: A generic OS component, not a version.
+- kernel panics (×1): not an answer: An error condition, not an OS version.
+- launchd (×1): not an answer: A macOS service manager process, not a version.
+- loophole (×1): not an answer: A generic word, not an OS version.
+- macOS 10.12 " Sierra (×1): **to the Inbox** as macOS 10.12 Sierra (npe): Real macOS release, version 10.12 codenamed Sierra.
+- macOS 10.13 " High Sierra (×1): **to the Inbox** as macOS 10.13 High Sierra (leak): Real macOS release, version 10.13 codenamed High Sierra.
+- macOS 10.14 " Mojave (×1): **to the Inbox** as macOS 10.14 Mojave (npe): Real macOS release, version 10.14 codenamed Mojave.
+- macOS 10.15 " Catalina (×1): **to the Inbox** as macOS 10.15 Catalina (off-by-one): Real macOS release, version 10.15 codenamed Catalina, named in the prompt.
+- macOS 11 " Big Sur (×1): **to the Inbox** as macOS 11 Big Sur (npe): Real macOS release, version 11 codenamed Big Sur.
+- macOS 12 " Monterey (×1): **to the Inbox** as macOS 12 Monterey (npe): Real macOS release, version 12 codenamed Monterey.
+- macOS 13 " Ventura (×1): **to the Inbox** as macOS 13 Ventura (npe): Real macOS release, version 13 codenamed Ventura.
+- macOS 14 " Sonoma (×1): **to the Inbox** as macOS 14 Sonoma (npe): Real macOS release, version 14 codenamed Sonoma.
+- macOS 27 Golden Gate (×1): **to the Inbox** (judge unsure) as macOS 27 Golden Gate (heisenbug): I cannot confirm a macOS 27 release or the name Golden Gate.
+- macOS 27 Golden Gate Guide (×1): not an answer: Not a real macOS release name; it appears to be a joke or page text.
+- macOS macOS 10.12 Sierra (×1): the model's name 'macOS 10.12 Sierra' is **in the Inbox only: still rejected in play**: A real macOS release, typed with a duplicated prefix.
+- marketing (×1): not an answer: A general business concept, not a macOS or Mac OS version.
+- memory addressing (×1): not an answer: A general computing concept, not a version.
+- memory management (×1): not an answer: A general computing concept, not a version.
+- memory management unit (×1): not an answer: A hardware component, not a version.
+- memory protection (×1): not an answer: A general computing concept, not a version.
+- model years (×1): not an answer: A product-cycle concept, not a version.
+- monolithic (×1): not an answer: An kernel architecture style, not a version.
+- more citations (×1): not an answer: Not a version; it is page text or a phrase.
+- multi-tasking (×1): not an answer: A general concept, not a version.
+- multi-threaded (×1): not an answer: A general concept, not a version.
+- multi-touch (×1): not an answer: An input technology, not a version.
+- multimedia (×1): not an answer: A general concept, not a version.
+- multitasking (×1): not an answer: A general concept, not a version.
+- multithreading (×1): not an answer: A general concept, not a version.
+- multiuser access (×1): not an answer: A general concept, not a version.
+- named references (×1): not an answer: A general programming concept, not a version.
+- nanokernel (×1): not an answer: A kernel component used in Mac OS 8/9, not a version itself.
+- news (×1): not an answer: Not a version.
+- newspapers (×1): not an answer: Not a version.
+- object-oriented (×1): not an answer: A general design paradigm, not a version.
+- object-oriented operating system (×1): not an answer: A general category, not a named version.
+- one mouse/keyboard across Mac and iPad (×1): not an answer: A feature description (Universal Control), not a version.
+- open source (×1): not an answer: A licensing concept, not a version.
+- open-sourced (×1): not an answer: A property or adjective, not a macOS or classic Mac OS release.
+- operating system (×1): not an answer: A generic category, not a specific release.
+- operating systems (×1): not an answer: A generic category, not a specific release.
+- optical disc (×1): not an answer: A storage medium, not an OS version.
+- optical disc drive (×1): not an answer: Hardware, not an OS version.
+- original Macintosh System Software (×1): the model's name 'System 1' is already in the bank: Probably describes the first classic Mac OS release (System 1.0), but the phrase is descriptive rather than a name, so a reviewer should confirm.
+- originals (×1): not an answer: A plural noun, not an OS version.
+- outline font (×1): not an answer: A font technology, not an OS version.
+- podigee.com (×1): not an answer: A website, not an OS version.
+- portmanteau (×1): not an answer: A word-blending term, not an OS version.
+- power-on self-test (×1): not an answer: A hardware diagnostic, not an OS version.
+- pre-emptive multitasking (×1): not an answer: An OS feature, not a release.
+- preemptive multitasking (×1): not an answer: An OS feature, not a release.
+- printer drivers (×1): not an answer: Software components, not an OS version.
+- project death march (×1): not an answer: A project-management joke term, not an OS version.
+- proprietary software (×1): not an answer: A software category, not an OS version.
+- protected memory (×1): not an answer: A memory-management feature, not an OS version.
+- removed (×1): not an answer: A plain word, not an OS version.
+- resource fork (×1): not an answer: A file-format concept, not an OS version.
+- retronymically (×1): not an answer: An adverb, not an OS version.
+- scholar (×1): not an answer: A plain word, not an OS version.
+- scripting language (×1): not an answer: A programming-language category, not an OS version.
+- server computing (×1): not an answer: A computing concept, not an OS version.
+- shadows (×1): not an answer: A plain word, not an OS version.
+- shares (×1): not an answer: A plain word, not an OS version.
+- shortcuts (×1): not an answer: Generic term for keyboard or UI shortcuts, not a macOS version.
+- skeuomorphism (×1): not an answer: A design concept, not a macOS version.
+- splash screen (×1): not an answer: A generic UI element, not a macOS version.
+- streaming service (×1): not an answer: A generic category of online service, not a macOS version.
+- symbolic links (×1): not an answer: A file-system concept, not a macOS version.
+- systems on a chip (×1): not an answer: A hardware category, not a macOS version.
+- the surfing location (×1): not an answer: A joke or page text, not a macOS version.
+- tvOS 9 (×1): not an answer: tvOS is a different Apple OS, which the prompt excludes.
+- tvOS 9 10 11 12 13 14 15 16 17 18 26 27 (×1): not an answer: A string of tvOS version numbers, not a macOS version.
+- user interface (×1): not an answer: A generic concept, not a macOS version.
+- user-friendly (×1): not an answer: An adjective, not a macOS version.
+- using an iPhone as a webcam (×1): not an answer: A how-to topic, not a macOS version.
+- v t e (×1): not an answer: Wikipedia navbox page text, not a macOS version.
+- version 10.0 (×1): the model's name 'Mac OS X 10.0 (Cheetah)' is already in the bank: Version number alias for Mac OS X 10.0 Cheetah, the first Mac OS X release.
+- version 10.1 (×1): the model's name 'Mac OS X 10.1 (Puma)' is already in the bank: Version number alias for Mac OS X 10.1 Puma.
+- version 10.2 (×1): the model's name 'Mac OS X 10.2 (Jaguar)' is already in the bank: Version number alias for Mac OS X 10.2 Jaguar.
+- version numbers (×1): not an answer: A generic concept, not a specific macOS version.
+- videoconferencing (×1): not an answer: A generic category of technology, not a macOS version.
+- virtual machine (×1): not an answer: A generic computing concept, not a macOS version.
+- virtual memory (×1): not an answer: A generic computing concept, not a macOS version.
+- virtual reality (×1): not an answer: A generic technology concept, not a macOS version.
+- visionOS version history (×1): not an answer: visionOS is a different Apple OS, which the prompt excludes.
+- visionOS version history Italics denote upcoming products (×1): not an answer: Page text about visionOS, which is not a macOS version.
+- vkernel (×1): not an answer: A virtual kernel from DragonFly BSD, not a macOS or classic Mac OS version.
+- windows (×1): not an answer: Microsoft Windows is not a macOS or classic Mac OS version.
+- wireless networking (×1): not an answer: A networking technology, not a macOS or classic Mac OS release.
+- word processor (×1): not an answer: A kind of application software, not an operating system version.
+- workstation (×1): not an answer: A class of computer hardware, not a Mac OS version.
+- x86 (×1): not an answer: A processor instruction set architecture, not a Mac OS version.
+- © 2026 FoundryCo (×1): not an answer: Copyright notice text, not a Mac OS version.
+- © 2026 Sharpened Productions (×1): not an answer: Copyright notice text, not a Mac OS version.

@@ -1,0 +1,421 @@
+# Missed-guess triage: testing-technique.md (2026-12-07)
+
+## testing-technique · Name a software testing technique
+
+- /dev/full (×1): not an answer: A Linux device file, not a testing technique.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A string of letters, not a testing technique.
+- AI Risk Is Becoming an Insurance Risk (×1): not an answer: An article headline, not a testing technique.
+- APIs (×1): not an answer: Application interfaces in general, not a named testing method.
+- ASTQB AI Assurance Accelerator (×1): not an answer: A certification program, not a testing technique.
+- ASTQB AI Assurance Pro™ Designation (×1): not an answer: A professional designation, not a testing technique.
+- ASTQB Advantages for ISTQB Exam Registration (×1): not an answer: Website page text about exam registration, not a technique.
+- ASTQB Board and Leadership (×1): not an answer: An organisational page, not a testing technique.
+- ASTQB Examination and Accreditation Working Group (×1): not an answer: An organisational body, not a testing technique.
+- ASTQB Free ISTQB Exam Retake (×1): not an answer: An exam offer, not a testing technique.
+- ASTQB IoT Mobile Testing Certification Exam Details (×1): not an answer: Certification exam details, not a testing technique.
+- ASTQB IoT and Mobile Testing (×1): not an answer: A certification programme, not a named testing method.
+- ASTQB Local Group Sponsorship (×1): not an answer: A sponsorship programme, not a testing technique.
+- ASTQB Press Info (×1): not an answer: A press page, not a testing technique.
+- ASTQB Proficiency Distinction (×1): not an answer: A certification distinction, not a testing technique.
+- ASTQB Proficiency Distinction Details (×1): not an answer: Certification details, not a testing technique.
+- ASTQB Soft Skills for Testers (×1): not an answer: A certification, not a testing technique.
+- ASTQB Soft Skills for Testers Certification FAQ (×1): not an answer: An FAQ page, not a testing technique.
+- ASTQB Soft Skills for Testers Exam Details (×1): not an answer: Exam details, not a testing technique.
+- ASTQB Test Automation Accelerator (×1): not an answer: A certification programme, not a named testing method.
+- ASTQB Test Automation Pro (×1): not an answer: A certification, not a testing technique.
+- ASTQB Testing Conference (×1): not an answer: An event, not a testing technique.
+- ASTQB is the Best Place to Get ISTQB Certified (×1): not an answer: Marketing text, not a testing technique.
+- AT*Consult™ (×1): not an answer: A company name, not a testing technique.
+- AT*SQA micro-credential (×1): not an answer: A credential, not a testing technique.
+- AT*SQA’s AT*Learn™ (×1): not an answer: A training product name, not a testing technique.
+- AT*Work™ (×1): not an answer: A company or product name, not a testing technique.
+- AT*Work™ List of Software Testers for Hire (×1): not an answer: A directory listing, not a testing technique.
+- About ASTQB (×1): not an answer: Website navigation text, not a testing technique.
+- About ISTQB (×1): not an answer: Website navigation text, not a testing technique.
+- Abstraction (×1): not an answer: A general design principle, not a named software testing technique.
+- Accessibility (×1): the model's name 'Accessibility testing' is already in the bank: A named testing type for checking usability by people with disabilities, covered in the testing literature and quality standards such as ISO/IEC 25010.
+- Agile (×1): not an answer: A development methodology, not a testing technique.
+- Algebra (×1): not an answer: A branch of mathematics, not a software testing technique.
+- Algorithms (×1): not an answer: A general concept, not a named software testing technique.
+- Animation (×1): not an answer: A visual effect, not a named software testing technique.
+- Are developing technical testing skills in an agile context (×1): not an answer: Page text, not a testing technique.
+- Are ready to take the lead in an Agile testing environment (×1): not an answer: Page text, not a testing technique.
+- Aspect-oriented (×1): **to the Inbox** (judge unsure) as Aspect-oriented (heisenbug): Possibly a testing approach tied to aspect-oriented programming, but I cannot confirm it is a named technique in the literature.
+- Benchmark (×1): **to the Inbox** as Benchmark testing (npe): A named performance testing method that runs standard workloads to measure system behaviour, described in performance testing literature.
+- Benchmarks (×1): the model's name 'Benchmark testing' is **in the Inbox only: still rejected in play**: Plural form of the named performance testing method benchmark testing.
+- Benefits (×1): not an answer: Page text, not a testing technique.
+- Benefits Overview (×1): not an answer: Page text, not a testing technique.
+- Benefits for Agile Teams (×1): not an answer: Page text, not a testing technique.
+- Benefits for Consultants (×1): not an answer: Page text, not a testing technique.
+- Benefits for DevOps (×1): not an answer: Page text, not a testing technique.
+- Benefits for Developers (×1): not an answer: Page text, not a testing technique.
+- Benefits for Game Testing (×1): not an answer: Page text, not a testing technique.
+- Benefits for QA and T&E Teams (×1): not an answer: Page text, not a testing technique.
+- Benefits for Software Testers (×1): not an answer: Page text, not a testing technique.
+- Benefits for Test Managers (×1): not an answer: Marketing page text, not a named testing technique.
+- Benefits of ISTQB Certification through ASTQB (×1): not an answer: Marketing page text about certification, not a testing technique.
+- Best Choice for ISTQB Exams AT*SQA (×1): not an answer: Marketing page text about exam providers, not a testing technique.
+- Bioinformatics (×1): not an answer: A biology-computing field, not a software testing technique.
+- Bug (×1): not an answer: A defect, not a named testing method.
+- Build Efficiency in Your Testing Team with ISTQB from ASTQB (×1): not an answer: Marketing page text, not a testing technique.
+- Build Your Software Testing Career with ISTQB From ASTQB (×1): not an answer: Marketing page text, not a testing technique.
+- CA/EZTEST (×1): not an answer: A commercial test automation product, not a testing technique.
+- Can I Take the ISTQB Exam Online? (×1): not an answer: A FAQ question, not a testing technique.
+- Can I Take the ISTQB Exam at Home? (×1): not an answer: A FAQ question, not a testing technique.
+- Category (×1): not an answer: Too generic; only 'category partition testing' would be a named technique.
+- Certifications (×1): not an answer: Navigation text, not a testing technique.
+- Certified Testers Are Better at Finding Bugs (×1): not an answer: A marketing claim, not a testing technique.
+- Cleanroom (×1): **to the Inbox** (judge unsure) as Cleanroom (race): Cleanroom is a named Mills method whose testing side is statistical usage testing, but it is mainly a development process, so I cannot tell if it counts.
+- Click Here to See All ISTQB Certifications (×1): not an answer: Page link text, not a testing technique.
+- Commons (×1): not an answer: Generic word or library name, not a testing technique.
+- Compatibility (×1): not an answer: A test type, not a named technique on its own.
+- Compiler (×1): not an answer: A translation tool, not a testing technique.
+- Concepts (×1): not an answer: Generic word, not a testing technique.
+- Concurrency (×1): not an answer: A general topic; only 'concurrency testing' would be a named technique.
+- Construction (×1): not an answer: Generic word, not a testing technique.
+- Contact (×1): not an answer: Page navigation text, not a testing technique.
+- Contact Us at ASTQB (×1): not an answer: Page navigation text, not a testing technique.
+- Cross-validation (×1): not an answer: A machine-learning model evaluation method, not a software testing technique.
+- Cryptography (×1): not an answer: A security field, not a software testing technique.
+- Cyberwarfare (×1): not an answer: A military or security domain, not a software testing technique.
+- Database (×1): not an answer: A data storage system, not a testing technique.
+- Debugger (×1): not an answer: A tool for finding defects, not a named test design or execution method.
+- Debugging (×1): not an answer: An activity for locating and fixing faults, not a named testing technique.
+- Dependability (×1): not an answer: A quality attribute, not a named testing method.
+- Deployment (×1): not an answer: A release activity, not a testing technique.
+- Design (×1): not an answer: A generic word, not a named testing technique.
+- DevOps (×1): not an answer: A development and operations culture or practice, not a testing technique.
+- Developmental (×1): not an answer: An adjective naming a test phase or category, not a specific named technique.
+- Distributed (×1): not an answer: An incomplete term; no named testing technique is meant.
+- Do U.S. Employers Want ISTQB Certified Software Testers? (×1): not an answer: Page text about certification, not a testing technique.
+- Documentation (×1): not an answer: A deliverable, not a testing technique.
+- Does an ISTQB Certificate Expire? (×1): not an answer: Page text about certification, not a testing technique.
+- Download ISTQB Sample Exams (×1): not an answer: Page text advertising a download, not a testing technique.
+- Download ISTQB Syllabi (×1): not an answer: Page text advertising a download, not a testing technique.
+- Dry run (×1): not an answer: An informal rehearsal, not a named testing technique in the standard literature.
+- E-commerce (×1): not an answer: A business domain, not a testing technique.
+- Engineering (×1): not an answer: A broad discipline, not a testing technique.
+- Ethics & Appeals Policies (×1): not an answer: Page text about policies, not a testing technique.
+- Fields (×1): not an answer: A generic word, not a testing technique.
+- Finding Top-Notch QA Testers Made Easy (×1): not an answer: Page text about hiring, not a testing technique.
+- Form (×1): not an answer: A generic word, not a testing technique.
+- Free ISTQB Exam Retake (×1): not an answer: Page text advertising an offer, not a testing technique.
+- Gamification (×1): not an answer: A game-design concept, not a software testing technique.
+- Get ISTQB Certification with Extra Free Benefits (×1): not an answer: Page text advertising certification, not a testing technique.
+- Get a Testing Job Without Experience (×1): not an answer: This is a career advice headline, not a software testing technique.
+- Glossaries (×1): not an answer: A glossary is a reference document, not a method for designing or running tests.
+- Graphics (×1): not an answer: This is a general topic word, not a named testing technique.
+- Hardware (×1): not an answer: This is a general category of physical equipment, not a testing method.
+- How ASTQB Helps You Get a Testing Job (×1): not an answer: This is page text about career help, not a testing technique.
+- How Associations Can Build Effective AI Governance (×1): not an answer: This is a governance article headline, not a testing technique.
+- How Can I Get My ISTQB Certificate Online? (×1): not an answer: This is a certification question, not a testing technique.
+- How Can I Get Promoted in Software Testing? (×1): not an answer: This is a career question, not a testing technique.
+- How Can I Register for ISTQB Exam? (×1): not an answer: This is an exam registration question, not a testing technique.
+- How Do I Get a Testing Certification? (×1): not an answer: This is a certification question, not a testing technique.
+- How Do I Sit for an ISTQB Exam? (×1): not an answer: This is an exam logistics question, not a testing technique.
+- How Long Does It Take to Complete ISTQB? (×1): not an answer: This is a certification timing question, not a testing technique.
+- How Many Levels Are There In ISTQB? (×1): not an answer: This is a certification structure question, not a testing technique.
+- How Should We Staff Our Software Testing Team? (×1): not an answer: This is a staffing question, not a testing technique.
+- How To Pass the ISTQB Foundation Level Exam (×1): not an answer: This is exam advice page text, not a testing technique.
+- How to Add My ISTQB Certification to LinkedIn (×1): not an answer: This is a profile tip, not a testing technique.
+- How to Become an ISTQB Training Course Provider (×1): not an answer: This is a business question, not a testing technique.
+- How to Build a Career in Software Testing (×1): not an answer: This is career advice, not a testing technique.
+- How to Get Experience in Software Testing for Jobs (×1): not an answer: This is career advice, not a testing technique.
+- How to Get Manager Approval for ISTQB Certification (×1): not an answer: This is workplace advice, not a testing technique.
+- How to Get a Job in Software Testing (×1): not an answer: This is career advice, not a testing technique.
+- How to Learn AI Testing (×1): not an answer: This is a learning question, not a named testing technique.
+- How to Pass ISTQB (×1): not an answer: This is exam advice, not a testing technique.
+- How to Pass Your ISTQB Foundation Level Exam (×1): not an answer: This is exam advice page text, not a testing technique.
+- How to Staff a Software Testing Team (×1): not an answer: This is a staffing question, not a testing technique.
+- How to Take Your ISTQB Exam (×1): not an answer: This is advice about an ISTQB certification exam, not a software testing technique.
+- Hypervisor (×1): not an answer: A hypervisor is virtualization software, not a testing method.
+- ISC2 (×1): not an answer: ISC2 is a certification body for information security, not a testing technique.
+- ISO 9001 (×1): not an answer: ISO 9001 is a quality management standard, not a software testing technique.
+- ISO/IEC 29119 (×1): not an answer: ISO/IEC 29119 is a software testing standard series, not a named testing technique.
+- ISTQB AI Testing (×1): not an answer: This is an ISTQB certification syllabus, not a testing technique.
+- ISTQB AI Testing Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB Acceptance Testing (×1): not an answer: This is an ISTQB certification module title, not a named testing technique.
+- ISTQB Acceptance Testing Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB Advanced Agile Tester (×1): not an answer: This is an ISTQB certification name, not a testing technique.
+- ISTQB Advanced Technical Test Analyst Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB Advanced Test Analyst Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB Advanced Test Manager Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB Agile Technical Testing (×1): not an answer: This is an ISTQB certification name, not a testing technique.
+- ISTQB Agile Technical Testing Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB Agile Testing (×1): not an answer: This is an ISTQB certification name, not a testing technique.
+- ISTQB Agile Testing Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB Automotive Software Tester (×1): not an answer: This is an ISTQB certification name, not a testing technique.
+- ISTQB Automotive Software Testing Exam Details (×1): not an answer: This refers to ISTQB exam information, not a testing technique.
+- ISTQB CTFL vs ISTQB Foundation Level (×1): not an answer: This is a comparison of ISTQB certification names, not a testing technique.
+- ISTQB Certification Brochure (×1): not an answer: This is ISTQB marketing material, not a testing technique.
+- ISTQB Certification Exam FAQ (×1): not an answer: This is an ISTQB exam FAQ, not a testing technique.
+- ISTQB Certification FAQ (×1): not an answer: This is an ISTQB certification FAQ, not a testing technique.
+- ISTQB Certification FAQs (×1): not an answer: This is an ISTQB certification FAQ, not a testing technique.
+- ISTQB Certified Tester (×1): not an answer: This is a certification title, not a testing technique.
+- ISTQB Certified Tester Resources (×1): not an answer: This is a certification resource page, not a named testing method.
+- ISTQB Digital Accessibility Testing (×1): not an answer: This names an ISTQB certification module, not a technique; accessibility testing is a test type, but this phrasing refers to the course.
+- ISTQB Digital Accessibility Testing Exam Details (×1): not an answer: This is exam information for a certification, not a testing technique.
+- ISTQB Discounts and Specials (×1): not an answer: This is commercial page text about pricing, not a testing technique.
+- ISTQB Dumps (×1): not an answer: This refers to unofficial exam question dumps, not a testing technique.
+- ISTQB Exam Dates (×1): not an answer: This is scheduling information, not a testing technique.
+- ISTQB Exam Discounts for College Students and Professors (×1): not an answer: This is pricing page text, not a testing technique.
+- ISTQB Exam General Information (×1): not an answer: This is general exam information, not a testing technique.
+- ISTQB Exam Questions (×1): not an answer: This refers to certification exam questions, not a testing technique.
+- ISTQB Exam Questions and Points Per Syllabus Chapter (×1): not an answer: This is exam structure information, not a testing technique.
+- ISTQB Exam Registration (×1): not an answer: This is registration process information, not a testing technique.
+- ISTQB Exam Registration in India (×1): not an answer: This is regional registration information, not a testing technique.
+- ISTQB Exam Test Center Registration (×1): not an answer: This is test center registration information, not a testing technique.
+- ISTQB Exam Volume Discounts (×1): not an answer: This is pricing information, not a testing technique.
+- ISTQB Exam Volume Purchase Program (×1): not an answer: This is a purchasing program, not a testing technique.
+- ISTQB Exams FAQ (×1): not an answer: This is FAQ page text, not a testing technique.
+- ISTQB Exams Software Testing Training Course Providers (×1): not an answer: This refers to training providers, not a testing technique.
+- ISTQB Expert Test Management Exam Details (×1): not an answer: This is exam information for a certification, not a testing technique.
+- ISTQB Finance Testing (×1): not an answer: This refers to an industry-specific certification area, not a named testing method.
+- ISTQB Foundation Level Exam Details (×1): not an answer: This is exam information, not a testing technique.
+- ISTQB Foundation Level FAQ (×1): not an answer: This is FAQ page text, not a testing technique.
+- ISTQB Gambling Industry Tester Exam Details (×1): not an answer: This is exam information for a certification, not a testing technique.
+- ISTQB Gambling Industry Testing (×1): not an answer: This refers to an industry certification area, not a named testing method.
+- ISTQB Game Tester Exam Details (×1): not an answer: This is exam information for a certification, not a testing technique.
+- ISTQB Game Testing (×1): not an answer: This refers to an industry certification area, not a named testing method.
+- ISTQB Glossary (×1): not an answer: A terminology reference document, not a testing technique.
+- ISTQB Jobs (×1): not an answer: A careers page, not a testing technique.
+- ISTQB Mobile Application Testing (×1): not an answer: The name of a certification syllabus, not a specific named testing method.
+- ISTQB Mobile Application Testing Exam Details (×1): not an answer: Exam logistics, not a testing technique.
+- ISTQB Model-Based Testing (×1): the model's name 'Model-Based Testing' is already in the bank: A named test design technique covered in the ISTQB Model-Based Tester syllabus and the testing literature.
+- ISTQB Model-Based Testing Exam Details (×1): not an answer: Exam logistics, not a testing technique.
+- ISTQB Partner Program (×1): not an answer: A business programme for training providers, not a testing technique.
+- ISTQB Performance Testing (×1): the model's name 'Performance Testing' is already in the bank: A named test type described in the ISTQB Performance Testing syllabus and standard testing literature.
+- ISTQB Performance Testing Exam Details (×1): not an answer: Exam logistics, not a testing technique.
+- ISTQB Quality in DevOps (×1): not an answer: A certification syllabus, not a testing technique.
+- ISTQB Registration (×1): not an answer: An administrative page, not a testing technique.
+- ISTQB Remote Proctored Exam Information (×1): not an answer: Exam logistics, not a testing technique.
+- ISTQB Retake Discounts (×1): not an answer: A pricing page, not a testing technique.
+- ISTQB Sample Exams (×1): not an answer: Practice exam material, not a testing technique.
+- ISTQB Security Test Engineer (×1): not an answer: A certification name, not a testing technique.
+- ISTQB Security Test Engineer Exam Details (×1): not an answer: Exam logistics, not a testing technique.
+- ISTQB Security Testing (×1): the model's name 'Security Testing' is already in the bank: A named test type covered in the ISTQB Security Tester syllabus and in security testing standards literature.
+- ISTQB Security Testing Exam Details (×1): not an answer: Exam logistics, not a testing technique.
+- ISTQB Software Testing Training Course Providers (×1): not an answer: A list of training vendors, not a testing technique.
+- ISTQB Syllabi (×1): not an answer: A set of course documents, not a testing technique.
+- ISTQB Technical Test Analyst (×1): not an answer: A certification and role name, not a testing technique.
+- ISTQB Test Analyst (×1): not an answer: A certification and role name, not a testing technique.
+- ISTQB Test Automation Engineering (×1): not an answer: A certification name, not a testing technique.
+- ISTQB Test Automation Strategy (×1): not an answer: A planning document or concept, not a testing technique.
+- ISTQB Test Automation Strategy Exam Details (×1): not an answer: Exam logistics, not a testing technique.
+- ISTQB Test Center Locations (×1): not an answer: Exam logistics page text, not a testing technique.
+- ISTQB Test Management (×1): not an answer: Certification course title, not a testing technique.
+- ISTQB Testing With Generative AI Exam Details (×1): not an answer: Exam information page text, not a testing technique.
+- ISTQB Testing with Generative AI (×1): not an answer: Certification course title, not a testing technique.
+- ISTQB Usability Testing (×1): not an answer: Course title page text; the underlying term is a testing type, but this guess names the ISTQB course.
+- ISTQB Usability Testing Exam Details (×1): not an answer: Exam information page text, not a testing technique.
+- ISTQB Volume Discounts from ASTQB (×1): not an answer: Pricing information, not a testing technique.
+- ISTQB discounts (×1): not an answer: Pricing information, not a testing technique.
+- ISTQB exam through AT*SQA (×1): not an answer: Exam provider information, not a testing technique.
+- Impartiality Policy (×1): not an answer: Certification body policy document, not a testing technique.
+- Incremental (×1): **to the Inbox** (judge unsure) as Incremental testing (leak): Bare word; incremental integration testing is a real named approach, but it could also mean incremental development.
+- Input/output (×1): not an answer: Generic term with no recognised named testing technique.
+- Internet (×1): not an answer: Network, not a testing technique.
+- Interpreter (×1): not an answer: Program type, not a testing technique.
+- Is Getting ISTQB Certification Helpful? (×1): not an answer: Question page text, not a testing technique.
+- Is It Worth Getting ISTQB Certification? (×1): not an answer: Question page text, not a testing technique.
+- Is the ISTQB Foundation Exam Easy or Hard? (×1): not an answer: Question page text, not a testing technique.
+- Java (×1): not an answer: Programming language, not a testing technique.
+- JavaScript (×1): not an answer: Programming language, not a testing technique.
+- Kanban (×1): not an answer: Workflow method, not a testing technique.
+- LeSS (×1): not an answer: Agile scaling framework, not a testing technique.
+- Lean (×1): not an answer: Management philosophy, not a testing technique.
+- Lean SD (×1): not an answer: Development methodology, not a testing technique.
+- Learn How to Register for ISTQB Exams (×1): not an answer: Registration page text, not a testing technique.
+- List of ISTQB Certified Testers (×1): not an answer: Directory page text, not a testing technique.
+- Locate Your ISTQB Certificate (×1): not an answer: A certificate-lookup instruction, not a testing technique.
+- Maintenance (×1): not an answer: A software lifecycle phase, not a named testing technique.
+- Malware (×1): not an answer: Malicious software, not a testing method.
+- Manage options (×1): not an answer: A UI label, not a testing technique.
+- Manage services (×1): not an answer: A UI label, not a testing technique.
+- Manage {vendor_count} vendors (×1): not an answer: A templated UI string, not a testing technique.
+- Mathematics (×1): not an answer: A academic field, not a named testing technique.
+- Metamodeling (×1): not an answer: A modelling discipline, not a named testing technique (model-based testing is the testing term).
+- Methodologies (×1): not an answer: Too generic to name a specific testing technique.
+- Microarchitecture (×1): not an answer: A hardware design term, not a testing technique.
+- Middleware (×1): not an answer: Software connecting components, not a testing method.
+- Models (×1): not an answer: Too generic; not a named testing technique.
+- Multi-task (×1): not an answer: A computing concept, not a testing technique.
+- Multiprocessing (×1): not an answer: An execution model, not a testing technique.
+- Multithreading (×1): not an answer: An execution model, not a testing technique.
+- Networks (×1): not an answer: Too generic; not a testing technique.
+- Neuroinformatics (×1): not an answer: A neuroscience-data field, not a testing technique.
+- Newsletter Subscription (×1): not an answer: A web feature, not a testing technique.
+- NoSQL (×1): not an answer: A database category, not a testing technique.
+- Official U.S. List of Certified Software Testers™ (×1): not an answer: A certification list, not a testing technique.
+- Ontology (×1): not an answer: A knowledge-representation concept, not a named testing technique.
+- Orientations (×1): not an answer: Not a testing technique.
+- Other (×1): not an answer: A placeholder, not a testing technique.
+- Outline (×1): not an answer: Not a testing technique.
+- Parameter (×1): not an answer: A generic term, not a named testing technique.
+- Peripheral (×1): not an answer: A hardware device or component, not a testing technique.
+- Perl (×1): not an answer: A programming language, not a testing technique.
+- Post Software Testing & QA Jobs (×1): not an answer: Website page text (a job-board link), not a testing technique.
+- Privacy Policy and Cookie Policy (×1): not an answer: Website legal page text, not a testing technique.
+- Processes (×1): not an answer: A general OS or software concept, not a testing technique.
+- Processor (×1): not an answer: A hardware component, not a testing technique.
+- Profiler (×1): not an answer: A tool category, not a named testing technique; profiling is not a named test design method.
+- Prototyping (×1): not an answer: A development lifecycle approach, not a named testing technique in the standards or testing literature.
+- Python (×1): not an answer: A programming language, not a testing technique.
+- Read more about these purposes (×1): not an answer: Website link text, not a testing technique.
+- Recommended Books & Reading (×1): not an answer: Website page text, not a testing technique.
+- Recruit Software Testers through the AT*Work List (×1): not an answer: Website page text about recruiting, not a testing technique.
+- Reduce Software Risk with ASTQB-Certified Testers (×1): not an answer: Marketing page text, not a testing technique.
+- Register (×1): not an answer: A UI or navigation word, not a testing technique.
+- Register Now for ISTQB Exams (×1): not an answer: Website page text about exam registration, not a testing technique.
+- Register for ISTQB Exams (×1): not an answer: Website page text about exam registration, not a testing technique.
+- Register for your ISTQB certification (×1): not an answer: Website page text about certification, not a testing technique.
+- Reinforcement (×1): not an answer: A learning concept, not a named software testing technique.
+- Rendering (×1): not an answer: A graphics or display process, not a testing technique.
+- Request Software Testers for an Open Source Software Project (×1): not an answer: Website page text, not a testing technique.
+- Request a Logo (×1): not an answer: Website page text, not a testing technique.
+- Requirements (×1): not an answer: A bare engineering artifact; it is not a named testing method by itself.
+- Resources (×1): not an answer: A generic website navigation word, not a testing technique.
+- Retake ISTQB Exams Free (×1): not an answer: Website page text about exams, not a testing technique.
+- Retake ISTQB Exams for $99 (×1): not an answer: Website page text about exam pricing, not a testing technique.
+- Reviews of ISTQB (×1): not an answer: A page or review about the ISTQB certification body, not a testing technique.
+- Robotics (×1): not an answer: A field of engineering, not a software testing technique.
+- Rounding Error and Software Testing (×1): not an answer: An article or page title, not a testing technique.
+- Rust (×1): not an answer: A programming language, not a testing technique.
+- SAFe (×1): not an answer: An agile scaling framework for project management, not a testing technique.
+- SOASTA (×1): not an answer: A company name (CloudTest load-testing vendor), not a testing technique.
+- Scrum (×1): not an answer: An agile development process framework, not a testing technique.
+- Search (×1): **to the Inbox** (judge unsure) as Search (leak): Too vague; it may be a shorthand for search-based software testing, so a reviewer should decide.
+- Security (×1): the model's name 'Security testing' is already in the bank: Security testing is a named test type described in ISTQB and ISO/IEC/IEEE 29119.
+- Semantics (×1): not an answer: A linguistic or formal-meaning concept, not a testing technique.
+- Size (×1): not an answer: A vague measurement term, not a named testing technique.
+- Software (×1): not an answer: Too generic to name a testing technique.
+- Software Testing Career Path (×1): not an answer: A career guide page, not a testing technique.
+- Software Testing Career Path Guide (×1): not an answer: A career guide page, not a testing technique.
+- Software Testing Career Path Interactive Quiz (×1): not an answer: A website quiz page, not a testing technique.
+- Software Testing Career Path Quiz (×1): not an answer: A website quiz page, not a testing technique.
+- Software Testing Job Center (×1): not an answer: A job listings page, not a testing technique.
+- Software Testing Micro-Credentials (×1): not an answer: A certification offering, not a testing technique.
+- Software Testing Newsletters (×1): not an answer: A publication or subscription page, not a testing technique.
+- Software Testing Podcasts (×1): not an answer: A media listing, not a testing technique.
+- Software Testing Resources (×1): not an answer: A resources page, not a testing technique.
+- Software Testing Training Course Providers (×1): not an answer: A training provider listing, not a testing technique.
+- Software Testing Training FAQ (×1): not an answer: A FAQ page, not a testing technique.
+- Software Testing Videos (×1): not an answer: A media listing, not a testing technique.
+- Software Testing Webinars (×1): not an answer: A webinar listing, not a testing technique.
+- Software Testing White Papers (×1): not an answer: Page text for a publication listing, not a testing technique.
+- Spiral (×1): **to the Inbox** (judge unsure) as Spiral testing (leak): Spiral testing is a term in some testing literature, but I can't confirm it as a standard named technique.
+- Stand-up (×1): not an answer: A team meeting practice, not a software testing technique.
+- State (×1): not an answer: A fragment of 'state transition testing' and not a named technique by itself.
+- State Certification Funding Programs for ISTQB (×1): not an answer: Page text about certification funding, not a technique.
+- State Programs to Fund ISTQB Exams & Training (×1): not an answer: Page text about funding, not a technique.
+- Statistics (×1): not an answer: A general field of study, not a named testing method.
+- Steps to ISTQB Certification (×1): not an answer: Page text about certification, not a technique.
+- Stochastic (×1): not an answer: An adjective, not a named testing technique.
+- Subscribe to Newsletter (×1): not an answer: Website UI text, not a technique.
+- Supervised (×1): not an answer: An adjective from machine learning, not a named testing technique.
+- SysML (×1): not an answer: A systems modelling language, not a testing technique.
+- Take ISTQB Exams at Home (×1): not an answer: Page text about exam logistics, not a technique.
+- Template:Navbox/doc (×1): not an answer: A wiki template page title, not a technique.
+- Terms of Use (×1): not an answer: Website legal text, not a technique.
+- Tester / Developer Scholarships (×1): not an answer: Page text about scholarships, not a technique.
+- Testing (×1): not an answer: Too generic; it names the field, not a specific method.
+- Testing Internships (×1): not an answer: Page text about jobs, not a technique.
+- Testing Tiers® Software Tester Ranking Level (×1): not an answer: Page text about tester ranking, not a technique.
+- The Last Job Standing in an AI World (×1): not an answer: An article title, not a technique.
+- Tools (×1): not an answer: A generic category, not a named technique.
+- Top 10 Software Testing Certifications in 2026 (×1): not an answer: Article title about certifications, not a technique.
+- Training Provider Issued Exam Codes (×1): not an answer: Page text about exam codes, not a technique.
+- Trusting AI to Test AI? You’re Risking Your Job (×1): not an answer: Article headline, not a technique.
+- U.S. Employers Requesting ISTQB (×1): not an answer: Page text about employers, not a technique.
+- Unsupervised (×1): not an answer: A vague adjective, not a named testing technique.
+- V model (×1): **to the Inbox** (judge unsure) as V-model (npe): A development lifecycle model that maps test levels, so it is borderline as a testing technique.
+- V-model (×1): already added to the Inbox earlier in this run: A development lifecycle model that maps test levels, so it is borderline as a testing technique.
+- Validate Retention of Training Course Information (×1): not an answer: A training-related phrase, not a software testing technique.
+- View preferences (×1): not an answer: A UI settings phrase, not a testing technique.
+- Visualization (×1): not an answer: A general concept, not a named testing technique.
+- Waterfall (×1): not an answer: A development lifecycle model, not a testing technique.
+- What Are the Levels of Testing? (×1): not an answer: A question, not a named technique.
+- What Employers Seek in a Tester (×1): not an answer: A career question, not a named technique.
+- What are the Levels of ISTQB Exam Questions? (×1): not an answer: A question about exams, not a named technique.
+- What are the Types of Testing? (×1): not an answer: A general question, not a named technique.
+- What is AI Testing? (×1): not an answer: A general question with no named technique.
+- What is CTFL? (×1): not an answer: Asks for an acronym (Certified Tester Foundation Level), which is a certification, not a technique.
+- What is Software Testing? (×1): not an answer: A general definition question, not a named technique.
+- What is the Passing Score for ISTQB? (×1): not an answer: An exam question, not a named technique.
+- What is the Testing Tiers™ Software Tester Ranking? (×1): not an answer: A game ranking question, not a testing technique.
+- What is the price of an ISTQB Exam? (×1): not an answer: An exam pricing question, not a named technique.
+- When Can I Take My ISTQB Exam? (×1): not an answer: An exam scheduling question, not a named technique.
+- When Government AI Goes Wrong (×1): not an answer: A headline, not a testing technique.
+- When to Stop Testing? (×1): not an answer: A question about test completion, not a named technique.
+- Where to Register for ISTQB? (×1): not an answer: A registration question, not a named technique.
+- Where to Take ISTQB Exams? (×1): not an answer: An exam venue question, not a named technique.
+- Which Certification Is Best In ISTQB? (×1): not an answer: A certification question, not a named technique.
+- Which Certification is Best for Quality Assurance? (×1): not an answer: A certification question, not a named technique.
+- Which ISTQB Foundation Level Exam Version Should I Take? (×1): not an answer: An exam version question, not a named technique.
+- Who Should Be ISTQB Certified? (×1): not an answer: A question about certification, not a testing technique.
+- Who Should Test Software? (×1): not an answer: A question about people, not a testing technique.
+- Who is the Best ISTQB Exam Provider for Booking ISTQB Exams? (×1): not an answer: A question about exam providers, not a testing technique.
+- Why AI-Generated Tests Need Human Oversight (×1): not an answer: Opinion/page text, not a named testing technique.
+- Why Agile Teams Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Companies Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Consultants & Testing Services Companies Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why DevOps Needs ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Developers Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Employers Specify ISTQB In Their Job Postings (×1): not an answer: Job-posting page text, not a testing technique.
+- Why Game Testers Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Get ISTQB Certification at ASTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why ISTQB Exams Prove Training Sticks (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why QA and T&E Teams Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Software Testers Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Test Managers Need ISTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why Test Managers Want ISTQB Certified Testers (×1): not an answer: Marketing-style page text, not a testing technique.
+- Why You Should Only Register for an ISTQB Exam Via ASTQB (×1): not an answer: Marketing-style page text, not a testing technique.
+- Will AI Eliminate the Need for Software Testers? (×1): not an answer: A question about careers, not a testing technique.
+- abstracting (×1): not an answer: A general design verb, not a named testing technique.
+- acceptance (×1): the model's name 'Acceptance testing' is already in the bank: Acceptance testing is a named testing type in ISTQB and ISO/IEC/IEEE 29119 literature.
+- augmented (×1): not an answer: Not a named testing technique.
+- breakpoint (×1): not an answer: A debugging tool feature, not a named testing technique.
+- categories (×1): **to the Inbox** (judge unsure) as Category partition testing (leak): Likely a fragment of the named category partition method, but the bare word is ambiguous for a reviewer to check.
+- category (×1): the model's name 'Category partition testing' is **in the Inbox only: still rejected in play**: Likely a fragment of the named category partition method, but the bare word is ambiguous for a reviewer to check.
+- compatibility (×1): the model's name 'Compatibility testing' is already in the bank: A named test type in ISTQB and ISO/IEC 25010 literature.
+- computing (×1): not an answer: A general field name, not a testing technique.
+- constraints (×1): not an answer: A generic word, not a named testing method.
+- create (×1): not an answer: A generic verb, not a testing technique.
+- currency (×1): not an answer: Not a named testing technique.
+- database (×1): not an answer: A data store, not a testing method.
+- debuggers (×1): not an answer: These are tools, not testing techniques.
+- documentation (×1): not an answer: Not a named testing technique in the literature.
+- extra (×1): not an answer: A generic word, not a testing method.
+- extra ISTQB sample exams (×1): not an answer: Page text about exam material, not a testing technique.
+- feedback (×1): not an answer: A generic word, not a testing technique.
+- functional (×1): the model's name 'Functional testing' is already in the bank: A named test type defined in the ISTQB glossary and testing literature.
+- hardware (×1): not an answer: Physical equipment, not a testing technique.
+- integration (×1): the model's name 'Integration testing' is already in the bank: A standard named test level in ISTQB and the testing literature.
+- mirror (×1): not an answer: Not a named testing technique.
+- mobile web site (×1): not an answer: A kind of website, not a testing method.
+- navbox (×1): not an answer: A MediaWiki navigation template, not a testing technique.
+- navigational template (×1): not an answer: A wiki page template, not a testing technique.
+- next page (×1): not an answer: Page navigation text, not a testing technique.
+- non-functional (×1): the model's name 'Non-functional testing' is already in the bank: A named test category in ISTQB and ISO/IEC 25010-based testing literature.
+- object-oriented (×1): **to the Inbox** (judge unsure) as Object-oriented testing (leak): Bare term; object-oriented testing is a literature topic, but the guess is too vague to confirm as a named method.
+- parameter (×1): not an answer: A generic term, not a named testing technique.
+- performance (×1): the model's name 'Performance testing' is already in the bank: A named test type in ISTQB and standard testing references.
+- phab:T124168 (×1): not an answer: A Phabricator task identifier, not a testing technique.
+- purge (×1): not an answer: A MediaWiki cache action, not a testing technique.
+- real ISTQB exam you register for at AT*SQA (×1): not an answer: A sentence about an exam, not a testing technique.
+- register for ISTQB (×1): not an answer: An instruction to sign up for a certification, not a technique.
+- regression (×1): the model's name 'Regression testing' is already in the bank: A standard named testing practice in the ISTQB glossary and IEEE 829 literature.
+- robustness (×1): the model's name 'Robustness testing' is already in the bank: Defined as a named test type in ISO/IEC/IEEE 29119 and the ISTQB glossary.
+- scalability (×1): the model's name 'Scalability testing' is already in the bank: A named test type in the ISTQB glossary, testing behaviour as load or size grows.
+- security (×1): the model's name 'Security testing' is already in the bank: A named test type in the ISTQB glossary and ISO/IEC/IEEE 29119.
+- sidebar (×1): not an answer: A page layout element, not a testing technique.
+- standard article appendices (×1): not an answer: Wikipedia page text, not a testing technique.
+- substituted (×1): not an answer: A plain word with no testing meaning.
+- table with the collapsible attribute (×1): not an answer: An HTML or wiki markup description, not a testing technique.
+- tactics (×1): not an answer: A generic word, not a named testing technique.
+- terminal (×1): not an answer: A computing interface, not a testing technique.
+- transcluded (×1): not an answer: A wiki markup term, not a testing technique.
+- uninstall (×1): not an answer: A software maintenance action, not a testing technique.
+- versions (×1): not an answer: A plain word, not a testing technique.
+- view (×1): not an answer: A generic word, not a testing technique.
+- {title} (×1): not an answer: A template placeholder, not a testing technique.

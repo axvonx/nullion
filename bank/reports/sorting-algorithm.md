@@ -134,3 +134,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (3): natural merge sort -> merge sort, postman sort -> bucket sort, bozosort -> bogosort.
 - Rejected to design/inbox-rejected/sorting-algorithm.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:16 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/sorting-algorithm.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): J sort.
+- Folded into an existing answer as an alias (2): Histogram sort -> bucket sort, Bottom-up merge sort -> merge sort.
+- Rejected to design/inbox-rejected/sorting-algorithm.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

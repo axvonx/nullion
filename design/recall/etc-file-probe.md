@@ -1,0 +1,132 @@
+# Head-recall probe: etc-file (Name a file in /etc)
+
+Head (18 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 83% playable, bar 80%. All depths: 40 of 114 real probe answers are playable (35%); 73 only in the Inbox; 1 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- account and auth databases: gshadow, login.defs, securetty, master.passwd, subuid, subgid, login.access, doas.conf
+- filesystem and boot: crypttab, rc.local, ld.so.conf, modules, rc.conf, mke2fs.conf, filesystems, ld.so.cache, mnttab, rc.subr, modprobe.d
+- host and network lookup: hosts.allow, hosts.deny, ethers, host.conf, netgroup, hosts.equiv, mygate
+- scheduling and logging config: anacrontab, rsyslog.conf, logrotate.conf, periodic.conf, cron.allow, cron.deny, at.deny, at.allow, logrotate.d, rsyslog.d
+- shell and login settings: bash.bashrc, zshrc, zshenv, zprofile, csh.login, csh.cshrc, bash_completion, dircolors, manpath.config, bash.bash_logout
+- system identity and locale: machine-id, timezone, locale.conf, environment, lsb-release, issue.net, vconsole.conf, adjtime, locale.gen, papersize, debian_version, redhat-release
+- top-level config directories: cron.d, sudoers.d, profile.d, default, cron.daily, apparmor.d, tmpfiles.d, ld.so.conf.d, polkit-1, binfmt.d, crypto-policies, cron.hourly, cron.weekly, cron.monthly, sysctl.d, modules-load.d
+
+## Inbox only (rejected in play until promoted)
+- gshadow
+- login.defs
+- securetty
+- master.passwd
+- subuid
+- subgid
+- login.access
+- hosts.allow
+- hosts.deny
+- ethers
+- host.conf
+- netgroup
+- hosts.equiv
+- mygate
+- crypttab
+- rc.local
+- ld.so.conf
+- modules
+- rc.conf
+- mke2fs.conf
+- filesystems
+- ld.so.cache
+- mnttab
+- rc.subr
+- modprobe.d
+- machine-id
+- timezone
+- locale.conf
+- environment
+- lsb-release
+- issue.net
+- vconsole.conf
+- adjtime
+- locale.gen
+- papersize
+- debian_version
+- redhat-release
+- bash.bashrc
+- zshrc
+- zshenv
+- zprofile
+- csh.login
+- csh.cshrc
+- bash_completion
+- dircolors
+- manpath.config
+- bash.bash_logout
+- anacrontab
+- rsyslog.conf
+- logrotate.conf
+- periodic.conf
+- cron.allow
+- cron.deny
+- at.deny
+- at.allow
+- logrotate.d
+- rsyslog.d
+- cron.d
+- sudoers.d
+- profile.d
+- default
+- cron.daily
+- apparmor.d
+- tmpfiles.d
+- ld.so.conf.d
+- polkit-1
+- binfmt.d
+- crypto-policies
+- cron.hourly
+- cron.weekly
+- cron.monthly
+- sysctl.d
+- modules-load.d
+
+## Judged
+- doas.conf (×1): **to the Inbox** as doas.conf (race): It is the top-level /etc/doas.conf config for doas, which OpenBSD's base system ships and which opendoas also uses on Linux.
+
+## Covered
+- passwd
+- shadow
+- group
+- sudoers
+- shells
+- login.conf
+- hosts
+- resolv.conf
+- hostname
+- nsswitch.conf
+- services
+- protocols
+- networks
+- rpc
+- fstab
+- mtab
+- inittab
+- sysctl.conf
+- vfstab
+- ttys
+- os-release
+- motd
+- issue
+- localtime
+- profile
+- bashrc
+- inputrc
+- gettytab
+- crontab
+- syslog.conf
+- newsyslog.conf
+- ssh
+- init.d
+- systemd
+- pam.d
+- skel
+- security
+- rc.d
+- udev
+- selinux

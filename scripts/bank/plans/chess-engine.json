@@ -3,7 +3,9 @@
   "Category:Chess engines",
   "Category:Chess software",
   "Category:Top Chess Engine Championship",
-  "Category:Applied machine learning"
+  "Category:Applied machine learning",
+  "Category:Computer chess",
+  "Category:Chess computers"
  ],
  "repology": [
   {
@@ -17,25 +19,46 @@
  "covers": {
   "classical alpha-beta engines": [
    "Category:Chess engines",
+   "Category:Chess software",
    "Category:Top Chess Engine Championship",
    "repology:packman_opensuse_tumbleweed/Amusements/Games/Board/Chess"
   ],
   "neural-network engines": [
-   "Category:Chess engines",
    "Category:Applied machine learning",
+   "Category:Chess engines",
    "Category:Top Chess Engine Championship"
   ],
   "historical programs and early machines": [
+   "Category:Chess engines",
    "Category:Chess software",
-   "Category:Chess engines"
+   "Category:Computer chess"
   ],
   "dedicated hardware and chess machines": [
-   "Category:Chess software",
-   "Category:Chess engines"
+   "Category:Chess computers",
+   "Category:Chess engines",
+   "Category:Chess software"
   ],
   "hobby, teaching and tiny engines": [
    "Category:Chess engines",
+   "Category:Chess software",
    "repology:packman_opensuse_tumbleweed/Amusements/Games/Board/Chess"
+  ]
+ },
+ "main": {
+  "Applied machine learning": [
+   "Category:Applied machine learning"
+  ],
+  "Computer chess": [
+   "Category:Computer chess"
+  ],
+  "Chess software": [
+   "Category:Chess software"
+  ],
+  "Chess computers": [
+   "Category:Chess computers"
+  ],
+  "Chess engines": [
+   "Category:Chess engines"
   ]
  }
 }

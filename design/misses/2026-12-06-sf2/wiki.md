@@ -1,0 +1,475 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## wiki · Name a wiki
+- #1Lib1Ref · ×1
+- ACLs · ×1
+- AboutUs · ×1
+- Academic studies · ×1
+- Administrators · ×1
+- Affero GPL v3 · ×1
+- AfroCrowd · ×1
+- Alan MacMasters hoax · ×1
+- Allura · ×1
+- Altova MetaTeam · ×1
+- American politics · ×1
+- Annie Rauwerda · ×1
+- Apache · ×1
+- Apache Cocoon · ×1
+- Apache Velocity · ×1
+- Apple Inc · ×1
+- Apps · ×1
+- Arabic · ×1
+- Arbitration Committee · ×1
+- Arno Hollosi · ×1
+- Art+Feminism · ×1
+- Artificial intelligence · ×1
+- Astro-Databank · ×1
+- Astrological · ×1
+- AtisWiki · ×1
+- Atlassian · ×1
+- Atom · ×1
+- Ballotpedia · ×1
+- Base de datos · ×1
+- Belarus · ×1
+- Bernadette Meehan · ×1
+- Biases gender · ×1
+- Bibliography · ×1
+- Biology · ×1
+- Bloodhound · ×1
+- Bomis · ×1
+- Bomis Nupedia · ×1
+- Bots · ×1
+- Bots Lsjbot · ×1
+- Brazilian aardvark · ×1
+- Brilliant · ×1
+- Business directory · ×1
+- C# language · ×1
+- CAPTCHAs · ×1
+- CLiki Common Lisp · ×1
+- CLiki2 · ×1
+- COVID-19 pandemic · ×1
+- Canada · ×1
+- Catawiki · ×1
+- Category · ×1
+- Censorship · ×1
+- Central Desktop · ×1
+- Chalo Chatu · ×1
+- CheckUser · ×1
+- Chemistry · ×1
+- Chinese · ×1
+- Citation needed · ×1
+- Code Co-op · ×1
+- CoffeeScript · ×1
+- Colnect · ×1
+- Common Lisp · ×1
+- Community · ×1
+- Comparison · ×1
+- Components · ×1
+- Composer · ×1
+- Computer programming · ×1
+- Concursive · ×1
+- Content use · ×1
+- Controversies · ×1
+- Conway's Game of Life · ×1
+- Copyright · ×1
+- Copyright Evidence · ×1
+- Coverage · ×1
+- Creative Commons · ×1
+- Creole · ×1
+- Criticism · ×1
+- Criticism of Islam · ×1
+- Cultural · ×1
+- Cunningham & Cunningham · ×1
+- DBpedia · ×1
+- Darcs · ×1
+- Dariusz Jemielniak · ×1
+- Data backend · ×1
+- David Gerard · ×1
+- Davis · ×1
+- DavisWiki · ×1
+- Death · ×1
+- Deletion of articles · ×1
+- Delphi · ×1
+- Denny Vrandečić · ×1
+- Depths of Wikipedia · ×1
+- Diplomacy · ×1
+- Diplopedia · ×1
+- Disputes · ×1
+- Django · ×1
+- Donald Trump · ×1
+- Doopedia · ×1
+- Doosan Donga · ×1
+- Douglas Engelbart · ×1
+- Drag-and-drop · ×1
+- Drupal · ×1
+- Earth · ×1
+- EcuRed · ×1
+- Edit count · ×1
+- Edit wars · ×1
+- Edit-a-thon · ×1
+- Electronic media · ×1
+- Encyclopedia · ×1
+- Encyclopedic · ×1
+- English · ×1
+- English Wikipedia · ×1
+- Enterprise wiki · ×1
+- Erik Möller · ×1
+- Esra'a Al Shafei · ×1
+- Essjay controversy · ×1
+- Events · ×1
+- FCKeditor · ×1
+- Fact-checking · ×1
+- Fallout Wiki · ×1
+- Fallout series · ×1
+- Fan · ×1
+- Fan list · ×1
+- Fanlore · ×1
+- File system · ×1
+- Films · ×1
+- First edit · ×1
+- Flat-file · ×1
+- Flat-file database · ×1
+- FlexWiki · ×1
+- Florence Devouard · ×1
+- Folklore · ×1
+- Foodista.com · ×1
+- French · ×1
+- Fringe · ×1
+- Fringepedia · ×1
+- GCTools · ×1
+- GCpedia · ×1
+- GCwiki · ×1
+- GPLv2 · ×1
+- GPLv3 · ×1
+- Gardenology.org · ×1
+- Gene Wiki · ×1
+- Genealogy · ×1
+- General Public License · ×1
+- Geo-Wiki · ×1
+- GeoNames · ×1
+- German · ×1
+- Giant Bomb · ×1
+- Git · ×1
+- GitHub · ×1
+- GitLab · ×1
+- GitLab wikis · ×1
+- Glottopedia · ×1
+- Go · ×1
+- Google and Wikipedia · ×1
+- GraphViz · ×1
+- Gynopedia · ×1
+- HTML editors · ×1
+- Handwiki · ×1
+- Haskell · ×1
+- Health information · ×1
+- Henryk Batuta hoax · ×1
+- Heroes · ×1
+- Heroes Wiki · ×1
+- Hidden Palace · ×1
+- Himalayan Buddhism · ×1
+- History of wikis · ×1
+- Honors · ×1
+- IBM Connections · ×1
+- ICANNWiki · ×1
+- ICE List · ×1
+- Ignore all rules · ×1
+- Infinite canvas · ×1
+- Intelligence · ×1
+- Intellipedia · ×1
+- Internet Governance · ×1
+- Internet memes · ×1
+- Islam · ×1
+- J.R.R. Tolkien · ×1
+- James Heilman · ×1
+- Jar'Edo Wens hoax · ×1
+- Jason Moore · ×1
+- Java · ×1
+- JavaScript · ×1
+- Jimmy Wales · ×1
+- Jive · ×1
+- Jive Software · ×1
+- Joplin · ×1
+- JosWiki · ×1
+- Journler · ×1
+- JurisPedia · ×1
+- Kallithea · ×1
+- Karlsruhe · ×1
+- Katherine Maher · ×1
+- Kiwix · ×1
+- Knight Foundation · ×1
+- Know Your Meme · ×1
+- La Frikipedia · ×1
+- LaTeX · ×1
+- Larry Sanger · ×1
+- Law · ×1
+- Lee Daniel Crocker · ×1
+- LifeWiki · ×1
+- Liferay · ×1
+- Lifewire · ×1
+- Lila Tretikov · ×1
+- Linux · ×1
+- Lisa Seitz-Gruwell · ×1
+- List · ×1
+- List Category · ×1
+- List History · ×1
+- List of Wikipedias · ×1
+- List of largest wikis · ×1
+- List of wiki software · ×1
+- List of wikis · ×1
+- Listen to Wikipedia · ×1
+- LocalWiki list · ×1
+- Logo · ×1
+- Lost · ×1
+- Lost Media Wiki · ×1
+- Lost media · ×1
+- Lsjbot · ×1
+- LyricWiki · ×1
+- Lyrics · ×1
+- MS SQL Server · ×1
+- Mac OS X Server · ×1
+- Magna Carta · ×1
+- Magnus Manske · ×1
+- Map · ×1
+- Maps · ×1
+- MariaDB · ×1
+- Mark Guzdial · ×1
+- Markdown · ×1
+- Maryana Iskander · ×1
+- María Sefidari · ×1
+- Mascots · ×1
+- MathJax · ×1
+- MathML · ×1
+- Mathematics · ×1
+- Medical · ×1
+- Mercurial · ×1
+- MicroWiki · ×1
+- Microsoft · ×1
+- Microsoft Office · ×1
+- Microsoft OneNote · ×1
+- Microsoft SQL Server · ×1
+- Microsoft SharePoint · ×1
+- Midgard Wiki · ×1
+- Mind maps · ×1
+- MindTouch · ×1
+- Miscellaneous · ×1
+- Mobile · ×1
+- Molly White · ×1
+- Mono · ×1
+- Monoskop · ×1
+- Monuments · ×1
+- Morten Pahle · ×1
+- Music · ×1
+- MyInfo · ×1
+- MySQL · ×1
+- MyWikiBiz · ×1
+- Name · ×1
+- News · ×1
+- Nginx · ×1
+- Node.js · ×1
+- Notable · ×1
+- Nupedia · ×1
+- On-Line System · ×1
+- Online Community · ×1
+- Online communities · ×1
+- OpenDocument · ×1
+- OpenStreetMap · ×1
+- OpenWetWare · ×1
+- Operation Orangemoody · ×1
+- Oracle · ×1
+- Org-mode · ×1
+- Other languages · ×1
+- Outliner · ×1
+- Overview · ×1
+- PC games · ×1
+- PCGamingWiki · ×1
+- Pandoc · ×1
+- Parody · ×1
+- Parody-themed · ×1
+- People · ×1
+- Perennial sources list · ×1
+- Perl · ×1
+- Persian · ×1
+- Personal · ×1
+- Personal wikis · ×1
+- Peter Thoeny · ×1
+- Plagiarism · ×1
+- PlanetMath · ×1
+- PostgreSQL · ×1
+- Pound · ×1
+- Pride · ×1
+- Primary sources · ×1
+- Print Wikipedia · ×1
+- Proprietary · ×1
+- Python · ×1
+- QRpedia · ×1
+- Qiuwen Baike · ×1
+- Quotations · ×1
+- Rack · ×1
+- Raju Narisetti · ×1
+- Rangjung Yeshe Wiki · ×1
+- Rebecca MacKinnon · ×1
+- Redmine · ×1
+- References and analysis · ×1
+- Regular Expressions · ×1
+- Related · ×1
+- Reliability · ×1
+- Repository · ×1
+- Resistance Manual · ×1
+- Richmond & Schoentrup · ×1
+- Ruby · ×1
+- Ruby on Rails · ×1
+- Russo-Ukrainian war · ×1
+- SCP Foundation · ×1
+- SKYbrary · ×1
+- SNPedia · ×1
+- SQLite · ×1
+- SQLite3 · ×1
+- Science · ×1
+- Science fiction · ×1
+- Science information · ×1
+- Scientology · ×1
+- Seedfeeder · ×1
+- Semantic · ×1
+- Semantic MediaWiki · ×1
+- Semantic Web · ×1
+- Sergei Chekanov · ×1
+- SharePoint · ×1
+- SharePoint Foundation · ×1
+- SharePoint Server · ×1
+- Shi'a · ×1
+- Signs of AI writing · ×1
+- Social Networking · ×1
+- Social networking · ×1
+- Software · ×1
+- Software comparison · ×1
+- Spam · ×1
+- Spanish · ×1
+- Spanish language · ×1
+- Sqlite · ×1
+- Squeak · ×1
+- Squid · ×1
+- Stadtwiki Karlsruhe · ×1
+- Star Trek · ×1
+- Star Wars · ×1
+- Steven Pruitt · ×1
+- Subversion · ×1
+- Sue Gardner · ×1
+- Supernatural · ×1
+- Supernatural Wiki · ×1
+- TV Tropes · ×1
+- TWiki.org · ×1
+- Telligent · ×1
+- TermWiki · ×1
+- The Cutting Room Floor · ×1
+- The Elder Scrolls · ×1
+- The Hidden Wiki · ×1
+- The Iraq War · ×1
+- The Signpost · ×1
+- Tibetan Dictionary · ×1
+- TipiWiki · ×1
+- Tolkien Gateway · ×1
+- Travel · ×1
+- Travel guide · ×1
+- Travellerspoint · ×1
+- Triplestores · ×1
+- Types · ×1
+- UK LGBT History Project · ×1
+- USB flash drives · ×1
+- United Kingdom · ×1
+- United States · ×1
+- University of Glasgow · ×1
+- Unix · ×1
+- Unsolved problems · ×1
+- VMWare · ×1
+- VMware · ×1
+- Vandalism · ×1
+- Verint Systems · ×1
+- Vienna · ×1
+- Vienna History Wiki · ×1
+- Vim · ×1
+- Viola angustifolia · ×1
+- VisualEditor · ×1
+- WYSIWYG editing · ×1
+- Wapedia · ×1
+- Warcraft · ×1
+- Ward Cunningham · ×1
+- Web directory · ×1
+- Web feeds · ×1
+- Weintraub controversy · ×1
+- WhizFolders · ×1
+- Whizfolders · ×1
+- WikEM · ×1
+- Wikenigma · ×1
+- Wiki Indaba · ×1
+- Wiki Loves · ×1
+- Wiki Server · ×1
+- Wiki Workers United · ×1
+- Wiki farms · ×1
+- Wiki hosting service · ×1
+- Wiki rabbit hole · ×1
+- Wiki software · ×1
+- Wiki survey · ×1
+- WikiAnswers · ×1
+- WikiApiary · ×1
+- WikiArt · ×1
+- WikiBase · ×1
+- WikiConference India · ×1
+- WikiIslam · ×1
+- WikiMedia · ×1
+- WikiProject · ×1
+- WikiReader · ×1
+- WikiShia · ×1
+- WikiStats · ×1
+- WikiTree · ×1
+- Wikigacha · ×1
+- Wikiloc · ×1
+- Wikimania · ×1
+- Wikimapia · ×1
+- Wikimedia · ×1
+- Wikimedia Foundation · ×1
+- Wikimedia News · ×1
+- Wikimedia movement · ×1
+- Wikimedia project · ×1
+- Wikimedian of the Year · ×1
+- Wikipedia Monument · ×1
+- Wikipedia Zero · ×1
+- Wikipedia in India · ×1
+- Wikipedia list · ×1
+- Wikipedian in residence · ×1
+- Wikipediocracy · ×1
+- Wikiracing · ×1
+- Wikis · ×1
+- Wikis and education · ×1
+- Wikitext · ×1
+- Wikiwand · ×1
+- Wiktionary list · ×1
+- Windows · ×1
+- WoWWiki · ×1
+- Women in Red · ×1
+- Wowpedia · ×1
+- Wowpedia / WoWWiki · ×1
+- YukiWiki · ×1
+- Zhemao hoaxes · ×1
+- books · ×1
+- conservative Christian · ×1
+- fork · ×1
+- git · ×1
+- i18n · ×1
+- ja · ×1
+- list · ×1
+- mw:Hosting services · ×1
+- nLab · ×1
+- news · ×1
+- pandoc · ×1
+- portal · ×1
+- reCAPTCHA · ×1
+- relate · ×1
+- removed · ×1
+- scholar · ×1
+- shell · ×1
+- smasi App · ×1
+- syncs · ×1
+- umanle S.R.L · ×1
+- weblog · ×1
+- wiki · ×1
+- wikis · ×1

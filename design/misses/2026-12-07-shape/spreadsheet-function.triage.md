@@ -1,0 +1,219 @@
+# Missed-guess triage: spreadsheet-function.md (2026-12-07)
+
+## spreadsheet-function · Name a spreadsheet function
+
+- Text (×1): already in the bank
+- + value + (×1): not an answer: Stray symbols, not a function name.
+- /text/scalc/01/04060100.xhp (×1): not an answer: A LibreOffice help file path, not a function name.
+- AI for education (×1): not an answer: Web page text, not a function.
+- Abbreviations (×1): not an answer: Web page text, not a function.
+- About Microsoft (×1): not an answer: Web page text, not a function.
+- About our ads (×1): not an answer: Web page text, not a function.
+- Accessibility (×1): not an answer: Web page text, not a function.
+- Account & billing (×1): not an answer: Web page text, not a function.
+- Account profile (×1): not an answer: Web page text, not a function.
+- Add formulas & functions (×1): not an answer: Web page text, not a function.
+- Add-in (×1): not an answer: Add-ins are excluded, and this is a category name rather than a function.
+- Array (×1): not an answer: A concept (array formulas), not a built-in function by this name.
+- Ask LibreOffice (×1): not an answer: Web page text, not a function.
+- Azure (×1): not an answer: A Microsoft cloud platform, not a spreadsheet function.
+- BETA.INVn (×1): not an answer: Not a real function name; a typo of Excel's BETA.INV.
+- BINOM.DIST.RANGE (×1): **to the Inbox** as BINOM.DIST.RANGE (heisenbug): A real Excel statistical function (also in LibreOffice).
+- BYCOL function (×1): the model's name 'BYCOL' is already in the bank: A real Excel 365 LAMBDA helper function.
+- CUBEMEMBERPROPERTY (×1): **to the Inbox** as CUBEMEMBERPROPERTY (heisenbug): A real Excel OLAP cube function.
+- CUBERANKEDMEMBER (×1): **to the Inbox** as CUBERANKEDMEMBER (heisenbug): A real Excel OLAP cube function.
+- Calc Functions Home (×1): not an answer: A LibreOffice help page title, not a function.
+- Careers (×1): not an answer: Web page text, not a function.
+- Certified Refurbished (×1): not an answer: Web page text, not a function.
+- Communities (×1): not an answer: Web page text, not a function.
+- Community (×1): not an answer: Web page text, not a function.
+- Community Blogs (×1): not an answer: Web page text, not a function.
+- Community forums (×1): not an answer: A website section, not a spreadsheet function.
+- Company news (×1): not an answer: A website section, not a spreadsheet function.
+- Consumer Health Privacy (×1): not an answer: A Microsoft privacy policy page, not a spreadsheet function.
+- Contact Microsoft (×1): not an answer: A support page link, not a spreadsheet function.
+- Data types and dot functions in Excel (×1): not an answer: Page title text, not a single named function.
+- Database (×1): not an answer: A general category; Excel's database functions are named individually (DSUM, DCOUNT, etc.).
+- Date & Time (×1): not an answer: A function category heading, not a function.
+- Deals for students and parents (×1): not an answer: A Microsoft store page, not a spreadsheet function.
+- Design (×1): not an answer: A general word or page section, not a spreadsheet function.
+- Deutsch (×1): not an answer: The German language, not a spreadsheet function.
+- Developer (×1): not an answer: A general role or website section, not a spreadsheet function.
+- Development (×1): not an answer: A general word or website section, not a spreadsheet function.
+- Devices for education (×1): not an answer: A Microsoft product page, not a spreadsheet function.
+- Diversity (×1): not an answer: A general word or website section, not a spreadsheet function.
+- Diversity and inclusion (×1): not an answer: A Microsoft corporate page, not a spreadsheet function.
+- Docs Development (×1): not an answer: A documentation section name, not a spreadsheet function.
+- Document Liberation Project (×1): not an answer: An open-source project for document import, not a spreadsheet function.
+- Documentation (×1): not an answer: A general word for docs, not a spreadsheet function.
+- Documentation Home (×1): not an answer: A website navigation page, not a spreadsheet function.
+- Documentation/Calc_Functions/Tabulator_langs (×1): not an answer: A URL path fragment from LibreOffice docs, not a function name.
+- Download Center (×1): not an answer: A Microsoft website page, not a spreadsheet function.
+- Dynamics 365 (×1): not an answer: A Microsoft business software suite, not a spreadsheet function.
+- Education (×1): not an answer: A general word or website section, not a spreadsheet function.
+- Educator training and development (×1): not an answer: A Microsoft education page, not a spreadsheet function.
+- Engineering (×1): not an answer: Excel's engineering function category, not an individual function.
+- English (×1): not an answer: A language, not a spreadsheet function.
+- Events (×1): not an answer: A generic word; not a built-in function in Excel, Calc or Sheets.
+- Excel Tech Community (×1): not an answer: Microsoft's community forum, not a function.
+- Explore Copilot (×1): not an answer: A Microsoft product feature, not a function.
+- Explore Microsoft products (×1): not an answer: Page text, not a function.
+- FORECAST.ETS.ADD (×1): **to the Inbox** as FORECAST.ETS.ADD (race): Built-in LibreOffice Calc function (ETS additive forecast).
+- FORECAST.ETS.CONFINT (×1): **to the Inbox** as FORECAST.ETS.CONFINT (race): Built-in Excel function returning ETS forecast confidence intervals.
+- FORECAST.ETS.MULT (×1): **to the Inbox** as FORECAST.ETS.MULT (race): Built-in LibreOffice Calc function (ETS multiplicative forecast).
+- FORECAST.ETS.PI.ADD (×1): **to the Inbox** as FORECAST.ETS.PI.ADD (heisenbug): Built-in LibreOffice Calc function (ETS prediction interval, additive).
+- FORECAST.ETS.PI.MULT (×1): **to the Inbox** as FORECAST.ETS.PI.MULT (heisenbug): Built-in LibreOffice Calc function (ETS prediction interval, multiplicative).
+- FORECAST.ETS.SEASONALITY (×1): **to the Inbox** as FORECAST.ETS.SEASONALITY (race): Built-in Excel function returning the ETS seasonal pattern length.
+- FORECAST.ETS.STAT (×1): **to the Inbox** as FORECAST.ETS.STAT (race): Built-in Excel function returning ETS statistical values.
+- FORECAST.ETS.STAT.ADD (×1): **to the Inbox** as FORECAST.ETS.STAT.ADD (heisenbug): Built-in LibreOffice Calc function (ETS statistics, additive).
+- FORECAST.ETS.STAT.MULT (×1): **to the Inbox** as FORECAST.ETS.STAT.MULT (heisenbug): Built-in LibreOffice Calc function (ETS statistics, multiplicative).
+- Financial (×1): not an answer: A function category name, not a function.
+- Flexible Payments (×1): not an answer: Not a spreadsheet function.
+- Forecasting (×1): not an answer: A function category name, not a function.
+- Forecasting functions (×1): not an answer: A category description, not a function.
+- Function (×1): not an answer: A generic word, not a named function.
+- Function name (×1): not an answer: A generic phrase, not a function.
+- Functions and formulas (×1): not an answer: Page text, not a function.
+- Gemini in Docs Editors (×1): not an answer: A Google Workspace feature, not a function.
+- GetFieldNames (×1): not an answer: Not a built-in function in Excel, Calc or Sheets.
+- GetFieldValues (×1): not an answer: Not a built-in function in Excel, Calc or Sheets.
+- GetFields (×1): not an answer: Not a built-in function in Excel, Calc or Sheets.
+- Google Docs Editors (×1): not an answer: Product suite name, not a spreadsheet function.
+- Google Docs Editors Help (×1): not an answer: Help page title, not a function.
+- Google Help (×1): not an answer: Support site name, not a function.
+- Google Sheets function list (×1): not an answer: Refers to a list of functions, not a single function.
+- Google Web Search (×1): not an answer: Web search service, not a spreadsheet function.
+- Google Workspace with Gemini feature (×1): not an answer: Product feature description, not a function.
+- Hardware warranties (×1): not an answer: Page text about warranties, unrelated to spreadsheets.
+- HasField (×1): not an answer: Protocol Buffers method, not a spreadsheet function.
+- Help Center (×1): not an answer: Support page name, not a function.
+- Here's a video about using the IF function (×1): not an answer: Page text describing a video, not a function name.
+- HoloLens (×1): not an answer: Microsoft mixed-reality headset, not a function.
+- How to buy for your school (×1): not an answer: Page text about purchasing, not a function.
+- HowTo (×1): not an answer: Generic word or markup type, not a spreadsheet function.
+- Iain Roberts (×1): not an answer: Person's name, not a function.
+- Impressum (×1): not an answer: German legal-notice page, not a function.
+- Information (×1): not an answer: Generic word; the INFO function would need to be named as such.
+- Investors (×1): not an answer: Page or group name, not a function.
+- Jean Hollis Weber (×1): not an answer: Person's name, not a function.
+- Learn more (×1): not an answer: Link text, not a function.
+- Learn more about the SHEET function (×1): not an answer: Page text; SHEET is a real function but this is not a bare function name.
+- Learn more about the SHEETS function (×1): not an answer: Page text; SHEETS is a real function but this is not a bare function name.
+- Learn more about the differences (×1): not an answer: Page text, not a function.
+- Learn more about unsupported functions in Sheets (×1): not an answer: Page text, not a specific function.
+- LibreOffice (×1): not an answer: Office suite name, not a function.
+- LibreOffice 26.8 Help (×1): not an answer: Help page title, not a function.
+- LibreOffice Books (×1): not an answer: A product or documentation section name, not a spreadsheet function.
+- List of functions (×1): not an answer: A documentation page title, not a function.
+- Localization (×1): not an answer: A general term, not a spreadsheet function.
+- Logical (×1): not an answer: A function category heading in Excel and Calc, not a function itself.
+- MULTIPLE.OPERATIONS (×1): **to the Inbox** as MULTIPLE.OPERATIONS (race): A built-in LibreOffice Calc function that evaluates formulas with substituted variable values, documented in its Help.
+- Macros (×1): not an answer: A general feature of spreadsheet apps, not a built-in function.
+- Magnus Adielsson (×1): not an answer: A person's name, not a spreadsheet function.
+- Manage cookies (×1): not an answer: Website interface text, not a function.
+- Marketing (×1): not an answer: A general business term, not a function.
+- Math and trigonometry functions (×1): not an answer: A function category heading, not a single function.
+- Mathematical (×1): not an answer: An adjective and category label, not a function.
+- Microsoft 365 (×1): not an answer: A product suite, not a spreadsheet function.
+- Microsoft 365 Admins (×1): not an answer: A site or audience name, not a function.
+- Microsoft 365 Education (×1): not an answer: A product offering, not a function.
+- Microsoft AI (×1): not an answer: A company division or brand, not a function.
+- Microsoft Copilot (×1): not an answer: An AI assistant product, not a spreadsheet function.
+- Microsoft Developer (×1): not an answer: A website or program name, not a function.
+- Microsoft Learn (×1): not an answer: A documentation platform, not a function.
+- Microsoft Marketplace (×1): not an answer: A store for apps and services, not a function.
+- Microsoft Power Platform (×1): not an answer: A product suite, not a spreadsheet function.
+- Microsoft Security (×1): not an answer: A product area, not a function.
+- Microsoft Store support (×1): not an answer: A support page, not a function.
+- Microsoft Teams (×1): not an answer: A collaboration app, not a spreadsheet function.
+- Microsoft Teams for Education (×1): not an answer: A product offering, not a function.
+- Microsoft Tech Community (×1): not an answer: A community forum, not a function.
+- Microsoft in education (×1): not an answer: A Microsoft education program or web page, not a spreadsheet function.
+- Mozilla Public License v2.0 (×1): not an answer: A software license, not a spreadsheet function.
+- NETWORKDAYS.INTL (×1): **to the Inbox** as NETWORKDAYS.INTL (race): Built-in Excel and Google Sheets function that counts working days with custom weekend patterns.
+- NETWORKDAYS_EXCEL2003 (×1): **to the Inbox** (judge unsure) as NETWORKDAYS_EXCEL2003 (heisenbug): Possibly a LibreOffice compatibility-internal name, but I cannot confirm it is a user-facing built-in function.
+- Nederlands (×1): not an answer: The Dutch language name, not a spreadsheet function.
+- Nextcloud (×1): not an answer: A self-hosted cloud platform, not a spreadsheet function.
+- OPT_PROB_INMONEY (×1): **to the Inbox** (judge unsure) as OPT_PROB_INMONEY (heisenbug): I do not recognise this as a built-in spreadsheet function and cannot confirm it is one.
+- Office (×1): not an answer: A Microsoft product suite, not a function.
+- Official Publications (×1): not an answer: A publications category, not a spreadsheet function.
+- OneDrive (×1): not an answer: A cloud storage service, not a function.
+- OneNote (×1): not an answer: A note-taking application, not a function.
+- Operator (×1): not an answer: A generic term for operators such as + or =, not a named built-in function.
+- Operators (×1): not an answer: A generic term for operators, not a named built-in function.
+- Order tracking (×1): not an answer: A business process, not a spreadsheet function.
+- Other Resources (×1): not an answer: Website page text, not a spreadsheet function.
+- Outlook (×1): not an answer: A Microsoft email application, not a function.
+- PC Accessories (×1): not an answer: A product category, not a spreadsheet function.
+- PC Gaming (×1): not an answer: A hobby or product category, not a spreadsheet function.
+- Peter Kupfer (×1): not an answer: A person's name, not a spreadsheet function.
+- Please support us! (×1): not an answer: Website page text, not a spreadsheet function.
+- Privacy (×1): not an answer: A general concept or page title, not a spreadsheet function.
+- Privacy Statement (×1): not an answer: A legal document, not a spreadsheet function.
+- Privacy at Microsoft (×1): not an answer: A Microsoft web page title, not a spreadsheet function.
+- Product safety (×1): not an answer: A consumer or regulatory topic, not a spreadsheet function.
+- Recycling (×1): not an answer: A general concept, not a spreadsheet function.
+- Redmine (×1): not an answer: Redmine is a project-management web application, not a spreadsheet function.
+- Reference data from other sheets (×1): not an answer: This is help-page text, not a function name.
+- RemoveFields (×1): not an answer: Record.RemoveFields is a Power Query M language function, not a built-in worksheet function of Excel, Calc or Sheets.
+- Report a support scam (×1): not an answer: This is page text, not a function name.
+- Returns (×1): not an answer: This is a generic word or heading, not a function name.
+- Richard Barnes (×1): not an answer: This is a person's name, not a function.
+- Safety & eco (×1): not an answer: This is page text, not a function name.
+- Satzung (×1): not an answer: This is the German word for statute or bylaws, not a function.
+- See BINOMDIST (×1): not an answer: This is link text; BINOMDIST is a real function, but the guess as typed is page text.
+- See the sum & average (×1): not an answer: This is page text, not a function name.
+- Send feedback about our Help Center (×1): not an answer: This is page text, not a function name.
+- SetEntityText (×1): not an answer: This is not a built-in spreadsheet function in Excel, Calc or Sheets.
+- SetFields (×1): not an answer: This is not a built-in spreadsheet function in Excel, Calc or Sheets.
+- SetIcon (×1): not an answer: This is not a built-in spreadsheet function in Excel, Calc or Sheets.
+- SetNumberFormat (×1): not an answer: This is a property in the Office.js API, not a built-in worksheet function.
+- Sitemap (×1): not an answer: This is a website page, not a function.
+- Skip to main content (×1): not an answer: This is web navigation text, not a function name.
+- Small Business (×1): not an answer: This is page text, not a function name.
+- Software companies (×1): not an answer: This is page text, not a function name.
+- Spreadsheet (×1): not an answer: This is the general category, not a specific function.
+- Statistical (×1): not an answer: This is a function category label, not a specific function.
+- Statistical functions (×1): not an answer: This is a function category label, not a specific function.
+- Statutes (×1): not an answer: This is a generic word, not a function name.
+- Submit feedback (×1): not an answer: This is page text, not a function name.
+- Support (×1): not an answer: This is a generic word or page text, not a function name.
+- Support for AI marketplace apps (×1): not an answer: Page text, not a spreadsheet function.
+- Surface (×1): not an answer: Microsoft hardware brand, not a spreadsheet function.
+- Surface Hub (×1): not an answer: Microsoft hardware product, not a spreadsheet function.
+- Surface Laptop (×1): not an answer: Microsoft hardware product, not a spreadsheet function.
+- Surface Laptop Ultra (×1): not an answer: Hardware product name, not a spreadsheet function.
+- Surface Pro (×1): not an answer: Microsoft hardware product, not a spreadsheet function.
+- Surface RTX Spark Dev Box (×1): not an answer: Hardware product name, not a spreadsheet function.
+- Sustainability (×1): not an answer: Web page text, not a spreadsheet function.
+- Terms of Service (×1): not an answer: Legal page text, not a spreadsheet function.
+- Terms of use (×1): not an answer: Legal page text, not a spreadsheet function.
+- The foundation (×1): not an answer: Not a spreadsheet function.
+- Top of Page (×1): not an answer: Website navigation text, not a spreadsheet function.
+- Trademarks (×1): not an answer: Legal page text, not a spreadsheet function.
+- Try your keywords on Google Web Search (×1): not an answer: Search page text, not a spreadsheet function.
+- Türkçe (×1): not an answer: Language name, not a spreadsheet function.
+- Visual Studio (×1): not an answer: IDE, not a spreadsheet function.
+- WEEKNUM_EXCEL2003 (×1): **to the Inbox** (judge unsure) as WEEKNUM_EXCEL2003 (heisenbug): Unfamiliar identifier that may be an internal or compatibility name rather than a documented built-in; needs reviewer check.
+- Weblate (×1): not an answer: Localization platform, not a spreadsheet function.
+- Website (×1): not an answer: Generic web term, not a spreadsheet function.
+- Why buy from Microsoft Store (×1): not an answer: Store page text, not a spreadsheet function.
+- Wiki Help (×1): not an answer: Wiki navigation text, not a spreadsheet function.
+- Wiki Home (×1): not an answer: Wiki navigation text, not a spreadsheet function.
+- Windows (×1): not an answer: Operating system, not a spreadsheet function.
+- Windows 11 apps (×1): not an answer: Software category, not a spreadsheet function.
+- Xbox (×1): not an answer: Console brand, not a spreadsheet function.
+- Your Privacy Choices Opt-Out Icon Your Privacy Choices (×1): not an answer: Website page text, not a spreadsheet function.
+- change the language of Google Sheets functions (×1): not an answer: An instruction or help topic, not a function name.
+- changes (×1): not an answer: A generic word; neither Excel, LibreOffice Calc nor Google Sheets has a built-in function by this name.
+- español (×1): not an answer: A language name, not a function.
+- français (×1): not an answer: A language name, not a function.
+- function (×1): not an answer: The generic word itself, not a named built-in function.
+- gemini.google.com (×1): not an answer: A website domain, not a spreadsheet function.
+- https://creativecommons.org/licenses/by/2.0/ (×1): not an answer: A URL to a license page, not a function.
+- https://creativecommons.org/licenses/by/2.0/legalcode (×1): not an answer: A URL to a license text, not a function.
+- https://www.gnu.org/licenses/gpl.html (×1): not an answer: A URL to the GPL license, not a function.
+- italiano (×1): not an answer: A language name, not a function.
+- português do Brasil (×1): not an answer: A language name, not a function.
+- trademark policy (×1): not an answer: A legal policy page title, not a function.
+- čeština (×1): not an answer: A language name, not a function.

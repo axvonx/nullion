@@ -1,0 +1,275 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## supercomputer-pre-2000 · Name a supercomputer built before 2000
+- AN/FSQ-7 · ×1
+- ASCI White · ×1
+- ASICs · ×1
+- Acquisitions · ×1
+- Alias Research · ×1
+- Alpha · ×1
+- Altix · ×1
+- Antonio Neri · ×1
+- Apollo · ×1
+- ArcSight · ×1
+- Aruba Networks · ×1
+- Atalla · ×1
+- Atlas · ×1
+- Berlin · ×1
+- BladeSystem · ×1
+- Bletchley Park · ×1
+- Blue Gene/L · ×1
+- Blue Gene/Q · ×1
+- Blue Waters · ×1
+- Boulder · ×1
+- CDC · ×1
+- CDC 8600 · ×1
+- CM-5/1024 · ×1
+- CP-PACS · ×1
+- CRC Press · ×1
+- Canada · ×1
+- Challenge · ×1
+- Challenge M · ×1
+- Chapter 11 · ×1
+- China · ×1
+- Chippewa Falls · ×1
+- Cloud Cruiser · ×1
+- CloudSystem · ×1
+- Cold War · ×1
+- Communications Res. Lab · ×1
+- Company · ×1
+- Convex Computer · ×1
+- Cornell Theory Center · ×1
+- Cray · ×1
+- Cray APP · ×1
+- Cray CS6400 · ×1
+- Cray CX1 · ×1
+- Cray CX1000 · ×1
+- Cray EL90 · ×1
+- Cray Inc · ×1
+- Cray MTA-2 · ×1
+- Cray Red Storm · ×1
+- Cray Research · ×1
+- Cray S-MP · ×1
+- Cray SX-6 · ×1
+- Cray XC30 · ×1
+- Cray XC40 · ×1
+- Cray XC50 · ×1
+- Cray XD1 · ×1
+- Cray XE6 · ×1
+- Cray XK6 · ×1
+- Cray XK7 · ×1
+- Cray XMS · ×1
+- Cray XMT · ×1
+- Cray XT3 · ×1
+- Cray XT4 · ×1
+- Cray XT5 · ×1
+- Cray XT6 · ×1
+- Crimson · ×1
+- DXC Technology · ×1
+- David J. Brown · ×1
+- Defense Research Agency · ×1
+- Development over Time · ×1
+- Discover · ×1
+- Divestitures · ×1
+- Divisions · ×1
+- ENIAC · ×1
+- ERA 1103 · ×1
+- Earth Simulator · ×1
+- El Capitan · ×1
+- Elan · ×1
+- Enscribe · ×1
+- Erich Strohmaier · ×1
+- EuroHPC · ×1
+- Extreme · ×1
+- FLOPS · ×1
+- Ferranti International · ×1
+- Finland · ×1
+- Flops · ×1
+- Ford Motor Company · ×1
+- Fortran · ×1
+- Founded · ×1
+- Founder · ×1
+- Fuel · ×1
+- Fugaku · ×1
+- Fuji Heavy Industries · ×1
+- Fujitsu · ×1
+- Geometry Engine · ×1
+- Germany · ×1
+- Green500 November 2026 · ×1
+- HPE Cray · ×1
+- HPE Networking · ×1
+- Hans Werner Meuer · ×1
+- Hardware · ×1
+- Headquarters · ×1
+- Helion · ×1
+- Herb Kuta · ×1
+- Hewlett-Packard · ×1
+- Historical Charts · ×1
+- Hitachi · ×1
+- Hokkaido University · ×1
+- IBM · ×1
+- IPS · ×1
+- Image format · ×1
+- Impact · ×1
+- Indigo · ×1
+- Indigo2 · ×1
+- Indy · ×1
+- InfiniteReality · ×1
+- Intel · ×1
+- International · ×1
+- IrisVision · ×1
+- Itanium · ×1
+- Jaguar · ×1
+- James H. Clark · ×1
+- Japan · ×1
+- June 2005 Highlights · ×1
+- June 2006 Highlights · ×1
+- June 2007 Highlights · ×1
+- June 2008 Highlights · ×1
+- June 2009 Highlights · ×1
+- June 2010 Highlights · ×1
+- June 2011 Highlights · ×1
+- June 2012 Highlights · ×1
+- June 2013 Highlights · ×1
+- June 2014 Highlights · ×1
+- June 2015 Highlights · ×1
+- June 2016 Highlights · ×1
+- June 2017 Highlights · ×1
+- June 2018 Highlights · ×1
+- June 2020 Press Release · ×1
+- Junos OS · ×1
+- K computer · ×1
+- Kajaani · ×1
+- Key people · ×1
+- Konrad Zuse · ×1
+- Kroyer Films · ×1
+- Kurt Akeley · ×1
+- Kyoto University · ×1
+- LINPACK benchmarks · ×1
+- Lawrence Livermore · ×1
+- Leadership · ×1
+- Leibniz Rechenzentrum · ×1
+- Linux · ×1
+- Los Alamos · ×1
+- MIPS · ×1
+- MapR · ×1
+- Marc Hannah · ×1
+- McGuire Air Force Base · ×1
+- Meteorological Office · ×1
+- Microsoft · ×1
+- Minneapolis · ×1
+- Monitors · ×1
+- Motorola 68000 · ×1
+- NEC · ×1
+- NUMAlink · ×1
+- National · ×1
+- Net income · ×1
+- Networking · ×1
+- Nimble Storage · ×1
+- Nintendo 64 · ×1
+- NonStop · ×1
+- NonStop SQL · ×1
+- Nvidia · ×1
+- Octane · ×1
+- Onyx · ×1
+- Onyx 3000 · ×1
+- Onyx2 · ×1
+- OpenACC · ×1
+- OpenCall · ×1
+- OpenGL · ×1
+- OpenLDI · ×1
+- OpenMP · ×1
+- Opteron · ×1
+- Origin 200 · ×1
+- Origin 2000 · ×1
+- Origin 3000 · ×1
+- Paragon XP/S 140 · ×1
+- Parent · ×1
+- Patricia Russo · ×1
+- Paul Haeberli · ×1
+- People · ×1
+- Performance Development · ×1
+- Petroleum Company · ×1
+- Plessey Co · ×1
+- PowerPC · ×1
+- Prism · ×1
+- ProLiant · ×1
+- Products · ×1
+- RealityEngine · ×1
+- Red Storm · ×1
+- Related · ×1
+- Remington Rand · ×1
+- Revenue · ×1
+- Rhythm & Hues · ×1
+- Rick Belluzzo · ×1
+- SGI Origin 2000 · ×1
+- SGI Origin 3000 · ×1
+- SRC Computers · ×1
+- SX architecture · ×1
+- SX-3/44 · ×1
+- Saint Paul · ×1
+- ScreenOS · ×1
+- Seattle · ×1
+- Sequoia · ×1
+- Servers · ×1
+- Services · ×1
+- Seymour Cray · ×1
+- Softimage 3D · ×1
+- Software · ×1
+- Solaris · ×1
+- Steve Chen · ×1
+- Storage · ×1
+- Sublist Generator · ×1
+- Subsidiary · ×1
+- Summit · ×1
+- Sunway TaihuLight · ×1
+- Supercomputers · ×1
+- Superdome · ×1
+- Supertek · ×1
+- TOP500 Certificates · ×1
+- TOP500 Description · ×1
+- TOP500 Logo Usage · ×1
+- TOP500 description · ×1
+- Tezro · ×1
+- The Linpack Benchmark · ×1
+- Thinking Machines · ×1
+- Tianhe-1A · ×1
+- Tianhe-2 · ×1
+- TippingPoint · ×1
+- Titan · ×1
+- Tohoku University · ×1
+- Tommy Flowers · ×1
+- Total assets · ×1
+- Total equity · ×1
+- Type · ×1
+- UNIVAC · ×1
+- United Kingdom · ×1
+- United States · ×1
+- University of Alaska · ×1
+- University of Edinburgh · ×1
+- University of Tokyo · ×1
+- University of Tsukuba · ×1
+- Unixes · ×1
+- Unmatched · ×1
+- Urika-GD · ×1
+- Urika-XA · ×1
+- VP2600/10 · ×1
+- VPro · ×1
+- Virtu · ×1
+- Warsaw Pact · ×1
+- Website · ×1
+- Whirlwind I · ×1
+- WorkSpace · ×1
+- X-MP/4 · ×1
+- XT5h · ×1
+- Xeon · ×1
+- Xilinx · ×1
+- Xsgi · ×1
+- Y-MP/832 · ×1
+- Year · ×1
+- Z1 · ×1
+- Z2 · ×1
+- Z3 · ×1
+- Zerto · ×1
+- kIPS · ×1
+- nPartition · ×1

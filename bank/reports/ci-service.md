@@ -160,3 +160,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/ci-service.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:14 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (14): Abstruse CI, Codefresh, Continua CI, Earthly CI, Jaypore CI, Kraken CI, LayerCI, Screwdriver, Vela, continuousphp, Magnum CI, NimbleCI, Probo.CI, Scrutinizer CI.
+- Folded into an existing answer as an alias (4): Agola CI -> Agola, Semaphore CE -> Semaphore CI, Strider CD -> Strider CI, TFS Build -> Azure Pipelines.
+- Rejected to design/inbox-rejected/ci-service.md: 5.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:19 UTC (Sonnet; precision check 8/10, second sample 3/3; flagged (stayed in the Inbox): FinalBuilder (FinalBuilder is a build automation tool/scripting product, not a CI server by itself (it integrates with CI servers); build tool is out of scope.); SourceHut (SourceHut is a code forge; its CI (builds.sr.ht) counts only under its own name. Listed in CI lists, but the forge platform is out of scope.))
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Expo Application Services, Azure DevOps, Capawesome Cloud, Harness, IBM Rational Team Concert, Crow CI, OpenMake Meister, RWX, Sail CI, dsari, flow.ci.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/ci-service.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

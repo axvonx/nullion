@@ -1,0 +1,53 @@
+# Missed-guess triage: linux-kernel-config-option.md (2026-12-06)
+
+## linux-kernel-config-option · Name a Linux kernel config option
+
+- CONFIG_K2 (×1): not an answer: No such Kconfig symbol is known to exist in the kernel tree.
+- CONFIG_K3_DMA (×1): not an answer: The TI K3 DMA symbols I recall are named CONFIG_TI_K3_*, not CONFIG_K3_DMA, and I'm unsure this one exists.
+- CONFIG_K8_NB (×1): not an answer: The K8 northbridge support I recall is under a later AMD_NB-style name, and I'm unsure CONFIG_K8_NB is still defined.
+- CONFIG_K8_NUMA (×1): not an answer: The old K8 NUMA detection option I recall was renamed to AMD_NUMA, so I'm unsure CONFIG_K8_NUMA is still defined.
+- CONFIG_KALLSYMS (×1): **to the Inbox** as CONFIG_KALLSYMS (npe): Kernel symbol table support for backtraces, defined in init/Kconfig.
+- CONFIG_KATANA (×1): not an answer: No kernel config symbol named after the Katana board or codename is known.
+- CONFIG_KATMAI (×1): not an answer: Katmai is a Pentium III codename; the kernel uses CONFIG_MPENTIUMIII, not CONFIG_KATMAI.
+- CONFIG_KBDMOUSE (×1): not an answer: I don't recognise this symbol and am unsure it is defined in any Kconfig file.
+- CONFIG_KCMP (×1): **to the Inbox** as CONFIG_KCMP (race): Enables the kcmp() system call for comparing kernel resources between processes.
+- CONFIG_KCOV (×1): **to the Inbox** as CONFIG_KCOV (race): Kernel code coverage instrumentation for fuzzers like syzkaller, defined in lib/Kconfig.debug.
+- CONFIG_KCSAN (×1): **to the Inbox** as CONFIG_KCSAN (race): Kernel Concurrency Sanitizer for detecting data races, defined in lib/Kconfig.debug.
+- CONFIG_KERNFS (×1): not an answer: kernfs is an internal library, and I'm unsure it has a user-visible Kconfig symbol of this name.
+- CONFIG_KEXEC (×1): **to the Inbox** as CONFIG_KEXEC (npe): Enables the kexec system call for loading and booting a new kernel.
+- CONFIG_KEYS (×1): **to the Inbox** as CONFIG_KEYS (npe): Kernel key retention service, defined in security/keys/Kconfig.
+- CONFIG_KFENCE (×1): **to the Inbox** as CONFIG_KFENCE (race): Low-overhead sampling memory-error detector, defined in mm/kfence/Kconfig.
+- CONFIG_KGDB (×1): **to the Inbox** as CONFIG_KGDB (leak): Kernel debugger support for connecting GDB, defined in kernel/debug/Kconfig.
+- CONFIG_KGDB_KDB (×1): **to the Inbox** as CONFIG_KGDB_KDB (race): Enables the built-in KDB shell as a front end for KGDB, defined in kernel/debug/Kconfig.
+- CONFIG_KGDB_NMI (×1): not an answer: I don't recall a KGDB_NMI option in the kernel's debug Kconfig and am unsure it exists.
+- CONFIG_KILAUEA (×1): **to the Inbox** as CONFIG_KILAUEA (heisenbug): Board option for the AMCC Kilauea PowerPC 405EX evaluation board in the powerpc platform Kconfig.
+- CONFIG_KMETER1 (×1): not an answer: I'm unsure this board option exists in any Kconfig file.
+- CONFIG_KMOD (×1): not an answer: Module auto-loading is controlled by CONFIG_MODULES and related options, and I'm unsure CONFIG_KMOD is defined.
+- CONFIG_KMSAN (×1): **to the Inbox** as CONFIG_KMSAN (heisenbug): Kernel Memory Sanitizer for detecting uninitialised memory use, defined in mm/kmsan/Kconfig.
+- CONFIG_KMX61 (×1): **to the Inbox** as CONFIG_KMX61 (heisenbug): Driver option for the Kionix KMX61 accelerometer in drivers/iio/accel/Kconfig.
+- CONFIG_KORINA (×1): **to the Inbox** as CONFIG_KORINA (heisenbug): Ethernet driver option for the IDT Korina MAC used on MikroTik RB532 boards.
+- CONFIG_KPC2000 (×1): **to the Inbox** as CONFIG_KPC2000 (heisenbug): Driver support for the Daktronics KPC2000 FPGA board, defined under drivers/misc.
+- CONFIG_KPROBES (×1): **to the Inbox** as CONFIG_KPROBES (npe): Kprobes is a kernel dynamic-instrumentation facility defined by config KPROBES in kernel/Kconfig.kprobes.
+- CONFIG_KPSS_XCC (×1): **to the Inbox** as CONFIG_KPSS_XCC (heisenbug): Qualcomm KPSS clock controller option defined in drivers/clk/qcom/Kconfig.
+- CONFIG_KRAITCC (×1): **to the Inbox** as CONFIG_KRAITCC (heisenbug): Qualcomm Krait clock controller option used for krait-cc.c in drivers/clk/qcom.
+- CONFIG_KS0108 (×1): **to the Inbox** as CONFIG_KS0108 (heisenbug): KS0108 LCD controller driver option defined in drivers/auxdisplay/Kconfig.
+- CONFIG_KS7010 (×1): **to the Inbox** as CONFIG_KS7010 (heisenbug): KS7010 wireless driver option defined in drivers/staging/ks7010/Kconfig.
+- CONFIG_KS8842 (×1): **to the Inbox** as CONFIG_KS8842 (heisenbug): Micrel KS8842 Ethernet driver option defined in drivers/net/ethernet/micrel/Kconfig.
+- CONFIG_KS8851 (×1): **to the Inbox** as CONFIG_KS8851 (heisenbug): Micrel KS8851 Ethernet driver option defined in drivers/net/ethernet/micrel/Kconfig.
+- CONFIG_KSI8560 (×1): not an answer: No such Kconfig symbol is known in the Linux kernel tree.
+- CONFIG_KSM (×1): **to the Inbox** as CONFIG_KSM (npe): Kernel Samepage Merging option defined in mm/Kconfig.
+- CONFIG_KUNIT (×1): **to the Inbox** as CONFIG_KUNIT (leak): KUnit kernel unit-testing framework option defined in lib/kunit/Kconfig.
+- CONFIG_KVM (×1): **to the Inbox** as CONFIG_KVM (off-by-one): Kernel-based Virtual Machine option defined in virt/kvm and arch Kconfig files.
+- CONFIG_KVM_440 (×1): **to the Inbox** as CONFIG_KVM_440 (heisenbug): PowerPC 440 KVM support option defined in arch/powerpc/kvm/Kconfig.
+- CONFIG_KVM_AMD (×1): **to the Inbox** as CONFIG_KVM_AMD (npe): AMD SVM hardware-virtualization support option defined in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_E500 (×1): not an answer: Current trees define KVM_E500V2 and KVM_E500MC, not a bare KVM_E500.
+- CONFIG_KVM_MMIO (×1): **to the Inbox** as CONFIG_KVM_MMIO (heisenbug): KVM MMIO emulation option defined in virt/kvm/Kconfig.
+- CONFIG_KVM_MPIC (×1): **to the Inbox** as CONFIG_KVM_MPIC (heisenbug): In-kernel MPIC interrupt controller emulation option defined in arch/powerpc/kvm/Kconfig.
+- CONFIG_KVM_SMM (×1): **to the Inbox** as CONFIG_KVM_SMM (race): System Management Mode emulation option defined in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_VFIO (×1): **to the Inbox** as CONFIG_KVM_VFIO (race): KVM-VFIO device integration option defined in virt/kvm/Kconfig.
+- CONFIG_KVM_X86 (×1): **to the Inbox** as CONFIG_KVM_X86 (leak): Umbrella x86 KVM option defined in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_XEN (×1): **to the Inbox** as CONFIG_KVM_XEN (race): Xen hypercall emulation within KVM defined in arch/x86/kvm/Kconfig.
+- CONFIG_KVM_XICS (×1): **to the Inbox** as CONFIG_KVM_XICS (heisenbug): In-kernel XICS interrupt controller emulation defined in arch/powerpc/kvm/Kconfig.
+- CONFIG_KVM_XIVE (×1): **to the Inbox** as CONFIG_KVM_XIVE (heisenbug): In-kernel XIVE interrupt controller emulation defined in arch/powerpc/kvm/Kconfig.
+- CONFIG_KWDB (×1): not an answer: No such Kconfig symbol exists in the Linux kernel tree.
+- CONFIG_KXSD9 (×1): **to the Inbox** as CONFIG_KXSD9 (heisenbug): Kionix KXSD9 accelerometer driver option defined in drivers/iio/accel/Kconfig.

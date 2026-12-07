@@ -183,3 +183,21 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:16 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (81): Kick Start, Microsoft Imagine Cup, Bubble Cup, Challenge24, Kattis, Timus, DMOJ, CSES Problem Set, E-Olymp, Aizu Online Judge, Luogu, LightOJ, oj.uz, Exercism, Codility, CodeSignal, CodeAbbey, Rosalind, AtCoder Heuristic Contest, Topcoder Marathon Match, Battlecode, Al Zimmermann's Programming Contests, Code Golf Stack Exchange, Anarchy Golf, The Weekly Challenge, Everybody Codes, DOMjudge, Codeforces Polygon, ejudge, Mooshak, BOCA Online Contest Administrator, HUSTOJ, SIO2, Virtual Judge, Deadline24, EGOI, ACM-ICPC Live Archive, HDU Online Judge, Library Checker, beecrowd, CheckiO, code.golf, Petrozavodsk Winter Camp, VK Cup, LibreOJ, Coderbyte, Universal Cup, Code Jam to I/O for Women, TCS CodeVita, CodeTON, Baekjoon Online Judge, Toph, UOJ, CS Academy, Caribbean Online Judge, SIGMOD Programming Contest, Underhanded Solidity Contest, QDUOJ, Judgels, Hydro OJ, Java 4K Game Programming Contest, Js13kGames, Google APAC Test, A2 Online Judge, AcDream, CloudCoder, CodeEval, CodeHunt, CodingBat, Google Code-in, Internet Problem Solving Contest, Jutge.org, Lydsy OJ, Optil.io, Peking University Judge Online, The AI Games, URI Online Judge, Adjule Online Judge, BOSS, CDOJ, Teddy Online Judge.
+- Folded into an existing answer as an alias (1): ICPC World Finals -> ICPC.
+- Rejected to design/inbox-rejected/programming-contest.md: 18.
+- Left for you in the Inbox: 24 (20 unsure, 4 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:20 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): https://www.teddyonlinejudge.net/ (A bare URL, not the name; the judge is Teddy Online Judge, which would be the proper entry name. As written it is a spelling variant/prose fragment of that name.))
+
+- Accepted into their suggested tiers as (auto), no source names them (30): Yandex Algorithm, Russian Code Cup, ACES Coders, HDU OJ, Petrozavodsk Training Camp, Codeforces Gym, CodeFights, Google Highly Open Participation Contest, BNU OJ, NTHU Online Judge, NTU Judge, FZU Online Judge, HOJ, HUST Online Judge, MIPT Judge, Petrozavodsk State University Judge, TOJ, UESTC Online Judge, COJ, Tsinghua DSA Online Judge, IARCS Online Programming Contest, WCIPEG, AZSPCS, BNU Online Judge, Lydsy Online Judge, A2OJ, Adjule, ICPC Live Archive, Qualified, RACSO Juez.
+- Folded into an existing answer as an alias (2): Timus Online Judge -> Timus, TopCoder Data Science -> Topcoder.
+- Rejected to design/inbox-rejected/programming-contest.md: 6.
+- Left for you in the Inbox: 23 (18 unsure, 5 titles to name, 0 clash with a tiered name).

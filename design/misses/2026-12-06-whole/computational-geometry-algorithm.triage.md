@@ -1,0 +1,1845 @@
+# Missed-guess triage: computational-geometry-algorithm.md (2026-12-06)
+
+## computational-geometry-algorithm · Name a computational geometry algorithm
+
+- 2D computer graphics (×1): not an answer: A field of study, not a named algorithm.
+- 3D reconstruction (×1): not an answer: A general problem area, not a named algorithm.
+- A hybrid BFGS-Like method (×1): not an answer: A continuous optimization method, not a geometric algorithm.
+- A hybrid HS–LS conjugate (×1): not an answer: A conjugate-gradient optimization method, not a geometric algorithm.
+- A* search algorithm (×1): not an answer: A graph search algorithm, not a geometric one.
+- A-law algorithm (×1): not an answer: An audio companding scheme, not geometric.
+- AC-3 algorithm (×1): not an answer: A constraint-satisfaction propagation algorithm, not geometric.
+- ACM Computing Classification System (×1): not an answer: A taxonomy, not an algorithm.
+- ACM Computing Surveys (×1): not an answer: A journal, not an algorithm.
+- ACM Transactions on Graphics (×1): not an answer: A journal, not an algorithm.
+- ACORN generator (×1): not an answer: A pseudorandom number generator, not geometric.
+- AKS primality test (×1): not an answer: A number-theoretic primality test, not geometric.
+- Absolute (×1): not an answer: Not an algorithm.
+- Abstract (×1): not an answer: Not an algorithm.
+- Abstract algebra (×1): not an answer: A branch of mathematics, not an algorithm.
+- Access control (×1): not an answer: A security concept, not a geometric algorithm.
+- Accessibility (×1): not an answer: A general concept, not an algorithm.
+- Acta Informatica (×1): not an answer: A journal, not an algorithm.
+- Actor-critic algorithm (×1): not an answer: A reinforcement learning method, not geometric.
+- AdaBoost (×1): not an answer: A machine learning ensemble method, not geometric.
+- Adaptive Huffman coding (×1): not an answer: A compression technique, not geometric.
+- Adaptive histogram equalization (×1): not an answer: An image-processing technique, not a geometric algorithm.
+- Adaptive replacement cache (×1): not an answer: A cache eviction policy, not geometric.
+- Adaptive-additive algorithm (×1): not an answer: A phase-retrieval method, not a geometric algorithm.
+- Addition-chain exponentiation (×1): not an answer: An arithmetic exponentiation method, not geometric.
+- Adler-32 (×1): not an answer: A checksum algorithm, not a computational geometry method.
+- Advanced Encryption Standard (×1): not an answer: A symmetric block cipher, not a geometry algorithm.
+- Advances in Geometry (×1): not an answer: A mathematics journal, not an algorithm.
+- Aharonov–Jones–Landau algorithm (×1): not an answer: A quantum algorithm for computing knot invariants, not geometric.
+- Aho–Corasick string matching algorithm (×1): not an answer: A string matching algorithm, not geometric.
+- Algebra Linear algebra (×1): not an answer: A mathematical subject, not an algorithm.
+- Algebra of physical space (×1): not an answer: A geometric algebra formalism, not a computational algorithm.
+- Algebraic (×1): not an answer: Too vague to name any algorithm.
+- Algebraic Arithmetic (×1): not an answer: Not a named geometric algorithm.
+- Algebraic Numerical-Algebraic (×1): not an answer: Not a recognised named algorithm.
+- Algebraic geometry (×1): not an answer: A field of mathematics, not an algorithm.
+- Algebraic structures (×1): not an answer: An abstract mathematical concept, not an algorithm.
+- Algorithm Implementation (×1): not an answer: A generic phrase, not a named algorithm.
+- Algorithm X (×1): not an answer: Knuth's exact cover search, not geometric.
+- Algorithm design (×1): not an answer: A general discipline, not a named algorithm.
+- Algorithm engineering (×1): not an answer: A general discipline, not a named algorithm.
+- Algorithmic efficiency (×1): not an answer: A general concept, not a named algorithm.
+- Algorithmica (×1): not an answer: A journal, not an algorithm.
+- Algorithms (×1): not an answer: A generic term, not a named algorithm.
+- Algorithms and algorithmic paradigms (×1): not an answer: A generic topic, not a named algorithm.
+- Algorithms for Recovery and Isolation Exploiting Semantics (×1): not an answer: ARIES, a database recovery method, not geometric.
+- Algorithms for calculating variance (×1): not an answer: Statistical computation, not geometric.
+- Almeida–Pineda recurrent backpropagation (×1): not an answer: A neural network training method, not geometric.
+- Alpha max plus beta min algorithm (×1): not an answer: An approximation for vector magnitude in signal processing, not a computational geometry algorithm on points, segments or polygons.
+- AlphaDev (×1): not an answer: A reinforcement-learning system for discovering sorting routines, not geometric.
+- AlphaEvolve (×1): not an answer: A DeepMind system for algorithm discovery, not a geometric algorithm.
+- AlphaGo Zero (×1): not an answer: A game-playing AI system, not a geometric algorithm.
+- AlphaTensor (×1): not an answer: A matrix-multiplication discovery system, not a geometric algorithm.
+- AlphaZero (×1): not an answer: A general game-playing AI system, not a geometric algorithm.
+- Alpha–beta pruning (×1): not an answer: A game-tree search optimization, not a geometric algorithm.
+- Alternating decision tree (×1): not an answer: A machine-learning classifier, not a geometric algorithm.
+- Altitude (×1): not an answer: A geometric concept, not a named algorithm.
+- Ambient occlusion (×1): not an answer: A rendering shading technique, not a computational geometry algorithm.
+- Amortized analysis (×1): not an answer: A complexity-analysis method, not a geometric algorithm.
+- Amplitude amplification (×1): not an answer: A quantum algorithm technique, not a geometric algorithm.
+- Analysis (×1): not an answer: Too generic; not a named algorithm.
+- Analysis of algorithms (×1): not an answer: A field of study, not a geometric algorithm.
+- Analytic (×1): not an answer: Too generic; not a named algorithm.
+- Analytical mechanics (×1): not an answer: A physics discipline, not a geometric algorithm.
+- Analytical mechanics Lagrangian (×1): not an answer: A physics formalism, not a geometric algorithm.
+- Animation (×1): not an answer: A broad graphics topic, not a named algorithm.
+- Ant colony optimization (×1): not an answer: A metaheuristic, not a geometric algorithm.
+- Ant colony optimization algorithms (×1): not an answer: A metaheuristic family, not a geometric algorithm.
+- Apollonius (×1): not an answer: Refers to a geometry problem about circles, not a named algorithm on points, segments, or polygons.
+- Application security (×1): not an answer: A security discipline, not a geometric algorithm.
+- Applied computing (×1): not an answer: Too generic; not a named algorithm.
+- Approximate counting algorithm (×1): not an answer: A generic class of counting algorithms, not a geometric one.
+- Approximation algorithm (×1): not an answer: A generic category, not a specific named geometric algorithm.
+- Approximation theory (×1): not an answer: A mathematical field, not a named algorithm.
+- Apriori algorithm (×1): not an answer: A frequent-itemset mining algorithm, not a geometric one.
+- Arbitrary-precision arithmetic (×1): not an answer: A general numeric technique with no geometric subject.
+- Archimedes (×1): not an answer: A person, not a named algorithm.
+- Arithmetic (×1): not an answer: A broad branch of mathematics, not a named geometric algorithm.
+- Arithmetic and diophantine geometry (×1): not an answer: A research field in pure mathematics, not an algorithm.
+- Arithmetic coding (×1): not an answer: A data compression method with no geometric subject.
+- Arnoldi iteration (×1): not an answer: A linear algebra method for eigenvalues, not geometric.
+- Ars Combinatoria (×1): not an answer: A historical work or journal on combinatorics, not an algorithm.
+- Artificial General Intelligence (×1): not an answer: A concept in AI research, not a geometric algorithm.
+- Artificial intelligence (×1): not an answer: A broad field, not a geometric algorithm.
+- Artificial intelligence Automated theorem proving (×1): not an answer: Two unrelated AI topics run together, not a geometric algorithm.
+- Artificial intelligence algorithms (×1): not an answer: A generic category, not a named geometric algorithm.
+- Aryabhata (×1): not an answer: A mathematician, not an algorithm.
+- Association learning (×1): not an answer: A machine learning topic, not geometric.
+- Association rule learning (×1): not an answer: A data mining method, not geometric.
+- Associative array (×1): not an answer: A data structure, not a geometric algorithm.
+- Asymmetric (×1): not an answer: An adjective, not a named algorithm.
+- Atiyah Gromov (×1): not an answer: Two mathematicians' names, not an algorithm.
+- Audio help (×1): not an answer: Not a geometric algorithm.
+- Automata theory (×1): not an answer: A branch of theoretical computer science, not geometric.
+- Automated planning and scheduling (×1): not an answer: An AI field, not a geometric algorithm.
+- Automated reasoning (×1): not an answer: A broad field of logic and AI, not geometric.
+- Automated theorem proving (×1): not an answer: A logic and AI field, not geometric.
+- Average-linkage clustering (×1): not an answer: A data clustering method over distances, not a geometric algorithm on points, segments, or polygons.
+- Axiomatic system (×1): not an answer: A logical or mathematical framework, not an algorithm.
+- B-splines (×1): not an answer: A curve representation, not a named algorithm.
+- BCH Codes (×1): not an answer: Error-correcting codes from coding theory, not a geometric algorithm.
+- BCJR algorithm (×1): not an answer: A decoding algorithm for convolutional and turbo codes, not geometry.
+- BFGS method (×1): not an answer: A quasi-Newton optimization method.
+- BHT algorithm (×1): not an answer: Not a recognised named computational geometry algorithm.
+- BKM algorithm (×1): not an answer: A CORDIC-style method for computing elementary functions, not geometry.
+- Baby-step giant-step (×1): not an answer: A discrete logarithm algorithm from number theory.
+- Backpropagation (×1): not an answer: A neural network training method.
+- Backtracking (×1): not an answer: A general search technique, not specific to geometry.
+- Backward Euler method (×1): not an answer: A numerical method for solving ODEs.
+- Backward chaining (×1): not an answer: An AI inference strategy, not geometry.
+- Bailey–Borwein–Plouffe formula (×1): not an answer: A digit-extraction formula for pi, not geometry.
+- Baillie–PSW primality test (×1): not an answer: A probable-prime test from number theory.
+- Banker's algorithm (×1): not an answer: An operating systems deadlock-avoidance algorithm.
+- Barnes–Hut simulation (×1): not an answer: An N-body physics approximation, not primarily a geometric algorithm.
+- Basic Local Alignment Search Tool (×1): not an answer: A bioinformatics sequence alignment tool.
+- Basin-hopping (×1): not an answer: A global optimization method.
+- Baudhayana (×1): not an answer: An ancient Indian sulba sutra text, not a computational algorithm.
+- Baum–Welch algorithm (×1): not an answer: An HMM parameter estimation algorithm.
+- Bayes' theorem (×1): not an answer: A probability theorem, not a geometry algorithm.
+- Bayesian optimization (×1): not an answer: A sequential model-based optimization method.
+- Bayesian statistics (×1): not an answer: A statistical framework, not an algorithm.
+- Bead sort (×1): not an answer: A sorting algorithm, not geometric.
+- Beam search (×1): not an answer: A heuristic graph search method.
+- Beam stack search (×1): not an answer: A search algorithm, not geometric.
+- Bees algorithm (×1): not an answer: A swarm-based optimization method.
+- Belief propagation (×1): not an answer: A message-passing inference algorithm on graphical models, not a geometry algorithm.
+- Bellman–Ford algorithm (×1): not an answer: A shortest-path algorithm on weighted graphs, not geometric.
+- Benson's algorithm (×1): not an answer: An outer-approximation method for multi-objective linear programs, not a geometry algorithm on points, polygons or subdivisions.
+- Berkeley algorithm (×1): not an answer: A clock synchronization algorithm for distributed systems.
+- Berlekamp's root finding algorithm (×1): not an answer: A polynomial factorization method over finite fields, not geometric.
+- Berlekamp–Massey algorithm (×1): not an answer: Finds the shortest linear feedback shift register generating a sequence, not geometric.
+- Bernstein–Vazirani algorithm (×1): not an answer: A quantum algorithm for recovering a hidden bit string, not geometric.
+- Best bin first (×1): **to the Inbox** as Best bin first (heisenbug): An approximate nearest-neighbour search over k-d trees of points (Beis and Lowe, 1997), a geometric search on points.
+- Best-first search (×1): not an answer: A general graph search strategy, not geometric.
+- Biconjugate gradient method (×1): not an answer: An iterative solver for linear systems, not geometric.
+- Bicubic interpolation (×1): not an answer: A numerical interpolation method for gridded data, not a computational geometry algorithm.
+- Bidirectional search (×1): not an answer: A graph search technique, not geometric.
+- Big data (×1): not an answer: A field or concept about large datasets, not an algorithm.
+- Bilinear interpolation (×1): not an answer: A numerical interpolation method, not a computational geometry algorithm.
+- Binary GCD algorithm (×1): not an answer: A number-theory algorithm for greatest common divisors.
+- Binary search (×1): not an answer: A search technique on sorted arrays, not geometric.
+- Binary search algorithm (×1): not an answer: A search technique on sorted arrays, not geometric.
+- Binary search tree (×1): not an answer: A general-purpose data structure, not a geometry algorithm.
+- Binary space partitioning (×1): **to the Inbox** as Binary space partitioning (race): BSP trees recursively partition space using polygons, a named geometric algorithm used in rendering and collision detection.
+- Binary splitting (×1): not an answer: A generic divide-and-conquer or splitting technique, not a named geometry algorithm.
+- Bio-inspired methods (×1): not an answer: A broad family of optimization heuristics, not a specific geometry algorithm.
+- Bioinformatics (×1): not an answer: A field of biology and computing, not an algorithm.
+- Biologically-inspired computing (×1): not an answer: A broad paradigm, not a geometry algorithm.
+- Birkhoff interpolation (×1): not an answer: A numerical interpolation scheme, not a computational geometry algorithm.
+- Bisection method (×1): not an answer: A numerical root-finding method, not geometric.
+- Bitap algorithm (×1): not an answer: A string-matching algorithm, not geometric.
+- Bitonic sorter (×1): not an answer: A sorting network, not geometric.
+- Bitonic tour (×1): **to the Inbox** as Bitonic tour (race): Bentley's heuristic for the Euclidean travelling salesman problem on points in the plane.
+- Blind deconvolution (×1): not an answer: A signal and image processing technique, not geometric.
+- Block Truncation Coding (×1): not an answer: An image compression method, not geometric.
+- Block nested loop (×1): not an answer: A database join method, not geometric.
+- Bloom Filter (×1): not an answer: A probabilistic set data structure, not geometric.
+- Blossom algorithm (×1): not an answer: An Edmonds graph matching algorithm, not geometric.
+- Blowfish (×1): not an answer: A block cipher, not geometric.
+- Bluestein's FFT algorithm (×1): not an answer: A discrete Fourier transform algorithm, not geometric.
+- Blum Blum Shub (×1): not an answer: A pseudorandom number generator, not geometric.
+- Bogosort (×1): not an answer: A joke sorting algorithm, not geometric.
+- Boolean algebra (×1): not an answer: A branch of algebra, not an algorithm.
+- Boolean function (×1): not an answer: A mathematical concept, not an algorithm.
+- Boolean operations on polygons (×1): not an answer: Names a problem family rather than a specific named algorithm.
+- Boolean satisfiability problem (×1): not an answer: A logic and complexity problem, not geometric.
+- Boosting (×1): not an answer: A machine learning technique, not geometric.
+- Booth's multiplication algorithm (×1): not an answer: A binary arithmetic algorithm, not geometric.
+- Bootstrap aggregating (×1): not an answer: A machine learning ensemble method, not geometric.
+- Borwein's algorithm (×1): not an answer: A numerical method for computing pi, not geometric.
+- Borůvka's algorithm (×1): not an answer: A graph minimum spanning tree algorithm, not specifically geometric.
+- Boson sampling (×1): not an answer: A quantum computing task, not geometric.
+- Bounding sphere (×1): not an answer: A geometric concept rather than a named algorithm.
+- Bounding volume (×1): not an answer: A geometric concept rather than a named algorithm.
+- Boyer–Moore string-search algorithm (×1): not an answer: A string-search algorithm, not geometric.
+- Boyer–Moore–Horspool algorithm (×1): not an answer: A string-matching algorithm, not a geometric one.
+- Brahmagupta (×1): not an answer: A mathematician's name, not an algorithm.
+- Branch and bound (×1): not an answer: A general optimization paradigm, not specific to geometry.
+- Branch and cut (×1): not an answer: An integer-programming method, not a geometric algorithm.
+- Branches (×1): not an answer: Not a named algorithm.
+- Breadth-first search (×1): not an answer: A graph traversal algorithm, not geometric.
+- Bregman divergence (×1): not an answer: A divergence measure from optimization and machine learning, not a geometric algorithm.
+- Brent's algorithm (×1): not an answer: A cycle-detection or root-finding method, not geometric.
+- Bresenham's line algorithm (×1): **to the Inbox** as Bresenham's line algorithm (npe): Rasterizes a line segment between two points, a geometric problem on segments, though often classed under graphics.
+- Bron–Kerbosch algorithm (×1): not an answer: Enumerates maximal cliques in graphs, not geometric.
+- BrownBoost (×1): not an answer: A machine-learning boosting method.
+- Bruss algorithm (×1): not an answer: An optimal-stopping method based on the odds theorem, not geometric.
+- Brute-force search (×1): not an answer: A generic search strategy, not a named geometric algorithm.
+- Bruun's FFT algorithm (×1): not an answer: A signal-processing FFT method, not geometric.
+- Brzozowski's algorithm (×1): not an answer: An automata minimization algorithm, not geometric.
+- Bubble sort (×1): not an answer: A sorting algorithm, not geometric.
+- Buchberger's algorithm (×1): not an answer: Computes Gröbner bases in polynomial algebra, outside the point, segment, polygon, mesh and subdivision scope.
+- Bucket sort (×1): not an answer: A sorting algorithm, not geometric.
+- Buddy memory allocation (×1): not an answer: A memory-management scheme, not geometric.
+- Bug Debugging (×1): not an answer: Not a named algorithm.
+- Bug algorithm (×1): **to the Inbox** as Bug algorithm (race): A family of motion-planning algorithms (Bug0, Bug1, Bug2) for navigating a plane around polygonal obstacles, rarely recalled.
+- Bully algorithm (×1): not an answer: A distributed leader-election algorithm, not geometric.
+- Burrows–Wheeler transform (×1): not an answer: A string-transformation method used in compression, not geometric.
+- Burstsort (×1): not an answer: A string-sorting algorithm, not geometric.
+- Buzen's algorithm (×1): not an answer: A queueing-network analysis method, not geometric.
+- Byte pair encoding (×1): not an answer: A string compression and tokenization method, not a geometry algorithm.
+- Byte-pair encoding (×1): not an answer: A string compression and tokenization method, not a geometry algorithm.
+- Bézier curves (×1): not an answer: A curve representation rather than an algorithm, though de Casteljau's algorithm evaluates them.
+- C3 linearization (×1): not an answer: A method for ordering class inheritance hierarchies, not geometry.
+- C4.5 algorithm (×1): not an answer: A decision tree learning algorithm, not geometry.
+- CHS conversion (×1): not an answer: A disk addressing scheme conversion, not a geometric algorithm.
+- CN2 algorithm (×1): not an answer: A rule induction algorithm for machine learning, not geometry.
+- CYK algorithm (×1): not an answer: A context-free grammar parsing algorithm, not geometry.
+- Cache algorithms (×1): not an answer: A general category of memory caching policies, not geometry.
+- Calculus (×1): not an answer: A branch of mathematics, not a named algorithm.
+- Cannon's algorithm (×1): not an answer: A distributed matrix multiplication algorithm, not geometry.
+- Canny edge detector (×1): not an answer: An image processing algorithm operating on pixel grids, not points, segments, polygons or meshes.
+- Canonical LR parser (×1): not an answer: A compiler parsing technique, not geometry.
+- Canopy clustering algorithm (×1): not an answer: A coarse data clustering method, not a geometric algorithm.
+- Cantor–Zassenhaus algorithm (×1): not an answer: A polynomial factorization algorithm over finite fields, not geometry.
+- Category (×1): not an answer: A generic term, not a named algorithm.
+- Category Mathematics portal / outline / topics list (×1): not an answer: A Wikipedia navigation page, not an algorithm.
+- Category theory (×1): not an answer: An abstract branch of mathematics, not a geometric algorithm.
+- Category:Graph algorithms (×1): not an answer: A Wikipedia category page, not a specific algorithm.
+- Category:History of geometry (×1): not an answer: A Wikipedia category page, not an algorithm.
+- Cellular automata (×1): not an answer: A discrete grid computation model, not a geometric algorithm on points or polygons.
+- Centroid (×1): not an answer: A geometric concept (center of mass), not an algorithm.
+- Centroidal Voronoi tessellation (×1): **to the Inbox** as Centroidal Voronoi tessellation (heisenbug): A named Voronoi-based planar subdivision computed on point sets, typically via Lloyd's algorithm.
+- ChaCha20 (×1): not an answer: A stream cipher, not geometry.
+- ChaCha20 updated variant of Salsa20 (×1): not an answer: A stream cipher, not geometry.
+- Chaff algorithm (×1): not an answer: Chaff is a SAT solver, not a geometry algorithm.
+- Chain matrix multiplication (×1): not an answer: Matrix chain multiplication is a dynamic-programming problem on matrices, not geometry.
+- Chaitin's algorithm (×1): not an answer: Chaitin's algorithm is graph-colouring register allocation, not geometry.
+- Chakravala method (×1): not an answer: The Chakravala method solves Pell-type number-theory equations.
+- Chandra–Toueg consensus algorithm (×1): not an answer: It is a distributed-systems consensus protocol.
+- Chandy–Lamport algorithm (×1): not an answer: It is a distributed snapshot algorithm, not geometry.
+- Chaos theory (×1): not an answer: Chaos theory is a field of mathematics, not an algorithm.
+- Charles E. Leiserson (×1): not an answer: This is a person, not an algorithm.
+- Chemistry (×1): not an answer: Chemistry is a science, not an algorithm.
+- Cheney's algorithm (×1): not an answer: Cheney's algorithm is a garbage-collection technique, not geometry.
+- Cheney's copying algorithm (×1): not an answer: This is Cheney's garbage-collection algorithm, not geometry.
+- Chien search (×1): not an answer: Chien search finds error locations in Reed–Solomon coding, not geometry.
+- Chinese whispers (×1): not an answer: Chinese whispers is a graph-clustering method, not a geometric algorithm.
+- Cholesky decomposition (×1): not an answer: Cholesky decomposition is a linear-algebra factorisation, not geometry.
+- Chomsky normal form (×1): not an answer: Chomsky normal form is a grammar format, not an algorithm.
+- Christofides algorithm (×1): not an answer: It is a graph approximation for the travelling salesman problem, not specifically geometric.
+- Chudnovsky algorithm (×1): not an answer: The Chudnovsky algorithm computes digits of pi, not geometry.
+- Cipolla's algorithm (×1): not an answer: Cipolla's algorithm computes modular square roots, not geometry.
+- Circular (×1): not an answer: This is an adjective, not a named algorithm.
+- Circular Reuleaux (×1): not an answer: A Reuleaux shape is a geometric figure, not an algorithm.
+- Circumference (×1): not an answer: Circumference is a geometric quantity, not an algorithm.
+- Classical (×1): not an answer: This is an adjective, not a named algorithm.
+- Classical algebraic geometry (×1): not an answer: It is a branch of mathematics, not an algorithm.
+- Classification (×1): not an answer: Classification is a general task, not a named algorithm.
+- Clifford Stein (×1): not an answer: This is a person, not an algorithm.
+- Clifford algebra (×1): not an answer: An algebraic structure, not a computational geometry algorithm.
+- Clifford analysis (×1): not an answer: A branch of analysis, not a computational geometry algorithm.
+- Clifford analysis Clifford algebra (×1): not an answer: Not a named computational geometry algorithm.
+- Clipping (×1): not an answer: Too generic; the named algorithms (e.g. Sutherland–Hodgman) would need to be given.
+- Clock synchronization (×1): not an answer: A distributed systems problem, not a geometry algorithm.
+- Clock with Adaptive Replacement (×1): not an answer: A cache replacement policy, not a geometry algorithm.
+- Closest pair of points (×1): **to the Inbox** as Closest pair of points (npe): A classic named computational geometry problem on points with a well-known divide-and-conquer algorithm.
+- Closest pair of points problem (×1): the model's name 'Closest pair of points' is **in the Inbox only: still rejected in play**: A classic named computational geometry problem on points with a well-known divide-and-conquer algorithm.
+- Closest pair problem (×1): the model's name 'Closest pair of points' is **in the Inbox only: still rejected in play**: Shorthand for the classic named computational geometry problem on points.
+- Cloud computing (×1): not an answer: A computing paradigm, not a geometry algorithm.
+- Clustering (×1): not an answer: A broad data-analysis task, not a named computational geometry algorithm.
+- Clustering algorithms (×1): not an answer: A broad family of data-analysis methods, not a named geometry algorithm.
+- Cocke–Younger–Kasami algorithm (×1): not an answer: A parsing algorithm, not a geometry algorithm.
+- Cocktail shaker sort (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- Code-excited linear prediction (×1): not an answer: A speech coding method, not a geometry algorithm.
+- Coding theory (×1): not an answer: A field of information theory, not a geometry algorithm.
+- Coin graph (×1): not an answer: A geometric graph of tangent circles, not an algorithm.
+- Collision detection (×1): not an answer: A problem class rather than a single named algorithm, so unsure.
+- Collision problem (×1): not an answer: A cryptographic/hashing concept, not a geometry algorithm.
+- Coloring algorithm (×1): not an answer: Graph coloring, not a geometry algorithm.
+- Comb sort (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- Combination (×1): not an answer: A combinatorics concept, not a named geometry algorithm.
+- Combinatorial algorithms (×1): not an answer: A broad family, not a named geometry algorithm.
+- Combinatorial computational geometry topics (×1): not an answer: A topic area, not a named algorithm.
+- Combinatorial optimization (×1): not an answer: A broad optimization field, not a geometry algorithm.
+- Combinatorics (×1): not an answer: A branch of mathematics, not a named algorithm.
+- Communications of the ACM (×1): not an answer: A journal, not an algorithm.
+- Commutative (×1): not an answer: An algebraic property, not an algorithm.
+- Compiler (×1): not an answer: A program type, not a geometric algorithm.
+- Compiler Compiler theory (×1): not an answer: Not a recognised named algorithm or geometry topic.
+- Compiler theory (×1): not an answer: A field of computer science unrelated to geometry.
+- Complete-linkage clustering (×1): not an answer: A real clustering algorithm, but it does not solve geometric problems on points, segments, polygons, meshes or subdivisions.
+- Complex analysis (×1): not an answer: A branch of mathematics, not an algorithm.
+- Computability theory (×1): not an answer: A field of theoretical computer science, not an algorithm.
+- Computation of π (×1): not an answer: A numerical task, not a geometric algorithm, though it is related to circles.
+- Computational (×1): not an answer: Too vague to name any algorithm.
+- Computational Geometry (×1): not an answer: The name of the field itself, not a specific algorithm.
+- Computational Geometry Lab (×1): not an answer: A research group or lab, not an algorithm.
+- Computational Geometry Pages (×1): not an answer: A website or resource collection, not an algorithm.
+- Computational biology (×1): not an answer: A field of biology, not a geometric algorithm.
+- Computational biology Bioinformatics (×1): not an answer: A combination of fields, not a named algorithm.
+- Computational chemistry (×1): not an answer: A field of chemistry, not a geometric algorithm.
+- Computational complexity (×1): not an answer: A theory of resource bounds, not a geometric algorithm.
+- Computational complexity theory (×1): not an answer: A field of theoretical computer science, not a geometric algorithm.
+- Computational engineering (×1): not an answer: An applied field, not a named algorithm.
+- Computational finance (×1): not an answer: An applied field, not a named algorithm.
+- Computational geometry (×1): not an answer: The name of the field itself, not a specific algorithm.
+- Computational group theory (×1): not an answer: A field of algebra, not a geometric algorithm.
+- Computational healthcare (×1): not an answer: An applied field, not a named algorithm.
+- Computational information geometry (×1): not an answer: A field of statistics and information theory, not a named computational geometry algorithm.
+- Computational intelligence (×1): not an answer: A broad field of AI and learning, not a named computational geometry algorithm.
+- Computational learning theory (×1): not an answer: A subfield of machine learning theory, not a geometry algorithm.
+- Computational linguistics (×1): not an answer: A field studying language with computation, unrelated to geometry.
+- Computational logic (×1): not an answer: A field combining logic and computing, not a geometry algorithm.
+- Computational mathematics (×1): not an answer: A broad discipline, not a named algorithm.
+- Computational medicine (×1): not an answer: An applied field of medicine, not a geometry algorithm.
+- Computational neuroscience (×1): not an answer: A field modelling the brain, not a geometry algorithm.
+- Computational number theory (×1): not an answer: A field about algorithms for integers, not geometry.
+- Computational physics (×1): not an answer: A field applying computation to physics, not a geometry algorithm.
+- Computational problem (×1): not an answer: A generic term for any computing task, not a named algorithm.
+- Computational science (×1): not an answer: A broad interdisciplinary field, not a named algorithm.
+- Computational social science (×1): not an answer: A field applying computation to social data, not geometry.
+- Computational statistics (×1): not an answer: A field of statistical computation, not a geometry algorithm.
+- Computational topology (×1): not an answer: A field studying topology computationally, not a single named algorithm.
+- Computer Aided Geometric Design (×1): not an answer: A discipline and journal name, not a named algorithm.
+- Computer Graphics World (×1): not an answer: A trade magazine, not an algorithm.
+- Computer Graphics and Applications (×1): not an answer: An IEEE journal title, not an algorithm.
+- Computer Vision (×1): not an answer: A field of image understanding, not a named geometry algorithm.
+- Computer Vision Grabcut based on Graph cuts (×1): not an answer: GrabCut is an image segmentation method on pixels, not geometry on points, segments, polygons or meshes.
+- Computer algebra (×1): not an answer: A field of symbolic computation, not a geometry algorithm.
+- Computer architecture (×1): not an answer: A hardware design field, not a geometry algorithm.
+- Computer architecture Microarchitecture (×1): not an answer: A hardware design topic, not a geometry algorithm.
+- Computer engineering (×1): not an answer: A discipline of hardware and software design, not an algorithm.
+- Computer graphics (×1): not an answer: A broad field, not a named geometry algorithm.
+- Computer graphics algorithms (×1): not an answer: A generic category, not a single named algorithm.
+- Computer memory (×1): not an answer: A hardware component, not an algorithm.
+- Computer programming (×1): not an answer: A broad activity, not a named algorithm.
+- Computer representation of surfaces (×1): not an answer: A general topic, not a named algorithm.
+- Computer science (×1): not an answer: A field of study, not an algorithm.
+- Computer vision (×1): not an answer: A field of study, not a geometric algorithm.
+- Computer-aided design (×1): not an answer: A category of software use, not a named algorithm.
+- Computing in Geometry and Topology (×1): not an answer: A journal or community name, not an algorithm.
+- Computing platform (×1): not an answer: A generic term for hardware or software environments, not an algorithm.
+- Concepts (×1): not an answer: Too vague to be a named algorithm.
+- Concurrency (×1): not an answer: A general concept, not a geometric algorithm.
+- Concurrent computing (×1): not an answer: A general paradigm, not a geometric algorithm.
+- Cone tracing (×1): not an answer: A rendering technique, not a computational geometry algorithm on points, segments, polygons, meshes or subdivisions.
+- Conformal (×1): not an answer: Too vague; not a named algorithm.
+- Congruence (×1): not an answer: A mathematical relation, not a named algorithm.
+- Congruence of squares (×1): not an answer: A number-theory factoring method, not geometric.
+- Conjugate gradient (×1): not an answer: A numerical linear algebra method, not geometric.
+- Conjugate gradient method (×1): not an answer: A numerical linear algebra method, not geometric.
+- Conjugate gradient methods (×1): not an answer: A numerical linear algebra method, not geometric.
+- Connected-component labeling (×1): not an answer: An image-processing technique on pixel grids, not geometry on points, segments, polygons or subdivisions.
+- Consensus (×1): not an answer: A distributed-computing problem, not geometric.
+- Constraint algorithm (×1): not an answer: Too vague; not a named geometric algorithm.
+- Constraint programming (×1): not an answer: A programming paradigm, not a geometric algorithm.
+- Constraint satisfaction (×1): not an answer: A general problem class, not geometric.
+- Constraint satisfaction Constraint programming (×1): not an answer: Two general topics combined, not a geometric algorithm.
+- Constructing skill trees (×1): not an answer: A game-design task, not a computational geometry algorithm.
+- Constructive (×1): not an answer: Not a named computational geometry algorithm; a generic adjective.
+- Context tree weighting (×1): not an answer: A compression/prediction method, not a geometry algorithm.
+- Contour lines (×1): not an answer: A type of output (isolines), not a named algorithm; marching squares is the named algorithm.
+- Control flow (×1): not an answer: A programming concept, not a geometry algorithm.
+- Control method (×1): not an answer: Too generic and not a named geometry algorithm.
+- Control theory (×1): not an answer: A field of engineering, not a geometry algorithm.
+- Convex Hull (×1): **to the Inbox** as Convex hull (off-by-one): The flagship computational geometry problem; the prompt explicitly lists hulls.
+- Convex hull (×1): already added to the Inbox earlier in this run: The flagship computational geometry problem; the prompt explicitly lists hulls.
+- Convex hull algorithms (×1): **to the Inbox** as Convex hull algorithms (npe): A family of named hull algorithms (Graham scan, Jarvis march, etc.) for points.
+- Convex hull of a simple polygon (×1): **to the Inbox** as Convex hull of a simple polygon (race): A named problem with dedicated algorithms (e.g. Melkman's), acceptable as a hull on polygons.
+- Cooley–Tukey FFT algorithm (×1): not an answer: A signal-processing transform, not a geometry algorithm.
+- Coordinate system (×1): not an answer: A mathematical concept, not an algorithm.
+- Coppersmith–Winograd algorithm (×1): not an answer: A matrix multiplication algorithm, not geometric.
+- Counting sort (×1): not an answer: A sorting algorithm, not geometric.
+- Crank–Nicolson method (×1): not an answer: A numerical PDE method, not a geometry algorithm.
+- Criss-cross algorithm (×1): not an answer: A linear programming pivoting method, not geometric.
+- Cristian's algorithm (×1): not an answer: A clock synchronisation algorithm, not geometric.
+- Cross-entropy method (×1): not an answer: An optimisation/simulation method, not geometric.
+- Cryptographic hash functions (×1): not an answer: A cryptography primitive, not geometric.
+- Cryptographically secure pseudo-random number generators (×1): not an answer: A cryptography primitive, not geometric.
+- Cryptography (×1): not an answer: A field of study, not a geometry algorithm.
+- Cubic interpolation (×1): not an answer: A general numerical interpolation method, not a named geometry algorithm.
+- Curve Geodesic (×1): not an answer: Not a standard named algorithm; geodesic algorithms on meshes exist but this name is not one of them.
+- Curve fitting (×1): not an answer: A general statistical/numerical task, not a named geometry algorithm.
+- Cuthill–McKee algorithm (×1): not an answer: A sparse matrix bandwidth-reduction algorithm, not geometric.
+- Cutting-plane method (×1): not an answer: An optimization technique for integer programming, not a geometric algorithm.
+- Cyber-physical system (×1): not an answer: A system category, not an algorithm.
+- Cyberwarfare (×1): not an answer: A security concept, not an algorithm.
+- Cycle sort (×1): not an answer: A sorting algorithm, not geometric.
+- Cyclic redundancy check (×1): not an answer: An error-detecting code, not geometric.
+- Cylinder (×1): not an answer: A geometric shape, not a named algorithm.
+- Czech Republic (×1): not an answer: A country, not an algorithm.
+- DDA line algorithm (×1): not an answer: A raster line-drawing method from computer graphics, not a computational geometry algorithm, and membership is uncertain.
+- DPLL algorithm (×1): not an answer: A SAT-solving algorithm, not geometric.
+- Daitch–Mokotoff Soundex (×1): not an answer: A phonetic string-matching algorithm, not geometric.
+- Damerau–Levenshtein distance (×1): not an answer: A string edit-distance metric, not geometric.
+- Damm algorithm (×1): not an answer: A check-digit scheme, not geometric.
+- Dancing Links (×1): not an answer: A backtracking technique for exact cover, not geometric.
+- Dantzig–Wolfe decomposition (×1): not an answer: A linear programming decomposition method, not geometric.
+- Data Encryption Standard (×1): not an answer: A cipher, not geometric.
+- Data compression (×1): not an answer: A general category, not a named geometric algorithm.
+- Data mining (×1): not an answer: A general field, not a geometric algorithm.
+- Data science (×1): not an answer: A field of study, not an algorithm.
+- Data science Big data (×1): not an answer: Not a named algorithm and not geometric.
+- Data structure (×1): not an answer: A general category, not a named geometric algorithm.
+- Data structures (×1): not an answer: A general category, not a named geometric algorithm.
+- Database (×1): not an answer: A data store, not an algorithm.
+- Database Database management (×1): not an answer: Not a named algorithm and not geometric.
+- Database management (×1): not an answer: A field of practice, not an algorithm.
+- Database theory (×1): not an answer: A field of study, not an algorithm.
+- Davis–Putnam algorithm (×1): not an answer: A SAT-solving procedure from logic, not a geometry algorithm.
+- Davis–Putnam–Logemann–Loveland algorithm (×1): not an answer: A SAT-solving algorithm from logic, not a geometry algorithm.
+- De Boor algorithm (×1): not an answer: Evaluates B-spline curves, which is outside the listed point, segment, polygon, mesh and planar-subdivision problems.
+- Debugging (×1): not an answer: A general activity, not a named algorithm.
+- Decision Trees (×1): not an answer: A machine-learning model family, not a geometry algorithm.
+- Decision Trees C4.5 algorithm (×1): not an answer: A machine-learning classification algorithm, not a geometry algorithm.
+- Decision sciences (×1): not an answer: A field of study, not an algorithm.
+- Decision sciences Game theory (×1): not an answer: A field of study, not an algorithm.
+- Decision support (×1): not an answer: A general category of systems, not a named algorithm.
+- Decision tree learning (×1): not an answer: A machine-learning technique, not a geometry algorithm.
+- Deep learning (×1): not an answer: A machine-learning approach, not a geometry algorithm.
+- Dekker's algorithm (×1): not an answer: A mutual-exclusion algorithm for concurrent processes, not geometry.
+- Delaunay triangulation (×1): **to the Inbox** as Delaunay triangulation (npe): A classic computational geometry algorithm that builds a triangulation of a point set.
+- Delayed column generation (×1): not an answer: An optimization technique for linear programs, not a geometry algorithm.
+- Delta encoding (×1): not an answer: A data compression technique, not a geometry algorithm.
+- Demo as Flash swf (×1): not an answer: A file format or software demo, not an algorithm.
+- Demon algorithm (×1): not an answer: A statistical-physics sampling method, not a geometry algorithm.
+- Dependability (×1): not an answer: A system property, not a named algorithm.
+- Depth-first search (×1): not an answer: A graph traversal algorithm, not a geometry algorithm.
+- Descartes (×1): not an answer: A person's name; Descartes' rule of signs is an algebra result, not a geometry algorithm.
+- Detection of Process Termination Dijkstra-Scholten algorithm (×1): not an answer: A distributed-systems algorithm, not a geometry algorithm.
+- Deutsch–Jozsa algorithm (×1): not an answer: A quantum algorithm, not a geometry algorithm.
+- Diagonal (×1): not an answer: A geometric concept, not a named algorithm.
+- Diameter (×1): not an answer: A geometric quantity, not a named algorithm.
+- Dice's coefficient (×1): not an answer: A set-similarity measure used in string matching, not a geometry algorithm.
+- Dictionary coders (×1): not an answer: Data compression technique, not a computational geometry algorithm.
+- Dictionary coders Byte pair encoding (×1): not an answer: Text compression and tokenization, not geometry.
+- Difference map algorithm (×1): not an answer: Iterative method for phase retrieval and constraint satisfaction, not geometric.
+- Differentiable computing (×1): not an answer: Programming paradigm for gradient-based computation, not a geometry algorithm.
+- Differential (×1): not an answer: Incomplete term, not a named algorithm.
+- Differential Riemannian (×1): not an answer: Not a named algorithm.
+- Differential equation (×1): not an answer: Mathematical object, not a named algorithm.
+- Differential equations (×1): not an answer: Mathematical object, not a named algorithm.
+- Differential equations Ordinary differential equations (×1): not an answer: Mathematical topic, not a named algorithm.
+- Differential evolution (×1): not an answer: Population-based numerical optimizer, not geometric.
+- Differential forms (×1): not an answer: Mathematical concept, not an algorithm.
+- Differential geometry (×1): not an answer: Mathematical field, not a named algorithm.
+- Differential geometry Differential forms (×1): not an answer: Mathematical topic, not a named algorithm.
+- Differential geometry and topology (×1): not an answer: Mathematical field, not a named algorithm.
+- Differential geometry topics (×1): not an answer: Mathematical field, not a named algorithm.
+- Diffie–Hellman key exchange (×1): not an answer: Cryptographic protocol, not geometric.
+- Diffusion map (×1): not an answer: Dimensionality reduction method, not a geometric algorithm on points or meshes as the prompt defines it.
+- Digital art (×1): not an answer: Art form, not an algorithm.
+- Digital geometry (×1): not an answer: Field of study, not a named algorithm.
+- Digital image processing (×1): not an answer: Field of study, not a named geometric algorithm.
+- Digital library (×1): not an answer: Information system, not an algorithm.
+- Digital marketing (×1): not an answer: Business practice, not an algorithm.
+- Digital signal processing (×1): not an answer: Field of study, not a geometric algorithm.
+- Digital signatures (×1): not an answer: Cryptographic scheme, not geometric.
+- Dijkstra's algorithm (×1): not an answer: Graph shortest-path algorithm, not a geometric one.
+- Dijkstra-Scholten algorithm (×1): not an answer: It is a distributed termination-detection algorithm, not a geometry algorithm.
+- Dimension (×1): not an answer: It names a concept, not an algorithm.
+- Dimension 2D (×1): not an answer: It names a concept, not a specific named algorithm.
+- Dimensionality reduction (×1): not an answer: It is a family of techniques, not a named geometric algorithm.
+- Dinic's algorithm (×1): not an answer: It is a maximum-flow algorithm on graphs, not a geometric one.
+- Diophantine (×1): not an answer: It refers to equations, not a geometry algorithm.
+- Diophantine geometry (×1): not an answer: It is a field of mathematics, not an algorithm.
+- Discrete (×1): not an answer: It is too vague to name any algorithm.
+- Discrete & Computational Geometry (×1): not an answer: It is the name of a journal, not an algorithm.
+- Discrete Fourier transform (×1): not an answer: It is a signal-processing transform, not a geometric algorithm.
+- Discrete Green's theorem (×1): not an answer: It is a discrete analogue of a theorem, not a named algorithm, and I am unsure of it.
+- Discrete differential (×1): not an answer: It is too vague to name a specific algorithm.
+- Discrete geometry (×1): not an answer: It is a field of study, not an algorithm.
+- Discrete logarithm (×1): not an answer: It is a number-theoretic problem, not a geometric algorithm.
+- Discrete mathematics (×1): not an answer: It is a broad field, not an algorithm.
+- Discrete mathematics Graph theory (×1): not an answer: It names fields, not a geometric algorithm.
+- Discrete/Combinatorial Digital (×1): not an answer: It is not a recognisable named algorithm.
+- Distance (×1): not an answer: It is a concept, not a named algorithm.
+- Distributed (×1): not an answer: It is too vague to name any algorithm.
+- Distributed algorithm (×1): not an answer: It is a generic class, not a named geometric algorithm.
+- Distributed computing (×1): not an answer: It is a field of study, not an algorithm.
+- Distributed database (×1): not an answer: It is a system type, not a geometric algorithm.
+- Distributed systems (×1): not an answer: It is a field of study, not an algorithm.
+- Distributions (×1): not an answer: It refers to probability distributions, not a geometry algorithm.
+- Dithering (×1): not an answer: It is a raster halftoning technique, not a geometric algorithm on points, segments, polygons or meshes.
+- Dithering and half-toning Error diffusion (×1): not an answer: Error diffusion is an image-halftoning technique, not a geometry algorithm.
+- Divide and conquer (×1): not an answer: A generic algorithm design paradigm, not a named geometric algorithm.
+- Division algorithms (×1): not an answer: A class of arithmetic algorithms, not geometric.
+- Dixon's algorithm (×1): not an answer: A number-theory factoring method, not geometric.
+- Document management (×1): not an answer: A software-systems topic, not an algorithm.
+- Dodecahedron (×1): not an answer: A polyhedron, not an algorithm.
+- Domain-specific language (×1): not an answer: A programming-language concept, not an algorithm.
+- Dominance-based rough set approach (×1): not an answer: A data-mining method for multi-criteria decision analysis, not geometric.
+- Doomsday algorithm (×1): not an answer: A mental calendar method for finding the day of the week, not geometric.
+- Double Metaphone (×1): not an answer: A phonetic string-encoding algorithm, not geometric.
+- Double dabble (×1): not an answer: A binary-to-BCD conversion method, not geometric.
+- Dynamic Markov compression (×1): not an answer: A data compression algorithm, not geometric.
+- Dynamic Programming (×1): not an answer: A generic algorithm design paradigm, not a named geometric algorithm.
+- Dynamic convex hull (×1): **to the Inbox** as Dynamic convex hull (heisenbug): A named problem with dedicated algorithms (e.g., Overmars and van Leeuwen) for maintaining the convex hull of a point set under insertions and deletions.
+- Dynamic programming (×1): not an answer: A generic algorithm design paradigm, not a named geometric algorithm.
+- Dynamic time warping (×1): not an answer: A sequence-alignment method for time series, not geometric.
+- Dynamic window approach (×1): not an answer: A velocity-space robot control method, not a geometric algorithm on points, segments, or polygons.
+- Dynamical systems (×1): not an answer: A mathematical field, not an algorithm.
+- Dynamical systems Chaos theory (×1): not an answer: A mathematical field, not an algorithm.
+- E-commerce (×1): not an answer: A business domain, not an algorithm.
+- ESC algorithm (×1): not an answer: No recognised geometric algorithm by this name.
+- Earley parser (×1): not an answer: A parsing algorithm for context-free grammars, not geometric.
+- Earliest deadline first scheduling (×1): not an answer: A real-time CPU scheduling policy, not geometric.
+- Easter algorithms (×1): not an answer: Computus methods for calculating the date of Easter, not geometric.
+- Eclat algorithm (×1): not an answer: A frequent itemset mining algorithm, not geometric.
+- Edge computing (×1): not an answer: A distributed computing paradigm, not a geometry algorithm.
+- Edmonds' algorithm (×1): not an answer: A graph-theory algorithm (minimum arborescence), not a geometric one.
+- Edmonds–Karp algorithm (×1): not an answer: A maximum-flow graph algorithm, not a geometric one.
+- Educational technology (×1): not an answer: A field of practice, not an algorithm.
+- Educational technology Gamification (×1): not an answer: A field of practice, not an algorithm.
+- Effective (×1): not an answer: Not a named algorithm.
+- Eigenvalue algorithms (×1): not an answer: Linear algebra methods, not geometry on points, segments or polygons.
+- Electronic design automation (×1): not an answer: A category of software tools, not an algorithm.
+- Electronic publishing (×1): not an answer: A publishing practice, not an algorithm.
+- Electronic voting (×1): not an answer: A voting system, not an algorithm.
+- Elementary (×1): not an answer: Not a named algorithm.
+- Elevator algorithm (×1): not an answer: A disk-scheduling algorithm, not a geometric one.
+- Ellipsoid method (×1): not an answer: A linear programming method, not a geometric algorithm on points, segments or polygons.
+- Elliptic (×1): not an answer: Incomplete and not a named algorithm.
+- Elliptic curve (×1): not an answer: A mathematical object used in cryptography, not an algorithm.
+- Elliptic curve cryptography (×1): not an answer: A cryptographic system, not a geometric algorithm.
+- Elliptic-curve Diffie–Hellman (×1): not an answer: A key-agreement protocol, not a geometric algorithm.
+- Embedded Zerotree Wavelet (×1): not an answer: An image compression algorithm, not a geometric one.
+- Embedded system (×1): not an answer: A type of computer system, not an algorithm.
+- Engineering mathematics (×1): not an answer: A academic subject, not an algorithm.
+- Ensemble learning (×1): not an answer: A machine learning technique, not a geometric algorithm.
+- Enterprise information (×1): not an answer: Not a named algorithm.
+- Enterprise software (×1): not an answer: A category of software, not an algorithm.
+- Entropy coding with known entropy characteristics (×1): not an answer: A description of a compression technique class, not a named geometric algorithm.
+- Entropy encoding (×1): not an answer: A data compression technique, not a geometric algorithm.
+- Error detection and correction (×1): not an answer: Coding-theory concept, not a geometric algorithm.
+- Error diffusion (×1): not an answer: Image dithering technique on raster pixels, not points, segments, polygons, meshes or subdivisions.
+- Error-driven learning (×1): not an answer: Machine learning paradigm, not geometric.
+- Espresso heuristic logic minimizer (×1): not an answer: Boolean logic minimization tool, not geometric.
+- Estimation Theory (×1): not an answer: Statistics field, not an algorithm.
+- Euclid's Elements (×1): not an answer: A mathematical treatise, not an algorithm.
+- Euclidean (×1): not an answer: Adjective, not a named algorithm.
+- Euclidean algorithm (×1): not an answer: Number-theory GCD algorithm, not geometric.
+- Euclidean distance transform (×1): not an answer: Operates on raster grids in image processing, not the listed point, segment, polygon, mesh or subdivision inputs.
+- Euclidean geometry (×1): not an answer: A branch of mathematics, not an algorithm.
+- Euclidean minimum spanning tree (×1): **to the Inbox** as Euclidean minimum spanning tree (leak): Named geometric problem on a point set with dedicated algorithms, such as Delaunay-based construction.
+- Euclidean shortest path (×1): **to the Inbox** as Euclidean shortest path (leak): Named geometric problem on polygonal obstacle domains with classic algorithms like the funnel method.
+- Euclidean space (×1): not an answer: A mathematical space, not an algorithm.
+- Euler integration (×1): not an answer: Numerical ODE method, not geometric.
+- Euler method (×1): not an answer: Numerical ODE method, not geometric.
+- Evolution strategy (×1): not an answer: Evolutionary optimization method, not geometric.
+- Evolutionary computation (×1): not an answer: Broad field of optimization methods, not geometric.
+- Evolutionary multimodal optimization (×1): not an answer: Optimization topic, not geometric.
+- Exact cover (×1): not an answer: Combinatorial problem, not geometric.
+- Exact cover problem (×1): not an answer: Combinatorial problem, not geometric.
+- Expectation-maximization algorithm (×1): not an answer: Statistical estimation algorithm, not geometric.
+- Expectation–maximization algorithm (×1): not an answer: Statistical estimation algorithm, not geometric.
+- Expectiminimax (×1): not an answer: Game-tree search algorithm, not geometric.
+- Exponential backoff (×1): not an answer: Networking retry strategy, not geometric.
+- Exponential-Golomb coding (×1): not an answer: Data compression coding scheme, not geometric.
+- Exponentiating by squaring (×1): not an answer: A number-theoretic fast exponentiation method, not a geometry algorithm.
+- Extended Euclidean algorithm (×1): not an answer: A number-theory algorithm for gcd and Bézout coefficients, not geometric.
+- Extended reality (×1): not an answer: A technology umbrella term, not an algorithm.
+- Extended reality augmented (×1): not an answer: Not a named algorithm; it is a garbled form of a technology term.
+- Exterior (×1): not an answer: Not a named algorithm.
+- Extrapolation (×1): not an answer: A generic numerical technique, not a named computational geometry algorithm.
+- Eytzinger binary search (×1): not an answer: A cache-friendly search layout for sorted arrays, not geometric.
+- FLAME clustering (×1): not an answer: A graph/data clustering method, not a geometry algorithm on points or meshes.
+- FP-growth algorithm (×1): not an answer: A frequent itemset mining algorithm, not geometric.
+- Fair-share scheduling (×1): not an answer: An OS/resource scheduling policy, not geometric.
+- False nearest neighbor algorithm (×1): not an answer: A time-series embedding-dimension method, not a computational geometry algorithm.
+- False position method (×1): not an answer: A root-finding method, not geometric.
+- Farthest pair of points (×1): **to the Inbox** as Farthest pair of points (race): A classic computational geometry problem on point sets (point-set diameter), solvable with rotating calipers on the convex hull.
+- Fast Cosine Transform algorithms (×1): not an answer: Signal-processing transforms, not geometric.
+- Fast Efficient & Lossless Image Compression System (×1): not an answer: An image compression codec, not geometric.
+- Fast Fourier transform (×1): not an answer: A signal-processing transform, not computational geometry.
+- Fast folding algorithm (×1): not an answer: A pulsar period-search method, not geometric.
+- Fast multipole method (×1): not an answer: An N-body force approximation method, not a geometry algorithm.
+- Fast-clipping (×1): not an answer: Too generic to be a named algorithm; specific clipping algorithms like Liang–Barsky would qualify.
+- Faugère F4 algorithm (×1): not an answer: A Gröbner basis algorithm from computer algebra, not geometric.
+- Fault tolerance (×1): not an answer: A general reliability concept, not an algorithm.
+- Featherstone's algorithm (×1): not an answer: A robot-arm dynamics algorithm, not computational geometry.
+- Feature detection (×1): not an answer: A generic task category, not a named algorithm.
+- Features (×1): not an answer: Not a named algorithm.
+- Federated learning (×1): not an answer: A machine-learning training paradigm, not geometric.
+- Fenwick tree (×1): not an answer: A data structure for prefix sums, not a geometry algorithm.
+- Fermat primality test (×1): not an answer: A number-theory primality test with no geometric content.
+- Fermat's factorization method (×1): not an answer: A number-theory integer factoring method, not geometric.
+- Feynman integral (×1): not an answer: A physics concept, not a computational geometry algorithm.
+- Fibonacci coding (×1): not an answer: A universal integer encoding used in compression, not geometric.
+- Fibonacci numbers (×1): not an answer: A integer sequence, not an algorithm for geometric problems.
+- Fibonacci search technique (×1): not an answer: A search method on sorted arrays, not geometric.
+- Field theory (×1): not an answer: A branch of mathematics and physics, not an algorithm.
+- Field theory Classical (×1): not an answer: A physics topic, not a computational geometry algorithm.
+- Films about mathematicians (×1): not an answer: A film genre, not an algorithm.
+- Filtered back-projection (×1): not an answer: An image reconstruction method for tomography, not computational geometry on points, segments, polygons or meshes.
+- Finite difference method (×1): not an answer: A numerical method for differential equations, not a geometry algorithm.
+- Finite element analysis (×1): not an answer: A numerical analysis framework for PDEs, though it uses meshes; not usually classed as computational geometry.
+- Fisher–Yates shuffle (×1): not an answer: A random permutation algorithm for arrays, not geometric.
+- Fitness proportionate selection (×1): not an answer: A genetic algorithm selection operator, not geometric.
+- Fixed-radius near neighbors (×1): **to the Inbox** as Fixed-radius near neighbors (race): A classic computational geometry problem on point sets, finding all pairs of points within a fixed distance.
+- Flashsort (×1): not an answer: A sorting algorithm, not geometric.
+- Fletcher's checksum (×1): not an answer: An error-detection checksum, not geometric.
+- Flood fill (×1): not an answer: A grid or graph traversal used for region filling, not a computational geometry algorithm.
+- Flow networks (×1): not an answer: A graph-theory model, not a geometric algorithm.
+- Floyd's cycle-finding algorithm (×1): not an answer: A cycle detection method for sequences, not geometric.
+- Floyd–Steinberg dithering (×1): not an answer: An image halftoning algorithm, not geometric.
+- Floyd–Warshall algorithm (×1): not an answer: An all-pairs shortest path algorithm on graphs, not geometric.
+- Force-based algorithms (×1): not an answer: A broad family of graph-drawing layout methods rather than one specific named geometric algorithm.
+- Ford–Fulkerson algorithm (×1): not an answer: A max-flow algorithm on graphs, not geometric.
+- Formal language (×1): not an answer: A formal-language concept from theory of computation, not a computational geometry algorithm.
+- Formal methods (×1): not an answer: A broad area of software verification, not a named geometry algorithm.
+- Formal semantics (×1): not an answer: A programming-language theory topic, not a geometry algorithm.
+- Formal verification (×1): not an answer: A software and hardware correctness field, not a geometry algorithm.
+- Formulas in Riemannian geometry (×1): not an answer: Mathematical formulas in differential geometry, not a computational algorithm.
+- Formulas in elementary geometry (×1): not an answer: A collection of geometric formulas, not a named algorithm.
+- Forward chaining (×1): not an answer: An AI rule-inference method, not a geometry algorithm.
+- Forward error correction (×1): not an answer: A coding-theory technique for transmission errors, not geometric.
+- Forward–backward algorithm (×1): not an answer: A probabilistic inference algorithm for hidden Markov models, not geometric.
+- Foundations (×1): not an answer: Too generic to name a specific algorithm.
+- Foundations of geometry (×1): not an answer: An axiomatic mathematics topic, not a computational algorithm.
+- Fourier analysis (×1): not an answer: A signal and harmonic analysis field, not a geometry algorithm.
+- Fowler–Noll–Vo hash function (×1): not an answer: A non-cryptographic hash function, not geometric.
+- Fractal compression (×1): not an answer: An image compression method, not a computational geometry algorithm.
+- Franco P. Preparata (×1): not an answer: A person, not an algorithm.
+- Frank–Wolfe algorithm (×1): not an answer: A convex optimization method, not a geometry algorithm.
+- Freivalds' algorithm (×1): not an answer: A randomized matrix-product verification method, not geometric.
+- Fréchet distance (×1): **to the Inbox** as Fréchet distance (leak): A named curve-similarity measure on polylines, computed by geometric algorithms such as Alt–Godau.
+- Function representation (×1): not an answer: A generic modelling concept, not a named algorithm.
+- Functional analysis (×1): not an answer: A branch of pure mathematics, not a computational algorithm.
+- Functional analysis Operator algebra (×1): not an answer: A mathematics topic, not a geometry algorithm.
+- Fundamental Concepts (×1): not an answer: Too generic to name a specific algorithm.
+- Further information (×1): not an answer: Not an algorithm name; it is a generic section heading.
+- Fuzzy c-means (×1): not an answer: A soft clustering algorithm for general data, not specifically geometric.
+- Fuzzy clustering (×1): not an answer: A general clustering approach, not a named geometry algorithm.
+- Fáry's theorem (×1): not an answer: It is a theorem about planar graph embeddings, not an algorithm.
+- Fürer's algorithm (×1): not an answer: It is an integer multiplication algorithm, not a geometry algorithm.
+- G. T. Toussaint (×1): not an answer: This is a person's name, not an algorithm.
+- GLR parser (×1): not an answer: It is a parsing algorithm with no geometric purpose.
+- Gale–Shapley algorithm (×1): not an answer: It solves stable matching problems, not geometric ones.
+- Game play (×1): not an answer: This is not a named algorithm.
+- Game theory (×1): not an answer: This is a field of study, not an algorithm.
+- Game-tree search (×1): not an answer: It is a family of search methods for games, not geometric.
+- Gamification (×1): not an answer: This is a design concept, not an algorithm.
+- Garbage collectors (×1): not an answer: These are memory management components, not geometry algorithms.
+- Gauge theory (×1): not an answer: This is a physics framework, not an algorithm.
+- Gaussian elimination (×1): not an answer: It is a linear algebra method, not a geometric one.
+- Gauss–Jordan elimination (×1): not an answer: It is a linear algebra method, not a geometric one.
+- Gauss–Legendre algorithm (×1): not an answer: It computes digits of pi and is not geometric.
+- Gauss–Newton algorithm (×1): not an answer: It is a nonlinear least-squares optimization method, not geometric.
+- Gauss–Seidel method (×1): not an answer: It is an iterative linear system solver, not geometric.
+- Gene expression programming (×1): not an answer: It is an evolutionary programming technique, not geometric.
+- General Problem Solver (×1): not an answer: It is an early AI search program, not a geometry algorithm.
+- General number field sieve (×1): not an answer: It is an integer factoring algorithm, not geometric.
+- Generalised Hough transform (×1): not an answer: It is an image-processing shape detection method, which is unsure to count as computational geometry.
+- Generalized (×1): not an answer: This is an incomplete term that names no specific algorithm.
+- Generalized Hebbian algorithm (×1): not an answer: It is a neural network learning rule, not geometric.
+- Generational garbage collector (×1): not an answer: It is a memory management technique, not a geometry algorithm.
+- Genetic Algorithm for Rule Set Production (×1): not an answer: It is a machine learning rule induction method, not geometric.
+- Genetic algorithm (×1): not an answer: It is a general search heuristic, not a geometry algorithm.
+- Genetic algorithms (×1): not an answer: General optimization metaheuristics, not a geometric algorithm.
+- Genetic programming (×1): not an answer: Evolutionary programming technique, not a geometric algorithm.
+- Geodesic (×1): not an answer: Names a concept (shortest path on a surface), not a specific named algorithm.
+- Geographic information (×1): not an answer: Broad domain of geospatial data, not an algorithm.
+- Geographic information systems (×1): not an answer: Software category, not an algorithm.
+- Geombinatorics (×1): not an answer: Name of a journal, not an algorithm.
+- Geometers (×1): not an answer: Refers to people, not an algorithm.
+- Geometriae Dedicata (×1): not an answer: Name of a mathematics journal, not an algorithm.
+- Geometric (×1): not an answer: Incomplete adjective, not a named algorithm.
+- Geometric algebra (×1): not an answer: Algebraic framework, not an algorithm.
+- Geometric algorithms (×1): not an answer: Generic category, not a specific named algorithm.
+- Geometric analysis (×1): not an answer: Mathematical field, not an algorithm.
+- Geometric design (×1): not an answer: Design discipline, not a named algorithm.
+- Geometric group theory (×1): not an answer: Branch of group theory, not an algorithm.
+- Geometric intersection (×1): not an answer: Generic problem type, not a specific named algorithm.
+- Geometric measure theory (×1): not an answer: Mathematical field, not an algorithm.
+- Geometric median (×1): not an answer: Names a point/concept; the algorithm is Weiszfeld's, not this.
+- Geometric modeling (×1): not an answer: Field of study, not an algorithm.
+- Geometric primitive (×1): not an answer: Basic shape concept, not an algorithm.
+- Geometric spanner (×1): not an answer: Graph structure, not an algorithm.
+- Geometry (×1): not an answer: Broad field, not a named algorithm.
+- Geometry In Action (×1): not an answer: Book title, not an algorithm.
+- Geometry of numbers (×1): not an answer: Mathematical theory, not an algorithm.
+- Geometry topics (×1): not an answer: Generic subject area, not an algorithm.
+- Geoscience (×1): not an answer: Earth science field, not an algorithm.
+- Gerchberg–Saxton algorithm (×1): not an answer: A phase-retrieval method from optics, not a computational geometry algorithm.
+- Gibbs sampling (×1): not an answer: A Markov chain Monte Carlo method from statistics, not geometry.
+- Gift wrapping algorithm in C# (×1): the model's name 'Gift wrapping algorithm' is already in the bank: Gift wrapping (Jarvis march) is a convex hull algorithm; the C# qualifier only names the implementation language.
+- Gift wrapping algorithm or Jarvis march (×1): the model's name 'Gift wrapping algorithm' is already in the bank: Gift wrapping and Jarvis march are two names for the same convex hull algorithm.
+- Gilbert–Pollak conjecture (×1): not an answer: A conjecture about Steiner trees and spanning trees, not a named algorithm.
+- Girvan–Newman algorithm (×1): not an answer: A graph community-detection algorithm, not geometry.
+- Glauber dynamics (×1): not an answer: A Markov chain used in statistical physics, not geometry.
+- Global illumination (×1): not an answer: A rendering concept, not a named computational geometry algorithm.
+- Glossaries (×1): not an answer: Not an algorithm.
+- Glossary (×1): not an answer: Not an algorithm.
+- Glossary of artificial intelligence (×1): not an answer: A reference list, not an algorithm.
+- Gnome sort (×1): not an answer: A sorting algorithm, not geometry.
+- Goertzel algorithm (×1): not an answer: A single-frequency DFT algorithm from signal processing, not geometry.
+- Golden-section search (×1): not an answer: A one-dimensional optimization method, not geometry.
+- Goldschmidt division (×1): not an answer: A hardware division method, not geometry.
+- Golomb coding (×1): not an answer: A data compression method, not geometry.
+- Gordon–Newell theorem (×1): not an answer: A queueing network result, not geometry.
+- Gosper's algorithm (×1): not an answer: A spigot/continued-fraction arithmetic method, not geometry.
+- Gouraud shading (×1): not an answer: A rendering shading technique, not a computational geometry algorithm.
+- Gradient boosting (×1): not an answer: A machine learning method, not geometry.
+- Gradient descent (×1): not an answer: An optimization method, not geometry.
+- Gradient pattern analysis (×1): not an answer: Not a recognised named geometry algorithm.
+- Graham & Yao (×1): **to the Inbox** as Graham–Yao algorithm (heisenbug): Graham and Yao's 1983 linear-time convex hull algorithm for simple polygons is a named geometric algorithm.
+- Gram–Schmidt process (×1): not an answer: A linear algebra orthogonalization procedure, not a geometry algorithm.
+- Graph algorithm (×1): not an answer: A generic category, not a named algorithm.
+- Graph cuts (×1): not an answer: Min-cut techniques operate on abstract graphs, not geometric points, segments, polygons, meshes or subdivisions.
+- Graph drawing (×1): not an answer: A research field rather than a named geometric algorithm.
+- Graph search algorithm (×1): not an answer: A generic category of graph algorithms, not a geometric one.
+- Graph theory (×1): not an answer: A mathematical field, not an algorithm.
+- Graph traversal (×1): not an answer: A generic graph operation, not a geometric algorithm.
+- Graphics (×1): not an answer: A broad subject area, not a named algorithm.
+- Graphics processing unit (×1): not an answer: A hardware component, not an algorithm.
+- Graphplan (×1): not an answer: An AI planning algorithm, not geometric.
+- Gray code (×1): not an answer: A binary encoding scheme, not a geometric algorithm.
+- Great circle (×1): not an answer: A geometric concept on a sphere, not an algorithm.
+- Greedy randomized adaptive search procedure (×1): not an answer: A general metaheuristic for combinatorial optimization, not geometric.
+- Green computing (×1): not an answer: Energy-efficient computing practice, not an algorithm.
+- Grid Search (×1): not an answer: A hyperparameter tuning method, not a geometric algorithm.
+- Ground state (×1): not an answer: A quantum physics concept, not an algorithm.
+- Ground state approximation Variational method Ritz method (×1): not an answer: A quantum/numerical physics method, not geometric.
+- Group theory (×1): not an answer: An algebra field, not a geometric algorithm.
+- Grover's algorithm (×1): not an answer: A quantum search algorithm, not geometric.
+- GrowCut algorithm (×1): not an answer: A cellular-automaton image segmentation method on pixel grids, not geometric points, polygons or meshes.
+- Growing self-organizing map (×1): not an answer: A neural network model, not geometric.
+- Gröbner basis (×1): not an answer: An algebraic structure for polynomial ideals, not a geometric algorithm in the prompt's sense.
+- HHL algorithm (×1): not an answer: A quantum linear-systems algorithm, not geometric.
+- Hadamard test (×1): not an answer: A quantum measurement circuit, not geometric.
+- Hadamard transform (×1): not an answer: A signal-processing transform, not a geometric algorithm.
+- Halley's method (×1): not an answer: A root-finding method, not geometric.
+- Hamiltonian (×1): not an answer: A graph or physics concept, not a geometric algorithm.
+- Hamiltonian simulation (×1): not an answer: A quantum computing technique, not a geometry algorithm.
+- Hamming code (×1): not an answer: An error-correcting code from coding theory.
+- Hamming codes (×1): not an answer: An error-correcting code family from coding theory.
+- Hamming distance (×1): not an answer: A string metric from coding theory, not geometry.
+- Hamming weight (×1): not an answer: A count of nonzero symbols, not a geometric algorithm.
+- Hardware (×1): not an answer: Not a named algorithm.
+- Hardware acceleration (×1): not an answer: A general computing technique, not a geometry algorithm.
+- Hardware security (×1): not an answer: A security field, not an algorithm.
+- Harmonic analysis (×1): not an answer: A mathematical field, not a named geometry algorithm.
+- Harmonic analysis Fourier analysis (×1): not an answer: Not a named geometry algorithm; it is a field of mathematics.
+- Harmony search (×1): not an answer: A metaheuristic optimisation method, not geometric.
+- Hash function (×1): not an answer: A general data structure concept, not geometric.
+- Hash join (×1): not an answer: A database join algorithm, not geometric.
+- Hash table (×1): not an answer: A general data structure, not geometric.
+- Heap's permutation generation algorithm (×1): not an answer: A combinatorial algorithm for permutations, not geometric.
+- Heapsort (×1): not an answer: A sorting algorithm, not geometric.
+- Herbert Bay (×1): not an answer: A person's name (the SURF author), not a geometry algorithm.
+- Hermite interpolation (×1): not an answer: A numerical interpolation method, not a named geometric algorithm on points, segments, or polygons.
+- Heuristic (×1): not an answer: A general problem-solving approach, not a named algorithm.
+- Hidden Markov model (×1): not an answer: A statistical model, not geometric.
+- Hidden linear function problem (×1): not an answer: A quantum computing problem, not geometric.
+- Hidden shift problem (×1): not an answer: A quantum/algebraic problem, not geometric.
+- Hidden subgroup problem (×1): not an answer: An algebraic problem underlying quantum algorithms, not geometric.
+- Hidden-surface removal (×1): not an answer: A named graphics problem rather than a specific named algorithm; the algorithms that solve it (e.g., Painter's, Z-buffer) are the answers.
+- Hierarchical RBF (×1): not an answer: Not a standard named geometry algorithm; radial basis function interpolation is a numerical method.
+- Hierarchical clustering (×1): not an answer: A data-mining clustering method, not a geometry algorithm.
+- Hill climbing (×1): not an answer: A general optimization heuristic, not geometric.
+- Hindley–Milner type inference algorithm (×1): not an answer: A programming-language type inference algorithm.
+- Hirschberg's algorithm (×1): not an answer: A string alignment (LCS) algorithm, not geometric.
+- Histogram equalization (×1): not an answer: An image-processing technique, not geometric.
+- History Timeline (×1): not an answer: Not an algorithm.
+- History Timeline Future Lists Glossary (×1): not an answer: Not an algorithm; looks like website navigation text.
+- Homological (×1): not an answer: An adjective from algebraic topology, not a named algorithm.
+- Homotopy theory (×1): not an answer: A branch of topology, not a named algorithm.
+- Hopcroft's algorithm (×1): not an answer: Ambiguous; the well-known one is DFA minimization, not geometry.
+- Hopcroft–Karp algorithm (×1): not an answer: A bipartite matching algorithm, not geometric.
+- Hopfield net (×1): not an answer: A neural network model, not geometric.
+- Hough transform (×1): not an answer: A computer-vision feature-detection method, usually not classed as computational geometry.
+- Huang's algorithm (×1): not an answer: No well-known geometric algorithm by this name; unsure.
+- Hubs and authorities (×1): not an answer: The HITS link-analysis algorithm, not geometric.
+- Huffman coding (×1): not an answer: A data-compression algorithm, not geometric.
+- Human- centered computing (×1): not an answer: A field of study, not an algorithm.
+- Human–computer interaction (×1): not an answer: A field of study, not an algorithm.
+- Hungarian algorithm (×1): not an answer: An assignment optimization algorithm, not geometric.
+- Hungarian method (×1): not an answer: Another name for the assignment algorithm, not geometric.
+- Hybrid Flashsort (×1): not an answer: A sorting algorithm, not geometric.
+- Hybrid Monte Carlo (×1): not an answer: A sampling method from statistical physics, not geometric.
+- Hyperbolic (×1): not an answer: An adjective, not a named algorithm.
+- Hyperbolic Ideal (×1): not an answer: Not a recognised named geometry algorithm.
+- Hypercube (×1): not an answer: A geometric object or network topology, not an algorithm.
+- Hypercube Tesseract (×1): not an answer: A hypercube is a geometric object, not a named algorithm.
+- Hyperlink-Induced Topic Search (×1): not an answer: HITS is a link-analysis ranking algorithm, not a geometric one.
+- Hypotenuse (×1): not an answer: The hypotenuse is a triangle side, not an algorithm.
+- I/O scheduling (×1): not an answer: I/O scheduling is an operating-systems topic with no geometric focus.
+- ID3 algorithm (×1): not an answer: ID3 builds decision trees and is a machine-learning algorithm.
+- IDistance (×1): not an answer: IDistance is a high-dimensional nearest-neighbour indexing method, not a computational geometry algorithm.
+- IEEE Transactions on Computers (×1): not an answer: This is a journal, not an algorithm.
+- IEEE Transactions on Graphics (×1): not an answer: This is a journal, not an algorithm.
+- ITP method (×1): not an answer: ITP is a root-finding method for one-dimensional functions, not geometric.
+- Icosahedron (×1): not an answer: An icosahedron is a polyhedron, not an algorithm.
+- Image compression (×1): not an answer: Image compression is a general topic, not a named geometric algorithm.
+- Image processing (×1): not an answer: Image processing is a broad field, not a named geometric algorithm.
+- Image-based lighting (×1): not an answer: This is a rendering technique, not a computational geometry algorithm.
+- Incidence (×1): not an answer: Incidence is a generic term, not a named algorithm.
+- Incremental encoding (×1): not an answer: Incremental encoding is a data-compression concept, not geometric.
+- Index calculus algorithm (×1): not an answer: Index calculus is a number-theory method for discrete logarithms.
+- Industrial and applied mathematics (×1): not an answer: This names a field of study, not an algorithm.
+- Informal mathematics (×1): not an answer: This is not a named algorithm.
+- Information (×1): not an answer: Information is a general concept, not an algorithm.
+- Information Processing Letters (×1): not an answer: This is a journal, not an algorithm.
+- Information geometry (×1): not an answer: Information geometry is a field of study, not a named algorithm.
+- Information retrieval (×1): not an answer: Information retrieval is a field, not a geometric algorithm.
+- Information security (×1): not an answer: Information security is a field, not a geometric algorithm.
+- Information storage (×1): not an answer: Information storage is a general topic, not an algorithm.
+- Information systems (×1): not an answer: Information systems is a field, not an algorithm.
+- Information technology (×1): not an answer: A broad academic field, not an algorithm, and not geometric.
+- Information theory (×1): not an answer: A mathematical field of communication and entropy, not a geometric algorithm.
+- Information visualization (×1): not an answer: A field of visual data presentation, not a computational geometry algorithm.
+- Input/output (×1): not an answer: A general computing concept, not a geometric algorithm.
+- Insertion sort (×1): not an answer: A sorting algorithm with no geometric purpose.
+- Inside-outside algorithm (×1): not an answer: An estimation algorithm for probabilistic context-free grammars, not geometry.
+- Integer factorization (×1): not an answer: A number-theory problem, not a geometric algorithm.
+- Integer linear programming (×1): not an answer: An optimization problem class, not a geometric algorithm.
+- Integrated circuit (×1): not an answer: A hardware component, not an algorithm.
+- Integrated development environment (×1): not an answer: A category of software tools, not an algorithm.
+- Interaction design (×1): not an answer: A design discipline, not an algorithm.
+- Interactive geometry software (×1): not an answer: A category of software, not a named algorithm.
+- Interior-point method (×1): not an answer: A general optimization method, not a geometric algorithm.
+- International (×1): not an answer: Not an algorithm name.
+- International Council for Industrial and Applied Mathematics (×1): not an answer: An organization, not an algorithm.
+- Internet (×1): not an answer: A network infrastructure, not an algorithm.
+- Interpolation (×1): not an answer: A generic numerical technique, not a specific named geometric algorithm.
+- Interpreter (×1): not an answer: A program type, not a geometric algorithm.
+- Intersection algorithm (×1): not an answer: A generic category, not a specific named algorithm.
+- Introduction to Algorithms (×1): not an answer: A textbook, not an algorithm.
+- Introselect (×1): not an answer: A selection algorithm with no geometric purpose.
+- Introsort (×1): not an answer: A sorting algorithm with no geometric purpose.
+- Intrusion detection system (×1): not an answer: A security system, not a geometric algorithm.
+- Inverse iteration (×1): not an answer: A numerical linear algebra eigenvalue method, not geometric.
+- Isosurfaces (×1): **to the Inbox** as Isosurface (leak): Isosurface extraction, such as marching cubes, is a named mesh algorithm family and is an explicit example in the accepted list.
+- Iterative deepening A* (×1): not an answer: A graph search algorithm, not a geometry algorithm.
+- Iterative deepening depth-first search (×1): not an answer: A graph search strategy, not a geometry algorithm.
+- JTS Topology Suite (×1): not an answer: A Java library of geometry operations, not a named algorithm.
+- Jaccard index (×1): not an answer: A set-similarity measure, not a geometry algorithm.
+- Jacobi method (×1): not an answer: An iterative numerical linear algebra method, not a geometry algorithm.
+- Japan Society for Industrial and Applied Mathematics (×1): not an answer: A professional society, not an algorithm.
+- Jaro–Winkler distance (×1): not an answer: A string similarity metric, not a geometry algorithm.
+- Johnson's algorithm (×1): not an answer: A graph algorithm for all-pairs shortest paths, not geometry.
+- Join algorithms (×1): not an answer: Database query processing techniques, not geometry.
+- Join algorithms Block nested loop (×1): not an answer: A database join technique, not geometry.
+- Jones polynomial (×1): not an answer: A knot invariant from topology, not a geometry algorithm.
+- Joseph O'Rourke (×1): not an answer: A person, not an algorithm.
+- Journal of Algorithms (×1): not an answer: A journal, not an algorithm.
+- Journal of Combinatorial Theory (×1): not an answer: A journal, not an algorithm.
+- Journal of Computational Geometry (×1): not an answer: A journal, not an algorithm.
+- Journal of Computer and System Sciences (×1): not an answer: A journal, not an algorithm.
+- Journal of Differential Geometry (×1): not an answer: A journal, not an algorithm.
+- Journal of the ACM (×1): not an answer: A journal, not an algorithm.
+- Jump point search (×1): not an answer: A grid pathfinding algorithm, not a geometry algorithm.
+- Jump search (×1): not an answer: An array search algorithm, not geometry.
+- Jump-and-Walk algorithm (×1): **to the Inbox** as Jump-and-Walk algorithm (heisenbug): A point location method for planar triangulations (Devillers, 2002).
+- Jyeṣṭhadeva (×1): not an answer: A 16th-century Indian mathematician, not an algorithm.
+- KHOPCA clustering algorithm (×1): not an answer: A self-organizing clustering method for networks, not geometry.
+- Kabsch algorithm (×1): **to the Inbox** as Kabsch algorithm (leak): Computes the optimal rotation aligning two point sets, a geometric problem on points.
+- Kadane's algorithm (×1): not an answer: Finds the maximum subarray sum, not a geometry algorithm.
+- Kahan summation algorithm (×1): not an answer: A floating-point summation method, not a geometry algorithm.
+- Kalman filter (×1): not an answer: A state-estimation filter, not a geometry algorithm.
+- Karatsuba algorithm (×1): not an answer: A fast integer multiplication algorithm.
+- Karger's algorithm (×1): not an answer: A randomized minimum-cut algorithm for graphs.
+- Karmarkar's algorithm (×1): not an answer: An interior-point method for linear programming.
+- Karn's algorithm (×1): not an answer: A TCP round-trip-time estimation technique, not geometry.
+- Karplus-Strong string synthesis (×1): not an answer: A digital audio synthesis technique.
+- Katchalski-Katzir algorithm (×1): not an answer: A molecular docking method in structural biology, not a recognised computational geometry algorithm.
+- Kernel principal component analysis (×1): not an answer: A machine learning dimensionality-reduction method.
+- Key derivation functions (×1): not an answer: A cryptographic primitive category, not a geometry algorithm.
+- Key exchange (×1): not an answer: A cryptographic protocol category, not a geometry algorithm.
+- Key exchange Diffie–Hellman key exchange (×1): not an answer: A garbled cryptographic reference, not a geometry algorithm.
+- Kirkpatrick (×1): **to the Inbox** as Kirkpatrick's point location algorithm (race): Kirkpatrick's point location method answers point-in-planar-subdivision queries via a triangulation hierarchy, a known computational geometry result.
+- Knight's tour (×1): not an answer: A chess puzzle, not a geometry algorithm.
+- Knot theory topics (×1): not an answer: A topology subject area, not an algorithm.
+- Knowledge representation and reasoning (×1): not an answer: An AI subfield, not a geometry algorithm.
+- Knuth–Bendix completion algorithm (×1): not an answer: A term-rewriting algorithm, not geometry.
+- Knuth–Morris–Pratt algorithm (×1): not an answer: A string-matching algorithm, not geometry.
+- Kosaraju's algorithm (×1): not an answer: A strongly connected components algorithm for graphs.
+- Krauss matching wildcards algorithm (×1): not an answer: A wildcard string-matching algorithm, not geometry.
+- Kruskal's algorithm (×1): not an answer: A minimum spanning tree algorithm for graphs, not geometry.
+- Kātyāyana (×1): not an answer: The name of an ancient Sanskrit grammarian, not an algorithm.
+- LL parser (×1): not an answer: A parsing technique, not geometry.
+- LR parser (×1): not an answer: A parsing technique, not geometry.
+- LZ77 and LZ78 (×1): not an answer: Data compression algorithms, not geometry.
+- Lagged Fibonacci generator (×1): not an answer: It is a pseudo-random number generator, not a geometry algorithm.
+- Lagrange interpolation (×1): not an answer: It is a numerical polynomial method, not a geometry algorithm.
+- Lagrange polynomials (×1): not an answer: They are a family of polynomial basis functions, not a geometry algorithm.
+- Lagrangian (×1): not an answer: It is a mechanics and optimisation formalism, not a geometry algorithm.
+- Lamport ordering (×1): not an answer: It is a distributed-systems concept for ordering events, not geometry.
+- Lamport's Bakery algorithm (×1): not an answer: It is a mutual exclusion algorithm, not a geometry algorithm.
+- Lamport's Distributed Mutual Exclusion Algorithm (×1): not an answer: It is a distributed mutual exclusion algorithm, not a geometry algorithm.
+- Lanczos iteration (×1): not an answer: It is a numerical linear algebra method, not a geometry algorithm.
+- Lanczos resampling (×1): not an answer: It is a signal and image resampling filter, not a geometry algorithm.
+- Large language model (×1): not an answer: It is a machine learning model, not an algorithm for geometry.
+- Largest empty circle (×1): **to the Inbox** as Largest empty circle (race): A named computational geometry problem on point sets, with known algorithms (Toussaint, Shamos and Hoey).
+- Largest empty rectangle (×1): **to the Inbox** as Largest empty rectangle (heisenbug): A named computational geometry problem on point sets, with known algorithms (Naamad, Lee and Hsu).
+- Largest empty sphere (×1): **to the Inbox** as Largest empty sphere (heisenbug): A named 3D computational geometry problem on point sets, the spherical analogue of the largest empty circle.
+- Lattice theory (×1): not an answer: It is an area of order theory and algebra, not a geometry algorithm.
+- Lax–Wendroff (×1): not an answer: It is a numerical scheme for PDEs, not a geometry algorithm.
+- Lax–Wendroff for wave equations (×1): not an answer: It is a numerical PDE scheme, not a geometry algorithm.
+- Leader election (×1): not an answer: It is a distributed-systems problem, not a geometry algorithm.
+- Learning vector quantization (×1): not an answer: It is a machine learning method, not a geometry algorithm.
+- Least slack time scheduling (×1): not an answer: It is a real-time CPU scheduling policy, not a geometry algorithm.
+- Lempel–Ziv Jeff Bonwick (×1): not an answer: No such Lempel–Ziv variant exists; the name is not a real algorithm.
+- Lempel–Ziv Ross Williams (×1): not an answer: Ross Williams' work is a compression algorithm, not a geometry algorithm.
+- Lempel–Ziv–Markov chain algorithm (×1): not an answer: It is a compression algorithm, not a geometry algorithm.
+- Lempel–Ziv–Oberhumer (×1): not an answer: It is a compression algorithm family, not a geometry algorithm.
+- Lempel–Ziv–Stac (×1): not an answer: It is a compression algorithm, not a geometry algorithm.
+- Lempel–Ziv–Welch (×1): not an answer: It is a compression algorithm, not a geometry algorithm.
+- Lenstra elliptic curve factorization (×1): not an answer: It is a number-theoretic factoring method, not a geometry algorithm.
+- Lenstra–Lenstra–Lovász algorithm (×1): not an answer: It is a lattice basis reduction algorithm used in number theory and cryptography, not a geometric algorithm on the listed objects.
+- Lesk algorithm (×1): not an answer: It is a word-sense disambiguation method from natural language processing.
+- Level set method (×1): not an answer: It is a numerical method for interface tracking, and I am unsure it counts as a computational geometry algorithm.
+- Levenberg–Marquardt algorithm (×1): not an answer: It is a nonlinear least-squares optimization method.
+- Levenshtein coding (×1): not an answer: It is an integer compression code, not a geometric algorithm.
+- Levenshtein distance (×1): not an answer: It is a string edit-distance metric.
+- Levenshtein edit distance (×1): not an answer: It is a string edit-distance metric, the same as Levenshtein distance.
+- Levinson recursion (×1): not an answer: It is a method for solving Toeplitz linear systems.
+- Lexical analysis (×1): not an answer: It is a compiler front-end phase, not a geometric algorithm.
+- Lexicographic breadth-first search (×1): not an answer: It is a graph ordering algorithm, not a geometric one.
+- Library sort (×1): not an answer: It is a sorting algorithm.
+- Linde–Buzo–Gray algorithm (×1): not an answer: It is a vector quantization clustering method, not a geometric algorithm on the listed objects.
+- Line Line segment (×1): not an answer: It is not a named algorithm.
+- Line clipping (×1): **to the Inbox** as Line clipping (leak): Named algorithms such as Cohen–Sutherland and Liang–Barsky clip line segments against regions, a classic geometry task.
+- Line drawing (×1): not an answer: It is a general problem, and the named algorithm is Bresenham's line algorithm.
+- Line fitting (×1): not an answer: It is a general problem, not a specific named algorithm.
+- Line search (×1): not an answer: It is an optimization step-size technique, not a geometry algorithm.
+- Line segment (×1): not an answer: It is a geometric primitive, not an algorithm.
+- Line segment intersection (×1): **to the Inbox** as Line segment intersection (npe): It is a standard computational geometry problem with named algorithms such as Shamos–Hoey and Bentley–Ottmann, matching the prompt's intersections example.
+- Line-cylinder intersection (×1): not an answer: It is a generic ray-primitive test, not a named algorithm on points, segments, polygons, meshes or subdivisions.
+- Linear Multilinear (×1): not an answer: It is not a recognizable algorithm name.
+- Linear algebra (×1): not an answer: It is a mathematical field, not an algorithm.
+- Linear congruential generator (×1): not an answer: It is a pseudorandom number generator.
+- Linear interpolation (×1): not an answer: It is a numerical technique and not a named geometric algorithm.
+- Linear multistep methods (×1): not an answer: These are numerical ODE solvers, not geometric algorithms.
+- Linear predictive coding (×1): not an answer: This is a signal-processing and speech-coding technique, not a geometry algorithm.
+- Linear programming (×1): not an answer: This is an optimization method, not a geometric algorithm on points, segments, or polygons.
+- Linear search (×1): not an answer: This is a generic search technique, not a geometric algorithm.
+- Linear-feedback shift register (×1): not an answer: This is a pseudorandom bit generator, not a geometry algorithm.
+- Line–line intersection (×1): **to the Inbox** as Line–line intersection (npe): A standard named intersection algorithm for segments and lines in the plane.
+- Line–plane intersection (×1): **to the Inbox** as Line–plane intersection (race): A named intersection computation in computational geometry and graphics, though it is 3D and less often thought of.
+- Line–sphere intersection (×1): **to the Inbox** as Line–sphere intersection (heisenbug): A named ray or line intersection test against spheres, a geometric primitive, though it is niche for this category.
+- Linked list (×1): not an answer: This is a data structure, not a geometric algorithm.
+- List of algorithm general topics (×1): not an answer: This is a list page of topics, not a named algorithm.
+- List of algorithms (×1): not an answer: This is a list page, not a named algorithm.
+- List of algorithms for automated planning (×1): not an answer: This is a list page for planning, not a named geometry algorithm.
+- List of algorithms § Geometry (×1): not an answer: This is a section reference to a list page, not a named algorithm.
+- List of artificial intelligence algorithms (×1): not an answer: This is a list page for AI, not a named geometry algorithm.
+- List of artificial intelligence journals (×1): not an answer: This is a list of publications, not an algorithm.
+- List of books in computational geometry (×1): not an answer: This is a list of books, not an algorithm.
+- List of combinatorial computational geometry topics (×1): not an answer: This is a list of topics, not a named algorithm.
+- List of compression algorithms (×1): not an answer: This is a list page for compression, not a named geometry algorithm.
+- List of cryptographic algorithms (×1): not an answer: This is a list page for cryptography, not a named geometry algorithm.
+- List of data structures (×1): not an answer: This is a list page of data structures, not a named algorithm.
+- List of data structures List of algorithms (×1): not an answer: This is a garbled list reference, not a named algorithm.
+- List of geometers (×1): not an answer: This is a list of people, not an algorithm.
+- List of information graphics software (×1): not an answer: This is a list of software, not an algorithm.
+- List of interactive geometry software (×1): not an answer: This is a list of software, not an algorithm.
+- List of machine learning algorithms (×1): not an answer: This is a list page for machine learning, not a named geometry algorithm.
+- List of numerical analysis topics (×1): not an answer: A list of topics, not a named computational geometry algorithm.
+- List of numerical computational geometry topics (×1): not an answer: A list of topics, not a named algorithm.
+- List of pathfinding algorithms (×1): not an answer: A list of graph search algorithms, not a single geometry algorithm.
+- List of pseudorandom number generators (×1): not an answer: A list about random number generation, unrelated to geometry.
+- List of quantum algorithms (×1): not an answer: A list of quantum computing algorithms, not geometry.
+- List of uniform polyhedra (×1): not an answer: A list of polyhedra, a geometric object rather than an algorithm.
+- List scheduling (×1): not an answer: A scheduling heuristic with no geometric problem.
+- Lists of geometry topics (×1): not an answer: A list of topics, not an algorithm.
+- Lists of open-source artificial intelligence software (×1): not an answer: A list of software, unrelated to geometry.
+- Lobachevsky (×1): not an answer: A mathematician's name, not an algorithm.
+- Local feature size (×1): not an answer: A geometric concept (medial axis distance), not a named algorithm.
+- Local outlier factor (×1): not an answer: A machine learning anomaly detection method, not geometry.
+- Local search (×1): not an answer: A generic optimization paradigm, not a geometry algorithm.
+- Locality-sensitive hashing (×1): not an answer: A hashing technique for approximate nearest neighbour search, not a geometric algorithm on points or polygons.
+- Logic gate (×1): not an answer: A digital circuit component, not an algorithm.
+- Logic in computer science (×1): not an answer: A broad field, not a geometry algorithm.
+- Logic in computer science Computational logic (×1): not an answer: A broad field, not a geometry algorithm.
+- Logic learning machine (×1): not an answer: A rule-based machine learning method, not geometry.
+- Logistic regression (×1): not an answer: A statistical classification method, not geometry.
+- LogitBoost (×1): not an answer: A boosting algorithm for classification, not geometry.
+- Long division (×1): not an answer: An arithmetic procedure, not geometry.
+- Longest common subsequence problem (×1): not an answer: A string problem, not geometry.
+- Longest common substring problem (×1): not an answer: A string problem, not geometry.
+- Longest increasing subsequence problem (×1): not an answer: A sequence problem, not geometry.
+- Longest path problem (×1): not an answer: A graph problem, not a geometric algorithm.
+- Longitudinal redundancy check (×1): not an answer: An error-detection checksum, not a computational geometry algorithm.
+- Lossless compression algorithms (×1): not an answer: A category of data-compression methods, not a geometry algorithm.
+- Lossy compression algorithms (×1): not an answer: A category of data-compression methods, not a geometry algorithm.
+- Lucas primality test (×1): not an answer: A number-theory test for primality, not geometric.
+- Luhn algorithm (×1): not an answer: A checksum for identification numbers, not geometric.
+- Luhn mod N algorithm (×1): not an answer: A checksum generalisation of Luhn, not geometric.
+- Luleå algorithm (×1): not an answer: An IP route-lookup data structure, not a geometry algorithm.
+- MISER algorithm (×1): not an answer: A Monte Carlo variance-reduction method for numerical integration, not geometric.
+- Machine learning (×1): not an answer: A broad field, not a named geometry algorithm.
+- Maekawa's Algorithm (×1): not an answer: A distributed mutual-exclusion algorithm, not geometric.
+- Main article (×1): not an answer: A Wikipedia hatnote phrase, not an algorithm.
+- Management Science (×1): not an answer: A field of operations research, not an algorithm.
+- Manifold (×1): not an answer: A mathematical space concept, not a named algorithm.
+- Manifold alignment (×1): not an answer: A machine-learning technique, not a geometry algorithm.
+- Manning Criteria (×1): not an answer: A medical diagnostic criteria set, not an algorithm.
+- Manning Criteria for irritable bowel syndrome (×1): not an answer: A medical diagnostic criteria set, not an algorithm.
+- Marc van Kreveld (×1): not an answer: A person's name, not an algorithm.
+- Mark Overmars (×1): not an answer: A person's name, not an algorithm.
+- Mark and sweep (×1): not an answer: A garbage-collection algorithm, not geometric.
+- Mark de Berg (×1): not an answer: A person's name, not an algorithm.
+- Mark-compact algorithm (×1): not an answer: A garbage-collection algorithm, not geometric.
+- Markov chain Monte Carlo (×1): not an answer: A sampling method in statistics, not geometric.
+- Markov decision process (×1): not an answer: A decision model, not a geometry algorithm.
+- Marr–Hildreth algorithm (×1): not an answer: An image edge-detection method, not computational geometry on points, segments, or polygons.
+- Marzullo's algorithm (×1): not an answer: A clock-synchronisation algorithm, not geometric.
+- Masaru Tomita (×1): not an answer: A person, best known for GLR parsing, not a computational geometry algorithm.
+- Match rating approach (×1): not an answer: A rating or ranking method, not a named geometric algorithm.
+- Matching wildcards (×1): not an answer: A string-matching problem, not a geometry algorithm.
+- MathWorld (×1): not an answer: An online mathematics reference website, not an algorithm.
+- Mathematical analysis (×1): not an answer: A branch of mathematics, not a named algorithm.
+- Mathematical analysis Multivariate analysis (×1): not an answer: Two mathematical fields run together, not a named algorithm.
+- Mathematical biology (×1): not an answer: A field of study, not an algorithm.
+- Mathematical chemistry (×1): not an answer: A field of study, not an algorithm.
+- Mathematical economics (×1): not an answer: A field of study, not an algorithm.
+- Mathematical finance (×1): not an answer: A field of study, not an algorithm.
+- Mathematical geology (×1): not an answer: A field of study, not an algorithm.
+- Mathematical linguistics (×1): not an answer: A field of study, not an algorithm.
+- Mathematical logic (×1): not an answer: A field of study, not an algorithm.
+- Mathematical optimization (×1): not an answer: A broad field of study, not a named geometry algorithm.
+- Mathematical physics (×1): not an answer: A field of study, not an algorithm.
+- Mathematical psychology (×1): not an answer: A field of study, not an algorithm.
+- Mathematical sociology (×1): not an answer: A field of study, not an algorithm.
+- Mathematical software (×1): not an answer: A category of software, not a named algorithm.
+- Mathematical statistics (×1): not an answer: A field of study, not an algorithm.
+- Mathematicians (×1): not an answer: A group of people, not an algorithm.
+- Mathematicians lists (×1): not an answer: Lists of people, not an algorithm.
+- Mathematics (×1): not an answer: A broad academic discipline, not an algorithm.
+- Mathematics and art (×1): not an answer: A topic area, not an algorithm.
+- Mathematics education (×1): not an answer: A field of study, not an algorithm.
+- Mathematics of computing (×1): not an answer: An ACM subject classification, not an algorithm.
+- Mathematics portal (×1): not an answer: A Wikipedia portal page, not an algorithm.
+- Mathematics portal / outline / topics list (×1): not an answer: A Wikipedia navigation page, not an algorithm.
+- Mathematics portal Category Commons WikiProject (×1): not an answer: A set of Wikipedia navigation pages, not an algorithm.
+- Matrix multiplication algorithms (×1): not an answer: A class of linear-algebra algorithms, not computational geometry.
+- MaxCliqueDyn maximum clique algorithm (×1): not an answer: A graph-theory algorithm, not geometric.
+- Maximum parsimony (×1): not an answer: A phylogenetics method, not geometric.
+- Measure theory (×1): not an answer: A branch of mathematics, not an algorithm.
+- Median filtering (×1): not an answer: An image-processing technique, not computational geometry.
+- Medical algorithms (×1): not an answer: A broad category of clinical decision procedures, not geometric.
+- Medical informatics (×1): not an answer: A field of study, not an algorithm.
+- Memetic algorithm (×1): not an answer: A metaheuristic optimization method, not geometric.
+- Merge algorithm (×1): not an answer: A generic sorting or list operation, not geometric.
+- Merge sort (×1): not an answer: A sorting algorithm, not geometric.
+- Mersenne Twister (×1): not an answer: A pseudorandom number generator, not geometric.
+- Mesh generation (×1): not an answer: A broad problem area rather than a single named algorithm.
+- Message authentication codes (×1): not an answer: A cryptographic primitive, not geometric.
+- Metamathematics (×1): not an answer: A field of mathematical logic, not an algorithm.
+- Metaphone (×1): not an answer: A phonetic string-encoding algorithm, not geometric.
+- Methods of computing square roots (×1): not an answer: Numerical methods, not computational geometry.
+- Metropolis light transport (×1): not an answer: A rendering technique for light simulation, not geometric.
+- Metropolis–Hastings algorithm (×1): not an answer: A Markov chain Monte Carlo sampling method, not geometric.
+- Middleware (×1): not an answer: A class of software infrastructure, not an algorithm.
+- Midpoint circle algorithm (×1): not an answer: A raster-graphics method for drawing circles on a pixel grid, not a computational geometry algorithm.
+- Miller–Rabin primality test (×1): not an answer: A number-theoretic primality test, not geometric.
+- Min conflicts algorithm (×1): not an answer: A constraint-satisfaction local search method, not geometric.
+- Minggatu (×1): not an answer: A personal name, not a geometry algorithm.
+- Minimax used in game programming (×1): not an answer: Minimax is a game-tree search method, not a geometric algorithm.
+- Minimum bounding box (×1): **to the Inbox** as Minimum bounding box (leak): Minimum-area enclosing rectangle algorithms (e.g. O'Rourke's, rotating calipers) operate on planar point sets.
+- Minimum bounding box algorithms (×1): the model's name 'Minimum bounding box' is **in the Inbox only: still rejected in play**: Refers to the same planar minimum-area bounding box algorithms.
+- Minimum bounding rectangle (×1): **to the Inbox** as Minimum bounding rectangle (leak): Another name for the minimum-area enclosing rectangle algorithms on planar point sets.
+- Minimum degree algorithm (×1): not an answer: A sparse-matrix ordering heuristic, not geometric.
+- Minimum redundancy feature selection (×1): not an answer: A machine-learning feature selection method, not geometric.
+- Minimum spanning tree (×1): not an answer: A general graph algorithm, not specifically a geometry algorithm.
+- Minimum spanning tree Borůvka's algorithm (×1): not an answer: A general graph algorithm for minimum spanning trees, not specifically geometric.
+- Minimum-diameter spanning tree (×1): **to the Inbox** as Minimum-diameter spanning tree (heisenbug): A computational geometry problem of finding a spanning tree over planar points with minimum diameter.
+- Minkowski (×1): **to the Inbox** as Minkowski sum (race): Computing the Minkowski sum of polygons is a named planar geometry algorithm used in motion planning.
+- Minkowski addition (×1): the model's name 'Minkowski sum' is **in the Inbox only: still rejected in play**: Minkowski addition is the same polygon operation as the Minkowski sum.
+- Mixed reality (×1): not an answer: A display technology concept, not an algorithm.
+- Mobile computing (×1): not an answer: A computing paradigm, not an algorithm.
+- Model of computation (×1): not an answer: A theoretical framework, not an algorithm.
+- Model of computation Stochastic (×1): not an answer: A computational model, not a geometry algorithm.
+- Modeling language (×1): not an answer: A notation for modeling systems, not an algorithm.
+- Modular square root (×1): not an answer: A number-theory problem, not geometric.
+- Monotone cubic interpolation (×1): not an answer: A numerical interpolation method, not geometric.
+- Monotone polygon (×1): **to the Inbox** as Monotone polygon triangulation (race): Triangulating y-monotone polygons is a named planar polygon algorithm.
+- Monte Carlo method (×1): not an answer: A general randomized sampling technique, not geometric.
+- Monte Carlo simulations (×1): not an answer: A general simulation technique, not geometric.
+- Monte Carlo tree search (×1): not an answer: A game-tree search method, not geometric.
+- Montgomery reduction (×1): not an answer: A modular arithmetic technique, not geometric.
+- Moore's algorithm (×1): not an answer: Not a recognized named geometry algorithm; the name is used for unrelated graph and automata methods.
+- More spoken articles (×1): not an answer: Not a computing algorithm; it reads like a Wikipedia article title.
+- Motion planning (×1): not an answer: A robotics problem area, not a named geometry algorithm.
+- Mu-law algorithm (×1): not an answer: An audio companding algorithm, not a geometry algorithm.
+- Muller's method (×1): not an answer: A root-finding method from numerical analysis.
+- Multi level feedback queue (×1): not an answer: An operating-system scheduling algorithm.
+- Multi-task (×1): not an answer: A general concept, not a named geometry algorithm.
+- Multigrid methods (×1): not an answer: A numerical method for PDEs, not computational geometry.
+- Multilinear (×1): not an answer: An adjective from linear algebra, not an algorithm.
+- Multilinear algebra (×1): not an answer: A mathematical field, not an algorithm.
+- Multilinear algebra Exterior (×1): not an answer: Refers to exterior algebra, a mathematical field, not an algorithm.
+- Multimedia information (×1): not an answer: A general topic, not a named algorithm.
+- Multiple line segment intersection (×1): not an answer: A problem statement; the named algorithm for it is Bentley–Ottmann, which the guess does not name.
+- Multiplication algorithms (×1): not an answer: A class of arithmetic algorithms, not geometry.
+- Multiplicative inverse Algorithms (×1): not an answer: Modular arithmetic procedures, not geometry.
+- Multiprocessing (×1): not an answer: A systems concept, not a geometry algorithm.
+- Multithreading (×1): not an answer: A systems concept, not a geometry algorithm.
+- Multivariable calculus (×1): not an answer: A mathematics subject, not an algorithm.
+- Multivariable calculus Exterior (×1): not an answer: Refers to exterior calculus, a mathematical field, not an algorithm.
+- Multivariate analysis (×1): not an answer: A statistics topic, not a geometry algorithm.
+- Multivariate division algorithm (×1): not an answer: A polynomial algebra algorithm, not geometry.
+- Multivariate interpolation (×1): not an answer: A numerical analysis topic, not a named geometry algorithm.
+- Mutual exclusion (×1): not an answer: A concurrency concept, not geometry.
+- NTRUEncrypt (×1): not an answer: A lattice-based cryptosystem, not a geometry algorithm.
+- Nagle's algorithm (×1): not an answer: A TCP networking algorithm, not geometry.
+- Naimi-Trehel's log (×1): not an answer: The Naimi–Trehel algorithm is a distributed mutual exclusion algorithm, not geometry.
+- Naive Bayes classifier (×1): not an answer: A probabilistic machine-learning classifier, not a geometry algorithm.
+- National (×1): not an answer: Not an algorithm name.
+- Natural language processing (×1): not an answer: A field of linguistics and AI, not a geometry algorithm.
+- Nearest neighbor search (×1): **to the Inbox** as Nearest neighbor search (npe): Classic point-set problem in computational geometry, solved with Voronoi diagrams or k-d trees; it is a problem class rather than one specific algorithm.
+- Nearest-neighbor interpolation (×1): not an answer: A resampling method from image processing and GIS, not a computational geometry algorithm.
+- Needleman–Wunsch algorithm (×1): not an answer: A sequence alignment algorithm from bioinformatics.
+- Nelder–Mead method (×1): not an answer: A numerical optimization method.
+- Nested loop join (×1): not an answer: A database join strategy.
+- Nested sampling algorithm (×1): not an answer: A Bayesian evidence-estimation method.
+- Nesting algorithm (×1): not an answer: A generic term for polygon packing, not one specific named algorithm.
+- Network architecture (×1): not an answer: A networking concept, not a geometry algorithm.
+- Network components (×1): not an answer: A graph-theory or networking concept, not a geometry algorithm.
+- Network congestion (×1): not an answer: A networking problem, not an algorithm.
+- Network congestion Exponential backoff (×1): not an answer: A networking retry strategy, not a geometry algorithm.
+- Network performance evaluation (×1): not an answer: A networking topic, not a geometry algorithm.
+- Network protocol (×1): not an answer: A networking concept, not a geometry algorithm.
+- Network scheduler (×1): not an answer: A networking component, not a geometry algorithm.
+- Network security (×1): not an answer: A security topic, not a geometry algorithm.
+- Network service (×1): not an answer: A networking concept, not a geometry algorithm.
+- Network theory (×1): not an answer: A graph and networks field, not a geometry algorithm.
+- Networks (×1): not an answer: Too generic and not a geometry algorithm.
+- Neural Network (×1): not an answer: A machine-learning model, not a geometry algorithm.
+- Neural learning (×1): not an answer: A machine-learning concept, not a geometry algorithm.
+- Neural models (×1): not an answer: A machine-learning concept, not a geometry algorithm.
+- Neural networks (×1): not an answer: A machine-learning model family, not a geometry algorithm.
+- Neural networks Biologically-inspired computing (×1): not an answer: A broad machine-learning paradigm, not a computational geometry algorithm.
+- Neuromorphic computing (×1): not an answer: A hardware and computing paradigm, not a geometry algorithm.
+- Neville's algorithm (×1): not an answer: A polynomial interpolation method, not a geometric algorithm.
+- Newell's algorithm (×1): **to the Inbox** as Newell's algorithm (race): A hidden-surface removal algorithm that sorts and compares polygons, a geometric problem on polygons.
+- Newton's method (×1): not an answer: A root-finding and optimization method, not a geometry algorithm.
+- Newton's method in optimization (×1): not an answer: An optimization technique, not a geometry algorithm.
+- Newton–Raphson division (×1): not an answer: An arithmetic division method, not a geometry algorithm.
+- Non-Archimedean (×1): not an answer: A property of valuations in algebra, not an algorithm.
+- Non-Archimedean geometry (×1): not an answer: A branch of algebraic geometry, not a computational algorithm.
+- Non-Euclidean (×1): not an answer: A class of geometries, not a named algorithm.
+- Non-Euclidean Elliptic Spherical (×1): not an answer: Names of geometries, not a named algorithm.
+- Non-Euclidean geometry (×1): not an answer: A mathematical field, not a computational algorithm.
+- Non-Euclidean space (×1): not an answer: A mathematical concept, not an algorithm.
+- Non-comparison sorts Bead sort (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- Non-local quantum computation (×1): not an answer: A quantum information concept, not a geometry algorithm.
+- Non-negative matrix factorization (×1): not an answer: A linear algebra and data analysis technique, not a geometry algorithm.
+- Non-restoring division (×1): not an answer: A digital arithmetic division method, not a geometry algorithm.
+- Nonblocking minimal spanning switch (×1): not an answer: A network switching architecture, not a geometry algorithm.
+- Noncommutative (×1): not an answer: An algebraic property, not an algorithm.
+- Noncommutative algebraic geometry (×1): not an answer: A field of mathematics, not a computational algorithm.
+- Noncommutative geometry (×1): not an answer: A mathematical field, not a computational algorithm.
+- Noncommutative geometry Noncommutative algebraic geometry (×1): not an answer: Two mathematical fields combined, not a named algorithm.
+- Nonlinear optimization (×1): not an answer: A general optimization problem class, not a geometry algorithm.
+- Number Large (×1): not an answer: Not a recognized named algorithm.
+- Number theory (×1): not an answer: A mathematical field, not a geometry algorithm.
+- Numerical analysis (×1): not an answer: A broad mathematical field, not a named geometry algorithm.
+- Numerical analysis Numerical linear algebra (×1): not an answer: Two broad mathematical fields, not a named geometry algorithm.
+- Numerical computational geometry topics (×1): not an answer: A topic list, not a named algorithm.
+- Numerical integration (×1): not an answer: A numerical technique for computing integrals, not a geometry algorithm.
+- Numerical libraries (×1): not an answer: Software category, not a named algorithm.
+- Numerical linear algebra (×1): not an answer: A broad mathematical field, not a geometry algorithm.
+- Numerical methods for ordinary differential equations (×1): not an answer: A family of methods for differential equations, not geometry.
+- Numerical methods for partial differential equations (×1): not an answer: A family of methods for differential equations, not geometry.
+- Numerical-analysis software (×1): not an answer: Software category, not a named algorithm.
+- Octahedron (×1): not an answer: A polyhedron, not an algorithm.
+- Odds algorithm (×1): not an answer: Bruss's optimal stopping method, a real algorithm but not geometric.
+- Odd–even sort (×1): not an answer: A parallel sorting algorithm, not geometric.
+- Odlyzko–Schönhage algorithm (×1): not an answer: A method for computing zeros of the Riemann zeta function, not geometric.
+- One-attribute rule (×1): not an answer: A machine learning classifier (1R), not a geometry algorithm.
+- One-dimensional (×1): not an answer: An adjective, not a named algorithm.
+- One-dimensional Line Line segment Ray Curve Geodesic Length (×1): not an answer: A list of geometric terms, not a named algorithm.
+- Open source (×1): not an answer: A licensing and development model, not an algorithm.
+- Open source model (×1): not an answer: A generic category, not an algorithm.
+- Operating system (×1): not an answer: System software, not an algorithm.
+- Operating systems (×1): not an answer: System software, not an algorithm.
+- Operations research (×1): not an answer: A discipline, not a named geometry algorithm.
+- Operator algebra (×1): not an answer: A branch of functional analysis, not an algorithm.
+- Operator theory (×1): not an answer: A branch of functional analysis, not an algorithm.
+- Operator-precedence parser (×1): not an answer: A parsing technique, not geometric.
+- Optimization (×1): not an answer: A broad problem class, not a named geometry algorithm.
+- Optimization software (×1): not an answer: This is a category of software, not a named algorithm.
+- Order theory (×1): not an answer: This is a branch of mathematics, not an algorithm.
+- Ordered dithering (×1): not an answer: This is an image-halftoning technique, not a computational geometry algorithm.
+- Ordered subset expectation maximization (×1): not an answer: This is a medical image reconstruction method, not a geometric algorithm.
+- Ordinary differential equations (×1): not an answer: These are a class of mathematical equations, not an algorithm.
+- Organizations (×1): not an answer: This is not an algorithm.
+- Orthogonal convex hull (×1): **to the Inbox** as Orthogonal convex hull (race): It is a named convex-hull variant for orthogonal polygons and point sets in computational geometry.
+- Orthogonality (×1): not an answer: This is a geometric property, not an algorithm.
+- Otfried Schwarzkopf (×1): not an answer: This is a person, not an algorithm.
+- Other Bitonic sorter (×1): not an answer: This is a sorting network, not a geometric algorithm.
+- Other applications (×1): not an answer: This is a generic phrase, not a named algorithm.
+- Other kinds of geometry (×1): not an answer: This is a generic phrase, not a named algorithm.
+- Other machine learning (×1): not an answer: This is a generic phrase, not a named algorithm.
+- Outline Glossaries Unsolved problems Category (×1): not an answer: This is a Wikipedia navigation fragment, not an algorithm.
+- Outline of algorithms (×1): not an answer: This is a list article, not a specific algorithm.
+- Outline of artificial intelligence (×1): not an answer: This is a list article, not an algorithm.
+- Outline of geometry (×1): not an answer: This is a list article, not an algorithm.
+- Package-merge algorithm (×1): not an answer: This is a length-limited Huffman coding algorithm, not a geometric one.
+- Packrat parser (×1): not an answer: This is a parsing technique, not a geometric algorithm.
+- Page replacement algorithms (×1): not an answer: These are operating-system memory management algorithms, not geometric ones.
+- PageRank (×1): not an answer: This is a link-analysis algorithm, not a geometric one.
+- PagedAttention (×1): not an answer: This is a memory-management technique for transformer inference, not a geometric algorithm.
+- Painter's algorithm (×1): not an answer: This is a rendering technique for hidden-surface removal, so I am not confident it counts as a computational geometry algorithm.
+- Pancake sorting (×1): not an answer: This is a sorting problem, not a geometric algorithm.
+- Parallel (×1): not an answer: This is an incomplete or generic term, not a named algorithm.
+- Parallel computing (×1): not an answer: A broad field of computing, not a named geometry algorithm.
+- Parallelogram (×1): not an answer: A shape, not an algorithm.
+- Parallelogram Rectangle (×1): not an answer: Not a recognised algorithm or geometric term.
+- Parameshvara (×1): not an answer: A historical mathematician's name with no known named geometry algorithm.
+- Pareto distribution (×1): not an answer: A probability distribution, not a geometry algorithm.
+- Pareto interpolation (×1): not an answer: Not a recognised named algorithm.
+- Partial differential equation (×1): not an answer: A class of mathematical equations, not a geometry algorithm.
+- Partial differential equations (×1): not an answer: A class of mathematical equations, not a geometry algorithm.
+- Partial least squares regression (×1): not an answer: A statistical method, not a geometry algorithm.
+- Particle physics and representation theory (×1): not an answer: A research topic, not an algorithm.
+- Particle swarm (×1): not an answer: An optimisation metaheuristic, not a geometry algorithm.
+- Particle swarm optimization (×1): not an answer: An optimisation method, not a geometry algorithm.
+- Path integral (×1): not an answer: A physics and mathematics concept, not a geometry algorithm.
+- Path planning (×1): not an answer: A general problem class in robotics, not a single named geometry algorithm.
+- Path tracing (×1): not an answer: A rendering technique, not a computational geometry algorithm on points, segments or polygons.
+- Path-based strong component algorithm (×1): not an answer: A graph algorithm, not a geometry algorithm.
+- Pathfinding (×1): not an answer: A general graph-search problem, not a named geometry algorithm.
+- Patience sorting (×1): not an answer: A sorting algorithm, not a geometry algorithm.
+- Pattern Recognition (×1): not an answer: A field of study, not an algorithm.
+- Pattern Recognition Letters (×1): not an answer: A journal, not an algorithm.
+- Pattern recognition (×1): not an answer: A field of study, not an algorithm.
+- Paxos algorithm (×1): not an answer: A distributed consensus algorithm, not a geometry algorithm.
+- Pearson hashing (×1): not an answer: A hash function, not a geometry algorithm.
+- Pell's equation (×1): not an answer: A number-theory equation, not a geometry algorithm.
+- Perceptron (×1): not an answer: A machine-learning model, not a geometry algorithm.
+- Peripheral (×1): not an answer: Not a named algorithm, let alone one for computational geometry.
+- Permutation (×1): not an answer: A combinatorial concept, not a geometric algorithm.
+- Perpendicular (×1): not an answer: A geometric relation, not a named algorithm.
+- Perturbation theory (×1): not an answer: A general mathematical and physics method, not a named computational geometry algorithm.
+- Perturbation theory in quantum mechanics (×1): not an answer: A physics technique, unrelated to computational geometry.
+- Peterson's algorithm (×1): not an answer: A mutual exclusion algorithm for concurrent processes.
+- Peterson–Gorenstein–Zierler algorithm (×1): not an answer: A Reed–Solomon decoding algorithm from coding theory.
+- Petri net (×1): not an answer: A modelling formalism for concurrent systems, not a geometry algorithm.
+- Petrick's method (×1): not an answer: A Boolean logic minimization method, not geometric.
+- Philosophy of (×1): not an answer: Incomplete phrase, not an algorithm.
+- Philosophy of mathematics (×1): not an answer: A field of philosophy, not an algorithm.
+- Phonetic algorithms (×1): not an answer: A family of string-encoding methods such as Soundex, not geometric.
+- Phong shading (×1): not an answer: A rendering and lighting technique, not a geometric problem on points, segments, polygons or meshes.
+- Photograph manipulation (×1): not an answer: A generic image-editing activity, not a named algorithm.
+- Photon mapping (×1): not an answer: A global illumination rendering technique, not a computational geometry algorithm.
+- Pigeonhole sort (×1): not an answer: A sorting algorithm with no geometric content.
+- Planar straight-line graph (×1): not an answer: A data structure or graph class, not an algorithm.
+- Plane geometry (×1): not an answer: A field of mathematics, not a named algorithm.
+- Plane–plane intersection (×1): not an answer: A basic geometric operation rather than a clearly named algorithm, so unsure.
+- Platonic solid (×1): not an answer: A geometric object, not an algorithm.
+- Pohlig–Hellman algorithm (×1): not an answer: A discrete logarithm algorithm from cryptography.
+- Poincaré (×1): not an answer: A surname and mathematical concept, not a named algorithm.
+- Point in polygon (×1): **to the Inbox** as Point in polygon (npe): A classic computational geometry problem with named methods such as ray casting and winding number.
+- Point location (×1): **to the Inbox** as Point location (leak): A named computational geometry problem on planar subdivisions, with algorithms such as trapezoidal maps and Kirkpatrick's method.
+- Point location problem (×1): the model's name 'Point location' is **in the Inbox only: still rejected in play**: The same named planar subdivision problem as Point location, with algorithms such as trapezoidal maps and Kirkpatrick's method.
+- Point set registration (×1): **to the Inbox** as Point set registration (race): A named geometric problem on point sets, with well-known methods such as ICP, though it is a problem class more than a single algorithm.
+- Poisson algebra (×1): not an answer: An algebraic structure from mathematics and physics, not a computational geometry algorithm.
+- Policy gradient method (×1): not an answer: A reinforcement learning technique, not a geometry algorithm.
+- Pollard's kangaroo algorithm (×1): not an answer: A discrete logarithm algorithm from number theory, not geometry.
+- Pollard's p − 1 algorithm (×1): not an answer: An integer factorisation algorithm, not geometry.
+- Pollard's rho algorithm (×1): not an answer: An integer factorisation algorithm, not geometry.
+- Pollard's rho algorithm for logarithms (×1): not an answer: A discrete logarithm algorithm from number theory, not geometry.
+- Poly1305 (×1): not an answer: A message authentication code from cryptography, not geometry.
+- Polygon Simple (×1): not an answer: Not a named algorithm; 'simple polygon' is only a geometric concept.
+- Polygon clipping Sutherland–Hodgman (×1): the model's name 'Sutherland–Hodgman polygon clipping' is already in the bank: A named algorithm for clipping polygons against a convex region, standard in computational geometry and graphics.
+- Polygon triangulation (×1): **to the Inbox** as Polygon triangulation (npe): A named polygon problem with many algorithms (such as ear clipping), and triangulations are explicitly accepted.
+- Polygons (×1): not an answer: A generic geometric shape, not a named algorithm.
+- Polyhedron (×1): not an answer: A geometric shape, not an algorithm.
+- Polynomial interpolation (×1): not an answer: A numerical analysis technique, not a geometry algorithm.
+- Polynomial interpolation Neville's algorithm (×1): not an answer: Neville's algorithm is a numerical method for polynomial interpolation, not a geometry algorithm.
+- Polynomial long division (×1): not an answer: An algebra procedure, not a geometry algorithm.
+- Polytope (×1): not an answer: A geometric object, not an algorithm.
+- Post-quantum cryptography (×1): not an answer: A cryptography field, not a geometry algorithm.
+- Postman sort (×1): not an answer: Not a recognised sorting or geometry algorithm.
+- Potential theory (×1): not an answer: A branch of mathematical physics, not an algorithm.
+- Power iteration (×1): not an answer: A linear algebra eigenvalue method, not geometry.
+- Powerset construction (×1): not an answer: An automata theory algorithm for converting NFAs to DFAs, not geometry.
+- Pratt parser (×1): not an answer: A parsing technique, not a geometry algorithm.
+- Prediction by partial matching (×1): not an answer: A compression and modelling technique, not geometry.
+- Predictive search (×1): not an answer: A generic search concept, not a named geometry algorithm.
+- Prefrontal cortex basal ganglia working memory (×1): not an answer: A neuroscience model of working memory, not an algorithm.
+- Preparata (×1): the model's name 'Preparata-Hong algorithm' is already in the bank: Preparata and Hong's 1977 algorithm computes 3D convex hulls, though the guess gives only the surname.
+- Present day (×1): not an answer: Not an algorithm.
+- Prim's algorithm (×1): not an answer: A graph algorithm for minimum spanning trees, not specifically a geometric one.
+- Primality tests (×1): not an answer: Number-theoretic tests, not geometric.
+- Prime-factor FFT algorithm (×1): not an answer: A signal-processing algorithm, not geometric.
+- Principal component analysis (×1): not an answer: A statistics technique, not geometric in the requested sense.
+- Printed circuit board (×1): not an answer: A hardware component, not an algorithm.
+- Probabilistic roadmap (×1): not an answer: A robotics motion-planning method, not a computational geometry algorithm on points, segments, polygons, meshes or subdivisions.
+- Probability (×1): not an answer: A mathematical concept, not an algorithm.
+- Probability theory (×1): not an answer: A mathematical field, not an algorithm.
+- Process control (×1): not an answer: A control-systems concept, not an algorithm.
+- Process scheduler (×1): not an answer: An operating-system component, not geometric.
+- Process synchronization (×1): not an answer: A concurrency concept, not geometric.
+- Processor (×1): not an answer: Hardware, not an algorithm.
+- Programming language (×1): not an answer: Not an algorithm.
+- Programming language theory (×1): not an answer: A field of study, not an algorithm.
+- Programming language theory Programming language (×1): not an answer: Not an algorithm; a garbled repeat of other terms.
+- Programming paradigm (×1): not an answer: Not an algorithm.
+- Programming team (×1): not an answer: Not an algorithm.
+- Projecting (×1): not an answer: Too vague to name a specific geometric algorithm.
+- Projecting a sphere to a plane (×1): not an answer: A cartographic map-projection problem, not a named algorithm.
+- Projective (×1): not an answer: Too vague to name a specific algorithm.
+- Proof assistants (×1): not an answer: Software for formal proofs, not a geometric algorithm.
+- Proof-of-work algorithms (×1): not an answer: Blockchain consensus mechanisms, not geometric.
+- Proximal policy optimization (×1): not an answer: A reinforcement-learning method, not a geometry algorithm.
+- Proximity problems (×1): not an answer: A broad problem family, not a specific named algorithm.
+- Prüfer coding (×1): not an answer: A tree-encoding technique from combinatorics, not geometry.
+- Prüfer sequence (×1): not an answer: A tree-encoding sequence from combinatorics, not geometry.
+- Pseudorandom number generators (×1): not an answer: A class of random-number methods, unrelated to geometry.
+- Psychology (×1): not an answer: A academic field, not an algorithm.
+- Pulmonary embolism (×1): not an answer: A medical condition, not an algorithm.
+- Pulmonary embolism diagnostic algorithms (×1): not an answer: Clinical decision tools, not computational geometry.
+- Pulse-coupled neural networks (×1): not an answer: A neural-network model, not a geometry algorithm.
+- Push–relabel algorithm (×1): not an answer: A maximum-flow algorithm on graphs, not geometric.
+- Pythagoras (×1): not an answer: A person, not an algorithm.
+- Pythagorean theorem (×1): not an answer: A mathematical theorem, not a named algorithm.
+- Q-learning (×1): not an answer: A reinforcement-learning algorithm, not geometric.
+- QR algorithm (×1): not an answer: A numerical linear-algebra method for eigenvalues, not geometric.
+- Quadratic sieve (×1): not an answer: An integer-factoring algorithm, not geometric.
+- Quadratic unconstrained binary optimization (×1): not an answer: An optimization formulation, not a geometry algorithm.
+- Quadrilateral (×1): not an answer: A shape, not an algorithm.
+- Quantum Fourier transform (×1): not an answer: A quantum-computing primitive, not geometric.
+- Quantum algorithm (×1): not an answer: Too generic and not a geometry algorithm.
+- Quantum annealing (×1): not an answer: A quantum optimization method, not geometric.
+- Quantum artificial life (×1): not an answer: A research area, not a geometry algorithm.
+- Quantum computing (×1): not an answer: A field of computing, not an algorithm.
+- Quantum computing Quantum information science (×1): not an answer: A field description, not an algorithm.
+- Quantum counting algorithm (×1): not an answer: A quantum search-related algorithm, not geometric.
+- Quantum group (×1): not an answer: An algebraic structure, not a geometry algorithm.
+- Quantum information science (×1): not an answer: This is a research field, not a named algorithm.
+- Quantum optimization algorithms (×1): not an answer: This is a generic class of quantum algorithms with no geometric focus.
+- Quantum phase estimation algorithm (×1): not an answer: This is a quantum algorithm for eigenvalue estimation, not computational geometry.
+- Quantum singular value transformation (×1): not an answer: This is a quantum linear-algebra technique, not computational geometry.
+- Quantum sort (×1): not an answer: This is a generic sorting method, not a geometric algorithm.
+- Quantum walk (×1): not an answer: This is a quantum random-walk model, not computational geometry.
+- Quantum walk search (×1): not an answer: This is a quantum search algorithm, not computational geometry.
+- Quasi-Newton method (×1): not an answer: This is a numerical optimization method, not computational geometry.
+- Quasitriangulation (×1): not an answer: This names a geometric structure rather than a named algorithm, so it does not fit the prompt.
+- Quaternion algebra (×1): not an answer: This is an algebraic structure, not a geometry algorithm.
+- Queuing theory (×1): not an answer: This is a field of operations research, not a geometry algorithm.
+- Quickprop (×1): not an answer: This is a neural-network training method, not computational geometry.
+- Quickselect (×1): not an answer: This is a selection algorithm that does not operate on geometric objects.
+- Quicksort (×1): not an answer: This is a general sorting algorithm, not a geometric one.
+- Quine–McCluskey algorithm (×1): not an answer: This is a Boolean minimization algorithm, not computational geometry.
+- Rabin–Karp string search algorithm (×1): not an answer: This is a string-matching algorithm, not computational geometry.
+- Rader's FFT algorithm (×1): not an answer: This is a signal-processing transform algorithm, not computational geometry.
+- Radial basis function network (×1): not an answer: This is a machine-learning model, not computational geometry.
+- Radiosity (×1): not an answer: This is a global-illumination rendering method, not a computational geometry algorithm.
+- Radius Diameter Circumference Disk Area (×1): not an answer: This is a list of geometric quantities, not a named algorithm.
+- Radix sort (×1): not an answer: This is a general sorting algorithm, not a geometric one.
+- Radon transform (×1): not an answer: This is an integral transform, not a computational geometry algorithm.
+- Rainflow-counting algorithm (×1): not an answer: This is a materials-fatigue cycle-counting method, not computational geometry.
+- Random Search (×1): not an answer: This is a generic optimization method, not computational geometry.
+- Random forest (×1): not an answer: This is a machine-learning ensemble method, not computational geometry.
+- Random walker algorithm (×1): not an answer: A graph-based image segmentation method, not a geometric algorithm on points, segments, polygons, meshes or subdivisions.
+- Random-restart hill climbing (×1): not an answer: A general local-search optimisation technique, not geometric.
+- Randomized (×1): not an answer: Not a named algorithm; it is an incomplete adjective.
+- Randomized algorithm (×1): not an answer: A broad class of algorithms, not a specific named geometric algorithm.
+- Randomized algorithms (×1): not an answer: A broad class of algorithms, not a specific named geometric algorithm.
+- Randomized weighted majority algorithm (×1): not an answer: A machine learning and online prediction algorithm, not geometric.
+- Range encoding (×1): not an answer: A data compression technique, not geometric.
+- Range searching (×1): not an answer: A problem class in computational geometry rather than a named algorithm, so unsure.
+- Rapidly-exploring random tree (×1): not an answer: A sampling-based motion-planning method in configuration space, not a geometry algorithm on the listed objects.
+- Rate-monotonic scheduling (×1): not an answer: A real-time CPU scheduling policy, not geometric.
+- Ray casting (×1): **to the Inbox** as Ray casting (npe): A named geometric algorithm, e.g. the ray-crossing point-in-polygon test, which many players would know.
+- Ray tracing (×1): not an answer: A rendering technique, not primarily a geometric problem on the listed objects.
+- Rayleigh quotient iteration (×1): not an answer: A numerical linear algebra eigenvalue method, not geometric.
+- Raymond's Algorithm (×1): not an answer: A distributed mutual exclusion algorithm, not geometric.
+- Real analysis (×1): not an answer: A branch of mathematics, not an algorithm.
+- Real-time computing (×1): not an answer: A computing paradigm, not a named algorithm.
+- Recreational mathematics (×1): not an answer: A field of mathematics, not an algorithm.
+- Rectangle (×1): not an answer: A shape, not an algorithm.
+- Rectangle packing (×1): not an answer: A packing problem class, not a specific named algorithm.
+- Rectilinear Steiner tree (×1): not an answer: A geometric problem rather than a named algorithm, so not accepted.
+- Recurrent neural network (×1): not an answer: A neural network architecture, not geometric.
+- Recursion (×1): not an answer: A general programming technique, not a geometric algorithm.
+- Recursive descent parser (×1): not an answer: A parsing technique, not geometric.
+- Redundancy checks (×1): not an answer: A generic error-detection concept, not geometric.
+- Redundancy checks Adler-32 (×1): not an answer: Adler-32 is a checksum, not geometric.
+- Reed–Solomon error correction (×1): not an answer: An error-correcting code from coding theory, not a computational geometry algorithm.
+- Reference counting (×1): not an answer: A memory-management technique, not a geometry algorithm.
+- Region growing (×1): not an answer: A generic segmentation method; not clearly a named geometric algorithm, so unsure.
+- Reinforcement (×1): not an answer: Too vague to name an algorithm; it is a machine-learning concept.
+- Reinforcement learning (×1): not an answer: A machine-learning paradigm, not a geometry algorithm.
+- Related topics (×1): not an answer: Not an algorithm name.
+- Relational database (×1): not an answer: A data storage model, not a geometry algorithm.
+- Relevance vector machine (×1): not an answer: A sparse Bayesian machine-learning model, not a geometry algorithm.
+- Relevance-Vector Machine (×1): not an answer: A sparse Bayesian machine-learning model, not a geometry algorithm.
+- Rendering (×1): not an answer: A broad graphics process, not a named geometric algorithm.
+- Renormalization group (×1): not an answer: A physics method, not a computational geometry algorithm.
+- Requirements analysis (×1): not an answer: A software engineering activity, not an algorithm.
+- Researchers in geometric algorithms (×1): not an answer: Refers to people, not an algorithm.
+- Resolution (×1): not an answer: Too vague; it is not a named geometric algorithm.
+- Restoring division (×1): not an answer: A binary division method for arithmetic, not geometry.
+- Rete algorithm (×1): not an answer: A pattern-matching algorithm for rule-based systems, not geometry.
+- Reuleaux (×1): not an answer: Refers to a shape (Reuleaux triangle), not an algorithm.
+- Reverse engineering (×1): not an answer: A general analysis practice, not an algorithm.
+- Reverse-delete algorithm (×1): not an answer: A minimum spanning tree algorithm for general graphs, not specifically geometric.
+- Rhomboid (×1): not an answer: A quadrilateral shape, not an algorithm.
+- Ricart–Agrawala Algorithm (×1): not an answer: A distributed mutual exclusion algorithm, not geometry.
+- Rice coding (×1): not an answer: A data compression technique, not geometry.
+- Rich Salz (×1): not an answer: A person's name, not an algorithm.
+- Richardson–Lucy deconvolution (×1): not an answer: An image deblurring method, not computational geometry.
+- Ridder's method (×1): not an answer: A numerical root-finding method, not geometry.
+- Riemann zeta function (×1): not an answer: It is a complex-analysis function, not a geometry algorithm.
+- Riemannian (×1): not an answer: It is an adjective describing a type of geometry, not a named algorithm.
+- Riemannian and metric geometry (×1): not an answer: It is a field of mathematics, not a computational geometry algorithm.
+- Riemersma dithering (×1): not an answer: It is an image-halftoning technique, not a geometric algorithm on points, segments, or polygons.
+- Rijndael (×1): not an answer: It is the block cipher that became AES, not a geometry algorithm.
+- Risch algorithm (×1): not an answer: It is a symbolic integration algorithm, not a geometric one.
+- Ritz method (×1): not an answer: It is a numerical variational method, not an algorithm for geometric problems on points or polygons.
+- Robotics (×1): not an answer: It is an engineering field, not a named algorithm.
+- Robust geometric computation (×1): not an answer: It is a general paradigm for handling numerical precision, not a specific named algorithm.
+- Ronald Graham (×1): not an answer: It is a person's name; the Graham scan is named after him but the guess is not an algorithm.
+- Ronald L. Rivest (×1): not an answer: It is a person's name, and Rivest is known for cryptography, not geometry.
+- Root-finding (×1): not an answer: It is a generic problem class in numerical analysis, not a named geometry algorithm.
+- Root-finding algorithm (×1): not an answer: It is a generic numerical class of methods, not a named computational geometry algorithm.
+- Round-robin scheduling (×1): not an answer: It is an operating-system scheduling policy, not a geometry algorithm.
+- Rounding functions (×1): not an answer: It is a generic numeric operation, not a geometry algorithm.
+- Run-length encoding (×1): not an answer: It is a data compression scheme, not a geometry algorithm.
+- Runge's phenomenon (×1): not an answer: It describes oscillation in polynomial interpolation, not a geometry algorithm.
+- Runge–Kutta methods (×1): not an answer: They are numerical methods for solving ODEs, not geometric algorithms.
+- Runge–Kutta methods Euler integration (×1): not an answer: It is a muddled mix of ODE solvers, not a named geometry algorithm.
+- Ruzzo–Tompa algorithm (×1): not an answer: It finds maximal-scoring subsequences in sequences, not geometric objects.
+- S.J. Hong (×1): not an answer: It is a person's name, not a named algorithm.
+- SEQUITUR algorithm (×1): not an answer: It is a grammar-based compression algorithm, not a geometry algorithm.
+- SIAM Journal on Computing (×1): not an answer: It is a journal, not an algorithm.
+- SIGACT News (×1): not an answer: It is a newsletter, not an algorithm.
+- SMAWK Algorithm (×1): not an answer: It finds row minima in totally monotone matrices; it is used in some geometry problems but is not itself a geometric algorithm.
+- SRT division (×1): not an answer: SRT division is a hardware integer division algorithm, not a computational geometry algorithm.
+- Samplesort (×1): not an answer: Samplesort is a parallel sorting algorithm with no geometric focus.
+- Scale-invariant feature transform (×1): not an answer: SIFT is a computer vision feature detector operating on images, not geometry on points, segments, or polygons.
+- Scanline rendering (×1): not an answer: Scanline rendering is a graphics rendering technique, and I am unsure it counts as a named computational geometry algorithm.
+- Scheduling (×1): not an answer: Scheduling is a generic problem category, not a named geometric algorithm.
+- Schensted algorithm (×1): not an answer: The Schensted algorithm concerns permutations and combinatorics, not geometry.
+- Schreier–Sims algorithm (×1): not an answer: Schreier–Sims is a permutation group algorithm from computational group theory.
+- Schönhage–Strassen algorithm (×1): not an answer: Schönhage–Strassen is a large-integer multiplication algorithm.
+- Scoring algorithm (×1): not an answer: A scoring algorithm is a generic term, not a named geometric algorithm.
+- Seam carving (×1): not an answer: Seam carving is an image resizing technique on pixel energy maps, not a geometry algorithm on points, segments, or polygons.
+- Search methodology (×1): not an answer: Search methodology is a generic term, not a named algorithm.
+- Secant method (×1): not an answer: The secant method is a numerical root-finding method.
+- Secret sharing (×1): not an answer: Secret sharing is a cryptographic technique.
+- Security (×1): not an answer: Security is a broad field, not a named algorithm.
+- Security hacker (×1): not an answer: A security hacker is a person, not an algorithm.
+- Security services (×1): not an answer: Security services is a generic term, not a named algorithm.
+- Segmentation (×1): not an answer: Segmentation is a generic term, usually referring to image segmentation rather than a named geometric algorithm.
+- Selection algorithm (×1): not an answer: Selection algorithm is a generic category for finding the k-th element, not a geometric algorithm.
+- Selection sort (×1): not an answer: Selection sort is a basic comparison sorting algorithm.
+- Self-improving artificial intelligence (×1): not an answer: This is a general AI concept, not a named geometric algorithm.
+- Self-organizing map (×1): not an answer: A self-organizing map is a neural network model, not a geometry algorithm.
+- Selim Akl (×1): not an answer: Selim Akl is a person, not an algorithm.
+- Semantics (×1): not an answer: Semantics is a broad linguistic and logical field, not an algorithm.
+- Semantics Formal semantics (×1): not an answer: Formal semantics is a field of programming language theory, not a geometry algorithm.
+- Semi-space collector (×1): not an answer: A semi-space collector is a garbage collection algorithm.
+- Sequence alignment algorithms (×1): not an answer: Bioinformatics and string-matching family, not geometry on points, segments, polygons, meshes or subdivisions.
+- Sequences (×1): not an answer: A generic data structure, not a named geometric algorithm.
+- Serverless computing (×1): not an answer: A cloud deployment model, not an algorithm.
+- Set Partitioning in Hierarchical Trees (×1): not an answer: SPIHT is an image compression method, not geometry.
+- Set theory (×1): not an answer: A branch of mathematics, not an algorithm.
+- Sethi-Ullman algorithm (×1): not an answer: Expression-tree code generation and register allocation, not geometry.
+- Shamir's secret sharing (×1): not an answer: A cryptographic scheme, not geometry.
+- Shannon–Fano coding (×1): not an answer: A data compression code, not geometry.
+- Shannon–Fano–Elias coding (×1): not an answer: A data compression code, not geometry.
+- Shell sort (×1): not an answer: A sorting algorithm, not geometry.
+- Shoelace algorithm (×1): **to the Inbox** as Shoelace formula (leak): Computes polygon area from vertex coordinates; also called the shoelace algorithm.
+- Shoelace formula (×1): already added to the Inbox earlier in this run: Computes the area of a simple polygon from its vertex coordinates.
+- Shor's algorithm (×1): not an answer: A quantum factoring algorithm, not geometry.
+- Shortest common supersequence problem (×1): not an answer: A string problem, not geometry.
+- Shortest job next (×1): not an answer: A CPU scheduling policy, not geometry.
+- Shortest path problem (×1): not an answer: A graph problem, not a named geometric algorithm.
+- Shortest remaining time (×1): not an answer: A CPU scheduling policy, not geometry.
+- Shortest seek first (×1): not an answer: A disk scheduling policy, not geometry.
+- Shunting-yard algorithm (×1): not an answer: Expression parsing, not geometry.
+- Sieve of Atkin (×1): not an answer: A prime-finding algorithm, not geometry.
+- Sieve of Eratosthenes (×1): not an answer: A prime-finding algorithm, not geometry.
+- Sieve of Sundaram (×1): not an answer: A prime-finding algorithm, not geometry.
+- Signal processing (×1): not an answer: A broad field, not a named algorithm.
+- Similarity (×1): not an answer: A generic concept, not a named algorithm.
+- Simon's problem (×1): not an answer: A quantum query problem, not geometry.
+- Simple LR parser (×1): not an answer: A parsing algorithm for formal grammars, not a geometric one.
+- Simple merge algorithm (×1): not an answer: Not a recognised named geometric algorithm; merge is a generic sorting or list operation.
+- Simple precedence parser (×1): not an answer: A parsing technique for operator grammars, not geometric.
+- Simplex 5-cell (×1): not an answer: A 4D polytope (the 5-cell), not an algorithm.
+- Simplex algorithm (×1): not an answer: A linear programming method, not one of the geometric problems listed.
+- Simulated annealing (×1): not an answer: A general optimisation metaheuristic, not geometric.
+- Single-linkage clustering (×1): not an answer: A clustering method, not a geometric algorithm on points, segments, polygons or meshes.
+- Skill chaining (×1): not an answer: A reinforcement learning or robotics concept, not a computing algorithm.
+- Slowsort (×1): not an answer: A deliberately inefficient sorting algorithm, not geometric.
+- Smith–Waterman algorithm (×1): not an answer: A sequence alignment algorithm for biological strings, not geometric.
+- Smoothsort (×1): not an answer: A sorting algorithm, not geometric.
+- Snapshot algorithm (×1): not an answer: A distributed systems algorithm (Chandy-Lamport), not geometric.
+- Social choice theory (×1): not an answer: A field of economics and voting theory, not computational geometry.
+- Social computing (×1): not an answer: A broad field of computing, not a named geometric algorithm.
+- Social information (×1): not an answer: Not a named algorithm of any kind.
+- Society for Industrial and Applied Mathematics (×1): not an answer: A professional organisation, not an algorithm.
+- Sociology (×1): not an answer: A social science, not a computing algorithm.
+- Société de Mathématiques Appliquées et Industrielles (×1): not an answer: A French applied mathematics society, not an algorithm.
+- Soft computing (×1): not an answer: A broad family of AI techniques, not a named geometric algorithm.
+- Software architecture (×1): not an answer: A software engineering discipline, not an algorithm.
+- Software configuration management (×1): not an answer: A software engineering process, not an algorithm.
+- Software construction (×1): not an answer: A software engineering phase, not an algorithm.
+- Software deployment (×1): not an answer: A software engineering process, not an algorithm.
+- Software design (×1): not an answer: A software engineering activity, not an algorithm.
+- Software development (×1): not an answer: A broad process, not an algorithm.
+- Software development process (×1): not an answer: A software engineering topic, not a computational geometry algorithm.
+- Software engineering (×1): not an answer: A discipline, not a geometry algorithm.
+- Software engineering Software verification (×1): not an answer: Not a geometry algorithm; it is a garbled software engineering phrase.
+- Software framework (×1): not an answer: A software structure, not a geometry algorithm.
+- Software library (×1): not an answer: A software artifact, not a geometry algorithm.
+- Software maintenance (×1): not an answer: A software engineering activity, not a geometry algorithm.
+- Software notations (×1): not an answer: Not a geometry algorithm.
+- Software organization (×1): not an answer: Not a geometry algorithm.
+- Software quality (×1): not an answer: A software engineering concept, not a geometry algorithm.
+- Software repository (×1): not an answer: A software storage concept, not a geometry algorithm.
+- Software testing (×1): not an answer: A software engineering activity, not a geometry algorithm.
+- Software verification (×1): not an answer: A software engineering activity, not a geometry algorithm.
+- Software-defined networking (×1): not an answer: A networking architecture, not a geometry algorithm.
+- Solid modeling (×1): not an answer: A broad CAD field, not a specific named algorithm.
+- Solid of revolution (×1): not an answer: A geometric shape or construction, not a named algorithm.
+- Sort-Merge Join (×1): not an answer: A database join algorithm, not a geometry algorithm.
+- Sorted lists (×1): not an answer: A generic data structure, not a geometry algorithm.
+- Sorting algorithm (×1): not an answer: A generic category, not a geometric algorithm.
+- Sorting by signed reversals (×1): not an answer: A genome rearrangement problem, not a geometry algorithm.
+- Space partitioning (×1): not an answer: A general family of techniques, not a single named algorithm.
+- Spacetime algebra (×1): not an answer: A geometric algebra for physics, not a computational geometry algorithm.
+- Spaghetti sort (×1): not an answer: A sorting joke/analogy, not a geometry algorithm.
+- Sparse PCA (×1): not an answer: A statistical method, not a geometry algorithm.
+- Sparse matrix (×1): not an answer: A generic data structure, not a geometry algorithm.
+- Spatial database (×1): not an answer: A database type, not a named geometry algorithm.
+- Spatial query (×1): not an answer: A generic category of database operation, not a named algorithm for geometric problems.
+- Special functions (×1): not an answer: A mathematical function family, not an algorithm.
+- Special number field sieve (×1): not an answer: A integer factorisation algorithm from number theory, not computational geometry.
+- Spectral (×1): not an answer: Too vague to name a specific algorithm.
+- Spectral layout (×1): not an answer: A graph drawing technique, outside the geometric problems on points, polygons, meshes or subdivisions the prompt specifies.
+- Speech recognition (×1): not an answer: A signal processing and AI task, not computational geometry.
+- Speech synthesis (×1): not an answer: A signal processing and AI task, not computational geometry.
+- Speeded Up Robust Features (×1): not an answer: An image feature detector from computer vision, not a computational geometry algorithm.
+- Sphere Great circle (×1): not an answer: Describes geometric objects rather than naming an algorithm.
+- Sphere Great circle Cylinder Cone (×1): not an answer: A list of geometric shapes, not a named algorithm.
+- Spherical (×1): not an answer: An adjective, not a named algorithm.
+- Spigot algorithm (×1): not an answer: A method for computing digits of constants such as pi, not computational geometry.
+- Spline interpolation (×1): not an answer: A numerical approximation technique, not a named computational geometry algorithm in the prompt's sense.
+- Springer-Verlag (×1): not an answer: A publisher, not an algorithm.
+- Star-shaped polygon (×1): not an answer: A polygon class, not an algorithm.
+- State space search (×1): not an answer: A general AI search paradigm, not a geometry algorithm.
+- Static program analysis (×1): not an answer: A software analysis technique, not computational geometry.
+- Statistical (×1): not an answer: Too vague to name a specific algorithm.
+- Statistical classification (×1): not an answer: A machine learning task, not computational geometry.
+- Statistical inference (×1): not an answer: A statistics concept, not an algorithm.
+- Statistical software (×1): not an answer: A category of software, not an algorithm.
+- Statistics (×1): not an answer: A field of study, not an algorithm.
+- Steiner tree problem (×1): not an answer: A problem rather than a named algorithm, and usually meant in its graph-theoretic form.
+- Steinhaus–Johnson–Trotter algorithm (×1): not an answer: A permutation generation algorithm from combinatorics, not computational geometry.
+- Stemming algorithm (×1): not an answer: A natural language processing technique, not computational geometry.
+- Stencil jumping (×1): not an answer: Not a recognised named algorithm, and not a geometry algorithm.
+- Stochastic (×1): not an answer: A bare adjective, not a named algorithm.
+- Stochastic differential equations (×1): not an answer: A class of mathematical models, not a geometry algorithm.
+- Stochastic gradient descent (×1): not an answer: A machine-learning optimisation method, not geometric.
+- Stochastic process (×1): not an answer: A probability concept, not an algorithm.
+- Stochastic process Stochastic differential equations (×1): not an answer: Not a named algorithm; a run-together of two unrelated concepts.
+- Stochastic processes (×1): not an answer: A probability concept, not an algorithm.
+- Stochastic processes / analysis (×1): not an answer: A mathematical field, not an algorithm.
+- Stochastic tunneling (×1): not an answer: A global optimisation method, not geometric.
+- Stochastic universal sampling (×1): not an answer: A genetic-algorithm selection method, not geometric.
+- Stochastic variational calculus (×1): not an answer: A mathematical field, not a named algorithm.
+- Stone's method (×1): not an answer: Not a recognised named computational geometry algorithm.
+- Stooge sort (×1): not an answer: A sorting algorithm, not geometric.
+- Straightedge and compass constructions (×1): not an answer: A classical construction method, not a named computational geometry algorithm.
+- Strand sort (×1): not an answer: A sorting algorithm, not geometric.
+- Strassen algorithm (×1): not an answer: A matrix multiplication algorithm, not geometric.
+- Streaming (×1): not an answer: A data-processing paradigm, not a named geometry algorithm.
+- String metrics (×1): not an answer: String distance measures, not geometric.
+- String theory (×1): not an answer: A physics theory, not an algorithm.
+- String theory Bosonic (×1): not an answer: A physics theory, not an algorithm.
+- String-searching (×1): not an answer: A text-search problem class, not geometric.
+- Strongly connected components (×1): not an answer: A graph concept, not geometric.
+- Strongly connected components Kosaraju's algorithm (×1): not an answer: Kosaraju's algorithm is a graph algorithm, not geometric.
+- Structured SVM (×1): not an answer: A machine-learning model, not geometric.
+- Structured kNN (×1): not an answer: A machine-learning method, not geometric.
+- Subgraph isomorphism problem (×1): not an answer: Graph theory problem, not geometric.
+- Subsequence (×1): not an answer: String or sequence concept, not geometric.
+- Subset sum (×1): not an answer: Combinatorial optimisation problem, not geometric.
+- Subset sum algorithm (×1): not an answer: Combinatorial algorithm, not geometric.
+- Substring search (×1): not an answer: String-matching task, not geometric.
+- Substrings (×1): not an answer: String concept, not geometric.
+- Successive over-relaxation (×1): not an answer: Numerical linear algebra iteration, not geometric.
+- Sukhotin's algorithm (×1): not an answer: Cryptanalysis method for separating vowels and consonants, not geometric.
+- Summed-area table (×1): not an answer: Grid prefix-sum data structure for image queries, not a geometric algorithm on points, segments or polygons.
+- Superalgebra (×1): not an answer: Abstract algebra concept, not geometric.
+- Supersymmetric quantum mechanics (×1): not an answer: Physics framework, not geometric.
+- Supersymmetric theory of stochastic dynamics (×1): not an answer: Physics theory, not geometric.
+- Supersymmetry (×1): not an answer: Physics symmetry concept, not geometric.
+- Supersymmetry Supersymmetric quantum mechanics (×1): not an answer: Not a named algorithm; a physics term pair.
+- Supersymmetry algebra (×1): not an answer: Physics algebra, not geometric.
+- Supervised (×1): not an answer: Incomplete machine learning term, not geometric.
+- Supervised learning (×1): not an answer: Machine learning paradigm, not geometric.
+- Support Vector Machine (×1): not an answer: Machine learning classifier, not geometric.
+- Support vector machine (×1): not an answer: Machine learning classifier, not geometric.
+- Surface Plane (×1): not an answer: Not a named algorithm.
+- Surface area (×1): not an answer: Basic measurement concept, not a named algorithm.
+- Surface-to-surface intersection problem (×1): not an answer: Named CAD problem on parametric surfaces, not a named algorithm on points, segments, polygons or meshes.
+- Sutherland–Hodgman (×1): the model's name 'Sutherland–Hodgman algorithm' is already in the bank: Polygon clipping algorithm from computer graphics, known to specialists but not widely.
+- Swap test (×1): not an answer: Quantum computing procedure, not geometric.
+- Swarm intelligence (×1): not an answer: Field of optimisation methods, not a geometric algorithm.
+- Swarm intelligence Ant colony optimization (×1): not an answer: Metaheuristic for combinatorial optimization, not a geometry algorithm.
+- Sweep and prune (×1): **to the Inbox** as Sweep and prune (race): Sweep-line broad-phase method for finding overlapping axis-aligned bounding boxes in collision detection.
+- Symbolic Cholesky decomposition (×1): not an answer: Sparse linear algebra technique, not a geometry algorithm.
+- Symmetric (×1): not an answer: A property, not a named algorithm.
+- Symmetrization methods (×1): not an answer: A general class of techniques, not a named geometry algorithm.
+- Symmetry (×1): not an answer: A concept, not an algorithm.
+- Symplectic (×1): not an answer: A mathematical adjective, not an algorithm.
+- Symplectic geometry (×1): not an answer: A branch of mathematics, not an algorithm.
+- Synthetic (×1): not an answer: Not a named algorithm.
+- System on a chip (×1): not an answer: A hardware design concept, not an algorithm.
+- Systems architecture (×1): not an answer: A discipline, not an algorithm.
+- Systems organization (×1): not an answer: A discipline, not an algorithm.
+- Systems science (×1): not an answer: A field of study, not an algorithm.
+- Systems science Control theory (×1): not an answer: A field of study, not a geometry algorithm.
+- T-distributed stochastic neighbor embedding (×1): not an answer: Dimensionality reduction method, not computational geometry.
+- TD-Gammon (×1): not an answer: A backgammon-playing neural network, not a geometry algorithm.
+- Tabu search (×1): not an answer: Metaheuristic search, not a geometry algorithm.
+- Tarjan's off-line lowest common ancestors algorithm (×1): not an answer: Graph algorithm, not geometric.
+- Tarjan's strongly connected components algorithm (×1): not an answer: Graph algorithm, not geometric.
+- Tarski–Kuratowski algorithm (×1): not an answer: Logic/topology procedure for closure operators, not a geometry algorithm for points, segments, or polygons.
+- Temporal difference learning (×1): not an answer: Reinforcement learning method, not geometric.
+- Tensor software (×1): not an answer: Software category, not a named algorithm.
+- Ternary search (×1): not an answer: Search over unimodal functions, not a geometry algorithm.
+- Tesseract (×1): not an answer: A four-dimensional hypercube shape, not an algorithm.
+- Tetrahedron (×1): not an answer: A geometric shape, not an algorithm.
+- Tetrahedron Reuleaux (×1): not an answer: A Reuleaux tetrahedron is a geometric solid, not an algorithm.
+- Texas Medication Algorithm Project (×1): not an answer: A psychiatric treatment initiative, not a computational geometry algorithm.
+- The Chase (×1): not an answer: A television quiz show.
+- The Visual Computer (×1): not an answer: A journal on computer graphics, not an algorithm.
+- Theoretical Computer Science (×1): not an answer: A research field and journal, not an algorithm.
+- Theoretical computer science (×1): not an answer: A research field, not an algorithm.
+- Theoretical computer science Computational problem (×1): not an answer: A field description and a generic term, not a named geometry algorithm.
+- Theory of computation (×1): not an answer: A research field, not an algorithm.
+- Theory of computing (×1): not an answer: A research field or journal, not an algorithm.
+- This audio file (×1): not an answer: A non-answer, not an algorithm.
+- This list may not reflect recent changes (×1): not an answer: A Wikipedia maintenance notice, not an algorithm.
+- Thomas H. Cormen (×1): not an answer: A person, the co-author of CLRS, not an algorithm.
+- Three-dimensional Surface area Volume (×1): not an answer: Generic geometric quantities, not a named algorithm.
+- Threefish (×1): not an answer: A block cipher, not a geometry algorithm.
+- Tiger tree hashes (×1): not an answer: A hash-tree scheme for file integrity, not a geometry algorithm.
+- Timeline (×1): not an answer: A chronology, not an algorithm.
+- Tiny Encryption Algorithm (×1): not an answer: A block cipher, not a geometry algorithm.
+- Todd–Coxeter algorithm (×1): not an answer: A group-theory coset enumeration algorithm, not geometric.
+- Toeplitz matrix (×1): not an answer: A structured matrix, not an algorithm.
+- Tomasulo algorithm (×1): not an answer: A CPU instruction-scheduling algorithm, not geometric.
+- Tonelli–Shanks algorithm (×1): not an answer: A number-theory algorithm for modular square roots, not geometric.
+- Toom–Cook multiplication (×1): not an answer: An arithmetic multiplication algorithm, not geometric.
+- Top-nodes algorithm (×1): not an answer: Not a recognised named computational geometry algorithm.
+- Topics in cryptography (×1): not an answer: A course or subject title, not an algorithm.
+- Topological (×1): not an answer: An adjective, not a named algorithm.
+- Topological sort (×1): not an answer: A graph ordering algorithm, not a geometric one.
+- Topological sorting (×1): not an answer: A graph ordering algorithm, not a geometric one.
+- Topology (×1): not an answer: A branch of mathematics, not a named algorithm.
+- Toroidal (×1): not an answer: Not a named algorithm.
+- Tournament selection (×1): not an answer: A genetic algorithm selection operator, not a geometric algorithm.
+- Transfer learning (×1): not an answer: A machine learning technique, not a geometric algorithm.
+- Transform coding (×1): not an answer: A signal compression technique, not a geometric algorithm.
+- Transitive closure (×1): not an answer: A graph algorithm, not a geometric one.
+- Trapezoid (×1): not an answer: A shape, not an algorithm.
+- Trapezoidal rule (×1): not an answer: A numerical integration method, not a geometric algorithm.
+- Traveling salesman problem (×1): not an answer: A combinatorial optimization problem, not a named computational geometry algorithm.
+- Traveling salesman problem Christofides algorithm (×1): not an answer: An approximation algorithm for metric TSP, not a planar geometric algorithm.
+- Tree sort (×1): not an answer: A sorting algorithm, not a geometric one.
+- Trial division (×1): not an answer: A primality and factoring method, not a geometric algorithm.
+- Triangle (×1): not an answer: A shape, not an algorithm.
+- Triangulation (×1): **to the Inbox** as Triangulation (npe): Triangulation of point sets or polygons is explicitly accepted and widely known in computational geometry.
+- Tricomplex number (×1): not an answer: A number system, not an algorithm.
+- Tricubic interpolation (×1): not an answer: A numerical interpolation method on 3D grids, not a geometric algorithm.
+- Tridiagonal matrix algorithm (×1): not an answer: A linear algebra method, not a geometric algorithm.
+- Trigonometric interpolation (×1): not an answer: A numerical method, not a geometric algorithm.
+- Trigonometry (×1): not an answer: A branch of mathematics, not an algorithm.
+- Trigonometry Spherical (×1): not an answer: A branch of mathematics, not an algorithm.
+- Trigram search (×1): not an answer: A text indexing and search technique, not a geometric algorithm.
+- Tropical (×1): not an answer: Not a named algorithm.
+- Truncated binary encoding (×1): not an answer: A data encoding scheme, not a geometric algorithm.
+- Truncated binary exponential backoff (×1): not an answer: A networking retry scheme, not a geometry algorithm.
+- Truncation selection (×1): not an answer: A genetic-algorithm selection operator, not a geometry algorithm.
+- TrustRank (×1): not an answer: A web link-analysis algorithm, not a geometry algorithm.
+- TurboQuant (×1): not an answer: A vector quantization method for machine learning, not a geometry algorithm.
+- Two-dimensional (×1): not an answer: A descriptive phrase, not a named algorithm.
+- Type theory (×1): not an answer: A field of logic and programming languages, not an algorithm.
+- Ubiquitous computing (×1): not an answer: A computing paradigm, not an algorithm.
+- Ukkonen's algorithm (×1): not an answer: An online suffix tree construction algorithm for strings, not geometry.
+- Unary coding (×1): not an answer: A data compression code, not a geometry algorithm.
+- Unicode collation algorithm (×1): not an answer: A text-sorting standard, not a geometry algorithm.
+- Uniform binary search (×1): not an answer: A search technique on sorted arrays, not geometry.
+- Uniform-cost search (×1): not an answer: A graph search algorithm, not a geometry algorithm.
+- Universal codes (×1): not an answer: A class of integer encodings, not a geometry algorithm.
+- Unknown class Samplesort (×1): not an answer: Not a recognised name; samplesort is a sorting algorithm.
+- Unrestricted algorithm (×1): not an answer: Not a named algorithm.
+- Unsolved problems (×1): not an answer: Not a named algorithm.
+- Unsupervised (×1): not an answer: A machine-learning category, not an algorithm.
+- VEGAS algorithm (×1): not an answer: An adaptive Monte Carlo integration method, not geometry.
+- Validated numerics (×1): not an answer: A field of numerical analysis, not a named algorithm.
+- Variational calculus (×1): not an answer: A branch of mathematics, not a named algorithm.
+- Variational method (×1): not an answer: A general approximation principle, not a named geometry algorithm.
+- Variational quantum eigensolver (×1): not an answer: A quantum chemistry algorithm, not geometry.
+- Vector Field Histogram (×1): not an answer: A robot obstacle-avoidance method over sensor histograms, not a geometry algorithm on points or polygons.
+- Vector calculus (×1): not an answer: A branch of mathematics, not an algorithm.
+- Vector clocks (×1): not an answer: A distributed-systems causality mechanism, not geometry.
+- Vector quantization (×1): not an answer: A signal-compression technique, not a computational geometry algorithm.
+- Vehicle routing problem (×1): not an answer: A combinatorial optimization problem, not a geometry algorithm.
+- Vehicle routing problem Clarke and Wright Saving algorithm (×1): not an answer: The Clarke-Wright savings heuristic is for routing, not geometry.
+- Velocity obstacle (×1): not an answer: A robotics collision-avoidance concept, not a computational geometry algorithm; unsure.
+- Verhoeff algorithm (×1): not an answer: A decimal check-digit algorithm.
+- Verlet integration (×1): not an answer: A numerical integration method for physics simulation.
+- Vertex enumeration problem (×1): **to the Inbox** as Vertex enumeration problem (heisenbug): A named computational geometry problem on polytopes, solved by algorithms such as double description.
+- Very-large-scale integration (×1): not an answer: A chip-design process, not an algorithm.
+- Video compression (×1): not an answer: A broad media-coding topic, not a geometry algorithm.
+- Video games (×1): not an answer: Not an algorithm.
+- Vincenty's formulae (×1): not an answer: Geodesic distance on an ellipsoid, not planar geometry; unsure.
+- Virasena (×1): not an answer: Not a recognised computing algorithm.
+- Virtual machine (×1): not an answer: A systems concept, not an algorithm.
+- Visibility polygon (×1): **to the Inbox** as Visibility polygon (race): A named computational geometry problem on polygons, with standard algorithms for computing it.
+- Visualization (×1): not an answer: A general field, not a named algorithm.
+- Viterbi algorithm (×1): not an answer: A dynamic programming algorithm for HMM decoding, not geometry.
+- Voronoi diagram (×1): **to the Inbox** as Voronoi diagram (npe): A standard planar subdivision, computed by algorithms such as Fortune's sweep.
+- Voronoi diagrams (×1): the model's name 'Voronoi diagram' is **in the Inbox only: still rejected in play**: A standard planar subdivision, computed by algorithms such as Fortune's sweep.
+- WACA clustering algorithm (×1): not an answer: A wireless-network clustering algorithm, not geometric.
+- Wake-sleep algorithm (×1): not an answer: A machine learning training algorithm.
+- Wang and Landau algorithm (×1): not an answer: A Monte Carlo sampling method, not geometry.
+- Ward's method (×1): not an answer: A hierarchical clustering linkage method, not geometry.
+- Warnsdorff's rule (×1): not an answer: A knight's tour heuristic, not geometry.
+- Warped Linear Predictive Coding (×1): not an answer: An audio coding technique, not geometry.
+- Watchman route problem (×1): **to the Inbox** as Watchman route problem (heisenbug): A named computational geometry problem on polygons, solved by algorithms such as Chin and Ntafos.
+- Watershed transformation (×1): not an answer: Image segmentation technique on grayscale images, not a geometric algorithm on points, segments, polygons, meshes or subdivisions.
+- Wavelet compression (×1): not an answer: Signal and image compression method, not computational geometry.
+- Weighted Voronoi diagram (×1): **to the Inbox** as Weighted Voronoi diagram (leak): A named generalisation of the Voronoi diagram for planar point sites, computed as a power or Apollonius diagram.
+- Weighted majority algorithm (×1): not an answer: Online machine learning method, not geometric.
+- Weisstein (×1): not an answer: Surname of Eric Weisstein, creator of MathWorld; not an algorithm.
+- Wiener connector (×1): not an answer: Graph-theoretic subgraph concept, not geometric.
+- WikiProject (×1): not an answer: Wikipedia collaboration group, not an algorithm.
+- Wikiversity:Computer-aided geometric design (×1): not an answer: A Wikiversity page title, not a named algorithm.
+- Wikiversity:Topic:Computational geometry (×1): not an answer: A Wikiversity page title, not a named algorithm.
+- Winnow algorithm (×1): not an answer: Online learning algorithm for linear classifiers, not geometric.
+- Wireless sensor network (×1): not an answer: Networking system, not an algorithm.
+- Word processing (×1): not an answer: General category of text editing, not an algorithm.
+- World Wide Web (×1): not an answer: Information system, not an algorithm.
+- X-Ray diffraction (×1): not an answer: Physical measurement technique, not an algorithm.
+- Xiaolin Wu's line algorithm (×1): not an answer: Antialiased line rasterisation from computer graphics rather than computational geometry; unsure, so not accepted.
+- Xor swap algorithm (×1): not an answer: Variable-swapping trick, not geometric.
+- Yamartino method (×1): not an answer: Meteorological wind-direction averaging method, not geometric.
+- Yang Hui (×1): not an answer: Historical mathematician, not an algorithm.
+- Yarrow algorithm (×1): not an answer: Cryptographic pseudorandom number generator, not geometric.
+- Young tableaux (×1): not an answer: Combinatorial structure, not a geometric algorithm.
+- Zeller's congruence (×1): not an answer: Calendar day-of-week formula, not geometric.
+- Zero-attribute rule (×1): not an answer: Baseline classification rule from machine learning, not geometric.
+- Zero-dimensional Point (×1): not an answer: A geometric concept, not a named algorithm.
+- Zhu–Takaoka string matching algorithm (×1): not an answer: String-matching algorithm, not geometric.
+- Ziggurat algorithm (×1): not an answer: Random-variate sampling method, not geometric.
+- Zobrist hashing (×1): not an answer: A hashing technique for board-game states, not a geometric algorithm.
+- affine transformation (×1): not an answer: A geometric mapping, not a named algorithm for geometric problems.
+- al-Yasamin (×1): not an answer: No known named algorithm by this name.
+- algorithmic paradigms (×1): not an answer: A general design-approach category, not a specific geometric algorithm.
+- all pairs shortest path (×1): not an answer: A graph problem with no geometric focus.
+- analytical hierarchy (×1): not an answer: Not a recognised name; the Analytic Hierarchy Process is decision analysis, not geometry.
+- arithmetic coding (×1): not an answer: A data-compression technique, not a geometric algorithm.
+- arithmetical hierarchy (×1): not an answer: A classification from computability theory, not geometry.
+- assignment problem (×1): not an answer: A combinatorial optimisation problem, not geometric.
+- asymptotic complexity (×1): not an answer: A general analysis concept, not a geometric algorithm.
+- best-first search (×1): not an answer: A graph-search strategy, not geometric.
+- by period BCE (×1): not an answer: Not an algorithm name.
+- clarification needed (×1): not an answer: Not an answer; a non-guess.
+- closest pair problem (×1): **to the Inbox** as closest pair problem (npe): A classic named computational geometry problem on points, solved by a well-known divide-and-conquer algorithm.
+- collision detection (×1): not an answer: A general problem category, not a specific named algorithm.
+- computer graphics (×1): not an answer: A field of study, not an algorithm.
+- computer science (×1): not an answer: A field of study, not an algorithm.
+- conjunctive normal form (×1): not an answer: A logic normal form, not geometric.
+- constrained Delaunay triangulations (×1): **to the Inbox** as Constrained Delaunay triangulation (leak): A named triangulation method for planar point sets with fixed edges, a recognised computational geometry algorithm.
+- context-free grammar (×1): not an answer: A formal language construct, not geometric.
+- context-free grammars (×1): not an answer: A formal language construct, not geometric.
+- cubic interpolation (×1): not an answer: A numerical method, not a named geometric algorithm on the listed objects.
+- cuboid Cube (×1): not an answer: A shape, not an algorithm.
+- de Bruijn graphs (×1): not an answer: A graph family, not a geometric algorithm.
+- descriptive geometry (×1): not an answer: A discipline of drawing techniques, not a named algorithm.
+- deterministic automaton (×1): not an answer: A finite-state machine concept from automata theory, not a geometry algorithm.
+- distributed algorithm (×1): not an answer: A broad category of algorithms, not a named geometric algorithm.
+- divide and conquer (×1): not an answer: A general algorithm design paradigm, not a specific named geometric algorithm.
+- dynamic convex hull (×1): already added to the Inbox earlier in this run: A named geometric problem with dedicated algorithms (e.g., Overmars and van Leeuwen) for maintaining a convex hull under point insertions and deletions.
+- dynamic data structures (×1): not an answer: A generic category of data structures, not a named geometric algorithm.
+- dynamic problems (×1): not an answer: A generic problem class with no specific named geometric algorithm.
+- dynamic range searching (×1): not an answer: A general problem class in geometric searching rather than a single named algorithm.
+- elementary functions (×1): not an answer: Mathematical functions, not a computational geometry algorithm.
+- fractal dimension (×1): not an answer: A measure of geometric complexity, not an algorithm.
+- geometric modeling (×1): not an answer: A field of study or application area, not a named algorithm.
+- gradient algorithm (×1): not an answer: A generic optimisation method, not a named geometric algorithm.
+- greatest common divisor (×1): not an answer: A number-theory concept, computed by Euclid's algorithm, not a geometry algorithm.
+- image compression (×1): not an answer: A data compression task, not a geometric algorithm.
+- importance sampling (×1): not an answer: A statistical Monte Carlo technique, not a geometric algorithm.
+- in quantum mechanics (×1): not an answer: A phrase from physics, not an algorithm.
+- integrated circuit (×1): not an answer: A hardware component, not an algorithm.
+- k-means clustering (×1): not an answer: A data-clustering method, not usually classed as a computational geometry algorithm.
+- k-nearest neighbors (×1): not an answer: Usually treated as a machine-learning classifier rather than a named computational geometry algorithm.
+- k-way merge algorithm (×1): not an answer: A sorting and merging technique, not a geometric algorithm.
+- level-set method (×1): not an answer: A numerical PDE method for tracking interfaces, not clearly a named geometric algorithm on the listed objects.
+- linear classifier (×1): not an answer: A machine-learning model, not a geometric algorithm.
+- linear interpolation (×1): not an answer: A general numerical method, not a named computational geometry algorithm.
+- linear programming (×1): not an answer: A general optimisation technique, not a named geometric algorithm.
+- logistic regression (×1): not an answer: A statistical machine-learning method, not a geometric algorithm.
+- lossless compression (×1): not an answer: A category of data compression, not a geometric algorithm.
+- lowest common ancestors (×1): not an answer: A tree/graph query problem, not a geometric one.
+- mark-sweep algorithm (×1): not an answer: A garbage-collection algorithm, not geometric.
+- mathematical constant (×1): not an answer: Not an algorithm at all.
+- matrix multiplication (×1): not an answer: A linear algebra operation, not a geometry algorithm.
+- maximum likelihood (×1): not an answer: A statistical estimation method.
+- microcanonical ensemble (×1): not an answer: A statistical mechanics concept.
+- modular arithmetic (×1): not an answer: A number-theory topic, not geometric.
+- n -body problems (×1): not an answer: A physics simulation problem, not a computational geometry algorithm on points, segments, or polygons.
+- n th root algorithm (×1): not an answer: A numerical method, not geometric.
+- nearest neighbor search (×1): already added to the Inbox earlier in this run: A named computational geometry problem on point sets, solved with k-d trees and Voronoi diagrams.
+- nonlinear optimization (×1): not an answer: An optimization field, not a geometry algorithm.
+- numerical integration (×1): not an answer: A numerical analysis technique, not geometric.
+- online algorithm (×1): not an answer: A general algorithm model, not a geometric algorithm.
+- optimal substructure (×1): not an answer: A dynamic programming property, not an algorithm.
+- overlapping subproblems (×1): not an answer: A dynamic programming property, not an algorithm.
+- parametric curves (×1): not an answer: A geometric representation, not an algorithm.
+- parametric surfaces (×1): not an answer: A geometric representation, not an algorithm.
+- partial ordering (×1): not an answer: An order-theory concept, not geometric.
+- password hashing (×1): not an answer: A security technique, not geometric.
+- perfect matching (×1): not an answer: A graph theory problem, not a geometric algorithm.
+- permutation group (×1): not an answer: An abstract algebra structure.
+- phonetic algorithm (×1): not an answer: A string-encoding technique, not geometric.
+- point spread function (×1): not an answer: An optics concept, not an algorithm.
+- random variables (×1): not an answer: A probability concept, not an algorithm.
+- sequence alignment (×1): not an answer: A bioinformatics string technique, not geometric.
+- sequence assembly (×1): not an answer: A bioinformatics task on DNA or sequence data, not a geometric problem.
+- spectral envelope (×1): not an answer: A sparse-matrix bandwidth-reduction concept, not a geometric algorithm.
+- stable matching problem (×1): not an answer: A combinatorial matching problem (Gale-Shapley), not geometric.
+- strong generating set (×1): not an answer: A group-theory concept used in permutation algorithms, not geometric.
+- strongly polynomial (×1): not an answer: A complexity-class property, not a named algorithm.
+- supervised learning (×1): not an answer: A machine-learning paradigm, not a geometric algorithm.
+- symmetric sparse matrix (×1): not an answer: A matrix data structure, not an algorithm.
+- telephone exchange (×1): not an answer: A telecommunications facility, not an algorithm.
+- transitive closure (×1): not an answer: A graph-theory operation (e.g. Warshall's algorithm), not geometric.
+- transposition tables (×1): not an answer: A game-tree search caching technique, not geometric.
+- unsupervised learning (×1): not an answer: A machine-learning paradigm, not a geometric algorithm.
+- vAttention (×1): not an answer: A GPU memory-management technique for LLM attention, not geometric.
+- vector optimization (×1): not an answer: A multi-objective optimization topic, not a geometric algorithm.
+- vector quantization (×1): not an answer: A signal-compression and ML technique, not a geometric algorithm.
+- výpočetní geometrie</span>"}]]}'> Czech Republic (×1): not an answer: Czech for 'computational geometry', which names a field, not a specific algorithm.
+- § Dynamic problems (×1): not an answer: A section heading for dynamic problems, not a named algorithm.

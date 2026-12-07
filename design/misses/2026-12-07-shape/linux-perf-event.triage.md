@@ -1,0 +1,145 @@
+# Missed-guess triage: linux-perf-event.md (2026-12-07)
+
+## linux-perf-event · Name a Linux perf event
+
+- ACCESS RESTRICTIONS (×1): not an answer: A section heading from the perf_event_open man page, not an event name.
+- ARBITRARY PMUS (×1): not an answer: A documentation section heading about PMU types, not an event name.
+- Additional Resources (×1): not an answer: A generic documentation section heading, not an event.
+- Administration (×1): not an answer: A documentation section heading, not an event.
+- Alabaster 0.7.16 (×1): not an answer: A Sphinx theme name and version, not a perf event.
+- All development-process docs (×1): not an answer: A kernel documentation index heading, not an event.
+- Arguments (×1): not an answer: A man page section heading, not an event.
+- BUGS (×1): not an answer: A man page section heading, not an event.
+- Boot-time tracing (×1): not an answer: A kernel tracing documentation topic, not a perf event.
+- Build system (×1): not an answer: A documentation topic heading, not an event.
+- COLOPHON (×1): not an answer: A man page footer section heading, not an event.
+- CONFORMING TO (×1): not an answer: A man page section heading, not an event.
+- CPU architectures (×1): not an answer: A general topic heading, not a perf event name.
+- Code of conduct (×1): not an answer: A kernel community document title, not an event.
+- Core API (×1): not an answer: A kernel documentation heading, not an event.
+- Core Tracing Frameworks (×1): not an answer: A documentation heading for tracing subsystems, not an event.
+- DESCRIPTION (×1): not an answer: A man page section heading, not an event.
+- Development process (×1): not an answer: A kernel documentation heading, not an event.
+- Development tools (×1): not an answer: A general documentation heading, not an event.
+- Driver APIs (×1): not an answer: A kernel documentation heading, not an event.
+- ERRORS (×1): not an answer: A man page section heading, not an event.
+- EVENT GROUPS (×1): not an answer: A perf man page section about grouping events, not an event name.
+- EVENT MODIFIERS (×1): not an answer: A perf man page section about modifier syntax, not an event name.
+- EVENT QUALIFIERS (×1): not an answer: A perf man page section heading, not an event name.
+- EXAMPLE (×1): not an answer: A man page section heading, not an event.
+- Event Histograms (×1): not an answer: A kernel tracing documentation section, not a perf event.
+- Event Tracing (×1): not an answer: A generic phrase for the tracing subsystem, not a named perf event.
+- Event Tracing and Analysis (×1): not an answer: A kernel documentation title, not a perf event.
+- Event Tracing and Analysis Event Tracing (×1): not an answer: Repeated page text, not a perf event.
+- Fault injection (×1): not an answer: A kernel debugging framework, not a perf event.
+- Firmware (×1): not an answer: A kernel documentation section, not a perf event.
+- Firmware and Devicetree (×1): not an answer: A kernel documentation section, not a perf event.
+- Gitiles (×1): not an answer: Google's git web viewer, not a perf event.
+- Hacking guide (×1): not an answer: A kernel documentation title, not a perf event.
+- Hardware and Performance Tracing (×1): not an answer: A general topic heading, not a perf event.
+- Histogram Design Notes (×1): not an answer: A kernel tracing documentation title, not a perf event.
+- INTEL AUTO COUNTER RELOAD SUPPORT (×1): not an answer: A PMU feature and commit title, not a perf list event name.
+- Introduction to Tracing (×1): not an answer: A kernel documentation title, not a perf event.
+- LEADER SAMPLING (×1): not an answer: A sampling concept about group leaders, not a listed perf event.
+- Licensing rules (×1): not an answer: A kernel documentation title, not a perf event.
+- Linux/UNIX system programming training (×1): not an answer: Michael Kerrisk's training course title, not a perf event.
+- Livepatching (×1): not an answer: A kernel feature, not a perf event.
+- Locking (×1): not an answer: A kernel documentation section, not a perf event.
+- MMAP layout (×1): not an answer: A memory layout concept, not a perf list event.
+- MSR Trace Events (×1): not an answer: A group heading, not a specific perf event name.
+- Maintainer handbook (×1): not an answer: A kernel documentation title, not a perf event.
+- Michael Kerrisk (×1): not an answer: A person, not a perf event.
+- NAME (×1): not an answer: A man page section header, not a perf event.
+- NMI Trace Events (×1): not an answer: A group heading, not a specific perf event name.
+- NOTES (×1): not an answer: A man page section header, not a perf event.
+- OPTIONS (×1): not an answer: A man-page section heading, not a perf event.
+- Overflow handling (×1): not an answer: A section heading in the perf_event_open documentation, not an event.
+- PARAMETERIZED EVENTS (×1): **to the Inbox** (judge unsure) as PARAMETERIZED EVENTS (heisenbug): Looks like a perf documentation heading, but I cannot confirm it from memory.
+- PER SOCKET PMUS (×1): not an answer: A documentation section heading about uncore PMUs, not an event name.
+- Page source (×1): not an answer: Website page text (a docs footer link), not an event.
+- Privacy (×1): not an answer: Website footer text, not an event.
+- RATIO-TO-PREV EVENT TERM (×1): **to the Inbox** (judge unsure) as RATIO-TO-PREV EVENT TERM (heisenbug): Sounds like a perf documentation heading, but I cannot confirm it from memory.
+- RAW HARDWARE EVENT DESCRIPTOR (×1): not an answer: A documentation section heading describing rNNN raw events, not a named event.
+- RETURN VALUE (×1): not an answer: A man-page section heading, not an event.
+- Reading results (×1): not an answer: A section heading in the perf_event_open documentation, not an event.
+- Reporting issues (×1): not an answer: A man-page or documentation section heading, not an event.
+- Return to Main Contents (×1): not an answer: Website navigation link text, not an event.
+- Rust (×1): not an answer: A programming language, not a perf event.
+- SYNOPSIS (×1): not an answer: A man-page section heading, not an event.
+- Show Source (×1): not an answer: Sphinx documentation link text, not an event.
+- Sphinx 5.3.0 (×1): not an answer: A documentation generator version footer, not an event.
+- Submitting patches (×1): not an answer: A kernel documentation section heading, not an event.
+- Subsystem Trace Points (×1): not an answer: A kernel documentation heading about tracepoints, not a specific event.
+- Subsystems (×1): not an answer: A generic documentation heading, not an event.
+- TOOL/HWMON EVENTS (×1): not an answer: A section heading grouping tool and hwmon events, not a single event name.
+- TRACING (×1): not an answer: A kernel documentation section heading, not an event.
+- Terms (×1): not an answer: Website footer or documentation text, not an event.
+- Testing guide (×1): not an answer: A kernel documentation page title, not an event.
+- The Linux Kernel (×1): not an answer: The name of the kernel, not a perf event.
+- The Linux Programming Interface (×1): not an answer: A book title by Michael Kerrisk, not a perf event.
+- Tracing (×1): not an answer: A kernel documentation section title, not a perf event name.
+- Tracing Introduction to Tracing (×1): not an answer: Page heading text from kernel docs, not an event.
+- Translations (×1): not an answer: A kernel documentation directory, not a perf event.
+- Unsorted documentation (×1): not an answer: Kernel docs page text, not an event.
+- User-Space Tracing (×1): not an answer: A documentation title, not a perf event name.
+- Userspace API (×1): not an answer: A kernel documentation section, not an event.
+- Userspace tools (×1): not an answer: A kernel documentation section, not an event.
+- Using prctl (×1): not an answer: A documentation title; prctl is a syscall, not a perf event.
+- Using the Linux Kernel Tracepoints (×1): not an answer: A documentation page title, not an event name.
+- VERSION (×1): not an answer: A file in the kernel source tree, not an event.
+- Writing documentation (×1): not an answer: Kernel docs page text, not an event.
+- X (×1): not an answer: A joke or placeholder, not an event.
+- android (×1): not an answer: A platform name with no perf event by that name.
+- asm/unistd.h (×1): not an answer: A header file path, not an event.
+- common (×1): not an answer: A generic directory name, not an event.
+- dynamically creating kprobe and kretprobe event definitions (×1): not an answer: Documentation section text, not an event name.
+- dynamically creating synthetic event definitions (×1): not an answer: Documentation section text, not an event name.
+- e113eb454e92 (×1): not an answer: A commit hash, not an event.
+- epoll (×1): not an answer: A syscall family; perf list has no event by this name.
+- exec (×1): not an answer: Not a perf list event; only longer tracepoint names like sched:sched_process_exec exist.
+- execve (×1): not an answer: A syscall name; perf list lists syscalls:sys_enter_execve, not bare execve.
+- fcntl (×1): not an answer: A syscall name; perf list has no bare fcntl event.
+- file (×1): not an answer: A generic word, not a perf event.
+- fork (×1): not an answer: Not a perf list event; only tracepoints like sched:sched_process_fork exist.
+- ftrace (×1): not an answer: A tracing framework and tracepoint subsystem prefix, not an event name by itself.
+- here (×1): not an answer: A word from page text, not a perf event.
+- http://www.intel.com/sdm/ (×1): not an answer: A URL, not a perf event.
+- https://bugzilla.kernel.org/show_bug.cgi?id=206537 (×1): not an answer: A bug-tracker URL, not a perf event.
+- https://perf.wiki.kernel.org/index.php/Main_Page (×1): not an answer: A wiki URL, not a perf event.
+- include (×1): not an answer: A C preprocessor directive, not a perf event.
+- ioctl (×1): not an answer: A system call, not a name listed by perf list.
+- jambit GmbH (×1): not an answer: A company name, not a perf event.
+- json (×1): not an answer: A perf output-format option (--json), not an event.
+- kernel (×1): not an answer: A generic term; perf uses it only as an event modifier (:k), not as an event name.
+- linux (×1): not an answer: The operating system name, not a perf event.
+- linux/hw_breakpoint.h (×1): not an answer: A kernel header file, not a perf event.
+- linux/perf_event.h (×1): not an answer: A kernel header file, not a perf event.
+- man-pages (×1): not an answer: The Linux man-pages project, not a perf event.
+- man2html (×1): not an answer: A conversion tool, not a perf event.
+- man7.org (×1): not an answer: A website, not a perf event.
+- man7.org > Linux > man-pages (×1): not an answer: Page breadcrumb text, not a perf event.
+- mlock (×1): not an answer: A system call, not a name listed by perf list.
+- mmap (×1): not an answer: A system call; perf list shows the syscall tracepoint as syscalls:sys_enter_mmap, not bare mmap.
+- open (×1): not an answer: A system call; perf list shows the syscall tracepoint as syscalls:sys_enter_open, not bare open.
+- perf (×1): not an answer: The tool's name, not an event.
+- perf-evlist (×1): not an answer: A perf subcommand, not an event.
+- perf-record (×1): not an answer: A perf subcommand, not an event.
+- perf-stat (×1): not an answer: A perf subcommand, not an event.
+- perf-top (×1): not an answer: A perf subcommand, not an event.
+- perf_event ioctl calls (×1): not an answer: A kernel interface description, not an event name.
+- perf_event related configuration files (×1): not an answer: This is a description of files, not a named perf event.
+- poll (×1): not an answer: poll is a system call, not a perf event listed by perf list.
+- prctl (×1): not an answer: prctl is a system call, not a perf event.
+- printf (×1): not an answer: printf is a C library function, not a perf event.
+- rdpmc instruction (×1): not an answer: RDPMC is an x86 CPU instruction for reading performance counters, not a perf event name.
+- select (×1): not an answer: select is a system call, not a perf event.
+- stdio.h (×1): not an answer: stdio.h is a C header file, not a perf event.
+- stdlib.h (×1): not an answer: stdlib.h is a C header file, not a perf event.
+- string.h (×1): not an answer: string.h is a C header file, not a perf event.
+- sys/ioctl.h (×1): not an answer: sys/ioctl.h is a C header file, not a perf event.
+- syscall (×1): not an answer: syscall is a generic term for system calls, not a named perf event.
+- the low-level “dynevent_cmd” API (×1): not an answer: dynevent_cmd is a kernel tracing API for dynamic events, not a perf event listed by perf list.
+- tracing synthetic events from in-kernel code (×1): not an answer: This describes a technique rather than naming a specific perf event.
+- txt (×1): not an answer: txt is a file extension, not a perf event.
+- uapi (×1): not an answer: uapi is a kernel header directory name, not a perf event.
+- unistd.h (×1): not an answer: unistd.h is a C header file, not a perf event.

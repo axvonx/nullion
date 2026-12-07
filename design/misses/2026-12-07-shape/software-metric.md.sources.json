@@ -1,0 +1,1870 @@
+{
+ "software-metric": {
+  "100% means that the file only contains comment lines": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "100% means that the file only contains comment lines"
+   }
+  ],
+  "A = 0 or more info risks": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A = 0 or more info risks"
+   }
+  ],
+  "A case clause of a switch statement": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A case clause of a switch statement"
+   }
+  ],
+  "A conditional expression": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A conditional expression"
+   }
+  ],
+  "A control statement such as": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A control statement such as"
+   }
+  ],
+  "A lambda expression definition": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A lambda expression definition"
+   }
+  ],
+  "A loop": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A loop"
+   }
+  ],
+  "A short-circuit": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A short-circuit"
+   }
+  ],
+  "A switch case or switch expression arm": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A switch case or switch expression arm"
+   }
+  ],
+  "A switch statement keyword such as": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A switch statement keyword such as"
+   }
+  ],
+  "A ternary conditional expression": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A ternary conditional expression"
+   }
+  ],
+  "A throw or a catch statement": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A throw or a catch statement"
+   }
+  ],
+  "A ≤ 5% to 0%": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A ≤ 5% to 0%"
+   }
+  ],
+  "AC/DC": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AC/DC"
+   }
+  ],
+  "ALSO": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ALSO"
+   }
+  ],
+  "ALTER": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ALTER"
+   }
+  ],
+  "AND": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AND"
+   }
+  ],
+  "Agile": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Agile"
+   }
+  ],
+  "Alerting on critical security findings with Security Alerts": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alerting on critical security findings with Security Alerts"
+   }
+  ],
+  "An if or": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "An if or"
+   }
+  ],
+  "AndAlso": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AndAlso"
+   }
+  ],
+  "B": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B"
+   }
+  ],
+  "B = at least one low risks": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B = at least one low risks"
+   }
+  ],
+  "B = total number of conditions": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B = total number of conditions"
+   }
+  ],
+  "B ≥ 5% to <10%": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B ≥ 5% to <10%"
+   }
+  ],
+  "Bugs": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bugs"
+   }
+  ],
+  "C = at least one medium risk": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C = at least one medium risk"
+   }
+  ],
+  "C ≥ 10% to <20%": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C ≥ 10% to <20%"
+   }
+  ],
+  "CATCH": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CATCH"
+   }
+  ],
+  "COBOL": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "COBOL"
+   }
+  ],
+  "CREATE TRIGGER": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CREATE TRIGGER"
+   }
+  ],
+  "Case": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Case"
+   }
+  ],
+  "Changing the maintainability rating grid": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Changing the maintainability rating grid"
+   }
+  ],
+  "Cleanroom": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cleanroom"
+   }
+  ],
+  "Code cyclomatic and cognitive complexities": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code cyclomatic and cognitive complexities"
+   }
+  ],
+  "Code metrics": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code metrics"
+   }
+  ],
+  "Code size": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code size"
+   }
+  ],
+  "Cognitive Complexity white paper": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cognitive Complexity white paper"
+   }
+  ],
+  "Cohesion": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cohesion"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cohesion"
+   }
+  ],
+  "Comment lines": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Comment lines"
+   }
+  ],
+  "Compiler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Compiler"
+   }
+  ],
+  "Complexity": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Complexity"
+   }
+  ],
+  "Connected mode": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Connected mode"
+   }
+  ],
+  "Construction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Construction"
+   }
+  ],
+  "Cost to develop one line of code": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cost to develop one line of code"
+   }
+  ],
+  "Coupling": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coupling"
+   },
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coupling"
+   }
+  ],
+  "Coverage": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Coverage"
+   }
+  ],
+  "Cppdepend": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cppdepend"
+   }
+  ],
+  "D = at least one high risk": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D = at least one high risk"
+   }
+  ],
+  "DEPENDING": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEPENDING"
+   }
+  ],
+  "DO": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DO"
+   }
+  ],
+  "Debugger": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugger"
+   }
+  ],
+  "Debugging": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Debugging"
+   }
+  ],
+  "Deployment": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Deployment"
+   }
+  ],
+  "Design": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Design"
+   }
+  ],
+  "DevOps": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DevOps"
+   }
+  ],
+  "Discovering SonarQube Server": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Discovering SonarQube Server"
+   }
+  ],
+  "Do": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "Duplicated lines and blocks": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Duplicated lines and blocks"
+   }
+  ],
+  "Duplications": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Duplications"
+   }
+  ],
+  "E = at least one blocker risk": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E = at least one blocker risk"
+   }
+  ],
+  "E ≥ 50%": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E ≥ 50%"
+   }
+  ],
+  "EL": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EL"
+   }
+  ],
+  "EL = total number of executable lines": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EL = total number of executable lines"
+   }
+  ],
+  "ELSEIF": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ELSEIF"
+   }
+  ],
+  "ELSIF": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ELSIF"
+   }
+  ],
+  "END_OF_PAGE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "END_OF_PAGE"
+   }
+  ],
+  "ENTRY": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ENTRY"
+   }
+  ],
+  "EOP": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EOP"
+   }
+  ],
+  "EXCEPTION": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXCEPTION"
+   }
+  ],
+  "EXEC CICS HANDLE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXEC CICS HANDLE"
+   }
+  ],
+  "EXEC CICS LINK": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXEC CICS LINK"
+   }
+  ],
+  "EXEC CICS RETURN": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXEC CICS RETURN"
+   }
+  ],
+  "EXEC CICS XCTL": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXEC CICS XCTL"
+   }
+  ],
+  "EXIT": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EXIT"
+   }
+  ],
+  "End": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "End"
+   }
+  ],
+  "Engineering": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Engineering"
+   }
+  ],
+  "Error": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Error"
+   }
+  ],
+  "Exit": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Exit"
+   }
+  ],
+  "Extension guide": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extension guide"
+   }
+  ],
+  "FORALL": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FORALL"
+   }
+  ],
+  "FORLOOP": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FORLOOP"
+   }
+  ],
+  "For": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "For"
+   }
+  ],
+  "ForEach": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ForEach"
+   }
+  ],
+  "GO TO": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GO TO"
+   }
+  ],
+  "GOBACK": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GOBACK"
+   }
+  ],
+  "GOTO": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GOTO"
+   }
+  ],
+  "GQM+Strategies": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GQM+Strategies"
+   }
+  ],
+  "Gcov": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Gcov"
+   }
+  ],
+  "GoTo": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GoTo"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "Homepage": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Homepage"
+   }
+  ],
+  "IF": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IF"
+   }
+  ],
+  "INVALID": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "INVALID"
+   }
+  ],
+  "ISO 9001": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ISO 9001"
+   }
+  ],
+  "If": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "If"
+   }
+  ],
+  "Incremental": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Incremental"
+   }
+  ],
+  "Introduction": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Introduction"
+   }
+  ],
+  "Issues": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Issues"
+   }
+  ],
+  "JArchitect": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JArchitect"
+   }
+  ],
+  "Java": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Java"
+   },
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Java"
+   }
+  ],
+  "JavaScript": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JavaScript"
+   }
+  ],
+  "Kanban": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Kanban"
+   }
+  ],
+  "LC": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LC"
+   }
+  ],
+  "LC = covered lines = lines_to_cover": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LC = covered lines = lines_to_cover"
+   }
+  ],
+  "LOC definition": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LOC definition"
+   }
+  ],
+  "LOOP": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LOOP"
+   }
+  ],
+  "LOOPAT": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LOOPAT"
+   }
+  ],
+  "LeSS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LeSS"
+   }
+  ],
+  "Lean SD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Lean SD"
+   }
+  ],
+  "Libraries.io": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Libraries.io"
+   }
+  ],
+  "Loop": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Loop"
+   }
+  ],
+  "Maintainability": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainability"
+   }
+  ],
+  "Maintenance": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintenance"
+   }
+  ],
+  "Managing Security Hotspots": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Managing Security Hotspots"
+   }
+  ],
+  "Managing issues": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Managing issues"
+   }
+  ],
+  "Methodologies": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Methodologies"
+   }
+  ],
+  "Migrating security hotspots to vulnerabilities": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Migrating security hotspots to vulnerabilities"
+   }
+  ],
+  "Monitoring code metrics Introduction": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Monitoring code metrics Introduction"
+   }
+  ],
+  "NASA.gov": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NASA.gov"
+   }
+  ],
+  "NDepend": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "NDepend"
+   }
+  ],
+  "OR": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OR"
+   }
+  ],
+  "OVERFLOW": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OVERFLOW"
+   }
+  ],
+  "On Error": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "On Error"
+   }
+  ],
+  "One of the following statements": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "One of the following statements"
+   }
+  ],
+  "One of these expressions": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "One of these expressions"
+   }
+  ],
+  "OrElse": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OrElse"
+   }
+  ],
+  "Overview": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overview"
+   }
+  ],
+  "PROC": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PROC"
+   }
+  ],
+  "PROCEDURE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PROCEDURE"
+   }
+  ],
+  "PROVIDE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PROVIDE"
+   }
+  ],
+  "Perl": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Perl"
+   }
+  ],
+  "Processes": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processes"
+   }
+  ],
+  "Profiler": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Profiler"
+   }
+  ],
+  "Prototyping": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Prototyping"
+   }
+  ],
+  "Python": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Python"
+   }
+  ],
+  "Quality gates": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quality gates"
+   }
+  ],
+  "Quality standards administration": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quality standards administration"
+   }
+  ],
+  "Quality standards and new code": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Quality standards and new code"
+   }
+  ],
+  "RAISE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RAISE"
+   }
+  ],
+  "Related pages": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Related pages"
+   }
+  ],
+  "Reliability": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reliability"
+   }
+  ],
+  "Requirements": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Requirements"
+   }
+  ],
+  "Resume": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Resume"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "SAFe": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SAFe"
+   }
+  ],
+  "SELECT…ENDSELECT": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SELECT…ENDSELECT"
+   }
+  ],
+  "SIZE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SIZE"
+   }
+  ],
+  "SQuORE": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SQuORE"
+   }
+  ],
+  "STOP": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STOP"
+   }
+  ],
+  "Scheduling": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scheduling"
+   }
+  ],
+  "Scrum": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scrum"
+   }
+  ],
+  "Security": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security"
+   }
+  ],
+  "Security review": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security review"
+   }
+  ],
+  "Server installation and setup": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Server installation and setup"
+   }
+  ],
+  "Server update and maintenance": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Server update and maintenance"
+   }
+  ],
+  "Severity": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Severity"
+   }
+  ],
+  "Severity at the software quality level": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Severity at the software quality level"
+   }
+  ],
+  "Size": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Size"
+   }
+  ],
+  "Skip to content": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to content"
+   }
+  ],
+  "Sonar": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sonar"
+   }
+  ],
+  "Sonar Community": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sonar Community"
+   }
+  ],
+  "SonarQube Cloud": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SonarQube Cloud"
+   }
+  ],
+  "SonarQube Community Build": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SonarQube Community Build"
+   }
+  ],
+  "SonarQube Development Tools": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SonarQube Development Tools"
+   }
+  ],
+  "Sourcetrail": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sourcetrail"
+   }
+  ],
+  "Spiral": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Spiral"
+   }
+  ],
+  "Stand-up": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stand-up"
+   }
+  ],
+  "Start Free": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Start Free"
+   }
+  ],
+  "Stop": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stop"
+   }
+  ],
+  "TIMES": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TIMES"
+   }
+  ],
+  "TRY": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "TRY"
+   }
+  ],
+  "Tcov": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tcov"
+   }
+  ],
+  "Technical debt": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Technical debt"
+   }
+  ],
+  "Testing": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing"
+   }
+  ],
+  "The main PL/SQL anonymous block": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The main PL/SQL anonymous block"
+   }
+  ],
+  "Throw": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Throw"
+   }
+  ],
+  "Tools": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tools"
+   }
+  ],
+  "Try": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Try"
+   }
+  ],
+  "Try out SonarQube Server": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Try out SonarQube Server"
+   }
+  ],
+  "UNTIL": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "UNTIL"
+   }
+  ],
+  "USE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USE"
+   }
+  ],
+  "Understand": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Understand"
+   }
+  ],
+  "Understanding SonarQube key metrics": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Understanding SonarQube key metrics"
+   }
+  ],
+  "Understanding measures and metrics": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Understanding measures and metrics"
+   }
+  ],
+  "Understanding quality gates": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Understanding quality gates"
+   }
+  ],
+  "User guide": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User guide"
+   }
+  ],
+  "User guide Connected mode": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "User guide Connected mode"
+   }
+  ],
+  "V model": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "V model"
+   }
+  ],
+  "VARYING": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VARYING"
+   }
+  ],
+  "VB.NET": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VB.NET"
+   }
+  ],
+  "Viewing reports": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Viewing reports"
+   }
+  ],
+  "WHEN": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WHEN"
+   }
+  ],
+  "WHILE": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WHILE"
+   }
+  ],
+  "WHILELOOP": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "WHILELOOP"
+   }
+  ],
+  "Waterfall": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Waterfall"
+   }
+  ],
+  "Web API": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Web API"
+   }
+  ],
+  "While": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "While"
+   }
+  ],
+  "a method or constructor declaration": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "a method or constructor declaration"
+   }
+  ],
+  "accessors": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "accessors"
+   }
+  ],
+  "basic LOOP": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "basic LOOP"
+   }
+  ],
+  "case": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "case"
+   }
+  ],
+  "category": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Category:Software_metrics",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "category"
+   }
+  ],
+  "computer science": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "computer science"
+   }
+  ],
+  "conditional expressions": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "conditional expressions"
+   }
+  ],
+  "constructors": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "constructors"
+   }
+  ],
+  "cursor FOR LOOP": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cursor FOR LOOP"
+   }
+  ],
+  "debugging": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "debugging"
+   }
+  ],
+  "deprecated": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "deprecated"
+   }
+  ],
+  "development": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "development"
+   }
+  ],
+  "development estimation software": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "development estimation software"
+   }
+  ],
+  "exception handler": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "exception handler"
+   }
+  ],
+  "for": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "for"
+   }
+  ],
+  "if": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "if"
+   }
+  ],
+  "if statement or collection": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "if statement or collection"
+   }
+  ],
+  "if-null assignments": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "if-null assignments"
+   }
+  ],
+  "llms.txt": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "llms.txt"
+   }
+  ],
+  "loop": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "loop"
+   }
+  ],
+  "methods": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "methods"
+   }
+  ],
+  "null-aware operators": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "null-aware operators"
+   }
+  ],
+  "performance optimization": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "performance optimization"
+   }
+  ],
+  "product starting in Enterprise": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "product starting in Enterprise"
+   }
+  ],
+  "propagating cascades": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "propagating cascades"
+   }
+  ],
+  "quantitative measurements": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "quantitative measurements"
+   }
+  ],
+  "software engineering": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software engineering"
+   }
+  ],
+  "software system": [
+   {
+    "source": "https://en.wikipedia.org/wiki/Software_metric",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "software system"
+   }
+  ],
+  "technical debt": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "technical debt"
+   }
+  ],
+  "top-level function expressions": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "top-level function expressions"
+   }
+  ],
+  "top-level functions": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "top-level functions"
+   }
+  ],
+  "while": [
+   {
+    "source": "https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition",
+    "via": "authority-finds.py (software-metric.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "while"
+   }
+  ]
+ }
+}

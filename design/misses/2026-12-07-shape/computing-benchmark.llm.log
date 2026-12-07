@@ -1,0 +1,143 @@
+--- gemini call, 15s, exit 0, prompt 1588 chars, stdout 4541 chars
+enchmarking tool for tracking performance regressions in CI."},
+  {"guess": "Blog", "member": false, "name": "Blog", "tier": "off-by-one", "why": "Website navigation text rather than a computing benchmark."},
+  {"guess": "Branches", "member": false, "name": "Branches", "tier": "off-by-one", "why": "Website navigation text rather than a computing benchmark."},
+  {"guess": "Bruno", "member": false, "name": "Bruno", "tier": "off-by-one", "why": "Bruno is an API client for exploring and testing APIs, not a benchmarking or load-testing tool."},
+  {"guess": "Build & Ship Actions CI/CD and automation", "member": false, "name": "Build & Ship Actions CI/CD and automation", "tier": "off-by-one", "why": "Website navigation text rather than a computing benchmark."},
+  {"guess": "Build Build with Copilot", "member": false, "name": "Build Build with Copilot", "tier": "off-by-one", "why": "Website navigation text rather than a computing benchmark."},
+  {"guess": "Build with Copilot", "member": false, "name": "Build with Copilot", "tier": "off-by-one", "why": "Website navigation text rather than a computing benchmark."},
+  {"guess": "Business insights", "member": false, "name": "Business insights", "tier": "off-by-one", "why": "Generic business category rather than a computing benchmark."},
+  {"guess": "Businesses By Stage Enterprises", "member": false, "name": "Businesses By Stage Enterprises", "tier": "off-by-one", "why": "Website navigation text rather than a computing benchmark."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1681 chars, stdout 4424 chars
+"Product feature label, not a computing benchmark."},
+  {"guess": "Dashboard Templates", "member": false, "name": "Dashboard Templates", "tier": "heisenbug", "why": "Monitoring product feature, not a computing benchmark."},
+  {"guess": "Dashboards & Visualization", "member": false, "name": "Dashboards & Visualization", "tier": "heisenbug", "why": "Monitoring product category, not a computing benchmark."},
+  {"guess": "Database Observability", "member": false, "name": "Database Observability", "tier": "heisenbug", "why": "Monitoring product category, not a computing benchmark."},
+  {"guess": "Datadog vs. Grafana Cloud", "member": false, "name": "Datadog vs. Grafana Cloud", "tier": "heisenbug", "why": "Product comparison page title, not a computing benchmark."},
+  {"guess": "DeepfakeHTTP", "member": false, "name": "DeepfakeHTTP", "tier": "heisenbug", "why": "Mock HTTP server tool for testing, not a benchmarking or load-testing tool."},
+  {"guess": "Developer articles", "member": false, "name": "Developer articles", "tier": "heisenbug", "why": "Website navigation label, not a computing benchmark."},
+  {"guess": "Developers Learn Documentation", "member": false, "name": "Developers Learn Documentation", "tier": "heisenbug", "why": "Website navigation label, not a computing benchmark."},
+  {"guess": "Digital Experience Monitoring", "member": false, "name": "Digital Experience Monitoring", "tier": "heisenbug", "why": "Monitoring product category, not a computing benchmark."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1613 chars, stdout 4294 chars
+ed Amplify", "member": false, "name": "GetPageSpeed Amplify", "tier": "heisenbug", "why": "A server monitoring tool rather than a benchmark or load-testing tool."},
+  {"guess": "GitHub Advanced Security Enterprise-grade code security", "member": false, "name": "GitHub Advanced Security Enterprise-grade code security", "tier": "heisenbug", "why": "Product marketing text for a security suite, not a benchmark."},
+  {"guess": "GitHub Repository hosting", "member": false, "name": "GitHub Repository hosting", "tier": "heisenbug", "why": "A product feature description, not a benchmark."},
+  {"guess": "GitHub Sponsors", "member": false, "name": "GitHub Sponsors", "tier": "heisenbug", "why": "A funding program, not a benchmark."},
+  {"guess": "GitHub Status", "member": false, "name": "GitHub Status", "tier": "heisenbug", "why": "A service status page, not a benchmark."},
+  {"guess": "Government", "member": false, "name": "Government", "tier": "heisenbug", "why": "An industry vertical label, not a benchmark."},
+  {"guess": "Grafana Cloud Status", "member": false, "name": "Grafana Cloud Status", "tier": "heisenbug", "why": "A service status page, not a benchmark."},
+  {"guess": "Grafana Cloud k6", "member": true, "name": "Grafana Cloud k6", "tier": "race", "why": "Grafana's managed cloud load-testing service based on k6."},
+  {"guess": "HTTPie", "member": false, "name": "HTTPie", "tier": "heisenbug", "why": "An HTTP client and API testing tool, not a benchmark or load-testing tool."}
+]
+
+
+--- gemini call, 11s, exit 0, prompt 1543 chars, stdout 4218 chars
+ for evaluating LLM inference performance."},
+  {"guess": "LangSmith vs. Grafana Cloud", "member": false, "name": "LangSmith vs. Grafana Cloud", "tier": "heisenbug", "why": "A comparison page title, not a benchmark."},
+  {"guess": "Langfuse vs. Grafana Cloud", "member": false, "name": "Langfuse vs. Grafana Cloud", "tier": "heisenbug", "why": "A comparison page title, not a benchmark."},
+  {"guess": "Legal & Security", "member": false, "name": "Legal & Security", "tier": "heisenbug", "why": "A website footer or navigation label, not a benchmark."},
+  {"guess": "Load testing tools", "member": false, "name": "Load testing tools", "tier": "heisenbug", "why": "A generic category phrase rather than a named tool or benchmark."},
+  {"guess": "MIT license", "member": false, "name": "MIT license", "tier": "heisenbug", "why": "A software license, not a benchmark."},
+  {"guess": "Manage cookies", "member": false, "name": "Manage cookies", "tier": "heisenbug", "why": "A website cookie-consent label, not a benchmark."},
+  {"guess": "Manufacturing", "member": false, "name": "Manufacturing", "tier": "heisenbug", "why": "A generic industry label, not a benchmark."},
+  {"guess": "Migrate to OpenTelemetry", "member": false, "name": "Migrate to OpenTelemetry", "tier": "heisenbug", "why": "A documentation or navigation link, not a benchmark."},
+  {"guess": "NBomber", "member": true, "name": "NBomber", "tier": "heisenbug", "why": "NBomber is an open-source load-testing framework for .NET."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1472 chars, stdout 3890 chars
+", "why": "A generic website navigation label, not a benchmark."},
+  {"guess": "Privacy", "member": false, "name": "Privacy", "tier": "", "why": "A generic website navigation label, not a benchmark."},
+  {"guess": "Projects", "member": false, "name": "Projects", "tier": "", "why": "A generic UI label, not a benchmark."},
+  {"guess": "Proxyman", "member": false, "name": "Proxyman", "tier": "", "why": "Proxyman is an HTTP debugging proxy, not a benchmark or load-testing tool."},
+  {"guess": "Pull requests 9", "member": false, "name": "Pull requests 9", "tier": "", "why": "GitHub UI text, not a benchmark."},
+  {"guess": "README", "member": false, "name": "README", "tier": "", "why": "A documentation filename, not a benchmark."},
+  {"guess": "README.md", "member": false, "name": "README.md", "tier": "", "why": "A documentation filename, not a benchmark."},
+  {"guess": "Rally", "member": true, "name": "Rally", "tier": "heisenbug", "why": "Rally (esrally) is the official benchmarking framework for Elasticsearch and OpenSearch."},
+  {"guess": "RapidAPI", "member": false, "name": "RapidAPI", "tier": "", "why": "RapidAPI is an API marketplace and development platform, not a benchmark."},
+  {"guess": "Readme", "member": false, "name": "Readme", "tier": "", "why": "A documentation filename, not a benchmark."},
+  {"guess": "RedLine13", "member": true, "name": "RedLine13", "tier": "heisenbug", "why": "RedLine13 is a cloud-based load-testing platform for running performance tests."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1626 chars, stdout 4184 chars
+"tier": "", "why": "Web accessibility link, not a benchmark or load-testing tool."},
+  {"guess": "Small and medium teams", "member": false, "name": "Small and medium teams", "tier": "", "why": "Website audience or pricing segment, not a benchmark."},
+  {"guess": "Software performance testing", "member": false, "name": "Software performance testing", "tier": "", "why": "General testing discipline, not a named benchmark or tool."},
+  {"guess": "Splunk vs. Grafana Cloud", "member": false, "name": "Splunk vs. Grafana Cloud", "tier": "", "why": "Product comparison heading, not a benchmark or load-testing tool."},
+  {"guess": "Star 3.8k", "member": false, "name": "Star 3.8k", "tier": "", "why": "GitHub star count UI text, not a benchmark."},
+  {"guess": "Star 87", "member": false, "name": "Star 87", "tier": "", "why": "GitHub star count UI text, not a benchmark."},
+  {"guess": "Startups", "member": false, "name": "Startups", "tier": "", "why": "Website navigation or audience label, not a benchmark."},
+  {"guess": "Status", "member": false, "name": "Status", "tier": "", "why": "UI or navigation label, not a named benchmark."},
+  {"guess": "Support Customer support", "member": false, "name": "Support Customer support", "tier": "", "why": "Website navigation text, not a benchmark or load-testing tool."},
+  {"guess": "Synthetic Monitoring", "member": false, "name": "Synthetic Monitoring", "tier": "", "why": "Monitoring practice/category, not a named benchmark or load-testing tool."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1592 chars, stdout 4260 chars
+g benchmark."},
+  {"guess": "Whisper", "member": false, "name": "Whisper", "tier": "off-by-one", "why": "An automatic speech recognition model, not a benchmark."},
+  {"guess": "Why GitHub", "member": false, "name": "Why GitHub", "tier": "off-by-one", "why": "A marketing page title, not a computing benchmark."},
+  {"guess": "Yaak", "member": false, "name": "Yaak", "tier": "off-by-one", "why": "A desktop API client, not a benchmark or load-testing tool."},
+  {"guess": "adding citations to reliable sources", "member": false, "name": "adding citations to reliable sources", "tier": "off-by-one", "why": "A descriptive phrase, not a named benchmark."},
+  {"guess": "algorithms", "member": false, "name": "algorithms", "tier": "off-by-one", "why": "A generic computing noun, not a named benchmark."},
+  {"guess": "andriisoldatenko", "member": false, "name": "andriisoldatenko", "tier": "off-by-one", "why": "A GitHub username, not a computing benchmark."},
+  {"guess": "architectures", "member": false, "name": "architectures", "tier": "off-by-one", "why": "A generic computing noun, not a named benchmark."},
+  {"guess": "awesome-http-benchmark", "member": false, "name": "awesome-http-benchmark", "tier": "off-by-one", "why": "A curated list of benchmarking tools, not a benchmark itself."},
+  {"guess": "awesome-performance-testing", "member": false, "name": "awesome-performance-testing", "tier": "off-by-one", "why": "A curated list of performance testing resources, not a benchmark itself."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1522 chars, stdout 3888 chars
+ "member": false, "name": "data block", "tier": null, "why": "A unit of data storage, not a benchmark."},
+  {"guess": "database management systems", "member": false, "name": "database management systems", "tier": null, "why": "A category of software, not a benchmark."},
+  {"guess": "deep learning", "member": false, "name": "deep learning", "tier": null, "why": "A machine learning subfield, not a benchmark."},
+  {"guess": "disaster recovery", "member": false, "name": "disaster recovery", "tier": null, "why": "An IT resilience practice, not a benchmark."},
+  {"guess": "embedded systems", "member": false, "name": "embedded systems", "tier": null, "why": "A category of computer systems, not a benchmark."},
+  {"guess": "exporting", "member": false, "name": "exporting", "tier": null, "why": "A general action, not a benchmark."},
+  {"guess": "floating point", "member": false, "name": "floating point", "tier": null, "why": "A numerical representation, not a benchmark."},
+  {"guess": "floating point operation", "member": false, "name": "floating point operation", "tier": null, "why": "A basic arithmetic operation, not a named benchmark."},
+  {"guess": "get proportion of each operation", "member": false, "name": "get proportion of each operation", "tier": null, "why": "A descriptive phrase rather than a named benchmark."},
+  {"guess": "github/ workflows", "member": false, "name": "github/ workflows", "tier": null, "why": "A directory convention for GitHub Actions, not a benchmark."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1739 chars, stdout 4475 chars
+benchmark program or tool."},
+  {"guess": "microarchitectural", "member": false, "name": "microarchitectural", "tier": "off-by-one", "why": "An adjective describing CPU design, not a benchmark."},
+  {"guess": "more citations", "member": false, "name": "more citations", "tier": "off-by-one", "why": "A wiki notice fragment, not a benchmark."},
+  {"guess": "more modern replacement", "member": false, "name": "more modern replacement", "tier": "off-by-one", "why": "A prose fragment, not a benchmark."},
+  {"guess": "newspapers", "member": false, "name": "newspapers", "tier": "off-by-one", "why": "Not a computing benchmark."},
+  {"guess": "normally abstracted from actual program", "member": false, "name": "normally abstracted from actual program", "tier": "off-by-one", "why": "A prose fragment, not a benchmark."},
+  {"guess": "nuclear weapon", "member": false, "name": "nuclear weapon", "tier": "off-by-one", "why": "Not a computing benchmark."},
+  {"guess": "open source is at the heart of everything we do", "member": false, "name": "open source is at the heart of everything we do", "tier": "off-by-one", "why": "A prose slogan, not a benchmark."},
+  {"guess": "openssl speed", "member": true, "name": "openssl speed", "tier": "race", "why": "OpenSSL's built-in benchmarking command for measuring cryptographic algorithm performance."},
+  {"guess": "partitions", "member": false, "name": "partitions", "tier": "off-by-one", "why": "A storage or mathematical concept, not a benchmark."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1464 chars, stdout 3519 chars
+ram or tool."},
+  {"guess": "software", "member": false, "name": "software", "tier": "heisenbug", "why": "A general computing term rather than a named benchmark."},
+  {"guess": "spreadsheet", "member": false, "name": "spreadsheet", "tier": "heisenbug", "why": "An application category rather than a named benchmark."},
+  {"guess": "storage devices", "member": false, "name": "storage devices", "tier": "heisenbug", "why": "A hardware category rather than a named benchmark."},
+  {"guess": "talk page", "member": false, "name": "talk page", "tier": "heisenbug", "why": "A wiki discussion page rather than a named benchmark."},
+  {"guess": "text-to-video", "member": false, "name": "text-to-video", "tier": "heisenbug", "why": "A generative AI task rather than a named benchmark."},
+  {"guess": "user's application software", "member": false, "name": "user's application software", "tier": "heisenbug", "why": "A generic phrase rather than a named benchmark."},
+  {"guess": "virtual users", "member": false, "name": "virtual users", "tier": "heisenbug", "why": "A load-testing concept rather than a named benchmark tool."},
+  {"guess": "virtualization", "member": false, "name": "virtualization", "tier": "heisenbug", "why": "A computing technology rather than a named benchmark."},
+  {"guess": "write program based on the proportion above", "member": false, "name": "write program based on the proportion above", "tier": "heisenbug", "why": "An instruction fragment rather than a named benchmark."}
+]
+
+

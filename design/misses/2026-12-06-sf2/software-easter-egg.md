@@ -1,0 +1,589 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## software-easter-egg · Name a software Easter egg
+- A Bar Song · ×1
+- AI Overviews · ×1
+- Access Software · ×1
+- Ad Manager · ×1
+- Adobe Flash · ×1
+- Adult Swim · ×1
+- Adventure Time · ×1
+- Age of Empires · ×1
+- Al Hirschfeld § Nina · ×1
+- Al Milgrom · ×1
+- Alan Eustace · ×1
+- Alan Mulally · ×1
+- AlphaGo Zero · ×1
+- Alt · ×1
+- Amiga · ×1
+- Amiga OS · ×1
+- Amit Singhal · ×1
+- Amy Hood · ×1
+- Anagram · ×1
+- Android · ×1
+- Android Auto · ×1
+- Android Beam · ×1
+- Android NDK · ×1
+- Android One · ×1
+- Android Runtime · ×1
+- Android SDK · ×1
+- Android Studio · ×1
+- Android apps · ×1
+- Andy Muschietti · ×1
+- Ann Mather · ×1
+- Anti-Aircraft II · ×1
+- Apache Beam · ×1
+- App Engine · ×1
+- App Inventor · ×1
+- App Maker · ×1
+- Apple Macintosh · ×1
+- Apple TV+ · ×1
+- Apps Script · ×1
+- Arcane · ×1
+- Ardian Syaf · ×1
+- Area 120 · ×1
+- Arts & Culture · ×1
+- Asemic writing · ×1
+- Asia Israel · ×1
+- Atari · ×1
+- Atari 2600 · ×1
+- Atlantic Ocean · ×1
+- Audio · ×1
+- Authors Guild · ×1
+- Azure Kinect · ×1
+- B52/Rock Lobster · ×1
+- Backmasking list · ×1
+- Bang Bang · ×1
+- Batgirl · ×1
+- Beauty YouTuber · ×1
+- Berkeley Unix · ×1
+- Bible code · ×1
+- Bill Gates · ×1
+- Black Mirror · ×1
+- Blink · ×1
+- Blog Search · ×1
+- Blu-ray Discs · ×1
+- Blue Prince · ×1
+- Bob Harras · ×1
+- Booting process · ×1
+- Brad Silverberg · ×1
+- Brad Smith · ×1
+- Brecon Beacons · ×1
+- Brian Orr · ×1
+- Browser Sync · ×1
+- Bucky Barnes · ×1
+- Building Maker · ×1
+- Business Groups · ×1
+- Calamity Jen · ×1
+- Captain America · ×1
+- Cartoon Network · ×1
+- Champagne · ×1
+- Channel 9 · ×1
+- Channel Z · ×1
+- Charles Scharf · ×1
+- Chart API · ×1
+- Chelsea Market · ×1
+- Chip Fun · ×1
+- Christmas week · ×1
+- Chrome Apps · ×1
+- Chrome Frame · ×1
+- Chrome Zone · ×1
+- Chromium Blink · ×1
+- Cinnamon Bun · ×1
+- Closure Tools · ×1
+- Cloud Connect · ×1
+- Cloud Dataflow · ×1
+- Cloud Datastore · ×1
+- Cloud Messaging · ×1
+- Cloud Platform · ×1
+- Cloud Print · ×1
+- Cloud Search · ×1
+- Cloud Shell · ×1
+- Cloud Storage · ×1
+- Clustering illusion · ×1
+- Code Jam · ×1
+- Code Search · ×1
+- Color Computer 3 · ×1
+- Colossal Cave Adventure · ×1
+- Comedy Week · ×1
+- Comic Sans · ×1
+- Commodore Amiga 1000 · ×1
+- Commodore PET · ×1
+- Compute Engine · ×1
+- Confessions II · ×1
+- Contact Lens · ×1
+- Content ID · ×1
+- Contra · ×1
+- Corporate VPs · ×1
+- Creator Awards · ×1
+- Crisis Response · ×1
+- Cryptic crossword · ×1
+- César Cernuda · ×1
+- DVDs · ×1
+- Data Commons · ×1
+- Data Protocol · ×1
+- Data Studio · ×1
+- Data breach · ×1
+- Data centers · ×1
+- Dataset Search · ×1
+- David Cheriton · ×1
+- David Drummond · ×1
+- Day of the Tentacle · ×1
+- Debian · ×1
+- Defying Gravity · ×1
+- Developer Day · ×1
+- Developers Live · ×1
+- Digital Garage · ×1
+- Dinner for One · ×1
+- Disney Channel · ×1
+- Docs Editors · ×1
+- Doctor Who · ×1
+- Doge meme · ×1
+- Don't be evil · ×1
+- Doom · ×1
+- Double Fine · ×1
+- Douglas Adams · ×1
+- Douglas W. Jones · ×1
+- Dua Lipa · ×1
+- Dynamics 365 · ×1
+- Earth Day · ×1
+- Easter Eggs · ×1
+- Easter egg · ×1
+- Easter eggs · ×1
+- Ed Fries · ×1
+- Eid al-Fitr · ×1
+- Elmer Fudd · ×1
+- Emma Walmsley · ×1
+- Employee groups · ×1
+- Eric Schmidt · ×1
+- Ernest Cline · ×1
+- Ethan Van Sciver · ×1
+- European Union · ×1
+- FASA Studio · ×1
+- Fairchild Channel F · ×1
+- Family Link · ×1
+- Fast Flip · ×1
+- Fast Pair · ×1
+- Fi Wireless · ×1
+- Field v. Google · ×1
+- File System · ×1
+- Find Hub · ×1
+- Firebase Studio · ×1
+- First Look · ×1
+- Flappy Bird · ×1
+- Flu Trends · ×1
+- Fnord · ×1
+- Fort Augustus · ×1
+- Founders' Award · ×1
+- Frank v. Gaos · ×1
+- Free Zone · ×1
+- Friend Connect · ×1
+- Fusion Tables · ×1
+- Gemini Notebook · ×1
+- Gemini Robotics · ×1
+- Gesture Search · ×1
+- Glass OS · ×1
+- Go devices · ×1
+- Google Chrome · ×1
+- Google Currents · ×1
+- Google Doodle · ×1
+- Google Earth · ×1
+- Google Feud · ×1
+- Google Glass · ×1
+- Google Hacks · ×1
+- Google Local · ×1
+- Google Maps · ×1
+- Google Me · ×1
+- Google Moon · ×1
+- Google Now · ×1
+- Google Search · ×1
+- Google Sheets · ×1
+- Google TV · ×1
+- Google bombing · ×1
+- Google effect · ×1
+- Google hacking · ×1
+- Google logo · ×1
+- Google tax · ×1
+- Googlebook OS · ×1
+- Grace Hopper · ×1
+- Gradius · ×1
+- Groom Lake · ×1
+- Groove Networks · ×1
+- HSL and HSV · ×1
+- HTML video · ×1
+- Hacker News · ×1
+- Hal Varian · ×1
+- Han Solo · ×1
+- Harlem Shake · ×1
+- Harry Potter · ×1
+- Harry Shum · ×1
+- Hash Code · ×1
+- Havok Group · ×1
+- Hebrew alphabet · ×1
+- Hidden messages · ×1
+- Hidden text · ×1
+- Hidden track · ×1
+- History Gmail · ×1
+- History Outline · ×1
+- Hugh Johnston · ×1
+- I'm a PC · ×1
+- I'm a teapot · ×1
+- I'm feeling · ×1
+- ITA Software · ×1
+- Image Labeler · ×1
+- Image Swirl · ×1
+- In the Plex · ×1
+- Inbox by Gmail · ×1
+- Input Tools · ×1
+- Inside Out 2 · ×1
+- Internet meme · ×1
+- Internet portal · ×1
+- Invite Media · ×1
+- Jack Larson · ×1
+- James Berardinelli · ×1
+- Jamie Zawinski · ×1
+- Japanese Input · ×1
+- Java applet · ×1
+- Jedi Blue · ×1
+- Jeff Dean · ×1
+- Jelly Bean · ×1
+- Jetpack Compose · ×1
+- Joe Belfiore · ×1
+- Joffe v. Google · ×1
+- John Doerr · ×1
+- John W. Stanton · ×1
+- Joko Widodo · ×1
+- Jon Burton · ×1
+- Judy Garland · ×1
+- June Bug · ×1
+- Kathleen Hogan · ×1
+- Kazuhisa Hashimoto · ×1
+- Kee Games · ×1
+- Ken Perlin · ×1
+- Kevin Scott · ×1
+- Knowledge Graph · ×1
+- Komaram Bheem · ×1
+- Krishna Bharat · ×1
+- Kyle Gordon · ×1
+- LGBT pride · ×1
+- Laptop Go · ×1
+- Larry Page · ×1
+- Learn Channel 9 · ×1
+- Lego minifigure · ×1
+- Liquid Galaxy · ×1
+- Lists portal · ×1
+- Live Transcribe · ×1
+- Living Stories · ×1
+- Loch Ness · ×1
+- Loo-Kee · ×1
+- Lorem ipsum · ×1
+- Los Angeles · ×1
+- Lunar New Year · ×1
+- Lunar X Prize · ×1
+- MS-DOS Prompt · ×1
+- Mac App Store · ×1
+- Made with Code · ×1
+- Magic 8 Ball · ×1
+- Magic string · ×1
+- Main · ×1
+- Mandelbrot set · ×1
+- Maniac Mansion · ×1
+- Map Maker · ×1
+- Maps Navigation · ×1
+- Maps pin · ×1
+- Mariah Carey · ×1
+- Mark Mason · ×1
+- Marvel Comics · ×1
+- Mashup Editor · ×1
+- Master Chief · ×1
+- Master Sword · ×1
+- Material Design · ×1
+- Material You · ×1
+- Matt Cutts · ×1
+- Matt Nathanson · ×1
+- Matthew Perry · ×1
+- Mayfield Mall · ×1
+- Me at the zoo · ×1
+- Memento · ×1
+- Memorial Day · ×1
+- Mexico City · ×1
+- Michael Scott · ×1
+- Microsoft 365 · ×1
+- Microsoft Bob · ×1
+- Microsoft Edge · ×1
+- Microsoft Excel · ×1
+- Microsoft Excel 95 · ×1
+- Microsoft India · ×1
+- Microsoft Japan · ×1
+- Microsoft Office · ×1
+- Microsoft Word · ×1
+- Mobile Services · ×1
+- Mojang Studios · ×1
+- Monty Python · ×1
+- Moon · ×1
+- Moon landings · ×1
+- Ms. Pac-Man · ×1
+- Music Awards · ×1
+- My Tracks · ×1
+- NET Foundation · ×1
+- Native Client · ×1
+- Neal Mohan · ×1
+- Nearby Share · ×1
+- Neko Atsume · ×1
+- Netflix · ×1
+- Netscape Navigator · ×1
+- Neural networks · ×1
+- New Jersey · ×1
+- New X-Men · ×1
+- New York City · ×1
+- News & Weather · ×1
+- News Archive · ×1
+- News Lab · ×1
+- Ngram Viewer · ×1
+- Nik Software · ×1
+- Ninja Theory · ×1
+- Nintendo Switch · ×1
+- No Hay Problema · ×1
+- North America · ×1
+- Numeric · ×1
+- Nyan Cat · ×1
+- OS X Mountain Lion · ×1
+- Ode to Joy · ×1
+- Olivia Rodrigo · ×1
+- Omid Kordestani · ×1
+- One Pass · ×1
+- Open Sans · ×1
+- OpenVMS · ×1
+- Opinion Rewards · ×1
+- Optical Illusion · ×1
+- Other · ×1
+- Page Creator · ×1
+- PageRank matrix · ×1
+- Pando Networks · ×1
+- Pattern recognition · ×1
+- Paul Allen · ×1
+- Paul Otellini · ×1
+- Pay Send · ×1
+- Penny Pritzker · ×1
+- People Cards · ×1
+- Perfect 10 · ×1
+- Person Finder · ×1
+- Phil Spencer · ×1
+- Phones One · ×1
+- Pig Latin · ×1
+- Pink Martini · ×1
+- Pixel Camera · ×1
+- Pixelbook Go · ×1
+- Platform 37 · ×1
+- Play Books · ×1
+- Play Edition · ×1
+- PlayStation 4 · ×1
+- Popular culture · ×1
+- Power Fx · ×1
+- Power Platform · ×1
+- President of Indonesia · ×1
+- Press Play · ×1
+- Privacy Sandbox · ×1
+- Product Sans · ×1
+- Project Ara · ×1
+- Project Iris · ×1
+- Project Nimbus · ×1
+- Project Shield · ×1
+- Project Sunroof · ×1
+- Project Zero · ×1
+- Proxima Nova · ×1
+- Public Alerts · ×1
+- Public DNS · ×1
+- Pyra Labs · ×1
+- Python · ×1
+- Queen Cake · ×1
+- Quest Visual · ×1
+- Question Hub · ×1
+- Quick Share · ×1
+- Quran code · ×1
+- Radio Shack · ×1
+- Rainbow flag · ×1
+- Rajen Sheth · ×1
+- Ram Shriram · ×1
+- Rat Czar · ×1
+- Ray Kurzweil · ×1
+- Read Along · ×1
+- Ready Player One · ×1
+- Recovery mode · ×1
+- Red Velvet Cake · ×1
+- Regular Show · ×1
+- Reid Hoffman · ×1
+- Remote Desktop · ×1
+- Reset · ×1
+- Retail stores · ×1
+- Reunion · ×1
+- Reverse speech · ×1
+- Rewind 2018 · ×1
+- Richard Rashid · ×1
+- Rick Osterloh · ×1
+- Rick and Morty · ×1
+- Roger Ebert · ×1
+- Royal Carriage · ×1
+- Russian · ×1
+- Ruth Porat · ×1
+- SIM cards · ×1
+- Sacred geometry · ×1
+- Safe Browsing · ×1
+- Salar Kamangar · ×1
+- Sandi Peterson · ×1
+- Sanjay Ghemawat · ×1
+- Santa Tracker · ×1
+- Sasha Colby · ×1
+- Satya Nadella · ×1
+- ScanJet 5p · ×1
+- Science Fair · ×1
+- Scott Guthrie · ×1
+- Scroogled · ×1
+- Search AI Mode · ×1
+- Search Console · ×1
+- Sega Genesis · ×1
+- Sergey Brin · ×1
+- She-Ra · ×1
+- Sidewalk Labs · ×1
+- Skype unit · ×1
+- Snake game · ×1
+- Snow Cone · ×1
+- Social impact · ×1
+- Solve for X · ×1
+- Sonic 3D Blast · ×1
+- Sound Amplifier · ×1
+- South America · ×1
+- Space Lab · ×1
+- Spanish flag · ×1
+- Spy Hunter · ×1
+- Stadia games · ×1
+- Stan LePard · ×1
+- Stanford AI Lab · ×1
+- Star Fox · ×1
+- Star Trek · ×1
+- Star Wars · ×1
+- Star Wars Day · ×1
+- Starship 1 · ×1
+- Stephen King · ×1
+- Steve Ballmer · ×1
+- Steve Jobs · ×1
+- Stranger Things · ×1
+- Street Fighter · ×1
+- Street View · ×1
+- Subliminal message · ×1
+- Summer of Code · ×1
+- Sun Valley · ×1
+- Sundar Pichai · ×1
+- Sunrise Atelier · ×1
+- Super Bowl · ×1
+- Superman theme · ×1
+- Surface Duo · ×1
+- Susan Wojcicki · ×1
+- TV devices · ×1
+- Tablets 7 · ×1
+- Tablets C · ×1
+- Takeshi Numoto · ×1
+- Taylor Swift · ×1
+- Tellme Networks · ×1
+- Teri List · ×1
+- The Batman · ×1
+- The Best · ×1
+- The Creepy Line · ×1
+- The Easter Egg Archive · ×1
+- The IT Crowd · ×1
+- The Internship · ×1
+- The MANIAC · ×1
+- The Mary Sue · ×1
+- The Office · ×1
+- The Prisoner · ×1
+- The Shire · ×1
+- The Simpsons · ×1
+- The Smiths · ×1
+- Tilt Brush · ×1
+- Time magazine · ×1
+- TimeSplitters 2 · ×1
+- Times New Roman · ×1
+- Timnit Gebru · ×1
+- Titan Aerospace · ×1
+- Too Many Cooks · ×1
+- Toontastic 3D · ×1
+- Trade unions · ×1
+- Traveller's Tales · ×1
+- Trebuchet MS · ×1
+- Trojan horse · ×1
+- Trusted Computing Base · ×1
+- Trustworthy Computing · ×1
+- Typhoon Studios · ×1
+- URL Shortener · ×1
+- UTM parameters · ×1
+- Ultra HDR · ×1
+- Unconscious mind · ×1
+- Undead Labs · ×1
+- Undocumented feature · ×1
+- United Kingdom · ×1
+- United States · ×1
+- Universe X · ×1
+- Unix · ×1
+- Urban Engines · ×1
+- Urquhart Castle · ×1
+- Urs Hölzle · ×1
+- Utah teapot · ×1
+- Valentine's Day · ×1
+- Velma Dinkley · ×1
+- Video games portal · ×1
+- Viking Row · ×1
+- Vint Cerf · ×1
+- Visual · ×1
+- Visual Basic · ×1
+- Visual J# · ×1
+- Visual J++ · ×1
+- Visual Studio · ×1
+- Visual cryptography · ×1
+- Voice Access · ×1
+- Voice Search · ×1
+- Warner Communications · ×1
+- Warren Robinett · ×1
+- Watches Watch · ×1
+- Web Accelerator · ×1
+- Web Albums · ×1
+- Web Designer · ×1
+- Web Light · ×1
+- Web Server · ×1
+- Web Store · ×1
+- Web Toolkit · ×1
+- Web properties · ×1
+- WebTV Networks · ×1
+- Webdriver Torso · ×1
+- Wilbur Scoville · ×1
+- Windows 1.0 · ×1
+- Windows 10 · ×1
+- Windows 3.0 · ×1
+- Windows 3.1 · ×1
+- Windows 95 · ×1
+- Windows 98 · ×1
+- Windows Phone · ×1
+- Windows Vista · ×1
+- Windows XP · ×1
+- Windsor Castle · ×1
+- Word Lens · ×1
+- X-Men Gold · ×1
+- X-wing fighter · ×1
+- Xandr AppNexus · ×1
+- Xbox One · ×1
+- Xbox One S · ×1
+- Xbox One X · ×1
+- Xbox dashboard · ×1
+- Year in Search · ×1
+- YouTube Kids · ×1
+- YouTube Poop · ×1
+- YouTube Space · ×1
+- YouTube TV · ×1
+- YouTube Theater · ×1
+- YouTuber list · ×1
+- ZeniMax Media · ×1
+- hidden Mickey · ×1
+- palmtop PC · ×1
+- the B-52's · ×1
+- the Force · ×1
+- the Terminator · ×1
+- two "G"s · ×1

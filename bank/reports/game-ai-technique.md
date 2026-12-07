@@ -157,3 +157,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/game-ai-technique.md: 0.
 - Left for you in the Inbox: 22 (21 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:13 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): deep reinforcement learning, AlphaStar league training, OpenAI Gym, Context steering, Detour Crowd, Evaluation function, General game playing, Hierarchical finite-state machine, Procedural Reasoning System, Rule-based system, Velocity obstacles.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/game-ai-technique.md: 19.
+- Left for you in the Inbox: 23 (22 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:04 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (13): ACT-R, Actor-critic algorithm, Rubber banding, Flow Field Tiles, Dual-Utility Reasoning, A* with Goal Bounding, Anticipatory Collision Avoidance, Hierarchical Portfolio Search, Hierarchical pathfinding, Production systems, ORCA (RVO), StateTree, Subgoal Graphs for Fast Optimal Pathfinding.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/game-ai-technique.md: 41.
+- Left for you in the Inbox: 34 (33 unsure, 1 titles to name, 0 clash with a tiered name).

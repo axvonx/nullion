@@ -38,6 +38,8 @@ id: debugger · domain: languages-tools · status: approved
 - KGDB | kernel gdb (auto)
 - gdbgui (auto)
 - Lauterbach TRACE32 | TRACE32 (auto)
+- DDT | Dynamic Debugging Technique (auto)
+- Debugging Tools for Windows (auto)
 
 ## Race condition
 - KDbg (auto)
@@ -48,6 +50,10 @@ id: debugger · domain: languages-tools · status: approved
 - VOGL (auto)
 - gdlv (auto)
 - BugStalker (auto)
+- CodeXL (auto)
+- radare2 (auto)
+- Mono Debugger | Mono (auto)
+- Time Travel Debugging (TTD) | time travel debugger (auto)
 
 ## Heisenbug
 - ugdb (auto)
@@ -89,7 +95,7 @@ id: debugger · domain: languages-tools · status: approved
 - Arm DDT | Allinea DDT (auto)
 - mdb | Modular Debugger (auto)
 - Pernosco (auto)
-- UndoDB (auto)
+- UndoDB | Undo LiveRecorder (auto)
 - kdb (auto)
 - KD (auto)
 - Ozone (auto)
@@ -97,7 +103,17 @@ id: debugger · domain: languages-tools · status: approved
 - dbx | Dbx (debugger) (auto)
 - Venkman (auto)
 - Omniscient Debugger (auto)
+- ODT | On-line Debugging Tool (auto)
+- CA/EZTEST (auto)
 
 ## Bit Flip
 - acid
   note: Acid, Phil Winterbottom's debugger for Plan 9 from Bell Labs, is itself a programming language: users debug by writing programs in the Acid language, and the stack traces and breakpoints are library functions written in Acid.
+
+## Inbox
+- Simics (suggested: race)
+- IKARUS (suggested: heisenbug)
+- ARM Development Studio 5 (suggested: leak)
+- Java Platform Debugger Architecture (suggested: leak)
+- Nexus (suggested: heisenbug)
+- OLIVER (suggested: heisenbug)

@@ -1,0 +1,221 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## data-structure · Name a data structure
+- 10.18434/T4/1422485 · ×1
+- A Glossary of Computer Oriented Abbreviations and Acronyms · ×1
+- Ackerman's function · ×1
+- Ackermann's function · ×1
+- Ackermann-Peter function · ×1
+- Algorithmic Techniques · ×1
+- Algorithms and Data Structures · ×1
+- Alpha Skip Search algorithm · ×1
+- American flag sort · ×1
+- Amortized data structures · ×1
+- Apostolico-Crochemore · ×1
+- Apostolico-Giancarlo algorithm · ×1
+- Baum Welch algorithm · ×1
+- Beginning · ×1
+- Bellman-Ford algorithm · ×1
+- Binomial · ×1
+- Bond Sequential Search · ×1
+- Boruvka's algorithm · ×1
+- Boyer-Moore-Horspool · ×1
+- Bresenham's algorithm · ×1
+- British Museum algorithm · ×1
+- British Museum technique · ×1
+- Burrows-Wheeler transform · ×1
+- Byzantine Agreement Problem · ×1
+- Byzantine generals · ×1
+- Byzantine generals problem · ×1
+- COrdinate Rotation DIgital Computer · ×1
+- Calculus of Communicating Systems · ×1
+- Chinese postman problem · ×1
+- Chinese remainder theorem · ×1
+- Christofides algorithm · ×1
+- Christofides heuristic · ×1
+- Classic Problems · ×1
+- Communicating Sequential Processes · ×1
+- Comparison of data structures · ×1
+- Compressed data structure · ×1
+- Computer Science · ×1
+- Creative Mathematical Sciences Communication · ×1
+- Crochemore-Perrin string matching · ×1
+- Cupif-Giannini tree traversal · ×1
+- Cupif-Giannini tree walk · ×1
+- DAG shortest paths · ×1
+- Data Structures and Algorithms · ×1
+- Data structures by computing platform · ×1
+- Data structures libraries and frameworks · ×1
+- Database index techniques · ×1
+- Deutsch-Jozsa algorithm · ×1
+- Deutsch-Schorr-Waite algorithm · ×1
+- Dictionary of Algorithms and Data Structures · ×1
+- Dijkstra's algorithm · ×1
+- Distributed data structures · ×1
+- Dobosiewicz sort · ×1
+- Dutch national flag · ×1
+- Dynamization · ×1
+- EM data structure · ×1
+- Entries with No Type · ×1
+- Error Correction Zoo · ×1
+- Euclid's algorithm · ×1
+- Euclidean Steiner tree · ×1
+- Euclidean algorithm · ×1
+- Euclidean distance · ×1
+- Euclidean traveling salesman problem · ×1
+- Ferguson-Forcade algorithm · ×1
+- Fibonacci · ×1
+- Fibonacci number · ×1
+- Fibonacci search · ×1
+- Fibonaccian search · ×1
+- Fibonnaci numbers · ×1
+- Fisher-Yates shuffle · ×1
+- Floyd-Warshall algorithm · ×1
+- Ford-Fulkerson method · ×1
+- Fun With Algorithms · ×1
+- Functional data structures · ×1
+- Geometric data structures · ×1
+- Grover's algorithm · ×1
+- Hamiltonian circuit · ×1
+- Hamiltonian cycle · ×1
+- Hamiltonian path · ×1
+- Hamming distance · ×1
+- Hash-based data structures · ×1
+- Hausdorff distance · ×1
+- Huffman encoding · ×1
+- Huffmann compression · ×1
+- Hungarian algorithm · ×1
+- IEEE 754 · ×1
+- ISBN · ×1
+- Information Technology Laboratory · ×1
+- Interval union-split-find · ×1
+- Introduction to Algorithms · ×1
+- J sort · ×1
+- Johnson's algorithm · ×1
+- K-dominant match · ×1
+- Knuth-Morris-Pratt algorithm · ×1
+- Knuth-Pratt-Morris algorithm · ×1
+- Koenigsberg bridges problem · ×1
+- Kolmogorov complexity · ×1
+- Kraft's inequality · ×1
+- Kripke structure · ×1
+- Kruskal's algorithm · ×1
+- Königsberg bridges problem · ×1
+- LCRS binary tree · ×1
+- Las Vegas algorithm · ×1
+- Last-Come First-Served · ×1
+- Last-Come First-Served Hashing · ×1
+- Learn how and when to remove this message · ×1
+- Lempel-Ziv-Welch · ×1
+- Lempel-Ziv-Welch data compression · ×1
+- Levenshtein distance · ×1
+- Levenshtein string distance · ×1
+- MODIFIND · ×1
+- Malhotra-Kumar-Maheshwari blocking flow · ×1
+- Manhattan distance · ×1
+- Miller-Rabin probabilistic primality test · ×1
+- Minkowski distance · ×1
+- Monte Carlo algorithm · ×1
+- Morris-Pratt algorithm · ×1
+- Munkres' assignment algorithm · ×1
+- NC many-one reducibility · ×1
+- NP-complete language · ×1
+- Oblivious data structure · ×1
+- Operation · ×1
+- PRIVACY POLICY/SECURITY NOTICE/ACCESSIBILITY STATEMENT · ×1
+- Persistent data structure · ×1
+- Post's correspondence problem · ×1
+- Prim's algorithm · ×1
+- Prim-Jarnik algorithm · ×1
+- Probabilistic data structures · ×1
+- Quantum Algorithm Zoo · ×1
+- Randomized-Select · ×1
+- Rank-pairing · ×1
+- Ratcliff/Obershelp pattern recognition · ×1
+- Retroactive data structure · ×1
+- Robin Hood hashing · ×1
+- Robin-hood hashing · ×1
+- Schorr-Waite graph marking algorithm · ×1
+- Shannon-Fano coding · ×1
+- Shell-Metzner sort · ×1
+- Shor's algorithm · ×1
+- Simon's algorithm · ×1
+- Smith-Waterman algorithm · ×1
+- Software and Systems Division · ×1
+- Sphere online judge · ×1
+- Steiner minimum tree · ×1
+- Steinhaus-Johnson-Trotter · ×1
+- Stirling's approximation · ×1
+- Stirling's formula · ×1
+- Stony Brook Algorithm Repository · ×1
+- Strict Fibonacci [ 18 ] [ e ] · ×1
+- This list may not reflect recent changes · ×1
+- Turbo Reverse Factor · ×1
+- Turing reduction · ×1
+- Turing transducer · ×1
+- Two Way algorithm · ×1
+- U.S. Department of Commerce · ×1
+- Unbalanced binary search tree · ×1
+- Viterbi algorithm · ×1
+- Vitter's algorithm · ×1
+- Yule distribution · ×1
+- Zeller's algorithm · ×1
+- Zeller's congruence · ×1
+- Zipfian distribution · ×1
+- adaptive Huffman coding · ×1
+- adaptive Hufman coding · ×1
+- alternating Turing machine · ×1
+- amortized · ×1
+- binary space partitioning · ×1
+- category · ×1
+- comparison of data structures · ×1
+- complexity · ×1
+- depoissonization · ×1
+- directed acyclic graphs · ×1
+- double-precision · ×1
+- dynamic Huffman coding · ×1
+- extended Euclid's algorithm · ×1
+- finite Fourier transform · ×1
+- hidden Markov model · ×1
+- https://www.nist.gov/dads/ · ×1
+- https://www.nist.gov/dads/termsType.html · ×1
+- incomplete · ×1
+- integers · ×1
+- inverse Ackerman's function · ×1
+- inverse Ackermann function · ×1
+- invertible Bloom lookup table · ×1
+- j sort · ×1
+- k - · ×1
+- k-ary Huffman coding · ×1
+- k-ary Hufman encoding · ×1
+- kth order Fibonacci numbers · ×1
+- minimum Steiner tree · ×1
+- multikey Quicksort · ×1
+- non-negative integers · ×1
+- nondeterministic · ×1
+- nondeterministic Turing machine · ×1
+- oracle Turing machine · ×1
+- order preserving Huffman compression · ×1
+- order-preserving Huffman coding · ×1
+- probabilistic Turing machine · ×1
+- pth order Fibonacci numbers · ×1
+- q sort · ×1
+- qm sort · ×1
+- rationals · ×1
+- rectilinear Steiner tree · ×1
+- s-t cut · ×1
+- sieve of Eratosthenes · ×1
+- sift up · ×1
+- single-precision · ×1
+- space partitioning · ×1
+- static Huffman coding · ×1
+- strongly NP-hard · ×1
+- symmetric binary B-tree · ×1
+- synthesis · ×1
+- three-dimensional · ×1
+- universal B-tree · ×1
+- universal Turing machine · ×1
+- van Emde-Boas priority queue · ×1
+- verifying · ×1
+- von Neumann's coin flip algorithm · ×1
+

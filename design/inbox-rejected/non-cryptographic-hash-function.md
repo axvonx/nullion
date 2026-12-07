@@ -31,3 +31,41 @@ Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's I
 - Whirlpool (suggested: race) — Cryptographic hash; out of scope.
 - LSH (suggested: heisenbug) — Korean cryptographic hash LSH; out of scope.
 - SHA-2 (suggested: off-by-one) — Cryptographic SHA-2 family; out of scope.
+
+## 2026-12-07
+
+- BLAKE-256 (suggested: race) — Cryptographic hash; out of scope.
+- BLAKE3 (suggested: leak) — Cryptographic hash; explicitly out of scope.
+- JH (suggested: leak) — JH is a cryptographic hash.
+- MD2 (suggested: race) — MD2 is a cryptographic hash.
+- MD4 (suggested: race) — MD4 is a cryptographic hash.
+- MD6 (suggested: heisenbug) — MD6 is a cryptographic hash.
+- NOP_OAAT_read64 (suggested: heisenbug) — SMHasher benchmark placeholder, not a real hash.
+- SHA | Secure Hash Algorithms (suggested: npe) — SHA family is cryptographic.
+- SipHash-1-3 (suggested: race) — SipHash is a keyed PRF, out of scope.
+- BLAKE2b-160 (suggested: heisenbug) — BLAKE2 is cryptographic.
+- BLAKE2b-224 (suggested: race) — BLAKE2 is cryptographic.
+- BLAKE2b-256 (suggested: leak) — BLAKE2 is cryptographic.
+- BLAKE2s-128 (suggested: heisenbug) — BLAKE2 is cryptographic.
+- BLAKE2s-160 (suggested: heisenbug) — BLAKE2 is cryptographic.
+- BLAKE2s-224 (suggested: heisenbug) — BLAKE2 is cryptographic.
+- BLAKE2s-256 (suggested: race) — BLAKE2 is cryptographic.
+- SHA-2 (suggested: npe) — SHA-2 is cryptographic.
+- SHA3-256 (suggested: leak) — SHA-3 is cryptographic.
+- SumHash (suggested: heisenbug) — Lattice-based cryptographic hash.
+- donothing128 (suggested: heisenbug) — No-op benchmark baseline, not a real hash.
+- donothing32 (suggested: heisenbug) — No-op benchmark baseline, not a real hash.
+- donothing64 (suggested: heisenbug) — No-op benchmark baseline, not a real hash.
+
+## 2026-12-07
+
+- PMP_Multilinear.cpp (suggested: heisenbug) — Source file name, not a hash name.
+- PMP_Multilinear.h (suggested: heisenbug) — Header file name, not a hash name.
+- PMP_Multilinear_64.cpp (suggested: heisenbug) — Source file name, not a hash name.
+- PMP_Multilinear_64.h (suggested: heisenbug) — Header file name, not a hash name.
+- PMP_Multilinear_64_out_32.h (suggested: heisenbug) — Header file name, not a hash name.
+- PMP_Multilinear_common.h (suggested: heisenbug) — Header file name, not a hash name.
+- PMP_Multilinear_common_naive.h (suggested: heisenbug) — Header file name, not a hash name.
+- PMP_Multilinear_naive.h (suggested: heisenbug) — Header file name, not a hash name.
+- PMP_Multilinear_naive_64.h (suggested: heisenbug) — Header file name, not a hash name.
+- PMP_Multilinear_test.cpp (suggested: heisenbug) — Test source file name, not a hash name.

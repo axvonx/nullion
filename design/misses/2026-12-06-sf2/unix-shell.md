@@ -1,0 +1,428 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## unix-shell · Name a Unix shell
+- 386BSD FreeBSD · ×1
+- 72-page thesis · ×1
+- 7th Ed. UNIX · ×1
+- 9base · ×1
+- ABS Language · ×1
+- About · ×1
+- Actions · ×1
+- All Features · ×1
+- Alternation · ×1
+- Amber · ×1
+- Ancient UNIX · ×1
+- Android · ×1
+- Apple DOS · ×1
+- Apple DOS / Apple ProDOS · ×1
+- Apple ProDOS · ×1
+- Apple TV Software · ×1
+- ArcaOS · ×1
+- Arch · ×1
+- Architecture · ×1
+- Architecture Filesystem History Philosophy Security Shell · ×1
+- Archived · ×1
+- Arithmetic · ×1
+- Article · ×1
+- Atari TOS shell · ×1
+- Atom · ×1
+- Autocomplete · ×1
+- BSD Unix · ×1
+- Batsh · ×1
+- BeanShell · ×1
+- Bell Labs · ×1
+- Bill Joy · ×1
+- Bish · ×1
+- BlackBerry 10 · ×1
+- Blog · ×1
+- Bourne shell sh · ×1
+- Brace expansion · ×1
+- BusyBox · ×1
+- Busybox · ×1
+- Bytecode · ×1
+- C programming language · ×1
+- C shell csh · ×1
+- CSTR Proposal · ×1
+- Capers · ×1
+- Carrots · ×1
+- Catalina · ×1
+- Category · ×1
+- Certifications · ×1
+- Ch shell · ×1
+- Ch shell ch · ×1
+- Changelog · ×1
+- Chez Scheme · ×1
+- ChromeOS · ×1
+- Cisco IOS · ×1
+- Classic Mac OS · ×1
+- Closh · ×1
+- Code · ×1
+- Coherent · ×1
+- Command history · ×1
+- Common Lisp Interface Manager · ×1
+- Commons · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison of command shells · ×1
+- Compatibility layers · ×1
+- Concurrent DOS · ×1
+- Config Dialect · ×1
+- Configuration file · ×1
+- Console Command Processor · ×1
+- Contact · ×1
+- Contributing · ×1
+- Control Language · ×1
+- Conversational Monitor System · ×1
+- Core utilities · ×1
+- Cygwin · ×1
+- DIGITAL Command Language · ×1
+- DOS Plus · ×1
+- DOS Wedge · ×1
+- Darling · ×1
+- Darwin · ×1
+- Darwin Apple TV Software · ×1
+- Data General RDOS and AOS CLI · ×1
+- David Korn · ×1
+- Debian · ×1
+- Deepin · ×1
+- Dev Guide · ×1
+- Discussions · ×1
+- Docs · ×1
+- Documentation · ×1
+- Domain/OS · ×1
+- DragonFly BSD · ×1
+- Dune · ×1
+- Emacs · ×1
+- Emacs shell eshell · ×1
+- Enterprises · ×1
+- Ergonomica · ×1
+- Eunice · ×1
+- Fedora · ×1
+- Filesystem · ×1
+- Floating point · ×1
+- Fork 0 · ×1
+- FreeBSD · ×1
+- Friendly interactive shell fish · ×1
+- Functions · ×1
+- GNU Hurd · ×1
+- GNU Project · ×1
+- Gash · ×1
+- Gentoo · ×1
+- GhostBSD · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitTips · ×1
+- Github · ×1
+- Glenda Schroeder · ×1
+- GoboLinux · ×1
+- Google Shell · ×1
+- Government · ×1
+- GregsWiki · ×1
+- Grml · ×1
+- HN Comments · ×1
+- HN comments · ×1
+- Haiku · ×1
+- Hamilton · ×1
+- Hamilton C shell · ×1
+- Haskell · ×1
+- Hay · ×1
+- Headless Mode · ×1
+- Healthcare · ×1
+- HeliOS · ×1
+- Here Documents · ×1
+- Home · ×1
+- HomeView Software · ×1
+- How To Test OSH · ×1
+- Hurd · ×1
+- Hyperpolyglot · ×1
+- I/O Redirection · ×1
+- IBM i · ×1
+- IPython · ×1
+- Illumos · ×1
+- Incompatible Timesharing System · ×1
+- Insights · ×1
+- Integrations · ×1
+- Interactive Ruby Shell · ×1
+- Interix · ×1
+- Interpreter directive · ×1
+- Issues 563 · ×1
+- Italics indicate discontinued systems. Category · ×1
+- Italics indicate discontinued systems. Category Commons · ×1
+- JP Software · ×1
+- Janet · ×1
+- Janet Shell · ×1
+- Java · ×1
+- Job Control Language · ×1
+- John Mashey · ×1
+- Julia · ×1
+- Jump to bottom · ×1
+- Junos · ×1
+- Jython · ×1
+- Kali · ×1
+- Kali Linux · ×1
+- Ken Thompson · ×1
+- Koi · ×1
+- KornShell ksh · ×1
+- Linear arrays · ×1
+- Linux · ×1
+- Linux Magazine · ×1
+- Linux distributions · ×1
+- Lisp · ×1
+- List of POSIX commands · ×1
+- List of compilers · ×1
+- Louis Pouzin · ×1
+- LynxOS · ×1
+- MIT License · ×1
+- MKS Toolkit · ×1
+- Mac OS X · ×1
+- Mac OS X Leopard · ×1
+- MachTen · ×1
+- Macintosh Programmer's Workshop · ×1
+- Magritte · ×1
+- Main article · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Marcel · ×1
+- Markdown Tables · ×1
+- Mash Shell · ×1
+- Metaprogramming · ×1
+- Microsoft BASIC · ×1
+- Microsoft POSIX subsystem · ×1
+- Migration Guide · ×1
+- Minix · ×1
+- MirOS BSD · ×1
+- Multics · ×1
+- Multiuser DOS · ×1
+- NET Framework · ×1
+- NYoSh · ×1
+- Nash · ×1
+- NeXTSTEP · ×1
+- NetBSD · ×1
+- Network router · ×1
+- Neugram · ×1
+- New page · ×1
+- Nonprofits · ×1
+- OSH Builtins · ×1
+- OSH Parser · ×1
+- OSH versus Oil · ×1
+- Oh Shell · ×1
+- Oil Deployments · ×1
+- Oil Dev Tips · ×1
+- Oil Ninja Build · ×1
+- Oil for Windows · ×1
+- Oilshell Usage · ×1
+- OpenBSD · ×1
+- OpenServer · ×1
+- OpenSolaris · ×1
+- OpenVMS · ×1
+- Operating systems · ×1
+- Other · ×1
+- Other distributions · ×1
+- PDF Book · ×1
+- PHPsh · ×1
+- PIN codes · ×1
+- PLASH Shell · ×1
+- POSIX C library · ×1
+- POSIX compliant · ×1
+- POSIX shell · ×1
+- PWB shell · ×1
+- Partners · ×1
+- Path completion · ×1
+- Perl · ×1
+- Philosophy · ×1
+- Pipes · ×1
+- Plan 9 from Bell Labs · ×1
+- PowerShell pwsh · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Programmer's Workbench UNIX · ×1
+- Project Goals · ×1
+- Projects · ×1
+- Prolog · ×1
+- Proprietary · ×1
+- Public domain · ×1
+- Python · ×1
+- QNX BlackBerry 10 · ×1
+- Qshell · ×1
+- Raw · ×1
+- Read–eval–print loop · ×1
+- Recovery Console · ×1
+- Red · ×1
+- Red Hat · ×1
+- Redox · ×1
+- Reload · ×1
+- Research Unix · ×1
+- Resource center · ×1
+- Restricted shell · ×1
+- Ruby · ×1
+- Scala · ×1
+- Scheme · ×1
+- Scheme Shell scsh · ×1
+- Scripting language · ×1
+- Secure · ×1
+- Secure Shell · ×1
+- Security · ×1
+- SerenityOS · ×1
+- Shareware · ×1
+- Shell · ×1
+- Shell WTFs · ×1
+- Shell account · ×1
+- Shell script · ×1
+- Shell shoveling · ×1
+- Shell++ · ×1
+- Shill · ×1
+- Sign up · ×1
+- Singularity · ×1
+- Skip to content · ×1
+- Slackware · ×1
+- Slogans · ×1
+- Smalltalk · ×1
+- Smoosh · ×1
+- Soil · ×1
+- Solaris · ×1
+- Solaris OpenSolaris · ×1
+- Spec Tests · ×1
+- Stand-alone shell sash · ×1
+- Standard ML · ×1
+- Star 0 · ×1
+- Startups · ×1
+- Status · ×1
+- Stephen Bourne · ×1
+- Stream · ×1
+- SunOS · ×1
+- SymShell · ×1
+- System Manager · ×1
+- System V · ×1
+- TENEX C shell tcsh · ×1
+- TSV2 Proposal · ×1
+- Take Command · ×1
+- Take Command Console · ×1
+- Tandem Application Control Language · ×1
+- Tcl · ×1
+- Tcl/Tk · ×1
+- Tclreadline · ×1
+- Tclsh · ×1
+- Terms · ×1
+- The Open Group · ×1
+- Thompson · ×1
+- Time Sharing Option · ×1
+- Toil · ×1
+- Tom Duff · ×1
+- Training · ×1
+- Trending repos · ×1
+- Tru64 UNIX · ×1
+- Trust Center · ×1
+- UNIX System Services · ×1
+- Ubuntu · ×1
+- Ultrix · ×1
+- Unicode · ×1
+- University of California · ×1
+- Unix · ×1
+- Unix C shell · ×1
+- Unix Tools · ×1
+- Unix shell · ×1
+- Unix shells · ×1
+- Unix shells Almquist · ×1
+- Unix-like · ×1
+- UnixWare · ×1
+- UserLAnd Technologies · ×1
+- Version 10 Unix · ×1
+- Version 6 Unix · ×1
+- WASM Build · ×1
+- Website · ×1
+- Why GitHub · ×1
+- Why Use Oil? · ×1
+- Wiki · ×1
+- Wikipedia · ×1
+- Win32 · ×1
+- Windows · ×1
+- Windows 95 · ×1
+- Windows 9x · ×1
+- Windows CMD.EXE · ×1
+- Windows Script Host · ×1
+- Windows Services for UNIX · ×1
+- Windows Subsystem for Linux · ×1
+- Wish · ×1
+- Wolfram Mathematica · ×1
+- X/Open · ×1
+- Xenix · ×1
+- Yori · ×1
+- YouOS shell · ×1
+- Z shell zsh · ×1
+- Z-System · ×1
+- ZCPR for the Z-System · ×1
+- Zrc · ×1
+- Zuo · ×1
+- abs-lang.org · ×1
+- aliases · ×1
+- audioOS · ×1
+- books · ×1
+- bridgeOS · ×1
+- cash · ×1
+- cdpath · ×1
+- ch · ×1
+- closh · ×1
+- cotowali · ×1
+- daudin · ×1
+- default · ×1
+- dgsh · ×1
+- dotfiles · ×1
+- eComStation · ×1
+- editing · ×1
+- execline · ×1
+- execve · ×1
+- fds · ×1
+- high-level · ×1
+- https://elv.sh · ×1
+- https://xon.sh/ · ×1
+- iOS · ×1
+- iPadOS · ×1
+- ion-git · ×1
+- lists · ×1
+- macOS · ×1
+- manual · ×1
+- modernish · ×1
+- moreutils · ×1
+- mycpp draft · ×1
+- named · ×1
+- nested · ×1
+- news · ×1
+- nsh-git · ×1
+- oh-git · ×1
+- passwd · ×1
+- pipelines · ×1
+- powscript · ×1
+- rc shell rc · ×1
+- redirection · ×1
+- relate · ×1
+- removed · ×1
+- scholar · ×1
+- sed · ×1
+- shed-sh · ×1
+- shell · ×1
+- shellcheck · ×1
+- shells · ×1
+- shok · ×1
+- sponge · ×1
+- stderr · ×1
+- stty · ×1
+- su · ×1
+- sudo · ×1
+- systemd-homed · ×1
+- tako · ×1
+- telnet · ×1
+- terminal.sexy · ×1
+- text editor · ×1
+- the C shell · ×1
+- tkcon shell and IDE for Tcl/Tk · ×1
+- toysh · ×1
+- tutorial · ×1
+- tvOS · ×1
+- v6 shell · ×1
+- visionOS · ×1
+- watchOS · ×1
+- wish · ×1
+- xiki · ×1
+- xsh · ×1
+- zygm0nt · ×1

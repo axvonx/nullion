@@ -1,0 +1,149 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## portable-media-player · Name a portable media player
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- Aakash · ×1
+- Acer Inc · ×1
+- Agptek Rocker / Benjie T6 · ×1
+- Anbernic RG Nano / Funkey-S · ×1
+- Apple Inc · ×1
+- Asian Music · ×1
+- BPL Group · ×1
+- BlackBerry Porsche Design P'9981 · ×1
+- Comparison of Google Nexus tablets · ×1
+- Creative Technology · ×1
+- CreativeZENXFiStyle · ×1
+- CreativeZenTouch · ×1
+- CreativeZenV · ×1
+- Current status of stable targets · ×1
+- DM270 · ×1
+- DawidFerenczy · ×1
+- DellDJPort · ×1
+- Diamond Multimedia · ×1
+- Digital Audio Tape · ×1
+- Digital audio players · ×1
+- Doesn't differentiate between charging and data transfer · ×1
+- FS#8745 · ×1
+- Final release for most archos targets was 3.15 · ×1
+- GigabeatMEGInfo · ×1
+- GigabeatUInfo · ×1
+- GoGearSA5245/SA5285 · ×1
+- HiBy R1 · ×1
+- IHIFI 760/960 · ×1
+- IHIFI 770 · ×1
+- IHIFI 770C · ×1
+- IHIFI 800 · ×1
+- IPad · ×1
+- IRC · ×1
+- IRC log · ×1
+- IaudioU3Info · ×1
+- Introduction · ×1
+- IpodNano3GPort · ×1
+- IpodNano4GPort · ×1
+- IriverClix2Info · ×1
+- IriverE10Info · ×1
+- IriverEseries · ×1
+- IriverIfpPort · ×1
+- IriverS10 · ×1
+- IriverT60Port · ×1
+- IriverX20Port · ×1
+- JVC · ×1
+- JVCKenwood · ×1
+- JoergBierstedt · ×1
+- Kingston Technology · ×1
+- KingstonKPEX · ×1
+- LG Electronics · ×1
+- MPIO HD200 · ×1
+- MPIO HD300 · ×1
+- Majority Audio · ×1
+- ManuelDejonghe · ×1
+- Micro-Star International · ×1
+- Mini2440 · ×1
+- MobibluPort · ×1
+- NOVO7 · ×1
+- Neuros Technology · ×1
+- New Platforms Currently Under Development · ×1
+- OndaVX767 · ×1
+- Palm · ×1
+- Panasonic · ×1
+- Personal stereo · ×1
+- Portable audio player · ×1
+- Portable audio player manufacturers · ×1
+- Portable audio players · ×1
+- Portable media player · ×1
+- PortalPlayer · ×1
+- Qi Hardware · ×1
+- RCALyraM4604 · ×1
+- RioKarmaPort · ×1
+- S1mp3.org · ×1
+- Samsung Electronics · ×1
+- Samsung Pebble · ×1
+- Samsung Telecommunications · ×1
+- SamsungK5Port · ×1
+- SamsungP2Port · ×1
+- SamsungQ3 · ×1
+- SamsungSA58 · ×1
+- SamsungT9Port · ×1
+- SamsungYHJX0 · ×1
+- SamsungYPT10 · ×1
+- SamsungYPT7 · ×1
+- SamsungYV150Port · ×1
+- SansaExpress · ×1
+- SansaView · ×1
+- Sharp Corporation · ×1
+- SigmaTel36XX · ×1
+- SolomonPeachy · ×1
+- SonyNWAPort · ×1
+- SonyNWZE440 · ×1
+- SonyNWZS540 · ×1
+- Sound Burger · ×1
+- Sûrtab · ×1
+- TEA5767 · ×1
+- TEAC Corporation · ×1
+- TECO Electric and Machinery · ×1
+- Talkgirl · ×1
+- TargetClassifications · ×1
+- Technicolor SA · ×1
+- Telechips · ×1
+- TerraTec · ×1
+- TerraTecM3Po · ×1
+- TexasInstrumentsTMS320 · ×1
+- Their adapted Linux kernel source · ×1
+- This list may not reflect recent changes · ×1
+- Tosbiba Gigabeat players · ×1
+- Towada Audio · ×1
+- Transcend Information · ×1
+- TrekStor · ×1
+- Vinyl killer · ×1
+- XclefInfo · ×1
+- XclefMT500 · ×1
+- bugs · ×1
+- build your own firmware · ×1
+- category · ×1
+- consumer electronic devices · ×1
+- dev builds · ×1
+- dev guide · ×1
+- device status · ×1
+- extras · ×1
+- ferenczy.coex.cz/mt-500 · ×1
+- forum · ×1
+- forums · ×1
+- here · ×1
+- http://neuros-firmware.sourceforge.net/ · ×1
+- http://open.neurosaudio.com/ · ×1
+- http://openjukebox.free.fr/ · ×1
+- iriver H10 Jr. port page · ×1
+- mailing lists · ×1
+- manual · ×1
+- patches · ×1
+- player's page · ×1
+- portable audio player · ×1
+- release · ×1
+- source code of their Linux firmware · ×1
+- stable · ×1
+- themes · ×1
+- translations · ×1
+- unstable · ×1
+- unusable · ×1
+- wiki · ×1
+

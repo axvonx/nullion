@@ -1,0 +1,238 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## bug-tracker · Name a bug tracker
+- AGPL · ×1
+- ASP · ×1
+- AccuRev · ×1
+- Analytics · ×1
+- Android · ×1
+- Apache · ×1
+- Apache Bloodhound · ×1
+- Apache License 2.0 · ×1
+- Assembla Tickets · ×1
+- Atlassian · ×1
+- Atom · ×1
+- Automation · ×1
+- Axosoft · ×1
+- Azure DevOps Server · ×1
+- Azure DevOps Services · ×1
+- BSD · ×1
+- Back to top · ×1
+- Bazaar · ×1
+- Berkeley DB · ×1
+- Blogging Platforms · ×1
+- BoldDesk · ×1
+- Booking and Scheduling · ×1
+- Borland · ×1
+- Bug tracking system · ×1
+- Bug tracking systems · ×1
+- Bugherd.com · ×1
+- C# · ×1
+- C++ · ×1
+- CAS · ×1
+- CLI · ×1
+- CSV · ×1
+- CVS · ×1
+- Calendar & Contacts · ×1
+- Canonical Ltd · ×1
+- Category · ×1
+- Category Comparison · ×1
+- ClearCase · ×1
+- Client-server · ×1
+- Codeberg · ×1
+- Communication · ×1
+- Comparison · ×1
+- Conference Management · ×1
+- Confluence · ×1
+- Crystal Reports · ×1
+- Darcs · ×1
+- Database Management · ×1
+- Debian · ×1
+- Defect tracking · ×1
+- Derby · ×1
+- Distributed · ×1
+- Document Management · ×1
+- DokuWiki · ×1
+- Dolibarr · ×1
+- E-commerce · ×1
+- Easy8 · ×1
+- Edit conflict · ×1
+- Email · ×1
+- Facebook · ×1
+- Faveo Helpdesk · ×1
+- Feed Readers · ×1
+- File Transfer · ×1
+- Flat file · ×1
+- Forgejo · ×1
+- Form based · ×1
+- Fossil · ×1
+- Frappe Helpdesk · ×1
+- Free software · ×1
+- FreeBSD · ×1
+- FreeScout · ×1
+- Full-text search · ×1
+- FusionForge · ×1
+- GLPI · ×1
+- GPL · ×1
+- GPLv2 · ×1
+- GUI · ×1
+- Gantt charts · ×1
+- Genealogy · ×1
+- Git · ×1
+- GitHub · ×1
+- GitKraken · ×1
+- GitLab · ×1
+- Gitee · ×1
+- Glitch · ×1
+- GlitchTip · ×1
+- Google · ×1
+- Google Moderator · ×1
+- Groupware · ×1
+- HP Quality Center · ×1
+- Health and Fitness · ×1
+- Helix ALM · ×1
+- Help desk software · ×1
+- Helpdesk · ×1
+- Hewlett-Packard · ×1
+- Hibernate · ×1
+- Identity Management · ×1
+- Indexed · ×1
+- IntelliJ IDEA · ×1
+- Internet of Things · ×1
+- Inventory Management · ×1
+- JSTOR · ×1
+- Java · ×1
+- JavaScript · ×1
+- JetBrains · ×1
+- KB · ×1
+- Kayako · ×1
+- Kerberos · ×1
+- Kotlin · ×1
+- LDAP · ×1
+- LGPL · ×1
+- Learning and Courses · ×1
+- Libredesk · ×1
+- License · ×1
+- Linux · ×1
+- Loggly · ×1
+- Lucene · ×1
+- Luciq · ×1
+- MIT · ×1
+- MPL · ×1
+- Manufacturing · ×1
+- MariaDB · ×1
+- Media Management · ×1
+- Media Streaming · ×1
+- MediaWiki · ×1
+- Mercurial · ×1
+- Mercury Interactive · ×1
+- Microsoft · ×1
+- Microsoft 365 · ×1
+- Microsoft Dynamics CRM · ×1
+- Microsoft Excel · ×1
+- Microsoft SQL Server · ×1
+- Miscellaneous · ×1
+- Mobile Web · ×1
+- Mobile web · ×1
+- MongoDB · ×1
+- Monotone · ×1
+- Mozilla Foundation · ×1
+- MySQL · ×1
+- Mylyn · ×1
+- NET · ×1
+- Network Utilities · ×1
+- Networked Help Desk · ×1
+- Next Time Tracking · ×1
+- Node.js · ×1
+- Note-taking & Editors · ×1
+- OAuth · ×1
+- OSDN · ×1
+- OSS through Java · ×1
+- OTRS · ×1
+- Office Suites · ×1
+- Open Software License · ×1
+- OpenID · ×1
+- OpenProject · ×1
+- OpenText Quality Center · ×1
+- Oracle · ×1
+- Oracle Database · ×1
+- PDF · ×1
+- PHP · ×1
+- Password Managers · ×1
+- Pastebins · ×1
+- Perforce · ×1
+- Perforce Software · ×1
+- Perl · ×1
+- Personal Dashboards · ×1
+- Phabricator · ×1
+- Photo Galleries · ×1
+- Polls and Events · ×1
+- PostgreSQL · ×1
+- Proprietary · ×1
+- Public key cryptography · ×1
+- Python · ×1
+- Qt5 · ×1
+- REST · ×1
+- RSS · ×1
+- Razor · ×1
+- Recipe Management · ×1
+- Remote Access · ×1
+- Resource Planning · ×1
+- Ruby · ×1
+- Ruby on Rails · ×1
+- SAML · ×1
+- SOAP · ×1
+- SQL Server · ×1
+- SQL Server Express · ×1
+- SQLite · ×1
+- SSO · ×1
+- SaaS · ×1
+- SaaS -only · ×1
+- Search Engines · ×1
+- Self-hosting Solutions · ×1
+- Shibboleth · ×1
+- Software · ×1
+- Software Development · ×1
+- Source Code · ×1
+- Source code · ×1
+- SourceForge · ×1
+- StarTeam · ×1
+- Static Site Generators · ×1
+- Subversion · ×1
+- Support ticket · ×1
+- Supportworks · ×1
+- Surround SCM · ×1
+- Sybase · ×1
+- Syncfusion · ×1
+- SysAid · ×1
+- SysAid Technologies · ×1
+- System · ×1
+- TeamForge · ×1
+- Teamwork · ×1
+- Ticketing · ×1
+- Tiki Wiki CMS Groupware · ×1
+- Time Tracking · ×1
+- Travel Organization · ×1
+- Trello · ×1
+- Twitter · ×1
+- Two-factor · ×1
+- Twproject · ×1
+- URL Shorteners · ×1
+- VSS · ×1
+- Vault Sourcegear · ×1
+- Video Surveillance · ×1
+- Visual Intercept · ×1
+- Visual Studio · ×1
+- Web · ×1
+- Web Servers · ×1
+- Windows · ×1
+- Wrike · ×1
+- XML · ×1
+- XMLRPC · ×1
+- XMPP · ×1
+- XWiki · ×1
+- Xapian · ×1
+- Zammad · ×1
+- iOS · ×1
+- iPhone · ×1
+- macOS · ×1

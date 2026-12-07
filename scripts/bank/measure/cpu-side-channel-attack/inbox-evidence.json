@@ -1,0 +1,257 @@
+{
+ "Bounds Check Bypass Store (CVE-2018-3693)": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-3693",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BranchScope": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-9056",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dedup Est Machina": [
+  {
+   "source": "https://arxiv.org/html/2505.04896v1",
+   "text": "Bosman et al",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Fallout": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-12126",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kocher timing attack": [
+  {
+   "source": "https://arxiv.org/html/2505.04896v1",
+   "text": "Kocher",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "L1 Terminal Fault": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-3620",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-3646",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LazyFP (CVE-2018-3665)": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-3665",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LoongLeak": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MDS attacks": [
+  {
+   "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
+   "text": "MDS attacks",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MDSUM (CVE-2019-11091)": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2019-11091",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Meltdown": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2017-5754",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Meltdown-PK and Meltdown-BND": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Native BHI": [
+  {
+   "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
+   "text": "Native BHI",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Osvik-Shamir-Tromer attack": [
+  {
+   "source": "https://arxiv.org/html/2505.04896v1",
+   "text": "Osvik et al",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "PortSmash": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-5407",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RIDL": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-12127",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RSA-PAD": [
+  {
+   "source": "https://ar5iv.labs.arxiv.org/html/2103.14244",
+   "text": "RSA-PAD",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SLAM": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Software Grand Exposure": [
+  {
+   "source": "https://arxiv.org/html/2505.04896v1",
+   "text": "Brasser et al",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Spectre": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2017-5753",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
+   "text": "Spectre variant 1",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Spectre (CVE-2017-5715, variant 2)": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2017-5715",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Spectre variant 2": [
+  {
+   "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
+   "text": "Spectre variant 2",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Spectre-BTB-SA-IP and Spectre-BTB-SA-OP": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Spectre-LAM": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Spectre-PHT-CA-OP": [
+  {
+   "source": "https://www.csoonline.com/article/3410046/hardware-and-firmware-vulnerabilities-a-guide-to-the-threats.html",
+   "text": "Spectre-PHT-CA-OP",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SpectreRSB (CVE-2018-15572)": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-15572",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Speculative Store Bypass (CVE-2018-3639)": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-3639",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Speculative buffer overflows": [
+  {
+   "source": "https://arxiv.org/html/2505.04896v1",
+   "text": "Kiriansky and Waldspurger",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TSX Asynchronous Abort (TAA)": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2019-11135",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Timer-Free L3 Cache": [
+  {
+   "source": "https://arxiv.org/html/2505.04896v1",
+   "text": "Timer-Free L3 Cache",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ZombieLoad": [
+  {
+   "source": "https://access.redhat.com/articles/CPUSideChannelAttackIndex",
+   "text": "CVE-2018-12130",
+   "via": "authority-finds.py (cpu-side-channel-attack.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

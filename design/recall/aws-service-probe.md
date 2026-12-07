@@ -1,0 +1,178 @@
+# Head-recall probe: aws-service (Name an AWS service)
+
+Head (29 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 147 of 161 real probe answers are playable (91%); 0 only in the Inbox; 14 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- compute and containers: Wavelength
+- developer and management tools: CloudShell
+- machine learning and AI: Amazon Q, DeepRacer, DeepLens
+- networking and content delivery: Transit Gateway, PrivateLink
+- retired services: Sumerian, Honeycode, Alexa for Business, CodeWhisperer, CloudEndure, Elastic Inference
+- storage: Snowcone
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Wavelength (×1): **to the Inbox** as AWS Wavelength (race): AWS Wavelength is a named service embedding AWS compute in 5G carrier networks.
+- Snowcone (×1): **to the Inbox** as AWS Snowcone (race): Snowcone is a named AWS edge computing and data transfer device, in the same family as Snowball.
+- Transit Gateway (×1): **to the Inbox** as AWS Transit Gateway (race): Transit Gateway is a named AWS networking service for connecting VPCs and on-premises networks.
+- PrivateLink (×1): **to the Inbox** as AWS PrivateLink (race): AWS PrivateLink is marketed as its own named networking service.
+- Amazon Q (×1): **to the Inbox** as Amazon Q (leak): Amazon Q is AWS's branded generative AI assistant product (Q Developer, Q Business).
+- DeepRacer (×1): **to the Inbox** as AWS DeepRacer (race): AWS DeepRacer was a named AWS machine learning racing service and device, now retired.
+- DeepLens (×1): **to the Inbox** as AWS DeepLens (race): AWS DeepLens was a named deep learning video camera product, now retired.
+- CloudShell (×1): **to the Inbox** as AWS CloudShell (race): AWS CloudShell is a named browser-based shell service in the AWS console.
+- Sumerian (×1): **to the Inbox** as Amazon Sumerian (heisenbug): Amazon Sumerian was a retired AR/VR and 3D service.
+- Honeycode (×1): **to the Inbox** as Amazon Honeycode (heisenbug): Amazon Honeycode was a retired no-code app builder service.
+- Alexa for Business (×1): **to the Inbox** as Alexa for Business (heisenbug): Alexa for Business was a retired AWS service for managing Alexa devices in organizations.
+- CodeWhisperer (×1): **to the Inbox** as Amazon CodeWhisperer (race): Amazon CodeWhisperer was an AWS AI coding assistant, later folded into Amazon Q Developer.
+- CloudEndure (×1): **to the Inbox** as AWS CloudEndure (heisenbug): CloudEndure Disaster Recovery and Migration were AWS-branded services, since replaced by AWS Elastic Disaster Recovery and Application Migration Service.
+- Elastic Inference (×1): **to the Inbox** as Amazon Elastic Inference (heisenbug): Amazon Elastic Inference was a retired service for attaching GPU acceleration to instances.
+
+## Covered
+- EC2
+- Lambda
+- ECS
+- EKS
+- Fargate
+- Elastic Beanstalk
+- Lightsail
+- Batch
+- ECR
+- Outposts
+- App Runner
+- Proton
+- Serverless Application Repository
+- S3
+- EBS
+- EFS
+- Glacier
+- FSx
+- Storage Gateway
+- AWS Backup
+- Snowball
+- DataSync
+- Snowmobile
+- Transfer Family
+- Elastic Disaster Recovery
+- DynamoDB
+- RDS
+- Aurora
+- Redshift
+- ElastiCache
+- DocumentDB
+- Neptune
+- Database Migration Service
+- Timestream
+- QLDB
+- Keyspaces
+- MemoryDB
+- Aurora DSQL
+- CloudFront
+- Route 53
+- VPC
+- API Gateway
+- Elastic Load Balancing
+- Direct Connect
+- Global Accelerator
+- App Mesh
+- Cloud Map
+- Network Firewall
+- VPC Lattice
+- IAM
+- KMS
+- Cognito
+- GuardDuty
+- WAF
+- Shield
+- Secrets Manager
+- Inspector
+- Certificate Manager
+- Security Hub
+- Macie
+- Detective
+- CloudHSM
+- Artifact
+- IAM Identity Center
+- Firewall Manager
+- Verified Permissions
+- SQS
+- SNS
+- Athena
+- Kinesis
+- EMR
+- Glue
+- EventBridge
+- Step Functions
+- QuickSight
+- OpenSearch Service
+- MSK
+- AppSync
+- Amazon MQ
+- Lake Formation
+- AppFlow
+- Data Exchange
+- CloudSearch
+- Simple Workflow Service
+- Clean Rooms
+- DataZone
+- SageMaker
+- Bedrock
+- Rekognition
+- Comprehend
+- Polly
+- Textract
+- Lex
+- Transcribe
+- Translate
+- Forecast
+- Personalize
+- Kendra
+- Fraud Detector
+- Comprehend Medical
+- Lookout for Equipment
+- Panorama
+- CloudFormation
+- CloudWatch
+- CloudTrail
+- CodeBuild
+- CodePipeline
+- CodeCommit
+- CodeDeploy
+- Systems Manager
+- X-Ray
+- AWS Config
+- Organizations
+- Amplify
+- Trusted Advisor
+- Control Tower
+- Service Catalog
+- CodeArtifact
+- Fault Injection Service
+- Managed Grafana
+- Cost Explorer
+- WorkSpaces
+- Connect
+- Chime
+- IoT Core
+- SES
+- GameLift
+- Braket
+- Ground Station
+- RoboMaker
+- WorkMail
+- WorkDocs
+- Pinpoint
+- AppStream 2.0
+- IoT Greengrass
+- MediaConvert
+- Managed Blockchain
+- Wickr
+- SimSpace Weaver
+- SimpleDB
+- Cloud9
+- CodeStar
+- Elastic Transcoder
+- Data Pipeline
+- OpsWorks
+- Cloud Directory
+- Amazon Machine Learning

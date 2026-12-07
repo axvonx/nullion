@@ -201,6 +201,27 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/neural-network-architecture.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 02:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (24): BCPNN, Committee machine, Deep Lambertian Networks, Extension neural network, Generative topographic map, Growing self-organizing map, Holographic associative memory, Hybrid Kohonen self-organizing map, Instantaneously trained neural networks, LAMSTAR, Lernmatrix, Liquid neural network, McCulloch–Pitts neural network, Neuro-fuzzy, Outstar, Pulse-coupled neural network, Quantum neural network, Reservoir computing, Seq2seq, SNARC, Time-aware LSTM, Deep Stacking Network, Integral neural operator, Optical neural network.
+- Folded into an existing answer as an alias (2): Generative pre-trained transformer -> Transformer, Convolutional Neural Network (CNN) -> convolutional neural network.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 2.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Dehaene–Changeux model, Leabra, Sparse Distributed Memory.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 1.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (1): ssRBMs -> restricted Boltzmann machine.
+- Rejected to design/inbox-rejected/neural-network-architecture.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## neural-network-architecture
 _Name a neural network architecture_
 

@@ -1,0 +1,871 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## domain-specific-language · Name a domain-specific language
+- 12-bit · ×1
+- 16-bit · ×1
+- 16-bit Thumb instructions · ×1
+- 16-bit: · ×1
+- 18-bit · ×1
+- 1C:Enterprise programming language · ×1
+- 32-bit · ×1
+- 36-bit · ×1
+- 4DOS · ×1
+- 4OS2 · ×1
+- 64-bit · ×1
+- 8-bit · ×1
+- A+ · ×1
+- ABAP · ×1
+- ABC · ×1
+- ABCL/c+ · ×1
+- AIMMS · ×1
+- AIX · ×1
+- ALF · ×1
+- ALGOL · ×1
+- ALGOL 58 · ×1
+- ALGOL 58 JOVIAL · ×1
+- ALGOL 60 · ×1
+- ALGOL 60 SMALL · ×1
+- ALGOL 68 · ×1
+- ALGOL Simula · ×1
+- ALGOL W · ×1
+- AMD · ×1
+- AMD64 · ×1
+- APL · ×1
+- APL J · ×1
+- APT · ×1
+- ARB assembly language · ×1
+- ARM · ×1
+- ARM Original 32-bit · ×1
+- AS/400 · ×1
+- ATS · ×1
+- Access query language · ×1
+- ActionScript · ×1
+- ActionScript 3.0 · ×1
+- Actor · ×1
+- Actor-Based Concurrent Language · ×1
+- Ada · ×1
+- Adobe Graphics Assembly Language · ×1
+- Agda · ×1
+- Agent-oriented programming · ×1
+- Agora · ×1
+- Aldor · ×1
+- Alef · ×1
+- Alice · ×1
+- Alma-0 · ×1
+- Alpha · ×1
+- Alphabetical · ×1
+- Alphabetical Categorical Chronological Generational · ×1
+- Alphard · ×1
+- Analytica · ×1
+- AngelScript · ×1
+- Ant · ×1
+- Apache · ×1
+- Apple II · ×1
+- Apple IIGS · ×1
+- Apple Inc · ×1
+- Apple Media Tool · ×1
+- Arc · ×1
+- Argus · ×1
+- ArkTS · ×1
+- Array programming · ×1
+- Array programming languages · ×1
+- Aspect-oriented programming · ×1
+- AspectJ · ×1
+- Assembler · ×1
+- Assembly · ×1
+- Assembly language · ×1
+- Assembly languages · ×1
+- AssemblyScript · ×1
+- Associative Programming Language · ×1
+- Atari 8-bit computers · ×1
+- Ateji PX · ×1
+- Audio programming languages · ×1
+- Authoring language · ×1
+- Authorware · ×1
+- AutoCAD · ×1
+- AutoHotKey · ×1
+- AutoHotkey · ×1
+- AutoLISP · ×1
+- Avionics programming languages · ×1
+- B5000 instruction set · ×1
+- BASIC · ×1
+- BASIC Visual Basic classic · ×1
+- BBC Micro · ×1
+- BCPL · ×1
+- BETA · ×1
+- BLISS · ×1
+- Ballerina · ×1
+- Bash · ×1
+- Batch files · ×1
+- Batch files for DOS and Windows COMMAND.COM · ×1
+- Bayesian inference using Gibbs sampling · ×1
+- BeanShell · ×1
+- Beatnik · ×1
+- Befunge · ×1
+- Bigloo · ×1
+- Binary Modular Dataflow Machine · ×1
+- Bjarne Stroustrup · ×1
+- BlackBox Component Builder · ×1
+- Blitz BASIC · ×1
+- Blitz BASIC [ 19 ] [ 20 ] [ 21 ] · ×1
+- BlitzMax · ×1
+- Blockly · ×1
+- Boehm · ×1
+- Boo · ×1
+- Borland · ×1
+- Bourne shell · ×1
+- BracketLang · ×1
+- Brainfuck · ×1
+- Burroughs B6x00-7x00 instruction set · ×1
+- Burroughs Corporation · ×1
+- Burroughs Corporation Burroughs B5000 instruction set · ×1
+- C · ×1
+- C preprocessor · ×1
+- C# · ×1
+- C++ · ×1
+- C++ modules · ×1
+- C++11 · ×1
+- C++23 · ×1
+- C++26 · ×1
+- C/AL · ×1
+- CA-IDEAL · ×1
+- CAL · ×1
+- CDC · ×1
+- CHILL · ×1
+- CHIP · ×1
+- CIL · ×1
+- CLEO · ×1
+- CLEO for Leo computers · ×1
+- CLI · ×1
+- CLI C# · ×1
+- CLIST · ×1
+- CLU · ×1
+- CMS EXEC · ×1
+- CMS Pipelines · ×1
+- COBOL · ×1
+- COMAL · ×1
+- COMMAND.COM · ×1
+- CP-6 · ×1
+- CPF · ×1
+- CPL · ×1
+- CSC · ×1
+- CSC 's GraphTalk · ×1
+- CSV · ×1
+- CTSS · ×1
+- CWIC · ×1
+- Caché ObjectScript · ×1
+- Calcpad · ×1
+- Caml · ×1
+- Carnegie Mellon University · ×1
+- Categorical · ×1
+- Category · ×1
+- Category:Extensible syntax programming languages · ×1
+- Category:Shading languages · ×1
+- Catrobat · ×1
+- Cecil · ×1
+- Ceylon · ×1
+- Ch · ×1
+- Chapel · ×1
+- Charm · ×1
+- Chef · ×1
+- Chinese BASIC · ×1
+- Chronological · ×1
+- Ciao · ×1
+- Cilk · ×1
+- Claire · ×1
+- Clang · ×1
+- Clarion · ×1
+- Class · ×1
+- Clean · ×1
+- Clickteam Fusion · ×1
+- Clipper · ×1
+- Clipper 5.3 · ×1
+- Clojure · ×1
+- Co-array Fortran · ×1
+- Cobra · ×1
+- ColdFusion · ×1
+- Collaborative human interpreter · ×1
+- Command-line interface · ×1
+- Commodore 64 · ×1
+- Common Lisp · ×1
+- Comparison · ×1
+- Comparison Timeline History · ×1
+- Comparison of assemblers · ×1
+- Comparison of multi-paradigm programming languages · ×1
+- Compiled language · ×1
+- Component Pascal · ×1
+- Component Pascal BlackBox Component Builder · ×1
+- Computer algebra systems · ×1
+- Concatenative programming language · ×1
+- Concurrent Pascal · ×1
+- Concurrent programming languages · ×1
+- Confluence · ×1
+- Constraint Handling Rules · ×1
+- Constraint programming · ×1
+- Control Language · ×1
+- CorVision · ×1
+- Crystal · ×1
+- CubeSat · ×1
+- Cuneiform · ×1
+- Curl · ×1
+- Curry · ×1
+- Cyclone · ×1
+- Cython · ×1
+- Céu · ×1
+- Cω · ×1
+- D [ 25 ] · ×1
+- D [ 7 ] · ×1
+- D with -betterC compile flag · ×1
+- DASL · ×1
+- DASL→Java · ×1
+- DATACOM/DB · ×1
+- DEC · ×1
+- DECSYSTEM-20 · ×1
+- DIBOL · ×1
+- DIGITAL Command Language · ×1
+- DOS · ×1
+- DQL · ×1
+- DRAKON · ×1
+- Dafny · ×1
+- Dart · ×1
+- Dartmouth BASIC · ×1
+- Databases · ×1
+- Dataflow programming · ×1
+- Decision tables · ×1
+- Declarative languages · ×1
+- Declarative programming · ×1
+- Declarative programming languages · ×1
+- Delphi · ×1
+- Delphi Object Pascal · ×1
+- Dennis Ritchie · ×1
+- Design by contract · ×1
+- Digital Mars · ×1
+- Distributed Application Specification Language · ×1
+- Domain-specific language · ×1
+- Domain-specific programming languages · ×1
+- Drools · ×1
+- Dylan · ×1
+- ECLiPSe · ×1
+- ECMAScript · ×1
+- ECMAScript ActionScript · ×1
+- ECMAScript AssemblyScript · ×1
+- ECMAScript for XML · ×1
+- EEL · ×1
+- ESPOL · ×1
+- ETamil · ×1
+- EXEC 2 · ×1
+- Easytrieve · ×1
+- Easytrieve report generator · ×1
+- Educational programming languages · ×1
+- Eiffel · ×1
+- Eiffel Sather · ×1
+- EiffelStudio · ×1
+- Elan · ×1
+- Elbrus 2000 · ×1
+- Elixir · ×1
+- Elm · ×1
+- Emacs Lisp · ×1
+- Embedded SQL · ×1
+- Emerald · ×1
+- Emios · ×1
+- Erlang · ×1
+- Erlang Elixir · ×1
+- Esoteric programming language · ×1
+- Esoteric programming languages · ×1
+- Etoys · ×1
+- Etoys in Squeak · ×1
+- Euler · ×1
+- Extensible Application Markup Language · ×1
+- Extension programming languages · ×1
+- Ezhil · ×1
+- F# · ×1
+- FOCAL · ×1
+- FOCUS · ×1
+- FORTRAN · ×1
+- Fabrik · ×1
+- Factor · ×1
+- Fantom · ×1
+- Fexl · ×1
+- Filetab · ×1
+- Fjölnir · ×1
+- Flex · ×1
+- Flix · ×1
+- Forth · ×1
+- Fortran · ×1
+- Fortran 2003 · ×1
+- Fortran 90 · ×1
+- Fortress · ×1
+- Fourth-generation programming languages · ×1
+- Free Pascal · ×1
+- FreeBASIC · ×1
+- FreeMat · ×1
+- Fril · ×1
+- Frink · ×1
+- Functional languages · ×1
+- Functional programming · ×1
+- Futhark · ×1
+- G · ×1
+- GAUSS · ×1
+- GNU Data Language · ×1
+- GNU E · ×1
+- GNU Flex · ×1
+- GNU Octave · ×1
+- GNU bison · ×1
+- GOAL agent programming language · ×1
+- Gambas · ×1
+- Gambit Scheme · ×1
+- Game Maker Language · ×1
+- GameMaker Language · ×1
+- Garbage collection · ×1
+- Gelato Shading Language · ×1
+- Generational · ×1
+- Gleam · ×1
+- Glulx · ×1
+- Go · ×1
+- Gosu · ×1
+- GrGen · ×1
+- Grammar-oriented programming · ×1
+- Graphics Layout Engine · ×1
+- Grasshopper · ×1
+- Groovy · ×1
+- Guile · ×1
+- HP 2100 · ×1
+- HP 3000 · ×1
+- HP 3000 "Classic" series · ×1
+- HPCC · ×1
+- Hamilton C shell · ×1
+- Harbour · ×1
+- Haskell · ×1
+- Haskell Curry · ×1
+- Hedy · ×1
+- Hewlett-Packard · ×1
+- Hewlett-Packard HP 2100 series · ×1
+- HolyC · ×1
+- Honeywell · ×1
+- Hop · ×1
+- Hope · ×1
+- Horn logic · ×1
+- Hy · ×1
+- HyperCard · ×1
+- IA-32 · ×1
+- IBM · ×1
+- IBM Informix-4GL · ×1
+- IBM PC · ×1
+- IBM PC AT · ×1
+- IBM RPG · ×1
+- IBM RS/6000 · ×1
+- IBM System/38 · ×1
+- IBM System/38 and AS/400 Control Language · ×1
+- IBM VisualAge · ×1
+- IBM [ h ] 305 · ×1
+- IBM/360 · ×1
+- IBM/360 Assembler · ×1
+- IEC 61131-3 · ×1
+- IEEE 1855 · ×1
+- INTERCAL · ×1
+- IPL-v · ×1
+- IRB · ×1
+- ISWIM · ×1
+- Icon · ×1
+- Idris · ×1
+- Impulse C · ×1
+- Intel · ×1
+- Intel 's Intel 64 · ×1
+- Intel 64 · ×1
+- Intel 8008 · ×1
+- Intel 80186 · ×1
+- Intel 80286 · ×1
+- Intel 8086 · ×1
+- Intel x86 · ×1
+- Interface description language · ×1
+- Interpreted languages · ×1
+- Io · ×1
+- J · ×1
+- J2ME · ×1
+- JASS · ×1
+- JIT · ×1
+- JOVIAL · ×1
+- JSON · ×1
+- JSON-LD · ×1
+- JScript · ×1
+- JVM · ×1
+- JVM Groovy · ×1
+- JVM Java · ×1
+- JVM bytecode · ×1
+- Janus · ×1
+- Java · ×1
+- Java Groovy · ×1
+- Java Join Java · ×1
+- Java Processing · ×1
+- Java modules · ×1
+- Java packages · ×1
+- Java via JVM bytecode · ×1
+- JavaCC · ×1
+- JavaScript · ×1
+- JavaScript [ 41 ] · ×1
+- JavaScript and some dialects · ×1
+- Jean Ichbiah · ×1
+- Jess · ×1
+- Join Java · ×1
+- Joule · ×1
+- Joy · ×1
+- Julia · ×1
+- Julia [ i ] · ×1
+- KRC · ×1
+- Kaleidoscope · ×1
+- Klerer-May System · ×1
+- Kotlin · ×1
+- Kristen Nygaard · ×1
+- Ksh · ×1
+- LFE · ×1
+- LINC-8 · ×1
+- LLVM IR · ×1
+- LOLCODE · ×1
+- LPC · ×1
+- LZX · ×1
+- LabVIEW · ×1
+- LabWindows/CVI · ×1
+- Language · ×1
+- Language H · ×1
+- Language Symbolique d'Enseignement · ×1
+- Lasso · ×1
+- Lean · ×1
+- Learn how and when to remove this message · ×1
+- Limbo · ×1
+- Linux kernel build system · ×1
+- Lisp · ×1
+- Lisp Arc · ×1
+- Lisp Clojure · ×1
+- List of SPARQL implementations · ×1
+- List of concurrent and parallel programming languages · ×1
+- List of document markup languages · ×1
+- List of educational programming languages · ×1
+- List of hardware description languages · ×1
+- List of markup languages · ×1
+- List of numerical libraries · ×1
+- List of numerical-analysis software · ×1
+- List of open-source programming languages · ×1
+- Lists · ×1
+- Little Smalltalk · ×1
+- Little b · ×1
+- Little languages · ×1
+- LiveCode · ×1
+- Logic programming languages · ×1
+- Logic-based · ×1
+- Logo · ×1
+- Lola · ×1
+- Luau · ×1
+- Lucid · ×1
+- MAPPER · ×1
+- MATLAB · ×1
+- MAXScript · ×1
+- MCP · ×1
+- MCST · ×1
+- MCST Elbrus 2000 · ×1
+- MIPS · ×1
+- ML · ×1
+- ML Caml OCaml · ×1
+- ML Standard ML Alice · ×1
+- ML/I · ×1
+- MOFM2T · ×1
+- MOO · ×1
+- MOS Technology 65xx · ×1
+- MUMPS · ×1
+- MUMPS programming language family · ×1
+- Machine languages · ×1
+- Macintosh · ×1
+- Macro · ×1
+- Macro programming languages · ×1
+- Malbolge · ×1
+- Mathcad · ×1
+- Maude system · ×1
+- Max · ×1
+- Mercury · ×1
+- Mesa · ×1
+- Message passing · ×1
+- Metaobject protocols · ×1
+- Metaprogramming · ×1
+- Microsoft Dynamics AX · ×1
+- Miranda · ×1
+- Modula · ×1
+- Modula Modula-2 · ×1
+- Modula-2 · ×1
+- Modula-3 · ×1
+- Modular programming · ×1
+- Module SQL · ×1
+- Morpho · ×1
+- Motorola 6800 · ×1
+- Motorola 68000 series · ×1
+- Mozilla Research · ×1
+- MultiLisp · ×1
+- Multics · ×1
+- Multiparadigm languages · ×1
+- Multiple dispatch · ×1
+- MyHDL · ×1
+- N3 · ×1
+- NELIAC · ×1
+- NES · ×1
+- NET · ×1
+- NEWP · ×1
+- NOS · ×1
+- NS320xx · ×1
+- NXT-G · ×1
+- National Semiconductor · ×1
+- National Semiconductor NS320xx · ×1
+- Natural language query · ×1
+- NaviServer · ×1
+- Nemerle · ×1
+- NetRexx · ×1
+- NewtonScript · ×1
+- Niklaus Wirth · ×1
+- Nim · ×1
+- Nim [ 26 ] · ×1
+- Node.js · ×1
+- Non-English-based programming languages · ×1
+- NonProcedural Language · ×1
+- Numerical programming languages · ×1
+- Nushell · ×1
+- O-Matrix · ×1
+- OCaml · ×1
+- OPS5 · ×1
+- OS/360 · ×1
+- OS/400 · ×1
+- Oberon · ×1
+- Oberon-2 · ×1
+- Object Pascal · ×1
+- Object REXX · ×1
+- ObjectPAL · ×1
+- Objective-C · ×1
+- Objective-C [ 27 ] · ×1
+- Objective-C++ · ×1
+- Obliq · ×1
+- Occam · ×1
+- Octave · ×1
+- Off-side rule · ×1
+- Off-side rule § Off-side rule languages · ×1
+- Ole-Johan Dahl · ×1
+- Opal · ×1
+- Open Object Rexx · ×1
+- Open Programming Language · ×1
+- Open Shading Language · ×1
+- OpenCL · ×1
+- OpenEdge Advanced Business Language · ×1
+- OptimJ · ×1
+- Oracle · ×1
+- Oracle Media Objects · ×1
+- Orc · ×1
+- Oriel · ×1
+- Orwell · ×1
+- Oxygene · ×1
+- Oz · ×1
+- PA-RISC · ×1
+- PCASTL · ×1
+- PDP-1 · ×1
+- PDP-10 · ×1
+- PDP-11 · ×1
+- PDP-12 · ×1
+- PDP-15 · ×1
+- PDP-4 · ×1
+- PDP-5 · ×1
+- PDP-6 · ×1
+- PDP-7 · ×1
+- PDP-8 · ×1
+- PDP-9 · ×1
+- PHP · ×1
+- PL-6 · ×1
+- PL/8 · ×1
+- PL/C · ×1
+- PL/I · ×1
+- PL/MP and PL/MI · ×1
+- PL/S · ×1
+- PL360 · ×1
+- PLEX · ×1
+- POP-11 · ×1
+- POWER · ×1
+- PROSE · ×1
+- PTQL · ×1
+- PV-Wave · ×1
+- Page description languages · ×1
+- Parser generators · ×1
+- Parsing expression grammar · ×1
+- Pascal · ×1
+- Pascal Object Pascal · ×1
+- Pascal Script · ×1
+- Pascal derivatives Component Pascal · ×1
+- Perl · ×1
+- Perl Raku · ×1
+- Persistent programming languages · ×1
+- Pharo · ×1
+- Pico · ×1
+- Pict · ×1
+- Piet · ×1
+- Pike · ×1
+- PlayStation Shader Language · ×1
+- Plus · ×1
+- Pony · ×1
+- Poplog · ×1
+- Poplog POP-11 · ×1
+- Poplog via its implementation language POP-11 · ×1
+- Power ISA · ×1
+- Power Macintosh · ×1
+- PowerPC · ×1
+- PowerShell · ×1
+- Procedural programming · ×1
+- Processing · ×1
+- Programming Language for Business · ×1
+- Programming books on Wikibooks · ×1
+- Programming language lists · ×1
+- Programming languages · ×1
+- Programming languages Comparison · ×1
+- Programming paradigm · ×1
+- Prograph · ×1
+- Progress 4GL · ×1
+- Prolog · ×1
+- Proof assistants · ×1
+- Prototype-based languages · ×1
+- Pure · ×1
+- Pure Data · ×1
+- PureBasic · ×1
+- PureScript · ×1
+- Python · ×1
+- Q · ×1
+- QL · ×1
+- QUEL query languages · ×1
+- Quartz Composer · ×1
+- Query language · ×1
+- Query languages · ×1
+- RDF data access · ×1
+- RDF query language · ×1
+- RDQL · ×1
+- REFAL · ×1
+- REPL · ×1
+- RETRIEVE · ×1
+- RISC-V · ×1
+- RPG · ×1
+- RPL · ×1
+- RUNCOM · ×1
+- Racket · ×1
+- Raku · ×1
+- Raku [ 1 ] · ×1
+- Raku [ 14 ] · ×1
+- Raku [ 2 ] [ 3 ] · ×1
+- Raku [ 39 ] · ×1
+- Raku [ 43 ] · ×1
+- Raku [ 44 ] · ×1
+- Raku [ 5 ] · ×1
+- Raku [ 50 ] · ×1
+- Raku [ 6 ] · ×1
+- Rapira · ×1
+- Rasdaman · ×1
+- React and Node/Express web applications · ×1
+- Reaktor · ×1
+- Rebol · ×1
+- Red · ×1
+- RedoxOS · ×1
+- Reflective programming · ×1
+- Regular path query · ×1
+- Revolution · ×1
+- Rexx · ×1
+- Rexx Object REXX · ×1
+- Robot programming languages · ×1
+- Rocq · ×1
+- Ruby · ×1
+- Ruby [ 42 ] · ×1
+- Ruby on Rails · ×1
+- Rust · ×1
+- Rust [ 36 ] [ 37 ] · ×1
+- Rust [ 40 ] · ×1
+- S-Lang · ×1
+- S. Tucker Taft · ×1
+- SAC · ×1
+- SARL · ×1
+- SASL · ×1
+- SCOOP · ×1
+- SETL · ×1
+- SHARE · ×1
+- SISAL · ×1
+- SMALL · ×1
+- SNOBOL · ×1
+- SP/k · ×1
+- SPARC · ×1
+- SPARK · ×1
+- SPIN · ×1
+- SQL syntax · ×1
+- SR · ×1
+- SYCL · ×1
+- SYMPL · ×1
+- SableCC · ×1
+- Sather · ×1
+- Scala · ×1
+- Scala [ 10 ] [ 11 ] · ×1
+- Scheme · ×1
+- Scheme Guile · ×1
+- Scilab · ×1
+- Scratch · ×1
+- Scripting language · ×1
+- Scripting languages · ×1
+- Seed7 · ×1
+- Self · ×1
+- Semantic query · ×1
+- Semmle · ×1
+- Seneca · ×1
+- SequenceL · ×1
+- Servo layout engine · ×1
+- Shakespeare · ×1
+- Shell · ×1
+- Simula · ×1
+- Simulation programming languages · ×1
+- Simulink · ×1
+- Skyline operator · ×1
+- Smalltalk · ×1
+- Smalltalk platform independent VM bytecode · ×1
+- Snap! · ×1
+- Solidity [ 13 ] · ×1
+- Some scripting languages · ×1
+- Source · ×1
+- Spatial query · ×1
+- Speakeasy · ×1
+- Spin · ×1
+- Spreadsheets · ×1
+- Squeak · ×1
+- Squeak Scratch · ×1
+- Squirrel · ×1
+- Stack-oriented programming languages · ×1
+- Standard ML · ×1
+- Statistical programming languages · ×1
+- StreamBase StreamSQL EventFlow · ×1
+- StreamSQL · ×1
+- Subtext · ×1
+- Sun · ×1
+- Sun Microsystems · ×1
+- Super Nintendo Entertainment System · ×1
+- SuperCollider · ×1
+- Swift · ×1
+- Synchronous programming languages · ×1
+- Sysquake · ×1
+- System/360 · ×1
+- System/360 and successors · ×1
+- Systems programming languages · ×1
+- TACL · ×1
+- TRAC · ×1
+- TTM · ×1
+- TUTOR · ×1
+- Tea · ×1
+- TerminusDB · ×1
+- This list may not reflect recent changes · ×1
+- Timeline · ×1
+- Tiny C Compiler · ×1
+- ToonTalk · ×1
+- TorqueScript · ×1
+- Transformation language · ×1
+- Transformation languages · ×1
+- Triton · ×1
+- Turbo Pascal · ×1
+- Turing · ×1
+- TypeScript · ×1
+- Typesetting programming languages · ×1
+- UCSD Pascal · ×1
+- UNIVAC · ×1
+- UNIVAC [ h ] 30-bit computers · ×1
+- Ubercode · ×1
+- Uniface · ×1
+- Unified Parallel C · ×1
+- Unisys/Sperry · ×1
+- Unix shell · ×1
+- Unix-like · ×1
+- UnrealScript · ×1
+- Ur · ×1
+- V · ×1
+- V [ 30 ] · ×1
+- VAX · ×1
+- VB.NET · ×1
+- VBScript · ×1
+- VEE · ×1
+- VIC-20 · ×1
+- VM · ×1
+- VMS · ×1
+- Vala · ×1
+- Vala [ 31 ] · ×1
+- Video game programming languages · ×1
+- Vienna Development Method · ×1
+- VisSim · ×1
+- Visual Basic · ×1
+- Visual Basic .NET · ×1
+- Visual Basic for Applications · ×1
+- Visual DataFlex · ×1
+- Visual FoxPro · ×1
+- Visual Prolog · ×1
+- Visual programming languages · ×1
+- VisualWorks · ×1
+- Vvvv · ×1
+- WOQL · ×1
+- Web Coverage Processing Service · ×1
+- WebDNA · ×1
+- WebMethods Flow · ×1
+- Western Design Center · ×1
+- Whitespace · ×1
+- Wikibooks · ×1
+- Windows · ×1
+- Windows NT · ×1
+- Windows PowerShell · ×1
+- Windows batch scripting · ×1
+- Wolfram Mathematica · ×1
+- X++ · ×1
+- X10 · ×1
+- XML · ×1
+- XML data access · ×1
+- XML transformation language · ×1
+- XOD · ×1
+- XOTcl · ×1
+- XPL · ×1
+- XSLT [ citation needed ] · ×1
+- XSLT is the best known XML transformation language · ×1
+- Xerox PARC · ×1
+- Xojo · ×1
+- YASS · ×1
+- Yorick · ×1
+- Z-code · ×1
+- ZPL · ×1
+- Zig · ×1
+- Zilog Z80 · ×1
+- bash · ×1
+- bc · ×1
+- below · ×1
+- classic · ×1
+- cleanup · ×1
+- cmd.exe · ×1
+- csh · ×1
+- dBase · ×1
+- descend from or are strongly influenced by C · ×1
+- eC · ×1
+- eXtensible Stylesheet Language Transformations · ×1
+- eager · ×1
+- ezhil · ×1
+- fish · ×1
+- generic · ×1
+- iOS · ×1
+- ksh · ×1
+- lazy · ×1
+- list · ×1
+- logic · ×1
+- macOS · ×1
+- macros · ×1
+- methods · ×1
+- mruby · ×1
+- objects · ×1
+- occam · ×1
+- occam-π · ×1
+- octal · ×1
+- parsers · ×1
+- program · ×1
+- rc · ×1
+- scalars · ×1
+- sh · ×1
+- stack · ×1
+- tcsh · ×1
+- vectors · ×1
+- visual · ×1
+- x86-64 · ×1
+- z/Architecture · ×1
+- zsh · ×1
+- λProlog · ×1

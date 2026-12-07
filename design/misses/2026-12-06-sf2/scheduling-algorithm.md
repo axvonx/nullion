@@ -1,0 +1,364 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## scheduling-algorithm · Name a scheduling algorithm
+- 3.5G · ×1
+- A survey on cellular networks packet scheduling · ×1
+- ADR · ×1
+- AIX CPU monitoring and tuning · ×1
+- API · ×1
+- Abstract factory · ×1
+- Active object · ×1
+- Active record · ×1
+- Activity selection problem · ×1
+- Adapter · ×1
+- Aging · ×1
+- Alan Cox · ×1
+- Algorithms · ×1
+- Almost no overhead · ×1
+- Amiga OS · ×1
+- Anti-pattern · ×1
+- Architectural pattern · ×1
+- Architectural patterns · ×1
+- Architectures · ×1
+- Automated planning and scheduling · ×1
+- Balking · ×1
+- Behavioral · ×1
+- Binding properties · ×1
+- Blackboard · ×1
+- Books · ×1
+- Boot loader · ×1
+- Brain Fuck · ×1
+- Bridge · ×1
+- Brief discussion of Job Scheduling algorithms · ×1
+- Broker · ×1
+- Builder · ×1
+- Bus error · ×1
+- Business delegate · ×1
+- CPU time · ×1
+- CPU-bound · ×1
+- Carbon · ×1
+- Category:Optimal scheduling · ×1
+- Category:Scheduling algorithms · ×1
+- Chain of responsibility · ×1
+- Christopher Alexander · ×1
+- Command · ×1
+- Command-line interface · ×1
+- Communities · ×1
+- Comparison · ×1
+- Completely Fair · ×1
+- Components · ×1
+- Composite · ×1
+- Composite entity · ×1
+- Composition over inheritance · ×1
+- Computer network · ×1
+- Con Kolivas · ×1
+- Concurrency patterns · ×1
+- Context switch · ×1
+- Context switches · ×1
+- Control block · ×1
+- Cooperative · ×1
+- Cooperative scheduler · ×1
+- Creational · ×1
+- Critical path method · ×1
+- Data access object · ×1
+- Data transfer object · ×1
+- Decorator · ×1
+- Defragmentation · ×1
+- Delegation · ×1
+- Dependency injection · ×1
+- Design Patterns · ×1
+- Device driver · ×1
+- Device file · ×1
+- Directed acyclic graph · ×1
+- Disk · ×1
+- Disk scheduling algorithms · ×1
+- Distributed · ×1
+- Double-checked locking · ×1
+- Douglas Schmidt · ×1
+- Dynamic priority scheduling · ×1
+- ECS · ×1
+- Effectiveness is completely dependent on the implementation · ×1
+- Embedded · ×1
+- Enterprise Integration Patterns · ×1
+- Erich Gamma · ×1
+- Event chain diagram · ×1
+- Event chain methodology · ×1
+- Event-based asynchronous · ×1
+- Exokernel · ×1
+- Exponential backoff · ×1
+- Facade · ×1
+- Factory method · ×1
+- File attribute · ×1
+- File system · ×1
+- File system Virtual · ×1
+- Fixed-priority pre-emptive · ×1
+- Fixed-priority preemptive · ×1
+- Flow-shop scheduling · ×1
+- Flyweight · ×1
+- Forensic engineering · ×1
+- FreeBSD · ×1
+- Front controller · ×1
+- Gang of Four patterns · ×1
+- General · ×1
+- General protection fault · ×1
+- Grady Booch · ×1
+- Graphical path method · ×1
+- Guard clause · ×1
+- Guarded suspension · ×1
+- HAL · ×1
+- HSDPA · ×1
+- Hobbyist · ×1
+- Hybrid · ×1
+- I/O scheduling · ×1
+- I/O-bound · ×1
+- ISBN · ×1
+- Identity map · ×1
+- Information on the Linux 2.6 O · ×1
+- Ingo Molnar · ×1
+- Inode · ×1
+- Inter-process communication · ×1
+- Intercepting filter · ×1
+- Interceptor · ×1
+- Interpreter · ×1
+- Interrupt · ×1
+- Interruptible operating system · ×1
+- Inversion of control · ×1
+- It is based on queuing · ×1
+- Iterator · ×1
+- Jim Coplien · ×1
+- Job scheduler · ×1
+- Job-shop scheduling · ×1
+- John Vlissides · ×1
+- Join · ×1
+- Journal · ×1
+- Just enough · ×1
+- Kent Beck · ×1
+- Kernel · ×1
+- Kerneltrap · ×1
+- LTE · ×1
+- Large-scale cluster management at Google with Borg · ×1
+- Lazy loading · ×1
+- Linda Rising · ×1
+- Linear scheduling method · ×1
+- Linux · ×1
+- Linux distributions · ×1
+- Linux kernel · ×1
+- Linux kernel 2.6.0 · ×1
+- Linux kernel 2.6.23 · ×1
+- Linux kernel 6.6 and later · ×1
+- Linux kernel before 2.6.0 · ×1
+- Linux kernel process schedulers · ×1
+- Linux kernel § Scheduling · ×1
+- List · ×1
+- Live USB · ×1
+- Loadable kernel module · ×1
+- Lock · ×1
+- MS-DOS · ×1
+- MVC · ×1
+- MVI · ×1
+- MVP · ×1
+- MVVM · ×1
+- Mac OS 9 · ×1
+- Management · ×1
+- Martin Fowler · ×1
+- May not be optimal for all applications · ×1
+- Me · ×1
+- Mediator · ×1
+- Memento · ×1
+- Memory · ×1
+- Method chaining · ×1
+- Microkernel · ×1
+- Microsoft Windows · ×1
+- Mobile · ×1
+- Mock object · ×1
+- Modified due-date scheduling heuristic · ×1
+- Monitor · ×1
+- Monolithic · ×1
+- Multikernel · ×1
+- Multiprocessor Scheduling · ×1
+- Multitasking · ×1
+- Multitasking Cooperative · ×1
+- Multitier architecture · ×1
+- Naked objects · ×1
+- NetBSD · ×1
+- Network · ×1
+- Network scheduler · ×1
+- Network scheduling algorithms · ×1
+- No resource starvation problems · ×1
+- Null object · ×1
+- O · ×1
+- OFDMA · ×1
+- OS/360 · ×1
+- Object pool · ×1
+- Object-oriented · ×1
+- Observer · ×1
+- Open-shop scheduling · ×1
+- Operating System · ×1
+- Operating Systems · ×1
+- Operating Systems Internals and Design Principles · ×1
+- Operating systems · ×1
+- Optimal scheduling · ×1
+- Other · ×1
+- Other patterns · ×1
+- Paging · ×1
+- Partition · ×1
+- People · ×1
+- Portland Pattern Repository · ×1
+- Preboot Execution Environment · ×1
+- Preemptive · ×1
+- Priority inversion · ×1
+- Proactor · ×1
+- Process · ×1
+- Process Contention Scope · ×1
+- Process states · ×1
+- Processor affinity · ×1
+- Processor scheduling · ×1
+- Processor scheduling algorithms · ×1
+- Proportional share · ×1
+- Protection · ×1
+- Protection ring · ×1
+- Prototype · ×1
+- Proxy · ×1
+- Publish–subscribe · ×1
+- Queuing theory · ×1
+- Ralph Johnson · ×1
+- Reactor · ×1
+- Read–write lock · ×1
+- Real-time · ×1
+- Related · ×1
+- Resource starvation · ×1
+- Robert Martin · ×1
+- Rump kernel · ×1
+- SMP · ×1
+- SUSE Linux Enterprise Server · ×1
+- Scheduled-task pattern · ×1
+- Scheduler · ×1
+- Scheduling · ×1
+- Scheduling starvation · ×1
+- Segmentation fault · ×1
+- Semaphore · ×1
+- Sequence step algorithm · ×1
+- Servant · ×1
+- Service locator · ×1
+- Shell · ×1
+- Shell Command-line interface · ×1
+- Singleton · ×1
+- Software design patterns · ×1
+- Solaris · ×1
+- Specification · ×1
+- Starvation · ×1
+- State · ×1
+- Statistical time-division multiplexing · ×1
+- Stochastic scheduling · ×1
+- Storage · ×1
+- Strategy · ×1
+- Structural · ×1
+- Supercomputer · ×1
+- Switching to user mode · ×1
+- System Contention Scope · ×1
+- System resource · ×1
+- TORSCHE Scheduling Toolbox for Matlab · ×1
+- Template method · ×1
+- Template:Processor scheduling · ×1
+- The Hillside Group · ×1
+- This list may not reflect recent changes · ×1
+- Thread · ×1
+- Thread Control block · ×1
+- Thread Manager · ×1
+- Thread pool · ×1
+- Thread-local storage · ×1
+- Time-sharing · ×1
+- Time-utility function · ×1
+- Timeline · ×1
+- Turnaround time · ×1
+- Twin · ×1
+- Two-level · ×1
+- Two-level scheduling · ×1
+- Type tunnel · ×1
+- Unikernel · ×1
+- Usage share · ×1
+- User features comparison · ×1
+- User interface · ×1
+- User space and kernel space · ×1
+- Variants · ×1
+- Virtual · ×1
+- Virtual tape library · ×1
+- Visitor · ×1
+- Ward Cunningham · ×1
+- Windows 3.1x · ×1
+- Windows 95 · ×1
+- Windows NT · ×1
+- Windows Task Scheduler · ×1
+- Windows Vista · ×1
+- Work-conserving scheduler · ×1
+- Workload Manager · ×1
+- automatic control · ×1
+- batch processing · ×1
+- blocking function · ×1
+- cache thrashing · ×1
+- central processing unit · ×1
+- channel state information · ×1
+- citation needed · ×1
+- classic Mac OS · ×1
+- classic Mac OS pre-9 · ×1
+- computer clusters · ×1
+- computer multitasking · ×1
+- computer networks · ×1
+- computing · ×1
+- concurrent systems · ×1
+- cooperative · ×1
+- cycle counter register · ×1
+- deadlines · ×1
+- demand paging · ×1
+- dynamic channel allocation · ×1
+- eBPF · ×1
+- embedded systems · ×1
+- execution model · ×1
+- expansion cards · ×1
+- fair scheduling · ×1
+- frequency-domain equalization · ×1
+- hard disk drive · ×1
+- hexagonal · ×1
+- interrupt · ×1
+- job scheduler · ×1
+- kernel space · ×1
+- load balancing · ×1
+- macOS · ×1
+- makespan · ×1
+- maximum throughput · ×1
+- network links · ×1
+- operating systems · ×1
+- packet networks · ×1
+- packet schedulers · ×1
+- packet-switched · ×1
+- page faulting · ×1
+- preemptive · ×1
+- print spooler · ×1
+- priority queue · ×1
+- process scheduler · ×1
+- processes · ×1
+- processor affinity · ×1
+- processors · ×1
+- quality of service · ×1
+- real-time · ×1
+- red–black tree · ×1
+- render farms · ×1
+- resource starvation · ×1
+- resources · ×1
+- response time · ×1
+- robotics · ×1
+- run queue · ×1
+- runqueue · ×1
+- shared memory · ×1
+- software interrupts · ×1
+- statistical multiplexing · ×1
+- supercomputers · ×1
+- symmetric multiprocessing · ×1
+- system call · ×1
+- system spectral efficiency · ×1
+- thread pool · ×1
+- throughput · ×1
+- userspace · ×1
+- vertical · ×1
+- wait time · ×1
+- work-conserving scheduler · ×1

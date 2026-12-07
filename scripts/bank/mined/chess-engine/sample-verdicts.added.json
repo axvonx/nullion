@@ -1,0 +1,42 @@
+{
+ "Hydra": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Hydra was a dedicated chess machine, documented in Wikipedia's Computer chess and Chess computers categories and on the Chess Programming Wiki. Its tier fits as deep specialist knowledge."
+ },
+ "Pocket Fritz": {
+  "member": false,
+  "tier_ok": false,
+  "why": "This is a handheld version of the Fritz engine, a version variant of the Fritz answer class. Its race tier is too deep for a Fritz-family name."
+ },
+ "ChipTest": {
+  "member": true,
+  "tier_ok": true,
+  "why": "ChipTest was a Carnegie Mellon chess program, listed in the Computer chess and Chess computers categories and documented on the Chess Programming Wiki. Heisenbug suits an obscure historical program."
+ },
+ "Nolot": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Nolot is a historical chess program listed in the Computer chess category with a Wikipedia article. Deep-internals tier fits."
+ },
+ "ChessMachine": {
+  "member": false,
+  "tier_ok": true,
+  "why": "The name is a generic description of a chess computer collapsed into one word, not a specific engine name. The Belle line sits beside it and does not establish it as a name."
+ },
+ "Mephisto": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Mephisto is a line of dedicated chess computers from Hegener & Glaser, listed in the Computer chess and Chess computers categories and documented on the Chess Programming Wiki. Race matches the scope's example tier."
+ },
+ "Brains in Bahrain": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Brains in Bahrain is a historical chess program listed in the Computer chess category with a Wikipedia article. Heisenbug matches the scope's historical-program examples."
+ },
+ "Cray Blitz": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Cray Blitz was a chess program written for Cray supercomputers, listed in the Computer chess and Chess computers categories and documented on the Chess Programming Wiki. Race suits a specialist name."
+ }
+}

@@ -70,3 +70,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/clustering-algorithm.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:21 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Web-scale k-means clustering (Sculley's paper describes mini-batch k-means, a variant of k-means. The name is a paper-title fragment rather than a canonical name, and no source evidence was recorded.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Consensus clustering, LEACH, Nearest-neighbor chain algorithm, Normalized cut, HCS clustering algorithm, Correlation clustering.
+- Folded into an existing answer as an alias (2): Multiclass spectral clustering -> spectral clustering, Ward hierarchical clustering -> Ward's method.
+- Rejected to design/inbox-rejected/clustering-algorithm.md: 0.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:47 UTC (Sonnet; precision check 2/2)
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Web-scale k-means clustering, Genie.
+- Folded into an existing answer as an alias (1): Forgy's algorithm -> k-means.
+- Rejected to design/inbox-rejected/clustering-algorithm.md: 4.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

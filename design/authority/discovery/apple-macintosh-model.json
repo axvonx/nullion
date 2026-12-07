@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Mac_models",
+   "why": "Wikipedia's list of Mac models in order of release, from the 1984 Macintosh to current models. It also includes the Lisa and Apple Network Server."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Mac_models_grouped_by_CPU_type",
+   "why": "The same Mac models again, sorted by processor family (68k, PowerPC, Intel, Apple silicon). Useful for checking the first list and catching variants."
+  },
+  {
+   "url": "https://everymac.com/systems/by_year/index-macs-mac-clones-by-year.html",
+   "why": "EveryMac's year-by-year index of every Mac model. It also lists Mac clones, which should be filtered out."
+  },
+  {
+   "url": "https://everymac.com/systems/apple/index-apple-specs-applespec.html",
+   "why": "EveryMac's spec index grouped by product line across all four eras (Classic, II, LC, Centris, Quadra, Performa, Power Mac, PowerBook, iMac, MacBook and more), with links to each model."
+  },
+  {
+   "url": "https://github.com/kyle-seongwoo-jun/apple-device-identifiers",
+   "why": "A maintained GitHub source table: a macOS JSON file that maps model identifiers to readable Mac model names. Easy for a script to parse."
+  },
+  {
+   "url": "https://www.macobserver.com/?p=406799",
+   "why": "Mac Observer's full list of Macs in release order, for cross-checking."
+  }
+ ]
+}

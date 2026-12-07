@@ -1,0 +1,337 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## stream-processing-system · Name a stream processing system
+- + Submit a List · ×1
+- Abductive logic · ×1
+- About · ×1
+- Actions · ×1
+- Activity · ×1
+- Aeron · ×1
+- Akka · ×1
+- Algebraic modeling · ×1
+- All Features · ×1
+- All-pairs shortest path · ×1
+- Amazon Kinesis Streams · ×1
+- Amazon Web Services · ×1
+- Amdahl's law · ×1
+- Amiga blitter · ×1
+- Anonymous function · ×1
+- Answer set · ×1
+- Apache Edgent · ×1
+- Apache Flume · ×1
+- Apache Kafka · ×1
+- Apache Kafka Streams · ×1
+- Apache NiFi · ×1
+- Apache Pekko · ×1
+- Apache Pulsar · ×1
+- Apache RocketMQ · ×1
+- Apache SAMOA · ×1
+- Apache Samoa · ×1
+- Apache Spark Streaming · ×1
+- Apache StormCrawler · ×1
+- Apache StreamPipes · ×1
+- Applications and Tools · ×1
+- ArkFlow · ×1
+- Array processing · ×1
+- Associative processing · ×1
+- Ateji PX · ×1
+- AthenaX · ×1
+- AutoMQ · ×1
+- Benchmark · ×1
+- Benchmarks · ×1
+- Benthos · ×1
+- Beowulf cluster · ×1
+- Blog · ×1
+- Branches · ×1
+- Breadth-first search · ×1
+- Brooklin · ×1
+- Bruin · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- By Industry Healthcare · ×1
+- CAL Actor Language · ×1
+- CONTRIBUTING.md · ×1
+- Cache coherence · ×1
+- Cache invalidation · ×1
+- Cache stampede · ×1
+- Camus · ×1
+- CapyMOA · ×1
+- Cell Broadband Engine · ×1
+- Cell processor · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Clink · ×1
+- Closed Source · ×1
+- Cloud computing · ×1
+- Clustered multi-thread · ×1
+- Coarray Fortran · ×1
+- CocoIndex · ×1
+- Code · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Computer cluster · ×1
+- Computer network · ×1
+- Concord · ×1
+- Concurrent OO · ×1
+- Concurrent logic · ×1
+- Constraint logic · ×1
+- Contact · ×1
+- Context Awesome · ×1
+- Contributing · ×1
+- Cost efficiency · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DSL · ×1
+- Daggy · ×1
+- Data Pipeline · ×1
+- Data stream mining · ×1
+- DataSketches · ×1
+- DataSketches [Java] · ×1
+- Databus · ×1
+- Dataflow architecture · ×1
+- Dataflow programming · ×1
+- Dependent types · ×1
+- Design by contract · ×1
+- Deterministic algorithm · ×1
+- Developer articles · ×1
+- Dimension reduction · ×1
+- Discussions · ×1
+- Distributed computing · ×1
+- Docs · ×1
+- Documentation · ×1
+- Embarrassingly parallel · ×1
+- Engines and Platforms · ×1
+- Enterprises · ×1
+- Events & webinars · ×1
+- Eventum · ×1
+- Explicit parallelism · ×1
+- Explore Trending repos · ×1
+- FS2 · ×1
+- FastStream · ×1
+- Filament · ×1
+- Financial services · ×1
+- Flotilla · ×1
+- Flow-based programming · ×1
+- Fluvio · ×1
+- Flynn's taxonomy · ×1
+- Flynn's taxonomy SISD · ×1
+- Fork 335 · ×1
+- Functional logic · ×1
+- Functional reactive · ×1
+- Gazette · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Global Arrays · ×1
+- Government · ×1
+- Graph rewriting · ×1
+- Grid computer · ×1
+- Gustafson's law · ×1
+- HStreamDB · ×1
+- Halmstad University · ×1
+- Hardware acceleration · ×1
+- Hardware scout · ×1
+- Healthcare · ×1
+- Immutable object · ×1
+- Implicit parallelism · ×1
+- Inductive logic · ×1
+- Insights · ×1
+- Instruction window · ×1
+- Integrations · ×1
+- Intel Ct · ×1
+- Interface description · ×1
+- IoT · ×1
+- Issues 6 · ×1
+- Jackson structures · ×1
+- Java virtual machine · ×1
+- Jubatus · ×1
+- KSQL [Java] · ×1
+- Kahn process networks · ×1
+- Karp–Flatt metric · ×1
+- Kzmlabs StateFun Actors · ×1
+- LaminarDB · ×1
+- Libraries · ×1
+- LightSaber · ×1
+- List comprehension · ×1
+- LogDevice · ×1
+- Maki Nage · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Manycore processor · ×1
+- Massively parallel · ×1
+- Matrix multiplication · ×1
+- MediaPipe · ×1
+- Memory coherence · ×1
+- Memory shared · ×1
+- Metaq · ×1
+- Minimum spanning trees · ×1
+- Monix · ×1
+- Multitier programming · ×1
+- NATS Streaming · ×1
+- NATS streaming · ×1
+- NATS streaming [Go] · ×1
+- NSQ · ×1
+- NVIDIA DeepStream SDK · ×1
+- Name · ×1
+- Natural language · ×1
+- NebulaStream · ×1
+- Nested function · ×1
+- Non-blocking algorithm · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Numaflow · ×1
+- Numalogic · ×1
+- Nussknacker · ×1
+- OLake · ×1
+- Online Machine Learning · ×1
+- Onyx · ×1
+- Organic computing · ×1
+- PEM model · ×1
+- PRAM model · ×1
+- Page description · ×1
+- Parallel Extensions · ×1
+- Parallel algorithm · ×1
+- Parallel computing · ×1
+- Parallel slowdown · ×1
+- Partial application · ×1
+- Partners · ×1
+- Pipelined processing · ×1
+- Pipelined processor · ×1
+- Pipes and filters · ×1
+- Point-free style · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Probabilistic logic · ×1
+- Program synthesis · ×1
+- Programming paradigms · ×1
+- Projects · ×1
+- Proton · ×1
+- Pull requests · ×1
+- Pull requests 3 · ×1
+- Pulsar · ×1
+- Purely functional · ×1
+- PySAD · ×1
+- Quix Streams · ×1
+- README · ×1
+- README.md · ×1
+- Race condition · ×1
+- Readings · ×1
+- Readme · ×1
+- Real Time Analytics · ×1
+- Real-time computing · ×1
+- Redpanda · ×1
+- Redpanda Connect · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- River · ×1
+- RudderStack · ×1
+- SABER · ×1
+- SAT solvers · ×1
+- SIMD Array processing · ×1
+- SIMD within a register · ×1
+- SPQR · ×1
+- SQLFlow · ×1
+- Scramjet C++ · ×1
+- Scramjet Cloud Platform · ×1
+- Scramjet Python · ×1
+- Scramjet TypeScript · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Self-modifying code · ×1
+- SensorBee · ×1
+- Separation of concerns · ×1
+- Skip to content · ×1
+- Skip to main content · ×1
+- Small and medium teams · ×1
+- Software lockout · ×1
+- Squall · ×1
+- Stanford University · ×1
+- Startups · ×1
+- Status · ×1
+- StormCV · ×1
+- Stream Ops · ×1
+- Stream Processors · ×1
+- Stream processing · ×1
+- StreamAlert · ×1
+- StreamCQL · ×1
+- StreamFlow · ×1
+- StreamPulse · ×1
+- Streamdal · ×1
+- Streaming Application · ×1
+- Streaming Engine · ×1
+- Streaming Library · ×1
+- Streaming SQL · ×1
+- Streaming algorithm · ×1
+- StreamingBandit · ×1
+- Streamline · ×1
+- Streamparse · ×1
+- Streamz · ×1
+- Structured concurrency · ×1
+- Substation · ×1
+- Summingbird · ×1
+- Superscalar processor · ×1
+- Suro · ×1
+- Swave · ×1
+- Systolic array · ×1
+- Tags · ×1
+- Teknek · ×1
+- Terms · ×1
+- Texas Instruments · ×1
+- The world beyond batch · ×1
+- Tigon · ×1
+- Toolkit · ×1
+- Training · ×1
+- Trending repos · ×1
+- Tributary · ×1
+- Trust Center · ×1
+- Turbine · ×1
+- University of Denver · ×1
+- University of Waterloo · ×1
+- Vector processor · ×1
+- View all files · ×1
+- Wally · ×1
+- Why GitHub · ×1
+- Wiki · ×1
+- WindFlow · ×1
+- Wingfoil · ×1
+- Yurita · ×1
+- aalhour · ×1
+- aeron · ×1
+- akka · ×1
+- brooklin · ×1
+- camus · ×1
+- camus [Java] · ×1
+- coast · ×1
+- concord · ×1
+- databus · ×1
+- eKuiper · ×1
+- flotilla · ×1
+- flume · ×1
+- hailstorm · ×1
+- heron · ×1
+- inGestr · ×1
+- jubatus · ×1
+- metaq · ×1
+- monix · ×1
+- mupd8 · ×1
+- nsq · ×1
+- pulsar · ×1
+- samza-luwak · ×1
+- sensorbee · ×1
+- squall · ×1
+- storm-benchmark · ×1
+- storm-crawler · ×1
+- storm-perf-test · ×1
+- straw · ×1
+- streamDM · ×1
+- streaming · ×1
+- summingbird · ×1
+- suro · ×1
+- tech-blog · ×1
+- tigon · ×1
+- travis.yml · ×1
+- trident-ml · ×1
+- yurita · ×1

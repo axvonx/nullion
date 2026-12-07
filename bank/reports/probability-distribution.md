@@ -120,3 +120,14 @@ Bit Flip:
 | precision | done | 7 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:01 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (31): one-hot categorical, Crystal Ball function, Box–Cox distribution, circular uniform, complex inverse Wishart, continuous binomial, discrete phase-type, displaced Poisson, generalized integer gamma, generalized multivariate log-gamma, grouped Dirichlet, inverse matrix gamma, log-t, generalized log-series, matrix gamma, matrix variate Dirichlet, matrix F, modified Kumaraswamy, noncentral chi, parabolic fractal, poly-Weibull, shifted log-logistic, skew elliptical, continuous-categorical, Epanechnikov distribution, biweight distribution, triweight distribution, Kaniadakis distribution, Taleb distribution, zero-inflated Poisson, zero-inflated negative binomial.
+- Folded into an existing answer as an alias (1): four-parameter beta -> beta.
+- Rejected to design/inbox-rejected/probability-distribution.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

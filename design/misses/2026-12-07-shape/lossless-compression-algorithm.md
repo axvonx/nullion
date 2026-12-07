@@ -1,0 +1,540 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## lossless-compression-algorithm · Name a lossless compression algorithm
+- 4G Wireless · ×1
+- 802.11g · ×1
+- ARPA Registry · ×1
+- About · ×1
+- About Us · ×1
+- Abuse Information · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Archive · ×1
+- BUILD.md · ×1
+- Benchmark · ×1
+- Blog · ×1
+- Bootswatch · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C API Reference · ×1
+- C User Guide · ×1
+- CC0 · ×1
+- CHANGELOG · ×1
+- CONTRIBUTING.md · ×1
+- COPYING · ×1
+- CSV · ×1
+- Cable Internet · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compression Ratio · ×1
+- Compression Ratio vs. Compression Speed · ×1
+- Compression Ratio vs. Decompression Speed · ×1
+- Compression Speed · ×1
+- Compression Speed vs. Decompression Speed · ×1
+- Compressor · ×1
+- Compressor name · ×1
+- Contact · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DPCM ADPCM · ×1
+- Decompression Speed · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Domain Names · ×1
+- Domains · ×1
+- Encode.ru Thread · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- FT FFT · ×1
+- Financial services · ×1
+- Fork 226 · ×1
+- GiB/s · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go · ×1
+- Government · ×1
+- HTML · ×1
+- HTTP Content Coding Registry · ×1
+- HTTP Forwarded Parameters · ×1
+- HTTP Preferences · ×1
+- HTTP Range Unit Registry · ×1
+- HTTP Transfer Coding Registry · ×1
+- Healthcare · ×1
+- ICANN · ×1
+- IDN Repository · ×1
+- IETF Review · ×1
+- INT Registry · ×1
+- IRC · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issue Tracker · ×1
+- Issues 14 · ×1
+- JPEG 2000 · ×1
+- JPEG XL · ×1
+- JPEG XR · ×1
+- JSR 200 · ×1
+- John Rose · ×1
+- John.Rose&Sun.COM · ×1
+- Julian Reschke · ×1
+- KiB/s · ×1
+- Kumar Srinivasan · ×1
+- Kumar.Srinivasan&Sun.COM · ×1
+- LICENSE · ×1
+- LPC ACELP · ×1
+- LZ77 + ANS LZFSE · ×1
+- LZ77/LZSS · ×1
+- Large Text Compression Benchmark · ×1
+- Library Name · ×1
+- LibreOffice Calc · ×1
+- License · ×1
+- Licensing Terms · ×1
+- MPEG-4 SLS · ×1
+- Mailing List · ×1
+- Makefile · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Maximum Compression · ×1
+- MiB/s · ×1
+- Name · ×1
+- News · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Number Registries · ×1
+- Number Resources · ×1
+- Numbers · ×1
+- OData Version 4.01 Part 1 · ×1
+- OS X · ×1
+- Optimal Codecs · ×1
+- Partners · ×1
+- Performance · ×1
+- Preference · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Protocol Registries · ×1
+- Protocols · ×1
+- Public Technical Identifiers · ×1
+- Pull requests · ×1
+- README · ×1
+- README.md · ×1
+- RFC 1950 · ×1
+- RFC 1951 · ×1
+- RFC 1952 · ×1
+- RFC 2616 · ×1
+- RFC 4918 · ×1
+- RFC 7239 · ×1
+- RFC 7240 · ×1
+- RFC 7932 · ×1
+- RFC 8144 · ×1
+- RFC 8188 · ×1
+- RFC 8674 · ×1
+- RFC 8878 · ×1
+- RFC 9110 · ×1
+- RFC 9112 · ×1
+- RFC 9659 · ×1
+- RFC 9842 · ×1
+- RIR Allocation Data · ×1
+- Readme · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Results Table · ×1
+- Root Zone Registry · ×1
+- Round-Trip vs. Compression Ratio · ×1
+- SSD · ×1
+- Sandstone · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Silesia compression corpus · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Specification Required · ×1
+- Squash · ×1
+- Squash Compression Benchmark · ×1
+- Squeeze Chart · ×1
+- Stack Overflow · ×1
+- Star 1.1k · ×1
+- Startups · ×1
+- Status · ×1
+- Support · ×1
+- Support Customer support · ×1
+- Support Mailing List · ×1
+- TXT · ×1
+- Tags · ×1
+- Terms · ×1
+- Terms of Service · ×1
+- The Organization · ×1
+- Time Zone Database · ×1
+- Training · ×1
+- Transfer + Processing · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- View all files · ×1
+- W3C Recommendation · ×1
+- Why GitHub · ×1
+- Wiki · ×1
+- World Compression Challenge · ×1
+- XML · ×1
+- Zig · ×1
+- access to the raw data · ×1
+- aceapex 1.0.1 -1 · ×1
+- aceapex 1.0.1 -2 · ×1
+- aceapex 2.6.6 · ×1
+- add a Windows API plugin · ×1
+- aes128gcm · ×1
+- an entry in the FAQ · ×1
+- aocl-compression 6.0.0 · ×1
+- azure-pipelines.yml · ×1
+- benchmark · ×1
+- benchmark.c · ×1
+- benchmarking · ×1
+- binary prefixes · ×1
+- brieflz 1.3.0 · ×1
+- brieflz 1.3.0 -1 · ×1
+- brieflz 1.3.0 -3 · ×1
+- brieflz 1.3.0 -6 · ×1
+- brieflz 1.3.0 -8 · ×1
+- brotli 1.2.0 · ×1
+- brotli 1.2.0 -0 · ×1
+- brotli 1.2.0 -11 · ×1
+- brotli 1.2.0 -2 · ×1
+- brotli 1.2.0 -5 · ×1
+- brotli 1.2.0 -8 · ×1
+- bsc 3.3.12 -m0 -e1 · ×1
+- bsc 3.3.12 -m4 -e1 · ×1
+- bsc 3.3.12 -m5 -e1 · ×1
+- bsc 3.4.1 · ×1
+- bzip2 1.0.8 · ×1
+- bzip2 1.0.8 -1 · ×1
+- bzip2 1.0.8 -5 · ×1
+- bzip2 1.0.8 -9 · ×1
+- bzip3 1.5.4 · ×1
+- bzip3 1.5.4 -1 · ×1
+- bzip3 1.5.4 -5 · ×1
+- bzip3 1.5.4 -9 · ×1
+- choose a machine · ×1
+- comments powered by Disqus · ×1
+- compress · ×1
+- compression · ×1
+- compressor · ×1
+- contributing · ×1
+- crush 1.0 · ×1
+- crush 1.0 -0 · ×1
+- crush 1.0 -2 · ×1
+- csc 2016-10-13 · ×1
+- density 0.16.6 · ×1
+- density 0.16.6 -1 · ×1
+- density 0.16.6 -2 · ×1
+- density 0.16.6 -3 · ×1
+- depth-noroot · ×1
+- fast-lzma2 1.0.1 · ×1
+- fastlz 0.5.0 · ×1
+- fastlz 0.5.0 -1 · ×1
+- fastlz 0.5.0 -2 · ×1
+- fastlzma2 1.0.1 -1 · ×1
+- fastlzma2 1.0.1 -10 · ×1
+- fastlzma2 1.0.1 -3 · ×1
+- fastlzma2 1.0.1 -5 · ×1
+- fastlzma2 1.0.1 -8 · ×1
+- file an issue · ×1
+- file an issue against Squash · ×1
+- fsbench · ×1
+- gipfeli 2016-08-16 · ×1
+- gitattributes · ×1
+- github/ workflows · ×1
+- gitignore · ×1
+- glza 0.12 · ×1
+- go-brrr 1.3.0 · ×1
+- gpucompact 1.1 · ×1
+- handling · ×1
+- identity · ×1
+- indexed_bzip2 2.0.0 · ×1
+- interactive version · ×1
+- kanzi 2.5.3 -1 · ×1
+- kanzi 2.5.3 -2 · ×1
+- kanzi 2.5.3 -3 · ×1
+- kanzi 2.5.3 -4 · ×1
+- kanzi 2.5.3 -5 · ×1
+- kanzi 2.5.3 -6 · ×1
+- kanzi 2.5.3 -7 · ×1
+- kanzi 2.5.3 -8 · ×1
+- kanzi 2.5.3 -9 · ×1
+- kanzi 2.6.0 · ×1
+- lbzip2 2.6.5 · ×1
+- lbzip2 2.6.5 -1 · ×1
+- lbzip2 2.6.5 -5 · ×1
+- lbzip2 2.6.5 -9 · ×1
+- let me know · ×1
+- let us know · ×1
+- libdeflate 1.26 -1 · ×1
+- libdeflate 1.26 -12 · ×1
+- libdeflate 1.26 -3 · ×1
+- libdeflate 1.26 -6 · ×1
+- libdeflate 1.26 -9 · ×1
+- libdeflate v1.26 · ×1
+- list of lossless video codecs · ×1
+- lizard 2.1 -10 · ×1
+- lizard 2.1 -12 · ×1
+- lizard 2.1 -15 · ×1
+- lizard 2.1 -19 · ×1
+- lizard 2.1 -20 · ×1
+- lizard 2.1 -22 · ×1
+- lizard 2.1 -25 · ×1
+- lizard 2.1 -29 · ×1
+- lizard 2.1 -30 · ×1
+- lizard 2.1 -32 · ×1
+- lizard 2.1 -35 · ×1
+- lizard 2.1 -39 · ×1
+- lizard 2.1 -40 · ×1
+- lizard 2.1 -42 · ×1
+- lizard 2.1 -45 · ×1
+- lizard 2.1 -49 · ×1
+- lizard v2.2 · ×1
+- lossless algorithms · ×1
+- lossy algorithms · ×1
+- lz+entropy · ×1
+- lz4 1.10.0 · ×1
+- lz4 1.10.0 --fast -17 · ×1
+- lz4 1.10.0 --fast -3 · ×1
+- lz4 1.10.0 --fast -5 · ×1
+- lz4 1.10.0 --fast -9 · ×1
+- lz4/lz4hc/lz4frame v1.11.0 · ×1
+- lz4hc 1.10.0 -1 · ×1
+- lz4hc 1.10.0 -12 · ×1
+- lz4hc 1.10.0 -3 · ×1
+- lz4hc 1.10.0 -4 · ×1
+- lz4hc 1.10.0 -9 · ×1
+- lzav 5.17 -1 · ×1
+- lzav 5.17 -2 · ×1
+- lzav 7.2 · ×1
+- lzf 3.6 · ×1
+- lzf 3.6 -0 · ×1
+- lzf 3.6 -1 · ×1
+- lzfse 2017-05-22 · ×1
+- lzfse/lzvn 1.0 · ×1
+- lzg 1.0.10 · ×1
+- lzg 1.0.10 -1 · ×1
+- lzg 1.0.10 -4 · ×1
+- lzg 1.0.10 -6 · ×1
+- lzg 1.0.10 -8 · ×1
+- lzham 1.0 · ×1
+- lzham 1.0 -d26 -0 · ×1
+- lzham 1.0 -d26 -1 · ×1
+- lzjb 2010 · ×1
+- lzlib 1.16 · ×1
+- lzlib 1.16 -0 · ×1
+- lzlib 1.16 -3 · ×1
+- lzlib 1.16 -6 · ×1
+- lzlib 1.16 -9 · ×1
+- lzma 26.03 -0 · ×1
+- lzma 26.03 -2 · ×1
+- lzma 26.03 -4 · ×1
+- lzma 26.03 -6 · ×1
+- lzma 26.03 -9 · ×1
+- lzma v26.03 · ×1
+- lzmat 1.01 v1.0 · ×1
+- lzo 2.10 · ×1
+- lzo1 2.10 -1 · ×1
+- lzo1 2.10 -99 · ×1
+- lzo1a 2.10 -1 · ×1
+- lzo1a 2.10 -99 · ×1
+- lzo1b 2.10 -1 · ×1
+- lzo1b 2.10 -3 · ×1
+- lzo1b 2.10 -6 · ×1
+- lzo1b 2.10 -9 · ×1
+- lzo1b 2.10 -99 · ×1
+- lzo1b 2.10 -999 · ×1
+- lzo1c 2.10 -1 · ×1
+- lzo1c 2.10 -3 · ×1
+- lzo1c 2.10 -6 · ×1
+- lzo1c 2.10 -9 · ×1
+- lzo1c 2.10 -99 · ×1
+- lzo1c 2.10 -999 · ×1
+- lzo1f 2.10 -1 · ×1
+- lzo1f 2.10 -999 · ×1
+- lzo1x 2.10 -1 · ×1
+- lzo1x 2.10 -11 · ×1
+- lzo1x 2.10 -12 · ×1
+- lzo1x 2.10 -15 · ×1
+- lzo1x 2.10 -999 · ×1
+- lzo1y 2.10 -1 · ×1
+- lzo1y 2.10 -999 · ×1
+- lzo1z 2.10 -999 · ×1
+- lzo2a 2.10 -999 · ×1
+- lzrw 15-Jul-1991 · ×1
+- lzsse 2019-04-18 · ×1
+- lzsse2 2019-04-18 -1 · ×1
+- lzsse2 2019-04-18 -12 · ×1
+- lzsse2 2019-04-18 -16 · ×1
+- lzsse2 2019-04-18 -6 · ×1
+- lzsse4 2019-04-18 -1 · ×1
+- lzsse4 2019-04-18 -12 · ×1
+- lzsse4 2019-04-18 -16 · ×1
+- lzsse4 2019-04-18 -6 · ×1
+- lzsse4fast 2019-04-18 · ×1
+- lzsse8 2019-04-18 -1 · ×1
+- lzsse8 2019-04-18 -12 · ×1
+- lzsse8 2019-04-18 -16 · ×1
+- lzsse8 2019-04-18 -6 · ×1
+- lzvn 2017-05-22 · ×1
+- mbrotli 0.5.2 -0 · ×1
+- mbrotli 0.5.2 -11 · ×1
+- mbrotli 0.5.2 -2 · ×1
+- mbrotli 0.5.2 -5 · ×1
+- mbrotli 0.5.2 -8 · ×1
+- mbrotli 0.5.23 · ×1
+- memlz 0.5 beta · ×1
+- misa77 0.6.0 --1 · ×1
+- misa77 0.6.0 -0 · ×1
+- misa77 0.6.0 -1 · ×1
+- misa77 0.6.0 -2 · ×1
+- misa77 0.6.0 -3 · ×1
+- misa77 0.6.0 -4 · ×1
+- misa77 0.6.0 safe --1 · ×1
+- misa77 0.6.0 safe -0 · ×1
+- misa77 0.6.0 safe -1 · ×1
+- misa77 0.6.0 safe -2 · ×1
+- misa77 0.6.0 safe -3 · ×1
+- misa77 0.9.0 · ×1
+- mzstd 0.2.15 · ×1
+- nvcomp 2.2.0 · ×1
+- odata.allow-entityreferences · ×1
+- odata.callback · ×1
+- odata.continue-on-error · ×1
+- odata.include-annotations · ×1
+- odata.maxpagesize · ×1
+- odata.track-changes · ×1
+- omit-values · ×1
+- openzl 0.3.0 · ×1
+- pack200-gzip · ×1
+- please let us know · ×1
+- ppmd8 26.03 · ×1
+- ppmd8 26.03 -1 · ×1
+- ppmd8 26.03 -4 · ×1
+- ppmd8 26.03 -9 · ×1
+- pulsar 2.5.0 · ×1
+- quicklz 1.5.1 beta 7 · ×1
+- quicklz 1.5.1 beta 7 -1 · ×1
+- quicklz 1.5.1 beta 7 -2 · ×1
+- quicklz 1.5.1 beta 7 -3 · ×1
+- quixdb/squash-benchmark#2 · ×1
+- quixdb/squash-benchmark-web#2 · ×1
+- quixdb/squash-benchmark-web#3 · ×1
+- respond-async · ×1
+- silesia.tar · ×1
+- simple theorem about incompressible strings · ×1
+- skim 0.1.0 · ×1
+- slz 1.4.0 · ×1
+- slz_gzip 1.3.1 -1 · ×1
+- slz_gzip 1.3.1 -2 · ×1
+- slz_gzip 1.3.1 -3 · ×1
+- snappy 1.3.1 · ×1
+- squash · ×1
+- squash CLI · ×1
+- squash-benchmark · ×1
+- squash-benchmark-web · ×1
+- squash-benchmark-web git repository · ×1
+- subscribe to the squash-annonce mailing list · ×1
+- tamp 2.3.0 · ×1
+- tamp 2.3.0 -12 · ×1
+- tamp 2.3.0 -15 · ×1
+- tamp 2.3.0 -8 · ×1
+- the data folder · ×1
+- tornado 0.6a · ×1
+- tornado 0.6a -1 · ×1
+- tornado 0.6a -11 · ×1
+- tornado 0.6a -16 · ×1
+- tornado 0.6a -6 · ×1
+- trailers · ×1
+- ucl 1.03 · ×1
+- ucl_nrv2b 1.03 -1 · ×1
+- ucl_nrv2b 1.03 -6 · ×1
+- ucl_nrv2b 1.03 -9 · ×1
+- ucl_nrv2d 1.03 -1 · ×1
+- ucl_nrv2d 1.03 -6 · ×1
+- ucl_nrv2d 1.03 -9 · ×1
+- ucl_nrv2e 1.03 -1 · ×1
+- ucl_nrv2e 1.03 -6 · ×1
+- ucl_nrv2e 1.03 -9 · ×1
+- wflz 2015-09-16 · ×1
+- wlz4/wlz4hc 1.3.0 · ×1
+- x-compress · ×1
+- xz 5.8.4 · ×1
+- xz 5.8.4 -1 · ×1
+- xz 5.8.4 -3 · ×1
+- xz 5.8.4 -5 · ×1
+- xz 5.8.4 -7 · ×1
+- xz 5.8.4 -9 · ×1
+- yalz77 2022-07-06 · ×1
+- yalz77 2022-07-06 -1 · ×1
+- yalz77 2022-07-06 -12 · ×1
+- yalz77 2022-07-06 -6 · ×1
+- yappy 2014-03-22 · ×1
+- zlib 1.3.2 -1 · ×1
+- zlib 1.3.2 -6 · ×1
+- zlib 1.3.2 -9 · ×1
+- zlib 1.4 · ×1
+- zlib-ng 2.3.3 · ×1
+- zlib-ng 2.3.3 -1 · ×1
+- zlib-ng 2.3.3 -6 · ×1
+- zlib-ng 2.3.3 -9 · ×1
+- zlib-turbo 1.2.2 · ×1
+- zling 2018-10-12 · ×1
+- zling 2018-10-12 -0 · ×1
+- zling 2018-10-12 -2 · ×1
+- zling 2018-10-12 -4 · ×1
+- zpaq 7.15 · ×1
+- zpaq 7.15 -1 · ×1
+- zpaq 7.15 -5 · ×1
+- zstd 1.5.7 --fast --1 · ×1
+- zstd 1.5.7 --fast --3 · ×1
+- zstd 1.5.7 --fast --5 · ×1
+- zstd 1.5.7 -1 · ×1
+- zstd 1.5.7 -11 · ×1
+- zstd 1.5.7 -12 · ×1
+- zstd 1.5.7 -15 · ×1
+- zstd 1.5.7 -17 · ×1
+- zstd 1.5.7 -18 · ×1
+- zstd 1.5.7 -2 · ×1
+- zstd 1.5.7 -22 · ×1
+- zstd 1.5.7 -3 · ×1
+- zstd 1.5.7 -5 · ×1
+- zstd 1.5.7 -7 · ×1
+- zstd 1.5.7 -8 · ×1
+- zstd 1.6.0 · ×1
+- zxc 0.14.1 -1 · ×1
+- zxc 0.14.1 -3 · ×1
+- zxc 0.14.1 -6 · ×1
+- zxc 1.0.0 · ×1
+

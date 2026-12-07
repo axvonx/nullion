@@ -1,0 +1,74 @@
+# Missed-guess triage: turing-award-winner.md (2026-12-06)
+
+## turing-award-winner · Name a Turing Award winner
+
+- 3D computer graphics (×1): not an answer: A field of study, not a person.
+- A. M. Turing Award (×1): not an answer: The award itself, not a person who received it.
+- ACM Computing Surveys (×1): not an answer: An ACM journal, not a person.
+- ACM Digital Library (×1): not an answer: An ACM publication database, not a person.
+- ACM Fellowship (×1): not an answer: An ACM membership grade, not a person.
+- ACM Interactions (×1): not an answer: An ACM magazine, not a person.
+- ACM Prize in Computing (×1): not an answer: A separate ACM award, not a person.
+- ACM Queue (×1): not an answer: An ACM magazine, not a person.
+- ACM Turing Award (×1): not an answer: The award's name, not a person.
+- Alan Turing (×1): not an answer: Died in 1954, before the award was first given in 1966, so he never received it.
+- Alonzo Church Award (×1): not an answer: A separate ACM award, not a person.
+- Alto at Xerox PARC (×1): not an answer: A computer system, not a person.
+- Athena Lecturer Award (×1): not an answer: An ACM award, not a person.
+- Awarded for (×1): not an answer: A phrase, not a person.
+- Bell Labs (×1): not an answer: A research organisation, not a person.
+- CHI Academy (×1): not an answer: An ACM SIGCHI honour, not a person.
+- Columbia University (×1): not an answer: A university, not a person.
+- Cornell University (×1): not an answer: A university, not a person.
+- David Wheeler (×1): not an answer: A real computer scientist, but not a Turing Award laureate.
+- ETH Zurich (×1): not an answer: A university, not a person.
+- Eckert–Mauchly Award (×1): not an answer: A separate award, not a person.
+- Educational programs (×1): not an answer: A phrase, not a person.
+- Enigma cipher (×1): not an answer: A cipher machine, not a person.
+- Eugene L. Lawler Award (×1): not an answer: A separate award, not a person.
+- Fields Medal (×1): not an answer: A mathematics prize, not a Turing Award laureate.
+- Finite automata (×1): not an answer: A computing concept, not a person who received the Turing Award.
+- First award (×1): not an answer: A generic phrase, not a person who received the Turing Award.
+- Google Brain (×1): not an answer: A research organization, not a Turing Award laureate.
+- Gordon Bell Prize (×1): not an answer: A different ACM prize, not the Turing Award, and not a person.
+- Groupe Bull (×1): not an answer: A company, not a Turing Award laureate.
+- Gödel Prize (×1): not an answer: A prize from EATCS and SIGACT, not a Turing Award laureate.
+- Harvard University (×1): not an answer: An institution, not a person.
+- History Topics (×1): not an answer: A generic phrase, not a person.
+- Hot Chips (×1): not an answer: A conference, not a person.
+- IBM Research (×1): not an answer: A research division, not a Turing Award laureate.
+- J. C. Shaw (×1): not an answer: A computer scientist, but he is not on ACM's list of Turing Award laureates.
+- Journal of the ACM (×1): not an answer: A publication, not a person.
+- Ken Kennedy Award (×1): not an answer: A different award, not the Turing Award, and not a person.
+- Knuth Prize (×1): not an answer: A prize named after Knuth, not the Turing Award, and not a person.
+- List of ACM Awards (×1): not an answer: A list, not a person.
+- Microsoft Research (×1): not an answer: A research division, not a Turing Award laureate.
+- New York University (×1): not an answer: An institution, not a person.
+- Nokia Bell Labs (×1): not an answer: A research organization, not a Turing Award laureate.
+- Presented by (×1): not an answer: A generic phrase, not a person.
+- Princeton University (×1): not an answer: An institution, not a person.
+- RAND Corporation (×1): not an answer: A research organization, not a Turing Award laureate.
+- RISKS Digest (×1): not an answer: A publication, not a person.
+- Rice University (×1): not an answer: An institution, not a person.
+- Simula I and Simula 67 (×1): not an answer: Programming languages, not a person.
+- Skip to content (×1): not an answer: A web page phrase, not a person.
+- Special Interest Groups (×1): not an answer: This is ACM's SIG organization structure, not a person.
+- Stanford University (×1): not an answer: This is an institution, not a person.
+- Stanley Gill (×1): not an answer: He was a British EDSAC pioneer but is not an ACM Turing Award laureate.
+- Statue of Alan Turing (×1): not an answer: This is a sculpture, not a person.
+- Steven A. Coons Award (×1): not an answer: This is a separate SIGGRAPH award, not the Turing Award.
+- Sun Microsystems (×1): not an answer: This is a company, not a person.
+- Turing Award (×1): not an answer: This is the award itself, not a laureate.
+- University of Alberta (×1): not an answer: This is an institution, not a person.
+- University of Cambridge (×1): not an answer: This is an institution, not a person.
+- University of Chicago (×1): not an answer: This is an institution, not a person.
+- University of Edinburgh (×1): not an answer: This is an institution, not a person.
+- University of Oslo (×1): not an answer: This is an institution, not a person.
+- University of Oxford (×1): not an answer: This is an institution, not a person.
+- University of Tennessee (×1): not an answer: This is an institution, not a person.
+- University of Toronto (×1): not an answer: This is an institution, not a person.
+- Université de Montréal (×1): not an answer: This is an institution, not a person.
+- Upsilon Pi Epsilon (×1): not an answer: This is a computing honor society, not a person.
+- Vint Cerf / Bob Kahn (×1): **to the Inbox** as Vint Cerf and Bob Kahn (npe): They jointly received the 2004 ACM A.M. Turing Award for TCP/IP, though the pair form makes it less common than naming one.
+- World War II (×1): not an answer: This is a historical event, not a person.
+- World Wide Web (×1): not an answer: This is a system, not a person, and it is not a Turing Award laureate.

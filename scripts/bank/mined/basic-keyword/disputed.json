@@ -1,0 +1,51 @@
+[
+ {
+  "name": "PRINT",
+  "a": {
+   "name": "PRINT",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "PRINT USING (format numbers in printed output) (Wikipedia page: Applesoft BASIC (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "UNTIL",
+  "a": {
+   "name": "UNTIL",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  "b": {
+   "name": "UNTIL",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Signs of more structured programming: IF–THEN–ELSE, DO–LOOP–WHILE/UNTIL–EXIT. (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "RENAME",
+  "a": {
+   "name": "RENAME",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ },
+ {
+  "name": "COPY",
+  "a": {
+   "name": "COPY",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Disk commands (DIRECTORY, DSAVE, DLOAD, BACKUP, HEADER, SCRATCH, COLLECT, DVERIFY, COPY, DELETE, RENAME, etc.) (Wikipedia page: Microsoft BASIC (list entries))"
+  },
+  "b": null,
+  "batch": "batch-00.txt"
+ }
+]

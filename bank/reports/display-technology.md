@@ -191,6 +191,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/display-technology.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:09 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Indiglo (Indiglo is a Timex brand name for an electroluminescent backlight, a product trademark rather than a technology name; it is the product-family name for electroluminescent lighting. Under the scope spec, product-family names people use for the technology are accepted, but Indiglo is a brand of watch backlighting, not a display making an image. Reject as a brand/backlight.))
+
+- Accepted into their suggested tiers as (auto), no source names them (21): Blue phase LCD, Liquid-crystal light valve, ALiS, Autostereoscopic display, CRT projector, Carbon nanotube field-emission display, Digital Microshutter Display, Electroluminescent quantum dots (QD-EL), Ferroelectric LCD (FLCD), LED, Laser projection, Laser-powered phosphor display, Light field display, Light-emitting electrochemical cell, Magic lantern, Organic light-emitting transistor, QD-LED, Super LCD, Thick-film dielectric electroluminescent, Reflective LCD, Transflective LCD.
+- Folded into an existing answer as an alias (7): LED-backlit LCD -> liquid-crystal display, Digital paper -> E Ink, Flexible OLED -> OLED, Liquid crystal -> liquid-crystal display, Swept-volume display -> volumetric display, TFT -> TFT LCD, Digital micromirror device -> Digital light processing.
+- Rejected to design/inbox-rejected/display-technology.md: 6.
+- Left for you in the Inbox: 23 (22 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): 9-segment (A bare variant of the segment display kind (seven-, nine-, fourteen- and sixteen-segment). It is a spelling of a numbered subtype and not a distinct technology name; the segment display entry covers it.))
+
+- Accepted into their suggested tiers as (auto), no source names them (14): Film-type patterned retarder (FPR), Fourteen-segment display, Holographic screen, Indiglo, LCD projection, Laser Phosphor Display, Laser TV, Quantum dot, Sixteen-segment display, MicroTiles, 7-segment, Autostereoscopic, Lenticular display, Retinal projection.
+- Folded into an existing answer as an alias (2): Electroluminescent -> electroluminescent display, TFT IPS -> in-plane switching.
+- Rejected to design/inbox-rejected/display-technology.md: 5.
+- Left for you in the Inbox: 18 (17 unsure, 1 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 16/20 also have an acceptable tier. Not members: none.

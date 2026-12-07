@@ -1,0 +1,14 @@
+# Authority discovery: stream-processing-system (Name a stream processing system)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://github.com/manuzhang/awesome-streaming: head 20/24, bank 33/63, 252 list items. Main curated awesome-list of stream processing systems, grouped by type: streaming engines (Flink, Storm, Samza, Apex, Spark Streaming, Mantis, AthenaX, etc.), 
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- ★ candidate https://github.com/aalhour/awesome-streaming: head 19/24, bank 24/63, 193 list items. Fork of awesome-streaming whose entries may differ from upstream; lists Storm, Heron, Samza, Flink and other frameworks with descriptions
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- ★ candidate https://www.context-awesome.com/list/manuzhang/awesome-streaming: head 12/24, bank 13/63, 48 list items. Mirror of the manuzhang list, possibly a different snapshot; shows the Streaming SQL, Toolkit and Closed Source sections
+  - new to the bank (examples): Real Time Analytics, Skip to main content, Context Awesome, + Submit a List, Apache Pulsar, Apache RocketMQ, Apache Edgent, Apache Kafka Streams, Apache Pekko, Apache SAMOA, NVIDIA DeepStream SDK, Apache Flume
+- ★ candidate https://en.wikipedia.org/wiki/Stream_processing: head 12/24, bank 12/63, 394 list items. Wikipedia article on stream processing (not confirmed by search; URL from memory). Expected to list stream processing languages, frameworks and research/commerc
+  - new to the bank (examples): Data stream mining, Dimension reduction, Flow-based programming, Hardware acceleration, Parallel computing, Real-time computing, Streaming algorithm, Vector processor, Distributed computing, Parallel algorithm, Massively parallel, Cloud computing, Manycore processor, Computer network, Systolic array, Clustered multi-thread, Hardware scout, PRAM model, PEM model, Amdahl's law
+- ✗ https://awesome.ecosyste.ms/lists/eric-erki%2Fawesome-streaming: HTTPError: HTTP Error 404: Not Found
+- ✗ https://en.wikipedia.org/wiki/Category:Stream_processing: HTTPError: HTTP Error 404: Not Found

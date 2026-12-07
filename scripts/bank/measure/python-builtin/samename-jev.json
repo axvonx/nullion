@@ -1,0 +1,19 @@
+{
+"FloatingPointError\tfloat": 0.8,
+"TypeError\ttype": 0.8,
+"BytesWarning\tbytes": 0.87,
+"compile\tcomplex": 0.6,
+"StopAsyncIteration\tStopIteration": 0.98,
+"BaseException\tBaseExceptionGroup": 0.97,
+"Exception\tExceptionGroup": 0.97,
+"NotImplemented\tNotImplementedError": 0.94,
+"ConnectionAbortedError\tConnectionError": 0.98,
+"ConnectionError\tConnectionResetError": 0.96,
+"ConnectionError\tConnectionRefusedError": 0.98,
+"UnicodeDecodeError\tUnicodeEncodeError": 0.99,
+"UnicodeDecodeError\tUnicodeError": 1.01,
+"UnicodeEncodeError\tUnicodeError": 1.01,
+"ConnectionAbortedError\tConnectionResetError": 0.98,
+"ConnectionAbortedError\tConnectionRefusedError": 0.98,
+"ConnectionRefusedError\tConnectionResetError": 0.98
+}

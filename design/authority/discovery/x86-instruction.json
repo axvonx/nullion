@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://www.felixcloutier.com/x86/",
+   "why": "Index of every mnemonic in Intel's SDM Vol. 2 (2A\u20132D), including the general-purpose, x87, SSE, AVX/AVX-512, AMX and system instructions. It has one link per instruction page and is the closest match to the category definition."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/X86_instruction_listings",
+   "why": "Wikipedia's list of x86 instructions, grouped by generation and extension: 8086 through x86-64, x87, MMX, SSE, AVX and system instructions."
+  },
+  {
+   "url": "https://uops.info/table.html",
+   "why": "Machine-generated table of every x86/x86-64 instruction variant, with mnemonics and ISA-extension tags, derived from Intel XED. It is also available as downloadable XML."
+  },
+  {
+   "url": "https://github.com/HJLebbink/x86doc",
+   "why": "Machine-readable list of all x86 instructions taken from Intel's SDM, with signatures and descriptions. Easy to parse with a script."
+  },
+  {
+   "url": "https://laruence.com/x86",
+   "why": "Mnemonic index built from the Intel SDM (May 2019 edition). Useful as a second SDM-derived index for cross-checking."
+  },
+  {
+   "url": "https://www.cs.uaf.edu/2001/fall/cs301/nasmdoca.htm",
+   "why": "NASM appendix listing every instruction the assembler accepts. It is an older mirror, so it lacks recent SSE/AVX additions."
+  }
+ ]
+}

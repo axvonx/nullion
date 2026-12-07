@@ -1,0 +1,206 @@
+# Missed-guess triage: lgbtq-person-in-computing.md (2026-12-07)
+
+## lgbtq-person-in-computing · Name an LGBTQ+ person in computing
+
+- AIDS (×1): not an answer: A disease, not a person.
+- AT&T (×1): not an answer: A company, not a person.
+- Adrienne J. Smith (×1): **to the Inbox** (judge unsure) as Adrienne J. Smith (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Agnes E. Wells (×1): **to the Inbox** (judge unsure) as Agnes E. Wells (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Alexander L. Bond (×1): **to the Inbox** (judge unsure) as Alexander L. Bond (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Alexander von Humboldt (×1): not an answer: A naturalist and explorer, not notable in computing.
+- Alexandre Quintanilha (×1): **to the Inbox** (judge unsure) as Alexandre Quintanilha (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- American Chemical Society (×1): not an answer: A learned society, not a person.
+- American Physical Society (×1): not an answer: A learned society, not a person.
+- André K. Isaacs (×1): **to the Inbox** (judge unsure) as André K. Isaacs (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Annemarie Grewel (×1): **to the Inbox** (judge unsure) as Annemarie Grewel (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Apple (×1): not an answer: A company, not a person.
+- Archived (×1): not an answer: Page text, not a person.
+- Arlene Halko (×1): **to the Inbox** (judge unsure) as Arlene Halko (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Army Map Service (×1): not an answer: A military mapping agency, not a person.
+- Arti Agrawal (×1): **to the Inbox** (judge unsure) as Arti Agrawal (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Beth Montague-Hellen (×1): **to the Inbox** (judge unsure) as Beth Montague-Hellen (heisenbug): I cannot confirm a computing figure of this name who is LGBTQ+ per Wikipedia.
+- Bisexual scientists (×1): not an answer: A category description, not a named person.
+- Bloomsbury Group (×1): not an answer: A literary and artistic group, not computing.
+- Brigitte Baptiste (×1): not an answer: A Colombian ecologist, not notable in computing.
+- California Academy of Sciences (×1): not an answer: A museum and research institution, not a person.
+- Cambridge Apostles (×1): not an answer: A secret society, not a person.
+- Carolyn Bertozzi (×1): not an answer: An openly gay chemist, not notable in computing.
+- Category:LGBTQ mathematicians (×1): not an answer: A Wikipedia category page, not a person.
+- Category:Scientists (×1): not an answer: A Wikipedia category page, not a person.
+- Category:Women scientists (×1): not an answer: A Wikipedia category page, not a person.
+- Charles Silverstein (×1): not an answer: Gay psychologist and activist, but not notable in computing.
+- Chloe Orkin (×1): not an answer: HIV physician, not notable in computing.
+- Christopher Wylie (×1): **to the Inbox** as Christopher Wylie (leak): Data scientist and whistleblower on Cambridge Analytica, who has publicly identified as gay.
+- Clara Willdenow (×1): **to the Inbox** (judge unsure) as Clara Willdenow (heisenbug): Name not recognised; cannot determine computing notability or LGBTQ+ status.
+- Claudia Wascher (×1): **to the Inbox** (judge unsure) as Claudia Wascher (heisenbug): Name not recognised; cannot determine computing notability or LGBTQ+ status.
+- Clyde Wahrhaftig (×1): not an answer: Geologist, not notable in computing.
+- Copernicus Publications (×1): not an answer: A scientific publisher, not a person.
+- Corporate Equality Index (×1): not an answer: A workplace equality rating from the Human Rights Campaign, not a person.
+- Dana Drábová (×1): not an answer: Czech nuclear safety regulator, not notable in computing.
+- Demetre Daskalakis (×1): not an answer: HIV/AIDS physician, not notable in computing.
+- Edith A. Perez (×1): not an answer: Oncologist, not notable in computing.
+- Edith Windsor (×1): **to the Inbox** as Edith Windsor (race): Openly gay LGBTQ+ activist who worked as a programmer and systems analyst at IBM.
+- Ellen Granberg (×1): **to the Inbox** (judge unsure) as Ellen Granberg (heisenbug): Name not recognised; cannot determine computing notability or LGBTQ+ status.
+- Enid Barraud (×1): **to the Inbox** (judge unsure) as Enid Barraud (heisenbug): Name not recognised; cannot determine computing notability or LGBTQ+ status.
+- Estelle Asmodelle (×1): **to the Inbox** (judge unsure) as Estelle Asmodelle (heisenbug): Name not recognised; cannot determine computing notability or LGBTQ+ status.
+- Ethel Collins Dunham (×1): **to the Inbox** (judge unsure) as Ethel Collins Dunham (heisenbug): Name not recognised; cannot determine computing notability or LGBTQ+ status.
+- European Geoscience Union (×1): not an answer: A scientific society, not a person.
+- Ferdinand Karsch (×1): not an answer: Not notable in computing.
+- Flora Rose (×1): not an answer: Home economist, not notable in computing.
+- Francis Turville-Petre (×1): not an answer: Archaeologist, not notable in computing.
+- Frieda Fraser (×1): not an answer: Physician, not notable in computing.
+- G.F. Laundon (×1): **to the Inbox** (judge unsure) as G.F. Laundon (heisenbug): Name not recognised; cannot determine computing notability or LGBTQ+ status.
+- Gay scientists (×1): not an answer: A generic phrase, not a named person.
+- Gender-neutral bathrooms (×1): not an answer: A facility type, not a person.
+- George Washington Carver (×1): not an answer: Agricultural scientist, not computing, and not a publicly identified LGBTQ+ person.
+- Google (×1): not an answer: A company, not a person.
+- Gregory M. Herek (×1): not an answer: Psychologist studying sexual stigma, not computing.
+- Gretchen Kalonji (×1): **to the Inbox** (judge unsure) as Gretchen Kalonji (heisenbug): Materials scientist; I cannot confirm a public LGBTQ+ identification or a computing link.
+- Harvard University (×1): not an answer: An institution, not a person.
+- Human Rights Campaign (×1): not an answer: An organization, not a person.
+- IBM (×1): not an answer: A company, not a person.
+- Institute of Physics (×1): not an answer: An organization, not a person.
+- Irit Dinur (×1): not an answer: Computer scientist, but I know of no public LGBTQ+ identification.
+- J. C. C. McKinsey (×1): **to the Inbox** (judge unsure) as J. C. C. McKinsey (race): Mathematician and game theorist known to be gay, but unclear whether he publicly identified as such.
+- J. David Jentsch (×1): not an answer: Psychologist, not computing.
+- Jane Rigby (×1): not an answer: Astronomer, not computing, and no known public LGBTQ+ identification.
+- Jeanne Marrazzo (×1): not an answer: Infectious disease physician, not computing.
+- Jessica Esquivel (×1): **to the Inbox** (judge unsure) as Jessica Esquivel (heisenbug): I do not recognise this name well enough to judge.
+- Joan Roughgarden (×1): not an answer: Evolutionary biologist, publicly transgender, but not computing.
+- John Maynard Keynes (×1): not an answer: Economist, not computing.
+- Jonathon Rendina (×1): not an answer: Researcher in LGBTQ+ health, not computing.
+- Joseph Osmundson (×1): not an answer: Biologist, not computing.
+- Joseph Sonnabend (×1): not an answer: Physician known for HIV/AIDS work, not computing.
+- June Chan (×1): **to the Inbox** (judge unsure) as June Chan (heisenbug): I do not recognise this name well enough to judge.
+- Juno Obedin-Maliver (×1): not an answer: Physician in transgender health, not computing.
+- Karissa Sanbonmatsu (×1): not an answer: Biophysicist, not computing.
+- Kate Hutton (×1): **to the Inbox** (judge unsure) as Kate Hutton (heisenbug): I do not recognise this name well enough to judge.
+- Kate Starbird (×1): **to the Inbox** (judge unsure) as Kate Starbird (race): Computing researcher at the University of Washington; I cannot confirm a public LGBTQ+ identification.
+- Keynesian economics (×1): not an answer: An economic theory, not a person.
+- LGBTQ (×1): not an answer: An initialism for a community, not a person.
+- LGBTQ STEM Berlin Twitter account (×1): not an answer: A social media account, not a person.
+- LGBTQ astronomers (×1): not an answer: A category of people, not a named individual.
+- LGBTQ mathematicians (×1): not an answer: A category of people, not a named individual.
+- LGBTQ medical doctors (×1): not an answer: A category of people, not a named individual.
+- LGBTQ people in science (×1): not an answer: A category of people, not a named individual.
+- LGBTQ physicists (×1): not an answer: A category of people, not a named individual.
+- LGBTQ portal (×1): not an answer: A Wikipedia portal page, not a person.
+- LGBTQ psychologists (×1): not an answer: A category of people, not a named individual.
+- LGBTQ scientists by nationality (×1): not an answer: A Wikipedia category, not a person.
+- LGBTQ+ (×1): not an answer: An initialism for a community, not a person.
+- Lauren Esposito (×1): **to the Inbox** (judge unsure) as Lauren Esposito (heisenbug): I do not recognise a notable computing figure by this name, so I cannot verify her.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a person.
+- Lee Badgett (×1): not an answer: M. V. Lee Badgett is an economist, not notable in computing.
+- Leonardo da Vinci (×1): not an answer: Not publicly identified as LGBTQ and not a computing figure.
+- Lesbian scientists (×1): not an answer: A category of people, not a named individual.
+- Lesbians Who Tech (×1): not an answer: An organization, not a person.
+- Leslie M. Kay (×1): **to the Inbox** (judge unsure) as Leslie M. Kay (heisenbug): I cannot confirm this person's computing notability or public LGBTQ identification.
+- Lisa Graumlich (×1): not an answer: Her work is in environmental and climate science, not computing.
+- Lisa M. Diamond (×1): not an answer: A sexuality researcher and psychologist, not notable in computing.
+- Maarten J. M. Christenhusz (×1): not an answer: A botanist, not notable in computing and not known as LGBTQ.
+- Magnus Hirschfeld (×1): not an answer: A sexologist and gay rights pioneer, not a computing figure.
+- Marina Logares (×1): **to the Inbox** (judge unsure) as Marina Logares (heisenbug): I do not recognise this name well enough to verify computing notability or LGBTQ identification.
+- Marion Leary (×1): **to the Inbox** (judge unsure) as Marion Leary (heisenbug): I cannot confirm this person's computing notability or public LGBTQ identification.
+- Martha May Eliot (×1): not an answer: A pediatrician, not a computing figure, and not publicly identified as LGBTQ.
+- Martin Dannecker (×1): not an answer: German sociologist of sexuality, not a computing figure.
+- Martin Gouterman (×1): **to the Inbox** (judge unsure) as Martin Gouterman (race): Chemist known for the Gouterman porphyrin model; I cannot verify whether he has publicly identified as LGBTQ+.
+- Mary L. Trump (×1): not an answer: Psychologist and author, not a computing figure.
+- Michael Francis Fay (×1): **to the Inbox** (judge unsure) as Michael Francis Fay (heisenbug): I do not recognise this name as a notable computing figure.
+- Michael Hendricks (×1): **to the Inbox** (judge unsure) as Michael Hendricks (heisenbug): I do not recognise this name as a notable computing figure.
+- NASA (×1): not an answer: Government agency, not a person.
+- NOGLSTP (×1): not an answer: Organization (National Organization of Gay and Lesbian Scientists and Technical Professionals), not a person.
+- Neena Schwartz (×1): not an answer: Developmental neurobiologist, not a computing figure.
+- Nergis Mavalvala (×1): **to the Inbox** (judge unsure) as Nergis Mavalvala (race): Astrophysicist; I cannot verify whether she has publicly identified as LGBTQ+.
+- Non-binary scientists (×1): not an answer: A category, not a named individual.
+- Nua Fuentes (×1): **to the Inbox** (judge unsure) as Nua Fuentes (heisenbug): I do not recognise this name as a notable computing figure.
+- ORCID (×1): not an answer: Researcher identifier system, not a person.
+- Olive Webb (×1): **to the Inbox** (judge unsure) as Olive Webb (heisenbug): I do not recognise this name as a notable computing figure.
+- Out & Equal Workplace Advocates (×1): not an answer: Organization, not a person.
+- Out in STEM Conference (×1): not an answer: Event, not a person.
+- Pamela Zave (×1): **to the Inbox** (judge unsure) as Pamela Zave (race): Computer scientist in formal methods at AT&T Labs; I cannot verify whether she has publicly identified as LGBTQ+.
+- Patricia Deegan (×1): not an answer: Psychologist and mental health advocate, not a computing figure.
+- PayPal (×1): not an answer: Company, not a person.
+- Peter Scott-Morgan (×1): **to the Inbox** (judge unsure) as Peter Scott-Morgan (race): Robotics engineer and transhumanist; I cannot verify whether he has publicly identified as LGBTQ+.
+- Pinterest (×1): not an answer: Company, not a person.
+- Pride (×1): not an answer: Concept or event, not a person.
+- Queer scientists (×1): not an answer: A category, not a named individual.
+- Ramchandra Siras (×1): **to the Inbox** (judge unsure) as Ramchandra Siras (heisenbug): I do not recognise this name as a notable computing figure.
+- Rebecca Oppenheimer (×1): not an answer: Astronomer, not a computing figure.
+- Richard Summerbell (×1): not an answer: Mycologist, not a computing figure.
+- Robert M. Anderson (×1): **to the Inbox** (judge unsure) as Robert M. Anderson (heisenbug): I don't recognise this name as a computing figure with a documented LGBTQ+ identity.
+- Robyn Leigh Tanguay (×1): **to the Inbox** (judge unsure) as Robyn Leigh Tanguay (heisenbug): I don't recognise this name as a computing figure with a documented LGBTQ+ identity.
+- Robyn McCutcheon (×1): **to the Inbox** (judge unsure) as Robyn McCutcheon (heisenbug): I don't recognise this name as a computing figure with a documented LGBTQ+ identity.
+- Rochelle Diamond (×1): **to the Inbox** (judge unsure) as Rochelle Diamond (heisenbug): I don't recognise this name as a computing figure with a documented LGBTQ+ identity.
+- Royal Astronomical Society (×1): not an answer: This is an organisation, not a person.
+- Royal Society of Chemistry (×1): not an answer: This is an organisation, not a person.
+- Ruth Bleier (×1): not an answer: She was a neuroscientist and feminist scholar, not a computing figure.
+- Rüdiger Lautmann (×1): not an answer: He is a German sociologist and gay rights activist, not a computing figure.
+- SACNAS (×1): not an answer: This is a scientific society, not a person.
+- Salesforce (×1): not an answer: This is a company, not a person.
+- Sally Ride (×1): not an answer: She was an astronaut and physicist, not notable in computing, and she did not publicly identify as LGBTQ+ during her lifetime.
+- Sara Josephine Baker (×1): not an answer: She was a physician and public health pioneer, not a computing figure.
+- Sarah Jamie Lewis (×1): **to the Inbox** (judge unsure) as Sarah Jamie Lewis (race): She is a privacy and cryptography researcher, but I cannot confirm a public LGBTQ+ identity.
+- Science portal (×1): not an answer: This is a Wikipedia portal page, not a person.
+- Siobhan Guerrero Mc Manus (×1): **to the Inbox** (judge unsure) as Siobhan Guerrero Mc Manus (heisenbug): I don't recognise this name as a computing figure with a documented LGBTQ+ identity.
+- Sir Edmund Backhouse (×1): not an answer: He was a sinologist, not a computing figure.
+- Stephen O. Murray (×1): not an answer: He is a sociologist, not a computing figure.
+- Søren Brostrøm (×1): not an answer: He is a Danish public health physician, not a computing figure.
+- Tam O'Shaughnessy (×1): not an answer: She is a writer and educator, not a computing figure.
+- This list may not reflect recent changes (×1): not an answer: This is page text, not a person.
+- Transgender scientists (×1): not an answer: This is a category name, not a person.
+- University of Pennsylvania (×1): not an answer: This is an institution, not a person.
+- University of Sheffield (×1): not an answer: This is an institution, not a person.
+- University of Washington (×1): not an answer: This is an institution, not a person.
+- Ursula Sillge (×1): not an answer: She is a German LGBT activist, not a computing figure.
+- Uzi Even (×1): **to the Inbox** (judge unsure) as Uzi Even (heisenbug): Known as a computer scientist, but I cannot verify a publicly stated LGBTQ+ identity.
+- Vera Gedroits (×1): not an answer: Known as a Soviet surgeon, not a computing figure.
+- WP:BLPCAT (×1): not an answer: A Wikipedia shortcut to a policy page, not a person.
+- Welton (×1): not an answer: A surname with no identifiable notable computing figure behind it.
+- Wikipedia:Categorization (×1): not an answer: A Wikipedia help page, not a person.
+- Wikipedia:Categorizing articles about people (×1): not an answer: A Wikipedia help page, not a person.
+- Yifat Merbl (×1): **to the Inbox** (judge unsure) as Yifat Merbl (heisenbug): I do not recognise this name well enough to confirm computing notability or an LGBTQ+ identity.
+- academic publishing (×1): not an answer: A field of activity, not a person.
+- arachnology (×1): not an answer: The study of spiders, not a person.
+- bi (×1): not an answer: An abbreviation, not a person.
+- biographies of living persons (×1): not an answer: A Wikipedia category concept, not a person.
+- bisexual (×1): not an answer: A sexual orientation term, not a person.
+- category (×1): not an answer: A generic word, not a person.
+- citation needed (×1): not an answer: Wikipedia page text, not a person.
+- deadname (×1): not an answer: A term for a former name, not a person.
+- disability (×1): not an answer: A concept, not a person.
+- economist (×1): not an answer: An occupation, not a person.
+- ethnicity (×1): not an answer: A concept, not a person.
+- faculty (×1): not an answer: A word for academic staff, not a person.
+- gay (×1): not an answer: An adjective or orientation term, not a person.
+- gender (×1): not an answer: A concept, not a person.
+- gender dysphoria (×1): not an answer: A medical concept, not a person.
+- glass closet (×1): not an answer: A term for concealed sexuality, not a person.
+- homosexuals (×1): not an answer: A plural term for a group, not a named person.
+- instructions (×1): not an answer: A generic word, not a person.
+- large language model (×1): not an answer: A type of AI model, not a person.
+- learn more (×1): not an answer: A phrase, not a person.
+- lesbian (×1): not an answer: A term describing sexual orientation, not a named person.
+- macroeconomics (×1): not an answer: An economics field, not a person.
+- microaggressions (×1): not an answer: A social concept, not a person.
+- non-diffusing subcategory (×1): not an answer: A Wikipedia maintenance term, not a person.
+- non-profit (×1): not an answer: An organisation type, not a person.
+- nonbinary (×1): not an answer: A gender identity term, not a named person.
+- oSTEM (×1): not an answer: An organisation (Out in STEM), not a person.
+- out-of-order (×1): not an answer: A general term, not a person.
+- pansexual (×1): not an answer: A term describing sexual orientation, not a named person.
+- parade (×1): not an answer: An event type, not a person.
+- porphyrin (×1): not an answer: A chemical compound class, not a person.
+- prohibited in Wikipedia articles (×1): not an answer: Page text, not a person.
+- queer (×1): not an answer: An umbrella term for sexual and gender minorities, not a named person.
+- radiologist (×1): not an answer: An occupation, not a named person.
+- reliable sources (×1): not an answer: A Wikipedia policy term, not a person.
+- religion (×1): not an answer: A general concept, not a person.
+- removed (×1): not an answer: A general word, not a person.
+- role models (×1): not an answer: A general concept, not a named person.
+- scholarly communication (×1): not an answer: An academic field, not a person.
+- science (×1): not an answer: A general field, not a person.
+- sexologist (×1): not an answer: An occupation title, not a named person.
+- sexuality (×1): not an answer: A general concept, not a person.
+- transgender (×1): not an answer: A gender identity term, not a named person.
+- transgender activism (×1): not an answer: This is a topic, not a named LGBTQ+ person in computing.
+- transgender rights (×1): not an answer: This is a social-policy topic, not a named LGBTQ+ person in computing.

@@ -1,0 +1,133 @@
+# Missed-guess triage: build-tool.md (2026-12-07)
+
+## build-tool · Name a build tool
+
+- AI Slop Is Wasting Open Source Developers’ Time (×1): not an answer: This is an article or blog post title, not a build tool.
+- ASRock NUC BOX-255H (×1): not an answer: This is a mini PC hardware product, not a build tool.
+- About (×1): not an answer: This is a generic webpage section label, not a build tool.
+- Alex on AI Slop Is Wasting Open Source Developers’ Time (×1): not an answer: This is a post or comment title, not a build tool.
+- Altair FlowTracer (×1): **to the Inbox** as Altair FlowTracer (heisenbug): Altair FlowTracer is a dependency-driven workflow and build management tool used in EDA and HPC.
+- Apache Continuum (×1): not an answer: Apache Continuum is a continuous integration server rather than a build tool.
+- Architectures (×1): not an answer: This is a generic term or webpage section, not a build tool.
+- Archives (×1): not an answer: This is a generic term or webpage section, not a build tool.
+- Azure DevOps Server (×1): not an answer: Azure DevOps Server is a DevOps and CI/CD platform rather than a build tool.
+- BOSGAME M6 HX370 (×1): not an answer: This is a mini PC hardware product, not a build tool.
+- BOSGAME M7 285H (×1): not an answer: This is a mini PC hardware product, not a build tool.
+- BOSGAME VTA-439 (×1): not an answer: This is a mini PC hardware product, not a build tool.
+- Bugs (×1): not an answer: This is a generic noun or webpage section, not a build tool.
+- Bugs 111 (×1): not an answer: This is a generic issue tracker count label, not a build tool.
+- Build automation (×1): not an answer: This is a general software engineering concept rather than a named build tool.
+- C# (×1): not an answer: C# is a programming language, not a build tool.
+- C++ (×1): not an answer: C++ is a programming language, not a build tool.
+- CC-BY-SA-4.0 (×1): not an answer: This is a Creative Commons license identifier, not a build tool.
+- CWEB (×1): not an answer: CWEB is a literate programming system, not a build tool.
+- Cargo The Rust package manager and Build tool (×1): the model's name 'Cargo' is already in the bank: Cargo is the official Rust build system and package manager.
+- Chuwi CoreBook Air Plus laptop (×1): not an answer: This is a laptop hardware product, not a build tool.
+- Collective Knowledge (×1): not an answer: Collective Knowledge is a framework for reproducible research and benchmarking, not a build tool.
+- Collective Knowledge Framework (×1): not an answer: Collective Knowledge Framework is a research and benchmarking framework, not a build tool.
+- Comparison of continuous integration software (×1): not an answer: This is a Wikipedia article title, not a build tool.
+- Configure script (×1): not an answer: This is a generic term for configuration scripts rather than a specific named build tool.
+- Contact (×1): not an answer: Generic website navigation text, not a build tool.
+- Continuous integration (×1): not an answer: A software development practice rather than a named build tool.
+- D Dub (×1): the model's name 'DUB' is already in the bank: DUB is the official build tool and package manager for the D programming language.
+- Featured on LinuxLinks badges (×1): not an answer: Website badge text, not a build tool.
+- Forums (×1): not an answer: Generic website section, not a build tool.
+- GNU GPL (×1): not an answer: A free software license, not a build tool.
+- GNU build system (×1): **to the Inbox** as GNU Build System (leak): The official name for Autotools, which drives configuring, compiling, and linking.
+- Gentoo Name and Logo Usage Guidelines (×1): not an answer: A policy document, not a build tool.
+- Get Gentoo! (×1): not an answer: A website download link, not a build tool.
+- Go continuous delivery (×1): not an answer: GoCD is a continuous delivery server, not a build tool.
+- HP ProBook 440 G8 Refurb (×1): not an answer: Laptop hardware, not a build tool.
+- Home (×1): not an answer: Generic website navigation text, not a build tool.
+- IBM (×1): not an answer: A technology company, not a build tool.
+- If not (×1): not an answer: Not a named build tool.
+- Infra Status (×1): not an answer: A website status page, not a build tool.
+- Java-based build tool (×1): not an answer: A generic description rather than a named build tool.
+- Kris on AI Slop Is Wasting Open Source Developers’ Time (×1): not an answer: An article title, not a build tool.
+- Link us (×1): not an answer: Website navigation text, not a build tool.
+- List of Kotlin software and tools (×1): not an answer: A list article title, not a build tool.
+- List of build automation software (×1): not an answer: A list article title, not a build tool.
+- List of software package management systems (×1): not an answer: A list article title, not a build tool.
+- List of version-control software (×1): not an answer: A list article title, not a build tool.
+- Maintainers (×1): not an answer: A generic role or page title, not a build tool.
+- Meson build system (×1): the model's name 'Meson' is already in the bank: Meson is a widely used build system that generates build files for backends like Ninja.
+- Minisforum AI X1 Pro (×1): not an answer: Mini PC hardware, not a build tool.
+- Minisforum M2 Pro (×1): not an answer: A mini PC hardware product, not a build tool.
+- Minisforum MS-02 Mini Workstation (×1): not an answer: A mini workstation hardware product, not a build tool.
+- Minisforum MS-R1 Mini Workstation (×1): not an answer: A mini workstation hardware product, not a build tool.
+- Minisforum N5 Pro NAS (×1): not an answer: A network-attached storage hardware device, not a build tool.
+- Minisforum UM890 Pro (×1): not an answer: A mini PC hardware product, not a build tool.
+- Open Build Service (×1): **to the Inbox** as Open Build Service (heisenbug): A distribution-agnostic build system developed by openSUSE for compiling and packaging software from source.
+- OpenMake Software (×1): not an answer: A software company rather than a build tool itself.
+- OpenMake Software Meister (×1): **to the Inbox** as OpenMake Meister (heisenbug): A commercial build automation tool that drives parallelized, dependency-driven builds.
+- OpenWrt Buildroot (×1): **to the Inbox** as OpenWrt Buildroot (heisenbug): The Makefile- and Kconfig-based build system used to compile OpenWrt firmware images and packages.
+- Outdated 10 (×1): not an answer: Web interface status text rather than a build tool.
+- PELADN WO4 5600H (×1): not an answer: A mini PC hardware product, not a build tool.
+- PHP (×1): not an answer: A general-purpose scripting language, not a build tool.
+- Packages (×1): not an answer: A generic term and UI label, not a named build tool.
+- Planet (×1): not an answer: A generic term (or feed aggregator), not a build tool.
+- Pull requests 2 (×1): not an answer: GitHub navigation tab text rather than a build tool.
+- Python using pandas and plotnine (×1): not an answer: A description of Python data-science libraries, not a build tool.
+- Read our reviews (×1): not an answer: Webpage link text rather than a build tool.
+- SAS (×1): not an answer: A statistical analysis software suite and language, not a build tool.
+- Security 0 (×1): not an answer: GitHub navigation tab text rather than a build tool.
+- Software configuration management (×1): not an answer: A software engineering discipline, not a specific build tool.
+- Sources (×1): not an answer: A generic term and UI label, not a build tool.
+- Stabilization 6 (×1): not an answer: Web interface status text rather than a build tool.
+- Steve Emms on 7 Excellent Free Books to Learn X86 Assembly (×1): not an answer: An article title and author byline, not a build tool.
+- Suggest a program (×1): not an answer: Webpage link text rather than a build tool.
+- Team Foundation Server (×1): not an answer: An application lifecycle management and version control server rather than a standalone build tool.
+- The Basics of Autotools (×1): not an answer: This is the title of an article or tutorial rather than a build tool.
+- This list may not reflect recent changes (×1): not an answer: This is a Wikipedia boilerplate notice, not a build tool.
+- USE flags (×1): not an answer: USE flags are Gentoo configuration settings for optional features, not a build tool.
+- User:Maffblaster/Drafts/Comparison of build systems (×1): not an answer: This is a Wikipedia user draft page, not a build tool.
+- Visual Studio Lab Management (×1): not an answer: This is a Microsoft testing and virtual lab management product, not a build tool.
+- Volla Phone Quintus with UT (×1): not an answer: This refers to a smartphone running Ubuntu Touch, not a build tool.
+- Wiki (×1): not an answer: A wiki is a collaborative website, not a build tool.
+- Wikipedia (×1): not an answer: Wikipedia is an online encyclopedia, not a build tool.
+- William Main on 7 Excellent Free Books to Learn X86 Assembly (×1): not an answer: This is a blog post or article title, not a build tool.
+- autoconf-archive (×1): not an answer: Autoconf Archive is a collection of macros for Autoconf rather than a build tool itself.
+- autoconf-vanilla (×1): not an answer: This is a Gentoo packaging variant of Autoconf rather than a distinct build tool.
+- autoconf-wrapper (×1): not an answer: This is a Gentoo wrapper script for selecting Autoconf versions, not a build tool.
+- automake-vanilla (×1): not an answer: This is a Gentoo packaging variant of Automake rather than a distinct build tool.
+- automake-wrapper (×1): not an answer: This is a Gentoo wrapper script for selecting Automake versions, not a build tool.
+- autotools (×1): **to the Inbox** as Autotools (npe): GNU Autotools is a widely used suite of build tools (Autoconf, Automake, Libtool) for C and C++ projects.
+- bazel-buildtools (×1): not an answer: This is a collection of helper utilities for Bazel (like buildifier) rather than a build tool that drives builds.
+- build automation (×1): not an answer: Build automation is a general software engineering concept, not a named build tool.
+- category (×1): not an answer: This is a generic word, not a build tool.
+- checkinstall (×1): not an answer: CheckInstall tracks installation commands to create OS packages rather than driving builds from a dependency description.
+- curated lists of great free programming books (×1): not an answer: This is a description of a book list, not a build tool.
+- dev-build (×1): not an answer: This is a Gentoo package category name, not a build tool.
+- dev-build/autoconf (×1): not an answer: This is a Gentoo package atom path rather than the name of the build tool itself.
+- dev-build/automake (×1): not an answer: This is a Gentoo package atom path rather than the name of the build tool itself.
+- dev-build/cmake (×1): not an answer: This is a Gentoo package atom path rather than the name of the build tool itself.
+- dev-build/make (×1): not an answer: This is a Gentoo package atom path rather than the name of the build tool itself.
+- dev-build/meson (×1): the model's name 'Meson' is already in the bank: Gentoo package atom for Meson, a widely used build system.
+- dev-build/ninja (×1): the model's name 'Ninja' is already in the bank: Gentoo package atom for Ninja, a fast, small build system.
+- dev-build/scons (×1): the model's name 'SCons' is already in the bank: Gentoo package atom for SCons, a Python-based software construction tool.
+- dev-java/ant (×1): the model's name 'Apache Ant' is already in the bank: Gentoo package atom for Apache Ant, a classic Java build tool.
+- dev-java/gradle-bin (×1): the model's name 'Gradle' is already in the bank: Gentoo package atom for Gradle, a mainstream JVM and Android build tool.
+- dev-util/premake (×1): the model's name 'Premake' is already in the bank: Gentoo package atom for Premake, a Lua-scripted build configuration generator.
+- development (×1): not an answer: Generic term rather than a named build tool.
+- dolphin-plugins-makefileactions (×1): not an answer: A KDE Dolphin file-manager plugin for Makefile actions, not a standalone build tool.
+- domain specific language (×1): not an answer: A general programming concept, not a build tool.
+- gentoo.org sites (×1): not an answer: Refers to websites rather than a build tool.
+- great free programming tutorials (×1): not an answer: A generic descriptive phrase, not a build tool.
+- http://www.scons.org/ (×1): the model's name 'SCons' is already in the bank: Official website URL for SCons, a Python-based build tool.
+- https://ant.apache.org/ (×1): the model's name 'Apache Ant' is already in the bank: Official website URL for Apache Ant, a Java build tool.
+- https://cmake.org/ (×1): the model's name 'CMake' is already in the bank: Official website URL for CMake, one of the most common C/C++ build system generators.
+- https://gradle.org/ (×1): the model's name 'Gradle' is already in the bank: Official website URL for Gradle, a widely used build automation tool.
+- https://mesonbuild.com/ (×1): the model's name 'Meson' is already in the bank: Official website URL for the Meson build system.
+- https://ninja-build.org/ (×1): the model's name 'Ninja' is already in the bank: Official website URL for the Ninja build system.
+- https://premake.github.io (×1): the model's name 'Premake' is already in the bank: Official website URL for Premake, a build configuration generator.
+- https://www.gnu.org/software/autoconf/autoconf.html (×1): the model's name 'Autoconf' is already in the bank: Official page for GNU Autoconf, a standard Unix build-configuration tool.
+- https://www.gnu.org/software/automake/ (×1): the model's name 'Automake' is already in the bank: Official page for GNU Automake, a tool for generating GNU-compliant Makefiles.
+- https://www.gnu.org/software/make/make.html (×1): the model's name 'GNU Make' is already in the bank: Official page for GNU Make, the quintessential Unix build tool.
+- integrated development environments (×1): not an answer: A broad software category rather than a named build tool.
+- meson-format-array (×1): not an answer: A helper utility rather than a build tool itself.
+- netsurf-buildsystem (×1): **to the Inbox** as netsurf-buildsystem (heisenbug): The shared Makefile-based build system used by the NetSurf project.
+- open source (×1): not an answer: A licensing and development model, not a build tool.
+- programming (×1): not an answer: Programming is a general discipline, not a named build tool.
+- recent announcement (×1): not an answer: This is a generic phrase rather than a named build tool.
+- recommended applications (×1): not an answer: This is a generic phrase rather than a named build tool.
+- version control (×1): not an answer: Version control is a general software category, not a named build tool.

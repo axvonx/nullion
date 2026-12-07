@@ -1,0 +1,187 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## integer-sequence · Name an integer sequence
+- Absolute · ×1
+- Ackermann's sequence · ×1
+- Advanced · ×1
+- Alternating · ×1
+- Alternating series · ×1
+- Amicable triple · ×1
+- Arithmetic progression · ×1
+- Arithmetico-geometric sequence · ×1
+- Audioactive sequences · ×1
+- Baire space · ×1
+- Ban number · ×1
+- Base-dependent integer sequences · ×1
+- Bell numbers ''n''</sub>"}},"i":0}}]}'/> B n · ×1
+- Bernoulli number · ×1
+- Bernoulli numbers · ×1
+- Bernoulli numbers ''n''</sub>"}},"i":0}}]}'/> B n · ×1
+- Binary sequences · ×1
+- Binomial · ×1
+- Binomial coefficient · ×1
+- Boustrophedon transform · ×1
+- Calkin–Wilf tree · ×1
+- Carol numbers · ×1
+- Catalan numbers ''n''</sub>"}},"i":0}}]}'/> C n · ×1
+- Category · ×1
+- Cauchy condensation · ×1
+- Cauchy sequence · ×1
+- Collatz conjecture · ×1
+- Complete sequence · ×1
+- Conditional · ×1
+- Constant-recursive sequence · ×1
+- Convergence · ×1
+- Convergent · ×1
+- Coordination sequence · ×1
+- Coprimality sequences · ×1
+- Coprime sequences · ×1
+- Cube numbers 3</sup>"}},"i":0}}]}'/> n 3 · ×1
+- Cubic number · ×1
+- Cullen numbers ''n''</sub>"}},"i":0}}]}'/> C n · ×1
+- Derangement · ×1
+- Direct comparison · ×1
+- Dirichlet series · ×1
+- Dirichlet series inversion · ×1
+- Dirichlet's · ×1
+- Divergent · ×1
+- Divisibility sequence · ×1
+- Divisibility sequences · ×1
+- Divisor function · ×1
+- Divisor function σ · ×1
+- Divisor sum identities · ×1
+- Egyptian fraction · ×1
+- Eighth power · ×1
+- Erdős–Nicolas number · ×1
+- Ergodic sequence · ×1
+- Euler zigzag numbers ''n''</sub>"}},"i":0}}]}'/> E n · ×1
+- Euler's totient function · ×1
+- Euler's totient function φ · ×1
+- Explicit series · ×1
+- Factorials n ! · ×1
+- Farey sequence · ×1
+- Farey sequence denominators · ×1
+- Farey sequence numerators · ×1
+- Fermat numbers ''n''</sub>"}},"i":0}}]}'/> F n · ×1
+- Fibonacci numbers F · ×1
+- Fifth power · ×1
+- Fifth powers · ×1
+- Formal power series · ×1
+- Fourier series · ×1
+- Fourth power · ×1
+- Fractal sequence · ×1
+- Gauss congruence · ×1
+- Generalizations of Fibonacci numbers · ×1
+- Generalized hypergeometric series · ×1
+- Generating series · ×1
+- Geometric · ×1
+- Geometric progression · ×1
+- Goodstein's theorem · ×1
+- Gregory coefficients · ×1
+- Harmonic progression · ×1
+- Harshad numbers in base 10 · ×1
+- Hausdorff gap · ×1
+- Hermite number · ×1
+- Hilbert number · ×1
+- Hooley's delta function · ×1
+- Hypergeometric function of a matrix argument · ×1
+- Hypergeometric series · ×1
+- Index to OEIS · ×1
+- Infinite arithmetic series · ×1
+- Integer sequence · ×1
+- Integer sequences · ×1
+- Integral · ×1
+- Journal of Integer Sequences · ×1
+- K-regular sequence · ×1
+- Kinds of series · ×1
+- Kostka number · ×1
+- Lambek–Moser theorem · ×1
+- Landau's function · ×1
+- Large set · ×1
+- Laurent series · ×1
+- Lauricella hypergeometric series · ×1
+- Learn how and when to remove this message · ×1
+- Limit comparison · ×1
+- List of integer sequences · ×1
+- List of mathematical series · ×1
+- List of prime numbers · ×1
+- Lucas chain · ×1
+- Lucas numbers L · ×1
+- Lunar arithmetic · ×1
+- Magic constant · ×1
+- Magic constants · ×1
+- Magic number · ×1
+- Magic numbers · ×1
+- Manual of Style · ×1
+- Mersenne number · ×1
+- Mersenne prime exponents · ×1
+- Modular hypergeometric series · ×1
+- Monotonic function · ×1
+- Multiplicative digital root · ×1
+- Multiplicative partition · ×1
+- Multiplicity sequences · ×1
+- Ménage problem · ×1
+- Narayana's cows · ×1
+- Number of groups of a given order · ×1
+- OEIS core sequences · ×1
+- On-Line Encyclopedia of Integer Sequences · ×1
+- Partition numbers ''n''</sub>"}},"i":0}}]}'/> P n · ×1
+- Pascal's triangle · ×1
+- Pell numbers ''n''</sub>"}},"i":0}}]}'/> P n · ×1
+- Periodic sequence · ×1
+- Perrin numbers ''n''</sub>"}},"i":0}}]}'/> P n · ×1
+- Pi prime · ×1
+- Pillai sequence · ×1
+- Plastic ratio · ×1
+- Polyominoes · ×1
+- Polytrees · ×1
+- Power series · ×1
+- Powers of three · ×1
+- Prime knots · ×1
+- Prime numbers ''n''</sub>"}},"i":0}}]}'/> p n · ×1
+- Prime omega function · ×1
+- Primefree sequences · ×1
+- Primitive permutation group · ×1
+- Primitive semiperfect number · ×1
+- Primorials ''n''</sub>#"}},"i":0}}]}'/> p n # · ×1
+- Properties of sequences · ×1
+- Properties of series · ×1
+- Puiseux series · ×1
+- Radical of an integer · ×1
+- Ramanujan primes · ×1
+- Ramanujan tau function · ×1
+- Rauzy fractal · ×1
+- Recurrence relations · ×1
+- Riemann's differential equation · ×1
+- Riordan number · ×1
+- Rough number · ×1
+- Schröder–Hipparchus number · ×1
+- Sequences · ×1
+- Sequences with a gap · ×1
+- Seventh power · ×1
+- Singly and doubly even · ×1
+- Sixth power · ×1
+- Solution to Stepping Stone Puzzle · ×1
+- Sorting number · ×1
+- Sparsely totient number · ×1
+- Spt function · ×1
+- Square numbers 2</sup>"}},"i":0}}]}'/> n 2 · ×1
+- Sum of proper divisors · ×1
+- Sum of proper divisors s · ×1
+- Taylor series · ×1
+- Telescoping · ×1
+- Tests of convergence · ×1
+- Tetrahedral numbers T · ×1
+- The zero sequence · ×1
+- Theta hypergeometric series · ×1
+- This list may not reflect recent changes · ×1
+- Triangles of numbers · ×1
+- Triangular number array · ×1
+- Triangular numbers t · ×1
+- Trigonometric series · ×1
+- Wagstaff primes · ×1
+- Wilson primes · ×1
+- Wolstenholme primes · ×1
+- exponents · ×1
+- neutrons · ×1
+- nucleons · ×1

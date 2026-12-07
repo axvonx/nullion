@@ -8,6 +8,7 @@
  "CLOCK": "CLOCK page replacement algorithm",
  "NRU": "NRU not recently used page replacement algorithm",
  "LFRU": "LFRU least frequently recently used cache replacement policy",
+ "LFU with dynamic aging": "LFU with dynamic aging cache replacement policy",
  "GreedyDual": "GreedyDual cache replacement algorithm",
  "GreedyDual-Size": "GreedyDual-Size web cache replacement algorithm",
  "GDSF": "GDSF Greedy Dual Size Frequency cache replacement",
@@ -58,5 +59,11 @@
  "LIRS": "LIRS low inter-reference recency set cache replacement",
  "ARC": "ARC adaptive replacement cache algorithm",
  "LeCaR": "LeCaR learning cache replacement policy",
+ "Clock2Q+": "Clock2Q+ cache eviction algorithm",
+ "FIFO-Merge": "FIFO-Merge cache eviction algorithm",
+ "GLCache": "GLCache cache replacement policy",
+ "QD-LP": "QD-LP quick demotion lazy promotion cache eviction",
+ "S4-FIFO": "S4-FIFO cache eviction algorithm",
+ "3LCache": "3LCache cache replacement policy",
  "2Q": "2Q two queue cache replacement algorithm"
 }

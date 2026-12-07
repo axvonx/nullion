@@ -3,8 +3,8 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 > Any named neural network architecture or family (CNN, LSTM, Transformer, Hopfield network, Mamba); training methods, optimizers and individual trained models are out.
 
 ## Off-by-one
-- convolutional neural network | CNN | ConvNet (auto)
-- Transformer | transformer network | transformer model (auto)
+- convolutional neural network | CNN | ConvNet | Convolutional Neural Network (CNN) | convolutional network (auto)
+- Transformer | transformer network | transformer model | Generative pre-trained transformer (auto)
 
 ## Null pointer exception
 - autoencoder | autoencoder network (auto)
@@ -34,6 +34,14 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - MobileNetV2 (auto)
 - WaveNet (auto)
 - Bidirectional RNN (auto)
+- Seq2seq (auto)
+
+## Memory leak
+- Growing self-organizing map (auto)
+- McCulloch–Pitts neural network | McCulloch–Pitts neurons (auto)
+- Neuro-fuzzy (auto)
+- Quantum neural network (auto)
+- Sparse Distributed Memory (auto)
 
 ## Race condition
 - efficiently updatable neural network | NNUE (auto)
@@ -44,6 +52,17 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Boltzmann machine (auto)
 - Hopfield network | Hopfield net (auto)
 - RWKV | Receptance Weighted Key Value (auto)
+- Committee machine (auto)
+- Generative topographic map (auto)
+- LAMSTAR | Large memory storage and retrieval neural networks (auto)
+- Liquid neural network (auto)
+- Pulse-coupled neural network | Pulse-coupled networks (auto)
+- Reservoir computing (auto)
+- Time-aware LSTM | Time-aware long short-term memory (auto)
+- Deep Stacking Network (auto)
+- Integral neural operator | integral neural operators (auto)
+- Optical neural network (auto)
+- Dehaene–Changeux model (auto)
 
 ## Heisenbug
 - differentiable neural computer | DNC (auto)
@@ -74,7 +93,7 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Mamba | Mamba SSM | mamba model (auto)
 - probabilistic neural network | PNN (auto)
 - recursive neural network (auto)
-- restricted Boltzmann machine | RBM (auto)
+- restricted Boltzmann machine | RBM | ssRBMs (auto)
 - time delay neural network | TDNN (auto)
 - capsule neural network | CapsNet | Capsule network | capsule net (auto)
 - cellular neural network | CeNN (auto)
@@ -121,9 +140,21 @@ id: neural-network-architecture · domain: data-graphics-algorithms · status: a
 - Neocognitron (auto)
 - Jordan network (auto)
 - cerebellar model articulation controller | CMAC (auto)
+- BCPNN (auto)
+- Deep Lambertian Networks (auto)
+- Extension neural network (auto)
+- Holographic associative memory (auto)
+- Hybrid Kohonen self-organizing map (auto)
+- Instantaneously trained neural networks (auto)
+- Lernmatrix (auto)
+- Outstar (auto)
+- SNARC | Stochastic Neural Analog Reinforcement Calculator (auto)
+- Leabra (auto)
 
 ## Bit Flip
 - compositional pattern-producing network | CPPN
 
 ## Inbox
-- H3 (suggested: heisenbug)
+- dbr :Neural_field (suggested: race)
+- Spatial neural network | dbr :Spatial_neural_network (suggested: heisenbug)
+- Fast weights (suggested: heisenbug)

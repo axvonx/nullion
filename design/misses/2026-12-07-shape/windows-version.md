@@ -1,0 +1,649 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## windows-version · Name a Windows version
+- /e/ · ×1
+- 10X · ×1
+- 16-bit · ×1
+- 20H2 · ×1
+- 21H1 · ×1
+- 21H2 · ×1
+- 22H2 · ×1
+- 23H2 · ×1
+- 24H2 · ×1
+- 25H2 · ×1
+- 26H1 · ×1
+- 26H2 · ×1
+- 32-bit · ×1
+- 32-bit color screens · ×1
+- 32-bit file access · ×1
+- 3G · ×1
+- 64-bit · ×1
+- 6Wunderkinder · ×1
+- 80386SX · ×1
+- 810-F · ×1
+- 9x · ×1
+- A3100 · ×1
+- AI · ×1
+- API · ×1
+- APPX · ×1
+- ARM · ×1
+- ARM64 · ×1
+- ASP · ×1
+- ASP.NET · ×1
+- ASP.NET AJAX · ×1
+- Acquisitions · ×1
+- ActiveSync · ×1
+- AltspaceVR · ×1
+- AppNexus · ×1
+- Architectures · ×1
+- Archived · ×1
+- Assembly · ×1
+- Auckland · ×1
+- Auto PC · ×1
+- AutoHotkey · ×1
+- B2G OS · ×1
+- BASIC · ×1
+- BASIC VB.NET · ×1
+- BSP · ×1
+- Barrelfish · ×1
+- Basic4ppc · ×1
+- BlackBerry · ×1
+- BlackJack · ×1
+- Bluetooth · ×1
+- C# · ×1
+- C++ · ×1
+- CE 5.0 · ×1
+- CES 2001 · ×1
+- CMSIS-RTOS2 · ×1
+- CMSIS-RTOS2 ° · ×1
+- COM · ×1
+- COMMAND.COM · ×1
+- CR2032 · ×1
+- CRM V1.0 · ×1
+- Calendar · ×1
+- Campaigns · ×1
+- Cancelled · ×1
+- Capability-based · ×1
+- Category · ×1
+- Cellcore · ×1
+- Champagne · ×1
+- ChibiOS/RT · ×1
+- Chorus/Jazz · ×1
+- ChorusOS · ×1
+- ChromeOS · ×1
+- Clipchamp · ×1
+- Closed-source · ×1
+- CodeGear · ×1
+- Colloquis · ×1
+- Commercial · ×1
+- CompactFlash · ×1
+- Comparison · ×1
+- Comparison of operating systems · ×1
+- Components · ×1
+- Components Versions History Comparison Criticism · ×1
+- Conferences · ×1
+- Connectix · ×1
+- Contacts · ×1
+- Criticism · ×1
+- Criticisms of Windows Vista · ×1
+- CyanogenMod · ×1
+- D9 · ×1
+- DCOM · ×1
+- DEC · ×1
+- DLL · ×1
+- DLNA · ×1
+- DNIX · ×1
+- DNS · ×1
+- DOS · ×1
+- DOS/V · ×1
+- DRM · ×1
+- DSOS · ×1
+- DX900 · ×1
+- Desktops · ×1
+- Developer · ×1
+- Developers · ×1
+- Development · ×1
+- Development of Windows Vista · ×1
+- DigiTimes · ×1
+- Digital Equipment Corporation · ×1
+- Divisions · ×1
+- DreamSpark · ×1
+- Dreamcast · ×1
+- E3 2018 · ×1
+- EBS 2008 · ×1
+- EKA2 · ×1
+- EMUI · ×1
+- EPOC · ×1
+- EROS · ×1
+- EROS ^° · ×1
+- Educational institutions · ×1
+- Embedded · ×1
+- Enterprise · ×1
+- F# · ×1
+- FAT · ×1
+- FAT12 · ×1
+- FAT16 · ×1
+- FAT32 · ×1
+- Farecast · ×1
+- Features new to Windows 7 · ×1
+- Features new to Windows Vista · ×1
+- Features new to Windows XP · ×1
+- Fire OS · ×1
+- Forethought · ×1
+- Founders · ×1
+- Frameworks · ×1
+- FreeRTOS · ×1
+- Fundamentals for Legacy PCs · ×1
+- GAC · ×1
+- GB · ×1
+- GEOS · ×1
+- GNU · ×1
+- GSM · ×1
+- GUI · ×1
+- Gizmondo · ×1
+- Grandfathered · ×1
+- GrapheneOS · ×1
+- Graphical · ×1
+- GreenButton · ×1
+- H/PC · ×1
+- HD · ×1
+- HD Mini · ×1
+- HD2 · ×1
+- HP 620LX · ×1
+- HPFS · ×1
+- HTC · ×1
+- Hardware · ×1
+- HarmonyOS · ×1
+- Hewlett-Packard · ×1
+- History of operating systems · ×1
+- HoloLens · ×1
+- IA-32 · ×1
+- IA-64 · ×1
+- IBM · ×1
+- IBM PC · ×1
+- IE 5.5 · ×1
+- II · ×1
+- IIS · ×1
+- ISO 9660 · ×1
+- IT · ×1
+- Infrared · ×1
+- Integrity · ×1
+- Internet Connection Sharing · ×1
+- JPEG · ×1
+- JSTOR · ×1
+- Jawbreaker · ×1
+- Jellyfish.com · ×1
+- KIN OS · ×1
+- KMDF · ×1
+- KS20 · ×1
+- L2TP · ×1
+- L4 · ×1
+- LAN · ×1
+- LCD · ×1
+- LDAP · ×1
+- LineageOS · ×1
+- LinkExchange · ×1
+- LinkedIn · ×1
+- List of Microsoft Windows versions · ×1
+- List of Microsoft codenames · ×1
+- List of features removed in Windows Vista · ×1
+- Litigation · ×1
+- MAX 4G · ×1
+- MB · ×1
+- MICA · ×1
+- MIDI · ×1
+- MIPS · ×1
+- MIPS II · ×1
+- MIX · ×1
+- MQX · ×1
+- MQX ^ · ×1
+- MS-DOS · ×1
+- MS-DOS 5 · ×1
+- MS-DOS 5.0 · ×1
+- MS-DOS 6 · ×1
+- MS-DOS 7 · ×1
+- MS-DOS MSX-DOS · ×1
+- MSDN · ×1
+- MSN · ×1
+- MSRPC · ×1
+- MSX-DOS · ×1
+- MVPL · ×1
+- May 23 · ×1
+- Metaswitch · ×1
+- Microkernel · ×1
+- Microsoft · ×1
+- Microware · ×1
+- Minix 3 · ×1
+- Mobilinux · ×1
+- Monolithic · ×1
+- MontaVista · ×1
+- MotoMagx · ×1
+- Multi-touch · ×1
+- MultiMediaCard · ×1
+- NDIS · ×1
+- NET · ×1
+- NT · ×1
+- NT 3.1 · ×1
+- NT 3.5 · ×1
+- NT 3.51 · ×1
+- NT 4.0 · ×1
+- NTFS · ×1
+- Nashville · ×1
+- New Technology File System · ×1
+- Nintendo · ×1
+- OEM · ×1
+- OOM · ×1
+- OS · ×1
+- OS-9 · ×1
+- OS/2 · ×1
+- OS2000 · ×1
+- OSR2 · ×1
+- One UI · ×1
+- OpenComRTOS · ×1
+- OpenEmbedded · ×1
+- OpenHarmony · ×1
+- Outlook.com · ×1
+- OxygenOS · ×1
+- PC Card · ×1
+- PC-98 · ×1
+- PDA · ×1
+- PDC · ×1
+- PDP-11 · ×1
+- POSIX · ×1
+- PPTP · ×1
+- PWS · ×1
+- PX5 RTOS · ×1
+- PX5 RTOS ^ · ×1
+- Palm OS · ×1
+- Phone 7 · ×1
+- Phone 8 · ×1
+- PlaceWare · ×1
+- PocketIE · ×1
+- PowerShell · ×1
+- Powerset · ×1
+- Preinstallation Environment · ×1
+- Privileges · ×1
+- Pro 2 · ×1
+- Pro x64 · ×1
+- ProClarity · ×1
+- Products · ×1
+- Professional Developers Conference · ×1
+- Q · ×1
+- Q# · ×1
+- QNX · ×1
+- QNX ^ · ×1
+- QR code · ×1
+- QVGA · ×1
+- QWERTY · ×1
+- RAM · ×1
+- RBAC · ×1
+- REAL/32 · ×1
+- REX OS · ×1
+- REX OS ^ · ×1
+- RIOT · ×1
+- RIOT ^° · ×1
+- RIOT ° · ×1
+- RMX · ×1
+- ROM · ×1
+- RSX-11 · ×1
+- RT · ×1
+- RT-11 · ×1
+- RT-Thread · ×1
+- RTAI · ×1
+- RTAI ° · ×1
+- RTEMS · ×1
+- RTEMS ° · ×1
+- Red Dog · ×1
+- Registry · ×1
+- Research · ×1
+- S30 · ×1
+- S30+ · ×1
+- S40 · ×1
+- S60 · ×1
+- S80 · ×1
+- S90 · ×1
+- SH-3 · ×1
+- SH3 · ×1
+- SHR · ×1
+- SMP · ×1
+- SMS · ×1
+- SQL14 · ×1
+- SQL16 · ×1
+- SQL95 · ×1
+- SQLNT · ×1
+- ScreenOS · ×1
+- Scroogled · ×1
+- Server 2008 R2 Home Server 2011 · ×1
+- Services · ×1
+- Silverlight · ×1
+- Simplygon · ×1
+- Singularity · ×1
+- Smartflip · ×1
+- Smartphone · ×1
+- Software · ×1
+- Source-available · ×1
+- Specialized · ×1
+- Supported · ×1
+- SwiftKey · ×1
+- T-Kernel · ×1
+- T-License · ×1
+- TCP/IP · ×1
+- TFLOPS · ×1
+- TG01 · ×1
+- THEOS · ×1
+- TI-RTOS · ×1
+- TI-RTOS ^° · ×1
+- TLS 1.0 · ×1
+- TPM 2.0 · ×1
+- TRON · ×1
+- TakeLessons · ×1
+- Telecommunication · ×1
+- Touch 2 · ×1
+- Transact-SQL · ×1
+- Translator · ×1
+- TrueType · ×1
+- Twenty Years of Windows · ×1
+- TyTN II · ×1
+- TypeScript · ×1
+- UDF · ×1
+- UEFI · ×1
+- UI · ×1
+- UIQ · ×1
+- UNOS · ×1
+- USB · ×1
+- USB 3.0 · ×1
+- USER32 · ×1
+- UTF-8 · ×1
+- UniProton · ×1
+- United States v. Microsoft · ×1
+- Universal Windows Platform · ×1
+- Universal Windows Platform apps · ×1
+- Unix-like · ×1
+- Unsupported · ×1
+- VAX · ×1
+- VAX/VMS · ×1
+- VAXELN · ×1
+- VB.NET · ×1
+- VBA · ×1
+- VBScript · ×1
+- VGA · ×1
+- VRTX · ×1
+- VRTX ^ · ×1
+- Version comparison Vista and XP · ×1
+- Versions · ×1
+- VoloMetrix · ×1
+- WAP · ×1
+- WDDM · ×1
+- WDM · ×1
+- WSUS · ×1
+- Wear OS · ×1
+- Windows 10 version history · ×1
+- Windows 11 version history · ×1
+- Windows 2000 Advanced Server · ×1
+- Windows 2000 Datacenter Server · ×1
+- Windows Display Driver Model · ×1
+- Windows Essential Business Server 2008 · ×1
+- Windows Fundamentals for Legacy PCs · ×1
+- Windows Home Server 2011 · ×1
+- Windows NT 4.0 Terminal Server · ×1
+- Windows Server 2008 Datacenter · ×1
+- Windows Server 2008 Enterprise · ×1
+- Windows Server 2008 Standard · ×1
+- Windows Server 2008 for Itanium-based Systems · ×1
+- Windows Server Essentials · ×1
+- Windows Small Business Server 2008 · ×1
+- Windows Storage Server 2008 · ×1
+- Windows Subsystem for Linux · ×1
+- Windows XP 64-bit Edition · ×1
+- Windows XP Media Center Edition · ×1
+- Windows XP Professional x64 Edition · ×1
+- Windows XP Service Pack 2 · ×1
+- Windows XP Starter Edition · ×1
+- Windows XP Tablet PC Edition · ×1
+- Windows for Pen Computing · ×1
+- Workstation · ×1
+- XAML · ×1
+- XGA · ×1
+- XNA · ×1
+- XNU · ×1
+- XP · ×1
+- Xbox OS · ×1
+- Z-DOS · ×1
+- Zune HD · ×1
+- ^K · ×1
+- ^KN · ×1
+- ^N · ×1
+- ^x64 · ×1
+- _NSAKEY · ×1
+- aQuantive · ×1
+- acquisition · ×1
+- adaptation kit upgrades · ×1
+- add-on · ×1
+- adding citations to reliable sources · ×1
+- antitrust case in the United States · ×1
+- application programming interface · ×1
+- application software · ×1
+- apps · ×1
+- architecture · ×1
+- artificial intelligence character · ×1
+- back end · ×1
+- better source needed · ×1
+- binary compatible · ×1
+- binutils · ×1
+- bitmap · ×1
+- board support package · ×1
+- books · ×1
+- boot image · ×1
+- booting · ×1
+- bridgeOS · ×1
+- buttons · ×1
+- capacitive sensing · ×1
+- cell phone · ×1
+- chemical element · ×1
+- chemical elements · ×1
+- citation needed · ×1
+- cite · ×1
+- clarification needed · ×1
+- cloud computing · ×1
+- cloud service · ×1
+- cloud services · ×1
+- clustering · ×1
+- cmd.exe · ×1
+- code name · ×1
+- code page · ×1
+- codenames · ×1
+- commercial · ×1
+- computer terminal · ×1
+- computer viruses · ×1
+- condensing · ×1
+- control panel · ×1
+- controls · ×1
+- criticism · ×1
+- cross compiler · ×1
+- data synchronization · ×1
+- date · ×1
+- debug · ×1
+- deprecated · ×1
+- design language · ×1
+- desktop · ×1
+- desktop computers · ×1
+- desktop counterpart · ×1
+- develop software · ×1
+- developed · ×1
+- device drivers · ×1
+- dialogs · ×1
+- digital media · ×1
+- discuss · ×1
+- disk storage · ×1
+- display resolution · ×1
+- dubious · ×1
+- eCos ° · ×1
+- embedded · ×1
+- embedded systems · ×1
+- emoji · ×1
+- emulation · ×1
+- emulator · ×1
+- features · ×1
+- fictional material · ×1
+- file system · ×1
+- file systems · ×1
+- firewall · ×1
+- form factors · ×1
+- front end · ×1
+- gigabytes · ×1
+- graphical shells · ×1
+- graphical user interface · ×1
+- graphical user interfaces · ×1
+- heads · ×1
+- human interface device · ×1
+- hybrid drives · ×1
+- hybrid kernel · ×1
+- hydra · ×1
+- i486 · ×1
+- i600 · ×1
+- i780 · ×1
+- improve it · ×1
+- improve this article · ×1
+- improve this section · ×1
+- inline citations · ×1
+- integrated development environment · ×1
+- integrated development environments · ×1
+- intelligent personal assistant · ×1
+- interactive whiteboard · ×1
+- island · ×1
+- iterations · ×1
+- kernel · ×1
+- keyboard · ×1
+- kits · ×1
+- landscape · ×1
+- malicious software · ×1
+- managed code · ×1
+- management · ×1
+- media player · ×1
+- megabyte · ×1
+- megabytes · ×1
+- memory · ×1
+- memory protection · ×1
+- microkernel · ×1
+- microprocessor · ×1
+- mobile · ×1
+- mobile apps · ×1
+- mobile operating system · ×1
+- mobile/portable · ×1
+- monadology · ×1
+- monolithic · ×1
+- monster · ×1
+- more citations · ×1
+- mouse · ×1
+- msdn .microsoft .com /embedded · ×1
+- multi-core · ×1
+- multitask · ×1
+- multitasking · ×1
+- mythological · ×1
+- network address translation · ×1
+- network file systems · ×1
+- network-attached storage · ×1
+- newlib · ×1
+- news · ×1
+- newspapers · ×1
+- notepad · ×1
+- npm · ×1
+- object-oriented · ×1
+- office suite · ×1
+- operating environment · ×1
+- operating system · ×1
+- optical disc drives · ×1
+- original equipment manufacturers · ×1
+- original research · ×1
+- persistence · ×1
+- personal computers · ×1
+- personal digital assistant · ×1
+- personal digital assistants · ×1
+- personal information manager · ×1
+- physical memory · ×1
+- plug and play · ×1
+- portable media players · ×1
+- portrait · ×1
+- preemptive multitasking · ×1
+- present · ×1
+- priority inheritance · ×1
+- priority inversion · ×1
+- product activation · ×1
+- programming language · ×1
+- programming tool · ×1
+- proprietary software · ×1
+- protected mode · ×1
+- protocol · ×1
+- rapid application development · ×1
+- real mode · ×1
+- real-mode · ×1
+- real-time operating system · ×1
+- relate · ×1
+- relational databases · ×1
+- removed · ×1
+- resistive touchscreens · ×1
+- runtime library · ×1
+- scholar · ×1
+- scope creep · ×1
+- screen resolutions · ×1
+- script · ×1
+- seL4 ^° · ×1
+- security · ×1
+- semi-structured · ×1
+- server-side code · ×1
+- shell · ×1
+- six editions · ×1
+- slipstreamed · ×1
+- smart displays · ×1
+- smartphone · ×1
+- smartphones · ×1
+- software assurance · ×1
+- software development kit · ×1
+- software development kits · ×1
+- software product life cycle · ×1
+- sound card · ×1
+- sources · ×1
+- spell checker · ×1
+- streaming · ×1
+- structured · ×1
+- stylus · ×1
+- subheadings · ×1
+- synthesis · ×1
+- talk page · ×1
+- taskbar · ×1
+- tasks · ×1
+- thin-client · ×1
+- third-party developers · ×1
+- thread · ×1
+- thunking · ×1
+- too long · ×1
+- tool · ×1
+- touchscreen · ×1
+- touchscreens · ×1
+- type safety · ×1
+- typography · ×1
+- unstructured data · ×1
+- user interfaces · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- version 7.0 · ×1
+- virtual 8086 mode · ×1
+- virtual machine monitor · ×1
+- virtual memory · ×1
+- virtual private networking · ×1
+- web · ×1
+- web browser · ×1
+- web browser project · ×1
+- web services · ×1
+- who? · ×1
+- windowing system · ×1
+- word count · ×1
+- word processor · ×1
+- www .microsoft .com /windowsmobile /default .mspx · ×1
+- x64 · ×1
+- x86 · ×1
+- x86-16 · ×1
+- x86-64 · ×1
+- µ-velOSity · ×1
+- Ångström · ×1
+

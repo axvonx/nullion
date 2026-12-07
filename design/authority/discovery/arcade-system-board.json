@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Arcade_system_board",
+   "why": "Main Wikipedia article on arcade system boards. Its manufacturer tables list named platforms across companies, including Capcom CPS, SNK Neo Geo, Namco System, Konami, Taito, Sega and Nintendo."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Sega_arcade_system_boards",
+   "why": "Wikipedia 'List of' page covering every Sega arcade system board, from VCO Object, System 1/16/18/24/32 and Model 1/2/3 to NAOMI, Hikaru, Chihiro, Lindbergh, RingEdge, Nu and ALLS."
+  },
+  {
+   "url": "https://segaretro.org/List_of_Sega_arcade_systems",
+   "why": "Sega Retro's maintained table of Sega arcade systems, with CPU, JAMMA compatibility and video output columns. Useful for checking the Wikipedia Sega list."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Arcade_system_boards",
+   "why": "Wikipedia category of individual system board articles, with subcategories for Capcom, Konami, Namco and Taito boards and 68k-based boards. A script can walk it to collect board names."
+  },
+  {
+   "url": "https://www.system16.com/",
+   "why": "System 16 Arcade Museum, a hardware index of named arcade platforms grouped by manufacturer, each with spec pages and game lists. This URL came from my own knowledge, not from these searches."
+  },
+  {
+   "url": "https://arcade-museum.com/tech-center/pcb-identifier",
+   "why": "Museum of the Game (KLOV) PCB identifier, a paginated index of arcade boards by decade. It also includes game-specific PCBs, so filter for named multi-game systems."
+  }
+ ]
+}

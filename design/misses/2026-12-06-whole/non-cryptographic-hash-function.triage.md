@@ -1,0 +1,236 @@
+# Missed-guess triage: non-cryptographic-hash-function.md (2026-12-06)
+
+## non-cryptographic-hash-function · Name a non-cryptographic hash function
+
+- About (×1): not an answer: A common English word, not a hash function.
+- Activity (×1): not an answer: A common English word, not a hash function.
+- Algorithm (×1): not an answer: A general term, not a named hash function.
+- BLAKE-256 (×1): **to the Inbox** as BLAKE-256 (race): A cryptographic hash from the BLAKE family with a 256-bit digest.
+- BLAKE-512 (×1): **to the Inbox** as BLAKE-512 (race): A cryptographic hash from the BLAKE family with a 512-bit digest.
+- BLAKE2X (×1): not an answer: It is an extendable-output function with variable-length output, not a fixed-size digest.
+- BLAKE3 (×1): **to the Inbox** as BLAKE3 (leak): A named cryptographic hash function with a fixed-size digest.
+- BadHash (×1): not an answer: Not a recognised named hash function; it reads as a joke.
+- Bernstein 's hash djb2 [ 2 ] (×1): the model's name 'djb2' is already in the bank: Dan Bernstein's non-cryptographic string hash, widely known as djb2.
+- Blame (×1): not an answer: A git command, not a hash function.
+- Branches (×1): not an answer: A version-control term, not a hash function.
+- City128 (×1): **to the Inbox** as CityHash128 (heisenbug): Shorthand for Google's CityHash128 non-cryptographic hash.
+- City32 (×1): **to the Inbox** as CityHash32 (heisenbug): Shorthand for Google's CityHash32 non-cryptographic hash.
+- City64 (×1): **to the Inbox** as CityHash64 (heisenbug): Shorthand for Google's CityHash64 non-cryptographic hash.
+- City64low (×1): not an answer: Not a recognised named variant of CityHash.
+- City64noSeed (×1): not an answer: Not a recognised named variant; it describes a configuration, not a function.
+- CityCrc128 (×1): **to the Inbox** as CityHashCrc128 (heisenbug): A CRC-based 128-bit variant in the CityHash family.
+- CityHash [ 4 ] (×1): the model's name 'CityHash' is already in the bank: Google's non-cryptographic hash family for strings.
+- CityHash32 (×1): already added to the Inbox earlier in this run: Google's 32-bit non-cryptographic CityHash function.
+- Comparison of cryptographic hash functions (×1): not an answer: A Wikipedia article title, not a hash function.
+- Crap8 (×1): not an answer: Unsure whether this is a recognised named hash function.
+- Cryptographic hash function (×1): not an answer: A category of functions, not a named instance.
+- Cyan4973 (×1): not an answer: A developer's GitHub handle, not a hash function.
+- Discussions (×1): not an answer: A GitHub feature name, not a hash function.
+- Documentation (×1): not an answer: A general term, not a hash function.
+- ECOH (×1): **to the Inbox** as ECOH (heisenbug): A cryptographic SHA-3 candidate hash, very rarely recalled.
+- Enterprises (×1): not an answer: Not a hash function.
+- FNV1a_YT (×1): not an answer: Unsure whether this is a recognised named variant.
+- FNV2 (×1): not an answer: No standard FNV-2 exists; the family's named members are FNV-0, FNV-1 and FNV-1a.
+- FNV64 (×1): **to the Inbox** as FNV-64 (leak): The 64-bit variant of the Fowler–Noll–Vo (FNV-1/FNV-1a) hash family.
+- FSB (×1): **to the Inbox** as FSB (heisenbug): Fast Syndrome-based Hash, a cryptographic SHA-3 candidate.
+- FarmHash [ 5 ] (×1): the model's name 'FarmHash' is already in the bank: Google's non-cryptographic FarmHash function family.
+- FarmHash128 (×1): **to the Inbox** as FarmHash128 (race): The 128-bit output function of Google's FarmHash.
+- FarmHash32 (×1): **to the Inbox** as FarmHash32 (race): The 32-bit output function of Google's FarmHash.
+- FarmHash64 (×1): **to the Inbox** as FarmHash64 (race): The 64-bit output function of Google's FarmHash.
+- Fast-Hash [ 3 ] (×1): the model's name 'Fast-Hash' is already in the bank: A fast non-cryptographic hash by Zilong Tan (2012).
+- FastestHash (×1): not an answer: Unsure whether this is a recognised named hash.
+- FreeBSD (×1): not an answer: An operating system, not a hash function.
+- FunnyHash32 (×1): not an answer: Appears to be a joke name; not a known hash.
+- GOST (×1): **to the Inbox** as GOST (race): GOST R 34.11-94, the Russian standard cryptographic hash.
+- GoodOAAT (×1): not an answer: Unsure whether this is a recognised named hash; the known one-at-a-time hash is Jenkins' OAAT.
+- Grøstl (×1): **to the Inbox** as Grøstl (heisenbug): A cryptographic SHA-3 finalist hash, also spelled Groestl.
+- GxHash [ 10 ] (×1): the model's name 'GxHash' is already in the bank: A fast non-cryptographic hash using SIMD instructions, published in 2023.
+- HAS-160 (×1): **to the Inbox** as HAS-160 (heisenbug): A Korean cryptographic hash standard.
+- HAVAL (×1): **to the Inbox** as HAVAL (race): A cryptographic hash with variable output length, designed by Zheng, Pieprzyk and Seberry.
+- Hash function security summary (×1): not an answer: A Wikipedia article title, not a hash function.
+- Healthcare (×1): not an answer: Not a hash function.
+- HighwayHash [ 22 ] (×1): the model's name 'HighwayHash' is already in the bank: Google's fast keyed hash, published in 2016.
+- HighwayHash64 (×1): **to the Inbox** as HighwayHash64 (race): The 64-bit output variant of Google's HighwayHash.
+- Infoseek (×1): not an answer: A former search engine, not a hash function.
+- Intrinhash [ 17 ] (×1): not an answer: I can't confirm this as a named hash function.
+- JH (×1): **to the Inbox** as JH (leak): JH is a named cryptographic hash and a SHA-3 finalist, so it maps arbitrary input to a fixed-size digest.
+- JenkinsOOAT (×1): **to the Inbox** as Jenkins One-at-a-Time (leak): Bob Jenkins' one-at-a-time hash is a named non-cryptographic hash function.
+- Key derivation functions (×1): not an answer: This is a category of functions, not a single named instance.
+- LSH (×1): not an answer: The acronym usually denotes locality-sensitive hashing, a technique family, so it is ambiguous.
+- Linux (×1): not an answer: Linux is an operating system, not a hash function.
+- Lookup2_x86 (×1): **to the Inbox** as Lookup2 (heisenbug): Lookup2 is Bob Jenkins' earlier non-cryptographic hash, used as a benchmark reference.
+- Lookup3_x86 (×1): the model's name 'Lookup3' is already in the bank: Lookup3 (hashlittle) is Bob Jenkins' non-cryptographic hash, known to hashing specialists.
+- MD2 (×1): **to the Inbox** as MD2 (race): MD2 is a named historical cryptographic hash with a 128-bit digest.
+- MD4 (×1): **to the Inbox** as MD4 (race): MD4 is a named historical cryptographic hash with a 128-bit digest.
+- MD6 (×1): **to the Inbox** as MD6 (heisenbug): MD6 is a named cryptographic hash proposed as a SHA-3 candidate.
+- MUMlow (×1): not an answer: I can't confirm this as a named hash function.
+- Marvin32 (×1): **to the Inbox** as Marvin32 (heisenbug): Marvin32 is Microsoft's non-cryptographic hash used in .NET string hashing.
+- MeowHash32low (×1): the model's name 'MeowHash' is already in the bank: MeowHash is a named fast non-cryptographic hash; this is a 32-bit variant of it.
+- Merkle–Damgård construction (×1): not an answer: This is a construction paradigm used to build hashes, not a named hash function.
+- Message authentication code (×1): not an answer: This is a category of primitive, not a named hash function.
+- MetroHash [ 6 ] (×1): the model's name 'MetroHash' is already in the bank: MetroHash is a named non-cryptographic hash function by J. Andrew Rogers.
+- MicroOAAT (×1): not an answer: I can't confirm this as a named hash function.
+- Murmur2A (×1): **to the Inbox** as MurmurHash2A (leak): MurmurHash2A is a named variant of the MurmurHash2 non-cryptographic hash family.
+- Murmur2B (×1): not an answer: I'm unsure this is a recognized named hash variant.
+- Murmur2C (×1): not an answer: I'm unsure this is a recognized named hash variant.
+- Murmur3A (×1): **to the Inbox** as MurmurHash3_x86_32 (leak): MurmurHash3_x86_32 is a named non-cryptographic hash from the MurmurHash3 family.
+- Murmur3C (×1): **to the Inbox** as MurmurHash3_x86_128 (leak): MurmurHash3_x86_128 is a named non-cryptographic hash from the MurmurHash3 family.
+- Murmur3F (×1): **to the Inbox** as MurmurHash3_x64_128 (leak): MurmurHash3_x64_128 is a named non-cryptographic hash from the MurmurHash3 family.
+- MurmurHash1.h (×1): the model's name 'MurmurHash1' is already in the bank: MurmurHash1 is the original named non-cryptographic MurmurHash function, distributed as a header.
+- MurmurHash2.cpp (×1): the model's name 'MurmurHash2' is already in the bank: Source file of the MurmurHash2 non-cryptographic hash by Austin Appleby.
+- MurmurHash2.h (×1): the model's name 'MurmurHash2' is already in the bank: Header file of the MurmurHash2 non-cryptographic hash by Austin Appleby.
+- MurmurHash2A (×1): already added to the Inbox earlier in this run: A variant of MurmurHash2 that uses a Merkle-Damgård-style construction, included in Appleby's reference code.
+- MurmurHash2_160 (×1): **to the Inbox** as MurmurHash2_160 (leak): A 160-bit-output variant of MurmurHash2 listed in the SMHasher test suite.
+- MurmurHash3.cpp (×1): the model's name 'MurmurHash3' is already in the bank: Source file of the MurmurHash3 non-cryptographic hash by Austin Appleby.
+- MurmurHash3.h (×1): the model's name 'MurmurHash3' is already in the bank: Header file of the MurmurHash3 non-cryptographic hash by Austin Appleby.
+- MurmurOAAT (×1): **to the Inbox** as MurmurOAAT (race): A one-at-a-time hash variant using MurmurHash-style mixing, included in the SMHasher suite.
+- NIST hash function competition (×1): not an answer: A selection process that produced SHA-3, not a single named hash function.
+- NOP_OAAT_read64 (×1): **to the Inbox** as NOP_OAAT_read64 (heisenbug): A one-at-a-time-style benchmark hash variant in the SMHasher suite.
+- Non-Cryptographic Hashes (×1): not an answer: A general category of hashes, not a named function.
+- Non-cryptographic hash function (×1): not an answer: A generic description of a class of hashes, not a named function.
+- Notifications (×1): not an answer: Unrelated to hash functions.
+- OSDB hash [ 14 ] (×1): **to the Inbox** as OSDB hash (heisenbug): The OpenSubtitles file hash, a non-cryptographic digest built from file size and sampled bytes.
+- PJW hash / ELF hash (×1): the model's name 'PJW hash' is already in the bank: A non-cryptographic string hash by Peter J. Weinberger, also known as the ELF hash.
+- PMurHash.c (×1): the model's name 'PMurHash' is already in the bank: Source file of PMurHash, a portable Perl-oriented implementation of MurmurHash3.
+- PMurHash.h (×1): the model's name 'PMurHash' is already in the bank: Header file of PMurHash, a portable implementation of MurmurHash3.
+- PMurHash32 (×1): **to the Inbox** as PMurHash32 (heisenbug): The 32-bit hash function provided by the PMurHash library.
+- Paul Hsieh's SuperFastHash [ 1 ] (×1): the model's name 'SuperFastHash' is already in the bank: A fast non-cryptographic hash published by Paul Hsieh.
+- Perceptual hashing (×1): not an answer: A family of techniques for similarity hashing of media, not a named function.
+- Perl (×1): not an answer: A programming language, not a hash function.
+- PostgreSQL (×1): not an answer: A database system, not a hash function.
+- Preview (×1): not an answer: Not a hash function.
+- Python (×1): not an answer: A programming language, not a named hash function.
+- RIPEMD-320 (×1): **to the Inbox** as RIPEMD-320 (heisenbug): A 320-bit cryptographic hash from the RIPEMD family.
+- RadioGatún (×1): **to the Inbox** as RadioGatún (heisenbug): A cryptographic sponge-based hash function designed by Bertoni, Daemen, Peeters, and Van Assche.
+- Raw (×1): not an answer: Not a hash function; 'raw' is a generic word, not a named algorithm.
+- Reload (×1): not an answer: Not a hash function; it is a browser or page action.
+- Ruby (×1): not an answer: A programming language, not a hash function.
+- SHA-224 (×1): **to the Inbox** as SHA-224 (leak): A real cryptographic hash in the SHA-2 family with a fixed 224-bit digest.
+- SHA-384 (×1): **to the Inbox** as SHA-384 (leak): A real cryptographic SHA-2 hash with a fixed 384-bit digest.
+- SHA-512 (×1): **to the Inbox** as SHA-512 (npe): A real, widely known cryptographic SHA-2 hash with a fixed 512-bit digest.
+- SWIFFT (×1): **to the Inbox** as SWIFFT (heisenbug): A real lattice-based hash function from a 2008 paper, mapping arbitrary input to a fixed-size output.
+- Safari (×1): not an answer: A web browser, not a hash function.
+- Secure Hash Algorithms (×1): **to the Inbox** as SHA (npe): The expansion of SHA, the named family of real cryptographic hash functions.
+- SipHash13 (×1): **to the Inbox** as SipHash-1-3 (race): A real reduced-round variant of the SipHash keyed hash family.
+- Skein (×1): **to the Inbox** as Skein (race): A real cryptographic hash that was a SHA-3 competition finalist.
+- Snefru (×1): **to the Inbox** as Snefru (heisenbug): A real hash function designed by Merkle in 1990.
+- Spooky.cpp (×1): the model's name 'SpookyHash' is already in the bank: The C++ source file implementing Bob Jenkins' non-cryptographic SpookyHash.
+- Spooky.h (×1): the model's name 'SpookyHash' is already in the bank: The header file declaring the non-cryptographic SpookyHash API.
+- Spooky128 (×1): the model's name 'SpookyHash' is already in the bank: The 128-bit output variant of the non-cryptographic SpookyHash.
+- Spooky64 (×1): the model's name 'SpookyHash' is already in the bank: The 64-bit output variant of the non-cryptographic SpookyHash.
+- Streebog (×1): **to the Inbox** as Streebog (heisenbug): A real Russian GOST cryptographic hash standard (GOST R 34.11-2012).
+- Tags (×1): not an answer: Not a hash function; it is a generic word for labels.
+- Tiger (×1): **to the Inbox** as Tiger (race): A real cryptographic hash function producing a 192-bit digest.
+- Twitter (×1): not an answer: A social media service, not a hash function.
+- Unique Block Iteration (×1): not an answer: Not a recognised hash function.
+- Universal hashing (×1): not an answer: A general technique or family concept, not a named function.
+- Verhoeff algorithm (×1): not an answer: A check-digit scheme for digit strings, not a hash over arbitrary bytes.
+- WebKit (×1): not an answer: A browser engine, not a hash function.
+- Whirlpool (×1): **to the Inbox** as Whirlpool (race): A real cryptographic hash function with a 512-bit digest.
+- Wiki (×1): not an answer: A website or software type, not a hash function.
+- Xbox (×1): not an answer: A games console, not a hash function.
+- blake2b-160 (×1): **to the Inbox** as BLAKE2b-160 (heisenbug): BLAKE2b with a 160-bit digest is a valid, named configuration of the BLAKE2b hash.
+- blake2b-224 (×1): **to the Inbox** as BLAKE2b-224 (race): BLAKE2b with a 224-bit digest, used in some blockchain address hashing such as Cardano.
+- blake2b-256 (×1): **to the Inbox** as BLAKE2b-256 (leak): BLAKE2b with a 256-bit digest, a widely used standard configuration.
+- blake2b-256_64 (×1): not an answer: Unclear naming with no recognisable standard hash meaning.
+- blake2b.c (×1): not an answer: A source file name, not a named hash function.
+- blake2s-128 (×1): **to the Inbox** as BLAKE2s-128 (heisenbug): BLAKE2s with a 128-bit digest is a valid, named configuration of the BLAKE2s hash.
+- blake2s-160 (×1): **to the Inbox** as BLAKE2s-160 (heisenbug): BLAKE2s with a 160-bit digest is a valid, named configuration of the BLAKE2s hash.
+- blake2s-224 (×1): **to the Inbox** as BLAKE2s-224 (heisenbug): BLAKE2s with a 224-bit digest is a valid, named configuration of the BLAKE2s hash.
+- blake2s-256 (×1): **to the Inbox** as BLAKE2s-256 (race): BLAKE2s with a 256-bit digest, used in protocols such as WireGuard.
+- blake2s-256_64 (×1): not an answer: Unclear naming with no recognisable standard hash meaning.
+- blake2s.c (×1): not an answer: A source file name, not a named hash function.
+- blake3 (×1): already added to the Inbox earlier in this run: BLAKE3 is a named, widely used hash function with a fixed 256-bit default digest.
+- blake3_c (×1): not an answer: Refers to an implementation of BLAKE3, not a distinct named hash function.
+- build.sh (×1): not an answer: A shell script file name, not a hash function.
+- build32.sh (×1): not an answer: A shell script file name, not a hash function.
+- chaskey.c (×1): not an answer: A source file name; Chaskey itself is a MAC, not a named hash function.
+- clhash.c (×1): not an answer: A source file name, not a named hash function.
+- clhash.h (×1): not an answer: A header file name, not a named hash function.
+- cmetrohash.h (×1): not an answer: A header file name, not a named hash function.
+- cmetrohash64.c (×1): not an answer: A source file name, not a named hash function.
+- cmetrohash64_1 (×1): **to the Inbox** as MetroHash64_1 (heisenbug): MetroHash64_1 is a real named variant of the MetroHash hash family.
+- cmetrohash64_1o (×1): not an answer: Unclear naming with no recognisable standard hash meaning.
+- cmetrohash64_2 (×1): **to the Inbox** as MetroHash64_2 (heisenbug): MetroHash64_2 is a real named variant of the MetroHash hash family.
+- communication networks (×1): not an answer: Not a hash function; a phrase about networking.
+- crc.cpp (×1): not an answer: A source filename, not a named hash function.
+- crc32_hw.c (×1): not an answer: A source filename for an unnamed hardware CRC variant.
+- crc32_hw1 (×1): not an answer: An unclear identifier that does not name a specific published function.
+- crc32_hw1.c (×1): not an answer: A source filename for an unclear identifier, not a named function.
+- crc32_pclmul (×1): not an answer: An implementation name for a CRC-32 variant, not a distinct named hash.
+- crc32c.cpp (×1): the model's name 'CRC-32C' is already in the bank: Points to CRC-32C (Castagnoli), a named non-cryptographic checksum-style hash.
+- crc32c.h (×1): the model's name 'CRC-32C' is already in the bank: Header for CRC-32C (Castagnoli), a named non-cryptographic hash.
+- crc64_hw (×1): not an answer: An implementation-style name without a specific published function.
+- discohash.cpp (×1): the model's name 'DiscoHash' is already in the bank: Source file for DiscoHash, a real non-cryptographic hash library.
+- discohash.h (×1): the model's name 'DiscoHash' is already in the bank: Header for DiscoHash, a real non-cryptographic hash library.
+- doi (×1): not an answer: A Digital Object Identifier system, not a hash.
+- donothing128 (×1): not an answer: Unsure of a named function with this name.
+- donothing32 (×1): not an answer: Unsure of a named function with this name.
+- donothing64 (×1): not an answer: Unsure of a named function with this name.
+- extra.lst (×1): not an answer: A file name, not a hash function.
+- falkhash.asm (×1): not an answer: An assembly filename; unsure of a named hash it refers to.
+- farmhash-c.c (×1): the model's name 'FarmHash' is already in the bank: Source file for Google's FarmHash, a real non-cryptographic hash.
+- farmhash128_c (×1): the model's name 'FarmHash' is already in the bank: FarmHash 128-bit C variant, a real non-cryptographic hash.
+- farmhash32_c (×1): the model's name 'FarmHash' is already in the bank: FarmHash 32-bit C variant, a real non-cryptographic hash.
+- farmhash64_c (×1): the model's name 'FarmHash' is already in the bank: FarmHash 64-bit C variant, a real non-cryptographic hash.
+- farsh32 (×1): the model's name 'FARSH' is already in the bank: 32-bit variant of FARSH, a real fast non-cryptographic hash.
+- farsh64 (×1): the model's name 'FARSH' is already in the bank: 64-bit variant of FARSH, a real fast non-cryptographic hash.
+- fasthash64 (×1): the model's name 'FastHash' is already in the bank: 64-bit FastHash by Zilong Tan, a real non-cryptographic hash.
+- fibonacci (×1): not an answer: Fibonacci hashing is a multiplicative technique for integer keys, not a named byte-to-digest hash.
+- fletcher2 (×1): the model's name "Fletcher's checksum" is already in the bank: Fletcher's checksum maps arbitrary bytes to a fixed-size value, but the 'fletcher2' label is a nonstandard spelling.
+- flood (×1): not an answer: Not a hash function.
+- floppsyhash_64 (×1): not an answer: No known hash function by this name.
+- key (×1): not an answer: Generic word, not a named hash function.
+- latency (×1): not an answer: A performance measure, not a hash function.
+- lexical analyzers (×1): not an answer: A compiler component, not a hash function.
+- md5-128 (×1): the model's name 'MD5' is already in the bank: MD5 is a well-known cryptographic hash producing a 128-bit digest.
+- md5_32a (×1): not an answer: No known hash function by this name.
+- message authentication (×1): not an answer: A concept, not a named hash function.
+- metrohash128 (×1): **to the Inbox** as MetroHash128 (heisenbug): MetroHash128 is a real non-cryptographic hash by Jon Ross.
+- metrohash128_1 (×1): **to the Inbox** as MetroHash128_1 (heisenbug): MetroHash128_1 is a real variant in the MetroHash reference implementation.
+- metrohash128_2 (×1): **to the Inbox** as MetroHash128_2 (heisenbug): MetroHash128_2 is a real variant in the MetroHash reference implementation.
+- metrohash64 (×1): **to the Inbox** as MetroHash64 (heisenbug): MetroHash64 is a real non-cryptographic hash by Jon Ross.
+- metrohash64_1 (×1): already added to the Inbox earlier in this run: MetroHash64_1 is a real variant in the MetroHash reference implementation.
+- metrohash64_2 (×1): already added to the Inbox earlier in this run: MetroHash64_2 is a real variant in the MetroHash reference implementation.
+- mirhash32low (×1): not an answer: No known hash function by this name.
+- mirhashstrict (×1): not an answer: No known hash function by this name.
+- multiply_shift (×1): **to the Inbox** as multiply-shift (race): Multiply-shift is a real hashing scheme from Dietzfelbinger et al.
+- preimage resistance (×1): not an answer: A security property, not a named hash function.
+- rounds (×1): not an answer: Not a hash function.
+- seahash32low (×1): not an answer: SeaHash is real, but no 32-bit low variant by this name is known.
+- sha1-160 (×1): the model's name 'SHA-1' is already in the bank: SHA-1 is a well-known cryptographic hash producing a 160-bit digest.
+- sha1_32a (×1): not an answer: No known hash function by this name.
+- sha1ni (×1): not an answer: SHA-NI is a CPU instruction extension, not a hash function.
+- sha1ni_32 (×1): not an answer: SHA-NI is a CPU instruction extension, not a hash function.
+- sha2 (×1): **to the Inbox** as SHA-2 (npe): SHA-2 is a named family of cryptographic hash functions that maps arbitrary input to a fixed-size digest.
+- sha2-224 (×1): the model's name 'SHA-224' is **in the Inbox only: still rejected in play**: SHA-224 is a standard named member of the SHA-2 family with a 224-bit digest.
+- sha2-224_64 (×1): not an answer: Unclear suffix variant with no recognised standard meaning, so I cannot confirm it as a named function.
+- sha2-256 (×1): the model's name 'SHA-256' is already in the bank: SHA-256 is a standard named cryptographic hash function with a 256-bit digest.
+- sha2-256_64 (×1): not an answer: Unclear suffix variant with no recognised standard meaning, so I cannot confirm it as a named function.
+- sha2ni-256 (×1): not an answer: This is a hardware-accelerated implementation of SHA-256 rather than a distinct named function.
+- sha2ni-256_64 (×1): not an answer: Unclear suffix variant of an implementation label, not a distinct named function.
+- sha3-256 (×1): **to the Inbox** as SHA3-256 (leak): SHA3-256 is a standard named hash function from the Keccak-based SHA-3 family with a 256-bit digest.
+- sha3-256_64 (×1): not an answer: Unclear suffix variant with no recognised standard meaning, so I cannot confirm it as a named function.
+- sumhash (×1): **to the Inbox** as SumHash (heisenbug): SumHash is a named provably-secure sum-based hash function from the cryptographic literature.
+- sumhash32 (×1): not an answer: Unclear 32-bit variant label, so I cannot confirm it as a named function.
+- superfast (×1): the model's name 'SuperFastHash' is already in the bank: SuperFastHash, by Paul Hsieh, is a named non-cryptographic hash function.
+- t1ha0_32be (×1): **to the Inbox** as T1HA0 (32-bit big-endian) (heisenbug): t1ha0_32be is a named function variant in the T1HA hash library.
+- t1ha0_32le (×1): **to the Inbox** as T1HA0 (32-bit little-endian) (heisenbug): t1ha0_32le is a named function variant in the T1HA hash library.
+- t1ha0_aes_avx1 (×1): **to the Inbox** as T1HA0 (AES AVX1) (heisenbug): t1ha0_aes_avx1 is a named AES-NI/AVX1 variant in the T1HA hash library.
+- t1ha0_aes_avx2 (×1): **to the Inbox** as T1HA0 (AES AVX2) (heisenbug): t1ha0_aes_avx2 is a named AES-NI/AVX2 variant in the T1HA hash library.
+- t1ha0_aes_noavx (×1): **to the Inbox** as T1HA0 (AES no AVX) (heisenbug): t1ha0_aes_noavx is a named AES-NI variant without AVX in the T1HA hash library.
+- t1ha1_64be (×1): **to the Inbox** as T1HA1 (64-bit big-endian) (heisenbug): t1ha1_64be is a named function variant in the T1HA hash library.
+- t1ha1_64le (×1): **to the Inbox** as T1HA1 (64-bit little-endian) (heisenbug): t1ha1_64le is a named function variant in the T1HA hash library.
+- t1ha2_atonce128 (×1): **to the Inbox** as T1HA2 (atonce 128-bit) (heisenbug): t1ha2_atonce128 is a named 128-bit one-shot function in the T1HA2 hash library.
+- t1ha2_stream (×1): **to the Inbox** as T1HA2 (stream) (heisenbug): t1ha2_stream is the named streaming interface of the T1HA2 hash library.
+- t1ha2_stream128 (×1): **to the Inbox** as T1HA2 (stream 128-bit) (heisenbug): t1ha2_stream128 is a named 128-bit streaming function in the T1HA2 hash library.
+- tifuhash_64 (×1): not an answer: I am not confident TifuHash is a recognised named hash function, so I cannot confirm it.
+- uniform distribution (×1): not an answer: This is a probability distribution, not a hash function.
+- wyhash32low (×1): not an answer: wyhash is real, but I cannot confirm this specific 32-bit low variant as a named function.
+- x17 (×1): **to the Inbox** as X17 (heisenbug): X17 is a chained hash of 17 algorithms used for Dash's proof-of-work, a named fixed-digest function.
+- xxHash [ 8 ] (×1): the model's name 'xxHash' is already in the bank: xxHash is a real non-cryptographic hash; the bracketed "[ 8 ]" is stray citation-style text, not part of the name.
+- xxHash32 (×1): **to the Inbox** as xxHash32 (heisenbug): xxHash32 is the 32-bit variant of the xxHash family, a real non-cryptographic hash.
+- xxHash64 (×1): **to the Inbox** as xxHash64 (heisenbug): xxHash64 is the 64-bit variant of the xxHash family, a real non-cryptographic hash.
+- xxh128 (×1): **to the Inbox** as XXH128 (heisenbug): XXH128 is the 128-bit output function of the xxHash family, a real named hash.
+- xxh128low (×1): not an answer: "xxh128low" is not a recognised named hash function; "low" is not a standard variant name.
+- xxh3low (×1): not an answer: XXH3 is real, but "xxh3low" is not a standard name and is too uncertain to count as a member.

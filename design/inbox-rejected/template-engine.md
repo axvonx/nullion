@@ -1,0 +1,18 @@
+# Rejected from the template-engine Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Rivets (suggested: race) — Rivets.js is a data-binding library, not primarily a template engine; borderline.
+
+## 2026-12-07
+
+- Jbuilder (suggested: leak) — Jbuilder generates JSON via Ruby DSL, not a text template engine.
+- email-templates (suggested: heisenbug) — email-templates is a Node library using engines, a generic wrapper, not an engine.
+
+## 2026-12-07
+
+- Jenkins Templating Engine (suggested: race) — Jenkins pipeline framework, not a library filling text templates with data.
+- Natural Templates (suggested: race) — Natural templating is a concept (Thymeleaf), not a named engine.
+- web2py (suggested: race) — web2py is a web framework, which the scope rules out.

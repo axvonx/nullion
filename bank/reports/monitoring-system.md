@@ -185,3 +185,21 @@ Bit Flip:
 | links | done | 27 |
 | precision | done | 25 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (127): SolarWinds, Bluepill, AKiPS Network Monitor, FortiSIEM, ActiveXperts Network Monitor, Advanced Host Monitor, AirWave, AlertSite, Apica, Apitally, AppNeta, AppSignal, Atatus, ConnectWise Automate, Axence nVision, BGPmon, Better Stack, Bosun, Bugsnag, Caligare Flow Inspector, Catchpoint, Centreon, Checkly, Cheops-NG, CiscoWorks, CommandCenter NOC, Cricket, Cronitor, DEC PolyCenter, Domotz, DotCom-Monitor, ScienceLogic EM7, Entuity, EventSentry, Exoprise, ExtraHop, Fivenines, FlowTraq, Foglight, FreeNATS, GotSiteMonitor, GroundWork, Heroix Longitude, Honeybadger, Hyperping, IPCheck Server Monitor, IPHost Network Monitor, Integrien, InterMapper, Kaseya Network Monitor, LabTech, Last9, Logentries, Loggly, LogicMonitor, Moira, Mon, Motadata, N-central, NMIS, NerveCenter, NetBeez, NetCrunch, NetMRG, NetMetrix, NetQoS, NetScout, NetXMS, Netcool, ManageEngine NetFlow Analyzer, NetView, Nightingale, OSI NetExpert, Obkio, OutageDeck, OverOps, PA Server Monitor, PacketTrap, Panopta, Panorama9, PathSolutions TotalView, Pulsetic, Reconnoiter, Scalyr, ScienceLogic, Scrutinizer, Sematext Cloud, ServersCheck, SevOne, Seyren, SMARTS, SolarWinds Orion, CA Spectrum, StableNet, StatusCake, Sumo Logic, TIBCO Hawk, The Dude, ThousandEyes, Thruk, Torrus, Total Network Monitor, Uptime.com, UptimeRobot, Uptrace, Verax NMS, vKernel, VoIPmonitor, WatchMouse, WebSitePulse, WhatsUp Gold, Zyrion Traverse, eG Enterprise, elmah.io, groundcover, IPMonitor, Kentik, Monitis, op5 Monitor, openITCOCKPIT, AlertFox, Alertra, CITTIO, IncidentHub, NetVoyant, Osmius, WebWatchBot.
+- Folded into an existing answer as an alias (1): Zenoss Core -> Zenoss.
+- Rejected to design/inbox-rejected/monitoring-system.md: 19.
+- Left for you in the Inbox: 86 (86 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 11:47 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (39): Adagios, Argus, Keynote, Logit.io, Open NerveCenter, PingER, Spiceworks, StatusGator, Tianji, Uchiwa, Uptrends, SolidPing, AquaLogic Monitoring System, Distinct Network Monitor, GFI Network Server Monitor, HertzBeat, InfoVista, Intellipool Network Monitor, JFFNMS, Jiploo, MeterWare, Metrica NPR, Middleware, SolarWinds NetFlow Traffic Analyzer, NetQoS Performance Center, OPNET AppResponse Xpert, Oh Dear, Overseer Network Monitor, Sematext Synthetics, Server Nanny Network Monitor, SimpleServerMonitor, SolarWinds Network Performance Monitor, SolarWinds Server & Application Monitor, Sysload Software, Microsoft System Center Advisor, Trisul Network Analytics, ManageEngine OpManager, OpenTelemetry, remstats.
+- Folded into an existing answer as an alias (1): mon.it.us -> Mon.
+- Rejected to design/inbox-rejected/monitoring-system.md: 37.
+- Left for you in the Inbox: 106 (105 unsure, 1 titles to name, 0 clash with a tiered name).

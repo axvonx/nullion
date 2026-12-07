@@ -1,0 +1,40 @@
+# Rejected from the image-filter Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Hann window (suggested: heisenbug) — Window function for spectral analysis, not an image filter.
+
+## 2026-12-07
+
+- Identity (suggested: leak) — Identity kernel is a no-op, generic.
+- LPIFilter2D (suggested: heisenbug) — scikit-image class name, an API item.
+- LSD (suggested: race) — Line segment detector, not a filter.
+- Sharpen (suggested: off-by-one) — Generic word with no named algorithm.
+- Sliding window histogram (suggested: race) — Implementation technique, not a named filter.
+- Autolevel (suggested: race) — scikit-image rank function name.
+- Autolevel percentile (suggested: race) — scikit-image rank function name.
+- SpecialFilter | cv::SpecialFilter (suggested: heisenbug) — OpenCV API call.
+- spatial gradient | cv::spatialGradient (suggested: race) — OpenCV API call, generic gradient.
+- squared box filter | cv::sqrBoxFilter (suggested: heisenbug) — OpenCV API function name.
+- enhance_contrast (suggested: heisenbug) — scikit-image function name.
+- enhance_contrast_percentile (suggested: heisenbug) — scikit-image function name.
+- entropy (suggested: race) — Local entropy function, not a named filter.
+- gradient (suggested: npe) — Generic word, function name.
+- gradient percentile (suggested: race) — scikit-image function name.
+- https://ftp.iis.sinica.edu.tw/JISE/2001/200109_01.pdf (suggested: race) — A URL, not a filter name.
+- Percentile autolevel | skimage.filters.rank.autolevel_percentile (suggested: heisenbug) — skimage function name, not a named filter in the literature
+- Percentile enhance contrast | skimage.filters.rank.enhance_contrast_percentile (suggested: heisenbug) — skimage function variant; API name only
+- Percentile gradient | skimage.filters.rank.gradient_percentile (suggested: heisenbug) — skimage percentile variant; API name only
+- Percentile mean filter | skimage.filters.rank.mean_percentile (suggested: race) — skimage percentile variant; API name only
+- Noise filter | skimage.filters.rank.noise_filter (suggested: heisenbug) — Generic skimage function name, no named algorithm
+- Population filter | skimage.filters.rank.pop (suggested: heisenbug) — skimage function name for a neighbourhood count
+- Bilateral population filter | skimage.filters.rank.pop_bilateral (suggested: heisenbug) — skimage function variant; API name only
+- Percentile population filter | skimage.filters.rank.pop_percentile (suggested: heisenbug) — skimage percentile variant; API name only
+- Subtract mean filter | skimage.filters.rank.subtract_mean (suggested: heisenbug) — skimage function name; no named algorithm
+- Percentile subtract-mean filter | skimage.filters.rank.subtract_mean_percentile (suggested: heisenbug) — skimage percentile variant; API name only
+- Sum filter | skimage.filters.rank.sum (suggested: heisenbug) — skimage function name for a local sum
+- Bilateral sum filter | skimage.filters.rank.sum_bilateral (suggested: heisenbug) — skimage function variant; API name only
+- Percentile sum filter | skimage.filters.rank.sum_percentile (suggested: heisenbug) — skimage percentile variant; API name only
+- sum bilateral (suggested: heisenbug) — Raw skimage function name fragment

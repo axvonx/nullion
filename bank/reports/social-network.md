@@ -311,6 +311,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/social-network.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (179): About.me, Adult FriendFinder, Advogato, App.net, AsianAve, Biip, BitClout, Blacksky, Blind, Bolt.com, BranchOut, Buzznet, CafeMom, Capazoo, Care2, Catster, Chictopia, Cohost, CouchSurfing, CozyCot, DailyBooth, DailyStrength, Dayviews, Diary.ru, Diaspora*, Disaboom, Dogster, Draugiem.lv, Edmodo, Elftown, Experience Project, Faceparty, FetLife, Filmow, Fishbrain, Fitocracy, Flixster, Formspring, Fotki, GNU social, GamerDNA, Gapo, Gas, Gaysir, Geni, GetGlue, Gogoyoko, GovLoop, Grindr, Heello, HeiaHeia, Highlight, Houseparty, Hubski, I Had Cancer, IMVU, Indaba Music, Influenster, InterNations, Jack'd, Jappy, Josh, KakaoStory, Kiwibox, Kroogi, Lemon8, Lifeknot, Likee, LinkExpats, Listography, MX TakaTak, MakeOutClub, Me2day, MeWe, Meerkat, Meetup, Meez, MeinVZ, Miaopai, Micro.blog, Miiverse, Millat Facebook, Minds, MixBit, MocoSpace, Muxlim, My Opera, My World@Mail.Ru, MyChurch, MyLife, MyVetwork, NK.pl, Nexopia, Ning, Partyflock, PatientsLikeMe, Periscope, Pillowfort, Pixelfed, PIXNET, PlanetAll, Playfire, Poparazzi, Portfolium, Posterous, Quechup, Raptr, RateItAll, Ravelry, Readgeek, RedNote, Reunion.com, ScienceStage, Shelfari, Skoob, Soup.io, Stage 32, Steemit, Stickam, Streetlife, Students Circle Network, StumbleUpon, Taimi, TakingITGlobal, Tastebuds.fm, Tellonym, TravBuddy, Travellerspoint, Tribe.net, Trombi, Tsu, Twoo, Viddy, Vingle, Virb, Vox, WAYN, Wattpad, We Heart It, WeOurFamily, Wer-kennt-wen, Weverse, Windows Live Spaces, Yahoo! Mash, Yahoo! Meme, Yookos, ZunZuneo, Zune Social, aSmallWorld, eConozco, Fubar, iTunes Ping, myYearbook, Amikumu, Amina, Anphabe.com, BIGADDA, BigTent, Itsmy, JuiceCaster, Kactoos, Monogatary.com, Qapacity, RoundMe, Snip.it, So.cl, Spring.me, Supernova.com, Surfbook, TalentTrove, Talkbits, Taltopia, Youmeo, Zhura, Zoo.gr, Zoopy, dol2day, kaioo, tvtag.
+- Folded into an existing answer as an alias (1): Foursquare Swarm -> Foursquare.
+- Rejected to design/inbox-rejected/social-network.md: 0.
+- Left for you in the Inbox: 30 (30 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): Photobucket (Image hosting service, not a profile/connection graph; no source line lists it as a social network, memory only.))
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Blip.fm, CaringBridge, Dreamwidth, FilmAffinity, Horizon Worlds, Imgur, Koofers, OpenFeint, Pincong, Talenthouse, Yammer, 8tracks, FFFFOUND!, MOSH, Vampirefreaks.com, WriteAPrisoner.com, bianca.com, Quarterlife.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/social-network.md: 5.
+- Left for you in the Inbox: 26 (26 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 20/20 sampled answers are members (100%); 18/20 also have an acceptable tier. Not members: none.

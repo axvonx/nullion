@@ -1,0 +1,207 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## texture-compression-format · Name a texture compression format
+- $k=L_W · ×1
+- 3D computer graphics · ×1
+- AB · ×1
+- ABR · ×1
+- ACELP · ×1
+- ACES · ×1
+- ADPCM · ×1
+- AL0 · ×1
+- Adaptive scalable texture compression § Universal ASTC · ×1
+- Animation computer · ×1
+- Asymmetric numeral systems · ×1
+- BC/DXT · ×1
+- BC1-5 · ×1
+- BL0 · ×1
+- BLACK · ×1
+- BT.1700 · ×1
+- BT.1886 · ×1
+- BT.2020 · ×1
+- BT.2043 · ×1
+- BT.2100 · ×1
+- BT.601 · ×1
+- BT.709 · ×1
+- BWT · ×1
+- Basic · ×1
+- Bit · ×1
+- Black · ×1
+- Block Truncation Coding · ×1
+- Byte · ×1
+- Byte-pair encoding · ×1
+- CB · ×1
+- CBR · ×1
+- CELP · ×1
+- CEM · ×1
+- CM · ×1
+- CSEL · ×1
+- CTW · ×1
+- Chroma subsampling · ×1
+- Coding tree unit · ×1
+- Color Cell Compression · ×1
+- Compressed data structures · ×1
+- Compressed data structures Compressed suffix array · ×1
+- Compressed suffix array · ×1
+- Compression artifact · ×1
+- Compression ratio · ×1
+- Computer-aided design · ×1
+- Computer-generated imagery · ×1
+- Coords · ×1
+- Crowd simulation · ×1
+- DCT · ×1
+- DM · ×1
+- DMC · ×1
+- DPCM · ×1
+- DST · ×1
+- DWT · ×1
+- Data compression · ×1
+- David A. Huffman · ×1
+- Deblocking filter · ×1
+- Delta Incremental · ×1
+- Discrete cosine transform · ×1
+- Discrete cosine transform DCT · ×1
+- Display resolution · ×1
+- E4M3FN · ×1
+- EOTF · ×1
+- EPB · ×1
+- ETC1B · ×1
+- ETC1D · ×1
+- ETC1G · ×1
+- ETC1I · ×1
+- ETC1R · ×1
+- EZW · ×1
+- Extra · ×1
+- FFT · ×1
+- FT · ×1
+- False · ×1
+- GL0 · ×1
+- Global illumination · ×1
+- HLG · ×1
+- Huffman Adaptive · ×1
+- IB · ×1
+- ISB · ×1
+- ITU · ×1
+- Image resolution · ×1
+- Information theory · ×1
+- Information theory Timeline · ×1
+- JFIF3 · ×1
+- JPEG · ×1
+- KLT · ×1
+- Kolmogorov complexity · ×1
+- LAR · ×1
+- LDCT · ×1
+- LDR · ×1
+- LHA/LZH · ×1
+- LL0 · ×1
+- LP · ×1
+- LPC · ×1
+- LSP · ×1
+- LZ4 · ×1
+- LZ77 + Huffman + ANS Zstandard · ×1
+- LZ77 + Huffman + context Brotli · ×1
+- LZ77 + Huffman Deflate · ×1
+- LZ77 + Range LZMA · ×1
+- LZFSE · ×1
+- LZJB · ×1
+- LZMA · ×1
+- LZO · ×1
+- LZRW · ×1
+- LZS · ×1
+- LZSS · ×1
+- LZSS + Huffman LHA/LZH · ×1
+- LZW · ×1
+- LZWL · ×1
+- LZX · ×1
+- Lapped transform · ×1
+- MDCT · ×1
+- MODE · ×1
+- MSB · ×1
+- MTF · ×1
+- Mode · ×1
+- Modeling Scanning Rendering Printing · ×1
+- Motion Compensation · ×1
+- NS · ×1
+- NTSC · ×1
+- Nyquist–Shannon theorem · ×1
+- OETF · ×1
+- OOTF · ×1
+- Op · ×1
+- PAQ · ×1
+- PAT · ×1
+- PB · ×1
+- PNG · ×1
+- PPM · ×1
+- PQ · ×1
+- PSNR · ×1
+- Part · ×1
+- Plane · ×1
+- Psychoacoustic model · ×1
+- R · ×1
+- RB · ×1
+- RGB · ×1
+- RL0 · ×1
+- RLE · ×1
+- RLE + BWT + MTF + Huffman bzip2 · ×1
+- Range · ×1
+- S-Log · ×1
+- S-Log2 · ×1
+- S3 Texture Compression § Data preconditioning · ×1
+- SPB · ×1
+- SPIHT · ×1
+- ST-240 · ×1
+- ST240 · ×1
+- Sample · ×1
+- Silence compression · ×1
+- Smallest grammar problem · ×1
+- Standard test image · ×1
+- Texture compression · ×1
+- True · ×1
+- Universal Exp-Golomb · ×1
+- VBR · ×1
+- Value · ×1
+- Vector quantization · ×1
+- Video characteristics · ×1
+- Virtual cinematography · ×1
+- Virtual engineering · ×1
+- Volume rendering · ×1
+- WLPC · ×1
+- Wavelet Daubechies · ×1
+- Weight · ×1
+- Width · ×1
+- Wire-frame model · ×1
+- XR · ×1
+- YUV · ×1
+- Y′ · ×1
+- apg_bmp.c · ×1
+- apg_bmp.h · ×1
+- appveyor.yml · ×1
+- basisu.sln · ×1
+- basisu.vcxproj · ×1
+- basisu_bc7enc.h · ×1
+- basisu_comp.cpp · ×1
+- basisu_comp.h · ×1
+- basisu_enc.cpp · ×1
+- basisu_enc.h · ×1
+- basisu_etc.cpp · ×1
+- basisu_etc.h · ×1
+- basisu_miniz.h · ×1
+- basisu_ssim.cpp · ×1
+- basisu_ssim.h · ×1
+- basisu_tool.cpp · ×1
+- bc7enc16 · ×1
+- build_clang.sh · ×1
+- contrib/ · ×1
+- emscripten · ×1
+- external · ×1
+- format.sh · ×1
+- github.com · ×1
+- gitignore · ×1
+- jpgd.cpp · ×1
+- lodepng.cpp · ×1
+- lodepng.h · ×1
+- sRGB · ×1
+- sYCC · ×1
+- scRGB · ×1
+- transcoder/ · ×1
+- travis.yml · ×1

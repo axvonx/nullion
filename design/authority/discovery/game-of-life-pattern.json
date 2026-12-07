@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://conwaylife.com/wiki/Category:Patterns",
+   "why": "Official LifeWiki category for named Life patterns, paged 200 at a time with an A\u2013Z index (about 1,756 pages per the mirror). It's the canonical list of LifeWiki pattern names (glider, Copperhead, R-pentomino\u2026). This URL is inferred from the mirror below and didn't come up directly in search."
+  },
+  {
+   "url": "https://conwaylife.njohnston.ca/wiki/Category:Patterns",
+   "why": "Mirror of LifeWiki Category:Patterns with the same paged alphabetical list of pattern articles. It may be out of date compared with conwaylife.com."
+  },
+  {
+   "url": "https://www.conwaylife.com/wiki/Life_Lexicon",
+   "why": "LifeWiki page for the Life Lexicon, a full glossary of Game of Life terms. Most entries are named patterns, but it also has terms for pattern classes, which need filtering out."
+  },
+  {
+   "url": "https://sources.debian.org/data/main/g/golly/3.3-1.1/gui-common/Help/Lexicon/lex.htm",
+   "why": "Stephen Silver's Life Lexicon as shipped with Golly, split into per-letter HTML pages (lex_a.htm \u2026 lex_z.htm) with 700+ entries and ASCII pattern diagrams. Easy to scrape for pattern names."
+  },
+  {
+   "url": "https://sites.cs.ucsb.edu/~gilbert/cs111/matlab/exm/lexicon.txt",
+   "why": "The Life Lexicon as a single plain-text file. Each entry is a term name followed by its definition and pattern diagram, so it's the simplest format for a script to parse."
+  },
+  {
+   "url": "https://playgameoflife.com/lexicon",
+   "why": "Lexicon index of named patterns (oscillators, spaceships, guns, etc.), with a separate page for each pattern."
+  }
+ ]
+}

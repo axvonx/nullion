@@ -1,0 +1,3012 @@
+{
+ "x86-cpu-feature-flag": {
+  "00H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "00H"
+   }
+  ],
+  "01H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "01H"
+   }
+  ],
+  "02H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "02H"
+   }
+  ],
+  "03H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "03H"
+   }
+  ],
+  "04H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "04H"
+   }
+  ],
+  "05H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "05H"
+   }
+  ],
+  "06H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "06H"
+   }
+  ],
+  "07H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "07H"
+   }
+  ],
+  "08H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "08H"
+   }
+  ],
+  "09H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "09H"
+   }
+  ],
+  "0AH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0AH"
+   }
+  ],
+  "0BH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0BH"
+   }
+  ],
+  "0CH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0CH"
+   }
+  ],
+  "0DH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0DH"
+   }
+  ],
+  "0EH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0EH"
+   }
+  ],
+  "0F A2": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0F A2"
+   }
+  ],
+  "0FH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0FH"
+   }
+  ],
+  "0H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "0H"
+   }
+  ],
+  "1. The Linux/x86 Boot Protocol": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1. The Linux/x86 Boot Protocol"
+   }
+  ],
+  "10. Zero Page": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "10. Zero Page"
+   }
+  ],
+  "10H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "10H"
+   }
+  ],
+  "11. The TLB": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "11. The TLB"
+   }
+  ],
+  "11H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "11H"
+   }
+  ],
+  "12. MTRR": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "12. MTRR"
+   }
+  ],
+  "12H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "12H"
+   }
+  ],
+  "13. PAT": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "13. PAT"
+   }
+  ],
+  "13H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "13H"
+   }
+  ],
+  "14H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "14H"
+   }
+  ],
+  "15. Control-flow Enforcement Technology": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "15. Control-flow Enforcement Technology"
+   }
+  ],
+  "15H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "15H"
+   }
+  ],
+  "16. x86 IOMMU Support": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "16. x86 IOMMU Support"
+   }
+  ],
+  "16H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "16H"
+   }
+  ],
+  "17. Intel": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "17. Intel"
+   }
+  ],
+  "17H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "17H"
+   }
+  ],
+  "18. Debugging AMD Zen systems": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "18. Debugging AMD Zen systems"
+   }
+  ],
+  "18H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "18H"
+   }
+  ],
+  "19. AMD Memory Encryption": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "19. AMD Memory Encryption"
+   }
+  ],
+  "19H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "19H"
+   }
+  ],
+  "1=supervisor-state": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1=supervisor-state"
+   }
+  ],
+  "1AH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1AH"
+   }
+  ],
+  "1BH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1BH"
+   }
+  ],
+  "1CH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1CH"
+   }
+  ],
+  "1DH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1DH"
+   }
+  ],
+  "1EH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1EH"
+   }
+  ],
+  "1FH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1FH"
+   }
+  ],
+  "2. DeviceTree Booting": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2. DeviceTree Booting"
+   }
+  ],
+  "20. AMD HSMP interface": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "20. AMD HSMP interface"
+   }
+  ],
+  "20H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "20H"
+   }
+  ],
+  "21H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "21H"
+   }
+  ],
+  "22. Intel Trust Domain Extensions": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "22. Intel Trust Domain Extensions"
+   }
+  ],
+  "22H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "22H"
+   }
+  ],
+  "23. Page Table Isolation": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "23. Page Table Isolation"
+   }
+  ],
+  "23H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "23H"
+   }
+  ],
+  "24. Microarchitectural Data Sampling": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "24. Microarchitectural Data Sampling"
+   }
+  ],
+  "24H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "24H"
+   }
+  ],
+  "25. The Linux Microcode Loader": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "25. The Linux Microcode Loader"
+   }
+  ],
+  "25H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "25H"
+   }
+  ],
+  "26. TSX Async Abort": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "26. TSX Async Abort"
+   }
+  ],
+  "27. Bus lock detection and handling": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "27. Bus lock detection and handling"
+   }
+  ],
+  "28. USB Legacy support": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "28. USB Legacy support"
+   }
+  ],
+  "29. i386 Support": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "29. i386 Support"
+   }
+  ],
+  "29H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "29H"
+   }
+  ],
+  "2CH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2CH"
+   }
+  ],
+  "3. x86 Feature Flags": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "3. x86 Feature Flags"
+   }
+  ],
+  "30. x86_64 Support": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "30. x86_64 Support"
+   }
+  ],
+  "30H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "30H"
+   }
+  ],
+  "31. In-Field Scan": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "31. In-Field Scan"
+   }
+  ],
+  "32. Shared Virtual Addressing": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "32. Shared Virtual Addressing"
+   }
+  ],
+  "33. Software Guard eXtensions": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "33. Software Guard eXtensions"
+   }
+  ],
+  "34. Feature status on x86 architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "34. Feature status on x86 architecture"
+   }
+  ],
+  "35. x86-specific ELF Auxiliary Vectors": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "35. x86-specific ELF Auxiliary Vectors"
+   }
+  ],
+  "36-bit page size extension": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "36-bit page size extension"
+   }
+  ],
+  "36. Using XSTATE features in user space applications": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "36. Using XSTATE features in user space applications"
+   }
+  ],
+  "4-operand fused multiply-add instructions": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4-operand fused multiply-add instructions"
+   }
+  ],
+  "4. x86 Topology": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4. x86 Topology"
+   }
+  ],
+  "40000000H − 4FFFFFFFH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "40000000H − 4FFFFFFFH"
+   }
+  ],
+  "40H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "40H"
+   }
+  ],
+  "41H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "41H"
+   }
+  ],
+  "42H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "42H"
+   }
+  ],
+  "43H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "43H"
+   }
+  ],
+  "44H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "44H"
+   }
+  ],
+  "45H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "45H"
+   }
+  ],
+  "46H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "46H"
+   }
+  ],
+  "47H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "47H"
+   }
+  ],
+  "48H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "48H"
+   }
+  ],
+  "49H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "49H"
+   }
+  ],
+  "4AH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4AH"
+   }
+  ],
+  "4BH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4BH"
+   }
+  ],
+  "4CH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4CH"
+   }
+  ],
+  "4DH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4DH"
+   }
+  ],
+  "4EH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4EH"
+   }
+  ],
+  "4FH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4FH"
+   }
+  ],
+  "5. Kernel level exception handling": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5. Kernel level exception handling"
+   }
+  ],
+  "50H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "50H"
+   }
+  ],
+  "51H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "51H"
+   }
+  ],
+  "52H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "52H"
+   }
+  ],
+  "55H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "55H"
+   }
+  ],
+  "56H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "56H"
+   }
+  ],
+  "57H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "57H"
+   }
+  ],
+  "59H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "59H"
+   }
+  ],
+  "5AH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5AH"
+   }
+  ],
+  "5BH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5BH"
+   }
+  ],
+  "5CH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5CH"
+   }
+  ],
+  "5DH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5DH"
+   }
+  ],
+  "6. Kernel Stacks": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6. Kernel Stacks"
+   }
+  ],
+  "60H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "60H"
+   }
+  ],
+  "61H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "61H"
+   }
+  ],
+  "63H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "63H"
+   }
+  ],
+  "64H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64H"
+   }
+  ],
+  "66H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "66H"
+   }
+  ],
+  "67H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "67H"
+   }
+  ],
+  "68H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "68H"
+   }
+  ],
+  "6AH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6AH"
+   }
+  ],
+  "6BH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6BH"
+   }
+  ],
+  "6CH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6CH"
+   }
+  ],
+  "6DH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6DH"
+   }
+  ],
+  "7. Kernel Entries": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7. Kernel Entries"
+   }
+  ],
+  "70H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "70H"
+   }
+  ],
+  "71H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "71H"
+   }
+  ],
+  "72H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "72H"
+   }
+  ],
+  "76H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "76H"
+   }
+  ],
+  "78H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "78H"
+   }
+  ],
+  "79H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "79H"
+   }
+  ],
+  "7AH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7AH"
+   }
+  ],
+  "7BH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7BH"
+   }
+  ],
+  "7CH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7CH"
+   }
+  ],
+  "7DH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7DH"
+   }
+  ],
+  "7FH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7FH"
+   }
+  ],
+  "8. Early Printk": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "8. Early Printk"
+   }
+  ],
+  "80000000H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000000H"
+   }
+  ],
+  "80000001H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000001H"
+   }
+  ],
+  "80000002H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000002H"
+   }
+  ],
+  "80000003H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000003H"
+   }
+  ],
+  "80000004H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000004H"
+   }
+  ],
+  "80000005H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000005H"
+   }
+  ],
+  "80000006H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000006H"
+   }
+  ],
+  "80000007H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000007H"
+   }
+  ],
+  "80000008H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80000008H"
+   }
+  ],
+  "80H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "80H"
+   }
+  ],
+  "82H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "82H"
+   }
+  ],
+  "83H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "83H"
+   }
+  ],
+  "84H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "84H"
+   }
+  ],
+  "85H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "85H"
+   }
+  ],
+  "86H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "86H"
+   }
+  ],
+  "87H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "87H"
+   }
+  ],
+  "9. ORC unwinder": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "9. ORC unwinder"
+   }
+  ],
+  "A0H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "A0H"
+   }
+  ],
+  "AMD K5": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD K5"
+   }
+  ],
+  "AMD K6": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD K6"
+   }
+  ],
+  "AMD K7": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD K7"
+   }
+  ],
+  "AMD K8": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMD K8"
+   }
+  ],
+  "ARC architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARC architecture"
+   }
+  ],
+  "ARM Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM Architecture"
+   }
+  ],
+  "ARM NEON": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM NEON"
+   }
+  ],
+  "ARM64 Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ARM64 Architecture"
+   }
+  ],
+  "About": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About"
+   }
+  ],
+  "Administration": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Administration"
+   }
+  ],
+  "Alabaster 0.7.16": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Alabaster 0.7.16"
+   }
+  ],
+  "All development-process docs": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All development-process docs"
+   }
+  ],
+  "B0H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B0H"
+   }
+  ],
+  "B1H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B1H"
+   }
+  ],
+  "B2H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B2H"
+   }
+  ],
+  "B3H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B3H"
+   }
+  ],
+  "B4H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B4H"
+   }
+  ],
+  "B5H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B5H"
+   }
+  ],
+  "B6H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "B6H"
+   }
+  ],
+  "BAH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "BAH"
+   }
+  ],
+  "Basic CPUID Information": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Basic CPUID Information"
+   }
+  ],
+  "Bit #": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bit #"
+   }
+  ],
+  "Brand Index": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Brand Index"
+   }
+  ],
+  "Build system": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Build system"
+   }
+  ],
+  "C0H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C0H"
+   }
+  ],
+  "C1H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C1H"
+   }
+  ],
+  "C2H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C2H"
+   }
+  ],
+  "C3H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C3H"
+   }
+  ],
+  "C4H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "C4H"
+   }
+  ],
+  "CAH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CAH"
+   }
+  ],
+  "CPU architectures": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures"
+   }
+  ],
+  "CPU architectures ARC architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPU architectures ARC architecture"
+   }
+  ],
+  "CPUID": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CPUID"
+   }
+  ],
+  "Code of conduct": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Code of conduct"
+   }
+  ],
+  "Core API": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Core API"
+   }
+  ],
+  "D0H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D0H"
+   }
+  ],
+  "D1H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D1H"
+   }
+  ],
+  "D2H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D2H"
+   }
+  ],
+  "D6H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D6H"
+   }
+  ],
+  "D7H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D7H"
+   }
+  ],
+  "D8H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "D8H"
+   }
+  ],
+  "DCH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DCH"
+   }
+  ],
+  "DDH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DDH"
+   }
+  ],
+  "DEBSOURCES": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEBSOURCES"
+   }
+  ],
+  "DEH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "DEH"
+   }
+  ],
+  "December 2023": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "December 2023"
+   }
+  ],
+  "Descriptor Value": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Descriptor Value"
+   }
+  ],
+  "Development process": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development process"
+   }
+  ],
+  "Development tools": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Development tools"
+   }
+  ],
+  "Documentation": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Documentation"
+   }
+  ],
+  "Driver APIs": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Driver APIs"
+   }
+  ],
+  "Dual processor": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dual processor"
+   }
+  ],
+  "E2H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E2H"
+   }
+  ],
+  "E3H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E3H"
+   }
+  ],
+  "E4H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "E4H"
+   }
+  ],
+  "EAH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EAH"
+   }
+  ],
+  "EAX Input Value": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EAX Input Value"
+   }
+  ],
+  "EBH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "EBH"
+   }
+  ],
+  "ECH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ECH"
+   }
+  ],
+  "EL2S4": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"EL2S4 \""
+   }
+  ],
+  "Extended Function CPUID Information": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extended Function CPUID Information"
+   }
+  ],
+  "Extended Topology Enumeration Leaf": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extended Topology Enumeration Leaf"
+   }
+  ],
+  "F0H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F0H"
+   }
+  ],
+  "F1H": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "F1H"
+   }
+  ],
+  "FEH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FEH"
+   }
+  ],
+  "FFH": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FFH"
+   }
+  ],
+  "Family": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Family"
+   }
+  ],
+  "Fault injection": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Fault injection"
+   }
+  ],
+  "Figure 3-10": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Figure 3-10"
+   }
+  ],
+  "Figure 3-6": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Figure 3-6"
+   }
+  ],
+  "Figure 3-7": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Figure 3-7"
+   }
+  ],
+  "Figure 3-7 and Table 3-10 show encodings for ECX": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Figure 3-7 and Table 3-10 show encodings for ECX"
+   }
+  ],
+  "Figure 3-8": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Figure 3-8"
+   }
+  ],
+  "Figure 3-8 and Table 3-11 show encodings for EDX": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Figure 3-8 and Table 3-11 show encodings for EDX"
+   }
+  ],
+  "Figure 3-9": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Figure 3-9"
+   }
+  ],
+  "Firmware": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware"
+   }
+  ],
+  "Firmware and Devicetree": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Firmware and Devicetree"
+   }
+  ],
+  "GNU AGPLv3+": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "GNU AGPLv3+"
+   }
+  ],
+  "Git": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Git"
+   }
+  ],
+  "HAMMER TIME": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HAMMER TIME"
+   }
+  ],
+  "HELLO KITTY": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "HELLO KITTY"
+   }
+  ],
+  "Hacking guide": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hacking guide"
+   }
+  ],
+  "Home": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Home"
+   }
+  ],
+  "IA32_HWP_CAPABILITIES": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IA32_HWP_CAPABILITIES"
+   }
+  ],
+  "IA32_HWP_REQUEST": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IA32_HWP_REQUEST"
+   }
+  ],
+  "IA32_HW_FEEDBACK_PTR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IA32_HW_FEEDBACK_PTR"
+   }
+  ],
+  "IA32_HW_FEEDBACK_THREAD_CONFIG": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IA32_HW_FEEDBACK_THREAD_CONFIG"
+   }
+  ],
+  "IA32_PKG_HDC_CTL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IA32_PKG_HDC_CTL"
+   }
+  ],
+  "IA32_THREAD_FEEDBACK_CHAR": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IA32_THREAD_FEEDBACK_CHAR"
+   }
+  ],
+  "IA32_THREAD_STALL": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IA32_THREAD_STALL"
+   }
+  ],
+  "Initial EAX Value": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initial EAX Value"
+   }
+  ],
+  "Initial EAX Value AX": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initial EAX Value AX"
+   }
+  ],
+  "Intel OverDrive ® Processor": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel OverDrive ® Processor"
+   }
+  ],
+  "Intel reserved": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intel reserved"
+   }
+  ],
+  "Key Locker Leaf": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Key Locker Leaf"
+   }
+  ],
+  "Licensing rules": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Licensing rules"
+   }
+  ],
+  "Livepatching": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Livepatching"
+   }
+  ],
+  "Locking": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Locking"
+   }
+  ],
+  "LoongArch Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "LoongArch Architecture"
+   }
+  ],
+  "MBE1C-PC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"MBE1C-PC \""
+   }
+  ],
+  "MIPS MDMX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MIPS MDMX"
+   }
+  ],
+  "MIPS SIMD": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MIPS SIMD"
+   }
+  ],
+  "MIPS-specific Documentation": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MIPS-specific Documentation"
+   }
+  ],
+  "MONITOR/MWAIT Leaf": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "MONITOR/MWAIT Leaf"
+   }
+  ],
+  "MONOCUB": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"MONOCUB \""
+   }
+  ],
+  "Maintainer handbook": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Maintainer handbook"
+   }
+  ],
+  "Model": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Model"
+   }
+  ],
+  "Nios II Specific Documentation": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Nios II Specific Documentation"
+   }
+  ],
+  "No longer updated": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "No longer updated"
+   }
+  ],
+  "No longer updated → use Intel documentation": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "No longer updated → use Intel documentation"
+   }
+  ],
+  "Op/En": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Op/En"
+   }
+  ],
+  "Opcode": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Opcode"
+   }
+  ],
+  "OpenRISC Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "OpenRISC Architecture"
+   }
+  ],
+  "Original OEM Processor": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Original OEM Processor"
+   }
+  ],
+  "PA-RISC Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PA-RISC Architecture"
+   }
+  ],
+  "PA-RISC MAX": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PA-RISC MAX"
+   }
+  ],
+  "PTS": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PTS"
+   }
+  ],
+  "Page source": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Page source"
+   }
+  ],
+  "Processor Type": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Processor Type"
+   }
+  ],
+  "RISC-V architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "RISC-V architecture"
+   }
+  ],
+  "Reporting issues": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Reporting issues"
+   }
+  ],
+  "Rust": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Rust"
+   }
+  ],
+  "SPARC VIS": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SPARC VIS"
+   }
+  ],
+  "STMicroelectronics": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "STMicroelectronics"
+   }
+  ],
+  "Search": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Search"
+   }
+  ],
+  "Show Source": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Show Source"
+   }
+  ],
+  "Skip Quicknav": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip Quicknav"
+   }
+  ],
+  "Sparc Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sparc Architecture"
+   }
+  ],
+  "Sphinx 5.3.0": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sphinx 5.3.0"
+   }
+  ],
+  "Stats": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stats"
+   }
+  ],
+  "Submitting patches": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Submitting patches"
+   }
+  ],
+  "Subsystems": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subsystems"
+   }
+  ],
+  "SuperH Interfaces Guide": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SuperH Interfaces Guide"
+   }
+  ],
+  "Table 3-10": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table 3-10"
+   }
+  ],
+  "Table 3-11": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table 3-11"
+   }
+  ],
+  "Table 3-12": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table 3-12"
+   }
+  ],
+  "Table 3-13": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table 3-13"
+   }
+  ],
+  "Table 3-14": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table 3-14"
+   }
+  ],
+  "Table 3-8": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table 3-8"
+   }
+  ],
+  "Table 3-9": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table 3-9"
+   }
+  ],
+  "Testing guide": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing guide"
+   }
+  ],
+  "The Debsources developers": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Debsources developers"
+   }
+  ],
+  "The Linux Kernel": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "The Linux Kernel"
+   }
+  ],
+  "Thermal and Power Management Leaf": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Thermal and Power Management Leaf"
+   }
+  ],
+  "Tile Palette 1 Sub-leaf": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tile Palette 1 Sub-leaf"
+   }
+  ],
+  "Tracing": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Tracing"
+   }
+  ],
+  "Translations": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Translations"
+   }
+  ],
+  "Type": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Type"
+   }
+  ],
+  "UMC UMC UMC": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "\"UMC UMC UMC \""
+   }
+  ],
+  "Unimplemented CPUID Leaf Functions": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unimplemented CPUID Leaf Functions"
+   }
+  ],
+  "Unsorted documentation": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Unsorted documentation"
+   }
+  ],
+  "Userspace API": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace API"
+   }
+  ],
+  "Userspace tools": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Userspace tools"
+   }
+  ],
+  "VCS": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VCS"
+   }
+  ],
+  "VIA C3": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA C3"
+   }
+  ],
+  "VIA C7": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "VIA C7"
+   }
+  ],
+  "Writing documentation": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Writing documentation"
+   }
+  ],
+  "Xtensa Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Xtensa Architecture"
+   }
+  ],
+  "ZO": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ZO"
+   }
+  ],
+  "arch": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "arch"
+   }
+  ],
+  "area": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "area"
+   }
+  ],
+  "asm": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "asm"
+   }
+  ],
+  "assembly language": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "assembly language"
+   }
+  ],
+  "better source needed": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "better source needed"
+   }
+  ],
+  "by page": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "by page"
+   }
+  ],
+  "cache associativity": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "cache associativity"
+   }
+  ],
+  "coherency line size": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "coherency line size"
+   }
+  ],
+  "compare-and-swap": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "compare-and-swap"
+   }
+  ],
+  "context switching": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "context switching"
+   }
+  ],
+  "copyright and licenses": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "copyright and licenses"
+   }
+  ],
+  "download": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "download"
+   }
+  ],
+  "duplicates": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "duplicates"
+   }
+  ],
+  "dynamic binary translation": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "dynamic binary translation"
+   }
+  ],
+  "file content": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "file content"
+   }
+  ],
+  "in 2013": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "in 2013"
+   }
+  ],
+  "in suites": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "in suites"
+   }
+  ],
+  "include": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "include"
+   }
+  ],
+  "lib-": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib-"
+   }
+  ],
+  "lib1": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib1"
+   }
+  ],
+  "lib2": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib2"
+   }
+  ],
+  "lib3": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib3"
+   }
+  ],
+  "lib6": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "lib6"
+   }
+  ],
+  "liba": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "liba"
+   }
+  ],
+  "libb": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libb"
+   }
+  ],
+  "libc": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libc"
+   }
+  ],
+  "libd": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libd"
+   }
+  ],
+  "libe": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libe"
+   }
+  ],
+  "libf": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libf"
+   }
+  ],
+  "libg": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libg"
+   }
+  ],
+  "libh": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libh"
+   }
+  ],
+  "libi": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libi"
+   }
+  ],
+  "libj": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libj"
+   }
+  ],
+  "libk": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libk"
+   }
+  ],
+  "libl": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libl"
+   }
+  ],
+  "libm": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libm"
+   }
+  ],
+  "libn": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libn"
+   }
+  ],
+  "libo": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libo"
+   }
+  ],
+  "libp": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libp"
+   }
+  ],
+  "libq": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libq"
+   }
+  ],
+  "libr": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libr"
+   }
+  ],
+  "libs": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libs"
+   }
+  ],
+  "libt": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libt"
+   }
+  ],
+  "libu": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libu"
+   }
+  ],
+  "libv": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libv"
+   }
+  ],
+  "libw": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libw"
+   }
+  ],
+  "libx": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libx"
+   }
+  ],
+  "liby": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "liby"
+   }
+  ],
+  "libz": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "libz"
+   }
+  ],
+  "links": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "links"
+   }
+  ],
+  "linux": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linux"
+   }
+  ],
+  "m68k Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "m68k Architecture"
+   }
+  ],
+  "make it understandable to non-experts": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "make it understandable to non-experts"
+   }
+  ],
+  "microarchitecture": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "microarchitecture"
+   }
+  ],
+  "model-specific registers": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "model-specific registers"
+   }
+  ],
+  "parent folder": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "parent folder"
+   }
+  ],
+  "powerpc": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "powerpc"
+   }
+  ],
+  "processor supplementary instruction": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "processor supplementary instruction"
+   }
+  ],
+  "processor topology identification": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "processor topology identification"
+   }
+  ],
+  "qa-debsources@lists.alioth.debian.org": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "qa-debsources@lists.alioth.debian.org"
+   }
+  ],
+  "s390 Architecture": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "s390 Architecture"
+   }
+  ],
+  "share a physical processor": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "share a physical processor"
+   }
+  ],
+  "size": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "size"
+   }
+  ],
+  "sources": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "sources"
+   }
+  ],
+  "trusted execution environment": [
+   {
+    "source": "https://en.wikipedia.org/wiki/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "trusted execution environment"
+   }
+  ],
+  "use Intel documentation": [
+   {
+    "source": "https://www.felixcloutier.com/x86/CPUID",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "use Intel documentation"
+   }
+  ],
+  "view license information": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "view license information"
+   }
+  ],
+  "x86": [
+   {
+    "source": "https://sources.debian.org/src/linux/6.1.8-1/arch/x86/include/asm/cpufeatures.h",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86"
+   }
+  ],
+  "x86-specific Documentation": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86-specific Documentation"
+   }
+  ],
+  "x86-specific Documentation 1. The Linux/x86 Boot Protocol": [
+   {
+    "source": "https://docs.kernel.org/arch/x86/cpuinfo.html",
+    "via": "authority-finds.py (x86-cpu-feature-flag.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "x86-specific Documentation 1. The Linux/x86 Boot Protocol"
+   }
+  ]
+ }
+}

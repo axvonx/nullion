@@ -1,0 +1,50 @@
+# Missed-guess triage: elf-section.md (2026-12-06)
+
+## elf-section · Name an ELF section
+
+- Ancillary Section (×1): **to the Inbox** as .SUNW_ancillary (race): Solaris ELF extension section for ancillary information, defined in Oracle's linker and ABI docs.
+- Capabilities Section (×1): **to the Inbox** as .SUNW_cap (race): Solaris ELF extension section holding hardware and software capability information.
+- Dynamic Section (×1): the model's name '.dynamic' is already in the bank: Standard gABI section holding dynamic linking information.
+- Hash Table Section (×1): the model's name '.hash' is already in the bank: Standard gABI section holding the symbol hash table for dynamic lookup.
+- Note Section (×1): **to the Inbox** as .note (npe): Standard gABI section holding vendor and toolchain note records.
+- Program Header (×1): not an answer: The program header table is a segment table, not a section.
+- Program Interpreter (×1): the model's name '.interp' is already in the bank: Standard gABI section naming the program interpreter (dynamic linker) path.
+- Register Symbols (×1): not an answer: No section by this name; MIPS .reginfo holds register usage info, not symbols.
+- Relocation Sections (×1): not an answer: A category covering many .rel and .rela sections, not one named section.
+- Symbol Sort Sections (×1): **to the Inbox** as .SUNW_symsort (race): Solaris ELF extension section holding symbol sort order data.
+- Symbol Table Section (×1): the model's name '.symtab' is already in the bank: Standard gABI section holding the static symbol table.
+- Syminfo Table Section (×1): **to the Inbox** as .SUNW_syminfo (race): Solaris ELF extension section holding per-symbol dynamic linking information.
+- Thread-Local Storage (×1): not an answer: A concept covered by the .tdata and .tbss sections, not a single section name.
+- Versioning Sections (×1): not an answer: A category covering several .gnu.version sections, not one named section.
+- below (×1): not an answer: Not an ELF section name.
+- conflict (×1): **to the Inbox** as .conflict (heisenbug): MIPS ELF section for dynamic symbol conflict entries.
+- data1 (×1): **to the Inbox** as .data1 (heisenbug): Standard gABI section for additional read-write data.
+- debug (×1): **to the Inbox** as .debug (leak): Standard gABI section for debugging information.
+- dldump (×1): not an answer: No known ELF section by this name.
+- dtrace (×1): not an answer: DTrace data lives in .SUNW_dof, not a section named dtrace.
+- gptab (×1): **to the Inbox** as .gptab (heisenbug): MIPS ELF section family holding GP-relative size tables.
+- lbss (×1): **to the Inbox** as .lbss (heisenbug): x86-64 large-model section for large uninitialized data.
+- ldata (×1): **to the Inbox** as .ldata (heisenbug): x86-64 large-model section for large initialized data.
+- line (×1): **to the Inbox** as .line (heisenbug): Standard gABI section holding line number information for debugging.
+- lit8 (×1): **to the Inbox** as .lit8 (heisenbug): Alpha ELF section for 8-byte literal pool entries.
+- lrodata (×1): **to the Inbox** as .lrodata (heisenbug): Large-data section for the x86-64 large code model, defined in the x86-64 psABI as an ELF extension.
+- mcs (×1): not an answer: No ELF section by this name is known to me.
+- mdb (×1): not an answer: No ELF section by this name is known to me; the MIPS debug section is .mdebug.
+- note (×1): already added to the Inbox earlier in this run: The SHT_NOTE sections, such as .note.GNU-stack, are defined in the gABI and common toolchains.
+- preinit_array (×1): **to the Inbox** as .preinit_array (leak): Pre-initialization function pointer array section defined in the System V gABI.
+- rela (×1): not an answer: Only a prefix in names like .rela.dyn; the bare name is not a section.
+- rodata1 (×1): **to the Inbox** as .rodata1 (heisenbug): Read-only data section from the System V/Solaris ELF extensions and used by GNU toolchains.
+- sbss (×1): **to the Inbox** as .sbss (heisenbug): Small uninitialized data section from the MIPS, RISC-V, and other GNU toolchain ABI extensions.
+- sdata (×1): **to the Inbox** as .sdata (heisenbug): Small initialized data section from the MIPS, RISC-V, and other GNU toolchain ABI extensions.
+- sh_addr (×1): not an answer: A section header field name, not a section name.
+- sh_addralign (×1): not an answer: A section header field name, not a section name.
+- sh_entsize (×1): not an answer: A section header field name, not a section name.
+- sh_flags (×1): not an answer: A section header field name, not a section name.
+- sh_info (×1): not an answer: A section header field name, not a section name.
+- sh_link (×1): not an answer: A section header field name, not a section name.
+- sh_name (×1): not an answer: A section header field name, not a section name.
+- sh_offset (×1): not an answer: A section header field name, not a section name.
+- sh_size (×1): not an answer: A section header field name, not a section name.
+- sh_type (×1): not an answer: A section header field name, not a section name.
+- symtab_shndx (×1): **to the Inbox** as .symtab_shndx (heisenbug): Extended section index table for symbols, defined for ELF object files in the ELF specification.
+- table (×1): not an answer: No ELF section by this name is known to me.

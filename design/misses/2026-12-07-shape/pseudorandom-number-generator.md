@@ -1,0 +1,177 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## pseudorandom-number-generator · Name a pseudorandom number generator
+- /dev/random · ×1
+- 64-bit · ×1
+- Acknowledgements · ×1
+- Autoconf Macros · ×1
+- Auxiliary random number generator functions · ×1
+- Auxiliary random number generator functions gsl_rng_name · ×1
+- BLAS Support · ×1
+- Basis Splines · ×1
+- Chebyshev Approximations · ×1
+- Combinations · ×1
+- Complementary-multiply-with-carry · ×1
+- Complex Numbers · ×1
+- Contributors to GSL · ×1
+- Copying random number generator state · ×1
+- Copying random number generator state gsl_rng_memcpy · ×1
+- Debugging Numerical Programs · ×1
+- Digital Filtering · ×1
+- Discrete Hankel Transforms · ×1
+- Eigensystems · ×1
+- Error Handling · ×1
+- Examples · ×1
+- Fast Fourier Transforms · ×1
+- GNU Free Documentation License · ×1
+- GNU General Public License · ×1
+- GSL · ×1
+- GSL CBLAS Library · ×1
+- GSL_EINVAL · ×1
+- GSL_ENOMEM · ×1
+- GSL_RNG_SEED · ×1
+- GSL_RNG_TYPE · ×1
+- General comments on random numbers · ×1
+- Histograms · ×1
+- IEEE floating-point arithmetic · ×1
+- Interpolation · ×1
+- Introduction · ×1
+- Linear Algebra · ×1
+- Linear Least-Squares Fitting · ×1
+- Mathematical Functions · ×1
+- Monte Carlo Integration · ×1
+- Moving Window Statistics · ×1
+- Multidimensional Minimization · ×1
+- Multidimensional Root-Finding · ×1
+- Multisets · ×1
+- N-tuples · ×1
+- Next · ×1
+- Nonlinear Least-Squares Fitting · ×1
+- Numerical Differentiation · ×1
+- Numerical Integration · ×1
+- One Dimensional Minimization · ×1
+- One Dimensional Root-Finding · ×1
+- Ordinary Differential Equations · ×1
+- Other random number generators · ×1
+- Other random number generators gsl_rng_ranf · ×1
+- Performance · ×1
+- Permutations · ×1
+- Physical Constants · ×1
+- Polynomials · ×1
+- Previous · ×1
+- Quasi-Random Sequences · ×1
+- Random Number Distributions · ×1
+- Random Number Generation · ×1
+- Random Number Generation General comments on random numbers · ×1
+- Random number environment variables · ×1
+- Random number environment variables GSL_RNG_TYPE · ×1
+- Random number generator algorithms · ×1
+- Random number generator algorithms gsl_rng_mt19937 · ×1
+- Random number generator initialization · ×1
+- Random number generator initialization gsl_rng_alloc · ×1
+- Read the Docs · ×1
+- Reading and writing random number generator state · ×1
+- References and Further Reading · ×1
+- Rule 30 · ×1
+- Running Statistics · ×1
+- Sampling from a random number generator · ×1
+- Sampling from a random number generator gsl_rng_get · ×1
+- Series Acceleration · ×1
+- Simulated Annealing · ×1
+- Sorting · ×1
+- Sparse BLAS Support · ×1
+- Sparse Linear Algebra · ×1
+- Sparse Matrices · ×1
+- Special Functions · ×1
+- Sphinx · ×1
+- Statistics · ×1
+- The Random Number Generator Interface · ×1
+- The Random Number Generator Interface gsl_rng_type · ×1
+- Unix random number generators · ×1
+- Unix random number generators gsl_rng_rand · ×1
+- Using the Library · ×1
+- Vectors and Matrices · ×1
+- View page source · ×1
+- Wavelet Transforms · ×1
+- citation needed · ×1
+- counter mode · ×1
+- counter-based · ×1
+- cryptography · ×1
+- dest · ×1
+- engineering · ×1
+- gambling · ×1
+- game servers · ×1
+- gsl_rng · ×1
+- gsl_rng_alloc · ×1
+- gsl_rng_borosh13 · ×1
+- gsl_rng_clone · ×1
+- gsl_rng_cmrg · ×1
+- gsl_rng_coveyou · ×1
+- gsl_rng_default · ×1
+- gsl_rng_default_seed · ×1
+- gsl_rng_env_setup · ×1
+- gsl_rng_fishman18 · ×1
+- gsl_rng_fishman20 · ×1
+- gsl_rng_fishman2x · ×1
+- gsl_rng_fread · ×1
+- gsl_rng_free · ×1
+- gsl_rng_fwrite · ×1
+- gsl_rng_get · ×1
+- gsl_rng_gfsr4 · ×1
+- gsl_rng_knuthran · ×1
+- gsl_rng_knuthran2 · ×1
+- gsl_rng_knuthran2002 · ×1
+- gsl_rng_lecuyer21 · ×1
+- gsl_rng_max · ×1
+- gsl_rng_memcpy · ×1
+- gsl_rng_min · ×1
+- gsl_rng_minstd · ×1
+- gsl_rng_mrg · ×1
+- gsl_rng_mt19937 · ×1
+- gsl_rng_name · ×1
+- gsl_rng_r250 · ×1
+- gsl_rng_rand · ×1
+- gsl_rng_rand48 · ×1
+- gsl_rng_random_bsd · ×1
+- gsl_rng_random_glibc2 · ×1
+- gsl_rng_random_libc5 · ×1
+- gsl_rng_randu · ×1
+- gsl_rng_ranf · ×1
+- gsl_rng_ranlux · ×1
+- gsl_rng_ranlux389 · ×1
+- gsl_rng_ranlxd1 · ×1
+- gsl_rng_ranlxd2 · ×1
+- gsl_rng_ranlxs0 · ×1
+- gsl_rng_ranlxs1 · ×1
+- gsl_rng_ranlxs2 · ×1
+- gsl_rng_ranmar · ×1
+- gsl_rng_set · ×1
+- gsl_rng_size · ×1
+- gsl_rng_slatec · ×1
+- gsl_rng_state · ×1
+- gsl_rng_taus · ×1
+- gsl_rng_taus2 · ×1
+- gsl_rng_transputer · ×1
+- gsl_rng_tt800 · ×1
+- gsl_rng_type · ×1
+- gsl_rng_types_setup · ×1
+- gsl_rng_uni · ×1
+- gsl_rng_uni32 · ×1
+- gsl_rng_uniform · ×1
+- gsl_rng_uniform_int · ×1
+- gsl_rng_uniform_pos · ×1
+- gsl_rng_vax · ×1
+- gsl_rng_waterman14 · ×1
+- gsl_rng_zuf · ×1
+- http://csrc.nist.gov/rng/ · ×1
+- http://stat.fsu.edu/pub/diehard/ · ×1
+- http://www.iro.umontreal.ca/~lecuyer/papers.html · ×1
+- mathematical · ×1
+- physics · ×1
+- pseudorandom number generators · ×1
+- src · ×1
+- stream · ×1
+- systems supporting it in hardware · ×1
+- theme · ×1
+- xorshiftr+ · ×1
+

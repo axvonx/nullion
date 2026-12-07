@@ -1,0 +1,15 @@
+# Rejected from the cache-replacement-policy Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- Bélády's MIN | Belady (suggested: leak) — Belady's MIN is an offline oracle, ruled out by scope.
+- BeladySize (suggested: heisenbug) — Size-aware Belady variant is an offline oracle, ruled out like Belady.
+- OPT (suggested: leak) — OPT is Belady's offline optimal oracle, ruled out by scope.
+
+## 2026-12-07
+
+- Bélády's algorithm | Bélády's (suggested: race) — Belady's MIN/OPT is an offline oracle, ruled out by scope.
+- Clairvoyant (suggested: race) — Clairvoyant is Belady's offline oracle, out of scope.
+- Clairvoyant algorithm | the clairvoyant algorithm (suggested: race) — Clairvoyant algorithm is Belady's offline oracle, out of scope.

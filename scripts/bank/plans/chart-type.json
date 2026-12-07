@@ -29,52 +29,71 @@
  ],
  "covers": {
   "basic comparison and part-to-whole charts": [
-   "Category:Statistical charts and diagrams",
    "Category:Charts",
-   "plotly/plotly.js/src/traces",
-   "apache/echarts/src/chart"
+   "Category:Statistical charts and diagrams",
+   "apache/echarts/src/chart",
+   "plotly/plotly.js/src/traces"
   ],
   "distribution plots": [
    "Category:Statistical charts and diagrams",
-   "plotly/plotly.js/src/traces",
-   "apache/echarts/src/chart"
+   "apache/echarts/src/chart",
+   "plotly/plotly.js/src/traces"
   ],
   "relationship and correlation plots": [
    "Category:Statistical charts and diagrams",
-   "plotly/plotly.js/src/traces",
-   "apache/echarts/src/chart"
+   "apache/echarts/src/chart",
+   "plotly/plotly.js/src/traces"
   ],
   "time series and trend charts": [
-   "Category:Statistical charts and diagrams",
+   "Category:Charts",
    "Category:Financial charts",
-   "plotly/plotly.js/src/traces",
-   "apache/echarts/src/chart"
+   "Category:Statistical charts and diagrams",
+   "apache/echarts/src/chart",
+   "plotly/plotly.js/src/traces"
   ],
   "hierarchical and flow visualizations": [
+   "Category:Charts",
    "Category:Statistical charts and diagrams",
-   "plotly/plotly.js/src/traces",
-   "apache/echarts/src/chart"
+   "apache/echarts/src/chart",
+   "plotly/plotly.js/src/traces"
   ],
   "multivariate and comparative charts": [
    "Category:Statistical charts and diagrams",
-   "plotly/plotly.js/src/traces",
-   "apache/echarts/src/chart"
+   "apache/echarts/src/chart",
+   "plotly/plotly.js/src/traces"
   ],
   "geographic and spatial graphics": [
-   "Category:Thematic maps",
    "Category:Statistical charts and diagrams",
-   "plotly/plotly.js/src/traces",
-   "apache/echarts/src/chart"
+   "Category:Thematic maps",
+   "apache/echarts/src/chart",
+   "plotly/plotly.js/src/traces"
   ],
   "statistical and quality-control charts": [
-   "Category:Statistical charts and diagrams",
-   "Category:Quality control tools",
    "Category:Meta-analysis",
+   "Category:Quality control tools",
+   "Category:Statistical charts and diagrams",
    "plotly/plotly.js/src/traces"
   ],
   "project and schedule charts": [
    "Category:Charts",
    "Category:Project management techniques",
+   "plotly/plotly.js/src/traces"
+  ]
+ },
+ "main": {
+  "Charts": [
+   "Category:Charts"
+  ],
+  "Quality control tools": [
+   "Category:Quality control tools"
+  ],
+  "Statistical charts and diagrams": [
+   "Category:Statistical charts and diagrams"
+  ],
+  "Meta-analysis": [
+   "Category:Meta-analysis"
+  ],
+  "plotly/plotly.js/src/traces": [
    "plotly/plotly.js/src/traces"
   ]
  }

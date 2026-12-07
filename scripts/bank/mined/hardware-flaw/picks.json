@@ -1,14 +1,18 @@
 {
  "womm_candidates": [
-  "Pentium F00F bug",
-  "Rowhammer",
   "Pentium FDIV bug",
-  "Red Ring of Death"
+  "Rowhammer",
+  "Red Ring of Death",
+  "CMD640 bug",
+  "Cyrix coma bug",
+  "Pentium F00F bug"
  ],
  "bitflip_candidates": [
   "CMD640 bug",
   "Cyrix coma bug",
-  "Red Ring of Death",
-  "Pentium F00F bug"
+  "Pentium F00F bug",
+  "Rowhammer",
+  "Pentium FDIV bug",
+  "Red Ring of Death"
  ]
 }

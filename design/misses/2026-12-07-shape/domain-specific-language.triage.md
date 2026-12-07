@@ -1,0 +1,314 @@
+# Missed-guess triage: domain-specific-language.md (2026-12-07)
+
+## domain-specific-language · Name a domain-specific language
+
+- 1100/2200 series (×1): not an answer: A line of Univac mainframe hardware, not a language.
+- 16-bit x86 (×1): not an answer: A processor architecture, not a language.
+- 36-bit computers 1101 (×1): not an answer: A computer model description, not a language.
+- Ada 95 (×1): not an answer: Ada is a general-purpose language, and this is a revision of it.
+- Atom (×1): **to the Inbox** as Atom (race): Atom is a Haskell-embedded DSL for embedded and hardware systems, documented by Tom Hawkins.
+- Browse using (×1): not an answer: A page-text fragment, not a language.
+- Browse using OpenLink Faceted Browser (×1): not an answer: Page text naming a web browsing tool, not a language.
+- C Sharp (×1): not an answer: C# is a general-purpose language.
+- COBOL [ 22 ] [ 23 ] [ 24 ] (×1): not an answer: COBOL is a general-purpose business language, and the bracketed citation markers are page text.
+- Compiler-compiler (×1): not an answer: A category of tool, not a named language.
+- Concept (×1): not an answer: A generic word, not a named language.
+- Creative Commons Attribution-ShareAlike 4.0 International (×1): not an answer: A software licence, not a language.
+- Domain-specific programming languages (×1): not an answer: The generic category itself, not a named instance.
+- Embedded: (×1): not an answer: A page-text label fragment.
+- F Sharp (×1): not an answer: F# is a general-purpose language.
+- Faceted Browser (×1): not an answer: A category of tool, not a language.
+- Formats (×1): not an answer: A page-text heading, not a language.
+- Formats RDF: (×1): not an answer: A page-text fragment, not a language.
+- Kategorie op Wikimedia (×1): not an answer: Wikimedia page text, not a language.
+- Kategoriya ning Wikimedia (×1): not an answer: Wikimedia page text, not a language.
+- Keysight VEE (×1): **to the Inbox** (judge unsure) as Keysight VEE (race): A visual test-and-measurement programming environment, and I can't confirm it counts as a language.
+- LODmilla Browser (×1): not an answer: A linked-data browser, not a language.
+- LodLive Browser (×1): not an answer: A linked-data browser, not a language.
+- Microdata: (×1): not an answer: A page-text fragment naming an HTML markup syntax, not a language.
+- N-Triples (×1): not an answer: An RDF serialisation format for data exchange, not a domain-specific language.
+- Non-English-based (×1): not an answer: A category description, not a named language.
+- OData: (×1): **to the Inbox** (judge unsure) as OData (race): OData is a published data-access protocol with a query syntax, but it is unclear whether it counts as a domain-specific language.
+- OpenLink Faceted Browser (×1): not an answer: A web browsing tool, not a language.
+- OpenLink Structured Data Editor (×1): not an answer: An editing tool, not a language.
+- Other: (×1): not an answer: Page text, not a language.
+- Pencil Code (×1): **to the Inbox** (judge unsure) as Pencil Code (race): An educational turtle-graphics environment; unclear whether it is a named language in its own right.
+- Perl 5 (×1): not an answer: Perl is a general-purpose language, not domain-specific.
+- Property (×1): not an answer: A generic term, not a language.
+- Query languages (×1): not an answer: A generic category, not a named language.
+- Sparql Endpoint (×1): the model's name 'SPARQL' is already in the bank: SPARQL is a W3C-specified query language for RDF data, and the guess refers to it.
+- Sterling/Informatics (×1): **to the Inbox** (judge unsure) as Sterling/Informatics (race): Unrecognised name that could be a company or product, not a known language.
+- Tcl Tea (×1): not an answer: Tcl is a general-purpose scripting language; Tea is an extension framework for it.
+- Turtle (×1): **to the Inbox** as Turtle (race): Turtle (Terse RDF Triple Language) is a W3C-specified notation for RDF, a specific data domain.
+- Viciméid catagóir (×1): not an answer: Localised Wikimedia page text, not a language.
+- Vikimedya kategorisi (×1): not an answer: Localised Wikimedia page text, not a language.
+- Vikimédia ñemohenda (×1): not an answer: Localised Wikimedia page text, not a language.
+- Vikipidiya:Shopni (×1): not an answer: Wiki page namespace text, not a language.
+- Web programming (×1): not an answer: A generic field, not a language.
+- Wikimedia category (×1): not an answer: Wiki page text, not a language.
+- Wikimedia kategooria (×1): not an answer: Localised Wikimedia page text, not a language.
+- Wikimedia projekta kategorija (×1): not an answer: Localised Wikimedia page text, not a language.
+- Wikimedia категориясы (×1): not an answer: Localised Wikimedia page text, not a language.
+- Wikimedia-Kategorie (×1): not an answer: Localised Wikimedia page text, not a language.
+- Wikimedia-bólkur (×1): not an answer: Localised Wikimedia page text, not a language.
+- Wikimedia-categorie (×1): not an answer: Localised Wikimedia page text, not a language.
+- Wikimedia-kategori (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia-kategorie (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia-kategoriija (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia-kategory (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia-luokka (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia:Kategorija (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia:Klassys (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia:Ronnaghys (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimedia:ကဏ္ဍခွဲခြင်း (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimediako kategoria (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikimédia-kategória (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- Wikipedia (×1): not an answer: Online encyclopedia project, not a programming or markup language.
+- Wîkîmediya:Kategorî (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- adding missing information (×1): not an answer: Phrase, not the name of a language.
+- aspect-oriented (×1): not an answer: A programming paradigm, not a named domain-specific language.
+- assembler (×1): not an answer: A translation tool, and assembly is a general-purpose low-level language, not domain-specific.
+- assembly language (×1): not an answer: A general-purpose low-level language, not domain-specific.
+- authoring language (×1): not an answer: Generic category term, not a named language.
+- bytecode (×1): not an answer: A low-level instruction format for virtual machines, not a domain-specific language.
+- categoria Vicimediorum (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- categoria Wikimedia (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- categoria de Wikimedia (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- categoria de um projeto da Wikimedia (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- categoria di un progetto Wikimedia (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- categorie în cadrul unui proiect Wikimedia (×1): not an answer: Localized Wikimedia category label, not a domain-specific language.
+- category (×1): not an answer: A generic word for a classification, not a named language.
+- categoría de Wikimedia (×1): not an answer: Wikimedia page text (a category label), not a language.
+- categurìa 'e nu pruggette Wikimedia (×1): not an answer: Wikimedia page text in Neapolitan, not a language.
+- catigurìa di nu pruggettu Wikimedia (×1): not an answer: Wikimedia page text in Sicilian, not a language.
+- citation needed (×1): not an answer: A Wikipedia maintenance tag, not a language.
+- class-based (×1): not an answer: An adjective describing an object model, not a named language.
+- communicating sequential processes (×1): not an answer: A process calculus (CSP), not a domain-specific language.
+- compile time (×1): not an answer: A phase of program processing, not a language.
+- compilers (×1): not an answer: Tools that translate code, not a language.
+- concatenative programming language (×1): not an answer: A paradigm description, not a specific named language.
+- concurrency (×1): not an answer: A computing concept, not a language.
+- concurrent (×1): not an answer: An adjective, not a language.
+- constraint (×1): not an answer: A generic concept, not a language.
+- constraint programming (×1): not an answer: A paradigm, not a named language.
+- constraints (×1): not an answer: A generic concept, not a language.
+- context-free grammars (×1): not an answer: A formal grammar class, not a named language.
+- cross-platform (×1): not an answer: A general property, not a language.
+- csh tcsh (×1): not an answer: Two general-purpose Unix shells, not domain-specific languages.
+- curly brackets (×1): not an answer: A syntax element, not a language.
+- data-structured language (×1): not an answer: A vague description, not a named language.
+- database (×1): not an answer: A data store, not a language.
+- dataflow (×1): not an answer: A paradigm name, not a specific language.
+- dataflow programming (×1): not an answer: A paradigm, not a named language.
+- dbc :Audio_programming_languages (×1): not an answer: Wikipedia category page text, not a language.
+- dbc :Avionics_programming_languages (×1): not an answer: Wikipedia category page text, not a language.
+- dbc :Computer_algebra_systems (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Educational_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Fourth-generation_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Knowledge_representation_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Logic_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :MUMPS_programming_language_family (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Numerical_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Page_description_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Parser_generators (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Programming_language_classification (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Proof_assistants (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Query_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Robot_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Scripting_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Simulation_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Statistical_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Systems_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Typesetting_programming_languages (×1): not an answer: A DBpedia category label, not a named language.
+- dbc :Web_programming (×1): not an answer: A DBpedia category label, not a named language.
+- dbo (×1): not an answer: A DBpedia ontology namespace prefix, not a language.
+- dbp (×1): not an answer: A DBpedia property namespace prefix, not a language.
+- dbpedia.org (×1): not an answer: A website domain, not a language.
+- dbr :APT_ (×1): the model's name 'APT' is already in the bank: APT (Automatically Programmed Tools) is a domain-specific language for numerical-control machining.
+- dbr :AWK (×1): the model's name 'AWK' is already in the bank: AWK is a domain-specific language for text processing, standardised in POSIX.
+- dbr :Abstract-Type_and_Scheme-Definition_Language (×1): **to the Inbox** (judge unsure) as Abstract-Type and Scheme-Definition Language (heisenbug): Possibly a real schema-definition language, but I cannot confirm it from memory.
+- dbr :Apple_Media_Tool (×1): **to the Inbox** (judge unsure) as Apple Media Tool (heisenbug): Unfamiliar name; may be an Apple authoring tool rather than a language.
+- dbr :BANCStar_programming_language (×1): **to the Inbox** as BANCStar (heisenbug): A language built for banking applications, so domain-specific.
+- dbr :BEFLIX (×1): the model's name 'BEFLIX' is already in the bank: Bell Labs language for generating computer animation and film, so domain-specific.
+- dbr :Bash_ (×1): not an answer: Bash is a general-purpose shell language, not domain-specific.
+- dbr :Bayesian_inference_using_Gibbs_sampling (×1): **to the Inbox** as BUGS (Bayesian inference Using Gibbs Sampling) (race): A modelling language for Bayesian statistical inference with a published manual.
+- dbr :CLIPS (×1): the model's name 'CLIPS' is already in the bank: A rule-based language for building expert systems, with published documentation.
+- dbr :CSMP_III (×1): the model's name 'CSMP III' is already in the bank: IBM's continuous system simulation language, a domain-specific simulation language.
+- dbr :ColdFusion_Markup_Language (×1): the model's name 'ColdFusion Markup Language' is already in the bank: A web-application language, but it is often treated as general-purpose, so the domain fit is unclear.
+- dbr :Collaborative_human_interpreter (×1): **to the Inbox** (judge unsure) as Collaborative human interpreter (heisenbug): Unrecognised name; I cannot confirm it is a named language.
+- dbr :Comet_ (×1): **to the Inbox** (judge unsure) as Comet (race): There are several languages called Comet, and I cannot tell which, if any, is domain-specific.
+- dbr :Compiler-compiler (×1): not an answer: A generic category of tool, not a named language.
+- dbr :Cryptol (×1): the model's name 'Cryptol' is already in the bank: A domain-specific language for cryptographic algorithms, with a published specification.
+- dbr :DYNAMO_ (×1): the model's name 'DYNAMO' is already in the bank: A simulation language for system dynamics models.
+- dbr :Distributed_Application_Specification_Language (×1): the model's name 'Distributed Application Specification Language' is already in the bank: Possibly a real specification language, but I cannot confirm it from memory.
+- dbr :Domain-specific_entertainment_language (×1): not an answer: A generic phrase describing a category, not a named language.
+- dbr :Domain-specific_language (×1): not an answer: The generic term itself, not a named instance.
+- dbr :EMML_ (×1): the model's name 'EMML' is already in the bank: Abbreviation of Enterprise Mashup Markup Language, an XML language with a published spec.
+- dbr :Elm_ (×1): **to the Inbox** (judge unsure) as Elm (npe): Often used for web front ends, but usually treated as a general-purpose functional language.
+- dbr :Embedded_style_language (×1): not an answer: A generic category, not a named language.
+- dbr :Emios (×1): **to the Inbox** (judge unsure) as Emios (heisenbug): Unrecognised name; I cannot confirm it is a named language.
+- dbr :Enterprise_Mashup_Markup_Language (×1): the model's name 'Enterprise Mashup Markup Language' is already in the bank: IBM's XML-based language for building enterprise mashups, with published documentation.
+- dbr :Fuzzy_Control_Language (×1): the model's name 'Fuzzy Control Language' is already in the bank: The IEC 61131-7 language for fuzzy control systems, so domain-specific.
+- dbr :G-code (×1): the model's name 'G-code' is already in the bank: The CNC machine-tool programming language, standardised in ISO 6983.
+- dbr :Game_Oriented_Assembly_Lisp (×1): the model's name 'Game Oriented Assembly Lisp' is already in the bank: Naughty Dog's Lisp-based language for game development, so domain-specific.
+- dbr :Generative_Modelling_Language (×1): the model's name 'Generative Modelling Language' is already in the bank: Plausibly a real domain-specific modelling language, but I cannot confirm it from memory.
+- dbr :Geometric_Description_Language (×1): the model's name 'Geometric Description Language' is already in the bank: GDL is ArchiCAD's documented DSL for parametric architectural objects.
+- dbr :GrGen (×1): the model's name 'GrGen' is already in the bank: GrGen.NET is a domain-specific language for graph rewriting with published documentation.
+- dbr :Grammar-oriented_programming (×1): not an answer: A programming paradigm or approach, not a named language.
+- dbr :Graphics_Layout_Engine (×1): the model's name 'Graphics Layout Engine' is already in the bank: GLE is a scripting language designed specifically for producing scientific graphics and plots.
+- dbr :HILO_HDL (×1): the model's name 'HILO-HDL' is already in the bank: I recall a HILO hardware description language but cannot confirm the name or its specification.
+- dbr :HyperCard (×1): not an answer: HyperCard is a hypermedia application; its scripting language is HyperTalk.
+- dbr :HyperFun (×1): the model's name 'HyperFun' is already in the bank: HyperFun is a function-based language designed for describing hypertextures and implicit shapes.
+- dbr :HyperTalk (×1): the model's name 'HyperTalk' is already in the bank: HyperTalk is the scripting language designed for HyperCard's hypermedia applications.
+- dbr :IEEE_1855 (×1): the model's name 'Esterel' is already in the bank: IEEE 1855 standardises Esterel, a synchronous reactive language for control-intensive systems.
+- dbr :Inform (×1): the model's name 'Inform' is already in the bank: Inform is a language designed for writing interactive fiction, with published documentation.
+- dbr :Interface_description_language (×1): not an answer: A generic category of languages, not a specific named language.
+- dbr :Judoscript (×1): not an answer: A general-purpose scripting language for Java, not designed for one application area.
+- dbr :Keysight_VEE (×1): the model's name 'Keysight VEE' is **in the Inbox only: still rejected in play**: VEE is a visual language designed for test and measurement automation, with documentation.
+- dbr :LabWindows/CVI (×1): not an answer: An IDE for ANSI C with instrument libraries, not a domain-specific language itself.
+- dbr :Logo_ (×1): not an answer: Logo is a general-purpose educational programming language, not domain-specific.
+- dbr :MATLAB (×1): **to the Inbox** as MATLAB (npe): MATLAB is a language designed around matrix and numerical computing, a single application area.
+- dbr :M_Sharp (×1): **to the Inbox** (judge unsure) as M# (race): I believe a Microsoft M-family modelling language uses this name, but I cannot confirm it.
+- dbr :Macaulay2 (×1): the model's name 'Macaulay2' is already in the bank: Macaulay2 is a language and system designed for algebraic geometry and commutative algebra.
+- dbr :MetaPost (×1): the model's name 'MetaPost' is already in the bank: MetaPost is a domain-specific language for drawing diagrams, with published documentation.
+- dbr :Net.Data (×1): the model's name 'Net.Data' is already in the bank: Net.Data was IBM's macro language for building database-driven web pages.
+- dbr :ObjectPAL (×1): the model's name 'ObjectPAL' is already in the bank: ObjectPAL is Paradox's language designed for building database applications.
+- dbr :OpenSCAD (×1): the model's name 'OpenSCAD' is already in the bank: OpenSCAD is a documented DSL for describing solid 3D CAD models.
+- dbr :Oracle_Media_Objects (×1): not an answer: A class library and product for multimedia data, not a language.
+- dbr :PLEXIL (×1): the model's name 'PLEXIL' is already in the bank: PLEXIL is NASA's domain-specific language for describing plan execution in autonomous systems.
+- dbr :PLEX_ (×1): the model's name 'PLEX' is already in the bank: Ericsson's Programming Language for Exchanges, designed for telephone switching systems.
+- dbr :POSXML (×1): **to the Inbox** (judge unsure) as POSXML (heisenbug): I cannot place this name as a specific markup or domain language.
+- dbr :POV-Ray (×1): the model's name 'POV-Ray' is already in the bank: The POV-Ray Scene Description Language is a documented DSL for ray-tracing scenes.
+- dbr :Pencil_Code_ (×1): the model's name 'Pencil Code' is **in the Inbox only: still rejected in play**: An educational coding environment built on CoffeeScript, which is not clearly a domain-specific language.
+- dbr :Programmable_Macro_Language (×1): **to the Inbox** (judge unsure) as Programmable Macro Language (heisenbug): I do not recognise this as a specific named language.
+- dbr :Psake (×1): **to the Inbox** as psake (heisenbug): A documented PowerShell DSL for writing build automation scripts.
+- dbr :QuakeC (×1): the model's name 'QuakeC' is already in the bank: id Software's documented scripting language for Quake game logic.
+- dbr :RTML (×1): the model's name 'RTML' is **in the Inbox only: still rejected in play**: Remote Telescope Markup Language, an XML-based DSL for telescope control.
+- dbr :Red_ (×1): not an answer: Red is a general-purpose language, not a domain-specific one.
+- dbr :Relevance_Language (×1): **to the Inbox** (judge unsure) as Relevance Language (heisenbug): I cannot confirm this as a named DSL with published documentation.
+- dbr :Robot_Battle (×1): **to the Inbox** (judge unsure) as Robot Battle (heisenbug): I do not recognise this as a named language.
+- dbr :SYCL (×1): not an answer: SYCL is a general-purpose C++-based parallel programming standard, not a domain-specific language.
+- dbr :Sanguino3_G-Code (×1): the model's name 'G-code' is already in the bank: A Sanguino3 firmware dialect of G-code, the domain language for CNC and 3D-printer motion control.
+- dbr :Sawzall_ (×1): the model's name 'Sawzall' is already in the bank: Google's documented DSL for log processing, described in a published paper.
+- dbr :Scene_description_language (×1): **to the Inbox** (judge unsure) as Scene description language (race): This is a generic category of language rather than a single named instance.
+- dbr :Solidity (×1): the model's name 'Solidity' is already in the bank: A documented smart-contract language designed for the Ethereum blockchain.
+- dbr :Spacecraft_command_language (×1): the model's name 'Spacecraft Command Language' is already in the bank: A documented NASA-associated DSL for spacecraft operations and commanding.
+- dbr :Stan_ (×1): the model's name 'Stan' is already in the bank: A documented probabilistic-programming DSL for statistical modelling.
+- dbr :TACPOL_ (×1): **to the Inbox** (judge unsure) as TACPOL (heisenbug): I do not recognise this as a specific named language.
+- dbr :TADS (×1): the model's name 'TADS' is already in the bank: The Text Adventure Development System, a documented DSL for interactive fiction.
+- dbr :TREE-META (×1): the model's name 'TREE-META' is already in the bank: A documented metacompiler language designed for writing compilers.
+- dbr :Text_Adventure_Development_System (×1): the model's name 'TADS' is already in the bank: Another name for TADS, the documented DSL for text adventure games.
+- dbr :VHDL (×1): the model's name 'VHDL' is already in the bank: An IEEE-standardised hardware description language for digital circuits.
+- dbr :Verilog (×1): the model's name 'Verilog' is already in the bank: An IEEE-standardised hardware description language for digital circuits.
+- dbr :XProc (×1): the model's name 'XProc' is already in the bank: A W3C-recommended XML pipeline language for processing XML documents.
+- dbt :Cat_main (×1): not an answer: Wikipedia category-page markup, not a language name.
+- dbt :Category_see_also (×1): not an answer: Wikipedia template markup, not a language name.
+- dbt :Commons_category (×1): not an answer: Wikipedia template markup, not a language name.
+- dct (×1): not an answer: Abbreviation for a metadata vocabulary (Dublin Core Terms) or unrelated term, not a DSL.
+- declarative programming (×1): not an answer: A programming paradigm, not a named language.
+- disputed (×1): not an answer: Wikipedia page text, not a language.
+- distributed (×1): not an answer: A general adjective, not a language.
+- domain-specific programming languages (×1): not an answer: A generic category of languages, not a named instance.
+- embedded systems (×1): not an answer: A category of computer systems, not a language.
+- esoteric programming language (×1): not an answer: A generic category, not a named language.
+- expressions (×1): not an answer: A general programming concept, not a language.
+- file inclusion (×1): not an answer: A programming concept, not a language.
+- foreign function interface (×1): not an answer: A mechanism, not a language.
+- function composition (×1): not an answer: A mathematical/programming concept, not a language.
+- functional (×1): not an answer: A paradigm adjective, not a named language.
+- functional programming (×1): not an answer: A programming paradigm, not a named language.
+- functions (×1): not an answer: A general programming concept, not a language.
+- game consoles (×1): not an answer: Hardware category, not a language.
+- generators (×1): not an answer: A general programming concept, not a language.
+- generic functions (×1): not an answer: A programming concept, not a language.
+- hardware description language (×1): not an answer: A generic category of languages, not a named instance.
+- hexadecimal (×1): not an answer: A number system, not a language.
+- high-level programming languages (×1): not an answer: A generic category, not a named language.
+- higher-dimensional arrays (×1): not an answer: A data structure concept, not a language.
+- http://dbpedia.org (×1): not an answer: A website URL, not a language.
+- hygienic macros (×1): not an answer: A macro technique concept, not a named domain-specific language.
+- imperative (×1): not an answer: A programming paradigm, not a named domain-specific language.
+- imperative paradigm (×1): not an answer: A programming paradigm, not a named domain-specific language.
+- imperative programming (×1): not an answer: A programming paradigm, not a named domain-specific language.
+- improve this article (×1): not an answer: Wikipedia page text, not a language.
+- indentation (×1): not an answer: A syntax style concept, not a language.
+- instruction sets (×1): not an answer: A hardware concept, not a domain-specific language.
+- interpreter (×1): not an answer: A kind of program, not a named language.
+- invariants (×1): not an answer: A programming concept, not a language.
+- is dbo (×1): not an answer: Looks like a fragment of a namespace prefix, not a named language.
+- is dct (×1): not an answer: Looks like a fragment of a namespace prefix, not a named language.
+- is skos (×1): not an answer: Looks like a fragment of a namespace prefix, not a named language.
+- jamii ya Wikimedia (×1): not an answer: Wikimedia category page text in Swahili, not a language.
+- juxtaposition (×1): not an answer: A general word, not a language.
+- kategori Wikimedia (×1): not an answer: Wikimedia category page text in Malay, not a language.
+- kategori Wikimédia (×1): not an answer: Wikimedia category page text, not a language.
+- kategori e Wikimedias (×1): not an answer: Wikimedia category page text, not a language.
+- kategoria projektu Wikimedia (×1): not an answer: Wikimedia category page text in Polish, not a language.
+- kategoria ti Wikimedia (×1): not an answer: Wikimedia category page text, not a language.
+- kategorie na projektech Wikimedia (×1): not an answer: Wikimedia category page text in Czech, not a language.
+- kategorija Wikimedie (×1): not an answer: Wikimedia category page text, not a language.
+- kategorija na Wikimediji (×1): not an answer: Wikimedia category page text, not a language.
+- kategorija w projektach Wikimedije (×1): not an answer: Wikimedia category page text, not a language.
+- kategorio en Vikimedio (×1): not an answer: Wikimedia category page text in Esperanto, not a language.
+- kategorya ng Wikimedia (×1): not an answer: Wikimedia category page text in Filipino, not a language.
+- kategória projektov Wikimedia (×1): not an answer: Slovak Wikimedia page text, not a language.
+- kawan Wikimèdia (×1): not an answer: Wikimedia page text in a non-English language, not a language.
+- lexical analyzers (×1): not an answer: A compiler component, not a named language.
+- logic-based (×1): not an answer: A paradigm descriptor, not a named language.
+- logical resolution (×1): not an answer: An inference technique, not a language.
+- machine code (×1): not an answer: A general category of processor instructions, not a named DSL.
+- machine language (×1): not an answer: A general category of processor instructions, not a named DSL.
+- matrices (×1): not an answer: A mathematical structure, not a language.
+- multiple dispatch (×1): not an answer: A language feature, not a named language.
+- object-oriented (×1): not an answer: A paradigm descriptor, not a named language.
+- object-oriented programming (×1): not an answer: A paradigm, not a named language.
+- occam occam-π (×1): **to the Inbox** (judge unsure) as occam (heisenbug): Occam is a real language for concurrent transputer programming, but it is usually treated as general-purpose, so DSL status is unclear.
+- operating system kernels (×1): not an answer: A software category, not a named language.
+- page de catégorie d'un projet Wikimedia (×1): not an answer: French Wikimedia page text, not a language.
+- pajenn rummata eus Wikimedia (×1): not an answer: Breton Wikimedia page text, not a language.
+- point-free (×1): not an answer: A programming style, not a named language.
+- pointcut (×1): not an answer: An AOP concept, not a language.
+- postconditions (×1): not an answer: A correctness concept, not a language.
+- preconditions (×1): not an answer: A correctness concept, not a language.
+- preprocess (×1): not an answer: A generic verb for a build step, not a language.
+- programmable logic controller (×1): not an answer: A hardware device, not a language.
+- programming (×1): not an answer: A general activity, not a named language.
+- programming language (×1): not an answer: A general category, not a named language.
+- programming languages (×1): not an answer: A general category, not a named language.
+- programming paradigm (×1): not an answer: A general concept, not a named language.
+- protected mode (×1): not an answer: A CPU operating mode, not a language.
+- prototype-based (×1): not an answer: A programming paradigm, not a named DSL.
+- prov (×1): **to the Inbox** (judge unsure) as PROV-N (race): W3C provenance notation; unclear whether it counts as a DSL rather than a data model.
+- quality standards (×1): not an answer: Generic phrase, not a language.
+- queries (×1): not an answer: Generic term, not a named language.
+- rdf (×1): **to the Inbox** (judge unsure) as RDF (race): W3C data model for knowledge graphs; unclear whether it counts as a DSL.
+- rdfs (×1): **to the Inbox** (judge unsure) as RDFS (race): RDF Schema vocabulary language; unclear whether it counts as a DSL.
+- realtime systems (×1): not an answer: A category of systems, not a language.
+- reliably sourced (×1): not an answer: Page text, not a language.
+- relocatable (×1): not an answer: Adjective, not a language.
+- run time (×1): not an answer: Generic term, not a language.
+- seventh generation (×1): not an answer: Not a language.
+- sh ksh (×1): not an answer: General-purpose shell languages, not DSLs.
+- shading language (×1): the model's name 'GLSL' is already in the bank: Generic term for GPU shader languages; GLSL is a named, specified instance.
+- shared memory (×1): not an answer: A memory concept, not a language.
+- single dispatch (×1): not an answer: A dispatch concept, not a language.
+- skos (×1): **to the Inbox** (judge unsure) as SKOS (race): W3C vocabulary for knowledge organization; unclear whether it counts as a DSL.
+- skos :Concept (×1): not an answer: A class term within SKOS, not a language name.
+- software agents (×1): not an answer: A concept, not a language.
+- standard library (×1): not an answer: A code library concept, not a language.
+- static analysis (×1): not an answer: A technique, not a language.
+- stored procedure (×1): not an answer: A database construct, not a named language.
+- string literal (×1): not an answer: A syntax concept, not a language.
+- symbolic constants (×1): not an answer: A programming concept, not a language.
+- system programming language (×1): not an answer: A generic category, not a named language.
+- systems programming (×1): not an answer: A programming field, not a named domain-specific language.
+- talk page (×1): not an answer: A Wikimedia page type, not a language.
+- template metaprogramming (×1): not an answer: A programming technique, not a named language.
+- thể loại Wikimedia (×1): not an answer: Vietnamese page text for a Wikimedia category, not a language.
+- tudalen categori Wikimedia (×1): not an answer: Welsh page text for a Wikimedia category, not a language.
+- tumbung Wikimedia (×1): not an answer: Page text, not a language.
+- x86 assembly (×1): not an answer: A general-purpose low-level language for an instruction set, not a domain-specific one.
+- κατηγορία εγχειρημάτων Wikimedia (×1): not an answer: Greek page text for a Wikimedia project category, not a language.
+- π-calculus (×1): not an answer: A formal model of concurrency rather than a domain-specific language with its own application-area spec.
+- ẹ̀ka Wikimedia (×1): not an answer: Yoruba page text for a Wikimedia category, not a language.

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://docs.kernel.org/admin-guide/kernel-parameters.html",
+   "why": "Official current HTML page 'The kernel's command-line parameters': the full list of boot parameters, sorted alphabetically (URL inferred from the source path below, not seen in search results)"
+  },
+  {
+   "url": "https://docs.kernel.org/_sources/admin-guide/kernel-parameters.rst.txt",
+   "why": "Plain-text source of the current official page, easy to parse. In recent kernels (about 6.19 on) the full parameter list sits inline in this .rst"
+  },
+  {
+   "url": "https://kernel.org/doc/html/v7.2/_sources/admin-guide/kernel-parameters.rst.txt",
+   "why": "Plain-text source fixed to v7.2, for a stable full list of parameter names"
+  },
+  {
+   "url": "https://tangled.org/tjh.dev/kernel/blob/v6.19/Documentation/admin-guide/kernel-parameters.rst",
+   "why": "Mirror of the kernel source file at v6.19, where the parameter list is inline in the .rst"
+  },
+  {
+   "url": "https://raw.githubusercontent.com/torvalds/linux/v6.18/Documentation/admin-guide/kernel-parameters.txt",
+   "why": "Raw kernel-parameters.txt from v6.18, which the .rst pulled in before about v6.19: one entry per parameter, easy to harvest (URL not checked; it did not appear in search results)"
+  },
+  {
+   "url": "https://sources.debian.org/src/linux/6.19.8-1/Documentation/admin-guide/kernel-parameters.rst",
+   "why": "Debian's copy of the full kernel-parameters list for Linux 6.19.8"
+  }
+ ]
+}

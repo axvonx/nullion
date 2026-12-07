@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Programming_language_concepts",
+   "why": "Wikipedia category that lists articles on programming-language concepts and features (closures, coroutines, generics, pattern matching and so on) and has subcategories to crawl"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Programming_constructs",
+   "why": "Wikipedia category that lists named language constructs such as statements, loops, conditionals and exception handling"
+  },
+  {
+   "url": "https://rosettacode.org/wiki/Category:Feature",
+   "why": "Rosetta Code hub with 44 subcategories, each named after a programming-language feature"
+  },
+  {
+   "url": "https://rosettacode.org/wiki/Language_Comparison_Table",
+   "why": "Rosetta Code table that compares languages by feature, so the column headings name the features"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Programming_language_comparisons",
+   "why": "Wikipedia category of 36 comparison pages, each on one feature area (control flow, exception handling, list comprehension, operators and others)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Control_flow",
+   "why": "Wikipedia category that lists control-flow features (loops, goto, continuations, generators and others)"
+  }
+ ]
+}

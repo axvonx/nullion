@@ -203,3 +203,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/web-framework.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (56): AIDA/Web, ASP.NET Dynamic Data, Action Pack, Apache Click, Apache OFBiz, Apache Shale, Apache Sling, AppFuse, Oracle APEX, BlueBream, Catalyst, ColdBox, Connect, CubicWeb, Dancer, Drogon, Eclipse RAP, Ext JS, Fat-Free Framework, FuelPHP, Geddy, JBoss Seam, JavaServer Faces, Kraken, Laminas, Lithium, Lift, MonoRail, Nevow, Opa, OpenACS, OpenLaszlo, Oracle ADF, PRADO, Padrino, Phalcon, Pylons, Quixote, Rack, Repoze, Restify, Rocket, Scalatra, Shiny, Snap Framework, Stripes, ToscaWidgets, Vaadin, web.py, WebObjects, Wt, Yii, ZK, Zope, JWt, Morfik.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/web-framework.md: 0.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:45 UTC (Sonnet; precision check 7/10; flagged (stayed in the Inbox): Flex (Flex is Adobe's RIA/UI framework or the lexical analyzer, not a server-side web framework. The comparison page evidence is a bare name that fits a namesake, so it is not credible for this prompt.); Bootstrap (Bootstrap is a front-end CSS framework; the Wikipedia comparison list entry is likely a mis-scrape, and the disambiguation is a namesake. Tier 'Null pointer exception' is also far too common.); Zope 2 (Zope 2 is a version of Zope, not a separate framework. It is a variant of the Zope entry, so it is an alias. The evidence shows Zope exists but not a separate kind.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Jamroom, Netty, Base One Foundation Component Library, CSLA .NET, CompoundJS, Flatiron, LoopBack.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/web-framework.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).

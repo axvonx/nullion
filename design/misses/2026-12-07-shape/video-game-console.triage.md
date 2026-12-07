@@ -1,0 +1,272 @@
+# Missed-guess triage: video-game-console.md (2026-12-07)
+
+## video-game-console · Name a video game console
+
+- 1,244 games released. [ 11 ] (×1): not an answer: Wikipedia-style page text with a citation marker, not a console.
+- 1970s (×1): not an answer: A decade, not a console.
+- 1980s (×1): not an answer: A decade, not a console.
+- 1990s (×1): not an answer: A decade, not a console.
+- 1st generation (×1): not an answer: A console generation label, not a named console.
+- 2-in-1 (×1): not an answer: A device form factor, not a console.
+- 2000s (×1): not an answer: A decade, not a console.
+- 2010s (×1): not an answer: A decade, not a console.
+- 2020s (×1): not an answer: A decade, not a console.
+- 2020s in computing (×1): not an answer: A time period phrase, not a console.
+- 2022–2026 layoffs (×1): not an answer: Industry events, not a console.
+- 2025–present global memory supply shortage (×1): not an answer: A supply-chain event, not a console.
+- 2nd generation (×1): not an answer: A console generation label, not a named console.
+- 3rd generation (×1): not an answer: A console generation label, not a named console.
+- 4200n (×1): **to the Inbox** (judge unsure) as 4200n (race): Not a console I recognise; it may be a networking or other device model.
+- 4th generation (×1): not an answer: A console generation label, not a named console.
+- 5th generation (×1): not an answer: A console generation label, not a named console.
+- 64-bit (×1): not an answer: A processor width, not a console.
+- 6th generation (×1): not an answer: A console generation label, not a named console.
+- 7th generation (×1): not an answer: A console generation label, not a named console.
+- 8-bit (×1): not an answer: A computing class term, not a named console.
+- 8th generation (×1): not an answer: A console generation label, not a named console.
+- 9th generation (×1): not an answer: A console generation label, not a named console.
+- AQUAPLUS (×1): not an answer: A Japanese game developer, not a console.
+- Action-adventure (×1): not an answer: A game genre, not a console.
+- BSS 01 (×1): **to the Inbox** (judge unsure) as BSS 01 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- Computer-on-module (×1): not an answer: This is a generic hardware category, not a named console.
+- DS 3DS (×1): not an answer: This combines two separate Nintendo consoles into one answer.
+- Geolocation-based (×1): not an answer: This is a description, not a console name.
+- HK 1350 (×1): **to the Inbox** (judge unsure) as HK 1350 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- JV 1002 (×1): **to the Inbox** (judge unsure) as JV 1002 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- Microelectronics (×1): not an answer: This is a field of engineering, not a console.
+- NEC PC-FX (×1): **to the Inbox** as NEC PC-FX (race): A real 1994 Japanese home console by NEC, though fairly obscure.
+- NES SNES (×1): not an answer: This combines two separate Nintendo consoles into one answer.
+- OC 5000 (×1): **to the Inbox** (judge unsure) as OC 5000 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- OC 6000 (×1): **to the Inbox** (judge unsure) as OC 6000 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- RG35XXSP (×1): the model's name 'Anbernic RG35XX SP' is **in the Inbox only: still rejected in play**: A real handheld retro-gaming console by Anbernic, though very rare among players.
+- SD 90 (×1): **to the Inbox** (judge unsure) as SD 90 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- TELE-SET GTV 881 (×1): **to the Inbox** (judge unsure) as TELE-SET GTV 881 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- TVG 200 (×1): **to the Inbox** (judge unsure) as TVG 200 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- TVG 209 (×1): **to the Inbox** (judge unsure) as TVG 209 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- TVG-3600 1/MKII/MKIII (×1): **to the Inbox** (judge unsure) as TVG-3600 1/MKII/MKIII (heisenbug): I do not recognise this as a named console, so it goes to review.
+- Teleball-Cassetten-System (×1): **to the Inbox** (judge unsure) as Teleball-Cassetten-System (heisenbug): I believe this may be an old German console, but I cannot confirm it, so it goes to review.
+- VC 4000 (×1): the model's name 'Interton VC 4000' is already in the bank: A real 1978 German home console by Interton, rare among players.
+- W TV 4 (×1): **to the Inbox** (judge unsure) as W TV 4 (heisenbug): I do not recognise this as a named console, so it goes to review.
+- accessibility (×1): not an answer: This is a general concept, not a console.
+- adding citations to reliable sources (×1): not an answer: This is an editing task, not a console.
+- address the correct blocks of memory (×1): not an answer: This is a programming phrase, not a console.
+- analog sticks (×1): not an answer: This is a controller component, not a console.
+- arcade game (×1): not an answer: Arcade boards are excluded, and this is a game, not a console.
+- arcade video game (×1): not an answer: A genre of machine; arcade boards are explicitly excluded.
+- augmented reality (×1): not an answer: A display technology concept, not a console.
+- autostereoscopic (×1): not an answer: A type of 3D display technology, not a console.
+- backward compatibility (×1): not an answer: A design concept, not a console.
+- bandwidth (×1): not an answer: A general technical quantity, not a console.
+- bitmapped graphics (×1): not an answer: A graphics technique, not a console.
+- bits (×1): not an answer: A unit of data, not a console.
+- blue ocean strategy (×1): not an answer: A business strategy concept, not a console.
+- blue ocean" strategy (×1): not an answer: A typo of the same business strategy concept, not a console.
+- books (×1): not an answer: Printed media, not a console.
+- by region (×1): not an answer: A phrase about regional distribution, not a console.
+- cathode ray (×1): not an answer: A display component (CRT) principle, not a console.
+- citation needed (×1): not an answer: Wikipedia page text, not a console.
+- classes (×1): not an answer: A programming construct, not a console.
+- clock speed or frequency (×1): not an answer: A hardware performance metric, not a console.
+- cloud gaming (×1): not an answer: A streaming service model, not a console.
+- commercial home (×1): not an answer: An incomplete phrase that names no console.
+- console exclusivity (×1): not an answer: A marketing concept, not a console.
+- contract manufacturers (×1): not an answer: A business role in hardware production, not a console.
+- control knob (×1): not an answer: A generic hardware control part, not a console.
+- convective heat transfer (×1): not an answer: A thermodynamics concept, not a console.
+- convergence (×1): not an answer: A general concept, not a console.
+- cooling fans (×1): not an answer: A hardware component, not a console.
+- cooling fins (×1): not an answer: A hardware component, not a console.
+- coprocessors (×1): not an answer: A hardware component class, not a console.
+- copyrights (×1): not an answer: A legal concept, not a console.
+- crank (×1): not an answer: A mechanical lever or a drug slang term, not a console.
+- credit card (×1): not an answer: A payment card, not a console.
+- cross-platform play (×1): not an answer: A multiplayer feature, not a console.
+- crowdfunding (×1): not an answer: A funding method, not a console.
+- data missing (×1): not an answer: Not a console; it is a phrase, not a name.
+- dedicated consoles (×1): not an answer: A generic category of consoles, not a named instance.
+- dies (×1): not an answer: A verb, not a console.
+- digital (×1): not an answer: An adjective, not a console.
+- digital distribution (×1): not an answer: A distribution method, not a console.
+- digital download (×1): not an answer: A distribution method, not a console.
+- digital downloads (×1): not an answer: A distribution method, not a console.
+- diode–transistor logic (×1): not an answer: A logic circuit family, not a console.
+- diode–transistor logic , (×1): not an answer: A logic circuit family with a stray comma, not a console.
+- docking station (×1): not an answer: A peripheral accessory, which the rules exclude.
+- dynamic list (×1): not an answer: A data structure, not a console.
+- e-book (×1): not an answer: An electronic reading device or book format, not a video game console.
+- e-health (×1): not an answer: A healthcare field, not a console.
+- editing the page (×1): not an answer: A web action, not a console.
+- electronic device (×1): not an answer: A generic category, not a console.
+- electronics manufacturing services (×1): not an answer: A manufacturing industry, not a console.
+- emulation (×1): not an answer: A technique for running software, not a console.
+- erasable programmable read-only memory (×1): not an answer: A memory chip type, not a console.
+- eroge (×1): not an answer: A genre of adult games, not a console.
+- famiclone (×1): not an answer: A generic term for NES-clone consoles, not a single named console.
+- firmware (×1): not an answer: Software embedded in hardware, a kind of thing rather than a named console.
+- first generation (×1): not an answer: A console-generation category, not a named console.
+- first generation of video game consoles (×1): not an answer: Describes a historical period of consoles, not a named console.
+- first-mover advantage (×1): not an answer: A business strategy concept, not a console.
+- flash memory (×1): not an answer: A storage technology, not a console.
+- floating-point (×1): not an answer: A number representation concept, not a console.
+- floating-point operations per second (×1): not an answer: A performance metric, not a console.
+- floppy disks (×1): not an answer: A storage medium, not a console.
+- fourth generation (×1): not an answer: A console-generation category, not a named console.
+- frame rates (×1): not an answer: A display performance measure, not a console.
+- franchises (×1): not an answer: A business term for game series, not a console.
+- frequency (×1): not an answer: A general physical or technical quantity, not a console.
+- full-motion video (×1): not an answer: A video playback technique, not a console.
+- game cartridge (×1): not an answer: A media format and accessory, which the prompt excludes.
+- game cartridge or game card (×1): not an answer: Media formats joined by 'or', not a console.
+- game cartridges (×1): not an answer: A plural media format, not a console.
+- game controller (×1): not an answer: A peripheral accessory, which the prompt excludes.
+- games (×1): not an answer: A generic term for software, not a console.
+- generations (×1): not an answer: A generic term for console eras, not a named console.
+- global memory and component shortage (×1): not an answer: A supply-chain event, not a console.
+- hack (×1): not an answer: A modification or technique, not a console.
+- handheld consoles (×1): not an answer: A generic category plural, not a named console.
+- handheld electronic games (×1): not an answer: A product category, not a named console.
+- handheld game console (×1): not an answer: A generic category, not a named console.
+- handheld game consoles (×1): not an answer: A generic category plural, not a named console.
+- hard disk drives (×1): not an answer: A storage component, not a video game console.
+- hertz (×1): not an answer: A unit of frequency, not a console.
+- high-end personal computers (×1): not an answer: A category of PCs, which are out of scope, not a named console.
+- highest-grossing (×1): not an answer: An adjective, not a console.
+- home computer (×1): not an answer: A general class of computer, not a named video game console.
+- home consoles (×1): not an answer: A plural category, not a single named console.
+- homebrew (×1): not an answer: Refers to unofficial software or hardware development, not a console.
+- improve this article (×1): not an answer: Wikipedia page text, not a console.
+- in-game streaming (×1): not an answer: A feature, not a console.
+- indie game development (×1): not an answer: An activity, not a console.
+- input/output (×1): not an answer: A general computing concept, not a console.
+- instruction set architecture (×1): not an answer: A processor design concept, not a console.
+- integrated circuit (×1): not an answer: A chip component, not a console.
+- joystick (×1): not an answer: A controller accessory, not a console.
+- jumpers (×1): not an answer: Small hardware connectors, not a console.
+- keyboard (×1): not an answer: An input accessory, not a console.
+- killer app (×1): not an answer: A term for a must-have software title, not a console.
+- light gun (×1): not an answer: A controller accessory, not a console.
+- light guns (×1): not an answer: Plural controller accessories, not a console.
+- light-emitting diode (×1): not an answer: An electronic component, not a console.
+- light-emitting diodes (×1): not an answer: Plural electronic components, not a console.
+- liquid-crystal display (×1): not an answer: A display technology, not a console.
+- liquid-crystal displays (×1): not an answer: Plural display technology, not a console.
+- lockout system (×1): not an answer: A generic anti-piracy mechanism, not a named console.
+- long tails (×1): not an answer: A statistical distribution concept, not a console.
+- machine code (×1): not an answer: A low-level instruction format, not a console.
+- magnetic storage (×1): not an answer: A storage technology category, not a console.
+- mainframe computers (×1): not an answer: A class of large computers, not a video game console.
+- manufacturer's suggested retail price (×1): not an answer: A pricing term, not a console.
+- market crash (×1): not an answer: An economic event, not a console.
+- mascot (×1): not an answer: A character or figure, not a console.
+- mascot characters (×1): not an answer: Game characters, not a console.
+- media players (×1): not an answer: A generic device category, not a named video game console.
+- memory cards (×1): not an answer: A storage accessory, which the prompt excludes.
+- microconsole (×1): not an answer: A generic term for small consoles, not a named instance.
+- mixed reality (×1): not an answer: A technology concept, not a console.
+- mobile gaming (×1): not an answer: An activity or market, not a console.
+- mobile phone (×1): not an answer: A phone, not a dedicated video game console.
+- modem (×1): not an answer: A networking device, not a console.
+- monochrome (×1): not an answer: A display property, not a console name.
+- more citations (×1): not an answer: Page text, not a console.
+- motion controllers (×1): not an answer: A controller accessory category, which the prompt excludes.
+- motion controls (×1): not an answer: A input method concept, not a console.
+- motion sensing (×1): not an answer: A sensing technology, not a console.
+- mouse (×1): not an answer: A computer input accessory, not a console.
+- multiple processing cores (×1): not an answer: A hardware design concept, not a console.
+- multithreading (×1): not an answer: A programming concept, not a console.
+- musical instrument controllers (×1): not an answer: A controller accessory category, which the prompt excludes.
+- nanometers (×1): not an answer: A unit of length, not a console.
+- network effects (×1): not an answer: An economic concept, not a console.
+- news (×1): not an answer: A word for news reporting, not a video game console.
+- newspapers (×1): not an answer: Printed news publications, not a video game console.
+- oligopoly (×1): not an answer: An economic market structure, not a video game console.
+- open source (×1): not an answer: A software licensing and development model, not a console.
+- open source hardware (×1): not an answer: A design philosophy for hardware, not a named console.
+- open-source software (×1): not an answer: A category of software, not a video game console.
+- optical discs (×1): not an answer: A storage medium category, not a video game console.
+- optical media (×1): not an answer: A storage medium category, not a video game console.
+- optoelectronic (×1): not an answer: An adjective for electronics using light, not a console.
+- outputs (×1): not an answer: A generic term for signal or data outputs, not a console.
+- pack-in game (×1): not an answer: A game bundled with hardware, not a console.
+- paddle (×1): not an answer: A controller accessory, which the prompt excludes as not a console.
+- parallel computing (×1): not an answer: A computing technique, not a video game console.
+- piracy (×1): not an answer: Unauthorized copying of software, not a console.
+- planned obsolescence (×1): not an answer: A product design strategy, not a console.
+- preservation (×1): not an answer: A general concept about keeping media or software, not a console.
+- printed circuit board (×1): not an answer: A generic electronic component, not a video game console.
+- printed circuit boards (×1): not an answer: A generic electronic component, not a video game console.
+- process node (×1): not an answer: A semiconductor manufacturing term, not a console.
+- processor word size (×1): not an answer: A processor specification, not a video game console.
+- processors (×1): not an answer: A generic hardware component, not a console.
+- product lifetime (×1): not an answer: A general product concept, not a console.
+- programming languages (×1): not an answer: A category of software languages, not a console.
+- proprietary formats (×1): not an answer: A category of file or media formats, not a console.
+- quantify (×1): not an answer: A verb meaning to measure, not a console.
+- racing games (×1): not an answer: A genre of game, not a console.
+- racing wheels (×1): not an answer: A peripheral accessory, which is excluded.
+- ray tracing (×1): not an answer: A rendering technique, not a console.
+- razor and blades model (×1): not an answer: A business model, not a console.
+- razor-and-blades model (×1): not an answer: A business model, not a console.
+- razorblade model (×1): not an answer: A business model, not a console.
+- read-only memory (×1): not an answer: A hardware component, not a console.
+- refresh rates (×1): not an answer: A display property, not a console.
+- reliable sources (×1): not an answer: A general concept, not a console.
+- removed (×1): not an answer: Not a console name.
+- rendering (×1): not an answer: A graphics process, not a console.
+- retro games (×1): not an answer: A category of games, not a console.
+- rhythm games (×1): not an answer: A genre of game, not a console.
+- role-playing games (×1): not an answer: A genre of game, not a console.
+- royalty (×1): not an answer: Not a console name.
+- scheduler (×1): not an answer: An OS component, not a console.
+- scholar (×1): not an answer: Not a console name.
+- second generation (×1): not an answer: A console generation label, not a specific console.
+- second screen (×1): not an answer: A companion-display concept, not a console.
+- semiconductor device fabrication (×1): not an answer: A manufacturing process, not a console.
+- seventh generation (×1): not an answer: A console generation label, not a specific console.
+- shooting games (×1): not an answer: A genre of game, not a console.
+- sim racing wheel (×1): not an answer: A peripheral accessory, which is excluded.
+- smart card (×1): not an answer: A secure card technology, not a console.
+- smartphones (×1): not an answer: A phone category, not a dedicated game console.
+- software development kits (×1): not an answer: A development toolset, not a named console.
+- software portability (×1): not an answer: A software property concept, not a console.
+- solid-state drives (×1): not an answer: A storage device type, not a console.
+- soundtracks (×1): not an answer: Music accompanying games, not a console.
+- sprites (×1): not an answer: A graphics object concept, not a console.
+- stock keeping unit (×1): not an answer: A retail inventory identifier, not a console.
+- subnotebook (×1): not an answer: A laptop size category, not a console.
+- system on a chip (×1): not an answer: A chip design concept, not a console.
+- table tennis (×1): not an answer: A sport, not a console.
+- tablet computers (×1): not an answer: A device category, not a named console.
+- tape drives (×1): not an answer: A storage device type, not a console.
+- television (×1): not an answer: A display device category, not a console.
+- test markets (×1): not an answer: A marketing concept, not a console.
+- the game of the same name (×1): not an answer: A phrase referring back to the prompt, not a console.
+- the original (×1): not an answer: A vague phrase, not a named console.
+- thermal dissipation (×1): not an answer: A heat-transfer concept, not a console.
+- through to consumers (×1): not an answer: A distribution phrase, not a console.
+- tiles (×1): not an answer: A graphics unit concept, not a console.
+- touchscreen (×1): not an answer: An input display technology, not a console.
+- transistors (×1): not an answer: A electronic component, not a console.
+- transistor–transistor logic (×1): not an answer: A logic circuit family, not a console.
+- value chain (×1): not an answer: A business concept, not a console.
+- value-added services (×1): not an answer: A business offering type, not a console.
+- vector displays (×1): not an answer: A display technology, not a console (though Vectrex used one).
+- video game (×1): not an answer: A generic term for games, not a specific console.
+- video game clone (×1): not an answer: A generic category of cloned games, not a named console.
+- video game consoles (×1): not an answer: A plural generic term, not a named console.
+- video game crash of 1983 (×1): not an answer: A historical market event, not a console.
+- video game development (×1): not an answer: An activity, not a console.
+- video game mascot (×1): not an answer: A character concept, not a console.
+- video games (×1): not an answer: A generic term for the medium, not a console.
+- video signal (×1): not an answer: An electronic signal type, not a console.
+- video sports (×1): **to the Inbox** (judge unsure) as video sports (heisenbug): Unrecognised name; it may be an obscure Tele-Games or Sears product or a game title, so it needs review.
+- video-sports 124 (×1): not an answer: Garbled text with no recognisable console name.
+- virtual reality (×1): not an answer: A technology category, not a console.
+- visual novels (×1): not an answer: A game genre, not a console.
+- watch (×1): not an answer: A wearable timepiece, not a console.
+- webcams (×1): not an answer: Peripheral cameras, not consoles.
+- word (×1): not an answer: A unit of data or a word-processing program, not a console.
+- word length (×1): not an answer: A computing concept, not a console.
+- word size (×1): not an answer: A computing concept, not a console.
+- word sizes (×1): not an answer: A plural computing concept, not a console.
+- x86 (×1): not an answer: A CPU architecture, not a console.

@@ -1,0 +1,173 @@
+# Missed-guess triage: language-feature.md (2026-12-06)
+
+## language-feature · Name a programming language feature
+
+- Access modifiers (×1): **to the Inbox** as Access modifiers (npe): Visibility keywords like public and private are a standard feature described in Java and C++ language specifications.
+- Advice (×1): **to the Inbox** as Advice (race): Advice is the AOP construct that runs code at join points, defined in the AspectJ language manual.
+- Append (×1): not an answer: Append is a library operation or file mode, not a named language feature.
+- Arithmetic shift (×1): **to the Inbox** as Arithmetic shift (leak): Sign-preserving shift operators are a documented capability in C and Java language specifications.
+- Assembly (×1): not an answer: Assembly is a family of low-level languages, not a feature of a programming language.
+- Assignment (×1): **to the Inbox** as Assignment (npe): Assignment is a core named construct described in every language specification.
+- Autoload (×1): **to the Inbox** as Autoload (leak): Autoloading of classes or functions is a named feature in the PHP and Perl manuals.
+- Block (×1): **to the Inbox** as Block (npe): Blocks are a named construct for grouping statements and scope, documented in language manuals such as Ruby's.
+- Boolean function (×1): not an answer: A generic description of a kind of function, not a named language feature.
+- Boxing (×1): **to the Inbox** as Boxing (leak): Boxing and unboxing conversions are defined in the Java Language Specification.
+- Branch (×1): not an answer: Branch is a generic control-flow term, not a specifically named language feature.
+- Branch table (×1): not an answer: A jump table is a compiler implementation technique, not a named language feature.
+- Bridging (×1): not an answer: Not a named feature; the Java term is bridge methods, and this wording is too vague to match.
+- Carbon (×1): not an answer: Carbon is the name of a programming language, not a feature of one.
+- Class (×1): **to the Inbox** as Class (npe): Classes are a named construct in object-oriented language manuals and specifications.
+- Classic REXX (×1): not an answer: Classic REXX is a language dialect, not a feature of a language.
+- Colon (×1): not an answer: Colon is a punctuation character, not a language feature.
+- Common Lisp (×1): not an answer: Common Lisp is a programming language, not a feature of one.
+- Conditional constructs (×1): not an answer: A generic category of control flow, not a specifically named feature.
+- Constant (×1): **to the Inbox** as Constant (npe): Constant declarations are a named construct in most language manuals, such as const in C and C++.
+- Constructor (×1): **to the Inbox** as Constructor (npe): Constructors are a named object-initialization feature in Java, C++, and similar language specifications.
+- Continuation (×1): **to the Inbox** as Continuations (leak): First-class continuations are a named control feature in the Scheme reports and research papers.
+- Continuations (×1): already added to the Inbox earlier in this run: First-class continuations are a named control feature in the Scheme reports and research papers.
+- Continue (×1): **to the Inbox** as Continue statement (npe): The continue statement is a named loop-control construct in C, Java, and many other language manuals.
+- Continue statement (×1): already added to the Inbox earlier in this run: The continue statement is a named loop-control construct in C, Java, and many other language manuals.
+- Control flow (×1): **to the Inbox** as Control flow (off-by-one): A core language capability covered in every language manual, though it is broad rather than a single construct.
+- Control table (×1): not an answer: A parser-generator data structure, not a programming language feature.
+- Critical section (×1): not an answer: A concurrency concept from OS theory rather than a named language construct.
+- Dead store (×1): not an answer: A compiler analysis term for an unused assignment, not a language feature.
+- Declaration (×1): **to the Inbox** as Declaration (npe): A named syntactic construct defined in language specifications such as the C standard.
+- Delimited continuation (×1): **to the Inbox** as Delimited continuation (heisenbug): A control capability in Scheme and Racket (shift/reset) described in research papers.
+- Delimiter (×1): not an answer: A generic punctuation or syntax role, not a named language feature.
+- Docstring (×1): **to the Inbox** as Docstring (npe): A named Python feature defined in the language reference and PEP 257.
+- ECMAScript standard (×1): not an answer: The specification document itself, not a feature the language provides.
+- Engine (×1): not an answer: A runtime implementation, not a language feature.
+- Entry point (×1): not an answer: A general program-start concept rather than a named language construct.
+- Eval (×1): **to the Inbox** as eval (npe): A named built-in construct in JavaScript, Python, and Lisp that evaluates code at runtime.
+- Event loop (×1): not an answer: A runtime pattern implemented by libraries and engines, not a language construct.
+- Exception safety (×1): not an answer: A design guarantee discussed in C++ literature, not a construct or capability.
+- Execution method (×1): not an answer: Too vague to name a specific language feature.
+- Expression (×1): **to the Inbox** as Expression (npe): A named syntactic category defined in language specifications.
+- Factory (×1): not an answer: A design pattern, not a programming language feature.
+- Fexpr (×1): **to the Inbox** as fexpr (heisenbug): A Lisp-family operative construct studied in Kent Pitman's and later research papers.
+- Fiber (×1): **to the Inbox** as Fiber (leak): A named lightweight-concurrency construct in Ruby's core library documentation.
+- First-class citizen (×1): not an answer: A descriptive property label rather than a named construct or capability.
+- Fixed-point combinator (×1): **to the Inbox** as Fixed-point combinator (heisenbug): A named lambda-calculus construct, such as the Y combinator, described in research literature.
+- Flow-sensitive typing (×1): **to the Inbox** as Flow-sensitive typing (race): A named type-system capability in TypeScript, Flow, and research papers.
+- Fold (×1): **to the Inbox** as fold (npe): A named higher-order function in Haskell, Scheme, and many other language libraries.
+- Format (×1): not an answer: Too generic to name a specific language feature.
+- Forward declaration (×1): **to the Inbox** as Forward declaration (leak): A named C and C++ construct defined in the language standards.
+- Function (×1): **to the Inbox** as Function (off-by-one): Functions are a named core construct defined in every major language's manual or specification.
+- Functional programming (×1): not an answer: It is a programming paradigm, not a named construct or capability of a specific language.
+- Garbage collection/No (×1): the model's name 'Garbage collection' is already in the bank: Garbage collection is a named runtime capability of many languages; the trailing "/No" is not part of the name.
+- Garbage collection/Yes (×1): the model's name 'Garbage collection' is already in the bank: Garbage collection is a named runtime capability of many languages; the trailing "/Yes" is not part of the name.
+- Graceful exit (×1): not an answer: It describes a program behaviour, not a named language construct or capability.
+- Hardware register (×1): not an answer: It is a hardware concept, not a programming language feature.
+- Haskell 2010 Report (×1): not an answer: It is a language specification document, not a feature of the language.
+- Haskell 98 Report (×1): not an answer: It is a language specification document, not a feature of the language.
+- Higher-order function (×1): **to the Inbox** as Higher-order function (npe): Higher-order functions are a named language capability described in Haskell, ML and Lisp literature and specifications.
+- Hooking (×1): not an answer: It is a runtime or OS interception technique rather than a named construct of a language.
+- Identifier (×1): **to the Inbox** as Identifier (leak): Identifiers are a named lexical construct defined in language specifications such as the C and Java specs.
+- Imperative programming (×1): not an answer: It is a programming paradigm, not a named construct or capability of a language.
+- Include directive (×1): **to the Inbox** as Include directive (npe): The #include directive is a named preprocessor construct defined in the C and C++ standards.
+- Index register (×1): not an answer: It is a CPU hardware component, not a programming language feature.
+- Indirect branch (×1): not an answer: It is a machine-level control-flow instruction, not a language feature.
+- Indirection (×1): not an answer: It is a general concept rather than a specifically named language construct.
+- Infinite loop (×1): not an answer: It describes a program behaviour that loops can produce, not a named language construct.
+- Initialization (×1): not an answer: It is a generic concept rather than a specifically named language feature.
+- Inline expansion (×1): not an answer: It is a compiler optimisation technique, not a named language construct.
+- Inner loop (×1): not an answer: It is a general description of nested loops, not a named language feature.
+- Instance (×1): not an answer: It is a general object-oriented concept rather than a named construct in a specific language manual.
+- J operator (×1): not an answer: It is too vague to identify a specific named language capability.
+- Java SE Specifications (×1): not an answer: It is a specification document, not a feature of the language.
+- Join point (×1): **to the Inbox** as Join point (heisenbug): Join points are a named construct of aspect-oriented languages such as AspectJ, described in its manual and research papers.
+- Keyword (×1): **to the Inbox** as Keyword (leak): Reserved keywords are a named lexical construct defined in language specifications such as the C and Java specs.
+- L-value (×1): **to the Inbox** as lvalue (npe): A named expression category defined in the C and C++ language standards.
+- Label (×1): **to the Inbox** as Label (npe): Labeled statements, used with goto and labeled break/continue, are a named construct in C, Java, and others.
+- Lambda calculus (×1): not an answer: It is a formal model of computation underlying languages, not a named feature of a language.
+- Lambda lifting (×1): not an answer: It is a compiler transformation technique, not a feature of a programming language.
+- Language construct (×1): not an answer: It is a generic phrase, not a named instance of a language feature.
+- Lazy initialization (×1): not an answer: It is a general design pattern rather than a named language feature.
+- Left recursion (×1): not an answer: It is a grammar property, not a language feature.
+- Linked Data (×1): not an answer: It is a web data standard, not a programming language feature.
+- Literal (×1): **to the Inbox** as Literal (npe): Integer, string, and other literals are named constructs in language specifications.
+- Lock (×1): not an answer: It is a generic synchronization concept, usually provided by libraries rather than defined as a language feature.
+- Loop (×1): **to the Inbox** as Loop (off-by-one): Loop statements are a core named construct in every major language manual.
+- Loop invariant (×1): **to the Inbox** as Loop invariant (race): Eiffel's loop construct has a named invariant clause, and JML and Dafny have loop invariant annotations.
+- Loop variant (×1): **to the Inbox** as Loop variant (heisenbug): Eiffel's loop construct has a named variant clause for termination measures.
+- Loop-and-a-half (×1): not an answer: It is a control-flow idiom, not a named language construct.
+- Map (×1): **to the Inbox** as Map (npe): Map is a named higher-order function and built-in collection type, such as Python's map and Go's map type.
+- Metatable (×1): **to the Inbox** as Metatable (race): Metatables are a named feature documented in the Lua reference manual.
+- Mixin (×1): **to the Inbox** as Mixin (leak): Mixins are a named capability in Ruby, Scala traits, and CLOS, discussed in the research literature.
+- Monitor (×1): **to the Inbox** as Monitor (leak): Monitors are a named synchronization construct in Concurrent Pascal, Mesa, and Java, introduced in Hoare's 1974 paper.
+- Newline (×1): not an answer: It is a character, not a named language construct or capability.
+- Object Pascal (×1): not an answer: It is a programming language itself, not a feature of one.
+- Operator (×1): **to the Inbox** as Operator (npe): Operators are a named construct in language specifications, including overloadable operators in C++ and Kotlin.
+- Operators (×1): **to the Inbox** as Operators (npe): Operators are a named construct in language specifications, including overloadable operators in C++ and Kotlin.
+- Option type (×1): **to the Inbox** as Option type (leak): Option types are a named type feature in Rust, OCaml, and Haskell's Maybe, documented in their manuals.
+- Parameter Passing (×1): **to the Inbox** as Parameter passing (npe): Parameter passing modes such as call by value and call by reference are named capabilities in language specifications.
+- Parameter passing (×1): already added to the Inbox earlier in this run: Parameter passing modes such as call by value and call by reference are named capabilities in language specifications.
+- Parameterized macro (×1): **to the Inbox** as Parameterized macro (npe): Macros with parameters are a named preprocessor feature in C and similar language manuals.
+- Phantom reference (×1): not an answer: PhantomReference is a Java standard-library class, not a language construct.
+- Plain English (×1): not an answer: It names a programming language, not a feature of one.
+- Português Puro (×1): not an answer: It is a Portuguese-keyword programming language, not a feature.
+- Postcondition (×1): **to the Inbox** as Postcondition (leak): Postconditions are a named design-by-contract construct (Eiffel's ensure clause).
+- Precondition (×1): **to the Inbox** as Precondition (leak): Preconditions are a named design-by-contract construct (Eiffel's require clause).
+- Predeclared (×1): **to the Inbox** as Predeclared identifier (race): The Go specification has a named section on predeclared identifiers.
+- Program counter (×1): not an answer: It is a processor register concept, not a language feature.
+- Program status word (×1): not an answer: It is a processor status register, not a language feature.
+- Program structure tree (×1): not an answer: It is a compiler or tool data structure, not a named language feature.
+- Programming constructs (×1): not an answer: It is a generic category, not a specific named construct.
+- Programming paradigm (×1): not an answer: It is a style-of-programming concept, not a language feature.
+- Programming style (×1): not an answer: It is a coding-practice concept, not a language feature.
+- Property (×1): **to the Inbox** as Property (npe): Properties are a named construct in C#, Kotlin, and Eiffel language specifications.
+- R-value (×1): **to the Inbox** as rvalue (leak): Rvalues are a named value category defined in the C++ standard.
+- Range (×1): **to the Inbox** as Range (npe): Range types and expressions are named constructs in Ada, Pascal, Python, and Rust manuals.
+- Recursion (×1): **to the Inbox** as Recursion (off-by-one): Recursive function calls are a named capability documented in every major language manual.
+- Reference (×1): **to the Inbox** as Reference (npe): References are a named construct in C++ (lvalue references) and Java.
+- Reflective programming (×1): the model's name 'Reflection' is already in the bank: Reflection is a named language capability, documented in Java and .NET references.
+- Regular expression (×1): **to the Inbox** as Regular expression (npe): Regular expressions are a named capability in the Perl and JavaScript language specifications.
+- Repeat loop (×1): **to the Inbox** as Repeat loop (leak): The repeat-until loop is a named control construct in the Pascal manual.
+- Report Preface (×1): not an answer: It is not a recognised language feature.
+- Resource management (×1): not an answer: It is a general concept, not a named language construct.
+- Rosetta Code (×1): not an answer: It is a programming-examples website, not a language feature.
+- Scope (×1): **to the Inbox** as Scope (npe): Lexical scope is a named language feature described in language specifications.
+- Sea of nodes (×1): not an answer: A compiler intermediate representation technique, not a language construct.
+- Setcontext (×1): not an answer: A POSIX ucontext library call, not a language feature.
+- Setjmp.h (×1): **to the Inbox** as setjmp.h (race): The C standard library header providing setjmp/longjmp non-local jumps.
+- Signal (×1): **to the Inbox** as Signal (race): Signal handling is a named capability defined in the C standard's signal.h.
+- Specification pattern (×1): not an answer: A software design pattern, not a language feature.
+- Spinlock (×1): not an answer: A synchronization primitive, not a language construct.
+- Stack register (×1): not an answer: A hardware CPU register, not a language feature.
+- Standard ML (×1): not an answer: A programming language itself, not a feature of a language.
+- Statement (×1): **to the Inbox** as Statement (off-by-one): Statements are a named syntactic construct defined in every language specification.
+- Status register (×1): not an answer: A hardware CPU register, not a language feature.
+- Subroutines (×1): **to the Inbox** as Subroutine (npe): Subroutines are a named procedural construct described in language manuals such as Fortran's.
+- Symbol (×1): **to the Inbox** as Symbol (npe): Symbols are a named data type in Lisp and Ruby, documented in their language manuals.
+- Symbolic language (×1): not an answer: A generic term, not a specific named language feature.
+- Tacit programming (×1): **to the Inbox** as Tacit programming (heisenbug): Point-free style is a named programming capability described in APL and J literature.
+- Tombstone (×1): not an answer: A memory-management marker technique, not a named language construct.
+- Type aliasing (×1): **to the Inbox** as Type alias (npe): Type aliases (typedef, using) are a named construct in C and C++ specifications.
+- Type class (×1): **to the Inbox** as Type class (leak): Type classes are a named language feature of Haskell, described in its report.
+- Type compatibility (×1): **to the Inbox** as Type compatibility (heisenbug): Compatible types are a named rule defined in the C standard (6.2.7).
+- Type introspection (×1): **to the Inbox** as Type introspection (race): Runtime type inspection is a named capability in languages such as Java and Python.
+- Type safety (×1): not an answer: A general property or goal of a language, not a specific construct or capability.
+- Type strength (×1): not an answer: A classification of typing discipline, not a language feature.
+- Type variable (×1): **to the Inbox** as Type variable (race): Type variables are a named construct in the Standard ML and Haskell specifications.
+- Type variance (×1): **to the Inbox** as Type variance (race): Covariance and contravariance are named generic-typing features in the C# and Scala specifications.
+- Typed Racket (×1): not an answer: A language variant, not a feature of a language.
+- User exit (×1): not an answer: A system-level hook mechanism, not a programming language feature.
+- Value (×1): not an answer: Too generic to be a named language construct; it names a concept, not a specific feature in a manual.
+- Variable (×1): **to the Inbox** as Variable (off-by-one): Variables are a fundamental, named language construct described in every language manual.
+- Variable shadowing (×1): **to the Inbox** as Variable shadowing (npe): A named scoping behavior defined in language specifications such as C, Java, and Rust.
+- Variable-length array (×1): **to the Inbox** as Variable-length array (leak): A named feature introduced in the C99 standard and described in its specification.
+- Variadic function (×1): **to the Inbox** as Variadic function (npe): A named capability in C manuals and Python's *args, described in their documentation.
+- Visitor pattern (×1): not an answer: A design pattern from software engineering literature, not a language feature.
+- Visual Basic (×1): not an answer: A programming language itself, not a feature of a language.
+- Visual Basic .NET (×1): not an answer: A programming language itself, not a feature of a language.
+- WebAssembly (×1): not an answer: A binary instruction format and virtual machine, not a feature of a programming language.
+- Wild branch (×1): not an answer: Not a recognized named construct in any language manual or paper.
+- Windows PowerShell (×1): not an answer: A shell and scripting language product, not a feature of a language.
+- XML data binding (×1): not an answer: A technique for mapping XML to objects, not a named construct of a programming language.
+- Zahn's construct (×1): **to the Inbox** as Zahn's construct (heisenbug): A multi-exit control structure proposed by C. T. Zahn in a 1974 paper.
+- external tools (×1): not an answer: Not a named language construct; it describes tooling outside the language.
+- formerly Perl 6 (×1): not an answer: Refers to the language Raku, which is a language rather than a feature.
+- goal directed (×1): **to the Inbox** as Goal-directed evaluation (race): A named evaluation capability of the Icon language, described in its reference manual.
+- online syntax (×1): not an answer: Not a recognized named construct of any programming language.
+- string scanning (×1): **to the Inbox** as String scanning (race): A named capability of the Icon language, using the scanning operator on strings, described in its manual.
+- the manual (×1): not an answer: Refers to documentation in general, not a programming language feature.

@@ -1,0 +1,480 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## tech-flop · Name a tech product flop
+- 10:10 Games · ×1
+- 2nd Impact · ×1
+- 3Com · ×1
+- 3Com Audrey · ×1
+- 3D platformer · ×1
+- 3rd Strike · ×1
+- 7th Level · ×1
+- AC power outlet · ×1
+- APB · ×1
+- APIs · ×1
+- Activision · ×1
+- Adam Osborne · ×1
+- Adobe Flash · ×1
+- Advanced Micro Devices · ×1
+- Afro Samurai · ×1
+- Afro Samurai 2 · ×1
+- Alamogordo · ×1
+- AlphaDream · ×1
+- Amaterasu · ×1
+- Amazon · ×1
+- Amazon Game Studios · ×1
+- Amazon Prime · ×1
+- Amperex Technology · ×1
+- Anarchy Reigns · ×1
+- Andrew Wilson · ×1
+- Android · ×1
+- Anthem · ×1
+- Apex Legends · ×1
+- Apple · ×1
+- Apple Computer · ×1
+- Apple II · ×1
+- Apple III Plus · ×1
+- Apple Inc · ×1
+- Arc Raiders · ×1
+- Art Nouveau · ×1
+- Artifact · ×1
+- Atari · ×1
+- Atari Corporation · ×1
+- Atari had buried the unsold cartridges · ×1
+- Atsushi Inaba · ×1
+- Automobiles · ×1
+- Babylon's Fall · ×1
+- Baer · ×1
+- Bandai Namco · ×1
+- Banjo-Kazooie · ×1
+- Batman · ×1
+- Battlecruiser 3000AD · ×1
+- Battlefield 1942 · ×1
+- Battlefield 2 · ×1
+- Battlefield 6 · ×1
+- Bayonetta · ×1
+- Belo Corporation · ×1
+- Best Buy · ×1
+- Beyond Good & Evil · ×1
+- Beyond Good & Evil 2 · ×1
+- Big Huge Games · ×1
+- Bill Atkinson · ×1
+- BioShock · ×1
+- BioWare · ×1
+- Bloomberg News · ×1
+- Broderbund · ×1
+- Brütal Legend · ×1
+- Buck Rogers · ×1
+- Bungie · ×1
+- Byte · ×1
+- CEO · ×1
+- COVID-19 pandemic · ×1
+- CP System III · ×1
+- Call of Duty · ×1
+- Capcom · ×1
+- Chun-Li · ×1
+- Cinematronics · ×1
+- Clippy · ×1
+- Clover Studio · ×1
+- Coleco · ×1
+- Comic Sans · ×1
+- Command & Conquer · ×1
+- Commodore 64 · ×1
+- Commodore International · ×1
+- Commodore SX-64 · ×1
+- Complex · ×1
+- Conker · ×1
+- Conker's Bad Fur Day · ×1
+- Cortana · ×1
+- Crackdown · ×1
+- Creative Computing · ×1
+- Crystal Dynamics · ×1
+- Crytek UK · ×1
+- CueCat · ×1
+- Curt Schilling · ×1
+- Cyan Worlds · ×1
+- DC Universe · ×1
+- Daikatana · ×1
+- Danger · ×1
+- Danny Bilson · ×1
+- Dante · ×1
+- David Jones · ×1
+- David Pogue · ×1
+- Dell · ×1
+- Derek Smart · ×1
+- Destiny · ×1
+- Destiny 2 · ×1
+- Devil May Cry · ×1
+- Digital Illusions CE · ×1
+- Disney Interactive Studios · ×1
+- Dominion · ×1
+- Don Estridge · ×1
+- Donkey Kong · ×1
+- Donkey Kong 64 · ×1
+- Doom · ×1
+- DotEmu · ×1
+- Dota 2 · ×1
+- Double Fine · ×1
+- Double Fine Productions · ×1
+- Dragon Age · ×1
+- Dragon Ball FighterZ · ×1
+- EA Los Angeles · ×1
+- Electronic Arts · ×1
+- Elite Beat Agents · ×1
+- Epic Games · ×1
+- Epic Mickey · ×1
+- Epic Mickey 2 · ×1
+- Evo 2018 · ×1
+- Facts On File · ×1
+- Famitsu · ×1
+- Fantastic Four · ×1
+- Farhad Manjoo · ×1
+- Films 20th century · ×1
+- Final Fight · ×1
+- Five Nights at Freddy's · ×1
+- Focal Press · ×1
+- Forbes · ×1
+- Frank Miller · ×1
+- Frontier Developments · ×1
+- Frontlines · ×1
+- Frostbite Engine · ×1
+- Funko Fusion · ×1
+- G-Nome · ×1
+- Gabe Newell · ×1
+- Galaxy Note · ×1
+- Gamasutra · ×1
+- Game of Thrones · ×1
+- GameSpot · ×1
+- GameSpy · ×1
+- Gartner · ×1
+- Gartner Group · ×1
+- Geoff Keighley · ×1
+- Giant Bomb · ×1
+- Google · ×1
+- Grand Theft Auto · ×1
+- Grim Fandango · ×1
+- Guinness World Record · ×1
+- Guinness World Records Gamer's Edition · ×1
+- HPE Integrity Superdome · ×1
+- Half-Life · ×1
+- Half-Life 2 · ×1
+- Hardsuit Labs · ×1
+- Harebrained Schemes · ×1
+- Harry Potter · ×1
+- Hearthstone · ×1
+- Herzog Zwei · ×1
+- Hideki Kamiya · ×1
+- Highguard · ×1
+- Homefront · ×1
+- HotSync · ×1
+- Humble Bundle · ×1
+- I · ×1
+- IBM PC-compatible · ×1
+- IGN · ×1
+- Intel · ×1
+- Intel 8088 · ×1
+- Intel Atom · ×1
+- Internet appliance · ×1
+- Ion Storm · ×1
+- Irrational Games · ×1
+- Itanium · ×1
+- J Allard · ×1
+- J. C. Penney · ×1
+- Jack Black · ×1
+- Jack and the Beanstalk · ×1
+- Jack the Giantkiller · ×1
+- Japan · ×1
+- Jason Schreier · ×1
+- Jazz Jackrabbit 2 · ×1
+- Jazz Jackrabbit 3 · ×1
+- Jef Raskin · ×1
+- Joe Belfiore · ×1
+- John Couch · ×1
+- John Romero · ×1
+- John Sculley · ×1
+- Jony Ive · ×1
+- JooJoo · ×1
+- Jordan Mechner · ×1
+- Joseph Nocera · ×1
+- Jovan Hutton Pulitzer · ×1
+- Junction Point Studios · ×1
+- K2 Network · ×1
+- Kaos Studios · ×1
+- Keiichi Yano · ×1
+- Ken · ×1
+- Kickstarter · ×1
+- King of Meat · ×1
+- Kingdoms of Amalur · ×1
+- Kmart · ×1
+- Lemmy Kilmister · ×1
+- Leonsis · ×1
+- Limited Run Games · ×1
+- Linux · ×1
+- List of best-selling video games · ×1
+- List of commercial failures in computing · ×1
+- List of commercial failures in video game consoles · ×1
+- List of films considered the worst · ×1
+- List of television shows notable for negative reception · ×1
+- List of video games listed among the best · ×1
+- List of video games notable for negative reception · ×1
+- Lita Ford · ×1
+- Looking Glass Studios · ×1
+- Lotus 1-2-3 · ×1
+- Lotus Symphony · ×1
+- LucasArts · ×1
+- MHz · ×1
+- MIDI · ×1
+- Mac · ×1
+- Mac Mini · ×1
+- Mac OS X · ×1
+- Macintosh Portable · ×1
+- Macintosh XL · ×1
+- MadWorld · ×1
+- Magic · ×1
+- Majesco · ×1
+- Manhunt 2 · ×1
+- Marathon · ×1
+- Marathon trilogy · ×1
+- Mario · ×1
+- Mario & Luigi · ×1
+- Marvel · ×1
+- Marvel vs. Capcom · ×1
+- Marvel vs. Capcom 2 · ×1
+- Marvel's Avengers · ×1
+- Mass Effect 3 · ×1
+- Massachusetts · ×1
+- Mattel Aquarius · ×1
+- Maximum PC · ×1
+- Mega Man · ×1
+- Metacritic · ×1
+- Metal Gear Solid · ×1
+- Metro · ×1
+- Michael Arrington · ×1
+- Microsoft · ×1
+- Microsoft Excel · ×1
+- Microsoft Office · ×1
+- Microsoft Windows · ×1
+- Mitch Kapor · ×1
+- Moero! Nekketsu Rhythm Damashii Osu! Tatakae! Ouendan 2 · ×1
+- Mortal Kombat · ×1
+- Motorola 68000 · ×1
+- Motorola 68HC000 · ×1
+- MultiVersus · ×1
+- Music · ×1
+- Myst series · ×1
+- NPD Group · ×1
+- New York · ×1
+- Nier · ×1
+- Nintendo · ×1
+- Nintendo 3DS · ×1
+- Nintendo 64 · ×1
+- Nintendo Life · ×1
+- Nintendo Switch · ×1
+- No More Heroes · ×1
+- No Starch Press · ×1
+- Nokia · ×1
+- Nokia Lumia · ×1
+- Nokia Lumia 1020 · ×1
+- Nokia Lumia 520 · ×1
+- Nvidia Ion · ×1
+- Opteron · ×1
+- Origin Systems · ×1
+- Osborne 1 · ×1
+- Osborne Executive · ×1
+- Osborne effect · ×1
+- Osu! Tatakae! Ouendan · ×1
+- Overkill Software · ×1
+- Overkill's The Walking Dead · ×1
+- Ozzy Osbourne · ×1
+- PC · ×1
+- PC Magazine · ×1
+- PC World · ×1
+- PCjr · ×1
+- PCjr Magazine · ×1
+- PCjr World · ×1
+- PEEK and POKE · ×1
+- PS/2 port · ×1
+- PSN · ×1
+- Palm · ×1
+- Paradox Interactive · ×1
+- Pat Gelsinger · ×1
+- Payday · ×1
+- Payday 2 · ×1
+- Phoenix · ×1
+- PlatinumGames · ×1
+- PlayStation · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- PlayStation Network · ×1
+- Pocket PC · ×1
+- Polygon · ×1
+- Poqet · ×1
+- Ports · ×1
+- Power Mac G4 · ×1
+- Prince of Persia · ×1
+- Program Manager · ×1
+- Project MyWorld · ×1
+- Psychonauts · ×1
+- Psychonauts 2 · ×1
+- Public Investment Fund · ×1
+- Puyo Puyo · ×1
+- Puyo Puyo Chronicle · ×1
+- Puyo Puyo Tetris 2 · ×1
+- Puyo Puyo! 15th Anniversary · ×1
+- Puyo Puyo!! 20th Anniversary · ×1
+- Puyopuyo!! Quest · ×1
+- QR codes · ×1
+- RF output · ×1
+- RPG · ×1
+- Radar Scope · ×1
+- Rare · ×1
+- Realtime Worlds · ×1
+- Resident Evil · ×1
+- Respawn Entertainment · ×1
+- Rhode Island · ×1
+- Richard Garfield · ×1
+- Riven · ×1
+- Rob Halford · ×1
+- Rocksteady Studios · ×1
+- Rust · ×1
+- Ryu · ×1
+- Samsung · ×1
+- Samsung Galaxy Note 7 · ×1
+- Samsung SDI · ×1
+- Sanzaru Games · ×1
+- Sega · ×1
+- Shenmue · ×1
+- Shenmue II · ×1
+- Shigeru Miyamoto · ×1
+- Sierra Entertainment · ×1
+- Silicon Graphics · ×1
+- Sin City · ×1
+- Skybound Entertainment · ×1
+- Smoking Car Productions · ×1
+- Solaris · ×1
+- Sonic Boom · ×1
+- Sonic Runners · ×1
+- Sonic Team · ×1
+- Sonic the Hedgehog · ×1
+- Sony Interactive Entertainment · ×1
+- Square Enix · ×1
+- Starbreeze Studios · ×1
+- Start screen · ×1
+- Steam · ×1
+- Steam Spy · ×1
+- Stephen Manes · ×1
+- Steve Jobs · ×1
+- Steve Wozniak · ×1
+- Steven Spielberg · ×1
+- Street Fighter · ×1
+- Street Fighter Alpha · ×1
+- Street Fighter II · ×1
+- Street Fighter III · ×1
+- Street Fighter IV · ×1
+- Suicide Squad · ×1
+- Sun Microsystems · ×1
+- Sundance · ×1
+- Sunset · ×1
+- Super Street Fighter II Turbo · ×1
+- Swype · ×1
+- System Shock · ×1
+- System Shock 2 · ×1
+- T-Mobile Sidekick · ×1
+- THQ · ×1
+- THQ Nordic AB · ×1
+- Takashi Okazaki · ×1
+- Take-Two Interactive · ×1
+- Tale of Tales · ×1
+- TechRadar · ×1
+- Tekken · ×1
+- Television shows · ×1
+- Tencent · ×1
+- Texas Instruments · ×1
+- Texas Monthly · ×1
+- The Chinese Room · ×1
+- The Coca-Cola Company · ×1
+- The Daily Telegraph · ×1
+- The Dumbest 25 moments in gaming · ×1
+- The Dumbest 25 moments in gaming from GameSpy · ×1
+- The Game Awards 2024 · ×1
+- The Game Awards 2025 · ×1
+- The Guardian · ×1
+- The Lamplighters League · ×1
+- The Last Express · ×1
+- The Learning Company · ×1
+- The Legend of Zelda · ×1
+- The New York Times · ×1
+- The Path · ×1
+- The Silicon Valley 10 & 1 06.16.10 · ×1
+- The Verge · ×1
+- The Walking Dead · ×1
+- The Wall Street Journal · ×1
+- Thief · ×1
+- TiMi Studio Group · ×1
+- Tim Curry · ×1
+- Tim Schafer · ×1
+- Time · ×1
+- Tom Clancy's Splinter Cell · ×1
+- Trash · ×1
+- Trauma Studios · ×1
+- Trip Hawkins · ×1
+- Troika Games · ×1
+- Twitch · ×1
+- Ubisoft · ×1
+- Ultimate Marvel vs. Capcom 3 · ×1
+- Uncharted 2 · ×1
+- Universal Combat · ×1
+- Universal Pictures · ×1
+- Unreal Engine · ×1
+- Uru · ×1
+- Valve Corporation · ×1
+- Vampire · ×1
+- Verizon Wireless · ×1
+- Versus Evil · ×1
+- Video games · ×1
+- Video games commercial failures · ×1
+- Virtua Fighter · ×1
+- Vivendi Games · ×1
+- Vixen · ×1
+- Walt Mossberg · ×1
+- Warcraft · ×1
+- Warhammer Age of Sigmar · ×1
+- Warner Bros · ×1
+- Warner Bros. Discovery · ×1
+- Warner Bros. Games · ×1
+- White Wolf Publishing · ×1
+- Wii · ×1
+- Windows · ×1
+- Windows 3.x · ×1
+- Windows 8 · ×1
+- Windows 95 · ×1
+- Windows CE · ×1
+- Windows Mobile · ×1
+- Windows NT kernel · ×1
+- Windows XP · ×1
+- Wired · ×1
+- World of Darkness · ×1
+- World of Warcraft · ×1
+- X-Men · ×1
+- XIII · ×1
+- Xbox · ×1
+- Xbox 360 · ×1
+- Xbox One · ×1
+- Xbox Series X/S · ×1
+- Xerox Alto · ×1
+- Xerox PARC · ×1
+- Yellow Peril · ×1
+- Zilog Z80A · ×1
+- dynamic RAM · ×1
+- iNiS Corporation · ×1
+- iOS · ×1
+- iPad · ×1
+- iPhone · ×1
+- iPhone 6s · ×1
+- iPod · ×1
+- mAh · ×1
+- microSD · ×1
+- multi-core CPUs · ×1
+- with a 0% rating on Rotten Tomatoes · ×1
+- Ōkami · ×1
+- Ōkamiden · ×1

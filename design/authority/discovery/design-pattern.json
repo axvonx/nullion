@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Design_Patterns",
+   "why": "Wikipedia article on the Gang of Four book. It lists all 23 GoF patterns, grouped as creational, structural and behavioral."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Software_design_patterns",
+   "why": "Wikipedia category index with about 148 member pages, each a named software design pattern, so it is a broad list that can be harvested."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Software_design_pattern",
+   "why": "Main Wikipedia article. Its classification tables list creational, structural, behavioral and concurrency patterns, including GoF and later additions."
+  },
+  {
+   "url": "https://java-design-patterns.com/patterns/",
+   "why": "Maintained A-Z catalog from the java-design-patterns project. It covers GoF and many other published patterns, from Abstract Document onward, and each has its own page."
+  },
+  {
+   "url": "https://refactoring.guru/design-patterns/catalog",
+   "why": "Catalog page listing the 22 classic GoF patterns it covers (it leaves out Interpreter), grouped by creational, structural and behavioral."
+  },
+  {
+   "url": "https://martinfowler.com/eaaCatalog/",
+   "why": "Fowler's official catalog for Patterns of Enterprise Application Architecture. It lists about 40 published patterns, such as Unit of Work, Identity Map and Remote Facade."
+  }
+ ]
+}

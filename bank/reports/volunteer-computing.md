@@ -276,3 +276,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 1 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:03 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (12): Science United, yoyo@home, SubsetSum@home, MalariaControl.net, Climate@Home, POGS, Distributed Folding, Seventeen or Bust, Mersenne.ru, XPulsar@home, Progress Thru Processors, Smallpox Research Grid.
+- Folded into an existing answer as an alias (2): BOINC Manager -> BOINC, RC5-64 -> distributed.net.
+- Rejected to design/inbox-rejected/volunteer-computing.md: 0.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).

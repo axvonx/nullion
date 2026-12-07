@@ -238,11 +238,280 @@ Bit Flip:
 | search | pending |  |
 | report | pending |  |
 
+## tech-flop
+_Name a tech product flop_
+
+Works on my machine:
+- [ ] Virtual Boy
+- [ ] 32X
+- [ ] 3DO
+- [ ] Atari Jaguar
+- [ ] Nokia N-Gage
+- [ ] Microsoft Kin
+- [ ] Firefox OS
+- [ ] BlackBerry Passport
+- [ ] Google Wave
+- [ ] Path
+- [ ] Jelly
+- [ ] Digg
+- [ ] Yik Yak
+- [ ] Laserdisc
+- [ ] Digital Audio Tape
+- [ ] CD-i
+- [ ] MiniDisc
+- [ ] LaserDisc
+- [ ] HD DVD
+- [ ] Zune
+- [ ] Apple Pippin
+- [ ] Nexus Q
+- [ ] Google Allo
+- [ ] Orkut
+- [ ] other: 
+
+Bit Flip:
+- [ ] Casio Loopy
+- [ ] Action Max
+- [ ] XBAND
+- [ ] Zeebo
+- [ ] Super A'Can
+- [ ] Ogo
+- [ ] Nextbit Robin
+- [ ] IBM Simon
+- [ ] HP Veer
+- [ ] Nokia X
+- [ ] Peach
+- [ ] ZTE Open
+- [ ] Yahoo Go
+- [ ] Skype Qik
+- [ ] Flexplay
+- [ ] PXL2000
+- [ ] Elcaset
+- [ ] Highway Hi-Fi
+- [ ] DIVX
+- [ ] Apple Interactive Television Box
+- [ ] Chumby
+- [ ] EnTourage eDGe
+- [ ] Knol
+- [ ] Google Lively
+- [ ] Google Helpouts
+- [ ] Google Knol
+- [ ] Google PowerMeter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 38 |
+| harvest | done | 0 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 29 |
+| aliases | done | 22 |
+| recall | failed | 10 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Re-source report
+
+2026-12-06 23:51 UTC, scripts/bank/resource.py (pipeline v1, 89501fba). Everything added is `(auto)`: skim it, flagged lines first.
+
+- Answers: 153 -> 153 (0 added). Scope: existing.
+- Head recall (probe of 59): 43 -> 43 playable. Still missed (no source names them; add by hand if they belong): HP TouchPad, NeXT Computer, Microsoft Surface RT, Motorola ROKR E1, Ubuntu Touch, MeeGo, Nokia N9, Google Buzz, Microsoft Mixer, Apple Ping, Facebook Home, Yahoo Pipes, Lotus Jazz, Lotus Improv, Apple Cyberdog, Ashton-Tate Framework.
+- Precision on added answers: nothing added: no proposed source verified (the source-gap report lists what was proposed).
+- Sources added to the plan: none; scope Main sources written: Video storage, Home video game consoles, Audio storage.
+- Cost: 1 calls, 6,098 tokens in, 14,332 out; 61 s wall (memory 57s, sources 4s).
+
+### Added, by tier
+
+## tech-flop
+_Name a tech product flop_
+
+Works on my machine:
+- [ ] Virtual Boy
+- [ ] 32X
+- [ ] 3DO
+- [ ] Atari Jaguar
+- [ ] Nokia N-Gage
+- [ ] Microsoft Kin
+- [ ] Firefox OS
+- [ ] BlackBerry Passport
+- [ ] Google Wave
+- [ ] Path
+- [ ] Jelly
+- [ ] Digg
+- [ ] Yik Yak
+- [ ] Laserdisc
+- [ ] Digital Audio Tape
+- [ ] CD-i
+- [ ] MiniDisc
+- [ ] LaserDisc
+- [ ] HD DVD
+- [ ] Zune
+- [ ] Apple Pippin
+- [ ] Nexus Q
+- [ ] Google Allo
+- [ ] Orkut
+- [ ] other: 
+
+Bit Flip:
+- [ ] Casio Loopy
+- [ ] Action Max
+- [ ] XBAND
+- [ ] Zeebo
+- [ ] Super A'Can
+- [ ] Ogo
+- [ ] Nextbit Robin
+- [ ] IBM Simon
+- [ ] HP Veer
+- [ ] Nokia X
+- [ ] Peach
+- [ ] ZTE Open
+- [ ] Yahoo Go
+- [ ] Skype Qik
+- [ ] Flexplay
+- [ ] PXL2000
+- [ ] Elcaset
+- [ ] Highway Hi-Fi
+- [ ] DIVX
+- [ ] Apple Interactive Television Box
+- [ ] Chumby
+- [ ] EnTourage eDGe
+- [ ] Knol
+- [ ] Google Lively
+- [ ] Google Helpouts
+- [ ] Google Knol
+- [ ] Google PowerMeter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 38 |
+| harvest | done | 0 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 29 |
+| aliases | done | 22 |
+| recall | failed | 133 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## tech-flop
+_Name a tech product flop_
+
+Works on my machine:
+- [ ] Virtual Boy
+- [ ] 32X
+- [ ] 3DO
+- [ ] Atari Jaguar
+- [ ] Nokia N-Gage
+- [ ] Microsoft Kin
+- [ ] Firefox OS
+- [ ] BlackBerry Passport
+- [ ] Google Wave
+- [ ] Path
+- [ ] Jelly
+- [ ] Digg
+- [ ] Yik Yak
+- [ ] Laserdisc
+- [ ] Digital Audio Tape
+- [ ] CD-i
+- [ ] MiniDisc
+- [ ] LaserDisc
+- [ ] HD DVD
+- [ ] Zune
+- [ ] Apple Pippin
+- [ ] Nexus Q
+- [ ] Google Allo
+- [ ] Orkut
+- [ ] other: 
+
+Bit Flip:
+- [ ] Casio Loopy
+- [ ] Action Max
+- [ ] XBAND
+- [ ] Zeebo
+- [ ] Super A'Can
+- [ ] Ogo
+- [ ] Nextbit Robin
+- [ ] IBM Simon
+- [ ] HP Veer
+- [ ] Nokia X
+- [ ] Peach
+- [ ] ZTE Open
+- [ ] Yahoo Go
+- [ ] Skype Qik
+- [ ] Flexplay
+- [ ] PXL2000
+- [ ] Elcaset
+- [ ] Highway Hi-Fi
+- [ ] DIVX
+- [ ] Apple Interactive Television Box
+- [ ] Chumby
+- [ ] EnTourage eDGe
+- [ ] Knol
+- [ ] Google Lively
+- [ ] Google Helpouts
+- [ ] Google Knol
+- [ ] Google PowerMeter
+- [ ] other: 
+
+```
+
+### Stage timings
+
+| stage | status | seconds |
+|---|---|---|
+| plan | done | 38 |
+| harvest | done | 0 |
+| filter | done | 66 |
+| compare | done | 0 |
+| escalate | done | 31 |
+| merge | done | 29 |
+| aliases | done | 22 |
+| recall | failed | 30 |
+| links | pending |  |
+| precision | pending |  |
+| search | pending |  |
+| report | pending |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:22 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (41): HP TouchPad, Microsoft Surface RT, Power Mac G4 Cube, Gizmondo, Tapwave Zodiac, Coleco Adam, Apple III, Spotify Car Thing, IBM PCjr, Motorola ROKR E1, Samsung Bada, YotaPhone, Google Buzz, Apple Ping, Microsoft Mixer, Qwikster, Google Health, IBM TopView, Xerox Star, Apple OpenDoc, Sinclair C5, Lytro Illum, BlackBerry PlayBook, MeeGo, Essential Phone, OnLive, MobileMe, eWorld, Windows RT, Polavision, SuperDisk, Iomega Clik!, Floptical, 3Com Audrey, Commodore SX-64, CueCat, JooJoo, Macintosh Portable, Macintosh XL, Mattel Aquarius, Nokia Lumia.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tech-flop.md: 4.
+- Left for you in the Inbox: 36 (36 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): OS/2 (IBM/Microsoft OS/2 shipped and sold for years (millions of copies); lost to Windows but is not clearly documented as a commercial flop in the scope; borderline, from memory only.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): BeOS, Lotus Jazz, Osborne Executive, Poqet PC, MSN TV, TI-99/4.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/tech-flop.md: 3.
+- Left for you in the Inbox: 34 (34 unsure, 0 titles to name, 0 clash with a tiered name).
+
+## Precision sample
+
+20/20 sampled answers are members (100%); 14/20 also have an acceptable tier. Not members: none.
+
 ## Pipeline report
 
-Generated 2026-12-06 02:00 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
-
-**INCOMPLETE RUN: stage recall failed: GATE FAILED: head recall: head 45/58 well-known probe answers playable (78%, bar 80% for claude-sonnet-5-5); all depths 54/78 (69%); 24 Inbox-only, 0 added to the Inbox; misses: HP TouchPad, Microsoft Surface RT, Power Mac G4 Cube, Gizmondo, Tapwave Zodiac, Coleco Adam, Apple III, Spotify Car Thing,**
+Generated 2026-12-07 05:08 UTC by scripts/bank/pipeline.py (stages built by pipeline v1). Status stays `draft`: approval is the owner's call.
 
 Needs a human look:
 - scripts/bank/plans/tech-flop.json was DRAFTED BY AN LLM: the owner may veto or edit it (rerun with --from harvest after editing)
@@ -254,26 +523,28 @@ Needs a human look:
 |---|---|---|
 | filter kept | PASS | pass A kept 139, pass B kept 140 of 5572 harvested lines |
 | obvious coverage | PASS | 30/30 obvious answers accepted |
-| head recall | FAIL | head 45/58 well-known probe answers playable (78%, bar 80% for claude-sonnet-5-5); all depths 54/78 (69%); 24 Inbox-only, 0 added to the Inbox; misses: HP TouchPad, Microsoft Surface RT, Power Mac G4 Cube, Gizmondo, Tapwave Zodiac, Coleco Adam, Apple III, Spotify Car Thing, IBM PCjr, Motorola ROKR E1, Samsung Bada, YotaPhone ... (design/recall/tech-flop-probe.md): below 80%; promote the Inbox lines into tiers (or fix the plan's sources), then rerun with --from recall |
-| answer count | PASS | 153 tiered answers (roadmap admission test: at least 40) |
-| overlap with existing categories | PASS | video-game-console: 37/153 (24%) already score there, e.g. virtual boy, wii u, dreamcast, ouya, sega saturn; killed-by-google: 21/153 (14%) already score there, e.g. google+, google glass, nexus q, google stadia, google allo; video-game-console-1990s: 21/153 (14%) already score there, e.g. virtual boy, dreamcast, sega saturn, 3do, cd-i |
+| head recall | PASS | head 57/61 well-known probe answers playable (93%, bar 80% for claude-sonnet-5-5); all depths 81/88 (92%); 7 Inbox-only, 0 added to the Inbox; misses: Lotus Jazz, OS/2 Warp, Microsoft Songsmith, Taligent, BeOS, QuickDraw GX, Apple Cyberdog (design/recall/tech-flop-probe.md) |
+| link coverage | PASS | 81/196 answers have an article (0 found now) (41%); score.py looks up the rest itself |
+| precision | PASS | 20/20 sampled answers are members (100%), 14/20 with acceptable tier |
+| answer count | PASS | 196 tiered answers (roadmap admission test: at least 40) |
+| overlap with existing categories | PASS | video-game-console: 39/196 (20%) already score there, e.g. virtual boy, wii u, dreamcast, ouya, sega saturn; killed-by-google: 23/196 (12%) already score there, e.g. google+, google glass, google stadia, google allo, google tv; video-game-console-1990s: 21/196 (11%) already score there, e.g. virtual boy, dreamcast, sega saturn, atari jaguar, playdia |
 | picks (owner) | PASS | 1 Bit Flip, 0 Works on my machine in the file; approval needs exactly 1 Bit Flip and 0 to 2 Works on my machine: choose from the shortlists below |
 
 ### Tiers
 
 | tier | answers | unconfirmed (auto) |
 |---|---|---|
-| Off-by-one | 8 | 8 |
+| Off-by-one | 5 | 5 |
 | Works on my machine | 0 | 0 |
-| Null pointer exception | 12 | 12 |
-| Memory leak | 15 | 15 |
-| Race condition | 47 | 47 |
-| Heisenbug | 70 | 70 |
+| Null pointer exception | 50 | 50 |
+| Memory leak | 8 | 8 |
+| Race condition | 19 | 19 |
+| Heisenbug | 113 | 113 |
 | Bit Flip | 1 | 0 |
 
-Inbox (never accepted in play): 24.
+Inbox (never accepted in play): 36.
 
-Source gaps (report only, adopting a source is the owner's call): 25 listed answers the bank lacks; 13 proposed sources exist (design/source-audit/tech-flop.md).
+Source gaps (report only, adopting a source is the owner's call): 8 listed answers the bank lacks; 13 proposed sources exist (design/source-audit/tech-flop.md).
 
 ### Preliminary picks (confirm or swap)
 
@@ -363,9 +634,9 @@ Bit Flip:
 | compare | done | 0 |
 | escalate | done | 31 |
 | merge | done | 29 |
-| aliases | done | 22 |
-| recall | failed | 10 |
-| links | pending |  |
-| precision | pending |  |
-| search | pending |  |
-| report | pending |  |
+| aliases | done | 24 |
+| recall | done | 59 |
+| links | done | 0 |
+| precision | done | 0 |
+| search | done | 2 |
+| report | running |  |

@@ -1,0 +1,389 @@
+# Missed-guess triage: template-engine.md (2026-12-06)
+
+## template-engine · Name a template engine
+
+- @breejs (×1): not an answer: Bree is a Node.js job scheduler, not a template engine.
+- @cabinjs (×1): not an answer: Cabin is a logging library, not a template engine.
+- @forwardemail (×1): not an answer: Forward Email is an email forwarding service, not a template engine.
+- @ladjs (×1): not an answer: Lad is an organisation of Node.js email and utility packages, not a template engine.
+- @spamscanner (×1): not an answer: SpamScanner is an email spam-detection package, not a template engine.
+- ASP.NET (×1): not an answer: ASP.NET is a web framework; its view engine Razor is the template engine, not the framework itself.
+- ASP.NET Web Forms (×1): not an answer: Web Forms is a page-model component of ASP.NET, not a standalone template engine.
+- About (×1): not an answer: Not a named template engine.
+- Ace (×1): not an answer: Ace is a code editor component, not a template engine.
+- Action (×1): not an answer: Not a named template engine.
+- Actions (×1): not an answer: Not a named template engine.
+- Active Server Pages (×1): not an answer: ASP is a server-side scripting technology, not a dedicated template engine.
+- Activity (×1): not an answer: Not a named template engine.
+- Agent (×1): not an answer: Not a named template engine.
+- Algebraic modeling (×1): not an answer: Refers to a modelling paradigm for optimisation, not a template engine.
+- All Features (×1): not an answer: Not a named template engine.
+- Amber (×1): not an answer: Amber is a Smalltalk web framework, not a template engine.
+- Anonymous function (×1): not an answer: A programming concept, not a template engine.
+- Apache (×1): not an answer: Apache is a web server; the Velocity template engine is a separate project.
+- Array (×1): not an answer: A data structure, not a template engine.
+- Art-template (×1): **to the Inbox** as art-template (race): art-template is a real JavaScript template engine on npm, though fairly obscure.
+- Aspects (×1): not an answer: A programming concept, not a template engine.
+- BSD (×1): not an answer: BSD is an operating system family, not a template engine.
+- Barber (×1): not an answer: Unsure of a template engine by this name, so not counted.
+- Beard (×1): **to the Inbox** as Beard (heisenbug): Beard is a small Mustache-style template engine for Node.js, very obscure.
+- Blade One (×1): **to the Inbox** as Blade One (race): Blade One is a standalone PHP port of Laravel's Blade template engine, usable outside Laravel.
+- Blog (×1): not an answer: A blog is a website format, not a template engine.
+- Branches (×1): not an answer: Branches are version-control concepts, not template engines.
+- C# (×1): not an answer: C# is a programming language, not a template engine.
+- C++ (×1): not an answer: C++ is a programming language, not a template engine.
+- CFML (×1): not an answer: CFML is a scripting language for ColdFusion, not a template engine.
+- CFScript (×1): not an answer: CFScript is a script syntax within CFML, not a template engine.
+- CTPP (×1): **to the Inbox** as CTPP (heisenbug): CTPP (C++ Template Engine, CTPP2) is a real template engine library.
+- CakePHP (×1): not an answer: CakePHP is a web framework, not a standalone template engine.
+- Carbone (×1): **to the Inbox** as Carbone (race): Carbone is a JavaScript library that fills templates with data to generate documents.
+- Category:Template engines (×1): not an answer: This is a wiki category page title, not a template engine.
+- Certifications (×1): not an answer: Certifications are credentials, not template engines.
+- Changelog (×1): not an answer: A changelog is a project history document, not a template engine.
+- Cheetah3 (×1): the model's name 'Cheetah' is already in the bank: Cheetah (Cheetah3 is its Python 3 fork) is a real Python template engine.
+- Chevron (×1): **to the Inbox** as Chevron (heisenbug): Chevron is a Python library implementing Mustache templates.
+- Classic ASP (×1): not an answer: Classic ASP is a server-side scripting environment, not a template engine.
+- Code (×1): not an answer: Code is too generic to name a template engine.
+- CodeCharge Studio (×1): not an answer: CodeCharge Studio is a rapid application development code generator, not a template engine.
+- ColdFusion (×1): not an answer: ColdFusion is an application server and language, not a template engine.
+- Command (×1): not an answer: Command is a generic term, not a template engine.
+- Community (×1): not an answer: Community is a generic term, not a template engine.
+- Community Forum (×1): not an answer: A community forum is a website type, not a template engine.
+- Company About (×1): not an answer: A company about page is a website page, not a template engine.
+- Comparison of web template engines (×1): not an answer: This is an article title about template engines, not a template engine itself.
+- Concurrent logic (×1): not an answer: Concurrent logic is a programming paradigm, not a template engine.
+- Consolidate.js (×1): **to the Inbox** as Consolidate.js (race): A Node.js library that gives one interface to many template engines, so it renders templates with data.
+- Constraint logic (×1): not an answer: A logic-programming concept, not a template engine.
+- Contact (×1): not an answer: Not a template engine.
+- Design by contract (×1): not an answer: A software design methodology, not a template engine.
+- Django (×1): **to the Inbox** as Django (off-by-one): Django's built-in Django Template Language renders HTML by filling templates with context data.
+- DocPad (×1): not an answer: A static site generator; it uses template engines rather than being one.
+- Docs (×1): not an answer: Generic word, not a named template engine.
+- Document automation (×1): not an answer: A general category, not a named library.
+- Document modelling (×1): not an answer: A general modelling concept, not a template engine.
+- Documentation (×1): not an answer: Generic word, not a named template engine.
+- Dom (×1): not an answer: The DOM is a browser document model, not a template engine.
+- DotLiquid (×1): **to the Inbox** as DotLiquid (race): A .NET implementation of the Liquid template language that renders text by filling templates with data.
+- Dwoo (×1): **to the Inbox** as Dwoo (heisenbug): A PHP template engine that renders templates with data.
+- Dynamic (×1): not an answer: Generic word, not a named template engine.
+- ECT (×1): **to the Inbox** as ECT (heisenbug): Embedded CoffeeScript Templates, a Node.js template engine that renders HTML from data.
+- Eclipse Public License (×1): not an answer: A software licence, not a template engine.
+- Ego (×1): not an answer: Not a template engine I can confirm as a named library.
+- Engine (×1): not an answer: Generic word, not a named template engine.
+- Enterprises (×1): not an answer: Not a template engine.
+- Epsilon Generation Language [ 1 ] (×1): **to the Inbox** as Epsilon Generation Language (heisenbug): EGL from the Eclipse Epsilon project, a template-based model-to-text generator that fills templates with model data.
+- Events (×1): not an answer: Generic word, not a template engine.
+- Explore (×1): not an answer: Generic word, not a template engine.
+- F# (×1): not an answer: A programming language, not a template engine.
+- Fenom (×1): **to the Inbox** as Fenom (heisenbug): A PHP template engine that renders templates with data.
+- Fluid (×1): **to the Inbox** as Fluid (heisenbug): A .NET implementation of the Liquid template language that renders templates with data.
+- Functional logic (×1): not an answer: A programming paradigm, not a template engine.
+- Functional reactive (×1): not an answer: A programming paradigm, not a template engine.
+- GADTs (×1): not an answer: A type-system feature, not a template engine.
+- GRMustache.swift (×1): **to the Inbox** as GRMustache.swift (heisenbug): A Swift implementation of the Mustache template language.
+- Generic (×1): not an answer: A programming concept, not a named template engine.
+- Giraffe (×1): not an answer: An F# web framework; its view engine builds HTML in code rather than filling templates with data.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a template engine.
+- GitHub Status (×1): not an answer: A GitHub service-status page, not a template engine.
+- Go (×1): not an answer: A programming language; its text/template package is not itself a named template engine.
+- GoRazor (×1): **to the Inbox** as GoRazor (heisenbug): A Go template engine with Razor-style syntax.
+- Government (×1): not an answer: Not a computing term.
+- Hamlets (×1): not an answer: Not a known template engine; a misspelling of nothing in particular.
+- Hamlit (×1): **to the Inbox** as Hamlit (heisenbug): A fast Ruby implementation of the Haml template engine.
+- Handlebars-rust (×1): **to the Inbox** as Handlebars-rust (heisenbug): A Rust implementation of the Handlebars template engine.
+- Handlebars.Net (×1): **to the Inbox** as Handlebars.Net (leak): A .NET implementation of the Handlebars template engine.
+- Handlebars.java (×1): **to the Inbox** as Handlebars.java (leak): A Java implementation of the Handlebars template engine.
+- Handlebars.scala (×1): **to the Inbox** as Handlebars.scala (heisenbug): A Scala implementation of the Handlebars template engine.
+- Hardware description (×1): not an answer: Refers to hardware description languages, not a template engine.
+- Healthcare (×1): not an answer: Not a computing term.
+- Hepek (×1): not an answer: Unsure whether this is a template engine.
+- Hero (×1): not an answer: Unsure whether this is a template engine.
+- HtmlFlow (×1): not an answer: A Java fluent API for building HTML in code, not a template engine filling data into templates.
+- IDEs (×1): not an answer: Integrated development environments, not a template engine.
+- Immutable object (×1): not an answer: A programming concept, not a template engine.
+- Insights (×1): not an answer: Not a template engine.
+- Integrations (×1): not an answer: Generic word, not a template engine.
+- Interface description (×1): not an answer: Not a template engine.
+- Issues (×1): not an answer: Not a template engine.
+- Issues 1 (×1): not an answer: Not a template engine.
+- JBuilder (×1): **to the Inbox** as Jbuilder (leak): Ruby gem that builds JSON output from templates in Rails.
+- JMustache (×1): **to the Inbox** as JMustache (leak): Java implementation of the Mustache template engine.
+- JSTOR (×1): not an answer: Digital academic journal archive, not a template engine.
+- JStachio (×1): **to the Inbox** as JStachio (heisenbug): Type-safe Java template engine based on Mustache.
+- Jackson structures (×1): not an answer: Not a named template engine.
+- Jade (×1): the model's name 'Pug' is already in the bank: Node.js template engine originally named Jade, renamed Pug in 2014.
+- Java (×1): not an answer: Programming language, not a template engine.
+- Java template engine performance report in spring boot (×1): not an answer: A report description, not a named library.
+- Java/JSP (×1): the model's name 'JSP' is already in the bank: JavaServer Pages is a Java technology that renders HTML by filling templates with data.
+- JavaScript (×1): not an answer: Programming language, not a template engine.
+- JavaScript templating (×1): not an answer: A generic practice, not a named library.
+- Jb (×1): not an answer: Not a recognised template engine.
+- Jinja2Cpp (×1): **to the Inbox** as Jinja2Cpp (leak): C++ implementation of the Jinja2 template engine.
+- Jsonnet (×1): not an answer: A data configuration language that generates JSON, not a text or HTML template renderer.
+- Kajiki (×1): **to the Inbox** as Kajiki (heisenbug): Python XML/HTML template engine.
+- Keats (×1): not an answer: A developer's username, not a template engine.
+- Kid (×1): **to the Inbox** as Kid (heisenbug): Kid Templating Language, a historical Python XML template engine from the TurboGears ecosystem.
+- LGPL (×1): not an answer: A software license, not a template engine.
+- LGPL3 (×1): not an answer: A software license, not a template engine.
+- LICENSE.txt (×1): not an answer: A file name, not a template engine.
+- Laravel (×1): not an answer: A PHP web framework; its Blade template engine is the template component, not Laravel itself.
+- Laravel Blade (×1): **to the Inbox** as Laravel Blade (npe): Blade is Laravel's built-in PHP templating engine, documented in the Laravel docs.
+- Last updated (×1): not an answer: This is interface text, not a template engine.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance boilerplate, not a template engine.
+- Li3 (×1): not an answer: Li3 is a PHP framework, not a template engine, and I am unsure of any template library by that name.
+- Liquid-rust (×1): **to the Inbox** as liquid-rust (race): liquid-rust is a Rust implementation of the Liquid template language.
+- LiquidJS (×1): **to the Inbox** as LiquidJS (leak): LiquidJS is a JavaScript implementation of the Liquid template engine.
+- List (×1): not an answer: This is a generic data structure, not a template engine.
+- List comprehension (×1): not an answer: This is a language syntax feature, not a template engine.
+- Lodash (×1): not an answer: Lodash is a general utility library; its _.template function is a minor feature, so I am unsure it counts.
+- Logic (×1): not an answer: This is a general concept, not a template engine.
+- Lucee (×1): not an answer: Lucee is a CFML server engine, not a template engine.
+- MIT (×1): not an answer: This is a software license.
+- MIT license (×1): not an answer: This is a software license.
+- MJML (×1): not an answer: MJML is an email markup language and compiler, not primarily a data-filling template engine, so I am unsure.
+- MJML.Net (×1): not an answer: This is a .NET port of MJML, a markup compiler rather than a data-filling template engine, so I am unsure.
+- Macro (×1): not an answer: This is a generic programming concept, not a template engine.
+- ManTL (×1): not an answer: I cannot confidently identify a template engine by this name.
+- Manage cookies (×1): not an answer: This is cookie-consent interface text.
+- Manufacturing (×1): not an answer: This is an industry term, not a template engine.
+- Markup (×1): not an answer: This is a general category, not a named template engine.
+- Maud (×1): **to the Inbox** as Maud (leak): Maud is a Rust library for compile-time HTML templating via macros.
+- Modular (×1): not an answer: This is a general adjective, not a template engine.
+- Monad (×1): not an answer: This is a functional programming concept, not a template engine.
+- Multitier programming (×1): not an answer: This is a programming paradigm, not a template engine.
+- Mustache.go (×1): **to the Inbox** as Mustache.go (race): Mustache.go is a Go implementation of the Mustache logic-less template language.
+- Mustache.java (×1): **to the Inbox** as Mustache.java (leak): A real Java implementation of the Mustache logic-less template language, named by its repository.
+- Mustache.php (×1): **to the Inbox** as Mustache.php (leak): A real PHP implementation of Mustache that renders templates with data.
+- Name (×1): not an answer: Not a template engine.
+- Natural language (×1): not an answer: A general concept, not a template engine.
+- Nevow (×1): **to the Inbox** as Nevow (race): A Python web toolkit with a templating system that fills HTML templates with data.
+- Nonprofits (×1): not an answer: Not a template engine.
+- Notifications (×1): not an answer: Not a template engine.
+- Organic computing (×1): not an answer: A research field, not a template engine.
+- PHP (×1): not an answer: A programming language, not a named template engine.
+- PHP License (×1): not an answer: A software license, not a template engine.
+- Page description (×1): not an answer: Not a named template engine.
+- Partial application (×1): not an answer: A functional programming technique, not a template engine.
+- Partners (×1): not an answer: Not a template engine.
+- Pattern (×1): not an answer: Too generic to be a named template engine.
+- Pebble [ 4 ] (×1): the model's name 'Pebble' is already in the bank: A real Java templating engine; the bracketed footnote is not part of the name.
+- Perl (×1): not an answer: A programming language, not a template engine.
+- Pipes (×1): not an answer: Not a template engine.
+- Pipes and filters (×1): not an answer: An architectural pattern, not a template engine.
+- Point-free style (×1): not an answer: A programming style, not a template engine.
+- Pricing (×1): not an answer: Not a template engine.
+- Privacy (×1): not an answer: Not a template engine.
+- Probabilistic logic (×1): not an answer: A field of logic, not a template engine.
+- Program synthesis (×1): not an answer: A research area, not a template engine.
+- Programming language (×1): not an answer: A general category, not a named template engine.
+- Programming languages (×1): not an answer: A general category, not a named template engine.
+- Programming paradigms (×1): not an answer: A concept category, not a template engine.
+- Projects (×1): not an answer: A generic word, not a template engine.
+- Proprietary (×1): not an answer: A licensing adjective, not a template engine.
+- Pug [ 5 ] (×1): the model's name 'Pug' is already in the bank: Pug (formerly Jade) is a well-known JavaScript template engine; the bracketed number is not part of the name.
+- Pug4J (×1): **to the Inbox** as Pug4J (race): Pug4J is a Java implementation of the Pug template syntax.
+- Pull requests 2 (×1): not an answer: A GitHub feature, not a template engine.
+- Purely functional (×1): not an answer: A programming style, not a template engine.
+- Python (×1): not an answer: A programming language, not a template engine.
+- Qentem (×1): **to the Inbox** as Qentem (heisenbug): Qentem Templates is a PHP template engine with its own repository.
+- Quantum (×1): not an answer: Not a template engine I can confirm.
+- Query (×1): not an answer: A generic term, not a template engine.
+- README (×1): not an answer: A documentation file, not a template engine.
+- README.md (×1): not an answer: A documentation file, not a template engine.
+- RainTPL 3 (×1): **to the Inbox** as RainTPL (race): RainTPL is a PHP template engine; the trailing number is a version marker.
+- Raymond (×1): not an answer: I cannot confirm a template engine by this name.
+- RazorLight (×1): **to the Inbox** as RazorLight (race): RazorLight is a .NET library that renders Razor templates.
+- Readme (×1): not an answer: A documentation file, not a template engine.
+- Reload (×1): not an answer: A generic term, not a template engine.
+- Resource center (×1): not an answer: A generic UI concept, not a template engine.
+- Rivets (×1): **to the Inbox** as Rivets (race): Rivets.js is a JavaScript library that binds data into HTML templates.
+- Rocker (×1): **to the Inbox** as Rocker (race): Rocker is a compiled Java template engine.
+- Roles (×1): not an answer: A generic term, not a template engine.
+- Ruby (×1): not an answer: A programming language, not a template engine.
+- Ruby License (×1): not an answer: A software license, not a template engine.
+- Rust (×1): not an answer: A programming language, not a template engine.
+- Rust-Mustache (×1): **to the Inbox** as rust-mustache (race): A Rust implementation of the Mustache logic-less template language.
+- SailFish (×1): not an answer: Not confidently identified as a template engine.
+- Savant (×1): **to the Inbox** as Savant (race): Savant (Savant3) is a PHP template system.
+- ScalaTags (×1): not an answer: It is an HTML-building DSL rather than a template filled with data, so membership is unclear.
+- Scalate (×1): **to the Inbox** as Scalate (race): Scalate is a Scala template engine supporting several template languages.
+- Scriban (×1): **to the Inbox** as Scriban (race): Scriban is a .NET template engine with a Liquid-like syntax.
+- Security (×1): not an answer: A general security term, not a template engine.
+- Self-modifying code (×1): not an answer: A programming concept, not a template engine.
+- Separation of concerns (×1): not an answer: A design principle, not a template engine.
+- Shading (×1): not an answer: A graphics term, not a template engine.
+- Signals (×1): not an answer: A general concept, not a template engine.
+- Skip to content (×1): not an answer: A web accessibility link label, not a template engine.
+- Slim [ 7 ] (×1): the model's name 'Slim' is already in the bank: Slim is a Ruby template language; the bracketed footnote is stripped from the name.
+- Soy (×1): **to the Inbox** as Soy (race): Soy (Closure Templates) is Google's template system for JavaScript, Java, and Python.
+- Spark (×1): not an answer: Spark is mainly a web framework or data engine, and its template-engine link is unclear.
+- Sponsor (×1): not an answer: A GitHub UI term, not a template engine.
+- Star (×1): not an answer: A generic word, not a template engine.
+- Startups (×1): not an answer: A business term, not a template engine.
+- Static site generator (×1): not an answer: A different kind of tool, not a template engine.
+- Status (×1): not an answer: A generic word, not a template engine.
+- Streams (×1): not an answer: A programming concept, not a template engine.
+- Strict (×1): not an answer: A generic word, not a template engine.
+- Structured concurrency (×1): not an answer: A programming concept, not a template engine.
+- Stubble (×1): **to the Inbox** as Stubble (heisenbug): Stubble is a Swift implementation of Mustache templating.
+- System (×1): not an answer: A generic word, not a template engine.
+- Tactile (×1): not an answer: Tactile is a PHP framework and CMS, not a template engine.
+- Tags (×1): not an answer: A generic word, not a named template engine.
+- Template processor (×1): not an answer: A generic description, not a named library.
+- Tera [ 3 ] (×1): the model's name 'Tera' is already in the bank: Tera is a Rust template engine modelled on Jinja2; the bracketed footnote is stray text.
+- Terms (×1): not an answer: A generic word, not a named template engine.
+- Thera (×1): not an answer: Not a named template engine; it looks like a misspelling of Tera.
+- This list may not reflect recent changes (×1): not an answer: Website UI text, not a template engine.
+- TinyButStrong (×1): **to the Inbox** as TinyButStrong (race): TinyButStrong is a PHP template engine.
+- Topics (×1): not an answer: A generic word, not a named template engine.
+- Total (×1): not an answer: A generic word, not a named template engine.
+- Training (×1): not an answer: A generic word, not a named template engine.
+- Trending repos (×1): not an answer: GitHub UI text, not a template engine.
+- Trimou (×1): **to the Inbox** as Trimou (race): Trimou is a Java template engine based on the Mustache specification.
+- Trust Center (×1): not an answer: Website UI text, not a template engine.
+- Twig.js (×1): **to the Inbox** as Twig.js (leak): Twig.js is a JavaScript port of the Twig template engine.
+- Types (×1): not an answer: A generic word, not a named template engine.
+- Unprompted (×1): not an answer: Unprompted is a Stable Diffusion extension, not a template engine.
+- VB.NET (×1): not an answer: A programming language, not a template engine.
+- Velocity.js (×1): **to the Inbox** as Velocity.js (race): Velocity.js is a JavaScript port of Apache Velocity's template language.
+- View all files (×1): not an answer: GitHub UI text, not a template engine.
+- Visual (×1): not an answer: A generic word, not a named template engine.
+- Volt (×1): **to the Inbox** as Volt (leak): Volt is the template engine bundled with the Phalcon PHP framework.
+- Vue (×1): not an answer: Vue.js is a UI framework, not usually cited as a template engine.
+- Web template system (×1): not an answer: A generic description, not a named library.
+- Web template systems (×1): not an answer: A generic description, not a named library.
+- Whisker (×1): **to the Inbox** as Whisker (race): Whisker is a logic-less Mustache-style template library for .NET.
+- Why GitHub (×1): not an answer: Not a template engine; it is a GitHub-related phrase or site.
+- android-studio (×1): not an answer: An IDE, not a template engine.
+- ant-design-vue (×1): not an answer: A Vue UI component library, not a template engine.
+- app (×1): not an answer: Too generic; not a named template engine.
+- art-template (×1): already added to the Inbox earlier in this run: art-template is a JavaScript template engine that renders strings from data.
+- aspnet-core (×1): not an answer: A web framework; its Razor view engine is a template engine, but ASP.NET Core itself is not one.
+- bcosca (×1): not an answer: A GitHub username (author of Fat-Free Framework), not a template engine.
+- bigdata (×1): not an answer: A generic term, not a template engine.
+- browser (×1): not an answer: Not a template engine.
+- cache-engine (×1): not an answer: A generic concept, not a template engine.
+- carbone (×1): already added to the Inbox earlier in this run: Carbone is an open-source engine that fills ODT, DOCX and XLSX templates with JSON data.
+- carboneio (×1): not an answer: The name of the organisation behind Carbone, not the engine itself.
+- code-generator (×1): not an answer: A generic kind of tool, not a named template engine.
+- coffeescript (×1): not an answer: A programming language that compiles to JavaScript, not a template engine.
+- csharp (×1): not an answer: A programming language, not a template engine.
+- css (×1): not an answer: A style sheet language, not a template engine.
+- custom (×1): not an answer: Not a named template engine.
+- data-warehouse (×1): not an answer: A data storage concept, not a template engine.
+- database-engine (×1): not an answer: A generic concept, not a template engine.
+- databinding (×1): not an answer: A general UI concept, not a named template engine.
+- datamapper (×1): not an answer: A data access pattern, not a template engine.
+- delegation (×1): not an answer: A programming pattern, not a template engine.
+- developer-tools (×1): not an answer: Too generic; not a named template engine.
+- django (×1): already added to the Inbox earlier in this run: Django includes the Django Template Language, a built-in engine that fills templates with context data.
+- docpad (×1): not an answer: DocPad is a static site generator that uses template engines, not a template engine itself.
+- docpad-core (×1): not an answer: DocPad's core package is a static site generator, not a template engine.
+- dotliquid (×1): already added to the Inbox earlier in this run: DotLiquid is a .NET port of the Liquid template engine that renders text by filling templates with data.
+- dotnet (×1): not an answer: .NET is a software platform, not a template engine.
+- dotnet-core (×1): not an answer: .NET Core is a software platform, not a template engine.
+- duck-typing (×1): not an answer: Duck typing is a programming concept, not a library.
+- email (×1): not an answer: Email is a communication medium, not a named template engine.
+- email-templates (×1): **to the Inbox** as email-templates (heisenbug): The email-templates npm package renders templates with data to build HTML emails, using pluggable template engines.
+- express (×1): not an answer: Express is a web application framework, not a template engine.
+- fast (×1): not an answer: FAST is Microsoft's web component library, not a template engine.
+- fatfree (×1): not an answer: Fat-Free Framework is a PHP web framework, not primarily a template engine.
+- flosch (×1): not an answer: Flosch is a developer's handle, not a library; the author's Go template engine is Pongo2.
+- forwardemail (×1): not an answer: Forward Email is an email forwarding service, not a template engine.
+- frontend (×1): not an answer: Frontend is a general term for client-side code, not a named library.
+- fsharp (×1): not an answer: F# is a programming language, not a template engine.
+- giraffe (×1): not an answer: Giraffe is an F# web framework whose view engine is an HTML DSL, not a template-filling engine.
+- giraffe-fsharp (×1): not an answer: Giraffe is an F# web framework, not a template engine.
+- go (×1): not an answer: Go is a programming language, not a template engine.
+- golang (×1): not an answer: Golang is another name for the Go programming language, not a template engine.
+- golang-library (×1): not an answer: This is a generic category, not a named template engine.
+- goofychris (×1): not an answer: This is not a recognizable library or template engine.
+- graphql (×1): not an answer: GraphQL is a query language, not a template engine.
+- graphql-java (×1): not an answer: graphql-java is a GraphQL implementation, not a template engine.
+- harttle (×1): not an answer: Harttle is a developer's handle; the author's library is LiquidJS, which is not named here.
+- header-only (×1): not an answer: Header-only is a C++ library design pattern, not a template engine.
+- hive (×1): not an answer: Apache Hive is a data warehouse, not a template engine.
+- html (×1): not an answer: HTML is a markup language, not a named template library.
+- html5 (×1): not an answer: HTML5 is a markup standard, not a template library.
+- http-handler (×1): not an answer: A generic term for request-handling code, not a named template engine.
+- inline (×1): not an answer: Not a named template library.
+- inline-css (×1): not an answer: Inlines CSS into HTML but does not fill templates with data.
+- intellij (×1): not an answer: An IDE, not a template engine.
+- jTDAL (×1): not an answer: Not a recognised template engine.
+- java (×1): not an answer: A programming language, not a named template library.
+- java-sql (×1): not an answer: Refers to Java's database API, not a template engine.
+- java-tooling (×1): not an answer: A generic category, not a named template engine.
+- java8 (×1): not an answer: A Java version, not a template engine.
+- javascript (×1): not an answer: A programming language, not a named template library.
+- json (×1): not an answer: A data format, not a template engine.
+- juice (×1): not an answer: Inlines CSS into HTML emails but does not perform template rendering.
+- koa (×1): not an answer: A Node.js web framework, not a template engine.
+- lambda-fairy (×1): not an answer: Not a recognised template engine.
+- lets-blade (×1): not an answer: Not a recognised template engine.
+- libreoffice (×1): not an answer: An office suite, not a template engine.
+- liquidjs (×1): already added to the Inbox earlier in this run: A JavaScript implementation of the Liquid template language that renders templates with data.
+- liyupi (×1): not an answer: Not a recognised template engine.
+- macro (×1): not an answer: A generic preprocessor concept, not a named template engine.
+- mailchimp (×1): not an answer: An email marketing service, not a template engine library.
+- mandrill (×1): not an answer: A transactional email API, not a template engine library.
+- manifold (×1): not an answer: A Java language extension project, not a template engine.
+- maud (×1): already added to the Inbox earlier in this run: Maud is a Rust compile-time HTML template engine, but few players would know it.
+- metaprogramming (×1): not an answer: Metaprogramming is a programming technique, not a named template engine.
+- micro-framework (×1): not an answer: A micro-framework is a generic category of web framework, not a named template engine.
+- microsoft (×1): not an answer: Microsoft is a company, not a template engine.
+- middleware (×1): not an answer: Middleware is a general software category, not a template engine.
+- mikeric (×1): not an answer: I cannot identify a template engine by this name, so I am unsure.
+- monaco-editor (×1): not an answer: Monaco Editor is a code editor component, not a template engine.
+- multilingual (×1): not an answer: Multilingual is an adjective describing support for several languages, not a template engine.
+- mvc-framework (×1): not an answer: MVC framework is a generic architectural category, not a named template engine.
+- mysql (×1): not an answer: MySQL is a relational database, not a template engine.
+- netty4 (×1): not an answer: Netty is a networking framework, not a template engine.
+- node (×1): not an answer: Node is a JavaScript runtime, not a template engine.
+- nodejs (×1): not an answer: Node.js is a JavaScript runtime, not a template engine.
+- nodemailer (×1): not an answer: Nodemailer is an email-sending library, not a template engine.
+- online-tool (×1): not an answer: Online tool is a generic category, not a named template engine.
+- pallets (×1): not an answer: Pallets is an organization that maintains projects like Flask and Jinja, not a template engine itself.
+- pantor (×1): not an answer: Pantor is a GitHub owner name, not a template engine by itself.
+- pdf-generation (×1): not an answer: PDF generation is a task category, not a named template engine.
+- php (×1): not an answer: PHP is a programming language, not a template engine.
+- php-template (×1): not an answer: PHP template is a generic phrase, not a named template engine.
+- postmark (×1): not an answer: Postmark is an email delivery service, not a template engine.
+- preprocessor (×1): not an answer: Preprocessor is a generic category of tool, not a named template engine.
+- python (×1): not an answer: Python is a programming language, not a template engine.
+- responsive (×1): not an answer: Responsive is an adjective about layout design, not a template engine.
+- restful (×1): not an answer: RESTful describes an API style, not a template engine.
+- rivets (×1): not an answer: Rivets.js is a data-binding library, and it is unclear whether it counts as a template engine.
+- route-handler (×1): not an answer: This is a generic programming concept, not a named template engine.
+- rust (×1): not an answer: Rust is a programming language, not a template engine.
+- rust-library (×1): not an answer: This is a generic category, not a named template engine.
+- sendgrid (×1): not an answer: SendGrid is an email delivery service, not a template engine.
+- spark (×1): not an answer: Spark is a Java web framework, not a template engine.
+- spring (×1): not an answer: Spring is an application framework, not a template engine.
+- spring-boot (×1): not an answer: Spring Boot is an application framework, not a template engine.
+- spring-mvc (×1): not an answer: Spring MVC is a web framework, not a template engine.
+- spring-security (×1): not an answer: Spring Security is a security framework, not a template engine.
+- spring-webflux (×1): not an answer: Spring WebFlux is a reactive web framework, not a template engine.
+- sql (×1): not an answer: SQL is a query language, not a template engine.
+- sql-engine (×1): not an answer: This is a generic category, not a named template engine.
+- sql-generator (×1): not an answer: This is a generic category, not a named template engine.
+- sql-mapper (×1): not an answer: This is a generic category, not a named template engine.
+- template (×1): not an answer: This is a generic word, not a named library.
+- template-engine (×1): not an answer: This is a generic category, not a named library.
+- templates (×1): not an answer: This is a generic word, not a named library.
+- templating (×1): not an answer: This is a generic word, not a named library.
+- type-providers (×1): not an answer: Type providers are a language feature, not a template engine.
+- typescript (×1): not an answer: TypeScript is a programming language, not a template engine.
+- uwp (×1): not an answer: UWP is a Windows application platform, not a template engine.
+- uwp-apps (×1): not an answer: UWP apps are a Windows application type, not a template engine.
+- valyala (×1): not an answer: Valyala is a developer's handle; the template libraries are named fasttemplate and quicktemplate.
+- visual-studio (×1): not an answer: Visual Studio is an IDE, not a template engine.
+- vite (×1): not an answer: Vite is a build tool and dev server, not a library that fills templates with data.
+- vue (×1): not an answer: Vue is a UI framework; its templates are not usually classed as a template engine, so this is uncertain.
+- vue3 (×1): not an answer: Vue 3 is a UI framework, not a named template engine, and the spelling is not a standard name.
+- web (×1): not an answer: 'Web' is a generic term, not a named library.
+- web-framework (×1): not an answer: This is a generic category, not a named library.
+- webpack (×1): not an answer: Webpack is a module bundler, not a template engine.
+- webresource (×1): not an answer: This is a generic term, not a named template engine.
+- windows-10 (×1): not an answer: Windows 10 is an operating system, not a template engine.
+- xaml (×1): not an answer: XAML is a markup language for UI, not a library that fills templates with data.
+- xml (×1): not an answer: XML is a markup format, not a template engine; XSLT would be the relevant transform language.

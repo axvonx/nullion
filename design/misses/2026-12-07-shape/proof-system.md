@@ -1,0 +1,261 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## proof-system · Name a proof system
+- 0xPARC · ×1
+- 0xPARC circom and Halo2 learning resources · ×1
+- 10k bytes · ×1
+- 1k bytes · ×1
+- < Previous Post Deep Learning · ×1
+- A Cambrian Explosion of Crypto Proofs Eli Ben-Sasson · ×1
+- A Graduate Course in Applied Cryptography · ×1
+- A Practical Guide To Building Zero Knowledge dApps · ×1
+- A Python tutorial of the paper PLONK · ×1
+- A Subversion-Resistant SNARK · ×1
+- A good tutorial on PLONK in CN · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- All Features · ×1
+- Another good tutorial on PLONK in CN · ×1
+- Applications Blockchains · ×1
+- Assert · ×1
+- Audit · ×1
+- Awesome PLONK · ×1
+- Bitcoin · ×1
+- Bitcoin SV Zero-Knowledge Proof Hackathon finalists · ×1
+- Blind auction using zero knowledge · ×1
+- Blog · ×1
+- Blog Archive · ×1
+- Books · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CODE-OF-CONDUCT.md · ×1
+- Cairo · ×1
+- Cairo goldmine · ×1
+- Circom · ×1
+- Circom Workshop 1 by 0xparc · ×1
+- Circom Workshop 2 by 0xparc · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code of conduct · ×1
+- Codespaces Cloud development environments · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparing General Purpose zk-SNARKs · ×1
+- Comparison of Different zk-SNARKs · ×1
+- Comparison of the most popular zkp systems · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Create Your First Zero-Knowledge Proof Program on Bitcoin · ×1
+- Crypto Maze · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Dark Forest · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Diving into the zk-SNARKs Setup Phase · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- ETHdos Numbers · ×1
+- EVM Verifier · ×1
+- Elliptic Curve BLS12–381 Support on Bitcoin · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- External Libraries · ×1
+- Final Projects by ZKU Graduates · ×1
+- Financial services · ×1
+- Fork 56 · ×1
+- GPU · ×1
+- Games · ×1
+- Getting Started with zkSnarks on ZoKrates · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Github repo · ×1
+- GoL2 · ×1
+- How PLONK works by David Wong · ×1
+- How PLONK works by sCrypt · ×1
+- How do trusted setups work? · ×1
+- Incomplete Information Games on Bitcoin · ×1
+- Interop · ×1
+- Intro to Circom and Snarkjs by Iden3 · ×1
+- Introduction to Domain Specific Languages · ×1
+- Isaac · ×1
+- Issues · ×1
+- Leo · ×1
+- License · ×1
+- Lottery · ×1
+- MNIST for recognizing handwritten digits on Bitcoin · ×1
+- Machine learning and AI · ×1
+- Manage cookies · ×1
+- Mastermind and its repo · ×1
+- Matt Faulkner's Blog · ×1
+- Membership Proof · ×1
+- Mental Poker · ×1
+- Merge · ×1
+- Merkle Tree · ×1
+- Miden · ×1
+- Mina Protocol · ×1
+- Mixer · ×1
+- Modulo Zero · ×1
+- Monero · ×1
+- Namada · ×1
+- Name · ×1
+- Noir · ×1
+- OVOTE · ×1
+- On-Chain Trusted Setup Ceremony · ×1
+- Optimised Hashes · ×1
+- Other Curated Lists · ×1
+- Other app directories · ×1
+- Otter Cash · ×1
+- PLONK · ×1
+- PLONK by Hand · ×1
+- PLONK on Bitcoin · ×1
+- Part 1 · ×1
+- Part 2 · ×1
+- Pedersen Hash · ×1
+- Practical ZK-SNARKs for Ethereum · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Programming Languages · ×1
+- Programming Languages in ZKP · ×1
+- Proof Systems · ×1
+- Proof Systems zkSNARKs PLONK Videos · ×1
+- Proof of Passport · ×1
+- Proofs · ×1
+- Proving Knowledge of a Hash Pre-Image with ZoKrates · ×1
+- Proving system comparison · ×1
+- Pull requests 4 · ×1
+- README · ×1
+- RPO Hash · ×1
+- Readme · ×1
+- Reload · ×1
+- Repo · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Risc Zero · ×1
+- Rollup · ×1
+- SHA-256 Hash · ×1
+- Scalable Peer to Peer Tokens on Bitcoin · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Setup Ceremonies · ×1
+- Sign up · ×1
+- Six Moonshot ZK Applications · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Snarkjs · ×1
+- Social · ×1
+- Star 345 · ×1
+- Status · ×1
+- Subversion Resistance · ×1
+- Sudoku · ×1
+- Support Customer support · ×1
+- Tags · ×1
+- Terms · ×1
+- The Incredible Machine · ×1
+- The MoonMath Manual to zk-SNARKs · ×1
+- Tokens / NFT · ×1
+- Tools · ×1
+- Tools ZoKrates · ×1
+- Tornado Cash · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Trusted Setup · ×1
+- Trusted Setup Subversion Resistance · ×1
+- Trusted Setup Workshop by 0xparc · ×1
+- Trusted setup ceremonies explored · ×1
+- Trusted setup required? · ×1
+- Unbounded Programs · ×1
+- Understanding PLONK by David Wong · ×1
+- Understanding PLONK by Vitalik · ×1
+- Understanding ZKPs Through Illustrated Examples · ×1
+- Using ZK Proofs to Fight Disinformation · ×1
+- Videos · ×1
+- View all files · ×1
+- Voting / Participation · ×1
+- Why GitHub · ×1
+- Year · ×1
+- YouTube · ×1
+- ZK · ×1
+- ZK Identity · ×1
+- ZK Poker · ×1
+- ZK Study Club · ×1
+- ZK-Rollups on Bitcoin · ×1
+- ZKP Knowledge Base by Delendum Research · ×1
+- ZKP Private Airdrop · ×1
+- ZKP Private Airdrop and their Zk Merkle Airdrop Library · ×1
+- ZKProof · ×1
+- ZKPs for Engineers · ×1
+- Zcash · ×1
+- Zero Knowledge Canon by a16z · ×1
+- Zero Knowledge Message Board by nulven · ×1
+- Zero Knowledge Proof and its Applications in Bitcoin · ×1
+- Zero Knowledge Proofs Workshop · ×1
+- Zero-Knowledge Contingent Payments Revisited · ×1
+- Zero-Knowledge Proofs Starter Pack · ×1
+- Zero-knowledge podcast · ×1
+- Zk Merkle Airdrop Library · ×1
+- Zkitter · ×1
+- Zokrates Hello World Walkthrough · ×1
+- Zordle · ×1
+- a blog post · ×1
+- a spreadsheet · ×1
+- awesome-zero-knowledge-proofs · ×1
+- blog · ×1
+- chess-cairo · ×1
+- contract · ×1
+- contribution guidelines · ×1
+- demo · ×1
+- document · ×1
+- exgrasia · ×1
+- gakonst/awesome-starknet · ×1
+- https://book.cairo-lang.org/ · ×1
+- https://developer.aleo.org/developer/language/layout/ · ×1
+- https://docs.circom.io · ×1
+- https://docs.minaprotocol.com/en/zkapps/snarkyjs-reference · ×1
+- https://github.com/AleoHQ/leo · ×1
+- https://github.com/Zokrates/ZoKrates · ×1
+- https://github.com/iden3/circom · ×1
+- https://github.com/o1-labs/snarkyjs · ×1
+- https://github.com/starkware-libs/cairo-lang · ×1
+- https://zokrates.github.io · ×1
+- images · ×1
+- matter-labs · ×1
+- matthew-faulkner-64525956 · ×1
+- mfaulk · ×1
+- paper · ×1
+- part 1 · ×1
+- part 2 · ×1
+- proof size · ×1
+- proving time · ×1
+- repo · ×1
+- rss · ×1
+- sample code in Circom · ×1
+- ventali/awesome-zk · ×1
+- verifying time · ×1
+- zk Battleship interactive course by sCrypt · ×1
+- zk-SNARKs on Bitcoin · ×1
+- zk-SNARKs vs. Zk-STARKs vs. BulletProofs · ×1
+- zkDAO category from Harmony · ×1
+- zkDocs · ×1
+- zkPhoto · ×1
+- zkPoD · ×1
+- zkp.science · ×1
+- zksnark-sudoku · ×1
+- zudoku · ×1
+- 🏋️‍♀️ ZK Bench · ×1
+

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Bluetooth_profiles",
+   "why": "Wikipedia's 'List of Bluetooth profiles' page: the profiles the Bluetooth SIG defined and adopted, each with its full name, abbreviation and a description"
+  },
+  {
+   "url": "https://www.bluetooth.com/specifications/specs/?types=all",
+   "why": "The Bluetooth SIG's official specifications index: every adopted profile specification (for example the 3D Synchronization Profile, A2DP and AVRCP) with version and status, including deprecated and withdrawn ones"
+  },
+  {
+   "url": "https://www.bluetooth.com/specifications/assigned-numbers/acronyms-specification-names",
+   "why": "The Bluetooth SIG's official table of specification names and their acronyms, which pairs each profile name with its abbreviation (such as HFP, PBAP and MAP)"
+  },
+  {
+   "url": "https://www.bluetooth.com/specifications/assigned-numbers/service-discovery",
+   "why": "The Bluetooth SIG Assigned Numbers section 'SDP Service Class and Profile Identifiers': UUIDs for each BR/EDR profile and service class, with their names"
+  },
+  {
+   "url": "https://bluetooth.com/wp-content/uploads/Files/Specification/Assigned_Numbers.html",
+   "why": "The full Assigned Numbers document as one HTML page, with the SDP service class/profile identifier table and the GATT service names (LE profiles and services)"
+  },
+  {
+   "url": "https://bluetooth.googlesource.com/bluetooth/+/f0543ccfa816e5b4ccb963aa5bcd33ef4057188d/rust/bt-common/src/uuids/service_class.rs",
+   "why": "A Rust source-code table on bluetooth.googlesource.com that maps Bluetooth service class and profile UUIDs to their names, easy for a script to parse"
+  }
+ ]
+}

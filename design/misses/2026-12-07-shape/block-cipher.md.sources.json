@@ -1,0 +1,1620 @@
+{
+ "block-cipher": {
+  "1.1. Document History": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "1.1. Document History"
+   }
+  ],
+  "10. References": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "10. References"
+   }
+  ],
+  "128-bit Block Ciphers": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "128-bit Block Ciphers"
+   }
+  ],
+  "2. Background": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2. Background"
+   }
+  ],
+  "2.1. Attack Models": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2.1. Attack Models"
+   }
+  ],
+  "2.2. Security Goals": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "2.2. Security Goals"
+   }
+  ],
+  "3. Guidance": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "3. Guidance"
+   }
+  ],
+  "3.1. AES Compatibility": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "3.1. AES Compatibility"
+   }
+  ],
+  "4.5. Camellia": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4.5. Camellia"
+   }
+  ],
+  "4.8. Twofish": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4.8. Twofish"
+   }
+  ],
+  "4.9. Serpent": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "4.9. Serpent"
+   }
+  ],
+  "5. 64-bit Block Ciphers": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5. 64-bit Block Ciphers"
+   }
+  ],
+  "5.7. GOST 28147-89": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "5.7. GOST 28147-89"
+   }
+  ],
+  "6. Stream Ciphers": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6. Stream Ciphers"
+   }
+  ],
+  "6.1. Kcipher-2": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6.1. Kcipher-2"
+   }
+  ],
+  "6.2. Rabbit": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "6.2. Rabbit"
+   }
+  ],
+  "64-bit Block Ciphers": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "64-bit Block Ciphers"
+   }
+  ],
+  "7. Acknowledgements": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "7. Acknowledgements"
+   }
+  ],
+  "8. IANA Considerations": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "8. IANA Considerations"
+   }
+  ],
+  "AES Compatibility": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AES Compatibility"
+   }
+  ],
+  "AMEX": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "AMEX"
+   }
+  ],
+  "About CSRC Expand or Collapse": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "About CSRC Expand or Collapse"
+   }
+  ],
+  "Accessibility": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Accessibility"
+   }
+  ],
+  "Acknowledgements": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Acknowledgements"
+   }
+  ],
+  "Activities & Products": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Activities & Products"
+   }
+  ],
+  "All Public Drafts": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All Public Drafts"
+   }
+  ],
+  "All products": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "All products"
+   }
+  ],
+  "Applications": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Applications"
+   }
+  ],
+  "Applied Cybersecurity Division": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Applied Cybersecurity Division"
+   }
+  ],
+  "Associated sites": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Associated sites"
+   }
+  ],
+  "Attack Models": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Attack Models"
+   }
+  ],
+  "Authentication for Confidentiality Modes": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Authentication for Confidentiality Modes"
+   }
+  ],
+  "Authors' Addresses": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Authors' Addresses"
+   }
+  ],
+  "Bank transfer": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bank transfer"
+   }
+  ],
+  "Bestsellers": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Bestsellers"
+   }
+  ],
+  "Block Cipher Modes": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block Cipher Modes"
+   }
+  ],
+  "Block Cipher Techniques": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Block Cipher Techniques"
+   }
+  ],
+  "Books": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Books"
+   }
+  ],
+  "CH-1211 Geneva 20": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CH-1211 Geneva 20"
+   }
+  ],
+  "CSRC MENU": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CSRC MENU"
+   }
+  ],
+  "CSWP": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CSWP"
+   }
+  ],
+  "Call for Comments": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Call for Comments"
+   }
+  ],
+  "Commented version": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Commented version"
+   }
+  ],
+  "Commerce.gov": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Commerce.gov"
+   }
+  ],
+  "Company organization": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Company organization"
+   }
+  ],
+  "Computer Security Division": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Computer Security Division"
+   }
+  ],
+  "Computer Security Resource Center": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Computer Security Resource Center"
+   }
+  ],
+  "Conference Papers": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Conference Papers"
+   }
+  ],
+  "Consolidated version": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Consolidated version"
+   }
+  ],
+  "Cookie policy": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cookie policy"
+   }
+  ],
+  "Copyright": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copyright"
+   }
+  ],
+  "Copyright Notice": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copyright Notice"
+   }
+  ],
+  "Copyrights": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Copyrights"
+   }
+  ],
+  "Create an account": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Create an account"
+   }
+  ],
+  "Cryptographic Standards and Guidelines": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cryptographic Standards and Guidelines"
+   }
+  ],
+  "Cryptographic Technology": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cryptographic Technology"
+   }
+  ],
+  "Customer service": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Customer service"
+   }
+  ],
+  "Cybersecurity and Privacy Applications": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Cybersecurity and Privacy Applications"
+   }
+  ],
+  "Do you need a multi-user copy?": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Do you need a multi-user copy?"
+   }
+  ],
+  "Document History": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Document History"
+   }
+  ],
+  "Drafts for Public Comment": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Drafts for Public Comment"
+   }
+  ],
+  "Edition": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Edition"
+   }
+  ],
+  "Electrical": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Electrical"
+   }
+  ],
+  "Electronics": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Electronics"
+   }
+  ],
+  "Email List": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Email List"
+   }
+  ],
+  "Energy": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Energy"
+   }
+  ],
+  "Environmental Policy": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Environmental Policy"
+   }
+  ],
+  "Events": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Events"
+   }
+  ],
+  "Exhaustive Search": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Exhaustive Search"
+   }
+  ],
+  "Extended version": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Extended version"
+   }
+  ],
+  "FIPS": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FIPS"
+   }
+  ],
+  "FOIA": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "FOIA"
+   }
+  ],
+  "File size": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "File size"
+   }
+  ],
+  "Final Pubs": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Final Pubs"
+   }
+  ],
+  "Forgot password": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forgot password"
+   }
+  ],
+  "Forgot your password?": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Forgot your password?"
+   }
+  ],
+  "Glossary": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Glossary"
+   }
+  ],
+  "Guidelines for Submitting Modes": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Guidelines for Submitting Modes"
+   }
+  ],
+  "Hardware Security Group": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Hardware Security Group"
+   }
+  ],
+  "Health": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Health"
+   }
+  ],
+  "IANA Considerations": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IANA Considerations"
+   }
+  ],
+  "ICS": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ICS"
+   }
+  ],
+  "IEC": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEC"
+   }
+  ],
+  "IEC e-tech magazine": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEC e-tech magazine"
+   }
+  ],
+  "IEC mapping platform": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEC mapping platform"
+   }
+  ],
+  "IEC products and services portal": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEC products and services portal"
+   }
+  ],
+  "IEC website": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IEC website"
+   }
+  ],
+  "IR": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IR"
+   }
+  ],
+  "IT security": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "IT security"
+   }
+  ],
+  "ITL Bulletins": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "ITL Bulletins"
+   }
+  ],
+  "Information": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Information"
+   }
+  ],
+  "Information Quality Standards": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Information Quality Standards"
+   }
+  ],
+  "Information Technology Laboratory": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Information Technology Laboratory"
+   }
+  ],
+  "Information technology": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Information technology"
+   }
+  ],
+  "Informative References": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Informative References"
+   }
+  ],
+  "Intended status": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Intended status"
+   }
+  ],
+  "J. Gilchrist": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "J. Gilchrist"
+   }
+  ],
+  "JCB": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "JCB"
+   }
+  ],
+  "Journal Articles": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Journal Articles"
+   }
+  ],
+  "Just Published": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Just Published"
+   }
+  ],
+  "Just Published Just Published": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Just Published Just Published"
+   }
+  ],
+  "Laws & Regulations": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Laws & Regulations"
+   }
+  ],
+  "Manufacturing": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Manufacturing"
+   }
+  ],
+  "Masked Circuits for Block-Ciphers": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Masked Circuits for Block-Ciphers"
+   }
+  ],
+  "Mastercard": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Mastercard"
+   }
+  ],
+  "Modes Development": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Modes Development"
+   }
+  ],
+  "Multilingual customer service support": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Multilingual customer service support"
+   }
+  ],
+  "National Cybersecurity Center of Excellence": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "National Cybersecurity Center of Excellence"
+   }
+  ],
+  "National Initiative for Cybersecurity Education": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "National Initiative for Cybersecurity Education"
+   }
+  ],
+  "News & Updates": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "News & Updates"
+   }
+  ],
+  "No Fear Act Policy": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "No Fear Act Policy"
+   }
+  ],
+  "Normative References": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Normative References"
+   }
+  ],
+  "Others": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Others"
+   }
+  ],
+  "Our Other Offices": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Our Other Offices"
+   }
+  ],
+  "Overview": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Overview"
+   }
+  ],
+  "PO Box 131": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "PO Box 131"
+   }
+  ],
+  "Pack versions": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pack versions"
+   }
+  ],
+  "Pages": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pages"
+   }
+  ],
+  "Past 2 weeks": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Past 2 weeks"
+   }
+  ],
+  "Past day": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Past day"
+   }
+  ],
+  "Past month": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Past month"
+   }
+  ],
+  "Past week": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Past week"
+   }
+  ],
+  "Paypal": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Paypal"
+   }
+  ],
+  "Pre-release version": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Pre-release version"
+   }
+  ],
+  "Price": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Price"
+   }
+  ],
+  "Privacy Program": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Privacy Program"
+   }
+  ],
+  "Proceed to checkout": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Proceed to checkout"
+   }
+  ],
+  "Products": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Products"
+   }
+  ],
+  "Products by technical area Products by technical area": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Products by technical area Products by technical area"
+   }
+  ],
+  "Project Descriptions": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Project Descriptions"
+   }
+  ],
+  "Projects": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Projects"
+   }
+  ],
+  "Public Comments-Modes Development": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Public Comments-Modes Development"
+   }
+  ],
+  "Publication date": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Publication date"
+   }
+  ],
+  "Publication type": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Publication type"
+   }
+  ],
+  "Publications": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Publications"
+   }
+  ],
+  "Publications Expand or Collapse": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Publications Expand or Collapse"
+   }
+  ],
+  "Redline version": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Redline version"
+   }
+  ],
+  "Requirements Language": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Requirements Language"
+   }
+  ],
+  "SP 800-38A": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38A"
+   }
+  ],
+  "SP 800-38A Addendum": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38A Addendum"
+   }
+  ],
+  "SP 800-38B": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38B"
+   }
+  ],
+  "SP 800-38C": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38C"
+   }
+  ],
+  "SP 800-38D": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38D"
+   }
+  ],
+  "SP 800-38E": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38E"
+   }
+  ],
+  "SP 800-38F": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38F"
+   }
+  ],
+  "SP 800-38G": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SP 800-38G"
+   }
+  ],
+  "Science.gov": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Science.gov"
+   }
+  ],
+  "Scientific Integrity": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Scientific Integrity"
+   }
+  ],
+  "Section 2.2.3": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Section 2.2.3"
+   }
+  ],
+  "Section 4.7": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Section 4.7"
+   }
+  ],
+  "Section 6.3": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Section 6.3"
+   }
+  ],
+  "Sectors": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Sectors"
+   }
+  ],
+  "Secured payment": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Secured payment"
+   }
+  ],
+  "Security & Privacy": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security & Privacy"
+   }
+  ],
+  "Security Considerations": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security Considerations"
+   }
+  ],
+  "Security Engineering and Risk Management": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security Engineering and Risk Management"
+   }
+  ],
+  "Security Goals": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Security Goals"
+   }
+  ],
+  "See all": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "See all"
+   }
+  ],
+  "Share by email": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share by email"
+   }
+  ],
+  "Share ia Email": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share ia Email"
+   }
+  ],
+  "Share to Facebook": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share to Facebook"
+   }
+  ],
+  "Share to LinkedIn": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share to LinkedIn"
+   }
+  ],
+  "Share to X": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Share to X"
+   }
+  ],
+  "Site Privacy": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Site Privacy"
+   }
+  ],
+  "Skip to content": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Skip to content"
+   }
+  ],
+  "Software Security Group": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Software Security Group"
+   }
+  ],
+  "Special Publications": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Special Publications"
+   }
+  ],
+  "Status of This Memo": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Status of This Memo"
+   }
+  ],
+  "Stream Ciphers": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Stream Ciphers"
+   }
+  ],
+  "Subscribe": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Subscribe"
+   }
+  ],
+  "Switzerland": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Switzerland"
+   }
+  ],
+  "Table of Contents": [
+   {
+    "source": "https://potaroo.net/ietf/all-ids/draft-irtf-cfrg-cipher-catalog-01.html",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Table of Contents"
+   }
+  ],
+  "Technologies": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Technologies"
+   }
+  ],
+  "Telecommunications": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Telecommunications"
+   }
+  ],
+  "Terminology and metrology": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terminology and metrology"
+   }
+  ],
+  "Terms & conditions": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Terms & conditions"
+   }
+  ],
+  "Test report form": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Test report form"
+   }
+  ],
+  "Testing": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Testing"
+   }
+  ],
+  "Topics Expand or Collapse": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Topics Expand or Collapse"
+   }
+  ],
+  "Transportation": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Transportation"
+   }
+  ],
+  "USA.gov": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "USA.gov"
+   }
+  ],
+  "Union Pay": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Union Pay"
+   }
+  ],
+  "Value-added products Value-added products": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Value-added products Value-added products"
+   }
+  ],
+  "View or edit cart": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "View or edit cart"
+   }
+  ],
+  "Visa": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Visa"
+   }
+  ],
+  "Vote.gov": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vote.gov"
+   }
+  ],
+  "Vulnerability Disclosure": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Vulnerability Disclosure"
+   }
+  ],
+  "X": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "X"
+   }
+  ],
+  "approved block ciphers": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "approved block ciphers"
+   }
+  ],
+  "check Easy access to purchased standards and related invoice": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "check Easy access to purchased standards and related invoice"
+   }
+  ],
+  "check Favorites list": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "check Favorites list"
+   }
+  ],
+  "check Track status of your standards library": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "check Track status of your standards library"
+   }
+  ],
+  "encryption": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "encryption"
+   }
+  ],
+  "facebook": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "facebook"
+   }
+  ],
+  "govdelivery": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "govdelivery"
+   }
+  ],
+  "https://csrc.nist.gov": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "https://csrc.nist.gov"
+   }
+  ],
+  "instagram": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "instagram"
+   }
+  ],
+  "linkedin": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "linkedin"
+   }
+  ],
+  "mail Share by email": [
+   {
+    "source": "https://webstore.iec.ch/en/publication/10634",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "mail Share by email"
+   }
+  ],
+  "message authentication": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "message authentication"
+   }
+  ],
+  "rss": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rss"
+   }
+  ],
+  "youtube": [
+   {
+    "source": "https://csrc.nist.gov/projects/block-cipher-techniques/bcm",
+    "via": "authority-finds.py (block-cipher.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "youtube"
+   }
+  ]
+ }
+}

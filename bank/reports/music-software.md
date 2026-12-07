@@ -386,3 +386,28 @@ Bit Flip:
 | precision | done | 0 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (94): Furnace, TidalCycles, Orca, Strudel, FoxDot, Serum, Vital, Surge XT, BeepBox, Chrome Music Lab, Korg Gadget, GROOVE, Korg Collection, MicroRhythm, Acoustica, Jam Session, Magnus Choir, NIAONiao Virtual Singer, PPG Phonem, Roland Zenology, TiMidity++, Vocalina, B-Step Sequencer, LaLaVoice, Sinsy, SynthFont, Z-Maestro, Digital Image Processing with Sound, Sound Object Library, IxiQuarks, Zrythm, FamiTracker, LSDj, DefleMask, Dr.T's KCS, Aria Maestosa, Gibber, Overtone, Sardine, Alda, Omnisphere, Sylenth1, Dexed, Yoshimi, Arturia Minimoog V, Wavosaur, Endlesss, Soundation, Koala Sampler, Cubasis, Mockingboard Music Composer, Instant Music, Music 11, Notator, Common Music, Caustic, Music Mouse, Acoustica Mixcraft, Amsynth, AudioDesk, Bank Street Music Writer, Bol Processor, Canorus, Cmajor, DirectMusic Producer, Director Musices, Experiments in Musical Intelligence, Flat.io, Frescobaldi, Glicol, Harmony Assistant, ixi lang, Jokosher, Logic Express, MAGIX Samplitude, MachFive, MagicScore, MetaSynth, MidiEditor, Opusmodus, Orion Studio, Power Tab Editor, Pyramix, RiffWorks, Rubato Composer, Sound Designer II, ScoreCloud Studio, Sequoia, SoundEdit, Adobe Soundbooth, Soundtrack Pro, Synapse Audio Orion, UPIC, WinScore.
+- Folded into an existing answer as an alias (1): Cubase Score -> Cubase.
+- Rejected to design/inbox-rejected/music-software.md: 3.
+- Left for you in the Inbox: 21 (21 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:22 UTC (Sonnet; precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): ScoreCloud Express (Edition/version of ScoreCloud, a variant of another product rather than a separate kind; should be the ScoreCloud entry.); Macne series (Listed in Wikipedia software synthesizers category, but it is a series of Vocaloid-like voice products (Macne Nana, Petit etc.), singing voice synths in the Vocaloid family. It is a product line, not a single program; borderline, rejected as a series name rather than a named program.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): SpectraLayers, Ocenaudio, GoldWave, Antescofo, BIAS Peak, Cubasic, EarSketch, Ocarina, LUNA.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/music-software.md: 0.
+- Left for you in the Inbox: 14 (14 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:45 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): ScoreCloud Express (Listed on List of scorewriters, but it is an edition of ScoreCloud, a variant of another answer (ScoreCloud), not a separate program.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Macne series, gLogic.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/music-software.md: 7.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

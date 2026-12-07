@@ -1,0 +1,195 @@
+# Missed-guess triage: intel-microarchitecture.md (2026-12-07)
+
+## intel-microarchitecture · Name an Intel microarchitecture
+
+- 10th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 11th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 12th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 13th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 14th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 1st gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 2nd Generation Intel Xeon Scalable Processors (×1): not an answer: A product line name, not a microarchitecture.
+- 2nd gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 3rd gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 4th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 5th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 6th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 7th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 8th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- 9th gen (×1): not an answer: A generation number, not a named microarchitecture.
+- A100/A110 (×1): not an answer: Intel Atom chipset/SoC model names, not core microarchitectures.
+- About (×1): not an answer: Page text, not a microarchitecture.
+- Atom CE (×1): not an answer: A consumer-electronics product family brand, not a microarchitecture.
+- Bold names are microarchitectures (×1): not an answer: Instruction text, not a microarchitecture.
+- Bonnell Saltwell (×1): **to the Inbox** as Bonnell Saltwell (race): Both are real Intel Atom core microarchitectures (Bonnell and Saltwell).
+- Celeron Examples (×1): not an answer: Celeron is a brand and 'Examples' is page text.
+- Clearwater Forest (×1): not an answer: A processor product codename (Xeon), not a core microarchitecture name.
+- Coffee Lake Refresh (×1): **to the Inbox** as Coffee Lake Refresh (leak): A real Intel microarchitecture refresh of Coffee Lake, used in 8th/9th gen chips.
+- Core 2 (×1): **to the Inbox** as Core 2 (npe): The Core 2 family of Intel microarchitectures (Conroe, Merom, Penryn).
+- Core Ultra 1st gen (×1): not an answer: A brand and generation label, not a named microarchitecture.
+- Core i3 (×1): not an answer: A processor brand, not a microarchitecture.
+- Core i5 (×1): not an answer: A processor brand, not a microarchitecture.
+- Core i7 (×1): not an answer: A processor brand, not a microarchitecture.
+- Core i7-49xx Extreme (×1): not an answer: A product model line, not a microarchitecture.
+- Current products (×1): not an answer: Page text, not a microarchitecture.
+- Cypress Cove [ 47 ] [ 48 ] (×1): the model's name 'Cypress Cove' is already in the bank: A real Intel core microarchitecture, a 14nm backport of Willow Cove; citation markers are page text.
+- DEBSOURCES (×1): not an answer: Debian source-package repository, not an Intel microarchitecture.
+- Documentation (×1): not an answer: Page text, not a microarchitecture.
+- Efficient Performance (×1): not an answer: A generic phrase describing hybrid core roles, not a named microarchitecture.
+- Enhanced Pentium M (×1): **to the Inbox** as Enhanced Pentium M (race): A real Intel core microarchitecture family (Yonah-era) listed in Intel's core history.
+- Fabri ­ cation process (×1): not an answer: Page text about fabrication, not a microarchitecture.
+- GNU AGPLv3+ (×1): not an answer: A software license, not an Intel microarchitecture.
+- Gemini Lake Refresh (×1): **to the Inbox** (judge unsure) as Gemini Lake Refresh (race): A platform codename whose core is Goldmont Plus; unclear whether it counts as a core microarchitecture.
+- Git (×1): not an answer: A version control system, not an Intel microarchitecture.
+- Golden Cove Raptor Cove (×1): the model's name 'Golden Cove' is already in the bank: Two real Intel P-core microarchitectures (Golden Cove, Raptor Cove) run together; Golden Cove is named.
+- Goldmont Plus [ 66 ] (×1): the model's name 'Goldmont Plus' is already in the bank: A real Intel Atom-class core microarchitecture; citation markers are page text.
+- Gracemont Crestmont (×1): the model's name 'Gracemont' is already in the bank: Gracemont is a real Intel E-core microarchitecture; Crestmont is also real.
+- Haswell Broadwell (×1): the model's name 'Haswell' is already in the bank: Haswell is a real Intel core microarchitecture; Broadwell is also real.
+- Home (×1): not an answer: Page text, not a microarchitecture.
+- IBM Personal Computer (×1): not an answer: An IBM computer, not an Intel microarchitecture.
+- Intel 18A and/or TSMC N2P (×1): not an answer: Process node names, not microarchitectures.
+- Intel 3 (×1): not an answer: A process node name, not a microarchitecture.
+- Intel 4 (×1): not an answer: A process node name, not a microarchitecture.
+- Intel 4 + TSMC N6 (×1): not an answer: Process node names, not a microarchitecture.
+- Intel 7 (×1): not an answer: A process node name, not a microarchitecture.
+- Intel 7 "}},"i":0}}]}'> [ c ] (×1): not an answer: Junk text with markup fragments, not a microarchitecture name.
+- Intel Automated Relational Knowledgebase (×1): not an answer: Not a CPU microarchitecture; it resembles a made-up expansion of Intel ARK, the product database.
+- Intel Core microarchitecture (×1): **to the Inbox** as Core (off-by-one): Intel's 2006 Core microarchitecture, the family behind Core 2 processors.
+- Intel Nehalem microarchitecture (×1): the model's name 'Nehalem' is already in the bank: Intel's 2008 microarchitecture succeeding Core, used in first-generation Core i7.
+- Intel Sandy Bridge microarchitecture (×1): the model's name 'Sandy Bridge' is already in the bank: Intel's 2011 microarchitecture used in second-generation Core processors.
+- Intel Xeon Scalable Processors (×1): not an answer: A product line name, not a named microarchitecture.
+- Intel processors (×1): not an answer: Generic category, not a named microarchitecture.
+- Intels nächste Server-Chipsätze mit SAS-6G-RAID-Adaptern (×1): not an answer: German phrase about server chipsets and RAID adapters, not a microarchitecture.
+- Italic names are future processors (×1): not an answer: Page text explaining a table convention, not a microarchitecture.
+- Ivy Bridge-based (×1): the model's name 'Ivy Bridge' is already in the bank: Intel's 2012 22nm microarchitecture, the shrink of Sandy Bridge.
+- LGA 1150 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA 1151 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA 1155 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA 1567 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA 2011 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA 2011-3 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA 3647 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA1356 (×1): not an answer: A CPU socket, not a microarchitecture.
+- LGA2011 (×1): not an answer: A CPU socket, not a microarchitecture.
+- List of AMD CPU microarchitectures (×1): not an answer: A page title for AMD, not an Intel microarchitecture.
+- List of Intel CPU microarchitectures (×1): not an answer: A page title listing microarchitectures, not one itself.
+- List of Intel processors (×1): not an answer: A page title, not a microarchitecture.
+- Marvell Technology Group XScale microarchitecture (×1): the model's name 'XScale' is **in the Inbox only: still rejected in play**: An ARM core design Intel developed from StrongARM and sold to Marvell in 2006.
+- Microarchitecture (×1): not an answer: Generic term, not a named microarchitecture.
+- Microarchitectures (×1): not an answer: Generic plural term, not a named microarchitecture.
+- National Semiconductor (×1): not an answer: A chip company, not an Intel CPU microarchitecture.
+- Nehalem Westmere (×1): the model's name 'Nehalem' is already in the bank: Nehalem and Westmere are both Intel CPU microarchitectures (Westmere is the 32nm shrink of Nehalem).
+- PTS (×1): not an answer: Not an Intel microarchitecture name.
+- Pentium Examples (×1): not an answer: Page text, not a microarchitecture.
+- Pentium III Xeon (×1): not an answer: A server CPU product line based on the P6 microarchitecture, not a microarchitecture name itself.
+- Pentium Original i586 (×1): the model's name 'P5' is already in the bank: P5 is the codename for the original Pentium (i586) microarchitecture.
+- Physical Address Extension (×1): not an answer: A memory addressing feature, not a microarchitecture.
+- Process–architecture–optimization model (×1): not an answer: Intel's development strategy model, not a microarchitecture.
+- Sandy Bridge Ivy Bridge (×1): the model's name 'Sandy Bridge' is already in the bank: Sandy Bridge is an Intel CPU microarchitecture (Ivy Bridge is also one).
+- Sandy Bridge-based (×1): the model's name 'Sandy Bridge' is already in the bank: Sandy Bridge is an Intel CPU microarchitecture; 'based' is just extra wording.
+- Sapphire Rapids-HBM (×1): the model's name 'Sapphire Rapids' is **in the Inbox only: still rejected in play**: Sapphire Rapids is an Intel CPU microarchitecture; the HBM suffix denotes a variant.
+- Sapphire Rapids-SP (×1): the model's name 'Sapphire Rapids' is **in the Inbox only: still rejected in play**: Sapphire Rapids is an Intel CPU microarchitecture; the SP suffix denotes a server variant.
+- Sapphire Rapids-WS (×1): the model's name 'Sapphire Rapids' is **in the Inbox only: still rejected in play**: Sapphire Rapids is an Intel CPU microarchitecture; the WS suffix denotes a workstation variant.
+- Search (×1): not an answer: Website UI text, not a microarchitecture.
+- Silvermont Airmont (×1): the model's name 'Silvermont' is already in the bank: Silvermont is an Intel low-power (Atom) microarchitecture; Airmont is also one.
+- Skip Quicknav (×1): not an answer: Website navigation text, not a microarchitecture.
+- Skylake Cannon Lake (×1): the model's name 'Skylake' is already in the bank: Skylake is an Intel CPU microarchitecture (Cannon Lake is also one).
+- Stats (×1): not an answer: Website text, not a microarchitecture.
+- Strike-through indicates cancelled processors (×1): not an answer: Table footnote text, not a microarchitecture.
+- Sunny Cove Cypress Cove (×1): the model's name 'Sunny Cove' is already in the bank: Sunny Cove is an Intel CPU microarchitecture (Cypress Cove is its 14nm backport).
+- Sunny Cove [ 49 ] (×1): the model's name 'Sunny Cove' is already in the bank: Sunny Cove is an Intel CPU microarchitecture; the bracketed number is a citation marker.
+- TSMC N3B (×1): not an answer: A TSMC process node, not an Intel microarchitecture.
+- Template:Intel processor roadmap (×1): not an answer: Wiki template page title, not a microarchitecture.
+- The Debsources developers (×1): not an answer: A group of people, not a microarchitecture.
+- Transient execution CPU vulnerability (×1): not an answer: A class of security vulnerability, not a microarchitecture.
+- VCS (×1): not an answer: Version control system, not an Intel CPU microarchitecture.
+- X e (×1): not an answer: Intel Xe is a GPU microarchitecture, not a CPU core microarchitecture.
+- Xeon Nehalem-based (×1): the model's name 'Nehalem' is already in the bank: Nehalem is a named Intel CPU microarchitecture; 'Xeon' and 'based' are descriptive wording.
+- adding missing information (×1): not an answer: Page text, not a microarchitecture.
+- arch (×1): not an answer: Generic abbreviation, not a named microarchitecture.
+- area (×1): not an answer: Generic word, not a microarchitecture.
+- asm (×1): not an answer: Assembly language abbreviation, not a microarchitecture.
+- bfloat16 (×1): not an answer: Numeric data format, not a CPU microarchitecture.
+- by page (×1): not an answer: Page text, not a microarchitecture.
+- chip select (×1): not an answer: Hardware signal term, not a microarchitecture.
+- code name (×1): not an answer: Generic phrase, not a named microarchitecture.
+- copyright and licenses (×1): not an answer: Page text, not a microarchitecture.
+- download (×1): not an answer: Generic word, not a microarchitecture.
+- duplicates (×1): not an answer: Generic word, not a microarchitecture.
+- embedded (×1): not an answer: Product line descriptor, not a named microarchitecture.
+- executable-space protection (×1): not an answer: Security feature, not a microarchitecture.
+- file content (×1): not an answer: Generic phrase, not a microarchitecture.
+- i3-6xxx (×1): not an answer: Product model pattern, not a named microarchitecture.
+- i3-7xxx (×1): not an answer: Product model pattern, not a named microarchitecture.
+- i3-8xxx (×1): not an answer: Product model pattern, not a named microarchitecture.
+- i386 SX (×1): not an answer: 386SX is a bus-width variant of the 80386 core, not a separate microarchitecture.
+- i486 SX (×1): not an answer: 486SX is a variant of the i486 core with the FPU disabled, not a separate microarchitecture.
+- i5-6xxx (×1): not an answer: Product model pattern, not a named microarchitecture.
+- i5-7xxx (×1): not an answer: Product model pattern, not a named microarchitecture.
+- i5-8xxx (×1): not an answer: Product model pattern, not a named microarchitecture.
+- i7-67xx (×1): not an answer: A Core i7 model-number pattern, not a named microarchitecture.
+- i7-6xxx (×1): not an answer: A Core i7 model-number pattern, not a named microarchitecture.
+- i7-7xxx (×1): not an answer: A Core i7 model-number pattern, not a named microarchitecture.
+- i7-87xx (×1): not an answer: A Core i7 model-number pattern, not a named microarchitecture.
+- i7-8xxx (×1): not an answer: A Core i7 model-number pattern, not a named microarchitecture.
+- i9-8xxx (×1): not an answer: A Core i9 model-number pattern, not a named microarchitecture.
+- in suites (×1): not an answer: Not an Intel microarchitecture; it reads as English or test-suite text.
+- include (×1): not an answer: A C preprocessor directive, not an Intel microarchitecture.
+- lib- (×1): not an answer: A fragment of a library name, not an Intel microarchitecture.
+- lib1 (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- lib2 (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- lib3 (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- lib6 (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- liba (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libb (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libc (×1): not an answer: The C standard library, not an Intel microarchitecture.
+- libd (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libe (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libf (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libg (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libh (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libi (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libj (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libk (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libl (×1): not an answer: A generic placeholder name, not an Intel microarchitecture.
+- libm (×1): not an answer: Not a named Intel microarchitecture; it is a math library name or typed noise.
+- libn (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libo (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libp (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libq (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libr (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libs (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libt (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libu (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libv (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libw (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libx (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- liby (×1): not an answer: Not a named Intel microarchitecture; it is typed noise.
+- libz (×1): not an answer: Not a named Intel microarchitecture; it is the zlib library name.
+- links (×1): not an answer: A text-mode web browser, not an Intel microarchitecture.
+- linux (×1): not an answer: An operating system kernel, not an Intel microarchitecture.
+- lockstep (×1): not an answer: A redundancy technique, not an Intel microarchitecture.
+- macro-op fusion (×1): not an answer: A decode-time optimisation technique, not a named microarchitecture.
+- micro-op fusion (×1): not an answer: A pipeline optimisation technique, not a named microarchitecture.
+- microarchitectures (×1): not an answer: A generic plural term, not a named instance.
+- multi-core (×1): not an answer: A generic processor design term, not a named microarchitecture.
+- new micro-architecture (×1): not an answer: A generic phrase, not a named microarchitecture.
+- out-of-order execution (×1): not an answer: An execution technique, not a named microarchitecture.
+- parent folder (×1): not an answer: A filesystem concept, not a microarchitecture.
+- pipeline (×1): not an answer: A generic CPU design concept, not a named microarchitecture.
+- process technology (×1): not an answer: A general term for semiconductor fabrication nodes, not a named Intel microarchitecture.
+- process–architecture–optimization model (×1): not an answer: Intel's development-cadence model, not a microarchitecture.
+- protected mode (×1): not an answer: An x86 CPU operating mode, not a microarchitecture.
+- qa-debsources@lists.alioth.debian.org (×1): not an answer: An email address, not a CPU microarchitecture.
+- shadow register architecture (×1): not an answer: A generic design feature, not a named Intel core microarchitecture.
+- size (×1): not an answer: A generic word, not a microarchitecture.
+- sources (×1): not an answer: A generic word, not a microarchitecture.
+- speed step (×1): not an answer: Intel's power-management technology, not a core microarchitecture.
+- super-scalar (×1): not an answer: A general CPU design technique, not a named microarchitecture.
+- tick-tock schedule (×1): not an answer: Intel's development cadence, not a microarchitecture.
+- tick/tock (×1): not an answer: Intel's development cadence name, not a microarchitecture.
+- tick/tock or Process/Architecture/Optimization (×1): not an answer: Two development-model names, not a microarchitecture.
+- tick–tock model (×1): not an answer: Intel's development cadence model, not a microarchitecture.
+- view license information (×1): not an answer: A UI or menu phrase, not a microarchitecture.
+- x86 (×1): not an answer: An instruction set architecture family, not a named core microarchitecture.
+- x86 ULV (×1): not an answer: ULV means ultra-low voltage, a power class rather than a named Intel microarchitecture.

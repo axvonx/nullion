@@ -1,0 +1,26 @@
+{
+ "AF_BRIDGE": [
+  {
+   "source": "https://manpages.debian.org/trixie/manpages/address_families.7.en.html",
+   "text": "AF_BRIDGE",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AF_MPLS": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AF_SECURITY": [
+  {
+   "source": "https://manpages.debian.org/trixie/manpages/address_families.7.en.html",
+   "text": "AF_SECURITY",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

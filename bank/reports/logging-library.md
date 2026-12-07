@@ -220,3 +220,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/logging-library.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 8/10, second sample 1/1; flagged (stayed in the Inbox): debug (Bare 'debug' is a log level / generic word; the npm 'debug' library exists but the name is a common English word and too generic, and the evidence lines are for the level/debug logging concept.); tint (Listed on awesome-go logging, but 'tint' (lmittmann/tint) is a slog handler that colors output, not a logging library itself, and the name is a common English word, too generic.))
+
+- Accepted into their suggested tiers as (auto), no source names them (9): python-json-logger, Logfire, CocoaLumberjack, glg, go-log, log15, Signale, XCGLogger, Yell.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/logging-library.md: 1.
+- Left for you in the Inbox: 9 (9 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): Loggifier, caarlos0/log, kotlin-logging, SwiftyBeaver, swift-log, EasyLogger, charmbracelet/log, phuslu/log, zkits-logger.
+- Folded into an existing answer as an alias (1): Apache Log4j 2 -> log4j.
+- Rejected to design/inbox-rejected/logging-library.md: 12.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,545 @@
+# Missed-guess triage: arm-core.md (2026-12-06)
+
+## arm-core · Name an ARM core
+
+- 40G (×1): not an answer: Not a named ARM core; it doesn't match any known ARM core or SoC designation.
+- 6s 4G Gen 1/2 (×1): not an answer: A Qualcomm Snapdragon SoC family name, not an ARM core design.
+- 720G (×1): not an answer: A Qualcomm Snapdragon SoC, not an ARM core design.
+- 750G (×1): not an answer: A Qualcomm Snapdragon SoC, not an ARM core design.
+- 778G (×1): not an answer: A Qualcomm Snapdragon SoC, not an ARM core design.
+- 7s/7+ Gen 3 (×1): not an answer: Qualcomm Snapdragon SoC naming, not an ARM core design.
+- A series (×1): not an answer: A vague product-line phrase, not a specific named core.
+- A10 (×1): not an answer: Apple's A10 is an SoC, and no ARM core is named A10.
+- A10X (×1): not an answer: An Apple SoC, not an ARM core design.
+- A12X/A12Z (×1): not an answer: Apple SoCs, not ARM core designs.
+- A133 (×1): not an answer: An Allwinner SoC, not an ARM core design.
+- A16 (×1): not an answer: An Apple SoC, not an ARM core design.
+- A17 (×1): **to the Inbox** as Cortex-A17 (race): Cortex-A17 is a real licensed ARM core (ARMv7-A, 2014), though it is fairly obscure.
+- A1x (×1): not an answer: Not a recognised ARM core or product name.
+- A2x (×1): not an answer: Not a recognised ARM core; it is a vague family pattern.
+- A333 (×1): not an answer: An Allwinner SoC, not an ARM core design.
+- A4 (×1): not an answer: Apple's A4 is an SoC, and no ARM core is named A4.
+- A5 (×1): the model's name 'Cortex-A5' is already in the bank: Cortex-A5 is a real licensed ARM core, though it is fairly obscure.
+- A523 (×1): not an answer: An Allwinner SoC, not an ARM core design.
+- A5X (×1): not an answer: An Apple SoC, not an ARM core design.
+- A6 (×1): not an answer: Apple's A6 is an SoC, and no ARM core is named A6.
+- A64FX (×1): **to the Inbox** as A64FX (race): Fujitsu's A64FX is an Arm-architecture CPU core design, though it is a niche HPC part.
+- A6X (×1): not an answer: An Apple SoC, not an ARM core design.
+- A7 (×1): the model's name 'Cortex-A7' is already in the bank: Cortex-A7 is a real licensed ARM core, widely used in big.LITTLE designs.
+- A733 (×1): not an answer: An Allwinner SoC, not an ARM core design.
+- A8 (×1): not an answer: Apple's A8 is a system-on-chip, not a named ARM core design.
+- A80 (×1): not an answer: No ARM core design named A80 is known.
+- A8X (×1): not an answer: Apple's A8X is a system-on-chip, not an ARM core design.
+- A9 (×1): not an answer: As a standalone name it denotes Apple's A9 system-on-chip, so it is ambiguous and not a clear core name.
+- A9X (×1): not an answer: Apple's A9X is a system-on-chip, not an ARM core design.
+- AArch32 (×1): not an answer: AArch32 is an execution state of the ARM architecture, not a core design.
+- AArch64 (×1): not an answer: AArch64 is an execution state of the ARM architecture, not a core design.
+- AM1x (×1): not an answer: The AM1x is a Texas Instruments processor family, not an ARM core design.
+- AMD (×1): not an answer: AMD is a chip company and not an ARM core design.
+- AML8726 (×1): not an answer: The AML8726 is an Amlogic system-on-chip, not an ARM core design.
+- ARM (×1): not an answer: ARM is the company name, not a named core design.
+- ARM C-series (×1): not an answer: C-series is a loose marketing grouping, not a specific named core design.
+- ARM Cortex-A (×1): not an answer: Cortex-A is a processor profile family name, not a specific core.
+- ARM Cortex-A12 (×1): **to the Inbox** as ARM Cortex-A12 (leak): Cortex-A12 is a real ARM application core released in 2011.
+- ARM Cortex-A15 (×1): **to the Inbox** as ARM Cortex-A15 (npe): Cortex-A15 is a real, widely used ARM application core.
+- ARM Cortex-A17 (×1): **to the Inbox** as ARM Cortex-A17 (leak): Cortex-A17 is a real ARM application core, a refinement of the Cortex-A12.
+- ARM Cortex-A5 (×1): **to the Inbox** as ARM Cortex-A5 (leak): Cortex-A5 is a real, low-power ARM application core.
+- ARM Cortex-A7 (×1): **to the Inbox** as ARM Cortex-A7 (npe): Cortex-A7 is a real ARM core, well known from big.LITTLE designs.
+- ARM Cortex-A8 (×1): **to the Inbox** as ARM Cortex-A8 (npe): Cortex-A8 is a real, widely deployed ARM application core.
+- ARM Cortex-A9 (×1): **to the Inbox** as ARM Cortex-A9 (npe): Cortex-A9 is a real, widely deployed ARM application core.
+- ARM Cortex-M (×1): **to the Inbox** as ARM Cortex-M (npe): Cortex-M is a real ARM core family for microcontrollers.
+- ARM Cortex-R (×1): **to the Inbox** as ARM Cortex-R (leak): Cortex-R is a real ARM core family for real-time systems.
+- ARM Holdings (×1): not an answer: ARM Holdings is the company, not a core design.
+- ARM family (×1): not an answer: The phrase names a broad architecture family, not a specific core.
+- ARM1-3 (×1): the model's name 'ARM1' is already in the bank: ARM1, ARM2 and ARM3 were the first ARM processors from Acorn in the 1980s.
+- ARM10 (×1): **to the Inbox** as ARM10 (race): ARM10 is a real ARM core family (ARM1020E, ARM10TDMI) from ARM's 10th-generation line.
+- ARM10E (×1): **to the Inbox** as ARM10E (race): ARM10E is the named ARM10 variant (e.g. ARM1020E, ARM1022E) with enhanced DSP instructions.
+- ARM11 (×1): **to the Inbox** as ARM11 (npe): ARM11 is a well-known ARMv6 core family (e.g. ARM1176JZ-S) used in early smartphones.
+- ARM2aS (×1): **to the Inbox** as ARM2aS (race): ARM2aS is a real ARM2 variant core with a hardware SWP instruction, used in Acorn machines.
+- ARM600 (×1): **to the Inbox** as ARM600 (leak): ARM600 is a real ARM6-family processor used in Acorn systems such as the Archimedes.
+- ARM610 (×1): **to the Inbox** as ARM610 (leak): ARM610 is a real ARM6-family core, notably used in the Acorn RISC PC.
+- ARM710 (×1): **to the Inbox** as ARM710 (leak): ARM710 is a real ARM7-family core with an integrated cache and MMU.
+- ARM710T (×1): **to the Inbox** as ARM710T (leak): ARM710T is a real ARM7-family core adding Thumb support to the ARM710.
+- ARM710a (×1): **to the Inbox** as ARM710a (race): ARM710a is a real ARM710 variant core, the ARM7 family's cached Thumb-capable design.
+- ARM7EJ (×1): **to the Inbox** as ARM7EJ-S (race): ARM7EJ-S is a real ARM7-family core with Jazelle and DSP extensions.
+- ARM7T (×1): not an answer: Informal shorthand for the ARM7TDMI family, not a distinct named core design, so unsure.
+- ARM8 (×1): **to the Inbox** as ARM8 (leak): ARM8 is a real ARM core (ARM810), a pipelined successor to the ARM7 family.
+- ARM966E-S (×1): **to the Inbox** as ARM966E-S (race): ARM966E-S is a real ARM9E-family synthesizable core for embedded SoCs.
+- ARM968E-S (×1): **to the Inbox** as ARM968E-S (race): ARM968E-S is a real ARM9E-family core for embedded microcontrollers.
+- ARM996HS (×1): **to the Inbox** as ARM996HS (heisenbug): ARM996HS is a real ARM9-family core, a high-speed variant used in SoCs.
+- ARM9E (×1): **to the Inbox** as ARM9E (race): ARM9E is the ARM9E family designation covering ARM946E-S and similar cores.
+- ARM9T (×1): **to the Inbox** as ARM9T (race): ARM9T is the ARM9 family designation for Thumb-capable cores such as ARM920T and ARM9TDMI.
+- ARMv4T (×1): not an answer: This is an architecture version, not a named processor core design.
+- ARMv5TE (×1): not an answer: This is an architecture version, not a named processor core design.
+- ARMv5TEJ (×1): not an answer: This is an architecture version, not a named processor core design.
+- ARMv6 / ARMv7-A (×1): not an answer: These are architecture versions and profiles, not named processor core designs.
+- ARMv6K (×1): not an answer: This is an architecture variant, not a named processor core design.
+- ARMv6T2 (×1): not an answer: This is an architecture version, not a named processor core design.
+- ARMv6Z (×1): not an answer: This is an architecture variant, not a named processor core design.
+- ARMv7-A (×1): not an answer: This is an architecture profile, not a named processor core design.
+- ARMv7-M (×1): not an answer: This is an architecture profile, not a named core design; the Cortex-M3 and M4 implement it.
+- ARMv7E-M (×1): not an answer: This is an architecture profile, not a named core design; the Cortex-M4 implements it.
+- ARMv8-A (×1): not an answer: This is an architecture version, not a named core design.
+- ARMv8-R (×1): not an answer: This is an architecture profile, not a named core design.
+- ARMv8.1-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv8.2-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv8.3-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv8.4-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv8.5-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv8.6-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv8.7-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv9-A (×1): not an answer: This is an architecture version, not a named core design.
+- ARMv9.0-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv9.2-A (×1): not an answer: This is an architecture revision, not a named core design.
+- ARMv9.3-A (×1): not an answer: This is an architecture revision, not a named core design.
+- AT91CAP7 (×1): not an answer: This is an Atmel chip family, not a core design; the core is ARM-based but the answer names the product.
+- AT91CAP9 (×1): not an answer: This is an Atmel chip family, not a core design; the core is ARM-based but the answer names the product.
+- ATM702 x (×1): not an answer: This is not a recognisable ARM core or product name.
+- AWS (×1): not an answer: This is a cloud company, not an ARM core design.
+- AWS Graviton (×1): not an answer: This is an Amazon server chip family, not a core design; it uses licensed Neoverse cores.
+- AWS Graviton2 (×1): not an answer: This is an Amazon server chip, not a core design; it uses licensed Neoverse cores.
+- AWS Graviton3 (×1): not an answer: This is an Amazon server chip, not a core design; it uses licensed Neoverse cores.
+- AWS Graviton4 (×1): not an answer: This is an Amazon server chip, not a core design; it uses licensed Neoverse cores.
+- AWS Graviton5 (×1): not an answer: This is an Amazon server chip, not a core design; it uses licensed Neoverse cores.
+- Actel (×1): not an answer: This is an FPGA company, not an ARM core design.
+- Actions (×1): not an answer: Actions is a chip company, not an ARM core design.
+- Actions ATM702x (×1): not an answer: An SoC model, not a processor core design.
+- Actions GT7 (×1): not an answer: An SoC model, not a processor core design.
+- Alibaba (×1): not an answer: Alibaba's XuanTie cores are RISC-V, not ARM, and Alibaba is a company name.
+- Allwinner (×1): not an answer: Allwinner is a chip company, not a core design.
+- Allwinner A133 (×1): not an answer: An SoC model, not a processor core design.
+- Allwinner A1x (×1): not an answer: An SoC family name, not a processor core design.
+- Allwinner A2x (×1): not an answer: An SoC family name, not a processor core design.
+- Allwinner A333 (×1): not an answer: An SoC model, not a processor core design.
+- Allwinner A523 (×1): not an answer: An SoC model, not a processor core design.
+- Allwinner A733 (×1): not an answer: An SoC model, not a processor core design.
+- Allwinner A80 (×1): not an answer: An SoC model, not a processor core design.
+- Amber (×1): not an answer: An open-source ARM-compatible clean-room core, not an ARM or licensed ARM design, so unsure.
+- Amlogic (×1): not an answer: Amlogic is a chip company, not a core design.
+- Amlogic AML8726 (×1): not an answer: An SoC model, not a processor core design.
+- Amlogic M805 (×1): not an answer: An SoC model, not a processor core design.
+- Amlogic S922X (×1): not an answer: An SoC model, not a processor core design.
+- Ampere (×1): not an answer: Ampere is a company name, not a core design.
+- Ampere Altra (×1): not an answer: A server SoC product, not a core design.
+- Ampere eMAG (×1): not an answer: A server system or SoC product, not a core design.
+- Apple (×1): not an answer: Apple is a company name, not a core design.
+- Apple A11 (×1): not an answer: An SoC model, not a processor core design.
+- Apple A12 (×1): not an answer: An SoC model, not a processor core design.
+- Apple A12X (×1): not an answer: An SoC model, not a processor core design.
+- Apple A12Z (×1): not an answer: An SoC model, not a processor core design.
+- Apple A13 (×1): not an answer: A13 is an Apple SoC name, not a core design; its cores are Lightning and Thunder.
+- Apple A14 (×1): not an answer: A14 is an Apple SoC name, not a core design.
+- Apple A15 (×1): not an answer: A15 is an Apple SoC name, not a core design.
+- Apple A16 (×1): not an answer: A16 is an Apple SoC name, not a core design.
+- Apple A17 Pro (×1): not an answer: A17 Pro is an Apple SoC name, not a core design.
+- Apple A18 (×1): not an answer: A18 is an Apple SoC name, not a core design.
+- Apple A4 (×1): not an answer: A4 is an Apple SoC name, not a core design.
+- Apple A5 (×1): not an answer: A5 is an Apple SoC name, not a core design.
+- Apple A6 (×1): not an answer: A6 is an Apple SoC name; its Swift core is the core design.
+- Apple A7 (×1): not an answer: A7 is an Apple SoC name; its Cyclone core is the core design.
+- Apple M3 (×1): not an answer: M3 is an Apple SoC name, not a core design.
+- Apple M4 (×1): not an answer: M4 is an Apple SoC name, not a core design.
+- Application (×1): not an answer: Not a core design name.
+- Applied (×1): not an answer: Not a core design name.
+- Applied Micro (×1): not an answer: A chip company, not a core design.
+- Arm (×1): not an answer: The company, not a named core design.
+- Arm Holdings (×1): not an answer: The company, not a named core design.
+- Aspeed AST2400 (×1): not an answer: A BMC SoC, not a core design.
+- Atmel SAMA5D3 (×1): not an answer: A microcontroller SoC, not a core design.
+- Avalanche (×1): **to the Inbox** as Avalanche (race): Apple's ARMv8.x performance core design, used in its A15-era SoCs.
+- BCM21xxx (×1): not an answer: A Broadcom SoC family, not a core design.
+- BCM2711 (×1): not an answer: A Broadcom SoC, not a core design.
+- BCM2835 (×1): not an answer: A Broadcom SoC, not a core design.
+- BCM2836 (×1): not an answer: A Broadcom SoC, not a core design.
+- BCM2837 (×1): not an answer: A Broadcom SoC, not a core design.
+- Broadcom (×1): not an answer: Broadcom is a chip company that uses ARM cores, not an ARM core design.
+- Bulverde (×1): not an answer: Bulverde is an Intel PXA27x application processor built on the XScale core, not an ARM core design.
+- C1 (×1): **to the Inbox** as Arm C1 (race): Arm's C1 CPU cluster (C1-Ultra, C1-Premium, C1-Pro, C1-Nano) was announced in 2025 as part of Lumex.
+- C2-Pro (×1): not an answer: I am not confident Arm has released a C2-Pro core, so I cannot verify it as a real named design.
+- Cache (×1): not an answer: Cache is a memory component, not a processor core.
+- Cavium (×1): not an answer: Cavium is a semiconductor company, not a core design.
+- Cavium CNS3xxx (×1): not an answer: CNS3xxx is a Cavium SoC family, not an ARM core design.
+- Cavium ThunderX (×1): not an answer: ThunderX is a Cavium server processor line using a custom ARMv8-compatible core, which is not a named ARM core design.
+- Clock rate (×1): not an answer: Clock rate is a property of a processor, not a core design.
+- Company (×1): not an answer: Company is not a core design.
+- Core (×1): not an answer: Core is a generic term, not a named core design.
+- Cortex (×1): not an answer: Cortex is the umbrella family name, not a specific core.
+- Cortex-A (×1): not an answer: Cortex-A is the application-profile series name, not a specific core.
+- Cortex-A12 (×1): **to the Inbox** as Cortex-A12 (leak): Cortex-A12 is a real ARMv7-A application core from 2010.
+- Cortex-A17 (×1): already added to the Inbox earlier in this run: Cortex-A17 is a real ARMv7-A application core, successor to the A12.
+- Cortex-A34 (×1): **to the Inbox** as Cortex-A34 (race): Cortex-A34 is a real low-power Armv8-A application core announced in 2017.
+- Cortex-M (×1): not an answer: Cortex-M is the microcontroller profile series name, not a specific core.
+- Cortex-M33F (×1): the model's name 'Cortex-M33' is already in the bank: Cortex-M33 is a real Armv8-M microcontroller core; the F suffix denotes the optional FPU configuration.
+- Cortex-M4F (×1): the model's name 'Cortex-M4' is already in the bank: Cortex-M4 is a very widely known microcontroller core; the F suffix denotes the optional FPU configuration.
+- Cortex-M52 (×1): **to the Inbox** as Cortex-M52 (race): Cortex-M52 is a real Armv8.1-M microcontroller core announced in 2020.
+- Cortex-M55F (×1): the model's name 'Cortex-M55' is already in the bank: Cortex-M55 is a real Armv8.1-M core; the F suffix denotes the optional FPU configuration.
+- Cortex-M7F (×1): the model's name 'Cortex-M7' is already in the bank: Cortex-M7 is a real high-performance microcontroller core; the F suffix denotes the optional FPU configuration.
+- Cortex-M85F (×1): the model's name 'Cortex-M85' is already in the bank: Cortex-M85 is a real high-end Armv8.1-M core; the F suffix denotes the optional FPU configuration.
+- Cortex-R (×1): not an answer: Cortex-R is the real-time profile series name, not a specific core.
+- Cortex-R4F (×1): the model's name 'Cortex-R4' is already in the bank: Cortex-R4 is a real ARMv7-R real-time core; the F suffix denotes the optional FPU configuration.
+- Cortex-R52+ (×1): **to the Inbox** as Cortex-R52+ (race): Arm's enhanced Cortex-R52 real-time core, a named licensed Arm design.
+- Cortex-R52+F (×1): not an answer: Not a separately named Arm core; it is a floating-point configuration label.
+- Cortex-R52F (×1): not an answer: Not a separately named Arm core; it is a floating-point configuration label.
+- Cortex-R5F (×1): not an answer: A floating-point variant label for the Cortex-R5, not a distinct named core design.
+- Cortex-R7F (×1): not an answer: A floating-point variant label for the Cortex-R7, not a distinct named core design.
+- Cortex-R82 (×1): **to the Inbox** as Cortex-R82 (race): Arm's 64-bit Cortex-R82 real-time application core, a named Arm design.
+- Cortex-X (×1): **to the Inbox** as Cortex-X (leak): The Cortex-X family of Arm high-performance cores, a named Arm design series.
+- Cypress 6200 (×1): not an answer: Not an ARM core; it is not a recognised Cypress core or processor design.
+- DM38x (×1): not an answer: A TI SoC family that contains ARM cores, not a core design itself.
+- DMIPS (×1): not an answer: A benchmark performance metric, not a processor core.
+- DMIPS / MHz (×1): not an answer: A benchmark performance metric, not a processor core.
+- DMIPS/ MHz (×1): not an answer: A benchmark performance metric, not a processor core.
+- DMIPS/MHz (×1): not an answer: A benchmark performance metric, not a processor core.
+- DaVinci (×1): not an answer: A TI SoC family, not an ARM core design.
+- Data (×1): not an answer: Not a processor core or any named ARM design.
+- Denver 2 (×1): **to the Inbox** as Denver 2 (race): Nvidia's custom ARMv8-compatible Denver 2 CPU core, licensed under the Arm architecture.
+- Denver 2 [ 59 ] (×1): not an answer: Contains a citation marker artifact; not a valid core name.
+- Denver2 (×1): already added to the Inbox earlier in this run: Nvidia's custom ARMv8-compatible Denver 2 CPU core, licensed under the Arm architecture.
+- Dialog DA1469x (×1): not an answer: A Dialog/Renesas chip that uses Cortex-M cores, not a core design itself.
+- Digital (×1): not an answer: Not a processor core or any named ARM design.
+- Dimensity 1000 (×1): not an answer: A MediaTek SoC, not an ARM core design.
+- Dimensity 7200 (×1): not an answer: A MediaTek SoC, not an ARM core design.
+- Dimensity 7500 (×1): not an answer: A MediaTek SoC, not an ARM core design.
+- Dimensity 9200 (×1): not an answer: A MediaTek SoC, not an ARM core design.
+- Dimensity 9300 (×1): not an answer: A MediaTek SoC, not an ARM core design.
+- Dimensity 9400 (×1): not an answer: MediaTek mobile SoC, not an ARM core design.
+- Dimensity 9500 (×1): not an answer: MediaTek mobile SoC, not an ARM core design.
+- ECC (×1): not an answer: Error-correcting code, not a processor core.
+- EFM32 (×1): not an answer: Silicon Labs microcontroller family, not an ARM core design.
+- EFM32 Tiny (×1): not an answer: Silicon Labs microcontroller product line, not an ARM core design.
+- EZchip (×1): not an answer: Network processor company, not an ARM core design.
+- Embedded (×1): not an answer: Generic term, not a named core design.
+- Everest (×1): not an answer: Not a recognised ARM core design.
+- Exynos (×1): not an answer: Samsung SoC family that uses ARM cores, but not a core design itself.
+- Exynos 1080 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 1580 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 2100 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 2200 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 2400 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 2500 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 2600 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 3110 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 4 421 x (×1): not an answer: Samsung SoC designation, not an ARM core design.
+- Exynos 5 52 xx (×1): not an answer: Samsung SoC designation, not an ARM core design.
+- Exynos 7 5433 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 7570 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 7872 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 850 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 880 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 9820 (×1): not an answer: Samsung SoC, not an ARM core design.
+- Exynos 990 (×1): not an answer: Samsung SoC product name, not a core design.
+- FA626 (×1): **to the Inbox** as FA626 (race): Faraday's ARMv5-compatible core, built under an ARM architecture license.
+- FA626TE (×1): **to the Inbox** as FA626TE (race): Faraday's ARMv5TE-compatible core, the TE variant of the FA626.
+- FA726TE (×1): **to the Inbox** as FA726TE (heisenbug): Faraday ARM-architecture core from its licensed core family.
+- FMP626TE (×1): **to the Inbox** as FMP626TE (heisenbug): Faraday multiprocessor ARM core variant in its FA626 family.
+- FPU (×1): not an answer: A floating-point unit, a component rather than a named core design.
+- Fab (×1): not an answer: A semiconductor fabrication facility, not a processor core.
+- Falkor (×1): **to the Inbox** as Falkor (race): Qualcomm's custom ARMv8 server core used in the Centriq 2400.
+- Faraday (×1): not an answer: A company name; the core designs are named FA-series models.
+- Faraday FA526 (×1): the model's name 'FA526' is already in the bank: Faraday's ARMv4-compatible core, licensed under the ARM architecture.
+- Faraday FA606TE (×1): **to the Inbox** as FA606TE (heisenbug): Faraday ARMv6-compatible core in its licensed FA-series.
+- Faraday [ 89 ] (×1): not an answer: Not a recognisable processor name.
+- Freescale (×1): not an answer: A company name, not a core design.
+- Freescale i.MX5 (×1): not an answer: An SoC family, not a core design.
+- Freescale i.MX6 (×1): not an answer: An SoC family, not a core design.
+- Fujitsu (×1): not an answer: A company name, not a core design.
+- Fujitsu A64FX (×1): the model's name 'A64FX' is **in the Inbox only: still rejected in play**: Fujitsu's custom Armv8.2-A core design with SVE, used in the Fugaku supercomputer.
+- Fujitsu FM3 (×1): not an answer: A microcontroller family built around a Cortex-M3 core, not a core design itself.
+- G/H (×1): not an answer: Not a recognisable processor name.
+- GT7 (×1): not an answer: A racing video game, not a processor.
+- Google Axion (×1): not an answer: A Google server CPU built on Arm's Neoverse cores, not a core design itself.
+- Google Tensor (×1): not an answer: A system-on-chip product, not a core design.
+- Graviton (×1): not an answer: An AWS server chip family built on Arm's Neoverse cores, not a core design itself.
+- Graviton2 (×1): not an answer: An AWS server chip, not a core design.
+- Graviton3 (×1): not an answer: An AWS server chip, not a core design.
+- Graviton4 (×1): not an answer: Graviton4 is an AWS server processor chip family, not a named core design; it uses Arm Neoverse V2 cores.
+- Graviton5 (×1): not an answer: Graviton5 is an AWS server processor chip, not a named core design.
+- Helix (×1): not an answer: No known Arm core design is called Helix.
+- HiSilicon (×1): not an answer: HiSilicon is a chip company, not a core design.
+- HiSilicon K3V2 (×1): not an answer: K3V2 is a system-on-chip, not a named core design.
+- HiSilicon K3V3 (×1): not an answer: K3V3 is a system-on-chip, not a named core design.
+- Holtek HT32F (×1): not an answer: HT32F is a Holtek microcontroller product line built on licensed Arm cores, not a core design itself.
+- Hurricane (×1): **to the Inbox** as Hurricane (race): Hurricane was Apple's custom Arm-architecture performance core used in the A10 Fusion chip.
+- Infineon (×1): not an answer: Infineon is a semiconductor company, not a core design.
+- InfoTM iMAPx820 (×1): not an answer: iMAPx820 is a system-on-chip product, not a named core design.
+- InfoTM iMAPx912 (×1): not an answer: iMAPx912 is a system-on-chip product, not a named core design.
+- Instr (×1): not an answer: Not a recognised Arm core design.
+- Intel (×1): not an answer: Intel is a company; its Arm-based XScale cores are named individually, not simply Intel.
+- JSTOR (×1): not an answer: JSTOR is an academic journal archive, unrelated to processors.
+- Jazelle (×1): not an answer: Jazelle is an Arm Java bytecode acceleration extension, not a core design.
+- Jolteon (×1): not an answer: Not a recognised Arm core design.
+- K1 (×1): not an answer: K1 is Nvidia's Tegra system-on-chip, not a core design.
+- K12 (×1): **to the Inbox** as K12 (heisenbug): K12 was AMD's custom Arm-architecture core project, later cancelled.
+- K3V2 (×1): not an answer: K3V2 is a system-on-chip, not a named core design.
+- K3V3 (×1): not an answer: K3V3 is a system-on-chip, not a named core design.
+- KB (×1): not an answer: KB is a unit of storage, not a core design.
+- Keil (×1): not an answer: Keil is an Arm development toolchain, not a processor core.
+- KiB (×1): not an answer: KiB is a unit of memory, not a core design.
+- Kirin 620 (×1): not an answer: Kirin 620 is a Huawei system-on-chip, not a named core design.
+- Kirin 710 (×1): not an answer: Kirin 710 is a Huawei system-on-chip, not a named core design.
+- Kirin 8000A (×1): not an answer: Kirin is a Huawei SoC family, not an ARM core design.
+- Kirin 810 (×1): not an answer: Kirin is a Huawei SoC family, not an ARM core design.
+- Kirin 9010S (×1): not an answer: Kirin is a Huawei SoC family, not an ARM core design.
+- Kirin 950 (×1): not an answer: Kirin is a Huawei SoC family, not an ARM core design.
+- Kompanio 540 (×1): not an answer: Kompanio is a MediaTek chipset line, not an ARM core design.
+- Krait (×1): **to the Inbox** as Krait (leak): Qualcomm's custom ARMv7 CPU core used in Snapdragon S4 and related chips.
+- Krait [ 91 ] (×1): the model's name 'Krait' is **in the Inbox only: still rejected in play**: Krait with a stray Wikipedia citation marker; the core is Qualcomm's Krait.
+- Kryo 200 (×1): not an answer: Kryo is a Qualcomm core family, but a bare generation number is not a named core I can confirm.
+- Kryo 300 (×1): not an answer: Kryo is a Qualcomm core family, but a bare generation number is not a named core I can confirm.
+- Kryo 400 (×1): not an answer: Kryo is a Qualcomm core family, but a bare generation number is not a named core I can confirm.
+- Kryo 500 (×1): not an answer: Kryo is a Qualcomm core family, but a bare generation number is not a named core I can confirm.
+- Kryo 600 (×1): not an answer: Kryo is a Qualcomm core family, but a bare generation number is not a named core I can confirm.
+- Kunpeng 916 (×1): not an answer: Kunpeng is a Huawei server SoC line, not an ARM core design.
+- L0 cache (×1): not an answer: A cache level, not a processor core.
+- L1 cache (×1): not an answer: A cache level, not a processor core.
+- LC1810 (×1): not an answer: Not a recognised ARM core design.
+- LC1813 (×1): not an answer: Not a recognised ARM core design.
+- LPC1100 (×1): not an answer: NXP microcontroller family, not a core design.
+- LPC1300 (×1): not an answer: NXP microcontroller family, not a core design.
+- LPC2100 (×1): not an answer: NXP microcontroller family, not a core design.
+- LPC2900 (×1): not an answer: NXP microcontroller family, not a core design.
+- LPC3000 (×1): not an answer: NXP microcontroller family, not a core design.
+- LPC4000 (×1): not an answer: NXP microcontroller family, not a core design.
+- LPC5500 (×1): not an answer: NXP microcontroller family, not a core design.
+- LPC800 (×1): not an answer: NXP microcontroller family, not a core design.
+- Leadcore LC1810 (×1): not an answer: A Leadcore baseband chip, not a named ARM core design.
+- Leadcore LC1813 (×1): not an answer: A Leadcore baseband chip, not a named ARM core design.
+- Lightning (×1): **to the Inbox** as Lightning (race): Apple's A13-generation performance core, an ARMv8 design under architecture licence.
+- M series (×1): not an answer: A family name (Apple M-series or Cortex-M family), not a single named core.
+- M1 (×1): the model's name 'Cortex-M1' is already in the bank: Short form of ARM's Cortex-M1 core; Apple's M1 is an SoC, not a core.
+- M2 (×1): not an answer: No ARM core is named M2; Apple M2 is an SoC.
+- M3 (×1): the model's name 'Cortex-M3' is already in the bank: Short form of ARM's Cortex-M3 core.
+- M5 (×1): not an answer: No ARM core is named M5.
+- M805 (×1): not an answer: No known ARM core design by this name.
+- MB (×1): not an answer: A unit of memory, not a core.
+- MEMC (×1): not an answer: ARM's memory controller chip, not a processor core.
+- MHz (×1): not an answer: A unit of frequency, not a core.
+- MIPS (×1): not an answer: A different processor architecture, not ARM.
+- MMU (×1): not an answer: A memory management unit, not a core.
+- MMX (×1): not an answer: An x86 instruction set extension, not an ARM core.
+- MPU (×1): not an answer: A memory protection unit, not a core.
+- MSM7000 (×1): not an answer: A Qualcomm SoC family, not a named core design.
+- MSP432 (×1): not an answer: A TI microcontroller family that uses a Cortex-M4F core, not a core itself.
+- MStar (×1): not an answer: A chip vendor company, not a core design.
+- MStar 6A928 (×1): not an answer: An MStar SoC, not a named core design.
+- MStar 6A938 (×1): not an answer: An MStar SoC, not a named core design.
+- MT6595 (×1): not an answer: A MediaTek SoC, not a core design.
+- MT6761V (×1): not an answer: A MediaTek SoC, not a core design.
+- MT6762 (×1): not an answer: A MediaTek SoC, not a core design.
+- MT6763T (×1): not an answer: A MediaTek SoC, not a core design.
+- MT6765 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT6768 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT6769H/T/V/Z (×1): not an answer: MediaTek SoC model variants, not an ARM core design.
+- MT6771/V (×1): not an answer: MediaTek SoC model variants, not an ARM core design.
+- MT6781 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT6795 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT6797/D/T/X (×1): not an answer: MediaTek SoC model variants, not an ARM core design.
+- MT6799 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT6833V/P (×1): not an answer: MediaTek SoC model variants, not an ARM core design.
+- MT6873 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT6877 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT6879 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT8135/V (×1): not an answer: MediaTek SoC model variants, not an ARM core design.
+- MT8161 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT8173 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT8183 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT8189 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT8192 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MT8781 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- Marvell (×1): not an answer: A chip company, not a named processor core design.
+- Marvell P4J (×1): **to the Inbox** as Marvell PJ4 (heisenbug): Likely a typo for Marvell's PJ4, an ARMv7 core Marvell designed under an ARM architecture license.
+- Marvell Sheeva (×1): **to the Inbox** as Marvell Sheeva (race): Marvell's Sheeva family of ARM-architecture cores (PJ1 and related), used in its storage and networking chips.
+- MediaTek (×1): not an answer: A chip company, not a named processor core design.
+- MediaTek MT6595 (×1): not an answer: MediaTek SoC model number, not an ARM core design.
+- MediaTek MT65xx (×1): not an answer: A MediaTek SoC model family pattern, not an ARM core design.
+- MediaTek MT6799 (×1): not an answer: A MediaTek SoC model number, not a named ARM core design.
+- Mediatek MT62xx (×1): not an answer: A MediaTek SoC family, not a core design.
+- MiB (×1): not an answer: Not a recognised ARM core or processor.
+- Micro (×1): not an answer: Too vague to name any ARM core.
+- Microchip (×1): not an answer: A semiconductor company, not a core design.
+- Microcontroller (×1): not an answer: A generic category, not a named core.
+- Microsemi (×1): not an answer: A semiconductor company, not a core design.
+- Microsoft Azure (×1): not an answer: A cloud platform, not a processor core.
+- Microsoft SQ1 (×1): not an answer: A Qualcomm-built SoC for Surface devices, not an ARM core design.
+- Mindspeed (×1): not an answer: A semiconductor company, not a core design.
+- Mistral (×1): not an answer: An AI company or model name, not an ARM core.
+- Monahans [ 90 ] (×1): not an answer: A Marvell PXA3xx processor family built on the XScale core, not a named ARM core design.
+- NEON (×1): not an answer: An SIMD extension, not a processor core.
+- NXP (×1): not an answer: A semiconductor company, not a core design.
+- NXP i.MX7 (×1): not an answer: An NXP SoC family, not a core design.
+- NXP i.MX8X (×1): not an answer: An NXP SoC, not a core design.
+- Neoverse (×1): **to the Inbox** as Neoverse (leak): Arm's server and infrastructure core family line, which includes N1, V1 and N2 designs.
+- Nomadik STn881x (×1): not an answer: An ST SoC model, not a core design.
+- Nomadik STn882x (×1): not an answer: An ST SoC model, not a core design.
+- Nordic nRF51 (×1): not an answer: A Nordic wireless SoC, not a core design.
+- Nordic nRF52 (×1): not an answer: A Nordic wireless SoC, not a core design.
+- Nordic nRF91 (×1): not an answer: A Nordic cellular SoC, not a core design.
+- NovaThor (×1): not an answer: An ST-Ericsson SoC family, not a core design.
+- NuSmart 2816M (×1): not an answer: A Nuvoton SoC model, not a core design.
+- Nuvoton NUC900 (×1): not an answer: An ARM9-based microcontroller family, not a named core design.
+- Nvidia (×1): not an answer: A company, not a processor core design.
+- Nvidia Grace (×1): not an answer: A server CPU product built on licensed Arm Neoverse V2 cores, not a core design itself.
+- Nvidia Tegra (×1): not an answer: An SoC family, not a core design.
+- Nvidia Tegra 4 (×1): not an answer: An SoC, not a core design.
+- Nvidia Tegra K1 (×1): not an answer: An SoC, not a core design, though it used Nvidia's Denver cores.
+- Nvidia Tegra X1 (×1): not an answer: An SoC, not a core design.
+- Nvidia Thor (×1): not an answer: An automotive and robotics SoC, not a core design.
+- Others (×1): not an answer: Not a named core design.
+- PJ1 (×1): not an answer: Not a recognised named Arm core design.
+- PSoC (×1): not an answer: Cypress/Infineon's PSoC is an SoC family, not a core design.
+- Pipeline (×1): not an answer: A generic term, not a named core.
+- Product family (×1): not an answer: A generic term, not a named core.
+- QorIQ LS1028A (×1): not an answer: An NXP SoC, not a core design.
+- QorIQ LS1046A (×1): not an answer: An NXP SoC, not a core design.
+- QorIQ LS1088 (×1): not an answer: An NXP SoC, not a core design.
+- QorIQ LS10xx (×1): not an answer: An NXP SoC family pattern, not a core design.
+- QorIQ LS2088 (×1): not an answer: An NXP SoC, not a core design.
+- QorIQ LS20xx (×1): not an answer: An NXP SoC family pattern, not a core design.
+- QorIQ LX2160A (×1): not an answer: An NXP SoC, not a core design.
+- Qualcomm (×1): not an answer: A company, not a processor core design.
+- Qualcomm Krait (×1): **to the Inbox** as Qualcomm Krait (leak): Qualcomm's custom 32-bit Arm core design used in Snapdragon SoCs from around 2011 to 2015.
+- Qualcomm Oryon (×1): **to the Inbox** as Qualcomm Oryon (leak): Qualcomm's custom Arm core design used in Snapdragon X Elite and later PC chips.
+- RK27xx (×1): not an answer: A Rockchip SoC family pattern, not a core design.
+- RK291x (×1): not an answer: A Rockchip SoC family pattern, not a core design.
+- RK3288 (×1): not an answer: A Rockchip SoC that uses Cortex-A17 cores, not a core design itself.
+- RK3308 (×1): not an answer: Rockchip SoC model number, not an ARM core design.
+- RK3368 (×1): not an answer: Rockchip SoC model number, not an ARM core design.
+- RK3399 (×1): not an answer: Rockchip SoC model number, not an ARM core design.
+- RP2040 (×1): not an answer: Raspberry Pi microcontroller chip, not an ARM core design.
+- Real-time (×1): not an answer: A generic term, not a named core.
+- Renesas (×1): not an answer: A company, not a core design.
+- Renesas RA4 (×1): not an answer: Renesas microcontroller family, not a core design.
+- Renesas RA4W1 (×1): not an answer: Renesas microcontroller product, not a core design.
+- Renesas RA8 (×1): not an answer: Renesas microcontroller family, not a core design.
+- Renesas RZ/G2E (×1): not an answer: Renesas microprocessor product, not a core design.
+- Renesas RZ/N2L (×1): not an answer: Renesas microprocessor product, not a core design.
+- Renesas RZ/T1 (×1): not an answer: Renesas microcontroller product, not a core design.
+- Renesas RZ/V2M (×1): not an answer: Renesas microprocessor product, not a core design.
+- Renesas S1JA (×1): not an answer: Renesas chip product, not a core design.
+- Rockchip (×1): not an answer: A company, not a core design.
+- Rockchip RK27xx (×1): not an answer: Rockchip SoC series name, not an ARM core design.
+- Rockchip RK291x (×1): not an answer: Rockchip SoC series name, not an ARM core design.
+- Rockchip RK3126 (×1): not an answer: Rockchip SoC model, not an ARM core design.
+- Rockchip RK3288 (×1): not an answer: Rockchip SoC model, not an ARM core design.
+- Rockchip RK3308 (×1): not an answer: Rockchip SoC model, not an ARM core design.
+- Rockchip RK3328 (×1): not an answer: Rockchip SoC model, not an ARM core design.
+- Rockchip RK3399 (×1): not an answer: Rockchip SoC model, not an ARM core design.
+- Rockchip RK3566 (×1): not an answer: Rockchip SoC model, not an ARM core design.
+- Rockchip RK3582 (×1): not an answer: Rockchip SoC model, not an ARM core design.
+- S1 (×1): not an answer: Too vague to identify any ARM core design.
+- S1P (×1): not an answer: No ARM core is named S1P; it is not a recognised core designation.
+- S2 (×1): not an answer: No ARM core is named S2.
+- S3 (×1): not an answer: No ARM core is named S3.
+- S3C24xx (×1): not an answer: A Samsung SoC family (S3C2410 etc.) that uses ARM920T, not a core name itself.
+- S3C64xx (×1): not an answer: A Samsung SoC family (S3C6410 etc.), not an ARM core name.
+- S4 (×1): not an answer: No ARM core is named S4.
+- S5 (×1): not an answer: No ARM core is named S5.
+- S512 (×1): not an answer: No ARM core is named S512.
+- S6 (×1): not an answer: No ARM core is named S6.
+- S7 (×1): not an answer: No ARM core is named S7.
+- S713 (×1): not an answer: No ARM core is named S713.
+- S715 (×1): not an answer: No ARM core is named S715.
+- S8 (×1): not an answer: No ARM core is named S8.
+- S9 Family (×1): not an answer: No ARM core is named S9 or S9 Family.
+- S922X (×1): not an answer: An Amlogic SoC, not an ARM core; it uses Cortex-A73 and A53 cores.
+- SAM (×1): not an answer: Not a core name; SAM is a generic Atmel/Microchip product prefix.
+- SAM7L (×1): not an answer: An Atmel microcontroller built around the ARM7TDMI core, not a core name.
+- SAM9G (×1): not an answer: An Atmel microcontroller family using ARM926EJ-S, not a core name.
+- SAMA5D3 (×1): not an answer: An Atmel SoC built around a Cortex-A5 core, not a core name.
+- SC7731 (×1): not an answer: A Spreadtrum SoC, not an ARM core name.
+- SC9820E (×1): not an answer: A Spreadtrum SoC, not an ARM core name.
+- SC9832E (×1): not an answer: A Spreadtrum SoC, not an ARM core name.
+- SC9863/A (×1): not an answer: A Unisoc SoC, not an ARM core name.
+- SIMD (×1): not an answer: A general class of instructions (NEON is ARM's SIMD extension), not a core.
+- SMT (×1): not an answer: Simultaneous multithreading, a processor technique, not an ARM core.
+- SQ1 (×1): not an answer: SQ1 is a Qualcomm SoC, not a named ARM core design.
+- STM32 (×1): not an answer: STM32 is an STMicroelectronics microcontroller family built on ARM cores, not a core design itself.
+- Samsung (×1): not an answer: Samsung is a company, not a core design.
+- Samsung Exynos (×1): not an answer: Exynos is a Samsung SoC family, not a core design.
+- Samsung S3C24xx (×1): not an answer: S3C24xx is a Samsung SoC family, not a core design.
+- Samsung S3C64xx (×1): not an answer: S3C64xx is a Samsung SoC family, not a core design.
+- Sawtooth (×1): not an answer: Sawtooth is a blockchain platform, not an ARM core.
+- Scaleo OLEA (×1): not an answer: Unable to confirm this as a named ARM core design.
+- Scorpion (×1): **to the Inbox** as Scorpion (race): Qualcomm's Scorpion was a custom ARMv7-compatible CPU core used in early Snapdragon chips.
+- SecurCore (×1): **to the Inbox** as SecurCore (leak): SecurCore is ARM's family of secure ARM7-based processor cores such as the SC100 and SC200.
+- Sheeva (×1): **to the Inbox** as Sheeva (race): Sheeva is Marvell's ARM-licensed processor core family, including the PJ1 and PJ4 designs.
+- Silicon Labs (×1): not an answer: Silicon Labs is a semiconductor company, not a core design.
+- Simult. MT (×1): not an answer: Simult. MT is not a named ARM core and reads as a term for simultaneous multithreading.
+- Sitara AM3xxx (×1): not an answer: Sitara AM3xxx is a TI SoC family, not a core design.
+- Sitara AM4xxx (×1): not an answer: Sitara AM4xxx is a TI SoC family, not a core design.
+- Sitara AM5xxx (×1): not an answer: Sitara AM5xxx is a TI SoC family, not a core design.
+- Sitara AM6xxx (×1): not an answer: Sitara AM6xxx is a TI SoC family, not a core design.
+- SmartFusion (×1): not an answer: SmartFusion is a Microsemi SoC/FPGA family, not a core design.
+- Snapdragon (×1): not an answer: Snapdragon is a Qualcomm SoC brand, not a core design.
+- Snapdragon 460 (×1): not an answer: Snapdragon 460 is a Qualcomm SoC model, not a core design.
+- Snapdragon 480 (×1): not an answer: Snapdragon 480 is a Qualcomm SoC model, not a core design.
+- Snapdragon 650 (×1): not an answer: Snapdragon 650 is a Qualcomm SoC model, not a core design.
+- Snapdragon 670 (×1): not an answer: Snapdragon 670 is a Qualcomm SoC model, not a core design.
+- Snapdragon 690 (×1): not an answer: Snapdragon 690 is a Qualcomm SoC model, not a core design.
+- Snapdragon 888 (×1): not an answer: Snapdragon 888 is a Qualcomm SoC model, not a core design.
+- Snapdragon S1 (×1): not an answer: A Qualcomm SoC product name, not a core design; its CPU core was Scorpion.
+- SoCs (×1): not an answer: A generic term for system-on-chip designs, not a named core.
+- Sonix SN32F700 (×1): not an answer: A Sonix microcontroller part number, not a named core design.
+- SpeedStep (×1): not an answer: An Intel power-management technology, not an ARM core.
+- T740 (×1): not an answer: Mali-T740 is an ARM GPU, not a CPU core.
+- TCC8803 (×1): not an answer: A Telechips SoC part number, not a core design.
+- TCC892x (×1): not an answer: A Telechips SoC family, not a core design.
+- Tegra (×1): not an answer: An NVIDIA SoC family name; its CPU cores are separately named.
+- Tegra APX (×1): not an answer: An NVIDIA SoC product line, not a core design.
+- Tegra K1 (×1): not an answer: An NVIDIA SoC, not a core design.
+- Tegra X1 (×1): not an answer: An NVIDIA SoC, not a core design.
+- Tegra X2 (×1): not an answer: An NVIDIA SoC, not a core design.
+- Tegra Xavier (×1): not an answer: An NVIDIA SoC, not a core design.
+- Telechips (×1): not an answer: A semiconductor company, not a core design.
+- Tempest (×1): not an answer: A TEMPEST electromagnetic-emanation security topic, not an ARM core.
+- Thunder (×1): not an answer: Too generic and ambiguous to confidently name a specific ARM core design.
+- ThunderX (×1): not an answer: A Cavium server processor family, not a named core design.
+- ThunderX2 (×1): not an answer: A Marvell/Cavium server SoC; its core is Vulcan, not ThunderX2.
+- ThunderX3 (×1): not an answer: A Marvell server processor family, not a named core design.
+- Toshiba TX00 (×1): not an answer: A Toshiba TX-series processor, not an ARM core.
+- Toshiba TX03 (×1): not an answer: A Toshiba TX-series processor, not an ARM core.
+- Toshiba TX04 (×1): not an answer: A Toshiba TX-series processor, not an ARM core.
+- TrustZone (×1): not an answer: An ARM security extension, not a processor core.
+- Twister (×1): not an answer: Not a recognized ARM core design.
+- Typhoon (×1): not an answer: Not a recognized ARM core design.
+- VLIW (×1): not an answer: VLIW is an instruction-set design style, not an ARM core.
+- Versal (×1): not an answer: Versal is an AMD/Xilinx SoC family, not a named ARM core.
+- Vorago VA108x0 (×1): not an answer: This is a microcontroller chip family built around an ARM core, not a core itself.
+- Vortex (×1): not an answer: Vortex is a RISC-V GPU-style core from Georgia Tech, not ARM.
+- WM8505/8650 (×1): not an answer: These are WonderMedia SoC chip models, not ARM core designs.
+- WM87x0 (×1): not an answer: This is a WonderMedia SoC chip family, not an ARM core.
+- WM88x0 (×1): not an answer: This is a WonderMedia SoC chip family, not an ARM core.
+- X-Gene (×1): **to the Inbox** as X-Gene (race): Applied Micro's X-Gene used a licensed ARMv8 64-bit core design in its server SoCs.
+- X-Gene 2 (×1): **to the Inbox** as X-Gene 2 (heisenbug): The second-generation X-Gene SoC used an ARMv8 server core from Applied Micro.
+- X-Gene 3 [ 76 ] (×1): **to the Inbox** as X-Gene 3 (heisenbug): The third-generation X-Gene is an ARMv8 server processor from Applied Micro (the bracketed text is a citation artifact).
+- XMC1000 (×1): not an answer: This is an Infineon microcontroller family built on ARM Cortex-M0, not a core.
+- XMC4000 (×1): not an answer: This is an Infineon microcontroller family built on ARM Cortex-M4, not a core.
+- Xiaomi (×1): not an answer: Xiaomi is a company, not a core design.
+- Xiaomi Xring O1 (×1): not an answer: XRING O1 is a Xiaomi SoC, not an ARM core design.
+- Xiaomi Xring O3 (×1): not an answer: XRING O3 is a Xiaomi SoC, not an ARM core design.
+- Xilinx Versal (×1): not an answer: Versal is an AMD/Xilinx SoC family, not a named ARM core.
+- Xilinx ZynqMP (×1): not an answer: ZynqMP is an SoC family that contains ARM cores but is not itself a core.
+- Year (×1): not an answer: Year is not a processor core.
+- ZMS-05 (×1): not an answer: ZMS-05 is a ZiiLABS media SoC, not an ARM core.
+- ZMS-08 (×1): not an answer: ZMS-08 is a ZiiLABS media SoC, not an ARM core.
+- ZMS-20 (×1): not an answer: ZMS-20 is a ZiiLABS media SoC, not an ARM core.
+- Zephyr (×1): not an answer: Zephyr is a real-time operating system, not a processor core.
+- ZiiLABS ZMS-05 (×1): not an answer: ZMS-05 is a ZiiLABS media SoC, not an ARM core.
+- ZiiLABS ZMS-08 (×1): not an answer: ZMS-08 is a ZiiLABS media SoC, not an ARM core.
+- ZiiLABS ZMS-20 (×1): not an answer: ZMS-20 is a ZiiLABS media SoC, not an ARM core.
+- Zynq-7000 (×1): not an answer: Xilinx SoC product family, not an ARM core design.
+- ZynqMP (×1): not an answer: Xilinx MPSoC product family, not an ARM core design.
+- ZynqRF (×1): not an answer: Xilinx RF SoC product family, not an ARM core design.
+- big.LITTLE (×1): not an answer: ARM heterogeneous multiprocessing technique, not a named core design.
+- i.MX1x (×1): not an answer: Freescale/NXP SoC family, not an ARM core design.
+- i.MX3x (×1): not an answer: Freescale/NXP SoC family, not an ARM core design.
+- i.MX5 (×1): not an answer: Freescale/NXP SoC family, not an ARM core design.
+- i.MX6 (×1): not an answer: Freescale/NXP SoC family, not an ARM core design.
+- i.MX6UL (×1): not an answer: NXP SoC variant, not an ARM core design.
+- i.MX7 (×1): not an answer: Freescale/NXP SoC family, not an ARM core design.
+- i.MX8 (×1): not an answer: NXP SoC family, not an ARM core design.
+- i.MX8M (×1): not an answer: NXP SoC family, not an ARM core design.
+- i.MX8X (×1): not an answer: NXP SoC variant, not an ARM core design.
+- iMAPx820 (×1): not an answer: Marvell-era SoC product, not an ARM core design, and unverified.
+- iMAPx912 (×1): not an answer: SoC product, not an ARM core design, and unverified.
+- nuvoTon NuMicro (×1): not an answer: Nuvoton microcontroller product family, not an ARM core design.

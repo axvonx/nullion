@@ -1,0 +1,816 @@
+# Missed-guess triage: package-manager.md (2026-12-06)
+
+## package-manager · Name a package manager
+
+- *nix (×1): not an answer: A family of Unix-like operating systems, not a package manager.
+- ABCL (×1): not an answer: Armed Bear Common Lisp, a Lisp implementation, not a package manager.
+- ABS (×1): not an answer: The ABS modeling language, not a package manager.
+- ALIRE (×1): **to the Inbox** as Alire (race): Alire is the package manager for the Ada language.
+- APT-RPM (×1): **to the Inbox** as APT-RPM (race): APT-RPM is a port of APT's package management to RPM-based systems.
+- AUR (×1): not an answer: The Arch User Repository is a repository, not installer software; AUR helpers like yay are the package managers.
+- AUTHORS (×1): not an answer: A conventional project file listing contributors, not software.
+- About (×1): not an answer: A generic UI label, not a package manager.
+- Accrescent (×1): not an answer: An Android app distribution platform, not a clearly established package manager.
+- Actions (×1): not an answer: Refers to GitHub Actions, which is CI/CD automation, not a package manager.
+- Activity (×1): not an answer: A generic term or Android component, not a package manager.
+- Ada (×1): not an answer: A programming language, not a package manager.
+- Agda (×1): not an answer: A dependently typed proof assistant and language, not a package manager.
+- Alcatraz (×1): **to the Inbox** as Alcatraz (heisenbug): Alcatraz was a package manager for installing Xcode plugins.
+- Alda (×1): not an answer: A text-based music composition language, not a package manager.
+- Alire (×1): already added to the Inbox earlier in this run: Alire is the package manager for the Ada language.
+- AlireCatalog (×1): not an answer: The package index used by Alire, not the package manager itself.
+- All Features (×1): not an answer: A generic phrase, not a package manager.
+- AllMooncakes (×1): not an answer: Not a recognised package manager.
+- Allegro CL (×1): not an answer: Franz's Allegro Common Lisp implementation, not a package manager.
+- Allmyapps (×1): not an answer: A web-based software installer service, not a recognised package manager.
+- Alpine Linux (×1): not an answer: A Linux distribution that uses apk, not a package manager itself.
+- Amazon Appstore (×1): not an answer: An app store, not a package manager.
+- Anaconda (×1): not an answer: A Python distribution; its package manager is conda, but Anaconda itself is not one.
+- Android (×1): not an answer: A mobile operating system, not a package manager.
+- Ant (×1): not an answer: Apache Ant is a build tool, not a package manager.
+- Antigen (×1): not an answer: A zsh plugin manager; not clearly a general software package manager, so unsure.
+- App Store (×1): not an answer: A storefront for apps, not a package manager that resolves dependencies.
+- App stores (×1): not an answer: A generic category, not a named instance.
+- AppImage (×1): not an answer: A portable application format, not a package manager.
+- Apricot (×1): not an answer: A fruit, not software.
+- Aptoide (×1): not an answer: An alternative Android app store, not a package manager.
+- Arc (×1): not an answer: A Lisp dialect, not a package manager.
+- Arcadia (×1): not an answer: A Clojure-based Unity tooling project, not a package manager.
+- Arch Linux (×1): not an answer: A Linux distribution, not a package manager (its pacman is the package manager).
+- Arch/Artix (×1): not an answer: Linux distributions, not package managers.
+- Artifact Keeper (×1): not an answer: An artifact repository, not a tool that installs packages on clients; unsure.
+- Asset Store (×1): not an answer: A Unity asset marketplace, not a package manager.
+- Atom (×1): not an answer: A text editor, not a package manager.
+- Autopackage (×1): **to the Inbox** as Autopackage (heisenbug): A cross-distribution Linux package format and installer framework.
+- BSD (×1): not an answer: An operating system family, not a package manager.
+- BSD-2-Clause license (×1): not an answer: A software license, not software.
+- BUILD (×1): not an answer: A Bazel build file name, not a package manager.
+- Babashka (×1): not an answer: A Clojure scripting runtime, not a package manager.
+- Bada (×1): not an answer: A former Samsung mobile OS, not a package manager.
+- Bash (×1): not an answer: A shell, not a package manager.
+- Bash-it (×1): not an answer: A shell framework for managing aliases and completions; not clearly a package manager, so unsure.
+- Beef (×1): not an answer: Beef is a food or a browser exploitation framework, not a package manager.
+- Bigloo (×1): not an answer: A Scheme compiler, not a package manager.
+- BiiCode (×1): **to the Inbox** as Biicode (heisenbug): A former C/C++ dependency manager that handled library installs and updates.
+- BitBake (×1): not an answer: It is a build task executor for Yocto that builds packages but does not install, update, or remove them on a system.
+- Bitnami (×1): not an answer: It is a company and catalog of pre-packaged applications, not a package manager tool.
+- Blog (×1): not an answer: It is a type of website, not a software package manager.
+- Book (×1): not an answer: It is not software.
+- Boot (×1): not an answer: It is not a package manager.
+- Bower (×1): **to the Inbox** as Bower (leak): Bower is a front-end web package manager for installing and managing client-side libraries and their dependencies.
+- Brackets (×1): not an answer: It is a code editor, not a package manager.
+- Branches (×1): not an answer: It is a version control concept, not a package manager.
+- Browse (×1): not an answer: It is a generic action, not a package manager.
+- Browserify (×1): not an answer: It is a JavaScript bundler, not a package manager.
+- Build (×1): not an answer: It is a generic action, not a package manager.
+- Build with Copilot (×1): not an answer: It is not a package manager.
+- Business insights (×1): not an answer: It is not a package manager.
+- Buy (×1): not an answer: It is a generic action, not a package manager.
+- By Industry Healthcare (×1): not an answer: It is not a package manager.
+- C (×1): not an answer: It is a programming language, not a package manager.
+- C++ (×1): not an answer: It is a programming language, not a package manager.
+- C/C++ (×1): not an answer: It refers to programming languages, not a package manager.
+- CLClojure (×1): not an answer: It is not a recognized package manager.
+- CLI (×1): not an answer: It is a generic interface type, not a package manager.
+- CLJSJS (×1): not an answer: It is a library-hosting project for ClojureScript, not a package manager.
+- CLasp (×1): not an answer: It is a Common Lisp implementation, not a package manager.
+- CMUCL (×1): not an answer: It is a Common Lisp implementation, not a package manager.
+- CMake (×1): not an answer: It is a build system generator, not a package manager.
+- COBOL (×1): not an answer: It is a programming language, not a package manager.
+- CONTRIBUTING.md (×1): not an answer: A contribution-guidelines file, not software that manages packages.
+- CPM (×1): **to the Inbox** as CPM (leak): CPM (CPM.cmake / CPM Package Manager) is a real C++ dependency manager built on CMake.
+- CPMRepository (×1): not an answer: Not a named package manager; it does not name a standalone tool.
+- CRAN (×1): not an answer: CRAN is a package repository for R, not software that installs or removes packages.
+- CTAN (×1): not an answer: CTAN is an archive of TeX packages, not package-manager software.
+- Cabal/Stack (×1): the model's name 'Cabal' is already in the bank: Cabal (cabal-install) is the Haskell package manager; Stack is also a package-managing build tool.
+- Cafe Bazaar (×1): not an answer: An Android app store rather than a general software package manager; unsure.
+- Carbon (×1): not an answer: Carbon is a programming language, not a package manager.
+- Carbonate (×1): not an answer: No known package manager by this name.
+- Carp (×1): not an answer: Carp is a programming language, not a package manager.
+- Carpentry (×1): not an answer: Software Carpentry is a training organisation, not software.
+- Cask (×1): **to the Inbox** as Cask (leak): Homebrew Cask installs and manages macOS GUI applications as packages.
+- Category (×1): not an answer: Not a named software instance.
+- Certifications (×1): not an answer: Not a named software instance.
+- Changelog (×1): not an answer: A log file format, not a package manager.
+- Chapel (×1): not an answer: Chapel is a programming language; its package manager is Mason, but Chapel itself is not one.
+- Chrome Web Store (×1): not an answer: A browser extension store, not a general package manager.
+- ChromeOS (×1): not an answer: An operating system, not a package manager.
+- ChrysaLisp (×1): not an answer: A Lisp dialect, not a package manager.
+- Cisco Chez (×1): not an answer: Garbled name; Chez Scheme is a Scheme implementation, not a package manager.
+- Cisp (×1): not an answer: No known package manager by this name.
+- Clang (×1): not an answer: Clang is a compiler, not a package manager.
+- Clojerl (×1): not an answer: A Clojure implementation on Erlang, not a package manager.
+- Clojure (×1): not an answer: Clojure is a programming language, not a package manager.
+- Clojure Like (×1): not an answer: Not a named package manager.
+- Clojure-CLR (×1): not an answer: A Clojure implementation for the .NET CLR, not a package manager.
+- ClojureRS (×1): not an answer: A Clojure implementation in Rust, not a package manager.
+- ClojureScript (×1): not an answer: A Clojure-to-JavaScript compiler, not a package manager.
+- Closh (×1): not an answer: A Common Lisp shell, not a package manager.
+- Cloture (×1): not an answer: Not a known package manager.
+- Cloudsmith (×1): not an answer: A hosted package repository service rather than a tool that installs, updates, or removes packages.
+- Clozure CL (×1): not an answer: A Common Lisp compiler, not a package manager.
+- Cluster (×1): not an answer: Too generic and not a known package manager.
+- Cocoa (×1): not an answer: An Apple application framework; the package manager is CocoaPods, not Cocoa.
+- Code (×1): not an answer: Not a package manager.
+- CodeEdit (×1): not an answer: A macOS code editor, not a package manager.
+- Collective Knowledge (×1): not an answer: A workflow and reproducibility framework, not primarily a package manager.
+- Command-Line Interface (×1): not an answer: A generic concept, not a named package manager.
+- CommonLisp (×1): not an answer: A programming language, not a package manager.
+- Commons (×1): not an answer: Not a package manager.
+- Community (×1): not an answer: Not a package manager.
+- Community Forum (×1): not an answer: Not a package manager.
+- Company About (×1): not an answer: Not a package manager.
+- Compile (×1): not an answer: A generic action, not a package manager.
+- Compiled (×1): not an answer: A generic term, not a package manager.
+- Component (×1): not an answer: A generic term, not a package manager.
+- Contact (×1): not an answer: Not a package manager.
+- Contributing (×1): not an answer: Not a package manager.
+- CookBook (×1): not an answer: Chef's configuration recipe collections, not a package manager.
+- Copr (×1): not an answer: Fedora's hosted RPM build and repository service, not a tool that installs or removes packages itself.
+- Coprs (×1): not an answer: COPR is a build and repository service used through dnf plugins, not a package manager itself.
+- Core (×1): not an answer: Too generic to name a specific package manager.
+- Corman Lisp (×1): not an answer: A Common Lisp implementation, not a package manager.
+- Corral (×1): **to the Inbox** as Corral (heisenbug): A Common Lisp package manager that manages dependencies on top of ASDF.
+- Crystal (×1): not an answer: A programming language; its package manager is Shards.
+- Crystalshards (×1): **to the Inbox** as Shards (race): The name used for Crystal's package manager, usually written as Shards.
+- CudaText (×1): not an answer: A text editor.
+- Customer Stories (×1): not an answer: A GitHub marketing page section, not software.
+- Customer support (×1): not an answer: Not a named software product.
+- Customize Copilot (×1): not an answer: A Copilot settings feature, not a package manager.
+- Cyclone (×1): not an answer: A Scheme compiler, not a package manager.
+- Cydia (×1): **to the Inbox** as Cydia (npe): A well-known package manager and installer for jailbroken iOS devices.
+- Cygwin (×1): **to the Inbox** as Cygwin (leak): Its setup program installs, updates, and removes packages and their dependencies on Windows.
+- DPM (×1): **to the Inbox** as DPM (race): The Delphi Package Manager, a dependency and package tool for Delphi projects.
+- DSi Shop (×1): not an answer: Nintendo's storefront for games and apps, not a package manager.
+- DUBPackages (×1): not an answer: Not a named tool; the D package manager is DUB, and this looks like a registry or site name.
+- DarkPackages (×1): not an answer: No known package manager by this name.
+- Dart (×1): not an answer: A programming language; its package manager is pub.
+- DeLi Linux (×1): not an answer: A Linux distribution, not a package manager.
+- Debian (×1): not an answer: A Linux distribution; its package manager is apt or dpkg.
+- Debian / Ubuntu (×1): not an answer: Linux distributions, not package managers.
+- Debian GNU/kFreeBSD (×1): not an answer: An operating system variant, not a package manager.
+- Delphi (×1): not an answer: An IDE and language, not a package manager.
+- Deno (×1): not an answer: A JavaScript and TypeScript runtime; it is not primarily a package manager.
+- Developer articles (×1): not an answer: Documentation content, not software.
+- Discord (×1): not an answer: A chat application, not a package manager.
+- Doc (×1): not an answer: Not a named package manager.
+- Docker (×1): not an answer: A container runtime, not a package manager.
+- Docker Hub (×1): not an answer: A container image registry, not a tool that installs packages.
+- DockerHub (×1): not an answer: A container image registry, not a tool that installs packages.
+- Docs (×1): not an answer: Not a named package manager.
+- Documentation (×1): not an answer: Not a named package manager.
+- Download (×1): not an answer: Not a named package manager.
+- Dyon (×1): not an answer: A programming language, not a package manager.
+- ECL (×1): not an answer: Embeddable Common Lisp, a Lisp implementation, not a package manager.
+- EasyInstall (×1): **to the Inbox** as EasyInstall (leak): The original Python package installer from setuptools, named easy_install.
+- Eclipse (×1): not an answer: An IDE, not a package manager.
+- Elixir (×1): not an answer: A programming language; its build tool Mix handles packages, but Elixir itself is not one.
+- Elm (×1): not an answer: A programming language, not a package manager.
+- ElmRepository (×1): not an answer: Not a named package manager.
+- Elvish (×1): not an answer: A shell, not a package manager.
+- Emacs (×1): not an answer: A text editor, not a package manager.
+- Enterprises (×1): not an answer: Not a named package manager.
+- Enthought (×1): not an answer: A company name, not a package manager by itself.
+- Enthought Canopy (×1): **to the Inbox** as Enthought Canopy (race): A Python distribution whose bundled environment manager installs and manages packages.
+- Erlang (×1): not an answer: A programming language, not a package manager.
+- Esy (×1): **to the Inbox** as Esy (race): A cross-platform package manager for JavaScript and OCaml projects.
+- Eta (×1): not an answer: A programming language, not a package manager.
+- EtaHackage (×1): not an answer: A package repository concept for Eta, not a named package manager.
+- Etlas (×1): **to the Inbox** as Etlas (heisenbug): The package and build manager for the Eta language.
+- Events & webinars (×1): not an answer: Not a software package manager; it is a generic phrase.
+- Everest (×1): not an answer: Known as a Celeste mod loader, not a package manager, and unsure otherwise.
+- Example (×1): not an answer: Generic placeholder word, not a named package manager.
+- Explore Trending repos (×1): not an answer: A GitHub web page feature, not a package manager.
+- F# (×1): not an answer: A programming language; its package tooling (NuGet, Paket) is separate.
+- F-Droid (×1): **to the Inbox** as F-Droid (race): An Android app repository and client that installs and updates APK packages.
+- F18 (×1): not an answer: Not a recognised package manager.
+- FAKE (×1): not an answer: An F# build automation tool, not a package manager.
+- FPM (×1): **to the Inbox** as fpm (leak): The Fortran Package Manager, which builds, installs, and updates Fortran packages and dependencies.
+- FPM Registry (×1): not an answer: A registry is a package host, not a named package manager, and unsure.
+- FStar (×1): not an answer: A proof-oriented programming language, not a package manager.
+- Factor (×1): not an answer: A programming language, not a package manager.
+- Features (×1): not an answer: Generic word, not a package manager.
+- Fedora (×1): not an answer: A Linux distribution; it uses dnf as its package manager.
+- Ferret (×1): not an answer: Not a recognised package manager.
+- Fetlang (×1): not an answer: Not a recognised package manager.
+- Financial services (×1): not an answer: Not software, let alone a package manager.
+- Flix (×1): not an answer: A programming language; unsure of any named package manager.
+- Forge (×1): not an answer: A Minecraft mod loader or hosting service, not a package manager.
+- Formulae (×1): not an answer: Homebrew's generic term for packages, not a named package manager.
+- Fortran (×1): not an answer: A programming language, not a package manager.
+- Free and open-source (×1): not an answer: A licensing concept, not a package manager.
+- FreeBSD (×1): not an answer: An operating system; its pkg tool is separate.
+- FreePascal (×1): not an answer: A compiler, not a package manager.
+- Frege (×1): not an answer: A programming language, not a package manager.
+- Frontends (×1): not an answer: A generic term for user-facing layers, not a package manager.
+- Frugalware (×1): not an answer: A Linux distribution; its package tooling is not itself the named package manager.
+- Funtoo Linux (×1): not an answer: A Linux distribution, not a package manager.
+- Futhark (×1): not an answer: A functional array language and compiler.
+- G95 (×1): not an answer: A Fortran 95 compiler.
+- GANT (×1): not an answer: A Groovy-based build tool, not a package manager.
+- GCC (×1): not an answer: A compiler collection.
+- GITTER (×1): not an answer: A developer chat platform.
+- GNU (×1): not an answer: The GNU project, which is not itself a package manager.
+- GNU Guile (×1): not an answer: A Scheme implementation.
+- GNU/Linux (×1): not an answer: An operating system, not a package manager.
+- GNU/Linux Alpine Linux (×1): not an answer: Refers to the Alpine Linux distribution, not a package manager.
+- GO.DEV (×1): not an answer: The Go developer website and documentation index, not a package manager.
+- GUI (×1): not an answer: A type of user interface, not a package manager.
+- GameLisp (×1): not an answer: A Lisp dialect for game development.
+- Games for Windows (×1): not an answer: A Microsoft gaming platform, not a package manager.
+- Gaming console (×1): not an answer: A hardware category, not a package manager.
+- General (×1): not an answer: Not a named package manager.
+- Gentoo (×1): not an answer: Primarily a Linux distribution; its package manager is Portage, and the bare name is ambiguous.
+- Gentoo Linux (×1): not an answer: A Linux distribution, not a package manager.
+- GetJar (×1): not an answer: A mobile app store, not a package manager in the dependency-managing sense.
+- Git (×1): not an answer: A version control system.
+- GitHub (×1): not an answer: A code hosting platform, not a package manager.
+- GitHub Packages (×1): not an answer: A package registry hosting service that does not itself install or remove packages.
+- GitHub Sponsors (×1): not an answer: A funding platform for open-source developers.
+- GitHub Status (×1): not an answer: It is GitHub's service-status page, not a package manager.
+- Gleam (×1): not an answer: Gleam is a programming language; its dependency tooling is not a named package manager.
+- Gluon (×1): not an answer: Gluon is a programming language.
+- GnuCOBOL (×1): not an answer: GnuCOBOL is a COBOL compiler.
+- Go (×1): not an answer: Go is a programming language, even though its toolchain includes module fetching.
+- GoDoc (×1): not an answer: GoDoc is a documentation tool for Go code.
+- GoFish (×1): not an answer: GoFish is a card game.
+- GoboLinux (×1): not an answer: GoboLinux is a Linux distribution, not a package manager.
+- Google Play (×1): not an answer: Google Play is an app store and distribution service rather than a package manager, so this is unsure.
+- GooglePlay (×1): not an answer: This is the same app store as Google Play, which is unsure as a package manager.
+- Government (×1): not an answer: Not a computing term.
+- Gradle (×1): not an answer: Gradle is a build automation tool, and its dependency handling is not a package manager for installing software.
+- Grain (×1): not an answer: Grain is a programming language.
+- Groovy (×1): not an answer: Groovy is a programming language.
+- Guide (×1): not an answer: Not a named computing instance.
+- Guile (×1): not an answer: GNU Guile is a Scheme implementation.
+- Hackage (×1): not an answer: Hackage is Haskell's package repository, not a package manager itself, so this is unsure.
+- Hamler (×1): not an answer: Hamler is a programming language.
+- Hare (×1): not an answer: Hare is a systems programming language.
+- HarmonyOS (×1): not an answer: HarmonyOS is an operating system.
+- Haskell (×1): not an answer: Haskell is a programming language.
+- Haxe (×1): not an answer: Haxe is a programming language.
+- HaxeRepository (×1): not an answer: This names Haxe's package repository rather than its package manager (haxelib), so it is unsure.
+- Healthcare (×1): not an answer: Not a computing term.
+- Helm (×1): **to the Inbox** as Helm (leak): Helm is a widely used package manager for Kubernetes applications.
+- HexRepository (×1): not an answer: Hex.pm is the repository for Hex, the Erlang/Elixir package manager, not a package manager itself.
+- Homepage (×1): not an answer: A metadata field in package manifests, not named software.
+- Hoogle (×1): not an answer: A Haskell API search engine, not a package manager.
+- Horizon Store (×1): not an answer: A VR app store, not a package manager that handles dependencies.
+- Huawei AppGallery (×1): not an answer: An app store for end-user apps, not a dependency-aware package manager.
+- Hunter (×1): **to the Inbox** as Hunter (race): Hunter is a CMake-based package manager for C++ that downloads and installs dependencies.
+- HunterPackages (×1): not an answer: The package index repository for Hunter, not a package manager itself.
+- Hy (×1): not an answer: A Lisp dialect embedded in Python, not a package manager.
+- HyREPL (×1): not an answer: A REPL tool for Hy, not a package manager.
+- IFC (×1): not an answer: An acronym for Industry Foundation Classes or similar formats, not a package manager.
+- INSTALL (×1): not an answer: A generic filename for installation instructions, not named software.
+- IO (×1): not an answer: A programming language or generic term, not a package manager.
+- Idris (×1): not an answer: A dependently typed programming language; its separate tool pack is the package manager, not Idris itself.
+- Illumos (×1): not an answer: An operating system kernel, not a package manager.
+- Images (×1): not an answer: A generic word for image files, not named software.
+- Incanter (×1): not an answer: A Clojure statistics and math library, not a package manager.
+- Insights (×1): not an answer: A generic word or analytics feature, not a package manager.
+- Install (×1): not an answer: A generic action word, not named software.
+- Installation (×1): not an answer: A generic word for the process, not named software.
+- Integrations (×1): not an answer: A generic word for connected services, not a package manager.
+- IoT (×1): not an answer: An acronym for Internet of Things, not a package manager.
+- Issues (×1): not an answer: A generic word for tracker items, not a package manager.
+- Ivy (×1): **to the Inbox** as Apache Ivy (leak): Apache Ivy is a Java dependency manager that resolves and retrieves libraries and their transitive dependencies.
+- JSON (×1): not an answer: A data interchange format, not a package manager.
+- Jai (×1): not an answer: A programming language, not a package manager.
+- Jam (×1): not an answer: Jam is a build tool, not a package manager.
+- Jam Packages (×1): not an answer: No recognized package manager by this name is known.
+- Janet (×1): not an answer: Janet is a programming language; its package manager is jpm, which is not what was guessed.
+- Java (×1): not an answer: Java is a programming language, not a package manager.
+- JavaScript (×1): not an answer: JavaScript is a programming language, not a package manager.
+- Javascript (×1): not an answer: JavaScript is a programming language, not a package manager.
+- JetBrains-IDE (×1): not an answer: This is an IDE, not a package manager.
+- Jfrog Artifactory (×1): not an answer: Artifactory is a artifact repository manager that stores packages but does not install, update, or remove them on machines.
+- Joker (×1): not an answer: Joker is a Clojure linter and interpreter, not a package manager.
+- Joxa (×1): not an answer: Joxa is a Lisp-style programming language, not a package manager.
+- Joyent (×1): not an answer: Joyent is a cloud company, not a package manager.
+- Julia (×1): not an answer: Julia is a programming language; its package manager is Pkg, not the language itself.
+- JuliaRepository (×1): not an answer: No package manager by this name is known.
+- Kakoune (×1): not an answer: Kakoune is a text editor, not a package manager.
+- Kind (×1): not an answer: Kind is a tool for running Kubernetes clusters in Docker, not a package manager.
+- Kotlin (×1): not an answer: Kotlin is a programming language, not a package manager.
+- Kubernetes (×1): not an answer: Kubernetes is a container orchestration system, not a package manager.
+- LFE (×1): not an answer: LFE is a Lisp dialect for the Erlang VM, not a package manager.
+- LICENSE (×1): not an answer: LICENSE is a file name, not a package manager.
+- LISP-1 (×1): not an answer: This is not a package manager.
+- LISP-2 (×1): not an answer: This is not a package manager.
+- LXC (×1): not an answer: LXC is a Linux container runtime, not a package manager.
+- LaTeX (×1): not an answer: LaTeX is a document typesetting system, not a package manager.
+- Language-I (×1): not an answer: No package manager by this name is known.
+- Language-II (×1): not an answer: No package manager by this name is known.
+- Language-III (×1): not an answer: Not a named package manager; no such tool exists.
+- Language-IV (×1): not an answer: Not a named package manager; no such tool exists.
+- Leiningen (×1): **to the Inbox** as Leiningen (leak): Clojure build tool that fetches and manages project dependencies from Maven repositories.
+- Lexers (×1): not an answer: A compiler component that tokenizes text, not a package manager.
+- Libraries (×1): not an answer: A generic term for code collections, not a named package manager.
+- LibraryIndex (×1): not an answer: Not a known package manager.
+- Libs (×1): not an answer: A generic term, not a named package manager.
+- LightTable (×1): not an answer: A code editor, not a package manager.
+- Linux (×1): not an answer: An operating system kernel family, not a package manager.
+- Linux Standard Base (×1): not an answer: A standard for Linux compatibility, not a package manager.
+- Linux package formats (×1): not an answer: A generic category of file formats, not a named package manager.
+- LinuxDesktop (×1): not an answer: Not a named package manager.
+- LispWorks (×1): not an answer: A Common Lisp IDE and implementation, not a package manager.
+- List (×1): not an answer: A generic data structure, not a package manager.
+- List Commons Category (×1): not an answer: Not a named package manager.
+- Lua (×1): not an answer: A programming language, not a package manager.
+- LuaRocks (×1): **to the Inbox** as LuaRocks (leak): The package manager for Lua modules, installing and removing rocks and their dependencies.
+- Lux (×1): not an answer: A programming language, not a package manager.
+- MAGIC (×1): not an answer: Not a named package manager.
+- MCL (×1): not an answer: Macintosh Common Lisp, a Lisp implementation, not a package manager.
+- MCLIDE (×1): not an answer: Not a known package manager.
+- MELPA (×1): not an answer: An Emacs package repository, not software that installs or removes packages itself.
+- MIT Scheme (×1): not an answer: A Scheme implementation, not a package manager.
+- MKCL (×1): not an answer: An embeddable Common Lisp implementation, not a package manager.
+- MOCL (×1): not an answer: Not a named package manager.
+- MSYS2 (×1): **to the Inbox** as MSYS2 (leak): MSYS2 ships pacman as its package manager for installing and updating Windows software packages and dependencies.
+- MSYS2-packages (×1): not an answer: It is the repository of MSYS2 package build scripts, not a package manager.
+- Mac App Store (×1): not an answer: It is an app distribution storefront that does not resolve package dependencies.
+- MacPorts for macOS ; (×1): the model's name 'MacPorts' is already in the bank: MacPorts is a named package manager that installs and updates software and dependencies on macOS.
+- Manage cookies (×1): not an answer: This is a browser setting, not a package manager.
+- Manjaro (×1): not an answer: It is a Linux distribution, not a package manager.
+- Manual (×1): not an answer: This is a generic word, not a named software tool.
+- Manufacturing (×1): not an answer: This is a generic word, not a named software tool.
+- Marketplace (×1): not an answer: This is a generic word, not a named software tool.
+- Mason (×1): **to the Inbox** as Mason (heisenbug): Mason.nvim is a Neovim plugin that installs, updates, and removes language servers and tools.
+- Mason-Registry (×1): not an answer: It is the package registry used by Mason, not the manager itself.
+- Matsurika (×1): not an answer: It is not a known package manager.
+- Maven (×1): **to the Inbox** as Maven (leak): Apache Maven is a Java build tool that downloads and manages project dependencies from repositories.
+- MavenRepository (×1): not an answer: It is a website that indexes Maven artifacts, not a package manager.
+- Meta Package Manager (×1): **to the Inbox** as Meta Package Manager (heisenbug): Meta Package Manager (mpm) is a real tool that wraps many system package managers behind one interface.
+- Meteor (×1): not an answer: Meteor is a full-stack JavaScript framework, not primarily a package manager.
+- Mezzano (×1): not an answer: It is a Common Lisp operating system, not a package manager.
+- MicroEditor (×1): not an answer: It is a text editor, not a package manager.
+- MicroEmacs (×1): not an answer: It is a text editor, not a package manager.
+- MicroScheme (×1): not an answer: It is a Scheme interpreter, not a package manager.
+- Microsoft (×1): not an answer: This is a company, not a package manager.
+- Microsoft Store (×1): not an answer: It is an app storefront that does not resolve package dependencies.
+- Mint (×1): not an answer: Linux Mint is a distribution, and Mint is not a package manager.
+- Mix (×1): **to the Inbox** as Mix (race): Mix is Elixir's build tool that fetches and manages project dependencies, including Hex packages.
+- Mocl (×1): not an answer: It is not a known package manager.
+- Mono (×1): not an answer: Mono is a .NET runtime and compiler, not a package manager.
+- Moonbit (×1): **to the Inbox** as MoonBit (heisenbug): The MoonBit toolchain's moon command manages packages and dependencies from the mooncakes registry.
+- Mozilla Add-ons (×1): not an answer: It is an extension store for Firefox, not a general software package manager.
+- Multi-platform (×1): not an answer: This is a generic description, not a named package manager.
+- MultiCore (×1): not an answer: This is a processor architecture term, not a package manager.
+- Mun (×1): not an answer: Mun is a programming language with no known package manager of that name.
+- Munki (×1): **to the Inbox** as Munki (race): Munki is a macOS tool that installs, updates, and removes managed software packages.
+- NET (×1): not an answer: This is a misspelling of .NET, a development platform, and is not a package manager.
+- NET Framework (×1): not an answer: .NET Framework is a development platform, not a package manager.
+- NPMRepo (×1): not an answer: This is not a recognised named package manager; it is a variant of npm.
+- NPMRepository (×1): not an answer: This is not a recognised named package manager; it is a variant of npm.
+- NSIS (×1): not an answer: NSIS is an installer builder, not a package manager.
+- Name (×1): not an answer: This is not a package manager.
+- Nano (×1): not an answer: Nano is a text editor.
+- Nanobox (×1): not an answer: Nanobox is a cloud application platform, not a package manager.
+- Necropolis (×1): not an answer: This is not a package manager.
+- Neovim (×1): not an answer: Neovim is a text editor.
+- NetBSD (×1): not an answer: NetBSD is an operating system, though its pkgsrc is the package manager.
+- Nim (×1): not an answer: Nim is a programming language; its package manager is Nimble, not Nim itself.
+- NimRepository (×1): not an answer: This is not a recognised named package manager.
+- Ninite (×1): **to the Inbox** as Ninite (race): Ninite is a Windows tool that installs and updates bundles of software packages.
+- Nintendo eShop (×1): not an answer: The eShop is a digital storefront for games, not a package manager.
+- NixOS (×1): not an answer: NixOS is an operating system that uses the Nix package manager; it is not itself one.
+- NixPackages (×1): not an answer: Nixpkgs is a collection of packages, not the manager that installs them.
+- Node.js (×1): not an answer: Node.js is a JavaScript runtime, not a package manager.
+- NodeOS (×1): not an answer: NodeOS is a Node.js-based operating system, not a package manager.
+- Nodejs (×1): not an answer: Node.js is a JavaScript runtime; its package manager is npm, not Node.js itself.
+- Nonprofits (×1): not an answer: Not a software package manager.
+- Nostrand (×1): not an answer: No known software package manager by this name.
+- Notifications (×1): not an answer: Not a software package manager.
+- NuGetPackages (×1): the model's name 'NuGet' is already in the bank: NuGet is the package manager for .NET, and this is a variant of its name.
+- NugetPackages (×1): the model's name 'NuGet' is already in the bank: NuGet is the package manager for .NET, and this is a variant of its name.
+- OCaml (×1): not an answer: OCaml is a programming language; its package manager is OPAM.
+- OPAMRepository (×1): not an answer: This refers to a package repository, not the package manager itself.
+- OPM (×1): **to the Inbox** as OPM (race): OPM is the OpenResty Package Manager for installing Lua modules.
+- Objc (×1): not an answer: Objective-C is a programming language, not a package manager.
+- Objective-C (×1): not an answer: Objective-C is a programming language, not a package manager.
+- Odin (×1): not an answer: Odin is a programming language, not a package manager.
+- Oh-my-zsh (×1): not an answer: Oh My Zsh is a configuration framework for zsh, not a software package manager.
+- Oil (×1): not an answer: Oil is a shell, not a package manager.
+- Oil Shell (×1): not an answer: Oil Shell is a shell, not a package manager.
+- OmniOS (×1): not an answer: OmniOS is an operating system, not a package manager.
+- OniVim (×1): not an answer: OniVim is a Neovim GUI, not a package manager.
+- OpenBSD (×1): not an answer: OpenBSD is an operating system, not a package manager.
+- OpenCSW (×1): not an answer: OpenCSW is a software repository project for Solaris, and it is unclear whether it qualifies as a package manager.
+- OpenCobol (×1): not an answer: OpenCOBOL is a COBOL compiler, not a package manager.
+- OpenDarwin (×1): not an answer: OpenDarwin is a project related to Darwin, not a package manager.
+- OpenIndiana (×1): not an answer: OpenIndiana is an operating system, not a package manager.
+- OpenPKG (×1): **to the Inbox** as OpenPKG (heisenbug): OpenPKG is a cross-platform package management system for installing software.
+- OpenSUSE (×1): not an answer: openSUSE is a Linux distribution; its package manager is zypper.
+- OpenSolaris (×1): not an answer: An operating system, not a package manager.
+- Orca (×1): not an answer: A GNOME screen reader, not a package manager.
+- Other (×1): not an answer: Not a named piece of software.
+- Overlays (×1): not an answer: Gentoo overlays are repositories, not a named package manager.
+- Owl Lisp (×1): not an answer: A Scheme implementation; no well-known package manager by that name.
+- PAR::Repository (×1): not an answer: A Perl module for hosting PAR repositories, not an installer.
+- PBI (×1): not an answer: A package format from PC-BSD, not a named package manager.
+- PC-BSD (×1): not an answer: An operating system, not a package manager.
+- PEAR (×1): **to the Inbox** as PEAR (leak): The PHP Extension and Application Repository, with a pear command that installs and removes packages.
+- PETget (×1): **to the Inbox** as PETget (heisenbug): The package manager used in Puppy Linux (PET packages).
+- PHP (×1): not an answer: A programming language, not a package manager.
+- PI (×1): not an answer: Not a recognised package manager.
+- PISI (×1): **to the Inbox** as PiSi (heisenbug): The package manager of Pardus Linux.
+- PPA (×1): not an answer: A Personal Package Archive is a repository, not a named installer.
+- PPM (×1): **to the Inbox** as PPM (leak): ActiveState's Perl Package Manager.
+- Package format (×1): not an answer: A generic concept, not a named instance.
+- Package manager (×1): not an answer: The generic category itself, not a named instance.
+- Package managers (×1): not an answer: The generic category itself, not a named instance.
+- PackageControl (×1): **to the Inbox** as Package Control (race): The package manager for Sublime Text.
+- PackageRepo (×1): not an answer: Not a recognised package manager.
+- Packages (×1): not an answer: A generic term, not a named instance.
+- Packagist (×1): not an answer: A repository for Composer packages, not an installer itself.
+- Pacstall (×1): **to the Inbox** as Pacstall (race): A package manager for Debian and Ubuntu that installs software from scripts.
+- Paket (×1): **to the Inbox** as Paket (leak): A .NET dependency and package manager.
+- Pamac (×1): **to the Inbox** as Pamac (race): The graphical package manager for Manjaro.
+- Parcel (×1): not an answer: Parcel is a web application bundler, not a package manager.
+- Pardus (×1): not an answer: Pardus is a Linux distribution; its package manager (PiSi) is separate software.
+- Partners (×1): not an answer: Not a software package manager.
+- Pascal (×1): not an answer: Pascal is a programming language.
+- Pcakages (×1): not an answer: A misspelling of 'packages', not a named software.
+- Perl (×1): not an answer: Perl is a programming language; its package manager is CPAN, which the guess does not name.
+- Perl package manager (×1): not an answer: A generic description rather than a named piece of software.
+- Pharo (×1): not an answer: Pharo is a Smalltalk environment, not a package manager.
+- Phel (×1): not an answer: Phel is a Lisp-style language for PHP; it relies on Composer for packages.
+- PicoLisp (×1): not an answer: PicoLisp is a programming language.
+- PilOS (×1): not an answer: No known package manager by this name; unsure.
+- Pixie (×1): not an answer: Pixie is a Lisp-style language, not a package manager.
+- PlatformaIO (×1): **to the Inbox** as PlatformIO (race): PlatformIO is a package and library manager for embedded development; the guess is a misspelling.
+- PlayStation 3 (×1): not an answer: A games console, not software.
+- PlayStation 4 (×1): not an answer: A games console, not software.
+- PlayStation Store (×1): not an answer: A digital storefront, not a package manager.
+- Plugin-Metadata (×1): not an answer: Not a named package manager.
+- Plugins (×1): not an answer: A generic term, not a named package manager.
+- Pocket lisp (×1): not an answer: A Lisp dialect, not a package manager.
+- Podman (×1): not an answer: Podman is a container engine; it does not install and manage software packages with dependencies.
+- Pony (×1): not an answer: Pony is a programming language; its package tool (Corral) is not named by the guess.
+- Pricing (×1): not an answer: Not a software package manager.
+- Privacy (×1): not an answer: Not a software package manager.
+- Private (×1): not an answer: Not a software package manager.
+- ProGet (×1): not an answer: ProGet is a package feed and repository server rather than a client that installs or removes packages; unsure.
+- ProGet by Inedo (×1): **to the Inbox** as ProGet (leak): ProGet is Inedo's commercial package manager and repository for NuGet, npm, Docker and other formats.
+- Projects (×1): not an answer: Generic word, not a named package manager.
+- Projeny (×1): not an answer: A Unity project-generation tool, not a package manager; unsure.
+- Prolog (×1): not an answer: A programming language, not a package manager.
+- Pull requests (×1): not an answer: A Git hosting workflow feature, not software that manages packages.
+- Puppet (×1): not an answer: A configuration management tool, not a package manager.
+- PuppetForge (×1): not an answer: A module repository site for Puppet, not software that installs packages; unsure.
+- Puppy Package Manager (×1): **to the Inbox** as Puppy Package Manager (race): The package manager used by Puppy Linux to install and remove software.
+- PureScript (×1): not an answer: A programming language; its separate tool Spago is the package manager.
+- Purely functional (×1): not an answer: A programming paradigm description, not software.
+- Push Button Installer (×1): not an answer: A generic installer phrase, not a named package manager; unsure.
+- PyPI (×1): not an answer: The Python Package Index is a repository, not the software that installs packages.
+- PyPy (×1): not an answer: An alternative Python implementation, not a package manager.
+- Pyston (×1): not an answer: A Python JIT implementation, not a package manager.
+- Python (×1): not an answer: A programming language; pip is a separate package manager.
+- QT (×1): not an answer: A GUI framework, not a package manager.
+- Qi (×1): not an answer: A programming language, not a package manager.
+- Qlot (×1): **to the Inbox** as Qlot (heisenbug): A project-local package manager for Common Lisp that wraps Quicklisp.
+- QuickDocs (×1): not an answer: A documentation tool, not a package manager; unsure.
+- README (×1): not an answer: A documentation file, not software.
+- README.md (×1): not an answer: A Markdown documentation file, not software.
+- README.org (×1): not an answer: An Org-mode documentation file, not software.
+- REAPER (×1): not an answer: A digital audio workstation, not a package manager.
+- ROS (×1): not an answer: The Robot Operating System framework; its rosdep tool is separate.
+- ROS-Repository (×1): not an answer: Not a recognised named package manager.
+- Racket (×1): not an answer: Racket is a programming language; its package system is named Racket Packages (raco pkg).
+- Racket Chez (×1): not an answer: Racket CS on Chez Scheme is an implementation, not a package manager.
+- Racket Packages (×1): **to the Inbox** as Racket Packages (leak): Racket's built-in package system, managed by raco pkg, installs and removes packages with dependencies.
+- Raku (×1): not an answer: Raku is a programming language, not a package manager (its package tool is zef).
+- Raven (×1): not an answer: No package manager of this name is known.
+- Readme (×1): not an answer: A README is a documentation file, not software.
+- Reapack (×1): **to the Inbox** as ReaPack (race): ReaPack is a package manager for REAPER scripts, effects and extensions.
+- ReasonML (×1): not an answer: ReasonML is a programming language syntax for OCaml, not a package manager.
+- Red (×1): not an answer: Red is a programming language, not a package manager.
+- Redex (×1): not an answer: PLT Redex is a semantics modelling tool, not a package manager.
+- Reference (×1): not an answer: Too generic; not a named package manager.
+- Registry (×1): not an answer: Generic term; the Windows Registry is not a package manager.
+- Releases (×1): not an answer: Generic term for published versions, not a named package manager.
+- Reload (×1): not an answer: Reload is a generic action, not a package manager.
+- RepoFlow (×1): not an answer: Unsure whether this is a known package manager, so not counted.
+- Report repository (×1): not an answer: Not a named package manager.
+- Repos (×1): not an answer: Generic term for repositories, not a named package manager.
+- Resource center (×1): not an answer: Generic term, not a named package manager.
+- Rhine (×1): not an answer: Rhine is a Haskell streaming library, not a package manager.
+- Rocket (×1): not an answer: Rocket is a Rust web framework, not a package manager.
+- Roswell (×1): not an answer: Roswell is a Common Lisp implementation and script manager; it is unclear whether it counts as a package manager.
+- Rubinius (×1): not an answer: Rubinius is a Ruby implementation, not a package manager.
+- Ruby (×1): not an answer: Ruby is a programming language, not a package manager.
+- Rubygems Repo (×1): the model's name 'RubyGems' is already in the bank: RubyGems is the standard Ruby package manager; the guess refers to its repository.
+- RuckZuck (×1): **to the Inbox** as RuckZuck (heisenbug): RuckZuck is an open-source Windows tool that installs, updates and removes software packages.
+- Rust (×1): not an answer: Rust is a programming language, not a package manager (its package manager is Cargo).
+- Rust's (×1): not an answer: A possessive form of the Rust language, which is not a package manager.
+- Rustly (×1): not an answer: Not a recognised software package manager.
+- SBCL (×1): not an answer: Steel Bank Common Lisp is a compiler, not a package manager.
+- SBT (×1): not an answer: sbt is a build tool for Scala that fetches library dependencies, but it does not install or remove software packages, so it is excluded when unsure.
+- SDKMAN (×1): **to the Inbox** as SDKMAN! (leak): SDKMAN! installs, updates, and removes software development kits and their versions, so it qualifies as a package manager.
+- SLisp (×1): not an answer: Not a recognised software package manager.
+- SML (×1): not an answer: Standard ML is a programming language, not a package manager.
+- SMP/E (×1): **to the Inbox** as SMP/E (heisenbug): IBM's System Modification Program/Extended installs and maintains software on z/OS systems, making it a package manager of sorts.
+- STYLE (×1): not an answer: Not a recognised software package manager.
+- SWI (×1): not an answer: SWI-Prolog is a language implementation, not a package manager.
+- Sabayon (×1): not an answer: Sabayon is a Linux distribution, not a package manager, though it used the Entropy package manager.
+- Sabayon Linux (×1): not an answer: Sabayon Linux is a distribution, not a package manager itself.
+- Samsung Galaxy Store (×1): not an answer: An app store for Samsung devices that does not clearly manage dependencies, so it is excluded when unsure.
+- Savi (×1): not an answer: Not a recognised software package manager.
+- Scala (×1): not an answer: Scala is a programming language, not a package manager.
+- Scheme (×1): not an answer: Scheme is a programming language, not a package manager.
+- Scieneer CL (×1): not an answer: A Common Lisp implementation, not a package manager.
+- Scoop Package Manager (×1): the model's name 'Scoop' is already in the bank: Scoop is a command-line package manager for Windows that installs, updates, and removes software.
+- ScoopBucket (×1): not an answer: A Scoop bucket is a repository of manifests used by Scoop, not a package manager itself.
+- Search (×1): not an answer: A generic word, not a software package manager.
+- Security (×1): not an answer: A generic word, not a software package manager.
+- Security and quality (×1): not an answer: A generic phrase, not a software package manager.
+- See all industries (×1): not an answer: A UI phrase, not a software package manager.
+- SettingsUp (×1): not an answer: Not a recognised software package manager.
+- Shards (×1): already added to the Inbox earlier in this run: Shards is the official dependency and package manager for the Crystal language.
+- Shen (×1): not an answer: Shen is a programming language, not a package manager.
+- Simply (×1): not an answer: Not a recognised package manager.
+- SimplyPackages (×1): not an answer: Not a recognised package manager, and I am unsure it exists.
+- Skip (×1): not an answer: Not a package manager.
+- Skip to content (×1): not an answer: A web accessibility link label, not a package manager.
+- Slackware (×1): not an answer: Slackware is a Linux distribution; its package tools are separate programs.
+- SlatStack (×1): not an answer: Not a recognised package manager.
+- SliTaz GNU/Linux (×1): not an answer: A Linux distribution, not a package manager.
+- SlideME (×1): not an answer: An Android app store, not a general software package manager.
+- Small and medium teams (×1): not an answer: A group of people, not software.
+- Smalltalk (×1): not an answer: Smalltalk is a programming language, not a package manager.
+- SmalltalkHub (×1): not an answer: A code hosting site for Smalltalk projects, not a package manager.
+- SmartOS (×1): not an answer: An operating system, not a package manager.
+- SnapCraft (×1): not an answer: A build tool for creating snap packages; it does not install or remove packages.
+- Snippets (×1): not an answer: Not a package manager.
+- Solaris (×1): not an answer: An operating system, not a package manager.
+- Solus (×1): not an answer: A Linux distribution; its package manager is eopkg, a separate program.
+- Sorcery (×1): **to the Inbox** as Sorcery (heisenbug): Sorcery is the source-based package manager used by Source Mage GNU/Linux.
+- Sourcemage GNU/Linux (×1): not an answer: A Linux distribution, not a package manager.
+- SpatialOS (×1): not an answer: A distributed game server platform, not a package manager.
+- Stack (×1): not an answer: Stack is a Haskell build tool; I am unsure it counts as a package manager.
+- Stackage (×1): not an answer: A curated Haskell package collection, not an installer.
+- Star 205 (×1): not an answer: Not a package manager.
+- Startups (×1): not an answer: Companies, not software.
+- Status (×1): not an answer: A status indicator, not a package manager.
+- Steam (×1): not an answer: A game distribution platform, not a general package manager for software packages and dependencies.
+- Store (×1): not an answer: A generic word for a storefront, not a named package manager.
+- Sublime (×1): not an answer: A text editor; its plugin installer is not itself a package manager.
+- SunOS (×1): not an answer: An operating system; its packaging tools are separate programs.
+- Swift (×1): not an answer: A programming language; Swift Package Manager is a separate named tool.
+- Symbolics Lisp Machine (×1): not an answer: A Lisp computer system, not a package manager.
+- SysV (×1): not an answer: An init system family; not a named package manager.
+- Tags (×1): not an answer: A generic term for labels or metadata, not a package manager.
+- Tazpkg (×1): **to the Inbox** as Tazpkg (heisenbug): The package manager of the SliTaz Linux distribution.
+- TeX (×1): not an answer: A typesetting system, not a package manager.
+- TeX Live (×1): **to the Inbox** as TeX Live (race): A TeX distribution that includes tlmgr, a package manager for TeX packages.
+- TeXmacs (×1): not an answer: A document editor, not a package manager.
+- Terms (×1): not an answer: A generic word, not a package manager.
+- Terra (×1): not an answer: A low-level programming language, not a package manager.
+- TextMate (×1): not an answer: A text editor, not a package manager.
+- Themes (×1): not an answer: A generic term for visual styles, not a package manager.
+- TimL (×1): not an answer: A Clojure-like language, not a package manager.
+- Tizen (×1): not an answer: A Linux-based operating system, not a package manager.
+- Toccata (×1): not an answer: A music or computing term with no package manager meaning.
+- Training (×1): not an answer: A generic word, not a package manager.
+- Trending repos (×1): not an answer: A GitHub feature, not a package manager.
+- Trizen (×1): **to the Inbox** as Trizen (heisenbug): An AUR helper for Arch Linux that installs, updates, and removes packages.
+- Trust Center (×1): not an answer: A security settings area, not a package manager.
+- Tutorial (×1): not an answer: A generic word for instructional material, not a package manager.
+- USAGE (×1): not an answer: Not a package manager; it is not a named software package tool.
+- Ubisoft (×1): not an answer: A video game publisher, not a package manager.
+- Ubuntu (×1): not an answer: A Linux distribution; its package manager is apt, but Ubuntu itself is not one.
+- Ubuntu Software Center (×1): **to the Inbox** as Ubuntu Software Center (race): A GUI front-end that installs, updates, and removes Ubuntu packages and their dependencies.
+- Uncompiled (×1): not an answer: Not a package manager or named software.
+- Uninstaller (×1): not an answer: A generic term, not a named package manager.
+- Unison (×1): not an answer: A file synchronization tool, not a package manager.
+- Unity3D (×1): not an answer: A game engine, not a package manager.
+- UnityHub (×1): not an answer: Manages Unity editor installs and projects, not software packages and their dependencies.
+- Universal (×1): not an answer: Not a named package manager.
+- Unix (×1): not an answer: An operating system family, not a package manager.
+- Unix-like (×1): not an answer: A general category of operating systems, not a package manager.
+- Upkg (×1): not an answer: Unsure whether this is a real, named package manager.
+- Uplay (×1): not an answer: Ubisoft's game launcher and distribution platform, not a package manager.
+- VPM (×1): **to the Inbox** as VPM (heisenbug): The VRChat Package Manager, which installs and manages Unity packages for VRChat projects.
+- VS (×1): not an answer: An abbreviation for Visual Studio, which is an IDE, not a package manager.
+- VSCode (×1): not an answer: A code editor; its extensions are not software packages managed as a package manager.
+- Valve (×1): not an answer: A video game company, not a package manager.
+- Verona (×1): not an answer: A research programming language, not a package manager.
+- View all files (×1): not an answer: A generic phrase, not a named package manager.
+- Vim (×1): not an answer: A text editor; plugin managers exist for it, but Vim itself is not one.
+- Visual Studio (×1): not an answer: An IDE; it integrates NuGet but is not itself a package manager.
+- VisualStudio (×1): not an answer: An IDE; it integrates NuGet but is not itself a package manager.
+- Vocabularyindex (×1): not an answer: Not a named package manager.
+- Void Linux (×1): not an answer: A Linux distribution; its package manager is xbps, but Void itself is not one.
+- Vundle.vim (×1): not an answer: It is a plugin manager for Vim, not a general software package manager with dependency handling.
+- WAPT (×1): **to the Inbox** as WAPT (race): Windows Advanced Package Tool is a real Windows software deployment and package management tool from Tranquil IT.
+- Web (×1): not an answer: Not a named package manager; it is a general term.
+- Web browsers (×1): not an answer: A category of application, not a package manager.
+- Why GitHub (×1): not an answer: Not a recognised software name.
+- Wii Shop Channel (×1): not an answer: A storefront for downloading games, not a package manager.
+- Wiki (×1): not an answer: A type of website, not a package manager.
+- Windows (×1): not an answer: An operating system, not a package manager.
+- Windows 10 (×1): not an answer: An operating system release, not a package manager.
+- Windows 10 Mobile (×1): not an answer: A mobile operating system, not a package manager.
+- Windows 11 (×1): not an answer: An operating system release, not a package manager.
+- Windows 7 (×1): not an answer: An operating system release, not a package manager.
+- Windows Mobile (×1): not an answer: A mobile operating system, not a package manager.
+- Windows NT (×1): not an answer: An operating system kernel family, not a package manager.
+- Windows Phone (×1): not an answer: A mobile operating system, not a package manager.
+- Windows Phone Store (×1): not an answer: An app storefront, not a package manager that handles dependencies.
+- Windows Store (×1): not an answer: The Microsoft app storefront, not a package manager in the requested sense.
+- Wisp (×1): not an answer: A Lisp-syntax language, not a package manager.
+- WordPress (×1): not an answer: A content management system, not a package manager.
+- XPInstall (×1): not an answer: Mozilla's extension installer framework, not a general package manager.
+- XPM (×1): not an answer: Unsure of any well-known package manager by this name.
+- Xamarin (×1): not an answer: A cross-platform app development framework, not a package manager.
+- Xbox (×1): not an answer: A games console brand, not a package manager.
+- Xbox 360 (×1): not an answer: A games console, not a package manager.
+- Xbox Games Store (×1): not an answer: A games storefront, not a package manager.
+- Xbox Live (×1): not an answer: A Microsoft online gaming and services platform, not a package manager.
+- Xbox One (×1): not an answer: A games console, not a package manager.
+- Xcode (×1): not an answer: Apple's IDE for building apps, not a package manager.
+- XiEditor (×1): not an answer: A text editor, not a package manager.
+- YaloOS (×1): not an answer: Not a recognised package manager.
+- YarnRepo (×1): not an answer: Not a recognised named package manager; Yarn itself is a package manager but this name does not match it.
+- Yellow Dog Linux (×1): not an answer: A Linux distribution, not a package manager.
+- ZYpp (×1): **to the Inbox** as ZYpp (race): libzypp is the package management library behind openSUSE's zypper, handling install, update and removal of packages and dependencies.
+- Zed (×1): not an answer: A code editor, not a package manager.
+- Zenwalk (×1): not an answer: A Linux distribution, not a package manager.
+- ZetZ (×1): not an answer: Not a recognised package manager.
+- Zig (×1): not an answer: A programming language; its dependency fetching is a feature rather than a named package manager.
+- alpinelinux (×1): not an answer: A Linux distribution; its package manager is apk, not the distribution itself.
+- anaconda.org (×1): not an answer: A hosting site for conda packages, not a package manager.
+- apk-tools (×1): **to the Inbox** as apk-tools (race): The apk-tools suite is Alpine Linux's apk package manager, installing, upgrading and removing packages.
+- apm (×1): **to the Inbox** as apm (race): apm (Atom Package Manager) was the command-line package manager for the Atom editor.
+- apt-build (×1): **to the Inbox** as apt-build (heisenbug): A Debian tool that builds and installs packages from source through the apt system.
+- apt-cyg (×1): **to the Inbox** as apt-cyg (heisenbug): A command-line package manager for installing Cygwin packages.
+- apt-get (×1): **to the Inbox** as apt-get (off-by-one): The standard Debian and Ubuntu command for installing, updating and removing packages with dependencies.
+- artifacthub.io (×1): not an answer: A discovery hub for Kubernetes packages, not a package manager.
+- asdf-vm (×1): not an answer: A runtime version manager for language tools, not clearly a package manager.
+- basalt (×1): not an answer: Not a recognised package manager.
+- bash (×1): not an answer: A shell, not a package manager.
+- basher (×1): **to the Inbox** as basher (heisenbug): basher is a package manager for installing shell scripts and packages written for Bash.
+- binary (×1): not an answer: A generic term for compiled code, not a package manager.
+- bower.io (×1): the model's name 'Bower' is **in the Inbox only: still rejected in play**: Bower is a front-end package manager for web assets, and bower.io is its website.
+- bpkg (×1): **to the Inbox** as bpkg (heisenbug): bpkg is a package manager for Bash scripts and C libraries.
+- bpkg.sh (×1): the model's name 'bpkg' is **in the Inbox only: still rejected in play**: bpkg.sh is the website of the bpkg package manager for Bash.
+- bpm (×1): not an answer: No well-known named package manager goes by bpm.
+- bun (×1): **to the Inbox** as Bun (npe): Bun is a JavaScript runtime whose bun install and bun add commands manage npm packages.
+- clib (×1): **to the Inbox** as clib (race): clib is a package manager for C libraries.
+- clj (×1): not an answer: clj is the Clojure CLI command, which resolves dependencies but is not primarily a package manager.
+- clojars (×1): not an answer: Clojars is a package repository for Clojure, not software that installs packages.
+- clojars.org (×1): not an answer: clojars.org is a package repository for Clojure, not software that installs packages.
+- cocoapods.org (×1): the model's name 'CocoaPods' is already in the bank: CocoaPods is a dependency manager for Swift and Objective-C projects, and cocoapods.org is its site.
+- code.dlang.org (×1): the model's name 'DUB' is already in the bank: code.dlang.org is the registry for DUB, the D language package manager.
+- compiled (×1): not an answer: compiled is a generic adjective, not a named package manager.
+- conan.io (×1): the model's name 'Conan' is already in the bank: Conan is a package manager for C and C++, and conan.io is its site.
+- conda-forge.org (×1): the model's name 'Conda' is already in the bank: conda-forge is a community channel for the Conda package manager, which installs and removes packages.
+- containers (×1): not an answer: containers is a generic term, not a named package manager.
+- course (×1): not an answer: course is not a package manager.
+- crate (×1): not an answer: A crate is a Rust package unit, not software that installs packages.
+- crates.io (×1): not an answer: crates.io is the Rust package registry, not software that installs packages.
+- ctan.org (×1): not an answer: CTAN is a repository of TeX packages, not software that installs them.
+- debian (×1): not an answer: Debian is a Linux distribution, not a package manager, though it uses apt.
+- deno (×1): not an answer: Deno is primarily a JavaScript runtime, and its package handling is secondary rather than a named package manager.
+- deno.land (×1): not an answer: deno.land is the Deno module registry and website, not a package manager.
+- dep (×1): **to the Inbox** as dep (race): dep was the official dependency management tool for Go.
+- distributions (×1): not an answer: distributions is a generic term, not a named package manager.
+- doc (×1): not an answer: doc is a generic word, not a named package manager.
+- docker (×1): not an answer: Docker is a container platform, not a package manager.
+- dotnet (×1): not an answer: The .NET SDK is a general platform; its package management is done by NuGet.
+- dselect (×1): **to the Inbox** as dselect (race): Debian's older curses front-end for selecting and installing dpkg packages.
+- duo (×1): not an answer: Duo is a two-factor authentication product, not a package manager.
+- ecosyste.ms (×1): not an answer: It is a service that indexes package registries, not a tool that installs packages.
+- edge (×1): not an answer: Microsoft Edge is a web browser.
+- elm-get (×1): not an answer: Unsure whether this is a recognised Elm package manager, so not counted.
+- elpa.gnu.org (×1): not an answer: It is a package archive website for Emacs, not the package manager itself.
+- elpa.nongnu.org (×1): not an answer: It is a package archive website for Emacs, not the package manager itself.
+- emerge (×1): **to the Inbox** as emerge (npe): The package manager command used by Gentoo Linux (Portage).
+- equo (×1): **to the Inbox** as Equo (race): The package manager used by Sabayon Linux.
+- executables (×1): not an answer: A generic word for runnable files, not a named software product.
+- f-droid.org (×1): not an answer: It is an app repository website for Android, not a classic package manager.
+- format (×1): not an answer: A generic word, not a named software product.
+- fpm (×1): not an answer: fpm builds package files but does not install, update, or remove packages.
+- free and open-source (×1): not an answer: A description of software licensing, not a named product.
+- freebsd (×1): not an answer: FreeBSD is an operating system; its package tools are separate named software.
+- gem.coop (×1): not an answer: It is an alternative RubyGems host, not a tool that installs packages.
+- gherkin (×1): not an answer: Gherkin is a specification language for behaviour-driven development.
+- gimme (×1): not an answer: It is a Go version installer, not a general package manager.
+- git (×1): not an answer: Git is a version control system, not a package manager.
+- github (×1): not an answer: GitHub is a code hosting platform, not a package manager.
+- gleam (×1): **to the Inbox** as Gleam (race): The gleam build tool manages and installs Hex package dependencies.
+- go.dev (×1): not an answer: It is the Go project's website, not a package manager.
+- groups (×1): not an answer: A generic word, not a named package manager.
+- gvm (×1): not an answer: Go Version Manager installs Go toolchain versions, not software packages and their dependencies.
+- haxelib (×1): **to the Inbox** as Haxelib (race): Haxelib is the package manager for the Haxe language.
+- hex.pm (×1): the model's name 'Hex' is already in the bank: Hex is the package manager for Erlang and Elixir, and hex.pm is its registry.
+- hub.docker.com (×1): not an answer: Docker Hub is a container image registry and hosting service, not a package manager.
+- huggingface.co (×1): not an answer: Hugging Face is a hub for ML models and datasets, not a software package manager.
+- iOS (×1): not an answer: iOS is an operating system, not a package manager.
+- idris (×1): not an answer: Idris is a programming language, not a package manager.
+- illumos (×1): not an answer: illumos is an operating system kernel and userland, not a package manager.
+- imba (×1): not an answer: Imba is a programming language, not a package manager.
+- inqlude (×1): not an answer: Not a package manager I can confidently identify.
+- install (×1): not an answer: Generic command word, not a named package manager.
+- jailbreak (×1): not an answer: A term for bypassing device restrictions, not a package manager.
+- jpm (×1): **to the Inbox** as jpm (heisenbug): jpm is the package manager for the Janet language.
+- jspm (×1): **to the Inbox** as jspm (race): jspm is a JavaScript package manager built on SystemJS and the import-map ecosystem.
+- juliahub.com (×1): not an answer: JuliaHub is a cloud computing platform; Julia's package manager is Pkg.
+- kerl (×1): not an answer: kerl builds and installs Erlang/OTP versions, not software packages.
+- ki (×1): not an answer: Not a package manager I can identify.
+- lenv (×1): not an answer: Not a package manager I can identify.
+- link (×1): not an answer: Generic term or linker tool, not a package manager.
+- list (×1): not an answer: Generic word, not a named package manager.
+- llr (×1): not an answer: Not a package manager I can identify.
+- lumo (×1): not an answer: Not a package manager I can identify.
+- lunar (×1): not an answer: Not a package manager I can identify.
+- macOS (×1): not an answer: macOS is an operating system, not a package manager.
+- master (×1): not an answer: Generic word, such as a git branch name, not a package manager.
+- metacpan.org (×1): not an answer: MetaCPAN is a search and index front-end for CPAN, not the software that installs packages.
+- more… (×1): not an answer: Not a named software product.
+- nREPL (×1): not an answer: A networked REPL protocol for Clojure, not a package manager.
+- ncurses (×1): not an answer: A terminal UI library, not a package manager.
+- netpkg (×1): **to the Inbox** as netpkg (race): netpkg is a package manager front-end used in Slackware-based Linux systems.
+- newIDE (×1): not an answer: Not a recognised package manager.
+- newLISP (×1): not an answer: A Lisp dialect, not a package manager.
+- nilsding (×1): not an answer: A personal handle, not software.
+- npmjs.org (×1): the model's name 'npm' is already in the bank: npmjs.org is the public registry for npm, the Node.js package manager.
+- nuget.org (×1): the model's name 'NuGet' is already in the bank: nuget.org is the public gallery for NuGet, the .NET package manager.
+- nursery (×1): not an answer: A common noun, not a package manager.
+- nvm (×1): not an answer: nvm manages Node.js versions rather than installing and removing packages.
+- ollama.com (×1): not an answer: Ollama's site hosts AI models for a model runner, not a software package manager.
+- opam.ocaml.org (×1): the model's name 'opam' is already in the bank: opam.ocaml.org is the package repository site for opam, the OCaml package manager.
+- open-vsx.org (×1): not an answer: Open VSX is an extension marketplace for editors, not a general package manager.
+- openSUSE (×1): not an answer: A Linux distribution, not a package manager.
+- openSUSE 's ZYpp (×1): the model's name 'ZYpp' is **in the Inbox only: still rejected in play**: ZYpp (libzypp) is the package management library behind openSUSE's zypper tool.
+- openbsd (×1): not an answer: An operating system, not a package manager.
+- pack.pl (×1): not an answer: No recognised package manager by this name.
+- packagist.org (×1): **to the Inbox** as Packagist (leak): Packagist is the main repository for Composer, the PHP package manager.
+- pacm (×1): not an answer: Unsure whether this is a well-known package manager, so not counted.
+- paldo (×1): not an answer: Not a recognised package manager.
+- parcel (×1): not an answer: Parcel is a web application bundler, not a package manager.
+- pbi (×1): **to the Inbox** as PBI (heisenbug): PBI was the PC-BSD/TrueOS application package format and installer system.
+- phpbrew (×1): not an answer: A PHP version manager and builder, not a package manager.
+- phpenv (×1): not an answer: It is a PHP version manager, not a package manager that installs packages and their dependencies.
+- pkcon (×1): **to the Inbox** as pkcon (race): It is the PackageKit command-line client, which installs and removes packages.
+- pkgs (×1): not an answer: It names no specific package manager.
+- pkgtools (×1): not an answer: It is an unclear generic term, not a clearly named package manager.
+- plug-in (×1): not an answer: It is a kind of extension, not a package manager.
+- ponyup (×1): not an answer: It is a toolchain installer for the Pony language, not a general package manager.
+- postmarketos (×1): not an answer: It is a Linux distribution, not a package manager.
+- ppas (×1): not an answer: Personal Package Archives are repositories, not a package manager.
+- proprietary software (×1): not an answer: It is a category of software, not a named package manager.
+- pub.dev (×1): not an answer: It is a package repository website, not a package manager.
+- pyenv (×1): not an answer: It is a Python version manager rather than a package manager.
+- pypi.org (×1): not an answer: It is a package repository website, not a package manager.
+- qlot (×1): already added to the Inbox earlier in this run: It is a Common Lisp project-local dependency and library manager.
+- raco (×1): **to the Inbox** as raco (race): It is the Racket command-line tool, whose raco pkg subcommand manages packages.
+- rbenv (×1): not an answer: It is a Ruby version manager rather than a package manager.
+- rebar3 (×1): **to the Inbox** as rebar3 (heisenbug): It is the Erlang build tool that fetches and installs dependencies.
+- repo.osgeo.org (×1): not an answer: It is a package repository host, not a package manager.
+- repo1.maven.org (×1): not an answer: It is a package repository host, not a package manager.
+- rosdep (×1): **to the Inbox** as rosdep (heisenbug): It is the ROS tool that installs system dependencies for packages.
+- rubygems.org (×1): not an answer: It is the RubyGems repository website, not the package manager itself.
+- rustup (×1): not an answer: It is a Rust toolchain installer and version manager rather than a package manager.
+- rvm (×1): not an answer: It is a Ruby version manager rather than a package manager.
+- sage (×1): not an answer: It is SageMath, a mathematics system, not a package manager.
+- sbt (×1): **to the Inbox** as sbt (leak): It is the Scala build tool that resolves and fetches library dependencies.
+- slapt-get (×1): **to the Inbox** as slapt-get (heisenbug): It is an apt-get-like package manager for Slackware.
+- smart (×1): **to the Inbox** as Smart (race): Smart is a cross-distribution package manager originally from Conectiva, used on several Linux distributions.
+- smlnj (×1): not an answer: Standard ML of New Jersey is a compiler, not a package manager.
+- snapcraft.io (×1): not an answer: Snapcraft is a build and publishing tool for snaps and its website, not the package manager itself.
+- snappy (×1): not an answer: Snappy is ambiguous, usually meaning a compression library or the old Ubuntu Core snap tool, so it is not a clear match.
+- spack.io (×1): the model's name 'Spack' is already in the bank: Spack is a package manager for installing scientific software on HPC systems.
+- spatial (×1): not an answer: Spatial is an adjective, not a named software package manager.
+- spm (×1): the model's name 'Swift Package Manager' is already in the bank: SPM is the common abbreviation for Swift Package Manager, which fetches and manages Swift dependencies.
+- src (×1): not an answer: src is a generic directory name, not a named package manager.
+- swaret (×1): **to the Inbox** as swaret (heisenbug): Swaret is a Slackware package manager front end that resolves dependencies.
+- swift (×1): not an answer: Swift is a programming language, not a package manager.
+- talking (×1): not an answer: Talking is not a named software package manager.
+- tarball (×1): not an answer: A tarball is an archive format, not a package manager.
+- tlmgr (×1): **to the Inbox** as tlmgr (race): tlmgr is the TeX Live Manager, which installs and updates TeX packages.
+- ubuntu (×1): not an answer: Ubuntu is an operating system, not a package manager.
+- uemacs (×1): not an answer: uEmacs is a text editor, not a package manager.
+- unstable (×1): not an answer: Unstable is a Debian release channel name, not a package manager.
+- up2date (×1): **to the Inbox** as up2date (race): up2date was Red Hat's update tool that installs and updates RPM packages and their dependencies.
+- upm (×1): **to the Inbox** as Unity Package Manager (leak): UPM is the Unity Package Manager, which installs and updates packages for Unity projects.
+- upt (×1): not an answer: I cannot confirm upt as a named package manager, so it is not a clear match.
+- uscoket (×1): not an answer: uscoket is not a recognized name or misspelling of a package manager.
+- v20.05 (×1): not an answer: This is a version number, not a package manager.
+- v21.03 (×1): not an answer: This is a version number, not a package manager.
+- v25.12 (×1): not an answer: This is a version number, not a package manager.
+- v26.06 (×1): not an answer: This is a version number, not a package manager.
+- v3.21 (×1): not an answer: This is a version number, not a package manager.
+- v3.22 (×1): not an answer: A version string, not a package manager.
+- v3.23 (×1): not an answer: A version string, not a package manager.
+- v3.24 (×1): not an answer: A version string, not a package manager.
+- vcpkg.io (×1): the model's name 'vcpkg' is already in the bank: vcpkg is Microsoft's C/C++ package manager, and vcpkg.io is its official site.
+- vgo (×1): **to the Inbox** as vgo (heisenbug): vgo was the Go team's prototype of the module-based dependency manager that became Go modules.
+- webpack (×1): not an answer: A module bundler, not a package manager.
+- wiki (×1): not an answer: Not a package manager.
+- win (×1): not an answer: Not a recognised package manager.
+- winds (×1): not an answer: Not a recognised package manager.
+- wpkg (×1): **to the Inbox** as WPKG (heisenbug): WPKG is an open-source Windows package management system that installs and removes software.
+- z/OS (×1): not an answer: An operating system, not a package manager.
+- zef (×1): **to the Inbox** as zef (heisenbug): zef is the package installer and manager for the Raku programming language.

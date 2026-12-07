@@ -1,0 +1,191 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## disassembler · Name a disassembler or decompiler
+- API Monitor · ×1
+- APKtool · ×1
+- About · ×1
+- Access Denied · ×1
+- Actions · ×1
+- Activity · ×1
+- All Features · ×1
+- Android · ×1
+- Android Studio · ×1
+- AppEncryptor · ×1
+- Autoruns · ×1
+- BAP · ×1
+- BinPro · ×1
+- BinSkim · ×1
+- Binary Analysis · ×1
+- Binary Format · ×1
+- Blog · ×1
+- Books · ×1
+- Branches · ×1
+- Bytecode Viewer · ×1
+- CFF Explorer · ×1
+- CVE Search · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Cheatsheet · ×1
+- Class-Dump · ×1
+- Coda · ×1
+- Code · ×1
+- Code of conduct · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compilers · ×1
+- Contact · ×1
+- Contagio · ×1
+- Courses · ×1
+- Crackmes.de · ×1
+- Cuckoo · ×1
+- Curlie · ×1
+- DIRE · ×1
+- DIVINE · ×1
+- Debin · ×1
+- Debug · ×1
+- Debugging · ×1
+- Detect It Easy · ×1
+- Disassemblers · ×1
+- Docs · ×1
+- Documentation · ×1
+- Dumpit · ×1
+- ESET Challenges · ×1
+- ESIL · ×1
+- Echo · ×1
+- Enterprises · ×1
+- Fakenet · ×1
+- Fdiff · ×1
+- Fork 1.2k · ×1
+- Fork 8 · ×1
+- General · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Hacking · ×1
+- Healthcare · ×1
+- Hex Editors · ×1
+- Hex Workshop · ×1
+- HexFiend · ×1
+- Hiew · ×1
+- HxD · ×1
+- IDA Python Src · ×1
+- ImpRec · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues 1 · ×1
+- Issues 20 · ×1
+- Jakstab · ×1
+- LLIL · ×1
+- LLVM · ×1
+- LiME · ×1
+- List of assembly software and tools · ×1
+- Lite PE Insider · ×1
+- LordPE · ×1
+- MIT license · ×1
+- Mac Decrypt · ×1
+- MachoView · ×1
+- Malshare · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Misc · ×1
+- N-Bref · ×1
+- Name · ×1
+- Neutron · ×1
+- Nonprofits · ×1
+- Noriben · ×1
+- Notifications · ×1
+- OSX Crackmes · ×1
+- Ole Tools · ×1
+- Olly CiMs · ×1
+- Olly Shadow · ×1
+- Olly UST_2bg · ×1
+- OllyDbg · ×1
+- OllyDbg v1.10 · ×1
+- OllyDbg v2.01 · ×1
+- OllySnD · ×1
+- Origami · ×1
+- PEiD · ×1
+- Part 2 · ×1
+- Partners · ×1
+- PeStudio · ×1
+- Pharos · ×1
+- Practice · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Process Monitor · ×1
+- ProcessHacker · ×1
+- Projects · ×1
+- Pull requests 2 · ×1
+- README · ×1
+- README.md · ×1
+- REIL · ×1
+- REcon Training · ×1
+- Radare2 Book · ×1
+- Readme · ×1
+- Reload · ×1
+- Resource center · ×1
+- Reversing · ×1
+- Scripting · ×1
+- Scylla · ×1
+- Security · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- SmartDec · ×1
+- SmartSniff · ×1
+- Srecord · ×1
+- Star 10.8k · ×1
+- Star 64 · ×1
+- Startups · ×1
+- Status · ×1
+- TCPView · ×1
+- Tags · ×1
+- Terms · ×1
+- This list may not reflect recent changes · ×1
+- Tools · ×1
+- Top Java Books · ×1
+- Training · ×1
+- Trending repos · ×1
+- Triton · ×1
+- Trust Center · ×1
+- User Guide · ×1
+- VEX · ×1
+- VTIL · ×1
+- Videos · ×1
+- View all files · ×1
+- Virusshare.com · ×1
+- Volatility · ×1
+- Why GitHub · ×1
+- WinDbg · ×1
+- Wireshark · ×1
+- Yara · ×1
+- Yara docs · ×1
+- angr · ×1
+- bap · ×1
+- ciasdis · ×1
+- decomp · ×1
+- dex2jar · ×1
+- dmesg · ×1
+- dtrace · ×1
+- fREedom · ×1
+- file · ×1
+- gdb · ×1
+- hecate · ×1
+- iNetSim · ×1
+- jsdec · ×1
+- lldb · ×1
+- nforest · ×1
+- nm · ×1
+- qira · ×1
+- readmem · ×1
+- unicorn · ×1
+- vdb · ×1
+- vxvault · ×1
+- wtsxDev · ×1
+- x64dbg · ×1
+- yarGen · ×1
+- z3 · ×1
+- ☆ Binwalk · ×1
+- ☆ Flawfinder · ×1
+- ☆ Monocle · ×1
+- ☆ Tweezer · ×1

@@ -1,0 +1,207 @@
+[
+ {
+  "name": "Raspberry Pi",
+  "aliases": [
+   "rpi",
+   "raspi",
+   "raspberry pi board",
+   "the pi"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Raspberry Pi 4",
+  "aliases": [
+   "pi 4",
+   "rpi4",
+   "raspberry pi 4 model b",
+   "raspberry pi 4b"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi 3",
+  "aliases": [
+   "pi 3",
+   "rpi3",
+   "raspberry pi 3b",
+   "raspberry pi 3b+",
+   "raspberry pi 3 model b"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi 5",
+  "aliases": [
+   "pi 5",
+   "rpi5"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi Zero",
+  "aliases": [
+   "pi zero",
+   "rpi zero"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi Pico",
+  "aliases": [
+   "pi pico",
+   "rpi pico",
+   "pico board"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi 2",
+  "aliases": [
+   "pi 2",
+   "rpi2",
+   "raspberry pi 2 model b"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi Zero W",
+  "aliases": [
+   "pi zero w",
+   "pi zero wireless",
+   "raspberry pi zero wireless"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi Zero 2 W",
+  "aliases": [
+   "pi zero 2",
+   "pi zero 2 w",
+   "raspberry pi zero 2"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi Pico W",
+  "aliases": [
+   "pico w",
+   "pi pico w"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Raspberry Pi 400",
+  "aliases": [
+   "pi 400",
+   "rpi 400"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "BeagleBone",
+  "aliases": [
+   "beagle bone",
+   "beaglebone white"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Orange Pi",
+  "aliases": [
+   "orangepi",
+   "opi",
+   "orange pi pc"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "BeagleBone Black",
+  "aliases": [
+   "bbb",
+   "beaglebone-black",
+   "beagle bone black"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "ODROID",
+  "aliases": [
+   "odroid-c2",
+   "hardkernel odroid",
+   "odroid xu4"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Banana Pi",
+  "aliases": [
+   "bananapi",
+   "banana pi bpi",
+   "bpi-m1"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arduino Uno",
+  "aliases": [
+   "uno",
+   "arduino uno r3",
+   "arduino uno rev3"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Arduino",
+  "aliases": [
+   "arduino board",
+   "arduino boards"
+  ],
+  "tier": "off-by-one"
+ },
+ {
+  "name": "Arduino Mega",
+  "aliases": [
+   "arduino mega 2560",
+   "mega 2560",
+   "arduino mega2560"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Arduino Nano",
+  "aliases": [
+   "nano board",
+   "arduino nano v3"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "Jetson Nano",
+  "aliases": [
+   "nvidia jetson nano",
+   "jetson nano developer kit",
+   "nvidia nano"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "micro:bit",
+  "aliases": [
+   "microbit",
+   "bbc micro:bit",
+   "bbc microbit",
+   "micro bit"
+  ],
+  "tier": "npe"
+ },
+ {
+  "name": "NodeMCU",
+  "aliases": [
+   "node mcu",
+   "nodemcu esp8266",
+   "nodemcu devkit"
+  ],
+  "tier": "npe"
+ }
+]

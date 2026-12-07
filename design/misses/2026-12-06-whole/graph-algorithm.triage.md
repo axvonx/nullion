@@ -1,0 +1,1685 @@
+# Missed-guess triage: graph-algorithm.md (2026-12-06)
+
+## graph-algorithm · Name a graph algorithm
+
+- 0-1 knapsack problem (×1): not an answer: Optimization problem, not a graph algorithm.
+- 0-based indexing (×1): not an answer: Array indexing convention, not a graph algorithm.
+- 1-based indexing (×1): not an answer: Array indexing convention, not a graph algorithm.
+- 2-choice hashing (×1): not an answer: Hashing scheme, not a graph algorithm.
+- 3Dc (×1): not an answer: Texture compression format, not a graph algorithm.
+- A hybrid BFGS-Like method (×1): not an answer: Continuous optimization method, not a graph algorithm.
+- A hybrid HS–LS conjugate (×1): not an answer: Conjugate gradient optimization method, not a graph algorithm.
+- A* Algorithm (×1): the model's name 'A* search algorithm' is already in the bank: Graph shortest-path search using a heuristic; well known but less universal than Dijkstra.
+- ADT (×1): not an answer: Abstract data type, not an algorithm.
+- AKS primality test (×1): not an answer: Number-theoretic primality test, not a graph algorithm.
+- ANSI (×1): not an answer: Standards body, not an algorithm.
+- Abstract algebra (×1): not an answer: Branch of mathematics, not an algorithm.
+- Ackerman's function (×1): not an answer: Misspelling of Ackermann's function, which is not a graph algorithm.
+- Ackermann's function (×1): not an answer: Recursive mathematical function, not a graph algorithm.
+- Ackermann-Peter function (×1): not an answer: Recursive mathematical function, not a graph algorithm.
+- Actor-critic algorithm (×1): not an answer: Reinforcement learning method, not a graph algorithm.
+- AdaBoost (×1): not an answer: Machine learning ensemble method, not a graph algorithm.
+- Adaptive Huffman coding (×1): not an answer: Compression technique, not a graph algorithm.
+- Adaptive histogram equalization (×1): not an answer: Image processing technique, not a graph algorithm.
+- Adaptive replacement cache (×1): not an answer: Cache replacement policy, not a graph algorithm.
+- Adaptive-additive algorithm (×1): not an answer: Phase retrieval method, not a graph algorithm.
+- Addition-chain exponentiation (×1): not an answer: Arithmetic exponentiation method, not a graph algorithm.
+- Adler-32 (×1): not an answer: Checksum algorithm, not a graph algorithm.
+- Advanced Encryption Standard (×1): not an answer: Symmetric cipher, not a graph algorithm.
+- Advanced Interface (×1): not an answer: Vague and not a named graph algorithm.
+- Advanced Interfaces (×1): not an answer: Not an algorithm, and it takes no graph input.
+- Aharonov–Jones–Landau algorithm (×1): not an answer: Approximates knot invariants from braids, not a graph algorithm.
+- Aho–Corasick string matching algorithm (×1): not an answer: Matches strings against patterns; its input is text, not a graph.
+- Algorithm engineering (×1): not an answer: A field of study, not a named algorithm.
+- Algorithms (×1): not an answer: Generic term, not a named algorithm.
+- Algorithms and algorithmic paradigms (×1): not an answer: Generic topic, not a named algorithm.
+- Algorithms for Recovery and Isolation Exploiting Semantics (×1): not an answer: ARIES is a database recovery method, not a graph algorithm.
+- Algorithms for calculating variance (×1): not an answer: A family of statistical methods, not a graph algorithm.
+- Almeida–Pineda recurrent backpropagation (×1): not an answer: A neural network training method, not a graph algorithm.
+- Alpha Skip Search algorithm (×1): not an answer: Unsure it is a real named algorithm.
+- Alpha max plus beta min algorithm (×1): not an answer: Approximates the magnitude of a complex number, not a graph problem.
+- AlphaDev (×1): not an answer: A DeepMind system for discovering low-level sorting code, not a graph algorithm.
+- AlphaEvolve (×1): not an answer: A DeepMind system for evolving code, not a graph algorithm.
+- AlphaGo (×1): not an answer: A game-playing AI, not a graph algorithm.
+- AlphaTensor (×1): not an answer: A DeepMind system for matrix multiplication schemes, not a graph algorithm.
+- AlphaZero (×1): not an answer: A general game-playing AI, not a graph algorithm.
+- Alpha–beta pruning (×1): not an answer: A game-tree search optimisation that yields a minimax value, not a graph property, path, tree, flow or matching.
+- Alternating decision tree (×1): not an answer: A machine learning classifier, not a graph algorithm.
+- Ambient occlusion (×1): not an answer: A rendering shading technique, not a graph algorithm.
+- American flag sort (×1): not an answer: An in-place radix sort for arrays, not a graph algorithm.
+- Amplitude amplification (×1): not an answer: A quantum search technique, not a graph algorithm.
+- Ant colony optimization (×1): **to the Inbox** as Ant colony optimization (npe): A metaheuristic applied to graph problems such as the travelling salesman problem, producing paths.
+- Ant colony optimization algorithms (×1): the model's name 'Ant colony optimization' is **in the Inbox only: still rejected in play**: Same metaheuristic as Ant colony optimization, applied to graph path problems.
+- Aperiodic graph (×1): not an answer: A graph property, not an algorithm.
+- Apostolico-Giancarlo algorithm (×1): not an answer: A string matching method, not a graph algorithm.
+- Approximate counting algorithm (×1): not an answer: A generic category of methods, not a specific named graph algorithm.
+- Apriori algorithm (×1): not an answer: Frequent-itemset mining over transactions, not a graph algorithm.
+- Argon2 (×1): not an answer: A password-hashing function with no graph input or output.
+- Arithmetic coding (×1): not an answer: A data compression technique, not a graph algorithm.
+- Arnoldi iteration (×1): not an answer: An eigenvalue method that takes a matrix as input, not a graph.
+- Aromaticity (×1): not an answer: A chemistry concept, not an algorithm.
+- Array (×1): not an answer: A basic data structure, not an algorithm.
+- Artificial intelligence algorithms (×1): not an answer: A broad category, not a specific named algorithm.
+- Association learning (×1): not an answer: A generic machine-learning category, not a graph algorithm.
+- Association rule learning (×1): not an answer: A generic machine-learning category over transactional data, not a graph algorithm.
+- Associative array (×1): not an answer: A data structure, not a graph algorithm.
+- Assortativity (×1): not an answer: A graph property (degree correlation), but not itself a named algorithm.
+- Asteroidal (×1): not an answer: Refers to asteroidal triples, a graph property rather than a named algorithm.
+- Asteroidal is_at_free (×1): **to the Inbox** as is_at_free (heisenbug): NetworkX's asteroidal-triple-free test takes a graph and computes a graph property.
+- Asymmetric (×1): not an answer: An adjective, not a named algorithm.
+- Attracting components (×1): **to the Inbox** as Attracting components (race): A named directed-graph computation (NetworkX attracting_components) that takes a graph and returns its attracting components.
+- Audio (×1): not an answer: A signal domain, not an algorithm.
+- Automated reasoning (×1): not an answer: A broad field, not a specific graph algorithm.
+- Average neighbor degree (×1): **to the Inbox** as Average neighbor degree (leak): A named graph measure (NetworkX average_neighbor_degree) computed from a graph's structure.
+- Average-linkage clustering (×1): not an answer: A clustering method that takes a distance matrix, not a graph.
+- B* (×1): not an answer: Unsure whether this refers to a game-tree search, and it is not clearly a graph algorithm.
+- B-splines (×1): not an answer: Spline basis functions for curve fitting, not a graph algorithm.
+- BB (×1): not an answer: Too ambiguous to identify as a named graph algorithm.
+- BDD (×1): not an answer: Binary decision diagram is a data structure for Boolean functions, not a graph algorithm.
+- BKP (×1): not an answer: Not a recognised named graph algorithm.
+- BLAKE (×1): not an answer: BLAKE is a cryptographic hash function, not a graph algorithm.
+- BP (×1): not an answer: Too ambiguous to identify a specific named graph algorithm.
+- BPP (×1): not an answer: Not a recognized named graph algorithm; likely a complexity class or unrelated term.
+- BSS (×1): not an answer: Not a recognized named graph algorithm.
+- BWT (×1): not an answer: The Burrows–Wheeler transform operates on strings, not graphs.
+- Baby-step giant-step (×1): not an answer: A discrete logarithm algorithm, not a graph algorithm.
+- Backends (×1): not an answer: A general software term, not a named algorithm.
+- Backpropagation (×1): not an answer: A neural network training algorithm, not a graph algorithm.
+- Backtracking (×1): not an answer: A general search technique rather than a specific named graph algorithm.
+- Backward Euler method (×1): not an answer: A numerical method for differential equations, not a graph algorithm.
+- Backward chaining (×1): not an answer: A logical inference strategy, not a graph algorithm.
+- Bailey–Borwein–Plouffe formula (×1): not an answer: A formula for computing digits of pi, not a graph algorithm.
+- Banker's algorithm (×1): not an answer: A deadlock avoidance algorithm for resource allocation, not graph-based.
+- Barabási–Albert model (×1): not an answer: A generative model that creates graphs; it does not take a graph as input or compute a graph property, path, tree, flow or matching.
+- Barnes–Hut simulation (×1): not an answer: An n-body simulation approximation using spatial trees, not a graph algorithm.
+- Basic Local Alignment Search Tool (×1): not an answer: BLAST is a biological sequence alignment tool, not a graph algorithm.
+- Basic functions (×1): not an answer: A generic mathematical term, not a named algorithm.
+- Baum Welch algorithm (×1): not an answer: An expectation-maximization method for training hidden Markov models, not a graph algorithm.
+- Baum–Welch algorithm (×1): not an answer: An expectation-maximization method for training hidden Markov models, not a graph algorithm.
+- Bayesian optimization (×1): not an answer: A global optimization method for black-box functions, not a graph algorithm.
+- Bayesian statistics (×1): not an answer: A branch of statistics, not a named algorithm.
+- Beam search (×1): **to the Inbox** as Beam search (leak): A heuristic graph search that keeps a fixed-width set of best partial paths through a state graph.
+- Belief propagation (×1): not an answer: Runs on graphical models to compute marginals, not a graph property, path, tree, flow or matching.
+- Benson's algorithm (×1): not an answer: An algorithm for multi-objective linear programs, not a graph algorithm.
+- Bentley–Ottmann algorithm (×1): not an answer: A sweep-line algorithm for finding intersections among geometric line segments, not graph input.
+- Berkeley algorithm (×1): not an answer: A clock synchronization algorithm, not a graph algorithm.
+- Berlekamp's root finding algorithm (×1): not an answer: Operates on polynomials over finite fields, not graphs.
+- Berlekamp–Massey algorithm (×1): not an answer: Synthesizes linear feedback shift registers from sequences, not graphs.
+- Bernstein–Vazirani algorithm (×1): not an answer: A quantum algorithm for recovering a hidden bit string, not graph-based.
+- Best-first search (×1): **to the Inbox** as Best-first search (npe): A graph search strategy that finds paths using a priority ordering over nodes.
+- Bianconi–Barabási model (×1): not an answer: A network growth model that generates graphs rather than computing a property of an input graph.
+- Biconjugate gradient method (×1): not an answer: An iterative solver for linear systems, not a graph algorithm.
+- Biconnected components (×1): **to the Inbox** as Biconnected components (leak): Hopcroft–Tarjan style algorithm that takes a graph and computes its biconnected components.
+- Bicubic interpolation (×1): not an answer: An image resampling method, not a graph algorithm.
+- Bilinear interpolation (×1): not an answer: An image and grid resampling method, not a graph algorithm.
+- Binary GCD algorithm (×1): not an answer: Computes greatest common divisors of integers, not graphs.
+- Binary search algorithm (×1): not an answer: Searches sorted arrays, not graphs.
+- Binary search tree (×1): not an answer: A data structure, not an algorithm.
+- Binary space partitioning (×1): not an answer: A geometric partitioning technique, not a graph algorithm.
+- Binary splitting (×1): not an answer: A summation or splitting technique, not a graph algorithm.
+- Bio-inspired methods (×1): not an answer: A broad family of approaches, not a named algorithm.
+- Bioinformatics (×1): not an answer: A field of study, not an algorithm.
+- Biosciences (×1): not an answer: A field of science, not an algorithm.
+- Bipartite (×1): not an answer: A graph property term, not a named algorithm.
+- Bipartitions (×1): not an answer: A general term for splitting a set in two, not a named graph algorithm.
+- Birkhoff interpolation (×1): not an answer: A polynomial interpolation method, not graph-based.
+- Bisection method (×1): not an answer: A numerical root-finding method, not a graph algorithm.
+- Blind deconvolution (×1): not an answer: A signal and image restoration technique, not a graph algorithm.
+- Block Truncation Coding (×1): not an answer: An image compression method, not a graph algorithm.
+- Block nested loop (×1): not an answer: A database join strategy over relations, not graphs.
+- Bluestein's FFT algorithm (×1): not an answer: Fast Fourier transform method; its input is a sequence, not a graph.
+- Bogosort (×1): not an answer: Sorting algorithm; does not take a graph as input.
+- Bond Sequential Search (×1): not an answer: Not a recognised named graph algorithm.
+- Boolean function (×1): not an answer: A mathematical function, not an algorithm.
+- Boolean satisfiability problem (×1): not an answer: Logic problem whose input is a formula, not a graph.
+- BooleanAlgebra (×1): not an answer: An algebraic structure, not a graph algorithm.
+- Boosting (×1): not an answer: Machine-learning technique; input is not a graph.
+- Bootstrap aggregating (×1): not an answer: Machine-learning ensemble method; input is not a graph.
+- Borwein's algorithm (×1): not an answer: Numerical method for computing π; not graph-based.
+- Bottleneck traveling salesman problem (×1): **to the Inbox** as Bottleneck traveling salesman problem (heisenbug): Finds a Hamiltonian cycle on a weighted graph minimising its largest edge; a graph-path problem with named algorithms.
+- Boundary (×1): not an answer: A generic term, not a named algorithm.
+- Boundary edge_boundary (×1): not an answer: Garbled entry; edge boundary is a utility function, not a named graph algorithm.
+- Bowyer–Watson algorithm (×1): not an answer: Delaunay triangulation method whose input is a point set, not a graph.
+- Boyer–Moore string-search algorithm (×1): not an answer: String-matching algorithm; input is text, not a graph.
+- Boyer–Moore–Horspool algorithm (×1): not an answer: String-matching algorithm; input is text, not a graph.
+- Brent's algorithm (×1): not an answer: Cycle detection or root-finding method; operates on a function or sequence, not a graph.
+- Bresenham's algorithm (×1): not an answer: Raster line-drawing algorithm; not graph-based.
+- Bresenham's line algorithm (×1): not an answer: Raster line-drawing algorithm; not graph-based.
+- Bridges bridges (×1): **to the Inbox** as Bridges (race): Finds the bridge edges of an undirected graph, typically via Tarjan's method.
+- British Museum algorithm (×1): not an answer: Exhaustive-search informal term; not a graph algorithm.
+- British Museum technique (×1): not an answer: Same exhaustive-search term; not a graph algorithm.
+- Broadcasting (×1): not an answer: Generic term (NumPy array broadcasting or network broadcast); not a named graph algorithm.
+- BrownBoost (×1): not an answer: Machine-learning boosting method; input is not a graph.
+- Brute-force search (×1): not an answer: Generic strategy, not a named graph algorithm.
+- Bruun's FFT algorithm (×1): not an answer: Fast Fourier transform method; input is not a graph.
+- Brzozowski's algorithm (×1): not an answer: Its purpose is DFA minimization or regex derivatives, not computing a graph property, path, tree, flow or matching.
+- Buchberger's algorithm (×1): not an answer: It computes Gröbner bases for polynomial ideals and does not operate on graphs.
+- Buddy memory allocation (×1): not an answer: It is a memory allocation scheme with no graph input or output.
+- Bully algorithm (×1): not an answer: It is a distributed leader-election protocol, not a graph computation.
+- Burrows-Wheeler transform (×1): not an answer: It is a string transformation used in compression and indexing, not a graph algorithm.
+- Burrows–Wheeler transform (×1): not an answer: It is a string transformation used in compression and indexing, not a graph algorithm.
+- Burstsort (×1): not an answer: It is a cache-efficient string sorting algorithm with no graph input.
+- Buzen's algorithm (×1): not an answer: It computes normalization constants for queueing networks, not a graph property, path, tree, flow or matching.
+- Byte pair encoding (×1): not an answer: It is a compression and tokenization method operating on byte sequences, not graphs.
+- Byte-pair encoding (×1): not an answer: It is a compression and tokenization method operating on byte sequences, not graphs.
+- Byzantine Agreement Problem (×1): not an answer: It is a distributed consensus problem, not a graph algorithm.
+- Byzantine generals (×1): not an answer: It is a distributed consensus problem, not a graph algorithm.
+- Byzantine generals problem (×1): not an answer: It is a distributed consensus problem, not a graph algorithm.
+- C3 linearization (×1): not an answer: It computes method resolution order for class hierarchies, a language mechanism rather than a standard graph algorithm.
+- CBT (×1): not an answer: Its usual meanings (complete binary tree, cognitive behavioural therapy) are not named graph algorithms.
+- CCS (×1): not an answer: It is Milner's Calculus of Communicating Systems, a process algebra rather than a graph algorithm.
+- CNF-SAT (×1): not an answer: It is the Boolean satisfiability problem and does not take a graph as input.
+- CORDIC (×1): not an answer: It is an iterative arithmetic algorithm for trigonometric and other functions, not a graph algorithm.
+- COrdinate Rotation DIgital Computer (×1): not an answer: This is the expansion of CORDIC, an arithmetic algorithm and not a graph algorithm.
+- CPP (×1): **to the Inbox** as Chinese postman problem (race): It is a named graph problem that finds a shortest closed walk covering every edge, so it fits the path criterion.
+- CRC (×1): not an answer: It is a cyclic redundancy check for error detection, not a graph algorithm.
+- CRCW (×1): not an answer: It is a PRAM concurrency model, not a graph algorithm.
+- CREW (×1): not an answer: It is a PRAM concurrency model, not a graph algorithm.
+- CSP (×1): not an answer: It is constraint satisfaction or communicating sequential processes, neither of which is a named graph algorithm.
+- CTL (×1): not an answer: It is computation tree logic for model checking, a logic rather than a graph algorithm.
+- Cache algorithms (×1): not an answer: A broad family of replacement policies for memory caches, not a graph algorithm.
+- Calculus of Communicating Systems (×1): not an answer: A process algebra for concurrency, not a graph algorithm.
+- Cannon's algorithm (×1): not an answer: A distributed matrix multiplication algorithm, not a graph algorithm.
+- Canny edge detector (×1): not an answer: An image processing technique, not a graph algorithm.
+- Canonical LR parser (×1): not an answer: A parsing technique for grammars, not a graph algorithm.
+- Canopy clustering algorithm (×1): not an answer: A clustering method for data points, not operating on a graph.
+- Cantor–Zassenhaus algorithm (×1): not an answer: A polynomial factorization algorithm over finite fields, not a graph algorithm.
+- Capacitated arc routing problem (×1): not an answer: A named optimization problem rather than a specific algorithm, so unsure.
+- Category:Graph algorithms (×1): not an answer: A wiki category label, not an algorithm.
+- Centrality (×1): not an answer: A family of graph measures rather than a named algorithm.
+- Centrality Degree (×1): not an answer: A graph measure (degree centrality) rather than a named algorithm.
+- ChaCha20 (×1): not an answer: A stream cipher, not a graph algorithm.
+- Chaitin's algorithm (×1): **to the Inbox** as Chaitin's algorithm (leak): A graph-colouring register allocator that operates on an interference graph.
+- Chakravala method (×1): not an answer: A method for solving Pell's equation, not a graph algorithm.
+- Chan's algorithm (×1): not an answer: The best-known Chan's algorithm is a convex hull method, so it is not a clear graph algorithm.
+- Chandra–Toueg consensus algorithm (×1): not an answer: A distributed consensus protocol, not a graph algorithm.
+- Chandy–Lamport algorithm (×1): not an answer: A distributed snapshot protocol, not computing a graph property or path.
+- Cheney's algorithm (×1): not an answer: A copying garbage collection algorithm, not a graph algorithm.
+- Cheney's copying algorithm (×1): not an answer: A copying garbage collection algorithm, not a graph algorithm.
+- Chew's second algorithm (×1): not an answer: A computational geometry mesh refinement algorithm, not a graph algorithm.
+- Chinese postman problem (×1): already added to the Inbox earlier in this run: Finds a shortest closed walk covering every edge of a graph, so it computes a route on a graph.
+- Chinese remainder theorem (×1): not an answer: A number theory result, not a graph algorithm.
+- Cholesky decomposition (×1): not an answer: A matrix factorization, not a graph algorithm.
+- Chomsky normal form (×1): not an answer: A grammar normal form, not a graph algorithm.
+- Chordal is_chordal (×1): **to the Inbox** as Chordal graph recognition (heisenbug): Tests whether a graph is chordal (a graph property); the is_chordal function in NetworkX implements it.
+- Christofides heuristic (×1): the model's name 'Christofides algorithm' is already in the bank: Named graph algorithm that takes a weighted graph and computes an approximate travelling-salesman tour.
+- Chudnovsky algorithm (×1): not an answer: A formula for computing digits of pi, with no graph input.
+- Classification (×1): not an answer: A generic machine-learning task, not a named graph algorithm.
+- Clipping (×1): not an answer: A geometric operation on polygons, not a graph algorithm.
+- Cliques (×1): not an answer: Names a graph structure rather than an algorithm; the related named algorithm would be Bron–Kerbosch.
+- Clock synchronization (×1): not an answer: A distributed-systems problem about clocks, not a graph algorithm.
+- Clock with Adaptive Replacement (×1): not an answer: A cache page-replacement policy, not a graph algorithm.
+- Closeness (×1): **to the Inbox** as Closeness centrality (leak): A named graph measure computed from shortest paths, implemented as an algorithm in graph libraries.
+- Closest pair problem (×1): not an answer: A computational geometry problem on points, not on a graph.
+- Closure problem (×1): not an answer: Names a optimisation problem rather than a specific named algorithm.
+- Clustering (×1): not an answer: A broad category of methods, not a named algorithm.
+- Clustering algorithms (×1): not an answer: A broad category of methods, not a single named algorithm.
+- Clustering triangles (×1): not an answer: Not a recognised named algorithm; triangle counting is the nearest concept.
+- Cocke–Younger–Kasami algorithm (×1): not an answer: A parsing algorithm for context-free grammars, taking a string rather than a graph.
+- Cocktail shaker sort (×1): not an answer: A sorting algorithm for arrays, not a graph algorithm.
+- Code-excited linear prediction (×1): not an answer: A speech coding method, not a graph algorithm.
+- Cofactor (×1): not an answer: A matrix concept, not a named graph algorithm.
+- Collision detection (×1): not an answer: A geometry and games technique, not a graph algorithm.
+- Collision problem (×1): not an answer: A cryptographic hash problem, not a graph algorithm.
+- Color-coding (×1): **to the Inbox** as Color-coding (race): A named technique by Alon, Yuster and Zwick for finding paths and subgraphs in graphs.
+- Coloring (×1): not an answer: Names a graph problem rather than a specific named algorithm.
+- Coloring algorithm (×1): not an answer: A generic category, not a single named algorithm.
+- Coloring greedy_color (×1): **to the Inbox** as Greedy coloring (race): A named graph colouring algorithm, matching the greedy_color function in networkx.
+- Combination (×1): not an answer: A combinatorial counting concept, not a named graph algorithm.
+- Combinatorial algorithms (×1): not an answer: A broad category, not a single named algorithm.
+- Combinatorial optimization (×1): not an answer: A broad field of study, not a named algorithm.
+- Combinatorica (×1): not an answer: A Mathematica package for combinatorics, not a named algorithm.
+- Combinatorics (×1): not an answer: A branch of mathematics, not an algorithm.
+- Communicability (×1): not an answer: A graph measure or concept rather than a named algorithm.
+- Communicating Sequential Processes (×1): not an answer: A process calculus for concurrency, not a graph algorithm.
+- Communities (×1): not an answer: A generic term for a task, not a named algorithm.
+- Complete-linkage clustering (×1): not an answer: A clustering method that normally takes a distance matrix of data points, not a graph.
+- Components (×1): not an answer: Too generic to name a specific algorithm.
+- Components Connectivity (×1): not an answer: Not a recognised named algorithm.
+- Computation of π (×1): not an answer: A mathematical task unrelated to graphs.
+- Computational geometry (×1): not an answer: A field of study, not an algorithm.
+- Computational linguistics (×1): not an answer: A field of study, not an algorithm.
+- Computational mathematics (×1): not an answer: A field of study, not an algorithm.
+- Computational physics (×1): not an answer: A field of study, not an algorithm.
+- Computational science (×1): not an answer: A field of study, not an algorithm.
+- Computational statistics (×1): not an answer: A field of study, not an algorithm.
+- Computer algebra (×1): not an answer: A field of study, not a graph algorithm.
+- Computer architecture (×1): not an answer: A field of hardware design, not an algorithm.
+- Computer graphics (×1): not an answer: A field of study, not an algorithm.
+- Computer science (×1): not an answer: A broad discipline, not an algorithm.
+- Congruence of squares (×1): not an answer: An integer factorisation method with no graph input.
+- Conjugate gradient (×1): not an answer: An iterative linear solver whose input is a matrix, not a graph.
+- Conjugate gradient method (×1): not an answer: An iterative linear solver whose input is a matrix, not a graph.
+- Conjugate gradient methods (×1): not an answer: An iterative linear solver whose input is a matrix, not a graph.
+- Connected-component labeling (×1): **to the Inbox** as Connected-component labeling (leak): A named algorithm that takes a graph or pixel grid and labels its connected components, a graph property.
+- Connectivity (×1): not an answer: A graph property, not a named algorithm.
+- Consensus (×1): not an answer: A distributed-systems problem, not a graph algorithm.
+- Constraint algorithm (×1): not an answer: Too generic to be a named algorithm.
+- Constraint satisfaction (×1): not an answer: A problem class, not a named graph algorithm.
+- Constructing skill trees (×1): not an answer: A game-design task, not a named algorithm.
+- Context tree weighting (×1): not an answer: A compression/prediction method, not a graph algorithm.
+- Convex hull algorithms (×1): not an answer: Computational geometry on points, not graphs.
+- Cooley–Tukey FFT algorithm (×1): not an answer: A signal-processing transform, not a graph algorithm.
+- Coppersmith–Winograd algorithm (×1): not an answer: A matrix multiplication algorithm, not a graph algorithm.
+- Cores core_number (×1): **to the Inbox** as K-core decomposition (leak): Computes each node's core number from a graph; networkx exposes it as core_number.
+- Courcelle's theorem (×1): not an answer: A metatheorem about MSO logic, not an algorithm.
+- Covering (×1): not an answer: Too generic to name a specific algorithm.
+- Covering min_edge_cover (×1): **to the Inbox** as Minimum edge cover (race): Takes a graph and returns a minimum set of edges covering all nodes; networkx min_edge_cover.
+- Crank–Nicolson method (×1): not an answer: A numerical PDE method, not a graph algorithm.
+- Cristian's algorithm (×1): not an answer: A clock synchronization method, not a graph algorithm.
+- Crochemore-Perrin string matching (×1): not an answer: A string matching algorithm, not a graph algorithm.
+- Cross-entropy method (×1): not an answer: A stochastic optimization method, not a graph algorithm.
+- Cryptographic hash functions (×1): not an answer: A cryptographic primitive class, not a graph algorithm.
+- Cryptographically secure pseudo-random number generators (×1): not an answer: A cryptographic primitive class, not a graph algorithm.
+- Cryptography (×1): not an answer: A field, not a graph algorithm.
+- Cupif-Giannini tree traversal (×1): not an answer: I cannot identify this as a real named algorithm.
+- Cupif-Giannini tree walk (×1): not an answer: I cannot identify this as a real named algorithm.
+- Current Flow Closeness (×1): **to the Inbox** as Current-flow closeness centrality (heisenbug): A named centrality measure computed on a graph; networkx current_flow_closeness_centrality.
+- Cuts boundary_expansion (×1): **to the Inbox** as Boundary expansion (heisenbug): A named cut measure computed from a graph and node set; networkx boundary_expansion.
+- Cycles cycle_basis (×1): **to the Inbox** as Cycle basis (race): Takes a graph and returns a basis of its cycles; networkx cycle_basis (Paton's algorithm).
+- Cyclic redundancy check (×1): not an answer: A checksum algorithm for error detection, not a graph algorithm.
+- D-separators (×1): not an answer: A concept about vertex sets in Bayesian networks, not a named algorithm.
+- DAG (×1): not an answer: A directed acyclic graph is a data structure, not an algorithm.
+- DAG shortest paths (×1): **to the Inbox** as DAG shortest paths (npe): Computes single-source shortest paths in a directed acyclic graph via topological order.
+- DAWG (×1): not an answer: A directed acyclic word graph is a data structure over strings, not a graph algorithm.
+- DDA line algorithm (×1): not an answer: A rasterization method for drawing lines, with no graph input.
+- DFA (×1): not an answer: A deterministic finite automaton is a machine model, not an algorithm.
+- DFTA (×1): not an answer: A deterministic finite tree automaton is a machine model, not an algorithm.
+- DPDA (×1): not an answer: A deterministic pushdown automaton is a machine model, not an algorithm.
+- DRBG (×1): not an answer: A deterministic random bit generator is a cryptographic primitive, not a graph algorithm.
+- DSA (×1): not an answer: The Digital Signature Algorithm is cryptographic, not a graph algorithm.
+- DSW (×1): **to the Inbox** as Day–Stout–Warren algorithm (leak): Rebalances a binary search tree, taking a tree as input and producing a balanced tree.
+- DTMF (×1): not an answer: Dual-tone multi-frequency is a telephony signalling scheme, not an algorithm.
+- Daitch–Mokotoff Soundex (×1): not an answer: A phonetic encoding for names, with no graph input.
+- Damerau–Levenshtein distance (×1): not an answer: A string edit-distance metric, not a graph algorithm.
+- Dantzig–Wolfe decomposition (×1): not an answer: A linear programming decomposition method, not a graph algorithm.
+- Data Encryption Standard (×1): not an answer: A block cipher, not a graph algorithm.
+- Database (×1): not an answer: A data store, not an algorithm.
+- Davis–Putnam algorithm (×1): not an answer: A propositional satisfiability procedure whose input is a CNF formula, not a graph.
+- Davis–Putnam–Logemann–Loveland algorithm (×1): not an answer: A SAT solving procedure whose input is a CNF formula, not a graph.
+- De Boor algorithm (×1): not an answer: Evaluates B-spline curves, with no graph input.
+- Decision tree learning (×1): not an answer: A machine learning method whose input is a dataset, not a graph.
+- Decomposition (×1): not an answer: Too vague to be a named algorithm.
+- Deflate (×1): not an answer: A compression format, not a graph algorithm.
+- Degeneracy (×1): not an answer: A graph property, not a named algorithm, though related orderings are algorithms.
+- Dekker's algorithm (×1): not an answer: Mutual exclusion algorithm; its input is not a graph.
+- Delaunay triangulation (×1): not an answer: Geometric construction whose input is a point set, not a graph.
+- Demonstrations (×1): not an answer: Not a named algorithm.
+- Dense Graphs (×1): not an answer: A graph class, not an algorithm.
+- Detection of Process Termination Dijkstra-Scholten algorithm (×1): not an answer: Distributed termination detection; its purpose is not computing a graph property, path, tree, flow or matching.
+- Deutsch-Jozsa algorithm (×1): not an answer: Quantum algorithm with no graph input.
+- Deutsch-Schorr-Waite algorithm (×1): **to the Inbox** as Deutsch–Schorr–Waite algorithm (heisenbug): Graph traversal and marking algorithm that works by pointer reversal, used for garbage collection.
+- Deutsch–Jozsa algorithm (×1): not an answer: Quantum algorithm with no graph input.
+- Developer (×1): not an answer: Not an algorithm.
+- Diameter (×1): not an answer: A graph property, not a named algorithm.
+- Dice's coefficient (×1): not an answer: String similarity measure; its input is not a graph.
+- Dictionary coders (×1): not an answer: Compression family; not a graph algorithm.
+- Dictionary coders Byte pair encoding (×1): not an answer: Compression method; its input is not a graph.
+- Dictionary of Algorithms and Data Structures (×1): not an answer: A reference work, not an algorithm.
+- Difference map algorithm (×1): not an answer: Phase retrieval method; its input is not a graph.
+- Differential equation (×1): not an answer: A mathematical object, not an algorithm.
+- Diffie–Hellman key exchange (×1): not an answer: Cryptographic protocol; not a graph algorithm.
+- Digital image processing (×1): not an answer: A field, not a named algorithm.
+- Digital signal processing (×1): not an answer: A field, not a named algorithm.
+- Digital signatures (×1): not an answer: Cryptographic scheme; not a graph algorithm.
+- Dijkstra-Scholten algorithm (×1): not an answer: Termination detection; its purpose is not computing a graph property, path, tree, flow or matching.
+- Dijkstra–Scholten algorithm (×1): not an answer: Termination detection; its purpose is not computing a graph property, path, tree, flow or matching.
+- Dimensionality reduction (×1): not an answer: A problem category, not a named algorithm.
+- Directed Acyclic Graphs (×1): not an answer: A graph class, not an algorithm.
+- Discrete Fourier transform (×1): not an answer: Signal transform; its input is not a graph.
+- Discrete Green's theorem (×1): not an answer: A discrete calculus identity, not a named graph algorithm.
+- Disparity filter algorithm of weighted network (×1): not an answer: Extracts a backbone subgraph, which is not a property, path, tree, flow, or matching.
+- Dispersion (×1): not an answer: Names a problem family, not a specific named algorithm.
+- Distance Measures (×1): not an answer: A category of metrics, not an algorithm.
+- Distance-Regular Graphs (×1): not an answer: A class of graphs, not an algorithm.
+- Distances (×1): not an answer: Too vague to name a specific algorithm.
+- Distributed algorithm (×1): not an answer: A general category, not a named algorithm.
+- Distributed systems (×1): not an answer: A field of study, not an algorithm.
+- Dithering (×1): not an answer: An image-processing technique, not a graph algorithm.
+- Dithering and half-toning Error diffusion (×1): not an answer: An image-processing technique, not a graph algorithm.
+- Divide and conquer (×1): not an answer: A general design paradigm, not a named graph algorithm.
+- Division algorithms (×1): not an answer: Arithmetic algorithms, not graph algorithms.
+- Divisive Communities (×1): the model's name 'Girvan–Newman algorithm' is already in the bank: Divisive community detection on graphs, classically the Girvan–Newman edge-removal method.
+- Dobosiewicz sort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Dominance (×1): not an answer: Too vague; not a specific named algorithm.
+- Dominance-based rough set approach (×1): not an answer: A data-mining method, not a graph algorithm.
+- Dominating Set (×1): not an answer: Names a graph problem rather than a specific algorithm.
+- Dominating Sets (×1): not an answer: Names a graph problem rather than a specific algorithm.
+- Doomsday algorithm (×1): not an answer: A calendar-day algorithm, not a graph algorithm.
+- Double pushout graph rewriting (×1): not an answer: A graph-transformation formalism, not an algorithm computing a listed graph output.
+- Dutch national flag (×1): not an answer: A three-way array partitioning algorithm, not a graph algorithm.
+- Dynamic Markov compression (×1): not an answer: A data compression method, not a graph algorithm.
+- Dynamic Programming (×1): not an answer: A general paradigm, not a named graph algorithm.
+- Dynamic connectivity (×1): **to the Inbox** as Dynamic connectivity (race): Algorithms maintaining graph connectivity under edge insertions and deletions, e.g. Holm et al.
+- Dynamic link matching (×1): not an answer: An image-recognition neural method, not a graph matching algorithm.
+- Dynamic programming (×1): not an answer: A general algorithm design paradigm, not a named graph algorithm.
+- Dynamic time warping (×1): not an answer: Measures similarity between time series, not a graph computation.
+- Dynamic window approach (×1): not an answer: A robot motion-planning method that doesn't operate on a graph.
+- ECDSA (×1): not an answer: A digital signature scheme, not a graph algorithm.
+- EM data structure (×1): not an answer: Not a recognised named graph algorithm or structure.
+- ERCW (×1): not an answer: A PRAM memory-access concurrency model, not a graph algorithm.
+- EREW (×1): not an answer: A PRAM memory-access concurrency model, not a graph algorithm.
+- EXCELL (×1): not an answer: A spatial indexing data structure, not a graph algorithm.
+- Earliest deadline first scheduling (×1): not an answer: A real-time CPU scheduling policy, not a graph algorithm.
+- Easter algorithms (×1): not an answer: Calendar computations for the date of Easter, unrelated to graphs.
+- Eccentricity (×1): not an answer: A graph property, not a named algorithm.
+- EdDSA (×1): not an answer: A digital signature scheme, not a graph algorithm.
+- Edgelist (×1): not an answer: A graph representation format, not an algorithm.
+- Efficiency (×1): not an answer: Not a named algorithm.
+- Efficiency efficiency (×1): not an answer: Not a named algorithm; a joke entry.
+- Eigenvalue algorithms (×1): not an answer: A general class of numerical linear algebra methods, not specifically graph algorithms.
+- Eigenvector (×1): not an answer: A mathematical concept, not a named graph algorithm.
+- ElGamal (×1): not an answer: A public-key encryption scheme, not a graph algorithm.
+- Elevator algorithm (×1): not an answer: A disk-scheduling algorithm, not a graph algorithm.
+- Ellipsoid method (×1): not an answer: A linear programming method, not a graph algorithm.
+- Embedded Zerotree Wavelet (×1): not an answer: An image compression codec, not a graph algorithm.
+- Encoding and decoding (×1): not an answer: A generic process, not a named algorithm.
+- Ensemble learning (×1): not an answer: A machine-learning technique, not a graph algorithm.
+- Entropy coding with known entropy characteristics (×1): not an answer: A generic data-compression description, not a graph algorithm.
+- Entropy encoding (×1): not an answer: A data-compression category, not a graph algorithm.
+- Equivalences (×1): not an answer: Not a named graph algorithm; it is a generic term from logic and algebra.
+- Error detection and correction (×1): not an answer: A coding-theory topic, not a graph algorithm.
+- Error-driven learning (×1): not an answer: A machine learning concept, not a graph algorithm.
+- Espresso heuristic logic minimizer (×1): not an answer: Minimizes Boolean covers, not a graph input and graph output task.
+- Estimation Theory (×1): not an answer: A statistics field, not an algorithm.
+- Euclid's algorithm (×1): not an answer: Computes the greatest common divisor of integers, not a graph problem.
+- Euclidean Steiner tree (×1): **to the Inbox** as Euclidean Steiner tree (race): A named Steiner tree problem with algorithms; its points define a weighted graph and the output is a tree, though the input is geometric.
+- Euclidean distance (×1): not an answer: A metric, not an algorithm.
+- Euclidean distance transform (×1): not an answer: An image processing operation on grids, not a graph algorithm.
+- Euclidean minimum spanning tree (×1): **to the Inbox** as Euclidean minimum spanning tree (race): A named problem with dedicated algorithms that output a spanning tree over a complete Euclidean graph, though the input is points.
+- Euclidean traveling salesman problem (×1): **to the Inbox** as Euclidean traveling salesman problem (leak): A named geometric variant of TSP whose algorithms compute a tour over a complete weighted graph, though the input is points.
+- Euler integration (×1): not an answer: A numerical method for differential equations, not a graph algorithm.
+- Euler tour technique (×1): **to the Inbox** as Euler tour technique (race): A named tree technique that takes a tree and computes tree properties via an Euler tour.
+- Eulerian (×1): not an answer: A graph property adjective, not a named algorithm on its own.
+- Eulerian is_eulerian (×1): **to the Inbox** as is_eulerian (heisenbug): The NetworkX function that takes a graph and tests whether it is Eulerian, a graph property.
+- Evolution strategy (×1): not an answer: An optimization method, not a graph algorithm.
+- Evolutionary computation (×1): not an answer: A broad family of optimization methods, not a graph algorithm.
+- Evolutionary multimodal optimization (×1): not an answer: An optimization topic, not a graph algorithm.
+- Examples (×1): not an answer: Not an algorithm name.
+- Exceptions (×1): not an answer: A programming language construct, not a graph algorithm.
+- Expectation–maximization algorithm (×1): not an answer: A statistical estimation method, not a graph algorithm.
+- Expectiminimax (×1): not an answer: A game-tree search that computes a game value, not a graph property, path, tree, flow or matching.
+- Exponential backoff (×1): not an answer: A retry strategy, not a graph algorithm.
+- Exponential-Golomb coding (×1): not an answer: A data compression code, not a graph algorithm.
+- Exponentiating by squaring (×1): not an answer: Computes powers of numbers, not a graph problem.
+- Extendability (×1): not an answer: Not an algorithm at all; a generic property word.
+- Extended Euclidean algorithm (×1): not an answer: Number-theory algorithm for Bézout coefficients; takes integers, not a graph.
+- External memory graph traversal (×1): not an answer: A descriptive family of techniques for I/O-efficient BFS/DFS, not a single named algorithm.
+- Extrapolation (×1): not an answer: A general numerical technique, not a graph algorithm.
+- Extremal Ensemble Learning (×1): not an answer: A machine-learning method, not a graph algorithm.
+- Eytzinger binary search (×1): not an answer: An array search layout, not a graph algorithm.
+- FFT (×1): not an answer: Fast Fourier transform; signal processing, not graphs.
+- FIFO (×1): not an answer: A queue or scheduling policy, not a graph algorithm.
+- FLAME clustering (×1): not an answer: A clustering method on similarity data; it does not compute a graph property, path, tree, flow or matching.
+- Facebook (×1): not an answer: A company, not an algorithm.
+- Fair-share scheduling (×1): not an answer: An OS scheduling policy, not a graph algorithm.
+- False nearest neighbor algorithm (×1): not an answer: A time-series embedding dimension method, not a graph algorithm.
+- False position method (×1): not an answer: A root-finding method for continuous functions, not a graph algorithm.
+- Fast Cosine Transform algorithms (×1): not an answer: Signal transform algorithms, not graph algorithms.
+- Fast Efficient & Lossless Image Compression System (×1): not an answer: FELICS, an image compression method, not a graph algorithm.
+- Fast Fourier transform (×1): not an answer: Signal transform, not a graph algorithm.
+- Fast folding algorithm (×1): not an answer: A periodicity search for time series, not a graph algorithm.
+- Fast multipole method (×1): not an answer: An N-body force approximation method, not a graph algorithm.
+- FastICA (×1): not an answer: Independent component analysis, not a graph algorithm.
+- Faugère F4 algorithm (×1): not an answer: A Gröbner basis algorithm for polynomial systems, not a graph algorithm.
+- Featherstone's algorithm (×1): not an answer: Robot dynamics on kinematic trees; it computes dynamics, not a graph property, path, tree, flow or matching.
+- Feature detection (×1): not an answer: A generic image-processing task, not a named graph algorithm.
+- Ferguson-Forcade algorithm (×1): not an answer: An integer relation detection algorithm, not a graph algorithm.
+- Fibonacci coding (×1): not an answer: A universal integer encoding, not a graph algorithm.
+- Fibonacci number (×1): not an answer: A number sequence, not an algorithm.
+- Fibonacci numbers (×1): not an answer: A number sequence, not a graph algorithm.
+- Fibonacci search (×1): not an answer: Searches sorted arrays, not graphs.
+- Fibonacci search technique (×1): not an answer: Searches sorted arrays, not graphs.
+- Fibonaccian search (×1): not an answer: Searches sorted arrays, not graphs.
+- Fibonnaci numbers (×1): not an answer: A number sequence, not a graph algorithm.
+- Filtered back-projection (×1): not an answer: An image reconstruction method, not a graph algorithm.
+- Fisher-Yates shuffle (×1): not an answer: Shuffles arrays, not graphs.
+- Fisher–Yates shuffle (×1): not an answer: Shuffles arrays, not graphs.
+- Fitness proportionate selection (×1): not an answer: A genetic algorithm selection operator, not a graph algorithm.
+- Flashsort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Fletcher's checksum (×1): not an answer: An error-detection checksum, not a graph algorithm.
+- Flooding algorithms (×1): not an answer: Network broadcast methods whose purpose is message delivery, not computing a graph property, path, tree, flow or matching.
+- Flow-based Connectivity (×1): **to the Inbox** as Flow-based connectivity (leak): Computes vertex and edge connectivity of a graph via max-flow, as in NetworkX's connectivity module.
+- Flow-based Minimum Cuts (×1): **to the Inbox** as Flow-based minimum cuts (leak): Computes minimum s-t cuts of a graph by max-flow, as in NetworkX's minimum_cut.
+- Flows Maximum Flow (×1): not an answer: Garbled wording of 'maximum flow', which names a problem rather than a specific algorithm.
+- Floyd's cycle-finding algorithm (×1): not an answer: Operates on an iterated sequence, not a graph input.
+- Floyd–Steinberg dithering (×1): not an answer: An image dithering algorithm, not a graph algorithm.
+- Fluid Communities (×1): **to the Inbox** as Fluid Communities (heisenbug): A label-propagation-style community detection algorithm that partitions a graph's vertices.
+- Fold (×1): not an answer: A generic functional operation, not a graph algorithm.
+- Force-based algorithms (×1): not an answer: A vague family whose purpose is layout drawing, not a listed graph output.
+- Force-directed graph drawing (×1): not an answer: Produces a drawing layout, not a graph property, path, tree, flow or matching.
+- Ford-Fulkerson method (×1): the model's name 'Ford–Fulkerson algorithm' is already in the bank: The classic augmenting-path max-flow algorithm on graphs.
+- Fortuna (×1): not an answer: A cryptographic pseudorandom number generator, not a graph algorithm.
+- Forward chaining (×1): not an answer: A rule-based inference method, not a graph algorithm.
+- Forward error correction (×1): not an answer: A data coding technique, not a graph algorithm.
+- Forward–backward algorithm (×1): not an answer: It computes marginal posteriors on a chain model, not a graph property, path, tree, flow, or matching.
+- Fowler–Noll–Vo hash function (×1): not an answer: A non-cryptographic hash function with no graph input.
+- Fractal compression (×1): not an answer: An image compression technique, not a graph algorithm.
+- Frank–Wolfe algorithm (×1): not an answer: A convex optimization method, not a graph algorithm.
+- Freivalds' algorithm (×1): not an answer: A randomized matrix-product verification method, not a graph algorithm.
+- Functions (×1): not an answer: A programming construct, not a named algorithm.
+- Further information (×1): not an answer: Not an algorithm name.
+- Fuzzy clustering (×1): not an answer: A family of clustering methods, not a graph algorithm.
+- Fürer's algorithm (×1): not an answer: Known for integer multiplication, not for graph problems.
+- GCD (×1): not an answer: Greatest common divisor is a number-theory computation with no graph input.
+- GYO algorithm (×1): **to the Inbox** as GYO algorithm (race): Graham–Yu–Özsoyoglu reduction tests hypergraph acyclicity, a generalisation of graphs, and is rarely recalled.
+- Gale–Shapley algorithm (×1): **to the Inbox** as Gale–Shapley algorithm (npe): The deferred-acceptance algorithm computes stable matchings, a standard textbook matching algorithm.
+- Gallai–Edmonds decomposition (×1): not an answer: A structural decomposition theorem for graphs rather than a named algorithm.
+- Game-tree search (×1): not an answer: A general category of methods, not one named algorithm.
+- Garbage collectors (×1): not an answer: Memory-management components, not graph algorithms.
+- Gauss–Jordan elimination (×1): not an answer: A linear-algebra method for solving linear systems, not a graph algorithm.
+- Gauss–Newton algorithm (×1): not an answer: A nonlinear least-squares optimization method, not a graph algorithm.
+- Gauss–Seidel method (×1): not an answer: An iterative linear-system solver, not a graph algorithm.
+- GeneRec (×1): not an answer: A neural-network learning algorithm, not a graph algorithm.
+- General Problem Solver (×1): not an answer: An early AI problem-solving program, not a graph algorithm.
+- Generalised Hough transform (×1): not an answer: An image-processing shape-detection method, not a graph algorithm.
+- Generalized Hebbian algorithm (×1): not an answer: A neural learning rule for principal components, not a graph algorithm.
+- Generational garbage collector (×1): not an answer: A memory-management strategy, not a graph algorithm.
+- Generators (×1): not an answer: A programming-language construct, not a named algorithm.
+- Genetic Algorithm for Rule Set Production (×1): not an answer: A rule-learning method with no graph input or graph-property output.
+- Genetic algorithm (×1): not an answer: Evolutionary search metaheuristic, not a graph algorithm.
+- Genetic algorithms (×1): not an answer: Evolutionary search metaheuristic, not a graph algorithm.
+- Genetic programming (×1): not an answer: Evolutionary program-synthesis method, not a graph algorithm.
+- Geohash (×1): not an answer: Geocoding scheme for encoding coordinates, not a graph algorithm.
+- Geometric algorithms (×1): not an answer: Broad category of geometry methods, not a specific named graph algorithm.
+- Geometric hashing (×1): not an answer: Computer vision and object recognition technique, not graph-based.
+- Geoscience (×1): not an answer: Earth science field, not an algorithm.
+- Gerchberg–Saxton algorithm (×1): not an answer: Phase retrieval method in optics, not graph-based.
+- Gift wrapping algorithm (×1): not an answer: Computes convex hulls of point sets, not graphs.
+- Gilbert–Johnson–Keerthi distance algorithm (×1): not an answer: Collision detection for convex shapes, not graph-based.
+- Glauber dynamics (×1): not an answer: Markov chain sampling for spin systems, not a graph-property algorithm.
+- Global illumination (×1): not an answer: Rendering technique in computer graphics, not a graph algorithm.
+- Glossary (×1): not an answer: A list of terms, not an algorithm.
+- Glossary of artificial intelligence (×1): not an answer: A reference document, not an algorithm.
+- Goal node (×1): not an answer: A search-tree concept, not a named algorithm.
+- Goertzel algorithm (×1): not an answer: Signal processing method for computing DFT terms, not graph-based.
+- Golden-section search (×1): not an answer: One-dimensional optimization method, not graph-based.
+- Goldschmidt division (×1): not an answer: Hardware division algorithm, not graph-based.
+- Gordon–Newell theorem (×1): not an answer: Queueing network result, not a graph algorithm.
+- Gosper's algorithm (×1): not an answer: Continued-fraction arithmetic method, not graph-based.
+- GrabCut (×1): not an answer: Image segmentation algorithm, not graph-property computation on a graph input.
+- Grabcut (×1): not an answer: Image segmentation algorithm, not graph-property computation on a graph input.
+- Gradient boosting (×1): not an answer: Machine learning ensemble method, not a graph algorithm.
+- Graph (×1): not an answer: A data structure, not an algorithm.
+- Graph Coarsening Algorithm (×1): not an answer: A generic technique category, not a specific named algorithm.
+- Graph Hashing (×1): not an answer: A general technique for hashing graphs, not a specific named algorithm.
+- Graph Polynomials (×1): not an answer: A family of graph invariants, not an algorithm.
+- Graph algorithms (×1): not an answer: A generic category, not a named algorithm.
+- Graph bandwidth (×1): not an answer: A graph invariant and problem, not a named algorithm.
+- Graph drawing (×1): not an answer: A research area about visualizing graphs, not a named algorithm.
+- Graph edit distance (×1): not an answer: A similarity measure and problem, not a named algorithm.
+- Graph embedding (×1): not an answer: A general technique for representing graphs, not a named algorithm.
+- Graph generators (×1): not an answer: A class of tools that create graphs, not a named algorithm computing a property.
+- Graph isomorphism (×1): not an answer: A computational problem rather than a named algorithm.
+- Graph isomorphism problem (×1): not an answer: A computational problem rather than a named algorithm.
+- Graph kernel (×1): not an answer: A similarity function for machine learning, not a named graph algorithm.
+- Graph neural network (×1): not an answer: A neural model family, not a named graph algorithm.
+- Graph reduction (×1): not an answer: A generic term for simplifying graphs, not a named algorithm.
+- Graph rewriting (×1): not an answer: A computational paradigm, not a named algorithm.
+- Graph search algorithm (×1): not an answer: A generic category, not a specific named algorithm.
+- Graph traversal (×1): not an answer: A generic category; the named instances are BFS and DFS.
+- Graph types (×1): not an answer: A classification of graphs, not an algorithm.
+- GraphCenter (×1): **to the Inbox** as GraphCenter (heisenbug): Wolfram Language function that computes the center vertices of a graph, a graph property.
+- GraphPower (×1): not an answer: Produces a new graph as output rather than computing a property, path, tree, flow or matching.
+- Graphplan (×1): not an answer: An AI planning algorithm that works on planning graphs, not an input graph computing a graph property.
+- Greedy (×1): not an answer: A generic algorithm design strategy, not a named graph algorithm.
+- Greedy randomized adaptive search procedure (×1): not an answer: A general metaheuristic not specific to graph input.
+- Ground state approximation Variational method Ritz method (×1): not an answer: A quantum physics method unrelated to graph input.
+- Group Centrality (×1): not an answer: A concept for measuring vertex groups, not a single named algorithm.
+- Group centrality (×1): not an answer: A concept for measuring vertex groups, not a single named algorithm.
+- Grover's algorithm (×1): not an answer: Quantum unstructured search, not a graph algorithm.
+- GrowCut algorithm (×1): not an answer: A cellular-automaton image segmentation method, not a graph property, path, tree, flow, or matching computation.
+- Growing self-organizing map (×1): not an answer: A neural network model, not a graph algorithm.
+- HCF (×1): not an answer: Highest common factor, an arithmetic term.
+- HMAC (×1): not an answer: A hash-based message authentication code, not a graph algorithm.
+- HMM (×1): not an answer: Hidden Markov model, a statistical model, not a graph algorithm.
+- Hadamard transform (×1): not an answer: A signal-processing transform, not a graph algorithm.
+- Hall-type theorems for hypergraphs (×1): not an answer: Mathematical theorems, not an algorithm.
+- Hamiltonian (×1): not an answer: A graph property/path concept, not a named algorithm.
+- Hamiltonian circuit (×1): not an answer: A graph concept or problem, not a named algorithm.
+- Hamiltonian cycle (×1): not an answer: A graph concept or problem, not a named algorithm.
+- Hamiltonian path (×1): not an answer: A graph concept or problem, not a named algorithm.
+- Hamiltonian simulation (×1): not an answer: Quantum simulation of Hamiltonian dynamics, not a graph algorithm.
+- Hamming (×1): not an answer: Refers to Hamming codes or distance, not a graph algorithm.
+- Hamming distance (×1): not an answer: A string metric, not a graph algorithm.
+- Harmonic Centrality (×1): **to the Inbox** as Harmonic centrality (leak): A named graph measure that takes a graph and computes a node property, though less commonly recalled than betweenness or closeness.
+- HasseDiagram (×1): not an answer: A diagram representation of a partial order, not an algorithm.
+- Hausdorff distance (×1): not an answer: A metric between point sets, not a graph algorithm.
+- Healthcare (×1): not an answer: Not an algorithm.
+- Heap (×1): not an answer: A data structure, not a graph algorithm.
+- Heap's permutation generation algorithm (×1): not an answer: Generates permutations with no graph input.
+- Heapsort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Heuristic (×1): not an answer: A general problem-solving approach, not a named graph algorithm.
+- Hidden Markov model (×1): not an answer: A statistical model, not a graph algorithm.
+- Hidden linear function problem (×1): not an answer: A quantum computing problem, not a graph algorithm.
+- Hidden shift problem (×1): not an answer: A quantum hidden-structure problem, not a graph algorithm.
+- Hidden subgroup problem (×1): not an answer: A group-theoretic problem underlying quantum algorithms, not a graph algorithm.
+- Hidden-surface removal (×1): not an answer: A computer graphics rendering problem, not a graph algorithm.
+- Hierarchical closeness (×1): not an answer: Not a recognised named graph algorithm; unsure.
+- Hierarchical clustering (×1): not an answer: Generic clustering whose input is point or distance data, not a graph.
+- Hierarchical clustering of networks (×1): not an answer: A generic class of methods rather than a specific named algorithm; unsure.
+- Hierarchy (×1): not an answer: A concept, not a named algorithm.
+- Hirschberg's algorithm (×1): not an answer: A linear-space sequence alignment algorithm, not a graph algorithm.
+- Histogram equalization (×1): not an answer: An image processing technique, not a graph algorithm.
+- Home Page (×1): not an answer: A web page, not an algorithm.
+- Hopcroft's algorithm (×1): not an answer: Usually refers to DFA minimisation; the name is too ambiguous to accept.
+- Huang's algorithm (×1): not an answer: No recognised named graph algorithm by this name; unsure.
+- Hub labels (×1): **to the Inbox** as Hub labeling (race): A hub labeling technique for computing shortest-path distances in graphs.
+- Hubs and authorities (×1): **to the Inbox** as Hubs and authorities (leak): Alternative name for the HITS algorithm, which scores hubs and authorities in a link graph.
+- Huffman encoding (×1): not an answer: A compression method that builds a code tree from frequencies, not from a graph input.
+- Huffmann compression (×1): not an answer: A misspelling of Huffman coding, which does not take a graph as input.
+- Hungarian method (×1): the model's name 'Hungarian algorithm' is already in the bank: Solves the assignment problem by finding a minimum-weight perfect matching in a bipartite graph.
+- Hybrid (×1): not an answer: Not a named algorithm.
+- Hybrid Monte Carlo (×1): not an answer: A sampling method for physics, not a graph algorithm.
+- Hyperlink-Induced Topic Search (×1): **to the Inbox** as Hyperlink-Induced Topic Search (leak): The full name of HITS, which computes hub and authority scores on a link graph.
+- IBLT (×1): not an answer: Invertible Bloom Lookup Table, a data structure rather than a graph algorithm.
+- IDistance (×1): not an answer: A metric-space indexing method for nearest-neighbour search, not a graph algorithm.
+- IdenticalQ (×1): not an answer: Not a recognised algorithm.
+- Image compression (×1): not an answer: A generic image processing task, not a graph algorithm.
+- Incremental encoding (×1): not an answer: A string compression technique, not a graph algorithm.
+- Information Technology Laboratory (×1): not an answer: A NIST laboratory, not an algorithm.
+- Information theory (×1): not an answer: A field of mathematics, not an algorithm.
+- Initial attractiveness (×1): not an answer: A model parameter in preferential-attachment graph models, not a named algorithm.
+- Inside-outside algorithm (×1): not an answer: Parameter estimation for probabilistic context-free grammars, not a graph algorithm.
+- Integer factorization (×1): not an answer: A number-theory problem, not a graph algorithm.
+- Integer linear programming (×1): not an answer: A general optimization formulation, not a named graph algorithm.
+- Interpolation (×1): not an answer: A numerical technique, not a graph algorithm.
+- Intersection algorithm (×1): not an answer: Too generic to be a specific named algorithm.
+- Introduction (×1): not an answer: Not an algorithm name.
+- Introselect (×1): not an answer: A selection algorithm on arrays, not on graphs.
+- Introsort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- InversionPoset (×1): not an answer: Not a recognised named graph algorithm.
+- Isolates (×1): not an answer: A trivial degree-zero check, not a named algorithm.
+- Isolates is_isolate (×1): not an answer: A trivial degree-zero check, not a named algorithm.
+- IsomorphicQ (×1): not an answer: Not confidently a named graph algorithm.
+- Isomorphism (×1): not an answer: Too generic; names a problem, not a specific algorithm.
+- IsomorphismQ (×1): not an answer: Not confidently a named graph algorithm.
+- Isosurfaces (×1): not an answer: Geometric surface extraction, not a graph algorithm.
+- Iterative compression (×1): not an answer: A general algorithmic technique, not a specific named graph algorithm.
+- Jaro–Winkler distance (×1): not an answer: A string similarity measure, not a graph algorithm.
+- Join algorithms Block nested loop (×1): not an answer: A database join method, not a graph algorithm.
+- Jones polynomial (×1): not an answer: A knot invariant, not a graph algorithm.
+- Journal of Graph Algorithms and Applications (×1): not an answer: A journal, not an algorithm.
+- Jump-and-Walk algorithm (×1): not an answer: Point location in triangulations; its purpose is not a graph property, path, tree, flow or matching.
+- Junction tree algorithm (×1): not an answer: Probabilistic inference on graphical models; its purpose is not a graph property, path, tree, flow or matching.
+- K shortest path routing (×1): **to the Inbox** as K shortest path routing (race): Named graph path problem solved by algorithms such as Yen's, computing k shortest paths in a graph.
+- K-Clique (×1): not an answer: A k-clique problem, not a specific named algorithm.
+- K-components (×1): not an answer: A graph concept (k-connected components), not a named algorithm.
+- K-dominant match (×1): not an answer: Not a recognised algorithm or term.
+- K-node-cutsets (×1): not an answer: A graph concept (node cutsets), not a named algorithm.
+- KHOPCA clustering algorithm (×1): not an answer: A real ad hoc network clustering algorithm, but clustering is outside the listed graph-property, path, tree, flow or matching purposes.
+- KMP (×1): not an answer: Knuth–Morris–Pratt is a string-matching algorithm whose input is not a graph.
+- KPM (×1): not an answer: Not a recognised graph algorithm.
+- Kabsch algorithm (×1): not an answer: Computes optimal rigid-body superposition of point sets, not a graph algorithm.
+- Kadane's algorithm (×1): not an answer: Maximum subarray algorithm over arrays, not a graph algorithm.
+- Kahan summation algorithm (×1): not an answer: Numerical summation algorithm, not a graph algorithm.
+- Karatsuba algorithm (×1): not an answer: Fast integer multiplication algorithm, not a graph algorithm.
+- Karmarkar's algorithm (×1): not an answer: Linear programming algorithm, not a graph algorithm.
+- Karn's algorithm (×1): not an answer: TCP round-trip time estimation algorithm, not a graph algorithm.
+- Karplus-Strong string synthesis (×1): not an answer: Audio synthesis technique, not a graph algorithm.
+- Kernel principal component analysis (×1): not an answer: Dimensionality reduction method, not a graph algorithm.
+- Key derivation functions (×1): not an answer: A category of cryptographic functions, not a named graph algorithm.
+- Knight's tour (×1): **to the Inbox** as Knight's tour (leak): A classic Hamiltonian-path problem on the knight's-move graph of a chessboard, with named solvers such as Warnsdorff's rule.
+- Knowledge graph embedding (×1): not an answer: A family of techniques for representation learning, not a specific named graph algorithm for the listed purposes.
+- Knuth-Morris-Pratt algorithm (×1): not an answer: String-matching algorithm whose input is not a graph.
+- Knuth-Pratt-Morris algorithm (×1): not an answer: Misnamed Knuth–Morris–Pratt, a string-matching algorithm, not a graph algorithm.
+- Knuth–Bendix completion algorithm (×1): not an answer: Term rewriting algorithm, not a graph algorithm.
+- Knuth–Morris–Pratt algorithm (×1): not an answer: String-matching algorithm whose input is not a graph.
+- Koenigsberg bridges problem (×1): not an answer: A famous graph problem, but it is a problem rather than a named algorithm.
+- Kolmogorov complexity (×1): not an answer: A measure of descriptive complexity, not a graph algorithm.
+- Kraft's inequality (×1): not an answer: It is a result in coding theory, not an algorithm.
+- Krauss matching wildcards algorithm (×1): not an answer: It matches strings against wildcard patterns and takes no graph input.
+- Kripke structure (×1): not an answer: It is a model of computation used in logic, not an algorithm.
+- Königsberg bridges problem (×1): not an answer: It is a historical problem, not an algorithm, though its solution is a graph argument.
+- LCFS (×1): not an answer: Last-Come-First-Served is a queueing or scheduling discipline, not a graph algorithm.
+- LCM (×1): not an answer: Least common multiple is an arithmetic operation on numbers.
+- LCRS binary tree (×1): not an answer: It is a tree representation for storing general trees, not an algorithm.
+- LCS (×1): not an answer: Longest common subsequence operates on sequences, not graphs.
+- LDS (×1): not an answer: Longest decreasing subsequence operates on sequences, not graphs.
+- LIFO (×1): not an answer: It is an ordering policy for stacks, not a graph algorithm.
+- LLMs (×1): not an answer: Large language models are not graph algorithms.
+- LPBoost (×1): not an answer: It is a boosting method for classification, not a graph algorithm.
+- LSH (×1): not an answer: Locality-sensitive hashing is a similarity search technique, not a graph algorithm.
+- LZWL (×1): not an answer: Not a recognised named graph algorithm; unsure, so rejected.
+- LZX (×1): not an answer: It is a compression format, not a graph algorithm.
+- Label propagation (×1): **to the Inbox** as Label propagation (race): It is a named community-detection algorithm that assigns labels to graph nodes.
+- Lagrange interpolation (×1): not an answer: It is a numerical method for polynomials, not a graph algorithm.
+- Lagrange polynomials (×1): not an answer: They are polynomial basis functions, not a graph algorithm.
+- Lamport ordering (×1): not an answer: It is a logical clock ordering for events, not a graph algorithm.
+- Lamport's Bakery algorithm (×1): not an answer: It is a mutual exclusion algorithm with no graph input or output.
+- Lamport's Distributed Mutual Exclusion Algorithm (×1): not an answer: It is a message-passing mutual exclusion protocol, not a graph algorithm.
+- Lanczos resampling (×1): not an answer: It is an image and signal resampling filter, not a graph algorithm.
+- Laplacian (×1): not an answer: It is a matrix or operator, not an algorithm.
+- Laplacian smoothing (×1): not an answer: It smooths mesh geometry, so its output is not a graph property, path, tree, flow or matching.
+- Las Vegas algorithm (×1): not an answer: It is a general class of randomized algorithms, not a named graph algorithm.
+- Last-Come First-Served (×1): not an answer: A scheduling and queueing policy, not a graph algorithm.
+- Last-Come First-Served Hashing (×1): not an answer: A hashing technique for hash tables, not a graph algorithm.
+- Lax–Wendroff (×1): not an answer: A numerical scheme for hyperbolic PDEs, not a graph algorithm.
+- Leabra (×1): not an answer: A neural network learning algorithm, not a graph algorithm.
+- Learning vector quantization (×1): not an answer: A machine learning classification method, not a graph algorithm.
+- Least slack time scheduling (×1): not an answer: A real-time CPU scheduling policy, not a graph algorithm.
+- Lempel (×1): not an answer: Only a surname of the Lempel–Ziv authors; not a named algorithm by itself.
+- Lempel-Ziv-Welch data compression (×1): not an answer: A dictionary-based data compression method, not a graph algorithm.
+- Lempel–Ziv Jeff Bonwick (×1): not an answer: LZJB is a compression algorithm, not a graph algorithm.
+- Lempel–Ziv Ross Williams (×1): not an answer: LZRW is a compression algorithm, not a graph algorithm.
+- Lempel–Ziv–Markov chain algorithm (×1): not an answer: LZMA is a compression algorithm, not a graph algorithm.
+- Lempel–Ziv–Stac (×1): not an answer: LZS is a compression algorithm, not a graph algorithm.
+- Lenstra–Lenstra–Lovász algorithm (×1): not an answer: LLL lattice reduction operates on lattices, not graphs.
+- Level set method (×1): not an answer: A numerical technique for tracking interfaces, not a graph algorithm.
+- Levenberg–Marquardt algorithm (×1): not an answer: A nonlinear least-squares optimization method, not a graph algorithm.
+- Levenshtein coding (×1): not an answer: A universal integer coding scheme, not a graph algorithm.
+- Levenshtein distance (×1): not an answer: A string edit distance whose input is strings, not a graph.
+- Levenshtein edit distance (×1): not an answer: A string edit distance whose input is strings, not a graph.
+- Levenshtein string distance (×1): not an answer: A string edit distance whose input is strings, not a graph.
+- Levinson recursion (×1): not an answer: A recursive method for Toeplitz linear systems, not a graph algorithm.
+- Linde–Buzo–Gray algorithm (×1): not an answer: A vector quantizer design method, not a graph algorithm.
+- Line segment intersection (×1): not an answer: A computational geometry problem on segments, not a graph algorithm.
+- Linear algebra (×1): not an answer: A branch of mathematics, not a named algorithm.
+- Linear interpolation (×1): not an answer: A numerical interpolation method, not a graph algorithm.
+- Linear predictive coding (×1): not an answer: A signal modelling and compression technique, not a graph algorithm.
+- Linear programming (×1): not an answer: An optimization technique, not an algorithm whose input is a graph.
+- Linear-feedback shift register (×1): not an answer: A pseudorandom bit generator unrelated to graphs.
+- Link Analysis (×1): not an answer: A broad family of techniques, not a single named algorithm.
+- Link Analysis PageRank (×1): the model's name 'PageRank' is already in the bank: PageRank takes a link graph as input and computes a node-importance property.
+- Link Prediction (×1): not an answer: A graph task rather than a specific named algorithm.
+- Link prediction (×1): not an answer: A graph task rather than a specific named algorithm.
+- LinkedIn (×1): not an answer: A company and social network, not an algorithm.
+- List of algorithm general topics (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of algorithms for automated planning (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of artificial intelligence algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of artificial intelligence journals (×1): not an answer: A list of publications, not an algorithm.
+- List of compression algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of cryptographic algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of data structures (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of data structures List of algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of machine learning algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of numerical analysis topics (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of pathfinding algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of pseudorandom number generators (×1): not an answer: A Wikipedia list, not an algorithm.
+- List of quantum algorithms (×1): not an answer: A Wikipedia list, not an algorithm.
+- Lists of open-source artificial intelligence software (×1): not an answer: A Wikipedia list of software, not an algorithm.
+- Lloyd's algorithm (×1): not an answer: A point-clustering and Voronoi relaxation method, not a graph algorithm.
+- Local outlier factor (×1): not an answer: An anomaly detection method on point data, not on graphs.
+- Locality-sensitive hashing (×1): not an answer: A nearest-neighbour hashing technique on vectors, not a graph algorithm.
+- Logic (×1): not an answer: A general term for formal reasoning, not a named graph algorithm.
+- Logic learning machine (×1): not an answer: A machine-learning model, not a graph algorithm.
+- Logistic regression (×1): not an answer: A statistical classification method that does not operate on graphs.
+- Longest common subsequence problem (×1): not an answer: A string-comparison problem, not a graph problem.
+- Longest common substring problem (×1): not an answer: A string-matching problem, not a graph problem.
+- Longest increasing subsequence problem (×1): not an answer: A sequence problem with no graph input.
+- Longest path problem (×1): not an answer: A computational problem with no standard named algorithm, so not a named algorithm.
+- Longitudinal redundancy check (×1): not an answer: An error-detection checksum, not a graph algorithm.
+- Lossless compression algorithms (×1): not an answer: A category of data-compression methods, not graph algorithms.
+- Lossy compression algorithms (×1): not an answer: A category of data-compression methods, not graph algorithms.
+- Lowest Common Ancestor (×1): not an answer: A tree query concept rather than a named algorithm, and its output is a node, not a listed graph property.
+- Luhn mod N algorithm (×1): not an answer: A check-digit algorithm for strings, not a graph algorithm.
+- MBB (×1): not an answer: Unrecognised abbreviation with no graph-algorithm meaning.
+- MD5 (×1): not an answer: A cryptographic hash function, not a graph algorithm.
+- METIS (×1): not an answer: A graph-partitioning tool, and partitioning is not among the listed purposes.
+- MST (×1): **to the Inbox** as Minimum spanning tree (npe): Common shorthand for minimum spanning tree algorithms such as Kruskal's and Prim's, which take a graph and output a tree.
+- Machine learning (×1): not an answer: A broad field of study, not a named graph algorithm.
+- Maekawa's Algorithm (×1): not an answer: A distributed mutual-exclusion algorithm, not a graph algorithm.
+- Malhotra-Kumar-Maheshwari blocking flow (×1): **to the Inbox** as Malhotra-Kumar-Maheshwari blocking flow algorithm (heisenbug): A named maximum-flow algorithm that takes a flow network and computes a flow.
+- Manhattan distance (×1): not an answer: A distance metric between points, not a graph algorithm.
+- Manifold alignment (×1): not an answer: A machine-learning technique for aligning datasets, not a graph algorithm.
+- Manning Criteria (×1): not an answer: Unrecognised term with no graph-algorithm meaning.
+- Marching squares (×1): not an answer: A contour-extraction algorithm for grids, not a graph algorithm.
+- Marching triangles (×1): not an answer: A mesh-generation technique, not a graph algorithm.
+- Mark-compact algorithm (×1): not an answer: A garbage-collection algorithm, not a graph algorithm.
+- Markov chain Monte Carlo (×1): not an answer: A sampling method, not a graph algorithm.
+- Markov decision process (×1): not an answer: A decision model, not a graph algorithm.
+- Marr–Hildreth algorithm (×1): not an answer: An image edge-detection method, not a graph algorithm.
+- Marzullo's algorithm (×1): not an answer: A clock-synchronization interval method, not a graph algorithm.
+- Match rating approach (×1): not an answer: A phonetic string-comparison algorithm.
+- Matching (×1): not an answer: Too generic to name a specific algorithm.
+- Matching is_matching (×1): **to the Inbox** as NetworkX is_matching (heisenbug): A real NetworkX function that takes a graph and checks a matching property.
+- Matching wildcards (×1): not an answer: A string pattern-matching technique, not a graph algorithm.
+- MathWorld (×1): not an answer: A reference website, not an algorithm.
+- Mathematica (×1): not an answer: A software product, not an algorithm.
+- Mathematical optimization (×1): not an answer: A broad field, not a named graph algorithm.
+- Matrix multiplication algorithms (×1): not an answer: Operate on matrices, not graph inputs.
+- MaxCliqueDyn maximum clique algorithm (×1): **to the Inbox** as MaxCliqueDyn (heisenbug): A published maximum clique algorithm that takes a graph and computes a clique.
+- Maximal independent set (×1): **to the Inbox** as Maximal independent set (race): A graph property computed by algorithms such as Luby's.
+- MaximalMatching (×1): **to the Inbox** as Maximal matching (race): A graph matching computed from a graph, as in NetworkX's maximal_matching.
+- Maximum Flow (×1): **to the Inbox** as Maximum flow (npe): A flow problem on graphs, solved by Ford–Fulkerson and Edmonds–Karp.
+- Maximum parsimony (×1): not an answer: Its input is character data rather than a graph, so it does not fit.
+- Measuring partitions (×1): not an answer: Not a recognised named graph algorithm.
+- Median filtering (×1): not an answer: An image or signal filter, not a graph algorithm.
+- Medical algorithms (×1): not an answer: A generic domain term, not a named algorithm.
+- Message authentication codes (×1): not an answer: A cryptographic construction, not a graph algorithm.
+- Metaphone (×1): not an answer: A phonetic encoding algorithm.
+- Metropolis–Hastings algorithm (×1): not an answer: An MCMC sampling method, not a graph algorithm.
+- Midpoint circle algorithm (×1): not an answer: A rasterization algorithm for drawing circles.
+- Miller-Rabin probabilistic primality test (×1): not an answer: A number-theory primality test, not a graph algorithm.
+- Min conflicts algorithm (×1): not an answer: A local search for constraint satisfaction problems, not a graph algorithm.
+- Minimax (×1): not an answer: A game-tree decision rule that does not take a graph as input to compute a graph property, path, tree, flow or matching.
+- Minimum bottleneck spanning tree (×1): **to the Inbox** as Minimum bottleneck spanning tree (race): A spanning tree problem on a weighted graph that minimises the maximum edge weight.
+- Minimum bounding box algorithms (×1): not an answer: Geometric algorithms on point sets, not graph algorithms.
+- Minimum degree algorithm (×1): not an answer: A sparse-matrix ordering heuristic whose output is an elimination order, not a graph property, path, tree, flow or matching.
+- Minimum redundancy feature selection (×1): not an answer: A feature selection method from machine learning, not a graph algorithm.
+- Minimum spanning tree (×1): already added to the Inbox earlier in this run: The problem of finding a minimum-weight spanning tree of a graph, solved by algorithms such as Kruskal's and Prim's.
+- Minimum spanning tree Borůvka's algorithm (×1): the model's name "Borůvka's algorithm" is already in the bank: Borůvka's algorithm is a named minimum spanning tree algorithm that repeatedly adds each component's cheapest edge.
+- Minkowski distance (×1): not an answer: A metric on vector spaces, not a graph algorithm.
+- Minors References (×1): not an answer: Not a recognisable named algorithm.
+- Modular square root (×1): not an answer: A number-theory problem with no graph input.
+- Monotone cubic interpolation (×1): not an answer: A numerical interpolation method, not a graph algorithm.
+- Monte Carlo algorithm (×1): not an answer: A randomised algorithm class not tied to graph input or output.
+- Monte Carlo method (×1): not an answer: A general sampling technique, not a graph algorithm.
+- Monte Carlo simulations (×1): not an answer: A general simulation technique, not a graph algorithm.
+- Monte Carlo tree search (×1): not an answer: A game-playing search method whose input is a game state, not a graph to compute a graph property.
+- Montgomery reduction (×1): not an answer: A modular arithmetic technique, not a graph algorithm.
+- Moore's algorithm (×1): **to the Inbox** as Moore's algorithm (race): Edward Moore's 1957 shortest-path algorithm, a breadth-first method for finding paths in a graph.
+- Moral moral_graph (×1): not an answer: A moralised graph is a graph transformation used in Bayesian networks, not a named graph algorithm computing a property, path, tree, flow or matching.
+- Morris-Pratt algorithm (×1): not an answer: A string-matching algorithm, not a graph algorithm.
+- Mu-law algorithm (×1): not an answer: An audio companding method, not a graph algorithm.
+- MuZero (×1): not an answer: A reinforcement learning system, not a graph algorithm.
+- Multi level feedback queue (×1): not an answer: An operating-system scheduling policy, not a graph algorithm.
+- Multigrid methods (×1): not an answer: A numerical method for solving linear systems, not a graph algorithm.
+- Multiplication algorithms (×1): not an answer: Arithmetic algorithms with no graph input.
+- Multiplicative inverse Algorithms (×1): not an answer: Arithmetic task on numbers, not a graph algorithm.
+- Multivariate division algorithm (×1): not an answer: Polynomial algebra, not a graph algorithm.
+- Multivariate interpolation (×1): not an answer: Numerical method on functions, not a graph algorithm.
+- Munkres' assignment algorithm (×1): **to the Inbox** as Munkres algorithm (race): Hungarian-method variant that finds minimum-cost matchings in a weighted bipartite graph.
+- Mutual exclusion (×1): not an answer: Concurrency concept, not a graph algorithm.
+- NC many-one reducibility (×1): not an answer: Complexity-theory reduction notion, not a graph algorithm.
+- NFA (×1): not an answer: Automaton model, not a graph algorithm.
+- NFTA (×1): not an answer: Tree automaton model, not a graph algorithm.
+- NIST (×1): not an answer: Standards body, not an algorithm.
+- NP (×1): not an answer: Complexity class, not an algorithm.
+- NP-complete language (×1): not an answer: Complexity-theory term, not a graph algorithm.
+- NPC (×1): not an answer: Abbreviation for a complexity class, not an algorithm.
+- Nagle's algorithm (×1): not an answer: TCP packet-batching technique, not a graph algorithm.
+- Naimi-Trehel's log (×1): not an answer: Not a real name; the Naimi-Trehël algorithm is for distributed mutual exclusion, not graph computation.
+- Naive Bayes classifier (×1): not an answer: Statistical machine-learning classifier, not a graph algorithm.
+- Natural language processing (×1): not an answer: Field of study, not a graph algorithm.
+- Nearest neighbor search (×1): not an answer: Similarity-search problem, not a graph property, path, tree, flow or matching.
+- Needleman–Wunsch algorithm (×1): not an answer: Dynamic-programming sequence alignment, not a graph algorithm under the stated purposes.
+- Neighborhood (×1): not an answer: Generic term, not a named algorithm.
+- Nelder–Mead method (×1): not an answer: Derivative-free optimization method, not a graph algorithm.
+- Nested loop join (×1): not an answer: Database join strategy, not a graph algorithm.
+- Nested sampling algorithm (×1): not an answer: Bayesian evidence-estimation method, not a graph algorithm.
+- Nesting algorithm (×1): not an answer: Not a recognized named graph algorithm.
+- Network Simplex (×1): the model's name 'Network simplex algorithm' is already in the bank: Specialized simplex method that solves minimum-cost flow on a network.
+- Network congestion (×1): not an answer: Networking phenomenon, not a named algorithm.
+- Network congestion Exponential backoff (×1): not an answer: Exponential backoff is a congestion-control strategy, not a graph algorithm.
+- Network flow problem (×1): not an answer: This names a problem class rather than a specific named algorithm.
+- Network scheduler (×1): not an answer: A generic networking component, not a named graph algorithm.
+- NetworkFlow (×1): not an answer: Too generic and ambiguous to identify a specific named graph algorithm.
+- Neville's algorithm (×1): not an answer: It is for polynomial interpolation, not graphs.
+- Newell's algorithm (×1): not an answer: It is a hidden-surface removal algorithm in computer graphics, not a graph algorithm.
+- Newton–Raphson division (×1): not an answer: It is a numerical method for division, not a graph algorithm.
+- Node Classification (×1): not an answer: This is a machine-learning task on graphs, not a named algorithm computing a graph property, path, tree, flow or matching.
+- Non-local quantum computation (×1): not an answer: A quantum-physics concept, not a graph algorithm.
+- Non-negative matrix factorization (×1): not an answer: A matrix decomposition method whose input is not a graph.
+- Non-randomness (×1): not an answer: A statistical concept, not an algorithm.
+- Nonblocking minimal spanning switch (×1): not an answer: A switching-network architecture, not a graph algorithm.
+- Nonlinear optimization (×1): not an answer: A broad optimization field, not a specific graph algorithm.
+- NumberOf2Paths (×1): not an answer: Not a recognised named graph algorithm, and too uncertain to count.
+- NumberOfKPaths (×1): not an answer: Not a recognised named graph algorithm, and too uncertain to count.
+- Numerical analysis (×1): not an answer: A field of mathematics, not an algorithm.
+- Numerical integration (×1): not an answer: A calculus technique, not a graph algorithm.
+- Numerical linear algebra (×1): not an answer: A field of mathematics, not a graph algorithm.
+- OBDD (×1): not an answer: Ordered binary decision diagram is a data structure, not an algorithm.
+- OPTICS (×1): not an answer: A density-based clustering algorithm whose input is points, not a graph.
+- Odlyzko–Schönhage algorithm (×1): not an answer: It evaluates the Riemann zeta function, not a graph property.
+- Online (×1): not an answer: Not an algorithm name.
+- Operating systems (×1): not an answer: A software category, not an algorithm.
+- Operations (×1): not an answer: Too generic to be a named algorithm.
+- Operators (×1): not an answer: Too generic to be a named algorithm.
+- Operators complement (×1): not an answer: Graph complement is an operation on graphs, not a named algorithm.
+- Optimization (×1): not an answer: A generic field, not a named graph algorithm.
+- Ordered dithering (×1): not an answer: An image-halftoning technique, not a graph algorithm.
+- Ordered subset expectation maximization (×1): not an answer: An image-reconstruction method, not a graph algorithm.
+- Other machine learning (×1): not an answer: A generic category, not a named algorithm.
+- Outline of algorithms (×1): not an answer: A Wikipedia index article, not an algorithm.
+- Outline of artificial intelligence (×1): not an answer: A Wikipedia index article, not an algorithm.
+- PAM (×1): not an answer: Partitioning Around Medoids is a clustering method on distance data, not a graph algorithm.
+- PCP (×1): not an answer: Probabilistically checkable proof is a complexity-theory concept, not an algorithm.
+- PD (×1): not an answer: Too ambiguous to identify a specific named graph algorithm.
+- PDA (×1): not an answer: Pushdown automaton is a computational model, not a graph algorithm.
+- PRAM (×1): not an answer: Parallel random-access machine is a computational model, not an algorithm.
+- PRNG (×1): not an answer: A pseudorandom number generator, not a graph algorithm.
+- PTAS (×1): not an answer: A polynomial-time approximation scheme, a class of algorithms rather than a named graph algorithm.
+- PVLV (×1): not an answer: A neuroscience model of dopamine learning, not a graph algorithm.
+- Package-merge algorithm (×1): not an answer: Builds length-limited Huffman codes from frequencies, not from a graph.
+- Page replacement algorithms (×1): not an answer: An operating-system category, not a graph algorithm.
+- PagedAttention (×1): not an answer: A memory-management technique for transformer inference, not a graph algorithm.
+- Painter's algorithm (×1): not an answer: A rendering technique for visible-surface determination, not a graph algorithm.
+- Parallel all-pairs shortest path algorithm (×1): not an answer: A descriptive category rather than a single named algorithm.
+- Parallel breadth-first search (×1): **to the Inbox** as PBFS (race): Parallel BFS (PBFS, Leiserson and Schardl) is a named graph traversal algorithm.
+- Parallel single-source shortest path algorithm (×1): not an answer: A descriptive category; the named instances (e.g. Δ-stepping) are not what was typed.
+- ParentsToPaths (×1): not an answer: Not a recognized named graph algorithm.
+- Pareto distribution (×1): not an answer: A probability distribution, not a graph algorithm.
+- Pareto interpolation (×1): not an answer: Not a graph algorithm; no recognized named method by this name.
+- Parity (×1): not an answer: Parity is a property or game concept, not a named graph algorithm.
+- Parsing (×1): not an answer: Parsing is a generic technique for strings and grammars, not a graph algorithm.
+- Partial differential equation (×1): not an answer: A mathematical equation type, not a graph algorithm.
+- Partial least squares regression (×1): not an answer: A statistical regression method with no graph input.
+- PartialOrderQ (×1): not an answer: Not a recognised algorithm name.
+- Particle swarm optimization (×1): not an answer: A metaheuristic for continuous optimisation, not a graph algorithm.
+- Pathfinding (×1): not an answer: A general problem category rather than one named algorithm.
+- Perceptron (×1): not an answer: A neural network model, not a graph algorithm.
+- Percolation (×1): not an answer: A random process or model, not a named graph algorithm.
+- Perfect Graph (×1): not an answer: A graph class, not an algorithm.
+- Permutation (×1): not an answer: A combinatorial object, not a graph algorithm.
+- Peterson's algorithm (×1): not an answer: A mutual-exclusion algorithm with no graph input.
+- Petrick's method (×1): not an answer: A Boolean logic minimisation method, not a graph algorithm.
+- Phonetic algorithms (×1): not an answer: A family of string-encoding methods, not graph algorithms.
+- Planar Drawing (×1): not an answer: A broad topic covering many drawing methods, not one named algorithm.
+- Planarity (×1): **to the Inbox** as Planarity testing (leak): Planarity testing (e.g. Hopcroft-Tarjan) takes a graph and computes whether it is planar, a graph property.
+- Point in polygon (×1): not an answer: A computational geometry test whose input is a polygon, not a graph.
+- Point set registration (×1): not an answer: Aligns point clouds, not a graph algorithm.
+- Policy gradient method (×1): not an answer: A reinforcement learning technique, not a graph algorithm.
+- Pollard's kangaroo algorithm (×1): not an answer: A discrete logarithm method with no graph input.
+- Polygon triangulation (×1): not an answer: A geometric decomposition of polygons, not a graph algorithm.
+- Polynomial interpolation (×1): not an answer: A numerical method on polynomials, not a graph algorithm.
+- Polynomial long division (×1): not an answer: An algebraic procedure, not a graph algorithm.
+- Post's correspondence problem (×1): not an answer: An undecidable string problem, not a graph algorithm.
+- Powerset construction (×1): not an answer: An automata conversion (NFA to DFA), not a graph property, path, tree, flow or matching.
+- Pre-topological order (×1): not an answer: Not a named algorithm; the real term is topological sort.
+- Prediction by partial matching (×1): not an answer: A text compression model, not a graph algorithm.
+- Predictive search (×1): not an answer: Too generic to be a named graph algorithm.
+- Preflow-Push (×1): the model's name 'Push-relabel algorithm' is already in the bank: A named max-flow algorithm on flow networks, also called preflow-push.
+- Prefrontal cortex basal ganglia working memory (×1): not an answer: A neuroscience model, not an algorithm.
+- Prim-Jarnik algorithm (×1): the model's name "Prim's algorithm" is already in the bank: A named minimum spanning tree algorithm, also credited to Jarník.
+- Prime-factor FFT algorithm (×1): not an answer: A signal-processing transform, not a graph algorithm.
+- Principal component analysis (×1): not an answer: A statistical method that does not take a graph as input.
+- Probabilistic roadmap (×1): not an answer: Motion planning that takes a geometric space as input, not a graph.
+- Process scheduler (×1): not an answer: An operating-system component, not a graph algorithm.
+- Process synchronization (×1): not an answer: A concurrency concept, not a graph algorithm.
+- Products (×1): not an answer: Not a named algorithm.
+- Programming language theory (×1): not an answer: A field of study, not an algorithm.
+- Projections (×1): not an answer: Not a named algorithm.
+- Proof-number search (×1): not an answer: A game-tree search for solving games, not a graph property, path, tree, flow or matching.
+- Proximal policy optimization (×1): not an answer: A reinforcement learning method, not a graph algorithm.
+- Pseudorandom number generators (×1): not an answer: A random-number technique, not a graph algorithm.
+- Pulmonary embolism (×1): not an answer: A medical condition, not an algorithm.
+- Pulse-coupled neural networks (×1): not an answer: A neural network model, not a graph algorithm.
+- PyData Sphinx Theme (×1): not an answer: A documentation theme, not an algorithm.
+- Q-learning (×1): not an answer: A reinforcement learning method, not a graph algorithm.
+- Quadratic unconstrained binary optimization (×1): not an answer: A problem formulation, not a graph algorithm.
+- Quantum Fourier transform (×1): not an answer: A quantum transform, not a graph algorithm.
+- Quantum algorithm (×1): not an answer: Too generic to be a named graph algorithm.
+- Quantum annealing (×1): not an answer: An optimization technique, not a graph algorithm.
+- Quantum artificial life (×1): not an answer: Not a graph algorithm; it is a research area on quantum-inspired artificial life.
+- Quantum counting algorithm (×1): not an answer: Counts solutions to an unstructured search problem and does not take a graph as input.
+- Quantum optimization algorithms (×1): not an answer: A broad category of quantum methods, not a single named graph algorithm.
+- Quantum phase estimation algorithm (×1): not an answer: Estimates eigenphases of unitary operators and is not a graph algorithm.
+- Quantum singular value transformation (×1): not an answer: A quantum linear-algebra technique that does not operate on graphs.
+- Quantum walk search (×1): not an answer: Quantum walk search on graphs exists, but its purpose is finding marked vertices, which falls outside the listed purposes, so I am unsure.
+- Quasi-Newton method (×1): not an answer: A continuous optimization method that does not take a graph as input.
+- Queue (×1): not an answer: A data structure, not an algorithm.
+- Quickprop (×1): not an answer: A neural network training method, not a graph algorithm.
+- Quicksort (×1): not an answer: A sorting algorithm whose input is an array, not a graph.
+- Quine–McCluskey algorithm (×1): not an answer: A Boolean function minimization method, not a graph algorithm.
+- RANSAC (×1): not an answer: A robust model-fitting method that does not take a graph as input.
+- RBST (×1): not an answer: A randomized binary search tree data structure, not a graph algorithm.
+- RIPPER (×1): not an answer: A rule-induction algorithm for classification, not a graph algorithm.
+- RNG (×1): not an answer: A random number generator, not a graph algorithm.
+- ROBDD (×1): not an answer: A Boolean function data structure, not a graph algorithm.
+- RP (×1): not an answer: A complexity class, not an algorithm.
+- Rabin–Karp string search algorithm (×1): not an answer: A string-matching algorithm whose input is text, not a graph.
+- Rader's FFT algorithm (×1): not an answer: A method for computing discrete Fourier transforms of prime length, not a graph algorithm.
+- Radial basis function network (×1): not an answer: A neural network model, not a graph algorithm.
+- Raft (×1): not an answer: A distributed consensus protocol, not a graph algorithm.
+- Rainflow-counting algorithm (×1): not an answer: A cycle-counting method for load time series, not a graph algorithm.
+- Ramer–Douglas–Peucker algorithm (×1): not an answer: Simplifies polylines, and its input is a curve rather than a graph.
+- Random walker algorithm (×1): not an answer: Operates on a graph built from an image, but its purpose is segmentation labelling, which falls outside the listed purposes, so I am unsure.
+- Random-restart hill climbing (×1): not an answer: A generic search heuristic for optimization, not a graph algorithm.
+- Randomized (×1): not an answer: Vague term, not a named graph algorithm.
+- Randomized weighted majority algorithm (×1): not an answer: An online learning algorithm, not a graph algorithm.
+- Randomness (×1): not an answer: A concept, not a named algorithm.
+- Rapidly-exploring random tree (×1): not an answer: Its input is a continuous configuration space, not a graph, so it is unsure.
+- Ratcliff/Obershelp pattern recognition (×1): not an answer: A string similarity method, not a graph algorithm.
+- Rate-monotonic scheduling (×1): not an answer: A CPU scheduling policy, not a graph algorithm.
+- Raymond's Algorithm (×1): not an answer: A distributed mutual exclusion protocol, not computing a graph property, path, tree, flow or matching.
+- Reaching (×1): not an answer: Not a named algorithm; reaching definitions is a dataflow analysis term.
+- Reciprocity (×1): not an answer: Not a named graph algorithm.
+- Reciprocity reciprocity (×1): not an answer: Not a named graph algorithm.
+- Recognition (×1): not an answer: Vague term, not a named algorithm.
+- Recurrent neural network (×1): not an answer: A neural network model, not a graph algorithm.
+- Recursion (×1): not an answer: A programming technique, not a named graph algorithm.
+- Recursive descent parser (×1): not an answer: A parsing technique for grammars, not a graph algorithm.
+- Recursive largest first algorithm (×1): **to the Inbox** as Recursive Largest First algorithm (race): A named graph coloring heuristic (RLF, Leighton 1979) that takes a graph and computes a coloring, a graph labeling.
+- Redundancy (×1): not an answer: A general concept, not a named algorithm.
+- Redundancy checks (×1): not an answer: A general error-detection concept, not a graph algorithm.
+- Redundancy checks Adler-32 (×1): not an answer: Adler-32 is a checksum, not a graph algorithm.
+- Reed–Solomon error correction (×1): not an answer: A coding scheme, not a graph algorithm.
+- Reference (×1): not an answer: Not a named algorithm.
+- Reference counting (×1): not an answer: A memory management technique, not a graph algorithm.
+- Regular is_regular (×1): not an answer: A trivial regularity check or function name, not a named graph algorithm, so it is unsure.
+- Reinforcement learning (×1): not an answer: A machine learning paradigm, not a graph algorithm.
+- Relabeling nodes (×1): not an answer: A generic push-relabel operation, not a named graph algorithm on its own.
+- Related (×1): not an answer: Not a named algorithm.
+- Releases (×1): not an answer: Not an algorithm at all; it is a software-release term.
+- Relevance vector machine (×1): not an answer: A machine-learning model that does not take a graph as input or compute a graph property.
+- Relevance-Vector Machine (×1): not an answer: A machine-learning model that does not take a graph as input or compute a graph property.
+- Resolution (×1): not an answer: A logic inference rule for theorem proving, not a graph algorithm.
+- Ricart–Agrawala Algorithm (×1): not an answer: A distributed mutual-exclusion protocol; its input is message passing between processes, not a graph.
+- Rich Club (×1): not an answer: A network metric (rich-club coefficient) rather than a named algorithm.
+- Richardson–Lucy deconvolution (×1): not an answer: An image-restoration method, not a graph algorithm.
+- Riemann zeta function (×1): not an answer: A mathematical function, not an algorithm.
+- Riemersma dithering (×1): not an answer: An image-halftoning technique, not a graph algorithm.
+- Rijndael (×1): not an answer: A block cipher (the basis of AES), not a graph algorithm.
+- Robin Hood hashing (×1): not an answer: A hash-table collision strategy, not a graph algorithm.
+- Robin-hood hashing (×1): not an answer: A hash-table collision strategy, not a graph algorithm.
+- Root-finding (×1): not an answer: A numerical method for solving equations, not a graph algorithm.
+- Root-finding algorithm (×1): not an answer: A numerical method for solving equations, not a graph algorithm.
+- Rotating calipers (×1): not an answer: A computational-geometry technique on convex polygons and point sets, not graphs.
+- Round-robin scheduling (×1): not an answer: A CPU scheduling policy, not a graph algorithm.
+- Rprop (×1): not an answer: A gradient-based optimization method for neural networks, not a graph algorithm.
+- Run-length encoding (×1): not an answer: A data-compression scheme, not a graph algorithm.
+- Runge's phenomenon (×1): not an answer: An interpolation error effect, not an algorithm.
+- Runge–Kutta methods (×1): not an answer: Numerical methods for solving ODEs, not graph algorithms.
+- Ruppert's algorithm (×1): not an answer: A mesh-refinement method whose purpose is producing triangulations, not a graph property, path, tree, flow or matching.
+- Ruzzo–Tompa algorithm (×1): not an answer: Finds maximal scoring subsequences in sequence data, not a graph problem.
+- SAM (×1): not an answer: Ambiguous; most likely the Sequence Alignment/Map file format, which is not a graph algorithm.
+- SEQUITUR algorithm (×1): not an answer: A grammar-inference method for strings, not a graph algorithm.
+- SHA-1 (×1): not an answer: A cryptographic hash function, not a graph algorithm.
+- SHA-3 (×1): not an answer: A cryptographic hash function, not a graph algorithm.
+- SIFT (×1): not an answer: An image feature detection algorithm, not a graph algorithm.
+- SPMD (×1): not an answer: A parallel programming model, not an algorithm.
+- SSS* (×1): not an answer: A game-tree search algorithm whose purpose is computing minimax values, not a graph property, path, tree, flow, or matching.
+- SST (×1): not an answer: Not a recognised named graph algorithm; the abbreviation is ambiguous.
+- Salsa20 (×1): not an answer: A stream cipher, not a graph algorithm.
+- Samplesort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- Satplan (×1): not an answer: An AI planning method that encodes problems as SAT, not a graph algorithm.
+- Scale-invariant feature transform (×1): not an answer: An image feature detection algorithm, not a graph algorithm.
+- Scanline rendering (×1): not an answer: A computer graphics rendering technique, not a graph algorithm.
+- Scheduling (×1): not an answer: A generic problem category, not a named algorithm.
+- Schensted algorithm (×1): not an answer: A row-insertion algorithm on permutations and tableaux, not a graph algorithm.
+- Schorr-Waite graph marking algorithm (×1): **to the Inbox** as Schorr-Waite algorithm (race): A named pointer-reversal graph traversal used for marking reachable nodes in garbage collection, so it computes a reachability property of a graph.
+- Schreier–Sims algorithm (×1): not an answer: Computes with permutation groups, not graphs as input.
+- Scoring algorithm (×1): not an answer: A generic term, not a named algorithm.
+- Search (×1): not an answer: A generic category, not a named algorithm.
+- Second Order Centrality (×1): **to the Inbox** as Second-order centrality (leak): A named node centrality measure defined on graphs, computing a graph property.
+- Segmentation (×1): not an answer: A generic image or data task, not a named graph algorithm.
+- Selection algorithm (×1): not an answer: A generic category for finding the k-th element, not a graph algorithm.
+- Self-organizing map (×1): not an answer: A neural network model, not a graph algorithm.
+- Semantic Brand Score (×1): not an answer: A marketing metric, not a graph algorithm.
+- Semi-space collector (×1): not an answer: A garbage collection strategy, not a graph algorithm for computing graph properties.
+- Sequence alignment algorithms (×1): not an answer: A generic category for string alignment, not a single named graph algorithm.
+- Sequences (×1): not an answer: A generic data structure term, not an algorithm.
+- Set Partitioning in Hierarchical Trees (×1): not an answer: An image compression coding algorithm, not a graph algorithm.
+- Sethi-Ullman algorithm (×1): **to the Inbox** as Sethi-Ullman algorithm (leak): Labels expression trees to compute the minimum register count, a tree property.
+- Sethi–Ullman algorithm (×1): already added to the Inbox earlier in this run: Same algorithm as the hyphenated spelling, labelling expression trees to compute register need.
+- Shading (×1): not an answer: Graphics rendering technique, not a graph algorithm.
+- Shannon-Fano coding (×1): not an answer: Data compression method, not a graph algorithm.
+- Shannon–Fano coding (×1): not an answer: Data compression method, not a graph algorithm.
+- Shannon–Fano–Elias coding (×1): not an answer: Data compression method, not a graph algorithm.
+- Shell-Metzner sort (×1): not an answer: Sorting method, not a graph algorithm.
+- Shoelace algorithm (×1): not an answer: Computes polygon area from coordinates, not a graph property.
+- Shortest Paths (×1): not an answer: Generic problem name, not a specific named algorithm.
+- Shortest common supersequence problem (×1): not an answer: String problem, not a graph algorithm.
+- Shortest job next (×1): not an answer: CPU scheduling policy, not a graph algorithm.
+- Shortest path problem (×1): not an answer: A problem statement rather than a named algorithm.
+- Shortest remaining time (×1): not an answer: CPU scheduling policy, not a graph algorithm.
+- Shortest seek first (×1): not an answer: Disk scheduling policy, not a graph algorithm.
+- ShortestPath (×1): not an answer: Not a recognised named algorithm; too unclear to accept.
+- Shunting-yard algorithm (×1): not an answer: Converts token sequences to postfix notation, not a graph algorithm.
+- Signal processing (×1): not an answer: A broad field, not a named algorithm.
+- Similarity Measures (×1): not an answer: A broad class of metrics, not a graph algorithm.
+- Simon's algorithm (×1): not an answer: Quantum algorithm for hidden XOR masks, not graph-based.
+- Simple Paths (×1): not an answer: Generic enumeration problem, not a named algorithm.
+- Simplex algorithm (×1): not an answer: Linear programming method, not a graph algorithm.
+- Simplified Interface (×1): not an answer: Not an algorithm at all.
+- Single-linkage clustering (×1): not an answer: Clustering method whose purpose is a partition, not a graph property, path, tree, flow or matching.
+- SipHash (×1): not an answer: Hash function, not a graph algorithm.
+- Skip to main content (×1): not an answer: Web page link text, not an algorithm.
+- Slerp (×1): not an answer: Quaternion spherical interpolation, not a graph algorithm.
+- Small-world (×1): not an answer: A network model or property, not an algorithm that takes a graph and computes a graph property, path, tree, flow or matching.
+- Smith-Waterman algorithm (×1): not an answer: Local sequence alignment; its input is sequences, not a graph.
+- Snapshot algorithm (×1): not an answer: Distributed global-state capture; its purpose is not a graph property, path, tree, flow or matching.
+- Software and Systems Division (×1): not an answer: An organisational unit, not an algorithm.
+- Software engineering (×1): not an answer: A discipline, not an algorithm.
+- Sorting (×1): not an answer: A general category of algorithms whose input is not a graph.
+- Sorting algorithm (×1): not an answer: A general category whose input is not a graph.
+- Sorting by signed reversals (×1): not an answer: A genome rearrangement problem on signed permutations, not a graph algorithm.
+- Soundex (×1): not an answer: A phonetic encoding algorithm for names, not a graph algorithm.
+- Spanning Trees (×1): not an answer: A structure rather than a named algorithm; the named algorithms are Kruskal's and Prim's.
+- Sparsifiers (×1): not an answer: A general technique whose output is a sparse subgraph, not one of the listed purposes.
+- Sparsifiers spanner (×1): not an answer: Ambiguous: spanner construction is a named graph algorithm, but the guess is not a clear instance and the output is a subgraph, not a listed purpose.
+- Special functions (×1): not an answer: A mathematical function family, not a graph algorithm.
+- Spectral (×1): not an answer: Too generic to name a specific graph algorithm.
+- Spectral layout (×1): not an answer: A graph drawing method whose purpose is node coordinates, not a graph property, path, tree, flow or matching.
+- Speech (×1): not an answer: Not an algorithm.
+- Speeded Up Robust Features (×1): not an answer: An image feature detector, not a graph algorithm.
+- Spigot algorithm (×1): not an answer: A digit-generation method for constants such as pi, not a graph algorithm.
+- Spline interpolation (×1): not an answer: A numerical interpolation method, not a graph algorithm.
+- Spreading activation (×1): not an answer: Operates on semantic networks, but its purpose is activation values rather than the listed graph outputs, so unsure.
+- StableMarriage (×1): **to the Inbox** as Stable marriage algorithm (leak): Gale–Shapley computes a stable matching on a bipartite preference graph, a listed purpose.
+- Stack (×1): not an answer: A data structure, not a graph algorithm.
+- State space search (×1): not an answer: A generic family of search methods, not a specific named graph algorithm.
+- Statistical classification (×1): not an answer: A machine learning task, not a graph algorithm.
+- Statistical inference (×1): not an answer: A statistics concept, not a graph algorithm.
+- Steiner Tree (×1): **to the Inbox** as Steiner tree (race): The Steiner tree problem asks for a minimum-cost tree connecting given vertices in a graph, with known algorithms.
+- Steiner minimum tree (×1): **to the Inbox** as Steiner minimum tree (race): Another name for the Steiner tree problem on a weighted graph.
+- Steinhaus–Johnson–Trotter algorithm (×1): not an answer: Generates permutations, not graph outputs.
+- Stemming algorithm (×1): not an answer: A text-processing algorithm with no graph input.
+- Stirling's approximation (×1): not an answer: A numerical approximation for factorials, not a graph algorithm.
+- Stirling's formula (×1): not an answer: Same approximation for factorials, not a graph algorithm.
+- Stochastic gradient descent (×1): not an answer: An optimisation method for machine learning, not a graph algorithm.
+- Streaming (×1): not an answer: A data-processing model, not a named graph algorithm.
+- String (×1): not an answer: A data type, not an algorithm.
+- Strong connectivity (×1): not an answer: A graph property, not a named algorithm.
+- Strongly connected components (×1): **to the Inbox** as Strongly connected components (npe): Algorithms such as Tarjan's compute the strongly connected components of a directed graph.
+- Strongly connected components Kosaraju's algorithm (×1): the model's name "Kosaraju's algorithm" is already in the bank: Kosaraju's algorithm finds the strongly connected components of a directed graph using two depth-first searches.
+- Structural holes (×1): not an answer: A social network concept, not a named algorithm.
+- Subgraph (×1): not an answer: A graph structure, not an algorithm.
+- Subsequence (×1): not an answer: A string concept, not a graph algorithm.
+- Substring search (×1): not an answer: A string-matching task with no graph input.
+- Substrings (×1): not an answer: A string concept, not an algorithm.
+- Substructure search (×1): not an answer: Not a clearly named graph algorithm.
+- Successive over-relaxation (×1): not an answer: A numerical linear algebra method, not a graph algorithm.
+- Sukhotin's algorithm (×1): not an answer: Classifies letters as vowels or consonants, with no graph input.
+- Summarization (×1): not an answer: A text-processing task, not a graph algorithm.
+- Summarization dedensify (×1): not an answer: Not a recognised graph algorithm.
+- Summed-area table (×1): not an answer: An image-processing data structure, not a graph algorithm.
+- Supervised learning (×1): not an answer: A machine learning paradigm, not a graph algorithm.
+- Support Vector Machine (×1): not an answer: A machine learning classifier, not a graph algorithm.
+- Support vector machine (×1): not an answer: A machine learning classifier, not a graph algorithm.
+- Swap double_edge_swap (×1): not an answer: A NetworkX graph-rewiring routine that outputs a modified graph rather than computing a property, path, tree, flow or matching.
+- Swarm intelligence (×1): not an answer: A broad field of study, not a specific algorithm.
+- Swarm intelligence Ant colony optimization (×1): not an answer: Malformed guess; ant colony optimization is a general metaheuristic, not specifically a graph algorithm.
+- Symbolic Cholesky decomposition (×1): not an answer: A sparse matrix factorization step whose input is a matrix, not a graph.
+- Symmetric (×1): not an answer: Not a named algorithm.
+- System Settings (×1): not an answer: An operating system configuration panel, not an algorithm.
+- T-distributed stochastic neighbor embedding (×1): not an answer: A dimensionality reduction technique, not a graph algorithm.
+- TD-Gammon (×1): not an answer: A backgammon-playing neural network, not a graph algorithm.
+- TSP (×1): **to the Inbox** as Traveling salesman problem (npe): A famous graph problem whose solutions are minimum-cost tours, though it is a problem rather than a single algorithm.
+- TST (×1): not an answer: Ternary search tree is a data structure, not a graph algorithm.
+- Tarski–Kuratowski algorithm (×1): not an answer: A topology/logic procedure for closure operations, not a graph algorithm.
+- Theory of computation (×1): not an answer: A broad field of study, not an algorithm.
+- This list may not reflect recent changes (×1): not an answer: Not an algorithm; appears to be interface text.
+- Threshold Graphs (×1): not an answer: A class of graphs, not an algorithm.
+- Tiger (×1): not an answer: Not a graph algorithm.
+- Tiger tree hashes (×1): not an answer: A hashing scheme, not a graph algorithm.
+- Time dependent (×1): not an answer: Not a named algorithm.
+- Time dependent cd_index (×1): not an answer: A bibliometric citation measure, not a graph algorithm.
+- Timsort (×1): not an answer: A sorting algorithm with no graph input or output.
+- Tomasulo algorithm (×1): not an answer: A CPU instruction scheduling algorithm, not a graph algorithm.
+- Top-nodes algorithm (×1): not an answer: Too vague to identify a specific named graph algorithm.
+- Topics in cryptography (×1): not an answer: A subject area, not an algorithm.
+- Tournament (×1): not an answer: A type of directed graph, not an algorithm.
+- Transform coding (×1): not an answer: A signal-compression technique, not a graph algorithm.
+- Transit node routing (×1): **to the Inbox** as Transit node routing (heisenbug): A road-network shortest-path speedup technique that takes a graph and computes paths.
+- Transitive closure (×1): **to the Inbox** as Transitive closure (npe): Computing reachability over a graph is a named graph computation, classically done by Warshall's algorithm.
+- Transitive reduction (×1): **to the Inbox** as Transitive reduction (race): A named graph operation that takes a directed graph and computes its minimal reachability-preserving subgraph.
+- Traveling Salesman (×1): not an answer: Names a problem rather than an algorithm.
+- Traveling salesman problem (×1): not an answer: Names a problem rather than an algorithm.
+- Traveling salesman problem Christofides algorithm (×1): the model's name 'Christofides algorithm' is already in the bank: A named approximation algorithm that takes a weighted graph and computes a near-optimal tour.
+- Travelling salesman problem (×1): not an answer: Names a problem rather than an algorithm.
+- Traversal (×1): not an answer: A generic term; the named algorithms are BFS and DFS.
+- Tree (×1): not an answer: A data structure, not an algorithm.
+- Tree Isomorphism (×1): not an answer: Names a problem; the named algorithm is AHU, which is not what was typed.
+- Tree Recognition (×1): not an answer: A generic problem name, not a specific named algorithm.
+- Tree partitioning (×1): not an answer: A generic technique category, not a named algorithm.
+- Tree traversal (×1): not an answer: A generic category; the named methods are in-order, pre-order and post-order.
+- Treewidth (×1): not an answer: A graph parameter, not an algorithm.
+- Triads triadic_census (×1): **to the Inbox** as Triadic census (heisenbug): A named graph statistic (Holland–Leinhardt triad census) computed from a directed graph, exposed as triad_census in igraph.
+- Triangulation (×1): not an answer: A generic geometric concept, not a specific named graph algorithm.
+- Tricubic interpolation (×1): not an answer: A numerical interpolation method, not a graph algorithm.
+- Tridiagonal matrix algorithm (×1): not an answer: A linear algebra method, not a graph algorithm.
+- Trie (×1): not an answer: A data structure, not an algorithm.
+- Truncated binary encoding (×1): not an answer: A coding scheme, not a graph algorithm.
+- Truncated binary exponential backoff (×1): not an answer: A networking retry scheme, not a graph algorithm.
+- Turbo Reverse Factor (×1): not an answer: Not a recognised algorithm.
+- TurboQuant (×1): not an answer: A quantization method, not a graph algorithm.
+- Turing reduction (×1): not an answer: A computability concept, not a graph algorithm.
+- Turing transducer (×1): not an answer: A computational model for string transformations, not a graph algorithm.
+- Tutorial (×1): not an answer: Not an algorithm at all.
+- Tutte path (×1): not an answer: A graph-theory concept from Tutte's theorem, not a named algorithm.
+- Two Way algorithm (×1): not an answer: A string-matching algorithm whose input is strings, not a graph.
+- Twofish (×1): not an answer: A block cipher, not a graph algorithm.
+- U.S. Department of Commerce (×1): not an answer: A government agency, not an algorithm.
+- UB (×1): not an answer: Not a recognised algorithm name.
+- UKP (×1): not an answer: Not a recognised algorithm name.
+- UPGMA (×1): not an answer: A hierarchical clustering method whose input is a distance matrix, not a graph, so unsure.
+- Ukkonen's algorithm (×1): not an answer: Builds suffix trees from a string, so its input is a string, not a graph.
+- Unicode collation algorithm (×1): not an answer: Orders Unicode strings, not a graph algorithm.
+- Uniform binary search (×1): not an answer: A search over sorted arrays, not a graph algorithm.
+- Union (×1): not an answer: Too generic to be a named algorithm.
+- UnionSet (×1): not an answer: A data structure name, not a named graph algorithm.
+- Utilities (×1): not an answer: Not an algorithm.
+- VRP (×1): not an answer: Abbreviates a problem rather than naming an algorithm.
+- Validating partitions (×1): not an answer: Not a named algorithm.
+- Variational method (×1): not an answer: A general calculus-of-variations or quantum technique, not a graph algorithm.
+- Variational quantum eigensolver (×1): not an answer: A quantum algorithm for energy eigenvalues, not a graph algorithm.
+- Vatti (×1): not an answer: Vatti clipping works on polygons, not graphs.
+- Vector Field Histogram (×1): not an answer: A robotics obstacle-avoidance method, not a graph algorithm.
+- Vector quantization (×1): not an answer: A signal-compression technique, not a graph algorithm.
+- Vehicle routing problem (×1): not an answer: A problem statement rather than a named algorithm.
+- Vehicle routing problem Clarke and Wright Saving algorithm (×1): **to the Inbox** as Clarke and Wright savings algorithm (race): A named heuristic that takes a distance graph and builds vehicle routes, which are paths.
+- Velvet (×1): not an answer: A genome assembler whose input is sequencing reads, not a graph.
+- Verhoeff algorithm (×1): not an answer: It is a check-digit scheme for decimal numbers, not a graph algorithm.
+- Verlet integration (×1): not an answer: It is a numerical method for integrating equations of motion, not graph-based.
+- Vertex Cover (×1): **to the Inbox** as Vertex cover (leak): It is a named graph problem with algorithms, taking a graph and computing a vertex subset that covers every edge.
+- Video compression (×1): not an answer: It is a general category of media encoding, not a named graph algorithm.
+- Vincenty's formulae (×1): not an answer: They compute distances on an ellipsoid from coordinates, not from a graph.
+- Vitality (×1): **to the Inbox** as Vitality (race): Vitality (closeness vitality) is a named graph centrality measure computed from a graph.
+- Viterbi algorithm (×1): **to the Inbox** as Viterbi algorithm (leak): It finds the most likely state path through a trellis, which is a graph, by dynamic programming.
+- Vitter's algorithm (×1): not an answer: It is an adaptive Huffman coding method, not a graph algorithm.
+- Voronoi cells (×1): not an answer: They are geometric regions computed from a point set, not from a graph.
+- Voronoi diagrams (×1): not an answer: They are geometric partitions built from points, not a graph algorithm.
+- VoteRank (×1): **to the Inbox** as VoteRank (race): VoteRank is a published voting-based algorithm that takes a network and selects influential seed nodes.
+- WACA clustering algorithm (×1): **to the Inbox** as WACA clustering algorithm (heisenbug): The Weighted Clustering Algorithm for mobile ad hoc networks takes a network graph and partitions it into clusters.
+- WCET (×1): not an answer: Worst-case execution time is a timing analysis concept, not a graph algorithm.
+- WSTPServer (×1): not an answer: It is not a recognised named graph algorithm.
+- Wake-sleep algorithm (×1): not an answer: It is a neural network training method, not a graph algorithm.
+- WalkSAT (×1): not an answer: It is a local search for Boolean satisfiability, not graph-based.
+- Walks number_of_walks (×1): not an answer: This is not a recognised named algorithm; it reads like a variable or parameter name.
+- Wang and Landau algorithm (×1): not an answer: It is a Monte Carlo sampling method for density of states, not a graph algorithm.
+- Warnsdorff's rule (×1): **to the Inbox** as Warnsdorff's rule (race): It is a named heuristic that builds a knight's tour, a Hamiltonian path on the chessboard graph.
+- Warped Linear Predictive Coding (×1): not an answer: It is an audio coding technique, not a graph algorithm.
+- Watershed transformation (×1): not an answer: It is an image segmentation method, not a graph algorithm.
+- Wavelet compression (×1): not an answer: It is a signal and image compression technique, not a graph algorithm.
+- Weak connectivity (×1): **to the Inbox** as Weak connectivity (leak): Weak connectivity is a graph property of directed graphs, computed by weakly connected component algorithms.
+- Weighted majority algorithm (×1): not an answer: It is an online learning method for combining predictions, not a graph algorithm.
+- Widest path problem (×1): **to the Inbox** as Widest path problem (leak): It is a named graph path problem that finds the path maximising its minimum edge capacity.
+- Wiener Index (×1): **to the Inbox** as Wiener index (race): Sum of all pairwise shortest-path distances, a named graph invariant computed from a graph.
+- Wiener Index References (×1): not an answer: A bibliography, not an algorithm.
+- Wiener connector (×1): not an answer: A named problem definition for subgraph selection, not a specific algorithm.
+- Winnow algorithm (×1): not an answer: A machine learning method for linear classifiers, not a graph algorithm.
+- Wolfram|Alpha (×1): not an answer: A computational knowledge engine, not a graph algorithm.
+- Wolfram|One (×1): not an answer: A software product, not a graph algorithm.
+- X-Ray diffraction (×1): not an answer: A physical measurement technique, not a graph algorithm.
+- X-ray (×1): not an answer: A radiation type, not a graph algorithm.
+- Xiaolin Wu's line algorithm (×1): not an answer: An anti-aliased line drawing method, not a graph algorithm.
+- Xor swap algorithm (×1): not an answer: A variable-swapping trick, not a graph algorithm.
+- Yamartino method (×1): not an answer: A wind direction averaging method, not a graph algorithm.
+- Yule distribution (×1): not an answer: A probability distribution, not a graph algorithm.
+- ZPP (×1): not an answer: A complexity class, not a graph algorithm.
+- Zeller's algorithm (×1): not an answer: A calendar day-of-week formula, not a graph algorithm.
+- Zeller's congruence (×1): not an answer: A calendar day-of-week formula, not a graph algorithm.
+- Zero-weight cycle problem (×1): not an answer: A problem statement rather than a named algorithm.
+- Zhu–Takaoka string matching algorithm (×1): not an answer: A string matching algorithm, not a graph algorithm.
+- Ziggurat algorithm (×1): not an answer: A random number sampling method, not a graph algorithm.
+- Zipfian distribution (×1): not an answer: A probability distribution, not a graph algorithm.
+- Ziv (×1): not an answer: Too vague to identify a specific graph algorithm.
+- abstract data type (×1): not an answer: A general concept, not a graph algorithm.
+- active data structure (×1): not an answer: A general concept, not a graph algorithm.
+- acyclic directed graph (×1): not an answer: A graph type, not an algorithm.
+- adamic_adar_index (×1): **to the Inbox** as Adamic-Adar index (race): A link-prediction similarity score computed on a graph, implemented as a named function in networkx.
+- adaptive Huffman coding (×1): not an answer: A data compression method, not a graph algorithm.
+- adaptive Hufman coding (×1): not an answer: A text compression method, not a graph algorithm; the spelling is also wrong.
+- adaptive heap sort (×1): not an answer: A sorting algorithm whose input is not a graph.
+- adaptive heapsort (×1): not an answer: A sorting algorithm whose input is not a graph.
+- adaptive k-d tree (×1): not an answer: A spatial data structure, not a graph algorithm.
+- adjacency matrix (×1): not an answer: A graph representation, not an algorithm.
+- admissible vertex (×1): not an answer: Not a named algorithm.
+- all pairs shortest path (×1): **to the Inbox** as All-pairs shortest paths (npe): A named graph path problem solved by Floyd–Warshall and Johnson's algorithm.
+- all simple paths (×1): **to the Inbox** as All simple paths (race): A named graph operation that enumerates the simple paths between vertices.
+- all_simple_edge_paths (×1): **to the Inbox** as all_simple_edge_paths (heisenbug): A real NetworkX function that enumerates simple paths as edge sequences.
+- all_simple_paths (×1): already added to the Inbox earlier in this run: A real NetworkX function that enumerates simple paths between nodes.
+- all_topological_sorts (×1): not an answer: Produces vertex orderings rather than a property, path, tree, flow or matching, so it is outside the accepted scope.
+- alternating Turing machine (×1): not an answer: A computation model, not a graph algorithm.
+- alternating path (×1): not an answer: A matching concept used inside algorithms, not a named algorithm.
+- always-go-left hashing (×1): not an answer: A load-balancing hashing scheme, not a graph algorithm.
+- amortized worst case (×1): not an answer: An analysis term, not an algorithm.
+- approximation algorithm (×1): not an answer: A generic class of algorithms, not a named instance.
+- arithmetic coding (×1): not an answer: A compression method whose input is not a graph.
+- arithmetic encoding (×1): not an answer: A compression method whose input is not a graph.
+- articulation point (×1): not an answer: A graph property (cut vertex), not an algorithm.
+- articulation vertex (×1): not an answer: A graph property (cut vertex), not an algorithm.
+- assignment problem (×1): **to the Inbox** as Assignment problem (race): A named matching problem on bipartite graphs, solved by the Hungarian algorithm.
+- association list (×1): not an answer: A data structure, not a graph algorithm.
+- associative array (×1): not an answer: A data structure, not a graph algorithm.
+- asymptotic bound (×1): not an answer: A notation concept, not an algorithm.
+- asymptotic tight bound (×1): not an answer: A notation concept, not an algorithm.
+- asymptotic upper bound (×1): not an answer: This is a complexity notation concept, not an algorithm.
+- asymptotically equal to (×1): not an answer: This is a complexity notation relation, not an algorithm.
+- average-case cost (×1): not an answer: This is an analysis concept, not a named algorithm.
+- average_clustering (×1): **to the Inbox** as average clustering (leak): NetworkX's average_clustering computes the average clustering coefficient of a graph, a graph property.
+- axiomatic semantics (×1): not an answer: This is a program-verification formalism, not a graph algorithm.
+- balanced binary tree (×1): not an answer: This is a data structure, not an algorithm.
+- balanced merge sort (×1): not an answer: This is a sorting method with no graph input.
+- balanced multiway merge (×1): not an answer: This is an external sorting method with no graph input.
+- balanced multiway tree (×1): not an answer: This is a data structure, not an algorithm.
+- balanced quicksort (×1): not an answer: This is a sorting method with no graph input.
+- best-first search (×1): already added to the Inbox earlier in this run: A named graph search family that finds paths using a priority ordering, as in A* and greedy best-first search.
+- biconnected component (×1): not an answer: This names a graph structure, not an algorithm.
+- biconnected graph (×1): not an answer: This names a graph property, not an algorithm.
+- bin packing problem (×1): not an answer: This is an optimization problem without graph input.
+- binary decision diagram (×1): not an answer: This is a data structure, not a graph algorithm.
+- binary insertion sort (×1): not an answer: This is a sorting method with no graph input.
+- binary knapsack problem (×1): not an answer: This is an optimization problem without graph input.
+- binary priority queue (×1): not an answer: This is a data structure, not an algorithm.
+- binary search tree (×1): not an answer: This is a data structure, not an algorithm.
+- bipartite matching (×1): **to the Inbox** as bipartite matching (npe): Computing a maximum matching in a bipartite graph is a named graph algorithm problem, solved by methods such as Hopcroft-Karp.
+- block addressing index (×1): not an answer: This is a database indexing scheme, not a graph algorithm.
+- boolean expression (×1): not an answer: This is a logic formula, not a graph algorithm.
+- boolean function (×1): not an answer: This is a logic concept, not a graph algorithm.
+- boundary_expansion (×1): already added to the Inbox earlier in this run: NetworkX's boundary_expansion computes the boundary expansion of a node set in a graph, a graph measure.
+- branching program (×1): not an answer: This is a computational model, not a graph algorithm.
+- bucketing method (×1): not an answer: A generic sorting or hashing technique, not a named graph algorithm.
+- candidate verification (×1): not an answer: A generic step in search or proof, not a named graph algorithm.
+- capacity constraint (×1): not an answer: A constraint in flow problems, not an algorithm.
+- cartesian_product (×1): not an answer: Builds a new graph from two graphs; its purpose is not computing a property, path, tree, flow or matching.
+- cell probe model (×1): not an answer: A computational model for data structure lower bounds, not a graph algorithm.
+- cellular automaton (×1): not an answer: A computational model on grids, not a graph algorithm.
+- chain_decomposition (×1): **to the Inbox** as Chain decomposition (race): Schmidt's chain decomposition of a graph, used for connectivity and planarity; a named graph algorithm.
+- chordal_graph_cliques (×1): **to the Inbox** as Chordal graph maximal cliques (heisenbug): A named linear-time algorithm that finds the maximal cliques of a chordal graph.
+- chordal_graph_treewidth (×1): **to the Inbox** as Chordal graph treewidth (heisenbug): A named algorithm that computes the treewidth of a chordal graph in linear time.
+- chordless_cycles (×1): **to the Inbox** as Chordless cycles enumeration (race): A named algorithm that enumerates the chordless cycles of a graph.
+- chromatic number (×1): not an answer: A graph property, not a named algorithm.
+- chromatic_polynomial (×1): not an answer: A graph invariant, not a named algorithm.
+- circuit complexity (×1): not an answer: A complexity-theory topic, not a graph algorithm.
+- circuit value problem (×1): not an answer: A complexity problem about Boolean circuits, not a graph algorithm.
+- closeness_vitality (×1): **to the Inbox** as Closeness vitality (race): A named graph measure that computes each node's effect on closeness centrality, a graph property.
+- cn_soundarajan_hopcroft (×1): **to the Inbox** as Soundarajan-Hopcroft common neighbours (heisenbug): A named link-prediction algorithm that scores node pairs using common-neighbour information.
+- coalesced chaining (×1): not an answer: A hash collision-resolution scheme, not a graph algorithm.
+- coalesced hashing (×1): not an answer: A hash table technique, not a graph algorithm.
+- cocktail shaker sort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- collective recursion (×1): not an answer: Not a named graph algorithm.
+- communicability_exp (×1): **to the Inbox** as Communicability (heisenbug): A named graph measure computed via the matrix exponential of the adjacency matrix, giving node-pair communicability.
+- compact data structure (×1): not an answer: A general data-structure concept, not a named graph algorithm.
+- competitive analysis (×1): not an answer: An evaluation method for online algorithms, not a graph algorithm.
+- competitive ratio (×1): not an answer: A performance metric for online algorithms, not a graph algorithm.
+- complete binary tree (×1): not an answer: A tree shape, not an algorithm.
+- complete k -ary tree (×1): not an answer: A complete k-ary tree is a data structure, not a named graph algorithm.
+- complexity class (×1): not an answer: A complexity class is a category of computational problems, not a graph algorithm.
+- compound algorithm (×1): not an answer: This is a generic phrase, not a named algorithm.
+- computable function (×1): not an answer: A computable function is a concept from computability theory, not a graph algorithm.
+- concave function (×1): not an answer: A concave function is a mathematical concept with no graph input.
+- connected components (×1): **to the Inbox** as Connected components (npe): Connected-components algorithms (e.g. via DFS or union-find) take a graph and compute its components.
+- constant function (×1): not an answer: A constant function is a mathematical concept, not a graph algorithm.
+- constrained Delaunay triangulations (×1): not an answer: Its input is geometric (points and constraint segments), not a graph, so it is unsure to count.
+- contracted_nodes (×1): not an answer: It is a graph transformation helper, not an algorithm computing a property, path, tree, flow or matching.
+- could_be_isomorphic (×1): **to the Inbox** as could_be_isomorphic (race): NetworkX provides this named quick test that takes two graphs and reports whether they could be isomorphic.
+- critical path problem (×1): **to the Inbox** as Critical path method (leak): The critical path method finds the longest path through a project's dependency DAG.
+- cutting stock problem (×1): not an answer: It is an integer optimisation problem with no graph input.
+- cyclic redundancy check (×1): not an answer: A CRC is an error-detecting code, not a graph algorithm.
+- dag_longest_path (×1): **to the Inbox** as DAG longest path (leak): It is a named NetworkX function that computes the longest path in a directed acyclic graph.
+- dag_longest_path_length (×1): **to the Inbox** as DAG longest path length (heisenbug): It is a named NetworkX function returning the length of the longest path in a DAG.
+- dag_to_branching (×1): **to the Inbox** as DAG to branching (heisenbug): NetworkX's named function unfolds a DAG into a branching, which is a tree-like structure.
+- de Bruijn graphs (×1): not an answer: These are a graph type, not an algorithm.
+- decidable language (×1): not an answer: This is a concept from computability theory, not a graph algorithm.
+- decidable problem (×1): not an answer: This is a concept from computability theory, not a graph algorithm.
+- decision problem (×1): not an answer: This is a general class of problems, not a named graph algorithm.
+- deterministic algorithm (×1): not an answer: This is a general category of algorithm, not a named one.
+- dichotomic search (×1): not an answer: This is binary search on sorted arrays, not a graph algorithm.
+- digital search tree (×1): not an answer: This is a data structure, not a graph algorithm.
+- dining philosophers (×1): not an answer: This is a concurrency problem, not a graph algorithm.
+- directed acyclic graph (×1): not an answer: This is a graph type, not an algorithm.
+- directed_edge_swap (×1): not an answer: Edge swapping randomizes a graph's structure rather than computing a property, path, tree, flow or matching.
+- discrete p-center (×1): not an answer: This is a facility-location optimization problem rather than a named algorithm in the accepted categories.
+- disjoint_union_all (×1): not an answer: A disjoint union is a graph-building operation, not a named algorithm that computes a graph property.
+- distribution sort (×1): not an answer: A general sorting technique that does not take a graph as input.
+- divide and conquer (×1): not an answer: A general algorithm design paradigm, not a named graph algorithm.
+- dominance tree sort (×1): not an answer: Not a recognized named algorithm; dominator trees exist but this sorting name does not.
+- dominance_frontiers (×1): **to the Inbox** as Dominance frontiers (race): Cytron et al.'s algorithm computes dominance frontiers of a control-flow graph, a graph property.
+- doomsday algorithm (×1): not an answer: A mental calendar-day calculation method with no graph input.
+- double left rotation (×1): not an answer: A single tree-rebalancing operation rather than a named algorithm computing a tree from a graph.
+- double right rotation (×1): not an answer: A single tree-rebalancing operation rather than a named algorithm computing a tree from a graph.
+- double_edge_swap (×1): not an answer: Double edge swap randomizes a graph, which is not a property, path, tree, flow or matching.
+- doubly linked list (×1): not an answer: A linear data structure, not a graph algorithm.
+- doubly-chained tree (×1): not an answer: A tree data structure, not an algorithm.
+- doubly-ended queue (×1): not an answer: A general data structure (deque), not a graph algorithm.
+- dual linear program (×1): not an answer: A general linear-programming concept, not a graph algorithm.
+- dual-pivot quicksort (×1): not an answer: A sorting algorithm that does not take a graph as input.
+- dynamic Huffman coding (×1): not an answer: A compression technique with no graph input.
+- dynamic hash table (×1): not an answer: A data structure, not a graph algorithm.
+- dynamic programming (×1): not an answer: A general algorithm design paradigm, not a named graph algorithm.
+- edge connectivity (×1): not an answer: This names a graph property rather than an algorithm; the algorithms computing it are named differently.
+- edge-weighted graph (×1): not an answer: A graph type, not an algorithm.
+- elastic-bucket trie (×1): not an answer: A string-indexing data structure, not a graph algorithm.
+- element uniqueness (×1): not an answer: A computational problem over sets of elements, not a graph algorithm.
+- enumerate_all_cliques (×1): not an answer: A descriptive function name rather than a recognized named algorithm (Bron–Kerbosch would be the named one).
+- equivalence_classes (×1): not an answer: A general concept from set theory, not a named graph algorithm.
+- eulerian_circuit (×1): **to the Inbox** as Eulerian circuit (race): networkx's eulerian_circuit takes a graph and returns an Eulerian circuit, a path-type output.
+- exact string matching (×1): not an answer: String matching, not a graph algorithm.
+- exhaustive search (×1): not an answer: A general brute-force strategy, not a named graph algorithm.
+- existential state (×1): not an answer: Not an algorithm; a logic or automata term.
+- expandable hashing (×1): not an answer: A hashing scheme with no graph input.
+- extended Euclid's algorithm (×1): not an answer: A number-theory algorithm with no graph input.
+- extended binary tree (×1): not an answer: A data structure, not an algorithm.
+- extended k-d tree (×1): not an answer: A spatial data structure, not a graph algorithm.
+- extendible hashing (×1): not an answer: A hashing scheme for disk-based indexes, not a graph algorithm.
+- external chaining (×1): not an answer: A hash collision-resolution technique, not a graph algorithm.
+- external quicksort (×1): not an answer: A sorting method, not a graph algorithm.
+- external radix sort (×1): not an answer: A sorting method, not a graph algorithm.
+- extrapolation search (×1): not an answer: A search over sorted arrays, not a graph algorithm.
+- facility location (×1): not an answer: An optimisation problem, not a named algorithm.
+- fast fourier transform (×1): not an answer: A signal-processing algorithm with no graph input.
+- feasible solution (×1): not an answer: A generic optimisation term, not an algorithm.
+- feedback edge set (×1): not an answer: A graph concept or problem, not an algorithm.
+- feedback vertex set (×1): not an answer: A graph problem, not a named algorithm.
+- filial-heir chain (×1): not an answer: A tree-related concept, not an algorithm.
+- find k th least element (×1): not an answer: An order-statistics selection problem with no graph input.
+- find_asteroidal_triple (×1): **to the Inbox** as Asteroidal triple finding (heisenbug): networkx's find_asteroidal_triple takes a graph and computes an asteroidal triple, a graph-property witness.
+- find_cliques_recursive (×1): the model's name 'Bron–Kerbosch algorithm' is already in the bank: networkx's find_cliques_recursive enumerates maximal cliques using the Bron–Kerbosch method.
+- find_induced_nodes (×1): not an answer: A helper inside treewidth code, not a standalone named algorithm.
+- find_threshold_graph (×1): **to the Inbox** as Threshold subgraph finding (heisenbug): networkx's find_threshold_graph takes a graph and returns a threshold subgraph.
+- finite Fourier transform (×1): not an answer: A transform from signal processing or algebra, not a graph algorithm.
+- finite automaton (×1): not an answer: A formal model of computation, not a graph algorithm.
+- finite state automaton (×1): not an answer: Another name for a finite automaton, not a graph algorithm.
+- finite state machine (×1): not an answer: A computational model, not a graph algorithm.
+- finite state transducer (×1): not an answer: A string-transforming automaton, not a graph algorithm.
+- fixed-grid method (×1): not an answer: Not a recognised named graph algorithm.
+- flow conservation (×1): not an answer: A constraint on flows, not a named algorithm.
+- forest editing problem (×1): not an answer: A tree-comparison problem, not a clearly named graph algorithm.
+- formal verification (×1): not an answer: A broad field of software verification, not a graph algorithm.
+- fractional solution (×1): not an answer: A relaxation concept, not a named algorithm.
+- full binary tree (×1): not an answer: A data structure, not an algorithm.
+- full inverted index (×1): not an answer: A search data structure, not a graph algorithm.
+- fully inverted index (×1): not an answer: A search data structure, not a graph algorithm.
+- generalized_degree (×1): **to the Inbox** as generalized degree (heisenbug): A per-edge graph property in NetworkX (networkx.generalized_degree).
+- generate_random_paths (×1): not an answer: A generic description, not a named graph algorithm.
+- global_efficiency (×1): **to the Inbox** as global efficiency (leak): A standard graph metric computed from shortest path lengths (networkx.global_efficiency).
+- global_parameters (×1): not an answer: A generic term, not a named algorithm.
+- globally optimal (×1): not an answer: An optimality property, not a named algorithm.
+- graph concentration (×1): not an answer: Not a recognised named graph algorithm.
+- graph isomorphism (×1): not an answer: A equivalence problem whose output is a mapping, outside the listed purposes.
+- graph_edit_distance (×1): **to the Inbox** as graph edit distance (leak): A named algorithm computing a distance between graphs (networkx.graph_edit_distance).
+- greatest common divisor (×1): not an answer: A number-theory concept, not a graph algorithm.
+- greedy algorithm (×1): not an answer: A general design paradigm, not a named graph algorithm.
+- greedy heuristic (×1): not an answer: A general strategy, not a named graph algorithm.
+- hamiltonian_path (×1): **to the Inbox** as Hamiltonian path (npe): A named path problem on graphs, visiting every vertex once.
+- harmonic_diameter (×1): **to the Inbox** as harmonic diameter (heisenbug): A named graph property based on shortest path lengths (networkx.harmonic_diameter).
+- harmonic_function (×1): not an answer: Harmonic functions are a semi-supervised learning concept, not a named graph algorithm that computes a property, path, tree, flow, or matching.
+- has_eulerian_path (×1): **to the Inbox** as Eulerian path check (leak): Checking whether a graph has an Eulerian path is a named graph algorithm (degree-parity test), exposed as has_eulerian_path in NetworkX.
+- hash table delete (×1): not an answer: A hash table operation, not a graph algorithm.
+- height-balanced tree (×1): not an answer: A tree data structure, not an algorithm that computes a graph property, path, tree, flow, or matching.
+- hidden Markov model (×1): not an answer: A probabilistic model, not a graph algorithm.
+- highest common factor (×1): not an answer: The greatest common divisor, which has no graph input.
+- huge sparse array (×1): not an answer: A data structure, not a graph algorithm.
+- hybrid algorithm (×1): not an answer: A generic category, not a named algorithm.
+- hyper_wiener_index (×1): not an answer: The hyper-Wiener index is a graph invariant (a quantity), not a named algorithm.
+- ideal random shuffle (×1): not an answer: A randomization concept for arrays, not a graph algorithm.
+- identified_nodes (×1): not an answer: A graph-editing operation (node contraction/identification) that does not compute a property, path, tree, flow, or matching.
+- immediate_dominators (×1): **to the Inbox** as immediate dominators (race): Computing immediate dominators takes a directed graph and produces its dominator tree, as in Lengauer-Tarjan and exposed in NetworkX.
+- in-order traversal (×1): not an answer: A binary-tree visiting order that yields a sequence, not a graph property, path, tree, flow, or matching.
+- incompressible string (×1): not an answer: A string concept, not a graph algorithm.
+- incremental hashing (×1): not an answer: A hashing technique, not a graph algorithm.
+- inorder traversal (×1): not an answer: A binary-tree visiting order that yields a sequence, not a graph property, path, tree, flow, or matching.
+- integer linear program (×1): not an answer: An optimization formulation, not a graph algorithm.
+- integer polyhedron (×1): not an answer: A geometric/optimization object, not a graph algorithm.
+- interpolation search (×1): not an answer: A search on sorted arrays, not a graph algorithm.
+- interpolation sort (×1): not an answer: Not a recognised named sorting algorithm, and not a graph algorithm.
+- intersection_all (×1): not an answer: A graph composition operator that builds a new graph rather than computing a property, path, tree, flow, or matching.
+- intersection_array (×1): not an answer: The intersection array is a parameter set of distance-regular graphs, not an algorithm.
+- introspection sort (×1): not an answer: A misspelling of introsort, which is a sorting algorithm, not a graph algorithm.
+- introspective sort (×1): not an answer: Introsort, a sorting algorithm, not a graph algorithm.
+- inverse Ackerman's function (×1): not an answer: A mathematical function that takes no graph input.
+- inverse Ackermann function (×1): not an answer: It is a mathematical function used in union-find analysis, not a graph algorithm.
+- inverse suffix array (×1): not an answer: It is a string data structure with no graph input.
+- inverted file index (×1): not an answer: It is an information retrieval index structure, not a graph algorithm.
+- invertible Bloom lookup table (×1): not an answer: It is a probabilistic data structure, not a graph algorithm.
+- is_distance_regular (×1): **to the Inbox** as Distance-regular graph check (heisenbug): NetworkX's is_distance_regular tests whether a graph is distance-regular, a graph property.
+- is_dominating_set (×1): **to the Inbox** as Dominating set check (heisenbug): NetworkX's is_dominating_set takes a graph and checks a dominating-set property.
+- is_maximal_matching (×1): **to the Inbox** as Maximal matching check (heisenbug): NetworkX's is_maximal_matching takes a graph and tests whether a matching is maximal.
+- is_minimal_d_separator (×1): **to the Inbox** as Minimal d-separator check (heisenbug): It takes a DAG and tests a graph property (minimal d-separation), as in NetworkX.
+- is_multigraphical (×1): not an answer: It takes a degree sequence rather than a graph as input.
+- is_perfect_graph (×1): **to the Inbox** as Perfect graph recognition (heisenbug): Perfect graph recognition is a named algorithm that tests a graph property.
+- is_perfect_matching (×1): **to the Inbox** as Perfect matching check (heisenbug): It takes a graph and verifies a matching property, as in NetworkX.
+- is_pseudographical (×1): not an answer: It takes a degree sequence rather than a graph as input.
+- is_strongly_connected (×1): **to the Inbox** as Strong connectivity check (race): It takes a directed graph and tests a property, as in NetworkX's is_strongly_connected via Tarjan or Kosaraju.
+- is_strongly_regular (×1): not an answer: It is a graph class rather than a named recognition algorithm, and I am unsure it is a named algorithm.
+- is_threshold_graph (×1): **to the Inbox** as Threshold graph recognition (heisenbug): Threshold graph recognition is a named algorithm that tests a graph property.
+- jaccard_coefficient (×1): not an answer: It is a similarity score for link prediction, not a property, path, tree, flow or matching.
+- jelly fish structure (×1): not an answer: It is not a recognised named graph algorithm.
+- k th shortest path (×1): **to the Inbox** as Yen's k-shortest paths (leak): Yen's algorithm computes the k shortest paths in a weighted graph.
+- k th smallest element (×1): not an answer: It is a selection problem on arrays, with no graph input.
+- k-ary Huffman coding (×1): not an answer: It is a compression technique with no graph input.
+- k-ary Hufman encoding (×1): not an answer: It is a misspelling of k-ary Huffman coding, which is not a graph algorithm.
+- k-connected graph (×1): not an answer: It is a graph class rather than a named algorithm.
+- k-way merge sort (×1): not an answer: It is a sorting algorithm with no graph input.
+- kl_connected_subgraph (×1): not an answer: I am unsure it is a recognised named graph algorithm, so I am ruling it out.
+- knapsack problem (×1): not an answer: It is an optimisation problem with no graph input.
+- kth order Fibonacci numbers (×1): not an answer: Number sequence, not a graph algorithm.
+- kth shortest path (×1): already added to the Inbox earlier in this run: Computes the k shortest paths in a weighted graph, a named path problem with Yen's algorithm as the standard method.
+- lattice_reference (×1): not an answer: Not a recognised graph algorithm.
+- least common multiple (×1): not an answer: Number-theory operation, not a graph algorithm.
+- left single rotation (×1): not an answer: Tree rebalancing step in AVL trees; its purpose is rebalancing, not computing a graph property, path, tree, flow or matching.
+- level-order traversal (×1): the model's name 'Breadth-first search' is already in the bank: Level-order traversal of a tree or graph is the same procedure as breadth-first search.
+- lexicographic_product (×1): not an answer: A graph construction operation, not an algorithm computing a property, path, tree, flow or matching.
+- lexicographical order (×1): not an answer: String ordering concept, not a graph algorithm.
+- linear insertion sort (×1): not an answer: Sorting algorithm, not a graph algorithm.
+- linear probing sort (×1): not an answer: Linear probing is a hash-table collision scheme, not a sort or graph algorithm.
+- linked data signature (×1): not an answer: Not a recognised named algorithm.
+- list contraction (×1): not an answer: Parallel list-ranking technique, not clearly a named graph algorithm; unsure.
+- little-o notation (×1): not an answer: Asymptotic notation, not a graph algorithm.
+- local_constraint (×1): **to the Inbox** as Burt's constraint (heisenbug): Named network-analysis measure computed from a graph, as in NetworkX's local_constraint.
+- local_efficiency (×1): **to the Inbox** as Local efficiency (heisenbug): Named graph measure of local efficiency computed per node, as in NetworkX's local_efficiency.
+- lower triangular matrix (×1): not an answer: Matrix structure, not a graph algorithm.
+- lowest common ancestor (×1): **to the Inbox** as Lowest common ancestor (leak): Named tree query problem with standard algorithms such as Tarjan's offline LCA.
+- lowest_common_ancestor (×1): already added to the Inbox earlier in this run: Same named tree problem, written as the NetworkX function name.
+- make_clique_bipartite (×1): not an answer: NetworkX graph generator that builds a graph, not an algorithm computing a property, path, tree, flow or matching.
+- make_max_clique_graph (×1): not an answer: NetworkX graph generator, not an algorithm computing a property, path, tree, flow or matching.
+- many-one reduction (×1): not an answer: Complexity-theory concept, not a graph algorithm.
+- marriage problem (×1): not an answer: Ambiguous: usually means stable marriage, not clearly a named graph matching algorithm; unsure.
+- matrix multiplication (×1): not an answer: Linear-algebra operation, not a graph algorithm.
+- max-heap property (×1): not an answer: Heap data-structure invariant, not a graph algorithm.
+- max_weight_clique (×1): **to the Inbox** as Maximum weight clique (leak): Named graph problem of finding a maximum-weight clique, as in NetworkX's max_weight_clique.
+- max_weight_matching (×1): **to the Inbox** as Maximum weight matching (leak): Edmonds' blossom algorithm computes a maximum-weight matching; NetworkX exposes it as max_weight_matching.
+- maximal independent set (×1): not an answer: It names a vertex set, not an algorithm, and is outside the property, path, tree, flow or matching outputs.
+- maximal_independent_set (×1): not an answer: It names a vertex set, not an algorithm, and is outside the property, path, tree, flow or matching outputs.
+- maximal_matching (×1): already added to the Inbox earlier in this run: A greedy algorithm that takes a graph and computes a maximal matching; NetworkX exposes it as maximal_matching.
+- maximum-flow problem (×1): **to the Inbox** as Maximum flow problem (npe): A named graph problem solved by Ford-Fulkerson or Edmonds-Karp, computing a flow on a graph.
+- maximum-heap property (×1): not an answer: A heap ordering invariant, not a graph algorithm.
+- merge exchange sort (×1): not an answer: A sorting algorithm whose input is an array, not a graph.
+- min-heap property (×1): not an answer: A heap ordering invariant, not a graph algorithm.
+- min_weight_matching (×1): **to the Inbox** as Minimum weight matching (race): A named matching problem solved by Edmonds' blossom algorithm on weighted graphs.
+- minimal perfect hashing (×1): not an answer: A hashing technique whose input is a key set, not a graph.
+- minimum Steiner tree (×1): **to the Inbox** as Minimum Steiner tree (leak): The Steiner tree problem is a named graph problem whose output is a tree connecting given terminals.
+- minimum bounding box (×1): not an answer: A geometric concept, not a graph algorithm.
+- minimum spanning tree (×1): already added to the Inbox earlier in this run: Prim's and Kruskal's algorithms compute a minimum spanning tree from a weighted graph.
+- minimum vertex cut (×1): not an answer: A cut (vertex set) rather than a named algorithm, and outside the listed output types.
+- minimum_cycle_basis (×1): **to the Inbox** as Minimum cycle basis (race): A named graph computation of a minimum-weight cycle basis; NetworkX exposes it as minimum_cycle_basis.
+- mixing_expansion (×1): not an answer: A cut-based metric rather than a named algorithm, and I am not sure of its standing.
+- model of computation (×1): not an answer: A theoretical framework, not a graph algorithm.
+- moderately exponential (×1): not an answer: A complexity-class description, not a named algorithm.
+- monotone priority queue (×1): not an answer: A data structure, not a graph algorithm.
+- move-to-front heuristic (×1): not an answer: A list update heuristic, not a graph algorithm.
+- move-to-root heuristic (×1): not an answer: A self-adjusting tree heuristic, not a graph algorithm.
+- multi suffix tree (×1): not an answer: A string data structure, not a graph algorithm.
+- multi-commodity flow (×1): **to the Inbox** as Multi-commodity flow (race): A named network flow problem routing several commodities through one graph.
+- multikey Quicksort (×1): not an answer: A string sorting algorithm whose input is not a graph.
+- multilayer grid file (×1): not an answer: A spatial indexing data structure, not a graph algorithm.
+- multiplication method (×1): not an answer: A hashing method, not a graph algorithm.
+- multiplicative hashing (×1): not an answer: A hashing technique, not a graph algorithm.
+- multiprocessor model (×1): not an answer: A model of computation, not an algorithm on graphs.
+- multiway decision (×1): not an answer: A control-flow construct, not a graph algorithm.
+- multiway search tree (×1): not an answer: A tree data structure, not an algorithm whose input is a graph.
+- naive string search (×1): not an answer: A string-matching method with no graph input.
+- nearest neighbor (×1): not an answer: Ambiguous; usually refers to a classification or search method rather than a named graph algorithm.
+- network flow problem (×1): not an answer: A problem statement rather than a named algorithm.
+- node_clique_number (×1): **to the Inbox** as node_clique_number (heisenbug): A real NetworkX function that computes, for each node, the size of the largest maximal clique containing it.
+- nonbalanced merge (×1): not an answer: An external sorting method, not a graph algorithm.
+- nonbalanced merge sort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- nondeterministic Turing machine (×1): not an answer: A theoretical machine model, not a graph algorithm.
+- nonterminal node (×1): not an answer: A parse-tree concept, not a named algorithm.
+- normalized_cut_size (×1): **to the Inbox** as normalized_cut_size (heisenbug): A real NetworkX function that computes the normalized cut size of a graph partition.
+- nullary function (×1): not an answer: A function-arity concept, not a graph algorithm.
+- number_of_cliques (×1): **to the Inbox** as number_of_cliques (heisenbug): A real NetworkX function that counts the maximal cliques containing each node.
+- number_of_isolates (×1): **to the Inbox** as number_of_isolates (race): A real NetworkX function that counts the isolated nodes in a graph.
+- objective function (×1): not an answer: A general optimization concept, not a named graph algorithm.
+- oblivious algorithm (×1): not an answer: A general class of algorithms, not a named graph algorithm.
+- odd shaped array (×1): not an answer: A data structure, not a graph algorithm.
+- off-line algorithm (×1): not an answer: A general category of algorithm, not a named graph algorithm.
+- on-line algorithm (×1): not an answer: A general category of algorithm, not a named graph algorithm.
+- one-based indexing (×1): not an answer: An indexing convention, not an algorithm.
+- optimal mismatch (×1): not an answer: A sequence-alignment concept, not a graph algorithm.
+- optimal polyphase merge (×1): not an answer: An external sorting method, not a graph algorithm.
+- optimal solution (×1): not an answer: A generic phrase for any optimal answer, not a named algorithm.
+- optimal_edit_paths (×1): not an answer: A descriptive phrase for a graph edit concept, not a named algorithm.
+- optimization problem (×1): not an answer: A broad problem category, not a named algorithm.
+- optimize_edit_paths (×1): not an answer: A descriptive phrase, not a named algorithm.
+- oracle Turing machine (×1): not an answer: A computability model, not a graph algorithm.
+- order preserving Huffman compression (×1): not an answer: A compression scheme for strings, not a graph algorithm.
+- order-preserving Huffman coding (×1): not an answer: A coding scheme for strings, not a graph algorithm.
+- order-preserving hash (×1): not an answer: A hashing concept, not a graph algorithm.
+- ordered linked list (×1): not an answer: A basic data structure, not a graph algorithm.
+- oriented acyclic graph (×1): not an answer: This is a graph type (a DAG), not an algorithm.
+- orthogonal drawing (×1): not an answer: A graph drawing style, not an algorithm.
+- orthogonal lists (×1): not an answer: A sparse-matrix/graph storage structure, not an algorithm.
+- oscillating merge sort (×1): not an answer: A sorting variant, not a graph algorithm.
+- overall_reciprocity (×1): not an answer: A network measure name, not a named algorithm.
+- p-way merge sort (×1): not an answer: A sorting algorithm, not a graph algorithm.
+- padding argument (×1): not an answer: A proof technique, not an algorithm.
+- panther_similarity (×1): **to the Inbox** as PANTHER (heisenbug): PANTHER is a published top-k node similarity search algorithm for large graphs, though it is obscure and only loosely a graph-property computation.
+- parametric searching (×1): not an answer: A general technique rather than a named graph algorithm.
+- partial function (×1): not an answer: A mathematical concept, not an algorithm.
+- partially ordered set (×1): not an answer: An order structure, not an algorithm.
+- passive data structure (×1): not an answer: A generic term, not a named algorithm.
+- path system problem (×1): not an answer: A complexity-theory problem, not a graph algorithm.
+- perfect binary tree (×1): not an answer: A tree shape, not an algorithm.
+- perfect k -ary tree (×1): not an answer: A tree shape, not an algorithm.
+- perfect matching (×1): not an answer: A matching concept, not a named algorithm.
+- performance guarantee (×1): not an answer: Not a named algorithm; it is a generic analysis term.
+- performance ratio (×1): not an answer: Not a named algorithm; it is an approximation-quality measure.
+- permutation sort (×1): not an answer: A generic sorting-by-permutation idea, not a named graph algorithm.
+- phonetic encoding (×1): not an answer: String-encoding category, not a graph algorithm.
+- phonetic matching (×1): not an answer: String-matching category, not a graph algorithm.
+- phonetic string match (×1): not an answer: String-matching category, not a graph algorithm.
+- point access method (×1): not an answer: A database indexing category, not a graph algorithm.
+- polynomial hierarchy (×1): not an answer: A complexity-theory hierarchy, not an algorithm.
+- polyphase merge sort (×1): not an answer: A external sorting algorithm, not a graph algorithm.
+- postfix traversal (×1): not an answer: A tree-walk ordering whose output is a node order, not a graph property, path, tree, flow or matching.
+- postorder traversal (×1): not an answer: A tree-walk ordering whose output is a node order, not a graph property, path, tree, flow or matching.
+- potential function (×1): not an answer: An amortized-analysis technique, not a graph algorithm.
+- preferential_attachment (×1): **to the Inbox** as Preferential attachment (race): NetworkX's link-prediction score takes a graph and computes a per-pair preferential attachment index.
+- prefix traversal (×1): not an answer: A tree-walk ordering whose output is a node order, not a graph property, path, tree, flow or matching.
+- preorder traversal (×1): not an answer: A tree-walk ordering whose output is a node order, not a graph property, path, tree, flow or matching.
+- primary clustering (×1): not an answer: A hash-table collision phenomenon, not an algorithm.
+- primitive algorithm (×1): not an answer: Not a named algorithm.
+- primitive recursive (×1): not an answer: A class of computable functions, not an algorithm.
+- principle of optimality (×1): not an answer: A dynamic-programming principle, not a named graph algorithm.
+- priority queue ordering (×1): not an answer: A data-structure ordering property, not a graph algorithm.
+- prisoner's dilemma (×1): not an answer: A game-theory scenario, not an algorithm.
+- probabilistic Turing machine (×1): not an answer: A computational model, not a graph algorithm.
+- probabilistic algorithm (×1): not an answer: A broad category, not a named graph algorithm.
+- proper binary tree (×1): not an answer: A tree structure type, not an algorithm.
+- prune and search (×1): not an answer: A general computational-geometry technique, not a graph algorithm.
+- pseudorandom number (×1): not an answer: A number-generation concept, not a graph algorithm.
+- pth order Fibonacci numbers (×1): not an answer: A sequence in number theory, with no graph input.
+- pushdown automaton (×1): not an answer: An automaton model from formal language theory, not a graph algorithm.
+- pushdown transducer (×1): not an answer: A formal-language machine model, not a graph algorithm.
+- quadratic hashing (×1): not an answer: A hash-table collision technique, not a graph algorithm.
+- quadratic probing (×1): not an answer: An open-addressing hash probing scheme, not a graph algorithm.
+- quantum computation (×1): not an answer: A general computing paradigm, not a named graph algorithm.
+- random access machine (×1): not an answer: A computational model, not a graph algorithm.
+- random number generator (×1): not an answer: A general randomness utility, not a graph algorithm.
+- random_reference (×1): not an answer: Not a recognised named graph algorithm.
+- random_tournament (×1): not an answer: A random graph model, not an algorithm that computes a graph property.
+- randomized algorithm (×1): not an answer: A broad class of algorithms, not a specific named graph algorithm.
+- randomized complexity (×1): not an answer: A complexity-theory measure, not a graph algorithm.
+- randomized rounding (×1): not an answer: A general approximation technique applied to linear programs, not a specific graph algorithm.
+- randomized search tree (×1): not an answer: A randomized data structure, not a graph algorithm.
+- rectangular matrix (×1): not an answer: A matrix shape, not an algorithm.
+- rectilinear Steiner tree (×1): not an answer: A geometric problem whose input is a point set, not a graph, and it names a problem rather than an algorithm.
+- rectilinear distance (×1): not an answer: A distance metric, not an algorithm.
+- recurrence equations (×1): not an answer: A mathematical concept, not a graph algorithm.
+- recurrence relation (×1): not an answer: A mathematical concept, not a graph algorithm.
+- recursion termination (×1): not an answer: A general programming concept, not a graph algorithm.
+- recursive doubling (×1): not an answer: A parallel prefix technique, not a graph algorithm.
+- recursive language (×1): not an answer: A formal-language class, not a graph algorithm.
+- recursive_simple_cycles (×1): not an answer: Not a recognised named graph algorithm, and the guess is unsure.
+- recursively solvable (×1): not an answer: A computability term, not a graph algorithm.
+- regular decomposition (×1): not an answer: Not a named graph algorithm; the term does not denote a graph procedure.
+- relational structure (×1): not an answer: A general data-modelling concept, not a named graph algorithm.
+- repeated squaring (×1): not an answer: A generic exponentiation technique, not a named graph algorithm.
+- reservoir sampling (×1): not an answer: A streaming sampling algorithm whose input is not a graph.
+- resistance_distance (×1): **to the Inbox** as resistance distance (race): Computes the effective-resistance distance between nodes of a graph (networkx function).
+- rich_club_coefficient (×1): **to the Inbox** as rich-club coefficient (race): A graph metric measuring how well high-degree nodes interconnect (networkx function).
+- right single rotation (×1): not an answer: A tree-rebalancing operation, not a named graph algorithm.
+- right-threaded tree (×1): not an answer: A tree data structure variant, not an algorithm.
+- robinhood hashing (×1): not an answer: A hash table collision scheme with no graph input.
+- search tree property (×1): not an answer: A structural property of search trees, not a named algorithm.
+- secondary clustering (×1): not an answer: A hashing performance phenomenon, not a graph algorithm.
+- select and partition (×1): not an answer: A selection/partitioning technique on arrays, not a graph algorithm.
+- select k th element (×1): not an answer: A selection problem on sequences, not a graph algorithm.
+- selection problem (×1): not an answer: A general problem class on sequences, not a graph algorithm.
+- self-organizing list (×1): not an answer: A list data structure, not a graph algorithm.
+- separate chaining (×1): not an answer: A hash table collision technique, not a graph algorithm.
+- separation theorem (×1): not an answer: A theorem, not a named algorithm.
+- sequential search (×1): not an answer: A linear search over a list, not a graph algorithm.
+- set covering problem (×1): not an answer: A combinatorial optimisation problem not specified as a graph algorithm.
+- set intersection (×1): not an answer: A basic set operation, not a graph algorithm.
+- shadow merge insert (×1): not an answer: Not a recognised named algorithm.
+- shortest spanning tree (×1): not an answer: Not a standard name; the usual term is minimum spanning tree, so it is unsure.
+- shortest_simple_paths (×1): **to the Inbox** as shortest simple paths (race): Enumerates shortest loopless paths in a graph, based on Yen's algorithm (networkx function).
+- simple uniform hashing (×1): not an answer: A hashing assumption, not a graph algorithm.
+- simrank_similarity (×1): **to the Inbox** as SimRank (race): Jeh and Widom's graph-based node similarity algorithm (networkx function).
+- simulation theorem (×1): not an answer: Not a graph algorithm; it is a theorem from formal methods.
+- singly linked list (×1): not an answer: A data structure, not a graph algorithm.
+- singularity analysis (×1): not an answer: A complex-analysis technique, not a graph algorithm.
+- snap_aggregation (×1): not an answer: Unclear as a named graph algorithm; not confidently recognized.
+- sorted-string table (×1): not an answer: A storage file format, not a graph algorithm.
+- sorting algorithm (×1): not an answer: A generic class of algorithms over sequences, not a named graph algorithm.
+- space ordering method (×1): not an answer: Not a recognized named graph algorithm.
+- spatial access method (×1): not an answer: A database indexing category, not a graph algorithm.
+- square_clustering (×1): **to the Inbox** as square clustering (race): A named graph measure (4-cycle clustering coefficient) computed from a graph, exposed as nx.square_clustering in NetworkX.
+- star-shaped polygon (×1): not an answer: A computational geometry concept, not a graph algorithm.
+- state transition (×1): not an answer: A general concept from state machines, not a named graph algorithm.
+- static Huffman coding (×1): not an answer: A compression method whose input is symbol frequencies, not a graph.
+- straight-line drawing (×1): not an answer: A graph drawing style, not a named algorithm.
+- strategy_largest_first (×1): the model's name 'Welsh–Powell algorithm' is already in the bank: Largest-first greedy vertex ordering for graph coloring (Welsh–Powell), a NetworkX strategy; takes a graph and produces a coloring.
+- strategy_smallest_last (×1): **to the Inbox** as Matula–Beck smallest-last coloring (heisenbug): Smallest-last greedy vertex ordering for graph coloring (Matula–Beck), a NetworkX strategy; takes a graph and produces a coloring.
+- strictly decreasing (×1): not an answer: A property of sequences, not a graph algorithm.
+- strictly increasing (×1): not an answer: A property of sequences, not a graph algorithm.
+- string editing problem (×1): not an answer: A string-distance problem, not a graph algorithm.
+- string searching (×1): not an answer: A string-matching task, not a graph algorithm.
+- strongly NP-hard (×1): not an answer: A complexity classification, not an algorithm.
+- subgraph isomorphism (×1): not an answer: Names a decision problem rather than a specific named algorithm, and its output is an embedding, not a listed property, path, tree, flow or matching.
+- suffix automaton (×1): not an answer: A string indexing structure, not a graph algorithm.
+- superimposed code (×1): not an answer: A coding scheme, not a graph algorithm.
+- symmetric binary B-tree (×1): not an answer: A data structure, not a graph algorithm.
+- symmetric traversal (×1): not an answer: Not a recognized named graph algorithm; too vague to confirm.
+- symmetric_difference (×1): not an answer: A set operation, not a graph algorithm.
+- symmetrical traversal (×1): not an answer: Not a recognised named graph algorithm.
+- symmetry breaking (×1): not an answer: A constraint-solving technique, not a graph algorithm.
+- tabulation hashing (×1): not an answer: A hashing scheme, not a graph algorithm.
+- ternary search tree (×1): not an answer: A data structure, not a graph algorithm.
+- threaded binary tree (×1): not an answer: A data structure, not a graph algorithm.
+- three-way merge sort (×1): not an answer: A sorting variant, not a graph algorithm.
+- time/space complexity (×1): not an answer: A measure of cost, not an algorithm.
+- top-down radix sort (×1): not an answer: A sorting method, not a graph algorithm.
+- top-down tree automaton (×1): not an answer: A formal-language automaton, not a graph algorithm.
+- topological order (×1): the model's name 'Topological sort' is already in the bank: Topological sorting takes a DAG and computes a vertex ordering; the guess names the output, not the algorithm.
+- topological_generations (×1): **to the Inbox** as Topological generations (race): A real networkx function that layers a DAG into topological generations.
+- tournament_matrix (×1): not an answer: Produces a matrix representation rather than computing a graph property, path, tree, flow or matching.
+- transition function (×1): not an answer: An automaton concept, not a graph algorithm.
+- transitive closure (×1): already added to the Inbox earlier in this run: Computes reachability between all vertex pairs, as in Warshall's or Floyd-Warshall's algorithm.
+- transitive reduction (×1): already added to the Inbox earlier in this run: Computes the minimal graph preserving reachability (Aho, Garey and Ullman).
+- transitive_closure (×1): already added to the Inbox earlier in this run: A real networkx function computing reachability for a directed graph.
+- transitive_closure_dag (×1): **to the Inbox** as Transitive closure DAG (race): A real networkx function computing transitive closure for a DAG.
+- transitive_reduction (×1): already added to the Inbox earlier in this run: A real networkx function computing the minimal graph with the same reachability.
+- traveling salesman (×1): the model's name 'Traveling salesman problem' is **in the Inbox only: still rejected in play**: A famous graph problem whose algorithms compute a shortest tour, a path or cycle.
+- tree contraction (×1): not an answer: A parallel technique rather than a clearly named graph algorithm with a graph-property output.
+- tree editing problem (×1): not an answer: Computes an edit distance value between trees, not a graph property, path, tree, flow or matching.
+- tree_broadcast_center (×1): **to the Inbox** as Tree broadcast center (heisenbug): A real networkx function computing the broadcast center of a tree.
+- tree_broadcast_time (×1): **to the Inbox** as Tree broadcast time (heisenbug): A real networkx function computing the broadcast time of a tree.
+- triangle inequality (×1): not an answer: A metric property, not a graph algorithm.
+- triconnected graph (×1): not an answer: A graph property, not a named algorithm; the related triconnected components algorithm isn't what was typed.
+- trinary function (×1): not an answer: Not a graph algorithm; it's a generic function type.
+- tutte_polynomial (×1): not an answer: The Tutte polynomial is a graph invariant, not a named algorithm, so it doesn't fit the prompt.
+- two-level grid file (×1): not an answer: A spatial data structure, not a graph algorithm.
+- two-terminal dag (×1): not an answer: A graph type, not an algorithm.
+- two-way linked list (×1): not an answer: A data structure, not a graph algorithm.
+- two-way merge sort (×1): not an answer: A sorting algorithm whose input is not a graph.
+- uncomputable function (×1): not an answer: A computability concept, not a graph algorithm.
+- uncomputable problem (×1): not an answer: A computability concept, not a graph algorithm.
+- undecidable language (×1): not an answer: A computability concept, not a graph algorithm.
+- undecidable problem (×1): not an answer: A computability concept, not a graph algorithm.
+- undirected graph (×1): not an answer: A graph type, not an algorithm.
+- uniform circuit family (×1): not an answer: A complexity-theory concept, not a graph algorithm.
+- union of automata (×1): not an answer: An automata-theory operation, not a graph algorithm.
+- universal B-tree (×1): not an answer: Not a real named data structure; it's not a graph algorithm either.
+- universal Turing machine (×1): not an answer: A theoretical computing model, not a graph algorithm.
+- universal hashing (×1): not an answer: A hashing technique whose input is not a graph.
+- unsolvable problem (×1): not an answer: A general term, not a named graph algorithm.
+- upper triangular matrix (×1): not an answer: A matrix form, not an algorithm.
+- vAttention (×1): not an answer: A GPU attention mechanism for LLM inference, not a graph algorithm.
+- van Emde-Boas priority queue (×1): not an answer: A priority-queue data structure, not a graph algorithm.
+- vehicle routing problem (×1): not an answer: An optimization problem rather than a named algorithm that computes a graph property, path, tree, flow or matching.
+- vertex connectivity (×1): not an answer: A graph property, not a named algorithm, as typed.
+- vertex covering problem (×1): not an answer: A combinatorial problem whose output is a vertex set, not a named algorithm in the accepted categories.
+- vertical visibility map (×1): not an answer: A geometric or visualization concept, not a graph algorithm.
+- von Neumann's coin flip algorithm (×1): not an answer: It is a randomness-extraction technique for unbiased coin flips, not an algorithm on graph input.
+- weight-balanced tree (×1): not an answer: It is a balanced binary search tree data structure, not an algorithm whose input is a graph.
+- weighted digraph (×1): not an answer: It is a graph data structure (a weighted directed graph), not an algorithm.
+- within_inter_cluster (×1): not an answer: It reads as an identifier or metric name, not a recognised named graph algorithm.
+- work-depth model (×1): not an answer: It is a cost model for parallel computation, not a graph algorithm.
+- zero-based array (×1): not an answer: It is an indexing convention for arrays, not an algorithm.

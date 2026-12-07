@@ -361,3 +361,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:07 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (15): gets, free_sized, signal, setjmp, longjmp, va_start, va_arg, va_end, va_copy, wcslen, wcscpy, towupper, fgetwc, atomic_load, csqrt.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/c-stdlib-function.md: 1.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).

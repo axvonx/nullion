@@ -1,0 +1,33 @@
+{
+ "CLA/cla-completed-template": [
+  {
+   "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+   "text": "CLA/cla-completed-template",
+   "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "DELEG": [
+  {
+   "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+   "text": "deleg",
+   "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "EXTERR": [
+  {
+   "source": "https://www.iana.org/assignments/dns-parameters/dns-parameters.xhtml",
+   "text": "exterr",
+   "via": "authority-finds.py (dns-record-type.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NXNAME": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

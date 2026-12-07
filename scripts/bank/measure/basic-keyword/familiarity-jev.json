@@ -1,0 +1,394 @@
+{
+ "GOTO": {
+  "score": 5.57,
+  "confidence": 0.6
+ },
+ "DATA": {
+  "score": 3.55,
+  "confidence": 0.14
+ },
+ "NEW": {
+  "score": 3.06,
+  "confidence": 0.29
+ },
+ "PRINT": {
+  "score": 5.05,
+  "confidence": 0.52
+ },
+ "FOR": {
+  "score": 5.63,
+  "confidence": 0.64
+ },
+ "LET": {
+  "score": 3.54,
+  "confidence": 0.15
+ },
+ "IF": {
+  "score": 5.86,
+  "confidence": 0.64
+ },
+ "THEN": {
+  "score": 4.12,
+  "confidence": 0.34
+ },
+ "DO": {
+  "score": 3.73,
+  "confidence": 0.19
+ },
+ "LOOP": {
+  "score": 2.49,
+  "confidence": 0.14
+ },
+ "INPUT": {
+  "score": 4.46,
+  "confidence": 0.44
+ },
+ "READ": {
+  "score": 2.91,
+  "confidence": 0.37
+ },
+ "CALL": {
+  "score": 3.49,
+  "confidence": 0.15
+ },
+ "GET": {
+  "score": 2.22,
+  "confidence": 0.31
+ },
+ "SOUND": {
+  "score": 2.38,
+  "confidence": 0.55
+ },
+ "PLAY": {
+  "score": 1.77,
+  "confidence": 0.51
+ },
+ "REM": {
+  "score": 3.67,
+  "confidence": 0.24
+ },
+ "NEXT": {
+  "score": 3.61,
+  "confidence": 0.12
+ },
+ "END": {
+  "score": 4.32,
+  "confidence": 0.38
+ },
+ "AND": {
+  "score": 4.51,
+  "confidence": 0.4
+ },
+ "OR": {
+  "score": 4.61,
+  "confidence": 0.39
+ },
+ "NOT": {
+  "score": 3.98,
+  "confidence": 0.25
+ },
+ "TO": {
+  "score": 3.01,
+  "confidence": 0.29
+ },
+ "RUN": {
+  "score": 4.35,
+  "confidence": 0.34
+ },
+ "LIST": {
+  "score": 3.27,
+  "confidence": 0.28
+ },
+ "LOAD": {
+  "score": 3.52,
+  "confidence": 0.17
+ },
+ "SAVE": {
+  "score": 3.01,
+  "confidence": 0.25
+ },
+ "LEN": {
+  "score": 2.92,
+  "confidence": 0.39
+ },
+ "INT": {
+  "score": 3.19,
+  "confidence": 0.3
+ },
+ "LEFT$": {
+  "score": 2.15,
+  "confidence": 0.57
+ },
+ "ELSE": {
+  "score": 4.77,
+  "confidence": 0.46
+ },
+ "RESTORE": {
+  "score": 2.21,
+  "confidence": 0.55
+ },
+ "CHR$": {
+  "score": 1.97,
+  "confidence": 0.48
+ },
+ "STR$": {
+  "score": 1.77,
+  "confidence": 0.54
+ },
+ "VAL": {
+  "score": 2.03,
+  "confidence": 0.58
+ },
+ "ASC": {
+  "score": 1.95,
+  "confidence": 0.49
+ },
+ "INSTR": {
+  "score": 2.18,
+  "confidence": 0.6
+ },
+ "PEEK": {
+  "score": 2.23,
+  "confidence": 0.6
+ },
+ "WAIT": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ "HOME": {
+  "score": 2.23,
+  "confidence": 0.33
+ },
+ "FLASH": {
+  "score": 1.32,
+  "confidence": 0.32
+ },
+ "LPRINT": {
+  "score": 1.56,
+  "confidence": 0.64
+ },
+ "STOP": {
+  "score": 2.75,
+  "confidence": 0.39
+ },
+ "RESUME": {
+  "score": 2.49,
+  "confidence": 0.47
+ },
+ "RENUMBER": {
+  "score": 1.66,
+  "confidence": 0.55
+ },
+ "CIRCLE": {
+  "score": 2.49,
+  "confidence": 0.53
+ },
+ "DRAW": {
+  "score": 2.31,
+  "confidence": 0.52
+ },
+ "BOX": {
+  "score": 1.3,
+  "confidence": 0.55
+ },
+ "DIRECTORY": {
+  "score": 2.21,
+  "confidence": 0.31
+ },
+ "SCRATCH": {
+  "score": 2.15,
+  "confidence": 0.23
+ },
+ "UNTIL": {
+  "score": 2.63,
+  "confidence": 0.4
+ },
+ "WHILE": {
+  "score": 4.94,
+  "confidence": 0.4
+ },
+ "EXIT": {
+  "score": 2.69,
+  "confidence": 0.36
+ },
+ "INKEY$": {
+  "score": 1.87,
+  "confidence": 0.5
+ },
+ "TRACE": {
+  "score": 2.09,
+  "confidence": 0.54
+ },
+ "HTAB": {
+  "score": 1.42,
+  "confidence": 0.66
+ },
+ "VTAB": {
+  "score": 1.92,
+  "confidence": 0.52
+ },
+ "TAB": {
+  "score": 2.93,
+  "confidence": 0.38
+ },
+ "NORMAL": {
+  "score": 1.3,
+  "confidence": 0.34
+ },
+ "INVERSE": {
+  "score": 1.4,
+  "confidence": 0.57
+ },
+ "DEL": {
+  "score": 2.19,
+  "confidence": 0.33
+ },
+ "CONT": {
+  "score": 2.18,
+  "confidence": 0.54
+ },
+ "WINDOW": {
+  "score": 1.81,
+  "confidence": 0.52
+ },
+ "VOL": {
+  "score": 1.3,
+  "confidence": 0.64
+ },
+ "COLOR": {
+  "score": 3.2,
+  "confidence": 0.31
+ },
+ "PAINT": {
+  "score": 1.85,
+  "confidence": 0.5
+ },
+ "SCALE": {
+  "score": 1.08,
+  "confidence": 0.45
+ },
+ "HEADER": {
+  "score": 1.05,
+  "confidence": 0.44
+ },
+ "JOY": {
+  "score": 0.91,
+  "confidence": 0.52
+ },
+ "XOR": {
+  "score": 2.99,
+  "confidence": 0.32
+ },
+ "USING": {
+  "score": 2.48,
+  "confidence": 0.43
+ },
+ "STRING$": {
+  "score": 1.92,
+  "confidence": 0.45
+ },
+ "SCREEN": {
+  "score": 2.19,
+  "confidence": 0.55
+ },
+ "FUNCTION": {
+  "score": 4.44,
+  "confidence": 0.4
+ },
+ "POP": {
+  "score": 1.29,
+  "confidence": 0.37
+ },
+ "ONERR": {
+  "score": 1.38,
+  "confidence": 0.59
+ },
+ "NOTRACE": {
+  "score": 0.57,
+  "confidence": 0.74
+ },
+ "HIMEM": {
+  "score": 1.15,
+  "confidence": 0.6
+ },
+ "LOMEM": {
+  "score": 0.73,
+  "confidence": 0.64
+ },
+ "PDL": {
+  "score": 0.71,
+  "confidence": 0.68
+ },
+ "SCRN": {
+  "score": 0.94,
+  "confidence": 0.66
+ },
+ "SPC": {
+  "score": 2.06,
+  "confidence": 0.57
+ },
+ "STORE": {
+  "score": 1.51,
+  "confidence": 0.5
+ },
+ "RECALL": {
+  "score": 1.18,
+  "confidence": 0.55
+ },
+ "TRON": {
+  "score": 1.66,
+  "confidence": 0.16
+ },
+ "TROFF": {
+  "score": 0.38,
+  "confidence": 0.83
+ },
+ "MONITOR": {
+  "score": 1.47,
+  "confidence": 0.5
+ },
+ "RREG": {
+  "score": 0.5,
+  "confidence": 0.74
+ },
+ "TEMPO": {
+  "score": 1.49,
+  "confidence": 0.26
+ },
+ "FILTER": {
+  "score": 0.94,
+  "confidence": 0.54
+ },
+ "SSHAPE": {
+  "score": 1.05,
+  "confidence": 0.48
+ },
+ "GSHAPE": {
+  "score": 1.07,
+  "confidence": 0.44
+ },
+ "DSAVE": {
+  "score": 1.24,
+  "confidence": 0.66
+ },
+ "DLOAD": {
+  "score": 1.27,
+  "confidence": 0.64
+ },
+ "COLLECT": {
+  "score": 1.17,
+  "confidence": 0.43
+ },
+ "DVERIFY": {
+  "score": 0.45,
+  "confidence": 0.79
+ },
+ "BACKUP": {
+  "score": 1.58,
+  "confidence": 0.51
+ },
+ "DELETE": {
+  "score": 3.19,
+  "confidence": 0.24
+ }
+}

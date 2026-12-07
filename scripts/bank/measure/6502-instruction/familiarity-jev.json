@@ -1,0 +1,330 @@
+{
+ "INX": {
+  "score": 2.5,
+  "confidence": 0.51
+ },
+ "JMP": {
+  "score": 3.53,
+  "confidence": 0.42
+ },
+ "LDA": {
+  "score": 3.23,
+  "confidence": 0.46
+ },
+ "LDX": {
+  "score": 2.71,
+  "confidence": 0.52
+ },
+ "LDY": {
+  "score": 2.56,
+  "confidence": 0.51
+ },
+ "NOP": {
+  "score": 2.95,
+  "confidence": 0.36
+ },
+ "STA": {
+  "score": 2.95,
+  "confidence": 0.39
+ },
+ "STX": {
+  "score": 1.65,
+  "confidence": 0.58
+ },
+ "STY": {
+  "score": 1.85,
+  "confidence": 0.62
+ },
+ "DEC": {
+  "score": 2.25,
+  "confidence": 0.55
+ },
+ "DEX": {
+  "score": 2.16,
+  "confidence": 0.57
+ },
+ "DEY": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "INC": {
+  "score": 2.67,
+  "confidence": 0.46
+ },
+ "INY": {
+  "score": 1.76,
+  "confidence": 0.5
+ },
+ "ADC": {
+  "score": 3.14,
+  "confidence": 0.53
+ },
+ "BCC": {
+  "score": 1.93,
+  "confidence": 0.6
+ },
+ "BCS": {
+  "score": 1.69,
+  "confidence": 0.59
+ },
+ "BEQ": {
+  "score": 3.03,
+  "confidence": 0.49
+ },
+ "BMI": {
+  "score": 1.46,
+  "confidence": 0.59
+ },
+ "BNE": {
+  "score": 2.75,
+  "confidence": 0.46
+ },
+ "BPL": {
+  "score": 2.06,
+  "confidence": 0.57
+ },
+ "BVC": {
+  "score": 1.25,
+  "confidence": 0.67
+ },
+ "BVS": {
+  "score": 1.05,
+  "confidence": 0.72
+ },
+ "CLC": {
+  "score": 2.51,
+  "confidence": 0.52
+ },
+ "CMP": {
+  "score": 2.98,
+  "confidence": 0.57
+ },
+ "CPX": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "CPY": {
+  "score": 1.54,
+  "confidence": 0.62
+ },
+ "JSR": {
+  "score": 2.44,
+  "confidence": 0.52
+ },
+ "PHP": {
+  "score": 1.41,
+  "confidence": 0.6
+ },
+ "PLA": {
+  "score": 2.17,
+  "confidence": 0.57
+ },
+ "PLP": {
+  "score": 1.65,
+  "confidence": 0.56
+ },
+ "RTS": {
+  "score": 2.9,
+  "confidence": 0.43
+ },
+ "SBC": {
+  "score": 2.7,
+  "confidence": 0.48
+ },
+ "SEC": {
+  "score": 2.04,
+  "confidence": 0.6
+ },
+ "TSX": {
+  "score": 1.57,
+  "confidence": 0.6
+ },
+ "BRK": {
+  "score": 2.4,
+  "confidence": 0.52
+ },
+ "EOR": {
+  "score": 2.63,
+  "confidence": 0.49
+ },
+ "LSR": {
+  "score": 2.37,
+  "confidence": 0.57
+ },
+ "PHA": {
+  "score": 2.45,
+  "confidence": 0.52
+ },
+ "ROL": {
+  "score": 2.02,
+  "confidence": 0.6
+ },
+ "ROR": {
+  "score": 1.89,
+  "confidence": 0.6
+ },
+ "TXS": {
+  "score": 1.27,
+  "confidence": 0.68
+ },
+ "AND": {
+  "score": 3.73,
+  "confidence": 0.38
+ },
+ "ASL": {
+  "score": 1.79,
+  "confidence": 0.51
+ },
+ "ORA": {
+  "score": 2.52,
+  "confidence": 0.53
+ },
+ "TAX": {
+  "score": 2.23,
+  "confidence": 0.54
+ },
+ "TAY": {
+  "score": 1.73,
+  "confidence": 0.56
+ },
+ "TXA": {
+  "score": 1.81,
+  "confidence": 0.51
+ },
+ "TYA": {
+  "score": 1.32,
+  "confidence": 0.64
+ },
+ "BIT": {
+  "score": 1.84,
+  "confidence": 0.52
+ },
+ "CLD": {
+  "score": 1.98,
+  "confidence": 0.6
+ },
+ "CLI": {
+  "score": 1.51,
+  "confidence": 0.62
+ },
+ "CLV": {
+  "score": 0.93,
+  "confidence": 0.7
+ },
+ "RTI": {
+  "score": 2.0,
+  "confidence": 0.61
+ },
+ "SED": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "SEI": {
+  "score": 1.57,
+  "confidence": 0.62
+ },
+ "BRA": {
+  "score": 1.41,
+  "confidence": 0.58
+ },
+ "TRB": {
+  "score": 0.86,
+  "confidence": 0.73
+ },
+ "TSB": {
+  "score": 0.89,
+  "confidence": 0.74
+ },
+ "WAI": {
+  "score": 0.88,
+  "confidence": 0.57
+ },
+ "ALR": {
+  "score": 0.46,
+  "confidence": 0.79
+ },
+ "ANC": {
+  "score": 0.38,
+  "confidence": 0.82
+ },
+ "SAX": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "DCP": {
+  "score": 0.7,
+  "confidence": 0.66
+ },
+ "ISC": {
+  "score": 0.41,
+  "confidence": 0.82
+ },
+ "SLO": {
+  "score": 0.38,
+  "confidence": 0.8
+ },
+ "RLA": {
+  "score": 0.49,
+  "confidence": 0.76
+ },
+ "SRE": {
+  "score": 0.66,
+  "confidence": 0.65
+ },
+ "RRA": {
+  "score": 0.75,
+  "confidence": 0.64
+ },
+ "XAA": {
+  "score": 0.31,
+  "confidence": 0.84
+ },
+ "SHA": {
+  "score": 0.32,
+  "confidence": 0.84
+ },
+ "SHX": {
+  "score": 0.37,
+  "confidence": 0.83
+ },
+ "SHY": {
+  "score": 0.32,
+  "confidence": 0.85
+ },
+ "TAS": {
+  "score": 0.52,
+  "confidence": 0.76
+ },
+ "LAS": {
+  "score": 0.62,
+  "confidence": 0.7
+ },
+ "LAX": {
+  "score": 0.92,
+  "confidence": 0.67
+ },
+ "STZ": {
+  "score": 0.86,
+  "confidence": 0.68
+ },
+ "STP": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "PHX": {
+  "score": 1.27,
+  "confidence": 0.62
+ },
+ "PHY": {
+  "score": 1.16,
+  "confidence": 0.6
+ },
+ "PLX": {
+  "score": 0.73,
+  "confidence": 0.65
+ },
+ "PLY": {
+  "score": 2.12,
+  "confidence": 0.29
+ }
+}

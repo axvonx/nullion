@@ -1,0 +1,562 @@
+{
+ "print": {
+  "score": 6.61,
+  "confidence": 0.83
+ },
+ "len": {
+  "score": 6.42,
+  "confidence": 0.72
+ },
+ "int": {
+  "score": 5.9,
+  "confidence": 0.68
+ },
+ "float": {
+  "score": 5.34,
+  "confidence": 0.55
+ },
+ "bool": {
+  "score": 5.01,
+  "confidence": 0.52
+ },
+ "max": {
+  "score": 5.36,
+  "confidence": 0.57
+ },
+ "min": {
+  "score": 5.4,
+  "confidence": 0.54
+ },
+ "sum": {
+  "score": 5.74,
+  "confidence": 0.68
+ },
+ "abs": {
+  "score": 5.31,
+  "confidence": 0.53
+ },
+ "type": {
+  "score": 5.6,
+  "confidence": 0.62
+ },
+ "zip": {
+  "score": 4.67,
+  "confidence": 0.6
+ },
+ "True": {
+  "score": 3.6,
+  "confidence": 0.0
+ },
+ "False": {
+  "score": 4.17,
+  "confidence": 0.0
+ },
+ "set": {
+  "score": 5.08,
+  "confidence": 0.58
+ },
+ "range": {
+  "score": 5.9,
+  "confidence": 0.74
+ },
+ "list": {
+  "score": 5.88,
+  "confidence": 0.7
+ },
+ "input": {
+  "score": 6.04,
+  "confidence": 0.73
+ },
+ "None": {
+  "score": 4.14,
+  "confidence": 0.24
+ },
+ "str": {
+  "score": 5.52,
+  "confidence": 0.6
+ },
+ "dict": {
+  "score": 5.65,
+  "confidence": 0.68
+ },
+ "tuple": {
+  "score": 4.88,
+  "confidence": 0.52
+ },
+ "object": {
+  "score": 4.7,
+  "confidence": 0.39
+ },
+ "super": {
+  "score": 3.89,
+  "confidence": 0.3
+ },
+ "property": {
+  "score": 3.57,
+  "confidence": 0.17
+ },
+ "isinstance": {
+  "score": 4.88,
+  "confidence": 0.52
+ },
+ "map": {
+  "score": 5.04,
+  "confidence": 0.66
+ },
+ "repr": {
+  "score": 3.87,
+  "confidence": 0.32
+ },
+ "iter": {
+  "score": 2.51,
+  "confidence": 0.47
+ },
+ "complex": {
+  "score": 3.05,
+  "confidence": 0.34
+ },
+ "getattr": {
+  "score": 3.75,
+  "confidence": 0.28
+ },
+ "hasattr": {
+  "score": 3.78,
+  "confidence": 0.26
+ },
+ "format": {
+  "score": 4.05,
+  "confidence": 0.26
+ },
+ "open": {
+  "score": 5.79,
+  "confidence": 0.68
+ },
+ "locals": {
+  "score": 3.15,
+  "confidence": 0.31
+ },
+ "compile": {
+  "score": 2.76,
+  "confidence": 0.4
+ },
+ "divmod": {
+  "score": 2.59,
+  "confidence": 0.55
+ },
+ "pow": {
+  "score": 3.89,
+  "confidence": 0.28
+ },
+ "hex": {
+  "score": 3.41,
+  "confidence": 0.48
+ },
+ "oct": {
+  "score": 2.42,
+  "confidence": 0.53
+ },
+ "ord": {
+  "score": 3.81,
+  "confidence": 0.26
+ },
+ "chr": {
+  "score": 3.94,
+  "confidence": 0.31
+ },
+ "ascii": {
+  "score": 3.0,
+  "confidence": 0.32
+ },
+ "callable": {
+  "score": 2.23,
+  "confidence": 0.56
+ },
+ "dir": {
+  "score": 4.5,
+  "confidence": 0.49
+ },
+ "id": {
+  "score": 3.43,
+  "confidence": 0.21
+ },
+ "hash": {
+  "score": 3.69,
+  "confidence": 0.1
+ },
+ "delattr": {
+  "score": 1.74,
+  "confidence": 0.6
+ },
+ "setattr": {
+  "score": 3.09,
+  "confidence": 0.51
+ },
+ "issubclass": {
+  "score": 2.73,
+  "confidence": 0.5
+ },
+ "ValueError": {
+  "score": 4.15,
+  "confidence": 0.39
+ },
+ "TypeError": {
+  "score": 4.48,
+  "confidence": 0.43
+ },
+ "IndexError": {
+  "score": 4.18,
+  "confidence": 0.34
+ },
+ "AttributeError": {
+  "score": 3.78,
+  "confidence": 0.2
+ },
+ "NameError": {
+  "score": 3.79,
+  "confidence": 0.23
+ },
+ "ZeroDivisionError": {
+  "score": 3.69,
+  "confidence": 0.2
+ },
+ "NotImplementedError": {
+  "score": 2.45,
+  "confidence": 0.48
+ },
+ "AssertionError": {
+  "score": 3.06,
+  "confidence": 0.29
+ },
+ "RuntimeError": {
+  "score": 3.12,
+  "confidence": 0.33
+ },
+ "SyntaxError": {
+  "score": 3.91,
+  "confidence": 0.24
+ },
+ "ImportError": {
+  "score": 3.13,
+  "confidence": 0.29
+ },
+ "ModuleNotFoundError": {
+  "score": 2.62,
+  "confidence": 0.15
+ },
+ "OSError": {
+  "score": 2.76,
+  "confidence": 0.38
+ },
+ "MemoryError": {
+  "score": 3.4,
+  "confidence": 0.2
+ },
+ "KeyboardInterrupt": {
+  "score": 3.06,
+  "confidence": 0.33
+ },
+ "UserWarning": {
+  "score": 2.08,
+  "confidence": 0.57
+ },
+ "DeprecationWarning": {
+  "score": 2.36,
+  "confidence": 0.53
+ },
+ "all": {
+  "score": 3.55,
+  "confidence": 0.15
+ },
+ "bytes": {
+  "score": 4.41,
+  "confidence": 0.51
+ },
+ "sorted": {
+  "score": 5.31,
+  "confidence": 0.6
+ },
+ "filter": {
+  "score": 4.72,
+  "confidence": 0.6
+ },
+ "round": {
+  "score": 5.6,
+  "confidence": 0.65
+ },
+ "next": {
+  "score": 4.08,
+  "confidence": 0.4
+ },
+ "memoryview": {
+  "score": 1.39,
+  "confidence": 0.7
+ },
+ "enumerate": {
+  "score": 4.88,
+  "confidence": 0.64
+ },
+ "slice": {
+  "score": 2.0,
+  "confidence": 0.38
+ },
+ "staticmethod": {
+  "score": 2.56,
+  "confidence": 0.42
+ },
+ "classmethod": {
+  "score": 3.03,
+  "confidence": 0.3
+ },
+ "vars": {
+  "score": 3.55,
+  "confidence": 0.21
+ },
+ "globals": {
+  "score": 3.85,
+  "confidence": 0.26
+ },
+ "exec": {
+  "score": 3.53,
+  "confidence": 0.18
+ },
+ "eval": {
+  "score": 4.55,
+  "confidence": 0.5
+ },
+ "bin": {
+  "score": 3.23,
+  "confidence": 0.26
+ },
+ "bytearray": {
+  "score": 2.68,
+  "confidence": 0.54
+ },
+ "KeyError": {
+  "score": 3.76,
+  "confidence": 0.16
+ },
+ "StopIteration": {
+  "score": 1.62,
+  "confidence": 0.6
+ },
+ "BaseException": {
+  "score": 1.6,
+  "confidence": 0.54
+ },
+ "Exception": {
+  "score": 4.49,
+  "confidence": 0.43
+ },
+ "FileNotFoundError": {
+  "score": 3.42,
+  "confidence": 0.18
+ },
+ "FileExistsError": {
+  "score": 2.18,
+  "confidence": 0.59
+ },
+ "PermissionError": {
+  "score": 2.75,
+  "confidence": 0.48
+ },
+ "ConnectionError": {
+  "score": 2.55,
+  "confidence": 0.48
+ },
+ "TimeoutError": {
+  "score": 2.95,
+  "confidence": 0.38
+ },
+ "UnicodeDecodeError": {
+  "score": 2.51,
+  "confidence": 0.47
+ },
+ "UnicodeEncodeError": {
+  "score": 2.2,
+  "confidence": 0.37
+ },
+ "UnicodeError": {
+  "score": 1.91,
+  "confidence": 0.51
+ },
+ "RecursionError": {
+  "score": 2.69,
+  "confidence": 0.4
+ },
+ "GeneratorExit": {
+  "score": 0.81,
+  "confidence": 0.7
+ },
+ "SystemExit": {
+  "score": 2.01,
+  "confidence": 0.46
+ },
+ "LookupError": {
+  "score": 1.75,
+  "confidence": 0.55
+ },
+ "ArithmeticError": {
+  "score": 2.43,
+  "confidence": 0.51
+ },
+ "Warning": {
+  "score": 3.13,
+  "confidence": 0.27
+ },
+ "RuntimeWarning": {
+  "score": 1.76,
+  "confidence": 0.55
+ },
+ "PendingDeprecationWarning": {
+  "score": 1.46,
+  "confidence": 0.66
+ },
+ "StopAsyncIteration": {
+  "score": 0.58,
+  "confidence": 0.72
+ },
+ "UnboundLocalError": {
+  "score": 1.8,
+  "confidence": 0.53
+ },
+ "ReferenceError": {
+  "score": 2.99,
+  "confidence": 0.32
+ },
+ "BufferError": {
+  "score": 1.04,
+  "confidence": 0.74
+ },
+ "reversed": {
+  "score": 3.59,
+  "confidence": 0.15
+ },
+ "FutureWarning": {
+  "score": 1.92,
+  "confidence": 0.5
+ },
+ "ConnectionResetError": {
+  "score": 2.08,
+  "confidence": 0.41
+ },
+ "ConnectionRefusedError": {
+  "score": 2.29,
+  "confidence": 0.34
+ },
+ "BrokenPipeError": {
+  "score": 1.94,
+  "confidence": 0.52
+ },
+ "IsADirectoryError": {
+  "score": 1.91,
+  "confidence": 0.36
+ },
+ "NotADirectoryError": {
+  "score": 1.11,
+  "confidence": 0.64
+ },
+ "IndentationError": {
+  "score": 2.81,
+  "confidence": 0.3
+ },
+ "EOFError": {
+  "score": 2.53,
+  "confidence": 0.48
+ },
+ "OverflowError": {
+  "score": 2.27,
+  "confidence": 0.53
+ },
+ "aiter": {
+  "score": 1.82,
+  "confidence": 0.54
+ },
+ "breakpoint": {
+  "score": 3.05,
+  "confidence": 0.37
+ },
+ "NotImplemented": {
+  "score": 1.73,
+  "confidence": 0.54
+ },
+ "ExceptionGroup": {
+  "score": 1.3,
+  "confidence": 0.7
+ },
+ "ResourceWarning": {
+  "score": 1.36,
+  "confidence": 0.71
+ },
+ "TabError": {
+  "score": 1.33,
+  "confidence": 0.68
+ },
+ "Ellipsis": {
+  "score": 1.44,
+  "confidence": 0.64
+ },
+ "frozenset": {
+  "score": 2.81,
+  "confidence": 0.5
+ },
+ "BaseExceptionGroup": {
+  "score": 0.66,
+  "confidence": 0.68
+ },
+ "EncodingWarning": {
+  "score": 0.77,
+  "confidence": 0.7
+ },
+ "PythonFinalizationError": {
+  "score": 0.32,
+  "confidence": 0.86
+ },
+ "BytesWarning": {
+  "score": 0.65,
+  "confidence": 0.69
+ },
+ "ImportWarning": {
+  "score": 0.76,
+  "confidence": 0.72
+ },
+ "SyntaxWarning": {
+  "score": 1.07,
+  "confidence": 0.72
+ },
+ "UnicodeWarning": {
+  "score": 0.93,
+  "confidence": 0.72
+ },
+ "UnicodeTranslateError": {
+  "score": 1.12,
+  "confidence": 0.69
+ },
+ "ConnectionAbortedError": {
+  "score": 1.64,
+  "confidence": 0.59
+ },
+ "ChildProcessError": {
+  "score": 1.44,
+  "confidence": 0.66
+ },
+ "ProcessLookupError": {
+  "score": 1.12,
+  "confidence": 0.7
+ },
+ "InterruptedError": {
+  "score": 1.63,
+  "confidence": 0.62
+ },
+ "BlockingIOError": {
+  "score": 1.56,
+  "confidence": 0.63
+ },
+ "FloatingPointError": {
+  "score": 1.86,
+  "confidence": 0.52
+ },
+ "SystemError": {
+  "score": 1.91,
+  "confidence": 0.5
+ }
+}

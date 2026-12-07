@@ -1,0 +1,1038 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## microprocessor · Name a microprocessor
+- 1-bit · ×1
+- 12-bit · ×1
+- 128-bit · ×1
+- 14nm · ×1
+- 15-bit · ×1
+- 15h Bulldozer · ×1
+- 16-bit · ×1
+- 16h Jaguar · ×1
+- 2-channel DDR3 · ×1
+- 2.66–3.2 GHz · ×1
+- 2.8–3.6 GHz · ×1
+- 2.8–3.8 GHz · ×1
+- 22nm · ×1
+- 24-bit · ×1
+- 24-pin DIP · ×1
+- 242-pin Slot 1 · ×1
+- 250K Plus · ×1
+- 250KF Plus · ×1
+- 256-bit · ×1
+- 270HX Plus · ×1
+- 270K Plus · ×1
+- 290HX Plus · ×1
+- 3-channel DDR3 · ×1
+- 3.0–3.6 GHz · ×1
+- 32-bit · ×1
+- 370-pin FC-PGA2 · ×1
+- 3D · ×1
+- 3D XPoint · ×1
+- 3Dlabs · ×1
+- 3–4 MB L3 cache · ×1
+- 4-bit · ×1
+- 48-bit · ×1
+- 486SLC · ×1
+- 512-bit · ×1
+- 64-bit · ×1
+- 65C02 · ×1
+- 8-bit · ×1
+- 80386SX · ×1
+- 80C186 · ×1
+- A-series APUs · ×1
+- A8-7670K · ×1
+- ACPI · ×1
+- AES Support · ×1
+- AI accelerator · ×1
+- AL1 · ×1
+- AMD · ×1
+- AMD Fusion · ×1
+- AMD Llano · ×1
+- AMD processors · ×1
+- AMD Élan · ×1
+- APM · ×1
+- APUs · ×1
+- ARM · ×1
+- ARM2 · ×1
+- ASCI Red · ×1
+- ASIC · ×1
+- ASIP · ×1
+- AVR · ×1
+- AVR32 · ×1
+- Accounts & SSO · ×1
+- Acorn · ×1
+- Adder · ×1
+- Address bus · ×1
+- Address decoder · ×1
+- Airmont · ×1
+- Alchemy · ×1
+- Alchemy MIPS32 · ×1
+- Alder Lake · ×1
+- Alder Lake-H · ×1
+- Alder Lake-HX · ×1
+- Alder Lake-N · ×1
+- Alder Lake-P · ×1
+- Alder Lake-S · ×1
+- Alder Lake-U15 · ×1
+- Alder Lake-U9 · ×1
+- All Core · ×1
+- Alpha 21064A · ×1
+- Alpha 21164 · ×1
+- Alpha 21164A · ×1
+- Alpha 21264 · ×1
+- Alpha 21364 · ×1
+- Altair 8800 · ×1
+- Altera · ×1
+- Am286 · ×1
+- Am2900 · ×1
+- Am2900 list · ×1
+- Am386 · ×1
+- Am486 · ×1
+- Am5x86 · ×1
+- Am9080 · ×1
+- Amber Lake · ×1
+- Amber Lake Y · ×1
+- Amiga · ×1
+- Amplify Tablet · ×1
+- Analog · ×1
+- Andrew Grove · ×1
+- Apollo Lake · ×1
+- Apple II · ×1
+- Apple M1 · ×1
+- Apple silicon · ×1
+- Arc · ×1
+- Architecture · ×1
+- Array · ×1
+- Arrow Lake · ×1
+- Arrow Lake-H · ×1
+- Arrow Lake-HX · ×1
+- Arrow Lake-S · ×1
+- Arrow Lake-U · ×1
+- Atari ST · ×1
+- Athlon · ×1
+- Athlon 4-series · ×1
+- Athlon 6-series · ×1
+- Athlon 64 · ×1
+- Athlon 64 FX · ×1
+- Athlon 64 X2 · ×1
+- Athlon II · ×1
+- Athlon MP · ×1
+- Athlon X2 · ×1
+- Athlon XP · ×1
+- Athlon XP-M · ×1
+- Athlon brand · ×1
+- Athlon/K7 · ×1
+- Atom · ×1
+- Atom SoC · ×1
+- Avoton · ×1
+- BBC Micro · ×1
+- BCD oriented · ×1
+- BUS a 400 MHz · ×1
+- Banias · ×1
+- Barcelona · ×1
+- Barrel · ×1
+- Barrel shifter · ×1
+- Base · ×1
+- Base Clock · ×1
+- Base clock · ×1
+- Bay Trail-T · ×1
+- Beckton · ×1
+- Bell Labs · ×1
+- Bellmac-8 · ×1
+- Belt machine · ×1
+- Big Trak · ×1
+- BiiN · ×1
+- Binary decoder · ×1
+- Bipolar · ×1
+- Bit · ×1
+- Bit Bit-serial · ×1
+- Bit-serial · ×1
+- Bob Swan · ×1
+- Bobcat · ×1
+- Bonnell · ×1
+- Boolean · ×1
+- Brian Krzanich · ×1
+- Budapest · ×1
+- Burroughs · ×1
+- Bus · ×1
+- Bus width · ×1
+- Busicom · ×1
+- By application · ×1
+- CDP 1801 · ×1
+- CEOs · ×1
+- CISC · ×1
+- CMOS · ×1
+- CPLD · ×1
+- CPU · ×1
+- CPU cache · ×1
+- CVAX · ×1
+- CVAX 78034 · ×1
+- Cache · ×1
+- Cache CPU cache · ×1
+- Cache hierarchy · ×1
+- Cannon Lake · ×1
+- Capricorn · ×1
+- Carrizo · ×1
+- Cascade Lake · ×1
+- Caspian · ×1
+- Cedar · ×1
+- Cedar Mill · ×1
+- Celeron · ×1
+- Celeron D · ×1
+- Celeron M · ×1
+- Cell · ×1
+- Cell processor · ×1
+- Cell/B.E · ×1
+- Cellular · ×1
+- Cherry Trail · ×1
+- Chip carrier · ×1
+- Chips · ×1
+- Chipsets · ×1
+- Circuitry · ×1
+- Clanton · ×1
+- Classmate PC · ×1
+- Clock · ×1
+- Clock Rate · ×1
+- Clock gating · ×1
+- Clock rate · ×1
+- Clock rates · ×1
+- Clock signal · ×1
+- Coffee Lake · ×1
+- Cognitive · ×1
+- Combinational · ×1
+- Comet Lake · ×1
+- Commodore 64 · ×1
+- Comparison · ×1
+- Components · ×1
+- Conroe · ×1
+- Conroe XE · ×1
+- Control · ×1
+- Control unit · ×1
+- Cooper Lake · ×1
+- Cooperative · ×1
+- Coprocessor · ×1
+- Copy Exactly! · ×1
+- Core · ×1
+- Core 10th gen · ×1
+- Core Duo · ×1
+- Core M-5Ynn · ×1
+- Core Penryn · ×1
+- Core Series 1 · ×1
+- Core Ultra · ×1
+- Core Ultra 3 · ×1
+- Core Ultra 5 · ×1
+- Core Ultra 7 · ×1
+- Core Ultra 9 · ×1
+- Core Ultra X7 · ×1
+- Core Ultra X9 · ×1
+- Core count · ×1
+- Core desktop · ×1
+- Core i3-50nnU · ×1
+- Core i5-5nnnU · ×1
+- Core i7-55nnU · ×1
+- Cores · ×1
+- Cores per die · ×1
+- Cougar Cove · ×1
+- Counter · ×1
+- Craig Barrett · ×1
+- Cypress Cove · ×1
+- Cypress PSoC · ×1
+- Cyrix · ×1
+- DEC · ×1
+- DEC Alpha · ×1
+- DEC J-11 · ×1
+- DEC V-11 · ×1
+- DMA controller · ×1
+- Data · ×1
+- Data Vector · ×1
+- Data buffer · ×1
+- Data bus width · ×1
+- Data cache · ×1
+- Data dependency · ×1
+- Dataflow · ×1
+- Datapath · ×1
+- Datapoint 2200 · ×1
+- Date · ×1
+- Deerfield 1 GHz · ×1
+- Dempsey · ×1
+- Demultiplexer · ×1
+- Deskpro 386 · ×1
+- Dies per module · ×1
+- Digital · ×1
+- Discontinued · ×1
+- Distributed · ×1
+- Dixon · ×1
+- Dothan · ×1
+- Drake · ×1
+- Duron · ×1
+- ECC memory · ×1
+- EDGE · ×1
+- EDGE TRIPS · ×1
+- EPIC · ×1
+- ETRAX CRIS · ×1
+- EUs · ×1
+- Early x86 · ×1
+- Efficeon · ×1
+- Elbrus 2K · ×1
+- Elkhart Lake · ×1
+- Embedded system · ×1
+- Emerald Rapids · ×1
+- Emotion Engine · ×1
+- Endianness · ×1
+- Epyc · ×1
+- Excavator · ×1
+- Execution · ×1
+- Extreme Edition · ×1
+- F-8 · ×1
+- F8 · ×1
+- FIFO · ×1
+- FOCUS · ×1
+- FPGA · ×1
+- FPOA · ×1
+- FPUs · ×1
+- FR · ×1
+- FR-V · ×1
+- Fabric · ×1
+- Fairchild · ×1
+- Falcon 8 · ×1
+- False sharing · ×1
+- Family 0x1F · ×1
+- Family 6 · ×1
+- Family 7 · ×1
+- Foster · ×1
+- Front-side bus · ×1
+- Fujitsu · ×1
+- G-Series · ×1
+- GPGPU · ×1
+- Gekko processor · ×1
+- Gemini Lake · ×1
+- Geode · ×1
+- Glue · ×1
+- Gmicro/200 · ×1
+- Godson/Loongson · ×1
+- Goldmont Plus · ×1
+- Gordon Moore · ×1
+- Granite Rapids · ×1
+- HMOS · ×1
+- HUMA · ×1
+- Harris RTX2000 · ×1
+- Harvard · ×1
+- Hazards · ×1
+- Hella Zippy · ×1
+- Heterogeneous · ×1
+- Hewlett Packard · ×1
+- Hewlett-Packard · ×1
+- Hierarchical · ×1
+- Hitachi · ×1
+- Hobbit · ×1
+- Hondo 1.4 GHz · ×1
+- Hyperthreading · ×1
+- IBM · ×1
+- IBM POWER · ×1
+- IBM Telum · ×1
+- IBM Telum II · ×1
+- IBM z10 · ×1
+- IBM z13 · ×1
+- IBM z14 · ×1
+- IBM z15 · ×1
+- IBM z196 · ×1
+- IBM zEC12 · ×1
+- ICHs · ×1
+- IMUL imm · ×1
+- IPC-16A PACE · ×1
+- ISP-8A/500 · ×1
+- Ice Lake · ×1
+- Image processor · ×1
+- InTru3D · ×1
+- Inside · ×1
+- Inside Films · ×1
+- Instruction · ×1
+- Integrated GPU · ×1
+- Intel · ×1
+- Intel 1103 · ×1
+- Intel 4040 · ×1
+- Intel 486 · ×1
+- Intel 64 · ×1
+- Intel 64-bit · ×1
+- Intel 80151 · ×1
+- Intel 80186 · ×1
+- Intel 80251 · ×1
+- Intel 8048 · ×1
+- Intel 8051 · ×1
+- Intel ADX · ×1
+- Intel AZ210 · ×1
+- Intel Atom · ×1
+- Intel Capital · ×1
+- Intel Core · ×1
+- Intel Core 2 · ×1
+- Intel Delta · ×1
+- Intel GPUs · ×1
+- Intel GPUs GMA · ×1
+- Intel Graphics · ×1
+- Intel HD · ×1
+- Intel Ireland · ×1
+- Intel MMX · ×1
+- Intel Museum · ×1
+- Intel Paragon · ×1
+- Intel Pentium · ×1
+- Intel Processor · ×1
+- Intel Quark · ×1
+- Intel Reader · ×1
+- Intel Security · ×1
+- Intel Teach · ×1
+- Intel VT-x · ×1
+- Intel iPSC/860 · ×1
+- Intel vPRO · ×1
+- Intel vPro · ×1
+- Intel386 DX · ×1
+- Intel386 SX · ×1
+- Intel486 DX · ×1
+- Intel486 DX2 · ×1
+- Intel486 DX4 · ×1
+- Intel486 SX · ×1
+- Intersil · ×1
+- Introduced 1982 · ×1
+- Introduced May · ×1
+- Iris Xe G7 · ×1
+- Itanium 2 · ×1
+- Ivy Bridge · ×1
+- Ivy Bridge-E · ×1
+- Ivy Bridge-EN · ×1
+- Ivy Bridge-EP · ×1
+- Ivy Bridge-EX · ×1
+- JTAG test logic · ×1
+- Jaguar · ×1
+- Jasper Forest · ×1
+- Jasper Lake · ×1
+- Joint venture · ×1
+- K10 series APUs · ×1
+- K10 series CPUs · ×1
+- K5 · ×1
+- K5 architecture · ×1
+- K6 · ×1
+- K6 architecture · ×1
+- K7 architecture · ×1
+- K8 series · ×1
+- Kaby Lake · ×1
+- Kaby Lake R · ×1
+- Katmai · ×1
+- Kittson · ×1
+- Klamath · ×1
+- Knight's Corner · ×1
+- Kyoto · ×1
+- L2 cache · ×1
+- LMC · ×1
+- LSI-11 · ×1
+- LatticeMico32 · ×1
+- LatticeMico8 · ×1
+- Level · ×1
+- Level 1 cache · ×1
+- Linux · ×1
+- Lion Cove · ×1
+- Lip-Bu Tan · ×1
+- Lists · ×1
+- Lists portal · ×1
+- Load–store · ×1
+- Load–store unit · ×1
+- Logic · ×1
+- Logic gate · ×1
+- Lunar Lake · ×1
+- M1 Series · ×1
+- M2 Series · ×1
+- M3 Series · ×1
+- M32R · ×1
+- M4 Series · ×1
+- M5 Series · ×1
+- MC14500B · ×1
+- MCP-1600 LSI-11 · ×1
+- MIMD · ×1
+- MIMD SPMD · ×1
+- MIPROC 16 · ×1
+- MIPS · ×1
+- MISC · ×1
+- MISD · ×1
+- MOS Technology · ×1
+- MOSFET · ×1
+- MP944 · ×1
+- MP944 [ 2 ] · ×1
+- MSX · ×1
+- MTI · ×1
+- Macintosh · ×1
+- Madison · ×1
+- Madison 1.3 GHz · ×1
+- Madison 1.4 GHz · ×1
+- Madison 1.5 GHz · ×1
+- Manycore · ×1
+- Mariah · ×1
+- Mars Sojourner · ×1
+- Max clock · ×1
+- McKinley 1 GHz · ×1
+- Memory · ×1
+- Memory Support · ×1
+- Memory access · ×1
+- Memory buffer · ×1
+- Merced · ×1
+- Merom · ×1
+- Merom-L · ×1
+- Meteor Lake · ×1
+- Meteor Lake-H · ×1
+- Meteor Lake-PS · ×1
+- Meteor Lake-U15 · ×1
+- Meteor Lake-U9 · ×1
+- Micralign · ×1
+- MicroVAX 78032 · ×1
+- Microcode · ×1
+- Microcontroller · ×1
+- Microprocessor · ×1
+- Microvision · ×1
+- Min · ×1
+- Mixed-signal · ×1
+- Mobile · ×1
+- Mobile Athlon 4 · ×1
+- Mobile Duron · ×1
+- Mobile Sempron · ×1
+- Model 25 · ×1
+- Model 30 · ×1
+- Models · ×1
+- Moore's Law · ×1
+- Moore's law · ×1
+- More info · ×1
+- Mostek · ×1
+- Motorola · ×1
+- Motorola 68030 · ×1
+- Mullins · ×1
+- Multi-chip CPU · ×1
+- Multi-core · ×1
+- Multiplexer · ×1
+- Multiplier · ×1
+- Multiplier CPU · ×1
+- Multiprocessing · ×1
+- Multiprocessor · ×1
+- Multithreading · ×1
+- NC4016 · ×1
+- NCR/32 · ×1
+- NEC · ×1
+- NEC V30/V33 · ×1
+- NEC V60/V70/V80 · ×1
+- NEC μPD7220 · ×1
+- NEC μPD96050 · ×1
+- NISC · ×1
+- NMOS · ×1
+- NMOS logic · ×1
+- NS320xx · ×1
+- NSC800 · ×1
+- NUMA · ×1
+- NVAX · ×1
+- National · ×1
+- Nehalem · ×1
+- Neuromorphic · ×1
+- Nios · ×1
+- Nios II 32-bit · ×1
+- No "real mode · ×1
+- No L2 cache · ×1
+- No QuickPath · ×1
+- Nocona · ×1
+- OFono · ×1
+- OISC · ×1
+- OnCue · ×1
+- OpenRISC · ×1
+- OpenRISC family · ×1
+- Opteron · ×1
+- Oracle · ×1
+- Original i586 · ×1
+- Oryon · ×1
+- Other · ×1
+- Others · ×1
+- Out-of-order · ×1
+- Overclocking · ×1
+- P2SC · ×1
+- P6 P6 variant · ×1
+- P6 variant · ×1
+- PA-7000 · ×1
+- PA-7100LC · ×1
+- PA-7150 · ×1
+- PA-7200 · ×1
+- PA-7300LC · ×1
+- PA-8000 · ×1
+- PA-8200 · ×1
+- PA-8500 · ×1
+- PA-8600 · ×1
+- PA-8700 · ×1
+- PA-8800 · ×1
+- PA-8900 · ×1
+- PAL · ×1
+- PANAFACOM-16A · ×1
+- PCHs · ×1
+- PCIe 3.0 · ×1
+- PDP-11 · ×1
+- PGA Package · ×1
+- PIIXs · ×1
+- PMOS logic · ×1
+- PMU · ×1
+- POWER · ×1
+- POWER1 · ×1
+- POWER2 · ×1
+- POWER3 · ×1
+- POWER4 · ×1
+- POWER5 · ×1
+- POWER6 · ×1
+- POWER7 · ×1
+- POWER7+ · ×1
+- POWER8 · ×1
+- PRISM · ×1
+- Panafacom · ×1
+- Panther Lake · ×1
+- Parallelism · ×1
+- Pat Gelsinger · ×1
+- Paul Otellini · ×1
+- Paxville DP · ×1
+- Paxville MP · ×1
+- Penryn · ×1
+- Pentium · ×1
+- Pentium 38nnU · ×1
+- Pentium 4 · ×1
+- Pentium 4 EE · ×1
+- Pentium 965 EE · ×1
+- Pentium D · ×1
+- Pentium Gold · ×1
+- Pentium II · ×1
+- Pentium III · ×1
+- Pentium M · ×1
+- Pentium MMX · ×1
+- Pentium Pro · ×1
+- Penwell · ×1
+- People · ×1
+- Perkin-Elmer · ×1
+- Phenom · ×1
+- Phenom FX · ×1
+- Phenom II · ×1
+- Phenom X3 · ×1
+- Phenom X4 · ×1
+- PicoBlaze · ×1
+- PicoBlaze 8-bit · ×1
+- Piledriver · ×1
+- Pin grid array · ×1
+- Pipeline stall · ×1
+- Pipelining · ×1
+- Pointer · ×1
+- Post–Turing · ×1
+- Potomac · ×1
+- Poulson · ×1
+- Power · ×1
+- Power ISA · ×1
+- Power ISA BGQ · ×1
+- Power POWER · ×1
+- Power10 · ×1
+- Power11 · ×1
+- PowerPC · ×1
+- PowerPC 603 · ×1
+- PowerPC 604 · ×1
+- PowerPC 620 · ×1
+- PowerPC 7400 · ×1
+- PowerPC 7450 · ×1
+- PowerPC 750 · ×1
+- PowerPC 970 · ×1
+- PowerPC 970MP · ×1
+- PowerPC BGL · ×1
+- PowerPC BGP · ×1
+- PowerXCell 8i · ×1
+- Preemptive · ×1
+- Presler · ×1
+- Pro · ×1
+- Process · ×1
+- Processors · ×1
+- Processors Atom · ×1
+- Processors K5 · ×1
+- Product code · ×1
+- Program counter · ×1
+- Program memory · ×1
+- Puma · ×1
+- QED · ×1
+- Qualcomm · ×1
+- Quantum · ×1
+- Quark · ×1
+- Queue automaton · ×1
+- R10000 · ×1
+- R12000 · ×1
+- R14000 · ×1
+- R16000 · ×1
+- R18000 · ×1
+- R2000 · ×1
+- R3000 · ×1
+- R3000A · ×1
+- R4200 · ×1
+- R4400 · ×1
+- R4600 · ×1
+- R5000 · ×1
+- R6000 · ×1
+- R8000 · ×1
+- RAM · ×1
+- RAM refresh · ×1
+- RCA · ×1
+- RISC · ×1
+- RISC-V · ×1
+- RM Nimbus · ×1
+- ROM · ×1
+- RS64 · ×1
+- RS64-II · ×1
+- RS64-III · ×1
+- RS64-IV · ×1
+- RSC · ×1
+- RTX2010 · ×1
+- Random-access · ×1
+- Raptor Cove · ×1
+- Raptor Lake · ×1
+- Raptor Lake-H · ×1
+- Raptor Lake-HX · ×1
+- Raptor Lake-P · ×1
+- Raptor Lake-PX · ×1
+- Raptor Lake-S · ×1
+- Raptor Lake-U · ×1
+- Re-order buffer · ×1
+- Redwood · ×1
+- Redwood Cove · ×1
+- Register file · ×1
+- Register/memory · ×1
+- Registers · ×1
+- Related · ×1
+- Released May 29 · ×1
+- Rigel · ×1
+- Robert Noyce · ×1
+- Rocket Lake · ×1
+- Rocket Lake-S · ×1
+- Rockwell · ×1
+- Ryzen · ×1
+- Ryzen brand · ×1
+- S/360 · ×1
+- S/370 · ×1
+- S/390 · ×1
+- S/390 G1 · ×1
+- S/390 G2 · ×1
+- S/390 G3 · ×1
+- S/390 G4 · ×1
+- S/390 G5 · ×1
+- S/390 G6 · ×1
+- SCHs · ×1
+- SGI · ×1
+- SH-1 · ×1
+- SHAKTI · ×1
+- SIMD · ×1
+- SISD · ×1
+- SPARC · ×1
+- SPARC MB86900 · ×1
+- SPARC T3 · ×1
+- SPARC T4 · ×1
+- SPARC T5 · ×1
+- SPARC64 · ×1
+- SPARC64 II · ×1
+- SPARC64 III · ×1
+- SPARC64 IXfx · ×1
+- SPARC64 V · ×1
+- SPARC64 VI · ×1
+- SPARC64 VII · ×1
+- SPARC64 VII+ · ×1
+- SPARC64 VIIIfx · ×1
+- SPARC64 X · ×1
+- SPMD · ×1
+- SSDs · ×1
+- STM32 · ×1
+- STM32 series · ×1
+- SW26010 · ×1
+- SWAR · ×1
+- Sandy Bridge-E · ×1
+- Sandy Bridge-EN · ×1
+- Sandy Bridge-EP · ×1
+- Sapphire Rapids · ×1
+- Saturn · ×1
+- Scalar · ×1
+- Scoreboarding · ×1
+- See main entry · ×1
+- Sempron · ×1
+- Sequential · ×1
+- Sh-Boom · ×1
+- Shanghai · ×1
+- Shelton · ×1
+- Shooting Star · ×1
+- SiFive · ×1
+- Siemens · ×1
+- Sierra Forest · ×1
+- Signetics · ×1
+- Signetics 8X305 · ×1
+- Simultaneous · ×1
+- Single core · ×1
+- Single-core · ×1
+- Skymont · ×1
+- Sleep power 5 W · ×1
+- Smart Cache · ×1
+- Smart cache · ×1
+- Snow Ridge · ×1
+- SoC · ×1
+- Socket 1150 · ×1
+- Socket 1150 LGA · ×1
+- Socket 1151 · ×1
+- Socket 1151 LGA · ×1
+- Socket 1155 · ×1
+- Socket 1155 LGA · ×1
+- Socket 1156 · ×1
+- Socket 1156 LGA · ×1
+- Socket 1366 · ×1
+- Socket 1366 LGA · ×1
+- Socket 2011 · ×1
+- Socket 2011 LGA · ×1
+- Socket 2011-v3 · ×1
+- Socket 3 · ×1
+- Socket 370 · ×1
+- Socket 4 · ×1
+- Socket 423 · ×1
+- Socket 478 · ×1
+- Socket 5 · ×1
+- Socket 7 · ×1
+- Socket 8 · ×1
+- Socket A · ×1
+- Socket FM1 · ×1
+- Socket M · ×1
+- Socket P · ×1
+- Sony · ×1
+- Speak & Spell · ×1
+- Speculative · ×1
+- Stack machine · ×1
+- Stack register · ×1
+- Status register · ×1
+- Steamroller · ×1
+- Stratix · ×1
+- Stream · ×1
+- StrongARM · ×1
+- Structural · ×1
+- Sun · ×1
+- Sunny Cove · ×1
+- SuperH · ×1
+- Superscalar · ×1
+- Switch · ×1
+- Systems on chip · ×1
+- TI-35 · ×1
+- TILEPro64 · ×1
+- TLCS-12 · ×1
+- TMS 1000 · ×1
+- TRIPS · ×1
+- Tandy 2000 · ×1
+- Tanner · ×1
+- Tarari · ×1
+- Task · ×1
+- Task Thread · ×1
+- Tegra family · ×1
+- Temash · ×1
+- Temporal · ×1
+- Tesla D1 · ×1
+- The Innovators · ×1
+- Thread · ×1
+- Threadripper · ×1
+- Threads · ×1
+- Tick–tock model · ×1
+- Tiger Lake · ×1
+- Tiger Lake-H · ×1
+- Tiger Lake-H35 · ×1
+- Tiger Lake-UP3 · ×1
+- Tiger Lake-UP4 · ×1
+- Tile processor · ×1
+- Tilera · ×1
+- Tilera ISA · ×1
+- Tiles · ×1
+- Timna · ×1
+- Tolapai · ×1
+- Toledo scales · ×1
+- Toshiba · ×1
+- Toshiba TLCS · ×1
+- Transistors · ×1
+- Tremont · ×1
+- Tukwila · ×1
+- Tulsa · ×1
+- Tunnel Creek · ×1
+- Turbo · ×1
+- Turbo Boost · ×1
+- Turbo Clock · ×1
+- Turing machine · ×1
+- Turion · ×1
+- Turion 64 · ×1
+- Turion 64 X2 · ×1
+- Turion II · ×1
+- Twin Lake-N · ×1
+- Types · ×1
+- UC Berkeley · ×1
+- UHD Graphics · ×1
+- UHD graphics · ×1
+- UltraSPARC III · ×1
+- UltraSPARC IIs · ×1
+- UltraSPARC IV · ×1
+- UltraSPARC T1 · ×1
+- UltraSPARC T2 · ×1
+- Unicore · ×1
+- Universal · ×1
+- Unix · ×1
+- V20 · ×1
+- V70 · ×1
+- V850 · ×1
+- VAX · ×1
+- VLIW · ×1
+- VLIW EPIC · ×1
+- Vantiva · ×1
+- Variants 166 · ×1
+- Variants 233 · ×1
+- Variants 300 · ×1
+- Variants 310 · ×1
+- Variants 350 · ×1
+- Variants 410 · ×1
+- Variants 450 · ×1
+- Variants 520 · ×1
+- Variants 530 · ×1
+- Variants 750S · ×1
+- Variants 880 · ×1
+- Variants G2020T · ×1
+- Variants G440 · ×1
+- Variants G620T · ×1
+- Variants G6950 · ×1
+- Vector · ×1
+- Vermilion Range · ×1
+- Virtual memory · ×1
+- Vishera · ×1
+- Von Neumann · ×1
+- Vortex86 · ×1
+- Watchdog timer · ×1
+- Western Digital · ×1
+- Whiskey Lake · ×1
+- WiDi · ×1
+- Wide-issue · ×1
+- Wildcat Lake · ×1
+- Willow Cove · ×1
+- WinChip · ×1
+- Windows · ×1
+- Word · ×1
+- Word size · ×1
+- Write buffer · ×1
+- XLS 200 series · ×1
+- XScale · ×1
+- Xe · ×1
+- Xenix · ×1
+- Xenon · ×1
+- Xenon processor · ×1
+- Xeon · ×1
+- Xeon 1.4 · ×1
+- Xeon 5110 · ×1
+- Xeon 5120 · ×1
+- Xeon 5130 · ×1
+- Xeon 5140 · ×1
+- Xeon 5150 · ×1
+- Xeon E5310 · ×1
+- Xeon E5320 · ×1
+- Xeon E5335 · ×1
+- Xeon E5345 · ×1
+- Xeon P6-based · ×1
+- Xeon Phi · ×1
+- Xircom · ×1
+- Yonah · ×1
+- Yorkfield CL · ×1
+- Z80000 · ×1
+- ZISC · ×1
+- ZX Spectrum · ×1
+- Zacate · ×1
+- Zen 1st gen · ×1
+- Zen+ · ×1
+- Zeno machine · ×1
+- Zilog · ×1
+- Zilog Z800 · ×1
+- Zilog Z80000 · ×1
+- base · ×1
+- bipolar · ×1
+- bit · ×1
+- bits · ×1
+- books · ×1
+- bytes · ×1
+- cTDP · ×1
+- cache · ×1
+- chiplet · ×1
+- desktop · ×1
+- discuss · ×1
+- doi · ×1
+- dubious · ×1
+- dynamic · ×1
+- eSI-RISC · ×1
+- gaming PC · ×1
+- here · ×1
+- i3-2100 · ×1
+- i3-2102 · ×1
+- i3-2105 · ×1
+- i3-2120 · ×1
+- i3-2125 · ×1
+- i3-2130 · ×1
+- i3-3210 · ×1
+- i3-3220 · ×1
+- i3-3225 · ×1
+- i3-3240 · ×1
+- i3-3250 · ×1
+- i3-6100 · ×1
+- i3-6300 · ×1
+- i3-6320 · ×1
+- i5-2300 · ×1
+- i5-2310 · ×1
+- i5-2320 · ×1
+- i5-2400 · ×1
+- i5-2500 · ×1
+- i5-3330 · ×1
+- i5-3450 · ×1
+- i5-3470 · ×1
+- i5-3550 · ×1
+- i5-3570 · ×1
+- i5-4590 · ×1
+- i5-4690 · ×1
+- i5-6400 · ×1
+- i5-6500 · ×1
+- i5-6600 · ×1
+- i586 · ×1
+- i7-2600 · ×1
+- i7-3770 · ×1
+- i7-6700 · ×1
+- i960CA · ×1
+- iGPU · ×1
+- kHz · ×1
+- mP6 · ×1
+- macOS · ×1
+- microECLIPSE · ×1
+- microNOVA · ×1
+- microSPARC I · ×1
+- microSPARC II · ×1
+- mobile · ×1
+- nMOS logic · ×1
+- news · ×1
+- nm · ×1
+- others · ×1
+- pMOS · ×1
+- pMOS logic · ×1
+- pre-x86 · ×1
+- removed · ×1
+- scholar · ×1
+- slowly · ×1
+- threads · ×1
+- turbo · ×1
+- vPRO · ×1
+- vPro Enterprise · ×1
+- x7211E · ×1
+- x7213E · ×1
+- x7425E · ×1
+- x86 · ×1
+- x86-64 · ×1
+- x87 · ×1
+- z/Architecture · ×1
+- z10 · ×1
+- z13 · ×1
+- z14 · ×1
+- z15 · ×1
+- z196 · ×1
+- z900 · ×1
+- zEC12 · ×1
+- § XScale · ×1
+- μCOM-16 · ×1
+- μCOM-4 · ×1
+- μCOM-8 · ×1
+- μPD707/μPD708 · ×1
+- μPD765/μPD765A · ×1
+- μm · ×1

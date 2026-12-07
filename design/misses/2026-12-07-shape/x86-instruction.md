@@ -1,0 +1,711 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## x86-instruction · Name an x86 instruction
+- + display + · ×1
+- + instr[0] + · ×1
+- + items[0] + · ×1
+- + items[2] + · ×1
+- + items[3] + · ×1
+- + items[4] + · ×1
+- + this.href + · ×1
+- +group+ · ×1
+- 1-byte · ×1
+- 2-byte · ×1
+- 3-byte · ×1
+- 5x86 · ×1
+- 6A ib · ×1
+- 6B /r ''ib''</code>"}},"i":0}}]}'> 6B /r ib · ×1
+- A.1 Key to Operand Specifications · ×1
+- A.10 ANDNPS · ×1
+- A.100 INT3 · ×1
+- A.101 INTO · ×1
+- A.102 INVD · ×1
+- A.103 INVLPG · ×1
+- A.104 IRET · ×1
+- A.105 JCXZ · ×1
+- A.106 JMP · ×1
+- A.107 Jcc · ×1
+- A.108 LAHF · ×1
+- A.109 LAR · ×1
+- A.11 ANDPS · ×1
+- A.110 LDS · ×1
+- A.111 LDMXCSR · ×1
+- A.112 LEA · ×1
+- A.113 LEAVE · ×1
+- A.114 LGDT · ×1
+- A.115 LMSW · ×1
+- A.116 LOADALL · ×1
+- A.117 LODSB · ×1
+- A.119 LSL · ×1
+- A.12 ARPL · ×1
+- A.120 LTR · ×1
+- A.121 MASKMOVQ · ×1
+- A.122 MAXPS · ×1
+- A.123 MAXSS · ×1
+- A.124 MINPS · ×1
+- A.125 MINSS · ×1
+- A.126 MOV · ×1
+- A.127 MOVAPS · ×1
+- A.128 MOVD · ×1
+- A.129 MOVHLPS · ×1
+- A.13 BOUND · ×1
+- A.130 MOVHPS · ×1
+- A.131 MOVLHPS · ×1
+- A.132 MOVLPS · ×1
+- A.133 MOVMSKPS · ×1
+- A.135 MOVNTQ · ×1
+- A.136 MOVQ · ×1
+- A.137 MOVSB · ×1
+- A.138 MOVSS · ×1
+- A.139 MOVSX · ×1
+- A.14 BSF · ×1
+- A.140 MOVUPS · ×1
+- A.141 MUL · ×1
+- A.142 MULPS · ×1
+- A.143 MULSS · ×1
+- A.144 NEG · ×1
+- A.145 NOP · ×1
+- A.146 OR · ×1
+- A.147 ORPS · ×1
+- A.148 OUT · ×1
+- A.149 OUTSB · ×1
+- A.15 BSWAP · ×1
+- A.150 PACKSSDW · ×1
+- A.151 PADDxx · ×1
+- A.152 PADDSIW · ×1
+- A.153 PAND · ×1
+- A.154 PAVEB · ×1
+- A.155 PAVGB · ×1
+- A.156 PAVGUSB · ×1
+- A.157 PCMPxx · ×1
+- A.159 PEXTRW · ×1
+- A.16 BT · ×1
+- A.160 PF2ID · ×1
+- A.161 PF2IW · ×1
+- A.162 PFACC · ×1
+- A.163 PFADD · ×1
+- A.165 PFMAX · ×1
+- A.166 PFMIN · ×1
+- A.167 PFMUL · ×1
+- A.168 PFNACC · ×1
+- A.169 PFPNACC · ×1
+- A.17 CALL · ×1
+- A.170 PFRCP · ×1
+- A.171 PFRCPIT1 · ×1
+- A.172 PFRCPIT2 · ×1
+- A.175 PFSUB · ×1
+- A.176 PFSUBR · ×1
+- A.177 PI2FD · ×1
+- A.178 PI2FW · ×1
+- A.179 PINSRW · ×1
+- A.18 CBW · ×1
+- A.181 PMADDWD · ×1
+- A.182 PMAGW · ×1
+- A.183 PMAXSW · ×1
+- A.184 PMAXUB · ×1
+- A.185 PMINSW · ×1
+- A.186 PMINUB · ×1
+- A.187 PMOVMSKB · ×1
+- A.188 PMULHRWA · ×1
+- A.19 CLC · ×1
+- A.190 PMULHUW · ×1
+- A.191 PMULHW · ×1
+- A.192 PMVccZB · ×1
+- A.193 POP · ×1
+- A.194 POPAx · ×1
+- A.195 POPFx · ×1
+- A.196 POR · ×1
+- A.197 PREFETCH · ×1
+- A.199 PSADBW · ×1
+- A.2 Key to Opcode Descriptions · ×1
+- A.2.1 Register Values · ×1
+- A.2.2 Condition Codes · ×1
+- A.2.3 Effective Address Encoding · ×1
+- A.20 CMC · ×1
+- A.200 PSHUFW · ×1
+- A.201 PSLLx · ×1
+- A.202 PSUBxx · ×1
+- A.204 PSWAPD · ×1
+- A.205 PUNPCKxxx · ×1
+- A.206 PUSH · ×1
+- A.207 PUSHAx · ×1
+- A.208 PUSHFx · ×1
+- A.209 PXOR · ×1
+- A.21 CMOVcc · ×1
+- A.210 RCL · ×1
+- A.211 RCPPS · ×1
+- A.212 RCPSS · ×1
+- A.213 RDMSR · ×1
+- A.214 RDPMC · ×1
+- A.215 RDSHR · ×1
+- A.216 RDTSC · ×1
+- A.217 RET · ×1
+- A.218 ROL · ×1
+- A.219 RSDC · ×1
+- A.22 CMP · ×1
+- A.220 RSLDT · ×1
+- A.221 RSM · ×1
+- A.222 RSQRTPS · ×1
+- A.223 RSQRTSS :Scalar Single-FP Square Root Reciprocal · ×1
+- A.224 RSTS · ×1
+- A.225 SAHF · ×1
+- A.226 SAL · ×1
+- A.227 SALC · ×1
+- A.228 SBB · ×1
+- A.229 SCASB · ×1
+- A.23 CMPccPS · ×1
+- A.230 SETcc · ×1
+- A.231 SFENCE · ×1
+- A.232 SGDT · ×1
+- A.233 SHL · ×1
+- A.234 SHLD · ×1
+- A.235 SHUFPS · ×1
+- A.236 SMI · ×1
+- A.237 SMINT · ×1
+- A.238 SMSW · ×1
+- A.239 SQRTPS · ×1
+- A.24 CMPSB · ×1
+- A.240 SQRTSS · ×1
+- A.241 STC · ×1
+- A.242 STMXCSR · ×1
+- A.243 STOSB · ×1
+- A.244 STR · ×1
+- A.245 SUB · ×1
+- A.246 SUBPS · ×1
+- A.247 SUBSS · ×1
+- A.248 SVDC · ×1
+- A.249 SVLDT · ×1
+- A.25 CMPccSS · ×1
+- A.250 SVTS · ×1
+- A.251 SYSCALL · ×1
+- A.252 SYSENTER · ×1
+- A.254 SYSRET · ×1
+- A.255 TEST · ×1
+- A.257 UD2 · ×1
+- A.258 UMOV · ×1
+- A.259 UNPCKHPS · ×1
+- A.26 CMPXCHG · ×1
+- A.260 UNPCKLPS · ×1
+- A.261 VERR · ×1
+- A.262 WAIT · ×1
+- A.263 WBINVD · ×1
+- A.264 WRMSR · ×1
+- A.265 WRSHR · ×1
+- A.266 XADD · ×1
+- A.267 XBTS · ×1
+- A.268 XCHG · ×1
+- A.269 XLATB · ×1
+- A.27 CMPXCHG8B · ×1
+- A.270 XOR · ×1
+- A.271 XORPS · ×1
+- A.28 COMISS · ×1
+- A.29 CPUID · ×1
+- A.3 Key to Instruction Flags · ×1
+- A.34 DAA · ×1
+- A.35 DEC · ×1
+- A.36 DIV · ×1
+- A.37 DIVPS · ×1
+- A.38 DIVSS · ×1
+- A.39 EMMS · ×1
+- A.4 AAA · ×1
+- A.40 ENTER · ×1
+- A.41 F2XM1 · ×1
+- A.42 FABS · ×1
+- A.43 FADD · ×1
+- A.44 FBLD · ×1
+- A.45 FCHS · ×1
+- A.46 FCLEX · ×1
+- A.47 FCMOVcc · ×1
+- A.49 FCOS · ×1
+- A.5 ADC · ×1
+- A.50 FDECSTP · ×1
+- A.52 FDIV · ×1
+- A.53 FEMMS · ×1
+- A.54 FFREE · ×1
+- A.55 FFREEP · ×1
+- A.56 FIADD · ×1
+- A.57 FICOM · ×1
+- A.58 FIDIV · ×1
+- A.59 FILD · ×1
+- A.6 ADD · ×1
+- A.60 FIMUL · ×1
+- A.61 FINCSTP · ×1
+- A.62 FINIT · ×1
+- A.63 FISUB · ×1
+- A.64 FLD · ×1
+- A.65 FLDxx · ×1
+- A.66 FLDCW · ×1
+- A.67 FLDENV · ×1
+- A.68 FMUL · ×1
+- A.69 FNOP · ×1
+- A.7 ADDPS · ×1
+- A.70 FPATAN · ×1
+- A.71 FPREM · ×1
+- A.72 FRNDINT · ×1
+- A.73 FSAVE · ×1
+- A.74 FSCALE · ×1
+- A.75 FSETPM · ×1
+- A.76 FSIN · ×1
+- A.77 FSQRT · ×1
+- A.78 FST · ×1
+- A.79 FSTCW · ×1
+- A.8 ADDSS · ×1
+- A.80 FSTENV · ×1
+- A.81 FSTSW · ×1
+- A.82 FSUB · ×1
+- A.83 FTST · ×1
+- A.84 FUCOMxx · ×1
+- A.85 FWAIT · ×1
+- A.86 FXAM · ×1
+- A.87 FXCH · ×1
+- A.88 FXRSTOR · ×1
+- A.89 FXSAVE · ×1
+- A.9 AND · ×1
+- A.90 FXTRACT · ×1
+- A.91 FYL2X · ×1
+- A.92 HLT · ×1
+- A.93 IBTS · ×1
+- A.94 IDIV · ×1
+- A.95 IMUL · ×1
+- A.96 IN · ×1
+- A.97 INC · ×1
+- A.98 INSB · ×1
+- A.99 INT · ×1
+- ADX Enhanced variants of add-with-carry · ×1
+- AMD APM Architecture Programmer's Manual · ×1
+- AMD K5 · ×1
+- AMD K7 · ×1
+- ARPL r/m16,r16</code>"}},"i":0}}]}'> ARPL r/m16,r16 · ×1
+- About · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Advanced Vector Extensions 2 · ×1
+- Agner Fog's instruction tables · ×1
+- All Features · ×1
+- Alternate Instruction Set · ×1
+- Appendix A · ×1
+- AsmDude · ×1
+- Assemblers · ×1
+- BMI1 Bit Manipulation Instruction Set 1 · ×1
+- BMI2 Bit Manipulation Instruction Set 2 · ×1
+- BSF r · ×1
+- BSR r · ×1
+- BT r/m · ×1
+- BTC r/m · ×1
+- BTR r/m · ×1
+- BTS r/m · ×1
+- Bit Manipulation Extension · ×1
+- Blog · ×1
+- Broadwell · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Bulldozer · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CLDEMOTE Cache Line Demotion Hint · ×1
+- CLFLUSHOPT Optimized Cache Line Flush · ×1
+- CLWB Cache Line Writeback to memory · ×1
+- CLZERO Zero out full cache line · ×1
+- CMOVcc reg,r/m</code>"}},"i":0}}]}'> CMOVcc reg,r/m · ×1
+- CMPXCHG8B m64</code>"}},"i":0}}]}'> CMPXCHG8B m64 · ×1
+- CRC32 r32,r/m16 CRC32 r32,r/m32 · ×1
+- Clear x87 Exception Flags · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Comparison of assemblers · ×1
+- Contact · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Cryptographic · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Data Streaming Accelerator · ×1
+- Decrement x87 FPU Register Stack Pointer · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Disassembler · ×1
+- Discontinued · ×1
+- Discontinued instructions · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- ENQCMDS reg,m512</code>"}},"i":0}}]}'> ENQCMDS reg,m512 · ×1
+- ENTER imm16,imm8</code>"}},"i":0}}]}'> ENTER imm16,imm8 · ×1
+- Efficeon · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Excavator · ×1
+- Exchange top-of-stack register with other stack register · ×1
+- Explore Trending repos · ×1
+- FADD st · ×1
+- FCOM st · ×1
+- FDIV st · ×1
+- FLD m64 · ×1
+- FLD m80 · ×1
+- FLD st · ×1
+- FMUL st · ×1
+- FST m64 · ×1
+- FSUB st · ×1
+- Financial services · ×1
+- Floating-point absolute value · ×1
+- Floating-point add and pop · ×1
+- Floating-point add by integer · ×1
+- Floating-point add dst <- dst + src · ×1
+- Floating-point change sign · ×1
+- Floating-point compare and pop · ×1
+- Floating-point compare and set EFLAGS · ×1
+- Floating-point compare to integer · ×1
+- Floating-point compare to st · ×1
+- Floating-point compare top-of-stack value to 0 · ×1
+- Floating-point conditional move to st · ×1
+- Floating-point divide and pop · ×1
+- Floating-point divide by integer · ×1
+- Floating-point multiply and pop · ×1
+- Floating-point multiply by integer · ×1
+- Floating-point multiply dst <- dst * src · ×1
+- Floating-point reverse divide [ k ] dst <- src / dst · ×1
+- Floating-point reverse subtract dst <- src · ×1
+- Floating-point reverse-divide and pop · ×1
+- Floating-point reverse-divide by integer · ×1
+- Floating-point reverse-subtract and pop · ×1
+- Floating-point reverse-subtract by integer · ×1
+- Floating-point round to integer · ×1
+- Floating-point square root · ×1
+- Floating-point subtract and pop · ×1
+- Floating-point subtract by integer · ×1
+- Floating-point subtract dst <- dst · ×1
+- Floating-point unordered compare and pop · ×1
+- Floating-point unordered compare and set EFLAGS · ×1
+- Floating-point unordered compare to st · ×1
+- Fork 11 · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Goldmont · ×1
+- Gracemont · ×1
+- HLE Hardware Lock Elision · ×1
+- HRESET Processor History Reset · ×1
+- HTML version of an older Intel SDM volume 2 · ×1
+- IEEE 754 · ×1
+- IMUL r · ×1
+- INVLPGB Invalidate TLB Entries with broadcast · ×1
+- Increment x87 FPU Register Stack Pointer · ×1
+- Indirect Branch Tracking · ×1
+- Instruction · ×1
+- Instruction Set Extension · ×1
+- Intel SDM Software Developer's Manual · ×1
+- Intel online documentation · ×1
+- Interrupt descriptor table · ×1
+- Issues · ×1
+- JECXZ rel8</code>"}},"i":0}}]}'> JECXZ rel8 · ×1
+- Java · ×1
+- LFS r16 · ×1
+- LZCNT r16,r/m16 LZCNT r32,r/m32 · ×1
+- List of discontinued x86 instructions · ×1
+- List of x86 cryptographic instructions · ×1
+- List of x86 virtualization instructions · ×1
+- Load x87 Control Word from memory · ×1
+- Load x87 FPU Environment from memory · ×1
+- Logarithm · ×1
+- Low-level programming language · ×1
+- LuJiaZui · ×1
+- MCOMMIT Commit Stores To Memory · ×1
+- MIT license · ×1
+- MONITORX Monitor a memory location for writes in user mode · ×1
+- MOV CR8,reg</code>"}},"i":0}}]}'> MOV CR8,reg · ×1
+- MOVBE Move to/from memory with byte order swap · ×1
+- MOVBE m16,r16 MOVBE m32,r32 · ×1
+- MOVDIR64B Move 64 bytes as Direct Store · ×1
+- MOVDIRI Move to memory as Direct Store · ×1
+- MOVNTI m32,r32 MOVNTI m64,r64 · ×1
+- MOVSXD r64,r/m32</code>"}},"i":0}}]}'> MOVSXD r64,r/m32 · ×1
+- MWAIT [ l ] MWAIT EAX,ECX · ×1
+- Manage cookies · ×1
+- MediaGXm · ×1
+- Microassembler · ×1
+- Microsoft Macro Assembler · ×1
+- Mnemonics · ×1
+- Model-specific registers · ×1
+- NEC V20 · ×1
+- NOP r/m · ×1
+- Name · ×1
+- Nehemiah · ×1
+- NetBurst · ×1
+- Netwide Assembler Instruction List · ×1
+- No longer updated · ×1
+- PKU Protection Keys for user pages · ×1
+- POP FS · ×1
+- POP GS · ×1
+- PREFETCHI Instruction prefetch · ×1
+- PSWAPW mm,mm/m64</code>"}},"i":0}}]}'> PSWAPW mm,mm/m64 · ×1
+- PTWRITE Write data to a Processor Trace Packet · ×1
+- PUSH FS · ×1
+- PUSH GS · ×1
+- Performance Monitoring Counter · ×1
+- Piledriver · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Prescott · ×1
+- Previous Chapter · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Process-context identifier · ×1
+- Pull requests · ×1
+- Python · ×1
+- RCL r/m · ×1
+- RCR r/m · ×1
+- RDGSBASE r32 RDGSBASE r64 · ×1
+- RDPID Read processor core ID · ×1
+- RDPRU Read processor register in user mode · ×1
+- RDTSCP Read Time Stamp Counter and Processor ID · ×1
+- REP IDIV · ×1
+- REP IMUL · ×1
+- REP LODS · ×1
+- REP MONTMUL2 · ×1
+- REP MOVS · ×1
+- REP MUL · ×1
+- REP OUTS · ×1
+- REP RET · ×1
+- REP STOS · ×1
+- REP XMODEXP · ×1
+- REP XRNG2 · ×1
+- REP XSHA384 · ×1
+- REP XSHA512 · ×1
+- REPE CMPS · ×1
+- REPE SCAS · ×1
+- REPNE CMPS · ×1
+- REPNE SCAS · ×1
+- REPNZ MOVS</code>"}},"i":0}}]}'> REPNZ MOVS · ×1
+- REPNZ STOS</code>"}},"i":0}}]}'> REPNZ STOS · ×1
+- ROL r/m · ×1
+- ROR r/m · ×1
+- RORX reg,r/m,imm8</code>"}},"i":0}}]}'> RORX reg,r/m,imm8 · ×1
+- RSM [ 71 ] · ×1
+- RTM Restricted Transactional memory · ×1
+- Ralf Brown's Interrupt List · ×1
+- Readme · ×1
+- Registers · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Restore x87 FPU State from memory · ×1
+- SAR r/m · ×1
+- SERIALIZE Instruction Execution Serialization · ×1
+- SHL r/m · ×1
+- SHR r/m · ×1
+- Save x87 FPU State to memory · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Shijidadao · ×1
+- Sign up · ×1
+- Sign-extend · ×1
+- Silvermont · ×1
+- Single-chip Cloud Computer · ×1
+- Skip to content · ×1
+- Skylake-X · ×1
+- Small and medium teams · ×1
+- Software Guard Extensions · ×1
+- Star 73 · ×1
+- Status · ×1
+- Steamroller · ×1
+- Store x87 Control Word to memory · ×1
+- Store x87 Status Word to AX · ×1
+- Store x87 Status Word to memory · ×1
+- Supervisor Mode Access Prevention · ×1
+- Support Customer support · ×1
+- TPAUSE r32 TPAUSE r32,EDX,EAX · ×1
+- TSXLDTRK Load Address Tracking suspend/resume · ×1
+- Tags · ×1
+- Terms · ×1
+- Test-and-set · ×1
+- Transactional Synchronization Extensions · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Trusted Execution Technology · ×1
+- UMOV r8 · ×1
+- UMWAIT r32 UMWAIT r32,EDX,EAX · ×1
+- Unsigned · ×1
+- Updated with Intel's documentation of June 2016 · ×1
+- VEX-encoded · ×1
+- VIA PadLock Programming Guide · ×1
+- View all files · ×1
+- Virtualization · ×1
+- Vortex86 · ×1
+- WAITPKG User-mode memory monitoring and waiting · ×1
+- WBNOINVD Whole Cache Writeback without invalidate · ×1
+- WRFSBASE r32 WRFSBASE r64 · ×1
+- WRGSBASE r32 WRGSBASE r64 · ×1
+- WRMSRNS Non-serializing Write to Model-specific register · ×1
+- WRUSSQ m64,r64</code>"}},"i":0}}]}'> WRUSSQ m64,r64 · ×1
+- Why GitHub · ×1
+- Wiki · ×1
+- WuDaoKou · ×1
+- X86 Bit manipulation instruction set · ×1
+- XADD r/m,r16 XADD r/m,r32 · ×1
+- XRSTORS mem XRSTORS64 mem · ×1
+- XSAVE Processor Extended State Save/Restore · ×1
+- XSAVEOPT Processor Extended State Save/Restore Optimized · ×1
+- YongFeng · ×1
+- Zen 1 · ×1
+- Zen 2 · ×1
+- Zen 3 · ×1
+- Zen 5 · ×1
+- ZhangJiang · ×1
+- a forum post at the Vintage Computing Federation · ×1
+- asm · ×1
+- atomic operation · ×1
+- avx2 · ×1
+- avx512 · ×1
+- big-endian and little-endian · ×1
+- binary-coded decimal · ×1
+- branch hints · ×1
+- byte order swap · ×1
+- cache hierarchy · ×1
+- carry flag · ×1
+- citation needed · ×1
+- coma bug · ×1
+- computer file · ×1
+- context switching · ×1
+- control · ×1
+- control register · ×1
+- debug · ×1
+- direction flag · ×1
+- far pointer · ×1
+- fay59 / x86doc · ×1
+- floating-point unit · ×1
+- gitignore · ×1
+- groups · ×1
+- halting · ×1
+- here · ×1
+- hjlebbink.github.io/x86doc/ · ×1
+- html · ×1
+- http://www.amd.com · ×1
+- http://www.intel.com · ×1
+- https://hjlebbink.github.io/x86doc/ · ×1
+- i186 · ×1
+- i286 · ×1
+- i386 · ×1
+- i486 · ×1
+- i586 · ×1
+- i686 · ×1
+- index.html · ×1
+- indirect branch tracking · ×1
+- instruction set · ×1
+- interrupt Descriptor Table · ×1
+- interrupt flag · ×1
+- invalid opcode · ×1
+- opcode · ×1
+- original instructions with new opcodes · ×1
+- parsejson.py · ×1
+- prefix · ×1
+- protected mode · ×1
+- real mode · ×1
+- return-oriented programming · ×1
+- section 3.4.2 · ×1
+- section A.100 · ×1
+- section A.102 · ×1
+- section A.108 · ×1
+- section A.113 · ×1
+- section A.114 · ×1
+- section A.115 · ×1
+- section A.141 · ×1
+- section A.145 · ×1
+- section A.148 · ×1
+- section A.149 · ×1
+- section A.152 · ×1
+- section A.153 · ×1
+- section A.189 · ×1
+- section A.19 · ×1
+- section A.194 · ×1
+- section A.195 · ×1
+- section A.196 · ×1
+- section A.2.1 · ×1
+- section A.2.2 · ×1
+- section A.2.3 · ×1
+- section A.20 · ×1
+- section A.207 · ×1
+- section A.208 · ×1
+- section A.209 · ×1
+- section A.21 · ×1
+- section A.213 · ×1
+- section A.225 · ×1
+- section A.226 · ×1
+- section A.228 · ×1
+- section A.230 · ×1
+- section A.232 · ×1
+- section A.233 · ×1
+- section A.238 · ×1
+- section A.241 · ×1
+- section A.245 · ×1
+- section A.262 · ×1
+- section A.263 · ×1
+- section A.264 · ×1
+- section A.267 · ×1
+- section A.268 · ×1
+- section A.27 · ×1
+- section A.29 · ×1
+- section A.34 · ×1
+- section A.35 · ×1
+- section A.36 · ×1
+- section A.4 · ×1
+- section A.40 · ×1
+- section A.47 · ×1
+- section A.48 · ×1
+- section A.49 · ×1
+- section A.5 · ×1
+- section A.50 · ×1
+- section A.6 · ×1
+- section A.61 · ×1
+- section A.66 · ×1
+- section A.67 · ×1
+- section A.76 · ×1
+- section A.79 · ×1
+- section A.80 · ×1
+- section A.84 · ×1
+- section A.93 · ×1
+- section A.94 · ×1
+- section A.95 · ×1
+- section A.96 · ×1
+- section A.97 · ×1
+- section A.99 · ×1
+- segment descriptor · ×1
+- segment descriptor cache · ×1
+- shadow stack · ×1
+- square root · ×1
+- sse · ×1
+- stack · ×1
+- test register · ×1
+- test registers · ×1
+- uarch · ×1
+- undisclosed functionality · ×1
+- undocumented instructions · ×1
+- virtual 8086 mode · ×1
+- x86 · ×1
+- x86 Bit manipulation instruction set · ×1
+- x86 Opcode and Instruction Reference · ×1
+- x86 SIMD instruction listings · ×1
+- x86 assembly language · ×1
+- x86 debug register · ×1
+- x86 instruction listings · ×1
+- x86-64 · ×1
+- x86doc · ×1
+- x87 · ×1
+- x87 Additional Arithmetic Instructions · ×1
+- x87 Basic Arithmetic Instructions · ×1
+- x87 Basic Arithmetic Instructions with Stack Pop · ×1
+- x87 Floating-point Load/Store/Move Instructions · ×1
+- x87 Instructions added as part of SSE3 · ×1
+- x87 Instructions added in 80387 [ b ] · ×1
+- x87 Instructions added in Pentium Pro · ×1
+- x87 Integer Load/Store Instructions · ×1
+- x87 Non-Waiting Control Instructions added in 80287 · ×1
+- x87 Transcendental Instructions [ r ] · ×1
+

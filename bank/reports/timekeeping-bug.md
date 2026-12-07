@@ -196,6 +196,20 @@ scripts/bank/inbox-triage.py, newest last.
 - Rejected to design/inbox-rejected/timekeeping-bug.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
 
+### 2026-12-07 05:16 UTC (Sonnet; precision check 7/8; flagged (stayed in the Inbox): 2015 leap second (Only a model-memory suggestion with no source. It is a single occurrence of leap-second handling, and I am not sure it is a named bug the way the 2012 leap second is.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): Year 2010 problem, HFS+ 2040 date rollover, Year 0 problem, Year 1000 problem, Year 1582 problem, Year 1900 problem, Year 2100 problem.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 0.
+- Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:25 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): PlayStation 3 leap year bug.
+- Folded into an existing answer as an alias (1): Zune 30 leap-year freeze -> Zune leap-year freeze.
+- Rejected to design/inbox-rejected/timekeeping-bug.md: 36.
+- Left for you in the Inbox: 8 (8 unsure, 0 titles to name, 0 clash with a tiered name).
+
 ## Precision sample
 
 11/12 sampled answers are members (92%); 9/12 also have an acceptable tier. Not members: NTP era rollover (Duplicate of the NTP era rollover 2036 entry. It names the same family with the year dropped, so it is a variant of an existing answer.).

@@ -1,0 +1,113 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## timekeeping-bug · Name a timekeeping bug
+- 10th millennium BC · ×1
+- AD · ×1
+- API · ×1
+- API functions · ×1
+- Android 11 · ×1
+- Apollo Computer · ×1
+- Apple File System · ×1
+- Apple II · ×1
+- Azure Cosmos DB · ×1
+- BCD · ×1
+- Binary storage related · ×1
+- Boeing 787 · ×1
+- C# programming language · ×1
+- C++ · ×1
+- CD-ROM · ×1
+- COS-310 · ×1
+- Classic Mac OS · ×1
+- Cosmos DB · ×1
+- Crystal Reports 8.5 · ×1
+- DR-DOS · ×1
+- Data General Nova · ×1
+- Decimal or BCD storage related · ×1
+- Deep Impact · ×1
+- Düsseldorf Airport · ×1
+- EA Sports WRC · ×1
+- EFTPOS · ×1
+- FAT filesystem · ×1
+- FAT filesystems · ×1
+- Federal Aviation Administration · ×1
+- GNU Core Utilities · ×1
+- GPS navigation · ×1
+- GPS § Timekeeping · ×1
+- Go programming language's · ×1
+- HCL Notes · ×1
+- HFS · ×1
+- HFS+ · ×1
+- Hexadecimal storage related · ×1
+- IBM System/370 · ×1
+- IBM mainframes · ×1
+- Japanese calendar era bug · ×1
+- John Herschel · ×1
+- Leap year problem · ×1
+- Learn how and when to remove this message · ×1
+- Long Now Foundation · ×1
+- MS-DOS · ×1
+- Macintosh epoch · ×1
+- Magic number · ×1
+- Magic string · ×1
+- Microsoft Excel · ×1
+- Microsoft Exchange · ×1
+- Microsoft Mail · ×1
+- Microsoft Outlook · ×1
+- Microsoft Schedule+ · ×1
+- Microsoft dashboard · ×1
+- Minguo calendar · ×1
+- Motorola 68000 · ×1
+- NET · ×1
+- Network Time Protocol § Timestamps · ×1
+- Nokia X2-00 · ×1
+- OS/8 · ×1
+- One UI 3.0 update · ×1
+- PDB format · ×1
+- PDP-10 · ×1
+- PDP-8 · ×1
+- Payment card readers · ×1
+- PlayStation 3 · ×1
+- Power Automate · ×1
+- QEMU · ×1
+- SAS · ×1
+- Series 40 · ×1
+- Shōwa era · ×1
+- Sierra Entertainment · ×1
+- Sierra's Creative Interpreter · ×1
+- Single UNIX Specification · ×1
+- Star Wars Jedi · ×1
+- TOPS-10 · ×1
+- Talgo AVRIL · ×1
+- Theatrhythm Final Bar Line · ×1
+- Time computing problems · ×1
+- Time computing problems Epoch · ×1
+- UDF · ×1
+- UI · ×1
+- UT · ×1
+- UTC · ×1
+- UUID · ×1
+- Ubuntu 25.10 · ×1
+- Unix epoch · ×1
+- Unix time · ×1
+- Version 3 of the SFTP protocol · ×1
+- Windows Mobile · ×1
+- Windows PowerShell · ×1
+- Xbox 360 · ×1
+- Xbox Live · ×1
+- Year 0 problem · ×1
+- Year 1000 problem · ×1
+- Year 1582 problem · ×1
+- Year 1900 problem · ×1
+- Year 1993 · ×1
+- Year 2007 problem · ×1
+- Year 2011 problem · ×1
+- Year 2042 problem · ×1
+- Year 2100 problem · ×1
+- Year 2108 problem · ×1
+- Years 32,768 and 65,536 problems · ×1
+- ZIP files · ×1
+- macOS X Snow Leopard · ×1
+- proleptic Gregorian calendar · ×1
+- second GPS week number rollover · ×1
+- the Earth's speed of rotation is gradually slowing down · ×1
+- § Year 2040 · ×1

@@ -1,0 +1,491 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## ode-solver · Name an ODE solver
+- 10.1007/BF01963532 · ×1
+- 10.7146/math.scand.a-10454 · ×1
+- 1996fcna.book.....I · ×1
+- :BCG · ×1
+- :Dense · ×1
+- :TFQMR · ×1
+- =true · ×1
+- ADTypes · ×1
+- APIs Common Interface API · ×1
+- ARKODE manual · ×1
+- Adams-Bashforth / Adaptive Adams · ×1
+- Adams-Bashforth Explicit Methods · ×1
+- Adaptive Exponential Rosenbrock Methods · ×1
+- Adaptive step size Adams explicit Methods · ×1
+- Additional Features Jacobians · ×1
+- Additional Tutorials · ×1
+- Advanced Spiking Neural Systems · ×1
+- Algorithm Development and Testing · ×1
+- Analysis Tools ParameterizedFunctions · ×1
+- AutoDP5 · ×1
+- BOGACKI_SHAMPINE_4_2_3 : · ×1
+- BS3 · ×1
+- BVP Problems · ×1
+- BVP Solvers · ×1
+- Back to main page · ×1
+- Basic Nonstiff Methods · ×1
+- Basics Overview of DifferentialEquations.jl · ×1
+- Beeman's algorithm · ×1
+- Bibcode · ×1
+- Bifurcation Analysis · ×1
+- Bogacki–Shampine method · ×1
+- Boundary Value Problems · ×1
+- BoundaryValueDiffEq · ×1
+- Butcher · ×1
+- CASH_5_2_4 · ×1
+- CASH_5_3_4 · ×1
+- CASH_KARP_6_4_5 · ×1
+- Callback Library · ×1
+- Cash4 · ×1
+- Cash–Karp method · ×1
+- CatalystNetworkAnalysis · ×1
+- Cedar EDA · ×1
+- Chemical Reactions · ×1
+- Classical Physics Models · ×1
+- Code Optimization for Differential Equations · ×1
+- ColPrac · ×1
+- Common Interface API · ×1
+- Common Solver Options · ×1
+- Commutative Noise Methods · ×1
+- CompositeAlgorithm · ×1
+- Conditional Dosing in Pharmacometrics · ×1
+- Continuous-Time Jump Processes and Gillespie Methods · ×1
+- Controller API · ×1
+- Crank-Nicolson method · ×1
+- Crank–Nicolson method · ×1
+- DAE Initialization · ×1
+- DAE Problems · ×1
+- DAE Solvers · ×1
+- DDE Problems · ×1
+- DDE Solvers · ×1
+- DataDrivenDiffEq · ×1
+- DataInterpolations · ×1
+- DataInterpolationsND · ×1
+- DecFP · ×1
+- DeepEquilibriumNetworks · ×1
+- Default algorithm chooser · ×1
+- Delay Differential Equations · ×1
+- Delay differential equation solvers · ×1
+- Developer API · ×1
+- DiffEq Developer Documentation · ×1
+- DiffEq-Specific Array Types · ×1
+- DiffEqBase API · ×1
+- DiffEqNoiseProcess · ×1
+- DiffEqParamEstim · ×1
+- DifferenceEquations · ×1
+- Differential Algebraic Equations · ×1
+- DifferentialEquations · ×1
+- Digital energy gain · ×1
+- Discrete Problems · ×1
+- Discrete Solvers · ×1
+- Domain Modeling Tools Multi-Scale Models · ×1
+- Dormand–Prince method · ×1
+- Dyad · ×1
+- Dynamical ODE Solvers OrdinaryDiffEqRKN · ×1
+- EPIRK5P1 · ×1
+- EPIRK5P2 · ×1
+- ETDRK2 · ×1
+- ETDRK3 · ×1
+- ETDRK4 · ×1
+- EasyModelAnalysis · ×1
+- EllipsisNotation · ×1
+- Event Handling and Callback Functions · ×1
+- Examples Beginner Classical Physics Models · ×1
+- Exp4 · ×1
+- Explicit · ×1
+- Explicit Extrapolation · ×1
+- Explicit Multistep Methods · ×1
+- Explicit Runge-Kutta · ×1
+- Explicit Runge-Kutta Methods · ×1
+- Explicit Solvers OrdinaryDiffEqTsit5 · ×1
+- Exponential Euler · ×1
+- Exponential RK / EPIRK / Adaptive Exp Rosenbrock · ×1
+- Exponential Runge-Kutta Methods · ×1
+- Exponential integrator · ×1
+- ExponentialUtilities · ×1
+- Exprb32 · ×1
+- Exprb43 · ×1
+- Extended SciML Tutorials · ×1
+- External Modeling Packages · ×1
+- External Wrappers Sundials.jl · ×1
+- Extra Details Timestepping Method Descriptions · ×1
+- Extra Options · ×1
+- FEHLBERG_13_7_8 · ×1
+- FEHLBERG_6_4_5 · ×1
+- FEniCS · ×1
+- FSAL · ×1
+- Family · ×1
+- Financial Models · ×1
+- FindFirstFunctions · ×1
+- Finding Maxima and Minima of ODEs Solutions · ×1
+- FiniteStateProjection · ×1
+- FiniteVolumeMethod · ×1
+- FiniteVolumeMethod1D · ×1
+- First-order methods · ×1
+- Forest Ray Moulton · ×1
+- Francis Bashforth · ×1
+- Frequently Asked Questions · ×1
+- Full List of Methods · ×1
+- Fully Implicit DAE Solvers OrdinaryDiffEqBDF · ×1
+- Fully-Implicit Runge-Kutta Methods · ×1
+- Function-map / DiscreteProblem default · ×1
+- FunctionProperties · ×1
+- GICrankNicholson · ×1
+- GIEuler · ×1
+- GIGLRK · ×1
+- GIHeun2 · ×1
+- GIHeun3 · ×1
+- GIImplicitMidpoint · ×1
+- GIKraaijevangerSpijker · ×1
+- GIKutta · ×1
+- GIRK4 · ×1
+- GIRK416 · ×1
+- GIRK438 · ×1
+- GIRunge · ×1
+- GISRK3 · ×1
+- GISSPRK3 · ×1
+- GRK4T · ×1
+- Gauss-Legendre methods · ×1
+- Gauss–Legendre method · ×1
+- General linear methods · ×1
+- GeometricIntegrators.jl · ×1
+- Germund Dahlquist · ×1
+- Getting Started with Differential Equations in Julia · ×1
+- Global Sensitivity Analysis · ×1
+- GlobalSensitivity · ×1
+- HEUN_EULER_2_1_2 · ×1
+- HNV · ×1
+- Hairer · ×1
+- Hairer4 · ×1
+- High Weak Order Methods · ×1
+- High-order RK · ×1
+- Higher-order methods · ×1
+- Highest averages method · ×1
+- Home · ×1
+- I/O · ×1
+- ID · ×1
+- IMEX Solvers OrdinaryDiffEqIMEXMultistep · ×1
+- IRKGaussLegendre · ×1
+- IRKGaussLegendre.jl · ×1
+- ISBN · ×1
+- ISSN · ×1
+- Implicit Extrapolation · ×1
+- Implicit Methods for Stiff SDEs · ×1
+- Implicit SSPRK · ×1
+- Implicit Solvers OrdinaryDiffEqSDIRK · ×1
+- Integrator Interface · ×1
+- Iterative methods · ×1
+- JSTOR · ×1
+- John Couch Adams · ×1
+- Julia Programming Language · ×1
+- Jump Diffusion Equations · ×1
+- Jump Diffusion Tau-Leaping Methods for Jump-Diffusion · ×1
+- Jump Problem and Jump Diffusion Solvers · ×1
+- Jump Problems · ×1
+- KVAERNO_4_2_3 · ×1
+- KVAERNO_5_3_4 · ×1
+- KVAERNO_7_4_5 · ×1
+- L-stable · ×1
+- LHLFactorization · ×1
+- Lagrange formula · ×1
+- Lax equivalence theorem · ×1
+- Leapfrog integration · ×1
+- LightweightStats · ×1
+- Linear multistep method · ×1
+- List of Supplied Tableaus · ×1
+- Lobatto quadrature rule · ×1
+- Local Sensitivity Analysis · ×1
+- Low Dependency Usage · ×1
+- Low-Storage Methods · ×1
+- Low-Storage RK · ×1
+- Lévy Area and Iterated Stochastic Integrals · ×1
+- MATLABDiffEq.ode113 · ×1
+- MATLABDiffEq.ode15i · ×1
+- MATLABDiffEq.ode15s · ×1
+- MATLABDiffEq.ode23 · ×1
+- MATLABDiffEq.ode23s · ×1
+- MATLABDiffEq.ode23t · ×1
+- MATLABDiffEq.ode23tb · ×1
+- MATLABDiffEq.ode45 · ×1
+- Maple-file · ×1
+- Mass Matrix DAE Solvers OrdinaryDiffEqRosenbrock · ×1
+- Mass Matrix and Fully Implicit DAE Solvers · ×1
+- MathML · ×1
+- Mathematics of Sensitivity Analysis · ×1
+- Matrix-Free Linear Operators with SciMLOperators.jl · ×1
+- Methods of order 6 · ×1
+- Methods of order 7 · ×1
+- Methods of order 8 · ×1
+- Milne · ×1
+- Misc Solvers Miscellaneous Methods · ×1
+- Misc Solvers Miscellaneous Solvers · ×1
+- Miscellaneous Methods · ×1
+- Miscellaneous Solvers · ×1
+- ModelOrderReduction · ×1
+- ModelingToolkitCourse · ×1
+- Moulton · ×1
+- Multi-Scale Models · ×1
+- MultiScaleArrays · ×1
+- Multistep Methods · ×1
+- Name · ×1
+- Neural Networks · ×1
+- NeuralLinearSolve · ×1
+- Newmark-beta method · ×1
+- Noise Processes · ×1
+- Non-Stiff Problems · ×1
+- Non-autonomous Linear ODE / Lie Group ODE Solvers · ×1
+- Non-autonomous Linear ODE / Lie Group ODE Solvers » · ×1
+- Non-autonomous Linear ODE / Lie Group Problems · ×1
+- Nonstiff Solvers Basic Nonstiff Methods · ×1
+- Numerical integration · ×1
+- ODE Problems · ×1
+- ODE Solvers · ×1
+- ODE Solvers Packages · ×1
+- ODE Solvers Recommended Methods · ×1
+- ODE.jl · ×1
+- Order 4 · ×1
+- Order 5 · ×1
+- Order 6 · ×1
+- Order 7 · ×1
+- Order 8 · ×1
+- Ordinary Differential Equations · ×1
+- OrdinaryDiffEq.jl for Non-Stiff Equations · ×1
+- OrdinaryDiffEq.jl for Stiff Equations · ×1
+- OrdinaryDiffEqCore API · ×1
+- OrgMaintenanceScripts · ×1
+- Overview of DifferentialEquations.jl · ×1
+- PDEBase · ×1
+- PDIRK44 · ×1
+- Package · ×1
+- Parallel DIRK · ×1
+- Parallel Diagonally Implicit Runge-Kutta Methods · ×1
+- Parallel Ensemble Simulations · ×1
+- Parallel Explicit RK · ×1
+- Parallel Explicit Runge-Kutta Methods · ×1
+- Parallelized DIRK Methods · ×1
+- Parallelized Explicit Extrapolation Methods · ×1
+- Parallelized Implicit Extrapolation Methods · ×1
+- Parameter Estimation and Bayesian Analysis · ×1
+- ParameterizedFunctions · ×1
+- Physical Models · ×1
+- Planting Space · ×1
+- Plot Functions · ×1
+- Pre-Built Stiffness Detecting and Auto-Switching Algorithms · ×1
+- PreallocationTools · ×1
+- ProbNumDiffEq.jl · ×1
+- Problem Interface · ×1
+- Problem Types Discrete Problems · ×1
+- ProcessSimulator · ×1
+- Progress Bar Integration · ×1
+- PubChem · ×1
+- Pumas · ×1
+- PureKLU · ×1
+- Pyomo · ×1
+- QBDF · ×1
+- Qerr · ×1
+- RK_44 · ×1
+- RK_44a · ×1
+- RK_44b · ×1
+- RK_45 · ×1
+- RK_56 · ×1
+- RK_56a · ×1
+- RK_56b · ×1
+- RK_67 · ×1
+- RK_67a · ×1
+- RK_67b · ×1
+- RK_79 · ×1
+- RK_79d · ×1
+- RK_79e · ×1
+- RK_8_11 · ×1
+- RODE Problems · ×1
+- RODE Solvers · ×1
+- Random Ordinary Differential Equations · ×1
+- Rational poins on RK_56a · ×1
+- Recommended Methods · ×1
+- RecursiveArrayTools · ×1
+- Related · ×1
+- ReservoirComputing · ×1
+- RespecializeParams · ×1
+- Rosenbrock / Rosenbrock-W · ×1
+- Rosenbrock Methods · ×1
+- Rosenbrock-W Methods · ×1
+- Runge–Kutta methods · ×1
+- S2CID · ×1
+- SAYFY_ABURUB_6_3_4 · ×1
+- SDAE Problems · ×1
+- SDAE Solvers · ×1
+- SDDE Problems · ×1
+- SDDE Solvers · ×1
+- SDE Problems · ×1
+- SDE Solvers · ×1
+- SDIRK Methods · ×1
+- SDIRK2 · ×1
+- SDIRK_2_1_2 · ×1
+- SDIRK_5_3_4 · ×1
+- SRA/SRI Methods · ×1
+- SSPRK family · ×1
+- SciMLExpectations · ×1
+- SciMLSensitivity · ×1
+- SciPyDiffEq.LSODA · ×1
+- SciPyDiffEq.RK23 · ×1
+- SciPyDiffEq.RK45 · ×1
+- SciPyDiffEq.Radau · ×1
+- Second-order methods · ×1
+- Semi-Implicit Solvers OrdinaryDiffEqRosenbrock · ×1
+- Semi-implicit Euler · ×1
+- Semilinear ODE Solvers OrdinaryDiffEqExponentialRK · ×1
+- Simulating the Outer Solar System · ×1
+- Solution Handling · ×1
+- Solver Algorithms · ×1
+- Solver Algorithms Discrete Solvers · ×1
+- Solver Benchmarks · ×1
+- Solver Compatibility Chart · ×1
+- Solver Package APIs Native Julia Solvers DelayDiffEq.jl · ×1
+- Solving Large Stiff Equations · ×1
+- Solving Stiff Equations · ×1
+- SparseBandedMatrices · ×1
+- Special Properties of Stiff Integrators · ×1
+- Spiking Neural Systems · ×1
+- Split ODE Problems · ×1
+- Split ODE Solvers · ×1
+- Split-Step Methods for Fully Stiff Problems · ×1
+- Springer-Verlag · ×1
+- Stabilized Explicit · ×1
+- Stabilized Explicit Methods · ×1
+- Stabilized Methods · ×1
+- Static · ×1
+- StaticArrayInterface · ×1
+- Steady State Problems · ×1
+- Steady State Solvers · ×1
+- SteadyStateDiffEq · ×1
+- Stiff Problems · ×1
+- Stiff Solvers Implicit Methods for Stiff SDEs · ×1
+- Stochastic Differential Equations · ×1
+- Stochastic Utilities Stochastic solver API · ×1
+- Stochastic solver API · ×1
+- Sundials detailed solver API page · ×1
+- SymbolicAnalysis · ×1
+- SymbolicIntegration · ×1
+- Symplectic RK · ×1
+- Symplectic integrator · ×1
+- Süli & Mayers 2003 · ×1
+- TRBDF2_3_3_2 · ×1
+- Tableau Method · ×1
+- TanYam7 · ×1
+- Tau-Leaping Methods for Jump-Diffusion · ×1
+- TaylorIntegration.jl · ×1
+- The Kepler Problem · ×1
+- The SciML Benchmarks · ×1
+- Theory · ×1
+- Timestepping Method Descriptions · ×1
+- Translations from MATLAB/Python/R · ×1
+- Trapezoidal rule · ×1
+- Tsit5 / AutoTsit5 · ×1
+- Tutorials Code Optimization for Differential Equations · ×1
+- Tutorials Ordinary Differential Equations · ×1
+- Uncertainty Quantification · ×1
+- Unknown Stiffness Problems · ×1
+- Usage · ×1
+- VERNER_8_5_6 · ×1
+- Veldd4 · ×1
+- Velds4 · ×1
+- Verbosity Specification with SciMLLogging.jl · ×1
+- Verlet integration · ×1
+- Verner / AutoVern · ×1
+- Weak SDE solver API · ×1
+- Yoshida · ×1
+- ZONNEVELD_5_3_4 · ×1
+- adaptive · ×1
+- adaptive stepsize · ×1
+- backward Euler method · ×1
+- capillary action · ×1
+- citation · ×1
+- collocation methods · ×1
+- convergence · ×1
+- deSolveDiffEq.adams · ×1
+- deSolveDiffEq.bdf · ×1
+- deSolveDiffEq.bdf_d · ×1
+- deSolveDiffEq.daspk · ×1
+- deSolveDiffEq.euler · ×1
+- deSolveDiffEq.impAdams · ×1
+- deSolveDiffEq.jl · ×1
+- deSolveDiffEq.lsoda · ×1
+- deSolveDiffEq.lsodar · ×1
+- deSolveDiffEq.lsode · ×1
+- deSolveDiffEq.lsodes · ×1
+- deSolveDiffEq.ode23 · ×1
+- deSolveDiffEq.ode45 · ×1
+- deSolveDiffEq.radau · ×1
+- deSolveDiffEq.rk4 · ×1
+- deSolveDiffEq.vode · ×1
+- densetype · ×1
+- discontinuous collocation methods · ×1
+- discrete variables need to be updated appropriately · ×1
+- documentation for ForwardDiff.jl for details · ×1
+- doi · ×1
+- doi:10.1016/0771-050X · ×1
+- doi:10.1145/79505.79507 · ×1
+- elliptic curve · ×1
+- ex_rk_56a.txt · ×1
+- ex_rk_67.txt · ×1
+- global error · ×1
+- https://octave.sourceforge.io · ×1
+- https://www.mathworks.com/ · ×1
+- if and only if · ×1
+- implicit methods · ×1
+- improve · ×1
+- init_order=5 · ×1
+- initial value problems · ×1
+- inline citations · ×1
+- integer · ×1
+- introducing · ×1
+- linear combination · ×1
+- link · ×1
+- list of references · ×1
+- local truncation error · ×1
+- max_order=10 · ×1
+- mstep · ×1
+- ode23 –> BS3 · ×1
+- ode23t –> Trapezoid · ×1
+- ode23tb –> TRBDF2 · ×1
+- one-step method · ×1
+- ordinary differential equation · ×1
+- predictor-corrector · ×1
+- premade tableau source code · ×1
+- recurrence relation · ×1
+- related reading · ×1
+- res_8.txt · ×1
+- rk23bs · ×1
+- rk45ck · ×1
+- rk45dp6 · ×1
+- rk45dp7 · ×1
+- rk78dp · ×1
+- rkMethod · ×1
+- rkMethod {deSolve} · ×1
+- rk_79.txt · ×1
+- rk_79e.txt · ×1
+- rk_8.txt · ×1
+- rk_methods.txt · ×1
+- seqeunce_factor = 2 · ×1
+- sequence_factor = 2 · ×1
+- solution to be found · ×1
+- stiff equations · ×1
+- symplectic integrator · ×1
+- text file · ×1
+- the CVODE manual · ×1
+- the MATLAB documentation · ×1
+- the developer docs · ×1
+- the manual page on solver specification · ×1
+- thomas.petzoldt@tu-dresden.de · ×1
+- threading=false · ×1
+- threading=true · ×1
+- trapezoidal rule · ×1
+- triangular · ×1
+- truncation error · ×1
+- zero-stable · ×1
+- « Discrete Solvers · ×1
+-  Edit on GitHub · ×1
+

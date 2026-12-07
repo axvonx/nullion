@@ -1,0 +1,73 @@
+--- gemini call, 15s, exit 0, prompt 1665 chars, stdout 4327 chars
+: false, "name": "Comparison of project management software", "tier": "heisenbug", "why": "A Wikipedia article title rather than a bug tracker."},
+  {"guess": "Content Management Systems", "member": false, "name": "Content Management Systems", "tier": "heisenbug", "why": "A software category, not a bug tracker."},
+  {"guess": "Customer Relationship Management", "member": false, "name": "Customer Relationship Management", "tier": "heisenbug", "why": "A software category, not a bug tracker."},
+  {"guess": "DNS", "member": false, "name": "DNS", "tier": "heisenbug", "why": "The Domain Name System protocol, not a bug tracker."},
+  {"guess": "Demo", "member": false, "name": "Demo", "tier": "heisenbug", "why": "A generic term, not a named bug tracker."},
+  {"guess": "Distributed bug tracking systems", "member": false, "name": "Distributed bug tracking systems", "tier": "heisenbug", "why": "A category of bug trackers rather than a specific named system."},
+  {"guess": "Docker", "member": false, "name": "Docker", "tier": "heisenbug", "why": "A containerization platform, not a bug tracker."},
+  {"guess": "Endeavour Software Project Management", "member": true, "name": "Endeavour Software Project Management", "tier": "heisenbug", "why": "An open-source project management and defect-tracking system."},
+  {"guess": "Federated Identity & Authentication", "member": false, "name": "Federated Identity & Authentication", "tier": "heisenbug", "why": "A software category, not a bug tracker."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1551 chars, stdout 4022 chars
+ "why": "This is Wikipedia maintenance template text, not a bug tracker."},
+  {"guess": "Learn how and when to remove this message", "member": false, "name": "Learn how and when to remove this message", "tier": "", "why": "This is Wikipedia maintenance template text, not a bug tracker."},
+  {"guess": "List of personal information managers", "member": false, "name": "List of personal information managers", "tier": "", "why": "This is a Wikipedia list article title, not a bug tracker."},
+  {"guess": "MIT", "member": false, "name": "MIT", "tier": "", "why": "MIT is a university or a software license, not a bug tracker."},
+  {"guess": "MPL-2.0", "member": false, "name": "MPL-2.0", "tier": "", "why": "MPL-2.0 is a software license, not a bug tracker."},
+  {"guess": "Maps and Global Positioning System", "member": false, "name": "Maps and Global Positioning System", "tier": "", "why": "This is a software category, not a bug tracker."},
+  {"guess": "Money", "member": false, "name": "Money", "tier": "", "why": "This is a general topic, not a bug tracker."},
+  {"guess": "Monitoring & Status Pages", "member": false, "name": "Monitoring & Status Pages", "tier": "", "why": "This is a software category, not a bug tracker."},
+  {"guess": "New BSD", "member": false, "name": "New BSD", "tier": "", "why": "New BSD is a software license, not a bug tracker."},
+  {"guess": "Nodejs", "member": false, "name": "Nodejs", "tier": "", "why": "Node.js is a JavaScript runtime, not a bug tracker."}
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1524 chars, stdout 4307 chars
+why": "VPN is a generic networking technology, not a bug tracker."},
+  {"guess": "Visual Studio Lab Management", "member": false, "name": "Visual Studio Lab Management", "tier": "heisenbug", "why": "Visual Studio Lab Management is a virtual test-environment management tool rather than a bug tracker."},
+  {"guess": "Website", "member": false, "name": "Website", "tier": "heisenbug", "why": "Website is a generic term, not a bug tracker."},
+  {"guess": "Wikis", "member": false, "name": "Wikis", "tier": "heisenbug", "why": "Wikis are collaborative documentation systems, not a named bug tracker."},
+  {"guess": "Years indicate the date of first stable release", "member": false, "name": "Years indicate the date of first stable release", "tier": "heisenbug", "why": "This is a Wikipedia table note, not a bug tracker."},
+  {"guess": "ZPL-2.0", "member": false, "name": "ZPL-2.0", "tier": "heisenbug", "why": "ZPL-2.0 is the Zope Public License, not a bug tracker."},
+  {"guess": "Zammad", "member": true, "name": "Zammad", "tier": "race", "why": "Zammad is an open-source helpdesk and issue-tracking system."},
+  {"guess": "adding citations to reliable sources", "member": false, "name": "adding citations to reliable sources", "tier": "heisenbug", "why": "This is Wikipedia maintenance text, not a bug tracker."},
+  {"guess": "asset management", "member": false, "name": "asset management", "tier": "heisenbug", "why": "Asset management is a generic software category, not a named bug tracker."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1405 chars, stdout 3529 chars
+neric phrase, not a named bug tracker."},
+  {"guess": "improve this article", "member": false, "name": "improve this article", "tier": "", "why": "A Wikipedia editing prompt, not a bug tracker."},
+  {"guess": "index of all projects", "member": false, "name": "index of all projects", "tier": "", "why": "A generic phrase, not a named bug tracker."},
+  {"guess": "inline citations", "member": false, "name": "inline citations", "tier": "", "why": "A referencing concept, not a bug tracker."},
+  {"guess": "integrated Asset Management", "member": false, "name": "integrated Asset Management", "tier": "", "why": "A generic IT management concept, not a named bug tracker."},
+  {"guess": "issue", "member": false, "name": "issue", "tier": "", "why": "A generic noun, not a named bug tracker."},
+  {"guess": "issue tracking systems", "member": false, "name": "issue tracking systems", "tier": "", "why": "A generic category name rather than a specific bug tracker."},
+  {"guess": "knowledge base", "member": false, "name": "knowledge base", "tier": "", "why": "A generic software category, not a named bug tracker."},
+  {"guess": "mirror", "member": false, "name": "mirror", "tier": "", "why": "A generic term, not a named bug tracker."},
+  {"guess": "more citations", "member": false, "name": "more citations", "tier": "", "why": "A Wikipedia maintenance tag, not a bug tracker."},
+  {"guess": "news", "member": false, "name": "news", "tier": "", "why": "A generic noun, not a named bug tracker."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1316 chars, stdout 2933 chars
+},
+  {"guess": "service desk", "member": false, "name": "service desk", "tier": "", "why": "A generic IT support term rather than a specific named bug tracker."},
+  {"guess": "software bugs", "member": false, "name": "software bugs", "tier": "", "why": "The subject tracked by bug trackers, not a bug tracker itself."},
+  {"guess": "software development", "member": false, "name": "software development", "tier": "", "why": "A broad engineering field, not a bug tracker."},
+  {"guess": "sphinx", "member": false, "name": "sphinx", "tier": "", "why": "A documentation generator, not a bug tracker."},
+  {"guess": "synthesis", "member": false, "name": "synthesis", "tier": "", "why": "A generic concept, not a bug tracker."},
+  {"guess": "talk page", "member": false, "name": "talk page", "tier": "", "why": "A wiki discussion feature, not a bug tracker."},
+  {"guess": "transcluded", "member": false, "name": "transcluded", "tier": "", "why": "A templating or wiki inclusion concept, not a bug tracker."},
+  {"guess": "verifiably mention", "member": false, "name": "verifiably mention", "tier": "", "why": "A generic phrase, not a bug tracker."},
+  {"guess": "verifying", "member": false, "name": "verifying", "tier": "", "why": "A generic verb, not a bug tracker."},
+  {"guess": "view", "member": false, "name": "view", "tier": "", "why": "A generic term, not a bug tracker."},
+  {"guess": "wizard", "member": false, "name": "wizard", "tier": "", "why": "A generic UI pattern, not a bug tracker."}
+]
+
+

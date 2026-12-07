@@ -1,0 +1,1988 @@
+# Missed-guess triage: gradient-based-optimizer.md (2026-12-06)
+
+## gradient-based-optimizer · Name a gradient-based optimizer
+
+- API (×1): not an answer: A generic word for an interface, not a named gradient-based optimizer.
+- AUC (×1): not an answer: A classification metric (area under the ROC curve), not an optimizer.
+- Abort (×1): not an answer: A generic control-flow term, not an optimizer.
+- AbortedError (×1): not an answer: An exception class, not an optimizer.
+- About (×1): not an answer: A common English word, not an optimizer.
+- Abs (×1): not an answer: An absolute-value operation, not an optimizer.
+- AbstractRNNCell (×1): not an answer: A base class for recurrent cells, not an optimizer.
+- AccumulateNV2 (×1): not an answer: A TensorFlow op for summing tensors, not an optimizer.
+- AccumulatorApplyGradient (×1): not an answer: A TensorFlow gradient-accumulator op, not a named optimizer.
+- AccumulatorNumAccumulated (×1): not an answer: A TensorFlow accumulator op, not an optimizer.
+- AccumulatorSetGlobalStep (×1): not an answer: A TensorFlow accumulator op, not an optimizer.
+- Accuracy (×1): not an answer: A evaluation metric, not an optimizer.
+- Acos (×1): not an answer: An arccosine function, not an optimizer.
+- Acosh (×1): not an answer: An inverse hyperbolic cosine function, not an optimizer.
+- Activation (×1): not an answer: A neural-network layer concept, not an optimizer.
+- AdagradMomentum (×1): **to the Inbox** as AdagradMomentum (heisenbug): TensorFlow TPU embedding exposes AdagradMomentumParameters, a named Adagrad-with-momentum update rule.
+- AdamOptimizer (×1): the model's name 'Adam' is already in the bank: TensorFlow's tf.compat.v1.train.AdamOptimizer is the library class for the Adam optimizer.
+- AdamParameters (×1): **to the Inbox** as AdamParameters (heisenbug): TensorFlow TPU embedding config class for the Adam update rule.
+- Add (×1): not an answer: An elementwise addition op, not an optimizer.
+- AddManySparseToTensorsMap (×1): not an answer: A TensorFlow sparse-tensor op, not an optimizer.
+- AddN (×1): not an answer: A TensorFlow op that sums a list of tensors, not an optimizer.
+- AddV2 (×1): not an answer: A TensorFlow addition op, not an optimizer.
+- AdjustContrast (×1): not an answer: An image-processing op, not an optimizer.
+- AdjustHue (×1): not an answer: An image-processing op, not an optimizer.
+- AdviceProto (×1): not an answer: A protobuf message type, not an optimizer.
+- AdviceProto.CheckersEntry (×1): not an answer: A protobuf message type, not an optimizer.
+- Algorithm (×1): not an answer: A generic word, not a named optimizer.
+- Algorithms (×1): not an answer: A generic word, not a named optimizer.
+- All (×1): not an answer: Not an optimizer name.
+- AllToAll (×1): not an answer: A distributed communication op, not an optimizer.
+- AlphaDropout (×1): not an answer: A regularization layer, not an optimizer.
+- Amazon (×1): not an answer: A company name, not an optimizer.
+- Analyzer (×1): not an answer: Not an optimizer name.
+- Angle (×1): not an answer: Not an optimizer name.
+- AnonymousMultiDeviceIterator (×1): not an answer: A TensorFlow dataset iterator op, not an optimizer.
+- AnonymousMultiDeviceIteratorV3 (×1): not an answer: A TensorFlow dataset iterator op, not an optimizer.
+- AnonymousMutableDenseHashTable (×1): not an answer: A TensorFlow hash table op, not an optimizer.
+- AnonymousMutableHashTable (×1): not an answer: A TensorFlow hash table op, not an optimizer.
+- AnonymousMutableHashTableOfTensors (×1): not an answer: A TensorFlow hash table op, not an optimizer.
+- AnonymousRandomSeedGenerator (×1): not an answer: A TensorFlow random seed op, not an optimizer.
+- Any (×1): not an answer: A generic word, not an optimizer name.
+- Apple (×1): not an answer: A company name, not an optimizer.
+- Apply Updates optax.apply_updates (×1): not an answer: A utility function that applies updates, not an optimizer.
+- ApplyAdaMax (×1): the model's name 'Adamax' is already in the bank: TensorFlow's op for the Adamax optimizer from the Adam paper (Kingma & Ba, 2014).
+- ApplyAdadelta (×1): the model's name 'Adadelta' is already in the bank: TensorFlow's op for the Adadelta optimizer (Zeiler, 2012).
+- ApplyAdagrad (×1): the model's name 'Adagrad' is already in the bank: TensorFlow's op for the Adagrad optimizer (Duchi et al., 2011).
+- ApplyAdagradDA (×1): **to the Inbox** as AdagradDA (heisenbug): TensorFlow's op for Adagrad with dual averaging (Duchi et al., 2011).
+- ApplyAdagradV2 (×1): the model's name 'Adagrad' is already in the bank: TensorFlow's versioned op for the Adagrad optimizer with an epsilon term.
+- ApplyAdam (×1): the model's name 'Adam' is already in the bank: TensorFlow's op for the Adam optimizer (Kingma & Ba, 2014).
+- ApplyAddSign (×1): **to the Inbox** as AddSign (heisenbug): TensorFlow's op for the AddSign optimizer from Bello et al.'s Neural Optimizer Search (2017).
+- ApplyFtrl (×1): the model's name 'FTRL' is already in the bank: TensorFlow's kernel for FTRL-Proximal, a named online gradient optimizer (McMahan et al.).
+- ApplyFtrlV2 (×1): the model's name 'FTRL' is already in the bank: TensorFlow's FTRL kernel variant with L2 shrinkage, implementing the FTRL-Proximal optimizer.
+- ApplyMomentum (×1): the model's name 'Momentum' is already in the bank: TensorFlow's kernel for SGD with momentum, a named first-order optimizer.
+- ApplyPowerSign (×1): **to the Inbox** as PowerSign (heisenbug): TensorFlow's kernel for PowerSign, a named gradient-sign optimizer from Bello et al. 2017 (AddSign/PowerSign).
+- ApplyProximalGradientDescent (×1): the model's name 'Proximal Gradient Descent' is already in the bank: TensorFlow's kernel for proximal gradient descent, a named first-order optimizer with regularization.
+- ApplyRMSProp (×1): the model's name 'RMSProp' is already in the bank: TensorFlow's kernel for RMSProp, a named adaptive gradient optimizer by Tieleman and Hinton.
+- ApproxTopK (×1): not an answer: An approximate top-k selection op, not an optimizer.
+- ArgMax (×1): not an answer: An index-of-maximum operation, not an optimizer.
+- ArgMin (×1): not an answer: An index-of-minimum operation, not an optimizer.
+- ArgumentParser (×1): not an answer: A command-line parsing class, not an optimizer.
+- AsString (×1): not an answer: A type-conversion op, not an optimizer.
+- Asin (×1): not an answer: An arcsine function, not an optimizer.
+- Asinh (×1): not an answer: An inverse hyperbolic sine function, not an optimizer.
+- Assert (×1): not an answer: An assertion op, not an optimizer.
+- AssertCardinalityDataset (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- Asset (×1): not an answer: A TensorFlow saved-model asset type, not an optimizer.
+- Assign (×1): not an answer: A variable assignment op, not an optimizer.
+- AssignAdd (×1): not an answer: A variable increment op, not an optimizer.
+- AssignSub (×1): not an answer: A variable decrement op, not an optimizer.
+- AssignVariableXlaConcatND (×1): not an answer: An XLA variable-sharding op, not an optimizer.
+- Assignment problem optax.assignment.hungarian_algorithm (×1): not an answer: The Hungarian algorithm solves assignment problems and is not a gradient-based optimizer.
+- Atan (×1): not an answer: An arctangent function, not an optimizer.
+- Atan2 (×1): not an answer: A two-argument arctangent function, not an optimizer.
+- Atanh (×1): not an answer: An inverse hyperbolic tangent function, not an optimizer.
+- Attention (×1): not an answer: A neural network mechanism, not an optimizer.
+- AttrValue (×1): not an answer: It is a TensorFlow protobuf message type for node attributes, not an optimizer.
+- AudioSummary (×1): not an answer: It is a TensorFlow op for logging audio summaries, not an optimizer.
+- AudioSummaryV2 (×1): not an answer: It is a TensorFlow op for logging audio summaries, not an optimizer.
+- AutoShardPolicy (×1): not an answer: It is a TensorFlow tf.data enum for dataset sharding, not an optimizer.
+- AutotuneOptions (×1): not an answer: It is a TensorFlow tf.data options class for autotuning input pipelines, not an optimizer.
+- Average (×1): not an answer: It is a generic term, not a named gradient-based optimizer.
+- AvgPool (×1): not an answer: It is an average pooling layer operation, not an optimizer.
+- AvgPool3D (×1): not an answer: It is a 3D average pooling layer operation, not an optimizer.
+- AvgPool3DGrad (×1): not an answer: It is the gradient op for 3D average pooling, not an optimizer.
+- AvgPoolGrad (×1): not an answer: It is the gradient op for average pooling, not an optimizer.
+- Barrier (×1): not an answer: It is a TensorFlow synchronization primitive, not an optimizer.
+- BarrierClose (×1): not an answer: It is a TensorFlow barrier op, not an optimizer.
+- BarrierTakeMany (×1): not an answer: It is a TensorFlow barrier op, not an optimizer.
+- BaseListParser (×1): not an answer: It is a parser base class, not an optimizer.
+- BaseLogger (×1): not an answer: It is a logging base class, not an optimizer.
+- BasicLSTMCell (×1): not an answer: It is a recurrent network cell, not an optimizer.
+- BasicRNNCell (×1): not an answer: It is a recurrent network cell, not an optimizer.
+- Batch (×1): not an answer: It is a generic term for a training batch, not an optimizer.
+- BatchCholesky (×1): not an answer: It is a batched linear algebra op, not an optimizer.
+- BatchDataset (×1): not an answer: It is a tf.data dataset transformation, not an optimizer.
+- BatchDatasetV2 (×1): not an answer: It is a tf.data dataset transformation, not an optimizer.
+- BatchFFT (×1): not an answer: It is a batched Fourier transform op, not an optimizer.
+- BatchFFT2D (×1): not an answer: It is a batched 2D Fourier transform op, not an optimizer.
+- BatchFFT3D (×1): not an answer: It is a batched 3D Fourier transform op, not an optimizer.
+- BatchFunction (×1): not an answer: It is a TensorFlow op for batching function calls, not an optimizer.
+- BatchIFFT (×1): not an answer: A TensorFlow FFT op, not a gradient-based optimizer.
+- BatchIFFT2D (×1): not an answer: A TensorFlow FFT op, not a gradient-based optimizer.
+- BatchIFFT3D (×1): not an answer: A TensorFlow FFT op, not a gradient-based optimizer.
+- BatchMatMul (×1): not an answer: A TensorFlow matrix-multiplication op, not an optimizer.
+- BatchMatMulV2 (×1): not an answer: A TensorFlow matrix-multiplication op, not an optimizer.
+- BatchMatMulV3 (×1): not an answer: A TensorFlow matrix-multiplication op, not an optimizer.
+- BatchMatrixDiag (×1): not an answer: A TensorFlow matrix op, not an optimizer.
+- BatchMatrixTriangularSolve (×1): not an answer: A TensorFlow linear-algebra op, not an optimizer.
+- BatchNormWithGlobalNormalization (×1): not an answer: A TensorFlow normalization op, not an optimizer.
+- BatchNormWithGlobalNormalizationGrad (×1): not an answer: A TensorFlow gradient op for a normalization layer, not an optimizer.
+- BatchSvd (×1): not an answer: A TensorFlow SVD op, not an optimizer.
+- BatchToSpace (×1): not an answer: A TensorFlow tensor-reshaping op, not an optimizer.
+- BatchToSpaceND (×1): not an answer: A TensorFlow tensor-reshaping op, not an optimizer.
+- Benchmark (×1): not an answer: A generic term for performance measurement, not a named optimizer.
+- Bernoulli (×1): not an answer: A probability distribution, not an optimizer.
+- BesselI0 (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselI0e (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselI1 (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselI1e (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselJ0 (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselJ1 (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselK0 (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselK0e (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselK1 (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselK1e (×1): not an answer: A special mathematical function, not an optimizer.
+- BesselY0 (×1): not an answer: A TensorFlow math op for the Bessel Y0 function, not an optimizer.
+- BesselY1 (×1): not an answer: A TensorFlow math op for the Bessel Y1 function, not an optimizer.
+- BestExporter (×1): not an answer: A TensorFlow Estimator exporter class, not an optimizer.
+- Beta (×1): not an answer: A probability distribution or hyperparameter name, not a gradient-based optimizer.
+- Betainc (×1): not an answer: A TensorFlow op for the regularized incomplete beta function, not an optimizer.
+- BiasAdd (×1): not an answer: A TensorFlow op that adds a bias vector, not an optimizer.
+- BiasAddGrad (×1): not an answer: A TensorFlow gradient op for bias addition, not an optimizer.
+- BiasAddV1 (×1): not an answer: A legacy TensorFlow op for bias addition, not an optimizer.
+- Bidirectional (×1): not an answer: A Keras recurrent layer wrapper, not an optimizer.
+- BinaryAccuracy (×1): not an answer: A Keras metric, not an optimizer.
+- BinaryClassHead (×1): not an answer: A TensorFlow estimator head for binary classification, not an optimizer.
+- BinaryIoU (×1): not an answer: A Keras metric for intersection over union, not an optimizer.
+- Bincount (×1): not an answer: A TensorFlow op that counts integer occurrences, not an optimizer.
+- Bitcast (×1): not an answer: A TensorFlow op that reinterprets tensor bits, not an optimizer.
+- BitwiseAnd (×1): not an answer: A TensorFlow bitwise operation, not an optimizer.
+- BitwiseOr (×1): not an answer: A TensorFlow bitwise operation, not an optimizer.
+- BitwiseXor (×1): not an answer: A TensorFlow bitwise operation, not an optimizer.
+- BlockLSTM (×1): not an answer: A TensorFlow recurrent cell op, not an optimizer.
+- BlockLSTMGrad (×1): not an answer: A TensorFlow gradient op for BlockLSTM, not an optimizer.
+- BlockLSTMGradV2 (×1): not an answer: A TensorFlow gradient op for BlockLSTMV2, not an optimizer.
+- BlockLSTMV2 (×1): not an answer: A TensorFlow recurrent cell op, not an optimizer.
+- Blog (×1): not an answer: A web publication, not an optimizer.
+- BooleanFlag (×1): not an answer: A generic programming flag concept, not an optimizer.
+- BooleanParser (×1): not an answer: A parsing utility for boolean values, not an optimizer.
+- BoostedTreesAggregateStats (×1): not an answer: A TensorFlow boosted trees op, not a gradient-based optimizer.
+- BoostedTreesCalculateBestFeatureSplit (×1): not an answer: TensorFlow op for finding split candidates in gradient-boosted trees, not a parameter optimizer.
+- BoostedTreesCalculateBestFeatureSplitV2 (×1): not an answer: TensorFlow boosted-trees split op, not a gradient-based optimizer.
+- BoostedTreesCalculateBestGainsPerFeature (×1): not an answer: TensorFlow boosted-trees op that computes split gains, not an optimizer.
+- BoostedTreesCreateEnsemble (×1): not an answer: TensorFlow op that creates a tree ensemble resource, not an optimizer.
+- BoostedTreesCreateQuantileStreamResource (×1): not an answer: TensorFlow boosted-trees op for quantile sketches, not an optimizer.
+- BoostedTreesDeserializeEnsemble (×1): not an answer: TensorFlow op that loads a serialized tree ensemble, not an optimizer.
+- BoostedTreesEnsembleResourceHandleOp (×1): not an answer: TensorFlow op that creates a handle to an ensemble resource, not an optimizer.
+- BoostedTreesExampleDebugOutputs (×1): not an answer: TensorFlow boosted-trees debugging op, not an optimizer.
+- BoostedTreesFlushQuantileSummaries (×1): not an answer: TensorFlow boosted-trees op that flushes quantile summaries, not an optimizer.
+- BoostedTreesGetEnsembleStates (×1): not an answer: TensorFlow op that reads ensemble state, not an optimizer.
+- BoostedTreesMakeQuantileSummaries (×1): not an answer: TensorFlow boosted-trees op for building quantile summaries, not an optimizer.
+- BoostedTreesMakeStatsSummary (×1): not an answer: TensorFlow boosted-trees op that aggregates gradient statistics for trees, not a parameter optimizer.
+- BoostedTreesQuantileStreamResourceAddSummaries (×1): not an answer: TensorFlow boosted-trees quantile-stream op, not an optimizer.
+- BoostedTreesQuantileStreamResourceDeserialize (×1): not an answer: TensorFlow boosted-trees op that restores quantile stream state, not an optimizer.
+- BoostedTreesQuantileStreamResourceFlush (×1): not an answer: TensorFlow boosted-trees quantile-stream op, not an optimizer.
+- BoostedTreesQuantileStreamResourceGetBucketBoundaries (×1): not an answer: TensorFlow boosted-trees op that returns bucket boundaries, not an optimizer.
+- BoostedTreesQuantileStreamResourceHandleOp (×1): not an answer: TensorFlow op that creates a quantile-stream resource handle, not an optimizer.
+- BoostedTreesSerializeEnsemble (×1): not an answer: TensorFlow op that serializes a tree ensemble, not an optimizer.
+- BoostedTreesSparseAggregateStats (×1): not an answer: TensorFlow boosted-trees op for sparse statistics aggregation, not an optimizer.
+- BoostedTreesSparseCalculateBestFeatureSplit (×1): not an answer: TensorFlow boosted-trees split op for sparse features, not an optimizer.
+- BoostedTreesTrainingPredict (×1): not an answer: TensorFlow boosted-trees prediction op, not an optimizer.
+- BoostedTreesUpdateEnsemble (×1): not an answer: TensorFlow op that adds nodes to a tree ensemble, not a parameter optimizer.
+- BoostedTreesUpdateEnsembleV2 (×1): not an answer: TensorFlow boosted-trees ensemble-update op, not an optimizer.
+- BroadcastArgs (×1): not an answer: TensorFlow shape op that computes broadcast dimensions, not an optimizer.
+- BroadcastTo (×1): not an answer: TensorFlow op that broadcasts a tensor to a shape, not an optimizer.
+- Bucketize (×1): not an answer: A TensorFlow preprocessing op, not an optimizer.
+- Builder (×1): not an answer: A generic builder-pattern term, not an optimizer.
+- BytesList (×1): not an answer: A TensorFlow protobuf message type, not an optimizer.
+- BytesProducedStatsDataset (×1): not an answer: A TensorFlow data-pipeline stats dataset, not an optimizer.
+- C++ (×1): not an answer: A programming language, not an optimizer.
+- CSRSparseMatrixComponents (×1): not an answer: A TensorFlow sparse-matrix op, not an optimizer.
+- CSRSparseMatrixToSparseTensor (×1): not an answer: A TensorFlow sparse-matrix conversion op, not an optimizer.
+- CSVDataset (×1): not an answer: A TensorFlow data-loading class, not an optimizer.
+- CSVDatasetV2 (×1): not an answer: A TensorFlow data-loading class, not an optimizer.
+- CSVLogger (×1): not an answer: A Keras callback for logging metrics, not an optimizer.
+- CTCLoss (×1): not an answer: A loss function, not an optimizer.
+- CTCLossV2 (×1): not an answer: A loss function, not an optimizer.
+- CacheDataset (×1): not an answer: A data-pipeline caching class, not an optimizer.
+- CacheDatasetV2 (×1): not an answer: A data-pipeline caching class, not an optimizer.
+- Callable (×1): not an answer: A generic callable type, not an optimizer.
+- Callback (×1): not an answer: A generic training-hook concept, not an optimizer.
+- CallbackList (×1): not an answer: A Keras container of callbacks, not an optimizer.
+- CancelledError (×1): not an answer: An asyncio exception class, not an optimizer.
+- Case (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- Cast (×1): not an answer: A TensorFlow dtype-conversion op, not an optimizer.
+- Categorical (×1): not an answer: A probability distribution, not an optimizer.
+- Ceil (×1): not an answer: A math function, not an optimizer.
+- CenterCrop (×1): not an answer: An image-preprocessing layer, not an optimizer.
+- Character-level Transformer on Tiny Shakespeare (×1): not an answer: A model trained on a text dataset, not an optimizer.
+- CheckNumerics (×1): not an answer: A TensorFlow numerical-check op, not an optimizer.
+- CheckNumericsV2 (×1): not an answer: A TensorFlow numerical-check op, not an optimizer.
+- Checkpoint (×1): not an answer: A state-saving utility, not an optimizer.
+- CheckpointInputPipelineHook (×1): not an answer: A TensorFlow Estimator hook for input pipeline state, not an optimizer.
+- CheckpointView (×1): not an answer: A TensorFlow checkpoint-inspection class, not an optimizer.
+- Cholesky (×1): not an answer: A matrix factorization, not a gradient-based optimizer.
+- CholeskyGrad (×1): not an answer: A TensorFlow gradient op for Cholesky, not an optimizer.
+- ChooseFastestBranchDataset (×1): not an answer: A tf.data transformation, not an optimizer.
+- Client (×1): not an answer: A generic term for a networking or RPC client, not an optimizer.
+- ClipByValue (×1): not an answer: A gradient clipping operation, not a standalone optimizer.
+- ClusterDef (×1): not an answer: A TensorFlow protobuf cluster definition, not an optimizer.
+- ClusterResolver (×1): not an answer: A TensorFlow distributed-cluster component, not an optimizer.
+- ClusterSpec (×1): not an answer: A TensorFlow distributed-cluster description, not an optimizer.
+- CollectiveHints (×1): not an answer: A TensorFlow collective-communication hints class, not an optimizer.
+- CollectiveInitializeCommunicator (×1): not an answer: A TensorFlow collective op, not an optimizer.
+- CombinedNonMaxSuppression (×1): not an answer: A detection post-processing op, not an optimizer.
+- Combining Optimizers optax.chain (×1): not an answer: optax.chain is a combinator for composing transformations, not a named optimizer.
+- CommunicationImplementation (×1): not an answer: A TensorFlow collective communication enum, not an optimizer.
+- Community (×1): not an answer: A generic word with no optimizer meaning.
+- Complex (×1): not an answer: A complex-number type or generic term, not an optimizer.
+- ComplexAbs (×1): not an answer: A TensorFlow op computing complex magnitude, not an optimizer.
+- CompositeTensorVariantFromComponents (×1): not an answer: A TensorFlow tensor-construction op, not an optimizer.
+- CompositeTensorVariantToComponents (×1): not an answer: A TensorFlow tensor-decomposition op, not an optimizer.
+- CompressElement (×1): not an answer: A tf.data dataset-compression op, not an optimizer.
+- Concat (×1): not an answer: A tensor concatenation op, not an optimizer.
+- ConcatOffset (×1): not an answer: A TensorFlow gradient helper op for concatenation, not an optimizer.
+- ConcatV2 (×1): not an answer: A TensorFlow tensor-concatenation op, not an optimizer.
+- Concatenate (×1): not an answer: A Keras layer that joins tensors, not an optimizer.
+- ConditionalAccumulatorBase (×1): not an answer: A TensorFlow gradient-accumulation base class, not a named optimizer.
+- ConfigProto (×1): not an answer: A TensorFlow session configuration message, not an optimizer.
+- ConfigProto.DeviceCountEntry (×1): not an answer: A nested TensorFlow config map entry, not an optimizer.
+- ConfigProto.Experimental (×1): not an answer: A nested TensorFlow experimental config message, not an optimizer.
+- Conj (×1): not an answer: A TensorFlow complex-conjugate op, not an optimizer.
+- Const (×1): not an answer: A TensorFlow constant-tensor op, not an optimizer.
+- Constant (×1): not an answer: A Keras constant initializer, not an optimizer.
+- Constraint (×1): not an answer: A Keras weight-constraint base class, not an optimizer.
+- Contribute (×1): not an answer: A verb, not a named optimizer.
+- Contributing (×1): not an answer: A verb form, not a named optimizer.
+- ControlTrigger (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- Conv1D (×1): not an answer: A 1D convolution layer, not an optimizer.
+- Conv1DTranspose (×1): not an answer: A 1D transposed convolution layer, not an optimizer.
+- Conv2D (×1): not an answer: A 2D convolution layer, not an optimizer.
+- Conv2DTranspose (×1): not an answer: A 2D transposed convolution layer, not an optimizer.
+- Conv3D (×1): not an answer: A 3D convolution layer, not an optimizer.
+- Conv3DTranspose (×1): not an answer: A 3D transposed convolution layer, not an optimizer.
+- ConvLSTM1D (×1): not an answer: A convolutional recurrent layer, not an optimizer.
+- ConvLSTM2D (×1): not an answer: A convolutional recurrent layer, not an optimizer.
+- ConvLSTM3D (×1): not an answer: A convolutional recurrent layer, not an optimizer.
+- ConvNeXtBase (×1): not an answer: A convolutional image model architecture, not an optimizer.
+- ConvNeXtLarge (×1): not an answer: A convolutional image model architecture, not an optimizer.
+- ConvNeXtSmall (×1): not an answer: A convolutional image model architecture, not an optimizer.
+- ConvNeXtTiny (×1): not an answer: A convolutional neural network architecture, not an optimizer.
+- ConvNeXtXLarge (×1): not an answer: A convolutional neural network architecture, not an optimizer.
+- Converter (×1): not an answer: A generic term for a data or format conversion tool, not an optimizer.
+- Coordinator (×1): not an answer: A generic distributed-systems role, not an optimizer.
+- Copy (×1): not an answer: A generic data-copy operation, not an optimizer.
+- CopyHost (×1): not an answer: A memory-transfer operation, not an optimizer.
+- Cos (×1): not an answer: The cosine function, not an optimizer.
+- Cosh (×1): not an answer: The hyperbolic cosine function, not an optimizer.
+- CosineDecay (×1): not an answer: A learning-rate schedule, not an optimizer.
+- CountUpTo (×1): not an answer: A TensorFlow counter operation, not an optimizer.
+- Counter (×1): not an answer: A generic counting structure, not an optimizer.
+- CriticalSection (×1): not an answer: A concurrency primitive, not an optimizer.
+- CropAndResize (×1): not an answer: An image-cropping operation, not an optimizer.
+- Cropping1D (×1): not an answer: A Keras layer for cropping sequences, not an optimizer.
+- Cropping2D (×1): not an answer: A Keras layer for cropping images, not an optimizer.
+- Cropping3D (×1): not an answer: A Keras layer for cropping volumes, not an optimizer.
+- Cross (×1): not an answer: A generic term such as cross product or cross-entropy, not an optimizer.
+- CrossDeviceOps (×1): not an answer: A TensorFlow distribution utility, not an optimizer.
+- CrossReplicaSum (×1): not an answer: A TPU collective operation, not an optimizer.
+- CsvDataset (×1): not an answer: A TensorFlow data-loading class, not an optimizer.
+- CuDNNGRU (×1): not an answer: A recurrent neural network layer, not an optimizer.
+- CuDNNLSTM (×1): not an answer: A recurrent neural network layer, not an optimizer.
+- CudnnRNN (×1): not an answer: A cuDNN recurrent network primitive, not an optimizer.
+- CudnnRNNCanonicalToParams (×1): not an answer: A cuDNN parameter-conversion op, not an optimizer.
+- CudnnRNNCanonicalToParamsV2 (×1): not an answer: A cuDNN parameter-conversion op, not an optimizer.
+- CudnnRNNParamsToCanonical (×1): not an answer: It is a TensorFlow cuDNN RNN weight-conversion op, not an optimizer.
+- CudnnRNNParamsToCanonicalV2 (×1): not an answer: It is a TensorFlow cuDNN RNN weight-conversion op, not an optimizer.
+- CudnnRNNV2 (×1): not an answer: It is a TensorFlow cuDNN RNN op, not an optimizer.
+- CudnnRNNV3 (×1): not an answer: It is a TensorFlow cuDNN RNN op, not an optimizer.
+- Cumprod (×1): not an answer: It is a cumulative-product array operation, not an optimizer.
+- Cumsum (×1): not an answer: It is a cumulative-sum array operation, not an optimizer.
+- DEFINE (×1): not an answer: It is a flag-definition macro or prefix, not an optimizer.
+- DEFINE_alias (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_bool (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_enum (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_flag (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_float (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_integer (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_list (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_multi (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DEFINE_string (×1): not an answer: It is a command-line flag-definition helper, not an optimizer.
+- DNNClassifier (×1): not an answer: It is a TensorFlow estimator for classification, not an optimizer.
+- DNNEstimator (×1): not an answer: It is a generic TensorFlow estimator, not an optimizer.
+- DNNLinearCombinedClassifier (×1): not an answer: It is a TensorFlow estimator for classification, not an optimizer.
+- DNNLinearCombinedEstimator (×1): not an answer: It is a generic TensorFlow estimator, not an optimizer.
+- DNNLinearCombinedRegressor (×1): not an answer: It is a TensorFlow estimator for regression, not an optimizer.
+- DNNRegressor (×1): not an answer: It is a TensorFlow estimator for regression, not an optimizer.
+- DTensorDataset (×1): not an answer: It is a dataset class for distributed tensors, not an optimizer.
+- DType (×1): not an answer: It is a data-type descriptor, not an optimizer.
+- DVariable (×1): not an answer: It is not a named gradient-based optimizer in any known codebase or paper.
+- DataLossError (×1): not an answer: TensorFlow exception class, not an optimizer.
+- Dataset (×1): not an answer: Generic tf.data input-pipeline concept, not an optimizer.
+- DatasetCreator (×1): not an answer: Keras input-pipeline helper, not an optimizer.
+- DatasetSpec (×1): not an answer: TensorFlow type-spec class for datasets, not an optimizer.
+- DatasetToGraph (×1): not an answer: Internal TensorFlow dataset op, not an optimizer.
+- Dawsn (×1): not an answer: Dawson special function, not an optimizer.
+- DebugGradientRefIdentity (×1): not an answer: TensorFlow debug op, not an optimizer.
+- DebugIdentity (×1): not an answer: TensorFlow debug op, not an optimizer.
+- DebugIdentityV2 (×1): not an answer: TensorFlow debug op, not an optimizer.
+- DebugNanCount (×1): not an answer: TensorFlow debug op, not an optimizer.
+- DecodeBase64 (×1): not an answer: TensorFlow string-decoding op, not an optimizer.
+- DecodeBmp (×1): not an answer: TensorFlow image-decoding op, not an optimizer.
+- DecodeCSV (×1): not an answer: TensorFlow CSV-parsing op, not an optimizer.
+- DecodeGif (×1): not an answer: TensorFlow image-decoding op, not an optimizer.
+- DecodeImage (×1): not an answer: TensorFlow image-decoding op, not an optimizer.
+- DecodeJpeg (×1): not an answer: TensorFlow image-decoding op, not an optimizer.
+- DecodePaddedRaw (×1): not an answer: TensorFlow raw-decoding op, not an optimizer.
+- DecodePng (×1): not an answer: TensorFlow image-decoding op, not an optimizer.
+- DecodeProtoV2 (×1): not an answer: TensorFlow protobuf-decoding op, not an optimizer.
+- DecodeRaw (×1): not an answer: TensorFlow raw-bytes decoding op, not an optimizer.
+- DecodeWav (×1): not an answer: TensorFlow audio-decoding op, not an optimizer.
+- DeepCopy (×1): not an answer: Generic object-copy routine, not an optimizer.
+- DeleteIterator (×1): not an answer: TensorFlow iterator-resource op, not an optimizer.
+- DeleteMultiDeviceIterator (×1): not an answer: TensorFlow multi-device iterator op, not an optimizer.
+- DeleteRandomSeedGenerator (×1): not an answer: TensorFlow seed-generator resource op, not an optimizer.
+- Dense (×1): not an answer: A neural-network layer type, not an optimizer.
+- DenseBincount (×1): not an answer: A TensorFlow operation for counting values, not an optimizer.
+- DenseFeatures (×1): not an answer: A TensorFlow feature-column input layer, not an optimizer.
+- DenseHashTable (×1): not an answer: A hash-table data structure, not an optimizer.
+- DenseNet121 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- DenseNet169 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- DenseNet201 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- DenseToDenseSetOperation (×1): not an answer: A TensorFlow set-operation op, not an optimizer.
+- DenseToSparseBatchDataset (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- DenseToSparseSetOperation (×1): not an answer: A TensorFlow set-operation op, not an optimizer.
+- DepthToSpace (×1): not an answer: A tensor reshaping operation, not an optimizer.
+- DepthwiseConv1D (×1): not an answer: A depthwise convolution layer, not an optimizer.
+- DepthwiseConv2D (×1): not an answer: A depthwise convolution layer, not an optimizer.
+- DepthwiseConv2dNativeBackpropFilter (×1): not an answer: A TensorFlow gradient op for convolution filters, not an optimizer.
+- DepthwiseConv2dNativeBackpropInput (×1): not an answer: A TensorFlow gradient op for convolution inputs, not an optimizer.
+- Dequantize (×1): not an answer: A quantization operation, not an optimizer.
+- DestroyTemporaryVariable (×1): not an answer: A TensorFlow runtime op, not an optimizer.
+- DeterministicRandomTestTool (×1): not an answer: A testing utility, not an optimizer.
+- DeviceIndex (×1): not an answer: A device identifier concept, not an optimizer.
+- DeviceSpec (×1): not an answer: A TensorFlow device specification class, not an optimizer.
+- DeviceWrapper (×1): not an answer: A generic device wrapper, not an optimizer.
+- Diag (×1): not an answer: A matrix operation, not an optimizer.
+- DiagPart (×1): not an answer: A matrix operation, not an optimizer.
+- Dict (×1): not an answer: A Python type for mappings, not an optimizer.
+- Digamma (×1): not an answer: A special mathematical function, not an optimizer.
+- Dilation2D (×1): not an answer: A TensorFlow morphological op, not an optimizer.
+- Dilation2DBackpropFilter (×1): not an answer: A TensorFlow gradient op for dilation, not an optimizer.
+- Dimension (×1): not an answer: A generic tensor-shape concept, not an optimizer.
+- DirectedInterleaveDataset (×1): not an answer: A tf.data input-pipeline utility, not an optimizer.
+- Dirichlet (×1): not an answer: A probability distribution, not an optimizer.
+- Discretization (×1): not an answer: A Keras preprocessing layer, not an optimizer.
+- Discuss (×1): not an answer: Not a computing optimizer.
+- DispatchServer (×1): not an answer: A tf.data service component, not an optimizer.
+- Distribution (×1): not an answer: A generic statistical concept, not an optimizer.
+- Div (×1): not an answer: An elementwise division op, not an optimizer.
+- DivNoNan (×1): not an answer: A TensorFlow division op, not an optimizer.
+- Docs (×1): not an answer: Documentation, not an optimizer.
+- Dot (×1): not an answer: A dot-product operation, not an optimizer.
+- Dropout (×1): not an answer: A regularization technique, not an optimizer.
+- DropoutWrapper (×1): not an answer: An RNN cell wrapper, not an optimizer.
+- DynamicEnqueueTPUEmbeddingArbitraryTensorBatch (×1): not an answer: A TensorFlow TPU embedding op, not an optimizer.
+- DynamicStitch (×1): not an answer: A TensorFlow tensor-manipulation op, not an optimizer.
+- ELU (×1): not an answer: An activation function, not an optimizer.
+- EagerPyFunc (×1): not an answer: A TensorFlow op wrapping Python functions, not an optimizer.
+- EarlyStopping (×1): not an answer: A training callback, not an optimizer.
+- Ecosystem (×1): not an answer: A generic term, not an optimizer.
+- Edge (×1): not an answer: A graph or hardware concept, not an optimizer.
+- EditDistance (×1): not an answer: A string-metric op, not an optimizer.
+- EfficientNetB0 (×1): not an answer: A CNN architecture, not an optimizer.
+- EfficientNetB1 (×1): not an answer: A CNN architecture, not an optimizer.
+- EfficientNetB2 (×1): not an answer: EfficientNet-B2 is a convolutional network architecture, not an optimizer.
+- EfficientNetB3 (×1): not an answer: EfficientNet-B3 is a convolutional network architecture, not an optimizer.
+- EfficientNetB4 (×1): not an answer: EfficientNet-B4 is a convolutional network architecture, not an optimizer.
+- EfficientNetB5 (×1): not an answer: EfficientNet-B5 is a convolutional network architecture, not an optimizer.
+- EfficientNetB6 (×1): not an answer: EfficientNet-B6 is a convolutional network architecture, not an optimizer.
+- EfficientNetB7 (×1): not an answer: EfficientNet-B7 is a convolutional network architecture, not an optimizer.
+- EfficientNetV2L (×1): not an answer: EfficientNetV2-L is a convolutional network architecture, not an optimizer.
+- EfficientNetV2M (×1): not an answer: EfficientNetV2-M is a convolutional network architecture, not an optimizer.
+- EfficientNetV2S (×1): not an answer: EfficientNetV2-S is a convolutional network architecture, not an optimizer.
+- Eig (×1): not an answer: Eig is an eigendecomposition routine, not a gradient-based optimizer.
+- Einsum (×1): not an answer: Einsum is a tensor contraction operation, not an optimizer.
+- EinsumDense (×1): not an answer: EinsumDense is a Keras layer, not an optimizer.
+- Elu (×1): not an answer: Elu is an activation function, not an optimizer.
+- EluGrad (×1): not an answer: EluGrad is a TensorFlow gradient op for ELU, not an optimizer.
+- Embedding (×1): not an answer: Embedding is a neural network layer, not an optimizer.
+- Empty (×1): not an answer: Empty is not a named gradient-based optimizer.
+- EmptyTensorList (×1): not an answer: EmptyTensorList is a TensorFlow op, not an optimizer.
+- EncodeBase64 (×1): not an answer: EncodeBase64 is a TensorFlow encoding op, not an optimizer.
+- EncodeJpeg (×1): not an answer: EncodeJpeg is a TensorFlow image op, not an optimizer.
+- EncodeJpegVariableQuality (×1): not an answer: EncodeJpegVariableQuality is a TensorFlow image op, not an optimizer.
+- EncodePng (×1): not an answer: EncodePng is a TensorFlow image op, not an optimizer.
+- EncodeProto (×1): not an answer: EncodeProto is a TensorFlow serialization op, not an optimizer.
+- EncodeWav (×1): not an answer: EncodeWav is a TensorFlow audio op, not an optimizer.
+- English (×1): not an answer: English is a natural language, not an optimizer.
+- EnqueueTPUEmbeddingArbitraryTensorBatch (×1): not an answer: This is a TensorFlow TPU embedding op, not an optimizer.
+- EnqueueTPUEmbeddingIntegerBatch (×1): not an answer: TensorFlow TPU embedding op, not an optimizer.
+- EnqueueTPUEmbeddingRaggedTensorBatch (×1): not an answer: TensorFlow TPU embedding op, not an optimizer.
+- EnqueueTPUEmbeddingSparseBatch (×1): not an answer: TensorFlow TPU embedding op, not an optimizer.
+- EnqueueTPUEmbeddingSparseTensorBatch (×1): not an answer: TensorFlow TPU embedding op, not an optimizer.
+- EnsureShape (×1): not an answer: TensorFlow shape-assertion op, not an optimizer.
+- Enter (×1): not an answer: Control-flow op or keypress, not an optimizer.
+- EnumClassFlag (×1): not an answer: Command-line flag helper, not an optimizer.
+- EnumClassParser (×1): not an answer: Command-line parsing helper, not an optimizer.
+- EnumFlag (×1): not an answer: Command-line flag helper, not an optimizer.
+- EnumParser (×1): not an answer: Parsing helper, not an optimizer.
+- Equal (×1): not an answer: Comparison operator, not an optimizer.
+- Erf (×1): not an answer: Error function, not an optimizer.
+- Erfc (×1): not an answer: Complementary error function, not an optimizer.
+- Erfinv (×1): not an answer: Inverse error function, not an optimizer.
+- Error (×1): not an answer: Generic error type, not an optimizer.
+- Estimator (×1): not an answer: Generic estimator concept or TensorFlow API, not a gradient-based optimizer.
+- EstimatorSpec (×1): not an answer: TensorFlow Estimator spec object, not an optimizer.
+- EuclideanNorm (×1): not an answer: TensorFlow reduction op computing a norm, not an optimizer.
+- EvalOutput (×1): not an answer: Evaluation output structure, not an optimizer.
+- EvalSpec (×1): not an answer: TensorFlow evaluation spec, not an optimizer.
+- Event (×1): not an answer: Generic event concept, not an optimizer.
+- Events (×1): not an answer: Generic event concept, not an optimizer.
+- Example (×1): not an answer: Generic example, not an optimizer.
+- ExecuTorch (×1): not an answer: PyTorch on-device runtime, not an optimizer.
+- Exists (×1): not an answer: Generic existence check, not an optimizer.
+- Exit (×1): not an answer: Exit is a process-termination function, not an optimizer.
+- Exp (×1): not an answer: Exp is the exponential function or a math op, not an optimizer.
+- ExpandDims (×1): not an answer: ExpandDims is a TensorFlow tensor-reshaping op, not an optimizer.
+- ExperimentalAssertNextDataset (×1): not an answer: It is a tf.data dataset-transformation op for asserting upcoming transformations, not an optimizer.
+- ExperimentalAutoShardDataset (×1): not an answer: It is a tf.data op for automatically sharding input data, not an optimizer.
+- ExperimentalBytesProducedStatsDataset (×1): not an answer: It is a tf.data op for recording bytes-produced statistics, not an optimizer.
+- ExperimentalChooseFastestDataset (×1): not an answer: It is a tf.data op for picking the fastest input pipeline, not an optimizer.
+- ExperimentalDatasetCardinality (×1): not an answer: It is a tf.data op returning a dataset's element count, not an optimizer.
+- ExperimentalDatasetToTFRecord (×1): not an answer: It is a tf.data op for writing datasets to TFRecord files, not an optimizer.
+- ExperimentalDenseToSparseBatchDataset (×1): not an answer: It is a tf.data op for batching dense tensors as sparse, not an optimizer.
+- ExperimentalDirectedInterleaveDataset (×1): not an answer: It is a tf.data op for interleaving datasets, not an optimizer.
+- ExperimentalGroupByReducerDataset (×1): not an answer: It is a tf.data op for grouping and reducing elements, not an optimizer.
+- ExperimentalGroupByWindowDataset (×1): not an answer: It is a tf.data op for windowed grouping of elements, not an optimizer.
+- ExperimentalIgnoreErrorsDataset (×1): not an answer: It is a tf.data op for skipping erroring elements, not an optimizer.
+- ExperimentalIteratorGetDevice (×1): not an answer: It is a tf.data op reporting an iterator's device, not an optimizer.
+- ExperimentalLatencyStatsDataset (×1): not an answer: It is a tf.data op for recording latency statistics, not an optimizer.
+- ExperimentalMapAndBatchDataset (×1): not an answer: It is a tf.data op fusing map and batch, not an optimizer.
+- ExperimentalMatchingFilesDataset (×1): not an answer: It is a tf.data op for listing files matching a pattern, not an optimizer.
+- ExperimentalMaxIntraOpParallelismDataset (×1): not an answer: It is a tf.data op setting intra-op parallelism, not an optimizer.
+- ExperimentalNonSerializableDataset (×1): not an answer: It is a tf.data op marking a dataset as non-serializable, not an optimizer.
+- ExperimentalParallelInterleaveDataset (×1): not an answer: It is a tf.data op for parallel interleaving, not an optimizer.
+- ExperimentalParseExampleDataset (×1): not an answer: It is a tf.data op for parsing serialized examples, not an optimizer.
+- ExperimentalPrivateThreadPoolDataset (×1): not an answer: It is a tf.data op for a dedicated thread pool, not an optimizer.
+- ExperimentalRandomDataset (×1): not an answer: It is a tf.data op producing random elements, not an optimizer.
+- ExperimentalRebatchDataset (×1): not an answer: It is a tf.data op for changing batch sizes, not an optimizer.
+- ExperimentalSetStatsAggregatorDataset (×1): not an answer: A TensorFlow tf.data dataset class for stats aggregation, not an optimizer.
+- ExperimentalSleepDataset (×1): not an answer: A TensorFlow tf.data dataset class that sleeps between elements, not an optimizer.
+- ExperimentalSlidingWindowDataset (×1): not an answer: A TensorFlow tf.data dataset class for sliding windows, not an optimizer.
+- ExperimentalStatsAggregatorHandle (×1): not an answer: A TensorFlow tf.data stats handle, not an optimizer.
+- ExperimentalStatsAggregatorSummary (×1): not an answer: A TensorFlow tf.data stats summary op, not an optimizer.
+- ExperimentalTakeWhileDataset (×1): not an answer: A TensorFlow tf.data dataset class for take-while filtering, not an optimizer.
+- ExperimentalThreadPoolDataset (×1): not an answer: A TensorFlow tf.data dataset class for thread pools, not an optimizer.
+- ExperimentalThreadPoolHandle (×1): not an answer: A TensorFlow tf.data thread pool handle, not an optimizer.
+- ExperimentalUnbatchDataset (×1): not an answer: A TensorFlow tf.data dataset class for unbatching, not an optimizer.
+- ExperimentalUniqueDataset (×1): not an answer: A TensorFlow tf.data dataset class for deduplication, not an optimizer.
+- Expint (×1): not an answer: The exponential integral special function, not an optimizer.
+- Expm1 (×1): not an answer: A matrix or elementwise exp(x)-1 operation, not an optimizer.
+- Exponential (×1): not an answer: A probability distribution or generic math op, not an optimizer.
+- ExponentialMovingAverage (×1): not an answer: A weight-smoothing utility used alongside optimizers, but it does not update parameters from gradients.
+- ExportOutput (×1): not an answer: A TensorFlow serving export output class, not an optimizer.
+- Exporter (×1): not an answer: A TensorFlow Estimator/serving exporter class, not an optimizer.
+- ExtensionType (×1): not an answer: A TensorFlow extension type base class, not an optimizer.
+- ExtensionTypeBatchEncoder (×1): not an answer: A TensorFlow extension type batch encoder, not an optimizer.
+- ExtractGlimpse (×1): not an answer: An image-cropping op for glimpses, not an optimizer.
+- FFT (×1): not an answer: The fast Fourier transform, not an optimizer.
+- FFT2D (×1): not an answer: The 2D fast Fourier transform, not an optimizer.
+- FFT3D (×1): not an answer: The 3D fast Fourier transform, not an optimizer.
+- FIFOQueue (×1): not an answer: A first-in-first-out queue data structure, not an optimizer.
+- FIFOQueueV2 (×1): not an answer: A TensorFlow FIFO queue op, not an optimizer.
+- FLAGS (×1): not an answer: A global flags object used for configuration, not an optimizer.
+- Facebook (×1): not an answer: A company, not an optimizer.
+- Fact (×1): not an answer: A common word, not an optimizer.
+- FakeParam (×1): not an answer: Not a named optimizer in any known codebase or paper.
+- FakeQuantWithMinMaxArgsGradient (×1): not an answer: A TensorFlow gradient op for quantization, not an optimizer.
+- FakeQuantWithMinMaxVarsGradient (×1): not an answer: A TensorFlow gradient op for quantization, not an optimizer.
+- FakeQuantWithMinMaxVarsPerChannel (×1): not an answer: A TensorFlow quantization op, not an optimizer.
+- FakeQuantWithMinMaxVarsPerChannelGradient (×1): not an answer: A TensorFlow gradient op for quantization, not an optimizer.
+- FakeQueue (×1): not an answer: A TensorFlow testing queue, not an optimizer.
+- FalseNegatives (×1): not an answer: A classification metric, not an optimizer.
+- FalsePositives (×1): not an answer: A classification metric, not an optimizer.
+- FastGFile (×1): not an answer: A TensorFlow file-reading class, not an optimizer.
+- Feature (×1): not an answer: A generic term, not an optimizer.
+- FeatureConfig (×1): not an answer: A configuration class, not an optimizer.
+- FeatureList (×1): not an answer: A data structure, not an optimizer.
+- FeatureLists (×1): not an answer: A data structure, not an optimizer.
+- FeatureLists.FeatureListEntry (×1): not an answer: A protobuf message type, not an optimizer.
+- Features (×1): not an answer: A generic term, not an optimizer.
+- FeedFnHook (×1): not an answer: A training-session hook class, not an optimizer.
+- FileWriter (×1): not an answer: A TensorBoard logging class, not an optimizer.
+- FileWriterCache (×1): not an answer: A TensorBoard logging cache, not an optimizer.
+- Fill (×1): not an answer: A tensor operation, not an optimizer.
+- FilterByLastComponentDataset (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- FilterDataset (×1): not an answer: A dataset transformation, not an optimizer.
+- FinalExporter (×1): not an answer: A TensorFlow model exporter, not an optimizer.
+- FinalOpsHook (×1): not an answer: A TensorFlow session hook, not an optimizer.
+- FinalizeDataset (×1): not an answer: A TensorFlow data-pipeline helper, not an optimizer.
+- Fingerprint (×1): not an answer: A generic term for a hash or identifier, not a named optimizer.
+- FixedLenFeature (×1): not an answer: A TensorFlow parsing-spec class for serialized examples, not an optimizer.
+- FixedLengthRecordDataset (×1): not an answer: A TensorFlow dataset class for reading binary records, not an optimizer.
+- FixedLengthRecordDatasetV2 (×1): not an answer: A TensorFlow dataset class for reading binary records, not an optimizer.
+- FixedLengthRecordReaderV2 (×1): not an answer: A TensorFlow file-reader op, not an optimizer.
+- FixedLossScale (×1): not an answer: A mixed-precision loss-scaling policy, not an optimizer.
+- FixedUnigramCandidateSampler (×1): not an answer: A TensorFlow candidate-sampling op, not an optimizer.
+- Flag (×1): not an answer: A generic term for a command-line or boolean flag, not an optimizer.
+- FlagHolder (×1): not an answer: A flags-library helper class, not an optimizer.
+- FlagNameConflictsWithMethodError (×1): not an answer: An absl flags exception, not an optimizer.
+- FlagValues (×1): not an answer: An absl flags container, not an optimizer.
+- FlatMapDataset (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- Flatten (×1): not an answer: A generic tensor/layer reshape operation, not an optimizer.
+- FloatList (×1): not an answer: A protobuf feature-list type, not an optimizer.
+- FloatParser (×1): not an answer: A generic parsing utility, not an optimizer.
+- Floor (×1): not an answer: A rounding operation, not an optimizer.
+- FloorDiv (×1): not an answer: An integer-division operation, not an optimizer.
+- FloorMod (×1): not an answer: A modulo operation, not an optimizer.
+- For (×1): not an answer: A loop keyword, not an optimizer.
+- Forum (×1): not an answer: A discussion site or generic term, not an optimizer.
+- Forums (×1): not an answer: A discussion site or generic term, not an optimizer.
+- Freezing Parameters in Optax (×1): not an answer: A tutorial topic about freezing parameters, not a named optimizer.
+- FresnelCos (×1): not an answer: A special function (Fresnel cosine integral), not an optimizer.
+- FresnelSin (×1): not an answer: A special function (Fresnel sine integral), not an optimizer.
+- FtrlOptimizer (×1): **to the Inbox** as FtrlOptimizer (race): TensorFlow's TF1 class implementing the FTRL-Proximal gradient-based optimizer.
+- FtrlParameters (×1): not an answer: A TensorFlow parameter container for FTRL settings, not an optimizer itself.
+- FusedBatchNorm (×1): not an answer: A normalization operation, not an optimizer.
+- FusedPadConv2D (×1): not an answer: A fused convolution operation, not an optimizer.
+- GFile (×1): not an answer: A file-I/O abstraction in TensorFlow, not an optimizer.
+- GPUOptions (×1): not an answer: A TensorFlow configuration message, not an optimizer.
+- GPUOptions.Experimental.VirtualDevices (×1): not an answer: A device configuration setting, not an optimizer.
+- GRU (×1): not an answer: A recurrent neural network layer, not an optimizer.
+- GRUBlockCell (×1): not an answer: A recurrent cell, not an optimizer.
+- GRUCell (×1): not an answer: A recurrent cell, not an optimizer.
+- Gamma (×1): not an answer: A probability distribution, not an optimizer.
+- Gather (×1): not an answer: A tensor indexing operation, not an optimizer.
+- GatherNd (×1): not an answer: A tensor indexing operation, not an optimizer.
+- GatherV2 (×1): not an answer: A tensor indexing operation, not an optimizer.
+- GaussianDropout (×1): not an answer: A regularization layer, not an optimizer.
+- GaussianNoise (×1): not an answer: A noise-injection layer, not an optimizer.
+- GenerateBoundingBoxProposals (×1): not an answer: A detection operation, not an optimizer.
+- Generator (×1): not an answer: A generic programming construct, not a named optimizer.
+- GenericFunction (×1): not an answer: A generic programming term, not an optimizer.
+- GetOptions (×1): not an answer: A generic options-retrieval term, not an optimizer.
+- GitHub (×1): not an answer: A code hosting platform, not an optimizer.
+- Glob (×1): not an answer: A file-pattern matching utility, not an optimizer.
+- GlobalMaxPool1D (×1): not an answer: A pooling layer, not an optimizer.
+- GlobalMaxPool2D (×1): not an answer: A pooling layer, not an optimizer.
+- GlobalMaxPool3D (×1): not an answer: A pooling layer, not an optimizer.
+- GlorotNormal (×1): not an answer: A weight initializer, not an optimizer.
+- GlorotUniform (×1): not an answer: A weight initializer, not an optimizer.
+- Google (×1): not an answer: A company name, not an optimizer.
+- GradientDescentOptimizer (×1): **to the Inbox** as GradientDescentOptimizer (npe): TensorFlow's plain gradient descent optimizer class (tf.train.GradientDescentOptimizer).
+- GradientTape (×1): not an answer: TensorFlow's autodiff recorder for computing gradients, not an optimizer.
+- Graph (×1): not an answer: A TensorFlow computation graph, not an optimizer.
+- GraphDef (×1): not an answer: A TensorFlow protobuf message for graphs, not an optimizer.
+- GraphKeys (×1): not an answer: A TensorFlow collection-name constants class, not an optimizer.
+- GraphNodeProto (×1): not an answer: A TensorBoard/TensorFlow protobuf message, not an optimizer.
+- GraphNodeProto.InputShapesEntry (×1): not an answer: A protobuf map entry type, not an optimizer.
+- GraphOptions (×1): not an answer: A TensorFlow session configuration message, not an optimizer.
+- Greater (×1): not an answer: A comparison operation, not an optimizer.
+- GreaterEqual (×1): not an answer: A comparison operation, not an optimizer.
+- Groups (×1): not an answer: Not a named optimizer.
+- GuaranteeConst (×1): not an answer: A TensorFlow op for constant guarantees, not an optimizer.
+- Guide (×1): not an answer: Documentation, not an optimizer.
+- HIP (×1): not an answer: AMD's GPU programming platform, not an optimizer.
+- HSVToRGB (×1): not an answer: A color-conversion op, not an optimizer.
+- HardwareFeature (×1): not an answer: A TensorFlow hardware-feature protobuf message, not an optimizer.
+- HardwareFeature.EmbeddingFeature (×1): not an answer: A nested hardware-feature message, not an optimizer.
+- HashTable (×1): not an answer: A TensorFlow lookup table, not an optimizer.
+- HashTableV2 (×1): not an answer: A TensorFlow lookup table, not an optimizer.
+- HashedCrossing (×1): not an answer: A feature-crossing preprocessing layer, not an optimizer.
+- Hashing (×1): not an answer: A hashing preprocessing layer, not an optimizer.
+- HeNormal (×1): not an answer: A weight initializer, not an optimizer.
+- HeUniform (×1): not an answer: He uniform is a weight initializer, not an optimizer.
+- Head (×1): not an answer: Head is a generic term for a model output layer, not an optimizer.
+- HierarchicalCopyAllReduce (×1): not an answer: It is a TensorFlow multi-GPU all-reduce strategy, not an optimizer.
+- Hinge (×1): not an answer: Hinge is a loss function, not an optimizer.
+- HistogramProto (×1): not an answer: It is a TensorFlow summary protobuf message, not an optimizer.
+- Huber (×1): not an answer: Huber is a loss function, not an optimizer.
+- IFFT (×1): not an answer: IFFT is an inverse Fourier transform, not an optimizer.
+- IFFT2D (×1): not an answer: IFFT2D is a 2D inverse Fourier transform, not an optimizer.
+- IFFT3D (×1): not an answer: IFFT3D is a 3D inverse Fourier transform, not an optimizer.
+- IRFFT (×1): not an answer: IRFFT is an inverse real FFT, not an optimizer.
+- IRFFT2D (×1): not an answer: IRFFT2D is a 2D inverse real FFT, not an optimizer.
+- IRFFT3D (×1): not an answer: IRFFT3D is a 3D inverse real FFT, not an optimizer.
+- Identity (×1): not an answer: Identity is a pass-through op or function, not an optimizer.
+- IdentityN (×1): not an answer: IdentityN is a TensorFlow pass-through op, not an optimizer.
+- IdentityReader (×1): not an answer: IdentityReader is a TensorFlow reader op, not an optimizer.
+- If (×1): not an answer: If is a conditional control-flow op, not an optimizer.
+- Igamma (×1): not an answer: Igamma is the regularized incomplete gamma function, not an optimizer.
+- IgammaGradA (×1): not an answer: IgammaGradA is a gradient op for the incomplete gamma function, not an optimizer.
+- Igammac (×1): not an answer: Igammac is the complementary incomplete gamma function, not an optimizer.
+- Imag (×1): not an answer: Imag extracts the imaginary part of complex values, not an optimizer.
+- ImageProjectiveTransformV2 (×1): not an answer: It is an image warping op, not an optimizer.
+- ImageProjectiveTransformV3 (×1): not an answer: It is an image warping op, not an optimizer.
+- ImageSummary (×1): not an answer: ImageSummary is a TensorBoard logging op, not an optimizer.
+- ImmutableConst (×1): not an answer: ImmutableConst is a TensorFlow constant-tensor op, not an optimizer.
+- ImportEvent (×1): not an answer: ImportEvent is a TensorFlow event/logging type, not an optimizer.
+- InTopK (×1): not an answer: A TensorFlow op that checks top-k predictions, not a gradient-based optimizer.
+- InTopKV2 (×1): not an answer: A TensorFlow op that checks top-k predictions, not a gradient-based optimizer.
+- InceptionV3 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- IndexedSlices (×1): not an answer: A TensorFlow data structure for sparse gradients, not an optimizer.
+- InfeedDequeue (×1): not an answer: A TensorFlow TPU infeed op, not an optimizer.
+- InfeedEnqueue (×1): not an answer: A TensorFlow TPU infeed op, not an optimizer.
+- InfeedEnqueuePrelinearizedBuffer (×1): not an answer: A TensorFlow TPU infeed op, not an optimizer.
+- InitializeTable (×1): not an answer: A TensorFlow lookup-table op, not an optimizer.
+- InitializeTableFromDataset (×1): not an answer: A TensorFlow lookup-table op, not an optimizer.
+- InitializeTableFromTextFile (×1): not an answer: A TensorFlow lookup-table op, not an optimizer.
+- InitializeTableFromTextFileV2 (×1): not an answer: A TensorFlow lookup-table op, not an optimizer.
+- Initializer (×1): not an answer: A generic weight-initialization concept, not an optimizer.
+- InplaceAdd (×1): not an answer: A TensorFlow in-place tensor op, not an optimizer.
+- InplaceSub (×1): not an answer: A TensorFlow in-place tensor op, not an optimizer.
+- InplaceUpdate (×1): not an answer: A TensorFlow in-place tensor op, not an optimizer.
+- Input (×1): not an answer: A generic term for a layer or data input, not an optimizer.
+- InputContext (×1): not an answer: A TensorFlow distributed-input helper class, not an optimizer.
+- InputLayer (×1): not an answer: A Keras layer that defines model input, not an optimizer.
+- InputOptions (×1): not an answer: A generic configuration type, not an optimizer.
+- InputSpec (×1): not an answer: A Keras class that specifies layer input shape, not an optimizer.
+- Install (×1): not an answer: A package-management command, not an optimizer.
+- Int64List (×1): not an answer: A protobuf message type for int64 values, not an optimizer.
+- IntegerLookup (×1): not an answer: A Keras preprocessing layer for mapping integers, not an optimizer.
+- IntegerParser (×1): not an answer: A generic parsing component, not an optimizer.
+- InternalError (×1): not an answer: A generic error type, not an optimizer.
+- Interpreter (×1): not an answer: A program that executes code, not an optimizer.
+- Introduction (×1): not an answer: An ordinary English word, not an optimizer.
+- Inv (×1): not an answer: Too short and generic to name any optimizer.
+- InvGrad (×1): not an answer: Not a recognized named optimizer.
+- Invert (×1): not an answer: A generic operation, not an optimizer.
+- IoU (×1): not an answer: Intersection over Union, an evaluation metric rather than an optimizer.
+- IsBoostedTreesEnsembleInitialized (×1): not an answer: A TensorFlow op for checking boosted-tree state, not an optimizer.
+- IsBoostedTreesQuantileStreamResourceInitialized (×1): not an answer: A TensorFlow op for checking quantile-stream state, not an optimizer.
+- IsDirectory (×1): not an answer: A filesystem check, not an optimizer.
+- IsFinite (×1): not an answer: A numeric predicate, not an optimizer.
+- IsInf (×1): not an answer: A numeric predicate, not an optimizer.
+- IsNan (×1): not an answer: A numeric predicate, not an optimizer.
+- IsTPUEmbeddingInitialized (×1): not an answer: A TensorFlow TPU op for checking embedding state, not an optimizer.
+- Iterator (×1): not an answer: A data-iteration concept, not an optimizer.
+- IteratorFromStringHandle (×1): not an answer: A TensorFlow dataset op, not an optimizer.
+- IteratorFromStringHandleV2 (×1): not an answer: A TensorFlow dataset op, not an optimizer.
+- IteratorGetNext (×1): not an answer: A TensorFlow dataset op, not an optimizer.
+- IteratorGetNextAsOptional (×1): not an answer: A TensorFlow dataset op, not an optimizer.
+- IteratorSpec (×1): not an answer: A TensorFlow type specification, not an optimizer.
+- IteratorV2 (×1): not an answer: A TensorFlow dataset iterator, not an optimizer.
+- Java (×1): not an answer: A programming language, not an optimizer.
+- Javadoc (×1): not an answer: A documentation tool, not an optimizer.
+- JobDef (×1): not an answer: A job definition type, not an optimizer.
+- KLDivergence (×1): not an answer: A divergence measure and loss function, not an optimizer.
+- KMeans (×1): not an answer: A clustering algorithm, not a gradient-based optimizer.
+- KeyValueTensorInitializer (×1): not an answer: A TensorFlow tensor initializer class, not an optimizer.
+- KubernetesClusterResolver (×1): not an answer: A TensorFlow cluster-resolution class for distributed training, not an optimizer.
+- L1 (×1): not an answer: An L1 regularization penalty, not an optimizer.
+- L1L2 (×1): not an answer: A combined L1/L2 regularizer, not an optimizer.
+- L2 (×1): not an answer: An L2 regularization penalty, not an optimizer.
+- L2Loss (×1): not an answer: A TensorFlow loss op, not an optimizer.
+- LMDBDataset (×1): not an answer: A TensorFlow data-input class for LMDB databases, not an optimizer.
+- LMDBReader (×1): not an answer: A data-reading class for LMDB databases, not an optimizer.
+- LRN (×1): not an answer: Local response normalization, a layer operation, not an optimizer.
+- LRNGrad (×1): not an answer: The gradient op for local response normalization, not an optimizer.
+- LSTM (×1): not an answer: A recurrent neural network layer architecture, not an optimizer.
+- LSTMBlockCell (×1): not an answer: A recurrent LSTM cell implementation, not an optimizer.
+- LSTMCell (×1): not an answer: A recurrent LSTM cell class, not an optimizer.
+- LSTMStateTuple (×1): not an answer: A container for LSTM cell state, not an optimizer.
+- Lambda (×1): not an answer: A Keras wrapper layer for arbitrary functions, not an optimizer.
+- LambdaCallback (×1): not an answer: A Keras training callback, not an optimizer.
+- Laplace (×1): not an answer: A probability distribution, not an optimizer.
+- LatestExporter (×1): not an answer: A TensorFlow model-export class, not an optimizer.
+- Layer (×1): not an answer: A generic neural network building block, not an optimizer.
+- Layout (×1): not an answer: A generic term for tensor or memory layout, not an optimizer.
+- LayoutMap (×1): not an answer: A tensor layout mapping structure, not an optimizer.
+- LeakyReLU (×1): not an answer: An activation function, not an optimizer.
+- LeakyRelu (×1): not an answer: An activation function (variant spelling of LeakyReLU), not an optimizer.
+- LeakyReluGrad (×1): not an answer: The gradient op for LeakyReLU, not an optimizer.
+- Learn (×1): not an answer: Not a named optimizer; a generic verb.
+- LearnedUnigramCandidateSampler (×1): not an answer: It is a TensorFlow candidate sampler, not an optimizer.
+- LecunNormal (×1): not an answer: It is a weight initializer, not an optimizer.
+- LecunUniform (×1): not an answer: It is a weight initializer, not an optimizer.
+- LeftShift (×1): not an answer: It is a bitwise operation, not an optimizer.
+- LegacyParallelInterleaveDatasetV2 (×1): not an answer: It is a TensorFlow data pipeline op, not an optimizer.
+- Less (×1): not an answer: It is a comparison operation, not an optimizer.
+- LessEqual (×1): not an answer: It is a comparison operation, not an optimizer.
+- Lgamma (×1): not an answer: It is a math function (log-gamma), not an optimizer.
+- LinSpace (×1): not an answer: It is a tensor op that generates evenly spaced values, not an optimizer.
+- Linear assignment problem (×1): not an answer: It is a combinatorial optimization problem, not a gradient-based optimizer.
+- LinearEstimator (×1): not an answer: It is a model estimator class, not an optimizer.
+- LinearModel (×1): not an answer: It is a model type, not an optimizer.
+- LinearOperator (×1): not an answer: It is a linear algebra abstraction, not an optimizer.
+- LinearOperatorBlockLowerTriangular (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorCirculant2D (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorCirculant3D (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorComposition (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorFullMatrix (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorHouseholder (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorLowRankUpdate (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorLowerTriangular (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorPermutation (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearOperatorScaledIdentity (×1): not an answer: It is a TensorFlow linear algebra class, not an optimizer.
+- LinearRegressor (×1): not an answer: It is a model estimator class, not an optimizer.
+- LinearSDCA (×1): not an answer: It refers to a dual coordinate ascent method used in linear models, not a named gradient-based parameter optimizer, so I am unsure.
+- LinkedIn (×1): not an answer: A social networking site, not an optimizer.
+- ListDataset (×1): not an answer: Not an optimizer; it is a data-handling name.
+- ListDiff (×1): not an answer: A list-comparison operation, not an optimizer.
+- ListDirectory (×1): not an answer: A filesystem operation, not an optimizer.
+- ListParser (×1): not an answer: A parsing utility, not an optimizer.
+- ListSerializer (×1): not an answer: A serialization utility, not an optimizer.
+- LoadDataset (×1): not an answer: A data-loading operation, not an optimizer.
+- LoadOptions (×1): not an answer: A configuration or options type, not an optimizer.
+- LoadTPUEmbeddingADAMParameters (×1): not an answer: A TensorFlow op that loads Adam state into TPU embeddings; it does not update parameters itself.
+- LoadTPUEmbeddingAdadeltaParameters (×1): not an answer: A TensorFlow op that loads Adadelta state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingAdagradMomentumParameters (×1): not an answer: A TensorFlow op that loads optimizer state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingAdagradParameters (×1): not an answer: A TensorFlow op that loads Adagrad state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingCenteredRMSPropParameters (×1): not an answer: A TensorFlow op that loads RMSProp state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingFTRLParameters (×1): not an answer: A TensorFlow op that loads FTRL state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingFrequencyEstimatorParameters (×1): not an answer: A TensorFlow op that loads frequency-estimator state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingMDLAdagradLightParameters (×1): not an answer: A TensorFlow op that loads MDL Adagrad-light state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingMomentumParameters (×1): not an answer: A TensorFlow op that loads momentum state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingProximalAdagradParameters (×1): not an answer: A TensorFlow op that loads Proximal Adagrad state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingProximalYogiParameters (×1): not an answer: A TensorFlow op that loads Proximal Yogi state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingRMSPropParameters (×1): not an answer: A TensorFlow op that loads RMSProp state into TPU embeddings; it is not an optimizer.
+- LoadTPUEmbeddingStochasticGradientDescentParameters (×1): not an answer: A TensorFlow op that loads SGD state into TPU embeddings; it does not update parameters itself.
+- Log (×1): not an answer: A logarithm function or logging operation, not an optimizer.
+- Log1p (×1): not an answer: A log(1+x) math function, not an optimizer.
+- LogCosh (×1): not an answer: A hyperbolic math function, and a loss function rather than an optimizer.
+- LogCoshError (×1): not an answer: A Keras loss function, not an optimizer.
+- LogMessage (×1): not an answer: A TensorFlow logging op, not an optimizer.
+- LogSoftmax (×1): not an answer: An activation/normalization function, not an optimizer.
+- LogUniformCandidateSampler (×1): not an answer: A candidate sampler for sampled softmax, not an optimizer.
+- LogicalAnd (×1): not an answer: An elementwise boolean op, not an optimizer.
+- LogicalDevice (×1): not an answer: A TensorFlow device abstraction, not an optimizer.
+- LogicalDeviceConfiguration (×1): not an answer: A TensorFlow device configuration class, not an optimizer.
+- LogicalNot (×1): not an answer: An elementwise boolean op, not an optimizer.
+- LogicalOr (×1): not an answer: An elementwise boolean op, not an optimizer.
+- Lookahead Optimizer on MNIST (×1): the model's name 'Lookahead' is already in the bank: Lookahead (Zhang et al., 2019) is a real wrapper optimizer; the MNIST qualifier is extra text.
+- LookupTableFind (×1): not an answer: A TensorFlow table lookup op, not an optimizer.
+- LookupTableSize (×1): not an answer: A TensorFlow table size op, not an optimizer.
+- LoopCond (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- LooperThread (×1): not an answer: A threading helper class, not an optimizer.
+- Loss (×1): not an answer: A generic loss concept, not an optimizer.
+- LossScale (×1): not an answer: A mixed-precision training technique, not an optimizer.
+- Losses optax.losses.binary_dice_loss (×1): not an answer: A loss function in optax, not an optimizer.
+- LowerBound (×1): not an answer: A bounds concept, not an optimizer.
+- Lu (×1): not an answer: An LU matrix decomposition, not an optimizer.
+- MakeDirs (×1): not an answer: A filesystem operation, not an optimizer.
+- MakeIterator (×1): not an answer: A TensorFlow dataset op, not an optimizer.
+- MapClear (×1): not an answer: A TensorFlow map op, not an optimizer.
+- MapDataset (×1): not an answer: A TensorFlow dataset op, not an optimizer.
+- MapDefun (×1): not an answer: A TensorFlow function-mapping op, not an optimizer.
+- MapPeek (×1): not an answer: A TensorFlow map op, not an optimizer.
+- MapSize (×1): not an answer: A TensorFlow map op, not an optimizer.
+- MapStage (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- MapUnstage (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- MapUnstageNoKey (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- Masking (×1): not an answer: A Keras layer for skipping timesteps, not an optimizer.
+- MatMul (×1): not an answer: A matrix multiplication op, not an optimizer.
+- MatchingFiles (×1): not an answer: A TensorFlow file-matching op, not an optimizer.
+- MatrixBandPart (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixDiag (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixDiagPart (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixDiagV2 (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixDiagV3 (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixInverse (×1): not an answer: A linear algebra operation, not an optimizer.
+- MatrixLogarithm (×1): not an answer: A linear algebra operation, not an optimizer.
+- MatrixSetDiag (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixSetDiagV2 (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixSetDiagV3 (×1): not an answer: A TensorFlow matrix operation, not an optimizer.
+- MatrixSolve (×1): not an answer: A linear algebra operation, not an optimizer.
+- MatrixSolveLs (×1): not an answer: A linear algebra operation, not an optimizer.
+- Max (×1): not an answer: A reduction op or bare function name, not an optimizer.
+- MaxIntraOpParallelismDataset (×1): not an answer: A TensorFlow dataset op, not an optimizer.
+- MaxNorm (×1): not an answer: A Keras weight constraint, not an optimizer.
+- MaxPool (×1): not an answer: A pooling op or layer, not an optimizer.
+- MaxPool1D (×1): not an answer: A pooling layer, not an optimizer.
+- MaxPool2D (×1): not an answer: A pooling layer, not an optimizer.
+- MaxPool3D (×1): not an answer: A pooling layer, not an optimizer.
+- MaxPool3DGrad (×1): not an answer: A TensorFlow gradient op for 3D max pooling, not an optimizer.
+- MaxPoolGrad (×1): not an answer: A TensorFlow gradient op for max pooling, not an optimizer.
+- MaxPoolGradGrad (×1): not an answer: A TensorFlow second-order gradient op for max pooling, not an optimizer.
+- MaxPoolGradGradWithArgmax (×1): not an answer: A TensorFlow internal max-pooling gradient op, not an optimizer.
+- MaxPoolGradV2 (×1): not an answer: A TensorFlow max-pooling gradient op, not an optimizer.
+- MaxPoolV2 (×1): not an answer: A TensorFlow max-pooling op, not an optimizer.
+- MaxPooling1D (×1): not an answer: A Keras pooling layer, not an optimizer.
+- MaxPooling2D (×1): not an answer: A Keras pooling layer, not an optimizer.
+- MaxPooling3D (×1): not an answer: A Keras pooling layer, not an optimizer.
+- Maximum (×1): not an answer: An element-wise max operation or merge layer, not an optimizer.
+- Mean (×1): not an answer: A reduction op or metric, not an optimizer.
+- MeanAbsolutePercentageError (×1): not an answer: A loss function, not an optimizer.
+- MeanIoU (×1): not an answer: An evaluation metric for segmentation, not an optimizer.
+- MeanSquaredLogarithmicError (×1): not an answer: A loss function, not an optimizer.
+- MeanTensor (×1): not an answer: A streaming mean metric, not an optimizer.
+- Merge (×1): not an answer: A layer that combines tensors, not an optimizer.
+- MergeSummary (×1): not an answer: A TensorFlow summary op, not an optimizer.
+- Mesh (×1): not an answer: A geometric or device-layout concept, not an optimizer.
+- MetaGraphDef (×1): not an answer: A TensorFlow protobuf message for graph metadata, not an optimizer.
+- MetaGraphDef.CollectionDefEntry (×1): not an answer: A protobuf map entry inside MetaGraphDef, not an optimizer.
+- MetaGraphDef.MetaInfoDef (×1): not an answer: A nested protobuf message inside MetaGraphDef, not an optimizer.
+- MetaGraphDef.MetaInfoDef.FunctionAliasesEntry (×1): not an answer: A nested protobuf map entry, not an optimizer.
+- MetaGraphDef.SignatureDefEntry (×1): not an answer: A protobuf map entry inside MetaGraphDef, not an optimizer.
+- Metric (×1): not an answer: A generic evaluation measure, not an optimizer.
+- Mfcc (×1): not an answer: An audio feature extraction method, not an optimizer.
+- Microbatching optax.microbatching.microbatch (×1): not an answer: This is a gradient-accumulation utility in Optax, not an optimizer.
+- Min (×1): not an answer: A generic min operation or function name, not an optimizer.
+- MinMaxNorm (×1): not an answer: This is a Keras weight constraint, not an optimizer.
+- Minimum (×1): not an answer: A generic minimum operation, not an optimizer.
+- MirrorPad (×1): not an answer: A TensorFlow padding op, not an optimizer.
+- MirrorPadGrad (×1): not an answer: A TensorFlow gradient op for padding, not an optimizer.
+- Mirrored (×1): not an answer: Likely MirroredStrategy, a distribution strategy rather than an optimizer.
+- MixedPrecisionLossScaleOptimizer (×1): not an answer: A Keras wrapper that adds loss scaling around an inner optimizer rather than defining its own update rule.
+- MkDir (×1): not an answer: A TensorFlow filesystem op, not an optimizer.
+- MobileNet (×1): not an answer: A neural network architecture, not an optimizer.
+- MobileNetV2 (×1): not an answer: A neural network architecture, not an optimizer.
+- Mod (×1): not an answer: A modulo operation, not an optimizer.
+- ModeKeys (×1): not an answer: A TensorFlow Estimator enum for train/eval/predict modes, not an optimizer.
+- Model (×1): not an answer: A generic model class, not an optimizer.
+- ModelCheckpoint (×1): not an answer: A Keras callback for saving models, not an optimizer.
+- ModelDataset (×1): not an answer: A TensorFlow dataset internal, not an optimizer.
+- Module (×1): not an answer: A generic container class, not an optimizer.
+- MonitoredSession.StepContext (×1): not an answer: A TensorFlow session helper class, not an optimizer.
+- MonitoredTrainingSession (×1): not an answer: A TensorFlow training session helper, not an optimizer.
+- Mul (×1): not an answer: A multiplication op, not an optimizer.
+- MulNoNan (×1): not an answer: A TensorFlow multiplication op, not an optimizer.
+- MultiClassHead (×1): not an answer: A TensorFlow Estimator output head, not an optimizer.
+- MultiDeviceIteratorFromStringHandle (×1): not an answer: A TensorFlow dataset iterator op, not an optimizer.
+- MultiDeviceIteratorGetNextFromShard (×1): not an answer: A TensorFlow dataset iterator op, not an optimizer.
+- MultiDeviceIteratorToStringHandle (×1): not an answer: A TensorFlow dataset iterator op, not an optimizer.
+- MultiFlag (×1): not an answer: Not a gradient-based optimizer; it is not a named optimizer in any library or paper I know.
+- MultiHead (×1): not an answer: A model architecture pattern (multi-head attention or output heads), not an optimizer.
+- MultiLabelHead (×1): not an answer: A TensorFlow estimator head for loss and prediction, not an optimizer.
+- MultiRNNCell (×1): not an answer: A TensorFlow RNN cell wrapper that stacks cells, not an optimizer.
+- MultiWorkerMirroredStrategy (×1): not an answer: A TensorFlow distribution strategy for multi-machine training, not an optimizer.
+- Multinomial (×1): not an answer: A probability distribution and sampling op, not an optimizer.
+- Multiply (×1): not an answer: A basic arithmetic operation, not an optimizer.
+- MutableHashTableOfTensors (×1): not an answer: A TensorFlow lookup-table data structure, not an optimizer.
+- MutableHashTableOfTensorsV2 (×1): not an answer: A TensorFlow lookup-table data structure, not an optimizer.
+- MutexLock (×1): not an answer: A synchronization primitive, not an optimizer.
+- MutexV2 (×1): not an answer: A TensorFlow synchronization op, not an optimizer.
+- NASNetLarge (×1): not an answer: A neural architecture found by architecture search, not an optimizer.
+- NASNetMobile (×1): not an answer: A neural architecture found by architecture search, not an optimizer.
+- NameAttrList (×1): not an answer: A TensorFlow protobuf message type for op attributes, not an optimizer.
+- NanLossDuringTrainingError (×1): not an answer: A TensorFlow error raised when loss becomes NaN, not an optimizer.
+- NanTensorHook (×1): not an answer: A TensorFlow training hook that checks for NaN tensors, not an optimizer.
+- NcclAllReduce (×1): not an answer: A multi-GPU collective communication operation, not an optimizer.
+- NcclBroadcast (×1): not an answer: A multi-GPU collective communication operation, not an optimizer.
+- NcclReduce (×1): not an answer: A multi-GPU collective communication operation, not an optimizer.
+- Ndtri (×1): not an answer: The inverse normal CDF function, a math op, not an optimizer.
+- Neg (×1): not an answer: A negation operation, not an optimizer.
+- Next (×1): not an answer: Not a named optimizer; it is a generic word for an iterator or step.
+- NextAfter (×1): not an answer: A floating-point math function returning the next representable value, not an optimizer.
+- NextIteration (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- NoOp (×1): not an answer: A no-operation placeholder op, not an optimizer.
+- NodeDef (×1): not an answer: A TensorFlow protobuf message for graph nodes, not an optimizer.
+- NodeDef.ExperimentalDebugInfo (×1): not an answer: A nested TensorFlow protobuf message for debug info, not an optimizer.
+- NonMaxSuppressionWithOverlaps (×1): not an answer: A TensorFlow detection op, not an optimizer.
+- NonNeg (×1): not an answer: A Keras weight constraint, not an optimizer.
+- Normal (×1): not an answer: A probability distribution, not an optimizer.
+- Normalization (×1): not an answer: A preprocessing layer or technique, not an optimizer.
+- NotEqual (×1): not an answer: A comparison operation, not an optimizer.
+- NotFoundError (×1): not an answer: An exception class, not an optimizer.
+- NthElement (×1): not an answer: A selection operation, not an optimizer.
+- OneHot (×1): not an answer: An encoding operation, not an optimizer.
+- OneHotIoU (×1): not an answer: A segmentation metric, not an optimizer.
+- OneHotMeanIoU (×1): not an answer: A Keras metric, not an optimizer.
+- OneShotIterator (×1): not an answer: A TensorFlow dataset iterator, not an optimizer.
+- Ones (×1): not an answer: A tensor-initialization op, not an optimizer.
+- OnesLike (×1): not an answer: A tensor op, not an optimizer.
+- OpError (×1): not an answer: An exception base class, not an optimizer.
+- OpHint (×1): not an answer: A TensorFlow Lite annotation, not an optimizer.
+- OpHint.OpHintArgumentTracker (×1): not an answer: A TensorFlow Lite helper class, not an optimizer.
+- OpLogProto (×1): not an answer: A TensorFlow protobuf message, not an optimizer.
+- OpLogProto.IdToStringEntry (×1): not an answer: A nested TensorFlow protobuf map entry, not an optimizer.
+- OpResolverType (×1): not an answer: A TensorFlow Lite enum, not an optimizer.
+- Operation (×1): not an answer: A TensorFlow graph node class, not an optimizer.
+- OperatorNotAllowedInGraphError (×1): not an answer: A TensorFlow AutoGraph exception, not an optimizer.
+- OpsSet (×1): not an answer: A TensorFlow Lite enum, not an optimizer.
+- Optimistic Gradient Descent in a Bilinear Min-Max Problem (×1): **to the Inbox** as Optimistic Gradient Descent (race): A real first-order method from the GAN and min-max literature (Daskalakis et al. 2018; Popov 2018), updating parameters from gradients.
+- Optimize (×1): not an answer: Generic verb, not a named optimizer.
+- OptimizeDataset (×1): not an answer: A TensorFlow dataset transformation, not a parameter-updating optimizer.
+- Optimizer (×1): not an answer: Generic term for the category, not a named instance.
+- Optimizer Schedules optax.schedules.constant_schedule (×1): not an answer: A learning-rate schedule, not an optimizer.
+- Optimizer Wrappers optax.apply_if_finite (×1): not an answer: A wrapper that guards another optimizer, not an optimizer itself.
+- Optimizer.step (×1): not an answer: A method name, not a named optimizer.
+- Optimizers optax.adabelief (×1): the model's name 'AdaBelief' is already in the bank: Named first-order adaptive optimizer from Zhuang et al. 2020, implemented in optax as adabelief.
+- Optional (×1): not an answer: A type-wrapper concept, not an optimizer.
+- OptionalNone (×1): not an answer: A TensorFlow value sentinel, not an optimizer.
+- OptionalSpec (×1): not an answer: A TensorFlow type specification, not an optimizer.
+- Options (×1): not an answer: Generic term, not a named optimizer.
+- OptionsDataset (×1): not an answer: A TensorFlow dataset class, not an optimizer.
+- OrderedEnqueuer (×1): not an answer: A Keras data-loading utility, not an optimizer.
+- OrderedMapClear (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- OrderedMapIncompleteSize (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- OrderedMapPeek (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- OrderedMapSize (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- OrderedMapStage (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- Orthogonal (×1): not an answer: A weight initializer, not an optimizer.
+- OutOfRangeError (×1): not an answer: A TensorFlow exception, not an optimizer.
+- OutfeedDequeue (×1): not an answer: A TensorFlow TPU op, not an optimizer.
+- OutfeedEnqueue (×1): not an answer: A TensorFlow TPU op, not an optimizer.
+- Overview (×1): not an answer: A documentation heading, not an optimizer.
+- PReLU (×1): not an answer: A parametric activation function, not an optimizer.
+- Pack (×1): not an answer: A tensor-stacking op, not an optimizer.
+- Pad (×1): not an answer: Pad is a tensor padding operation, not an optimizer.
+- PadV2 (×1): not an answer: PadV2 is a tensor padding operation, not an optimizer.
+- PaddingSpec (×1): not an answer: PaddingSpec is a padding configuration type, not an optimizer.
+- ParallelConcat (×1): not an answer: ParallelConcat is a tensor concatenation op, not an optimizer.
+- ParallelInterleaveDataset (×1): not an answer: ParallelInterleaveDataset is a data-pipeline op, not an optimizer.
+- ParallelInterleaveDatasetV2 (×1): not an answer: ParallelInterleaveDatasetV2 is a data-pipeline op, not an optimizer.
+- ParallelInterleaveDatasetV3 (×1): not an answer: ParallelInterleaveDatasetV3 is a data-pipeline op, not an optimizer.
+- ParallelInterleaveDatasetV4 (×1): not an answer: ParallelInterleaveDatasetV4 is a data-pipeline op, not an optimizer.
+- ParameterizedTruncatedNormal (×1): not an answer: It is a random-sampling op for a distribution, not an optimizer.
+- ParseExample (×1): not an answer: ParseExample is a serialized-data parsing op, not an optimizer.
+- ParseExampleV2 (×1): not an answer: ParseExampleV2 is a serialized-data parsing op, not an optimizer.
+- ParseSingleSequenceExample (×1): not an answer: It is a serialized-data parsing op, not an optimizer.
+- ParseTensor (×1): not an answer: ParseTensor is a tensor deserialization op, not an optimizer.
+- PartitionedCall (×1): not an answer: PartitionedCall is a function-invocation op, not an optimizer.
+- Partitioner (×1): not an answer: Partitioner is a sharding/partitioning utility, not an optimizer.
+- PerReplica (×1): not an answer: PerReplica is a distributed-training value container, not an optimizer.
+- PerWorkerValues (×1): not an answer: PerWorkerValues is a distributed-training value container, not an optimizer.
+- Permute (×1): not an answer: Permute is a tensor axis-reordering op, not an optimizer.
+- Perturbations optax.perturbations.make_perturbed_fun (×1): not an answer: This is a perturbed-function utility for gradient estimation, not an optimizer.
+- PhysicalDevice (×1): not an answer: PhysicalDevice is a hardware device descriptor, not an optimizer.
+- Placeholder (×1): not an answer: Placeholder is a graph input node, not an optimizer.
+- PlaceholderV2 (×1): not an answer: PlaceholderV2 is a graph input node, not an optimizer.
+- Poisson (×1): not an answer: Poisson is a probability distribution, not an optimizer.
+- Policy (×1): not an answer: Policy is a generic concept or interface, not a named gradient-based optimizer.
+- Polygamma (×1): not an answer: Polygamma is a special mathematical function, not an optimizer.
+- PolynomialDecay (×1): not an answer: A learning-rate schedule in TensorFlow/Keras, not an optimizer that updates parameters from gradients.
+- PopulationCount (×1): not an answer: A bit-counting operation, not an optimizer.
+- Pow (×1): not an answer: An elementwise power operation, not an optimizer.
+- Precision (×1): not an answer: A Keras evaluation metric, not an optimizer.
+- PredictOutput (×1): not an answer: A serving or export output type, not an optimizer.
+- PreemptionCheckpointHandler (×1): not an answer: A TensorFlow checkpointing utility for preempted jobs, not an optimizer.
+- PrefetchDataset (×1): not an answer: A tf.data input-pipeline transformation, not an optimizer.
+- Prelinearize (×1): not an answer: A compiler or XLA-related step, not an optimizer.
+- PreventGradient (×1): not an answer: A TensorFlow op that blocks gradient flow, not an optimizer.
+- Previous (×1): not an answer: Not a named optimizer.
+- Print (×1): not an answer: A debugging output op, not an optimizer.
+- PrintV2 (×1): not an answer: A debugging output op, not an optimizer.
+- PriorityQueue (×1): not an answer: A generic data structure, not an optimizer.
+- PriorityQueueV2 (×1): not an answer: A generic data structure op, not an optimizer.
+- Privacy (×1): not an answer: A general concept, not an optimizer.
+- PrivateThreadPoolDataset (×1): not an answer: A tf.data dataset option, not an optimizer.
+- Prod (×1): not an answer: A product reduction op, not an optimizer.
+- Profile (×1): not an answer: Not a named optimizer.
+- Profiler (×1): not an answer: A performance-analysis tool, not an optimizer.
+- ProfilerHook (×1): not an answer: A TensorFlow training profiling hook, not an optimizer.
+- ProfilerOptions (×1): not an answer: A configuration object for profiling, not an optimizer.
+- Progbar (×1): not an answer: A Keras progress bar utility, not an optimizer.
+- ProgbarLogger (×1): not an answer: A Keras training-callback logger, not an optimizer.
+- Projections optax.projections.projection_box (×1): not an answer: A constraint projection function in Optax, not an optimizer.
+- ProximalAdagradOptimizer (×1): **to the Inbox** as Proximal Adagrad (race): A first-order Adagrad variant with proximal L1/L2 regularization, implemented in TensorFlow as tf.compat.v1.train.ProximalAdagradOptimizer.
+- ProximalGradientDescentOptimizer (×1): **to the Inbox** as ProximalGradientDescentOptimizer (race): TensorFlow's first-order optimizer class for proximal gradient descent with L1/L2 regularization.
+- PyFunc (×1): not an answer: A TensorFlow op for wrapping Python functions, not an optimizer.
+- PyFuncStateless (×1): not an answer: A TensorFlow op for wrapping stateless Python functions, not an optimizer.
+- PyTorch (×1): not an answer: A deep learning framework, not an optimizer.
+- Python (×1): not an answer: A programming language, not an optimizer.
+- PythonState (×1): not an answer: Not a known optimizer or gradient method.
+- Qr (×1): not an answer: A matrix factorization (QR decomposition), not an optimizer.
+- Quantization (×1): not an answer: A model compression technique, not an optimizer.
+- QuantizationDebugOptions (×1): not an answer: A TensorFlow configuration class for quantization debugging, not an optimizer.
+- QuantizeAndDequantizeV4Grad (×1): not an answer: A TensorFlow gradient op for quantization, not an optimizer.
+- QuantizeDownAndShrinkRange (×1): not an answer: A TensorFlow quantization op, not an optimizer.
+- QuantizeV2 (×1): not an answer: A TensorFlow quantization op, not an optimizer.
+- QuantizedAdd (×1): not an answer: A quantized arithmetic op, not an optimizer.
+- QuantizedBatchNormWithGlobalNormalization (×1): not an answer: A quantized normalization op, not an optimizer.
+- QuantizedConcat (×1): not an answer: A quantized tensor concatenation op, not an optimizer.
+- QuantizedConv2D (×1): not an answer: A quantized convolution op, not an optimizer.
+- QuantizedConv2DAndReluAndRequantize (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedConv2DAndRequantize (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedConv2DPerChannel (×1): not an answer: A quantized convolution op, not an optimizer.
+- QuantizedConv2DWithBiasAndRelu (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedConv2DWithBiasAndReluAndRequantize (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedConv2DWithBiasAndRequantize (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedConv2DWithBiasSignedSumAndReluAndRequantize (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedConv2DWithBiasSumAndRelu (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedConv2DWithBiasSumAndReluAndRequantize (×1): not an answer: A fused quantized convolution op, not an optimizer.
+- QuantizedDepthwiseConv2D (×1): not an answer: TensorFlow quantized convolution op, not a gradient-based optimizer.
+- QuantizedDepthwiseConv2DWithBias (×1): not an answer: Fused quantized convolution op, not an optimizer.
+- QuantizedDepthwiseConv2DWithBiasAndRelu (×1): not an answer: Fused quantized convolution op, not an optimizer.
+- QuantizedDepthwiseConv2DWithBiasAndReluAndRequantize (×1): not an answer: Fused quantized convolution op, not an optimizer.
+- QuantizedMatMul (×1): not an answer: Quantized matrix multiplication op, not an optimizer.
+- QuantizedMatMulWithBiasAndDequantize (×1): not an answer: Fused quantized matrix multiplication op, not an optimizer.
+- QuantizedMatMulWithBiasAndRelu (×1): not an answer: Fused quantized matrix multiplication op, not an optimizer.
+- QuantizedMatMulWithBiasAndReluAndRequantize (×1): not an answer: Fused quantized matrix multiplication op, not an optimizer.
+- QuantizedMatMulWithBiasAndRequantize (×1): not an answer: Fused quantized matrix multiplication op, not an optimizer.
+- QuantizedMul (×1): not an answer: Quantized elementwise multiplication op, not an optimizer.
+- QuantizedRelu (×1): not an answer: Quantized activation op, not an optimizer.
+- QuantizedRelu6 (×1): not an answer: Quantized activation op, not an optimizer.
+- QuantizedReluX (×1): not an answer: Quantized activation op, not an optimizer.
+- QueueBase (×1): not an answer: TensorFlow queue base class, not an optimizer.
+- QueueClose (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueCloseV2 (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueDequeue (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueDequeueV2 (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueEnqueue (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueEnqueueV2 (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueIsClosed (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueIsClosedV2 (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueRunner (×1): not an answer: TensorFlow utility for running queue ops, not an optimizer.
+- QueueSize (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- QueueSizeV2 (×1): not an answer: TensorFlow queue operation, not an optimizer.
+- RFFT (×1): not an answer: It is a TensorFlow real fast Fourier transform op, not an optimizer.
+- RFFT2D (×1): not an answer: It is a TensorFlow 2D real FFT op, not an optimizer.
+- RFFT3D (×1): not an answer: It is a TensorFlow 3D real FFT op, not an optimizer.
+- RGBToHSV (×1): not an answer: It is a TensorFlow colour-space conversion op, not an optimizer.
+- RNN (×1): not an answer: It is a recurrent neural network architecture, not an optimizer.
+- RNNCell (×1): not an answer: It is a recurrent network cell class, not an optimizer.
+- RNNClassifier (×1): not an answer: It is a recurrent classifier model, not an optimizer.
+- RNNEstimator (×1): not an answer: It is a recurrent estimator model, not an optimizer.
+- RaggedBincount (×1): not an answer: It is a TensorFlow ragged-tensor counting op, not an optimizer.
+- RaggedCross (×1): not an answer: It is a TensorFlow ragged feature-crossing op, not an optimizer.
+- RaggedFeature (×1): not an answer: It is a TensorFlow feature specification for parsing ragged data, not an optimizer.
+- RaggedFeature.RowLengths (×1): not an answer: It is a partition type of a TensorFlow ragged feature, not an optimizer.
+- RaggedFeature.UniformRowLength (×1): not an answer: It is a partition type of a TensorFlow ragged feature, not an optimizer.
+- RaggedFeature.ValueRowIds (×1): not an answer: It is a partition type of a TensorFlow ragged feature, not an optimizer.
+- RaggedGather (×1): not an answer: It is a TensorFlow ragged-tensor gather op, not an optimizer.
+- RaggedRange (×1): not an answer: It is a TensorFlow ragged-tensor range op, not an optimizer.
+- RaggedTensor (×1): not an answer: It is a TensorFlow ragged tensor data type, not an optimizer.
+- RaggedTensorToVariantGradient (×1): not an answer: It is a TensorFlow gradient op for ragged-to-variant conversion, not an optimizer.
+- RandomContrast (×1): not an answer: It is a Keras image augmentation layer, not an optimizer.
+- RandomCrop (×1): not an answer: It is a Keras image augmentation layer, not an optimizer.
+- RandomDataset (×1): not an answer: It is a TensorFlow dataset op that generates random values, not an optimizer.
+- RandomFlip (×1): not an answer: It is a Keras image augmentation layer, not an optimizer.
+- RandomGamma (×1): not an answer: It is a TensorFlow random sampling op from the gamma distribution, not an optimizer.
+- RandomGammaGrad (×1): not an answer: It is a TensorFlow gradient op for gamma sampling, not a parameter-updating optimizer.
+- RandomHeight (×1): not an answer: It is a Keras image augmentation layer, not an optimizer.
+- RandomNormal (×1): not an answer: It is a TensorFlow/Keras weight initializer, not an optimizer.
+- RandomPoisson (×1): not an answer: It is a TensorFlow random-sampling op, not an optimizer.
+- RandomPoissonV2 (×1): not an answer: It is a TensorFlow random-sampling op, not an optimizer.
+- RandomRotation (×1): not an answer: It is a Keras image augmentation layer, not an optimizer.
+- RandomShuffle (×1): not an answer: It is a TensorFlow op that shuffles tensors, not an optimizer.
+- RandomUniform (×1): not an answer: It is a weight initializer, not an optimizer.
+- RandomWidth (×1): not an answer: It is a Keras image augmentation layer, not an optimizer.
+- RandomZoom (×1): not an answer: It is a Keras image augmentation layer, not an optimizer.
+- Range (×1): not an answer: It is a TensorFlow op that generates a sequence, not an optimizer.
+- RangeDataset (×1): not an answer: It is a TensorFlow data op, not an optimizer.
+- Rank (×1): not an answer: It is a TensorFlow op returning tensor rank, not an optimizer.
+- ReLU (×1): not an answer: It is an activation function, not an optimizer.
+- ReadFile (×1): not an answer: It is a TensorFlow file I/O op, not an optimizer.
+- ReadVariableOp (×1): not an answer: It is a TensorFlow variable-read op, not an optimizer.
+- ReaderBase (×1): not an answer: It is a TensorFlow reader base class, not an optimizer.
+- ReaderNumRecordsProduced (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderNumRecordsProducedV2 (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderNumWorkUnitsCompleted (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderNumWorkUnitsCompletedV2 (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderRead (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderReadUpTo (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderReadV2 (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderReset (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- ReaderResetV2 (×1): not an answer: It is a TensorFlow reader op, not an optimizer.
+- Real (×1): not an answer: It is a TensorFlow op extracting the real part of complex values, not an optimizer.
+- RealDiv (×1): not an answer: A TensorFlow elementwise division op, not an optimizer.
+- RebatchDataset (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- Recall (×1): not an answer: A classification metric, not an optimizer.
+- Reciprocal (×1): not an answer: A math operation, not an optimizer.
+- ReciprocalGrad (×1): not an answer: A TensorFlow gradient op for reciprocal, not an optimizer.
+- RecordInput (×1): not an answer: A TensorFlow input op, not an optimizer.
+- Recreate AdeMAMix Rosenbrock Plot from Paper (×1): not an answer: A task description about a plot, not the name of an optimizer.
+- Recv (×1): not an answer: A TensorFlow communication op, not an optimizer.
+- RecvTPUEmbeddingActivations (×1): not an answer: A TensorFlow TPU embedding op, not an optimizer.
+- Reduce on Plateau Learning Rate Scheduler (×1): not an answer: A learning-rate scheduler (ReduceLROnPlateau), not a gradient-based optimizer.
+- ReduceDataset (×1): not an answer: A dataset reduction operation, not an optimizer.
+- ReduceJoin (×1): not an answer: A TensorFlow string reduction op, not an optimizer.
+- ReduceOp (×1): not an answer: A generic distributed reduction enum, not an optimizer.
+- Reducer (×1): not an answer: A PyTorch DDP gradient-reduction component, not an optimizer.
+- Reduction (×1): not an answer: A generic reduction concept, not an optimizer.
+- RefEnter (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- RefExit (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- RefIdentity (×1): not an answer: A TensorFlow identity op, not an optimizer.
+- RefMerge (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- RefSelect (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- RefSwitch (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- RegNetX002 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- RegNetX004 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- RegNetX006 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- RegNetX008 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- RegNetX016 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetX032 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetX040 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetX064 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetX080 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetX120 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetX160 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetX320 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY002 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY004 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY006 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY008 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY016 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY032 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY040 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY064 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY080 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY120 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY160 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegNetY320 (×1): not an answer: RegNet is a CNN architecture family, not an optimizer.
+- RegexFullMatch (×1): not an answer: A regex matching function, not an optimizer.
+- RegexReplace (×1): not an answer: A regex replacement operation, not an optimizer.
+- RegisterDataset (×1): not an answer: A dataset registration call, not an optimizer.
+- RegisterKL (×1): not an answer: A PyTorch decorator for registering KL-divergence functions, not an optimizer.
+- RegressionHead (×1): not an answer: A model output layer for regression, not an optimizer.
+- Regularizer (×1): not an answer: A regularization term or penalty, not an optimizer that updates parameters from gradients.
+- Relu (×1): not an answer: An activation function, not an optimizer.
+- Relu6 (×1): not an answer: A clipped ReLU activation function, not an optimizer.
+- Relu6Grad (×1): not an answer: A TensorFlow gradient op for ReLU6, not an optimizer.
+- ReluGrad (×1): not an answer: A TensorFlow gradient op for ReLU, not an optimizer.
+- RemoteCall (×1): not an answer: A remote procedure invocation concept, not an optimizer.
+- RemoteMonitor (×1): not an answer: A Keras callback for streaming training logs, not an optimizer.
+- RemoteValue (×1): not an answer: A TensorFlow distributed-execution placeholder type, not an optimizer.
+- Remove (×1): not an answer: A generic operation or command, not an optimizer.
+- Rename (×1): not an answer: A generic file or variable operation, not an optimizer.
+- RepeatDataset (×1): not an answer: A dataset repetition operation, not an optimizer.
+- RepeatVector (×1): not an answer: A Keras layer that repeats its input, not an optimizer.
+- ReplicaContext (×1): not an answer: A TensorFlow distribution-strategy context class, not an optimizer.
+- Reproducibility (×1): not an answer: A general property of experiments, not an optimizer.
+- RequantizationRangePerChannel (×1): not an answer: A TensorFlow quantization op, not an optimizer.
+- Requantize (×1): not an answer: A quantization operation, not an optimizer.
+- ResNet on CIFAR10 with Flax NNX and Optax (×1): not an answer: A training example combining a model and libraries, not a named optimizer.
+- ResNet101 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNet101V2 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNet152 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNet152V2 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNet50 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNet50V2 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNetRS101 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNetRS152 (×1): not an answer: A neural network architecture, not an optimizer.
+- ResNetRS200 (×1): not an answer: ResNet-RS is a model family, not an optimizer.
+- ResNetRS270 (×1): not an answer: ResNet-RS is a model family, not an optimizer.
+- ResNetRS350 (×1): not an answer: ResNet-RS is a model family, not an optimizer.
+- ResNetRS420 (×1): not an answer: ResNet-RS is a model family, not an optimizer.
+- ResNetRS50 (×1): not an answer: ResNet-RS is a model family, not an optimizer.
+- Rescaling (×1): not an answer: It is a Keras preprocessing layer, not an optimizer.
+- Reshape (×1): not an answer: It is a tensor shape operation, not an optimizer.
+- ResidualWrapper (×1): not an answer: It is an RNN cell wrapper, not an optimizer.
+- ResizeArea (×1): not an answer: It is an image resizing op, not an optimizer.
+- ResizeBicubic (×1): not an answer: It is an image resizing op, not an optimizer.
+- ResizeBilinear (×1): not an answer: It is an image resizing op, not an optimizer.
+- ResizeMethod (×1): not an answer: It is an image resizing enum, not an optimizer.
+- ResizeNearestNeighborGrad (×1): not an answer: It is a gradient of an image resize op, not an optimizer.
+- Resizing (×1): not an answer: It is a Keras image preprocessing layer, not an optimizer.
+- ResourceAccumulatorApplyGradient (×1): not an answer: It is a TensorFlow gradient accumulator op, not a named optimizer.
+- ResourceAccumulatorNumAccumulated (×1): not an answer: It is a TensorFlow accumulator counter op, not an optimizer.
+- ResourceAccumulatorSetGlobalStep (×1): not an answer: It is a TensorFlow accumulator op, not an optimizer.
+- ResourceAccumulatorTakeGradient (×1): not an answer: It is a TensorFlow accumulator op, not an optimizer.
+- ResourceApplyAdamWithAmsgrad (×1): the model's name 'AMSGrad' is already in the bank: TensorFlow kernel implementing the AMSGrad variant of Adam (Reddi et al., 2018).
+- ResourceApplyCenteredRMSProp (×1): the model's name 'RMSProp' is already in the bank: Centered variant of RMSProp, available in TensorFlow and Keras.
+- ResourceApplyGradientDescent (×1): the model's name 'Gradient Descent' is already in the bank: TensorFlow kernel for plain first-order gradient descent (SGD update).
+- ResourceApplyKerasMomentum (×1): the model's name 'SGD with Momentum' is already in the bank: TensorFlow kernel for Keras-style momentum SGD.
+- ResourceApplyProximalAdagrad (×1): the model's name 'Proximal Adagrad' is **in the Inbox only: still rejected in play**: Adagrad with proximal (composite) regularization step (Duchi et al., 2010).
+- ResourceApplyProximalGradientDescent (×1): the model's name 'Proximal Gradient Descent' is already in the bank: Gradient descent with a proximal operator step, also known as FOBOS.
+- ResourceConditionalAccumulator (×1): not an answer: It is a TensorFlow gradient accumulator, not a named optimizer.
+- ResourceGather (×1): not an answer: TensorFlow internal graph op for reading embedding rows, not an optimizer.
+- ResourceSparseApplyAdadelta (×1): not an answer: TensorFlow internal kernel op for sparse Adadelta updates, not a named optimizer.
+- ResourceSparseApplyAdagrad (×1): not an answer: TensorFlow internal kernel op for sparse Adagrad updates, not a named optimizer.
+- ResourceSparseApplyAdagradDA (×1): not an answer: TensorFlow internal kernel op for sparse AdagradDA updates, not a named optimizer.
+- ResourceSparseApplyAdagradV2 (×1): not an answer: TensorFlow internal kernel op for sparse Adagrad V2 updates, not a named optimizer.
+- ResourceSparseApplyCenteredRMSProp (×1): not an answer: TensorFlow internal kernel op for sparse centered RMSProp updates, not a named optimizer.
+- ResourceSparseApplyFtrlV2 (×1): not an answer: TensorFlow internal kernel op for sparse FTRL V2 updates, not a named optimizer.
+- ResourceSparseApplyKerasMomentum (×1): not an answer: TensorFlow internal kernel op for sparse Keras-style momentum updates, not a named optimizer.
+- ResourceSparseApplyMomentum (×1): not an answer: TensorFlow internal kernel op for sparse momentum updates, not a named optimizer.
+- ResourceSparseApplyProximalAdagrad (×1): not an answer: TensorFlow internal kernel op for sparse proximal Adagrad updates, not a named optimizer.
+- ResourceSparseApplyProximalGradientDescent (×1): not an answer: TensorFlow internal kernel op for sparse proximal gradient descent updates, not a named optimizer.
+- ResourceSparseApplyRMSProp (×1): not an answer: TensorFlow internal kernel op for sparse RMSProp updates, not a named optimizer.
+- ResourceStridedSliceAssign (×1): not an answer: TensorFlow internal op for assigning to strided slices of a resource, not an optimizer.
+- Resources (×1): not an answer: Generic word, not an optimizer.
+- Restore (×1): not an answer: TensorFlow internal checkpoint op, not an optimizer.
+- RestoreSlice (×1): not an answer: TensorFlow internal checkpoint op, not an optimizer.
+- RestoreV2 (×1): not an answer: TensorFlow internal checkpoint op, not an optimizer.
+- RetrieveTPUEmbeddingADAMParameters (×1): not an answer: TensorFlow TPU op that reads embedding optimizer state, not an optimizer.
+- RetrieveTPUEmbeddingAdadeltaParameters (×1): not an answer: TensorFlow TPU op that reads embedding optimizer state, not an optimizer.
+- RetrieveTPUEmbeddingAdagradMomentumParameters (×1): not an answer: TensorFlow TPU op that reads embedding optimizer state, not an optimizer.
+- RetrieveTPUEmbeddingAdagradParameters (×1): not an answer: TensorFlow TPU op that reads embedding optimizer state, not an optimizer.
+- RetrieveTPUEmbeddingCenteredRMSPropParameters (×1): not an answer: TensorFlow TPU op that reads embedding optimizer state, not an optimizer.
+- RetrieveTPUEmbeddingFTRLParameters (×1): not an answer: TensorFlow TPU op that reads embedding optimizer state, not an optimizer.
+- RetrieveTPUEmbeddingFrequencyEstimatorParameters (×1): not an answer: TensorFlow TPU op that reads embedding state, not an optimizer.
+- RetrieveTPUEmbeddingMDLAdagradLightParameters (×1): not an answer: TensorFlow TPU op that reads embedding optimizer state, not an optimizer.
+- RetrieveTPUEmbeddingMomentumParameters (×1): not an answer: A TensorFlow TPU op that retrieves Momentum embedding parameters; it does not itself update parameters from gradients.
+- RetrieveTPUEmbeddingProximalAdagradParameters (×1): not an answer: A TensorFlow TPU op that retrieves ProximalAdagrad embedding parameters, not an optimizer.
+- RetrieveTPUEmbeddingProximalYogiParameters (×1): not an answer: A TensorFlow TPU op that retrieves ProximalYogi embedding parameters, not an optimizer.
+- RetrieveTPUEmbeddingRMSPropParameters (×1): not an answer: A TensorFlow TPU op that retrieves RMSProp embedding parameters, not an optimizer.
+- RetrieveTPUEmbeddingStochasticGradientDescentParameters (×1): not an answer: A TensorFlow TPU op that retrieves SGD embedding parameters, not an optimizer.
+- Reverse (×1): not an answer: A TensorFlow tensor-reversal op unrelated to gradient-based optimization.
+- ReverseSequence (×1): not an answer: A TensorFlow op for reversing sequences, unrelated to optimization.
+- ReverseV2 (×1): not an answer: A TensorFlow tensor-reversal op, unrelated to optimization.
+- RewriteDataset (×1): not an answer: A TensorFlow dataset-related op, not an optimizer.
+- RightShift (×1): not an answer: A bitwise shift operation, not an optimizer.
+- Rint (×1): not an answer: A TensorFlow op rounding to nearest integer, not an optimizer.
+- RngReadAndSkip (×1): not an answer: A TensorFlow random-number-generator op, not an optimizer.
+- RngSkip (×1): not an answer: A TensorFlow random-number-generator op, not an optimizer.
+- Roll (×1): not an answer: A TensorFlow op that circularly shifts tensor elements, not an optimizer.
+- Round (×1): not an answer: A TensorFlow op rounding values, not an optimizer.
+- RowPartition (×1): not an answer: A TensorFlow ragged-tensor helper, not an optimizer.
+- Rsqrt (×1): not an answer: An elementwise reciprocal-square-root math op, not an optimizer.
+- RsqrtGrad (×1): not an answer: A TensorFlow gradient op for Rsqrt, not an optimizer.
+- RunConfig (×1): not an answer: A TensorFlow Estimator run-configuration class, not an optimizer.
+- RunMetadata (×1): not an answer: A TensorFlow session profiling/metadata structure, not an optimizer.
+- RunMetadata.FunctionGraphs (×1): not an answer: A nested TensorFlow profiling message, not an optimizer.
+- RunOptions (×1): not an answer: A TensorFlow session run-options structure, not an optimizer.
+- RunOptions.Experimental.RunHandlerPoolOptions (×1): not an answer: A nested TensorFlow run-options message, not an optimizer.
+- SampleDistortedBoundingBox (×1): not an answer: A TensorFlow image-augmentation op, not an optimizer.
+- SampleDistortedBoundingBoxV2 (×1): not an answer: A TensorFlow image-augmentation op, not an optimizer.
+- SamplingDataset (×1): not an answer: It is a TensorFlow data pipeline class, not an optimizer.
+- Save (×1): not an answer: It is a generic verb with no optimizer meaning.
+- SaveDataset (×1): not an answer: It is a TensorFlow data op for writing datasets to disk, not an optimizer.
+- SaveDatasetV2 (×1): not an answer: It is a TensorFlow data op for writing datasets to disk, not an optimizer.
+- SaveOptions (×1): not an answer: It is a TensorFlow SavedModel configuration class, not an optimizer.
+- SaveSlices (×1): not an answer: It is a TensorFlow checkpoint op for saving tensor slices, not an optimizer.
+- SaveV2 (×1): not an answer: It is a TensorFlow checkpoint op, not an optimizer.
+- Saver (×1): not an answer: It is a TensorFlow checkpoint utility class, not an optimizer.
+- SaverDef (×1): not an answer: It is a TensorFlow protobuf definition for checkpoint saving, not an optimizer.
+- Scaffold (×1): not an answer: It is a TensorFlow estimator session helper, not an optimizer.
+- ScalarSummary (×1): not an answer: It is a TensorBoard logging op, not an optimizer.
+- ScanDataset (×1): not an answer: It is a TensorFlow data transformation op, not an optimizer.
+- ScatterAdd (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterDiv (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterMax (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterMin (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterMul (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterNd (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterNdAdd (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterNdMax (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterNdMin (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterNdSub (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterNdUpdate (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterSub (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- ScatterUpdate (×1): not an answer: It is a TensorFlow tensor-indexing op, not an optimizer.
+- SdcaFprint (×1): not an answer: A TensorFlow op that fingerprints SDCA inputs, not an optimizer.
+- SdcaOptimizer (×1): not an answer: A TensorFlow op for stochastic dual coordinate ascent, a coordinate method rather than a gradient-based parameter update, so unsure.
+- SdcaOptimizerV2 (×1): not an answer: A TensorFlow op version of the SDCA dual coordinate solver, not a gradient-based parameter optimizer, so unsure.
+- SdcaShrinkL1 (×1): not an answer: A TensorFlow op that applies L1 shrinkage within SDCA, not an optimizer itself.
+- SegmentMax (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- SegmentMean (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- SegmentMin (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- SegmentProd (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- SegmentSum (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- Select (×1): not an answer: A conditional selection op, not an optimizer.
+- SelectV2 (×1): not an answer: A conditional selection op, not an optimizer.
+- SelfAdjointEig (×1): not an answer: A linear algebra eigendecomposition op, not an optimizer.
+- Selu (×1): not an answer: An activation function, not an optimizer.
+- SeluGrad (×1): not an answer: The gradient op of the SELU activation, not an optimizer.
+- Send (×1): not an answer: A generic send or communication op, not an optimizer.
+- SendTPUEmbeddingGradients (×1): not an answer: A TPU embedding op that transmits gradients, not an optimizer.
+- SensitivityAtSpecificity (×1): not an answer: An evaluation metric, not an optimizer.
+- SeparableConv1D (×1): not an answer: A convolution layer, not an optimizer.
+- SeparableConv2D (×1): not an answer: A convolution layer, not an optimizer.
+- Sequence (×1): not an answer: A generic data structure or base class, not an optimizer.
+- SequenceExample (×1): not an answer: A protocol buffer data format, not an optimizer.
+- Sequential (×1): not an answer: A Keras model container, not an optimizer.
+- SerializeSparse (×1): not an answer: A TensorFlow serialization op, not an optimizer.
+- SerializeTensor (×1): not an answer: A TensorFlow serialization op, not an optimizer.
+- Server (×1): not an answer: A generic server concept, not an optimizer.
+- ServerDef (×1): not an answer: A TensorFlow protobuf message for server configuration, not an optimizer.
+- Session (×1): not an answer: A TensorFlow runtime execution class, not an optimizer.
+- SessionCreator (×1): not an answer: A TensorFlow session-construction helper, not an optimizer.
+- SessionLog (×1): not an answer: A TensorFlow session-logging protobuf, not an optimizer.
+- SessionManager (×1): not an answer: A TensorFlow session-management class, not an optimizer.
+- SessionRunArgs (×1): not an answer: A TensorFlow session-run argument container, not an optimizer.
+- SessionRunHook (×1): not an answer: A TensorFlow training hook interface, not an optimizer.
+- SetSize (×1): not an answer: A set-size operation for sparse tensors, not an optimizer.
+- SetStatsAggregatorDataset (×1): not an answer: A TensorFlow dataset op for stats aggregation, not an optimizer.
+- Shape (×1): not an answer: A generic tensor-shape operation or concept, not an optimizer.
+- ShapeN (×1): not an answer: A TensorFlow op returning multiple tensor shapes, not an optimizer.
+- ShardDataset (×1): not an answer: A TensorFlow dataset sharding op, not an optimizer.
+- ShardedFilename (×1): not an answer: A TensorFlow checkpoint file-naming helper, not an optimizer.
+- ShardedFilespec (×1): not an answer: A TensorFlow checkpoint file-spec helper, not an optimizer.
+- ShardingPolicy (×1): not an answer: A TensorFlow dataset sharding configuration, not an optimizer.
+- ShuffleAndRepeatDatasetV2 (×1): not an answer: A TensorFlow dataset shuffle-and-repeat op, not an optimizer.
+- ShuffleDataset (×1): not an answer: A TensorFlow dataset shuffle op, not an optimizer.
+- Sigmoid (×1): not an answer: An activation function, not an optimizer.
+- SigmoidGrad (×1): not an answer: The gradient op of the sigmoid activation, not an optimizer.
+- Sign (×1): not an answer: An elementwise sign operation; signSGD is named differently and is not this term.
+- SimpleRNN (×1): not an answer: A recurrent neural network layer, not an optimizer.
+- SimpleRNNCell (×1): not an answer: A recurrent neural network cell, not an optimizer.
+- Sin (×1): not an answer: The sine function, not an optimizer.
+- SingularMonitoredSession (×1): not an answer: A TensorFlow training session wrapper, not an optimizer.
+- Sinh (×1): not an answer: The hyperbolic sine function, not an optimizer.
+- Size (×1): not an answer: Not a gradient-based optimizer.
+- SkipDataset (×1): not an answer: A tf.data dataset operation, not an optimizer.
+- SleepDataset (×1): not an answer: A test-only tf.data dataset operation, not an optimizer.
+- Slice (×1): not an answer: A tensor manipulation op, not an optimizer.
+- Snapshot (×1): not an answer: A tensor copy op, not an optimizer.
+- SnapshotDataset (×1): not an answer: A tf.data dataset caching op, not an optimizer.
+- SnapshotNestedDatasetReader (×1): not an answer: An internal tf.data reader op, not an optimizer.
+- SobolSample (×1): not an answer: A quasi-random sampling op, not an optimizer.
+- Softmax (×1): not an answer: An activation function, not an optimizer.
+- SoftmaxCrossEntropyWithLogits (×1): not an answer: A loss op, not an optimizer.
+- Softplus (×1): not an answer: An activation function, not an optimizer.
+- SoftplusGrad (×1): not an answer: A gradient op for an activation, not an optimizer.
+- Softsign (×1): not an answer: An activation function, not an optimizer.
+- SoftsignGrad (×1): not an answer: A gradient op for an activation, not an optimizer.
+- SpaceToBatch (×1): not an answer: A tensor reshaping op, not an optimizer.
+- SpaceToBatchND (×1): not an answer: A tensor reshaping op, not an optimizer.
+- SpaceToDepth (×1): not an answer: A tensor reshaping op, not an optimizer.
+- SparseAccumulatorApplyGradient (×1): not an answer: A gradient accumulator op, not a named optimizer.
+- SparseAccumulatorTakeGradient (×1): not an answer: A gradient accumulator op, not a named optimizer.
+- SparseAdd (×1): not an answer: A sparse tensor arithmetic op, not an optimizer.
+- SparseAddGrad (×1): not an answer: A gradient op for sparse addition, not an optimizer.
+- SparseApplyCenteredRMSProp (×1): the model's name 'RMSprop' is already in the bank: A TensorFlow sparse-gradient kernel implementing the centered RMSprop update.
+- SparseApplyFtrl (×1): the model's name 'FTRL' is already in the bank: A TensorFlow sparse-gradient kernel implementing the FTRL-Proximal update.
+- SparseApplyProximalAdagrad (×1): the model's name 'Proximal Adagrad' is **in the Inbox only: still rejected in play**: A TensorFlow sparse-gradient kernel implementing the proximal Adagrad update.
+- SparseApplyProximalGradientDescent (×1): the model's name 'Proximal Gradient Descent' is already in the bank: A TensorFlow sparse-gradient kernel implementing proximal gradient descent.
+- SparseBincount (×1): not an answer: A TensorFlow op that counts integer occurrences, not an optimizer.
+- SparseCategoricalAccuracy (×1): not an answer: A Keras metric for measuring accuracy, not an optimizer.
+- SparseCategoricalCrossentropy (×1): not an answer: A Keras loss function, not an optimizer.
+- SparseConcat (×1): not an answer: A TensorFlow op that concatenates sparse tensors, not an optimizer.
+- SparseConditionalAccumulator (×1): not an answer: A TensorFlow accumulator for gradients, not an optimizer.
+- SparseCross (×1): not an answer: A TensorFlow op for feature crossing, not an optimizer.
+- SparseCrossV2 (×1): not an answer: A TensorFlow feature-crossing op, not an optimizer.
+- SparseFeature (×1): not an answer: A TensorFlow parsing feature spec for sparse inputs, not an optimizer.
+- SparseMatMul (×1): not an answer: A TensorFlow op for sparse matrix multiplication, not an optimizer.
+- SparseMatrixAdd (×1): not an answer: A TensorFlow sparse matrix operation, not an optimizer.
+- SparseMatrixMul (×1): not an answer: A TensorFlow sparse matrix operation, not an optimizer.
+- SparseMatrixNNZ (×1): not an answer: A TensorFlow op counting nonzero entries, not an optimizer.
+- SparseMatrixSparseCholesky (×1): not an answer: A TensorFlow sparse linear algebra op, not an optimizer.
+- SparseMatrixSparseMatMul (×1): not an answer: A TensorFlow sparse matrix multiplication op, not an optimizer.
+- SparseReduceMax (×1): not an answer: A TensorFlow reduction op, not an optimizer.
+- SparseReduceSum (×1): not an answer: A TensorFlow reduction op, not an optimizer.
+- SparseReorder (×1): not an answer: A TensorFlow op reordering sparse indices, not an optimizer.
+- SparseReshape (×1): not an answer: A TensorFlow op reshaping sparse tensors, not an optimizer.
+- SparseSegmentMeanWithNumSegments (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- SparseSegmentSqrtNWithNumSegments (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- SparseSegmentSumWithNumSegments (×1): not an answer: A TensorFlow segment reduction op, not an optimizer.
+- SparseSlice (×1): not an answer: A TensorFlow op slicing sparse tensors, not an optimizer.
+- SparseSliceGrad (×1): not an answer: A TensorFlow gradient op for sparse slicing, not an optimizer.
+- SparseSoftmax (×1): not an answer: A TensorFlow op applying softmax to sparse tensors, not an optimizer.
+- SparseSoftmaxCrossEntropyWithLogits (×1): not an answer: A TensorFlow loss op, not an optimizer.
+- SparseSplit (×1): not an answer: A TensorFlow tensor-splitting op, not an optimizer.
+- SparseTensor (×1): not an answer: A TensorFlow data structure, not an optimizer.
+- SparseTensorSliceDataset (×1): not an answer: A TensorFlow dataset class, not an optimizer.
+- SparseTensorToCSRSparseMatrix (×1): not an answer: A TensorFlow sparse-format conversion op, not an optimizer.
+- SparseToDense (×1): not an answer: A TensorFlow op that densifies sparse tensors, not an optimizer.
+- SparseToSparseSetOperation (×1): not an answer: A TensorFlow sparse set operation, not an optimizer.
+- SparseTopKCategoricalAccuracy (×1): not an answer: A Keras evaluation metric, not an optimizer.
+- SpecificityAtSensitivity (×1): not an answer: A Keras evaluation metric, not an optimizer.
+- Spence (×1): not an answer: Spence's function (a dilogarithm), a math function rather than an optimizer.
+- Sphinx (×1): not an answer: A documentation generator, not an optimizer.
+- Split (×1): not an answer: A generic term for splitting data or tensors, not a named optimizer.
+- SplitV (×1): not an answer: A TensorFlow op for splitting tensors, not an optimizer.
+- Spotify (×1): not an answer: A music streaming company, not an optimizer.
+- SqlDataset (×1): not an answer: A TensorFlow dataset class for SQL sources, not an optimizer.
+- Sqrt (×1): not an answer: A square-root operation, not an optimizer.
+- SqrtGrad (×1): not an answer: A TensorFlow op computing the gradient of sqrt, not an optimizer.
+- Square (×1): not an answer: An elementwise squaring operation, not an optimizer.
+- SquaredHinge (×1): not an answer: A loss function, not an optimizer.
+- Squeeze (×1): not an answer: A tensor-dimension op, not an optimizer.
+- Stack (×1): not an answer: A generic data structure or tensor op, not an optimizer.
+- StackClose (×1): not an answer: A TensorFlow stack op, not an optimizer.
+- StackCloseV2 (×1): not an answer: A TensorFlow stack op, not an optimizer.
+- StackPop (×1): not an answer: A TensorFlow stack op, not an optimizer.
+- StackPopV2 (×1): not an answer: A TensorFlow stack op, not an optimizer.
+- StackPush (×1): not an answer: A TensorFlow stack op, not an optimizer.
+- StackPushV2 (×1): not an answer: A TensorFlow stack-manipulation op, not a gradient-based optimizer.
+- StackV2 (×1): not an answer: A TensorFlow stack op, not a gradient-based optimizer.
+- StackedRNNCells (×1): not an answer: A Keras RNN wrapper class, not an optimizer.
+- Stage (×1): not an answer: A TensorFlow staging op for data pipelines, not an optimizer.
+- StageClear (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- StagePeek (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- StageSize (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- Stat (×1): not an answer: Not a recognized gradient-based optimizer.
+- StatefulStandardNormalV2 (×1): not an answer: A TensorFlow random-number op, not an optimizer.
+- StatefulUniform (×1): not an answer: A TensorFlow random-number op, not an optimizer.
+- StatelessCase (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- StatelessIf (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- StatelessParameterizedTruncatedNormal (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessRandomGetKeyCounter (×1): not an answer: A TensorFlow random-state op, not an optimizer.
+- StatelessRandomGetKeyCounterAlg (×1): not an answer: A TensorFlow random-state op, not an optimizer.
+- StatelessRandomUniformFullInt (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessRandomUniformFullIntV2 (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessRandomUniformInt (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessRandomUniformIntV2 (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessRandomUniformV2 (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessSampleDistortedBoundingBox (×1): not an answer: A TensorFlow image-augmentation op, not an optimizer.
+- StatelessTruncatedNormal (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessTruncatedNormalV2 (×1): not an answer: A TensorFlow random-sampling op, not an optimizer.
+- StatelessWhile (×1): not an answer: A TensorFlow control-flow op, not an optimizer.
+- StaticHashTable (×1): not an answer: A TensorFlow lookup-table class, not an optimizer.
+- StatsAggregatorSetSummaryWriter (×1): not an answer: A TensorFlow summary/stats op, not an optimizer.
+- StepCounterHook (×1): not an answer: A TensorFlow training session hook that counts steps, not an optimizer.
+- StochasticGradientDescentParameters (×1): the model's name 'Stochastic Gradient Descent' is already in the bank: A TensorFlow TPU embedding protobuf message that configures plain SGD, a gradient-based optimizer.
+- StopAtStepHook (×1): not an answer: A TensorFlow training hook that stops at a step count, not an optimizer.
+- StopGradient (×1): not an answer: tf.stop_gradient blocks gradient flow and is not an optimizer.
+- Strategy (×1): not an answer: tf.distribute.Strategy handles distributed execution, not parameter updates.
+- StridedSlice (×1): not an answer: A tensor slicing op, not an optimizer.
+- StringFormat (×1): not an answer: A string operation, not an optimizer.
+- StringJoin (×1): not an answer: A string operation, not an optimizer.
+- StringLength (×1): not an answer: A string operation, not an optimizer.
+- StringLookup (×1): not an answer: A Keras preprocessing layer, not an optimizer.
+- StringLower (×1): not an answer: A string operation, not an optimizer.
+- StringNGrams (×1): not an answer: A text-processing op, not an optimizer.
+- StringSplit (×1): not an answer: A string operation, not an optimizer.
+- StringSplitV2 (×1): not an answer: A string operation, not an optimizer.
+- StringStrip (×1): not an answer: A string operation, not an optimizer.
+- StringToHashBucketStrong (×1): not an answer: A string hashing op, not an optimizer.
+- StringToNumber (×1): not an answer: A string conversion op, not an optimizer.
+- StringUpper (×1): not an answer: A string operation, not an optimizer.
+- StudentT (×1): not an answer: A probability distribution, not an optimizer.
+- Sub (×1): not an answer: An arithmetic op, not an optimizer.
+- Subscribe (×1): not an answer: A reactive-programming or pub/sub term, not an optimizer.
+- Substr (×1): not an answer: A string operation, not an optimizer.
+- Subtract (×1): not an answer: An arithmetic operation, not an optimizer.
+- Sum (×1): not an answer: A reduction op, not an optimizer.
+- Summary (×1): not an answer: TensorFlow's summary-logging API, not an optimizer.
+- Summary.Audio (×1): not an answer: TensorFlow summary-logging type for audio, not an optimizer.
+- Summary.Image (×1): not an answer: TensorFlow summary-logging type for images, not an optimizer.
+- Summary.Value (×1): not an answer: TensorFlow summary protobuf value type, not an optimizer.
+- SummaryMetadata (×1): not an answer: TensorFlow summary metadata type, not an optimizer.
+- SummaryMetadata.PluginData (×1): not an answer: TensorFlow summary metadata field, not an optimizer.
+- SummaryWriter (×1): not an answer: TensorFlow logging writer, not an optimizer.
+- Supervisor (×1): not an answer: TensorFlow training-session manager, not an optimizer.
+- Svd (×1): not an answer: Singular value decomposition, a matrix factorization rather than an optimizer.
+- Switch (×1): not an answer: TensorFlow control-flow op, not an optimizer.
+- TFLiteConverter (×1): not an answer: TensorFlow Lite model converter, not an optimizer.
+- TFRecordDataset (×1): not an answer: TensorFlow data input class, not an optimizer.
+- TFRecordOptions (×1): not an answer: TensorFlow record I/O options class, not an optimizer.
+- TFRecordReader (×1): not an answer: TensorFlow record reader class, not an optimizer.
+- TFRecordWriter (×1): not an answer: TensorFlow record writer class, not an optimizer.
+- TFX (×1): not an answer: TensorFlow Extended, an ML pipeline platform rather than an optimizer.
+- TPUConfig (×1): not an answer: TPU run configuration class, not an optimizer.
+- TPUEmbedding (×1): not an answer: TensorFlow TPU embedding API, not an optimizer.
+- TPUEmbeddingV0 (×1): not an answer: Legacy TensorFlow TPU embedding API, not an optimizer.
+- TPUEstimator (×1): not an answer: TensorFlow TPU estimator class, not an optimizer.
+- TPUStrategy (×1): not an answer: TensorFlow distribution strategy for TPUs, not an optimizer.
+- TableConfig (×1): not an answer: TensorFlow TPU embedding table config, not an optimizer.
+- TakeDataset (×1): not an answer: TensorFlow dataset transformation op, not an optimizer.
+- TakeManySparseFromTensorsMap (×1): not an answer: TensorFlow sparse-tensor map op, not an optimizer.
+- Tan (×1): not an answer: Tangent function, a math operation rather than an optimizer.
+- Tanh (×1): not an answer: Tanh is an activation function, not an optimizer.
+- TanhGrad (×1): not an answer: TanhGrad is the gradient op for the tanh activation in TensorFlow, not an optimizer.
+- TargetSpec (×1): not an answer: TargetSpec is not an optimizer; it is not a recognized named optimizer in any library or paper.
+- Tensor (×1): not an answer: Tensor is a data structure for multidimensional arrays, not an optimizer.
+- TensorArray (×1): not an answer: TensorArray is a TensorFlow data structure for sequences of tensors, not an optimizer.
+- TensorArrayGrad (×1): not an answer: TensorArrayGrad is a TensorFlow gradient op for TensorArray, not an optimizer.
+- TensorArrayGradWithShape (×1): not an answer: TensorArrayGradWithShape is an internal TensorFlow gradient op, not an optimizer.
+- TensorArrayPack (×1): not an answer: TensorArrayPack is an internal TensorFlow operation, not an optimizer.
+- TensorArrayRead (×1): not an answer: TensorArrayRead is a TensorFlow read operation, not an optimizer.
+- TensorArraySize (×1): not an answer: TensorArraySize is a TensorFlow operation that returns array size, not an optimizer.
+- TensorArraySpec (×1): not an answer: TensorArraySpec is a TensorFlow type specification, not an optimizer.
+- TensorArrayV2 (×1): not an answer: TensorArrayV2 is an internal TensorFlow op version, not an optimizer.
+- TensorArrayV3 (×1): not an answer: TensorArrayV3 is an internal TensorFlow op version, not an optimizer.
+- TensorBoard (×1): not an answer: TensorBoard is a visualization tool for TensorFlow, not an optimizer.
+- TensorDataset (×1): not an answer: TensorDataset is a PyTorch dataset class, not an optimizer.
+- TensorFlow (×1): not an answer: TensorFlow is a machine learning framework, not an optimizer.
+- TensorFlow.js (×1): not an answer: TensorFlow.js is a JavaScript machine learning library, not an optimizer.
+- TensorInfo (×1): not an answer: TensorInfo is a TensorFlow.js type describing tensor metadata, not an optimizer.
+- TensorInfo.CompositeTensor (×1): not an answer: TensorInfo.CompositeTensor is a TensorFlow metadata type, not an optimizer.
+- TensorLike (×1): not an answer: TensorLike is a TensorFlow.js type alias for tensor-like inputs, not an optimizer.
+- TensorListScatterIntoExistingList (×1): not an answer: This is an internal TensorFlow list operation, not an optimizer.
+- TensorListSplit (×1): not an answer: TensorListSplit is an internal TensorFlow list operation, not an optimizer.
+- TensorListStack (×1): not an answer: TensorListStack is an internal TensorFlow list operation, not an optimizer.
+- TensorServingInputReceiver (×1): not an answer: TensorServingInputReceiver is a TensorFlow model export helper, not an optimizer.
+- TensorShape (×1): not an answer: TensorShape describes tensor dimensions in TensorFlow, not an optimizer.
+- TensorSpec (×1): not an answer: TensorFlow class describing tensor shape and dtype, not an optimizer.
+- TensorStridedSliceUpdate (×1): not an answer: TensorFlow tensor operation, not an optimizer.
+- TensorStructure (×1): not an answer: TensorFlow structure descriptor, not an optimizer.
+- TensorSummary (×1): not an answer: TensorFlow logging op, not an optimizer.
+- TensorSummaryV2 (×1): not an answer: TensorFlow logging op, not an optimizer.
+- TerminateOnNaN (×1): not an answer: Keras training callback, not an optimizer.
+- Terms (×1): not an answer: Generic word, not a named optimizer.
+- TestCase (×1): not an answer: Python unittest class, not an optimizer.
+- TestCase.failureException (×1): not an answer: Python unittest attribute, not an optimizer.
+- TextFileIndex (×1): not an answer: Text-processing index concept, not an optimizer.
+- TextLineDataset (×1): not an answer: TensorFlow data-loading class, not an optimizer.
+- TextLineReader (×1): not an answer: TensorFlow file reader, not an optimizer.
+- ThreadUnsafeUnigramCandidateSampler (×1): not an answer: TensorFlow sampling op, not an optimizer.
+- ThresholdedReLU (×1): not an answer: Activation function, not an optimizer.
+- Tile (×1): not an answer: Tensor tiling operation, not an optimizer.
+- TileGrad (×1): not an answer: Gradient op for tiling, not an optimizer.
+- TimeDistributed (×1): not an answer: Keras layer wrapper, not an optimizer.
+- Timestamp (×1): not an answer: Generic time concept, not an optimizer.
+- ToBool (×1): not an answer: Type conversion, not an optimizer.
+- TocoConverter (×1): not an answer: TensorFlow Lite converter, not an optimizer.
+- Tokenizer (×1): not an answer: NLP preprocessing component, not an optimizer.
+- Tools (×1): not an answer: Generic word, not a named optimizer.
+- TopK (×1): not an answer: Selection operation, not an optimizer.
+- TopKV2 (×1): not an answer: TensorFlow top-k operation, not an optimizer.
+- Topology (×1): not an answer: Keras internal graph structure, not an optimizer.
+- TorchData (×1): not an answer: A PyTorch data-loading library, not an optimizer.
+- TorchRec (×1): not an answer: A PyTorch library for recommender systems, not an optimizer.
+- TorchServe (×1): not an answer: A PyTorch model-serving tool, not an optimizer.
+- Trace (×1): not an answer: A generic term, not a named gradient-based optimizer.
+- TraceType (×1): not an answer: A TensorFlow tracing type, not an optimizer.
+- TracingContext (×1): not an answer: A tracing-related construct, not an optimizer.
+- TrackableView (×1): not an answer: A TensorFlow checkpointing helper, not an optimizer.
+- TrainSpec (×1): not an answer: A training-specification config, not an optimizer.
+- Transformations optax.adaptive_grad_clip (×1): not an answer: Optax's adaptive gradient clipping transform, which modifies gradients rather than being an optimizer.
+- Transpose (×1): not an answer: A tensor operation, not an optimizer.
+- TrueNegatives (×1): not an answer: A classification metric, not an optimizer.
+- TruePositives (×1): not an answer: A classification metric, not an optimizer.
+- TruncateDiv (×1): not an answer: An integer division operation, not an optimizer.
+- TruncateMod (×1): not an answer: A modulo operation, not an optimizer.
+- TruncatedNormal (×1): not an answer: A probability distribution and initializer, not an optimizer.
+- Tutorials (×1): not an answer: Documentation material, not an optimizer.
+- Twitter (×1): not an answer: A social media platform, not an optimizer.
+- TypeSpec (×1): not an answer: An API description language, not an optimizer.
+- Unbatch (×1): not an answer: A data-batching operation, not an optimizer.
+- UnbatchDataset (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- UnbatchGrad (×1): not an answer: A TensorFlow gradient op for unbatching, not an optimizer.
+- UnicodeDecode (×1): not an answer: A string-decoding operation, not an optimizer.
+- UnicodeDecodeWithOffsets (×1): not an answer: A string-decoding operation, not an optimizer.
+- UnicodeEncode (×1): not an answer: A string-encoding operation, not an optimizer.
+- UnicodeScript (×1): not an answer: A Unicode character property, not an optimizer.
+- Uniform (×1): not an answer: A distribution or generic word, not an optimizer.
+- UniformQuantize (×1): not an answer: A quantization op, not an optimizer.
+- UniformQuantizedClipByValue (×1): not an answer: A TensorFlow quantization op, not an optimizer.
+- UniformQuantizedDotHybrid (×1): not an answer: A TensorFlow quantized matmul op, not an optimizer.
+- UnionResolver (×1): not an answer: Not an optimizer.
+- Unique (×1): not an answer: A TensorFlow op that returns unique elements, not an optimizer.
+- UniqueDataset (×1): not an answer: A tf.data transformation, not an optimizer.
+- UniqueV2 (×1): not an answer: A TensorFlow op, not an optimizer.
+- UnitNorm (×1): not an answer: A Keras weight constraint, not an optimizer.
+- UnknownError (×1): not an answer: An error class, not an optimizer.
+- Unpack (×1): not an answer: A TensorFlow op that splits tensors, not an optimizer.
+- UnravelIndex (×1): not an answer: An index-conversion op, not an optimizer.
+- Unstage (×1): not an answer: A TensorFlow staging op, not an optimizer.
+- UpSampling1D (×1): not an answer: A Keras layer, not an optimizer.
+- UpSampling2D (×1): not an answer: A Keras layer, not an optimizer.
+- UpSampling3D (×1): not an answer: A Keras layer, not an optimizer.
+- UpperBound (×1): not an answer: A TensorFlow op, not an optimizer.
+- Using the Muon Optimizer in Optax (×1): the model's name 'Muon' is already in the bank: The phrase names Muon, a real gradient-based optimizer available in Optax's contrib module.
+- Utilities optax.scale_gradient (×1): not an answer: A gradient-scaling utility in Optax, not an optimizer.
+- VGG16 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- VGG19 (×1): not an answer: A convolutional network architecture, not an optimizer.
+- ValidationError (×1): not an answer: An error class, not an optimizer.
+- ValueContext (×1): not an answer: Not an optimizer.
+- VarHandleOp (×1): not an answer: A TensorFlow variable op, not an optimizer.
+- VarLenFeature (×1): not an answer: A TensorFlow parsing feature spec, not an optimizer.
+- Variable (×1): not an answer: A generic TensorFlow term for stored state, not a named optimizer.
+- VariablePolicy (×1): not an answer: Not a named gradient-based optimizer.
+- VariableScope (×1): not an answer: A TensorFlow variable-scoping utility, not an optimizer.
+- VariableShape (×1): not an answer: A tensor shape op, not an optimizer.
+- VariableV2 (×1): not an answer: A TensorFlow variable op, not an optimizer.
+- VarianceScaling (×1): not an answer: A weight initializer, not an optimizer.
+- Versions… (×1): not an answer: Not an optimizer name.
+- Videos (×1): not an answer: Not an optimizer name.
+- VocabInfo (×1): not an answer: A vocabulary metadata type, not an optimizer.
+- Walk (×1): not an answer: A generic word, not a named optimizer.
+- Where (×1): not an answer: A TensorFlow indexing op, not an optimizer.
+- While (×1): not an answer: A control-flow construct, not an optimizer.
+- WhitespaceSeparatedListParser (×1): not an answer: A parser class, not an optimizer.
+- WholeFileReader (×1): not an answer: A file reader class, not an optimizer.
+- WideDeepModel (×1): not an answer: A model architecture, not an optimizer.
+- WindowDataset (×1): not an answer: A dataset utility, not an optimizer.
+- WindowOp (×1): not an answer: Not a named optimizer.
+- WorkerConfig (×1): not an answer: A configuration object, not an optimizer.
+- WorkerHeartbeat (×1): not an answer: A liveness signal, not an optimizer.
+- WorkerServer (×1): not an answer: A server component, not an optimizer.
+- Wrapper (×1): not an answer: A generic design-pattern term, not an optimizer.
+- WriteFile (×1): not an answer: A file I/O operation, not an optimizer.
+- WriteSummary (×1): not an answer: A logging operation, not an optimizer.
+- XLAOptions (×1): not an answer: Compiler configuration, not an optimizer.
+- Xception (×1): not an answer: A CNN architecture, not an optimizer.
+- Xdivy (×1): not an answer: TensorFlow math op, not an optimizer.
+- XlaConcatND (×1): not an answer: TPU/XLA tensor-sharding op, not an optimizer.
+- XlaSplitND (×1): not an answer: TPU/XLA tensor-sharding op, not an optimizer.
+- Xlog1py (×1): not an answer: TensorFlow math op, not an optimizer.
+- Xlogy (×1): not an answer: TensorFlow math op, not an optimizer.
+- YouTube (×1): not an answer: A video platform, not an optimizer.
+- ZeroPadding1D (×1): not an answer: Keras layer for padding, not an optimizer.
+- ZeroPadding2D (×1): not an answer: Keras layer for padding, not an optimizer.
+- ZeroPadding3D (×1): not an answer: Keras layer for padding, not an optimizer.
+- Zeros (×1): not an answer: Tensor-initialization op, not an optimizer.
+- ZerosLike (×1): not an answer: Tensor-initialization op, not an optimizer.
+- Zeta (×1): not an answer: Hurwitz zeta math function, not an optimizer.
+- ZipDataset (×1): not an answer: Dataset-combining op, not an optimizer.
+- absolute_difference (×1): not an answer: L1 loss function, not an optimizer.
+- add_check_numerics_ops (×1): not an answer: Debugging utility for numeric checks, not an optimizer.
+- add_queue_runner (×1): not an answer: Input-pipeline utility, not an optimizer.
+- add_to_collection (×1): not an answer: Graph collection utility, not an optimizer.
+- add_to_collections (×1): not an answer: Graph collection utility, not an optimizer.
+- adjust_brightness (×1): not an answer: Image preprocessing function, not an optimizer.
+- adjust_jpeg_quality (×1): not an answer: Image preprocessing function, not an optimizer.
+- adjust_saturation (×1): not an answer: Image preprocessing function, not an optimizer.
+- adopt_module_key_flags (×1): not an answer: absl command-line flag utility, not an optimizer.
+- all_candidate_sampler (×1): not an answer: Candidate-sampling op for losses, not an optimizer.
+- all_v2_summary_ops (×1): not an answer: TensorBoard summary utility, not an optimizer.
+- apply_affine_transform (×1): not an answer: Keras image transform function, not an optimizer.
+- apply_brightness_shift (×1): not an answer: An image-augmentation function, not an optimizer.
+- apply_channel_shift (×1): not an answer: An image-augmentation function, not an optimizer.
+- ascontiguousarray (×1): not an answer: A NumPy array-layout function, not an optimizer.
+- assert_all_finite (×1): not an answer: A validation utility, not an optimizer.
+- assert_cardinality (×1): not an answer: A test assertion helper, not an optimizer.
+- assert_equal_graph_def (×1): not an answer: A TensorFlow test assertion, not an optimizer.
+- assert_global_step (×1): not an answer: A TensorFlow training-step check, not an optimizer.
+- assert_greater_equal (×1): not an answer: A generic test assertion, not an optimizer.
+- assert_less_equal (×1): not an answer: A generic test assertion, not an optimizer.
+- assert_non_negative (×1): not an answer: A generic test assertion, not an optimizer.
+- assert_non_positive (×1): not an answer: A generic test assertion, not an optimizer.
+- assert_none_equal (×1): not an answer: A generic test assertion, not an optimizer.
+- assert_proper_iterable (×1): not an answer: A TensorFlow input-validation helper, not an optimizer.
+- assert_rank_at_least (×1): not an answer: A tensor-rank check, not an optimizer.
+- assert_same_float_dtype (×1): not an answer: A dtype validation helper, not an optimizer.
+- assert_same_structure (×1): not an answer: A nested-structure check, not an optimizer.
+- async_clear_error (×1): not an answer: Not a recognized optimizer or library function.
+- atrous_conv2d_transpose (×1): not an answer: A dilated transposed convolution op, not an optimizer.
+- average_pooling1d (×1): not an answer: A pooling layer, not an optimizer.
+- average_pooling2d (×1): not an answer: A pooling layer, not an optimizer.
+- average_pooling3d (×1): not an answer: A pooling layer, not an optimizer.
+- average_precision_at_k (×1): not an answer: An evaluation metric, not an optimizer.
+- banded_triangular_solve (×1): not an answer: A linear-algebra solver, not a gradient-based optimizer.
+- basic_train_loop (×1): not an answer: A training-loop helper, not an optimizer.
+- batch_normalization (×1): not an answer: A normalization layer, not an optimizer.
+- batch_scatter_update (×1): not an answer: A TensorFlow tensor-manipulation op, not an optimizer.
+- batch_to_space_nd (×1): not an answer: A TensorFlow tensor reshaping op, not an optimizer.
+- benchmark_config (×1): not an answer: A configuration or benchmarking concept, not an optimizer.
+- binary_crossentropy (×1): not an answer: A loss function, not an optimizer.
+- broadcast_arrays (×1): not an answer: A NumPy array-shape utility, not an optimizer.
+- broadcast_dynamic_shape (×1): not an answer: A TensorFlow shape utility, not an optimizer.
+- broadcast_static_shape (×1): not an answer: A TensorFlow shape utility, not an optimizer.
+- bucketized_column (×1): not an answer: A TensorFlow feature-column type, not an optimizer.
+- build_signature_def (×1): not an answer: A TensorFlow SavedModel serialization helper, not an optimizer.
+- build_tensor_info (×1): not an answer: A TensorFlow SavedModel serialization helper, not an optimizer.
+- call_with_layout (×1): not an answer: A TensorFlow DTensor function, not an optimizer.
+- categorical_accuracy (×1): not an answer: An evaluation metric, not an optimizer.
+- categorical_hinge (×1): not an answer: A loss function, not an optimizer.
+- checkpoint_exists (×1): not an answer: A checkpoint-file utility, not an optimizer.
+- checkpoints_iterator (×1): not an answer: A checkpoint-watching utility, not an optimizer.
+- choose_from_datasets (×1): not an answer: A TensorFlow dataset-selection function, not an optimizer.
+- clip_by_average_norm (×1): not an answer: A tensor clipping op used on gradients, not an optimizer.
+- clip_by_global_norm (×1): not an answer: A gradient clipping utility, not an optimizer.
+- collapse_repeated (×1): not an answer: A CTC decoding utility, not an optimizer.
+- compute_accidental_hits (×1): not an answer: A sampled-softmax helper, not an optimizer.
+- compute_average_loss (×1): not an answer: A loss-reduction utility, not an optimizer.
+- compute_gradient (×1): not an answer: A generic gradient computation, not a named optimizer.
+- compute_gradient_error (×1): not an answer: A numerical gradient-checking utility, not an optimizer.
+- compute_weighted_loss (×1): not an answer: A loss-weighting utility, not an optimizer.
+- confusion_matrix (×1): not an answer: An evaluation metric structure, not an optimizer.
+- constant_initializer (×1): not an answer: A TensorFlow weight-initializer function, not a gradient-based optimizer.
+- contains_saved_model (×1): not an answer: A TensorFlow utility that checks for a SavedModel on disk, not an optimizer.
+- control_dependencies (×1): not an answer: A TensorFlow graph-control function, not an optimizer.
+- control_flow_v2_enabled (×1): not an answer: A TensorFlow flag-check function for control flow, not an optimizer.
+- conv1d_transpose (×1): not an answer: A TensorFlow transposed-convolution op, not an optimizer.
+- conv2d_backprop_filter (×1): not an answer: A TensorFlow gradient op for convolution filters, not an optimizer.
+- conv2d_backprop_input (×1): not an answer: A TensorFlow gradient op for convolution inputs, not an optimizer.
+- conv2d_transpose (×1): not an answer: A TensorFlow transposed-convolution op, not an optimizer.
+- conv3d_backprop_filter (×1): not an answer: A TensorFlow gradient op for 3D convolution filters, not an optimizer.
+- conv3d_transpose (×1): not an answer: A TensorFlow transposed 3D-convolution op, not an optimizer.
+- convert_function (×1): not an answer: A generic function-conversion utility, not an optimizer.
+- convert_graph_def (×1): not an answer: A graph-conversion utility, not an optimizer.
+- convert_image_dtype (×1): not an answer: An image data-type conversion function, not an optimizer.
+- convert_to_tensor (×1): not an answer: A TensorFlow tensor-conversion function, not an optimizer.
+- cosine_decay_restarts (×1): not an answer: A learning-rate schedule, not an optimizer that updates parameters.
+- cosine_similarity (×1): not an answer: A vector similarity measure, not an optimizer.
+- create_distributed_mesh (×1): not an answer: A device-mesh setup function for distributed computing, not an optimizer.
+- create_file_writer (×1): not an answer: A TensorBoard summary-writer function, not an optimizer.
+- create_global_step (×1): not an answer: A training-step counter utility, not an optimizer.
+- create_local_cluster (×1): not an answer: A function that starts local distributed workers, not an optimizer.
+- create_noop_writer (×1): not an answer: A no-op summary-writer function, not an optimizer.
+- create_rng_state (×1): not an answer: A random-number-generator state helper, not an optimizer.
+- crop_to_bounding_box (×1): not an answer: An image-cropping function, not an optimizer.
+- cross_replica_sum (×1): not an answer: A TPU collective-reduction operation, not an optimizer.
+- ctc_beam_search_decoder (×1): not an answer: A sequence-decoding algorithm, not an optimizer.
+- ctc_greedy_decoder (×1): not an answer: A TensorFlow CTC decoding function, not an optimizer.
+- ctc_unique_labels (×1): not an answer: A TensorFlow CTC helper for label processing, not an optimizer.
+- cumulative_logsumexp (×1): not an answer: A TensorFlow math op, not an optimizer.
+- custom_object_scope (×1): not an answer: A Keras context manager for custom objects, not an optimizer.
+- declare_key_flag (×1): not an answer: An absl flags helper, not an optimizer.
+- decode_and_crop_jpeg (×1): not an answer: A TensorFlow image-decoding op, not an optimizer.
+- decode_compressed (×1): not an answer: A TensorFlow decoding op, not an optimizer.
+- decode_json_example (×1): not an answer: A TensorFlow data-parsing function, not an optimizer.
+- decode_predictions (×1): not an answer: A Keras applications helper for class labels, not an optimizer.
+- delete_session_tensor (×1): not an answer: A TensorFlow session op, not an optimizer.
+- dense_to_ragged_batch (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- dense_to_sparse_batch (×1): not an answer: A TensorFlow dataset transformation, not an optimizer.
+- depthwise_conv2d (×1): not an answer: A convolution operation, not an optimizer.
+- depthwise_conv2d_native (×1): not an answer: A convolution operation, not an optimizer.
+- deserialize_many_sparse (×1): not an answer: A TensorFlow sparse-tensor op, not an optimizer.
+- dimension_at_index (×1): not an answer: A tensor shape helper, not an optimizer.
+- disable_check_numerics (×1): not an answer: A debugging toggle, not an optimizer.
+- disable_control_flow_v2 (×1): not an answer: A TensorFlow compatibility toggle, not an optimizer.
+- disable_dump_debug_info (×1): not an answer: A debugging toggle, not an optimizer.
+- disable_eager_execution (×1): not an answer: A TensorFlow execution-mode toggle, not an optimizer.
+- disable_mlir_bridge (×1): not an answer: A TensorFlow compiler toggle, not an optimizer.
+- disable_tensor_equality (×1): not an answer: A TensorFlow behavior toggle, not an optimizer.
+- disable_v2_behavior (×1): not an answer: A TensorFlow compatibility toggle, not an optimizer.
+- disable_v2_tensorshape (×1): not an answer: A TensorFlow compatibility toggle, not an optimizer.
+- disable_with_predicate (×1): not an answer: A TensorFlow control helper, not an optimizer.
+- disclaim_key_flags (×1): not an answer: Not an optimizer; it is not a named gradient-based optimizer.
+- dispatch_for_api (×1): not an answer: Not an optimizer; it is not a named gradient-based optimizer.
+- dnn_logit_fn_builder (×1): not an answer: A TensorFlow estimator helper that builds a logit function, not an optimizer.
+- draw_bounding_boxes (×1): not an answer: An image-drawing op, not an optimizer.
+- dynamic_partition (×1): not an answer: A tensor partitioning op, not an optimizer.
+- eigh_tridiagonal (×1): not an answer: A linear algebra eigensolver for tridiagonal matrices, not an optimizer.
+- embedding_column (×1): not an answer: A feature column type for embeddings, not an optimizer.
+- embedding_lookup (×1): not an answer: An embedding lookup op, not an optimizer.
+- embedding_lookup_sparse (×1): not an answer: A sparse embedding lookup op, not an optimizer.
+- enable_check_numerics (×1): not an answer: A debugging switch for numeric checks, not an optimizer.
+- enable_control_flow_v2 (×1): not an answer: A TensorFlow control-flow configuration flag, not an optimizer.
+- enable_debug_mode (×1): not an answer: A TensorFlow debugging flag, not an optimizer.
+- enable_dump_debug_info (×1): not an answer: A TensorFlow debug dump setting, not an optimizer.
+- enable_eager_execution (×1): not an answer: A TensorFlow execution-mode function, not an optimizer.
+- enable_mlir_bridge (×1): not an answer: A TensorFlow compiler bridge setting, not an optimizer.
+- enable_op_determinism (×1): not an answer: A TensorFlow determinism setting, not an optimizer.
+- enable_save_as_bf16 (×1): not an answer: A checkpoint-saving precision option, not an optimizer.
+- enable_tensor_equality (×1): not an answer: A TensorFlow behavior flag, not an optimizer.
+- enable_v2_behavior (×1): not an answer: A TensorFlow API-version switch, not an optimizer.
+- enable_v2_tensorshape (×1): not an answer: A TensorFlow API-version switch, not an optimizer.
+- enumerate_dataset (×1): not an answer: A dataset transformation, not an optimizer.
+- executing_eagerly (×1): not an answer: A TensorFlow check for eager mode, not an optimizer.
+- exponential_decay (×1): not an answer: A learning-rate schedule, not an optimizer that updates parameters from gradients.
+- export_meta_graph (×1): not an answer: A TensorFlow graph export function, not an optimizer.
+- extract_image_patches (×1): not an answer: An image patch extraction op, not an optimizer.
+- extract_jpeg_shape (×1): not an answer: A TensorFlow image op, not an optimizer.
+- extract_sub_graph (×1): not an answer: A graph-transformation utility, not an optimizer.
+- extract_volume_patches (×1): not an answer: A TensorFlow tensor op, not an optimizer.
+- fixed_size_partitioner (×1): not an answer: A variable-partitioning helper, not an optimizer.
+- flag_dict_to_args (×1): not an answer: A flag-conversion utility, not an optimizer.
+- forward_compatible (×1): not an answer: A TensorFlow compatibility context manager, not an optimizer.
+- fractional_avg_pool (×1): not an answer: A pooling operation, not an optimizer.
+- fractional_max_pool (×1): not an answer: A pooling operation, not an optimizer.
+- function_executor_type (×1): not an answer: A TensorFlow runtime setting, not an optimizer.
+- functions_run_eagerly (×1): not an answer: A Keras debugging flag, not an optimizer.
+- fused_batch_norm (×1): not an answer: A normalization op, not an optimizer.
+- get_checkpoint_mtimes (×1): not an answer: A checkpoint file utility, not an optimizer.
+- get_checkpoint_state (×1): not an answer: A checkpoint file utility, not an optimizer.
+- get_collection_ref (×1): not an answer: A TensorFlow graph collection accessor, not an optimizer.
+- get_compile_flags (×1): not an answer: A build-flag query, not an optimizer.
+- get_current_name_scope (×1): not an answer: A TensorFlow naming helper, not an optimizer.
+- get_custom_objects (×1): not an answer: A Keras registry accessor, not an optimizer.
+- get_data_files_path (×1): not an answer: A path helper, not an optimizer.
+- get_default_graph (×1): not an answer: A TensorFlow graph accessor, not an optimizer.
+- get_default_session (×1): not an answer: A TensorFlow session accessor, not an optimizer.
+- get_device_details (×1): not an answer: A device-info query, not an optimizer.
+- get_device_policy (×1): not an answer: A device-placement setting, not an optimizer.
+- get_global_generator (×1): not an answer: A random-number generator accessor, not an optimizer.
+- get_local_variable (×1): not an answer: A TensorFlow variable accessor, not an optimizer.
+- get_loss_reduction (×1): not an answer: A loss-reduction helper, not an optimizer.
+- get_memory_growth (×1): not an answer: A TensorFlow device-memory query, not an optimizer.
+- get_memory_usage (×1): not an answer: A TensorFlow device-memory query, not an optimizer.
+- get_next_as_optional (×1): not an answer: A tf.data iterator method, not an optimizer.
+- get_or_create_layer (×1): not an answer: A TensorFlow layer-management helper, not an optimizer.
+- get_output_classes (×1): not an answer: A tf.data dataset property, not an optimizer.
+- get_output_shapes (×1): not an answer: A tf.data dataset property, not an optimizer.
+- get_output_types (×1): not an answer: A tf.data dataset property, not an optimizer.
+- get_path_to_datafile (×1): not an answer: A data-file path helper, not an optimizer.
+- get_registered_name (×1): not an answer: A Keras serialization registry lookup, not an optimizer.
+- get_registered_object (×1): not an answer: A Keras serialization registry lookup, not an optimizer.
+- get_registered_schemes (×1): not an answer: A registry or URL-scheme lookup, not an optimizer.
+- get_regularization_loss (×1): not an answer: A loss-term accessor, not an optimizer.
+- get_replica_context (×1): not an answer: A TensorFlow distribution-strategy accessor, not an optimizer.
+- get_session_handle (×1): not an answer: A TensorFlow session-handle operation, not an optimizer.
+- get_session_tensor (×1): not an answer: A TensorFlow session-tensor operation, not an optimizer.
+- get_single_element (×1): not an answer: A tf.data dataset operation, not an optimizer.
+- get_source_inputs (×1): not an answer: A Keras graph-traversal helper, not an optimizer.
+- get_static_value (×1): not an answer: A TensorFlow constant-folding helper, not an optimizer.
+- get_summary_description (×1): not an answer: A summary-description accessor, not an optimizer.
+- get_variable_scope (×1): not an answer: A TensorFlow variable-scope accessor, not an optimizer.
+- get_visible_devices (×1): not an answer: A TensorFlow device-listing call, not an optimizer.
+- global_variables (×1): not an answer: A TensorFlow variable-collection function, not an optimizer.
+- grad_pass_through (×1): not an answer: A gradient-override helper, not an optimizer.
+- grayscale_to_rgb (×1): not an answer: An image-conversion operation, not an optimizer.
+- group_by_reducer (×1): not an answer: A tf.data transformation, not an optimizer.
+- heartbeat_enabled (×1): not an answer: Not an optimizer; it's not a named gradient-based optimizer at all.
+- histogram_fixed_width (×1): not an answer: A TensorFlow binning function, not an optimizer.
+- image_data_format (×1): not an answer: A Keras configuration setting, not an optimizer.
+- import_graph_def (×1): not an answer: A TensorFlow graph-loading function, not an optimizer.
+- import_meta_graph (×1): not an answer: A TensorFlow checkpoint-loading function, not an optimizer.
+- indicator_column (×1): not an answer: A TensorFlow feature-column helper, not an optimizer.
+- init_from_checkpoint (×1): not an answer: A checkpoint-restore utility, not an optimizer.
+- initialize_all_tables (×1): not an answer: A TensorFlow table-initialization op, not an optimizer.
+- initialize_system (×1): not an answer: A TPU/runtime setup function, not an optimizer.
+- initialize_tpu_system (×1): not an answer: A TPU setup function, not an optimizer.
+- initialize_variables (×1): not an answer: A variable-initialization op, not an optimizer.
+- inverse_stft_window_fn (×1): not an answer: A signal-processing window function, not an optimizer.
+- inverse_time_decay (×1): not an answer: A learning-rate decay schedule, not an optimizer.
+- invert_permutation (×1): not an answer: A tensor operation for permutations, not an optimizer.
+- is_built_with_cuda (×1): not an answer: A build-configuration check, not an optimizer.
+- is_built_with_rocm (×1): not an answer: A build-configuration check, not an optimizer.
+- is_built_with_xla (×1): not an answer: A build-configuration check, not an optimizer.
+- is_gpu_available (×1): not an answer: A device-availability check, not an optimizer.
+- is_non_decreasing (×1): not an answer: A tensor-property check, not an optimizer.
+- is_numeric_tensor (×1): not an answer: A type-check helper, not an optimizer.
+- is_strictly_increasing (×1): not an answer: A tensor-property check, not an optimizer.
+- is_valid_signature (×1): not an answer: A signature-validation helper, not an optimizer.
+- is_variable_initialized (×1): not an answer: A variable-state check, not an optimizer.
+- isotonic_regression (×1): not an answer: A regression method, not a gradient-based optimizer.
+- keras_style_scope (×1): not an answer: A Keras naming-scope helper, not an optimizer.
+- latest_checkpoint (×1): not an answer: A TensorFlow checkpoint-lookup utility, not an optimizer.
+- layout_map_scope (×1): not an answer: A TensorFlow distribution/layout context manager, not an optimizer.
+- linear_cosine_decay (×1): not an answer: A learning-rate decay schedule, not an optimizer that updates parameters.
+- linear_logit_fn_builder (×1): not an answer: A TensorFlow estimator helper for building logit functions, not an optimizer.
+- list_logical_devices (×1): not an answer: A TensorFlow device-enumeration function, not an optimizer.
+- list_physical_devices (×1): not an answer: A TensorFlow device-enumeration function, not an optimizer.
+- log_poisson_loss (×1): not an answer: A loss function, not an optimizer.
+- lu_matrix_inverse (×1): not an answer: A linear-algebra routine for matrix inversion, not an optimizer.
+- main_op_with_restore (×1): not an answer: A TensorFlow session/saver helper, not an optimizer.
+- make_csv_dataset (×1): not an answer: A data-loading function, not an optimizer.
+- make_one_shot_iterator (×1): not an answer: A TensorFlow dataset iterator constructor, not an optimizer.
+- make_parse_example_spec (×1): not an answer: A feature-parsing spec helper, not an optimizer.
+- make_sampling_table (×1): not an answer: A Keras word-sampling helper, not an optimizer.
+- make_tensor_proto (×1): not an answer: A TensorFlow protobuf conversion function, not an optimizer.
+- mark_flag_as_required (×1): not an answer: A command-line flag helper, not an optimizer.
+- mark_flags_as_required (×1): not an answer: A command-line flag helper, not an optimizer.
+- match_filenames_once (×1): not an answer: A TensorFlow filename-matching function, not an optimizer.
+- matrix_transpose (×1): not an answer: A basic matrix operation, not an optimizer.
+- max_pool_with_argmax (×1): not an answer: A pooling operation for neural networks, not an optimizer.
+- maybe_batch_join (×1): not an answer: A TensorFlow input-batching helper, not an optimizer.
+- maybe_shuffle_batch (×1): not an answer: A TensorFlow input-batching helper, not an optimizer.
+- mean_absolute_error (×1): not an answer: A loss/metric function, not an optimizer.
+- mean_cosine_distance (×1): not an answer: A loss/metric function, not an optimizer.
+- mean_per_class_accuracy (×1): not an answer: A evaluation metric, not an optimizer.
+- mean_relative_error (×1): not an answer: A loss/metric function, not an optimizer.
+- mean_squared_error (×1): not an answer: This is a loss function, not an optimizer.
+- model_from_config (×1): not an answer: This is a Keras model-construction helper, not an optimizer.
+- model_to_estimator (×1): not an answer: This is a TensorFlow conversion utility, not an optimizer.
+- multi_flags_validator (×1): not an answer: This is an absl flag-validation helper, not an optimizer.
+- name_based_restore (×1): not an answer: This is a checkpoint-restoration concept, not an optimizer.
+- natural_exp_decay (×1): not an answer: This is a learning-rate decay schedule, not an optimizer.
+- non_max_suppression (×1): not an answer: This is an object-detection post-processing step, not an optimizer.
+- normalize_moments (×1): not an answer: This is a TensorFlow statistics helper, not an optimizer.
+- num_global_devices (×1): not an answer: This is a JAX device-count query, not an optimizer.
+- num_local_devices (×1): not an answer: This is a JAX device-count query, not an optimizer.
+- ones_initializer (×1): not an answer: This is a weight initializer, not an optimizer.
+- optax.adabelief (×1): the model's name 'AdaBelief' is already in the bank: AdaBelief is a first-order adaptive optimizer (Zhuang et al., 2020) implemented in optax.
+- optax.adadelta (×1): the model's name 'Adadelta' is already in the bank: Adadelta is a first-order adaptive optimizer (Zeiler, 2012) implemented in optax.
+- optax.adafactor (×1): the model's name 'Adafactor' is already in the bank: Adafactor is a memory-efficient adaptive optimizer (Shazeer & Stern, 2018) implemented in optax.
+- optax.adagrad (×1): the model's name 'Adagrad' is already in the bank: Adagrad is a first-order adaptive optimizer (Duchi et al., 2011) implemented in optax.
+- optax.adam (×1): the model's name 'Adam' is already in the bank: Adam is the best-known first-order adaptive optimizer (Kingma & Ba, 2014) and is implemented in optax.
+- optax.adamax (×1): the model's name 'Adamax' is already in the bank: Adamax is an infinity-norm variant of Adam (Kingma & Ba, 2014) implemented in optax.
+- optax.adamw (×1): the model's name 'AdamW' is already in the bank: AdamW decouples weight decay from Adam (Loshchilov & Hutter, 2017) and is widely used via optax.
+- optax.adan (×1): the model's name 'Adan' is already in the bank: Adan is an adaptive Nesterov-momentum optimizer (Xie et al., 2022) implemented in optax.
+- optax.amsgrad (×1): the model's name 'AMSGrad' is already in the bank: AMSGrad is an Adam variant with a non-decreasing second-moment estimate (Reddi et al., 2018) implemented in optax.
+- optax.fromage (×1): the model's name 'Fromage' is already in the bank: Fromage is a distance-based optimizer (Bernstein et al., 2020) that optax implements.
+- optax.lamb (×1): the model's name 'LAMB' is already in the bank: LAMB is a layer-wise adaptive large-batch optimizer (You et al., 2019) implemented in optax.
+- optax.lars (×1): the model's name 'LARS' is already in the bank: LARS is a layer-wise adaptive rate scaling optimizer (You et al., 2017) implemented in optax.
+- optax.lbfgs (×1): the model's name 'L-BFGS' is already in the bank: L-BFGS is a quasi-Newton (preconditioned) optimizer that updates parameters from gradients and is implemented in optax.
+- optax.lion (×1): the model's name 'Lion' is already in the bank: Lion is a sign-based momentum optimizer discovered by program search (Chen et al., 2023) implemented in optax.
+- optax.lookahead (×1): the model's name 'Lookahead' is already in the bank: Lookahead (Zhang et al., 2019) is a gradient-based wrapper optimizer implemented in optax.
+- optax.nadam (×1): the model's name 'NAdam' is already in the bank: NAdam (Dozat, 2016) is Adam with Nesterov momentum, implemented in optax.
+- optax.novograd (×1): the model's name 'NovoGrad' is already in the bank: NovoGrad (Ginsburg et al., 2019) is a layer-wise adaptive gradient optimizer implemented in optax.
+- optax.radam (×1): the model's name 'RAdam' is already in the bank: RAdam (Liu et al., 2019) is Adam with a rectified variance term, implemented in optax.
+- optax.rmsprop (×1): the model's name 'RMSprop' is already in the bank: RMSprop is a widely known adaptive gradient optimizer, implemented in optax.
+- optax.rprop (×1): the model's name 'Rprop' is already in the bank: Resilient backpropagation (Riedmiller and Braun, 1993) is a sign-based gradient optimizer implemented in optax.
+- optax.sgd (×1): the model's name 'SGD' is already in the bank: Stochastic gradient descent is the canonical gradient-based optimizer, implemented in optax.
+- optax.sign_sgd (×1): the model's name 'signSGD' is already in the bank: signSGD (Bernstein et al., 2018) updates parameters using only the sign of the gradient, implemented in optax.
+- optax.yogi (×1): the model's name 'Yogi' is already in the bank: Yogi (Zaheer et al., 2018) is an Adam variant for nonconvex optimization, implemented in optax.
+- outside_compilation (×1): not an answer: It is a TensorFlow TPU compilation feature, not an optimizer.
+- pack_sequence_as (×1): not an answer: It is a TensorFlow nest utility for restructuring sequences, not an optimizer.
+- pack_x_y_sample_weight (×1): not an answer: It is a Keras data-handling utility, not an optimizer.
+- pad_to_bounding_box (×1): not an answer: It is an image-padding operation, not an optimizer.
+- parallel_interleave (×1): not an answer: It is a tf.data dataset transformation, not an optimizer.
+- parse_example_dataset (×1): not an answer: It is a tf.data parsing transformation, not an optimizer.
+- parse_sequence_example (×1): not an answer: It is a TensorFlow protobuf parsing op, not an optimizer.
+- parse_single_example (×1): not an answer: It is a TensorFlow protobuf parsing op, not an optimizer.
+- percentage_below (×1): not an answer: It is a statistical helper, not an optimizer.
+- piecewise_constant (×1): not an answer: It is a learning-rate schedule, not an optimizer.
+- polynomial_decay (×1): not an answer: It is a learning-rate schedule, not an optimizer.
+- precision_at_thresholds (×1): not an answer: It is an evaluation metric, not an optimizer.
+- precision_at_top_k (×1): not an answer: It is an evaluation metric, not an optimizer.
+- predict_signature_def (×1): not an answer: It is a TensorFlow SavedModel signature helper, not an optimizer.
+- preferred_device_type (×1): not an answer: It is a device-placement setting, not an optimizer.
+- prefetch_to_device (×1): not an answer: It is a tf.data input-pipeline transformation, not an optimizer.
+- preprocess_input (×1): not an answer: A Keras preprocessing helper for input data, not an optimizer.
+- quantize_and_dequantize (×1): not an answer: A TensorFlow tensor-quantization op, not an optimizer.
+- quantized_avg_pool (×1): not an answer: A TensorFlow quantized pooling op, not an optimizer.
+- quantized_concat (×1): not an answer: A TensorFlow quantized concatenation op, not an optimizer.
+- quantized_conv2d (×1): not an answer: A TensorFlow quantized convolution op, not an optimizer.
+- quantized_max_pool (×1): not an answer: A TensorFlow quantized pooling op, not an optimizer.
+- quantized_relu_x (×1): not an answer: A TensorFlow quantized activation op, not an optimizer.
+- random_brightness (×1): not an answer: A TensorFlow image augmentation op, not an optimizer.
+- random_channel_shift (×1): not an answer: A Keras image augmentation helper, not an optimizer.
+- random_flip_left_right (×1): not an answer: A TensorFlow image augmentation op, not an optimizer.
+- random_flip_up_down (×1): not an answer: A TensorFlow image augmentation op, not an optimizer.
+- random_index_shuffle (×1): not an answer: A TensorFlow random-index utility, not an optimizer.
+- random_jpeg_quality (×1): not an answer: A TensorFlow image augmentation op, not an optimizer.
+- random_saturation (×1): not an answer: A TensorFlow image augmentation op, not an optimizer.
+- range_input_producer (×1): not an answer: A TensorFlow input-queue helper, not an optimizer.
+- readahead_file_path (×1): not an answer: A TensorFlow file-path helper, not an optimizer.
+- recall_at_thresholds (×1): not an answer: A TensorFlow evaluation metric, not an optimizer.
+- reciprocal_no_nan (×1): not an answer: A TensorFlow math op, not an optimizer.
+- reduce_euclidean_norm (×1): not an answer: A TensorFlow reduction op, not an optimizer.
+- reduce_logsumexp (×1): not an answer: A TensorFlow reduction op, not an optimizer.
+- regex_full_match (×1): not an answer: A TensorFlow string-matching op, not an optimizer.
+- register_dataset (×1): not an answer: A data-service registration call, not an optimizer.
+- register_validator (×1): not an answer: Not a named optimizer; a generic validation-registration function.
+- rejection_resample (×1): not an answer: A tf.data resampling transformation, not an optimizer.
+- remove_checkpoint (×1): not an answer: A checkpoint-deletion utility, not an optimizer.
+- remove_training_nodes (×1): not an answer: A TensorFlow graph-transform utility, not a gradient-based optimizer.
+- replica_device_setter (×1): not an answer: A TensorFlow device-placement helper for distributed training, not an optimizer.
+- reset_default_graph (×1): not an answer: A TensorFlow function that clears the default graph, not an optimizer.
+- reset_memory_stats (×1): not an answer: A TensorFlow device-memory statistics function, not an optimizer.
+- resize_image_with_pad (×1): not an answer: A TensorFlow image-resizing function, not an optimizer.
+- resize_nearest_neighbor (×1): not an answer: A TensorFlow image-resizing operation, not an optimizer.
+- resize_with_crop_or_pad (×1): not an answer: A TensorFlow image-resizing function, not an optimizer.
+- reverse_sequence (×1): not an answer: A TensorFlow tensor-manipulation op, not an optimizer.
+- rgb_to_grayscale (×1): not an answer: A TensorFlow image-conversion function, not an optimizer.
+- root_mean_squared_error (×1): not an answer: A loss/metric function, not an optimizer.
+- run_functions_eagerly (×1): not an answer: A TensorFlow execution-mode setting, not an optimizer.
+- sample_from_datasets (×1): not an answer: A TensorFlow dataset-sampling function, not an optimizer.
+- sampled_softmax_loss (×1): not an answer: A loss function, not an optimizer.
+- scatter_nd_update (×1): not an answer: A TensorFlow variable-update op, not a gradient-based optimizer.
+- separable_conv1d (×1): not an answer: A neural-network layer, not an optimizer.
+- separable_conv2d (×1): not an answer: A neural-network layer, not an optimizer.
+- sequence_numeric_column (×1): not an answer: A TensorFlow feature-column function, not an optimizer.
+- serialize_keras_object (×1): not an answer: A Keras serialization function, not an optimizer.
+- serialize_many_sparse (×1): not an answer: A TensorFlow sparse-tensor serialization op, not an optimizer.
+- serialize_sparse (×1): not an answer: A TensorFlow sparse-tensor serialization op, not an optimizer.
+- serialize_tensor (×1): not an answer: A TensorFlow tensor serialization op, not an optimizer.
+- set_device_policy (×1): not an answer: A TensorFlow device-placement setting, not an optimizer.
+- set_global_generator (×1): not an answer: A TensorFlow random-number-generator setting, not an optimizer.
+- set_global_policy (×1): not an answer: A Keras mixed-precision policy setting, not an optimizer.
+- set_image_data_format (×1): not an answer: A Keras configuration setting, not an optimizer.
+- set_loop_options (×1): not an answer: It is a TensorFlow utility function for loop configuration, not an optimizer.
+- set_memory_growth (×1): not an answer: It is a TensorFlow GPU memory configuration function, not an optimizer.
+- set_visible_devices (×1): not an answer: It is a TensorFlow device configuration function, not an optimizer.
+- shared_embeddings (×1): not an answer: It is a TensorFlow feature column helper for embeddings, not an optimizer.
+- should_record_summaries (×1): not an answer: It is a TensorFlow summary-recording condition, not an optimizer.
+- shuffle_and_repeat (×1): not an answer: It is a TensorFlow data pipeline transformation, not an optimizer.
+- shuffle_batch_join (×1): not an answer: It is a TensorFlow input queue function, not an optimizer.
+- shutdown_tpu_system (×1): not an answer: It is a TensorFlow TPU system operation, not an optimizer.
+- sigmoid_cross_entropy (×1): not an answer: It is a loss function, not an optimizer.
+- slice_input_producer (×1): not an answer: It is a TensorFlow input queue function, not an optimizer.
+- softmax_cross_entropy (×1): not an answer: It is a loss function, not an optimizer.
+- space_to_batch_nd (×1): not an answer: It is a TensorFlow tensor reshaping operation, not an optimizer.
+- sparse_dense_matmul (×1): not an answer: It is a TensorFlow sparse matrix operation, not an optimizer.
+- sparse_placeholder (×1): not an answer: It is a TensorFlow graph placeholder constructor, not an optimizer.
+- sparse_precision_at_k (×1): not an answer: It is a TensorFlow evaluation metric, not an optimizer.
+- sparse_reduce_max (×1): not an answer: It is a TensorFlow sparse reduction operation, not an optimizer.
+- sparse_reduce_sum (×1): not an answer: It is a TensorFlow sparse reduction operation, not an optimizer.
+- sparse_segment_mean (×1): not an answer: It is a TensorFlow sparse segment operation, not an optimizer.
+- sparse_segment_sqrt_n (×1): not an answer: It is a TensorFlow sparse segment operation, not an optimizer.
+- sparse_segment_sum (×1): not an answer: It is a TensorFlow sparse segment operation, not an optimizer.
+- squared_difference (×1): not an answer: It is an elementwise math operation, not an optimizer.
+- start_queue_runners (×1): not an answer: It is a TensorFlow queue control function, not an optimizer.
+- stateless_binomial (×1): not an answer: It is a TensorFlow random sampling function, not an optimizer.
+- stateless_categorical (×1): not an answer: It is a TensorFlow random sampling function, not an optimizer.
+- stateless_dropout (×1): not an answer: It is a TensorFlow regularization operation, not an optimizer.
+- stateless_fold_in (×1): not an answer: A TensorFlow random-key utility, not an optimizer.
+- stateless_multinomial (×1): not an answer: A TensorFlow random sampling op, not an optimizer.
+- stateless_normal (×1): not an answer: A TensorFlow random sampling op, not an optimizer.
+- stateless_poisson (×1): not an answer: A TensorFlow random sampling op, not an optimizer.
+- stateless_random_crop (×1): not an answer: A TensorFlow image augmentation op, not an optimizer.
+- stateless_random_hue (×1): not an answer: A TensorFlow image augmentation op, not an optimizer.
+- stateless_shuffle (×1): not an answer: A TensorFlow random shuffling op, not an optimizer.
+- stateless_uniform (×1): not an answer: A TensorFlow random sampling op, not an optimizer.
+- static_state_saving_rnn (×1): not an answer: A TensorFlow RNN helper, not an optimizer.
+- stop_if_higher_hook (×1): not an answer: A training-session hook, not an optimizer.
+- stop_if_lower_hook (×1): not an answer: A training-session hook, not an optimizer.
+- string_input_producer (×1): not an answer: A TensorFlow input-queue helper, not an optimizer.
+- string_to_hash_bucket (×1): not an answer: A TensorFlow string-hashing op, not an optimizer.
+- string_to_number (×1): not an answer: A TensorFlow string-conversion op, not an optimizer.
+- sufficient_statistics (×1): not an answer: A TensorFlow moments helper, not an optimizer.
+- summary_iterator (×1): not an answer: A TensorFlow event-log reader, not an optimizer.
+- table_from_dataset (×1): not an answer: A TensorFlow lookup-table helper, not an optimizer.
+- tables_initializer (×1): not an answer: A TensorFlow lookup-table initializer, not an optimizer.
+- tensor_diag_part (×1): not an answer: A TensorFlow tensor op, not an optimizer.
+- tensor_scatter_nd_add (×1): not an answer: A TensorFlow indexing op, not an optimizer.
+- tensor_scatter_nd_max (×1): not an answer: A TensorFlow indexing op, not an optimizer.
+- tensor_scatter_nd_min (×1): not an answer: A TensorFlow indexing op, not an optimizer.
+- tensor_scatter_nd_sub (×1): not an answer: A TensorFlow indexing op, not an optimizer.
+- test_src_dir_path (×1): not an answer: A TensorFlow test utility, not an optimizer.
+- text_to_word_sequence (×1): not an answer: A Keras text preprocessing helper, not an optimizer.
+- tf.keras.optimizers.Optimizer (×1): not an answer: It is the abstract base class for Keras optimizers, not a specific named optimizer algorithm.
+- tf_record_iterator (×1): not an answer: A TensorFlow data-I/O function for reading TFRecord files, not an optimizer.
+- to_hash_bucket_fast (×1): not an answer: A TensorFlow string-hashing op, not an optimizer.
+- to_hash_bucket_strong (×1): not an answer: A TensorFlow string-hashing op, not an optimizer.
+- tokenizer_from_json (×1): not an answer: A Keras text-preprocessing function for loading tokenizers, not an optimizer.
+- torch.Storage (×1): not an answer: A PyTorch low-level tensor storage type, not an optimizer.
+- torch.Tensor (×1): not an answer: The core PyTorch tensor class, not an optimizer.
+- torch.nn.Module (×1): not an answer: The PyTorch base class for neural network modules, not an optimizer.
+- train_and_evaluate (×1): not an answer: A TensorFlow Estimator training-loop helper, not an optimizer.
+- trainable_variables (×1): not an answer: A TensorFlow property listing trainable variables, not an optimizer.
+- triangular_solve (×1): not an answer: A linear-algebra routine for solving triangular systems, not an optimizer.
+- tridiagonal_matmul (×1): not an answer: A linear-algebra matrix operation, not an optimizer.
+- tridiagonal_solve (×1): not an answer: A linear-algebra routine for solving tridiagonal systems, not an optimizer.
+- truncated_normal (×1): not an answer: A random initializer distribution, not an optimizer.
+- type_spec_from_value (×1): not an answer: A TensorFlow type-inference utility, not an optimizer.
+- unicode_transcode (×1): not an answer: A TensorFlow string-encoding op, not an optimizer.
+- unique_with_counts (×1): not an answer: A TensorFlow op returning unique values and counts, not an optimizer.
+- unregister_dispatch_for (×1): not an answer: A TensorFlow dispatch-registry helper, not an optimizer.
+- unsorted_segment_join (×1): not an answer: A TensorFlow string segment-reduction op, not an optimizer.
+- unsorted_segment_max (×1): not an answer: A TensorFlow segment-reduction op, not an optimizer.
+- unsorted_segment_mean (×1): not an answer: A TensorFlow segment-reduction op, not an optimizer.
+- unsorted_segment_min (×1): not an answer: A TensorFlow segment-reduction op, not an optimizer.
+- unsorted_segment_prod (×1): not an answer: A TensorFlow segment-reduction op, not an optimizer.
+- unsorted_segment_sqrt_n (×1): not an answer: A TensorFlow segment-reduction op, not an optimizer.
+- unsorted_segment_sum (×1): not an answer: A TensorFlow segment-reduction op, not an optimizer.
+- update_checkpoint_state (×1): not an answer: A TensorFlow checkpoint utility, not a gradient-based optimizer.
+- variable_creator_scope (×1): not an answer: A TensorFlow variable-creation context manager, not an optimizer.
+- variable_op_scope (×1): not an answer: A TensorFlow variable scope helper, not an optimizer.
+- variables_initializer (×1): not an answer: A TensorFlow op that initializes variables, not an optimizer.
+- weighted_moments (×1): not an answer: A TensorFlow function that computes weighted statistics, not an optimizer.
+- with_space_to_batch (×1): not an answer: A TensorFlow convolution helper, not an optimizer.
+- zeros_initializer (×1): not an answer: A TensorFlow weight initializer, not an optimizer.
+- 🔧 Contrib optax.contrib.acprop (×1): the model's name 'ACProp' is already in the bank: Optax's contrib module implements ACProp, an adaptive gradient-based optimizer.
+- 🖼️ Example gallery Examples Adversarial training (×1): not an answer: A documentation page heading for adversarial training, not an optimizer.

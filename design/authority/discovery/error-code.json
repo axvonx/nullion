@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Error_detection_and_correction",
+   "why": "Wikipedia category with about 127 articles on named error-detecting and error-correcting codes and checks (Hamming, BCH, LDPC, Reed\u2013Solomon, parity, checksums), plus subcategories such as Capacity-approaching codes and Cyclic redundancy checks"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_algebraic_coding_theory_topics",
+   "why": "Wikipedia 'List of' index of coding-theory topics, including many named codes (BCH, Golay, Hamming, Reed\u2013Muller, Goppa and others)"
+  },
+  {
+   "url": "https://errorcorrectionzoo.org/list/classical",
+   "why": "Error Correction Zoo: a maintained registry listing classical error-correcting codes, one entry per named code"
+  },
+  {
+   "url": "https://errorcorrectionzoo.org/all",
+   "why": "Error Correction Zoo: A\u2013Z list of every code in the registry (classical and quantum)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_hash_functions",
+   "why": "Wikipedia list with tables of checksums (sum8/32, BSD/SYSV sum, Internet checksum, Fletcher, Adler-32) and named CRCs (CRC-8/16/32/64, cksum). Its non-checksum hash sections should be filtered out"
+  },
+  {
+   "url": "https://reveng.sourceforge.io/crc-catalogue/",
+   "why": "Greg Cook's catalogue of parametrised CRC algorithms: over 100 named CRC models (CRC-width/label names plus aliases), with sub-pages by width"
+  }
+ ]
+}

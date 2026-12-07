@@ -1,0 +1,54 @@
+# Missed-guess triage: proof-system.md (2026-12-06)
+
+## proof-system · Name a proof system
+
+- Activity (×1): not an answer: A generic word for an action, not a proof system.
+- Applications (×1): not an answer: A generic word for software programs, not a proof system.
+- Attestation (×1): not an answer: A general security concept, not a named proof system.
+- Auctions (×1): not an answer: A market mechanism, not a proof system.
+- Battleship (×1): not an answer: The board game, not a proof system.
+- Blockchains (×1): not an answer: A category of distributed ledgers, not a proof system.
+- Branches (×1): not an answer: A version-control concept, not a proof system.
+- CONTRIBUTING.md (×1): not an answer: A repository documentation file, not a proof system.
+- Cachebox (×1): not an answer: Not a known proof system.
+- Certifications (×1): not an answer: A credentialing concept, not a proof system.
+- Changelog (×1): not an answer: A record of software changes, not a proof system.
+- Communities (×1): not an answer: A general social concept, not a proof system.
+- Community (×1): not an answer: A general social concept, not a proof system.
+- Continuum (×1): not an answer: Not a known proof system.
+- Contributing (×1): not an answer: A general activity, not a proof system.
+- Documentation (×1): not an answer: A general concept, not a proof system.
+- Enterprises (×1): not an answer: A general organizational concept, not a proof system.
+- Ethereum (×1): not an answer: A blockchain platform, not a proof system, though it uses proof systems.
+- Fibonacci (×1): not an answer: A number sequence, not a proof system.
+- Frontend (×1): not an answer: A software layer, not a proof system.
+- Government (×1): not an answer: An institution, not a proof system.
+- Healthcare (×1): not an answer: An industry, not a proof system.
+- Identity (×1): not an answer: A general concept, not a proof system.
+- Insights (×1): not an answer: A general concept, not a proof system.
+- Integrations (×1): not an answer: A general concept, not a proof system.
+- Introductions (×1): not an answer: A generic word, not a proof system.
+- Manufacturing (×1): not an answer: A generic word, not a proof system.
+- Marketplace (×1): not an answer: A generic word, not a proof system.
+- Mastermind (×1): not an answer: A code-breaking board game, not a proof system.
+- Nonprofits (×1): not an answer: An organisation type, not a proof system.
+- Notifications (×1): not an answer: A generic word, not a proof system.
+- Partners (×1): not an answer: A generic word, not a proof system.
+- Polylang (×1): not an answer: A WordPress multilingual plugin, not a proof system.
+- Projects (×1): not an answer: A generic word, not a proof system.
+- README.md (×1): not an answer: A documentation filename, not a proof system.
+- Security (×1): not an answer: A generic word, not a proof system.
+- Semaphore (×1): **to the Inbox** as Semaphore (race): A published zero-knowledge protocol from Privacy and Scaling Explorations, built on zk-SNARKs.
+- SnarkyJS (×1): **to the Inbox** as SnarkyJS (heisenbug): Mina's published zkSNARK framework (later renamed o1js), an implementation rather than a standalone named proof system.
+- Startups (×1): not an answer: A generic word, not a proof system.
+- StealthDrop (×1): not an answer: Not a known proof system.
+- Training (×1): not an answer: A generic word, not a proof system.
+- Tutorials (×1): not an answer: A generic word, not a proof system.
+- ZKU-Vote (×1): not an answer: Not a known proof system.
+- ZoKrates (×1): **to the Inbox** as ZoKrates (heisenbug): A published zkSNARK toolchain and DSL for Ethereum-style verifiers, with a documented implementation.
+- sCrypt-Inc (×1): not an answer: A company name, not a proof system.
+- zk-NftMint (×1): not an answer: Not a known proof system.
+- zkAttestor (×1): not an answer: Not a known proof system.
+- zkAutoChess (×1): not an answer: Not a known proof system.
+- zkSNARKs (×1): not an answer: A family of proof systems rather than one named instance.
+- zkSTARKs (×1): not an answer: A family of proof systems rather than one named instance.

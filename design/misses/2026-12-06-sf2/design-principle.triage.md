@@ -1,0 +1,418 @@
+# Missed-guess triage: design-principle.md (2026-12-06)
+
+## design-principle · Name a software design principle
+
+- A violation of DRY is WET (×1): not an answer: A joke-style statement, not a name for a design principle.
+- ACID (×1): not an answer: Database transaction properties, not a guideline for structuring software.
+- ASD (×1): not an answer: Adaptive Software Development is a process methodology, not a structuring guideline, and the acronym is ambiguous.
+- ATDD (×1): not an answer: Acceptance Test-Driven Development is a testing practice, not a design principle.
+- Abstraction (×1): **to the Inbox** as Abstraction (npe): Abstraction is a core, widely cited software design principle.
+- Abstraction principle (×1): **to the Inbox** as Abstraction principle (race): Tennent's Abstraction Principle (1977) is a named principle in programming language design.
+- Acceptance test-driven development (×1): not an answer: A testing practice, not a design principle.
+- Actions CI/CD and automation (×1): not an answer: A CI/CD tooling topic, not a design principle.
+- Active-Admin-driven development (×1): not an answer: Not a recognised principle; appears to be invented.
+- Activity (×1): not an answer: A UML diagram type, not a design principle.
+- Adaptive software development (×1): not an answer: A process methodology, not a guideline for structuring software.
+- Agent-oriented programming (×1): not an answer: A programming paradigm, not a design principle.
+- Agile Unified Process (×1): not an answer: A development process framework, not a design principle.
+- Agile software development (×1): not an answer: A development methodology family, not a structuring guideline.
+- Agile software development Lean software development (×1): not an answer: Garbled combination of two process methodologies, not a design principle.
+- All Features (×1): not an answer: Not a named principle.
+- An argument of the method (×1): not an answer: A code concept, not a named design principle.
+- Anti-pattern (×1): not an answer: A category of bad solutions, not a named design principle.
+- Any direct properties/fields of the object (×1): not an answer: A fragment describing Law of Demeter, not a named principle.
+- Any object created within the method (×1): not an answer: A fragment describing Law of Demeter, not a named principle.
+- Apply Curly's Law (×1): not an answer: No recognised source or widely established use as a software design principle.
+- Apply the Law of Demeter (×1): the model's name 'Law of Demeter' is already in the bank: A named object-oriented design principle from Lieberherr et al. (1987).
+- Apply the Rule of three (×1): **to the Inbox** as Rule of Three (leak): A named guideline (e.g. C++ copy/destructor rule, Fowler's refactoring rule of three).
+- Artificial intelligence (×1): not an answer: A field of computing, not a software design principle.
+- Aspect-oriented (×1): not an answer: An incomplete fragment naming a paradigm, not a design principle.
+- Aspect-oriented programming (×1): **to the Inbox** as Aspect-oriented programming (leak): A named paradigm for structuring code by modularising cross-cutting concerns, introduced by Kiczales et al. (1997).
+- Avoid Premature Optimization (×1): **to the Inbox** as Avoid premature optimization (npe): A widely cited guideline from Donald Knuth's 1974 paper 'Structured Programming with go to statements'.
+- BDD (×1): not an answer: Behaviour-driven development is a development process, not a software design principle.
+- Backward compatibility (×1): not an answer: It is a general design goal, not a named principle with a recognised source.
+- Be Orthogonal (×1): the model's name 'Orthogonality' is already in the bank: The Pragmatic Programmer (Hunt & Thomas, 1999) gives orthogonality as a design principle.
+- Be careful with the code metric "duplicated lines (×1): not an answer: It is advice about a code metric, not a named design principle.
+- Be the maintainer (×1): not an answer: It is a generic instruction, not a named design principle.
+- Behavior-driven development (×1): not an answer: It is a development process, not a software design principle.
+- Big ball of mud (×1): not an answer: It is an anti-pattern describing poor architecture, not a guideline for structuring software.
+- Black box (×1): not an answer: It is a general abstraction concept, not a named principle with a recognised source.
+- Booch method (×1): not an answer: It is an object-oriented design methodology, not a principle.
+- Boy-Scout Rule (×1): **to the Inbox** as Boy Scout Rule (race): Robert C. Martin's Clean Code describes leaving code cleaner than you found it.
+- Branches (×1): not an answer: It refers to version control branches, not a design principle.
+- Brooke's law (×1): not an answer: It misspells Brooks's law, which is a project-management observation rather than a design principle.
+- Brooks's law in Wikipedia (×1): not an answer: It refers to Brooks's law, a project-management observation rather than a design principle, and includes a source label.
+- Bug-driven development (×1): not an answer: It is a informal development practice, not a design principle.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: It is product navigation text, not a design principle.
+- Build Build with Copilot (×1): not an answer: It is product marketing text, not a design principle.
+- Build automation (×1): not an answer: It is a tooling practice, not a named design principle.
+- Build with Copilot (×1): not an answer: It is a product feature name, not a design principle.
+- Business insights (×1): not an answer: It is not a software design principle.
+- Businesses By Stage Enterprises (×1): not an answer: It is website navigation text, not a design principle.
+- By Industry Healthcare (×1): not an answer: It is website navigation text, not a design principle.
+- By hiding implementation details (×1): the model's name 'Information hiding' is already in the bank: This describes Parnas's information hiding principle (1972) in paraphrase.
+- C# (×1): not an answer: It is a programming language, not a design principle.
+- C++ (×1): not an answer: This is a programming language, not a software design principle.
+- CAP theorem (×1): not an answer: It is a theorem about trade-offs in distributed data stores, not a guideline for structuring software.
+- CCO (×1): not an answer: This abbreviation does not correspond to a recognised software design principle.
+- CD (×1): not an answer: Continuous Delivery is a delivery practice, not a design principle.
+- CI (×1): not an answer: Continuous Integration is a development practice, not a design principle.
+- CI/CD (×1): not an answer: This is a delivery pipeline practice, not a design principle.
+- CMMI (×1): not an answer: Capability Maturity Model Integration is a process maturity model, not a design principle.
+- Category (×1): not an answer: This is too generic and does not name a design principle.
+- Category Commons (×1): not an answer: This is a Wikimedia media repository, not a design principle.
+- Category:Programming principles (×1): not an answer: This is a Wikipedia category page, not a principle itself.
+- Certifications (×1): not an answer: This refers to credentials, not a design principle.
+- Changelog (×1): not an answer: A changelog is a record of project changes, not a design principle.
+- Cleanroom (×1): not an answer: Cleanroom software engineering is a development methodology rather than a design principle.
+- Code For The Maintainer (×1): not an answer: This is an informal saying without a recognised named source.
+- Code Quality Quality analysis (×1): not an answer: This describes a GitHub product feature, not a design principle.
+- Code Security Vulnerability detection and remediation (×1): not an answer: This describes a GitHub security product, not a design principle.
+- Code reuse (×1): not an answer: This is a general practice without a specific named principle and source.
+- Codespaces Cloud development environments (×1): not an answer: This describes a GitHub product, not a design principle.
+- Coding conventions (×1): not an answer: These are style rules for a team, not a named design principle.
+- Cohesion (×1): **to the Inbox** as High cohesion (npe): High cohesion is a named structuring guideline from Yourdon and Constantine and is a GRASP principle.
+- Command Query Separation by Martin Fowler (×1): the model's name 'Command Query Separation' is already in the bank: Command Query Separation is a named principle from Bertrand Meyer, popularised by Martin Fowler.
+- Command Query Separation in Wikipedia (×1): the model's name 'Command Query Separation' is already in the bank: Command Query Separation is a named principle from Bertrand Meyer, documented on Wikipedia.
+- Community (×1): not an answer: This is too generic and does not name a design principle.
+- Community Forum (×1): not an answer: This refers to a discussion forum, not a design principle.
+- Company About (×1): not an answer: This refers to a company information page, not a design principle.
+- Compatibility (×1): not an answer: A general property of software, not a named design principle.
+- Compatibility Backward compatibility (×1): not an answer: A compatibility goal, not a named design principle.
+- Compatibility layer (×1): not an answer: A component or technique, not a named design principle.
+- Compatibility mode (×1): not an answer: A runtime setting, not a design principle.
+- Compiler (×1): not an answer: A tool, not a design principle.
+- Component-based software engineering (×1): not an answer: A development methodology rather than a single named structuring guideline, so unsure.
+- Computer engineering (×1): not an answer: A discipline, not a design principle.
+- Computer programming (×1): not an answer: An activity, not a design principle.
+- Computer science (×1): not an answer: A field of study, not a design principle.
+- Concepts (×1): not an answer: Too vague to name a specific principle.
+- Configuration management (×1): not an answer: A process discipline, not a design principle.
+- Configuration-driven development (×1): not an answer: Not a recognised named design principle.
+- Construction (×1): not an answer: A generic term, not a named design principle.
+- Constructionist design methodology (×1): not an answer: Papert's learning theory, not a software design principle.
+- Continuous test-driven development (×1): not an answer: A practice combination, not a recognised named principle.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: A product page heading, not a design principle.
+- Coupling (×1): **to the Inbox** as Low Coupling (npe): Low Coupling is a named GRASP principle from Craig Larman's Applying UML and Patterns.
+- Coupling And Cohesion (×1): **to the Inbox** as Coupling and Cohesion (npe): A named structuring principle from Stevens, Myers and Constantine (1974).
+- Cowboy coding (×1): not an answer: A joke term for undisciplined coding, not a principle.
+- Curly's Law (×1): not an answer: Source and wording are too uncertain to confirm as a recognised principle.
+- Customer Stories (×1): not an answer: A marketing page, not a design principle.
+- Customer support (×1): not an answer: Not a software design principle.
+- Customize Copilot (×1): not an answer: A product feature, not a design principle.
+- DAD (×1): not an answer: Disciplined Agile Delivery is a process framework, not a design principle.
+- DDD (×1): **to the Inbox** as Domain-Driven Design (npe): Domain-Driven Design is a named design approach from Eric Evans's 2003 book.
+- DSDM (×1): not an answer: Dynamic Systems Development Method is a project delivery methodology, not a software design principle.
+- Data model (×1): not an answer: A generic modelling artefact, not a named design principle.
+- Data modeling (×1): not an answer: A generic activity, not a named design principle.
+- Data-driven development (×1): not an answer: A broad approach with no single recognised named principle or source.
+- Data-oriented design (×1): **to the Inbox** as Data-oriented design (race): A named design approach popularised by Mike Acton's 2014 CppCon talk, guiding how software is structured around data.
+- Davis 201 Principles of Software Development [ 12 ] (×1): not an answer: Names a book of many principles, not one named guideline, and includes a citation artefact.
+- Debugger (×1): not an answer: A tool, not a design principle.
+- Debugging (×1): not an answer: An activity, not a design principle.
+- Decrease coupling to hide more implementation details (×1): not an answer: A paraphrase of general ideas, not a recognised named principle.
+- Defensive programming (×1): not an answer: A coding practice without a canonical named source as a structuring principle.
+- Dependecy inversion principle (×1): the model's name 'Dependency Inversion Principle' is already in the bank: Misspelled name of the Dependency Inversion Principle, the D in Robert C. Martin's SOLID principles.
+- Deployment (×1): not an answer: A release process, not a design principle.
+- Deployment management (×1): not an answer: An operational discipline, not a design principle.
+- Design pattern (×1): not an answer: A general category, not a specific named principle.
+- Design-driven development (×1): not an answer: Not a recognised named principle with a source.
+- Deutsch limit (×1): not an answer: Unsure of a recognised software design principle by this name.
+- Developer articles (×1): not an answer: Written content, not a design principle.
+- Developers Learn Documentation (×1): not an answer: Not a design principle; reads as a site or resource name.
+- Developmental (×1): not an answer: An adjective, not a named principle.
+- Do The Simplest Thing That Could Possibly Work (×1): **to the Inbox** as Do The Simplest Thing That Could Possibly Work (leak): A named Extreme Programming guideline for simple design, from Ron Jeffries and Kent Beck's XP practice.
+- Do not share my personal information (×1): not an answer: A privacy statement, not a design principle.
+- Do what I mean (×1): not an answer: A user-interface concept (DWIM), not a principle for structuring software.
+- Documentation (×1): not an answer: A generic artefact, not a named design principle.
+- Domain-driven design (×1): already added to the Inbox earlier in this run: A named design approach introduced by Eric Evans in his 2003 book of the same name.
+- Don't Make Me Think (×1): not an answer: A web usability book title and heuristic, not a principle for structuring software.
+- Don't make me think (×1): not an answer: Steve Krug's usability book title, a web usability maxim rather than a guideline for structuring software.
+- Donald E. Knuth (×1): not an answer: A person's name, not a software design principle.
+- Donald Knuth (×1): not an answer: A person's name, not a software design principle.
+- Don’t expose member data in public (×1): not an answer: A paraphrase of encapsulation advice with no recognised name or source.
+- Dynamic systems development method (×1): not an answer: A project delivery methodology, not a software design principle.
+- ER model (×1): not an answer: A data modelling technique, not a design principle for structuring software.
+- EUP (×1): not an answer: No recognised software design principle goes by this abbreviation.
+- Each program should do one thing and do it well (×1): **to the Inbox** as Do One Thing and Do It Well (npe): A named Unix philosophy tenet, commonly attributed to Doug McIlroy and the Unix tradition.
+- Edsger W. Dijkstra (×1): not an answer: A person's name, not a software design principle.
+- Egoless programming (×1): not an answer: A named guideline from Weinberg about developer attitudes and team culture, not about structuring software.
+- Electrical and electronics engineering (×1): not an answer: An engineering discipline, not a software design principle.
+- Empirical software engineering (×1): not an answer: A research field, not a software design principle.
+- Encapsulate What Changes (×1): **to the Inbox** as Encapsulate What Varies (leak): A variant phrasing of the Gang of Four principle 'Encapsulate what varies'.
+- Encapsulate What Varies (×1): already added to the Inbox earlier in this run: The Gang of Four design principle, popularised by Head First Design Patterns.
+- Encapsulate the Concept that Varies (×1): the model's name 'Encapsulate What Varies' is **in the Inbox only: still rejected in play**: A rewording of the Gang of Four principle 'Encapsulate what varies'.
+- Encapsulate the concept that varies behind an API (×1): the model's name 'Encapsulate What Varies' is **in the Inbox only: still rejected in play**: An elaborated rewording of the Gang of Four principle 'Encapsulate what varies'.
+- Engineering (×1): not an answer: A broad field, not a named design principle.
+- Enterprise architecture (×1): not an answer: A discipline for organisational IT structure, not a software design principle.
+- Enterprises (×1): not an answer: Organisations, not a software design principle.
+- Essential analysis (×1): not an answer: A systems analysis methodology, not a software design principle.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a design principle.
+- Events & webinars (×1): not an answer: Website navigation text, not a design principle.
+- Executable UML (×1): not an answer: A modelling approach, not a software design principle.
+- Experimental software engineering (×1): not an answer: A research field, not a software design principle.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a design principle.
+- Extreme programming (×1): not an answer: It is an agile development methodology, not a guideline for structuring software.
+- FDD (×1): not an answer: It is a development process, not a guideline for structuring software.
+- Fail-fast system (×1): the model's name 'Fail-fast' is already in the bank: Fail-fast is a named design principle, commonly attributed to Jim Shore and the Pragmatic Programmer tradition.
+- Favor Composition Over Inheritance (×1): **to the Inbox** as Favor composition over inheritance (npe): A named object-oriented design principle from the Gang of Four's Design Patterns.
+- Feature-driven development (×1): not an answer: It is a development process, not a guideline for structuring software.
+- Financial services (×1): not an answer: This is an industry, not a software design principle.
+- Fork 198 (×1): not an answer: This is not a recognised design principle.
+- Formal methods (×1): not an answer: This is a family of verification techniques, not a named design guideline.
+- Forward compatibility (×1): not an answer: This is a general property or goal, not a named guideline with a recognised source.
+- Function model (×1): not an answer: This is a modelling artifact in analysis, not a design principle.
+- Functional programming (×1): not an answer: This is a programming paradigm, not a design principle.
+- Functional specification (×1): not an answer: This is a requirements document, not a design principle.
+- GRASP (×1): **to the Inbox** as GRASP (leak): GRASP is a named set of object-design principles from Craig Larman's Applying UML and Patterns.
+- GUI builder (×1): not an answer: This is a software tool, not a design principle.
+- General Responsibility Assignment Software Patterns (×1): the model's name 'GRASP' is **in the Inbox only: still rejected in play**: This is the expansion of GRASP, the object-design principles from Craig Larman.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: This is a commercial product, not a design principle.
+- GitHub Repository hosting (×1): not an answer: This is a hosting service, not a design principle.
+- GitHub Sponsors (×1): not an answer: This is a funding feature, not a design principle.
+- GitHub Status (×1): not an answer: This is a status page, not a design principle.
+- Government (×1): not an answer: This is a sector, not a software design principle.
+- Healthcare (×1): not an answer: This is an industry, not a software design principle.
+- Hide Implementation Details (×1): the model's name 'Information hiding' is already in the bank: This describes information hiding, the principle introduced by David Parnas in 1972.
+- Hierarchical object-oriented design (×1): **to the Inbox** as Hierarchical object-oriented design (heisenbug): HOOD is a named design method for structuring software, developed at CERN.
+- ICONIX (×1): not an answer: This is a use-case-driven development process, not a design principle.
+- IDE (×1): not an answer: This is a development tool, not a design principle.
+- IDEF (×1): not an answer: IDEF is a family of process and modelling methods, not a software design principle.
+- IEEE standards (×1): not an answer: This names a body of standards documents, not a specific design principle.
+- IID (×1): not an answer: No recognised software design principle goes by this name.
+- IREB (×1): not an answer: IREB is a certification body for requirements engineering, not a design principle.
+- ISO/IEC standards (×1): not an answer: This names a family of standards, not a specific design principle.
+- ITIL (×1): not an answer: ITIL is an IT service management framework, not a software design principle.
+- If it ain't broke (×1): not an answer: This is a general maxim, not a named software design principle.
+- Implement each method as either a query or a command (×1): the model's name 'Command-Query Separation' is already in the bank: This describes Bertrand Meyer's Command-Query Separation principle.
+- Increased difficulty in understanding modules (×1): not an answer: This describes a consequence of poor design, not a named principle.
+- Incremental (×1): not an answer: Too vague to identify a specific named design principle.
+- Incremental model (×1): not an answer: The incremental model is a software process lifecycle, not a design principle.
+- Information model (×1): not an answer: An information model is a general modelling artefact, not a named design principle.
+- Information science (×1): not an answer: This is an academic field, not a software design principle.
+- Infrastructure as code (×1): not an answer: This is an operations practice, not a software design principle.
+- Inheritance (×1): not an answer: Inheritance is an object-oriented language mechanism, not a named design principle.
+- Insights (×1): not an answer: This is not a named software design principle.
+- Integrations (×1): not an answer: This is a general concept, not a named design principle.
+- Introduction to Programming Principles (×1): not an answer: This is the title of a course or book, not a design principle.
+- Inversion of Control in Wikipedia (×1): the model's name 'Inversion of Control' is already in the bank: Inversion of Control is a recognised design principle, and the trailing 'in Wikipedia' is noise.
+- Issues 9 (×1): not an answer: This is not a recognised design principle.
+- It is unknown upfront where the bottlenecks will be (×1): not an answer: This is a statement about performance, not a named design principle.
+- It might reveal too much implementation details (×1): not an answer: This is a drawback of an approach, not a named design principle.
+- It usually tightens coupling (×1): not an answer: This describes an effect of a design choice, not a named principle.
+- Iterative and incremental development (×1): not an answer: This is a development process, not a software design principle.
+- Iterative model (×1): not an answer: The iterative model is a software process lifecycle, not a design principle.
+- Java Design Patterns (×1): not an answer: A collection of patterns in one language, not a single named design principle.
+- JavaScript (×1): not an answer: A programming language, not a design guideline.
+- Jevon's Paradox (×1): not an answer: An economic observation about resource efficiency, not software design.
+- Keep things DRY (×1): **to the Inbox** as DRY (Don't Repeat Yourself) (npe): Named principle from Hunt and Thomas's The Pragmatic Programmer.
+- Law of conservation of complexity (×1): **to the Inbox** as Law of Conservation of Complexity (race): Tesler's law, a named guideline on how irreducible complexity is handled in system design.
+- Lean software development (×1): not an answer: A development methodology drawn from manufacturing, not a design principle for structuring software.
+- Lehman's laws of software evolution (×1): not an answer: Descriptive observations about how software evolves, not design guidelines.
+- Less coupling between classes (×1): the model's name 'Low Coupling' is **in the Inbox only: still rejected in play**: Paraphrase of the named GRASP principle Low Coupling from Craig Larman.
+- Lightweight methodology (×1): not an answer: A generic term for agile-style methods, not a single named principle.
+- Lightweight methodology Adaptive software development (×1): not an answer: Adaptive Software Development is a development methodology, not a design principle.
+- Linus's Law (×1): not an answer: An observation about peer review of open source code, not a design guideline.
+- Linus's law in Wikipedia (×1): not an answer: A reference to Linus's Law, not a separate principle, and not a design guideline.
+- Literate programming (×1): **to the Inbox** as Literate programming (leak): Named approach from Donald Knuth for structuring programs as explained prose with code.
+- Local-first software (×1): **to the Inbox** as Local-first software (race): Named set of principles from Kleppmann and colleagues at Ink & Switch for structuring apps around local data.
+- Logic programming (×1): not an answer: A programming paradigm, not a design principle.
+- Loose coupling (×1): **to the Inbox** as Loose Coupling (leak): Named design principle for minimising dependencies between modules, from Stevens, Myers and Constantine.
+- MDE (×1): not an answer: Model-Driven Engineering is a development approach, not a design principle.
+- MSF (×1): not an answer: Microsoft Solutions Framework is a methodology, not a design principle.
+- Maintenance (×1): not an answer: A general activity, not a named design guideline.
+- Make It Work Make It Right Make It Fast (×1): **to the Inbox** as Make it work, make it right, make it fast (leak): Named guideline attributed to Kent Beck for ordering development priorities.
+- Manage cookies (×1): not an answer: A browser or web feature task, not a design principle.
+- Manufacturing (×1): not an answer: An industrial domain, not a software design principle.
+- Maximise Cohesion (×1): the model's name 'High Cohesion' is **in the Inbox only: still rejected in play**: Paraphrase of the named GRASP principle High Cohesion from Craig Larman.
+- Metamodeling (×1): not an answer: A modelling technique, not a named design guideline for structuring software.
+- Methodologies (×1): not an answer: A plural category term, not a single named principle.
+- Minimalism (×1): not an answer: A general design philosophy from art and product design, not a named guideline for structuring software.
+- Minimise Coupling (×1): the model's name 'Low Coupling' is **in the Inbox only: still rejected in play**: This is the GRASP principle Low Coupling (Craig Larman), a named guideline for structuring software.
+- Minimize accessibility of classes and members (×1): **to the Inbox** as Minimize the accessibility of classes and members (leak): Item 15 of Joshua Bloch's Effective Java, a named guideline for structuring classes.
+- Mob programming (×1): not an answer: A team working practice, not a software design principle.
+- Model-based system engineering (×1): not an answer: A systems engineering methodology, not a software design principle.
+- Model-driven engineering (×1): not an answer: A development paradigm or methodology rather than a named design guideline.
+- Modeling language (×1): not an answer: A kind of notation (such as UML), not a design principle.
+- Modular programming (×1): **to the Inbox** as Modular programming (npe): A named approach to structuring software into modules, from Parnas's 1972 work on decomposition criteria.
+- Moore's Law (×1): not an answer: An observation about hardware transistor counts, not a software design principle.
+- Murphy's Law (×1): not an answer: A general adage about things going wrong, not a software design guideline.
+- Murphy's law in Wikipedia (×1): not an answer: A reference to an encyclopedia article, not a named principle.
+- Ninety–ninety rule (×1): not an answer: A humorous observation about software schedules, not a design principle.
+- Nonprofits (×1): not an answer: Organisations, unrelated to software design.
+- Notifications (×1): not an answer: A generic feature or messaging concept, not a design principle.
+- OMG (×1): not an answer: The Object Management Group, an standards organisation rather than a principle.
+- Object model (×1): not an answer: A general modelling concept, not a named design guideline.
+- Object orientation (×1): not an answer: A programming paradigm rather than a specific named design principle.
+- Object-oriented programming (×1): not an answer: A programming paradigm rather than a specific named design principle.
+- Offensive programming (×1): **to the Inbox** as Offensive programming (race): A named coding technique from Steve McConnell's Code Complete, advocating that errors fail loudly.
+- Once And Only Once (×1): **to the Inbox** as Once and Only Once (leak): Ron Jeffries' Extreme Programming guideline, a close relative of DRY.
+- Ontology (×1): not an answer: A philosophical or knowledge-representation concept, not a design principle.
+- Opportunistic Refactoring (×1): not an answer: A development practice rather than a named design principle.
+- Orientations (×1): not an answer: Not a recognised software design principle.
+- Outline of computer engineering (×1): not an answer: A Wikipedia outline article, not a principle.
+- Outline of computer programming (×1): not an answer: A Wikipedia outline article, not a principle.
+- Outline of computer science (×1): not an answer: This is a Wikipedia index article, not a design principle.
+- Outline of computers (×1): not an answer: This is a Wikipedia index article, not a design principle.
+- Outline of software development (×1): not an answer: This is a Wikipedia index article, not a design principle.
+- Outline of software engineering (×1): not an answer: This is a Wikipedia index article, not a design principle.
+- Outline of web design and web development (×1): not an answer: This is a Wikipedia index article, not a design principle.
+- PMBOK (×1): not an answer: It is a project management body of knowledge, not a software design principle.
+- PP (×1): not an answer: The abbreviation is ambiguous and I cannot confidently identify a specific design principle.
+- PSP (×1): not an answer: Personal Software Process is a personal development process, not a design principle.
+- Pair programming (×1): not an answer: It is a development practice, not a design principle for structuring software.
+- Pareto principle (×1): not an answer: It is a general 80/20 observation, not a software design principle.
+- Parkinson's law (×1): not an answer: It is a general observation about work expanding, not a software design principle.
+- Part of a series on (×1): not an answer: This is Wikipedia boilerplate text, not a principle.
+- Partners (×1): not an answer: This is not a named software design principle.
+- Patterns (×1): not an answer: This is a generic term without a specific named principle.
+- Possibly separate the varying concept into its own module (×1): not an answer: This is a paraphrased description, not a recognised named principle.
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP (×1): not an answer: This is a list of multiple unrelated terms, not a single principle.
+- Premature Optimization (×1): not an answer: It is a performance guideline about timing, not a principle for structuring software.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: This is a service offering, not a design principle.
+- Principles (×1): not an answer: This is a generic plural term, not a named principle.
+- Pristine Sources (×1): not an answer: I cannot identify this as a named software design principle.
+- Procedural programming (×1): not an answer: It is a programming paradigm, not a design principle.
+- Processes (×1): not an answer: This is a generic term without a specific named principle.
+- Profiler (×1): not an answer: It is a performance analysis tool, not a design principle.
+- Program optimization (×1): not an answer: This is a general activity, not a named design principle.
+- Programming languages (×1): not an answer: This is a broad category, not a design principle.
+- Programming languages C (×1): not an answer: A programming language is not a software design principle.
+- Programming paradigm (×1): not an answer: A paradigm is a style of programming, not a named guideline for structuring software.
+- Project management (×1): not an answer: Project management is a discipline for planning and delivery, not a design principle.
+- Projects (×1): not an answer: Too vague to be a named design principle.
+- Prototype model (×1): not an answer: The prototyping model is a software process model, not a design principle.
+- Prototyping (×1): not an answer: Prototyping is a development technique, not a named design principle.
+- Pull requests (×1): not an answer: A pull request is a code review mechanism, not a design principle.
+- Pull requests 2 (×1): not an answer: Not a design principle; a pull request is a code review mechanism.
+- Quality assurance (×1): not an answer: Quality assurance is a process discipline, not a design principle.
+- RAD (×1): not an answer: RAD (Rapid Application Development) is a process model, not a design principle.
+- README.md (×1): not an answer: A README file is documentation, not a design principle.
+- RUP (×1): not an answer: The Rational Unified Process is a process framework, not a design principle.
+- Rapid application development (×1): not an answer: Rapid application development is a process model, not a design principle.
+- Rational Unified Process (×1): not an answer: The Rational Unified Process is a software development process, not a design principle.
+- Reactive programming (×1): not an answer: Reactive programming is a programming paradigm, not a named design principle.
+- Readme-driven development (×1): not an answer: A development workflow, not a design principle for structuring software.
+- Related fields (×1): not an answer: Not a named software design principle.
+- Release automation (×1): not an answer: Release automation is a deployment practice, not a design principle.
+- Release early (×1): not an answer: From Raymond's 'release early, release often'; it is a release practice, not a principle for structuring software.
+- Report repository (×1): not an answer: Not a named software design principle.
+- Requirements (×1): not an answer: Requirements are an input to design, not a named design principle.
+- Requirements engineering (×1): not an answer: Requirements engineering is a process discipline, not a design principle.
+- Resource center (×1): not an answer: Not a named software design principle.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not a design principle.
+- Risk management (×1): not an answer: Risk management is a project management activity, not a design principle.
+- Robustness Principle in Wikipedia (×1): the model's name 'Robustness Principle' is already in the bank: Postel's law, a named guideline for tolerant interfaces; the trailing "in Wikipedia" is junk.
+- Round-trip engineering (×1): not an answer: A modelling and tooling practice for syncing models and code, not a design principle.
+- Rubber duck debugging (×1): not an answer: A debugging technique, not a design principle.
+- Rule of three (×1): already added to the Inbox earlier in this run: Don Roberts' refactoring heuristic from Fowler's Refactoring: tolerate duplication twice, refactor on the third occurrence.
+- SBE (×1): not an answer: Ambiguous acronym (Specification by Example, Simple Binary Encoding), and neither is a design principle.
+- SDLC (×1): not an answer: A development lifecycle model, not a design principle.
+- SEMAT (×1): not an answer: An initiative for software engineering method theory, not a design principle.
+- SPICE (×1): not an answer: A process assessment standard (ISO/IEC 15504), not a design principle.
+- SWEBOK (×1): not an answer: The IEEE software engineering body of knowledge, not a design principle.
+- Search-based software engineering (×1): not an answer: A research field applying search algorithms, not a design principle.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: A GitHub product feature description, not a design principle.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: A GitHub product feature description, not a design principle.
+- Security (×1): not an answer: Too generic to be a named design principle.
+- Security and quality (×1): not an answer: Too generic to be a named design principle.
+- See all industries (×1): not an answer: Website navigation text, not a principle.
+- Separation of mechanism and policy (×1): **to the Inbox** as Separation of mechanism and policy (race): A named design principle from Lampson and Redell's work on the Hydra system, widely used in OS design.
+- Service orientation (×1): **to the Inbox** as Service orientation (race): A named design paradigm whose principles are catalogued in Thomas Erl's service-orientation literature.
+- Simplicity is the ultimate sophistication (×1): not an answer: A quote often attributed to Leonardo da Vinci, not a software design principle.
+- Single version of the truth (×1): the model's name 'Single Source of Truth' is already in the bank: A recognised data-design principle, known as Single Source of Truth, that this guess paraphrases.
+- Site reliability engineering (×1): not an answer: An operations discipline, not a design principle.
+- Skip to content (×1): not an answer: Website accessibility link text, not a principle.
+- Skip to main content (×1): not an answer: Website accessibility link text, not a principle.
+- Small and medium teams (×1): not an answer: Website marketing text, not a principle.
+- Snippets (×1): not an answer: A GitHub feature name, not a design principle.
+- Social software engineering (×1): not an answer: A subfield studying social aspects of software development, not a design principle.
+- Software (×1): not an answer: A broad term for programs, not a named design principle.
+- Software archaeology (×1): not an answer: A practice of studying legacy code, not a design principle for structuring software.
+- Software architecture (×1): not an answer: A discipline, not a named guideline.
+- Software configuration management (×1): not an answer: A process discipline for tracking changes, not a design principle.
+- Software deployment (×1): not an answer: A release activity, not a design principle.
+- Software design (×1): not an answer: The general field, not a named principle.
+- Software development (×1): not an answer: The general activity, not a named principle.
+- Software development methodology (×1): not an answer: A category of process frameworks, not a specific design principle.
+- Software development process (×1): not an answer: A general process category, not a named design principle.
+- Software development process/methodology (×1): not an answer: A general process category, not a named design principle.
+- Software engineering (×1): not an answer: The overall discipline, not a named principle.
+- Software incompatibility (×1): not an answer: A problem condition, not a design principle.
+- Software maintenance (×1): not an answer: A lifecycle activity, not a design principle.
+- Software quality (×1): not an answer: A general attribute, not a named principle.
+- Software quality assurance (×1): not an answer: A process function, not a design principle.
+- Software review (×1): not an answer: A quality activity, not a design principle.
+- Software system (×1): not an answer: A generic term for a system, not a named principle.
+- Software testing (×1): not an answer: A verification activity, not a design principle.
+- Software verification and validation (×1): not an answer: A quality activity category, not a design principle.
+- Specification by example (×1): not an answer: A requirements and testing practice from Adzic's book, not a structural design principle.
+- Spiral model (×1): not an answer: A development lifecycle model, not a design principle.
+- Stand-up (×1): not an answer: A daily team meeting practice, not a design principle.
+- Star 393 (×1): not an answer: Not a recognised principle; appears to be a joke or nonsense.
+- Startups (×1): not an answer: Companies, not a design principle.
+- Steve Krug (×1): not an answer: A person, author of Don't Make Me Think, not a named principle.
+- Structured analysis (×1): not an answer: A development method, not a software design principle.
+- Structured analysis Essential analysis (×1): not an answer: A garbled entry naming an analysis method, not a design principle.
+- Structured systems analysis and design method (×1): not an answer: A design method, not a named guideline for structuring software.
+- Support Customer support (×1): not an answer: Customer support is not a software design principle.
+- Systems analysis (×1): not an answer: A general analysis discipline, not a software design principle.
+- Systems engineering (×1): not an answer: A broad engineering discipline, not a software design principle.
+- Systems model (×1): not an answer: A generic modelling term, not a named design principle.
+- TDD (×1): not an answer: A development practice, not a principle for structuring software.
+- TSP (×1): not an answer: Team Software Process is a process framework, not a design principle.
+- Test for LSP (×1): not an answer: A way of checking the Liskov Substitution Principle, not a principle itself.
+- Test-driven development (×1): not an answer: A development practice, not a principle for structuring software.
+- Test-driven development Acceptance test-driven development (×1): not an answer: A development practice, not a design principle.
+- The Art of Computer Programming (×1): not an answer: A book title, not a design principle.
+- The Cathedral and the Bazaar (×1): not an answer: An essay on open-source development, not a design principle.
+- The Law of Demeter Is Not A Dot Counting Exercise (×1): not an answer: An article title about the Law of Demeter, not the principle's name.
+- The Noble Art of Maintenance Programming (×1): not an answer: A phrase from a talk or essay, not a design principle.
+- The Open Closed Principle (×1): the model's name 'Open/Closed Principle' is already in the bank: The 'O' in SOLID, from Bertrand Meyer's work and widely cited by Robert C. Martin.
+- The Philosophy of Computer Science [ 14 ] (×1): not an answer: A field of study, not a design principle.
+- The Philosophy of Software Design [ 15 ] (×1): not an answer: A book title, not a named design principle.
+- The Power of 10 (×1): not an answer: A set of coding rules for safety-critical code, not clearly a design principle.
+- The Rule of One or Curly’s Law (×1): not an answer: Informal 'do one thing' saying with no clearly recognised source as a design principle.
+- The Yo-yo problem (×1): not an answer: An anti-pattern about inheritance, not a design principle.
+- The object itself (×1): not an answer: Not a named design principle.
+- There's more than one way to do it (×1): not an answer: The Perl motto, not a software design principle.
+- This list may not reflect recent changes (×1): not an answer: A disclaimer phrase, not a design principle.
+- To decouple the execution of a task from implementation (×1): not an answer: A paraphrased description, not a named principle.
+- To focus a module on the task it is designed for (×1): not an answer: A paraphrase of a principle, not its name.
+- To minimize required modifications when a change occurs (×1): not an answer: A paraphrase of a principle, not its name.
+- To prevent side effects when replacing a module (×1): not an answer: A paraphrase of a principle, not its name.
+- Tolerant Reader (×1): **to the Inbox** as Tolerant Reader (race): A named integration pattern from Martin Fowler for structuring how services consume messages.
+- Training (×1): not an answer: Not a software design principle.
+- Trending repos (×1): not an answer: A GitHub feature, not a design principle.
+- Trust Center (×1): not an answer: A Microsoft web portal, not a design principle.
+- UML (×1): not an answer: A modeling language, not a design principle.
+- UML modeling (×1): not an answer: A modeling activity, not a design principle.
+- UP (×1): not an answer: Abbreviation of a development process, not a design guideline for structuring software.
+- USL (×1): not an answer: Not a recognised software design principle.
+- Unified Process (×1): not an answer: A software development process framework, not a design principle.
+- Unified Process Rational Unified Process (×1): not an answer: A development process framework, not a design principle.
+- Use automation to avoid drudgery (×1): not an answer: A paraphrased sentiment, not a named principle.
+- Use the Principle of Least Astonishment (×1): the model's name 'Principle of Least Astonishment' is already in the bank: A named interface design principle also called POLA.
+- User experience (×1): not an answer: A broad field, not a named software design principle.
+- User-Driven Development (×1): not an answer: Not an established named software design principle.
+- User-centered design (×1): not an answer: A UX design process, not a named guideline for structuring software.
+- Using Dependency Injection (×1): **to the Inbox** as Dependency Injection (npe): A well-known named design pattern for supplying dependencies from outside a class.
+- Using Factory pattern (×1): **to the Inbox** as Factory pattern (npe): A named creational design pattern from the Gang of Four.
+- Using Service Locator pattern (×1): **to the Inbox** as Service Locator (leak): A named pattern for resolving dependencies via a central registry, from Fowler and Martin.
+- Using Strategy pattern (×1): **to the Inbox** as Strategy pattern (npe): A named behavioural design pattern from the Gang of Four.
+- Using Template Method pattern (×1): **to the Inbox** as Template Method pattern (leak): A named behavioural design pattern from the Gang of Four.
+- Using contextualized lookup (×1): **to the Inbox** as Contextualized Dependency Lookup (heisenbug): A named inversion-of-control pattern described by Fowler, also called Contextual Dependency Lookup.
+- Value-driven design (×1): not an answer: Not a recognised named software design principle with an established source; it reads as a generic product or agile phrase.
+- View all files (×1): not an answer: A UI action, not a design principle.
+- View model (×1): not an answer: A component or pattern element (as in MVVM), not a guideline for structuring software.
+- WET (×1): not an answer: A joke acronym (Write Everything Twice) that inverts DRY.
+- Waterfall (×1): not an answer: A software development process model, not a design principle.
+- Waterfall model (×1): not an answer: A software development process model, not a design principle.
+- Where's the Theory for Software Engineering? [ 16 ] (×1): not an answer: A paper title or citation, not a design principle.
+- Why GitHub (×1): not an answer: Not a software design principle.
+- XP (×1): not an answer: Extreme Programming is a development methodology, not a design principle.
+- Yo-yo problem (×1): not an answer: A named anti-pattern describing a problem, not a guideline for structuring software.
+- You’re NOT gonna need it! (×1): the model's name 'YAGNI' is already in the bank: YAGNI (You Aren't Gonna Need It) is a named principle from Extreme Programming, widely known among developers.
+- Zen of Python (×1): **to the Inbox** as The Zen of Python (leak): A set of guiding principles for Python design, published as PEP 20 by Tim Peters.
+- programming-principles repository by Lars Kappert (×1): not an answer: A repository, not a named principle, and I cannot verify its existence.
+- shortTitle (×1): not an answer: A property name, not a design principle.

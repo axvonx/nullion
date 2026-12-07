@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Asian_Americans_in_science_and_technology",
+   "why": "Wikipedia overview of Asian American scientists and technologists, with a section on computing and IT people (e.g. An Wang, Raj Reddy, Jerry Yang). Closest match to how Wikipedia classifies this group."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Asian_Americans",
+   "why": "Wikipedia's main 'List of' page for Asian Americans, sorted by field. Its academia, science and business sections include computer scientists and tech founders (e.g. Leon O. Chua)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:American_scientists_of_Asian_descent",
+   "why": "Wikipedia category of American scientists of Asian descent (search showed about 74 pages, plus subcategories). The members can be read by a script through the category-members API."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Chinese_Americans",
+   "why": "Wikipedia list of Chinese Americans with science and tech sections that name computing figures (An Wang, Andrew Yao, Fei-Fei Li, Jerry Yang)."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Taiwanese_Americans",
+   "why": "Wikipedia list of Taiwanese Americans with science, tech and business sections that include computing pioneers and tech founders."
+  },
+  {
+   "url": "https://www.computerscience.org/resources/most-influential-asians-pacific-islanders-computer-science",
+   "why": "A curated list of influential Asians and Pacific Islanders in computer science (e.g. Andrew Yao, Jerry Yang). Not Wikipedia, so only useful for cross-checking."
+  }
+ ]
+}

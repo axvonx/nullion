@@ -364,3 +364,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 4 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:56 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): u8string (There is no std::u8string. The real names are std::u8string (a typedef for basic_string<char8_t>) and std::pmr::u8string, so a bare 'u8string' is a plain binding of string, an alias rather than a new entry.))
+
+- Accepted into their suggested tiers as (auto), no source names them (42): inplace_vector, multiset, wstring, basic_string, char_traits, enable_shared_from_this, owner_less, polymorphic_allocator, scoped_allocator_adaptor, monotonic_buffer_resource, clog, ios_base, ostringstream, istringstream, osyncstream, iota, reduce, partial_sum, adjacent_difference, unique_lock, scoped_lock, jthread, promise, packaged_task, atomic_flag, once_flag, monostate, move_only_function, greater, equal_to, logic_error, invalid_argument, bad_weak_ptr, bad_optional_access, bad_variant_access, bad_function_call, nested_exception, chrono::duration, filesystem::path, mt19937, numeric_limits, type_index.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/cpp-stdlib-name.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -1,0 +1,182 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## compiler-optimization · Name a compiler optimization
+- 1. Building a JIT · ×1
+- 1. Kaleidoscope · ×1
+- 10. Kaleidoscope · ×1
+- 2. Kaleidoscope · ×1
+- 3. Building a JIT · ×1
+- 3. Kaleidoscope · ×1
+- 4. Kaleidoscope · ×1
+- 5. Kaleidoscope · ×1
+- 7. Kaleidoscope · ×1
+- 8. Kaleidoscope · ×1
+- 9. Kaleidoscope · ×1
+- ALUs · ×1
+- AMDGPU DMA Operations · ×1
+- AMDGPU Memory Model · ×1
+- Analysis Passes · ×1
+- BEAM · ×1
+- BLISS · ×1
+- Back to top · ×1
+- Benchmarking tips · ×1
+- Bisecting LLVM code · ×1
+- C++ · ×1
+- CISC · ×1
+- CMake Primer · ×1
+- CPU · ×1
+- CPython · ×1
+- Clang · ×1
+- Code · ×1
+- CodeView Symbol Records · ×1
+- CodeView Type Records · ×1
+- Common Attributes · ×1
+- Contributing to LLVM · ×1
+- Core Pipeline · ×1
+- Coroutines in LLVM · ×1
+- DXIL Resource Handling · ×1
+- Debug info migration · ×1
+- Debugging JIT-ed Code · ×1
+- Debugging LLVM · ×1
+- Debugging with XRay · ×1
+- Dependence Analysis · ×1
+- DirectX Container · ×1
+- Dynamic Debugging · ×1
+- Edit this page · ×1
+- Extending LLVM · ×1
+- FPUs · ×1
+- FatLTO · ×1
+- FileCheck · ×1
+- Furo · ×1
+- Future work · ×1
+- GCC · ×1
+- GCC Command Options · ×1
+- GWP-ASan · ×1
+- Generic Machine IR · ×1
+- Generic Opcodes · ×1
+- Getting Involved · ×1
+- Global · ×1
+- How To Build On ARM · ×1
+- How To Use Attributes · ×1
+- IRTranslator · ×1
+- InstructionSelect · ×1
+- Intel · ×1
+- Introduction · ×1
+- JIT · ×1
+- Java · ×1
+- KernelInfo · ×1
+- Known Bits Analysis · ×1
+- LLVM · ×1
+- LLVM AI Tool Use Policy · ×1
+- LLVM Admin Tasks · ×1
+- LLVM Bug Life Cycle · ×1
+- LLVM CI Best Practices · ×1
+- LLVM Coding Standards · ×1
+- LLVM Command Guide · ×1
+- LLVM Cycle Terminology · ×1
+- LLVM Developer Policy · ×1
+- LLVM Extensions · ×1
+- LLVM GitHub User Guide · ×1
+- LLVM Loop Terminology · ×1
+- LLVM Tutorial · ×1
+- Legalizer · ×1
+- Linking · ×1
+- Lisp · ×1
+- Loop · ×1
+- Loop Fusion in LLVM · ×1
+- Loop Terminology · ×1
+- LuaJIT · ×1
+- ML · ×1
+- MSVC · ×1
+- Machine IR · ×1
+- Machine Learning · ×1
+- MemPGO · ×1
+- MemTagSanitizer · ×1
+- MemorySSA · ×1
+- MergeFunctions pass · ×1
+- Misexpect · ×1
+- Mono · ×1
+- MyFirstTypoFix · ×1
+- Next KernelInfo · ×1
+- Node.js · ×1
+- On-Disk Format · ×1
+- Opaque Pointers · ×1
+- Open64 · ×1
+- Options Controlling the Kind of Output · ×1
+- Options for Debugging Your Program · ×1
+- Other · ×1
+- PL/I · ×1
+- Pointer Authentication · ×1
+- Program Instrumentation Options · ×1
+- Project Governance · ×1
+- PyPy · ×1
+- RISC · ×1
+- RISC-V Vector Extension · ×1
+- Reference · ×1
+- RegBankSelect · ×1
+- Remarks · ×1
+- Request For Comment · ×1
+- Resources · ×1
+- Response Guide · ×1
+- Root Signatures · ×1
+- SGI · ×1
+- SSA · ×1
+- Sandbox IR · ×1
+- Scope · ×1
+- Semantic Signatures · ×1
+- Space · ×1
+- Sphinx · ×1
+- Stack Safety Analysis · ×1
+- Structures · ×1
+- Support Library · ×1
+- Swift · ×1
+- System Library · ×1
+- TableGen BackEnds · ×1
+- TableGen Fundamentals · ×1
+- TableGen Overview · ×1
+- Test-Suite Extensions · ×1
+- The LLVM Lexicon · ×1
+- The LLVM gold plugin · ×1
+- The MSF File Format · ×1
+- The PDB DBI · ×1
+- The PDB File Format · ×1
+- The PDB Info Stream · ×1
+- The Sandbox Vectorizer · ×1
+- Transform Passes · ×1
+- Transform Passes adce · ×1
+- Type Metadata · ×1
+- User Guides · ×1
+- Utility Passes · ×1
+- V8 · ×1
+- Variable Names Plan · ×1
+- Vectorization Plan · ×1
+- When is a Volatile Object Accessed? · ×1
+- Wikipedia · ×1
+- Writing an LLVM Backend · ×1
+- Writing an LLVM Pass · ×1
+- XOR · ×1
+- XRay Instrumentation · ×1
+- YAML I/O · ×1
+- add X · ×1
+- blocks · ×1
+- cache · ×1
+- crt0 · ×1
+- debug information · ×1
+- documented separately · ×1
+- edit source · ×1
+- https://github.com/google/autofdo · ×1
+- https://perfwiki.github.io/main/ · ×1
+- libFuzzer · ×1
+- linked · ×1
+- llvm-extract-bundle-entry · ×1
+- macro · ×1
+- names for virtual registers · ×1
+- rel-lookup-table-converter · ×1
+- stack · ×1
+- symbols for internal globals and functions · ×1
+- test-suite Guide · ×1
+- threads · ×1
+- x86 · ×1
+- zero ’ Initialize automatic variables with zeroes · ×1
+- … etc · ×1
+

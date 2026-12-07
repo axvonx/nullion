@@ -156,3 +156,21 @@ Bit Flip:
 | links | done | 11 |
 | precision | done | 14 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 02:25 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (27): 3D Synchronization Profile, Asset Tracking Profile, Automation IO Profile, Basic Lightness Controller NLC Profile, Basic Scene Selector NLC Profile, Electronic Shelf Label Profile, Calendar, Tasks and Notes Profile, Coordinated Set Identification Profile, Cycling Power Profile, Device Time Profile, Fitness Machine Profile, Generic Health Sensor Profile, Global Navigation Satellite System Profile, Industrial Measurement Device Profile, Insulin Delivery Profile, Internet Protocol Support Profile, Media Control Profile, Mesh Configuration Database Profile, Microphone Control Profile, Object Transfer Profile, Physical Activity Monitor Profile, Ranging Profile, Reconnection Configuration Profile, Weight Scale Profile, Tire Pressure Monitoring System Profile, Voice Assistant Profile, ​​HVAC Integration NLC Profile​.
+- Folded into an existing answer as an alias (1): HID over GATT Profile -> HOGP.
+- Rejected to design/inbox-rejected/bluetooth-profile.md: 2.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:49 UTC (Sonnet; precision check 3/3)
+
+- Accepted into their suggested tiers as (auto), no source names them (3): Multi-Profile Specification, Extended Service Discovery Profile, Generic Attribute Profile.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/bluetooth-profile.md: 1.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).

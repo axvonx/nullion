@@ -1,0 +1,454 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## image-filter · Name an image filter
+- 10.1002/9780470050118.ecse603 · ×1
+- 10.5201/ipol.2012.gjmr-lsd · ×1
+- API reference · ×1
+- About · ×1
+- Active Contour Model · ×1
+- Adapting gray-scale filters to RGB images · ×1
+- Affine invariant feature detection · ×1
+- Affine shape adaptation Harris affine Hessian affine · ×1
+- All versions · ×1
+- Assemble images with simple image stitching · ×1
+- BORDER_CONSTANT · ×1
+- BORDER_DEFAULT · ×1
+- BORDER_REFLECT_101 · ×1
+- BORDER_REPLICATE · ×1
+- BORDER_WRAP · ×1
+- Band-pass filtering by Difference of Gaussians · ×1
+- Bootstrap · ×1
+- Butterworth Filters · ×1
+- CV_16SC1 · ×1
+- CV_16U/CV_16S · ×1
+- CV_32F · ×1
+- CV_64F · ×1
+- CV_8U · ×1
+- CV_PI · ×1
+- Choose a type of connectivity · ×1
+- Colocalization metrics · ×1
+- Community · ×1
+- Comparing edge-based and region-based segmentation · ×1
+- Comparison of segmentation and superpixel algorithms · ×1
+- Complete C++ open source project · ×1
+- Convolution in mathematics · ×1
+- Convolution § Applications · ×1
+- DOI:10.1002/9781119994398 · ×1
+- DOI:10.1002/cyto.a.20022 · ×1
+- DOI:10.1006/cgip.1993.1040 · ×1
+- DOI:10.1007/978-3-319-16811-1_40 · ×1
+- DOI:10.1007/BFb0056195 · ×1
+- DOI:10.1016/0031-3203 · ×1
+- DOI:10.1016/S0031-3203 · ×1
+- DOI:10.1016/S0167-8655 · ×1
+- DOI:10.1016/S1361-8415 · ×1
+- DOI:10.1080/2151237X.2007.10129236 · ×1
+- DOI:10.1109/83.366472 · ×1
+- DOI:10.1109/TIP.2004.823819 · ×1
+- DOI:10.1109/TPAMI.1986.4767851 · ×1
+- DOI:10.1109/TSMC.1978.4310039 · ×1
+- DOI:10.1111/j.1749-6632.1965.tb11715.x · ×1
+- DOI:10.1117/1.1631315 · ×1
+- DOI:10.1177/25.7.70454 · ×1
+- DOI:10.6688/JISE.2001.17.5.1 · ×1
+- Development · ×1
+- Documentation · ×1
+- Edge Detection for Image Processing · ×1
+- Edge Detection using FPGA · ×1
+- Edge detection using MATLAB · ×1
+- Edge detection using Prewitt · ×1
+- Edge operators · ×1
+- Edge-preserving filtering · ×1
+- Encyclopedia of Mathematics · ×1
+- Entropy · ×1
+- Evaluating segmentation metrics · ×1
+- Examples · ×1
+- Examples using skimage.filters.rank.autolevel · ×1
+- Examples using skimage.filters.rank.autolevel_percentile · ×1
+- Examples using skimage.filters.rank.enhance_contrast · ×1
+- Examples using skimage.filters.rank.entropy · ×1
+- Examples using skimage.filters.rank.equalize · ×1
+- Examples using skimage.filters.rank.gradient · ×1
+- Examples using skimage.filters.rank.maximum · ×1
+- Examples using skimage.filters.rank.mean · ×1
+- Examples using skimage.filters.rank.mean_bilateral · ×1
+- Examples using skimage.filters.rank.mean_percentile · ×1
+- Examples using skimage.filters.rank.median · ×1
+- Examples using skimage.filters.rank.minimum · ×1
+- Examples using skimage.filters.rank.otsu · ×1
+- Examples using skimage.filters.rank.windowed_histogram · ×1
+- Expand segmentation labels without overlap · ×1
+- FAST · ×1
+- FILTER_SCHARR Python · ×1
+- Find Regular Segments Using Compact Watershed · ×1
+- Find the intersection of two segmentations · ×1
+- Flood Fill · ×1
+- GLOH · ×1
+- GLSL · ×1
+- GLSL Demonstration of 3x3 Convolution Kernels · ×1
+- Gabor filter banks for texture classification · ×1
+- Gallery · ×1
+- Gaussian blur 3 × 3 · ×1
+- Gaussian blur 5 × 5 · ×1
+- Generalized Hough transform · ×1
+- Generalized structure tensor · ×1
+- GitHub · ×1
+- HOG · ×1
+- Hessian feature strength measures · ×1
+- Hierarchical Merging of Region Boundary RAGs · ×1
+- Hough transform Generalized Hough transform · ×1
+- Hysteresis thresholding · ×1
+- ISBN · ×1
+- Identity · ×1
+- Image Convolution · ×1
+- Image Processing · ×1
+- Image Processing using 2D-Convolution · ×1
+- Implementing 2d convolution on FPGA · ×1
+- Installation · ×1
+- Kernel · ×1
+- Kirsch operator for edge detection in the compass directions · ×1
+- LPIFilter2D · ×1
+- LPIFilter2D LPIFilter2D.__init__ · ×1
+- LPIFilter2D.__init__ · ×1
+- LSD · ×1
+- Label image regions · ×1
+- Learn how and when to remove this message · ×1
+- Li thresholding · ×1
+- License · ×1
+- Local Histogram Equalization · ×1
+- MORPH_BLACKHAT Python · ×1
+- MORPH_CLOSE Python · ×1
+- MORPH_CROSS Python · ×1
+- MORPH_DIAMOND Python · ×1
+- MORPH_DILATE Python · ×1
+- MORPH_ELLIPSE Python · ×1
+- MORPH_ERODE Python · ×1
+- MORPH_GRADIENT Python · ×1
+- MORPH_HITMISS Python · ×1
+- MORPH_OPEN · ×1
+- MORPH_OPEN Python · ×1
+- MORPH_RECT Python · ×1
+- MORPH_TOPHAT Python · ×1
+- Machine learning · ×1
+- Markers for watershed transform · ×1
+- Mat cv::getGaborKernel · ×1
+- Mat cv::getGaussianKernel · ×1
+- Mat cv::getStructuringElement · ×1
+- Maximally stable extremal regions · ×1
+- Mean filters · ×1
+- Measure fluorescence intensity at the nuclear envelope · ×1
+- Measure region properties · ×1
+- Module · ×1
+- Multi-Otsu Thresholding · ×1
+- Multidimensional discrete convolution · ×1
+- Niblack and Sauvola Thresholding · ×1
+- Operation · ×1
+- OutputArrayOfArrays · ×1
+- PCBR · ×1
+- PyData Sphinx Theme · ×1
+- PyPI · ×1
+- Rank filters · ×1
+- Region Boundary based Region adjacency graphs · ×1
+- Release notes · ×1
+- Remove points from North · ×1
+- Removing objects · ×1
+- Restore spotted cornea image with inpainting · ×1
+- Ridge · ×1
+- Ridge operators · ×1
+- Ridge or edge detection · ×1
+- SIFT · ×1
+- SIFT SURF GLOH HOG · ×1
+- SNR · ×1
+- SURF · ×1
+- SUSAN · ×1
+- Scale-space axioms Implementation details Pyramids · ×1
+- Segment human cells · ×1
+- Shapiro · ×1
+- Sharpen · ×1
+- Show Source · ×1
+- Skip to main content · ×1
+- Sliding window histogram · ×1
+- Source · ×1
+- Sphinx · ×1
+- Structure tensor Generalized structure tensor · ×1
+- Subpixel edge detection using Matlab · ×1
+- Symmetric convolution · ×1
+- TermCriteria::EPS · ×1
+- TermCriteria::MAX_ITER · ×1
+- The Marr-Hildreth edge detector · ×1
+- The matrix operation · ×1
+- Thresholding · ×1
+- Tinting gray-scale images · ×1
+- Track solidification of a metallic alloy · ×1
+- Unsharp masking · ×1
+- Use pixel graphs to find an object’s geodesic center · ×1
+- User guide · ×1
+- Using Polar and Log-Polar Transformations for Registration · ×1
+- Using window functions with images · ×1
+- abstract cell complex · ×1
+- anchor · ×1
+- angiographic image · ×1
+- apply_hysteresis_threshold · ×1
+- autolevel · ×1
+- autolevel_percentile · ×1
+- autolevel_percentile autolevel_percentile · ×1
+- better source needed · ×1
+- blur · ×1
+- change detection · ×1
+- changes in material properties and · ×1
+- citation needed · ×1
+- combinations · ×1
+- computer vision · ×1
+- connectivity · ×1
+- curves · ×1
+- cv::ALGO_HINT_DEFAULT · ×1
+- cv::FILTER_SCHARR · ×1
+- cv::GaussianBlur · ×1
+- cv::MORPH_BLACKHAT · ×1
+- cv::MORPH_DIAMOND · ×1
+- cv::MORPH_DILATE · ×1
+- cv::MORPH_ELLIPSE · ×1
+- cv::MORPH_GRADIENT · ×1
+- cv::MORPH_HITMISS · ×1
+- cv::MORPH_TOPHAT · ×1
+- cv::SpecialFilter · ×1
+- cv::bilateralFilter · ×1
+- cv::blur · ×1
+- cv::buildPyramid · ×1
+- cv::dilate · ×1
+- cv::erode · ×1
+- cv::getDerivKernels · ×1
+- cv::getGaborKernel · ×1
+- cv::getGaussianKernel · ×1
+- cv::getStructuringElement · ×1
+- cv::morphologyDefaultBorderValue · ×1
+- cv::morphologyEx · ×1
+- cv::pyrMeanShiftFiltering · ×1
+- cv::spatialGradient · ×1
+- cv::sqrBoxFilter · ×1
+- ddepth · ×1
+- delta · ×1
+- depth-of-field · ×1
+- dft · ×1
+- differential edge detector · ×1
+- digital image · ×1
+- dilate · ×1
+- directional derivative · ×1
+- discontinuities · ×1
+- discontinuities in depth, · ×1
+- discontinuities in surface orientation, · ×1
+- doi · ×1
+- dst · ×1
+- dstsize · ×1
+- dx · ×1
+- dy · ×1
+- edge detection · ×1
+- enhance_contrast · ×1
+- enhance_contrast enhance_contrast · ×1
+- enhance_contrast_percentile · ×1
+- enhance_contrast_percentile enhance_contrast_percentile · ×1
+- entropy · ×1
+- entropy entropy · ×1
+- enum · ×1
+- enum cv::MorphShapes · ×1
+- enum cv::MorphTypes · ×1
+- enum cv::SpecialFilter · ×1
+- equalize · ×1
+- equalize equalize · ×1
+- erode · ×1
+- error function · ×1
+- exponential filters · ×1
+- feature detection · ×1
+- feature extraction · ×1
+- first-order derivative expression · ×1
+- flip · ×1
+- gamma · ×1
+- general references · ×1
+- geometric_mean · ×1
+- geometric_mean geometric_mean · ×1
+- getGaussianKernel · ×1
+- getStructuringElement · ×1
+- gradient · ×1
+- gradient gradient · ×1
+- gradient_percentile · ×1
+- gradient_percentile gradient_percentile · ×1
+- hdl · ×1
+- hint · ×1
+- http://fiji.sc/wiki/index.php/Auto_Threshold · ×1
+- http://imagej.net/plugins/download/Multi_OtsuThreshold.java · ×1
+- https://doi.org/10.1098/rspb.1980.0020 · ×1
+- https://en.wikipedia.org/wiki/Butterworth_filter · ×1
+- https://en.wikipedia.org/wiki/Entropy_ · ×1
+- https://en.wikipedia.org/wiki/Gabor_filter · ×1
+- https://en.wikipedia.org/wiki/Otsu’s_Method · ×1
+- https://en.wikipedia.org/wiki/Otsu’s_method · ×1
+- https://en.wikipedia.org/wiki/Sobel_operator · ×1
+- https://en.wikipedia.org/wiki/Two_dimensional_window_design · ×1
+- https://en.wikipedia.org/wiki/Unsharp_masking · ×1
+- https://ftp.iis.sinica.edu.tw/JISE/2001/200109_01.pdf · ×1
+- https://scikit-image.org/docs/dev/user_guide/data_types.html · ×1
+- https://underdestruction.com/2004/02/25/stackblur-2004 · ×1
+- hysteresis · ×1
+- image · ×1
+- image analysis · ×1
+- image brightness · ×1
+- image derivatives · ×1
+- image gradient · ×1
+- image mask · ×1
+- image processing · ×1
+- improve this article · ×1
+- inline citations · ×1
+- integral · ×1
+- iterations · ×1
+- kernel · ×1
+- ksize · ×1
+- ktype · ×1
+- kx · ×1
+- ky · ×1
+- lambd · ×1
+- line · ×1
+- machine vision · ×1
+- majority · ×1
+- majority majority · ×1
+- mathematical · ×1
+- mathematical convolution · ×1
+- matrix · ×1
+- maximum · ×1
+- maximum maximum · ×1
+- maxlevel · ×1
+- mean · ×1
+- mean mean · ×1
+- mean_bilateral · ×1
+- mean_bilateral mean_bilateral · ×1
+- mean_percentile · ×1
+- mean_percentile mean_percentile · ×1
+- median · ×1
+- median median · ×1
+- minimum · ×1
+- minimum minimum · ×1
+- modal · ×1
+- modal modal · ×1
+- morphologyDefaultBorderValue · ×1
+- noise · ×1
+- noise reduction · ×1
+- noise_filter · ×1
+- noise_filter noise_filter · ×1
+- normalize · ×1
+- object recognition · ×1
+- op · ×1
+- opencv2/imgproc.hpp · ×1
+- otsu · ×1
+- otsu otsu · ×1
+- penumbral blur · ×1
+- percentile · ×1
+- percentile percentile · ×1
+- phase stretch transform · ×1
+- pixels · ×1
+- point spread function · ×1
+- pop · ×1
+- pop pop · ×1
+- pop_bilateral · ×1
+- pop_bilateral pop_bilateral · ×1
+- pop_percentile · ×1
+- pop_percentile pop_percentile · ×1
+- psi · ×1
+- rate of change · ×1
+- refractive index · ×1
+- ridge detector · ×1
+- roof edges · ×1
+- scale · ×1
+- scale space representation · ×1
+- scipy.ndimage.gaussian_filter · ×1
+- scipy.ndimage.median_filter · ×1
+- second-order derivative expression · ×1
+- shading · ×1
+- shading at a smooth object · ×1
+- shading language · ×1
+- shape · ×1
+- sigma · ×1
+- skimage.exposure.histogram · ×1
+- skimage.feature.blob_dog · ×1
+- skimage.filters.median · ×1
+- skimage.filters.rank.autolevel · ×1
+- skimage.filters.rank.autolevel_percentile · ×1
+- skimage.filters.rank.enhance_contrast · ×1
+- skimage.filters.rank.enhance_contrast_percentile · ×1
+- skimage.filters.rank.entropy · ×1
+- skimage.filters.rank.equalize · ×1
+- skimage.filters.rank.geometric_mean · ×1
+- skimage.filters.rank.gradient · ×1
+- skimage.filters.rank.gradient_percentile · ×1
+- skimage.filters.rank.majority · ×1
+- skimage.filters.rank.maximum · ×1
+- skimage.filters.rank.mean · ×1
+- skimage.filters.rank.mean_bilateral · ×1
+- skimage.filters.rank.mean_percentile · ×1
+- skimage.filters.rank.median · ×1
+- skimage.filters.rank.minimum · ×1
+- skimage.filters.rank.modal · ×1
+- skimage.filters.rank.noise_filter · ×1
+- skimage.filters.rank.otsu · ×1
+- skimage.filters.rank.percentile · ×1
+- skimage.filters.rank.pop · ×1
+- skimage.filters.rank.pop_bilateral · ×1
+- skimage.filters.rank.pop_percentile · ×1
+- skimage.filters.rank.subtract_mean · ×1
+- skimage.filters.rank.subtract_mean_percentile · ×1
+- skimage.filters.rank.sum · ×1
+- skimage.filters.rank.sum_bilateral · ×1
+- skimage.filters.rank.sum_percentile · ×1
+- skimage.filters.rank.threshold · ×1
+- skimage.filters.rank.threshold_percentile · ×1
+- skimage.filters.rank.windowed_histogram · ×1
+- skimage.filters.threshold_otsu · ×1
+- skimage.morphology.dilation · ×1
+- skimage.morphology.erosion · ×1
+- sp · ×1
+- sr · ×1
+- src · ×1
+- static Scalar cv::morphologyDefaultBorderValue · ×1
+- step detection · ×1
+- subtract_mean · ×1
+- subtract_mean subtract_mean · ×1
+- subtract_mean_percentile · ×1
+- subtract_mean_percentile subtract_mean_percentile · ×1
+- sum · ×1
+- sum sum · ×1
+- sum_bilateral · ×1
+- sum_bilateral sum_bilateral · ×1
+- sum_percentile · ×1
+- sum_percentile sum_percentile · ×1
+- termcrit · ×1
+- theta · ×1
+- threshold · ×1
+- threshold threshold · ×1
+- threshold_percentile · ×1
+- threshold_percentile threshold_percentile · ×1
+- thresholding · ×1
+- time stretch dispersive Fourier transform · ×1
+- vImage Programming Guide · ×1
+- variations in scene illumination · ×1
+- void · ×1
+- void cv::GaussianBlur · ×1
+- void cv::Laplacian · ×1
+- void cv::bilateralFilter · ×1
+- void cv::blur · ×1
+- void cv::boxFilter · ×1
+- void cv::buildPyramid · ×1
+- void cv::dilate · ×1
+- void cv::erode · ×1
+- void cv::filter2D · ×1
+- void cv::getDerivKernels · ×1
+- void cv::medianBlur · ×1
+- void cv::morphologyEx · ×1
+- void cv::pyrDown · ×1
+- void cv::pyrMeanShiftFiltering · ×1
+- void cv::sepFilter2D · ×1
+- void cv::spatialGradient · ×1
+- void cv::sqrBoxFilter · ×1
+- void cv::stackBlur · ×1
+- weighted sum · ×1
+- windowed_histogram · ×1
+- windowed_histogram windowed_histogram · ×1
+- zero-crossing · ×1
+

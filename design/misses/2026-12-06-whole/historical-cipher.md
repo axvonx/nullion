@@ -1,0 +1,1027 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## historical-cipher · Name a historical cipher
+- 3-Way · ×1
+- 5-UCO · ×1
+- 6AC/3 · ×1
+- A-21 · ×1
+- A100 · ×1
+- A5/1 · ×1
+- A5/2 · ×1
+- AACS encryption key controversy · ×1
+- ACE Encrypt · ×1
+- ACE-KEM · ×1
+- ACEC · ×1
+- ACS-2 · ×1
+- ADONIS · ×1
+- AEG Telefunken · ×1
+- AFSAM-7 · ×1
+- AGAT · ×1
+- AIM · ×1
+- AIM-II · ×1
+- ANDVT · ×1
+- ANT · ×1
+- ASCII · ×1
+- AT&T · ×1
+- ATM cards · ×1
+- Addiator Duplex Code · ×1
+- Advanced Encryption Standard · ×1
+- Alberti · ×1
+- Alberti Disc · ×1
+- Alcatel · ×1
+- All cipher machines · ×1
+- Alpha · ×1
+- Alphabetical order · ×1
+- Alvis · ×1
+- American National Standards Institute · ×1
+- Annie Decoder · ×1
+- Anonymous remailer · ×1
+- Aristo · ×1
+- Aroflex · ×1
+- Aroflex II · ×1
+- Arthur Conan Doyle · ×1
+- Ascom · ×1
+- Asymmetric key algorithm · ×1
+- Attack models · ×1
+- Attack models Chosen-ciphertext · ×1
+- Authentication · ×1
+- Autovon · ×1
+- B-21 · ×1
+- B-211 · ×1
+- B-52 · ×1
+- B-61 · ×1
+- B-62 · ×1
+- B-621 · ×1
+- BA-1304 · ×1
+- BA-1403 · ×1
+- BBC · ×1
+- BC-38 · ×1
+- BC-52 · ×1
+- BC-543 · ×1
+- BEAR · ×1
+- BID/08 · ×1
+- BID/150 · ×1
+- BID/250 · ×1
+- BID/30 · ×1
+- BID/460 · ×1
+- BID/470 · ×1
+- BID/50 · ×1
+- BID/560 · ×1
+- BID/590 · ×1
+- BID/610 · ×1
+- BID/620 · ×1
+- BID/700 · ×1
+- BID/950 · ×1
+- BID/980 · ×1
+- BP-24 · ×1
+- BPK-125 · ×1
+- BVO · ×1
+- Babington Plot · ×1
+- Bacon · ×1
+- Barbie · ×1
+- Batch cryptography · ×1
+- Baudot · ×1
+- Beale ciphers · ×1
+- Beich Secret Code-Maker · ×1
+- Bernstein v. United States · ×1
+- Beyer · ×1
+- Bigram tables · ×1
+- Birthday attack · ×1
+- Black-bag cryptanalysis · ×1
+- Bletchley Park · ×1
+- Block cipher modes of operation · ×1
+- Blowfish · ×1
+- Boe Code · ×1
+- Bomba · ×1
+- Bombe · ×1
+- Book · ×1
+- Books on cryptography · ×1
+- Boomerang attack · ×1
+- Borg cipher · ×1
+- Bosch · ×1
+- Brahms · ×1
+- Brown Boveri · ×1
+- Bruce Schneier · ×1
+- Brute force attack · ×1
+- C-1100 · ×1
+- C-35 · ×1
+- C-36 · ×1
+- C-37 · ×1
+- C-38 · ×1
+- C-443 · ×1
+- C-446 · ×1
+- C-48 · ×1
+- C-52 · ×1
+- C-52/30 · ×1
+- C-kaart · ×1
+- CAST5 · ×1
+- CAST6 · ×1
+- CBC-MAC · ×1
+- CD-55 · ×1
+- CD-57 · ×1
+- CK-42 · ×1
+- CMEA · ×1
+- CRM-008 · ×1
+- CS-Cipher · ×1
+- CSE-280 · ×1
+- CSE-580 · ×1
+- CSP-488 · ×1
+- CSP-493 · ×1
+- CSZ-6 · ×1
+- CTE-020 · ×1
+- CURRENT · ×1
+- CVX-396 · ×1
+- CX-52 · ×1
+- CYZ-10 · ×1
+- Caesar Slide Rule · ×1
+- Caesar box · ×1
+- Caesar wheel · ×1
+- Camellia · ×1
+- Capstone Chip · ×1
+- Carlisle Adams · ×1
+- Certificate authority · ×1
+- Certificate revocation · ×1
+- Certificate-based encryption · ×1
+- Certificateless cryptography · ×1
+- ChaCha20 · ×1
+- Chameleon · ×1
+- Chaotic cryptology · ×1
+- Charles de La Roncière · ×1
+- ChiMaAG · ×1
+- Chiffriermaschinen AG · ×1
+- Chiffrierschieber Cäsar · ×1
+- Chor-Rivest · ×1
+- Chosen-ciphertext · ×1
+- Chosen-plaintext · ×1
+- Cicada 3301 · ×1
+- CipherSaber · ×1
+- Ciphertext indistinguishability · ×1
+- Ciphertext-only · ×1
+- Ciphony I · ×1
+- Citadel I · ×1
+- Citadel II · ×1
+- Clipper Chip · ×1
+- Cold boot attack · ×1
+- Colex · ×1
+- Columnar · ×1
+- Commitment schemes · ×1
+- Communication Theory of Secrecy Systems · ×1
+- Communications Security Establishment · ×1
+- Communicator H · ×1
+- Condenser PBJ · ×1
+- Confederate Cipher Disc · ×1
+- Contact analysis · ×1
+- Contents of this page · ×1
+- Cougar · ×1
+- CrypTool · ×1
+- Crypset 100 · ×1
+- Cryptanalytic machines · ×1
+- Cryptel 240 · ×1
+- Cryptel 245 · ×1
+- Crypto AG · ×1
+- Crypto Index · ×1
+- Crypto International AG · ×1
+- CryptoPhone IP-19 · ×1
+- Cryptograph Alpha · ×1
+- Cryptograph-CR Mk II · ×1
+- Cryptographer · ×1
+- Cryptographic hash functions · ×1
+- Cryptographic key · ×1
+- Cryptography and law enforcement · ×1
+- Cryptography and law enforcement Telephone wiretapping · ×1
+- Cryptography laws in different nations · ×1
+- Cryptologia · ×1
+- Cryptophon 1100 · ×1
+- Cryptophone 7000 · ×1
+- Cryptovox SE-160 · ×1
+- Cryptovox SE-660 · ×1
+- Crystal · ×1
+- Culture and the arts · ×1
+- CyOne · ×1
+- Cypris · ×1
+- D1118-B · ×1
+- DA-8520 · ×1
+- DBT · ×1
+- DDR · ×1
+- DH-26 · ×1
+- DS-101 · ×1
+- DS-102 · ×1
+- DS-6001 · ×1
+- DSM Voice · ×1
+- DSU · ×1
+- DSVT · ×1
+- DUDEK · ×1
+- DV-505 · ×1
+- DVP · ×1
+- Dacolex · ×1
+- Dacolex 15 · ×1
+- Daniel J. Bernstein · ×1
+- Data Encryption Standard · ×1
+- Datotek · ×1
+- David Chaum · ×1
+- David Wheeler · ×1
+- Davies' attack · ×1
+- DeCSS · ×1
+- Debosnys cipher · ×1
+- Decipher · ×1
+- Decipher II · ×1
+- Decipher III · ×1
+- Defence Signals Directorate · ×1
+- Definitions · ×1
+- Delphi · ×1
+- Dervish · ×1
+- Dick Tracy Code-Maker · ×1
+- Dictionary attack · ×1
+- Differential cryptanalysis · ×1
+- Differential fault analysis · ×1
+- Diffie-Hellman · ×1
+- Diffie–Hellman · ×1
+- Digital Millennium Copyright Act · ×1
+- Digital currency · ×1
+- Digital rights management · ×1
+- Digital signatures · ×1
+- Dining cryptographers problem · ×1
+- Discret · ×1
+- Don Coppersmith · ×1
+- Dorabella Cipher · ×1
+- Dorabella cipher · ×1
+- E-20 · ×1
+- E-20M · ×1
+- ECDH · ×1
+- ECHELON · ×1
+- ECIES · ×1
+- ECM Mk.II · ×1
+- ECRYPT · ×1
+- EDC · ×1
+- EMU · ×1
+- EMU Alpha · ×1
+- EPOC · ×1
+- EROLET · ×1
+- ET-10 · ×1
+- ETCRRM · ×1
+- ETH · ×1
+- East Germany · ×1
+- Ecolex 10 · ×1
+- Ecolex 20 · ×1
+- Ecolex I · ×1
+- Ecolex II · ×1
+- Ecolex IIB · ×1
+- Ecolex III · ×1
+- Ecolex IV · ×1
+- Ecolex V · ×1
+- Ecolex X · ×1
+- Edgar Allan Poe · ×1
+- El Gamal · ×1
+- Elcrobit 3-2 · ×1
+- Elcrobit 96 · ×1
+- Elcrodat 4-1 · ×1
+- Elcrodat 6-2 · ×1
+- Elcrotel 5 · ×1
+- Elcrovox 1-3 · ×1
+- Elcrovox 1-4D · ×1
+- Electronic voting · ×1
+- Eli Biham · ×1
+- Elliptic curve cryptography · ×1
+- Elonka Dunin · ×1
+- Encryption / decryption · ×1
+- Encyclopedia of Cryptography and Security · ×1
+- Enigma A · ×1
+- Enigma B · ×1
+- Enigma C · ×1
+- Enigma D · ×1
+- Enigma E · ×1
+- Enigma Family Tree · ×1
+- Enigma H · ×1
+- Enigma History · ×1
+- Enigma II · ×1
+- Enigma K · ×1
+- Enigma KD · ×1
+- Enigma Lamps · ×1
+- Enigma M-209 · ×1
+- Enigma M4 · ×1
+- Enigma Manufacturers · ×1
+- Enigma Patents · ×1
+- Enigma Simulators · ×1
+- Enigma T · ×1
+- Enigma Timeline · ×1
+- Enigma Uhr · ×1
+- Enigma Z · ×1
+- Enigma printer · ×1
+- Eracom · ×1
+- Espionage · ×1
+- European Union · ×1
+- Export of cryptography · ×1
+- External attacks Black-bag cryptanalysis · ×1
+- FFFE · ×1
+- FG · ×1
+- FLYBALL modules · ×1
+- FPE-3 · ×1
+- FS-5000 · ×1
+- Factorization · ×1
+- Factorization [ 1 ] · ×1
+- Fairey · ×1
+- Federal Information Processing Standards · ×1
+- Field Message Book · ×1
+- Fill devices · ×1
+- Fort Fox File Encryptor · ×1
+- Fortezza Crypto Card · ×1
+- Forward anonymity · ×1
+- Forward secrecy · ×1
+- Fox-IT · ×1
+- Frank Rowlett · ×1
+- Free speech · ×1
+- Freshness · ×1
+- Front-Chiffriergerät · ×1
+- Funkverkehrsheft · ×1
+- Further information · ×1
+- Färist Micro A100 · ×1
+- GC-101 · ×1
+- GC-102 · ×1
+- GC-103 · ×1
+- GC-104 · ×1
+- GC-519 · ×1
+- GC-524 · ×1
+- GC-715 · ×1
+- GC-720 · ×1
+- GCD · ×1
+- GCD-Φ · ×1
+- GDS · ×1
+- GK-III · ×1
+- GOST · ×1
+- GPO · ×1
+- GR tg 35 · ×1
+- GSM · ×1
+- GSMK CryptoPhone IP-19 · ×1
+- GateWay Fax Systems Ltd · ×1
+- Geheimfernschreiber · ×1
+- General Dynamics · ×1
+- General Post Office · ×1
+- General reference · ×1
+- Geography and places · ×1
+- Georges Lugagne · ×1
+- Germany · ×1
+- Government Communications Headquarters · ×1
+- Green Hornet · ×1
+- Gretacoder 101 · ×1
+- Gretacoder 102 · ×1
+- Gretacoder 103 · ×1
+- Gretacoder 104 · ×1
+- Gretacoder 519 · ×1
+- Gretacoder 524 · ×1
+- Gretacoder 603 · ×1
+- Gretacoder 605 · ×1
+- Gretacoder 715 · ×1
+- Gretacoder 720 · ×1
+- Gretacoder 805 · ×1
+- Gretacoder 905 · ×1
+- Gretacoder 906 · ×1
+- Gretag · ×1
+- H-460 · ×1
+- H-54 · ×1
+- H460 · ×1
+- HAL-001 Vigenère Wheel · ×1
+- HARPOON · ×1
+- HC-2203 · ×1
+- HC-230 · ×1
+- HC-235 · ×1
+- HC-2423 Secure GSM · ×1
+- HC-250 · ×1
+- HC-3300 · ×1
+- HC-3400 · ×1
+- HC-4220 · ×1
+- HC-520 · ×1
+- HC-5200 · ×1
+- HC-5205 · ×1
+- HC-530 · ×1
+- HC-550 · ×1
+- HC-570 · ×1
+- HC-5700 · ×1
+- HC-580 · ×1
+- HC-590 · ×1
+- HC-9 · ×1
+- HELL · ×1
+- HF-1208 · ×1
+- HIME · ×1
+- HISPEED · ×1
+- HMAC · ×1
+- HORA · ×1
+- HX-61 · ×1
+- HX-63 · ×1
+- HY-2 · ×1
+- HYX-57 · ×1
+- HYX-60 · ×1
+- HYX-71 · ×1
+- Hagelin · ×1
+- Hairpin · ×1
+- Hash functions · ×1
+- Health and fitness · ×1
+- Heath Robinson · ×1
+- Heimsoeth und Rinke · ×1
+- Hierocrypt-3 · ×1
+- Hierocrypt-L1 · ×1
+- History and events · ×1
+- Home · ×1
+- Horst Feistel · ×1
+- Hotline · ×1
+- IBM · ×1
+- ID-based cryptography · ×1
+- IP-19 · ×1
+- IST-2 · ×1
+- ITA2 · ×1
+- IV · ×1
+- Impossible differential cryptanalysis · ×1
+- Index of cryptography articles · ×1
+- Indistinguishability obfuscation · ×1
+- Institute of Electrical and Electronics Engineers · ×1
+- Integral cryptanalysis · ×1
+- Inter-Elektronik AG · ×1
+- Intercom Associates · ×1
+- International Association for Cryptologic Research · ×1
+- International Data Encryption Algorithm · ×1
+- International Organization for Standardization · ×1
+- Internet Engineering Task Force · ×1
+- Iraqi Block Cipher · ×1
+- IronKey · ×1
+- JN-25 · ×1
+- Jachta · ×1
+- James Hampton · ×1
+- James Massey · ×1
+- Japanese cryptology from the 1500s to Meiji · ×1
+- Joan Daemen · ×1
+- Journal of Cryptology · ×1
+- Junger v. Daley · ×1
+- K-37 · ×1
+- KASUMI · ×1
+- KD-100 · ×1
+- KFF-58 · ×1
+- KG-13 · ×1
+- KG-40 · ×1
+- KG-40A · ×1
+- KG-40AR · ×1
+- KG-81 · ×1
+- KG-84 · ×1
+- KIV-7 · ×1
+- KL-43 · ×1
+- KL-47 · ×1
+- KL-51 · ×1
+- KL-7 Simulator] · ×1
+- KLL-1 · ×1
+- KOKEN registers · ×1
+- KORALLE · ×1
+- KOV-12 · ×1
+- KOV-14 · ×1
+- KOV-8 · ×1
+- KSD-64A · ×1
+- KSP-1 · ×1
+- KSV-21 · ×1
+- KSV-22 · ×1
+- KSV-30 · ×1
+- KSV-40 · ×1
+- KTP-3 · ×1
+- KW-26 · ×1
+- KW-7 · ×1
+- KW-9 · ×1
+- KWF · ×1
+- KY-100 · ×1
+- KY-189 · ×1
+- KY-3 · ×1
+- KY-38 · ×1
+- KY-4651 · ×1
+- KY-5589 · ×1
+- KY-57 · ×1
+- KY-58 · ×1
+- KY-65 · ×1
+- KY-68 · ×1
+- KY-70 · ×1
+- KY-71 · ×1
+- KY-71D · ×1
+- KY-8 · ×1
+- KY-9 · ×1
+- KY-99 · ×1
+- KYK-13 · ×1
+- KYX-9 · ×1
+- Kerckhoffs's principle · ×1
+- Key Fillers · ×1
+- Key authentication · ×1
+- Key escrow · ×1
+- Key escrow and Clipper Chip · ×1
+- Key strengthening · ×1
+- Keyed-hash message authentication code · ×1
+- Khufu and Khafre · ×1
+- Known-plaintext · ×1
+- Konski & Krüger · ×1
+- Kryha · ×1
+- Kryptowählfernschrecher · ×1
+- Kuznyechik · ×1
+- Kyber · ×1
+- KzU-42 · ×1
+- KzU-44 · ×1
+- KzU-63 · ×1
+- KzU-64 · ×1
+- LION · ×1
+- LT-450 · ×1
+- Lakin · ×1
+- Lars Knudsen · ×1
+- Le Sphinx · ×1
+- Lehmcoder Mini · ×1
+- Leviathan · ×1
+- Linear cryptanalysis · ×1
+- Linge · ×1
+- Linge cipher disc · ×1
+- List of cryptographers · ×1
+- List of cryptography software · ×1
+- LoMi · ×1
+- Longbreak II · ×1
+- Lorenz · ×1
+- Lorenz Mischer · ×1
+- Lucifer · ×1
+- Lugagne · ×1
+- Lückenfüllerwalze · ×1
+- M 85200 m/90 · ×1
+- M-100 · ×1
+- M-105 · ×1
+- M-125 · ×1
+- M-130 · ×1
+- M-134 · ×1
+- M-190 · ×1
+- M-210 · ×1
+- M-211 · ×1
+- M-228 · ×1
+- M-427 · ×1
+- M/83 · ×1
+- M/90 · ×1
+- MA-4073 · ×1
+- MA-4083 · ×1
+- MA-4204 · ×1
+- MA-4224 · ×1
+- MA-4225 · ×1
+- MA-4400 · ×1
+- MA-4420 · ×1
+- MA-4430 · ×1
+- MA-4437 · ×1
+- MA-4450 · ×1
+- MA-4470 · ×1
+- MA-4471 · ×1
+- MA-4487 · ×1
+- MA-4777 · ×1
+- MA-4778 · ×1
+- MCC-314 · ×1
+- MD5 · ×1
+- MED · ×1
+- MEL · ×1
+- MEROD · ×1
+- MI-300 · ×1
+- MISTY1 · ×1
+- MIT · ×1
+- MK-85C · ×1
+- MX-507 · ×1
+- MYK-78 · ×1
+- MYK-85 · ×1
+- MZSE · ×1
+- MZSS · ×1
+- Maciej A. Czyzewski · ×1
+- Main Enigma page · ×1
+- Main Hagelin page · ×1
+- Main crypto page · ×1
+- Malleability · ×1
+- Man-in-the-middle attack · ×1
+- Manual cipher methods · ×1
+- Manufacturers index · ×1
+- Marconi · ×1
+- Mathematics and logic · ×1
+- McEliece cryptosystem · ×1
+- Media · ×1
+- Media from Commons · ×1
+- Meet-in-the-middle attack · ×1
+- Mehano · ×1
+- Merkle tree · ×1
+- Merkle–Hellman knapsack cryptosystem · ×1
+- Message authentication code · ×1
+- Mi-544 · ×1
+- Micro Färist A100 · ×1
+- Mieco · ×1
+- Mieco 25 & 25A · ×1
+- Mils Electronic · ×1
+- Minterm · ×1
+- Mixer machines · ×1
+- Mk-854M · ×1
+- Mod-n cryptanalysis · ×1
+- Monoalphabetic substitution Caesar cipher ROT13 · ×1
+- More manufacturers · ×1
+- Mucolex · ×1
+- Multivariate cryptography · ×1
+- NBS · ×1
+- NESSIE · ×1
+- NESTOR · ×1
+- NFT · ×1
+- NIST · ×1
+- NIST hash function competition · ×1
+- NOEKEON · ×1
+- NSA · ×1
+- NTRUEncrypt · ×1
+- NUSH · ×1
+- National Security Agency · ×1
+- Natural and physical sciences · ×1
+- Naval Cypher 3 · ×1
+- Needham–Schroeder · ×1
+- Network attacks Man-in-the-middle attack · ×1
+- Niederreiter cryptosystem · ×1
+- Noita Eye Messages · ×1
+- Noita's Eye Messages · ×1
+- Nokia · ×1
+- Noreen · ×1
+- OKA-150 · ×1
+- OMI · ×1
+- Oblivious Pseudorandom Function · ×1
+- Official Secrets Act · ×1
+- Offline private key · ×1
+- Omnisec · ×1
+- One-Time Tape · ×1
+- OpenPGP · ×1
+- Orthros · ×1
+- Otway–Rees · ×1
+- Outline of computer science · ×1
+- Outline of computer security · ×1
+- PACE · ×1
+- PBJ · ×1
+- PCDX · ×1
+- PEB-61 · ×1
+- PFDX · ×1
+- PFX-PM · ×1
+- PGP · ×1
+- PK-64KC · ×1
+- PKS-703 · ×1
+- PLDX · ×1
+- PNVX · ×1
+- POLLUX · ×1
+- PONTIUS · ×1
+- PORTEX · ×1
+- PPC-19 · ×1
+- PPSX · ×1
+- PSQ-188 · ×1
+- PTT · ×1
+- PU-104 · ×1
+- PURPLE · ×1
+- PX-1000 · ×1
+- PX-2000 · ×1
+- PYQ-10 · ×1
+- Paillier cryptosystem · ×1
+- Papyrus Oxyrhynchus 90 · ×1
+- Parsa · ×1
+- Pascal Junod · ×1
+- Passphrase · ×1
+- Password · ×1
+- Password-authenticated key agreement · ×1
+- Patents · ×1
+- Patents RSA · ×1
+- People and self · ×1
+- Permutation cipher · ×1
+- Phil Zimmermann · ×1
+- Philips · ×1
+- Philips Usfa · ×1
+- Philosophy and thinking · ×1
+- Phones · ×1
+- Pigeon NURP 40 TW 194 · ×1
+- Polyalphabetic substitution · ×1
+- Polyalphabetic substitution Vigenère cipher · ×1
+- Polygraphic substitution · ×1
+- Polygraphic substitution Playfair cipher · ×1
+- Portex · ×1
+- Post-quantum cryptography · ×1
+- Power analysis · ×1
+- Privacy Equipment No. 1 · ×1
+- Privacy Set No. 7 · ×1
+- Privacy Set No. 8 · ×1
+- Privacy Set No. 9 · ×1
+- Project X · ×1
+- ProtectServer Orange · ×1
+- Proteus · ×1
+- Provable security · ×1
+- Pseudonymity · ×1
+- Public key certificate · ×1
+- Public key certificate Certificate authority · ×1
+- Public key infrastructure · ×1
+- Pueblo Incident · ×1
+- Purple · ×1
+- Purple cipher machine · ×1
+- Q · ×1
+- Quotations · ×1
+- Quotations from Wikiquote · ×1
+- R&S · ×1
+- RACE · ×1
+- RC2 · ×1
+- RC4 · ×1
+- RC5 · ×1
+- RC6 · ×1
+- RFC · ×1
+- RFCs · ×1
+- RHV · ×1
+- RSA · ×1
+- RSA-KEM · ×1
+- RTR0 · ×1
+- Rabin signature · ×1
+- Rabin-SAEP · ×1
+- Racal · ×1
+- Railman · ×1
+- Railway Enigma · ×1
+- Rainbow Technologies · ×1
+- Randata · ×1
+- Random oracle model · ×1
+- RedFox · ×1
+- Regulation of Investigatory Powers Act 2000 · ×1
+- Reichert 5010 · ×1
+- Reichert Elektronik · ×1
+- Reichsbahn Enigma · ×1
+- Related key attack · ×1
+- Related-key attack · ×1
+- Religion and belief systems · ×1
+- Replay attack · ×1
+- Reproduction Materials · ×1
+- Resources · ×1
+- Resources from Wikiversity · ×1
+- Reverse Caesar Cipher · ×1
+- Rijmen · ×1
+- Rijndael · ×1
+- Robert Bosch GmbH · ×1
+- Rockex · ×1
+- Roger Needham · ×1
+- Rohde & Schwarz · ×1
+- Rohonc Codex · ×1
+- Ron Rivest · ×1
+- Rongorongo · ×1
+- Ross Anderson · ×1
+- Rubber-hose cryptanalysis · ×1
+- Rugged PCs · ×1
+- Russia · ×1
+- Russian cipher machines · ×1
+- S-kaart · ×1
+- SAFER · ×1
+- SANLA · ×1
+- SAVILLE · ×1
+- SC-101 · ×1
+- SC2000 · ×1
+- SCIP · ×1
+- SE-160 · ×1
+- SE-20 · ×1
+- SE-580 · ×1
+- SE-660 · ×1
+- SEC-13 · ×1
+- SEC-15 · ×1
+- SECTEL · ×1
+- SELMA · ×1
+- SHA-1 · ×1
+- SHA-256 · ×1
+- SHA-3 · ×1
+- SHA-384 · ×1
+- SHA-512 · ×1
+- SIGBUSE · ×1
+- SIGGRUV · ×1
+- SIGINT · ×1
+- SIGROD · ×1
+- SIGSALY · ×1
+- SIGTOT · ×1
+- SINA Box · ×1
+- SINA Communicator H · ×1
+- SINGLET · ×1
+- SOBER · ×1
+- SOBER-t16 · ×1
+- SOBER-t32 · ×1
+- SP-601 · ×1
+- SP-810 · ×1
+- SPEKTR · ×1
+- SSV-50 · ×1
+- STE · ×1
+- STG-61 · ×1
+- STK · ×1
+- STU-I · ×1
+- STU-II · ×1
+- STU-III · ×1
+- SV-11 · ×1
+- SV-12 · ×1
+- SVZ · ×1
+- SVZ-8/9 · ×1
+- SVZ-B · ×1
+- SY-5000 · ×1
+- Saber · ×1
+- SafeNet · ×1
+- Salsa20 · ×1
+- Salt · ×1
+- Sanomalaite m/90 · ×1
+- Schlusselzusatz · ×1
+- Scrambler Phone · ×1
+- Secrecy Unit No. 8 · ×1
+- Sectra · ×1
+- Sectra Tiger 7401 · ×1
+- Sectra Tiger XS · ×1
+- Secunet · ×1
+- Secure key issuing cryptography · ×1
+- Secure multiparty computation · ×1
+- Secure phones · ×1
+- Security engineering · ×1
+- Semantic security · ×1
+- Serge Vaudenay · ×1
+- Serpent · ×1
+- Shark · ×1
+- Shift cipher · ×1
+- Shugborough inscription · ×1
+- Side channel attacks · ×1
+- Side channel attacks Power analysis · ×1
+- Siemens · ×1
+- Siemens AG · ×1
+- Siemens Key Gun · ×1
+- Sierra · ×1
+- Sierra II · ×1
+- Similex · ×1
+- Singlet · ×1
+- Skanti · ×1
+- Skanti DS-6001 · ×1
+- Slide Ruler · ×1
+- Slide attack · ×1
+- Smithy code · ×1
+- Snefru · ×1
+- Society and social sciences · ×1
+- Spendex 10 · ×1
+- Spendex 30 · ×1
+- Spendex 40 · ×1
+- Spendex 50 · ×1
+- Spendex 9600 · ×1
+- Sphinx · ×1
+- Spyrus · ×1
+- Stafford Tavares · ×1
+- Stream ciphers · ×1
+- Streebog · ×1
+- Strip Cipher · ×1
+- Surity 1100 · ×1
+- Swiss-K Enigma · ×1
+- Symmetric algorithms Boomerang attack · ×1
+- System X · ×1
+- T-204 · ×1
+- T-205 · ×1
+- T-219 · ×1
+- T-3010 · ×1
+- T-3011 · ×1
+- T-3020 · ×1
+- T-352 · ×1
+- T-353 · ×1
+- T-37h SZ · ×1
+- T-37i CA · ×1
+- T-43 · ×1
+- T-450 · ×1
+- T-52 · ×1
+- T-D · ×1
+- TC-100A · ×1
+- TC-35 · ×1
+- TC-52 · ×1
+- TC-53 · ×1
+- TC-58 · ×1
+- TC-812 · ×1
+- TCC · ×1
+- TCE-160 · ×1
+- TCE-300 · ×1
+- TCE-500 · ×1
+- TCE-520 · ×1
+- TDED · ×1
+- TEA · ×1
+- TED · ×1
+- THESEUS · ×1
+- TKG · ×1
+- TMC · ×1
+- TROILUS · ×1
+- TROL · ×1
+- TS-500 · ×1
+- TST · ×1
+- TTMAC · ×1
+- TX-900S · ×1
+- Tadiran · ×1
+- Tait Communications · ×1
+- Tamam Shud case · ×1
+- Tarolex · ×1
+- Tasten-Drücker Maschine · ×1
+- Technology and applied sciences · ×1
+- Tele Security Timmann · ×1
+- TeleSecurity Timmann · ×1
+- Telekrypt Mini · ×1
+- Telekrypto-Gerat 35 · ×1
+- Telephone wiretapping · ×1
+- Telsy · ×1
+- Teltron · ×1
+- Terma · ×1
+- Termite · ×1
+- Text Lite · ×1
+- Text Tell · ×1
+- Textbooks · ×1
+- Textbooks from Wikibooks · ×1
+- Texts · ×1
+- Texts from Wikisource · ×1
+- TgS-1 · ×1
+- Thales · ×1
+- The ASCII code · ×1
+- The Baudot-Murray code · ×1
+- The Coquelet 13 code · ×1
+- The Da Vinci Code · ×1
+- The Gold-Bug · ×1
+- The Green Hornet · ×1
+- The New Boe Code · ×1
+- The Vernam Cipher · ×1
+- Threshold cryptosystem · ×1
+- Tiger · ×1
+- Tiger 7401 · ×1
+- Tiger XS · ×1
+- Timeline of cryptography · ×1
+- Timing attack · ×1
+- Timmann · ×1
+- TopSec GSM · ×1
+- TopSec Mobile · ×1
+- Triple DES · ×1
+- Trusted paper key · ×1
+- Tutus Data AB · ×1
+- Twofish · ×1
+- U-229 · ×1
+- U-AJU · ×1
+- U-AXM · ×1
+- U-BI · ×1
+- U-KVD · ×1
+- U-SAM · ×1
+- UA-8021 · ×1
+- UA-8035 · ×1
+- UA-8036 · ×1
+- UA-8040 · ×1
+- UA-8041 · ×1
+- UA-8112 · ×1
+- UA-8116 · ×1
+- UA-8237 · ×1
+- UA-8244 · ×1
+- UA-8246 · ×1
+- UA-8251 · ×1
+- UA-8257 · ×1
+- UA-8295 · ×1
+- UA-8296 · ×1
+- UA-8301 · ×1
+- UA-8328 · ×1
+- UA-8451 · ×1
+- UK · ×1
+- ULES-64 · ×1
+- UMAC · ×1
+- UP-2001 · ×1
+- UP-2002 · ×1
+- UP-2017 · ×1
+- UP-2035 · ×1
+- UP-2060 · ×1
+- UP-2061 · ×1
+- UP-2101 · ×1
+- UP-6335 · ×1
+- UP-6362 · ×1
+- US Cipher Disk · ×1
+- USA · ×1
+- USA cipher equipment · ×1
+- USS Pueblo · ×1
+- USSR · ×1
+- UXC-10 · ×1
+- Ultra Electronics · ×1
+- Umkehrwalze D · ×1
+- Undeciphered historical codes and ciphers · ×1
+- Us-8011 · ×1
+- Us-8015 · ×1
+- Usfa · ×1
+- V-Card · ×1
+- V-kaart · ×1
+- VINSON · ×1
+- Vendor · ×1
+- Vericrypt 1100 · ×1
+- Vericrypt 1102 · ×1
+- Vincent Rijmen · ×1
+- Visual cryptography · ×1
+- Voice crypto · ×1
+- Voice encryption · ×1
+- Voynich manuscript · ×1
+- Vulcan · ×1
+- W-CDMA · ×1
+- WALBURN · ×1
+- WIM · ×1
+- WWII 'Fish' cyphers · ×1
+- Walter Tuchman · ×1
+- Wartime photographs · ×1
+- Weak keys · ×1
+- Wecha · ×1
+- Whirlpool · ×1
+- Whiz Wheel · ×1
+- Wide Mouth Frog · ×1
+- Wikipedia outlines · ×1
+- Wikipedia outlines General reference · ×1
+- Wolna · ×1
+- World War I cryptography · ×1
+- World War II cryptography · ×1
+- World War II cryptography Reservehandverfahren · ×1
+- X System · ×1
+- X.509 · ×1
+- XSL attack · ×1
+- XTEA · ×1
+- XTR · ×1
+- Yachta · ×1
+- Year of origin · ×1
+- Zellweger AG · ×1
+- Zimmermann telegram · ×1
+- Zodiac Killer · ×1
+- Zählwerk Enigma · ×1
+- eSTREAM · ×1
+- Štolba · ×1

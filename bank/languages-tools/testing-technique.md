@@ -74,13 +74,23 @@ id: testing-technique · domain: languages-tools · status: approved
 - non-functional testing (auto)
 - playtest (auto)
 - use case testing (auto)
-- fault injection | error injection | fault injection testing (auto)
+- fault injection | error injection | fault injection testing | Software fault injection (auto)
 - function coverage (auto)
 - Edge coverage (auto)
+- Static testing (auto)
+- API testing (auto)
+- Control flow testing | Control flow (auto)
+- Happy path testing | Happy path (auto)
+- Static program analysis (auto)
+- Benchmark testing | Benchmark (auto)
 
 ## Memory leak
 - symbolic execution | symbolic execution testing (auto)
 - model checking (auto)
+- Destructive testing (auto)
+- Incremental testing | Incremental (auto)
+- Category partition testing | categories (auto)
+- Object-oriented testing | object-oriented (auto)
 
 ## Race condition
 - modified condition/decision coverage | MC/DC (auto)
@@ -91,6 +101,9 @@ id: testing-technique · domain: languages-tools · status: approved
 - documentation testing (auto)
 - contract testing (auto)
 - differential testing | back-to-back testing (auto)
+- Cause–effect graph (auto)
+- Concurrency testing | Concurrent testing (auto)
+- Test Template Framework (auto)
 
 ## Heisenbug
 - lazy systematic unit testing (auto)
@@ -126,11 +139,15 @@ id: testing-technique · domain: languages-tools · status: approved
 - data-flow testing (auto)
 - approval testing (auto)
 - shadow testing (auto)
+- Runtime predictive analysis (auto)
 
 ## Bit Flip
 - X-machine testing | stream X-machine testing | Stream X-Machine
 
 ## Inbox
 - Loop coverage (suggested: race)
-- Dogfooding (suggested: leak)
-- Static testing (suggested: npe)
+- Attack patterns (suggested: race)
+- Static code analysis (suggested: npe)
+- Cleanroom (suggested: race)
+- Spiral testing | Spiral (suggested: leak)
+- V-model (suggested: npe)

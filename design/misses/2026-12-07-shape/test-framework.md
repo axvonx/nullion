@@ -1,0 +1,341 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## test-framework · Name a test framework
+- 1.6k forks · ×1
+- API Sanity Checker · ×1
+- AVA · ×1
+- About · ×1
+- Accessibility Insights · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Active Server Pages · ×1
+- Activity · ×1
+- Alcyone SQL Unit · ×1
+- All Features · ×1
+- Another XSLTUnit · ×1
+- Automated Testing Tools · ×1
+- Awesome Test Automation · ×1
+- Azure DevOps Server · ×1
+- Blog · ×1
+- Boost Test Library · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C Sharp · ×1
+- CATCH-VC6 · ×1
+- CODE_OF_CONDUCT.md · ×1
+- CONTRIBUTING.md · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Code Tester for Oracle · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Contract Testing Tools · ×1
+- Contributing · ×1
+- Contribution · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Custom properties · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- CyberTiggyr Test · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- ETAS § ASCET · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Extreme programming · ×1
+- F Sharp · ×1
+- Financial services · ×1
+- FluentAssertions · ×1
+- Fork 0 · ×1
+- Fork 1.6k · ×1
+- Fork 7 · ×1
+- Francisco Partners · ×1
+- GNU GPL · ×1
+- GNU LGPL · ×1
+- GPL 2.0 · ×1
+- General Resources · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Google Lighthouse · ×1
+- Google Testing Blog · ×1
+- Government · ×1
+- Healthcare · ×1
+- IBM Db2 · ×1
+- IBM RPG · ×1
+- Insights · ×1
+- Integration Testing · ×1
+- Integrations · ×1
+- Issues 50 · ×1
+- I’m a consumer of API and I don’t want to test API manually · ×1
+- Java EE · ×1
+- LBRTW UT · ×1
+- Learning Resources · ×1
+- List of unit testing frameworks · ×1
+- Load Testing Tools · ×1
+- Lombardi's MUnit · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Microsoft Research · ×1
+- Ministry of Testing · ×1
+- Mobile Testing Tools · ×1
+- Mocking & Stubbing · ×1
+- Mutation testing · ×1
+- Name · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- OWASP · ×1
+- OWASP ZAP · ×1
+- ObjexxFTK:UnitTest · ×1
+- Panaya Test Dynamix · ×1
+- Parasoft C/C++test · ×1
+- Partners · ×1
+- Penetration Testing Tools · ×1
+- Performance & Load Testing · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Procedural language · ×1
+- Pull requests 143 · ×1
+- QA Systems Cantata · ×1
+- Quality Gate One Studio · ×1
+- README · ×1
+- README.md · ×1
+- RK Test · ×1
+- React Native Testing Library · ×1
+- Readme · ×1
+- Related Awesome Lists · ×1
+- Reload · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Robot Framework Solidity Testing Toolkit · ×1
+- SQL PL · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security Testing · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Selenium WebDriver · ×1
+- Service virtualization · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Software Testing Fundamentals · ×1
+- Software testing · ×1
+- Star 0 · ×1
+- Star 12 · ×1
+- Star 7.2k · ×1
+- Startups · ×1
+- Status · ×1
+- Steven Feuerstein · ×1
+- Support Customer support · ×1
+- Tags · ×1
+- Terms · ×1
+- Test Anything Protocol · ×1
+- Test Automation University · ×1
+- Test Observability Tools · ×1
+- Test-driven development · ×1
+- Test::Class::Moose · ×1
+- Test::Unit::Lite · ×1
+- Testing JavaScript by Kent C. Dodds · ×1
+- Testing Tools by Language · ×1
+- The Testing Library · ×1
+- This list may not reflect recent changes · ×1
+- Time Partition Testing · ×1
+- Time Partition Testing: · ×1
+- Topaz for Total Test · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Typemock Isolator · ×1
+- Typemock Isolator++ · ×1
+- Unified Functional Testing · ×1
+- View all files · ×1
+- Visual Studio Lab Management · ×1
+- WAPT · ×1
+- WAVE · ×1
+- WHITE · ×1
+- Web Accessibility Testing · ×1
+- Web3 and Blockchain Testing Tools · ×1
+- White box testing · ×1
+- Why GitHub · ×1
+- WiteBox for iPhone · ×1
+- Z3 constraint solver · ×1
+- ZoranPandovski / awesome-testing-tools · ×1
+- android · ×1
+- atinfo · ×1
+- automation-and-testing-as-service.md · ×1
+- awelist/awesome-lists-template · ×1
+- awesome · ×1
+- awesome-list · ×1
+- awesome-lists.json · ×1
+- awesome-test-automation · ×1
+- awesome-testing Public Sponsor · ×1
+- awesome-testing-tools · ×1
+- blog · ×1
+- bodnar-dev · ×1
+- build-automation · ×1
+- c# test automation · ×1
+- c#-test-automation.md · ×1
+- c-sharp · ×1
+- check_readme_links.py · ×1
+- clean up the lists · ×1
+- code coverage · ×1
+- code duplication · ×1
+- code refactoring · ×1
+- code-of-conduct.md · ×1
+- combinator library · ×1
+- command-line interface · ×1
+- consumer driven contract testing · ×1
+- continuous integration · ×1
+- contributing.md · ×1
+- contribution guide · ×1
+- data generators · ×1
+- embedded lists · ×1
+- framework · ×1
+- general purpose test automation tools · ×1
+- general-purpose-test-automation-tools.md · ×1
+- gitignore · ×1
+- go test · ×1
+- http://appium.io/ · ×1
+- http://goconvey.co/ · ×1
+- http://jmeter.apache.org/ · ×1
+- http://json-schema.org/ · ×1
+- http://robolectric.org/ · ×1
+- http://watir.com/ · ×1
+- http://www.robotframework.org/ · ×1
+- http://www.telerik.com/ · ×1
+- https://athena-oss.github.io/ · ×1
+- https://automated-testing.info · ×1
+- https://bugbug.io · ×1
+- https://callstack.github.io/react-native-testing-library/ · ×1
+- https://codecept.io/ · ×1
+- https://dapp.tools/ · ×1
+- https://devexpress.github.io/testcafe/ · ×1
+- https://docs.cucumber.io/ · ×1
+- https://docs.pact.io/ · ×1
+- https://experitest.com/ · ×1
+- https://gatling.io/ · ×1
+- https://github.com/avajs/ava · ×1
+- https://github.com/foundry-rs/foundry · ×1
+- https://github.com/karatelabs/karate · ×1
+- https://github.com/restqa/restqa · ×1
+- https://hardhat.org/ · ×1
+- https://httpd.apache.org/docs/2.4/programs/ab.html · ×1
+- https://jestjs.io/ · ×1
+- https://junit.org/ · ×1
+- https://k6.io · ×1
+- https://karma-runner.github.io · ×1
+- https://locust.io/ · ×1
+- https://mochajs.org/ · ×1
+- https://nmap.org/ · ×1
+- https://phpstan.org · ×1
+- https://phpunit.de/ · ×1
+- https://playwright.dev/ · ×1
+- https://portswigger.net/burp/ · ×1
+- https://psalm.dev · ×1
+- https://puppetry.app/ · ×1
+- https://robotium.com/pages/free-trial · ×1
+- https://site.mockito.org · ×1
+- https://smartbear.com/ · ×1
+- https://smartbear.com/product/ready-api · ×1
+- https://software.microfocus.com/ · ×1
+- https://testing-library.com/ · ×1
+- https://testomat.io · ×1
+- https://testomat.io/ · ×1
+- https://trufflesuite.com/ · ×1
+- https://trufflesuite.com/ganache/ · ×1
+- https://v2.nightwatchjs.org · ×1
+- https://vrest.io · ×1
+- https://www.aircrack-ng.org/ · ×1
+- https://www.blazemeter.com/ · ×1
+- https://www.checkbot.io/ · ×1
+- https://www.cypress.io/ · ×1
+- https://www.datadoghq.com/ · ×1
+- https://www.froglogic.com/ · ×1
+- https://www.instancio.org/ · ×1
+- https://www.kali.org/ · ×1
+- https://www.katalon.com/ · ×1
+- https://www.lambdatest.com/ · ×1
+- https://www.loadtestingtool.com/ · ×1
+- https://www.metasploit.com/ · ×1
+- https://www.microfocus.com/en-us/products/silk-test/overview · ×1
+- https://www.mobile.dev/ · ×1
+- https://www.netsparker.com/ · ×1
+- https://www.openwall.com/john/ · ×1
+- https://www.owasp.org/ · ×1
+- https://www.panaya.com/testing/ · ×1
+- https://www.parrotsec.org/ · ×1
+- https://www.runforesight.com · ×1
+- https://www.seleniumhq.org/download/ · ×1
+- https://www.soapui.org/ · ×1
+- https://www.testim.io/ · ×1
+- https://www.wireshark.org/ · ×1
+- https://zapple.tech · ×1
+- ios · ×1
+- java · ×1
+- java test automation · ×1
+- java-test-automation.md · ×1
+- javascript · ×1
+- javascript test automation · ×1
+- javascript-test-automation.md · ×1
+- kotlin · ×1
+- kotlin test automation · ×1
+- kotlin-test-automation.md · ×1
+- language-oriented programming · ×1
+- like · ×1
+- lnktr.net/awesome · ×1
+- load-testing · ×1
+- media · ×1
+- mobile · ×1
+- mobile-test-automation.md · ×1
+- mock object · ×1
+- object-oriented programming · ×1
+- open source · ×1
+- performance-testing · ×1
+- php · ×1
+- php test automation · ×1
+- php-test-automation.md · ×1
+- practical test automation by examples · ×1
+- programming languages · ×1
+- python · ×1
+- python test automation · ×1
+- python-test-automation.md · ×1
+- readme.md · ×1
+- ruby · ×1
+- ruby test automation · ×1
+- ruby-test-automation.md · ×1
+- software-quality · ×1
+- software-testing · ×1
+- source code · ×1
+- test automation and software testing as services · ×1
+- test automation frameworks · ×1
+- test-automation · ×1
+- testing-tools · ×1
+- testomat.io · ×1
+- unit testing · ×1
+- validators · ×1
+- watch · ×1
+- white paper · ×1
+

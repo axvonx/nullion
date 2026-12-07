@@ -10,6 +10,11 @@ A tech product, device or service that was widely called a commercial failure: i
 - failed software products: standalone software that flopped on the market (Microsoft Bob, Clippy-era Office Assistant standalone products, Lotus Jazz)
 - consumer media formats: formats sold to consumers as products that lost out (Betamax, HD DVD, MiniDisc, Laserdisc, DIVX, Universal Media Disc)
 
+## Main sources
+- Video storage: consumer video tape and disc formats (400 names new to the bank)
+- Home video game consoles: enumerates consoles that were sold and later discontinued (297 names new to the bank)
+- Audio storage: consumer audio media formats, including those that lost out (197 names new to the bank)
+
 ## In
 - Consumer hardware and consoles that failed commercially (Zune, Virtual Boy, Fire Phone, Ouya, Segway, Google Glass), even when another category also lists them (cross-category overlaps are accepted, not excluded).
 - Failed consumer services and platforms with a product identity: Quibi, Google Stadia, Google+, Windows Phone. Stadia is a launched, shut-down service, so it counts, even though players often assume only devices count.

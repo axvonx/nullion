@@ -1,0 +1,446 @@
+# Missed-guess triage: media-player.md (2026-12-06)
+
+## media-player · Name a media player
+
+- 2020–present (×1): not an answer: A date range, not a player.
+- AAC (×1): not an answer: An audio codec, not a player application.
+- AC-3 (×1): not an answer: An audio codec, not a player application.
+- ALAC (×1): not an answer: An audio codec, not a player application.
+- AMF (×1): not an answer: AMD's Advanced Media Framework is an SDK, not a player.
+- APE (×1): not an answer: The Monkey's Audio file format, not a player.
+- APEv2 tag (×1): not an answer: A metadata tag format, not a player.
+- ARRIRAW (×1): not an answer: A camera raw image format, not a player.
+- ASF (×1): not an answer: A container format, not a player.
+- ATI Theater Cards (×1): not an answer: Hardware TV tuner cards, not a player application.
+- AV1 (×1): not an answer: A video codec, not a player.
+- AV2 (×1): not an answer: Not a recognised player; unsure what it refers to.
+- AVC-Intra (×1): not an answer: A video codec, not a player.
+- AVC-Ultra (×1): not an answer: A video codec, not a player.
+- AVI (×1): not an answer: A container format, not a player.
+- Adobe Flash Player (×1): **to the Inbox** as Adobe Flash Player (npe): A real media player application for SWF and FLV content.
+- Adobe Media Player (×1): **to the Inbox** as Adobe Media Player (leak): A real Adobe video player application from the late 2000s, now discontinued.
+- Amarok [ d ] [ 28 ] [ 29 ] (×1): the model's name 'Amarok' is already in the bank: A real KDE audio player; the bracketed markers are citation residue.
+- Amazon Fire TV (×1): not an answer: A hardware streaming device, which is excluded.
+- Amiga media players (×1): not an answer: A generic category, not a named player.
+- Android (×1): not an answer: A mobile operating system, not a player.
+- Android TV (×1): not an answer: A smart TV operating system, not a player.
+- Apache (×1): not an answer: A web server, not a media player.
+- Apple Inc (×1): not an answer: A company, not a player.
+- Apple ProRes (×1): not an answer: A video codec, not a player.
+- Apple TV (×1): not an answer: A hardware streaming device, which the prompt excludes.
+- Apprentice Video (×1): not an answer: Not a recognised media player application.
+- ArcSoft (×1): not an answer: A software company, not a player application.
+- ArcSoft TotalMedia Theatre (×1): **to the Inbox** as ArcSoft TotalMedia Theatre (race): A real Windows media player application from ArcSoft, though few players would recall it.
+- Assembly language (×1): not an answer: A programming language, not a media player.
+- Audio (×1): not an answer: A generic term, not a named player application.
+- Audio equalizer (×1): not an answer: A signal-processing component, not a player application.
+- Audio player (×1): not an answer: A generic category, not a named application.
+- Audio players (×1): not an answer: A generic category in plural, not a named application.
+- BSD (×1): not an answer: An operating system family, not a media player.
+- BSD Unix (×1): not an answer: An operating system, not a media player.
+- BSD-2-Clause (×1): not an answer: A software licence, not a media player.
+- BSD-3-Clause (×1): not an answer: A software licence, not a media player.
+- BZR Player (×1): not an answer: Not a recognised media player application.
+- Baudline (×1): not an answer: A signal-analysis and spectrogram tool, not a media player.
+- BeOS (×1): not an answer: An operating system, not a media player.
+- Beyond TV (×1): not an answer: A DVR and recording application, not primarily a media player.
+- Bitmap (×1): not an answer: An image format concept, not a media player.
+- Blu-ray Disc (×1): not an answer: An optical disc format, not a player application.
+- Boxee Box (×1): not an answer: A hardware media device, which the prompt excludes.
+- C# (×1): not an answer: A programming language, not a media player.
+- C++ (×1): not an answer: A programming language, not a media player.
+- CD (×1): not an answer: An optical disc format, not a player application.
+- CD Player (×1): not an answer: A generic category name, not a specific named application.
+- CD-Text (×1): not an answer: A disc metadata standard, not a player application.
+- CODA Content Delivery Architecture (×1): not an answer: Not a media player; it is a content delivery architecture.
+- CUE (×1): not an answer: A cue sheet file format, not a player application.
+- Category:Audio players (×1): not an answer: A wiki category page, not a named player.
+- Category:Digital media players (×1): not an answer: A wiki category page, not a named player.
+- Category:Video storage players (×1): not an answer: A wiki category page, not a named player.
+- Chalmers University of Technology (×1): not an answer: A university, not a media player.
+- Chrome (×1): not an answer: A web browser, not a media player application.
+- ChromeOS (×1): not an answer: An operating system, not a media player.
+- Chromecast (×1): not an answer: A hardware streaming device, which is out of scope.
+- CineForm (×1): not an answer: An intermediate video codec, not a player.
+- CinemaDNG (×1): not an answer: An image sequence file format, not a player.
+- Cineon (×1): not an answer: A film scanning file format, not a player.
+- Classic Mac OS media players (×1): not an answer: A category description, not a named player.
+- Client/server media players (×1): not an answer: A category description, not a named player.
+- Closed captioning (×1): not an answer: A subtitling concept, not a player.
+- Cocoa (×1): not an answer: A macOS application framework, not a player.
+- Commercial (×1): not an answer: Not a named player; a generic word.
+- Comparison of DVR software packages (×1): not an answer: A comparison article, not a named player.
+- Comparison of USB TV tuner sticks (×1): not an answer: A comparison article about hardware, not a player.
+- Comparison of audio coding formats (×1): not an answer: A comparison article, not a named player.
+- Comparison of audio player software (×1): not an answer: A comparison article, not a named player.
+- Comparison of digital media players (×1): not an answer: A comparison article, not a named player.
+- Comparison of streaming media software (×1): not an answer: A comparison article, not a named player.
+- Comparison of video codecs (×1): not an answer: A comparison article, not a named player.
+- Comparison of video container formats (×1): not an answer: A comparison article, not a named player.
+- Comparison of video player software (×1): not an answer: This is a Wikipedia comparison article, not a player application.
+- Comparisons of media players (×1): not an answer: This is a Wikipedia comparison article, not a player application.
+- Connect Player (×1): not an answer: I am not sure of a specific, named media player by this name.
+- CoreAVC (×1): not an answer: This is a video decoder codec, not a player application.
+- CorePlayer (×1): **to the Inbox** as CorePlayer (leak): CorePlayer is a named media player application from CoreCodec.
+- Cowon (×1): not an answer: This is a company name, not a player application.
+- Creative MediaSource (×1): **to the Inbox** as Creative MediaSource (leak): Creative MediaSource was a named media player and jukebox application from Creative Technology.
+- Creative Technology (×1): not an answer: This is a company name, not a player application.
+- Cross-platform (×1): not an answer: This is an adjective, not a player application.
+- Cue sheet (×1): not an answer: This is a metadata file format, not a player application.
+- CyberLink (×1): not an answer: This is a company name; its player software such as PowerDVD would need naming instead.
+- DAAP (×1): not an answer: This is a network streaming protocol, not a player application.
+- DASH (×1): not an answer: This is an adaptive streaming standard, not a player application.
+- DBox2 (×1): not an answer: This is a set-top hardware receiver, which is out of scope.
+- DLNA (×1): not an answer: This is a networking standard, not a player application.
+- DNxHD (×1): not an answer: This is a video codec, not a player application.
+- DOS (×1): not an answer: This is an operating system, not a player application.
+- DPX (×1): not an answer: This is an image file format, not a player application.
+- DSPlayer (×1): **to the Inbox** as DSPlayer (race): DSPlayer is a named DirectShow-based video player for Windows.
+- DVB (×1): not an answer: This is a broadcast standard, not a player application.
+- DVB Dream (×1): **to the Inbox** as DVB Dream (heisenbug): DVB Dream is a named Windows DVB TV viewing application, which is a video player.
+- DVBViewer (×1): **to the Inbox** as DVBViewer (leak): DVBViewer is a named Windows application for viewing DVB TV, which is a video player.
+- DVD (×1): not an answer: This is a disc format, not a player application.
+- DVD Player (×1): **to the Inbox** as DVD Player (npe): DVD Player is the name of Apple's bundled macOS video player application.
+- DVD-Audio (×1): not an answer: This is an audio disc format, not a player application.
+- Dell MediaDirect (×1): **to the Inbox** as Dell MediaDirect (heisenbug): A bundled media playback application on certain Dell PCs, rarely recalled.
+- Delphi (×1): not an answer: A programming language and IDE, not a media player.
+- Digital media player (×1): not an answer: A generic device category, not a named application.
+- Digital media players (×1): not an answer: A generic device category, not a named application.
+- Dirac (×1): not an answer: A video codec specification, not a player application.
+- Dirac Pro (×1): not an answer: A video codec specification, not a player application.
+- DirectShow (×1): not an answer: A Microsoft multimedia framework API, not a player application.
+- DivX (×1): not an answer: Primarily a codec and company brand; the player is DivX Player.
+- DivX Player (×1): **to the Inbox** as DivX Player (leak): A real video player application from DivX, Inc.
+- Dolby AC-3 (×1): not an answer: An audio codec, not a player application.
+- Dreambox (×1): not an answer: A set-top hardware receiver, which is out of scope.
+- Electronic program guide (×1): not an answer: A TV guide concept, not a named player application.
+- Emby (×1): not an answer: Primarily a media server; unsure whether it counts as a player.
+- Essential Video Coding (×1): not an answer: A video coding standard, not a player application.
+- EyeTV (×1): **to the Inbox** as EyeTV (heisenbug): A Mac application for watching and recording TV video, rarely thought of as a player.
+- FFmpeg (×1): not an answer: A multimedia toolkit and converter; its player is FFplay.
+- FFmpeg FFplay (×1): the model's name 'FFplay' is already in the bank: FFplay is the simple media player bundled with the FFmpeg project.
+- FLAC (×1): not an answer: A lossless audio codec, not a player application.
+- FLV (×1): not an answer: A video container format, not a player application.
+- FTP (×1): not an answer: A network file transfer protocol, not a player.
+- Firefox OS (×1): not an answer: A mobile operating system, not a media player.
+- Flash (×1): not an answer: Adobe's runtime technology; too ambiguous to count as a player application.
+- Flash MP3 Player (×1): not an answer: A generic portable hardware MP3 device, which is out of scope.
+- Framework (×1): not an answer: A generic term, not a named player application.
+- Free and open-source software portal (×1): not an answer: A website, not a media player.
+- Free media players (×1): not an answer: A generic category, not a named player.
+- Free software (×1): not an answer: A licensing philosophy, not a player.
+- Free software audio players (×1): not an answer: A generic category, not a named player.
+- Freeware (×1): not an answer: A software price model, not a player.
+- GPL (×1): not an answer: A software license, not a player.
+- GPL-2.0-only (×1): not an answer: An SPDX license identifier, not a player.
+- GPLv2 (×1): not an answer: A software license, not a player.
+- GStreamer (×1): not an answer: A multimedia framework that underlies players, not a player application itself.
+- Gabest (×1): not an answer: A developer handle associated with Media Player Classic, not a player itself.
+- Gapless (×1): not an answer: A playback feature, not a player.
+- GeeXboX (×1): not an answer: A media center Linux distribution, not a standalone player application.
+- GoodReader (×1): not an answer: A document reader app, not a media player.
+- Google TV 2010–2014 (×1): not an answer: A streaming platform and hardware, which are excluded.
+- HDCD (×1): not an answer: An audio encoding format, not a player.
+- HDHomeRun (×1): not an answer: A hardware TV tuner, which is excluded.
+- HDR video playback (×1): not an answer: A feature description, not a player.
+- HDS (×1): not an answer: An adaptive streaming protocol, not a player.
+- HEVC (×1): not an answer: A video codec, not a player.
+- HLS (×1): not an answer: An adaptive streaming protocol, not a player.
+- HP MediaSmart Connect (×1): not an answer: A media server and streaming product, not a standalone player.
+- HTML5 (×1): not an answer: A web standard, not a player.
+- HTTP (×1): not an answer: A network protocol, not a player.
+- HTTPS (×1): not an answer: A network protocol, not a player.
+- Haiku (×1): not an answer: An operating system, not a player.
+- HarmonyOS (×1): not an answer: An operating system, not a player.
+- Hauppauge Computer Works WinTV PVR Cards (×1): not an answer: These are TV tuner capture cards, which are hardware rather than a player application.
+- Hauppauge MediaMVP (×1): not an answer: This is a hardware set-top media player, which is out of scope.
+- Helix (×1): the model's name 'Helix Player' is already in the bank: Helix Player is RealNetworks' open-source media player built on the Helix DNA framework.
+- Help:Converting video (×1): not an answer: This is a wiki help page title, not a player.
+- Home cinema (×1): not an answer: This is a general category of home entertainment setup, not a named player.
+- Hybrid Broadcast Broadband TV (×1): not an answer: This is a television standard (HbbTV), not a player application.
+- ID3v (×1): not an answer: This is a metadata tag format for audio files, not a player.
+- IPTVX (×1): not an answer: I am unsure this is a real named media player.
+- IRiver H10 series (×1): not an answer: These are portable hardware players, which are out of scope.
+- InterActual Player (×1): **to the Inbox** as InterActual Player (heisenbug): InterActual Player was an early 2000s Windows software player for on-demand video content.
+- Internet radio software (×1): not an answer: This is a generic category, not a named player.
+- JPEG (×1): not an answer: This is an image compression format, not a player.
+- JSTOR (×1): not an answer: This is an academic journal database, not a player.
+- Java (×1): not an answer: This is a programming language and platform, not a media player.
+- JavaScript (×1): not an answer: This is a programming language, not a media player.
+- Jellyfin (×1): **to the Inbox** as Jellyfin Media Player (npe): Jellyfin Media Player is the official desktop client for the Jellyfin media system.
+- Jukebox-style media players (×1): not an answer: This is a generic category, not a named player.
+- K-Multimedia Player (×1): the model's name 'KMPlayer' is already in the bank: K-Multimedia Player is the official name of KMPlayer, a Windows video and audio player.
+- Kaleidescape (×1): not an answer: This is a home theater hardware and streaming system, which is out of scope.
+- Learn how and when to remove these messages (×1): not an answer: This is wiki maintenance boilerplate, not a player.
+- Learn how and when to remove this message (×1): not an answer: This is wiki maintenance boilerplate, not a player.
+- LibreELEC (×1): not an answer: This is a Linux distribution for media centers, not a player application.
+- Linux (×1): not an answer: This is an operating system kernel, not a media player.
+- Linux DVD players (×1): not an answer: This is a generic category, not a named player.
+- Linux media players (×1): not an answer: This is a generic category, not a named player.
+- Linux portal (×1): not an answer: A Linux information website, not a media player.
+- LinuxMCE (×1): not an answer: A home automation distribution, not a dedicated audio or video player.
+- List of Zune applications (×1): not an answer: A Wikipedia list page, not a player application.
+- List of codecs (×1): not an answer: A Wikipedia list page, not a player application.
+- List of open-source codecs (×1): not an answer: A Wikipedia list page, not a player application.
+- List of podcast clients (×1): not an answer: A Wikipedia list page, not a player application.
+- List of software based on Kodi and XBMC (×1): not an answer: A Wikipedia list page, not a player application.
+- Lists (×1): not an answer: Generic term, not a player application.
+- Lossless compression (×1): not an answer: A compression concept, not a player application.
+- Lossy compression (×1): not an answer: A compression concept, not a player application.
+- M3U (×1): not an answer: A playlist file format, not a player application.
+- MIDI (×1): not an answer: A music protocol standard, not a player application.
+- MIT (×1): not an answer: A university and license name, not a player application.
+- MMS (×1): not an answer: A streaming protocol, not a player application.
+- MOV (×1): not an answer: A container file format, not a player application.
+- MP3 (×1): not an answer: An audio file format, not a player application.
+- MP4 (×1): not an answer: A container file format, not a player application.
+- MPEG-1 (×1): not an answer: A video and audio compression standard, not a player application.
+- MPEG-2 (×1): not an answer: A video and audio compression standard, not a player application.
+- MPEG-21 (×1): not an answer: A multimedia framework standard, not a player application.
+- MPEG-4 Part 10 (×1): not an answer: A video coding standard, not a player application.
+- MPEG-4 Part 17 (×1): not an answer: A timed text standard, not a player application.
+- MPEG-4 Part 2 (×1): not an answer: A video coding standard, not a player application.
+- MPEG-4 SStP (×1): not an answer: A part of the MPEG-4 standard, not a player application.
+- MPXPLAY (×1): **to the Inbox** as Mpxplay (leak): A real freeware audio player for Windows, though fairly obscure.
+- MPlayer / mpv (×1): the model's name 'mpv' is already in the bank: mpv is a real, named open-source video player and a fork of MPlayer.
+- Mac Blu-ray Player (×1): **to the Inbox** as Mac Blu-ray Player (leak): A real commercial Blu-ray playback app for macOS from Macgo.
+- Mac Mini (×1): not an answer: A hardware computer, not a media player application.
+- MacOS media players (×1): not an answer: A generic category, not a named player.
+- Macgo (×1): not an answer: Names a software company, not a specific player.
+- Macintosh media players (×1): not an answer: A generic category, not a named player.
+- Matroska (×1): not an answer: A media container format, not a player application.
+- Media Go (×1): **to the Inbox** as Media Go (leak): Sony's Media Go was a desktop app for managing and playing media on PSP and Walkman devices.
+- Media Jukebox (×1): not an answer: Not confidently identified as a specific named player.
+- Media center applications (×1): not an answer: A generic category, not a named player.
+- Media player software (×1): not an answer: A generic category, not a named player.
+- Media resource locator (×1): not an answer: A URL-style addressing concept, not a player application.
+- Media server (×1): not an answer: A generic category of server software, not a player.
+- MediaMonkey Gold (×1): the model's name 'MediaMonkey' is already in the bank: MediaMonkey is a real Windows audio player and library manager; Gold is an edition.
+- MediaMonkey Lifetime (×1): the model's name 'MediaMonkey' is already in the bank: MediaMonkey is a real Windows audio player and library manager; Lifetime is a license type.
+- MediaMonkey Standard (×1): the model's name 'MediaMonkey' is already in the bank: MediaMonkey is a real Windows audio player and library manager; Standard is an edition.
+- MediaPortal (×1): **to the Inbox** as MediaPortal (leak): MediaPortal is a real open-source Windows media center front end that plays audio and video.
+- Mediaroom (×1): not an answer: Microsoft's IPTV service platform, which falls under the excluded streaming category.
+- MicroDVD (×1): not an answer: Primarily a subtitle editor and format, not a media player.
+- Microsoft (×1): not an answer: A company, not a player application.
+- Microsoft Movies & TV (×1): **to the Inbox** as Movies & TV (npe): A built-in Windows app for playing local and purchased video.
+- Microsoft Photos (×1): not an answer: Primarily an image viewer, not a dedicated audio or video player.
+- Miles Sound System (×1): not an answer: Audio middleware for game developers, not a player application.
+- Mixxx (×1): **to the Inbox** as Mixxx (race): Mixxx is a real open-source DJ application that plays and mixes audio.
+- Mobile (×1): not an answer: A generic term, not a named player.
+- Mod4Win (×1): not an answer: Not a recognizable media player I can confirm; unsure, so rejected.
+- Monsoon HAVA (×1): not an answer: Not a recognizable media player I can confirm; unsure, so rejected.
+- Mpxplay (×1): already added to the Inbox earlier in this run: A real audio player for DOS and Windows, known mainly in retro and multimedia circles.
+- Musepack (×1): not an answer: An audio codec and file format, not a player application.
+- Music (×1): not an answer: A generic word, not a named player.
+- Music Player Daemon (×1): **to the Inbox** as Music Player Daemon (leak): A real music player server (MPD) for Linux and other Unix-like systems, with many clients.
+- Music visualization (×1): not an answer: A visual effect or technique, not a player application.
+- Musicolet (×1): **to the Inbox** as Musicolet (race): A real Android music player app, though not widely known.
+- Mythbuntu (×1): not an answer: An Ubuntu-based distribution for MythTV, not a player application.
+- NSF (×1): not an answer: Nintendo Sound Format, a file format rather than a player.
+- NUT (×1): not an answer: A container format, not a player.
+- Name (×1): not an answer: Not a player; the word is not a named instance.
+- Napster (×1): not an answer: A music file-sharing and streaming service, which is out of scope.
+- Netgear Digital Entertainer (×1): not an answer: A hardware media streamer, which is out of scope.
+- New Media for a New Millennium (×1): not an answer: Not a recognized player; it is a phrase.
+- NextPVR (×1): not an answer: Primarily a personal video recorder server, and I am unsure it counts as a player.
+- Noise (×1): not an answer: A generic word, not a named player.
+- Nullsoft (×1): not an answer: A software company that made Winamp, not a player itself.
+- OGM (×1): not an answer: An Ogg Media container format, not a player.
+- OS/2 (×1): not an answer: An operating system, not a player.
+- Object Pascal (×1): not an answer: A programming language, not a player.
+- Objective-C (×1): not an answer: A programming language, not a player.
+- Ogg (×1): not an answer: A container format and project, not a player.
+- Ogle (×1): **to the Inbox** as Ogle (heisenbug): The Open-Source DVD Player (OGLE), a real but obscure DVD player application.
+- Open Source Media Framework (×1): not an answer: A framework for building players, not a player application.
+- Open Source Toolset (×1): not an answer: A generic phrase for a collection of tools, not a named player application.
+- Open source codecs and containers (×1): not an answer: A category of media formats and libraries, not a player application.
+- OpenELEC (×1): not an answer: A Linux distribution for media centers, not a player application itself.
+- OpenEXR (×1): not an answer: An image file format, not a player.
+- Opus (×1): not an answer: An audio codec, not a player application.
+- Orb (×1): not an answer: Primarily a streaming and downloading tool, and I am unsure it qualifies as a player.
+- Other Unix (×1): not an answer: A generic category of operating systems, not a player.
+- PNG (×1): not an answer: An image file format, not a player.
+- PSF (×1): not an answer: The PlayStation Sound Format, a file format rather than a player.
+- PSI (×1): not an answer: A Jabber/XMPP chat client, not a media player.
+- PSIP (×1): not an answer: A broadcast metadata standard for digital TV, not a player.
+- Peel (×1): not an answer: A smart TV remote and control service, not a media player.
+- Personal video recorders (×1): not an answer: A category of hardware devices, not a named application.
+- Phonon (×1): not an answer: KDE's multimedia framework, a library rather than a player application.
+- Photos (×1): not an answer: Primarily an image viewer and manager, not an audio or video player.
+- Pitch shift (×1): not an answer: An audio effect, not a player.
+- Pitch shifting (×1): not an answer: An audio effect, not a player.
+- Plasma Bigscreen (×1): not an answer: A TV-oriented interface for the KDE Plasma desktop, not a standalone player.
+- Plex (×1): not an answer: Primarily a media server and streaming service, which the rules exclude.
+- Plex Media Player (×1): **to the Inbox** as Plex Media Player (race): An official desktop client for playing Plex media, which was a real named player application.
+- Podcast (×1): not an answer: A type of audio content, not a player application.
+- Podcasting (×1): not an answer: A practice of distributing audio content, not a player.
+- PowerDVD Pro (×1): the model's name 'PowerDVD' is already in the bank: CyberLink PowerDVD is a real, named audio and video player application.
+- PowerDVD Standard (×1): the model's name 'PowerDVD' is already in the bank: CyberLink PowerDVD is a real, named audio and video player application.
+- PowerDVD Ultra (×1): the model's name 'PowerDVD' is already in the bank: CyberLink PowerDVD is a real, named audio and video player application.
+- Proprietary (×1): not an answer: A licensing adjective, not a player.
+- Python (×1): not an answer: A programming language, not a media player.
+- Qt (×1): not an answer: A application framework, not a player.
+- Queen Mary (×1): not an answer: A ship and university, not a player.
+- QuickTime X (×1): the model's name 'QuickTime Player' is already in the bank: Apple's bundled macOS media player, which is the QuickTime X-era version of QuickTime Player.
+- Quiet PC (×1): not an answer: A low-noise computer build concept, not a player.
+- RDT (×1): not an answer: The RealNetworks Data Transport protocol, not a player.
+- RTMP (×1): not an answer: A streaming protocol, not a player application.
+- RTP (×1): not an answer: A transport protocol, not a player application.
+- RTSP (×1): not an answer: A streaming control protocol, not a player application.
+- Rdio (×1): not an answer: A streaming music service, which is excluded.
+- RealAudio (×1): not an answer: An audio format, not a player application.
+- RealNetworks (×1): not an answer: A company, not a player.
+- RealText (×1): not an answer: A text markup format, not a player.
+- RealVideo (×1): not an answer: A video codec or format, not a player.
+- Redbook (×1): not an answer: The CD-DA audio standard, not a player.
+- Redcode RAW (×1): not an answer: A raw camera video format, not a player.
+- Related articles (×1): not an answer: A generic web phrase, not a player.
+- Related hardware (×1): not an answer: A generic phrase, not a player.
+- ReplayGain (×1): not an answer: A loudness normalisation standard, not a player.
+- ReplayTV (×1): not an answer: A DVR hardware product, which is excluded.
+- Rhapsody (×1): not an answer: Primarily a streaming music service, which is excluded.
+- RioPort (×1): not an answer: A device-management suite for Rio hardware, unclear as a player.
+- Roku (×1): not an answer: Streaming hardware, which is excluded.
+- SAMI (×1): not an answer: A subtitle markup format, not a player.
+- SDK (×1): not an answer: A software development kit, not a media player.
+- SFTP (×1): not an answer: A file transfer protocol, not a media player.
+- SHN (×1): not an answer: The Shorten lossless audio format, not a player.
+- SMIL (×1): not an answer: An XML markup language for multimedia presentations, not a player.
+- SPC (×1): not an answer: A Super Nintendo sound file format, not a player.
+- SVCD (×1): not an answer: A video disc format, not a player.
+- SVG (×1): not an answer: An XML vector image format, not a player.
+- SView (×1): **to the Inbox** as sView (heisenbug): An open-source OpenGL-based media player for video and images, including stereoscopic 3D.
+- SageTV (×1): not an answer: A home media center and DVR system, too uncertain to count as a media player.
+- Sayonara Player (×1): **to the Inbox** as Sayonara Player (race): A real, open-source Linux audio music player.
+- Serviio (×1): not an answer: A DLNA media server, not a player.
+- Set-top boxes (×1): not an answer: Hardware devices, which are excluded.
+- Set-top boxes / digital media players (×1): not an answer: Hardware devices, which are excluded.
+- Slingbox (×1): not an answer: A hardware placeshifting device, which is excluded.
+- Smart TV (×1): not an answer: A hardware device, which is excluded.
+- Smooth (×1): not an answer: Not a named media player.
+- Software (×1): not an answer: A generic category, not a named player.
+- Software Blu-ray players (×1): not an answer: A generic category, not a named player.
+- Software DVD players (×1): not an answer: A generic category, not a named player.
+- Software license (×1): not an answer: A legal term, not a player.
+- Solaris (×1): not an answer: An operating system, not a media player.
+- Solaris media players (×1): not an answer: A generic category, not a named player.
+- Sonic Visualiser (×1): not an answer: An audio analysis and annotation tool rather than a media player.
+- Spinner (×1): not an answer: Not a named media player.
+- Spotify (×1): not an answer: A streaming service, which is excluded.
+- Spotify [ 30 ] (×1): not an answer: Spotify is a streaming service, which the prompt excludes, and the bracketed suffix is not a valid name.
+- Spotify [ 31 ] (×1): not an answer: Spotify is a streaming service, which the prompt excludes, and the bracketed suffix is not a valid name.
+- Streaming television (×1): not an answer: This is a generic category of service, not a named media player.
+- Style Jukebox (×1): not an answer: I cannot identify a named audio or video player by this name.
+- SubRip (×1): not an answer: SubRip is a subtitle editor and format, not a media player.
+- SubStation Alpha (×1): not an answer: SubStation Alpha is a subtitle format, not a media player.
+- Subscription (×1): not an answer: This is a business model, not a media player.
+- Subtitles (×1): not an answer: Subtitles are a text overlay, not a media player.
+- Super Audio CD (×1): not an answer: Super Audio CD is an audio disc format, not a player application.
+- Swfdec (×1): not an answer: Swfdec is a Flash (SWF) decoding library rather than an audio or video player application.
+- TIFF (×1): not an answer: TIFF is an image file format, not a media player.
+- TTML (×1): not an answer: TTML is a timed-text subtitle format, not a media player.
+- TV Guide Plus (×1): not an answer: This is a TV listings service, not a media player.
+- TVCatchup (×1): not an answer: TVCatchup is a streaming television service, which the prompt excludes.
+- TVersity Media Server (×1): not an answer: TVersity is a media server for streaming to other devices, not a player application.
+- Tag mass (×1): not an answer: This is not a recognized media player.
+- Text (×1): not an answer: This is a generic word, not a media player.
+- Text file (×1): not an answer: A text file is a document format, not a media player.
+- The GNOME Project (×1): not an answer: GNOME is a desktop environment project, not a media player.
+- Theora (×1): not an answer: Theora is a video codec, not a player application.
+- This list may not reflect recent changes (×1): not an answer: This is a sentence, not a media player.
+- TiVo (×1): not an answer: TiVo is a hardware DVR product, which the prompt excludes.
+- Time stretch (×1): not an answer: Time stretch is an audio processing technique, not a player.
+- Time stretching (×1): not an answer: Time stretching is an audio processing technique, not a player.
+- Tizen (×1): not an answer: Tizen is an operating system, not a media player.
+- TotalMedia Theatre (×1): **to the Inbox** as TotalMedia Theatre (leak): A named Windows media player from ArcSoft that plays audio and video files.
+- Tvheadend (×1): not an answer: It is a TV streaming and recording server backend, not a player application.
+- UPNP (×1): not an answer: UPnP is a network protocol, not a player.
+- UWP (×1): not an answer: Universal Windows Platform is an application platform, not a player.
+- Ubuntu TV (×1): not an answer: It was a TV interface project, and I am unsure it counts as a named player application.
+- Unibox (×1): not an answer: I cannot identify a specific media player by this name, so I am unsure.
+- Universal Media Server (×1): not an answer: It is a DLNA media server, not a playback application.
+- Universal Subtitle Format (×1): not an answer: It is a subtitle file format, not a player.
+- Unix (×1): not an answer: Unix is an operating system family.
+- Unix-like (×1): not an answer: Unix-like is a category of operating systems, not a player.
+- VBox Home TV Gateway (×1): not an answer: It is a hardware gateway device, which the prompt excludes.
+- VLC Player (×1): the model's name 'VLC media player' is already in the bank: VLC media player is a widely known cross-platform audio and video player.
+- VP8 (×1): not an answer: VP8 is a video codec, not a player.
+- VP9 (×1): not an answer: VP9 is a video codec, not a player.
+- VQF (×1): not an answer: VQF is an audio compression format, not a player.
+- Versatile Video Coding (×1): not an answer: It is a video coding standard, not a player.
+- Video (×1): not an answer: This is a generic term, not a named player.
+- Video CD (×1): not an answer: Video CD is a disc format, not a player.
+- Video Disk Recorder (×1): **to the Inbox** as VDR (leak): VDR is a Linux video recorder and playback application for DVB television.
+- Video player (×1): not an answer: This is a generic category, not a named player.
+- Video players (×1): not an answer: This is a generic category, not a named player.
+- Video.js (×1): **to the Inbox** as Video.js (npe): Video.js is a widely used open-source HTML5 video player.
+- VideoLAN (×1): not an answer: VideoLAN is the organization behind VLC, not a player itself.
+- Videostream (×1): not an answer: This is a generic term, not a named player.
+- Visual Basic .NET (×1): not an answer: It is a programming language, not a player.
+- Visualizer (×1): not an answer: A visualization plugin or feature, not a media player application.
+- Vizio OS (×1): not an answer: A smart-TV operating system, not a media player application.
+- VobSub (×1): not an answer: A DVD subtitle format and tool, not a media player.
+- Voddler (×1): not an answer: A streaming service, which is out of scope.
+- Vorbis (×1): not an answer: An audio codec, not a player application.
+- Vorbis comment (×1): not an answer: A metadata format used in Ogg Vorbis files, not a player.
+- WAV (×1): not an answer: An audio file format, not a player application.
+- WMA (×1): not an answer: Windows Media Audio, a codec and file format, not a player.
+- WMV (×1): not an answer: Windows Media Video, a video format, not a player.
+- WP (×1): not an answer: Ambiguous abbreviation (for example WordPerfect or Windows Phone) and not a media player.
+- WV (×1): not an answer: The WavPack file extension and format, not a player.
+- Wasabi (×1): not an answer: Winamp's internal GUI and skinning framework, not a player application.
+- Wax (×1): not an answer: Unsure of a media player by this name.
+- WebM (×1): not an answer: A container format, not a player application.
+- WebVTT (×1): not an answer: A subtitle format, not a player application.
+- WildMIDI (×1): **to the Inbox** as WildMIDI (race): A real software wavetable MIDI player with a command-line player application.
+- WinDVD (×1): **to the Inbox** as WinDVD (npe): A real DVD video player application from InterVideo and Corel.
+- WinDVD Pro (×1): **to the Inbox** as WinDVD Pro (leak): The Pro edition of the real WinDVD DVD player.
+- Winamp Lite (×1): **to the Inbox** as Winamp Lite (leak): A real lightweight edition of the Winamp audio player.
+- Winamp Pro (×1): **to the Inbox** as Winamp Pro (leak): A real paid edition of the Winamp audio player.
+- Windows (×1): not an answer: An operating system, not a media player application.
+- Windows Media Center Extender (×1): not an answer: A hardware-style client device feature, which is out of scope.
+- Windows Media Player Legacy (×1): **to the Inbox** as Windows Media Player Legacy (leak): The legacy Windows Media Player app that ships with Windows.
+- Windows Phone (×1): not an answer: A mobile operating system, not a media player application.
+- Windows media players (×1): not an answer: A generic plural category rather than a single named player instance.
+- Wine (×1): not an answer: Wine is a Windows compatibility layer, not a media player.
+- XAVC (×1): not an answer: XAVC is a video codec and file format, not a player.
+- XMLTV (×1): not an answer: XMLTV is an XML format and toolset for TV listings, not a player.
+- XSUB (×1): not an answer: XSUB is a DivX subtitle format, not a player.
+- XULRunner (×1): not an answer: XULRunner is a Mozilla application runtime, not a media player.
+- ZETA (×1): not an answer: ZETA is a BeOS-derived operating system, not a media player.
+- Zona (×1): not an answer: Zona is primarily a streaming/torrent service, which is excluded, and I am unsure of it as a standalone player.
+- active (×1): not an answer: This is a generic word, not a named media player.
+- assembly (×1): not an answer: Assembly is a programming language or code concept, not a media player.
+- audio CD (×1): not an answer: An audio CD is a storage medium, not a player application.
+- books (×1): not an answer: This is a generic word, not a named media player.
+- citations (×1): not an answer: This is a generic word, not a named media player.
+- doubleTwist (×1): **to the Inbox** as doubleTwist (leak): doubleTwist was a real desktop and mobile media player and sync app for audio and video.
+- home theater PC (×1): not an answer: A home theater PC is a hardware configuration, not a named player application.
+- iOS (×1): not an answer: iOS is a mobile operating system, not a media player.
+- iOS [ a ] (×1): not an answer: This is a wiki footnote artifact, not a media player.
+- inactive (×1): not an answer: This is a generic word, not a named media player.
+- jetVideo (×1): not an answer: I am unsure there is a well-documented standalone media player by this name.
+- m3u/m3u8 (×1): not an answer: M3U and M3U8 are playlist file formats, not players.
+- macOS (×1): not an answer: macOS is an operating system, not a media player.
+- metadata (×1): not an answer: Metadata is a data concept, not a media player.
+- neutral (×1): not an answer: This is a generic word, not a named media player.
+- news (×1): not an answer: This is a generic word, not a named media player.
+- newspapers (×1): not an answer: This is a generic word, not a named media player.
+- playlist (×1): not an answer: A playlist is a list of media, not a player application.
+- pls (×1): not an answer: PLS is a playlist file format, not a player application.
+- proprietary (×1): not an answer: A generic adjective, not a named player.
+- protocols (×1): not an answer: A generic term for communication rules, not a player.
+- relate (×1): not an answer: An ordinary verb, not a named player.
+- reliable (×1): not an answer: An ordinary adjective, not a named player.
+- removed (×1): not an answer: An ordinary word, not a named player.
+- sView (×1): already added to the Inbox earlier in this run: sView is a free, OpenGL-based video player for desktop platforms, though it is fairly obscure.
+- scholar (×1): not an answer: An ordinary word, not a named player.
+- smil/smi (×1): not an answer: SMIL is a markup language and SMI is a subtitle format, neither a player application.
+- synthesis (×1): not an answer: A generic term, not a named player.
+- tvOS (×1): not an answer: tvOS is an operating system, not a media player.
+- verifiable (×1): not an answer: An ordinary adjective, not a named player.
+- verifying (×1): not an answer: An ordinary verb form, not a named player.
+- video (×1): not an answer: A generic word for moving images, not a named player.
+- webOS (×1): not an answer: webOS is an operating system, not a media player.
+- xine-lib (×1): not an answer: It is a multimedia playback library that powers the xine player, not a player application itself.
+- zlib (×1): not an answer: zlib is a compression library, not a media player.

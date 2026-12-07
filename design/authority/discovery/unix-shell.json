@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_command-line_interpreters",
+   "why": "Wikipedia list of command-line interpreters, with a section for Unix-like shells (Bourne, C shell and other families, including historic and niche ones)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_command_shells",
+   "why": "Comparison tables with one row per shell: sh, bash, ksh, csh, tcsh, zsh, ash, dash, fish, rc, es, scsh, nushell, etc."
+  },
+  {
+   "url": "https://github.com/oils-for-unix/oils/wiki/Alternative-Shells",
+   "why": "A large, maintained list of non-POSIX/alternative Unix shells (fish, Elvish, NGS, nushell, Oils, xonsh, etc.) with links"
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Command-line_shell",
+   "why": "Arch Wiki list of shells, split into POSIX-compliant and alternative, with package names"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Unix_shell",
+   "why": "Overview of Unix shell history, listing the Bourne-family and C-shell-family shells and other shells such as rc and es"
+  },
+  {
+   "url": "https://gist.github.com/zygm0nt/2067d6fd3b87c72538a0e4e052285a8f",
+   "why": "Gist snapshot of the big alternative-shells list, a backup copy of the Oils wiki list"
+  }
+ ]
+}

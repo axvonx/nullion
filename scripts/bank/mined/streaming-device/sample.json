@@ -1,0 +1,130 @@
+[
+ {
+  "name": "Channel Master DVR+",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Slingbox",
+  "aliases": [
+   "Sling Media Slingbox",
+   "Slingbox Solo",
+   "LocationFree",
+   "Slingcatcher"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Boxee Box",
+  "aliases": [
+   "Boxee"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Xiaomi Mi TV Stick",
+  "aliases": [
+   "Mi TV Stick"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Chromecast Ultra",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Streamium",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Hwacom AmazeTV",
+  "aliases": [
+   "AmazeTV"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Iomega ScreenPlay",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Nexus Player",
+  "aliases": [
+   "Google Nexus Player",
+   "ASUS Nexus Player"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Kaleidescape",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "ReplayTV",
+  "aliases": [],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Asus O!Play",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Philips Streamium",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Sezmi",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Phicomm N1",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "H96 Max",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "X96 Max",
+  "aliases": [
+   "X96 Air"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Netgear NeoTV",
+  "aliases": [
+   "NeoTV"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Amazon Fire TV Recast",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "TiVo",
+  "aliases": [
+   "Tivo DVR",
+   "TiVo Roamio",
+   "TiVo Bolt",
+   "TiVo Premiere",
+   "TiVo Mini",
+   "TiVo Roamio Plus",
+   "Roamio Plus",
+   "TiVo Roamio Pro",
+   "Roamio Pro"
+  ],
+  "tier": "Null pointer exception"
+ }
+]

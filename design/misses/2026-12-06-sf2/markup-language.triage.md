@@ -1,0 +1,593 @@
+# Missed-guess triage: markup-language.md (2026-12-06)
+
+## markup-language · Name a markup language
+
+- **bold** (×1): not an answer: Markdown emphasis syntax, not a named language.
+- **italic** (×1): not an answer: Markdown emphasis syntax, not a named language.
+- *bold* (×1): not an answer: Emphasis syntax, not a named language.
+- *italic* (×1): not an answer: Emphasis syntax, not a named language.
+- ++code++ (×1): not an answer: Inline formatting syntax, not a named language.
+- ++underline++ (×1): not an answer: Inline formatting syntax, not a named language.
+- +code+ (×1): not an answer: Formatting syntax, not a named language.
+- +stricken+ (×1): not an answer: Formatting syntax, not a named language.
+- +underline+ (×1): not an answer: Formatting syntax, not a named language.
+- --stricken-- (×1): not an answer: Formatting syntax, not a named language.
+- -stricken- (×1): not an answer: Formatting syntax, not a named language.
+- //italic// (×1): not an answer: Formatting syntax, not a named language.
+- /italic/ (×1): not an answer: Formatting syntax, not a named language.
+- 3D computer graphics (×1): not an answer: A field of computing, not a language.
+- =code= (×1): not an answer: Formatting syntax, not a named language.
+- @@code@@ (×1): not an answer: Formatting syntax, not a named language.
+- @code@ (×1): not an answer: Formatting syntax, not a named language.
+- ABBYY FineReader (×1): not an answer: OCR software, not a markup language.
+- ABC notation (×1): not an answer: Text-based music notation, not generally classed as a markup language.
+- AFP (×1): not an answer: Binary print-stream page description format, not a plain-text markup language.
+- AOLpress (×1): not an answer: A WYSIWYG HTML editor, not a language.
+- ASP (×1): not an answer: A server-side scripting technology, not a markup language.
+- AbiWord (×1): not an answer: A word processor, not a markup language.
+- Academic documents (×1): not an answer: A document category, not a language.
+- Academic journal publishing reform (×1): not an answer: A publishing topic, not a language.
+- Ace (×1): not an answer: Ace is a code editor component, not a markup language.
+- Adobe Acrobat (×1): not an answer: Adobe Acrobat is a PDF application, not a markup language.
+- Adobe Contribute (×1): not an answer: Adobe Contribute is a WYSIWYG web-authoring tool, not a markup language.
+- Adobe Digital Editions (×1): not an answer: Adobe Digital Editions is an e-book reader application, not a markup language.
+- Adobe Dreamweaver (×1): not an answer: Adobe Dreamweaver is a web editor, not a markup language.
+- Adobe GoLive (×1): not an answer: Adobe GoLive is a discontinued web editor, not a markup language.
+- Adobe InDesign (×1): not an answer: Adobe InDesign is a page-layout application, not a markup language.
+- Adobe Muse (×1): not an answer: Adobe Muse is a discontinued website design tool, not a markup language.
+- Adobe PageMill (×1): not an answer: Adobe PageMill is a web editor, not a markup language.
+- Adobe RoboHelp (×1): not an answer: Adobe RoboHelp is a help-authoring tool, not a markup language.
+- Adobe Systems (×1): not an answer: Adobe Systems is a software company, not a markup language.
+- Aldiko (×1): not an answer: Aldiko is an e-book reader app, not a markup language.
+- Amaya (×1): not an answer: Amaya is W3C's browser and editor, not a markup language.
+- Amazon Kindle (×1): not an answer: Amazon Kindle is an e-reader device and platform, not a markup language.
+- Amazon Kindle Store (×1): not an answer: The Kindle Store is an e-book retailer, not a markup language.
+- Amiga (×1): not an answer: Amiga is a computer platform, not a markup language.
+- AmigaGuide (×1): **to the Inbox** as AmigaGuide (heisenbug): AmigaGuide is a hypertext format using @-prefixed commands and @{...} link syntax, documented in Amiga developer references.
+- Amigaguide (×1): already added to the Inbox earlier in this run: Same as AmigaGuide: the Amiga hypertext markup format with documented @-command syntax.
+- Aozora Bunko (×1): **to the Inbox** as Aozora Bunko (heisenbug): Aozora Bunko publishes a documented annotation notation that marks up formatting in plain text with bracketed tags.
+- Apple Books (×1): not an answer: Apple Books is an e-book app and store, not a markup language.
+- Apple Books Store (×1): not an answer: Apple Books Store is an e-book retailer, not a markup language.
+- Aptana (×1): not an answer: Aptana is an IDE for web development, not a markup language.
+- Aquafadas (×1): not an answer: Aquafadas is a digital publishing software company, not a markup language.
+- Arena (×1): not an answer: Arena is a W3C test browser, not a markup language.
+- Atlantis Word Processor (×1): not an answer: Atlantis Word Processor is a word-processing program, not a markup language.
+- Attributes (×1): not an answer: Attributes are a markup concept, not a named markup language.
+- Australia (×1): not an answer: A country, not a markup language.
+- BBCode Import (×1): not an answer: A feature label; the language itself is BBCode, which this guess does not name.
+- BBEdit (×1): not an answer: A text editor, not a markup language.
+- Baen Free Library (×1): not an answer: An ebook library, not a markup language.
+- Barnes & Noble (×1): not an answer: A bookseller, not a markup language.
+- Barnes & Noble Nook (×1): not an answer: An e-reader device, not a markup language.
+- Blio (×1): not an answer: E-reader software, not a markup language.
+- Block syntax (×1): not an answer: A generic concept, not a named markup language.
+- BlueGriffon (×1): not an answer: A WYSIWYG HTML editor, not a markup language.
+- Bluefire Reader (×1): not an answer: An ebook reader app, not a markup language.
+- BookWalker (×1): not an answer: An ebook store, not a markup language.
+- Bookeen (×1): not an answer: An e-reader hardware maker, not a markup language.
+- Books (×1): not an answer: Too generic; not a markup language.
+- Booktrack (×1): not an answer: An audio-sync ebook platform, not a markup language.
+- Booktype (×1): not an answer: An ebook publishing platform, not a markup language.
+- Brackets (×1): not an answer: A code editor, not a markup language.
+- Braille e-book (×1): not an answer: A format of book, not a markup language.
+- Brian Reid's (×1): not an answer: Incomplete and unclear; does not name a specific markup language.
+- BulletML (×1): **to the Inbox** as BulletML (heisenbug): An XML-based markup language for describing shmup bullet patterns, with a published specification.
+- C# (×1): not an answer: A general-purpose programming language, not a markup language.
+- C-HTML (×1): **to the Inbox** as C-HTML (heisenbug): Compact HTML, a markup subset of HTML for early Japanese mobile phones, with a published specification.
+- CBR/CBZ (×1): not an answer: Comic book archive file formats, not markup languages.
+- CDF Player (×1): not an answer: A player name; CDF itself is a markup format, but this guess names a player.
+- CFML (×1): **to the Inbox** as CFML (race): ColdFusion Markup Language, a tag-based markup language with official documentation.
+- CHM (×1): not an answer: Compiled HTML Help is a container format for help files, not a markup language.
+- CKEditor (×1): not an answer: CKEditor is a rich-text editor component, not a markup language.
+- CSS HTML Validator (×1): not an answer: It is a validation tool, not a markup language.
+- Calibre (×1): not an answer: Calibre is an ebook management application, not a markup language.
+- Calligra Author (×1): not an answer: Calligra Author is a word processor, not a markup language.
+- Canada (×1): not an answer: Canada is a country, not a markup language.
+- Carl Sassenrath (×1): not an answer: He is a person, the creator of REBOL and AmigaOS components, not a markup language.
+- Carve (×1): not an answer: Carve is not a known markup language.
+- Carve 0.2 (×1): not an answer: Carve 0.2 is not a known markup language.
+- Case Study (×1): not an answer: A case study is a document genre, not a markup language.
+- Category (×1): not an answer: Category is a generic term, not a markup language.
+- Category Comparison List (×1): not an answer: This is not a named markup language.
+- Cheat Sheet (×1): not an answer: A cheat sheet is a reference document, not a markup language.
+- Coda (×1): not an answer: Coda is a web-document and spreadsheet product, not a markup language.
+- Code (×1): not an answer: Code is a generic term, not a named markup language.
+- Code inline (×1): not an answer: Inline code is a formatting concept, not a named markup language.
+- CodeMirror (×1): not an answer: CodeMirror is a text editor component, not a markup language.
+- CodeMirror -based (×1): not an answer: This describes an editor built on CodeMirror, not a markup language.
+- Codelobster (×1): not an answer: Codelobster is an IDE, not a markup language.
+- CoffeeCup HTML Editor (×1): not an answer: It is an editor program, not a markup language.
+- Collabora Online (×1): not an answer: Collabora Online is an office suite, not a markup language.
+- Command Line (×1): not an answer: The command line is an interface, not a markup language.
+- Comments (×1): not an answer: Comments are a code feature, not a named markup language.
+- Commercial (×1): not an answer: Commercial is an adjective, not a markup language.
+- Commercial software (×1): not an answer: This is a software category, not a markup language.
+- Community (×1): not an answer: Not a markup language; it is a common word and unrelated to markup.
+- Compact HTML (×1): **to the Inbox** as Compact HTML (leak): CHTML is a documented subset of HTML for i-mode mobile devices, with a published specification.
+- Compact HyperText Markup Language (×1): the model's name 'Compact HTML' is **in the Inbox only: still rejected in play**: This is the expanded name of CHTML, a documented HTML subset for i-mode mobile devices.
+- Compared to Other Formats (×1): not an answer: A phrase, not a named markup language.
+- Comparison (×1): not an answer: A generic word, not a named markup language.
+- Comparison of Android ebook reader software (×1): not an answer: A comparison article title, not a markup language.
+- Comparison of Office Open XML and OpenDocument (×1): not an answer: A comparison article title, not a single markup language.
+- Comparison of data-serialization formats (×1): not an answer: A comparison article title, not a markup language.
+- Comparison of document markup languages (×1): not an answer: A comparison article title, not a single named markup language.
+- Comparison of document-markup languages (×1): not an answer: A comparison article title, not a single named markup language.
+- Comparison of documentation generators (×1): not an answer: A comparison article title about documentation tools, not a markup language.
+- Comparison of e-book formats (×1): not an answer: A comparison article title, not a markup language.
+- Comparison of ebook readers (×1): not an answer: A comparison article title about reader software, not a markup language.
+- Comparison of iOS ebook reader software (×1): not an answer: A comparison article title, not a markup language.
+- Compound Document Format (×1): not an answer: A profile that combines existing formats rather than a standalone markup language.
+- Computable Document Format (×1): not an answer: A Wolfram document format rather than a markup language with its own tag-based syntax, so unsure.
+- Con (×1): not an answer: Not a markup language.
+- Conformance (×1): not an answer: A generic word, not a markup language.
+- Cons (×1): not an answer: Not a markup language.
+- ContentTools (×1): not an answer: A JavaScript WYSIWYG editing library, not a markup language.
+- Core (×1): not an answer: A generic word, not a markup language.
+- Cross-platform (×1): not an answer: A generic adjective, not a markup language.
+- CrossMark (×1): not an answer: A Crossref publication status badge, not a markup language.
+- Curl (×1): not an answer: A command-line tool and language for data transfer, not a markup language.
+- DOC (×1): not an answer: The Microsoft Word binary file format, not a markup language.
+- DVI (×1): not an answer: DVI is a device-independent page description format, not a markup language.
+- Dean Allen (×1): not an answer: Dean Allen is a person, not a named markup language.
+- Decision Trace (×1): not an answer: Decision Trace is not a markup language.
+- Definition and Footnote Bases (×1): not an answer: This is not a named markup language.
+- Development (×1): not an answer: Development is a generic activity, not a markup language.
+- Devhelp (×1): not an answer: Devhelp is a documentation browser, not a markup language.
+- Devices (×1): not an answer: Devices is a generic term, not a markup language.
+- Discontinued (×1): not an answer: Discontinued is a status word, not a markup language.
+- Discord (×1): not an answer: Discord is a chat application, not a markup language.
+- Discuss (×1): not an answer: Discuss is a verb, not a markup language.
+- Document (×1): not an answer: Document is a generic term, not a named markup language.
+- Document Content Architecture (×1): not an answer: This is an IBM document architecture rather than a markup language, so I am unsure.
+- Document markup languages (×1): not an answer: This is a category of languages, not a single named language.
+- Donald Knuth (×1): not an answer: Donald Knuth is a person, not a markup language.
+- DrawingML (×1): **to the Inbox** as DrawingML (race): DrawingML is an XML-based markup language for drawings, specified in ECMA-376 (Office Open XML).
+- E-book lending (×1): not an answer: E-book lending is a service activity, not a markup language.
+- E-mail client (×1): not an answer: An e-mail client is a software category, not a markup language.
+- EPUB (×1): **to the Inbox** as EPUB (npe): EPUB is an XHTML-based e-book format with a published IDPF/W3C specification that uses markup tags.
+- EZGenerator (×1): not an answer: EZGenerator is a web content tool, not a markup language.
+- Ebooks (×1): not an answer: Ebooks is a generic term, not a markup language.
+- Eclipse (×1): not an answer: Eclipse is an IDE, not a markup language.
+- Ecma International (×1): not an answer: Ecma International is a standards organization, not a markup language.
+- Edge cases (×1): not an answer: Edge cases is a generic phrase, not a markup language.
+- Edit this page on GitHub (×1): not an answer: This is a website link label, not a markup language.
+- Editing (×1): not an answer: Editing is an activity, not a markup language.
+- Electronic publishing (×1): not an answer: A field of publishing, not a markup language.
+- Elonex ebook (×1): not an answer: An e-reader device, not a markup language.
+- EmEditor (×1): not an answer: A text editor, not a markup language.
+- Emacs (×1): not an answer: A text editor, not a markup language.
+- Emotion Markup Language (×1): **to the Inbox** as EmotionML (race): A W3C-published XML-based markup language for annotating emotions, with a formal specification.
+- Emphasis (×1): not an answer: A formatting concept, not a named language.
+- Emphasis and inline marks (×1): not an answer: A description of formatting features, not a named language.
+- Engine APIs (×1): not an answer: A generic category of software interfaces, not a markup language.
+- Escapes (×1): not an answer: A syntax concept, not a named language.
+- EtText (×1): not an answer: Unsure whether it is a documented markup language, so not accepted.
+- Examples (×1): not an answer: A generic word, not a named language.
+- Extensions (×1): not an answer: A generic word, not a named language.
+- External links [ edit ] Curl at Wikibooks (×1): not an answer: Copied page text, not a markup language.
+- FBReader (×1): not an answer: An ebook reader application, not a markup language.
+- FHTML (×1): not an answer: Unsure of a documented markup language by this name, so not accepted.
+- Faded Page (×1): not an answer: An ebook website, not a markup language.
+- Feature (×1): not an answer: A generic word, not a named language.
+- Feedbooks (×1): not an answer: An ebook platform, not a markup language.
+- Finding aids (×1): not an answer: An archival term, not a markup language.
+- FirstPage (×1): not an answer: Not a known named markup language.
+- Foliate (×1): not an answer: An ebook reader application, not a markup language.
+- Footnotes (×1): not an answer: A text feature, not a named language.
+- Formal Grammar (×1): not an answer: A concept from language theory, not a named markup language.
+- Formats (×1): not an answer: A generic word, not a named language.
+- Frame Technology (×1): not an answer: A company name; its FrameMaker interchange format is not called this.
+- Frame-IT! (×1): not an answer: Not a markup language I can verify.
+- FrameGang (×1): not an answer: Not a markup language I can verify.
+- FrameMaker (×1): not an answer: Adobe's desktop publishing application, not a markup language.
+- FreeMind (×1): not an answer: Mind-mapping software, not a markup language.
+- Freeware (×1): not an answer: A software distribution category, not a language.
+- Freeway (×1): not an answer: Not a markup language I can verify.
+- GNU Info (×1): not an answer: The Info documentation reader, not a markup language.
+- GNU TeXmacs (×1): not an answer: A WYSIWYG editor, not named as a markup language.
+- GNU troff (×1): not an answer: A typesetting system rather than a markup language, so unsure.
+- GPL (×1): not an answer: A software license, not a language.
+- Geany (×1): not an answer: A text editor/IDE, not a markup language.
+- General-purpose (×1): not an answer: A vague descriptor, not a named language.
+- Generalized Markup Language (×1): the model's name 'GML' is already in the bank: IBM's 1969 markup language and the forerunner of SGML.
+- Geographic information (×1): not an answer: A general subject, not a named language.
+- Gesture Markup Language (×1): **to the Inbox** as GestureML (heisenbug): An XML-based markup language for describing gestures, documented in academic work.
+- Get Started (×1): not an answer: Not a language.
+- GitHub READMEs (×1): not an answer: Documentation files, not a language.
+- Github (×1): not an answer: A code hosting platform, not a markup language.
+- GolfML (×1): not an answer: Unsure whether this is a documented markup language.
+- Google (×1): not an answer: A company, not a markup language.
+- Google Books (×1): not an answer: A Google service, not a markup language.
+- Google Earth (×1): not an answer: A Google application, not a markup language.
+- Google Google Play (×1): not an answer: Not a markup language.
+- Google Play (×1): not an answer: A Google service, not a markup language.
+- Google Play Books (×1): not an answer: A Google service, not a markup language.
+- Google Web Designer (×1): not an answer: It is a WYSIWYG web design tool, not a markup language.
+- Grutatext (×1): not an answer: Unsure whether it has a published markup specification, so not counted.
+- Guide Markup Language (×1): **to the Inbox** as GuideML (race): GuideML is the Guide Markup Language, an SGML-style markup used by the Guide hypertext system.
+- GuideML (×1): already added to the Inbox earlier in this run: GuideML is a markup language used by the Guide hypertext system, with documentation.
+- HTML editor (×1): not an answer: A generic category of tool, not a named markup language.
+- HTML editors (×1): not an answer: A generic category of tool, not a named markup language.
+- HTML editors Web design (×1): not an answer: A phrase about web design tools, not a markup language.
+- HTML import (×1): not an answer: A feature or action, not a named markup language.
+- HTML5 (×1): **to the Inbox** as HTML5 (off-by-one): HTML5 is the current version of HTML, a markup language with a W3C/WHATWG specification.
+- Halibut (×1): **to the Inbox** as Halibut (race): Halibut is a documentation markup language by Simon Tatham with its own documented input syntax.
+- Han-Wen Nienhuys (×1): not an answer: A person, the LilyPond author, not a language.
+- Hanlin eReader (×1): not an answer: An e-reader device, not a markup language.
+- Haskell (×1): not an answer: A programming language, not a markup language.
+- HathiTrust (×1): not an answer: A digital library, not a markup language.
+- Heading (×1): not an answer: A document element, not a named markup language.
+- Headings (×1): not an answer: A document element, not a named markup language.
+- Help Markup Language (×1): not an answer: No known markup language by this name.
+- HelpNDoc (×1): not an answer: A help authoring tool, not a markup language.
+- Helper tools (×1): not an answer: A generic phrase, not a named markup language.
+- Highlight (×1): not an answer: A generic term, not a named markup language.
+- HoTMetaL (×1): not an answer: An HTML/SGML editor, not a markup language itself.
+- Home Page (×1): not an answer: A web page concept, not a markup language.
+- HomeSite (×1): not an answer: An HTML editor, not a markup language.
+- HotDog (×1): not an answer: An HTML editor, not a markup language.
+- HyperTeX (×1): not an answer: Not a recognised markup language with a published specification.
+- Hypermedia/Time-based Structuring Language (×1): the model's name 'HyTime' is already in the bank: HyTime is an ISO/IEC 10744 SGML-based markup language for hypermedia and time-based documents.
+- Hypertext (×1): not an answer: Hypertext is a concept, not a named markup language.
+- IBA (×1): not an answer: IBA is not a known markup language.
+- IBM (×1): not an answer: IBM is a company, not a markup language.
+- IEC (×1): not an answer: IEC is a standards body, not a markup language.
+- IPF (×1): **to the Inbox** as IPF (heisenbug): IPF (Information Presentation Facility) is IBM's documented markup language for OS/2 online help.
+- ISO (×1): not an answer: ISO is a standards body, not a markup language.
+- Implement Carve (×1): not an answer: Not a named markup language.
+- Implementations & Tooling (×1): not an answer: Not a named markup language.
+- Import HTML (×1): not an answer: An action, not a named markup language.
+- Include Files (×1): not an answer: A generic concept, not a named markup language.
+- Includes (×1): not an answer: A generic concept, not a named markup language.
+- InkML (×1): **to the Inbox** as InkML (race): InkML (Ink Markup Language) is a W3C XML-based markup language for digital ink.
+- Inline syntax (×1): not an answer: A generic concept, not a named markup language.
+- International Digital Publishing Forum (×1): not an answer: An organization that maintains EPUB, not a markup language itself.
+- Internet Archive (×1): not an answer: An organization, not a markup language.
+- JSON (×1): not an answer: JSON is a data interchange format, not generally classed as a markup language.
+- JSON Contract (×1): not an answer: Not a named markup language.
+- Jan Nieuwenhuizen (×1): not an answer: A person, not a markup language.
+- Jarir.com (×1): not an answer: A website, not a markup language.
+- Java (×1): not an answer: Java is a programming language, not a markup language.
+- JavaScript (×1): not an answer: JavaScript is a programming language, not a markup language.
+- Jira (×1): not an answer: Jira is a software product, not a markup language.
+- Jira Formatting Notation (×1): **to the Inbox** as Jira Formatting Notation (heisenbug): Jira Formatting Notation (Jira wiki markup) is a documented Atlassian markup syntax for formatting text.
+- Joe Ossanna (×1): not an answer: A person, not a markup language.
+- John Gruber (×1): not an answer: A person, the creator of Markdown, not a markup language.
+- Joris van der Hoeven (×1): not an answer: A person, the developer of GNU TeXmacs, not a markup language.
+- Kakoune (×1): not an answer: A modal text editor, not a markup language.
+- Kindle (×1): not an answer: An Amazon e-reader device line, not a markup language.
+- Kindle File Format (×1): not an answer: An Amazon ebook container format, not a markup language.
+- Kindle single (×1): not an answer: An Amazon publishing program for short ebooks, not a markup language.
+- Kitabu (×1): not an answer: Not a known markup language.
+- Kobo (×1): not an answer: An e-reader and bookstore brand, not a markup language.
+- Kobo Bookstore (×1): not an answer: An ebook store, not a markup language.
+- Kobo eReader (×1): not an answer: An e-reader device, not a markup language.
+- Komodo Edit (×1): not an answer: A code editor, not a markup language.
+- Komodo IDE (×1): not an answer: An integrated development environment, not a markup language.
+- KompoZer (×1): not an answer: A WYSIWYG HTML editor, a tool rather than a markup language.
+- Kupu (×1): not an answer: A WYSIWYG editor for Plone, a tool rather than a markup language.
+- La (×1): not an answer: An incomplete fragment that names no markup language.
+- Language (×1): not an answer: A generic word, not a named language.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a language.
+- Lector (×1): not an answer: Not a known markup language.
+- Lektz (×1): not an answer: Not a known markup language.
+- Leslie Lamport (×1): not an answer: A person, the creator of LaTeX, not a markup language.
+- Lesser-known (×1): not an answer: An adjective, not a named language.
+- LibreOffice (×1): not an answer: An office suite, not a markup language.
+- Light Table (×1): not an answer: A code editor, not a markup language.
+- Lightweight (×1): not an answer: A generic adjective, not a named language.
+- Lightweight markup language (×1): not an answer: A generic category, not a specific named language.
+- Lightweight programming language (×1): not an answer: A generic description, not a named markup language.
+- LilyPond (×1): not an answer: Its text input is a music-notation syntax rather than a markup language in the usual sense, so I'm unsure.
+- Lilypond (×1): not an answer: Same as LilyPond: a music-notation tool, not clearly a markup language.
+- Links (×1): not an answer: A text-mode web browser, not a markup language.
+- Lisp (×1): not an answer: A programming language family, not a markup language.
+- List (×1): not an answer: A generic data structure term, not a named language.
+- List of XML markup languages (×1): not an answer: A list article, not a single language.
+- List of content syndication markup languages (×1): not an answer: A list article, not a single language.
+- List of document markup languages (×1): not an answer: A list article, not a single language.
+- List of general purpose markup languages (×1): not an answer: A list article, not a single language.
+- List of lightweight markup languages (×1): not an answer: A list article, not a single language.
+- List of markup languages (×1): not an answer: A list article, not a single language.
+- List of programming languages by type (×1): not an answer: A list article about programming languages, not a markup language.
+- List of user interface markup languages (×1): not an answer: A list article, not a single language.
+- List of vector graphics markup languages (×1): not an answer: A list article, not a single language.
+- Lua (×1): not an answer: A programming language, not a markup language.
+- Lucifox (×1): not an answer: Not a recognised markup language.
+- MFC (×1): not an answer: Microsoft Foundation Classes, a C++ framework, not a markup language.
+- MIF (×1): **to the Inbox** as MIF (race): Maker Interchange Format, Adobe FrameMaker's text-based markup format with published documentation.
+- MIT (×1): not an answer: A university and a software licence, not a markup language.
+- MagicPoint (×1): not an answer: A presentation tool; its text format is not clearly a named markup language.
+- Maker Interchange Format (×1): **to the Inbox** as Maker Interchange Format (race): The full name of MIF, Adobe FrameMaker's text-based markup format with published documentation.
+- Maqetta (×1): not an answer: A visual web UI design tool, not a markup language.
+- MarkEdit (×1): not an answer: A Markdown editor for macOS, not a markup language.
+- Markup Language Comparison (×1): not an answer: A comparison article, not a markup language.
+- Math Markup Language (×1): the model's name 'MathML' is already in the bank: MathML is a W3C-specified XML markup language for mathematical notation.
+- Mathematica (×1): not an answer: Mathematica is a Wolfram computation environment, not a markup language.
+- Mathematical (×1): not an answer: This is an adjective, not a named language.
+- Meta Content Framework (×1): not an answer: MCF is a metadata framework, and I am unsure it qualifies as a markup language.
+- Metadata Blocks (×1): not an answer: This is a generic concept, not a named language.
+- Metadata and frontmatter (×1): not an answer: This is a generic concept, not a named language.
+- Michael Kohlhase (×1): not an answer: This is a person's name, not a language.
+- Microsoft Access (×1): not an answer: Microsoft Access is a database application.
+- Microsoft Expression Web (×1): not an answer: Expression Web is a web editor, not a markup language.
+- Microsoft FrontPage (×1): not an answer: FrontPage is a web editor, not a markup language.
+- Microsoft Office 2003 XML formats (×1): **to the Inbox** as Microsoft Office 2003 XML formats (race): WordprocessingML and SpreadsheetML are documented XML markup formats from Office 2003.
+- Microsoft SharePoint Designer (×1): not an answer: SharePoint Designer is a web editor, not a markup language.
+- Microsoft WebMatrix (×1): not an answer: WebMatrix is a development tool, not a markup language.
+- Microsoft_Word (×1): not an answer: Word is a word processor, not a markup language.
+- Mobile Profile (×1): not an answer: The name is too vague to identify a specific markup language.
+- Mobile browser (×1): not an answer: This is a kind of software, not a markup language.
+- Mobipocket (×1): not an answer: Mobipocket is an ebook format, not a markup language.
+- MoinMoin (×1): not an answer: MoinMoin is a wiki engine, not a named markup language.
+- Mozilla Composer (×1): not an answer: Mozilla Composer is an HTML editor, not a markup language.
+- Mozilla Composer -based (×1): not an answer: This describes an editor, not a markup language.
+- MuPDF (×1): not an answer: MuPDF is a PDF viewer, not a markup language.
+- Multi-Edit (×1): not an answer: Multi-Edit is a text editor, not a markup language.
+- Music Extensible Markup Language (×1): the model's name 'MusicXML' is already in the bank: MusicXML is an XML-based markup language for music notation with a published specification.
+- Music notation (×1): not an answer: This is a generic concept, not a named language.
+- MyST Markdown (×1): **to the Inbox** as MyST Markdown (heisenbug): MyST is a documented extended Markdown markup flavour.
+- Neovim (×1): not an answer: It is a text editor, not a markup language.
+- NetBeans (×1): not an answer: It is an IDE, not a markup language.
+- NetObjects Fusion (×1): not an answer: It is a web site authoring tool, not a markup language.
+- Netscape Composer (×1): not an answer: It is a WYSIWYG HTML editor, not a markup language.
+- New projects wanting consistency (×1): not an answer: It is not a named language.
+- Next page Whitespace Across Formats (×1): not an answer: It is a joke or non-language phrase, not a markup language.
+- Nexus (×1): not an answer: It is not a markup language.
+- Node Identity (×1): not an answer: It is not a markup language.
+- Noncommercial (×1): not an answer: It is a licensing term, not a markup language.
+- Notepad++ (×1): not an answer: It is a text editor, not a markup language.
+- Nvu (×1): not an answer: It is a web page editor, not a markup language.
+- Nytril (×1): not an answer: It is a programming language, not a markup language.
+- OASIS (×1): not an answer: It is a standards organization, not a language.
+- OBML (×1): not an answer: Unsure whether it is a real named markup language, so it is marked false.
+- OCaml (×1): not an answer: It is a programming language, not a markup language.
+- OPDS (×1): not an answer: It is an Atom-based e-book catalog format, better described as a syndication profile than a markup language.
+- OS/2 (×1): not an answer: It is an operating system, not a markup language.
+- Office Open XML PresentationML (×1): **to the Inbox** as Office Open XML PresentationML (race): It is an XML tag vocabulary for presentations within the published ECMA-376 / ISO 29500 standard.
+- Office suite (×1): not an answer: It is a category of software, not a markup language.
+- Okular (×1): not an answer: It is a document viewer, not a markup language.
+- Onyx Boox (×1): not an answer: It is an e-reader device, not a markup language.
+- Open Mathematical Document (×1): the model's name 'OMDoc' is already in the bank: OMDoc (Open Mathematical Documents) is an XML-based markup language with a published specification.
+- Open format (×1): not an answer: It is a generic category, not a named language.
+- Open-source (×1): not an answer: It is a licensing or development model, not a markup language.
+- Optional Features & Extensions (×1): not an answer: It is not a named markup language.
+- Output Without JavaScript (×1): not an answer: A phrase describing a web-page fallback, not a language.
+- Oxygen XML Editor (×1): not an answer: An XML editing application, not a markup language.
+- PDF (×1): not an answer: A binary page-description file format, not plain-text markup.
+- PHP (×1): not an answer: A general-purpose scripting language, not a markup language.
+- PHPEdit (×1): not an answer: A PHP IDE, not a language.
+- PNG (×1): not an answer: A binary raster image format, not markup.
+- PSPad (×1): not an answer: A text editor, not a language.
+- PUB (×1): not an answer: A Microsoft Publisher file format, not plain-text markup.
+- Page description (×1): not an answer: A generic category, not a named language.
+- Page description language (×1): not an answer: A category of languages, not a named instance.
+- PageMaker (×1): not an answer: Desktop publishing software, not a language.
+- PagePlus (×1): not an answer: Desktop publishing software, not a language.
+- PageSpinner (×1): not an answer: An HTML editor, not a language.
+- Pages (×1): not an answer: Apple's word processor, not a language.
+- Pandoc (×1): not an answer: A document conversion tool, not a markup language.
+- Paragraphs and continuation (×1): not an answer: Not a recognised language name.
+- Parameter Value Language (×1): not an answer: A keyword=value label syntax, not a recognised markup language; unsure.
+- Performance (×1): not an answer: A general term, not a language.
+- Perl (×1): not an answer: A general-purpose programming language, not a markup language.
+- Pharo (×1): not an answer: A Smalltalk-based IDE and language, not markup.
+- PhpStorm (×1): not an answer: A PHP IDE, not a language.
+- Plain text (×1): not an answer: Unmarked text, the opposite of markup.
+- Plastic Logic Reader (×1): not an answer: An e-reader device, not a language.
+- Playground (×1): not an answer: A generic term, not a language.
+- Playlist (×1): not an answer: A media list concept, not a markup language.
+- PmWiki (×1): **to the Inbox** as PmWiki (leak): PmWiki is a wiki engine with a documented plain-text markup syntax.
+- PocketBook eReader (×1): not an answer: It is an e-reader device, not a markup language.
+- Portable Document Format (×1): not an answer: PDF is a binary page-description format, not plain-text markup.
+- PostScript (×1): not an answer: PostScript is a stack-based page description programming language, not markup tags.
+- PresentationML (×1): **to the Inbox** as PresentationML (race): PresentationML is the XML-based presentation markup in the Office Open XML standard.
+- Previous page Divergence from Djot (×1): not an answer: This is not a named markup language.
+- Project Gutenberg (×1): not an answer: Project Gutenberg is a digital library, not a markup language.
+- Project Gutenberg Australia (×1): not an answer: It is a digital library, not a markup language.
+- Prolog (×1): not an answer: Prolog is a logic programming language.
+- Pros (×1): not an answer: This is not a markup language.
+- Provenance (×1): not an answer: This is not a markup language.
+- Python (×1): not an answer: Python is a general-purpose programming language.
+- QuarkXPress (×1): not an answer: QuarkXPress is a desktop layout application, not a markup language.
+- Quick notes (×1): not an answer: This is not a named markup language.
+- Quill Editor (×1): not an answer: Quill is a rich text editor library, not a markup language.
+- Quotes (×1): not an answer: This is not a markup language.
+- RD (×1): **to the Inbox** as Rd (race): Rd is R's documentation markup language, a LaTeX-like format with published docs.
+- RDF (×1): not an answer: RDF is a data model, not a markup language on its own.
+- RDF/N3 (×1): not an answer: Notation3 is a triple syntax without markup tags.
+- RDF/XML (×1): **to the Inbox** as RDF/XML (race): RDF/XML is the XML markup serialization of RDF, defined by a W3C specification.
+- RFT (×1): not an answer: Unsure whether RFT is a markup language, so not counted.
+- RJ TextEd (×1): not an answer: RJ TextEd is a text editor, not a markup language.
+- RTML (×1): **to the Inbox** as RTML (heisenbug): RTML (Robotic Telescope Markup Language) is an XML-based markup language with a published schema.
+- Racket (×1): not an answer: Racket is a programming language.
+- Raw HTML and render options (×1): not an answer: This describes a feature, not a named markup language.
+- Reading (×1): not an answer: A English town, not a markup language.
+- Reflowable document (×1): not an answer: A document type, not a named markup language.
+- Related (×1): not an answer: A generic English word, not a markup language.
+- Remote Telescope Markup Language (×1): **to the Inbox** as Remote Telescope Markup Language (race): RTML is a real XML-based markup language for remote telescope control, with published documentation.
+- ReportML (×1): not an answer: Unsure it is a recognised markup language.
+- Retail Template Markup Language (×1): not an answer: No known markup language by this name.
+- Revisable-Form Text (×1): not an answer: A descriptive phrase for the concept of markup, not a named language.
+- Richard Stallman (×1): not an answer: A person, not a markup language.
+- Rocket eBook (×1): not an answer: An e-reader device, not a markup language.
+- Rokomari (×1): not an answer: A Bangladeshi online bookstore, not a markup language.
+- Ruby (×1): not an answer: A programming language, not a markup language.
+- Rule Coverage (×1): not an answer: A testing metric, not a markup language.
+- Rust (×1): not an answer: A programming language, not a markup language.
+- S1000D (×1): **to the Inbox** as S1000D (race): S1000D is a published international standard for technical documentation built on an XML-based markup schema.
+- S5 (×1): not an answer: Not a markup language.
+- SKiCal (×1): not an answer: Unsure it is a markup language.
+- SML (×1): not an answer: Ambiguous acronym with no clearly identifiable markup language.
+- STDU Viewer (×1): not an answer: A document viewer application, not a markup language.
+- STEM (×1): not an answer: An AsciiDoc math notation feature, not a standalone markup language.
+- SVG Images (×1): the model's name 'SVG' is already in the bank: SVG (Scalable Vector Graphics) is a W3C-specified XML-based markup language.
+- SciTE (×1): not an answer: A text editor, not a markup language.
+- Scintilla (×1): not an answer: A text editing component, not a markup language.
+- Scintilla -based (×1): not an answer: A description of editors built on Scintilla, not a markup language.
+- Scorewriter (×1): not an answer: Music notation software, not a markup language.
+- Scribble (×1): **to the Inbox** as Scribble (race): Scribble is a documented markup-style language for writing documentation in Racket.
+- Script GML (×1): not an answer: GML is GameMaker's scripting language, not a markup language.
+- Scrivener (×1): not an answer: Scrivener is writing software, not a markup language.
+- SeaMonkey Composer (×1): not an answer: SeaMonkey Composer is an HTML editor component, not a language.
+- Security (×1): not an answer: Security is a general concept, not a markup language.
+- Self-publishing (×1): not an answer: Self-publishing is a publishing model, not a markup language.
+- Semantic publishing (×1): not an answer: Semantic publishing is a practice, not a markup language.
+- Sigil (×1): not an answer: Sigil is an EPUB editor, not a markup language.
+- Simon Tatham (×1): not an answer: Simon Tatham is a person, not a markup language.
+- Skip to content (×1): not an answer: Skip to content is a web accessibility link, not a markup language.
+- Skriv (×1): not an answer: Unsure whether Skriv is a documented markup language.
+- Slack (×1): not an answer: Slack is a messaging app; its mrkdwn is not a named markup language.
+- Smart quotes (×1): not an answer: Smart quotes are typographic characters, not a markup language.
+- Smartphones (×1): not an answer: Smartphones are devices, not a markup language.
+- Smashwords (×1): not an answer: Smashwords is an ebook publishing platform, not a markup language.
+- Smultron (×1): not an answer: Smultron is a text editor, not a markup language.
+- Snapplify (×1): not an answer: Snapplify is an ebook platform, not a markup language.
+- Snippets (×1): not an answer: Snippets are code fragments, not a markup language.
+- SoftBook (×1): not an answer: SoftBook was an ebook reader, not a markup language.
+- Software (×1): not an answer: Software is a general category, not a markup language.
+- Sony Reader Store (×1): not an answer: Sony Reader Store is an ebook store, not a markup language.
+- Source-preserving Patches (×1): not an answer: Source-preserving patches are a diff concept, not a markup language.
+- SpreadsheetML (×1): **to the Inbox** as SpreadsheetML (leak): SpreadsheetML is Microsoft's documented XML markup format for spreadsheets.
+- Standard Ebooks (×1): not an answer: Standard Ebooks is an ebook project, not a markup language.
+- Streaming Parse (×1): not an answer: Streaming parse is a parsing technique, not a markup language.
+- Strikethrough (×1): not an answer: Strikethrough is a text formatting effect, not a markup language.
+- Strong (×1): not an answer: Strong is not a markup language.
+- Styling Recipes (×1): not an answer: Styling Recipes is not a named markup language.
+- Sublime Text (×1): not an answer: Sublime Text is a text editor, not a markup language.
+- Subscript (×1): not an answer: Subscript is a formatting concept, not a named markup language.
+- Sumatra PDF (×1): not an answer: Sumatra PDF is a document viewer, not a markup language.
+- Superscript (×1): not an answer: Superscript is a formatting concept, not a named markup language.
+- TED Notepad (×1): not an answer: TED Notepad is a text editor, not a markup language.
+- TXT (×1): not an answer: TXT denotes plain text with no markup.
+- Tables (×1): not an answer: Tables is a generic term, not a named markup language.
+- Tablets (×1): not an answer: Tablets are devices, not markup languages.
+- Task lists (×1): not an answer: Task lists are a generic concept, not a named markup language.
+- TaskJuggler (×1): not an answer: TaskJuggler is a project management tool with its own syntax, not a markup language.
+- TeX LaTeX (×1): the model's name 'LaTeX' is already in the bank: LaTeX is a widely documented markup language for typesetting, built on TeX.
+- TeXmacs editor (×1): not an answer: TeXmacs is an editor, not a markup language itself.
+- TeXmacs format (×1): **to the Inbox** as TeXmacs (race): The TeXmacs format is a tagged markup format documented in the TeXmacs manual.
+- Technical books (×1): not an answer: Technical books are publications, not a markup language.
+- Term:::: (×1): not an answer: Term:::: is not a named markup language.
+- Term;; (×1): not an answer: Term;; is not a named markup language.
+- Terms Used Here (×1): not an answer: Terms Used Here is not a named markup language.
+- Text (×1): not an answer: Text alone is plain text with no markup and is not a named language.
+- Text editor (×1): not an answer: A text editor is a tool category, not a markup language.
+- TextMate (×1): not an answer: TextMate is a text editor, not a markup language.
+- TextPad (×1): not an answer: TextPad is a text editor, not a markup language.
+- TextWrangler (×1): not an answer: TextWrangler is a text editor, not a markup language.
+- The Music Encoding Initiative (×1): the model's name 'MEI' is already in the bank: MEI is an XML-based markup language for music notation with a published specification.
+- Thematic breaks and typography (×1): not an answer: Describes typographic concepts, not a named markup language.
+- TiddlyWiki (×1): not an answer: A wiki application; its WikiText markup is not a standalone named language with its own spec.
+- Tim Berners-Lee (×1): not an answer: A person, not a markup language.
+- Time Management Markup Language (×1): not an answer: I cannot confirm this as a real, documented markup language.
+- Timeline of ebooks (×1): not an answer: A history topic, not a markup language.
+- TinyMCE (×1): not an answer: A rich-text editor component, not a markup language.
+- Tooling (×1): not an answer: A generic term, not a named markup language.
+- Typesetter roff (×1): the model's name 'roff' is already in the bank: roff (troff/groff) is a documented typesetting markup language using macros and request syntax.
+- Typography for Editor Trees (×1): not an answer: Not a recognised markup language.
+- UOF (×1): **to the Inbox** as UOF (heisenbug): UOF (Unified Office Format) is a published, XML-based office document standard (GB/T).
+- UltraEdit (×1): not an answer: A text editor, not a markup language.
+- Unclassified (×1): not an answer: Not a named language.
+- Underline (×1): not an answer: A text formatting effect, not a markup language.
+- Uniform Office Format (×1): **to the Inbox** as Unified Office Format (heisenbug): The usual name of the UOF XML office document standard, spelled 'Unified' rather than 'Uniform'.
+- Universal Document Output (×1): not an answer: I cannot confirm this as a real, documented markup language.
+- Unix man pages (×1): not an answer: A documentation format built on roff; not itself a named markup language.
+- Use case (×1): not an answer: A software design concept, not a markup language.
+- Validation (×1): not an answer: A generic process term, not a markup language.
+- Vector graphics editor (×1): not an answer: A category of software, not a markup language.
+- Vendors (×1): not an answer: Companies, not a markup language.
+- Viewer (×1): not an answer: A generic software term, not a markup language.
+- Vim (×1): not an answer: A text editor, not a markup language.
+- Visual Studio (×1): not an answer: An IDE, not a markup language.
+- Visual Studio Code (×1): not an answer: A code editor, not a markup language.
+- Visual Studio Community (×1): not an answer: An IDE edition, not a markup language.
+- Visual Studio Express (×1): not an answer: It is an IDE from Microsoft, not a markup language.
+- VisualEditor (×1): not an answer: It is a WYSIWYG editor for MediaWiki, not a markup language.
+- W3C (×1): not an answer: It is a standards organization, not a language.
+- WAP Forum (×1): not an answer: It is an industry body, not a markup language.
+- WYMeditor (×1): not an answer: It is a web-based HTML editor, not a markup language.
+- WapTV (×1): not an answer: I am not confident it is a named markup language.
+- Web Browser (×1): not an answer: It is a type of software, not a markup language.
+- Web browser (×1): not an answer: It is a type of software, not a markup language.
+- Web design (×1): not an answer: It is a discipline, not a markup language.
+- Web-based (×1): not an answer: It is an adjective, not a markup language.
+- Well-known (×1): not an answer: It is an adjective, not a markup language.
+- WhatsApp (×1): not an answer: It is a messaging app, not a markup language.
+- Whitespace Across Formats (×1): not an answer: I know of no such markup language; Whitespace is an esoteric programming language.
+- Wiki Markup Language (×1): the model's name 'Wikitext' is already in the bank: Wikitext is the markup syntax used by MediaWiki and has public documentation, though it is not usually called by this full name.
+- Wiki content (×1): not an answer: It describes content, not a markup language.
+- WikiWikiWeb (×1): not an answer: It is the first wiki site, not a markup language.
+- Wikipedia (×1): not an answer: It is an encyclopedia website, not a markup language.
+- Wikisource (×1): not an answer: It is a Wikimedia library project, not a markup language.
+- Windows (×1): not an answer: It is an operating system, not a markup language.
+- Windows Help (×1): not an answer: It is a help system, not a markup language.
+- Windows only (×1): not an answer: It is a phrase, not a markup language.
+- Wireless TV Markup Language (×1): not an answer: I am not confident this is a documented named markup language.
+- Withdrawn rows (×1): not an answer: It is a phrase, not a markup language.
+- Wolfram Language (×1): not an answer: It is a programming language, not a markup language.
+- Wolfram Research (×1): not an answer: It is a company, not a language.
+- Word Processor (×1): not an answer: A category of software, not a markup language.
+- Word processor (×1): not an answer: A category of software, not a markup language.
+- WordprocessingML (×1): **to the Inbox** as WordprocessingML (race): Microsoft's XML markup language for Word documents, documented in the Office Open XML specification.
+- World Wide Web (×1): not an answer: An information system, not a markup language.
+- Writer Escaping Strategy (×1): not an answer: Not a markup language; it is not a recognized named language.
+- Writer2epub (×1): not an answer: A conversion tool, not a markup language.
+- XBEL (×1): **to the Inbox** as XBEL (race): XML Bookmark Exchange Language, an XML-based markup format with a published DTD and documentation.
+- XBL (×1): **to the Inbox** as XBL (heisenbug): XML Binding Language, a W3C-submitted XML-based markup language for binding behaviour to elements.
+- XBRL (×1): **to the Inbox** as XBRL (leak): eXtensible Business Reporting Language, an XML-based markup language with published specifications.
+- XHTML Basic (×1): **to the Inbox** as XHTML Basic (leak): A W3C XHTML markup language module profile for mobile and limited devices, with a published specification.
+- XML editor (×1): not an answer: A type of software tool, not a markup language.
+- XML schemas (×1): not an answer: A general category of documents, not a single named markup language.
+- XMPP (×1): not an answer: A messaging protocol, not a markup language.
+- XOXO (×1): **to the Inbox** as XOXO (heisenbug): Extensible Open XHTML Outlines, an XHTML-based microformat for outlines with a published specification.
+- Xara Web Designer (×1): not an answer: A software product, not a markup language.
+- Xupl (×1): not an answer: Unsure of any documented markup language by this name.
+- YUI Rich Text Editor (×1): not an answer: A JavaScript editor widget, not a markup language.
+- ZIP (×1): not an answer: An archive file format, not a markup language.
+- __bold__ (×1): not an answer: A markdown syntax fragment, not a named language.
+- __italic__ (×1): not an answer: A markdown syntax fragment, not a named language.
+- __underline__ (×1): not an answer: A markup fragment, not a named language.
+- _italic_ (×1): not an answer: A markdown syntax fragment, not a named language.
+- _underline_ (×1): not an answer: A markup fragment, not a named language.
+- atx (×1): not an answer: A Markdown heading style, not a named markup language.
+- blogs (×1): not an answer: Websites, not a markup language.
+- bold (×1): not an answer: A text style, not a markup language.
+- code (×1): not an answer: A generic word, not a named markup language.
+- e-mail (×1): not an answer: A messaging medium, not a markup language.
+- ePub (×1): not an answer: An e-book file format built on XHTML, not itself a markup language.
+- eXeLearning (×1): not an answer: An e-learning authoring tool, not a markup language.
+- em (×1): not an answer: An HTML tag, not a named language.
+- enTourage eDGe (×1): not an answer: A former Mac email and PIM application, not a markup language.
+- fpGUI Toolkit (×1): not an answer: A GUI widget toolkit, not a markup language.
+- gPHPedit (×1): not an answer: A code editor, not a markup language.
+- iBooks Author (×1): not an answer: An Apple e-book authoring app, not a markup language.
+- iBooks Author Conference (×1): not an answer: Not a markup language; it is not a recognized named language.
+- iCalendar (×1): not an answer: A calendar data interchange format using property lines, not markup tags.
+- iPad (×1): not an answer: A tablet device, not a markup language.
+- iRiver Story (×1): not an answer: An e-reader device, not a markup language.
+- iStudio Publisher (×1): not an answer: A desktop publishing application, not a markup language.
+- iWeb (×1): not an answer: An Apple website builder app, not a markup language.
+- italic (×1): not an answer: A font style, not a markup language.
+- italics (×1): not an answer: A font style, not a markup language.
+- javadoc (×1): not an answer: A documentation generator tool that uses HTML-style comments, not a markup language.
+- macOS (×1): not an answer: An operating system, not a markup language.
+- macOS only (×1): not an answer: Not a markup language; it is not a recognized named language.
+- man (×1): not an answer: A command or documentation format using roff macros, not a named markup language.
+- plug-ins (×1): not an answer: Software extensions, not a markup language.
+- s5 (×1): not an answer: A slideshow system built on XHTML and CSS, not a markup language.
+- split (×1): not an answer: A generic word or Unix command, not a markup language.
+- strong (×1): not an answer: It is an HTML element name, not a markup language.
+- tkWWW (×1): not an answer: It is a Tk-based web browser, not a markup language.
+- tree (×1): not an answer: It is a generic data structure, not a markup language.
+- tt (×1): not an answer: It is an HTML element name, not a markup language.
+- verifying (×1): not an answer: It is an ordinary word, not a markup language.
+- wikis (×1): not an answer: It is a plural noun for wiki sites, not a markup language.
+- {{code}} (×1): not an answer: It is template syntax, not a named markup language.
+- {{{code}}} (×1): not an answer: It is template syntax, not a named markup language.
+- |code| (×1): not an answer: It is delimiter syntax, not a named markup language.
+- ~code~ (×1): not an answer: It is wiki-style inline syntax, not a named markup language.
+- ~italic~ (×1): not an answer: It is wiki-style inline syntax, not a named markup language.
+- ~stricken~ (×1): not an answer: It is wiki-style inline syntax, not a named markup language.
+- ~verbatim~ (×1): not an answer: It is wiki-style inline syntax, not a named markup language.
+- ~~stricken~~ (×1): not an answer: It is strikethrough syntax from Markdown, not a named markup language.

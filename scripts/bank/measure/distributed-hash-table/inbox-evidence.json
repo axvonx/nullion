@@ -1,0 +1,171 @@
+{
+ "BATON": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BitTorrent": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Chimera": [
+  {
+   "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
+   "text": "Chimera",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Freenet": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GNUnet": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "I2P": [
+  {
+   "source": "batch-00.txt line 66",
+   "text": "I2P",
+   "under": "Wikipedia Category:Hashing (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IPFS": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "JXTA": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kad network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+   "text": "Kad network",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LBRY": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenStack Swift ring": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Osiris": [
+  {
+   "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
+   "text": "Osiris",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "P-Grid": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Prefix hash tree": [
+  {
+   "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
+   "text": "Prefix hash tree",
+   "via": "authority-finds.py (distributed-hash-table.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ScyllaDB": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Simple Sloppy Semantic Database": [
+  {
+   "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
+   "text": "Simple Sloppy Semantic Database",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TomP2P": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tox": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tuotu": [
+  {
+   "source": "https://www.wikipedia.org/wiki/Category:Distributed_data_storage",
+   "text": "Tuotu",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vivaldi": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YaCy": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "etree": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+   "text": "etree",
+   "via": "authority-finds.py (distributed-hash-table.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

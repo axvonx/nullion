@@ -1,0 +1,322 @@
+# Missed-guess triage: search-engine.md (2026-12-07)
+
+## search-engine · Name a search engine
+
+- AOL (×1): **in the Inbox only: still rejected in play until promoted**
+- Direct Hit Technologies (×1): **in the Inbox only: still rejected in play until promoted**
+- Fast Search & Transfer (×1): **in the Inbox only: still rejected in play until promoted**
+- Wikia Search (×1): already in the bank
+- World Wide Web Worm (×1): already in the bank
+- World-Wide Web Worm (×1): already in the bank
+- 123people (×1): **to the Inbox** as 123People (race): 123People is a real people-search vertical search engine.
+- 1980s (×1): not an answer: A decade, not a search engine.
+- 1990s (×1): not an answer: A decade, not a search engine.
+- 2000s (×1): not an answer: A decade, not a search engine.
+- 2010s (×1): not an answer: A decade, not a search engine.
+- 2020s (×1): not an answer: A decade, not a search engine.
+- 2020–present (×1): not an answer: A date range, not a search engine.
+- A well-established (×1): not an answer: A phrase, not a named search engine.
+- ARPANET (×1): not an answer: A computer network, not a search engine.
+- Actions CI/CD and automation (×1): not an answer: A GitHub product feature, not a search engine.
+- Active Search Results (×1): not an answer: A generic phrase, not a named search engine.
+- All the Internet (×1): **to the Inbox** as All the Internet (race): alltheinternet.com was a late-1990s/early-2000s FAST-powered web search engine.
+- Archie comic book (×1): not an answer: A comic book, not a search engine.
+- Archie search engine (×1): the model's name 'Archie' is already in the bank: Archie (1990) is recognised as the first internet search engine.
+- Artificial intelligence (×1): not an answer: A field of study, not a search engine.
+- Audio search engine (×1): not an answer: A generic category, not a named search engine.
+- Bibliographic database (×1): not an answer: A generic category, not a named search engine.
+- Bibliographical Resources (×1): not an answer: A generic phrase, not a named search engine.
+- Bjarne Stroustrup (×1): not an answer: A person (creator of C++), not a search engine.
+- Brave web browser (×1): not an answer: A web browser; Brave Search is not what was named.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: A GitHub product feature, not a search engine.
+- Build Build with Copilot (×1): not an answer: A GitHub Copilot feature, not a search engine.
+- Build with Copilot (×1): not an answer: A GitHub Copilot feature, not a search engine.
+- BuildingSearchEngines.md (×1): not an answer: A filename, not a search engine.
+- Business insights (×1): not an answer: A generic phrase, not a search engine.
+- Businesses By Stage Enterprises (×1): not an answer: Page text from a product menu, not a search engine.
+- By Industry Healthcare (×1): not an answer: Page text from a product menu, not a search engine.
+- Carnegie Mellon University (×1): not an answer: A university, not a search engine.
+- Category:Search engine software (×1): not an answer: A Wikipedia category label, not a named search engine.
+- Code Quality Quality analysis (×1): not an answer: Page text from a product menu, not a search engine.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text describing a product feature, not a search engine.
+- Codespaces Cloud development environments (×1): not an answer: Page text describing a developer product, not a search engine.
+- Collaborative search engine (×1): not an answer: A generic category description, not a named instance.
+- Comparison Full list (×1): not an answer: Page text, not a search engine.
+- Comparison of search engines (×1): not an answer: A Wikipedia article title, not a named search engine.
+- Comparison of webmail providers (×1): not an answer: A Wikipedia article title, not a search engine.
+- Comparison of webmail providers § Digital rights (×1): not an answer: A Wikipedia section heading, not a search engine.
+- Compiler construction (×1): not an answer: A computing topic, not a search engine.
+- Computer science (×1): not an answer: A field of study, not a search engine.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Page text describing a product feature, not a search engine.
+- Cost per impression (×1): not an answer: An advertising metric, not a search engine.
+- Creative Commons (×1): not an answer: A licensing organisation, not a search engine.
+- Cross-language information retrieval (×1): not an answer: A generic research topic, not a named search engine.
+- Culture and the arts (×1): not an answer: A topic heading, not a search engine.
+- Customer Stories (×1): not an answer: Page text, not a search engine.
+- Customer support (×1): not an answer: A generic business function, not a search engine.
+- Customize Copilot (×1): not an answer: Page text, not a search engine.
+- Cốc Cốc Search [ vi ] (×1): the model's name 'Cốc Cốc Search' is **in the Inbox only: still rejected in play**: Cốc Cốc is a Vietnamese browser whose general web search engine is named Cốc Cốc Search; the [ vi ] is a wiki language tag.
+- Database search engine (×1): not an answer: A generic category of search tool, not a named web search engine.
+- David A. Huffman (×1): not an answer: A person (Huffman coding), not a search engine.
+- Definitions (×1): not an answer: Page text, not a search engine.
+- Defunct or acquired search engines (×1): not an answer: A category description, not a named engine.
+- Desktop search engine (×1): not an answer: A generic category, not a named instance.
+- Desktop search engine – (×1): not an answer: A generic category, not a named instance.
+- Developer articles (×1): not an answer: Page text, not a search engine.
+- Developers Learn Documentation (×1): not an answer: Page navigation text, not a search engine.
+- Distributed search engine (×1): not an answer: A generic category, not a named instance.
+- Distributed web crawling (×1): not an answer: A technique, not a named search engine.
+- Do not share my personal information (×1): not an answer: Page text, not a search engine.
+- Domain Specific Coding (×1): not an answer: A programming concept, not a search engine.
+- Douglas Engelbart (×1): not an answer: A person, not a search engine.
+- DuckDuckGo [ 10 ] (×1): the model's name 'DuckDuckGo' is already in the bank: DuckDuckGo is a well-known general web search engine; the bracketed citation is stripped.
+- DuckDuckGo [ 10 ] [ 14 ] (×1): the model's name 'DuckDuckGo' is already in the bank: DuckDuckGo is a well-known general web search engine; the bracketed citations are stripped.
+- EB-eye EMBL-EBI's Search engine (×1): not an answer: A search system over bioinformatics databases, not a general or vertical web search engine.
+- Early computer science (×1): not an answer: A field, not a search engine.
+- Edsger W. Dijkstra (×1): not an answer: A person, not a search engine.
+- Electronic journal (×1): not an answer: A publication type, not a search engine.
+- Elizabeth Feinler (×1): not an answer: A person, not a search engine.
+- Enterprise search engine (×1): not an answer: A generic category, not a named instance.
+- Eric Hoffer (×1): not an answer: A person, not a search engine.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a search engine.
+- Events & webinars (×1): not an answer: Page text, not a search engine.
+- Explore Trending repos (×1): not an answer: Page text, not a search engine.
+- File Transfer Protocol (×1): not an answer: A network protocol, not a search engine.
+- Financial services (×1): not an answer: A category, not a search engine.
+- Fork 5 (×1): not an answer: Not a search engine; it is a name for a fork or a Fork 5 product, not a web search service.
+- Formerly sayhello. ↩ (×1): not an answer: Page text fragment, not a search engine.
+- Free and open-source software (×1): not an answer: A software category, not a search engine.
+- GNU Affero General Public License (×1): not an answer: A software license, not a search engine.
+- GPL v3 (×1): not an answer: A software license, not a search engine.
+- GPL-2.0-or-later (×1): not an answer: A software license identifier, not a search engine.
+- General reference (×1): not an answer: A generic category, not a search engine.
+- General-purpose CPUs (×1): not an answer: Hardware category, not a search engine.
+- Geography and places (×1): not an answer: A subject category, not a search engine.
+- Getit Infoservices Private Limited (×1): not an answer: A company name, not a web search engine.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A product feature description, not a search engine.
+- GitHub Repository hosting (×1): not an answer: A service category for code hosting, not a search engine.
+- Glossary of computer science (×1): not an answer: A reference work, not a search engine.
+- Google Answers (×1): not an answer: A paid question-and-answer service, not a search engine.
+- Google Cloud Platform (×1): not an answer: A cloud computing platform, not a search engine.
+- Google Hummingbird (×1): not an answer: A search ranking algorithm update, not a search engine.
+- Graphical user interface (×1): not an answer: A computing concept, not a search engine.
+- Guido van Rossum (×1): not an answer: A person, the creator of Python, not a search engine.
+- HTTP tracking cookies (×1): not an answer: A web tracking mechanism, not a search engine.
+- HTTPS (×1): not an answer: A protocol, not a search engine.
+- Hardware 1960s to present (×1): not an answer: A subject category, not a search engine.
+- Health and fitness (×1): not an answer: A subject category, not a search engine.
+- Henry David Thoreau (×1): not an answer: A person, the author, not a search engine.
+- Herman Melville (×1): not an answer: A person, the author, not a search engine.
+- History and events (×1): not an answer: A subject category, not a search engine.
+- History of computing (×1): not an answer: A subject area, not a search engine.
+- Human flesh search engine (×1): not an answer: A crowdsourced online investigation practice, not a named search engine.
+- Human search engine (×1): not an answer: A generic term for crowdsourced people-finding, not a named search engine.
+- Hypertext technology (×1): not an answer: A general technology category, not a search engine.
+- IBM STAIRS (×1): not an answer: An enterprise document retrieval system from the 1960s, not a web search engine.
+- Image search Image meta search (×1): not an answer: Two generic category phrases, not a named search engine.
+- Information sharing (×1): not an answer: A general activity, not a search engine.
+- Intelligent medical search engine (×1): not an answer: A descriptive phrase, not a named search engine.
+- Internet Archive Scholar (×1): **to the Inbox** as Internet Archive Scholar (leak): A real vertical search engine for scholarly full text run by the Internet Archive.
+- Internet conflicts (×1): not an answer: A topic, not a search engine.
+- Internet encyclopedia (×1): not an answer: A generic reference type, not a search engine.
+- Internet privacy (×1): not an answer: A topic, not a search engine.
+- It appears to have stagnated to a large extent. ↩ (×1): not an answer: Wikipedia page text, not a search engine.
+- J. Presper Eckert (×1): not an answer: A computing pioneer, not a search engine.
+- John Vincent Atanasoff (×1): not an answer: A computing pioneer, not a search engine.
+- John von Neumann (×1): not an answer: A mathematician and computing pioneer, not a search engine.
+- Jonathon Fletcher (×1): not an answer: A person's name, not a search engine.
+- Kathleen Antonelli (×1): not an answer: A computing pioneer, not a search engine.
+- Klára Dán von Neumann (×1): not an answer: A mathematician and computing pioneer, not a search engine.
+- LGPL v2 (×1): not an answer: A software license, not a search engine.
+- LICENSE (×1): not an answer: A filename, not a search engine.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a search engine.
+- Lemur Toolkit & Indri Search Engine (×1): not an answer: Indri is a research retrieval toolkit rather than a web search engine.
+- List Of Search Engines (×1): not an answer: A list page title, not a search engine.
+- List of Search Engines (×1): not an answer: A list page title, not a search engine.
+- List of academic databases and search engines (×1): not an answer: A list article, not a named search engine.
+- List of digital library projects (×1): not an answer: A list article, not a search engine.
+- List of metasearch engines (×1): not an answer: A list article, not a search engine.
+- List of online databases (×1): not an answer: A list article, not a search engine.
+- List of online dictionaries (×1): not an answer: A list article, not a search engine.
+- List of online encyclopedias (×1): not an answer: A list article, not a search engine.
+- List of online magazines (×1): not an answer: A list article, not a search engine.
+- List of open-access journals (×1): not an answer: A list article, not a search engine.
+- List of search engine software (×1): not an answer: A list article about software, not a web search engine.
+- List of search engines (×1): not an answer: A list article, not a single named engine.
+- List of search engines by popularity (×1): not an answer: A list article, not a single named engine.
+- Lists of academic journals (×1): not an answer: A list article, not a search engine.
+- Lotus Magellan (×1): not an answer: A DOS-era file search utility, not a web search engine.
+- MSN (×1): the model's name 'MSN Search' is already in the bank: Microsoft's MSN Search was a web search engine (1998–2006), predecessor to Bing.
+- MUSCULAR (×1): not an answer: An NSA interception program, not a search engine.
+- MWMBL (×1): **to the Inbox** as Mwmbl (heisenbug): Mwmbl is a free, open-source, non-profit web search engine.
+- Machine learning (×1): not an answer: A field of study, not a search engine.
+- Margaret Hamilton (×1): not an answer: A person, not a search engine.
+- Mathematics and logic (×1): not an answer: A subject area, not a search engine.
+- McGill University (×1): not an answer: A university, not a search engine.
+- Media (×1): not an answer: A generic term, not a search engine.
+- Media from Commons (×1): not an answer: A Wikimedia Commons page title, not a search engine.
+- Metasearch engine (×1): not an answer: A generic category; metasearch engines are excluded.
+- Michael Loren Mauldin (×1): not an answer: A person (creator of Lycos), not a search engine.
+- Most popular Internet search engines (×1): not an answer: A list title, not a single named engine.
+- Myriad Search (×1): **to the Inbox** (judge unsure) as Myriad Search (heisenbug): I don't recognise this as a named search engine, so it goes to review.
+- Natural and physical sciences (×1): not an answer: A subject area, not a search engine.
+- Natural language search engine (×1): not an answer: A generic category description, not a named instance.
+- Norwegian University of Science and Technology (×1): not an answer: A university, not a search engine.
+- October/November (×1): not an answer: Not a search engine.
+- Online dictionary (×1): not an answer: A type of reference site, not a search engine.
+- Open Directory Project (×1): not an answer: A human-edited web directory (DMOZ), not a search engine.
+- OpenSourceSearchEngines.md (×1): not an answer: A filename, not a search engine.
+- Operating systems (×1): not an answer: A category of software, not a search engine.
+- Operating systems DOS family (×1): not an answer: A category of operating systems, not a search engine.
+- Oracle Secure Enterprise Search 10g (×1): not an answer: An enterprise/intranet search product, which is outside the general or vertical web search scope.
+- Organic search engine (×1): not an answer: A term for unpaid search results, not a named engine.
+- Oscar Nierstrasz (×1): not an answer: A computer scientist, not a search engine.
+- Outline of Google (×1): not an answer: A Wikipedia article title, not a search engine.
+- Outline of search engines (×1): not an answer: A Wikipedia article title, not a search engine.
+- Outline of the Internet (×1): not an answer: A Wikipedia article title, not a search engine.
+- Outline of the Internet Outline of Google (×1): not an answer: Page text, not a search engine.
+- Overture Services Inc (×1): the model's name 'Overture' is already in the bank: Overture (formerly GoTo.com) was a pay-per-click web search engine acquired by Yahoo.
+- PRISM (×1): not an answer: A US government surveillance programme, not a search engine.
+- Personal computers (×1): not an answer: A category of hardware, not a search engine.
+- Philosophy and thinking (×1): not an answer: A subject area, not a search engine.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text, not a search engine.
+- Programming languages (×1): not an answer: A category of languages, not a search engine.
+- Prominent pioneers (×1): not an answer: A generic phrase, not a search engine.
+- Quantum computing and communication (×1): not an answer: A field of study, not a search engine.
+- Quotations (×1): not an answer: A quotation collection, not a search engine.
+- Quotations from Wikiquote (×1): not an answer: Wikiquote content, not a search engine.
+- README (×1): not an answer: A documentation file, not a search engine.
+- Religion and belief systems (×1): not an answer: A topic category, not a search engine.
+- Report repository (×1): not an answer: A generic term for a data store, not a search engine.
+- Representational State Transfer (×1): not an answer: An architectural style (REST), not a search engine.
+- Resources (×1): not an answer: A generic word, not a search engine.
+- Resources Learn & Connect Documentation (×1): not an answer: Page text from a website, not a search engine.
+- Resources from Wikiversity (×1): not an answer: Wikiversity page text, not a search engine.
+- Robots exclusion standard (×1): not an answer: A crawler-control protocol (robots.txt), not a search engine.
+- Search Engines (×1): not an answer: A generic category, not a named search engine.
+- Search Plus Your World (×1): not an answer: A personalised-results feature of Google, not a separate search engine.
+- Search aggregator (×1): not an answer: A generic term for metasearch, which is out of scope.
+- Search algorithm (×1): not an answer: A generic algorithm concept, not a search engine.
+- Search analytics (×1): not an answer: A generic analytics concept, not a search engine.
+- Search engine image protection (×1): not an answer: A generic practice, not a named search engine.
+- Search engine indexing (×1): not an answer: A process, not a search engine.
+- Search engine marketing (×1): not an answer: A marketing practice, not a search engine.
+- Search engine optimization (×1): not an answer: A marketing practice (SEO), not a search engine.
+- Search engine optimization copywriting (×1): not an answer: A writing practice, not a search engine.
+- Search engine privacy (×1): not an answer: A privacy concept, not a search engine.
+- Search engine results page (×1): not an answer: A results page (SERP), not a search engine.
+- Search engine software (×1): not an answer: A generic software category, not a named web search engine.
+- Search engine submission (×1): not an answer: A process of registering sites, not a search engine.
+- Search engine technology (×1): not an answer: A generic technology category, not a named search engine.
+- Search oriented architecture (×1): not an answer: Refers to SOA, a software architecture pattern, not a search engine.
+- Search-based application (×1): not an answer: A generic application type, not a named search engine.
+- Search/Retrieve Web Service (×1): not an answer: A query protocol (SRU/SRW), not a search engine.
+- SearchFrontEnd.md (×1): not an answer: A filename, not a search engine.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Page text from a security product listing, not a search engine.
+- Secret Search Engine Labs (×1): **to the Inbox** as Secret Search Engine Labs (race): A privacy-focused general web search engine, though fairly obscure.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Page text describing a security tool, not a search engine.
+- Security and quality (×1): not an answer: Generic phrase, not a search engine.
+- See all industries (×1): not an answer: Website navigation text, not a search engine.
+- Server Side Public License (×1): not an answer: A software license, not a search engine.
+- Sign up (×1): not an answer: Website UI text, not a search engine.
+- Small and medium teams (×1): not an answer: Page text, not a search engine.
+- Social search engine (×1): not an answer: A generic category, not a named search engine.
+- Society and social sciences (×1): not an answer: A subject category, not a search engine.
+- Software configuration management (×1): not an answer: A software engineering discipline, not a search engine.
+- Software engineering (×1): not an answer: A discipline, not a search engine.
+- Star 31 (×1): not an answer: A telephone call-blocking code, not a search engine.
+- Sun Microsystems (×1): not an answer: A computer company, not a search engine.
+- Support Customer support (×1): not an answer: Page text, not a search engine.
+- Taganode Local Search Engine (×1): **to the Inbox** (judge unsure) as Taganode Local Search Engine (heisenbug): I do not recognise this name, so it needs reviewer checking.
+- Techcrunch has a nice writeup on Andi . ↩ (×1): not an answer: Page text citing a article about Andi, not a bare search engine name.
+- Technology and applied sciences (×1): not an answer: A subject category, not a search engine.
+- Textbooks (×1): not an answer: Not a search engine.
+- Textbooks from Wikibooks (×1): not an answer: Not a search engine.
+- Texts (×1): not an answer: Not a search engine.
+- Texts from Wikisource (×1): not an answer: Wikisource page text, not a search engine.
+- The Best Search Engines of 2019 (×1): not an answer: Article title, not a search engine.
+- The Search Engine Map (×1): not an answer: A map or listing of search engines, not a search engine itself.
+- The Search Engine Map . Mojeek (×1): the model's name 'Mojeek' is already in the bank: Mojeek is a real, independent general web search engine.
+- The Search Engines (×1): not an answer: Generic phrase, not a named engine.
+- Thomas McGuane (×1): not an answer: Name of a novelist.
+- Timeline of Google Search (×1): not an answer: Wikipedia article title, not a search engine.
+- Timeline of computing (×1): not an answer: Wikipedia article title, not a search engine.
+- Timelines of computing (×1): not an answer: Wikipedia article title, not a search engine.
+- Top 10 Search Engines in the World (×1): not an answer: Article title, not a search engine.
+- University of Geneva (×1): not an answer: A university, not a search engine.
+- University of Minnesota (×1): not an answer: A university, not a search engine.
+- University of Washington (×1): not an answer: A university, not a search engine.
+- Video search engine (×1): not an answer: Generic category, not a named engine.
+- Virtualization development (×1): not an answer: Unrelated to search engines.
+- Visual search engine (×1): not an answer: Generic category, not a named engine.
+- Web query classification (×1): not an answer: Research topic, not a search engine.
+- Web search engine (×1): not an answer: Generic category, not a named engine.
+- Web search engines (×1): not an answer: Generic category, not a named engine.
+- Web search engines Active Dedicated AOL (×1): not an answer: Garbled text, not a named engine.
+- Website mirroring software (×1): not an answer: Generic software category, not a search engine.
+- Wide Area Information Server (×1): **to the Inbox** (judge unsure) as Wide Area Information Server (race): Pre-web WAIS document search system; unclear whether it counts as a web search engine.
+- Wiki (×1): not an answer: Wiki software concept, not a search engine.
+- Wiki List of wikis (×1): not an answer: Wikipedia list article, not a search engine.
+- Wikipedia Engines (×1): not an answer: Garbled text; Wikipedia is an encyclopedia, not a search engine.
+- Wikipedia outlines (×1): not an answer: A Wikipedia outline page, not a search engine.
+- Wikipedia outlines General reference (×1): not an answer: A Wikipedia outline page, not a search engine.
+- Wikipedia's List of Search Engines (×1): not an answer: A Wikipedia list article, not a search engine.
+- Wikipedia:List of online newspaper archives (×1): not an answer: A Wikipedia list page, not a search engine.
+- William von Meister (×1): not an answer: A person (a businessman), not a search engine.
+- Women in computing (×1): not an answer: A topic, not a search engine.
+- World Wide Web Wanderer (×1): **to the Inbox** as World Wide Web Wanderer (heisenbug): Matthew Gray's 1993 crawler that built the Wandex index, an early web search index.
+- Yahoo! Directory (×1): **to the Inbox** (judge unsure) as Yahoo! Directory (leak): A Yahoo web directory with search, but it is borderline for a search engine, so a reviewer should decide.
+- Yahoo! search engine (×1): the model's name 'Yahoo! Search' is already in the bank: Yahoo Search was a major general web search engine, current or defunct.
+- awesome-search-engines (×1): not an answer: A GitHub curated list about search engines, not a search engine.
+- before 1950 (×1): not an answer: A date phrase, not a search engine.
+- citation needed (×1): not an answer: Wikipedia page text, not a search engine.
+- clarification needed (×1): not an answer: Wikipedia page text, not a search engine.
+- computer system (×1): not an answer: A generic term, not a named search engine.
+- crawler (×1): not an answer: A generic component type, not a named search engine.
+- crawlers (×1): not an answer: A generic component type, not a named search engine.
+- database (×1): not an answer: A generic term, not a named search engine.
+- desktop search (×1): not an answer: A product category, not a web search engine instance.
+- digital rights (×1): not an answer: A topic, not a search engine.
+- domains (×1): not an answer: A generic term, not a search engine.
+- emphasis on privacy (×1): not an answer: A phrase, not a search engine.
+- filter bubble (×1): not an answer: A concept, not a search engine.
+- free software (×1): not an answer: A topic, not a search engine.
+- history of web search engines (×1): not an answer: A topic, not a search engine.
+- improve it (×1): not an answer: Wikipedia page text, not a search engine.
+- information retrieval system (×1): not an answer: A generic field term, not a named search engine.
+- inline citations (×1): not an answer: A citation style, not a search engine.
+- internet privacy (×1): not an answer: A general concept, not a search engine.
+- metasearch engine (×1): not an answer: A generic category; metasearch engines are out of scope and no specific one is named.
+- metasearch engines (×1): not an answer: A generic category; metasearch engines are out of scope and no specific one is named.
+- more timelines (×1): not an answer: Page text, not a search engine.
+- nice writeup on Andi (×1): not an answer: A comment about a writeup, not the name of a search engine.
+- nofollow (×1): not an answer: An HTML link attribute, not a search engine.
+- online databases (×1): not an answer: A generic category, not a search engine.
+- original research (×1): not an answer: A general concept, not a search engine.
+- outline (×1): not an answer: A generic word, not a search engine.
+- privacy (×1): not an answer: A general concept, not a search engine.
+- proprietary software (×1): not an answer: A generic category, not a search engine.
+- relate (×1): not an answer: A verb, not a search engine.
+- released its source code as open source (×1): not an answer: A sentence about licensing, not a search engine.
+- scrapers (×1): not an answer: A generic category of tools, not a search engine.
+- search engine (×1): not an answer: The generic term itself, not a named instance.
+- search engine optimization (×1): not an answer: A marketing practice, not a search engine.
+- search engines (×1): not an answer: The generic plural, not a named instance.
+- selection-based search (×1): not an answer: A search feature or interaction style, not a named search engine.
+- sister projects (×1): not an answer: A Wikimedia term for related projects, not a search engine.
+- source code (×1): not an answer: A generic term, not a search engine.
+- specific-engines (×1): not an answer: A generic phrase, not a named search engine.
+- substack (×1): not an answer: A newsletter publishing platform, not a search engine.
+- synthesis (×1): not an answer: A generic word, not a search engine.
+- talk page (×1): not an answer: A wiki discussion page, not a search engine.
+- transformer models (×1): not an answer: A neural network architecture, not a search engine.
+- user interface (×1): not an answer: A general concept, not a search engine.
+- verifiably mention (×1): not an answer: Not a name or a search engine; it reads as page text or a joke.
+- verifying (×1): not an answer: An ordinary verb, not a search engine.
+- vertical market (×1): not an answer: A business term, not a search engine.
+- vertical search (×1): not an answer: A category of search, not a named search engine.
+- vi (×1): not an answer: A text editor, not a search engine.
+- web portal (×1): not an answer: A generic category of website, not a named search engine.
+- web portals (×1): not an answer: A generic category of website, not a named search engine.
+- web robot (×1): not an answer: A crawler or bot, not a search engine.
+- web search engines (×1): not an answer: A generic category, not a named search engine.

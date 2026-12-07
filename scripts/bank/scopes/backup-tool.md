@@ -12,6 +12,13 @@ A named program or service that copies data so it can be restored later: file an
 - database and VM backup tools: pg_basebackup, Barman, pgBackRest, Percona XtraBackup, mysqldump-based tools like Mydumper, Velero, VMware Data Protection
 - classic Unix dump utilities: dump/restore, tar, cpio, ufsdump, AFIO, when named as backup programs
 
+## Main sources
+- Backup: general backup topic pages (89 names new to the bank)
+- Backup software: lists backup programs including file-level tools (40 names new to the bank)
+- Online backup services: consumer and cloud backup providers (29 names new to the bank)
+- Unix archivers and compression-related utilities: Unix archiving and backup utilities (13 names new to the bank)
+- Free backup software: open-source file and directory backup tools (7 names new to the bank)
+
 ## In
 - Any platform, current or historical: Unix, Windows, macOS, mainframe, cloud.
 - Programs and services that produce a restorable copy: file backup, disk or partition images, filesystem or volume snapshots, database and VM backups.

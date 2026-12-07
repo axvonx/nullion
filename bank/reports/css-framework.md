@@ -177,3 +177,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/css-framework.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (30): Bamboo CSS, 7.css, 98.css, BareCSS, Blueprint, Concise CSS, Marx, Material Components Web, Material Design for Bootstrap, Stacks, System.css, Tufte CSS, TuiCSS, U.S. Web Design System, XP.css, awsm.css, bullframe.css, daisyUI, Magick.css, Matcha.css, Mi.css, Almond.CSS, Bahunya, Barrel.css, Blaze UI, Bolt.css, ChimeraCSS, Stylize.css, Tiny.css, attriCSS.
+- Folded into an existing answer as an alias (1): YUI Library -> YUI CSS.
+- Rejected to design/inbox-rejected/css-framework.md: 9.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:44 UTC (Sonnet; precision check 6/6)
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Markdown CSS, W3C Core Styles, Basic.css, SASS-ZERO, SPCSS, shadcn-classless.
+- Folded into an existing answer as an alias (1): YUI Grids CSS -> YUI CSS.
+- Rejected to design/inbox-rejected/css-framework.md: 3.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

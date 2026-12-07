@@ -1,0 +1,96 @@
+# Missed-guess triage: consensus-protocol.md (2026-12-06)
+
+## consensus-protocol · Name a consensus protocol
+
+- Acceptors (×1): not an answer: Acceptors are a role within Paxos, not a named protocol.
+- Alvisi (×1): not an answer: Lorenzo Alvisi is a researcher, not a protocol.
+- Amazon DynamoDB (×1): not an answer: DynamoDB is an eventually consistent store, not a consensus system.
+- Ayu (×1): not an answer: No known consensus protocol or system by this name.
+- Basic Paxos (×1): **to the Inbox** as Basic Paxos (npe): Single-decree Paxos, a named consensus protocol from Lamport's work.
+- Ben-Or [ 21 ] (×1): the model's name 'Ben-Or' is already in the bank: Ben-Or's 1983 randomized consensus protocol; the bracketed citation is not part of the name.
+- Ben-Or’s (×1): the model's name 'Ben-Or' is already in the bank: Ben-Or's 1983 randomized consensus protocol.
+- Big O notation (×1): not an answer: A complexity notation, not a protocol.
+- Bigtable (×1): not an answer: Bigtable is a storage system that relies on Chubby for coordination, not a consensus system itself.
+- Birman (×1): not an answer: Ken Birman is a researcher, not a protocol.
+- Bitcoin (×1): **to the Inbox** as Bitcoin (off-by-one): Bitcoin's proof-of-work chain lets distributed nodes agree on a ledger.
+- Brewer (×1): not an answer: Eric Brewer is known for the CAP theorem, not a protocol.
+- Buchman (×1): not an answer: Ethan Buchman is a developer, not a protocol.
+- Byzantine fault (×1): not an answer: A fault model, not a named protocol.
+- Castro (×1): not an answer: Miguel Castro is a researcher, not a protocol.
+- Ceph (×1): **to the Inbox** as Ceph (leak): Ceph's monitor cluster uses Paxos to agree on cluster maps.
+- Cerberus [ 22 ] (×1): not an answer: Not a known consensus protocol; unsure.
+- Chubby (×1): **to the Inbox** as Chubby (leak): Google's lock service, built on Paxos for consensus.
+- Coal (×1): not an answer: No known consensus protocol by this name.
+- CockroachDB (×1): **to the Inbox** as CockroachDB (leak): Uses Raft to replicate data across nodes.
+- Consul (×1): **to the Inbox** as Consul (leak): HashiCorp's Consul uses Raft for consensus.
+- Diem (×1): the model's name 'DiemBFT' is already in the bank: The Diem blockchain's consensus protocol, DiemBFT, a HotStuff variant.
+- Dijkstra Prize (×1): not an answer: An award for distributed computing papers, not a protocol.
+- Dimension 1 (×1): not an answer: Not a protocol.
+- Dimension 10 (×1): not an answer: Not a protocol.
+- Dimension 3 (×1): not an answer: Not a consensus protocol or system.
+- Dimension 4 (×1): not an answer: Not a consensus protocol or system.
+- Dimension 5 (×1): not an answer: Not a consensus protocol or system.
+- Dimension 6 (×1): not an answer: Not a consensus protocol or system.
+- Dimension 7 (×1): not an answer: Not a consensus protocol or system.
+- Dimension 8 (×1): not an answer: Not a consensus protocol or system.
+- Dimension 9 (×1): not an answer: Not a consensus protocol or system.
+- Dwork (×1): not an answer: Surname of a researcher; the related DLS protocol is not named by this alone.
+- Ethereum (×1): **to the Inbox** as Ethereum (npe): Blockchain system that agrees on a shared ledger via its consensus mechanism (Gasper, formerly Ethash).
+- Failover (×1): not an answer: A general technique, not a named consensus protocol or system.
+- Fault tolerance (×1): not an answer: A general property, not a named protocol.
+- Fischer (×1): not an answer: Surname of a researcher; FLP is the named result, not this alone.
+- Fred Schneider (×1): not an answer: Person, not a protocol.
+- Gifford (×1): not an answer: Surname of a researcher; Gifford's weighted voting is a quorum scheme, not consensus.
+- Google Spanner (×1): **to the Inbox** as Spanner (race): Google's distributed database replicates its data through Paxos groups, so it agrees on a log.
+- Herlihy (×1): not an answer: Person, not a protocol.
+- Impl. complexity (×1): not an answer: A property of implementations, not a protocol.
+- Kafka (×1): **to the Inbox** as Kafka (race): Apache Kafka agrees on its log's metadata via a Raft-based controller in KRaft mode.
+- Kafka ISR (×1): not an answer: A replica-set mechanism inside Kafka, not a standalone consensus protocol.
+- Katz-Koo [ 25 ] (×1): **to the Inbox** as Katz-Koo (heisenbug): Katz and Koo's expected-constant-round authenticated Byzantine agreement protocol from the literature.
+- Keidar (×1): not an answer: Person, not a protocol.
+- Latency (×1): not an answer: A performance metric, not a protocol.
+- Leader required (×1): not an answer: A property of some protocols, not a named protocol.
+- Leslie Lamport (×1): not an answer: Person, not a protocol; Paxos is the named protocol.
+- Light (×1): not an answer: Not a consensus protocol or system.
+- Liskov (×1): not an answer: Barbara Liskov is a person (Liskov substitution principle), not a consensus protocol.
+- Littman (×1): not an answer: Michael Littman is a researcher's surname, not a consensus protocol.
+- Locher [ 31 ] (×1): not an answer: Looks like a citation fragment, not a named protocol or system.
+- MariaDB Xpand (×1): not an answer: Unsure whether Xpand's internal replication is a named consensus protocol, so not counted.
+- Membership change (×1): not an answer: A general concept in consensus, not a named protocol or system.
+- Mike Paterson (×1): not an answer: A person (co-author of the FLP result), not a protocol.
+- MongoDB (×1): **to the Inbox** as MongoDB (leak): Replica sets use a Raft-derived election and log-replication protocol to agree on the write log.
+- Msg complexity (×1): not an answer: A measure of protocol cost, not a named protocol.
+- Nancy Lynch (×1): not an answer: A person (co-author of FLP and the consensus literature), not a protocol.
+- Navy (×1): not an answer: Not a computing protocol or system.
+- Neo4j (×1): **to the Inbox** as Neo4j (heisenbug): Causal clustering uses Raft to agree on the transaction log across cluster members.
+- NoSQL (×1): not an answer: A category of databases, not a named protocol or system.
+- PageRank (×1): not an answer: A link-analysis algorithm, not a consensus protocol.
+- Paterson (×1): not an answer: A person's surname (Mike Paterson), not a protocol.
+- Peikert (×1): not an answer: A cryptographer's surname, not a protocol.
+- Prepare (×1): not an answer: A phase or message name within protocols like Paxos, not a named protocol.
+- Proposer (×1): not an answer: A role in Paxos, not a named protocol or system.
+- Randomized (×1): not an answer: An adjective describing a class of consensus algorithms, not a named protocol.
+- Redis (×1): not an answer: Redis uses asynchronous replication and does not itself agree on a log by consensus.
+- Robert (×1): not an answer: A first name, not a protocol or system.
+- Rust (×1): not an answer: A programming language, not a consensus protocol or system.
+- ScyllaDB (×1): **to the Inbox** as ScyllaDB (race): Uses a Raft-based consensus group to agree on schema and topology changes.
+- Shoup (×1): not an answer: A cryptographer's surname (Victor Shoup), not a protocol.
+- Source (×1): not an answer: Too generic to name a consensus protocol.
+- State machine (×1): not an answer: A general model (state machine replication), not a named protocol.
+- Stockmeyer (×1): not an answer: Larry Stockmeyer is a person, not a protocol.
+- Sybil attack (×1): not an answer: It is an attack on distributed systems, not a consensus protocol.
+- System (×1): not an answer: It is a generic word, not a named protocol or system.
+- The Persistence Tax (×1): not an answer: It is a title of a writing, not a protocol.
+- The Real Comparison (×1): not an answer: It is a title of a writing, not a protocol.
+- Throughput (×1): not an answer: It is a performance metric, not a protocol.
+- Total ordering (×1): not an answer: It is a property of broadcast, not a named protocol.
+- Tradeoff Matrix (×1): not an answer: It is a generic term, not a protocol.
+- VR (×1): the model's name 'Viewstamped Replication' is already in the bank: VR is Viewstamped Replication, a consensus protocol by Oki and Liskov (1988).
+- WANdisco (×1): not an answer: It is a company name, and I am unsure it names a specific consensus protocol.
+- Why Microbenchmarks Lie (×1): not an answer: It is a title of a writing, not a protocol.
+- Wilcox-O’Hearn (×1): not an answer: Zooko Wilcox-O'Hearn is a person, not a protocol.
+- Write (×1): not an answer: It is a generic word, not a protocol.
+- XtreemFS (×1): not an answer: It is a distributed file system, and I am unsure it is a consensus protocol or consensus system.
+- ZooKeeper (×1): **to the Inbox** as ZooKeeper (npe): Apache ZooKeeper is a coordination service whose ZAB protocol lets processes agree on a replicated log.
+- control of UAVs (×1): not an answer: It describes a task domain, not a protocol.
+- remote DMA (×1): not an answer: RDMA is a memory-access transport, not a consensus protocol.

@@ -4,7 +4,7 @@ id: apple-product · domain: everyday-computing · status: draft
 
 ## Off-by-one
 - iPad | Apple iPad (auto)
-- iPod | Apple iPod | iPod Classic | click wheel ipod (auto)
+- iPod | Apple iPod | iPod Classic | click wheel ipod | iPod Photo | iPod U2 Special Edition (auto)
 - AirPods | apple airpods (auto)
 - iPhone | Apple iPhone | iphone2g | iPhone 3G | iPhone 4S | iPhone 5C | iPhone 17e (auto)
 - Apple Watch | Apple Watch Series | watch | Apple Watch Series 3 | Apple Watch Edition | Apple Watch Hermès | Apple Watch Nike | apple smartwatch (auto)
@@ -75,6 +75,8 @@ id: apple-product · domain: everyday-computing · status: draft
 - iSight | Apple iSight (auto)
 - Pippin | Apple Pippin | Pippin Atmark | Apple Pippin Atmark (auto)
 - AppleVision | AppleVision 1710 | AppleVision 750 (auto)
+- Xserve (auto)
+- Apple TV 4K (auto)
 
 ## Race condition
 - Apple IIe | Apple 2e (auto)
@@ -94,6 +96,10 @@ id: apple-product · domain: everyday-computing · status: draft
 - iPad mini 3 (auto)
 - iPad mini 4 (auto)
 - Apple Network Server | Apple Network Server 700/150 (auto)
+- Newton MessagePad 2000 | Apple Newton MessagePad 2000 (auto)
+- Apple USB Mouse (auto)
+- Apple Extended Keyboard (auto)
+- AirPort Card (auto)
 
 ## Heisenbug
 - Apple IIc Plus | Apple IIc+ (auto)
@@ -183,25 +189,17 @@ id: apple-product · domain: everyday-computing · status: draft
 - LED Cinema Display (auto)
 - USB SuperDrive | Apple USB SuperDrive | MacBook Air SuperDrive | SuperDrive | Apple SuperDrive (auto)
 - Xserve RAID (auto)
+- Nike+iPod | Nike+iPod Sport Kit (auto)
+- Apple IIc Memory Expansion (auto)
+- Apple HomeView | HomeView (auto)
+- Apple III Plus (auto)
+- Apple Pro Mouse (auto)
+- Apple Adjustable Keyboard (auto)
+- Apple Desktop Bus Mouse | ADB Mouse (auto)
+- AppleCD 300 (auto)
 
 ## Bit Flip
 - Polishing Cloth
 
 ## Inbox
-- Nike+iPod | Nike+iPod Sport Kit (suggested: heisenbug)
-- Apple IIc Memory Expansion (suggested: heisenbug)
-- Xserve (suggested: leak)
-- Apple HomeView | HomeView (suggested: heisenbug)
-- iPod Photo (suggested: race)
-- iPod U2 Special Edition (suggested: heisenbug)
-- Apple TV 4K (suggested: leak)
-- Apple III Plus (suggested: heisenbug)
-- Newton MessagePad 2000 | Apple Newton MessagePad 2000 (suggested: race)
-- Apple USB Mouse (suggested: race)
-- Apple Pro Mouse (suggested: heisenbug)
-- Apple Extended Keyboard (suggested: race)
-- Apple Adjustable Keyboard (suggested: heisenbug)
-- Apple Desktop Bus Mouse (suggested: heisenbug)
-- AppleCD 300 (suggested: heisenbug)
-- AirPort Card (suggested: race)
 - AppleTalk PC Card (suggested: heisenbug)

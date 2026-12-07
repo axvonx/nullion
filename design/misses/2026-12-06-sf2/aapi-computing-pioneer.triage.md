@@ -1,0 +1,2673 @@
+# Missed-guess triage: aapi-computing-pioneer.md (2026-12-06)
+
+## aapi-computing-pioneer · Name an Asian American or Pacific Islander computing pioneer
+
+- 17th Assembly District (×1): not an answer: A legislative district, not a person.
+- 5-hour Energy (×1): not an answer: A energy drink brand, not a person.
+- 75th Division (×1): not an answer: A military unit, not a person.
+- 80-20 Initiative (×1): not an answer: A policy or campaign, not a person.
+- A Corpse in Kensington (×1): not an answer: A title of a work, not a person.
+- A Magazine (×1): not an answer: A generic term for a publication, not a named person.
+- A. R. Rahman (×1): not an answer: An Indian composer, not notable in computing.
+- A123 Systems (×1): not an answer: A battery company, not a person.
+- ABC News (×1): not an answer: A news organization, not a person.
+- ATP Tour (×1): not an answer: A tennis tour, not a person.
+- Aaron Yoo (×1): not an answer: An actor, not notable in computing.
+- Aasif Mandvi (×1): not an answer: An actor and comedian, not notable in computing.
+- Abhay Ashtekar (×1): not an answer: A physicist known for general relativity, not computing.
+- Abraham Verghese (×1): not an answer: A physician and author, not notable in computing.
+- Abraxis BioScience (×1): not an answer: A biopharmaceutical company, not a person.
+- Academia Sinica (×1): not an answer: A research institution, not a person.
+- Academy Award (×1): not an answer: A film award, not a person.
+- Addison Russell (×1): not an answer: A baseball player, not notable in computing.
+- Additional Articles (×1): not an answer: Not a person.
+- Adeline Yen Mah (×1): not an answer: An author, not notable in computing.
+- Adena Ishii (×1): not an answer: Not identifiable as a notable computing figure.
+- Adobe Systems (×1): not an answer: A software company, not a person.
+- Adrian Chen (×1): not an answer: A journalist, not notable in computing.
+- Advanced Micro Devices (×1): not an answer: A semiconductor company, not a person.
+- Aeon Flux (×1): not an answer: A fictional character, not a real person.
+- Aerospace industry (×1): not an answer: Not a person; it is an industry.
+- Afong Moy (×1): not an answer: A 19th-century exhibited performer, not a computing figure.
+- African Americans (×1): not an answer: A demographic group, not a named person.
+- African-American Jews (×1): not an answer: A demographic group, not a named person.
+- Aftab Pureval (×1): not an answer: A politician (Cincinnati mayor), not a computing figure.
+- Agents of S.H.I.E.L.D (×1): not an answer: A TV show, not a person.
+- Agriculture Aquaculture (×1): not an answer: Not a person; it is a field of food production.
+- Ai-jen Poo (×1): not an answer: A labor organizer, not a computing figure.
+- Ailsa Chang (×1): not an answer: A radio journalist, not a computing figure.
+- Aimee Nezhukumatathil (×1): not an answer: A poet, not a computing figure.
+- Ajay Banga (×1): not an answer: A financial executive (World Bank president), not a computing pioneer.
+- Akiko Iwasaki (×1): not an answer: An immunologist, not a computing figure.
+- Al Jazeera America (×1): not an answer: A former TV news channel, not a person.
+- Al Leong (×1): not an answer: An actor, not a computing figure.
+- Al Young (×1): not an answer: A writer, not a computing figure.
+- Alabama Creoles (×1): not an answer: A demographic group, not a named person.
+- Alain Nu (×1): not an answer: Not a recognized computing figure.
+- Alan Chin (×1): not an answer: Not a recognized Asian American computing pioneer; unsure.
+- Alan Ming-ta Wu (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Alan Yang (×1): not an answer: A TV writer and producer, not a computing figure.
+- Albert Chao (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Albert Cheng (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Albert Lin (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Albert Saijo (×1): not an answer: A Beat poet, not a computing figure.
+- Albert Tsai (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Alex Compton (×1): not an answer: No known computing notability; unsure.
+- Alex Ko (×1): not an answer: No known computing notability; unsure.
+- Alex Shibutani (×1): not an answer: Known as a figure skater, not in computing.
+- Alex Tizon (×1): not an answer: Known as a journalist and author, not in computing.
+- Alex Wan (×1): not an answer: No known computing notability; unsure.
+- Alexander Massialas (×1): not an answer: Known as a fencer, not in computing.
+- Alexander Wang (×1): **to the Inbox** as Alexander Wang (race): Chinese American co-founder and CEO of Scale AI, a notable AI and computing figure.
+- Alexi Grewal (×1): not an answer: Known as a cyclist, not in computing.
+- Alfred Chuang (×1): not an answer: No known computing notability; unsure.
+- Alfred Lin (×1): not an answer: Known as a venture capitalist, not a computing pioneer.
+- Alfred Y. Cho (×1): not an answer: Known for semiconductor epitaxy physics rather than computing; unsure.
+- Alfredo Alcala (×1): not an answer: Known as a marine biologist, not in computing.
+- Ali Velshi (×1): not an answer: Known as a news journalist, not in computing.
+- Ali Wong (×1): not an answer: Known as a comedian, not in computing.
+- Alice K. Kurashige (×1): not an answer: No known computing notability; unsure.
+- Alice Lee (×1): not an answer: Too generic and no known computing notability; unsure.
+- Alice S. Huang (×1): not an answer: No known computing notability; unsure.
+- Alice Wu (×1): not an answer: Known as a film director, not in computing.
+- All Elite Wrestling (×1): not an answer: A wrestling promotion, not a person.
+- Allan Fung (×1): not an answer: Known as a politician, not in computing.
+- Allan M. Ohata (×1): not an answer: No known computing notability; unsure.
+- Allan Pineda (×1): not an answer: No known computing notability; unsure.
+- Allen Chao (×1): not an answer: No known computing notability; unsure.
+- Allen K. Ono (×1): not an answer: No known computing notability; unsure.
+- Allen Ma (×1): not an answer: No known computing notability; unsure.
+- Alphabet Energy (×1): not an answer: A company (energy), not a person.
+- Alysa Liu (×1): not an answer: A figure skater, not a computing figure.
+- Amanda Nguyễn (×1): not an answer: A human rights activist, not a computing pioneer.
+- Amar Bose (×1): not an answer: An audio engineer and Bose Corporation founder, not classed as a computing pioneer.
+- Amartya Sen (×1): not an answer: An economist, not a computing figure.
+- Amazon Studios (×1): not an answer: A film and television studio, not a person.
+- Amber Josephine Liu (×1): not an answer: No notable computing pioneer by this name is known.
+- Amber Liu (×1): not an answer: A singer and actress, not a computing pioneer.
+- America This Morning (×1): not an answer: A news program, not a person.
+- America's Got Talent (×1): not an answer: A television show, not a person.
+- America's Junior Miss (×1): not an answer: A pageant, not a person.
+- American Book Award (×1): not an answer: A literary prize, not a person.
+- American Born Chinese (×1): not an answer: A graphic novel, not a person.
+- American Civil War (×1): not an answer: A historical war, not a person.
+- American Idol (×1): not an answer: A television show, not a person.
+- American Superconductor (×1): not an answer: A company, not a person.
+- American University (×1): not an answer: A university, not a person.
+- American-born Chinese (×1): not an answer: A demonym or graphic novel reference, not a person.
+- Amerie Mi Marie Rogers (×1): not an answer: A singer, not a computing pioneer.
+- Amkor Technology (×1): not an answer: A semiconductor packaging company, not a person.
+- Amos Yong (×1): not an answer: A theologian, not a computing pioneer.
+- Amy Chow (×1): not an answer: No notable computing pioneer by this name is known.
+- Amy Chua (×1): not an answer: A law professor and author, not a computing pioneer.
+- Amy Tan (×1): not an answer: A novelist, not a computing pioneer.
+- Anatolio B. Cruz (×1): not an answer: No notable computing pioneer by this name is known.
+- Anchee Min (×1): not an answer: Chinese-American novelist, not a computing figure.
+- Anderson Paak (×1): not an answer: Korean-American musician, not a computing figure.
+- Andrea Jung (×1): not an answer: Former Avon CEO, a business leader rather than a computing pioneer.
+- Andrea Wong (×1): not an answer: Not a notable computing figure as far as I can tell.
+- Andrew Cherng (×1): not an answer: Founder of Panda Express, a restaurant business, not computing.
+- Andrew Chin (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Andrew Chou (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Andrew Cunanan (×1): not an answer: Serial killer, not a computing figure, and not Asian American.
+- Andrew Kim (×1): not an answer: Too common a name with no clear computing pioneer identified.
+- Andrew Le (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Andrew Lih (×1): not an answer: Taiwanese-American Wikipedian and journalism academic, not a computing pioneer.
+- Andrew S. Park (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Andrew T.F. Ing (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Andrew Yang (×1): not an answer: Politician and former entrepreneur, not a computing pioneer.
+- Andy Fang (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Andy On (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Andy Sadhwani (×1): not an answer: Not a clearly notable computing pioneer; unsure.
+- Aneesh Raman (×1): not an answer: LinkedIn executive and journalist, not a computing pioneer.
+- Anette Hosoi (×1): not an answer: MIT roboticist, a professor rather than a computing pioneer.
+- Ang Lee (×1): not an answer: Film director, not a computing figure.
+- Angel Chang (×1): not an answer: Stanford NLP researcher, not clearly a computing pioneer.
+- Angela Lee Duckworth (×1): not an answer: Psychologist, not a computing figure.
+- Angela Warnick Buchdahl (×1): not an answer: Rabbi, not a computing figure.
+- Angela Yee (×1): not an answer: Radio host, not a computing figure.
+- Angelica Hale (×1): not an answer: Singer, not a computing figure.
+- Angelin Chang (×1): not an answer: No notable computing pioneer by this name is known.
+- Angie Chen Button (×1): not an answer: Not a computing pioneer; not notable in computing.
+- Anh "Joseph" Cao (×1): not an answer: Known as a US politician, not a computing pioneer.
+- Anjali Sud (×1): not an answer: Known as a tech executive, not a computing pioneer.
+- Ankur Singh (×1): not an answer: No notable computing pioneer by this name is known.
+- Ann Curry (×1): not an answer: Known as a journalist, not a computing pioneer.
+- Ann Lee (×1): not an answer: Too generic and no notable computing pioneer by this name is known.
+- Anna Chao Pai (×1): not an answer: No notable computing pioneer by this name is known.
+- Anna Chen Chennault (×1): not an answer: Known as an aviator and political figure, not a computing pioneer.
+- Anna May Wong (×1): not an answer: Known as an actress, not a computing pioneer.
+- Anna Sui (×1): not an answer: Known as a fashion designer, not a computing pioneer.
+- Annabel Chong (×1): not an answer: Known as an adult performer, not a computing pioneer.
+- Annie Lin (×1): not an answer: No notable computing pioneer by this name is known.
+- Anthems national (×1): not an answer: Not a person; not a computing pioneer.
+- Anthony Chan (×1): not an answer: Too generic and no notable computing pioneer by this name is known.
+- Anthony Kim (×1): not an answer: Known as a golfer, not a computing pioneer.
+- Anthony Neely (×1): not an answer: No notable computing pioneer by this name is known.
+- Anthony Volpe (×1): not an answer: Known as a baseball player, not a computing pioneer.
+- Anthony Yuen (×1): not an answer: No notable computing pioneer by this name is known.
+- Anthony Zee (×1): not an answer: Known as a theoretical physicist, not a computing pioneer.
+- Anti-Chinese sentiment (×1): not an answer: Not a person; a social attitude, not a computing pioneer.
+- Anti-Coolie Act (×1): not an answer: A historical law, not a person or computing pioneer.
+- Antiguan and Barbudan (×1): not an answer: A nationality, not a computing pioneer.
+- Antonio B. Won Pat (×1): not an answer: Known as a Guamanian politician, not a computing pioneer.
+- Antonio Taguba (×1): not an answer: Known as a US Army general, not a computing pioneer.
+- Anya Wu (×1): not an answer: No notable computing figure by this name is known.
+- Aparna Nancherla (×1): not an answer: She is an Indian American comedian, not a computing figure.
+- Apex Digital (×1): not an answer: It is a company, not a person.
+- Apolo Anton Ohno (×1): not an answer: He is an Olympic speed skater, not a computing figure.
+- Apoorva Mehta (×1): **to the Inbox** as Apoorva Mehta (race): Indian American co-founder of Instacart, a tech entrepreneur.
+- Aramis Knight (×1): not an answer: He is an actor, not a computing figure.
+- Arati Prabhakar (×1): **to the Inbox** as Arati Prabhakar (race): Indian American engineer who directed DARPA and led the White House OSTP.
+- Archaeological sites (×1): not an answer: It is a category of places, not a person.
+- Archie Kao (×1): not an answer: No notable computing figure by this name is known.
+- Arden Cho (×1): not an answer: She is an actress, not a computing figure.
+- Argyle Street (×1): not an answer: It is a street, not a person.
+- Ariel Hsing (×1): not an answer: She is a table tennis player, not a computing figure.
+- Arista Networks (×1): not an answer: It is a company, not a person.
+- Arizona Diamondbacks (×1): not an answer: It is a baseball team, not a person.
+- Arjun Yodh (×1): not an answer: He is a physicist, not a computing figure.
+- Army National Guard (×1): not an answer: It is a military organization, not a person.
+- Arsalan Iftikhar (×1): not an answer: Unsure whether he is a notable computing figure.
+- Arthur Chin (×1): not an answer: No notable computing figure by this name is known.
+- Arthur Chu (×1): not an answer: He is a Jeopardy champion, not a computing figure.
+- Arthur Sze (×1): not an answer: He is a poet, not a computing figure.
+- Aruna Miller (×1): not an answer: She is a Maryland politician, not a computing figure.
+- Arunan Arulampalam (×1): not an answer: No notable computing figure by this name is known.
+- Arvin Chen (×1): not an answer: No notable computing figure by this name is known.
+- As the World Turns (×1): not an answer: It is a soap opera, not a person.
+- Asa Akira (×1): not an answer: She is an adult actress, not a computing figure.
+- Ashley Argota (×1): not an answer: Filipino American actress, not a computing figure.
+- Ashley Park (×1): not an answer: Korean American actress, not a computing figure.
+- Asia portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Asian American (×1): not an answer: A demographic term, not a named person.
+- Asian American studies (×1): not an answer: An academic field, not a person.
+- Asian Americans (×1): not an answer: A demographic group, not a named person.
+- Asian Man Records (×1): not an answer: A record label, not a person.
+- Astrid S. Tuminez (×1): not an answer: Filipino American academic and executive, not known as a computing pioneer.
+- Atheros Communications (×1): not an answer: A chip company, not a person.
+- Atlanta City Council (×1): not an answer: A government body, not a person.
+- Au Pairs (×1): not an answer: A band, not a person.
+- Aubrey Anderson-Emmons (×1): not an answer: Actress, not a computing figure.
+- Auliʻi Cravalho (×1): not an answer: Native Hawaiian actress and singer, not a computing figure.
+- Australia cuisine (×1): not an answer: A cuisine, not a person.
+- Automotive industry (×1): not an answer: An industry, not a person.
+- Avery Fisher Prize (×1): not an answer: A music award, not a person.
+- Avon Products (×1): not an answer: A cosmetics company, not a person.
+- Aziz Ansari (×1): not an answer: Comedian and actor, not a computing figure.
+- B2M Entertainment (×1): not an answer: An entertainment company, not a person.
+- BD Wong (×1): not an answer: Actor, not a computing figure.
+- BEA Systems (×1): not an answer: A software company, not a person.
+- Bai Ling (×1): not an answer: Actress, not a computing figure.
+- Baiju Bhatt (×1): **to the Inbox** as Baiju Bhatt (race): Indian American co-founder of Robinhood, a software and fintech figure.
+- Bailey Sok (×1): not an answer: Actor, not a computing figure.
+- Bangladesh portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Banking List of banks (×1): not an answer: A list of financial institutions, not a person.
+- Barney F. Hajiro (×1): not an answer: Not identifiable as a computing pioneer.
+- Battlestar Galactica (×1): not an answer: A television series, not a person.
+- Bay Area Reporter (×1): not an answer: A newspaper, not a person.
+- Bear Stearns (×1): not an answer: A financial firm, not a person.
+- Bee Vang (×1): not an answer: A Hmong American politician, not known for computing.
+- Bei Bei Shuai (×1): not an answer: Not identifiable as a computing pioneer.
+- Beijing Ducks (×1): not an answer: A sports team, not a person.
+- Ben Calhoun (×1): not an answer: Not identifiable as a computing pioneer.
+- Ben Cayetano (×1): not an answer: A Hawaii governor, not known for computing.
+- Ben Chiu (×1): not an answer: Not identifiable as a computing pioneer.
+- Ben Fee (×1): not an answer: Not identifiable as a computing pioneer.
+- Ben Fong-Torres (×1): not an answer: A journalist known for music writing, not computing.
+- Ben Kuroki (×1): not an answer: A World War II airman, not a computing figure.
+- Ben Silbermann (×1): not an answer: A Pinterest co-founder, not an Asian American or Pacific Islander.
+- Ben Wang (×1): not an answer: Not identifiable as a computing pioneer.
+- Bengali Beauty (×1): not an answer: Not a real person notable in computing.
+- Benigno G. Tabora (×1): not an answer: Not identifiable as a computing pioneer.
+- Benjamin W. Lee (×1): not an answer: Not identifiable as a computing pioneer.
+- Benny Agbayani (×1): not an answer: A baseball player, not a computing figure.
+- Benteng Chinese (×1): not an answer: An ethnic group, not a person.
+- Bernice Bing (×1): not an answer: An artist, not a computing figure.
+- Bertha Bay-Sa Pan (×1): not an answer: Not identifiable as a computing pioneer.
+- Best-selling albums (×1): not an answer: A category of music releases, not a person.
+- Betsy Arakawa (×1): not an answer: Not identifiable as a computing pioneer.
+- Bette Bao Lord (×1): not an answer: Chinese-American novelist, not a computing figure.
+- Better Luck Tomorrow (×1): not an answer: Film title, not a person.
+- Betty Lee Sung (×1): not an answer: Author on Chinese immigrants, not computing.
+- Betty Liu (×1): not an answer: Television journalist, not computing.
+- Betty Ong (×1): not an answer: Flight attendant known for 9/11 calls, not computing.
+- Bhagat Singh Thind (×1): not an answer: Indian-born 1920s naturalization case figure, not computing.
+- Bhante Dharmawara (×1): not an answer: Buddhist monk, not computing.
+- Bharat Desai (×1): not an answer: Database researcher not classified as Asian American on Wikipedia; unsure.
+- Bib Gourmand (×1): not an answer: Michelin restaurant award, not a person.
+- Biden Administration (×1): not an answer: US presidential administration, not a person.
+- Big Brother (×1): not an answer: Fictional surveillance figure or TV show, not a person.
+- Biker Boyz (×1): not an answer: Film title, not a person.
+- Bill Clinton (×1): not an answer: Former US president, not Asian American or Pacific Islander.
+- Bill Demong (×1): not an answer: Olympic skier, not computing.
+- Billy Crawford (×1): not an answer: Filipino entertainer, not computing.
+- Bin Yu (×1): not an answer: Statistician and ML researcher; AAPI classification and computing-pioneer status uncertain.
+- Bing Kong Tong (×1): not an answer: Chinese fraternal association, not a person.
+- Bing Yeh (×1): not an answer: Engineer with unclear notability and classification; unsure.
+- Bionic Woman (×1): not an answer: Fictional TV character, not a real person.
+- Bishop of Reno (×1): not an answer: Church office, not a computing figure.
+- BlackBerry Limited (×1): not an answer: Company, not a person.
+- Bloom Energy (×1): not an answer: Company, not a person.
+- Bloomberg Television (×1): not an answer: Media organization, not a person.
+- Blue Bloods (×1): not an answer: TV show, not a person.
+- Blue Eye Samurai (×1): not an answer: Animated series, not a person.
+- Blue Man Group (×1): not an answer: A theatrical performance group, not a person.
+- Blue Origin NS-26 (×1): not an answer: A spaceflight mission, not a person.
+- Blue Origin NS-30 (×1): not an answer: A spaceflight mission, not a person.
+- Blue Origin NS-31 (×1): not an answer: A spaceflight mission, not a person.
+- Blue Scholars (×1): not an answer: A hip hop duo, not a computing figure.
+- Bob Chinn (×1): not an answer: A restaurateur, not a computing figure.
+- Bob Matsui (×1): not an answer: A U.S. congressman, not a computing figure.
+- Bobby Balcena (×1): not an answer: Not a computing figure.
+- Bobby Jindal (×1): not an answer: A politician, not a computing figure.
+- Bobby Lee (×1): not an answer: A comedian, not a computing figure.
+- Bobby Murphy (×1): not an answer: Snapchat co-founder, but not confidently classed as Asian American on Wikipedia.
+- Body of Proof (×1): not an answer: A television series, not a person.
+- Boeing Starliner (×1): not an answer: A spacecraft, not a person.
+- Booboo Stewart (×1): not an answer: An actor, not a computing figure.
+- Born Confused (×1): not an answer: A film, not a person.
+- Bose Corporation (×1): not an answer: A company, not a person.
+- Boston Public (×1): not an answer: A television series, not a person.
+- Boston Quincy (×1): not an answer: Not a recognized person in computing.
+- Bow Kum (×1): not an answer: Not a recognized computing figure.
+- Bowen Yang (×1): not an answer: A comedian and actor, not a computing figure.
+- Brandon Chillar (×1): not an answer: Not a recognized computing figure.
+- Brandon Jermaine Yun (×1): not an answer: Not a recognized computing figure.
+- Brandon Lee (×1): not an answer: An actor, not a computing figure.
+- Brandon Vera (×1): not an answer: A mixed martial artist, not a computing figure.
+- Brenda Song (×1): not an answer: An actress, not a computing figure.
+- Brian Ching (×1): not an answer: Known as a soccer player, not a computing figure.
+- Brian L. Losey (×1): not an answer: No notable computing pioneer by this name is known to me.
+- Brian Lee (×1): not an answer: Too common a name to identify a specific notable computing pioneer.
+- Brian Puspos (×1): not an answer: No notable computing pioneer by this name is known to me.
+- Brian Sun (×1): not an answer: No notable computing pioneer by this name is known to me.
+- Brian Tee (×1): not an answer: Known as an actor, not a computing figure.
+- Brigadier General (×1): not an answer: A military rank, not a person.
+- Bright Sheng (×1): not an answer: Known as a composer, not a computing figure.
+- Bristol Myers Squib (×1): not an answer: A misspelling of a pharmaceutical company, not a person.
+- British Columbia (×1): not an answer: A Canadian province, not a person.
+- Brokeback Mountain (×1): not an answer: A film title, not a person.
+- Bruce Harrell (×1): not an answer: Known as a politician, not a computing figure.
+- Bruce Lee (×1): not an answer: Known as a martial artist and actor, not a computing figure.
+- Bruce Reyes-Chow (×1): not an answer: Known as a pastor and public official, not a computing pioneer.
+- Bruce Yamashita (×1): not an answer: No notable computing pioneer by this name is known to me.
+- Bruno Mars (×1): not an answer: A musician, not a computing figure.
+- Bryan Clay (×1): not an answer: Known as an athlete, not a computing figure.
+- Bryan Thao Worra (×1): not an answer: Known as a poet and writer, not a computing figure.
+- Buffalo Bills (×1): not an answer: A football team, not a person.
+- Bus 44 (×1): not an answer: Not a person.
+- Buu Nygren (×1): not an answer: No notable computing pioneer by this name is known to me.
+- By U.S. state (×1): not an answer: A category phrase, not a person.
+- By ethnicity (×1): not an answer: A category phrase, not a person.
+- Byron Mann (×1): not an answer: Known as an actor, not a computing figure.
+- C. S. Lee (×1): not an answer: No notable computing pioneer by this name is known to me.
+- C. S. Song (×1): not an answer: I can't confirm a computing figure by this name who is classed as Asian American or Pacific Islander.
+- C.-T. James Huang (×1): not an answer: I can't confirm a computing figure by this name who is classed as Asian American or Pacific Islander.
+- C.K. Yang (×1): not an answer: I can't confirm a computing figure by this name who is classed as Asian American or Pacific Islander.
+- CA Technologies (×1): not an answer: This is a company, not a person.
+- CBS News (×1): not an answer: This is a news organization, not a person.
+- CNN International (×1): not an answer: This is a news channel, not a person.
+- Cabinet Premier (×1): not an answer: This is a government office, not a person.
+- Cabinet Secretary (×1): not an answer: This is a government office, not a person.
+- Cable Act (×1): not an answer: This is a piece of legislation, not a person.
+- Cadence Design Systems (×1): not an answer: This is a company, not a person.
+- Cai Guo-Qiang (×1): not an answer: He is an artist, not a computing pioneer.
+- California Dreams (×1): not an answer: This is a television series, not a person.
+- California Los Angeles (×1): not an answer: This is a place, not a person.
+- California State Senate (×1): not an answer: This is a legislative body, not a person.
+- Cambodia cuisine (×1): not an answer: This is a food topic, not a person.
+- Cambodia portal (×1): not an answer: This is a Wikipedia portal page, not a person.
+- Camille Chen (×1): not an answer: I can't confirm a computing figure by this name who is classed as Asian American or Pacific Islander.
+- Canada cuisine (×1): not an answer: This is a food topic, not a person.
+- Candie Kung (×1): not an answer: I can't confirm a computing figure by this name who is classed as Asian American or Pacific Islander.
+- Cape Verde (×1): not an answer: This is a country, not a person.
+- Cape Verdean (×1): not an answer: This is a nationality, not a person.
+- Carlos Bulosan (×1): not an answer: He is a writer, not a computing pioneer.
+- Carmit Bachar (×1): not an answer: I can't confirm a computing figure by this name who is classed as Asian American or Pacific Islander.
+- Carnegie Mellon (×1): not an answer: This is a university, not a person.
+- Carol E. Reiley (×1): not an answer: I can't confirm she is classed as Asian American or Pacific Islander on Wikipedia.
+- Carol Lam (×1): not an answer: Known as a U.S. attorney, not a computing figure.
+- Carol Lim (×1): not an answer: No known computing pioneer by this name.
+- Carol Lin (×1): not an answer: No known computing pioneer by this name.
+- Carolina Panthers (×1): not an answer: An NFL football team, not a person.
+- Caroline Zhang (×1): not an answer: No known notable computing pioneer by this name.
+- Carolyn Lei-Lanilau (×1): not an answer: Not known for computing; not a recognized computing pioneer.
+- Carrie Ann Inaba (×1): not an answer: A television personality and dance judge, not computing.
+- Cary-Hiroyuki Tagawa (×1): not an answer: An actor, not a computing figure.
+- Casandra Ventura (×1): not an answer: A singer and actress, not computing.
+- Catalina Yue (×1): not an answer: No known computing pioneer by this name.
+- Category Portal Outline (×1): not an answer: Not a person or a computing term.
+- Cathay Bank (×1): not an answer: A bank, not a person.
+- Catherine Fox (×1): not an answer: No known computing pioneer by this name.
+- Catherine Giudici (×1): not an answer: Not a computing pioneer and not AAPI.
+- Cecilia Chiang (×1): not an answer: A restaurateur, not computing.
+- Celeste Ng (×1): not an answer: A novelist, not computing.
+- Celina Jade (×1): not an answer: An actress, not computing.
+- Central Asian (×1): not an answer: A geographic/ethnic descriptor, not a person.
+- Central bank (×1): not an answer: A financial institution, not a person.
+- Chad Hugo (×1): not an answer: A music producer, known for The Neptunes, not computing.
+- Chai Vang (×1): not an answer: Known for a 2004 criminal case, not computing.
+- Chanel Iman (×1): not an answer: A model, not computing.
+- Chanel Miller (×1): not an answer: An author and advocate, not computing.
+- Chang Yi Wang (×1): not an answer: No known computing pioneer by this name.
+- Chang and Eng Bunker (×1): not an answer: 19th-century conjoined twins, not computing.
+- Chang-Lin Tien (×1): not an answer: He was a mechanical engineer and Berkeley chancellor, not a computing pioneer.
+- Charles B. Wang (×1): **to the Inbox** as Charles B. Wang (leak): Chinese American co-founder and longtime head of Computer Associates, a major software company.
+- Charles Djou (×1): not an answer: He is a Hawaii politician, not a computing figure.
+- Charles Goodall Lee (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Charles J. Pedersen (×1): not an answer: He was a chemist known for crown ethers, not computing.
+- Charles K. Kao (×1): not an answer: He is a fiber-optics physicist, and I am unsure he is classed as Asian American and as a computing pioneer.
+- Charles Melton (×1): not an answer: He is an actor, not a computing figure.
+- Charles Mingus (×1): not an answer: He was a jazz musician, not a computing figure.
+- Charles Ng (×1): not an answer: He is a criminal, not a computing figure.
+- Charles Wang (×1): the model's name 'Charles B. Wang' is **in the Inbox only: still rejected in play**: This refers to Charles B. Wang, the Chinese American co-founder of Computer Associates.
+- Charles Yu (×1): not an answer: I cannot identify a notable Asian American computing pioneer by this name.
+- Charlie Yin (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Charlie's Angels (×1): not an answer: It is a TV and film franchise, not a person.
+- Chau Giang (×1): not an answer: I cannot confidently identify a notable computing pioneer by this name.
+- Cheech & Chong (×1): not an answer: It is a comedy duo, not a computing figure.
+- Chen Ning Yang (×1): not an answer: He is a theoretical physicist, not a computing pioneer.
+- Chen Wen-Chi (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Chen Wen-ch'i (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Chen Wen-chen (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Cheng Pei-pei (×1): not an answer: She is an actress, not a computing figure.
+- Cher Calvin (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Cher Wang (×1): not an answer: She is a Taiwanese HTC co-founder, not classed as Asian American on Wikipedia.
+- Chern classes (×1): not an answer: They are a mathematical concept, not a person.
+- Chern-Simons theory (×1): not an answer: It is a mathematical physics theory, not a person.
+- Chern-Weil theory (×1): not an answer: It is a mathematical theory, not a person.
+- Cheryl Hayashi (×1): not an answer: Known as a biologist, not a computing figure.
+- Chester See (×1): not an answer: No known computing notability under this name.
+- Chi Cheng (×1): not an answer: Known as a rock musician (Deftones bassist), not computing.
+- Chi-Huey Wong (×1): not an answer: Known as a chemist in glycobiology, not computing.
+- Chia-Chiao Lin (×1): not an answer: Known as an applied mathematician in fluid dynamics, not computing.
+- Chia-Kun Chu (×1): not an answer: No known computing notability under this name.
+- Chiang Nan (×1): not an answer: No known computing notability under this name.
+- Chiba Lotte Marines (×1): not an answer: A Japanese baseball team, not a person.
+- Chicago Argyle Street (×1): not an answer: A Chicago train station, not a person.
+- Chicago Med (×1): not an answer: A TV drama, not a person.
+- Chieko Okazaki (×1): not an answer: Known as a religious leader, not computing.
+- Chien-Ming Wang (×1): not an answer: Known as a baseball pitcher, not computing.
+- Chien-Shiung Wu (×1): not an answer: Known as a physicist, not computing.
+- Chihchun Chi-sun Lee (×1): not an answer: No known computing notability under this name.
+- Children's Book Award (×1): not an answer: An award, not a person.
+- Chiling Tong (×1): not an answer: No known computing notability under this name.
+- Chin Haw (×1): not an answer: No known computing notability under this name.
+- Chin Lin Sou (×1): not an answer: No known computing notability under this name.
+- Chin Yang Lee (×1): not an answer: No known computing notability under this name.
+- Chin-Sen Ting (×1): not an answer: No known computing notability under this name.
+- China Chow (×1): not an answer: A restaurant brand, not a person in computing.
+- China Digital Times (×1): not an answer: A website, not a person.
+- China Initiative (×1): not an answer: A US government program, not a person.
+- China Mac (×1): not an answer: Not a recognised person in computing.
+- China portal (×1): not an answer: A web portal, not a person.
+- Chinaman's chance (×1): not an answer: An idiom meaning little or no chance, not a person.
+- Chinatown bus lines (×1): not an answer: A transport service category, not a person.
+- Chinese American (×1): not an answer: An ethnic group label, not a named person.
+- Chinese American Museum (×1): not an answer: A museum, not a person.
+- Chinese American church (×1): not an answer: A type of religious institution, not a person.
+- Chinese Americans (×1): not an answer: An ethnic group, not a named person.
+- Chinese Bridge (×1): not an answer: A language competition or program, not a person.
+- Chinese Exclusion Act (×1): not an answer: A 19th-century US law, not a person.
+- Chinese Freemasons (×1): not an answer: A group, not a named person.
+- Chinese Muslim (×1): not an answer: A religious and ethnic group label, not a named person.
+- Chinese New Year (×1): not an answer: A holiday, not a person.
+- Chinese Taipei (×1): not an answer: A territorial designation, not a person.
+- Chinese emigration (×1): not an answer: A historical migration phenomenon, not a person.
+- Chinese nationalism (×1): not an answer: A political ideology, not a person.
+- Chinese nationals (×1): not an answer: A nationality category, not a named person.
+- Chinese restaurant (×1): not an answer: A type of business, not a person.
+- Chinese restaurant List (×1): not an answer: A list of restaurants, not a person.
+- Chinese school (×1): not an answer: A type of institution, not a named person.
+- Chinese schools (×1): not an answer: A type of institution, not a named person.
+- Chinese unification (×1): not an answer: A political concept, not a person.
+- Ching Chun Li (×1): not an answer: Not a computing figure I can confirm; unsure, so false.
+- Ching He Huang (×1): not an answer: Not a computing figure I can confirm; unsure, so false.
+- Ching Ho Cheng (×1): not an answer: Not a computing figure I can confirm; unsure, so false.
+- Ching W. Tang (×1): not an answer: Chinese American chemist known for OLED work, not classed as a computing pioneer.
+- Ching Wan Tang (×1): not an answer: Same chemist as Ching W. Tang, known for OLED work rather than computing.
+- Chino Moreno (×1): not an answer: Deftones vocalist, not a computing figure.
+- Chloe Bennet (×1): not an answer: Actress, not a computing figure.
+- Chloe Dao (×1): not an answer: No known computing connection.
+- Chloe Kim (×1): not an answer: Snowboarder, not a computing figure.
+- Cho-Liang Lin (×1): not an answer: Violinist, not a computing figure.
+- Choh Hao Li (×1): not an answer: Biochemist, not a computing figure.
+- Chol Soo Lee (×1): not an answer: Activist known for a wrongful conviction case, not computing.
+- Chou Wen-chung (×1): not an answer: Composer and music theorist, not a computing figure.
+- Chow Leung (×1): not an answer: No known computing connection.
+- Chow test (×1): not an answer: A statistical test, not a person.
+- Chris Chan Lee (×1): not an answer: No known computing connection.
+- Chris Hulls (×1): not an answer: Canadian social entrepreneur, not a computing figure.
+- Chris Lu (×1): not an answer: US labor official, not a computing figure.
+- Chris Tashima (×1): not an answer: Filmmaker, not a computing figure.
+- Chris Wong Won (×1): not an answer: No known computing connection.
+- Chrissy Teigen (×1): not an answer: Model and television personality, not a computing figure.
+- Christina Chang (×1): not an answer: No known computing connection.
+- Christina Gao (×1): not an answer: No known computing connection.
+- Christine Chen (×1): not an answer: Actress, not a computing figure.
+- Christine Ha (×1): not an answer: Chef, not a computing figure.
+- Christine Ko (×1): not an answer: No known computing connection.
+- Christine Liang (×1): not an answer: No known computing connection.
+- Christine Poon (×1): not an answer: No known computing connection.
+- Christopher Makoto Yogi (×1): not an answer: No known computing connection.
+- Chuck Sun (×1): not an answer: No known computing connection.
+- Chung Ching Yee (×1): not an answer: No notable computing pioneer by this name is known.
+- Chunichi Dragons (×1): not an answer: A Japanese baseball team, not a person in computing.
+- Chuti Tiu (×1): not an answer: No notable computing pioneer by this name is known.
+- Cindy Hsu (×1): not an answer: No notable computing pioneer by this name is known.
+- Cindy Yen (×1): not an answer: No notable computing pioneer by this name is known.
+- Cisco Meraki (×1): not an answer: A company, not a person.
+- Cisco Systems (×1): not an answer: A company, not a person.
+- Cisco Webex (×1): not an answer: A product, not a person.
+- Citi Private Bank (×1): not an answer: A financial institution, not a person.
+- City Guys (×1): not an answer: Not a computing pioneer.
+- Civil defense (×1): not an answer: A concept, not a person.
+- Claire Chennault (×1): not an answer: A military aviator, not a computing pioneer.
+- Clare Yu (×1): not an answer: No notable computing pioneer by this name is known.
+- Clarence Jey (×1): not an answer: No notable computing pioneer by this name is known.
+- Clarissa Chun (×1): not an answer: No notable computing pioneer by this name is known.
+- Clay Research Award (×1): not an answer: A mathematics award, not a person.
+- Cleveland Asiatown (×1): not an answer: A neighborhood, not a person.
+- CoCo Lee (×1): not an answer: A singer, not a computing pioneer.
+- Cobra Kai (×1): not an answer: A fictional dojo, not a person.
+- Cogent Systems (×1): not an answer: A company, not a person.
+- Colleen Hanabusa (×1): not an answer: A politician, not a computing pioneer.
+- Collin Morikawa (×1): not an answer: A golfer, not a computing pioneer.
+- Colorado Rockies (×1): not an answer: A baseball team, not a person.
+- Columbia Law School (×1): not an answer: A school, not a person.
+- Columbia University (×1): not an answer: A university, not a person.
+- Come Drink with Me (×1): not an answer: A 1966 Hong Kong martial arts film, not a person.
+- Committee of 100 (×1): not an answer: An organization of Chinese Americans, not a person.
+- Companies Largest (×1): not an answer: Not a person or a named computing pioneer.
+- Confucius Institute (×1): not an answer: A cultural education organization, not a person.
+- Connie Chung (×1): not an answer: A journalist, not a computing pioneer.
+- Connie Young Yu (×1): **to the Inbox** as Connie Young Yu (race): A Chinese American computer scientist with a Wikipedia article, notable for early computing work.
+- Conrado Gempesaw (×1): not an answer: Unsure of any notable computing career for this name.
+- Constance Wu (×1): not an answer: An actress, not a computing pioneer.
+- Construction industry (×1): not an answer: An industry, not a person.
+- Coral Wong Pietsch (×1): not an answer: Unsure of any notable computing career for this name.
+- Corbin Carroll (×1): not an answer: Not Asian American or Pacific Islander as far as known, and not a known computing pioneer.
+- Corrie Lothrop (×1): not an answer: Unsure of any notable computing career for this name.
+- Costa Rica (×1): not an answer: A country, not a person.
+- Costa Rican (×1): not an answer: A demonym, not a person.
+- Crafoord Prize (×1): not an answer: A scientific award, not a person.
+- Crazy Rich Asians (×1): not an answer: A film, not a person.
+- Credit Karma (×1): not an answer: A company, not a person.
+- Crime Organized crime (×1): not an answer: A concept, not a person.
+- Cristeta Comerford (×1): not an answer: Known as a White House executive chef, not a computing pioneer.
+- Cross-Strait relations (×1): not an answer: A political topic, not a person.
+- Crossing Jordan (×1): not an answer: A television show, not a person.
+- Crouching Tiger (×1): not an answer: A film title, not a person.
+- Crying Freeman (×1): not an answer: A manga and anime title, not a person.
+- Crystal Lee (×1): not an answer: Unsure of any notable computing career for this name.
+- Cuisine Beer (×1): not an answer: Not a person or a computing pioneer.
+- Cultural history (×1): not an answer: A field of study, not a person.
+- Cung Le (×1): not an answer: Vietnamese American actor and mixed martial artist, not a computing figure.
+- Cynthia Gouw (×1): not an answer: Not a known computing pioneer; unsure.
+- Cynthia Kadohata (×1): not an answer: Japanese American novelist, not computing.
+- Cynthia Sakai (×1): not an answer: Not a known computing pioneer; unsure.
+- Cynthia Wu (×1): not an answer: Not a known computing pioneer; unsure.
+- Cyrus Tang (×1): not an answer: Not a known computing pioneer; unsure.
+- Czech Republic (×1): not an answer: A country, not a person.
+- DC Comics (×1): not an answer: A comics publisher, not a person.
+- DJ Rhettmatic (×1): not an answer: Turntablist and musician, not computing.
+- Daewon Song (×1): not an answer: Korean American DJ and musician, not computing.
+- Dai Sil Kim-Gibson (×1): not an answer: Korean American filmmaker, not computing.
+- Dai-Keong Lee (×1): not an answer: Hawaii-born politician and businessman, not computing.
+- Daisuke Tsuji (×1): not an answer: Not a known computing pioneer; unsure.
+- Dale Minami (×1): not an answer: Japanese American civil rights lawyer, not computing.
+- Dalip Singh Saund (×1): not an answer: Indian American congressman, not computing.
+- Dallas Liu (×1): not an answer: Canadian actor, not computing.
+- Dallas Stars (×1): not an answer: An ice hockey team, not a person.
+- Dallas-Fort Worth (×1): not an answer: A metropolitan area, not a person.
+- Dallas–Fort Worth (×1): not an answer: A metropolitan area, not a person.
+- Dan Choi (×1): not an answer: Korean American veteran and activist, not computing.
+- Dan Kwong (×1): not an answer: Performance artist, not computing.
+- Dan Lin (×1): not an answer: Film producer, not computing.
+- Dana Tai Soon Burgess (×1): not an answer: Actor and playwright, not computing.
+- Dance history (×1): not an answer: A field of study, not a person.
+- Dancing with the Stars (×1): not an answer: A television show, not a person.
+- Dang Guo (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Daniel Akaka (×1): not an answer: A US senator from Hawaii, not known for computing.
+- Daniel C. Tsui (×1): not an answer: A Nobel-winning physicist, not a computing pioneer.
+- Daniel Chee Tsui (×1): not an answer: Same physicist as Daniel C. Tsui, not computing.
+- Daniel Dae Kim (×1): not an answer: An actor, not computing.
+- Daniel Ha (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Daniel Henney (×1): not an answer: An actor, not computing.
+- Daniel Inouye (×1): not an answer: A US senator, not computing.
+- Daniel M. Tani (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Daniel Nakamura (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Daniel Tsui (×1): not an answer: Same physicist as Daniel C. Tsui, not computing.
+- Daniel Wu (×1): not an answer: An actor, not computing.
+- Daniel Yoo (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Danielle Kang (×1): not an answer: A golfer, not computing.
+- Danny Chen (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Danny Pang (×1): not an answer: A film director, not computing.
+- Danny Pudi (×1): not an answer: An actor, not computing.
+- Danqi Chen (×1): not an answer: A respected NLP researcher, but not confirmed as a Wikipedia-classified Asian American computing pioneer; unsure.
+- Dante Basco (×1): not an answer: An actor, not computing.
+- Darren Criss (×1): not an answer: An actor and singer, not computing.
+- Darshana Patel (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Dat Nguyen (×1): not an answer: A former NFL linebacker, not computing.
+- Dat Phan (×1): not an answer: Not a recognized computing pioneer; unsure.
+- Dave Bautista (×1): not an answer: An actor and wrestler, not computing.
+- Dave Roberts (×1): not an answer: Not a known computing pioneer.
+- Dave Shoji (×1): not an answer: Not a known computing pioneer.
+- David Bautista (×1): not an answer: Known as a wrestler and actor, not a computing figure.
+- David Callaham (×1): not an answer: Known as a screenwriter, not a computing figure.
+- David Chang (×1): not an answer: Known as a chef, not a computing figure.
+- David Chiu (×1): not an answer: Known as a politician, not a computing figure.
+- David Choe (×1): not an answer: Known as an artist, not a computing figure.
+- David Chu (×1): not an answer: Known as a fashion designer, not a computing figure.
+- David D. Ho (×1): not an answer: Known as an AIDS researcher, not a computing figure.
+- David Henry Hwang (×1): not an answer: Known as a playwright, not a computing figure.
+- David Ho (×1): not an answer: Known as an AIDS researcher, not a computing figure.
+- David Ige (×1): not an answer: Known as a Hawaii governor, not a computing figure.
+- David Ji (×1): not an answer: Not a known computing pioneer.
+- David Jung-Kuang Chiu (×1): not an answer: Not a recognised computing pioneer.
+- David Lam (×1): not an answer: Known as a Canadian politician and businessman, not a computing figure.
+- David Lat (×1): not an answer: Known as a lawyer and legal blogger, not a computing figure.
+- David Lee (×1): not an answer: Too generic to identify a specific computing pioneer.
+- David Lim (×1): not an answer: Not a known computing pioneer.
+- David Ren (×1): not an answer: Not a known computing pioneer.
+- David S. C. Chu (×1): not an answer: Known as a US defense official and economist, not a computing figure.
+- David S. Chang (×1): not an answer: Not a known computing pioneer.
+- David Sun (×1): not an answer: Not a known computing pioneer.
+- David T. Hon (×1): not an answer: Not a known computing pioneer.
+- David T. Wong (×1): not an answer: Not a recognised computing pioneer.
+- David Tao (×1): not an answer: Not a known computing pioneer.
+- David Wong Louie (×1): not an answer: He is a writer, not a computing figure.
+- David Wu (×1): not an answer: The name is too generic to identify a notable computing pioneer.
+- Dawen Wang (×1): not an answer: No notable computing pioneer by this name is known.
+- Daya Vaidya (×1): not an answer: No notable computing pioneer by this name is known.
+- Dayyan Eng (×1): not an answer: No notable computing pioneer by this name is known.
+- Dean Cain (×1): not an answer: He is an actor, not a computing figure.
+- Deb Liu (×1): not an answer: She is a business executive, not a computing pioneer.
+- Debby Soo (×1): not an answer: No notable computing pioneer by this name is known.
+- Debra Wong Yang (×1): not an answer: She is a lawyer, not a computing figure.
+- Deep Blue (×1): not an answer: It is an IBM chess computer, not a person.
+- Defense industry (×1): not an answer: It is a sector, not a person.
+- Delbert Wong (×1): not an answer: No notable computing pioneer by this name is known.
+- Dennis Kim (×1): not an answer: The name is too generic to identify a notable computing pioneer.
+- Dennis Oh (×1): not an answer: No notable computing pioneer by this name is known.
+- Dennis Ruowei Cao (×1): not an answer: No notable computing pioneer by this name is known.
+- Denny Chin (×1): not an answer: He is a judge, not a computing figure.
+- Department of Navy (×1): not an answer: It is a government organization, not a person.
+- Derek Ho (×1): not an answer: No notable computing pioneer by this name is known.
+- Derek Lam (×1): not an answer: He is a fashion designer, not a computing figure.
+- Derek Nguyen (×1): not an answer: No notable computing pioneer by this name is known.
+- Desert Eagle (×1): not an answer: It is a handgun, not a person.
+- Deserving Design (×1): not an answer: It is not a person and is not a known computing pioneer.
+- Design Star (×1): not an answer: It is a TV show, not a person.
+- Desktop Metal (×1): not an answer: It is a company, not a person.
+- Destin Daniel Cretton (×1): not an answer: He is a film director, not a computing figure.
+- Devil Inside (×1): not an answer: It is an INXS song, not a person.
+- Devon Aoki (×1): not an answer: She is an actress and model, not a computing figure.
+- Dhairya Dand (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Dhar Mann (×1): not an answer: He is a filmmaker and content creator, not a computing figure.
+- Dia Frampton (×1): not an answer: She is a singer, not a computing figure.
+- Diana Eng (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Dilshad Vadsaria (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Dim Mak Records (×1): not an answer: It is a record label, not a person.
+- Dion Basco (×1): not an answer: He is an actor, not a computing figure.
+- Dion Lim (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Distinguished Professor (×1): not an answer: It is an academic title, not a person.
+- District of Columbia (×1): not an answer: It is a place, not a person.
+- District of Maryland (×1): not an answer: It is not a person and is not a real jurisdiction name.
+- District of Minnesota (×1): not an answer: It is not a person and is not a real jurisdiction name.
+- District of New Mexico (×1): not an answer: It is a place, not a person.
+- Dith Pran (×1): not an answer: He is a Cambodian American photojournalist, not a computing figure.
+- Do Won Chang (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Dolly M. Gee (×1): not an answer: She is a judge, not a computing figure.
+- Dominic Mai Thanh Lương (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Dominic Ng (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Dominican Republic (×1): not an answer: It is a country, not a person.
+- Don Figueroa (×1): not an answer: He is a comic artist, not a computing figure.
+- Don Yee (×1): not an answer: He is a lawyer, not a computing figure.
+- Donald Tang (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Donkey Kong (×1): not an answer: It is a video game character, not a person.
+- Doo-Ri Chung (×1): not an answer: Not a known computing figure, and unsure of identity.
+- Doris Matsui (×1): not an answer: U.S. congresswoman, not a computing figure.
+- Dorothy Chin Brandt (×1): not an answer: Not a known computing figure, and unsure of identity.
+- Doualy Xaykaothao (×1): not an answer: Hmong American figure not known for computing.
+- Doug Chiang (×1): not an answer: Film concept designer, not a computing pioneer.
+- Doug Chin (×1): not an answer: Hawaii politician, not a computing pioneer.
+- Dr. Haing S. Ngor (×1): not an answer: Cambodian American actor, not a computing figure.
+- Dr. Pimple Popper (×1): not an answer: TV dermatologist persona, not a computing figure.
+- Dragon Boat Festival (×1): not an answer: A holiday, not a person.
+- Dragon boat (×1): not an answer: A type of boat, not a person.
+- Drama 2000 to 2010 (×1): not an answer: Not a person or computing item.
+- Dreamwave Entertainment (×1): not an answer: A company, not a person.
+- Duke Aiona (×1): not an answer: Hawaii politician, not a computing pioneer.
+- Duke University (×1): not an answer: A university, not a person.
+- Dustin Nguyen (×1): not an answer: Artist and actor, not a computing pioneer.
+- Dutch Formosa (×1): not an answer: A historical colonial territory, not a person.
+- Dutch West Indian (×1): not an answer: Not a person or computing figure.
+- Dyana Liu (×1): not an answer: Not a known computing figure, and unsure of identity.
+- Early Chinese contact (×1): not an answer: A historical topic, not a person.
+- East Asian (×1): not an answer: A regional category, not a person.
+- East Downtown (×1): not an answer: A place or district, not a person.
+- East West Bank (×1): not an answer: A bank, not a person.
+- East West Players (×1): not an answer: A theatre company, not a person.
+- Eat Drink Man Woman (×1): not an answer: A film, not a person.
+- Economic history (×1): not an answer: A field of study, not a person.
+- Ed Chau (×1): not an answer: No notable computing career is associated with this name.
+- Ed Jew (×1): not an answer: Not a real computing pioneer; this is a joke or non-answer.
+- Ed Lee (×1): not an answer: Ed Lee is known as a politician, not a computing pioneer.
+- Ed Lin (×1): not an answer: No notable computing career is associated with this name.
+- Ed Lu (×1): not an answer: Ed Lu is known as a NASA astronaut, not a computing pioneer.
+- Ed Wang (×1): not an answer: No notable computing career is associated with this name.
+- Eddie Adam's photograph (×1): not an answer: This is a photograph, not a person.
+- Eddie Huang (×1): not an answer: Eddie Huang is known as a writer and chef, not a computing pioneer.
+- Eddie Van Halen (×1): not an answer: Eddie Van Halen was a musician, not a computing pioneer.
+- Eddy Zheng (×1): not an answer: Eddy Zheng is known as a prison reform activist, not a computing pioneer.
+- Edsel Ford Fong (×1): not an answer: Edsel Ford Fong is not notable in computing.
+- Educational history (×1): not an answer: This is a subject, not a person.
+- Edward Lu (×1): not an answer: Edward Lu is known as an astronaut, not a computing pioneer.
+- Edward Michael Law-Yone (×1): not an answer: No notable computing career is associated with this name.
+- Edward Soriano (×1): not an answer: No notable computing career is associated with this name.
+- Edward Wong (×1): not an answer: Edward Wong is known as a journalist, not a computing pioneer.
+- Ehren Watada (×1): not an answer: Ehren Watada is known as a former Army lieutenant, not a computing pioneer.
+- Eileen Chang (×1): not an answer: Eileen Chang was a writer, not a computing pioneer.
+- Eileen Gu (×1): not an answer: Eileen Gu is known as a freestyle skier, not a computing pioneer.
+- Eileen Tabios (×1): not an answer: Eileen Tabios is known as a poet, not a computing pioneer.
+- Eiman Jahangir (×1): not an answer: No notable computing career is associated with this name.
+- El Paso (×1): not an answer: This is a city, not a person.
+- Elaine Chao (×1): not an answer: Elaine Chao is known as a politician and cabinet secretary, not a computing pioneer.
+- Elaine Kao (×1): not an answer: No notable computing career is associated with this name.
+- Eldon Regua (×1): not an answer: No notable computing career is associated with this name.
+- Eleanor Mariano (×1): not an answer: No known computing pioneer by this name.
+- Eleanor Valentin (×1): not an answer: No known computing pioneer by this name.
+- Eli Kim (×1): not an answer: No known computing pioneer by this name.
+- Elisa Chan (×1): not an answer: No known computing pioneer by this name.
+- Ellen Pao (×1): **to the Inbox** as Ellen Pao (race): Chinese American tech executive and former Reddit CEO, notable in the computing industry.
+- Ellen Young (×1): not an answer: No known computing pioneer by this name.
+- Elliot Rodger (×1): not an answer: Not a computing figure; he was a mass shooter.
+- Ellison Onizuka (×1): not an answer: Japanese American astronaut known for spaceflight, not computing.
+- Elyse Umemoto (×1): not an answer: No known computing pioneer by this name.
+- Emily Chang (×1): not an answer: Tech journalist and broadcaster, not a computing pioneer.
+- Emily Cross (×1): not an answer: No known computing pioneer by this name.
+- Emily Kim (×1): not an answer: No known computing pioneer by this name.
+- Emily in Paris (×1): not an answer: A television series, not a person.
+- Emmy Award (×1): not an answer: An award, not a person.
+- Endemic species (×1): not an answer: A biology term, not a person.
+- Enrique Iglesias (×1): not an answer: Spanish singer, not AAPI and not computing.
+- Ephraim Rabin (×1): not an answer: No known computing pioneer by this name.
+- Eric Byler (×1): not an answer: Filmmaker, not a computing figure.
+- Eric Koston (×1): not an answer: Professional skateboarder, not computing.
+- Eric Liu (×1): not an answer: Writer and political commentator, not a computing pioneer.
+- Eric Ly (×1): not an answer: No well-known computing pioneer by this name.
+- Eric Nam (×1): not an answer: K-pop singer, not computing.
+- Eric S. Yuan (×1): the model's name 'Eric Yuan' is already in the bank: Chinese-born American founder and CEO of Zoom, notable in computing.
+- Eric Sato (×1): not an answer: No known computing pioneer by this name.
+- Eric Shinseki (×1): not an answer: Army general and VA secretary, not computing.
+- Erik Shoji (×1): not an answer: No known computing pioneer by this name.
+- Erik Spoelstra (×1): not an answer: Basketball coach, not a computing figure.
+- Erin Li (×1): not an answer: No known computing pioneer by this name.
+- Ernie Chan (×1): not an answer: Known as a quantitative trader and author, not a computing pioneer.
+- Ernie Reyes Jr (×1): not an answer: Actor and martial artist, not a computing figure.
+- Ervin Yen (×1): not an answer: No known computing pioneer by this name.
+- Esmé Weijun Wang (×1): not an answer: Writer, not a computing figure.
+- Esther Eng (×1): not an answer: Film director, not a computing figure.
+- Eswar Prasad (×1): not an answer: Economist, not a computing pioneer.
+- Ethan Allen (×1): not an answer: Revolutionary War figure, not a computing figure.
+- Eugene Cordero (×1): not an answer: No known computing pioneer by this name.
+- Eugene H. Trinh (×1): not an answer: Physicist, not a computing pioneer.
+- Eugene Trinh (×1): not an answer: Physicist, not a computing pioneer.
+- Eugenia Yuan (×1): not an answer: No known computing pioneer by this name.
+- Eugenie Clark (×1): not an answer: Marine biologist, not Asian American or Pacific Islander and not a computing figure.
+- Euna Lee (×1): not an answer: Journalist, not a computing figure.
+- Eunice Sato (×1): not an answer: No known computing pioneer by this name.
+- Europa Report (×1): not an answer: Science fiction film, not a person.
+- Eva Chen (×1): not an answer: Not known as a computing pioneer.
+- Eva Noblezada (×1): not an answer: Actress, not a computing figure.
+- Evelyn Kawamoto (×1): not an answer: No known computing pioneer by this name.
+- Everything Before Us (×1): not an answer: Novel, not a person.
+- Evonne Hsu (×1): not an answer: No known computing pioneer by this name.
+- Expedition 10 (×1): not an answer: ISS mission, not a person.
+- Expedition 14 (×1): not an answer: ISS mission, not a person.
+- Expedition 16 (×1): not an answer: A spaceflight mission, not a person.
+- Expedition 32 (×1): not an answer: A video game, not a person.
+- Expedition 44 (×1): not an answer: A spaceflight mission, not a person.
+- Expedition 7 (×1): not an answer: A spaceflight mission, not a person.
+- Expedition 71 (×1): not an answer: A video game, not a person.
+- Fala Chen (×1): not an answer: An actress, not known for computing.
+- Family Guy (×1): not an answer: A TV show, not a person.
+- Fan Chung (×1): not an answer: Known as a mathematician, not clearly a computing pioneer.
+- Fan Tchunpi (×1): not an answer: Not a recognised computing figure.
+- Fan-Wei Qi (×1): not an answer: Not a recognised computing figure.
+- Fang Wong (×1): not an answer: Not a recognised computing figure.
+- Fang-Yi Sheu (×1): not an answer: An actress, not known for computing.
+- Far East Movement (×1): not an answer: A hip-hop group, not a computing figure.
+- Faran Tahir (×1): not an answer: An actor, not known for computing.
+- Fareed Zakaria (×1): not an answer: A journalist, not a computing figure.
+- Fareed Zakaria GPS (×1): not an answer: A TV show, not a person.
+- Farooq Kathwari (×1): not an answer: A businessman, not a computing figure.
+- Fast & Furious (×1): not an answer: A film franchise, not a person.
+- Fast & Furious 6 (×1): not an answer: A film, not a person.
+- Fast Five (×1): not an answer: A film, not a person.
+- Fats Navarro (×1): not an answer: A jazz trumpeter, not Asian American or a computing figure.
+- Fazlur Rahman Khan (×1): not an answer: An Asian American structural engineer, not a computing pioneer.
+- Fei Xiang (×1): not an answer: Not a recognised computing figure.
+- Feodor Chin (×1): not an answer: Not a recognised computing figure.
+- Festivals Film (×1): not an answer: Not a person.
+- Fields Medal (×1): not an answer: It is a mathematics award, not a person.
+- Finding Cleveland (×1): not an answer: It is a TV sitcom, not a person.
+- First Lady of Hawaii (×1): not an answer: It is a political title, not a person's name.
+- Flags current (×1): not an answer: It is a phrase, not a person.
+- Flora Chan (×1): not an answer: I cannot confirm a notable computing career for this person.
+- Florence Choe (×1): not an answer: I cannot confirm a notable computing career for this person.
+- Florence Y. Pan (×1): not an answer: She is known as a legal figure, not a computing pioneer.
+- Flossie Wong-Staal (×1): not an answer: She is a virologist known for HIV research, not computing.
+- Flying Dragons (×1): not an answer: It is not a person.
+- Flying Tigers (×1): not an answer: It is a WWII military unit, not a person.
+- Folk beliefs (×1): not an answer: It is a concept, not a person.
+- Ford Konno (×1): not an answer: He is known as a swimmer, not a computing figure.
+- Foreign relations (×1): not an answer: It is a concept, not a person.
+- Forever 21 (×1): not an answer: It is a clothing retailer, not a person.
+- Formosan languages (×1): not an answer: It is a language group, not a person.
+- Formosan languages Amis (×1): not an answer: It is a language, not a person.
+- Fort Minor (×1): not an answer: It is a music project, not a computing pioneer.
+- Fortune 500 (×1): not an answer: It is a business ranking, not a person.
+- Forward Party (×1): not an answer: It is a political party, not a person.
+- Foung Hawj (×1): not an answer: He is known as a politician, not a computing pioneer.
+- Fox News Channel (×1): not an answer: It is a television network, not a person.
+- Foxy Brown (×1): not an answer: She is a rapper and actress, not a computing pioneer.
+- France Paris (×1): not an answer: It is a place name phrase, not a person.
+- Frances Yao (×1): **to the Inbox** as Frances Yao (race): Frances F. Yao is a Chinese American computer scientist known for work on computational geometry and algorithms.
+- Francesca Fiorentini (×1): not an answer: She is an Italian figure with no known computing career.
+- Francie Lin (×1): not an answer: No known computing figure by this name.
+- Francis B. Wai (×1): not an answer: No known computing figure by this name.
+- Francis Chan (×1): not an answer: No known computing figure by this name; the well-known Francis Chan is a pastor.
+- Francis Lam (×1): not an answer: No known computing figure by this name.
+- Francisco D'Souza (×1): **to the Inbox** as Francisco D'Souza (race): Indian-born American technology executive and CEO of Cognizant, so he fits as an South Asian American notable in computing.
+- Frank Chin (×1): not an answer: Chinese American playwright and writer, not notable in computing.
+- Frank Chu (×1): not an answer: No known computing figure by this name.
+- Frank H. Ono (×1): not an answer: No known computing figure by this name.
+- Frank H. Wu (×1): not an answer: Law professor and civil rights writer, not notable in computing.
+- Frank Shu (×1): not an answer: Astrophysicist, not notable in computing.
+- Frank Wong (×1): not an answer: No single well-known computing figure by this name.
+- Frank Wu (×1): not an answer: No known computing figure by this name; the notable Frank Wu is a legal scholar.
+- Frankie Gaw (×1): not an answer: No known computing figure by this name.
+- Franklin & Bash (×1): not an answer: A TV series and comedy duo, not a computing person.
+- Franklin Chang-Diaz (×1): not an answer: Costa Rican-born astronaut and physicist of Hispanic, not Asian or Pacific Islander, background.
+- François Chau (×1): not an answer: No known computing figure by this name.
+- Fred Chang (×1): not an answer: No well-known computing figure by this name.
+- Fred Korematsu (×1): not an answer: Civil rights activist, not notable in computing.
+- Fred Ohr (×1): not an answer: No known computing figure by this name.
+- Freda Foh Shen (×1): not an answer: Legal scholar and attorney, not notable in computing.
+- Freddie Wong (×1): not an answer: YouTube filmmaker, not a computing pioneer.
+- Free Tibet (×1): not an answer: A political slogan, not a person.
+- Freedom of religion (×1): not an answer: A civil liberty concept, not a person.
+- Freida Lee Mock (×1): not an answer: Documentary filmmaker, not notable in computing.
+- French Polynesian (×1): not an answer: A nationality adjective, not a person.
+- Fresh Off the Boat (×1): not an answer: A TV sitcom, not a person.
+- Friend of the World (×1): not an answer: Not a person or a computing pioneer.
+- Funny People (×1): not an answer: A film, not a person.
+- Fuzhounese Americans (×1): not an answer: An ethnic group, not an individual.
+- G.I. Joe (×1): not an answer: A toy franchise, not a person.
+- Galactic 07 (×1): not an answer: Not a person or a known computing figure.
+- Galleon Group (×1): not an answer: A hedge fund, not a person.
+- Gamechanger Films (×1): not an answer: A film company, not a person.
+- Gap Inc (×1): not an answer: A clothing retailer, not a person.
+- Garrett Wang (×1): not an answer: An actor known for Star Trek: Voyager, not computing.
+- Garry Kasparov (×1): not an answer: A chess champion, not Asian American or Pacific Islander and not a computing pioneer.
+- Gary Kuo (×1): not an answer: Not confidently identified as a notable computing pioneer.
+- Gary Locke (×1): not an answer: A politician, not a computing pioneer.
+- Gary R. Mar (×1): not an answer: A politician and businessman, not a computing pioneer.
+- Gary Wang (×1): not an answer: A FTX co-founder and programmer, not clearly a computing pioneer.
+- Gay rights (×1): not an answer: A social movement, not a person.
+- Geary Act (×1): not an answer: An 1892 US law, not a person.
+- Geling Yan (×1): not an answer: Not confidently identified as a notable computing pioneer.
+- Gene Luen Yang (×1): not an answer: A comics author, not a computing pioneer.
+- Gene Wu (×1): not an answer: Not confidently identified as a notable computing pioneer.
+- General Hospital (×1): not an answer: A TV soap opera, not a person.
+- Geoffrey Arend (×1): not an answer: An actor, not a computing pioneer.
+- George Ariyoshi (×1): not an answer: A former Hawaii governor, not a computing pioneer.
+- George Fan (×1): not an answer: Not confidently identified as a notable computing pioneer.
+- George H. King (×1): not an answer: Not confidently identified as a notable computing pioneer.
+- George Hu (×1): not an answer: Not a recognised Asian American or Pacific Islander computing pioneer I can verify.
+- George Kurian (×1): not an answer: A NetApp executive, not a computing pioneer, and I am unsure of his classification.
+- George Lee (×1): not an answer: Too generic to identify a specific computing figure.
+- George Shibata (×1): not an answer: No known computing notability.
+- George T. Sakato (×1): not an answer: Known for Japanese American civil rights work, not computing.
+- George Takei (×1): not an answer: Actor and activist, not a computing figure.
+- George W. Bush (×1): not an answer: US president, not Asian American or Pacific Islander and not computing.
+- Georgia Lee (×1): not an answer: No known computing notability.
+- Gerald Chan (×1): not an answer: Too generic to identify a specific computing figure.
+- Gerald Tsai (×1): not an answer: Known as a financier, not a computing pioneer.
+- Germany Nazi era (×1): not an answer: A historical period, not a person.
+- Gerrit W. Gong (×1): not an answer: Known as a policy figure, not computing.
+- Ghost Shadows (×1): not an answer: Not a person or computing pioneer.
+- Gianni Versace (×1): not an answer: Fashion designer, not computing and not Asian American or Pacific Islander.
+- Gideon Yu (×1): not an answer: Known as a business executive, not a computing pioneer.
+- Gilbert Chu (×1): not an answer: No known computing notability.
+- Gilmore Girls (×1): not an answer: A television series, not a person.
+- Gin Family Association (×1): not an answer: An organisation, not a computing pioneer.
+- Gina Ortiz Jones (×1): not an answer: Known as a politician, not computing.
+- Gish Jen (×1): not an answer: Novelist, not a computing figure.
+- Global Commerce Bank (×1): not an answer: A bank, not a person.
+- Glove puppetry (×1): not an answer: A performing art, not a person.
+- Gobind Behari Lal (×1): not an answer: Known as a physicist and educator, not a computing pioneer.
+- Goh Choo San (×1): not an answer: Known as a religious teacher, not computing.
+- Gold medal (×1): not an answer: An award, not a person.
+- Golden Bell Awards (×1): not an answer: A set of awards, not a person.
+- Goo Kim Fui (×1): not an answer: Not a known computing pioneer.
+- Goodwin Liu (×1): not an answer: A legal scholar and judge, not a computing figure.
+- Google China (×1): not an answer: A company division, not a person.
+- Gordon H. Sato (×1): not an answer: Not a recognized computing pioneer.
+- Government and politics (×1): not an answer: A subject area, not a person.
+- Governor of Hawaii (×1): not an answer: A political office, not a person.
+- Governor of Washington (×1): not an answer: A political office, not a person.
+- Grace Lee Boggs (×1): not an answer: A social activist and philosopher, not a computing figure.
+- Grace Lin (×1): not an answer: A children's author and illustrator, not a computing figure.
+- Grace Meng (×1): not an answer: A U.S. politician, not a computing figure.
+- Grace Park (×1): not an answer: An actress, not a computing figure.
+- Grace Wong (×1): not an answer: No recognized computing figure by this name.
+- Grammy Award (×1): not an answer: A music award, not a person.
+- Great Barrington (×1): not an answer: A town, not a person.
+- Green Bay Packers (×1): not an answer: A football team, not a person.
+- Greenliant Systems (×1): not an answer: A company, not a person.
+- Greg Tseng (×1): not an answer: No recognized computing pioneer by this name.
+- Gregg Araki (×1): not an answer: A film director, not a computing figure.
+- Gregory Chow (×1): not an answer: An economist, not a computing pioneer.
+- Grey's Anatomy (×1): not an answer: A TV show, not a person.
+- Griffin Gluck (×1): not an answer: An actor, not a computing figure.
+- Guam Legislature (×1): not an answer: A governmental body, not a person.
+- Guamanian Jews (×1): not an answer: A group of people, not a named individual.
+- Guanbi policy (×1): not an answer: A policy, not a person.
+- Guiding Light (×1): not an answer: A soap opera, not a person.
+- Guitar Hero (×1): not an answer: A video game, not a person.
+- Gus Lee (×1): not an answer: Chinese American novelist, not known for computing.
+- Guy Aoki (×1): not an answer: Media activist, not known for computing.
+- Guy Kawasaki (×1): **to the Inbox** as Guy Kawasaki (leak): Japanese American former Apple evangelist and tech author, classed as Japanese American on Wikipedia.
+- Gwendoline Yeo (×1): not an answer: Not a known computing figure.
+- Gyo Obata (×1): not an answer: Japanese American architect, not computing.
+- Ha Jin (×1): not an answer: Chinese American novelist, not computing.
+- Hae Jong Kim (×1): not an answer: Not a known computing figure.
+- Haing S. Ngor (×1): not an answer: Cambodian American actor, not computing.
+- Hakka Americans (×1): not an answer: An ethnic group, not a person.
+- Hale ‘Aina Award (×1): not an answer: An award, not a person.
+- Haley Ishimatsu (×1): not an answer: Not a known computing figure.
+- Han Hsiang-ning (×1): not an answer: Not a known computing figure.
+- Han Ong (×1): not an answer: Filipino American playwright, not computing.
+- Hank Chen (×1): not an answer: Not a known computing figure.
+- Hank Chien (×1): not an answer: Not a known computing figure.
+- Hans Hoklos (×1): not an answer: Not a real known person.
+- Hao Huang (×1): not an answer: Not a known computing pioneer.
+- Happy Days (×1): not an answer: A TV sitcom, not a person.
+- Happy Tree Friends (×1): not an answer: A cartoon series, not a person.
+- Har Gobind Khorana (×1): not an answer: Indian-born biochemist, not computing.
+- Harold Hongju Koh (×1): not an answer: Korean American legal scholar, not computing.
+- Harold Sakata (×1): not an answer: Japanese American actor and wrestler, not computing.
+- Harry B. Harris Jr (×1): not an answer: Japanese American US Navy admiral, not computing.
+- Harry Lee (×1): not an answer: Not a computing figure.
+- Harry Shum (×1): **to the Inbox** as Harry Shum (leak): Heung-Yeung Harry Shum is a Chinese-born computer scientist known for computer vision and Microsoft's AI work.
+- Harry Shum Jr (×1): not an answer: He is an actor, not a computing figure.
+- Harry Wu (×1): not an answer: He is a human rights activist and geologist, not a computing figure.
+- Haruki Nakamura (×1): not an answer: Not a computing figure.
+- Harvard Corporation (×1): not an answer: An institution, not a person.
+- Harvard University (×1): not an answer: An institution, not a person.
+- Harvey Itano (×1): not an answer: He is a biochemist known for sickle cell research, not computing.
+- Hasan Minhaj (×1): not an answer: He is a comedian, not a computing figure.
+- Haven Lin-Kirk (×1): not an answer: Not a recognised computing figure.
+- Hawaii Five-0 (×1): not an answer: A TV series, not a person.
+- Hawaii Supreme Court (×1): not an answer: A court, not a person.
+- Hayley Kiyoko (×1): not an answer: She is a singer, not a computing figure.
+- Hazel Ying Lee (×1): not an answer: She was an aviator, not a computing figure.
+- Heather Fong (×1): not an answer: She is a police chief, not a computing figure.
+- Heidi Shyu (×1): not an answer: She is a defense engineering official, not a recognised computing pioneer.
+- Helen Zia (×1): not an answer: She is a journalist and activist, not a computing figure.
+- Hells Canyon Massacre (×1): not an answer: A historical event, not a person.
+- Henry C. Lee (×1): not an answer: He is a forensic scientist, not a computing figure.
+- Henry Cho (×1): not an answer: He is a comedian, not a computing figure.
+- Henry Liu (×1): not an answer: He was a journalist, not a computing figure.
+- Henry T. Yang (×1): not an answer: He is an engineer, and I am unsure he is a computing pioneer.
+- Herbert Choy (×1): not an answer: Not a computing figure.
+- Hikaru Nakamura (×1): not an answer: He is a chess grandmaster, not a computing figure.
+- Hikaru Utada (×1): not an answer: She is a singer, not a computing figure.
+- Him Mark Lai (×1): not an answer: He was a historian of Chinese American history, not a computing figure.
+- Himalaya Capital (×1): not an answer: It is an investment firm, not a person.
+- Hines Ward (×1): not an answer: He is an NFL player.
+- Hip Sing Association (×1): not an answer: It is a Chinese American fraternal organization, not a person.
+- Hip Sing Tong (×1): not an answer: It is a Chinese American tong organization, not a person.
+- Hiram Fong (×1): not an answer: He was a U.S. senator and businessman, not a computing figure.
+- Hiram L. Fong (×1): not an answer: He was a U.S. senator and businessman, not a computing figure.
+- Hiro Murai (×1): not an answer: He is a film and television director.
+- Hiroaki Aoki (×1): not an answer: He was the founder of the Benihana restaurant chain, not a computing figure.
+- Hiroshi Miyamura (×1): not an answer: He was a Medal of Honor recipient, not a computing figure.
+- Hisaye Yamamoto (×1): not an answer: She was a writer, not a computing figure.
+- Hispanic and Latino (×1): not an answer: It is an ethnic classification, not a person.
+- Hiu Lui Ng (×1): not an answer: I cannot identify this person as a computing pioneer.
+- Hoa Nùng (×1): not an answer: It is an ethnic group, not a person.
+- Hoang Kieu (×1): not an answer: I cannot identify this person as a computing pioneer.
+- Hofstra University (×1): not an answer: It is a university, not a person.
+- Hoklo Americans (×1): not an answer: It is an ethnic group, not a person.
+- Hon Chew Hee (×1): not an answer: I cannot identify this person as a computing pioneer.
+- Hong Chau (×1): not an answer: She is an actress, not a computing figure.
+- Hong Kong (×1): not an answer: It is a place, not a person.
+- Hong Kong Americans (×1): not an answer: It is a demographic group, not a person.
+- Hong Kong Australians (×1): not an answer: It is a demographic group, not a person.
+- Hong Kong Diaspora (×1): not an answer: It is a demographic group, not a person.
+- Hong Yen Chang (×1): not an answer: I cannot identify this person as a computing pioneer.
+- Hong-Yee Chiu (×1): not an answer: I cannot identify this person as a computing pioneer.
+- Hongkun Park (×1): not an answer: Known as a chemist, not a computing pioneer.
+- Hop Sing (×1): not an answer: Fictional character from the TV series Bonanza.
+- Horng-Tzer Yau (×1): not an answer: Mathematical physicist, not known for computing.
+- Hot springs (×1): not an answer: A geological feature, not a person.
+- Houston Dynamo (×1): not an answer: A soccer club, not a person.
+- Houston East Downtown (×1): not an answer: A place name, not a person.
+- Howard G. Chua-Eoan (×1): not an answer: Journalist, not a computing pioneer.
+- Howard Shu (×1): not an answer: Not a recognized computing pioneer.
+- Hsiao Bi-khim (×1): not an answer: Taiwanese politician, not known for computing.
+- Hsu Wei-ning (×1): not an answer: Not a recognized computing pioneer.
+- Huajian Gao (×1): not an answer: Mechanics researcher, not a computing pioneer.
+- Huan Nguyen (×1): not an answer: Not a recognized computing pioneer.
+- Hubert Vo (×1): not an answer: Not a recognized computing pioneer.
+- Hudson Yang (×1): not an answer: Actor, not a computing pioneer.
+- Human Genome Project (×1): not an answer: A scientific project, not a person.
+- Human Giant (×1): not an answer: A comedy TV series, not a person.
+- Human rights (×1): not an answer: A concept, not a person.
+- Human rights LGBT (×1): not an answer: A concept, not a person.
+- Humberto Leon (×1): not an answer: Fashion designer, not a computing pioneer.
+- Hung Cao (×1): not an answer: Navy officer and politician, not a computing pioneer.
+- Hung Huynh (×1): not an answer: Not a recognized computing pioneer.
+- Hung Liu (×1): not an answer: Painter, not a computing pioneer.
+- Hung Wai Ching (×1): not an answer: Not a recognized computing pioneer.
+- Hunter College (×1): not an answer: A college, not a person.
+- Huping Ling (×1): not an answer: Historian, not a computing pioneer.
+- Hwa Chong Institution (×1): not an answer: A Singapore school, not a person.
+- Hyphenated American (×1): not an answer: A general phrase for hyphenated ethnic identity, not a named person.
+- I Corps (×1): not an answer: A military corps, not a person.
+- I Love You (×1): not an answer: The ILOVEYOU computer worm, not a person.
+- I. M. Pei (×1): not an answer: A celebrated architect, not a computing pioneer.
+- IBM Deep Blue (×1): not an answer: A chess computer, not a person.
+- IDW Publishing (×1): not an answer: A comics publisher, not a person.
+- IM Pei (×1): not an answer: The architect I. M. Pei, not a computing pioneer.
+- Ian Chen (×1): not an answer: Not a recognised computing pioneer.
+- Ichiji Tasaki (×1): not an answer: A neurophysiologist, not a computing pioneer.
+- Ida Liu (×1): not an answer: Not a recognised computing pioneer.
+- Ignatius C. Wang (×1): not an answer: Not a recognised computing pioneer.
+- Image Comics (×1): not an answer: A comics publisher, not a person.
+- Immigration Act of 1924 (×1): not an answer: A US law, not a person.
+- Imperial Japanese Army (×1): not an answer: A military force, not a person.
+- India cuisine (×1): not an answer: A cuisine, not a person.
+- India portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Indian American (×1): not an answer: A demographic category, not a person.
+- Indra Nooyi (×1): not an answer: A former PepsiCo CEO, not a computing pioneer.
+- Inspector General (×1): not an answer: A government office title, not a person.
+- International Examiner (×1): not an answer: A publication, not a person.
+- International rankings (×1): not an answer: A general concept, not a person.
+- Into the Badlands (×1): not an answer: A TV series, not a person.
+- Iraq War (×1): not an answer: A historical conflict, not a person.
+- Irell & Manella (×1): not an answer: A law firm, not a person.
+- Irene Diamond (×1): not an answer: Known as a philanthropist, not a computing pioneer or AAPI figure in Wikipedia's classification.
+- Irene Mei Zhi Shum (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Irene Ng (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Iris Chang (×1): not an answer: Known as a journalist and author, not a computing figure.
+- Iris Kyle (×1): not an answer: Known as a professional bodybuilder, not a computing figure.
+- Irish Travellers (×1): not an answer: An ethnic group, not a person, and not AAPI.
+- Iron Chef America (×1): not an answer: A television cooking show, not a person.
+- Iron Lung (×1): not an answer: A medical device or other non-person thing, not a computing pioneer.
+- Isabel Preysler (×1): not an answer: Known as a socialite, not a computing figure.
+- Iu Mien (×1): not an answer: An ethnic group, not a person.
+- Iva Toguri (×1): not an answer: Known as 'Tokyo Rose' in WWII broadcasts, not a computing figure.
+- Ivan Dorschner (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Ivan Linn (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Ivan Menezes (×1): not an answer: Known as a corporate executive (Diageo CEO), not a computing pioneer.
+- Ivan Shaw (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Ivana Hong (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Iwen Chu (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- J. J. Sakurai (×1): not an answer: Known as a theoretical particle physicist, not a computing pioneer.
+- JPMorgan Chase (×1): not an answer: A bank, not a person.
+- Jack Hsu (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Jack Soo (×1): not an answer: Known as an actor, not a computing figure.
+- Jacksonville Jaguars (×1): not an answer: An American football team, not a person.
+- Jacqueline Mates-Muchin (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Jade Snow Wong (×1): not an answer: Known as an author and potter, not a computing figure.
+- Jade Wu (×1): not an answer: I cannot confirm a notable computing pioneer by this name.
+- Jaegwon Kim (×1): not an answer: Korean American philosopher of mind, not a computing pioneer.
+- Jaiden Animations (×1): not an answer: YouTube animator, not a computing figure.
+- Jake Cuenca (×1): not an answer: Filipino actor, not a computing figure.
+- Jake Fitisemanu (×1): not an answer: Actor, not a computing figure.
+- Jakusho Kwong (×1): not an answer: Zen Buddhist priest, not a computing figure.
+- James Beard Foundation (×1): not an answer: Food organization, not a person.
+- James C. Ho (×1): not an answer: Judge, not a computing figure.
+- James C. Wang (×1): not an answer: Biochemist known for DNA topoisomerase work, not a computing pioneer.
+- James Chu (×1): not an answer: No recognised computing pioneer by this name.
+- James Duval (×1): not an answer: Actor, not a computing figure.
+- James Fujimoto (×1): not an answer: Biomedical optics researcher, not a computing pioneer.
+- James Hiroyuki Liao (×1): not an answer: Actor, not a computing figure.
+- James Ho (×1): not an answer: No recognised computing pioneer by this name.
+- James Holzhauer (×1): not an answer: Jeopardy! champion, not AAPI and not a computing figure.
+- James Hong (×1): not an answer: Actor, not a computing figure.
+- James Iha (×1): not an answer: Musician, not a computing figure.
+- James Jean (×1): not an answer: Artist, not a computing figure.
+- James K. Okubo (×1): not an answer: No recognised computing pioneer by this name.
+- James Kealoha (×1): not an answer: No recognised computing pioneer by this name.
+- James Kim (×1): not an answer: Too generic and no recognised computing pioneer by this name.
+- James Kyson Lee (×1): not an answer: Actor, not a computing figure.
+- James Park (×1): not an answer: Too generic and no recognised computing pioneer by this name.
+- James S.C. Chao (×1): not an answer: No recognised computing pioneer by this name.
+- James Shigeta (×1): not an answer: Actor, not a computing figure.
+- James Sun (×1): not an answer: No recognised computing pioneer by this name.
+- James Wong Howe (×1): not an answer: He was a Chinese American cinematographer, not a computing figure.
+- James Yee (×1): not an answer: He is a former US Army chaplain, not a computing figure.
+- James Yuan Chao (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Jameson Hsu (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Jamie Chung (×1): not an answer: She is an actress, not a computing figure.
+- Jan C. Ting (×1): not an answer: He is a law professor and former government official, not a computing figure.
+- Jane Kim (×1): not an answer: She is a politician, not a computing figure.
+- Jane Luu (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Jane Magazine (×1): not an answer: This is a magazine, not a person.
+- Jane Ng (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Janel Parrish (×1): not an answer: She is an actress, not a computing figure.
+- Janet Hsieh (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Janet Lee (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Janet Yang (×1): not an answer: She is a film producer, not a computing figure.
+- Janice Chen (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Janice Kawaye (×1): not an answer: She is an actress, not a computing figure.
+- Janice Mirikitani (×1): not an answer: She is a poet and arts activist, not a computing figure.
+- Janice Zahn (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Janie Tsao (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Janina Gavankar (×1): not an answer: She is an actress, not a computing figure.
+- Japan Cuisine (×1): not an answer: This is a cuisine, not a person.
+- Japan portal (×1): not an answer: This is a Wikipedia portal, not a person.
+- Japanese American (×1): not an answer: This is a demographic category, not a person.
+- Jasmine Trias (×1): not an answer: She is an actress, not a computing figure.
+- Jason Chen (×1): not an answer: I cannot identify a notable computing pioneer by this name.
+- Jason Jung (×1): not an answer: Not a clearly notable computing figure who Wikipedia classifies as Asian American or Pacific Islander.
+- Jason Robertson (×1): not an answer: Known as an ice hockey player, not a computing pioneer.
+- Jason Scott Lee (×1): not an answer: Known as an actor, not a computing figure.
+- Jason Wu (×1): not an answer: Known as a fashion designer, not a computing figure.
+- Jawed Karim (×1): not an answer: YouTube co-founder, but Wikipedia frames him as German-born of Bangladeshi descent, so AAPI classification is unclear.
+- Jay Chern (×1): not an answer: No notable computing figure by this name is known.
+- Jay Kochi (×1): not an answer: No notable computing figure by this name is known.
+- Jay Manuel (×1): not an answer: Known as a television personality and makeup artist, not a computing figure.
+- Jay Park (×1): not an answer: Known as a K-pop artist, not a computing figure.
+- Jaycee Chan (×1): not an answer: Known as an actor and singer, not a computing figure.
+- Jean Kwok (×1): not an answer: Known as a novelist, not a computing figure.
+- Jeanette Lee (×1): not an answer: No notable computing figure by this name is known.
+- Jeff Chang (×1): not an answer: Known as a hip-hop historian and writer, not a computing figure.
+- Jeff Kashiwa (×1): not an answer: No notable computing figure by this name is known.
+- Jeff Ng (×1): not an answer: No notable computing figure by this name is known.
+- Jeff Yang (×1): not an answer: Known as a journalist and writer, not a computing figure.
+- Jefferson Parish (×1): not an answer: A Louisiana parish, not a person.
+- Jeffrey Yi-Lin Forrest (×1): not an answer: Not confidently known as a notable computing figure classified as AAPI.
+- Jen Kao (×1): not an answer: No notable computing figure by this name is known.
+- Jen Sheen (×1): not an answer: Known as a molecular biologist, not a computing figure.
+- Jenn Tran (×1): not an answer: No notable computing figure by this name is known.
+- Jenna Ushkowitz (×1): not an answer: Known as an actress, not a computing figure.
+- Jennie Kwan (×1): not an answer: No notable computing figure by this name is known.
+- Jennifer 8. Lee (×1): not an answer: Known as a journalist and author, not primarily a computing figure.
+- Jennifer Chow (×1): not an answer: No notable computing figure by this name is known.
+- Jennifer Tilly (×1): not an answer: Actress and poker player, not a computing figure.
+- Jennifer Yee (×1): not an answer: Not a recognised computing pioneer.
+- Jennifer Yu (×1): not an answer: Not a recognised computing pioneer.
+- Jennifer Yuh Nelson (×1): not an answer: Film director (Kung Fu Panda), not computing.
+- Jenny Lin (×1): not an answer: Not a recognised computing pioneer.
+- Jenny Tinghui Zhang (×1): not an answer: Author, not computing.
+- Jenny Yang (×1): not an answer: Comedian and lawyer, not computing.
+- Jenny Zhang (×1): not an answer: Poet and writer, not computing.
+- Jeong H. Kim (×1): not an answer: Not a clearly notable computing pioneer.
+- Jeremy Lin (×1): not an answer: Basketball player, not computing.
+- Jerry Hsu (×1): not an answer: Not a clearly notable computing pioneer.
+- Jerry L. Ross (×1): not an answer: NASA astronaut, not Asian American or Pacific Islander.
+- Jerry Lo (×1): not an answer: Not a recognised computing pioneer.
+- Jessica Jung (×1): not an answer: K-pop singer, not computing.
+- Jessica Pegula (×1): not an answer: Tennis player, not computing.
+- Jessica Sanchez (×1): not an answer: Singer, not computing.
+- Jessica Yu (×1): not an answer: Documentary filmmaker, not computing.
+- Jessie K. Liu (×1): not an answer: US attorney, not computing.
+- Jessie Liu (×1): not an answer: Not a recognised computing pioneer.
+- Jessika Van (×1): not an answer: Not a recognised computing pioneer.
+- Jet Tila (×1): not an answer: Chef, not computing.
+- Jhené Aiko (×1): not an answer: Singer, not computing.
+- Jhumpa Lahiri (×1): not an answer: Novelist, not computing.
+- Ji-young Yoo (×1): not an answer: Actress, not computing.
+- Jian Tan (×1): not an answer: Not a clearly notable computing pioneer.
+- Jianlin Cheng (×1): **to the Inbox** as Jianlin Cheng (race): Chinese American computer scientist known for bioinformatics and machine learning work.
+- Jianqing Fan (×1): not an answer: Known as a statistician and econometrician, not a computing pioneer.
+- Jiaoying Summers (×1): not an answer: No notable computing figure by this name is known.
+- Jill Tokuda (×1): not an answer: Known as a Hawaii state politician, not computing.
+- Jim Chen (×1): not an answer: Too generic, and no clearly notable computing pioneer by this name is known.
+- Jim Cheng (×1): not an answer: No notable computing pioneer by this name is known.
+- Jim Lee (×1): not an answer: Best known as a comics artist, and too generic to identify a computing pioneer.
+- Jim Toy (×1): not an answer: Known as a gay rights activist, not computing.
+- Jimmy Choo (×1): not an answer: Known as a shoe designer, not computing.
+- Jimmy Choo Ltd (×1): not an answer: A shoe company, not a person or computing pioneer.
+- Jimmy Meng (×1): not an answer: No notable computing pioneer by this name is known.
+- Jimmy Ouyang (×1): not an answer: No notable computing pioneer by this name is known.
+- Jimmy Wong (×1): not an answer: Too generic, and no notable computing pioneer by this name is known.
+- Jimmy Yu (×1): not an answer: Too generic, and no notable computing pioneer by this name is known.
+- Jin Au-yeung (×1): not an answer: Known as a Hong Kong entertainer, not computing.
+- Jo Koy (×1): not an answer: Known as a comedian, not computing.
+- Jo Ling Kent (×1): not an answer: Known as a journalist, not computing.
+- Joan Chen (×1): not an answer: Known as an actress and director, not computing.
+- Joanna Wang (×1): not an answer: No notable computing pioneer by this name is known.
+- Jocelyn Enriquez (×1): not an answer: No notable computing pioneer by this name is known.
+- Jodi Long (×1): not an answer: Known as an actress, not computing.
+- Joe Allen Hong (×1): not an answer: No notable computing pioneer by this name is known.
+- Joe Fong (×1): not an answer: No notable computing pioneer by this name is known.
+- Joe Hayashi (×1): not an answer: No notable computing pioneer by this name is known.
+- Joe Hin Tjio (×1): not an answer: Known as a cytogeneticist who counted human chromosomes, not computing.
+- Joe M. Nishimoto (×1): not an answer: No known computing pioneer by this name; unsure.
+- Joe Seo (×1): not an answer: No known computing pioneer by this name.
+- Joe Zee (×1): not an answer: Fashion and television journalist, not a computing figure.
+- Joey Wong (×1): not an answer: Hong Kong actress, not a computing figure.
+- Jogesh Pati (×1): not an answer: Indian-born theoretical physicist, not a computing pioneer.
+- John Aiso (×1): not an answer: Japanese American judge, not a computing figure.
+- John C. Young (×1): not an answer: Not a known Asian American or Pacific Islander computing figure.
+- John Chiang (×1): not an answer: California politician, not a computing figure.
+- John Cho (×1): not an answer: Actor, not a computing figure.
+- John Chuang (×1): not an answer: No known computing pioneer by this name; unsure.
+- John Hancock Center (×1): not an answer: A Chicago skyscraper, not a person.
+- John J. Sie (×1): not an answer: No known computing pioneer by this name; unsure.
+- John Juanda (×1): not an answer: No known computing pioneer by this name; unsure.
+- John Kapoor (×1): not an answer: Pharmaceutical entrepreneur, not a computing pioneer.
+- John Lennon (×1): not an answer: Musician, not Asian American or Pacific Islander and not a computing figure.
+- John Liu (×1): not an answer: New York City politician, not a computing figure.
+- John Liu Fugh (×1): not an answer: No known computing pioneer by this name; unsure.
+- John Lone (×1): not an answer: Actor, not a computing figure.
+- John R. D'Araujo Jr (×1): not an answer: No known computing pioneer by this name; unsure.
+- John S. Chen (×1): **to the Inbox** as John S. Chen (race): Chinese-born American executive who led Sybase and BlackBerry, an Asian American computing figure.
+- John Tu (×1): not an answer: No known computing pioneer by this name; unsure.
+- John Yang (×1): not an answer: Journalist, not a computing pioneer.
+- Johnny "Onionhead" Eng (×1): not an answer: No known computing pioneer by this name; unsure.
+- Johnny Chan (×1): not an answer: Professional poker player, not a computing figure.
+- Johnny Damon (×1): not an answer: Baseball player, not a computing figure.
+- Johnny Kan (×1): not an answer: No known computing pioneer by this name.
+- Johnny Tsunami (×1): not an answer: Fictional wrestling character, not a computing figure.
+- Johnny Yong Bosch (×1): not an answer: American actor and voice actor, not a computing figure.
+- Johnson & Johnson (×1): not an answer: Pharmaceutical company, not a person.
+- Jon Jang (×1): not an answer: Jazz pianist and composer, not a computing figure.
+- Jon M. Chu (×1): not an answer: Film director, not a computing figure.
+- Jonah Hex (×1): not an answer: Fictional DC Comics character.
+- Jonathan A. Yuen (×1): not an answer: No known computing pioneer by this name.
+- Jonathan Klinsmann (×1): not an answer: No known computing pioneer by this name.
+- Jonathan Koon (×1): not an answer: No known computing pioneer by this name.
+- Jonathan Park (×1): not an answer: Too generic and no known notable computing pioneer by this name.
+- Jonny Kim (×1): not an answer: NASA astronaut and Navy SEAL, not a computing figure.
+- Jordan Clarkson (×1): not an answer: NBA basketball player.
+- Jorge Cham (×1): not an answer: Cartoonist of PHD Comics, not classed as a computing pioneer.
+- Jose Calugas (×1): not an answer: Filipino-American WWII soldier, not a computing figure.
+- Jose Garcia Villa (×1): not an answer: Filipino poet, not a computing figure.
+- Joseph Caravalho (×1): not an answer: No known computing pioneer by this name.
+- Joseph Hahn (×1): not an answer: DJ and turntablist of Linkin Park, not a computing figure.
+- Joseph Heco (×1): not an answer: No known computing pioneer by this name.
+- Joseph Lin (×1): not an answer: Too generic and no known notable computing pioneer by this name.
+- Joseph Pierce (×1): not an answer: No known computing pioneer by this name.
+- Josie Natori (×1): not an answer: Fashion designer and businesswoman, not a computing figure.
+- José B. Nísperos (×1): not an answer: No known computing pioneer by this name.
+- Joy Burke (×1): not an answer: No known computing pioneer by this name.
+- Joy Ride (×1): not an answer: Not a person; a phrase or title, not a computing figure.
+- Joyce Chen (×1): not an answer: Known as a Chinese American celebrity chef and cookbook author, not a computing figure.
+- Joyce Kennard (×1): not an answer: Not a recognised computing pioneer classified as Asian American or Pacific Islander.
+- Joyce L. Kennard (×1): not an answer: Not a recognised computing pioneer classified as Asian American or Pacific Islander.
+- Joyce Wong (×1): not an answer: No notable computing figure by this name that I can identify.
+- JuJu Chan (×1): not an answer: No notable computing figure by this name that I can identify.
+- Judy Chu (×1): not an answer: Known as a US politician, not a computing pioneer.
+- Judy Yung (×1): not an answer: Known as a historian of Chinese American women, not a computing figure.
+- Julia Kato (×1): not an answer: No notable computing figure by this name that I can identify.
+- Julia Ling (×1): not an answer: No notable computing figure by this name that I can identify.
+- Julia Nickson (×1): not an answer: Known as an actress, not a computing figure.
+- Julia Nickson-Soul (×1): not an answer: Known as an actress, not a computing figure.
+- Julie Chen Moonves (×1): not an answer: Known as a television host, not a computing figure.
+- Julie Chu (×1): not an answer: Known as an ice hockey player, not a computing figure.
+- Julie Su (×1): not an answer: Known as a US labor official, not a computing figure.
+- Julie Wu (×1): not an answer: No notable computing figure by this name that I can identify.
+- June Huh (×1): not an answer: Known as a mathematician, not a computing pioneer.
+- Juniper Networks (×1): not an answer: A company, not a person.
+- Junying Yu (×1): not an answer: No notable computing figure by this name that I can identify.
+- Juris Doctor (×1): not an answer: A law degree, not a person.
+- Justin Chon (×1): not an answer: Known as an actor and filmmaker, not a computing figure.
+- Justin Jones (×1): not an answer: No notable Asian American or Pacific Islander computing figure by this name that I can identify.
+- Justin Kan (×1): not an answer: Entrepreneur linked to Twitch, but not classified as Asian American or Pacific Islander on Wikipedia as far as I can tell.
+- Justin Lin (×1): not an answer: Known as a film director, not a computing figure.
+- Justin Lo (×1): not an answer: No notable computing figure by this name that I can identify.
+- Justin Nozuka (×1): not an answer: Known as a singer-songwriter, not a computing figure.
+- Jōdo Shinshū (×1): not an answer: It is a Buddhist sect, not a person.
+- K. Connie Kang (×1): not an answer: I cannot confirm a computing figure by this name.
+- K. R. Sridhar (×1): not an answer: I cannot confirm a computing figure by this name.
+- K. W. Lee (×1): not an answer: I cannot confirm a computing figure by this name.
+- KPop Demon Hunters (×1): not an answer: It is an animated film, not a person.
+- Kah Kyung Cho (×1): not an answer: I cannot confirm a computing figure by this name.
+- Kahr Arms (×1): not an answer: It is a firearms manufacturer, not a person.
+- Kai Huang (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Kaiji Tang (×1): not an answer: It is a manga character, not a computing pioneer.
+- Kaisik Wong (×1): not an answer: I cannot confirm a computing figure by this name.
+- Kaitlyn Chen (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Kaity Tong (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Kal Penn (×1): not an answer: He is an actor, not known as a computing pioneer.
+- Kalei Mau (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Kaleo Moylan (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Kalpana Chawla (×1): not an answer: She is known as an astronaut and aerospace engineer, not a computing pioneer.
+- Kamala Harris (×1): not an answer: She is a politician, not a computing pioneer.
+- Kamala Lopez (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Kamila Shamsie (×1): not an answer: She is a novelist, not a computing pioneer.
+- Kang Zhang (×1): not an answer: I am unsure whether he is notable enough in computing to be classed as a pioneer.
+- Kang-i Sun Chang (×1): not an answer: She is a sinologist and literary scholar, not a computing pioneer.
+- Kanoa Igarashi (×1): not an answer: He is a surfer, not a computing pioneer.
+- Kansas City Royals (×1): not an answer: It is a baseball team, not a person.
+- Kansen Chu (×1): not an answer: I cannot confirm a computing figure by this name.
+- Kaoru Moto (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Karan Soni (×1): not an answer: Actor and comedian, not a computing figure.
+- Karate Kid (×1): not an answer: A film title, not a person.
+- Karen Chen (×1): not an answer: Figure skater, not a computing figure.
+- Karen Goh (×1): not an answer: Not a known computing pioneer.
+- Karen Kwan (×1): not an answer: Not a known computing pioneer.
+- Karen O (×1): not an answer: Musician, not a computing figure.
+- Karen Tei Yamashita (×1): not an answer: Novelist, not a computing figure.
+- Karenina Sunny Halim (×1): not an answer: Not a known computing pioneer.
+- Karin Anna Cheung (×1): not an answer: Not a known computing pioneer.
+- Karlee Perez (×1): not an answer: Not a known computing pioneer.
+- Kat Zhang (×1): not an answer: Author, not a computing figure.
+- Kate Liu (×1): not an answer: Not a known computing pioneer.
+- Katherine Tai (×1): not an answer: Trade official, not a computing figure.
+- Kathryn Doi Todd (×1): not an answer: Not a known computing pioneer.
+- Katie Chang (×1): not an answer: Not a known computing pioneer.
+- Katrina Law (×1): not an answer: Actress, not a computing figure.
+- Katrina Leung (×1): not an answer: Known for espionage case, not computing.
+- Katy Tang (×1): not an answer: Politician, not a computing figure.
+- Kawika Shoji (×1): not an answer: Not a known computing pioneer.
+- Kay Kinoshita (×1): not an answer: Not a known computing pioneer.
+- Kayla Blake (×1): not an answer: Not a known computing pioneer.
+- Kaylani Lei (×1): not an answer: Not a known computing pioneer.
+- Kayo Hatta (×1): not an answer: Filmmaker, not a computing figure.
+- Kazuo Otani (×1): not an answer: Not a known computing pioneer.
+- Ke Huy Quan (×1): not an answer: Actor, not a computing figure.
+- Keanu Reeves (×1): not an answer: Actor, not a computing pioneer.
+- Kei Kobayashi (×1): not an answer: No notable computing pioneer by this name that I can verify.
+- Keiiti Aki (×1): not an answer: Japanese-American seismologist, not computing.
+- Keiko Agena (×1): not an answer: Not a known computing pioneer.
+- Keith Yamamoto (×1): not an answer: Molecular biologist, not computing.
+- Kelis Rogers (×1): not an answer: Singer, not Asian American or computing.
+- Kelly Hu (×1): not an answer: Actress, not computing.
+- Kelly Lin (×1): not an answer: Actress, not computing.
+- Kelly Marie Tran (×1): not an answer: Actress, not computing.
+- Kelsey Chow (×1): not an answer: Not a known computing pioneer.
+- Kelsey Merritt (×1): not an answer: Model, not computing.
+- Kelvin Han Yee (×1): not an answer: Actor, not computing.
+- Kelvin Yu (×1): not an answer: Not a known computing pioneer.
+- Ken Hoang (×1): not an answer: Not a known computing pioneer.
+- Ken Hom (×1): not an answer: Chef, not computing.
+- Ken Jeong (×1): not an answer: Actor and physician, not computing.
+- Ken Kashiwahara (×1): not an answer: Not a known computing pioneer.
+- Ken Leung (×1): not an answer: Actor, not computing.
+- Ken Lin (×1): not an answer: Not a known computing pioneer.
+- Ken San Jose (×1): not an answer: Not a known computing pioneer.
+- Ken Wu (×1): not an answer: Not a known computing pioneer.
+- Kenji Uchino (×1): not an answer: Materials scientist, not a computing pioneer.
+- Kenn Navarro (×1): not an answer: Not a known computing pioneer.
+- Kenneth Choi (×1): not an answer: Actor, not computing.
+- Kenneth K. Tanaka (×1): not an answer: Not a known computing pioneer.
+- Kenneth Lin (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kenneth P. Moritsugu (×1): not an answer: He is known as a public health physician and U.S. Deputy Surgeon General, not a computing figure.
+- Kenneth Tse (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kent Ninomiya (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Keone Young (×1): not an answer: He is an actor, not a computing pioneer.
+- Kero One (×1): not an answer: He is a hip hop artist, not a computing pioneer.
+- Kevin Cheng (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kevin Tan (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kevin Tsujihara (×1): not an answer: He is a media executive at Warner Bros., not a computing pioneer.
+- Kevin Wong (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kevin Woo (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kevin Wu (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Keye Luke (×1): not an answer: He is an actor, not a computing pioneer.
+- Khalil Fong (×1): not an answer: He is a singer, not a computing pioneer.
+- Ki Hong Lee (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kiana Tom (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kiki Wong (×1): not an answer: No notable computing role is identifiable for this name, so membership is unsure.
+- Kill Bill (×1): not an answer: It is a film, not a person.
+- Killing of Akai Gurley (×1): not an answer: It is a police shooting event, not a person in computing.
+- Killing of Vincent Chin (×1): not an answer: It is a 1982 murder event, not a person in computing.
+- Kim Ng (×1): not an answer: She is a baseball executive, not a computing pioneer.
+- Kim Pegula (×1): not an answer: She is a sports team owner, not a computing pioneer.
+- Kim Thayil (×1): not an answer: He is a rock guitarist, not a computing pioneer.
+- Kimberly Yee (×1): not an answer: She is a California state treasurer, not a computing pioneer.
+- Kimiko Glenn (×1): not an answer: She is an actress, not a computing pioneer.
+- Kimora Lee Simmons (×1): not an answer: She is a fashion mogul, not a computing figure.
+- Kingdom of Middag (×1): not an answer: This is a historical polity, not a person.
+- Kingdom of Tungning (×1): not an answer: This is a historical state, not a person.
+- Kingston Technologies (×1): not an answer: This is a memory company, not a person.
+- Kingston Technology (×1): not an answer: This is a memory company, not a person.
+- Kinjiro Matsudaira (×1): not an answer: I cannot confirm any computing notability for this name.
+- Kiran Chetry (×1): not an answer: She is a television journalist, not a computing figure.
+- Kirk Hammett (×1): not an answer: He is a rock guitarist, not a computing figure.
+- Kittian and Nevisian (×1): not an answer: This is a demonym, not a person.
+- Kiyoshi K. Muranaga (×1): not an answer: I cannot confirm any computing notability for this name.
+- Kjell N. Lindgren (×1): not an answer: He is a NASA astronaut, not a computing figure.
+- Know My Name (×1): not an answer: This is a memoir title, not a person.
+- Kodi Lee (×1): not an answer: He is a singer, not a computing figure.
+- Kolten Wong (×1): not an answer: He is a baseball player, not a computing figure.
+- Korea cuisine (×1): not an answer: This is a cuisine, not a person.
+- Korean American (×1): not an answer: This is a demographic label, not a person.
+- Kris Dim (×1): not an answer: I cannot confirm any computing notability for this name.
+- Kristen Kish (×1): not an answer: She is a chef, not a computing figure.
+- Kristi Yamaguchi (×1): not an answer: She is a figure skater, not a computing figure.
+- Kristie Lu Stout (×1): not an answer: She is a news anchor, not a computing figure.
+- Kristina Wong (×1): not an answer: She is a comedian, not a computing figure.
+- Krystal Jung (×1): not an answer: She is an actress, not a computing figure.
+- Kuai Kuai culture (×1): not an answer: This is a cultural term, not a person.
+- Kumail Nanjiani (×1): not an answer: He is an actor and comedian, not a computing figure.
+- Kumar Barve (×1): not an answer: He is an Indian politician, not a computing figure.
+- Kumar Malavalli (×1): not an answer: I can't confirm a Wikipedia-notable computing pioneer by this name.
+- Kung Fu Panda 2 (×1): not an answer: This is a 2011 animated film, not a person.
+- Kurt Lee (×1): not an answer: I can't confirm a computing pioneer by this name.
+- Kurt Moylan (×1): not an answer: I can't confirm a computing pioneer by this name.
+- Kurt Suzuki (×1): not an answer: Kurt Suzuki is a baseball player, not a computing figure.
+- Kwan Um School of Zen (×1): not an answer: This is a Buddhist organization, not a person.
+- Kwang-Ping Hsu (×1): not an answer: I can't confirm a computing pioneer by this name.
+- Kyla Ross (×1): not an answer: Kyla Ross is an American gymnast, not a computing figure.
+- Kyle Larson (×1): not an answer: Kyle Larson is a racing driver, not a computing figure.
+- Kármán line (×1): not an answer: This is an aerospace boundary concept, not a person.
+- LA Galaxy (×1): not an answer: This is a soccer club, not a person.
+- LGBTQ history (×1): not an answer: This is a topic, not a person.
+- LPGA Tour (×1): not an answer: This is a golf tour, not a person.
+- Labor movement (×1): not an answer: This is a social movement, not a person.
+- Lalaine Vergara-Paras (×1): not an answer: She is a Filipino actress and television host, not a computing figure.
+- Lam M. Nguyen (×1): not an answer: I can't confirm a Wikipedia-notable computing pioneer by this name.
+- Lam Research (×1): not an answer: This is a semiconductor equipment company, not a person.
+- Lan Samantha Chang (×1): not an answer: She is a novelist and writer, not a computing figure.
+- Lance Ito (×1): not an answer: Lance Ito is a judge, not a computing figure.
+- Lance Krall (×1): not an answer: I can't confirm a computing pioneer by this name.
+- Lanhee Chen (×1): not an answer: He is a political economist and policy figure, not a computing pioneer.
+- Laos portal (×1): not an answer: This is a Wikipedia portal about a country, not a person.
+- Laotian Civil War (×1): not an answer: This is a historical conflict, not a person.
+- Lara Veronin (×1): not an answer: I can't confirm a computing pioneer by this name.
+- Larissa Lam (×1): not an answer: I can't confirm a computing pioneer by this name.
+- Larry Asera (×1): not an answer: No known computing pioneer by this name.
+- Larry Hama (×1): not an answer: Comic book writer and artist, not a computing figure.
+- Larry Ramos (×1): not an answer: No known computing pioneer by this name.
+- Larry Wu-tai Chin (×1): not an answer: Known as a Chinese-American intelligence officer, not a computing pioneer.
+- Las Vegas (×1): not an answer: A city, not a person.
+- Last Comic Standing (×1): not an answer: A TV show, not a person.
+- Lau Sing Kee (×1): not an answer: No known computing pioneer by this name.
+- Laura Chang (×1): not an answer: Not confidently known as a computing pioneer.
+- Laura Ling (×1): not an answer: Journalist, not a computing figure.
+- Laura Shigihara (×1): not an answer: Video game composer, not a computing pioneer.
+- Lauren Tom (×1): not an answer: Actress, not a computing figure.
+- Laurence Yep (×1): not an answer: Children's author, not a computing figure.
+- Law & Order (×1): not an answer: A TV franchise, not a person.
+- Law and Order (×1): not an answer: A TV franchise, not a person.
+- Law enforcement (×1): not an answer: A general concept, not a person.
+- Lawrence Kao (×1): not an answer: Not confidently known as a computing pioneer.
+- Lawson Fusao Inada (×1): not an answer: Japanese American poet, not a computing figure.
+- Laxman Narasimhan (×1): not an answer: Business executive, not a computing pioneer.
+- Lay Nam Chang (×1): not an answer: Not confidently known as a computing pioneer.
+- Leah Dizon (×1): not an answer: J-pop singer, not a computing figure.
+- Leana Wen (×1): not an answer: Physician and public health commentator, not a computing figure.
+- Leandro Aragoncillo (×1): not an answer: Former FBI employee convicted of espionage, not a computing pioneer.
+- Lee Hoi-chuen (×1): not an answer: Sports figure, not a computing figure.
+- Lee Kiefer (×1): not an answer: Olympic fencer, not a computing figure.
+- Lee Tung Foo (×1): not an answer: Not a known computing figure.
+- Lee Yuk-Wing (×1): not an answer: No known computing figure by this name.
+- Leehom Wang (×1): not an answer: Taiwanese-American singer and actor, not a computing figure.
+- Leland Yee (×1): not an answer: California politician, not a computing figure.
+- Lena Park (×1): not an answer: No known computing figure by this name.
+- Lenhard Ng (×1): not an answer: No known computing figure by this name.
+- Lenore Chinn (×1): not an answer: No known computing figure by this name.
+- Leon Chua (×1): **to the Inbox** as Leon Chua (race): Berkeley electrical engineer who theorized the memristor and co-invented cellular neural networks; Wikipedia classes him as Chinese American.
+- Leonard Wu (×1): not an answer: No known computing figure by this name.
+- Leroy Chiao (×1): not an answer: NASA astronaut, not a computing figure.
+- Lew Hing (×1): not an answer: No known computing figure by this name.
+- Li Lu (×1): not an answer: Chinese activist and financier, not a computing figure.
+- Liane Sato (×1): not an answer: No known computing figure by this name.
+- Lieutenant Colonel (×1): not an answer: A military rank, not a person.
+- Lilan Bowden (×1): not an answer: No known computing figure by this name.
+- Lily Lee Chen (×1): not an answer: No known computing figure by this name.
+- Lily Qi (×1): not an answer: No known computing figure by this name.
+- Lily Wu (×1): not an answer: No known computing figure by this name.
+- Lily Zhang (×1): not an answer: No known computing figure by this name.
+- Lin He (×1): not an answer: No known computing figure by this name.
+- Lin Yutang (×1): not an answer: Chinese writer and inventor of a Chinese typewriter, but Wikipedia does not classify him as Asian American.
+- Linda Park (×1): not an answer: No known computing figure by this name.
+- Linda Sue Park (×1): not an answer: Children's author, not a computing figure.
+- Lindsay Price (×1): not an answer: No known computing figure by this name.
+- Lindy Li (×1): not an answer: No known computing figure by this name.
+- Ling Ling Chang (×1): not an answer: No known computing figure by this name.
+- Ling Ma (×1): not an answer: She is a Chinese American novelist, not a computing figure.
+- Linkin Park (×1): not an answer: It is a rock band.
+- Lip-Bu Tan (×1): **to the Inbox** as Lip-Bu Tan (race): Malaysian-born Chinese American semiconductor engineer and former Intel CEO, notable in computing.
+- Lisa Furukawa (×1): not an answer: She is an anime voice actress, not a computing figure.
+- Lisa Ling (×1): not an answer: She is a journalist, not a computing figure.
+- Lisa Onodera (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Lisa See (×1): not an answer: She is a novelist, not a computing figure.
+- Lisa Wang (×1): not an answer: The name is too generic to identify a notable computing figure.
+- List of Hmong Americans (×1): not an answer: It is a Wikipedia list, not a person.
+- List of banks (×1): not an answer: It is a list of financial institutions, not a person.
+- Lists of Americans (×1): not an answer: It is a set of Wikipedia lists, not a person.
+- Lists of Chinatowns (×1): not an answer: It is a Wikipedia list of places, not a person.
+- Little Pete (×1): not an answer: It is a fictional or nickname reference with no computing link.
+- Liu Jipiao (×1): not an answer: I cannot confirm a notable computing figure by this name.
+- Liu Kwang-ching (×1): not an answer: He is a historian, not a computing figure.
+- Liu Yifei (×1): not an answer: She is an actress, not a computing figure.
+- Living Stream Ministry (×1): not an answer: It is a religious publishing organization, not a person.
+- Liza Lapira (×1): not an answer: She is an actress, not a computing figure.
+- Lizzie McGuire (×1): not an answer: It is a TV show character, not a computing figure.
+- Long Beach (×1): not an answer: It is a city, not a person.
+- Look Tin Eli (×1): not an answer: He is a businessman and politician, not a computing figure.
+- Lori Tan Chinn (×1): not an answer: She is an actress, not a computing figure.
+- Los Angeles (×1): not an answer: It is a city, not a person.
+- Los Angeles Dodgers (×1): not an answer: It is a baseball team, not a person.
+- Los Angeles Times (×1): not an answer: It is a newspaper, not a person.
+- Los Angeles Wildcats (×1): not an answer: A sports team, not a person.
+- Lou Diamond Phillips (×1): not an answer: Actor, not a computing figure.
+- Lou Pai (×1): not an answer: Energy executive, not a computing figure.
+- Louis Ozawa Changchien (×1): not an answer: Not known as a computing figure.
+- Louisiana Creole (×1): not an answer: An ethnic group, not a person.
+- Louisiana Isleños (×1): not an answer: An ethnic group, not a person.
+- Louvre Pyramid (×1): not an answer: A structure, not a person.
+- Love Boat (×1): not an answer: A TV show, not a person.
+- Love boat (×1): not an answer: A TV show, not a person.
+- Lu Jeu Sham (×1): not an answer: Not a known computing figure.
+- Lucia Hwong (×1): not an answer: Not a known computing figure.
+- Lucy Liu (×1): not an answer: Actress, not a computing figure.
+- Lue Gim Gong (×1): not an answer: Photographer and horticulturist, not a computing figure.
+- Lulu Antariksa (×1): not an answer: Artist, not a computing figure.
+- Lulu Wang (×1): not an answer: Film director, not a computing figure.
+- Luly Yang (×1): not an answer: Musician, not a computing figure.
+- Lynda Barry (×1): not an answer: Cartoonist, not a computing figure.
+- Lynn Chen (×1): not an answer: Actress, not a computing figure.
+- M Butterfly (×1): not an answer: A play, not a person.
+- MC Jin (×1): not an answer: Rapper, not a computing figure.
+- MICHELIN Guide (×1): not an answer: A restaurant guide, not a person.
+- Ma Dunjing (×1): not an answer: Not a known computing figure.
+- Ma Hongkui (×1): not an answer: Military general, not a computing figure.
+- Mabel Ping-Hua Lee (×1): not an answer: Mathematician and statistician, not classed as a computing pioneer.
+- MacArthur Fellow (×1): not an answer: An award title, not a person.
+- MacArthur Fellowship (×1): not an answer: A fellowship award, not a person.
+- MacArthur Foundation (×1): not an answer: An organization, not a person.
+- Madhur Jaffrey (×1): not an answer: Known as an actress and cookbook author, not for computing.
+- Madison Hu (×1): not an answer: Not a recognized computing figure.
+- Mae Yih (×1): not an answer: Not a recognized computing figure.
+- Magdalen Hsu-Li (×1): not an answer: Not a recognized computing figure.
+- Maggie Gee (×1): not an answer: A British novelist, not a computing figure.
+- Maggie Q (×1): not an answer: An actress, not a computing figure.
+- Magistrates and mayors (×1): not an answer: Not a person or computing term.
+- Mai-mai Sze (×1): not an answer: Known as an artist, not for computing.
+- Maia Shibutani (×1): not an answer: A figure skater, not a computing figure.
+- Major League Baseball (×1): not an answer: A sports league, not a person.
+- Malan Breton (×1): not an answer: Not a recognized computing figure.
+- Malaysia cuisine (×1): not an answer: A food topic, not a person.
+- Malaysian Americans (×1): not an answer: A demographic group, not a person.
+- Malaysian Chinese (×1): not an answer: An ethnic group, not a person.
+- Malese Jow (×1): not an answer: Known as a television personality, not for computing.
+- Malinda Lo (×1): not an answer: An author of young adult fiction, not a computing figure.
+- Mandarin policy (×1): not an answer: A policy topic, not a person.
+- Manhattan Project (×1): not an answer: A WWII weapons program, not a person.
+- Manick Sorcar (×1): not an answer: Not a recognized computing figure.
+- Manjul Bhargava (×1): not an answer: A mathematician known for number theory, not computing.
+- Manoj Bhargava (×1): not an answer: A businessman known for 5-hour Energy, not computing.
+- Mara Huling Langevin (×1): not an answer: Not a recognized computing figure.
+- March Fong Eu (×1): not an answer: A California politician, not a computing figure.
+- Margaret Chin (×1): not an answer: Margaret Chin is a New York City politician, not a computing pioneer.
+- Margaret Cho (×1): not an answer: Margaret Cho is a comedian and actress, not a computing figure.
+- Margaret Chung (×1): not an answer: Margaret Chung was a physician, not a computing pioneer.
+- Maria Ho (×1): not an answer: No notable Asian American or Pacific Islander computing pioneer by this name is known.
+- Maria Kannon Zen Center (×1): not an answer: This is a Zen Buddhist center, not a person.
+- Marie Lu (×1): not an answer: Marie Lu is a young adult novelist, not a computing pioneer.
+- Marie Matiko (×1): not an answer: No notable computing pioneer by this name is known.
+- Marie Morisawa (×1): not an answer: No notable computing pioneer by this name is known.
+- Marilyn Chin (×1): not an answer: Marilyn Chin is a poet, not a computing pioneer.
+- Marilyn Strickland (×1): not an answer: Marilyn Strickland is a US politician, not a computing pioneer.
+- Maritime industries (×1): not an answer: This is a industry sector, not a person.
+- Marjorie Wong Hee (×1): not an answer: No notable computing pioneer by this name is known.
+- Mark Chung (×1): not an answer: No notable computing pioneer by this name is known.
+- Mark Dacascos (×1): not an answer: Mark Dacascos is an actor and martial artist, not a computing pioneer.
+- Mark Fischbach (×1): not an answer: Mark Fischbach is a YouTuber, not a computing pioneer.
+- Mark Foo (×1): not an answer: Mark Foo was a professional surfer, not a computing pioneer.
+- Mark L. Polansky (×1): not an answer: Mark L. Polansky is not a known Asian American or Pacific Islander computing pioneer.
+- Mark Takai (×1): not an answer: Mark Takai was a Hawaii politician, not a computing pioneer.
+- Mark Takano (×1): not an answer: Mark Takano is a US Congressman, not a computing pioneer.
+- Mark Tuan (×1): not an answer: Mark Tuan is a singer, not a computing pioneer.
+- Mark-Paul Gosselaar (×1): not an answer: Mark-Paul Gosselaar is an actor, not a computing pioneer.
+- Martha Graham (×1): not an answer: Martha Graham was a dancer, not a computing pioneer.
+- Martial law (×1): not an answer: This is a legal concept, not a person.
+- Martin Nievera (×1): not an answer: Martin Nievera is a Filipino singer, not a computing pioneer.
+- Martin Wong (×1): not an answer: Martin Wong was an artist, not a computing pioneer.
+- Martin Yan (×1): not an answer: Celebrity chef and TV host, not a computing figure.
+- Marvel Comics (×1): not an answer: A comic book publisher, not a person.
+- Mary Anne Franks (×1): not an answer: Legal scholar and tech-policy writer, not an Asian American or Pacific Islander computing pioneer.
+- Mary Ping (×1): not an answer: No known computing pioneer by this name.
+- Mary Tape (×1): not an answer: 19th-century Chinese American educator and activist, not computing.
+- Masako Katsura (×1): not an answer: No known computing pioneer by this name.
+- Masako Morishita (×1): not an answer: No known computing pioneer by this name.
+- Masato Nakae (×1): not an answer: No known computing pioneer by this name.
+- Masatoshi Nei (×1): not an answer: Evolutionary biologist, not a computing figure.
+- Masi Oka (×1): not an answer: Actor best known for Heroes, not a computing pioneer.
+- Matal v. Tam (×1): not an answer: A U.S. Supreme Court case, not a person.
+- Match Group (×1): not an answer: A dating company, not a person.
+- Mathew Dumba (×1): not an answer: Professional hockey player, not computing.
+- Matsu dialect (×1): not an answer: A language variety, not a person.
+- Matt Heafy (×1): not an answer: Musician with Trivium, not computing.
+- Matthew K. Fong (×1): not an answer: No known computing pioneer by this name.
+- Matthew Libatique (×1): not an answer: Cinematographer, not a computing figure.
+- Matthew Moy (×1): not an answer: No known computing pioneer by this name.
+- Matthew Yang King (×1): not an answer: No known computing pioneer by this name.
+- Maulik Pancholy (×1): not an answer: Actor, not a computing figure.
+- Maxine Hong Kingston (×1): not an answer: Author, not a computing figure.
+- May Pang (×1): not an answer: Former assistant to John Lennon, not computing.
+- May Sun (×1): not an answer: No known computing pioneer by this name.
+- Maya Erskine (×1): not an answer: Actress and writer, not computing.
+- Maya Lin (×1): not an answer: Architect and sculptor, not a computing pioneer.
+- Mayor of Boston (×1): not an answer: A political office, not a person.
+- Mayor of New York City (×1): not an answer: A political office, not a person.
+- Mayor of Wichita (×1): not an answer: A political office, not a person.
+- Mazie Hirono (×1): not an answer: Japanese American U.S. senator, not known for computing.
+- McKinsey & Company (×1): not an answer: A consulting firm, not a person.
+- McSam Hotel Group (×1): not an answer: A hotel company, not a person.
+- Medal of Honor (×1): not an answer: A military decoration, not a person.
+- Medical Corps (×1): not an answer: A military unit, not a person.
+- Mee Moua (×1): not an answer: Hmong American politician, not known for computing.
+- Meg & Dia (×1): not an answer: A music duo, not known for computing.
+- Meg Tilly (×1): not an answer: Canadian actress, not Asian American or Pacific Islander.
+- Megan Lawless (×1): not an answer: Not a recognized AAPI computing figure.
+- Mei Melancon (×1): not an answer: Not a recognized AAPI computing figure.
+- Meiling Melançon (×1): not an answer: Not a recognized AAPI computing figure.
+- Mel Chin (×1): not an answer: Chinese American visual artist, not known for computing.
+- Melissa Chan (×1): not an answer: Not a recognized AAPI computing figure.
+- Melissa Doi (×1): not an answer: Not a recognized AAPI computing figure.
+- Melissa Lee (×1): not an answer: Not a recognized AAPI computing figure.
+- Melissa Miranda (×1): not an answer: Not a recognized AAPI computing figure.
+- Melissa Ng (×1): not an answer: Not a recognized AAPI computing figure.
+- Melissa de la Cruz (×1): not an answer: Filipino American author, not known for computing.
+- Merrill's Marauders (×1): not an answer: A WWII military unit, not a person.
+- Mervyn Dymally (×1): not an answer: Trinidadian-born politician, not known for computing.
+- Metro Detroit (×1): not an answer: A metropolitan region, not a person.
+- Metropolitan areas (×1): not an answer: A general category, not a person.
+- Mia Gregerson (×1): not an answer: Washington state politician, not a computing figure.
+- Miami Heat (×1): not an answer: A basketball team, not a person.
+- Miami Marlins (×1): not an answer: A baseball team, not a person.
+- Michael Chang (×1): not an answer: Known as a tennis player, not a computing pioneer.
+- Michael Copon (×1): not an answer: An actor, not a computing figure.
+- Michael K. Nagata (×1): not an answer: A military officer, not a computing pioneer.
+- Michael Kang (×1): not an answer: Too ambiguous to identify a notable computing pioneer.
+- Michael Paul Chan (×1): not an answer: A politician, not a computing figure.
+- Michael Stevenson (×1): not an answer: No notable Asian American or Pacific Islander computing pioneer by this name.
+- Michael Wong (×1): not an answer: Too common a name to identify a notable computing pioneer.
+- Michael Yamashita (×1): not an answer: A photographer, not a computing figure.
+- Michaela Conlin (×1): not an answer: An actress, not a computing figure.
+- Michelle Branch (×1): not an answer: A singer, not a computing figure.
+- Michelle Jin (×1): not an answer: Too obscure or ambiguous to identify a notable computing pioneer.
+- Michelle Krusiec (×1): not an answer: An actress, not a computing figure.
+- Michelle Kwan (×1): not an answer: A figure skater, not a computing figure.
+- Michelle Lee (×1): not an answer: Too common a name; known for patent-office and corporate roles, not as a computing pioneer.
+- Michelle Malkin (×1): not an answer: A political commentator, not a computing figure.
+- Michelle Steel (×1): not an answer: A politician, not a computing figure.
+- Michelle Waterson-Gomez (×1): not an answer: A mixed martial artist, not a computing figure.
+- Michelle Wie (×1): not an answer: A golfer, not a computing figure.
+- Michelle Wu (×1): not an answer: A politician, not a computing figure.
+- Michelle Ye (×1): not an answer: Too obscure or ambiguous to identify a notable computing pioneer.
+- Michelle Yeoh (×1): not an answer: An actress, not a computing figure.
+- Michi Weglyn (×1): not an answer: An author and activist on Japanese American internment, not a computing figure.
+- Michigan Legislature (×1): not an answer: A legislative body, not a person.
+- Michiko Kakutani (×1): not an answer: A literary critic, not a computing figure.
+- Michio Itō (×1): not an answer: A dancer, not a computing figure.
+- Michio Kaku (×1): not an answer: A theoretical physicist and science popularizer, not a computing pioneer.
+- Microchip Technology (×1): not an answer: A company, not a person.
+- Micron Technology (×1): not an answer: A company, not a person.
+- Midori Gotō (×1): not an answer: A violinist, not a computing figure.
+- Mike Honda (×1): not an answer: A politician, not a computing figure.
+- Mike Lum (×1): not an answer: Not confidently identifiable as a notable computing figure.
+- Mike Magpayo (×1): not an answer: Not identifiable as a notable computing figure.
+- Mike Park (×1): not an answer: A music-industry figure, not a computing pioneer.
+- Mike Relm (×1): not an answer: A DJ and musician, not a computing figure.
+- Mike Shinoda (×1): not an answer: A musician with Linkin Park, not a computing figure.
+- Miki Gorman (×1): not an answer: A marathon runner, not a computing figure.
+- Mikio Hasemoto (×1): not an answer: Not identifiable as a notable computing figure.
+- Military history (×1): not an answer: A field of study, not a person.
+- Mimi So (×1): not an answer: Not identifiable as a notable computing figure.
+- Min Chiu Li (×1): not an answer: Not identifiable as a notable computing figure.
+- Min Chueh Chang (×1): not an answer: A reproductive biologist, not a computing figure.
+- Min H. Kao (×1): not an answer: Not identifiable as a notable computing figure.
+- Min Kao (×1): not an answer: Not identifiable as a notable computing figure.
+- Min Zhu (×1): not an answer: Not identifiable as a notable computing figure.
+- Mina Kimes (×1): not an answer: A sports journalist, not a computing figure.
+- Minae Noji (×1): not an answer: Not identifiable as a notable computing figure.
+- Mindy Kaling (×1): not an answer: An actress and writer, not a computing figure.
+- Ming Chang (×1): not an answer: No notable computing pioneer by this name appears in reference works.
+- Ming Chin (×1): not an answer: No notable computing pioneer by this name appears in reference works.
+- Ming Freeman (×1): not an answer: No notable computing pioneer by this name appears in reference works.
+- Ming Sen Shiue (×1): not an answer: No notable computing pioneer by this name appears in reference works.
+- Ming Tsai (×1): not an answer: Ming Tsai is a celebrity chef, not a computing pioneer.
+- Ming-Na Wen (×1): not an answer: Ming-Na Wen is an actress, not a computing pioneer.
+- Minh Hương (×1): not an answer: Not a notable computing pioneer.
+- Minoru Yamasaki (×1): not an answer: Minoru Yamasaki was an architect, not a computing pioneer.
+- Minoru Yasui (×1): not an answer: Minoru Yasui was a civil rights lawyer, not a computing pioneer.
+- Mira Nair (×1): not an answer: Mira Nair is a film director, not a computing pioneer.
+- Mirai Nagasu (×1): not an answer: Mirai Nagasu is a figure skater, not a computing pioneer.
+- Miranda Kwok (×1): not an answer: Not a notable computing pioneer.
+- Miriam Weeks (×1): not an answer: Not a notable computing pioneer.
+- Miss America 2014 (×1): not an answer: This refers to Nina Davuluri, a pageant winner, not a computing pioneer.
+- Miss Chinatown USA (×1): not an answer: A pageant title, not a computing pioneer.
+- Miss Ko (×1): not an answer: Not a notable computing pioneer.
+- Mississippi Delta (×1): not an answer: A geographic region, not a person.
+- Miya Cech (×1): not an answer: Not a notable computing pioneer.
+- Miyoshi Umeki (×1): not an answer: Miyoshi Umeki was an actress and singer, not a computing pioneer.
+- Mochi Media (×1): not an answer: Mochi Media is a company, not a person.
+- Mock Duck (×1): not an answer: Mock duck is a food dish, not a person.
+- Mohini Bhardwaj (×1): not an answer: Not a notable computing pioneer.
+- Molly Yeh (×1): not an answer: Molly Yeh is a food blogger and TV host, not a computing pioneer.
+- Mong Wong (×1): not an answer: Not a notable computing pioneer.
+- Monika Chiang (×1): not an answer: Not a notable computing pioneer.
+- Monique Lhuillier (×1): not an answer: Filipino American fashion designer, not a computing figure.
+- Monster Cable (×1): not an answer: Audio cable company, not a person.
+- Monterey Park (×1): not an answer: City in California, not a person.
+- Moon Bloodgood (×1): not an answer: Actress, not a computing pioneer.
+- Moon Kook-jin (×1): not an answer: Not a recognized computing pioneer I can verify.
+- Morgan Chu (×1): not an answer: Intellectual property lawyer, not a computing pioneer.
+- Morris Chang (×1): not an answer: Semiconductor executive, not classified as an Asian American computing pioneer.
+- Mountain Brothers (×1): not an answer: Not a person in computing.
+- Ms. Marvel (×1): not an answer: Fictional comic book character.
+- Mu-Tao Wang (×1): not an answer: Not a recognized computing pioneer I can verify.
+- Mun Charn Wong (×1): not an answer: Not a recognized computing pioneer I can verify.
+- Muslim Chaplain (×1): not an answer: A role, not a named person.
+- Mutsuko Soma (×1): not an answer: Not a recognized computing pioneer I can verify.
+- Myanmar Kokang (×1): not an answer: Ethnic region, not a person.
+- Mynette Louie (×1): not an answer: Not clearly a computing pioneer classified as Asian American.
+- Mysterious Skin (×1): not an answer: Film title, not a person.
+- NASA Astronaut Group (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 13 (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 15 (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 16 (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 17 (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 20 (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 22 (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 8 (×1): not an answer: Astronaut training class, not a person.
+- NASA Astronaut Group 9 (×1): not an answer: Astronaut training class, not a person.
+- NBC News (×1): not an answer: A news organization, not a person.
+- NBC Nightly News (×1): not an answer: A television news program, not a person.
+- NCAA Division I (×1): not an answer: An athletics division, not a person.
+- NYPD Blue (×1): not an answer: A television series, not a person.
+- Nadia Ali (×1): not an answer: A singer, not a computing figure.
+- Nadiya Anderson (×1): not an answer: Not a known computing pioneer.
+- Naeem Khan (×1): not an answer: A fashion designer, not a computing figure.
+- Nai Phuan Ong (×1): not an answer: A condensed-matter physicist, not a computing pioneer.
+- Nai-Chang Yeh (×1): not an answer: A physicist known for superconductivity work, not computing.
+- Nan Quan Ma Ma (×1): not an answer: Not a known computing pioneer.
+- Nan Zhang (×1): not an answer: Too common a name to identify a notable computing pioneer; unsure.
+- Nancy Kwan (×1): not an answer: An actress, not a computing figure.
+- Nancy McDonie (×1): not an answer: Not a known computing pioneer.
+- Nancy Wang Yuen (×1): not an answer: An actress and author, not a computing figure.
+- Nancy Zhou (×1): not an answer: Not a known computing pioneer.
+- Nancy-Ann DeParle (×1): not an answer: A health policy official, not a computing pioneer.
+- Naomi Osaka (×1): not an answer: A tennis player, not a computing figure.
+- Nargis Fakhri (×1): not an answer: An actress, not a computing figure.
+- Natalie Anderson (×1): not an answer: Not a known computing pioneer.
+- Natalie Coughlin (×1): not an answer: A swimmer, not a computing figure.
+- Natalie Nakase (×1): not an answer: An actress, not a computing figure.
+- Natasha Kai (×1): not an answer: A soccer player, not a computing figure.
+- Nathan Adrian (×1): not an answer: A swimmer, not a computing figure.
+- Nathan Chen (×1): not an answer: A figure skater, not a computing figure.
+- National Hockey League (×1): not an answer: A sports league, not a person.
+- National Public Radio (×1): not an answer: An organization, not a person.
+- National parks (×1): not an answer: Places, not people.
+- National symbols (×1): not an answer: A category, not a person.
+- Native American (×1): not an answer: An ethnic group, not a person.
+- Native Hawaiian (×1): not an answer: An ethnic group, not a person.
+- Navajo Nation (×1): not an answer: A tribal nation, not a person.
+- Navi Rawat (×1): not an answer: Not a recognised computing pioneer.
+- Navy Cross (×1): not an answer: A military decoration, not a person.
+- Navy SEAL (×1): not an answer: A military role, not a person.
+- Nazi era (×1): not an answer: A historical period, not a person.
+- Neal Mohan (×1): **to the Inbox** as Neal Mohan (race): Indian American technology executive (YouTube CEO), though more an executive than a pioneer.
+- Neiman Marcus (×1): not an answer: A retailer, not a person.
+- New England Patriots (×1): not an answer: A sports team, not a person.
+- New Hampshire (×1): not an answer: A state, not a person.
+- New Jersey (×1): not an answer: A state, not a person.
+- New Jersey Edison (×1): not an answer: Not a person in the category; Edison is not an AAPI computing pioneer.
+- New Orleans (×1): not an answer: A city, not a person.
+- New York (×1): not an answer: A state or city, not a person.
+- New York City (×1): not an answer: A city, not a person.
+- New York City Ballet (×1): not an answer: A dance company, not a person.
+- New York City Council (×1): not an answer: A government body, not a person.
+- New York City Manhattan (×1): not an answer: A place, not a person.
+- New York Islanders (×1): not an answer: A sports team, not a person.
+- New York Knicks (×1): not an answer: A sports team, not a person.
+- New York Mets (×1): not an answer: A sports team, not a person.
+- New York State Assembly (×1): not an answer: A legislative body, not a person.
+- New York State Senate (×1): not an answer: A legislative body, not a person.
+- New York State Senator (×1): not an answer: A job title, not a named person.
+- New York Supreme Court (×1): not an answer: A court, not a person.
+- New York Times (×1): not an answer: A newspaper, not a person.
+- New York Yankees (×1): not an answer: A baseball team, not a person.
+- New Zealand (×1): not an answer: A country, not a person.
+- New Zealand cuisine (×1): not an answer: A food topic, not a person.
+- New immigrants (×1): not an answer: A generic phrase, not a named person.
+- Newbery Honor (×1): not an answer: A children's literature award, not a person.
+- Newbery Medal (×1): not an answer: A children's literature award, not a person.
+- Ngo Quang Truong (×1): not an answer: A Vietnamese-born military historian, not known for computing.
+- Nguyễn Ngọc Loan (×1): not an answer: A South Vietnamese police chief, not known for computing.
+- Nichkhun Horvejkul (×1): not an answer: A Thai-American singer, not known for computing.
+- Nick Manabat (×1): not an answer: Not a recognised computing pioneer.
+- Nicki Minaj (×1): not an answer: A rapper, not known for computing.
+- Nicole Jung (×1): not an answer: Not a recognised computing pioneer.
+- Nicole Scherzinger (×1): not an answer: A singer and actress, not known for computing.
+- Nicole Shanahan (×1): not an answer: A lawyer and entrepreneur, not a computing pioneer and not classed as AAPI.
+- Night markets (×1): not an answer: A generic term, not a named person.
+- Niki Nakayama (×1): not an answer: A chef, not known for computing.
+- Nikki Haley (×1): not an answer: A politician, not known for computing.
+- Niniane Wang (×1): not an answer: Unsure of a notable computing pioneer by this name.
+- Ninth Circuit (×1): not an answer: A court, not a person.
+- Niraj Shah (×1): not an answer: A Wayfair co-founder known for e-commerce, not a computing pioneer.
+- No Doubt (×1): not an answer: Ska-pop band, not a computing figure.
+- Nobel Prize (×1): not an answer: An award, not a person.
+- Nobel Prize in Physics (×1): not an answer: An award, not a person.
+- Nobu McCarthy (×1): not an answer: Actress, not known for computing.
+- Nobuaki Iwatake (×1): not an answer: Not a recognized computing pioneer.
+- Noel Francisco (×1): not an answer: Not a recognized computing pioneer.
+- Noel Lee (×1): not an answer: Known as a cable-products entrepreneur, not a computing pioneer.
+- Nora Lum (×1): not an answer: Known as the actress Awkwafina, not computing.
+- Norah Jones (×1): not an answer: Musician, not computing.
+- Norm Chow (×1): not an answer: Football coach, not computing.
+- Norman Bay (×1): not an answer: Not a recognized computing pioneer.
+- Norman Liu (×1): not an answer: Not a recognized computing pioneer.
+- Norman Mineta (×1): not an answer: Politician, not computing.
+- North African (×1): not an answer: A regional descriptor, not a person.
+- North Carolina (×1): not an answer: A U.S. state, not a person.
+- North Miami Beach (×1): not an answer: A city, not a person.
+- North–South divide (×1): not an answer: A concept, not a person.
+- Notable individuals (×1): not an answer: A generic phrase, not a person.
+- Noureen DeWulf (×1): not an answer: Not a recognized computing pioneer.
+- Nylon Magazine (×1): not an answer: A publication, not a person.
+- Nymphia Wind (×1): not an answer: Not a recognized computing pioneer.
+- Ocean Vuong (×1): not an answer: Poet and novelist, not computing.
+- Office of the President (×1): not an answer: An institution, not a person.
+- Oklahoma City (×1): not an answer: A city, not a person.
+- Oklahoma Senate (×1): not an answer: A legislative body, not a person.
+- Old Stock (×1): not an answer: Not a person; it is a phrase.
+- Olivia Munn (×1): not an answer: Actress and host, not known for computing.
+- Olivia Rodrigo (×1): not an answer: Singer, not a computing figure.
+- Olympic flagbearers (×1): not an answer: A group of athletes, not a computing pioneer.
+- One Hundred Years (×1): not an answer: Not a person; it is a phrase.
+- Only Won (×1): not an answer: Not a recognised person or computing figure.
+- Operation Fox Hunt (×1): not an answer: A Chinese anti-corruption campaign, not a person.
+- Operation Sky Net (×1): not an answer: A Chinese anti-corruption campaign, not a person.
+- Oregon State Senate (×1): not an answer: A legislative body, not a person.
+- Organized crime (×1): not an answer: A concept, not a person.
+- Oscar A. Solis (×1): not an answer: Not identifiable as a computing pioneer; unsure.
+- Oscar Hilman (×1): not an answer: Not identifiable as a computing pioneer; unsure.
+- Oscar Tang (×1): not an answer: Not identifiable as a computing pioneer; unsure.
+- Overseas Chinese (×1): not an answer: A population group, not a person.
+- Overseas Chinese banks (×1): not an answer: Financial institutions, not a person.
+- Overseas Taiwanese (×1): not an answer: A population group, not a person.
+- Pacific theater (×1): not an answer: A WWII military theatre, not a person.
+- Padma Kuppa (×1): not an answer: Not identifiable as a notable computing pioneer; unsure.
+- Padma Lakshmi (×1): not an answer: Television host and author, not known for computing.
+- Padmasree Warrior (×1): **to the Inbox** as Padmasree Warrior (race): Indian American technology executive, former CTO of Cisco and Motorola, and a tech pioneer in networking and mobility.
+- Paeng Nepomuceno (×1): not an answer: Filipino billiards player, not a computing figure.
+- Pai Hsien-yung (×1): not an answer: Taiwanese writer, not a computing figure.
+- Pakistan cuisine (×1): not an answer: A cuisine, not a person.
+- Pakistan portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Palo Alto (×1): not an answer: A city, not a person.
+- Palo Alto Networks (×1): not an answer: A company, not a person.
+- Panda Express (×1): not an answer: A restaurant chain, not a person.
+- Paolo Montalban (×1): not an answer: A stage and screen actor, not a computing figure.
+- Papua New Guinea (×1): not an answer: A country, not a person.
+- Parks and Recreation (×1): not an answer: A television show, not a person.
+- Parry Shen (×1): not an answer: An actor, not a computing figure.
+- Particle Physicist (×1): not an answer: A job title, not a named person.
+- Pat Morita (×1): not an answer: An actor best known for The Karate Kid, not computing.
+- Pat Suzuki (×1): not an answer: A singer and actress, not computing.
+- Patrick Chung (×1): not an answer: No well-known AAPI computing pioneer by this name is identifiable, so unsure.
+- Patrick Soon-Shiong (×1): not an answer: A physician and biotech entrepreneur, not primarily a computing pioneer.
+- Patsy Takemoto Mink (×1): not an answer: A politician known for Title IX, not computing.
+- Patti Yasutake (×1): not an answer: An actress, not a computing figure.
+- Patty Hou (×1): not an answer: No notable AAPI computing pioneer by this name is identifiable, so unsure.
+- Paul Anka (×1): not an answer: A Canadian singer, not AAPI or computing.
+- Paul C. W. Chu (×1): not an answer: A physicist known for superconductivity research, not computing.
+- Paul C. Yang (×1): not an answer: Not clearly a notable computing pioneer, so unsure.
+- Paul Kuroda (×1): not an answer: A chemist known for nuclear chemistry, not computing.
+- Paul M. Nakasone (×1): not an answer: A military leader who ran NSA and Cyber Command, not a computing pioneer.
+- Paul Matsudaira (×1): not an answer: A biologist known for proteomics, not clearly a computing pioneer.
+- Paul Tanaka (×1): not an answer: No notable AAPI computing pioneer by this name is identifiable, so unsure.
+- Paul Terasaki (×1): not an answer: A tissue-typing researcher and philanthropist, not computing.
+- Peabody Award (×1): not an answer: An award, not a person.
+- Pedram Javaheri (×1): not an answer: No notable AAPI computing pioneer by this name is identifiable, so unsure.
+- Peggy Cherng (×1): not an answer: A Panda Express co-founder, not a computing figure.
+- Pehong Chen (×1): not an answer: I can't confidently confirm a notable computing career for this name, so I'm treating it as unsure.
+- Pei-Yuan Wei (×1): not an answer: No notable computing figure by this name is known to me.
+- Peidong Yang (×1): not an answer: A notable Chinese-American chemist, but in materials science rather than computing.
+- Peng Zhao (×1): not an answer: Too common a name with no identifiable notable computing figure.
+- Peranakan Chinese (×1): not an answer: An ethnic group, not a person.
+- Performing arts (×1): not an answer: A field of art, not a person.
+- Perry Chen (×1): not an answer: Kickstarter co-founder, but not clearly classified as Asian American on Wikipedia.
+- Person of the Year (×1): not an answer: A Time magazine award title, not a person.
+- Peru Chifa (×1): not an answer: A Peruvian-Chinese cuisine, not a person.
+- Peter Aduja (×1): not an answer: No notable computing figure by this name is known to me.
+- Peter Bacho (×1): not an answer: A Filipino-American novelist, not a computing figure.
+- Peter C. Phan (×1): not an answer: A Vietnamese-American theologian, not a computing figure.
+- Peter Chong (×1): not an answer: No notable computing figure by this name is known to me.
+- Peter Chung (×1): not an answer: A Korean-American animator, not a computing figure.
+- Peter Ho (×1): not an answer: Too common a name with no identifiable notable computing figure.
+- Peter Koo (×1): not an answer: No notable computing figure by this name is known to me.
+- Peter Kwong (×1): not an answer: No notable computing figure by this name is known to me.
+- Peter Mui (×1): not an answer: I can't confidently identify a notable computing career for this name.
+- Peter Som (×1): not an answer: A fashion designer, not a computing figure.
+- Peyton Elizabeth Lee (×1): not an answer: No notable computing figure by this name is known to me.
+- PhD Comics (×1): not an answer: A webcomic, not a person.
+- Pharmaceutical industry (×1): not an answer: An industry, not a person.
+- Philip Ahn (×1): not an answer: A Korean-American actor, not a computing figure.
+- Philip Jaisohn (×1): not an answer: A Korean-American physician and independence activist, not a computing figure.
+- Philippine Army (×1): not an answer: A military organization, not a person.
+- Philippines cuisine (×1): not an answer: A cuisine, not a person.
+- Philippines portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Phillip King (×1): not an answer: British sculptor, not a computing figure.
+- Phillip Lim (×1): not an answer: Fashion designer, not a computing figure.
+- Phuket Baba (×1): not an answer: Not a recognised computing person.
+- Ping Chong (×1): not an answer: Performance artist, not a computing figure.
+- Ping Fu (×1): **to the Inbox** as Ping Fu (race): Chinese-American engineer who co-founded Geomagic, a 3D modelling software company.
+- Ping On (×1): not an answer: Not a recognised computing person.
+- Ping Tom (×1): not an answer: Not a recognised computing person.
+- Pittsburgh Steelers (×1): not an answer: A football team.
+- Planned Parenthood (×1): not an answer: A healthcare organisation, not a person.
+- Plants vs. Zombies (×1): not an answer: A video game, not a person.
+- Political issues (×1): not an answer: A topic, not a person.
+- Political parties (×1): not an answer: A category, not a person.
+- Ponzi scheme (×1): not an answer: A fraud type, not a person.
+- Pop music (×1): not an answer: A genre, not a person.
+- Portia Li (×1): not an answer: Not a recognised computing person.
+- Portia Wu (×1): not an answer: Not a computing figure.
+- Poy Gum Lee (×1): not an answer: Not a computing figure.
+- Prabal Gurung (×1): not an answer: Fashion designer, not a computing figure.
+- Pran Nath (×1): not an answer: Not a computing figure.
+- Preeta D. Bansal (×1): not an answer: Lawyer, not a computing figure.
+- Princeton University (×1): not an answer: An institution, not a person.
+- Priscilla Chan (×1): not an answer: Physician and philanthropist, not a computing figure.
+- Project Runway (×1): not an answer: A television show, not a person.
+- Protected species (×1): not an answer: Not a person or a named computing pioneer.
+- Public holidays (×1): not an answer: A general concept, not a person.
+- Public housing (×1): not an answer: A social policy topic, not a person.
+- Puerto Rican (×1): not an answer: A nationality adjective, not a specific person.
+- Puerto Rican Jews (×1): not an answer: A demographic group, not a person.
+- Puerto Rico (×1): not an answer: A place, not a person.
+- Puerto Rico cuisine (×1): not an answer: A cuisine, not a person.
+- Pulitzer Prize (×1): not an answer: An award, not a person.
+- Punit Renjen (×1): not an answer: A business executive known for Deloitte leadership, not for computing pioneering.
+- Punjabi Mexican (×1): not an answer: A cultural/ethnic group, not a person.
+- Purple Heart (×1): not an answer: A military decoration, not a person.
+- Pussycat Dolls (×1): not an answer: A music group, not a computing figure.
+- Qian Julie Wang (×1): not an answer: A memoirist, not a computing pioneer.
+- Qian Xuesen (×1): not an answer: A rocketry scientist who worked in China, not an Asian American computing pioneer.
+- Qing dynasty (×1): not an answer: A historical dynasty, not a person.
+- Qingtianese diaspora (×1): not an answer: A migrant community, not a person.
+- Qualcomm Atheros (×1): not an answer: A company, not a person.
+- Quang X. Pham (×1): not an answer: Not confidently recognized as a notable computing pioneer.
+- Quentin Lee (×1): not an answer: A filmmaker, not a computing pioneer.
+- Quest Crew (×1): not an answer: A dance group, not a person in computing.
+- Qui Nguyen (×1): not an answer: A playwright, not a computing pioneer.
+- R. F. Kuang (×1): not an answer: A novelist, not a computing pioneer.
+- Rachel Paulose (×1): not an answer: A former U.S. attorney, not a computing pioneer.
+- Raees Warsi (×1): not an answer: Not a recognized computing pioneer.
+- Rafael Kayanan (×1): not an answer: Not confidently recognized as a notable computing pioneer.
+- Raghuram Rajan (×1): not an answer: Economist and central banker, not a computing figure.
+- Rahsaan Noor (×1): not an answer: No known computing notability.
+- Raj Bhakta (×1): not an answer: No known computing notability.
+- Raj Bhavsar (×1): not an answer: No known computing notability.
+- Raj Chetty (×1): not an answer: Economist, not a computing figure.
+- Raj Rajaratnam (×1): not an answer: Hedge fund manager, not a computing figure.
+- Raj Subramaniam (×1): not an answer: No known computing notability.
+- Raja Chari (×1): not an answer: NASA astronaut, not a computing figure.
+- Raja Fenske (×1): not an answer: No known computing notability.
+- Raja Kumari (×1): not an answer: No known computing notability.
+- Rajat Gupta (×1): not an answer: Management consultant, not a computing figure.
+- Rajeev Ram (×1): not an answer: No known computing notability.
+- Rajeev Suri (×1): not an answer: Telecom executive, not a computing pioneer.
+- Rajé Shwari (×1): not an answer: No known computing notability.
+- Ram Shriram (×1): not an answer: Investor, not a computing pioneer.
+- Ramani Ayer (×1): not an answer: Insurance executive, not a computing figure.
+- Ramon Ibanga Jr (×1): not an answer: No known computing notability.
+- Ramon S. Subejano (×1): not an answer: No known computing notability.
+- Randall Duk Kim (×1): not an answer: Actor, not a computing figure.
+- Randall Park (×1): not an answer: Actor, not a computing figure.
+- Randolph Roque Calvo (×1): not an answer: No known computing notability.
+- Randy Romero (×1): not an answer: Jockey, not a computing figure.
+- Raquel C. Bono (×1): not an answer: No known computing notability.
+- Ravi Kapoor (×1): not an answer: No known computing notability.
+- Ravi Shankar (×1): not an answer: Sitar musician, not a computing figure.
+- Ray Chang (×1): not an answer: Not a recognised computing pioneer.
+- Ray Gallardo (×1): not an answer: Not a recognised computing pioneer.
+- Raymond Chen (×1): not an answer: Microsoft engineer, but not classified as Asian American on Wikipedia.
+- Raymond Kwok Chow (×1): not an answer: Not a recognised computing pioneer.
+- Raymond Wu (×1): not an answer: Not a recognised computing pioneer.
+- Reagan Louie (×1): not an answer: Not a recognised computing pioneer.
+- Rear Admiral (×1): not an answer: A military rank, not a person.
+- Rebecca Schaeffer (×1): not an answer: An actress, not a computing figure.
+- Red Azalea (×1): not an answer: A memoir author, not a computing figure.
+- Regie Cabico (×1): not an answer: A poet, not a computing figure.
+- Regions of Taiwan (×1): not an answer: A geographic topic, not a person.
+- Reiko Aylesworth (×1): not an answer: Not a recognised computing pioneer.
+- Reina Maruyama (×1): not an answer: Not a recognised computing pioneer.
+- Related groups (×1): not an answer: Not a person.
+- Relic Hunter (×1): not an answer: A TV series, not a person.
+- Religion Baháʼí (×1): not an answer: A religion, not a person.
+- Rena Inoue (×1): not an answer: Not a recognised computing pioneer.
+- Rene Gube (×1): not an answer: Not a recognised computing pioneer.
+- Republic of China (×1): not an answer: A country, not a person.
+- Republic of Congo (×1): not an answer: A country, not a person.
+- Republic of Formosa (×1): not an answer: A historical state, not a person.
+- Republic of Korea (×1): not an answer: A country, not a person.
+- Republican Party (×1): not an answer: A political party, not a person.
+- Reservation Dogs (×1): not an answer: A TV series, not a person.
+- Retreat to Taiwan (×1): not an answer: A historical event, not a person.
+- Revathi Advaithi (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richard Chai (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richard Chang (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richard Chen (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richard Chew (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richard Lin (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richard Lui (×1): not an answer: Known as a television journalist, not a computing figure.
+- Richard On (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richard Pan (×1): not an answer: Known as a California politician, not a computing figure.
+- Richard Quitevis (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Richmond District (×1): not an answer: A San Francisco neighbourhood, not a person.
+- Rick Yune (×1): not an answer: Known as an actor, not a computing figure.
+- Rickie Fowler (×1): not an answer: Known as a golfer, not a computing figure.
+- Rina Banerjee (×1): not an answer: Known as an artist, not a computing figure.
+- Ritu Raj (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Rob Bonta (×1): not an answer: Known as a California politician, not a computing figure.
+- Rob Schneider (×1): not an answer: Known as an actor and comedian, not a computing figure.
+- Robert A. Nakamura (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Robert C. T. Lee (×1): not an answer: A Taiwanese computer scientist, not clearly classed as Asian American, so I'm unsure.
+- Robert Campman (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Robert Chen (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Robert Ito (×1): not an answer: Known as a writer and journalist, not a computing figure.
+- Robert John Bardo (×1): not an answer: Known as a convicted murderer, not a computing figure.
+- Robert K. Hur (×1): not an answer: Known as a lawyer and official, not a computing figure.
+- Robert T. Huang (×1): not an answer: Not a recognised computing pioneer I can confirm.
+- Robert T. Kuroda (×1): not an answer: No notable computing pioneer by this name is known.
+- Robin Shou (×1): not an answer: He is an actor, not a computing figure.
+- Rock Springs massacre (×1): not an answer: This is a historical event, not a person.
+- Rockefeller University (×1): not an answer: This is a university, not a person.
+- Rodney Kageyama (×1): not an answer: No notable computing pioneer by this name is known.
+- Roger Fan (×1): not an answer: No notable computing pioneer by this name is known.
+- Roger H. Chen (×1): not an answer: No notable computing pioneer by this name is known.
+- Roger Lee (×1): not an answer: Too ambiguous; no clearly notable computing pioneer is identifiable.
+- Roger Tsien (×1): not an answer: He is a Nobel-winning biochemist, not a computing pioneer.
+- Roger Wang (×1): not an answer: No notable computing pioneer by this name is known.
+- Roger Y. Tsien (×1): not an answer: He is a Nobel-winning biochemist, not a computing pioneer.
+- Rolling Stone (×1): not an answer: This is a magazine, not a person.
+- Romeo Tanghal (×1): not an answer: No notable computing pioneer by this name is known.
+- Romesh T. Wadhwani (×1): the model's name 'Romesh Wadhwani' is already in the bank: Indian American tech entrepreneur who co-founded software firms such as Symphony Technology Group.
+- Ron Chew (×1): not an answer: No notable computing pioneer by this name is known.
+- Ron J. MacLaren (×1): not an answer: No notable computing pioneer by this name is known.
+- Ron Yuan (×1): not an answer: No notable computing pioneer by this name is known.
+- Ronald Lew (×1): not an answer: No notable computing pioneer by this name is known.
+- Ronald Reagan (×1): not an answer: He is a U.S. president, not a computing figure.
+- Ronald Takaki (×1): not an answer: He was an Asian American historian, not a computing figure.
+- Ronny Chieng (×1): not an answer: He is a comedian, not a computing figure.
+- Rosalie Chiang (×1): not an answer: She is an actress, not a computing figure.
+- Rosalind Chao (×1): not an answer: She is an actress, not a computing figure.
+- Rose Zhang (×1): not an answer: She is a golfer, not a computing figure.
+- Ross Butler (×1): not an answer: He is an actor, not a computing figure.
+- Roy Choi (×1): not an answer: Korean American chef, not a computing figure.
+- Roy Matsumoto (×1): not an answer: No notable computing role is known for this name.
+- Roy Yamaguchi (×1): not an answer: Hawaii-based chef, not a computing figure.
+- Royal Lao Army (×1): not an answer: A military force, not a person.
+- Ruben A. Aquino (×1): not an answer: No notable computing role is known for this name.
+- Ruben Habito (×1): not an answer: Zen teacher and theologian, not a computing figure.
+- Ruby Yang (×1): not an answer: Documentary filmmaker, not a computing figure.
+- Rudolph Davila (×1): not an answer: No notable computing role is known for this name.
+- Rudy Gunawan (×1): not an answer: No notable computing role is known for this name.
+- Rui Xu (×1): not an answer: No notable computing role is known for this name.
+- Rupert Jee (×1): not an answer: No notable computing role is known for this name.
+- Russell Wong (×1): not an answer: Actor, not a computing figure.
+- Ruth Chan Jang (×1): not an answer: No notable computing role is known for this name.
+- Ryan Higa (×1): not an answer: YouTube personality, not a computing figure.
+- Ryan Potter (×1): not an answer: Actor, not a computing figure.
+- Réunion 1 (×1): not an answer: A place or item name, not a person.
+- S. I. Hayakawa (×1): not an answer: Semanticist and politician, not a computing figure.
+- SHI International Corp (×1): not an answer: A company, not a person.
+- Sab Shimono (×1): not an answer: Actor, not a computing figure.
+- Sachiko Tsuruta (×1): not an answer: No notable computing role is known for this name.
+- Sacramento Kings (×1): not an answer: A sports team, not a person.
+- Sada Cumber (×1): not an answer: Actress, not a computing figure.
+- Sadao Munemori (×1): not an answer: Military recipient of the Medal of Honor, not a computing figure.
+- Saghir Tahir (×1): not an answer: No notable computing role is known for this name.
+- Saint Lucian (×1): not an answer: A nationality adjective, not a person.
+- Salma Arastu (×1): not an answer: She is an artist, not a computing figure.
+- Salt Lake City (×1): not an answer: It is a city, not a person.
+- Sam Chang (×1): not an answer: No notable computing pioneer by this name is known.
+- Sam Chu Lin (×1): not an answer: No notable computing pioneer by this name is known.
+- Sam Milby (×1): not an answer: He is a Filipino American actor and singer, not a computing figure.
+- Sam Tsui (×1): not an answer: He is a singer and YouTuber, not a computing figure.
+- Sam Wang (×1): not an answer: He is a neuroscientist, not a computing pioneer.
+- Samantha Win (×1): not an answer: No notable computing pioneer by this name is known.
+- Sameer Bhattacharya (×1): not an answer: No notable computing pioneer by this name is known.
+- Sammy Lee (×1): not an answer: He is an Olympic diver, not a computing figure.
+- Samuel C. C. Ting (×1): not an answer: He is a particle physicist, not a computing pioneer.
+- Samuel C.C. Ting (×1): not an answer: He is a particle physicist, not a computing pioneer.
+- Samuel Ting (×1): not an answer: He is a particle physicist, not a computing pioneer.
+- San Antonio (×1): not an answer: It is a city, not a person.
+- San Diego (×1): not an answer: It is a city, not a person.
+- San Francisco (×1): not an answer: It is a city, not a person.
+- San Francisco 49ers (×1): not an answer: It is a football team, not a person.
+- San Francisco Bay (×1): not an answer: It is a body of water, not a person.
+- San Francisco Chinatown (×1): not an answer: It is a neighborhood, not a person.
+- San Francisco Chronicle (×1): not an answer: It is a newspaper, not a person.
+- San Francisco Giants (×1): not an answer: It is a baseball team, not a person.
+- San Gabriel Valley (×1): not an answer: It is a region, not a person.
+- San Jose (×1): not an answer: It is a city, not a person.
+- San Jose City Councilor (×1): not an answer: It is a political office, not a person.
+- Sanbō Kyōdan (×1): not an answer: It is a Japanese Zen organization, not a person.
+- Sandeep Mathrani (×1): not an answer: Business executive (WeWork, Brookfield), not a computing pioneer.
+- Sandra Lee (×1): not an answer: Television chef and media personality, not computing.
+- Sandra Oh (×1): not an answer: Actress, not a computing pioneer.
+- Sandra Ung (×1): not an answer: No known notable computing figure by this name.
+- Sang Hyun Lee (×1): not an answer: No known notable computing pioneer by this name.
+- Sanjay Gupta (×1): not an answer: Physician and CNN medical correspondent, not computing.
+- Sanjaya Malakar (×1): not an answer: Singer known from American Idol, not computing.
+- Sanjit Biswas (×1): not an answer: No known notable computing pioneer by this name.
+- Santa J. Ono (×1): not an answer: University administrator and biomedical scientist, not a computing pioneer.
+- Santa Ono (×1): not an answer: University administrator and biomedical scientist, not a computing pioneer.
+- Satoshi Hirayama (×1): not an answer: No known notable computing pioneer by this name.
+- Saturday Night Live (×1): not an answer: Television sketch comedy show, not a person.
+- Sau Lan Wu (×1): not an answer: Particle physicist, not a computing pioneer.
+- Saumitra Saxena (×1): not an answer: No known notable computing pioneer by this name.
+- Saved by the Bell (×1): not an answer: Television sitcom, not a person.
+- Saving Face (×1): not an answer: Film, not a person.
+- Scenic areas (×1): not an answer: Generic phrase, not a person.
+- Scott Jung (×1): not an answer: No known notable computing pioneer by this name.
+- Scott Kawasaki (×1): not an answer: No known notable computing pioneer by this name.
+- Scott Sassa (×1): not an answer: Television executive, not a computing pioneer.
+- Scripps College (×1): not an answer: Liberal arts college, not a person.
+- Sean Davis (×1): not an answer: No notable computing pioneer by this name.
+- Sean Lennon (×1): not an answer: Musician, not a computing pioneer.
+- Sean Reyes (×1): not an answer: No notable computing pioneer by this name.
+- Seattle riot of 1886 (×1): not an answer: Historical event, not a person.
+- Seattle-Tacoma Seattle (×1): not an answer: A metropolitan area, not a person.
+- Sebastian Seung (×1): **to the Inbox** as Sebastian Seung (race): Korean American computational neuroscientist known for connectomics and computational models of the brain.
+- Second Lieutenant (×1): not an answer: A military rank, not a person.
+- Secretary of Commerce (×1): not an answer: A government office, not a person.
+- Secretary of Energy (×1): not an answer: A government office, not a person.
+- Secretary of Guam (×1): not an answer: Not a recognized office, and not a person.
+- Secretary of Labor (×1): not an answer: A government office, not a person.
+- Sei Fujii (×1): not an answer: Not a computing figure I can confirm.
+- Seiji Ozawa (×1): not an answer: Japanese orchestral conductor, not computing.
+- Semiconductor industry (×1): not an answer: An industry, not a person.
+- Sendhil Ramamurthy (×1): not an answer: American actor, not computing.
+- Seong Moy (×1): not an answer: Not a computing figure I can confirm.
+- September 11 attacks (×1): not an answer: A historical event, not a person.
+- Sequoia Capital (×1): not an answer: A venture capital firm, not a person.
+- Sessue Hayakawa (×1): not an answer: Japanese actor, not computing.
+- Seung Sahn (×1): not an answer: Korean Zen master, not computing.
+- Seung-Hui Cho (×1): not an answer: Perpetrator of the Virginia Tech shooting, not computing.
+- Sewell Chan (×1): not an answer: Journalist, not computing.
+- Sex trafficking (×1): not an answer: A crime, not a person.
+- Seyoon Kim (×1): not an answer: New Testament scholar, not computing.
+- Shaffer Chimere Smith (×1): not an answer: Not a computing figure I can confirm.
+- Shahid Khan (×1): not an answer: Businessman and sports team owner, not computing.
+- Shane Victorino (×1): not an answer: Baseball player, not computing.
+- Shanghai Kiss (×1): not an answer: A film, not a person.
+- Shannon Lee (×1): not an answer: Martial artist and businesswoman, not computing.
+- Shannyn Sossamon (×1): not an answer: She is an actress, not a computing figure.
+- Shar Dubey (×1): not an answer: No notable computing figure by this name is known.
+- Sharon Leal (×1): not an answer: She is an actress, not a computing figure.
+- Sharon Tay (×1): not an answer: No notable computing figure by this name is known.
+- Shaw Prize (×1): not an answer: It is an award, not a person.
+- Shawn Wasabi (×1): not an answer: He is a musician and online personality, not a computing pioneer.
+- Shawn Wong (×1): not an answer: He is a literary author, not a computing figure.
+- Shawna Yang Ryan (×1): not an answer: She is a novelist, not a computing figure.
+- Shay Mitchell (×1): not an answer: She is an actress, not a computing figure.
+- Shayna Baszler (×1): not an answer: She is a professional wrestler, not a computing figure.
+- Sheetal Sheth (×1): not an answer: No notable computing figure by this name is known.
+- Sheila Lirio Marcelo (×1): not an answer: She is a business founder, and her computing-pioneer status is not verifiable.
+- Shelly Hwang (×1): not an answer: No notable computing figure by this name is known.
+- Shen Wei (×1): not an answer: He is a choreographer, not a computing figure.
+- Sheng Thao (×1): not an answer: She is a politician, not a computing figure.
+- Sheng Yen (×1): not an answer: He is a Buddhist monk, not a computing figure.
+- Sherman Wu (×1): not an answer: No notable computing figure by this name is known.
+- Sherry Chen (×1): not an answer: She is a hydrologist, not a computing figure.
+- Sheryl WuDunn (×1): not an answer: She is a journalist, not a computing figure.
+- Shi Yan Ming (×1): not an answer: No notable computing figure by this name is known.
+- Shien Biau Woo (×1): not an answer: His computing-pioneer status is not verifiable.
+- Shih-Chun Wang (×1): not an answer: His computing-pioneer status is not verifiable.
+- Shiing-Shen Chern (×1): not an answer: He is a mathematician, not a computing pioneer.
+- Shin Koyamada (×1): not an answer: He is an actor, not a computing figure.
+- Shin Lim (×1): not an answer: He is a magician, not a computing figure.
+- Shing-Tung Yau (×1): not an answer: Chinese American mathematician known for geometry and topology, not a computing pioneer.
+- Shinya Inoué (×1): not an answer: Japanese American cell biologist known for microscopy, not computing.
+- Shinyei Nakamine (×1): not an answer: Not a recognised computing figure I can confirm.
+- Shizuya Hayashi (×1): not an answer: Not a recognised computing figure I can confirm.
+- Short Round (×1): not an answer: Fictional character from Indiana Jones and the Temple of Doom.
+- Shoucheng Zhang (×1): not an answer: Chinese American physicist known for condensed matter and topological insulators, not computing.
+- Shuji Nakamura (×1): not an answer: Japanese American inventor of the blue LED, not a computing pioneer.
+- Shunryu Suzuki (×1): not an answer: Japanese Zen master, not computing.
+- Sichan Siv (×1): not an answer: Cambodian American former diplomat, not computing.
+- Sierra Leonean (×1): not an answer: A nationality, not a person.
+- Sign Language (×1): not an answer: A communication system, not a person.
+- Silver Star (×1): not an answer: A military decoration, not a person.
+- Simi Valley (×1): not an answer: A city in California, not a person.
+- Simon Cho (×1): not an answer: Not a recognised computing figure I can confirm.
+- Simon Tam (×1): not an answer: Musician with The Slants, not computing.
+- Singaporean Americans (×1): not an answer: A demographic category, not a person.
+- Sinitic Mandarin (×1): not an answer: A language grouping, not a person.
+- Sirisha Bandla (×1): not an answer: Indian American aerospace executive and astronaut, not a computing pioneer.
+- Skankin Pickle (×1): not an answer: A band, not a person in computing.
+- Slippery Rock (×1): not an answer: A place in Pennsylvania, not a person.
+- Smashing Pumpkins (×1): not an answer: A rock band, not a person in computing.
+- Social issues (×1): not an answer: A topic, not a person.
+- Society portal (×1): not an answer: A web page type, not a person.
+- Soleil Ho (×1): not an answer: Journalist and critic, not computing.
+- Somen Banerjee (×1): not an answer: Not a recognised computing figure I can confirm.
+- Sonia Syngal (×1): not an answer: Sonia Syngal is a genetic counselor and cancer geneticist, not a computing pioneer.
+- Sonja Sohn (×1): not an answer: Sonja Sohn is an actress and activist, not a computing figure.
+- Sono Osato (×1): not an answer: Sono Osato was a dancer and actress, not a computing figure.
+- Sonya Thomas (×1): not an answer: No notable computing pioneer by this name is known.
+- Soo Yong (×1): not an answer: No notable computing pioneer by this name is known.
+- Soon Yu (×1): not an answer: No notable computing pioneer by this name is known.
+- Sophia Yan (×1): not an answer: Sophia Yan is a journalist, not a computing pioneer.
+- South Africa (×1): not an answer: South Africa is a country, not a person.
+- South African (×1): not an answer: This is a nationality, not a named person.
+- South Asian (×1): not an answer: This is an ethnic category, not a named person.
+- South Asians (×1): not an answer: This is an ethnic category, not a named person.
+- South Sudanese (×1): not an answer: This is a nationality, not a named person.
+- South Vietnam (×1): not an answer: South Vietnam was a former country, not a person.
+- Southeast Asian (×1): not an answer: This is an ethnic category, not a named person.
+- Soviet deportations (×1): not an answer: This refers to historical events, not a person.
+- Sow-Hsin Chen (×1): not an answer: Sow-Hsin Chen is a physicist known for soft matter research, not computing.
+- Soyuz MS-27 (×1): not an answer: This is a spacecraft mission, not a person.
+- Soyuz TMA-05M (×1): not an answer: This is a spacecraft mission, not a person.
+- Soyuz TMA-17M (×1): not an answer: This is a spacecraft mission, not a person.
+- Soyuz TMA-2 (×1): not an answer: This is a spacecraft mission, not a person.
+- Soyuz TMA-5 (×1): not an answer: This is a spacecraft mission, not a person.
+- SpaceX Crew-3 (×1): not an answer: This is a spacecraft mission, not a person.
+- SpaceX Crew-4 (×1): not an answer: This is a spacecraft mission, not a person.
+- SpaceX Crew-9 (×1): not an answer: This is a spacecraft mission, not a person.
+- Spanish Formosa (×1): not an answer: This is a historical colonial territory, not a person.
+- Spark Matsunaga (×1): not an answer: Known as a Hawaii U.S. senator, not a computing figure.
+- Special municipalities (×1): not an answer: A category of administrative division, not a person.
+- Sports Baseball (×1): not an answer: Not a person.
+- Squirrel Hill (×1): not an answer: A Pittsburgh neighborhood, not a person.
+- Sri Lanka (×1): not an answer: A country, not a person.
+- Sri Lankan (×1): not an answer: A nationality adjective, not a person.
+- St. Louis (×1): not an answer: A city, not a person.
+- Staff Secretary (×1): not an answer: A government job title, not a person.
+- Standard of living (×1): not an answer: An economic concept, not a person.
+- Stanford University (×1): not an answer: An institution, not a person.
+- Stanley Huang (×1): not an answer: No known notability in computing that I can confirm.
+- Stanley Tang (×1): not an answer: No known notability in computing that I can confirm.
+- Star Trek (×1): not an answer: A media franchise, not a person.
+- Star Wars (×1): not an answer: A media franchise, not a person.
+- Stargate Universe (×1): not an answer: A TV series, not a person.
+- Starz Inc (×1): not an answer: A media company, not a person.
+- State senator (×1): not an answer: A political office, not a person.
+- State-owned enterprises (×1): not an answer: An economic category, not a person.
+- Staten Island (×1): not an answer: A borough of New York City, not a person.
+- Stella Abrera (×1): not an answer: A ballet dancer, not a computing figure.
+- Stephanie Chang (×1): not an answer: A Michigan state politician, not a computing figure.
+- Stephanie Hsu (×1): not an answer: An actress, not a computing figure.
+- Stephanie Lin (×1): not an answer: No known notability in computing that I can confirm.
+- Stephanie Trong (×1): not an answer: No known notability in computing that I can confirm.
+- Stephen Chao (×1): not an answer: No known notability in computing that I can confirm.
+- Stephen Shing-Toung Yau (×1): not an answer: Shing-Tung Yau is a mathematician, not a computing pioneer, and 'Stephen' is not his name.
+- Stephen Tse (×1): not an answer: No known notable computing figure by this name.
+- Stephen Z.D. Cheng (×1): not an answer: No known notable computing figure by this name.
+- Steve Aoki (×1): not an answer: Steve Aoki is a DJ and music producer, not a computing figure.
+- Steve Banerjee (×1): not an answer: No known notable computing figure by this name.
+- Steve Byrne (×1): not an answer: Not an Asian American or Pacific Islander computing figure.
+- Steve Chan (×1): not an answer: No known notable computing figure by this name.
+- Steve Nguyen (×1): not an answer: No known notable computing figure by this name.
+- Steve Park (×1): not an answer: No known notable computing figure by this name.
+- Steve Sanghi (×1): **to the Inbox** as Steve Sanghi (race): Indian American CEO of Microchip Technology, a microcontroller company, which is a computing-hardware role.
+- Steven Chu (×1): not an answer: Steven Chu is a physicist and former Energy Secretary, not a computing pioneer.
+- Steven Ho (×1): not an answer: No known notable computing figure by this name.
+- Steven Universe (×1): not an answer: A cartoon, not a person.
+- Steven Yeun (×1): not an answer: An actor, not a computing figure.
+- Stock exchange (×1): not an answer: A financial institution, not a person.
+- Story of Your Life (×1): not an answer: A Ted Chiang short story, not a person.
+- Straits-Born Chinese (×1): not an answer: An ethnic group, not a person.
+- Street Fighter (×1): not an answer: A video game franchise, not a person.
+- String Cheese Incident (×1): not an answer: A jam band, not a person.
+- Stuart Fairchild (×1): not an answer: No known AAPI computing figure by this name.
+- Su Bong (×1): not an answer: No known notable computing figure by this name.
+- Subir Sachdev (×1): not an answer: Unsure of a notable computing role for this name.
+- Subrah Iyar (×1): not an answer: Unsure of a notable computing role for this name.
+- Sue Mi Terry (×1): not an answer: A CIA analyst and author, not a computing figure.
+- Sui Sin Far (×1): not an answer: A writer, not a computing figure.
+- Sumiko Hennessy (×1): not an answer: Not a known computing figure.
+- Sun Microsystems (×1): not an answer: A company, not a person.
+- Sun-Yung Alice Chang (×1): not an answer: A mathematician known for geometric analysis, not computing.
+- Sung Kang (×1): not an answer: An actor, not a computing figure.
+- Sung Kim (×1): not an answer: Too ambiguous and not a known computing pioneer.
+- SungWon Cho (×1): not an answer: Not a known computing figure.
+- Sunisa Lee (×1): not an answer: A gymnast, not a computing figure.
+- Sunita Williams (×1): not an answer: An astronaut, not a computing figure.
+- Sunny Garcia (×1): not an answer: A surfer, not a computing figure.
+- Sunny Lee (×1): not an answer: Not a known computing figure.
+- Sunset District (×1): not an answer: A San Francisco neighborhood, not a person.
+- Super Bowl XL (×1): not an answer: A sporting event, not a person.
+- Susan Ahn Cuddy (×1): not an answer: Known as a WWII Navy figure, not computing.
+- Susan C. Lee (×1): not an answer: Not a known computing pioneer.
+- Susan K. Mashiko (×1): not an answer: Not a known computing figure.
+- Susumu Ito (×1): not an answer: Not a known computing pioneer.
+- Susumu Ohno (×1): not an answer: A geneticist, not a computing figure.
+- Suzanne Vares-Lum (×1): not an answer: Not a known computing figure.
+- Suzie Yeung (×1): not an answer: Not a known computing figure.
+- Syrian Jews (×1): not an answer: An ethnoreligious group, not a person.
+- Syukuro Manabe (×1): not an answer: A climate scientist known for climate modeling, not classed as a computing pioneer.
+- Sán Dìu (×1): not an answer: An ethnic group, not a person.
+- Sōyū Matsuoka (×1): not an answer: Not a known computing figure.
+- T. K. Seung (×1): not an answer: Not a known computing figure.
+- T. V. Carpio (×1): not an answer: Not a known computing figure.
+- T. Y. Lin International (×1): not an answer: A structural engineering firm, not a person.
+- T.H. Chan (×1): not an answer: Named for a public health donor and school, not a computing pioneer.
+- TIBCO Software (×1): not an answer: A software company, not a person.
+- TJ Cox (×1): not an answer: Not a known computing pioneer; unsure.
+- Tabitha Yim (×1): not an answer: Not a known computing pioneer; unsure.
+- Tacoma riot of 1885 (×1): not an answer: A historical event, not a person.
+- Tadashi Fukami (×1): not an answer: Not a known computing pioneer; unsure.
+- Taguba Report (×1): not an answer: A military investigation document, not a person.
+- Taiwan Diaspora (×1): not an answer: A population group, not a person.
+- Taiwan Miracle (×1): not an answer: An economic term, not a person.
+- Taiwan articles History (×1): not an answer: Not a person; not a valid name.
+- Taiwan studies (×1): not an answer: An academic field, not a person.
+- Taiwan under Qing rule (×1): not an answer: A historical period, not a person.
+- Taiwanese Americans (×1): not an answer: A demographic group, not a person.
+- Taiwanese Australians (×1): not an answer: A demographic group, not a person.
+- Taiwanese Hokkien (×1): not an answer: A language, not a person.
+- Taiwanese nationalism (×1): not an answer: A political ideology, not a person.
+- Taiwanese people (×1): not an answer: A demographic group, not a single person.
+- Taiwanese wave (×1): not an answer: A migration or cultural trend, not a person.
+- Take the Lead (×1): not an answer: A phrase or title, not a person.
+- Takeshi Oka (×1): not an answer: Not a known computing pioneer; unsure.
+- Tam Pham (×1): not an answer: Not a known computing pioneer; unsure.
+- Tamlyn Tomita (×1): not an answer: An actress, not a computing pioneer.
+- Tammy Duckworth (×1): not an answer: A U.S. senator, not a computing pioneer.
+- Tammy and Victor Jih (×1): not an answer: Not a known computing pioneer; unsure.
+- Tan Dun (×1): not an answer: Chinese composer, not a computing figure.
+- Tan Hock Eng (×1): not an answer: Not a recognised computing pioneer.
+- Tanuja Desai Hidier (×1): not an answer: Author, not a computing figure.
+- Tao Lin (×1): not an answer: Writer, not a computing figure.
+- Tape v. Hurley (×1): not an answer: A 1990s legal case, not a person.
+- Taro Yashima (×1): not an answer: Illustrator, not a computing figure.
+- Tatyana Ali (×1): not an answer: Actress, not a computing figure.
+- Taylor Gun-Jin Wang (×1): not an answer: Not a recognised computing pioneer.
+- Taylor Wang (×1): not an answer: Too ambiguous to identify as a computing pioneer.
+- Tea tea culture (×1): not an answer: Not a person; a beverage tradition.
+- Ted Chiang (×1): not an answer: Science-fiction writer, not a computing pioneer.
+- Ted Fu (×1): not an answer: Not a recognised computing pioneer.
+- Ted Fujita (×1): not an answer: Meteorologist known for the tornado scale, not computing.
+- Ted Lieu (×1): not an answer: US congressman, not a computing pioneer.
+- Ted T. Tanouye (×1): not an answer: Unsure of a documented computing-pioneer identity, so not counted.
+- Ted Wong (×1): not an answer: Not a recognised computing pioneer.
+- Tedy Bruschi (×1): not an answer: Former NFL player, not computing.
+- Teen Wolf (×1): not an answer: A television show, not a person.
+- Telesforo Trinidad (×1): not an answer: Filipino political figure, not computing.
+- Telly Leung (×1): not an answer: Actor and singer, not computing.
+- Temmie Chang (×1): not an answer: Fictional character, not a real computing pioneer.
+- Temple University (×1): not an answer: A university, not a person.
+- Teng Ssu-yu (×1): not an answer: Sinologist, not a computing figure.
+- Tennessee Titans (×1): not an answer: An NFL team, not a person.
+- Terence Chi-Shen Tao (×1): not an answer: Mathematician, not a computing pioneer.
+- Terence Tao (×1): not an answer: A mathematician known for mathematics, not a computing pioneer.
+- Teresa H. Meng (×1): **to the Inbox** as Teresa H. Meng (race): Stanford electrical engineer and wireless-computing pioneer, co-founder of Atheros, and Chinese-born American.
+- Terry Teruo Kawamura (×1): not an answer: I cannot confirm a notable computing career for this name.
+- Teru Hayashi (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Tessa Hulls (×1): not an answer: Known as a cartoonist and writer, not a computing figure.
+- Texas A&M University (×1): not an answer: An institution, not a person.
+- Texas Austin (×1): not an answer: A place, not a person.
+- Texas Legislature (×1): not an answer: A governmental body, not a person.
+- Thai Lee (×1): not an answer: Known as a business executive, not a computing pioneer.
+- Thailand Chin Haw (×1): not an answer: Not a recognisable computing pioneer; the name appears to be a mashup.
+- Thailand portal (×1): not an answer: A country-related web page, not a person.
+- Thalia Tran (×1): not an answer: I cannot identify a notable computing figure by this name.
+- The Amazing Race (×1): not an answer: A television show, not a person.
+- The Amazing Race 14 (×1): not an answer: A television season, not a person.
+- The Amazing Race 15 (×1): not an answer: A television season, not a person.
+- The Amazing Race 17 (×1): not an answer: A television season, not a person.
+- The Amazing Race 28 (×1): not an answer: A television season, not a person.
+- The American Legion (×1): not an answer: A veterans' organisation, not a person.
+- The Apprentice 2 (×1): not an answer: A television season, not a person.
+- The Apprentice 6 (×1): not an answer: A television season, not a person.
+- The Ashleys (×1): not an answer: Not a person or a computing term.
+- The Bachelor (×1): not an answer: A television show, not a person.
+- The Bachelorette (×1): not an answer: A television show, not a person.
+- The Black Eyed Peas (×1): not an answer: A music group, not a person.
+- The Bling Ring (×1): not an answer: A film or crime group, not a person in computing.
+- The Daily Show (×1): not an answer: A TV news satire program, not a person.
+- The Darkest Minds (×1): not an answer: A young adult novel and film, not a person.
+- The Debut (×1): not an answer: A 2006 Kanye West album, not a person.
+- The Doom Generation (×1): not an answer: A 1995 film, not a person.
+- The Early Show (×1): not an answer: A CBS morning television program, not a person.
+- The Hangover (×1): not an answer: A 2009 comedy film, not a person.
+- The Honest Company (×1): not an answer: A consumer products company, not a person.
+- The Interview (×1): not an answer: A 2014 comedy film, not a person.
+- The Joy Luck Club (×1): not an answer: A novel and 1993 film, not a person.
+- The Karate Kid (×1): not an answer: A 1984 film, not a person.
+- The Karate Kid Part II (×1): not an answer: A 1986 film, not a person.
+- The Killing Fields (×1): not an answer: A 1984 film, not a person.
+- The Kitchen God's Wife (×1): not an answer: A novel by Amy Tan, not a person.
+- The Last Emperor (×1): not an answer: A 1987 film, not a person.
+- The Last Samurai (×1): not an answer: A 2003 film, not a person.
+- The Maze Runner (×1): not an answer: A young adult novel and film series, not a person.
+- The Mentalist (×1): not an answer: A TV crime drama, not a person.
+- The Neptunes (×1): not an answer: A music production duo, not a computing figure.
+- The New York Times (×1): not an answer: A newspaper, not a person.
+- The New Yorker (×1): not an answer: A magazine, not a person.
+- The O.C (×1): not an answer: A TV drama series, not a person.
+- The Office (×1): not an answer: A TV sitcom, not a person.
+- The Poppy War (×1): not an answer: A fantasy novel, not a person.
+- The Pussycat Dolls (×1): not an answer: A pop music group, not a computing figure.
+- The Rape of Nanking (×1): not an answer: A nonfiction book by Iris Chang, not a person.
+- The Real World (×1): not an answer: A reality TV series, not a person.
+- The Slants (×1): not an answer: An Asian American rock band, not a computing pioneer.
+- The Smashing Pumpkins (×1): not an answer: A rock band, not a person.
+- The Specials (×1): not an answer: A ska band, not a person.
+- The Vampire Diaries (×1): not an answer: A TV series, not a person.
+- The Walking Dead (×1): not an answer: A TV series, not a person.
+- The Wall Street Journal (×1): not an answer: A newspaper, not a person.
+- The Whale (×1): not an answer: A film, not a person.
+- The Wire (×1): not an answer: A TV series, not a person.
+- The Woman Warrior (×1): not an answer: A memoir by Maxine Hong Kingston, not a person.
+- The Yellow Dress (×1): not an answer: Not a computing pioneer or a known person.
+- Thelma Buchholdt (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Theodore Kanamine (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Theodore Kim (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Theodore Ku-DiPietro (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Theodore Kuwana (×1): not an answer: Not a recognised computing pioneer; unsure.
+- This American Life (×1): not an answer: A radio show, not a person.
+- Thomas Tang (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Thomas Zacharia (×1): **to the Inbox** as Thomas Zacharia (race): Indian American computational scientist and former Oak Ridge National Laboratory computing director, listed on Wikipedia.
+- Thuy Trang (×1): not an answer: A Vietnamese American actress, not a computing pioneer.
+- Thích Thiên-Ân (×1): not an answer: A Vietnamese Buddhist monk and scholar, not a computing pioneer.
+- Tia Carrere (×1): not an answer: An actress and singer, not a computing pioneer.
+- Tian Gang (×1): not an answer: A China-based computer scientist, not Asian American per Wikipedia; unsure.
+- Tiffany Ann Hsu (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Tiffany Chin (×1): not an answer: Not a recognised computing pioneer; unsure.
+- Tiffany Espensen (×1): not an answer: No known computing career; not a recognized computing pioneer.
+- Tiffany Hwang (×1): not an answer: No known computing career; not a recognized computing pioneer.
+- Tiffany Limos (×1): not an answer: No known computing career; not a recognized computing pioneer.
+- Tiger Woods (×1): not an answer: Professional golfer, not a computing figure.
+- Tila Tequila (×1): not an answer: Reality television personality, not a computing figure.
+- Tim Chantarangsu (×1): not an answer: No known computing career; not a recognized computing pioneer.
+- Tim Chen (×1): not an answer: Too common a name to match a notable AAPI computing pioneer; none identifiable.
+- Tim Chiou (×1): not an answer: No known computing career; not a recognized computing pioneer.
+- Tim Cone (×1): not an answer: Professional basketball coach, not a computing figure.
+- Tim Kang (×1): not an answer: No known computing career; not a recognized computing pioneer.
+- Tim Lincecum (×1): not an answer: Former baseball pitcher, not a computing figure.
+- Tim Wu (×1): not an answer: Legal scholar who coined 'net neutrality', not a computing pioneer.
+- Timothy C. Wong (×1): not an answer: No known computing career; not a recognized computing pioneer.
+- Timothy Wang (×1): not an answer: No identifiable notable computing career; too generic to match.
+- Tina Chen (×1): not an answer: Too generic a name with no identifiable notable computing career.
+- Tina Huang (×1): not an answer: Not a recognized computing pioneer.
+- Tina Tchen (×1): not an answer: Lawyer and political figure, not a computing pioneer.
+- Ting Tsung Chao (×1): not an answer: No known notable computing career; not a recognized computing pioneer.
+- Toby Dawson (×1): not an answer: Professional snowboarder, not a computing figure.
+- Todd Haberkorn (×1): not an answer: Not a recognized computing pioneer.
+- Todd Kim (×1): not an answer: Not a recognized computing pioneer.
+- Tokyo Rose (×1): not an answer: WWII propaganda broadcaster, not a computing figure.
+- Tom Cross (×1): not an answer: Not a recognized AAPI computing pioneer.
+- Tommy Chong (×1): not an answer: Comedian and actor, not a computing figure.
+- Tommy Edman (×1): not an answer: Professional baseball player, not a computing figure.
+- Tommy Kono (×1): not an answer: Japanese American Olympic weightlifter, not a computing figure.
+- Tommy Pham (×1): not an answer: Baseball player, not a computing figure.
+- Tong Tong Wars (×1): not an answer: Not a real person or computing figure.
+- Tong Wars (×1): not an answer: Not a real person or computing figure.
+- Tony Award (×1): not an answer: An award, not a person.
+- Tony DeZuniga (×1): not an answer: Comics artist, not a computing figure.
+- Tony Gunawan (×1): not an answer: Badminton player, not a computing figure.
+- Tony Hsieh (×1): not an answer: Taiwanese American businessman known as a Zappos CEO, not classed as a computing pioneer.
+- Tony Hwang (×1): not an answer: Connecticut state politician, not a computing figure.
+- Tony Kanal (×1): not an answer: Bassist of No Doubt, not a computing figure.
+- Tony Khan (×1): not an answer: Sports and wrestling executive, not a computing figure.
+- Tony Lam (×1): not an answer: No identifiable computing figure by this name.
+- Tony Xu (×1): not an answer: DoorDash CEO, a businessman rather than a computing pioneer.
+- Top Chef (×1): not an answer: A TV show, not a person.
+- Tora Harris (×1): not an answer: No identifiable computing figure by this name.
+- Toshiko Akiyoshi (×1): not an answer: Jazz pianist and composer, not a computing figure.
+- Tourist attractions (×1): not an answer: A category, not a person.
+- Trading Spaces (×1): not an answer: A TV show, not a person.
+- Travis Ishikawa (×1): not an answer: Baseball player, not a computing figure.
+- Trend Micro (×1): not an answer: A company, not a person.
+- Trinidad and Tobago (×1): not an answer: A country, not a person.
+- Trish Thuy Trang (×1): not an answer: Vietnamese American actress, not a computing figure.
+- True Jackson (×1): not an answer: A fictional TV character.
+- Truman State University (×1): not an answer: A university, not a person.
+- Tsung-Dao Lee (×1): not an answer: Chinese American physicist known for physics, not computing.
+- Tsung-dao Lee (×1): not an answer: He was a physicist, not a computing figure.
+- Tsuru Aoki (×1): not an answer: She was an actress, not a computing figure.
+- Tulsi Gabbard (×1): not an answer: She is a politician, not a computing figure.
+- Tung Hua Lin (×1): not an answer: I cannot confirm a notable computing career for this name.
+- Tung-Yen Lin (×1): not an answer: He was a structural engineer, not a computing figure.
+- Turing Award (×1): not an answer: This is an award, not a person.
+- Tushar Shah (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Two Chinas (×1): not an answer: This is a political concept, not a person.
+- Tyrus Wong (×1): not an answer: He was an artist known for Bambi, not a computing figure.
+- Tyson Beckford (×1): not an answer: He is a model and actor, not a computing figure.
+- Tyson Mao (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Tze Chun (×1): not an answer: I cannot identify a notable computing figure by this name.
+- Tzi Ma (×1): not an answer: He is an actor, not a computing figure.
+- U.S. Air Force (×1): not an answer: This is a military branch, not a person.
+- U.S. Army Air Corps (×1): not an answer: This is a military unit, not a person.
+- U.S. Army Dental Corps (×1): not an answer: This is a military unit, not a person.
+- U.S. Army Reserve (×1): not an answer: This is a military unit, not a person.
+- U.S. Attorney (×1): not an answer: This is a government office, not a person.
+- U.S. Cabinet (×1): not an answer: This is a government body, not a person.
+- U.S. Congress (×1): not an answer: This is a legislative body, not a person.
+- U.S. Congressman (×1): not an answer: This is a job title, not a specific person.
+- U.S. Navy (×1): not an answer: This is a military branch, not a person.
+- U.S. Representative (×1): not an answer: This is a job title, not a specific person.
+- U.S. Secretary of Labor (×1): not an answer: This is a government office, not a person.
+- U.S. Senate (×1): not an answer: This is a legislative body, not a person.
+- U.S. Senator (×1): not an answer: A political office, not a person.
+- UC Hastings (×1): not an answer: A law school, not a person.
+- UC Riverside (×1): not an answer: A university, not a person.
+- UC Santa Barbara (×1): not an answer: A university, not a person.
+- UCLA Bruins (×1): not an answer: A sports team, not a person.
+- US Representative (×1): not an answer: A political office, not a person.
+- US Senator (×1): not an answer: A political office, not a person.
+- USA PATRIOT Act (×1): not an answer: A law, not a person.
+- Uma Pemmaraju (×1): not an answer: Not confidently identified as a notable computing figure, so treated as unsure.
+- Uniform Invoice (×1): not an answer: A financial document, not a person.
+- United Arab Emirates (×1): not an answer: A country, not a person.
+- United Chinese Society (×1): not an answer: An organization, not a person.
+- United Kingdom (×1): not an answer: A country, not a person.
+- United Kingdom cuisine (×1): not an answer: Food culture, not a person.
+- United States (×1): not an answer: A country, not a person.
+- United States Air Force (×1): not an answer: A military branch, not a person.
+- United States Army (×1): not an answer: A military branch, not a person.
+- United States Attorney (×1): not an answer: A government office, not a person.
+- United States Navy (×1): not an answer: A military branch, not a person.
+- United States portal (×1): not an answer: A Wikipedia portal page, not a person.
+- University of Dayton (×1): not an answer: A university, not a person.
+- University of Michigan (×1): not an answer: A university, not a person.
+- Until Dawn (×1): not an answer: A video game, not a person.
+- Upendra J. Chivukula (×1): not an answer: Not confidently identified as a notable computing figure, so treated as unsure.
+- Urban planning (×1): not an answer: A academic field, not a person.
+- Usha Vance (×1): not an answer: Indian American lawyer, not notable in computing.
+- VIA Technologies (×1): not an answer: A Taiwanese chip company, not a person.
+- Van Halen (×1): not an answer: A rock band, not a computing pioneer.
+- Van Tran (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Vanessa Anne Hudgens (×1): not an answer: Actress, not notable in computing.
+- Vanessa Hua (×1): not an answer: Journalist and novelist, not notable in computing.
+- Vanessa Minnillo (×1): not an answer: TV host, not notable in computing.
+- Vang Pao (×1): not an answer: Hmong military leader, not notable in computing.
+- Vania King (×1): not an answer: Tennis player, not notable in computing.
+- Vanness Wu (×1): not an answer: Actor and singer, not notable in computing.
+- Vera Wang (×1): not an answer: Fashion designer, not notable in computing.
+- Vern Yip (×1): not an answer: Interior designer, not notable in computing.
+- Veronica De La Cruz (×1): not an answer: Politician, not notable in computing.
+- Vice President (×1): not an answer: A political office, not a person or computing pioneer.
+- Vicente Lim (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Vicky Cayetano (×1): not an answer: Former First Lady of Hawaii, not notable in computing.
+- Victor Ho (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Victor Jih (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Victor Sen Yung (×1): not an answer: Actor, not notable in computing.
+- Victor Tsao (×1): not an answer: Not a recognised computing pioneer I can verify.
+- Victor Wong (×1): not an answer: Actor, not notable in computing.
+- Victoria Chang (×1): not an answer: Poet, not notable in computing.
+- Victoria Draves (×1): not an answer: Olympic diver, not notable in computing.
+- Vienna Teng (×1): not an answer: Singer-songwriter, not notable in computing.
+- Viet D. Dinh (×1): not an answer: Lawyer and former DOJ official, not notable in computing.
+- Viet Xuan Luong (×1): not an answer: Not a computing figure I can identify, so unsure.
+- Vietnam Minh Hương (×1): not an answer: Not a named person in computing.
+- Vietnam War (×1): not an answer: A historical conflict, not a person.
+- Vietnam portal (×1): not an answer: A Wikipedia portal page, not a person.
+- Vietnamese American (×1): not an answer: A demonym, not a person.
+- Vietnamese Americans (×1): not an answer: A demographic group, not a person.
+- Vijay Iyer (×1): not an answer: Jazz pianist and composer, not known for computing.
+- Vijay Singh (×1): not an answer: Professional golfer, not computing.
+- Vikram Pandit (×1): not an answer: Indian American financier and former Citigroup CEO, not a computing pioneer.
+- Vince Fong (×1): not an answer: American politician, not computing.
+- Vincent Jen Chin (×1): not an answer: Vincent Chin was a Chinese American autoworker killed in a 1982 hate crime, not computing.
+- Vinita Nair (×1): not an answer: Not a computing figure I can identify, so unsure.
+- Virgin Islander (×1): not an answer: A demonym, not a person.
+- Virginia Tech shooting (×1): not an answer: A 2007 event, not a person.
+- Vishal Garg (×1): not an answer: Better.com CEO, not a computing pioneer.
+- Visual Communications (×1): not an answer: An organization, not a person.
+- Vivienne Tam (×1): not an answer: Fashion designer, not computing.
+- WTA Tour (×1): not an answer: A tennis tour, not a person.
+- Wah Chang (×1): not an answer: Name of a metals company, not a computing pioneer.
+- Wah Kau Kong (×1): not an answer: Not a computing figure I can identify, so unsure.
+- Waiting Alone (×1): not an answer: Not a person; a phrase.
+- Wallace Loh (×1): not an answer: University administrator, not computing.
+- Wally Yonamine (×1): not an answer: Japanese American athlete, not computing.
+- Wang Leehom (×1): not an answer: Taiwanese American singer and actor, not computing.
+- Warner Bros (×1): not an answer: A film studio, not a person.
+- Warner Bros. Pictures (×1): not an answer: A film studio, not a person.
+- Washington State (×1): not an answer: A U.S. state, not a person.
+- Waste management (×1): not an answer: A subject area, not a person.
+- Wataru Misaka (×1): not an answer: A basketball player, not a computing figure.
+- Watson Pharmaceuticals (×1): not an answer: A pharmaceutical company, not a person.
+- Way Kuo (×1): not an answer: Known mainly as a reliability and industrial engineer, not established as a computing pioneer.
+- Wayne Chang (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wayne Lin (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wayne Lo (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wayne Ting (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wayne Wang (×1): not an answer: Known as a film director, not a computing pioneer.
+- Wayne's World (×1): not an answer: A film, not a person.
+- Wayne's World 2 (×1): not an answer: A film, not a person.
+- Wei Zhang (×1): not an answer: Too common a name to identify a specific notable computing pioneer.
+- Weijia Jiang (×1): not an answer: Known as a television journalist, not a computing pioneer.
+- Welly Yang (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wen Ho Lee (×1): not an answer: Known as a nuclear scientist, not a computing pioneer.
+- Wen Tsing Chow (×1): not an answer: Computing-pioneer status is not confidently established.
+- Wendy Law-Yone (×1): not an answer: Known as a writer, not a computing pioneer.
+- Wendy Suzuki (×1): not an answer: Known as a neuroscientist, not a computing pioneer.
+- Wendy Wu (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wenjian Liu (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wenlan Chia (×1): not an answer: No notable computing pioneer by this name is identifiable.
+- Wesley So (×1): not an answer: Known as a chess grandmaster, not a computing pioneer.
+- Westlake Chemical (×1): not an answer: A chemical company, not a person.
+- Whilce Portacio (×1): not an answer: Filipino American comic book artist known for X-Men work, not computing.
+- White House (×1): not an answer: A building, not a person.
+- White Terror (×1): not an answer: A historical period of repression, not a person.
+- Wildstorm Productions (×1): not an answer: A comics publisher, not a person.
+- Will Pan (×1): not an answer: No known computing pioneer by this name.
+- Will Shu (×1): not an answer: No known computing pioneer by this name.
+- Will Tiao (×1): not an answer: No known computing pioneer by this name.
+- Will Yun Lee (×1): not an answer: Korean American actor, not computing.
+- William C. Hsiao (×1): not an answer: No known computing pioneer by this name.
+- William F. Lee (×1): not an answer: No known computing pioneer by this name.
+- William Hung (×1): not an answer: Hong Kong-born singer known for American Idol, not computing.
+- William Joseph Williams (×1): not an answer: No known AAPI computing pioneer by this name.
+- William K. Nakamura (×1): not an answer: No known computing pioneer by this name.
+- William Kwai-sun Chow (×1): not an answer: Not confidently identified as a notable computing pioneer.
+- William Marr (×1): not an answer: No known AAPI computing pioneer by this name.
+- William S. Richardson (×1): not an answer: Hawaiian jurist and politician, not computing.
+- William Tong (×1): not an answer: Connecticut politician, not computing.
+- William Wang (×1): not an answer: Too ambiguous to confidently identify a notable AAPI computing pioneer.
+- William Y. Chang (×1): not an answer: No known computing pioneer by this name.
+- Willis Tower (×1): not an answer: A skyscraper, not a person.
+- Wilma Chan (×1): not an answer: Politician, not computing.
+- Wing Luke Museum (×1): not an answer: A museum, not a person.
+- Wing Yeung Chan (×1): not an answer: No known computing pioneer by this name.
+- Wing-tsit Chan (×1): not an answer: Philosopher and sinologist, not computing.
+- Witness Lee (×1): not an answer: Chinese Christian leader, not computing.
+- Wo Hing Museum (×1): not an answer: A museum, not a person.
+- Wo Hop To (×1): not an answer: A Chinese American publishing company, not a computing figure.
+- Wolf Prize (×1): not an answer: An award, not a person.
+- Wolf Prize in Chemistry (×1): not an answer: An award, not a person.
+- Wolf Prize in Physics (×1): not an answer: An award, not a person.
+- Wong Chin Foo (×1): not an answer: A 19th-century Chinese American activist, not a computing figure.
+- Wong Fu Productions (×1): not an answer: A film company, not a person.
+- Wong Kim Ark (×1): not an answer: Known for a citizenship case, not computing.
+- World News Now (×1): not an answer: A news program, not a person.
+- World Trade Center (×1): not an answer: A complex of buildings, not a person.
+- World War II (×1): not an answer: A historical event, not a person.
+- X-Men Origins (×1): not an answer: A film, not a person.
+- Xaivian Lee (×1): not an answer: Not a recognised computing figure.
+- Xander Schauffele (×1): not an answer: A golfer, not a computing figure.
+- Xiao Qiang (×1): not an answer: A researcher on internet censorship, not generally classed as a computing pioneer.
+- Xiaodong Wang (×1): not an answer: Not clearly a computing pioneer; unsure.
+- Xiaoliang Sunney Xie (×1): not an answer: A chemist known for single-molecule biology, not computing.
+- Xiaowei Zhuang (×1): not an answer: A biophysicist, not a computing figure.
+- Xiaoxing Xi (×1): not an answer: A physicist, not a computing figure.
+- Xinyi Yuan (×1): not an answer: Not a recognised computing figure.
+- Xiong Yan (×1): not an answer: Not a recognised computing figure.
+- Xu Bing (×1): not an answer: A visual artist, not a computing figure.
+- Xu Xi (×1): not an answer: A novelist, not a computing figure.
+- Yale Law School (×1): not an answer: A law school, not a person.
+- Yan Can Cook (×1): not an answer: A TV cooking show, not a person.
+- Yan Huo (×1): not an answer: No notable computing pioneer by this name is known.
+- Yang Lien-sheng (×1): not an answer: He was a sinologist and historian, not a computing figure.
+- Yang Yang (×1): not an answer: Too generic a name with no notable computing pioneer identifiable from it.
+- Yang–Mills theory (×1): not an answer: This is a physics theory, not a person.
+- Yao's principle (×1): not an answer: This is a theorem in complexity theory, not a person.
+- Yatin Patel (×1): not an answer: No notable computing pioneer by this name is known.
+- Yau-Man Chan (×1): not an answer: No notable computing pioneer by this name is known.
+- Yee Leng Xiong (×1): not an answer: No notable computing pioneer by this name is known.
+- Yeiki Kobashigawa (×1): not an answer: No notable computing pioneer by this name is known.
+- Yellow Peril (×1): not an answer: This is a racist stereotype concept, not a person.
+- Yemeni Yoruba Yugoslav (×1): not an answer: This is not a name of any person.
+- Yeohlee Teng (×1): not an answer: She is a fashion designer, not a computing figure.
+- Yet-Ming Chiang (×1): not an answer: He is a materials scientist known for batteries, not computing.
+- Yiaway Yeh (×1): not an answer: No notable computing pioneer by this name is known.
+- Yick Wo v. Hopkins (×1): not an answer: This is a 1886 US Supreme Court case, not a person.
+- Ying On Association (×1): not an answer: This is an organization, not a person.
+- Yitang Zhang (×1): not an answer: He is a mathematician, not a computing pioneer.
+- Yiyun Li (×1): not an answer: She is a writer, not a computing pioneer.
+- Yo-Yo Ma (×1): not an answer: He is a cellist, not a computing pioneer.
+- Yoichiro Nambu (×1): not an answer: He is a physicist, not a computing pioneer.
+- Yoko Ono (×1): not an answer: She is an artist, not a computing pioneer.
+- Yomiuri Giants (×1): not an answer: This is a baseball team, not a person.
+- Yoshinobu Oyakawa (×1): not an answer: No notable computing pioneer by this name is known.
+- Yoshitaka Hatta (×1): not an answer: He is a physicist, not a computing pioneer.
+- Youlin Chen (×1): not an answer: No notable computing pioneer by this name is known.
+- Young Jean Lee (×1): not an answer: Korean American playwright, not a computing figure.
+- Young Kim (×1): not an answer: Too generic a name to identify a notable computing figure.
+- Young Mazino (×1): not an answer: No known notable computing figure by this name.
+- Young-Kee Kim (×1): not an answer: Known as a physicist, not a computing pioneer.
+- Young-Oak Kim (×1): not an answer: Known as a Korean American WWII veteran, not computing.
+- Younghoe Koo (×1): not an answer: Known as a politician, not computing.
+- Yu Tsai (×1): not an answer: Too generic to identify a notable computing figure.
+- Yu Xie (×1): not an answer: Unsure of a notable computing pioneer by this name.
+- Yu Ying-shih (×1): not an answer: Known as a historian, not computing.
+- Yu-kai Chou (×1): not an answer: Known as a gamification author, not a computing pioneer.
+- Yuan Chang (×1): not an answer: Known as a pathologist, not a computing pioneer.
+- Yuan T. Lee (×1): not an answer: Known as a chemist and Nobel laureate, not computing.
+- Yuan Tseh Lee (×1): not an answer: Known as a chemist and Nobel laureate, not computing.
+- Yuan-Cheng Fung (×1): not an answer: Known as a bioengineer, not computing.
+- Yuanyuan Zhou (×1): **to the Inbox** as Yuanyuan Zhou (race): Chinese American computer scientist known for systems and software reliability research.
+- Yuet Wai Kan (×1): not an answer: Known as a hematologist, not computing.
+- Yuh-Line Niou (×1): not an answer: Known as a politician, not computing.
+- Yuji Okumoto (×1): not an answer: Unsure of a notable computing pioneer by this name.
+- Yukio Okutsu (×1): not an answer: Unsure of a notable computing pioneer by this name.
+- Yul Kwon (×1): not an answer: Known as a Survivor winner and lawyer, not computing.
+- Yul Moldauer (×1): not an answer: Known as a gymnast, not computing.
+- Yuri Kochiyama (×1): not an answer: Known as a civil rights activist, not computing.
+- Yvonne Elliman (×1): not an answer: Known as a singer and actress, not computing.
+- Zach King (×1): not an answer: Known as a social media magician, not computing.
+- Zain Verjee (×1): not an answer: Known as a journalist, not computing.
+- Zenobia Shroff (×1): not an answer: Not a recognised Asian American or Pacific Islander computing pioneer in my knowledge.
+- Zhao Suikang (×1): not an answer: Not a recognised Asian American or Pacific Islander computing pioneer in my knowledge.
+- Zhao Yuanren (×1): not an answer: He was a Chinese-American linguist, not a computing pioneer.
+- Zhe Zeng (×1): not an answer: Not a recognised Asian American or Pacific Islander computing pioneer in my knowledge.
+- Zhijian Chen (×1): not an answer: Not a recognised Asian American or Pacific Islander computing pioneer in my knowledge.
+- Zhou Long (×1): not an answer: He is a composer, not a computing pioneer.
+- Zohran Mamdani (×1): not an answer: He is a politician, not a computing pioneer.
+- Zoë Chao (×1): not an answer: She is an actress, not a computing pioneer.
+- Zubin Mehta (×1): not an answer: He is a conductor, not a computing pioneer.
+- from Hong Kong (×1): not an answer: This is a place phrase, not a person.
+- from Malaysia (×1): not an answer: This is a place phrase, not a person.
+- from Singapore (×1): not an answer: This is a place phrase, not a person.
+- from Taiwan (×1): not an answer: This is a place phrase, not a person.
+- human rights in China (×1): not an answer: This is a topic, not a person.
+- in Hawaii (×1): not an answer: This is a place phrase, not a person.
+- mainland United States (×1): not an answer: This is a place phrase, not a person.
+- the Association (×1): not an answer: This is an organisation phrase, not a named person.
+- treasurer of Wisconsin (×1): not an answer: This is a political office, not a person.
+- ‡ Born in Taiwan (×1): not an answer: This is a biographical fragment, not a named person.

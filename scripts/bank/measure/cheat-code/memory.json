@@ -6,7 +6,15 @@
     {
      "name": "IDDQD",
      "aliases": [
-      "iddqd god mode"
+      "iddqd god mode",
+      "id d q d"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "rosebud",
+     "aliases": [
+      "rose bud"
      ],
      "depth": "off-by-one"
     },
@@ -15,7 +23,7 @@
      "aliases": [
       "hesoyam gta"
      ],
-     "depth": "npe"
+     "depth": "off-by-one"
     },
     {
      "name": "IDKFA",
@@ -25,32 +33,25 @@
      "depth": "npe"
     },
     {
-     "name": "rosebud",
-     "aliases": [
-      "rosebud sims"
-     ],
-     "depth": "mid"
-    },
-    {
      "name": "motherlode",
      "aliases": [
       "mother lode"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "power overwhelming",
      "aliases": [
       "poweroverwhelming"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "show me the money",
      "aliases": [
       "showmethemoney"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "whosyourdaddy",
@@ -58,33 +59,76 @@
       "who's your daddy",
       "whos your daddy"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "black sheep wall",
      "aliases": [
       "blacksheepwall"
      ],
+     "depth": "npe"
+    },
+    {
+     "name": "aspirine",
+     "aliases": [
+      "aspirin"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "iddt",
+     "aliases": [
+      "doom automap cheat"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "idclip",
+     "aliases": [
+      "id clip"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "idspispopd",
+     "aliases": [
+      "idspispopd doom"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "idbehold",
+     "aliases": [
+      "id behold"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "idclev",
+     "aliases": [
+      "id clev"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "idchoppers",
+     "aliases": [
+      "id choppers"
+     ],
      "depth": "mid"
     },
     {
      "name": "operation CWAL",
      "aliases": [
-      "operationcwal"
+      "operationcwal",
+      "operation cwal"
      ],
      "depth": "mid"
     },
     {
-     "name": "thereisnospoon",
+     "name": "there is no cow level",
      "aliases": [
-      "there is no spoon"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "iseedeadpeople",
-     "aliases": [
-      "i see dead people"
+      "thereisnocowlevel"
      ],
      "depth": "mid"
     },
@@ -96,9 +140,30 @@
      "depth": "mid"
     },
     {
-     "name": "ASPIRINE",
+     "name": "iseedeadpeople",
      "aliases": [
-      "aspirine gta"
+      "i see dead people"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "medieval man",
+     "aliases": [
+      "medievalman"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "something for nothing",
+     "aliases": [
+      "somethingfornothing"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "thereisnospoon",
+     "aliases": [
+      "there is no spoon"
      ],
      "depth": "mid"
     },
@@ -110,31 +175,51 @@
      "depth": "mid"
     },
     {
-     "name": "LEAVEMEALONE",
+     "name": "idmypos",
      "aliases": [
-      "leave me alone"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "ROCKETMAN",
-     "aliases": [
-      "rocket man",
-      "rocketman gta"
+      "id mypos"
      ],
      "depth": "deep"
     },
     {
-     "name": "AIWPRTON",
+     "name": "idmus",
      "aliases": [
-      "aiwprton rhino"
+      "id mus"
      ],
      "depth": "deep"
     },
     {
-     "name": "UZUMYMW",
+     "name": "idfa",
      "aliases": [
-      "uzumymw weapons"
+      "id fa"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "AEZAKMI",
+     "aliases": [
+      "aezakmi gta"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "LXGIWYL",
+     "aliases": [
+      "lxgiwyl gta"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "FULLCLIP",
+     "aliases": [
+      "full clip"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "PANZER",
+     "aliases": [
+      "panzer gta"
      ],
      "depth": "deep"
     },
@@ -146,9 +231,9 @@
      "depth": "deep"
     },
     {
-     "name": "PANZER",
+     "name": "IFIWEREARICHMAN",
      "aliases": [
-      "panzer cheat"
+      "if i were a rich man"
      ],
      "depth": "deep"
     },
@@ -160,9 +245,94 @@
      "depth": "deep"
     },
     {
-     "name": "PRECIOUSPROTECTION",
+     "name": "war aint what it used to be",
      "aliases": [
-      "precious protection"
+      "war ain't what it used to be",
+      "warwasntwhatitusedtobe"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "food for thought",
+     "aliases": [
+      "foodforthought"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "radio free zerg",
+     "aliases": [
+      "radiofreezerg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "noglues",
+     "aliases": [
+      "no glues"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "ophelia",
+     "aliases": [
+      "ophelia starcraft"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "the gathering",
+     "aliases": [
+      "thegathering"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "game over man",
+     "aliases": [
+      "gameoverman"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "pointbreak",
+     "aliases": [
+      "point break"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "keysersoze",
+     "aliases": [
+      "keyser soze"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "how do you turn this on",
+     "aliases": [
+      "howdoyouturnthison"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "robin hood",
+     "aliases": [
+      "robinhood"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dnstuff",
+     "aliases": [
+      "dn stuff"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "dnkroz",
+     "aliases": [
+      "dn kroz"
      ],
      "depth": "deep"
     },
@@ -180,73 +350,26 @@
       "klapaucius sims"
      ],
      "depth": "deep"
-    },
-    {
-     "name": "glittering prizes",
-     "aliases": [
-      "glitteringprizes"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "how do you turn this on",
-     "aliases": [
-      "howdoyouturnthison"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "idspispopd",
-     "aliases": [
-      "idspispopd noclip"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "idclev",
-     "aliases": [
-      "idclev level warp"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "idbehold",
-     "aliases": [
-      "idbehold powerups"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "idchoppers",
-     "aliases": [
-      "idchoppers chainsaw"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "xyzzy",
-     "aliases": [
-      "xyzzy cheat"
-     ],
-     "depth": "deep"
     }
    ],
    "sources": [
     {
      "kind": "local",
-     "ref": "src/chocolate-doom",
-     "path": "src/doom",
-     "why": "st_stuff.c CHEAT() lines define Doom typed codes"
-    },
-    {
-     "kind": "url",
-     "ref": "https://doomwiki.org/wiki/Cheat_code",
-     "why": "lists Doom cheat codes"
+     "ref": "src/chocolate-doom/src/doom",
+     "path": "st_stuff.c",
+     "why": "Doom CHEAT() typed cheat definitions"
     },
     {
      "kind": "wiki",
      "ref": "Category:Cheating in video games",
-     "why": "Wikipedia cheat articles"
+     "path": "",
+     "why": "cheat-related articles"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cheating_in_video_games",
+     "path": "",
+     "why": "overview with named cheat codes"
     }
    ]
   },
@@ -259,29 +382,29 @@
       "justinbailey",
       "justin bailey metroid"
      ],
+     "depth": "npe"
+    },
+    {
+     "name": "NARPAS SWORD",
+     "aliases": [
+      "narpassword",
+      "narpas sword metroid"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "ENGAGE RIDLEY MOTHER FUCKER",
+     "aliases": [
+      "engage ridley",
+      "engage ridley mother"
+     ],
      "depth": "mid"
     },
     {
      "name": "007 373 5963",
      "aliases": [
       "0073735963",
-      "mike tyson password"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "NARPAS SWORD",
-     "aliases": [
-      "narpassword",
-      "narpas sword 000000 000000"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "ENGAGE RIDLEY MOTHER FUCKER",
-     "aliases": [
-      "engage ridley",
-      "engageridleymotherfucker"
+      "tyson password"
      ],
      "depth": "deep"
     }
@@ -290,7 +413,14 @@
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/Password_(video_games)",
-     "why": "overview of game passwords with examples"
+     "path": "",
+     "why": "article on game passwords with named examples"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Cheating_in_video_games",
+     "path": "",
+     "why": "mentions notable passwords"
     }
    ]
   },
@@ -302,7 +432,8 @@
      "aliases": [
       "up up down down left right left right B A",
       "konami",
-      "contra code"
+      "contra code",
+      "uuddlrlrba"
      ],
      "depth": "off-by-one"
     },
@@ -310,15 +441,15 @@
      "name": "ABACABB",
      "aliases": [
       "mortal kombat blood code",
-      "abacabb genesis"
+      "abacab"
      ],
      "depth": "mid"
     },
     {
-     "name": "Sonic 1 level select code",
+     "name": "Sonic level select",
      "aliases": [
-      "sonic level select",
-      "sonic the hedgehog level select"
+      "sonic 1 level select",
+      "sonic level select code"
      ],
      "depth": "deep"
     }
@@ -327,7 +458,14 @@
     {
      "kind": "url",
      "ref": "https://en.wikipedia.org/wiki/Konami_Code",
+     "path": "",
      "why": "Konami Code article and related codes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Cheating in video games",
+     "path": "",
+     "why": "cheat-related articles"
     }
    ]
   },
@@ -338,9 +476,9 @@
      "name": "noclip",
      "aliases": [
       "no clip",
-      "noclip command"
+      "noclip mode"
      ],
-     "depth": "npe"
+     "depth": "off-by-one"
     },
     {
      "name": "god",
@@ -348,26 +486,26 @@
       "god command",
       "god console"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "notarget",
-     "aliases": [
-      "no target"
-     ],
-     "depth": "mid"
+     "depth": "off-by-one"
     },
     {
      "name": "impulse 101",
      "aliases": [
       "impulse101"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
-     "name": "iddt",
+     "name": "notarget",
      "aliases": [
-      "iddt automap"
+      "no target"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "give all",
+     "aliases": [
+      "giveall"
      ],
      "depth": "mid"
     },
@@ -375,7 +513,49 @@
      "name": "fly",
      "aliases": [
       "fly command",
-      "fly cheat"
+      "fly console"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "buddha",
+     "aliases": [
+      "buddha mode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tgm",
+     "aliases": [
+      "toggle god mode"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tcl",
+     "aliases": [
+      "toggle collision"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "tfc",
+     "aliases": [
+      "toggle free camera"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "allammo",
+     "aliases": [
+      "all ammo"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "behindview",
+     "aliases": [
+      "behind view"
      ],
      "depth": "deep"
     },
@@ -383,55 +563,7 @@
      "name": "ghost",
      "aliases": [
       "ghost command",
-      "ghost cheat"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "give all",
-     "aliases": [
-      "giveall",
-      "give command"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "tgm",
-     "aliases": [
-      "toggle god mode",
-      "tgm skyrim"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "tcl",
-     "aliases": [
-      "toggle collision",
-      "tcl skyrim"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "behindview",
-     "aliases": [
-      "behind view",
-      "behindview 1"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "buddha",
-     "aliases": [
-      "buddha mode",
-      "buddha command"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "allammo",
-     "aliases": [
-      "all ammo",
-      "allammo unreal"
+      "ghost console"
      ],
      "depth": "deep"
     }
@@ -439,15 +571,21 @@
    "sources": [
     {
      "kind": "local",
-     "ref": "src/quake",
-     "path": "WinQuake/host_cmd.c",
-     "why": "registers god, notarget, noclip, fly, give"
+     "ref": "src/quake/WinQuake",
+     "path": "host_cmd.c",
+     "why": "Quake god, notarget, noclip, fly, give registrations"
     },
     {
      "kind": "local",
-     "ref": "src/quake2",
-     "path": "game/g_cmds.c",
-     "why": "handles god, notarget, noclip, give"
+     "ref": "src/quake2/game",
+     "path": "g_cmds.c",
+     "why": "Quake II cheat client commands"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.uesp.net/wiki/Skyrim:Console",
+     "path": "",
+     "why": "Skyrim console commands including tgm and tcl"
     }
    ]
   }

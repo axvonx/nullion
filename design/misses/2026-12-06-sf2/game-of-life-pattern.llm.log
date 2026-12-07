@@ -1,0 +1,30 @@
+--- haiku call, 20s, exit 0, prompt 1608 chars, stdout 3851 chars
+a recognised LifeWiki pattern name."},
+{"guess": "48P9 on 30P25", "member": false, "name": "48P9 on 30P25", "tier": "heisenbug", "why": "Invented combination, not a named pattern."},
+{"guess": "5-engine Cordership", "member": true, "name": "5-engine Cordership", "tier": "heisenbug", "why": "LifeWiki names this specific Cordership spaceship."},
+{"guess": "6-engine Cordership", "member": true, "name": "6-engine Cordership", "tier": "heisenbug", "why": "LifeWiki names this specific Cordership spaceship."},
+{"guess": "6-engine Cordership gun", "member": true, "name": "6-engine Cordership gun", "tier": "heisenbug", "why": "LifeWiki names this specific Cordership gun."},
+{"guess": "6-in-a-row Cordership", "member": false, "name": "6-in-a-row Cordership", "tier": "heisenbug", "why": "Not a LifeWiki name."},
+{"guess": "Agars", "member": false, "name": "Agars", "tier": "heisenbug", "why": "Agar is a pattern class/type term, not a named pattern."},
+{"guess": "Caber tossers", "member": true, "name": "Caber tosser", "tier": "heisenbug", "why": "LifeWiki names the caber tosser pattern."},
+{"guess": "Category tools", "member": false, "name": "Category tools", "tier": "heisenbug", "why": "Not a Game of Life pattern."},
+{"guess": "Eaters", "member": true, "name": "Eater", "tier": "npe", "why": "Eater is a LifeWiki named stabilising object; plural refers to that family."},
+{"guess": "Fuses", "member": false, "name": "Fuses", "tier": "heisenbug", "why": "Not a recognised named Life pattern."}]
+stderr: usage: 2468 in, 4815 out
+--- haiku call, 13s, exit 0, prompt 1534 chars, stdout 3505 chars
+ncomplete phrase, not a pattern."},
+{"guess": "Pseudo still lifes", "member": false, "name": "Pseudo still lifes", "tier": "", "why": "A pattern class, not a named pattern."},
+{"guess": "Puffer engines", "member": false, "name": "Puffer engines", "tier": "", "why": "A pattern class, not a named pattern."},
+{"guess": "Puffers", "member": false, "name": "Puffers", "tier": "", "why": "A pattern class; individual puffers are named but this word alone is not."},
+{"guess": "Pure glider generators", "member": false, "name": "Pure glider generators", "tier": "", "why": "A pattern class, not a named pattern."},
+{"guess": "Quadratic growth", "member": false, "name": "Quadratic growth", "tier": "", "why": "A growth-rate description, not a named pattern."},
+{"guess": "Rakes", "member": false, "name": "Rakes", "tier": "", "why": "A pattern class, not a named pattern."},
+{"guess": "Sparks", "member": false, "name": "Sparks", "tier": "", "why": "Not confidently a named LifeWiki pattern."},
+{"guess": "Still lifes", "member": false, "name": "Still lifes", "tier": "", "why": "A pattern class, not a named pattern."},
+{"guess": "Switch engine", "member": false, "name": "Switch engine", "tier": "", "why": "A pattern class, not a named pattern."},
+{"guess": "Unit cells", "member": false, "name": "Unit cells", "tier": "", "why": "A concept about cell structure, not a named pattern."},
+{"guess": "Waves", "member": false, "name": "Waves", "tier": "", "why": "A general concept, not a named pattern."}]
+stderr: usage: 2374 in, 2687 out
+--- haiku call, 2s, exit 0, prompt 1127 chars, stdout 174 chars
+[{"guess": "Wicks", "member": false, "name": "Wicks", "tier": "", "why": "I can't identify a Game of Life pattern named Wicks in LifeWiki, so I'm unsure and mark it false."}]
+stderr: usage: 2191 in, 169 out

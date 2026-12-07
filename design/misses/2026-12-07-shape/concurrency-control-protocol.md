@@ -1,0 +1,49 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## concurrency-control-protocol · Name a concurrency control protocol
+- ACID · ×1
+- Banker's algorithm · ×1
+- Barrier · ×1
+- Busy waiting · ×1
+- Compare-and-swap · ×1
+- Date · ×1
+- Dekker's algorithm · ×1
+- E-LOTOS · ×1
+- Ease · ×1
+- Event · ×1
+- Fetch-and-add · ×1
+- Funnel · ×1
+- Futex · ×1
+- Giant lock · ×1
+- Index locking · ×1
+- Lease · ×1
+- Linearizability · ×1
+- Load-link/store-conditional · ×1
+- Lock · ×1
+- Lock convoy · ×1
+- Maekawa's algorithm · ×1
+- Monitor · ×1
+- Mutex · ×1
+- Naimi–Trehel algorithm · ×1
+- Non-blocking algorithm · ×1
+- Overlapped I/O · ×1
+- Path expression · ×1
+- Peterson's algorithm · ×1
+- Raymond's algorithm · ×1
+- Read-copy-update · ×1
+- Read–modify–write · ×1
+- Record locking · ×1
+- Reentrant mutex · ×1
+- Safe semantics · ×1
+- Semaphore · ×1
+- Seqlock · ×1
+- Spinlock · ×1
+- Stride scheduling · ×1
+- Szymański's algorithm · ×1
+- Test-and-set · ×1
+- Ticket lock · ×1
+- Timestamping · ×1
+- Volatile · ×1
+- Wait-for graph · ×1
+- category · ×1
+

@@ -1,0 +1,828 @@
+# Missed-guess triage: penetration-testing-tool.md (2026-12-07)
+
+## penetration-testing-tool · Name a penetration testing tool
+
+- $ CAT (×1): not an answer: A shell prompt plus the cat command, not a penetration testing tool.
+- $ Crack (×1): **to the Inbox** as Crack (leak): Crack, by Alec Muffett, is a long-standing Unix password cracker used in security auditing.
+- $ Crack-Reporter (×1): **to the Inbox** (judge unsure) as $ Crack-Reporter (heisenbug): I do not recognise this as a named security tool.
+- $ UnicodeNameMappingGenerator (×1): **to the Inbox** (judge unsure) as $ UnicodeNameMappingGenerator (heisenbug): I do not recognise this as a named security tool.
+- $ airodump-ng-oui-update (×1): **to the Inbox** as airodump-ng-oui-update (heisenbug): A helper script shipped with the aircrack-ng wireless security suite.
+- $ appid_detector_builder.sh (×1): **to the Inbox** (judge unsure) as $ appid_detector_builder.sh (heisenbug): I cannot tell whether this is a named security tool or an internal build script.
+- $ atk6-extract_networks6 (×1): **to the Inbox** as atk6-extract_networks6 (heisenbug): A utility in the THC IPv6 attack toolkit used for network security testing.
+- $ atk6-flood_solicitate6 (×1): **to the Inbox** as atk6-flood_solicitate6 (heisenbug): A flooding attack utility in the THC IPv6 attack toolkit.
+- $ atk6-passive_discovery6 (×1): **to the Inbox** as atk6-passive_discovery6 (heisenbug): A passive discovery utility in the THC IPv6 attack toolkit.
+- $ chromium-headless-shell (×1): not an answer: A headless browser binary, not a penetration testing tool.
+- $ clang-apply-replacements (×1): not an answer: A Clang refactoring utility, not a security testing tool.
+- $ clang-change-namespace (×1): not an answer: A Clang refactoring utility, not a security testing tool.
+- $ clang-offload-packager (×1): not an answer: A Clang build utility, not a security testing tool.
+- $ closed_source_web_server_fuzz (×1): not an answer: A generic placeholder-style name, not a named tool.
+- $ d2j-class-version-switch (×1): **to the Inbox** (judge unsure) as $ d2j-class-version-switch (heisenbug): Likely a dex2jar helper, but I cannot confirm it or its security-testing use.
+- $ d2j-dex-recompute-checksum (×1): **to the Inbox** (judge unsure) as $ d2j-dex-recompute-checksum (heisenbug): Likely a dex2jar helper, but I cannot confirm it or its security-testing use.
+- $ dumpRSAPublicKey (×1): not an answer: Reads like a function or method name, not a named tool.
+- $ firefox-developer-edition-en-us-kbx (×1): not an answer: A browser build, not a penetration testing tool.
+- $ generic_web_server_fuzz (×1): not an answer: A generic placeholder-style name, not a named tool.
+- $ generic_web_server_fuzz2 (×1): not an answer: A generic placeholder-style name, not a named tool.
+- $ hURL (×1): **to the Inbox** (judge unsure) as $ hURL (heisenbug): I do not recognise this as a named security tool.
+- $ impacket-DumpNTLMInfo (×1): **to the Inbox** as Impacket DumpNTLMInfo (heisenbug): An example script in the Impacket Python network protocol toolkit, used for NTLM credential extraction in red teaming.
+- $ impacket-Get-GPPPassword (×1): **to the Inbox** as Impacket Get-GPPPassword (race): An Impacket example script that recovers Group Policy Preferences passwords, used in red teaming.
+- $ impacket-GetADComputers (×1): **to the Inbox** as Impacket GetADComputers (race): An Impacket example script that enumerates Active Directory computer accounts, used in red teaming.
+- $ impacket-GetADUsers (×1): **to the Inbox** as Impacket GetADUsers (leak): An Impacket example script that enumerates Active Directory user accounts, used in red teaming.
+- $ impacket-GetLAPSPassword (×1): **to the Inbox** as Impacket GetLAPSPassword (heisenbug): Impacket example script that reads LAPS-managed passwords from Active Directory.
+- $ impacket-GetNPUsers (×1): **to the Inbox** as Impacket GetNPUsers (race): Impacket example script for AS-REP roasting.
+- $ impacket-GetUserSPNs (×1): **to the Inbox** as Impacket GetUserSPNs (race): Impacket example script for Kerberoasting.
+- $ impacket-describeTicket (×1): **to the Inbox** as Impacket describeTicket (heisenbug): Impacket example script that decodes Kerberos ticket files.
+- $ impacket-findDelegation (×1): **to the Inbox** as Impacket findDelegation (heisenbug): Impacket example script that enumerates Active Directory delegation settings.
+- $ impacket-getArch (×1): **to the Inbox** as Impacket getArch (heisenbug): Impacket example script that detects the architecture of a remote Windows host.
+- $ impacket-getPac (×1): **to the Inbox** as Impacket getPac (heisenbug): Impacket example script that retrieves a user's Kerberos PAC.
+- $ impacket-getST (×1): **to the Inbox** as Impacket getST (heisenbug): Impacket example script that requests Kerberos service tickets.
+- $ impacket-getTGT (×1): **to the Inbox** as Impacket getTGT (race): Impacket example script that requests Kerberos TGTs.
+- $ impacket-goldenPac (×1): **to the Inbox** as Impacket goldenPac (heisenbug): Impacket example script for MS14-068 Kerberos privilege escalation.
+- $ impacket-karmaSMB (×1): **to the Inbox** as Impacket karmaSMB (heisenbug): Impacket example script running a rogue SMB server to capture credentials.
+- $ impacket-keylistattack (×1): **to the Inbox** as Impacket keylistattack (heisenbug): Impacket example script for a keylist attack against an RODC.
+- $ impacket-mssqlinstance (×1): **to the Inbox** as Impacket mssqlinstance (heisenbug): Impacket example script that queries MSSQL instances on a host.
+- $ impacket-raiseChild (×1): **to the Inbox** as Impacket raiseChild (heisenbug): Impacket example script that escalates from a child domain to its parent.
+- $ impacket-registry-read (×1): **to the Inbox** as Impacket registry-read (heisenbug): Impacket example script that reads remote Windows registry values.
+- $ impacket-sambaPipe (×1): **to the Inbox** as Impacket sambaPipe (heisenbug): Impacket example script exploiting the Samba named pipe vulnerability (CVE-2017-7494).
+- $ impacket-ticketConverter (×1): **to the Inbox** as Impacket ticketConverter (heisenbug): Impacket example script converting Kerberos ticket formats such as ccache and kirbi.
+- $ kali-check-apt-sources (×1): **to the Inbox** (judge unsure) as kali-check-apt-sources (heisenbug): Not sure this Kali Linux utility exists.
+- $ kismet_cap_antsdr_droneid (×1): **to the Inbox** (judge unsure) as kismet_cap_antsdr_droneid (heisenbug): Not sure this Kismet capture driver exists.
+- $ kismet_cap_bladerf_wiphy (×1): **to the Inbox** (judge unsure) as kismet_cap_bladerf_wiphy (heisenbug): Not sure this Kismet capture driver exists.
+- $ kismet_cap_catsniffer_zigbee (×1): **to the Inbox** as Kismet catsniffer_zigbee capture (heisenbug): Kismet capture helper for CatSniffer ZigBee sniffing, a wireless security testing tool.
+- $ kismet_cap_freaklabs_zigbee (×1): **to the Inbox** as Kismet freaklabs_zigbee capture (heisenbug): Kismet capture helper for FreakLabs ZigBee sniffing, a wireless security testing tool.
+- $ kismet_cap_hak5_wifi_coconut (×1): **to the Inbox** as Kismet hak5_wifi_coconut capture (heisenbug): Kismet capture helper for the Hak5 WiFi Coconut, a wireless security testing platform.
+- $ kismet_cap_linux_bluetooth (×1): **to the Inbox** as Kismet linux_bluetooth capture (heisenbug): Kismet capture helper for Linux Bluetooth sniffing, a wireless security testing tool.
+- $ kismet_cap_mm8108_halow (×1): **to the Inbox** (judge unsure) as kismet_cap_mm8108_halow (heisenbug): Not sure this Kismet capture driver exists.
+- $ kismet_cap_nrf_mousejack (×1): **to the Inbox** as kismet_cap_nrf_mousejack (race): Capture helper in the Kismet wireless security suite for nRF MouseJack attacks.
+- $ kismet_cap_radiacode_usb (×1): **to the Inbox** (judge unsure) as kismet_cap_radiacode_usb (heisenbug): Appears to be a Kismet capture helper for a radiation detector, which is not clearly a security tool, and I can't confirm it exists.
+- $ kismet_cap_rz_killerbee (×1): **to the Inbox** as kismet_cap_rz_killerbee (race): Kismet capture helper that uses KillerBee hardware for ZigBee security testing.
+- $ kismet_cap_sdr_rtladsb (×1): **to the Inbox** as kismet_cap_sdr_rtladsb (heisenbug): Kismet capture helper for RTL-SDR ADS-B reception, part of the Kismet suite.
+- $ kismet_cap_sdr_rtlaisadsb (×1): **to the Inbox** as kismet_cap_sdr_rtlaisadsb (heisenbug): Kismet capture helper for RTL-SDR AIS/ADS-B reception, part of the Kismet suite.
+- $ kismet_cap_serial_radview (×1): **to the Inbox** (judge unsure) as kismet_cap_serial_radview (heisenbug): Unfamiliar Kismet-style capture helper name; I cannot tell whether it exists or is a security tool.
+- $ kismet_cap_sniffle_ble (×1): **to the Inbox** as kismet_cap_sniffle_ble (race): Kismet capture helper for the Sniffle BLE sniffer, used in Bluetooth security research.
+- $ kismet_cap_ubertooth_one (×1): **to the Inbox** as kismet_cap_ubertooth_one (race): Kismet capture helper for the Ubertooth One Bluetooth sniffer, used in wireless security testing.
+- $ kismet_cap_wch_ble_analyzer_pro (×1): **to the Inbox** (judge unsure) as kismet_cap_wch_ble_analyzer_pro (heisenbug): Unfamiliar capture helper for a WCH BLE analyzer; I cannot confirm it exists as a security tool.
+- $ kismetdb_strip_packets (×1): **to the Inbox** as kismetdb_strip_packets (heisenbug): Utility in the Kismet suite for processing Kismet capture databases in wireless audits.
+- $ kismetdb_to_cellndjson (×1): **to the Inbox** (judge unsure) as kismetdb_to_cellndjson (heisenbug): Converter name in the Kismet family that I cannot confirm exists or is a security tool.
+- $ llvm-PerfectShuffle (×1): not an answer: A real LLVM build utility for generating shuffle tables, not a security tool.
+- $ llvm-bolt-binary-analysis (×1): not an answer: A binary analysis tool from LLVM BOLT, a compiler optimizer, not used for penetration testing.
+- $ llvm-debuginfo-analyzer (×1): not an answer: A real LLVM tool for inspecting debug information, not a security tool.
+- $ llvm-install-name-tool (×1): not an answer: A real LLVM tool for editing library install names, not a security tool.
+- $ llvm-test-mustache-spec (×1): not an answer: An LLVM internal test runner for the Mustache spec, not a security tool.
+- $ merge-router-config.pl (×1): **to the Inbox** (judge unsure) as merge-router-config.pl (heisenbug): Generic script name I don't recognise as a named security tool, so it may be a local or custom script.
+- $ net-snmp-create-v3-user (×1): not an answer: A Net-SNMP administration utility for creating SNMPv3 users, not a penetration testing tool.
+- $ opentaxii-add-api-root (×1): not an answer: An OpenTAXII threat-intelligence server admin command, not a security testing tool.
+- $ opentaxii-add-collection (×1): not an answer: An OpenTAXII threat-intelligence server admin command, not a security testing tool.
+- $ opentaxii-create-account (×1): not an answer: An OpenTAXII threat-intelligence server admin command, not a security testing tool.
+- $ opentaxii-delete-blocks (×1): not an answer: An OpenTAXII threat-intelligence server admin command, not a security testing tool.
+- $ opentaxii-update-account (×1): not an answer: An OpenTAXII threat-intelligence server admin command, not a security testing tool.
+- $ qemu-system-loongarch64 (×1): not an answer: A QEMU machine emulator binary for LoongArch, not a penetration testing tool.
+- $ qemu-system-microblaze (×1): not an answer: A QEMU machine emulator binary for MicroBlaze, not a penetration testing tool.
+- $ qemu-system-x86_64-microvm (×1): not an answer: A QEMU emulator binary for microVM machine types, not a security testing tool.
+- $ rdesktop-rdpear-helper (×1): **to the Inbox** (judge unsure) as $ rdesktop-rdpear-helper (heisenbug): I don't recognise this helper; rdesktop is an RDP client sometimes used in pentests, but I can't place this name.
+- $ responder-BrowserListener (×1): **to the Inbox** as Responder BrowserListener (heisenbug): A browser-listener script in the Responder suite, used for LLMNR/NBT-NS poisoning in pentests.
+- $ responder-DHCP_Auto (×1): **to the Inbox** (judge unsure) as $ responder-DHCP_Auto (heisenbug): I believe this is a Responder helper script but can't confirm it exists.
+- $ responder-FindSQLSrv (×1): **to the Inbox** as Responder FindSQLSrv (heisenbug): A Responder tools script that locates SQL servers on a network, used in pentests.
+- $ responder-Icmp-Redirect (×1): **to the Inbox** as Responder Icmp-Redirect (heisenbug): A Responder tools script for ICMP redirect attacks, used in network pentests.
+- $ responder-MultiRelay (×1): **to the Inbox** as Responder MultiRelay (race): MultiRelay is a well-known Responder component that relays captured NTLM authentication.
+- $ responder-RunFinger (×1): **to the Inbox** as Responder RunFinger (heisenbug): A Responder tools script for fingerprinting hosts, used in pentests.
+- $ restfulHarvest (×1): **to the Inbox** (judge unsure) as $ restfulHarvest (heisenbug): I don't recognise this name and can't place it as a security tool.
+- $ svn-mergeinfo-normalizer (×1): not an answer: A Subversion repository maintenance script, not a security tool.
+- $ svn-populate-node-origins-index (×1): not an answer: A Subversion maintenance utility, not a security tool.
+- $ update-command-not-found (×1): not an answer: A Debian/Ubuntu helper for the command-not-found database, not a security tool.
+- $ web-cache-vulnerability-scanner (×1): **to the Inbox** as Web Cache Vulnerability Scanner (race): Hackmanit's open-source WCVS scanner for web cache poisoning and deception testing.
+- $ x86_64-linux-gnu-python2-config (×1): not an answer: A system build-config binary name, not a security testing tool.
+- $ x86_64-linux-gnu-python2-dbg-config (×1): not an answer: A system build-config binary name, not a security testing tool.
+- ${e.type||""} ${e.value}${e.icon||""} (×1): not an answer: A code template fragment, not a tool name.
+- ACSTIS (×1): **to the Inbox** (judge unsure) as ACSTIS (heisenbug): Not recognised as a named security testing tool; needs review.
+- AQUATONE (×1): **to the Inbox** as AQUATONE (race): michenriksen's open-source tool for subdomain enumeration and visual reconnaissance in penetration tests.
+- ARIZONA CYBER WARFARE RANGE (×1): not an answer: A cyber training range facility, not a software tool.
+- ARM (×1): not an answer: A processor architecture, not a security testing tool.
+- Actions CI/CD and automation (×1): not an answer: A topic phrase, not a named tool.
+- Active Directory and Privilege Escalation (×1): not an answer: A topic phrase, not a named tool.
+- Advanced Penetration Testing by Wil Allsopp (×1): not an answer: A book, not a tool.
+- Amazon AWS (×1): not an answer: A cloud platform, not a penetration testing tool.
+- Android Hacker's Handbook by Joshua J. Drake et al (×1): not an answer: A book, not a tool.
+- Android Hackers Handbook by Joshua J. Drake et al (×1): not an answer: A book, not a software tool.
+- Anonymity Tools Tor Tools (×1): not an answer: Page or category text, not a named tool.
+- Anti-virus Evasion Tools (×1): not an answer: A category label, not a named tool.
+- Arch Linux Penetration Tester (×1): not an answer: Not a recognised named tool; it is a distribution name plus a role.
+- Archived Releases (×1): not an answer: Page text, not a tool.
+- Auto Package Test (×1): not an answer: Not a penetration testing tool; autopkgtest is a Debian package-testing tool.
+- Basic Penetration Testing Tools (×1): not an answer: A generic category, not a named tool.
+- Blog (×1): not an answer: Generic word, not a tool.
+- Bluesky (×1): not an answer: A social network, not a security tool.
+- Books Malware Analysis Books (×1): not an answer: Page text about books, not a tool.
+- Books Penetration Testing Books (×1): not an answer: Page text about books, not a tool.
+- Browser Exploitation Framework (×1): **to the Inbox** as BeEF (leak): BeEF (Browser Exploitation Framework) is a real penetration testing tool for browser-based attacks.
+- Bug Hunter's Diary by Tobias Klein (×1): not an answer: A book, not a software tool.
+- Bug Tracker (×1): not an answer: A generic type of software, not a named tool.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page text from a CI/CD product, not a pentest tool.
+- Build Build with Copilot (×1): not an answer: Page text, not a tool.
+- Businesses By Stage Enterprises (×1): not an answer: Page text, not a tool.
+- CCC (×1): not an answer: The Chaos Computer Club is an organisation, not a tool.
+- CERT (×1): not an answer: An organisation name, not a tool.
+- CIA Lock Picking Field Operative Training Manual (×1): not an answer: A training document, not a software tool.
+- CISA Known Vulnerabilities Database (×1): not an answer: A vulnerability catalogue, not a penetration testing tool.
+- Car Hacker's Handbook by Craig Smith (×1): not an answer: A book, not a software tool.
+- Categories (×1): not an answer: Page text, not a tool.
+- Check requested tools (×1): not an answer: Page text or a UI label, not a named tool.
+- Checker (×1): not an answer: A generic word, not a named tool.
+- China National Vulnerability Database (×1): not an answer: A vulnerability database, not a software tool.
+- Cloud Container Attack Tool (×1): **to the Inbox** (judge unsure) as Cloud Container Attack Tool (heisenbug): Could be a named tool, but I cannot confirm it.
+- Cloud Platform Attack Tools (×1): not an answer: A generic category phrase, not a named tool.
+- Code Quality Quality analysis (×1): not an answer: Page text, not a named tool.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text, not a named tool.
+- Codespaces Cloud development environments (×1): not an answer: Page text describing a development product, not a security tool.
+- Common Vulnerabilities and Exposures (×1): not an answer: A vulnerability identifier system, not a tool.
+- Community (×1): not an answer: A generic word, not a named tool.
+- Community Support (×1): not an answer: Page text, not a named tool.
+- Conferences and Events Asia (×1): not an answer: Page text, not a named tool.
+- Continuous Integration (×1): not an answer: A development practice, not a security tool.
+- Cookie Policy (×1): not an answer: Website text, not a tool.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Page text for a product feature, not a penetration testing tool.
+- Courses (×1): not an answer: Website navigation text, not a tool.
+- Creative Commons Attribution 4.0 International License (×1): not an answer: A licence, not a tool.
+- D (×1): not an answer: A single letter, not a tool name.
+- DEF CON (×1): not an answer: A security conference, not a software tool.
+- DEF CON Suggested Reading (×1): not an answer: A reading list, not a tool.
+- DET (×1): **to the Inbox** as DET (Data Exfiltration Toolkit) (race): PwC's Data Exfiltration Toolkit, used for red team and penetration test exfiltration checks.
+- Damn Vulnerable Web Application (×1): **to the Inbox** as DVWA (Damn Vulnerable Web Application) (leak): A deliberately vulnerable web app widely used to practise penetration testing.
+- Data broker and search engine services (×1): not an answer: Privacy page text, not a tool.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a tool.
+- Discord (×1): not an answer: A chat platform, not a penetration testing tool.
+- DistroWatch.com's Security Category (×1): not an answer: A website category listing, not a tool.
+- Do not share my personal information (×1): not an answer: Page text, not a tool.
+- Docker (×1): not an answer: Docker is a container platform, not a security testing tool.
+- Docker Bench for Security (×1): **to the Inbox** as Docker Bench for Security (race): A script that audits Docker deployments against CIS benchmarks, used in security assessments.
+- Docker for Penetration Testing (×1): not an answer: A descriptive phrase, not a named tool.
+- Documentation Pages (×1): not an answer: Website navigation text, not a tool.
+- DomainPasswordSpray (×1): **to the Inbox** as DomainPasswordSpray (race): A PowerShell tool for password spraying against Active Directory domains, used in penetration tests.
+- Download / Get Kali (×1): not an answer: Website navigation text, not a tool.
+- Downloads (×1): not an answer: Website navigation text, not a tool.
+- Edit this page (×1): not an answer: Website UI text, not a tool.
+- Email search and analysis tools (×1): not an answer: A generic category, not a named tool.
+- European Union Agency for Network and Information Security (×1): not an answer: This is an organisation (ENISA), not a tool.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website marketing text, not a tool.
+- Exploit Development Tools (×1): not an answer: A generic category, not a named tool.
+- Exploit Writing Tutorials (×1): not an answer: A generic category of learning material, not a tool.
+- FOCA (×1): **to the Inbox** as FOCA (leak): Fingerprinting Organizations with Collected Archives, a metadata-analysis tool used in security assessments.
+- Facebook (×1): not an answer: A social network, not a security testing tool.
+- Facebook Friend List Scraper (×1): **to the Inbox** (judge unsure) as Facebook Friend List Scraper (race): A descriptive name I cannot match to a specific known tool, so a reviewer should check.
+- File Format Analysis Tools (×1): not an answer: A generic category, not a named tool.
+- Fork 44 (×1): not an answer: GitHub page text, not a tool.
+- Fork 98 (×1): not an answer: GitHub page text, not a tool.
+- Forums (×1): not an answer: Website navigation text, not a tool.
+- Frequently Asked Questions (×1): not an answer: Website page heading, not a tool.
+- Get Involved (×1): not an answer: Website navigation text, not a tool.
+- Get Kali (×1): not an answer: Website navigation text; Kali Linux itself is an OS, not a single tool.
+- Git Repositories (×1): not an answer: A generic category, not a named tool.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Marketing text for a code-scanning product, not a penetration testing tool.
+- GitHub Repository hosting (×1): not an answer: A hosting service category, not a security testing tool.
+- GitLab (×1): not an answer: A source code hosting and DevOps platform, not a penetration testing tool.
+- Guide (×1): not an answer: Generic word, not a named tool.
+- HITB (×1): not an answer: A security conference (Hack In The Box), not a tool.
+- HITCON (×1): not an answer: A security conference, not a tool.
+- HOIC (×1): not an answer: A DoS attack tool used in hacktivism, not for security testing or red teaming.
+- HOPE (×1): not an answer: Hackers on Planet Earth, a conference, not a tool.
+- HPI-VDB (×1): not an answer: A vulnerability database, not a testing tool.
+- Hackers to Hackers Conference (×1): not an answer: A conference, not a tool.
+- Hacking the Xbox by Andrew Huang (×1): not an answer: A book, not a tool.
+- HackingThe.cloud (×1): not an answer: A website and reference resource, not a tool.
+- Home (×1): not an answer: Generic word, not a named tool.
+- I2P (×1): not an answer: An anonymity network, not a testing tool.
+- IDA Pro (×1): **to the Inbox** as IDA Pro (leak): A disassembler and reverse engineering tool widely used in security testing and vulnerability research.
+- Industrial Control and SCADA Systems (×1): not an answer: A subject area, not a tool.
+- Industrial Exploitation Framework (×1): **to the Inbox** as Industrial Exploitation Framework (race): An ICS security testing framework, also known as ICSSploit.
+- InfoSec § Hacking challenges (×1): not an answer: A section of page text, not a tool.
+- Information Security Conferences (×1): not an answer: A category of events, not a tool.
+- Information Security Magazines (×1): not an answer: A category of publications, not a tool.
+- Infosec/hacking videos recorded by cooper (×1): not an answer: A collection of videos, not a tool.
+- Instagram (×1): not an answer: A social media app, not a testing tool.
+- Installing Flatpak on Kali Linux (×1): not an answer: An installation how-to, not a tool.
+- Installing Tor Browser on Kali Linux (×1): not an answer: An installation how-to, not a tool.
+- Installing snapd on Kali Linux (×1): not an answer: An installation how-to, not a tool.
+- Intentionally Vulnerable Systems (×1): not an answer: A general concept or category, not a named tool.
+- Intentionally Vulnerable Systems as Docker Containers (×1): not an answer: A descriptive phrase for a category of resources, not a named tool.
+- Interactive Disassembler (×1): the model's name 'IDA Pro' is **in the Inbox only: still rejected in play**: The expansion of IDA, a named reverse-engineering tool widely used in security testing and red teaming.
+- Intercepting Web proxies (×1): not an answer: A generic category description, not a named tool.
+- JCS (×1): **to the Inbox** (judge unsure) as JCS (heisenbug): Cannot identify a security tool by this name.
+- JS LOIC (×1): **to the Inbox** as JS LOIC (heisenbug): A JavaScript port of the LOIC network stress tool, used in security testing.
+- Join Newsletter (×1): not an answer: Website page text, not a tool.
+- Kali Linux Overview (×1): **to the Inbox** as Kali Linux (off-by-one): Kali Linux is a named penetration testing distribution.
+- Kali NetHunter Stats (×1): not an answer: Page text about statistics, not a tool.
+- Kali Swag Store (×1): not an answer: A merchandise store, not a tool.
+- Kali Tools (×1): not an answer: A web listing of tools, not a single named tool.
+- Kali Tools TOP-100 (×1): not an answer: Page text for a ranking list, not a tool.
+- Keys to the Kingdom by Deviant Ollam (×1): not an answer: A book or talk title, not a tool.
+- Known Issues (×1): not an answer: Generic page text, not a tool.
+- LOIC (×1): **to the Inbox** as LOIC (npe): Low Orbit Ion Cannon, a named network stress-testing and attack tool used in security testing.
+- LOLBAS (×1): not an answer: A community catalogue of living-off-the-land binaries, a reference resource rather than a tool.
+- Linode (×1): not an answer: A cloud hosting provider, not a security tool.
+- Mastodon (×1): not an answer: A social network platform, not a security tool.
+- Meet The Kali Team (×1): not an answer: Page text about people, not a tool.
+- Metadata Anonymization Toolkit (×1): not an answer: A privacy tool for stripping metadata, not used for security testing.
+- Metadata harvesting and analysis (×1): not an answer: A generic description of a technique, not a named tool.
+- Microsoft Azure (×1): not an answer: A cloud platform, not a security testing tool.
+- Microsoft Security Advisories and Bulletins (×1): not an answer: Vendor advisory page text, not a tool.
+- Microsoft Store (×1): not an answer: An app storefront, not a security tool.
+- Mirror Location (×1): not an answer: Page text, not a tool.
+- Mozilla Foundation Security Advisories (×1): not an answer: Vendor advisory page text, not a tool.
+- Multi-paradigm Frameworks (×1): not an answer: A generic programming concept, not a named security tool.
+- NST (×1): **to the Inbox** as Network Security Toolkit (NST) (race): NST is the abbreviation of Network Security Toolkit, a Fedora-based live distribution for network security testing.
+- NVD (×1): not an answer: The National Vulnerability Database is a reference database, not a testing tool.
+- Name (×1): not an answer: Not a tool name.
+- National Vulnerability Database (×1): not an answer: A vulnerability database maintained by NIST, not a penetration testing tool.
+- NetHunter (×1): **to the Inbox** as Kali NetHunter (leak): Kali NetHunter is a mobile penetration testing platform from Offensive Security.
+- Netsparker Application Security Scanner (×1): the model's name 'Netsparker' is already in the bank: Netsparker (now Invicti) is a commercial web application security scanner.
+- Network Mirror (×1): not an answer: A generic description, not a recognised named security tool.
+- Network Reconnaissance Tools (×1): not an answer: A category of tools, not a named tool.
+- Network Security Toolkit (×1): the model's name 'Network Security Toolkit (NST)' is **in the Inbox only: still rejected in play**: Network Security Toolkit is a named live distribution used for network security testing.
+- Network Tools DDoS Tools (×1): not an answer: A category description, not a named tool.
+- Network Traffic Replay and Editing Tools (×1): not an answer: A category description, not a named tool.
+- Network Vulnerability Scanners (×1): not an answer: A category of tools, not a named tool.
+- Network Vulnerability Scanners Web Vulnerability Scanners (×1): not an answer: A category description, not a named tool.
+- Network device discovery tools (×1): not an answer: A category description, not a named tool.
+- Network-Tools.com (×1): not an answer: A general network utility website, not a security testing tool.
+- News (×1): not an answer: Not a tool name.
+- Newsletter (×1): not an answer: Not a tool name.
+- Nmap Network Scanning by Gordon Fyodor Lyon (×1): the model's name 'Nmap' is already in the bank: The core answer is Nmap, a network scanner; the book title is extra text.
+- No Tech Hacking by Johnny Long & Jack Wiles (×1): not an answer: A book title, not a tool.
+- Node.js Programming by @sindresorhus (×1): not an answer: A book or author reference, not a tool.
+- Node.js Programming by @vndmtrx (×1): not an answer: A book or author reference, not a tool.
+- OS Documentation (×1): not an answer: Documentation, not a tool.
+- OSVDB (×1): not an answer: The Open Source Vulnerability Database was a reference database, not a testing tool.
+- OWASP (×1): not an answer: OWASP is an organisation; its tools such as ZAP are separate named tools.
+- OWASP Mutillidae II Web Pen-Test Practice Application (×1): not an answer: Mutillidae II is a deliberately vulnerable practice target application, not a tool used to perform testing.
+- OWASP WebGoat Project 7.1 docker image (×1): not an answer: WebGoat is a deliberately insecure training target rather than a testing tool, and this is a docker image label.
+- OWASP WebGoat Project 8.0 docker image (×1): not an answer: WebGoat is a deliberately insecure training target rather than a testing tool, and this is a docker image label.
+- OWASP WebGoat Project docker image (×1): not an answer: WebGoat is a deliberately insecure training target rather than a testing tool, and this is a docker image label.
+- Offensive Security Training (×1): not an answer: This is a generic reference to a company's training courses, not a named software tool.
+- Offensive Web Testing Framework (×1): **to the Inbox** as OWASP Offensive Web Testing Framework (race): OWTF is a real OWASP penetration testing framework that automates web security assessments.
+- Online Code Samples and Examples (×1): not an answer: This is a generic description of resources, not a named tool.
+- Online Exploit Development Resources (×1): not an answer: This is a generic description of resources, not a named tool.
+- Online Lock Picking Resources (×1): not an answer: This is a generic description of resources and is unrelated to software testing.
+- Online Operating Systems Resources (×1): not an answer: This is a generic description of resources, not a named tool.
+- Online Penetration Testing Resources (×1): not an answer: This is a generic description of resources, not a named tool.
+- Online Resources Online Code Samples and Examples (×1): not an answer: This is a generic phrase repeating page text, not a named tool.
+- Online Resources Penetration Testing Resources (×1): not an answer: A generic phrase for a collection of resources, not a named software tool.
+- Open Source Vulnerabilities (×1): not an answer: A generic phrase about a category of security issues, not a named tool.
+- Open Sources Intelligence (×1): not an answer: This is OSINT, a reconnaissance discipline rather than a named software tool.
+- Open Web Application Security Project (×1): not an answer: OWASP is a nonprofit organisation, not a tool, though it publishes tools such as ZAP.
+- Operating System Distributions (×1): not an answer: A generic category of operating systems, not a named tool.
+- PENTEST-WIKI (×1): not an answer: A knowledge-base wiki of pentest resources, not a software tool.
+- PETEP (×1): **to the Inbox** (judge unsure) as PETEP (heisenbug): I do not recognise this as a penetration testing tool, so it goes to review.
+- PTES (×1): not an answer: The Penetration Testing Execution Standard is a methodology, not a software tool.
+- Package (×1): not an answer: A generic term for software bundles, not a named security tool.
+- Package Tracker (×1): not an answer: A generic description, not a named penetration testing tool.
+- Packages (×1): not an answer: A generic plural term, not a named security tool.
+- Partnerships (×1): not an answer: An ordinary word with no link to penetration testing tools.
+- PeerTube (×1): not an answer: A federated video platform, not a security testing tool.
+- Penetration Testing Books (×1): not an answer: A category of learning material, not a named software tool.
+- Penetration Testing Distributions (×1): not an answer: A category of operating systems, not one named tool.
+- Penetration Testing Execution Standard (×1): not an answer: PTES is a methodology standard, not a software tool.
+- Penetration Testing Framework (×1): **to the Inbox** as PTF (leak): PTF by TrustedSec is a named framework that installs and manages penetration testing tools.
+- Penetration Testing Report Templates (×1): not an answer: Documents for reporting results, not a software tool.
+- Penetration Testing Resources (×1): not an answer: A generic category of reference material, not a named tool.
+- Pentest Collaboration Framework (×1): **to the Inbox** (judge unsure) as Pentest Collaboration Framework (heisenbug): I am not certain this named project exists or how it is documented.
+- Practical Lock Picking by Deviant Ollam (×1): not an answer: A book, not a software tool.
+- Practical Packet Analysis by Chris Sanders (×1): not an answer: A book, not a software tool.
+- Practical Reverse Engineering by Bruce Dang et al (×1): not an answer: A book, not a software tool.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text for a support service, not a tool.
+- Press Pack (×1): not an answer: A media kit, not a software tool.
+- Printer Exploitation Toolkit (×1): **to the Inbox** as PRET (race): PRET by Jens Mueller is a named toolkit for exploiting printers during security testing.
+- Privilege Escalation Tools (×1): not an answer: A category of tools, not one named tool.
+- Privilege Escalation Tools Password Spraying Tools (×1): not an answer: A category of tools, not one named tool.
+- Professional Penetration Testing by Thomas Wilhelm (×1): not an answer: A book, not a software tool.
+- Protocol Analyzers and Sniffers (×1): not an answer: A category of tools, not one named tool.
+- Proxies and Machine-in-the-Middle (×1): not an answer: A category of attack techniques and tools, not one named tool.
+- Public Pentesting Reports (×1): not an answer: A collection of documents, not a software tool.
+- Python Programming by @svaksha (×1): not an answer: A GitHub resource list, not a software tool.
+- Python Programming by @vinta (×1): not an answer: A GitHub resource list, not a software tool.
+- Python tools for penetration testers (×1): not an answer: A category of tools, not one named tool.
+- README (×1): not an answer: A generic documentation filename, not a tool.
+- RID_ENUM (×1): **to the Inbox** as rid_enum (race): rid_enum is a named script for RID-cycling user enumeration used in security testing.
+- RSS (×1): not an answer: A web feed format, not a security testing tool.
+- RTFM (×1): not an answer: RTFM is the Red Team Field Manual, a reference book, not a software tool.
+- Rawsec's CyberSecurity Inventory (×1): not an answer: It is a curated list of security tools, not a named tool itself.
+- Resources Learn & Connect Documentation (×1): not an answer: This is page text, not a tool.
+- Reverse Engineering Books (×1): not an answer: This describes books, not a named software tool.
+- Reverse Engineering Reverse Engineering Books (×1): not an answer: This describes books, not a named software tool.
+- Reverse Engineering Tools (×1): not an answer: This is a generic category, not a named tool.
+- Reverse Engineering for Beginners by Dennis Yurichev (×1): not an answer: This is a book, not a software tool.
+- Roppers Academy Training (×1): not an answer: This is a training provider, not a tool.
+- Ruby Programming by @Sdogruyol (×1): not an answer: This refers to a programming resource by a person, not a security tool.
+- Ruby Programming by @dreikanter (×1): not an answer: This refers to a programming resource by a person, not a security tool.
+- Ruby Programming by @markets (×1): not an answer: This refers to a programming resource by a person, not a security tool.
+- SECUINSIDE (×1): not an answer: This is a security conference and CTF team, not a tool.
+- SET (×1): **to the Inbox** as Social-Engineer Toolkit (SET) (npe): SET is the Social-Engineer Toolkit, a well-known penetration testing framework.
+- SPARTA (×1): **to the Inbox** as SPARTA (race): SPARTA is a GUI tool for automating network infrastructure penetration testing.
+- SSH MITM (×1): **to the Inbox** as ssh-mitm (race): ssh-mitm is a tool for SSH man-in-the-middle interception used in security testing.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is product feature description text, not a tool name.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is product feature description text, not a tool name.
+- Security Education Courses (×1): not an answer: This describes courses, not a tool.
+- Shellcoding Guides and Tutorials (×1): not an answer: This describes guides, not a tool.
+- Sign up (×1): not an answer: This is page text, not a tool.
+- Smart Install Exploitation Tool (×1): **to the Inbox** as Smart Install Exploitation Tool (SIET) (heisenbug): SIET is a real tool for exploiting Cisco Smart Install, used in network security testing.
+- Social Engineering Books (×1): not an answer: This describes books, not a tool.
+- Social Engineering Framework (×1): not an answer: This is an informational resource site, not a software tool.
+- Social Engineering Online Resources (×1): not an answer: This describes online resources, not a tool.
+- Social Engineering Resources (×1): not an answer: This describes resources, not a tool.
+- Social Engineering Social Engineering Books (×1): not an answer: A book category, not a named software tool.
+- Social Engineering Tools (×1): not an answer: A generic category name, not a specific named tool.
+- Source code repository searching tools (×1): not an answer: A generic category description, not a named tool.
+- Submitting tools to Kali (×1): not an answer: An action phrase, not a named tool.
+- Substack (×1): not an answer: A newsletter platform, not a security testing tool.
+- Support Customer support (×1): not an answer: Website navigation text, not a tool.
+- Support Forum (×1): not an answer: Website navigation text, not a tool.
+- System Status (×1): not an answer: Website navigation text, not a tool.
+- T&VS Pentesting Report Template (×1): not an answer: A document template, not a software tool.
+- T50 (×1): **to the Inbox** as T50 (heisenbug): T50 is a real multi-protocol packet injection and stress-testing tool packaged in Kali Linux.
+- The Art of Exploitation by Jon Erickson (×1): not an answer: A book, not a software tool.
+- The Browser Hacker's Handbook by Wade Alcorn et al (×1): not an answer: A book, not a software tool.
+- The Browser Hackers Handbook by Wade Alcorn et al (×1): not an answer: A book, not a software tool.
+- The Hacker Playbook by Peter Kim (×1): not an answer: A book, not a software tool.
+- The IDA Pro Book by Chris Eagle (×1): not an answer: A book, not a software tool.
+- The Pentesters Framework (×1): **to the Inbox** (judge unsure) as The Pentester's Framework (heisenbug): I cannot confirm whether this is a named software tool or a methodology document.
+- The Shellcoder's Handbook by Chris Anley et al (×1): not an answer: A book, not a software tool.
+- The Shellcoders Handbook by Chris Anley et al (×1): not an answer: A book, not a software tool.
+- Toggle navigation Home (×1): not an answer: Website navigation text, not a tool.
+- Tool Documentation (×1): not an answer: A generic documentation label, not a named tool.
+- Tools (×1): not an answer: A generic word, not a named tool.
+- Tools Documentation (×1): not an answer: A generic documentation label, not a named tool.
+- Tools Installing Flatpak on Kali Linux (×1): not an answer: Page heading text, not a tool.
+- Tools Penetration Testing Distributions (×1): not an answer: Page heading text, not a tool.
+- Top 100 (×1): not an answer: Page text, not a tool.
+- Trademark Policy (×1): not an answer: A legal policy document, not a software tool.
+- Transport Layer Security Tools (×1): not an answer: A generic category for a protocol's tools, not a named tool.
+- US-CERT Vulnerability Notes Database (×1): not an answer: A vulnerability advisory database, not a testing tool.
+- Vagrant (×1): not an answer: A HashiCorp environment-provisioning tool, not used primarily for security testing.
+- Violent Python by TJ O'Connor (×1): not an answer: A book, not a software tool.
+- Virus Bulletin Conference (×1): not an answer: A conference event, not a tool.
+- Vulnerability Laboratory (×1): not an answer: A research organisation and platform, not a tool.
+- Vulnerability as a service (×1): not an answer: A business model concept, not a named tool.
+- Vulnerable WordPress Installation (×1): not an answer: A deliberately vulnerable practice target, not a testing tool.
+- Wallpapers (×1): not an answer: Not a software tool.
+- Web Application Security Assessment Report Template (×1): not an answer: A document template, not a tool.
+- Web Exploitation Intercepting Web proxies (×1): not an answer: A tool category, not a named tool.
+- Web Vulnerability Scanners (×1): not an answer: A tool category, not a named tool.
+- Web application and resource analysis tools (×1): not an answer: A tool category, not a named tool.
+- Web file inclusion tools (×1): not an answer: A tool category, not a named tool.
+- Web path discovery and bruteforcing tools (×1): not an answer: A tool category, not a named tool.
+- Web shells and C2 frameworks (×1): not an answer: A pair of tool categories, not a named tool.
+- Web-accessible source code ripping tools (×1): not an answer: A generic tool category, not a named tool.
+- What Every Browser Knows About You (×1): not an answer: A web page or article title, not a tool.
+- Windows Credentials Editor (×1): **to the Inbox** as Windows Credentials Editor (leak): WCE is a real Windows credential-manipulation tool widely used in penetration testing.
+- Windows Exploit Suggester (×1): **to the Inbox** as Windows Exploit Suggester (race): windows-exploit-suggester is a real GDSSecurity script used to find missing patches and matching exploits during testing.
+- Windows Internals by Mark Russinovich et al (×1): not an answer: A book, not a software tool.
+- Wordpress Exploit Framework (×1): **to the Inbox** as WordPress Exploit Framework (race): A real open-source framework for exploiting WordPress vulnerabilities, used in penetration testing.
+- YARA (×1): **to the Inbox** as YARA (leak): A real open-source pattern-matching tool widely used in malware analysis and security testing.
+- ZDI (×1): not an answer: The Zero Day Initiative, a vulnerability disclosure program rather than a tool.
+- adaptixc2 $ adaptixclient (×1): **to the Inbox** as AdaptixC2 (race): Open-source post-exploitation C2 framework used in red teaming.
+- adversarial-robustness-toolbox (×1): **to the Inbox** as Adversarial Robustness Toolbox (leak): IBM's toolkit for red-teaming ML models with adversarial attacks.
+- afflib afflib-tools $ affcat (×1): **to the Inbox** (judge unsure) as afflib afflib-tools $ affcat (race): AFFLIB is a forensic imaging library, which may not count as security testing.
+- aflplusplus afl++ $ afl-addseeds (×1): **to the Inbox** as AFL++ (race): Coverage-guided fuzzer used for security testing of binaries.
+- aircrack-ng aircrack-ng $ airbase-ng (×1): the model's name 'Aircrack-ng' is already in the bank: Wireless network security suite for auditing and cracking Wi-Fi keys.
+- airgraph-ng $ airgraph-ng (×1): **to the Inbox** as Airgraph-ng (heisenbug): Aircrack-ng suite component that graphs wireless capture data for audits.
+- android-backup-extractor (×1): **to the Inbox** as Android Backup Extractor (race): Tool for extracting Android adb backups, used in mobile security testing and forensics.
+- android-sdk-build-tools-common (×1): not an answer: A developer SDK package component, not a security testing tool.
+- android-sdk-meta android-sdk (×1): not an answer: The Android SDK is developer tooling, not a security testing tool.
+- android-sdk-platform-tools (×1): not an answer: Developer package (adb, fastboot), not a security testing tool.
+- android-sdk-platform-tools-common (×1): not an answer: A developer SDK package component, not a security testing tool.
+- apache2 apache2 $ a2disconf (×1): not an answer: Apache HTTP server, a web server rather than a testing tool.
+- apt2 (×1): **to the Inbox** as apt2 (heisenbug): MWR Labs' Android Penetration Testing framework.
+- arp-scan $ arp-fingerprint (×1): **to the Inbox** as arp-scan (race): ARP network scanner widely used in network penetration testing.
+- atomic-operator python3-atomic-operator $ atomic-operator (×1): **to the Inbox** as Atomic Operator (heisenbug): Runs Atomic Red Team adversary emulation tests for red teaming.
+- automater (×1): **to the Inbox** as Automater (heisenbug): OSINT tool that automates IP and domain analysis for pentesters and incident responders.
+- awesome-industrial-control-system-security (×1): not an answer: A curated link list, not a software tool.
+- awesome-lockpicking (×1): not an answer: A curated link list about lockpicking, not a software tool.
+- awesome-malware-analysis § Books (×1): not an answer: A curated link list section, not a software tool.
+- awesome-pcaptools (×1): not an answer: A curated list of tools, not itself a software tool.
+- awesome-reversing (×1): not an answer: A curated link list, not a software tool.
+- awesome-social-engineering (×1): not an answer: A curated link list, not a software tool.
+- awesome-vulnerable (×1): not an answer: A curated list of vulnerable apps, not itself a software tool.
+- azurehound $ AzureHound (×1): **to the Inbox** as AzureHound (race): BloodHound's Azure data collector used for red-team attack path mapping.
+- backdoor-factory (×1): **to the Inbox** as Backdoor Factory (race): Tool that injects shellcode into binaries for security testing.
+- bbqsql (×1): **to the Inbox** as bbqsql (heisenbug): Blind SQL injection exploitation tool used in web application penetration testing.
+- bdfproxy (×1): **to the Inbox** as BDFProxy (heisenbug): Man-in-the-middle proxy that injects backdoors into downloaded binaries, used in red teaming.
+- bind9-utils $ dnssec-cds (×1): not an answer: BIND DNS administration utility for DNSSEC key maintenance, not a security testing tool.
+- binwalk binwalk $ binwalk (×1): **to the Inbox** as Binwalk (leak): Firmware analysis and extraction tool widely used in embedded device security testing.
+- binwalk3 binwalk3 $ binwalk3 (×1): **to the Inbox** as Binwalk3 (race): Rust rewrite of Binwalk for firmware analysis used in embedded security research.
+- blindelephant (×1): **to the Inbox** as BlindElephant (heisenbug): Web application fingerprinting tool used in web security assessments.
+- bloodhound.py $ bloodhound-python (×1): **to the Inbox** as BloodHound.py (leak): Python ingestor for BloodHound that maps Active Directory attack paths for red teams.
+- bluez-hcidump (×1): **to the Inbox** (judge unsure) as bluez-hcidump (leak): BlueZ HCI traffic dumper, a debugging tool that is sometimes used in Bluetooth security research, so the classification is unclear.
+- bluez-meshd $ mesh-cfgclient (×1): not an answer: BlueZ Bluetooth Mesh daemon and configuration client, not a security testing tool.
+- bluez-test-tools $ 6lowpan-tester (×1): not an answer: BlueZ conformance test tools for protocol testing, not security testing tools.
+- bruteforce-salted-openssl (×1): **to the Inbox** as bruteforce-salted-openssl (heisenbug): Password brute-forcer for OpenSSL salted encrypted files, used in password cracking during security testing.
+- bruteforce-salted-openssl $ (×1): already added to the Inbox earlier in this run: Password brute-forcer for OpenSSL salted encrypted files, used in password cracking during security testing.
+- bruteshark $ brutesharkcli (×1): **to the Inbox** as BruteShark (race): Network analysis tool that detects and extracts brute-force credentials from captured traffic, used in penetration testing.
+- bulk-extractor $ bulk_extractor (×1): **to the Inbox** (judge unsure) as bulk-extractor $ bulk_extractor (race): Digital forensics feature extractor, which is security-adjacent but not clearly a security testing tool.
+- bypass-firewall-dns-history (×1): **to the Inbox** (judge unsure) as bypass-firewall-dns-history (race): Not a name I recognise, so I cannot confirm it is a named security testing tool.
+- calico calicoctl $ calicoctl (×1): not an answer: Kubernetes networking and network policy management CLI, not a security testing tool.
+- capstone capstone-tool $ cstool (×1): **to the Inbox** (judge unsure) as capstone capstone-tool $ cstool (leak): Disassembly framework used in reverse engineering, which is related to security work but not clearly a testing tool.
+- chisel-common-binaries $ (×1): **to the Inbox** as Chisel (leak): Fast TCP/UDP tunnelling tool commonly used for pivoting during red team engagements.
+- chromium chromium $ chromium (×1): not an answer: Web browser, not a security testing tool.
+- chromium-driver $ chromedriver (×1): not an answer: WebDriver for browser automation, not a security testing tool.
+- chromium-headless-shell $ chromium-headless-shell (×1): not an answer: Headless browser build, not a security testing tool.
+- chromium-shell $ chromium-shell (×1): not an answer: Minimal browser test shell, not a security testing tool.
+- ciphey python3-ciphey $ ciphey (×1): **to the Inbox** (judge unsure) as ciphey python3-ciphey $ ciphey (leak): Automatic decryption and decoding tool mostly used for CTF puzzles, so it is unclear whether it counts as a security testing tool.
+- cisco-auditing-tool $ CAT (×1): **to the Inbox** as Cisco Auditing Tool (CAT) (heisenbug): Perl scanner that audits Cisco routers for known vulnerabilities.
+- cisco-global-exploiter $ cge.pl (×1): **to the Inbox** as Cisco Global Exploiter (heisenbug): Perl exploitation framework for testing Cisco device vulnerabilities.
+- clamav-daemon $ clamconf (×1): not an answer: ClamAV is an antivirus scanner, and clamconf is its configuration helper, not a security testing tool.
+- clamav-freshclam $ freshclam (×1): not an answer: freshclam updates ClamAV antivirus signatures and is not a penetration testing tool.
+- clamav-milter $ clamav-milter (×1): not an answer: clamav-milter is a mail filter that scans email for viruses, not a penetration testing tool.
+- clang-format $ clang-format (×1): not an answer: clang-format is a source code formatter.
+- clang-tools $ amdgpu-arch (×1): not an answer: clang-tools is a compiler toolchain package and amdgpu-arch detects AMD GPU architectures; neither is a penetration testing tool.
+- clusterd (×1): **to the Inbox** as clusterd (race): clusterd is a Python tool for fingerprinting and attacking application server deployments, such as JBoss and Tomcat, and it ships in Kali Linux.
+- command-not-found $ command-not-found (×1): not an answer: command-not-found is a shell helper that suggests packages for unknown commands and has no security testing purpose.
+- computer-security (×1): not an answer: Computer security is a field of study, not a software tool.
+- copy-router-config $ copy-router-config.pl (×1): not an answer: copy-router-config.pl is a router configuration copying script, not a penetration testing tool.
+- crack crack $ Crack (×1): the model's name 'Crack' is **in the Inbox only: still rejected in play**: Crack is Alec Muffett's classic Unix password cracker, used in security audits.
+- crack-md5 $ Crack (×1): **to the Inbox** as crack-md5 (heisenbug): crack-md5 is a password cracking utility from the Crack suite for MD5 hashes.
+- creddump (×1): **to the Inbox** as creddump (race): creddump is a Python tool that extracts cached and stored credential hashes from Windows registry hives, often used in penetration tests.
+- cryptsetup cryptsetup $ cryptdisks_start (×1): not an answer: cryptsetup manages disk encryption and cryptdisks_start is a boot script for encrypted volumes, neither a penetration testing tool.
+- cryptsetup-bin $ cryptsetup (×1): not an answer: cryptsetup is a disk encryption utility, not a penetration testing tool.
+- cryptsetup-nuke-password (×1): not an answer: This is a cryptsetup feature for destroying keys, not a standalone penetration testing tool.
+- cryptsetup-ssh $ cryptsetup-ssh (×1): not an answer: cryptsetup-ssh is a remote unlocking helper for encrypted disks, not a penetration testing tool.
+- cuckoo (×1): not an answer: Cuckoo Sandbox is a malware analysis sandbox, not a penetration testing or red teaming tool.
+- cupid-wpa cupid-hostapd $ cupid-hostapd (×1): **to the Inbox** (judge unsure) as cupid-hostapd (race): I believe this is a Wi-Fi attack component from the Cupid project, but I cannot confirm it.
+- cupid-wpasupplicant $ cupid-wpa_cli (×1): **to the Inbox** (judge unsure) as cupid-wpasupplicant (race): I believe this is a Wi-Fi attack component from the Cupid project, but I cannot confirm it.
+- curlftpfs (×1): not an answer: curlftpfs mounts FTP servers as a filesystem and is not a penetration testing tool.
+- datasploit (×1): **to the Inbox** as Datasploit (race): Datasploit is an open-source OSINT framework for automated security assessments of targets.
+- de4dot (×1): **to the Inbox** as de4dot (heisenbug): de4dot is a .NET deobfuscator widely used in reverse engineering and malware analysis during security work.
+- deblaze (×1): **to the Inbox** (judge unsure) as deblaze (heisenbug): I believe this is a Flash remoting enumeration tool, but I cannot confirm it.
+- default-libmysqlclient-dev (×1): not an answer: This is a Debian development package for MySQL client libraries, not a penetration testing tool.
+- default-mysql-client-core (×1): not an answer: This is a Debian package for the MySQL client core, not a penetration testing tool.
+- default-mysql-server-core (×1): not an answer: A Debian MySQL server package, not a security testing tool.
+- dfdatetime python3-dfdatetime (×1): not an answer: A digital forensics date/time library, not a penetration testing tool.
+- dfwinreg python3-dfwinreg (×1): not an answer: A digital forensics Windows Registry library, not a penetration testing tool.
+- dislocker dislocker $ dislocker (×1): not an answer: A forensic tool for reading BitLocker volumes on Linux, not primarily a penetration testing tool.
+- dnscat2-server $ dnscat2-server (×1): **to the Inbox** as dnscat2 (race): A DNS tunnelling tool widely used for red team command-and-control channels.
+- docker pull kalilinux/kali-linux-docker official Kali Linux (×1): the model's name 'Kali Linux' is **in the Inbox only: still rejected in play**: Kali Linux is the best-known penetration testing distribution; the guess is pasted docker text naming it.
+- docker pull opendns/security-ninjas (×1): not an answer: A Docker pull command for a security training app, not a named penetration testing tool.
+- docker pull owasp/zap2docker-stable (×1): the model's name 'OWASP ZAP' is already in the bank: The zap2docker image packages OWASP ZAP, a widely used web application penetration testing proxy.
+- docker pull pandrew/metasploit (×1): the model's name 'Metasploit' is already in the bank: The image packages Metasploit, the best-known exploitation framework.
+- docker pull wpscanteam/wpscan (×1): **to the Inbox** as WPScan (npe): The image packages WPScan, a WordPress security scanner used in penetration testing.
+- docker-metasploit (×1): the model's name 'Metasploit' is already in the bank: A Dockerised build of the Metasploit Framework.
+- donut-shellcode donut $ donut (×1): **to the Inbox** as Donut (leak): A shellcode generator for converting PE and .NET assemblies, used in red teaming.
+- dploot python3-dploot $ dploot (×1): **to the Inbox** as dploot (heisenbug): A Python tool for remotely looting Windows DPAPI secrets, used in Windows penetration testing.
+- dumpsterdiver $ DumpsterDiver (×1): **to the Inbox** as DumpsterDiver (race): A tool for scanning cloud storage for exposed secrets, used in security assessments.
+- edb-debugger edb-debugger $ edb (×1): **to the Inbox** as EDB Debugger (race): A x86 debugger used for exploit development, packaged in Kali Linux.
+- enaqx / awesome-pentest (×1): not an answer: A curated GitHub list of pentest resources, not a tool itself; 'enaqx' is its maintainer.
+- ettercap ettercap-common (×1): the model's name 'Ettercap' is already in the bank: A network sniffing and man-in-the-middle attack suite used in penetration testing.
+- ettercap-graphical $ ettercap (×1): the model's name 'Ettercap' is already in the bank: The graphical front end of the Ettercap man-in-the-middle suite.
+- ettercap-text-only $ ettercap (×1): the model's name 'Ettercap' is already in the bank: The text-only build of the Ettercap man-in-the-middle suite.
+- evil-winrm-py $ evil-winrm-py (×1): **to the Inbox** as evil-winrm-py (heisenbug): A Python port of Evil-WinRM, a shell for abusing Windows Remote Management in pentests.
+- expect expect $ autoexpect (×1): not an answer: A Tcl scripting tool for automating interactive programs, not a penetration testing tool.
+- exploitdb-bin-sploits $ exploitdb-bin-sploit (×1): **to the Inbox** as Exploit-DB binary sploits (leak): A Debian package bundling Exploit-DB's compiled exploit binaries for security testing.
+- faraday-agent-dispatcher (×1): **to the Inbox** as Faraday Agent Dispatcher (heisenbug): A component of Faraday, the collaborative penetration testing platform.
+- faraday-agent-dispatcher $ faraday-dispatcher (×1): the model's name 'Faraday Agent Dispatcher' is **in the Inbox only: still rejected in play**: A component of Faraday, the collaborative penetration testing platform.
+- fimap (×1): **to the Inbox** as fimap (heisenbug): A Python tool for finding and exploiting local and remote file inclusion bugs.
+- findmyhash (×1): **to the Inbox** as findmyhash (race): A known Python tool for cracking password hashes against online lookup services, used in password-auditing pentests.
+- firefox-developer-edition-en-us-kbx (×1): not an answer: A browser package variant with a locale suffix, not a security testing tool.
+- firefox-developer-edition-kbx (×1): not an answer: A browser package name, not a security testing tool.
+- firefox-security-toolkit (×1): **to the Inbox** (judge unsure) as firefox-security-toolkit (heisenbug): I do not recognise this as a named pentest tool and cannot confirm it exists as one.
+- flashrom flashrom $ flashrom (×1): not an answer: A firmware read/write utility for chip flashing, not primarily a security testing tool.
+- flask-session-cookie-manager2 (×1): **to the Inbox** as Flask Session Cookie Manager (heisenbug): A script for decoding and forging Flask session cookies, commonly used in web security testing and CTFs (Python 2 version).
+- flask-session-cookie-manager3 (×1): the model's name 'Flask Session Cookie Manager' is **in the Inbox only: still rejected in play**: The Python 3 version of the Flask session cookie forging tool used in web security testing.
+- forensic-artifacts forensic-artifacts (×1): not an answer: A collection of forensic artifact definitions for digital forensics, not a penetration testing tool.
+- forensics-colorize $ colorize (×1): not an answer: A Debian forensics utility for colouring output, not a penetration testing tool.
+- freeradius freeradius $ checkrad (×1): not an answer: A RADIUS authentication server, not a security testing tool.
+- freeradius-utils $ radclient (×1): not an answer: A RADIUS client utility for server administration and testing, not a penetration testing tool.
+- freerdp-sdl $ sdl-freerdp (×1): not an answer: An RDP remote desktop client, not a security testing tool.
+- freerdp-shadow-x11 $ freerdp-shadow-cli (×1): not an answer: An RDP screen-sharing server component, not a security testing tool.
+- freerdp-wayland $ wlfreerdp (×1): not an answer: A Wayland RDP client, not a security testing tool.
+- freerdp3 freerdp-proxy $ freerdp-proxy (×1): not an answer: An RDP proxy component of FreeRDP, used for remote access rather than security testing.
+- freerdp3-proxy $ freerdp-proxy3 (×1): not an answer: An RDP proxy component of FreeRDP 3, not a security testing tool.
+- freerdp3-sdl $ sdl-freerdp3 (×1): not an answer: An RDP remote desktop client, not a security testing tool.
+- freerdp3-shadow-x11 $ freerdp-shadow-cli3 (×1): not an answer: An RDP screen-sharing server component, not a security testing tool.
+- freerdp3-wayland $ wlfreerdp3 (×1): not an answer: A Wayland RDP client, not a security testing tool.
+- freerdp3-x11 $ xfreerdp3 (×1): not an answer: An X11 RDP client, not a security testing tool.
+- fruitywifi (×1): **to the Inbox** as FruityWiFi (race): A wireless network auditing and attack framework used in Kali Linux penetration testing.
+- fwbuilder fwbuilder $ fwb_compile_all (×1): not an answer: A firewall configuration builder for administrators, not a security testing tool.
+- g0tmi1k (×1): not an answer: A person's online handle, not a software tool.
+- gdb-multiarch $ gdb-multiarch (×1): not an answer: A multi-architecture debugger, not a penetration testing tool.
+- ghost-phisher (×1): **to the Inbox** as Ghost Phisher (race): A phishing and wireless attack toolkit included in Kali Linux for penetration testing.
+- github.com/Muhammd/Awesome-Pentest (×1): not an answer: A URL to a curated list of pentest resources, not a named tool.
+- gitleaks gitleaks $ gitleaks (×1): **to the Inbox** as Gitleaks (leak): Open-source secret-scanning tool widely used in security testing of code repositories.
+- golang-github-binject-go-donut (×1): **to the Inbox** as go-donut (heisenbug): Go port of Donut, a shellcode-generation tool used in red teaming, packaged by Debian under this name.
+- golang-github-binject-go-donut-dev (×1): not an answer: A Debian development library package for go-donut, not a separate tool.
+- golang-github-gitleaks-gitleaks-dev (×1): not an answer: A Debian development library package for gitleaks, not a separate tool.
+- golang-github-gocolly-colly-dev (×1): not an answer: A development package for colly, a web scraping library rather than a security tool.
+- golang-github-ne0nd0g-merlin-agent-dev (×1): not an answer: A Debian development package for the Merlin agent, not a separate tool.
+- golang-github-ne0nd0g-merlin-dev (×1): not an answer: A Debian development package for Merlin, not a separate tool.
+- golang-github-sigstore-cosign-dev (×1): not an answer: A development package for cosign, a container signing tool, not a pentest tool.
+- golang-github-sigstore-cosign-v3-dev (×1): not an answer: A development package for cosign v3, not a pentest tool.
+- golang-github-temoto-robotstxt-dev (×1): not an answer: A development package for a robots.txt parsing library, not a pentest tool.
+- golang-github-zonedb-zonedb-dev (×1): not an answer: A development package for a timezone database library, not a pentest tool.
+- golang-k8s-sigs-kustomize-dev (×1): not an answer: A development package for Kustomize, a Kubernetes configuration tool.
+- golismero (×1): **to the Inbox** as GoLismero (leak): Open-source web application security testing framework.
+- google-nexus-tools $ nexus-adb (×1): not an answer: Android device utilities for Nexus phones, not security testing tools.
+- gparted gparted $ gparted (×1): not an answer: A disk partition editor, not a security testing tool.
+- gr-baz (×1): **to the Inbox** (judge unsure) as gr-baz (heisenbug): I do not recognise this name as a security tool.
+- grabber (×1): **to the Inbox** as Grabber (heisenbug): Web application security scanner by Romain Gaucher.
+- grokevt $ grokevt-addlog (×1): not an answer: A Windows event log forensics parser, not a penetration testing tool.
+- hackersh (×1): **to the Inbox** (judge unsure) as hackersh (heisenbug): I do not recognise this name as a security tool.
+- hackrf hackrf $ hackrf_biast (×1): not an answer: A software-defined radio hardware platform, not primarily a penetration testing tool.
+- hak5-wifi-coconut $ wifi_coconut (×1): **to the Inbox** as WiFi Coconut (leak): Hak5's multi-radio Wi-Fi auditing device and software used in wireless penetration testing.
+- hashcat hashcat $ hashcat (×1): the model's name 'hashcat' is already in the bank: Password recovery and hash-cracking tool commonly used in penetration testing.
+- hb-honeypot $ hb-honeypot (×1): **to the Inbox** (judge unsure) as hb-honeypot (heisenbug): I do not recognise this name, and honeypots are defensive rather than offensive tools.
+- hexorbase (×1): **to the Inbox** (judge unsure) as hexorbase (heisenbug): I have a vague sense this is a breach-data search tool, but I am not certain.
+- hexstrike-ai $ hexstrike_mcp (×1): **to the Inbox** as HexStrike AI (race): AI-driven offensive security and pentest framework with an MCP server component.
+- hivex libhivex-bin $ hivexget (×1): **to the Inbox** (judge unsure) as hivex (heisenbug): Windows registry hive parsing library and CLI, used in forensics and some security work, but not clearly a pentest tool.
+- hostapd-mana $ hostapd-mana (×1): **to the Inbox** as hostapd-mana (leak): hostapd fork for rogue access point and wireless attacks, part of the MANA toolkit.
+- hostapd-wpe $ hostapd-wpe (×1): **to the Inbox** as hostapd-wpe (race): hostapd variant that captures enterprise Wi-Fi (EAP) credentials for security testing.
+- https://github.com/Muhammd/Awesome-Pentest (×1): not an answer: A link to a curated list of pentest resources, not a software tool.
+- httrack httrack $ httrack (×1): **to the Inbox** (judge unsure) as HTTrack (leak): Website mirroring tool sometimes used in reconnaissance, but its primary purpose is not security testing.
+- hydra-gtk (×1): the model's name 'Hydra' is already in the bank: GTK front end for THC-Hydra, a network login password-cracking tool.
+- i2c-tools i2c-tools $ ddcmon (×1): not an answer: Hardware I2C and monitor-control utilities, not security testing tools.
+- iOS Hacker's Handbook by Charlie Miller et al (×1): not an answer: A book, not a software tool.
+- iOS Hackers Handbook by Charlie Miller et al (×1): not an answer: A book, not a software tool.
+- impacket python3-impacket $ impacket-netview (×1): the model's name 'Impacket' is already in the bank: Python network protocol toolkit widely used for pentest tasks such as secretsdump and psexec.
+- impacket-scripts $ impacket-DumpNTLMInfo (×1): the model's name 'Impacket' is already in the bank: Script collection from the Impacket toolkit used in Windows network security testing.
+- intersect (×1): **to the Inbox** (judge unsure) as Intersect (heisenbug): I cannot confirm a security testing tool by this name.
+- isr-evilgrade $ evilgrade (×1): **to the Inbox** as Evilgrade (race): Modular framework for hijacking software update mechanisms in security testing.
+- jboss-autopwn $ jboss-linux (×1): **to the Inbox** as jboss-autopwn (race): Script for exploiting vulnerable JBoss application servers, packaged in Kali.
+- john john $ SIPdump (×1): the model's name 'John the Ripper' is already in the bank: Well-known password cracker used in security testing.
+- john-data $ 1password2john (×1): not an answer: Data files and helper scripts for John the Ripper, not a standalone tool.
+- jsql jsql-injection $ jsql (×1): **to the Inbox** as jSQL Injection (race): Java tool for automated SQL injection testing.
+- kali-community-wallpapers (×1): not an answer: A Kali Linux wallpaper package, not a tool.
+- kali-community-wallpapers kali-community-wallpapers (×1): not an answer: A Kali Linux wallpaper package, not a tool.
+- kali-defaults kali-defaults $ kali-check-apt-sources (×1): not an answer: Kali Linux default configuration package, not a tool.
+- kali-linux-firmware-graphics (×1): not an answer: Kali Linux firmware package, not a tool.
+- kali-meta kali-desktop-core (×1): not an answer: Kali Linux metapackage, not a tool.
+- kali-tools-information-gathering (×1): not an answer: Kali metapackage grouping tools, not a tool itself.
+- kali-tools-post-exploitation (×1): not an answer: Kali metapackage grouping tools, not a tool itself.
+- kali-tools-reverse-engineering (×1): not an answer: A Kali Linux metapackage that groups reverse-engineering tools, not a single tool.
+- kali-tools-sniffing-spoofing (×1): not an answer: A Kali Linux metapackage that groups sniffing and spoofing tools, not a single tool.
+- kali-tools-social-engineering (×1): not an answer: A Kali Linux metapackage that groups social-engineering tools, not a single tool.
+- kali-tools-vulnerability (×1): not an answer: A Kali Linux metapackage that groups vulnerability-analysis tools, not a single tool.
+- kali-tools-windows-resources (×1): not an answer: A Kali Linux metapackage that groups Windows resource tools, not a single tool.
+- kali-wallpapers kali-legacy-wallpapers (×1): not an answer: Desktop wallpaper packages, not security tools.
+- kali-wallpapers-community (×1): not an answer: A desktop wallpaper package, not a security tool.
+- kali-wallpapers-mobile-2023 (×1): not an answer: A mobile wallpaper package, not a security tool.
+- keimpx (×1): **to the Inbox** as keimpx (race): A Python tool for checking reused Windows credentials and pass-the-hash logins over SMB, used in pentests.
+- killerbee (×1): **to the Inbox** as KillerBee (heisenbug): A ZigBee and IEEE 802.15.4 security framework used for penetration testing wireless sensor networks.
+- king-phisher (×1): **to the Inbox** as King Phisher (race): A phishing campaign simulation toolkit used by red teams and security testers.
+- kismet-capture-antsdr-droneid (×1): not an answer: A Kismet capture-source helper for drone remote ID, a component rather than a standalone pentest tool.
+- kismet-capture-antsdr-droneid $ kismet_cap_antsdr_droneid (×1): not an answer: A Kismet capture-source helper for drone remote ID, a component rather than a standalone pentest tool.
+- kismet-capture-bladerf-wiphy (×1): not an answer: A Kismet capture-source helper for bladeRF, a component rather than a standalone pentest tool.
+- kismet-capture-bladerf-wiphy $ kismet_cap_bladerf_wiphy (×1): not an answer: A Kismet capture-source helper for bladeRF, a component rather than a standalone pentest tool.
+- kismet-capture-catsniffer-zigbee (×1): not an answer: A Kismet capture-source helper for ZigBee hardware, a component rather than a standalone pentest tool.
+- kismet-capture-cell-at $ kismet_cap_cell_at (×1): not an answer: A Kismet capture-source helper for cellular modems, a component rather than a standalone pentest tool.
+- kismet-capture-cell-diag (×1): not an answer: A Kismet capture-source helper for cellular diagnostics, a component rather than a standalone pentest tool.
+- kismet-capture-cell-diag $ kismet_cap_cell_diag (×1): not an answer: A Kismet capture-source helper for cellular diagnostics, a component rather than a standalone pentest tool.
+- kismet-capture-freaklabs-zigbee (×1): not an answer: A Kismet capture-source helper for ZigBee hardware, a component rather than a standalone pentest tool.
+- kismet-capture-hak5-wifi-coconut (×1): not an answer: A Kismet capture-source helper for the Hak5 WiFi Coconut, a component rather than a standalone pentest tool.
+- kismet-capture-linux-bluetooth (×1): not an answer: A Kismet capture-source helper for Bluetooth, a component rather than a standalone pentest tool.
+- kismet-capture-linux-bluetooth $ kismet_cap_linux_bluetooth (×1): not an answer: A Kismet capture-source helper for Bluetooth, a component rather than a standalone pentest tool.
+- kismet-capture-linux-wifi (×1): not an answer: A Kismet capture-source helper for Linux WiFi, a component rather than a standalone pentest tool.
+- kismet-capture-linux-wifi $ kismet_cap_linux_wifi (×1): not an answer: A Kismet capture-source helper for Linux WiFi, a component rather than a standalone pentest tool.
+- kismet-capture-lorapipe $ kismet_cap_lorapipe (×1): **to the Inbox** (judge unsure) as Kismet lorapipe capture driver (heisenbug): I believe this is a Kismet capture driver for LoRa pipe input, but I cannot confirm it is a named component.
+- kismet-capture-mm8108-halow (×1): **to the Inbox** (judge unsure) as Kismet mm8108-halow capture driver (heisenbug): This may be a Kismet driver for Morse Micro HaLow hardware, but I cannot confirm it.
+- kismet-capture-mm8108-halow $ kismet_cap_mm8108_halow (×1): the model's name 'Kismet mm8108-halow capture driver' is **in the Inbox only: still rejected in play**: This may be a Kismet driver for Morse Micro HaLow hardware, but I cannot confirm it.
+- kismet-capture-nrf-51822 (×1): **to the Inbox** as Kismet nRF51822 capture driver (heisenbug): A real Kismet capture driver for Nordic nRF51822 BLE sniffing firmware, part of the Kismet wireless security suite.
+- kismet-capture-nrf-51822 $ kismet_cap_nrf_51822 (×1): the model's name 'Kismet nRF51822 capture driver' is **in the Inbox only: still rejected in play**: A real Kismet capture driver for Nordic nRF51822 BLE sniffing firmware, part of the Kismet wireless security suite.
+- kismet-capture-nrf-52840 (×1): **to the Inbox** as Kismet nRF52840 capture driver (heisenbug): A real Kismet capture driver for Nordic nRF52840 sniffing firmware, part of the Kismet wireless security suite.
+- kismet-capture-nrf-52840 $ kismet_cap_nrf_52840 (×1): the model's name 'Kismet nRF52840 capture driver' is **in the Inbox only: still rejected in play**: A real Kismet capture driver for Nordic nRF52840 sniffing firmware, part of the Kismet wireless security suite.
+- kismet-capture-nrf-mousejack (×1): **to the Inbox** as Kismet nRF MouseJack capture driver (race): A real Kismet capture driver for MouseJack wireless keyboard and mouse attacks, used in security testing.
+- kismet-capture-nrf-mousejack $ kismet_cap_nrf_mousejack (×1): the model's name 'Kismet nRF MouseJack capture driver' is **in the Inbox only: still rejected in play**: A real Kismet capture driver for MouseJack wireless keyboard and mouse attacks, used in security testing.
+- kismet-capture-nxp-kw41z (×1): **to the Inbox** as Kismet NXP KW41Z capture driver (heisenbug): A real Kismet capture driver for NXP KW41Z 802.15.4 sniffing firmware, part of the Kismet wireless security suite.
+- kismet-capture-nxp-kw41z $ kismet_cap_nxp_kw41z (×1): the model's name 'Kismet NXP KW41Z capture driver' is **in the Inbox only: still rejected in play**: A real Kismet capture driver for NXP KW41Z 802.15.4 sniffing firmware, part of the Kismet wireless security suite.
+- kismet-capture-radiacode-usb (×1): **to the Inbox** (judge unsure) as Kismet Radiacode USB capture driver (heisenbug): This may be a Kismet driver for a Radiacode radiation detector, but I cannot confirm it or its relevance to security testing.
+- kismet-capture-radiacode-usb $ kismet_cap_radiacode_usb (×1): the model's name 'Kismet Radiacode USB capture driver' is **in the Inbox only: still rejected in play**: This may be a Kismet driver for a Radiacode radiation detector, but I cannot confirm it or its relevance to security testing.
+- kismet-capture-rtl433 $ kismet_cap_sdr_rtl433 (×1): **to the Inbox** as Kismet sdr_rtl433 capture driver (heisenbug): A real Kismet SDR capture driver that feeds rtl_433 decoding, part of the Kismet wireless suite.
+- kismet-capture-rtladsb $ kismet_cap_sdr_rtladsb (×1): **to the Inbox** as Kismet sdr_rtladsb capture driver (heisenbug): A real Kismet SDR capture driver for ADS-B aircraft signals, part of the Kismet wireless suite.
+- kismet-capture-rtlais $ kismet_cap_sdr_rtlais (×1): **to the Inbox** as Kismet sdr_rtlais capture driver (heisenbug): A real Kismet SDR capture driver for AIS maritime signals, part of the Kismet wireless suite.
+- kismet-capture-rtlaisadsb (×1): **to the Inbox** as Kismet sdr_rtlaisadsb capture driver (heisenbug): A real Kismet SDR capture driver for combined AIS and ADS-B signals, part of the Kismet wireless suite.
+- kismet-capture-rtlaisadsb $ kismet_cap_sdr_rtlaisadsb (×1): the model's name 'Kismet sdr_rtlaisadsb capture driver' is **in the Inbox only: still rejected in play**: A real Kismet SDR capture driver for combined AIS and ADS-B signals, part of the Kismet wireless suite.
+- kismet-capture-rz-killerbee (×1): **to the Inbox** as Kismet RZ KillerBee capture driver (race): A real Kismet capture driver built on the KillerBee ZigBee security framework, used in security testing.
+- kismet-capture-rz-killerbee $ kismet_cap_rz_killerbee (×1): the model's name 'Kismet RZ KillerBee capture driver' is **in the Inbox only: still rejected in play**: A real Kismet capture driver built on the KillerBee ZigBee security framework, used in security testing.
+- kismet-capture-serial-radview (×1): **to the Inbox** (judge unsure) as Kismet serial RadView capture driver (heisenbug): This may be a Kismet driver for a serial radiation monitor, but I cannot confirm it or its relevance to security testing.
+- kismet-capture-serial-radview $ kismet_cap_serial_radview (×1): the model's name 'Kismet serial RadView capture driver' is **in the Inbox only: still rejected in play**: This may be a Kismet driver for a serial radiation monitor, but I cannot confirm it or its relevance to security testing.
+- kismet-capture-sniffle-ble (×1): **to the Inbox** as Kismet Sniffle BLE capture driver (race): A real Kismet capture driver for the Sniffle BLE sniffer, used for Bluetooth Low Energy security research.
+- kismet-capture-sniffle-ble $ kismet_cap_sniffle_ble (×1): the model's name 'Kismet Sniffle BLE capture driver' is **in the Inbox only: still rejected in play**: A real Kismet capture driver for the Sniffle BLE sniffer, used for Bluetooth Low Energy security research.
+- kismet-capture-ti-cc-2531 (×1): **to the Inbox** as Kismet TI CC2531 capture driver (heisenbug): A real Kismet capture driver for TI CC2531 802.15.4 sniffing hardware, part of the Kismet wireless suite.
+- kismet-capture-ti-cc-2531 $ kismet_cap_ti_cc_2531 (×1): **to the Inbox** as Kismet capture for TI CC2531 (kismet_cap_ti_cc_2531) (heisenbug): Capture driver component of the Kismet wireless sniffer, used in wireless security testing.
+- kismet-capture-ti-cc-2540 (×1): **to the Inbox** as Kismet capture for TI CC2540 (heisenbug): Capture driver component of the Kismet wireless sniffer, used in wireless security testing.
+- kismet-capture-ti-cc-2540 $ kismet_cap_ti_cc_2540 (×1): **to the Inbox** as Kismet capture for TI CC2540 (kismet_cap_ti_cc_2540) (heisenbug): Capture driver component of the Kismet wireless sniffer, used in wireless security testing.
+- kismet-capture-ubertooth-one (×1): **to the Inbox** as Kismet capture for Ubertooth One (heisenbug): Capture driver component of the Kismet wireless sniffer, used for Bluetooth security testing.
+- kismet-capture-ubertooth-one $ kismet_cap_ubertooth_one (×1): **to the Inbox** as Kismet capture for Ubertooth One (kismet_cap_ubertooth_one) (heisenbug): Capture driver component of the Kismet wireless sniffer, used for Bluetooth security testing.
+- kismet-capture-usbwifi $ kismet_cap_usbwifi (×1): **to the Inbox** (judge unsure) as kismet-capture-usbwifi $ kismet_cap_usbwifi (heisenbug): Not sure this Kismet capture helper exists under this name.
+- kismet-capture-wch-ble-analyzer-pro (×1): **to the Inbox** as Kismet capture for WCH BLE Analyzer Pro (heisenbug): Capture driver component of the Kismet wireless sniffer, used for Bluetooth security testing.
+- kismet-logtools $ kismetdb_clean (×1): **to the Inbox** as Kismet logtools (kismetdb_clean) (heisenbug): Companion log-processing tools for the Kismet wireless sniffer's database.
+- kismet-plugins $ kismet_discovery (×1): **to the Inbox** as Kismet plugins (heisenbug): Plugin package for the Kismet wireless sniffer, used in wireless security testing.
+- krackattacks-scripts (×1): **to the Inbox** as KRACK attacks scripts (race): Proof-of-concept scripts from the KRACK WPA2 key reinstallation attack research, used for Wi-Fi security testing.
+- kustomize golang-k8s-sigs-kustomize-dev (×1): not an answer: Kustomize is a Kubernetes configuration tool, not a security testing tool.
+- libc-devtools $ memusage (×1): not an answer: A glibc development package, not a security testing tool.
+- libc-gconv-modules-extra (×1): not an answer: A glibc character-conversion module package, not a security testing tool.
+- libclamav-dev $ clamav-config (×1): not an answer: Development headers for the ClamAV antivirus library, not a penetration testing tool.
+- libcurl4-gnutls-dev $ curl-config (×1): not an answer: A libcurl development package, not a penetration testing tool.
+- libcurl4-openssl-dev $ curl-config (×1): not an answer: A libcurl development package, not a penetration testing tool.
+- libdevmapper-event1.02.1 (×1): not an answer: A device-mapper library package, not a security testing tool.
+- libewf ewf-tools $ ewfacquire (×1): not an answer: Forensic disk-image tooling for evidence acquisition, not penetration testing.
+- libfreefare-bin (×1): not an answer: Utility package for the libfreefare MIFARE library, not a penetration testing tool.
+- libfreerdp-server-proxy3-3 (×1): not an answer: A FreeRDP library package, not a security testing tool.
+- libfreerdp-shadow-subsystem3-3 (×1): not an answer: A FreeRDP library package, not a security testing tool.
+- libimage-exiftool-perl $ exiftool (×1): **to the Inbox** as ExifTool (leak): Metadata extraction tool widely used in security testing and OSINT.
+- libnfc (×1): not an answer: An NFC library package, not a penetration testing tool.
+- libnfc-bin (×1): not an answer: NFC utility package, not a penetration testing tool.
+- libparted-fs-resize0-udeb (×1): not an answer: A partitioning library package, not a security testing tool.
+- libpython2-dbg $ x86_64-linux-gnu-python2-dbg-config (×1): not an answer: Debian package and config script names for Python 2 debug libraries, not a security tool.
+- libpython2-dev $ x86_64-linux-gnu-python2-config (×1): not an answer: Debian development package and config script for Python 2, not a security tool.
+- libsmali-java $ baksmali (×1): **to the Inbox** as baksmali (heisenbug): Baksmali is a disassembler for Android DEX files used in APK reverse engineering and mobile security testing.
+- libwin-hivex-perl $ hivexregedit (×1): **to the Inbox** as hivexregedit (heisenbug): Hivexregedit is a libhivex tool for reading and editing offline Windows registry hives, used in forensics and security analysis.
+- ligolo-ng $ ligolo-agent (×1): **to the Inbox** as Ligolo-ng (race): Ligolo-ng is a tunneling and pivoting tool widely used by red teams.
+- ligolo-ng-common-binaries $ (×1): not an answer: Debian package name for common Ligolo-ng binaries, not a distinct tool.
+- linux-exploit-suggester $ (×1): **to the Inbox** as Linux Exploit Suggester (leak): Linux Exploit Suggester is a script that suggests kernel exploits for privilege escalation during pentests.
+- linux-exploit-suggester.sh (×1): the model's name 'Linux Exploit Suggester' is **in the Inbox only: still rejected in play**: The script form of Linux Exploit Suggester, which suggests kernel exploits for privilege escalation during pentests.
+- llvm-defaults clang $ clang (×1): not an answer: Clang is a compiler and the guess names a Debian package, not a security testing tool.
+- llvm-tools $ FileCheck (×1): not an answer: FileCheck is an LLVM test-verification utility, not a security tool.
+- local-php-security-checker (×1): **to the Inbox** as Local PHP Security Checker (heisenbug): Local PHP Security Checker is a FriendsOfPHP tool that audits PHP dependencies for known vulnerabilities.
+- lvm2 dmeventd $ dmeventd (×1): not an answer: dmeventd is a device-mapper event daemon for LVM, not a security tool.
+- mana-toolkit (×1): **to the Inbox** as MANA Toolkit (heisenbug): MANA Toolkit is a rogue access point and wireless attack toolkit used in penetration testing.
+- mcp-kali-server $ kali-server-mcp (×1): **to the Inbox** as mcp-kali-server (heisenbug): mcp-kali-server is a Kali Linux MCP server that exposes pentest tools to AI agents.
+- mercurial mercurial $ chg (×1): not an answer: Mercurial is a version control system and chg is its client, not a security tool.
+- mercurial-common $ hg-ssh (×1): not an answer: hg-ssh is a Mercurial SSH wrapper for version control, not a security testing tool.
+- merlin golang-github-ne0nd0g-merlin-dev (×1): **to the Inbox** as Merlin (race): Merlin is a Go-based post-exploitation command and control framework by Ne0nd0g used in red teaming.
+- merlin-agent $ merlin-agent (×1): **to the Inbox** as Merlin Agent (race): Merlin Agent is the implant component of the Merlin red team C2 framework.
+- merlin-agent golang-github-ne0nd0g-merlin-agent-dev (×1): the model's name 'Merlin Agent' is **in the Inbox only: still rejected in play**: Merlin Agent is the implant component of the Merlin red team C2 framework.
+- merlin-server $ merlinserver (×1): **to the Inbox** as Merlin Server (race): Merlin Server is the command and control server component of the Merlin red team framework.
+- metasploit-framework $ msf-egghunter (×1): the model's name 'Metasploit Framework' is already in the bank: Metasploit Framework is the best-known penetration testing framework.
+- mfcuk (×1): **to the Inbox** as MFCUK (heisenbug): MFCUK (MIFARE Classic Universal toolKit) is a tool for attacking MIFARE Classic RFID cards in security testing.
+- mfoc (×1): **to the Inbox** as MFOC (heisenbug): MFOC (MIFARE Classic Offline Cracker) is a tool for recovering keys from MIFARE Classic cards in security testing.
+- mfterm (×1): **to the Inbox** (judge unsure) as mfterm (heisenbug): I recognise MIFARE tooling but cannot confirm mfterm as a named security tool, so it goes to review.
+- miranda (×1): **to the Inbox** as Miranda (heisenbug): Miranda is a UPnP discovery and interrogation tool used in penetration testing.
+- miredo-server $ miredo-server (×1): not an answer: Miredo is a Teredo IPv6 tunnelling daemon, not a security testing tool.
+- mitmf (×1): **to the Inbox** as MITMf (leak): MITMf is a man-in-the-middle attack framework used in penetration testing.
+- msitools gir1.2-libmsi-1.0 (×1): not an answer: These are Debian packages for handling MSI files, not a penetration testing tool.
+- multiforcer $ multiforcer (×1): **to the Inbox** (judge unsure) as multiforcer (heisenbug): I am not certain this named tool exists or what it is used for.
+- mysql-defaults default-libmysqlclient-dev (×1): not an answer: This is a MySQL client library package, not a penetration testing tool.
+- name-that-hash $ name-that-hash (×1): **to the Inbox** as Name-That-Hash (leak): Name-That-Hash is a hash-identification tool used in password cracking and security testing.
+- ncurses-hexedit $ hexeditor (×1): not an answer: This is a general-purpose terminal hex editor, not a security testing tool.
+- neighbor-cache-fingerprinter (×1): **to the Inbox** (judge unsure) as neighbor-cache-fingerprinter (heisenbug): I do not recognise this as a named tool.
+- neofetch (×1): not an answer: Neofetch displays system information and is not a security testing tool.
+- neopi (×1): **to the Inbox** (judge unsure) as neopi (race): I believe this is a PHP webshell scanner, but I am not certain it fits a penetration testing tool.
+- net-snmp libnetsnmptrapd45 (×1): not an answer: This is an SNMP library package, not a penetration testing tool.
+- netcat netcat-traditional $ nc.traditional (×1): the model's name 'netcat' is already in the bank: Netcat is a networking utility widely used in penetration testing.
+- netsniff-ng $ astraceroute (×1): **to the Inbox** as netsniff-ng (race): netsniff-ng is a Linux packet analysis toolkit used in network security auditing.
+- netw-ib-ox-ag netwag $ netwag (×1): **to the Inbox** as netwag (heisenbug): netwag is the GUI front end for netwox, a network security testing toolkit.
+- network-app-stress-tester (×1): not an answer: This is a generic description, not a named tool.
+- nfs-kernel-server $ exportfs (×1): not an answer: This is an NFS server component, not a penetration testing tool.
+- nfs-utils libnfsidmap-dev (×1): not an answer: These are NFS utility and development packages, not a penetration testing tool.
+- nfspy (×1): **to the Inbox** (judge unsure) as nfspy (heisenbug): I am not certain of this tool or whether it is used for security testing.
+- o-saft (×1): **to the Inbox** as O-Saft (heisenbug): O-Saft is an OWASP SSL/TLS security testing tool.
+- oclgausscrack $ gausscombinator (×1): **to the Inbox** as oclGaussCrack (heisenbug): oclGaussCrack is a GPU password cracking tool used in security testing.
+- offsec-courses offsec-awae (×1): not an answer: These are course-material packages from Offensive Security, not a tool.
+- openssh openssh-client $ scp (×1): not an answer: This is an SSH package, not a penetration testing tool.
+- openssh-common $ ssh-keygen (×1): not an answer: This is an SSH package component, not a penetration testing tool.
+- openssh-ssh1 openssh-client-ssh1 $ scp1 (×1): not an answer: This is a legacy SSH package, not a penetration testing tool.
+- opentaxii opentaxii $ opentaxii-add-api-root (×1): not an answer: OpenTAXII is a threat-intelligence sharing server, not a penetration testing tool.
+- ophcrack ophcrack $ ophcrack (×1): the model's name 'Ophcrack' is already in the bank: Open-source Windows password cracker using rainbow tables, common in penetration testing.
+- ophcrack-cli $ ophcrack-cli (×1): **to the Inbox** as ophcrack-cli (race): Command-line build of the Ophcrack password cracker used in security testing.
+- osrframework $ alias_generator (×1): **to the Inbox** as OSRFramework (race): Open Source Research Framework of OSINT tools used for reconnaissance in red teaming.
+- passdetective $ PassDetective (×1): **to the Inbox** (judge unsure) as PassDetective (heisenbug): I cannot confirm this as a known security testing tool.
+- passing-the-hash $ pth-curl (×1): **to the Inbox** as passing-the-hash (race): Pass-the-hash toolkit (pth-toolkit) whose pth-curl utility is used for authenticated attacks in pentests.
+- passivedns-client (×1): **to the Inbox** as passivedns-client (race): Client for the PassiveDNS tool used to query passive DNS data during reconnaissance.
+- patchleaks $ PatchLeaks (×1): **to the Inbox** (judge unsure) as PatchLeaks (heisenbug): I cannot confirm this as a known security testing tool.
+- pdgmail (×1): **to the Inbox** (judge unsure) as pdgmail (race): I cannot confirm this as a known security testing tool.
+- peass-ng peass $ linpeas (×1): **to the Inbox** as PEASS-ng (leak): Privilege Escalation Awesome Scripts suite that includes linPEAS, used in pentests.
+- peepdf (×1): **to the Inbox** as peepdf (race): Python tool for analysing and inspecting malicious PDF files in security testing.
+- penetration-testing (×1): not an answer: This is a practice or category, not a named software tool.
+- php-cgi $ php-cgi.default (×1): not an answer: PHP's CGI binary is a language runtime component, not a security testing tool.
+- php-defaults libapache2-mod-php (×1): not an answer: These are Debian packages for PHP integration, not security testing tools.
+- php-dev $ php-config.default (×1): not an answer: PHP development headers and config helper, not a security testing tool.
+- php-phpdbg $ phpdbg.default (×1): not an answer: phpdbg is PHP's debugger, not a security testing tool.
+- php-vulnerability-hunter (×1): **to the Inbox** (judge unsure) as php-vulnerability-hunter (race): I cannot confirm this as a known security testing tool.
+- plecost (×1): **to the Inbox** as plecost (race): WordPress fingerprinting and vulnerability scanner used in web application testing.
+- powerfuzzer (×1): **to the Inbox** as PowerFuzzer (race): Configurable web application fuzzer used in security testing.
+- powershell-empire $ powershell-empire (×1): the model's name 'PowerShell Empire' is already in the bank: Post-exploitation and red teaming framework built on PowerShell.
+- proxmark3 proxmark3 $ proxmark3 (×1): **to the Inbox** as Proxmark3 (leak): RFID and NFC research and hacking tool used in security testing.
+- proxychains-ng libproxychains4 (×1): **to the Inbox** as proxychains-ng (race): Tool that forces connections through proxy chains, widely used in pentesting.
+- proxychains4 $ proxychains4 (×1): **to the Inbox** as proxychains (race): Command for the proxychains tool that routes traffic through proxies during security testing.
+- proxystrike (×1): **to the Inbox** as ProxyStrike (race): Web proxy tool for security testing and vulnerability discovery.
+- pskracker pskracker $ pskracker (×1): **to the Inbox** (judge unsure) as pskracker (race): I cannot confirm this as a known security testing tool.
+- pull request (×1): not an answer: A GitHub workflow concept, not a software tool.
+- pyinstaller pyinstaller $ pyi-archive_viewer (×1): not an answer: PyInstaller is a Python packaging tool, not a security testing tool.
+- pyinstaller-hooks-contrib (×1): not an answer: A community hooks package for PyInstaller, a packaging tool with no security testing role.
+- pyrit (×1): **to the Inbox** as PyRIT (race): PyRIT is Microsoft's open-source Python Risk Identification Tool for red teaming generative AI systems.
+- python-defaults libpython-all-dbg (×1): not an answer: A Debian package name for Python debug libraries, not a security tool.
+- python-faraday faraday $ faraday (×1): **to the Inbox** as Faraday (leak): Faraday is a collaborative penetration testing IDE and vulnerability management platform.
+- python-google-streetview (×1): not an answer: A Python client library for the Google Street View API, not a security tool.
+- python-is-python3 $ pydoc (×1): not an answer: A Debian compatibility package and Python's documentation tool, neither used for security testing.
+- python-pip python3-pip $ pip (×1): not an answer: Python's package installer, not a security testing tool.
+- python-search-engine-parser (×1): not an answer: A Python library for parsing search engine results, not a security tool.
+- python-virtualenv python3-virtualenv $ virtualenv (×1): not an answer: A Python environment isolation tool with no security testing role.
+- python2-dbg $ python2-dbg (×1): not an answer: A debug build package for the Python 2 interpreter, not a security tool.
+- python2-dev $ python2-config (×1): not an answer: Python 2 development headers and config script, not a security tool.
+- python2-google-streetview (×1): not an answer: A Python 2 client library for the Google Street View API, not a security tool.
+- python2-minimal $ pyclean (×1): not an answer: The minimal Python 2 interpreter package and a cache-cleaning utility, not security tools.
+- python3-kismetcapturefreaklabszigbee (×1): not an answer: A Debian package for a Kismet Zigbee capture driver, a component rather than a standalone tool.
+- python3-kismetcapturertl433 (×1): not an answer: A Debian package for a Kismet RTL433 capture driver, a component rather than a standalone tool.
+- python3-kismetcapturertladsb (×1): not an answer: A Debian package for a Kismet RTL-SDR ADS-B capture driver, a component rather than a standalone tool.
+- python3-plaso $ plaso-image_export (×1): not an answer: Plaso is a digital forensics timeline tool, not one used for security testing or red teaming.
+- python3-samba $ samba-gpupdate (×1): not an answer: Samba's Python bindings and a Group Policy update utility, not penetration testing tools.
+- python3-wsgidav $ wsgidav (×1): not an answer: A WebDAV server library for Python, not a security testing tool.
+- pyv8 (×1): not an answer: A Python binding for the V8 JavaScript engine, not a security testing tool.
+- qemu-guest-agent $ qemu-ga (×1): not an answer: A virtualization guest agent for QEMU, not a security testing tool.
+- qemu-system-arm $ qemu-system-aarch64 (×1): not an answer: QEMU machine emulators for ARM, used for virtualization rather than security testing.
+- qemu-system-common $ qemu-pr-helper (×1): not an answer: QEMU common system files and a persistent reservation helper, not security testing tools.
+- qemu-system-mips $ qemu-system-mips (×1): not an answer: A QEMU machine emulator for MIPS, used for virtualization rather than security testing.
+- qemu-system-misc $ qemu-system-alpha (×1): not an answer: QEMU emulator binary for virtualization, not a security testing tool.
+- qemu-system-modules-opengl (×1): not an answer: Package of QEMU display modules, not a security testing tool.
+- qemu-system-modules-spice (×1): not an answer: Package of QEMU SPICE modules, not a security testing tool.
+- qemu-system-ppc $ qemu-system-powerpc (×1): not an answer: QEMU emulator binary for PowerPC, not a security testing tool.
+- qemu-system-riscv $ qemu-system-riscv32 (×1): not an answer: QEMU emulator binary for RISC-V, not a security testing tool.
+- qemu-system-s390x $ qemu-system-s390x (×1): not an answer: QEMU emulator binary for s390x, not a security testing tool.
+- qemu-system-sparc $ qemu-system-sparc (×1): not an answer: QEMU emulator binary for SPARC, not a security testing tool.
+- qemu-user $ qemu-aarch64 (×1): not an answer: QEMU user-mode emulator, not a security testing tool.
+- quark-engine $ freshquark (×1): **to the Inbox** as Quark Engine (heisenbug): Open-source Android malware analysis tool used in mobile security assessments.
+- radare2 libradare2-6.0.0t64 (×1): **to the Inbox** as radare2 (race): Reverse engineering framework widely used in security analysis and CTFs.
+- recoverjpeg $ recoverjpeg (×1): not an answer: JPEG file recovery tool for data recovery, not security testing.
+- registry-tools $ regdiff (×1): not an answer: Windows registry comparison utility, not a security testing tool.
+- requests python-requests-doc (×1): not an answer: Python HTTP library and its docs, not a security testing tool.
+- rfidiot (×1): **to the Inbox** as RFIDIOt (heisenbug): Python framework for RFID security testing, by Adam Laurie.
+- rifiuti2 $ rifiuti-vista (×1): not an answer: Recycle Bin forensic artifact parser, not a security testing tool.
+- rizin-cutter librizin-cutter-dev (×1): **to the Inbox** as Cutter (race): Graphical reverse engineering front end built on rizin.
+- robotstxt $ robots.txt-check (×1): not an answer: robots.txt parsing library, not a security testing tool.
+- robotstxt golang-github-temoto-robotstxt-dev (×1): not an answer: Go robots.txt parsing library, not a security testing tool.
+- routerkeygenpc $ routerkeygen (×1): **to the Inbox** as RouterKeygen (heisenbug): Tool that generates default WPA keys for certain routers, used in wireless security testing.
+- routersploit $ routersploit (×1): **to the Inbox** as RouterSploit (race): Exploitation framework for testing embedded and router devices.
+- rtlsdr-scanner (×1): not an answer: RTL-SDR radio spectrum scanner, not a security testing tool.
+- ruby-pedump $ pedump-ruby (×1): not an answer: PE file header dumper, not a security testing tool.
+- samba-common-bin $ dbwrap_tool (×1): not an answer: Samba administration utility package, not a security testing tool.
+- samba-testsuite $ gentest (×1): not an answer: Samba internal test suite, not a security testing tool.
+- sandi (×1): **to the Inbox** (judge unsure) as sandi (heisenbug): Not recognised as a named security testing tool.
+- sandsifter (×1): **to the Inbox** as sandsifter (heisenbug): A CPU instruction-set fuzzer used in x86 security research for finding undocumented instructions.
+- scapy python3-scapy $ scapy (×1): **to the Inbox** as Scapy (leak): A Python packet crafting and sniffing tool widely used in network penetration testing.
+- secure-socket-funneling-windows-binaries (×1): **to the Inbox** (judge unsure) as secure-socket-funneling-windows-binaries (race): I believe Secure Socket Funneling is a real Windows port-forwarding tool, but I can't confirm this name's details.
+- sendemail $ sendEmail (×1): not an answer: A general-purpose command-line email sender, not a security testing tool.
+- sleuthkit libsleuthkit-java (×1): not an answer: The Sleuth Kit is a digital forensics toolkit, not a penetration testing tool.
+- slimtoolkit $ slim-sensor (×1): not an answer: SlimToolkit is a container image minifier, not a security testing tool.
+- smartphone-pentest-framework (×1): **to the Inbox** as Smartphone Pentest Framework (heisenbug): A real open-source framework for penetration testing Android and iOS devices.
+- sniffjoke $ sj-commit-results (×1): **to the Inbox** as SniffJoke (heisenbug): A real traffic-manipulation tool for evading packet inspection, used in network security testing.
+- snmpd $ net-snmp-create-v3-user (×1): not an answer: snmpd is the Net-SNMP agent daemon, not a security testing tool.
+- snort snort $ appid_detector_builder.sh (×1): not an answer: Snort is a defensive intrusion detection system, not a penetration testing tool.
+- sparrow-wifi $ sparrow-wifi (×1): **to the Inbox** as Sparrow-wifi (heisenbug): A real Wi-Fi analyzer used in wireless security assessments.
+- sparta (×1): already added to the Inbox earlier in this run: A real network infrastructure penetration testing GUI tool by SecForce.
+- spectools (×1): **to the Inbox** as Spectools (heisenbug): A real Kismet suite of spectrum analysis tools for Wi-Fi Spy devices, used in wireless security assessments.
+- sprayingtoolkit $ atomizer (×1): **to the Inbox** as SprayingToolkit (heisenbug): A real password-spraying tool for attacking web and Microsoft services, used in penetration testing.
+- sslcaudit (×1): **to the Inbox** as sslcaudit (heisenbug): A real SSL/TLS client auditing tool used for security testing.
+- sslstrip (×1): **to the Inbox** as sslstrip (leak): A well-known man-in-the-middle tool by Moxie Marlinspike that downgrades HTTPS connections.
+- starkiller (×1): **to the Inbox** as Starkiller (heisenbug): A real graphical frontend for PowerShell Empire by BC Security, used for red teaming.
+- steghide steghide $ steghide (×1): **to the Inbox** as Steghide (leak): A real steganography tool used in CTFs and red team data-hiding.
+- stunnel stunnel $ stunnel (×1): not an answer: stunnel is a TLS wrapper for securing connections, not a penetration testing tool.
+- subversion libapache2-mod-svn (×1): not an answer: Subversion is a version control system, not a security tool.
+- subversion-tools $ fsfs-access-map (×1): not an answer: A Subversion administration utility, not a security testing tool.
+- tcpflow tcpflow $ tcpflow (×1): **to the Inbox** (judge unsure) as tcpflow tcpflow $ tcpflow (race): tcpflow is a real TCP flow recorder that is sometimes used in network analysis, but I'm unsure whether it counts as a testing tool.
+- tdb-tools $ tdbbackup.tdbtools (×1): not an answer: Samba TDB database utilities, not security testing tools.
+- testdisk photorec $ fidentify (×1): not an answer: TestDisk and PhotoRec are data recovery tools, not penetration testing tools.
+- tftp-hpa tftp-hpa $ tftp (×1): not an answer: A TFTP client and server for file transfer, not a security testing tool.
+- thc-ipv6 $ atk6-address6 (×1): **to the Inbox** as THC-IPv6 (leak): THC-IPv6 is a well-known IPv6 attack toolkit used in network penetration testing.
+- theharvester $ restfulHarvest (×1): the model's name 'theHarvester' is already in the bank: theHarvester is a standard OSINT reconnaissance tool used in penetration testing.
+- this guidance (×1): not an answer: This is page text, not a software tool.
+- tightvnc tightvncpasswd $ tightvncpasswd (×1): not an answer: TightVNC is remote-desktop software, not a security testing tool.
+- tightvncserver $ Xtightvnc (×1): not an answer: TightVNC server is remote-desktop software, not a security testing tool.
+- tinfoleak (×1): **to the Inbox** as Tinfoleak (race): Tinfoleak is an OSINT tool for gathering information on Twitter accounts, used in reconnaissance.
+- travispy (×1): not an answer: Travispy is a Python client for the Travis CI API, not a security tool.
+- u3-pwn (×1): **to the Inbox** as u3-pwn (heisenbug): u3-pwn is a niche tool for exploiting U3 smart USB drives, used in security testing.
+- ua-tester (×1): **to the Inbox** (judge unsure) as ua-tester (heisenbug): I do not recognise this as a security tool, so it goes to review.
+- ubertooth $ ubertooth-afh (×1): **to the Inbox** as Ubertooth (leak): Ubertooth is an open-source Bluetooth sniffing and testing tool used in wireless security research.
+- ubertooth libubertooth-dev (×1): the model's name 'Ubertooth' is **in the Inbox only: still rejected in play**: This is the Ubertooth tool's Debian package, used in Bluetooth security testing.
+- ubertooth-firmware-source (×1): **to the Inbox** as Ubertooth firmware (heisenbug): This is the firmware source for the Ubertooth Bluetooth security tool.
+- uhd-host $ rfnoc_image_builder (×1): not an answer: UHD is SDR driver software for USRP radios, not a penetration testing tool.
+- ultimate-facebook-scraper (×1): **to the Inbox** (judge unsure) as ultimate-facebook-scraper (race): I cannot confirm this is a security testing tool, so it goes to review.
+- unix-privesc-check (×1): **to the Inbox** as unix-privesc-check (race): unix-privesc-check is a pentestmonkey script that checks Unix systems for privilege escalation paths.
+- unrar-nonfree libunrar-dev (×1): not an answer: This is an archive extraction package, not a security testing tool.
+- util-linux bsdextrautils $ col (×1): not an answer: This is a general Linux utilities package, not a security testing tool.
+- util-linux-extra $ addpart (×1): not an answer: This is a general Linux utilities package, not a security testing tool.
+- vboot-kernel-utils $ futility (×1): not an answer: These are ChromeOS verified boot utilities, not a security testing tool.
+- vboot-utils $ chromeos-tpm-recovery (×1): not an answer: These are ChromeOS verified boot utilities, not a security testing tool.
+- vfeed (×1): **to the Inbox** (judge unsure) as vFeed (race): vFeed is a vulnerability correlation tool, which is borderline for penetration testing, so it goes to review.
+- vim-gui-common $ gvimtutor (×1): not an answer: This is the Vim editor package, not a security testing tool.
+- volafox (×1): **to the Inbox** (judge unsure) as Volafox (heisenbug): Volafox is a macOS memory forensics tool, which is borderline for penetration testing, so it goes to review.
+- volatility (×1): **to the Inbox** (judge unsure) as Volatility (npe): Volatility is a memory forensics framework, which is borderline for penetration testing, so it goes to review.
+- volatility / volatility3 (×1): the model's name 'Volatility' is **in the Inbox only: still rejected in play**: Volatility is a memory forensics framework, which is borderline for penetration testing, so it goes to review.
+- volatility3 (×1): not an answer: Volatility is a memory forensics framework, not a penetration testing tool.
+- web-cache-vulnerability-scanner (×1): already added to the Inbox earlier in this run: WCVS is a real Hackmanit tool for finding web cache poisoning and deception vulnerabilities.
+- web-cache-vulnerability-scanner $ wcvs (×1): the model's name 'Web Cache Vulnerability Scanner' is **in the Inbox only: still rejected in play**: WCVS is a real Hackmanit tool for finding web cache poisoning and deception vulnerabilities.
+- webhandler (×1): **to the Inbox** (judge unsure) as webhandler (heisenbug): I do not recognise this as a known security testing tool.
+- what-is-python python-dev-is-python3 $ pdb (×1): not an answer: This is a Debian package list, and pdb is the Python debugger, not a security tool.
+- wifipumpkin3 $ captiveflask (×1): **to the Inbox** as WiFi-Pumpkin3 (leak): WiFi-Pumpkin is a rogue access point framework used in wireless penetration testing.
+- wifitap (×1): **to the Inbox** as wifitap (heisenbug): wifitap is a Linux tool for tunnelling IP over 802.11 that is packaged in Kali for wireless testing.
+- windows-binaries $ windows-binaries (×1): not an answer: This is a package name, not a named security testing tool.
+- windows-exploit-suggester (×1): already added to the Inbox earlier in this run: A real GDSSecurity tool that suggests missing-patch exploits for a Windows host during testing.
+- winpr-utils $ winpr-hash (×1): not an answer: These are FreeRDP WinPR portability utilities, not penetration testing tools.
+- winpr3-utils winpr-hash3 $ winpr-makecert3 (×1): not an answer: These are FreeRDP WinPR portability utilities, not penetration testing tools.
+- winregfs $ fsck.winregfs (×1): not an answer: WinRegFS is a FUSE filesystem for the Windows registry, not a security testing tool.
+- wireshark libwireshark-data (×1): the model's name 'Wireshark' is already in the bank: Wireshark is a packet analyser widely used in network security testing.
+- wireshark-common $ capinfos (×1): the model's name 'Wireshark' is already in the bank: This is Wireshark's common package, and Wireshark is a packet analyser used in security testing.
+- wol-e (×1): **to the Inbox** (judge unsure) as wol-e (heisenbug): I am not certain this WordPress security tool exists under this name.
+- wordpress-exploit-framework (×1): already added to the Inbox earlier in this run: A real open-source tool by rastating for exploiting WordPress vulnerabilities in testing.
+- wpa-sycophant $ wpa_sycophant (×1): **to the Inbox** as WPA Sycophant (heisenbug): WPA Sycophant is a real tool for capturing WPA-Enterprise credentials during wireless testing.
+- wpa2-halfhandshake-crack (×1): **to the Inbox** as WPA2 Half Handshake Crack (race): A real open-source tool for cracking WPA2 passwords from a half handshake.
+- wsgidav python-wsgidav-doc (×1): not an answer: WsgiDAV is a WebDAV server library, not a security testing tool.
+- xpire-crossdomain-scanner (×1): **to the Inbox** (judge unsure) as xpire-crossdomain-scanner (heisenbug): I do not recognise this crossdomain.xml scanner well enough to confirm it.
+- xprobe (×1): **to the Inbox** as Xprobe2 (race): Xprobe2 is a real active OS fingerprinting tool used in penetration testing.
+- xtightvncviewer $ xtightvncviewer (×1): not an answer: This is a VNC client for remote desktop access, not a security testing tool.
+- yersinia (×1): **to the Inbox** as Yersinia (leak): Yersinia is a real layer 2 attack framework used in network penetration testing.
+- zonedb golang-github-zonedb-zonedb-dev (×1): not an answer: This is a Go timezone database package, not a security testing tool.

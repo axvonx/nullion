@@ -32,6 +32,8 @@ id: computer-pre-1960 · domain: hardware-security-history · status: draft
 - Whirlwind | Whirlwind I | MIT Whirlwind (auto)
 - Ferranti Mark 1 | Ferranti Mark I | Manchester Ferranti Mark 1 | Ferranti Mark 1 Star (auto)
 - LGP-30 | Librascope LGP-30 | Royal McBee LGP-30 (auto)
+- Complex Number Calculator (auto)
+- Setun (auto)
 
 ## Heisenbug
 - Z5 | Z5 (computer) | Zuse Z5 (auto)
@@ -79,9 +81,9 @@ id: computer-pre-1960 · domain: hardware-security-history · status: draft
 - ZRA 1 | Zeiss Rechenautomat 1 (auto)
 - Datatron | Datatron 205 (auto)
 - ALWAC III-E | Axel Wenner-Gren ALWAC III-E (auto)
-- Burroughs 220 (auto)
-- IBM 610 (auto)
-- UNIVAC 1102 (auto)
+- Burroughs 220 | Electrodata 220 (auto)
+- IBM 610 | IBM 610 Auto-Point (auto)
+- UNIVAC 1102 | ERA 1102 (auto)
 - UNIVAC 1105 (auto)
 - Remington Rand 409 | UNIVAC 60 (auto)
 - BIZMAC | RCA BIZMAC (auto)
@@ -141,6 +143,10 @@ id: computer-pre-1960 · domain: hardware-security-history · status: draft
 - TX-2 | Transistorized Experimental Computer Two (auto)
 - MOBIDIC | Mobile Digital Computer (auto)
 - Olivetti Elea | Elea 9003 (auto)
+- Bell Labs Model VI | Bell Labs Model 6 (auto)
+- BARK | Binär Aritmetisk Relä Kalkylator (auto)
+- M-20 (auto)
+- Philco Transac S-2000 | Transac S-2000 | Transac 2000 (auto)
 
 ## Bit Flip
 - CIFA-1 | CIFA (computer)
@@ -153,9 +159,3 @@ id: computer-pre-1960 · domain: hardware-security-history · status: draft
 - AN/FSQ-8 | AN/FSQ-8 Combat Control Central (suggested: heisenbug)
 - OSAGE (suggested: heisenbug)
 - XYZ | XYZ (computer) (suggested: heisenbug)
-- Complex Number Calculator (suggested: race)
-- Bell Labs Model VI (suggested: heisenbug)
-- BARK (suggested: heisenbug)
-- M-20 (suggested: heisenbug)
-- Setun (suggested: race)
-- Philco Transac S-2000 (suggested: heisenbug)

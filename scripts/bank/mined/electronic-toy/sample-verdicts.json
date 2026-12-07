@@ -1,102 +1,102 @@
 {
- "Crab Grab": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Single Game & Watch title; the parent product Game & Watch is the entry, individual software titles are out of scope."
- },
- "20Q": {
+ "Green House": {
   "member": true,
   "tier_ok": true,
-  "why": "Named handheld electronic game, listed in the scope examples and in the Handheld electronic games category; race fits."
+  "why": "Named Game & Watch LCD title (Game & Watch list source). Each unit is a whole chip-driven handheld, so the title names the toy. Obscure enough for heisenbug."
  },
- "LeapPad": {
+ "Tonies": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Electronic toys category source and article. Tonie audio figurines with an NFC-reading box are a known consumer brand, so memory leak is too deep."
+ },
+ "Giga Pet": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in scope as In (LeapFrog educational handheld/tablet toy); leak is plausible, perhaps slightly deep but acceptable."
+  "why": "Virtual pet in the Virtual pets and 1990s toys category sources. Matches the leak example. Giga Pets and Tiger Giga Pet are inflection or brand variants."
  },
  "Tickle Me Elmo": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in scope, chip-driven talking/vibrating plush; npe fits."
+  "why": "Talking toy in the 1990s toys category source. Matches the npe example."
  },
  "Game & Watch": {
   "member": true,
   "tier_ok": true,
-  "why": "Named in scope examples; Nintendo LCD handheld line; npe fits."
+  "why": "Brand of Handheld electronic games per the category source. Matches the npe example. Aliases are plain binding variants."
  },
- "Speak & Read": {
+ "Roboboa": {
   "member": true,
   "tier_ok": true,
-  "why": "Texas Instruments educational talker, Electronic toys category article; a lesser-known sibling of Speak & Spell, race fits."
+  "why": "Named robotic toy in the Robotic pets and Toy robots category sources, so it has product identity beyond the generic type. Race fits a specialist name."
  },
- "Electronic Quarterback": {
-  "member": true,
-  "tier_ok": false,
-  "why": "Valid scope example (Coleco handheld). Scope lists it as heisenbug, but it is a named 1978 LED game; tier is arguably deeper than race."
- },
- "Rain Shower": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Individual Game & Watch title, a single software/game title, not the product line."
- },
- "LeapFrog Tag": {
+ "Donkey Kong Circus": {
   "member": true,
   "tier_ok": true,
-  "why": "Named LeapFrog electronic reading pen toy, in Electronic toys category; race plausible."
+  "why": "Game & Watch title in the List of Game & Watch games source. Each unit is a whole handheld toy. Obscure, so heisenbug fits."
+ },
+ "Sifteo Cubes": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Programmable chip-driven toy cubes in the Electronic toys and Handheld electronic games category sources. Race fits."
+ },
+ "Judge": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Game & Watch title in the List of Game & Watch games source. Heisenbug fits a niche title."
+ },
+ "My Friend Cayla": {
+  "member": true,
+  "tier_ok": true,
+  "why": "App-linked interactive doll with onboard electronics in the Electronic toys category source. Race is plausible for a specialist name."
  },
  "Teddy Ruxpin": {
   "member": true,
   "tier_ok": true,
-  "why": "Named animatronic talking bear with tape-driven electronics; scope examples place it at npe."
+  "why": "Talking toy in the 1990s toys and Hasbro products category sources. Matches the npe example. Aliases are variants."
  },
- "Watchimals": {
+ "Donkey Kong II": {
   "member": true,
   "tier_ok": true,
-  "why": "Hasbro/Spin Master-style electronic toy line in Electronic toys category; obscure so heisenbug fits."
+  "why": "Game & Watch title in the List of Game & Watch games source. Obscure, so heisenbug fits."
  },
- "Teen Talk Barbie": {
+ "Nintendo Mini Classics": {
   "member": true,
   "tier_ok": true,
-  "why": "Chip-driven talking doll with a named product identity, 1992; race fits."
+  "why": "Product line in the Handheld electronic games category source. It is a handheld LCD toy line, not a console. Heisenbug fits."
  },
- "Vermin": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Individual Game & Watch title, a single game, not the product line."
- },
- "Safebuster": {
-  "member": false,
-  "tier_ok": true,
-  "why": "Individual Game & Watch title, a single game, not the product line."
- },
- "Pixter": {
+ "Speak & Read": {
   "member": true,
   "tier_ok": true,
-  "why": "Fisher-Price LCD handheld toy with cartridges for kids, named product; race fits."
+  "why": "Educational talker in the Electronic toys and Educational toys category sources. Matches the Speak & Spell family. Race fits. Speak and Read is a punctuation alias."
  },
- "Pleo": {
+ "Astro Wars": {
   "member": true,
   "tier_ok": true,
-  "why": "Robotic toy dinosaur pet with onboard chip, named product; leak/race plausible."
+  "why": "Handheld electronic game in the Handheld electronic games category source. Heisenbug fits."
  },
- "Dungeons & Dragons Computer Fantasy Game": {
+ "Donkey Kong Hockey": {
   "member": true,
   "tier_ok": true,
-  "why": "Mattel 1981 handheld electronic game, in Handheld electronic games category; race fits."
+  "why": "Game & Watch title in the List of Game & Watch games source. Heisenbug fits."
  },
- "R-Zone": {
+ "Tandy-12": {
   "member": true,
   "tier_ok": true,
-  "why": "Tiger Electronics handheld game system, a toy-line LCD handheld; obscure, so heisenbug is acceptable."
+  "why": "Listed in the Handheld electronic games category source. Heisenbug fits a deep-cut device."
  },
- "AIBO": {
+ "Gold Cliff": {
   "member": true,
   "tier_ok": true,
-  "why": "Sony robotic pet with onboard computer, sold as an entertainment robot toy; leak plausible."
+  "why": "Game & Watch title in the List of Game & Watch games source. Heisenbug fits."
  },
- "Roboreptile": {
+ "Skannerz": {
   "member": true,
   "tier_ok": true,
-  "why": "WowWee robotic toy reptile with chip, named product; race fits."
+  "why": "Electronic toy in the Electronic toys and Handheld electronic games category sources. Race fits a specialist name."
+ },
+ "Poo-Chi": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Robotic dog virtual pet in the Virtual pets and Hasbro products category sources. Memory leak fits a fan-known name."
  }
 }

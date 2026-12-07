@@ -1,21 +1,52 @@
 {
  "chess-engine": [
   {
-   "name": "Chesmac",
+   "name": "Hydra",
+   "aliases": [
+    "Hydra (chess)"
+   ],
+   "judge": "leak"
+  },
+  {
+   "name": "Mephisto",
+   "aliases": [
+    "Mephisto (chess computer)"
+   ],
+   "judge": "race"
+  },
+  {
+   "name": "ChipTest",
    "aliases": [],
-   "judge": "heisenbug"
+   "judge": "race"
+  },
+  {
+   "name": "Cray Blitz",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "ChessMachine",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "Pocket Fritz",
+   "aliases": [],
+   "judge": "race"
   },
   {
    "name": "Chess (Dietrich Prinz)",
-   "aliases": [
-    "Prinz's program",
-    "Dietrich Prinz's chess program"
-   ],
+   "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
   },
   {
-   "name": "Video Chess",
+   "name": "Brains in Bahrain",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "Nolot",
    "aliases": [],
    "judge": "heisenbug",
    "confidence": "low"
@@ -24,7 +55,22 @@
  "_samename": {
   "folded": {},
   "joined": [],
-  "decisions": []
+  "decisions": [
+   {
+    "a": "Fritz",
+    "b": "Pocket Fritz",
+    "score": 1.05,
+    "vetted": "different",
+    "same": false
+   },
+   {
+    "a": "Deep Thought",
+    "b": "Mephisto",
+    "score": 0.22,
+    "vetted": null,
+    "same": false
+   }
+  ]
  },
  "_context": {
   "chess-engine": [

@@ -1,0 +1,600 @@
+# Missed-guess triage: win32-api-function.md (2026-12-07)
+
+## win32-api-function · Name a Windows API function
+
+- 4ade15926ba7512b2d53949225e94049b899a8d4 (×1): not an answer: This is a hash string, not a function name.
+- A Functions (×1): not an answer: This is a page or category heading, not a function.
+- AI Disclaimer (×1): not an answer: This is site text, not a function.
+- About This Site (×1): not an answer: This is site navigation text, not a function.
+- Accessibility (×1): not an answer: This is a feature area, not an exported function.
+- Active Directory Domain Services (×1): not an answer: This is a Windows server role, not a function.
+- Active Directory Service Interfaces (×1): not an answer: ADSI is a COM interface set, not a single exported function name.
+- Activity Coordinator (×1): not an answer: This is a service or component name, not a function.
+- AllJoyn (×1): not an answer: AllJoyn is a messaging framework, not a function.
+- Application Recovery and Restart (×1): not an answer: This is a feature name, not a function; its functions are named separately.
+- Authentication (×1): not an answer: This is a general concept, not a function.
+- Authorization (×1): not an answer: This is a general concept, not a function.
+- B Functions (×1): not an answer: This is a page or category heading, not a function.
+- Background Intelligent Transfer Service (×1): not an answer: This is a Windows service, not a function.
+- Backup (×1): not an answer: This is a general concept; the actual functions are BackupRead and similar names.
+- Bind Link (×1): not an answer: No Windows API function by this name exists.
+- Blog (×1): not an answer: This is site text, not a function.
+- Bluetooth (×1): not an answer: This is a technology name; the Bluetooth API functions have specific names.
+- Boot Configuration Data WMI Provider (×1): not an answer: This is a WMI provider, not a function.
+- Buttons (×1): not an answer: This is a UI concept, not a function.
+- C Functions (×1): not an answer: This is a page or category heading, not a function.
+- COM (×1): not an answer: COM is a technology, not a function.
+- COM+ (×1): not an answer: COM+ is a technology, not a function.
+- Carets (×1): not an answer: This is a plural concept; the caret functions are named like CreateCaret.
+- Certificate Enrollment (×1): not an answer: This is a feature name, not a function.
+- Clipboard (×1): not an answer: A clipboard area, not a function; the functions are OpenClipboard and GetClipboardData.
+- Combo Boxes (×1): not an answer: A control type, not a function.
+- Common Controls (×1): not an answer: A control library (comctl32), not a function.
+- Common Dialog Boxes (×1): not an answer: A category of dialogs (comdlg32), not a function.
+- Communications Resources (×1): not an answer: A documentation topic, not a function.
+- Compression API (×1): not an answer: An API family name, not a single function.
+- Conditions apply (×1): not an answer: Page text, not a function.
+- Consoles (×1): not an answer: A category of console APIs, not a function.
+- Consumer Health Privacy (×1): not an answer: A privacy law term, not a Windows API.
+- Contribute (×1): not an answer: A generic word, not a function.
+- Core Audio (×1): not an answer: An audio API family, not a single function.
+- Cryptographic Next Generation (×1): not an answer: The CNG API family, not a single function.
+- Cryptography (×1): not an answer: A general field, not a function.
+- Cursors (×1): not an answer: A resource type, not a function.
+- D Functions (×1): not an answer: Not a function name.
+- Dark (×1): not an answer: Not a function name.
+- Data Backup (×1): not an answer: A generic concept, not a Windows API function.
+- Data Backup Backup (×1): not an answer: Not a function name.
+- Data Deduplication (×1): not an answer: A Windows feature, not a function.
+- Data Exchange (×1): not an answer: A general category (DDE, OLE), not a function.
+- Debugging (×1): not an answer: A general activity, not a function.
+- Desktop Window Manager (×1): not an answer: A component (dwm), not a function.
+- Developer License (×1): not an answer: A licensing term, not a function.
+- Device Access (×1): not an answer: A general concept, not a function.
+- Device Management (×1): not an answer: A general concept, not a function.
+- Diagnostics (×1): not an answer: A broad category of tools and features, not a named exported function.
+- Dialog Boxes (×1): not an answer: A UI concept; the related functions are named DialogBox and similar, not this phrase.
+- Direct Manipulation (×1): not an answer: A Windows input and touch API area, not a single function.
+- Direct2D (×1): not an answer: A graphics API, not a function.
+- DirectComposition (×1): not an answer: A composition API, not a function.
+- DirectMusic (×1): not an answer: A former DirectX audio API, not a function.
+- DirectShow (×1): not an answer: A multimedia framework, not a function.
+- DirectSound (×1): not an answer: An audio API; its functions are named like DirectSoundCreate, so the bare name is not one.
+- DirectWrite (×1): not an answer: A text API, not a function.
+- DirectX (×1): not an answer: A family of APIs, not a function.
+- Directory Management (×1): not an answer: A category of file-system functions, not one function.
+- Directory Services (×1): not an answer: A service or technology, not a function.
+- Directory Services Active Directory Domain Services (×1): not an answer: A server role and product name, not a function.
+- Disk Management (×1): not an answer: A administrative tool, not a function.
+- Distributed File System (×1): not an answer: A file-sharing technology, not a function.
+- Distributed File System Replication (×1): not an answer: A replication service, not a function.
+- Distributed Transaction Coordinator (×1): not an answer: A service (MSDTC), not a function.
+- Domain Name System (×1): not an answer: A network protocol and service, not a function.
+- Dynamic Data Exchange (×1): not an answer: A messaging protocol (DDE), not a function.
+- Dynamic Data Exchange Management (×1): not an answer: A library or protocol area, not a function.
+- Dynamic Host Configuration Protocol (×1): not an answer: A network protocol, not a function.
+- Dynamic-Link Libraries (×1): not an answer: A file format and mechanism, not a function.
+- E Functions (×1): not an answer: Not a function name; it is a vague grouping.
+- Edit Controls (×1): not an answer: A UI control class, not a function.
+- Enhanced Storage (×1): not an answer: A storage feature and API area, not a function.
+- Error Handling (×1): not an answer: A documentation topic heading, not a function; the actual functions (e.g. GetLastError) are named individually.
+- Event Logging (×1): not an answer: A feature area, not a function name; individual functions such as ReportEvent are separate.
+- Event Tracing (×1): not an answer: The name of the ETW subsystem, not a function; its functions are things like StartTrace and EventWrite.
+- Extensible Authentication Protocol (×1): not an answer: A network authentication protocol (EAP), not a function.
+- Extensible Authentication Protocol Host (×1): not an answer: A host component for EAP, not a function.
+- Extensible Storage Engine (×1): not an answer: A database engine (ESE/esent.dll), not a function.
+- F Functions (×1): not an answer: An index page of documentation, not a function.
+- Failover Clusters (×1): not an answer: A Windows Server clustering feature, not a function name.
+- Fax Service (×1): not an answer: A Windows service, not a function.
+- File Server Resource Manager (×1): not an answer: A Windows Server management tool and feature, not a function.
+- Files and I/O (×1): not an answer: A documentation category heading, not a function.
+- Function Discovery (×1): not an answer: A Windows discovery subsystem (FDPHost), not a function.
+- Functions by Category (×1): not an answer: A documentation index page, not a function.
+- Functions by Release (×1): not an answer: A documentation index page, not a function.
+- G Functions (×1): not an answer: A documentation index page, not a function.
+- GDI+ (×1): not an answer: A graphics library (gdiplus.dll), not a single function.
+- Games Explorer (×1): not an answer: A former Windows shell feature, not a function.
+- Get Connected Wizard (×1): not an answer: A Windows setup wizard, not a function.
+- Gitiles (×1): not an answer: Google's Git web viewer, not a Windows API.
+- Globalization Services (×1): not an answer: A documentation category heading, not a function.
+- Graphics (×1): not an answer: A broad category, not a function.
+- Graphics Device Interface (×1): not an answer: The GDI subsystem (gdi32), not a single function.
+- Group Policy (×1): not an answer: A Windows configuration feature, not a function.
+- H Functions (×1): not an answer: A documentation index page, not a function.
+- HTTP Server (×1): not an answer: The HTTP Server API family (http.sys), not a single function.
+- Handle and Objects (×1): not an answer: This is a Windows documentation topic about handles and kernel objects, not a function.
+- Hardware Counter Profiling (×1): not an answer: This is a profiling feature or tool concept, not an exported function.
+- Hardware Requirement Evaluator (×1): not an answer: This is a compatibility-check tool (hwreqchk), not a function name.
+- Header Controls (×1): not an answer: This is a common control class, not a function.
+- Help API (×1): not an answer: This is a general API area, not a named function.
+- High DPI (×1): not an answer: This is a display-scaling concept, not a function.
+- High contrast (×1): not an answer: This is an accessibility setting, not a function, though it is set via SystemParametersInfo.
+- Hooks (×1): not an answer: This is a concept; the related functions are named SetWindowsHookEx and similar.
+- I Functions (×1): not an answer: This is not a function name.
+- IP Helper (×1): not an answer: This names the IP Helper API library (iphlpapi), not a single function.
+- IPv6 Internet Connection Firewall (×1): not an answer: This is an old firewall feature name, not a function.
+- Icons (×1): not an answer: This is a concept; the related functions are named LoadIcon and similar.
+- Image Mastering (×1): not an answer: This names the IMAPI disc-burning API, not a function.
+- Ink input (×1): not an answer: This is a pen-input feature, not a function.
+- Input Feedback Configuration (×1): **to the Inbox** (judge unsure) as Input Feedback Configuration (heisenbug): This may name a touch/pen feedback configuration function, but I cannot confirm an exact exported name.
+- Interaction Context (×1): not an answer: This names the interaction-context API; the exported functions are named CreateInteractionContext and similar.
+- Internet Connection Sharing and Firewall (×1): not an answer: This is a networking feature or service name, not a function.
+- Interprocess Communications (×1): not an answer: This is a general concept, not a function.
+- IrDA (×1): not an answer: This names the infrared networking API, not a function.
+- J Functions (×1): not an answer: This is not a function name.
+- K Functions (×1): not an answer: This is not a function name.
+- Kernel Transaction Manager (×1): not an answer: This is a component name; its functions have names like CreateTransaction.
+- Keyboard Accelerators (×1): not an answer: This is a feature concept; the related function is TranslateAccelerator.
+- Keyboard Input (×1): not an answer: This is a general concept, not a function.
+- L Functions (×1): not an answer: This is not a function name.
+- Last updated on 2010-03-25 (×1): not an answer: Page metadata text, not a function.
+- Last updated on 2023-03-15 (×1): not an answer: Page metadata text, not a function.
+- Legacy User Interaction (×1): not an answer: A documentation category heading, not a function.
+- Legacy User Interaction Touch Input (×1): not an answer: A documentation section heading, not a function.
+- Light (×1): not an answer: No Windows API function by this name.
+- List Boxes (×1): not an answer: A documentation category for a control type, not a function.
+- List-View Controls (×1): not an answer: A documentation category for a control type, not a function.
+- Location (×1): not an answer: No Windows API function by this name.
+- M Functions (×1): not an answer: A documentation index heading, not a function.
+- MS-CHAP Password Management (×1): not an answer: A documentation topic, not a function.
+- Mailslots (×1): not an answer: An IPC mechanism category, not a function.
+- Management Information Base (×1): not an answer: An SNMP data concept, not a function.
+- MapLS (×1): **to the Inbox** as MapLS (heisenbug): A KERNEL32 export used for 16-bit thunking of selector/pointer mapping.
+- MapSL (×1): **to the Inbox** as MapSL (heisenbug): A KERNEL32 export used for 16-bit thunking of selector/pointer mapping.
+- Media Streaming (×1): not an answer: A documentation category, not a function.
+- Memory Management (×1): not an answer: A documentation category, not a function.
+- Menus (×1): not an answer: A documentation category, not a function.
+- Message Queuing (×1): not an answer: A technology name (MSMQ), not a function.
+- Messages and Message Queues (×1): not an answer: A documentation category, not a function.
+- Microsoft ActiveX Data Objects (×1): not an answer: A technology name (ADO), not a function.
+- Microsoft BizTalk Server (×1): not an answer: A product name, not a function.
+- Microsoft Management Console (×1): not an answer: A product name, not a function.
+- Microsoft Media Foundation (×1): not an answer: An API family name, not a function.
+- Microsoft OLE DB (×1): not an answer: A technology name, not a function.
+- Microsoft Open Database Connectivity (×1): not an answer: A technology name (ODBC), not a function.
+- Microsoft TV Technologies (×1): not an answer: A product or SDK family, not a function.
+- Microsoft UDDI SDK (×1): not an answer: An SDK, not a function.
+- Microsoft Virtual Server (×1): not an answer: A virtualization product, not a function.
+- Mobile Broadband (×1): not an answer: A technology area, not a function.
+- Monitor Configuration (×1): not an answer: A category of DDC/CI functions, not a single function.
+- Mouse Input (×1): not an answer: A category or concept, not a function.
+- Multilingual User Interface (×1): not an answer: The MUI feature area, not a single function.
+- Multiple Display Monitors (×1): not an answer: A feature area of the API, not a function.
+- N Functions (×1): not an answer: Not a function name.
+- NPXEMULATORTABLE (×1): not an answer: A data table symbol used for x87 emulation, not a function.
+- NTDLL (×1): not an answer: The name of a DLL, not a function.
+- NTDLL versions (×1): not an answer: A version listing, not a function.
+- National Language Support (×1): not an answer: The NLS feature area, not a function.
+- Native Wifi (×1): not an answer: The Native Wi-Fi API family, not a single function.
+- NetShell (×1): not an answer: A command-line tool (netsh), not a function.
+- Network Access Protection (×1): not an answer: A security feature, not a function.
+- Network Address Translation (×1): not an answer: A networking concept, not a function.
+- Network Diagnostics Framework (×1): not an answer: A framework, not a function.
+- Network Dynamic Data Exchange (×1): not an answer: A legacy protocol name, not a function.
+- Network List Manager (×1): not an answer: A COM component, not a function.
+- Network Load Balancing Provider (×1): not an answer: A feature component, not a function.
+- Network Management (×1): not an answer: A broad category, not a function.
+- Network Monitor (×1): not an answer: A tool, not a function.
+- Network Policy Server Extensions (×1): not an answer: A server feature, not a function.
+- Network Share Management (×1): not an answer: A category of Net* functions, not a single function.
+- Networking (×1): not an answer: A broad Windows feature area, not a single exported function.
+- O Functions (×1): not an answer: Not a function name; it is a placeholder-like string.
+- Office MAPI (×1): not an answer: Refers to a messaging API family, not a named exported function.
+- Offline Files (×1): not an answer: A Windows feature for offline file access, not a function.
+- OpenGL (×1): not an answer: A graphics API; its functions are gl*/wgl*, so the name itself is not a function.
+- Operation Recorder (×1): not an answer: Not a known Windows API function.
+- P Functions (×1): not an answer: Not a function name; it is a placeholder-like string.
+- PK16FNF (×1): **to the Inbox** (judge unsure) as PK16FNF (heisenbug): Unrecognised name that may be an obscure Windows-internal symbol; needs review.
+- Packaging (×1): not an answer: A Windows app-packaging feature area, not a function.
+- Parental Controls (×1): not an answer: A Windows feature, not a function.
+- Peer-to-Peer (×1): not an answer: A networking concept/feature family, not a function.
+- Performance Counters (×1): not an answer: A category of counters exposed via PDH functions, not a single function.
+- Performance Logs and Alerts (×1): not an answer: A Windows service/feature, not a function.
+- Picture Acquisition (×1): not an answer: A descriptive feature area (WIA), not a function.
+- Pipes (×1): not an answer: A general IPC mechanism; the functions are CreateNamedPipe etc., not 'Pipes'.
+- PnP-X Association Database (×1): not an answer: A database/feature name, not a function.
+- Pointer Device Input Stack (×1): not an answer: An architectural component, not a function.
+- Pointer Input Messages and Notifications (×1): not an answer: A category of window messages, not a function.
+- Power Management (×1): not an answer: A feature area; individual functions such as SetSuspendState exist but this name is not one.
+- Previous Versions (×1): not an answer: A Windows feature (shadow copies), not a function.
+- Print Document Package (×1): not an answer: An XPS print format/concept, not a function.
+- Print Schema Specification (×1): not an answer: A specification document, not a function.
+- Print Spooler (×1): not an answer: A Windows service, not a function.
+- Print Ticket (×1): not an answer: A print-settings data format, not a function.
+- Printing (×1): not an answer: A general feature area, not a function.
+- Printing Print Spooler (×1): not an answer: Print Spooler is a Windows service, and the rest is not a function name.
+- Privacy (×1): not an answer: Privacy is a settings category, not a Windows API function.
+- Process Snapshotting (×1): not an answer: This names an API feature area; it does not name a single exported function.
+- Process Status (×1): not an answer: Process Status is the PSAPI library's name, not a function.
+- Processes (×1): not an answer: Processes is a generic concept, not a function.
+- Progress Bars (×1): not an answer: Progress bars are a common control, not an exported function.
+- Property Sheets (×1): **to the Inbox** as PropertySheet (race): PropertySheet is the comctl32 function that displays property sheets.
+- Q Functions (×1): not an answer: There is no Windows API family called Q Functions.
+- Quality of Service (×1): not an answer: Quality of Service is a concept; the QOS API has no function with this name.
+- R Functions (×1): not an answer: There is no Windows API family called R Functions.
+- Radial controller input (×1): not an answer: The radial controller API is a WinRT class interface, not an exported function.
+- Raw Input (×1): not an answer: Raw Input names an API area covering several functions, not one specific function.
+- Registry (×1): not an answer: Registry is a system store; the API has many Reg* functions, none named Registry.
+- Remote Desktop Services (×1): not an answer: Remote Desktop Services is a Windows Server role, not a function.
+- Remote Differential Compression (×1): not an answer: Remote Differential Compression is a component, not a single exported function.
+- Remote Installation Service (×1): not an answer: Remote Installation Service is a Windows Server role, not a function.
+- Remote Procedure Call (×1): not an answer: Remote Procedure Call is a mechanism; the API has many Rpc* functions, none named that.
+- Restart Manager (×1): not an answer: Restart Manager is an API family with several Rm* functions, not one function.
+- Rich Edit Controls (×1): not an answer: Rich Edit controls are window classes, not exported functions.
+- Routing and Remote Access Service (×1): not an answer: Routing and Remote Access Service is a Windows service, not a function.
+- S Functions (×1): not an answer: There is no Windows API family called S Functions.
+- SMB Management (×1): not an answer: SMB Management names a management area, not a function.
+- SMapLS (×1): **to the Inbox** (judge unsure) as SMapLS (heisenbug): I cannot confirm this name as an exported Windows function.
+- SSCall (×1): **to the Inbox** (judge unsure) as SSCall (heisenbug): I do not recognise this name as a Windows API function.
+- Scroll Bars (×1): not an answer: Scroll bars are a common control, not an exported function.
+- Security WMI Providers (×1): not an answer: This is a WMI provider category, not an exported function.
+- Security and Identity (×1): not an answer: This is a documentation category heading, not a function.
+- Sensors (×1): not an answer: This names a technology area (Sensor API), not a function.
+- Services (×1): not an answer: This is a general concept, not a named exported function.
+- Settings Management Infrastructure (×1): not an answer: This is an MDM/WMI infrastructure name, not a function.
+- Side-by-side Assemblies (×1): not an answer: This is a side-by-side (SxS) assembly concept, not a function.
+- Simple Network Management Protocol (×1): not an answer: This is a network protocol name, not a function (the SNMP API functions have their own names).
+- Software Inventory Logging (×1): not an answer: This is a feature name, not a function.
+- Software Licensing (×1): not an answer: This is a feature/service name, not a function.
+- Static Controls (×1): not an answer: This refers to the STATIC window control class, not a function.
+- Strings (×1): not an answer: This is a generic data type term, not a function.
+- Structured Exception Handling (×1): not an answer: This is an exception mechanism, not a single exported function.
+- Synchronization (×1): not an answer: This is a category of synchronization primitives, not a function.
+- System Event Notification Service (×1): not an answer: This is a Windows service name (SENS), not a function.
+- System Monitor (×1): not an answer: This is a tool name (Performance Monitor), not a function.
+- System Restore (×1): not an answer: This is a Windows feature, not a function.
+- System Services (×1): not an answer: This is a general category, not a named function.
+- System Shutdown (×1): not an answer: This is a concept; the actual functions are named ExitWindowsEx and InitiateSystemShutdown.
+- System administration (×1): not an answer: This is a general activity, not a function.
+- T Functions (×1): not an answer: This is not a recognised named function; it reads as a vague category.
+- TPM Base Services (×1): not an answer: This is the TBS service name, not a function (its functions are Tbsi_* names).
+- Table of Contents (×1): not an answer: This is a documentation term, not a function.
+- Task Scheduler (×1): not an answer: This is a service/API name, not a function.
+- Telephony Application Programming Interfaces (×1): not an answer: This is the TAPI API family name, not a function.
+- Terminal Services (×1): not an answer: This is the former name of the Remote Desktop Services feature, not a function.
+- Terms (×1): not an answer: A general word, not a Windows API function.
+- Terms of Use (×1): not an answer: Legal page text, not a function.
+- Text Services Framework (×1): not an answer: A framework name, not a single exported function.
+- Threads (×1): not an answer: A general concept, not a named function.
+- Time (×1): not an answer: A general word, not a named function.
+- Time Provider (×1): not an answer: A Windows time service component, not a function.
+- Timers (×1): not an answer: A category of timer functions, not a single named function.
+- Tool Help (×1): not an answer: A library name (Tool Help), not a function; its functions are named individually.
+- Toolbars (×1): not an answer: A control type, not a function.
+- Tooltips (×1): not an answer: A control type, not a function.
+- Touch Hit Testing (×1): not an answer: A feature area of touch input, not a function.
+- Touch Injection (×1): not an answer: A feature name; the function is InjectTouchInput, which the guess does not name.
+- Touch Input (×1): not an answer: A feature area of touch handling, not a function.
+- Trackbars (×1): not an answer: A control type, not a function.
+- Trademarks (×1): not an answer: Legal page text, not a function.
+- Transactional NTFS (×1): not an answer: A file system feature, not a single function.
+- Tree-View Controls (×1): not an answer: A control type, not a function.
+- U Functions (×1): not an answer: An alphabetical index heading, not a function name.
+- UPnP (×1): not an answer: A protocol family, not a named function.
+- UnMapLS (×1): **to the Inbox** as UnMapLS (heisenbug): A kernel32 export that undoes MapLS, used for 16-bit thunking and largely undocumented.
+- User Access Logging (×1): not an answer: A Windows server feature, not a function.
+- User Interaction (×1): not an answer: A general concept, not a named function.
+- User Interaction Direct Manipulation (×1): not an answer: A feature name, not a function.
+- User Interface elements (×1): not an answer: A general category of UI controls, not a function.
+- V Functions (×1): not an answer: An alphabetical index heading, not a function name.
+- Virtual Disk Service (×1): not an answer: It is a Windows service, not an exported function.
+- Virtual Hard Disk (×1): not an answer: It names a disk image file format, not a function.
+- Volume Management (×1): not an answer: It is a general area of functionality, not a function.
+- Volume Shadow Copy (×1): not an answer: It names a snapshot technology (VSS), not a function.
+- W Functions (×1): not an answer: It is a documentation grouping of A/W function variants, not a function.
+- WPF Bitmap Effects (×1): not an answer: It is a WPF .NET class group, not a Windows API function.
+- Wait Chain Traversal (×1): not an answer: It is the name of an API section; its functions (e.g. GetThreadWaitChain) are distinct.
+- Web Services on Devices (×1): not an answer: It is a device discovery protocol (WSD), not a function.
+- WebDAV (×1): not an answer: It is a protocol, not a function.
+- WebSocket Protocol Component (×1): not an answer: It is a component name, not a function.
+- What’s New? (×1): not an answer: It is page text, not a function.
+- Window Classes (×1): not an answer: It is a programming concept, not a function.
+- Window Procedures (×1): not an answer: It is a concept (WindowProc callbacks), not a named function.
+- Window Properties (×1): not an answer: It is a documentation topic; the functions are SetProp and GetProp.
+- Windows (×1): not an answer: It is the operating system name, not a function.
+- Windows 10 (×1): not an answer: It is an OS version, not a function.
+- Windows 2000 and SP1 (×1): not an answer: It is a version/compatibility label, not a function.
+- Windows 7 and SP1 (×1): not an answer: It is a version/compatibility label, not a function.
+- Windows 8 (×1): not an answer: It is an OS version, not a function.
+- Windows 8.1 and Update (×1): not an answer: It is a version/compatibility label, not a function.
+- Windows Animation Manager (×1): not an answer: It is a UI animation component, not a function.
+- Windows Biometric Framework (×1): not an answer: It is a subsystem, not a function.
+- Windows Color System (×1): not an answer: It is a color management subsystem, not a function.
+- Windows Connect Now (×1): not an answer: It is a configuration technology, not a function.
+- Windows Connection Manager (×1): not an answer: It is a component, not a function.
+- Windows Data Access Components (×1): not an answer: A data-access component suite (MDAC), not a function.
+- Windows Defender WMI v2 (×1): not an answer: A Defender WMI provider interface, not a function.
+- Windows Deployment Services (×1): not an answer: A server role, not a function.
+- Windows Desktop Sharing (×1): not an answer: A remote-desktop feature, not a function.
+- Windows Error Reporting (×1): not an answer: A subsystem, not a function name.
+- Windows Event Log (×1): not an answer: A logging service, not a function name.
+- Windows Filtering Platform (×1): not an answer: A networking subsystem, not a function.
+- Windows Firewall with Advanced Security (×1): not an answer: A firewall product component, not a function.
+- Windows Gadget Platform (×1): not an answer: A former sidebar platform, not a function.
+- Windows Genuine Advantage (×1): not an answer: A validation program, not a function.
+- Windows HTTP Services (×1): not an answer: A service family (WinHTTP), not a function name.
+- Windows Image Acquisition (×1): not an answer: A scanner and camera service, not a function.
+- Windows Imaging Component (×1): not an answer: A COM imaging framework, not a function.
+- Windows Installer (×1): not an answer: An installation service, not a function.
+- Windows Internet (×1): not an answer: A vague reference to WinINet, not a function name.
+- Windows Kernel Exports (×1): not an answer: A category of kernel exports, not a specific function.
+- Windows Management Infrastructure (×1): not an answer: A management framework, not a function.
+- Windows Management Instrumentation (×1): not an answer: A management framework (WMI), not a function.
+- Windows Media Audio and Video Codec and DSP (×1): not an answer: A codec and DSP component, not a function.
+- Windows Media Center (×1): not an answer: A media application, not a function.
+- Windows Media Device Manager (×1): not an answer: A device-management component, not a function.
+- Windows Media Format (×1): not an answer: A file-format SDK, not a function.
+- Windows Media Library Sharing Services (×1): not an answer: A sharing service, not a function.
+- Windows Media Player (×1): not an answer: An application, not a function.
+- Windows Media Rights Manager (×1): not an answer: A DRM component, not a function.
+- Windows Media Services (×1): not an answer: A server role and product name, not an exported function.
+- Windows Messaging (×1): not an answer: A messaging subsystem or product name, not a function.
+- Windows Movie Maker (×1): not an answer: A consumer application, not a function.
+- Windows Multimedia (×1): not an answer: A umbrella API family name, not a single exported function.
+- Windows NT 3.10 and SP3 (×1): not an answer: An OS version and service pack string, not a function.
+- Windows NT 3.50 and SP3 (×1): not an answer: An OS version and service pack string, not a function.
+- Windows NT 3.51 and SP2 to SP5; (×1): not an answer: An OS version and service pack string, not a function.
+- Windows NT 4.0 and SP2 to SP6; (×1): not an answer: An OS version and service pack string, not a function.
+- Windows Network Virtualization (×1): not an answer: A networking feature name, not a function.
+- Windows Networking (×1): not an answer: A general subsystem name, not a function.
+- Windows Portable Devices (×1): not an answer: A device subsystem name, not a function.
+- Windows Property System (×1): not an answer: A shell component name, not a function.
+- Windows RSS Platform (×1): not an answer: A platform or component name, not a function.
+- Windows Remote Management (×1): not an answer: A management service name (WinRM), not a function.
+- Windows Resource Protection (×1): not an answer: A system protection feature name, not a function.
+- Windows Ribbon Framework (×1): not an answer: A UI framework name, not a function.
+- Windows Search (×1): not an answer: A search service and feature name, not a function.
+- Windows Server 2003 and SP1 and SP2; (×1): not an answer: An OS version and service pack string, not a function.
+- Windows Server Backup (×1): not an answer: A server feature name, not a function.
+- Windows Server Update Services (×1): not an answer: A server product name (WSUS), not a function.
+- Windows Shell (×1): not an answer: A user-interface component name, not a function.
+- Windows SideShow (×1): not an answer: A device display feature name, not a function.
+- Windows Sidebar (×1): not an answer: A desktop UI feature name, not a function.
+- Windows Sockets (×1): not an answer: A networking API specification (Winsock), not a single exported function.
+- Windows Storage Management (×1): not an answer: A storage management API or feature name, not a function.
+- Windows System Assessment Tool (×1): not an answer: WinSAT is a benchmarking program, not an exported API function.
+- Windows System Information (×1): not an answer: A descriptive name, not a function; the related API is GetSystemInfo.
+- Windows System Information Handle and Objects (×1): not an answer: Descriptive text, not a function name.
+- Windows Troubleshooting Platform (×1): not an answer: A Windows component, not an API function.
+- Windows Update Agent (×1): not an answer: A COM-based Windows Update API, not a function.
+- Windows Virtual PC (×1): not an answer: A product name, not a function.
+- Windows Web Services (×1): not an answer: The name of an API family, not a single exported function.
+- Windows XP and SP1 to SP3; (×1): not an answer: Version text, not a function.
+- Windows and Messages (×1): not an answer: Page or book text, not a function.
+- WineHQ (×1): not an answer: The Wine project website, not a function.
+- Wireless networking (×1): not an answer: A general topic, not a function.
+- XML HTTP Extended Request (×1): not an answer: Refers to the XMLHTTP COM object, not a function.
+- XPS Print (×1): not an answer: A feature name; the XPS Print API uses specific function names like StartXpsPrintJob.
+- Z Functions (×1): not an answer: Not a function name.
+- _ Functions (×1): not an answer: Not a function name.
+- _KERNEL32_100 (×1): **to the Inbox** (judge unsure) as _KERNEL32_100 (heisenbug): Unrecognised ordinal-style symbol name; cannot confirm it is an exported function.
+- _KERNEL32_86 (×1): **to the Inbox** (judge unsure) as _KERNEL32_86 (heisenbug): Unrecognised ordinal-style symbol name; cannot confirm it is an exported function.
+- _KERNEL32_99 (×1): **to the Inbox** (judge unsure) as _KERNEL32_99 (heisenbug): Unrecognised ordinal-style symbol name; cannot confirm it is an exported function.
+- __chkstk (×1): **to the Inbox** (judge unsure) as __chkstk (heisenbug): Stack-probe helper that may be a compiler runtime symbol; unclear whether a system DLL exports it.
+- __chkstk_arm64ec (×1): **to the Inbox** (judge unsure) as __chkstk_arm64ec (heisenbug): ARM64EC stack-probe helper; unclear whether a system DLL exports it.
+- __isascii (×1): **to the Inbox** as __isascii (heisenbug): MSVC CRT ctype function exported by the Universal CRT (ucrtbase.dll).
+- __iscsym (×1): **to the Inbox** as __iscsym (heisenbug): MSVC CRT ctype function exported by the Universal CRT (ucrtbase.dll).
+- __iscsymf (×1): **to the Inbox** as __iscsymf (heisenbug): MSVC CRT ctype function exported by the Universal CRT (ucrtbase.dll).
+- __misaligned_access (×1): not an answer: Appears to be a Linux kernel ARM symbol, not a Windows API function.
+- __toascii (×1): **to the Inbox** as __toascii (heisenbug): MSVC CRT ctype function exported by the Universal CRT (ucrtbase.dll).
+- _abnormal_termination (×1): **to the Inbox** as _abnormal_termination (heisenbug): Exported by the C runtime DLLs (msvcrt, ucrtbase) as a SEH termination-status intrinsic.
+- _alldiv (×1): **to the Inbox** as _alldiv (heisenbug): Exported by ntdll.dll as a 64-bit signed division helper for 32-bit code.
+- _alldvrm (×1): **to the Inbox** (judge unsure) as _alldvrm (heisenbug): Likely a 64-bit divide-and-remainder helper exported by a system DLL, but I cannot confirm which DLL.
+- _allmul (×1): **to the Inbox** as _allmul (heisenbug): Exported by ntdll.dll as a 64-bit signed multiplication helper for 32-bit code.
+- _alloca_probe (×1): **to the Inbox** (judge unsure) as _alloca_probe (heisenbug): A stack-probe helper that may be exported by ntdll or the CRT, but I cannot confirm.
+- _alloca_probe_16 (×1): **to the Inbox** (judge unsure) as _alloca_probe_16 (heisenbug): A 16-byte-aligned stack-probe helper that may be exported by a system DLL, but I cannot confirm.
+- _alloca_probe_8 (×1): **to the Inbox** (judge unsure) as _alloca_probe_8 (heisenbug): An 8-byte-aligned stack-probe helper that may be exported by a system DLL, but I cannot confirm.
+- _allrem (×1): **to the Inbox** as _allrem (heisenbug): Exported by ntdll.dll as a 64-bit signed remainder helper for 32-bit code.
+- _allshl (×1): **to the Inbox** as _allshl (heisenbug): Exported by ntdll.dll as a 64-bit left-shift helper for 32-bit code.
+- _allshr (×1): **to the Inbox** as _allshr (heisenbug): Exported by ntdll.dll as a 64-bit signed right-shift helper for 32-bit code.
+- _atoi64 (×1): **to the Inbox** as _atoi64 (race): Documented Microsoft CRT function converting a string to a 64-bit integer, exported by msvcrt and ucrtbase.
+- _aulldiv (×1): **to the Inbox** as _aulldiv (heisenbug): Exported by ntdll.dll as an unsigned 64-bit division helper for 32-bit code.
+- _aulldvrm (×1): **to the Inbox** (judge unsure) as _aulldvrm (heisenbug): Likely an unsigned 64-bit divide-and-remainder helper exported by a system DLL, but I cannot confirm which DLL.
+- _aullrem (×1): **to the Inbox** as _aullrem (heisenbug): Exported by ntdll.dll as an unsigned 64-bit remainder helper for 32-bit code.
+- _aullshr (×1): **to the Inbox** as _aullshr (heisenbug): Exported by ntdll.dll as an unsigned 64-bit right-shift helper for 32-bit code.
+- _chkstk (×1): already added to the Inbox earlier in this run: A stack-probe routine that may be exported by ntdll on some platforms, but I cannot confirm.
+- _errno (×1): **to the Inbox** as _errno (leak): Exported C runtime function returning a pointer to the thread's errno value, documented by Microsoft.
+- _except_handler2 (×1): **to the Inbox** (judge unsure) as _except_handler2 (heisenbug): An SEH handler helper from older Microsoft runtimes, but I cannot confirm it is exported by a system DLL.
+- _except_handler4_common (×1): **to the Inbox** as _except_handler4_common (heisenbug): Exported SEH support routine in the Visual C++ runtime used for /GS exception handling.
+- _fltused (×1): not an answer: A linker marker symbol that the compiler emits to flag floating-point use, not a function.
+- _ftol (×1): **to the Inbox** as _ftol (heisenbug): Exported msvcrt helper that converts a float to a long integer for compiled code.
+- _global_unwind2 (×1): **to the Inbox** as _global_unwind2 (heisenbug): Exported ntdll SEH routine that performs global unwinding for structured exception handling.
+- _i64toa (×1): **to the Inbox** as _i64toa (race): Documented Microsoft CRT function converting a 64-bit integer to a narrow string.
+- _i64toa_s (×1): **to the Inbox** as _i64toa_s (race): Documented secure Microsoft CRT variant of _i64toa, exported by the C runtime DLLs.
+- _i64tow (×1): **to the Inbox** as _i64tow (race): Documented Microsoft CRT function converting a 64-bit integer to a wide string.
+- _i64tow_s (×1): **to the Inbox** as _i64tow_s (heisenbug): Secure CRT wide-string integer conversion exported by ucrtbase.dll and documented by Microsoft.
+- _itoa (×1): **to the Inbox** as _itoa (leak): Classic CRT integer-to-string function exported by the Windows C runtime DLLs and documented by Microsoft.
+- _itoa_s (×1): **to the Inbox** as _itoa_s (race): Secure CRT version of _itoa, exported by ucrtbase.dll and documented by Microsoft.
+- _itow (×1): **to the Inbox** as _itow (heisenbug): Wide-character CRT integer-to-string function exported by the Windows C runtime and documented by Microsoft.
+- _itow_s (×1): **to the Inbox** as _itow_s (heisenbug): Secure wide-character CRT integer-to-string function exported by ucrtbase.dll and documented by Microsoft.
+- _lfind (×1): **to the Inbox** as _lfind (race): CRT linear search function exported by the Windows C runtime and documented by Microsoft.
+- _local_unwind (×1): **to the Inbox** as _local_unwind (heisenbug): Structured exception handling unwind helper exported by Windows system runtime DLLs.
+- _local_unwind2 (×1): **to the Inbox** as _local_unwind2 (heisenbug): SEH unwind helper exported by the Microsoft C runtime (msvcrt) system DLL.
+- _local_unwind4 (×1): **to the Inbox** (judge unsure) as _local_unwind4 (heisenbug): Likely an SEH unwind helper from the MSVC runtime, but I cannot confirm it is exported by a system DLL.
+- _ltoa (×1): **to the Inbox** as _ltoa (race): CRT long-to-string function exported by the Windows C runtime and documented by Microsoft.
+- _ltoa_s (×1): **to the Inbox** as _ltoa_s (race): Secure CRT long-to-string function exported by ucrtbase.dll and documented by Microsoft.
+- _ltow (×1): **to the Inbox** as _ltow (heisenbug): Wide-character CRT long-to-string function exported by the Windows C runtime and documented by Microsoft.
+- _ltow_s (×1): **to the Inbox** as _ltow_s (heisenbug): Secure wide-character CRT long-to-string function exported by ucrtbase.dll and documented by Microsoft.
+- _makepath_s (×1): **to the Inbox** as _makepath_s (race): Secure CRT path-building function exported by ucrtbase.dll and documented by Microsoft.
+- _memccpy (×1): **to the Inbox** as _memccpy (race): CRT memory-copy-until-character function exported by the Windows C runtime and documented by Microsoft.
+- _memicmp (×1): **to the Inbox** as _memicmp (leak): CRT case-insensitive memory comparison exported by the Windows C runtime and documented by Microsoft.
+- _setjmp (×1): **to the Inbox** as _setjmp (leak): CRT setjmp variant exported by the Windows C runtime and documented by Microsoft.
+- _setjmpex (×1): **to the Inbox** (judge unsure) as _setjmpex (race): An MSVC runtime setjmp export, but I cannot confirm it is exported by a system DLL rather than a redistributable runtime.
+- _snprintf (×1): **to the Inbox** as _snprintf (leak): CRT formatted-output function exported by the Windows C runtime and documented by Microsoft.
+- _snprintf_s (×1): **to the Inbox** as _snprintf_s (race): Secure CRT formatted-output function exported by ucrtbase.dll and documented by Microsoft.
+- _snscanf_s (×1): **to the Inbox** as _snscanf_s (heisenbug): Secure CRT formatted-input function exported by ucrtbase.dll and documented by Microsoft.
+- _snwprintf (×1): **to the Inbox** as _snwprintf (race): Wide-character CRT formatted-output function exported by the Windows C runtime and documented by Microsoft.
+- _snwprintf_s (×1): **to the Inbox** as _snwprintf_s (race): Secure wide-character CRT formatted-output function exported by ucrtbase.dll and documented by Microsoft.
+- _snwscanf_s (×1): **to the Inbox** as _snwscanf_s (heisenbug): Secure wide-character CRT formatted-input function exported by ucrtbase.dll and documented by Microsoft.
+- _splitpath (×1): **to the Inbox** as _splitpath (race): CRT path-splitting function exported by the Windows C runtime and documented by Microsoft.
+- _splitpath_s (×1): **to the Inbox** as _splitpath_s (leak): Secure CRT path-splitting function documented by Microsoft and exported by ucrtbase.dll, a system DLL.
+- _strcmpi (×1): **to the Inbox** as _strcmpi (npe): Case-insensitive CRT string compare documented by Microsoft and exported by ucrtbase.dll.
+- _stricmp (×1): **to the Inbox** as _stricmp (npe): Case-insensitive CRT string compare documented by Microsoft and exported by ucrtbase.dll.
+- _strlwr (×1): **to the Inbox** as _strlwr (leak): CRT in-place lowercase string function documented by Microsoft and exported by ucrtbase.dll.
+- _strlwr_s (×1): **to the Inbox** as _strlwr_s (race): Secure CRT in-place lowercase function documented by Microsoft and exported by ucrtbase.dll.
+- _strnicmp (×1): **to the Inbox** as _strnicmp (race): Length-limited case-insensitive CRT string compare documented by Microsoft and exported by ucrtbase.dll.
+- _strnset_s (×1): **to the Inbox** as _strnset_s (heisenbug): Secure CRT string-fill function documented by Microsoft and exported by ucrtbase.dll.
+- _strset_s (×1): **to the Inbox** as _strset_s (heisenbug): Secure CRT string-fill function documented by Microsoft and exported by ucrtbase.dll.
+- _strupr (×1): **to the Inbox** as _strupr (leak): CRT in-place uppercase string function documented by Microsoft and exported by ucrtbase.dll.
+- _strupr_s (×1): **to the Inbox** as _strupr_s (race): Secure CRT in-place uppercase function documented by Microsoft and exported by ucrtbase.dll.
+- _swprintf (×1): **to the Inbox** as _swprintf (leak): Wide-character CRT formatted output function documented by Microsoft and exported by ucrtbase.dll.
+- _tolower (×1): **to the Inbox** as _tolower (leak): CRT character lowercase conversion documented by Microsoft and exported by ucrtbase.dll.
+- _toupper (×1): **to the Inbox** as _toupper (leak): CRT character uppercase conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ui64toa (×1): **to the Inbox** as _ui64toa (race): CRT unsigned 64-bit to narrow string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ui64toa_s (×1): **to the Inbox** as _ui64toa_s (heisenbug): Secure CRT unsigned 64-bit to narrow string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ui64tow (×1): **to the Inbox** as _ui64tow (heisenbug): CRT unsigned 64-bit to wide string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ui64tow_s (×1): **to the Inbox** as _ui64tow_s (heisenbug): Secure CRT unsigned 64-bit to wide string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ultoa (×1): **to the Inbox** as _ultoa (race): CRT unsigned long to narrow string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ultoa_s (×1): **to the Inbox** as _ultoa_s (heisenbug): Secure CRT unsigned long to narrow string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ultow (×1): **to the Inbox** as _ultow (heisenbug): CRT unsigned long to wide string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _ultow_s (×1): **to the Inbox** as _ultow_s (heisenbug): Secure CRT unsigned long to wide string conversion documented by Microsoft and exported by ucrtbase.dll.
+- _vscwprintf (×1): **to the Inbox** as _vscwprintf (race): CRT function returning the length of a formatted wide string, documented by Microsoft and exported by ucrtbase.dll.
+- _vsnprintf (×1): **to the Inbox** as _vsnprintf (leak): CRT variadic-list formatted output function documented by Microsoft and exported by ucrtbase.dll.
+- _vsnprintf_s (×1): **to the Inbox** as _vsnprintf_s (race): Secure CRT variadic-list formatted output function documented by Microsoft and exported by ucrtbase.dll.
+- _vsnwprintf (×1): **to the Inbox** as _vsnwprintf (race): CRT wide-character variadic-list formatted output function documented by Microsoft and exported by ucrtbase.dll.
+- _vsnwprintf_s (×1): **to the Inbox** as _vsnwprintf_s (race): Secure wide-char vsnprintf variant exported by the UCRT (ucrtbase.dll) and documented by Microsoft.
+- _vswprintf (×1): **to the Inbox** as _vswprintf (race): Wide-char vswprintf from the Microsoft C runtime, exported by msvcrt.dll and ucrtbase.dll.
+- _wcsicmp (×1): **to the Inbox** as _wcsicmp (leak): Case-insensitive wide-string compare exported by msvcrt.dll and ucrtbase.dll and documented by Microsoft.
+- _wcslwr (×1): **to the Inbox** as _wcslwr (race): Wide-string lowercase conversion exported by the Microsoft C runtime DLLs and documented by Microsoft.
+- _wcslwr_s (×1): **to the Inbox** as _wcslwr_s (race): Secure wide-string lowercase conversion exported by ucrtbase.dll and documented by Microsoft.
+- _wcsnicmp (×1): **to the Inbox** as _wcsnicmp (race): Length-limited case-insensitive wide-string compare exported by the Microsoft C runtime DLLs.
+- _wcsnset_s (×1): **to the Inbox** as _wcsnset_s (heisenbug): Secure wide-string fill routine exported by ucrtbase.dll and documented by Microsoft.
+- _wcsset_s (×1): **to the Inbox** as _wcsset_s (heisenbug): Secure wide-string fill routine exported by ucrtbase.dll and documented by Microsoft.
+- _wcstoi64 (×1): **to the Inbox** as _wcstoi64 (heisenbug): Wide-string to signed 64-bit integer conversion exported by ucrtbase.dll and documented by Microsoft.
+- _wcstoui64 (×1): **to the Inbox** as _wcstoui64 (heisenbug): Wide-string to unsigned 64-bit integer conversion exported by ucrtbase.dll and documented by Microsoft.
+- _wcsupr (×1): **to the Inbox** as _wcsupr (race): Wide-string uppercase conversion exported by the Microsoft C runtime DLLs and documented by Microsoft.
+- _wcsupr_s (×1): **to the Inbox** as _wcsupr_s (race): Secure wide-string uppercase conversion exported by ucrtbase.dll and documented by Microsoft.
+- _wmakepath_s (×1): **to the Inbox** as _wmakepath_s (heisenbug): Secure wide-string path builder exported by ucrtbase.dll and documented by Microsoft.
+- _wsplitpath_s (×1): **to the Inbox** as _wsplitpath_s (heisenbug): Secure wide-string path splitter exported by ucrtbase.dll and documented by Microsoft.
+- _wtoi (×1): **to the Inbox** as _wtoi (leak): Wide-string to int conversion exported by the Microsoft C runtime DLLs and documented by Microsoft.
+- _wtoi64 (×1): **to the Inbox** as _wtoi64 (race): Wide-string to 64-bit integer conversion exported by ucrtbase.dll and documented by Microsoft.
+- _wtol (×1): **to the Inbox** as _wtol (race): Wide-string to long conversion exported by the Microsoft C runtime DLLs and documented by Microsoft.
+- abs (×1): **to the Inbox** as abs (leak): Integer absolute value function exported by ucrtbase.dll and msvcrt.dll, though it is standard C rather than Win32.
+- atan (×1): **to the Inbox** as atan (race): Arctangent function exported by ucrtbase.dll and msvcrt.dll, though it is standard C rather than Win32.
+- atan2 (×1): **to the Inbox** as atan2 (race): Two-argument arctangent function exported by ucrtbase.dll and msvcrt.dll, though it is standard C rather than Win32.
+- atoi (×1): **to the Inbox** as atoi (leak): String to int conversion exported by ucrtbase.dll and msvcrt.dll, though it is standard C rather than Win32.
+- atol (×1): **to the Inbox** as atol (race): String to long conversion exported by ucrtbase.dll and msvcrt.dll, though it is standard C rather than Win32.
+- audio (×1): not an answer: Not the name of any Windows API function; it is a generic word.
+- bsearch (×1): **to the Inbox** as bsearch (race): Binary search function exported by ucrtbase.dll and msvcrt.dll, though it is standard C rather than Win32.
+- ceil (×1): **to the Inbox** as ceil (race): Ceiling function exported by ucrtbase.dll and msvcrt.dll, though it is standard C rather than Win32.
+- changing directories (×1): not an answer: A description of an action, not a named function.
+- cos (×1): **to the Inbox** as cos (npe): Exported by msvcrt.dll, a Windows system DLL, though it is a C runtime math function.
+- dlls (×1): not an answer: A plural word for files, not a function.
+- fabs (×1): **to the Inbox** as fabs (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime absolute-value function.
+- file (×1): not an answer: A generic noun, not a named function.
+- floor (×1): **to the Inbox** as floor (npe): Exported by msvcrt.dll, a Windows system DLL, as a C runtime rounding function.
+- ftol2 (×1): **to the Inbox** (judge unsure) as ftol2 (heisenbug): Likely an internal MSVC float-to-long helper; I cannot confirm it is exported by a system DLL.
+- ftol2_sse (×1): **to the Inbox** (judge unsure) as ftol2_sse (heisenbug): Likely an internal MSVC float-to-long helper; I cannot confirm it is exported by a system DLL.
+- goma (×1): **to the Inbox** (judge unsure) as goma (heisenbug): I do not recognise this as a Windows function.
+- iSCSI Discovery Library API (×1): not an answer: A Microsoft API set, not a single exported function.
+- isalnum (×1): **to the Inbox** as isalnum (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- isalpha (×1): **to the Inbox** as isalpha (npe): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- iscntrl (×1): **to the Inbox** as iscntrl (heisenbug): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- isdigit (×1): **to the Inbox** as isdigit (npe): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- isgraph (×1): **to the Inbox** as isgraph (heisenbug): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- islower (×1): **to the Inbox** as islower (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- isprint (×1): **to the Inbox** as isprint (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- ispunct (×1): **to the Inbox** as ispunct (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- isspace (×1): **to the Inbox** as isspace (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- isupper (×1): **to the Inbox** as isupper (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime character-class function.
+- iswalnum (×1): **to the Inbox** as iswalnum (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime wide-character class function.
+- iswalpha (×1): **to the Inbox** as iswalpha (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime wide-character class function.
+- iswascii (×1): **to the Inbox** as iswascii (heisenbug): A C runtime wide-character class function shipped in the Windows CRT.
+- iswctype (×1): **to the Inbox** as iswctype (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime wide-character classification function.
+- iswdigit (×1): **to the Inbox** as iswdigit (race): Exported by msvcrt.dll, a Windows system DLL, as a C runtime wide-character class function.
+- iswgraph (×1): **to the Inbox** as iswgraph (race): Wide-character classification function exported by ucrtbase.dll and documented in Microsoft's CRT reference.
+- iswlower (×1): **to the Inbox** as iswlower (race): Wide-character lowercase test exported by ucrtbase.dll and documented in Microsoft's CRT reference.
+- iswprint (×1): **to the Inbox** as iswprint (race): Wide-character printable test exported by ucrtbase.dll and documented in Microsoft's CRT reference.
+- iswspace (×1): **to the Inbox** as iswspace (leak): Wide-character whitespace test exported by ucrtbase.dll and documented in Microsoft's CRT reference.
+- iswxdigit (×1): **to the Inbox** as iswxdigit (heisenbug): Wide-character hexadecimal-digit test exported by ucrtbase.dll and documented in Microsoft's CRT reference.
+- isxdigit (×1): **to the Inbox** as isxdigit (leak): Character hexadecimal-digit test exported by ucrtbase.dll and documented in Microsoft's CRT reference.
+- json (×1): not an answer: A data format, not a function.
+- kernel32 (×1): not an answer: A system DLL name, not a function.
+- kernelbase (×1): not an answer: A system DLL name, not a function.
+- krnl386.exe16 (×1): not an answer: A 16-bit system module name, not a function.
+- labs (×1): **to the Inbox** as labs (race): Long absolute-value function from the C standard library, exported by ucrtbase.dll and documented by Microsoft.
+- lib-common (×1): not an answer: A generic library name, not a function.
+- log (×1): **to the Inbox** as log (leak): Natural logarithm function from the C math library, exported by ucrtbase.dll and documented by Microsoft.
+- longjmp (×1): **to the Inbox** as longjmp (leak): Non-local jump function from the C runtime, exported by ucrtbase.dll and documented by Microsoft.
+- mbstowcs (×1): **to the Inbox** as mbstowcs (race): Multibyte-to-wide-string conversion function exported by ucrtbase.dll and documented by Microsoft.
+- memchr (×1): **to the Inbox** as memchr (race): Memory byte-search function exported by ucrtbase.dll and documented by Microsoft.
+- memcmp (×1): **to the Inbox** as memcmp (leak): Memory comparison function exported by ucrtbase.dll and documented by Microsoft.
+- memcpy (×1): **to the Inbox** as memcpy (npe): Memory copy function exported by ucrtbase.dll and documented by Microsoft.
+- memcpy_s (×1): **to the Inbox** as memcpy_s (race): Bounds-checked memory copy function from Microsoft's secure CRT, exported by ucrtbase.dll.
+- memmove (×1): **to the Inbox** as memmove (leak): Overlap-safe memory move function exported by ucrtbase.dll and documented by Microsoft.
+- memmove_s (×1): **to the Inbox** as memmove_s (race): Bounds-checked memory move function from Microsoft's secure CRT, exported by ucrtbase.dll.
+- memset (×1): **to the Inbox** as memset (leak): Memory fill function exported by ucrtbase.dll and documented by Microsoft.
+- mingw (×1): not an answer: A toolchain name, not a function.
+- mingw-w64 (×1): not an answer: A toolchain name, not a function.
+- mingw-w64-crt (×1): not an answer: A toolchain package name, not a function.
+- pow (×1): **to the Inbox** as pow (race): C runtime math function documented by Microsoft and exported by ucrtbase.dll/msvcrt.dll.
+- qsort (×1): **to the Inbox** as qsort (race): C runtime sort function documented by Microsoft and exported by ucrtbase.dll.
+- qsort_s (×1): **to the Inbox** as qsort_s (heisenbug): Microsoft secure CRT sort function documented on MSDN and exported by ucrtbase.dll.
+- refs/heads/work (×1): not an answer: A git branch ref, not a function.
+- signing in (×1): not an answer: Ordinary phrase, not a function name.
+- sin (×1): **to the Inbox** as sin (race): C runtime trigonometric function documented by Microsoft and exported by ucrtbase.dll.
+- sprintf (×1): **to the Inbox** as sprintf (npe): C runtime formatted-output function documented by Microsoft and exported by ucrtbase.dll.
+- sprintf_s (×1): **to the Inbox** as sprintf_s (race): Microsoft secure CRT formatted-output function documented on MSDN and exported by ucrtbase.dll.
+- sqrt (×1): **to the Inbox** as sqrt (race): C runtime square-root function documented by Microsoft and exported by ucrtbase.dll.
+- sscanf (×1): **to the Inbox** as sscanf (leak): C runtime formatted-input function documented by Microsoft and exported by ucrtbase.dll.
+- sscanf_s (×1): **to the Inbox** as sscanf_s (heisenbug): Microsoft secure CRT formatted-input function documented on MSDN and exported by ucrtbase.dll.
+- strcat (×1): **to the Inbox** as strcat (leak): C runtime string function documented by Microsoft and exported by ucrtbase.dll.
+- strcat_s (×1): **to the Inbox** as strcat_s (heisenbug): Microsoft secure CRT string function documented on MSDN and exported by ucrtbase.dll.
+- strchr (×1): **to the Inbox** as strchr (leak): C runtime string search function documented by Microsoft and exported by ucrtbase.dll.
+- strcmp (×1): **to the Inbox** as strcmp (npe): C runtime string comparison function documented by Microsoft and exported by ucrtbase.dll.
+- strcpy (×1): **to the Inbox** as strcpy (npe): C runtime string copy function documented by Microsoft and exported by ucrtbase.dll.
+- strcpy_s (×1): **to the Inbox** as strcpy_s (race): Microsoft secure CRT string copy function documented on MSDN and exported by ucrtbase.dll.
+- strcspn (×1): **to the Inbox** as strcspn (heisenbug): C runtime string span function documented by Microsoft and exported by ucrtbase.dll.
+- strlen (×1): **to the Inbox** as strlen (npe): C runtime string length function documented by Microsoft and exported by ucrtbase.dll.
+- strncat (×1): **to the Inbox** as strncat (leak): C runtime bounded string concatenation function documented by Microsoft and exported by ucrtbase.dll.
+- strncat_s (×1): **to the Inbox** as strncat_s (heisenbug): Microsoft secure CRT bounded concatenation function documented on MSDN and exported by ucrtbase.dll.
+- strncmp (×1): **to the Inbox** as strncmp (leak): C runtime bounded string comparison function documented by Microsoft and exported by ucrtbase.dll.
+- strncpy (×1): **to the Inbox** as strncpy (leak): C runtime bounded string copy function documented by Microsoft and exported by ucrtbase.dll.
+- strncpy_s (×1): **to the Inbox** as strncpy_s (heisenbug): Microsoft secure CRT bounded copy function documented on MSDN and exported by ucrtbase.dll.
+- strnlen (×1): **to the Inbox** as strnlen (leak): C runtime bounded string length function documented by Microsoft and exported by ucrtbase.dll.
+- strpbrk (×1): **to the Inbox** as strpbrk (race): C runtime string function exported by msvcrt.dll and ucrtbase.dll.
+- strrchr (×1): **to the Inbox** as strrchr (race): C runtime string function exported by msvcrt.dll and ucrtbase.dll.
+- strspn (×1): **to the Inbox** as strspn (heisenbug): C runtime string function exported by msvcrt.dll and ucrtbase.dll.
+- strstr (×1): **to the Inbox** as strstr (leak): C runtime string function exported by msvcrt.dll and ucrtbase.dll.
+- strtok_s (×1): **to the Inbox** as strtok_s (race): Secure C runtime function documented by Microsoft and exported by ucrtbase.dll.
+- strtol (×1): **to the Inbox** as strtol (race): C runtime conversion function exported by msvcrt.dll and ucrtbase.dll.
+- strtoul (×1): **to the Inbox** as strtoul (race): C runtime conversion function exported by msvcrt.dll and ucrtbase.dll.
+- swprintf (×1): already added to the Inbox earlier in this run: C runtime wide-string formatting function exported by msvcrt.dll and ucrtbase.dll.
+- swprintf_s (×1): **to the Inbox** as swprintf_s (race): Secure C runtime wide-string formatting function exported by ucrtbase.dll.
+- swscanf_s (×1): **to the Inbox** as swscanf_s (heisenbug): Secure C runtime wide-string scanning function exported by ucrtbase.dll.
+- sysenter (×1): not an answer: SYSENTER is an x86 instruction, not an exported function of any system DLL.
+- tan (×1): **to the Inbox** as tan (heisenbug): C runtime trigonometric function exported by msvcrt.dll and ucrtbase.dll.
+- tolower (×1): already added to the Inbox earlier in this run: C runtime character function exported by msvcrt.dll and ucrtbase.dll.
+- toupper (×1): already added to the Inbox earlier in this run: C runtime character function exported by msvcrt.dll and ucrtbase.dll.
+- towlower (×1): **to the Inbox** as towlower (heisenbug): C runtime wide-character function exported by msvcrt.dll and ucrtbase.dll.
+- towupper (×1): **to the Inbox** as towupper (heisenbug): C runtime wide-character function exported by msvcrt.dll and ucrtbase.dll.
+- txt (×1): not an answer: txt is a file extension, not a function.
+- vsprintf (×1): **to the Inbox** as vsprintf (race): C runtime formatting function exported by msvcrt.dll and ucrtbase.dll.
+- vsprintf_s (×1): **to the Inbox** as vsprintf_s (heisenbug): Secure C runtime formatting function exported by ucrtbase.dll.
+- vswprintf_s (×1): **to the Inbox** as vswprintf_s (heisenbug): Secure C runtime wide-string formatting function exported by ucrtbase.dll.
+- wcscat (×1): **to the Inbox** as wcscat (race): C runtime wide-string function exported by msvcrt.dll and ucrtbase.dll.
+- wcscat_s (×1): **to the Inbox** as wcscat_s (heisenbug): Secure C runtime wide-string function exported by ucrtbase.dll.
+- wcschr (×1): **to the Inbox** as wcschr (race): C runtime wide-string function exported by msvcrt.dll and ucrtbase.dll.
+- wcscmp (×1): **to the Inbox** as wcscmp (race): C runtime wide-string function exported by msvcrt.dll and ucrtbase.dll.
+- wcscpy (×1): **to the Inbox** as wcscpy (race): C runtime wide-string function exported by msvcrt.dll and ucrtbase.dll.
+- wcscpy_s (×1): **to the Inbox** as wcscpy_s (race): Microsoft's safe wide-string copy from the UCRT, exported by ucrtbase.dll, a Windows system DLL.
+- wcscspn (×1): **to the Inbox** as wcscspn (heisenbug): Wide-character complement span from the C runtime, exported by ucrtbase.dll.
+- wcslen (×1): **to the Inbox** as wcslen (npe): Wide-string length function from the C runtime, exported by ucrtbase.dll.
+- wcsncat (×1): **to the Inbox** as wcsncat (leak): Bounded wide-string concatenation from the C runtime, exported by ucrtbase.dll.
+- wcsncat_s (×1): **to the Inbox** as wcsncat_s (heisenbug): Microsoft's secure bounded wide-string concatenation from the UCRT, exported by ucrtbase.dll.
+- wcsncmp (×1): **to the Inbox** as wcsncmp (leak): Bounded wide-string comparison from the C runtime, exported by ucrtbase.dll.
+- wcsncpy (×1): **to the Inbox** as wcsncpy (leak): Bounded wide-string copy from the C runtime, exported by ucrtbase.dll.
+- wcsncpy_s (×1): **to the Inbox** as wcsncpy_s (heisenbug): Microsoft's secure bounded wide-string copy from the UCRT, exported by ucrtbase.dll.
+- wcsnlen (×1): **to the Inbox** as wcsnlen (heisenbug): Bounded wide-string length function in the UCRT, exported by ucrtbase.dll.
+- wcspbrk (×1): **to the Inbox** as wcspbrk (leak): Wide-string search for first character from a set, from the C runtime, exported by ucrtbase.dll.
+- wcsrchr (×1): **to the Inbox** as wcsrchr (leak): Wide-string last-occurrence character search from the C runtime, exported by ucrtbase.dll.
+- wcsspn (×1): **to the Inbox** as wcsspn (leak): Wide-string initial span function from the C runtime, exported by ucrtbase.dll.
+- wcsstr (×1): **to the Inbox** as wcsstr (leak): Wide-string substring search from the C runtime, exported by ucrtbase.dll.
+- wcstok (×1): **to the Inbox** as wcstok (leak): Wide-string tokenizer from the C runtime, exported by ucrtbase.dll.
+- wcstok_s (×1): **to the Inbox** as wcstok_s (heisenbug): Microsoft's secure wide-string tokenizer from the UCRT, exported by ucrtbase.dll.
+- wcstol (×1): **to the Inbox** as wcstol (race): Wide-string to long integer conversion from the C runtime, exported by ucrtbase.dll.
+- wcstombs (×1): **to the Inbox** as wcstombs (race): Wide-character to multibyte string conversion from the C runtime, exported by ucrtbase.dll.
+- wcstoul (×1): **to the Inbox** as wcstoul (race): Wide-string to unsigned long conversion from the C runtime, exported by ucrtbase.dll.
+- wine (×1): not an answer: Wine is a Windows compatibility layer, not a Windows API function.
+- wow64 (×1): not an answer: WOW64 is a subsystem for running 32-bit code, not a named API function.
+- © Microsoft 2026 (×1): not an answer: This is copyright page text, not a function.

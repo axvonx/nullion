@@ -1,0 +1,41 @@
+{
+ "single-board-computer": [
+  {
+   "name": "NE-Z80",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Historical Z80 single-board microcomputer"
+  },
+  {
+   "name": "Patinho Feio",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Early Brazilian single-board microcomputer"
+  },
+  {
+   "name": "Arduboy",
+   "aliases": [],
+   "judge": "leak",
+   "confidence": "low",
+   "why": "Arduino-based board, game-console form factor"
+  },
+  {
+   "name": "Gumstix",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Tiny single-board computer line"
+  },
+  {
+   "name": "HiFive Unleashed",
+   "aliases": [],
+   "judge": "race",
+   "why": "SiFive RISC-V development board"
+  },
+  {
+   "name": "COSMAC VIP",
+   "aliases": [],
+   "judge": "race",
+   "why": "RCA 1802 historical trainer board"
+  }
+ ]
+}

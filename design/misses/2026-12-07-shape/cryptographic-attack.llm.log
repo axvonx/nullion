@@ -1,0 +1,116 @@
+--- gemini call, 17s, exit 0, prompt 1364 chars, stdout 4069 chars
+isenbug", "why": "A CI/documentation website label, not a cryptographic attack."},
+  {"guess": "Builds", "member": false, "name": "Builds", "tier": "heisenbug", "why": "A CI/documentation website label, not a cryptographic attack."},
+  {"guess": "CBC-MAC", "member": false, "name": "CBC-MAC", "tier": "heisenbug", "why": "CBC-MAC is a message authentication code construction, not an attack."},
+  {"guess": "CCM", "member": false, "name": "CCM", "tier": "heisenbug", "why": "CCM is an authenticated encryption mode of operation, not an attack."},
+  {"guess": "CIPHER-SUITES", "member": false, "name": "CIPHER-SUITES", "tier": "heisenbug", "why": "A configuration or documentation heading for cipher suites, not an attack."},
+  {"guess": "CMAC", "member": false, "name": "CMAC", "tier": "heisenbug", "why": "CMAC is a block-cipher-based message authentication code, not an attack."},
+  {"guess": "CNSA", "member": false, "name": "CNSA", "tier": "heisenbug", "why": "CNSA is a suite of cryptographic algorithms, not an attack."},
+  {"guess": "CPU", "member": false, "name": "CPU", "tier": "heisenbug", "why": "CPU stands for Central Processing Unit, not a cryptographic attack."},
+  {"guess": "CRYPTREC", "member": false, "name": "CRYPTREC", "tier": "heisenbug", "why": "CRYPTREC is a Japanese cryptography evaluation project, not an attack."},
+  {"guess": "CWC", "member": false, "name": "CWC", "tier": "heisenbug", "why": "CWC is an authenticated encryption mode of operation, not an attack."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1257 chars, stdout 3932 chars
+m, not an attack."},
+  {"guess": "GOST", "member": false, "name": "GOST", "tier": "heisenbug", "why": "A family of cryptographic standards and algorithms, not an attack."},
+  {"guess": "HAS-160", "member": false, "name": "HAS-160", "tier": "heisenbug", "why": "A cryptographic hash function, not an attack."},
+  {"guess": "HAVAL", "member": false, "name": "HAVAL", "tier": "heisenbug", "why": "A cryptographic hash function, not an attack."},
+  {"guess": "HKDF", "member": false, "name": "HKDF", "tier": "heisenbug", "why": "HMAC-based Key Derivation Function is a KDF, not an attack."},
+  {"guess": "HMAC", "member": false, "name": "HMAC", "tier": "heisenbug", "why": "Hash-based Message Authentication Code is a MAC construction, not an attack."},
+  {"guess": "HTTPS", "member": false, "name": "HTTPS", "tier": "heisenbug", "why": "A secure communication protocol, not a cryptographic attack."},
+  {"guess": "IAPM", "member": false, "name": "IAPM", "tier": "heisenbug", "why": "Integrity Aware Parallelizable Mode is an authenticated encryption mode, not an attack."},
+  {"guess": "ISBN", "member": false, "name": "ISBN", "tier": "heisenbug", "why": "International Standard Book Number, not a cryptographic attack."},
+  {"guess": "JH", "member": false, "name": "JH", "tier": "heisenbug", "why": "A cryptographic hash function, not an attack."},
+  {"guess": "KDF1/KDF2", "member": false, "name": "KDF1/KDF2", "tier": "heisenbug", "why": "Key derivation functions, not cryptographic attacks."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1211 chars, stdout 3577 chars
+bout data, not a named cryptographic attack."},
+  {"guess": "NESSIE", "member": false, "name": "NESSIE", "tier": "", "why": "NESSIE was a European cryptographic research project, not an attack."},
+  {"guess": "NMAC", "member": false, "name": "NMAC", "tier": "", "why": "NMAC is a message authentication code construction, not an attack."},
+  {"guess": "NOP", "member": false, "name": "NOP", "tier": "", "why": "NOP is a CPU no-operation instruction, not a cryptographic attack."},
+  {"guess": "NSA", "member": false, "name": "NSA", "tier": "", "why": "The NSA is an intelligence agency, not a cryptographic attack."},
+  {"guess": "OCB", "member": false, "name": "OCB", "tier": "", "why": "OCB is an authenticated encryption mode, not a cryptographic attack."},
+  {"guess": "OMAC", "member": false, "name": "OMAC", "tier": "", "why": "OMAC is a message authentication code algorithm, not an attack."},
+  {"guess": "OMAC / CMAC", "member": false, "name": "OMAC / CMAC", "tier": "", "why": "OMAC/CMAC is a message authentication code algorithm, not an attack."},
+  {"guess": "PBKDF2", "member": false, "name": "PBKDF2", "tier": "", "why": "PBKDF2 is a key derivation function, not a cryptographic attack."},
+  {"guess": "PMAC", "member": false, "name": "PMAC", "tier": "", "why": "PMAC is a message authentication code algorithm, not an attack."},
+  {"guess": "Platform", "member": false, "name": "Platform", "tier": "", "why": "Platform is a generic computing term, not a cryptographic attack."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1337 chars, stdout 3933 chars
+uess": "RIPEMD", "member": false, "name": "RIPEMD", "tier": "heisenbug", "why": "A family of cryptographic hash functions, not an attack."},
+  {"guess": "RSA", "member": false, "name": "RSA", "tier": "heisenbug", "why": "A public-key cryptosystem, not an attack."},
+  {"guess": "Rootkit", "member": false, "name": "Rootkit", "tier": "heisenbug", "why": "A category of stealthy malware, not a cryptographic attack."},
+  {"guess": "Rust", "member": false, "name": "Rust", "tier": "heisenbug", "why": "A systems programming language, not a cryptographic attack."},
+  {"guess": "Rust Rust website", "member": false, "name": "Rust Rust website", "tier": "heisenbug", "why": "A website reference, not a cryptographic attack."},
+  {"guess": "Rust by Example", "member": false, "name": "Rust by Example", "tier": "heisenbug", "why": "A Rust programming tutorial, not a cryptographic attack."},
+  {"guess": "Rust website", "member": false, "name": "Rust website", "tier": "heisenbug", "why": "A website reference, not a cryptographic attack."},
+  {"guess": "Rustdoc JSON", "member": false, "name": "Rustdoc JSON", "tier": "heisenbug", "why": "A documentation output format for Rust, not a cryptographic attack."},
+  {"guess": "S2CID", "member": false, "name": "S2CID", "tier": "heisenbug", "why": "A Semantic Scholar paper identifier, not a cryptographic attack."},
+  {"guess": "SECURE-TLS", "member": false, "name": "SECURE-TLS", "tier": "heisenbug", "why": "Not a recognized named cryptographic attack."}
+]
+
+
+--- gemini call, 18s, exit 0, prompt 1318 chars, stdout 4219 chars
+om electromagnetic emanations."},
+  {"guess": "Tempest", "member": true, "name": "TEMPEST", "tier": "leak", "why": "TEMPEST is a well-known side-channel attack that recovers secrets from electromagnetic emanations."},
+  {"guess": "The Book", "member": false, "name": "The Book", "tier": "off-by-one", "why": "This is a generic book title, not a cryptographic attack."},
+  {"guess": "The Cargo Guide", "member": false, "name": "The Cargo Guide", "tier": "off-by-one", "why": "This is a documentation title for Rust's package manager, not a cryptographic attack."},
+  {"guess": "UMAC", "member": false, "name": "UMAC", "tier": "off-by-one", "why": "UMAC is a message authentication code algorithm, not an attack."},
+  {"guess": "VMAC", "member": false, "name": "VMAC", "tier": "off-by-one", "why": "VMAC is a message authentication code algorithm, not an attack."},
+  {"guess": "VSH", "member": false, "name": "VSH", "tier": "off-by-one", "why": "Very Smooth Hash (VSH) is a cryptographic hash function, not an attack."},
+  {"guess": "Web 2.0", "member": false, "name": "Web 2.0", "tier": "off-by-one", "why": "Web 2.0 refers to a generation of web design and usage, not a cryptographic attack."},
+  {"guess": "XOR", "member": false, "name": "XOR", "tier": "off-by-one", "why": "XOR is a bitwise logical operation, not a cryptographic attack."},
+  {"guess": "acoustic", "member": false, "name": "acoustic", "tier": "off-by-one", "why": "Incomplete name; acoustic cryptanalysis is the named attack."}
+]
+
+
+--- gemini call, 18s, exit 0, prompt 1563 chars, stdout 4090 chars
+ "tier": "", "why": "An IETF Internet-Draft identifier, not a cryptographic attack."},
+  {"guess": "draft-ietf-tls-prohibiting-rc4-01", "member": false, "name": "draft-ietf-tls-prohibiting-rc4-01", "tier": "", "why": "An IETF Internet-Draft identifier, not a cryptographic attack."},
+  {"guess": "draft-ietf-uta-tls-bcp-08", "member": false, "name": "draft-ietf-uta-tls-bcp-08", "tier": "", "why": "An IETF Internet-Draft identifier, not a cryptographic attack."},
+  {"guess": "draft-ietf-websec-key-pinning-21", "member": false, "name": "draft-ietf-websec-key-pinning-21", "tier": "", "why": "An IETF Internet-Draft identifier, not a cryptographic attack."},
+  {"guess": "http://archiv.infsec.ethz.ch/education/fs08/secsem/", "member": false, "name": "http://archiv.infsec.ethz.ch/education/fs08/secsem/", "tier": "", "why": "A URL to a university course page, not a cryptographic attack."},
+  {"guess": "http://breachattack.com/", "member": false, "name": "http://breachattack.com/", "tier": "", "why": "A URL rather than the name of the attack itself."},
+  {"guess": "http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf", "member": false, "name": "http://crypto.stanford.edu/~dabo/papers/ssl-timing.pdf", "tier": "", "why": "A URL to a research paper, not the name of an attack."},
+  {"guess": "http://dblp.uni-trier.de/db/conf/sacrypt/", "member": false, "name": "http://dblp.uni-trier.de/db/conf/sacrypt/", "tier": "", "why": "A URL to conference proceedings, not a cryptographic attack."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 2030 chars, stdout 4809 chars
+ttack."},
+  {"guess": "http://www.rfc-editor.org/info/rfc7258", "member": false, "name": "http://www.rfc-editor.org/info/rfc7258", "tier": "", "why": "An RFC URL, not a named cryptographic attack."},
+  {"guess": "http://www.rfc-editor.org/info/rfc7366", "member": false, "name": "http://www.rfc-editor.org/info/rfc7366", "tier": "", "why": "An RFC URL, not a named cryptographic attack."},
+  {"guess": "http://www.rfc-editor.org/info/rfc7457", "member": false, "name": "http://www.rfc-editor.org/info/rfc7457", "tier": "", "why": "An RFC URL, not a named cryptographic attack."},
+  {"guess": "http://www.thoughtcrime.org/software/sslstrip/", "member": false, "name": "http://www.thoughtcrime.org/software/sslstrip/", "tier": "", "why": "A URL to a tool webpage, not a named cryptographic attack."},
+  {"guess": "https://andyet.com/", "member": false, "name": "https://andyet.com/", "tier": "", "why": "A website URL, not a named cryptographic attack."},
+  {"guess": "https://bh.ht.vc/vhost_confusion.pdf", "member": false, "name": "https://bh.ht.vc/vhost_confusion.pdf", "tier": "", "why": "A URL to a paper, not a named cryptographic attack."},
+  {"guess": "https://cve.mitre.org/", "member": false, "name": "https://cve.mitre.org/", "tier": "", "why": "A website URL, not a named cryptographic attack."},
+  {"guess": "https://eprint.iacr.org/2003/052.pdf", "member": false, "name": "https://eprint.iacr.org/2003/052.pdf", "tier": "", "why": "A URL to a paper, not a named cryptographic attack."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1549 chars, stdout 3313 chars
+phic attack."},
+  {"guess": "plaintexts", "member": false, "name": "plaintexts", "why": "Unencrypted data, not a cryptographic attack."},
+  {"guess": "protocols", "member": false, "name": "protocols", "why": "A general term for communication rules, not a cryptographic attack."},
+  {"guess": "rustls-0.23.48", "member": false, "name": "rustls-0.23.48", "why": "A specific version of the rustls TLS library, not a cryptographic attack."},
+  {"guess": "sacrypt2007.html#PaulM07", "member": false, "name": "sacrypt2007.html#PaulM07", "why": "A webpage anchor reference, not a named cryptographic attack."},
+  {"guess": "scrypt", "member": false, "name": "scrypt", "why": "A password-based key derivation function, not a cryptographic attack."},
+  {"guess": "security-rc4-tls", "member": false, "name": "security-rc4-tls", "why": "A generic topic slug, not a named cryptographic attack."},
+  {"guess": "software-as-a-service", "member": false, "name": "software-as-a-service", "why": "A software delivery model, not a cryptographic attack."},
+  {"guess": "ssl_attacks_survey.pdf", "member": false, "name": "ssl_attacks_survey.pdf", "why": "A PDF filename, not a named cryptographic attack."},
+  {"guess": "x86_64-unknown-linux-gnu", "member": false, "name": "x86_64-unknown-linux-gnu", "why": "A compiler target triple, not a cryptographic attack."},
+  {"guess": "yescrypt", "member": false, "name": "yescrypt", "why": "A password-hashing and key derivation function, not a cryptographic attack."}
+]
+```
+
+

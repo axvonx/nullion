@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis",
+   "why": "Wikipedia 'List of' page of notable static analysis tools, grouped by language and including formal-methods tools (e.g. Coverity, Cppcheck, Clang, Frama-C, CPAchecker, SPARK)"
+  },
+  {
+   "url": "https://github.com/analysis-tools-dev/static-analysis",
+   "why": "Large maintained, curated list of static analysis (SAST) tools and linters for all programming languages, config files and build tools"
+  },
+  {
+   "url": "https://owasp.org/www-community/Source_Code_Analysis_Tools",
+   "why": "OWASP's current table of source code analysis (SAST) tools, both commercial and open source/free"
+  },
+  {
+   "url": "https://wiki.owasp.org/index.php/Source_Code_Analysis_Tools",
+   "why": "Archived OWASP wiki list of SAST tools grouped into OWASP projects, free/open source and commercial (e.g. SonarQube, LAPSE, Graudit, RIPS, Coverity, CxSAST); may be out of date"
+  },
+  {
+   "url": "https://github.com/caramelomartins/awesome-linters",
+   "why": "Community-maintained 'awesome' list of linters (static analysis tools) by language"
+  },
+  {
+   "url": "https://www.nist.gov/itl/csd/secure-systems-and-applications/source-code-security-analyzers",
+   "why": "NIST SAMATE list of source code security analyzers"
+  }
+ ]
+}

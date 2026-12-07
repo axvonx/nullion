@@ -3,7 +3,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 > Any named first-order or preconditioned optimizer that updates parameters from gradients, from papers or library implementations.
 
 ## Off-by-one
-- SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD (auto)
+- SGD | Stochastic Gradient Descent | gradient descent | Polyak SGD | GradientDescentOptimizer | MomentumOptimizer (auto)
 - Adam | Adaptive Moment Estimation (auto)
 
 ## Null pointer exception
@@ -11,18 +11,21 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Adagrad | Adaptive Gradient (auto)
 - L-BFGS | Limited-memory BFGS (auto)
 - Newton's method | Newton-Raphson (auto)
-- RMSProp | Root Mean Square Propagation (auto)
+- RMSProp | Root Mean Square Propagation | Centered RMSProp | ApplyCenteredRMSProp (auto)
 - momentum | SGD with momentum | heavy ball | momentum SGD (auto)
 - Nesterov accelerated gradient | NAG | Nesterov momentum (auto)
 
 ## Memory leak
 - Levenberg-Marquardt | LM | damped least-squares (auto)
+- DP-SGD | optax.contrib.dpsgd (auto)
 
 ## Race condition
 - BFGS | Broyden-Fletcher-Goldfarb-Shanno (auto)
 - Gauss-Newton | Gauss-Newton algorithm (auto)
 - Ranger (auto)
 - conjugate gradient | CG (auto)
+- Proximal Adagrad | ProximalAdagradOptimizer (auto)
+- Optimistic Gradient Descent | Optimistic Gradient Descent in a Bilinear Min-Max Problem (auto)
 
 ## Heisenbug
 - Schedule-Free AdamW | Schedule-Free (auto)
@@ -38,13 +41,13 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - AdaGrad-Norm (auto)
 - diffGrad (auto)
 - nonlinear conjugate gradient | Nonlinear conjugate gradient method (auto)
-- proximal gradient descent | proximal gradient | ISTA | Proximal gradient method (auto)
+- proximal gradient descent | proximal gradient | ISTA | Proximal gradient method | ProximalGradientDescentOptimizer (auto)
 - coordinate descent | stochastic coordinate descent (auto)
 - mirror descent (auto)
 - Frank-Wolfe | conditional gradient | Frank–Wolfe algorithm (auto)
 - Adadelta (auto)
 - LAMB | Layer-wise Adaptive Moments | Layer-wise Adaptive Moments optimizer for Batch training (auto)
-- FTRL | Follow-The-Regularized-Leader | FTRL-Proximal (auto)
+- FTRL | Follow-The-Regularized-Leader | FTRL-Proximal | FtrlOptimizer (auto)
 - ASGD | Averaged SGD | Averaged Stochastic Gradient Descent (auto)
 - AMSGrad (auto)
 - AdaBelief (auto)
@@ -63,7 +66,7 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Yogi (auto)
 - natural gradient | Natural gradient descent | NGD (auto)
 - SOAP (auto)
-- AdEMAMix (auto)
+- AdEMAMix | Simplified AdEMAMix | optax.contrib.ScaleBySimplifiedAdEMAMixState (auto)
 - ADOPT (auto)
 - Barzilai–Borwein method | Barzilai-Borwein (auto)
 - COCOB (auto)
@@ -80,6 +83,13 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 - Lookahead (auto)
 - Apollo (auto)
 - LARS | Layer-wise Adaptive Rate Scaling (auto)
+- AdagradDA | ApplyAdagradDA (auto)
+- AddSign | ApplyAddSign (auto)
+- PowerSign | ApplyPowerSign (auto)
+- DoWG | optax.contrib.DoWGState (auto)
+- Mechanic | optax.contrib.MechanicState (auto)
+- MoMo-Adam | optax.contrib.MomoAdamState (auto)
+- Schedule-Free SGD | optax.contrib.schedule_free_sgd (auto)
 
 ## Bit Flip
 - Shampoo
@@ -87,3 +97,8 @@ id: gradient-based-optimizer · domain: data-graphics-algorithms · status: appr
 
 ## Inbox
 - Noisy SGD | optax.noisy_sgd (suggested: heisenbug)
+- Dark (suggested: heisenbug)
+- Kron (suggested: heisenbug)
+- Optimistic Adam v2 | optax.optimistic_adam_v2 (suggested: race)
+- Polyak step size | optax.scale_by_polyak (suggested: race)
+- SdcaOptimizer (suggested: race)

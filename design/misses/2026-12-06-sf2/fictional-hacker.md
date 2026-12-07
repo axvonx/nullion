@@ -1,0 +1,441 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## fictional-hacker · Name a fictional hacker or programmer
+- A Certain Magical Index · ×1
+- Abby Sciuto · ×1
+- Ace Ventura · ×1
+- Actors & Actresses · ×1
+- Adam Mitchell · ×1
+- Aelita Schaeffer · ×1
+- Agent Toby Lee Shavers · ×1
+- Agents of S.H.I.E.L.D · ×1
+- Akira Shirase · ×1
+- Alec Sadler · ×1
+- Alex Trusk · ×1
+- Alias · ×1
+- Amadeus Cho · ×1
+- Anarky · ×1
+- Angela Montenegro · ×1
+- Animals · ×1
+- Aoi · ×1
+- Apex Legends · ×1
+- Apoc · ×1
+- April O'Neil · ×1
+- Arrow · ×1
+- Art & Design · ×1
+- Artemis Fowl II · ×1
+- Artificial Kidz · ×1
+- Assassin's Creed · ×1
+- Assassin's Creed II · ×1
+- Auggie Anderson · ×1
+- Authors · ×1
+- Axel Torvalds · ×1
+- Bait · ×1
+- Barbara Gordon/Oracle · ×1
+- Barry Allen · ×1
+- Batgirl · ×1
+- Batman · ×1
+- Batman -related comics · ×1
+- Batman Beyond · ×1
+- Batman Family · ×1
+- Beauty · ×1
+- Bentley · ×1
+- Bentley Raccoon · ×1
+- Bilbo · ×1
+- Billy Cranston · ×1
+- Birds of Prey · ×1
+- Bishop · ×1
+- Bitwise · ×1
+- Black Lotus · ×1
+- Blake's 7 · ×1
+- Blue Box · ×1
+- Bob the Dog · ×1
+- Bobby · ×1
+- Bones · ×1
+- Books · ×1
+- Boris Grishenko · ×1
+- Breaking In · ×1
+- Bret Harrison · ×1
+- Brian Spencer · ×1
+- Bristol · ×1
+- Brody Nelson · ×1
+- Bronya Zaychik · ×1
+- Bruce Wayne · ×1
+- Bryce Larkin · ×1
+- Bryce Lynch · ×1
+- Burns Flipper · ×1
+- Cadel English · ×1
+- Catherine Jinks · ×1
+- Charlie · ×1
+- Charlie Bradbury · ×1
+- Chihiro Fujisaki · ×1
+- Chisame Hasegawa · ×1
+- Chloe Price · ×1
+- Christopher Pelant · ×1
+- Chuck · ×1
+- Cindy "Mac" Mackenzie · ×1
+- Cisco · ×1
+- Cisco Ramon · ×1
+- Citizen Z · ×1
+- Clara Lille · ×1
+- Clara Oswald · ×1
+- Code Lyoko · ×1
+- Coel · ×1
+- Colin Mason · ×1
+- Colonel Stuart · ×1
+- Comic Book Guy · ×1
+- Comic Book Series · ×1
+- Command & Conquer · ×1
+- Contact · ×1
+- Cory Doctorow · ×1
+- Cosmo · ×1
+- Covert Affairs · ×1
+- Cowboy · ×1
+- Cowboy Bebop · ×1
+- Crake · ×1
+- Criminal Minds · ×1
+- Crypto · ×1
+- Cult of the Dead Cow · ×1
+- Cyberpunk 2020 · ×1
+- Cyberpunk 2077 · ×1
+- Cyberwarfare · ×1
+- Cyborg · ×1
+- Cypher · ×1
+- Cyrus Grissom · ×1
+- DC Comics · ×1
+- Da5id Meier · ×1
+- Daisy "Skye" Johnson · ×1
+- Damian Wayne · ×1
+- Damien Brenks · ×1
+- Daniel Krumitz · ×1
+- Dark Angel · ×1
+- Dark0 · ×1
+- Darryl Roskow · ×1
+- Date Added · ×1
+- David Levinson · ×1
+- DedSec · ×1
+- Delford Wade · ×1
+- Demonseed Elite · ×1
+- Dexter Witer · ×1
+- Die Hard · ×1
+- Doctor Who · ×1
+- Dozer · ×1
+- Dr. Hal Emmerich · ×1
+- Drawing Blood · ×1
+- Ducky Epstein · ×1
+- Duke Thomas · ×1
+- Earth · ×1
+- Eden of the East · ×1
+- Edward Lyle · ×1
+- Elektra · ×1
+- Emmanuel Goldstein · ×1
+- Enemy of the State · ×1
+- Enki · ×1
+- Erwin Emery · ×1
+- Eugene Belford · ×1
+- Eureka · ×1
+- Explore · ×1
+- F8th · ×1
+- Fictional Characters · ×1
+- Fictional hackers · ×1
+- Fictional programmers · ×1
+- Fictional technopaths · ×1
+- Frank Pritchard · ×1
+- Freddie · ×1
+- Fsociety · ×1
+- Furious 7 · ×1
+- Games · ×1
+- General Hospital · ×1
+- Ghost · ×1
+- Ghost Rider 2099 · ×1
+- Ghost in the Machine · ×1
+- Ghost in the Shell · ×1
+- Gone in 60 Seconds · ×1
+- Gus Gorman · ×1
+- Hacker · ×1
+- Hacker Evolution · ×1
+- Hackers · ×1
+- Hackers in video games · ×1
+- Hacknet · ×1
+- Hacktivism · ×1
+- Handsome Jack · ×1
+- Hauk · ×1
+- Haz Devkar · ×1
+- Henry Dorsett Case · ×1
+- Hex · ×1
+- Hitman 3 · ×1
+- Honkai · ×1
+- Honkai Impact 3rd · ×1
+- Horatio Carlin · ×1
+- Huck · ×1
+- Hughie Campbell · ×1
+- Hush · ×1
+- Ianto Jones · ×1
+- Images · ×1
+- Independence Day · ×1
+- Inspector Gadget · ×1
+- Iron Man · ×1
+- Itaru "Daru" Hashida · ×1
+- JB Markowicz · ×1
+- Jack · ×1
+- Jack Devlin · ×1
+- Jack Harkness · ×1
+- Jake Ballard · ×1
+- Jake Jensen · ×1
+- Jargon · ×1
+- Jeffery Deaver · ×1
+- Jhala · ×1
+- Jhali · ×1
+- Jimmy Alhazared · ×1
+- Job · ×1
+- Jobe Smith · ×1
+- John Connor · ×1
+- John Fitzgerald Byers · ×1
+- John M. Green · ×1
+- John Sandford · ×1
+- Johnny Chase · ×1
+- Johnny Mnemonic · ×1
+- Jones · ×1
+- Josh Sauchak · ×1
+- Juiz · ×1
+- Jumpin' Jack Flash · ×1
+- Jurassic Park · ×1
+- Justin Taylor · ×1
+- Kaguya · ×1
+- Karkat Vantas · ×1
+- Karl Hochman · ×1
+- Kate · ×1
+- Kate Orman · ×1
+- Kato · ×1
+- Kaya in da Skya · ×1
+- Kayo Ramos · ×1
+- Kazari Uiharu · ×1
+- Kerr Avon · ×1
+- Kevin · ×1
+- Kevin Lynch · ×1
+- Kevin Mitnick · ×1
+- Kidd · ×1
+- Kim Possible · ×1
+- King Candy · ×1
+- Kinzie Kensington · ×1
+- Larry Laffer · ×1
+- Lee Sampson · ×1
+- Lenora Kastner · ×1
+- Leslie Romero · ×1
+- Lieutenant Green · ×1
+- Life is Strange · ×1
+- Link · ×1
+- List of Matrix series characters · ×1
+- List of computer criminals · ×1
+- List of fictional hackers · ×1
+- Lists · ×1
+- Little Brother · ×1
+- Live Free or Die Hard · ×1
+- Livingston Dell · ×1
+- Logan Cale · ×1
+- Login · ×1
+- Login or Signup · ×1
+- Lone Wolf McQuade · ×1
+- Lonnie Machin · ×1
+- Lucas Wolenczak · ×1
+- Lucyna Kushinada · ×1
+- Lyle · ×1
+- Mage · ×1
+- Makoto Tsukumo · ×1
+- Marco Rossi · ×1
+- Marcus "Augur" Deveraux · ×1
+- Marcus Greenhorn · ×1
+- Margaret "Sosh" Perkins · ×1
+- Mark · ×1
+- Martin Clemens · ×1
+- Master Blaster · ×1
+- Matt Miller · ×1
+- Max Headroom · ×1
+- Maxine Gibson · ×1
+- Maya "Echo" Visari · ×1
+- Mega Man X · ×1
+- Melvin Frohike · ×1
+- Merlin of Amber · ×1
+- Metal Gear Solid · ×1
+- Metal Slug · ×1
+- Michael Bolton · ×1
+- Michael Lee · ×1
+- Mickey Smith · ×1
+- Micro / David Lieberman · ×1
+- Middy · ×1
+- Mission · ×1
+- Mistletoe Murders · ×1
+- Morpheus · ×1
+- Mouse · ×1
+- Movies · ×1
+- Mr. Universe · ×1
+- Music · ×1
+- Music artists · ×1
+- Mystic Messenger · ×1
+- Nadia Vulvokov · ×1
+- Naix · ×1
+- National Treasure · ×1
+- Netcat · ×1
+- Nick Haflinger · ×1
+- Night Thrasher · ×1
+- Nikita · ×1
+- Nikolai Dante · ×1
+- Nine Ball · ×1
+- Ninjak · ×1
+- Niobe · ×1
+- Nolan Ross · ×1
+- Nomi Marks · ×1
+- Ocean's 8 · ×1
+- Ocean's Eleven · ×1
+- Ocean's Thirteen · ×1
+- Office Space · ×1
+- Oliver Wendell Jones · ×1
+- Oryx and Crake · ×1
+- Paige Harris · ×1
+- Past Doctor Adventures · ×1
+- Patrick Carman · ×1
+- Paul Cook · ×1
+- Penny · ×1
+- People · ×1
+- Person of Interest · ×1
+- Persona 5 · ×1
+- Peter Parker · ×1
+- Phate · ×1
+- Phrack · ×1
+- Phreaky Phreddy · ×1
+- Places · ×1
+- Ponder Stibbons · ×1
+- Project 2501 · ×1
+- Rache Bartmoss · ×1
+- Rahul Ligma · ×1
+- Ramsey · ×1
+- Ramόn Sánchez · ×1
+- Raven · ×1
+- Raven Ramirez · ×1
+- Raymond Kenney · ×1
+- ReBoot · ×1
+- Rebecca Crane · ×1
+- Recently wanted · ×1
+- Reginald Barclay · ×1
+- Reviews · ×1
+- Richard Langly · ×1
+- Rick Jones · ×1
+- Rickie Lukens · ×1
+- Riddler · ×1
+- Riley Davis · ×1
+- Riley Poole · ×1
+- Robin · ×1
+- Robin Sage · ×1
+- RoboCop · ×1
+- Roger Zelazny · ×1
+- Roland Travis · ×1
+- Roxy Lalonde · ×1
+- Sadak · ×1
+- Saints Row · ×1
+- Sam Winchester · ×1
+- Samantha Groves · ×1
+- Samir Nagheenanajad · ×1
+- Scandal · ×1
+- Seto Kaiba · ×1
+- Seven of Nine · ×1
+- Seymour Birkoff · ×1
+- Shama Biswas · ×1
+- Shinji Mimura · ×1
+- Shion Uzuki · ×1
+- Signup · ×1
+- Simon & Simon · ×1
+- Simon Gruber · ×1
+- Sly Cooper · ×1
+- Snow Crash · ×1
+- Song So Mi · ×1
+- Spider · ×1
+- Spider Murphy · ×1
+- Splinter Cell · ×1
+- Spy · ×1
+- Stan Johnson · ×1
+- Stephanie Brown · ×1
+- Steve Cylander · ×1
+- Strike · ×1
+- Striker · ×1
+- Sue Denim · ×1
+- Sunil Markesh · ×1
+- Superman III · ×1
+- Switch · ×1
+- System Shock · ×1
+- T-Bug · ×1
+- TV Shows · ×1
+- Tag popularity · ×1
+- Takagi Fujimaru · ×1
+- Tamar Rabinyan · ×1
+- Tank · ×1
+- Taz Finch · ×1
+- Team Fortress 2 · ×1
+- Team Knight Rider · ×1
+- Terminator 2 · ×1
+- Terms of Service · ×1
+- Terry Doolittle · ×1
+- Terry McDaniels · ×1
+- The Chronicles of Amber · ×1
+- The Core · ×1
+- The Doctor · ×1
+- The Flash · ×1
+- The Hacker · ×1
+- The Hacker Files · ×1
+- The Italian Job · ×1
+- The Kaguya Trials · ×1
+- The Laughing Man · ×1
+- The Lawnmower Man · ×1
+- The Longest Journey · ×1
+- The Losers · ×1
+- The Matrix · ×1
+- The Raccoons · ×1
+- The Shockwave Rider · ×1
+- The X-Files · ×1
+- Theo · ×1
+- Theodore "T.J." Johnson · ×1
+- Theora Jones · ×1
+- This list may not reflect recent changes · ×1
+- Thomas Gabriel · ×1
+- Tim Drake · ×1
+- Toby · ×1
+- Tom Collins · ×1
+- Tom Paris · ×1
+- Tony Stark · ×1
+- Top Rated · ×1
+- Toys & Collectibles · ×1
+- Tron · ×1
+- Tulip Olsen · ×1
+- Update feed · ×1
+- Vampire · ×1
+- Veronica Mars · ×1
+- Vibe · ×1
+- Victor Stone · ×1
+- View more categories » · ×1
+- Virgil Malloy · ×1
+- W1n5t0n · ×1
+- Wade Load · ×1
+- Warehouse 13 · ×1
+- Watch Dogs · ×1
+- Watch Dogs 2 · ×1
+- Weasel · ×1
+- Web TV & Podcasts · ×1
+- Wendy Harris · ×1
+- Wilky LaGuerre · ×1
+- Witch Hunter Robin · ×1
+- Wreck-It Ralph · ×1
+- Wyatt Gillette · ×1
+- Yutaka · ×1
+- Z Nation · ×1
+- Zach Bosch · ×1
+- Zane Donovan · ×1
+- seaQuest DSV · ×1
+- « Prev 1 2 3 Next » · ×1
+- 🎞️ Movies · ×1
+- 🐨 Animals · ×1
+- 💿 DVDs/Blu-Ray · ×1
+- 📺 TV Shows · ×1
+- 🖼️ Art & Design · ×1
+- 🗺️ Places · ×1
+- 🤖 Toys & Collectibles · ×1
+- 🦸 Comic Book Series · ×1
+- 🧑🏼‍🤝‍🧑🏼 People · ×1

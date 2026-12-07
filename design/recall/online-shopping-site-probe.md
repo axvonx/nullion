@@ -1,0 +1,176 @@
+# Head-recall probe: online-shopping-site (Name an online shopping site)
+
+Head (50 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 96% playable, bar 80%. All depths: 156 of 160 real probe answers are playable (98%); 4 only in the Inbox; 0 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- B2B and wholesale marketplaces: ThomasNet
+- big-chain storefronts: Walgreens, CVS
+- classifieds and peer-to-peer listings: Subito
+- first-party digital storefronts: Origin
+
+## Inbox only (rejected in play until promoted)
+- Walgreens
+- CVS
+- Subito
+- Origin
+
+## Judged
+- ThomasNet (×1): not an answer: It is an industrial supplier directory and sourcing platform that does not sell goods or run checkout, so it falls outside the shopping-site scope.
+
+## Covered
+- Amazon
+- eBay
+- Etsy
+- AliExpress
+- Temu
+- Mercari
+- Facebook Marketplace
+- Poshmark
+- Depop
+- Discogs
+- TikTok Shop
+- Redbubble
+- StockX
+- Bonanza
+- Reverb
+- Grailed
+- Zazzle
+- Society6
+- Whatnot
+- Ruby Lane
+- TheRealReal
+- Rakuten
+- Flipkart
+- Zalando
+- Mercado Libre
+- Taobao
+- Coupang
+- JD.com
+- Tmall
+- Shopee
+- Lazada
+- Pinduoduo
+- Allegro
+- Otto
+- Jumia
+- Trendyol
+- Myntra
+- Snapdeal
+- Tokopedia
+- Ozon
+- Wildberries
+- Cdiscount
+- Bol.com
+- Takealot
+- Meesho
+- Noon
+- Walmart
+- Target
+- Best Buy
+- Costco
+- IKEA
+- Home Depot
+- Lowe's
+- Macy's
+- Staples
+- Kohl's
+- Nordstrom
+- Sam's Club
+- Tesco
+- Argos
+- Office Depot
+- Sears
+- Newegg
+- Shein
+- Chewy
+- Wayfair
+- Digi-Key
+- Mouser
+- B&H
+- Adafruit
+- SparkFun
+- Micro Center
+- Zappos
+- Overstock
+- Sephora
+- REI
+- Adorama
+- Crutchfield
+- Sweetwater
+- Newark
+- RS Components
+- Farnell
+- Banggood
+- McMaster-Carr
+- Grainger
+- Allied Electronics
+- Backcountry
+- Craigslist
+- Gumtree
+- OLX
+- Kijiji
+- Vinted
+- OfferUp
+- Leboncoin
+- Marktplaats
+- Avito
+- Trade Me
+- Shpock
+- Kleinanzeigen
+- Carousell
+- Letgo
+- Milanuncios
+- Alibaba
+- IndiaMART
+- DHgate
+- Global Sources
+- Made-in-China.com
+- 1688.com
+- TradeIndia
+- Faire
+- Amazon Business
+- EC21
+- Steam
+- App Store
+- Google Play
+- GOG
+- Epic Games Store
+- Microsoft Store
+- Humble Bundle
+- itch.io
+- PlayStation Store
+- Nintendo eShop
+- iTunes Store
+- Bandcamp
+- Battle.net
+- Ubisoft Connect
+- Amazon Appstore
+- Samsung Galaxy Store
+- Desura
+- Impulse
+- Direct2Drive
+- Beatport
+- Webvan
+- Pets.com
+- eToys
+- Boo.com
+- Kozmo.com
+- Buy.com
+- Egghead.com
+- CDnow
+- Value America
+- Garden.com
+- Fogdog
+- HomeGrocer
+- Urbanfetch
+- Mothernature.com
+- Cyberian Outpost
+- Fab.com
+- Gilt Groupe
+- ThinkGeek
+- Jet.com
+- Diapers.com
+- Boxed
+- CafePress
+- Streamline.com
+- Living.com

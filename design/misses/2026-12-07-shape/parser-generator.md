@@ -1,0 +1,374 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## parser-generator · Name a parser generator
+- A Parsing Machine for PEGs · ×1
+- ANTLR4 Wiki · ×1
+- APG [ citation needed ] · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- Alessandro Warth · ×1
+- All 546 · ×1
+- All Features · ×1
+- Apache License 2.0 · ×1
+- Arpeggio · ×1
+- BITES instead of FIRST for Parsing Expression Grammar · ×1
+- Beaver [ 4 ] [ 5 ] · ×1
+- Better Extensibility through Modular Syntax · ×1
+- Boolean grammar · ×1
+- Boolean grammars · ×1
+- Branches · ×1
+- Bryan Ford · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C 47 · ×1
+- C# 37 · ×1
+- C# Flex · ×1
+- C# Lex · ×1
+- C++ 67 · ×1
+- CL-Yacc [ 6 ] [ 7 ] · ×1
+- CS&P 2009 · ×1
+- CS&P'2006 · ×1
+- CUP [ 10 ] [ 11 ] · ×1
+- CYK · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Chart Left corner · ×1
+- Chomsky Type 2 · ×1
+- Chomsky Type 3 · ×1
+- Chris Seaton · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Collections · ×1
+- Common Lisp · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compiler-compiler · ×1
+- Context-Free · ×1
+- Context-free languages · ×1
+- Converting regexes to Parsing Expression Grammars · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- CppCC [ 8 ] [ 9 ] · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DCGs + Memoing = Packrat Parsing · ×1
+- DLS 2007 · ×1
+- DSL · ×1
+- Definite clause grammar · ×1
+- Deterministic parsing · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Direct Left-Recursive Parsing Expression Grammars · ×1
+- Discussions · ×1
+- Do not share my personal information · ×1
+- Documentation · ×1
+- Dynamic programming · ×1
+- EBNF · ×1
+- Enterprises · ×1
+- Essence [ 14 ] · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Fewest forks · ×1
+- Fewest stars · ×1
+- Financial services · ×1
+- Fork 0 · ×1
+- From Regular Expressions to Parsing Expression Grammars · ×1
+- GNU Emacs · ×1
+- GNU LGPL · ×1
+- GOLD [ 16 ] · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go 21 · ×1
+- Government · ×1
+- Grammar Name · ×1
+- Healthcare · ×1
+- Hime Parser Generator · ×1
+- Hyacc [ 18 ] · ×1
+- Ian Piumarta · ×1
+- If not · ×1
+- Information and Control · ×1
+- Insights · ×1
+- Integrations · ×1
+- IronMeta · ×1
+- IronText Library · ×1
+- Java 53 · ×1
+- JavaCC [ 19 ] [ 20 ] · ×1
+- JavaScript · ×1
+- JavaScript 36 · ×1
+- John Meacham · ×1
+- Kathleen Fisher · ×1
+- Kotlin 11 · ×1
+- LALR · ×1
+- LICENSE · ×1
+- LL · ×1
+- LR · ×1
+- LR Simple · ×1
+- LRSTAR [ 27 ] · ×1
+- Lambda PEG · ×1
+- Laurence Tratt · ×1
+- Least recently updated · ×1
+- Left corner · ×1
+- Logical Methods in Computer Science · ×1
+- MIT license · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Modular Syntax Demands Verification · ×1
+- Most forks · ×1
+- Most stars · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Object Pascal · ×1
+- Operator Shunting-yard · ×1
+- Orlando Hill · ×1
+- Output languages · ×1
+- PADL '08 · ×1
+- PEG · ×1
+- PEG Template Library · ×1
+- PEG paper · ×1
+- PEGTL [ 39 ] · ×1
+- PEPM '08 · ×1
+- Packrat Parsing · ×1
+- Packrat Parsing in Scala · ×1
+- Packrat parsers can support left recursion · ×1
+- Packrat parsing support · ×1
+- Parrot bytecode · ×1
+- Parrot virtual machine · ×1
+- Parse [ 36 ] · ×1
+- Parse tree · ×1
+- Parser Grammar Engine · ×1
+- Parser Objects · ×1
+- Parser generator · ×1
+- Parser generator LALR · ×1
+- Parsing Algorithm Name · ×1
+- Parsing Expression Grammars for Structured Data · ×1
+- Parsing algorithms · ×1
+- Parsing algorithms with backtrack · ×1
+- Partners · ×1
+- Peggy [ 38 ] · ×1
+- Precedence Simple · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Projects · ×1
+- Pull requests · ×1
+- PyPy rlib · ×1
+- Python 66 · ×1
+- README · ×1
+- README.md · ×1
+- REX [ 30 ] · ×1
+- Ralph Becket · ×1
+- Recently updated · ×1
+- Recursive ascent · ×1
+- Recursive descent · ×1
+- Regular languages · ×1
+- Related topics · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Robert Grimm · ×1
+- Roberto Ierusalimschy · ×1
+- Roman R. Redziejowski · ×1
+- Roman Redziejowski · ×1
+- Runtime-extensible · ×1
+- Rust 50 · ×1
+- SDF /SGLR · ×1
+- SLK [ 31 ] · ×1
+- SLY [ 33 ] · ×1
+- Scannerless GLR · ×1
+- Scannerless parsing · ×1
+- Scheme 48 · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sign up · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Smalltalk · ×1
+- Some Aspects of Parsing Expression Grammar · ×1
+- Star 1.1k · ×1
+- Star 1.6k · ×1
+- Star 19.1k · ×1
+- Star 3.5k · ×1
+- Star 319 · ×1
+- Star 342 · ×1
+- Star 4.9k · ×1
+- Star 405 · ×1
+- Star 413 · ×1
+- Star 414 · ×1
+- Star 415 · ×1
+- Star 423 · ×1
+- Star 451 · ×1
+- Star 465 · ×1
+- Star 489 · ×1
+- Star 495 · ×1
+- Star 570 · ×1
+- Star 634 · ×1
+- Star 8 · ×1
+- Star 808 · ×1
+- Star 924 · ×1
+- Startups · ×1
+- Support Customer support · ×1
+- Sweet Parser · ×1
+- Sylvain Schmitz · ×1
+- Sérgio Medeiros · ×1
+- TP Yacc · ×1
+- Tail recursive · ×1
+- Terence Parr · ×1
+- The PEG Mailing List · ×1
+- The TMG Recognition Schema · ×1
+- Todd Millstein · ×1
+- Top-down · ×1
+- Toy Parser Generator · ×1
+- Training · ×1
+- Tree-Sitter [ 34 ] · ×1
+- Trending · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tunnel Grammar Studio · ×1
+- Tunnel Parsing · ×1
+- Turbo Pascal · ×1
+- TypeScript 29 · ×1
+- Updated Aug 21 · ×1
+- Updated Aug 22 · ×1
+- Updated Aug 27 · ×1
+- Updated Dec 6 · ×1
+- Updated Jul 10 · ×1
+- Updated Jun 29 · ×1
+- Updated Jun 4 · ×1
+- Updated May 30 · ×1
+- Updated May 9 · ×1
+- Updated Nov 23 · ×1
+- Updated Nov 24 · ×1
+- Updated Nov 27 · ×1
+- Updated Nov 30 · ×1
+- Updated Nov 6 · ×1
+- Updated Nov 8 · ×1
+- Updated Oct 19 · ×1
+- Updated Oct 25 · ×1
+- Updated Sep 3 · ×1
+- View all files · ×1
+- Visual BNF · ×1
+- Visual BNF [ 35 ] · ×1
+- Visual Basic · ×1
+- Visual Basic .NET · ×1
+- Visual C++ · ×1
+- Visual Studio · ×1
+- Water-Melon · ×1
+- Wayback Machine · ×1
+- Whale Calf · ×1
+- Why GitHub · ×1
+- Wikipedia · ×1
+- Zoltan Somogyi · ×1
+- a portable packrat parser library for Scheme · ×1
+- abstract-syntax-tree · ×1
+- adding citations to reliable sources · ×1
+- arpeggio_ · ×1
+- big-parsers-generators-comparison · ×1
+- chilon · ×1
+- citation needed · ×1
+- cl-peg · ×1
+- clarification needed · ×1
+- comparison · ×1
+- compiler-compiler · ×1
+- conjunctive grammar · ×1
+- conjunctive grammars · ×1
+- context-free grammar · ×1
+- context-sensitive grammar · ×1
+- context-sensitive grammars · ×1
+- deterministic context-free languages · ×1
+- deterministic finite automaton · ×1
+- deterministic pushdown automata · ×1
+- documentation here · ×1
+- domain-specific-language · ×1
+- eXTensible C · ×1
+- examples · ×1
+- experiments · ×1
+- expression-parser · ×1
+- eyapp [ 15 ] · ×1
+- generated-parser · ×1
+- genturfa'i · ×1
+- github.com/topics/parsing · ×1
+- gitignore · ×1
+- grammar-interpreter · ×1
+- grammar-specification · ×1
+- grammar::peg · ×1
+- http://www.dabeaz.com/ply/ · ×1
+- https://docs.python.org/3/library/re.html · ×1
+- https://fdik.org/pyPEG/ · ×1
+- https://github.com/antlr/antlr4 · ×1
+- https://github.com/cesbit/pyleri · ×1
+- https://github.com/erikrose/parsimonious · ×1
+- https://github.com/lark-parser/lark · ×1
+- https://github.com/neogeny/TatSu · ×1
+- https://github.com/pyparsing/pyparsing · ×1
+- https://github.com/r1chardj0n3s/parse · ×1
+- https://github.com/textX/Arpeggio · ×1
+- https://github.com/textX/textX · ×1
+- https://github.com/waxeye-org/waxeye · ×1
+- https://github.com/we-like-parsers/pegen · ×1
+- https://parsley.readthedocs.io/en/latest/ · ×1
+- https://pypi.org/project/lrparsing/ · ×1
+- https://pypi.org/project/regex/ · ×1
+- https://sly.readthedocs.io/en/latest/sly.html#sly-overview · ×1
+- improve this article · ×1
+- intellij-plugin-v4 · ×1
+- lalr-parser-generator · ×1
+- language-recognition · ×1
+- lexer generators · ×1
+- lrparsing · ×1
+- lrparsing_ · ×1
+- mathematical-parser · ×1
+- more citations · ×1
+- nez [ 37 ] · ×1
+- nondeterministic finite automaton · ×1
+- packrat parsing paper · ×1
+- parboiled · ×1
+- parser generators · ×1
+- parser-combinators · ×1
+- parser-generator · ×1
+- parsiminious · ×1
+- parsimonious_ · ×1
+- parsimonious_/ · ×1
+- parsing expression grammars · ×1
+- parsing-expression-grammars · ×1
+- pattern-matching · ×1
+- peg-parser · ×1
+- peg.rkt · ×1
+- peg/leg · ×1
+- poetry.lock · ×1
+- programming-language · ×1
+- public domain · ×1
+- pyparsing · ×1
+- pyproject.toml · ×1
+- racc [ 28 ] · ×1
+- reactive-programming · ×1
+- recursive-descent-parser · ×1
+- refactoring-tools · ×1
+- regular expression · ×1
+- regular grammar · ×1
+- regular-expressions · ×1
+- relational-algebra · ×1
+- reverse-engineering · ×1
+- semantic-analysis · ×1
+- source-to-source · ×1
+- standard-library · ×1
+- syntax-parser · ×1
+- syntax-parsing · ×1
+- template-language · ×1
+- the LPeg pattern-matching library · ×1
+- the Wikipedia entry on PEGs · ×1
+- vembyr · ×1
+- x86 assembly language · ×1
+- xnuinside · ×1
+- xtc · ×1
+- yapp [ 15 ] · ×1
+

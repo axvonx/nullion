@@ -4,30 +4,34 @@
    "repo": "python/cpython",
    "dir": "cpython-builtins-rst",
    "paths": [
-    "Doc/library"
+    "Doc/builtins"
    ]
   }
  ],
  "extract": [
   {
    "tree": "src/cpython-builtins-rst",
-   "file": "Doc/library/functions.rst",
-   "regex": "^\\.\\. (?:function|class|decorator):: ([A-Za-z_][A-Za-z_0-9]*)"
+   "file": "Doc/builtins/functions.rst",
+   "regex": "^\\.\\. (?:function|class|decorator):: ([A-Za-z_][A-Za-z_0-9]*)",
+   "partial": "the regex takes only the directive lines that name built-in functions, types and decorators; the prose, parameter lists and other directives in the file are not registry entries"
   },
   {
    "tree": "src/cpython-builtins-rst",
-   "file": "Doc/library/stdtypes.rst",
-   "regex": "^\\.\\. class:: ([A-Za-z_][A-Za-z_0-9]*)"
+   "file": "Doc/builtins/stdtypes.rst",
+   "regex": "^\\.\\. class:: ([A-Za-z_][A-Za-z_0-9]*)",
+   "partial": "the regex takes only the class directives naming built-in types; methods, attributes and prose in the file are not registry entries"
   },
   {
    "tree": "src/cpython-builtins-rst",
-   "file": "Doc/library/constants.rst",
-   "regex": "^\\.\\. data:: ([A-Za-z_][A-Za-z_0-9]*)"
+   "file": "Doc/builtins/constants.rst",
+   "regex": "^\\.\\. data:: ([A-Za-z_][A-Za-z_0-9]*)",
+   "partial": "the regex takes only the data directives naming built-in constants; prose and other directives are not registry entries"
   },
   {
    "tree": "src/cpython-builtins-rst",
-   "file": "Doc/library/exceptions.rst",
-   "regex": "^\\.\\. exception:: ([A-Za-z_][A-Za-z_0-9]*)"
+   "file": "Doc/builtins/exceptions.rst",
+   "regex": "^\\.\\. exception:: ([A-Za-z_][A-Za-z_0-9]*)",
+   "partial": "the regex takes only the exception directives, which cover built-in exceptions and warning categories; prose and other directives are not registry entries"
   }
  ],
  "wiki": [
@@ -35,21 +39,23 @@
  ],
  "covers": {
   "functions": [
-   "src/cpython-builtins-rst/Doc/library/functions.rst"
+   "src/cpython-builtins-rst"
   ],
   "types": [
-   "src/cpython-builtins-rst/Doc/library/functions.rst",
-   "src/cpython-builtins-rst/Doc/library/stdtypes.rst",
+   "src/cpython-builtins-rst",
    "Category:Data types"
   ],
   "constants": [
-   "src/cpython-builtins-rst/Doc/library/constants.rst"
+   "src/cpython-builtins-rst"
   ],
   "exceptions": [
-   "src/cpython-builtins-rst/Doc/library/exceptions.rst"
+   "src/cpython-builtins-rst"
   ],
   "warnings": [
-   "src/cpython-builtins-rst/Doc/library/exceptions.rst"
+   "src/cpython-builtins-rst"
   ]
- }
+ },
+ "context": [
+  "Python"
+ ]
 }

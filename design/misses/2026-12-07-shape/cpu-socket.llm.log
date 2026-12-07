@@ -1,0 +1,144 @@
+--- gemini call, 12s, exit 0, prompt 1385 chars, stdout 3655 chars
+hy": "The generic term for a processor, not a named socket."},
+  {"guess": "CPU Sockets Chart", "member": false, "name": "CPU Sockets Chart", "tier": "", "why": "A reference chart title rather than a CPU socket."},
+  {"guess": "CPU sockets and slots", "member": false, "name": "CPU sockets and slots", "tier": "", "why": "A generic category title rather than a named socket."},
+  {"guess": "Cameras", "member": false, "name": "Cameras", "tier": "", "why": "A device category, not a CPU socket."},
+  {"guess": "Cancel reply", "member": false, "name": "Cancel reply", "tier": "", "why": "UI button text, not a CPU socket."},
+  {"guess": "Case", "member": false, "name": "Case", "tier": "", "why": "A computer chassis component, not a CPU socket."},
+  {"guess": "Clarksfield", "member": false, "name": "Clarksfield", "tier": "", "why": "An Intel mobile processor codename, not a CPU socket."},
+  {"guess": "Coffee Lake Refresh", "member": false, "name": "Coffee Lake Refresh", "tier": "", "why": "An Intel processor generation codename, not a CPU socket."},
+  {"guess": "Combined sockets", "member": false, "name": "Combined sockets", "tier": "", "why": "A generic grouping label rather than a named CPU socket."},
+  {"guess": "Consumer Electronics", "member": false, "name": "Consumer Electronics", "tier": "", "why": "A broad product category, not a CPU socket."},
+  {"guess": "Cooling", "member": false, "name": "Cooling", "tier": "", "why": "A thermal management category, not a CPU socket."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1459 chars, stdout 4467 chars
+ticle title, not a CPU socket."},
+  {"guess": "IGP 300 series/RX380", "member": false, "name": "IGP 300 series/RX380", "tier": "off-by-one", "why": "IGP 300 series/RX380 refers to ATI motherboard chipsets, not a CPU socket."},
+  {"guess": "Intel CPU sockets", "member": false, "name": "Intel CPU sockets", "tier": "off-by-one", "why": "Intel CPU sockets is a generic category name rather than a specific named socket."},
+  {"guess": "Itanium 9300-series", "member": false, "name": "Itanium 9300-series", "tier": "off-by-one", "why": "Itanium 9300-series is an Intel processor product line, not a CPU socket."},
+  {"guess": "Itanium processors", "member": false, "name": "Itanium processors", "tier": "off-by-one", "why": "Itanium processors is a CPU family, not a CPU socket."},
+  {"guess": "Kadence WP", "member": false, "name": "Kadence WP", "tier": "off-by-one", "why": "Kadence WP is a WordPress theme and plugin suite, not a CPU socket."},
+  {"guess": "Keyboard", "member": false, "name": "Keyboard", "tier": "off-by-one", "why": "A keyboard is an input peripheral, not a CPU socket."},
+  {"guess": "LGA 1150 / Socket H3", "member": true, "name": "LGA 1150", "tier": "npe", "why": "LGA 1150 (Socket H3) is a well-known Intel desktop CPU socket used by Haswell and Broadwell processors."},
+  {"guess": "LGA 1151 / Socket H4", "member": true, "name": "LGA 1151", "tier": "npe", "why": "LGA 1151 (Socket H4) is a widely used Intel desktop CPU socket for Skylake through Coffee Lake processors."}
+]
+
+
+--- gemini call, 19s, exit 0, prompt 1456 chars, stdout 3884 chars
+name": "Memory", "tier": "", "why": "A computer component, not a CPU socket."},
+  {"guess": "Mike S", "member": false, "name": "Mike S", "tier": "", "why": "A person's name, not a CPU socket."},
+  {"guess": "Mobile", "member": false, "name": "Mobile", "tier": "", "why": "A generic term, not a named CPU socket."},
+  {"guess": "Mobile Expand", "member": false, "name": "Mobile Expand", "tier": "", "why": "UI navigation text, not a CPU socket."},
+  {"guess": "Mobile Expand Laptops", "member": false, "name": "Mobile Expand Laptops", "tier": "", "why": "UI navigation text, not a CPU socket."},
+  {"guess": "Mobile Module Connector", "member": true, "name": "Mobile Module Connector", "tier": "heisenbug", "why": "Intel's Mobile Module Connector (MMC-1/MMC-2) is a laptop CPU mounting standard."},
+  {"guess": "Mobile Pentium II", "member": false, "name": "Mobile Pentium II", "tier": "", "why": "A processor model, not a CPU socket."},
+  {"guess": "Mobile Toggle child menu Expand Laptops", "member": false, "name": "Mobile Toggle child menu Expand Laptops", "tier": "", "why": "UI navigation text, not a CPU socket."},
+  {"guess": "Motherboard", "member": false, "name": "Motherboard", "tier": "", "why": "A printed circuit board that houses the socket, not a CPU socket itself."},
+  {"guess": "Mouse", "member": false, "name": "Mouse", "tier": "", "why": "An input peripheral, not a CPU socket."},
+  {"guess": "Museum", "member": false, "name": "Museum", "tier": "", "why": "Not a CPU socket."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1652 chars, stdout 4363 chars
+e", "why": "An integrated circuit packaging format, not a named CPU socket standard."},
+  {"guess": "Radeon Xpress 1250", "member": false, "name": "Radeon Xpress 1250", "tier": "off-by-one", "why": "An ATI motherboard chipset, not a CPU socket."},
+  {"guess": "Radeon Xpress 200", "member": false, "name": "Radeon Xpress 200", "tier": "off-by-one", "why": "An ATI motherboard chipset, not a CPU socket."},
+  {"guess": "Raven Ridge 14nm", "member": false, "name": "Raven Ridge 14nm", "tier": "off-by-one", "why": "An AMD APU codename, not a CPU socket."},
+  {"guess": "Read More Fixing the IE8 Black Bar Bug Continue", "member": false, "name": "Read More Fixing the IE8 Black Bar Bug Continue", "tier": "off-by-one", "why": "Website navigation text for an article, not a CPU socket."},
+  {"guess": "Read More How to Clean and Fine-Tune a Tape Deck Continue", "member": false, "name": "Read More How to Clean and Fine-Tune a Tape Deck Continue", "tier": "off-by-one", "why": "Website navigation text for an article, not a CPU socket."},
+  {"guess": "Read More IDF Tel Aviv 2005 Coverage Continue", "member": false, "name": "Read More IDF Tel Aviv 2005 Coverage Continue", "tier": "off-by-one", "why": "Website navigation text for an article, not a CPU socket."},
+  {"guess": "Read More Phenom II X6 1090T CPU Review Continue", "member": false, "name": "Read More Phenom II X6 1090T CPU Review Continue", "tier": "off-by-one", "why": "Website navigation text for a CPU review, not a CPU socket."}
+]
+```
+
+
+--- gemini call, 17s, exit 0, prompt 1430 chars, stdout 3904 chars
+ "name": "Socket ID Guide up to 2005", "tier": "", "why": "An article or guide title, not a CPU socket."},
+  {"guess": "Socket TR4 / Socket SP3r2", "member": true, "name": "Socket TR4", "tier": "leak", "why": "AMD's 4094-pin LGA socket for first- and second-generation Ryzen Threadripper processors."},
+  {"guess": "Socket sTRX4 / Socket SP3r3", "member": true, "name": "Socket sTRX4", "tier": "race", "why": "AMD's 4094-pin LGA socket for third-generation Ryzen Threadripper processors."},
+  {"guess": "Sockets for the Desktop Market", "member": false, "name": "Sockets for the Desktop Market", "tier": "", "why": "A section heading, not a CPU socket."},
+  {"guess": "Sockets for the Mobile Market", "member": false, "name": "Sockets for the Mobile Market", "tier": "", "why": "A section heading, not a CPU socket."},
+  {"guess": "Sockets for the Server Market", "member": false, "name": "Sockets for the Server Market", "tier": "", "why": "A section heading, not a CPU socket."},
+  {"guess": "Software", "member": false, "name": "Software", "tier": "", "why": "A general computing category, not a CPU socket."},
+  {"guess": "Storage", "member": false, "name": "Storage", "tier": "", "why": "A general computing category, not a CPU socket."},
+  {"guess": "Tablets", "member": false, "name": "Tablets", "tier": "", "why": "A device category, not a CPU socket."},
+  {"guess": "Technology", "member": false, "name": "Technology", "tier": "", "why": "A general topic category, not a CPU socket."}
+]
+```
+
+
+--- gemini call, 17s, exit 0, prompt 1400 chars, stdout 3875 chars
+mber": false, "name": "computer hardware", "tier": "", "why": "This is a broad hardware category, not a CPU socket."},
+  {"guess": "desktop", "member": false, "name": "desktop", "tier": "", "why": "This is a computer form factor, not a CPU socket."},
+  {"guess": "differential signaling", "member": false, "name": "differential signaling", "tier": "", "why": "This is an electrical signaling method, not a CPU socket."},
+  {"guess": "heat sink", "member": false, "name": "heat sink", "tier": "", "why": "A heat sink is a cooling component, not a CPU socket."},
+  {"guess": "land grid array", "member": false, "name": "land grid array", "tier": "", "why": "LGA is a general packaging and socket family rather than a named socket standard."},
+  {"guess": "microprocessor", "member": false, "name": "microprocessor", "tier": "", "why": "This is a processor, not a CPU socket."},
+  {"guess": "motherboard", "member": false, "name": "motherboard", "tier": "", "why": "A motherboard is the main circuit board that holds the socket, not a socket itself."},
+  {"guess": "packages", "member": false, "name": "packages", "tier": "", "why": "This is a generic term for IC packaging, not a CPU socket."},
+  {"guess": "pin grid array", "member": false, "name": "pin grid array", "tier": "", "why": "PGA is a general packaging and socket family rather than a named socket standard."},
+  {"guess": "pins", "member": false, "name": "pins", "tier": "", "why": "Pins are electrical contacts, not a CPU socket."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1208 chars, stdout 2505 chars
+: "",
+    "why": "Reflow soldering is a manufacturing process for attaching components, not a CPU socket."
+  },
+  {
+    "guess": "server",
+    "member": false,
+    "name": "server",
+    "tier": "",
+    "why": "A server is a class of computer, not a CPU socket."
+  },
+  {
+    "guess": "signal integrity",
+    "member": false,
+    "name": "signal integrity",
+    "tier": "",
+    "why": "Signal integrity is an electrical engineering property, not a CPU socket."
+  },
+  {
+    "guess": "surface-mount",
+    "member": false,
+    "name": "surface-mount",
+    "tier": "",
+    "why": "Surface-mount is a general component-mounting technology rather than a named CPU socket standard."
+  },
+  {
+    "guess": "techPowerUp! CPU Database",
+    "member": false,
+    "name": "techPowerUp! CPU Database",
+    "tier": "",
+    "why": "TechPowerUp CPU Database is a hardware reference website, not a CPU socket."
+  },
+  {
+    "guess": "transfers",
+    "member": false,
+    "name": "transfers",
+    "tier": "",
+    "why": "Transfers is not a named CPU socket or slot standard."
+  },
+  {
+    "guess": "wire bonding",
+    "member": false,
+    "name": "wire bonding",
+    "tier": "",
+    "why": "Wire bonding is an integrated-circuit packaging technique, not a CPU socket."
+  },
+  {
+    "guess": "zero insertion force",
+    "member": false,
+    "name": "zero insertion force",
+    "tier": "",
+    "why": "Zero insertion force (ZIF) is a general socket mechanism rather than a specific named CPU socket standard."
+  }
+]
+```
+
+

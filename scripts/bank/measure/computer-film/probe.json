@@ -2,8 +2,7 @@
  {
   "name": "WarGames",
   "aliases": [
-   "War Games",
-   "wargames"
+   "War Games"
   ],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "common"
@@ -11,8 +10,7 @@
  {
   "name": "Hackers",
   "aliases": [
-   "Hackers 1995",
-   "hackers movie"
+   "Hackers 1995"
   ],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "common"
@@ -21,50 +19,62 @@
   "name": "Mr. Robot",
   "aliases": [
    "Mr Robot",
-   "mrrobot"
+   "MrRobot"
   ],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "common"
  },
  {
   "name": "Sneakers",
-  "aliases": [
-   "sneakers 1992"
-  ],
+  "aliases": [],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "common"
  },
  {
   "name": "Swordfish",
-  "aliases": [
-   "swordfish 2001"
-  ],
+  "aliases": [],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "common"
  },
  {
-  "name": "The Net",
+  "name": "The Girl with the Dragon Tattoo",
   "aliases": [
-   "Net",
-   "the net 1995"
+   "Dragon Tattoo",
+   "Girl with the Dragon Tattoo"
   ],
   "sub_kind": "hacker and cybercrime stories",
-  "depth": "common"
- },
- {
-  "name": "Blackhat",
-  "aliases": [
-   "Black Hat",
-   "black hat movie"
-  ],
-  "sub_kind": "hacker and cybercrime stories",
-  "depth": "common"
+  "depth": "mid"
  },
  {
   "name": "Who Am I",
   "aliases": [
-   "Who Am I: No System Is Safe",
+   "Who Am I - No System Is Safe",
    "Who Am I Kein System ist sicher"
+  ],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Blackhat",
+  "aliases": [
+   "Black Hat"
+  ],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "mid"
+ },
+ {
+  "name": "The Net",
+  "aliases": [
+   "The Net 1995"
+  ],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Live Free or Die Hard",
+  "aliases": [
+   "Die Hard 4",
+   "Die Hard 4.0"
   ],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "mid"
@@ -73,17 +83,7 @@
   "name": "Takedown",
   "aliases": [
    "Track Down",
-   "Hackers 2",
-   "Takedown 2000"
-  ],
-  "sub_kind": "hacker and cybercrime stories",
-  "depth": "mid"
- },
- {
-  "name": "Pi",
-  "aliases": [
-   "Pi: Faith in Chaos",
-   "pi 1998"
+   "Hackers Takedown"
   ],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "mid"
@@ -91,62 +91,66 @@
  {
   "name": "Algorithm",
   "aliases": [
-   "Algorithm 2014",
-   "algorithm hacker film"
+   "Algorithm the hacker movie"
+  ],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Antitrust",
+  "aliases": [
+   "Anti-Trust",
+   "Anti trust"
   ],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "mid"
+ },
+ {
+  "name": "Firewall",
+  "aliases": [],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Untraceable",
+  "aliases": [],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "deep"
  },
  {
   "name": "Hacker",
   "aliases": [
-   "Hacker 2016",
-   "hacker film"
+   "Hacker 2016"
   ],
   "sub_kind": "hacker and cybercrime stories",
-  "depth": "mid"
+  "depth": "deep"
+ },
+ {
+  "name": "Cyberpunk Edgerunners",
+  "aliases": [
+   "Edgerunners"
+  ],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Hackers Wanted",
+  "aliases": [
+   "Hacking Wanted"
+  ],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Compiler",
+  "aliases": [],
+  "sub_kind": "hacker and cybercrime stories",
+  "depth": "deep"
  },
  {
   "name": "CSI: Cyber",
   "aliases": [
-   "CSI Cyber",
-   "CSI cyber series"
-  ],
-  "sub_kind": "hacker and cybercrime stories",
-  "depth": "mid"
- },
- {
-  "name": "Hackerville",
-  "aliases": [
-   "Hackerville series",
-   "Hackerville Romania"
-  ],
-  "sub_kind": "hacker and cybercrime stories",
-  "depth": "deep"
- },
- {
-  "name": "Zero Day",
-  "aliases": [
-   "Zero Day miniseries",
-   "Zero Day Netflix"
-  ],
-  "sub_kind": "hacker and cybercrime stories",
-  "depth": "deep"
- },
- {
-  "name": "Echelon Conspiracy",
-  "aliases": [
-   "The Gift",
-   "echelon conspiracy film"
-  ],
-  "sub_kind": "hacker and cybercrime stories",
-  "depth": "deep"
- },
- {
-  "name": "Ghost in the Machine",
-  "aliases": [
-   "Ghost in the Machine 1993",
-   "ghost in machine film"
+   "CSI Cyber"
   ],
   "sub_kind": "hacker and cybercrime stories",
   "depth": "deep"
@@ -155,8 +159,7 @@
   "name": "The Matrix",
   "aliases": [
    "Matrix",
-   "matrix 1999",
-   "the matrix movie"
+   "The Matrix 1999"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "common"
@@ -164,55 +167,17 @@
  {
   "name": "Tron",
   "aliases": [
-   "TRON",
-   "tron 1982"
+   "Tron Legacy",
+   "TRON"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "common"
- },
- {
-  "name": "Ready Player One",
-  "aliases": [
-   "RPO",
-   "ready player one film",
-   "OASIS movie"
-  ],
-  "sub_kind": "virtual-world and simulation stories",
-  "depth": "common"
- },
- {
-  "name": "Free Guy",
-  "aliases": [
-   "freeguy",
-   "free guy 2021"
-  ],
-  "sub_kind": "virtual-world and simulation stories",
-  "depth": "common"
- },
- {
-  "name": "Johnny Mnemonic",
-  "aliases": [
-   "johnny mnemonic 1995",
-   "Johnny Mnemonic film"
-  ],
-  "sub_kind": "virtual-world and simulation stories",
-  "depth": "mid"
- },
- {
-  "name": "The Lawnmower Man",
-  "aliases": [
-   "Lawnmower Man",
-   "lawnmower man 1992"
-  ],
-  "sub_kind": "virtual-world and simulation stories",
-  "depth": "mid"
  },
  {
   "name": "The Thirteenth Floor",
   "aliases": [
    "13th Floor",
-   "Thirteenth Floor",
-   "the 13th floor"
+   "Thirteenth Floor"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "mid"
@@ -220,18 +185,60 @@
  {
   "name": "eXistenZ",
   "aliases": [
-   "Existenz",
-   "existenz 1999"
+   "Existenz"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "mid"
  },
  {
-  "name": "Devs",
+  "name": "Ready Player One",
   "aliases": [
-   "Devs series",
-   "devs fx",
-   "DEVS Alex Garland"
+   "RPO"
+  ],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "common"
+ },
+ {
+  "name": "Free Guy",
+  "aliases": [],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "common"
+ },
+ {
+  "name": "Summer Wars",
+  "aliases": [],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Sword Art Online",
+  "aliases": [
+   "SAO"
+  ],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "common"
+ },
+ {
+  "name": ".hack//Sign",
+  "aliases": [
+   "dot hack sign",
+   "hack sign"
+  ],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Welt am Draht",
+  "aliases": [
+   "World on a Wire"
+  ],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Code Lyoko",
+  "aliases": [
+   "Lyoko"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "mid"
@@ -239,33 +246,57 @@
  {
   "name": "Upload",
   "aliases": [
-   "Upload series",
-   "upload amazon"
+   "Upload Amazon"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "mid"
  },
  {
-  "name": "Altered Carbon",
+  "name": "Tron: Uprising",
   "aliases": [
-   "altered carbon series"
+   "Tron Uprising"
+  ],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Johnny Mnemonic",
+  "aliases": [],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Lawnmower Man",
+  "aliases": [
+   "The Lawnmower Man"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "mid"
  },
  {
   "name": "Virtuosity",
+  "aliases": [],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Pixels",
+  "aliases": [],
+  "sub_kind": "virtual-world and simulation stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Digimon Adventure",
   "aliases": [
-   "virtuosity 1995"
+   "Digimon"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "deep"
  },
  {
-  "name": "Nirvana",
+  "name": "Dennou Coil",
   "aliases": [
-   "Nirvana 1997",
-   "nirvana gabriele salvatores"
+   "Denno Coil"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "deep"
@@ -273,26 +304,7 @@
  {
   "name": "Avalon",
   "aliases": [
-   "Avalon 2001",
-   "avalon oshii"
-  ],
-  "sub_kind": "virtual-world and simulation stories",
-  "depth": "deep"
- },
- {
-  "name": "World on a Wire",
-  "aliases": [
-   "Welt am Draht",
-   "world on wire fassbinder"
-  ],
-  "sub_kind": "virtual-world and simulation stories",
-  "depth": "deep"
- },
- {
-  "name": "Gamer",
-  "aliases": [
-   "gamer 2009",
-   "gamer film"
+   "Avalon 2001"
   ],
   "sub_kind": "virtual-world and simulation stories",
   "depth": "deep"
@@ -300,9 +312,8 @@
  {
   "name": "2001: A Space Odyssey",
   "aliases": [
-   "2001 A Space Odyssey",
-   "2001 space odyssey",
-   "2001"
+   "2001",
+   "2001 Space Odyssey"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "common"
@@ -310,8 +321,7 @@
  {
   "name": "Ex Machina",
   "aliases": [
-   "exmachina",
-   "ex machina film"
+   "Exmachina"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "common"
@@ -319,8 +329,7 @@
  {
   "name": "Her",
   "aliases": [
-   "her 2013",
-   "Her Spike Jonze"
+   "Her 2013"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "common"
@@ -328,9 +337,15 @@
  {
   "name": "Westworld",
   "aliases": [
-   "west world",
-   "Westworld HBO",
-   "westworld series"
+   "West World"
+  ],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "common"
+ },
+ {
+  "name": "Blade Runner",
+  "aliases": [
+   "Bladerunner"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "common"
@@ -340,8 +355,7 @@
   "aliases": [
    "AI Artificial Intelligence",
    "A.I.",
-   "AI movie",
-   "artificial intelligence film"
+   "AI"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "common"
@@ -349,35 +363,7 @@
  {
   "name": "I, Robot",
   "aliases": [
-   "I Robot",
-   "i robot 2004",
-   "irobot film"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "common"
- },
- {
-  "name": "Person of Interest",
-  "aliases": [
-   "POI",
-   "person of interest cbs"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "common"
- },
- {
-  "name": "Chappie",
-  "aliases": [
-   "chappie 2015"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "common"
- },
- {
-  "name": "Transcendence",
-  "aliases": [
-   "transcendence 2014",
-   "Transcendence Johnny Depp"
+   "I Robot"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "common"
@@ -393,100 +379,76 @@
   "depth": "mid"
  },
  {
+  "name": "Person of Interest",
+  "aliases": [],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Short Circuit",
+  "aliases": [],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "mid"
+ },
+ {
+  "name": "WALL-E",
+  "aliases": [
+   "Wall E",
+   "Wall-E"
+  ],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "common"
+ },
+ {
+  "name": "Chappie",
+  "aliases": [],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "mid"
+ },
+ {
   "name": "Eagle Eye",
-  "aliases": [
-   "eagle eye 2008",
-   "eagle eye film"
-  ],
+  "aliases": [],
   "sub_kind": "AI and machine-mind stories",
   "depth": "mid"
  },
  {
-  "name": "Electric Dreams",
-  "aliases": [
-   "electric dreams 1984",
-   "Electric Dreams film"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "mid"
- },
- {
-  "name": "Demon Seed",
-  "aliases": [
-   "demon seed 1977"
-  ],
+  "name": "Transcendence",
+  "aliases": [],
   "sub_kind": "AI and machine-mind stories",
   "depth": "mid"
  },
  {
   "name": "Humans",
   "aliases": [
-   "Humans series",
-   "humans amc",
-   "humans channel 4"
+   "Humans AMC"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "mid"
  },
  {
-  "name": "M3GAN",
+  "name": "Real Humans",
   "aliases": [
-   "Megan",
-   "megan film",
-   "m3gan movie"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "mid"
- },
- {
-  "name": "Max Headroom",
-  "aliases": [
-   "Max Headroom series",
-   "max headroom show"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "mid"
- },
- {
-  "name": "The Creator",
-  "aliases": [
-   "the creator 2023",
-   "Creator AI film"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "mid"
- },
- {
-  "name": "Mrs. Davis",
-  "aliases": [
-   "Mrs Davis",
-   "mrs davis series"
+   "Akta manniskor"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
  },
  {
-  "name": "Automata",
-  "aliases": [
-   "Autómata",
-   "automata 2014"
-  ],
+  "name": "Demon Seed",
+  "aliases": [],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
  },
  {
-  "name": "I Am Mother",
-  "aliases": [
-   "i am mother 2019"
-  ],
+  "name": "Alphaville",
+  "aliases": [],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
  },
  {
-  "name": "Upgrade",
+  "name": "Mission: Impossible - Dead Reckoning",
   "aliases": [
-   "upgrade 2018",
-   "Upgrade Leigh Whannell"
+   "Dead Reckoning"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
@@ -494,62 +456,69 @@
  {
   "name": "The Machine",
   "aliases": [
-   "The Machine 2013",
-   "machine ai film"
+   "The Machine 2013"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
  },
  {
-  "name": "Archive",
-  "aliases": [
-   "archive 2020",
-   "Archive film"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "deep"
- },
- {
-  "name": "Alphaville",
-  "aliases": [
-   "Alphaville Godard",
-   "alphaville 1965"
-  ],
+  "name": "Automata",
+  "aliases": [],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
  },
  {
   "name": "Superintelligence",
+  "aliases": [],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "deep"
+ },
+ {
+  "name": "The Creator",
   "aliases": [
-   "superintelligence 2020",
-   "superintelligence film"
+   "The Creator 2023"
+  ],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Moon",
+  "aliases": [],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "deep"
+ },
+ {
+  "name": "WarGames: The Dead Code",
+  "aliases": [],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Knight Rider",
+  "aliases": [
+   "KITT"
+  ],
+  "sub_kind": "AI and machine-mind stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Star Trek: The Next Generation",
+  "aliases": [
+   "Star Trek TNG"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
  },
  {
   "name": "Almost Human",
-  "aliases": [
-   "almost human fox",
-   "almost human series"
-  ],
+  "aliases": [],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
  },
  {
-  "name": "Anon",
+  "name": "Maniac",
   "aliases": [
-   "anon 2018",
-   "Anon Clive Owen"
-  ],
-  "sub_kind": "AI and machine-mind stories",
-  "depth": "deep"
- },
- {
-  "name": "Tau",
-  "aliases": [
-   "tau 2018",
-   "tau film"
+   "Maniac Netflix"
   ],
   "sub_kind": "AI and machine-mind stories",
   "depth": "deep"
@@ -557,9 +526,7 @@
  {
   "name": "The Social Network",
   "aliases": [
-   "Social Network",
-   "facebook movie",
-   "social network film"
+   "Social Network"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "common"
@@ -567,9 +534,7 @@
  {
   "name": "The Imitation Game",
   "aliases": [
-   "Imitation Game",
-   "imitation game film",
-   "Turing movie"
+   "Imitation Game"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "common"
@@ -577,17 +542,7 @@
  {
   "name": "Steve Jobs",
   "aliases": [
-   "Steve Jobs 2015",
-   "steve jobs film"
-  ],
-  "sub_kind": "tech-industry and computing-history biopics",
-  "depth": "common"
- },
- {
-  "name": "Jobs",
-  "aliases": [
-   "Jobs 2013",
-   "jobs ashton kutcher"
+   "Steve Jobs 2015"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "common"
@@ -595,8 +550,7 @@
  {
   "name": "Pirates of Silicon Valley",
   "aliases": [
-   "Pirates Silicon Valley",
-   "pirates of silicon valley film"
+   "Pirates Silicon Valley"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "common"
@@ -604,109 +558,151 @@
  {
   "name": "Snowden",
   "aliases": [
-   "snowden film",
-   "Snowden Oliver Stone",
    "Snowden 2016"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "common"
  },
  {
-  "name": "The Fifth Estate",
+  "name": "Jobs",
   "aliases": [
-   "Fifth Estate",
-   "fifth estate wikileaks",
-   "fifth estate film"
+   "Jobs 2013"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "mid"
+ },
+ {
+  "name": "The Internship",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
  },
  {
   "name": "BlackBerry",
   "aliases": [
-   "Blackberry film",
-   "blackberry 2023"
+   "Blackberry movie"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "mid"
  },
  {
-  "name": "Tetris",
+  "name": "Hidden Figures",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "mid"
+ },
+ {
+  "name": "The Dropout",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "mid"
+ },
+ {
+  "name": "WeCrashed",
   "aliases": [
-   "tetris 2023",
-   "Tetris film"
+   "We Crashed"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "mid"
  },
  {
   "name": "Super Pumped",
-  "aliases": [
-   "super pumped uber",
-   "Super Pumped series"
-  ],
-  "sub_kind": "tech-industry and computing-history biopics",
-  "depth": "deep"
- },
- {
-  "name": "WeCrashed",
-  "aliases": [
-   "We Crashed",
-   "wecrashed series"
-  ],
+  "aliases": [],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "deep"
  },
  {
   "name": "Breaking the Code",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "Micro Men",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "Valley of the Boom",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "Tetris",
   "aliases": [
-   "breaking the code 1996",
-   "Breaking Code Turing"
+   "Tetris 2023"
   ],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "mid"
+ },
+ {
+  "name": "Air",
+  "aliases": [],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "deep"
  },
  {
   "name": "The Billion Dollar Code",
   "aliases": [
-   "Billion Dollar Code",
-   "Terravision series"
+   "Billion Dollar Code"
   ],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "deep"
  },
  {
-  "name": "Micro Men",
-  "aliases": [
-   "micro men bbc",
-   "Micro Men Sinclair Acorn"
-  ],
+  "name": "Nerds and Geeks",
+  "aliases": [],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "deep"
  },
  {
-  "name": "Valley of the Boom",
-  "aliases": [
-   "valley of the boom series"
-  ],
+  "name": "Zero Days",
+  "aliases": [],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "deep"
  },
  {
-  "name": "iSteve",
-  "aliases": [
-   "isteve 2013",
-   "iSteve parody"
-  ],
+  "name": "The Social Dilemma",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "Miracle Workers",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "Bad Blood",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "Jobs and Gates",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "The Pirates of Silicon Valley",
+  "aliases": [],
+  "sub_kind": "tech-industry and computing-history biopics",
+  "depth": "deep"
+ },
+ {
+  "name": "The Last Days of Lehman Brothers",
+  "aliases": [],
   "sub_kind": "tech-industry and computing-history biopics",
   "depth": "deep"
  },
  {
   "name": "Silicon Valley",
   "aliases": [
-   "silicon valley hbo",
-   "Pied Piper show",
-   "silicon valley series"
+   "Silicon Valley HBO"
   ],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
   "depth": "common"
@@ -714,9 +710,7 @@
  {
   "name": "The IT Crowd",
   "aliases": [
-   "IT Crowd",
-   "it crowd series",
-   "have you tried turning it off and on again"
+   "IT Crowd"
   ],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
   "depth": "common"
@@ -724,112 +718,151 @@
  {
   "name": "Halt and Catch Fire",
   "aliases": [
-   "HCF",
-   "halt catch fire",
-   "halt and catch fire amc"
+   "HACF",
+   "Halt & Catch Fire"
   ],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
   "depth": "common"
  },
  {
-  "name": "Antitrust",
-  "aliases": [
-   "Antitrust 2001",
-   "anti trust film",
-   "Antitrust film"
-  ],
+  "name": "Devs",
+  "aliases": [],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
   "depth": "mid"
  },
  {
-  "name": "Disclosure",
-  "aliases": [
-   "disclosure 1994",
-   "disclosure michael douglas"
-  ],
+  "name": "Betas",
+  "aliases": [],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "The Circle",
-  "aliases": [
-   "the circle 2017",
-   "Circle Emma Watson"
-  ],
+  "name": "The Intern",
+  "aliases": [],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
-  "depth": "mid"
+  "depth": "deep"
  },
  {
-  "name": "Office Space",
+  "name": "Server",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Better Than Us",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Zero Day",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Startup",
   "aliases": [
-   "office space 1999",
-   "office space film"
+   "StartUp"
   ],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
-  "depth": "mid"
+  "depth": "deep"
+ },
+ {
+  "name": "Girlboss",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Chuck",
+  "aliases": [
+   "Chuck NBC"
+  ],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Industry Tech Show",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Computer Chronicles",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Gen V",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Sandylands",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Burn Notice",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Stalker",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Scorpion",
+  "aliases": [
+   "Scorpion CBS"
+  ],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
  },
  {
   "name": "Mythic Quest",
   "aliases": [
-   "Mythic Quest Ravens Banquet",
-   "mythic quest apple tv"
-  ],
-  "sub_kind": "tech-industry fiction and workplace comedy or drama",
-  "depth": "mid"
- },
- {
-  "name": "The Internship",
-  "aliases": [
-   "Internship",
-   "internship 2013",
-   "google internship film"
+   "Mythic Quest Ravens Banquet"
   ],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
   "depth": "deep"
  },
  {
-  "name": "Start-Up",
+  "name": "Code Monkeys",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Cyberchase",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Command Line Hero",
+  "aliases": [],
+  "sub_kind": "tech-industry fiction and workplace comedy or drama",
+  "depth": "deep"
+ },
+ {
+  "name": "Dilbert",
   "aliases": [
-   "Startup",
-   "start up korean drama",
-   "Start-Up 2020"
+   "Dilbert TV series"
   ],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
   "depth": "deep"
  },
  {
-  "name": "Betas",
-  "aliases": [
-   "betas amazon",
-   "betas series"
-  ],
-  "sub_kind": "tech-industry fiction and workplace comedy or drama",
-  "depth": "deep"
- },
- {
-  "name": "Computer Chess",
-  "aliases": [
-   "computer chess 2013",
-   "Computer Chess film"
-  ],
-  "sub_kind": "tech-industry fiction and workplace comedy or drama",
-  "depth": "deep"
- },
- {
-  "name": "Desk Set",
-  "aliases": [
-   "desk set 1957",
-   "Desk Set film"
-  ],
-  "sub_kind": "tech-industry fiction and workplace comedy or drama",
-  "depth": "deep"
- },
- {
-  "name": "The Computer Wore Tennis Shoes",
-  "aliases": [
-   "Computer Wore Tennis Shoes",
-   "computer wore tennis shoes 1969"
-  ],
+  "name": "Mad Men",
+  "aliases": [],
   "sub_kind": "tech-industry fiction and workplace comedy or drama",
   "depth": "deep"
  },
@@ -837,167 +870,174 @@
   "name": "Ghost in the Shell",
   "aliases": [
    "GITS",
-   "Ghost in Shell",
-   "Kokaku Kidotai",
-   "ghost in the shell 1995"
+   "Koukaku Kidoutai"
   ],
   "sub_kind": "animated computer stories",
   "depth": "common"
- },
- {
-  "name": "Cyberpunk: Edgerunners",
-  "aliases": [
-   "Cyberpunk Edgerunners",
-   "edgerunners",
-   "Cyberpunk anime"
-  ],
-  "sub_kind": "animated computer stories",
-  "depth": "common"
- },
- {
-  "name": "Sword Art Online",
-  "aliases": [
-   "SAO",
-   "sword art online anime"
-  ],
-  "sub_kind": "animated computer stories",
-  "depth": "common"
- },
- {
-  "name": "ReBoot",
-  "aliases": [
-   "Reboot",
-   "reboot cartoon",
-   "ReBoot 1994"
-  ],
-  "sub_kind": "animated computer stories",
-  "depth": "mid"
  },
  {
   "name": "Serial Experiments Lain",
   "aliases": [
-   "Lain",
-   "serial experiment lain"
+   "Lain"
   ],
   "sub_kind": "animated computer stories",
   "depth": "mid"
  },
  {
-  "name": "Summer Wars",
+  "name": "ReBoot",
   "aliases": [
-   "summer wars hosoda",
-   "Samaa Wozu"
+   "Reboot"
   ],
   "sub_kind": "animated computer stories",
   "depth": "mid"
  },
  {
-  "name": "Psycho-Pass",
+  "name": "Wreck-It Ralph",
   "aliases": [
-   "Psycho Pass",
-   "psychopass",
-   "sibyl system anime"
-  ],
-  "sub_kind": "animated computer stories",
-  "depth": "mid"
- },
- {
-  "name": "The Mitchells vs. the Machines",
-  "aliases": [
-   "Mitchells vs the Machines",
-   "mitchells vs machines"
-  ],
-  "sub_kind": "animated computer stories",
-  "depth": "mid"
- },
- {
-  "name": "Code Lyoko",
-  "aliases": [
-   "codelyoko",
-   "code lyoko cartoon"
+   "Wreck It Ralph"
   ],
   "sub_kind": "animated computer stories",
   "depth": "mid"
  },
  {
   "name": "Ralph Breaks the Internet",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Digimon: The Movie",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Megaman NT Warrior",
   "aliases": [
-   "Wreck-It Ralph 2",
-   "ralph breaks internet"
+   "Mega Man NT Warrior",
+   "Rockman.EXE"
   ],
   "sub_kind": "animated computer stories",
   "depth": "deep"
  },
  {
-  "name": "Pantheon",
+  "name": "Psycho-Pass",
   "aliases": [
-   "pantheon amc",
-   "pantheon animated series"
+   "Psycho Pass"
   ],
+  "sub_kind": "animated computer stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Paprika",
+  "aliases": [],
   "sub_kind": "animated computer stories",
   "depth": "deep"
  },
  {
-  "name": "Denno Coil",
-  "aliases": [
-   "Dennou Coil",
-   "Coil: A Circle of Children",
-   "denno coil anime"
-  ],
-  "sub_kind": "animated computer stories",
-  "depth": "deep"
- },
- {
-  "name": ".hack//SIGN",
-  "aliases": [
-   "hack sign",
-   "dot hack sign",
-   ".hack//Sign"
-  ],
-  "sub_kind": "animated computer stories",
-  "depth": "deep"
- },
- {
-  "name": "Accel World",
-  "aliases": [
-   "accel world anime"
-  ],
+  "name": "Perfect Blue",
+  "aliases": [],
   "sub_kind": "animated computer stories",
   "depth": "deep"
  },
  {
   "name": "Ergo Proxy",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Cyberpunk: Edgerunners",
   "aliases": [
-   "ergoproxy",
-   "ergo proxy anime"
+   "Cyberpunk Edgerunners"
   ],
   "sub_kind": "animated computer stories",
   "depth": "deep"
  },
  {
-  "name": "Chobits",
+  "name": "The Mitchells vs. the Machines",
   "aliases": [
-   "chobits anime",
-   "persocom anime"
+   "Mitchells vs the Machines"
+  ],
+  "sub_kind": "animated computer stories",
+  "depth": "mid"
+ },
+ {
+  "name": "Beyond the Boundary",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Lain",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Ghost in the Shell: Stand Alone Complex",
+  "aliases": [
+   "Stand Alone Complex",
+   "SAC"
   ],
   "sub_kind": "animated computer stories",
   "depth": "deep"
  },
  {
-  "name": "Code Monkeys",
+  "name": "Cowboy Bebop",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Mega Man Star Force",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Code Geass",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Steins;Gate",
   "aliases": [
-   "code monkeys g4",
-   "Code Monkeys animated"
+   "Steins Gate"
   ],
   "sub_kind": "animated computer stories",
   "depth": "deep"
  },
  {
-  "name": "Vivy: Fluorite Eye's Song",
+  "name": "Mobile Suit Gundam",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Net Ghost PiPoPa",
   "aliases": [
-   "Vivy",
-   "vivy anime"
+   "Net Ghost Pipopa"
   ],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Technotise",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Rise of the Robots",
+  "aliases": [],
+  "sub_kind": "animated computer stories",
+  "depth": "deep"
+ },
+ {
+  "name": "Fly Me to the Moon",
+  "aliases": [],
   "sub_kind": "animated computer stories",
   "depth": "deep"
  }

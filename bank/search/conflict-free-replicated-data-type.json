@@ -9,6 +9,7 @@
  "OR-Set": "OR-Set observed-remove set CRDT",
  "counter": "counter CRDT conflict-free replicated data type",
  "RW-Set": "RW-Set remove-wins set CRDT",
+ "Max-register": "max-register CRDT replicated data type",
  "Riak DT map": "Riak DT map convergent replicated data type",
  "Bounded counter": "bounded counter CRDT",
  "Chronofold": "Chronofold CRDT replicated sequence",

@@ -1,0 +1,353 @@
+# Missed-guess triage: ode-solver.md (2026-12-06)
+
+## ode-solver · Name an ODE solver
+
+- A-stability (×1): not an answer: A-stability is a property of methods, not a named solver.
+- A-stable (×1): not an answer: A-stable describes a stability property, not a named integration method.
+- Adams Method (×1): **to the Inbox** as Adams method (npe): The Adams methods (Adams-Bashforth and Adams-Moulton) are a named family of linear multistep ODE integrators.
+- ArbFloats (×1): not an answer: ArbFloats is an arbitrary-precision number library, not an ODE method.
+- ArbNumerics.jl (×1): not an answer: ArbNumerics.jl is a Julia numerics package, not an ODE solver.
+- ArrayInterface (×1): not an answer: ArrayInterface is a Julia traits package, not an ODE solver.
+- AudioPlugins (×1): not an answer: AudioPlugins is about audio software, not numerical integration.
+- AutoTsit5 (×1): **to the Inbox** as AutoTsit5 (leak): AutoTsit5 is a stiffness-switching solver in Julia's DifferentialEquations.jl built around the Tsit5 Runge-Kutta method.
+- AutoVern6 (×1): **to the Inbox** as AutoVern6 (leak): AutoVern6 is an auto-switching solver in DifferentialEquations.jl that pairs the Vern6 Runge-Kutta method with a stiff fallback.
+- AutoVern7 (×1): **to the Inbox** as AutoVern7 (leak): AutoVern7 is an auto-switching solver in DifferentialEquations.jl that pairs the Vern7 Runge-Kutta method with a stiff fallback.
+- AutoVern8 (×1): **to the Inbox** as AutoVern8 (leak): AutoVern8 is an auto-switching solver in DifferentialEquations.jl that pairs the Vern8 Runge-Kutta method with a stiff fallback.
+- AutoVern9 (×1): **to the Inbox** as AutoVern9 (leak): AutoVern9 is an auto-switching solver in DifferentialEquations.jl that pairs the Vern9 Runge-Kutta method with a stiff fallback.
+- Backward Euler (×1): **to the Inbox** as Backward Euler method (npe): Backward Euler is a named implicit one-step method for integrating ODEs.
+- BaseModelica (×1): not an answer: BaseModelica is a modelling-language standard library, not an ODE method.
+- Bashforth (×1): the model's name 'Adams-Bashforth method' is already in the bank: Bashforth refers to the Adams-Bashforth explicit multistep ODE method.
+- BifurcationKit (×1): not an answer: BifurcationKit is a bifurcation-analysis package, not an ODE integrator.
+- BipartiteGraphs (×1): not an answer: BipartiteGraphs is a graph data structure package, not an ODE solver.
+- BoundaryValueDiffEq (×1): not an answer: BoundaryValueDiffEq solves boundary value problems, not integrates initial value ODEs.
+- BoundaryValueDiffEq.jl (×1): not an answer: BoundaryValueDiffEq.jl is a boundary value problem package, not an ODE integrator.
+- BridgeBS3 (×1): not an answer: I cannot verify BridgeBS3 as a named ODE integration method.
+- BridgeDiffEq (×1): not an answer: I cannot verify BridgeDiffEq as a named ODE solver.
+- BridgeDiffEq.BridgeBS3 (×1): not an answer: I cannot verify this as a named ODE integration method.
+- BridgeDiffEq.BridgeR3 (×1): not an answer: I cannot verify this as a named ODE integration method.
+- BridgeDiffEq.jl (×1): not an answer: I cannot verify BridgeDiffEq.jl as a named ODE solver package.
+- BridgeR3 (×1): not an answer: I cannot verify BridgeR3 as a named ODE integration method.
+- Butcher 2003 (×1): not an answer: A citation to John Butcher's 2003 book, not a named solver.
+- Butcher tableau (×1): not an answer: A notation for specifying Runge-Kutta methods, not a named solver.
+- CVODE_Adams (×1): the model's name 'CVODE' is already in the bank: CVODE from SUNDIALS, run in its Adams-Moulton multistep mode, is a named ODE solver.
+- Cambridge University Press (×1): not an answer: A publisher, not a solver.
+- Catalyst (×1): not an answer: A Julia package for modelling reaction networks, not a solver.
+- CatalystNetworkAnalysis (×1): not an answer: A Julia package for reaction network analysis, not a solver.
+- CellMLToolkit (×1): not an answer: A Julia package for working with CellML models, not a solver.
+- CommonSolve (×1): not an answer: A Julia package defining a common solve interface, not a numerical method.
+- ComponentArrays (×1): not an answer: A Julia array-structure package, not a solver.
+- CompositeAlgorithm (×1): not an answer: A DifferentialEquations.jl wrapper that switches between algorithms, not a named method itself.
+- ConcreteStructs (×1): not an answer: A Julia utility package, not a solver.
+- Corleone (×1): not an answer: A Julia package for optimal control and parameter estimation, not an ODE solver.
+- CurveFit (×1): not an answer: A curve-fitting package, not an ODE solver.
+- DASKR.jl (×1): not an answer: A wrapper for DASKR, a solver for differential-algebraic equations rather than ODEs.
+- DASSL.jl (×1): not an answer: A wrapper for DASSL, a solver for differential-algebraic equations rather than ODEs.
+- Dahlquist (×1): not an answer: Germund Dahlquist is a person, not a solver.
+- Dahlquist 1963 (×1): not an answer: A 1963 paper on linear multistep stability, not a named solver.
+- DataDrivenDiffEq (×1): not an answer: A Julia package for data-driven equation discovery, not a solver.
+- DataInterpolations (×1): not an answer: A Julia interpolation package, not a solver.
+- DataInterpolationsND (×1): not an answer: A Julia multidimensional interpolation package, not a solver.
+- DeepEquilibriumNetworks (×1): not an answer: A Julia package for deep equilibrium models, not an ODE solver.
+- DelayDiffEq.jl (×1): not an answer: A solver suite for delay differential equations, not ordinary differential equations.
+- DiffEqBayes (×1): not an answer: A Julia package for Bayesian inference with differential equations, not a solver.
+- DiffEqCallbacks (×1): not an answer: A Julia package of solver callbacks, not a solver.
+- DiffEqCallbacks.jl (×1): not an answer: A Julia package of solver callbacks, not a solver.
+- DiffEqFinancial (×1): not an answer: A Julia package for financial models, not a numerical method.
+- DiffEqFlux (×1): not an answer: A Julia package for neural differential equations, not a solver method.
+- DiffEqGPU (×1): not an answer: A Julia package for GPU ODE solving, not a named method.
+- DiffEqNoiseProcess (×1): not an answer: A Julia package for noise processes, not a solver.
+- DiffEqOperators (×1): not an answer: A Julia package for operators, not a solver method.
+- DiffEqParamEstim (×1): not an answer: A Julia package for parameter estimation, not a solver.
+- DiffEqPhysics (×1): not an answer: A Julia package for physics models, not a solver method.
+- DifferenceEquations (×1): not an answer: A mathematical topic about discrete equations, not an ODE solver.
+- DifferentialEquations (×1): not an answer: The name of a Julia suite, not a single numerical method.
+- Documenter.jl (×1): not an answer: A documentation generator, not a solver.
+- Dynamical (×1): not an answer: A generic adjective, not a named solver.
+- EPIRK4s3A (×1): **to the Inbox** as EPIRK4s3A (race): A named exponential propagation iterative Runge-Kutta integrator in the DifferentialEquations.jl ecosystem.
+- EPIRK4s3B (×1): **to the Inbox** as EPIRK4s3B (race): A named exponential propagation iterative Runge-Kutta integrator in the DifferentialEquations.jl ecosystem.
+- EXPRB53s3 (×1): **to the Inbox** as EXPRB53s3 (heisenbug): A named exponential Rosenbrock integrator implemented in OrdinaryDiffEq.jl.
+- EasyModelAnalysis (×1): not an answer: A Julia package for model analysis, not a solver method.
+- EllipsisNotation (×1): not an answer: A Julia array-indexing package, not a solver.
+- Evolutionary (×1): not an answer: Refers to evolutionary algorithms, not ODE integration.
+- ExponentialUtilities (×1): not an answer: A Julia package of matrix-exponential utilities, not a named solver.
+- FIRK (×1): not an answer: An unspecific acronym for a method class, not a single named method.
+- FastAlmostBandedMatrices (×1): not an answer: A Julia matrix package, not a solver.
+- FastBroadcast (×1): not an answer: A Julia broadcasting package, not a solver.
+- Feagin10 (×1): **to the Inbox** as Feagin10 (heisenbug): A named high-order Runge-Kutta method by Feagin, available in OrdinaryDiffEq.jl.
+- Feagin12 (×1): **to the Inbox** as Feagin12 (race): A named high-order Runge-Kutta method by Feagin, available in OrdinaryDiffEq.jl.
+- Feagin14 (×1): **to the Inbox** as Feagin14 (heisenbug): A named high-order Runge-Kutta method by Feagin, available in OrdinaryDiffEq.jl.
+- Fehlberg method (×1): **to the Inbox** as Runge-Kutta-Fehlberg method (leak): The Runge-Kutta-Fehlberg embedded method (RKF45) for ODE integration.
+- FindFirstFunctions (×1): not an answer: A Julia helper for searching functions, not a numerical method for integrating ODEs.
+- FiniteDiff (×1): not an answer: Finite differences approximate derivatives; FiniteDiff.jl does not integrate ODEs.
+- FiniteStateProjection (×1): not an answer: A truncation method for chemical master equations, not a named ODE integrator.
+- FiniteVolumeMethod (×1): not an answer: A spatial discretisation for PDEs, not an ODE integrator.
+- FiniteVolumeMethod1D (×1): not an answer: A 1D spatial discretisation for PDEs, not an ODE integrator.
+- FunctionProperties (×1): not an answer: Not a numerical method.
+- FunctionWrappersWrappers (×1): not an answer: A Julia package for wrapping functions, not an ODE solver.
+- GICrankNicholson (×1): **to the Inbox** as Crank–Nicolson (npe): Crank–Nicolson is a named implicit trapezoidal-type method, and GeometricIntegrators.jl implements it.
+- GICrouzeix (×1): **to the Inbox** as Crouzeix (heisenbug): Crouzeix's SDIRK method is a named Runge–Kutta integrator for ODEs, implemented in GeometricIntegrators.jl.
+- GIImplicitEuler (×1): the model's name 'Implicit Euler' is already in the bank: Backward Euler is a named one-step ODE method and is well known beyond explicit Euler.
+- GILobattoIIIA (×1): the model's name 'Lobatto IIIA' is already in the bank: Lobatto IIIA is a named implicit Runge–Kutta method for ODEs, known mainly to numerical specialists.
+- GILobattoIIIB (×1): **to the Inbox** as Lobatto IIIB (race): Lobatto IIIB is a named partitioned Runge–Kutta method for ODEs.
+- GILobattoIIIC (×1): **to the Inbox** as Lobatto IIIC (race): Lobatto IIIC is a named symplectic-type Runge–Kutta method for ODEs.
+- GILobattoIIIC̄ (×1): already added to the Inbox earlier in this run: Lobatto IIIC̄ is a named variant of the Lobatto IIIC family for ODEs.
+- GILobattoIIID (×1): **to the Inbox** as Lobatto IIID (race): Lobatto IIID is a named partitioned Runge–Kutta method for ODEs.
+- GILobattoIIIE (×1): **to the Inbox** as Lobatto IIIE (heisenbug): Lobatto IIIE is a named partitioned Runge–Kutta method used in geometric integration.
+- GILobattoIIIF (×1): **to the Inbox** as Lobatto IIIF (heisenbug): Lobatto IIIF is a named partitioned Runge–Kutta method used in geometric integration.
+- GIMidpoint (×1): **to the Inbox** as Implicit midpoint (npe): The implicit midpoint rule is a well-known named one-step ODE method.
+- GIQinZhang (×1): **to the Inbox** as Qin–Zhang (heisenbug): The Qin–Zhang method is a named symplectic Runge–Kutta integrator for ODEs.
+- GIRadauIA (×1): **to the Inbox** as Radau IA (race): Radau IA is a named implicit Runge–Kutta method for stiff ODEs.
+- GIRadauIIA (×1): the model's name 'Radau IIA' is already in the bank: Radau IIA is a named implicit Runge–Kutta method for stiff ODEs, used in solvers such as Radau5.
+- GIRalston2 (×1): **to the Inbox** as Ralston's second-order method (race): Ralston's second-order method is a named explicit Runge–Kutta integrator for ODEs.
+- GIRalston3 (×1): **to the Inbox** as Ralston's third-order method (heisenbug): Ralston's third-order method is a named explicit Runge–Kutta integrator for ODEs.
+- Gauss–Legendre quadrature (×1): not an answer: This is a method for definite integrals, not for integrating ODEs; the Gauss collocation RK method is a different thing.
+- GeometricIntegrators.jl (×1): not an answer: This is a software package, not a named numerical method.
+- GeometricIntegratorsDiffEq (×1): not an answer: It is a Julia package name, not a numerical method.
+- GeometricIntegratorsDiffEq.GICrouzeix (×1): the model's name 'Crouzeix' is **in the Inbox only: still rejected in play**: Crouzeix's Runge-Kutta method, wrapped as GICrouzeix in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GIEuler (×1): the model's name 'Euler' is already in the bank: The Euler method, wrapped as GIEuler in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GIHeun2 (×1): the model's name "Heun's method" is already in the bank: Second-order Heun method, wrapped as GIHeun2 in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GIHeun3 (×1): **to the Inbox** as Heun's third-order method (race): Third-order Heun method, wrapped as GIHeun3 in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GIKraaijevangerSpijker (×1): **to the Inbox** as Kraaijevanger-Spijker (race): Kraaijevanger-Spijker Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GILobattoIIIA (×1): the model's name 'Lobatto IIIA' is already in the bank: Lobatto IIIA Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GILobattoIIIB (×1): the model's name 'Lobatto IIIB' is **in the Inbox only: still rejected in play**: Lobatto IIIB Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GILobattoIIIC (×1): the model's name 'Lobatto IIIC' is **in the Inbox only: still rejected in play**: Lobatto IIIC Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GILobattoIIIC̄ (×1): the model's name 'Lobatto IIIC̄' is **in the Inbox only: still rejected in play**: Barred Lobatto IIIC variant of the Runge-Kutta family, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GILobattoIIID (×1): the model's name 'Lobatto IIID' is **in the Inbox only: still rejected in play**: Lobatto IIID Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GILobattoIIIE (×1): the model's name 'Lobatto IIIE' is **in the Inbox only: still rejected in play**: Lobatto IIIE Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GILobattoIIIF (×1): the model's name 'Lobatto IIIF' is **in the Inbox only: still rejected in play**: Lobatto IIIF Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GIQinZhang (×1): the model's name 'Qin-Zhang' is **in the Inbox only: still rejected in play**: Qin-Zhang symplectic Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GIRK416 (×1): not an answer: Unsure whether RK416 is a named method in this package.
+- GeometricIntegratorsDiffEq.GIRadauIA (×1): the model's name 'Radau IA' is **in the Inbox only: still rejected in play**: Radau IA Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GeometricIntegratorsDiffEq.GIRadauIIA (×1): the model's name 'Radau IIA' is already in the bank: Radau IIA Runge-Kutta method, wrapped in GeometricIntegratorsDiffEq.jl.
+- GlobalDiffEq (×1): not an answer: Not a named numerical method; it is not an ODE integrator.
+- GlobalSensitivity (×1): not an answer: A Julia package for sensitivity analysis, not an ODE solver.
+- Goldstine (×1): not an answer: A person's name, not a numerical integration method.
+- Goldstine 1977 (×1): not an answer: Refers to Goldstine's history book, not a solver.
+- Hairer42 (×1): not an answer: Not a recognised named ODE solver.
+- HighDimPDE (×1): not an answer: A package for high-dimensional PDEs, not an ODE solver.
+- I/O (×1): not an answer: Input/output, not a numerical method.
+- IRKGaussLegendre (×1): **to the Inbox** as Gauss-Legendre IRK (race): Implicit Runge-Kutta method based on Gauss-Legendre collocation.
+- IRKGaussLegendre.jl (×1): **to the Inbox** as IRKGaussLegendre.jl (heisenbug): Julia package implementing implicit Runge-Kutta Gauss-Legendre methods for ODEs.
+- Integrals (×1): not an answer: Refers to integration in general, not a named ODE solver.
+- Iserles 1996 (×1): not an answer: A citation to a textbook, not a solver.
+- Jacobians (×1): not an answer: Matrices of partial derivatives, not a solver.
+- JumpProcesses (×1): not an answer: A Julia package for jump and stochastic simulation, not ODE integration.
+- LHLFactorization (×1): not an answer: Not a known ODE solver; unsure it exists as a named method.
+- LSODA.jl (×1): the model's name 'LSODA' is already in the bank: Julia wrapper for the LSODA stiff/non-stiff ODE solver.
+- LSODA.lsoda (×1): the model's name 'LSODA' is already in the bank: Refers to the lsoda routine, the LSODA ODE solver.
+- LabelledArrays (×1): not an answer: A Julia array-labelling package, not a solver.
+- LawsonEuler (×1): **to the Inbox** as Lawson-Euler (heisenbug): Lawson-Euler is a named integrating-factor Euler method for stiff ODEs.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a solver.
+- LightweightStats (×1): not an answer: A statistics package, not a solver.
+- LineSearch (×1): not an answer: An optimization technique, not an ODE solver.
+- LinearSolve (×1): not an answer: A Julia linear-algebra package, not an ODE solver.
+- List of Runge–Kutta methods (×1): not an answer: A Wikipedia article title, not a single solver.
+- MATLABDiffEq (×1): not an answer: A wrapper package that calls MATLAB solvers, not a numerical method itself.
+- MATLABDiffEq.jl (×1): not an answer: A wrapper package that calls MATLAB solvers, not a numerical method itself.
+- MATLABDiffEq.ode113 (×1): **to the Inbox** as ode113 (race): ode113 is a named MATLAB variable-order Adams-Bashforth-Moulton ODE solver.
+- MATLABDiffEq.ode15i (×1): the model's name 'ode15i' is already in the bank: ode15i is a named MATLAB implicit ODE/DAE solver using BDF.
+- MATLABDiffEq.ode15s (×1): the model's name 'ode15s' is already in the bank: ode15s is a named MATLAB stiff ODE solver using NDF/BDF.
+- MATLABDiffEq.ode23 (×1): the model's name 'ode23' is already in the bank: ode23 is a named MATLAB Bogacki-Shampine Runge-Kutta ODE solver.
+- MATLABDiffEq.ode23s (×1): the model's name 'ode23s' is already in the bank: ode23s is a named MATLAB modified Rosenbrock stiff ODE solver.
+- MATLABDiffEq.ode23t (×1): **to the Inbox** as ode23t (heisenbug): ode23t is a named MATLAB trapezoidal-rule ODE solver for moderately stiff problems.
+- MATLABDiffEq.ode23tb (×1): **to the Inbox** as ode23tb (heisenbug): ode23tb is a named MATLAB TR-BDF2 stiff ODE solver.
+- MATLABDiffEq.ode45 (×1): the model's name 'ode45' is already in the bank: ode45 is the named MATLAB Dormand-Prince Runge-Kutta ODE solver.
+- MatchMaker (×1): not an answer: Not a numerical method or ODE solver.
+- MathWorld (×1): not an answer: A reference website, not a solver.
+- MethodOfLines (×1): not an answer: A technique for discretizing PDEs, not a named ODE integrator.
+- MinimallyDisruptiveCurves (×1): not an answer: A Julia package for model parameter exploration, not an ODE solver.
+- ModelOrderReduction (×1): not an answer: A model-simplification concept, not an ODE solver.
+- ModelingToolkit (×1): not an answer: A symbolic modeling package that feeds solvers, not a solver itself.
+- ModelingToolkitCourse (×1): not an answer: Course material for a modeling package, not a solver.
+- ModelingToolkitNeuralNets (×1): not an answer: A neural-network extension of a modeling package, not an ODE solver.
+- ModelingToolkitStandardLibrary (×1): not an answer: A component library for modeling, not an ODE solver.
+- MomentClosure (×1): not an answer: An approximation method for stochastic models, not an ODE integrator.
+- Moulton 1926 (×1): not an answer: A citation year, not a named solver; the method is Adams–Moulton, which the guess doesn't name.
+- MuladdMacro (×1): not an answer: A Julia performance macro, not a solver.
+- MultiScaleArrays (×1): not an answer: A Julia array data structure, not a solver.
+- NBodySimulator (×1): not an answer: A physics simulation package that uses solvers, not a solver itself.
+- NeuralLinearSolve (×1): not an answer: A linear-system solver with neural components, not an ODE solver.
+- NeuralLyapunov (×1): not an answer: A neural method for stability certificates, not an ODE solver.
+- NeuralOperators (×1): not an answer: Neural operator learning, not a numerical ODE integrator.
+- NeuralPDE (×1): not an answer: A PDE-solving package using neural networks, not an ODE solver.
+- NeuralPDE.jl (×1): not an answer: The same PDE package as NeuralPDE, not an ODE solver.
+- Neuroblox (×1): not an answer: A neuroscience modeling framework, not an ODE solver.
+- Newton's method (×1): not an answer: A root-finding method for nonlinear equations, not an ODE integrator.
+- NonlinearSolve (×1): not an answer: A solver for nonlinear equations, not for ODEs.
+- Numerical methods for ordinary differential equations (×1): not an answer: A general topic or article title, not a named method.
+- Numerical methods for partial differential equations (×1): not an answer: A general topic for PDEs, not a named ODE solver.
+- ODE.ode23 (×1): the model's name 'ode23' is already in the bank: The ode23 function in the Julia ODE.jl package, a named embedded Runge–Kutta (Bogacki–Shampine) integrator.
+- ODE.ode4 (×1): **to the Inbox** as ode4 (leak): Fixed-step classical Runge-Kutta 4 solver in the Julia ODE.jl package.
+- ODE.ode45 (×1): the model's name 'ode45' is already in the bank: Dormand-Prince adaptive Runge-Kutta solver, named after MATLAB's ode45 and exposed as ODE.ode45 in ODE.jl.
+- ODE.ode4s (×1): not an answer: Not confident this is a real, named ODE method rather than a package-specific function name.
+- ODE.ode78 (×1): **to the Inbox** as ode78 (race): Runge-Kutta 7(8) adaptive solver exposed as ODE.ode78 in the Julia ODE.jl package.
+- ODEInterface.jl (×1): not an answer: A Julia package wrapping Hairer's ODEInterface library, not a method itself.
+- ODEInterfaceDiffEq (×1): not an answer: A Julia package interface to ODEInterface solvers, not a named method.
+- ODEInterfaceDiffEq.jl (×1): not an answer: A Julia package name, not a named numerical method.
+- ODEInterfaceDiffEq.rodas (×1): the model's name 'Rodas' is already in the bank: Rodas is a named Rosenbrock-type stiff ODE method (Hairer and Wanner), wrapped here as a solver option.
+- OptimalUncertaintyQuantification (×1): not an answer: A Julia package for uncertainty quantification, unrelated to ODE solving.
+- Optimization (×1): not an answer: A general optimization framework or package, not an ODE solver method.
+- OrdinaryDiffEqAMF (×1): not an answer: A subpackage name in OrdinaryDiffEq.jl, not a named numerical method.
+- OrdinaryDiffEqAdamsBashforthMoulton (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqBDF (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqDefault (×1): not an answer: A package name in OrdinaryDiffEq.jl, not a named numerical method.
+- OrdinaryDiffEqExplicitRK (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqExponentialRK (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqExponentialRK.Exp4 (×1): **to the Inbox** as Exp4 (heisenbug): Exp4 is a named exponential Runge-Kutta method (Hochbruck and Ostermann), exposed as a solver in OrdinaryDiffEq.jl.
+- OrdinaryDiffEqExtrapolation (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqFIRK (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqFeagin (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqHighOrderRK (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqIMEXMultistep (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqLinear (×1): not an answer: A package name in OrdinaryDiffEq.jl, not a named numerical method.
+- OrdinaryDiffEqLowOrderRK (×1): not an answer: A package name in OrdinaryDiffEq.jl for a method family, not a single named method.
+- OrdinaryDiffEqLowOrderRK.BS3 (×1): **to the Inbox** as BS3 (race): BS3 is the Bogacki-Shampine 3(2) embedded Runge-Kutta method, exposed in OrdinaryDiffEq.jl.
+- OrdinaryDiffEqLowStorageRK (×1): **to the Inbox** as Low-storage Runge-Kutta (race): A low-storage explicit Runge-Kutta family implemented in the OrdinaryDiffEq ecosystem.
+- OrdinaryDiffEqNewmark (×1): **to the Inbox** as Newmark-beta (race): Newmark-beta is a named time-integration method for second-order ODEs, implemented in OrdinaryDiffEq.
+- OrdinaryDiffEqNordsieck (×1): **to the Inbox** as Nordsieck (race): Nordsieck's multistep formulation is a named method, and OrdinaryDiffEq has a Nordsieck-based package.
+- OrdinaryDiffEqOperatorSplitting (×1): **to the Inbox** as Operator splitting (leak): Operator splitting (Lie-Trotter, Strang) is a named ODE integration approach, with an OrdinaryDiffEq package.
+- OrdinaryDiffEqPDIRK (×1): **to the Inbox** as PDIRK (heisenbug): Parallel diagonally implicit Runge-Kutta is a named method class with an OrdinaryDiffEq package.
+- OrdinaryDiffEqPRK (×1): **to the Inbox** as PRK (heisenbug): PRK abbreviates partitioned Runge-Kutta, a named class of ODE integrators.
+- OrdinaryDiffEqQPRK (×1): not an answer: I cannot identify a named ODE solver by this name, so I am not confident it is a real method.
+- OrdinaryDiffEqRKN (×1): **to the Inbox** as Runge-Kutta-Nyström (RKN) (race): Runge-Kutta-Nyström methods are a named family for second-order ODEs.
+- OrdinaryDiffEqRosenbrock (×1): **to the Inbox** as Rosenbrock (npe): Rosenbrock methods are a named family of implicit Runge-Kutta solvers for stiff ODEs.
+- OrdinaryDiffEqSDIRK (×1): **to the Inbox** as SDIRK (race): Singly diagonally implicit Runge-Kutta is a named family of ODE integrators.
+- OrdinaryDiffEqSSPRK (×1): **to the Inbox** as SSPRK (race): Strong stability preserving Runge-Kutta is a named family of ODE integrators.
+- OrdinaryDiffEqStabilizedIRK (×1): **to the Inbox** as Stabilized implicit Runge-Kutta (heisenbug): Stabilized implicit Runge-Kutta methods are a named class for stiff problems (Abdulle).
+- OrdinaryDiffEqStabilizedRK (×1): **to the Inbox** as Stabilized Runge-Kutta (race): Stabilized explicit Runge-Kutta methods (e.g., Runge-Kutta-Chebyshev) are a named family for mildly stiff ODEs.
+- OrdinaryDiffEqSymplecticRK (×1): **to the Inbox** as Symplectic Runge-Kutta (leak): Symplectic Runge-Kutta methods are a named family that preserves Hamiltonian structure.
+- OrdinaryDiffEqTaylorSeries (×1): **to the Inbox** as Taylor series method (leak): The Taylor series method is a named one-step ODE integration technique.
+- OrdinaryDiffEqTsit5 (×1): **to the Inbox** as Tsit5 (heisenbug): Tsit5 is Tsitouras's named 5(4) explicit Runge-Kutta pair.
+- OrdinaryDiffEqVerner (×1): **to the Inbox** as Verner (heisenbug): Verner's efficient Runge-Kutta pairs are a named family of ODE solvers.
+- OrgMaintenanceScripts (×1): not an answer: Not an ODE solver; it reads as an unrelated maintenance tool.
+- PETScDiffEq (×1): not an answer: PETSc is a numerical library, but I know of no named ODE solver called PETScDiffEq.
+- Packages (×1): not an answer: A generic word for software packages, not a named ODE solver.
+- ParameterizedFunctions (×1): not an answer: ParameterizedFunctions.jl defines ODE models, not a numerical integration method.
+- PoissonRandom (×1): not an answer: A random-variate generator, not an ODE solver.
+- PolyChaos (×1): not an answer: A polynomial chaos library for uncertainty quantification, not an ODE solver.
+- PreallocationTools (×1): not an answer: A utility package for preallocating buffers, not an ODE solver.
+- ProbNumDiffEq (×1): **to the Inbox** as ProbNumDiffEq (heisenbug): ProbNumDiffEq.jl is a probabilistic numerics package providing probabilistic ODE solvers.
+- ProbNumDiffEq.jl (×1): **to the Inbox** as ProbNumDiffEq.jl (race): A SciML Julia package providing probabilistic numerical ODE solvers.
+- ProcessSimulator (×1): not an answer: Not a known ODE solver or numerical method.
+- PureGebal (×1): not an answer: Not a known ODE solver or numerical method.
+- PureUMFPACK (×1): not an answer: UMFPACK is a sparse LU solver, not an ODE integrator, and this spelling is not a known name.
+- QuDiffEq (×1): not an answer: No known ODE solver or method by this name.
+- QuDiffEq.jl (×1): not an answer: No known ODE solver package by this name.
+- QuantumNLDiffEq (×1): not an answer: No known ODE solver or method by this name.
+- Quarteroni (×1): not an answer: A surname of a numerical analysis author, not a named method.
+- QuasiMonteCarlo (×1): not an answer: Quasi-Monte Carlo is a sampling technique, not an ODE integrator.
+- ROS34PW1a (×1): **to the Inbox** as ROS34PW1a (heisenbug): A Rosenbrock-type W-method for ODEs, included in OrdinaryDiffEq.jl.
+- ROS34PW1b (×1): **to the Inbox** as ROS34PW1b (heisenbug): A Rosenbrock-type W-method for ODEs, included in OrdinaryDiffEq.jl.
+- ReactionNetworkImporters (×1): not an answer: A Julia package for importing reaction networks, not an ODE solver.
+- RecursiveArrayTools (×1): not an answer: A utility package for arrays, not an ODE solver.
+- Rehuel Lobatto (×1): not an answer: Lobatto methods are real, but "Rehuel" is not a recognizable name, so this is unsure.
+- ReservoirComputing (×1): not an answer: A machine learning paradigm, not an ODE solver.
+- RespecializeParams (×1): not an answer: Not a known ODE solver or numerical method.
+- RootedTrees (×1): not an answer: A combinatorial structure used in analysis, not a named ODE solver.
+- Ros4LStab (×1): **to the Inbox** as Ros4LStab (heisenbug): A fourth-order Rosenbrock method for stiff ODEs, included in OrdinaryDiffEq.jl.
+- RosShamp4 (×1): **to the Inbox** as RosShamp4 (heisenbug): A fourth-order Rosenbrock-Shampine method for stiff ODEs, included in OrdinaryDiffEq.jl.
+- Runge-Kutta-Nyström (×1): **to the Inbox** as Runge-Kutta-Nyström (leak): A Runge-Kutta family for second-order ODEs of the form y'' = f(t, y).
+- Runge–Kutta–Fehlberg method (×1): the model's name 'Runge-Kutta-Fehlberg' is already in the bank: An embedded Runge-Kutta pair (RKF45) widely used for adaptive step-size ODE integration.
+- RuntimeGeneratedFunctions (×1): not an answer: A Julia package for generating functions at runtime, not an ODE solver.
+- SBMLToolkit (×1): not an answer: A Julia package for SBML model conversion, not an ODE solver.
+- SDIRK (×1): already added to the Inbox earlier in this run: Singly diagonally implicit Runge-Kutta, a family of stiff ODE solvers.
+- SciMLBase (×1): not an answer: A base interface package for the SciML ecosystem, not a solver method.
+- SciMLExpectations (×1): not an answer: A SciML package for expectations, not a numerical ODE method.
+- SciMLIterators (×1): not an answer: A SciML package for iterators, not a numerical ODE method.
+- SciMLLogging (×1): not an answer: A SciML package for logging, not a numerical ODE method.
+- SciMLOperators (×1): not an answer: A SciML package for operators, not a numerical ODE method.
+- SciMLSensitivity (×1): not an answer: A SciML package for sensitivity analysis, not a numerical ODE method.
+- SciMLStructures (×1): not an answer: A SciML package for structural interfaces, not a numerical ODE method.
+- SciMLStyle (×1): not an answer: A SciML style guide, not a numerical ODE method.
+- SciMLWorkshop (×1): not an answer: A SciML workshop or course, not a numerical ODE method.
+- SciPyDiffEq.BDF (×1): the model's name 'BDF' is already in the bank: Backward differentiation formula method for stiff ODEs, exposed by SciPyDiffEq.jl via SciPy.
+- SciPyDiffEq.LSODA (×1): the model's name 'LSODA' is already in the bank: Automatic stiff/non-stiff switching ODE method, exposed by SciPyDiffEq.jl via SciPy.
+- SciPyDiffEq.RK23 (×1): **to the Inbox** as RK23 (race): Bogacki–Shampine embedded Runge–Kutta method, exposed by SciPyDiffEq.jl via SciPy.
+- SciPyDiffEq.RK45 (×1): **to the Inbox** as RK45 (npe): Dormand–Prince embedded Runge–Kutta method, exposed by SciPyDiffEq.jl via SciPy.
+- SciPyDiffEq.Radau (×1): the model's name 'Radau' is already in the bank: Radau IIA implicit Runge–Kutta method for stiff ODEs, exposed by SciPyDiffEq.jl via SciPy.
+- SciPyDiffEq.jl (×1): not an answer: A Julia wrapper package for SciPy solvers, not a method itself.
+- SimpleDiffEq (×1): not an answer: A Julia package of simple ODE solvers, not a single named method.
+- SimpleDiffEq.jl (×1): not an answer: A Julia package of simple ODE solvers, not a single named method.
+- SparseBandedMatrices (×1): not an answer: A matrix storage package, not a numerical ODE method.
+- SparseDiffTools (×1): not an answer: A sparse differentiation tools package, not a numerical ODE method.
+- Specifying (×1): not an answer: An ordinary word, not a named numerical method.
+- SplitODEProblem (×1): not an answer: A problem type in DifferentialEquations.jl, not a solver method.
+- Springer-Verlag (×1): not an answer: A publisher, not a numerical method.
+- StaticArrayInterface (×1): not an answer: An array interface package, not a numerical ODE method.
+- SteadyStateDiffEq (×1): not an answer: A package for steady-state solving, not a named ODE integration method.
+- SteadyStateDiffEq.jl (×1): not an answer: A package for steady-state solving, not a named ODE integration method.
+- StochasticDiffEq.jl (×1): not an answer: A package for stochastic differential equations, not a named ODE method.
+- StructuralIdentifiability (×1): not an answer: A Julia package for structural identifiability analysis, not an ODE integrator.
+- Sundials (×1): **to the Inbox** as SUNDIALS (npe): The SUNDIALS suite (CVODE, IDA, ARKODE) is a well-known library of ODE solvers.
+- Sundials.CVODE_Adams (×1): **to the Inbox** as CVODE_Adams (leak): CVODE in SUNDIALS run with the Adams-Moulton multistep method is a named ODE integration method.
+- Sundials.jl (×1): not an answer: A Julia binding to SUNDIALS, not a numerical method itself.
+- Surrogates (×1): not an answer: Refers to surrogate modelling, not ODE solving.
+- SurrogatesBase (×1): not an answer: A surrogate-modelling base package, not an ODE solver.
+- SymbolicAnalysis (×1): not an answer: Refers to symbolic analysis of convex programs, not ODE integration.
+- SymbolicIndexingInterface (×1): not an answer: A Julia interface package for symbolic indexing, not a solver.
+- SymbolicIntegration (×1): not an answer: Symbolic integration of expressions, not numerical ODE integration.
+- SymbolicLimits (×1): not an answer: Computes symbolic limits, not numerical ODE solutions.
+- SymbolicNumericIntegration (×1): not an answer: Hybrid symbolic/numeric integration of expressions, not an ODE solver.
+- SymbolicSMT (×1): not an answer: Concerns SMT solving over symbolic expressions, not ODEs.
+- SymbolicUtils (×1): not an answer: A Julia utilities package for symbolic computation, not a solver.
+- Symbolics (×1): not an answer: A Julia symbolic modelling package, not a numerical ODE method.
+- Taylor series (×1): **to the Inbox** as Taylor series (npe): The Taylor series method is a named one-step method for integrating ODEs.
+- TaylorIntegration (×1): **to the Inbox** as TaylorIntegration.jl (race): A Julia package implementing high-order Taylor-method ODE integration.
+- TaylorIntegration.jl (×1): already added to the Inbox earlier in this run: A Julia package implementing high-order Taylor-method ODE integration.
+- TermInterface (×1): not an answer: A Julia interface package for symbolic terms, not a solver.
+- TsitPap8 (×1): **to the Inbox** as TsitPap8 (heisenbug): Tsitouras-Papakostas 8th-order explicit Runge-Kutta method for ODEs.
+- Weisstein (×1): not an answer: A person's surname (Eric Weisstein), not a solver.
+- alpha (×1): not an answer: A generic Greek letter, not a named ODE solver.
+- b1 (×1): not an answer: A generic label, not a named ODE solver.
+- b2 (×1): not an answer: A generic label, not a named ODE solver.
+- beta (×1): not an answer: A generic Greek letter, not a named ODE solver.
+- characteristic polynomial (×1): not an answer: A linear algebra concept, not an ODE solver.
+- cubic equation (×1): not an answer: Algebraic equation type, not a numerical ODE solver.
+- deSolveDiffEq.adams (×1): **to the Inbox** as Adams (leak): Adams multistep method, selectable in the R deSolve package.
+- deSolveDiffEq.bdf (×1): the model's name 'BDF' is already in the bank: Backward differentiation formula multistep method, available in deSolve.
+- deSolveDiffEq.bdf_d (×1): the model's name 'BDF' is already in the bank: Diagonal-Jacobian variant of the BDF method in deSolve.
+- deSolveDiffEq.daspk (×1): not an answer: DASPK is a differential-algebraic (DAE) solver, not an ODE method.
+- deSolveDiffEq.euler (×1): the model's name 'Euler' is already in the bank: Forward Euler method, the classic one-step ODE integrator.
+- deSolveDiffEq.impAdams (×1): **to the Inbox** as Implicit Adams (race): Implicit Adams-Moulton multistep method, available in deSolve.
+- deSolveDiffEq.impAdams_d (×1): the model's name 'Implicit Adams' is **in the Inbox only: still rejected in play**: Diagonal-Jacobian variant of the implicit Adams method in deSolve.
+- deSolveDiffEq.jl (×1): not an answer: No such method in deSolve; not a named numerical method.
+- deSolveDiffEq.lsoda (×1): the model's name 'LSODA' is already in the bank: Automatic stiff/non-stiff switching solver from ODEPACK, used by deSolve.
+- deSolveDiffEq.lsodar (×1): **to the Inbox** as LSODAR (heisenbug): LSODA variant with root finding, from ODEPACK via deSolve.
+- deSolveDiffEq.lsode (×1): the model's name 'LSODE' is already in the bank: Livermore ODE solver from ODEPACK, available in deSolve.
+- deSolveDiffEq.lsodes (×1): **to the Inbox** as LSODES (heisenbug): ODEPACK solver for sparse Jacobian systems, available in deSolve.
+- deSolveDiffEq.ode23 (×1): the model's name 'ode23' is already in the bank: Bogacki-Shampine embedded Runge-Kutta 3(2) pair, exposed by deSolve.
+- deSolveDiffEq.ode45 (×1): the model's name 'ode45' is already in the bank: Dormand-Prince Runge-Kutta 5(4) pair, the familiar MATLAB-style solver.
+- deSolveDiffEq.radau (×1): the model's name 'Radau' is already in the bank: Radau IIA implicit Runge-Kutta method, available in deSolve.
+- deSolveDiffEq.rk4 (×1): the model's name 'RK4' is already in the bank: Classical fourth-order Runge-Kutta method.
+- deSolveDiffEq.vode (×1): the model's name 'VODE' is already in the bank: Variable-coefficient ODE solver from the Brown-Hindmarsh-Byrne family, used by deSolve.
+- delta (×1): not an answer: A generic term, not a named ODE solver.
+- du (×1): not an answer: Notation for a differential, not a solver.
+- explicit and implicit methods (×1): not an answer: A category of methods, not a single named method.
+- finite difference methods (×1): not an answer: A broad family of discretisations, not a named solver.
+- gamma (×1): not an answer: Not a named ODE solver.
+- method (×1): not an answer: Generic word, not a named solver.
+- nknots (×1): not an answer: A spline parameter, not an ODE solver.
+- numerical solution of ordinary differential equations (×1): not an answer: This describes the whole field, not a named method.
+- ode (×1): not an answer: This abbreviates the problem class, not a specific solver.
+- ode4 (×1): not an answer: I'm not certain it is an established named solver.
+- ode4s (×1): not an answer: I can't confirm it as a named solver.
+- ode78 (×1): not an answer: I can't confirm it as a named solver.
+- p (×1): not an answer: A single letter with no named method behind it.
+- polynomial interpolation (×1): not an answer: This is an approximation technique, not an ODE integration method.
+- predictor–corrector method (×1): **to the Inbox** as predictor–corrector method (npe): A named class of multistep ODE methods, such as Adams–Bashforth–Moulton.
+- r (×1): not an answer: A single letter with no named method behind it.
+- rk (×1): the model's name 'Runge–Kutta' is already in the bank: Abbreviation for the Runge–Kutta family of one-step ODE methods.
+- rk2 (×1): **to the Inbox** as RK2 (npe): The second-order Runge–Kutta method, such as Heun's or the midpoint method.
+- rk23 (×1): already added to the Inbox earlier in this run: The Bogacki–Shampine 3(2) pair, used in MATLAB's ode23.
+- rk34f (×1): not an answer: Not a standard name I can confirm.
+- rk45e (×1): not an answer: Not a standard name I can confirm.
+- rk45f (×1): the model's name 'RKF45' is already in the bank: Runge–Kutta–Fehlberg 4(5), a standard embedded adaptive method.
+- rk78f (×1): the model's name 'RKF78' is already in the bank: Runge–Kutta–Fehlberg 7(8), a standard high-order embedded method.
+- stage (×1): not an answer: Not a named method.
+- stiff differential equations (×1): not an answer: This is a class of problems, not a solver.
+- stiff equations and multistep methods (×1): not an answer: This describes topics, not a named solver.
+- t (×1): not an answer: A single letter with no named method behind it.
+- trapezoid rule (×1): **to the Inbox** as trapezoidal method (leak): The implicit trapezoidal method is a named one-step ODE integrator.
+- u (×1): not an answer: A single letter with no named method behind it.
+- varstep (×1): not an answer: A generic description of variable step size, not a named method.
+- z (×1): not an answer: A single letter with no named method behind it.

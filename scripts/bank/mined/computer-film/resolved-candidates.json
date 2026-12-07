@@ -1,224 +1,275 @@
 {
  "computer-film": [
   {
-   "name": "2001: A Space Odyssey",
+   "name": "Blade Runner",
    "aliases": [],
-   "judge": "race",
-   "why": "HAL AI central; scope example"
-  },
-  {
-   "name": "FeardotCom",
-   "aliases": [],
-   "judge": "heisenbug",
-   "confidence": "low",
-   "why": "Killer website; computing marginal"
-  },
-  {
-   "name": "Live Free or Die Hard",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Cyberterrorism hacking plot"
-  },
-  {
-   "name": "Ralph Breaks the Internet",
-   "aliases": [],
-   "judge": "leak",
-   "why": "Animated internet-centred story"
-  },
-  {
-   "name": "Scorpion",
-   "aliases": [
-    "Scorpion (TV series)"
-   ],
-   "judge": "race",
-   "confidence": "low",
-   "why": "Genius hackers team; tech-case procedural"
-  },
-  {
-   "name": "Virtuosity",
-   "aliases": [
-    "Virtuosity (film)"
-   ],
-   "judge": "leak",
-   "why": "Virtual reality AI villain"
-  },
-  {
-   "name": "Weird Science",
-   "aliases": [
-    "Weird Science (film)"
-   ],
    "judge": "npe",
-   "why": "Computer-created woman plot"
+   "confidence": "low",
+   "why": "Replicant story; AI-adjacent, borderline"
   },
   {
-   "name": "Ra.One",
+   "name": "Westworld",
+   "aliases": [
+    "Westworld (film)"
+   ],
+   "judge": "race",
+   "why": "Machines malfunction drive plot"
+  },
+  {
+   "name": "Surrogates",
+   "aliases": [],
+   "judge": "leak",
+   "why": "Robot avatars central to tech plot"
+  },
+  {
+   "name": "Robot & Frank",
+   "aliases": [],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Care robot central; AI-adjacent"
+  },
+  {
+   "name": "I.T.",
+   "aliases": [
+    "I.T. (film)"
+   ],
+   "judge": "race",
+   "why": "IT company workplace drama"
+  },
+  {
+   "name": "Ron's Gone Wrong",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Buggy AI companion drives plot"
+  },
+  {
+   "name": "Finch",
+   "aliases": [],
+   "judge": "race",
+   "why": "Robot companion central to story"
+  },
+  {
+   "name": "Zoe",
+   "aliases": [
+    "Zoe (2018 film)"
+   ],
+   "judge": "race",
+   "why": "AI companion central"
+  },
+  {
+   "name": "Vice",
+   "aliases": [
+    "Vice (2015 film)"
+   ],
+   "judge": "leak",
+   "why": "Police AI consciousness central"
+  },
+  {
+   "name": "CTRL",
+   "aliases": [
+    "CTRL (film)"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "AI-app romance; centrality uncertain"
+  },
+  {
+   "name": "Mother/Android",
+   "aliases": [],
+   "judge": "race",
+   "why": "AI apocalypse central"
+  },
+  {
+   "name": "Morgan",
+   "aliases": [
+    "Morgan (2016 film)"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Synthetic being; AI-adjacent, borderline"
+  },
+  {
+   "name": "Simulant",
+   "aliases": [
+    "Simulant (film)"
+   ],
+   "judge": "race",
+   "confidence": "low",
+   "why": "Humanoid robot story; borderline"
+  },
+  {
+   "name": "Mars Express",
+   "aliases": [
+    "Mars Express (film)"
+   ],
+   "judge": "race",
+   "why": "Sentient AI central"
+  },
+  {
+   "name": "Eve of Destruction",
+   "aliases": [
+    "Eve of Destruction (film)"
+   ],
+   "judge": "heisenbug",
+   "why": "Android with computer brain central"
+  },
+  {
+   "name": "Deadly Friend",
+   "aliases": [],
+   "judge": "leak",
+   "why": "AI-brain robot central"
+  },
+  {
+   "name": "Knight Rider",
    "aliases": [],
    "judge": "leak",
    "confidence": "low",
-   "why": "Game villain AI; borderline"
+   "why": "AI car KITT central; TV film"
   },
   {
-   "name": "Tetris",
+   "name": "Runaway",
    "aliases": [
-    "Tetris (film)"
+    "Runaway (1984 American film)"
+   ],
+   "judge": "race",
+   "why": "Robots and AI central"
+  },
+  {
+   "name": "The Questor Tapes",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Computer-built android central plot"
+  },
+  {
+   "name": "The Creation of the Humanoids",
+   "aliases": [],
+   "judge": "heisenbug",
+   "confidence": "low",
+   "why": "Humanoid robots central; borderline"
+  },
+  {
+   "name": "R.U.R.",
+   "aliases": [
+    "R.U.R. (film)"
    ],
    "judge": "race",
    "confidence": "low",
-   "why": "Game licensing biopic; tech-industry borderline"
+   "why": "Robot uprising; borderline"
   },
   {
-   "name": "D.A.R.Y.L.",
+   "name": "Paprika",
    "aliases": [
-    "DARYL"
-   ],
-   "judge": "race",
-   "why": "AI child central"
-  },
-  {
-   "name": "Smart House",
-   "aliases": [],
-   "judge": "race",
-   "why": "AI house central"
-  },
-  {
-   "name": "Track Down",
-   "aliases": [],
-   "judge": "race",
-   "why": "Mitnick hacker biopic"
-  },
-  {
-   "name": "Open Windows",
-   "aliases": [
-    "Open Windows (film)"
-   ],
-   "judge": "race",
-   "why": "Hacking thriller plot"
-  },
-  {
-   "name": "I Am Mother",
-   "aliases": [],
-   "judge": "race",
-   "why": "AI central"
-  },
-  {
-   "name": "Subservience",
-   "aliases": [],
-   "judge": "race",
-   "why": "AI android central"
-  },
-  {
-   "name": "Companion",
-   "aliases": [
-    "Companion (film)"
-   ],
-   "judge": "race",
-   "why": "AI companion plot driver"
-  },
-  {
-   "name": "Atlas",
-   "aliases": [
-    "Atlas (2024 film)"
-   ],
-   "judge": "race",
-   "why": "AI central to story"
-  },
-  {
-   "name": "Mercy",
-   "aliases": [
-    "Mercy (2026 film)"
-   ],
-   "judge": "race",
-   "why": "AI judge central"
-  },
-  {
-   "name": "A.I. Rising",
-   "aliases": [],
-   "judge": "race",
-   "why": "AI central"
-  },
-  {
-   "name": "After Yang",
-   "aliases": [],
-   "judge": "race",
-   "why": "AI android subject"
-  },
-  {
-   "name": "Autómata",
-   "aliases": [
-    "Automata"
-   ],
-   "judge": "race",
-   "why": "Robot AI central"
-  },
-  {
-   "name": "Jung E",
-   "aliases": [
-    "JUNG_E"
-   ],
-   "judge": "race",
-   "why": "AI cloned mind central"
-  },
-  {
-   "name": "The Artifice Girl",
-   "aliases": [],
-   "judge": "race",
-   "why": "AI girl central"
-  },
-  {
-   "name": "Bigbug",
-   "aliases": [
-    "Big Bug"
-   ],
-   "judge": "race",
-   "why": "Domestic AI robots central"
-  },
-  {
-   "name": "Love Me",
-   "aliases": [
-    "Love Me (2024 American film)"
-   ],
-   "judge": "race",
-   "why": "AI romance central"
-  },
-  {
-   "name": "Humans in the Loop",
-   "aliases": [
-    "Humans in the Loop (film)"
+    "Paprika (2006 film)"
    ],
    "judge": "heisenbug",
-   "why": "AI data labelling central"
+   "why": "Dream-tech anime; computing central"
   },
   {
-   "name": "My Holo Love",
+   "name": "The Animatrix",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "AI hologram romance"
+   "judge": "leak",
+   "why": "Matrix simulation anthology; computer reality"
   },
   {
-   "name": "Nirvana",
+   "name": "The Singularity",
    "aliases": [
-    "Nirvana (1997 film)"
+    "The Singularity (film)"
    ],
    "judge": "heisenbug",
-   "why": "Game developer AI story"
+   "why": "AI-driven story central"
   },
   {
-   "name": "Bedwin Hacker",
+   "name": "Wisdom of the Crowd",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Hacker plot"
+   "judge": "race",
+   "why": "Tech-billionaire AI story"
   },
   {
-   "name": "Dark Web: Cicada 3301",
+   "name": "Cilada.com",
    "aliases": [],
-   "judge": "heisenbug",
-   "why": "Hacker puzzle plot"
+   "judge": "race",
+   "why": "Hacking and cybercrime central"
   },
   {
-   "name": "ReBoot",
+   "name": "Anon",
+   "aliases": [
+    "Anon (film)"
+   ],
+   "judge": "heisenbug",
+   "why": "Surveillance hacking central"
+  },
+  {
+   "name": "I'm Here",
+   "aliases": [
+    "I'm Here (film)"
+   ],
+   "judge": "heisenbug",
+   "why": "Robot love story; AI central"
+  },
+  {
+   "name": "Natural City",
    "aliases": [],
    "judge": "heisenbug",
-   "why": "Computer-world animation; scope example"
+   "confidence": "low",
+   "why": "Cyborg AI police; borderline"
+  },
+  {
+   "name": "Ghost in the Machine",
+   "aliases": [
+    "Ghost in the Machine (1993 film)"
+   ],
+   "judge": "leak",
+   "why": "Possessed computer central"
+  },
+  {
+   "name": "Kill Command",
+   "aliases": [],
+   "judge": "leak",
+   "why": "AI-hunter VR war"
+  },
+  {
+   "name": "The Net 2.0",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Identity hacking central"
+  },
+  {
+   "name": "Enemy of the State",
+   "aliases": [
+    "Enemy of the State (film)"
+   ],
+   "judge": "leak",
+   "why": "Surveillance hacking central"
+  },
+  {
+   "name": "Scooby-Doo and the Cyber Chase",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "Cyber-world plot; animated"
+  },
+  {
+   "name": "I'm Your Man",
+   "aliases": [],
+   "judge": "leak",
+   "why": "AI companion central"
+  },
+  {
+   "name": "Klara and the Sun",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AI companion central"
+  },
+  {
+   "name": "Soulm8te",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "AI-driven dating story"
+  },
+  {
+   "name": "Gundam Build Divers",
+   "aliases": [],
+   "judge": "heisenbug",
+   "why": "VR game anime central"
   }
  ]
 }

@@ -1,0 +1,2693 @@
+# Missed-guess triage: win32-api-function.md (2026-12-06)
+
+## win32-api-function · Name a Windows API function
+
+- ?Allocate@CBufferAllocator@@UAEPAXK@Z (×1): not an answer: This is a C++ mangled symbol, not a named Windows API function, and I can't confirm it as an export.
+- A_SHAFinal (×1): **to the Inbox** as A_SHAFinal (heisenbug): Undocumented SHA-1 helper exported by advapi32.dll.
+- A_SHAInit (×1): **to the Inbox** as A_SHAInit (heisenbug): Undocumented SHA-1 helper exported by advapi32.dll.
+- A_SHAUpdate (×1): **to the Inbox** as A_SHAUpdate (heisenbug): Undocumented SHA-1 helper exported by advapi32.dll.
+- AitFireParentUsageEvent (×1): **to the Inbox** as AitFireParentUsageEvent (heisenbug): Undocumented Application Impact Telemetry export in the Windows AIT agent DLL.
+- AitLogFeatureUsageByApp (×1): **to the Inbox** as AitLogFeatureUsageByApp (heisenbug): Undocumented Application Impact Telemetry export in the Windows AIT agent DLL.
+- AllocMappedBuffer (×1): not an answer: I can't confirm this as an exported Windows API function.
+- AllocSLCallback (×1): not an answer: I can't confirm this as an exported Windows API function.
+- AlpcAdjustCompletionListConcurrencyCount (×1): **to the Inbox** as AlpcAdjustCompletionListConcurrencyCount (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcFreeCompletionListMessage (×1): **to the Inbox** as AlpcFreeCompletionListMessage (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcGetCompletionListLastMessageInformation (×1): **to the Inbox** as AlpcGetCompletionListLastMessageInformation (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcGetCompletionListMessageAttributes (×1): **to the Inbox** as AlpcGetCompletionListMessageAttributes (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcGetHeaderSize (×1): **to the Inbox** as AlpcGetHeaderSize (heisenbug): Undocumented ALPC export from ntdll.
+- AlpcGetMessageAttribute (×1): **to the Inbox** as AlpcGetMessageAttribute (heisenbug): Undocumented ALPC export from ntdll.
+- AlpcGetMessageFromCompletionList (×1): **to the Inbox** as AlpcGetMessageFromCompletionList (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcGetOutstandingCompletionListMessageCount (×1): **to the Inbox** as AlpcGetOutstandingCompletionListMessageCount (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcInitializeMessageAttribute (×1): **to the Inbox** as AlpcInitializeMessageAttribute (heisenbug): Undocumented ALPC export from ntdll.
+- AlpcMaxAllowedMessageLength (×1): **to the Inbox** as AlpcMaxAllowedMessageLength (heisenbug): Undocumented ALPC export from ntdll.
+- AlpcRegisterCompletionList (×1): **to the Inbox** as AlpcRegisterCompletionList (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcRegisterCompletionListWorkerThread (×1): **to the Inbox** as AlpcRegisterCompletionListWorkerThread (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcRundownCompletionList (×1): **to the Inbox** as AlpcRundownCompletionList (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcUnregisterCompletionList (×1): **to the Inbox** as AlpcUnregisterCompletionList (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- AlpcUnregisterCompletionListWorkerThread (×1): **to the Inbox** as AlpcUnregisterCompletionListWorkerThread (heisenbug): Undocumented ALPC completion-list export from ntdll.
+- ApiSetQueryApiSetPresence (×1): **to the Inbox** as ApiSetQueryApiSetPresence (heisenbug): Undocumented API-set export from ntdll.
+- AppPolicyGetMediaFoundationCodecLoading (×1): **to the Inbox** as AppPolicyGetMediaFoundationCodecLoading (heisenbug): Documented Win32 function exported by kernelbase.dll, though rarely recalled.
+- AppPolicyGetWindowingModel (×1): **to the Inbox** as AppPolicyGetWindowingModel (race): Documented Win32 function in kernelbase.dll for querying app windowing model policy.
+- CmdBatNotification (×1): **to the Inbox** as CmdBatNotification (heisenbug): Undocumented native export used by cmd.exe to report batch-file state to the console subsystem.
+- Common32ThkLS (×1): not an answer: Not confidently identified as an exported Windows API function.
+- CommonUnimpStub (×1): not an answer: Not confidently identified as an exported Windows API function.
+- Consult (×1): not an answer: Ordinary word, not a Windows API function.
+- CsrAllocateCaptureBuffer (×1): **to the Inbox** as CsrAllocateCaptureBuffer (heisenbug): Undocumented ntdll export for the CSR client message capture buffer.
+- CsrAllocateCapturePointer (×1): **to the Inbox** as CsrAllocateCapturePointer (heisenbug): Undocumented ntdll export in the CSR client message-capture API.
+- CsrAllocateMessagePointer (×1): **to the Inbox** as CsrAllocateMessagePointer (heisenbug): Undocumented ntdll export in the CSR client message API.
+- CsrCaptureMessageBuffer (×1): **to the Inbox** as CsrCaptureMessageBuffer (heisenbug): Undocumented ntdll export that captures data into a CSR message buffer.
+- CsrCaptureMessageMultiUnicodeStringsInPlace (×1): **to the Inbox** as CsrCaptureMessageMultiUnicodeStringsInPlace (heisenbug): Undocumented ntdll export for capturing multiple Unicode strings into a CSR message.
+- CsrCaptureMessageString (×1): **to the Inbox** as CsrCaptureMessageString (heisenbug): Undocumented ntdll export that captures a string into a CSR message.
+- CsrCaptureTimeout (×1): **to the Inbox** as CsrCaptureTimeout (heisenbug): Undocumented ntdll export in the CSR client API for timeout capture.
+- CsrClientCallServer (×1): **to the Inbox** as CsrClientCallServer (race): Undocumented ntdll export that sends a CSR API call to csrss.exe.
+- CsrClientConnectToServer (×1): **to the Inbox** as CsrClientConnectToServer (heisenbug): Undocumented ntdll export that connects a client process to the CSR server.
+- CsrClientMaxMessage (×1): not an answer: Believed to be a data symbol rather than an exported function, so not confidently a member.
+- CsrClientSendMessage (×1): **to the Inbox** as CsrClientSendMessage (heisenbug): Undocumented ntdll export that sends a message to the CSR server.
+- CsrClientThreadConnect (×1): **to the Inbox** as CsrClientThreadConnect (heisenbug): Undocumented ntdll export that connects a thread to the CSR server.
+- CsrDumpProfile (×1): not an answer: Not confidently identified as an exported Windows API function.
+- CsrFreeCaptureBuffer (×1): **to the Inbox** as CsrFreeCaptureBuffer (heisenbug): Undocumented ntdll export that frees a CSR client capture buffer.
+- CsrGetProcessId (×1): **to the Inbox** as CsrGetProcessId (race): Undocumented ntdll export returning the CSR process ID.
+- CsrIdentifyAlertableThread (×1): **to the Inbox** as CsrIdentifyAlertableThread (heisenbug): Undocumented ntdll export that identifies alertable CSR threads.
+- CsrNewThread (×1): **to the Inbox** as CsrNewThread (heisenbug): Undocumented ntdll export used by the CSR client to create threads.
+- CsrProbeForRead (×1): **to the Inbox** as CsrProbeForRead (heisenbug): Undocumented ntdll export that probes a buffer for readability in CSR.
+- CsrProbeForWrite (×1): **to the Inbox** as CsrProbeForWrite (heisenbug): Undocumented ntdll export that probes a buffer for writability in CSR.
+- CsrSetPriorityClass (×1): **to the Inbox** as CsrSetPriorityClass (heisenbug): Undocumented ntdll export that sets a process priority class via CSR.
+- CsrStartProfile (×1): not an answer: I can't confirm this as an exported Windows API function, so I'm judging it unsure.
+- CsrStopDumpProfile (×1): not an answer: I can't confirm this as an exported Windows API function, so I'm judging it unsure.
+- CsrStopProfile (×1): not an answer: I can't confirm this as an exported Windows API function, so I'm judging it unsure.
+- CsrVerifyRegion (×1): **to the Inbox** as CsrVerifyRegion (heisenbug): An internal CSR helper exported by ntdll.dll for verifying memory regions.
+- CsrpProcessCallbackRequest (×1): not an answer: This is an internal csrsrv routine, not a confirmed exported function.
+- CtrlRoutine (×1): not an answer: This is an internal console control thread routine, not a confirmed exported function.
+- DbgBreakPoint (×1): **to the Inbox** as DbgBreakPoint (leak): An ntdll.dll export that executes a breakpoint trap for debuggers.
+- DbgPrint (×1): **to the Inbox** as DbgPrint (npe): A well-known debug output function exported by ntdll.dll and ntoskrnl.exe.
+- DbgPrintEx (×1): **to the Inbox** as DbgPrintEx (leak): An ntdll.dll export for filtered debug output, the successor to DbgPrint.
+- DbgPrintReturnControlC (×1): **to the Inbox** as DbgPrintReturnControlC (heisenbug): An ntdll.dll export for debug printing that returns on Ctrl+C.
+- DbgPrompt (×1): **to the Inbox** as DbgPrompt (heisenbug): An ntdll.dll export that displays a prompt and reads debugger input.
+- DbgQueryDebugFilterState (×1): **to the Inbox** as DbgQueryDebugFilterState (heisenbug): An ntdll.dll export that queries the debug print filter state.
+- DbgSetDebugFilterState (×1): **to the Inbox** as DbgSetDebugFilterState (heisenbug): An ntdll.dll export that sets the debug print filter state.
+- DbgSsHandleKmApiMsg (×1): **to the Inbox** as DbgSsHandleKmApiMsg (heisenbug): An ntdll.dll export in the DbgSs subsystem for handling kernel-mode API messages.
+- DbgSsInitialize (×1): **to the Inbox** as DbgSsInitialize (heisenbug): An ntdll.dll export that initializes the DbgSs debug subsystem.
+- DbgUiConnectToDbg (×1): **to the Inbox** as DbgUiConnectToDbg (heisenbug): An ntdll.dll export that connects to the debug object.
+- DbgUiContinue (×1): **to the Inbox** as DbgUiContinue (heisenbug): An ntdll.dll export that continues a debugged process after a debug event.
+- DbgUiConvertStateChangeStructure (×1): **to the Inbox** as DbgUiConvertStateChangeStructure (heisenbug): An ntdll.dll export that converts a debug state change structure.
+- DbgUiConvertStateChangeStructureEx (×1): **to the Inbox** as DbgUiConvertStateChangeStructureEx (heisenbug): An ntdll.dll export that converts a debug state change structure with extended fields.
+- DbgUiDebugActiveProcess (×1): **to the Inbox** as DbgUiDebugActiveProcess (heisenbug): An ntdll.dll export that attaches the debugger to a running process.
+- DbgUiGetThreadDebugObject (×1): **to the Inbox** as DbgUiGetThreadDebugObject (heisenbug): An ntdll.dll export that returns the calling thread's debug object handle.
+- DbgUiIssueRemoteBreakin (×1): **to the Inbox** as DbgUiIssueRemoteBreakin (race): An ntdll.dll export that starts a remote breakin thread in a target process.
+- DbgUiRemoteBreakin (×1): **to the Inbox** as DbgUiRemoteBreakin (race): An ntdll.dll export that serves as the thread entry point for remote breakin.
+- DbgUiSetThreadDebugObject (×1): **to the Inbox** as DbgUiSetThreadDebugObject (heisenbug): An ntdll.dll export that sets the calling thread's debug object handle.
+- DbgUiStopDebugging (×1): **to the Inbox** as DbgUiStopDebugging (heisenbug): An ntdll.dll export that detaches the debugger from a process.
+- DbgUiWaitStateChange (×1): **to the Inbox** as DbgUiWaitStateChange (heisenbug): Exported by ntdll.dll as a native debugging-support function.
+- DbgUserBreakPoint (×1): **to the Inbox** as DbgUserBreakPoint (heisenbug): Exported by ntdll.dll as a native function that raises a user-mode breakpoint.
+- DebugBreakProcess (×1): **to the Inbox** as DebugBreakProcess (leak): Documented Win32 kernel32 function that breaks into a process's debugger.
+- DebugSetProcessKillOnExit (×1): **to the Inbox** as DebugSetProcessKillOnExit (race): Documented Win32 kernel32 function controlling whether debuggees are killed when the debugger exits.
+- DeleteAtom (×1): **to the Inbox** as DeleteAtom (leak): Documented Win32 kernel32 function that decrements an atom's reference count.
+- DisposeLZ32Handle (×1): **to the Inbox** as DisposeLZ32Handle (heisenbug): Exported by the system LZ32.dll for releasing LZ file handles.
+- DosFileHandleToWin32Handle (×1): not an answer: Not a function I can confirm exists in the Windows API or its system DLLs.
+- EtwControlTraceA (×1): not an answer: The real ANSI variant is ControlTraceA in advapi32; the Etw-prefixed name is not a known export.
+- EtwControlTraceW (×1): not an answer: The real wide variant is ControlTraceW in advapi32; the Etw-prefixed name is not a known export.
+- EtwCreateTraceInstanceId (×1): **to the Inbox** as EtwCreateTraceInstanceId (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwDeliverDataBlock (×1): **to the Inbox** as EtwDeliverDataBlock (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEnableTrace (×1): **to the Inbox** as EtwEnableTrace (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEnumerateProcessRegGuids (×1): **to the Inbox** as EtwEnumerateProcessRegGuids (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEnumerateTraceGuids (×1): **to the Inbox** as EtwEnumerateTraceGuids (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventActivityIdControl (×1): **to the Inbox** as EtwEventActivityIdControl (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventEnabled (×1): **to the Inbox** as EtwEventEnabled (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventProviderEnabled (×1): **to the Inbox** as EtwEventProviderEnabled (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventRegister (×1): **to the Inbox** as EtwEventRegister (heisenbug): Exported by ntdll.dll as a native ETW provider-registration function.
+- EtwEventSetInformation (×1): **to the Inbox** as EtwEventSetInformation (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventUnregister (×1): **to the Inbox** as EtwEventUnregister (heisenbug): Exported by ntdll.dll as a native ETW provider-unregistration function.
+- EtwEventWrite (×1): **to the Inbox** as EtwEventWrite (race): Exported by ntdll.dll; the native counterpart of the documented EventWrite API.
+- EtwEventWriteEndScenario (×1): **to the Inbox** as EtwEventWriteEndScenario (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventWriteEx (×1): **to the Inbox** as EtwEventWriteEx (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventWriteFull (×1): **to the Inbox** as EtwEventWriteFull (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventWriteNoRegistration (×1): **to the Inbox** as EtwEventWriteNoRegistration (heisenbug): Exported by ntdll.dll as a native ETW function.
+- EtwEventWriteStartScenario (×1): **to the Inbox** as EtwEventWriteStartScenario (race): Native ETW export in ntdll.dll for starting a scenario-tracing event.
+- EtwEventWriteString (×1): **to the Inbox** as EtwEventWriteString (race): Native ETW export in ntdll.dll for writing a string event.
+- EtwEventWriteTransfer (×1): **to the Inbox** as EtwEventWriteTransfer (leak): Native ETW export in ntdll.dll, the backend of the documented EventWriteTransfer.
+- EtwFlushTraceA (×1): not an answer: Not confidently confirmed as an exported Windows function; the documented name is FlushTraceA.
+- EtwFlushTraceW (×1): not an answer: Not confidently confirmed as an exported Windows function; the documented name is FlushTraceW.
+- EtwGetTraceEnableFlags (×1): **to the Inbox** as EtwGetTraceEnableFlags (heisenbug): Exported ETW helper in the system DLLs for reading provider enable flags.
+- EtwGetTraceEnableLevel (×1): **to the Inbox** as EtwGetTraceEnableLevel (heisenbug): Exported ETW helper in the system DLLs for reading provider enable level.
+- EtwGetTraceLoggerHandle (×1): **to the Inbox** as EtwGetTraceLoggerHandle (heisenbug): Exported ETW helper in the system DLLs for retrieving a logger handle.
+- EtwLogTraceEvent (×1): **to the Inbox** as EtwLogTraceEvent (race): Exported ETW function in the system DLLs for logging a trace event.
+- EtwNotificationRegister (×1): **to the Inbox** as EtwNotificationRegister (heisenbug): Exported ETW notification function in the system DLLs.
+- EtwNotificationRegistrationA (×1): **to the Inbox** as EtwNotificationRegistrationA (heisenbug): Exported ETW notification registration function in the system DLLs.
+- EtwNotificationRegistrationW (×1): **to the Inbox** as EtwNotificationRegistrationW (heisenbug): Exported ETW notification registration function in the system DLLs.
+- EtwNotificationUnregister (×1): **to the Inbox** as EtwNotificationUnregister (heisenbug): Exported ETW notification function in the system DLLs for unregistering.
+- EtwProcessPrivateLoggerRequest (×1): **to the Inbox** as EtwProcessPrivateLoggerRequest (heisenbug): Exported ETW function in ntdll.dll for private logger requests.
+- EtwQueryAllTracesA (×1): not an answer: Not confidently confirmed as an exported Windows function; the documented name is QueryAllTracesA.
+- EtwQueryAllTracesW (×1): not an answer: Not confidently confirmed as an exported Windows function; the documented name is QueryAllTracesW.
+- EtwQueryTraceA (×1): not an answer: Not confidently confirmed as an exported Windows function; the documented name is QueryTraceA.
+- EtwQueryTraceW (×1): not an answer: Not confidently confirmed as an exported Windows function; the documented name is QueryTraceW.
+- EtwReceiveNotificationsA (×1): **to the Inbox** as EtwReceiveNotificationsA (heisenbug): Exported ETW notification receive function in the system DLLs.
+- EtwReceiveNotificationsW (×1): **to the Inbox** as EtwReceiveNotificationsW (heisenbug): Exported ETW notification receive function in the system DLLs.
+- EtwRegisterSecurityProvider (×1): **to the Inbox** as EtwRegisterSecurityProvider (heisenbug): Exported ETW function in the system DLLs for registering a security provider.
+- EtwRegisterTraceGuidsA (×1): **to the Inbox** as EtwRegisterTraceGuidsA (heisenbug): Exported ETW function in the system DLLs for registering trace GUIDs.
+- EtwRegisterTraceGuidsW (×1): **to the Inbox** as EtwRegisterTraceGuidsW (heisenbug): Exported ETW function in the system DLLs for registering trace GUIDs.
+- EtwReplyNotification (×1): **to the Inbox** as EtwReplyNotification (heisenbug): Exported ETW notification function in the system DLLs for replying to notifications.
+- EtwSendNotification (×1): **to the Inbox** as EtwSendNotification (heisenbug): Exported ETW notification function in the system DLLs for sending notifications.
+- EtwSetMark (×1): **to the Inbox** as EtwSetMark (heisenbug): Undocumented ETW export in ntdll.dll used for trace markers.
+- EtwStartTraceA (×1): not an answer: The documented export is StartTraceA; I can't confirm an Etw-prefixed export.
+- EtwStartTraceW (×1): not an answer: The documented export is StartTraceW; I can't confirm an Etw-prefixed export.
+- EtwStopTraceA (×1): not an answer: The documented export is StopTraceA; I can't confirm an Etw-prefixed export.
+- EtwStopTraceW (×1): not an answer: The documented export is StopTraceW; I can't confirm an Etw-prefixed export.
+- EtwTraceEvent (×1): not an answer: I can't confirm this is an exported function.
+- EtwTraceEventInstance (×1): not an answer: I can't confirm this is an exported function.
+- EtwTraceMessage (×1): not an answer: I can't confirm this is an exported function.
+- EtwTraceMessageVa (×1): not an answer: I can't confirm this is an exported function.
+- EtwUnregisterTraceGuids (×1): not an answer: The documented name is UnregisterTraceGuids; I can't confirm an Etw-prefixed export.
+- EtwUpdateTraceA (×1): not an answer: The documented export is UpdateTraceA; I can't confirm an Etw-prefixed export.
+- EtwUpdateTraceW (×1): not an answer: The documented export is UpdateTraceW; I can't confirm an Etw-prefixed export.
+- EtwWriteUMSecurityEvent (×1): **to the Inbox** as EtwWriteUMSecurityEvent (heisenbug): Undocumented ntdll.dll export for writing user-mode security ETW events.
+- EtwpCreateEtwThread (×1): not an answer: Internal ntdll routine, not an exported API.
+- EtwpGetCpuSpeed (×1): not an answer: Internal ETW routine, not an exported API.
+- EtwpGetTraceBuffer (×1): not an answer: Internal ETW routine, not an exported API.
+- EtwpNotificationThread (×1): not an answer: Internal ETW routine, not an exported API.
+- EtwpSetHWConfigFunction (×1): not an answer: Internal ETW routine, not an exported API.
+- EvtIntReportAuthzEventAndSourceAsync (×1): **to the Inbox** as EvtIntReportAuthzEventAndSourceAsync (heisenbug): Undocumented internal event-reporting export in ntdll.dll.
+- EvtIntReportEventAndSourceAsync (×1): **to the Inbox** as EvtIntReportEventAndSourceAsync (heisenbug): Undocumented internal event-reporting export in ntdll.dll.
+- ExitProcess (×1): **to the Inbox** as ExitProcess (off-by-one): Documented Win32 function in kernel32.dll that terminates the calling process.
+- ExpInterlockedPopEntrySListEnd (×1): not an answer: An internal ntoskrnl label, not an exported function.
+- ExpInterlockedPopEntrySListEnd16 (×1): not an answer: An internal ntoskrnl label, not an exported function.
+- ExpInterlockedPopEntrySListEnd8 (×1): not an answer: An internal ntoskrnl label, not an exported function.
+- ExpInterlockedPopEntrySListFault (×1): not an answer: An internal ntoskrnl fault-handling label, not an exported function.
+- ExpInterlockedPopEntrySListFault16 (×1): not an answer: Internal fault-handling label, not a documented or confirmed exported Windows API function.
+- ExpInterlockedPopEntrySListFault8 (×1): not an answer: Internal fault-handling label, not a documented or confirmed exported Windows API function.
+- ExpInterlockedPopEntrySListResume (×1): not an answer: Internal resume label in the SLIST implementation, not a documented or confirmed exported API function.
+- ExpInterlockedPopEntrySListResume16 (×1): not an answer: Internal resume label variant, not a documented or confirmed exported API function.
+- ExpInterlockedPopEntrySListResume8 (×1): not an answer: Internal resume label variant, not a documented or confirmed exported API function.
+- FT_Exit0 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit12 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit16 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit20 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit24 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit28 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit32 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit36 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit4 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit40 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit44 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit48 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit52 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit56 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Exit8 (×1): not an answer: Internal thunk/exit label from Windows internals, not a documented or confirmed exported API function.
+- FT_Prolog (×1): not an answer: Internal thunk prolog label, not a documented or confirmed exported API function.
+- FT_PrologPrime (×1): not an answer: Internal thunk prolog label, not a documented or confirmed exported API function.
+- FT_Thunk (×1): not an answer: Internal thunk label, not a documented or confirmed exported API function.
+- Feedback (×1): not an answer: Not a Windows API function; a generic word.
+- FindAtomA (×1): **to the Inbox** as FindAtomA (race): ANSI variant of the Win32 FindAtom function, exported by kernel32.dll and documented by Microsoft.
+- FindAtomW (×1): **to the Inbox** as FindAtomW (leak): Exported by kernel32 as the wide-character variant of FindAtom, documented by Microsoft.
+- FoldStringA (×1): **to the Inbox** as FoldStringA (race): Exported by kernel32 as the ANSI variant of the documented FoldString function.
+- FreeLibrary16 (×1): **to the Inbox** as FreeLibrary16 (heisenbug): Undocumented 16-bit thunk export of kernel32 that mirrors FreeLibrary for Win16 code.
+- FreeMappedBuffer (×1): not an answer: I cannot confirm this as an exported Windows API function, so I am unsure.
+- FreeSLCallback (×1): not an answer: I cannot confirm this as an exported Windows API function, so I am unsure.
+- Function (×1): not an answer: This is a generic word, not the name of any Windows API function.
+- Get16DLLAddress (×1): **to the Inbox** as Get16DLLAddress (heisenbug): Undocumented kernel32 export used by the 16-bit subsystem to resolve DLL addresses.
+- GetAtomNameA (×1): **to the Inbox** as GetAtomNameA (leak): Documented Win32 function in kernel32, the ANSI variant of GetAtomName.
+- GetAtomNameW (×1): **to the Inbox** as GetAtomNameW (leak): Documented Win32 function in kernel32, the wide-character variant of GetAtomName.
+- GetBinaryTypeA (×1): **to the Inbox** as GetBinaryTypeA (race): Documented Win32 function in kernel32 that reports an executable's binary type, ANSI variant.
+- GetBinaryTypeW (×1): **to the Inbox** as GetBinaryTypeW (race): Documented Win32 function in kernel32 that reports an executable's binary type, wide variant.
+- GetCPInfoExA (×1): **to the Inbox** as GetCPInfoExA (race): Documented Win32 function in kernel32 returning extended code page information, ANSI variant.
+- GetCurrentApplicationUserModelId (×1): **to the Inbox** as GetCurrentApplicationUserModelId (leak): Documented Windows API function in kernel32 for the calling app's AppUserModelID.
+- GetCurrentPackageFamilyName (×1): **to the Inbox** as GetCurrentPackageFamilyName (leak): Documented Windows API function in kernel32 for the calling process's package family name.
+- GetCurrentPackageFullName (×1): **to the Inbox** as GetCurrentPackageFullName (leak): Documented Windows API function in kernel32 for the calling process's package full name.
+- GetCurrentPackageId (×1): **to the Inbox** as GetCurrentPackageId (leak): Documented Windows API function in kernel32 that returns the calling process's package identity.
+- GetCurrentPackageInfo (×1): **to the Inbox** as GetCurrentPackageInfo (leak): Documented Windows API function in kernel32 that returns the calling process's package information.
+- GetCurrentPackagePath (×1): **to the Inbox** as GetCurrentPackagePath (leak): Documented Windows API function in kernel32 that returns the calling process's package path.
+- GetDefaultCommConfigA (×1): **to the Inbox** as GetDefaultCommConfigA (race): Documented Win32 serial communications function in kernel32, ANSI variant.
+- GetDefaultCommConfigW (×1): **to the Inbox** as GetDefaultCommConfigW (race): Documented Win32 serial communications function in kernel32, wide variant.
+- GetExitCodeProcess (×1): **to the Inbox** as GetExitCodeProcess (off-by-one): Well-known documented Win32 function in kernel32 that retrieves a process's exit code.
+- GetMailslotInfo (×1): **to the Inbox** as GetMailslotInfo (leak): Documented Win32 function in kernel32 that retrieves mailslot information.
+- GetPK16SysVar (×1): **to the Inbox** as GetPK16SysVar (heisenbug): Undocumented kernel32 export used by the 16-bit subsystem to retrieve system variables.
+- GetPackageFamilyName (×1): **to the Inbox** as GetPackageFamilyName (leak): Documented Windows API function in kernel32 that returns the family name for a given process package.
+- GetPackageFullName (×1): **to the Inbox** as GetPackageFullName (leak): Documented Windows API function in kernel32 that returns the full name for a given process package.
+- GetPackagePathByFullName (×1): **to the Inbox** as GetPackagePathByFullName (race): Documented Win32 appmodel function that returns a package's install path from its full name.
+- GetPackagesByPackageFamily (×1): **to the Inbox** as GetPackagesByPackageFamily (heisenbug): Documented Win32 appmodel function that lists packages in a package family.
+- GetProcAddress16 (×1): not an answer: No such export; the Win32 API has only GetProcAddress.
+- GetProcessDword (×1): not an answer: Not a documented or confidently known system DLL export, so unsure.
+- GetThunkBuff (×1): **to the Inbox** as GetThunkBuff (heisenbug): Undocumented KERNEL32 export on Windows 9x used by the Win16 thunk layer.
+- GetThunkStuff (×1): **to the Inbox** as GetThunkStuff (heisenbug): Undocumented KERNEL32 export on Windows 9x used by the Win16 thunk layer.
+- GetWin16DOSEnv (×1): **to the Inbox** as GetWin16DOSEnv (heisenbug): Undocumented KERNEL32 export on Windows 9x for the Win16 DOS environment.
+- GetpWin16Lock (×1): **to the Inbox** as GetpWin16Lock (heisenbug): Undocumented KERNEL32 export on Windows 9x for the Win16 global lock.
+- GlobalAddAtomA (×1): **to the Inbox** as GlobalAddAtomA (race): Documented ANSI variant of the Win32 atom-table function GlobalAddAtom.
+- GlobalAddAtomW (×1): **to the Inbox** as GlobalAddAtomW (race): Documented wide-character variant of the Win32 atom-table function GlobalAddAtom.
+- GlobalAlloc16 (×1): **to the Inbox** as GlobalAlloc16 (heisenbug): Undocumented KERNEL32 export on Windows 9x for 16-bit global memory allocation.
+- GlobalDeleteAtom (×1): **to the Inbox** as GlobalDeleteAtom (leak): Documented Win32 function that removes an atom from the global atom table.
+- GlobalFindAtomA (×1): **to the Inbox** as GlobalFindAtomA (race): Documented ANSI variant of the Win32 function that finds a global atom.
+- GlobalFindAtomW (×1): **to the Inbox** as GlobalFindAtomW (race): Documented wide-character variant of the Win32 function that finds a global atom.
+- GlobalFix16 (×1): **to the Inbox** as GlobalFix16 (heisenbug): Undocumented KERNEL32 export on Windows 9x for fixing 16-bit global memory.
+- GlobalFlags (×1): **to the Inbox** as GlobalFlags (race): Documented Win32 function that returns allocation flags for a global memory handle.
+- GlobalFree16 (×1): **to the Inbox** as GlobalFree16 (heisenbug): Undocumented KERNEL32 export on Windows 9x for freeing 16-bit global memory.
+- GlobalGetAtomNameA (×1): **to the Inbox** as GlobalGetAtomNameA (race): Documented ANSI variant of the Win32 function that retrieves a global atom's name.
+- GlobalGetAtomNameW (×1): **to the Inbox** as GlobalGetAtomNameW (race): Documented wide-character variant of the Win32 function that retrieves a global atom's name.
+- GlobalLock16 (×1): **to the Inbox** as GlobalLock16 (heisenbug): Undocumented KERNEL32 export on Windows 9x for locking 16-bit global memory.
+- GlobalMemoryStatus (×1): **to the Inbox** as GlobalMemoryStatus (leak): Documented Win32 function that reports system memory usage (superseded by GlobalMemoryStatusEx).
+- GlobalReAlloc (×1): **to the Inbox** as GlobalReAlloc (leak): Documented Win32 function that resizes or moves a global memory block.
+- GlobalSize16 (×1): **to the Inbox** as GlobalSize16 (heisenbug): Undocumented KERNEL32 export on Windows 9x for querying 16-bit global memory size.
+- GlobalUnWire16 (×1): **to the Inbox** as GlobalUnWire16 (heisenbug): Undocumented KERNEL32 export on Windows 9x for unwiring 16-bit global memory.
+- GlobalUnfix16 (×1): **to the Inbox** as GlobalUnfix16 (heisenbug): Undocumented KERNEL32 export on Windows 9x for unfixing 16-bit global memory.
+- GlobalUnlock (×1): **to the Inbox** as GlobalUnlock (npe): Documented Win32 memory function that unlocks a global memory handle, paired with GlobalLock.
+- GlobalUnlock16 (×1): **to the Inbox** as GlobalUnlock16 (heisenbug): Undocumented Win16 thunk export from the 32-bit kernel32.dll for 16-bit memory handles.
+- GlobalWire16 (×1): **to the Inbox** as GlobalWire16 (heisenbug): Undocumented Win16 thunk export from the 32-bit kernel32.dll for wiring 16-bit global memory.
+- Home (×1): not an answer: Home is a keyboard key, not a Windows API function.
+- HouseCleanLogicallyDeadHandles (×1): not an answer: Unable to confirm it is an exported Windows system DLL function, so judged unsure.
+- InitAtomTable (×1): **to the Inbox** as InitAtomTable (heisenbug): Undocumented exported function that initializes the global atom table.
+- InitOnceBeginInitialize (×1): **to the Inbox** as InitOnceBeginInitialize (race): Documented Win32 function (Vista+) that begins one-time initialization.
+- InitOnceComplete (×1): **to the Inbox** as InitOnceComplete (race): Documented Win32 function (Vista+) that completes one-time initialization.
+- InitOnceExecuteOnce (×1): **to the Inbox** as InitOnceExecuteOnce (race): Documented Win32 function (Vista+) that runs a callback exactly once.
+- InvalidateNLSCache (×1): **to the Inbox** as InvalidateNLSCache (heisenbug): Undocumented exported NLS function in the Windows system DLLs.
+- IsBadCodePtr (×1): **to the Inbox** as IsBadCodePtr (leak): Documented (deprecated) Win32 function that checks whether a code pointer is readable.
+- IsBadHugeReadPtr (×1): **to the Inbox** as IsBadHugeReadPtr (race): Documented (deprecated) Win32 function that checks a large memory block for read access.
+- IsBadHugeWritePtr (×1): **to the Inbox** as IsBadHugeWritePtr (race): Documented (deprecated) Win32 function that checks a large memory block for write access.
+- IsBadReadPtr (×1): **to the Inbox** as IsBadReadPtr (leak): Documented (deprecated) Win32 function that checks whether memory is readable.
+- IsBadStringPtrA (×1): **to the Inbox** as IsBadStringPtrA (race): Documented (deprecated) ANSI Win32 function that checks a string pointer's readability.
+- IsBadStringPtrW (×1): **to the Inbox** as IsBadStringPtrW (race): Documented (deprecated) wide-character Win32 function that checks a string pointer's readability.
+- IsBadWritePtr (×1): **to the Inbox** as IsBadWritePtr (leak): Documented (deprecated) Win32 function that checks whether memory is writable.
+- K32Thk1632Epilog (×1): **to the Inbox** as K32Thk1632Epilog (heisenbug): Undocumented thunk export in the Windows kernel32.dll for 16/32-bit transitions.
+- K32Thk1632Prolog (×1): **to the Inbox** as K32Thk1632Prolog (heisenbug): Undocumented thunk export in the Windows kernel32.dll for 16/32-bit transitions.
+- K32WOWCallback16 (×1): **to the Inbox** as K32WOWCallback16 (heisenbug): Undocumented WOW thunk export in the Windows kernel32.dll for calling 16-bit code.
+- K32WOWCallback16Ex (×1): **to the Inbox** as K32WOWCallback16Ex (heisenbug): Undocumented WOW thunk export in the Windows kernel32.dll for extended 16-bit callbacks.
+- K32WOWDirectedYield16 (×1): **to the Inbox** as K32WOWDirectedYield16 (heisenbug): Undocumented WOW thunk export in the Windows kernel32.dll for yielding to 16-bit tasks.
+- K32WOWGetDescriptor (×1): **to the Inbox** as K32WOWGetDescriptor (heisenbug): Undocumented WOW thunk export in the Windows kernel32.dll for retrieving segment descriptors.
+- K32WOWGetVDMPointer (×1): **to the Inbox** as K32WOWGetVDMPointer (heisenbug): Undocumented WOW thunk export in the Windows kernel32.dll for resolving VDM pointers.
+- K32WOWGetVDMPointerFix (×1): **to the Inbox** as K32WOWGetVDMPointerFix (heisenbug): Undocumented WOW thunk export in the Windows kernel32.dll for resolving VDM pointers with fixup.
+- K32WOWGetVDMPointerUnfix (×1): **to the Inbox** as K32WOWGetVDMPointerUnfix (heisenbug): Undocumented WOW16 thunk export of kernel32.dll on 32-bit Windows, part of the K32WOW family.
+- K32WOWGlobalAlloc16 (×1): **to the Inbox** as K32WOWGlobalAlloc16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit GlobalAlloc.
+- K32WOWGlobalAllocLock16 (×1): **to the Inbox** as K32WOWGlobalAllocLock16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit GlobalAllocLock.
+- K32WOWGlobalFree16 (×1): **to the Inbox** as K32WOWGlobalFree16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit GlobalFree.
+- K32WOWGlobalLock16 (×1): **to the Inbox** as K32WOWGlobalLock16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit GlobalLock.
+- K32WOWGlobalLockSize16 (×1): **to the Inbox** as K32WOWGlobalLockSize16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit GlobalLockSize.
+- K32WOWGlobalUnlock16 (×1): **to the Inbox** as K32WOWGlobalUnlock16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit GlobalUnlock.
+- K32WOWGlobalUnlockFree16 (×1): **to the Inbox** as K32WOWGlobalUnlockFree16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit GlobalUnlockFree.
+- K32WOWHandle16 (×1): **to the Inbox** as K32WOWHandle16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for handle conversion.
+- K32WOWHandle32 (×1): **to the Inbox** as K32WOWHandle32 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for handle conversion.
+- K32WOWYield16 (×1): **to the Inbox** as K32WOWYield16 (heisenbug): Undocumented WOW16 thunk export of kernel32.dll for 16-bit Yield.
+- KERNEL32_GetCurrentProcess (×1): not an answer: Not an export name; it is a DLL-prefixed label for the real export GetCurrentProcess.
+- KERNEL32_GetCurrentProcessId (×1): not an answer: Not an export name; it is a DLL-prefixed label for the real export GetCurrentProcessId.
+- KERNEL32_GetCurrentThread (×1): not an answer: Not an export name; it is a DLL-prefixed label for the real export GetCurrentThread.
+- KERNEL32_GetCurrentThreadId (×1): not an answer: Not an export name; it is a DLL-prefixed label for the real export GetCurrentThreadId.
+- KiFastSystemCall (×1): not an answer: Real internal ntdll routine, but not an exported function.
+- KiFastSystemCallRet (×1): not an answer: Real internal ntdll routine, but not an exported function.
+- KiIntSystemCall (×1): not an answer: Real internal ntdll routine, but not an exported function.
+- KiRaiseUserExceptionDispatcher (×1): not an answer: Real internal ntdll routine, but not an exported function.
+- KiUserApcDispatcher (×1): not an answer: Real internal ntdll routine, but not an exported function.
+- KiUserCallbackDispatcher (×1): not an answer: Real internal ntdll routine, but not an exported function.
+- KiUserExceptionDispatcher (×1): not an answer: Real internal ntdll routine, but not an exported function.
+- KiUserInvertedFunctionTable (×1): not an answer: Real internal ntdll data symbol, not a function, and not exported.
+- LdrAccessOutOfProcessResource (×1): not an answer: Unsure whether this name is an actual ntdll export.
+- LdrAccessResource (×1): **to the Inbox** as LdrAccessResource (race): Exported by ntdll.dll; the low-level resource lookup behind FindResource.
+- LdrAddDllDirectory (×1): not an answer: Not a confirmed ntdll export; the documented directory API is kernel32's AddDllDirectory.
+- LdrAddLoadAsDataTable (×1): **to the Inbox** as LdrAddLoadAsDataTable (heisenbug): Exported by ntdll for the LOAD_LIBRARY_AS_DATAFILE loader path, listed in the phnt native API headers.
+- LdrAddRefDll (×1): **to the Inbox** as LdrAddRefDll (heisenbug): Exported ntdll loader function that increments a loaded DLL's reference count, documented in phnt and ReactOS.
+- LdrAlternateResourcesEnabled (×1): **to the Inbox** as LdrAlternateResourcesEnabled (heisenbug): Exported ntdll function that reports whether alternate resource modules are enabled, used by the MUI and resource loading code.
+- LdrAppxHandleIntegrityFailure (×1): **to the Inbox** as LdrAppxHandleIntegrityFailure (heisenbug): Exported ntdll loader function that handles Appx package code-integrity failures, present since Windows 8.1.
+- LdrCreateOutOfProcessImage (×1): **to the Inbox** as LdrCreateOutOfProcessImage (heisenbug): Exported ntdll function that creates a loader image for out-of-process inspection, paired with LdrDestroyOutOfProcessImage.
+- LdrDestroyOutOfProcessImage (×1): **to the Inbox** as LdrDestroyOutOfProcessImage (heisenbug): Exported ntdll function that frees the image created by LdrCreateOutOfProcessImage.
+- LdrDisableThreadCalloutsForDll (×1): **to the Inbox** as LdrDisableThreadCalloutsForDll (heisenbug): Exported ntdll function that suppresses DLL_THREAD_ATTACH and DLL_THREAD_DETACH notifications, the native counterpart of DisableThreadLibraryCalls.
+- LdrEnumResources (×1): **to the Inbox** as LdrEnumResources (heisenbug): Exported ntdll function that enumerates resources in a module, documented in the phnt native API headers.
+- LdrEnumerateLoadedModules (×1): **to the Inbox** as LdrEnumerateLoadedModules (race): Exported ntdll function that walks the loaded module list and is documented in phnt and Microsoft symbol references.
+- LdrFastFailInLoaderCallout (×1): **to the Inbox** as LdrFastFailInLoaderCallout (heisenbug): Exported ntdll function that triggers a fast-fail termination from within a loader callout.
+- LdrFindCreateProcessManifest (×1): **to the Inbox** as LdrFindCreateProcessManifest (heisenbug): Exported ntdll function that locates the process manifest used during process creation.
+- LdrFindEntryForAddress (×1): **to the Inbox** as LdrFindEntryForAddress (heisenbug): Exported ntdll function that maps an address to its loader data table entry, documented in phnt.
+- LdrFindResourceDirectory_U (×1): **to the Inbox** as LdrFindResourceDirectory_U (heisenbug): Exported ntdll resource-lookup function, the native backend of FindResource, documented in phnt.
+- LdrFindResourceEx_U (×1): **to the Inbox** as LdrFindResourceEx_U (heisenbug): Exported ntdll resource-lookup function, the native counterpart of FindResourceEx, documented in phnt.
+- LdrFindResource_U (×1): **to the Inbox** as LdrFindResource_U (heisenbug): Exported ntdll resource-lookup function, the native counterpart of FindResource, documented in phnt.
+- LdrFlushAlternateResourceModules (×1): **to the Inbox** as LdrFlushAlternateResourceModules (heisenbug): Exported ntdll function that unloads cached alternate resource modules.
+- LdrGetDllDirectory (×1): **to the Inbox** as LdrGetDllDirectory (heisenbug): Exported ntdll function that returns the current DLL directory, the native side of GetDllDirectory.
+- LdrGetDllFullName (×1): **to the Inbox** as LdrGetDllFullName (race): Exported ntdll function that returns the full path of a loaded module, documented in phnt.
+- LdrGetDllHandle (×1): **to the Inbox** as LdrGetDllHandle (race): Exported ntdll function that retrieves a loaded module's handle, documented in phnt and used by GetModuleHandle.
+- LdrGetDllHandleByMapping (×1): **to the Inbox** as LdrGetDllHandleByMapping (heisenbug): Exported ntdll function that finds a loaded DLL by its section mapping address.
+- LdrGetDllHandleByName (×1): **to the Inbox** as LdrGetDllHandleByName (heisenbug): Exported ntdll function that finds a loaded DLL by base or full name, documented in phnt.
+- LdrGetDllHandleEx (×1): **to the Inbox** as LdrGetDllHandleEx (heisenbug): Exported ntdll function, the extended form of LdrGetDllHandle, documented in phnt.
+- LdrGetDllPath (×1): **to the Inbox** as LdrGetDllPath (heisenbug): Exported ntdll function that resolves the search path used to load a DLL.
+- LdrGetFailureData (×1): **to the Inbox** as LdrGetFailureData (heisenbug): Exported ntdll function that retrieves stored loader failure data, present since Windows 8.
+- LdrGetFileNameFromLoadAsDataTable (×1): **to the Inbox** as LdrGetFileNameFromLoadAsDataTable (heisenbug): Undocumented ntdll export that returns the file name associated with a load-as-data table entry.
+- LdrGetKnownDllSectionHandle (×1): **to the Inbox** as LdrGetKnownDllSectionHandle (race): Undocumented ntdll export that returns the section handle for a KnownDLLs entry.
+- LdrGetProcedureAddress (×1): **to the Inbox** as LdrGetProcedureAddress (leak): Undocumented ntdll export that resolves an exported procedure address by ordinal or name, used internally by GetProcAddress.
+- LdrGetProcedureAddressEx (×1): **to the Inbox** as LdrGetProcedureAddressEx (heisenbug): Undocumented ntdll export, an extended variant of LdrGetProcedureAddress for procedure lookup.
+- LdrGetProcedureAddressForCaller (×1): **to the Inbox** as LdrGetProcedureAddressForCaller (heisenbug): Undocumented ntdll export that resolves a procedure address on behalf of a specified caller.
+- LdrHotPatchRoutine (×1): **to the Inbox** as LdrHotPatchRoutine (heisenbug): Undocumented ntdll export that applies hot patches to loaded modules.
+- LdrInitShimEngineDynamic (×1): **to the Inbox** as LdrInitShimEngineDynamic (heisenbug): Undocumented ntdll export that initializes the application compatibility shim engine at runtime.
+- LdrInitializeThunk (×1): **to the Inbox** as LdrInitializeThunk (race): Undocumented ntdll export that serves as the user-mode initial thread entry point, calling into process and thread startup.
+- LdrLoadAlternateResourceModule (×1): **to the Inbox** as LdrLoadAlternateResourceModule (heisenbug): Undocumented ntdll export that loads an alternate resource module for MUI resource lookup.
+- LdrLoadAlternateResourceModuleEx (×1): **to the Inbox** as LdrLoadAlternateResourceModuleEx (heisenbug): Undocumented ntdll export, the extended form of LdrLoadAlternateResourceModule.
+- LdrLoadDll (×1): **to the Inbox** as LdrLoadDll (leak): Undocumented ntdll export that performs the core DLL loading work beneath LoadLibrary.
+- LdrLockLoaderLock (×1): **to the Inbox** as LdrLockLoaderLock (heisenbug): Undocumented ntdll export that acquires the process loader lock.
+- LdrOpenImageFileOptionsKey (×1): **to the Inbox** as LdrOpenImageFileOptionsKey (heisenbug): Undocumented ntdll export that opens the Image File Execution Options registry key for an image.
+- LdrProcessInitializationComplete (×1): **to the Inbox** as LdrProcessInitializationComplete (heisenbug): Undocumented ntdll export called to signal that process loader initialization has finished.
+- LdrProcessRelocationBlock (×1): **to the Inbox** as LdrProcessRelocationBlock (heisenbug): Undocumented ntdll export that applies base relocations within a single relocation block.
+- LdrProcessRelocationBlockEx (×1): **to the Inbox** as LdrProcessRelocationBlockEx (heisenbug): Undocumented ntdll export, the extended form of LdrProcessRelocationBlock.
+- LdrQueryImageFileExecutionOptions (×1): **to the Inbox** as LdrQueryImageFileExecutionOptions (heisenbug): Undocumented ntdll export that reads Image File Execution Options values for an image.
+- LdrQueryImageFileExecutionOptionsEx (×1): **to the Inbox** as LdrQueryImageFileExecutionOptionsEx (heisenbug): Undocumented ntdll export, the extended form of LdrQueryImageFileExecutionOptions.
+- LdrQueryImageFileKeyOption (×1): **to the Inbox** as LdrQueryImageFileKeyOption (heisenbug): Undocumented ntdll export that queries a single option value under an image's execution options key.
+- LdrQueryModuleServiceTags (×1): **to the Inbox** as LdrQueryModuleServiceTags (heisenbug): Undocumented ntdll export that retrieves service tags associated with a loaded module.
+- LdrQueryOptionalDelayLoadedAPI (×1): **to the Inbox** as LdrQueryOptionalDelayLoadedAPI (heisenbug): Undocumented ntdll export that checks whether a delay-loaded API is optional.
+- LdrQueryProcessModuleInformation (×1): **to the Inbox** as LdrQueryProcessModuleInformation (heisenbug): Undocumented ntdll export that returns module information for the current process.
+- LdrRegisterDllNotification (×1): **to the Inbox** as LdrRegisterDllNotification (race): Undocumented ntdll export that registers callbacks for DLL load and unload notifications.
+- LdrRemoveDllDirectory (×1): not an answer: Unsure whether ntdll exports this name; the documented equivalent is kernel32's RemoveDllDirectory.
+- LdrRemoveLoadAsDataTable (×1): **to the Inbox** as LdrRemoveLoadAsDataTable (heisenbug): Undocumented ntdll export that removes an entry from the load-as-data table.
+- LdrResFindResource (×1): **to the Inbox** as LdrResFindResource (heisenbug): Exported by ntdll.dll as a native resource-lookup function used by the loader.
+- LdrResFindResourceDirectory (×1): **to the Inbox** as LdrResFindResourceDirectory (heisenbug): Exported by ntdll.dll as a native function for walking resource directories.
+- LdrResGetRCConfig (×1): **to the Inbox** as LdrResGetRCConfig (heisenbug): Exported by ntdll.dll as a native resource-configuration function used by MUI loading.
+- LdrResRelease (×1): **to the Inbox** as LdrResRelease (heisenbug): Exported by ntdll.dll as a native function that releases resource handles.
+- LdrResSearchResource (×1): **to the Inbox** as LdrResSearchResource (heisenbug): Exported by ntdll.dll as a native resource-search function.
+- LdrResolveDelayLoadedAPI (×1): **to the Inbox** as LdrResolveDelayLoadedAPI (race): Exported by ntdll.dll as the native helper that resolves delay-loaded imports.
+- LdrResolveDelayLoadsFromDll (×1): **to the Inbox** as LdrResolveDelayLoadsFromDll (heisenbug): Exported by ntdll.dll as a native function resolving delay-loaded imports from a DLL.
+- LdrRscIsTypeExist (×1): **to the Inbox** as LdrRscIsTypeExist (heisenbug): Exported by ntdll.dll as a native function checking whether a resource type exists.
+- LdrSetAppCompatDllRedirectionCallback (×1): **to the Inbox** as LdrSetAppCompatDllRedirectionCallback (heisenbug): Exported by ntdll.dll as a native function registering an application-compatibility redirection callback.
+- LdrSetDefaultDllDirectories (×1): **to the Inbox** as LdrSetDefaultDllDirectories (race): Exported by ntdll.dll as the native counterpart of the documented SetDefaultDllDirectories.
+- LdrSetDllDirectory (×1): **to the Inbox** as LdrSetDllDirectory (race): Exported by ntdll.dll as the native counterpart of the documented SetDllDirectory.
+- LdrSetDllManifestProber (×1): **to the Inbox** as LdrSetDllManifestProber (heisenbug): Exported by ntdll.dll as a native function setting the DLL manifest prober callback.
+- LdrSetImplicitPathOptions (×1): **to the Inbox** as LdrSetImplicitPathOptions (heisenbug): Exported by ntdll.dll as a native function setting implicit DLL search path options.
+- LdrSetMUICacheType (×1): **to the Inbox** as LdrSetMUICacheType (heisenbug): Exported by ntdll.dll as a native function setting the MUI cache type.
+- LdrShutdownProcess (×1): **to the Inbox** as LdrShutdownProcess (heisenbug): Exported by ntdll.dll as the native loader routine run during process shutdown.
+- LdrShutdownThread (×1): **to the Inbox** as LdrShutdownThread (heisenbug): Exported by ntdll.dll as the native loader routine run during thread shutdown.
+- LdrStandardizeSystemPath (×1): **to the Inbox** as LdrStandardizeSystemPath (heisenbug): Exported by ntdll.dll as a native function normalising system paths.
+- LdrSystemDllInitBlock (×1): not an answer: Exported by ntdll.dll but it is a data block, not a function.
+- LdrUnloadAlternateResourceModule (×1): **to the Inbox** as LdrUnloadAlternateResourceModule (heisenbug): Exported by ntdll.dll as a native function unloading an alternate resource module.
+- LdrUnloadAlternateResourceModuleEx (×1): **to the Inbox** as LdrUnloadAlternateResourceModuleEx (heisenbug): Exported by ntdll.dll as the extended native alternate-resource unload function.
+- LdrUnloadDll (×1): **to the Inbox** as LdrUnloadDll (race): Exported by ntdll.dll as the native routine behind DLL unloading.
+- LdrUnlockLoaderLock (×1): **to the Inbox** as LdrUnlockLoaderLock (heisenbug): Exported by ntdll.dll as the native function releasing the loader lock.
+- LdrUnregisterDllNotification (×1): **to the Inbox** as LdrUnregisterDllNotification (heisenbug): Exported by ntdll.dll as the native function removing a DLL notification callback.
+- LdrVerifyImageMatchesChecksum (×1): **to the Inbox** as LdrVerifyImageMatchesChecksum (heisenbug): Exported by ntdll.dll as a native function checking an image's checksum.
+- LdrVerifyImageMatchesChecksumEx (×1): **to the Inbox** as LdrVerifyImageMatchesChecksumEx (heisenbug): Exported by ntdll.dll as the extended native image checksum verification function.
+- LdrWx86FormatVirtualImage (×1): not an answer: Internal ntdll routine I can't confirm as a documented or exported system DLL function.
+- LdrpResGetMappingSize (×1): not an answer: The Ldrp prefix marks an internal, non-exported ntdll routine.
+- LdrpResGetRCConfig (×1): not an answer: The Ldrp prefix marks an internal, non-exported ntdll routine.
+- LdrpResGetResourceDirectory (×1): not an answer: The Ldrp prefix marks an internal, non-exported ntdll routine.
+- LoadLibrary16 (×1): **to the Inbox** as LoadLibrary16 (race): Undocumented 16-bit thunk export of kernel32 used by the WOW layer.
+- LocalFlags (×1): not an answer: A Win16 local-heap function, not a confirmed Win32 or native export.
+- LogApiThkLSF (×1): **to the Inbox** as LogApiThkLSF (heisenbug): Undocumented WOW thunk-logging export of kernel32.
+- LogApiThkSL (×1): **to the Inbox** as LogApiThkSL (heisenbug): Undocumented WOW thunk-logging export of kernel32.
+- LogCBThkSL (×1): **to the Inbox** as LogCBThkSL (heisenbug): Undocumented WOW thunk-logging export of kernel32.
+- MD4Final (×1): not an answer: A reference-implementation MD4 name, not a Windows system DLL export.
+- MD4Init (×1): not an answer: A reference-implementation MD4 name, not a Windows system DLL export.
+- MD4Update (×1): not an answer: A reference-implementation MD4 name, not a Windows system DLL export.
+- MD5Final (×1): not an answer: A reference-implementation MD5 name, not a Windows system DLL export.
+- MD5Init (×1): not an answer: A reference-implementation MD5 name, not a Windows system DLL export.
+- MD5Update (×1): not an answer: A reference-implementation MD5 name, not a Windows system DLL export.
+- MapHInstLS (×1): **to the Inbox** as MapHInstLS (heisenbug): Undocumented WOW handle-mapping export of kernel32.
+- MapHInstLS_PN (×1): **to the Inbox** as MapHInstLS_PN (heisenbug): Undocumented WOW handle-mapping export of kernel32.
+- MapHInstSL (×1): **to the Inbox** as MapHInstSL (heisenbug): Undocumented WOW handle-mapping export of kernel32.
+- MapHInstSL_PN (×1): **to the Inbox** as MapHInstSL_PN (heisenbug): Undocumented WOW handle-mapping export of kernel32.
+- MapHModuleLS (×1): **to the Inbox** as MapHModuleLS (heisenbug): Undocumented WOW module-mapping export of kernel32.
+- MapHModuleSL (×1): **to the Inbox** as MapHModuleSL (heisenbug): Undocumented WOW module-mapping export of kernel32.
+- MapSLFix (×1): **to the Inbox** as MapSLFix (heisenbug): Undocumented WOW selector-fixup export of kernel32.
+- NlsAnsiCodePage (×1): not an answer: An exported NLS data variable, not a function.
+- NlsMbCodePageTag (×1): not an answer: An exported NLS data variable, not a function.
+- NlsMbOemCodePageTag (×1): not an answer: An exported NLS data variable, not a function.
+- NtAcceptConnectPort (×1): **to the Inbox** as NtAcceptConnectPort (race): Native ntdll export for accepting a legacy LPC port connection request.
+- NtAccessCheck (×1): **to the Inbox** as NtAccessCheck (npe): Native ntdll export that checks a security descriptor against a token for requested access.
+- NtAccessCheckAndAuditAlarm (×1): **to the Inbox** as NtAccessCheckAndAuditAlarm (heisenbug): Native ntdll export that performs an access check and generates an audit alarm.
+- NtAccessCheckByType (×1): **to the Inbox** as NtAccessCheckByType (heisenbug): Native ntdll export performing an access check against object type lists.
+- NtAccessCheckByTypeAndAuditAlarm (×1): **to the Inbox** as NtAccessCheckByTypeAndAuditAlarm (heisenbug): Native ntdll export combining a by-type access check with an audit alarm.
+- NtAccessCheckByTypeResultList (×1): **to the Inbox** as NtAccessCheckByTypeResultList (heisenbug): Native ntdll export returning per-object-type access check results.
+- NtAccessCheckByTypeResultListAndAuditAlarm (×1): **to the Inbox** as NtAccessCheckByTypeResultListAndAuditAlarm (heisenbug): Native ntdll export returning per-type results and generating an audit alarm.
+- NtAccessCheckByTypeResultListAndAuditAlarmByHandle (×1): **to the Inbox** as NtAccessCheckByTypeResultListAndAuditAlarmByHandle (heisenbug): Native ntdll export variant of the result-list audit check that takes a client handle.
+- NtAcquireCMFViewOwnership (×1): **to the Inbox** as NtAcquireCMFViewOwnership (heisenbug): Native ntdll export for acquiring ownership of a Configuration Manager file view.
+- NtAddAtom (×1): **to the Inbox** as NtAddAtom (npe): Native ntdll export for adding a string to the global atom table.
+- NtAddAtomEx (×1): **to the Inbox** as NtAddAtomEx (race): Native ntdll export, the extended atom-adding call from Windows 8.1 onward.
+- NtAddBootEntry (×1): **to the Inbox** as NtAddBootEntry (race): Native ntdll export for adding an entry to the boot configuration data.
+- NtAddDriverEntry (×1): **to the Inbox** as NtAddDriverEntry (race): Native ntdll export for registering a driver entry with the kernel-side driver configuration.
+- NtAdjustGroupsToken (×1): **to the Inbox** as NtAdjustGroupsToken (leak): Native ntdll export for enabling or disabling group SIDs in an access token.
+- NtAdjustPrivilegesToken (×1): **to the Inbox** as NtAdjustPrivilegesToken (leak): Native ntdll export behind AdjustTokenPrivileges, enabling or disabling token privileges.
+- NtAdjustTokenClaimsAndDeviceGroups (×1): **to the Inbox** as NtAdjustTokenClaimsAndDeviceGroups (heisenbug): Native ntdll export for modifying claims and device groups in an access token.
+- NtAlertResumeThread (×1): **to the Inbox** as NtAlertResumeThread (race): Native ntdll export that alerts and resumes a suspended thread.
+- NtAlertThread (×1): **to the Inbox** as NtAlertThread (leak): Native ntdll export that sets a thread's alert state.
+- NtAlertThreadByThreadId (×1): **to the Inbox** as NtAlertThreadByThreadId (race): Native ntdll export that alerts a thread identified by its thread ID, added in Windows 8.1.
+- NtAllocateLocallyUniqueId (×1): **to the Inbox** as NtAllocateLocallyUniqueId (race): Native ntdll export that produces a LUID, the value behind AllocateLocallyUniqueId.
+- NtAllocateReserveObject (×1): **to the Inbox** as NtAllocateReserveObject (heisenbug): Native ntdll export for creating a memory reserve object.
+- NtAllocateUserPhysicalPages (×1): **to the Inbox** as NtAllocateUserPhysicalPages (race): Native ntdll export behind AllocateUserPhysicalPages for AWE memory.
+- NtAllocateUuids (×1): **to the Inbox** as NtAllocateUuids (heisenbug): Native ntdll export that allocates a block of UUIDs for the system.
+- NtAllocateVirtualMemory (×1): **to the Inbox** as NtAllocateVirtualMemory (npe): Native ntdll export behind VirtualAlloc, widely referenced in security and malware writeups.
+- NtAlpcAcceptConnectPort (×1): **to the Inbox** as NtAlpcAcceptConnectPort (race): Native ntdll export for accepting an ALPC connection request.
+- NtAlpcCancelMessage (×1): **to the Inbox** as NtAlpcCancelMessage (race): Exported by ntdll.dll for cancelling a pending ALPC message.
+- NtAlpcConnectPort (×1): **to the Inbox** as NtAlpcConnectPort (race): Exported by ntdll.dll to connect a client to an ALPC port.
+- NtAlpcConnectPortEx (×1): **to the Inbox** as NtAlpcConnectPortEx (heisenbug): Extended ALPC connect export in ntdll.dll on newer Windows versions.
+- NtAlpcCreatePort (×1): **to the Inbox** as NtAlpcCreatePort (race): Exported by ntdll.dll to create an ALPC port object.
+- NtAlpcCreatePortSection (×1): **to the Inbox** as NtAlpcCreatePortSection (heisenbug): Exported by ntdll.dll to create a shared section on an ALPC port.
+- NtAlpcCreateResourceReserve (×1): **to the Inbox** as NtAlpcCreateResourceReserve (heisenbug): Exported by ntdll.dll to reserve resources for ALPC messages.
+- NtAlpcCreateSectionView (×1): **to the Inbox** as NtAlpcCreateSectionView (heisenbug): Exported by ntdll.dll to map a section view for an ALPC port.
+- NtAlpcCreateSecurityContext (×1): **to the Inbox** as NtAlpcCreateSecurityContext (heisenbug): Exported by ntdll.dll to create an ALPC security context.
+- NtAlpcDeletePortSection (×1): **to the Inbox** as NtAlpcDeletePortSection (heisenbug): Exported by ntdll.dll to delete a port section in ALPC.
+- NtAlpcDeleteResourceReserve (×1): **to the Inbox** as NtAlpcDeleteResourceReserve (heisenbug): Exported by ntdll.dll to release an ALPC resource reserve.
+- NtAlpcDeleteSectionView (×1): **to the Inbox** as NtAlpcDeleteSectionView (heisenbug): Exported by ntdll.dll to unmap an ALPC section view.
+- NtAlpcDeleteSecurityContext (×1): **to the Inbox** as NtAlpcDeleteSecurityContext (heisenbug): Exported by ntdll.dll to delete an ALPC security context.
+- NtAlpcDisconnectPort (×1): **to the Inbox** as NtAlpcDisconnectPort (race): Exported by ntdll.dll to disconnect an ALPC port.
+- NtAlpcImpersonateClientContainerOfPort (×1): **to the Inbox** as NtAlpcImpersonateClientContainerOfPort (heisenbug): Exported by ntdll.dll to impersonate the client container of an ALPC port.
+- NtAlpcImpersonateClientOfPort (×1): **to the Inbox** as NtAlpcImpersonateClientOfPort (heisenbug): Exported by ntdll.dll to impersonate the client of an ALPC port.
+- NtAlpcOpenSenderProcess (×1): **to the Inbox** as NtAlpcOpenSenderProcess (heisenbug): Exported by ntdll.dll to open the process that sent an ALPC message.
+- NtAlpcOpenSenderThread (×1): **to the Inbox** as NtAlpcOpenSenderThread (heisenbug): Exported by ntdll.dll to open the thread that sent an ALPC message.
+- NtAlpcQueryInformation (×1): **to the Inbox** as NtAlpcQueryInformation (heisenbug): Exported by ntdll.dll to query ALPC port information.
+- NtAlpcQueryInformationMessage (×1): **to the Inbox** as NtAlpcQueryInformationMessage (heisenbug): Exported by ntdll.dll to query information about an ALPC message.
+- NtAlpcRevokeSecurityContext (×1): **to the Inbox** as NtAlpcRevokeSecurityContext (heisenbug): Exported by ntdll.dll to revoke an ALPC security context.
+- NtAlpcSendWaitReceivePort (×1): **to the Inbox** as NtAlpcSendWaitReceivePort (race): Exported by ntdll.dll to send and receive ALPC messages on a port.
+- NtAlpcSetInformation (×1): **to the Inbox** as NtAlpcSetInformation (heisenbug): Exported by ntdll.dll to set ALPC port information.
+- NtApphelpCacheControl (×1): **to the Inbox** as NtApphelpCacheControl (heisenbug): Exported by ntdll.dll to control the application compatibility cache.
+- NtAreMappedFilesTheSame (×1): **to the Inbox** as NtAreMappedFilesTheSame (heisenbug): Exported by ntdll.dll to check whether two mapped views share a file.
+- NtAssignProcessToJobObject (×1): **to the Inbox** as NtAssignProcessToJobObject (leak): Native ntdll export behind the documented AssignProcessToJobObject call.
+- NtAssociateWaitCompletionPacket (×1): **to the Inbox** as NtAssociateWaitCompletionPacket (heisenbug): Exported by ntdll.dll for associating a wait completion packet with a file object, added in Windows 8.
+- NtCallbackReturn (×1): **to the Inbox** as NtCallbackReturn (heisenbug): Exported by ntdll.dll and used to return from kernel-to-user callbacks such as win32k callbacks.
+- NtCancelDeviceWakeupRequest (×1): **to the Inbox** as NtCancelDeviceWakeupRequest (heisenbug): Exported by ntdll.dll for cancelling a pending device wake-up request in the power-management path.
+- NtCancelIoFile (×1): **to the Inbox** as NtCancelIoFile (race): Exported by ntdll.dll to cancel pending I/O requests issued by the calling thread on a file handle.
+- NtCancelIoFileEx (×1): **to the Inbox** as NtCancelIoFileEx (race): Exported by ntdll.dll as the extended form that cancels specific pending I/O requests on a file handle.
+- NtCancelSynchronousIoFile (×1): **to the Inbox** as NtCancelSynchronousIoFile (heisenbug): Exported by ntdll.dll to cancel a synchronous I/O request issued by another thread.
+- NtCancelTimer (×1): **to the Inbox** as NtCancelTimer (race): Exported by ntdll.dll to cancel a waitable timer, the native counterpart of CancelWaitableTimer.
+- NtCancelTimer2 (×1): **to the Inbox** as NtCancelTimer2 (heisenbug): Exported by ntdll.dll as the newer timer-cancel call introduced with the extended timer API.
+- NtCancelWaitCompletionPacket (×1): **to the Inbox** as NtCancelWaitCompletionPacket (heisenbug): Exported by ntdll.dll to cancel a wait completion packet previously associated with a file.
+- NtClearAllSavepointsTransaction (×1): **to the Inbox** as NtClearAllSavepointsTransaction (heisenbug): Exported by ntdll.dll as part of the Transactional NTFS (TxF) savepoint API.
+- NtClearEvent (×1): **to the Inbox** as NtClearEvent (race): Exported by ntdll.dll to set an event object to the non-signaled state, the native form of ResetEvent.
+- NtClearSavepointTransaction (×1): **to the Inbox** as NtClearSavepointTransaction (heisenbug): Exported by ntdll.dll as part of the Transactional NTFS (TxF) savepoint API.
+- NtClose (×1): **to the Inbox** as NtClose (npe): Exported by ntdll.dll as the native kernel-object handle-closing call underlying CloseHandle.
+- NtCloseObjectAuditAlarm (×1): **to the Inbox** as NtCloseObjectAuditAlarm (heisenbug): Exported by ntdll.dll to write an audit record when an object handle is closed.
+- NtCommitComplete (×1): **to the Inbox** as NtCommitComplete (heisenbug): Exported by ntdll.dll as part of the Kernel Transaction Manager API for committing an enlistment.
+- NtCommitEnlistment (×1): **to the Inbox** as NtCommitEnlistment (heisenbug): Exported by ntdll.dll as part of the Kernel Transaction Manager API for committing an enlistment.
+- NtCommitTransaction (×1): **to the Inbox** as NtCommitTransaction (leak): Exported by ntdll.dll to commit a kernel transaction, the native counterpart of CommitTransaction.
+- NtCompactKeys (×1): **to the Inbox** as NtCompactKeys (heisenbug): Exported by ntdll.dll to compact registry keys within a hive.
+- NtCompareObjects (×1): **to the Inbox** as NtCompareObjects (heisenbug): Exported by ntdll.dll to test whether two object handles refer to the same underlying object.
+- NtCompareTokens (×1): **to the Inbox** as NtCompareTokens (heisenbug): Exported by ntdll.dll to compare two access tokens for equality.
+- NtCompleteConnectPort (×1): **to the Inbox** as NtCompleteConnectPort (heisenbug): Exported by ntdll.dll for the server side to complete a pending LPC/ALPC connection request.
+- NtCompressKey (×1): **to the Inbox** as NtCompressKey (heisenbug): Exported by ntdll.dll to compress a registry key's storage within a hive.
+- NtConnectPort (×1): **to the Inbox** as NtConnectPort (leak): Exported by ntdll.dll to connect a client to a named LPC/ALPC port.
+- NtContinue (×1): **to the Inbox** as NtContinue (leak): Exported by ntdll.dll to resume execution from a saved context, used in exception dispatching.
+- NtCreateChannel (×1): not an answer: No ntdll or system DLL export by this name is documented or known to me, so I am unsure it exists.
+- NtCreateDebugObject (×1): **to the Inbox** as NtCreateDebugObject (heisenbug): Exported by ntdll.dll; creates a debug object used by the kernel debugging interface.
+- NtCreateDirectoryObject (×1): **to the Inbox** as NtCreateDirectoryObject (race): Exported by ntdll.dll; creates an object manager directory.
+- NtCreateDirectoryObjectEx (×1): **to the Inbox** as NtCreateDirectoryObjectEx (heisenbug): Exported by ntdll.dll; extended variant that creates a shadow-linked object manager directory.
+- NtCreateEnlistment (×1): **to the Inbox** as NtCreateEnlistment (race): Exported by ntdll.dll; part of the Transactional NTFS/KTM enlistment API.
+- NtCreateEvent (×1): **to the Inbox** as NtCreateEvent (npe): Exported by ntdll.dll; the native routine underlying CreateEvent.
+- NtCreateEventPair (×1): **to the Inbox** as NtCreateEventPair (race): Exported by ntdll.dll; creates a legacy event pair object.
+- NtCreateFile (×1): **to the Inbox** as NtCreateFile (off-by-one): Exported by ntdll.dll; the native routine underlying CreateFile, widely known.
+- NtCreateIRTimer (×1): **to the Inbox** as NtCreateIRTimer (heisenbug): Exported by ntdll.dll; creates an interrupt-related timer object.
+- NtCreateIoCompletion (×1): **to the Inbox** as NtCreateIoCompletion (race): Exported by ntdll.dll; creates an I/O completion port object.
+- NtCreateJobObject (×1): **to the Inbox** as NtCreateJobObject (npe): Exported by ntdll.dll; the native routine underlying CreateJobObject.
+- NtCreateJobSet (×1): **to the Inbox** as NtCreateJobSet (heisenbug): Exported by ntdll.dll; creates a job set for grouping job objects.
+- NtCreateKey (×1): **to the Inbox** as NtCreateKey (npe): Exported by ntdll.dll; the native routine underlying RegCreateKeyEx.
+- NtCreateKeyTransacted (×1): **to the Inbox** as NtCreateKeyTransacted (race): Exported by ntdll.dll; creates a registry key within a transaction.
+- NtCreateKeyedEvent (×1): **to the Inbox** as NtCreateKeyedEvent (race): Exported by ntdll.dll; creates a keyed event used for critical section wake-ups.
+- NtCreateLowBoxToken (×1): **to the Inbox** as NtCreateLowBoxToken (race): Exported by ntdll.dll; creates an AppContainer low-box access token.
+- NtCreateMailslotFile (×1): **to the Inbox** as NtCreateMailslotFile (race): Exported by ntdll.dll; creates a mailslot file object.
+- NtCreateMutant (×1): **to the Inbox** as NtCreateMutant (leak): Exported by ntdll.dll; the native routine underlying CreateMutex.
+- NtCreateNamedPipeFile (×1): **to the Inbox** as NtCreateNamedPipeFile (leak): Exported by ntdll.dll; creates the server end of a named pipe.
+- NtCreatePagingFile (×1): **to the Inbox** as NtCreatePagingFile (race): Exported by ntdll.dll; creates a paging file for the memory manager.
+- NtCreatePartition (×1): **to the Inbox** as NtCreatePartition (race): Exported by ntdll.dll; creates a memory partition object.
+- NtCreatePort (×1): **to the Inbox** as NtCreatePort (leak): Exported by ntdll.dll; creates a Local Procedure Call (LPC) port.
+- NtCreatePrivateNamespace (×1): **to the Inbox** as NtCreatePrivateNamespace (race): Exported by ntdll.dll; creates a private object namespace.
+- NtCreateProcess (×1): **to the Inbox** as NtCreateProcess (npe): Exported by ntdll.dll; the classic native routine for creating a process.
+- NtCreateProcessEx (×1): **to the Inbox** as NtCreateProcessEx (race): Exported by ntdll.dll; extended process creation routine used by newer Windows versions.
+- NtCreateProfile (×1): **to the Inbox** as NtCreateProfile (race): Exported by ntdll.dll; creates a profile object for sampling code execution.
+- NtCreateProfileEx (×1): **to the Inbox** as NtCreateProfileEx (heisenbug): Exported by ntdll.dll for creating profile objects, documented in the phnt native API headers.
+- NtCreateResourceManager (×1): **to the Inbox** as NtCreateResourceManager (race): Exported by ntdll.dll as part of the Transactional NTFS (TxF) native API.
+- NtCreateSection (×1): **to the Inbox** as NtCreateSection (npe): Exported by ntdll.dll and the native counterpart of the Win32 CreateFileMapping.
+- NtCreateSemaphore (×1): **to the Inbox** as NtCreateSemaphore (leak): Exported by ntdll.dll as the native counterpart of the Win32 CreateSemaphore.
+- NtCreateSymbolicLinkObject (×1): **to the Inbox** as NtCreateSymbolicLinkObject (race): Exported by ntdll.dll for creating object-manager symbolic link objects, documented in phnt.
+- NtCreateThread (×1): **to the Inbox** as NtCreateThread (npe): Exported by ntdll.dll as the native thread-creation routine beneath CreateThread.
+- NtCreateThreadEx (×1): **to the Inbox** as NtCreateThreadEx (npe): Exported by ntdll.dll as the extended native thread-creation routine used by CreateRemoteThread.
+- NtCreateTimer (×1): **to the Inbox** as NtCreateTimer (leak): Exported by ntdll.dll as the native counterpart of the Win32 CreateWaitableTimer.
+- NtCreateTimer2 (×1): **to the Inbox** as NtCreateTimer2 (heisenbug): Exported by ntdll.dll in newer Windows 10 builds as an extended timer-creation routine.
+- NtCreateToken (×1): **to the Inbox** as NtCreateToken (leak): Exported by ntdll.dll for creating access token objects.
+- NtCreateTokenEx (×1): **to the Inbox** as NtCreateTokenEx (race): Exported by ntdll.dll as the extended access-token creation routine.
+- NtCreateTransaction (×1): **to the Inbox** as NtCreateTransaction (leak): Exported by ntdll.dll as part of the Kernel Transaction Manager (KTM) native API.
+- NtCreateTransactionManager (×1): **to the Inbox** as NtCreateTransactionManager (race): Exported by ntdll.dll as part of the Kernel Transaction Manager (KTM) native API.
+- NtCreateUserProcess (×1): **to the Inbox** as NtCreateUserProcess (leak): Exported by ntdll.dll as the native process-creation routine used by CreateProcess since Windows Vista.
+- NtCreateWaitCompletionPacket (×1): **to the Inbox** as NtCreateWaitCompletionPacket (heisenbug): Exported by ntdll.dll for the I/O completion wait-packet mechanism, documented in phnt.
+- NtCreateWaitablePort (×1): **to the Inbox** as NtCreateWaitablePort (race): Exported by ntdll.dll for creating LPC waitable ports, documented in phnt.
+- NtCreateWnfStateName (×1): **to the Inbox** as NtCreateWnfStateName (heisenbug): Exported by ntdll.dll as part of the Windows Notification Facility (WNF) native API.
+- NtCreateWorkerFactory (×1): **to the Inbox** as NtCreateWorkerFactory (race): Exported by ntdll.dll as the native thread-pool worker factory creation routine.
+- NtCurrentTeb (×1): not an answer: Not an exported ntdll function; it is an inline intrinsic/macro in winnt.h that reads the TEB from the segment register.
+- NtDebugActiveProcess (×1): **to the Inbox** as NtDebugActiveProcess (leak): Exported by ntdll.dll as the native counterpart of the Win32 DebugActiveProcess.
+- NtDebugContinue (×1): **to the Inbox** as NtDebugContinue (race): Exported by ntdll.dll as the native routine behind the Win32 ContinueDebugEvent.
+- NtDelayExecution (×1): **to the Inbox** as NtDelayExecution (npe): Exported by ntdll.dll as the native sleep routine underlying Sleep and SleepEx.
+- NtDeleteAtom (×1): not an answer: Unsure it is an exported ntdll function; atom deletion is handled through the Win32 DeleteAtom and RtlDeleteAtomFromAtomTable.
+- NtDeleteBootEntry (×1): **to the Inbox** as NtDeleteBootEntry (race): Exported by ntdll.dll for deleting boot configuration entries, used by bcdedit-style tooling.
+- NtDeleteDriverEntry (×1): not an answer: No evidence it is an exported ntdll function; it appears to be a made-up name.
+- NtDeleteFile (×1): **to the Inbox** as NtDeleteFile (npe): Native ntdll export that backs the Win32 DeleteFile path, so many developers would know it.
+- NtDeleteKey (×1): **to the Inbox** as NtDeleteKey (npe): Native ntdll export for deleting registry keys, a common target in Windows internals discussions.
+- NtDeleteObjectAuditAlarm (×1): **to the Inbox** as NtDeleteObjectAuditAlarm (heisenbug): Native ntdll export used for object auditing cleanup, rarely encountered outside security internals.
+- NtDeletePrivateNamespace (×1): **to the Inbox** as NtDeletePrivateNamespace (race): Native ntdll export that deletes a private object namespace, known mainly to kernel-object specialists.
+- NtDeleteValueKey (×1): **to the Inbox** as NtDeleteValueKey (leak): Native ntdll export that deletes a registry value, fairly recognisable to Windows internals players.
+- NtDeleteWnfStateData (×1): **to the Inbox** as NtDeleteWnfStateData (heisenbug): Native ntdll export for Windows Notification Facility state, very obscure.
+- NtDeleteWnfStateName (×1): **to the Inbox** as NtDeleteWnfStateName (heisenbug): Native ntdll export for Windows Notification Facility state names, very obscure.
+- NtDeviceIoControlFile (×1): **to the Inbox** as NtDeviceIoControlFile (npe): Native ntdll export behind DeviceIoControl, widely known among driver and systems developers.
+- NtDisableLastKnownGood (×1): **to the Inbox** as NtDisableLastKnownGood (heisenbug): Native ntdll export for last-known-good boot control, very rarely thought of.
+- NtDisplayString (×1): **to the Inbox** as NtDisplayString (leak): Native ntdll export that writes text to the boot display, known to some internals players.
+- NtDrawText (×1): **to the Inbox** as NtDrawText (race): Native ntdll export that draws text on the console or display, rarely recalled.
+- NtDuplicateObject (×1): **to the Inbox** as NtDuplicateObject (leak): Native ntdll export behind DuplicateHandle, fairly recognisable to systems programmers.
+- NtDuplicateToken (×1): **to the Inbox** as NtDuplicateToken (leak): Native ntdll export behind DuplicateToken, known to security-focused developers.
+- NtEnableLastKnownGood (×1): **to the Inbox** as NtEnableLastKnownGood (race): Native ntdll export for last-known-good boot control, rarely recalled.
+- NtEnumerateBootEntries (×1): **to the Inbox** as NtEnumerateBootEntries (race): Native ntdll export that lists boot manager entries, known mainly to boot and internals specialists.
+- NtEnumerateBus (×1): **to the Inbox** as NtEnumerateBus (race): Native ntdll export for enumerating hardware buses, rarely recalled.
+- NtEnumerateDriverEntries (×1): not an answer: Not a function I can confirm as a Windows API export, so treated as unsure.
+- NtEnumerateKey (×1): **to the Inbox** as NtEnumerateKey (leak): Native ntdll export behind RegEnumKeyEx, fairly recognisable to Windows developers.
+- NtEnumerateSystemEnvironmentValuesEx (×1): **to the Inbox** as NtEnumerateSystemEnvironmentValuesEx (heisenbug): Native ntdll export for firmware environment variables, very obscure.
+- NtEnumerateTransactionObject (×1): **to the Inbox** as NtEnumerateTransactionObject (heisenbug): Native ntdll export for enumerating transaction objects, very obscure.
+- NtEnumerateValueKey (×1): **to the Inbox** as NtEnumerateValueKey (leak): Native ntdll export behind RegEnumValue, fairly recognisable to Windows developers.
+- NtExtendSection (×1): **to the Inbox** as NtExtendSection (race): Native ntdll export that resizes a section object, rarely recalled.
+- NtFilterBootOption (×1): **to the Inbox** as NtFilterBootOption (heisenbug): Native ntdll export for filtering boot options, very obscure.
+- NtFilterToken (×1): **to the Inbox** as NtFilterToken (race): Native ntdll export that creates a restricted token, known mainly to security specialists.
+- NtFilterTokenEx (×1): **to the Inbox** as NtFilterTokenEx (heisenbug): Native ntdll export extending token filtering, very obscure.
+- NtFindAtom (×1): not an answer: ntdll exports atom functions like NtAddAtom, NtDeleteAtom, and NtQueryInformationAtom, but no NtFindAtom.
+- NtFlushBuffersFile (×1): **to the Inbox** as NtFlushBuffersFile (leak): Native ntdll export that flushes a file's buffers to disk, the native counterpart of FlushFileBuffers.
+- NtFlushBuffersFileEx (×1): **to the Inbox** as NtFlushBuffersFileEx (heisenbug): Native ntdll export, added in Windows 8.1, that flushes file buffers with extra flags.
+- NtFlushInstallUILanguage (×1): **to the Inbox** as NtFlushInstallUILanguage (heisenbug): Native ntdll export related to installing and flushing UI language settings.
+- NtFlushInstructionCache (×1): **to the Inbox** as NtFlushInstructionCache (leak): Native ntdll export behind FlushInstructionCache, used after writing executable code.
+- NtFlushKey (×1): **to the Inbox** as NtFlushKey (leak): Native ntdll export that writes a registry key's changes to disk.
+- NtFlushProcessWriteBuffers (×1): **to the Inbox** as NtFlushProcessWriteBuffers (heisenbug): Native ntdll export that flushes the write buffers of a process's processors, used in memory-ordering code.
+- NtFlushVirtualMemory (×1): **to the Inbox** as NtFlushVirtualMemory (race): Native ntdll export that writes modified pages of a virtual memory range back to their backing file.
+- NtFlushWriteBuffer (×1): **to the Inbox** as NtFlushWriteBuffer (heisenbug): Native ntdll export that flushes the current processor's write buffers.
+- NtFreeUserPhysicalPages (×1): **to the Inbox** as NtFreeUserPhysicalPages (heisenbug): Native ntdll export that releases physical pages allocated for AWE-style memory.
+- NtFreeVirtualMemory (×1): **to the Inbox** as NtFreeVirtualMemory (leak): Native ntdll export behind VirtualFree and the usual way to release virtual memory.
+- NtFreezeRegistry (×1): **to the Inbox** as NtFreezeRegistry (heisenbug): Native ntdll export that freezes registry operations, used during hive loading.
+- NtFreezeTransactions (×1): **to the Inbox** as NtFreezeTransactions (heisenbug): Native ntdll export that freezes the Transaction Manager, used by TxF and kernel transaction code.
+- NtFsControlFile (×1): **to the Inbox** as NtFsControlFile (race): Native ntdll export behind DeviceIoControl-style file system control requests.
+- NtGetCachedSigningLevel (×1): **to the Inbox** as NtGetCachedSigningLevel (heisenbug): Native ntdll export that retrieves the cached code-signing level of a file.
+- NtGetCompleteWnfStateSubscription (×1): **to the Inbox** as NtGetCompleteWnfStateSubscription (heisenbug): Native ntdll export that queries Windows Notification Facility state subscriptions.
+- NtGetContextThread (×1): **to the Inbox** as NtGetContextThread (race): Native ntdll export behind GetThreadContext, used to read a thread's register state.
+- NtGetCurrentProcessorNumber (×1): **to the Inbox** as NtGetCurrentProcessorNumber (race): Native ntdll export that returns the number of the processor the calling thread is running on.
+- NtGetCurrentProcessorNumberEx (×1): **to the Inbox** as NtGetCurrentProcessorNumberEx (heisenbug): Native ntdll export that returns the current processor number along with its processor group.
+- NtGetDevicePowerState (×1): **to the Inbox** as NtGetDevicePowerState (heisenbug): Native ntdll export that reports the power state of a device.
+- NtGetMUIRegistryInfo (×1): **to the Inbox** as NtGetMUIRegistryInfo (heisenbug): Native ntdll export that reads multilingual UI registry information.
+- NtGetNextProcess (×1): **to the Inbox** as NtGetNextProcess (race): Native ntdll export that enumerates processes by returning the next handle in the list.
+- NtGetNextThread (×1): **to the Inbox** as NtGetNextThread (heisenbug): Native ntdll export that enumerates threads of a process by returning the next handle in the list.
+- NtGetNlsSectionPtr (×1): **to the Inbox** as NtGetNlsSectionPtr (heisenbug): Native ntdll export that maps NLS code page and locale data sections.
+- NtGetNotificationResourceManager (×1): **to the Inbox** as NtGetNotificationResourceManager (heisenbug): Native ntdll export that retrieves the resource manager associated with a notification in the Transaction Manager.
+- NtGetPlugPlayEvent (×1): **to the Inbox** as NtGetPlugPlayEvent (race): Exported by ntdll.dll as a native Plug and Play API.
+- NtGetTickCount (×1): **to the Inbox** as NtGetTickCount (leak): Exported by ntdll.dll; returns the tick count as a native call.
+- NtGetWriteWatch (×1): **to the Inbox** as NtGetWriteWatch (heisenbug): Exported by ntdll.dll for tracking modified pages in a memory region.
+- NtImpersonateAnonymousToken (×1): **to the Inbox** as NtImpersonateAnonymousToken (heisenbug): Exported by ntdll.dll; impersonates the anonymous logon token on a thread.
+- NtImpersonateClientOfPort (×1): **to the Inbox** as NtImpersonateClientOfPort (heisenbug): Exported by ntdll.dll for LPC port client impersonation.
+- NtImpersonateThread (×1): **to the Inbox** as NtImpersonateThread (leak): Exported by ntdll.dll; makes one thread impersonate another.
+- NtInitializeNlsFiles (×1): **to the Inbox** as NtInitializeNlsFiles (heisenbug): Exported by ntdll.dll; used during early boot to load NLS tables.
+- NtInitializeRegistry (×1): **to the Inbox** as NtInitializeRegistry (race): Exported by ntdll.dll; used by the kernel and boot process to initialize the registry.
+- NtInitializeVDM (×1): not an answer: Unsure this export exists; the VDM native call I recall is NtVdmControl.
+- NtInitiatePowerAction (×1): **to the Inbox** as NtInitiatePowerAction (race): Exported by ntdll.dll; starts a system power state transition.
+- NtIsProcessInJob (×1): **to the Inbox** as NtIsProcessInJob (leak): Exported by ntdll.dll; checks whether a process belongs to a job object.
+- NtIsSystemResumeAutomatic (×1): **to the Inbox** as NtIsSystemResumeAutomatic (heisenbug): Exported by ntdll.dll; reports whether the system resumed automatically from sleep.
+- NtIsUILanguageComitted (×1): **to the Inbox** as NtIsUILanguageComitted (heisenbug): Exported by ntdll.dll; reports whether the UI language has been committed.
+- NtListTransactions (×1): **to the Inbox** as NtListTransactions (heisenbug): Exported by ntdll.dll; lists transaction manager objects (TxF).
+- NtListenChannel (×1): not an answer: Unsure this export exists; the native listen calls I know are NtListenPort and NtAlpc APIs.
+- NtListenPort (×1): **to the Inbox** as NtListenPort (race): Exported by ntdll.dll as a native LPC call to wait for a connection request.
+- NtLoadDriver (×1): **to the Inbox** as NtLoadDriver (npe): Exported by ntdll.dll; loads a kernel-mode driver, and widely known from driver tooling.
+- NtLoadKey (×1): **to the Inbox** as NtLoadKey (leak): Exported by ntdll.dll; loads a registry hive into the registry.
+- NtLoadKey2 (×1): **to the Inbox** as NtLoadKey2 (race): Exported by ntdll.dll; extended variant of NtLoadKey.
+- NtLoadKeyEx (×1): **to the Inbox** as NtLoadKeyEx (race): Exported by ntdll.dll; extended variant of NtLoadKey.
+- NtLockFile (×1): **to the Inbox** as NtLockFile (leak): Exported by ntdll.dll; locks a byte range of a file, the native counterpart of LockFile.
+- NtLockProductActivationKeys (×1): **to the Inbox** as NtLockProductActivationKeys (heisenbug): Exported by ntdll.dll; locks product activation keys for licensing.
+- NtLockRegistryKey (×1): **to the Inbox** as NtLockRegistryKey (heisenbug): Exported by ntdll.dll; locks a registry key against modification.
+- NtLockVirtualMemory (×1): **to the Inbox** as NtLockVirtualMemory (race): Exported by ntdll.dll; locks pages of virtual memory into physical RAM.
+- NtMakePermanentObject (×1): **to the Inbox** as NtMakePermanentObject (race): Exported by ntdll.dll; makes a temporary object permanent in the object manager namespace.
+- NtMakeTemporaryObject (×1): **to the Inbox** as NtMakeTemporaryObject (race): Native ntdll object-manager call that makes an object temporary; known mainly to internals readers.
+- NtManagePartition (×1): **to the Inbox** as NtManagePartition (race): Native ntdll call for partition management, added in Windows 8; rarely known.
+- NtMapCMFModule (×1): **to the Inbox** as NtMapCMFModule (heisenbug): Undocumented ntdll export for mapping Configuration Manager Fault modules; very obscure.
+- NtMapUserPhysicalPages (×1): **to the Inbox** as NtMapUserPhysicalPages (leak): Native counterpart of the documented AWE function MapUserPhysicalPages.
+- NtMapUserPhysicalPagesScatter (×1): **to the Inbox** as NtMapUserPhysicalPagesScatter (race): Native ntdll scatter variant of the AWE physical-page mapping call; rarely known.
+- NtMapViewOfSection (×1): **to the Inbox** as NtMapViewOfSection (leak): Native ntdll call underlying MapViewOfFile; well known to internals readers, less so to general players.
+- NtMarshallTransaction (×1): not an answer: Not a function I can identify in the Windows API or ntdll exports.
+- NtModifyBootEntry (×1): **to the Inbox** as NtModifyBootEntry (race): Native ntdll call for editing boot manager entries; rarely known.
+- NtModifyDriverEntry (×1): **to the Inbox** as NtModifyDriverEntry (race): Native ntdll call for modifying driver entries in the boot configuration; rarely known.
+- NtNotifyChangeDirectoryFile (×1): **to the Inbox** as NtNotifyChangeDirectoryFile (leak): Native ntdll call behind ReadDirectoryChangesW; known to some Windows developers.
+- NtNotifyChangeKey (×1): **to the Inbox** as NtNotifyChangeKey (leak): Native ntdll registry-notification call behind RegNotifyChangeKeyValue.
+- NtNotifyChangeMultipleKeys (×1): **to the Inbox** as NtNotifyChangeMultipleKeys (race): Native ntdll call for watching multiple registry keys at once; rarely known.
+- NtNotifyChangeSession (×1): **to the Inbox** as NtNotifyChangeSession (race): Native ntdll call for session change notifications, added in Windows 8; rarely known.
+- NtOpenChannel (×1): not an answer: Not a function I can identify in the Windows API or ntdll exports.
+- NtOpenDirectoryObject (×1): **to the Inbox** as NtOpenDirectoryObject (leak): Native ntdll call for opening object manager directories; known to internals readers.
+- NtOpenEnlistment (×1): **to the Inbox** as NtOpenEnlistment (race): Native ntdll Transactional NTFS call for opening enlistments; rarely known.
+- NtOpenEvent (×1): **to the Inbox** as NtOpenEvent (leak): Native ntdll counterpart of the Win32 OpenEvent function.
+- NtOpenEventPair (×1): **to the Inbox** as NtOpenEventPair (race): Native ntdll call for opening legacy event pairs; rarely known.
+- NtOpenFile (×1): **to the Inbox** as NtOpenFile (leak): Native ntdll call underlying CreateFile; well known to internals readers.
+- NtOpenIoCompletion (×1): **to the Inbox** as NtOpenIoCompletion (race): Native ntdll call for opening I/O completion ports; rarely known.
+- NtOpenJobObject (×1): **to the Inbox** as NtOpenJobObject (leak): Native ntdll counterpart of the Win32 OpenJobObject function.
+- NtOpenKey (×1): **to the Inbox** as NtOpenKey (leak): Native ntdll call underlying RegOpenKey; known to registry internals readers.
+- NtOpenKeyEx (×1): **to the Inbox** as NtOpenKeyEx (race): Native ntdll extended registry key-open call; rarely known.
+- NtOpenKeyTransacted (×1): **to the Inbox** as NtOpenKeyTransacted (race): Native ntdll transactional registry key-open call; rarely known.
+- NtOpenKeyTransactedEx (×1): **to the Inbox** as NtOpenKeyTransactedEx (heisenbug): Native ntdll extended transactional registry key-open call; very obscure.
+- NtOpenKeyedEvent (×1): **to the Inbox** as NtOpenKeyedEvent (race): Native ntdll export that opens a keyed event object, documented in the Native API reference.
+- NtOpenMutant (×1): **to the Inbox** as NtOpenMutant (race): Native ntdll export that opens a mutant (mutex) object.
+- NtOpenObjectAuditAlarm (×1): **to the Inbox** as NtOpenObjectAuditAlarm (heisenbug): Native ntdll export used to generate object-open audit alarms.
+- NtOpenPartition (×1): **to the Inbox** as NtOpenPartition (heisenbug): Native ntdll export that opens a memory partition object (Windows 8 and later).
+- NtOpenPrivateNamespace (×1): **to the Inbox** as NtOpenPrivateNamespace (race): Native ntdll export that opens a private object namespace.
+- NtOpenProcess (×1): **to the Inbox** as NtOpenProcess (leak): Native ntdll export that Win32 OpenProcess ultimately wraps; documented in the Native API reference.
+- NtOpenProcessToken (×1): **to the Inbox** as NtOpenProcessToken (leak): Native ntdll export that opens a process's access token, the native counterpart of OpenProcessToken.
+- NtOpenProcessTokenEx (×1): **to the Inbox** as NtOpenProcessTokenEx (race): Native ntdll export that opens a process token with extended flags (Windows 8.1 and later).
+- NtOpenResourceManager (×1): **to the Inbox** as NtOpenResourceManager (heisenbug): Native ntdll export that opens a Kernel Transaction Manager resource manager object.
+- NtOpenSection (×1): **to the Inbox** as NtOpenSection (race): Native ntdll export that opens a section (file mapping) object.
+- NtOpenSemaphore (×1): **to the Inbox** as NtOpenSemaphore (race): Native ntdll export that opens a semaphore object.
+- NtOpenSession (×1): **to the Inbox** as NtOpenSession (heisenbug): Native ntdll export that opens a Kernel Transaction Manager session object.
+- NtOpenSymbolicLinkObject (×1): **to the Inbox** as NtOpenSymbolicLinkObject (race): Native ntdll export that opens a symbolic link object.
+- NtOpenThread (×1): **to the Inbox** as NtOpenThread (leak): Native ntdll export that opens a thread object; the native counterpart of OpenThread.
+- NtOpenThreadToken (×1): **to the Inbox** as NtOpenThreadToken (leak): Native ntdll export that opens a thread's access token, the native counterpart of OpenThreadToken.
+- NtOpenThreadTokenEx (×1): **to the Inbox** as NtOpenThreadTokenEx (race): Native ntdll export that opens a thread token with extended flags (Windows 8.1 and later).
+- NtOpenTimer (×1): **to the Inbox** as NtOpenTimer (race): Native ntdll export that opens a timer object.
+- NtOpenTransaction (×1): **to the Inbox** as NtOpenTransaction (heisenbug): Native ntdll export that opens a Kernel Transaction Manager transaction object.
+- NtOpenTransactionManager (×1): **to the Inbox** as NtOpenTransactionManager (heisenbug): Native ntdll export that opens a Kernel Transaction Manager object.
+- NtPlugPlayControl (×1): **to the Inbox** as NtPlugPlayControl (heisenbug): Native ntdll export for controlling Plug and Play operations.
+- NtPowerInformation (×1): **to the Inbox** as NtPowerInformation (race): Native ntdll export for querying and setting power management information.
+- NtPrePrepareComplete (×1): **to the Inbox** as NtPrePrepareComplete (heisenbug): Native ntdll export for completing the pre-prepare phase of a KTM enlistment.
+- NtPrePrepareEnlistment (×1): **to the Inbox** as NtPrePrepareEnlistment (heisenbug): Native ntdll export for the pre-prepare phase of a KTM enlistment.
+- NtPrepareComplete (×1): **to the Inbox** as NtPrepareComplete (heisenbug): Native ntdll export for completing the prepare phase of a KTM enlistment.
+- NtPrepareEnlistment (×1): **to the Inbox** as NtPrepareEnlistment (heisenbug): Native ntdll export for the prepare phase of a KTM enlistment.
+- NtPrivilegeCheck (×1): **to the Inbox** as NtPrivilegeCheck (leak): Native ntdll export that checks whether a privilege set is held by a token, documented in the phnt headers.
+- NtPrivilegeObjectAuditAlarm (×1): **to the Inbox** as NtPrivilegeObjectAuditAlarm (race): Native ntdll export that generates an audit alarm for privileged object access, documented in the phnt headers.
+- NtPrivilegedServiceAuditAlarm (×1): **to the Inbox** as NtPrivilegedServiceAuditAlarm (heisenbug): Native ntdll export that generates an audit alarm for privileged service use, documented in the phnt headers.
+- NtPropagationComplete (×1): **to the Inbox** as NtPropagationComplete (heisenbug): Native ntdll export for completing transaction propagation, documented in the phnt headers.
+- NtPropagationFailed (×1): **to the Inbox** as NtPropagationFailed (heisenbug): Native ntdll export for reporting a failed transaction propagation, documented in the phnt headers.
+- NtProtectVirtualMemory (×1): **to the Inbox** as NtProtectVirtualMemory (npe): Native ntdll export that changes memory protection, the syscall behind VirtualProtect, and widely cited.
+- NtPullTransaction (×1): **to the Inbox** as NtPullTransaction (heisenbug): Native ntdll export for pulling transaction changes in the Kernel Transaction Manager, documented in the phnt headers.
+- NtPulseEvent (×1): **to the Inbox** as NtPulseEvent (race): Native ntdll export that pulses an event object, documented in the phnt headers.
+- NtQueryAttributesFile (×1): **to the Inbox** as NtQueryAttributesFile (leak): Native ntdll export that queries basic file attributes, documented in the phnt headers.
+- NtQueryBootEntryOrder (×1): **to the Inbox** as NtQueryBootEntryOrder (race): Native ntdll export that queries the boot entry order, documented in the phnt headers.
+- NtQueryBootOptions (×1): **to the Inbox** as NtQueryBootOptions (race): Native ntdll export that queries boot options, documented in the phnt headers.
+- NtQueryDebugFilterState (×1): **to the Inbox** as NtQueryDebugFilterState (heisenbug): Native ntdll export that queries the debug print filter state, documented in the phnt headers.
+- NtQueryDefaultLocale (×1): **to the Inbox** as NtQueryDefaultLocale (race): Native ntdll export that queries the default system locale, documented in the phnt headers.
+- NtQueryDefaultUILanguage (×1): **to the Inbox** as NtQueryDefaultUILanguage (race): Native ntdll export that queries the default UI language, documented in the phnt headers.
+- NtQueryDirectoryFile (×1): **to the Inbox** as NtQueryDirectoryFile (npe): Native ntdll export that enumerates directory contents, the syscall behind FindFirstFile and FindNextFile.
+- NtQueryDirectoryObject (×1): **to the Inbox** as NtQueryDirectoryObject (leak): Native ntdll export that enumerates Object Manager directory entries, documented in the phnt headers.
+- NtQueryDriverEntryOrder (×1): **to the Inbox** as NtQueryDriverEntryOrder (race): Native ntdll export that queries driver load order, documented in the phnt headers.
+- NtQueryEaFile (×1): **to the Inbox** as NtQueryEaFile (race): Native ntdll export that queries extended attributes of a file, documented in the phnt headers.
+- NtQueryEvent (×1): **to the Inbox** as NtQueryEvent (race): Native ntdll export that queries event object information, documented in the phnt headers.
+- NtQueryFullAttributesFile (×1): **to the Inbox** as NtQueryFullAttributesFile (race): Native ntdll export that queries full file attributes including size and times, documented in the phnt headers.
+- NtQueryInformationAtom (×1): **to the Inbox** as NtQueryInformationAtom (race): Native ntdll export that queries global atom table information, documented in the phnt headers.
+- NtQueryInformationEnlistment (×1): **to the Inbox** as NtQueryInformationEnlistment (heisenbug): Native ntdll export that queries transaction enlistment information, documented in the phnt headers.
+- NtQueryInformationFile (×1): **to the Inbox** as NtQueryInformationFile (npe): Native ntdll export that queries file metadata, the syscall behind GetFileInformationByHandleEx-style queries.
+- NtQueryInformationJobObject (×1): **to the Inbox** as NtQueryInformationJobObject (leak): Native ntdll export that queries job object information, the syscall behind QueryInformationJobObject.
+- NtQueryInformationPort (×1): **to the Inbox** as NtQueryInformationPort (race): Native ntdll export that queries LPC/ALPC port information, documented in the phnt headers.
+- NtQueryInformationResourceManager (×1): **to the Inbox** as NtQueryInformationResourceManager (heisenbug): Native ntdll export for querying KTM resource manager information.
+- NtQueryInformationThread (×1): **to the Inbox** as NtQueryInformationThread (npe): Native ntdll export, the underlying call behind GetThreadInformation-style queries and widely referenced.
+- NtQueryInformationToken (×1): **to the Inbox** as NtQueryInformationToken (leak): Native ntdll export that retrieves token information, documented in the Native API reference.
+- NtQueryInformationTransaction (×1): **to the Inbox** as NtQueryInformationTransaction (race): Native ntdll export for querying transaction object information in the Kernel Transaction Manager.
+- NtQueryInformationTransactionManager (×1): **to the Inbox** as NtQueryInformationTransactionManager (heisenbug): Native ntdll export for querying transaction manager object information.
+- NtQueryInformationWorkerFactory (×1): **to the Inbox** as NtQueryInformationWorkerFactory (heisenbug): Native ntdll export for querying thread pool worker factory information.
+- NtQueryInstallUILanguage (×1): not an answer: Not confidently a real exported ntdll or Win32 function, so unsure.
+- NtQueryIntervalProfile (×1): **to the Inbox** as NtQueryIntervalProfile (heisenbug): Native ntdll export for querying the profiling interval.
+- NtQueryIoCompletion (×1): **to the Inbox** as NtQueryIoCompletion (race): Native ntdll export for querying I/O completion port objects.
+- NtQueryKey (×1): **to the Inbox** as NtQueryKey (leak): Native ntdll export for querying registry key information.
+- NtQueryLicenseValue (×1): **to the Inbox** as NtQueryLicenseValue (race): Native ntdll export for reading licensing values.
+- NtQueryMultipleValueKey (×1): **to the Inbox** as NtQueryMultipleValueKey (race): Native ntdll export for querying multiple registry values in one call.
+- NtQueryMutant (×1): **to the Inbox** as NtQueryMutant (race): Native ntdll export for querying mutant (mutex) object information.
+- NtQueryObject (×1): **to the Inbox** as NtQueryObject (npe): Native ntdll export for querying object information, widely used in handle-inspection tools.
+- NtQueryOleDirectoryFile (×1): **to the Inbox** as NtQueryOleDirectoryFile (heisenbug): Native ntdll export for querying OLE directory file entries.
+- NtQueryOpenSubKeys (×1): **to the Inbox** as NtQueryOpenSubKeys (heisenbug): Undocumented native ntdll export for counting open registry subkeys.
+- NtQueryOpenSubKeysEx (×1): **to the Inbox** as NtQueryOpenSubKeysEx (heisenbug): Undocumented native ntdll export, the extended form of NtQueryOpenSubKeys.
+- NtQueryPerformanceCounter (×1): **to the Inbox** as NtQueryPerformanceCounter (leak): Native ntdll export, the underlying call for QueryPerformanceCounter.
+- NtQueryPortInformationProcess (×1): **to the Inbox** as NtQueryPortInformationProcess (heisenbug): Native ntdll export for querying LPC port information for a process.
+- NtQueryQuotaInformationFile (×1): **to the Inbox** as NtQueryQuotaInformationFile (race): Native ntdll export for querying disk quota information on a file.
+- NtQuerySection (×1): **to the Inbox** as NtQuerySection (race): Native ntdll export for querying section object information.
+- NtQuerySecurityAttributesToken (×1): **to the Inbox** as NtQuerySecurityAttributesToken (heisenbug): Native ntdll export for querying security attributes of a token.
+- NtQuerySecurityObject (×1): **to the Inbox** as NtQuerySecurityObject (race): Native ntdll export for querying an object's security descriptor.
+- NtQuerySemaphore (×1): **to the Inbox** as NtQuerySemaphore (race): Native ntdll export for querying semaphore object information.
+- NtQuerySymbolicLinkObject (×1): **to the Inbox** as NtQuerySymbolicLinkObject (race): Native ntdll export for querying the target of a symbolic link object.
+- NtQuerySystemEnvironmentValue (×1): **to the Inbox** as NtQuerySystemEnvironmentValue (race): Native ntdll export for reading firmware environment variables, rarely thought of outside kernel-level work.
+- NtQuerySystemEnvironmentValueEx (×1): **to the Inbox** as NtQuerySystemEnvironmentValueEx (race): Native ntdll export, the extended form that takes a GUID namespace for firmware variables.
+- NtQuerySystemInformation (×1): **to the Inbox** as NtQuerySystemInformation (off-by-one): Well-known native ntdll export behind many system-information queries, and the usual first guess for a native API.
+- NtQuerySystemInformationEx (×1): **to the Inbox** as NtQuerySystemInformationEx (leak): Native ntdll export added in Windows 7 as the extended variant of NtQuerySystemInformation.
+- NtQuerySystemTime (×1): **to the Inbox** as NtQuerySystemTime (npe): Native ntdll export returning the current system time, the native counterpart of GetSystemTime.
+- NtQueryTimer (×1): **to the Inbox** as NtQueryTimer (race): Native ntdll export that reports the state of a waitable timer object.
+- NtQueryTimerResolution (×1): **to the Inbox** as NtQueryTimerResolution (race): Native ntdll export that reports minimum, maximum, and current timer resolution.
+- NtQueryValueKey (×1): **to the Inbox** as NtQueryValueKey (npe): Native ntdll export for reading a registry value, a common registry-related API.
+- NtQueryVirtualMemory (×1): **to the Inbox** as NtQueryVirtualMemory (leak): Native ntdll export that underlies VirtualQuery and VirtualQueryEx.
+- NtQueryVolumeInformationFile (×1): **to the Inbox** as NtQueryVolumeInformationFile (leak): Native ntdll export for querying volume information from a file handle, used by GetVolumeInformation.
+- NtQueryWnfStateData (×1): **to the Inbox** as NtQueryWnfStateData (heisenbug): Undocumented ntdll export for reading Windows Notification Facility state data.
+- NtQueryWnfStateNameInformation (×1): **to the Inbox** as NtQueryWnfStateNameInformation (heisenbug): Undocumented ntdll export for querying Windows Notification Facility state name information.
+- NtQueueApcThread (×1): **to the Inbox** as NtQueueApcThread (leak): Native ntdll export for queuing an APC to a thread, the native basis of QueueUserAPC.
+- NtQueueApcThreadEx (×1): **to the Inbox** as NtQueueApcThreadEx (heisenbug): Native ntdll export, the extended APC queueing variant added in later Windows versions.
+- NtRaiseException (×1): **to the Inbox** as NtRaiseException (npe): Native ntdll export that raises an exception, the native layer behind RaiseException.
+- NtRaiseHardError (×1): **to the Inbox** as NtRaiseHardError (leak): Native ntdll export for raising a system-wide hard error message box.
+- NtReadFile (×1): **to the Inbox** as NtReadFile (npe): Native ntdll export behind ReadFile, a common file I/O API.
+- NtReadFileScatter (×1): **to the Inbox** as NtReadFileScatter (heisenbug): Native ntdll export for scatter reads into multiple buffers, the native basis of ReadFileScatter.
+- NtReadOnlyEnlistment (×1): **to the Inbox** as NtReadOnlyEnlistment (heisenbug): Native ntdll export from the Kernel Transaction Manager for converting an enlistment to read-only.
+- NtReadRequestData (×1): **to the Inbox** as NtReadRequestData (heisenbug): Native ntdll export for reading message data from an ALPC port request.
+- NtReadVirtualMemory (×1): **to the Inbox** as NtReadVirtualMemory (leak): Native ntdll export behind ReadProcessMemory, widely used in debugging and injection tooling.
+- NtRecoverEnlistment (×1): **to the Inbox** as NtRecoverEnlistment (heisenbug): Native ntdll export from the Kernel Transaction Manager for recovering an enlistment.
+- NtRecoverResourceManager (×1): **to the Inbox** as NtRecoverResourceManager (heisenbug): Native ntdll export from the Kernel Transaction Manager for recovering a resource manager.
+- NtRecoverTransactionManager (×1): **to the Inbox** as NtRecoverTransactionManager (heisenbug): Native ntdll export from the Kernel Transaction Manager for recovering a transaction manager.
+- NtRegisterNewDevice (×1): not an answer: I am not aware of an exported ntdll function by this name, so I am not certain it exists.
+- NtRegisterProtocolAddressInformation (×1): **to the Inbox** as NtRegisterProtocolAddressInformation (heisenbug): Native ntdll export used for protocol address registration in the Windows networking stack.
+- NtRegisterThreadTerminatePort (×1): **to the Inbox** as NtRegisterThreadTerminatePort (heisenbug): Native ntdll export that registers a port to receive thread termination notifications.
+- NtReleaseCMFViewOwnership (×1): **to the Inbox** as NtReleaseCMFViewOwnership (heisenbug): Native ntdll export that releases ownership of a Configuration Manager file view.
+- NtReleaseKeyedEvent (×1): **to the Inbox** as NtReleaseKeyedEvent (race): Native ntdll export that releases a waiter blocked on a keyed event, used by critical sections.
+- NtReleaseMutant (×1): **to the Inbox** as NtReleaseMutant (leak): Native ntdll export, the kernel-level counterpart of the Win32 ReleaseMutex.
+- NtReleaseProcessMutant (×1): not an answer: Not a function I can confirm as a Windows native or Win32 export.
+- NtReleaseSemaphore (×1): **to the Inbox** as NtReleaseSemaphore (npe): Native ntdll export, the kernel-level counterpart of the Win32 ReleaseSemaphore.
+- NtReleaseWorkerFactoryWorker (×1): **to the Inbox** as NtReleaseWorkerFactoryWorker (heisenbug): Native ntdll export that releases a worker thread from a worker factory (thread pool).
+- NtRemoveIoCompletion (×1): **to the Inbox** as NtRemoveIoCompletion (leak): Native ntdll export that dequeues a completion packet from an I/O completion port.
+- NtRemoveIoCompletionEx (×1): **to the Inbox** as NtRemoveIoCompletionEx (race): Native ntdll export that dequeues multiple I/O completion packets at once.
+- NtRemoveProcessDebug (×1): **to the Inbox** as NtRemoveProcessDebug (heisenbug): Native ntdll export that detaches a debugger object from a process.
+- NtRenameKey (×1): **to the Inbox** as NtRenameKey (leak): Native ntdll export that renames a registry key.
+- NtRenameTransactionManager (×1): **to the Inbox** as NtRenameTransactionManager (heisenbug): Native ntdll export that renames a transaction manager (KTM) log file.
+- NtRenameValueKey (×1): not an answer: Not a function I can confirm; registry value renaming is not exposed as a separate native call.
+- NtReplaceKey (×1): **to the Inbox** as NtReplaceKey (race): Native ntdll export that replaces a registry key's hive file on next boot.
+- NtReplacePartitionUnit (×1): **to the Inbox** as NtReplacePartitionUnit (heisenbug): Native ntdll export used for partition unit replacement in the storage stack.
+- NtReplyPort (×1): **to the Inbox** as NtReplyPort (race): Native ntdll export that sends a reply to an LPC port message.
+- NtReplyWaitReceivePort (×1): **to the Inbox** as NtReplyWaitReceivePort (race): Native ntdll export that replies to an LPC message and waits for the next one.
+- NtReplyWaitReceivePortEx (×1): **to the Inbox** as NtReplyWaitReceivePortEx (heisenbug): Native ntdll export, the extended form of NtReplyWaitReceivePort.
+- NtReplyWaitReplyPort (×1): **to the Inbox** as NtReplyWaitReplyPort (heisenbug): Native ntdll export that replies to a port message and waits for a reply on the same port.
+- NtReplyWaitSendChannel (×1): not an answer: Not a function I can confirm as a Windows native export.
+- NtRequestDeviceWakeup (×1): **to the Inbox** as NtRequestDeviceWakeup (heisenbug): Native ntdll export that requests wakeup from a device for power management.
+- NtRequestPort (×1): **to the Inbox** as NtRequestPort (race): Native ntdll export that sends a request message to an LPC port.
+- NtRequestWaitReplyPort (×1): **to the Inbox** as NtRequestWaitReplyPort (race): Native ntdll export that sends an LPC request and waits for the reply.
+- NtRequestWakeupLatency (×1): **to the Inbox** as NtRequestWakeupLatency (heisenbug): Native ntdll export that sets the system wakeup latency requirement for power management.
+- NtResetEvent (×1): **to the Inbox** as NtResetEvent (leak): Native ntdll export that sets an event object to the non-signaled state.
+- NtResetWriteWatch (×1): **to the Inbox** as NtResetWriteWatch (race): Native ntdll export that resets the write-watch state of a memory region.
+- NtRestoreKey (×1): **to the Inbox** as NtRestoreKey (race): Native ntdll export that restores a registry key from a hive file.
+- NtResumeProcess (×1): **to the Inbox** as NtResumeProcess (leak): Native ntdll export that resumes all threads of a process.
+- NtResumeThread (×1): **to the Inbox** as NtResumeThread (leak): Native ntdll export that decrements a thread's suspend count.
+- NtRevertContainerImpersonation (×1): **to the Inbox** as NtRevertContainerImpersonation (heisenbug): Native ntdll export added in Windows 10 for reverting container impersonation.
+- NtRollbackComplete (×1): **to the Inbox** as NtRollbackComplete (heisenbug): Native ntdll export from the Kernel Transaction Manager API family.
+- NtRollbackEnlistment (×1): **to the Inbox** as NtRollbackEnlistment (race): Native ntdll export from the Kernel Transaction Manager API family.
+- NtRollbackSavepointTransaction (×1): **to the Inbox** as NtRollbackSavepointTransaction (heisenbug): Native ntdll export from the Kernel Transaction Manager API family.
+- NtRollbackTransaction (×1): **to the Inbox** as NtRollbackTransaction (race): Native ntdll export that rolls back a KTM transaction.
+- NtRollforwardTransactionManager (×1): **to the Inbox** as NtRollforwardTransactionManager (heisenbug): Native ntdll export from the Kernel Transaction Manager API family.
+- NtSaveKey (×1): **to the Inbox** as NtSaveKey (race): Native ntdll export that saves a registry key to a file.
+- NtSaveKeyEx (×1): **to the Inbox** as NtSaveKeyEx (heisenbug): Native ntdll export that saves a registry key with format flags.
+- NtSaveMergedKeys (×1): **to the Inbox** as NtSaveMergedKeys (heisenbug): Native ntdll export that merges two registry keys into a saved hive file.
+- NtSavepointComplete (×1): **to the Inbox** as NtSavepointComplete (heisenbug): Native ntdll export from the Kernel Transaction Manager API family.
+- NtSavepointTransaction (×1): **to the Inbox** as NtSavepointTransaction (heisenbug): Native ntdll export from the Kernel Transaction Manager API family.
+- NtSecureConnectPort (×1): **to the Inbox** as NtSecureConnectPort (race): Native ntdll export that connects to an LPC port with security context.
+- NtSendWaitReplyChannel (×1): **to the Inbox** as NtSendWaitReplyChannel (heisenbug): Native system call exported through ntdll stubs on Windows 10 and later.
+- NtSerializeBoot (×1): **to the Inbox** as NtSerializeBoot (heisenbug): Native ntdll export added in Windows 8 for boot serialization.
+- NtSetBootEntryOrder (×1): **to the Inbox** as NtSetBootEntryOrder (heisenbug): Native ntdll export that sets the boot manager's entry order.
+- NtSetBootOptions (×1): **to the Inbox** as NtSetBootOptions (heisenbug): Native ntdll export that sets boot options in the boot configuration.
+- NtSetCachedSigningLevel (×1): **to the Inbox** as NtSetCachedSigningLevel (heisenbug): Native ntdll export that caches a file's code-signing level.
+- NtSetContextChannel (×1): **to the Inbox** as NtSetContextChannel (heisenbug): Native system call exported through ntdll stubs on Windows 10 and later.
+- NtSetContextThread (×1): **to the Inbox** as NtSetContextThread (leak): Native ntdll export that sets a thread's register context.
+- NtSetDebugFilterState (×1): **to the Inbox** as NtSetDebugFilterState (race): Native ntdll export that sets the state of a DbgPrint component filter.
+- NtSetDefaultHardErrorPort (×1): **to the Inbox** as NtSetDefaultHardErrorPort (heisenbug): Native ntdll.dll export that sets the default hard-error port, undocumented by Microsoft.
+- NtSetDefaultLocale (×1): **to the Inbox** as NtSetDefaultLocale (race): Native ntdll.dll export that sets the default system or user locale.
+- NtSetDefaultUILanguage (×1): **to the Inbox** as NtSetDefaultUILanguage (race): Native ntdll.dll export that sets the default UI language.
+- NtSetDriverEntryOrder (×1): **to the Inbox** as NtSetDriverEntryOrder (heisenbug): Native ntdll.dll export that sets the load order of driver service entries.
+- NtSetEaFile (×1): **to the Inbox** as NtSetEaFile (race): Native ntdll.dll export that sets extended attributes on a file handle.
+- NtSetEvent (×1): **to the Inbox** as NtSetEvent (npe): Native ntdll.dll export underlying the Win32 SetEvent call.
+- NtSetEventBoostPriority (×1): **to the Inbox** as NtSetEventBoostPriority (heisenbug): Native ntdll.dll export that boosts the priority of a thread waiting on an event.
+- NtSetHighEventPair (×1): **to the Inbox** as NtSetHighEventPair (heisenbug): Native ntdll.dll export for signalling the high half of an event pair.
+- NtSetHighWaitLowEventPair (×1): **to the Inbox** as NtSetHighWaitLowEventPair (heisenbug): Native ntdll.dll export for the high-wait/low-event pair synchronization primitive.
+- NtSetHighWaitLowThread (×1): **to the Inbox** as NtSetHighWaitLowThread (heisenbug): Native ntdll.dll export used to set a thread's high-wait/low-thread state.
+- NtSetIRTimer (×1): **to the Inbox** as NtSetIRTimer (heisenbug): Native ntdll.dll export that sets an interrupt-related timer.
+- NtSetInformationDebugObject (×1): **to the Inbox** as NtSetInformationDebugObject (heisenbug): Native ntdll.dll export that sets information on a debug object.
+- NtSetInformationEnlistment (×1): **to the Inbox** as NtSetInformationEnlistment (heisenbug): Native ntdll.dll export that sets information on a TxF enlistment.
+- NtSetInformationFile (×1): **to the Inbox** as NtSetInformationFile (leak): Native ntdll.dll export underlying Win32 calls like SetFileInformationByHandle and SetFilePointer.
+- NtSetInformationJobObject (×1): **to the Inbox** as NtSetInformationJobObject (race): Native ntdll.dll export underlying the Win32 SetInformationJobObject call.
+- NtSetInformationKey (×1): **to the Inbox** as NtSetInformationKey (race): Native ntdll.dll export that sets information on a registry key.
+- NtSetInformationObject (×1): **to the Inbox** as NtSetInformationObject (race): Native ntdll.dll export that sets generic information on any object handle.
+- NtSetInformationProcess (×1): **to the Inbox** as NtSetInformationProcess (leak): Native ntdll.dll export underlying the Win32 SetProcessInformation family.
+- NtSetInformationResourceManager (×1): **to the Inbox** as NtSetInformationResourceManager (heisenbug): Native ntdll.dll export that sets information on a TxF resource manager.
+- NtSetInformationSymbolicLink (×1): **to the Inbox** as NtSetInformationSymbolicLink (heisenbug): Native ntdll.dll export that sets information on a symbolic link object.
+- NtSetInformationThread (×1): **to the Inbox** as NtSetInformationThread (leak): Native ntdll.dll export underlying the Win32 SetThreadInformation family.
+- NtSetInformationToken (×1): **to the Inbox** as NtSetInformationToken (race): Native ntdll.dll export underlying the Win32 SetTokenInformation call.
+- NtSetInformationTransaction (×1): **to the Inbox** as NtSetInformationTransaction (heisenbug): Native ntdll.dll export that sets information on a TxF transaction.
+- NtSetInformationTransactionManager (×1): **to the Inbox** as NtSetInformationTransactionManager (heisenbug): Native ntdll.dll export that sets information on a TxF transaction manager.
+- NtSetInformationVirtualMemory (×1): **to the Inbox** as NtSetInformationVirtualMemory (race): Native ntdll.dll export underlying the Win32 SetProcessInformation memory-management calls.
+- NtSetInformationWorkerFactory (×1): **to the Inbox** as NtSetInformationWorkerFactory (heisenbug): Native ntdll export that sets worker factory information.
+- NtSetIntervalProfile (×1): **to the Inbox** as NtSetIntervalProfile (race): Native ntdll export that sets the profiling interval.
+- NtSetIoCompletion (×1): **to the Inbox** as NtSetIoCompletion (leak): Native ntdll export that posts a completion packet to an I/O completion port.
+- NtSetIoCompletionEx (×1): **to the Inbox** as NtSetIoCompletionEx (race): Native ntdll export, the extended variant of NtSetIoCompletion.
+- NtSetLdtEntries (×1): **to the Inbox** as NtSetLdtEntries (race): Native ntdll export that sets local descriptor table entries.
+- NtSetLowEventPair (×1): **to the Inbox** as NtSetLowEventPair (heisenbug): Native ntdll export for signalling the low half of an event pair.
+- NtSetLowWaitHighEventPair (×1): **to the Inbox** as NtSetLowWaitHighEventPair (heisenbug): Native ntdll export for the low-set, high-wait event pair operation.
+- NtSetLowWaitHighThread (×1): **to the Inbox** as NtSetLowWaitHighThread (heisenbug): Native ntdll export used for the low-wait/high-thread event pair operation.
+- NtSetQuotaInformationFile (×1): **to the Inbox** as NtSetQuotaInformationFile (race): Native ntdll export that sets disk quota information for a file.
+- NtSetSecurityObject (×1): **to the Inbox** as NtSetSecurityObject (leak): Native ntdll export that sets the security descriptor of an object.
+- NtSetSystemEnvironmentValue (×1): **to the Inbox** as NtSetSystemEnvironmentValue (race): Native ntdll export that sets a firmware environment variable.
+- NtSetSystemEnvironmentValueEx (×1): **to the Inbox** as NtSetSystemEnvironmentValueEx (race): Native ntdll export, the extended firmware environment variable setter.
+- NtSetSystemInformation (×1): **to the Inbox** as NtSetSystemInformation (leak): Native ntdll export that sets various system-wide information classes.
+- NtSetSystemPowerState (×1): **to the Inbox** as NtSetSystemPowerState (race): Native ntdll export that requests a system power state transition.
+- NtSetSystemTime (×1): **to the Inbox** as NtSetSystemTime (npe): Native ntdll export that sets the system clock.
+- NtSetThreadExecutionState (×1): **to the Inbox** as NtSetThreadExecutionState (leak): Native ntdll export backing the documented SetThreadExecutionState.
+- NtSetTimer (×1): **to the Inbox** as NtSetTimer (npe): Native ntdll export that starts a waitable timer.
+- NtSetTimer2 (×1): **to the Inbox** as NtSetTimer2 (race): Native ntdll export, the newer timer-setting variant.
+- NtSetTimerEx (×1): **to the Inbox** as NtSetTimerEx (race): Native ntdll export that sets an extended timer.
+- NtSetTimerResolution (×1): **to the Inbox** as NtSetTimerResolution (leak): Native ntdll export that sets the system timer resolution.
+- NtSetUuidSeed (×1): **to the Inbox** as NtSetUuidSeed (heisenbug): Native ntdll export that sets the UUID generator seed.
+- NtSetValueKey (×1): **to the Inbox** as NtSetValueKey (npe): Native ntdll export that writes a registry value.
+- NtSetVolumeInformationFile (×1): **to the Inbox** as NtSetVolumeInformationFile (race): Native ntdll export that sets volume information.
+- NtSetWnfProcessNotificationEvent (×1): **to the Inbox** as NtSetWnfProcessNotificationEvent (heisenbug): Native ntdll export that sets a WNF process notification event.
+- NtShutdownSystem (×1): **to the Inbox** as NtShutdownSystem (npe): Native ntdll export that shuts down or restarts the system.
+- NtShutdownWorkerFactory (×1): **to the Inbox** as NtShutdownWorkerFactory (heisenbug): Exported by ntdll.dll as a native worker-factory (thread pool) call.
+- NtSignalAndWaitForSingleObject (×1): **to the Inbox** as NtSignalAndWaitForSingleObject (race): Exported by ntdll.dll as the native counterpart of SignalObjectAndWait.
+- NtSinglePhaseReject (×1): **to the Inbox** as NtSinglePhaseReject (heisenbug): Exported by ntdll.dll for transaction-manager single-phase rejection.
+- NtStartProfile (×1): **to the Inbox** as NtStartProfile (heisenbug): Exported by ntdll.dll to start a profiling object.
+- NtStartTm (×1): **to the Inbox** as NtStartTm (heisenbug): Exported by ntdll.dll to start the Transaction Manager.
+- NtStopProfile (×1): **to the Inbox** as NtStopProfile (heisenbug): Exported by ntdll.dll to stop a profiling object.
+- NtSubscribeWnfStateChange (×1): **to the Inbox** as NtSubscribeWnfStateChange (heisenbug): Exported by ntdll.dll as part of the undocumented WNF state notification API.
+- NtSuspendProcess (×1): **to the Inbox** as NtSuspendProcess (leak): Exported by ntdll.dll; the native counterpart of suspending all threads in a process.
+- NtSuspendThread (×1): **to the Inbox** as NtSuspendThread (leak): Exported by ntdll.dll; the native counterpart of SuspendThread.
+- NtSystemDebugControl (×1): **to the Inbox** as NtSystemDebugControl (heisenbug): Exported by ntdll.dll for system debugging control requests.
+- NtTerminateJobObject (×1): **to the Inbox** as NtTerminateJobObject (heisenbug): Exported by ntdll.dll; the native counterpart of TerminateJobObject.
+- NtTerminateProcess (×1): **to the Inbox** as NtTerminateProcess (race): Exported by ntdll.dll; the native counterpart of TerminateProcess.
+- NtTerminateThread (×1): **to the Inbox** as NtTerminateThread (leak): Exported by ntdll.dll; the native counterpart of TerminateThread.
+- NtTestAlert (×1): **to the Inbox** as NtTestAlert (heisenbug): Exported by ntdll.dll to test and deliver pending APCs to the current thread.
+- NtThawRegistry (×1): **to the Inbox** as NtThawRegistry (heisenbug): Exported by ntdll.dll to thaw the registry after a freeze.
+- NtThawTransactions (×1): **to the Inbox** as NtThawTransactions (heisenbug): Exported by ntdll.dll to thaw transactions after a freeze.
+- NtTraceControl (×1): **to the Inbox** as NtTraceControl (heisenbug): Exported by ntdll.dll as the native ETW trace control call.
+- NtTraceEvent (×1): **to the Inbox** as NtTraceEvent (heisenbug): Exported by ntdll.dll as the native ETW event tracing call.
+- NtTranslateFilePath (×1): **to the Inbox** as NtTranslateFilePath (heisenbug): Exported by ntdll.dll to translate file path formats.
+- NtUmsThreadYield (×1): **to the Inbox** as NtUmsThreadYield (heisenbug): Exported by ntdll.dll for yielding a User-Mode Scheduling thread.
+- NtUnloadDriver (×1): **to the Inbox** as NtUnloadDriver (leak): Exported by ntdll.dll; the native counterpart of unloading a kernel driver service.
+- NtUnloadKey (×1): **to the Inbox** as NtUnloadKey (leak): Exported by ntdll.dll; the native counterpart of RegUnLoadKey.
+- NtUnloadKey2 (×1): **to the Inbox** as NtUnloadKey2 (heisenbug): Exported by ntdll.dll as a registry hive unload variant.
+- NtUnloadKeyEx (×1): **to the Inbox** as NtUnloadKeyEx (heisenbug): Exported by ntdll.dll as an extended registry hive unload call.
+- NtUnlockFile (×1): **to the Inbox** as NtUnlockFile (race): Exported by ntdll.dll; the native counterpart of UnlockFile.
+- NtUnlockVirtualMemory (×1): **to the Inbox** as NtUnlockVirtualMemory (heisenbug): Native ntdll export that unlocks pages locked by NtLockVirtualMemory.
+- NtUnmapViewOfSection (×1): **to the Inbox** as NtUnmapViewOfSection (leak): Native ntdll export that unmaps a section view from a process's address space.
+- NtUnmapViewOfSectionEx (×1): **to the Inbox** as NtUnmapViewOfSectionEx (heisenbug): Native ntdll export added in Windows 10 that unmaps a section view with extra flags.
+- NtUnsubscribeWnfStateChange (×1): **to the Inbox** as NtUnsubscribeWnfStateChange (heisenbug): Native ntdll export that cancels a Windows Notification Facility subscription.
+- NtUpdateWnfStateData (×1): **to the Inbox** as NtUpdateWnfStateData (heisenbug): Native ntdll export that writes data to a WNF state name.
+- NtVdmControl (×1): **to the Inbox** as NtVdmControl (heisenbug): Native ntdll export used to control virtual DOS machine (VDM) operations.
+- NtVdmStartExecution (×1): not an answer: Not a known exported Windows native or Win32 function; VDM control goes through NtVdmControl.
+- NtW32Call (×1): **to the Inbox** as NtW32Call (heisenbug): Native ntdll export used to dispatch win32k user-mode callback calls.
+- NtWaitForAlertByThreadId (×1): **to the Inbox** as NtWaitForAlertByThreadId (heisenbug): Native ntdll export (Windows 8+) that waits for an alert delivered to a thread.
+- NtWaitForDebugEvent (×1): **to the Inbox** as NtWaitForDebugEvent (race): Native ntdll export that waits for a debugging event from a debugged process.
+- NtWaitForKeyedEvent (×1): **to the Inbox** as NtWaitForKeyedEvent (race): Native ntdll export that waits on a keyed event, used internally by critical sections.
+- NtWaitForMultipleObjects (×1): **to the Inbox** as NtWaitForMultipleObjects (leak): Native ntdll export that waits on several kernel objects at once.
+- NtWaitForMultipleObjects32 (×1): **to the Inbox** as NtWaitForMultipleObjects32 (heisenbug): WOW64 ntdll export that handles 32-bit WaitForMultipleObjects calls.
+- NtWaitForProcessMutant (×1): not an answer: No known Windows native or Win32 export by this name.
+- NtWaitForSingleObject (×1): **to the Inbox** as NtWaitForSingleObject (npe): Native ntdll export that waits on a single kernel object; the native counterpart of WaitForSingleObject.
+- NtWaitForWnfNotifications (×1): not an answer: Not a confirmed exported Windows native function; WNF waits are not known under this name.
+- NtWaitForWorkViaWorkerFactory (×1): **to the Inbox** as NtWaitForWorkViaWorkerFactory (heisenbug): Native ntdll export used by worker threads of the thread pool worker factory.
+- NtWaitHighEventPair (×1): **to the Inbox** as NtWaitHighEventPair (heisenbug): Native ntdll export that waits on the high side of an event pair.
+- NtWaitLowEventPair (×1): **to the Inbox** as NtWaitLowEventPair (heisenbug): Native ntdll export that waits on the low side of an event pair.
+- NtWorkerFactoryWorkerReady (×1): **to the Inbox** as NtWorkerFactoryWorkerReady (heisenbug): Native ntdll export that signals a thread pool worker thread is ready.
+- NtWow64AllocateVirtualMemory64 (×1): **to the Inbox** as NtWow64AllocateVirtualMemory64 (heisenbug): Native ntdll WOW64 export that allocates virtual memory in a 64-bit process from 32-bit code.
+- NtWow64CallFunction64 (×1): **to the Inbox** as NtWow64CallFunction64 (heisenbug): Native ntdll WOW64 export that transitions a 32-bit call into 64-bit code.
+- NtWow64CsrAllocateCaptureBuffer (×1): **to the Inbox** as NtWow64CsrAllocateCaptureBuffer (heisenbug): Native ntdll WOW64 export for allocating CSR capture buffers.
+- NtWow64CsrAllocateMessagePointer (×1): **to the Inbox** as NtWow64CsrAllocateMessagePointer (heisenbug): Native ntdll WOW64 export for allocating CSR message pointers.
+- NtWow64CsrCaptureMessageBuffer (×1): **to the Inbox** as NtWow64CsrCaptureMessageBuffer (heisenbug): Native ntdll WOW64 export for capturing CSR message buffers.
+- NtWow64CsrCaptureMessageString (×1): **to the Inbox** as NtWow64CsrCaptureMessageString (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the native counterpart of CsrCaptureMessageString.
+- NtWow64CsrClientCallServer (×1): **to the Inbox** as NtWow64CsrClientCallServer (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, forwarding to the CSR client call path.
+- NtWow64CsrClientConnectToServer (×1): **to the Inbox** as NtWow64CsrClientConnectToServer (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of CsrClientConnectToServer.
+- NtWow64CsrFreeCaptureBuffer (×1): **to the Inbox** as NtWow64CsrFreeCaptureBuffer (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of CsrFreeCaptureBuffer.
+- NtWow64CsrGetProcessId (×1): **to the Inbox** as NtWow64CsrGetProcessId (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of CsrGetProcessId.
+- NtWow64CsrIdentifyAlertableThread (×1): **to the Inbox** as NtWow64CsrIdentifyAlertableThread (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of CsrIdentifyAlertableThread.
+- NtWow64CsrNewThread (×1): **to the Inbox** as NtWow64CsrNewThread (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of CsrNewThread.
+- NtWow64CsrSetPriorityClass (×1): **to the Inbox** as NtWow64CsrSetPriorityClass (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of CsrSetPriorityClass.
+- NtWow64CsrVerifyRegion (×1): **to the Inbox** as NtWow64CsrVerifyRegion (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of CsrVerifyRegion.
+- NtWow64DebuggerCall (×1): **to the Inbox** as NtWow64DebuggerCall (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 debugging support.
+- NtWow64GetCurrentProcessorNumberEx (×1): **to the Inbox** as NtWow64GetCurrentProcessorNumberEx (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of GetCurrentProcessorNumberEx.
+- NtWow64GetNativeSystemInformation (×1): **to the Inbox** as NtWow64GetNativeSystemInformation (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of NtQuerySystemInformation.
+- NtWow64InterlockedPopEntrySList (×1): **to the Inbox** as NtWow64InterlockedPopEntrySList (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of InterlockedPopEntrySList.
+- NtWow64IsProcessorFeaturePresent (×1): **to the Inbox** as NtWow64IsProcessorFeaturePresent (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, the WOW64 variant of IsProcessorFeaturePresent.
+- NtWow64QueryInformationProcess64 (×1): **to the Inbox** as NtWow64QueryInformationProcess64 (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, querying 64-bit process information from 32-bit callers.
+- NtWow64QueryVirtualMemory64 (×1): **to the Inbox** as NtWow64QueryVirtualMemory64 (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, querying 64-bit virtual memory from 32-bit callers.
+- NtWow64ReadVirtualMemory64 (×1): **to the Inbox** as NtWow64ReadVirtualMemory64 (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, reading 64-bit process memory from 32-bit callers.
+- NtWow64WriteVirtualMemory64 (×1): **to the Inbox** as NtWow64WriteVirtualMemory64 (heisenbug): Exported by the 64-bit ntdll.dll for WOW64 use, writing 64-bit process memory from 32-bit callers.
+- NtWriteFile (×1): **to the Inbox** as NtWriteFile (npe): The native ntdll export underlying WriteFile, documented in the Windows Native API references.
+- NtWriteFileGather (×1): **to the Inbox** as NtWriteFileGather (race): A native ntdll export for scatter-gather file writes, documented in Native API references.
+- NtWriteRequestData (×1): **to the Inbox** as NtWriteRequestData (race): A native ntdll export for LPC message data writes, documented in Native API references.
+- NtWriteVirtualMemory (×1): **to the Inbox** as NtWriteVirtualMemory (npe): The native ntdll export underlying WriteProcessMemory, documented in Native API references.
+- NtYieldExecution (×1): **to the Inbox** as NtYieldExecution (leak): A native ntdll export that yields the current thread's execution, documented in Native API references.
+- NtdllDefWindowProc_A (×1): **to the Inbox** as NtdllDefWindowProc_A (heisenbug): An ntdll.dll export that wraps DefWindowProc for ANSI callers, used internally by user32.
+- NtdllDefWindowProc_W (×1): **to the Inbox** as NtdllDefWindowProc_W (heisenbug): An ntdll.dll export that wraps DefWindowProc for Unicode callers, used internally by user32.
+- NtdllDialogWndProc_A (×1): **to the Inbox** as NtdllDialogWndProc_A (heisenbug): Undocumented export of ntdll.dll used by the dialog manager's window procedure, ANSI variant.
+- NtdllDialogWndProc_W (×1): **to the Inbox** as NtdllDialogWndProc_W (heisenbug): Undocumented export of ntdll.dll used by the dialog manager's window procedure, Unicode variant.
+- OT_32ThkLSF (×1): not an answer: Not a function I can confirm as a Windows system export.
+- PfxFindPrefix (×1): **to the Inbox** as PfxFindPrefix (heisenbug): Kernel prefix-table routine exported by the NT kernel and documented in the WDK.
+- PfxInitialize (×1): **to the Inbox** as PfxInitialize (heisenbug): Kernel prefix-table routine exported by the NT kernel and documented in the WDK.
+- PfxInsertPrefix (×1): **to the Inbox** as PfxInsertPrefix (heisenbug): Kernel prefix-table routine exported by the NT kernel and documented in the WDK.
+- PfxRemovePrefix (×1): **to the Inbox** as PfxRemovePrefix (heisenbug): Kernel prefix-table routine exported by the NT kernel and documented in the WDK.
+- PrivateFreeLibrary (×1): not an answer: Not a function I can confirm as a Windows system export.
+- PrivateLoadLibrary (×1): not an answer: Not a function I can confirm as a Windows system export.
+- PropertyLengthAsVariant (×1): not an answer: Not a function I can confirm as a Windows API export.
+- PssNtCaptureSnapshot (×1): **to the Inbox** as PssNtCaptureSnapshot (heisenbug): Native process-snapshot export of ntdll.dll, the NT counterpart of the documented PssCaptureSnapshot.
+- PssNtDuplicateSnapshot (×1): **to the Inbox** as PssNtDuplicateSnapshot (heisenbug): Native process-snapshot export of ntdll.dll for the Pss snapshot API.
+- PssNtFreeRemoteSnapshot (×1): **to the Inbox** as PssNtFreeRemoteSnapshot (heisenbug): Native process-snapshot export of ntdll.dll for the Pss snapshot API.
+- PssNtFreeSnapshot (×1): **to the Inbox** as PssNtFreeSnapshot (heisenbug): Native process-snapshot export of ntdll.dll for the Pss snapshot API.
+- PssNtFreeWalkMarker (×1): **to the Inbox** as PssNtFreeWalkMarker (heisenbug): Native process-snapshot export of ntdll.dll for the Pss snapshot API.
+- PssNtQuerySnapshot (×1): **to the Inbox** as PssNtQuerySnapshot (heisenbug): Native process-snapshot export of ntdll.dll for the Pss snapshot API.
+- PssNtValidateDescriptor (×1): **to the Inbox** as PssNtValidateDescriptor (heisenbug): Native process-snapshot export of ntdll.dll for the Pss snapshot API.
+- PssNtWalkSnapshot (×1): **to the Inbox** as PssNtWalkSnapshot (heisenbug): Native process-snapshot export of ntdll.dll for the Pss snapshot API.
+- QT_Thunk (×1): not an answer: Thunk helper whose export location I cannot confirm, so I cannot verify it as a system export.
+- QT_ThunkPrime (×1): not an answer: Thunk helper whose export location I cannot confirm, so I cannot verify it as a system export.
+- ReinitializeCriticalSection (×1): not an answer: No such function; the real one is InitializeCriticalSection.
+- ReleaseThunkLock (×1): not an answer: Not a function I can confirm as a Windows system export.
+- ResCCloseRuntimeView (×1): not an answer: Not a function I can confirm as a Windows system export.
+- ResCCompareCacheIDs (×1): not an answer: Not a function I can confirm as a Windows system export.
+- ResCCreateCultureMap (×1): not an answer: Not a function I can confirm as a Windows system export.
+- ResCCreateDefaultCultureMap (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCCreateRuntimeView (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryCreateAndPopulate (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryCreateMapping (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryFree (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetBaseFolder (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetEntry (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetEntryCopy (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetEntryEx (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetEntryExCopy (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetEntryIndex (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetEntryIndexEx (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetFirstEntry (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetFirstEntryIndex (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetSegmentIndex (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryGetSegmentName (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryLoadFixedSize (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCDirectoryOpenMapping (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCFreeCultureMap (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCGetCacheIndices (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCGetCultureID (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCGetCultureIndex (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCGetCultureName (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCGetHighestCacheIndex (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCGetHighestConsecutiveCacheIndex (×1): not an answer: I can't confirm this is exported by a Windows system DLL; the ResC naming suggests internal resource-manager symbols.
+- ResCGetIndexedName (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCGetName (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCGetRegistryBaseFolder (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCGetRegistryConfig (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCGetRegistryLatestIndex (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCGetRegistryMappingPrefix (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCGetRegistryStatus (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCGetSubIndexedName (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCInitRuntimeView (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCInitRuntimeViewEx (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCKeDirectoryOpenMapping (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCKeGetBaseFolder (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCKeGetCacheIndices (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCKeInitRuntimeViewEx (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCKeSegmentOpenMapping (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCLoadCultureMap (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCOpenRegistryKey (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCOpenRuntimeView (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCReleaseInitMutex (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCReloadCultureMap (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCRequestInitMutex (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCRuntimeGetAnySegmentData (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCRuntimeGetCultureID (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCRuntimeGetEntryData (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCRuntimeGetEntryDataEx (×1): not an answer: I cannot verify this as an exported Windows API function, so I am treating it as unconfirmed.
+- ResCRuntimeGetResourceData (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCRuntimeGetResourceDataEx (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCRuntimeGetResourceDataForCulture (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCRuntimeGetSegmentData (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCRuntimeGetSegmentDataEx (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCRuntimeViewLoadCultureMap (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSaveRegistryBaseFolder (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSaveRegistryConfig (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSaveRegistryLatestIndex (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSaveRegistryStatus (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSegmentCreateAndPopulate (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSegmentCreateMapping (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSegmentFree (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSegmentGetData (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSegmentLoadFixedSize (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSegmentOpenMapping (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSegmentReserveMapping (×1): not an answer: Could not confirm this as an exported Windows API function.
+- ResCSetCacheSecurityType (×1): not an answer: Could not confirm this as an exported Windows API function.
+- RestoreEm87Context (×1): **to the Inbox** as RestoreEm87Context (heisenbug): Internal x87 emulation context-restore routine exported by ntdll.
+- RestoreThunkLock (×1): **to the Inbox** as RestoreThunkLock (heisenbug): Internal thunk-lock routine exported by ntdll/kernel32 for 16-bit thunking.
+- RtlAbortRXact (×1): **to the Inbox** as RtlAbortRXact (race): Registry transaction abort function exported by ntdll.
+- RtlAbsoluteToSelfRelativeSD (×1): **to the Inbox** as RtlAbsoluteToSelfRelativeSD (leak): Documented Microsoft function that converts absolute to self-relative security descriptors, exported by ntdll.
+- RtlAcquirePebLock (×1): **to the Inbox** as RtlAcquirePebLock (race): Process Environment Block lock function exported by ntdll.
+- RtlAcquirePrivilege (×1): **to the Inbox** as RtlAcquirePrivilege (leak): Privilege-acquisition function exported by ntdll.
+- RtlAcquireReleaseSRWLockExclusive (×1): **to the Inbox** as RtlAcquireReleaseSRWLockExclusive (heisenbug): Undocumented SRW lock helper exported by ntdll.
+- RtlAcquireResourceExclusive (×1): **to the Inbox** as RtlAcquireResourceExclusive (race): Native ntdll export for acquiring an ERESOURCE lock exclusively.
+- RtlAcquireResourceShared (×1): **to the Inbox** as RtlAcquireResourceShared (race): Native ntdll export for acquiring an ERESOURCE lock in shared mode.
+- RtlAcquireSRWLockExclusive (×1): **to the Inbox** as RtlAcquireSRWLockExclusive (race): Native ntdll export that acquires a slim reader/writer lock exclusively.
+- RtlAcquireSRWLockShared (×1): **to the Inbox** as RtlAcquireSRWLockShared (race): Native ntdll export that acquires a slim reader/writer lock in shared mode.
+- RtlActivateActivationContext (×1): **to the Inbox** as RtlActivateActivationContext (heisenbug): Native ntdll export that activates a side-by-side activation context.
+- RtlActivateActivationContextEx (×1): **to the Inbox** as RtlActivateActivationContextEx (heisenbug): Native ntdll export, extended variant of activation context activation.
+- RtlActivateActivationContextUnsafeFast (×1): **to the Inbox** as RtlActivateActivationContextUnsafeFast (heisenbug): Native ntdll export, fast unsafe variant of activation context activation.
+- RtlAddAccessAllowedAce (×1): **to the Inbox** as RtlAddAccessAllowedAce (leak): Documented Microsoft function that appends an access-allowed ACE to an ACL.
+- RtlAddAccessAllowedAceEx (×1): **to the Inbox** as RtlAddAccessAllowedAceEx (leak): Documented Microsoft function that appends an access-allowed ACE with inheritance flags.
+- RtlAddAccessAllowedObjectAce (×1): **to the Inbox** as RtlAddAccessAllowedObjectAce (leak): Documented Microsoft function that appends an access-allowed object ACE to an ACL.
+- RtlAddAccessDeniedAce (×1): **to the Inbox** as RtlAddAccessDeniedAce (leak): Documented Microsoft function that appends an access-denied ACE to an ACL.
+- RtlAddAccessDeniedAceEx (×1): **to the Inbox** as RtlAddAccessDeniedAceEx (leak): Documented Microsoft function that appends an access-denied ACE with inheritance flags.
+- RtlAddAccessDeniedObjectAce (×1): **to the Inbox** as RtlAddAccessDeniedObjectAce (leak): Documented Microsoft function that appends an access-denied object ACE to an ACL.
+- RtlAddAce (×1): **to the Inbox** as RtlAddAce (race): Native ntdll export that appends an arbitrary ACE to an ACL.
+- RtlAddActionToRXact (×1): **to the Inbox** as RtlAddActionToRXact (heisenbug): Native ntdll export from the RXact transaction API.
+- RtlAddAtomToAtomTable (×1): **to the Inbox** as RtlAddAtomToAtomTable (heisenbug): Native ntdll export that adds a string to an atom table.
+- RtlAddAttributeActionToRXact (×1): **to the Inbox** as RtlAddAttributeActionToRXact (heisenbug): Native ntdll export from the RXact transaction API.
+- RtlAddAuditAccessAce (×1): **to the Inbox** as RtlAddAuditAccessAce (leak): Documented Microsoft function that appends a system-audit ACE to an ACL.
+- RtlAddAuditAccessAceEx (×1): **to the Inbox** as RtlAddAuditAccessAceEx (leak): Documented Microsoft function that appends a system-audit ACE with inheritance flags.
+- RtlAddAuditAccessObjectAce (×1): **to the Inbox** as RtlAddAuditAccessObjectAce (leak): Documented Microsoft function that appends a system-audit object ACE to an ACL.
+- RtlAddCompoundAce (×1): **to the Inbox** as RtlAddCompoundAce (race): Native ntdll export that appends a compound ACE to an ACL.
+- RtlAddFunctionTable (×1): **to the Inbox** as RtlAddFunctionTable (race): Documented Microsoft function that registers x64 dynamic exception-handling function tables.
+- RtlAddGrowableFunctionTable (×1): **to the Inbox** as RtlAddGrowableFunctionTable (heisenbug): Native ntdll export that registers a growable dynamic function table.
+- RtlAddIntegrityLabelToBoundaryDescriptor (×1): **to the Inbox** as RtlAddIntegrityLabelToBoundaryDescriptor (heisenbug): Documented Microsoft function that adds an integrity label to a boundary descriptor.
+- RtlAddMandatoryAce (×1): **to the Inbox** as RtlAddMandatoryAce (race): Native ntdll export that appends a mandatory label ACE to an ACL.
+- RtlAddProcessTrustLabelAce (×1): **to the Inbox** as RtlAddProcessTrustLabelAce (heisenbug): Exported by ntdll.dll for adding process trust label ACEs to an ACL.
+- RtlAddRange (×1): **to the Inbox** as RtlAddRange (heisenbug): Exported by ntdll.dll; documented in the WDK as part of the range-list API.
+- RtlAddRefActivationContext (×1): **to the Inbox** as RtlAddRefActivationContext (heisenbug): Exported by ntdll.dll for incrementing an activation context's reference count.
+- RtlAddRefMemoryStream (×1): **to the Inbox** as RtlAddRefMemoryStream (heisenbug): Exported by ntdll.dll as part of its memory stream helper functions.
+- RtlAddResourceAttributeAce (×1): **to the Inbox** as RtlAddResourceAttributeAce (heisenbug): Exported by ntdll.dll for adding resource attribute ACEs to an ACL.
+- RtlAddSIDToBoundaryDescriptor (×1): **to the Inbox** as RtlAddSIDToBoundaryDescriptor (heisenbug): Exported by ntdll.dll for adding a SID to a boundary descriptor.
+- RtlAddScopedPolicyIDAce (×1): **to the Inbox** as RtlAddScopedPolicyIDAce (heisenbug): Exported by ntdll.dll for adding scoped policy ID ACEs to an ACL.
+- RtlAddVectoredContinueHandler (×1): **to the Inbox** as RtlAddVectoredContinueHandler (race): Exported by ntdll.dll; the native counterpart of AddVectoredContinueHandler.
+- RtlAddVectoredExceptionHandler (×1): **to the Inbox** as RtlAddVectoredExceptionHandler (race): Exported by ntdll.dll; the native counterpart of AddVectoredExceptionHandler.
+- RtlAddressInSectionTable (×1): **to the Inbox** as RtlAddressInSectionTable (heisenbug): Exported by ntdll.dll for checking whether an address falls within a section table.
+- RtlAdjustPrivilege (×1): **to the Inbox** as RtlAdjustPrivilege (race): Exported by ntdll.dll for enabling or disabling a privilege in the current process or thread.
+- RtlAllocateActivationContextStack (×1): **to the Inbox** as RtlAllocateActivationContextStack (heisenbug): Exported by ntdll.dll for allocating an activation context stack.
+- RtlAllocateAndInitializeSid (×1): **to the Inbox** as RtlAllocateAndInitializeSid (race): Exported by ntdll.dll; the native counterpart of AllocateAndInitializeSid.
+- RtlAllocateAndInitializeSidEx (×1): **to the Inbox** as RtlAllocateAndInitializeSidEx (heisenbug): Exported by ntdll.dll as the extended variant that accepts a SID with sub-authorities.
+- RtlAllocateHandle (×1): **to the Inbox** as RtlAllocateHandle (heisenbug): Exported by ntdll.dll for allocating an entry in a handle table.
+- RtlAllocateHeap (×1): **to the Inbox** as RtlAllocateHeap (npe): Exported by ntdll.dll; the native heap allocation function behind HeapAlloc.
+- RtlAllocateMemoryBlockLookaside (×1): **to the Inbox** as RtlAllocateMemoryBlockLookaside (heisenbug): Exported by ntdll.dll for allocating a block from a memory block lookaside list.
+- RtlAllocateMemoryZone (×1): **to the Inbox** as RtlAllocateMemoryZone (heisenbug): Exported by ntdll.dll for allocating a block from a memory zone.
+- RtlAllocateWnfSerializationGroup (×1): **to the Inbox** as RtlAllocateWnfSerializationGroup (heisenbug): Exported by ntdll.dll for allocating a WNF serialization group.
+- RtlAnalyzeProfile (×1): not an answer: Not confidently recognised as an exported Windows API function.
+- RtlAnsiCharToUnicodeChar (×1): **to the Inbox** as RtlAnsiCharToUnicodeChar (heisenbug): Exported by ntdll.dll for converting an ANSI character pointer to a Unicode character.
+- RtlAnsiStringToUnicodeSize (×1): **to the Inbox** as RtlAnsiStringToUnicodeSize (heisenbug): Exported by ntdll.dll and documented in the WDK for computing the Unicode size of an ANSI string.
+- RtlAnsiStringToUnicodeString (×1): **to the Inbox** as RtlAnsiStringToUnicodeString (race): Exported by ntdll.dll and documented in the WDK for converting an ANSI string to a Unicode string.
+- RtlAppendAsciizToString (×1): **to the Inbox** as RtlAppendAsciizToString (heisenbug): Exported by ntdll.dll and documented in the WDK for appending a C string to a counted string.
+- RtlAppendPathElement (×1): **to the Inbox** as RtlAppendPathElement (heisenbug): Exported by ntdll.dll for appending a path element to a path string.
+- RtlAppendStringToString (×1): **to the Inbox** as RtlAppendStringToString (leak): Exported by ntdll.dll as a string-append routine for ANSI strings.
+- RtlAppendUnicodeStringToString (×1): **to the Inbox** as RtlAppendUnicodeStringToString (leak): Exported by ntdll.dll for appending one UNICODE_STRING to another.
+- RtlAppendUnicodeToString (×1): **to the Inbox** as RtlAppendUnicodeToString (npe): Exported by ntdll.dll for appending a wide-character string to a UNICODE_STRING.
+- RtlApplicationVerifierStop (×1): **to the Inbox** as RtlApplicationVerifierStop (race): Exported by ntdll.dll and used by Application Verifier to halt on a detected fault.
+- RtlApplyRXact (×1): **to the Inbox** as RtlApplyRXact (heisenbug): Exported by ntdll.dll for applying a registry transaction (RXACT) to the registry.
+- RtlApplyRXactNoFlush (×1): **to the Inbox** as RtlApplyRXactNoFlush (heisenbug): Exported by ntdll.dll as the no-flush variant of the RXACT apply routine.
+- RtlAppxIsFileOwnedByTrustedInstaller (×1): **to the Inbox** as RtlAppxIsFileOwnedByTrustedInstaller (race): Exported by ntdll.dll in Windows 8 and later to check TrustedInstaller ownership of a file.
+- RtlAreAllAccessesGranted (×1): **to the Inbox** as RtlAreAllAccessesGranted (leak): Exported by ntdll.dll as a test that all requested access bits are granted.
+- RtlAreAnyAccessesGranted (×1): **to the Inbox** as RtlAreAnyAccessesGranted (leak): Exported by ntdll.dll as a test that any requested access bit is granted.
+- RtlAreBitsClear (×1): **to the Inbox** as RtlAreBitsClear (leak): Exported by ntdll.dll to test whether a range of bits in a bitmap is clear.
+- RtlAreBitsSet (×1): **to the Inbox** as RtlAreBitsSet (leak): Exported by ntdll.dll to test whether a range of bits in a bitmap is set.
+- RtlAssert (×1): **to the Inbox** as RtlAssert (npe): Exported by ntdll.dll as the assertion-failure reporting routine.
+- RtlAssert2 (×1): not an answer: Unsure whether this is a real ntdll export.
+- RtlAvlInsertNodeEx (×1): **to the Inbox** as RtlAvlInsertNodeEx (race): Exported by ntdll.dll for inserting a node into an AVL tree.
+- RtlAvlRemoveNode (×1): **to the Inbox** as RtlAvlRemoveNode (race): Exported by ntdll.dll for removing a node from an AVL tree.
+- RtlBarrier (×1): **to the Inbox** as RtlBarrier (race): Exported by ntdll.dll as part of the barrier/memory-ordering support routines.
+- RtlBarrierForDelete (×1): **to the Inbox** as RtlBarrierForDelete (race): Exported by ntdll.dll as a companion barrier routine used before deleting objects.
+- RtlCallbackLpcClient (×1): not an answer: Unsure whether this is a real ntdll export.
+- RtlCancelTimer (×1): not an answer: Unsure whether this is a real ntdll export.
+- RtlCanonicalizeDomainName (×1): **to the Inbox** as RtlCanonicalizeDomainName (race): Exported by ntdll.dll for canonicalizing a DNS domain name string.
+- RtlCapabilityCheck (×1): **to the Inbox** as RtlCapabilityCheck (race): Exported by ntdll.dll in Windows 8 and later for checking app capabilities.
+- RtlCaptureContext (×1): **to the Inbox** as RtlCaptureContext (npe): Exported by ntdll.dll to capture the current CPU register context, widely used in exception and debug code.
+- RtlCaptureStackBackTrace (×1): **to the Inbox** as RtlCaptureStackBackTrace (npe): Exported by ntdll.dll and documented by Microsoft for capturing a call stack.
+- RtlCaptureStackContext (×1): not an answer: Unsure whether this is a real ntdll export.
+- RtlCharToInteger (×1): **to the Inbox** as RtlCharToInteger (npe): Exported by ntdll.dll to convert a string to an integer, documented by Microsoft.
+- RtlCheckForOrphanedCriticalSections (×1): **to the Inbox** as RtlCheckForOrphanedCriticalSections (heisenbug): Exported by ntdll.dll for detecting critical sections orphaned by exiting threads.
+- RtlCheckPortableOperatingSystem (×1): **to the Inbox** as RtlCheckPortableOperatingSystem (heisenbug): Exported by ntdll.dll to report whether the OS is running in portable mode.
+- RtlCheckProcessParameters (×1): not an answer: I could not confirm this as an exported Windows API function.
+- RtlCheckSandboxedToken (×1): **to the Inbox** as RtlCheckSandboxedToken (heisenbug): Exported by ntdll.dll to test whether a token is sandboxed.
+- RtlCheckTokenCapability (×1): **to the Inbox** as RtlCheckTokenCapability (race): Exported by ntdll.dll to check whether a token has a given capability SID.
+- RtlCheckTokenMembership (×1): **to the Inbox** as RtlCheckTokenMembership (race): Exported by ntdll.dll to check whether a token includes a given SID as an enabled member.
+- RtlCheckTokenMembershipEx (×1): **to the Inbox** as RtlCheckTokenMembershipEx (heisenbug): Extended variant of RtlCheckTokenMembership exported by ntdll.dll.
+- RtlCleanUpTEBLangLists (×1): **to the Inbox** as RtlCleanUpTEBLangLists (heisenbug): Exported by ntdll.dll to free per-thread language lists in the TEB.
+- RtlClearAllBits (×1): **to the Inbox** as RtlClearAllBits (race): Documented in the WDK as a bitmap routine that clears all bits.
+- RtlClearBit (×1): **to the Inbox** as RtlClearBit (race): Documented in the WDK as a bitmap routine that clears one bit.
+- RtlClearBits (×1): **to the Inbox** as RtlClearBits (race): Documented in the WDK as a bitmap routine that clears a range of bits.
+- RtlCloneMemoryStream (×1): **to the Inbox** as RtlCloneMemoryStream (heisenbug): Exported by ntdll.dll as part of the memory stream API that clones a stream.
+- RtlCloneUserProcess (×1): **to the Inbox** as RtlCloneUserProcess (leak): Exported by ntdll.dll; it creates a child process by cloning the caller, similar in spirit to fork.
+- RtlClosePropertySet (×1): **to the Inbox** as RtlClosePropertySet (heisenbug): Exported by ntdll.dll to close a property set handle.
+- RtlCmDecodeMemIoResource (×1): **to the Inbox** as RtlCmDecodeMemIoResource (heisenbug): Exported by ntdll.dll for decoding memory I/O resource descriptors.
+- RtlCmEncodeMemIoResource (×1): **to the Inbox** as RtlCmEncodeMemIoResource (heisenbug): Exported by ntdll.dll for encoding memory I/O resource descriptors.
+- RtlCommitDebugInfo (×1): **to the Inbox** as RtlCommitDebugInfo (heisenbug): Exported by ntdll.dll to commit debug info blocks for a heap or process.
+- RtlCommitMemoryStream (×1): **to the Inbox** as RtlCommitMemoryStream (heisenbug): Exported by ntdll.dll as part of the memory stream API that commits stream data.
+- RtlCompactHeap (×1): **to the Inbox** as RtlCompactHeap (race): Exported by ntdll.dll and documented in the WDK to coalesce free heap blocks.
+- RtlCompareAltitudes (×1): **to the Inbox** as RtlCompareAltitudes (heisenbug): Exported by ntdll.dll to compare Filter Manager altitude strings.
+- RtlCompareMemory (×1): **to the Inbox** as RtlCompareMemory (leak): Documented in the WDK to count matching bytes between two memory blocks.
+- RtlCompareMemoryUlong (×1): **to the Inbox** as RtlCompareMemoryUlong (race): Documented in the WDK to count matching ULONG values in a memory block.
+- RtlCompareString (×1): **to the Inbox** as RtlCompareString (race): Documented in the WDK as a counted ANSI string comparison routine.
+- RtlCompareUnicodeString (×1): **to the Inbox** as RtlCompareUnicodeString (race): Documented in the WDK as a Unicode string comparison routine.
+- RtlCompareUnicodeStrings (×1): **to the Inbox** as RtlCompareUnicodeStrings (heisenbug): Exported by ntdll.dll (Windows 8 and later) as a counted Unicode string comparison.
+- RtlCompareVariants (×1): not an answer: I can't confirm an exported ntdll function by this name, so I'm treating it as unverified.
+- RtlCompleteProcessCloning (×1): **to the Inbox** as RtlCompleteProcessCloning (heisenbug): Exported by ntdll.dll and used internally by RtlCloneUserProcess to finish process cloning.
+- RtlCompressBuffer (×1): **to the Inbox** as RtlCompressBuffer (race): Documented ntdll function that compresses a buffer using the LZNT1 algorithm.
+- RtlComputeCrc32 (×1): **to the Inbox** as RtlComputeCrc32 (race): Exported by ntdll.dll and documented in the Windows Driver Kit as a CRC-32 helper.
+- RtlComputeImportTableHash (×1): **to the Inbox** as RtlComputeImportTableHash (heisenbug): Exported by ntdll.dll since Windows 7 to compute the import-table hash of an image.
+- RtlComputePrivatizedDllName_U (×1): **to the Inbox** as RtlComputePrivatizedDllName_U (heisenbug): Exported by ntdll.dll and used by side-by-side loading to build private DLL names.
+- RtlConnectToSm (×1): **to the Inbox** as RtlConnectToSm (heisenbug): Exported by ntdll.dll and used to connect to the Session Manager (smss.exe) port.
+- RtlConsoleMultiByteToUnicodeN (×1): **to the Inbox** as RtlConsoleMultiByteToUnicodeN (heisenbug): Exported by ntdll.dll for converting multibyte console text to Unicode.
+- RtlContractHashTable (×1): **to the Inbox** as RtlContractHashTable (heisenbug): Documented ntdll function that shrinks a generic hash table.
+- RtlConvertDeviceFamilyInfoToString (×1): **to the Inbox** as RtlConvertDeviceFamilyInfoToString (heisenbug): Exported by ntdll.dll (Windows 8 and later) to convert device family info to strings.
+- RtlConvertExclusiveToShared (×1): **to the Inbox** as RtlConvertExclusiveToShared (race): Exported by ntdll.dll to downgrade an RTL_RESOURCE from exclusive to shared access.
+- RtlConvertLCIDToString (×1): **to the Inbox** as RtlConvertLCIDToString (heisenbug): Exported by ntdll.dll (Windows 8 and later) to convert an LCID to a string.
+- RtlConvertLongToLargeInteger (×1): **to the Inbox** as RtlConvertLongToLargeInteger (race): Documented in the Windows Driver Kit and exported by ntdll.dll to convert a LONG to a LARGE_INTEGER.
+- RtlConvertPropertyToVariant (×1): **to the Inbox** as RtlConvertPropertyToVariant (heisenbug): Exported by ntdll.dll to convert a property value to a VARIANT.
+- RtlConvertSRWLockExclusiveToShared (×1): **to the Inbox** as RtlConvertSRWLockExclusiveToShared (heisenbug): Exported by ntdll.dll to convert an exclusively held SRW lock to shared mode.
+- RtlConvertSharedToExclusive (×1): **to the Inbox** as RtlConvertSharedToExclusive (race): Exported by ntdll.dll to upgrade an RTL_RESOURCE from shared to exclusive access.
+- RtlConvertSidToUnicodeString (×1): **to the Inbox** as RtlConvertSidToUnicodeString (race): Documented in the Windows Driver Kit and exported by ntdll.dll to convert a SID to a Unicode string.
+- RtlConvertToAutoInheritSecurityObject (×1): **to the Inbox** as RtlConvertToAutoInheritSecurityObject (heisenbug): Exported by ntdll.dll to convert a security descriptor for automatic inheritance.
+- RtlConvertUiListToApiList (×1): **to the Inbox** as RtlConvertUiListToApiList (heisenbug): Exported by ntdll.dll (Windows 8 and later) to convert UI language lists to API lists.
+- RtlConvertUlongToLargeInteger (×1): **to the Inbox** as RtlConvertUlongToLargeInteger (race): Documented in the Windows Driver Kit and exported by ntdll.dll to convert a ULONG to a LARGE_INTEGER.
+- RtlConvertVariantToProperty (×1): **to the Inbox** as RtlConvertVariantToProperty (heisenbug): Exported by ntdll.dll to convert a VARIANT to a property value.
+- RtlCopyBitMap (×1): **to the Inbox** as RtlCopyBitMap (race): Documented in the Windows Driver Kit and exported by ntdll.dll to copy bits between bitmaps.
+- RtlCopyContext (×1): **to the Inbox** as RtlCopyContext (heisenbug): Exported by ntdll.dll (Windows 7 and later) to copy CONTEXT data, including extended AVX state.
+- RtlCopyExtendedContext (×1): **to the Inbox** as RtlCopyExtendedContext (heisenbug): Exported by ntdll.dll (Windows 7 and later) to copy the extended portion of a CONTEXT.
+- RtlCopyLuid (×1): **to the Inbox** as RtlCopyLuid (race): Documented in the Windows Driver Kit and exported by ntdll.dll to copy a LUID.
+- RtlCopyLuidAndAttributesArray (×1): **to the Inbox** as RtlCopyLuidAndAttributesArray (heisenbug): Undocumented ntdll export that deep-copies LUID_AND_ATTRIBUTES arrays.
+- RtlCopyMappedMemory (×1): **to the Inbox** as RtlCopyMappedMemory (heisenbug): Undocumented ntdll export for copying memory through mapped views.
+- RtlCopyMemoryNonTemporal (×1): **to the Inbox** as RtlCopyMemoryNonTemporal (heisenbug): Undocumented ntdll export that copies memory using non-temporal stores.
+- RtlCopyMemoryStreamTo (×1): **to the Inbox** as RtlCopyMemoryStreamTo (heisenbug): Undocumented ntdll export for copying data between memory streams.
+- RtlCopyOutOfProcessMemoryStreamTo (×1): **to the Inbox** as RtlCopyOutOfProcessMemoryStreamTo (heisenbug): Undocumented ntdll export for copying memory streams across process boundaries.
+- RtlCopyRangeList (×1): **to the Inbox** as RtlCopyRangeList (heisenbug): Undocumented ntdll export that copies a RTL_RANGE_LIST.
+- RtlCopySecurityDescriptor (×1): not an answer: Unsure it is exported; the usual ntdll security-descriptor helpers are RtlCreateAndSetSD and RtlSelfRelativeToAbsoluteSD.
+- RtlCopySid (×1): **to the Inbox** as RtlCopySid (leak): Documented in the WDK and exported by ntdll; copies a SID into a buffer.
+- RtlCopySidAndAttributesArray (×1): **to the Inbox** as RtlCopySidAndAttributesArray (race): Documented in the WDK and exported by ntdll; copies SID_AND_ATTRIBUTES arrays.
+- RtlCopyString (×1): **to the Inbox** as RtlCopyString (npe): Documented in the WDK and exported by ntdll; copies an ANSI_STRING.
+- RtlCopyUnicodeString (×1): **to the Inbox** as RtlCopyUnicodeString (npe): Documented in the WDK and exported by ntdll; copies a UNICODE_STRING.
+- RtlCrc32 (×1): **to the Inbox** as RtlCrc32 (leak): Exported by ntdll; computes a CRC-32 checksum.
+- RtlCrc64 (×1): **to the Inbox** as RtlCrc64 (race): Exported by ntdll; computes a CRC-64 checksum.
+- RtlCreateAcl (×1): **to the Inbox** as RtlCreateAcl (leak): Documented in the WDK and exported by ntdll; initialises an ACL.
+- RtlCreateActivationContext (×1): **to the Inbox** as RtlCreateActivationContext (race): Exported by ntdll; creates an activation context for side-by-side assemblies.
+- RtlCreateAndSetSD (×1): **to the Inbox** as RtlCreateAndSetSD (heisenbug): Undocumented ntdll export that builds a security descriptor from a DACL and owner/group.
+- RtlCreateAtomTable (×1): **to the Inbox** as RtlCreateAtomTable (heisenbug): Undocumented ntdll export that creates an atom table.
+- RtlCreateBootStatusDataFile (×1): **to the Inbox** as RtlCreateBootStatusDataFile (heisenbug): Undocumented ntdll export that creates the boot status data file.
+- RtlCreateBoundaryDescriptor (×1): **to the Inbox** as RtlCreateBoundaryDescriptor (race): Documented in the WDK and exported by ntdll; creates an object namespace boundary descriptor.
+- RtlCreateEnvironment (×1): **to the Inbox** as RtlCreateEnvironment (leak): Documented in the WDK and exported by ntdll; creates an environment block.
+- RtlCreateEnvironmentEx (×1): **to the Inbox** as RtlCreateEnvironmentEx (heisenbug): Exported by ntdll; extended form of RtlCreateEnvironment with flags.
+- RtlCreateHashTable (×1): **to the Inbox** as RtlCreateHashTable (heisenbug): Undocumented ntdll export that creates a hash table.
+- RtlCreateHashTableEx (×1): **to the Inbox** as RtlCreateHashTableEx (heisenbug): Undocumented ntdll export; extended hash table creation.
+- RtlCreateHeap (×1): **to the Inbox** as RtlCreateHeap (npe): Documented in the WDK and exported by ntdll; creates a heap.
+- RtlCreateLpcServer (×1): not an answer: No such export is known; LPC server creation uses NtCreatePort.
+- RtlCreateMemoryBlockLookaside (×1): **to the Inbox** as RtlCreateMemoryBlockLookaside (heisenbug): Exported by ntdll.dll for creating a lookaside list of memory blocks, documented in the WDK.
+- RtlCreateMemoryZone (×1): **to the Inbox** as RtlCreateMemoryZone (heisenbug): Exported by ntdll.dll to create a memory zone allocator, documented in the WDK.
+- RtlCreateProcessParameters (×1): **to the Inbox** as RtlCreateProcessParameters (leak): Exported by ntdll.dll to build the RTL_USER_PROCESS_PARAMETERS block for new processes.
+- RtlCreateProcessParametersEx (×1): **to the Inbox** as RtlCreateProcessParametersEx (heisenbug): Exported by ntdll.dll as the extended variant of RtlCreateProcessParameters, with a flags argument.
+- RtlCreateProcessReflection (×1): **to the Inbox** as RtlCreateProcessReflection (heisenbug): Exported by ntdll.dll to create a reflected process clone, used internally by Windows.
+- RtlCreatePropertySet (×1): not an answer: Unable to confirm this as an exported Windows API or ntdll function.
+- RtlCreateQueryDebugBuffer (×1): **to the Inbox** as RtlCreateQueryDebugBuffer (heisenbug): Exported by ntdll.dll to allocate a debug buffer for querying process information.
+- RtlCreateRegistryKey (×1): **to the Inbox** as RtlCreateRegistryKey (leak): Exported by ntdll.dll to create a registry key at a relative path, used with RtlWriteRegistryValue.
+- RtlCreateSecurityDescriptor (×1): **to the Inbox** as RtlCreateSecurityDescriptor (leak): Exported by ntdll.dll and documented for initializing a security descriptor.
+- RtlCreateServiceSid (×1): **to the Inbox** as RtlCreateServiceSid (heisenbug): Exported by ntdll.dll to generate a service SID from a service name.
+- RtlCreateSystemVolumeInformationFolder (×1): **to the Inbox** as RtlCreateSystemVolumeInformationFolder (heisenbug): Exported by ntdll.dll to create the System Volume Information folder on a volume.
+- RtlCreateTagHeap (×1): **to the Inbox** as RtlCreateTagHeap (heisenbug): Exported by ntdll.dll to create a tagged heap for grouping allocations by tag.
+- RtlCreateTimer (×1): **to the Inbox** as RtlCreateTimer (race): Exported by ntdll.dll to add a timer to a timer queue, paired with RtlCreateTimerQueue.
+- RtlCreateTimerQueue (×1): **to the Inbox** as RtlCreateTimerQueue (race): Exported by ntdll.dll to create a timer queue for scheduling timer callbacks.
+- RtlCreateUmsCompletionList (×1): **to the Inbox** as RtlCreateUmsCompletionList (heisenbug): Exported by ntdll.dll to create a User-Mode Scheduling completion list.
+- RtlCreateUmsThread (×1): not an answer: Unable to confirm an exported ntdll function by this name; the UMS export is RtlCreateUmsThreadContext.
+- RtlCreateUmsThreadContext (×1): **to the Inbox** as RtlCreateUmsThreadContext (heisenbug): Exported by ntdll.dll to create a UMS thread context for user-mode scheduling.
+- RtlCreateUnicodeString (×1): **to the Inbox** as RtlCreateUnicodeString (leak): Exported by ntdll.dll and documented in the WDK for allocating and copying a Unicode string.
+- RtlCreateUnicodeStringFromAsciiz (×1): **to the Inbox** as RtlCreateUnicodeStringFromAsciiz (heisenbug): Exported by ntdll.dll to convert an ANSI string to a newly allocated Unicode string.
+- RtlCreateUserProcess (×1): **to the Inbox** as RtlCreateUserProcess (race): Exported by ntdll.dll as the native routine that creates a user-mode process.
+- RtlCreateUserSecurityObject (×1): **to the Inbox** as RtlCreateUserSecurityObject (heisenbug): Exported by ntdll.dll to build a security descriptor for a user object.
+- RtlCreateUserStack (×1): **to the Inbox** as RtlCreateUserStack (heisenbug): Exported by ntdll.dll to allocate a stack for a new thread.
+- RtlCreateUserThread (×1): **to the Inbox** as RtlCreateUserThread (leak): Exported by ntdll.dll and documented in the WDK for creating a thread in a process.
+- RtlCreateVirtualAccountSid (×1): **to the Inbox** as RtlCreateVirtualAccountSid (heisenbug): Exported by ntdll.dll to generate a virtual account SID from a name.
+- RtlCultureNameToLCID (×1): **to the Inbox** as RtlCultureNameToLCID (heisenbug): Exported by ntdll.dll to convert a culture name to its locale ID.
+- RtlCustomCPToUnicodeN (×1): **to the Inbox** as RtlCustomCPToUnicodeN (heisenbug): Exported by ntdll.dll for converting custom code-page strings to Unicode.
+- RtlCutoverTimeToSystemTime (×1): **to the Inbox** as RtlCutoverTimeToSystemTime (heisenbug): Exported by ntdll.dll for converting time-zone cutover times to system time.
+- RtlDeCommitDebugInfo (×1): **to the Inbox** as RtlDeCommitDebugInfo (heisenbug): Exported by ntdll.dll as the counterpart to RtlCommitDebugInfo.
+- RtlDeNormalizeProcessParams (×1): **to the Inbox** as RtlDeNormalizeProcessParams (heisenbug): Exported by ntdll.dll as the counterpart to RtlNormalizeProcessParams.
+- RtlDeactivateActivationContext (×1): **to the Inbox** as RtlDeactivateActivationContext (heisenbug): Exported by ntdll.dll to deactivate a side-by-side activation context.
+- RtlDeactivateActivationContextUnsafeFast (×1): **to the Inbox** as RtlDeactivateActivationContextUnsafeFast (heisenbug): Exported by ntdll.dll as the fast, unchecked variant of RtlDeactivateActivationContext.
+- RtlDebugPrintTimes (×1): **to the Inbox** as RtlDebugPrintTimes (heisenbug): Exported by ntdll.dll to print timing information for debugging.
+- RtlDecodePointer (×1): **to the Inbox** as RtlDecodePointer (race): Exported by ntdll.dll as the native counterpart to DecodePointer.
+- RtlDecodeRemotePointer (×1): **to the Inbox** as RtlDecodeRemotePointer (heisenbug): Exported by ntdll.dll to decode pointers belonging to another process.
+- RtlDecodeSystemPointer (×1): **to the Inbox** as RtlDecodeSystemPointer (heisenbug): Exported by ntdll.dll to decode pointers using the system-wide encoding key.
+- RtlDecompressBuffer (×1): **to the Inbox** as RtlDecompressBuffer (race): Documented by Microsoft and exported by ntdll.dll for decompressing LZNT1 data.
+- RtlDecompressBufferEx (×1): **to the Inbox** as RtlDecompressBufferEx (race): Documented by Microsoft and exported by ntdll.dll as the extended decompression routine.
+- RtlDecompressFragment (×1): **to the Inbox** as RtlDecompressFragment (heisenbug): Documented by Microsoft and exported by ntdll.dll for decompressing a fragment of a compressed buffer.
+- RtlDefaultNpAcl (×1): **to the Inbox** as RtlDefaultNpAcl (heisenbug): Exported by ntdll.dll to create a default ACL for named pipes.
+- RtlDelete (×1): **to the Inbox** as RtlDelete (heisenbug): Documented in the WDK and exported by ntdll.dll for deleting a node from a splay tree.
+- RtlDeleteAce (×1): **to the Inbox** as RtlDeleteAce (heisenbug): Exported by ntdll.dll to remove an ACE from an access control list.
+- RtlDeleteAtomFromAtomTable (×1): **to the Inbox** as RtlDeleteAtomFromAtomTable (heisenbug): Exported by ntdll.dll to delete an atom from an atom table.
+- RtlDeleteBarrier (×1): **to the Inbox** as RtlDeleteBarrier (heisenbug): Documented by Microsoft as the call that releases a synchronization barrier.
+- RtlDeleteBoundaryDescriptor (×1): **to the Inbox** as RtlDeleteBoundaryDescriptor (heisenbug): Documented by Microsoft and exported by ntdll.dll for freeing a boundary descriptor.
+- RtlDeleteCriticalSection (×1): **to the Inbox** as RtlDeleteCriticalSection (race): Exported by ntdll.dll as the native counterpart to DeleteCriticalSection.
+- RtlDeleteElementGenericTable (×1): **to the Inbox** as RtlDeleteElementGenericTable (heisenbug): Documented by Microsoft and exported by ntdll.dll for deleting an element from a generic table.
+- RtlDeleteElementGenericTableAvl (×1): **to the Inbox** as RtlDeleteElementGenericTableAvl (heisenbug): Documented by Microsoft and exported by ntdll.dll as the AVL-table variant of the generic-table delete routine.
+- RtlDeleteElementGenericTableAvlEx (×1): **to the Inbox** as RtlDeleteElementGenericTableAvlEx (heisenbug): Documented by Microsoft and exported by ntdll.dll as the extended AVL-table delete routine.
+- RtlDeleteFunctionTable (×1): **to the Inbox** as RtlDeleteFunctionTable (heisenbug): Documented by Microsoft and exported by ntdll.dll for removing a dynamic x64 function table.
+- RtlDeleteGrowableFunctionTable (×1): **to the Inbox** as RtlDeleteGrowableFunctionTable (heisenbug): Documented by Microsoft and exported by ntdll.dll for removing a growable x64 function table.
+- RtlDeleteHashTable (×1): **to the Inbox** as RtlDeleteHashTable (heisenbug): Undocumented ntdll export for the Rtl hash table API.
+- RtlDeleteNoSplay (×1): **to the Inbox** as RtlDeleteNoSplay (heisenbug): Rtl splay-tree routine documented in the WDK and exported by ntdll.
+- RtlDeleteOwnersRanges (×1): **to the Inbox** as RtlDeleteOwnersRanges (heisenbug): WDK range-list routine exported by ntdll.
+- RtlDeleteRange (×1): **to the Inbox** as RtlDeleteRange (heisenbug): WDK range-list routine exported by ntdll.
+- RtlDeleteRegistryValue (×1): **to the Inbox** as RtlDeleteRegistryValue (race): Documented WDK routine for deleting a registry value, exported by ntdll.
+- RtlDeleteResource (×1): **to the Inbox** as RtlDeleteResource (race): Documented WDK routine for releasing an ERESOURCE, exported by ntdll.
+- RtlDeleteSecurityObject (×1): **to the Inbox** as RtlDeleteSecurityObject (heisenbug): Documented WDK routine for freeing a security descriptor, exported by ntdll.
+- RtlDeleteTimer (×1): **to the Inbox** as RtlDeleteTimer (race): Timer-queue routine exported by ntdll and used with CreateTimerQueueTimer.
+- RtlDeleteTimerQueue (×1): **to the Inbox** as RtlDeleteTimerQueue (race): Timer-queue routine exported by ntdll, backing DeleteTimerQueue.
+- RtlDeleteTimerQueueEx (×1): **to the Inbox** as RtlDeleteTimerQueueEx (heisenbug): Timer-queue routine exported by ntdll, the native counterpart of the Ex timer API.
+- RtlDeleteUmsCompletionList (×1): **to the Inbox** as RtlDeleteUmsCompletionList (heisenbug): Native UMS routine exported by ntdll.
+- RtlDeleteUmsThreadContext (×1): **to the Inbox** as RtlDeleteUmsThreadContext (heisenbug): Native UMS routine exported by ntdll.
+- RtlDequeueUmsCompletionListItems (×1): **to the Inbox** as RtlDequeueUmsCompletionListItems (heisenbug): Native UMS routine exported by ntdll.
+- RtlDeregisterSecureMemoryCacheCallback (×1): **to the Inbox** as RtlDeregisterSecureMemoryCacheCallback (heisenbug): Native routine exported by ntdll, paired with RtlRegisterSecureMemoryCacheCallback.
+- RtlDeregisterWait (×1): **to the Inbox** as RtlDeregisterWait (heisenbug): Wait-thread-pool routine exported by ntdll, the native side of UnregisterWait.
+- RtlDeregisterWaitEx (×1): **to the Inbox** as RtlDeregisterWaitEx (heisenbug): Wait-thread-pool routine exported by ntdll, the native side of UnregisterWaitEx.
+- RtlDeriveCapabilitySidsFromName (×1): **to the Inbox** as RtlDeriveCapabilitySidsFromName (heisenbug): Native routine exported by ntdll for deriving capability SIDs.
+- RtlDestroyAtomTable (×1): **to the Inbox** as RtlDestroyAtomTable (heisenbug): WDK routine exported by ntdll for destroying an atom table.
+- RtlDestroyEnvironment (×1): **to the Inbox** as RtlDestroyEnvironment (heisenbug): Native routine exported by ntdll for freeing an environment block.
+- RtlDestroyHandleTable (×1): **to the Inbox** as RtlDestroyHandleTable (heisenbug): WDK routine exported by ntdll for destroying a handle table.
+- RtlDestroyHeap (×1): **to the Inbox** as RtlDestroyHeap (leak): Native heap routine exported by ntdll, the counterpart of HeapCreate.
+- RtlDestroyMemoryBlockLookaside (×1): **to the Inbox** as RtlDestroyMemoryBlockLookaside (heisenbug): WDK routine exported by ntdll for destroying a memory block lookaside list.
+- RtlDestroyMemoryZone (×1): **to the Inbox** as RtlDestroyMemoryZone (heisenbug): WDK routine exported by ntdll for destroying a memory zone.
+- RtlDestroyProcessParameters (×1): **to the Inbox** as RtlDestroyProcessParameters (heisenbug): Native routine exported by ntdll for freeing process parameters.
+- RtlDestroyQueryDebugBuffer (×1): **to the Inbox** as RtlDestroyQueryDebugBuffer (heisenbug): Native routine exported by ntdll for freeing a debug query buffer.
+- RtlDetectHeapLeaks (×1): **to the Inbox** as RtlDetectHeapLeaks (heisenbug): An undocumented ntdll.dll export used for heap leak detection.
+- RtlDetermineDosPathNameType_U (×1): **to the Inbox** as RtlDetermineDosPathNameType_U (race): An ntdll.dll export that classifies a DOS path name's type.
+- RtlDisableThreadProfiling (×1): **to the Inbox** as RtlDisableThreadProfiling (heisenbug): An ntdll.dll export that turns off thread profiling, paired with RtlEnableThreadProfiling.
+- RtlDispatchAPC (×1): **to the Inbox** as RtlDispatchAPC (heisenbug): An ntdll.dll export that dispatches queued asynchronous procedure calls.
+- RtlDllShutdownInProgress (×1): **to the Inbox** as RtlDllShutdownInProgress (race): An ntdll.dll export that reports whether process shutdown is underway, documented in the WDK.
+- RtlDnsHostNameToComputerName (×1): **to the Inbox** as RtlDnsHostNameToComputerName (heisenbug): An ntdll.dll export that converts a DNS host name to a NetBIOS computer name.
+- RtlDoesFileExists_U (×1): **to the Inbox** as RtlDoesFileExists_U (leak): An ntdll.dll export that checks whether a file exists from a Unicode path.
+- RtlDosApplyFileIsolationRedirection_Ustr (×1): **to the Inbox** as RtlDosApplyFileIsolationRedirection_Ustr (heisenbug): An ntdll.dll export that applies side-by-side file isolation redirection to a path.
+- RtlDosPathNameToNtPathName_U (×1): **to the Inbox** as RtlDosPathNameToNtPathName_U (leak): An ntdll.dll export that converts a DOS path to an NT path, documented in the WDK.
+- RtlDosPathNameToNtPathName_U_WithStatus (×1): **to the Inbox** as RtlDosPathNameToNtPathName_U_WithStatus (race): An ntdll.dll export that is the status-returning variant of RtlDosPathNameToNtPathName_U.
+- RtlDosPathNameToRelativeNtPathName_U (×1): **to the Inbox** as RtlDosPathNameToRelativeNtPathName_U (race): An ntdll.dll export that converts a DOS path to a relative NT path.
+- RtlDosPathNameToRelativeNtPathName_U_WithStatus (×1): **to the Inbox** as RtlDosPathNameToRelativeNtPathName_U_WithStatus (heisenbug): An ntdll.dll export that is the status-returning variant of RtlDosPathNameToRelativeNtPathName_U.
+- RtlDosSearchPath_U (×1): **to the Inbox** as RtlDosSearchPath_U (race): An ntdll.dll export that searches a path for a file, with Unicode string arguments.
+- RtlDosSearchPath_Ustr (×1): **to the Inbox** as RtlDosSearchPath_Ustr (heisenbug): An ntdll.dll export that searches a path for a file, taking UNICODE_STRING arguments.
+- RtlDowncaseUnicodeChar (×1): **to the Inbox** as RtlDowncaseUnicodeChar (leak): An ntdll.dll export that converts a single Unicode character to lowercase.
+- RtlDowncaseUnicodeString (×1): **to the Inbox** as RtlDowncaseUnicodeString (leak): An ntdll.dll export that converts a UNICODE_STRING to lowercase, documented in the WDK.
+- RtlDumpResource (×1): **to the Inbox** as RtlDumpResource (heisenbug): An ntdll.dll export that dumps the state of an ERESOURCE-style resource lock for debugging.
+- RtlDuplicateUnicodeString (×1): **to the Inbox** as RtlDuplicateUnicodeString (race): An ntdll.dll export that duplicates a UNICODE_STRING, documented in the WDK.
+- RtlEmptyAtomTable (×1): **to the Inbox** as RtlEmptyAtomTable (heisenbug): An ntdll.dll export that empties an atom table.
+- RtlEnableEarlyCriticalSectionEventCreation (×1): **to the Inbox** as RtlEnableEarlyCriticalSectionEventCreation (heisenbug): An ntdll.dll export that toggles early creation of critical section events.
+- RtlEnableThreadProfiling (×1): **to the Inbox** as RtlEnableThreadProfiling (heisenbug): An ntdll.dll export that turns on thread profiling, paired with RtlDisableThreadProfiling.
+- RtlEncodePointer (×1): **to the Inbox** as RtlEncodePointer (race): An ntdll.dll export that encodes a pointer with the per-process key, documented as the counterpart of RtlDecodePointer.
+- RtlEncodeRemotePointer (×1): **to the Inbox** as RtlEncodeRemotePointer (heisenbug): An ntdll.dll export that encodes a pointer for use in another process.
+- RtlEncodeSystemPointer (×1): **to the Inbox** as RtlEncodeSystemPointer (race): An ntdll.dll export that encodes a pointer with the system-wide key.
+- RtlEndEnumerationHashTable (×1): **to the Inbox** as RtlEndEnumerationHashTable (heisenbug): An ntdll.dll export that ends an enumeration over a hash table.
+- RtlEndStrongEnumerationHashTable (×1): **to the Inbox** as RtlEndStrongEnumerationHashTable (heisenbug): Exported by ntdll.dll as part of the Rtl hash table enumeration API.
+- RtlEndWeakEnumerationHashTable (×1): **to the Inbox** as RtlEndWeakEnumerationHashTable (heisenbug): Exported by ntdll.dll as part of the Rtl hash table enumeration API.
+- RtlEnlargedIntegerMultiply (×1): **to the Inbox** as RtlEnlargedIntegerMultiply (heisenbug): Exported by ntdll.dll for 32x32-to-64-bit integer multiplication.
+- RtlEnlargedUnsignedDivide (×1): **to the Inbox** as RtlEnlargedUnsignedDivide (heisenbug): Exported by ntdll.dll for 64-by-32 unsigned integer division.
+- RtlEnlargedUnsignedMultiply (×1): **to the Inbox** as RtlEnlargedUnsignedMultiply (heisenbug): Exported by ntdll.dll for 32x32-to-64-bit unsigned multiplication.
+- RtlEnterCriticalSection (×1): **to the Inbox** as RtlEnterCriticalSection (leak): Native ntdll export that EnterCriticalSection in kernel32 forwards to.
+- RtlEnterUmsSchedulingMode (×1): not an answer: Not confidently a known ntdll export; the UMS entry point is EnterUmsSchedulingMode in kernel32.
+- RtlEnumProcessHeaps (×1): **to the Inbox** as RtlEnumProcessHeaps (heisenbug): Exported by ntdll.dll to enumerate the process heaps.
+- RtlEnumerateEntryHashTable (×1): **to the Inbox** as RtlEnumerateEntryHashTable (heisenbug): Exported by ntdll.dll as part of the Rtl hash table enumeration API.
+- RtlEnumerateGenericTable (×1): **to the Inbox** as RtlEnumerateGenericTable (race): Exported by ntdll.dll for enumerating Rtl generic tables.
+- RtlEnumerateGenericTableAvl (×1): **to the Inbox** as RtlEnumerateGenericTableAvl (heisenbug): Exported by ntdll.dll as the AVL-tree variant of generic table enumeration.
+- RtlEnumerateGenericTableLikeADirectory (×1): **to the Inbox** as RtlEnumerateGenericTableLikeADirectory (heisenbug): Exported by ntdll.dll for directory-style generic table enumeration.
+- RtlEnumerateGenericTableWithoutSplaying (×1): **to the Inbox** as RtlEnumerateGenericTableWithoutSplaying (heisenbug): Exported by ntdll.dll for generic table enumeration without splaying.
+- RtlEnumerateGenericTableWithoutSplayingAvl (×1): **to the Inbox** as RtlEnumerateGenericTableWithoutSplayingAvl (heisenbug): Exported by ntdll.dll as the AVL variant of non-splaying generic table enumeration.
+- RtlEnumerateProperties (×1): not an answer: Not confidently a known exported Windows API function.
+- RtlEqualComputerName (×1): **to the Inbox** as RtlEqualComputerName (heisenbug): Exported by ntdll.dll for comparing computer names.
+- RtlEqualDomainName (×1): **to the Inbox** as RtlEqualDomainName (heisenbug): Exported by ntdll.dll for comparing domain names.
+- RtlEqualLuid (×1): **to the Inbox** as RtlEqualLuid (heisenbug): Exported by ntdll.dll for comparing locally unique identifiers.
+- RtlEqualPrefixSid (×1): **to the Inbox** as RtlEqualPrefixSid (heisenbug): Exported by ntdll.dll for comparing the prefix of two SIDs.
+- RtlEqualSid (×1): **to the Inbox** as RtlEqualSid (race): Exported by ntdll.dll for comparing two security identifiers.
+- RtlEqualString (×1): **to the Inbox** as RtlEqualString (race): Exported by ntdll.dll for comparing two ANSI strings.
+- RtlEqualUnicodeString (×1): **to the Inbox** as RtlEqualUnicodeString (race): Exported by ntdll.dll for comparing two Unicode strings.
+- RtlEqualWnfChangeStamps (×1): **to the Inbox** as RtlEqualWnfChangeStamps (heisenbug): Exported by ntdll.dll for comparing Windows Notification Facility change stamps.
+- RtlEraseUnicodeString (×1): **to the Inbox** as RtlEraseUnicodeString (heisenbug): Exported by ntdll.dll for zeroing out a Unicode string's buffer.
+- RtlEthernetAddressToStringA (×1): **to the Inbox** as RtlEthernetAddressToStringA (heisenbug): Exported by ntdll.dll for converting an Ethernet address to an ANSI string.
+- RtlEthernetAddressToStringW (×1): **to the Inbox** as RtlEthernetAddressToStringW (heisenbug): Undocumented ntdll export that converts an Ethernet address to a wide string.
+- RtlEthernetStringToAddressA (×1): **to the Inbox** as RtlEthernetStringToAddressA (heisenbug): Undocumented ntdll export that parses an ANSI string into an Ethernet address.
+- RtlEthernetStringToAddressW (×1): **to the Inbox** as RtlEthernetStringToAddressW (heisenbug): Undocumented ntdll export that parses a wide string into an Ethernet address.
+- RtlExecuteUmsThread (×1): **to the Inbox** as RtlExecuteUmsThread (heisenbug): Native ntdll export backing UMS thread execution, used by kernelbase's ExecuteUmsThread.
+- RtlExitUserProcess (×1): **to the Inbox** as RtlExitUserProcess (race): Native ntdll export that terminates the current process, underlying ExitProcess.
+- RtlExitUserThread (×1): **to the Inbox** as RtlExitUserThread (race): Native ntdll export that terminates the calling thread.
+- RtlExpandEnvironmentStrings (×1): **to the Inbox** as RtlExpandEnvironmentStrings (race): Native ntdll export that expands environment variable references in a string.
+- RtlExpandEnvironmentStrings_U (×1): **to the Inbox** as RtlExpandEnvironmentStrings_U (heisenbug): Native ntdll export taking UNICODE_STRING arguments for environment variable expansion.
+- RtlExpandHashTable (×1): **to the Inbox** as RtlExpandHashTable (heisenbug): Native ntdll export that grows an RTL generic hash table.
+- RtlExtendHeap (×1): **to the Inbox** as RtlExtendHeap (heisenbug): Native ntdll export that adds committed memory to an existing heap.
+- RtlExtendMemoryBlockLookaside (×1): **to the Inbox** as RtlExtendMemoryBlockLookaside (heisenbug): Native ntdll export in the memory block lookaside family that extends a lookaside's block pool.
+- RtlExtendMemoryZone (×1): **to the Inbox** as RtlExtendMemoryZone (heisenbug): Native ntdll export that grows a memory zone allocator.
+- RtlExtendedIntegerMultiply (×1): **to the Inbox** as RtlExtendedIntegerMultiply (race): Documented in the WDK and exported by ntdll for 64-bit integer multiplication.
+- RtlExtendedLargeIntegerDivide (×1): **to the Inbox** as RtlExtendedLargeIntegerDivide (race): Documented in the WDK and exported by ntdll for 64-bit integer division.
+- RtlExtendedMagicDivide (×1): **to the Inbox** as RtlExtendedMagicDivide (heisenbug): Native ntdll export for magic-number division of 64-bit integers.
+- RtlExtractBitMap (×1): not an answer: Not a function I can confirm in the ntdll or Win32 export set.
+- RtlFillMemory (×1): **to the Inbox** as RtlFillMemory (npe): Documented in the WDK and exported by ntdll as a memory-fill routine.
+- RtlFillMemoryUlong (×1): **to the Inbox** as RtlFillMemoryUlong (race): Documented in the WDK and exported by ntdll for filling memory with ULONG values.
+- RtlFillMemoryUlonglong (×1): **to the Inbox** as RtlFillMemoryUlonglong (heisenbug): Exported by ntdll for filling memory with ULONGLONG values.
+- RtlFinalReleaseOutOfProcessMemoryStream (×1): **to the Inbox** as RtlFinalReleaseOutOfProcessMemoryStream (heisenbug): Undocumented ntdll export tied to out-of-process memory stream cleanup.
+- RtlFindAceByType (×1): **to the Inbox** as RtlFindAceByType (heisenbug): Native ntdll export that locates an ACE of a given type in an ACL.
+- RtlFindActivationContextSectionGuid (×1): **to the Inbox** as RtlFindActivationContextSectionGuid (heisenbug): Native ntdll export for looking up activation context sections by GUID.
+- RtlFindActivationContextSectionString (×1): **to the Inbox** as RtlFindActivationContextSectionString (heisenbug): Native ntdll export for looking up activation context sections by string.
+- RtlFindCharInUnicodeString (×1): **to the Inbox** as RtlFindCharInUnicodeString (heisenbug): Native ntdll export that searches a UNICODE_STRING for a character.
+- RtlFindClearBits (×1): **to the Inbox** as RtlFindClearBits (race): Documented in the WDK and exported by ntdll for locating clear bits in a bitmap.
+- RtlFindClearBitsAndSet (×1): **to the Inbox** as RtlFindClearBitsAndSet (heisenbug): Exported by ntdll.dll as part of the native RTL bitmap API.
+- RtlFindClearRuns (×1): not an answer: Unsure whether this is an exported ntdll function, so it is marked false.
+- RtlFindClosestEncodableLength (×1): **to the Inbox** as RtlFindClosestEncodableLength (heisenbug): Exported by ntdll.dll in the native RTL API.
+- RtlFindLastBackwardRunClear (×1): **to the Inbox** as RtlFindLastBackwardRunClear (heisenbug): Exported by ntdll.dll as part of the native RTL bitmap API.
+- RtlFindLeastSignificantBit (×1): **to the Inbox** as RtlFindLeastSignificantBit (leak): Exported by ntdll.dll as a native RTL bit-scan function.
+- RtlFindLongestRunClear (×1): **to the Inbox** as RtlFindLongestRunClear (heisenbug): Exported by ntdll.dll as part of the native RTL bitmap API.
+- RtlFindLongestRunSet (×1): **to the Inbox** as RtlFindLongestRunSet (heisenbug): Exported by ntdll.dll as part of the native RTL bitmap API.
+- RtlFindMessage (×1): **to the Inbox** as RtlFindMessage (race): Exported by ntdll.dll for looking up entries in message tables.
+- RtlFindMostSignificantBit (×1): **to the Inbox** as RtlFindMostSignificantBit (leak): Exported by ntdll.dll as a native RTL bit-scan function.
+- RtlFindNextForwardRunClear (×1): **to the Inbox** as RtlFindNextForwardRunClear (heisenbug): Exported by ntdll.dll as part of the native RTL bitmap API.
+- RtlFindRange (×1): not an answer: Unsure whether this is an exported Windows API function, so it is marked false.
+- RtlFindSetBits (×1): **to the Inbox** as RtlFindSetBits (leak): Exported by ntdll.dll as part of the native RTL bitmap API.
+- RtlFindSetBitsAndClear (×1): **to the Inbox** as RtlFindSetBitsAndClear (heisenbug): Exported by ntdll.dll as part of the native RTL bitmap API.
+- RtlFindUnicodeSubstring (×1): **to the Inbox** as RtlFindUnicodeSubstring (heisenbug): Exported by ntdll.dll as a native RTL string search function.
+- RtlFirstEntrySList (×1): **to the Inbox** as RtlFirstEntrySList (race): Exported by ntdll.dll as part of the native SList API.
+- RtlFirstFreeAce (×1): **to the Inbox** as RtlFirstFreeAce (heisenbug): Exported by ntdll.dll for walking access control lists.
+- RtlFlsAlloc (×1): **to the Inbox** as RtlFlsAlloc (leak): Exported by ntdll.dll as the native counterpart of FlsAlloc.
+- RtlFlsFree (×1): **to the Inbox** as RtlFlsFree (leak): Exported by ntdll.dll as the native counterpart of FlsFree.
+- RtlFlushHeaps (×1): not an answer: No known exported Windows function by this name.
+- RtlFlushPropertySet (×1): **to the Inbox** as RtlFlushPropertySet (heisenbug): Exported by ntdll.dll for property set handling.
+- RtlFlushSecureMemoryCache (×1): **to the Inbox** as RtlFlushSecureMemoryCache (heisenbug): Exported by ntdll.dll for secure memory cache management.
+- RtlFormatCurrentUserKeyPath (×1): **to the Inbox** as RtlFormatCurrentUserKeyPath (heisenbug): Exported by ntdll.dll and documented in the WDK.
+- RtlFormatMessage (×1): **to the Inbox** as RtlFormatMessage (race): Exported by ntdll.dll for formatting message table strings.
+- RtlFormatMessageEx (×1): **to the Inbox** as RtlFormatMessageEx (heisenbug): Exported by ntdll.dll as an extended message formatting function.
+- RtlFreeActivationContextStack (×1): **to the Inbox** as RtlFreeActivationContextStack (heisenbug): Exported by ntdll.dll for activation context stack management.
+- RtlFreeAnsiString (×1): **to the Inbox** as RtlFreeAnsiString (leak): Exported by ntdll and documented in the WDK for freeing ANSI_STRING buffers.
+- RtlFreeHandle (×1): **to the Inbox** as RtlFreeHandle (heisenbug): Exported by ntdll for releasing entries in an RTL handle table; undocumented.
+- RtlFreeHeap (×1): **to the Inbox** as RtlFreeHeap (leak): Exported by ntdll as the native backend of HeapFree.
+- RtlFreeMemoryBlockLookaside (×1): **to the Inbox** as RtlFreeMemoryBlockLookaside (heisenbug): Exported by ntdll for returning blocks to a memory block lookaside list; undocumented.
+- RtlFreeOemString (×1): **to the Inbox** as RtlFreeOemString (leak): Exported by ntdll and documented in the WDK for freeing OEM_STRING buffers.
+- RtlFreeRangeList (×1): **to the Inbox** as RtlFreeRangeList (heisenbug): Exported by ntdll and documented in the WDK for releasing a range list.
+- RtlFreeSid (×1): **to the Inbox** as RtlFreeSid (leak): Exported by ntdll and documented for freeing a SID allocated by RtlAllocateAndInitializeSid.
+- RtlFreeThreadActivationContextStack (×1): **to the Inbox** as RtlFreeThreadActivationContextStack (heisenbug): Exported by ntdll for tearing down a thread's activation context stack; undocumented.
+- RtlFreeUnicodeString (×1): **to the Inbox** as RtlFreeUnicodeString (leak): Exported by ntdll and documented in the WDK for freeing UNICODE_STRING buffers.
+- RtlFreeUserStack (×1): **to the Inbox** as RtlFreeUserStack (heisenbug): Exported by ntdll for releasing a thread's user-mode stack; undocumented.
+- RtlFreeUserThreadStack (×1): **to the Inbox** as RtlFreeUserThreadStack (heisenbug): Exported by ntdll for freeing a user thread stack; undocumented.
+- RtlGUIDFromString (×1): **to the Inbox** as RtlGUIDFromString (race): Exported by ntdll for converting a string to a GUID; documented in the WDK.
+- RtlGenerate8dot3Name (×1): **to the Inbox** as RtlGenerate8dot3Name (heisenbug): Exported by ntdll and documented in the WDK for generating short 8.3 file names.
+- RtlGetAce (×1): **to the Inbox** as RtlGetAce (heisenbug): Exported by ntdll and documented in the WDK for fetching an ACE from an ACL.
+- RtlGetActiveActivationContext (×1): **to the Inbox** as RtlGetActiveActivationContext (heisenbug): Exported by ntdll for retrieving the current activation context; undocumented.
+- RtlGetAppContainerNamedObjectPath (×1): **to the Inbox** as RtlGetAppContainerNamedObjectPath (heisenbug): Exported by ntdll for building an AppContainer named object path; undocumented.
+- RtlGetAppContainerParent (×1): **to the Inbox** as RtlGetAppContainerParent (heisenbug): Exported by ntdll for retrieving an AppContainer's parent SID; undocumented.
+- RtlGetAppContainerSidType (×1): **to the Inbox** as RtlGetAppContainerSidType (heisenbug): Exported by ntdll for determining the type of an AppContainer SID; undocumented.
+- RtlGetCallersAddress (×1): **to the Inbox** as RtlGetCallersAddress (heisenbug): Exported by ntdll for retrieving the caller's return address; documented in the WDK.
+- RtlGetCompressionWorkSpaceSize (×1): **to the Inbox** as RtlGetCompressionWorkSpaceSize (heisenbug): Exported by ntdll and documented in the WDK for sizing compression workspace.
+- RtlGetControlSecurityDescriptor (×1): **to the Inbox** as RtlGetControlSecurityDescriptor (heisenbug): Exported by ntdll and documented in the WDK for reading a security descriptor's control flags.
+- RtlGetCriticalSectionRecursionCount (×1): **to the Inbox** as RtlGetCriticalSectionRecursionCount (heisenbug): Exported by ntdll for reading a critical section's recursion count; undocumented.
+- RtlGetCurrentDirectory_U (×1): **to the Inbox** as RtlGetCurrentDirectory_U (heisenbug): Exported by ntdll as the native UNICODE_STRING variant of GetCurrentDirectory; undocumented.
+- RtlGetCurrentPeb (×1): **to the Inbox** as RtlGetCurrentPeb (race): Exported by ntdll and documented in the WDK for returning the current process's PEB.
+- RtlGetCurrentProcessorNumber (×1): **to the Inbox** as RtlGetCurrentProcessorNumber (race): Exported by ntdll and documented in the WDK for returning the current processor number.
+- RtlGetCurrentProcessorNumberEx (×1): **to the Inbox** as RtlGetCurrentProcessorNumberEx (race): Exported by ntdll to return the current processor number with group information.
+- RtlGetCurrentTransaction (×1): **to the Inbox** as RtlGetCurrentTransaction (heisenbug): Exported by ntdll to return the calling thread's current transaction handle (TxF).
+- RtlGetCurrentUmsThread (×1): **to the Inbox** as RtlGetCurrentUmsThread (heisenbug): Exported by ntdll to return the UMS thread context of the calling thread.
+- RtlGetDaclSecurityDescriptor (×1): **to the Inbox** as RtlGetDaclSecurityDescriptor (race): Exported by ntdll as a low-level security descriptor accessor documented in the WDK.
+- RtlGetDeviceFamilyInfoEnum (×1): **to the Inbox** as RtlGetDeviceFamilyInfoEnum (heisenbug): Exported by ntdll to report device family and form-factor information.
+- RtlGetElementGenericTable (×1): **to the Inbox** as RtlGetElementGenericTable (race): Exported by ntdll as part of the generic table API, documented in the WDK.
+- RtlGetElementGenericTableAvl (×1): **to the Inbox** as RtlGetElementGenericTableAvl (heisenbug): Exported by ntdll as the AVL-table variant of the generic table element accessor.
+- RtlGetEnabledExtendedFeatures (×1): **to the Inbox** as RtlGetEnabledExtendedFeatures (heisenbug): Exported by ntdll to report which extended CPU state features are enabled.
+- RtlGetExepath (×1): not an answer: No ntdll or Win32 export by this name that I can confirm.
+- RtlGetExtendedContextLength (×1): **to the Inbox** as RtlGetExtendedContextLength (heisenbug): Exported by ntdll to compute the buffer size needed for an extended CONTEXT.
+- RtlGetExtendedFeaturesMask (×1): **to the Inbox** as RtlGetExtendedFeaturesMask (heisenbug): Exported by ntdll to return the mask of extended processor state features.
+- RtlGetFileMUIPath (×1): **to the Inbox** as RtlGetFileMUIPath (heisenbug): Exported by ntdll to resolve MUI resource file paths for a given file.
+- RtlGetFirstRange (×1): **to the Inbox** as RtlGetFirstRange (heisenbug): Exported by ntdll as part of the RTL_RANGE_LIST API, documented in the WDK.
+- RtlGetFrame (×1): **to the Inbox** as RtlGetFrame (heisenbug): Exported by ntdll to return the current exception frame chain pointer.
+- RtlGetFullPathName_U (×1): **to the Inbox** as RtlGetFullPathName_U (race): Long-standing ntdll export that expands a relative path to a full path.
+- RtlGetFullPathName_UstrEx (×1): **to the Inbox** as RtlGetFullPathName_UstrEx (heisenbug): Exported by ntdll as a UNICODE_STRING-based variant of the full path name routine.
+- RtlGetFullPathname_UEx (×1): **to the Inbox** as RtlGetFullPathName_UEx (heisenbug): Exported by ntdll as the extended full-path routine; correct spelling is RtlGetFullPathName_UEx.
+- RtlGetFunctionTableListHead (×1): **to the Inbox** as RtlGetFunctionTableListHead (heisenbug): Exported by ntdll to return the head of the dynamic function table list.
+- RtlGetGroupSecurityDescriptor (×1): **to the Inbox** as RtlGetGroupSecurityDescriptor (race): Exported by ntdll as a low-level security descriptor accessor documented in the WDK.
+- RtlGetHandleValueHeap (×1): not an answer: No ntdll or Win32 export by this name that I can confirm.
+- RtlGetHeapUserValue (×1): not an answer: No ntdll or Win32 export by this name that I can confirm.
+- RtlGetIntegerAtom (×1): not an answer: No ntdll or Win32 export by this name that I can confirm.
+- RtlGetInterruptTimePrecise (×1): **to the Inbox** as RtlGetInterruptTimePrecise (heisenbug): Exported by ntdll to read the interrupt time at high precision.
+- RtlGetLastNtStatus (×1): **to the Inbox** as RtlGetLastNtStatus (heisenbug): Exported by ntdll to return the last NTSTATUS set on the calling thread.
+- RtlGetLastWin32Error (×1): **to the Inbox** as RtlGetLastWin32Error (race): Exported by ntdll to return the calling thread's last Win32 error code.
+- RtlGetLengthWithoutLastFullDosOrNtPathElement (×1): **to the Inbox** as RtlGetLengthWithoutLastFullDosOrNtPathElement (heisenbug): Exported by ntdll.dll as a native path-handling routine.
+- RtlGetLengthWithoutTrailingPathSeperators (×1): **to the Inbox** as RtlGetLengthWithoutTrailingPathSeperators (heisenbug): Exported by ntdll.dll; the misspelled 'Seperators' is the real export name.
+- RtlGetLocaleFileMappingAddress (×1): **to the Inbox** as RtlGetLocaleFileMappingAddress (heisenbug): Exported by ntdll.dll for locale file mapping.
+- RtlGetLongestNtPathLength (×1): **to the Inbox** as RtlGetLongestNtPathLength (race): Exported by ntdll.dll as a native path-length helper.
+- RtlGetNativeSystemInformation (×1): **to the Inbox** as RtlGetNativeSystemInformation (race): Exported by ntdll.dll; wraps NtQuerySystemInformation for native-architecture data.
+- RtlGetNextEntryHashTable (×1): **to the Inbox** as RtlGetNextEntryHashTable (heisenbug): Exported by ntdll.dll for iterating hash table entries.
+- RtlGetNextRange (×1): **to the Inbox** as RtlGetNextRange (heisenbug): Exported by ntdll.dll for iterating range lists.
+- RtlGetNextUmsListItem (×1): **to the Inbox** as RtlGetNextUmsListItem (heisenbug): Exported by ntdll.dll for User-Mode Scheduling list traversal.
+- RtlGetNtGlobalFlags (×1): **to the Inbox** as RtlGetNtGlobalFlags (race): Exported by ntdll.dll; returns the global NT flags.
+- RtlGetNtProductType (×1): **to the Inbox** as RtlGetNtProductType (race): Exported by ntdll.dll; returns the NT product type.
+- RtlGetNtVersionNumbers (×1): **to the Inbox** as RtlGetNtVersionNumbers (leak): Exported by ntdll.dll; returns major, minor and build version numbers.
+- RtlGetOwnerSecurityDescriptor (×1): **to the Inbox** as RtlGetOwnerSecurityDescriptor (race): Exported by ntdll.dll for reading the owner from a security descriptor.
+- RtlGetParentLocaleName (×1): **to the Inbox** as RtlGetParentLocaleName (heisenbug): Exported by ntdll.dll for locale fallback lookup.
+- RtlGetProcessHeaps (×1): **to the Inbox** as RtlGetProcessHeaps (race): Exported by ntdll.dll; lists the process heaps.
+- RtlGetProcessPreferredUILanguages (×1): **to the Inbox** as RtlGetProcessPreferredUILanguages (heisenbug): Exported by ntdll.dll for process UI language preferences.
+- RtlGetProductInfo (×1): **to the Inbox** as RtlGetProductInfo (race): Exported by ntdll.dll; returns product type and edition information.
+- RtlGetSaclSecurityDescriptor (×1): **to the Inbox** as RtlGetSaclSecurityDescriptor (heisenbug): Exported by ntdll.dll for reading the SACL from a security descriptor.
+- RtlGetSearchPath (×1): **to the Inbox** as RtlGetSearchPath (race): Exported by ntdll.dll; returns the DLL search path.
+- RtlGetSecurityDescriptorRMControl (×1): **to the Inbox** as RtlGetSecurityDescriptorRMControl (heisenbug): Exported by ntdll.dll for the resource manager control field of a security descriptor.
+- RtlGetSetBootStatusData (×1): **to the Inbox** as RtlGetSetBootStatusData (heisenbug): Exported by ntdll.dll for reading or writing boot status data.
+- RtlGetSystemPreferredUILanguages (×1): **to the Inbox** as RtlGetSystemPreferredUILanguages (heisenbug): Exported by ntdll.dll for system UI language preferences.
+- RtlGetSystemTimePrecise (×1): **to the Inbox** as RtlGetSystemTimePrecise (leak): Exported by ntdll.dll; a high-precision system time routine on Windows 10 and later.
+- RtlGetThreadErrorMode (×1): **to the Inbox** as RtlGetThreadErrorMode (race): Exported by ntdll.dll; returns the thread's error mode.
+- RtlGetThreadLangIdByIndex (×1): **to the Inbox** as RtlGetThreadLangIdByIndex (heisenbug): Exported by ntdll.dll for thread language ID lookup by index.
+- RtlGetThreadPreferredUILanguages (×1): **to the Inbox** as RtlGetThreadPreferredUILanguages (heisenbug): Exported by ntdll.dll for thread UI language preferences.
+- RtlGetUILanguageInfo (×1): **to the Inbox** as RtlGetUILanguageInfo (heisenbug): Undocumented ntdll export that returns UI language information.
+- RtlGetUmsCompletionListEvent (×1): **to the Inbox** as RtlGetUmsCompletionListEvent (heisenbug): Exported ntdll function for the User-Mode Scheduling completion list.
+- RtlGetUnloadEventTrace (×1): **to the Inbox** as RtlGetUnloadEventTrace (heisenbug): Undocumented ntdll export that retrieves the DLL unload event trace buffer.
+- RtlGetUnloadEventTraceEx (×1): **to the Inbox** as RtlGetUnloadEventTraceEx (heisenbug): Undocumented ntdll export that retrieves unload event trace data with size and element info.
+- RtlGetUserFlagsHeap (×1): **to the Inbox** as RtlGetUserFlagsHeap (heisenbug): Undocumented ntdll export that reads user flags from a heap.
+- RtlGetUserInfoHeap (×1): **to the Inbox** as RtlGetUserInfoHeap (heisenbug): Undocumented ntdll export that reads user info pointers from a heap.
+- RtlGetUserPreferredUILanguages (×1): **to the Inbox** as RtlGetUserPreferredUILanguages (leak): Documented ntdll function that returns the user's preferred UI languages.
+- RtlGetUserValueHeap (×1): not an answer: Not confidently a real ntdll export; the known heap accessors are RtlGetUserInfoHeap and RtlGetUserFlagsHeap.
+- RtlGetVersion (×1): **to the Inbox** as RtlGetVersion (npe): Documented in the WDK and exported by ntdll; returns OS version info without manifest-based lying.
+- RtlGrowFunctionTable (×1): **to the Inbox** as RtlGrowFunctionTable (race): Exported ntdll function for growing x64 dynamic function tables.
+- RtlGuidToPropertySetName (×1): **to the Inbox** as RtlGuidToPropertySetName (heisenbug): Undocumented ntdll export for property set name conversion.
+- RtlHashUnicodeString (×1): **to the Inbox** as RtlHashUnicodeString (heisenbug): Documented in the WDK and exported by ntdll for hashing Unicode strings.
+- RtlHeapTrkInitialize (×1): **to the Inbox** as RtlHeapTrkInitialize (heisenbug): Undocumented ntdll export that initializes heap tracking.
+- RtlIdentifierAuthoritySid (×1): not an answer: A macro in the WDK headers, not an exported function.
+- RtlIdnToAscii (×1): **to the Inbox** as RtlIdnToAscii (heisenbug): Exported ntdll function for IDN-to-ASCII conversion.
+- RtlIdnToNameprepUnicode (×1): **to the Inbox** as RtlIdnToNameprepUnicode (heisenbug): Exported ntdll function for IDN nameprep Unicode conversion.
+- RtlIdnToUnicode (×1): **to the Inbox** as RtlIdnToUnicode (heisenbug): Exported ntdll function for IDN-to-Unicode conversion.
+- RtlImageDirectoryEntryToData (×1): **to the Inbox** as RtlImageDirectoryEntryToData (leak): Documented in the WDK and exported by ntdll for locating PE data directories.
+- RtlImageNtHeader (×1): **to the Inbox** as RtlImageNtHeader (leak): Documented in the WDK and exported by ntdll for locating the PE NT headers.
+- RtlImageNtHeaderEx (×1): **to the Inbox** as RtlImageNtHeaderEx (heisenbug): Exported ntdll function that validates and returns the PE NT headers with size checks.
+- RtlImageRvaToSection (×1): **to the Inbox** as RtlImageRvaToSection (heisenbug): Exported ntdll function that maps an RVA to its PE section header.
+- RtlImageRvaToVa (×1): **to the Inbox** as RtlImageRvaToVa (heisenbug): Exported ntdll function that converts an RVA to a virtual address.
+- RtlImpersonateLpcClient (×1): not an answer: Not confidently a real ntdll export; unsure whether it exists in current Windows.
+- RtlImpersonateSelf (×1): **to the Inbox** as RtlImpersonateSelf (npe): Documented Win32 function that impersonates the calling process's security context.
+- RtlImpersonateSelfEx (×1): not an answer: Not confidently a real export; only RtlImpersonateSelf is documented.
+- RtlInitAnsiString (×1): **to the Inbox** as RtlInitAnsiString (leak): Exported by ntdll.dll and documented in the WDK for initializing ANSI_STRING structures.
+- RtlInitAnsiStringEx (×1): **to the Inbox** as RtlInitAnsiStringEx (race): Exported by ntdll.dll (Windows 10+) as the extended variant of RtlInitAnsiString, documented in the WDK.
+- RtlInitBarrier (×1): **to the Inbox** as RtlInitBarrier (heisenbug): Undocumented ntdll.dll export that initializes a synchronization barrier, paired with RtlBarrier.
+- RtlInitCodePageTable (×1): **to the Inbox** as RtlInitCodePageTable (heisenbug): Undocumented ntdll.dll export used in NLS code page table setup.
+- RtlInitEnumerationHashTable (×1): **to the Inbox** as RtlInitEnumerationHashTable (heisenbug): Undocumented ntdll.dll export that initializes an enumeration-capable hash table.
+- RtlInitMemoryStream (×1): **to the Inbox** as RtlInitMemoryStream (heisenbug): Undocumented ntdll.dll export that initializes an in-memory stream structure.
+- RtlInitNlsTables (×1): **to the Inbox** as RtlInitNlsTables (heisenbug): Undocumented ntdll.dll export used to initialize National Language Support tables.
+- RtlInitOutOfProcessMemoryStream (×1): **to the Inbox** as RtlInitOutOfProcessMemoryStream (heisenbug): Undocumented ntdll.dll export that initializes a memory stream for out-of-process access.
+- RtlInitString (×1): **to the Inbox** as RtlInitString (leak): Exported by ntdll.dll and documented in the WDK for initializing ANSI_STRING structures.
+- RtlInitStringEx (×1): **to the Inbox** as RtlInitStringEx (race): Exported by ntdll.dll (Windows 10+) as the extended variant of RtlInitString, documented in the WDK.
+- RtlInitStrongEnumerationHashTable (×1): **to the Inbox** as RtlInitStrongEnumerationHashTable (heisenbug): Undocumented ntdll.dll export that initializes a strong-enumeration hash table.
+- RtlInitUnicodeString (×1): **to the Inbox** as RtlInitUnicodeString (leak): Exported by ntdll.dll and documented in the WDK for initializing UNICODE_STRING structures.
+- RtlInitUnicodeStringEx (×1): **to the Inbox** as RtlInitUnicodeStringEx (race): Exported by ntdll.dll (Windows 10+) as the extended variant of RtlInitUnicodeString, documented in the WDK.
+- RtlInitWeakEnumerationHashTable (×1): **to the Inbox** as RtlInitWeakEnumerationHashTable (heisenbug): Undocumented ntdll.dll export that initializes a weak-enumeration hash table.
+- RtlInitializeAtomPackage (×1): **to the Inbox** as RtlInitializeAtomPackage (heisenbug): Undocumented ntdll.dll export that initializes an atom package for the atom table.
+- RtlInitializeBitMap (×1): **to the Inbox** as RtlInitializeBitMap (race): Exported by ntdll.dll and documented in the WDK for initializing RTL_BITMAP structures.
+- RtlInitializeConditionVariable (×1): **to the Inbox** as RtlInitializeConditionVariable (race): Exported by ntdll.dll as the native counterpart of the Win32 InitializeConditionVariable.
+- RtlInitializeContext (×1): **to the Inbox** as RtlInitializeContext (heisenbug): Undocumented ntdll.dll export that sets up a CONTEXT structure for a new thread.
+- RtlInitializeCriticalSection (×1): **to the Inbox** as RtlInitializeCriticalSection (race): Exported by ntdll.dll as the native counterpart of the Win32 InitializeCriticalSection.
+- RtlInitializeCriticalSectionAndSpinCount (×1): **to the Inbox** as RtlInitializeCriticalSectionAndSpinCount (race): Exported by ntdll.dll as the native counterpart of InitializeCriticalSectionAndSpinCount.
+- RtlInitializeCriticalSectionEx (×1): **to the Inbox** as RtlInitializeCriticalSectionEx (race): Exported by ntdll.dll as the native counterpart of InitializeCriticalSectionEx.
+- RtlInitializeExceptionChain (×1): **to the Inbox** as RtlInitializeExceptionChain (heisenbug): Undocumented ntdll.dll export that initializes the structured exception handler chain.
+- RtlInitializeExtendedContext (×1): **to the Inbox** as RtlInitializeExtendedContext (heisenbug): Undocumented ntdll.dll export that prepares an extended CONTEXT buffer for AVX state.
+- RtlInitializeGenericTable (×1): **to the Inbox** as RtlInitializeGenericTable (race): Exported by ntdll.dll and documented in the WDK for initializing generic binary search tables.
+- RtlInitializeGenericTableAvl (×1): **to the Inbox** as RtlInitializeGenericTableAvl (heisenbug): Exported by ntdll.dll and documented in the WDK as the AVL-tree variant of RtlInitializeGenericTable.
+- RtlInitializeHandleTable (×1): not an answer: Unsure it is an exported ntdll function, so not counted.
+- RtlInitializeNtUserPfn (×1): **to the Inbox** as RtlInitializeNtUserPfn (heisenbug): Undocumented ntdll export used to set up win32k's user PFN data.
+- RtlInitializeProfile (×1): not an answer: No known exported ntdll or Win32 function by this name.
+- RtlInitializeRXact (×1): **to the Inbox** as RtlInitializeRXact (heisenbug): Undocumented ntdll export for initializing resource transactions.
+- RtlInitializeRangeList (×1): **to the Inbox** as RtlInitializeRangeList (heisenbug): Exported ntdll function that initializes a range list, alongside RtlAddRange.
+- RtlInitializeResource (×1): **to the Inbox** as RtlInitializeResource (leak): Exported ntdll function that initializes an executive resource lock.
+- RtlInitializeSListHead (×1): **to the Inbox** as RtlInitializeSListHead (leak): Exported ntdll function behind InitializeSListHead for lock-free singly linked lists.
+- RtlInitializeSRWLock (×1): **to the Inbox** as RtlInitializeSRWLock (npe): Documented ntdll function behind InitializeSRWLock for slim reader/writer locks.
+- RtlInitializeSid (×1): **to the Inbox** as RtlInitializeSid (npe): Documented ntdll function that initializes a SID structure.
+- RtlInitializeSidEx (×1): **to the Inbox** as RtlInitializeSidEx (race): Exported ntdll function that initializes a SID with a variable number of subauthorities.
+- RtlInitializeStackTraceDataBase (×1): not an answer: Unsure it is an exported ntdll function, so not counted.
+- RtlInsertElementGenericTable (×1): **to the Inbox** as RtlInsertElementGenericTable (leak): Documented ntdll generic table function that inserts an element.
+- RtlInsertElementGenericTableAvl (×1): **to the Inbox** as RtlInsertElementGenericTableAvl (race): Documented ntdll AVL-tree variant of generic table insertion.
+- RtlInsertElementGenericTableFull (×1): **to the Inbox** as RtlInsertElementGenericTableFull (race): Documented ntdll generic table insertion that also returns the node.
+- RtlInsertElementGenericTableFullAvl (×1): **to the Inbox** as RtlInsertElementGenericTableFullAvl (heisenbug): Documented ntdll AVL-tree variant of the full generic table insertion.
+- RtlInsertEntryHashTable (×1): **to the Inbox** as RtlInsertEntryHashTable (heisenbug): Exported ntdll hash table function that inserts an entry.
+- RtlInstallFunctionTableCallback (×1): **to the Inbox** as RtlInstallFunctionTableCallback (leak): Documented ntdll function that registers dynamic function table callbacks for unwinding.
+- RtlInt64ToUnicodeString (×1): **to the Inbox** as RtlInt64ToUnicodeString (race): Documented ntdll function converting a 64-bit integer to a Unicode string.
+- RtlIntegerToChar (×1): **to the Inbox** as RtlIntegerToChar (race): Exported ntdll function converting an integer to a character string.
+- RtlIntegerToUnicodeString (×1): **to the Inbox** as RtlIntegerToUnicodeString (leak): Documented ntdll function converting an integer to a Unicode string.
+- RtlInterlockedClearBitRun (×1): **to the Inbox** as RtlInterlockedClearBitRun (heisenbug): Exported ntdll function that atomically clears a run of bits.
+- RtlInterlockedCompareExchange64 (×1): **to the Inbox** as RtlInterlockedCompareExchange64 (race): Exported ntdll function performing a 64-bit interlocked compare-exchange.
+- RtlInterlockedFlushSList (×1): **to the Inbox** as RtlInterlockedFlushSList (race): Documented ntdll function that empties an interlocked singly linked list.
+- RtlInterlockedPopEntrySList (×1): **to the Inbox** as RtlInterlockedPopEntrySList (leak): Documented ntdll function that pops an entry from an interlocked singly linked list.
+- RtlInterlockedPushEntrySList (×1): **to the Inbox** as RtlInterlockedPushEntrySList (leak): Documented ntdll function that pushes an entry onto an interlocked singly linked list.
+- RtlInterlockedPushListSList (×1): **to the Inbox** as RtlInterlockedPushListSList (leak): Exported by ntdll and documented in the Windows Driver Kit as an SLIST push routine.
+- RtlInterlockedPushListSListEx (×1): **to the Inbox** as RtlInterlockedPushListSListEx (leak): Exported by ntdll since Windows 8 as the extended SLIST push routine.
+- RtlInterlockedSetBitRun (×1): **to the Inbox** as RtlInterlockedSetBitRun (heisenbug): Undocumented ntdll bit-run interlocked helper, paired with RtlInterlockedClearBitRun.
+- RtlInvertRangeList (×1): **to the Inbox** as RtlInvertRangeList (race): Exported by ntdll and documented in the WDK as a range-list inversion routine.
+- RtlIoDecodeMemIoResource (×1): **to the Inbox** as RtlIoDecodeMemIoResource (race): WDK-documented kernel routine that decodes memory I/O resource descriptors.
+- RtlIoEncodeMemIoResource (×1): **to the Inbox** as RtlIoEncodeMemIoResource (race): WDK-documented kernel routine that encodes memory I/O resource descriptors.
+- RtlIpv4AddressToStringA (×1): **to the Inbox** as RtlIpv4AddressToStringA (leak): Exported by ntdll as the ANSI IPv4 address-to-string conversion routine.
+- RtlIpv4AddressToStringExA (×1): **to the Inbox** as RtlIpv4AddressToStringExA (race): Exported by ntdll since Windows 8 as the ANSI IPv4 address-to-string routine with port.
+- RtlIpv4AddressToStringExW (×1): **to the Inbox** as RtlIpv4AddressToStringExW (race): Exported by ntdll since Windows 8 as the wide IPv4 address-to-string routine with port.
+- RtlIpv4AddressToStringW (×1): **to the Inbox** as RtlIpv4AddressToStringW (leak): Exported by ntdll as the wide IPv4 address-to-string conversion routine.
+- RtlIpv4StringToAddressA (×1): **to the Inbox** as RtlIpv4StringToAddressA (leak): Exported by ntdll as the ANSI IPv4 string-to-address conversion routine.
+- RtlIpv4StringToAddressExA (×1): **to the Inbox** as RtlIpv4StringToAddressExA (race): Exported by ntdll since Windows 8 as the ANSI IPv4 string-to-address routine with port.
+- RtlIpv4StringToAddressExW (×1): **to the Inbox** as RtlIpv4StringToAddressExW (race): Exported by ntdll since Windows 8 as the wide IPv4 string-to-address routine with port.
+- RtlIpv4StringToAddressW (×1): **to the Inbox** as RtlIpv4StringToAddressW (leak): Exported by ntdll as the wide IPv4 string-to-address conversion routine.
+- RtlIpv6AddressToStringA (×1): **to the Inbox** as RtlIpv6AddressToStringA (leak): Exported by ntdll as the ANSI IPv6 address-to-string conversion routine.
+- RtlIpv6AddressToStringExA (×1): **to the Inbox** as RtlIpv6AddressToStringExA (race): Exported by ntdll since Windows 8 as the ANSI IPv6 address-to-string routine with scope and port.
+- RtlIpv6AddressToStringExW (×1): **to the Inbox** as RtlIpv6AddressToStringExW (race): Exported by ntdll since Windows 8 as the wide IPv6 address-to-string routine with scope and port.
+- RtlIpv6AddressToStringW (×1): **to the Inbox** as RtlIpv6AddressToStringW (leak): Exported by ntdll as the wide IPv6 address-to-string conversion routine.
+- RtlIpv6StringToAddressA (×1): **to the Inbox** as RtlIpv6StringToAddressA (leak): Exported by ntdll as the ANSI IPv6 string-to-address conversion routine.
+- RtlIpv6StringToAddressExA (×1): **to the Inbox** as RtlIpv6StringToAddressExA (race): Exported by ntdll since Windows 8 as the ANSI IPv6 string-to-address routine with scope and port.
+- RtlIpv6StringToAddressExW (×1): **to the Inbox** as RtlIpv6StringToAddressExW (race): Exported by ntdll since Windows 8 as the wide IPv6 string-to-address routine with scope and port.
+- RtlIpv6StringToAddressW (×1): **to the Inbox** as RtlIpv6StringToAddressW (leak): Exported by ntdll as the wide IPv6 string-to-address conversion routine.
+- RtlIsActivationContextActive (×1): **to the Inbox** as RtlIsActivationContextActive (race): Exported by ntdll as a side-by-side activation context status check.
+- RtlIsCapabilitySid (×1): **to the Inbox** as RtlIsCapabilitySid (race): Exported by ntdll since Windows 8 as the test for capability SIDs.
+- RtlIsCriticalSectionLocked (×1): **to the Inbox** as RtlIsCriticalSectionLocked (heisenbug): Undocumented ntdll export that reports whether a critical section is locked.
+- RtlIsCriticalSectionLockedByThread (×1): **to the Inbox** as RtlIsCriticalSectionLockedByThread (heisenbug): Undocumented export of ntdll.dll for checking whether a critical section is locked by the calling thread.
+- RtlIsCurrentThreadAttachExempt (×1): **to the Inbox** as RtlIsCurrentThreadAttachExempt (heisenbug): Undocumented ntdll.dll export used by the loader to check DLL attach-exempt threads.
+- RtlIsDosDeviceName_U (×1): **to the Inbox** as RtlIsDosDeviceName_U (heisenbug): Undocumented ntdll.dll export that tests whether a Unicode path names a DOS device.
+- RtlIsEcCode (×1): not an answer: Not confidently a real exported Windows function.
+- RtlIsGenericTableEmpty (×1): **to the Inbox** as RtlIsGenericTableEmpty (leak): Documented in the WDK as an ntoskrnl/ntdll generic-table routine that reports whether the table is empty.
+- RtlIsGenericTableEmptyAvl (×1): **to the Inbox** as RtlIsGenericTableEmptyAvl (race): WDK generic-table routine for AVL-based tables, the AVL counterpart of RtlIsGenericTableEmpty.
+- RtlIsMultiSessionSku (×1): **to the Inbox** as RtlIsMultiSessionSku (heisenbug): Undocumented ntdll.dll export reporting whether the SKU supports multiple Terminal Services sessions.
+- RtlIsNameInExpression (×1): **to the Inbox** as RtlIsNameInExpression (race): Documented WDK/ntdll routine that matches a name against a wildcard expression.
+- RtlIsNameLegalDOS8Dot3 (×1): **to the Inbox** as RtlIsNameLegalDOS8Dot3 (race): Documented WDK/ntdll routine that tests whether a name is legal in 8.3 DOS format.
+- RtlIsNormalizedString (×1): **to the Inbox** as RtlIsNormalizedString (heisenbug): Exported ntdll.dll function that checks whether a string is in a given Unicode normalization form.
+- RtlIsPackageSid (×1): **to the Inbox** as RtlIsPackageSid (heisenbug): Undocumented ntdll.dll export that tests whether a SID identifies an app package.
+- RtlIsParentOfChildAppContainer (×1): **to the Inbox** as RtlIsParentOfChildAppContainer (heisenbug): Undocumented ntdll.dll export for checking the parent-child relationship of AppContainers.
+- RtlIsProcessorFeaturePresent (×1): not an answer: The real function is the Win32 IsProcessorFeaturePresent in kernel32; no Rtl-prefixed export is known.
+- RtlIsRangeAvailable (×1): **to the Inbox** as RtlIsRangeAvailable (race): Documented WDK routine that checks whether a range is free in an RTL_RANGE_LIST.
+- RtlIsTextUnicode (×1): **to the Inbox** as RtlIsTextUnicode (leak): Exported ntdll.dll function that heuristically tests whether a buffer contains Unicode text.
+- RtlIsThreadWithinLoaderCallout (×1): **to the Inbox** as RtlIsThreadWithinLoaderCallout (heisenbug): Undocumented ntdll.dll export that reports whether the thread is inside a loader callout.
+- RtlIsUntrustedObject (×1): **to the Inbox** as RtlIsUntrustedObject (heisenbug): Undocumented ntdll.dll export used for checking untrusted-object state.
+- RtlIsValidHandle (×1): not an answer: Not confidently a real exported Windows function.
+- RtlIsValidIndexHandle (×1): **to the Inbox** as RtlIsValidIndexHandle (heisenbug): Undocumented ntdll.dll export that validates an index handle in an RTL handle table.
+- RtlIsValidLocaleName (×1): **to the Inbox** as RtlIsValidLocaleName (heisenbug): Undocumented ntdll.dll export that checks whether a locale name is valid.
+- RtlIsValidProcessTrustLabelSid (×1): **to the Inbox** as RtlIsValidProcessTrustLabelSid (heisenbug): Undocumented ntdll.dll export that validates a process trust label SID.
+- RtlKnownExceptionFilter (×1): **to the Inbox** as RtlKnownExceptionFilter (heisenbug): Undocumented ntdll.dll export used as a standard exception filter.
+- RtlLCIDToCultureName (×1): **to the Inbox** as RtlLCIDToCultureName (heisenbug): Undocumented ntdll.dll export that maps an LCID to a culture name.
+- RtlLargeIntegerAdd (×1): **to the Inbox** as RtlLargeIntegerAdd (race): Documented WDK/ntdll routine that adds two LARGE_INTEGER values.
+- RtlLargeIntegerArithmeticShift (×1): **to the Inbox** as RtlLargeIntegerArithmeticShift (race): Documented WDK/ntdll routine that performs an arithmetic right shift on a LARGE_INTEGER.
+- RtlLargeIntegerDivide (×1): **to the Inbox** as RtlLargeIntegerDivide (race): Exported by ntdll.dll as a native large-integer arithmetic routine.
+- RtlLargeIntegerNegate (×1): **to the Inbox** as RtlLargeIntegerNegate (heisenbug): Exported by ntdll.dll as a native large-integer negation routine.
+- RtlLargeIntegerShiftLeft (×1): **to the Inbox** as RtlLargeIntegerShiftLeft (heisenbug): Exported by ntdll.dll as a native large-integer left-shift routine.
+- RtlLargeIntegerShiftRight (×1): **to the Inbox** as RtlLargeIntegerShiftRight (heisenbug): Exported by ntdll.dll as a native large-integer right-shift routine.
+- RtlLargeIntegerSubtract (×1): **to the Inbox** as RtlLargeIntegerSubtract (heisenbug): Exported by ntdll.dll as a native large-integer subtraction routine.
+- RtlLargeIntegerToChar (×1): **to the Inbox** as RtlLargeIntegerToChar (heisenbug): Exported by ntdll.dll as a native routine converting a large integer to a character string.
+- RtlLcidToLocaleName (×1): **to the Inbox** as RtlLcidToLocaleName (heisenbug): Exported by ntdll.dll as the native counterpart of LCIDToLocaleName.
+- RtlLeaveCriticalSection (×1): **to the Inbox** as RtlLeaveCriticalSection (npe): Exported by ntdll.dll and widely used by developers to release a critical section.
+- RtlLengthRequiredSid (×1): **to the Inbox** as RtlLengthRequiredSid (heisenbug): Exported by ntdll.dll to compute the buffer size needed for a SID with a given subauthority count.
+- RtlLengthSecurityDescriptor (×1): **to the Inbox** as RtlLengthSecurityDescriptor (heisenbug): Exported by ntdll.dll to return the length of a security descriptor.
+- RtlLengthSid (×1): **to the Inbox** as RtlLengthSid (race): Exported by ntdll.dll to return the length in bytes of a SID.
+- RtlLengthSidAsUnicodeString (×1): **to the Inbox** as RtlLengthSidAsUnicodeString (heisenbug): Exported by ntdll.dll to compute the string length needed to represent a SID as text.
+- RtlLoadString (×1): not an answer: No such ntdll or system DLL export is known; LoadString exists only as the user32/kernel32 wrapper.
+- RtlLocalTimeToSystemTime (×1): **to the Inbox** as RtlLocalTimeToSystemTime (race): Exported by ntdll.dll to convert local time to system (UTC) time.
+- RtlLocaleNameToLcid (×1): **to the Inbox** as RtlLocaleNameToLcid (heisenbug): Exported by ntdll.dll as the native counterpart of LocaleNameToLCID.
+- RtlLocateExtendedFeature (×1): **to the Inbox** as RtlLocateExtendedFeature (heisenbug): Exported by ntdll.dll to locate a processor extended feature (XSTATE) within a context buffer.
+- RtlLocateLegacyContext (×1): **to the Inbox** as RtlLocateLegacyContext (heisenbug): Exported by ntdll.dll to locate the legacy floating-point area within an extended context.
+- RtlLockBootStatusData (×1): **to the Inbox** as RtlLockBootStatusData (heisenbug): Exported by ntdll.dll to lock boot status data for access.
+- RtlLockCurrentThread (×1): not an answer: Not a known ntdll or system DLL export; the thread-locking routines are not documented under this name.
+- RtlLockHeap (×1): **to the Inbox** as RtlLockHeap (leak): Exported by ntdll.dll to lock a heap for exclusive access, paired with RtlUnlockHeap.
+- RtlLockMemoryBlockLookaside (×1): **to the Inbox** as RtlLockMemoryBlockLookaside (heisenbug): Exported by ntdll.dll to lock a memory block lookaside list.
+- RtlLockMemoryStreamRegion (×1): **to the Inbox** as RtlLockMemoryStreamRegion (heisenbug): Exported by ntdll.dll to lock a region of a memory stream.
+- RtlLockMemoryZone (×1): **to the Inbox** as RtlLockMemoryZone (heisenbug): Exported by ntdll.dll to lock a memory zone, paired with RtlUnlockMemoryZone.
+- RtlLockModuleSection (×1): not an answer: No such ntdll or system DLL export is known; I am unsure it exists.
+- RtlLogStackBackTrace (×1): **to the Inbox** as RtlLogStackBackTrace (heisenbug): Exported by ntdll.dll to log the current stack backtrace for heap debugging.
+- RtlLookupAtomInAtomTable (×1): **to the Inbox** as RtlLookupAtomInAtomTable (heisenbug): Exported by ntdll as part of the atom table API alongside RtlAddAtomToAtomTable.
+- RtlLookupElementGenericTable (×1): **to the Inbox** as RtlLookupElementGenericTable (leak): Documented ntdll/ntoskrnl generic table routine that searches for an element in a generic table.
+- RtlLookupElementGenericTableAvl (×1): **to the Inbox** as RtlLookupElementGenericTableAvl (race): Exported AVL-tree variant of the generic table lookup routine in ntdll/ntoskrnl.
+- RtlLookupElementGenericTableFull (×1): **to the Inbox** as RtlLookupElementGenericTableFull (heisenbug): Exported ntdll/ntoskrnl generic table lookup variant that also returns the element's position.
+- RtlLookupElementGenericTableFullAvl (×1): **to the Inbox** as RtlLookupElementGenericTableFullAvl (heisenbug): Exported AVL-tree variant of the full generic table lookup in ntdll/ntoskrnl.
+- RtlLookupEntryHashTable (×1): not an answer: Not a function I can confirm as an exported Windows API routine.
+- RtlLookupFunctionEntry (×1): **to the Inbox** as RtlLookupFunctionEntry (leak): Documented x64 exception-handling routine that finds the RUNTIME_FUNCTION entry for a code address.
+- RtlLookupFunctionTable (×1): not an answer: No such exported Windows API routine that I can confirm; the real one is RtlLookupFunctionEntry.
+- RtlLookupSymbolByAddress (×1): not an answer: Not an exported Windows API function; symbol-from-address lookup is DbgHelp's SymFromAddr.
+- RtlLookupSymbolByName (×1): not an answer: Not an exported Windows API function; symbol lookup by name is DbgHelp's SymFromName.
+- RtlMakeSelfRelativeSD (×1): **to the Inbox** as RtlMakeSelfRelativeSD (leak): Documented security routine that converts an absolute security descriptor to self-relative form.
+- RtlMapGenericMask (×1): **to the Inbox** as RtlMapGenericMask (race): Documented routine that maps generic access rights in an access mask to specific rights.
+- RtlMapSecurityErrorToNtStatus (×1): **to the Inbox** as RtlMapSecurityErrorToNtStatus (heisenbug): Exported ntdll routine that converts a security error code to an NTSTATUS value.
+- RtlMergeRangeLists (×1): **to the Inbox** as RtlMergeRangeLists (heisenbug): Exported ntdll/WDK routine that merges two range lists.
+- RtlMoveMemory (×1): **to the Inbox** as RtlMoveMemory (npe): Documented memory routine (memmove-equivalent) that Windows developers commonly use.
+- RtlMultiAppendUnicodeStringBuffer (×1): **to the Inbox** as RtlMultiAppendUnicodeStringBuffer (heisenbug): Exported ntdll/WDK routine that appends multiple strings to a Unicode string buffer.
+- RtlMultiByteToUnicodeN (×1): **to the Inbox** as RtlMultiByteToUnicodeN (race): Documented ntdll routine that converts a multibyte string to Unicode with a size limit.
+- RtlMultiByteToUnicodeSize (×1): **to the Inbox** as RtlMultiByteToUnicodeSize (race): Documented ntdll routine that computes the Unicode size needed for a multibyte string.
+- RtlMultipleAllocateHeap (×1): **to the Inbox** as RtlMultipleAllocateHeap (heisenbug): Exported ntdll heap routine that allocates multiple blocks in one call.
+- RtlMultipleFreeHeap (×1): **to the Inbox** as RtlMultipleFreeHeap (heisenbug): Exported ntdll heap routine that frees multiple blocks in one call.
+- RtlNewInstanceSecurityObject (×1): **to the Inbox** as RtlNewInstanceSecurityObject (heisenbug): Exported ntdll security routine that creates a new security object for a new instance.
+- RtlNewSecurityGrantedAccess (×1): not an answer: Not a function I can confirm as an exported Windows API routine.
+- RtlNewSecurityObject (×1): **to the Inbox** as RtlNewSecurityObject (race): Documented ntdll routine that creates a new security descriptor for an object.
+- RtlNewSecurityObjectEx (×1): **to the Inbox** as RtlNewSecurityObjectEx (heisenbug): Exported extended variant of RtlNewSecurityObject in ntdll.
+- RtlNewSecurityObjectWithMultipleInheritance (×1): **to the Inbox** as RtlNewSecurityObjectWithMultipleInheritance (heisenbug): Exported ntdll routine that creates a security object with multiple inheritance sources.
+- RtlNormalizeProcessParams (×1): **to the Inbox** as RtlNormalizeProcessParams (heisenbug): Undocumented ntdll export that converts RTL_USER_PROCESS_PARAMETERS to absolute form.
+- RtlNormalizeString (×1): not an answer: Not a function I can confirm as a Windows API export; the known normalization API is NormalizeString in normaliz.dll.
+- RtlNtPathNameToDosPathName (×1): not an answer: Unsure whether this ntdll export exists; the known conversion routines are RtlDosPathNameToNtPathName_U and related.
+- RtlNtStatusToDosError (×1): **to the Inbox** as RtlNtStatusToDosError (leak): Documented ntdll export that maps an NTSTATUS code to a Win32 error code.
+- RtlNtStatusToDosErrorNoTeb (×1): **to the Inbox** as RtlNtStatusToDosErrorNoTeb (heisenbug): Undocumented ntdll export, a TEB-free variant of RtlNtStatusToDosError.
+- RtlNtdllName (×1): not an answer: Not a function; it is not a known exported Windows API routine.
+- RtlNumberGenericTableElements (×1): **to the Inbox** as RtlNumberGenericTableElements (race): Documented ntdll export that returns the element count of a generic table.
+- RtlNumberGenericTableElementsAvl (×1): **to the Inbox** as RtlNumberGenericTableElementsAvl (heisenbug): Undocumented ntdll export, the AVL-table variant of RtlNumberGenericTableElements.
+- RtlNumberOfClearBits (×1): **to the Inbox** as RtlNumberOfClearBits (leak): Documented ntdll export that counts cleared bits in a bitmap.
+- RtlNumberOfClearBitsInRange (×1): **to the Inbox** as RtlNumberOfClearBitsInRange (race): Documented ntdll export that counts cleared bits within a bitmap range.
+- RtlNumberOfSetBits (×1): **to the Inbox** as RtlNumberOfSetBits (leak): Documented ntdll export that counts set bits in a bitmap.
+- RtlNumberOfSetBitsInRange (×1): **to the Inbox** as RtlNumberOfSetBitsInRange (race): Documented ntdll export that counts set bits within a bitmap range.
+- RtlNumberOfSetBitsUlongPtr (×1): **to the Inbox** as RtlNumberOfSetBitsUlongPtr (heisenbug): Ntdll export, the pointer-sized variant of RtlNumberOfSetBits.
+- RtlOemStringToUnicodeSize (×1): **to the Inbox** as RtlOemStringToUnicodeSize (race): Documented ntdll export that computes the Unicode size needed for an OEM string.
+- RtlOemStringToUnicodeString (×1): **to the Inbox** as RtlOemStringToUnicodeString (leak): Documented ntdll export that converts an OEM string to a Unicode string.
+- RtlOemToUnicodeN (×1): **to the Inbox** as RtlOemToUnicodeN (leak): Documented ntdll export that converts a bounded OEM buffer to Unicode.
+- RtlOnMappedStreamEvent (×1): not an answer: Unsure this is an exported system DLL function; I cannot confirm it.
+- RtlOpenCurrentUser (×1): **to the Inbox** as RtlOpenCurrentUser (race): Documented ntdll export that opens the registry key for the current user.
+- RtlOsDeploymentState (×1): **to the Inbox** as RtlOsDeploymentState (heisenbug): Ntdll export (Windows 10+) that reports the OS deployment state.
+- RtlOwnerAcesPresent (×1): **to the Inbox** as RtlOwnerAcesPresent (heisenbug): Ntdll export that checks whether a security descriptor's ACL contains owner ACEs.
+- RtlPcToFileHeader (×1): **to the Inbox** as RtlPcToFileHeader (race): Documented ntdll export that finds the image base containing a program counter.
+- RtlPinAtomInAtomTable (×1): **to the Inbox** as RtlPinAtomInAtomTable (heisenbug): Undocumented ntdll export that pins an atom in the atom table.
+- RtlPopFrame (×1): **to the Inbox** as RtlPopFrame (heisenbug): Ntdll export that pops an activation frame pushed by RtlPushFrame.
+- RtlPrefixString (×1): **to the Inbox** as RtlPrefixString (leak): Documented ntdll export that checks whether one ANSI string is a prefix of another.
+- RtlPrefixUnicodeString (×1): **to the Inbox** as RtlPrefixUnicodeString (leak): Documented ntdll export that checks whether one Unicode string is a prefix of another.
+- RtlPrepareForProcessCloning (×1): not an answer: I could not confirm this as an exported ntdll function, so I cannot verify it as a real Windows API.
+- RtlProcessFlsData (×1): **to the Inbox** as RtlProcessFlsData (heisenbug): An exported ntdll function used for Fiber Local Storage processing.
+- RtlPropertySetNameToGuid (×1): not an answer: I could not confirm this as an exported Windows API function.
+- RtlProtectHeap (×1): **to the Inbox** as RtlProtectHeap (heisenbug): An exported ntdll heap function that changes heap memory protection.
+- RtlPublishWnfStateData (×1): **to the Inbox** as RtlPublishWnfStateData (heisenbug): An exported ntdll function in the Windows Notification Facility (WNF) state API.
+- RtlPushFrame (×1): **to the Inbox** as RtlPushFrame (heisenbug): An exported ntdll function that pushes a frame onto the thread's frame chain, paired with RtlPopFrame.
+- RtlQueryActivationContextApplicationSettings (×1): **to the Inbox** as RtlQueryActivationContextApplicationSettings (heisenbug): An exported ntdll function for querying application settings from an activation context.
+- RtlQueryAtomInAtomTable (×1): **to the Inbox** as RtlQueryAtomInAtomTable (heisenbug): An exported ntdll function for looking up an atom in a native atom table.
+- RtlQueryCriticalSectionOwner (×1): **to the Inbox** as RtlQueryCriticalSectionOwner (heisenbug): An exported ntdll function that reports the owning thread of a critical section.
+- RtlQueryDepthSList (×1): **to the Inbox** as RtlQueryDepthSList (heisenbug): An exported ntdll function that returns the depth of a singly linked list.
+- RtlQueryDynamicTimeZoneInformation (×1): **to the Inbox** as RtlQueryDynamicTimeZoneInformation (heisenbug): An exported ntdll function that retrieves dynamic time zone information.
+- RtlQueryElevationFlags (×1): **to the Inbox** as RtlQueryElevationFlags (heisenbug): An exported ntdll function that reports UAC elevation flags for the current process.
+- RtlQueryEnvironmentVariable (×1): **to the Inbox** as RtlQueryEnvironmentVariable (leak): An exported ntdll function for reading an environment variable, a native counterpart to GetEnvironmentVariable.
+- RtlQueryEnvironmentVariable_U (×1): **to the Inbox** as RtlQueryEnvironmentVariable_U (heisenbug): An exported ntdll function that reads an environment variable using UNICODE_STRING parameters.
+- RtlQueryHeapInformation (×1): **to the Inbox** as RtlQueryHeapInformation (heisenbug): An exported ntdll function that queries information about a heap.
+- RtlQueryInformationAcl (×1): **to the Inbox** as RtlQueryInformationAcl (heisenbug): An exported ntdll function that retrieves ACL information, the native counterpart of GetAclInformation.
+- RtlQueryInformationActivationContext (×1): **to the Inbox** as RtlQueryInformationActivationContext (heisenbug): An exported ntdll function that queries information about an activation context.
+- RtlQueryInformationActiveActivationContext (×1): **to the Inbox** as RtlQueryInformationActiveActivationContext (heisenbug): An exported ntdll function that queries the currently active activation context.
+- RtlQueryInterfaceMemoryStream (×1): not an answer: I could not confirm this as an exported Windows API function.
+- RtlQueryModuleInformation (×1): not an answer: I could not confirm this as an exported Windows API function.
+- RtlQueryPackageClaims (×1): **to the Inbox** as RtlQueryPackageClaims (heisenbug): An exported ntdll function that queries package claims for app package identity.
+- RtlQueryPackageIdentity (×1): **to the Inbox** as RtlQueryPackageIdentity (heisenbug): An exported ntdll function that queries the package identity of a process.
+- RtlQueryPackageIdentityEx (×1): **to the Inbox** as RtlQueryPackageIdentityEx (heisenbug): An exported ntdll function that extends RtlQueryPackageIdentity with additional package information.
+- RtlQueryPerformanceCounter (×1): **to the Inbox** as RtlQueryPerformanceCounter (race): An exported ntdll function, the native counterpart to the kernel32 QueryPerformanceCounter.
+- RtlQueryPerformanceFrequency (×1): **to the Inbox** as RtlQueryPerformanceFrequency (race): An exported ntdll function, the native counterpart to the kernel32 QueryPerformanceFrequency.
+- RtlQueryProcessBackTraceInformation (×1): **to the Inbox** as RtlQueryProcessBackTraceInformation (race): Exported by ntdll.dll for retrieving a process's back-trace information, documented in reverse-engineering references.
+- RtlQueryProcessDebugInformation (×1): **to the Inbox** as RtlQueryProcessDebugInformation (race): Exported by ntdll.dll for collecting process debug information, documented in Windows internals references.
+- RtlQueryProcessHeapInformation (×1): **to the Inbox** as RtlQueryProcessHeapInformation (race): Exported by ntdll.dll for enumerating a process's heap information, documented in Windows internals references.
+- RtlQueryProcessLockInformation (×1): **to the Inbox** as RtlQueryProcessLockInformation (heisenbug): Exported by ntdll.dll for retrieving a process's lock information, documented in Windows internals references.
+- RtlQueryProperties (×1): not an answer: Not a function I can confirm as an exported Windows API function.
+- RtlQueryPropertyNames (×1): not an answer: Not a function I can confirm as an exported Windows API function.
+- RtlQueryPropertySet (×1): not an answer: Not a function I can confirm as an exported Windows API function.
+- RtlQueryProtectedPolicy (×1): **to the Inbox** as RtlQueryProtectedPolicy (heisenbug): Exported by ntdll.dll for querying protected process policy, documented in phnt and ReactOS references.
+- RtlQueryRegistryValues (×1): **to the Inbox** as RtlQueryRegistryValues (race): Documented by Microsoft in the Windows Driver Kit as an ntdll registry-query routine.
+- RtlQueryRegistryValuesEx (×1): **to the Inbox** as RtlQueryRegistryValuesEx (heisenbug): Exported by ntdll.dll as the extended registry-values query routine, documented in the Windows Driver Kit.
+- RtlQueryResourcePolicy (×1): not an answer: Not a function I can confirm as an exported Windows API function.
+- RtlQuerySecurityObject (×1): **to the Inbox** as RtlQuerySecurityObject (race): Exported by ntdll.dll for querying a security descriptor, documented in the Windows Driver Kit.
+- RtlQueryTagHeap (×1): **to the Inbox** as RtlQueryTagHeap (heisenbug): Exported by ntdll.dll for querying heap tag information, documented in phnt and ReactOS references.
+- RtlQueryThreadProfiling (×1): **to the Inbox** as RtlQueryThreadProfiling (heisenbug): Exported by ntdll.dll for querying thread profiling state, documented in phnt references.
+- RtlQueryTimeZoneInformation (×1): **to the Inbox** as RtlQueryTimeZoneInformation (race): Exported by ntdll.dll for retrieving time zone settings, documented by Microsoft.
+- RtlQueryUmsThreadInformation (×1): **to the Inbox** as RtlQueryUmsThreadInformation (heisenbug): Exported by ntdll.dll for querying User-Mode Scheduling thread information, documented in phnt references.
+- RtlQueryUnbiasedInterruptTime (×1): **to the Inbox** as RtlQueryUnbiasedInterruptTime (race): Exported by ntdll.dll for retrieving unbiased interrupt time, documented by Microsoft.
+- RtlQueryValidationRunlevel (×1): **to the Inbox** as RtlQueryValidationRunlevel (heisenbug): Exported by ntdll.dll for querying the validation runlevel, documented in phnt references.
+- RtlQueryWnfMetaNotification (×1): **to the Inbox** as RtlQueryWnfMetaNotification (heisenbug): Exported by ntdll.dll as part of the Windows Notification Facility API, documented in reverse-engineering references.
+- RtlQueryWnfStateData (×1): **to the Inbox** as RtlQueryWnfStateData (heisenbug): Exported by ntdll.dll for reading Windows Notification Facility state data, documented in reverse-engineering references.
+- RtlQueryWnfStateDataWithExplicitScope (×1): **to the Inbox** as RtlQueryWnfStateDataWithExplicitScope (heisenbug): Exported by ntdll.dll as a scoped variant of WNF state-data queries, documented in reverse-engineering references.
+- RtlQueueApcWow64Thread (×1): **to the Inbox** as RtlQueueApcWow64Thread (heisenbug): Exported by ntdll.dll for queueing an APC to a WOW64 thread, documented in reverse-engineering references.
+- RtlQueueWorkItem (×1): **to the Inbox** as RtlQueueWorkItem (race): Exported by ntdll.dll for queuing work items to the thread pool, documented by Microsoft.
+- RtlRaiseException (×1): **to the Inbox** as RtlRaiseException (race): Exported by ntdll.dll for raising a structured exception, documented by Microsoft.
+- RtlRaiseStatus (×1): **to the Inbox** as RtlRaiseStatus (race): Exported by ntdll.dll for raising an NTSTATUS exception, documented in the Windows Driver Kit.
+- RtlRandom (×1): **to the Inbox** as RtlRandom (npe): Exported by ntdll.dll and documented in the Windows DDK as a pseudo-random number generator.
+- RtlRandomEx (×1): **to the Inbox** as RtlRandomEx (leak): Exported by ntdll.dll as an extended random-number generator documented in the Windows DDK.
+- RtlRbInsertNodeEx (×1): **to the Inbox** as RtlRbInsertNodeEx (heisenbug): Exported by ntdll.dll for inserting nodes into red-black trees.
+- RtlRbRemoveNode (×1): **to the Inbox** as RtlRbRemoveNode (heisenbug): Exported by ntdll.dll for removing nodes from red-black trees.
+- RtlReAllocateHeap (×1): **to the Inbox** as RtlReAllocateHeap (leak): Exported by ntdll.dll as the native counterpart of HeapReAlloc.
+- RtlReadMemoryStream (×1): not an answer: Not confidently recognised as an exported ntdll function, so treated as unsure.
+- RtlReadOutOfProcessMemoryStream (×1): not an answer: Not confidently recognised as an exported ntdll function, so treated as unsure.
+- RtlReadThreadProfilingData (×1): **to the Inbox** as RtlReadThreadProfilingData (heisenbug): Exported by ntdll.dll for reading thread profiling data.
+- RtlRealPredecessor (×1): **to the Inbox** as RtlRealPredecessor (heisenbug): Exported by ntdll.dll for finding the in-order predecessor in generic tables.
+- RtlRealSuccessor (×1): **to the Inbox** as RtlRealSuccessor (heisenbug): Exported by ntdll.dll for finding the in-order successor in generic tables.
+- RtlRegisterForWnfMetaNotification (×1): **to the Inbox** as RtlRegisterForWnfMetaNotification (heisenbug): Exported by ntdll.dll for registering Windows Notification Facility metadata callbacks.
+- RtlRegisterSecureMemoryCacheCallback (×1): **to the Inbox** as RtlRegisterSecureMemoryCacheCallback (heisenbug): Exported by ntdll.dll for registering secure memory cache callbacks.
+- RtlRegisterThreadWithCsrss (×1): **to the Inbox** as RtlRegisterThreadWithCsrss (heisenbug): Exported by ntdll.dll for registering a thread with the CSRSS subsystem.
+- RtlRegisterWait (×1): **to the Inbox** as RtlRegisterWait (race): Exported by ntdll.dll for registering wait callbacks on the thread-pool wait mechanism.
+- RtlReleaseActivationContext (×1): **to the Inbox** as RtlReleaseActivationContext (heisenbug): Exported by ntdll.dll for releasing an activation context reference.
+- RtlReleaseMemoryStream (×1): not an answer: Not confidently recognised as an exported ntdll function, so treated as unsure.
+- RtlReleasePath (×1): **to the Inbox** as RtlReleasePath (heisenbug): Exported by ntdll.dll and documented in the Windows DDK for releasing a path buffer.
+- RtlReleasePebLock (×1): **to the Inbox** as RtlReleasePebLock (heisenbug): Exported by ntdll.dll for releasing the process environment block lock.
+- RtlReleasePrivilege (×1): **to the Inbox** as RtlReleasePrivilege (race): Exported by ntdll.dll for releasing privileges acquired with RtlAcquirePrivilege.
+- RtlReleaseRelativeName (×1): **to the Inbox** as RtlReleaseRelativeName (heisenbug): Exported by ntdll.dll for releasing a relative-name structure from RtlDosPathNameToRelativeNtPathName.
+- RtlReleaseResource (×1): **to the Inbox** as RtlReleaseResource (heisenbug): Exported by ntdll.dll for releasing an executive resource lock.
+- RtlReleaseSRWLockExclusive (×1): **to the Inbox** as RtlReleaseSRWLockExclusive (race): Exported by ntdll.dll for releasing an SRW lock held exclusively.
+- RtlReleaseSRWLockShared (×1): **to the Inbox** as RtlReleaseSRWLockShared (race): Exported by ntdll.dll for releasing an SRW lock held shared.
+- RtlRemoteCall (×1): **to the Inbox** as RtlRemoteCall (heisenbug): Exported by ntdll.dll for executing a function in a remote process.
+- RtlRemoveEntryHashTable (×1): **to the Inbox** as RtlRemoveEntryHashTable (heisenbug): Exported by ntdll.dll for removing an entry from a hash table.
+- RtlRemovePrivileges (×1): not an answer: I can't confirm this as an exported ntdll or Win32 function, so I'm treating it as unsure.
+- RtlRemoveVectoredContinueHandler (×1): **to the Inbox** as RtlRemoveVectoredContinueHandler (heisenbug): Exported by ntdll.dll as the counterpart to RtlAddVectoredContinueHandler for vectored continue handlers.
+- RtlRemoveVectoredExceptionHandler (×1): **to the Inbox** as RtlRemoveVectoredExceptionHandler (leak): Exported by ntdll.dll and documented as the native counterpart to RemoveVectoredExceptionHandler.
+- RtlReplaceSidInSd (×1): **to the Inbox** as RtlReplaceSidInSd (heisenbug): Undocumented but exported by ntdll.dll for replacing a SID inside a security descriptor.
+- RtlReportException (×1): not an answer: I can't confirm this as an exported ntdll or Win32 function, so I'm treating it as unsure.
+- RtlReportSilentProcessExit (×1): **to the Inbox** as RtlReportSilentProcessExit (heisenbug): Exported by ntdll.dll for reporting a silent process exit to the error-reporting machinery.
+- RtlReportSqmEscalation (×1): **to the Inbox** as RtlReportSqmEscalation (heisenbug): Exported by ntdll.dll for reporting SQM (Software Quality Metrics) escalation events.
+- RtlResetMemoryBlockLookaside (×1): **to the Inbox** as RtlResetMemoryBlockLookaside (heisenbug): Exported by ntdll.dll as part of the memory block lookaside allocator API.
+- RtlResetMemoryZone (×1): **to the Inbox** as RtlResetMemoryZone (heisenbug): Exported by ntdll.dll as part of the memory zone allocator API.
+- RtlResetNtUserPfn (×1): **to the Inbox** as RtlResetNtUserPfn (heisenbug): Undocumented ntdll.dll export that resets the NtUser PFN state, paired with RtlRetrieveNtUserPfn.
+- RtlResetRtlTranslations (×1): **to the Inbox** as RtlResetRtlTranslations (heisenbug): Exported by ntdll.dll for resetting cached NLS translation tables.
+- RtlRestoreContext (×1): **to the Inbox** as RtlRestoreContext (race): Exported by ntdll.dll and used to restore a CONTEXT, notably in exception-handling and unwinding code.
+- RtlRestoreLastWin32Error (×1): not an answer: I can't confirm this as an exported ntdll or Win32 function, so I'm treating it as unsure.
+- RtlRetrieveNtUserPfn (×1): **to the Inbox** as RtlRetrieveNtUserPfn (heisenbug): Undocumented ntdll.dll export that retrieves NtUser PFN data, paired with RtlResetNtUserPfn.
+- RtlRevertMemoryStream (×1): **to the Inbox** as RtlRevertMemoryStream (heisenbug): Exported by ntdll.dll as part of the memory stream API.
+- RtlRunDecodeUnicodeString (×1): **to the Inbox** as RtlRunDecodeUnicodeString (heisenbug): Exported by ntdll.dll for decoding Unicode strings encoded with RtlRunEncodeUnicodeString.
+- RtlRunEncodeUnicodeString (×1): **to the Inbox** as RtlRunEncodeUnicodeString (heisenbug): Exported by ntdll.dll for encoding Unicode strings in memory, paired with RtlRunDecodeUnicodeString.
+- RtlRunOnceBeginInitialize (×1): **to the Inbox** as RtlRunOnceBeginInitialize (race): Exported by ntdll.dll as the native one-time initialization primitive behind InitOnceBeginInitialize.
+- RtlRunOnceComplete (×1): **to the Inbox** as RtlRunOnceComplete (heisenbug): Exported by ntdll.dll to complete a one-time initialization started by RtlRunOnceBeginInitialize.
+- RtlRunOnceExecuteOnce (×1): **to the Inbox** as RtlRunOnceExecuteOnce (heisenbug): Exported by ntdll.dll to run a callback exactly once via the RunOnce mechanism.
+- RtlRunOnceInitialize (×1): **to the Inbox** as RtlRunOnceInitialize (heisenbug): Exported by ntdll.dll to initialize an RTL_RUN_ONCE structure.
+- RtlSecondsSince1970ToTime (×1): **to the Inbox** as RtlSecondsSince1970ToTime (leak): Exported by ntdll.dll to convert seconds since 1970 into an NT time value.
+- RtlSecondsSince1980ToTime (×1): **to the Inbox** as RtlSecondsSince1980ToTime (heisenbug): Exported by ntdll.dll to convert seconds since 1980 (the DOS epoch) into an NT time value.
+- RtlSeekMemoryStream (×1): **to the Inbox** as RtlSeekMemoryStream (heisenbug): Exported by ntdll.dll as part of the memory stream API.
+- RtlSelfRelativeToAbsoluteSD (×1): **to the Inbox** as RtlSelfRelativeToAbsoluteSD (race): Exported by ntdll.dll to convert a self-relative security descriptor to absolute form.
+- RtlSelfRelativeToAbsoluteSD2 (×1): **to the Inbox** as RtlSelfRelativeToAbsoluteSD2 (heisenbug): Exported by ntdll.dll as the security-descriptor conversion counterpart to MakeAbsoluteSD2.
+- RtlSendMsgToSm (×1): **to the Inbox** as RtlSendMsgToSm (heisenbug): Exported by ntdll.dll for sending LPC messages to the Session Manager.
+- RtlSetAllBits (×1): **to the Inbox** as RtlSetAllBits (race): Exported by ntdll.dll and documented in the WDK as part of the RTL_BITMAP API.
+- RtlSetAttributesSecurityDescriptor (×1): **to the Inbox** as RtlSetAttributesSecurityDescriptor (heisenbug): Exported by ntdll.dll and documented in the WDK for setting security descriptor control attributes.
+- RtlSetBit (×1): **to the Inbox** as RtlSetBit (race): Exported by ntdll.dll and documented in the WDK as part of the RTL_BITMAP API.
+- RtlSetBits (×1): **to the Inbox** as RtlSetBits (race): Exported by ntdll.dll and documented in the WDK as part of the RTL_BITMAP API.
+- RtlSetControlSecurityDescriptor (×1): **to the Inbox** as RtlSetControlSecurityDescriptor (heisenbug): Exported by ntdll.dll and documented in the WDK for setting security descriptor control flags.
+- RtlSetCriticalSectionSpinCount (×1): **to the Inbox** as RtlSetCriticalSectionSpinCount (race): Exported by ntdll.dll as the backend for the Win32 SetCriticalSectionSpinCount.
+- RtlSetCurrentDirectory_U (×1): **to the Inbox** as RtlSetCurrentDirectory_U (heisenbug): Exported by ntdll.dll, where it backs the Win32 SetCurrentDirectory with a UNICODE_STRING argument.
+- RtlSetCurrentEnvironment (×1): **to the Inbox** as RtlSetCurrentEnvironment (heisenbug): Exported by ntdll.dll for swapping the current process environment block.
+- RtlSetCurrentTransaction (×1): **to the Inbox** as RtlSetCurrentTransaction (heisenbug): Exported by ntdll.dll for setting the thread's current Transactional NTFS (TxF) transaction.
+- RtlSetDaclSecurityDescriptor (×1): **to the Inbox** as RtlSetDaclSecurityDescriptor (heisenbug): Exported by ntdll.dll and documented in the WDK for setting a security descriptor's DACL.
+- RtlSetDynamicTimeZoneInformation (×1): **to the Inbox** as RtlSetDynamicTimeZoneInformation (heisenbug): Exported by ntdll.dll as the native counterpart of the Win32 SetDynamicTimeZoneInformation.
+- RtlSetEnvironmentStrings (×1): **to the Inbox** as RtlSetEnvironmentStrings (heisenbug): Exported by ntdll.dll for replacing an environment block with a new string set.
+- RtlSetEnvironmentVar (×1): **to the Inbox** as RtlSetEnvironmentVar (heisenbug): Exported by ntdll.dll for setting a variable within an environment block passed by pointer.
+- RtlSetEnvironmentVariable (×1): **to the Inbox** as RtlSetEnvironmentVariable (race): Exported by ntdll.dll as the native backend for the Win32 SetEnvironmentVariable.
+- RtlSetExtendedFeaturesMask (×1): **to the Inbox** as RtlSetExtendedFeaturesMask (heisenbug): Exported by ntdll.dll for setting the extended processor feature mask used by the runtime.
+- RtlSetGroupSecurityDescriptor (×1): **to the Inbox** as RtlSetGroupSecurityDescriptor (heisenbug): Exported by ntdll.dll and documented in the WDK for setting a security descriptor's primary group.
+- RtlSetHandleValueHeap (×1): not an answer: I am not aware of any such export; it does not match a known ntdll heap function.
+- RtlSetHeapInformation (×1): **to the Inbox** as RtlSetHeapInformation (heisenbug): Exported by ntdll.dll as the native counterpart of the Win32 HeapSetInformation.
+- RtlSetHeapUserValue (×1): not an answer: The real ntdll export is RtlSetUserValueHeap, so this spelling does not match a known function.
+- RtlSetInformationAcl (×1): not an answer: I am unsure this is exported by any system DLL; the ACL setter I know is SetAclInformation in advapi32.
+- RtlSetIoCompletionCallback (×1): **to the Inbox** as RtlSetIoCompletionCallback (heisenbug): Exported by ntdll.dll and documented in the WDK for associating a completion callback with a file handle.
+- RtlSetLastWin32Error (×1): **to the Inbox** as RtlSetLastWin32Error (race): Exported by ntdll.dll and used underneath the Win32 SetLastError.
+- RtlSetLastWin32ErrorAndNtStatusFromNtStatus (×1): **to the Inbox** as RtlSetLastWin32ErrorAndNtStatusFromNtStatus (heisenbug): Exported by ntdll.dll and documented in the WDK for setting the last Win32 error from an NTSTATUS.
+- RtlSetMemoryStreamSize (×1): not an answer: I can't confirm this as an exported ntdll or Win32 function.
+- RtlSetOwnerSecurityDescriptor (×1): **to the Inbox** as RtlSetOwnerSecurityDescriptor (race): Exported by ntdll and documented in the WDK as a security descriptor routine.
+- RtlSetPortableOperatingSystem (×1): **to the Inbox** as RtlSetPortableOperatingSystem (heisenbug): An undocumented ntdll export used for Windows To Go portable installs.
+- RtlSetProcessDebugInformation (×1): **to the Inbox** as RtlSetProcessDebugInformation (race): An ntdll export that pairs with RtlQueryProcessDebugInformation and is documented in the WDK.
+- RtlSetProcessIsCritical (×1): **to the Inbox** as RtlSetProcessIsCritical (leak): An undocumented ntdll export that marks a process as critical so its termination bugchecks the system.
+- RtlSetProcessPreferredUILanguages (×1): **to the Inbox** as RtlSetProcessPreferredUILanguages (heisenbug): An ntdll export that kernel32 calls to implement SetProcessPreferredUILanguages.
+- RtlSetProperties (×1): not an answer: I can't confirm this as a real Windows API function.
+- RtlSetPropertyNames (×1): not an answer: I can't confirm this as a real Windows API function.
+- RtlSetPropertySetClassId (×1): not an answer: I can't confirm this as a real Windows API function.
+- RtlSetProtectedPolicy (×1): **to the Inbox** as RtlSetProtectedPolicy (heisenbug): An undocumented ntdll export for setting process mitigation and protected-process policy.
+- RtlSetSaclSecurityDescriptor (×1): **to the Inbox** as RtlSetSaclSecurityDescriptor (race): Exported by ntdll and documented in the WDK as a security descriptor routine.
+- RtlSetSearchPathMode (×1): **to the Inbox** as RtlSetSearchPathMode (race): An ntdll export that controls DLL search path behaviour for the process.
+- RtlSetSecurityDescriptorRMControl (×1): **to the Inbox** as RtlSetSecurityDescriptorRMControl (heisenbug): An ntdll export that sets the resource manager control field of a security descriptor.
+- RtlSetSecurityObject (×1): **to the Inbox** as RtlSetSecurityObject (race): An ntdll export that applies a security descriptor to an object and is documented in the WDK.
+- RtlSetSecurityObjectEx (×1): **to the Inbox** as RtlSetSecurityObjectEx (heisenbug): An ntdll export, the extended form of RtlSetSecurityObject added in later Windows versions.
+- RtlSetThreadErrorMode (×1): **to the Inbox** as RtlSetThreadErrorMode (leak): An ntdll export, the native counterpart of SetThreadErrorMode, documented in the WDK.
+- RtlSetThreadIsCritical (×1): **to the Inbox** as RtlSetThreadIsCritical (race): An undocumented ntdll export that marks a thread as critical, the thread-level counterpart of RtlSetProcessIsCritical.
+- RtlSetThreadPoolStartFunc (×1): **to the Inbox** as RtlSetThreadPoolStartFunc (heisenbug): An undocumented ntdll export that sets the thread pool worker start routine.
+- RtlSetThreadPreferredUILanguages (×1): **to the Inbox** as RtlSetThreadPreferredUILanguages (heisenbug): An ntdll export that sets per-thread preferred UI languages.
+- RtlSetThreadSubProcessTag (×1): **to the Inbox** as RtlSetThreadSubProcessTag (heisenbug): An undocumented ntdll export that sets the service sub-process tag for a thread.
+- RtlSetTimeZoneInformation (×1): not an answer: I can't confirm an ntdll or Win32 export with this name; time zone setting goes through other calls.
+- RtlSetTimer (×1): not an answer: I can't confirm this as an exported function; ntdll's timer queue API uses names like RtlCreateTimer and RtlUpdateTimer.
+- RtlSetUmsThreadInformation (×1): **to the Inbox** as RtlSetUmsThreadInformation (heisenbug): An ntdll export that sets User-Mode Scheduling thread information.
+- RtlSetUnhandledExceptionFilter (×1): **to the Inbox** as RtlSetUnhandledExceptionFilter (leak): An ntdll export that installs the unhandled exception filter, the native side of SetUnhandledExceptionFilter.
+- RtlSetUnicodeCallouts (×1): not an answer: I can't confirm this as an exported function.
+- RtlSetUserCallbackExceptionFilter (×1): not an answer: Not confident this is an exported ntdll function.
+- RtlSetUserFlagsHeap (×1): **to the Inbox** as RtlSetUserFlagsHeap (heisenbug): Exported by ntdll.dll for changing heap flags.
+- RtlSetUserValueHeap (×1): **to the Inbox** as RtlSetUserValueHeap (heisenbug): Exported by ntdll.dll for setting a heap's user value.
+- RtlShutdownLpcServer (×1): not an answer: Not confident this is an exported ntdll function.
+- RtlSidDominates (×1): **to the Inbox** as RtlSidDominates (heisenbug): Native ntdll function comparing SID integrity levels.
+- RtlSidDominatesForTrust (×1): **to the Inbox** as RtlSidDominatesForTrust (heisenbug): Native ntdll function for SID dominance under trust checks.
+- RtlSidEqualLevel (×1): **to the Inbox** as RtlSidEqualLevel (heisenbug): Native ntdll function comparing SID integrity levels for equality.
+- RtlSidHashInitialize (×1): **to the Inbox** as RtlSidHashInitialize (heisenbug): Native ntdll function that initializes a SID hash table.
+- RtlSidHashLookup (×1): **to the Inbox** as RtlSidHashLookup (heisenbug): Native ntdll function that looks up a SID in a SID hash table.
+- RtlSidIsHigherLevel (×1): **to the Inbox** as RtlSidIsHigherLevel (heisenbug): Native ntdll function comparing SID integrity levels.
+- RtlSizeHeap (×1): **to the Inbox** as RtlSizeHeap (heisenbug): Exported by ntdll.dll to return a heap block's size.
+- RtlSleepConditionVariableCS (×1): **to the Inbox** as RtlSleepConditionVariableCS (heisenbug): Native ntdll function sleeping on a condition variable with a critical section.
+- RtlSleepConditionVariableSRW (×1): **to the Inbox** as RtlSleepConditionVariableSRW (heisenbug): Native ntdll function sleeping on a condition variable with an SRW lock.
+- RtlSnapshotHeap (×1): not an answer: Not confident this is an exported Windows API function.
+- RtlSplay (×1): **to the Inbox** as RtlSplay (heisenbug): Exported by ntdll.dll for splay-tree rebalancing in generic tables.
+- RtlStartProfile (×1): not an answer: Not confident this is an exported Windows API function.
+- RtlStartRXact (×1): **to the Inbox** as RtlStartRXact (heisenbug): Native ntdll function beginning a registry transaction.
+- RtlStatMemoryStream (×1): not an answer: Not confident this is an exported Windows API function.
+- RtlStopProfile (×1): not an answer: Not confident this is an exported Windows API function.
+- RtlStringFromGUID (×1): **to the Inbox** as RtlStringFromGUID (heisenbug): Exported by ntdll.dll to convert a GUID to a string.
+- RtlStringFromGUIDEx (×1): **to the Inbox** as RtlStringFromGUIDEx (heisenbug): Exported by ntdll.dll to convert a GUID to a string with options.
+- RtlStronglyEnumerateEntryHashTable (×1): **to the Inbox** as RtlStronglyEnumerateEntryHashTable (heisenbug): Native ntdll function enumerating entries in a hash table.
+- RtlSubAuthorityCountSid (×1): **to the Inbox** as RtlSubAuthorityCountSid (heisenbug): Exported by ntdll.dll to get a SID's sub-authority count.
+- RtlSubAuthoritySid (×1): **to the Inbox** as RtlSubAuthoritySid (heisenbug): Exported by ntdll.dll to get a pointer to a SID sub-authority.
+- RtlSubscribeWnfStateChangeNotification (×1): **to the Inbox** as RtlSubscribeWnfStateChangeNotification (heisenbug): Exported by ntdll.dll to subscribe to WNF state changes.
+- RtlSubtreePredecessor (×1): **to the Inbox** as RtlSubtreePredecessor (heisenbug): Exported by ntdll.dll for walking RTL_AVL_TABLE subtrees backwards.
+- RtlSubtreeSuccessor (×1): **to the Inbox** as RtlSubtreeSuccessor (heisenbug): Exported by ntdll.dll for walking RTL_AVL_TABLE subtrees forwards.
+- RtlSwitchedVVI (×1): **to the Inbox** as RtlSwitchedVVI (heisenbug): Undocumented ntdll.dll export used for VVI state checks.
+- RtlSystemTimeToLocalTime (×1): **to the Inbox** as RtlSystemTimeToLocalTime (race): Native ntdll.dll export converting system time to local time.
+- RtlTestAndPublishWnfStateData (×1): **to the Inbox** as RtlTestAndPublishWnfStateData (heisenbug): Exported by ntdll.dll for Windows Notification Facility state updates.
+- RtlTestBit (×1): **to the Inbox** as RtlTestBit (leak): Documented Native API in ntdll.dll that tests a single bit in a bitmap.
+- RtlTestProtectedAccess (×1): **to the Inbox** as RtlTestProtectedAccess (heisenbug): Undocumented ntdll.dll export checking protected process access.
+- RtlTimeFieldsToTime (×1): **to the Inbox** as RtlTimeFieldsToTime (race): Native ntdll.dll export converting TIME_FIELDS to a LARGE_INTEGER time.
+- RtlTimeToElapsedTimeFields (×1): **to the Inbox** as RtlTimeToElapsedTimeFields (heisenbug): Native ntdll.dll export splitting an elapsed time into TIME_FIELDS.
+- RtlTimeToSecondsSince1970 (×1): **to the Inbox** as RtlTimeToSecondsSince1970 (race): Native ntdll.dll export converting a time value to Unix epoch seconds.
+- RtlTimeToSecondsSince1980 (×1): **to the Inbox** as RtlTimeToSecondsSince1980 (race): Native ntdll.dll export converting a time value to seconds since 1980.
+- RtlTimeToTimeFields (×1): **to the Inbox** as RtlTimeToTimeFields (race): Native ntdll.dll export splitting a time into TIME_FIELDS.
+- RtlTraceDatabaseAdd (×1): **to the Inbox** as RtlTraceDatabaseAdd (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTraceDatabaseCreate (×1): **to the Inbox** as RtlTraceDatabaseCreate (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTraceDatabaseDestroy (×1): **to the Inbox** as RtlTraceDatabaseDestroy (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTraceDatabaseEnumerate (×1): **to the Inbox** as RtlTraceDatabaseEnumerate (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTraceDatabaseFind (×1): **to the Inbox** as RtlTraceDatabaseFind (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTraceDatabaseLock (×1): **to the Inbox** as RtlTraceDatabaseLock (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTraceDatabaseUnlock (×1): **to the Inbox** as RtlTraceDatabaseUnlock (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTraceDatabaseValidate (×1): **to the Inbox** as RtlTraceDatabaseValidate (heisenbug): Exported by ntdll.dll for the RTL trace database API.
+- RtlTryAcquirePebLock (×1): **to the Inbox** as RtlTryAcquirePebLock (heisenbug): Native ntdll.dll export that tries to acquire the PEB lock.
+- RtlTryAcquireSRWLockExclusive (×1): **to the Inbox** as RtlTryAcquireSRWLockExclusive (heisenbug): Native ntdll.dll export, the try-variant of exclusive SRW lock acquisition.
+- RtlTryAcquireSRWLockShared (×1): **to the Inbox** as RtlTryAcquireSRWLockShared (heisenbug): Native ntdll.dll export, the try-variant of shared SRW lock acquisition.
+- RtlTryConvertSRWLockSharedToExclusiveOrRelease (×1): **to the Inbox** as RtlTryConvertSRWLockSharedToExclusiveOrRelease (heisenbug): Native ntdll.dll export for converting a shared SRW lock to exclusive.
+- RtlTryEnterCriticalSection (×1): **to the Inbox** as RtlTryEnterCriticalSection (leak): Native ntdll.dll export backing the Win32 TryEnterCriticalSection.
+- RtlUTF8ToUnicodeN (×1): **to the Inbox** as RtlUTF8ToUnicodeN (race): Exported by ntdll as a UTF-8 to UTF-16 conversion routine.
+- RtlUlongByteSwap (×1): not an answer: Byte-swap helper that is an inline header macro or intrinsic, not a confirmed ntdll export.
+- RtlUlonglongByteSwap (×1): not an answer: Byte-swap helper that is an inline header macro or intrinsic, not a confirmed ntdll export.
+- RtlUmsThreadYield (×1): **to the Inbox** as RtlUmsThreadYield (heisenbug): Exported by ntdll for User-Mode Scheduling thread yielding.
+- RtlUnhandledExceptionFilter (×1): **to the Inbox** as RtlUnhandledExceptionFilter (leak): Exported by ntdll; the default top-level unhandled exception handler that kernel32 wraps.
+- RtlUnhandledExceptionFilter2 (×1): **to the Inbox** as RtlUnhandledExceptionFilter2 (heisenbug): Newer ntdll export extending the unhandled exception filter path.
+- RtlUnicodeStringToAnsiSize (×1): not an answer: Size-calculation macro in DDK headers, not a confirmed ntdll export.
+- RtlUnicodeStringToAnsiString (×1): **to the Inbox** as RtlUnicodeStringToAnsiString (race): Exported by ntdll to convert a UNICODE_STRING to an ANSI_STRING.
+- RtlUnicodeStringToCountedOemString (×1): **to the Inbox** as RtlUnicodeStringToCountedOemString (heisenbug): Exported by ntdll to convert a Unicode string to a counted OEM string.
+- RtlUnicodeStringToInteger (×1): **to the Inbox** as RtlUnicodeStringToInteger (race): Exported by ntdll to parse a Unicode string as an integer.
+- RtlUnicodeStringToOemSize (×1): not an answer: Size-calculation macro in DDK headers, not a confirmed ntdll export.
+- RtlUnicodeStringToOemString (×1): **to the Inbox** as RtlUnicodeStringToOemString (race): Exported by ntdll to convert a UNICODE_STRING to an OEM string.
+- RtlUnicodeToCustomCPN (×1): **to the Inbox** as RtlUnicodeToCustomCPN (heisenbug): Exported by ntdll for conversion using a custom code page.
+- RtlUnicodeToMultiByteN (×1): **to the Inbox** as RtlUnicodeToMultiByteN (race): Exported by ntdll to convert Unicode to multibyte text.
+- RtlUnicodeToMultiByteSize (×1): **to the Inbox** as RtlUnicodeToMultiByteSize (heisenbug): Exported by ntdll to compute the multibyte size of a Unicode buffer.
+- RtlUnicodeToOemN (×1): **to the Inbox** as RtlUnicodeToOemN (heisenbug): Exported by ntdll to convert Unicode to OEM code page text.
+- RtlUnicodeToUTF8N (×1): **to the Inbox** as RtlUnicodeToUTF8N (race): Exported by ntdll to convert UTF-16 to UTF-8.
+- RtlUniform (×1): **to the Inbox** as RtlUniform (heisenbug): Exported by ntdll as a uniform pseudorandom number generator.
+- RtlUnlockBootStatusData (×1): **to the Inbox** as RtlUnlockBootStatusData (heisenbug): Exported by ntdll to release a lock on boot status data.
+- RtlUnlockCurrentThread (×1): not an answer: No confirmed ntdll export by this name.
+- RtlUnlockHeap (×1): **to the Inbox** as RtlUnlockHeap (leak): Exported by ntdll to release a heap's lock.
+- RtlUnlockMemoryBlockLookaside (×1): not an answer: No confirmed ntdll export by this name; the known lookaside routines are allocate and free.
+- RtlUnlockMemoryStreamRegion (×1): **to the Inbox** as RtlUnlockMemoryStreamRegion (heisenbug): Exported by ntdll to unlock a region of a memory stream.
+- RtlUnlockMemoryZone (×1): **to the Inbox** as RtlUnlockMemoryZone (heisenbug): Exported by ntdll to unlock a memory zone.
+- RtlUnlockModuleSection (×1): **to the Inbox** as RtlUnlockModuleSection (heisenbug): Exported by ntdll for releasing a module section lock in the loader.
+- RtlUnsubscribeWnfChangeNotification (×1): not an answer: Not an ntdll export; the real function is RtlUnsubscribeWnfStateChangeNotification.
+- RtlUnsubscribeWnfNotificationWaitForCompletion (×1): **to the Inbox** as RtlUnsubscribeWnfNotificationWaitForCompletion (heisenbug): Undocumented WNF export of ntdll.dll for unsubscribing and waiting on callback completion.
+- RtlUnsubscribeWnfNotificationWithCompletionCallback (×1): **to the Inbox** as RtlUnsubscribeWnfNotificationWithCompletionCallback (heisenbug): Undocumented WNF export of ntdll.dll that unsubscribes with a completion callback.
+- RtlUnwind (×1): **to the Inbox** as RtlUnwind (npe): Exported by ntdll.dll and kernel32.dll for unwinding structured exception frames to a target.
+- RtlUnwindEx (×1): **to the Inbox** as RtlUnwindEx (leak): Extended exception-unwinding export of ntdll.dll, documented by Microsoft.
+- RtlUpcaseUnicodeChar (×1): **to the Inbox** as RtlUpcaseUnicodeChar (race): Exported ntdll.dll function that uppercases a single Unicode character.
+- RtlUpcaseUnicodeString (×1): **to the Inbox** as RtlUpcaseUnicodeString (leak): Exported ntdll.dll function that uppercases a Unicode string.
+- RtlUpcaseUnicodeStringToAnsiString (×1): **to the Inbox** as RtlUpcaseUnicodeStringToAnsiString (race): Exported ntdll.dll conversion function that uppercases a Unicode string into an ANSI string.
+- RtlUpcaseUnicodeStringToCountedOemString (×1): **to the Inbox** as RtlUpcaseUnicodeStringToCountedOemString (heisenbug): Exported ntdll.dll conversion function that uppercases into a counted OEM string.
+- RtlUpcaseUnicodeStringToOemString (×1): **to the Inbox** as RtlUpcaseUnicodeStringToOemString (race): Exported ntdll.dll conversion function that uppercases into an OEM string.
+- RtlUpcaseUnicodeToCustomCPN (×1): **to the Inbox** as RtlUpcaseUnicodeToCustomCPN (heisenbug): Exported ntdll.dll function that uppercases Unicode text into a custom code page.
+- RtlUpcaseUnicodeToMultiByteN (×1): **to the Inbox** as RtlUpcaseUnicodeToMultiByteN (race): Exported ntdll.dll function that uppercases Unicode text into multibyte output.
+- RtlUpcaseUnicodeToOemN (×1): **to the Inbox** as RtlUpcaseUnicodeToOemN (race): Exported ntdll.dll function that uppercases Unicode text into OEM output.
+- RtlUpdateClonedCriticalSection (×1): **to the Inbox** as RtlUpdateClonedCriticalSection (heisenbug): Exported ntdll.dll function used to update critical sections in cloned process state.
+- RtlUpdateClonedSRWLock (×1): **to the Inbox** as RtlUpdateClonedSRWLock (heisenbug): Exported ntdll.dll function used to update SRW locks in cloned process state.
+- RtlUpdateTimer (×1): **to the Inbox** as RtlUpdateTimer (leak): Exported ntdll.dll timer-queue function that updates a timer's due time and period.
+- RtlUpperChar (×1): **to the Inbox** as RtlUpperChar (race): Exported ntdll.dll function that converts a single character to uppercase.
+- RtlUpperString (×1): **to the Inbox** as RtlUpperString (race): Exported ntdll.dll function that converts an ANSI string to uppercase.
+- RtlUsageHeap (×1): **to the Inbox** as RtlUsageHeap (heisenbug): Undocumented ntdll.dll heap diagnostics export that reports heap usage.
+- RtlUserThreadStart (×1): **to the Inbox** as RtlUserThreadStart (leak): Internal ntdll.dll export that serves as the initial user-mode entry point for new threads.
+- RtlUshortByteSwap (×1): **to the Inbox** as RtlUshortByteSwap (heisenbug): Exported ntdll.dll function that byte-swaps a 16-bit value.
+- RtlValidAcl (×1): **to the Inbox** as RtlValidAcl (race): Exported ntdll.dll function that checks whether an ACL is structurally valid.
+- RtlValidProcessProtection (×1): **to the Inbox** as RtlValidProcessProtection (heisenbug): Exported ntdll.dll function that validates a process protection level value.
+- RtlValidRelativeSecurityDescriptor (×1): **to the Inbox** as RtlValidRelativeSecurityDescriptor (heisenbug): Exported ntdll.dll function that validates a self-relative security descriptor.
+- RtlValidSecurityDescriptor (×1): **to the Inbox** as RtlValidSecurityDescriptor (race): Exported ntdll.dll function that checks whether a security descriptor is valid.
+- RtlValidSid (×1): **to the Inbox** as RtlValidSid (race): Exported by ntdll.dll and documented in the WDK for validating SID structures.
+- RtlValidateHeap (×1): **to the Inbox** as RtlValidateHeap (leak): Exported by ntdll.dll to check the integrity of a heap.
+- RtlValidateProcessHeaps (×1): **to the Inbox** as RtlValidateProcessHeaps (heisenbug): Exported by ntdll.dll to validate all heaps in the current process.
+- RtlValidateUnicodeString (×1): **to the Inbox** as RtlValidateUnicodeString (race): Exported by ntdll.dll to validate a UNICODE_STRING structure.
+- RtlVerifyVersionInfo (×1): **to the Inbox** as RtlVerifyVersionInfo (leak): Exported by ntdll.dll and documented in the WDK for checking OS version conditions.
+- RtlVirtualUnwind (×1): **to the Inbox** as RtlVirtualUnwind (race): Exported by ntdll.dll for unwinding stack frames during exception handling.
+- RtlWaitForWnfMetaNotification (×1): **to the Inbox** as RtlWaitForWnfMetaNotification (heisenbug): Exported by ntdll.dll as part of the Windows Notification Facility (WNF) interface.
+- RtlWaitOnAddress (×1): **to the Inbox** as RtlWaitOnAddress (race): Exported by ntdll.dll as the native counterpart of WaitOnAddress.
+- RtlWakeAddressAll (×1): **to the Inbox** as RtlWakeAddressAll (race): Exported by ntdll.dll to wake all threads waiting on an address.
+- RtlWakeAddressAllNoFence (×1): **to the Inbox** as RtlWakeAddressAllNoFence (heisenbug): Exported by ntdll.dll as the no-fence variant that wakes all address waiters.
+- RtlWakeAddressSingle (×1): **to the Inbox** as RtlWakeAddressSingle (race): Exported by ntdll.dll to wake one thread waiting on an address.
+- RtlWakeAddressSingleNoFence (×1): **to the Inbox** as RtlWakeAddressSingleNoFence (heisenbug): Exported by ntdll.dll as the no-fence variant that wakes one address waiter.
+- RtlWakeAllConditionVariable (×1): **to the Inbox** as RtlWakeAllConditionVariable (race): Exported by ntdll.dll as the native counterpart of WakeAllConditionVariable.
+- RtlWakeConditionVariable (×1): **to the Inbox** as RtlWakeConditionVariable (race): Exported by ntdll.dll as the native counterpart of WakeConditionVariable.
+- RtlWalkFrameChain (×1): **to the Inbox** as RtlWalkFrameChain (heisenbug): Exported by ntdll.dll to walk the call stack frame chain.
+- RtlWalkHeap (×1): **to the Inbox** as RtlWalkHeap (leak): Exported by ntdll.dll to enumerate the entries of a heap.
+- RtlWeaklyEnumerateEntryHashTable (×1): **to the Inbox** as RtlWeaklyEnumerateEntryHashTable (heisenbug): Exported by ntdll.dll for weakly enumerating entries in a hash table.
+- RtlWerpReportException (×1): **to the Inbox** as RtlWerpReportException (heisenbug): Exported by ntdll.dll and used internally by Windows Error Reporting.
+- RtlWnfCompareChangeStamp (×1): **to the Inbox** as RtlWnfCompareChangeStamp (heisenbug): Exported by ntdll.dll as part of the Windows Notification Facility (WNF) interface.
+- RtlWnfDllUnloadCallback (×1): **to the Inbox** as RtlWnfDllUnloadCallback (heisenbug): Exported by ntdll.dll as part of the Windows Notification Facility (WNF) interface.
+- RtlWoW64GetCpuAreaInfo (×1): **to the Inbox** as RtlWoW64GetCpuAreaInfo (heisenbug): Exported by ntdll.dll on 64-bit Windows for WoW64 CPU area information.
+- RtlWoW64GetCurrentCpuArea (×1): **to the Inbox** as RtlWoW64GetCurrentCpuArea (heisenbug): Exported by ntdll.dll on 64-bit Windows to get the current WoW64 CPU area.
+- RtlWow64CallFunction64 (×1): **to the Inbox** as RtlWow64CallFunction64 (heisenbug): Exported by ntdll.dll on 64-bit Windows to call 64-bit functions from WoW64.
+- RtlWow64EnableFsRedirection (×1): **to the Inbox** as RtlWow64EnableFsRedirection (leak): Exported by ntdll.dll to enable or disable WoW64 file system redirection.
+- RtlWow64EnableFsRedirectionEx (×1): **to the Inbox** as RtlWow64EnableFsRedirectionEx (race): Exported by ntdll.dll as the extended form of WoW64 file system redirection control.
+- RtlWow64GetThreadContext (×1): **to the Inbox** as RtlWow64GetThreadContext (heisenbug): Exported by ntdll.dll for WOW64 thread context access.
+- RtlWow64GetThreadSelectorEntry (×1): **to the Inbox** as RtlWow64GetThreadSelectorEntry (heisenbug): Exported by ntdll.dll for WOW64 segment selector lookup.
+- RtlWow64LogMessageInEventLogger (×1): **to the Inbox** as RtlWow64LogMessageInEventLogger (heisenbug): Exported by ntdll.dll for WOW64 event logging.
+- RtlWow64SetThreadContext (×1): **to the Inbox** as RtlWow64SetThreadContext (race): Exported by ntdll.dll for setting WOW64 thread context.
+- RtlWow64SuspendThread (×1): **to the Inbox** as RtlWow64SuspendThread (race): Exported by ntdll.dll for suspending a WOW64 thread.
+- RtlWow64SuspendThreadEx (×1): not an answer: Not confidently a documented or exported ntdll function.
+- RtlWriteMemoryStream (×1): not an answer: Not confidently an exported Windows API function.
+- RtlWriteRegistryValue (×1): **to the Inbox** as RtlWriteRegistryValue (race): Exported by ntdll.dll and documented in the DDK for writing registry values.
+- RtlZeroHeap (×1): not an answer: Not confidently an exported Windows API function.
+- RtlZeroMemory (×1): **to the Inbox** as RtlZeroMemory (leak): Exported by ntdll.dll and documented as the zero-fill memory routine.
+- RtlZombifyActivationContext (×1): **to the Inbox** as RtlZombifyActivationContext (heisenbug): Exported by ntdll.dll for activation context cleanup.
+- RtlpApplyLengthFunction (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpCheckDynamicTimeZoneInformation (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpCleanupRegistryKeys (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpConvertAbsoluteToRelativeSecurityAttribute (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpConvertCultureNamesToLCIDs (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpConvertLCIDsToCultureNames (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpConvertRelativeToAbsoluteSecurityAttribute (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpCreateProcessRegistryInfo (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpEnsureBufferSize (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpExecuteUmsThread (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpFreezeTimeBias (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpGetDeviceFamilyInfoEnum (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpGetLCIDFromLangInfoNode (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpGetNameFromLangInfoNode (×1): not an answer: Internal ntdll routine, not an exported API.
+- RtlpGetSystemDefaultUILanguage (×1): not an answer: Internal ntdll helper, not an exported function.
+- RtlpGetUserOrMachineUILanguage4NLS (×1): not an answer: Internal ntdll helper, not an exported function.
+- RtlpInitializeLangRegistryInfo (×1): not an answer: Internal ntdll helper, not an exported function.
+- RtlpInitializeRtl (×1): not an answer: Internal ntdll startup helper, not an exported function.
+- RtlpInterlockedPopEntrySeqSListEnd (×1): not an answer: Internal ntdll SLIST helper, not an exported function.
+- RtlpInterlockedPopEntrySeqSListFault (×1): not an answer: Internal ntdll SLIST helper, not an exported function.
+- RtlpInterlockedPopEntrySeqSListResume (×1): not an answer: Internal ntdll SLIST helper, not an exported function.
+- RtlpIsQualifiedLanguage (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpLoadMachineUIByPolicy (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpLoadUserUIByPolicy (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpMergeSecurityAttributeInformation (×1): not an answer: Internal ntdll helper, not an exported function.
+- RtlpMuiFreeLangRegistryInfo (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpMuiRegCreateRegistryInfo (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpMuiRegFreeRegistryInfo (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpMuiRegLoadRegistryInfo (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpNotOwnerCriticalSection (×1): not an answer: Internal ntdll helper, not an exported function.
+- RtlpNtCreateKey (×1): not an answer: Internal ntdll registry helper, not an exported function.
+- RtlpNtEnumerateSubKey (×1): not an answer: Internal ntdll registry helper, not an exported function.
+- RtlpNtMakeTemporaryKey (×1): not an answer: Internal ntdll registry helper, not an exported function.
+- RtlpNtOpenKey (×1): not an answer: Internal ntdll registry helper, not an exported function.
+- RtlpNtQueryValueKey (×1): not an answer: Internal ntdll registry helper, not an exported function.
+- RtlpNtSetValueKey (×1): not an answer: Internal ntdll registry helper, not an exported function.
+- RtlpQueryDefaultUILanguage (×1): not an answer: Internal ntdll MUI helper, not an exported function.
+- RtlpQueryProcessDebugInformationFromWow64 (×1): not an answer: Internal ntdll helper, not an exported function.
+- RtlpQueryProcessDebugInformationRemote (×1): not an answer: Internal ntdll helper, not an exported function.
+- RtlpRefreshCachedUILanguage (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlpSetInstallLanguage (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlpSetPreferredUILanguages (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlpSetUserPreferredUILanguages (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlpUmsExecuteYieldThreadEnd (×1): not an answer: Rtlp-prefixed UMS internal, not an exported function.
+- RtlpUmsThreadYield (×1): not an answer: Rtlp-prefixed UMS internal, not an exported function.
+- RtlpUnWaitCriticalSection (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlpVerifyAndCommitUILanguageSettings (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlpWaitForCriticalSection (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlpWnfNotificationThread (×1): not an answer: Rtlp-prefixed ntdll internal, not an exported function.
+- RtlxAnsiStringToUnicodeSize (×1): **to the Inbox** as RtlxAnsiStringToUnicodeSize (heisenbug): Exported by ntdll.dll as a string-size helper.
+- RtlxOemStringToUnicodeSize (×1): **to the Inbox** as RtlxOemStringToUnicodeSize (heisenbug): Exported by ntdll.dll as a string-size helper.
+- RtlxUnicodeStringToAnsiSize (×1): **to the Inbox** as RtlxUnicodeStringToAnsiSize (heisenbug): Exported by ntdll.dll as a string-size helper.
+- RtlxUnicodeStringToOemSize (×1): **to the Inbox** as RtlxUnicodeStringToOemSize (heisenbug): Exported by ntdll.dll as a string-size helper.
+- SMapLS_IP_EBP_12 (×1): **to the Inbox** as SMapLS_IP_EBP_12 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_16 (×1): **to the Inbox** as SMapLS_IP_EBP_16 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_20 (×1): **to the Inbox** as SMapLS_IP_EBP_20 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_24 (×1): **to the Inbox** as SMapLS_IP_EBP_24 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_28 (×1): **to the Inbox** as SMapLS_IP_EBP_28 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_32 (×1): **to the Inbox** as SMapLS_IP_EBP_32 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_36 (×1): **to the Inbox** as SMapLS_IP_EBP_36 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_40 (×1): **to the Inbox** as SMapLS_IP_EBP_40 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SMapLS_IP_EBP_8 (×1): **to the Inbox** as SMapLS_IP_EBP_8 (heisenbug): Exported ntdll stack-mapping stub in the SMapLS family.
+- SSOnBigStack (×1): **to the Inbox** as SSOnBigStack (heisenbug): Exported ntdll stack-switch helper.
+- SUnMapLS (×1): **to the Inbox** as SUnMapLS (heisenbug): Exported ntdll stack-mapping helper, the counterpart of SMapLS.
+- SUnMapLS_IP_EBP_12 (×1): **to the Inbox** as SUnMapLS_IP_EBP_12 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_16 (×1): **to the Inbox** as SUnMapLS_IP_EBP_16 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_20 (×1): **to the Inbox** as SUnMapLS_IP_EBP_20 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_24 (×1): **to the Inbox** as SUnMapLS_IP_EBP_24 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_28 (×1): **to the Inbox** as SUnMapLS_IP_EBP_28 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_32 (×1): **to the Inbox** as SUnMapLS_IP_EBP_32 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_36 (×1): **to the Inbox** as SUnMapLS_IP_EBP_36 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_40 (×1): **to the Inbox** as SUnMapLS_IP_EBP_40 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SUnMapLS_IP_EBP_8 (×1): **to the Inbox** as SUnMapLS_IP_EBP_8 (heisenbug): Undocumented thunk-style export present in kernel32.dll on Windows.
+- SaveEm87Context (×1): not an answer: No known Windows API function by this name.
+- SbExecuteProcedure (×1): **to the Inbox** as SbExecuteProcedure (heisenbug): Undocumented export of the Sb* family in ntdll.dll.
+- SbSelectProcedure (×1): **to the Inbox** as SbSelectProcedure (heisenbug): Undocumented export of the Sb* family in ntdll.dll.
+- SbtDisableForCurrentProcess (×1): **to the Inbox** as SbtDisableForCurrentProcess (heisenbug): Undocumented Sbt* export in Windows system DLLs.
+- SbtLogDllMapping (×1): **to the Inbox** as SbtLogDllMapping (heisenbug): Undocumented Sbt* export in Windows system DLLs.
+- SbtLogExeInitializing (×1): **to the Inbox** as SbtLogExeInitializing (heisenbug): Undocumented Sbt* export in Windows system DLLs.
+- SbtLogSystemUsageByParent (×1): **to the Inbox** as SbtLogSystemUsageByParent (heisenbug): Undocumented Sbt* export in Windows system DLLs.
+- SbtLogSystemUsageByStack (×1): **to the Inbox** as SbtLogSystemUsageByStack (heisenbug): Undocumented Sbt* export in Windows system DLLs.
+- SetCPGlobal (×1): **to the Inbox** as SetCPGlobal (heisenbug): Undocumented NLS-related export in Windows system DLLs.
+- SetDefaultCommConfigA (×1): **to the Inbox** as SetDefaultCommConfigA (race): Documented Win32 function in kernel32 for serial port defaults.
+- SetDefaultCommConfigW (×1): **to the Inbox** as SetDefaultCommConfigW (race): Documented Win32 function in kernel32 for serial port defaults.
+- SetLocaleInfoA (×1): **to the Inbox** as SetLocaleInfoA (leak): Documented Win32 function in kernel32 for locale settings.
+- SetMailslotInfo (×1): **to the Inbox** as SetMailslotInfo (race): Documented Win32 function in kernel32 for mailslot read timeouts.
+- SetProcessWorkingSetSize (×1): **to the Inbox** as SetProcessWorkingSetSize (leak): Documented Win32 function in kernel32 for process memory limits.
+- SetThreadToken (×1): **to the Inbox** as SetThreadToken (leak): Documented Win32 function in advapi32 for thread impersonation tokens.
+- ShipAssert (×1): not an answer: Unsure whether this is an exported Windows function, so marked false.
+- ShipAssertGetBufferInfo (×1): **to the Inbox** as ShipAssertGetBufferInfo (heisenbug): Undocumented debugging export of ntdll.dll's ShipAssert family.
+- ShipAssertMsgA (×1): **to the Inbox** as ShipAssertMsgA (heisenbug): Undocumented ANSI assertion-reporting export of ntdll.dll.
+- ShipAssertMsgW (×1): **to the Inbox** as ShipAssertMsgW (heisenbug): Undocumented wide-char assertion-reporting export of ntdll.dll.
+- ThunkConnect32 (×1): **to the Inbox** as ThunkConnect32 (heisenbug): Undocumented kernel32 export used for 16-bit/32-bit thunking support.
+- ThunkInitLS (×1): **to the Inbox** as ThunkInitLS (heisenbug): Undocumented kernel32 thunking initialisation export.
+- ThunkInitLSF (×1): **to the Inbox** as ThunkInitLSF (heisenbug): Undocumented kernel32 thunking initialisation export.
+- ThunkInitSL (×1): **to the Inbox** as ThunkInitSL (heisenbug): Undocumented kernel32 thunking initialisation export.
+- TpAllocAlpcCompletion (×1): **to the Inbox** as TpAllocAlpcCompletion (heisenbug): Documented thread pool API for creating an ALPC completion object.
+- TpAllocAlpcCompletionEx (×1): **to the Inbox** as TpAllocAlpcCompletionEx (heisenbug): Documented thread pool API for creating an ALPC completion object with extended parameters.
+- TpAllocCleanupGroup (×1): **to the Inbox** as TpAllocCleanupGroup (heisenbug): Documented thread pool API for allocating a cleanup group.
+- TpAllocIoCompletion (×1): **to the Inbox** as TpAllocIoCompletion (heisenbug): Documented thread pool API for allocating an I/O completion wait object.
+- TpAllocJobNotification (×1): **to the Inbox** as TpAllocJobNotification (heisenbug): Documented thread pool API for allocating a job notification object.
+- TpAllocPool (×1): **to the Inbox** as TpAllocPool (race): Documented thread pool API for creating a private thread pool.
+- TpAllocTimer (×1): **to the Inbox** as TpAllocTimer (race): Documented thread pool API for allocating a timer callback object.
+- TpAllocWait (×1): **to the Inbox** as TpAllocWait (race): Documented thread pool API for allocating a wait callback object.
+- TpAllocWork (×1): **to the Inbox** as TpAllocWork (race): Documented thread pool API for allocating a work callback object.
+- TpAlpcRegisterCompletionList (×1): **to the Inbox** as TpAlpcRegisterCompletionList (heisenbug): Documented thread pool ALPC API for registering a completion list.
+- TpAlpcUnregisterCompletionList (×1): **to the Inbox** as TpAlpcUnregisterCompletionList (heisenbug): Documented thread pool ALPC API for unregistering a completion list.
+- TpCallbackDetectedUnrecoverableError (×1): **to the Inbox** as TpCallbackDetectedUnrecoverableError (heisenbug): Thread pool callback helper exported by ntdll.dll for flagging unrecoverable errors.
+- TpCallbackIndependent (×1): **to the Inbox** as TpCallbackIndependent (heisenbug): Documented thread pool callback helper marking a callback as independent of the pool.
+- TpCallbackLeaveCriticalSectionOnCompletion (×1): **to the Inbox** as TpCallbackLeaveCriticalSectionOnCompletion (heisenbug): Documented thread pool callback helper for leaving a critical section on completion.
+- TpCallbackMayRunLong (×1): **to the Inbox** as TpCallbackMayRunLong (heisenbug): Documented thread pool callback helper indicating a long-running callback.
+- TpCallbackReleaseMutexOnCompletion (×1): **to the Inbox** as TpCallbackReleaseMutexOnCompletion (heisenbug): Documented thread pool callback helper for releasing a mutex on completion.
+- TpCallbackReleaseSemaphoreOnCompletion (×1): **to the Inbox** as TpCallbackReleaseSemaphoreOnCompletion (heisenbug): Documented thread pool callback helper for releasing a semaphore on completion.
+- TpCallbackSendAlpcMessageOnCompletion (×1): **to the Inbox** as TpCallbackSendAlpcMessageOnCompletion (heisenbug): Documented thread pool callback helper for sending an ALPC message on completion.
+- TpCallbackSendPendingAlpcMessage (×1): **to the Inbox** as TpCallbackSendPendingAlpcMessage (leak): Exported by ntdll.dll for the native thread pool's ALPC callback handling.
+- TpCallbackSetEventOnCompletion (×1): **to the Inbox** as TpCallbackSetEventOnCompletion (race): Exported by ntdll.dll; sets an event when a thread pool callback completes.
+- TpCallbackUnloadDllOnCompletion (×1): **to the Inbox** as TpCallbackUnloadDllOnCompletion (heisenbug): Exported by ntdll.dll; unloads a DLL after a thread pool callback completes.
+- TpCancelAsyncIoOperation (×1): **to the Inbox** as TpCancelAsyncIoOperation (race): Exported by ntdll.dll; cancels an outstanding asynchronous I/O thread pool operation.
+- TpCaptureCaller (×1): **to the Inbox** as TpCaptureCaller (heisenbug): Exported by ntdll.dll as a thread pool debugging helper that captures the caller.
+- TpCheckTerminateWorker (×1): **to the Inbox** as TpCheckTerminateWorker (heisenbug): Exported by ntdll.dll; checks whether a thread pool worker should terminate.
+- TpDbgDumpHeapUsage (×1): **to the Inbox** as TpDbgDumpHeapUsage (heisenbug): Exported by ntdll.dll as a thread pool debugging routine that dumps heap usage.
+- TpDbgGetFreeInfo (×1): **to the Inbox** as TpDbgGetFreeInfo (heisenbug): Exported by ntdll.dll as a thread pool debugging routine for free-list information.
+- TpDbgSetLogRoutine (×1): **to the Inbox** as TpDbgSetLogRoutine (heisenbug): Exported by ntdll.dll as a thread pool debugging routine that sets a log callback.
+- TpDisablePoolCallbackChecks (×1): **to the Inbox** as TpDisablePoolCallbackChecks (heisenbug): Exported by ntdll.dll; disables thread pool callback validation checks.
+- TpDisassociateCallback (×1): **to the Inbox** as TpDisassociateCallback (race): Exported by ntdll.dll; disassociates a callback from its thread pool object.
+- TpIsTimerSet (×1): **to the Inbox** as TpIsTimerSet (race): Exported by ntdll.dll; reports whether a thread pool timer is currently set.
+- TpPoolFreeUnusedNodes (×1): not an answer: Not confidently a known ntdll.dll export of the thread pool API.
+- TpPostWork (×1): **to the Inbox** as TpPostWork (npe): Exported by ntdll.dll; posts a work item to a thread pool work object.
+- TpQueryPoolStackInformation (×1): **to the Inbox** as TpQueryPoolStackInformation (race): Exported by ntdll.dll; queries the stack sizes configured for a thread pool.
+- TpReleaseAlpcCompletion (×1): **to the Inbox** as TpReleaseAlpcCompletion (heisenbug): Exported by ntdll.dll; releases an ALPC completion object in the thread pool.
+- TpReleaseCleanupGroup (×1): **to the Inbox** as TpReleaseCleanupGroup (leak): Exported by ntdll.dll; releases a thread pool cleanup group.
+- TpReleaseCleanupGroupMembers (×1): **to the Inbox** as TpReleaseCleanupGroupMembers (leak): Exported by ntdll.dll; releases the members of a thread pool cleanup group.
+- TpReleaseIoCompletion (×1): **to the Inbox** as TpReleaseIoCompletion (heisenbug): Exported by ntdll.dll; releases an I/O completion thread pool object.
+- TpReleaseJobNotification (×1): **to the Inbox** as TpReleaseJobNotification (heisenbug): Exported by ntdll.dll; releases a job notification thread pool object.
+- TpReleasePool (×1): **to the Inbox** as TpReleasePool (leak): Exported by ntdll.dll; releases a thread pool object.
+- TpReleaseTimer (×1): **to the Inbox** as TpReleaseTimer (race): Exported by ntdll.dll; releases a thread pool timer object.
+- TpReleaseWait (×1): **to the Inbox** as TpReleaseWait (race): Exported by ntdll.dll; releases a thread pool wait object.
+- TpReleaseWork (×1): **to the Inbox** as TpReleaseWork (leak): Exported by ntdll.dll; releases a thread pool work object.
+- TpSetDefaultPoolMaxThreads (×1): **to the Inbox** as TpSetDefaultPoolMaxThreads (leak): Exported by ntdll.dll; sets the default maximum thread count for thread pools.
+- TpSetDefaultPoolStackInformation (×1): **to the Inbox** as TpSetDefaultPoolStackInformation (heisenbug): Native thread pool export in ntdll.dll for setting default stack sizes of thread pools.
+- TpSetPoolMaxThreads (×1): **to the Inbox** as TpSetPoolMaxThreads (heisenbug): Native thread pool export in ntdll.dll for setting a pool's maximum thread count.
+- TpSetPoolMaxThreadsSoftLimit (×1): **to the Inbox** as TpSetPoolMaxThreadsSoftLimit (heisenbug): Native thread pool export in ntdll.dll for setting a soft limit on a pool's maximum threads.
+- TpSetPoolMinThreads (×1): **to the Inbox** as TpSetPoolMinThreads (heisenbug): Native thread pool export in ntdll.dll for setting a pool's minimum thread count.
+- TpSetPoolStackInformation (×1): **to the Inbox** as TpSetPoolStackInformation (heisenbug): Native thread pool export in ntdll.dll for setting stack sizes on a specific pool.
+- TpSetPoolThreadBasePriority (×1): **to the Inbox** as TpSetPoolThreadBasePriority (heisenbug): Native thread pool export in ntdll.dll for setting a pool's worker thread base priority.
+- TpSetPoolWorkerThreadIdleTimeout (×1): **to the Inbox** as TpSetPoolWorkerThreadIdleTimeout (heisenbug): Native thread pool export in ntdll.dll for setting the worker thread idle timeout.
+- TpSetTimer (×1): **to the Inbox** as TpSetTimer (race): Native thread pool export in ntdll.dll for scheduling a timer callback.
+- TpSetTimerEx (×1): **to the Inbox** as TpSetTimerEx (heisenbug): Native thread pool export in ntdll.dll for scheduling a timer callback with extended options.
+- TpSetWait (×1): **to the Inbox** as TpSetWait (heisenbug): Native thread pool export in ntdll.dll for associating a wait object with a callback.
+- TpSetWaitEx (×1): **to the Inbox** as TpSetWaitEx (heisenbug): Native thread pool export in ntdll.dll for associating a wait object with a callback, extended form.
+- TpSimpleTryPost (×1): **to the Inbox** as TpSimpleTryPost (heisenbug): Native thread pool export in ntdll.dll for posting a simple work item without blocking.
+- TpStartAsyncIoOperation (×1): **to the Inbox** as TpStartAsyncIoOperation (heisenbug): Native thread pool export in ntdll.dll for starting an async I/O operation tracked by the pool.
+- TpTimerOutstandingCallbackCount (×1): **to the Inbox** as TpTimerOutstandingCallbackCount (heisenbug): Native thread pool export in ntdll.dll for querying outstanding timer callbacks.
+- TpTrimPools (×1): **to the Inbox** as TpTrimPools (heisenbug): Native thread pool export in ntdll.dll for trimming idle pool resources.
+- TpWaitForAlpcCompletion (×1): **to the Inbox** as TpWaitForAlpcCompletion (heisenbug): Native thread pool export in ntdll.dll for waiting on ALPC completion callbacks.
+- TpWaitForIoCompletion (×1): **to the Inbox** as TpWaitForIoCompletion (heisenbug): Native thread pool export in ntdll.dll for waiting on I/O completion callbacks.
+- TpWaitForJobNotification (×1): **to the Inbox** as TpWaitForJobNotification (heisenbug): Native thread pool export in ntdll.dll for waiting on job object notification callbacks.
+- TpWaitForTimer (×1): **to the Inbox** as TpWaitForTimer (heisenbug): Native thread pool export in ntdll.dll for cancelling or waiting on a timer callback.
+- TpWaitForWait (×1): **to the Inbox** as TpWaitForWait (heisenbug): Native thread pool export in ntdll.dll for cancelling or waiting on a wait callback.
+- TpWaitForWork (×1): **to the Inbox** as TpWaitForWork (heisenbug): Native thread pool export in ntdll.dll for cancelling or waiting on a work item.
+- UTRegister (×1): **to the Inbox** as UTRegister (heisenbug): Universal Thunk export in kernel32.dll used for 16-bit thunking registration.
+- UTUnRegister (×1): **to the Inbox** as UTUnRegister (heisenbug): Universal Thunk export in kernel32.dll used to unregister thunk layers.
+- UnMapSLFixArray (×1): **to the Inbox** as UnMapSLFixArray (heisenbug): Thunking-layer export in kernel32.dll that unmaps selector fixup arrays.
+- UninitializeCriticalSection (×1): not an answer: Not an exported Windows function; the real API is DeleteCriticalSection.
+- VerSetConditionMask (×1): **to the Inbox** as VerSetConditionMask (leak): Real kernel32 function used with VerifyVersionInfo to build version-check condition masks.
+- Versions (×1): not an answer: No Windows API function by this name exists.
+- VxDCall0 (×1): not an answer: VxDCall0 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall1 (×1): not an answer: VxDCall1 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall2 (×1): not an answer: VxDCall2 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall3 (×1): not an answer: VxDCall3 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall4 (×1): not an answer: VxDCall4 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall5 (×1): not an answer: VxDCall5 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall6 (×1): not an answer: VxDCall6 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall7 (×1): not an answer: VxDCall7 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- VxDCall8 (×1): not an answer: VxDCall8 is a Windows 9x DDK macro for invoking VxD services, not an exported DLL function.
+- W32S_BackTo32 (×1): **to the Inbox** as W32S_BackTo32 (heisenbug): Win32s thunking export used to call back from 16-bit code into 32-bit code.
+- WerCheckEventEscalation (×1): **to the Inbox** as WerCheckEventEscalation (heisenbug): Undocumented Windows Error Reporting export in the wer.dll family.
+- WerReportSQMEvent (×1): **to the Inbox** as WerReportSQMEvent (race): Undocumented Windows Error Reporting export that reports SQM events.
+- WerReportWatsonEvent (×1): **to the Inbox** as WerReportWatsonEvent (race): Undocumented Windows Error Reporting export that reports Watson events.
+- Win32HandleToDosFileHandle (×1): **to the Inbox** as Win32HandleToDosFileHandle (heisenbug): Undocumented kernel32 export for converting Win32 handles to DOS file handles.
+- WinSqmAddToAverageDWORD (×1): **to the Inbox** as WinSqmAddToAverageDWORD (heisenbug): Undocumented SQM API export that adds a DWORD to an averaged datapoint.
+- WinSqmAddToStream (×1): **to the Inbox** as WinSqmAddToStream (heisenbug): Undocumented SQM API export that adds a datapoint to a stream.
+- WinSqmAddToStreamEx (×1): **to the Inbox** as WinSqmAddToStreamEx (heisenbug): Undocumented SQM API export, the extended form of WinSqmAddToStream.
+- WinSqmCheckEscalationAddToStreamEx (×1): **to the Inbox** as WinSqmCheckEscalationAddToStreamEx (heisenbug): Undocumented SQM API export for escalation-gated stream writes.
+- WinSqmCheckEscalationSetDWORD (×1): **to the Inbox** as WinSqmCheckEscalationSetDWORD (heisenbug): Undocumented SQM API export for escalation-gated DWORD datapoints.
+- WinSqmCheckEscalationSetDWORD64 (×1): **to the Inbox** as WinSqmCheckEscalationSetDWORD64 (heisenbug): Undocumented SQM API export for escalation-gated 64-bit datapoints.
+- WinSqmCheckEscalationSetString (×1): **to the Inbox** as WinSqmCheckEscalationSetString (heisenbug): Undocumented SQM API export for escalation-gated string datapoints.
+- WinSqmCommonDatapointDelete (×1): **to the Inbox** as WinSqmCommonDatapointDelete (heisenbug): Undocumented SQM API export that deletes a common datapoint.
+- WinSqmCommonDatapointSetDWORD (×1): **to the Inbox** as WinSqmCommonDatapointSetDWORD (heisenbug): Undocumented SQM API export that sets a common DWORD datapoint.
+- WinSqmCommonDatapointSetDWORD64 (×1): **to the Inbox** as WinSqmCommonDatapointSetDWORD64 (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmCommonDatapointSetStreamEx (×1): **to the Inbox** as WinSqmCommonDatapointSetStreamEx (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmCommonDatapointSetString (×1): **to the Inbox** as WinSqmCommonDatapointSetString (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmEndSession (×1): **to the Inbox** as WinSqmEndSession (race): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmEventEnabled (×1): **to the Inbox** as WinSqmEventEnabled (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmEventWrite (×1): **to the Inbox** as WinSqmEventWrite (race): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmGetEscalationRuleStatus (×1): **to the Inbox** as WinSqmGetEscalationRuleStatus (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmGetInstrumentationProperty (×1): **to the Inbox** as WinSqmGetInstrumentationProperty (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmIncrementDWORD (×1): **to the Inbox** as WinSqmIncrementDWORD (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmIsOptedIn (×1): **to the Inbox** as WinSqmIsOptedIn (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmIsOptedInEx (×1): **to the Inbox** as WinSqmIsOptedInEx (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmIsSessionDisabled (×1): **to the Inbox** as WinSqmIsSessionDisabled (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmSetDWORD (×1): **to the Inbox** as WinSqmSetDWORD (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmSetDWORD64 (×1): **to the Inbox** as WinSqmSetDWORD64 (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmSetEscalationInfo (×1): **to the Inbox** as WinSqmSetEscalationInfo (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmSetIfMaxDWORD (×1): **to the Inbox** as WinSqmSetIfMaxDWORD (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmSetIfMinDWORD (×1): **to the Inbox** as WinSqmSetIfMinDWORD (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmSetString (×1): **to the Inbox** as WinSqmSetString (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmStartSession (×1): **to the Inbox** as WinSqmStartSession (race): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmStartSessionForPartner (×1): **to the Inbox** as WinSqmStartSessionForPartner (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- WinSqmStartSqmOptinListener (×1): **to the Inbox** as WinSqmStartSqmOptinListener (heisenbug): Exported by the Windows SQM (winsqm) API in system DLLs, documented in winsqm.h.
+- ZwAcceptConnectPort (×1): **to the Inbox** as ZwAcceptConnectPort (heisenbug): Native NT system call exported by ntdll.dll.
+- ZwAccessCheck (×1): **to the Inbox** as ZwAccessCheck (leak): Native NT system call exported by ntdll.dll.
+- ZwAccessCheckAndAuditAlarm (×1): **to the Inbox** as ZwAccessCheckAndAuditAlarm (heisenbug): Native NT system call exported by ntdll.dll.
+- ZwAccessCheckByType (×1): **to the Inbox** as ZwAccessCheckByType (heisenbug): Native NT system call exported by ntdll.dll.
+- ZwAccessCheckByTypeAndAuditAlarm (×1): **to the Inbox** as ZwAccessCheckByTypeAndAuditAlarm (heisenbug): Native API export in ntdll.dll for security access checks with auditing.
+- ZwAccessCheckByTypeResultList (×1): **to the Inbox** as ZwAccessCheckByTypeResultList (heisenbug): Native API export in ntdll.dll for access checks returning per-object results.
+- ZwAccessCheckByTypeResultListAndAuditAlarm (×1): **to the Inbox** as ZwAccessCheckByTypeResultListAndAuditAlarm (heisenbug): Native API export in ntdll.dll combining result-list access checks with audit alarms.
+- ZwAccessCheckByTypeResultListAndAuditAlarmByHandle (×1): **to the Inbox** as ZwAccessCheckByTypeResultListAndAuditAlarmByHandle (heisenbug): Native API export in ntdll.dll, handle-based variant of the audited result-list access check.
+- ZwAcquireCMFViewOwnership (×1): **to the Inbox** as ZwAcquireCMFViewOwnership (heisenbug): Native API export in ntdll.dll for Compressed Memory Fragment view ownership.
+- ZwAddAtom (×1): **to the Inbox** as ZwAddAtom (race): Native API export in ntdll.dll, the native counterpart of the Win32 AddAtom.
+- ZwAddAtomEx (×1): **to the Inbox** as ZwAddAtomEx (heisenbug): Native API export in ntdll.dll, extended atom-adding variant.
+- ZwAddBootEntry (×1): **to the Inbox** as ZwAddBootEntry (race): Native API export in ntdll.dll for adding boot manager entries.
+- ZwAddDriverEntry (×1): **to the Inbox** as ZwAddDriverEntry (heisenbug): Native API export in ntdll.dll for registering driver entries with the system.
+- ZwAdjustGroupsToken (×1): **to the Inbox** as ZwAdjustGroupsToken (heisenbug): Native API export in ntdll.dll for modifying token group membership.
+- ZwAdjustPrivilegesToken (×1): **to the Inbox** as ZwAdjustPrivilegesToken (leak): Native API export in ntdll.dll, the native counterpart of AdjustTokenPrivileges.
+- ZwAdjustTokenClaimsAndDeviceGroups (×1): **to the Inbox** as ZwAdjustTokenClaimsAndDeviceGroups (heisenbug): Native API export in ntdll.dll for modifying token claims and device groups.
+- ZwAlertResumeThread (×1): **to the Inbox** as ZwAlertResumeThread (heisenbug): Native API export in ntdll.dll that alerts and resumes a thread.
+- ZwAlertThread (×1): **to the Inbox** as ZwAlertThread (race): Native API export in ntdll.dll that alerts a thread.
+- ZwAlertThreadByThreadId (×1): **to the Inbox** as ZwAlertThreadByThreadId (heisenbug): Native API export in ntdll.dll that alerts a thread identified by thread ID.
+- ZwAllocateLocallyUniqueId (×1): **to the Inbox** as ZwAllocateLocallyUniqueId (race): Native API export in ntdll.dll, the native counterpart of AllocateLocallyUniqueId.
+- ZwAllocateReserveObject (×1): **to the Inbox** as ZwAllocateReserveObject (heisenbug): Native API export in ntdll.dll for allocating memory reserve objects.
+- ZwAllocateUserPhysicalPages (×1): **to the Inbox** as ZwAllocateUserPhysicalPages (heisenbug): Native API export in ntdll.dll for allocating physical pages to a process.
+- ZwAllocateUuids (×1): **to the Inbox** as ZwAllocateUuids (heisenbug): Native API export in ntdll.dll for allocating blocks of UUIDs.
+- ZwAllocateVirtualMemory (×1): **to the Inbox** as ZwAllocateVirtualMemory (npe): Native API export in ntdll.dll, the native counterpart of VirtualAlloc.
+- ZwAlpcAcceptConnectPort (×1): **to the Inbox** as ZwAlpcAcceptConnectPort (heisenbug): Native API export in ntdll.dll for accepting ALPC connection requests.
+- ZwAlpcCancelMessage (×1): **to the Inbox** as ZwAlpcCancelMessage (heisenbug): Native API export in ntdll.dll for cancelling a pending ALPC message.
+- ZwAlpcConnectPort (×1): **to the Inbox** as ZwAlpcConnectPort (heisenbug): Native API export in ntdll.dll for connecting to an ALPC port.
+- ZwAlpcConnectPortEx (×1): **to the Inbox** as ZwAlpcConnectPortEx (heisenbug): Native API export in ntdll.dll, extended ALPC port connection variant.
+- ZwAlpcCreatePort (×1): **to the Inbox** as ZwAlpcCreatePort (heisenbug): Native API export in ntdll.dll for creating an ALPC port.
+- ZwAlpcCreatePortSection (×1): **to the Inbox** as ZwAlpcCreatePortSection (heisenbug): Native API export of ntdll.dll for creating an ALPC port section, documented in the phnt headers.
+- ZwAlpcCreateResourceReserve (×1): **to the Inbox** as ZwAlpcCreateResourceReserve (heisenbug): Native API export of ntdll.dll for reserving ALPC message resources, documented in the phnt headers.
+- ZwAlpcCreateSectionView (×1): **to the Inbox** as ZwAlpcCreateSectionView (heisenbug): Native API export of ntdll.dll for creating a view of an ALPC section, documented in the phnt headers.
+- ZwAlpcCreateSecurityContext (×1): **to the Inbox** as ZwAlpcCreateSecurityContext (heisenbug): Native API export of ntdll.dll for creating an ALPC security context, documented in the phnt headers.
+- ZwAlpcDeletePortSection (×1): **to the Inbox** as ZwAlpcDeletePortSection (heisenbug): Native API export of ntdll.dll for deleting an ALPC port section, documented in the phnt headers.
+- ZwAlpcDeleteResourceReserve (×1): **to the Inbox** as ZwAlpcDeleteResourceReserve (heisenbug): Native API export of ntdll.dll for releasing an ALPC resource reserve, documented in the phnt headers.
+- ZwAlpcDeleteSectionView (×1): **to the Inbox** as ZwAlpcDeleteSectionView (heisenbug): Native API export of ntdll.dll for deleting an ALPC section view, documented in the phnt headers.
+- ZwAlpcDeleteSecurityContext (×1): **to the Inbox** as ZwAlpcDeleteSecurityContext (heisenbug): Native API export of ntdll.dll for deleting an ALPC security context, documented in the phnt headers.
+- ZwAlpcDisconnectPort (×1): **to the Inbox** as ZwAlpcDisconnectPort (race): Native API export of ntdll.dll for disconnecting an ALPC port, documented in the phnt headers.
+- ZwAlpcImpersonateClientContainerOfPort (×1): **to the Inbox** as ZwAlpcImpersonateClientContainerOfPort (heisenbug): Native API export of ntdll.dll for impersonating an ALPC client container, documented in the phnt headers.
+- ZwAlpcImpersonateClientOfPort (×1): **to the Inbox** as ZwAlpcImpersonateClientOfPort (race): Native API export of ntdll.dll for impersonating an ALPC port's client, documented in the phnt headers.
+- ZwAlpcOpenSenderProcess (×1): **to the Inbox** as ZwAlpcOpenSenderProcess (heisenbug): Native API export of ntdll.dll for opening the sending process of an ALPC message, documented in the phnt headers.
+- ZwAlpcOpenSenderThread (×1): **to the Inbox** as ZwAlpcOpenSenderThread (heisenbug): Native API export of ntdll.dll for opening the sending thread of an ALPC message, documented in the phnt headers.
+- ZwAlpcQueryInformation (×1): **to the Inbox** as ZwAlpcQueryInformation (heisenbug): Native API export of ntdll.dll for querying ALPC port information, documented in the phnt headers.
+- ZwAlpcQueryInformationMessage (×1): **to the Inbox** as ZwAlpcQueryInformationMessage (heisenbug): Native API export of ntdll.dll for querying ALPC message information, documented in the phnt headers.
+- ZwAlpcRevokeSecurityContext (×1): **to the Inbox** as ZwAlpcRevokeSecurityContext (heisenbug): Native API export of ntdll.dll for revoking an ALPC security context, documented in the phnt headers.
+- ZwAlpcSendWaitReceivePort (×1): **to the Inbox** as ZwAlpcSendWaitReceivePort (race): Native API export of ntdll.dll for sending and receiving ALPC messages, documented in the phnt headers.
+- ZwAlpcSetInformation (×1): **to the Inbox** as ZwAlpcSetInformation (heisenbug): Native API export of ntdll.dll for setting ALPC port information, documented in the phnt headers.
+- ZwApphelpCacheControl (×1): **to the Inbox** as ZwApphelpCacheControl (heisenbug): Native API export of ntdll.dll for controlling the application compatibility cache, documented in the phnt headers.
+- ZwAreMappedFilesTheSame (×1): **to the Inbox** as ZwAreMappedFilesTheSame (heisenbug): Native API export of ntdll.dll for checking whether two mapped files are the same, documented in the phnt headers.
+- ZwAssignProcessToJobObject (×1): **to the Inbox** as ZwAssignProcessToJobObject (race): Native API export of ntdll.dll, the NT counterpart of AssignProcessToJobObject, documented in the phnt headers.
+- ZwAssociateWaitCompletionPacket (×1): **to the Inbox** as ZwAssociateWaitCompletionPacket (heisenbug): Native API export of ntdll.dll for associating a wait completion packet, documented in the phnt headers.
+- ZwCallbackReturn (×1): **to the Inbox** as ZwCallbackReturn (heisenbug): Native API export of ntdll.dll for returning from a kernel-to-user callback, documented in the phnt headers.
+- ZwCancelDeviceWakeupRequest (×1): **to the Inbox** as ZwCancelDeviceWakeupRequest (heisenbug): Native API export of ntdll.dll for cancelling a device wakeup request, documented in the phnt headers.
+- ZwCancelIoFile (×1): **to the Inbox** as ZwCancelIoFile (race): Native API export of ntdll.dll, the NT counterpart of CancelIo for cancelling a file's pending I/O, documented in the phnt headers.
+- ZwCancelIoFileEx (×1): **to the Inbox** as ZwCancelIoFileEx (race): Native API export of ntdll.dll (NtCancelIoFileEx) that cancels pending I/O on a file handle.
+- ZwCancelSynchronousIoFile (×1): **to the Inbox** as ZwCancelSynchronousIoFile (race): Native API export of ntdll.dll (NtCancelSynchronousIoFile) that cancels synchronous I/O issued by another thread.
+- ZwCancelTimer (×1): **to the Inbox** as ZwCancelTimer (leak): Native API export of ntdll.dll (NtCancelTimer) that cancels a waitable timer.
+- ZwCancelTimer2 (×1): **to the Inbox** as ZwCancelTimer2 (heisenbug): Native API export of ntdll.dll (NtCancelTimer2) added in newer Windows versions for cancelling timers.
+- ZwCancelWaitCompletionPacket (×1): **to the Inbox** as ZwCancelWaitCompletionPacket (heisenbug): Native API export of ntdll.dll (NtCancelWaitCompletionPacket) for cancelling a wait completion packet.
+- ZwClearAllSavepointsTransaction (×1): **to the Inbox** as ZwClearAllSavepointsTransaction (heisenbug): Native API export of ntdll.dll (NtClearAllSavepointsTransaction) from the Transactional NTFS/KTM family.
+- ZwClearEvent (×1): **to the Inbox** as ZwClearEvent (leak): Native API export of ntdll.dll (NtClearEvent) that resets an event object to non-signaled.
+- ZwClearSavepointTransaction (×1): **to the Inbox** as ZwClearSavepointTransaction (heisenbug): Native API export of ntdll.dll (NtClearSavepointTransaction) from the Transactional NTFS/KTM family.
+- ZwCloseObjectAuditAlarm (×1): **to the Inbox** as ZwCloseObjectAuditAlarm (heisenbug): Native API export of ntdll.dll (NtCloseObjectAuditAlarm) used by the security auditing subsystem.
+- ZwCommitComplete (×1): **to the Inbox** as ZwCommitComplete (heisenbug): Native API export of ntdll.dll (NtCommitComplete) from the Kernel Transaction Manager family.
+- ZwCommitEnlistment (×1): **to the Inbox** as ZwCommitEnlistment (heisenbug): Native API export of ntdll.dll (NtCommitEnlistment) from the Kernel Transaction Manager family.
+- ZwCommitTransaction (×1): **to the Inbox** as ZwCommitTransaction (race): Native API export of ntdll.dll (NtCommitTransaction) that commits a KTM transaction.
+- ZwCompactKeys (×1): **to the Inbox** as ZwCompactKeys (heisenbug): Native API export of ntdll.dll (NtCompactKeys) that compacts registry key storage.
+- ZwCompareObjects (×1): **to the Inbox** as ZwCompareObjects (heisenbug): Native API export of ntdll.dll (NtCompareObjects) that tests whether two object handles refer to the same object.
+- ZwCompareTokens (×1): **to the Inbox** as ZwCompareTokens (heisenbug): Native API export of ntdll.dll (NtCompareTokens) that compares two access tokens for equality.
+- ZwCompleteConnectPort (×1): **to the Inbox** as ZwCompleteConnectPort (heisenbug): Native API export of ntdll.dll (NtCompleteConnectPort) used by LPC server ports to finish a connection.
+- ZwCompressKey (×1): **to the Inbox** as ZwCompressKey (heisenbug): Native API export of ntdll.dll (NtCompressKey) that compresses a registry key's storage.
+- ZwConnectPort (×1): **to the Inbox** as ZwConnectPort (race): Native API export of ntdll.dll (NtConnectPort) used by clients to connect to an LPC port.
+- ZwContinue (×1): **to the Inbox** as ZwContinue (leak): Native API export of ntdll.dll (NtContinue) that resumes execution from a saved context record.
+- ZwCreateChannel (×1): not an answer: No known Native API export named NtCreateChannel exists in ntdll.dll or Microsoft documentation.
+- ZwCreateDebugObject (×1): **to the Inbox** as ZwCreateDebugObject (race): Native API export of ntdll.dll (NtCreateDebugObject) that creates a debug object for debugging sessions.
+- ZwCreateDirectoryObjectEx (×1): **to the Inbox** as ZwCreateDirectoryObjectEx (heisenbug): Native API export of ntdll.dll (NtCreateDirectoryObjectEx) that creates an object directory with shadow semantics.
+- ZwCreateEnlistment (×1): **to the Inbox** as ZwCreateEnlistment (heisenbug): Native API export of ntdll.dll (NtCreateEnlistment) from the Kernel Transaction Manager family.
+- ZwCreateEvent (×1): **to the Inbox** as ZwCreateEvent (npe): Native API export of ntdll.dll (NtCreateEvent) that creates an event object, the native counterpart of CreateEvent.
+- ZwCreateEventPair (×1): **to the Inbox** as ZwCreateEventPair (heisenbug): Native API export of ntdll.dll (NtCreateEventPair) for creating a legacy event pair object.
+- ZwCreateIRTimer (×1): **to the Inbox** as ZwCreateIRTimer (heisenbug): Exported by ntdll.dll as a native API for creating interrupt-request timers, though it is undocumented.
+- ZwCreateIoCompletion (×1): **to the Inbox** as ZwCreateIoCompletion (race): Native ntdll export that creates an I/O completion port object, the kernel object behind IOCP.
+- ZwCreateJobObject (×1): **to the Inbox** as ZwCreateJobObject (leak): Native ntdll export for creating a job object, the native counterpart of the documented CreateJobObject.
+- ZwCreateJobSet (×1): **to the Inbox** as ZwCreateJobSet (heisenbug): Native ntdll export for creating a job set, an obscure undocumented job-related call.
+- ZwCreateKeyTransacted (×1): **to the Inbox** as ZwCreateKeyTransacted (heisenbug): Native ntdll export that creates or opens a registry key within a transaction.
+- ZwCreateKeyedEvent (×1): **to the Inbox** as ZwCreateKeyedEvent (race): Native ntdll export for creating a keyed event, used by critical-section internals.
+- ZwCreateLowBoxToken (×1): **to the Inbox** as ZwCreateLowBoxToken (heisenbug): Native ntdll export that creates a LowBox access token for AppContainer sandboxing.
+- ZwCreateMailslotFile (×1): **to the Inbox** as ZwCreateMailslotFile (race): Native ntdll export that creates a mailslot file object for IPC.
+- ZwCreateMutant (×1): **to the Inbox** as ZwCreateMutant (leak): Native ntdll export that creates a mutant, the kernel object behind a mutex.
+- ZwCreateNamedPipeFile (×1): **to the Inbox** as ZwCreateNamedPipeFile (leak): Native ntdll export that creates a named pipe, the native counterpart of CreateNamedPipe.
+- ZwCreatePagingFile (×1): **to the Inbox** as ZwCreatePagingFile (race): Native ntdll export that creates a paging file for virtual memory.
+- ZwCreatePartition (×1): **to the Inbox** as ZwCreatePartition (heisenbug): Native ntdll export for creating a memory partition object, used by Windows memory management.
+- ZwCreatePort (×1): **to the Inbox** as ZwCreatePort (race): Native ntdll export that creates an LPC/ALPC port for local inter-process communication.
+- ZwCreatePrivateNamespace (×1): **to the Inbox** as ZwCreatePrivateNamespace (heisenbug): Native ntdll export that creates a private object namespace, used for boundary descriptors.
+- ZwCreateProcess (×1): **to the Inbox** as ZwCreateProcess (npe): Native ntdll export for creating a process, the lower-level counterpart of CreateProcess.
+- ZwCreateProcessEx (×1): **to the Inbox** as ZwCreateProcessEx (race): Native ntdll export for creating a process with extended options, as used by the loader and kernel.
+- ZwCreateProfile (×1): **to the Inbox** as ZwCreateProfile (race): Native ntdll export that creates a profiling object for sampling code execution.
+- ZwCreateProfileEx (×1): **to the Inbox** as ZwCreateProfileEx (heisenbug): Native ntdll export that creates an extended profiling object with processor-group support.
+- ZwCreateResourceManager (×1): **to the Inbox** as ZwCreateResourceManager (heisenbug): Native ntdll export that creates a KTM resource manager object.
+- ZwCreateSection (×1): **to the Inbox** as ZwCreateSection (leak): Native ntdll export that creates a section object, the native counterpart of CreateFileMapping.
+- ZwCreateSemaphore (×1): **to the Inbox** as ZwCreateSemaphore (leak): Native ntdll export that creates a semaphore, the native counterpart of CreateSemaphore.
+- ZwCreateSymbolicLinkObject (×1): **to the Inbox** as ZwCreateSymbolicLinkObject (race): Native ntdll export that creates a symbolic link object in the object manager namespace.
+- ZwCreateThread (×1): **to the Inbox** as ZwCreateThread (npe): Native ntdll export for creating a thread, the lower-level counterpart of CreateThread.
+- ZwCreateThreadEx (×1): **to the Inbox** as ZwCreateThreadEx (race): Native ntdll export for creating a thread with extended options, widely used by injection and loader code.
+- ZwCreateTimer (×1): **to the Inbox** as ZwCreateTimer (leak): Native ntdll export that creates a waitable timer, the native counterpart of CreateWaitableTimer.
+- ZwCreateTimer2 (×1): **to the Inbox** as ZwCreateTimer2 (race): Native ntdll export (NtCreateTimer2) added in Windows 10, documented in Windows internals references.
+- ZwCreateToken (×1): **to the Inbox** as ZwCreateToken (leak): Native ntdll export that creates an access token, documented in the Windows Native API reference.
+- ZwCreateTokenEx (×1): **to the Inbox** as ZwCreateTokenEx (race): Native ntdll export (NtCreateTokenEx) for creating tokens with extended attributes, from Windows Vista onward.
+- ZwCreateTransaction (×1): **to the Inbox** as ZwCreateTransaction (race): Native ntdll export for Kernel Transaction Manager, documented in the Windows Native API references.
+- ZwCreateTransactionManager (×1): **to the Inbox** as ZwCreateTransactionManager (heisenbug): Native ntdll export for creating a Kernel Transaction Manager object, documented in Windows internals references.
+- ZwCreateUserProcess (×1): **to the Inbox** as ZwCreateUserProcess (race): Native ntdll export (NtCreateUserProcess) used by CreateProcess on Vista and later.
+- ZwCreateWaitCompletionPacket (×1): **to the Inbox** as ZwCreateWaitCompletionPacket (heisenbug): Native ntdll export used by the thread pool wait completion mechanism since Windows 8.
+- ZwCreateWaitablePort (×1): **to the Inbox** as ZwCreateWaitablePort (heisenbug): Native ntdll export for creating an LPC waitable port, documented in Windows Native API references.
+- ZwCreateWnfStateName (×1): **to the Inbox** as ZwCreateWnfStateName (heisenbug): Native ntdll export for Windows Notification Facility state names, documented in reverse-engineering references.
+- ZwCreateWorkerFactory (×1): **to the Inbox** as ZwCreateWorkerFactory (race): Native ntdll export that creates a thread pool worker factory, documented in Windows internals references.
+- ZwDebugActiveProcess (×1): **to the Inbox** as ZwDebugActiveProcess (leak): Native ntdll export (NtDebugActiveProcess) that attaches a debugger to a running process.
+- ZwDebugContinue (×1): **to the Inbox** as ZwDebugContinue (race): Native ntdll export (NtDebugContinue) that resumes a debugged thread after a debug event.
+- ZwDelayExecution (×1): **to the Inbox** as ZwDelayExecution (leak): Native ntdll export (NtDelayExecution) that underlies the Win32 Sleep behavior.
+- ZwDeleteAtom (×1): not an answer: Unsure whether ntdll exports a Zw-prefixed atom delete routine; the atom API is mainly exposed through kernel32 and ntdll Rtl functions.
+- ZwDeleteBootEntry (×1): **to the Inbox** as ZwDeleteBootEntry (heisenbug): Native ntdll export (NtDeleteBootEntry) for removing boot configuration entries.
+- ZwDeleteDriverEntry (×1): not an answer: No known Windows native API by this name; unsure it exists.
+- ZwDeleteFile (×1): **to the Inbox** as ZwDeleteFile (race): Native ntdll export (NtDeleteFile) underlying the Win32 DeleteFile call.
+- ZwDeleteObjectAuditAlarm (×1): **to the Inbox** as ZwDeleteObjectAuditAlarm (heisenbug): Native export (NtDeleteObjectAuditAlarm) that removes object audit alarm records.
+- ZwDeletePrivateNamespace (×1): **to the Inbox** as ZwDeletePrivateNamespace (heisenbug): Native ntdll export (NtDeletePrivateNamespace) for removing a private object namespace.
+- ZwDeleteWnfStateData (×1): **to the Inbox** as ZwDeleteWnfStateData (heisenbug): Native ntdll export for clearing data attached to a WNF state name.
+- ZwDeleteWnfStateName (×1): **to the Inbox** as ZwDeleteWnfStateName (heisenbug): Native ntdll export for deleting a Windows Notification Facility state name.
+- ZwDeviceIoControlFile (×1): **to the Inbox** as ZwDeviceIoControlFile (leak): Native ntdll export (NtDeviceIoControlFile) underlying the Win32 DeviceIoControl call.
+- ZwDisableLastKnownGood (×1): not an answer: Unsure whether a Zw-prefixed export by this name exists in a system DLL.
+- ZwDisplayString (×1): **to the Inbox** as ZwDisplayString (heisenbug): Native ntdll export (NtDisplayString) that writes text to the boot-time display.
+- ZwDrawText (×1): not an answer: DrawText is a user32 Win32 function; no native Zw-prefixed counterpart exists.
+- ZwDuplicateObject (×1): **to the Inbox** as ZwDuplicateObject (leak): Native NT API exported by ntdll.dll, the Zw alias of NtDuplicateObject.
+- ZwDuplicateToken (×1): **to the Inbox** as ZwDuplicateToken (race): Native NT API exported by ntdll.dll, the Zw alias of NtDuplicateToken.
+- ZwEnableLastKnownGood (×1): **to the Inbox** as ZwEnableLastKnownGood (heisenbug): Native NT API exported by ntdll.dll for last-known-good boot control.
+- ZwEnumerateBootEntries (×1): **to the Inbox** as ZwEnumerateBootEntries (heisenbug): Native NT API exported by ntdll.dll for enumerating boot manager entries.
+- ZwEnumerateBus (×1): not an answer: Not a function I can confirm as a Windows API export; unsure.
+- ZwEnumerateDriverEntries (×1): not an answer: Not a function I can confirm as a Windows API export; unsure.
+- ZwEnumerateSystemEnvironmentValuesEx (×1): **to the Inbox** as ZwEnumerateSystemEnvironmentValuesEx (heisenbug): Native NT API exported by ntdll.dll for firmware environment variables.
+- ZwExtendSection (×1): **to the Inbox** as ZwExtendSection (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtExtendSection.
+- ZwFilterBootOption (×1): **to the Inbox** as ZwFilterBootOption (heisenbug): Native NT API exported by ntdll.dll for boot option filtering.
+- ZwFilterToken (×1): **to the Inbox** as ZwFilterToken (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFilterToken.
+- ZwFilterTokenEx (×1): **to the Inbox** as ZwFilterTokenEx (heisenbug): Native NT API exported by ntdll.dll, the extended form of NtFilterToken.
+- ZwFindAtom (×1): **to the Inbox** as ZwFindAtom (race): Native NT API exported by ntdll.dll, the Zw alias of NtFindAtom.
+- ZwFlushBuffersFile (×1): **to the Inbox** as ZwFlushBuffersFile (race): Native NT API exported by ntdll.dll, the Zw alias of NtFlushBuffersFile.
+- ZwFlushBuffersFileEx (×1): **to the Inbox** as ZwFlushBuffersFileEx (heisenbug): Native NT API exported by ntdll.dll, the extended form of NtFlushBuffersFile.
+- ZwFlushInstallUILanguage (×1): **to the Inbox** as ZwFlushInstallUILanguage (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFlushInstallUILanguage.
+- ZwFlushInstructionCache (×1): **to the Inbox** as ZwFlushInstructionCache (race): Native NT API exported by ntdll.dll, the Zw alias of NtFlushInstructionCache.
+- ZwFlushProcessWriteBuffers (×1): **to the Inbox** as ZwFlushProcessWriteBuffers (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFlushProcessWriteBuffers.
+- ZwFlushVirtualMemory (×1): **to the Inbox** as ZwFlushVirtualMemory (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFlushVirtualMemory.
+- ZwFlushWriteBuffer (×1): **to the Inbox** as ZwFlushWriteBuffer (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFlushWriteBuffer.
+- ZwFreeUserPhysicalPages (×1): **to the Inbox** as ZwFreeUserPhysicalPages (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFreeUserPhysicalPages.
+- ZwFreeVirtualMemory (×1): **to the Inbox** as ZwFreeVirtualMemory (leak): Native NT API exported by ntdll.dll, the Zw alias of NtFreeVirtualMemory.
+- ZwFreezeRegistry (×1): **to the Inbox** as ZwFreezeRegistry (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFreezeRegistry.
+- ZwFreezeTransactions (×1): **to the Inbox** as ZwFreezeTransactions (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtFreezeTransactions.
+- ZwFsControlFile (×1): **to the Inbox** as ZwFsControlFile (race): Native NT API exported by ntdll.dll, the Zw alias of NtFsControlFile.
+- ZwGetCachedSigningLevel (×1): **to the Inbox** as ZwGetCachedSigningLevel (heisenbug): Native NT API exported by ntdll.dll, the Zw alias of NtGetCachedSigningLevel.
+- ZwGetCompleteWnfStateSubscription (×1): **to the Inbox** as ZwGetCompleteWnfStateSubscription (heisenbug): Native ntdll export for querying WNF state subscriptions, available since Windows 8.
+- ZwGetContextThread (×1): **to the Inbox** as ZwGetContextThread (race): Native ntdll counterpart of the Win32 GetThreadContext.
+- ZwGetCurrentProcessorNumber (×1): not an answer: Unsure it is exported under the Zw name; the processor-number helper is mainly a user-mode ntdll function.
+- ZwGetCurrentProcessorNumberEx (×1): not an answer: Unsure it is exported under the Zw name; the processor-number helper is mainly a user-mode ntdll function.
+- ZwGetDevicePowerState (×1): **to the Inbox** as ZwGetDevicePowerState (heisenbug): Documented in the WDK as a kernel power routine exported by the system kernel.
+- ZwGetMUIRegistryInfo (×1): **to the Inbox** as ZwGetMUIRegistryInfo (heisenbug): Native ntdll MUI registry query, corresponding to NtGetMUIRegistryInfo.
+- ZwGetNextProcess (×1): **to the Inbox** as ZwGetNextProcess (heisenbug): Native ntdll process enumeration call, available since Windows 8.
+- ZwGetNextThread (×1): **to the Inbox** as ZwGetNextThread (heisenbug): Native ntdll thread enumeration call, available since Windows 8.
+- ZwGetNlsSectionPtr (×1): **to the Inbox** as ZwGetNlsSectionPtr (heisenbug): Native ntdll NLS section retrieval used by kernel32.
+- ZwGetNotificationResourceManager (×1): **to the Inbox** as ZwGetNotificationResourceManager (heisenbug): Native ntdll Kernel Transaction Manager call, corresponding to NtGetNotificationResourceManager.
+- ZwGetPlugPlayEvent (×1): **to the Inbox** as ZwGetPlugPlayEvent (race): Native ntdll call for retrieving Plug and Play events.
+- ZwGetTickCount (×1): not an answer: Unsure it is exported under the Zw name; tick count is normally read from shared user data.
+- ZwGetWriteWatch (×1): **to the Inbox** as ZwGetWriteWatch (race): Native ntdll counterpart of the Win32 GetWriteWatch.
+- ZwImpersonateAnonymousToken (×1): **to the Inbox** as ZwImpersonateAnonymousToken (heisenbug): Native ntdll impersonation call corresponding to NtImpersonateAnonymousToken.
+- ZwImpersonateClientOfPort (×1): **to the Inbox** as ZwImpersonateClientOfPort (heisenbug): Native ntdll LPC/ALPC call for impersonating a port client.
+- ZwImpersonateThread (×1): **to the Inbox** as ZwImpersonateThread (race): Native ntdll thread impersonation call.
+- ZwInitializeNlsFiles (×1): **to the Inbox** as ZwInitializeNlsFiles (heisenbug): Native ntdll NLS initialisation call.
+- ZwInitializeRegistry (×1): **to the Inbox** as ZwInitializeRegistry (heisenbug): Native ntdll registry initialisation call used during boot.
+- ZwInitializeVDM (×1): not an answer: Unsure such an export exists; VDM control is handled through NtVdmControl.
+- ZwInitiatePowerAction (×1): **to the Inbox** as ZwInitiatePowerAction (race): Documented in the WDK as a power-management routine with a native export.
+- ZwIsProcessInJob (×1): **to the Inbox** as ZwIsProcessInJob (race): Native ntdll counterpart of the Win32 IsProcessInJob.
+- ZwIsSystemResumeAutomatic (×1): **to the Inbox** as ZwIsSystemResumeAutomatic (heisenbug): Native ntdll power query, available since Windows 8.
+- ZwIsUILanguageComitted (×1): **to the Inbox** as ZwIsUILanguageComitted (heisenbug): Native ntdll MUI query corresponding to NtIsUILanguageComitted.
+- ZwListTransactions (×1): **to the Inbox** as ZwListTransactions (heisenbug): Native ntdll Kernel Transaction Manager call for listing transactions.
+- ZwListenChannel (×1): not an answer: No such Windows API or native export is known; the real call is ZwListenPort.
+- ZwListenPort (×1): **to the Inbox** as ZwListenPort (race): Native LPC API exported by ntdll.dll and documented in the WDK.
+- ZwLoadDriver (×1): **to the Inbox** as ZwLoadDriver (leak): Native API exported by ntdll.dll and documented in the WDK for loading kernel drivers.
+- ZwLoadKey (×1): **to the Inbox** as ZwLoadKey (leak): Native registry API exported by ntdll.dll and documented in the WDK.
+- ZwLoadKey2 (×1): **to the Inbox** as ZwLoadKey2 (heisenbug): Native registry API added in Windows 8 and exported by ntdll.dll.
+- ZwLoadKeyEx (×1): **to the Inbox** as ZwLoadKeyEx (heisenbug): Native registry API exported by ntdll.dll, extending ZwLoadKey.
+- ZwLockFile (×1): **to the Inbox** as ZwLockFile (leak): Native file API exported by ntdll.dll and documented in the WDK.
+- ZwLockProductActivationKeys (×1): **to the Inbox** as ZwLockProductActivationKeys (heisenbug): Undocumented native licensing API exported by ntdll.dll on newer Windows.
+- ZwLockRegistryKey (×1): **to the Inbox** as ZwLockRegistryKey (heisenbug): Native registry API exported by ntdll.dll and listed in the WDK headers.
+- ZwLockVirtualMemory (×1): **to the Inbox** as ZwLockVirtualMemory (race): Native memory API exported by ntdll.dll for locking pages in physical memory.
+- ZwMakePermanentObject (×1): **to the Inbox** as ZwMakePermanentObject (heisenbug): Native object manager API exported by ntdll.dll and documented in the WDK.
+- ZwManagePartition (×1): **to the Inbox** as ZwManagePartition (heisenbug): Native partition-management API exported by ntdll.dll since Windows 8.
+- ZwMapCMFModule (×1): **to the Inbox** as ZwMapCMFModule (heisenbug): Undocumented native API exported by ntdll.dll for mapping Configuration Manager modules.
+- ZwMapUserPhysicalPages (×1): **to the Inbox** as ZwMapUserPhysicalPages (race): Native AWE memory API exported by ntdll.dll and documented in the WDK.
+- ZwMapUserPhysicalPagesScatter (×1): **to the Inbox** as ZwMapUserPhysicalPagesScatter (heisenbug): Native AWE scatter-mapping API exported by ntdll.dll.
+- ZwMapViewOfSection (×1): **to the Inbox** as ZwMapViewOfSection (leak): Native section API exported by ntdll.dll and documented in the WDK.
+- ZwMarshallTransaction (×1): not an answer: Unsure this native export exists in ntdll.dll or the WDK.
+- ZwModifyBootEntry (×1): **to the Inbox** as ZwModifyBootEntry (heisenbug): Native boot configuration API exported by ntdll.dll and listed in the WDK.
+- ZwModifyDriverEntry (×1): **to the Inbox** as ZwModifyDriverEntry (heisenbug): Native API exported by ntdll.dll for editing driver service entries.
+- ZwNotifyChangeDirectoryFile (×1): **to the Inbox** as ZwNotifyChangeDirectoryFile (race): Native file change-notification API exported by ntdll.dll and documented in the WDK.
+- ZwNotifyChangeMultipleKeys (×1): **to the Inbox** as ZwNotifyChangeMultipleKeys (heisenbug): Native registry change-notification API exported by ntdll.dll and documented in the WDK.
+- ZwNotifyChangeSession (×1): **to the Inbox** as ZwNotifyChangeSession (heisenbug): Native session change-notification API exported by ntdll.dll since Windows 8.
+- ZwOpenChannel (×1): not an answer: Unsure this native export exists in ntdll.dll or the WDK.
+- ZwOpenDirectoryObject (×1): **to the Inbox** as ZwOpenDirectoryObject (leak): Native object manager API exported by ntdll.dll and documented in the WDK.
+- ZwOpenEnlistment (×1): **to the Inbox** as ZwOpenEnlistment (heisenbug): Native transactional (TxF) API exported by ntdll.dll and documented in the WDK.
+- ZwOpenEvent (×1): **to the Inbox** as ZwOpenEvent (leak): Native synchronization API exported by ntdll.dll and documented in the WDK.
+- ZwOpenEventPair (×1): **to the Inbox** as ZwOpenEventPair (heisenbug): Native API export in ntdll/ntoskrnl that opens a named event pair object.
+- ZwOpenFile (×1): **to the Inbox** as ZwOpenFile (npe): Native API export in ntdll/ntoskrnl that opens a file or device handle.
+- ZwOpenIoCompletion (×1): **to the Inbox** as ZwOpenIoCompletion (heisenbug): Native API export that opens an existing I/O completion port object by name.
+- ZwOpenJobObject (×1): **to the Inbox** as ZwOpenJobObject (race): Native API export that opens an existing job object by name.
+- ZwOpenKeyEx (×1): **to the Inbox** as ZwOpenKeyEx (race): Native API export in ntdll that opens a registry key with extended options.
+- ZwOpenKeyTransacted (×1): **to the Inbox** as ZwOpenKeyTransacted (heisenbug): Native API export that opens a registry key within a transaction.
+- ZwOpenKeyTransactedEx (×1): **to the Inbox** as ZwOpenKeyTransactedEx (heisenbug): Native API export that opens a transacted registry key with extended options.
+- ZwOpenKeyedEvent (×1): **to the Inbox** as ZwOpenKeyedEvent (heisenbug): Native API export that opens a keyed event object, used by critical section internals.
+- ZwOpenMutant (×1): **to the Inbox** as ZwOpenMutant (race): Native API export that opens an existing mutant (mutex) object by name.
+- ZwOpenObjectAuditAlarm (×1): **to the Inbox** as ZwOpenObjectAuditAlarm (heisenbug): Native API export in ntoskrnl that generates an audit alarm when opening an object.
+- ZwOpenPartition (×1): **to the Inbox** as ZwOpenPartition (heisenbug): Native API export added in Windows 8 that opens a memory partition object.
+- ZwOpenPrivateNamespace (×1): **to the Inbox** as ZwOpenPrivateNamespace (heisenbug): Native API export that opens an existing private object namespace.
+- ZwOpenProcess (×1): **to the Inbox** as ZwOpenProcess (npe): Native API export in ntdll that opens a handle to a process by client ID.
+- ZwOpenProcessToken (×1): **to the Inbox** as ZwOpenProcessToken (leak): Native API export in ntdll that opens the access token of a process.
+- ZwOpenProcessTokenEx (×1): **to the Inbox** as ZwOpenProcessTokenEx (heisenbug): Native API export in ntdll that opens a process token with extended attributes.
+- ZwOpenResourceManager (×1): **to the Inbox** as ZwOpenResourceManager (heisenbug): Native API export that opens an existing resource manager object for the transaction system.
+- ZwOpenSection (×1): **to the Inbox** as ZwOpenSection (race): Native API export in ntdll that opens an existing section (memory mapping) object.
+- ZwOpenSemaphore (×1): **to the Inbox** as ZwOpenSemaphore (race): Native API export that opens an existing semaphore object by name.
+- ZwOpenSession (×1): **to the Inbox** as ZwOpenSession (heisenbug): Native API export that opens an existing session object.
+- ZwOpenThread (×1): **to the Inbox** as ZwOpenThread (leak): Native API export in ntdll that opens a handle to a thread by client ID.
+- ZwOpenThreadToken (×1): **to the Inbox** as ZwOpenThreadToken (race): Native API export in ntdll that opens the access token of a thread.
+- ZwOpenThreadTokenEx (×1): **to the Inbox** as ZwOpenThreadTokenEx (heisenbug): Native API export in ntdll that opens a thread token with extended attributes.
+- ZwOpenTimer (×1): **to the Inbox** as ZwOpenTimer (race): Native API export that opens an existing timer object by name.
+- ZwOpenTransaction (×1): **to the Inbox** as ZwOpenTransaction (heisenbug): Native API export that opens an existing transaction object by name.
+- ZwOpenTransactionManager (×1): **to the Inbox** as ZwOpenTransactionManager (heisenbug): Native API export that opens an existing transaction manager object.
+- ZwPlugPlayControl (×1): **to the Inbox** as ZwPlugPlayControl (leak): Native API export of ntdll.dll for plug-and-play control, documented in the WDK.
+- ZwPowerInformation (×1): **to the Inbox** as ZwPowerInformation (leak): Native API export of ntdll.dll for querying and setting power information, documented in the WDK.
+- ZwPrePrepareComplete (×1): **to the Inbox** as ZwPrePrepareComplete (heisenbug): Kernel Transaction Manager routine exported by ntdll.dll and documented in the WDK.
+- ZwPrePrepareEnlistment (×1): **to the Inbox** as ZwPrePrepareEnlistment (heisenbug): Kernel Transaction Manager enlistment routine exported by ntdll.dll and documented in the WDK.
+- ZwPrepareComplete (×1): **to the Inbox** as ZwPrepareComplete (race): Kernel Transaction Manager enlistment routine exported by ntdll.dll and documented in the WDK.
+- ZwPrepareEnlistment (×1): **to the Inbox** as ZwPrepareEnlistment (race): Kernel Transaction Manager enlistment routine exported by ntdll.dll and documented in the WDK.
+- ZwPrivilegeCheck (×1): **to the Inbox** as ZwPrivilegeCheck (leak): Native API export of ntdll.dll that checks whether a privilege set is held, documented in the WDK.
+- ZwPrivilegeObjectAuditAlarm (×1): **to the Inbox** as ZwPrivilegeObjectAuditAlarm (heisenbug): Native API export of ntdll.dll that generates object-privilege audit alarms, documented in the WDK.
+- ZwPrivilegedServiceAuditAlarm (×1): **to the Inbox** as ZwPrivilegedServiceAuditAlarm (heisenbug): Native API export of ntdll.dll that generates privileged-service audit alarms, documented in the WDK.
+- ZwPropagationComplete (×1): **to the Inbox** as ZwPropagationComplete (heisenbug): Kernel Transaction Manager routine exported by ntdll.dll and documented in the WDK.
+- ZwPropagationFailed (×1): **to the Inbox** as ZwPropagationFailed (heisenbug): Kernel Transaction Manager routine exported by ntdll.dll and documented in the WDK.
+- ZwProtectVirtualMemory (×1): **to the Inbox** as ZwProtectVirtualMemory (race): Native API export of ntdll.dll that changes memory page protection, documented in the WDK.
+- ZwPullTransaction (×1): **to the Inbox** as ZwPullTransaction (heisenbug): Kernel Transaction Manager routine exported by ntdll.dll and documented in the WDK.
+- ZwPulseEvent (×1): **to the Inbox** as ZwPulseEvent (race): Native API export of ntdll.dll that pulses an event object, documented in the WDK.
+- ZwQueryAttributesFile (×1): **to the Inbox** as ZwQueryAttributesFile (race): Native API export of ntdll.dll that queries basic file attributes, documented in the WDK.
+- ZwQueryBootEntryOrder (×1): **to the Inbox** as ZwQueryBootEntryOrder (heisenbug): Native API export of ntdll.dll that queries the boot entry order, documented in the WDK.
+- ZwQueryBootOptions (×1): **to the Inbox** as ZwQueryBootOptions (heisenbug): Native API export of ntdll.dll that queries boot options, documented in the WDK.
+- ZwQueryDebugFilterState (×1): **to the Inbox** as ZwQueryDebugFilterState (heisenbug): Native API export of ntdll.dll that queries the kernel debug filter state, documented in the WDK.
+- ZwQueryDefaultLocale (×1): **to the Inbox** as ZwQueryDefaultLocale (race): Native API export of ntdll.dll that queries the default system locale, documented in the WDK.
+- ZwQueryDefaultUILanguage (×1): **to the Inbox** as ZwQueryDefaultUILanguage (race): Native API export of ntdll.dll that queries the default UI language, documented in the WDK.
+- ZwQueryDirectoryFile (×1): **to the Inbox** as ZwQueryDirectoryFile (leak): Native API export of ntdll.dll that enumerates directory contents, documented in the WDK and the basis of NtQueryDirectoryFile.
+- ZwQueryDirectoryObject (×1): **to the Inbox** as ZwQueryDirectoryObject (race): Native API export of ntdll.dll that enumerates object manager directory entries, documented in the WDK.
+- ZwQueryDriverEntryOrder (×1): **to the Inbox** as ZwQueryDriverEntryOrder (heisenbug): Native API export of ntdll.dll that queries the driver load order, documented in the WDK.
+- ZwQueryEaFile (×1): **to the Inbox** as ZwQueryEaFile (heisenbug): Native API export of ntdll.dll that queries extended attributes of a file, documented in the WDK.
+- ZwQueryEvent (×1): **to the Inbox** as ZwQueryEvent (race): Native API export of ntdll.dll that queries the state of an event object, documented in the WDK.
+- ZwQueryFullAttributesFile (×1): **to the Inbox** as ZwQueryFullAttributesFile (race): Native Zw export in ntdll.dll, the Zw alias of NtQueryFullAttributesFile for file attribute queries.
+- ZwQueryInformationAtom (×1): **to the Inbox** as ZwQueryInformationAtom (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationAtom for global atom table queries.
+- ZwQueryInformationEnlistment (×1): **to the Inbox** as ZwQueryInformationEnlistment (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationEnlistment for Kernel Transaction Manager enlistments.
+- ZwQueryInformationFile (×1): **to the Inbox** as ZwQueryInformationFile (leak): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationFile, widely used in driver and internals code.
+- ZwQueryInformationJobObject (×1): **to the Inbox** as ZwQueryInformationJobObject (race): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationJobObject for job object information.
+- ZwQueryInformationPort (×1): **to the Inbox** as ZwQueryInformationPort (race): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationPort for LPC/ALPC port information.
+- ZwQueryInformationProcess (×1): **to the Inbox** as ZwQueryInformationProcess (npe): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationProcess, one of the best-known native APIs.
+- ZwQueryInformationResourceManager (×1): **to the Inbox** as ZwQueryInformationResourceManager (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationResourceManager for KTM resource managers.
+- ZwQueryInformationThread (×1): **to the Inbox** as ZwQueryInformationThread (leak): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationThread for thread information.
+- ZwQueryInformationToken (×1): **to the Inbox** as ZwQueryInformationToken (race): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationToken for access token information.
+- ZwQueryInformationTransaction (×1): **to the Inbox** as ZwQueryInformationTransaction (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationTransaction for KTM transactions.
+- ZwQueryInformationTransactionManager (×1): **to the Inbox** as ZwQueryInformationTransactionManager (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationTransactionManager for KTM transaction managers.
+- ZwQueryInformationWorkerFactory (×1): **to the Inbox** as ZwQueryInformationWorkerFactory (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryInformationWorkerFactory for thread pool worker factories.
+- ZwQueryInstallUILanguage (×1): **to the Inbox** as ZwQueryInstallUILanguage (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryInstallUILanguage for the installed UI language.
+- ZwQueryIntervalProfile (×1): **to the Inbox** as ZwQueryIntervalProfile (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryIntervalProfile for profiling interval settings.
+- ZwQueryIoCompletion (×1): **to the Inbox** as ZwQueryIoCompletion (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryIoCompletion for I/O completion port state.
+- ZwQueryLicenseValue (×1): **to the Inbox** as ZwQueryLicenseValue (race): Native Zw export in ntdll.dll, the Zw alias of NtQueryLicenseValue for licensing value lookup.
+- ZwQueryMultipleValueKey (×1): **to the Inbox** as ZwQueryMultipleValueKey (race): Native Zw export in ntdll.dll, the Zw alias of NtQueryMultipleValueKey for reading several registry values at once.
+- ZwQueryMutant (×1): **to the Inbox** as ZwQueryMutant (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryMutant for mutant (mutex) object state.
+- ZwQueryObject (×1): **to the Inbox** as ZwQueryObject (leak): Native Zw export in ntdll.dll, the Zw alias of NtQueryObject, used for generic object information.
+- ZwQueryOleDirectoryFile (×1): **to the Inbox** as ZwQueryOleDirectoryFile (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryOleDirectoryFile for OLE-style directory enumeration.
+- ZwQueryOpenSubKeys (×1): **to the Inbox** as ZwQueryOpenSubKeys (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryOpenSubKeys for counting open registry subkeys.
+- ZwQueryOpenSubKeysEx (×1): **to the Inbox** as ZwQueryOpenSubKeysEx (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryOpenSubKeysEx, the extended registry subkey query.
+- ZwQueryPerformanceCounter (×1): **to the Inbox** as ZwQueryPerformanceCounter (race): Native Zw export in ntdll.dll, the Zw alias of NtQueryPerformanceCounter for high-resolution timing.
+- ZwQueryPortInformationProcess (×1): **to the Inbox** as ZwQueryPortInformationProcess (heisenbug): Native Zw export in ntdll.dll, the Zw alias of NtQueryPortInformationProcess for LPC/ALPC port process information.
+- ZwQueryQuotaInformationFile (×1): **to the Inbox** as ZwQueryQuotaInformationFile (race): Native ntdll export that is the Zw stub for NtQueryQuotaInformationFile.
+- ZwQuerySection (×1): **to the Inbox** as ZwQuerySection (race): Native ntdll export that is the Zw stub for NtQuerySection, used to query section objects.
+- ZwQuerySecurityAttributesToken (×1): **to the Inbox** as ZwQuerySecurityAttributesToken (heisenbug): Native ntdll export for querying token security attributes, added in later Windows versions.
+- ZwQuerySecurityObject (×1): **to the Inbox** as ZwQuerySecurityObject (race): Native ntdll export that is the Zw stub for NtQuerySecurityObject.
+- ZwQuerySemaphore (×1): **to the Inbox** as ZwQuerySemaphore (race): Native ntdll export that is the Zw stub for NtQuerySemaphore.
+- ZwQuerySymbolicLinkObject (×1): **to the Inbox** as ZwQuerySymbolicLinkObject (race): Native ntdll export that is the Zw stub for NtQuerySymbolicLinkObject.
+- ZwQuerySystemEnvironmentValue (×1): **to the Inbox** as ZwQuerySystemEnvironmentValue (race): Native ntdll export that is the Zw stub for NtQuerySystemEnvironmentValue.
+- ZwQuerySystemEnvironmentValueEx (×1): **to the Inbox** as ZwQuerySystemEnvironmentValueEx (heisenbug): Native ntdll export, the extended-GUID variant of the system environment value query.
+- ZwQuerySystemInformation (×1): **to the Inbox** as ZwQuerySystemInformation (npe): Native ntdll export that is the Zw stub for NtQuerySystemInformation, widely used and documented in reference works.
+- ZwQuerySystemInformationEx (×1): **to the Inbox** as ZwQuerySystemInformationEx (race): Native ntdll export, the extended variant of NtQuerySystemInformation added in Windows 7.
+- ZwQuerySystemTime (×1): **to the Inbox** as ZwQuerySystemTime (race): Native ntdll export that is the Zw stub for NtQuerySystemTime.
+- ZwQueryTimer (×1): **to the Inbox** as ZwQueryTimer (race): Native ntdll export that is the Zw stub for NtQueryTimer.
+- ZwQueryTimerResolution (×1): **to the Inbox** as ZwQueryTimerResolution (heisenbug): Native ntdll export that is the Zw stub for NtQueryTimerResolution.
+- ZwQueryVirtualMemory (×1): **to the Inbox** as ZwQueryVirtualMemory (leak): Native ntdll export that is the Zw stub for NtQueryVirtualMemory, fairly well known to Windows developers.
+- ZwQueryVolumeInformationFile (×1): **to the Inbox** as ZwQueryVolumeInformationFile (race): Native ntdll export that is the Zw stub for NtQueryVolumeInformationFile.
+- ZwQueryWnfStateData (×1): **to the Inbox** as ZwQueryWnfStateData (heisenbug): Native ntdll export for reading Windows Notification Facility state data.
+- ZwQueryWnfStateNameInformation (×1): **to the Inbox** as ZwQueryWnfStateNameInformation (heisenbug): Native ntdll export for querying WNF state name information.
+- ZwQueueApcThread (×1): **to the Inbox** as ZwQueueApcThread (race): Native ntdll export that is the Zw stub for NtQueueApcThread.
+- ZwQueueApcThreadEx (×1): **to the Inbox** as ZwQueueApcThreadEx (heisenbug): Native ntdll export, the extended APC queueing variant added in Windows 8.
+- ZwRaiseException (×1): **to the Inbox** as ZwRaiseException (leak): Native ntdll export that is the Zw stub for NtRaiseException, used for raising structured exceptions.
+- ZwRaiseHardError (×1): **to the Inbox** as ZwRaiseHardError (race): Native ntdll export that is the Zw stub for NtRaiseHardError.
+- ZwReadFile (×1): **to the Inbox** as ZwReadFile (off-by-one): Native ntdll export that is the Zw stub for NtReadFile, one of the most widely known native file APIs.
+- ZwReadFileScatter (×1): **to the Inbox** as ZwReadFileScatter (heisenbug): Native ntdll export that is the Zw stub for NtReadFileScatter, a scatter-read file API.
+- ZwReadOnlyEnlistment (×1): **to the Inbox** as ZwReadOnlyEnlistment (heisenbug): Native ntdll export that is the Zw stub for NtReadOnlyEnlistment, part of the TxF transactional API.
+- ZwReadRequestData (×1): **to the Inbox** as ZwReadRequestData (heisenbug): Native ntdll export that is the Zw stub for NtReadRequestData, part of the LPC message API.
+- ZwReadVirtualMemory (×1): **to the Inbox** as ZwReadVirtualMemory (leak): Native ntdll export, the Zw alias of NtReadVirtualMemory, behind the familiar ReadProcessMemory.
+- ZwRecoverEnlistment (×1): **to the Inbox** as ZwRecoverEnlistment (heisenbug): Native ntdll export for Transactional NTFS (TxF) enlistment recovery.
+- ZwRecoverResourceManager (×1): **to the Inbox** as ZwRecoverResourceManager (heisenbug): Native ntdll export for Transactional NTFS resource manager recovery.
+- ZwRecoverTransactionManager (×1): **to the Inbox** as ZwRecoverTransactionManager (heisenbug): Native ntdll export for Transactional NTFS transaction manager recovery.
+- ZwRegisterNewDevice (×1): not an answer: Not a function I can confirm as a Windows API export.
+- ZwRegisterProtocolAddressInformation (×1): **to the Inbox** as ZwRegisterProtocolAddressInformation (heisenbug): Native ntdll export (NtRegisterProtocolAddressInformation) for protocol address registration.
+- ZwRegisterThreadTerminatePort (×1): **to the Inbox** as ZwRegisterThreadTerminatePort (heisenbug): Native ntdll export that registers a port signalled on thread termination.
+- ZwReleaseCMFViewOwnership (×1): **to the Inbox** as ZwReleaseCMFViewOwnership (heisenbug): Native ntdll export for releasing Configuration Manager file view ownership.
+- ZwReleaseKeyedEvent (×1): **to the Inbox** as ZwReleaseKeyedEvent (race): Native ntdll export used by keyed events, the basis of SRW and critical section waits.
+- ZwReleaseMutant (×1): **to the Inbox** as ZwReleaseMutant (race): Native ntdll export, the Zw alias of NtReleaseMutant that releases a mutant object.
+- ZwReleaseProcessMutant (×1): not an answer: Not a function I can confirm as a Windows API export.
+- ZwReleaseSemaphore (×1): **to the Inbox** as ZwReleaseSemaphore (leak): Native ntdll export, the Zw form of the semaphore release that ReleaseSemaphore wraps.
+- ZwReleaseWorkerFactoryWorker (×1): **to the Inbox** as ZwReleaseWorkerFactoryWorker (heisenbug): Native ntdll export for releasing a worker thread in a thread pool worker factory.
+- ZwRemoveIoCompletion (×1): **to the Inbox** as ZwRemoveIoCompletion (race): Native ntdll export that dequeues an I/O completion packet, the native form of GetQueuedCompletionStatus.
+- ZwRemoveIoCompletionEx (×1): **to the Inbox** as ZwRemoveIoCompletionEx (race): Native ntdll export that dequeues multiple I/O completion packets at once.
+- ZwRemoveProcessDebug (×1): **to the Inbox** as ZwRemoveProcessDebug (heisenbug): Native ntdll export that detaches a debug object from a process.
+- ZwRenameKey (×1): **to the Inbox** as ZwRenameKey (race): Native ntdll export for renaming a registry key, the Zw form of NtRenameKey.
+- ZwRenameTransactionManager (×1): **to the Inbox** as ZwRenameTransactionManager (heisenbug): Native ntdll export for renaming a Transactional NTFS transaction manager log.
+- ZwRenameValueKey (×1): not an answer: Not a function I can confirm as a Windows API export.
+- ZwReplaceKey (×1): **to the Inbox** as ZwReplaceKey (heisenbug): Native ntdll export that replaces a registry key's hive on the next boot.
+- ZwReplacePartitionUnit (×1): **to the Inbox** as ZwReplacePartitionUnit (heisenbug): Native ntdll export for replacing a partition unit in the Windows storage stack.
+- ZwReplyPort (×1): **to the Inbox** as ZwReplyPort (heisenbug): Native ntdll export that replies to an LPC/ALPC port message.
+- ZwReplyWaitReceivePort (×1): **to the Inbox** as ZwReplyWaitReceivePort (heisenbug): Native ntdll export that replies to a port message and waits for the next one.
+- ZwReplyWaitReceivePortEx (×1): **to the Inbox** as ZwReplyWaitReceivePortEx (heisenbug): Native ntdll export, the extended form of ZwReplyWaitReceivePort.
+- ZwReplyWaitReplyPort (×1): **to the Inbox** as ZwReplyWaitReplyPort (heisenbug): Native ntdll export that replies to one port message and waits for a reply on another.
+- ZwReplyWaitSendChannel (×1): not an answer: Not confident this Zw export exists in ntdll or the WDK, so treated as unsure.
+- ZwRequestDeviceWakeup (×1): **to the Inbox** as ZwRequestDeviceWakeup (heisenbug): Native power-management syscall (NtRequestDeviceWakeup) with a Zw alias exported by ntdll.
+- ZwRequestPort (×1): **to the Inbox** as ZwRequestPort (leak): Native LPC call documented in the WDK and exported as a Zw stub.
+- ZwRequestWaitReplyPort (×1): **to the Inbox** as ZwRequestWaitReplyPort (leak): Native LPC request-and-wait call documented in the WDK.
+- ZwRequestWakeupLatency (×1): **to the Inbox** as ZwRequestWakeupLatency (heisenbug): Native power syscall (NtRequestWakeupLatency) with a Zw alias.
+- ZwResetEvent (×1): **to the Inbox** as ZwResetEvent (leak): Native event-object call documented in the WDK, the Zw counterpart of ResetEvent.
+- ZwResetWriteWatch (×1): **to the Inbox** as ZwResetWriteWatch (leak): Native counterpart of the documented ResetWriteWatch memory call, exported by ntdll.
+- ZwRestoreKey (×1): **to the Inbox** as ZwRestoreKey (leak): Registry call documented in the WDK.
+- ZwResumeProcess (×1): **to the Inbox** as ZwResumeProcess (leak): Native process-suspension counterpart (NtResumeProcess) exported by ntdll.
+- ZwResumeThread (×1): **to the Inbox** as ZwResumeThread (leak): Documented in the WDK as the native form of ResumeThread.
+- ZwRevertContainerImpersonation (×1): **to the Inbox** as ZwRevertContainerImpersonation (heisenbug): Native syscall added in Windows 8 for container impersonation, exported by ntdll.
+- ZwRollbackComplete (×1): **to the Inbox** as ZwRollbackComplete (heisenbug): Kernel Transaction Manager call in the native API.
+- ZwRollbackEnlistment (×1): **to the Inbox** as ZwRollbackEnlistment (heisenbug): Kernel Transaction Manager enlistment call documented in the WDK.
+- ZwRollbackSavepointTransaction (×1): **to the Inbox** as ZwRollbackSavepointTransaction (heisenbug): Kernel Transaction Manager savepoint rollback call in the native API.
+- ZwRollbackTransaction (×1): **to the Inbox** as ZwRollbackTransaction (race): Transactional NTFS and KTM call documented for TxF and the WDK.
+- ZwRollforwardTransactionManager (×1): **to the Inbox** as ZwRollforwardTransactionManager (heisenbug): Native Transaction Manager recovery call (NtRollforwardTransactionManager).
+- ZwSaveKey (×1): **to the Inbox** as ZwSaveKey (leak): Registry call documented in the WDK.
+- ZwSaveKeyEx (×1): **to the Inbox** as ZwSaveKeyEx (race): Registry call documented in the WDK for Windows 8 and later.
+- ZwSaveMergedKeys (×1): **to the Inbox** as ZwSaveMergedKeys (heisenbug): Registry call documented in the WDK for Windows 8 and later.
+- ZwSavepointComplete (×1): not an answer: Not confident this Zw export exists, so treated as unsure.
+- ZwSavepointTransaction (×1): **to the Inbox** as ZwSavepointTransaction (heisenbug): Kernel Transaction Manager savepoint call in the native API.
+- ZwSecureConnectPort (×1): **to the Inbox** as ZwSecureConnectPort (leak): LPC call documented in the WDK.
+- ZwSendWaitReplyChannel (×1): not an answer: Not confident this Zw export exists, so treated as unsure.
+- ZwSerializeBoot (×1): **to the Inbox** as ZwSerializeBoot (heisenbug): Native boot-serialization call (NtSerializeBoot) exported by ntdll.
+- ZwSetBootEntryOrder (×1): **to the Inbox** as ZwSetBootEntryOrder (race): Boot configuration call documented in the WDK.
+- ZwSetBootOptions (×1): **to the Inbox** as ZwSetBootOptions (race): Native ntdll export documented in the WDK for setting boot options.
+- ZwSetCachedSigningLevel (×1): **to the Inbox** as ZwSetCachedSigningLevel (race): Native ntdll export for setting cached code-signing levels, added in Windows 8.1.
+- ZwSetContextChannel (×1): not an answer: Unsure whether this is a real exported ntdll function; I could not confirm it.
+- ZwSetContextThread (×1): **to the Inbox** as ZwSetContextThread (leak): Native ntdll export documented in the WDK for setting a thread's register context.
+- ZwSetDebugFilterState (×1): **to the Inbox** as ZwSetDebugFilterState (race): Native ntdll export documented in the WDK for controlling debug print filters.
+- ZwSetDefaultHardErrorPort (×1): **to the Inbox** as ZwSetDefaultHardErrorPort (heisenbug): Native ntdll export for setting the system default hard-error port.
+- ZwSetDefaultLocale (×1): **to the Inbox** as ZwSetDefaultLocale (leak): Native ntdll export for setting the default system or user locale.
+- ZwSetDefaultUILanguage (×1): **to the Inbox** as ZwSetDefaultUILanguage (leak): Native ntdll export for setting the default UI language.
+- ZwSetDriverEntryOrder (×1): **to the Inbox** as ZwSetDriverEntryOrder (race): Native ntdll export documented in the WDK for setting driver load order.
+- ZwSetEaFile (×1): **to the Inbox** as ZwSetEaFile (race): Native ntdll export documented in the WDK for setting extended attributes on a file.
+- ZwSetEvent (×1): **to the Inbox** as ZwSetEvent (npe): Native ntdll export documented in the WDK for signalling an event object.
+- ZwSetEventBoostPriority (×1): **to the Inbox** as ZwSetEventBoostPriority (race): Native ntdll export documented in the WDK for boosting the priority of an event's waiter.
+- ZwSetHighEventPair (×1): **to the Inbox** as ZwSetHighEventPair (heisenbug): Native ntdll export for setting the high event of an event pair.
+- ZwSetHighWaitLowEventPair (×1): **to the Inbox** as ZwSetHighWaitLowEventPair (heisenbug): Native ntdll export for the high-wait/low-event event-pair operation.
+- ZwSetHighWaitLowThread (×1): **to the Inbox** as ZwSetHighWaitLowThread (heisenbug): Native ntdll export for the high-wait/low-thread event-pair operation.
+- ZwSetIRTimer (×1): **to the Inbox** as ZwSetIRTimer (heisenbug): Native ntdll export documented in the WDK for setting an IR timer.
+- ZwSetInformationDebugObject (×1): **to the Inbox** as ZwSetInformationDebugObject (heisenbug): Native ntdll export documented in the WDK for setting debug object information.
+- ZwSetInformationEnlistment (×1): **to the Inbox** as ZwSetInformationEnlistment (heisenbug): Native ntdll export documented in the WDK for setting transaction enlistment information.
+- ZwSetInformationFile (×1): **to the Inbox** as ZwSetInformationFile (npe): Native ntdll export documented in the WDK and widely used for setting file information.
+- ZwSetInformationJobObject (×1): **to the Inbox** as ZwSetInformationJobObject (leak): Native ntdll export documented in the WDK for setting job object information.
+- ZwSetInformationKey (×1): **to the Inbox** as ZwSetInformationKey (leak): Native ntdll export documented in the WDK for setting registry key information.
+- ZwSetInformationObject (×1): **to the Inbox** as ZwSetInformationObject (leak): Native ntdll export documented in the WDK for setting handle object information.
+- ZwSetInformationProcess (×1): **to the Inbox** as ZwSetInformationProcess (npe): Native ntdll export documented in the WDK and widely used for setting process information.
+- ZwSetInformationResourceManager (×1): **to the Inbox** as ZwSetInformationResourceManager (heisenbug): Native ntdll export documented in the WDK for setting resource manager information.
+- ZwSetInformationSymbolicLink (×1): **to the Inbox** as ZwSetInformationSymbolicLink (heisenbug): Native ntdll export documented in the WDK for setting symbolic link information.
+- ZwSetInformationThread (×1): **to the Inbox** as ZwSetInformationThread (leak): Native ntdll export (NtSetInformationThread) documented in the Windows Driver Kit and widely referenced.
+- ZwSetInformationToken (×1): **to the Inbox** as ZwSetInformationToken (race): Native ntdll export (NtSetInformationToken) for modifying access token attributes.
+- ZwSetInformationTransaction (×1): **to the Inbox** as ZwSetInformationTransaction (heisenbug): Native ntdll export (NtSetInformationTransaction) from the Kernel Transaction Manager API.
+- ZwSetInformationTransactionManager (×1): **to the Inbox** as ZwSetInformationTransactionManager (heisenbug): Native ntdll export (NtSetInformationTransactionManager) from the Kernel Transaction Manager API.
+- ZwSetInformationVirtualMemory (×1): **to the Inbox** as ZwSetInformationVirtualMemory (heisenbug): Native ntdll export (NtSetInformationVirtualMemory) added in Windows 8 for virtual memory hints.
+- ZwSetInformationWorkerFactory (×1): **to the Inbox** as ZwSetInformationWorkerFactory (heisenbug): Native ntdll export (NtSetInformationWorkerFactory) for thread pool worker factory control.
+- ZwSetIntervalProfile (×1): **to the Inbox** as ZwSetIntervalProfile (race): Native ntdll export (NtSetIntervalProfile) that sets the profiling interval.
+- ZwSetIoCompletion (×1): **to the Inbox** as ZwSetIoCompletion (race): Native ntdll export (NtSetIoCompletion) that posts a completion packet to an I/O completion port.
+- ZwSetIoCompletionEx (×1): **to the Inbox** as ZwSetIoCompletionEx (heisenbug): Native ntdll export (NtSetIoCompletionEx) added in Windows 8 for posting completion packets with an IO status block.
+- ZwSetLdtEntries (×1): **to the Inbox** as ZwSetLdtEntries (race): Native ntdll export (NtSetLdtEntries) that sets local descriptor table entries.
+- ZwSetLowEventPair (×1): **to the Inbox** as ZwSetLowEventPair (heisenbug): Native ntdll export (NtSetLowEventPair) from the legacy event pair API.
+- ZwSetLowWaitHighEventPair (×1): **to the Inbox** as ZwSetLowWaitHighEventPair (heisenbug): Native ntdll export (NtSetLowWaitHighEventPair) from the legacy event pair API.
+- ZwSetLowWaitHighThread (×1): **to the Inbox** as ZwSetLowWaitHighThread (heisenbug): Native ntdll export (NtSetLowWaitHighThread) from the legacy event pair API.
+- ZwSetQuotaInformationFile (×1): **to the Inbox** as ZwSetQuotaInformationFile (race): Native ntdll export (NtSetQuotaInformationFile) that sets disk quota information for a file.
+- ZwSetSecurityObject (×1): **to the Inbox** as ZwSetSecurityObject (race): Native ntdll export (NtSetSecurityObject) that sets an object's security descriptor.
+- ZwSetSystemEnvironmentValue (×1): **to the Inbox** as ZwSetSystemEnvironmentValue (race): Native ntdll export (NtSetSystemEnvironmentValue) that sets firmware environment variables.
+- ZwSetSystemEnvironmentValueEx (×1): **to the Inbox** as ZwSetSystemEnvironmentValueEx (heisenbug): Native ntdll export (NtSetSystemEnvironmentValueEx) for firmware environment variables with vendor GUIDs.
+- ZwSetSystemInformation (×1): **to the Inbox** as ZwSetSystemInformation (race): Native ntdll export (NtSetSystemInformation) for setting system-wide information classes.
+- ZwSetSystemPowerState (×1): **to the Inbox** as ZwSetSystemPowerState (race): Native ntdll export (NtSetSystemPowerState) that requests a system power state transition.
+- ZwSetSystemTime (×1): **to the Inbox** as ZwSetSystemTime (leak): Native ntdll export (NtSetSystemTime) that sets the system clock, documented in the Windows Driver Kit.
+- ZwSetThreadExecutionState (×1): not an answer: Unsure whether a Zw/Nt export with this name exists; the Win32 SetThreadExecutionState is not a confirmed ntdll export.
+- ZwSetTimer (×1): **to the Inbox** as ZwSetTimer (race): Native ntdll export (NtSetTimer) that starts a waitable timer.
+- ZwSetTimer2 (×1): **to the Inbox** as ZwSetTimer2 (heisenbug): Native ntdll export (NtSetTimer2) added in Windows 10 for high-level timer control.
+- ZwSetTimerEx (×1): **to the Inbox** as ZwSetTimerEx (heisenbug): Native ntdll export (NtSetTimerEx) added in Windows 8 for extended timer setup.
+- ZwSetTimerResolution (×1): **to the Inbox** as ZwSetTimerResolution (race): Native ntdll export (NtSetTimerResolution) that sets the system timer resolution.
+- ZwSetUuidSeed (×1): **to the Inbox** as ZwSetUuidSeed (heisenbug): Native ntdll export (Zw alias of NtSetUuidSeed) for seeding UUID generation.
+- ZwSetVolumeInformationFile (×1): **to the Inbox** as ZwSetVolumeInformationFile (race): Native ntdll export (Zw alias of NtSetVolumeInformationFile) for setting volume information.
+- ZwSetWnfProcessNotificationEvent (×1): **to the Inbox** as ZwSetWnfProcessNotificationEvent (heisenbug): Native ntdll export for Windows Notification Facility process notification events.
+- ZwShutdownSystem (×1): **to the Inbox** as ZwShutdownSystem (leak): Native ntdll export (Zw alias of NtShutdownSystem) for shutting down the system.
+- ZwShutdownWorkerFactory (×1): **to the Inbox** as ZwShutdownWorkerFactory (heisenbug): Native ntdll export (Zw alias of NtShutdownWorkerFactory) for shutting down a thread pool worker factory.
+- ZwSignalAndWaitForSingleObject (×1): **to the Inbox** as ZwSignalAndWaitForSingleObject (race): Native ntdll export (Zw alias of NtSignalAndWaitForSingleObject) for signalling one object and waiting on another.
+- ZwSinglePhaseReject (×1): **to the Inbox** as ZwSinglePhaseReject (heisenbug): Native ntdll export (Zw alias of NtSinglePhaseReject) used in transaction handling.
+- ZwStartProfile (×1): **to the Inbox** as ZwStartProfile (race): Native ntdll export (Zw alias of NtStartProfile) for starting a profile object.
+- ZwStartTm (×1): **to the Inbox** as ZwStartTm (heisenbug): Native ntdll export (Zw alias of NtStartTm) for starting the Transaction Manager.
+- ZwStopProfile (×1): **to the Inbox** as ZwStopProfile (race): Native ntdll export (Zw alias of NtStopProfile) for stopping a profile object.
+- ZwSubscribeWnfStateChange (×1): **to the Inbox** as ZwSubscribeWnfStateChange (heisenbug): Native ntdll export (Zw alias of NtSubscribeWnfStateChange) for subscribing to WNF state changes.
+- ZwSuspendProcess (×1): **to the Inbox** as ZwSuspendProcess (leak): Native ntdll export (Zw alias of NtSuspendProcess) for suspending all threads in a process.
+- ZwSuspendThread (×1): **to the Inbox** as ZwSuspendThread (leak): Native ntdll export (Zw alias of NtSuspendThread), the native counterpart of SuspendThread.
+- ZwSystemDebugControl (×1): **to the Inbox** as ZwSystemDebugControl (race): Native ntdll export (Zw alias of NtSystemDebugControl) for kernel debugging control.
+- ZwTerminateJobObject (×1): **to the Inbox** as ZwTerminateJobObject (race): Native ntdll export (Zw alias of NtTerminateJobObject) for terminating a job's processes.
+- ZwTerminateProcess (×1): **to the Inbox** as ZwTerminateProcess (leak): Native ntdll export (Zw alias of NtTerminateProcess), the native counterpart of TerminateProcess.
+- ZwTerminateThread (×1): **to the Inbox** as ZwTerminateThread (race): Native ntdll export (Zw alias of NtTerminateThread) for terminating a thread.
+- ZwTestAlert (×1): **to the Inbox** as ZwTestAlert (race): Native ntdll export (Zw alias of NtTestAlert) for checking and delivering pending APCs.
+- ZwThawRegistry (×1): **to the Inbox** as ZwThawRegistry (heisenbug): Native ntdll export (Zw alias of NtThawRegistry) for thawing the registry after freezing.
+- ZwThawTransactions (×1): **to the Inbox** as ZwThawTransactions (heisenbug): Native ntdll export (Zw alias of NtThawTransactions) for thawing transaction processing.
+- ZwTraceControl (×1): **to the Inbox** as ZwTraceControl (heisenbug): Native ntdll export (Zw alias of NtTraceControl) for ETW trace control.
+- ZwTraceEvent (×1): **to the Inbox** as ZwTraceEvent (heisenbug): Native ntdll export (Zw alias of NtTraceEvent) for writing ETW events.
+- ZwTranslateFilePath (×1): **to the Inbox** as ZwTranslateFilePath (heisenbug): Native ntdll export (Zw alias of NtTranslateFilePath) for translating file path formats.
+- ZwUmsThreadYield (×1): **to the Inbox** as ZwUmsThreadYield (heisenbug): Native ntdll export (Zw alias of NtUmsThreadYield) for yielding a User-Mode Scheduling thread.
+- ZwUnloadDriver (×1): **to the Inbox** as ZwUnloadDriver (race): Native ntdll export (Zw alias of NtUnloadDriver) for unloading a kernel driver.
+- ZwUnloadKey (×1): **to the Inbox** as ZwUnloadKey (leak): Native API function exported by ntdll.dll for unloading a registry hive.
+- ZwUnloadKey2 (×1): **to the Inbox** as ZwUnloadKey2 (heisenbug): Native API variant exported by ntdll.dll that unloads a registry key with options.
+- ZwUnloadKeyEx (×1): **to the Inbox** as ZwUnloadKeyEx (heisenbug): Native API variant exported by ntdll.dll that unloads a registry key with extended parameters.
+- ZwUnlockFile (×1): **to the Inbox** as ZwUnlockFile (race): Native API function exported by ntdll.dll for releasing byte-range locks on a file.
+- ZwUnlockVirtualMemory (×1): **to the Inbox** as ZwUnlockVirtualMemory (heisenbug): Native API function exported by ntdll.dll for unlocking pages of virtual memory.
+- ZwUnmapViewOfSection (×1): **to the Inbox** as ZwUnmapViewOfSection (leak): Native API function exported by ntdll.dll that unmaps a section view from a process.
+- ZwUnmapViewOfSectionEx (×1): **to the Inbox** as ZwUnmapViewOfSectionEx (heisenbug): Native API variant exported by ntdll.dll that unmaps a section view with flags.
+- ZwUnsubscribeWnfStateChange (×1): **to the Inbox** as ZwUnsubscribeWnfStateChange (heisenbug): Native API function exported by ntdll.dll that cancels a WNF state change subscription.
+- ZwUpdateWnfStateData (×1): **to the Inbox** as ZwUpdateWnfStateData (heisenbug): Native API function exported by ntdll.dll that writes data to a WNF state name.
+- ZwVdmControl (×1): **to the Inbox** as ZwVdmControl (heisenbug): Native API function exported by ntdll.dll for controlling virtual DOS machine operations.
+- ZwVdmStartExecution (×1): not an answer: Unsure it is an exported function; VDM execution is handled through ZwVdmControl.
+- ZwW32Call (×1): **to the Inbox** as ZwW32Call (heisenbug): Native API function exported by ntdll.dll for calling Win32k user-mode callbacks.
+- ZwWaitForAlertByThreadId (×1): **to the Inbox** as ZwWaitForAlertByThreadId (heisenbug): Native API function exported by ntdll.dll that waits for an alert addressed to a thread ID.
+- ZwWaitForDebugEvent (×1): **to the Inbox** as ZwWaitForDebugEvent (race): Native API function exported by ntdll.dll that waits for a debug event from a debug object.
+- ZwWaitForKeyedEvent (×1): **to the Inbox** as ZwWaitForKeyedEvent (race): Native API function exported by ntdll.dll that waits on a keyed event object.
+- ZwWaitForMultipleObjects (×1): **to the Inbox** as ZwWaitForMultipleObjects (leak): Native API function exported by ntdll.dll, the native counterpart of WaitForMultipleObjects.
+- ZwWaitForMultipleObjects32 (×1): **to the Inbox** as ZwWaitForMultipleObjects32 (heisenbug): WOW64 variant exported by ntdll.dll that waits on multiple objects for 32-bit processes.
+- ZwWaitForProcessMutant (×1): not an answer: No such exported function is known; the name appears to be invented.
+- ZwWaitForSingleObject (×1): **to the Inbox** as ZwWaitForSingleObject (npe): Native API function exported by ntdll.dll, the native counterpart of WaitForSingleObject.
+- ZwWaitForWnfNotifications (×1): not an answer: Unsure it is an exported function; WNF waiting is not a name I can confirm.
+- ZwWaitForWorkViaWorkerFactory (×1): **to the Inbox** as ZwWaitForWorkViaWorkerFactory (heisenbug): Native API function exported by ntdll.dll that lets worker-factory threads wait for work items.
+- ZwWaitHighEventPair (×1): **to the Inbox** as ZwWaitHighEventPair (heisenbug): Native API function exported by ntdll.dll that waits on the high side of an event pair.
+- ZwWaitLowEventPair (×1): **to the Inbox** as ZwWaitLowEventPair (heisenbug): Native API function exported by ntdll.dll that waits on the low side of an event pair.
+- ZwWorkerFactoryWorkerReady (×1): **to the Inbox** as ZwWorkerFactoryWorkerReady (heisenbug): Native API function exported by ntdll.dll that signals a worker factory worker is ready.
+- ZwWow64AllocateVirtualMemory64 (×1): **to the Inbox** as ZwWow64AllocateVirtualMemory64 (heisenbug): WOW64 function exported by ntdll.dll that allocates virtual memory in a 64-bit process from a 32-bit one.
+- ZwWow64CallFunction64 (×1): **to the Inbox** as ZwWow64CallFunction64 (heisenbug): Native ntdll.dll export used by the WOW64 layer to call 64-bit code from 32-bit processes.
+- ZwWow64CsrAllocateCaptureBuffer (×1): **to the Inbox** as ZwWow64CsrAllocateCaptureBuffer (heisenbug): WOW64-specific ntdll.dll export for CSR capture buffer allocation.
+- ZwWow64CsrAllocateMessagePointer (×1): **to the Inbox** as ZwWow64CsrAllocateMessagePointer (heisenbug): WOW64-specific ntdll.dll export for CSR message pointer allocation.
+- ZwWow64CsrCaptureMessageBuffer (×1): **to the Inbox** as ZwWow64CsrCaptureMessageBuffer (heisenbug): WOW64-specific ntdll.dll export for capturing CSR message buffers.
+- ZwWow64CsrCaptureMessageString (×1): **to the Inbox** as ZwWow64CsrCaptureMessageString (heisenbug): WOW64-specific ntdll.dll export for capturing CSR message strings.
+- ZwWow64CsrClientCallServer (×1): **to the Inbox** as ZwWow64CsrClientCallServer (heisenbug): WOW64-specific ntdll.dll export for client-to-CSRSS calls.
+- ZwWow64CsrClientConnectToServer (×1): **to the Inbox** as ZwWow64CsrClientConnectToServer (heisenbug): WOW64-specific ntdll.dll export for connecting to the CSR server.
+- ZwWow64CsrFreeCaptureBuffer (×1): **to the Inbox** as ZwWow64CsrFreeCaptureBuffer (heisenbug): WOW64-specific ntdll.dll export for freeing CSR capture buffers.
+- ZwWow64CsrGetProcessId (×1): **to the Inbox** as ZwWow64CsrGetProcessId (heisenbug): WOW64-specific ntdll.dll export for retrieving the process ID via CSR.
+- ZwWow64CsrIdentifyAlertableThread (×1): **to the Inbox** as ZwWow64CsrIdentifyAlertableThread (heisenbug): WOW64-specific ntdll.dll export for CSR alertable-thread identification.
+- ZwWow64CsrNewThread (×1): **to the Inbox** as ZwWow64CsrNewThread (heisenbug): WOW64-specific ntdll.dll export for CSR thread creation notification.
+- ZwWow64CsrSetPriorityClass (×1): **to the Inbox** as ZwWow64CsrSetPriorityClass (heisenbug): WOW64-specific ntdll.dll export for setting process priority class via CSR.
+- ZwWow64CsrVerifyRegion (×1): **to the Inbox** as ZwWow64CsrVerifyRegion (heisenbug): WOW64-specific ntdll.dll export for CSR memory region verification.
+- ZwWow64DebuggerCall (×1): **to the Inbox** as ZwWow64DebuggerCall (heisenbug): WOW64-specific ntdll.dll export for debugger calls from WOW64 code.
+- ZwWow64GetCurrentProcessorNumberEx (×1): **to the Inbox** as ZwWow64GetCurrentProcessorNumberEx (heisenbug): WOW64-specific ntdll.dll export returning the current processor number.
+- ZwWow64GetNativeSystemInformation (×1): **to the Inbox** as ZwWow64GetNativeSystemInformation (heisenbug): WOW64-specific ntdll.dll export for querying native system information.
+- ZwWow64InterlockedPopEntrySList (×1): **to the Inbox** as ZwWow64InterlockedPopEntrySList (heisenbug): WOW64-specific ntdll.dll export for interlocked SList pop operations.
+- ZwWow64IsProcessorFeaturePresent (×1): **to the Inbox** as ZwWow64IsProcessorFeaturePresent (heisenbug): WOW64-specific ntdll.dll export for querying CPU feature presence.
+- ZwWow64QueryInformationProcess64 (×1): **to the Inbox** as ZwWow64QueryInformationProcess64 (heisenbug): WOW64-specific ntdll.dll export for querying 64-bit process information.
+- ZwWow64QueryVirtualMemory64 (×1): **to the Inbox** as ZwWow64QueryVirtualMemory64 (heisenbug): WOW64-specific ntdll.dll export for querying 64-bit virtual memory.
+- ZwWow64ReadVirtualMemory64 (×1): **to the Inbox** as ZwWow64ReadVirtualMemory64 (heisenbug): WOW64-specific ntdll.dll export for reading 64-bit process memory.
+- ZwWow64WriteVirtualMemory64 (×1): **to the Inbox** as ZwWow64WriteVirtualMemory64 (heisenbug): WOW64-specific ntdll.dll export for writing 64-bit process memory.
+- ZwWriteFile (×1): **to the Inbox** as ZwWriteFile (leak): Native ntdll.dll export, the Nt-layer counterpart of WriteFile.
+- ZwWriteFileGather (×1): **to the Inbox** as ZwWriteFileGather (heisenbug): Native ntdll.dll export for scatter-gather style file writes.
+- ZwWriteRequestData (×1): **to the Inbox** as ZwWriteRequestData (heisenbug): Native ntdll.dll export for writing data to an LPC request message.
+- ZwWriteVirtualMemory (×1): **to the Inbox** as ZwWriteVirtualMemory (leak): Native API exported by ntdll.dll, the Nt/Zw syscall stub for NtWriteVirtualMemory.
+- ZwYieldExecution (×1): **to the Inbox** as ZwYieldExecution (race): Native API exported by ntdll.dll, the Zw stub for NtYieldExecution.
+- _CIcos (×1): **to the Inbox** as _CIcos (heisenbug): Undocumented x87 transcendental helper exported by the Microsoft C runtime DLLs (msvcrt.dll).
+- _CIlog (×1): **to the Inbox** as _CIlog (heisenbug): Undocumented x87 logarithm helper exported by the Microsoft C runtime DLLs (msvcrt.dll).
+- _CIpow (×1): **to the Inbox** as _CIpow (heisenbug): Undocumented x87 power helper exported by the Microsoft C runtime DLLs (msvcrt.dll).
+- _CIsin (×1): **to the Inbox** as _CIsin (heisenbug): Undocumented x87 sine helper exported by the Microsoft C runtime DLLs (msvcrt.dll).
+- _CIsqrt (×1): **to the Inbox** as _CIsqrt (heisenbug): Undocumented x87 square-root helper exported by the Microsoft C runtime DLLs (msvcrt.dll).
+- _CheckNotSysLevel (×1): **to the Inbox** as _CheckNotSysLevel (heisenbug): Undocumented Win9x/NT system-level lock check exported by kernel32.dll.
+- _ConfirmSysLevel (×1): **to the Inbox** as _ConfirmSysLevel (heisenbug): Undocumented system-level lock confirmation exported by kernel32.dll.
+- _ConfirmWin16Lock (×1): **to the Inbox** as _ConfirmWin16Lock (heisenbug): Undocumented Win16 lock confirmation exported by kernel32.dll.
+- _EnterSysLevel (×1): **to the Inbox** as _EnterSysLevel (heisenbug): Undocumented system-level lock entry exported by kernel32.dll.
+- _LeaveSysLevel (×1): **to the Inbox** as _LeaveSysLevel (heisenbug): Undocumented system-level lock exit exported by kernel32.dll.
+- _ResCGetRegistryFlags (×1): not an answer: Unsure this is a real exported Windows system function.
+- _ResCMatchFlags (×1): not an answer: Unsure this is a real exported Windows system function.
+- _ResCSaveRegistryFlags (×1): not an answer: Unsure this is a real exported Windows system function.
+- __C_specific_handler (×1): **to the Inbox** as __C_specific_handler (heisenbug): Real x64 structured exception handler exported by ntdll.dll and the MSVC runtime.
+- __eCommonExceptions (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eEmulatorInit (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eF2XM1 (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eFABS (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eFADD32 (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eFADD64 (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eFADDPreg (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eFADDreg (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eFADDtop (×1): not an answer: Unsure this is a real exported Windows system function.
+- __eFCHS (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOM (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOM32 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOM64 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOMP (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOMP32 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOMP64 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOMPP (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFCOS (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDECSTP (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIV32 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIV64 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVPreg (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVR32 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVR64 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVRPreg (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVRreg (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVRtop (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVreg (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFDIVtop (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFFREE (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFIADD16 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFIADD32 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFICOM16 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFICOM32 (×1): not an answer: Not a recognised exported Windows API function; it looks like an internal or emulator symbol I can't verify.
+- __eFICOMP16 (×1): **to the Inbox** as __eFICOMP16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FICOMP with a 16-bit operand.
+- __eFICOMP32 (×1): **to the Inbox** as __eFICOMP32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FICOMP with a 32-bit operand.
+- __eFIDIV16 (×1): **to the Inbox** as __eFIDIV16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIDIV with a 16-bit operand.
+- __eFIDIV32 (×1): **to the Inbox** as __eFIDIV32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIDIV with a 32-bit operand.
+- __eFIDIVR16 (×1): **to the Inbox** as __eFIDIVR16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIDIVR with a 16-bit operand.
+- __eFIDIVR32 (×1): **to the Inbox** as __eFIDIVR32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIDIVR with a 32-bit operand.
+- __eFILD16 (×1): **to the Inbox** as __eFILD16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FILD with a 16-bit operand.
+- __eFILD32 (×1): **to the Inbox** as __eFILD32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FILD with a 32-bit operand.
+- __eFILD64 (×1): **to the Inbox** as __eFILD64 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FILD with a 64-bit operand.
+- __eFIMUL16 (×1): **to the Inbox** as __eFIMUL16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIMUL with a 16-bit operand.
+- __eFIMUL32 (×1): **to the Inbox** as __eFIMUL32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIMUL with a 32-bit operand.
+- __eFINCSTP (×1): **to the Inbox** as __eFINCSTP (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FINCSTP, the stack-pointer increment.
+- __eFINIT (×1): **to the Inbox** as __eFINIT (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FINIT, the FPU initialisation.
+- __eFIST16 (×1): **to the Inbox** as __eFIST16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIST with a 16-bit operand.
+- __eFIST32 (×1): **to the Inbox** as __eFIST32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FIST with a 32-bit operand.
+- __eFISTP16 (×1): **to the Inbox** as __eFISTP16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FISTP with a 16-bit operand.
+- __eFISTP32 (×1): **to the Inbox** as __eFISTP32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FISTP with a 32-bit operand.
+- __eFISTP64 (×1): **to the Inbox** as __eFISTP64 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FISTP with a 64-bit operand.
+- __eFISUB16 (×1): **to the Inbox** as __eFISUB16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FISUB with a 16-bit operand.
+- __eFISUB32 (×1): **to the Inbox** as __eFISUB32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FISUB with a 32-bit operand.
+- __eFISUBR16 (×1): **to the Inbox** as __eFISUBR16 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FISUBR with a 16-bit operand.
+- __eFISUBR32 (×1): **to the Inbox** as __eFISUBR32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FISUBR with a 32-bit operand.
+- __eFLD1 (×1): **to the Inbox** as __eFLD1 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FLD1, which loads the constant 1.0.
+- __eFLD32 (×1): **to the Inbox** as __eFLD32 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FLD with a 32-bit operand.
+- __eFLD64 (×1): **to the Inbox** as __eFLD64 (heisenbug): Win16 x87 emulator entry point exported by WIN87EM.DLL for FLD with a 64-bit operand.
+- __eFLD80 (×1): not an answer: Looks like an internal x87 floating-point emulator label, not an exported Windows API function.
+- __eFLDCW (×1): not an answer: Looks like an internal x87 emulator label (FLDCW is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFLDENV (×1): not an answer: Looks like an internal x87 emulator label (FLDENV is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFLDL2E (×1): not an answer: Looks like an internal x87 emulator label (FLDL2E is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFLDLN2 (×1): not an answer: Looks like an internal x87 emulator label (FLDLN2 is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFLDPI (×1): not an answer: Looks like an internal x87 emulator label (FLDPI is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFLDZ (×1): not an answer: Looks like an internal x87 emulator label (FLDZ is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFMUL32 (×1): not an answer: Looks like an internal x87 emulator label, not a documented or exported Windows API function.
+- __eFMUL64 (×1): not an answer: Looks like an internal x87 emulator label, not a documented or exported Windows API function.
+- __eFMULPreg (×1): not an answer: Looks like an internal x87 emulator label, not a documented or exported Windows API function.
+- __eFMULreg (×1): not an answer: Looks like an internal x87 emulator label, not a documented or exported Windows API function.
+- __eFMULtop (×1): not an answer: Looks like an internal x87 emulator label, not a documented or exported Windows API function.
+- __eFPATAN (×1): not an answer: Looks like an internal x87 emulator label (FPATAN is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFPREM (×1): not an answer: Looks like an internal x87 emulator label (FPREM is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFPREM1 (×1): not an answer: Looks like an internal x87 emulator label (FPREM1 is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFPTAN (×1): not an answer: Looks like an internal x87 emulator label (FPTAN is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFRNDINT (×1): not an answer: Looks like an internal x87 emulator label (FRNDINT is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFRSTOR (×1): not an answer: Looks like an internal x87 emulator label (FRSTOR is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFSAVE (×1): not an answer: Looks like an internal x87 emulator label (FSAVE is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFSCALE (×1): not an answer: Looks like an internal x87 emulator label (FSCALE is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFSIN (×1): not an answer: Looks like an internal x87 emulator label (FSIN is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFSQRT (×1): not an answer: Looks like an internal x87 emulator label (FSQRT is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFST (×1): not an answer: Looks like an internal x87 emulator label (FST is an x87 instruction mnemonic), not a documented or exported Windows API function.
+- __eFST32 (×1): not an answer: Looks like an internal x87 emulator label, not a documented or exported Windows API function.
+- __eFST64 (×1): not an answer: Looks like an internal x87 emulator label, not a documented or exported Windows API function.
+- __eFSTCW (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSTENV (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSTP (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSTP32 (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSTP64 (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSTP80 (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSTSW (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUB32 (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUB64 (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBPreg (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBR32 (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBR64 (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBRPreg (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBRreg (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBRtop (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBreg (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFSUBtop (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFTST (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFUCOM (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFUCOMP (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFUCOMPP (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFXAM (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFXCH (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFXTRACT (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFYL2X (×1): not an answer: Looks like an internal x87 FPU emulation helper name, not a documented or exported Windows API function.
+- __eFYL2XP1 (×1): not an answer: No such exported Windows function is known; it looks like a garbled x87-style name.
+- __eGetStatusWord (×1): not an answer: No documented or known system-DLL export by this name; unsure, so not accepted.
+- k32CharToOemA (×1): not an answer: Not a real export; it is a mangled prefix on CharToOemA, which is a separate function.
+- k32CharToOemBuffA (×1): not an answer: Not a real export; it is a mangled prefix on CharToOemBuffA.
+- k32LoadStringA (×1): not an answer: Not a real export; it is a mangled prefix on LoadStringA.
+- k32OemToCharA (×1): not an answer: Not a real export; it is a mangled prefix on OemToCharA.
+- k32OemToCharBuffA (×1): not an answer: Not a real export; it is a mangled prefix on OemToCharBuffA.
+- k32wsprintfA (×1): not an answer: Not a real export; it is a mangled prefix on wsprintfA.
+- k32wvsprintfA (×1): not an answer: Not a real export; it is a mangled prefix on wvsprintfA.
+- lstrcatA (×1): **to the Inbox** as lstrcatA (npe): Real kernel32 export that appends one string to another, a common Win32 string function.
+- lstrcpyA (×1): **to the Inbox** as lstrcpyA (npe): Real kernel32 export that copies a string, a common Win32 string function.
+- vDbgPrintEx (×1): **to the Inbox** as vDbgPrintEx (heisenbug): Real ntoskrnl.exe kernel export, the va_list variant of DbgPrintEx.
+- vDbgPrintExWithPrefix (×1): **to the Inbox** as vDbgPrintExWithPrefix (heisenbug): Real ntoskrnl.exe kernel export, the va_list variant of DbgPrintExWithPrefix.
+- xRtlDosPathNameToNtPathName (×1): not an answer: Not a real export; the real native routine is RtlDosPathNameToNtPathName_U with no such prefix.

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_parser_generators",
+   "why": "Wikipedia's main list of notable parser and lexer generators (the old 'List of parser generators' title redirects here). Tables group them by language class (regular, deterministic context-free, context-free, PEG, context-sensitive) and give the algorithm, output languages and license. Covers yacc, Bison, ANTLR, JavaCC, Menhir, Happy, PEG.js, Ragel and many more."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Parser_generators",
+   "why": "Wikipedia category page that links every parser-generator article, including historical tools that the comparison tables leave out. This URL was not in the search results; it follows Wikipedia's standard pattern, so check that it exists."
+  },
+  {
+   "url": "https://wiki.python.org/moin/LanguageParsing",
+   "why": "Python wiki page listing parser generators and parsing libraries for Python (PLY, Lark, ANTLR target, Parsimonious, pyparsing, SLY and others), each with a link and the algorithm it uses."
+  },
+  {
+   "url": "https://bford.info/packrat",
+   "why": "Bryan Ford's packrat/PEG site, kept up by the person who coined both terms. Has links to many PEG and packrat implementations across languages. The search snippet did not show the implementations list, so confirm it before harvesting."
+  },
+  {
+   "url": "https://github.com/topics/parser-generator",
+   "why": "GitHub's parser-generator topic page. Lists every repo tagged with the topic, across all languages (peggy, lezer generator, kison, cpp-peglib and so on). It is large and paginated."
+  },
+  {
+   "url": "https://github.com/xnuinside/big-parsers-generators-comparison",
+   "why": "Community repo comparing many parser generators. Each entry covers the target language and the algorithm."
+  }
+ ]
+}

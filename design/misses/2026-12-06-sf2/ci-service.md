@@ -1,0 +1,285 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## ci-service · Name a continuous integration service
+- 14-day Trial · ×1
+- About · ×1
+- AccuRev · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- Alpic · ×1
+- Android · ×1
+- Android Studio · ×1
+- Ant · ×1
+- Apache · ×1
+- Appcircle.io · ×1
+- Assertible · ×1
+- Azure AD · ×1
+- Azure DevOps · ×1
+- Azure Repos · ×1
+- Bamboo by Atlassian · ×1
+- Basecamp · ×1
+- Bash · ×1
+- Batch Script · ×1
+- Bazel · ×1
+- Betterscan · ×1
+- BitKeeper · ×1
+- Bitbucket · ×1
+- Blog · ×1
+- Branches · ×1
+- Bugzilla · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Builders · ×1
+- Buildkite Agent · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- CA Harvest · ×1
+- CHANGELOG.md · ×1
+- CICube · ×1
+- CMake · ×1
+- CONTRIBUTING.md · ×1
+- Cachet · ×1
+- Campfire · ×1
+- Capawesome Cloud · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Checkstyle · ×1
+- Chrono CI · ×1
+- ClearCase · ×1
+- Clojure · ×1
+- Cloudbees · ×1
+- Cloudflare Pages · ×1
+- Cloudflare Workers · ×1
+- Clover · ×1
+- Codacy · ×1
+- Code · ×1
+- Code Climate · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Completely Free · ×1
+- Contact · ×1
+- Continuous · ×1
+- Contributing · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Coveralls · ×1
+- Coverity · ×1
+- Cross-platform · ×1
+- Cursor · ×1
+- Custom · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Darcs · ×1
+- Datadog · ×1
+- Debian · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Docker · ×1
+- Docs · ×1
+- Documentation · ×1
+- Drone.io · ×1
+- Ebert · ×1
+- Eclipse · ×1
+- Elixir · ×1
+- Email · ×1
+- Enterprises · ×1
+- Erlang · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Evergreen · ×1
+- Example Integrations · ×1
+- Explore Trending repos · ×1
+- FinalBuilder · ×1
+- Financial services · ×1
+- FindBugs · ×1
+- FishEye · ×1
+- Fork 320 · ×1
+- Free · ×1
+- Free & Open Source · ×1
+- Free Open Source · ×1
+- Free and donation based · ×1
+- Free ebook · ×1
+- Free for Education · ×1
+- Free with limitations · ×1
+- FxCop · ×1
+- GNU Bazaar · ×1
+- Gerrit CI · ×1
+- Git · ×1
+- GitGud · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GitLab · ×1
+- Go · ×1
+- Google Calendar · ×1
+- Google Code · ×1
+- Google Talk · ×1
+- Government · ×1
+- Gradle · ×1
+- Grails · ×1
+- Groovy · ×1
+- Grunt · ×1
+- Harness · ×1
+- Haskell · ×1
+- Healthcare · ×1
+- Helm · ×1
+- Heroku · ×1
+- HipChat · ×1
+- Hound CI · ×1
+- IDEs · ×1
+- Insights · ×1
+- Integration · ×1
+- Integrations · ×1
+- IntelliJ IDEA · ×1
+- Issues · ×1
+- Issues 24 · ×1
+- Issues 6 · ×1
+- Java · ×1
+- Jira · ×1
+- Kotlin · ×1
+- Kubernetes · ×1
+- Laminar CI · ×1
+- Language · ×1
+- Laravel · ×1
+- License · ×1
+- MIT license · ×1
+- MSBuild · ×1
+- Magnum CI · ×1
+- Make · ×1
+- Manage cookies · ×1
+- Mantis · ×1
+- Manufacturing · ×1
+- Maven · ×1
+- Mercurial · ×1
+- Microsoft Teams · ×1
+- NAnt · ×1
+- NCover · ×1
+- Name · ×1
+- NetBeans · ×1
+- Netlify CI · ×1
+- Nimbleci.com · ×1
+- Node.js · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Okta · ×1
+- Open Source · ×1
+- PandaCI · ×1
+- Partners · ×1
+- Peakflow · ×1
+- Perforce · ×1
+- Perl · ×1
+- PhpStorm · ×1
+- PikoCI · ×1
+- Pipelight · ×1
+- Plastic · ×1
+- Platform · ×1
+- PowerShell · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Previs · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Probo.CI · ×1
+- Projects · ×1
+- Proprietary · ×1
+- Pull requests 2 · ×1
+- Pull requests 31 · ×1
+- PyCharm · ×1
+- Python · ×1
+- README.md · ×1
+- RTC Jazz · ×1
+- Rake · ×1
+- RazorOps · ×1
+- Readme · ×1
+- Recidiv · ×1
+- Redmine · ×1
+- ReleaseHub · ×1
+- Reload · ×1
+- Render · ×1
+- Report repository · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby · ×1
+- RubyMine · ×1
+- Rust · ×1
+- SCons · ×1
+- Saucelabs · ×1
+- Scala · ×1
+- Screwdriver.cd · ×1
+- Scrutinizer · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- See triggers-examples · ×1
+- Sergey Bronnikov · ×1
+- Shell script · ×1
+- Sider · ×1
+- Skip to content · ×1
+- Slack · ×1
+- Small and medium teams · ×1
+- Smalltalk · ×1
+- SonarQube · ×1
+- Source code · ×1
+- Sources · ×1
+- Star 371 · ×1
+- Star 4.2k · ×1
+- StarTeam · ×1
+- Startups · ×1
+- Status · ×1
+- StyleCI · ×1
+- Subscribe · ×1
+- Subversion · ×1
+- Support Customer support · ×1
+- SurplusCI · ×1
+- Surround · ×1
+- Synergy · ×1
+- Systray · ×1
+- TFS Build · ×1
+- Tags · ×1
+- Team Concert · ×1
+- TeamCity by JetBrains · ×1
+- Terms · ×1
+- Thundra Foresight · ×1
+- Trac · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Twitter · ×1
+- Ubuntu · ×1
+- Vault · ×1
+- Vercel · ×1
+- View all files · ×1
+- Visual Studio · ×1
+- Web container · ×1
+- WebStorm · ×1
+- Why GitHub · ×1
+- Wiki · ×1
+- Windows · ×1
+- Windows Azure · ×1
+- Woodpecker · ×1
+- Xcode · ×1
+- _config.yml · ×1
+- awesome-ci · ×1
+- ci-info Public Sponsor · ×1
+- comparison · ×1
+- developer-tools · ×1
+- development · ×1
+- dispatch.sr.ht · ×1
+- dotCover · ×1
+- git.sr.ht · ×1
+- gitlab-ci-local · ×1
+- hg.sr.ht · ×1
+- mvoCI · ×1
+- open-source · ×1

@@ -1,0 +1,452 @@
+{
+ "6502-instruction": [
+  {
+   "name": "ADC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BCC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BCS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BEQ",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BIT",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "BMI",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BNE",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BPL",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BRK",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "BVC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "BVS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CLC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CLD",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CLI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CLV",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "CMP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CPX",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "CPY",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "EOR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "INX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "JMP",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "JSR",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "LDA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LDX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LDY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "LSR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "NOP",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "PHA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PHP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PLA",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "PLP",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "ROL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ROR",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "RTI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "RTS",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SBC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SEC",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "SED",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "SEI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STA",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "STX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "STY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "TSX",
+   "aliases": [],
+   "judge": "npe"
+  },
+  {
+   "name": "TXS",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ALR",
+   "aliases": [
+    "ASR"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ANC",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ARR",
+   "aliases": [],
+   "judge": "heisenbug",
+   "pin": "bitflip"
+  },
+  {
+   "name": "SAX",
+   "aliases": [
+    "AXS"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "DCP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "ISC",
+   "aliases": [
+    "ISB"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SLO",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RLA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SRE",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "RRA",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "XAA",
+   "aliases": [
+    "ANE"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHA",
+   "aliases": [
+    "AHX"
+   ],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "SHY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TAS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LAS",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "LAX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "JAM",
+   "aliases": [
+    "KIL"
+   ],
+   "judge": "heisenbug",
+   "pin": "womm"
+  },
+  {
+   "name": "BRA",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STZ",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "TRB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "TSB",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "WAI",
+   "aliases": [],
+   "judge": "race"
+  },
+  {
+   "name": "STP",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "AND",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "ASL",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "DEC",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DEX",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "DEY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "INC",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "INY",
+   "aliases": [],
+   "judge": "off-by-one"
+  },
+  {
+   "name": "ORA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TAX",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TAY",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TXA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "TYA",
+   "aliases": [],
+   "judge": "leak"
+  },
+  {
+   "name": "PHX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PHY",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLX",
+   "aliases": [],
+   "judge": "heisenbug"
+  },
+  {
+   "name": "PLY",
+   "aliases": [],
+   "judge": "heisenbug"
+  }
+ ],
+ "_samename": {
+  "folded": {},
+  "joined": [],
+  "decisions": []
+ },
+ "_context": {
+  "6502-instruction": [
+   "6502",
+   "65C02",
+   "assembly",
+   "opcode",
+   "mnemonic"
+  ]
+ }
+}

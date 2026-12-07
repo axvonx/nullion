@@ -1,0 +1,2120 @@
+# Missed-guess triage: game-engine.md (2026-12-06)
+
+## game-engine · Name a game engine
+
+- 2.5D (×1): not an answer: A rendering technique, not a named engine.
+- 2D Level Editor (×1): not an answer: A generic tool description, not a named engine.
+- 2D Physics Games (×1): not an answer: A genre description, not a named engine.
+- 2D SDFs (×1): not an answer: Signed distance fields, a technique, not an engine.
+- 2D Visibility (×1): not an answer: A technique description, not a named engine.
+- 2D Water (×1): not an answer: A rendering effect, not a named engine.
+- 2D Water Shader (×1): not an answer: A shader technique, not a named engine.
+- 3D Mesh Simplification (×1): not an answer: An algorithm category, not a named engine.
+- 3D SDFs (×1): not an answer: Signed distance fields, a technique, not an engine.
+- 3DO (×1): not an answer: A console brand and file format, not a game engine.
+- 3DS Max (×1): not an answer: A 3D modeling application, not a game engine.
+- 3DWorld (×1): not an answer: A research simulator rather than a recognized named game engine; unsure.
+- 3DreamEngine (×1): not an answer: An obscure 3D library for LÖVE; too uncertain to count as a recognized engine.
+- 3dSen (×1): not an answer: A Nintendo 3DS emulator, not a game engine.
+- 4A Games (×1): not an answer: A studio name; its engine is 4A Engine, but the guess names the studio.
+- AAA (×1): not an answer: A budget and marketing category, not an engine.
+- AM2R (×1): not an answer: A fan remake of Metroid II, not an engine.
+- AMPL (×1): not an answer: A mathematical modeling language, not a game engine.
+- ARCHIVE.md (×1): not an answer: A filename, not an engine.
+- ATF (×1): not an answer: Not a recognized game engine.
+- AVA (×1): not an answer: Not a recognized game engine.
+- About (×1): not an answer: A generic word, not an engine.
+- Acid (×1): not an answer: Not a recognized game engine.
+- ActionScript (×1): not an answer: A programming language, not a game engine.
+- ActionScript 3 (×1): not an answer: A programming language version, not a game engine.
+- Actions (×1): not an answer: Generic word, not a game engine.
+- Activision Research (×1): not an answer: Name of a research group, not a named engine.
+- Activity (×1): not an answer: Generic word, not a game engine.
+- Actuate (×1): not an answer: A business intelligence reporting product, not a game engine.
+- Adobe Flash (×1): not an answer: A multimedia platform and runtime rather than a real-time game engine.
+- Advanced Dungeons & Dragons (×1): not an answer: A tabletop roleplaying game.
+- Aether Physics (×1): not an answer: Not a recognised game engine.
+- Age of Empires (×1): not an answer: A video game series, not an engine.
+- Age of Empires II (×1): not an answer: A video game, not an engine.
+- Alan Wake 2 (×1): not an answer: A video game, not an engine.
+- Alice 3 (×1): not an answer: A programming teaching environment, not a game engine.
+- AliceVision (×1): not an answer: A photogrammetry and computer vision framework, not a game engine.
+- All Features (×1): not an answer: Not a game engine.
+- All Paradox Development Studio games since 2007 (×1): not an answer: A set of games, not a single named engine.
+- Allegro (×1): not an answer: A game programming library rather than a named game engine.
+- Almost Human Games (×1): not an answer: A studio name, not an engine.
+- Alpha Kimori (×1): not an answer: Not a recognised game engine.
+- Alpha Prime (×1): not an answer: A video game, not an engine.
+- Alpine (×1): not an answer: A Linux distribution or JavaScript framework, not a game engine.
+- Also (×1): not an answer: Generic word, not a game engine.
+- Amazon Fire TV (×1): not an answer: A streaming device, not a game engine.
+- Ambient (×1): **to the Inbox** as Ambient (race): Ambient is an open-source multiplayer game engine written in Rust.
+- AmbientCG (×1): not an answer: A library of CC0 textures and materials, not an engine.
+- American McGee's Alice (×1): not an answer: A video game, not an engine.
+- Amethyst (×1): **to the Inbox** as Amethyst (race): Amethyst is an open-source data-driven game engine written in Rust.
+- Amiga (×1): not an answer: A home computer platform, not a game engine.
+- AmigaOS 4 (×1): not an answer: An operating system, not a game engine.
+- Ammo.js (×1): not an answer: A JavaScript port of the Bullet physics library, a component rather than a game engine.
+- Amnesia (×1): not an answer: A game title; its engine is the HPL engine, not Amnesia.
+- Amplitude Audio SDK (×1): not an answer: Audio middleware, not a game engine.
+- Amstrad CPC (×1): not an answer: A home computer platform, not a game engine.
+- AnKi 3D Engine (×1): **to the Inbox** as AnKi 3D Engine (heisenbug): A real open-source 3D game engine, though obscure.
+- Analogue (×1): not an answer: A hardware company, not a game engine.
+- Android (×1): not an answer: A mobile operating system, not a game engine.
+- Android TV (×1): not an answer: A television operating system, not a game engine.
+- AngelScript (×1): not an answer: A scripting language library, not a game engine.
+- Angeldust (×1): not an answer: Not a recognised game engine.
+- Angry Birds Friends (×1): not an answer: A game title, not an engine.
+- Angry Birds POP! (×1): not an answer: A game title, not an engine.
+- Angular (×1): not an answer: A web application framework, not a game engine.
+- Animal Well (×1): not an answer: A game title, not an engine.
+- Animate.css (×1): not an answer: A CSS animation library, not a game engine.
+- Animation Software (×1): not an answer: A generic category, not a named engine.
+- Anvil-based (×1): the model's name 'Anvil' is already in the bank: Refers to Ubisoft's proprietary Anvil game engine, a real named studio engine.
+- AnvilNext 2.0 (×1): **to the Inbox** as AnvilNext 2.0 (heisenbug): Ubisoft's proprietary AnvilNext game engine, though few players would name this version.
+- Any-Lite (×1): not an answer: Not a recognised game engine.
+- Ao Oni (×1): not an answer: A game title, not an engine.
+- Apache (×1): not an answer: A web server, not a game engine.
+- Apache 2.0 (×1): not an answer: A software licence, not a game engine.
+- Apache Cordova (×1): not an answer: A mobile app framework, not a game engine.
+- Apache License 2.0 (×1): not an answer: This is a software license, not a game engine.
+- Apos.Gui (×1): not an answer: This is a GUI toolkit, and I am unsure it is a game engine.
+- Apple II (×1): not an answer: This is a personal computer, not a game engine.
+- Apple SOS (×1): not an answer: This is an operating system, not a game engine.
+- Apple TV (×1): not an answer: This is a streaming device, not a game engine.
+- Apus (×1): not an answer: I am unsure of any game engine by this name.
+- Arcade (×1): not an answer: This is a generic term for coin-operated machines, not a named engine.
+- Arch (×1): not an answer: This is a Linux distribution, not a game engine.
+- Archaica (×1): not an answer: I am unsure of any game engine by this name.
+- Archive (×1): not an answer: This is a generic term, not a named game engine.
+- Ardor3D (×1): **to the Inbox** as Ardor3D (heisenbug): Ardor3D is a real Java 3D real-time rendering engine, though it is obscure.
+- Ardour (×1): not an answer: This is a digital audio workstation, not a game engine.
+- ArkScript (×1): not an answer: This is a scripting language, not a game engine.
+- ArmorPaint (×1): not an answer: This is a texture painting application, not a game engine.
+- Armory (×1): **to the Inbox** as Armory3D (race): Armory3D is a real open-source game engine built on the Kha framework and integrated with Blender.
+- Armory3d (×1): already added to the Inbox earlier in this run: Armory3D is a real open-source game engine built on the Kha framework and integrated with Blender.
+- Art of Game Design (×1): not an answer: This is a book about game design, not a game engine.
+- Art of Murder (×1): not an answer: This is a video game, not a game engine.
+- Artifact (×1): not an answer: This is a card game, not a game engine.
+- Artistic (×1): not an answer: This is a software license, not a game engine.
+- Aseprite (×1): not an answer: This is a pixel art editor, not a game engine.
+- Ash (×1): not an answer: This is a Rust Vulkan wrapper, not a named game engine.
+- Asobo Studio (×1): not an answer: This is a game studio, not a named engine.
+- AssaultCube (×1): not an answer: This is a first-person shooter game, not an engine.
+- Assembly (×1): not an answer: This is a low-level programming language, not a game engine.
+- Asset Forge (×1): not an answer: Not a game engine; it is not a recognised engine name.
+- Assimp (×1): not an answer: It is a 3D asset import library, not a game engine.
+- Atari ST (×1): not an answer: It is a computer platform, not a game engine.
+- Atari TOS (×1): not an answer: It is an operating system, not a game engine.
+- Audacity (×1): not an answer: It is an audio editor, not a game engine.
+- Audio Assets (×1): not an answer: This is a generic term, not a named engine.
+- Audio Tools (×1): not an answer: This is a generic term, not a named engine.
+- Aurelia (×1): not an answer: It is a JavaScript web framework, not a game engine.
+- Auto-Tile (×1): not an answer: This is a generic tilemap feature, not a named engine.
+- Avalanche Studios (×1): not an answer: This is a game studio, not an engine.
+- Avalonia (×1): not an answer: It is a .NET UI framework, not a game engine.
+- Avatar (×1): not an answer: This is a generic term, not a named engine.
+- Aveyond series (×1): not an answer: It is a game series, not an engine.
+- Away3D (×1): **to the Inbox** as Away3D (heisenbug): It is a real-time 3D engine for ActionScript that was used for Flash games.
+- Awesome (×1): not an answer: This is a generic word, not a named engine.
+- Awesome .NET (×1): not an answer: It is a curated list, not an engine.
+- Awesome Basic (×1): not an answer: It is a curated list, not an engine.
+- Awesome C (×1): not an answer: It is a curated list, not an engine.
+- Awesome C++ (×1): not an answer: It is a curated list, not an engine.
+- Awesome C++ Game Dev (×1): not an answer: It is a curated list of resources, not an engine.
+- Awesome C-Sharp (×1): not an answer: It is a curated list, not an engine.
+- Awesome Collections (×1): not an answer: It is a curated list, not an engine.
+- Awesome Dart (×1): not an answer: It is a curated list, not an engine.
+- Awesome Demoscene (×1): not an answer: It is a curated list, not an engine.
+- Awesome F# (×1): not an answer: It is a curated list, not an engine.
+- Awesome Game Engines (×1): not an answer: A curated GitHub list of engines, not an engine.
+- Awesome Gamedev (×1): not an answer: A curated GitHub list about game development, not an engine.
+- Awesome Go (×1): not an answer: A curated list of Go resources, not an engine.
+- Awesome Haxe (×1): not an answer: A curated list of Haxe resources, not an engine.
+- Awesome Haxe Game Dev (×1): not an answer: A curated list of Haxe game-dev resources, not an engine.
+- Awesome Hpp (×1): not an answer: A curated list of C++ header-only resources, not an engine.
+- Awesome Java (×1): not an answer: A curated list of Java resources, not an engine.
+- Awesome JavaScript (×1): not an answer: A curated list of JavaScript resources, not an engine.
+- Awesome Kotlin (×1): not an answer: A curated list of Kotlin resources, not an engine.
+- Awesome Lua (×1): not an answer: A curated list of Lua resources, not an engine.
+- Awesome Pascal (×1): not an answer: A curated list of Pascal resources, not an engine.
+- Awesome Python (×1): not an answer: A curated list of Python resources, not an engine.
+- Awesome Ruby (×1): not an answer: A curated list of Ruby resources, not an engine.
+- Awesome Rust (×1): not an answer: A curated list of Rust resources, not an engine.
+- Awesome Swift (×1): not an answer: A curated list of Swift resources, not an engine.
+- Awesome Zig (×1): not an answer: A curated list of Zig resources, not an engine.
+- Awesomenauts (×1): not an answer: A 2D MOBA video game, not an engine.
+- Axiom Verge (×1): not an answer: A metroidvania video game, not an engine.
+- Azul (×1): not an answer: A board game, not an engine.
+- B3D Framework (×1): not an answer: Unsure whether this is a real, named engine, so marked false.
+- BASIC (×1): not an answer: A programming language family, not an engine.
+- BOLA (×1): not an answer: Not a recognised named game engine.
+- BSD (×1): not an answer: An operating system family, not an engine.
+- BSD Simplified (×1): not an answer: A software license, not an engine.
+- Baba Is You (×1): not an answer: A puzzle video game, not an engine.
+- Balatro (×1): not an answer: A roguelike deckbuilder game, not an engine.
+- Baldur's Gate (×1): not an answer: A video game series, not an engine.
+- Baldur's Gate 3 (×1): not an answer: A video game, not an engine.
+- Baldur's Gate II (×1): not an answer: A video game, not an engine.
+- Ballance (×1): not an answer: A puzzle game, not an engine.
+- BandLab Sounds (×1): not an answer: A sound library, not an engine.
+- Banished (×1): not an answer: A city-builder game, not an engine.
+- Barnyard (×1): not an answer: A video game, not an engine.
+- Basic Lighting (×1): not an answer: A rendering technique, not a named engine.
+- Basic for Qt (×1): not an answer: A BASIC programming environment, not a game engine.
+- Bastion (×1): not an answer: An action game, not an engine.
+- Battle Brothers (×1): not an answer: A tactics game, not an engine.
+- BattleBlock Theater (×1): not an answer: A video game, not an engine.
+- Battlefield (×1): not an answer: A game series; its engine is Frostbite, not Battlefield.
+- Bay 12 Games (×1): not an answer: A studio name, not an engine.
+- BeOS (×1): not an answer: An operating system, not a game engine.
+- Beat Saber (×1): not an answer: A VR rhythm game, not an engine.
+- Becsy (×1): not an answer: An ECS framework for JavaScript; unsure whether it counts as a game engine.
+- Beep (×1): not an answer: Not a named game engine.
+- BeetPx (×1): not an answer: Not a recognized named game engine; unsure.
+- Benjamin Porter (×1): not an answer: A person's name, not an engine.
+- Bensound (×1): not an answer: A royalty-free music website, not an engine.
+- Bethesda (×1): not an answer: A studio name; its engine is Creation Engine, not Bethesda.
+- Bevy-based (×1): not an answer: A descriptive phrase, not a named engine; Bevy itself is the engine.
+- Bezier Strokes (×1): not an answer: A drawing concept, not an engine.
+- Bfxr (×1): not an answer: A sound-effects generator, not a game engine.
+- Bgfx (×1): not an answer: A cross-platform rendering library, not a game engine.
+- Big-O Cheat Sheet (×1): not an answer: A reference sheet for algorithm complexity, not a game engine.
+- Billy Basso (×1): not an answer: A person, a kite-maker, not a game engine.
+- Binding of Isaac (×1): not an answer: A game, not an engine.
+- BitKid (×1): not an answer: Not a recognised game engine.
+- Bits (×1): not an answer: A generic term, not a named game engine.
+- BlackBerry (×1): not an answer: A phone brand and OS, not a game engine.
+- BlackBerry 10 (×1): not an answer: A mobile operating system, not a game engine.
+- Blackwell (×1): not an answer: An NVIDIA GPU architecture and a game series, not a game engine.
+- Blake Stone (×1): not an answer: A game built on an existing engine, not an engine itself.
+- Blazor (×1): not an answer: A .NET web UI framework, not a game engine.
+- Blend2D (×1): not an answer: A 2D vector rendering library, not a game engine.
+- Blender (×1): not an answer: A 3D creation suite; its old Blender Game Engine is not the main identity.
+- Blitzkrieg (×1): not an answer: A game, not an engine.
+- Blitzkrieg 2 (×1): not an answer: A game, not an engine.
+- Blob (×1): not an answer: A generic term, not a named game engine.
+- Blob Physics (×1): not an answer: Not a recognised named game engine.
+- Blockland (×1): not an answer: A game built on the Torque engine, not an engine itself.
+- Blockly (×1): not an answer: A visual programming library, not a game engine.
+- Blog (×1): not an answer: A generic term, not a game engine.
+- Blood (×1): not an answer: A game built on the Build engine, not an engine itself.
+- Boilerplate code (×1): not an answer: A generic programming term, not a game engine.
+- Bonsai (×1): not an answer: A Jane Street library, not a game engine.
+- Book of Shaders (×1): not an answer: A shader tutorial, not a game engine.
+- Boost (×1): not an answer: A collection of C++ libraries, not a game engine.
+- Boost Libraries (×1): not an answer: A collection of C++ libraries, not a game engine.
+- Boost.PFR (×1): not an answer: A C++ reflection library, not a game engine.
+- Bootstrap (×1): not an answer: A CSS/HTML front-end framework, not a game engine.
+- Bos Wars (×1): not an answer: A real-time strategy game, not an engine.
+- Bosca Ceoil (×1): not an answer: A music composition tool, not a game engine.
+- Box2D (×1): not an answer: A 2D physics library, not a full game engine.
+- Box2D.NET (×1): not an answer: A .NET port of a physics library, not a game engine.
+- Box2d.js (×1): not an answer: A JavaScript port of a physics library, not a game engine.
+- Box3D (×1): not an answer: A 3D physics library, not a full game engine.
+- Braid (×1): not an answer: A video game, not an engine.
+- Branches (×1): not an answer: Not a recognisable game engine.
+- Brink (×1): not an answer: A video game, not a named engine I can confirm.
+- Broken Age (×1): not an answer: A video game, not an engine.
+- Brotato (×1): not an answer: A video game, not an engine.
+- Brython (×1): not an answer: A Python-in-browser implementation, not a game engine.
+- BubbleByte (×1): not an answer: Not a recognisable game engine.
+- Bubblebath Engine (×1): not an answer: Not a recognisable game engine; likely a joke.
+- Buck Rogers (×1): not an answer: A fictional franchise, not an engine.
+- Buckshot Roulette (×1): not an answer: A video game, not an engine.
+- Build with Copilot (×1): not an answer: A phrase about a product, not a game engine.
+- Bullet Physics (×1): not an answer: A physics library, not a full game engine.
+- Bungie (×1): not an answer: A game studio, not an engine.
+- Business insights (×1): not an answer: Not a game engine.
+- Butterfly (×1): not an answer: Not a recognisable game engine.
+- By Industry Healthcare (×1): not an answer: Not a game engine; it is a healthcare company or product name.
+- C (×1): not an answer: A programming language, not a game engine.
+- C# (×1): not an answer: A programming language, not a game engine.
+- C++ (×1): not an answer: A programming language, not a game engine.
+- C++ Bitmap Library (×1): not an answer: A graphics library, not a game engine.
+- C++ Book Guide (×1): not an answer: A reading resource, not a game engine.
+- C++ Core Guidelines (×1): not an answer: A coding standard document, not a game engine.
+- C++ Papyrus (×1): not an answer: Papyrus is Bethesda's scripting language, not an engine, and this combines it with C++ incorrectly.
+- CC (×1): not an answer: Not a game engine; it is an abbreviation such as Creative Commons.
+- CC0 (×1): not an answer: A public-domain dedication, not a game engine.
+- CC0-1.0 license (×1): not an answer: A software license, not a game engine.
+- CD Projekt (×1): not an answer: A game studio, not an engine; its engine is REDengine.
+- CDTV (×1): not an answer: Commodore CDTV is a hardware console, not a game engine.
+- CGL (×1): not an answer: An abbreviation for a graphics library or interface, not a named game engine.
+- COLOURlovers (×1): not an answer: A colour-palette website, not a game engine.
+- CONTRIBUTING.md (×1): not an answer: A generic repository file name, not a game engine.
+- CPAL (×1): not an answer: The Common Public Attribution License, not a game engine.
+- CSG w/SDFs (×1): not an answer: A rendering technique, not a named engine.
+- CSS (×1): not an answer: A styling language, not a game engine.
+- CScript (×1): not an answer: A Windows command-line script host, not a game engine.
+- CUDA (×1): not an answer: NVIDIA's compute platform, not a game engine.
+- Cafu Engine (×1): **to the Inbox** as Cafu Engine (race): Cafu is a real open-source real-time game engine, but it is fairly obscure.
+- Cakewalk (×1): not an answer: A digital audio workstation, not a game engine.
+- Call of Duty (×1): not an answer: A game franchise, not an engine, though its titles run on engines such as IW and id Tech.
+- Call of Duty 2 (×1): not an answer: A specific game, not an engine.
+- Call of Duty 3 (×1): not an answer: A game, not an engine.
+- Cannon-es (×1): not an answer: A JavaScript physics library, not a game engine.
+- Cannon.js (×1): not an answer: A JavaScript physics library, not a game engine.
+- CanvasKit (×1): not an answer: A WebAssembly build of Skia's 2D graphics library, not a game engine.
+- Cap'n Proto (×1): not an answer: A serialization library, not a game engine.
+- Capacitor (×1): not an answer: A cross-platform native runtime for web apps, not a game engine.
+- Capcom (×1): not an answer: A game company, not an engine.
+- Carrier Command (×1): not an answer: A game, not an engine.
+- Carrots (×1): not an answer: A vegetable, not an engine.
+- Cascadeur (×1): not an answer: An animation software package, not a game engine.
+- Cassette Beasts (×1): not an answer: A game, not an engine.
+- Castle (×1): not an answer: Too ambiguous to tie to a specific named engine.
+- Castle-engine (×1): **to the Inbox** as Castle Game Engine (race): A real open-source Pascal game engine by Michalis Kamburelis.
+- CastleDB (×1): not an answer: A game data editor, not a game engine.
+- Cat Bird (×1): not an answer: Not a recognised game engine.
+- Category:SCUMM games (×1): not an answer: A wiki category page, not an engine.
+- Cave Engine (×1): not an answer: No well-documented public engine by this name.
+- Celeste (×1): not an answer: A game, not an engine.
+- Celeste Classic (×1): not an answer: A PICO-8 game, not an engine.
+- Ceramic (×1): **to the Inbox** as Ceramic (heisenbug): A real Haxe-based game engine (ceramic-engine).
+- Cereal (×1): not an answer: A breakfast food, not an engine.
+- Certifications (×1): not an answer: Not an engine.
+- Cglm (×1): not an answer: A C math library for graphics, not a game engine.
+- ChaiScript (×1): not an answer: An embedded scripting language, not a game engine.
+- Champions of Krynn (×1): not an answer: A game, not an engine.
+- Changelog (×1): not an answer: A log of changes, not a game engine.
+- ChessMax (×1): not an answer: A chess program, not a game engine.
+- Chex Quest (×1): not an answer: A Doom-based game, not an engine.
+- Child of Light (×1): not an answer: A game, not an engine.
+- ChipTone (×1): not an answer: A sound-generation tool, not a game engine.
+- Chipmunk (×1): **to the Inbox** as Chipmunk2D (race): A real 2D physics engine library widely used in game development.
+- Christian Whitehead (×1): not an answer: A person, not an engine.
+- Chroma.js (×1): not an answer: A JavaScript color library, not a game engine.
+- Chrome Engine 6 (×1): **to the Inbox** as Chrome Engine 6 (heisenbug): A real proprietary game engine by Techland, used in its titles.
+- Chromecast (×1): not an answer: A streaming device, not a game engine.
+- Chrono (×1): not an answer: No known game engine by this name.
+- Chucklefish (×1): not an answer: A game studio, not an engine.
+- Chzo Mythos (×1): not an answer: A game, not an engine.
+- Cinder (×1): not an answer: A creative-coding library, not a real-time game engine.
+- CinoLib (×1): not an answer: A geometry processing library, not a game engine.
+- Cista++ (×1): not an answer: A serialization library, not a game engine.
+- Citrus (×1): not an answer: No well-known game engine by this name.
+- Classic Mac OS (×1): not an answer: An operating system, not a game engine.
+- Clay (×1): not an answer: A UI layout library, not a game engine.
+- ClayGL (×1): not an answer: A graphics library, not a game engine.
+- Clipboard.js (×1): not an answer: A clipboard utility library, not a game engine.
+- Clipper (×1): not an answer: A polygon clipping library, not a game engine.
+- Cloudbuilt (×1): not an answer: No known game engine by this name.
+- Cocos (×1): the model's name 'Cocos2d' is already in the bank: A widely used open-source game engine family, including Cocos Creator.
+- Code (×1): not an answer: Too generic and not a game engine.
+- Codename One (×1): not an answer: It is a cross-platform app framework, not a game engine.
+- CoffeeScript (×1): not an answer: It is a programming language, not a game engine.
+- Cogmind (×1): not an answer: It is a roguelike game, not an engine.
+- Coilworks (×1): not an answer: I am unsure it is a named game engine.
+- Color / Palettes (×1): not an answer: It is not a game engine name.
+- Color Banding (×1): not an answer: It is a graphics technique, not a game engine.
+- Color Manipulation (×1): not an answer: It is a graphics concept, not a game engine.
+- Colormind (×1): not an answer: It is a color palette tool, not a game engine.
+- Comet Engine (×1): not an answer: I am unsure it is a recognized named game engine.
+- Commercial (×1): not an answer: It is a generic word, not a game engine name.
+- Commodore 64 (×1): not an answer: It is a computer, not a game engine.
+- Community (×1): not an answer: It is a generic word, not a game engine name.
+- Community Forum (×1): not an answer: It is not a game engine name.
+- Company (×1): not an answer: It is a generic word, not a game engine name.
+- Company About (×1): not an answer: It is not a game engine name.
+- Complete Guide to Grid (×1): not an answer: It is not a game engine name.
+- Computer Graphics (×1): not an answer: It is a field of study, not a game engine.
+- Contact (×1): not an answer: It is a generic word, not a game engine name.
+- Contributing (×1): not an answer: It is a generic word, not a game engine name.
+- Contribution Guide (×1): not an answer: It is a documentation page, not a game engine.
+- Control (×1): not an answer: It is a game title; the Northlight Engine is the engine it runs on.
+- Convexhull.js (×1): not an answer: It is a geometry library, not a game engine.
+- Cool Engines (×1): not an answer: It is a generic phrase, not a named game engine.
+- Coolors (×1): not an answer: It is a color palette generator, not a game engine.
+- CopperCube Editor (×1): **to the Inbox** as CopperCube (race): CopperCube is a real no-code game engine and editor by Ambiera for HTML5 and WebGL games.
+- CopperLicht (×1): **to the Inbox** as CopperLicht (race): A real WebGL/JavaScript 3D game engine, though fairly obscure.
+- Copyleft License (×1): not an answer: A software licensing model, not a game engine.
+- Corange (×1): **to the Inbox** as Corange (heisenbug): A real open-source C++ game engine, very rarely recalled.
+- Corgi Engine (×1): **to the Inbox** as Corgi Engine (race): A real Unity toolkit for 2D and 3D platformer games.
+- Corpse Party (×1): not an answer: A horror video game, not an engine.
+- Corridor 7 (×1): not an answer: A 1993 video game, not an engine.
+- Cosmopolitan (×1): not an answer: Cosmopolitan Libc is a C library, not a game engine.
+- Counter-Strike (×1): not an answer: A video game, not an engine.
+- Counter-Strike 2 (×1): not an answer: A video game, not an engine.
+- Cowboy Programming (×1): not an answer: A informal programming practice, not an engine.
+- Cpp-HttpLib (×1): not an answer: A C++ HTTP library, not a game engine.
+- Crafty (×1): not an answer: A chess engine, not a real-time game engine.
+- Crash Bandicoot (×1): not an answer: A video game franchise, not an engine.
+- Crazy Eddie's GUI (×1): not an answer: A joke-named GUI, not a game engine.
+- CreateJS (×1): not an answer: A JavaScript library suite, not a game engine.
+- Creative Assembly (×1): not an answer: A game studio, not an engine.
+- Crocotile 3D (×1): not an answer: A level editor tool, not a game engine.
+- Cross Window (×1): not an answer: Not a game engine.
+- Cross-Platform (×1): not an answer: A generic term, not a named engine.
+- Cross-platform (×1): not an answer: A generic term, not a named engine.
+- CrossCode (×1): not an answer: A video game, not an engine.
+- CrossShader (×1): not an answer: Not a recognised game engine.
+- CrossfireX (×1): not an answer: A multi-GPU technology, not a game engine.
+- Croteam (×1): not an answer: A studio name, not an engine.
+- Crown (×1): not an answer: Not a recognised game engine.
+- Crown Engine (×1): not an answer: I can't confirm a publicly named real-time game engine by this name.
+- Cruelty Squad (×1): not an answer: This is a game, not a game engine.
+- CryEngine V (×1): the model's name 'CRYENGINE' is already in the bank: CRYENGINE is Crytek's proprietary real-time engine, and V is its version.
+- Crypt of the NecroDancer (×1): not an answer: This is a game, not a game engine.
+- Crysis (×1): not an answer: This is a game, not a game engine.
+- Crystal Dynamics (×1): not an answer: This is a studio, not an engine.
+- Crystal Engine (×1): not an answer: I can't confirm a publicly named game engine by this name.
+- Crytek (×1): not an answer: This is a studio, not an engine.
+- Ct.js (×1): **to the Inbox** as ct.js (race): ct.js is a real open-source 2D game engine for the browser.
+- Cube (×1): **to the Inbox** as Cube (heisenbug): Cube is the name of Wouter van Oortmerssen's open-source engine, used by Cube 2: Sauerbraten.
+- Cube 2 (×1): **to the Inbox** as Cube 2 (heisenbug): Cube 2: Sauerbraten is a real open-source game engine.
+- Cuphead (×1): not an answer: This is a game, not a game engine.
+- Curses-like (×1): not an answer: This is a genre name, not a named engine.
+- Custom Shader Material (×1): not an answer: This is a Three.js class, not a game engine.
+- CustomTkinter (×1): not an answer: This is a GUI library, not a game engine.
+- Customer Stories (×1): not an answer: This is not an engine name.
+- Customer support (×1): not an answer: This is not an engine name.
+- Customize Copilot (×1): not an answer: This is not an engine name.
+- Cut the Rope (×1): not an answer: This is a game, not a game engine.
+- Cute Framework (×1): **to the Inbox** as Cute Framework (race): Cute Framework is a real open-source C framework for building games.
+- Cute Headers (×1): not an answer: These are single-header libraries, not a game engine.
+- Cute framework (×1): already added to the Inbox earlier in this run: Cute Framework is a real open-source C framework for building games.
+- Cyber (×1): not an answer: This is not a named engine.
+- Cyberpunk 2077 (×1): not an answer: This is a game, not a game engine.
+- Cygon (×1): not an answer: I can't confirm a publicly named game engine by this name.
+- D programming language (×1): not an answer: A programming language, not a game engine.
+- D-Pad Studio (×1): not an answer: A game studio, not an engine.
+- D3.js (×1): not an answer: A JavaScript data-visualization library, not a game engine.
+- DDR (×1): not an answer: Dance Dance Revolution, a game rather than an engine.
+- DLLs (×1): not an answer: Dynamic-link library files, not a game engine.
+- DOME (×1): **to the Inbox** as DOME (race): DOME is a lightweight, Wren-scripted open-source game engine for 2D games.
+- DOS (×1): not an answer: An operating system, not a game engine.
+- Daedalic Entertainment (×1): not an answer: A game studio, not an engine.
+- Dagon (×1): **to the Inbox** as Dagon (heisenbug): Dagon is an obscure open-source 3D game engine written in D.
+- Dagor (×1): the model's name 'Dagor Engine' is already in the bank: Dagor Engine is the proprietary engine developed by Gaijin Entertainment for War Thunder.
+- Daikatana (×1): not an answer: A video game, not an engine.
+- Dark Basic (×1): **to the Inbox** as Dark Basic (race): Dark BASIC (Professional) is a BASIC-based game development engine.
+- Dark Fall (×1): not an answer: A video game, not an engine.
+- Darkest Dungeon (×1): not an answer: A video game, not an engine.
+- Dart (×1): not an answer: A programming language, not a game engine.
+- Data-Oriented Design (×1): not an answer: A programming paradigm, not a named engine.
+- Dawn (×1): not an answer: Google's WebGPU implementation library, not a game engine.
+- Dawn Engine (×1): not an answer: Not a widely documented, named game engine I can confirm.
+- Day Watch (×1): not an answer: A film or game title, not an engine.
+- Day of Defeat (×1): not an answer: A video game mod, not an engine.
+- Day.js (×1): not an answer: A JavaScript date library, not a game engine.
+- Dead Cells (×1): not an answer: A video game, not an engine.
+- Deadlock (×1): not an answer: A video game, not an engine.
+- Deadlock Empire (×1): not an answer: A video game, not an engine.
+- Dear ImGui (×1): not an answer: An immediate-mode GUI library, not a game engine.
+- Death Stranding (×1): not an answer: A video game, not an engine.
+- Debugging / Profiling (×1): not an answer: A general development activity, not a named engine.
+- Deck13 (×1): not an answer: A game studio, not an engine.
+- Deep Down (×1): not an answer: A video game, not an engine.
+- Deer Avenger (×1): not an answer: A video game, not an engine.
+- DefaultEcs (×1): not an answer: An entity component system library, not a game engine.
+- Defold License 1.0 (×1): not an answer: A software license, not the name of an engine.
+- Delabella (×1): not an answer: A Delaunay triangulation library, not a game engine.
+- Delaunator (×1): not an answer: A Delaunay triangulation library, not a game engine.
+- Delaunator-Cpp (×1): not an answer: A Delaunay triangulation library, not a game engine.
+- Delphi (×1): not an answer: A programming language and IDE, not a game engine.
+- Deltarune (×1): not an answer: A video game, not an engine.
+- Demo (×1): not an answer: A generic term, not a named engine.
+- Democracy 3 (×1): not an answer: A video game, not an engine.
+- Demos (×1): not an answer: A generic term, not a named engine.
+- Dennis Gustafsson (×1): not an answer: A person, not an engine.
+- Depression Quest (×1): not an answer: A video game, not an engine.
+- Depth Peeling (×1): not an answer: A rendering technique, not a named engine.
+- Developer articles (×1): not an answer: A generic term, not a named engine.
+- Diablo Immortal (×1): not an answer: A video game, not an engine.
+- Digital Grove (×1): not an answer: A studio name, not an engine.
+- Diligent Engine (×1): **to the Inbox** as Diligent Engine (race): A named cross-platform graphics engine used in games, though few players would recall it.
+- Dioxus (×1): not an answer: A Rust UI framework, not a game engine.
+- DirectCompute (×1): not an answer: A Microsoft GPU compute API, not an engine.
+- DirectX (×1): not an answer: A collection of multimedia APIs, not a game engine.
+- Discover Three.js (×1): not an answer: Three.js is a WebGL rendering library, and this is a learning resource, not a game engine.
+- Ditherdragon (×1): not an answer: No known game engine by this name.
+- Dithering on the GPU (×1): not an answer: A technique or article title, not a game engine.
+- Divinity (×1): the model's name 'Divinity Engine' is already in the bank: Larian Studios' proprietary engine behind the Divinity games, publicly named Divinity Engine.
+- Dock Spawn (×1): not an answer: A JavaScript docking-panel UI library, not a game engine.
+- Dock Spawn TS (×1): not an answer: A TypeScript docking-panel UI library, not a game engine.
+- Docs (×1): not an answer: A generic word, not a game engine.
+- Documentation (×1): not an answer: A generic word, not a game engine.
+- Dojo (×1): not an answer: Dojo is a JavaScript toolkit or a blockchain framework, not a game engine.
+- Doki Doki Literature Club! (×1): not an answer: This is a game, not an engine, even though it was built with Ren'Py.
+- Don't Starve Together (×1): not an answer: This is a game, not an engine.
+- Donationware (×1): not an answer: A software distribution model, not a game engine.
+- Doodle Jump (×1): not an answer: This is a game, not an engine.
+- Doom (×1): **to the Inbox** as id Tech 1 (leak): The engine behind the original Doom, publicly called id Tech 1 or the Doom engine.
+- Doom 3 (×1): the model's name 'id Tech 4' is already in the bank: The engine used for Doom 3, publicly known as id Tech 4.
+- Doom Eternal (×1): not an answer: This is a game, not an engine.
+- Doom II (×1): not an answer: This is a game, not an engine.
+- DopeFish (×1): not an answer: No known game engine by this name.
+- Doriax (×1): not an answer: Unsure whether this is a recognised engine, so marked false.
+- Dot Net Perls (×1): not an answer: A programming tutorial website, not a game engine.
+- DotRecast (×1): not an answer: A navigation mesh library for .NET, not a game engine.
+- Dota 2 (×1): not an answer: This is a game, not an engine, though it runs on Source 2.
+- Dota Underlords (×1): not an answer: This is a game, not an engine.
+- Double Damage Games (×1): not an answer: A studio name, not a game engine.
+- Download (×1): not an answer: A generic word, not a game engine.
+- Drag[en]gine (×1): **to the Inbox** as Drag[en]gine (heisenbug): An obscure open-source game engine by Roland Zimmermann.
+- DragonBones (×1): not an answer: A 2D skeletal animation tool and runtime, not a game engine.
+- Draw Something (×1): not an answer: A mobile drawing game, not an engine.
+- Drawflow (×1): not an answer: A JavaScript node-editor library, not a game engine.
+- Drawing Lines (×1): not an answer: Not a named game engine.
+- Dreamcast (×1): not an answer: A games console, not an engine.
+- Dreamfall (×1): not an answer: A video game, not an engine.
+- DrinkBox Studios (×1): not an answer: A game studio, not an engine.
+- Drop Creator (×1): not an answer: Not a recognised named game engine.
+- Druid (×1): not an answer: Not a recognised named game engine.
+- Duality (×1): **to the Inbox** as Duality (heisenbug): An open-source C# 2D game engine from AdamsLair.
+- Duke Nukem 3D (×1): not an answer: A game that runs on the Build engine, not an engine itself.
+- Duktape (×1): not an answer: An embeddable JavaScript engine, not a game engine.
+- DummyEngine (×1): not an answer: Not a real named game engine.
+- Dungeon Crawl (×1): not an answer: A roguelike game, not an engine.
+- Dusk (×1): not an answer: A video game, not an engine.
+- Dust (×1): not an answer: Not a recognised named game engine.
+- Dustforce (×1): not an answer: A video game, not an engine.
+- Dwarf Fortress (×1): not an answer: A game, not a named engine.
+- Dyad (×1): not an answer: Not confidently a recognised named game engine.
+- EA Technology (×1): not an answer: A corporate division name, not a named engine.
+- EASTL (×1): not an answer: EA's C++ standard template library, not a game engine.
+- ENet (×1): not an answer: A networking library, not a game engine.
+- EPL (×1): not an answer: The Eclipse Public License, not an engine.
+- Eagle Island (×1): not an answer: A video game, not an engine.
+- Earcut (×1): not an answer: A polygon triangulation library, not a game engine.
+- EaselJS (×1): not an answer: A JavaScript canvas display library, not a real-time game engine.
+- Easy3D (×1): not an answer: A C++ library for point cloud and mesh processing, not a game engine.
+- Ebitengine (×1): **to the Inbox** as Ebitengine (leak): A real open-source 2D game engine written in Go, formerly called Ebiten.
+- Echo (×1): not an answer: No well-documented, publicly named real-time game engine by this name is known to me.
+- Ecsy (×1): not an answer: An entity-component-system library for JavaScript, not a full game engine.
+- Ecx (×1): not an answer: No known game engine by this name.
+- Ed Key and David Kanaga (×1): not an answer: The developers of Proteus, not an engine.
+- Editor (×1): not an answer: A generic term, not a named engine.
+- Edyn (×1): not an answer: No well-known publicly named game engine by this name.
+- Egret (×1): **to the Inbox** as Egret (race): Egret Engine is a real, named 2D HTML5 game engine.
+- Eidos-Montréal (×1): not an answer: A game studio, not a named engine.
+- Ejecta (×1): **to the Inbox** as Ejecta (heisenbug): A real open-source canvas and JavaScript game framework for iOS.
+- El Tigre (×1): not an answer: A cartoon series, not an engine.
+- Electron (×1): not an answer: A desktop app framework, not a game engine.
+- Electron Alternatives (×1): not an answer: Not a named engine.
+- Electronic Arts (×1): not an answer: A publisher, not an engine.
+- Elite Dangerous (×1): not an answer: A game, not an engine.
+- Eloquent JavaScript (×1): not an answer: A programming book, not an engine.
+- Ember (×1): not an answer: Ember.js is a web framework, not a game engine.
+- Endacopia (×1): not an answer: No known game engine by this name.
+- Enemies / Pathfinding (×1): not an answer: A game-AI concept, not an engine.
+- Enemy Territory (×1): not an answer: A game, not an engine.
+- Engine Development (×1): not an answer: A generic activity, not a named engine.
+- Engo (×1): **to the Inbox** as Engo (heisenbug): A real open-source 2D game engine written in Go.
+- Enigma (×1): not an answer: No well-known named game engine by this name; unsure, so not accepted.
+- Enterprises (×1): not an answer: Generic word, not a game engine.
+- Entity component system (×1): not an answer: A software architecture pattern, not a named engine.
+- EntityX (×1): not an answer: An entity-component-system library, not a game engine.
+- Entrypoint (×1): not an answer: A programming concept, not a game engine.
+- Entt (×1): not an answer: EnTT is an entity-component-system library, not a game engine.
+- Epic (×1): not an answer: Refers to the company Epic Games, not a named engine.
+- Equilinox (×1): not an answer: A game, not an engine.
+- Eric Barone (×1): not an answer: A person (Stardew Valley's creator), not an engine.
+- Escape Dead Island (×1): not an answer: A game, not an engine.
+- Escher.js (×1): not an answer: Not a recognised game engine; unsure.
+- Esoterica Engine (×1): not an answer: Too obscure to confirm as a real named game engine; unsure.
+- Essentials (×1): not an answer: Generic word, not an engine.
+- Eternal Eden (×1): not an answer: Not a recognised game engine.
+- Etheral Legends (×1): not an answer: Not a recognised game engine; appears to be a game title.
+- Euphoria (×1): **to the Inbox** as Euphoria (leak): NaturalMotion's Euphoria is a real procedural animation engine used in commercial games like GTA IV.
+- Event-based Scripting (×1): not an answer: A programming paradigm, not a named engine.
+- Events & webinars (×1): not an answer: Not an engine; sounds like a website section.
+- EverQuest Next (×1): not an answer: A cancelled game, not an engine.
+- Evergine (×1): **to the Inbox** as Evergine (race): Evergine is a real commercial C#/.NET game engine by Plain Concepts.
+- Evoland (×1): not an answer: A game, not an engine.
+- Evoland II (×1): not an answer: A game, not an engine.
+- Evolve Your Hierarchy (×1): not an answer: A blog post or article title, not an engine.
+- Examples (×1): not an answer: Generic word, not an engine.
+- Exanima (×1): not an answer: A game, not an engine.
+- Excalibur (×1): **to the Inbox** as Excalibur.js (leak): Excalibur.js is a named open-source 2D HTML5 game engine.
+- Exor Studios (×1): not an answer: A studio name, not a named game engine.
+- Experience Curiosity (×1): not an answer: A NASA Mars exhibit, not a game engine.
+- Explore Trending repos (×1): not an answer: A GitHub web page, not a game engine.
+- Extensions (×1): not an answer: A generic term, not a named game engine.
+- Extrude (×1): not an answer: A 3D modelling operation, not a game engine.
+- Exult (×1): **to the Inbox** as Exult (heisenbug): Exult is a named open-source engine reimplementing Ultima VII.
+- F# (×1): not an answer: A programming language, not a game engine.
+- FBX (×1): not an answer: A 3D file format, not a game engine.
+- FIFE (×1): **to the Inbox** as FIFE (heisenbug): FIFE (Flexible Isometric Free Engine) is a named open-source game engine.
+- FLTK (×1): not an answer: A GUI toolkit, not a game engine.
+- FM Towns (×1): not an answer: A computer platform, not a game engine.
+- FNA (×1): **to the Inbox** as FNA (race): FNA is a named open-source reimplementation of the XNA game engine.
+- FPS engine (×1): not an answer: A generic description, not a named game engine.
+- FSound (×1): not an answer: An audio library, not a game engine.
+- FWK (×1): not an answer: Not a recognised named game engine.
+- FXGL (×1): **to the Inbox** as FXGL (race): FXGL is a named Java game engine built on JavaFX.
+- Fabric.js (×1): not an answer: A canvas graphics library, not a game engine.
+- Fabulous (×1): not an answer: Not a recognised named game engine.
+- Face Noir (×1): not an answer: A game title, not a game engine.
+- FaceFX (×1): not an answer: A facial animation tool, not a game engine.
+- Facebook (×1): not an answer: A social network company, not a game engine.
+- Factorio (×1): not an answer: A game title, not a game engine.
+- Fallout 4 (×1): not an answer: A game title, not a game engine.
+- Fallout 76 (×1): not an answer: A game title, not a game engine.
+- FamiStudio (×1): not an answer: It is a music tracker and sound engine for NES-style audio, not a game engine.
+- Fantasy Consoles (×1): not an answer: It is a generic term for fantasy-console platforms, not a named engine.
+- Far Cry (×1): not an answer: It is a game series, not an engine.
+- Fast Solid 2D Outline (×1): not an answer: It is not a known engine or named product.
+- Fez (×1): not an answer: It is a game.
+- Fight And Rage (×1): not an answer: It is a game.
+- Filament (×1): **to the Inbox** as Filament (leak): Filament is Google's real-time physically based rendering engine.
+- Filament for Web (×1): not an answer: It is a web target of Filament rather than a separate named engine.
+- Filter Forge (×1): not an answer: It is image-filter software.
+- Final Fantasy XV (×1): not an answer: It is a game, though it runs on the Luminous Engine.
+- Financial services (×1): not an answer: It is not a game engine.
+- Fire OS (×1): not an answer: It is Amazon's operating system, not a game engine.
+- Fire Shader in GLSL (×1): not an answer: It is a shader technique, not an engine.
+- Firefox (×1): not an answer: It is a web browser.
+- Fireworks Engine (×1): not an answer: It is not a known named game engine.
+- First-person shooter engine (×1): not an answer: It is a generic category, not a named engine.
+- Five Nights at Freddy's (×1): not an answer: It is a game.
+- Fix Your Timestep! (×1): not an answer: It is a blog article about game loops.
+- Fixed Time-Step (×1): not an answer: It is a game-loop concept, not an engine.
+- Flame (×1): **to the Inbox** as Flame (race): Flame is a Flutter-based 2D game engine.
+- Flash (×1): not an answer: Adobe Flash is a multimedia platform, not a named game engine.
+- Flat Red Ball (×1): **to the Inbox** as FlatRedBall (race): This is a spacing variant of the FlatRedBall game engine.
+- FlatBuffers (×1): not an answer: It is a serialization library, not a game engine.
+- FlatRedBall (×1): already added to the Inbox earlier in this run: FlatRedBall is a real 2D/3D game engine.
+- Flaticon (×1): not an answer: It is an icon website.
+- Flax (×1): **to the Inbox** as Flax Engine (race): Flax Engine is a real, named open-source C# game engine.
+- Flax Engine (×1): already added to the Inbox earlier in this run: Flax Engine is a real, named open-source C# game engine.
+- Flecs (×1): not an answer: Flecs is an entity component system library, not a game engine.
+- Fledge (×1): not an answer: Fledge is a browser ad-auction API, not a game engine.
+- FlexLayout (×1): not an answer: FlexLayout is a UI layout library, not a game engine.
+- Flinthook (×1): not an answer: Flinthook is a video game, not an engine.
+- Flixel (×1): **to the Inbox** as Flixel (race): Flixel is a real, named 2D game engine for Haxe and Flash.
+- Flixel-Studio (×1): not an answer: I am not aware of a recognized game engine by this name.
+- Flow (×1): not an answer: Flow is best known as a JavaScript type checker, not a game engine.
+- Flowlab.io (×1): **to the Inbox** as Flowlab.io (heisenbug): Flowlab.io is a named browser-based HTML5 game engine and editor.
+- Fluid / Smoke (×1): not an answer: This is a fluid simulation effect, not a game engine.
+- Fluid FX (×1): not an answer: Fluid FX is an effects system in Autodesk Maya, not a game engine.
+- Fluids-2D (×1): not an answer: Fluids-2D is a fluid simulation demo, not a game engine.
+- Flutter (×1): not an answer: Flutter is a UI framework, not a game engine.
+- Flying Oak Games (×1): not an answer: Flying Oak Games is a studio, not an engine.
+- Font Stash (×1): not an answer: Font Stash is a font-rendering library, not a game engine.
+- Forge (×1): not an answer: Forge is a Minecraft mod loader and API, not a game engine.
+- Fork 119 (×1): not an answer: This is not a recognized game engine.
+- Format (×1): not an answer: Format is a generic term, not a named game engine.
+- Fortnite (×1): not an answer: Fortnite is a game built on Unreal Engine, not an engine itself.
+- Foundation Engine (×1): not an answer: I am not confident this is a recognized, publicly named game engine.
+- Four (×1): not an answer: Four is a generic word, not a named game engine.
+- Frame.js (×1): not an answer: Frame.js is a web framework, not a game engine.
+- Francisco Tellez (×1): not an answer: This is a person's name, not a game engine.
+- Frank Lucas (×1): not an answer: This is a person's name, not a game engine.
+- Free Pascal (×1): not an answer: A compiler, not a game engine.
+- Free Realms (×1): not an answer: An MMO game, not an engine.
+- Free Sound Effects (×1): not an answer: A sound resource, not an engine.
+- Free and open-source (×1): not an answer: A licensing phrase, not an engine name.
+- Free software (×1): not an answer: A category of software, not an engine name.
+- Free use (×1): not an answer: A licensing phrase, not an engine name.
+- FreeBASIC (×1): not an answer: A BASIC compiler, not a game engine.
+- FreeBSD (×1): not an answer: An operating system, not a game engine.
+- FreeSpace 2 (×1): not an answer: The game itself, not the engine.
+- FreeSpace 2 Source Code Project (×1): **to the Inbox** as FreeSpace Open (race): The open-source reimplementation of the FreeSpace 2 engine, known as FreeSpace Open (FSO).
+- Freepik (×1): not an answer: A stock asset website, not an engine.
+- Freesound (×1): not an answer: A sound-sharing site, not an engine.
+- Freeware (×1): not an answer: A software category, not an engine name.
+- Frictional Games (×1): not an answer: A studio, not an engine.
+- From Software (×1): not an answer: A studio, not an engine.
+- Frozenbyte (×1): not an answer: A studio, not a named engine.
+- Full Metal Furies (×1): not an answer: A game, not an engine.
+- Fuzzy Meshes (×1): not an answer: Not a recognized engine.
+- Fyrox (×1): **to the Inbox** as Fyrox (race): A real open-source Rust game engine.
+- G3D Innovation Engine (×1): **to the Inbox** as G3D Innovation Engine (heisenbug): A real open-source C++ graphics engine.
+- G3N (×1): **to the Inbox** as G3N (heisenbug): A real open-source 3D game engine written in Go.
+- GASM (×1): not an answer: An assembler, not a game engine.
+- GB Studio (×1): **to the Inbox** as GB Studio (race): A real game-creation engine and tool for Game Boy games.
+- GDScript (×1): not an answer: Godot's scripting language, not an engine.
+- GIMP (×1): not an answer: An image editor, not a game engine.
+- GLSL (×1): not an answer: A shading language, not a game engine.
+- GP2X (×1): not an answer: A handheld console, not a game engine.
+- GPL (×1): not an answer: A software license, not a game engine.
+- GPL-2.0-only (×1): not an answer: A software license identifier, not a game engine.
+- GPLv3 (×1): not an answer: A software license, not a game engine.
+- GPU Driven Rendering (×1): not an answer: A rendering technique, not a named engine.
+- GPU Fluid Experiments (×1): not an answer: A demo or experiment, not a game engine.
+- GPU Gems (×1): not an answer: A book series on GPU programming, not a game engine.
+- GPU Gems 2 (×1): not an answer: A book in the GPU Gems series, not a game engine.
+- GPU Gems 3 (×1): not an answer: A book in the GPU Gems series, not a game engine.
+- GTK (×1): not an answer: A GUI toolkit, not a game engine.
+- Gainput (×1): not an answer: An input library, not a game engine.
+- Galacean (×1): **to the Inbox** as Galacean (race): A real open-source real-time 3D engine from Alibaba, formerly known as Oasis Engine.
+- Gallery (×1): not an answer: Not a game engine.
+- Game Art Tricks (×1): not an answer: A tutorial website, not a game engine.
+- Game Boy Advance (×1): not an answer: A handheld console, not a game engine.
+- Game Boy Color (×1): not an answer: A handheld console, not a game engine.
+- Game Developer (×1): not an answer: A publication or website, not a game engine.
+- Game Development (×1): not an answer: A general field, not a named engine.
+- Game Engine Black Book (×1): not an answer: A book about engine internals, not an engine.
+- Game Engines (×1): not an answer: A generic category, not a named engine.
+- Game engine recreation List of game engine recreations (×1): not an answer: A Wikipedia list title, not a named engine.
+- Game engines (×1): not an answer: A generic category, not a named engine.
+- Game-icons.net (×1): not an answer: An icon library website, not a game engine.
+- GameCube (×1): not an answer: A video game console, not a game engine.
+- GameDev.net (×1): not an answer: A developer community website, not a game engine.
+- GameGuru (×1): **to the Inbox** as GameGuru (leak): A real game creation engine from The Game Creators, sold as a successor to DarkBASIC-style tools.
+- GameMaker Language (×1): not an answer: The scripting language of GameMaker, not an engine itself.
+- GameMonkey Script (×1): not an answer: A scripting language used in some engines, not an engine.
+- Gamedev Libraries (×1): not an answer: A generic category, not a named engine.
+- Games of Coding (×1): not an answer: Not a recognised game engine.
+- Gamestudio (×1): **to the Inbox** as Gamestudio (race): Conitec's Gamestudio (A8 engine) is a real, named game engine.
+- Garnet (×1): not an answer: A Microsoft research key-value store, not a game engine.
+- GateEngine (×1): **to the Inbox** as GateEngine (heisenbug): A real open-source C++ game engine.
+- Gateway to the Savage Frontier (×1): not an answer: A Dungeons & Dragons Gold Box video game, not an engine.
+- Gauntlet (×1): not an answer: An arcade game, not an engine.
+- Gear VR (×1): not an answer: A Samsung VR headset, not an engine.
+- Gears of War (×1): not an answer: A video game, not an engine.
+- Geeks for Geeks (×1): not an answer: An educational website, not an engine.
+- Geeks3D Shader Library (×1): not an answer: A shader resource collection, not an engine.
+- GemRB (×1): **to the Inbox** as GemRB (heisenbug): A real open-source reimplementation of the Infinity Engine for classic Bioware RPGs.
+- Generator (×1): not an answer: A generic word, not a named engine.
+- Genshin Impact (×1): not an answer: A video game, not an engine.
+- Geometric Tools (×1): **to the Inbox** as Geometric Tools Engine (heisenbug): David Eberly's Geometric Tools Engine (GTEngine) is a real, named game and graphics engine.
+- GeometronLib (×1): not an answer: No known engine by this name.
+- Geometry (×1): not an answer: A generic maths term, not a named engine.
+- Geometry Dash (×1): not an answer: A video game, not an engine.
+- GeonBit.UI (×1): not an answer: A UI library for MonoGame, not an engine.
+- Ghost 1.0 (×1): not an answer: The Ghost blogging platform, not a game engine.
+- Ghost in the Sheet (×1): not an answer: Not a recognised game engine.
+- Gideros (×1): **to the Inbox** as Gideros (race): Gideros is a real Lua-based cross-platform 2D game engine for mobile.
+- Gish (×1): not an answer: Gish is a 2D physics platformer game, not a game engine.
+- GitHub (×1): not an answer: GitHub is a code hosting platform, not a game engine.
+- GitHub Sponsors (×1): not an answer: GitHub Sponsors is a funding feature, not a game engine.
+- GitHub Status (×1): not an answer: GitHub Status is a service status page, not a game engine.
+- Glacier2 (×1): not an answer: Glacier2 is a ZeroC Ice network firewall component, not a game engine.
+- Gleaner Heights (×1): not an answer: Gleaner Heights is a game, not a game engine.
+- Glide (×1): not an answer: Glide is a 3dfx graphics API, not a game engine.
+- Glimmer (×1): not an answer: No well-known named game engine by this name is known to me.
+- Glium (×1): not an answer: Glium is a Rust OpenGL wrapper library, not a game engine.
+- Go (×1): not an answer: Go is a programming language, not a game engine.
+- Goblin Physics (×1): not an answer: Goblin is a physics library, not a game engine.
+- Godus (×1): not an answer: Godus is a god game by 22cans, not a game engine.
+- GoldSrc Half-Life engine (×1): the model's name 'GoldSrc' is already in the bank: GoldSrc is Valve's proprietary engine that powered Half-Life and related titles.
+- Golden Layout (×1): not an answer: Golden Layout is a web UI layout library, not a game engine.
+- Google Chrome (×1): not an answer: Google Chrome is a web browser, not a game engine.
+- Government (×1): not an answer: Government is not a game engine.
+- Grand Theft Auto (×1): not an answer: Grand Theft Auto is a game series, not an engine.
+- Grand Theft Auto III (×1): not an answer: Grand Theft Auto III is a game, not a game engine.
+- Graphic Assets (×1): not an answer: Graphic Assets is a generic term, not a game engine.
+- Graphics Codex (×1): not an answer: Graphics Codex is a rendering reference, not a game engine.
+- Grappling Hook (×1): not an answer: Grappling Hook is a game, not a game engine.
+- Gravity Bone (×1): not an answer: No well-known named game engine by this name is known to me.
+- GreenSock (×1): not an answer: GreenSock (GSAP) is a web animation library, not a game engine.
+- Gregory Weir (×1): not an answer: Gregory Weir is a person, not a game engine.
+- Grid Sage Games (×1): not an answer: A game company, not an engine.
+- Guacamelee (×1): not an answer: A video game, not an engine.
+- Guacamelee! 2 (×1): not an answer: A video game, not an engine.
+- Guard Crush Games (×1): not an answer: A game developer, not an engine.
+- Guerrilla Games (×1): not an answer: A studio whose engine is Decima; the studio name is not an engine.
+- GuiGui (×1): not an answer: Not a recognised game engine.
+- GuiLite (×1): not an answer: An embedded GUI library, not a game engine.
+- Guify (×1): not an answer: Not a recognised game engine.
+- Gum (×1): not an answer: A UI layout tool, not a game engine.
+- Gunslinger (×1): not an answer: A video game title, not an engine.
+- H1Z1 (×1): not an answer: A video game, not an engine.
+- HLSL (×1): not an answer: A shading language, not a game engine.
+- HTML (×1): not an answer: A markup language, not a game engine.
+- HTML5 (×1): not an answer: A web standard, not a game engine.
+- Hades (×1): not an answer: A video game, not an engine.
+- Hair (×1): not an answer: Not a game engine.
+- Half-Life (×1): not an answer: A video game; its engines are GoldSrc and Source.
+- Half-Life 2 (×1): not an answer: A video game, not an engine.
+- Halley (×1): **to the Inbox** as Halley (race): Halley is a real open-source C++ game engine for 2D and 3D games.
+- Halley Engine (×1): the model's name 'Halley' is **in the Inbox only: still rejected in play**: Halley Engine is the same open-source C++ game engine, usually just called Halley.
+- Hamilton's Great Adventure (×1): not an answer: A video game, not an engine.
+- Hammer & Sickle (×1): not an answer: A video game, not an engine.
+- Hammerwatch (×1): not an answer: A video game, not an engine.
+- Handheld PCs (×1): not an answer: A hardware category, not an engine.
+- Handmade Hero (×1): not an answer: A programming video series, not a named engine.
+- Handmade Math (×1): not an answer: It is a C math library, not a game engine.
+- Hardcoded (×1): not an answer: A generic word, not an engine.
+- Hardland (×1): not an answer: No known game engine by this name.
+- HarfBuzz (×1): not an answer: It is a text-shaping library, not a game engine.
+- Harold Serrano (×1): not an answer: A person's name, not an engine.
+- HashLink (×1): not an answer: It is a virtual machine and runtime for Haxe, not a real-time game engine.
+- Haxe (×1): not an answer: It is a programming language and toolkit, not a game engine.
+- Haxe Blog (×1): not an answer: A blog, not an engine.
+- Haxe Bullet (×1): not an answer: No known engine by this name.
+- HaxeFlixel (×1): **to the Inbox** as HaxeFlixel (race): A real 2D game engine for Haxe, built on OpenFL.
+- HaxeLibs (×1): not an answer: A library repository, not an engine.
+- HaxePunk (×1): **to the Inbox** as HaxePunk (heisenbug): A real Haxe game engine ported from FlashPunk, now largely dormant.
+- HaxeTink (×1): not an answer: No known engine by this name.
+- HaxeUI (×1): not an answer: A UI toolkit, not a game engine.
+- Hazel Engine (×1): **to the Inbox** as Hazel (race): A real open-source C++ game engine created by TheCherno.
+- Healthcare (×1): not an answer: A generic word, not an engine.
+- Heaps (×1): **to the Inbox** as Heaps (heisenbug): A real Haxe 2D/3D game engine by Nicolas Cannasse.
+- Heaps.io (×1): the model's name 'Heaps' is **in the Inbox only: still rejected in play**: The website for the Heaps Haxe game engine.
+- HeapsIO/bullet (×1): not an answer: A physics binding repository, not a game engine.
+- Heavy Metal (×1): not an answer: A music genre and film, not an engine.
+- Helldivers (×1): not an answer: A game, not an engine.
+- Helldivers 2 (×1): not an answer: A game, not an engine.
+- Hello Games (×1): not an answer: A studio, and its engine has no public name.
+- Heretic (×1): not an answer: A game and mod, not an engine.
+- Heretic II (×1): not an answer: A game, not an engine.
+- Heroes of Hammerwatch (×1): not an answer: It is a game, not a game engine.
+- HexEmbed (×1): not an answer: Not a known game engine.
+- Hexen (×1): not an answer: It is a game, and its engine is not known by a separate public name.
+- Hexen II (×1): not an answer: It is a game, not a game engine.
+- Hide (×1): not an answer: Not a known game engine.
+- Higurashi When They Cry (×1): not an answer: It is a visual novel, not a game engine.
+- Hilo3d (×1): **to the Inbox** as Hilo3D (heisenbug): Hilo3D is a real open-source WebGL 3D engine from the Hilo team.
+- Hob (×1): not an answer: It is a game, not a game engine.
+- Horizon Forbidden West (×1): not an answer: It is a game, not a game engine.
+- Horizon Zero Dawn (×1): not an answer: It is a game, not a game engine.
+- Hork-Source (×1): not an answer: Unsure whether this is a real named engine.
+- Hotline Miami (×1): not an answer: It is a game, not a game engine.
+- Howler.js (×1): not an answer: It is an audio library, not a game engine.
+- Huemint (×1): not an answer: It is an AI colour palette tool, not a game engine.
+- HxBit (×1): not an answer: It is a Haxe serialization library, not a game engine.
+- HxColorToolkit (×1): not an answer: It is a colour utility library, not a game engine.
+- HxMath (×1): not an answer: It is a maths library, not a game engine.
+- HypeHype (×1): not an answer: Unsure whether this is a real named game engine.
+- Hyper Light Drifter (×1): not an answer: It is a game, not a game engine.
+- Hypnospace Outlaw (×1): not an answer: It is a game, not a game engine.
+- IE6 (×1): not an answer: It is a web browser, not a game engine.
+- INSANE (×1): **to the Inbox** as INSANE (race): INSANE was LucasArts' proprietary streaming animation engine, used in games such as Dark Forces.
+- INSTEAD (×1): not an answer: It is a text-based interactive fiction engine, not a real-time game engine.
+- IO Interactive (×1): not an answer: It is a game studio, not an engine.
+- IRIX (×1): not an answer: It is an operating system, not a game engine.
+- ISC (×1): not an answer: ISC is a software license and an internet-consortium name, not a game engine.
+- Icewind Dale (×1): not an answer: Icewind Dale is a video game, not a game engine.
+- Icewind Dale II (×1): not an answer: Icewind Dale II is a video game, not a game engine.
+- Image Editor Effects (×1): not an answer: This is a generic phrase for image-editing features, not a named engine.
+- Image Editors (×1): not an answer: This is a generic category of software, not a named engine.
+- ImageSharp (×1): not an answer: ImageSharp is a .NET image-processing library, not a game engine.
+- Imagine Engine (×1): not an answer: I cannot confirm a real game engine by this name; Imagine is known as 3D modelling software.
+- Impact (×1): **to the Inbox** as Impact (race): Impact is a real JavaScript HTML5 game engine by Dominic Szablewski, known mainly among web game developers.
+- In the Groove (×1): not an answer: In the Groove is a rhythm video game, not a game engine.
+- Incbin (×1): not an answer: Incbin is an assembler directive for embedding binary files, not a game engine.
+- Incompetech (×1): not an answer: Incompetech is Kevin MacLeod's music website, not a game engine.
+- Incredipede (×1): not an answer: Incredipede is a puzzle video game, not a game engine.
+- Indiana Jones and the Great Circle (×1): not an answer: This is a video game, not a game engine.
+- Indivisible (×1): not an answer: Indivisible is a video game by Lab Zero, not a named game engine.
+- Inferno (×1): not an answer: I cannot confirm a real, publicly named game engine called Inferno.
+- Infinite Reality Engine (×1): not an answer: I cannot confirm a real, publicly named game engine by this name.
+- Infinity Ward (×1): not an answer: Infinity Ward is a game studio, not an engine.
+- Info (×1): not an answer: Info is a generic word, not a named game engine.
+- Ingress (×1): not an answer: Ingress is a Niantic location-based game, not a known game engine.
+- Inkscape (×1): not an answer: Inkscape is a vector graphics editor, not a game engine.
+- Inqlude (×1): not an answer: Inqlude is a Qt-related package repository, not a game engine.
+- Insights (×1): not an answer: Insights is a generic word, not a named game engine.
+- Insomniac Engine (×1): **to the Inbox** as Insomniac Engine (leak): Insomniac Engine is Insomniac Games' proprietary engine, used for titles such as Ratchet & Clank and Spider-Man.
+- Insomniac Games (×1): not an answer: Insomniac Games is a game studio, not an engine.
+- Integrations (×1): not an answer: Integrations is a generic word, not a named game engine.
+- Intro to AI (×1): not an answer: A course or topic, not a game engine.
+- Intro to Physics (×1): not an answer: A course or topic, not a game engine.
+- Introversion Software (×1): not an answer: A game studio, not an engine.
+- Invisible (×1): not an answer: Not a game engine.
+- Iris (×1): not an answer: Too ambiguous to confirm as a named real-time game engine.
+- Irrlicht (×1): **to the Inbox** as Irrlicht (leak): Irrlicht Engine is a well-known open-source real-time 3D game engine written in C++.
+- IsoVoxel (×1): not an answer: Not a recognised game engine.
+- Isogenic (×1): not an answer: Unconfirmed as a named engine; unsure.
+- Issues 1 (×1): not an answer: Not a game engine.
+- Issues 5 (×1): not an answer: Not a game engine.
+- Itch.io Tools (×1): not an answer: A distribution platform's tooling, not an engine.
+- JNGL (×1): not an answer: Unsure whether this is a recognised named engine.
+- JSMpeg (×1): not an answer: A JavaScript MPEG video player, not a game engine.
+- JSON for Modern C++ (×1): not an answer: A JSON library, not a game engine.
+- JSplacement (×1): not an answer: Not a recognised game engine.
+- Jack the Ripper (×1): not an answer: Not a game engine.
+- Jake2 (×1): **to the Inbox** as Jake2 (heisenbug): Jake2 is a named Java port of the Quake II engine, which makes it an engine implementation.
+- James Silva (×1): not an answer: A person's name, not an engine.
+- Java (×1): not an answer: A programming language, not a game engine.
+- Java 3D (×1): not an answer: A 3D graphics API rather than a game engine.
+- Java applet (×1): not an answer: A deployment format, not a game engine.
+- Java development (×1): not an answer: A general activity, not an engine.
+- Java virtual machines (×1): not an answer: A runtime category, not a game engine.
+- JavaScript (×1): not an answer: A programming language, not a game engine.
+- JavaScript Game Engines (×1): not an answer: A category of engines, not a named instance.
+- JavaScript Wiki (×1): not an answer: A documentation wiki, not a game engine.
+- JelloSwift (×1): not an answer: A soft-body physics library, not a game engine.
+- Jelly Physics (×1): not an answer: A physics library, not a game engine.
+- JerryScript (×1): not an answer: A lightweight JavaScript interpreter for IoT, not a game engine.
+- Jetboard Joust (×1): not an answer: A game, not an engine.
+- Jitter Physics 2 (×1): not an answer: A .NET physics library, not a game engine.
+- Jolt Physics (×1): not an answer: A physics library used inside engines, not a full game engine.
+- JoltPhysics.js (×1): not an answer: A JavaScript port of a physics library, not a game engine.
+- Jonathan Blow (×1): not an answer: A person, not an engine.
+- Journey to the Center of Hawkthorne (×1): not an answer: A game, not an engine.
+- Joycon.js (×1): not an answer: A library for Nintendo Joy-Con controllers, not a game engine.
+- Jpeg-Compressor (×1): not an answer: An image compression library, not a game engine.
+- Juce (×1): not an answer: An audio and application framework, not a game engine.
+- Juice FX (×1): not an answer: Not a recognised game engine.
+- Jurassic Park (×1): not an answer: A film franchise, not an engine.
+- Jurassic World Evolution (×1): not an answer: A game, not an engine.
+- KTX (×1): not an answer: A GPU texture container format, not a game engine.
+- KTX-Software (×1): not an answer: A texture tooling suite, not a game engine.
+- Kaboom (×1): **to the Inbox** as Kaboom.js (leak): Kaboom.js is a named JavaScript game framework that is fairly uncommon among players.
+- Katawa Shoujo (×1): not an answer: A visual novel, not an engine.
+- Kazmath (×1): not an answer: A math library, not a game engine.
+- Keepsake (×1): not an answer: A game, not an engine.
+- Ken Shape (×1): not an answer: Not a recognised game engine.
+- Kenny (×1): not an answer: An asset-pack creator, not a game engine.
+- Kenshi (×1): not an answer: A game, not an engine.
+- Kha (×1): **to the Inbox** as Kha (race): Kha is a real Haxe-based open-source multimedia and game framework.
+- Kid Baby (×1): not an answer: Not a game engine; it is a rapper's name.
+- Killzone (×1): not an answer: A game series, not a named engine.
+- Kindle (×1): not an answer: An Amazon e-reader device, not a game engine.
+- King Arthur (×1): not an answer: A game title, not an engine.
+- Kingdoms of the Dump (×1): not an answer: A game title, not an engine.
+- Kira (×1): not an answer: No known named game engine by this name.
+- KiraStudio (×1): not an answer: No known named game engine by this name.
+- Kiss3D (×1): not an answer: A Rust 3D graphics library, not a real-time game engine.
+- Kivy (×1): not an answer: A Python GUI framework, not a game engine.
+- KlayGE (×1): **to the Inbox** as KlayGE (heisenbug): KlayGE is a real open-source C++ real-time 3D game engine.
+- Klei Entertainment (×1): not an answer: A game studio, not a named engine.
+- Known Folders (×1): not an answer: A Windows shell API concept, not a game engine.
+- Koala Engine (×1): not an answer: No known well-documented game engine by this name.
+- Konami (×1): not an answer: A game publisher, not an engine.
+- Konva (×1): not an answer: A JavaScript 2D canvas library, not a game engine.
+- Kool (×1): not an answer: No known named game engine by this name.
+- KorGE (×1): **to the Inbox** as KorGE (heisenbug): KorGE is a real Kotlin multiplatform game engine.
+- Kotlin (×1): not an answer: A programming language, not a game engine.
+- Kraft (×1): not an answer: A physics library, not a real-time game engine.
+- Krater (×1): not an answer: A game title, not an engine.
+- Krita (×1): not an answer: A painting application, not a game engine.
+- KtEngine (×1): not an answer: No known named game engine by this name.
+- Kylotonn (×1): not an answer: A game studio, not an engine.
+- LDtk (×1): not an answer: A level editor, not a game engine.
+- LGPL (×1): not an answer: A software license, not an engine.
+- LICENSE (×1): not an answer: A generic file name, not an engine.
+- LLGL (×1): not an answer: A low-level graphics abstraction library, not a game engine.
+- LMMS (×1): not an answer: A music production application, not a game engine.
+- LSL (×1): not an answer: The Linden Scripting Language, not an engine.
+- LUME (×1): not an answer: Not a recognised game engine.
+- LWJGL (×1): not an answer: The Lightweight Java Game Library is a library binding, not an engine.
+- Lab Zero Games (×1): not an answer: A game studio, not an engine.
+- Lamina (×1): not an answer: Not a recognised game engine.
+- Landmark (×1): not an answer: A video game, not an engine.
+- Laplacian Smoothing (×1): not an answer: A mesh-processing algorithm, not an engine.
+- Lara Croft and the Guardian of Light (×1): not an answer: A video game, not an engine.
+- Larian Studios (×1): not an answer: A game studio, not an engine.
+- Laxius Force (×1): not an answer: A video game, not an engine.
+- LayaAir (×1): **to the Inbox** as LayaAir (leak): LayaAir is a real HTML5/WebGL game engine from Layabox.
+- Lazy Foo' Tutorials (×1): not an answer: A tutorial website, not an engine.
+- Lazy Raiders (×1): not an answer: A video game, not an engine.
+- Learn C Programming (×1): not an answer: A learning resource, not an engine.
+- Learn C++ (×1): not an answer: A programming language and learning resource, not an engine.
+- Learn Java (×1): not an answer: A programming language and learning resource, not an engine.
+- Learn OpenGL (×1): not an answer: A tutorial site, not an engine.
+- Learn WebGPU (×1): not an answer: A tutorial site, not an engine.
+- Learn X in Y Minutes (×1): not an answer: A tutorial site, not an engine.
+- Learn to Program (×1): not an answer: A book or course, not an engine.
+- LearnOpenGL Tutorial (×1): not an answer: A tutorial site, not an engine.
+- LearnOpenTK (×1): not an answer: A tutorial collection for OpenTK, not a game engine.
+- Learning (×1): not an answer: Generic word, not a named engine.
+- Left 4 Dead (×1): not an answer: A game, not an engine.
+- Legend (×1): not an answer: Generic word, not a named engine.
+- Legend of Grimrock (×1): not an answer: A game, not an engine.
+- Legend of Grimrock 2 (×1): not an answer: A game, not an engine.
+- LeoECS (×1): not an answer: An entity-component-system framework, not a game engine.
+- Let it glow! (×1): not an answer: A game-like phrase, not an engine.
+- Leva (×1): not an answer: A React GUI control library, not a game engine.
+- Level Editors (×1): not an answer: A generic category, not a named engine.
+- LibGDX (×1): **to the Inbox** as libGDX (leak): A real, named Java cross-platform game development framework and engine.
+- Libigl (×1): not an answer: A geometry processing library, not a game engine.
+- Libraries (×1): not an answer: Generic term, not a named engine.
+- Libraries BASIC (×1): not an answer: Not a named engine.
+- Libs (×1): not an answer: Generic term, not a named engine.
+- Libspng (×1): not an answer: A PNG codec library, not a game engine.
+- License (×1): not an answer: Not an engine.
+- Light Mapper (×1): not an answer: A generic tool description, not a named engine.
+- Lighting / Shadows (×1): not an answer: A rendering technique, not an engine.
+- Lime (×1): **to the Inbox** as Lime (heisenbug): A real, named Haxe multimedia framework often described as a game engine, used with OpenFL.
+- Limon (×1): not an answer: Unable to identify a notable named engine with this name.
+- Limon Engine (×1): not an answer: Unable to confirm a notable named engine with this name.
+- Lina Engine (×1): **to the Inbox** as Lina Engine (heisenbug): A real, named open-source C++ Vulkan game engine.
+- Lines 📚 Drawing Lines (×1): not an answer: Not an engine.
+- Linux (×1): not an answer: An operating system kernel, not a game engine.
+- Liquid Engine (×1): not an answer: No well-known real game engine by this exact name; unsure, so not accepted.
+- Liquid Fun (×1): not an answer: LiquidFun is a 2D physics library, not a game engine.
+- List (×1): not an answer: Generic word, not a game engine name.
+- List of Irrlicht games (×1): not an answer: A list of games, not an engine.
+- List of Widget Toolkits (×1): not an answer: A list page, not an engine.
+- List of first-person shooter engines (×1): not an answer: A list page, not a single engine.
+- List of game engine recreations (×1): not an answer: A list page, not an engine.
+- Litegraph.js (×1): not an answer: A node-graph editor library, not a game engine.
+- Litehtml (×1): not an answer: An HTML rendering library, not a game engine.
+- Litescene.js (×1): **to the Inbox** as LiteScene.js (race): A real WebGL 3D game engine for the browser, though fairly obscure.
+- LittleJS (×1): **to the Inbox** as LittleJS (race): A real tiny JavaScript game engine by Frank Force, though fairly obscure.
+- Lizardcube (×1): not an answer: A studio, not an engine.
+- Lo-fi Games (×1): not an answer: A studio, not an engine.
+- LocalThunk (×1): not an answer: A developer's handle (Balatro's creator), not an engine.
+- Lords of Xulimia (×1): not an answer: A game, not an engine.
+- Lospec (×1): not an answer: A pixel-art palette and resource site, not an engine.
+- Lost Crystal (×1): not an answer: Not a known game engine.
+- Loïc Dansart (×1): not an answer: A person, not an engine.
+- Lua (×1): not an answer: A scripting language often embedded in engines, not an engine itself.
+- Luau (×1): not an answer: A scripting language (Roblox), not an engine.
+- Lucas Pope (×1): not an answer: A person, not an engine.
+- LucasArts adventure games (×1): not an answer: A category of games, not an engine.
+- Luke Hodorowicz (×1): not an answer: A person, not an engine.
+- Lumino (×1): not an answer: Unsure whether this is a recognized game engine, so not accepted.
+- Luminous Studio (×1): **to the Inbox** as Luminous Studio (leak): Square Enix's proprietary game engine, with a public name.
+- Lumix Engine (×1): **to the Inbox** as LumixEngine (race): LumixEngine is a real open-source C++ game engine on GitHub.
+- LumixEngine (×1): already added to the Inbox earlier in this run: LumixEngine is a real open-source C++ game engine on GitHub.
+- Lumos (×1): **to the Inbox** as Lumos (heisenbug): Lumos is a real open-source C++ Vulkan game engine.
+- Lumos Engine (×1): **to the Inbox** as Lumos Engine (heisenbug): Lumos Engine is a real open-source C++ Vulkan game engine.
+- Lunar Ray Games (×1): not an answer: It is a game studio, not an engine.
+- Luxe (×1): **to the Inbox** as Luxe (heisenbug): LUXE is a real Haxe game framework and engine.
+- LyN (×1): not an answer: It is not a known game engine.
+- MAME-like (×1): not an answer: It is a vague description, not a named engine.
+- MANU (×1): not an answer: It is not a known game engine.
+- MDN (×1): not an answer: MDN is a web documentation site, not a game engine.
+- MGUI (×1): not an answer: It is a UI library, not a game engine.
+- MIT (×1): not an answer: It is a software license, not a game engine.
+- MIT License (×1): not an answer: It is a software license, not a game engine.
+- MIT license (×1): not an answer: It is a software license, not a game engine.
+- MIT/Expat (×1): not an answer: It is a software license, not a game engine.
+- MMORPG (×1): not an answer: It is a game genre, not an engine.
+- MPL (×1): not an answer: It is a software license, not a game engine.
+- MSX (×1): not an answer: It is a computer platform, not a game engine.
+- Mac OS (×1): not an answer: It is an operating system, not a game engine.
+- Mach (×1): **to the Inbox** as Mach (heisenbug): Mach is a real Zig game engine by Hexops.
+- Mach Engine (×1): **to the Inbox** as Mach Engine (heisenbug): Mach Engine is a real Zig game engine by Hexops.
+- Macintosh (×1): not an answer: It is a computer line, not a game engine.
+- Macroquad (×1): **to the Inbox** as Macroquad (heisenbug): Macroquad is a real Rust game framework by not-fl3.
+- Maddy Makes Games (×1): not an answer: It is a YouTube channel and studio, not an engine.
+- Magic Circle (×1): not an answer: It is a video game, not an engine.
+- Magic Enum (×1): not an answer: A C++ enum reflection library, not a game engine.
+- Magic Tools (×1): not an answer: Not a recognised game engine.
+- MagicaVoxel (×1): not an answer: A voxel art editor, not a game engine.
+- Magicka 2 (×1): not an answer: A video game, not an engine.
+- Magnum Engine (×1): **to the Inbox** as Magnum (race): Magnum is a real C++ graphics library for building games, though it is usually called Magnum rather than Magnum Engine.
+- Makepad (×1): not an answer: A Rust UI framework, and not clearly a real-time game engine.
+- Manage cookies (×1): not an answer: A web browser control, not a game engine.
+- Mantle (×1): not an answer: A low-level graphics API from AMD, not an engine.
+- Manufacturing (×1): not an answer: Not a game engine.
+- Marathon (×1): not an answer: A Bungie video game, not an engine.
+- Marble Blast Gold (×1): not an answer: A video game, not an engine.
+- Marching Squares (×1): not an answer: A contouring algorithm, not an engine.
+- Mari0 (×1): not an answer: A Super Mario-style video game, not an engine.
+- Mario + Rabbids Kingdom Battle (×1): not an answer: A video game, not an engine.
+- Marty (×1): not an answer: Not a recognised game engine.
+- Marvel Super Hero Squad (×1): not an answer: A video game, not an engine.
+- Massive Entertainment (×1): not an answer: A game studio, not an engine.
+- Matali Physics (×1): **to the Inbox** as Matali Physics (heisenbug): A real-time physics engine made by Matali Software for games.
+- Material Assets (×1): not an answer: Not a recognised game engine.
+- Material Maker (×1): not an answer: A procedural texture tool, not a game engine.
+- Materialize (×1): not an answer: A CSS framework, not a game engine.
+- Materials / Textures (×1): not an answer: A generic concept, not a named engine.
+- Math (×1): not an answer: Not a game engine.
+- Matter.js (×1): **to the Inbox** as Matter.js (leak): A real 2D physics engine for the web, widely used in browser games.
+- Mattias Gustavsson (×1): not an answer: A person (developer), not an engine.
+- Media Molecule (×1): not an answer: A game studio, not an engine.
+- Medieval Engineers (×1): not an answer: A game, not an engine.
+- Meep (×1): not an answer: An FDTD electromagnetics simulator, not a real-time game engine.
+- Mega Crit Games (×1): not an answer: A studio, not an engine.
+- MegaTexture (×1): not an answer: A id Tech texturing technique, not a named engine.
+- Melody Loops (×1): not an answer: Not a game engine.
+- Melody's Escape (×1): not an answer: A game, not an engine.
+- Mercenary Kings (×1): not an answer: A game, not an engine.
+- Mercury Steam (×1): not an answer: A studio, not an engine.
+- Mesa 3D (×1): not an answer: An open-source graphics library, not a game engine.
+- Mesekai (×1): not an answer: Not a recognised game engine.
+- Mesh Transforms (×1): not an answer: A generic technique, not a named engine.
+- MeshOptimizer (×1): not an answer: A mesh-processing library, not a game engine.
+- Meshroom (×1): not an answer: Photogrammetry software, not a game engine.
+- Messiah (×1): not an answer: A game, not a recognised engine.
+- Meta (×1): not an answer: A company, not an engine.
+- Meta Quest 2 (×1): not an answer: A VR headset, not an engine.
+- Meta Quest Pro (×1): not an answer: A VR headset, not an engine.
+- Metal (×1): not an answer: Apple's graphics API, not a game engine.
+- Metal Gear Solid Mobile (×1): not an answer: A game, not an engine.
+- Metal Tutorial (×1): not an answer: Not an engine.
+- Metro (×1): not an answer: A game series, not an engine.
+- Metro 2033 (×1): not an answer: A game, not an engine.
+- Metro Exodus (×1): not an answer: A game, not an engine.
+- Mibo (×1): not an answer: Not a recognised game engine.
+- Michael Schumacher Racing World Kart (×1): not an answer: A racing game title, not a game engine.
+- Microsoft Public (×1): not an answer: Not a game engine.
+- Microsoft Windows (×1): not an answer: An operating system, not a game engine.
+- MikkTSpace (×1): not an answer: A tangent-space generation algorithm, not an engine.
+- Mindustry (×1): not an answer: A game, not a game engine.
+- Minecraft Story Mode Season 1 (×1): not an answer: A game, not a game engine.
+- Miner Wars 2081 (×1): not an answer: A game, not a game engine.
+- Mini Micro (×1): not an answer: Unsure whether this is a real named engine, so not accepted.
+- Mini Pixel (×1): not an answer: Unsure whether this is a real named engine, so not accepted.
+- MiniFB (×1): not an answer: A minimal framebuffer and windowing library, not a game engine.
+- Miniaudio (×1): not an answer: An audio library, not a game engine.
+- Miniplex (×1): not an answer: An entity-component-system library, not a game engine.
+- Miniquad (×1): not an answer: A low-level rendering library, not a game engine.
+- Minit (×1): not an answer: A game, not a game engine.
+- Miniz (×1): not an answer: A compression library, not a game engine.
+- Minko (×1): **to the Inbox** as Minko (race): A real C++ real-time 3D game engine from Aerys, though fairly obscure.
+- Mittsu (×1): not an answer: A Rust 3D graphics library, not a game engine.
+- Mixamo (×1): not an answer: An Adobe auto-rigging and animation service, not an engine.
+- Moai SDK (×1): **to the Inbox** as Moai SDK (race): A real cross-platform Lua-scriptable game engine, though fairly obscure.
+- Model Assets (×1): not an answer: Not a game engine.
+- Model Batching (×1): not an answer: A rendering technique, not a game engine.
+- Modeling Tools (×1): not an answer: Not a named engine.
+- Modern C++ Tutorials (×1): not an answer: Not a game engine.
+- Modern CMake (×1): not an answer: A build-system practice, not a game engine.
+- Modern Cpp Features (×1): not an answer: Not a game engine.
+- Mojang (×1): not an answer: Mojang is a game studio, not a game engine.
+- Moment.js (×1): not an answer: Moment.js is a JavaScript date-handling library.
+- Monkey Island 2 (×1): not an answer: Monkey Island 2 is a game, not an engine.
+- Monkey X (×1): not an answer: Monkey X is a cross-platform programming language and framework, and I am unsure it counts as a game engine.
+- Mono (×1): not an answer: Mono is a .NET runtime, not a game engine, though Unity uses it.
+- MonoGame / XNA (×1): the model's name 'MonoGame' is already in the bank: MonoGame is an open-source C# game framework and engine that reimplements XNA.
+- MonoGame-based (×1): not an answer: This describes games built with MonoGame rather than naming an engine.
+- MonoGame.Forms (×1): not an answer: MonoGame.Forms is a Windows Forms integration library, not an engine.
+- Monofoxe (×1): **to the Inbox** as Monofoxe (heisenbug): Monofoxe is an open-source C# 2D game engine built on MonoGame.
+- Monolith Productions (×1): not an answer: Monolith Productions is a game studio, though it made the LithTech engine.
+- Monument Valley (×1): not an answer: Monument Valley is a game.
+- MoonQuest (×1): not an answer: MoonQuest is a game, not an engine.
+- Motion Twin (×1): not an answer: Motion Twin is a game studio.
+- Mountain Sheep (×1): not an answer: Mountain Sheep is not a recognised game engine.
+- Move or Die (×1): not an answer: Move or Die is a game.
+- Mozilla Hubs (×1): not an answer: Mozilla Hubs is a web-based social VR platform, not a game engine.
+- Murder (×1): not an answer: Murder is not a game engine.
+- Music 🆓 Ardour (×1): not an answer: Ardour is a digital audio workstation, not a game engine.
+- MxEngine (×1): **to the Inbox** as MxEngine (heisenbug): MxEngine is an open-source C++ game engine.
+- Myra (×1): not an answer: Myra is a Java UI library for libGDX, not a game engine.
+- NAppGUI (×1): not an answer: NAppGUI is a C GUI framework, not a game engine.
+- NAudio (×1): not an answer: NAudio is a .NET audio library, not a game engine.
+- NET (×1): not an answer: NET refers to the .NET platform, not a game engine.
+- NRI (×1): not an answer: NRI is NVIDIA's low-level graphics API abstraction, not a game engine.
+- NVIDIA GameWorks (×1): not an answer: GameWorks is a middleware SDK suite, not an engine.
+- NVRHI (×1): not an answer: It is a rendering abstraction library, not a game engine.
+- NW.js (×1): not an answer: It is an application runtime for web apps, not a game engine.
+- NWScript (×1): not an answer: It is a scripting language used by BioWare's Neverwinter Nights, not an engine.
+- NaCl (×1): not an answer: It is Google's Native Client browser sandbox, not a game engine.
+- Nameof (×1): not an answer: It is a small C# utility library, not a game engine.
+- Nana (×1): not an answer: It is a C++ GUI library, not a game engine.
+- NanoVG (×1): not an answer: It is a 2D vector graphics library, not a game engine.
+- Nape (×1): not an answer: It is a 2D physics library, not a full game engine.
+- Native File Dialog (×1): not an answer: It is a small library for opening file dialogs, not a game engine.
+- Nau (×1): **to the Inbox** as Nau Engine (heisenbug): Nau Engine is a real open-source cross-platform game engine, but very obscure.
+- Naughty Dog (×1): not an answer: It is a studio, and its internal engines have no public engine name.
+- Nazara Engine (×1): **to the Inbox** as Nazara Engine (heisenbug): Nazara Engine is a real open-source C++ game engine, but very obscure.
+- Nebula (×1): **to the Inbox** as Nebula Device (race): Nebula Device is a real game engine from Radon Labs, known mainly to engine enthusiasts.
+- Neo (×1): not an answer: No real game engine with this public name is known; the term is too generic.
+- NeoAxis (×1): **to the Inbox** as NeoAxis (leak): NeoAxis 3D Engine is a real commercial game engine, but fairly uncommon.
+- NeocoreGames (×1): not an answer: It is a game studio, not a named engine.
+- NetBSD (×1): not an answer: It is an operating system, not a game engine.
+- NetEase (×1): not an answer: It is a company, not a game engine.
+- NetHack (×1): not an answer: It is a roguelike game, not an engine.
+- Network (×1): not an answer: It is a generic term, not a named game engine.
+- Neuro Voider (×1): not an answer: It is a game, not an engine.
+- Neverwinter Nights (×1): not an answer: It is a game; its underlying engine is Aurora, not this title.
+- Neverwinter Nights 2 (×1): not an answer: It is a game, not an engine.
+- New 3DS (×1): not an answer: It is a handheld console, not a game engine.
+- New World (×1): not an answer: It is an online game, not an engine.
+- Newton Dynamics (×1): not an answer: A physics library, not a game engine.
+- Nez (×1): **to the Inbox** as Nez (heisenbug): A free open-source C# game framework often described as a game engine.
+- NiceGUI (×1): not an answer: A Python web UI framework, not a game engine.
+- Nick Gregory (×1): not an answer: A person's name, not an engine.
+- Nicktoons Unite! (×1): not an answer: A video game, not an engine.
+- Night Watch (×1): not an answer: Not a recognised game engine.
+- Nihon Falcom (×1): not an answer: A game developer company, not an engine.
+- Nintendo (×1): not an answer: A company, not an engine.
+- Nintendo 3DS (×1): not an answer: A hardware console, not an engine.
+- Nintendo DS (×1): not an answer: A hardware console, not an engine.
+- Nintendo Entertainment System (×1): not an answer: A hardware console, not an engine.
+- Nintendo Switch (×1): not an answer: A hardware console, not an engine.
+- Nintendo Switch 2 (×1): not an answer: A hardware console, not an engine.
+- No Man's Sky (×1): not an answer: A game, not an engine.
+- No Man's Sky Engine (×1): not an answer: Hello Games' in-house engine has no widely established public name.
+- Node-RED (×1): not an answer: A flow-based programming tool, not a game engine.
+- NodeEditor (×1): not an answer: A generic node-graph UI library, not a game engine.
+- Nodl (×1): not an answer: Not a recognised game engine.
+- Noita (×1): not an answer: A game, not an engine.
+- Nolla Games (×1): not an answer: A studio, not an engine.
+- Nomad Game Engine (×1): not an answer: Not confidently identified as a real named engine.
+- Nonprofits (×1): not an answer: Organisations, not an engine.
+- Northgard (×1): not an answer: A game, not an engine.
+- Northlight (×1): **to the Inbox** as Northlight Engine (leak): Remedy Entertainment's proprietary engine used for Alan Wake 2.
+- Northlight Engine (×1): already added to the Inbox earlier in this run: Remedy Entertainment's proprietary engine used for Alan Wake 2.
+- Notifications (×1): not an answer: Generic word for alerts, not a game engine.
+- Nsight (×1): not an answer: NVIDIA's profiling and debugging tool, not a game engine.
+- Nu Game Engine (×1): **to the Inbox** as Nu Game Engine (heisenbug): A real, named F# game engine (NuGameEngine) with public source, though rarely known.
+- Nuake (×1): **to the Inbox** as Nuake (heisenbug): A real open-source Quake-style C++ game engine, though obscure.
+- Nuclear Throne (×1): not an answer: A roguelike game, not an engine.
+- Nuke Nine (×1): not an answer: Not a recognised game engine.
+- Nuklear (×1): not an answer: An immediate-mode C GUI library, not a game engine.
+- Numantian Games (×1): not an answer: A studio name, not an engine.
+- Nysko Games Ltd (×1): not an answer: Not a recognised game engine.
+- OBJ GL Loader v2 (×1): not an answer: A model-loading library, not a game engine.
+- ODE (×1): not an answer: Open Dynamics Engine is a physics library, not a game engine.
+- OGL (×1): not an answer: OpenGL is a graphics API, not a game engine.
+- OGRE (×1): **to the Inbox** as OGRE (leak): The Object-Oriented Graphics Rendering Engine, a well-known real-time rendering engine used in games.
+- OIS (×1): not an answer: Object-Oriented Input System is an input library, not a game engine.
+- OSRE (×1): not an answer: Not a widely recognised named game engine.
+- Oasis (×1): **to the Inbox** as Oasis Engine (heisenbug): A real, named web 3D engine (Oasis Engine by Galacean), though not widely known.
+- Objective-C (×1): not an answer: A programming language, not a game engine.
+- Octasphere (×1): not an answer: Not a recognised game engine.
+- Octave (×1): not an answer: GNU Octave is a numerical computing environment, not a game engine.
+- OctopusKit (×1): not an answer: Not a recognised game engine.
+- Oculus Rift (×1): not an answer: A VR headset, not a game engine.
+- Offroad Legends (×1): not an answer: A racing game, not an engine.
+- Ogmo Editor (×1): not an answer: A level editor, not a game engine.
+- Ogre (×1): already added to the Inbox earlier in this run: Same as OGRE: the Object-Oriented Graphics Rendering Engine, a well-known real-time rendering engine.
+- Oimo.js (×1): not an answer: A JavaScript physics library, not a game engine.
+- Omori (×1): not an answer: It is a role-playing game, not a game engine.
+- One Night Trilogy (×1): not an answer: It is a set of board games, not a game engine.
+- Online Chess Kingdoms (×1): not an answer: It is a browser chess game, not a game engine.
+- Online Composer (×1): not an answer: It is not a known game engine.
+- Open Game Art (×1): not an answer: It is a website hosting free game assets, not an engine.
+- Open Hexagon (×1): not an answer: It is an arcade game, not a game engine.
+- Open Source Games (×1): not an answer: It is a general category, not a named engine.
+- OpenAL Soft (×1): not an answer: It is an audio library, not a game engine.
+- OpenArena (×1): not an answer: It is a free first-person shooter game, not an engine.
+- OpenBSD (×1): not an answer: It is an operating system.
+- OpenCL (×1): not an answer: It is a parallel computing API, not a game engine.
+- OpenClonk (×1): not an answer: It is a game, not a game engine.
+- OpenFL (×1): **to the Inbox** as OpenFL (race): It is a named Haxe framework for building real-time games and apps, often used as a game engine.
+- OpenGL (×1): not an answer: It is a graphics API, not a game engine.
+- OpenGL & GLSL Tutorials (×1): not an answer: It is a set of learning materials, not an engine.
+- OpenGL Mathematics (×1): not an answer: It is a maths library (GLM), not a game engine.
+- OpenGL Tutorial (×1): not an answer: It is a set of learning materials, not an engine.
+- OpenLara (×1): not an answer: It is a reimplementation of a Tomb Raider game, not an engine.
+- OpenMW (×1): **to the Inbox** as OpenMW (race): It is an open-source engine reimplementation for The Elder Scrolls III: Morrowind.
+- OpenSimulator (×1): not an answer: It is a virtual world server, not generally classed as a game engine.
+- OpenTK (×1): not an answer: It is a .NET binding for graphics APIs, not a game engine.
+- Opera 9 (×1): not an answer: It is a web browser release.
+- Operation Body Count (×1): not an answer: It is a first-person shooter game, not an engine.
+- Opposing Force (×1): not an answer: It is a Half-Life expansion game, not an engine.
+- Opus Magnum (×1): not an answer: It is a puzzle game, not an engine.
+- Orbem Studio (×1): not an answer: No known game engine by this name.
+- Oryol (×1): **to the Inbox** as Oryol (race): Oryol is a real open-source C++ game engine by floooh.
+- Oryol Example (×1): not an answer: A sample program for Oryol, not an engine.
+- Oryol Input (×1): not an answer: An input module within Oryol, not a separate engine.
+- Ossos (×1): not an answer: No known game engine by this name.
+- Other 📚 (×1): not an answer: Not a named engine.
+- Outlaws (×1): not an answer: A game title, not an engine.
+- Outline Shader (×1): not an answer: A rendering effect, not an engine.
+- Outlines w/Surface IDs (×1): not an answer: A rendering technique, not an engine.
+- Ouya (×1): not an answer: A console hardware platform, not an engine.
+- Ouzel (×1): **to the Inbox** as Ouzel (heisenbug): Ouzel is a real open-source cross-platform C++ game engine on GitHub.
+- Overgrowth (×1): not an answer: A game by Wolfire; its engine has no separate public name.
+- Overload (×1): not an answer: A game title, not a named engine.
+- Owlboy (×1): not an answer: A game title, not an engine.
+- Ozz-Animation (×1): not an answer: A skeletal animation library, not a game engine.
+- PC (×1): not an answer: A generic computer category, not an engine.
+- PC-8801 (×1): not an answer: A computer model, not an engine.
+- PC-9801 (×1): not an answer: A computer model, not an engine.
+- PCUI (×1): not an answer: PlayCanvas's UI library, not a game engine.
+- PIX (×1): not an answer: A Microsoft graphics profiler, not an engine.
+- PL_MPEG (×1): not an answer: A video decoding library, not an engine.
+- PS2 (×1): not an answer: A console, not an engine.
+- PS3 (×1): not an answer: A console, not an engine.
+- PSP (×1): not an answer: A handheld console, not an engine.
+- Palette Extractor (×1): not an answer: A generic tool concept, not a named engine.
+- Paletton (×1): not an answer: A colour-scheme tool, not a game engine.
+- Paper Bug (×1): not an answer: Not a recognised game engine.
+- Paper.js (×1): not an answer: A vector graphics library, not a game engine.
+- Papers (×1): not an answer: Not a recognised game engine.
+- Papervision3D (×1): **to the Inbox** as Papervision3D (race): A real-time 3D engine for Adobe Flash, though now obscure.
+- Par_Shapes (×1): not an answer: A C library for parametric mesh shapes, not an engine.
+- Par_Streamlines (×1): not an answer: A mesh-generation utility, not a game engine.
+- Parallel Hashmap (×1): not an answer: A C++ hash map library, not a game engine.
+- Parin (×1): not an answer: Unsure whether this is a recognised game engine.
+- Parlour (×1): not an answer: Not a recognised game engine.
+- Particle Designer (×1): not an answer: A particle effects editor tool, not a game engine.
+- Particle Tools (×1): not an answer: A generic tooling term, not a named game engine.
+- Particles (×1): not an answer: A generic effect concept, not a named game engine.
+- Particulate.js (×1): not an answer: Not a recognised game engine.
+- Partners (×1): not an answer: Not a game engine.
+- Pascal (×1): not an answer: A programming language, not a game engine.
+- Pascal Tutorials (×1): not an answer: Educational material, not a game engine.
+- Passtech Games (×1): not an answer: A studio name, not an engine.
+- Pencil.js (×1): not an answer: A canvas animation library, not a game engine.
+- Penny’s Big Breakaway (×1): not an answer: A game title, not an engine.
+- Penumbra (×1): not an answer: A game title or unrelated term, not an engine.
+- Perl (×1): not an answer: A programming language, not a game engine.
+- Permissive License (×1): not an answer: A licence category, not a game engine.
+- Phaser (×1): **to the Inbox** as Phaser (npe): A widely used open-source HTML5 2D game engine.
+- Phaser Editor 2D (×1): not an answer: An editor tool for Phaser, not an engine itself.
+- PhosphorJS (×1): not an answer: Phosphor is an icon library, not a game engine.
+- Photopea (×1): not an answer: Photopea is a browser image editor, not a game engine.
+- Physics (×1): not an answer: Generic term, not a named engine.
+- Physics engine (×1): not an answer: Generic category, not a named engine.
+- PhysicsFS (×1): not an answer: PhysicsFS is a filesystem abstraction library, not a game engine.
+- Physijs (×1): not an answer: Physijs is a physics plugin for Three.js, not a standalone game engine.
+- Pico Headers (×1): not an answer: Not a named game engine.
+- Pico-8 (×1): **to the Inbox** as PICO-8 (leak): PICO-8 is a fantasy console and real-time game development environment by Lexaloffle.
+- PicoGL.js (×1): not an answer: PicoGL.js is a WebGL 2 wrapper library, not a game engine.
+- Pirates of the Caribbean Online (×1): not an answer: This is a game, not an engine.
+- Piskel (×1): not an answer: Piskel is a pixel art editor, not a game engine.
+- PixPlant (×1): not an answer: PixPlant is a texture creation tool, not a game engine.
+- PixaTool (×1): not an answer: Not a recognised game engine.
+- Pixabay (×1): not an answer: Pixabay is a stock media website, not a game engine.
+- Pixel (×1): not an answer: Generic term, not a named engine.
+- Pixel Art (×1): not an answer: Generic art style, not a named engine.
+- Pixel Art Shaders (×1): not an answer: Generic term for shader techniques, not a named engine.
+- Pixel Dungeon (×1): not an answer: Pixel Dungeon is a roguelike game, not an engine.
+- Pixel FX (×1): not an answer: Not a recognised game engine.
+- Pixelbox.js (×1): not an answer: Not a recognised game engine.
+- Pixelorama (×1): not an answer: Pixelorama is a pixel art editor, not a game engine.
+- Pixi (×1): **to the Inbox** as PixiJS (leak): Pixi is the short name of PixiJS, a WebGL-based 2D engine often used for HTML5 games.
+- Pixi3D (×1): not an answer: Pixi3D is a 3D rendering extension for PixiJS, not a standalone game engine.
+- PixiJS (×1): already added to the Inbox earlier in this run: PixiJS is a WebGL-based 2D engine often used for HTML5 games.
+- PixiJS Sound (×1): not an answer: PixiJS Sound is an audio plugin, not a game engine.
+- Pizza Tower (×1): not an answer: A platformer game, not an engine.
+- Planck.js (×1): not an answer: A 2D physics library, not a game engine, so I'm unsure it qualifies.
+- Planescape (×1): not an answer: A game (Planescape: Torment), not an engine.
+- Planet Coaster (×1): not an answer: A game, not an engine.
+- Planet Zoo (×1): not an answer: A game, not an engine.
+- PlanetSide 2 (×1): not an answer: A game, not an engine.
+- Platforming Engine (×1): not an answer: A generic description, not a named engine.
+- Platinum Games (×1): not an answer: A studio, not an engine.
+- Play (×1): not an answer: A generic word, not a named engine.
+- PlayN (×1): **to the Inbox** as PlayN (heisenbug): A named cross-platform game development framework originally from Google.
+- PlayStation (×1): not an answer: A console brand, not an engine.
+- PlayStation 2 (×1): not an answer: A console, not an engine.
+- PlayStation 3 (×1): not an answer: A console, not an engine.
+- PlayStation 4 (×1): not an answer: A console, not an engine.
+- PlayStation 5 (×1): not an answer: A console, not an engine.
+- PlayStation Network (×1): not an answer: An online service, not an engine.
+- PlayStation Portable (×1): not an answer: A console, not an engine.
+- PlayStation Vita (×1): not an answer: A console, not an engine.
+- Playstation 3 (×1): not an answer: A console, not an engine.
+- Playstation 4 (×1): not an answer: A console, not an engine.
+- Pmndrs Market (×1): not an answer: I don't know of any such project.
+- Pmndrs Materials (×1): not an answer: I don't know of any such project.
+- Pocketwatch Games (×1): not an answer: A studio, not an engine.
+- Pokémon Go (×1): not an answer: A game, not an engine.
+- Poly Haven (×1): not an answer: An asset site, not an engine.
+- Poly Pizza (×1): not an answer: It is a website for free 3D low-poly models, not a game engine.
+- Poly-Decomp.js (×1): not an answer: It is a JavaScript polygon decomposition library used by physics engines, not an engine itself.
+- PolyPartition (×1): not an answer: It is a polygon partitioning library, not a game engine.
+- Polycode (×1): **to the Inbox** as Polycode (race): Polycode is an open-source, cross-platform real-time 3D game engine written in C++.
+- Polygon soup (×1): not an answer: It is a term for unstructured polygon collections, not a named engine.
+- Polyhedra (×1): not an answer: It is a geometry term for solids with flat faces, not a game engine.
+- Polytron (×1): not an answer: Polytron is a game studio, known for Fez, not an engine.
+- Ponder (×1): not an answer: It is not a known game engine.
+- Pool of Radiance (×1): not an answer: It is a Dungeons & Dragons video game, not an engine.
+- Popular (×1): not an answer: It is an ordinary adjective, not a game engine.
+- PortAudio (×1): not an answer: It is a cross-platform audio I/O library, not a game engine.
+- Portable File Dialogs (×1): not an answer: It is a C++ library for native file dialogs, not a game engine.
+- Portal (×1): not an answer: It is a Valve puzzle game, not an engine.
+- Positech Games (×1): not an answer: It is a game studio, not an engine.
+- Pounce Light (×1): not an answer: It is not a known game engine.
+- Preact (×1): not an answer: It is a UI library, not a game engine.
+- PreloadJS (×1): not an answer: It is an asset-loading library from CreateJS, not a game engine.
+- Prey (×1): not an answer: It is a video game title, not an engine.
+- Pricing (×1): not an answer: It is not a game engine.
+- Prison Architect (×1): not an answer: It is a management video game, not an engine.
+- Privacy (×1): not an answer: It is not a game engine.
+- ProDOS (×1): not an answer: It is an operating system for Apple II computers, not a game engine.
+- Production Line (×1): not an answer: It is not a game engine.
+- Programming (×1): not an answer: It is a general activity, not a game engine.
+- Progressive Web Apps (×1): not an answer: It is a web application pattern, not a game engine.
+- Project Outfox (×1): not an answer: It is a StepMania-derived rhythm game, not a named game engine.
+- Projects (×1): not an answer: This is a generic word, not a named game engine.
+- Proprietary (×1): not an answer: This describes a license type, not a named engine.
+- Proteus (×1): not an answer: It is known as an indie game, and I cannot confirm a named engine by this name.
+- Protobuf (×1): not an answer: Protocol Buffers is a serialization library, not a game engine.
+- Protogame (×1): not an answer: I cannot identify a real, named game engine by this name.
+- Prowl (×1): not an answer: I cannot identify a real, named game engine by this name.
+- Psrdnoise (×1): not an answer: This is a GLSL noise function, not a game engine.
+- Pts (×1): not an answer: This is an abbreviation with no matching named game engine.
+- Public Domain License (×1): not an answer: This is a license, not a game engine.
+- Pull requests (×1): not an answer: This is a GitHub feature, not a game engine.
+- Pull requests 1 (×1): not an answer: This is a GitHub feature, not a game engine.
+- Pull requests 5 (×1): not an answer: This is a GitHub feature, not a game engine.
+- Pump It Up Infinity (×1): not an answer: This is a rhythm game title, not a game engine.
+- Pump It Up Pro (×1): not an answer: This is a rhythm game title, not a game engine.
+- Pump it Up Pro (×1): not an answer: This is a rhythm game title, not a game engine.
+- PuzzleScript (×1): not an answer: It is a real engine, but it is turn-based and open-source rather than real-time or proprietary.
+- PyQt (×1): not an answer: This is a GUI toolkit binding, not a game engine.
+- PySide (×1): not an answer: This is a GUI toolkit binding, not a game engine.
+- Pygcurse (×1): not an answer: This is a text-mode terminal library, not a game engine.
+- Pyglet (×1): not an answer: It is a multimedia and windowing library, not usually classed as a game engine.
+- Pyre (×1): not an answer: This is a game title, not a game engine.
+- Pyrogenesis (×1): **to the Inbox** as Pyrogenesis (race): It is the real-time strategy engine developed by Wildfire Games for 0 A.D.
+- Python (×1): not an answer: This is a programming language, not a game engine.
+- Python.org (×1): not an answer: This is a website, not a game engine.
+- Pyxel (×1): **to the Inbox** as Pyxel (race): Pyxel is a real retro-style game engine for Python, though fairly obscure.
+- QB64 (×1): not an answer: QB64 is a BASIC compiler and IDE, not a game engine.
+- QICI Engine (×1): not an answer: I can't confirm a real, public game engine by this name.
+- QML (×1): not an answer: QML is a Qt UI markup language, not a game engine.
+- QNanoPainter (×1): not an answer: I can't confirm a real, public game engine by this name.
+- QOI (×1): not an answer: QOI is an image file format, not a game engine.
+- Qt (×1): not an answer: Qt is an application and UI framework, not a game engine.
+- Qu3e (×1): not an answer: Qu3e is a small physics engine, not a game engine.
+- Quadrilateral Cowboy (×1): not an answer: Quadrilateral Cowboy is a game, not an engine.
+- Quake (×1): **to the Inbox** as Quake (npe): The Quake engine from id Software is a well-known named game engine.
+- Quake 4 (×1): not an answer: Quake 4 is a game, not an engine.
+- Quake Engines (×1): the model's name 'Quake Engine' is already in the bank: This refers to the id Software Quake engine lineage, which is a named game engine family.
+- Quake II (×1): not an answer: Quake II is a game, not an engine.
+- Quake III Arena (×1): not an answer: Quake III Arena is a game, not an engine.
+- Quake Live (×1): not an answer: Quake Live is a game, not an engine.
+- QuakeC (×1): not an answer: QuakeC is a scripting language for Quake, not an engine.
+- Quantic Dreams (×1): not an answer: Quantic Dream is a game studio, not an engine.
+- Quantum Break (×1): not an answer: Quantum Break is a game, not an engine.
+- Quaternius (×1): not an answer: Quaternius is a creator of free 3D assets, not an engine.
+- Qubicle (×1): not an answer: Qubicle is voxel modeling software, not a game engine.
+- QuickJS (×1): not an answer: QuickJS is a JavaScript engine, not a game engine.
+- QuickQanava (×1): not an answer: QuickQanava is a Qt graph visualization library, not a game engine.
+- RB Whitaker's Wiki (×1): not an answer: This is a wiki about the Ruby-based game engine, not an engine itself.
+- RC-Dock (×1): not an answer: RC-Dock is a docking UI library, not a game engine.
+- README (×1): not an answer: README is a documentation file, not a game engine.
+- README.md (×1): not an answer: A documentation filename, not a game engine.
+- REDEngine 3 (×1): **to the Inbox** as REDengine 3 (leak): CD Projekt RED's proprietary engine behind The Witcher 3 and Cyberpunk 2077.
+- RGFW (×1): not an answer: A single-header windowing library, not a game engine.
+- RPG in a Box (×1): not an answer: Unsure whether it is a named game engine rather than a tool or product.
+- RTTR (×1): not an answer: A game title (Return to the Rails), not an engine.
+- Radiant (×1): not an answer: A level editor (GtkRadiant), not a real-time game engine.
+- Radical Fish Games (×1): not an answer: A studio name, not an engine.
+- Randall Foster (×1): not an answer: A person, not an engine.
+- Randy Gaul (×1): not an answer: A person, not an engine.
+- RapidJSON (×1): not an answer: A JSON parsing library, not a game engine.
+- Rapier (×1): not an answer: A physics library, not a full game engine.
+- Raspberry Pi (×1): not an answer: A hardware computer, not an engine.
+- RavEngine (×1): **to the Inbox** as RavEngine (heisenbug): A real open-source C++ game engine.
+- Rayman Legends (×1): not an answer: A game title, not an engine.
+- Rayman Origins (×1): not an answer: A game title, not an engine.
+- Raymath (×1): not an answer: A math header for raylib, not an engine.
+- Razix Engine (×1): **to the Inbox** as Razix Engine (heisenbug): A real open-source game engine.
+- Re-Logic (×1): not an answer: A studio name (Terraria developer), not an engine.
+- React (×1): not an answer: A UI library, not a game engine.
+- React Mosaic (×1): not an answer: A UI component library, not a game engine.
+- React Native (×1): not an answer: A mobile app framework, not a game engine.
+- React-Spring (×1): not an answer: An animation library, not a game engine.
+- ReactPhysics3D (×1): not an answer: A physics library, not a full game engine.
+- Readme (×1): not an answer: A documentation filename, not an engine.
+- Ready At Dawn (×1): not an answer: A studio name, not an engine.
+- Real-Time Rendering (×1): not an answer: It is a reference book on rendering techniques, not an engine.
+- RealmForge (×1): not an answer: Not a recognised public game engine, so unsure.
+- Rebel Galaxy (×1): not an answer: It is a space game, not an engine.
+- Rebel Galaxy Outlaw (×1): not an answer: It is a space game, not an engine.
+- Rebellion Developments (×1): not an answer: It is a studio, not an engine.
+- Recast & Detour (×1): not an answer: It is a navigation mesh toolkit, not a game engine.
+- Red (×1): not an answer: Not a named engine.
+- RedGL (×1): **to the Inbox** as RedGL (heisenbug): It is a real JavaScript WebGL 3D engine, though it is rare for players to name it.
+- Redneck Rampage (×1): not an answer: It is a game, though it runs on the Build engine.
+- Reflect (×1): not an answer: Not a named game engine.
+- Regl (×1): not an answer: It is a functional WebGL library, not a game engine.
+- Reload (×1): not an answer: Not a named engine.
+- Remedy (×1): not an answer: It is a studio name, not an engine.
+- Remnant of Naezith (×1): not an answer: It is a game, not an engine.
+- Remotion (×1): not an answer: It is a React video framework, not a game engine.
+- RenderDoc (×1): not an answer: It is a graphics debugger, not an engine.
+- Rendering (×1): not an answer: A generic term, not a named engine.
+- Renowned Explorers (×1): not an answer: It is a game, not an engine.
+- Renzora Engine (×1): not an answer: Unsure whether this is a real public engine.
+- Report repository (×1): not an answer: Not a game engine.
+- Resource center (×1): not an answer: Not a game engine.
+- Rete.js (×1): not an answer: It is a node editor framework, not a game engine.
+- Retro Engine (×1): not an answer: Unsure whether this is a real public engine.
+- Ricochet (×1): not an answer: It is a game, not an engine.
+- Riot Games (×1): not an answer: It is a studio, not an engine.
+- RmlUi (×1): not an answer: A C++ UI library for games, not a game engine.
+- Rockstar (×1): not an answer: A studio name; its RAGE engine is not named Rockstar.
+- Rogue Legacy (×1): not an answer: A game, not an engine.
+- Roku (×1): not an answer: A streaming platform, not a game engine.
+- Role-playing game creation system (×1): not an answer: A generic description, not a named engine.
+- RollerCoaster Tycoon 3 (×1): not an answer: A game, not an engine.
+- RoniTech Engine (×1): not an answer: I cannot confirm it is a real, named engine.
+- Ronimo Games (×1): not an answer: A studio, not an engine.
+- Ronja Tutorials (×1): not an answer: A tutorial site for Unity shaders, not an engine.
+- Rootex (×1): **to the Inbox** as Rootex (heisenbug): An open-source C++ game engine, though very few players would know it.
+- Ruby (×1): not an answer: A programming language, not a game engine.
+- Ruby 2D (×1): **to the Inbox** as Ruby2D (race): A Ruby framework for making 2D games, rarely thought of as an engine.
+- Ruby on Rails (×1): not an answer: A web framework, not a game engine.
+- Runic Games (×1): not an answer: A studio, not an engine.
+- Running with Rifles (×1): not an answer: A game, not an engine.
+- Rust (×1): not an answer: A programming language or a game, not an engine.
+- Rusted Warfare (×1): not an answer: A game, not an engine.
+- SDF Mesh Generation (×1): not an answer: A technique, not a named engine.
+- SDK (×1): not an answer: A generic term, not a named engine.
+- SDL (×1): not an answer: A multimedia library, not an engine.
+- SDL_mixer (×1): not an answer: An audio library, not an engine.
+- SFML (×1): not an answer: A multimedia library, not an engine.
+- SHADERed (×1): not an answer: A shader editor, not an engine.
+- SPARTAN (×1): not an answer: I cannot confirm it is a named game engine.
+- SSI's (×1): not an answer: A studio name, not an engine.
+- SWGPU (×1): not an answer: It is a Star Wars Galaxies server emulator project, not a game engine.
+- Salt and Sanctuary (×1): not an answer: It is a game, not an engine.
+- Samples (×1): not an answer: It is a generic word, not a named engine.
+- Samsung Smart TV (×1): not an answer: It is a TV platform, not a game engine.
+- Sang-Froid (×1): not an answer: It is a game, not an engine.
+- Santa Monica Studio (×1): not an answer: It is a studio, and it has no publicly named engine.
+- Scene.js (×1): not an answer: It is a general WebGL scene-graph library, not a real-time game engine.
+- Schmetterling (×1): not an answer: It is the German word for butterfly, not an engine.
+- ScourgeBringer (×1): not an answer: It is a game, not an engine.
+- Scrap Mechanic (×1): not an answer: It is a game, not an engine.
+- Scratchapixel (×1): not an answer: It is an educational computer-graphics website, not an engine.
+- Scrawl-canvas (×1): not an answer: It is a JavaScript canvas library, not a real-time game engine.
+- Scripting (×1): not an answer: It is a generic term, not a named engine.
+- Scriptorium (×1): not an answer: It is not a known game engine.
+- ScummVM (×1): **to the Inbox** as ScummVM (leak): It is a runtime that reimplements the SCUMM and other classic adventure-game engines, so it is a named game-engine project.
+- Seam-aware Decimater (×1): not an answer: It is a mesh simplification algorithm, not an engine.
+- Sean Barrett (×1): not an answer: It is a person, the developer of the stb libraries, not an engine.
+- Security (×1): not an answer: It is a generic word, not an engine.
+- Security and quality (×1): not an answer: It is a generic phrase, not an engine.
+- See all industries (×1): not an answer: It is interface text, not an engine.
+- Sega Genesis (×1): not an answer: It is a console, not a game engine.
+- Sega Mega-CD (×1): not an answer: It is a console add-on, not a game engine.
+- Serious Sam (×1): not an answer: It is a game series; its engine is the Serious Engine, which was not named.
+- Severed (×1): not an answer: It is a game, not an engine.
+- Shade (×1): not an answer: It is 3D modelling software and not a known game engine.
+- Shader Park (×1): not an answer: A JavaScript library for writing shaders, not a game engine.
+- Shader Survival Guide (×1): not an answer: A learning resource about shaders, not an engine.
+- Shaders (×1): not an answer: A generic graphics concept, not a named engine.
+- Shadertoy (×1): not an answer: A website for sharing shader programs, not a game engine.
+- Shadow Mapping (×1): not an answer: A rendering technique, not an engine.
+- Shadow Warrior (×1): not an answer: A video game title, not an engine.
+- Shiro Games (×1): not an answer: A game studio, not an engine.
+- Shoes (×1): not an answer: A Ruby GUI toolkit, not a game engine.
+- SiN (×1): not an answer: A video game title, not an engine.
+- Sight & Light (×1): not an answer: Not a recognised game engine.
+- Sign up (×1): not an answer: Not an engine; an everyday phrase.
+- Signed Distance Fields (×1): not an answer: A rendering technique, not an engine.
+- Silk.NET (×1): not an answer: A .NET binding library for graphics APIs, not a game engine.
+- Simplex 3D Noise (×1): not an answer: A noise function, not an engine.
+- Simulation Starter Kit (×1): not an answer: Not a recognised game engine.
+- Single-file Libs (×1): not an answer: A generic term for single-header libraries, not a named engine.
+- Sins of a Dark Age (×1): not an answer: A video game title, not an engine.
+- Sins of a Solar Empire (×1): not an answer: A video game title, not an engine.
+- Sintel The Game (×1): not an answer: A video game, not an engine.
+- Sketch Three.js (×1): not an answer: A tool for prototyping Three.js scenes, not a game engine.
+- Sketchbook (×1): not an answer: A drawing application, not a game engine.
+- Sketchfab (×1): not an answer: A 3D model hosting platform, not an engine.
+- Sketchy Outling (×1): not an answer: Not a recognised name for anything.
+- Skia (×1): not an answer: A 2D graphics library, not a game engine.
+- Skin Deep (×1): not an answer: A video game title, not an engine.
+- Skip to content (×1): not an answer: A web page link label, not a game engine.
+- Skullgirls (×1): not an answer: A fighting game, not an engine.
+- Skulls of the Shogun (×1): not an answer: A game, not an engine.
+- Skylanders (×1): not an answer: A game franchise, not an engine.
+- Skylicht (×1): **to the Inbox** as Skylicht Engine (race): Skylicht Engine is a real open-source 3D game engine, though it is fairly obscure.
+- Skylicht Engine (×1): already added to the Inbox earlier in this run: Skylicht Engine is a real open-source 3D game engine, though it is fairly obscure.
+- Slay the Spire (×1): not an answer: A roguelike deckbuilding game, not an engine.
+- Slay the Spire II (×1): not an answer: A game, not an engine.
+- Slingshot (×1): not an answer: Not a known game engine; unsure.
+- Slint (×1): not an answer: A UI toolkit, not a game engine.
+- Slug (×1): not an answer: A GPU text-rendering library, not a game engine.
+- Small and medium teams (×1): not an answer: A phrase about team size, not an engine.
+- Smartphones (×1): not an answer: A device category, not an engine.
+- Smear FX (×1): not an answer: A visual effect, not an engine.
+- Snowkit (×1): not an answer: A multimedia framework, and unsure whether it counts as a game engine.
+- SoLoud (×1): not an answer: An audio library, not a game engine.
+- Socket.io (×1): not an answer: A networking library, not a game engine.
+- Soft Particles (×1): not an answer: A rendering technique, not an engine.
+- Software fork (×1): not an answer: A version-control concept, not an engine.
+- Sokol (×1): not an answer: A set of cross-platform C helper libraries, not a game engine.
+- Sokol Gamepad (×1): not an answer: A single library in the Sokol set, not a game engine.
+- Sokol Gfx (×1): not an answer: A graphics library, not a game engine.
+- Sokol Graphics Painter (×1): not an answer: Not a recognised game engine.
+- Solaris (×1): not an answer: Known as an operating system, not a game engine.
+- Soma (×1): not an answer: A game by Frictional Games, not an engine.
+- Sonant-X (×1): not an answer: It is a chiptune music synthesizer and tracker, not a game engine.
+- Sonic Heroes (×1): not an answer: It is a video game, not an engine.
+- Sonic Mania (×1): not an answer: It is a video game, not an engine.
+- Sound Box (×1): not an answer: It is not a known game engine.
+- SoundJS (×1): not an answer: It is a web audio library, not a game engine.
+- Soundimage (×1): not an answer: It is an adaptive game music tool, not a game engine.
+- Soundsnap (×1): not an answer: It is a sound effects library website, not an engine.
+- South Park (×1): not an answer: It is a TV show and franchise, not an engine.
+- Space Engineers (×1): not an answer: It is a video game, not an engine.
+- SpaceChem (×1): not an answer: It is a puzzle video game, not an engine.
+- Sparkler (×1): not an answer: It is not a known game engine.
+- Spartan Engine (×1): **to the Inbox** as Spartan Engine (race): It is an open-source real-time game engine by Panos Zygomalas, though niche.
+- Spdlog (×1): not an answer: It is a C++ logging library, not a game engine.
+- Specialty (×1): not an answer: It is not a game engine.
+- Specialty Topics (×1): not an answer: It is not a game engine.
+- Spelljammer (×1): not an answer: It is a Dungeons & Dragons setting, not an engine.
+- SpessaSynth (×1): not an answer: It is a JavaScript software synthesizer, not a game engine.
+- Spheres (×1): not an answer: It is not a known game engine.
+- Spider-Man (×1): not an answer: It is a superhero franchise and video games, not an engine.
+- Spider-Man 2 (×1): not an answer: It is a video game, not an engine.
+- Spine (×1): not an answer: It is a 2D skeletal animation tool and runtime, not a game engine.
+- Spine-Hx (×1): not an answer: It is not a known game engine.
+- SpongeBob SquarePants (×1): not an answer: It is a cartoon franchise, not an engine.
+- Sprite Fusion (×1): not an answer: It is a Unity tilemap tool, not a game engine.
+- Sprite Illuminator (×1): not an answer: It is not a known game engine.
+- SpriteKit Physics (×1): not an answer: It is a physics subsystem of Apple's SpriteKit framework, not a game engine itself.
+- Square Enix (×1): not an answer: It is a game publisher and developer, not an engine.
+- Squid (×1): not an answer: It is not a game engine.
+- Squirrel (×1): not an answer: It is a scripting language used in games, not a game engine.
+- Stage.js (×1): not an answer: It is a JavaScript rendering library and I am unsure it qualifies as a real-time game engine.
+- Star 1.5k (×1): not an answer: It is not a named engine.
+- Star 166 (×1): not an answer: It is not a named engine.
+- Star 280 (×1): not an answer: It is not a named engine.
+- Star Wars (×1): not an answer: It is a media franchise, not an engine.
+- Star Wars Outlaws (×1): not an answer: It is a game, not an engine.
+- Starbound (×1): not an answer: It is a game, not an engine.
+- Stardew Valley (×1): not an answer: It is a game, not an engine.
+- Starling (×1): **to the Inbox** as Starling (race): Starling is a real, named GPU-accelerated 2D game framework for Flash and AIR, used to build real-time games.
+- Starling Framework (×1): the model's name 'Starling' is **in the Inbox only: still rejected in play**: This is the same real, named Starling 2D game framework for Flash and AIR.
+- Startups (×1): not an answer: It is a generic term, not an engine.
+- Status (×1): not an answer: It is a generic word, not an engine.
+- Steam (×1): not an answer: It is Valve's distribution platform, not a game engine.
+- Steam Audio (×1): not an answer: It is Valve's spatial audio SDK, not a game engine.
+- SteamWrap (×1): not an answer: I cannot verify it as a named game engine.
+- StepManiaX (×1): not an answer: It is a rhythm game and cabinet, not an engine.
+- Storm3D (×1): not an answer: I am unsure of its status as a named, public game engine.
+- StratusGFX (×1): not an answer: I cannot verify it as a named game engine.
+- Streets of Rage 4 (×1): not an answer: It is a game, not an engine.
+- Strife (×1): not an answer: It is a game, not an engine.
+- Struct Vec (×1): not an answer: It is a programming construct, not a game engine.
+- Subdivision Surfaces (×1): not an answer: A geometric modelling technique, not a game engine.
+- Subnautica (×1): not an answer: A video game, not an engine.
+- Sucker Punch (×1): not an answer: A game studio, not an engine.
+- Super 3D Noah's Ark (×1): not an answer: A video game, not an engine.
+- Super Cloudbuilt (×1): not an answer: A video game, not an engine.
+- Super Columbine Massacre RPG! (×1): not an answer: A video game, not an engine.
+- Super Famicom (×1): not an answer: A games console, not an engine.
+- Super Hexagon (×1): not an answer: A video game, not an engine.
+- Super Meat Boy (×1): not an answer: A video game, not an engine.
+- Supergiant Games (×1): not an answer: A game studio, not an engine.
+- Superpowers (×1): not an answer: Not a recognised named game engine.
+- Surviving Mars (×1): not an answer: A video game, not an engine.
+- Svelte (×1): not an answer: A web UI framework and compiler, not a game engine.
+- Sven Co-op (×1): not an answer: A multiplayer modification for Half-Life, not an engine.
+- Swift (×1): not an answer: A programming language, not a game engine.
+- SwiftUI (×1): not an answer: An Apple UI framework, not a game engine.
+- SwissGL (×1): not an answer: A small WebGL helper library, not a game engine.
+- Sword and Sorcery EP (×1): not an answer: Not a recognised named game engine.
+- Syberia (×1): not an answer: A video game, not an engine.
+- Symmetric Shadowcasting (×1): not an answer: A field-of-view algorithm, not an engine.
+- System 3 (×1): not an answer: A game studio, not an engine.
+- System Shock 2 (×1): not an answer: A video game, not an engine.
+- TES Adventures (×1): not an answer: Not a recognised named game engine.
+- TES Legends (×1): not an answer: A video game, not an engine.
+- THREEx (×1): not an answer: A Three.js helper library, not a game engine.
+- TIC-80 (×1): **to the Inbox** as TIC-80 (race): TIC-80 is a named open-source fantasy console and game-making engine, though few players would think of it.
+- TIOBE Index (×1): not an answer: TIOBE Index is a programming-language popularity ranking, not a game engine.
+- TOSHI (×1): not an answer: No known game engine by this name.
+- TWGL (×1): not an answer: TWGL is a WebGL helper library, not a game engine.
+- Tags (×1): not an answer: Tags is a generic word, not a game engine.
+- Take On Mars (×1): not an answer: Take On Mars is a game, not an engine.
+- Tao (×1): not an answer: Tao is a .NET physics wrapper, not a named game engine, and I am unsure.
+- Taro (×1): not an answer: Taro is a multi-platform app framework, not a game engine.
+- Tauri (×1): not an answer: Tauri is a desktop app framework, not a game engine.
+- Team Fortress 2 (×1): not an answer: Team Fortress 2 is a game, not an engine.
+- Team Fortress Classic (×1): not an answer: Team Fortress Classic is a game, not an engine.
+- Team Meat (×1): not an answer: Team Meat is a developer, not an engine.
+- Teardown (×1): not an answer: Teardown is a game, and its engine has no widely known public name.
+- Techland (×1): not an answer: Techland is a studio, not an engine.
+- TeeWorlds (×1): not an answer: Teeworlds is a 2D multiplayer game, not an engine.
+- Telltale Engine and (×1): not an answer: The entry is incomplete and does not name an engine.
+- Telltale Engine and Toolset (×1): not an answer: Telltale's internal engine is publicly called Telltale Tool, so this is not its usual name.
+- Terms (×1): not an answer: Terms is a generic word, not a game engine.
+- Terra Forge 3D (×1): not an answer: No known game engine by this name, and I am unsure.
+- Terraria (×1): not an answer: Terraria is a game, not an engine.
+- Terrible Toybox (×1): not an answer: Terrible Toybox is a game studio, not an engine.
+- Terry Cavanagh (×1): not an answer: Terry Cavanagh is a person, not an engine.
+- Testbed (×1): not an answer: Testbed is a generic term, not a named game engine.
+- TexaTool (×1): not an answer: TexaTool is a texture tool, not a game engine.
+- Texgen.js (×1): not an answer: Texgen.js is a texture generation library, not a game engine.
+- Texture Packer (×1): not an answer: It is a sprite-sheet packing tool, not a game engine.
+- The Binding of Isaac (×1): not an answer: It is a game, not an engine.
+- The Danger Zone (×1): not an answer: It is a game title, not an engine.
+- The Elder Scrolls V (×1): not an answer: It is a game (Skyrim), not an engine.
+- The End Is Nigh (×1): not an answer: It is a game, not an engine.
+- The Evil Within (×1): not an answer: It is a game, not an engine.
+- The Forest (×1): not an answer: It is a game, not an engine.
+- The Incredibles (×1): not an answer: It is a film and game title, not an engine.
+- The Lab (×1): not an answer: It is a Valve game, not an engine.
+- The Riftbreaker (×1): not an answer: It is a game, not an engine.
+- The Showdown Effect (×1): not an answer: It is a game, not an engine.
+- The SpongeBob SquarePants Movie (×1): not an answer: It is a film and its tie-in games, not an engine.
+- The Temple of No (×1): not an answer: It is a game, not an engine.
+- The Terminator (×1): not an answer: It is a film and game franchise, not an engine.
+- The Walking Dead (×1): not an answer: It is a game and TV franchise, not an engine.
+- The White Chamber (×1): not an answer: It is a game, not an engine.
+- The Witcher 2 (×1): not an answer: It is a game, not an engine.
+- The Witcher 3 (×1): not an answer: It is a game, not an engine.
+- The Witness (×1): not an answer: It is a game, not an engine.
+- The ryg blog (×1): not an answer: It is a blog by Fabian Giesen, not an engine.
+- Theatre (×1): not an answer: It is a generic word, not a named engine.
+- Thekla Atlas (×1): not an answer: It is a UV texture-atlas library, not a game engine.
+- Thekla Inc (×1): not an answer: It is a company, not an engine.
+- They Are Billions (×1): not an answer: It is a game, not an engine.
+- Thief (×1): not an answer: It is a game, not an engine, though it ran on the Dark Engine.
+- Thief II (×1): not an answer: A game, not an engine; its engine is the Dark Engine.
+- Thimbleweed Park (×1): not an answer: A point-and-click adventure game, not an engine.
+- ThinMatrix (×1): not an answer: A tutorial channel and personal brand, not a widely recognised named engine.
+- ThingJS (×1): not an answer: Not a confidently identified named game engine.
+- Thomas Happ (×1): not an answer: A person's name, not an engine.
+- Three.js (×1): **to the Inbox** as Three.js (npe): A widely used real-time 3D JavaScript engine for the web, often called a game engine.
+- Three.js Bookshelf (×1): not an answer: A book or resource about Three.js, not an engine.
+- Three.js Journey (×1): not an answer: A course about Three.js, not an engine.
+- Three.js Manual (×1): not an answer: Documentation for Three.js, not an engine.
+- Threepp (×1): not an answer: A C++ port of a rendering library, not clearly a game engine.
+- Threlte (×1): not an answer: A Svelte wrapper for Three.js, a framework rather than a game engine.
+- Thumper (×1): not an answer: A rhythm game, not an engine.
+- Thunder (×1): not an answer: Not a confidently identified named game engine.
+- Tiger Engine (×1): not an answer: Not a confidently identified named game engine.
+- Tiled (×1): not an answer: A tile map editor, not an engine.
+- Tilemap Editors (×1): not an answer: A generic category of tools, not a named engine.
+- Tilengine (×1): **to the Inbox** as Tilengine (heisenbug): A real, named 2D retro graphics engine for C and Python.
+- Tiling (×1): not an answer: A generic term, not an engine.
+- TimelineFX (×1): not an answer: A particle effects library, not a game engine.
+- Timelines (×1): not an answer: A generic term, not an engine.
+- Timespinner (×1): not an answer: A game, not an engine.
+- Tiny Glade (×1): not an answer: A game, not an engine.
+- Tiny Tools (×1): not an answer: Not a recognised named game engine.
+- TinyDNG (×1): not an answer: An image-format library, not a game engine.
+- TinyEXR (×1): not an answer: An image-format library, not a game engine.
+- TinyGLTF (×1): not an answer: A glTF loader library, not a game engine.
+- TinyOBJLoader (×1): not an answer: An OBJ loader library, not a game engine.
+- TinyXML-2 (×1): not an answer: An XML parser library, not a game engine.
+- Titan Engine (×1): not an answer: Too unsure of a specific, well-known named engine to accept.
+- Tizen (×1): not an answer: An operating system, not a game engine.
+- To the Moon (×1): not an answer: A game, not an engine.
+- Tochlight II (×1): not an answer: A misspelling of Torchlight II, which is a game, not an engine.
+- Tolga Ay (×1): not an answer: A person's name, not an engine.
+- Tom Clancy's The Division (×1): not an answer: A game, not an engine.
+- Tone.js (×1): not an answer: A web audio framework, not a game engine.
+- Tools / Software (×1): not an answer: A generic phrase, not a named engine.
+- Toolset (×1): not an answer: A generic word, not a named engine.
+- Toontown Online (×1): not an answer: An MMO game, not an engine.
+- Tooth and Tail (×1): not an answer: A game, not an engine.
+- Top Free Game Assets (×1): not an answer: An asset store/site, not an engine.
+- Torchlight (×1): not an answer: A game series with no widely known public engine name.
+- Torque (×1): **to the Inbox** as Torque (leak): Torque Game Engine was a real, named real-time engine from GarageGames.
+- TowerFall (×1): not an answer: A game, not an engine.
+- TowerFall Ascension (×1): not an answer: A game, not an engine.
+- Tracy Profiler (×1): not an answer: A profiler tool, not a game engine.
+- Training (×1): not an answer: A generic word, not a named engine.
+- Traktor (×1): not an answer: DJ software, not a game engine.
+- Transistor (×1): not an answer: A game, not an engine.
+- Transparency (×1): not an answer: A generic word, not a named engine.
+- TrenchBroom (×1): not an answer: A level editor, not a game engine.
+- Trending repos (×1): not an answer: A GitHub web page, not a game engine.
+- Treyarch (×1): not an answer: A studio that makes games, not an engine.
+- Treyarch NGL (×1): not an answer: No publicly known named engine by this name.
+- Tribes (×1): **to the Inbox** as Tribes Engine (race): Dynamix's proprietary engine for the Tribes series, which later became the basis of Torque.
+- Tribes 2 (×1): the model's name 'Torque Game Engine' is already in the bank: The Tribes 2 engine was released as the Torque Game Engine.
+- Tribute Games (×1): not an answer: A game studio, not an engine.
+- Trimesh2 (×1): not an answer: A C++ mesh-processing library, not a game engine.
+- Troika JS (×1): not an answer: A Three.js text-rendering library, not a game engine.
+- Trust Center (×1): not an answer: Not a game engine.
+- Tsukihime (×1): not an answer: A visual novel, not an engine.
+- Tungsten (×1): not an answer: No well-known game engine by this name.
+- Turbo Badger (×1): not an answer: A UI toolkit, not a game engine.
+- TurboGrafx-16 (×1): not an answer: A games console, not an engine.
+- Turso3d (×1): **to the Inbox** as Turso3D (heisenbug): A real open-source C++ game engine by Lasse Öörni.
+- Tutorial (×1): not an answer: Not a game engine.
+- Tutorials (×1): not an answer: Not a game engine.
+- Tweakpane (×1): not an answer: A debugging UI library, not a game engine.
+- Tween.js (×1): not an answer: An animation tweening library, not a game engine.
+- TweenJS (×1): not an answer: An animation tweening library, not a game engine.
+- Tweeny (×1): not an answer: A C++ tweening library, not a game engine.
+- Two (×1): not an answer: Not a game engine.
+- Two Mammoths (×1): not an answer: A game studio, not an engine.
+- Two.js (×1): not an answer: A 2D drawing library, not a game engine.
+- TypeScript (×1): not an answer: A programming language, not a game engine.
+- U3D (×1): the model's name 'Unity' is already in the bank: Common shorthand for Unity3D, the Unity game engine.
+- UPBGE (×1): **to the Inbox** as UPBGE (heisenbug): Open-source fork of the Blender Game Engine, a real named game engine.
+- UVAtlas (×1): not an answer: Microsoft texture-atlas library, not a game engine.
+- UWP (×1): not an answer: Universal Windows Platform, an application platform rather than an engine.
+- Ubisoft (×1): not an answer: A game publisher, not an engine.
+- Ubisoft Technology (×1): not an answer: Vague umbrella term for Ubisoft's tools, not a single named engine.
+- Ubuntu (×1): not an answer: Linux operating system, not a game engine.
+- Ultima VII (×1): not an answer: A video game, not an engine.
+- Ultralight (×1): not an answer: Lightweight HTML renderer for UI, not a real-time game engine.
+- Umineko When They Cry (×1): not an answer: A visual novel, not an engine.
+- UnEpic (×1): not an answer: A video game, not an engine.
+- Unbound (×1): not an answer: A video game, not an engine.
+- Undertale (×1): not an answer: A video game, not an engine.
+- Unity Tutorial (×1): not an answer: Refers to educational material, not a named engine.
+- Unity Web Player (×1): not an answer: A browser plugin for running Unity content, not an engine itself.
+- Unlicense (×1): not an answer: A software license, not an engine.
+- Uno (×1): not an answer: A card game, not an engine.
+- Unreal series (×1): the model's name 'Unreal Engine' is already in the bank: Refers to the Unreal Engine family, a real named game engine.
+- UnrealScript (×1): not an answer: A scripting language for Unreal Engine, not an engine.
+- Until Dawn (×1): not an answer: A video game, not an engine.
+- UntoldEngine (×1): **to the Inbox** as UntoldEngine (heisenbug): Real open-source 3D game engine on GitHub.
+- Upaya (×1): not an answer: A Unity utility library, not a standalone engine.
+- Urban Terror (×1): not an answer: A Quake III mod, not an engine.
+- Urho3D (×1): **to the Inbox** as Urho3D (race): Real open-source game engine written in C++.
+- V-HACD (×1): not an answer: A convex decomposition library, not an engine.
+- V-Play Game Engine (×1): **to the Inbox** as V-Play (leak): Real cross-platform game engine sold as V-Play.
+- VA-11 Hall-A (×1): not an answer: A cyberpunk bartender video game, not a game engine.
+- VBScript (×1): not an answer: A scripting language, not a game engine.
+- VNovels (×1): not an answer: Not a recognised game engine; unsure.
+- VPL (×1): not an answer: A visual programming language, not a game engine.
+- VRAGE (×1): **to the Inbox** as VRAGE (race): Keen Software House's proprietary engine used for Space Engineers.
+- Vagante (×1): not an answer: A roguelike game, not a game engine.
+- Valiant Hearts (×1): not an answer: A Ubisoft adventure game, not a game engine.
+- Valorant (×1): not an answer: A Riot Games shooter, not a game engine.
+- Valve (×1): not an answer: A game company, not a game engine.
+- Valve Corp (×1): not an answer: A game company, not a game engine.
+- Valve Software (×1): not an answer: A game company, not a game engine.
+- Valve Source SDK (×1): the model's name 'Source' is already in the bank: Valve's Source SDK refers to the Source engine, a real proprietary engine.
+- Vampire Survivors (×1): not an answer: A roguelike game, not a game engine.
+- Vec Maker (×1): not an answer: Not a recognised game engine.
+- Vectarine (×1): **to the Inbox** as Vectarine (race): A free open-source 2D game engine.
+- Vector Editors (×1): not an answer: A category of graphics software, not a game engine.
+- Velcro Physics (×1): not an answer: A physics library, not a complete game engine.
+- Veldrid (×1): not an answer: A graphics abstraction library, not a game engine.
+- VellumUI (×1): not an answer: Not a recognised game engine.
+- Verly.js (×1): not an answer: Not a recognised game engine.
+- Vertext (×1): not an answer: Not a recognised game engine.
+- Vicarious Visions Alchemy (×1): not an answer: Unsure whether this is a recognised named engine.
+- Video Game Assets (×1): not an answer: A generic asset category, not a game engine.
+- View all files (×1): not an answer: A file-browser phrase, not a game engine.
+- Villa Gorilla (×1): not an answer: Not a recognised game engine.
+- Virtools 2.5 (×1): the model's name 'Virtools' is already in the bank: Virtools was a commercial 3D real-time engine from Dassault Systèmes; the version number doesn't change the engine.
+- VisUI (×1): not an answer: VisUI is a UI widget library for libGDX, not a game engine.
+- Visionaire Studio (×1): **to the Inbox** as Visionaire Studio (heisenbug): Visionaire Studio is a named engine for adventure games.
+- Visual Basic (×1): not an answer: Visual Basic is a programming language and IDE, not a game engine.
+- Visual Programming (×1): not an answer: Visual programming is a generic concept, not a named engine.
+- Visual Script (×1): not an answer: Visual script is a generic concept, not a named engine.
+- Visual Script Engine (×1): not an answer: This is a generic description, not a specific named engine.
+- Visual Scripting (×1): not an answer: Visual scripting is a generic concept, not a named engine.
+- Visual scripting (×1): not an answer: Visual scripting is a generic concept, not a named engine.
+- Vittorio Romeo (×1): not an answer: Vittorio Romeo is a person, a C++ developer, not an engine.
+- Voxel (×1): not an answer: A voxel is a volumetric pixel concept, not an engine.
+- Vue (×1): not an answer: Vue is a web JavaScript framework, not a game engine.
+- Vulkan (×1): not an answer: Vulkan is a graphics API from Khronos, not a game engine.
+- Vulkan Tutorial (×1): not an answer: Vulkan Tutorial is a learning website, not an engine.
+- Vulkan2D (×1): not an answer: Not a recognised named game engine.
+- Vulkano (×1): not an answer: Vulkano is a Rust wrapper for Vulkan, not a game engine.
+- W3 Schools (×1): not an answer: W3Schools is a web tutorial site, not an engine.
+- WTFPL (×1): not an answer: WTFPL is a software license, not an engine.
+- Wandersong (×1): not an answer: Wandersong is a game, not an engine.
+- War of the Roses (×1): not an answer: War of the Roses is a game, not an engine.
+- War of the Vikings (×1): not an answer: War of the Vikings is a game, not an engine.
+- Wargroove (×1): not an answer: Wargroove is a game, not an engine.
+- Warhammer (×1): not an answer: Warhammer is a tabletop wargame franchise, not an engine.
+- Warhammer 40,000 (×1): not an answer: Warhammer 40,000 is a tabletop wargame franchise, not an engine.
+- Warscape Engine (×1): **to the Inbox** as Warscape Engine (race): Warscape is Creative Assembly's proprietary engine behind several Total War titles.
+- Warsow (×1): not an answer: Warsow is a game built on the Qfusion engine, not an engine itself.
+- Waveform Playlist (×1): not an answer: A JavaScript audio-editing library, not a game engine.
+- Web (×1): not an answer: Too vague to name a game engine.
+- Web Assembly (×1): not an answer: A binary instruction format, not a game engine.
+- Web Game Dev (×1): not an answer: A generic phrase, not a named engine.
+- Web Version (×1): not an answer: A generic phrase, not a named engine.
+- Web application (×1): not an answer: A generic category, not a named engine.
+- WebAssembly (×1): not an answer: A binary instruction format, not a game engine.
+- WebGL (×1): not an answer: A browser graphics API, not a game engine.
+- WebGL 2 Fundamentals (×1): not an answer: A tutorial site about WebGL, not an engine.
+- WebGL 2 Samples (×1): not an answer: A collection of WebGL examples, not an engine.
+- WebGL Fluid Simulation (×1): not an answer: A WebGL demo, not an engine.
+- WebGL Frameworks (×1): not an answer: A generic category, not a named engine.
+- WebGL Fundamentals (×1): not an answer: A tutorial site about WebGL, not an engine.
+- WebGL Noise (×1): not an answer: A noise-function library, not a game engine.
+- WebGL Tutorial (×1): not an answer: A tutorial, not an engine.
+- WebGPU (×1): not an answer: A browser graphics API, not a game engine.
+- WebGPU Demos (×1): not an answer: A collection of demos, not an engine.
+- WebGPU Fundamentals (×1): not an answer: A tutorial site about WebGPU, not an engine.
+- WebRTC (×1): not an answer: A real-time communication protocol, not a game engine.
+- WebVR (×1): not an answer: A VR web API, not a game engine.
+- WebView2 (×1): not an answer: A Microsoft web control, not a game engine.
+- Website (×1): not an answer: A generic term, not a named engine.
+- Weighted (×1): not an answer: Not an engine name.
+- What's an Entity System (×1): not an answer: A question about a design pattern, not a named engine.
+- Where Am I (×1): not an answer: A game title or phrase, not a game engine.
+- Where Winds Meet (×1): not an answer: A game title, not a game engine.
+- WhitestormJS (×1): not an answer: A Three.js-based 3D framework, not clearly a real-time game engine.
+- Why GitHub (×1): not an answer: Not a game engine.
+- Wicked Engine (×1): **to the Inbox** as Wicked Engine (race): A named open-source C++ real-time game engine by Turanszkij.
+- Wicked Engine Devblog (×1): not an answer: A blog about an engine, not an engine itself.
+- Wii (×1): not an answer: A console, not a game engine.
+- Wii U (×1): not an answer: A console, not a game engine.
+- WiiU (×1): not an answer: A console, not a game engine.
+- WiiWare (×1): not an answer: A digital distribution service, not a game engine.
+- Wiki (×1): not an answer: A generic type of website, not a game engine.
+- Wikipedia (×1): not an answer: An encyclopedia, not a game engine.
+- WinRT (×1): not an answer: A Windows API runtime, not a game engine.
+- Window.js (×1): not an answer: A headless DOM implementation, not a game engine.
+- Windows (×1): not an answer: An operating system, not a game engine.
+- Windows 10 (×1): not an answer: An operating system, not a game engine.
+- Windows CE (×1): not an answer: An operating system, not a game engine.
+- Windows Phone (×1): not an answer: A mobile operating system, not a game engine.
+- Windows Phone 8 (×1): not an answer: A mobile operating system, not a game engine.
+- Windows Store (×1): not an answer: A software distribution platform, not a game engine.
+- Wolfenstein (×1): not an answer: A game franchise, not a game engine.
+- Wolfenstein 3D (×1): not an answer: A game, not a game engine.
+- Wolfenstein II (×1): not an answer: A game, not a game engine.
+- Wolfire Games (×1): not an answer: A game studio, not an engine.
+- Wonder Boy (×1): not an answer: A game franchise, not a game engine.
+- World Builder (×1): not an answer: Too generic to be a named game engine, and I can't confirm one by that name.
+- WorldForge (×1): **to the Inbox** as WorldForge (race): WorldForge is an open-source framework for building online virtual-world and MMO games.
+- Wrath (×1): not an answer: Not a recognised named game engine that I can confirm.
+- Wt (×1): not an answer: A C++ web-application toolkit, not a game engine.
+- Wube Software (×1): not an answer: A game studio, not an engine.
+- X-Morph (×1): not an answer: Not a recognised game engine.
+- X-Morph Defense (×1): not an answer: A game title, not an engine.
+- XNA (×1): **to the Inbox** as XNA (npe): Microsoft's XNA Framework/Game Studio is a named game development engine, widely known among developers.
+- XNA Game Studio Archive (×1): **to the Inbox** as XNA Game Studio (npe): This is the XNA Game Studio engine with an extra word added, so it names the same engine.
+- Xbox (×1): not an answer: A game console brand, not an engine.
+- Xbox 360 (×1): not an answer: A game console, not an engine.
+- Xbox Live Arcade (×1): not an answer: A digital distribution service, not an engine.
+- Xbox One (×1): not an answer: A game console, not an engine.
+- Xbox Series X and Series S (×1): not an answer: A game console, not an engine.
+- Xbox Series X/S (×1): not an answer: A game console, not an engine.
+- XnGine (×1): not an answer: Not a recognised named game engine that I can confirm.
+- Yo Frankie! (×1): not an answer: A game title, not an engine.
+- Yoga (×1): not an answer: A layout engine for UI, not a game engine.
+- Yoku's Island Express (×1): not an answer: A game title, not an engine.
+- Yuby (×1): not an answer: Not a recognised named game engine that I can confirm.
+- Yume Nikki (×1): not an answer: A game title, not an engine.
+- Yuppie Psycho (×1): not an answer: A game title, not an engine.
+- Z-Engine (×1): not an answer: Not a recognised named game engine that I can confirm.
+- ZBrush (×1): not an answer: A 3D sculpting application, not a game engine.
+- ZIM (×1): not an answer: Not a recognised named game engine that I can confirm.
+- ZLIB/LIBPNG (×1): not an answer: A compression and image library pair, not a game engine.
+- ZX Spectrum (×1): not an answer: A home computer, not a game engine.
+- ZXEngine (×1): not an answer: Unable to confirm it as a named, real-time game engine.
+- Zachtronics (×1): not an answer: A game studio, not an engine.
+- Zebkit (×1): not an answer: A JavaScript UI framework, not a game engine.
+- Zero (×1): not an answer: Too ambiguous to identify a specific game engine.
+- Zero [ 19 ] (×1): not an answer: Not a recognizable game engine name.
+- Zig (×1): not an answer: A programming language, not a game engine.
+- Zig-Gamedev Project (×1): not an answer: A community project for game development tools, not an engine.
+- Ziglings (×1): not an answer: A set of Zig learning exercises, not an engine.
+- Zillions Rules (×1): not an answer: A board-game rules system, not a real-time game engine.
+- Zombie Driver (×1): not an answer: A video game, not an engine.
+- Zouna (×1): not an answer: Unable to confirm it as a named game engine.
+- Zui (×1): not an answer: Not a recognizable game engine name.
+- ZzFX (×1): not an answer: A tiny sound-effect generator, not a game engine.
+- ZzFXM (×1): not an answer: A music player library, not a game engine.
+- bitBull Ltd (×1): not an answer: A company name, not an engine.
+- bitECS (×1): not an answer: An entity-component-system library, not a full game engine.
+- cImgui (×1): not an answer: A C binding for an immediate-mode GUI library, not a game engine.
+- cyCodeBase (×1): not an answer: A graphics utility library, not a game engine.
+- dat.GUI (×1): not an answer: A debugging GUI widget library, not a game engine.
+- de Blob (×1): not an answer: A video game, not an engine.
+- ezEngine (×1): **to the Inbox** as ezEngine (race): A real open-source C++ real-time game engine.
+- friflo ECS (×1): not an answer: An entity-component-system library, not a full game engine.
+- gameBase (×1): not an answer: Not a recognizable named game engine.
+- glTF (×1): not an answer: It is a 3D asset file format, not a game engine.
+- hexMachina (×1): not an answer: I can't confirm it as a named game engine.
+- iMUSE (×1): **to the Inbox** as iMUSE (race): LucasArts' proprietary Interactive MUSic Engine, used in its adventure games.
+- iOS (×1): not an answer: It is Apple's mobile operating system, not a game engine.
+- iPad (×1): not an answer: It is a hardware device, not a game engine.
+- iPhone (×1): not an answer: It is a hardware device, not a game engine.
+- id Software (×1): not an answer: It is a studio, not an engine.
+- id Tech 3 Quake III Arena engine (×1): the model's name 'id Tech 3' is already in the bank: The id Tech 3 engine, also called the Quake III engine, is a well-known real engine.
+- id Tech 4 Doom 3 engine (×1): the model's name 'id Tech 4' is already in the bank: The id Tech 4 engine, used for Doom 3, is a real named engine.
+- idTech 6/7 (×1): **to the Inbox** as id Tech 6 / id Tech 7 (leak): id Tech 6 (Doom 2016) and id Tech 7 (Doom Eternal) are real named engines.
+- irrKlang (×1): not an answer: It is an audio library, not a game engine.
+- is::Engine (×1): not an answer: I am unsure it is a real, named game engine.
+- jQuery (×1): not an answer: It is a JavaScript library for web pages, not a game engine.
+- jQuery UI (×1): not an answer: It is a JavaScript UI library, not a game engine.
+- libGDX (×1): already added to the Inbox earlier in this run: libGDX is a real, named Java game development framework and engine.
+- libGamepad (×1): not an answer: It is a gamepad input library, not a game engine.
+- macOS (×1): not an answer: It is Apple's desktop operating system, not a game engine.
+- melonJS (×1): **to the Inbox** as melonJS (race): melonJS is a real, named HTML5 2D game engine.
+- microStudio (×1): **to the Inbox** as microStudio (race): microStudio is a named browser-based game engine and creation environment.
+- nCine (×1): **to the Inbox** as nCine (heisenbug): nCine is a real, named C++ 2D game engine.
+- neoGFX (×1): not an answer: It is a GUI and graphics framework, and I am unsure it counts as a game engine.
+- openFrameworks (×1): not an answer: It is a creative coding toolkit, not a game engine.
+- tri-Ace Research (×1): not an answer: It is a studio name, and I cannot confirm a public engine by that name.
+- true 3D (×1): not an answer: It is a generic phrase, not a named engine.
+- tvOS (×1): not an answer: It is Apple's TV operating system, not a game engine.
+- wcDocker (×1): not an answer: It is a docking-window library for wxWidgets, not a game engine.
+- wxWidgets (×1): not an answer: It is a cross-platform GUI toolkit, not a game engine.
+- zDoom (×1): **to the Inbox** as ZDoom (leak): ZDoom is a named, real-time source port and engine for Doom-based games.
+- ÖbEngine (×1): not an answer: I cannot confirm it is a real, publicly named engine.
+- ❓ Mesekai (×1): not an answer: I cannot confirm it is a real, publicly named engine.
+- ⭐ FWK (×1): not an answer: I cannot confirm it is a real game engine with a public name.
+- 🆓 Bosca Ceoil (×1): not an answer: It is a music composition tool, not a game engine.
+- 🆓 Cakewalk (×1): not an answer: It is a digital audio workstation, not a game engine.
+- 🆓 ChipTone (×1): not an answer: It is a chiptune sound-effect tool, not a game engine.
+- 🆓 Kenny 🔥 (×1): not an answer: Kenny is a source of free game assets, not an engine.
+- 🆓 MagicaVoxel (×1): not an answer: It is a voxel art editor, not a game engine.
+- 🆓 Photopea (×1): not an answer: It is a browser-based image editor, not a game engine.
+- 🆓 Pmndrs Market (×1): not an answer: I cannot identify it as a game engine.
+- 🆓 Pmndrs Materials (×1): not an answer: I cannot identify it as a game engine.
+- 🆓 Poly Haven (×1): not an answer: It is a library of free 3D assets, not an engine.
+- 🆓 Quaternius (×1): not an answer: It is an artist providing free 3D assets, not an engine.
+- 🆓 Texgen.js (×1): not an answer: It is a texture-generation library, not a game engine.
+- 🌎 COLOURlovers (×1): not an answer: It is a colour palette community site, not a game engine.
+- 🌎 Coolors (×1): not an answer: It is a colour palette generator, not a game engine.
+- 🌎 Free Pascal (×1): not an answer: It is a compiler for the Pascal language, not a game engine.
+- 🌎 Haxe (×1): not an answer: It is a programming language and toolkit, not a game engine.
+- 🌎 Lospec (×1): not an answer: It is a pixel art palette and tools site, not a game engine.
+- 🌎 Mesa 3D (×1): not an answer: It is an open-source graphics library implementing OpenGL, not a game engine.
+- 🌎 SHADERed (×1): not an answer: It is a shader development IDE, not a game engine.
+- 🌎 Shader Park (×1): not an answer: It is a shader creation library, not a game engine.
+- 🌎 Shadertoy (×1): not an answer: A shader playground website, not a game engine.
+- 🌎 Snowkit (×1): not an answer: A Haxe multimedia framework, not a named real-time game engine.
+- 🌎 SpriteKit Physics (×1): not an answer: A physics subsystem of Apple's SpriteKit, not an engine name in its own right.
+- 🌎 WebGPU (×1): not an answer: A graphics API, not a game engine.
+- 🎉 Angular (×1): not an answer: A web application framework, not a game engine.
+- 🎉 Away3D (×1): already added to the Inbox earlier in this run: A real-time 3D engine for ActionScript and Flash.
+- 🎉 Box2d.js (×1): not an answer: A JavaScript port of a physics library, not a standalone game engine.
+- 🎉 Brython (×1): not an answer: A Python-in-the-browser implementation, not a game engine.
+- 🎉 Bullet Physics (×1): **to the Inbox** as Bullet Physics (race): A real-time physics engine widely used in games.
+- 🎉 Cereal (×1): not an answer: A C++ serialization library, not a game engine.
+- 🎉 Citrus (×1): **to the Inbox** as Citrus Engine (heisenbug): A real ActionScript 3 game engine for Flash.
+- 🎉 Clay (×1): not an answer: A UI layout library, not a game engine.
+- 🎉 ClayGL (×1): not an answer: No known named game engine by this name.
+- 🎉 Corange (×1): not an answer: Unsure whether it is a documented, named game engine.
+- 🎉 DefaultEcs (×1): not an answer: An entity-component-system library for C#, not a game engine.
+- 🎉 Delabella (×1): not an answer: A Delaunay triangulation library, not a game engine.
+- 🎉 Dioxus (×1): not an answer: A Rust UI framework, not a game engine.
+- 🎉 Dojo (×1): not an answer: Known as a web toolkit or onchain game framework, not a real-time game engine.
+- 🎉 Drawflow (×1): not an answer: A JavaScript node-editor library, not a game engine.
+- 🎉 Druid (×1): not an answer: Unsure of a named game engine by this name.
+- 🎉 Echo (×1): not an answer: Unsure of a documented, named real-time game engine by this name.
+- 🎉 Egret (×1): already added to the Inbox earlier in this run: A real HTML5 2D game engine from China.
+- 🎉 Ember (×1): not an answer: A JavaScript web framework, not a game engine.
+- 🎉 Engo (×1): already added to the Inbox earlier in this run: A real open-source 2D game engine written in Go.
+- 🎉 Entrypoint (×1): not an answer: A generic programming term, not a game engine.
+- 🎉 Escher.js (×1): not an answer: Escher.js is a metabolic-pathway visualization library, not a game engine.
+- 🎉 Extrude (×1): not an answer: I cannot identify a real, named game engine called Extrude.
+- 🎉 FIFE (×1): already added to the Inbox earlier in this run: FIFE (Fife Isometric Free Engine) is a real 2D game engine, used by Unknown Horizons.
+- 🎉 Fabric.js (×1): not an answer: Fabric.js is a canvas graphics library, not a game engine.
+- 🎉 FlexLayout (×1): not an answer: FlexLayout is a UI docking-layout library, not a game engine.
+- 🎉 Flow (×1): not an answer: Flow is too generic a name, and I cannot identify a real game engine by it.
+- 🎉 Format (×1): not an answer: Format is not the name of a game engine.
+- 🎉 Four (×1): not an answer: I cannot identify a real game engine named Four.
+- 🎉 GB Studio (×1): already added to the Inbox earlier in this run: GB Studio is a real drag-and-drop game engine and editor for Game Boy games.
+- 🎉 GeonBit.UI (×1): not an answer: GeonBit.UI is a UI library for MonoGame, not a game engine.
+- 🎉 Gideros (×1): already added to the Inbox earlier in this run: Gideros is a real cross-platform 2D game engine for mobile, using Lua.
+- 🎉 Glium (×1): not an answer: Glium is an OpenGL wrapper library for Rust, not a game engine.
+- 🎉 Golden Layout (×1): not an answer: Golden Layout is a multi-window UI layout library, not a game engine.
+- 🎉 GuiGui (×1): not an answer: GuiGui is a GUI library, not a game engine.
+- 🎉 GuiLite (×1): not an answer: GuiLite is a lightweight GUI library for embedded systems, not a game engine.
+- 🎉 Hide (×1): not an answer: Hide is a level editor tool for Heaps, not a game engine.
+- 🎉 Hilo3d (×1): already added to the Inbox earlier in this run: Hilo3d is a real 3D rendering engine for web and mobile games, from Alibaba.
+- 🎉 HxMath (×1): not an answer: HxMath is a math library for Haxe, not a game engine.
+- 🎉 Iris (×1): not an answer: Iris is a Minecraft shader mod, not a standalone game engine.
+- 🎉 JNGL (×1): not an answer: I am not certain JNGL is a real, citable game engine, so I cannot confirm it.
+- 🎉 JSON for Modern C++ (×1): not an answer: JSON for Modern C++ is a data-parsing library, not a game engine.
+- 🎉 Jelly Physics (×1): not an answer: Jelly Physics is a soft-body physics library, not a game engine.
+- 🎉 KTX (×1): not an answer: KTX is a GPU texture container format, not a game engine.
+- 🎉 Kaboom (×1): already added to the Inbox earlier in this run: Kaboom (Kaboom.js) is a real JavaScript game framework and engine for the browser.
+- 🎉 Kazmath (×1): not an answer: Kazmath is a math library for C, not a game engine.
+- 🎉 Kiss3D (×1): not an answer: A Rust 3D rendering library rather than a game engine.
+- 🎉 Kivy (×1): not an answer: A Python UI framework, not a real-time game engine.
+- 🎉 Lamina (×1): not an answer: Not a recognisable named game engine.
+- 🎉 Leva (×1): not an answer: A React GUI control-panel library.
+- 🎉 Libspng (×1): not an answer: A PNG image library.
+- 🎉 Litehtml (×1): not an answer: An HTML/CSS rendering library, not a game engine.
+- 🎉 LittleJS (×1): already added to the Inbox earlier in this run: A small JavaScript 2D game engine by Frank Force.
+- 🎉 Lumino (×1): **to the Inbox** as Lumino (heisenbug): A C++ game engine project (LuminoEngine).
+- 🎉 MGUI (×1): not an answer: A MonoGame GUI library, not an engine.
+- 🎉 Marching Squares (×1): not an answer: A contouring algorithm, not an engine.
+- 🎉 Meep (×1): not an answer: An electromagnetic FDTD simulator, not a game engine.
+- 🎉 Miniplex (×1): not an answer: A JavaScript ECS library, not a full engine.
+- 🎉 Miniquad (×1): not an answer: A minimal windowing and graphics library, not an engine.
+- 🎉 MonoGame.Forms (×1): not an answer: A WinForms integration for MonoGame, not an engine.
+- 🎉 Murder (×1): not an answer: Not a recognisable named game engine.
+- 🎉 MxEngine (×1): already added to the Inbox earlier in this run: An open-source C++ game engine on GitHub.
+- 🎉 Myra (×1): not an answer: A Java UI library for libGDX.
+- 🎉 Nana (×1): not an answer: A C++ GUI library, not a game engine.
+- 🎉 Neo (×1): not an answer: Too generic to be a named game engine.
+- 🎉 Newton Dynamics (×1): not an answer: A physics engine, not a full real-time game engine.
+- 🎉 Nez (×1): already added to the Inbox earlier in this run: A C# MonoGame-based 2D game framework by prime31.
+- 🎉 NiceGUI (×1): not an answer: A Python web UI framework, not a game engine.
+- 🎉 Nodl (×1): not an answer: A node-editor library, not a game engine.
+- 🎉 OSRE (×1): not an answer: Unsure whether this is a recognised named engine.
+- 🎉 Octave (×1): not an answer: GNU Octave is a numerical computing language, not a game engine.
+- 🎉 OctopusKit (×1): not an answer: Not a recognised named game engine that I can confirm.
+- 🎉 Ogre (×1): already added to the Inbox earlier in this run: OGRE (Object-Oriented Graphics Rendering Engine) is a real-time 3D rendering engine.
+- 🎉 Oimo.js (×1): not an answer: A JavaScript physics engine, not a game engine.
+- 🎉 Oryol Input (×1): not an answer: Not an engine name; it refers to an input module of the Oryol framework.
+- 🎉 Ossos (×1): not an answer: Not a recognised game engine.
+- 🎉 Outline Shader (×1): not an answer: A rendering effect, not an engine.
+- 🎉 PCUI (×1): not an answer: A UI component library for PlayCanvas, not an engine.
+- 🎉 Phaser (×1): already added to the Inbox earlier in this run: Phaser is a real, widely used HTML5 game engine/framework.
+- 🎉 Physijs (×1): not an answer: A physics plugin for Three.js, not a standalone game engine.
+- 🎉 Pixel (×1): not an answer: Ambiguous; not clearly a named engine as typed.
+- 🎉 Poly-Decomp.js (×1): not an answer: A polygon decomposition library, not an engine.
+- 🎉 PolyPartition (×1): not an answer: A polygon triangulation library, not an engine.
+- 🎉 Polycode (×1): already added to the Inbox earlier in this run: Polycode is a real open-source C++ game engine.
+- 🎉 PortAudio (×1): not an answer: A cross-platform audio I/O library, not a game engine.
+- 🎉 PreloadJS (×1): not an answer: An asset-loading library from CreateJS, not an engine.
+- 🎉 Prowl (×1): not an answer: Not a recognised named game engine that I can confirm.
+- 🎉 Psrdnoise (×1): not an answer: A GLSL noise function, not an engine.
+- 🎉 QICI Engine (×1): **to the Inbox** as QICI Engine (heisenbug): QICI Engine is a real game engine from Tencent.
+- 🎉 QuickJS (×1): not an answer: A JavaScript engine, not a game engine.
+- 🎉 RC-Dock (×1): not an answer: A docking UI library, not an engine.
+- 🎉 RTTR (×1): not an answer: A run-time type reflection library, not an engine.
+- 🎉 RapidJSON (×1): not an answer: A JSON parsing library, not an engine.
+- 🎉 React Mosaic (×1): not an answer: A React window-management UI library, not an engine.
+- 🎉 ReactPhysics3D (×1): not an answer: A C++ physics engine, not a game engine.
+- 🎉 Recast & Detour (×1): not an answer: A navigation mesh library, not an engine.
+- 🎉 RedGL (×1): not an answer: A WebGL rendering library, not a game engine.
+- 🎉 Regl (×1): not an answer: A functional WebGL wrapper library, not a game engine.
+- 🎉 RenderDoc (×1): not an answer: A graphics debugger, not a game engine.
+- 🎉 Shoes (×1): not an answer: A Ruby GUI toolkit, not a game engine.
+- 🎉 Sketch Three.js (×1): not an answer: Not a recognised named engine.
+- 🎉 SoLoud 🔥 (×1): not an answer: An audio library, not a game engine.
+- 🎉 Sparkler (×1): not an answer: Not a recognised named game engine.
+- 🎉 Spartan Engine (×1): already added to the Inbox earlier in this run: A real open-source C++ game engine on GitHub.
+- 🎉 Spdlog (×1): not an answer: A C++ logging library, not a game engine.
+- 🎉 SpessaSynth (×1): not an answer: A web MIDI synthesizer, not a game engine.
+- 🎉 Spheres (×1): not an answer: Not a recognised named game engine.
+- 🎉 Spine-Hx (×1): not an answer: A Haxe runtime for Spine animations, not an engine.
+- 🎉 Squid (×1): not an answer: Not a recognised named game engine.
+- 🎉 SteamWrap (×1): not an answer: A wrapper for Steamworks, not a game engine.
+- 🎉 Superpowers (×1): **to the Inbox** as Superpowers (heisenbug): A real open-source browser-based HTML5 game engine and editor.
+- 🎉 SwissGL (×1): not an answer: A GLSL helper library, not a game engine.
+- 🎉 TWGL (×1): not an answer: A WebGL helper library, not a game engine.
+- 🎉 Tao (×1): not an answer: A .NET OpenGL/SDL wrapper, not a game engine.
+- 🎉 TeeWorlds (×1): not an answer: A game (Teeworlds), not a named engine.
+- 🎉 Theatre (×1): not an answer: Theatre.js is an animation library, not a game engine.
+- 🎉 ThingJS (×1): **to the Inbox** as ThingJS (heisenbug): A named web-based 3D engine (Thingjs).
+- 🎉 Thunder (×1): not an answer: Not confidently a named game engine.
+- 🎉 TinyDNG (×1): not an answer: An image-format library, not a game engine.
+- 🎉 TinyEXR (×1): not an answer: An OpenEXR loader library, not a game engine.
+- 🎉 TinyGLTF (×1): not an answer: A glTF loader library, not a game engine.
+- 🎉 Tracy Profiler (×1): not an answer: Tracy is a real-time frame profiler, not a game engine.
+- 🎉 Tweakpane (×1): not an answer: Tweakpane is a JavaScript UI control library, not a game engine.
+- 🎉 Two.js (×1): not an answer: Two.js is a 2D drawing API library, not a game engine.
+- 🎉 Urho3D (×1): already added to the Inbox earlier in this run: Urho3D is a real open-source C++ game engine.
+- 🎉 Vulkano (×1): not an answer: Vulkano is a Rust wrapper library for Vulkan, not a game engine.
+- 🎉 ZIM (×1): not an answer: ZIM is a JavaScript creative-coding framework, not a game engine.
+- 🎉 Zebkit (×1): not an answer: Zebkit is a JavaScript UI framework, not a game engine.
+- 🎉 Zui (×1): not an answer: Unable to confirm Zui as a known game engine.
+- 🎉 ezEngine (×1): already added to the Inbox earlier in this run: ezEngine is a real open-source C++ game engine.
+- 🎉 friflo ECS (×1): not an answer: friflo ECS is an entity component system library, not a named game engine.
+- 🎉 is::Engine (×1): not an answer: Unable to confirm is::Engine as a recognised named game engine.
+- 🎉 jQuery UI (×1): not an answer: jQuery UI is a web user-interface library, not a game engine.
+- 🎉 nCine (×1): already added to the Inbox earlier in this run: nCine is a real open-source C++ 2D game engine.
+- 🎉 ÖbEngine (×1): not an answer: Unable to confirm ÖbEngine as a recognised named game engine.
+- 💰 3DS Max (×1): not an answer: 3DS Max is 3D modelling and animation software, not a game engine.
+- 💰 Cave Engine (×1): not an answer: Unable to confirm Cave Engine as a recognised named game engine.
+- 💰 Crocotile 3D (×1): not an answer: Crocotile 3D is a level and tile editor, not a game engine.
+- 💰 Cygon (×1): not an answer: Unable to confirm Cygon as a recognised named game engine.
+- 💰 FaceFX (×1): not an answer: FaceFX is facial animation software, not a game engine.
+- 💰 Vec Maker (×1): not an answer: Vec Maker is not a recognised game engine.
+- 💸 Flaticon (×1): not an answer: Flaticon is an icon website, not a game engine.
+- 💸 Flax Engine (×1): already added to the Inbox earlier in this run: Flax Engine is a real commercial game engine.
+- 💸 Free Sound Effects (×1): not an answer: Free Sound Effects is a sound library, not a game engine.
+- 💸 GreenSock (×1): not an answer: GreenSock (GSAP) is a web animation library, not a game engine.
+- 💸 Luxe (×1): already added to the Inbox earlier in this run: Luxe is a real Haxe game framework and engine.
+- 💸 PyQt (×1): not an answer: PyQt is a Python binding for the Qt GUI framework, not a game engine.
+- 💸 Sketchfab (×1): not an answer: Sketchfab is a 3D model hosting and viewing platform, not a game engine.
+- 💸 Spine (×1): not an answer: Spine is 2D skeletal animation software with runtimes, not a standalone game engine.
+- 💸 ZBrush (×1): not an answer: ZBrush is digital sculpting software, not a game engine.
+- 📚 Awesome Game Engines (×1): not an answer: This is a curated GitHub list of engines, not an engine itself.
+- 📚 Awesome Haxe (×1): not an answer: This is a curated link list for the Haxe language, not a game engine.
+- 📚 Awesome Hpp (×1): not an answer: This is a curated list of C++ header-only libraries, not a game engine.
+- 📚 Awesome Kotlin (×1): not an answer: This is a curated list for the Kotlin language, not a game engine.
+- 📚 Awesome Lua (×1): not an answer: This is a curated list for the Lua language, not a game engine.
+- 📚 Awesome Rust (×1): not an answer: This is a curated list for the Rust language, not a game engine.
+- 📚 Awesome Zig (×1): not an answer: This is a curated list for the Zig language, not a game engine.
+- 📚 C++ Core Guidelines (×1): not an answer: These are C++ coding guidelines, not a game engine.
+- 📚 Cool Engines (×1): not an answer: This is a generic phrase, not a named game engine.
+- 📚 Depth Peeling (×1): not an answer: Depth peeling is a rendering technique, not a game engine.
+- 📚 Dot Net Perls (×1): not an answer: Dot Net Perls is a programming tutorial website, not a game engine.
+- 📚 Haxe Blog (×1): not an answer: This is a blog about the Haxe language, not a game engine.
+- 📚 HaxeTink (×1): not an answer: I cannot identify this as a known game engine.
+- 📚 Intro to Physics (×1): not an answer: This is a generic educational topic, not a game engine.
+- 📚 Learn Java (×1): not an answer: This is a generic learning resource, not a game engine.
+- 📚 Particles (×1): not an answer: Particles is a generic graphics concept, not a named game engine.
+- 📚 Pascal Tutorials (×1): not an answer: These are tutorials for the Pascal language, not a game engine.
+- 📚 Scriptorium (×1): not an answer: I cannot identify this as a known game engine.
+- 📚 Soft Particles (×1): not an answer: Soft particles is a rendering technique, not a game engine.
+- 📚 THREEx (×1): not an answer: THREEx is a helper library for Three.js, not a game engine.
+- 📚 Three.js Bookshelf (×1): not an answer: This is a learning resource list for Three.js, not a game engine.
+- 📚 Unity Tutorial (×1): not an answer: A tutorial about Unity, not the name of an engine.
+- 📚 WebGL 2 Fundamentals (×1): not an answer: A tutorial title, not an engine.
+- 📚 WebGL Frameworks (×1): not an answer: A generic category, not a named engine.
+- 🔒 Crown Engine (×1): **to the Inbox** as Crown Engine (heisenbug): Crown is a real open-source C++ game engine, though few players would name it.
+- 🔒 Doom (×1): the model's name 'Doom Engine' is already in the bank: The id Software engine behind Doom is a real named game engine, though players usually think of the game.
+- 🔒 Doom 3 (×1): not an answer: A game title; its engine is id Tech 4, which is not what was typed.
+- 🔒 Enigma (×1): not an answer: Unsure of any well-known real-time game engine by this name.
+- 🔒 FLTK (×1): not an answer: A GUI toolkit, not a game engine.
+- 🔒 Libigl (×1): not an answer: A geometry processing library, not a game engine.
+- 🔒 NetHack (×1): not an answer: A roguelike game, not an engine.
+- 🔒 Pixi (×1): already added to the Inbox earlier in this run: PixiJS is a real, named 2D rendering engine widely used for web games.
+- 🔒 PySide (×1): not an answer: A Python binding for the Qt GUI framework, not a game engine.
+- 🔒 Pygame (×1): not an answer: A Python game-development library rather than a game engine.
+- 🔒 Qt (×1): not an answer: A GUI framework, not a game engine.
+- 🔒 Wt (×1): not an answer: A C++ web toolkit, not a game engine.
+- 🔒 neoGFX (×1): not an answer: A C++ GUI and graphics framework, not a game engine.

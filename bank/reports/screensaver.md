@@ -251,3 +251,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:03 UTC (Sonnet; precision check 8/10, second sample 5/10; flagged (stayed in the Inbox): Sliding Panels (Unsure it exists as a named saver; no source, generic description-like name.); Ken Burns (Ken Burns is an effect (pan/zoom) and a person, and macOS Ken Burns is a slideshow style, not a distinct named saver.); Kaleidescope (Spelling variant of Kaleidoscope. The XScreenSaver config file is 'kaleidescope' (the real hack is named Kaleidescope in XScreenSaver), but as listed with the alias Kaleidoscope it is a duplicate spelling of the same entry, so it is not a separate answer.); Shifting Tiles (No source; memory only. Not a recognizable named screensaver; sounds like a generic effect description, so reject.); Fish! (No source line; from memory only. Unsure of a screensaver by this exact name (Fish! is a management book/other uses), so reject.); Lunatic Fringe (No source; memory only. Not a known screensaver; the title is a Red Rider song/phrase, so reject.); Vintage Prints (No source; memory only. Looks like a screensaver photo category/theme (e.g. Apple's photo themes), not a named saver; reject when unsure.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/screensaver.md: 0.
+- Left for you in the Inbox: 32 (32 unsure, 0 titles to name, 0 clash with a tiered name).

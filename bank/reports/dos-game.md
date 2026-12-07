@@ -784,3 +784,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 0 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:55 UTC (Sonnet; precision check 7/10, second sample 10/10; flagged (stayed in the Inbox): Contra (Contra had NES/arcade versions and a DOS port of the Contra series is not established; evidence lines are only the side-scrolling and ZX Spectrum categories. Not reliably an MS-DOS release.); Crobots (Crobots is a programming game where users write robot code in C, a 1985 program for DOS/Unix. It is real and had a DOS version, but it is a programming game and the evidence is only the source-available category; unsure it qualifies, so reject.); Larn (Larn is a roguelike for Unix; a DOS port existed, but no source line confirms an official MS-DOS release, and I am unsure of it, so reject.))
+
+- Accepted into their suggested tiers as (auto), no source names them (29): Afterlife, Capitalism, Mega Man, Airball, Uninvited, RoboCop 2, Dick Tracy, Blasteroids, Paperboy 2, Jetpack, Spear of Destiny, Warcraft II: Tides of Darkness, Railroad Tycoon, Transport Tycoon, Dungeon Keeper, The Settlers, Sensible Soccer, Stunts, The 7th Guest, Loom, Gizmos & Gadgets!, Operation Neptune, Odell Down Under, NetHack, Liero, Angband, Moria, Sopwith, Tank Wars.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/dos-game.md: 0.
+- Left for you in the Inbox: 25 (25 unsure, 0 titles to name, 0 clash with a tiered name).

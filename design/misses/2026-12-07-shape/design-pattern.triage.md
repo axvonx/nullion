@@ -1,0 +1,154 @@
+# Missed-guess triage: design-pattern.md (2026-12-07)
+
+## design-pattern · Name a design pattern
+
+- Enterprise Integration Patterns (×1): **in the Inbox only: still rejected in play until promoted**
+- aggregate (×1): already in the bank
+- 10.1109/ICSE.1996.493406 (×1): not an answer: A DOI identifier for an academic paper, not a design pattern.
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: An alphabetical index header, not a design pattern.
+- Alternative Classes with Different Interfaces (×1): not an answer: A code smell from Martin Fowler's Refactoring, not a design pattern.
+- BGG (×1): not an answer: An unrelated abbreviation, not a named design pattern.
+- Behavioral Patterns Chain of Responsibility (×1): not an answer: A concatenated category heading and pattern name rather than the pattern name itself.
+- C# (×1): not an answer: A programming language, not a design pattern.
+- C++ (×1): not an answer: A programming language, not a design pattern.
+- Change Bidirectional Association to Unidirectional (×1): not an answer: A refactoring technique from Martin Fowler's Refactoring, not a design pattern.
+- Change Preventers Divergent Change (×1): not an answer: A concatenated code smell category and smell name, not a design pattern.
+- Change Reference to Value (×1): not an answer: A refactoring technique from Martin Fowler's Refactoring, not a design pattern.
+- Change Unidirectional Association to Bidirectional (×1): not an answer: A refactoring technique from Martin Fowler's Refactoring, not a design pattern.
+- Change Value to Reference (×1): not an answer: A refactoring technique from Martin Fowler's Refactoring, not a design pattern.
+- Classification of patterns (×1): not an answer: A section heading, not a design pattern.
+- Code Smells Bloaters Long Method (×1): not an answer: A concatenated code smell category and smell name, not a design pattern.
+- Composition over inheritance (×1): not an answer: A general object-oriented design principle, not a named design pattern.
+- Consolidate Conditional Expression (×1): not an answer: A refactoring technique from Martin Fowler's Refactoring, not a design pattern.
+- Consolidate Duplicate Conditional Fragments (×1): not an answer: A refactoring technique from Martin Fowler's Refactoring, not a design pattern.
+- Creational Patterns Factory Method (×1): not an answer: A concatenated category heading and pattern name rather than the pattern name itself.
+- DSL (×1): not an answer: Stands for Domain-Specific Language, which is a type of language rather than a design pattern.
+- Dealing with Generalization (×1): not an answer: A refactoring category from Martin Fowler's Refactoring, not a design pattern.
+- Dealing with Generalization Pull Up Field (×1): not an answer: A concatenated refactoring category and technique, not a design pattern.
+- Design Patterns What is a Pattern What's a design pattern? (×1): not an answer: A scraped article heading, not a design pattern.
+- Event-based asynchronous (×1): the model's name 'Event-based Asynchronous Pattern' is already in the bank: A documented asynchronous design pattern in .NET for exposing asynchronous operations via events.
+- Incomplete Library Class (×1): not an answer: A code smell from Martin Fowler's Refactoring, not a design pattern.
+- Interpreter implements a specialized language (×1): not an answer: A pattern name concatenated with its description rather than the pattern name itself.
+- Introduce Foreign Method (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Introduce Local Extension (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Introduce Parameter Object (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a design pattern.
+- Library of Congress Classification</span>"}]]}'>LC Class (×1): not an answer: Scraped HTML markup for a library classification system, not a design pattern.
+- MVC MVP (×1): not an answer: Two separate architectural patterns concatenated rather than a single named pattern.
+- MVC4WPF (×1): not an answer: A software library/framework for WPF, not a design pattern.
+- Model 2 (×1): **to the Inbox** as Model 2 (heisenbug): JavaServer Pages architectural pattern separating request handling, business logic, and presentation.
+- Moving Features between Objects (×1): not an answer: A refactoring category from Martin Fowler's catalog, not a design pattern.
+- Moving Features between Objects Move Method (×1): not an answer: A refactoring category and technique, not a design pattern.
+- Object-Orientation Abusers (×1): not an answer: A code smell category, not a design pattern.
+- Object-Orientation Abusers Switch Statements (×1): not an answer: A code smell category and smell name, not a design pattern.
+- Online Computer Library Center number</span>"}]]}'>OCLC (×1): not an answer: Scraped HTML markup for a library identifier, not a design pattern.
+- Organizing Data Self Encapsulate Field (×1): not an answer: A refactoring category and technique, not a design pattern.
+- Other Smells Incomplete Library Class (×1): not an answer: A code smell category and smell name, not a design pattern.
+- PALLAS (×1): not an answer: Not a recognized software design pattern.
+- PHP (×1): not an answer: A programming language, not a design pattern.
+- Parallel Inheritance Hierarchies (×1): not an answer: A code smell, not a design pattern.
+- Portland Pattern Repository (×1): not an answer: A wiki website hosting pattern discussions rather than a design pattern itself.
+- Presentation–abstraction–control (×1): **to the Inbox** as Presentation-abstraction-control (heisenbug): An architectural design pattern for interactive systems composed of cooperating agents.
+- Prototype creates objects by cloning an existing object (×1): not an answer: A description of the Prototype pattern rather than the pattern's name.
+- Pull Up Constructor Body (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Q126543992 (×1): not an answer: A Wikidata item identifier, not a design pattern.
+- Q140403021 (×1): not an answer: A Wikidata item identifier, not a design pattern.
+- Q140403193 (×1): not an answer: A Wikidata item identifier, not a design pattern.
+- Q140404313 (×1): not an answer: Wikidata item identifier, not a design pattern.
+- RSS (×1): not an answer: A web feed syndication format, not a design pattern.
+- Refactoring What is Refactoring Clean code (×1): not an answer: A webpage heading about refactoring, not a design pattern.
+- Refactoring.Guru (×1): not an answer: A website about refactoring and design patterns, not a design pattern itself.
+- Refactorings Composing Methods Extract Method (×1): not an answer: A webpage breadcrumb for a refactoring technique, not a design pattern.
+- Remove Assignments to Parameters (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Array with Object (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Conditional with Polymorphism (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Constructor with Factory Method (×1): not an answer: A refactoring technique that introduces Factory Method, not a design pattern itself.
+- Replace Data Value with Object (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Delegation with Inheritance (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Error Code with Exception (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Exception with Test (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Inheritance with Delegation (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Magic Number with Symbolic Constant (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Method with Method Object (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Nested Conditional with Guard Clauses (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Parameter with Explicit Methods (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Parameter with Method Call (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Subclass with Fields (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Type Code with Class (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Type Code with State/Strategy (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Replace Type Code with Subclasses (×1): not an answer: A refactoring technique from Martin Fowler's catalog, not a design pattern.
+- Separate Query from Modifier (×1): not an answer: A refactoring technique and design principle, not a named design pattern.
+- Simplifying Conditional Expressions (×1): not an answer: A category of refactorings, not a design pattern.
+- Simplifying Conditional Expressions Decompose Conditional (×1): not an answer: A section heading and refactoring name from Martin Fowler's Refactoring, not a design pattern.
+- Simplifying Method Calls (×1): not an answer: A section heading from Martin Fowler's Refactoring, not a design pattern.
+- Simplifying Method Calls Rename Method (×1): not an answer: A section heading and refactoring name from Martin Fowler's Refactoring, not a design pattern.
+- Software design patterns (×1): not an answer: The general topic name rather than a specific named design pattern.
+- Split Temporary Variable (×1): not an answer: A refactoring technique from Martin Fowler's Refactoring, not a design pattern.
+- Structural Patterns Adapter (×1): not an answer: A concatenated category heading and pattern name rather than a standalone pattern name.
+- What's a design pattern? (×1): not an answer: An introductory question or article heading, not a design pattern.
+- Why should I learn patterns? (×1): not an answer: An introductory question or article heading, not a design pattern.
+- Wikipedia's inclusion policy (×1): not an answer: A Wikipedia editorial policy, not a design pattern.
+- anti-pattern (×1): not an answer: A general term for a counterproductive practice rather than a specific design pattern.
+- architectural concept (×1): not an answer: A generic phrase, not a named design pattern.
+- aspect-oriented programming (×1): not an answer: A programming paradigm, not a design pattern.
+- behavioral design patterns (×1): not an answer: A category of design patterns rather than a specific pattern.
+- behavioral pattern (×1): not an answer: A category of design patterns rather than a specific pattern.
+- black-box (×1): not an answer: A general abstraction or testing concept, not a named design pattern.
+- blackboard system (×1): the model's name 'Blackboard' is already in the bank: A classic architectural design pattern documented in Pattern-Oriented Software Architecture (POSA1).
+- business model design (×1): not an answer: A business strategy concept, not a software design pattern.
+- category (×1): not an answer: A generic word, not a named design pattern.
+- class inheritance (×1): not an answer: An object-oriented language mechanism, not a design pattern.
+- classes (×1): not an answer: A fundamental object-oriented language construct, not a design pattern.
+- code readability (×1): not an answer: A software quality attribute, not a design pattern.
+- componentization (×1): not an answer: A general software engineering practice, not a named design pattern.
+- components (×1): not an answer: A generic software building block, not a named design pattern.
+- computer science (×1): not an answer: An academic discipline, not a design pattern.
+- computing platforms (×1): not an answer: A category of hardware or software environments, not a design pattern.
+- concurrency pattern (×1): not an answer: A category of patterns rather than a specific named design pattern.
+- concurrent processing (×1): not an answer: A general computing concept rather than a design pattern.
+- copied (×1): not an answer: A plain English word, not a design pattern.
+- copy-and-swap (×1): not an answer: A C++ language idiom rather than an object-oriented design pattern.
+- creational pattern (×1): not an answer: A Gang of Four pattern category rather than a specific named design pattern.
+- detail (×1): not an answer: A plain English word, not a design pattern.
+- documented (×1): not an answer: A plain English word, not a design pattern.
+- doi (×1): not an answer: Stands for Digital Object Identifier, not a design pattern.
+- dynamic binding (×1): not an answer: An object-oriented language mechanism rather than a design pattern.
+- editing the article (×1): not an answer: An article-editing phrase, not a design pattern.
+- framework (×1): not an answer: A reusable software platform rather than a design pattern.
+- functional programming (×1): not an answer: A programming paradigm rather than a design pattern.
+- generic programming (×1): not an answer: A programming paradigm rather than a design pattern.
+- generics (×1): not an answer: A programming language feature rather than a design pattern.
+- hexagonal (×1): not an answer: Refers to hexagonal architecture, an architectural style rather than an OO design pattern.
+- improve it (×1): not an answer: An article-editing phrase, not a design pattern.
+- indirection (×1): not an answer: A general design principle rather than a named GoF design pattern.
+- inheritance (×1): not an answer: A core object-oriented language mechanism rather than a design pattern.
+- interfaces (×1): not an answer: A language construct rather than a design pattern.
+- layout guidelines (×1): not an answer: UI or formatting guidelines, not a design pattern.
+- loose coupling (×1): not an answer: A software design principle rather than a design pattern.
+- looser coupling (×1): not an answer: A software design principle rather than a design pattern.
+- mutual exclusion (×1): not an answer: A concurrency synchronization concept rather than a design pattern.
+- object composition (×1): not an answer: A core OOP principle rather than a named design pattern.
+- object-oriented (×1): not an answer: A programming paradigm rather than a design pattern.
+- object-oriented programming (×1): not an answer: A programming paradigm, not a named design pattern.
+- objects (×1): not an answer: A fundamental OOP building block rather than a design pattern.
+- pattern languages (×1): not an answer: A collection or system of patterns, not an individual design pattern.
+- polymorphism (×1): not an answer: A core OOP language feature, not a design pattern.
+- programmer (×1): not an answer: A person who writes code, not a design pattern.
+- programming idiom (×1): not an answer: A general term for language-specific idioms rather than a named design pattern.
+- programming language (×1): not an answer: A tool for writing software, not a design pattern.
+- programming languages (×1): not an answer: A category of tools for writing software, not a design pattern.
+- relocating (×1): not an answer: Not a named object-oriented design pattern.
+- reusable (×1): not an answer: A general property of code, not a design pattern.
+- runtime (×1): not an answer: An execution environment or phase, not a design pattern.
+- scheduler (×1): not an answer: A general system component rather than a standard named design pattern.
+- software (×1): not an answer: Computer programs in general, not a design pattern.
+- software design patterns (×1): not an answer: The category itself rather than a specific named pattern.
+- software engineering (×1): not an answer: An engineering discipline, not a design pattern.
+- spinning off (×1): not an answer: Not a named design pattern.
+- structural pattern (×1): not an answer: A broad Gang of Four category of patterns, not a specific pattern.
+- subclass (×1): not an answer: An OOP language construct, not a design pattern.
+- subclasses (×1): not an answer: An OOP language construct, not a design pattern.
+- tag (×1): not an answer: Not a named design pattern.
+- this link (×1): not an answer: Not a named design pattern.
+- vertical (×1): not an answer: Not a named design pattern.
+- white-box (×1): not an answer: A general software engineering adjective, not a named design pattern.

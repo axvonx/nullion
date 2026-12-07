@@ -29,6 +29,9 @@ id: javascript-engine · domain: languages-tools · status: approved
 - Jurassic (auto)
 - Rhino | Rhino JavaScript engine | Mozilla Rhino (auto)
 - LibJS (auto)
+- Escargot (auto)
+- Porffor (auto)
+- Js2Py | http://piter.io/projects/js2py (auto)
 
 ## Heisenbug
 - Tamarin | Tamarin Tracing (auto)
@@ -54,9 +57,26 @@ id: javascript-engine · domain: languages-tools · status: approved
 - JScript9 (auto)
 - Narcissus (auto)
 - Chakra | Chakra JavaScript engine | Chakra JScript engine | Chakra (JScript engine) (auto)
+- Jsish (auto)
+- MicroQuickJS (auto)
+- Besen (auto)
+- 42tiny-js | 42tiny-js branch (auto)
+- Reeva | https://github.com/ReevaJS/reeva (auto)
+- YavaShark | https://github.com/Sharktheone/yavashark (auto)
+- starlight | https://github.com/Starlight-JS/starlight (auto)
+- iv | https://github.com/constellation/iv (auto)
+- Higgs | https://github.com/higgsjs/Higgs (auto)
+- Flathead | https://github.com/ndreynolds/flathead (auto)
 
 ## Bit Flip
 - Nashorn | Nashorn JavaScript engine
 
 ## Inbox
-- Mocha (suggested: race)
+- Jinter (suggested: heisenbug)
+- QuickJS-WASI (suggested: race)
+- Sable (suggested: heisenbug)
+- QJSEngine | https://doc.qt.io/qt-6/qjsengine.html (suggested: race)
+- perry | https://github.com/PerryTS/perry (suggested: heisenbug)
+- mtjs | https://github.com/akakist/mtjs (suggested: heisenbug)
+- PerryTS | https://perryts.com/ (suggested: heisenbug)
+- ScriptC | https://scriptc.dev (suggested: heisenbug)

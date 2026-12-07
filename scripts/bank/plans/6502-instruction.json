@@ -12,7 +12,8 @@
   {
    "tree": "src/cc65",
    "file": "src/ca65/instr.c",
-   "regex": "^\\s*\\{\\s*\"([A-Za-z]{3})\""
+   "regex": "^\\s*\\{\\s*\"([A-Za-z]{3})\"",
+   "partial": "the regex takes only the quoted three-letter mnemonic rows of the instruction table; the file's other lines (directives, addressing-mode tables, C code) are not registry entries, and 65816-only rows that also match are dropped by the scope's Out rules"
   }
  ],
  "wikilist": [

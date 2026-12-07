@@ -338,3 +338,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/code-formatter.md: 0.
 - Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:18 UTC (Sonnet; precision check 8/10, second sample 7/10; flagged (stayed in the Inbox): gci (gci controls Go import ordering, not a general layout formatter; it only sorts imports, which is not layout rewriting in the sense of the spec.); terraform fmt (Subcommand of terraform; scope Out lists subcommands, though 'terraform's fmt subcommand as a program' appears in sub-kinds. Evidence is conform's terraform_fmt file name, a config id. Treated as an invocation, not a distinct named tool.); JSONA (mdsf line 'jsona' is a JSONA toolkit (TOML/JSON schema tool) with a formatter feature, but it is not primarily a code formatter; unsure, reject.); pug-beautify (No source evidence; from model memory only. Unsure it exists as a distinct named formatter (pug-beautify is an editor extension), so reject.); format-all (Emacs package that wraps other formatters; it dispatches to formatters rather than being one itself, so not a formatter of its own.); below 90%: nothing accepted)
+
+- Accepted into their suggested tiers as (auto), no source names them (0): none.
+- Folded into an existing answer as an alias (3): beautifier.io -> js-beautify, Biome check -> Biome, Biome format -> Biome.
+- Rejected to design/inbox-rejected/code-formatter.md: 30.
+- Left for you in the Inbox: 113 (113 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:01 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): terraform fmt (Scope lists terraform's fmt subcommand as a program under build/config formatters, but Out excludes subcommands like 'cargo fmt'/'go fmt'. The evidence is the conform.nvim name terraform_fmt, a wrapper for the subcommand. Treat as a subcommand, not a named tool.))
+
+- Accepted into their suggested tiers as (auto), no source names them (61): phpcbf, NArrange, PHP_Beautifier, Unibeautify, beancount-black, blacken-docs, blue, brunette, bsrefmt, c3fmt, cabal-gild, cabal-prettify, CSScomb, dartfmt, djade, dockfmt, erb-formatter, Floskell, haxe-formatter, hclfmt, hfmt, json5format, jsonpp, JuliaFormatter.jl, mbake, nasmfmt, nginx-config-formatter, nginxbeautifier, pindent, purty, pydocstringformatter, qmlfmt, formatR, refmt, Ruff, stylefmt, SuperHTML, templ, HTML Tidy, Topiary, verusfmt, vhdl-style-guide, VBSBeautifier, atsfmt, black-macchiato, hongdown, iStyle, jqfmt, kdoc-formatter, mh_style, phpStylist, BCPP, CSSTidy, Jalopy, JSPPP, Jindent, Poor Man's T-SQL Formatter, Tornado Async Transformer, conform.nvim, add-trailing-comma, phpCB.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/code-formatter.md: 7.
+- Left for you in the Inbox: 61 (61 unsure, 0 titles to name, 0 clash with a tiered name).

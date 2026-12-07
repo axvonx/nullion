@@ -7,8 +7,8 @@
      "name": "Neo",
      "aliases": [
       "Thomas Anderson",
-      "Mr. Anderson",
-      "Thomas A. Anderson"
+      "Thomas A. Anderson",
+      "Mr. Anderson"
      ],
      "depth": "off-by-one"
     },
@@ -32,59 +32,164 @@
      "name": "David Lightman",
      "aliases": [
       "Lightman",
-      "Joshua's David"
+      "Falken's Maze David"
      ],
      "depth": "npe"
     },
     {
      "name": "Trinity",
      "aliases": [
-      "Trinity (Matrix)"
+      "Trinity (The Matrix)"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
-     "name": "The Plague",
+     "name": "Kevin Flynn",
      "aliases": [
-      "Plague",
-      "Eugene Belford"
+      "Flynn",
+      "Kevin Flynn (Tron)"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dennis Nedry",
+     "aliases": [
+      "Nedry"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lord Nikon",
+     "aliases": [
+      "Paul Cook",
+      "Nikon"
      ],
      "depth": "mid"
     },
     {
      "name": "Cereal Killer",
      "aliases": [
-      "Emmanuel Goldstein"
+      "Emmanuel Goldstein",
+      "Cereal"
      ],
-     "depth": "deep"
-    },
-    {
-     "name": "Lord Nikon",
-     "aliases": [
-      "Paul Cook"
-     ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Phantom Phreak",
      "aliases": [
-      "Ramón Sánchez"
+      "Ramon Sanchez",
+      "Phreak"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "Joey Pardella",
+     "name": "The Plague",
      "aliases": [
-      "Joey",
-      "Joey Pardella (Hackers)"
+      "Eugene Belford",
+      "Plague"
      ],
-     "depth": "deep"
+     "depth": "mid"
+    },
+    {
+     "name": "Angela Bennett",
+     "aliases": [
+      "Angela Bennett (The Net)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Stanley Jobson",
+     "aliases": [
+      "Jobson",
+      "Stanley (Swordfish)"
+     ],
+     "depth": "mid"
     },
     {
      "name": "Martin Bishop",
      "aliases": [
       "Martin Brice",
       "Bishop (Sneakers)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Matt Farrell",
+     "aliases": [
+      "Farrell",
+      "Matthew Farrell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Luther Stickell",
+     "aliases": [
+      "Luther",
+      "Stickell"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Joey Pardella",
+     "aliases": [
+      "Joey",
+      "Pardella"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Razor and Blade",
+     "aliases": [
+      "Razor",
+      "Blade"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Alan Bradley",
+     "aliases": [
+      "Bradley (Tron)",
+      "Tron programmer"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Milo Hoffman",
+     "aliases": [
+      "Hoffman",
+      "Milo (Antitrust)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Benjamin Engel",
+     "aliases": [
+      "Benjamin (Who Am I)",
+      "Ben Engel"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Nicholas Hathaway",
+     "aliases": [
+      "Hathaway",
+      "Nick Hathaway"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lyle",
+     "aliases": [
+      "Lyle (The Italian Job)",
+      "Napster (Italian Job)"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Carl Arbogast",
+     "aliases": [
+      "Arbogast",
+      "Carl (Sneakers)"
      ],
      "depth": "deep"
     },
@@ -97,17 +202,10 @@
      "depth": "deep"
     },
     {
-     "name": "Stanley Jobson",
+     "name": "Lex Murphy",
      "aliases": [
-      "Stanley Jobson (Swordfish)"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Matthew Farrell",
-     "aliases": [
-      "Matt Farrell",
-      "Farrell (Live Free or Die Hard)"
+      "Lex",
+      "Alexis Murphy"
      ],
      "depth": "deep"
     }
@@ -116,7 +214,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Fictional hackers",
-     "why": "main category of fictional hackers"
+     "why": "core fictional hacker list incl. film characters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fictional programmers",
+     "why": "film characters defined by programming"
     }
    ]
   },
@@ -128,15 +231,23 @@
      "aliases": [
       "Mr. Robot",
       "Elliot",
-      "Elliott Alderson"
+      "Mr Robot character"
      ],
      "depth": "off-by-one"
     },
     {
      "name": "Felicity Smoak",
      "aliases": [
-      "Overwatch (Arrow)",
-      "Felicity"
+      "Felicity",
+      "Overwatch (Felicity)"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Penelope Garcia",
+     "aliases": [
+      "Garcia",
+      "Penelope"
      ],
      "depth": "npe"
     },
@@ -149,52 +260,12 @@
      "depth": "mid"
     },
     {
-     "name": "Penelope Garcia",
-     "aliases": [
-      "Garcia",
-      "Penelope Garcia (Criminal Minds)"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "Chloe O'Brian",
-     "aliases": [
-      "Chloe O Brian",
-      "Chloe"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Root",
-     "aliases": [
-      "Samantha Groves",
-      "Root (Person of Interest)"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Alec Hardison",
-     "aliases": [
-      "Hardison",
-      "Hardison (Leverage)"
-     ],
-     "depth": "deep"
-    },
-    {
      "name": "Frohike",
      "aliases": [
       "Melvin Frohike",
       "Lone Gunmen Frohike"
      ],
-     "depth": "deep"
-    },
-    {
-     "name": "Byers",
-     "aliases": [
-      "John Fitzgerald Byers",
-      "Lone Gunmen Byers"
-     ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
      "name": "Langly",
@@ -202,13 +273,86 @@
       "Richard Langly",
       "Lone Gunmen Langly"
      ],
+     "depth": "mid"
+    },
+    {
+     "name": "Byers",
+     "aliases": [
+      "John Fitzgerald Byers",
+      "Lone Gunmen Byers"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Chloe O'Brian",
+     "aliases": [
+      "Chloe O Brian",
+      "Chloe (24)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Willow Rosenberg",
+     "aliases": [
+      "Willow",
+      "Willow (Buffy)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Alec Hardison",
+     "aliases": [
+      "Hardison",
+      "Hardison (Leverage)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Root",
+     "aliases": [
+      "Samantha Groves",
+      "Sameen Root"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Timothy McGee",
+     "aliases": [
+      "McGee",
+      "Tim McGee",
+      "Probie"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Wade Load",
+     "aliases": [
+      "Wade",
+      "Wade (Kim Possible)"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Cameron Howe",
+     "aliases": [
+      "Cameron (Halt and Catch Fire)",
+      "Cam Howe"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Gordon Clark",
+     "aliases": [
+      "Gordon (Halt and Catch Fire)",
+      "Gordon Clark HCF"
+     ],
      "depth": "deep"
     },
     {
      "name": "Mobley",
      "aliases": [
       "Mobley (Mr. Robot)",
-      "Mobley fsociety"
+      "Mohammed Mobley"
      ],
      "depth": "deep"
     },
@@ -221,32 +365,48 @@
      "depth": "deep"
     },
     {
-     "name": "Abby Sciuto",
+     "name": "Cisco",
      "aliases": [
-      "Abby",
-      "Abigail Sciuto"
+      "Cisco (Mr. Robot)",
+      "Cisco fsociety"
      ],
      "depth": "deep"
     },
     {
-     "name": "Jeremie Belpois",
+     "name": "Romero",
      "aliases": [
-      "Jeremy Belpois",
-      "Jeremie"
+      "Romero (Mr. Robot)",
+      "Romero fsociety"
      ],
      "depth": "deep"
+    },
+    {
+     "name": "Jenny Calendar",
+     "aliases": [
+      "Jenny (Buffy)",
+      "Ms. Calendar"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Harold Finch",
+     "aliases": [
+      "Finch",
+      "Harold Wren"
+     ],
+     "depth": "mid"
     }
    ],
    "sources": [
     {
      "kind": "wiki",
      "ref": "Category:Fictional hackers",
-     "why": "includes many TV hackers"
+     "why": "fictional hacker list incl. TV characters"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Mr. Robot characters",
-     "why": "Mr. Robot cast of hackers"
+     "ref": "Category:Mr. Robot (TV series)",
+     "why": "Mr. Robot characters and hackers"
     }
    ]
   },
@@ -257,8 +417,8 @@
      "name": "Lisbeth Salander",
      "aliases": [
       "Salander",
-      "Girl with the Dragon Tattoo",
-      "Lisbeth"
+      "Lisbeth",
+      "Wasp"
      ],
      "depth": "off-by-one"
     },
@@ -266,7 +426,7 @@
      "name": "Hiro Protagonist",
      "aliases": [
       "Hiro",
-      "Hiro Protagonist (Snow Crash)"
+      "Hiroaki Protagonist"
      ],
      "depth": "npe"
     },
@@ -274,24 +434,25 @@
      "name": "Case",
      "aliases": [
       "Henry Dorsett Case",
-      "Henry Case"
+      "Henry Case",
+      "Neuromancer Case"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "Marcus Yallow",
      "aliases": [
       "w1n5t0n",
-      "M1k3y",
-      "Winston"
+      "Marcus Yallow Little Brother",
+      "M1k3y"
      ],
      "depth": "mid"
     },
     {
      "name": "Randy Waterhouse",
      "aliases": [
-      "Randy",
-      "Randy Waterhouse (Cryptonomicon)"
+      "Randy Cryptonomicon",
+      "Waterhouse"
      ],
      "depth": "mid"
     },
@@ -299,7 +460,15 @@
      "name": "Bobby Newmark",
      "aliases": [
       "Count Zero",
-      "Bobby Newmark (Count Zero)"
+      "Bobby Count Zero"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Lawrence Waterhouse",
+     "aliases": [
+      "Lawrence Pritchard Waterhouse",
+      "Lawrence Cryptonomicon"
      ],
      "depth": "deep"
     },
@@ -307,14 +476,39 @@
      "name": "Matthew Sobol",
      "aliases": [
       "Sobol",
-      "Matthew Sobol (Daemon)"
+      "Daemon Sobol"
      ],
      "depth": "deep"
     },
     {
-     "name": "Lawrence Waterhouse",
+     "name": "Mr. Slippery",
      "aliases": [
-      "Lawrence Pritchard Waterhouse"
+      "Roger Pollack",
+      "Slippery"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Manuel O'Kelly Davis",
+     "aliases": [
+      "Manny Davis",
+      "Mannie",
+      "Manuel Garcia O'Kelly"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "James Halliday",
+     "aliases": [
+      "Halliday",
+      "Anorak"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mikael Blomkvist",
+     "aliases": [
+      "Blomkvist"
      ],
      "depth": "deep"
     }
@@ -323,7 +517,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Fictional hackers",
-     "why": "includes novel hackers"
+     "why": "includes book hackers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fictional programmers",
+     "why": "includes book programmers"
     }
    ]
   },
@@ -333,9 +532,9 @@
     {
      "name": "Aiden Pearce",
      "aliases": [
-      "The Fox",
       "Pearce",
-      "Aiden"
+      "The Fox",
+      "Aiden Pierce"
      ],
      "depth": "npe"
     },
@@ -343,15 +542,16 @@
      "name": "Marcus Holloway",
      "aliases": [
       "Marcus",
-      "Retr0"
+      "Retr0",
+      "Marcus Watch Dogs 2"
      ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "Wrench",
      "aliases": [
-      "Wrench (Watch Dogs 2)",
-      "Wrench DedSec"
+      "Wrench DedSec",
+      "Wrench Watch Dogs"
      ],
      "depth": "mid"
     },
@@ -359,7 +559,15 @@
      "name": "Sombra",
      "aliases": [
       "Olivia Colomar",
-      "Sombra (Overwatch)"
+      "Sombra Overwatch"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Otacon",
+     "aliases": [
+      "Hal Emmerich",
+      "Hal Emmerich Otacon"
      ],
      "depth": "mid"
     },
@@ -368,65 +576,104 @@
      "aliases": [
       "Futaba",
       "Oracle",
-      "Alibaba"
+      "Navi Persona 5"
      ],
      "depth": "mid"
-    },
-    {
-     "name": "Otacon",
-     "aliases": [
-      "Hal Emmerich",
-      "Hal Emmerich (Otacon)"
-     ],
-     "depth": "mid"
-    },
-    {
-     "name": "T-Bone Grady",
-     "aliases": [
-      "Raymond Kenney",
-      "T-Bone",
-      "Raymond T-Bone Kenney"
-     ],
-     "depth": "deep"
     },
     {
      "name": "Clara Lille",
      "aliases": [
       "Clara",
-      "Clara Lille (Watch Dogs)"
+      "Clara Watch Dogs"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "Sitara Dhawadkar",
+     "name": "The Hacker",
+     "aliases": [
+      "Hacker System Shock",
+      "System Shock protagonist"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Sitara Dhawan",
      "aliases": [
       "Sitara",
-      "Sitara Watch Dogs 2"
+      "Sitara DedSec"
      ],
      "depth": "deep"
     },
     {
-     "name": "Josh Sitara",
+     "name": "Josh Sauchak",
      "aliases": [
       "Josh",
-      "Josh (Watch Dogs 2)"
+      "Josh DedSec"
      ],
      "depth": "deep"
     },
     {
-     "name": "Anna Grimsdottir",
+     "name": "T-Bone Grady",
      "aliases": [
-      "Grim",
-      "Sam Fisher's Grim",
-      "Anna Grímsdóttír"
+      "T-Bone",
+      "Raymond Kenney",
+      "Tbone"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Horatio Carlin",
+     "aliases": [
+      "Horatio",
+      "Horatio DedSec"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Defalt",
+     "aliases": [
+      "Defalt Watch Dogs",
+      "Dedsec Defalt"
      ],
      "depth": "deep"
     },
     {
      "name": "Rebecca Crane",
      "aliases": [
-      "Rebecca",
-      "Rebecca Crane (Assassin's Creed)"
+      "Rebecca Assassin's Creed",
+      "Rebecca Crane AC"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Rebecca Lansing",
+     "aliases": [
+      "Lansing",
+      "Rebecca System Shock"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Frank Pritchard",
+     "aliases": [
+      "Pritchard",
+      "Pritchard Deus Ex"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Dokkaebi",
+     "aliases": [
+      "Yumiko Imagawa",
+      "Dokkaebi Siege"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Charlie Cole",
+     "aliases": [
+      "Charlie",
+      "Charlie Splinter Cell"
      ],
      "depth": "deep"
     }
@@ -435,12 +682,17 @@
     {
      "kind": "wiki",
      "ref": "Category:Hackers in video games",
-     "why": "hacker characters in games"
+     "why": "direct category of video-game hackers"
     },
     {
      "kind": "wiki",
      "ref": "Category:Watch Dogs",
-     "why": "Watch Dogs characters and articles"
+     "why": "Watch Dogs characters and DedSec members"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fictional hackers",
+     "why": "includes game characters"
     }
    ]
   },
@@ -451,17 +703,16 @@
      "name": "Lain Iwakura",
      "aliases": [
       "Lain",
-      "Serial Experiments Lain",
-      "Iwakura Lain"
+      "Serial Experiments Lain"
      ],
      "depth": "npe"
     },
     {
      "name": "Ed",
      "aliases": [
-      "Radical Edward",
       "Edward Wong Hau Pepelu Tivrusky IV",
-      "Edward"
+      "Radical Edward",
+      "Edward Cowboy Bebop"
      ],
      "depth": "mid"
     },
@@ -469,8 +720,8 @@
      "name": "Motoko Kusanagi",
      "aliases": [
       "Major Kusanagi",
-      "The Major",
-      "Kusanagi"
+      "Major Motoko Kusanagi",
+      "Motoko"
      ],
      "depth": "mid"
     },
@@ -479,7 +730,7 @@
      "aliases": [
       "Daru",
       "Super Hacker Daru",
-      "Hashida"
+      "Itaru Daru"
      ],
      "depth": "mid"
     },
@@ -487,23 +738,41 @@
      "name": "Lucy",
      "aliases": [
       "Lucyna Kushinada",
-      "Lucy (Edgerunners)"
+      "Lucy Edgerunners",
+      "Lucyna"
      ],
-     "depth": "deep"
+     "depth": "mid"
     },
     {
-     "name": "Laughing Man",
+     "name": "The Laughing Man",
      "aliases": [
-      "The Laughing Man",
-      "Laughing Man (GITS)"
+      "Laughing Man",
+      "Laughing Man Ghost in the Shell"
      ],
      "depth": "deep"
     },
     {
      "name": "Kenji Koiso",
      "aliases": [
-      "Kenji",
-      "Kenji Koiso (Summer Wars)"
+      "Kenji Summer Wars",
+      "Koiso"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Jeremie Belpois",
+     "aliases": [
+      "Jérémie Belpois",
+      "Jeremy Belpois",
+      "Jeremie Code Lyoko"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Kazuma Ikezawa",
+     "aliases": [
+      "King Kazma",
+      "Kazma"
      ],
      "depth": "deep"
     }
@@ -512,12 +781,12 @@
     {
      "kind": "wiki",
      "ref": "Category:Fictional hackers",
-     "why": "includes anime hackers"
+     "why": "includes anime and manga hackers"
     },
     {
      "kind": "wiki",
-     "ref": "Category:Serial Experiments Lain",
-     "why": "Lain-related articles and characters"
+     "ref": "Category:Fictional programmers",
+     "why": "includes anime coders"
     }
    ]
   },
@@ -528,31 +797,31 @@
      "name": "Gilfoyle",
      "aliases": [
       "Bertram Gilfoyle",
-      "Bertram Gilfoyle (Silicon Valley)"
+      "Bertram Gilfoyle Silicon Valley"
      ],
      "depth": "npe"
     },
     {
      "name": "Richard Hendricks",
      "aliases": [
-      "Hendricks",
-      "Richard (Silicon Valley)"
+      "Richard Silicon Valley",
+      "Hendricks Pied Piper"
      ],
-     "depth": "mid"
-    },
-    {
-     "name": "Dinesh",
-     "aliases": [
-      "Dinesh Chugtai",
-      "Chugtai"
-     ],
-     "depth": "mid"
+     "depth": "npe"
     },
     {
      "name": "Maurice Moss",
      "aliases": [
       "Moss",
-      "Moss (IT Crowd)"
+      "Moss IT Crowd"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Dinesh Chugtai",
+     "aliases": [
+      "Dinesh",
+      "Dinesh Silicon Valley"
      ],
      "depth": "mid"
     },
@@ -560,55 +829,46 @@
      "name": "Roy Trenneman",
      "aliases": [
       "Roy",
-      "Roy (IT Crowd)"
+      "Roy IT Crowd"
      ],
      "depth": "mid"
     },
     {
-     "name": "Dennis Nedry",
+     "name": "Peter Gibbons",
      "aliases": [
-      "Nedry",
-      "Dennis Nedry (Jurassic Park)"
+      "Peter Office Space",
+      "Gibbons"
      ],
      "depth": "mid"
     },
     {
-     "name": "Cameron Howe",
+     "name": "Dilbert",
      "aliases": [
-      "Cameron",
-      "Cameron Howe (Halt and Catch Fire)"
+      "Dilbert engineer"
      ],
      "depth": "mid"
     },
     {
-     "name": "Kevin Flynn",
+     "name": "Michael Bolton",
      "aliases": [
-      "Flynn",
-      "Kevin Flynn (Tron)"
+      "Michael Bolton Office Space",
+      "Bolton Initech"
      ],
      "depth": "deep"
     },
     {
-     "name": "Alan Bradley",
+     "name": "Samir Nagheenanajar",
      "aliases": [
-      "Alan Bradley (Tron)",
-      "Bradley"
+      "Samir",
+      "Samir Office Space"
      ],
      "depth": "deep"
     },
     {
-     "name": "Milo Hoffman",
+     "name": "Lily Chan",
      "aliases": [
-      "Milo",
-      "Milo Hoffman (Antitrust)"
-     ],
-     "depth": "deep"
-    },
-    {
-     "name": "Gordon Clark",
-     "aliases": [
-      "Gordon Clark (Halt and Catch Fire)",
-      "Gordon"
+      "Lily Devs",
+      "Lily Chan Devs"
      ],
      "depth": "deep"
     },
@@ -616,7 +876,22 @@
      "name": "Jian-Yang",
      "aliases": [
       "Jian Yang",
-      "Jian-Yang (Silicon Valley)"
+      "Jian-Yang Silicon Valley"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gordon Clark HCF",
+     "aliases": [
+      "Gordon Clark Halt and Catch Fire"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Wally",
+     "aliases": [
+      "Wally Dilbert",
+      "Wally the engineer"
      ],
      "depth": "deep"
     }
@@ -624,13 +899,13 @@
    "sources": [
     {
      "kind": "wiki",
-     "ref": "Category:Silicon Valley (TV series) characters",
-     "why": "Pied Piper programmers"
+     "ref": "Category:Fictional programmers",
+     "why": "direct category of fictional programmers"
     },
     {
      "kind": "wiki",
-     "ref": "Category:The IT Crowd",
-     "why": "IT Crowd articles and characters"
+     "ref": "Category:Fictional hackers",
+     "why": "overlapping coders and IT staff"
     }
    ]
   }

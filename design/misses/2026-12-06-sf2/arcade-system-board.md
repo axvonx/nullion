@@ -1,0 +1,545 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## arcade-system-board · Name an arcade system board
+- 2D · ×1
+- 32X · ×1
+- 3D · ×1
+- 3D polygon graphics · ×1
+- 4X · ×1
+- A.B. Cop · ×1
+- AAA · ×1
+- AI · ×1
+- ALBEGASll · ×1
+- ALLS · ×1
+- AS-1 · ×1
+- Accessories · ×1
+- Ace Combat · ×1
+- Adaptations · ×1
+- Adventure · ×1
+- Advergame · ×1
+- After Burner · ×1
+- After Burner Climax · ×1
+- Air Trix · ×1
+- Alien Storm · ×1
+- Alien Syndrome · ×1
+- Allan Alcorn · ×1
+- Altered Beast · ×1
+- Altered Beast [ 66 ] · ×1
+- Amstrad Mega PC · ×1
+- Amusement venues · ×1
+- Answer X Answer · ×1
+- Apple Bandai Pippin · ×1
+- Arcade History · ×1
+- Arcade board · ×1
+- Arcade cabinet · ×1
+- Arcade game · ×1
+- Arcade games · ×1
+- Arcade system board · ×1
+- Arcade system boards · ×1
+- Arcade systems · ×1
+- Arcade1Up · ×1
+- Artillery · ×1
+- Asteroids · ×1
+- Astron Belt · ×1
+- Atari Football · ×1
+- Atari VCS · ×1
+- Audio game · ×1
+- Auto battler · ×1
+- Avalon no Kagi · ×1
+- Bagatelle · ×1
+- Bally Midway · ×1
+- Bandai Namco Holdings · ×1
+- Bandai RX-78 · ×1
+- Battle royale · ×1
+- Battlezone · ×1
+- Bayonetta · ×1
+- Beat 'em up · ×1
+- Beatmania · ×1
+- Best games · ×1
+- Big Buck · ×1
+- Block breaker · ×1
+- Bonanza Bros · ×1
+- Border Break · ×1
+- Brave Fire Fighters · ×1
+- Breakout · ×1
+- Brick People · ×1
+- Browser game · ×1
+- Buck Rogers · ×1
+- Bullet hell · ×1
+- Burning Rival · ×1
+- Business · ×1
+- By platform · ×1
+- CD · ×1
+- CMS · ×1
+- Cancelled games · ×1
+- Capcom Bowling · ×1
+- Category · ×1
+- Centipede · ×1
+- Chaos Code · ×1
+- Choplifter · ×1
+- Christian · ×1
+- Chunithm · ×1
+- Chunithm SUPERSTAR · ×1
+- Cinematronics · ×1
+- City-building · ×1
+- Claw crane · ×1
+- Claw machine · ×1
+- Climate change · ×1
+- Co-developed by Namco · ×1
+- Code of Joker · ×1
+- Coin-operated · ×1
+- ColecoVision · ×1
+- Color display [ 13 ] · ×1
+- CompactFlash · ×1
+- Computer Space · ×1
+- Crazy Taxi · ×1
+- Crazy Taxi 3 · ×1
+- Crimson Skies · ×1
+- D. D. Crew · ×1
+- Dark Edge · ×1
+- Darkstalkers · ×1
+- Data East · ×1
+- Daytona USA · ×1
+- Daytona USA 2 · ×1
+- Dead or Alive · ×1
+- Dead or Alive 2 · ×1
+- Dead or Alive 6 · ×1
+- Deck-building · ×1
+- Defender · ×1
+- Derby Owners Club · ×1
+- Designer · ×1
+- Developer · ×1
+- Development · ×1
+- Development studios · ×1
+- Devil May Cry · ×1
+- Die Hard Arcade · ×1
+- Dig Dug · ×1
+- Digi Casse · ×1
+- Digimon Virtual Pet · ×1
+- Dinosaur King · ×1
+- DirectX 11 · ×1
+- Donkey Kong · ×1
+- Donkey Kong Jr · ×1
+- Double Dragon · ×1
+- Doujin soft · ×1
+- Dragon Quest · ×1
+- Dragon's Lair · ×1
+- Dreamcast · ×1
+- Dreamcast Gun · ×1
+- Dreamcast VGA · ×1
+- Dreamcast services · ×1
+- Dreameye · ×1
+- Dual [ 8 ] [ 9 ] · ×1
+- Dual systems · ×1
+- Dungeon crawl · ×1
+- Dynamite Cop · ×1
+- E-DEL Sand · ×1
+- Educational · ×1
+- Electronic game · ×1
+- Eliminator · ×1
+- Emergent · ×1
+- Emulator · ×1
+- Endless runner · ×1
+- Escape room · ×1
+- Europa-R · ×1
+- Extraction · ×1
+- F-Zero AX · ×1
+- F1 Exhaust Note · ×1
+- F355 Challenge · ×1
+- FMV · ×1
+- FPS · ×1
+- Falling-sand · ×1
+- Fan game · ×1
+- Fantasy Zone · ×1
+- Farm life · ×1
+- Fatal Fury · ×1
+- Fighting · ×1
+- Fighting Vipers · ×1
+- Fighting Vipers 2 · ×1
+- Final Fight · ×1
+- Final Lap · ×1
+- Flight Combat · ×1
+- Franchise · ×1
+- Friendslop · ×1
+- Funky Head Boxers · ×1
+- GD-ROM · ×1
+- GE Aerospace · ×1
+- GP Rider · ×1
+- GP World · ×1
+- GPU · ×1
+- GTA clone · ×1
+- Gain Ground · ×1
+- Galaxian · ×1
+- Galaxy Force · ×1
+- Galaxy Force II · ×1
+- Galaxy Game · ×1
+- Game Gear · ×1
+- Game console · ×1
+- Game of chance · ×1
+- Game of skill · ×1
+- GameCube · ×1
+- GameWorks · ×1
+- Games of skill · ×1
+- Gauntlet · ×1
+- Gee Bee · ×1
+- General terms · ×1
+- Ghost Squad · ×1
+- Golden Axe · ×1
+- Golden Tee Golf · ×1
+- Gottlieb · ×1
+- Government · ×1
+- Grand strategy · ×1
+- Graphics · ×1
+- Gremlin Industries · ×1
+- Guinness World Records · ×1
+- Gun Fight · ×1
+- Hack and slash · ×1
+- Hang-On Jr · ×1
+- Hard Drivin · ×1
+- Hatsune Miku · ×1
+- Head On · ×1
+- Head On 2 · ×1
+- Hidden object · ×1
+- Hideki Kamiya · ×1
+- Hisashi Suzuki · ×1
+- Hitachi SH-2 · ×1
+- Hitachi SH-4 · ×1
+- Home console · ×1
+- Horror Survival · ×1
+- House of the Dead · ×1
+- Hyper Olympic · ×1
+- Hypercasual · ×1
+- Immersive sim · ×1
+- Incremental · ×1
+- Initial D · ×1
+- Initial D Arcade Stage · ×1
+- Intel Core i3 · ×1
+- Intel Core i5 · ×1
+- Intel Core i5 -6500 CPU · ×1
+- Intel i960 · ×1
+- Intellivision · ×1
+- JAMMA · ×1
+- Joypolis · ×1
+- Jungle Hunt · ×1
+- Jurassic Park · ×1
+- Kangaroo · ×1
+- Karate Champ · ×1
+- Kart racing · ×1
+- Killer Instinct · ×1
+- Kung-Fu Master · ×1
+- LCD Solarpower · ×1
+- LaserActive · ×1
+- LaserDisc · ×1
+- Let's Go Island 3D · ×1
+- Let's Go Jungle · ×1
+- Level design · ×1
+- Licensed · ×1
+- Licensed consoles · ×1
+- Light gun · ×1
+- Lightspeed · ×1
+- Lindbergh · ×1
+- List of games · ×1
+- Lockheed Martin · ×1
+- Love & Berry · ×1
+- Love and Berry · ×1
+- Lunar Lander · ×1
+- MAME · ×1
+- MMORPG · ×1
+- MOBA · ×1
+- MUD · ×1
+- Macintosh · ×1
+- Maimai DX · ×1
+- Marble Madness · ×1
+- Mario Kart Arcade GP · ×1
+- Mario Kart Arcade GP 2 · ×1
+- Marvel vs. Capcom 2 · ×1
+- Masocore · ×1
+- Masocore Kaizo · ×1
+- Master System · ×1
+- Match-three · ×1
+- Medal game · ×1
+- Mega Drive / Genesis · ×1
+- Mega Drive / Genesis CD · ×1
+- Mega Drive/Genesis · ×1
+- Mega Play [ 65 ] · ×1
+- Mega System 1 · ×1
+- Mega System 32 · ×1
+- Mega-Tech Arcade System · ×1
+- Mega-Tech Mega Play · ×1
+- MegaPlay · ×1
+- Merchandiser · ×1
+- Metroidvania · ×1
+- Microsoft · ×1
+- Midway Games · ×1
+- Millipede · ×1
+- Minigame · ×1
+- Missile Command · ×1
+- Mobile game · ×1
+- Model 1 · ×1
+- Model 3 · ×1
+- Monaco GP · ×1
+- Money booth · ×1
+- Monkey Ball · ×1
+- Monster-taming · ×1
+- Montavista Linux · ×1
+- Mortal Kombat · ×1
+- Motorola 68000 · ×1
+- Mr. Do! · ×1
+- Ms. Pac-Man · ×1
+- Multiplayer · ×1
+- Mushiking · ×1
+- Music Rhythm · ×1
+- Mutoscope · ×1
+- NA-1 · ×1
+- NASCAR Arcade · ×1
+- NB-1 · ×1
+- NBA Jam · ×1
+- ND-1 · ×1
+- NEC V60 · ×1
+- NFL Football · ×1
+- Namco Arcade Stick · ×1
+- Naomi Campbell · ×1
+- Nintendo · ×1
+- Nintendo Wii · ×1
+- Nolan Bushnell · ×1
+- Non-game · ×1
+- Nonlinear · ×1
+- Nonviolent · ×1
+- Nu Nu 1.1 Nu 2 · ×1
+- Nvidia GeForce · ×1
+- Ollie King · ×1
+- Online game · ×1
+- Online gaming services · ×1
+- Open world · ×1
+- Operation G.H.O.S.T · ×1
+- Oshare Majo · ×1
+- Other genres · ×1
+- Out Run · ×1
+- OutRun 2 · ×1
+- PC · ×1
+- PC game · ×1
+- PC game Linux · ×1
+- PVP · ×1
+- Pac-Man clones · ×1
+- Pachinko · ×1
+- Paperboy · ×1
+- Pentium 4 · ×1
+- Pentium Dual-Core · ×1
+- Periscope · ×1
+- Personalized · ×1
+- Persuasive · ×1
+- Phong shading · ×1
+- Photo booth · ×1
+- Photography · ×1
+- Pinball machines · ×1
+- Planet Harriers · ×1
+- Platform · ×1
+- Platformer · ×1
+- Platforms · ×1
+- PlayStation · ×1
+- PlayStation 2 · ×1
+- Player modes · ×1
+- Pokémon Battrio · ×1
+- Pokémon Ga-Olé · ×1
+- Pokémon Tretta · ×1
+- Pole Position · ×1
+- Pong-Tron · ×1
+- Portable devices · ×1
+- Power Drift · ×1
+- Power Pad · ×1
+- Power Stone · ×1
+- Print Club · ×1
+- Producer · ×1
+- Production · ×1
+- Programmer · ×1
+- Programming · ×1
+- Pronto System 16 · ×1
+- Pump It Up · ×1
+- Quest of D · ×1
+- R360 · ×1
+- RAMBO · ×1
+- RISC · ×1
+- ROM hack · ×1
+- RTS · ×1
+- RTT · ×1
+- Race Driver · ×1
+- Race Drivin · ×1
+- Rad Mobile · ×1
+- Rad Mobile [ 69 ] · ×1
+- Raw Thrills · ×1
+- Real-time · ×1
+- Redemption game · ×1
+- Renegade · ×1
+- Rhythm Tengoku · ×1
+- Robotron · ×1
+- Roguelike · ×1
+- Role-playing · ×1
+- Rolling Thunder · ×1
+- SCSK Corporation · ×1
+- SG-1000 · ×1
+- SNK · ×1
+- STV · ×1
+- Samba de Amigo · ×1
+- Sangokushi Taisen · ×1
+- Scramble · ×1
+- Scud Race · ×1
+- Sea Wolf · ×1
+- Sega Account · ×1
+- Sega Card · ×1
+- Sega Channel · ×1
+- Sega Forever · ×1
+- Sega Golf Club · ×1
+- Sega Meganet · ×1
+- Sega Net Link · ×1
+- Sega Ninja · ×1
+- Sega R360 · ×1
+- Sega Race TV · ×1
+- Sega Rally · ×1
+- Sega Rally 2 · ×1
+- Sega Rally 3 · ×1
+- Sega Rally Championship · ×1
+- Sega Sammy Holdings · ×1
+- Sega Saturn · ×1
+- Sega Titan ‑ Video · ×1
+- Sega VR · ×1
+- Sega World · ×1
+- Sega World Sydney · ×1
+- Sega Zone · ×1
+- Sega v. Accolade · ×1
+- SegaSonic the Hedgehog · ×1
+- SegaWorld London · ×1
+- Sengoku Taisen · ×1
+- Serious Art · ×1
+- Sexual Eroge · ×1
+- Shadow Dancer · ×1
+- Shin Mushiking · ×1
+- Shining Force Cross · ×1
+- Shinobi [ 66 ] · ×1
+- Shoot 'em up · ×1
+- Shooting Master · ×1
+- Side-scrolling · ×1
+- Sim racing · ×1
+- Simulation · ×1
+- Single-player · ×1
+- Skee-ball · ×1
+- Slot machine · ×1
+- Social network · ×1
+- Sokoban-like · ×1
+- Sonic Team · ×1
+- Sonic the Fighters · ×1
+- Soul Surfer · ×1
+- Soulslike · ×1
+- Space Ace · ×1
+- Space Duel · ×1
+- Space Fury · ×1
+- Space Harrier · ×1
+- Space Invaders · ×1
+- Space Odyssey · ×1
+- Spacewar! · ×1
+- SpikeOut · ×1
+- Sprint 2 · ×1
+- Square Enix · ×1
+- Star Trek · ×1
+- Star Wars · ×1
+- Star Wars Arcade · ×1
+- Stargate · ×1
+- Starhorse · ×1
+- Starhorse 2 · ×1
+- Strategy · ×1
+- Street Fighter · ×1
+- SuFami Turbo · ×1
+- Submarine · ×1
+- Super Cobra · ×1
+- Super Hang-On · ×1
+- Super Hang-On [ 66 ] · ×1
+- Super Monaco GP · ×1
+- Super Scaler · ×1
+- Super Sprint · ×1
+- Survival · ×1
+- Survival horror · ×1
+- System 1 System 2 · ×1
+- System 11 · ×1
+- System 12 · ×1
+- System 16 System 18 · ×1
+- System 21 · ×1
+- System 22 · ×1
+- System 23 · ×1
+- System 24 · ×1
+- System 32 · ×1
+- System E · ×1
+- System N2 · ×1
+- SystemSP · ×1
+- TBS · ×1
+- TBT · ×1
+- TBT Artillery · ×1
+- TPS · ×1
+- TV JACK · ×1
+- TV JACK [ ja ] · ×1
+- Tactical · ×1
+- Tactical RPG · ×1
+- Takara Tomy · ×1
+- Tamagotchi · ×1
+- Ted Dabney · ×1
+- Tekken 2 · ×1
+- Tekken 3 · ×1
+- TeraDrive · ×1
+- Terebikko · ×1
+- Text-based · ×1
+- The House of the Dead · ×1
+- The House of the Dead 2 · ×1
+- The House of the Dead 4 · ×1
+- Thunder Blade · ×1
+- Tile-matching · ×1
+- Time Traveler · ×1
+- Time management · ×1
+- Too Spicy · ×1
+- Top Skater · ×1
+- Tower defense · ×1
+- Toys-to-life · ×1
+- Transformers · ×1
+- Turbo Outrun · ×1
+- Turn-based · ×1
+- Twin-stick · ×1
+- US$ · ×1
+- Universal · ×1
+- Unreal Engine 4 · ×1
+- VCO Object · ×1
+- VMU · ×1
+- VR-1 · ×1
+- Video game consoles · ×1
+- Video game franchises · ×1
+- Video games · ×1
+- Virtua Cop · ×1
+- Virtua Cop 2 · ×1
+- Virtua Cop 3 · ×1
+- Virtua Fighter · ×1
+- Virtua Fighter 2 · ×1
+- Virtua Fighter 3 · ×1
+- Virtua Fighter 4 · ×1
+- Virtua Fighter 5 · ×1
+- Virtua Fighter Remix · ×1
+- Virtua Racing · ×1
+- Virtua Striker 3 · ×1
+- Virtua Striker 4 · ×1
+- Virtua Tennis 3 · ×1
+- Virtual Console · ×1
+- Virtual pet · ×1
+- Virtual reality · ×1
+- Virtual-On · ×1
+- Visual novel · ×1
+- WMS Industries · ×1
+- Walking sim · ×1
+- Western world · ×1
+- Wild Riders · ×1
+- Williams · ×1
+- Wing War · ×1
+- Wonder Boy · ×1
+- WonderSwan · ×1
+- Wonderland Wars · ×1
+- X Board · ×1
+- X-Y · ×1
+- Y Board · ×1
+- Yu Suzuki · ×1
+- Zilog Z80 · ×1
+- e-Amusement · ×1
+- pseudo-3D · ×1

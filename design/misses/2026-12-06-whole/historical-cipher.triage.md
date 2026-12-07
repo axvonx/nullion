@@ -1,0 +1,1028 @@
+# Missed-guess triage: historical-cipher.md (2026-12-06)
+
+## historical-cipher · Name a historical cipher
+
+- 3-Way (×1): not an answer: No known historical cipher system by this name.
+- 5-UCO (×1): not an answer: No known historical cipher system by this name.
+- 6AC/3 (×1): not an answer: No known historical cipher system by this name.
+- A-21 (×1): not an answer: Unsure whether this is a named historical cipher system.
+- A100 (×1): not an answer: No known historical cipher system by this name.
+- A5/1 (×1): not an answer: GSM stream cipher from the modern digital era, not a classical or mechanical system.
+- A5/2 (×1): not an answer: GSM stream cipher from the modern digital era, not a classical or mechanical system.
+- AACS encryption key controversy (×1): not an answer: An event about a modern DRM scheme, not a cipher system.
+- ACE Encrypt (×1): not an answer: No historical cipher by this name; not a pre-computing system.
+- ACE-KEM (×1): not an answer: Modern post-quantum key encapsulation scheme, not historical.
+- ACEC (×1): not an answer: No known historical cipher system by this name.
+- ACS-2 (×1): not an answer: No known historical cipher system by this name.
+- ADONIS (×1): not an answer: Not a known historical cipher system.
+- AEG Telefunken (×1): not an answer: A company name, not a named cipher system.
+- AFSAM-7 (×1): not an answer: Unsure whether this is a named historical cipher machine.
+- AGAT (×1): not an answer: Soviet computer series, not a cipher.
+- AIM (×1): not an answer: Not a historical cipher system.
+- AIM-II (×1): not an answer: Not a historical cipher system.
+- ANDVT (×1): not an answer: Late-20th-century military secure voice terminal, not a classical or mechanical cipher.
+- ANT (×1): not an answer: Not a known historical cipher system.
+- ASCII (×1): not an answer: A character encoding standard, not a cipher.
+- AT&T (×1): not an answer: A company name, not a cipher system.
+- ATM cards (×1): not an answer: Banking cards, not a cipher.
+- Addiator Duplex Code (×1): not an answer: No known cipher by this name; Addiator is a mechanical calculator brand.
+- Advanced Encryption Standard (×1): not an answer: Modern standard from 2001, not a pre-computing cipher.
+- Alberti (×1): the model's name 'Alberti cipher' is already in the bank: Leon Battista Alberti's polyalphabetic cipher, a classical system invented in the 1460s.
+- Alberti Disc (×1): **to the Inbox** as Alberti cipher disc (race): Alberti's mechanical cipher disc, a historical mechanical implementation of his polyalphabetic cipher.
+- Alcatel (×1): not an answer: A telecommunications company, not a cipher system.
+- All cipher machines (×1): not an answer: A generic category, not a named cipher system.
+- Alpha (×1): not an answer: Not a named cipher system.
+- Alphabetical order (×1): not an answer: A sorting method, not a cipher system.
+- Alvis (×1): not an answer: A British vehicle manufacturer, not a cipher.
+- American National Standards Institute (×1): not an answer: A standards body, not a cipher.
+- Annie Decoder (×1): not an answer: A promotional decoder toy, not a named cipher system.
+- Anonymous remailer (×1): not an answer: An email relay service, not a cipher.
+- Aristo (×1): not an answer: A slide rule brand, not a cipher.
+- Aroflex (×1): not an answer: Not a recognised cipher system.
+- Aroflex II (×1): not an answer: Not a recognised cipher system.
+- Arthur Conan Doyle (×1): not an answer: An author; his Dancing Men cipher is fictional.
+- Ascom (×1): not an answer: A company name, not a named cipher system.
+- Asymmetric key algorithm (×1): not an answer: A generic modern category, not a historical cipher.
+- Attack models (×1): not an answer: A cryptanalysis concept, not a cipher system.
+- Attack models Chosen-ciphertext (×1): not an answer: A cryptanalysis concept, not a cipher system.
+- Authentication (×1): not an answer: A security concept, not a cipher system.
+- Autovon (×1): not an answer: A US military telephone network, not a cipher.
+- B-21 (×1): not an answer: An aircraft designation, not a cipher system.
+- B-211 (×1): not an answer: Unsure of any cipher system by this name.
+- B-52 (×1): not an answer: A bomber aircraft, not a cipher.
+- B-61 (×1): not an answer: A nuclear bomb designation, not a cipher.
+- B-62 (×1): not an answer: Not a recognised cipher system.
+- B-621 (×1): not an answer: No known historical cipher system goes by this designation.
+- BA-1304 (×1): not an answer: No known historical cipher system goes by this designation.
+- BA-1403 (×1): not an answer: No known historical cipher system goes by this designation.
+- BBC (×1): not an answer: A broadcaster, not a cipher.
+- BC-38 (×1): **to the Inbox** as BC-38 (heisenbug): A US Army cylinder cipher device of the WWII era, derived from the M-94 lineage.
+- BC-52 (×1): not an answer: I cannot confirm a historical cipher system by this designation.
+- BC-543 (×1): **to the Inbox** as BC-543 (race): A US Army mechanical cylinder cipher device used in WWII.
+- BEAR (×1): not an answer: Not a named cipher system; it is an animal or an unrelated term.
+- BID/08 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/150 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/250 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/30 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/460 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/470 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/50 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/560 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/590 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/610 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/620 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/700 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/950 (×1): not an answer: No known historical cipher system goes by this designation.
+- BID/980 (×1): not an answer: No known historical cipher system goes by this designation.
+- BP-24 (×1): not an answer: No known historical cipher system goes by this designation.
+- BPK-125 (×1): not an answer: No known historical cipher system goes by this designation.
+- BVO (×1): not an answer: No known historical cipher system goes by this designation.
+- Babington Plot (×1): not an answer: A 1586 conspiracy against Elizabeth I, not a cipher system, though it used one.
+- Bacon (×1): the model's name "Bacon's cipher" is already in the bank: Francis Bacon's 1605 biliteral cipher is a named historical cipher system.
+- Barbie (×1): not an answer: A doll brand, not a cipher.
+- Batch cryptography (×1): not an answer: A modern cryptographic technique, not a named historical cipher.
+- Baudot (×1): not an answer: Baudot code is a telegraph character encoding, not a cipher system.
+- Beale ciphers (×1): **to the Inbox** as Beale ciphers (race): The 1885 Beale ciphers are a named, historical book-and-number cipher system.
+- Beich Secret Code-Maker (×1): not an answer: Not a recognised historical cipher system.
+- Bernstein v. United States (×1): not an answer: A 1990s court case about cryptography export controls, not a cipher.
+- Beyer (×1): not an answer: Not a recognised historical cipher; unsure.
+- Bigram tables (×1): not an answer: A cryptanalysis aid, not a cipher system.
+- Birthday attack (×1): not an answer: A modern cryptanalytic attack on hash functions, not a cipher.
+- Black-bag cryptanalysis (×1): not an answer: A covert-entry espionage technique, not a cipher.
+- Bletchley Park (×1): not an answer: A codebreaking site, not a cipher system.
+- Block cipher modes of operation (×1): not an answer: Modern concept, not a historical cipher.
+- Blowfish (×1): not an answer: A 1993 modern block cipher, not pre-computing.
+- Boe Code (×1): not an answer: Not a recognised historical cipher; unsure.
+- Bomba (×1): not an answer: A Polish codebreaking machine, not a cipher system.
+- Bombe (×1): not an answer: A codebreaking machine used against Enigma, not a cipher system.
+- Book (×1): not an answer: Too vague to name a specific cipher system.
+- Books on cryptography (×1): not an answer: Not a cipher; refers to literature.
+- Boomerang attack (×1): not an answer: A modern block-cipher cryptanalysis technique, not a cipher.
+- Borg cipher (×1): not an answer: Not a recognised historical cipher; unsure.
+- Bosch (×1): not an answer: A company name, not a cipher.
+- Brahms (×1): not an answer: A composer, not a cipher.
+- Brown Boveri (×1): not an answer: An engineering company, not a cipher.
+- Bruce Schneier (×1): not an answer: A person, not a cipher system.
+- Brute force attack (×1): not an answer: A cryptanalysis method, not a cipher system.
+- C-1100 (×1): not an answer: Not a cipher system I can confidently identify.
+- C-35 (×1): **to the Inbox** as C-35 (race): Hagelin C-35, a mechanical cipher machine from the 1930s.
+- C-36 (×1): **to the Inbox** as C-36 (race): Hagelin C-36, a mechanical cipher machine from the 1930s to 1950s.
+- C-37 (×1): **to the Inbox** as C-37 (heisenbug): Hagelin C-37, a mechanical cipher machine.
+- C-38 (×1): **to the Inbox** as C-38 (race): Hagelin C-38, a mechanical cipher machine.
+- C-443 (×1): not an answer: Not a cipher system I can confidently identify.
+- C-446 (×1): not an answer: Not a cipher system I can confidently identify.
+- C-48 (×1): **to the Inbox** as C-48 (race): Hagelin C-48, a mechanical cipher machine.
+- C-52 (×1): **to the Inbox** as C-52 (race): Hagelin C-52, a mechanical cipher machine.
+- C-52/30 (×1): not an answer: Not a cipher system I can confidently identify.
+- C-kaart (×1): not an answer: Not a cipher system I can confidently identify.
+- CAST5 (×1): not an answer: A modern block cipher from 1996, after the pre-computing era.
+- CAST6 (×1): not an answer: A modern block cipher from 1998, after the pre-computing era.
+- CBC-MAC (×1): not an answer: A modern message authentication construction, not a historical cipher.
+- CD-55 (×1): **to the Inbox** as CD-55 (heisenbug): Hagelin CD-55, a mechanical pocket cipher machine.
+- CD-57 (×1): **to the Inbox** as CD-57 (race): Hagelin CD-57, a mechanical pocket cipher machine.
+- CK-42 (×1): not an answer: Not a cipher system I can confidently identify.
+- CMEA (×1): not an answer: An economic organization, not a cipher.
+- CRM-008 (×1): not an answer: Not a cipher system I can confidently identify.
+- CS-Cipher (×1): not an answer: A modern block cipher, not a historical one.
+- CSE-280 (×1): not an answer: Not a cipher system I can confidently identify.
+- CSE-580 (×1): not an answer: Not a cipher system I can confidently identify.
+- CSP-488 (×1): **to the Inbox** as CSP-488 (heisenbug): Hagelin CSP-488, a mechanical cipher machine.
+- CSP-493 (×1): not an answer: A model-style code, not a named cipher system.
+- CSZ-6 (×1): not an answer: A model-style code, not a named cipher system.
+- CTE-020 (×1): not an answer: A model-style code, not a named cipher system.
+- CURRENT (×1): not an answer: A common word, not a cipher.
+- CVX-396 (×1): not an answer: A model-style code, not a named cipher system.
+- CX-52 (×1): **to the Inbox** as CX-52 (heisenbug): A Crypto AG rotor cipher machine from the 1950s, a mechanical cipher used before modern computing.
+- CYZ-10 (×1): not an answer: Unable to verify as a named historical cipher.
+- Caesar Slide Rule (×1): not an answer: Not a recognised named cipher device; the description is too loose to confirm.
+- Caesar box (×1): not an answer: Unable to confirm as a named historical cipher system.
+- Caesar wheel (×1): **to the Inbox** as Caesar wheel (npe): A cipher disk or wheel implementing the classical Caesar cipher.
+- Camellia (×1): not an answer: A modern block cipher from 2000, not historical.
+- Capstone Chip (×1): not an answer: A 1990s NSA chip, not a historical cipher.
+- Carlisle Adams (×1): not an answer: A cryptographer, not a cipher system.
+- Certificate authority (×1): not an answer: A modern PKI concept, not a cipher.
+- Certificate revocation (×1): not an answer: A modern PKI concept, not a cipher.
+- Certificate-based encryption (×1): not an answer: A modern public-key scheme, not historical.
+- Certificateless cryptography (×1): not an answer: A modern public-key paradigm, not historical.
+- ChaCha20 (×1): not an answer: A modern stream cipher from 2008, not historical.
+- Chameleon (×1): not an answer: A modern cryptographic primitive, not a historical cipher.
+- Chaotic cryptology (×1): not an answer: A modern field of study, not a named cipher system.
+- Charles de La Roncière (×1): not an answer: A historian, not a cipher system.
+- ChiMaAG (×1): not an answer: A company abbreviation, not a cipher system.
+- Chiffriermaschinen AG (×1): not an answer: A company that made cipher machines, not a cipher system.
+- Chiffrierschieber Cäsar (×1): not an answer: Unable to confirm as a documented historical cipher system.
+- Chor-Rivest (×1): not an answer: A modern knapsack public-key cryptosystem from 1988.
+- Chosen-ciphertext (×1): not an answer: This is a cryptanalysis attack model, not a cipher system.
+- Chosen-plaintext (×1): not an answer: This is a cryptanalysis attack model, not a cipher system.
+- Cicada 3301 (×1): not an answer: This is an online puzzle hunt, not a cipher system.
+- CipherSaber (×1): not an answer: It is a 1995 RC4-based scheme, which postdates the historical period the prompt asks for.
+- Ciphertext indistinguishability (×1): not an answer: This is a security notion, not a named cipher system.
+- Ciphertext-only (×1): not an answer: This is an attack model, not a cipher system.
+- Ciphony I (×1): not an answer: It was an analog secure-speech system, and I am not certain it counts as a cipher system.
+- Citadel I (×1): not an answer: I cannot confirm it as a named historical cipher system.
+- Citadel II (×1): not an answer: I cannot confirm it as a named historical cipher system.
+- Clipper Chip (×1): not an answer: It is a 1993 escrowed encryption chip, which postdates the historical period.
+- Cold boot attack (×1): not an answer: This is a memory-extraction attack, not a cipher system.
+- Colex (×1): not an answer: I cannot confirm it as a named historical cipher system.
+- Columnar (×1): the model's name 'Columnar transposition' is already in the bank: Columnar transposition is a classical transposition cipher, usually shortened to 'Columnar'.
+- Commitment schemes (×1): not an answer: This is a modern cryptographic primitive, not a historical cipher.
+- Communication Theory of Secrecy Systems (×1): not an answer: This is Shannon's 1949 paper, not a cipher system.
+- Communications Security Establishment (×1): not an answer: This is a Canadian intelligence agency, not a cipher.
+- Communicator H (×1): not an answer: I cannot confirm it as a named historical cipher system.
+- Condenser PBJ (×1): not an answer: I cannot confirm it as a named historical cipher system.
+- Confederate Cipher Disc (×1): **to the Inbox** as Confederate Cipher Disc (leak): It was a mechanical Vigenère-style disc used by the Confederacy during the US Civil War.
+- Contact analysis (×1): not an answer: This is not a cipher system.
+- Contents of this page (×1): not an answer: This is page text, not a cipher.
+- Cougar (×1): not an answer: It is a modern NSA-designed stream cipher, not a historical one.
+- CrypTool (×1): not an answer: It is an educational software tool, not a cipher.
+- Crypset 100 (×1): not an answer: I cannot confirm it as a named historical cipher system.
+- Cryptanalytic machines (×1): not an answer: This is a category of devices, not a named cipher system.
+- Cryptel 240 (×1): not an answer: A late-20th-century telephone encryptor device, not a classical or mechanical cipher system.
+- Cryptel 245 (×1): not an answer: A late-20th-century telephone encryptor device, not a classical or mechanical cipher system.
+- Crypto AG (×1): not an answer: A company that manufactured cipher machines, not a cipher system.
+- Crypto Index (×1): not an answer: Not a recognised cipher system.
+- Crypto International AG (×1): not an answer: A company name, not a cipher system.
+- CryptoPhone IP-19 (×1): not an answer: A modern secure smartphone, not a historical cipher.
+- Cryptograph Alpha (×1): not an answer: Not a recognised historical cipher system.
+- Cryptograph-CR Mk II (×1): not an answer: Not a recognised historical cipher system.
+- Cryptographer (×1): not an answer: A person who practises cryptography, not a cipher system.
+- Cryptographic hash functions (×1): not an answer: A modern cryptographic primitive, not a historical cipher.
+- Cryptographic key (×1): not an answer: A general concept, not a named cipher system.
+- Cryptography and law enforcement (×1): not an answer: A policy topic, not a cipher system.
+- Cryptography and law enforcement Telephone wiretapping (×1): not an answer: A policy topic, not a cipher system.
+- Cryptography laws in different nations (×1): not an answer: A legal topic, not a cipher system.
+- Cryptologia (×1): not an answer: An academic journal, not a cipher system.
+- Cryptophon 1100 (×1): not an answer: Not a recognised historical cipher system.
+- Cryptophone 7000 (×1): not an answer: A device or product name, not a historical cipher system.
+- Cryptovox SE-160 (×1): not an answer: A telephone encryption device, not a historical cipher system.
+- Cryptovox SE-660 (×1): not an answer: A telephone encryption device, not a historical cipher system.
+- Crystal (×1): not an answer: Not a recognised cipher system.
+- Culture and the arts (×1): not an answer: A general subject heading, not a cipher system.
+- CyOne (×1): not an answer: Not a recognised historical cipher system.
+- Cypris (×1): not an answer: Not a recognised historical cipher system.
+- D1118-B (×1): not an answer: Not a recognised historical cipher system.
+- DA-8520 (×1): not an answer: Not a recognised historical cipher system.
+- DBT (×1): not an answer: Not a known historical cipher system; the acronym does not match any named classical or mechanical cipher.
+- DDR (×1): not an answer: Refers to DDR memory or the Dance Dance Revolution game, not a cipher.
+- DH-26 (×1): not an answer: Not a known historical cipher system.
+- DS-101 (×1): not an answer: Not a known historical cipher system.
+- DS-102 (×1): not an answer: Not a known historical cipher system.
+- DS-6001 (×1): not an answer: Not a known historical cipher system.
+- DSM Voice (×1): not an answer: Not a known historical cipher system.
+- DSU (×1): not an answer: Not a known historical cipher system.
+- DSVT (×1): not an answer: A secure voice terminal, not a cipher system.
+- DUDEK (×1): not an answer: Not a known historical cipher system.
+- DV-505 (×1): not an answer: Not a known historical cipher system.
+- DVP (×1): not an answer: Not a known historical cipher system.
+- Dacolex (×1): not an answer: Unable to confirm it as a named historical cipher system, so treated as unsure.
+- Dacolex 15 (×1): not an answer: Unable to confirm it as a named historical cipher system, so treated as unsure.
+- Daniel J. Bernstein (×1): not an answer: A person (cryptographer), not a cipher system.
+- Data Encryption Standard (×1): not an answer: A real cipher, but a 1970s computer-era standard rather than a pre-computing classical or mechanical cipher.
+- Datotek (×1): not an answer: A cipher equipment company, not a cipher system.
+- David Chaum (×1): not an answer: A person (cryptographer), not a cipher system.
+- David Wheeler (×1): not an answer: A person (computer scientist), not a cipher system.
+- Davies' attack (×1): not an answer: A cryptanalytic attack, not a cipher system.
+- DeCSS (×1): not an answer: A DVD decryption program, not a historical cipher.
+- Debosnys cipher (×1): not an answer: Unable to confirm it as a named historical cipher system, so treated as unsure.
+- Decipher (×1): not an answer: A generic word, not a named cipher system.
+- Decipher II (×1): not an answer: Not a known historical cipher system.
+- Decipher III (×1): not an answer: Not a known historical cipher system.
+- Defence Signals Directorate (×1): not an answer: An Australian signals intelligence agency, not a cipher.
+- Definitions (×1): not an answer: Not a cipher; a generic word.
+- Delphi (×1): not an answer: Ancient oracle or a programming language, not a cipher.
+- Dervish (×1): not an answer: Not a recognised historical cipher.
+- Dick Tracy Code-Maker (×1): not an answer: A comic-strip premium toy; not a recognised historical cipher system, and I am unsure.
+- Dictionary attack (×1): not an answer: A password-cracking technique, not a cipher.
+- Differential cryptanalysis (×1): not an answer: A modern attack technique from 1990, not a cipher.
+- Differential fault analysis (×1): not an answer: A modern attack technique, not a cipher.
+- Diffie-Hellman (×1): not an answer: A modern key-exchange protocol from 1976, not a historical cipher.
+- Diffie–Hellman (×1): not an answer: A modern key-exchange protocol from 1976, not a historical cipher.
+- Digital Millennium Copyright Act (×1): not an answer: A US copyright law, not a cipher.
+- Digital currency (×1): not an answer: A generic modern concept, not a cipher.
+- Digital rights management (×1): not an answer: A modern access-control concept, not a cipher.
+- Digital signatures (×1): not an answer: A modern cryptographic primitive, not a historical cipher.
+- Dining cryptographers problem (×1): not an answer: A modern anonymity puzzle from 1988, not a cipher.
+- Discret (×1): not an answer: Not a recognised cipher; likely a misspelling of nothing.
+- Don Coppersmith (×1): not an answer: A cryptographer, not a cipher.
+- Dorabella Cipher (×1): **to the Inbox** as Dorabella cipher (leak): Edward Elgar's 1897 substitution cipher, a named pre-computing cipher.
+- Dorabella cipher (×1): already added to the Inbox earlier in this run: Edward Elgar's 1897 substitution cipher, a named pre-computing cipher.
+- E-20 (×1): not an answer: Not a recognised historical cipher, and I am unsure.
+- E-20M (×1): not an answer: Not a recognised historical cipher, and I am unsure.
+- ECDH (×1): not an answer: Elliptic-curve Diffie-Hellman, a modern key exchange.
+- ECHELON (×1): not an answer: A signals intelligence surveillance system, not a cipher.
+- ECIES (×1): not an answer: A modern elliptic-curve encryption scheme, not historical.
+- ECM Mk.II (×1): **to the Inbox** as ECM Mark II (race): The US Navy's SIGABA rotor cipher machine, used in World War II.
+- ECRYPT (×1): not an answer: ECRYPT is a European cryptology research network, not a cipher system.
+- EDC (×1): not an answer: EDC is not a named historical cipher system.
+- EMU (×1): not an answer: EMU is not a named historical cipher system.
+- EMU Alpha (×1): not an answer: I can't identify this as a named historical cipher system.
+- EPOC (×1): not an answer: EPOC was an operating system from Psion, not a cipher.
+- EROLET (×1): not an answer: I can't verify this as a named historical cipher system.
+- ET-10 (×1): not an answer: I can't identify this as a named historical cipher system.
+- ETCRRM (×1): not an answer: This does not correspond to any known historical cipher system.
+- ETH (×1): not an answer: ETH is an abbreviation for Ethereum or ETH Zurich, not a cipher.
+- East Germany (×1): not an answer: East Germany is a former country, not a cipher system.
+- Ecolex 10 (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex 20 (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex I (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex II (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex IIB (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex III (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex IV (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex V (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Ecolex X (×1): not an answer: I am unsure this is a named historical cipher system, so I cannot confirm it.
+- Edgar Allan Poe (×1): not an answer: Poe was a writer who wrote about ciphers, not a cipher system.
+- El Gamal (×1): not an answer: ElGamal is a public-key scheme from 1985, not a pre-computing historical cipher.
+- Elcrobit 3-2 (×1): **to the Inbox** as Elcrobit 3-2 (heisenbug): Elcrobit is a East German rotor cipher machine family, used before modern computing.
+- Elcrobit 96 (×1): **to the Inbox** as Elcrobit 96 (heisenbug): Elcrobit is a East German rotor cipher machine family, used before modern computing.
+- Elcrodat 4-1 (×1): **to the Inbox** as Elcrodat 4-1 (heisenbug): Elcrodat is a East German rotor cipher machine family, used before modern computing.
+- Elcrodat 6-2 (×1): **to the Inbox** as Elcrodat 6-2 (heisenbug): Elcrodat is a East German rotor cipher machine family, used before modern computing.
+- Elcrotel 5 (×1): not an answer: I can't identify a cipher system by this name, so I'm treating it as not a member.
+- Elcrovox 1-3 (×1): not an answer: I can't identify a cipher system by this name, so I'm treating it as not a member.
+- Elcrovox 1-4D (×1): not an answer: I can't identify a cipher system by this name, so I'm treating it as not a member.
+- Electronic voting (×1): not an answer: Electronic voting is a process, not a named cipher system.
+- Eli Biham (×1): not an answer: Eli Biham is a cryptographer, not a cipher system.
+- Elliptic curve cryptography (×1): not an answer: Elliptic curve cryptography is modern, not a pre-computing cipher.
+- Elonka Dunin (×1): not an answer: Elonka Dunin is a person, not a cipher system.
+- Encryption / decryption (×1): not an answer: This is a general process, not a named cipher system.
+- Encyclopedia of Cryptography and Security (×1): not an answer: This is a reference book, not a cipher system.
+- Enigma A (×1): **to the Inbox** as Enigma A (race): Enigma A was an early commercial model of the Enigma machine, used before modern computing.
+- Enigma B (×1): **to the Inbox** as Enigma B (race): Enigma B was an early commercial model of the Enigma machine, used before modern computing.
+- Enigma C (×1): **to the Inbox** as Enigma C (race): Enigma C was an early commercial model of the Enigma machine, used before modern computing.
+- Enigma D (×1): **to the Inbox** as Enigma D (race): Enigma D was a commercial model of the Enigma machine, used before modern computing.
+- Enigma E (×1): **to the Inbox** as Enigma E (race): Enigma E was a commercial model of the Enigma machine, used before modern computing.
+- Enigma Family Tree (×1): not an answer: This describes a family-of-models diagram, not a cipher system.
+- Enigma H (×1): **to the Inbox** as Enigma H (race): Enigma H was a commercial model of the Enigma machine, used before modern computing.
+- Enigma History (×1): not an answer: This refers to a history topic, not a named cipher system.
+- Enigma II (×1): **to the Inbox** as Enigma II (heisenbug): Enigma II was an early Enigma machine model, used before modern computing.
+- Enigma K (×1): **to the Inbox** as Enigma K (race): Enigma K was a commercial Enigma machine model, used before modern computing.
+- Enigma KD (×1): **to the Inbox** as Enigma KD (heisenbug): Enigma KD was a commercial Enigma machine model, used before modern computing.
+- Enigma Lamps (×1): not an answer: The lamp board is a component of the Enigma machine, not a separate cipher system.
+- Enigma M-209 (×1): not an answer: The M-209 was a Hagelin machine, not an Enigma.
+- Enigma M4 (×1): **to the Inbox** as Enigma M4 (leak): The M4 was a four-rotor Enigma variant used by the German Navy in World War II.
+- Enigma Manufacturers (×1): not an answer: This refers to companies, not a named cipher system.
+- Enigma Patents (×1): not an answer: This refers to legal documents, not a named cipher system.
+- Enigma Simulators (×1): not an answer: A generic phrase for software imitating Enigma, not a named cipher system.
+- Enigma T (×1): **to the Inbox** as Enigma T (leak): A named WWII variant of the Enigma cipher machine, used for Tirpitz-related traffic.
+- Enigma Timeline (×1): not an answer: A historical timeline, not a cipher system.
+- Enigma Uhr (×1): **to the Inbox** as Enigma Uhr (race): The Uhr attachment, a named mechanical add-on to the Enigma cipher machine.
+- Enigma Z (×1): not an answer: No recognised named Enigma variant by this name; unsure.
+- Enigma printer (×1): not an answer: A generic description of a printer, not a named cipher system.
+- Eracom (×1): not an answer: A modern hardware security module vendor, not a cipher.
+- Espionage (×1): not an answer: A general activity, not a cipher system.
+- European Union (×1): not an answer: A political union, not a cipher.
+- Export of cryptography (×1): not an answer: A policy topic, not a cipher system.
+- External attacks Black-bag cryptanalysis (×1): not an answer: A category of attack, not a named cipher.
+- FFFE (×1): not an answer: A hexadecimal value or byte-order mark, not a cipher.
+- FG (×1): not an answer: Not a recognised named cipher system.
+- FLYBALL modules (×1): not an answer: Not a recognised historical cipher system; unsure.
+- FPE-3 (×1): not an answer: Not a recognised named cipher system; unsure.
+- FS-5000 (×1): not an answer: Not a recognised named cipher system; unsure.
+- Factorization (×1): not an answer: A mathematical operation, not a cipher system.
+- Factorization [ 1 ] (×1): not an answer: A mathematical operation with a footnote marker, not a cipher system.
+- Fairey (×1): not an answer: An aircraft manufacturer, not a cipher.
+- Federal Information Processing Standards (×1): not an answer: A set of US standards, not a historical cipher.
+- Field Message Book (×1): not an answer: A military document, not a cipher system.
+- Fill devices (×1): not an answer: A generic category of crypto hardware, not a named cipher.
+- Fort Fox File Encryptor (×1): not an answer: Modern encryption software, not a historical cipher.
+- Fortezza Crypto Card (×1): not an answer: A 1990s PC card, after the start of modern computing, so not historical.
+- Forward anonymity (×1): not an answer: A security property, not a cipher system.
+- Forward secrecy (×1): not an answer: A security property of key exchange, not a cipher system.
+- Fox-IT (×1): not an answer: A Dutch cybersecurity company, not a cipher.
+- Frank Rowlett (×1): not an answer: A cryptanalyst, a person rather than a cipher system.
+- Free speech (×1): not an answer: Not a cipher.
+- Freshness (×1): not an answer: A security property, not a cipher.
+- Front-Chiffriergerät (×1): **to the Inbox** as Front-Chiffriergerät (race): A German WWII mechanical rotor cipher machine used for field communications.
+- Funkverkehrsheft (×1): not an answer: Unable to identify it as a named cipher system.
+- Further information (×1): not an answer: Not a cipher.
+- Färist Micro A100 (×1): not an answer: Unable to identify it as a historical cipher.
+- GC-101 (×1): not an answer: Unable to identify it as a named cipher system.
+- GC-102 (×1): not an answer: Unable to identify it as a named cipher system.
+- GC-103 (×1): not an answer: Unable to identify it as a named cipher system.
+- GC-104 (×1): not an answer: Unable to identify it as a named cipher system.
+- GC-519 (×1): not an answer: Unable to identify it as a named cipher system.
+- GC-524 (×1): not an answer: Unable to identify it as a named cipher system.
+- GC-715 (×1): not an answer: Unable to identify it as a named cipher system.
+- GC-720 (×1): not an answer: Unable to identify it as a named cipher system.
+- GCD (×1): not an answer: Greatest common divisor, a mathematical concept rather than a cipher.
+- GCD-Φ (×1): not an answer: Unable to identify it as a named cipher system.
+- GDS (×1): not an answer: Unable to identify it as a named cipher system.
+- GK-III (×1): not an answer: Unable to identify it as a named cipher system.
+- GOST (×1): not an answer: A Soviet standard whose block cipher dates from 1989, after the computing era began.
+- GPO (×1): not an answer: Unable to identify it as a named cipher system.
+- GR tg 35 (×1): not an answer: Unable to identify it as a named cipher system.
+- GSM (×1): not an answer: A modern mobile telephony standard, not a historical cipher.
+- GSMK CryptoPhone IP-19 (×1): not an answer: A modern encrypted smartphone, not a historical cipher system.
+- GateWay Fax Systems Ltd (×1): not an answer: A company name, not a cipher system.
+- Geheimfernschreiber (×1): **to the Inbox** as Geheimfernschreiber (race): The German WWII Siemens T52 teleprinter cipher machine family, a mechanical cipher used before modern computing.
+- General Dynamics (×1): not an answer: A defence contractor, not a cipher system.
+- General Post Office (×1): not an answer: A former UK postal authority, not a cipher system.
+- General reference (×1): not an answer: Not a cipher; a generic phrase.
+- Geography and places (×1): not an answer: A subject area, not a cipher system.
+- Georges Lugagne (×1): not an answer: A person's name, and I am unsure of any cipher system by this name.
+- Germany (×1): not an answer: A country, not a cipher system.
+- Government Communications Headquarters (×1): not an answer: A UK intelligence agency, not a cipher system.
+- Green Hornet (×1): not an answer: A fictional character, not a cipher system.
+- Gretacoder 101 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 102 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 103 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 104 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 519 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 524 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 603 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 605 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 715 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 720 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 805 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 905 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretacoder 906 (×1): not an answer: I am unsure this model exists or fits the historical period.
+- Gretag (×1): not an answer: A company name; the cipher machines were its products, not a cipher system itself.
+- H-460 (×1): not an answer: No known historical cipher system by this designation.
+- H-54 (×1): not an answer: No known historical cipher system by this designation.
+- H460 (×1): not an answer: No known historical cipher system by this designation.
+- HAL-001 Vigenère Wheel (×1): not an answer: The Vigenère cipher is real, but I can't verify a 'HAL-001' wheel as a named instance.
+- HARPOON (×1): not an answer: Harpoon is a naval anti-ship missile, not a cipher system.
+- HC-2203 (×1): not an answer: No known historical cipher system by this designation.
+- HC-230 (×1): not an answer: No known historical cipher system by this designation.
+- HC-235 (×1): not an answer: No known historical cipher system by this designation.
+- HC-2423 Secure GSM (×1): not an answer: GSM is a modern mobile standard, so this is not a pre-computing cipher.
+- HC-250 (×1): not an answer: No known historical cipher system by this designation.
+- HC-3300 (×1): not an answer: No known historical cipher system by this designation.
+- HC-3400 (×1): not an answer: No known historical cipher system by this designation.
+- HC-4220 (×1): not an answer: No known historical cipher system by this designation.
+- HC-520 (×1): not an answer: Crypto AG HC-520 is an electronic 1980s machine, not a classical or mechanical cipher, and I'm unsure of it.
+- HC-5200 (×1): not an answer: No known historical cipher system by this designation.
+- HC-5205 (×1): not an answer: No known historical cipher system by this designation.
+- HC-530 (×1): not an answer: No known historical cipher system by this designation.
+- HC-550 (×1): not an answer: No known historical cipher system by this designation.
+- HC-570 (×1): not an answer: No known historical cipher system by this designation.
+- HC-5700 (×1): not an answer: No known historical cipher system by this designation.
+- HC-580 (×1): not an answer: No known historical cipher system by this designation.
+- HC-590 (×1): not an answer: No known historical cipher system by this designation.
+- HC-9 (×1): not an answer: No known historical cipher system by this designation.
+- HELL (×1): not an answer: Hell (Feld-Hell) is a teleprinter-style facsimile system, not a cipher.
+- HF-1208 (×1): not an answer: No known historical cipher system by this designation.
+- HIME (×1): not an answer: Not a known historical cipher system.
+- HISPEED (×1): not an answer: Not a cipher; it is a word unrelated to cryptography.
+- HMAC (×1): not an answer: A modern keyed-hash message authentication code, not a historical cipher.
+- HORA (×1): not an answer: Not a known historical cipher system.
+- HX-61 (×1): not an answer: Not a recognised named historical cipher system.
+- HX-63 (×1): not an answer: Not a recognised named historical cipher system.
+- HY-2 (×1): not an answer: Not a recognised named historical cipher system.
+- HYX-57 (×1): not an answer: Not a recognised named historical cipher system.
+- HYX-60 (×1): not an answer: Not a recognised named historical cipher system.
+- HYX-71 (×1): not an answer: Not a recognised named historical cipher system.
+- Hagelin (×1): **to the Inbox** as Hagelin (leak): Boris Hagelin's mechanical cipher machines, such as the M-209, were used before modern computing.
+- Hairpin (×1): not an answer: Not a cipher; it is an unrelated word.
+- Hash functions (×1): not an answer: A modern computing concept, not a named historical cipher.
+- Health and fitness (×1): not an answer: Not a cipher; it is an unrelated topic.
+- Heath Robinson (×1): not an answer: A Bletchley Park codebreaking machine, not a cipher system.
+- Heimsoeth und Rinke (×1): not an answer: A cipher machine manufacturer, not a named cipher system.
+- Hierocrypt-3 (×1): not an answer: A modern block cipher from the 2000s, not historical.
+- Hierocrypt-L1 (×1): not an answer: A modern block cipher from the 2000s, not historical.
+- History and events (×1): not an answer: Not a cipher; it is a general topic.
+- Home (×1): not an answer: Not a cipher; it is an unrelated word.
+- Horst Feistel (×1): not an answer: A person; the Feistel network is a modern cipher design.
+- Hotline (×1): not an answer: Not a cipher; it is an unrelated word.
+- IBM (×1): not an answer: A company, not a named cipher system.
+- ID-based cryptography (×1): not an answer: A modern cryptographic approach, not a historical cipher.
+- IP-19 (×1): not an answer: Not a recognised named historical cipher system.
+- IST-2 (×1): not an answer: Not a cipher I can identify with confidence.
+- ITA2 (×1): not an answer: A 5-bit telegraph character code (Baudot-Murray), not a cipher.
+- IV (×1): not an answer: A generic term (initialization vector), not a named historical cipher.
+- Impossible differential cryptanalysis (×1): not an answer: A modern cryptanalysis technique, not a cipher system.
+- Index of cryptography articles (×1): not an answer: A Wikipedia list page, not a cipher.
+- Indistinguishability obfuscation (×1): not an answer: A modern cryptographic concept, not a historical cipher.
+- Institute of Electrical and Electronics Engineers (×1): not an answer: A professional organization, not a cipher.
+- Integral cryptanalysis (×1): not an answer: A modern cryptanalysis technique, not a cipher system.
+- Inter-Elektronik AG (×1): not an answer: A company name, not a cipher.
+- Intercom Associates (×1): not an answer: Not a recognized cipher system.
+- International Association for Cryptologic Research (×1): not an answer: A research organization, not a cipher.
+- International Data Encryption Algorithm (×1): not an answer: A 1991 block cipher, which postdates the historical period.
+- International Organization for Standardization (×1): not an answer: A standards body, not a cipher.
+- Internet Engineering Task Force (×1): not an answer: A standards organization, not a cipher.
+- Iraqi Block Cipher (×1): not an answer: A modern block cipher, not a historical one.
+- IronKey (×1): not an answer: A secure USB product brand, not a cipher.
+- JN-25 (×1): **to the Inbox** as JN-25 (leak): A WWII Imperial Japanese Navy codebook system with additive encipherment, broken by US cryptanalysts.
+- Jachta (×1): not an answer: Not a cipher; the word is Polish for yacht.
+- James Hampton (×1): not an answer: A person's name, not a cipher.
+- James Massey (×1): not an answer: A cryptographer, not a cipher.
+- Japanese cryptology from the 1500s to Meiji (×1): not an answer: A broad historical topic, not a named cipher system.
+- Joan Daemen (×1): not an answer: A modern cryptographer, not a cipher.
+- Journal of Cryptology (×1): not an answer: A journal, not a cipher.
+- Junger v. Daley (×1): not an answer: A US court case, not a cipher.
+- K-37 (×1): **to the Inbox** as K-37 (race): A Soviet electromechanical rotor cipher machine used during the Cold War.
+- KASUMI (×1): not an answer: KASUMI is a modern block cipher from 2001 used in 3G mobile networks, not a historical cipher.
+- KD-100 (×1): not an answer: I can't confirm KD-100 as a named historical cipher system.
+- KFF-58 (×1): not an answer: I can't confirm KFF-58 as a named historical cipher system.
+- KG-13 (×1): not an answer: KG-13 is a 1960s electronic teletype encryptor, not a mechanical cipher used before modern computing.
+- KG-40 (×1): not an answer: I can't confirm KG-40 as a named historical cipher system.
+- KG-40A (×1): not an answer: I can't confirm KG-40A as a named historical cipher system.
+- KG-40AR (×1): not an answer: I can't confirm KG-40AR as a named historical cipher system.
+- KG-81 (×1): not an answer: KG-81 is a later electronic crypto device, not a mechanical cipher used before modern computing.
+- KG-84 (×1): not an answer: KG-84 is a later digital crypto device, not a mechanical cipher used before modern computing.
+- KIV-7 (×1): not an answer: KIV-7 is a later electronic crypto device, not a historical mechanical cipher.
+- KL-43 (×1): **to the Inbox** as KL-43 (race): KL-43 is a mid-century US Army mechanical rotor cipher machine.
+- KL-47 (×1): **to the Inbox** as KL-47 (race): KL-47 is a mid-century US mechanical rotor cipher machine.
+- KL-51 (×1): not an answer: I can't confirm KL-51 as a named historical cipher system.
+- KL-7 Simulator] (×1): not an answer: This names a simulator of the KL-7 rather than a historical cipher system, and has a stray bracket.
+- KLL-1 (×1): not an answer: I can't confirm KLL-1 as a named historical cipher system.
+- KOKEN registers (×1): not an answer: I can't confirm a named cipher system matching KOKEN registers.
+- KORALLE (×1): not an answer: I can't confirm KORALLE as a named historical cipher system.
+- KOV-12 (×1): not an answer: I can't confirm KOV-12 as a named historical cipher system.
+- KOV-14 (×1): not an answer: I can't confirm KOV-14 as a named historical cipher system.
+- KOV-8 (×1): not an answer: I can't confirm KOV-8 as a named historical cipher system.
+- KSD-64A (×1): not an answer: I can't confirm KSD-64A as a named historical cipher system.
+- KSP-1 (×1): not an answer: I can't confirm KSP-1 as a named historical cipher system.
+- KSV-21 (×1): not an answer: I can't confirm KSV-21 as a named historical cipher system.
+- KSV-22 (×1): not an answer: I can't confirm KSV-22 as a named historical cipher system.
+- KSV-30 (×1): not an answer: I can't confirm KSV-30 as a named historical cipher system.
+- KSV-40 (×1): not an answer: Not a recognised named cipher system I can cite.
+- KTP-3 (×1): not an answer: Not a recognised named cipher system I can cite.
+- KW-26 (×1): not an answer: Real Cold War cipher teletype device, but electronic rather than classical or mechanical.
+- KW-7 (×1): not an answer: Real Cold War cipher device, but electronic rather than classical or mechanical.
+- KW-9 (×1): not an answer: Real cipher device of the KW series, but electronic rather than classical or mechanical.
+- KWF (×1): not an answer: Not a recognised named cipher system I can cite.
+- KY-100 (×1): not an answer: Real crypto device, but a later digital or voice system rather than a classical or mechanical cipher.
+- KY-189 (×1): not an answer: Not a recognised named cipher system I can cite.
+- KY-3 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-38 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-4651 (×1): not an answer: Not a recognised named cipher system I can cite.
+- KY-5589 (×1): not an answer: Not a recognised named cipher system I can cite.
+- KY-57 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-58 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-65 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-68 (×1): not an answer: Real digital secure voice device from after modern computing began.
+- KY-70 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-71 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-71D (×1): not an answer: Not a recognised named cipher system I can cite.
+- KY-8 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-9 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KY-99 (×1): not an answer: Real secure voice device, not a classical or mechanical cipher system.
+- KYK-13 (×1): not an answer: Real electronic fill device, not a classical or mechanical cipher system.
+- KYX-9 (×1): not an answer: Not a recognised named cipher system I can cite.
+- Kerckhoffs's principle (×1): not an answer: A principle of cryptographic design, not a named cipher system.
+- Key Fillers (×1): not an answer: Not a cipher system; no recognized cipher by this name.
+- Key authentication (×1): not an answer: A general cryptographic concept, not a named cipher system.
+- Key escrow (×1): not an answer: A key-management policy concept, not a cipher system.
+- Key escrow and Clipper Chip (×1): not an answer: Clipper Chip is a 1990s escrowed-encryption chip, not a historical cipher system, and the guess also mixes in a concept.
+- Key strengthening (×1): not an answer: A key-derivation technique, not a named cipher system.
+- Keyed-hash message authentication code (×1): not an answer: HMAC is a modern message authentication construction, not a historical cipher.
+- Khufu and Khafre (×1): not an answer: Khufu and Khafre are 1990s block ciphers, not historical ones; the names are pharaohs.
+- Known-plaintext (×1): not an answer: A cryptanalysis attack model, not a cipher system.
+- Konski & Krüger (×1): not an answer: Not a recognized cipher system.
+- Kryha (×1): **to the Inbox** as Kryha (race): Kryha was a 1920s mechanical cipher machine, a real historical cipher system.
+- Kryptowählfernschrecher (×1): **to the Inbox** as Kryptowählfernschreiber (heisenbug): A misspelling of Kryptowählfernschreiber, a WWII-era German teleprinter encryption device.
+- Kuznyechik (×1): not an answer: A modern Russian block cipher standardized in 2015, not historical.
+- Kyber (×1): not an answer: A modern post-quantum key encapsulation mechanism, not historical.
+- KzU-42 (×1): **to the Inbox** as KzU-42 (heisenbug): A German Kryptografisches Zusatzgerät encryption device from the mid-20th century.
+- KzU-44 (×1): **to the Inbox** as KzU-44 (heisenbug): A German Kryptografisches Zusatzgerät encryption device from the mid-20th century.
+- KzU-63 (×1): not an answer: Unsure whether this designation is a real historical cipher device.
+- KzU-64 (×1): not an answer: Unsure whether this designation is a real historical cipher device.
+- LION (×1): not an answer: A 1990s block cipher, not a historical cipher system.
+- LT-450 (×1): not an answer: Not a recognized cipher system.
+- Lakin (×1): not an answer: Not a recognized cipher system.
+- Lars Knudsen (×1): not an answer: A cryptographer's name, not a cipher system.
+- Le Sphinx (×1): not an answer: Unsure whether this is a real historical cipher system.
+- Lehmcoder Mini (×1): not an answer: Not a recognized historical cipher system.
+- Leviathan (×1): not an answer: A malware or threat-actor codename, not a cipher system.
+- Linear cryptanalysis (×1): not an answer: A cryptanalysis technique, not a cipher system.
+- Linge (×1): not an answer: Not a cipher system I can confirm.
+- Linge cipher disc (×1): not an answer: Not a cipher system I can confirm.
+- List of cryptographers (×1): not an answer: A list of people, not a cipher system.
+- List of cryptography software (×1): not an answer: A list of software, not a cipher system.
+- LoMi (×1): not an answer: Not a cipher system I can confirm.
+- Longbreak II (×1): not an answer: Not a cipher system I can confirm.
+- Lorenz (×1): the model's name 'Lorenz cipher' is already in the bank: The Lorenz SZ40/42 was a WWII German electromechanical teleprinter cipher machine.
+- Lorenz Mischer (×1): not an answer: Not a named cipher system I can confirm; it is at most a Lorenz component.
+- Lucifer (×1): not an answer: IBM's Lucifer dates from the 1970s, after the computing era began, so it is not a historical pre-computing cipher.
+- Lugagne (×1): not an answer: Not a cipher system I can confirm.
+- Lückenfüllerwalze (×1): not an answer: A gap-filler rotor component, not a standalone cipher system.
+- M 85200 m/90 (×1): not an answer: Not a cipher system I can confirm.
+- M-100 (×1): not an answer: Not a cipher system I can confirm.
+- M-105 (×1): not an answer: Not a cipher system I can confirm.
+- M-125 (×1): not an answer: Not a cipher system I can confirm.
+- M-130 (×1): not an answer: Not a cipher system I can confirm.
+- M-134 (×1): the model's name 'SIGABA' is already in the bank: SIGABA, the US WWII cipher machine, was designated M-134-C by the US Army.
+- M-190 (×1): not an answer: Not a cipher system I can confirm.
+- M-210 (×1): not an answer: Not a cipher system I can confirm.
+- M-211 (×1): not an answer: Not a cipher system I can confirm.
+- M-228 (×1): not an answer: Not a cipher system I can confirm.
+- M-427 (×1): not an answer: Not a cipher system I can confirm.
+- M/83 (×1): not an answer: Not a cipher system I can confirm.
+- M/90 (×1): not an answer: Not a cipher system I can confirm.
+- MA-4073 (×1): not an answer: Not a cipher system I can confirm.
+- MA-4083 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4204 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4224 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4225 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4400 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4420 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4430 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4437 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4450 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4470 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4471 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4487 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4777 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MA-4778 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MCC-314 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MD5 (×1): not an answer: A modern hash function from 1992, not a historical cipher.
+- MED (×1): not an answer: An abbreviation with no known historical cipher by this name.
+- MEL (×1): not an answer: An abbreviation with no known historical cipher by this name.
+- MEROD (×1): not an answer: No known historical cipher by this name.
+- MI-300 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MISTY1 (×1): not an answer: A block cipher designed in 1995, which is modern rather than historical.
+- MIT (×1): not an answer: An institution name, not a cipher.
+- MK-85C (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MX-507 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MYK-78 (×1): not an answer: A model-style code with no known historical cipher by this name.
+- MYK-85 (×1): not an answer: A modern US military crypto module, not a classical or mechanical cipher.
+- MZSE (×1): not an answer: Not a recognised historical cipher.
+- MZSS (×1): not an answer: Not a recognised historical cipher.
+- Maciej A. Czyzewski (×1): not an answer: A person, not a cipher.
+- Main Enigma page (×1): not an answer: A wiki page title, not a cipher.
+- Main Hagelin page (×1): not an answer: A wiki page title, not a cipher.
+- Main crypto page (×1): not an answer: A wiki page title, not a cipher.
+- Malleability (×1): not an answer: A property of cryptosystems, not a cipher.
+- Man-in-the-middle attack (×1): not an answer: An attack, not a cipher.
+- Manual cipher methods (×1): not an answer: A general category, not a named cipher.
+- Manufacturers index (×1): not an answer: A list page, not a cipher.
+- Marconi (×1): not an answer: A company and surname, not a cipher system.
+- Mathematics and logic (×1): not an answer: A subject area, not a cipher.
+- McEliece cryptosystem (×1): not an answer: A 1978 public-key system, not a classical or mechanical cipher.
+- Media (×1): not an answer: A generic category, not a cipher.
+- Media from Commons (×1): not an answer: A wiki category, not a cipher.
+- Meet-in-the-middle attack (×1): not an answer: An attack, not a cipher.
+- Mehano (×1): not an answer: Not confidently identified as a historical cipher.
+- Merkle tree (×1): not an answer: A hash-based data structure, not a cipher.
+- Merkle–Hellman knapsack cryptosystem (×1): not an answer: A 1978 public-key system, not a classical or mechanical cipher.
+- Message authentication code (×1): not an answer: A authentication primitive, not a cipher.
+- Mi-544 (×1): not an answer: Not confidently identified as a historical cipher.
+- Micro Färist A100 (×1): not an answer: Not confidently identified as a historical cipher.
+- Mieco (×1): not an answer: Not confidently identified as a historical cipher.
+- Mieco 25 & 25A (×1): not an answer: Not confidently identified as a historical cipher.
+- Mils Electronic (×1): not an answer: Not a cipher; it is a company name.
+- Minterm (×1): not an answer: A boolean logic term, not a cipher.
+- Mixer machines (×1): not an answer: Too vague to name a specific cipher system.
+- Mk-854M (×1): not an answer: Not a recognised named cipher system.
+- Mod-n cryptanalysis (×1): not an answer: A cryptanalytic technique, not a cipher system.
+- Monoalphabetic substitution Caesar cipher ROT13 (×1): not an answer: A run-together list of several terms, not one named cipher system.
+- More manufacturers (×1): not an answer: Not a cipher; it is a generic phrase.
+- Mucolex (×1): not an answer: A cough medicine brand, not a cipher.
+- Multivariate cryptography (×1): not an answer: A modern post-quantum family of schemes, not a historical cipher.
+- NBS (×1): not an answer: The National Bureau of Standards, an agency, not a cipher.
+- NESSIE (×1): not an answer: A 2000s European cipher evaluation project, not a historical cipher.
+- NESTOR (×1): not an answer: Not a recognised named cipher system.
+- NFT (×1): not an answer: Non-fungible token, not a cipher.
+- NIST (×1): not an answer: The National Institute of Standards and Technology, an agency, not a cipher.
+- NIST hash function competition (×1): not an answer: A standards competition, not a cipher.
+- NOEKEON (×1): not an answer: A modern block cipher from 2000, not historical.
+- NSA (×1): not an answer: The National Security Agency, an agency, not a cipher.
+- NTRUEncrypt (×1): not an answer: A modern public-key cryptosystem, not historical.
+- NUSH (×1): not an answer: A modern block cipher, not historical.
+- National Security Agency (×1): not an answer: An agency, not a cipher.
+- Natural and physical sciences (×1): not an answer: A field of study, not a cipher.
+- Naval Cypher 3 (×1): **to the Inbox** as Naval Cypher No. 3 (race): A British naval codebook-based cipher system used in WWII, before modern computing.
+- Needham–Schroeder (×1): not an answer: A 1978 authentication protocol, not a historical cipher.
+- Network attacks Man-in-the-middle attack (×1): not an answer: A network attack, not a cipher.
+- Niederreiter cryptosystem (×1): not an answer: A 1986 public-key cryptosystem, not historical.
+- Noita Eye Messages (×1): not an answer: An unsolved puzzle from a video game, not a cipher system.
+- Noita's Eye Messages (×1): not an answer: An unsolved puzzle from a video game, not a cipher system.
+- Nokia (×1): not an answer: A phone manufacturer, not a cipher.
+- Noreen (×1): not an answer: Not a recognised named cipher system.
+- OKA-150 (×1): not an answer: Not a recognised named cipher system.
+- OMI (×1): not an answer: Not a recognised named cipher system.
+- Oblivious Pseudorandom Function (×1): not an answer: A modern cryptographic protocol primitive, not a historical cipher.
+- Official Secrets Act (×1): not an answer: A piece of legislation, not a cipher.
+- Offline private key (×1): not an answer: A generic key-management concept, not a named cipher.
+- Omnisec (×1): not an answer: A modern encryption company, not a historical cipher.
+- One-Time Tape (×1): **to the Inbox** as One-Time Tape (leak): The one-time tape was a historical Vernam-style cipher system used for teleprinter traffic before modern computing.
+- OpenPGP (×1): not an answer: A modern encryption standard, not a historical cipher.
+- Orthros (×1): not an answer: A mythological two-headed dog, not a cipher.
+- Otway–Rees (×1): not an answer: A 1987 key-exchange protocol, not a historical cipher.
+- Outline of computer science (×1): not an answer: A Wikipedia overview article, not a cipher.
+- Outline of computer security (×1): not an answer: A Wikipedia overview article, not a cipher.
+- PACE (×1): not an answer: A modern authentication protocol, not a historical cipher.
+- PBJ (×1): not an answer: Not a recognised named cipher system.
+- PCDX (×1): not an answer: Not a recognised named cipher system.
+- PEB-61 (×1): not an answer: Not a recognised named cipher system.
+- PFDX (×1): not an answer: Not a recognised named cipher system.
+- PFX-PM (×1): not an answer: Not a recognised named cipher system.
+- PGP (×1): not an answer: A modern encryption program, not a historical cipher.
+- PK-64KC (×1): not an answer: Not a recognised named cipher system.
+- PKS-703 (×1): not an answer: Not a recognised named cipher system.
+- PLDX (×1): not an answer: No known historical cipher by this name.
+- PNVX (×1): not an answer: No known historical cipher by this name.
+- POLLUX (×1): not an answer: Not a recognised named historical cipher system.
+- PONTIUS (×1): not an answer: Not a cipher; a personal name.
+- PORTEX (×1): not an answer: No known historical cipher by this name.
+- PPC-19 (×1): not an answer: Not a recognised historical cipher.
+- PPSX (×1): not an answer: No known historical cipher by this name.
+- PSQ-188 (×1): not an answer: Not a recognised historical cipher.
+- PTT (×1): not an answer: Push-to-talk abbreviation, not a cipher.
+- PU-104 (×1): not an answer: Not a recognised historical cipher.
+- PURPLE (×1): **to the Inbox** as PURPLE (leak): Japanese WWII diplomatic cipher machine, a pre-computing electromechanical cipher system.
+- PX-1000 (×1): not an answer: Not a recognised historical cipher.
+- PX-2000 (×1): not an answer: Not a recognised historical cipher.
+- PYQ-10 (×1): not an answer: Not a recognised historical cipher.
+- Paillier cryptosystem (×1): not an answer: Modern public-key scheme from 1999, not historical.
+- Papyrus Oxyrhynchus 90 (×1): not an answer: A papyrus manuscript, not a cipher.
+- Parsa (×1): not an answer: Not a recognised historical cipher.
+- Pascal Junod (×1): not an answer: A cryptographer's name, not a cipher.
+- Passphrase (×1): not an answer: A generic authentication concept, not a named cipher.
+- Password (×1): not an answer: A generic authentication concept, not a named cipher.
+- Password-authenticated key agreement (×1): not an answer: Modern cryptographic protocol family, not historical.
+- Patents (×1): not an answer: Legal documents, not a cipher.
+- Patents RSA (×1): not an answer: RSA is a modern 1977 cipher, and this entry is not a cipher name.
+- People and self (×1): not an answer: Not a cipher.
+- Permutation cipher (×1): not an answer: A generic class of transposition ciphers, not a specific named system.
+- Phil Zimmermann (×1): not an answer: A person (creator of PGP), not a cipher system.
+- Philips (×1): not an answer: A company name, not a cipher.
+- Philips Usfa (×1): not an answer: Not a recognised cipher.
+- Philosophy and thinking (×1): not an answer: Not a cipher.
+- Phones (×1): not an answer: Not a cipher.
+- Pigeon NURP 40 TW 194 (×1): not an answer: Not a recognised cipher.
+- Polyalphabetic substitution (×1): not an answer: A general class of ciphers, not a specific named cipher system.
+- Polyalphabetic substitution Vigenère cipher (×1): the model's name 'Vigenère cipher' is already in the bank: A named classical polyalphabetic cipher from the 16th century, and the guess names it correctly after the class prefix.
+- Polygraphic substitution (×1): not an answer: A general class of ciphers, not a specific named cipher system.
+- Polygraphic substitution Playfair cipher (×1): the model's name 'Playfair cipher' is already in the bank: A named classical digraph substitution cipher from 1854, and the guess names it correctly after the class prefix.
+- Portex (×1): not an answer: Not a recognised cipher.
+- Post-quantum cryptography (×1): not an answer: Modern cryptography, not a historical cipher.
+- Power analysis (×1): not an answer: A side-channel attack technique, not a cipher.
+- Privacy Equipment No. 1 (×1): not an answer: Not a recognised cipher.
+- Privacy Set No. 7 (×1): not an answer: Not a recognised cipher.
+- Privacy Set No. 8 (×1): not an answer: Not a recognised cipher.
+- Privacy Set No. 9 (×1): not an answer: Not a recognised cipher.
+- Project X (×1): not an answer: Not a cipher.
+- ProtectServer Orange (×1): not an answer: A modern hardware security module product, not a historical cipher.
+- Proteus (×1): not an answer: Not a recognised cipher.
+- Provable security (×1): not an answer: A cryptographic proof concept, not a cipher.
+- Pseudonymity (×1): not an answer: A concept of identity, not a cipher.
+- Public key certificate (×1): not an answer: Modern PKI artefact, not a historical cipher.
+- Public key certificate Certificate authority (×1): not an answer: Modern PKI concept, not a historical cipher.
+- Public key infrastructure (×1): not an answer: Modern system, not a historical cipher.
+- Pueblo Incident (×1): not an answer: The 1968 USS Pueblo seizure, not a cipher.
+- Purple (×1): already added to the Inbox earlier in this run: Japanese WWII diplomatic cipher machine, a named pre-computer system.
+- Purple cipher machine (×1): the model's name 'Purple' is **in the Inbox only: still rejected in play**: Another name for the Japanese WWII Purple cipher machine.
+- Q (×1): not an answer: A single letter, not a named cipher.
+- Quotations (×1): not an answer: A generic word for quoted text, not a cipher.
+- Quotations from Wikiquote (×1): not an answer: A Wikimedia project of quotes, not a cipher.
+- R&S (×1): not an answer: Short for Rohde & Schwarz, a test-equipment company, not a cipher.
+- RACE (×1): not an answer: An EU research programme, not a historical cipher.
+- RC2 (×1): not an answer: A 1987 modern block cipher, not classical or mechanical.
+- RC4 (×1): not an answer: A 1987 modern stream cipher, not classical or mechanical.
+- RC5 (×1): not an answer: A 1994 modern block cipher, not historical.
+- RC6 (×1): not an answer: A 1998 modern block cipher, not historical.
+- RFC (×1): not an answer: A request-for-comments document series, not a cipher.
+- RFCs (×1): not an answer: Plural of RFC documents, not a cipher.
+- RHV (×1): not an answer: No known cipher by this name.
+- RSA (×1): not an answer: A 1977 public-key cipher, from the modern computing era.
+- RSA-KEM (×1): not an answer: A modern RSA-based key encapsulation method, not historical.
+- RTR0 (×1): not an answer: A VirtualBox ring-0 runtime component, not a cipher.
+- Rabin signature (×1): not an answer: A 1979 public-key signature scheme, not historical.
+- Rabin-SAEP (×1): not an answer: A modern padding scheme for Rabin encryption, not historical.
+- Racal (×1): not an answer: A electronics company that made cipher equipment, not a cipher system.
+- Railman (×1): not an answer: No known cipher by this name.
+- Railway Enigma (×1): **to the Inbox** as Railway Enigma (heisenbug): A German Enigma variant used by the railways, a named pre-computer machine cipher.
+- Rainbow Technologies (×1): not an answer: A security hardware company, not a cipher.
+- Randata (×1): not an answer: No known historical cipher by this name.
+- Random oracle model (×1): not an answer: A modern cryptographic proof model, not a cipher system.
+- RedFox (×1): not an answer: Not a cipher system.
+- Regulation of Investigatory Powers Act 2000 (×1): not an answer: A UK law, not a cipher.
+- Reichert 5010 (×1): not an answer: Not a recognised historical cipher system.
+- Reichert Elektronik (×1): not an answer: A company name, not a cipher.
+- Reichsbahn Enigma (×1): not an answer: Not a distinctly named cipher system; at most an unofficial label for an Enigma variant.
+- Related key attack (×1): not an answer: A cryptanalytic attack type, not a cipher system.
+- Related-key attack (×1): not an answer: A cryptanalytic attack type, not a cipher system.
+- Religion and belief systems (×1): not an answer: Not a cipher.
+- Replay attack (×1): not an answer: A generic security attack, not a cipher system.
+- Reproduction Materials (×1): not an answer: Not a cipher.
+- Resources (×1): not an answer: Not a cipher.
+- Resources from Wikiversity (×1): not an answer: Not a cipher.
+- Reverse Caesar Cipher (×1): not an answer: Only a trivial variant of the Caesar cipher, not a separately named historical system.
+- Rijmen (×1): not an answer: A person's surname (Vincent Rijmen, AES co-designer), not a cipher.
+- Rijndael (×1): not an answer: A modern cipher from 1998, not a historical one.
+- Robert Bosch GmbH (×1): not an answer: A company name, not a cipher.
+- Rockex (×1): not an answer: Not confidently identified as a named historical cipher system.
+- Roger Needham (×1): not an answer: A computer scientist's name, not a cipher.
+- Rohde & Schwarz (×1): not an answer: A company name, not a cipher.
+- Rohonc Codex (×1): not an answer: An undeciphered manuscript, not a cipher system.
+- Ron Rivest (×1): not an answer: A person (RSA co-inventor), not a historical cipher.
+- Rongorongo (×1): not an answer: A Rapa Nui script, not a cipher system.
+- Ross Anderson (×1): not an answer: A person's name, not a cipher.
+- Rubber-hose cryptanalysis (×1): not an answer: A coercion method, not a cipher system.
+- Rugged PCs (×1): not an answer: Hardware category, not a cipher system.
+- Russia (×1): not an answer: A country, not a cipher.
+- Russian cipher machines (×1): not an answer: A generic category, not a named cipher system.
+- S-kaart (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SAFER (×1): not an answer: A modern block cipher from 1993, not historical.
+- SANLA (×1): not an answer: Not a recognised named cipher; unsure.
+- SAVILLE (×1): not an answer: Not a recognised named cipher; unsure.
+- SC-101 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SC2000 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SCIP (×1): not an answer: Not a recognised historical cipher; unsure.
+- SE-160 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SE-20 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SE-580 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SE-660 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SEC-13 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SEC-15 (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SECTEL (×1): not an answer: A secure telephone system, not a cipher; unsure.
+- SELMA (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SHA-1 (×1): not an answer: A hash function, not a cipher, and not historical.
+- SHA-256 (×1): not an answer: A hash function, not a cipher, and not historical.
+- SHA-3 (×1): not an answer: A hash function, not a cipher, and not historical.
+- SHA-384 (×1): not an answer: A hash function, not a cipher, and not historical.
+- SHA-512 (×1): not an answer: A hash function, not a cipher, and not historical.
+- SIGBUSE (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SIGGRUV (×1): not an answer: Not a recognised named historical cipher; unsure.
+- SIGINT (×1): not an answer: SIGINT is an intelligence discipline, not a cipher system.
+- SIGROD (×1): not an answer: SIGROD is an ACM database conference, not a cipher.
+- SIGSALY (×1): **to the Inbox** as SIGSALY (race): SIGSALY was a WWII secure speech system using vocoders and one-time keys, predating modern computing.
+- SIGTOT (×1): **to the Inbox** as SIGTOT (heisenbug): SIGTOT was a WWII Allied one-time-tape teletype cipher system.
+- SINA Box (×1): not an answer: Unable to identify a historical cipher system by this name.
+- SINA Communicator H (×1): not an answer: Unable to identify a historical cipher system by this name.
+- SINGLET (×1): not an answer: Not a recognised historical cipher system.
+- SOBER (×1): not an answer: SOBER is a modern software stream cipher, not historical.
+- SOBER-t16 (×1): not an answer: SOBER-t16 is a modern software stream cipher, not historical.
+- SOBER-t32 (×1): not an answer: SOBER-t32 is a modern software stream cipher, not historical.
+- SP-601 (×1): not an answer: Not a recognised historical cipher system.
+- SP-810 (×1): not an answer: Not a recognised historical cipher system.
+- SPEKTR (×1): not an answer: Not confidently identifiable as a historical cipher system.
+- SSV-50 (×1): not an answer: Not a recognised historical cipher system.
+- STE (×1): not an answer: STE is a secure telephone terminal, not a historical cipher system.
+- STG-61 (×1): not an answer: Not a recognised historical cipher system.
+- STK (×1): not an answer: Not a recognised historical cipher system.
+- STU-I (×1): not an answer: STU-I was an electronic secure telephone unit, not a classical or mechanical cipher system.
+- STU-II (×1): not an answer: STU-II was an electronic secure telephone unit, not a classical or mechanical cipher system.
+- STU-III (×1): not an answer: STU-III was an electronic secure telephone unit, not a classical or mechanical cipher system.
+- SV-11 (×1): not an answer: Not a recognised historical cipher system.
+- SV-12 (×1): not an answer: Not a recognised historical cipher system.
+- SVZ (×1): not an answer: Not a recognised historical cipher system.
+- SVZ-8/9 (×1): not an answer: Not a recognised historical cipher system.
+- SVZ-B (×1): not an answer: Not a recognised historical cipher system.
+- SY-5000 (×1): not an answer: Not a recognised historical cipher system, and I'm unsure what it refers to.
+- Saber (×1): not an answer: CRYSTALS-Saber is a modern post-quantum lattice key encapsulation scheme, not a historical cipher.
+- SafeNet (×1): not an answer: SafeNet is a security company, not a cipher system.
+- Salsa20 (×1): not an answer: Salsa20 is a modern stream cipher from 2005, not a historical one.
+- Salt (×1): not an answer: Salt is a general cryptographic technique, not a named cipher system.
+- Sanomalaite m/90 (×1): not an answer: I'm unsure this is a documented historical cipher system from before modern computing.
+- Schlusselzusatz (×1): **to the Inbox** as Schlüsselzusatz (race): The German SZ 40/42 Lorenz cipher attachment was a mechanical wartime teleprinter cipher.
+- Scrambler Phone (×1): not an answer: This is a generic device category, not a named cipher system.
+- Secrecy Unit No. 8 (×1): not an answer: I'm unsure this is a documented named cipher system.
+- Sectra (×1): not an answer: Sectra is a company that makes cipher equipment, not a cipher system.
+- Sectra Tiger 7401 (×1): not an answer: I'm unsure this device is a historical cipher from before modern computing.
+- Sectra Tiger XS (×1): not an answer: The Tiger XS is a later crypto device, not a historical cipher.
+- Secunet (×1): not an answer: Secunet is a German IT security company, not a cipher system.
+- Secure key issuing cryptography (×1): not an answer: This is a general concept, not a named cipher system.
+- Secure multiparty computation (×1): not an answer: This is a modern cryptographic field, not a historical cipher.
+- Secure phones (×1): not an answer: This is a product category, not a named cipher system.
+- Security engineering (×1): not an answer: This is a discipline, not a cipher system.
+- Semantic security (×1): not an answer: This is a formal security property, not a cipher system.
+- Serge Vaudenay (×1): not an answer: Serge Vaudenay is a cryptographer, not a cipher.
+- Serpent (×1): not an answer: Serpent is a 1998 AES finalist, a modern block cipher.
+- Shark (×1): not an answer: SHARK is a 1996 block cipher, not a historical one.
+- Shift cipher (×1): **to the Inbox** as Shift cipher (npe): The shift cipher, including the Caesar cipher, is a classical substitution system.
+- Shugborough inscription (×1): **to the Inbox** as Shugborough inscription (race): This is an 18th-century enciphered inscription on a monument at Shugborough Hall, a real named historical cipher.
+- Side channel attacks (×1): not an answer: This is a class of attacks, not a cipher system.
+- Side channel attacks Power analysis (×1): not an answer: This is an attack technique, not a cipher system.
+- Siemens (×1): not an answer: Siemens is a company name, not a named cipher system, though its T52 machine was a historical cipher.
+- Siemens AG (×1): not an answer: This is the corporate entity, not a named cipher system.
+- Siemens Key Gun (×1): not an answer: Not a recognised named cipher system.
+- Sierra (×1): not an answer: Not a recognised historical cipher system.
+- Sierra II (×1): not an answer: Not a recognised historical cipher system.
+- Similex (×1): not an answer: Unsure whether this is a documented historical cipher system.
+- Singlet (×1): not an answer: Not a recognised named cipher system.
+- Skanti (×1): not an answer: Primarily a manufacturer name, not a named historical cipher system.
+- Skanti DS-6001 (×1): not an answer: Unsure whether this is a pre-computing cipher system; not confidently documented.
+- Slide Ruler (×1): not an answer: A calculating instrument, not a cipher.
+- Slide attack (×1): not an answer: A cryptanalytic attack, not a cipher system.
+- Smithy code (×1): not an answer: Unsure whether this is a documented cipher system rather than a codebook.
+- Snefru (×1): not an answer: A 1990 hash function, not a historical cipher.
+- Society and social sciences (×1): not an answer: Not a cipher; appears to be an unrelated category.
+- Spendex 10 (×1): not an answer: Unsure whether this is a documented historical cipher system.
+- Spendex 30 (×1): not an answer: Unsure whether this is a documented historical cipher system.
+- Spendex 40 (×1): not an answer: Unsure whether this is a documented historical cipher system.
+- Spendex 50 (×1): not an answer: Unsure whether this is a documented historical cipher system.
+- Spendex 9600 (×1): not an answer: Unsure whether this is a documented historical cipher system.
+- Sphinx (×1): not an answer: Unsure whether this is a documented historical cipher system.
+- Spyrus (×1): not an answer: A modern hardware security company, not a historical cipher.
+- Stafford Tavares (×1): not an answer: Names of cryptographers, not a cipher system.
+- Stream ciphers (×1): not an answer: A general class of ciphers, not a named instance.
+- Streebog (×1): not an answer: A modern (2012) Russian hash function, not a historical cipher.
+- Strip Cipher (×1): **to the Inbox** as Strip Cipher (race): A historical strip-based cipher device, documented in cryptography references.
+- Surity 1100 (×1): not an answer: Not a cipher system I can confidently identify as a real named instance.
+- Swiss-K Enigma (×1): **to the Inbox** as Swiss-K Enigma (race): A real Enigma variant used by the Swiss army during WWII.
+- Symmetric algorithms Boomerang attack (×1): not an answer: This is a modern cryptanalytic attack from the late 1990s, not a historical cipher.
+- System X (×1): not an answer: Not a cipher system I can confidently identify.
+- T-204 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-205 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-219 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-3010 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-3011 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-3020 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-352 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-353 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-37h SZ (×1): not an answer: Not a cipher system I can confidently identify.
+- T-37i CA (×1): not an answer: Not a cipher system I can confidently identify.
+- T-43 (×1): **to the Inbox** as Siemens T-43 (heisenbug): A Siemens Geheimschreiber cipher teleprinter used in the mid-20th century.
+- T-450 (×1): not an answer: Not a cipher system I can confidently identify.
+- T-52 (×1): **to the Inbox** as Siemens T-52 (heisenbug): A Siemens Geheimschreiber cipher teleprinter used in the mid-20th century.
+- T-D (×1): not an answer: Not a cipher system I can confidently identify.
+- TC-100A (×1): not an answer: Not a cipher system I can confidently identify.
+- TC-35 (×1): not an answer: Not a cipher system I can confidently identify.
+- TC-52 (×1): not an answer: Not a cipher system I can confidently identify.
+- TC-53 (×1): not an answer: Not a cipher system I can confidently identify.
+- TC-58 (×1): not an answer: Not a cipher system I can confidently identify.
+- TC-812 (×1): not an answer: Not a cipher system I can confidently identify.
+- TCC (×1): not an answer: Not a cipher system I can confidently identify.
+- TCE-160 (×1): not an answer: Not a recognised named cipher system.
+- TCE-300 (×1): not an answer: Not a recognised named cipher system.
+- TCE-500 (×1): not an answer: Not a recognised named cipher system.
+- TCE-520 (×1): not an answer: Not a recognised named cipher system.
+- TDED (×1): not an answer: Not a recognised named cipher system.
+- TEA (×1): not an answer: Tiny Encryption Algorithm is a modern (1994) cipher, not a historical one.
+- TED (×1): not an answer: Not a recognised named cipher system.
+- THESEUS (×1): not an answer: Not a recognised historical cipher system.
+- TKG (×1): not an answer: Not a recognised named cipher system.
+- TMC (×1): not an answer: Not a recognised named cipher system.
+- TROILUS (×1): not an answer: Not a recognised historical cipher system.
+- TROL (×1): not an answer: Not a recognised named cipher system.
+- TS-500 (×1): not an answer: Not a recognised named cipher system.
+- TST (×1): not an answer: Not a recognised named cipher system.
+- TTMAC (×1): not an answer: Not a recognised named cipher system.
+- TX-900S (×1): not an answer: Not a recognised named cipher system.
+- Tadiran (×1): not an answer: Israeli electronics company, not a cipher.
+- Tait Communications (×1): not an answer: Radio communications company, not a cipher.
+- Tamam Shud case (×1): not an answer: Unsolved 1948 criminal case, not a cipher system.
+- Tarolex (×1): not an answer: Not a recognised named cipher system.
+- Tasten-Drücker Maschine (×1): not an answer: Not a recognised named cipher system.
+- Technology and applied sciences (×1): not an answer: A general field of study, not a cipher.
+- Tele Security Timmann (×1): not an answer: Not a recognised named cipher system.
+- TeleSecurity Timmann (×1): not an answer: Not a recognised named cipher system.
+- Telekrypt Mini (×1): not an answer: Telekrypt is a real cipher machine family, but this variant is unverified.
+- Telekrypto-Gerat 35 (×1): **to the Inbox** as Telekrypto-Gerät 35 (race): A German WWII-era teleprinter cipher machine, a named mechanical cipher system used before modern computing.
+- Telephone wiretapping (×1): not an answer: A surveillance practice, not a named cipher system.
+- Telsy (×1): not an answer: A cipher equipment company, not a named historical cipher system.
+- Teltron (×1): not an answer: A brand of electron-beam tube, not a cipher.
+- Terma (×1): not an answer: A Danish defence company, not a cipher.
+- Termite (×1): not an answer: Not a cipher system.
+- Text Lite (×1): not an answer: Not a recognised cipher system.
+- Text Tell (×1): not an answer: Not a recognised cipher system.
+- Textbooks (×1): not an answer: Not a cipher.
+- Textbooks from Wikibooks (×1): not an answer: Not a cipher.
+- Texts (×1): not an answer: Not a cipher.
+- Texts from Wikisource (×1): not an answer: Not a cipher.
+- TgS-1 (×1): not an answer: Not a recognised cipher system.
+- Thales (×1): not an answer: A modern defence and technology company, not a historical cipher.
+- The ASCII code (×1): not an answer: A character encoding standard, not a cipher.
+- The Baudot-Murray code (×1): not an answer: A telegraph character encoding, not a cipher.
+- The Coquelet 13 code (×1): **to the Inbox** as Coquelet 13 (heisenbug): A French wartime cipher system, a named mechanical cipher used before modern computing.
+- The Da Vinci Code (×1): not an answer: A novel, not a cipher.
+- The Gold-Bug (×1): not an answer: A Poe short story featuring a cipher, not a cipher system.
+- The Green Hornet (×1): not an answer: A radio and TV character, not a cipher.
+- The New Boe Code (×1): not an answer: Not a recognised cipher system.
+- The Vernam Cipher (×1): the model's name 'Vernam cipher' is already in the bank: Gilbert Vernam's 1917 teleprinter cipher, a classical one-time-pad variant used before modern computing.
+- Threshold cryptosystem (×1): not an answer: A modern cryptographic scheme, not historical.
+- Tiger (×1): not an answer: A modern hash function from 1995, not a historical cipher.
+- Tiger 7401 (×1): not an answer: Not a recognised cipher system.
+- Tiger XS (×1): not an answer: Tiger is a modern hash function family, and no historical cipher by this name exists.
+- Timeline of cryptography (×1): not an answer: This is a reference article about the history of cryptography, not a cipher system.
+- Timing attack (×1): not an answer: This is a side-channel attack technique, not a cipher.
+- Timmann (×1): not an answer: I know of no cipher system by this name.
+- TopSec GSM (×1): not an answer: This is a modern commercial mobile encryption product, not a historical cipher.
+- TopSec Mobile (×1): not an answer: This is a modern commercial mobile security product, not a historical cipher.
+- Triple DES (×1): not an answer: It is a late-20th-century block cipher used in the computing era, not a pre-computing cipher.
+- Trusted paper key (×1): not an answer: I know of no cipher system by this name.
+- Tutus Data AB (×1): not an answer: This is a Swedish software company, not a cipher.
+- Twofish (×1): not an answer: It is a 1998 modern block cipher, so it postdates computing-era historical ciphers.
+- U-229 (×1): not an answer: This is the designation of a German U-boat, not a cipher.
+- U-AJU (×1): not an answer: I know of no cipher system by this name.
+- U-AXM (×1): not an answer: I know of no cipher system by this name.
+- U-BI (×1): not an answer: I know of no cipher system by this name.
+- U-KVD (×1): not an answer: I know of no cipher system by this name.
+- U-SAM (×1): not an answer: I know of no cipher system by this name.
+- UA-8021 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8035 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8036 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8040 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8041 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8112 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8116 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8237 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8244 (×1): not an answer: This looks like a product or model number, not a cipher.
+- UA-8246 (×1): not an answer: A product-style code, not a named cipher system.
+- UA-8251 (×1): not an answer: A product-style code, not a named cipher system.
+- UA-8257 (×1): not an answer: A product-style code, not a named cipher system.
+- UA-8295 (×1): not an answer: A product-style code, not a named cipher system.
+- UA-8296 (×1): not an answer: A product-style code, not a named cipher system.
+- UA-8301 (×1): not an answer: A product-style code, not a named cipher system.
+- UA-8328 (×1): not an answer: A product-style code, not a named cipher system.
+- UA-8451 (×1): not an answer: A product-style code, not a named cipher system.
+- UK (×1): not an answer: A country code, not a cipher.
+- ULES-64 (×1): not an answer: Not a recognised historical cipher.
+- UMAC (×1): not an answer: A modern message authentication code, not a historical cipher.
+- UP-2001 (×1): not an answer: Not a recognised historical cipher.
+- UP-2002 (×1): not an answer: Not a recognised historical cipher.
+- UP-2017 (×1): not an answer: Not a recognised historical cipher.
+- UP-2035 (×1): not an answer: Not a recognised historical cipher.
+- UP-2060 (×1): not an answer: Not a recognised historical cipher.
+- UP-2061 (×1): not an answer: Not a recognised historical cipher.
+- UP-2101 (×1): not an answer: Not a recognised historical cipher.
+- UP-6335 (×1): not an answer: Not a recognised historical cipher.
+- UP-6362 (×1): not an answer: Not a recognised historical cipher.
+- US Cipher Disk (×1): **to the Inbox** as US Army Cipher Disk (race): A real 1920s–40s US Army mechanical cipher device (the M-94 disk), though few players would name it.
+- USA (×1): not an answer: A country name, not a cipher.
+- USA cipher equipment (×1): not an answer: Too vague to name a specific cipher system.
+- USS Pueblo (×1): not an answer: A ship, not a cipher.
+- USSR (×1): not an answer: A country name, not a cipher.
+- UXC-10 (×1): not an answer: Not a recognized historical cipher system; it appears to be a later electronic crypto device.
+- Ultra Electronics (×1): not an answer: A defence company, not a cipher system.
+- Umkehrwalze D (×1): not an answer: An Enigma reflector variant, a component rather than a named cipher system.
+- Undeciphered historical codes and ciphers (×1): not an answer: A generic category phrase, not a named cipher system.
+- Us-8011 (×1): not an answer: Not a recognized historical cipher system.
+- Us-8015 (×1): not an answer: Not a recognized historical cipher system.
+- Usfa (×1): not an answer: Not a recognized historical cipher system.
+- V-Card (×1): not an answer: Not a recognized historical cipher system.
+- V-kaart (×1): not an answer: Not a recognized historical cipher system.
+- VINSON (×1): not an answer: A secure voice equipment family, electronic and not a classical or mechanical cipher.
+- Vendor (×1): not an answer: A generic term, not a named cipher system.
+- Vericrypt 1100 (×1): not an answer: Not a recognized historical cipher system.
+- Vericrypt 1102 (×1): not an answer: Not a recognized historical cipher system.
+- Vincent Rijmen (×1): not an answer: A person, co-designer of AES, not a cipher system.
+- Visual cryptography (×1): not an answer: A modern technique from 1994, not a historical cipher system.
+- Voice crypto (×1): not an answer: A generic category, not a named cipher system.
+- Voice encryption (×1): not an answer: A generic category, not a named cipher system.
+- Voynich manuscript (×1): not an answer: An undeciphered manuscript, not a named cipher system.
+- Vulcan (×1): not an answer: Not a recognized historical cipher system.
+- W-CDMA (×1): not an answer: A modern cellular radio standard, not a cipher.
+- WALBURN (×1): not an answer: Not a recognized historical cipher system.
+- WIM (×1): not an answer: Not a recognized historical cipher system.
+- WWII 'Fish' cyphers (×1): **to the Inbox** as WWII 'Fish' ciphers (leak): The Allied name for German Lorenz (Tunny) teleprinter stream ciphers used in WWII.
+- Walter Tuchman (×1): not an answer: A person, not a cipher system.
+- Wartime photographs (×1): not an answer: Not a cipher system.
+- Weak keys (×1): not an answer: A cryptanalysis concept about insecure keys, not a named cipher system.
+- Wecha (×1): not an answer: Not a recognized cipher system.
+- Whirlpool (×1): not an answer: A modern hash function from the 2000s, not a historical cipher.
+- Whiz Wheel (×1): not an answer: Not a recognized cipher system.
+- Wide Mouth Frog (×1): not an answer: A modern key-exchange protocol, not a historical cipher.
+- Wikipedia outlines (×1): not an answer: A Wikipedia index page, not a cipher.
+- Wikipedia outlines General reference (×1): not an answer: A Wikipedia index page, not a cipher.
+- Wolna (×1): not an answer: Not a recognized cipher system.
+- World War I cryptography (×1): not an answer: A general subject area, not a named cipher system.
+- World War II cryptography (×1): not an answer: A general subject area, not a named cipher system.
+- World War II cryptography Reservehandverfahren (×1): the model's name 'Reservehandverfahren' is already in the bank: Reservehandverfahren was a German WWII emergency hand cipher procedure; the guess also carries a generic prefix.
+- X System (×1): **to the Inbox** as X System (race): The X System was a WWII-era Bell Labs secure speech-encryption system.
+- X.509 (×1): not an answer: A modern certificate standard, not a historical cipher.
+- XSL attack (×1): not an answer: A modern cryptanalytic technique, not a cipher.
+- XTEA (×1): not an answer: A modern block cipher from 1997, not a historical cipher.
+- XTR (×1): not an answer: A modern public-key cryptosystem, not a historical cipher.
+- Yachta (×1): **to the Inbox** as Yachta (heisenbug): Yachta is reportedly a Soviet cipher machine from the mid-20th century, though I am not fully certain.
+- Year of origin (×1): not an answer: Not a cipher; it is a generic phrase.
+- Zellweger AG (×1): not an answer: A company name, not a cipher system.
+- Zimmermann telegram (×1): not an answer: A diplomatic message from 1917, not a cipher system.
+- Zodiac Killer (×1): not an answer: A serial killer who sent ciphers, not a cipher system.
+- Zählwerk Enigma (×1): **to the Inbox** as Zählwerk Enigma (race): The Zählwerk Enigma is a real variant of the Enigma machine with a counting mechanism.
+- eSTREAM (×1): not an answer: A modern stream-cipher project from 2008, not a historical cipher.
+- Štolba (×1): not an answer: Not confidently identified as a named cipher system.

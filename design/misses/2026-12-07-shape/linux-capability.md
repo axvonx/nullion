@@ -1,0 +1,270 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## linux-capability · Name a Linux capability
+- / include · ×1
+- / linux · ×1
+- / uapi · ×1
+- About · ×1
+- About Manpages · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- All Features · ×1
+- Ambient · ×1
+- Ariel Otilibili · ×1
+- Blame · ×1
+- Blog · ×1
+- Bluesky · ×1
+- Bounding · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- COLOPHON · ×1
+- Capabilities · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Converted to HTML: · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- DESCRIPTION · ×1
+- Deutsch · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Discord · ×1
+- Do not share my personal information · ×1
+- Docs · ×1
+- Documentation · ×1
+- Download · ×1
+- Effective · ×1
+- Effective : · ×1
+- English · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Eye filled Watch Watching Watch · ×1
+- FS_IOC_SETFLAGS · ×1
+- Financial services · ×1
+- Fork · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Healthcare · ×1
+- IRC · ×1
+- Inheritable · ×1
+- Insights · ×1
+- Integrations · ×1
+- Issues Issues · ×1
+- Join now · ×1
+- KEYCTL_CHOWN · ×1
+- Linux/UNIX system programming training · ×1
+- MANPAGES Skip Quicknav Index · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Michael Kerrisk · ×1
+- NAME · ×1
+- NAME | DESCRIPTION | STANDARDS | NOTES | SEE ALSO | COLOPHON · ×1
+- NOTES · ×1
+- Nonprofits · ×1
+- Open raw file · ×1
+- Overview Overview · ×1
+- POSIX.1e draft standard · ×1
+- PR_GET_KEEPCAPS · ×1
+- PR_GET_SECUREBITS · ×1
+- PR_SET_DUMPABLE · ×1
+- PR_SET_KEEPCAPS · ×1
+- PR_SET_PDEATHSIG · ×1
+- PR_SET_SECUREBITS · ×1
+- Partners · ×1
+- Permitted · ×1
+- Pipelines Pipelines · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Pulls Pulls · ×1
+- Raw · ×1
+- Reload · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- SECBIT_NO_CAP_AMBIENT_RAISE · ×1
+- STANDARDS · ×1
+- Scroll to navigation · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Service Information · ×1
+- Sign up · ×1
+- Skip Quicknav · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Source · ×1
+- Source file: · ×1
+- Source last updated: · ×1
+- Star Starred Star · ×1
+- Startups · ×1
+- Status · ×1
+- Support Customer support · ×1
+- Terms · ×1
+- Terms of Service · ×1
+- The Linux Programming Interface · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Why GitHub · ×1
+- X/Twitter · ×1
+- adjtimex · ×1
+- bpf-helpers · ×1
+- cap_clear · ×1
+- cap_copy_ext · ×1
+- cap_from_text · ×1
+- cap_get_file · ×1
+- cap_get_proc · ×1
+- cap_init · ×1
+- cap_launch · ×1
+- cap_set_fd · ×1
+- cap_set_file · ×1
+- cap_set_proc · ×1
+- capng_apply · ×1
+- capng_apply_caps_fd · ×1
+- capng_capability_to_name · ×1
+- capng_change_id · ×1
+- capng_clear · ×1
+- capng_fill · ×1
+- capng_get_caps_fd · ×1
+- capng_get_caps_process · ×1
+- capng_get_rootid · ×1
+- capng_have_capabilities · ×1
+- capng_have_capability · ×1
+- capng_lock · ×1
+- capng_name_to_capability · ×1
+- capng_print_caps_numeric · ×1
+- capng_print_caps_text · ×1
+- capng_restore_state · ×1
+- capng_save_state · ×1
+- capng_set_rootid · ×1
+- capng_setpid · ×1
+- capng_stage_additional_groups · ×1
+- capng_update · ×1
+- capng_updatev · ×1
+- cdd73b16 · ×1
+- credentials · ×1
+- delete_module · ×1
+- fanotify_init · ×1
+- français · ×1
+- get_robust_list · ×1
+- getauxval · ×1
+- getgroups · ×1
+- getpcaps · ×1
+- getpriority · ×1
+- getrlimit · ×1
+- gettimeofday · ×1
+- getxattr · ×1
+- git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git · ×1
+- https://archive.org/details/posix_1003.1e-990310 · ×1
+- https://git.kernel.org/pub/scm/libs/libcap/libcap.git/refs/ · ×1
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ · ×1
+- https://www.kernel.org/doc/man-pages/ · ×1
+- include · ×1
+- init_module · ×1
+- ioprio_set · ×1
+- jambit GmbH · ×1
+- kernel · ×1
+- kexec_load · ×1
+- language-indep link · ×1
+- libdrop_ambient · ×1
+- linux · ×1
+- lookup_dcookie · ×1
+- lxc.container.conf · ×1
+- man-pages · ×1
+- man7.org · ×1
+- man7.org > Linux > man-pages · ×1
+- manpages · ×1
+- manpages 6.20-2 · ×1
+- memfd_create · ×1
+- migrate_pages · ×1
+- mlockall · ×1
+- mount.fuse3 · ×1
+- mount_setattr · ×1
+- move_pages · ×1
+- mq_overview · ×1
+- namespaces · ×1
+- netdevice · ×1
+- nfsservctl · ×1
+- open_by_handle_at · ×1
+- os · ×1
+- package tracker · ×1
+- pam_systemd · ×1
+- path_resolution · ×1
+- pciconfig_read · ×1
+- perf_event_open · ×1
+- pid_namespaces · ×1
+- pivot_root · ×1
+- português · ×1
+- proc_pid_status · ×1
+- proc_sys_kernel · ×1
+- process_madvise · ×1
+- process_vm_readv · ×1
+- process_vm_writev · ×1
+- procps_misc · ×1
+- pthread_create · ×1
+- pthreads · ×1
+- quotactl · ×1
+- raw man page · ×1
+- request_key · ×1
+- rpm-spec · ×1
+- sched_setaffinity · ×1
+- sched_setattr · ×1
+- sched_setparam · ×1
+- sched_setscheduler · ×1
+- sd_bus_add_object · ×1
+- sd_bus_creds_get_pid · ×1
+- sd_bus_query_sender_creds · ×1
+- security@tangled.org · ×1
+- setdomainname · ×1
+- setfsgid · ×1
+- setfsuid · ×1
+- sethostname · ×1
+- setpriority · ×1
+- setresuid · ×1
+- setreuid · ×1
+- setrlimit · ×1
+- setsockopt · ×1
+- settimeofday · ×1
+- setxattr · ×1
+- spu_create · ×1
+- systemd-analyze · ×1
+- systemd-nspawn · ×1
+- systemd-system.conf · ×1
+- systemd.exec · ×1
+- systemd.journal-fields · ×1
+- systemd.nspawn · ×1
+- systemd.unit · ×1
+- team@tangled.org · ×1
+- testing 6.20-2 · ×1
+- tjh.dev · ×1
+- tmpfiles.d · ×1
+- torvalds · ×1
+- trixie 6.9.1-1 · ×1
+- uapi · ×1
+- unstable · ×1
+- unstable 6.20-2 · ×1
+- user_namespaces · ×1
+- v6.17 · ×1
+

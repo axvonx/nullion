@@ -222,3 +222,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/error-code.md: 0.
 - Left for you in the Inbox: 1 (0 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 02:24 UTC (Sonnet; precision check 5/5)
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Algebraic geometry code, Binary Goppa code, Linear code, Perfect code, Serially concatenated convolutional codes.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/error-code.md: 11.
+- Left for you in the Inbox: 14 (13 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:18 UTC (Sonnet; precision check 1/1)
+
+- Accepted into their suggested tiers as (auto), no source names them (1): ISO/IEC 7064.
+- Folded into an existing answer as an alias (2): Fletcher-4 -> Fletcher's checksum, Fletcher-8 -> Fletcher's checksum.
+- Rejected to design/inbox-rejected/error-code.md: 3.
+- Left for you in the Inbox: 10 (9 unsure, 1 titles to name, 0 clash with a tiered name).

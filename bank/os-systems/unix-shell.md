@@ -22,6 +22,7 @@ id: unix-shell · domain: os-systems · status: approved
 - xonsh | xonsh shell (auto)
 - hotwire | Hotwire shell (auto)
 - rc | Plan 9 rc | Plan 9 shell | rc shell (auto)
+- Eshell | Emacs shell eshell (auto)
 
 ## Race condition
 - mksh | MirBSD Korn shell | MirOS Korn shell (auto)
@@ -29,6 +30,12 @@ id: unix-shell · domain: os-systems · status: approved
 - yash | yet another shell (auto)
 - murex (auto)
 - brush (auto)
+- Closh (auto)
+- Nash (auto)
+- dgsh (auto)
+- toysh (auto)
+- NGS (auto)
+- Crush | liljencrantz/crush (auto)
 
 ## Heisenbug
 - ksh93 | ast-ksh | Korn shell 93 (auto)
@@ -54,15 +61,42 @@ id: unix-shell · domain: os-systems · status: approved
 - scsh | Scheme shell (auto)
 - psh (auto)
 - ksh88 (auto)
-- Mashey shell (auto)
+- Mashey shell | PWB shell (auto)
 - Hilbish (auto)
 - lksh | Legacy Korn shell | legacy ksh (auto)
 - schemesh (auto)
+- Ergonomica (auto)
+- Marcel (auto)
+- Smoosh (auto)
+- Gash (auto)
+- Shill | http://shill.seas.harvard.edu/ (auto)
+- Plash | http://www.cs.jhu.edu/~seaborn/plash/html/ (auto)
+- Oh | https://github.com/michaelmacinnis/oh (auto)
 
 ## Bit Flip
-- Thompson shell
+- Thompson shell | v6shell | https://github.com/JNeitzel/v6shell
   note: Ken Thompson's shell was the first Unix shell (1971). Its 'if' and 'goto' were separate external programs, and goto worked by seeking within the shell's own input file.
 
 ## Inbox
 - klish (suggested: heisenbug)
 - ibsh (suggested: heisenbug)
+- Hamilton C shell (suggested: heisenbug)
+- execline (suggested: race)
+- NYoSh (suggested: heisenbug)
+- Zrc (suggested: heisenbug)
+- cash (suggested: heisenbug)
+- daudin (suggested: heisenbug)
+- Mash | Another Mash Shell (suggested: race)
+- Dancer's Shell | DSH / Dancer's Shell (suggested: heisenbug)
+- Gerbil Shell (gsh) | GSH (suggested: heisenbug)
+- YSH (Oil shell) | Gradually Upgrading Shell to YSH (suggested: race)
+- mash (Inferno shell) | Inferno mash shell (suggested: heisenbug)
+- Janet Shell (suggested: heisenbug)
+- P.I.P.S (suggested: heisenbug)
+- Shok | http://shok.io/ (suggested: heisenbug)
+- Xiki | http://xiki.org/ (suggested: heisenbug)
+- ABS | https://github.com/abs-lang/abs (suggested: heisenbug)
+- Shell++ | https://github.com/alexst07/shell-plus-plus (suggested: heisenbug)
+- shed | https://github.com/km-clay/shed (suggested: heisenbug)
+- Neugram | https://github.com/neugram/ng/blob/master/docs/shell.md (suggested: heisenbug)
+- dgsh (Directed Graph Shell) | https://www.spinellis.gr/sw/dgsh/ (suggested: heisenbug)

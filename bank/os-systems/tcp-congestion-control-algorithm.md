@@ -7,10 +7,17 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - additive increase/multiplicative decrease | AIMD (auto)
 
 ## Null pointer exception
-- BBR | TCP BBR | Bottleneck Bandwidth and Round-trip propagation time (auto)
+- BBR | TCP BBR | Bottleneck Bandwidth and Round-trip propagation time | BBRv1 | BBRv1 [ 44 ] (auto)
 - TCP Tahoe | Tahoe (auto)
 - NewReno | cc_newreno | TCP NewReno (auto)
 - CUBIC | TCP CUBIC | cc_cubic | CUBIC TCP (auto)
+
+## Race condition
+- Generalized FAST TCP (auto)
+- XCP (auto)
+- HSTCP-LP | HSTCP-LP [ 45 ] (auto)
+- HyStart++ | RFC9406 (auto)
+- C2TCP | C2TCP [ 12 ] [ 13 ] (auto)
 
 ## Heisenbug
 - TCP-NV | New Vegas (auto)
@@ -50,14 +57,27 @@ id: tcp-congestion-control-algorithm · domain: os-systems · status: approved
 - Agile-SD (auto)
 - CDG | tcp_cdg | cc_cdg | CAIA Delay-Gradient (auto)
   note: CAIA Delay-Gradient — infers queue buildup from RTT gradients while coexisting with loss-based flows.
+- VCP (auto)
+- MaxNet (auto)
+- Limited Slow-Start | RFC3742 (auto)
+- TCP ABE | RFC8511 (auto)
+- TCP-FIT | TCP-FIT [ 49 ] (auto)
+- D-TCP | D-TCP [ 52 ] (auto)
 
 ## Bit Flip
 - LEDBAT | Low Extra Delay Background Transport
   note: LEDBAT (RFC 6817) grew out of BitTorrent's uTP, built so that torrent traffic deliberately yields to everything else; it was later used for Apple software updates, and a variant (LEDBAT++) is used for Windows background transfers.
 
 ## Inbox
-- Generalized FAST TCP (suggested: race)
 - TFRC (suggested: leak)
-- XCP (suggested: race)
-- VCP (suggested: heisenbug)
-- MaxNet (suggested: heisenbug)
+- Proportional Rate Reduction (PRR) | RFC6937 (suggested: heisenbug)
+- Appropriate Byte Counting | RFC 3465 (suggested: heisenbug)
+- Slow Start | RFC2001 (suggested: race)
+- Limited Transmit | RFC3042 (suggested: race)
+- RFC 3782 (NewReno) | RFC3782 (suggested: npe)
+- Vegas+ [ 37 ] (suggested: heisenbug)
+- Vegas-A [ 39 ] (suggested: heisenbug)
+- Vegas-V [ 40 ] (suggested: heisenbug)
+- Congestion Window Validation (RFC 7661) | https:// www .rfc- editor .org /info /rfc7661 (suggested: heisenbug)
+- TCP Alternative Backoff (ABE) | https:// www .rfc- editor .org /info /rfc8511 (suggested: heisenbug)
+- tcp_roccet.c (suggested: heisenbug)

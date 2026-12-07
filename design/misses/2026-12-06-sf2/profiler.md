@@ -1,0 +1,262 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## profiler · Name a profiler
+- 3. Application · ×1
+- 4. Database · ×1
+- 4.2BSD · ×1
+- 5. Security · ×1
+- 7. References · ×1
+- 8. License · ×1
+- 9. Contributing · ×1
+- AIX · ×1
+- AMD · ×1
+- AQtime by SmartBear Software · ×1
+- ARM · ×1
+- ARM profiling · ×1
+- ASP.NET · ×1
+- AWS · ×1
+- About · ×1
+- Actions · ×1
+- Activity · ×1
+- Ajax · ×1
+- All Features · ×1
+- Android · ×1
+- Apache · ×1
+- AppDynamics · ×1
+- Application Performance Management · ×1
+- Applications Manager by ManageEngine · ×1
+- Arthas · ×1
+- Arthas MVEL · ×1
+- Azure · ×1
+- BSD · ×1
+- BitDive · ×1
+- BlackFire.io · ×1
+- Blog · ×1
+- Borland · ×1
+- Branches · ×1
+- C# · ×1
+- C++ · ×1
+- CC0-1.0 license · ×1
+- CDDL · ×1
+- CICS · ×1
+- CLR · ×1
+- CUDA · ×1
+- Cassandra · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Chrome profiler · ×1
+- Cisco · ×1
+- Clojure · ×1
+- Cocoa · ×1
+- Code · ×1
+- Code of conduct · ×1
+- CodeAnalyst · ×1
+- ColdFusion · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Contact · ×1
+- Crystal · ×1
+- DLLs · ×1
+- DTrace by Sun Microsystems · ×1
+- Dbg · ×1
+- Delphi · ×1
+- DevPartner · ×1
+- DevPartner by Borland / Micro Focus · ×1
+- Diago · ×1
+- Docs · ×1
+- Documentation · ×1
+- Dynatrace · ×1
+- ETW · ×1
+- Elasticsearch · ×1
+- Enterprises · ×1
+- FPGA · ×1
+- Firefox · ×1
+- Flame Graphs · ×1
+- Flame Scope · ×1
+- Fortran · ×1
+- FreeBSD · ×1
+- Freeware · ×1
+- FusionReactor · ×1
+- GC · ×1
+- GPL · ×1
+- GPU View · ×1
+- GUI · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- GlowCode by Electric Software · ×1
+- Go · ×1
+- Government · ×1
+- HBase · ×1
+- HP/UX · ×1
+- HTML5 · ×1
+- HWPMC · ×1
+- Hadoop · ×1
+- Hardware performance counter · ×1
+- Haskell · ×1
+- Healthcare · ×1
+- Ingero · ×1
+- Insights · ×1
+- Instana · ×1
+- Integrations · ×1
+- Intel · ×1
+- Intel GPA · ×1
+- Intel Parallel Studio · ×1
+- Intel oneAPI Base Toolkit · ×1
+- Issues · ×1
+- JConsole · ×1
+- JDK · ×1
+- JSTOR · ×1
+- JScript · ×1
+- JVM · ×1
+- Java · ×1
+- Java visual VM · ×1
+- JavaScript · ×1
+- Kafka · ×1
+- Kotlin · ×1
+- LICENSE · ×1
+- LTTng · ×1
+- Lawrence Livermore National Laboratory · ×1
+- Learn how and when to remove this message · ×1
+- Linux · ×1
+- List of performance analysis tools · ×1
+- MPI · ×1
+- Magic Trace · ×1
+- Manage cookies · ×1
+- ManageEngine · ×1
+- Manufacturing · ×1
+- Microsoft · ×1
+- MongoDB · ×1
+- NET · ×1
+- NVIDIA tools · ×1
+- Name · ×1
+- NetBeans · ×1
+- Nginx · ×1
+- Node.js · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- ObjectiveC · ×1
+- Omniperf · ×1
+- OpenCL · ×1
+- OpenMP · ×1
+- Oracle Solaris Studio Performance Analyzer · ×1
+- OverOps · ×1
+- PHP · ×1
+- Parasoft · ×1
+- Partners · ×1
+- Performance Analysis Tools · ×1
+- Performance Analyzer · ×1
+- PlayStation · ×1
+- Plumbr · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Process Hacker · ×1
+- Profiling · ×1
+- Projects · ×1
+- Pull requests · ×1
+- Pull requests 3 · ×1
+- README · ×1
+- README.md · ×1
+- ROC profiler · ×1
+- Readme · ×1
+- Reload · ×1
+- Renderdoc · ×1
+- Resource center · ×1
+- Ruby · ×1
+- Rust · ×1
+- SDK · ×1
+- SIMD · ×1
+- Samply · ×1
+- Scala · ×1
+- Scalene · ×1
+- Security · ×1
+- Skip to content · ×1
+- SlowJam · ×1
+- Solaris · ×1
+- Star 211 · ×1
+- Startups · ×1
+- Status · ×1
+- Superluminal · ×1
+- Swift · ×1
+- SystemC · ×1
+- Tags · ×1
+- Terms · ×1
+- The Portland Group · ×1
+- This list may not reflect recent changes · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Unity profiler · ×1
+- VBScript · ×1
+- VJTools · ×1
+- View all files · ×1
+- Visual Studio Team System Profiler · ×1
+- VisualSim · ×1
+- Why GitHub · ×1
+- Win32 · ×1
+- Windows · ×1
+- Windows Performance Analysis Toolkit by Microsoft · ×1
+- Xcode · ×1
+- Xdebug · ×1
+- adriannovegil · ×1
+- austin-python · ×1
+- awesome-list · ×1
+- books · ×1
+- cache misses · ×1
+- code coverage · ×1
+- collectl · ×1
+- contributing.md · ×1
+- echo-pprof · ×1
+- editorconfig · ×1
+- flamebearer · ×1
+- floating point · ×1
+- gcc · ×1
+- gitattributes · ×1
+- gitignore · ×1
+- htop · ×1
+- iOS · ×1
+- illumos · ×1
+- inspectIT · ×1
+- kernel · ×1
+- lycheeignore · ×1
+- macOS · ×1
+- memory debugger · ×1
+- memory leaks · ×1
+- more citations · ×1
+- msaroufim · ×1
+- news · ×1
+- oneAPI · ×1
+- oracletrace · ×1
+- palanteer · ×1
+- parca · ×1
+- parca-agent · ×1
+- patched · ×1
+- pdb · ×1
+- plugins · ×1
+- pprofile · ×1
+- procfs · ×1
+- profiling · ×1
+- psutil · ×1
+- py-perf · ×1
+- pycallgraph · ×1
+- pyinstrument · ×1
+- pynvml · ×1
+- pyreverse · ×1
+- rbperf · ×1
+- rbspy · ×1
+- removed · ×1
+- scalene · ×1
+- scalene talk · ×1
+- scholar · ×1
+- snakeviz · ×1
+- soda-sql · ×1
+- source code · ×1
+- time · ×1
+- vernier · ×1
+- virtual memory · ×1
+- viztracer · ×1
+- x86 · ×1
+- x86-64 · ×1
+- yappi · ×1
+- zLinux · ×1
+- zOS · ×1

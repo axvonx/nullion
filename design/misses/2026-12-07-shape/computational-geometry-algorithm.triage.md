@@ -1,0 +1,669 @@
+# Missed-guess triage: computational-geometry-algorithm.md (2026-12-07)
+
+## computational-geometry-algorithm · Name a computational geometry algorithm
+
+- Closest pair of points (×1): **in the Inbox only: still rejected in play until promoted**
+- Largest empty rectangle (×1): **in the Inbox only: still rejected in play until promoted**
+- Largest empty sphere (×1): **in the Inbox only: still rejected in play until promoted**
+- Line segment intersection (×1): **in the Inbox only: still rejected in play until promoted**
+- Minimum bounding box (×1): **in the Inbox only: still rejected in play until promoted**
+- Point in polygon (×1): **in the Inbox only: still rejected in play until promoted**
+- Polygon triangulation (×1): **in the Inbox only: still rejected in play until promoted**
+- largest empty circle (×1): **in the Inbox only: still rejected in play until promoted**
+- 1400s–1700s (×1): not an answer: A number range, not a named geometry algorithm.
+- 1700s–1900s (×1): not an answer: A number range, not a named geometry algorithm.
+- 1–1400s (×1): not an answer: A number range, not a named geometry algorithm.
+- 2D (×1): not an answer: A bare dimension label, not a named algorithm.
+- 2D Alpha Shapes (×1): **to the Inbox** as 2D Alpha Shapes (npe): Alpha shapes are a named point-set construction in CGAL's 2D Alpha Shapes package.
+- 2D Alpha wrap demo (×1): **to the Inbox** as 2D Alpha Wrap (race): 2D alpha wrapping is a named CGAL algorithm for wrapping point sets and polygons.
+- 2D Apollonius Graph (×1): **to the Inbox** as 2D Apollonius Graph (heisenbug): The Apollonius graph (Apollonius diagram) is a named CGAL structure for weighted point sites.
+- 2D Arrangements (×1): **to the Inbox** as 2D Arrangements (npe): Planar arrangements of curves are a named CGAL planar-subdivision algorithm family.
+- 2D Boolean Operations on Nef Polygons (×1): **to the Inbox** as 2D Boolean Operations on Nef Polygons (leak): Boolean operations on Nef polygons are a named CGAL polygon algorithm.
+- 2D Boolean Operations on Nef Polygons Embedded on the Sphere (×1): **to the Inbox** as 2D Boolean Operations on Nef Polygons Embedded on the Sphere (heisenbug): Spherical Nef polygon Boolean operations are a named CGAL algorithm variant.
+- 2D Bounding Volumes (×1): **to the Inbox** as 2D Bounding Volumes (leak): Smallest enclosing circles and boxes are named CGAL bounding-volume algorithms on point sets.
+- 2D Disk Voronoi Diagram (×1): **to the Inbox** as 2D Disk Voronoi Diagram (race): The Voronoi diagram of disks is a named CGAL geometric algorithm.
+- 2D Hyperbolic Delaunay Triangulations (×1): **to the Inbox** as 2D Hyperbolic Delaunay Triangulations (heisenbug): Hyperbolic Delaunay triangulations are a named CGAL triangulation algorithm.
+- 2D Inscribed k-gon as part of Polygon demo (×1): **to the Inbox** as Largest Inscribed k-gon (leak): Finding the largest inscribed k-gon in a polygon is a named problem with a CGAL demo.
+- 2D Largest Empty Rectangle (×1): the model's name 'Largest Empty Rectangle' is **in the Inbox only: still rejected in play**: The largest empty rectangle problem is a named CGAL algorithm on point sets.
+- 2D Mesh Generator (×1): **to the Inbox** as 2D Mesh Generator (npe): Delaunay refinement mesh generation is a named CGAL planar meshing algorithm.
+- 2D Optimal Transportation Curve Reconstruction (×1): **to the Inbox** as Optimal Transportation Curve Reconstruction (heisenbug): Optimal transportation curve reconstruction is a named CGAL algorithm for reconstructing curves from points.
+- 2D Point Voronoi Diagram (×1): **to the Inbox** as Voronoi Diagram (npe): The point Voronoi diagram is a named CGAL geometric algorithm.
+- 2D Polygon Repair (×1): **to the Inbox** as 2D Polygon Repair (leak): Polygon repair is a named CGAL algorithm for fixing invalid polygons.
+- 2D Polygons (×1): not an answer: CGAL's polygon package is a data-structure library rather than a named algorithm.
+- 2D Segment Delaunay Graphs (×1): **to the Inbox** as 2D Segment Delaunay Graphs (heisenbug): Segment Delaunay graphs are a named CGAL geometric structure and algorithm.
+- 2D Segment Voronoi Diagram (×1): **to the Inbox** as 2D Segment Voronoi Diagram (race): The Voronoi diagram of segments is a named CGAL geometric algorithm.
+- 2D Snap Rounding (×1): **to the Inbox** as Snap Rounding (race): Snap rounding is a named algorithm (Hobby's) for rounding segment arrangements to a grid.
+- 2D Spatial Searching (×1): **to the Inbox** as 2D Spatial Searching (race): Range and nearest-neighbour searching structures such as k-d trees are named CGAL geometric algorithms.
+- 2D Stream Lines (×1): **to the Inbox** as 2D Stream Lines (heisenbug): Streamline integration over planar vector fields is a named CGAL algorithm.
+- 2D Triangulation Data Structure (×1): not an answer: A CGAL data structure, not a named algorithm.
+- 2D Triangulations (×1): not an answer: A general topic, not a specific named algorithm.
+- 2D Triangulations on Hyperbolic Surfaces (×1): not an answer: A CGAL package name, not a specific algorithm.
+- 2D Triangulations on the sphere (×1): not an answer: A CGAL package name, not a specific algorithm.
+- 2D and 3D Fast Intersection and Distance Computation (×1): **to the Inbox** (judge unsure) as 2D and 3D Fast Intersection and Distance Computation (off-by-one): Unrecognised title that reads like a paper or package name rather than a known algorithm.
+- 2D and Surface Function Interpolation (×1): not an answer: A CGAL package name, not a specific algorithm.
+- 3D (×1): not an answer: Not an algorithm name.
+- 3D Alpha Shapes (×1): **to the Inbox** as Alpha Shapes (leak): Edelsbrunner's alpha shapes, a named point-set construction with algorithms computing them.
+- 3D Boolean Operations on Nef Polyhedra (×1): **to the Inbox** as Boolean Operations on Nef Polyhedra (heisenbug): Boolean set operations on Nef polyhedra are a named polyhedral algorithm (Seel, CGAL).
+- 3D Convex Hulls (×1): **to the Inbox** as Convex Hull (npe): Convex hull computation in 3D, e.g. Quickhull, is a named geometric algorithm.
+- 3D Linear Cell Complex (×1): not an answer: A CGAL data structure, not an algorithm.
+- 3D Mesh Generation (×1): not an answer: A general topic, not a specific named algorithm.
+- 3D Periodic Delaunay Triangulation (×1): **to the Inbox** as Periodic Delaunay Triangulation (race): Delaunay triangulation on a periodic domain is a named variant of a named algorithm.
+- 3D Periodic Lloyd (×1): the model's name "Lloyd's Algorithm" is already in the bank: Lloyd's relaxation algorithm, here applied periodically in 3D.
+- 3D Periodic Triangulations (×1): not an answer: A CGAL package name, not a specific algorithm.
+- 3D Polyhedral Surface (×1): not an answer: A CGAL data structure, not an algorithm.
+- 3D Triangulation Data Structure (×1): not an answer: A data structure, not an algorithm.
+- 3D Triangulations (×1): not an answer: A general topic, not a specific named algorithm.
+- 3Dc (×1): not an answer: A texture compression format, not a geometry algorithm.
+- 4-polytope (×1): not an answer: A geometric object, not an algorithm.
+- 5-cell (×1): not an answer: A geometric object (4-simplex), not an algorithm.
+- A* (×1): not an answer: A graph pathfinding algorithm, not a geometric one.
+- AABB Tree (×1): **to the Inbox** as AABB Tree (leak): Axis-aligned bounding box tree, used for named geometric intersection and distance queries.
+- ALOPEX (×1): not an answer: A stochastic optimisation method, not a geometric algorithm.
+- Acknowledging CGAL (×1): not an answer: Page text from CGAL documentation, not an algorithm.
+- Affine (×1): not an answer: Affine transformations are a geometric concept, not a named algorithm.
+- Ahmes (×1): not an answer: Scribe credited with the Rhind papyrus, not an algorithm.
+- Aida (×1): not an answer: Not a geometry algorithm; it is an opera and a physics analysis framework.
+- Algebra (×1): not an answer: A broad mathematical field, not a named geometry algorithm.
+- Alhazen (×1): not an answer: Ibn al-Haytham, a mathematician; Alhazen's problem is a geometry problem, not an algorithm.
+- AlphaGo (×1): not an answer: A Go-playing AI system, unrelated to computational geometry.
+- Angle (×1): not an answer: A generic geometric quantity, not a named algorithm.
+- Applied (×1): not an answer: An incomplete word with no algorithm meaning.
+- Area (×1): not an answer: A geometric measure, not a named algorithm.
+- Argon2 (×1): not an answer: A password-hashing function, not geometry.
+- Arrangement of Circular Arcs (×1): **to the Inbox** (judge unsure) as Arrangement of Circular Arcs (heisenbug): Computing arrangements of circular arcs is a real planar subdivision problem with implementations such as CGAL, but it may be a problem rather than a named algorithm.
+- Array (×1): not an answer: A basic data structure, not a geometric algorithm.
+- Art gallery problem (×1): **to the Inbox** as Art gallery problem (leak): A named polygon problem in computational geometry, solved algorithmically via triangulation (Fisk's proof).
+- Atiyah (×1): not an answer: Michael Atiyah, a mathematician; not an algorithm.
+- Audio (×1): not an answer: A media type, not a geometry algorithm.
+- B* (×1): **to the Inbox** (judge unsure) as B*-tree (heisenbug): B*-trees pack rectangles in floorplanning, but it is unclear whether a data structure counts as a geometric algorithm.
+- BCE (×1): not an answer: Means Before Common Era or an unrelated acronym, not an algorithm.
+- BLAKE (×1): not an answer: A cryptographic hash function, not geometry.
+- Biology (×1): not an answer: A science field, not an algorithm.
+- Bolyai (×1): not an answer: János Bolyai, a mathematician known for non-Euclidean geometry, not an algorithm.
+- Boolean operations on polygons (×1): **to the Inbox** as Boolean operations on polygons (leak): Polygon clipping algorithms such as Greiner-Hormann and Vatti implement this named polygon problem.
+- Bosonic (×1): not an answer: A particle physics term, not an algorithm.
+- Bug (×1): not an answer: A programming error, not an algorithm.
+- CAD (×1): not an answer: Computer-aided design is a software category, not an algorithm.
+- CAD / CAM / CAE (×1): not an answer: Software category acronyms, not an algorithm.
+- CAE (×1): not an answer: Computer-aided engineering is a field of software, not a geometry algorithm.
+- CAM (×1): not an answer: Computer-aided manufacturing is an industry category, not a geometry algorithm.
+- CGAL (×1): not an answer: CGAL is a software library that implements geometry algorithms, not a named algorithm itself.
+- CGAL 6.2.1 (×1): not an answer: A library version number, not an algorithm.
+- CGAL Lab (×1): not an answer: A CGAL demo application, not a named algorithm.
+- CGAL and Solvers (×1): not an answer: Looks like page text or a section title, not an algorithm.
+- CNF-SAT (×1): not an answer: Boolean satisfiability is a logic problem, not a geometry problem.
+- CORDIC (×1): not an answer: An arithmetic method for trigonometric and rotation computations, not a geometric algorithm on points, segments or polygons.
+- Cartan (×1): not an answer: A surname, not a named geometric algorithm.
+- Centers (×1): not an answer: A generic term with no named algorithm behind it.
+- Chan (×1): the model's name "Chan's algorithm" is already in the bank: Timothy Chan's output-sensitive O(n log h) convex hull algorithm.
+- Chern (×1): not an answer: A surname tied to Chern classes in topology, not a geometry algorithm.
+- Circle (×1): not an answer: A generic shape, not a named algorithm.
+- Cliques (×1): not an answer: A graph theory concept, not a geometry algorithm.
+- Closest point problem (×1): the model's name 'Closest pair of points' is **in the Inbox only: still rejected in play**: The closest pair of points problem has a named divide-and-conquer algorithm; the guess is a loose phrasing of it.
+- Collision detection (×1): not an answer: A broad problem area rather than a specific named algorithm.
+- Combinatorial Maps (×1): not an answer: A data structure for planar subdivisions, not an algorithm.
+- Commons (×1): not an answer: Not an algorithm.
+- Complex (×1): not an answer: A generic term, not a named algorithm.
+- Computer graphics applications (×1): not an answer: A field of use, not an algorithm.
+- Concave (×1): not an answer: An incomplete term; not a named algorithm on its own.
+- Cone (×1): not an answer: A generic shape, not a named algorithm.
+- Constrained Delaunay Triangulation (×1): **to the Inbox** as Constrained Delaunay triangulation (leak): A named triangulation method for planar point sets with fixed edges, covered in CGAL and standard references.
+- Convex (×1): not an answer: An incomplete term; not a named algorithm on its own.
+- Convex Decomposition of Polyhedra (×1): **to the Inbox** as Convex decomposition of polyhedra (race): A named problem with known algorithms, such as Chazelle's polyhedron decomposition.
+- Coxeter (×1): not an answer: Coxeter groups and diagrams are group-theoretic structures, not geometric algorithms.
+- Cross-validation (×1): not an answer: A model-evaluation technique from machine learning, not geometry.
+- Cube (×1): not an answer: A shape, not an algorithm.
+- Curve (×1): not an answer: A geometric object, not an algorithm.
+- D* (×1): not an answer: A graph pathfinding and replanning algorithm, not computational geometry.
+- DBSCAN (×1): not an answer: A density-based clustering algorithm from data mining, not geometric.
+- DSA (×1): not an answer: Digital Signature Algorithm, a cryptographic scheme.
+- DTMF (×1): not an answer: Dual-tone multi-frequency telephone signalling, not geometry.
+- Deflate (×1): not an answer: A lossless data compression algorithm.
+- Delaunay Triangulation (×1): **to the Inbox** as Delaunay triangulation (npe): Classic computational geometry algorithm building a triangulation of a point set; well documented in CG texts.
+- Delaunay triangulation (×1): already added to the Inbox earlier in this run: Classic computational geometry algorithm building a triangulation of a point set; well documented in CG texts.
+- Diameter (×1): **to the Inbox** (judge unsure) as Diameter (leak): Bare name is ambiguous; farthest-pair diameter is a CG problem solved by rotating calipers, but the reviewer should confirm.
+- Diameter of a point set (×1): **to the Inbox** (judge unsure) as Diameter of a point set (leak): A named geometric problem (farthest pair, solvable by rotating calipers on the convex hull), but it is a problem rather than an algorithm name, so the reviewer should decide.
+- Digital (×1): not an answer: Too vague to name an algorithm.
+- Discrete/Combinatorial (×1): not an answer: A broad field label, not a named algorithm.
+- Disk (×1): not an answer: A geometric shape, not an algorithm.
+- ECDSA (×1): not an answer: Elliptic Curve Digital Signature Algorithm, a cryptographic scheme.
+- EdDSA (×1): not an answer: Edwards-curve Digital Signature Algorithm, a cryptographic scheme.
+- Eigen (×1): not an answer: A C++ linear algebra library, not a geometric algorithm.
+- ElGamal (×1): not an answer: A public-key cryptosystem, not geometric.
+- Ethnomathematics (×1): not an answer: A field of study about cultural mathematics, not an algorithm.
+- Euclid (×1): not an answer: Euclid's algorithm is for greatest common divisors, not geometry, and a bare person name is not an algorithm.
+- Euler (×1): not an answer: A person's name; Euler's formula and tours are not geometric algorithms by this name alone.
+- FaceGraph (×1): not an answer: A CGAL concept for planar subdivisions and meshes, which is a data structure rather than an algorithm.
+- FaceListGraph (×1): not an answer: A CGAL concept for mesh representation, which is a data structure rather than an algorithm.
+- FastICA (×1): not an answer: Fast independent component analysis, a signal-separation method with no geometric problem.
+- Finite (×1): not an answer: A bare adjective, not a named algorithm.
+- Fold (×1): not an answer: A generic programming operation, not a geometry algorithm.
+- Form (×1): not an answer: Not a named algorithm.
+- Fortuna (×1): not an answer: A pseudorandom number generator, not geometric.
+- Four (×1): not an answer: Not a named algorithm.
+- Fractal (×1): not an answer: A geometric object type, not a named algorithm.
+- Future (×1): not an answer: A concurrency construct, not a geometry algorithm.
+- GND (×1): not an answer: Not a recognised computational geometry algorithm.
+- GNU GPL (×1): not an answer: A software licence, not an algorithm.
+- GPL (×1): not an answer: A software licence, not an algorithm.
+- Gauge (×1): not an answer: A measurement concept, not a named algorithm.
+- Gauss (×1): **to the Inbox** (judge unsure) as Gauss (race): Bare surname; may mean Gauss's area (shoelace) formula for polygons, but the name alone is ambiguous.
+- GeneRec (×1): not an answer: A neural network learning algorithm, not geometric.
+- General (×1): not an answer: Not a named algorithm.
+- Generalized Maps (×1): not an answer: A topological data structure for subdivisions, not an algorithm.
+- Generated by 1.9.6 (×1): not an answer: Page text, not an algorithm.
+- Generators (×1): not an answer: A language construct, not a geometry algorithm.
+- Geohash (×1): **to the Inbox** (judge unsure) as Geohash (leak): A location-encoding scheme for points, borderline spatial indexing rather than computational geometry.
+- Getting Started (×1): not an answer: Documentation page text, not an algorithm.
+- GrabCut (×1): not an answer: An image segmentation method, not geometry on points, segments, polygons or subdivisions.
+- Grabcut (×1): not an answer: An image segmentation method, not geometry on points, segments, polygons or subdivisions.
+- Graph (×1): not an answer: A data structure, not a named algorithm.
+- Greedy (×1): not an answer: A general algorithm strategy, not a named geometry algorithm.
+- Gromov (×1): **to the Inbox** (judge unsure) as Gromov (heisenbug): Bare surname; may refer to Gromov-Hausdorff distance, but no known geometry algorithm carries this name.
+- HMAC (×1): not an answer: A message authentication code construction from cryptography, not a geometric algorithm.
+- Halfedge Data Structures (×1): not an answer: A mesh representation, not an algorithm.
+- Ham sandwich problem (×1): **to the Inbox** as Ham sandwich cut (race): Computing a ham sandwich cut of point sets is a named computational geometry problem with known algorithms.
+- Hamming (×1): not an answer: Hamming distance and codes belong to coding theory, not geometry.
+- Happy ending problem (×1): not an answer: The Erdős–Szekeres happy ending problem is a combinatorial geometry question about existence, not an algorithm.
+- Heap (×1): not an answer: A general-purpose data structure, not a geometric algorithm.
+- Hidden-line removal (×1): **to the Inbox** as Hidden-line removal (race): Appel's and related algorithms solve hidden-line removal on polygonal scenes, a named computational geometry problem.
+- Hidden-surface determination (×1): **to the Inbox** as Hidden-surface determination (race): Warnock's and related algorithms solve hidden-surface determination on polygonal scenes.
+- Hilbert (×1): not an answer: A space-filling curve used for ordering, not a named geometric algorithm on the listed objects.
+- Huygens (×1): not an answer: Huygens' principle is a wave-optics concept, not a computational geometry algorithm.
+- Hybrid (×1): not an answer: Too vague to name a specific algorithm.
+- HyperFun (×1): not an answer: A function-representation language for implicit modelling, not an algorithm.
+- Hyperbolic Delaunay Triangulation (×1): **to the Inbox** as Hyperbolic Delaunay triangulation (heisenbug): A Delaunay-style triangulation of point sets in the hyperbolic plane, studied in the literature.
+- Hyperplane arrangement (×1): **to the Inbox** as Hyperplane arrangement (race): Arrangement construction and its subdivision of space are a named computational geometry topic with standard algorithms.
+- IDEA (×1): not an answer: A block cipher, not geometric.
+- ISBN (×1): not an answer: A book identifier standard, not geometric.
+- Ideal (×1): not an answer: Too vague; an ideal in algebra or an idealised shape is not a named algorithm.
+- Khayyám (×1): not an answer: Khayyám's conic-section method for cubic roots is historical algebra, not a named computational geometry algorithm.
+- Kinetic Space Partition (×1): **to the Inbox** as Kinetic space partition (heisenbug): A published method that partitions 3D space by kinetic propagation of planar faces, used for polygonal reconstruction.
+- Kite (×1): not an answer: A quadrilateral shape, not an algorithm.
+- Klee's measure problem (×1): **to the Inbox** as Klee's measure problem (race): The problem of computing the volume of a union of boxes is a named computational geometry problem with known algorithms.
+- Klein (×1): not an answer: Refers to a surface or mathematician, not a computational geometry algorithm.
+- LALR (×1): not an answer: A parsing technique, not geometric.
+- LGPL (×1): not an answer: A software licence, not geometric.
+- LLMs (×1): not an answer: Large language models, not geometric.
+- LPBoost (×1): not an answer: Linear programming boosting is a machine learning method, not a geometry algorithm.
+- LZWL (×1): **to the Inbox** (judge unsure) as LZWL (heisenbug): I do not recognise this name as a known algorithm, so it needs review.
+- LZX (×1): not an answer: LZX is a compression algorithm with no geometric purpose.
+- Large (×1): not an answer: This is a generic word, not a named algorithm.
+- Leabra (×1): not an answer: Leabra is a neural network learning algorithm, not a geometry algorithm.
+- Lean (×1): not an answer: Lean is a proof assistant, not a geometry algorithm.
+- Lee (×1): not an answer: Lee's algorithm is grid-based maze routing, not a computational geometry algorithm on points, segments or polygons.
+- Lempel (×1): not an answer: This is a surname fragment; the compression algorithms it names are not geometric.
+- Lempel–Ziv–Storer–Szymanski (×1): not an answer: LZSS is a data compression algorithm with no geometric purpose.
+- Length (×1): not an answer: This is a generic word, not a named algorithm.
+- Line (×1): not an answer: This is a generic word, not a named algorithm.
+- Linear (×1): not an answer: This is a generic word, not a named algorithm.
+- Linear Cell Complex (×1): **to the Inbox** (judge unsure) as Linear Cell Complex (race): It is a real CGAL data structure for cell complexes and subdivisions, but it is a structure rather than an algorithm, so a reviewer should decide.
+- List of numerical computational geometry topics (×1): not an answer: This is a Wikipedia list page, not an algorithm.
+- Lists (×1): not an answer: This is a generic word, not a named algorithm.
+- Logic (×1): not an answer: This is a generic word, not a named algorithm.
+- MAE1 (×1): **to the Inbox** (judge unsure) as MAE1 (heisenbug): I do not recognise this name as a known geometry algorithm, so it needs review.
+- MD5 (×1): not an answer: MD5 is a cryptographic hash function with no geometric purpose.
+- Malware (×1): not an answer: Malware is a category of software, not a geometry algorithm.
+- Manava (×1): **to the Inbox** (judge unsure) as Manava (heisenbug): I do not recognise this name as a known geometry algorithm, so it needs review.
+- Maximum empty circle (×1): **to the Inbox** as Maximum empty circle (race): This is a named computational geometry problem on point sets, with established algorithms.
+- Maximum empty rectangle (×1): **to the Inbox** as Maximum empty rectangle (race): This is a named computational geometry problem on point sets, with established algorithms (Naamad, Lee and Hsu).
+- MeshInspector (×1): not an answer: This is a software tool name, not an algorithm.
+- MeshLib (×1): not an answer: This is a mesh processing library name, not an algorithm.
+- Metric (×1): not an answer: This is a generic word, not a named algorithm.
+- Microarchitecture (×1): not an answer: A computer hardware design topic, not a geometry algorithm.
+- Minimal convex cover (×1): **to the Inbox** as Minimum convex cover (race): The minimum convex cover problem for polygons is a studied computational geometry problem (Culberson and Reckhow).
+- Minimal convex cover problem (×1): the model's name 'Minimum convex cover' is **in the Inbox only: still rejected in play**: The minimum convex cover problem for polygons is a studied computational geometry problem (Culberson and Reckhow).
+- Minimal convex decomposition (×1): **to the Inbox** as Minimum convex decomposition (race): Partitioning a polygon into the fewest convex pieces is a classic problem with Keil's algorithm.
+- Minimal rectangular decomposition (×1): **to the Inbox** as Minimum rectangular decomposition (race): Partitioning a rectilinear polygon into the fewest rectangles is a named computational geometry problem.
+- Minimax (×1): not an answer: A game-theory decision rule, not a named geometry algorithm.
+- MuZero (×1): not an answer: A machine learning game-playing algorithm, not geometric.
+- NIST (×1): not an answer: An standards organisation, not an algorithm.
+- NP-hard (×1): not an answer: A complexity class term, not an algorithm.
+- NYSIIS (×1): not an answer: A phonetic name-encoding algorithm, not geometric.
+- Neuroinformatics (×1): not an answer: A research field, not a geometry algorithm.
+- NoSQL (×1): not an answer: A database family, not a geometry algorithm.
+- Number (×1): not an answer: Not a named algorithm.
+- Numerical-Algebraic (×1): not an answer: Names a field (numerical algebraic geometry), not a specific algorithm.
+- OPTICS (×1): not an answer: A density-based clustering algorithm, not computational geometry.
+- Online (×1): not an answer: Not a named algorithm.
+- Operations on Polygons (×1): not an answer: A generic phrase, not a single named algorithm.
+- Ordered (×1): not an answer: Not a named algorithm.
+- Orthogonal convex hull (×1): **to the Inbox** as Orthogonal convex hull (race): A studied hull variant for point sets and polygons with algorithms in the literature.
+- Orthogonal range searching (×1): **to the Inbox** as Orthogonal range searching (leak): A standard computational geometry problem on points, solved by range trees and kd-trees.
+- Outline (×1): not an answer: Not a named algorithm.
+- PBKDF2 (×1): not an answer: A password key-derivation function, not geometric.
+- PVLV (×1): not an answer: A neuroscience learning model, not geometric.
+- Package Overview (×1): not an answer: Page text, not an algorithm.
+- Parity (×1): not an answer: A bit-parity concept, not a geometry algorithm.
+- Parsing (×1): not an answer: A general compiler and text-processing term, not a named computational geometry algorithm.
+- Pascal (×1): not an answer: A programming language or a surname, not a geometry algorithm.
+- Path planning Paths among obstacles (×1): **to the Inbox** as Paths among obstacles (race): The classic computational geometry problem of shortest or visibility paths among polygonal obstacles, solved with visibility graphs.
+- Paths among obstacles (×1): already added to the Inbox earlier in this run: The classic computational geometry problem of shortest or visibility paths among polygonal obstacles, solved with visibility graphs.
+- Periodic Delaunay Triangulation (×1): already added to the Inbox earlier in this run: A Delaunay triangulation on a torus-like periodic domain, implemented in CGAL.
+- Periodic Hyperbolic Delaunay Triangulation (×1): **to the Inbox** (judge unsure) as Periodic Hyperbolic Delaunay Triangulation (heisenbug): I do not recognise this as an established named construction, though hyperbolic Delaunay triangulations exist.
+- Plane (×1): not an answer: A geometric object, not a named algorithm (the algorithm is plane sweep, which was not given).
+- Point (×1): not an answer: A geometric primitive, not an algorithm.
+- Point location Point in polygon (×1): the model's name 'Point in polygon' is **in the Inbox only: still rejected in play**: A standard point location test for polygons, usually done by ray crossing or winding number.
+- Point-set triangulation (×1): **to the Inbox** as Point-set triangulation (race): A standard problem of triangulating a set of points, studied extensively in computational geometry.
+- Polygon (×1): not an answer: A geometric shape, not an algorithm.
+- Polygon Mesh Processing (×1): not an answer: A research field and book title, not a single named algorithm.
+- Polygon containment (×1): **to the Inbox** (judge unsure) as Polygon containment (race): Possibly a named containment problem in the literature, but I am not certain it is an established algorithm name.
+- Polygon decomposition (×1): **to the Inbox** as Polygon decomposition (race): A named family of geometric algorithms, such as Hertel-Mehlhorn convex decomposition, for splitting polygons into simpler pieces.
+- Polygon intersection (×1): **to the Inbox** as Polygon intersection (race): A standard geometric operation with named algorithms such as Greiner-Hormann and Vatti clipping.
+- Polyline Simplification (×1): **to the Inbox** as Polyline simplification (npe): A standard geometric problem, classically solved by the Ramer-Douglas-Peucker algorithm.
+- Principal Component Analysis (×1): not an answer: A statistical and linear algebra method, not a computational geometry algorithm.
+- Proximity problems (×1): **to the Inbox** as Proximity problems (race): A named family of computational geometry problems, such as closest pair and nearest neighbours.
+- Pseudomathematics (×1): not an answer: A joke or non-algorithmic term.
+- Pyramid (×1): not an answer: A geometric solid, not an algorithm.
+- Qt 6 Graphics View Framework (×1): not an answer: A GUI framework, not a geometry algorithm.
+- Quantum (×1): not an answer: A physics term, not a geometry algorithm.
+- Quasitriangulation (×1): **to the Inbox** (judge unsure) as Quasitriangulation (heisenbug): Quasi-triangulations are a known concept in computational geometry, but I cannot confirm a specific named algorithm.
+- Queue (×1): not an answer: A general data structure, not a geometry algorithm.
+- RANSAC (×1): **to the Inbox** as RANSAC (race): Random sample consensus, a robust algorithm for fitting geometric models such as lines and planes to point data.
+- RC4 (×1): not an answer: RC4 is a stream cipher, not a computational geometry algorithm.
+- RIPEMD-160 (×1): not an answer: RIPEMD-160 is a cryptographic hash function.
+- RIPPER (×1): not an answer: RIPPER is a rule-induction algorithm from machine learning.
+- RSA (×1): not an answer: RSA is a public-key cryptosystem.
+- Radius (×1): not an answer: Radius is a geometric quantity, not a named algorithm.
+- Raft (×1): not an answer: Raft is a distributed consensus algorithm.
+- Range searching Orthogonal range searching (×1): the model's name 'Orthogonal range searching' is **in the Inbox only: still rejected in play**: Orthogonal range searching is a named computational geometry problem on points, solved by range trees and k-d trees.
+- Ray (×1): not an answer: Ray alone is not a named algorithm; the closest real name would be ray casting.
+- Reference Manual (×1): not an answer: This is a document type, not an algorithm.
+- Regular (×1): not an answer: Regular alone is not a named algorithm.
+- Regular Triangulation (×1): **to the Inbox** as Regular triangulation (race): Regular triangulation is a named weighted-Delaunay triangulation of points in computational geometry.
+- Related (×1): not an answer: Related is not a named algorithm.
+- Rhombus (×1): not an answer: A rhombus is a shape, not an algorithm.
+- Riemann (×1): not an answer: Riemann names mathematical concepts, not a named geometric algorithm.
+- Robust geometric computation (×1): not an answer: This is a broad research topic about robustness, not a specific named algorithm.
+- Rprop (×1): not an answer: Rprop is a neural network training algorithm.
+- SHA-1 (×1): not an answer: SHA-1 is a cryptographic hash function.
+- SHA-2 (×1): not an answer: SHA-2 is a family of cryptographic hash functions.
+- SHA-3 (×1): not an answer: SHA-3 is a cryptographic hash function.
+- SIFT (×1): not an answer: SIFT is a computer vision feature detector for images, not a geometry algorithm on points or polygons.
+- SSS* (×1): not an answer: SSS* is a game-tree search algorithm.
+- SUBCLU (×1): not an answer: SUBCLU is a subspace clustering algorithm for data mining.
+- Sakabe (×1): **to the Inbox** (judge unsure) as Sakabe (heisenbug): I do not recognise this as a named geometry algorithm, so it goes to review.
+- Salsa20 (×1): not an answer: Salsa20 is a stream cipher.
+- Satplan (×1): not an answer: SATPLAN is an AI planning method based on satisfiability.
+- Search (×1): not an answer: Generic term, not a named computational geometry algorithm.
+- See Bounding Volumes (×1): not an answer: Page text, not an algorithm name.
+- Seidel (×1): **to the Inbox** as Seidel's algorithm (race): Randomized incremental algorithm for polygon triangulation and trapezoidal decomposition.
+- Shading (×1): not an answer: Graphics rendering term, not a computational geometry algorithm.
+- Shamos (×1): the model's name 'Shamos–Hoey algorithm' is already in the bank: Sweep-line algorithm for detecting whether any line segments intersect.
+- Shape Detection (×1): not an answer: Generic task description, not a named algorithm.
+- Shape dissection (×1): not an answer: Problem family, not a named algorithm.
+- Shape dissection problems (×1): not an answer: Problem family, not a named algorithm.
+- Shapes (×1): not an answer: Generic term, not a named algorithm.
+- Shortest path in a polygon (×1): not an answer: Descriptive problem statement, not a named algorithm.
+- Sijzi (×1): not an answer: Not a recognised computational geometry algorithm.
+- Simple (×1): not an answer: Generic adjective, not a named algorithm.
+- Simplex (×1): not an answer: Geometric shape or linear programming method, not a named geometry algorithm here.
+- Simplex range searching (×1): **to the Inbox** as Simplex range searching (heisenbug): Named range searching technique for points inside simplices, covered in computational geometry texts.
+- SipHash (×1): not an answer: Hash function, not a geometry algorithm.
+- Size (×1): not an answer: Generic term, not a named algorithm.
+- Slerp (×1): not an answer: Spherical interpolation for rotations, not a planar or polygonal geometry algorithm.
+- Smallest bounding box (×1): not an answer: Descriptive problem name, not a named algorithm.
+- Smallest bounding circle (×1): not an answer: Descriptive problem name, not a named algorithm.
+- Smallest bounding rectangle (×1): not an answer: Descriptive problem name, not a named algorithm.
+- Smallest bounding sphere (×1): not an answer: Descriptive problem name, not a named algorithm.
+- Smallest enclosing box (×1): not an answer: Descriptive problem name, not a named algorithm.
+- Smallest enclosing rectangle (×1): not an answer: Descriptive problem name, not a named algorithm.
+- Solid (×1): not an answer: Generic term, not a named algorithm.
+- Solvers (×1): not an answer: Generic term, not a named algorithm.
+- Sorting (×1): not an answer: A general sorting task, not a geometric algorithm.
+- Sorting_algorithm#Comparison_of_algorithms (×1): not an answer: A Wikipedia page fragment about sorting, not a geometric algorithm.
+- Soundex (×1): not an answer: A phonetic indexing algorithm for names, not geometric.
+- Space (×1): not an answer: A vague term, not a named algorithm.
+- Speech (×1): not an answer: Not a geometric algorithm.
+- Sphere (×1): not an answer: A geometric shape, not a named algorithm.
+- Square (×1): not an answer: A shape, not a named algorithm.
+- Stabbing line problem (×1): **to the Inbox** as Stabbing line problem (race): A named computational geometry problem (line transversal of a set of segments or objects) with known algorithms.
+- Stack (×1): not an answer: A data structure, not a geometric algorithm.
+- Star (×1): not an answer: Not a named geometric algorithm.
+- State–Action–Reward–State–Action (×1): not an answer: SARSA, a reinforcement learning method, not geometric.
+- State–action–reward–state–action (×1): not an answer: SARSA, a reinforcement learning method, not geometric.
+- Straight skeleton (×1): **to the Inbox** as Straight skeleton (race): A named polygon skeleton structure with well-known construction algorithms (Aichholzer et al.).
+- String (×1): not an answer: A data type, not a geometric algorithm.
+- Surface (×1): not an answer: A generic geometric concept, not a named algorithm.
+- Surface Mesh (×1): not an answer: A data representation, not a named algorithm.
+- Tensor (×1): not an answer: A mathematical object, not a geometric algorithm.
+- Tessellation (×1): not an answer: A general concept of tiling a plane, not a named algorithm.
+- Tessellation problems (×1): not an answer: A broad family of tiling questions, not a specific named algorithm.
+- The museum problem (×1): the model's name 'Art gallery problem' is **in the Inbox only: still rejected in play**: Alternative name for the art gallery problem, a named computational geometry problem on polygons.
+- Theta* (×1): not an answer: An any-angle grid pathfinding algorithm, not a computational geometry algorithm.
+- Three-dimensional (×1): not an answer: An adjective, not a named algorithm.
+- Tiger (×1): not an answer: Not a geometric algorithm.
+- Timsort (×1): not an answer: A hybrid sorting algorithm, not geometric.
+- Tree (×1): not an answer: A generic data structure; no specific geometric algorithm is named.
+- Triangulation (×1): **to the Inbox** as Triangulation (npe): Triangulation of point sets and polygons is a core computational geometry problem, and the prompt cites it as an accepted example.
+- Triangulation Delaunay triangulation (×1): the model's name 'Delaunay triangulation' is **in the Inbox only: still rejected in play**: Delaunay triangulation is a well-known named algorithm for triangulating planar point sets.
+- Trie (×1): not an answer: A trie is a string-keyed tree data structure, not a geometry algorithm.
+- Tutorials (×1): not an answer: This is documentation text, not an algorithm.
+- Twofish (×1): not an answer: Twofish is a block cipher from cryptography.
+- UPGMA (×1): not an answer: UPGMA is a hierarchical clustering method used in phylogenetics, not geometry.
+- Union (×1): not an answer: A bare set-operation word, not a named algorithm.
+- User Manual (×1): not an answer: This is a document title, not an algorithm.
+- Vatti (×1): **to the Inbox** as Vatti clipping algorithm (race): Vatti's algorithm is a named polygon clipping method for boolean operations on polygons.
+- Veblen (×1): not an answer: Veblen is a topology theorem name, not a computational geometry algorithm.
+- Vector (×1): not an answer: A vector is a generic data structure or mathematical object, not a named geometry algorithm.
+- Velvet (×1): not an answer: Velvet is a genome sequence assembler, not geometry.
+- Vertex (×1): not an answer: A vertex is a geometric element, not a named algorithm.
+- Visibility (×1): not an answer: A bare concept word, not a named algorithm.
+- Visibility graph (×1): **to the Inbox** as Visibility graph (race): The visibility graph is a named geometric structure with standard algorithms for polygonal obstacles, used in motion planning.
+- Volume (×1): not an answer: A volume is a measure, not an algorithm.
+- WHIRLPOOL (×1): not an answer: WHIRLPOOL is a cryptographic hash function.
+- WalkSAT (×1): not an answer: WalkSAT is a stochastic local search for Boolean satisfiability, not geometry.
+- Watchman route problem (×1): **to the Inbox** as Watchman route problem (heisenbug): The watchman route problem is a named computational geometry problem on polygons, studied by Chin and Ntafos.
+- X-ray (×1): not an answer: X-ray is a physical imaging technique, not an algorithm.
+- Zero-dimensional (×1): not an answer: This is an adjective describing a space, not an algorithm.
+- Zhang (×1): not an answer: The bare surname does not name a geometry algorithm, and Zhang-Suen thinning works on binary images, not points or polygons.
+- Ziv (×1): not an answer: Ziv refers to Lempel-Ziv compression, which is not geometry.
+- abha-gbc-26b (×1): **to the Inbox** (judge unsure) as abha-gbc-26b (heisenbug): I do not recognise this name as a computational geometry algorithm, so it goes to review.
+- adaptive coding (×1): not an answer: Adaptive coding is a general compression or information-theory concept, not a geometry algorithm.
+- adaptive replacement cache (×1): not an answer: A cache-replacement policy, not a computational geometry algorithm.
+- adding missing information (×1): not an answer: Generic phrase, not a named algorithm.
+- al-Tusi (×1): not an answer: Refers to a person or the Tusi couple mechanism, not a geometry algorithm.
+- algebraic decision tree (×1): not an answer: A computation model used for lower bounds, not a named algorithm for geometric problems.
+- algorithm (×1): not an answer: Generic word, not a named algorithm.
+- algorithms (×1): not an answer: Generic word, not a named algorithm.
+- analysis (×1): not an answer: Generic word, not a named algorithm.
+- antiderivatives (×1): not an answer: A calculus concept, not a geometry algorithm.
+- antipodal (×1): not an answer: A concept (antipodal pairs), not a named algorithm on its own.
+- augmented (×1): not an answer: Generic adjective, not a named algorithm.
+- bandwidth (×1): not an answer: Generic term, not a named algorithm.
+- basis (×1): not an answer: Generic term, not a named algorithm.
+- basis functions (×1): not an answer: A mathematical concept, not a named algorithm.
+- bcrypt (×1): not an answer: A password-hashing function, not geometry.
+- beam search (×1): not an answer: A graph-search heuristic, not a geometry algorithm.
+- biomimetic (×1): not an answer: Generic adjective, not a named algorithm.
+- bosons (×1): not an answer: Physics particles, not an algorithm.
+- bounding box (×1): not an answer: A geometric primitive or concept, not a named algorithm.
+- broad range of applications (×1): not an answer: Page text, not an algorithm.
+- brute-force (×1): not an answer: Generic strategy, not a named geometry algorithm.
+- burst trie (×1): not an answer: A string-indexing data structure, not a geometry algorithm.
+- calculus (×1): not an answer: A field of mathematics, not an algorithm.
+- causality (×1): not an answer: A general concept, not an algorithm.
+- cgal.org (×1): not an answer: A website URL, not an algorithm.
+- cgal:a-pr-26b (×1): not an answer: Looks like a pull-request reference, not an algorithm.
+- cgal:a-wi-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:abha-gbc-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:achpr-aw2-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:achpr-aw3-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:ajrtty-mds3-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:ap-pcad-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:asg-srps-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:asgbl-sr-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:ass-psp-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:atw-aabb-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:az-tsma-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:b-ss2-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:bfghhkps-lgk23-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:bht-ak-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:bsmf-sm-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:bt-ht2-17-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:btprl-p3m3-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:c-sspo2-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:c-tsms-12-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:cclt-sgk3-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:cdp-sdglinf2-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:cfw-cbgl-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:cp-arutsm-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:cpt-cgk2-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:cpz-o-26b (×1): not an answer: Looks like a CGAL-style identifier code, not a named geometry algorithm.
+- cgal:ct-pt3-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:cvf-hm3-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:d-as2-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:d-bv-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:d-cm-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:d-gm-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:d-lcc-12-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:dc-afsr-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:dd-ss-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:ddpt-thss-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:dhhk-gog-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:dksy-hc-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:dl-smtopology-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:dy-as3-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:eb-solver-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:f-i-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:f-isl-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:f-ps2-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:fghhs-bv-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:fghhs-od-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:fgk-ios-12-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:fgsw-lqps-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:fr-cqgvf-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:fs-cbpm-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:fwzh-rbso2-26b (×1): not an answer: This is a CGAL bibliography citation key, not the name of a geometry algorithm.
+- cgal:g-ps-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:gavj-rs-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:glt-tsms-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:gw-p2-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:h-af-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:h-emspe-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:h-ma-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:h-msms-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:h-msp3-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:h-p-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:h-pp2-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hdj-t-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hhkps-nt-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hk-bonp3-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hk-bonpes2-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hkpw-se-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hp-ia-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hs-ch3-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hs-chdt3-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:hs-chep2-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:i-p4ht2-17-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:k-hds-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:k-ps-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:k-pt2-13-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:k-sdg2-26b (×1): not an answer: Opaque identifier code, not a named geometry algorithm.
+- cgal:k-ssm3-26b (×1): **to the Inbox** (judge unsure) as cgal:k-ssm3-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:k-vda2-26b (×1): **to the Inbox** (judge unsure) as cgal:k-vda2-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:klcdv-tsmsp-26b (×1): **to the Inbox** (judge unsure) as cgal:klcdv-tsmsp-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:kmz-isiobd-26b (×1): **to the Inbox** (judge unsure) as cgal:kmz-isiobd-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:kps-pthum-26b (×1): **to the Inbox** (judge unsure) as cgal:kps-pthum-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:ky-ag2-26b (×1): **to the Inbox** (judge unsure) as cgal:ky-ag2-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:lm-clscm-12-26b (×1): **to the Inbox** (judge unsure) as cgal:lm-clscm-12-26b (heisenbug): Possibly a conformal-mapping method (LSCM-like), but the identifier is too opaque to confirm.
+- cgal:lp-gi-26b (×1): **to the Inbox** (judge unsure) as cgal:lp-gi-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:lsxy-tsmd-26b (×1): **to the Inbox** (judge unsure) as cgal:lsxy-tsmd-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:lty-pmp-26b (×1): **to the Inbox** (judge unsure) as cgal:lty-pmp-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:m-ps-26b (×1): **to the Inbox** (judge unsure) as cgal:m-ps-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:mwz-e3-26b (×1): **to the Inbox** (judge unsure) as cgal:mwz-e3-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:n-rstd-26b (×1): **to the Inbox** (judge unsure) as cgal:n-rstd-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:nkb-fd-26b (×1): **to the Inbox** (judge unsure) as cgal:nkb-fd-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:obb-26b (×1): **to the Inbox** as Oriented Bounding Box (leak): OBB (oriented bounding box) is a named geometric bounding structure and algorithm, used in CGAL's OBB tree.
+- cgal:ol-kinetic-partition-26b (×1): **to the Inbox** as Kinetic Shape Partition (heisenbug): Kinetic shape partitioning (Oesau, Lafarge, Alliez) is a named planar and polyhedral partition algorithm in CGAL.
+- cgal:ol-kinetic-reconstruction-26b (×1): **to the Inbox** as Kinetic Surface Reconstruction (heisenbug): Kinetic surface reconstruction (Oesau, Lafarge, Alliez) is a named mesh reconstruction algorithm in CGAL.
+- cgal:ovja-pssd-26b (×1): **to the Inbox** (judge unsure) as cgal:ovja-pssd-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:p-sr2-26b (×1): **to the Inbox** (judge unsure) as cgal:p-sr2-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:pc-eldp-26b (×1): **to the Inbox** (judge unsure) as cgal:pc-eldp-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:pmp-boolop-26b (×1): **to the Inbox** as Polygon Mesh Boolean Operations (race): Boolean operations (union, intersection, difference) on polygon meshes are a named geometric algorithm family in CGAL's Polygon Mesh Processing package.
+- cgal:pmp-remesh-26b (×1): **to the Inbox** (judge unsure) as cgal:pmp-remesh-26b (heisenbug): Likely a mesh remeshing routine in CGAL's Polygon Mesh Processing, but the generic name does not pin a specific algorithm.
+- cgal:pmp-repair-26b (×1): **to the Inbox** (judge unsure) as cgal:pmp-repair-26b (heisenbug): Likely a mesh repair routine in CGAL's Polygon Mesh Processing, but the generic name does not pin a specific algorithm.
+- cgal:pt-t3-26b (×1): **to the Inbox** (judge unsure) as cgal:pt-t3-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:pt-tds3-26b (×1): **to the Inbox** (judge unsure) as cgal:pt-tds3-26b (heisenbug): Unrecognised identifier; cannot tell whether it names a geometry algorithm.
+- cgal:py-tds2-26b (×1): **to the Inbox** (judge unsure) as cgal:py-tds2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:r-ctm2-26b (×1): **to the Inbox** (judge unsure) as cgal:r-ctm2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:rt-cdt3-26b (×1): **to the Inbox** (judge unsure) as cgal:rt-cdt3-26b (heisenbug): Possibly a CGAL-style code for a constrained Delaunay triangulation, but I cannot confirm it.
+- cgal:rtw-tos2-26b (×1): **to the Inbox** (judge unsure) as cgal:rtw-tos2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:rty-m3-26b (×1): **to the Inbox** (judge unsure) as cgal:rty-m3-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:ry-smg-26b (×1): **to the Inbox** (judge unsure) as cgal:ry-smg-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:s-bonp2-26b (×1): **to the Inbox** (judge unsure) as cgal:s-bonp2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:s-gkd-26b (×1): **to the Inbox** (judge unsure) as cgal:s-gkd-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:s-ssm2-26b (×1): **to the Inbox** (judge unsure) as cgal:s-ssm2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:salf-pptsm2-26b (×1): **to the Inbox** (judge unsure) as cgal:salf-pptsm2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:sf-sms2-26b (×1): **to the Inbox** (judge unsure) as cgal:sf-sms2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:ssr3-26b (×1): **to the Inbox** (judge unsure) as cgal:ssr3-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:st-cbs-26b (×1): **to the Inbox** (judge unsure) as cgal:st-cbs-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:sz-mc-26b (×1): **to the Inbox** (judge unsure) as cgal:sz-mc-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:tf-ssd-26b (×1): **to the Inbox** (judge unsure) as cgal:tf-ssd-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:tftb-tr-26b (×1): **to the Inbox** (judge unsure) as cgal:tftb-tr-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:w-e2-26b (×1): **to the Inbox** (judge unsure) as cgal:w-e2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:w-rms2-26b (×1): **to the Inbox** (judge unsure) as cgal:w-rms2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:wfz-ic2-26b (×1): **to the Inbox** (judge unsure) as cgal:wfz-ic2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:wfzh-a2-26b (×1): **to the Inbox** (judge unsure) as cgal:wfzh-a2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:x-x-26b (×1): **to the Inbox** (judge unsure) as cgal:x-x-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- cgal:y-smsimpl-26b (×1): **to the Inbox** (judge unsure) as cgal:y-smsimpl-26b (heisenbug): Possibly a CGAL-style code related to simplification, but I cannot confirm it.
+- cgal:y-t2-26b (×1): **to the Inbox** (judge unsure) as cgal:y-t2-26b (heisenbug): Looks like a CGAL identifier code, not a recognisable named geometry algorithm.
+- citation needed (×1): not an answer: Wikipedia-style page text, not an algorithm.
+- combinatorial (×1): not an answer: A general adjective, not a named algorithm.
+- computational complexities (×1): not an answer: A broad topic of study, not a named geometric algorithm.
+- computational geometry (×1): not an answer: The name of a field, not a specific algorithm.
+- computer science (×1): not an answer: A broad academic discipline, not an algorithm.
+- computer vision (×1): not an answer: A field of study, not a geometric algorithm.
+- computer-aided engineering (×1): not an answer: A category of software use, not an algorithm.
+- computer-aided geometric design (×1): not an answer: A field of study, not a specific named algorithm.
+- computers (×1): not an answer: Generic hardware, not an algorithm.
+- computing (×1): not an answer: A generic term, not an algorithm.
+- convex (×1): not an answer: An adjective describing shapes, not a named algorithm.
+- convex curve (×1): not an answer: A geometric object, not an algorithm.
+- convex hull (×1): already added to the Inbox earlier in this run: Convex hull is a named geometric problem with well-known algorithms such as Graham scan and Jarvis march, and the prompt explicitly cites hulls.
+- convex hulls (×1): the model's name 'Convex hull' is **in the Inbox only: still rejected in play**: Plural of convex hull, the named geometric problem and algorithm family for points.
+- convex polygon (×1): not an answer: A shape, not an algorithm.
+- convex polyhedron (×1): not an answer: A shape, not an algorithm.
+- convex polytope (×1): not an answer: A geometric object, not an algorithm.
+- convex quadrilateral (×1): not an answer: A shape, not an algorithm.
+- cosets (×1): not an answer: A group-theory concept, not a geometry algorithm.
+- cuboid (×1): not an answer: A shape, not an algorithm.
+- dD Spatial Searching (×1): **to the Inbox** as dD Spatial Searching (race): The CGAL package for d-dimensional point search (kd-trees and range queries), a named geometric algorithm collection; rare for players to name.
+- data mining (×1): not an answer: A broad field, not a geometric algorithm.
+- data structures (×1): not an answer: A general category, not a specific algorithm.
+- decision tree model (×1): not an answer: A computational model for lower bounds, not an algorithm.
+- degeneracy (×1): not an answer: A concept about input configurations, not a named algorithm.
+- delta (×1): not an answer: Too generic to name a specific geometric algorithm.
+- design (×1): not an answer: A generic term, not an algorithm.
+- difference-map algorithm (×1): not an answer: The difference map is a phase-retrieval method from optimisation, not a computational geometry algorithm.
+- discrete (×1): not an answer: A single adjective, not a named algorithm.
+- draw (×1): not an answer: A generic verb, not a named algorithm.
+- dual (×1): not an answer: 'Dual' names a concept such as the dual graph, not a specific algorithm.
+- dynamic system (×1): not an answer: A general modelling concept, not a geometry algorithm.
+- edge detection (×1): not an answer: A broad image-processing task, not a named geometric algorithm on points, segments or polygons.
+- entropy (×1): not an answer: A measure from information theory, not a geometry algorithm.
+- faces (×1): not an answer: A generic term for polyhedral or subdivision parts, not an algorithm.
+- factorization (×1): not an answer: A general number or matrix technique, not a geometry algorithm.
+- fatigue (×1): not an answer: Not a computing or geometry algorithm.
+- feature space (×1): not an answer: A machine-learning concept, not a geometry algorithm.
+- flow network (×1): not an answer: A graph structure from network optimisation, not a geometry algorithm.
+- gamma (×1): not an answer: A single word with no geometry-algorithm meaning.
+- geographic information systems (×1): not an answer: A category of software systems, not a named algorithm.
+- geometry (×1): not an answer: The field itself, not a named algorithm.
+- half-planes (×1): **to the Inbox** (judge unsure) as Half-plane intersection (race): Likely shorthand for the half-plane intersection algorithm, but the bare term is ambiguous and needs review.
+- half-toning (×1): not an answer: An image-rendering technique, not a computational geometry algorithm.
+- hhb-visibility-2-26b (×1): **to the Inbox** (judge unsure) as hhb-visibility-2-26b (heisenbug): Looks like an identifier or model code, and I do not recognise it as a named geometry algorithm.
+- https://doi.org/10.1016/j.cam.2023.115304 (×1): not an answer: A paper link, not the name of an algorithm.
+- https://doi.org/10.1016/j.cam.2024.115857 (×1): not an answer: A paper link, not the name of an algorithm.
+- https://doi.org/10.1016/j.jksus.2022.101923 (×1): not an answer: A paper link, not the name of an algorithm.
+- incremental heuristic search (×1): not an answer: A family of AI pathfinding methods such as D* Lite, not a geometry algorithm.
+- integer sorting (×1): not an answer: A general sorting topic, not a geometry algorithm.
+- isothetic polygons (×1): not an answer: Names a class of axis-parallel polygons, not an algorithm.
+- isothetic polyhedra (×1): not an answer: Names a class of axis-parallel polyhedra, not an algorithm.
+- k -nearest neighbors algorithm (×1): **to the Inbox** as k-nearest neighbors algorithm (npe): Geometric k-nearest-neighbor search on point sets is a standard computational geometry problem (Voronoi diagrams, k-d trees), though it is also a machine-learning method.
+- k-means++ (×1): not an answer: A clustering seeding method from machine learning, not a computational geometry algorithm.
+- k-medoids (×1): not an answer: A clustering algorithm from data mining, not a geometric algorithm.
+- k-mer (×1): not an answer: A substring unit from bioinformatics, not an algorithm.
+- key stretching (×1): not an answer: A cryptographic password-hardening technique, unrelated to geometry.
+- large integer (×1): not an answer: A number representation, not a geometric algorithm.
+- lattice (×1): not an answer: A mathematical structure, not a named algorithm.
+- least squares (×1): not an answer: A regression and fitting method from statistics, not a computational geometry algorithm.
+- linear time (×1): not an answer: A complexity class, not a named algorithm.
+- linear-time (×1): not an answer: A complexity class, not a named algorithm.
+- list coloring (×1): not an answer: A graph coloring problem, not a geometric algorithm.
+- lists (×1): not an answer: A generic data structure, not a named geometric algorithm.
+- lossy (×1): not an answer: An adjective describing compression, not an algorithm.
+- low-dimensional linear programming (×1): **to the Inbox** (judge unsure) as low-dimensional linear programming (race): Fixed-dimension LP (Seidel or Megiddo) is a geometric technique, but this names a problem class rather than a specific algorithm, so a reviewer should decide.
+- machine-learning algorithm (×1): not an answer: A generic category from machine learning, not a named geometric algorithm.
+- magnitude (×1): not an answer: A general mathematical quantity, not an algorithm.
+- mathematical visualization (×1): not an answer: A general field of study, not a named algorithm.
+- mathematics (×1): not an answer: A broad field, not an algorithm.
+- maximal cliques (×1): not an answer: A graph-theoretic concept; the Bron–Kerbosch enumeration is graph-based, not geometric.
+- maximum clique (×1): not an answer: A graph problem with no geometric setting.
+- maximum flow (×1): not an answer: A network-flow graph problem, not a geometric algorithm.
+- maximum-cardinality matching (×1): not an answer: A graph matching problem, not a geometric algorithm.
+- medical imaging (×1): not an answer: An application field, not an algorithm.
+- medoids (×1): not an answer: A clustering concept from data mining, not a geometric algorithm.
+- metaheuristic (×1): not an answer: A general class of search heuristics, not a named geometric algorithm.
+- metric space (×1): not an answer: A mathematical space, not an algorithm.
+- minimum cut (×1): not an answer: A graph-theoretic problem (max-flow/min-cut), not specific to points, segments, polygons, meshes or planar subdivisions.
+- motion planning (×1): not an answer: A broad problem area rather than a named algorithm.
+- multiplicative weight-update scheme (×1): not an answer: A general optimisation technique, not a geometric algorithm.
+- n-sphere (×1): not an answer: A geometric object, not an algorithm.
+- non-deterministic algorithm (×1): not an answer: A generic class of algorithm, not a named geometric one.
+- nondeterministic algorithm (×1): not an answer: A generic class of algorithm, not a named geometric one.
+- normal maps (×1): not an answer: A rendering technique (normal mapping), not a computational geometry algorithm.
+- numerical analysis (×1): not an answer: A field of mathematics, not an algorithm.
+- odds algorithm (×1): not an answer: Bruss's odds theorem for optimal stopping, a probability result unrelated to geometry.
+- omega (×1): not an answer: A notation (asymptotic bound or Greek letter), not an algorithm.
+- online (×1): not an answer: A generic algorithm setting (online vs offline), not a named algorithm.
+- open-source (×1): not an answer: A software licensing or distribution model, not an algorithm.
+- oriented minimum bounding box (×1): **to the Inbox** as Oriented minimum bounding box (race): O'Rourke's 1985 minimum-area enclosing box algorithm for point sets computes an oriented minimum bounding box.
+- outline (×1): not an answer: A generic term for a boundary, not a named algorithm.
+- output-sensitive (×1): not an answer: A complexity-analysis property, not a named algorithm.
+- output-sensitive algorithms (×1): not an answer: A class of algorithms defined by running time, not a named geometric algorithm.
+- packaging (×1): not an answer: A software distribution term, not an algorithm.
+- parabola (×1): not an answer: A conic section; Fortune's sweep uses parabolas but 'parabola' is not a named algorithm.
+- parsing expression grammars (×1): not an answer: A formalism for parsing text, unrelated to geometry.
+- pi (×1): not an answer: A mathematical constant, not an algorithm.
+- plane (×1): not an answer: A geometric object; the named algorithm would be 'plane sweep', which this guess does not give.
+- point cloud (×1): not an answer: A data representation, not an algorithm.
+- point sets (×1): not an answer: A data object, not an algorithm.
+- pointer (×1): not an answer: A programming language construct, not a geometric algorithm.
+- polygons (×1): not an answer: A geometric object type, not a named algorithm.
+- polyhedra (×1): not an answer: A geometric object type, not a named algorithm.
+- polynomial time (×1): not an answer: A complexity bound, not a named algorithm.
+- polynomials (×1): not an answer: An algebraic object, not a named geometry algorithm.
+- positron emission tomography (×1): not an answer: A medical imaging modality, not a named algorithm.
+- posterior mode (×1): not an answer: A statistical concept, not a geometry algorithm.
+- preprocessed (×1): not an answer: An adjective describing data, not an algorithm name.
+- prime (×1): not an answer: A number-theory term, not a geometry algorithm.
+- prime factorization algorithm (×1): not an answer: A number-theory problem, not a computational geometry algorithm.
+- priority queue (×1): not an answer: A general data structure, not a geometry algorithm.
+- probabilistic context-free grammars (×1): not an answer: A formal language model, not a geometry algorithm.
+- probability distribution (×1): not an answer: A statistical concept, not an algorithm.
+- production rule (×1): not an answer: A grammar or rule-system term, not a geometry algorithm.
+- query (×1): not an answer: A generic term, not a named algorithm.
+- quicksort (×1): not an answer: A general sorting algorithm, not a geometric one (quickhull is the geometric variant).
+- range searching (×1): **to the Inbox** (judge unsure) as Range searching (leak): A core computational geometry problem class on points, but not a single named algorithm; reviewer should decide.
+- ray tracing (×1): **to the Inbox** as Ray tracing (npe): A named rendering algorithm built on ray-polygon and ray-mesh intersection tests.
+- real numbers (×1): not an answer: A number system, not an algorithm.
+- reciprocal (×1): not an answer: A mathematical operation, not a named geometry algorithm.
+- recursive (×1): not an answer: A programming technique adjective, not a named algorithm.
+- reduction (×1): not an answer: A generic technique term, not a named algorithm.
+- representation (×1): not an answer: A generic term, not a named algorithm.
+- rewriting (×1): not an answer: A generic term, not a named algorithm.
+- robotics (×1): not an answer: A field of study, not an algorithm.
+- root mean squared deviation (×1): not an answer: A statistical error measure, not a geometry algorithm.
+- scrypt (×1): not an answer: A password-based key derivation function, not a geometry algorithm.
+- seek time (×1): not an answer: A disk performance metric, not an algorithm.
+- set (×1): not an answer: A generic abstract data type, not a geometry algorithm.
+- shape assembly (×1): **to the Inbox** (judge unsure) as shape assembly (race): Shape assembly is a problem area in computational geometry and robotics, not a clearly named algorithm, and I can't confirm a specific instance.
+- shape assembly problems (×1): **to the Inbox** (judge unsure) as shape assembly problems (race): Refers to the same problem area in computational geometry and robotics, not a clearly named algorithm.
+- shape matching (×1): **to the Inbox** (judge unsure) as shape matching (leak): Shape matching is a broad geometric problem class with several methods, not a single named algorithm, so I can't decide confidently.
+- shape matching problems (×1): **to the Inbox** (judge unsure) as shape matching problems (leak): Refers to the broad geometric problem class of shape matching, not a single named algorithm.
+- shortest paths (×1): not an answer: A general graph problem; the geometric variants are not a single named algorithm.
+- simple polygon (×1): not an answer: A polygon type, not an algorithm.
+- single-photon emission computed tomography (×1): not an answer: A medical imaging technique, not a computational geometry algorithm.
+- sorting (×1): not an answer: A generic operation, not a geometry algorithm.
+- sparse matrix (×1): not an answer: A linear algebra data structure, not a geometry algorithm.
+- sphere (×1): not an answer: A geometric shape, not an algorithm.
+- spline (×1): not an answer: A curve representation, not a named algorithm.
+- stack data structure (×1): not an answer: A generic data structure, not a geometry algorithm.
+- stress (×1): not an answer: A single word that is not a named geometry algorithm.
+- sublinear (×1): not an answer: An adjective describing complexity, not an algorithm.
+- suffix trees (×1): not an answer: A string-processing data structure, not a geometry algorithm.
+- systems of linear equations (×1): not an answer: A linear algebra problem, not a geometry algorithm.
+- talk page (×1): not an answer: A wiki page, not an algorithm.
+- the time (×1): not an answer: Not an algorithm.
+- time complexity (×1): not an answer: A measure of algorithm cost, not an algorithm.
+- tools (×1): not an answer: Not an algorithm.
+- top-down parser (×1): not an answer: A parsing technique for formal grammars, not a geometry algorithm.
+- topics list (×1): not an answer: Not an algorithm.
+- transaction (×1): not an answer: A database or concurrency concept, not a computational geometry algorithm.
+- tree search (×1): not an answer: A generic family of search methods, not a named geometric algorithm.
+- trie (×1): not an answer: A string data structure, not a geometric algorithm.
+- ultimate convex hull algorithm (×1): **to the Inbox** as Kirkpatrick–Seidel convex hull algorithm (heisenbug): Kirkpatrick and Seidel's 1986 'The Ultimate Planar Convex Hull Algorithm?' is a real named planar hull algorithm, here paraphrased from its title.
+- virtual (×1): not an answer: A generic adjective, not an algorithm name.
+- visual cortex (×1): not an answer: A neuroanatomy term, not a computing or geometry algorithm.
+- wildmat (×1): not an answer: A wildcard string-matching routine (as in Git), not a geometric algorithm.

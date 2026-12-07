@@ -1,0 +1,445 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## dependency-injection-framework · Name a dependency injection framework
+- / libs · ×1
+- 8c657d · ×1
+- @jzy · ×1
+- A beginners guide to Dependency Injection · ×1
+- ADR · ×1
+- AGPL-3 · ×1
+- API · ×1
+- ASP.NET 4.5 · ×1
+- ASP.NET MVC 4 · ×1
+- About · ×1
+- Abstract factory · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Actively developed and approaching v2.5 · ×1
+- Advisories · ×1
+- Aliases · ×1
+- All Features · ×1
+- All services · ×1
+- Architectural pattern · ×1
+- Architectural patterns · ×1
+- Architecture description language · ×1
+- Archives · ×1
+- Articles / blog posts 4 · ×1
+- Awesome · ×1
+- Become a sponsor · ×1
+- Binding properties · ×1
+- Blame · ×1
+- Blog · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build on the "kernel" of ObjectBuilder: · ×1
+- Build with Copilot · ×1
+- Business delegate · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C# · ×1
+- C++ · ×1
+- C++26 · ×1
+- CC BY-SA 4.0 · ×1
+- Certifications · ×1
+- Chain of responsibility · ×1
+- Changelog · ×1
+- Christopher Alexander · ×1
+- Code · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- Codespaces Cloud development environments · ×1
+- Col-E · ×1
+- Comment on this post [29] · ×1
+- Commits · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Composite entity · ×1
+- Composition Root by Mark Seemann · ×1
+- Composition over inheritance · ×1
+- Concurrency patterns · ×1
+- Contact · ×1
+- Context Variables in Ninject · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Created · ×1
+- Created by · ×1
+- Currently 1.0 RC3 · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Dashboards · ×1
+- Data access object · ×1
+- Data transfer object · ×1
+- Default Branch · ×1
+- Dependabot · ×1
+- Dependency Injection with Spring.NET · ×1
+- Dependency Parser · ×1
+- Dependency Resolver · ×1
+- Dependency injection · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Diff · ×1
+- Digest · ×1
+- Do not share my personal information · ×1
+- Docker · ×1
+- Docs · ×1
+- Documentation · ×1
+- Double-checked locking · ×1
+- Dr. Dobb's Journal · ×1
+- ECS · ×1
+- Ecosyste.ms · ×1
+- Encourages dependence on a framework. [ 26 ] [ 27 ] [ 28 ] · ×1
+- Enterprise Integration Patterns · ×1
+- Enterprises · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Event-based asynchronous · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- Forks · ×1
+- Front controller · ×1
+- Funds · ×1
+- Gang of Four patterns · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Government · ×1
+- Guarded suspension · ×1
+- Healthcare · ×1
+- Homepage: · ×1
+- Host · ×1
+- IDE · ×1
+- IMAP · ×1
+- IOC · ×1
+- IOC and Unity compared to other containers · ×1
+- If not · ×1
+- Insights · ×1
+- Integrations · ×1
+- Intercepting filter · ×1
+- Introduction to using StructureMap for Dependency Injection · ×1
+- Inversion of control · ×1
+- Issues · ×1
+- Issues 1 · ×1
+- JSON Representation · ×1
+- JSON representation · ×1
+- Jeremy D. Miller · ×1
+- Ken Egozi's IOC in 15 lines · ×1
+- Last Pushed · ×1
+- Last Synced · ×1
+- Last updated · ×1
+- License Parser · ×1
+- LinFu Licensed under Lesser GPL · ×1
+- List of .NET Dependency Injection Containers · ×1
+- MVC · ×1
+- MVC MVP · ×1
+- MVI · ×1
+- MVP · ×1
+- MVVM · ×1
+- Manage cookies · ×1
+- Managed Extensibility Framework Overview -- MSDN · ×1
+- Manufacturing · ×1
+- Maven · ×1
+- Metadata Files · ×1
+- Model 2 · ×1
+- Multitier architecture · ×1
+- NET · ×1
+- Nicholas Blumhardt · ×1
+- Ninject formerly "Titan" Licensed under Apache 2 · ×1
+- Nonprofits · ×1
+- OST · ×1
+- Open Collective · ×1
+- Open Issues · ×1
+- Oren Eini's IOC in 15 lines · ×1
+- Owner · ×1
+- POJO · ×1
+- POP3 · ×1
+- Packages · ×1
+- Papers · ×1
+- Part of the MS PnP group · ×1
+- Part of the larger Puzzle Framework · ×1
+- Partners · ×1
+- PicoContainer.NET · ×1
+- PicoContainer.NET Port of Java's PicoContainer · ×1
+- Portland Pattern Repository · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Presentations Tips · ×1
+- Preview · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Publish–subscribe · ×1
+- Pull requests · ×1
+- Puzzle.NFactory Licensed under the Lesser GPL · ×1
+- README · ×1
+- Ratchet & The Geek · ×1
+- Raw · ×1
+- Recently released · ×1
+- Refactor Your Way to a Dependency Injection Container · ×1
+- Relationship Hacks · ×1
+- Released · ×1
+- Reload · ×1
+- Repositories · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby · ×1
+- S2Container.NET on version 1.3.7. Port of Java's Seasar2 · ×1
+- SBOM Parser · ×1
+- Sample application examples · ×1
+- Scheduled-task pattern · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Service locator pattern · ×1
+- Sign up · ×1
+- Singleton pattern · ×1
+- Site · ×1
+- Size · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- Software 30 · ×1
+- Software design patterns · ×1
+- Sponsors · ×1
+- Spring.NET Licensed under Apache 2 · ×1
+- Stars · ×1
+- Startups · ×1
+- Status · ×1
+- Strategy pattern · ×1
+- Summary · ×1
+- Support · ×1
+- Support Customer support · ×1
+- Talks / slides 2 · ×1
+- Terms · ×1
+- The Hillside Group · ×1
+- The Rich Engineering Heritage Behind Dependency Injection · ×1
+- This Developer's Life · ×1
+- Thread-local storage · ×1
+- Timeline · ×1
+- Topics · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Typically requires more upfront development effort. [ 25 ] · ×1
+- Understanding DI in PHP · ×1
+- Unity Licensed as MS-PL · ×1
+- Useful-Things · ×1
+- Video summary · ×1
+- Videos 3 · ×1
+- Watchers · ×1
+- Weather application · ×1
+- Well documented and used by many · ×1
+- What is Dependency Injection? · ×1
+- What is dependency injection? · ×1
+- Why GitHub · ×1
+- Written by Aslak Hellesøy · ×1
+- Written by Brad Wilson · ×1
+- Written by Chris Tavares · ×1
+- Written by Jeremy D. Miller · ×1
+- Written by Mark Pollack · ×1
+- Written by Nate Kohari · ×1
+- Written by Nicholas Blumhardt and Rinat Abdullin · ×1
+- Written by Philip Laureano · ×1
+- Written by Roger Alsing and Mats Helander · ×1
+- You Don't Need a Dependency Injection Container · ×1
+- about · ×1
+- android-dependency-injection · ×1
+- android-dependency-visualizer · ×1
+- angular-awesome-list 596 · ×1
+- annotations · ×1
+- awesome-dependency-injection-in-python · ×1
+- awesome-dependency-injection-in-python 48 · ×1
+- blog · ×1
+- boilerplate code · ×1
+- builders · ×1
+- cars · ×1
+- category · ×1
+- circular dependency · ×1
+- class · ×1
+- classes · ×1
+- client · ×1
+- construction patterns · ×1
+- constructor · ×1
+- constructor injection · ×1
+- control flow · ×1
+- date · ×1
+- dependency injection · ×1
+- dependency inversion principle · ×1
+- dependency-injection-container · ×1
+- dependency-injection-framework · ×1
+- dependency-injection-pattern · ×1
+- dependency-inversion-principle · ×1
+- diesel · ×1
+- dynamic dispatch · ×1
+- ecosyste.ms · ×1
+- ecosyste.ms All services Data Packages · ×1
+- electricity · ×1
+- emails · ×1
+- event-driven-architecture · ×1
+- event-driven-microservices · ×1
+- factories · ×1
+- flutter-state-management · ×1
+- framework · ×1
+- function · ×1
+- function parameter reflection · ×1
+- gas · ×1
+- generics · ×1
+- hexagonal · ×1
+- https://en.wikipedia.org/wiki/Dependency_injection · ×1
+- https://github.com/FoalTS/foal · ×1
+- https://github.com/InsertKoinIO/koin · ×1
+- https://github.com/PHP-DI/PHP-DI · ×1
+- https://github.com/PatilShreyas/NotyKT · ×1
+- https://github.com/PatrickLouys/no-framework-tutorial · ×1
+- https://github.com/Swinject/Swinject · ×1
+- https://github.com/Zuikyo/ZIKRouter · ×1
+- https://github.com/activej/activej · ×1
+- https://github.com/alexzaitsev/apk-dependency-graph · ×1
+- https://github.com/alibaba/ARouter · ×1
+- https://github.com/alibaba/IOC-golang · ×1
+- https://github.com/alibaba/arouter · ×1
+- https://github.com/alibaba/ioc-golang · ×1
+- https://github.com/anjoy8/Blog.Core · ×1
+- https://github.com/anjoy8/blog.core · ×1
+- https://github.com/ankorstore/yokai · ×1
+- https://github.com/appsquickly/Typhoon · ×1
+- https://github.com/appsquickly/typhoon · ×1
+- https://github.com/arunkumar9t2/scabbard · ×1
+- https://github.com/autofac/Autofac · ×1
+- https://github.com/autofac/autofac · ×1
+- https://github.com/boost-ext/di · ×1
+- https://github.com/bootique/bootique · ×1
+- https://github.com/cellbang/cell · ×1
+- https://github.com/dadhi/DryIoc · ×1
+- https://github.com/dadhi/dryioc · ×1
+- https://github.com/deepkit/deepkit-framework · ×1
+- https://github.com/droidparts/droidparts · ×1
+- https://github.com/dvdciri/daggraph · ×1
+- https://github.com/effect-ts/effect · ×1
+- https://github.com/ets-labs/python-dependency-injector · ×1
+- https://github.com/evant/kotlin-inject · ×1
+- https://github.com/evrone/go-clean-template · ×1
+- https://github.com/foalts/foal · ×1
+- https://github.com/frintjs/frint · ×1
+- https://github.com/go-masonry/mortar · ×1
+- https://github.com/go-spring/go-spring · ×1
+- https://github.com/google/dagger · ×1
+- https://github.com/google/guice · ×1
+- https://github.com/google/inject.dart · ×1
+- https://github.com/google/wire · ×1
+- https://github.com/graphql-hive/graphql-modules · ×1
+- https://github.com/gustavopsantos/Reflex · ×1
+- https://github.com/gustavopsantos/reflex · ×1
+- https://github.com/hadashiA/VContainer · ×1
+- https://github.com/hadashia/vcontainer · ×1
+- https://github.com/hjohn/Dirk · ×1
+- https://github.com/hmlongco/Factory · ×1
+- https://github.com/hmlongco/factory · ×1
+- https://github.com/huolalatech/hll-wp-therouter-android · ×1
+- https://github.com/hyperf/hyperf · ×1
+- https://github.com/igorkulman/iOSSampleApp · ×1
+- https://github.com/igorkulman/iossampleapp · ×1
+- https://github.com/insertkoinio/koin · ×1
+- https://github.com/inversify/InversifyJS · ×1
+- https://github.com/inversify/inversifyjs · ×1
+- https://github.com/irahardianto/service-pattern-go · ×1
+- https://github.com/jeffijoe/awilix · ×1
+- https://github.com/jonataslaw/get · ×1
+- https://github.com/jonataslaw/getx · ×1
+- https://github.com/kataras/iris · ×1
+- https://github.com/khellang/Scrutor · ×1
+- https://github.com/khellang/scrutor · ×1
+- https://github.com/loopbackio/loopback-next · ×1
+- https://github.com/marcj/deepkit · ×1
+- https://github.com/mayokunadeniyi/Instant-Weather · ×1
+- https://github.com/mgechev/injection-js · ×1
+- https://github.com/microsoft/tsyringe · ×1
+- https://github.com/nette/di · ×1
+- https://github.com/pakrym/jab · ×1
+- https://github.com/patilshreyas/notykt · ×1
+- https://github.com/patricklouys/no-framework-tutorial · ×1
+- https://github.com/php-di/php-di · ×1
+- https://github.com/pointfreeco/swift-dependencies · ×1
+- https://github.com/python-injector/injector · ×1
+- https://github.com/reagento/dishka · ×1
+- https://github.com/silexphp/Pimple · ×1
+- https://github.com/silexphp/pimple · ×1
+- https://github.com/simpleinjector/SimpleInjector · ×1
+- https://github.com/simpleinjector/simpleinjector · ×1
+- https://github.com/skydoves/MarvelHeroes · ×1
+- https://github.com/skydoves/marvelheroes · ×1
+- https://github.com/softwaremill/macwire · ×1
+- https://github.com/square/Cleanse · ×1
+- https://github.com/square/cleanse · ×1
+- https://github.com/ssannandeji/Zenject-2019 · ×1
+- https://github.com/ssannandeji/zenject-2019 · ×1
+- https://github.com/stampit-org/stampit · ×1
+- https://github.com/stephanenicolas/toothpick · ×1
+- https://github.com/swinject/swinject · ×1
+- https://github.com/thangchung/go-coffeeshop · ×1
+- https://github.com/thephpleague/container · ×1
+- https://github.com/topics/dependency-injection · ×1
+- https://github.com/tsedio/tsed · ×1
+- https://github.com/typestack/typedi · ×1
+- https://github.com/uber-go/dig · ×1
+- https://github.com/uber-go/fx · ×1
+- https://github.com/unitycontainer/unity · ×1
+- https://github.com/urigo/graphql-modules · ×1
+- https://github.com/wvlet/airframe · ×1
+- https://github.com/xianhc/ape-volo-admin · ×1
+- https://github.com/young-steveo/bottlejs · ×1
+- https://github.com/zacsweers/metro · ×1
+- https://github.com/zsoltherpai/feather · ×1
+- https://github.com/zubairehman/flutter_boilerplate_project · ×1
+- https://mvnrepository.com/artifact/com.google.dagger/dagger · ×1
+- https://mvnrepository.com/artifact/com.google.inject/guice · ×1
+- https://mvnrepository.com/artifact/org.int4.dirk · ×1
+- https://spring.io/projects/spring-boot/ · ×1
+- https://weld.cdi-spec.org/ · ×1
+- inject · ×1
+- interface · ×1
+- interface injection · ×1
+- interfaces · ×1
+- inversion of control · ×1
+- inversion of control flow · ×1
+- kotlin-multiplatform-library · ×1
+- libs · ×1
+- loosely coupled · ×1
+- member variable · ×1
+- mock objects · ×1
+- navigation-architecture-component · ×1
+- object · ×1
+- object-oriented languages · ×1
+- object-oriented programming · ×1
+- podcast · ×1
+- pointer · ×1
+- refactoring · ×1
+- reflection · ×1
+- room-persistence-library · ×1
+- separate the concerns · ×1
+- separation of concerns · ×1
+- service · ×1
+- setter injection · ×1
+- setter method · ×1
+- singleton pattern · ×1
+- software engineering · ×1
+- speaking · ×1
+- state · ×1
+- static dispatch · ×1
+- statically typed languages · ×1
+- struct · ×1
+- stubs · ×1
+- ultimate-awesome · ×1
+- unit test · ×1
+- unit testing · ×1
+- unit-testing · ×1
+- used by many · ×1
+- value objects · ×1
+- vertical · ×1
+- vertical-slice-architecture · ×1
+- wiki page · ×1
+- youtube · ×1
+

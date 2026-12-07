@@ -1,0 +1,65 @@
+# Rejected from the dec-computer Inbox
+
+Lines inbox-triage.py judged not answers (Sonnet). Move one back to the bank's Inbox to rescue it.
+
+## 2026-12-07
+
+- DEC Alpha | Alpha (suggested: npe) — Alpha is an architecture/processor family, not a machine.
+- DEC Armada | Armada (suggested: leak) — Armada was a Compaq laptop line, not DEC.
+- DS15 (suggested: heisenbug) — HP-era AlphaServer, after DEC.
+- DS20E (suggested: heisenbug) — Compaq-era AlphaServer, not DEC.
+- DS20L (suggested: heisenbug) — Compaq-era AlphaServer, not DEC.
+- DS25 (suggested: heisenbug) — HP-era AlphaServer, after DEC.
+- Deskpro (suggested: leak) — Compaq Deskpro, not DEC.
+- Deskpro 386 (suggested: leak) — Compaq Deskpro 386, not DEC.
+- AlphaServer ES45 | ES45 (suggested: race) — Compaq-era AlphaServer, not DEC.
+- AlphaServer ES47 | ES47 [ 20 ] (suggested: heisenbug) — HP/Compaq-era AlphaServer, not DEC.
+- AlphaServer ES80 | ES80 [ 20 ] (suggested: heisenbug) — HP/Compaq-era AlphaServer, not DEC.
+- H11 (suggested: heisenbug) — Heathkit H11 was made by Heath, not DEC.
+- DEC Kayak | Kayak (suggested: leak) — Kayak was an HP workstation line.
+
+## 2026-12-07
+
+- PDP (suggested: off-by-one) — Bare 'PDP' is a family prefix, not a specific model name.
+- 3DA † (suggested: heisenbug) — 3DA is a footnote-marked fragment, not a machine name.
+- BA10A (suggested: heisenbug) — BA10A is an enclosure, not a computer model.
+- BA123 (suggested: heisenbug) — BA123 is an enclosure, not a computer model.
+- BA212 (suggested: heisenbug) — BA212 is an enclosure, not a computer model.
+- BA213 (suggested: heisenbug) — BA213 is an enclosure, not a computer model.
+- BA215 (suggested: heisenbug) — BA215 is an enclosure, not a computer model.
+- BA353 (suggested: heisenbug) — BA353 is a storage enclosure, not a computer.
+- BA42-A (suggested: heisenbug) — BA42-A is an enclosure, not a computer model.
+- BA42-B (suggested: heisenbug) — BA42-B is an enclosure, not a computer model.
+- BA440 (suggested: heisenbug) — BA440 is an enclosure, not a computer model.
+- BA46-B (suggested: heisenbug) — BA46-B is an enclosure, not a computer model.
+- CQD200 (suggested: heisenbug) — CQD200 is a CPU module designation, not a computer.
+- CQD203 (suggested: heisenbug) — CQD203 is a CPU module designation, not a computer.
+- CQD240 (suggested: heisenbug) — CQD240 is a CPU module designation, not a computer.
+- CQD243 (suggested: heisenbug) — CQD243 is a CPU module designation, not a computer.
+- SM EVM (suggested: heisenbug) — Soviet PDP-11 clone, not made by DEC.
+- Slate 7 (suggested: heisenbug) — Not a DEC computer model.
+- VCB01 (suggested: heisenbug) — Graphics board option, not a computer.
+- VCB02 (suggested: heisenbug) — Graphics board option, not a computer.
+- VT1300 (suggested: race) — VT1300 is an X terminal, a peripheral.
+- TC1000 (suggested: heisenbug) — Compaq tablet PC, not DEC.
+- TC1100 (suggested: heisenbug) — HP Compaq tablet PC, not DEC.
+- TC4200 (suggested: heisenbug) — HP Compaq tablet PC, not DEC.
+- TC4400 (suggested: heisenbug) — HP Compaq tablet PC, not DEC.
+- TX (suggested: heisenbug) — Fragment/disambiguation page, not a DEC computer.
+- VRM17-HA (suggested: heisenbug) — Monitor model, a peripheral.
+- VRT16-DA (suggested: heisenbug) — Monitor model, a peripheral.
+- VRT16-HA (suggested: heisenbug) — Monitor model, a peripheral.
+- VRT19-DA (suggested: heisenbug) — Monitor model, a peripheral.
+- XB3000 Notebook Expansion Base (suggested: heisenbug) — Notebook expansion base, a Compaq/HP peripheral.
+- 5/625 (suggested: race) — Bare CPU/clock configuration fragment, not a typeable machine name.
+- 560 (suggested: race) — Bare number; not a machine name on its own.
+- 6/667 (suggested: heisenbug) — Bare configuration fragment, not a machine name.
+- 6/700 (suggested: heisenbug) — Bare configuration fragment, not a machine name.
+- 64000 (suggested: heisenbug) — Bare number; not a DEC machine name.
+- 67/600 (suggested: heisenbug) — Bare configuration fragment, not a machine name.
+- 68/1250 (suggested: heisenbug) — Bare configuration fragment, not a machine name.
+- 68/833 (suggested: heisenbug) — Bare configuration fragment, not a machine name.
+- 7100 (suggested: race) — Bare number; not a typeable machine name.
+- 7200 (suggested: race) — Bare number; not a typeable machine name.
+- 75 (suggested: heisenbug) — Bare number; not a machine name.
+- 800 (suggested: heisenbug) — Bare number; not a machine name.

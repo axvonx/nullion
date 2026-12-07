@@ -1,0 +1,909 @@
+--- gemini call, 13s, exit 0, prompt 1573 chars, stdout 3898 chars
+ person."},
+  {"guess": "Advertise", "member": false, "name": "Advertise", "tier": "heisenbug", "why": "A website navigation label, not a person."},
+  {"guess": "Advertising Disclosure", "member": false, "name": "Advertising Disclosure", "tier": "heisenbug", "why": "A website policy label, not a person."},
+  {"guess": "Afghan", "member": false, "name": "Afghan", "tier": "heisenbug", "why": "A nationality or demonym, not a person."},
+  {"guess": "Africa", "member": false, "name": "Africa", "tier": "heisenbug", "why": "A continent, not a person."},
+  {"guess": "Afro-Asian", "member": false, "name": "Afro-Asian", "tier": "heisenbug", "why": "A demographic or geographic term, not a person."},
+  {"guess": "Agriculture", "member": false, "name": "Agriculture", "tier": "heisenbug", "why": "An industry and academic field, not a person."},
+  {"guess": "Akito Y. Kawahara", "member": false, "name": "Akito Y. Kawahara", "tier": "heisenbug", "why": "An Asian American entomologist and evolutionary biologist, not a computing pioneer."},
+  {"guess": "Albanian", "member": false, "name": "Albanian", "tier": "heisenbug", "why": "A nationality or language, not a person."},
+  {"guess": "Alex", "member": false, "name": "Alex", "tier": "heisenbug", "why": "Just a first name, not an identifiable computing pioneer."},
+  {"guess": "Alexander Wu Chao", "member": false, "name": "Alexander Wu Chao", "tier": "heisenbug", "why": "A Taiwanese-American accelerator physicist, not a computing pioneer."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1606 chars, stdout 4085 chars
+sical Society", "tier": "off-by-one", "why": "This is a scientific organization, not a person."},
+  {"guess": "American social scientists of Asian descent", "member": false, "name": "American social scientists of Asian descent", "tier": "off-by-one", "why": "This is a demographic group/category, not an individual computing pioneer."},
+  {"guess": "Americas", "member": false, "name": "Americas", "tier": "off-by-one", "why": "The Americas are continents, not a person."},
+  {"guess": "Amis", "member": false, "name": "Amis", "tier": "off-by-one", "why": "The Amis are an ethnic group, not an individual person."},
+  {"guess": "Amish", "member": false, "name": "Amish", "tier": "off-by-one", "why": "The Amish are a religious/cultural group, not an individual person."},
+  {"guess": "Amtrak", "member": false, "name": "Amtrak", "tier": "off-by-one", "why": "Amtrak is a railroad company, not a person."},
+  {"guess": "Ancestry.com", "member": false, "name": "Ancestry.com", "tier": "off-by-one", "why": "Ancestry.com is a genealogy company, not a person."},
+  {"guess": "Anglo-Americans", "member": false, "name": "Anglo-Americans", "tier": "off-by-one", "why": "Anglo-Americans are an ethnic group, not an individual person."},
+  {"guess": "Angola", "member": false, "name": "Angola", "tier": "off-by-one", "why": "Angola is a country, not a person."},
+  {"guess": "Angolan", "member": false, "name": "Angolan", "tier": "off-by-one", "why": "Angolan is a nationality/demonym, not a person."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1543 chars, stdout 3764 chars
+er": "off-by-one", "why": "A creative discipline, not a person."},
+  {"guess": "Artists", "member": false, "name": "Artists", "tier": "off-by-one", "why": "A plural noun for a group of people, not a named individual."},
+  {"guess": "Arts and Entertainment", "member": false, "name": "Arts and Entertainment", "tier": "off-by-one", "why": "A broad cultural category, not a person."},
+  {"guess": "Ash", "member": false, "name": "Ash", "tier": "off-by-one", "why": "Not an identifiable Asian American or Pacific Islander computing pioneer."},
+  {"guess": "Ashtekar variables", "member": false, "name": "Ashtekar variables", "tier": "off-by-one", "why": "A physics concept, not a person."},
+  {"guess": "Asia", "member": false, "name": "Asia", "tier": "off-by-one", "why": "A continent, not a person."},
+  {"guess": "Asian", "member": false, "name": "Asian", "tier": "off-by-one", "why": "A broad demographic term, not a person."},
+  {"guess": "Asian American Journalists Association", "member": false, "name": "Asian American Journalists Association", "tier": "off-by-one", "why": "A professional organization, not a person."},
+  {"guess": "Asian American Literary Awards", "member": false, "name": "Asian American Literary Awards", "tier": "off-by-one", "why": "A literary award, not a person."},
+  {"guess": "Asian Americans in arts and entertainment", "member": false, "name": "Asian Americans in arts and entertainment", "tier": "off-by-one", "why": "A broad topic, not a named individual."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1727 chars, stdout 4436 chars
+", "tier": "heisenbug", "why": "A sports league, not an individual computing pioneer."},
+  {"guess": "Atlanta", "member": false, "name": "Atlanta", "tier": "heisenbug", "why": "A city, not an individual person."},
+  {"guess": "Attorney General of Connecticut", "member": false, "name": "Attorney General of Connecticut", "tier": "heisenbug", "why": "A government office title, not an individual person."},
+  {"guess": "Attorney General of Hawaii", "member": false, "name": "Attorney General of Hawaii", "tier": "heisenbug", "why": "A government office title, not an individual person."},
+  {"guess": "Austin", "member": false, "name": "Austin", "tier": "heisenbug", "why": "A city, not an individual computing pioneer."},
+  {"guess": "Australia", "member": false, "name": "Australia", "tier": "heisenbug", "why": "A country, not an individual person."},
+  {"guess": "Australian", "member": false, "name": "Australian", "tier": "heisenbug", "why": "A nationality/demonym, not an individual person."},
+  {"guess": "Austrian", "member": false, "name": "Austrian", "tier": "heisenbug", "why": "A nationality/demonym, not an individual person."},
+  {"guess": "Auxiliary Bishop of San Francisco", "member": false, "name": "Auxiliary Bishop of San Francisco", "tier": "heisenbug", "why": "A religious office title, not an individual computing pioneer."},
+  {"guess": "Avatar", "member": false, "name": "Avatar", "tier": "heisenbug", "why": "A concept/film/icon, not an individual computing pioneer."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1403 chars, stdout 3560 chars
+sh is a country, not a person."},
+  {"guess": "Bangladeshi", "member": false, "name": "Bangladeshi", "tier": "n/a", "why": "Bangladeshi is a nationality, not a person."},
+  {"guess": "Bangladeshi-American", "member": false, "name": "Bangladeshi-American", "tier": "n/a", "why": "Bangladeshi-American is a demographic group, not a named individual."},
+  {"guess": "Banking", "member": false, "name": "Banking", "tier": "n/a", "why": "Banking is an industry, not a person."},
+  {"guess": "Banks", "member": false, "name": "Banks", "tier": "n/a", "why": "Banks is a plural noun, not a named computing pioneer."},
+  {"guess": "Barbadian", "member": false, "name": "Barbadian", "tier": "n/a", "why": "Barbadian is a nationality, not a person."},
+  {"guess": "Baseball", "member": false, "name": "Baseball", "tier": "n/a", "why": "Baseball is a sport, not a person."},
+  {"guess": "Bashalde", "member": false, "name": "Bashalde", "tier": "n/a", "why": "Bashalde is not a known Asian American or Pacific Islander computing pioneer."},
+  {"guess": "Basque", "member": false, "name": "Basque", "tier": "n/a", "why": "Basque refers to an ethnic group, language, or region, not a person."},
+  {"guess": "Battle Hymn of the Tiger Mother", "member": false, "name": "Battle Hymn of the Tiger Mother", "tier": "n/a", "why": "Battle Hymn of the Tiger Mother is a book, not a person."},
+  {"guess": "Beaches", "member": false, "name": "Beaches", "tier": "n/a", "why": "Beaches is a plural noun, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1461 chars, stdout 3465 chars
+ol District", "member": false, "name": "Berryessa Union School District", "tier": "heisenbug", "why": "A school district, not a person."},
+  {"guess": "Berryessa Union School District Board", "member": false, "name": "Berryessa Union School District Board", "tier": "heisenbug", "why": "A school board, not a person."},
+  {"guess": "Better.com", "member": false, "name": "Better.com", "tier": "heisenbug", "why": "A company, not a person."},
+  {"guess": "Bhutanese", "member": false, "name": "Bhutanese", "tier": "heisenbug", "why": "A nationality, not a person."},
+  {"guess": "Big Four\" professional leagues", "member": false, "name": "Big Four\" professional leagues", "tier": "heisenbug", "why": "Sports leagues, not a person."},
+  {"guess": "Billy Elliot the Musical", "member": false, "name": "Billy Elliot the Musical", "tier": "heisenbug", "why": "A stage musical, not a person."},
+  {"guess": "Bishop", "member": false, "name": "Bishop", "tier": "heisenbug", "why": "A title or common noun, not a specific Asian American or Pacific Islander computing pioneer."},
+  {"guess": "Bissau-Guinean", "member": false, "name": "Bissau-Guinean", "tier": "heisenbug", "why": "A nationality, not a person."},
+  {"guess": "Bizaardvark", "member": false, "name": "Bizaardvark", "tier": "heisenbug", "why": "A television series, not a person."},
+  {"guess": "BlackBerry", "member": false, "name": "BlackBerry", "tier": "heisenbug", "why": "A technology company and smartphone brand, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1471 chars, stdout 3624 chars
+ier": null, "why": "Broadcast journalism is a field of work, not a person."},
+  {"guess": "Broadcom", "member": false, "name": "Broadcom", "tier": null, "why": "Broadcom is a semiconductor company, not a person."},
+  {"guess": "Broadvision", "member": false, "name": "Broadvision", "tier": null, "why": "Broadvision is a software company, not a person."},
+  {"guess": "Brocade Communications Systems", "member": false, "name": "Brocade Communications Systems", "tier": null, "why": "Brocade Communications Systems is a networking company, not a person."},
+  {"guess": "Brooke Army Medical Center", "member": false, "name": "Brooke Army Medical Center", "tier": null, "why": "Brooke Army Medical Center is a hospital, not a person."},
+  {"guess": "Brooklyn", "member": false, "name": "Brooklyn", "tier": null, "why": "Brooklyn is a borough of New York City, not a person."},
+  {"guess": "Brunei", "member": false, "name": "Brunei", "tier": null, "why": "Brunei is a country, not a person."},
+  {"guess": "Bruneian", "member": false, "name": "Bruneian", "tier": null, "why": "Bruneian is a nationality, not a person."},
+  {"guess": "Buddhism", "member": false, "name": "Buddhism", "tier": null, "why": "Buddhism is a religion, not a person."},
+  {"guess": "Bulgaria", "member": false, "name": "Bulgaria", "tier": null, "why": "Bulgaria is a country, not a person."},
+  {"guess": "Bulgarian", "member": false, "name": "Bulgarian", "tier": null, "why": "Bulgarian is a nationality, not a person."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1430 chars, stdout 3893 chars
+a named person."},
+  {"guess": "California State Treasurer", "member": false, "name": "California State Treasurer", "tier": "off-by-one", "why": "California State Treasurer is a political office, not a named person."},
+  {"guess": "California Supreme Court", "member": false, "name": "California Supreme Court", "tier": "off-by-one", "why": "California Supreme Court is a judicial body, not a person."},
+  {"guess": "California's 15th congressional district", "member": false, "name": "California's 15th congressional district", "tier": "off-by-one", "why": "California's 15th congressional district is a geographic constituency, not a person."},
+  {"guess": "Californio", "member": false, "name": "Californio", "tier": "off-by-one", "why": "Californio is a historical cultural group, not an individual person."},
+  {"guess": "Cambodia", "member": false, "name": "Cambodia", "tier": "off-by-one", "why": "Cambodia is a country, not a person."},
+  {"guess": "Cambodian", "member": false, "name": "Cambodian", "tier": "off-by-one", "why": "Cambodian is a nationality or ethnic group, not a person."},
+  {"guess": "Cameroon", "member": false, "name": "Cameroon", "tier": "off-by-one", "why": "Cameroon is a country, not a person."},
+  {"guess": "Cameroonian", "member": false, "name": "Cameroonian", "tier": "off-by-one", "why": "Cameroonian is a nationality, not a person."},
+  {"guess": "Canada", "member": false, "name": "Canada", "tier": "off-by-one", "why": "Canada is a country, not a person."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1529 chars, stdout 3730 chars
+enger", "tier": "heisenbug", "why": "A generic word or space shuttle name, not a person."},
+  {"guess": "Chamorros", "member": false, "name": "Chamorros", "tier": "heisenbug", "why": "An indigenous people of the Mariana Islands, not an individual person."},
+  {"guess": "Chandra X-ray Observatory", "member": false, "name": "Chandra X-ray Observatory", "tier": "heisenbug", "why": "A space telescope, not a person."},
+  {"guess": "Charles J. Pedersen", "member": false, "name": "Charles J. Pedersen", "tier": "heisenbug", "why": "A Nobel-winning organic chemist, not a computing pioneer."},
+  {"guess": "Cherry Chevapravatdumrong", "member": false, "name": "Cherry Chevapravatdumrong", "tier": "heisenbug", "why": "A television writer and producer, not a computing pioneer."},
+  {"guess": "Chicago", "member": false, "name": "Chicago", "tier": "heisenbug", "why": "A city, not a person."},
+  {"guess": "Chicago Symphony Orchestra", "member": false, "name": "Chicago Symphony Orchestra", "tier": "heisenbug", "why": "An orchestra, not a person."},
+  {"guess": "Chief of Staff of the United States Army", "member": false, "name": "Chief of Staff of the United States Army", "tier": "heisenbug", "why": "A military office/title, not a person."},
+  {"guess": "Chifa", "member": false, "name": "Chifa", "tier": "heisenbug", "why": "A Peruvian-Chinese culinary tradition, not a person."},
+  {"guess": "Chile", "member": false, "name": "Chile", "tier": "heisenbug", "why": "A country, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1845 chars, stdout 4172 chars
+labor organization, not a person."},
+  {"guess": "Chinese Historical Society of America", "member": false, "name": "Chinese Historical Society of America", "tier": null, "why": "A historical society, not a person."},
+  {"guess": "Chinese Historical Society of Southern California", "member": false, "name": "Chinese Historical Society of Southern California", "tier": null, "why": "A historical society, not a person."},
+  {"guess": "Chinese Latin American cuisine", "member": false, "name": "Chinese Latin American cuisine", "tier": null, "why": "A culinary tradition, not a person."},
+  {"guess": "Chinese Methodist Church in Australia", "member": false, "name": "Chinese Methodist Church in Australia", "tier": null, "why": "A church organization, not a person."},
+  {"guess": "Chinese Music Society of North America", "member": false, "name": "Chinese Music Society of North America", "tier": null, "why": "A cultural/music organization, not a person."},
+  {"guess": "Chinese Society Halls on Maui", "member": false, "name": "Chinese Society Halls on Maui", "tier": null, "why": "Historic buildings/halls, not a person."},
+  {"guess": "Chinese Staff and Workers' Association", "member": false, "name": "Chinese Staff and Workers' Association", "tier": null, "why": "A labor organization, not a person."},
+  {"guess": "Chinese Students and Scholars Association", "member": false, "name": "Chinese Students and Scholars Association", "tier": null, "why": "A student organization, not a person."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1597 chars, stdout 3885 chars
+er": false, "name": "Citizen Power Initiatives for China", "tier": "heisenbug", "why": "A non-governmental organization, not a person."},
+  {"guess": "City Attorney of San Francisco", "member": false, "name": "City Attorney of San Francisco", "tier": "heisenbug", "why": "A municipal office, not a computing pioneer."},
+  {"guess": "City College of New York", "member": false, "name": "City College of New York", "tier": "heisenbug", "why": "A university, not a person."},
+  {"guess": "City University of New York", "member": false, "name": "City University of New York", "tier": "heisenbug", "why": "A university system, not a person."},
+  {"guess": "Clara Elizabeth Chan Lee", "member": false, "name": "Clara Elizabeth Chan Lee", "tier": "heisenbug", "why": "Notable as a suffragist and voter, not a computing pioneer."},
+  {"guess": "Climate", "member": false, "name": "Climate", "tier": "heisenbug", "why": "A scientific/environmental concept, not a person."},
+  {"guess": "Coding Bootcamps", "member": false, "name": "Coding Bootcamps", "tier": "heisenbug", "why": "An educational program type, not a person."},
+  {"guess": "Cognizant", "member": false, "name": "Cognizant", "tier": "heisenbug", "why": "An IT services company, not a person."},
+  {"guess": "Colombian", "member": false, "name": "Colombian", "tier": "heisenbug", "why": "A nationality, not a person."},
+  {"guess": "Colorado", "member": false, "name": "Colorado", "tier": "heisenbug", "why": "A U.S. state, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1648 chars, stdout 4238 chars
+son."},
+  {"guess": "Consumer Health Data Privacy Policy", "member": false, "name": "Consumer Health Data Privacy Policy", "tier": "", "why": "Consumer Health Data Privacy Policy is a legal policy, not a person."},
+  {"guess": "Contact", "member": false, "name": "Contact", "tier": "", "why": "Contact is a generic noun or webpage link, not a person."},
+  {"guess": "Contributions to the Field", "member": false, "name": "Contributions to the Field", "tier": "", "why": "Contributions to the Field is a generic section heading, not a person."},
+  {"guess": "Cookie Settings", "member": false, "name": "Cookie Settings", "tier": "", "why": "Cookie Settings is a website interface option, not a person."},
+  {"guess": "Coptic", "member": false, "name": "Coptic", "tier": "", "why": "Coptic is a language and ethnoreligious group, not a person."},
+  {"guess": "Cornish", "member": false, "name": "Cornish", "tier": "", "why": "Cornish is a language and demonym, not a person."},
+  {"guess": "Cossack", "member": false, "name": "Cossack", "tier": "", "why": "Cossack refers to a historical and cultural group, not a person."},
+  {"guess": "Counties", "member": false, "name": "Counties", "tier": "", "why": "Counties is a generic plural noun for administrative divisions, not a person."},
+  {"guess": "Court of Appeals for the D.C. Circuit", "member": false, "name": "Court of Appeals for the D.C. Circuit", "tier": "", "why": "Court of Appeals for the D.C. Circuit is a federal court, not a person."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1479 chars, stdout 3678 chars
+uess": "Czech", "member": false, "name": "Czech", "tier": "heisenbug", "why": "A nationality and language, not a person."},
+  {"guess": "DC", "member": false, "name": "DC", "tier": "heisenbug", "why": "A place or acronym, not a named computing pioneer."},
+  {"guess": "DNI", "member": false, "name": "DNI", "tier": "heisenbug", "why": "An acronym, not a person."},
+  {"guess": "Dahon", "member": false, "name": "Dahon", "tier": "heisenbug", "why": "A folding bicycle manufacturer, not a computing pioneer."},
+  {"guess": "Dallas-Fort Worth Richardson", "member": false, "name": "Dallas-Fort Worth Richardson", "tier": "heisenbug", "why": "A metropolitan area and city in Texas, not a person."},
+  {"guess": "Dance", "member": false, "name": "Dance", "tier": "heisenbug", "why": "A general topic, not a person."},
+  {"guess": "Daniel Chonghan Hong", "member": false, "name": "Daniel Chonghan Hong", "tier": "heisenbug", "why": "A Korean-American theoretical physicist, not a computing pioneer."},
+  {"guess": "Danish", "member": false, "name": "Danish", "tier": "heisenbug", "why": "A nationality and language, not a person."},
+  {"guess": "Danish Dominican Dominiquais Dutch Dutch West Indian", "member": false, "name": "Danish Dominican Dominiquais Dutch Dutch West Indian", "tier": "heisenbug", "why": "A list of nationalities, not a person."},
+  {"guess": "Data Science", "member": false, "name": "Data Science", "tier": "heisenbug", "why": "An academic and technical field, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1501 chars, stdout 3711 chars
+ false, "name": "Detroit", "tier": "heisenbug", "why": "A city, not a person."},
+  {"guess": "Dexter", "member": false, "name": "Dexter", "tier": "heisenbug", "why": "A television series and common first name, not a specific notable computing pioneer."},
+  {"guess": "Diageo", "member": false, "name": "Diageo", "tier": "heisenbug", "why": "A multinational alcoholic beverage company, not a person."},
+  {"guess": "Disqus", "member": false, "name": "Disqus", "tier": "heisenbug", "why": "A blog comment hosting service, not a person."},
+  {"guess": "Distinguished Service Cross", "member": false, "name": "Distinguished Service Cross", "tier": "heisenbug", "why": "A military decoration, not a person."},
+  {"guess": "Do Not Sell or Share My Personal Information", "member": false, "name": "Do Not Sell or Share My Personal Information", "tier": "heisenbug", "why": "A legal privacy notice phrase, not a person."},
+  {"guess": "Doctorate Programs", "member": false, "name": "Doctorate Programs", "tier": "heisenbug", "why": "Academic degree programs, not a person."},
+  {"guess": "Doctorate Programs in IT", "member": false, "name": "Doctorate Programs in IT", "tier": "heisenbug", "why": "Academic degree programs, not a person."},
+  {"guess": "Dollar", "member": false, "name": "Dollar", "tier": "heisenbug", "why": "A unit of currency, not a person."},
+  {"guess": "Dominican", "member": false, "name": "Dominican", "tier": "heisenbug", "why": "A demonym or religious order, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1462 chars, stdout 3563 chars
+trean Estonian", "tier": "heisenbug", "why": "A list of demonyms, not a person."},
+  {"guess": "Ed Lu", "member": false, "name": "Ed Lu", "tier": "heisenbug", "why": "Edward Tsang Lu is an American physicist and former NASA astronaut, not a computing pioneer."},
+  {"guess": "Edgemont", "member": false, "name": "Edgemont", "tier": "heisenbug", "why": "A place name, not a person."},
+  {"guess": "Edison", "member": false, "name": "Edison", "tier": "heisenbug", "why": "Refers to Thomas Edison or a place name, not an AAPI computing pioneer."},
+  {"guess": "Edmonston", "member": false, "name": "Edmonston", "tier": "heisenbug", "why": "A town name, not an AAPI computing pioneer."},
+  {"guess": "Education", "member": false, "name": "Education", "tier": "heisenbug", "why": "A general concept, not a person."},
+  {"guess": "Egypt", "member": false, "name": "Egypt", "tier": "heisenbug", "why": "A country, not a person."},
+  {"guess": "Egyptian", "member": false, "name": "Egyptian", "tier": "heisenbug", "why": "A demonym, not a person."},
+  {"guess": "Elections", "member": false, "name": "Elections", "tier": "heisenbug", "why": "A political process, not a person."},
+  {"guess": "Eli Lilly Award in Biological Chemistry", "member": false, "name": "Eli Lilly Award in Biological Chemistry", "tier": "heisenbug", "why": "A scientific award, not a person."},
+  {"guess": "Elle", "member": false, "name": "Elle", "tier": "heisenbug", "why": "A magazine title, not an AAPI computing pioneer."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1426 chars, stdout 3799 chars
+l at Once", "member": false, "name": "Everything Everywhere All at Once", "tier": "off-by-one", "why": "Everything Everywhere All at Once is a film, not a person."},
+  {"guess": "Executive Office of the President", "member": false, "name": "Executive Office of the President", "tier": "off-by-one", "why": "The Executive Office of the President is a U.S. government office, not a person."},
+  {"guess": "Expats", "member": false, "name": "Expats", "tier": "off-by-one", "why": "Expats is a plural noun, not a person."},
+  {"guess": "Exports", "member": false, "name": "Exports", "tier": "off-by-one", "why": "Exports is a plural noun, not a person."},
+  {"guess": "EyeWire", "member": false, "name": "EyeWire", "tier": "off-by-one", "why": "EyeWire is a citizen science neuroscience game, not a person."},
+  {"guess": "F4", "member": false, "name": "F4", "tier": "off-by-one", "why": "F4 is not a computing pioneer."},
+  {"guess": "FIDE", "member": false, "name": "FIDE", "tier": "off-by-one", "why": "FIDE is the International Chess Federation, not a person."},
+  {"guess": "FRS", "member": false, "name": "FRS", "tier": "off-by-one", "why": "FRS is an abbreviation (such as Fellow of the Royal Society), not a person."},
+  {"guess": "FTAs", "member": false, "name": "FTAs", "tier": "off-by-one", "why": "FTAs stands for Free Trade Agreements, not a person."},
+  {"guess": "FTX", "member": false, "name": "FTX", "tier": "off-by-one", "why": "FTX was a cryptocurrency exchange, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1451 chars, stdout 3442 chars
+Business", "member": false, "name": "Fisher College of Business", "tier": "", "why": "A business school at Ohio State University, not a person."},
+  {"guess": "Fishing", "member": false, "name": "Fishing", "tier": "", "why": "An activity, not a person."},
+  {"guess": "Fitbit", "member": false, "name": "Fitbit", "tier": "", "why": "A consumer electronics company and product line, not a person."},
+  {"guess": "Flags", "member": false, "name": "Flags", "tier": "", "why": "A plural noun for physical or computing flags, not a person."},
+  {"guess": "FlashForward", "member": false, "name": "FlashForward", "tier": "", "why": "A television series and novel, not a person."},
+  {"guess": "Flex", "member": false, "name": "Flex", "tier": "", "why": "A software framework or general term, not a person."},
+  {"guess": "Floriculture", "member": false, "name": "Floriculture", "tier": "", "why": "A discipline of horticulture, not a person."},
+  {"guess": "Florida North Miami Beach", "member": false, "name": "Florida North Miami Beach", "tier": "", "why": "A geographic location, not a person."},
+  {"guess": "Florida State University", "member": false, "name": "Florida State University", "tier": "", "why": "A public research university, not a person."},
+  {"guess": "Flower", "member": false, "name": "Flower", "tier": "", "why": "A plant structure, not a person."},
+  {"guess": "Fluoxetine", "member": false, "name": "Fluoxetine", "tier": "", "why": "An antidepressant medication, not a person."}
+]
+
+
+--- gemini call, 13s, exit 0, prompt 1371 chars, stdout 3761 chars
+uzhou, not a specific person."},
+  {"guess": "GECAS", "member": false, "name": "GECAS", "tier": "off-by-one", "why": "GECAS was an aviation leasing company, not a person."},
+  {"guess": "GFP", "member": false, "name": "GFP", "tier": "off-by-one", "why": "GFP stands for green fluorescent protein, not a person."},
+  {"guess": "GOT7", "member": false, "name": "GOT7", "tier": "off-by-one", "why": "GOT7 is a South Korean boy band, not a person."},
+  {"guess": "Gabonese", "member": false, "name": "Gabonese", "tier": "off-by-one", "why": "Gabonese is a nationality, not a person."},
+  {"guess": "Gabriella Sarmiento Wilson", "member": false, "name": "Gabriella Sarmiento Wilson", "tier": "off-by-one", "why": "Gabriella Sarmiento Wilson (H.E.R.) is a singer-songwriter, not a computing pioneer."},
+  {"guess": "Galician", "member": false, "name": "Galician", "tier": "off-by-one", "why": "Galician is a nationality and language, not a person."},
+  {"guess": "Gambian", "member": false, "name": "Gambian", "tier": "off-by-one", "why": "Gambian is a nationality, not a person."},
+  {"guess": "Gambling", "member": false, "name": "Gambling", "tier": "off-by-one", "why": "Gambling is an activity, not a person."},
+  {"guess": "Gardena", "member": false, "name": "Gardena", "tier": "off-by-one", "why": "Gardena is a city in California, not a person."},
+  {"guess": "Garifuna", "member": false, "name": "Garifuna", "tier": "off-by-one", "why": "Garifuna is an ethnic group and language, not a person."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1467 chars, stdout 3553 chars
+": "", "why": "Got7 is a South Korean boy band, not a computing pioneer."},
+  {"guess": "Government", "member": false, "name": "Government", "tier": "", "why": "Government is an institution or concept, not a person."},
+  {"guess": "Government Politics Economy", "member": false, "name": "Government Politics Economy", "tier": "", "why": "This is a list of topics, not a person."},
+  {"guess": "Greek", "member": false, "name": "Greek", "tier": "", "why": "Greek is a nationality or language, not a person."},
+  {"guess": "Greenlandic", "member": false, "name": "Greenlandic", "tier": "", "why": "Greenlandic is a nationality or language, not a person."},
+  {"guess": "Grenadian", "member": false, "name": "Grenadian", "tier": "", "why": "Grenadian is a nationality, not a person."},
+  {"guess": "Guam", "member": false, "name": "Guam", "tier": "", "why": "Guam is a U.S. territory, not a person."},
+  {"guess": "Guatemalan", "member": false, "name": "Guatemalan", "tier": "", "why": "Guatemalan is a nationality, not a person."},
+  {"guess": "Guide Guide to Coding Bootcamp Programs August 9", "member": false, "name": "Guide Guide to Coding Bootcamp Programs August 9", "tier": "", "why": "This is an article title, not a person."},
+  {"guess": "Guinean", "member": false, "name": "Guinean", "tier": "", "why": "Guinean is a nationality, not a person."},
+  {"guess": "Gujarati", "member": false, "name": "Gujarati", "tier": "", "why": "Gujarati is a language and ethnic group, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1474 chars, stdout 3645 chars
+chool of Public Health", "member": false, "name": "Harvard T.H. Chan School of Public Health", "tier": "off-by-one", "why": "An academic institution, not a person."},
+  {"guess": "Hawaii", "member": false, "name": "Hawaii", "tier": "off-by-one", "why": "A U.S. state, not a person."},
+  {"guess": "Hawaii Rainbow Wahine volleyball team", "member": false, "name": "Hawaii Rainbow Wahine volleyball team", "tier": "off-by-one", "why": "A college sports team, not a person."},
+  {"guess": "Health Information Technician", "member": false, "name": "Health Information Technician", "tier": "off-by-one", "why": "A job title, not a person."},
+  {"guess": "Healthcare", "member": false, "name": "Healthcare", "tier": "off-by-one", "why": "An industry and field, not a person."},
+  {"guess": "Heroes", "member": false, "name": "Heroes", "tier": "off-by-one", "why": "A television series or plural noun, not a person."},
+  {"guess": "Hindu", "member": false, "name": "Hindu", "tier": "off-by-one", "why": "A religious adherent or adjective, not a person."},
+  {"guess": "Hispanos", "member": false, "name": "Hispanos", "tier": "off-by-one", "why": "An ethnic group, not a person."},
+  {"guess": "Historiography", "member": false, "name": "Historiography", "tier": "off-by-one", "why": "The study of historical writing, not a person."},
+  {"guess": "History of Chinese Americans", "member": false, "name": "History of Chinese Americans", "tier": "off-by-one", "why": "A historical topic, not a person."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1335 chars, stdout 3518 chars
+ng pioneer."},
+  {"guess": "Hulk", "member": false, "name": "Hulk", "tier": "", "why": "Hulk is a fictional character and common word, not a real person."},
+  {"guess": "Hungarian", "member": false, "name": "Hungarian", "tier": "", "why": "Hungarian is a nationality and language, not a person."},
+  {"guess": "Hunting", "member": false, "name": "Hunting", "tier": "", "why": "Hunting is an activity, not a person."},
+  {"guess": "IAMMEDIC", "member": false, "name": "IAMMEDIC", "tier": "", "why": "IAMMEDIC is not a recognized Asian American or Pacific Islander computing pioneer."},
+  {"guess": "IBM", "member": false, "name": "IBM", "tier": "", "why": "IBM is a technology corporation, not a person."},
+  {"guess": "IFBB", "member": false, "name": "IFBB", "tier": "", "why": "IFBB is a bodybuilding federation, not a person."},
+  {"guess": "Ibibio", "member": false, "name": "Ibibio", "tier": "", "why": "Ibibio is an ethnic group and language in Nigeria, not a person."},
+  {"guess": "Icelandic", "member": false, "name": "Icelandic", "tier": "", "why": "Icelandic is a nationality and language, not a person."},
+  {"guess": "Idaho", "member": false, "name": "Idaho", "tier": "", "why": "Idaho is a U.S. state, not a person."},
+  {"guess": "Igbo", "member": false, "name": "Igbo", "tier": "", "why": "Igbo is an ethnic group and language in Nigeria, not a person."},
+  {"guess": "Illinois", "member": false, "name": "Illinois", "tier": "", "why": "Illinois is a U.S. state, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1641 chars, stdout 3787 chars
+": "Instacart", "tier": null, "why": "It is a company, not a person."},
+  {"guess": "Institute for Defense Analyses", "member": false, "name": "Institute for Defense Analyses", "tier": null, "why": "It is a research organization, not a person."},
+  {"guess": "Insys", "member": false, "name": "Insys", "tier": null, "why": "It is a company, not a person."},
+  {"guess": "Intelligence", "member": false, "name": "Intelligence", "tier": null, "why": "It is a general concept, not a person."},
+  {"guess": "International Mathematical Olympiad", "member": false, "name": "International Mathematical Olympiad", "tier": null, "why": "It is a mathematics competition, not a person."},
+  {"guess": "International Tennis Hall of Fame", "member": false, "name": "International Tennis Hall of Fame", "tier": null, "why": "It is a sports hall of fame and museum, not a person."},
+  {"guess": "International recognition of Taiwan", "member": false, "name": "International recognition of Taiwan", "tier": null, "why": "It is a geopolitical topic, not a person."},
+  {"guess": "Internment of Japanese Americans", "member": false, "name": "Internment of Japanese Americans", "tier": null, "why": "It is a historical event, not a person."},
+  {"guess": "Inventions and discoveries", "member": false, "name": "Inventions and discoveries", "tier": null, "why": "It is a general category, not a person."},
+  {"guess": "Iran", "member": false, "name": "Iran", "tier": null, "why": "It is a country, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1458 chars, stdout 3323 chars
+"why": "A country, not a named person."},
+  {"guess": "Jamaican", "member": false, "name": "Jamaican", "tier": "", "why": "A nationality or demonym, not a named person."},
+  {"guess": "Jamaican Japanese Jews Jordanian", "member": false, "name": "Jamaican Japanese Jews Jordanian", "tier": "", "why": "A list of nationalities and groups, not a named person."},
+  {"guess": "James Beard Foundation Award", "member": false, "name": "James Beard Foundation Award", "tier": "", "why": "A culinary award, not a person."},
+  {"guess": "Japan", "member": false, "name": "Japan", "tier": "", "why": "A country, not a named person."},
+  {"guess": "Japanese", "member": false, "name": "Japanese", "tier": "", "why": "A nationality or demonym, not a named person."},
+  {"guess": "Japanese American internment", "member": false, "name": "Japanese American internment", "tier": "", "why": "A historical event, not a named person."},
+  {"guess": "Japanese Baseball Hall of Fame", "member": false, "name": "Japanese Baseball Hall of Fame", "tier": "", "why": "A sports hall of fame, not a person."},
+  {"guess": "Japanese in Hawaii", "member": false, "name": "Japanese in Hawaii", "tier": "", "why": "A demographic group, not a named person."},
+  {"guess": "Japanese-American", "member": false, "name": "Japanese-American", "tier": "", "why": "A demographic term, not a named person."},
+  {"guess": "Jeopardy!", "member": false, "name": "Jeopardy!", "tier": "", "why": "A television game show, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1506 chars, stdout 3857 chars
+, "name": "Kanakanavu", "tier": "off-by-one", "why": "An Indigenous Taiwanese ethnic group and language, not a person."},
+  {"guess": "Kansas House of Representatives", "member": false, "name": "Kansas House of Representatives", "tier": "off-by-one", "why": "A state legislative body, not a person."},
+  {"guess": "Kaposi's sarcoma-associated herpesvirus", "member": false, "name": "Kaposi's sarcoma-associated herpesvirus", "tier": "off-by-one", "why": "A virus, not a person."},
+  {"guess": "Karen", "member": false, "name": "Karen", "tier": "off-by-one", "why": "An ethnic group or generic given name, not a specific computing pioneer."},
+  {"guess": "Kashubian", "member": false, "name": "Kashubian", "tier": "off-by-one", "why": "A West Slavic ethnic group and language, not a person."},
+  {"guess": "Kavalan", "member": false, "name": "Kavalan", "tier": "off-by-one", "why": "An Indigenous Taiwanese ethnic group and language, not a person."},
+  {"guess": "Kazakh", "member": false, "name": "Kazakh", "tier": "off-by-one", "why": "An ethnic group and language, not a person."},
+  {"guess": "Kazakhstan", "member": false, "name": "Kazakhstan", "tier": "off-by-one", "why": "A country in Central Asia, not a person."},
+  {"guess": "Kelis", "member": false, "name": "Kelis", "tier": "off-by-one", "why": "An American singer-songwriter, not a computing pioneer."},
+  {"guess": "Kenya", "member": false, "name": "Kenya", "tier": "off-by-one", "why": "A country in East Africa, not a person."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1434 chars, stdout 3705 chars
+, and language, not a person."},
+  {"guess": "Kyrgyzstan", "member": false, "name": "Kyrgyzstan", "tier": "off-by-one", "why": "A country in Central Asia, not a person."},
+  {"guess": "Kyung J. Kwon-Chung", "member": false, "name": "Kyung J. Kwon-Chung", "tier": "off-by-one", "why": "A Korean-American mycologist and microbiologist, not a computing pioneer."},
+  {"guess": "LGBT", "member": false, "name": "LGBT", "tier": "off-by-one", "why": "An acronym for a community, not a person."},
+  {"guess": "LPGA", "member": false, "name": "LPGA", "tier": "off-by-one", "why": "A professional golf organization, not a person."},
+  {"guess": "LTC", "member": false, "name": "LTC", "tier": "off-by-one", "why": "An acronym, not a named computing pioneer."},
+  {"guess": "Laguna Woods church shooting", "member": false, "name": "Laguna Woods church shooting", "tier": "off-by-one", "why": "A historical event, not a person."},
+  {"guess": "Lakes", "member": false, "name": "Lakes", "tier": "off-by-one", "why": "A geographic feature, not a person."},
+  {"guess": "Language and overseas Chinese communities", "member": false, "name": "Language and overseas Chinese communities", "tier": "off-by-one", "why": "A topic rather than a person."},
+  {"guess": "Laos", "member": false, "name": "Laos", "tier": "off-by-one", "why": "A country in Southeast Asia, not a person."},
+  {"guess": "Laotian", "member": false, "name": "Laotian", "tier": "off-by-one", "why": "A nationality and demonym, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1494 chars, stdout 3604 chars
+tenant Governor of Delaware", "member": false, "name": "Lieutenant Governor of Delaware", "tier": "heisenbug", "why": "A political office, not a person."},
+  {"guess": "Lieutenant Governor of Guam", "member": false, "name": "Lieutenant Governor of Guam", "tier": "heisenbug", "why": "A political office, not a person."},
+  {"guess": "Lieutenant Governor of Hawaii", "member": false, "name": "Lieutenant Governor of Hawaii", "tier": "heisenbug", "why": "A political office, not a person."},
+  {"guess": "Life360", "member": false, "name": "Life360", "tier": "heisenbug", "why": "A location-sharing company and app, not a person."},
+  {"guess": "Lime", "member": false, "name": "Lime", "tier": "heisenbug", "why": "A micromobility company or fruit, not a person."},
+  {"guess": "Ling Qi", "member": false, "name": "Ling Qi", "tier": "heisenbug", "why": "Not a notable Asian American or Pacific Islander computing pioneer."},
+  {"guess": "LinkExchange", "member": false, "name": "LinkExchange", "tier": "heisenbug", "why": "An internet advertising network, not a person."},
+  {"guess": "LinkedIn", "member": false, "name": "LinkedIn", "tier": "heisenbug", "why": "A professional networking platform and company, not a person."},
+  {"guess": "Linksys", "member": false, "name": "Linksys", "tier": "heisenbug", "why": "A networking hardware company, not a person."},
+  {"guess": "List", "member": false, "name": "List", "tier": "heisenbug", "why": "A generic word or data structure, not a person."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1947 chars, stdout 5270 chars
+an Americans", "tier": null, "why": "This is a Wikipedia list article title, not an individual computing pioneer."},
+  {"guess": "List of Taiwanese Americans", "member": false, "name": "List of Taiwanese Americans", "tier": null, "why": "This is a Wikipedia list article title, not an individual computing pioneer."},
+  {"guess": "List of Vietnamese Americans", "member": false, "name": "List of Vietnamese Americans", "tier": null, "why": "This is a Wikipedia list article title, not an individual computing pioneer."},
+  {"guess": "List of administrative divisions", "member": false, "name": "List of administrative divisions", "tier": null, "why": "This is a Wikipedia list article title, not an individual computing pioneer."},
+  {"guess": "List of foreign politicians of Chinese descent", "member": false, "name": "List of foreign politicians of Chinese descent", "tier": null, "why": "This is a Wikipedia list article title, not an individual computing pioneer."},
+  {"guess": "List of heads of state and government of Chinese descent", "member": false, "name": "List of heads of state and government of Chinese descent", "tier": null, "why": "This is a Wikipedia list article title, not an individual computing pioneer."},
+  {"guess": "List of naturalised Olympic table tennis players from China", "member": false, "name": "List of naturalised Olympic table tennis players from China", "tier": null, "why": "This is a Wikipedia list article title, not an individual computing pioneer."}
+]
+```
+
+
+--- gemini call, 11s, exit 0, prompt 1421 chars, stdout 3736 chars
+a person."},
+  {"guess": "Lynja", "member": false, "name": "Lynja", "tier": "off-by-one", "why": "An internet chef and content creator (Lynn Yamada Davis), not a computing pioneer."},
+  {"guess": "MADtv", "member": false, "name": "MADtv", "tier": "off-by-one", "why": "A sketch comedy television show, not a person."},
+  {"guess": "MIS", "member": false, "name": "MIS", "tier": "off-by-one", "why": "An abbreviation for Management Information Systems, not a person."},
+  {"guess": "MIT", "member": false, "name": "MIT", "tier": "off-by-one", "why": "A university (Massachusetts Institute of Technology), not a person."},
+  {"guess": "MSNBC", "member": false, "name": "MSNBC", "tier": "off-by-one", "why": "A television news network, not a person."},
+  {"guess": "MSS", "member": false, "name": "MSS", "tier": "off-by-one", "why": "An abbreviation (such as Maximum Segment Size), not a person."},
+  {"guess": "MVP", "member": false, "name": "MVP", "tier": "off-by-one", "why": "An abbreviation (such as Minimum Viable Product), not a person."},
+  {"guess": "Maangchi", "member": false, "name": "Maangchi", "tier": "off-by-one", "why": "A Korean American YouTuber and cookbook author (Emily Kim), not a computing pioneer."},
+  {"guess": "Macanese", "member": false, "name": "Macanese", "tier": "off-by-one", "why": "A demonym and language, not a person."},
+  {"guess": "Macedonian", "member": false, "name": "Macedonian", "tier": "off-by-one", "why": "A nationality and language, not a person."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1421 chars, stdout 3150 chars
+."},
+  {"guess": "Mandarin", "member": false, "name": "Mandarin", "tier": "", "why": "A language, not a person."},
+  {"guess": "Manhattan", "member": false, "name": "Manhattan", "tier": "", "why": "A borough of New York City, not a person."},
+  {"guess": "Manx", "member": false, "name": "Manx", "tier": "", "why": "A nationality or language, not a person."},
+  {"guess": "Mark L. Polansky", "member": false, "name": "Mark L. Polansky", "tier": "", "why": "A NASA astronaut, not an AAPI computing pioneer."},
+  {"guess": "Marshallese", "member": false, "name": "Marshallese", "tier": "", "why": "A nationality or language, not a person."},
+  {"guess": "Marvel", "member": false, "name": "Marvel", "tier": "", "why": "An entertainment company, not a person."},
+  {"guess": "Marvell Technology Group", "member": false, "name": "Marvell Technology Group", "tier": "", "why": "A semiconductor company, not a person."},
+  {"guess": "Maryland", "member": false, "name": "Maryland", "tier": "", "why": "A U.S. state, not a person."},
+  {"guess": "Maryland Department of Labor", "member": false, "name": "Maryland Department of Labor", "tier": "", "why": "A government agency, not a person."},
+  {"guess": "Maryland House of Delegates", "member": false, "name": "Maryland House of Delegates", "tier": "", "why": "A legislative body, not a person."},
+  {"guess": "Maryland Secretary of State", "member": false, "name": "Maryland Secretary of State", "tier": "", "why": "A government office, not a person."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1553 chars, stdout 3531 chars
+", "tier": "", "why": "An ethnic group term, not a person."},
+  {"guess": "Member of the Legislative Yuan", "member": false, "name": "Member of the Legislative Yuan", "tier": "", "why": "A political office title, not a specific person."},
+  {"guess": "Merkel cell polyomavirus", "member": false, "name": "Merkel cell polyomavirus", "tier": "", "why": "A virus, not a person."},
+  {"guess": "Metallica", "member": false, "name": "Metallica", "tier": "", "why": "A heavy metal band, not a person."},
+  {"guess": "Methodology", "member": false, "name": "Methodology", "tier": "", "why": "A general concept, not a person."},
+  {"guess": "Mexican", "member": false, "name": "Mexican", "tier": "", "why": "A nationality or demonym, not a person."},
+  {"guess": "Mexico", "member": false, "name": "Mexico", "tier": "", "why": "A country, not a person."},
+  {"guess": "Michigan", "member": false, "name": "Michigan", "tier": "", "why": "A U.S. state, not a person."},
+  {"guess": "Micronesian", "member": false, "name": "Micronesian", "tier": "", "why": "A regional or ethnic demonym, not a person."},
+  {"guess": "Microsoft", "member": false, "name": "Microsoft", "tier": "", "why": "A technology company, not a person."},
+  {"guess": "Mien", "member": false, "name": "Mien", "tier": "", "why": "An ethnic group and language, not a person."},
+  {"guess": "Mighty Morphin Power Rangers", "member": false, "name": "Mighty Morphin Power Rangers", "tier": "", "why": "A television series, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1578 chars, stdout 3793 chars
+  {"guess": "Moroccan", "member": false, "name": "Moroccan", "tier": "off-by-one", "why": "A nationality/demonym, not a person."},
+  {"guess": "Morocco", "member": false, "name": "Morocco", "tier": "off-by-one", "why": "A country, not a person."},
+  {"guess": "Most Diverse Computer Science Programs for 2022", "member": false, "name": "Most Diverse Computer Science Programs for 2022", "tier": "off-by-one", "why": "A ranking/article title, not a person."},
+  {"guess": "Most Influential Women in Computer Science", "member": false, "name": "Most Influential Women in Computer Science", "tier": "off-by-one", "why": "A list/article title, not a specific person."},
+  {"guess": "Motocross", "member": false, "name": "Motocross", "tier": "off-by-one", "why": "A motorsport, not a person."},
+  {"guess": "Motorola", "member": false, "name": "Motorola", "tier": "off-by-one", "why": "A technology company, not a person."},
+  {"guess": "Mountains", "member": false, "name": "Mountains", "tier": "off-by-one", "why": "A geographical feature, not a person."},
+  {"guess": "Mozambique", "member": false, "name": "Mozambique", "tier": "off-by-one", "why": "A country, not a person."},
+  {"guess": "Mulan", "member": false, "name": "Mulan", "tier": "off-by-one", "why": "A legendary/fictional character, not a real computing pioneer."},
+  {"guess": "Multiracial Americans", "member": false, "name": "Multiracial Americans", "tier": "off-by-one", "why": "A demographic group, not an individual person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1419 chars, stdout 3463 chars
+se, "name": "NVIDIA", "tier": "heisenbug", "why": "A technology company, not a person."},
+  {"guess": "NY", "member": false, "name": "NY", "tier": "heisenbug", "why": "An abbreviation for New York, not a person."},
+  {"guess": "NYU", "member": false, "name": "NYU", "tier": "heisenbug", "why": "A university, not a person."},
+  {"guess": "Name", "member": false, "name": "Name", "tier": "heisenbug", "why": "A common noun, not a person."},
+  {"guess": "Namibia", "member": false, "name": "Namibia", "tier": "heisenbug", "why": "A country, not a person."},
+  {"guess": "Nanosys", "member": false, "name": "Nanosys", "tier": "heisenbug", "why": "A nanotechnology company, not a person."},
+  {"guess": "NantHealth", "member": false, "name": "NantHealth", "tier": "heisenbug", "why": "A healthcare technology company, not a person."},
+  {"guess": "Narinder Singh Kapany", "member": false, "name": "Narinder Singh Kapany", "tier": "heisenbug", "why": "An Indian-American physicist known for fiber optics rather than computing."},
+  {"guess": "Nathalie de Leon", "member": false, "name": "Nathalie de Leon", "tier": "heisenbug", "why": "A contemporary quantum physicist rather than a computing pioneer."},
+  {"guess": "National", "member": false, "name": "National", "tier": "heisenbug", "why": "An adjective, not a person."},
+  {"guess": "National Academy of Sciences", "member": false, "name": "National Academy of Sciences", "tier": "heisenbug", "why": "A scientific organization, not a person."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1729 chars, stdout 3725 chars
+{"guess": "Ne-Yo", "member": false, "name": "Ne-Yo", "tier": "", "why": "A musician, not a computing pioneer."},
+  {"guess": "Nepalese", "member": false, "name": "Nepalese", "tier": "", "why": "A nationality or ethnic group, not a person."},
+  {"guess": "NerdWallet", "member": false, "name": "NerdWallet", "tier": "", "why": "A financial company, not a person."},
+  {"guess": "Nergis Mavalvala", "member": false, "name": "Nergis Mavalvala", "tier": "", "why": "An astrophysicist known for gravitational-wave research, not a computing pioneer."},
+  {"guess": "NetApp", "member": false, "name": "NetApp", "tier": "", "why": "A technology company, not a person."},
+  {"guess": "NetScreen", "member": false, "name": "NetScreen", "tier": "", "why": "A network security company/product, not a person."},
+  {"guess": "Netherlands", "member": false, "name": "Netherlands", "tier": "", "why": "A country, not a person."},
+  {"guess": "Nevada", "member": false, "name": "Nevada", "tier": "", "why": "A U.S. state, not a person."},
+  {"guess": "New Jersey General Assembly", "member": false, "name": "New Jersey General Assembly", "tier": "", "why": "A legislative body, not a person."},
+  {"guess": "New York City Comptroller", "member": false, "name": "New York City Comptroller", "tier": "", "why": "A municipal office, not a person."},
+  {"guess": "New York City Police Department", "member": false, "name": "New York City Police Department", "tier": "", "why": "A police department, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1467 chars, stdout 3357 chars
+
+  {"guess": "Nobel Prize in Physiology or Medicine", "member": false, "name": "Nobel Prize in Physiology or Medicine", "tier": "", "why": "An award, not a person in computing."},
+  {"guess": "Nokia", "member": false, "name": "Nokia", "tier": "", "why": "A technology company, not a person."},
+  {"guess": "North", "member": false, "name": "North", "tier": "", "why": "A direction, not a person in computing."},
+  {"guess": "Northern", "member": false, "name": "Northern", "tier": "", "why": "An adjective, not a person in computing."},
+  {"guess": "Norwegian", "member": false, "name": "Norwegian", "tier": "", "why": "A nationality or language, not a person."},
+  {"guess": "Nuevomexicano", "member": false, "name": "Nuevomexicano", "tier": "", "why": "A cultural/ethnic group, not a person."},
+  {"guess": "Numbers", "member": false, "name": "Numbers", "tier": "", "why": "A word or spreadsheet app, not a person."},
+  {"guess": "Nvidia", "member": false, "name": "Nvidia", "tier": "", "why": "A technology company, not a person."},
+  {"guess": "Nymphia", "member": false, "name": "Nymphia", "tier": "", "why": "Refers to drag performer Nymphia Wind, not a computing pioneer."},
+  {"guess": "Nymphia Wind- Winner of RuPaul's drag race", "member": false, "name": "Nymphia Wind- Winner of RuPaul's drag race", "tier": "", "why": "A drag performer, not a computing pioneer."},
+  {"guess": "O.A.R", "member": false, "name": "O.A.R", "tier": "", "why": "A rock band, not a person in computing."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1586 chars, stdout 3649 chars
+itting diode", "member": false, "name": "Organic light-emitting diode", "tier": null, "why": "A display technology, not a person."},
+  {"guess": "Organic solar cell", "member": false, "name": "Organic solar cell", "tier": null, "why": "A photovoltaic technology, not a person."},
+  {"guess": "Organizations", "member": false, "name": "Organizations", "tier": null, "why": "A generic plural noun, not a person."},
+  {"guess": "Organizations for Asian American Students and Professionals", "member": false, "name": "Organizations for Asian American Students and Professionals", "tier": null, "why": "A category of organizations, not an individual person."},
+  {"guess": "Oscar", "member": false, "name": "Oscar", "tier": null, "why": "A generic given name or award, not a specific computing pioneer."},
+  {"guess": "Other", "member": false, "name": "Other", "tier": null, "why": "A generic word, not a person."},
+  {"guess": "Others", "member": false, "name": "Others", "tier": null, "why": "A generic word, not a person."},
+  {"guess": "Outline", "member": false, "name": "Outline", "tier": null, "why": "A generic noun or software name, not a person."},
+  {"guess": "Overseas Chinese Affairs Office", "member": false, "name": "Overseas Chinese Affairs Office", "tier": null, "why": "A government agency, not a person."},
+  {"guess": "Overseas Chinese History Museum of China", "member": false, "name": "Overseas Chinese History Museum of China", "tier": null, "why": "A museum, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1478 chars, stdout 3548 chars
+."},
+  {"guess": "Panamanian", "member": false, "name": "Panamanian", "tier": "heisenbug", "why": "A nationality or demonym, not a person."},
+  {"guess": "Panthay", "member": false, "name": "Panthay", "tier": "heisenbug", "why": "An ethnic group, not a person."},
+  {"guess": "Paperdoll", "member": false, "name": "Paperdoll", "tier": "heisenbug", "why": "A generic term, not a computing pioneer."},
+  {"guess": "Papuan", "member": false, "name": "Papuan", "tier": "heisenbug", "why": "A nationality or ethnic group, not a person."},
+  {"guess": "Paraguayan", "member": false, "name": "Paraguayan", "tier": "heisenbug", "why": "A nationality or demonym, not a person."},
+  {"guess": "Paris", "member": false, "name": "Paris", "tier": "heisenbug", "why": "A city, not a person."},
+  {"guess": "Parliament", "member": false, "name": "Parliament", "tier": "heisenbug", "why": "A legislative body, not a person."},
+  {"guess": "Parsons School of Design", "member": false, "name": "Parsons School of Design", "tier": "heisenbug", "why": "An art and design school, not a person."},
+  {"guess": "Pashtun", "member": false, "name": "Pashtun", "tier": "heisenbug", "why": "An ethnic group, not a person."},
+  {"guess": "Pashu", "member": false, "name": "Pashu", "tier": "heisenbug", "why": "Not a known Asian American or Pacific Islander computing pioneer."},
+  {"guess": "Pearl Mitsu Sonoda", "member": false, "name": "Pearl Mitsu Sonoda", "tier": "heisenbug", "why": "Not a known computing pioneer."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1495 chars, stdout 3776 chars
+ is a frozen yogurt restaurant chain, not a person."},
+  {"guess": "Pinterest", "member": false, "name": "Pinterest", "tier": "heisenbug", "why": "It is a social media platform and company, not a person."},
+  {"guess": "Pittsburgh", "member": false, "name": "Pittsburgh", "tier": "heisenbug", "why": "It is a city, not a person."},
+  {"guess": "Pittsburgh Squirrel Hill", "member": false, "name": "Pittsburgh Squirrel Hill", "tier": "heisenbug", "why": "It is a neighborhood in Pittsburgh, not a person."},
+  {"guess": "Polish", "member": false, "name": "Polish", "tier": "heisenbug", "why": "It is a nationality or language, not a person."},
+  {"guess": "Political status of Taiwan", "member": false, "name": "Political status of Taiwan", "tier": "heisenbug", "why": "It is a geopolitical topic, not a person."},
+  {"guess": "Politics", "member": false, "name": "Politics", "tier": "heisenbug", "why": "It is a field of governance and debate, not a person."},
+  {"guess": "Poreotics", "member": false, "name": "Poreotics", "tier": "heisenbug", "why": "It is an American dance crew, not a computing pioneer."},
+  {"guess": "Portal", "member": false, "name": "Portal", "tier": "heisenbug", "why": "It is a video game or general term, not a person."},
+  {"guess": "Portland", "member": false, "name": "Portland", "tier": "heisenbug", "why": "It is a city, not a person."},
+  {"guess": "Portugal", "member": false, "name": "Portugal", "tier": "heisenbug", "why": "It is a country, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1453 chars, stdout 3691 chars
+ {"guess": "Puyuma", "member": false, "name": "Puyuma", "tier": "off-by-one", "why": "An indigenous people of Taiwan, not an individual computing pioneer."},
+  {"guess": "Qiaoxiang", "member": false, "name": "Qiaoxiang", "tier": "off-by-one", "why": "A term for ancestral hometowns of overseas Chinese, not a person."},
+  {"guess": "Qualcomm", "member": false, "name": "Qualcomm", "tier": "off-by-one", "why": "A semiconductor and telecommunications company, not a person."},
+  {"guess": "Quantum Hall effect", "member": false, "name": "Quantum Hall effect", "tier": "off-by-one", "why": "A quantum-mechanical physics phenomenon, not a person."},
+  {"guess": "Queens", "member": false, "name": "Queens", "tier": "off-by-one", "why": "A borough of New York City, not a person."},
+  {"guess": "Quincy", "member": false, "name": "Quincy", "tier": "off-by-one", "why": "A city or given name, not a specific computing pioneer."},
+  {"guess": "Quora", "member": false, "name": "Quora", "tier": "off-by-one", "why": "A question-and-answer website, not a person."},
+  {"guess": "R&B", "member": false, "name": "R&B", "tier": "off-by-one", "why": "A music genre, not a person."},
+  {"guess": "Ramamurti Shankar", "member": false, "name": "Ramamurti Shankar", "tier": "off-by-one", "why": "An Indian-American theoretical physicist, not a computing pioneer."},
+  {"guess": "Rambo", "member": false, "name": "Rambo", "tier": "off-by-one", "why": "A fictional character and film franchise, not a real person."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1483 chars, stdout 4088 chars
+"off-by-one", "why": "This is a list of ethnic groups and nationalities, not a person."},
+  {"guess": "Romania", "member": false, "name": "Romania", "tier": "off-by-one", "why": "Romania is a country, not a person."},
+  {"guess": "Romanian", "member": false, "name": "Romanian", "tier": "off-by-one", "why": "Romanian is a nationality and language, not a person."},
+  {"guess": "Royal Society of Chemistry", "member": false, "name": "Royal Society of Chemistry", "tier": "off-by-one", "why": "The Royal Society of Chemistry is a learned society, not a person."},
+  {"guess": "RuPaul's", "member": false, "name": "RuPaul's", "tier": "off-by-one", "why": "RuPaul's is a partial title, not an Asian American or Pacific Islander computing pioneer."},
+  {"guess": "RuPaul's Drag Race season 16", "member": false, "name": "RuPaul's Drag Race season 16", "tier": "off-by-one", "why": "RuPaul's Drag Race season 16 is a television season, not a person."},
+  {"guess": "Rugrats", "member": false, "name": "Rugrats", "tier": "off-by-one", "why": "Rugrats is an animated television series, not a person."},
+  {"guess": "Rukai", "member": false, "name": "Rukai", "tier": "off-by-one", "why": "Rukai refers to an indigenous people of Taiwan, not a person."},
+  {"guess": "Runt", "member": false, "name": "Runt", "tier": "off-by-one", "why": "Runt is a generic word, not a person."},
+  {"guess": "Russia", "member": false, "name": "Russia", "tier": "off-by-one", "why": "Russia is a country, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1355 chars, stdout 3449 chars
+"tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-122", "member": false, "name": "STS-122", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-127", "member": false, "name": "STS-127", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-34", "member": false, "name": "STS-34", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-46", "member": false, "name": "STS-46", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-50", "member": false, "name": "STS-50", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-51-B", "member": false, "name": "STS-51-B", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-51-C", "member": false, "name": "STS-51-C", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-51-L", "member": false, "name": "STS-51-L", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-60", "member": false, "name": "STS-60", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-61-C", "member": false, "name": "STS-61-C", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."},
+  {"guess": "STS-65", "member": false, "name": "STS-65", "tier": "heisenbug", "why": "A Space Shuttle mission, not a person."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1491 chars, stdout 3828 chars
+ C. C. Ting", "tier": "", "why": "Samuel C. C. Ting is a Nobel-winning particle physicist, not a computing pioneer."},
+  {"guess": "Samuel Chao Chung Ting", "member": false, "name": "Samuel Chao Chung Ting", "tier": "", "why": "Samuel Chao Chung Ting is a Nobel-winning particle physicist, not a computing pioneer."},
+  {"guess": "San Antonio City Council", "member": false, "name": "San Antonio City Council", "tier": "", "why": "San Antonio City Council is a municipal governing body, not a person."},
+  {"guess": "San Antonio City Councilor", "member": false, "name": "San Antonio City Councilor", "tier": "", "why": "San Antonio City Councilor is a political office, not a named person."},
+  {"guess": "San Francisco Bay San Francisco Chinatown", "member": false, "name": "San Francisco Bay San Francisco Chinatown", "tier": "", "why": "These are geographic locations, not a person."},
+  {"guess": "San Francisco Board of Supervisors", "member": false, "name": "San Francisco Board of Supervisors", "tier": "", "why": "San Francisco Board of Supervisors is a municipal governing body, not a person."},
+  {"guess": "San Francisco Police Department", "member": false, "name": "San Francisco Police Department", "tier": "", "why": "San Francisco Police Department is a law enforcement agency, not a person."},
+  {"guess": "San Francisco riot of 1877", "member": false, "name": "San Francisco riot of 1877", "tier": "", "why": "The San Francisco riot of 1877 is a historical event, not a person."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1465 chars, stdout 3866 chars
+tical office, not a person."},
+  {"guess": "Secretary of Veterans Affairs", "member": false, "name": "Secretary of Veterans Affairs", "tier": "off-by-one", "why": "Secretary of Veterans Affairs is a political office, not a person."},
+  {"guess": "Secretary-General", "member": false, "name": "Secretary-General", "tier": "off-by-one", "why": "Secretary-General is a title, not a person."},
+  {"guess": "Secularism", "member": false, "name": "Secularism", "tier": "off-by-one", "why": "Secularism is a philosophical concept, not a person."},
+  {"guess": "Sedition", "member": false, "name": "Sedition", "tier": "off-by-one", "why": "Sedition is a legal term, not a person."},
+  {"guess": "See All", "member": false, "name": "See All", "tier": "off-by-one", "why": "See All is a UI phrase, not a person."},
+  {"guess": "Seediq", "member": false, "name": "Seediq", "tier": "off-by-one", "why": "Seediq is an indigenous ethnic group of Taiwan, not a person."},
+  {"guess": "Selfie", "member": false, "name": "Selfie", "tier": "off-by-one", "why": "Selfie is a type of photograph, not a person."},
+  {"guess": "Senegal", "member": false, "name": "Senegal", "tier": "off-by-one", "why": "Senegal is a country, not a person."},
+  {"guess": "Senegalese", "member": false, "name": "Senegalese", "tier": "off-by-one", "why": "Senegalese is a nationality/demonym, not a person."},
+  {"guess": "Serbia", "member": false, "name": "Serbia", "tier": "off-by-one", "why": "Serbia is a country, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1458 chars, stdout 3977 chars
+e", "member": false, "name": "Singapore", "tier": "off-by-one", "why": "A sovereign island city-state in Southeast Asia, not a person."},
+  {"guess": "Singapore Chinese nationals", "member": false, "name": "Singapore Chinese nationals", "tier": "off-by-one", "why": "A demographic group, not a specific person."},
+  {"guess": "Singaporean", "member": false, "name": "Singaporean", "tier": "off-by-one", "why": "A demonym for people from Singapore, not a person."},
+  {"guess": "Singers", "member": false, "name": "Singers", "tier": "off-by-one", "why": "A plural noun for vocalists, not a specific person."},
+  {"guess": "Sinitic", "member": false, "name": "Sinitic", "tier": "off-by-one", "why": "A branch of the Sino-Tibetan language family, not a person."},
+  {"guess": "Sino-Native", "member": false, "name": "Sino-Native", "tier": "off-by-one", "why": "A cultural or linguistic classification, not a person."},
+  {"guess": "Sitemap", "member": false, "name": "Sitemap", "tier": "off-by-one", "why": "A file or page listing a website's URLs, not a person."},
+  {"guess": "Slovak", "member": false, "name": "Slovak", "tier": "off-by-one", "why": "A nationality and Slavic language, not a person."},
+  {"guess": "Slovene", "member": false, "name": "Slovene", "tier": "off-by-one", "why": "A nationality and South Slavic language, not a person."},
+  {"guess": "Smoking", "member": false, "name": "Smoking", "tier": "off-by-one", "why": "An activity or food-preparation method, not a person."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1596 chars, stdout 3623 chars
+ "Southeast", "member": false, "name": "Southeast", "tier": "", "why": "A direction or region, not a person."},
+  {"guess": "Southern", "member": false, "name": "Southern", "tier": "", "why": "An adjective or region, not a person."},
+  {"guess": "Southern District of California", "member": false, "name": "Southern District of California", "tier": "", "why": "A U.S. federal judicial district, not a person."},
+  {"guess": "Space Shuttle Challenger", "member": false, "name": "Space Shuttle Challenger", "tier": "", "why": "A NASA spacecraft, not a person."},
+  {"guess": "Space Shuttle Columbia", "member": false, "name": "Space Shuttle Columbia", "tier": "", "why": "A NASA spacecraft, not a person."},
+  {"guess": "Spain", "member": false, "name": "Spain", "tier": "", "why": "A country, not a person."},
+  {"guess": "Spanish", "member": false, "name": "Spanish", "tier": "", "why": "A language or nationality, not a person."},
+  {"guess": "Special non-state-to-state relations", "member": false, "name": "Special non-state-to-state relations", "tier": "", "why": "A diplomatic concept, not a person."},
+  {"guess": "Spider-Man", "member": false, "name": "Spider-Man", "tier": "", "why": "A fictional comic book character, not a real person."},
+  {"guess": "Spokane", "member": false, "name": "Spokane", "tier": "", "why": "A city in Washington, not a person."},
+  {"guess": "Sports", "member": false, "name": "Sports", "tier": "", "why": "A general category of activities, not a person."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1530 chars, stdout 4006 chars
+eral of the United States is a government office, not a person."},
+  {"guess": "Suriname", "member": false, "name": "Suriname", "tier": "off-by-one", "why": "Suriname is a country, not a person."},
+  {"guess": "Surinamese", "member": false, "name": "Surinamese", "tier": "off-by-one", "why": "Surinamese is a nationality, not a person."},
+  {"guess": "Survivor", "member": false, "name": "Survivor", "tier": "off-by-one", "why": "Survivor is a television series or common noun, not a person."},
+  {"guess": "Sweden", "member": false, "name": "Sweden", "tier": "off-by-one", "why": "Sweden is a country, not a person."},
+  {"guess": "Swedish", "member": false, "name": "Swedish", "tier": "off-by-one", "why": "Swedish is a nationality and language, not a person."},
+  {"guess": "Swiss", "member": false, "name": "Swiss", "tier": "off-by-one", "why": "Swiss is a nationality, not a person."},
+  {"guess": "Sybase", "member": false, "name": "Sybase", "tier": "off-by-one", "why": "Sybase is a software company, not a person."},
+  {"guess": "Symphony Technology Group", "member": false, "name": "Symphony Technology Group", "tier": "off-by-one", "why": "Symphony Technology Group is a private equity firm, not a person."},
+  {"guess": "Synnex", "member": false, "name": "Synnex", "tier": "off-by-one", "why": "Synnex is an IT distribution company, not a person."},
+  {"guess": "Syntel", "member": false, "name": "Syntel", "tier": "off-by-one", "why": "Syntel is an IT services company, not a person."}
+]
+
+
+--- gemini call, 16s, exit 0, prompt 1529 chars, stdout 3686 chars
+", "why": "A list article title, not a person."},
+  {"guess": "Taiwanese television history", "member": false, "name": "Taiwanese television history", "tier": "heisenbug", "why": "A historical topic, not a person."},
+  {"guess": "Tajik", "member": false, "name": "Tajik", "tier": "heisenbug", "why": "An ethnic group or nationality, not a person."},
+  {"guess": "Takashi Hoshizaki", "member": false, "name": "Takashi Hoshizaki", "tier": "heisenbug", "why": "A Japanese American botanist and space biologist, not a computing pioneer."},
+  {"guess": "Tallahassee", "member": false, "name": "Tallahassee", "tier": "heisenbug", "why": "A city in Florida, not a person."},
+  {"guess": "Tamil", "member": false, "name": "Tamil", "tier": "heisenbug", "why": "An ethnic group and language, not a person."},
+  {"guess": "Tammy", "member": false, "name": "Tammy", "tier": "heisenbug", "why": "A given name, not a specific notable computing pioneer."},
+  {"guess": "Tanzania", "member": false, "name": "Tanzania", "tier": "heisenbug", "why": "A country, not a person."},
+  {"guess": "Tanzanian", "member": false, "name": "Tanzanian", "tier": "heisenbug", "why": "A nationality or demonym, not a person."},
+  {"guess": "Taxation", "member": false, "name": "Taxation", "tier": "heisenbug", "why": "An economic concept, not a person."},
+  {"guess": "Taylor Gun-Jin Wang", "member": false, "name": "Taylor Gun-Jin Wang", "tier": "heisenbug", "why": "A physicist and NASA astronaut, not a computing pioneer."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1555 chars, stdout 4178 chars
+ancial Services Group", "tier": "heisenbug", "why": "The Hartford Financial Services Group is a financial services company, not a person."},
+  {"guess": "The People I've Slept With", "member": false, "name": "The People I've Slept With", "tier": "heisenbug", "why": "The People I've Slept With is a film, not a person."},
+  {"guess": "TheMuslimGuy", "member": false, "name": "TheMuslimGuy", "tier": "heisenbug", "why": "TheMuslimGuy is not a notable Asian American or Pacific Islander computing pioneer."},
+  {"guess": "Theater", "member": false, "name": "Theater", "tier": "heisenbug", "why": "Theater is an art form and venue, not a person."},
+  {"guess": "This list may not reflect recent changes", "member": false, "name": "This list may not reflect recent changes", "tier": "heisenbug", "why": "This is a Wikipedia maintenance notice, not a person."},
+  {"guess": "Tiananmen Square protests of 1989", "member": false, "name": "Tiananmen Square protests of 1989", "tier": "heisenbug", "why": "The Tiananmen Square protests of 1989 are a historical event, not a person."},
+  {"guess": "Tibetan", "member": false, "name": "Tibetan", "tier": "heisenbug", "why": "Tibetan is a language and ethnic group, not a person."},
+  {"guess": "Time", "member": false, "name": "Time", "tier": "heisenbug", "why": "Time is a concept or magazine, not a person."},
+  {"guess": "Timeline", "member": false, "name": "Timeline", "tier": "heisenbug", "why": "Timeline is a chronological display, not a person."}
+]
+```
+
+
+--- gemini call, 18s, exit 0, prompt 1441 chars, stdout 3725 chars
+", "tier": "off-by-one", "why": "A geopolitical concept, not a person."},
+  {"guess": "Transnational repression by China", "member": false, "name": "Transnational repression by China", "tier": "off-by-one", "why": "A geopolitical concept, not a person."},
+  {"guess": "Transportation", "member": false, "name": "Transportation", "tier": "off-by-one", "why": "A common English word, not a person."},
+  {"guess": "Triad", "member": false, "name": "Triad", "tier": "off-by-one", "why": "A common word or organized crime term, not a person."},
+  {"guess": "Triads", "member": false, "name": "Triads", "tier": "off-by-one", "why": "A plural noun, not a person."},
+  {"guess": "Trinh Xuan Thuan", "member": false, "name": "Trinh Xuan Thuan", "tier": "off-by-one", "why": "A Vietnamese-American astrophysicist, not a computing pioneer."},
+  {"guess": "Trinidadian and Tobagonian", "member": false, "name": "Trinidadian and Tobagonian", "tier": "off-by-one", "why": "A demonym, not a named person."},
+  {"guess": "Trivium", "member": false, "name": "Trivium", "tier": "off-by-one", "why": "A stream cipher or classical curriculum term, not a person."},
+  {"guess": "Tsou", "member": false, "name": "Tsou", "tier": "off-by-one", "why": "A surname and indigenous group in Taiwan, not a specific named computing pioneer."},
+  {"guess": "Tu Chen", "member": false, "name": "Tu Chen", "tier": "off-by-one", "why": "A materials scientist and hard-drive media executive rather than a notable computing pioneer."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 1718 chars, stdout 3978 chars
+, "name": "USC", "tier": "heisenbug", "why": "A university, not a person."},
+  {"guess": "Uganda", "member": false, "name": "Uganda", "tier": "heisenbug", "why": "A country, not a person."},
+  {"guess": "Ugandan", "member": false, "name": "Ugandan", "tier": "heisenbug", "why": "A nationality or demonym, not a person."},
+  {"guess": "Ugandan Ukrainian Uruguayan Uzbek Uyghur", "member": false, "name": "Ugandan Ukrainian Uruguayan Uzbek Uyghur", "tier": "heisenbug", "why": "A list of nationalities and ethnic groups, not a person."},
+  {"guess": "Ukrainian", "member": false, "name": "Ukrainian", "tier": "heisenbug", "why": "A nationality or language, not a person."},
+  {"guess": "Unbreakable Kimmy Schmidt", "member": false, "name": "Unbreakable Kimmy Schmidt", "tier": "heisenbug", "why": "A television series, not a person."},
+  {"guess": "Uncategorized Best Online Coding Bootcamps August 6", "member": false, "name": "Uncategorized Best Online Coding Bootcamps August 6", "tier": "heisenbug", "why": "A blog post title or snippet, not a person."},
+  {"guess": "Under Secretary of Defense for Personnel and Readiness", "member": false, "name": "Under Secretary of Defense for Personnel and Readiness", "tier": "heisenbug", "why": "A government office, not a person."},
+  {"guess": "Under Secretary of Defense for Research and Engineering", "member": false, "name": "Under Secretary of Defense for Research and Engineering", "tier": "heisenbug", "why": "A government office, not a person."}
+]
+
+
+--- gemini call, 14s, exit 0, prompt 2031 chars, stdout 5320 chars
+my is a military academy, not a person."},
+  {"guess": "United States Pacific Command", "member": false, "name": "United States Pacific Command", "tier": "", "why": "United States Pacific Command is a military command, not a person."},
+  {"guess": "United States Secretary of Commerce", "member": false, "name": "United States Secretary of Commerce", "tier": "", "why": "United States Secretary of Commerce is a cabinet office, not a person."},
+  {"guess": "United States Secretary of Energy", "member": false, "name": "United States Secretary of Energy", "tier": "", "why": "United States Secretary of Energy is a cabinet office, not a person."},
+  {"guess": "United States Secretary of Labor", "member": false, "name": "United States Secretary of Labor", "tier": "", "why": "United States Secretary of Labor is a cabinet office, not a person."},
+  {"guess": "United States Secretary of the Navy", "member": false, "name": "United States Secretary of the Navy", "tier": "", "why": "United States Secretary of the Navy is a government office, not a person."},
+  {"guess": "United States Trade Representative", "member": false, "name": "United States Trade Representative", "tier": "", "why": "United States Trade Representative is a government office, not a person."},
+  {"guess": "United States Under Secretary of the Navy", "member": false, "name": "United States Under Secretary of the Navy", "tier": "", "why": "United States Under Secretary of the Navy is a government office, not a person."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1742 chars, stdout 3966 chars
+tier": "heisenbug", "why": "A city, not a person."},
+  {"guess": "Vaudeville", "member": false, "name": "Vaudeville", "tier": "heisenbug", "why": "A theatrical genre, not a person."},
+  {"guess": "Venezuela", "member": false, "name": "Venezuela", "tier": "heisenbug", "why": "A country, not a person."},
+  {"guess": "Venezuelan", "member": false, "name": "Venezuelan", "tier": "heisenbug", "why": "A nationality, not a person."},
+  {"guess": "Venezuelan Vietnamese Vincentian Virgin Islander", "member": false, "name": "Venezuelan Vietnamese Vincentian Virgin Islander", "tier": "heisenbug", "why": "A list of nationalities, not a person."},
+  {"guess": "Venkatesh Narayanamurti", "member": false, "name": "Venkatesh Narayanamurti", "tier": "heisenbug", "why": "An Indian American physicist and academic administrator, not a computing pioneer."},
+  {"guess": "Venkatraman Ramakrishnan", "member": false, "name": "Venkatraman Ramakrishnan", "tier": "heisenbug", "why": "A Nobel Prize-winning structural biologist, not a computing pioneer."},
+  {"guess": "Vice President of the Republic of China", "member": false, "name": "Vice President of the Republic of China", "tier": "heisenbug", "why": "A political office, not a person."},
+  {"guess": "Vietnam", "member": false, "name": "Vietnam", "tier": "heisenbug", "why": "A country, not a person."},
+  {"guess": "Vietnam Veterans Memorial", "member": false, "name": "Vietnam Veterans Memorial", "tier": "heisenbug", "why": "A memorial, not a person."}
+]
+
+
+--- gemini call, 10s, exit 0, prompt 1472 chars, stdout 3566 chars
+ wrestling promotion, not a person."},
+  {"guess": "Waishengren", "member": false, "name": "Waishengren", "tier": "heisenbug", "why": "A demographic group in Taiwan, not a person."},
+  {"guess": "Washington", "member": false, "name": "Washington", "tier": "heisenbug", "why": "A place or surname, not a specific computing pioneer."},
+  {"guess": "Washington House of Representatives", "member": false, "name": "Washington House of Representatives", "tier": "heisenbug", "why": "A legislative body, not a person."},
+  {"guess": "Water supply and sanitation", "member": false, "name": "Water supply and sanitation", "tier": "heisenbug", "why": "An infrastructure topic, not a person."},
+  {"guess": "Wayfair", "member": false, "name": "Wayfair", "tier": "heisenbug", "why": "An e-commerce company, not a person."},
+  {"guess": "Wayne State University Law School", "member": false, "name": "Wayne State University Law School", "tier": "heisenbug", "why": "A law school, not a person."},
+  {"guess": "WeWork", "member": false, "name": "WeWork", "tier": "heisenbug", "why": "A coworking company, not a person."},
+  {"guess": "Wealthiest", "member": false, "name": "Wealthiest", "tier": "heisenbug", "why": "An adjective, not a person."},
+  {"guess": "WebEx", "member": false, "name": "WebEx", "tier": "heisenbug", "why": "A video conferencing product, not a person."},
+  {"guess": "Webex", "member": false, "name": "Webex", "tier": "heisenbug", "why": "A video conferencing product, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1516 chars, stdout 3724 chars
+r": "", "why": "A demographic group, not a named computing pioneer."},
+  {"guess": "Women Airforce Service Pilot", "member": false, "name": "Women Airforce Service Pilot", "tier": "", "why": "A World War II military aviation organization, not a computing pioneer."},
+  {"guess": "Women in Computer Science", "member": false, "name": "Women in Computer Science", "tier": "", "why": "A broad topic, not a named computing pioneer."},
+  {"guess": "Worcester Foundation for Experimental Biology", "member": false, "name": "Worcester Foundation for Experimental Biology", "tier": "", "why": "A biomedical research institute, not a computing pioneer."},
+  {"guess": "Workday", "member": false, "name": "Workday", "tier": "", "why": "An enterprise software company, not a person."},
+  {"guess": "Writers", "member": false, "name": "Writers", "tier": "", "why": "An occupation, not a named computing pioneer."},
+  {"guess": "X-Men", "member": false, "name": "X-Men", "tier": "", "why": "A fictional superhero team, not a computing pioneer."},
+  {"guess": "XFL", "member": false, "name": "XFL", "tier": "", "why": "An American football league, not a computing pioneer."},
+  {"guess": "Xenophobia and racism related to the COVID-19 pandemic", "member": false, "name": "Xenophobia and racism related to the COVID-19 pandemic", "tier": "", "why": "A social issue, not a computing pioneer."},
+  {"guess": "Yahoo", "member": false, "name": "Yahoo", "tier": "", "why": "A web services company, not a person."}
+]
+```
+
+
+--- gemini call, 14s, exit 0, prompt 1437 chars, stdout 3568 chars
+mmunications is a company, not a person."},
+  {"guess": "Zscaler", "member": false, "name": "Zscaler", "tier": "", "why": "Zscaler is a cloud security company, not a person."},
+  {"guess": "Zuora", "member": false, "name": "Zuora", "tier": "", "why": "Zuora is an enterprise software company, not a person."},
+  {"guess": "a 2009 speech", "member": false, "name": "a 2009 speech", "tier": "", "why": "This is a generic phrase, not a person."},
+  {"guess": "adding citations to reliable sources", "member": false, "name": "adding citations to reliable sources", "tier": "", "why": "This is a Wikipedia editorial phrase, not a person."},
+  {"guess": "adenosine triphosphate", "member": false, "name": "adenosine triphosphate", "tier": "", "why": "Adenosine triphosphate is a chemical compound, not a person."},
+  {"guess": "admiral", "member": false, "name": "admiral", "tier": "", "why": "Admiral is a naval rank, not a person."},
+  {"guess": "articles", "member": false, "name": "articles", "tier": "", "why": "This is a generic plural noun, not a person."},
+  {"guess": "artificial intelligence", "member": false, "name": "artificial intelligence", "tier": "", "why": "Artificial intelligence is a field of computer science, not a person."},
+  {"guess": "atomoxetine", "member": false, "name": "atomoxetine", "tier": "", "why": "Atomoxetine is a medication, not a person."},
+  {"guess": "banjo", "member": false, "name": "banjo", "tier": "", "why": "Banjo is a musical instrument, not a person."}
+]
+
+
+--- gemini call, 11s, exit 0, prompt 1474 chars, stdout 3718 chars
+, "tier": null, "why": "Chlortetracycline is an antibiotic, not a person."},
+  {"guess": "choreographer", "member": false, "name": "choreographer", "tier": null, "why": "Choreographer is a profession, not a named individual."},
+  {"guess": "cinematographer", "member": false, "name": "cinematographer", "tier": null, "why": "Cinematographer is a profession, not a named individual."},
+  {"guess": "classical pianist", "member": false, "name": "classical pianist", "tier": null, "why": "Classical pianist is a profession, not a named individual."},
+  {"guess": "colonel", "member": false, "name": "colonel", "tier": null, "why": "Colonel is a military rank, not a named individual."},
+  {"guess": "combined oral contraceptive pill", "member": false, "name": "combined oral contraceptive pill", "tier": null, "why": "This is a medication, not a person."},
+  {"guess": "comic book artist", "member": false, "name": "comic book artist", "tier": null, "why": "Comic book artist is a profession, not a named individual."},
+  {"guess": "communicator", "member": false, "name": "communicator", "tier": null, "why": "Communicator is a generic role noun, not a named individual."},
+  {"guess": "computer scientist", "member": false, "name": "computer scientist", "tier": null, "why": "Computer scientist is a profession, not a named individual."},
+  {"guess": "concertmaster", "member": false, "name": "concertmaster", "tier": null, "why": "Concertmaster is an orchestral role, not a named individual."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1514 chars, stdout 3865 chars
+uess": "evangelist", "member": false, "name": "evangelist", "tier": "off-by-one", "why": "It is a generic role or occupation, not a named person."},
+  {"guess": "f", "member": false, "name": "f", "tier": "off-by-one", "why": "It is a single letter, not a named person."},
+  {"guess": "fashion designer", "member": false, "name": "fashion designer", "tier": "off-by-one", "why": "It is an occupation, not a named person."},
+  {"guess": "federal judge", "member": false, "name": "federal judge", "tier": "off-by-one", "why": "It is a judicial title, not a named person."},
+  {"guess": "feticide", "member": false, "name": "feticide", "tier": "off-by-one", "why": "It is a legal and medical term, not a person."},
+  {"guess": "fighter ace", "member": false, "name": "fighter ace", "tier": "off-by-one", "why": "It is a military aviation designation, not a named person."},
+  {"guess": "fighter pilot", "member": false, "name": "fighter pilot", "tier": "off-by-one", "why": "It is a military occupation, not a named person."},
+  {"guess": "film producer", "member": false, "name": "film producer", "tier": "off-by-one", "why": "It is an occupation, not a named person."},
+  {"guess": "first birth control pill", "member": false, "name": "first birth control pill", "tier": "off-by-one", "why": "It refers to a medical invention, not a person."},
+  {"guess": "first lieutenant", "member": false, "name": "first lieutenant", "tier": "off-by-one", "why": "It is a military rank, not a named person."}
+]
+```
+
+
+--- gemini call, 12s, exit 0, prompt 1558 chars, stdout 3493 chars
+tive journalist", "member": false, "name": "investigative journalist", "tier": "", "why": "An occupation, not a named person."},
+  {"guess": "kung fu", "member": false, "name": "kung fu", "tier": "", "why": "A martial art, not a person."},
+  {"guess": "laser cooling", "member": false, "name": "laser cooling", "tier": "", "why": "A physics technique, not a person."},
+  {"guess": "lieutenant", "member": false, "name": "lieutenant", "tier": "", "why": "A military rank, not a person."},
+  {"guess": "lieutenant colonel", "member": false, "name": "lieutenant colonel", "tier": "", "why": "A military rank, not a person."},
+  {"guess": "lieutenant general", "member": false, "name": "lieutenant general", "tier": "", "why": "A military rank, not a person."},
+  {"guess": "lieutenant governor of New York State", "member": false, "name": "lieutenant governor of New York State", "tier": "", "why": "A political office, not a person."},
+  {"guess": "loop quantum cosmology", "member": false, "name": "loop quantum cosmology", "tier": "", "why": "A theoretical physics model, not a person."},
+  {"guess": "loop quantum gravity", "member": false, "name": "loop quantum gravity", "tier": "", "why": "A theory of quantum gravity, not a person."},
+  {"guess": "luteinizing hormone", "member": false, "name": "luteinizing hormone", "tier": "", "why": "A hormone, not a person."},
+  {"guess": "major", "member": false, "name": "major", "tier": "", "why": "A military rank or common word, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1504 chars, stdout 3631 chars
+ a display technology, not a person."},
+  {"guess": "organic photovoltaic cell", "member": false, "name": "organic photovoltaic cell", "tier": null, "why": "This is a solar cell technology, not a person."},
+  {"guess": "overseas department", "member": false, "name": "overseas department", "tier": null, "why": "This is an administrative division, not a person."},
+  {"guess": "particle physics", "member": false, "name": "particle physics", "tier": null, "why": "This is a branch of physics, not a person."},
+  {"guess": "physicist", "member": false, "name": "physicist", "tier": null, "why": "This is a profession, not a named individual."},
+  {"guess": "pilot's license", "member": false, "name": "pilot's license", "tier": null, "why": "This is a certification document, not a person."},
+  {"guess": "pipa", "member": false, "name": "pipa", "tier": null, "why": "This is a traditional Chinese musical instrument, not a person."},
+  {"guess": "poker", "member": false, "name": "poker", "tier": null, "why": "This is a card game, not a person."},
+  {"guess": "politics", "member": false, "name": "politics", "tier": null, "why": "This is a field of governance, not a person."},
+  {"guess": "population geneticist", "member": false, "name": "population geneticist", "tier": null, "why": "This is a profession, not a named individual."},
+  {"guess": "prestressed concrete", "member": false, "name": "prestressed concrete", "tier": null, "why": "This is a construction material, not a person."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1470 chars, stdout 3601 chars
+": "second lieutenant", "tier": "heisenbug", "why": "A military rank, not a person."},
+  {"guess": "sedition", "member": false, "name": "sedition", "tier": "heisenbug", "why": "A legal/political term, not a computing pioneer."},
+  {"guess": "semisimple Lie groups", "member": false, "name": "semisimple Lie groups", "tier": "heisenbug", "why": "A mathematical concept, not a person."},
+  {"guess": "sergeant first class", "member": false, "name": "sergeant first class", "tier": "heisenbug", "why": "A military rank, not a person."},
+  {"guess": "sergeant major", "member": false, "name": "sergeant major", "tier": "heisenbug", "why": "A military rank, not a person."},
+  {"guess": "sheriff", "member": false, "name": "sheriff", "tier": "heisenbug", "why": "A law enforcement title, not a named computing pioneer."},
+  {"guess": "shipping magnate", "member": false, "name": "shipping magnate", "tier": "heisenbug", "why": "A business occupation, not a named computing pioneer."},
+  {"guess": "since 2002", "member": false, "name": "since 2002", "tier": "heisenbug", "why": "A time phrase, not a person."},
+  {"guess": "smooth jazz", "member": false, "name": "smooth jazz", "tier": "heisenbug", "why": "A music genre, not a person."},
+  {"guess": "soba", "member": false, "name": "soba", "tier": "heisenbug", "why": "A type of noodle, not a computing pioneer."},
+  {"guess": "sociology", "member": false, "name": "sociology", "tier": "heisenbug", "why": "An academic discipline, not a person."}
+]
+```
+
+
+--- gemini call, 11s, exit 0, prompt 1421 chars, stdout 2731 chars
+than a named person."},
+  {"guess": "synthetic chemistry", "member": false, "name": "synthetic chemistry", "tier": "heisenbug", "why": "A scientific discipline rather than a named person."},
+  {"guess": "tea culture", "member": false, "name": "tea culture", "tier": "heisenbug", "why": "A cultural practice rather than a named person."},
+  {"guess": "technical sergeant", "member": false, "name": "technical sergeant", "tier": "heisenbug", "why": "A military rank rather than a named person."},
+  {"guess": "technician fifth grade", "member": false, "name": "technician fifth grade", "tier": "heisenbug", "why": "A military rank rather than a named person."},
+  {"guess": "topoisomerases", "member": false, "name": "topoisomerases", "tier": "heisenbug", "why": "A class of enzymes rather than a named person."},
+  {"guess": "turntablist", "member": false, "name": "turntablist", "tier": "heisenbug", "why": "A type of musician rather than a named person."},
+  {"guess": "two months earlier", "member": false, "name": "two months earlier", "tier": "heisenbug", "why": "A time phrase rather than a named person."},
+  {"guess": "woman of color", "member": false, "name": "woman of color", "tier": "heisenbug", "why": "A demographic phrase rather than a named person."},
+  {"guess": "wrongly accused for espionage and then acquitted", "member": false, "name": "wrongly accused for espionage and then acquitted", "tier": "heisenbug", "why": "A biographical description rather than a named person."}
+]
+```
+
+

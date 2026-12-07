@@ -1,0 +1,217 @@
+# Missed-guess triage: game-of-life-pattern.md (2026-12-07)
+
+## game-of-life-pattern · Name a Game of Life pattern
+
+- $rats (×1): not an answer: Not a Game of Life pattern; it reads as a joke or non-pattern text.
+- 0-degree colour-preserving reflector (×1): not an answer: A reflector is a component type or pattern class, not a named pattern.
+- 104P9 (×1): **to the Inbox** (judge unsure) as 104P9 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 106P135 (×1): **to the Inbox** (judge unsure) as 106P135 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 110P62 (×1): **to the Inbox** (judge unsure) as 110P62 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 112P15 (×1): **to the Inbox** (judge unsure) as 112P15 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 112P23 (×1): **to the Inbox** (judge unsure) as 112P23 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 112P57 (×1): **to the Inbox** (judge unsure) as 112P57 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 116P101 (×1): **to the Inbox** (judge unsure) as 116P101 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 117P18 (×1): **to the Inbox** (judge unsure) as 117P18 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 117P9H3V0 (×1): **to the Inbox** (judge unsure) as 117P9H3V0 (heisenbug): Well-formed LifeWiki-style spaceship code, but I can't verify this pattern.
+- 119P4H1V0 (×1): **to the Inbox** (judge unsure) as 119P4H1V0 (heisenbug): Well-formed LifeWiki-style spaceship code, but I can't verify this pattern.
+- 120P34 (×1): **to the Inbox** (judge unsure) as 120P34 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 120P7 (×1): **to the Inbox** (judge unsure) as 120P7 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 123P27.1 (×1): **to the Inbox** (judge unsure) as 123P27.1 (heisenbug): Well-formed LifeWiki-style code with a variant suffix, but I can't verify it.
+- 124P21 (×1): **to the Inbox** (judge unsure) as 124P21 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 128P10.2 (×1): **to the Inbox** (judge unsure) as 128P10.2 (heisenbug): Well-formed LifeWiki-style code with a variant suffix, but I can't verify it.
+- 132P7 (×1): **to the Inbox** (judge unsure) as 132P7 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 134P25 (×1): **to the Inbox** (judge unsure) as 134P25 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 134P39.1 (×1): **to the Inbox** (judge unsure) as 134P39.1 (heisenbug): Well-formed LifeWiki-style code with a variant suffix, but I can't verify it.
+- 139P7H1V0 (×1): **to the Inbox** (judge unsure) as 139P7H1V0 (heisenbug): Well-formed LifeWiki-style spaceship code, but I can't verify this pattern.
+- 145P20 (×1): **to the Inbox** (judge unsure) as 145P20 (heisenbug): Well-formed LifeWiki-style period code, but I can't verify this pattern.
+- 14911M (×1): **to the Inbox** (judge unsure) as 14911M (heisenbug): Unfamiliar code format with an M suffix; I can't verify it.
+- 14P2.1 (×1): **to the Inbox** (judge unsure) as 14P2.1 (heisenbug): Well-formed LifeWiki-style code with a variant suffix, but I can't verify it.
+- 14P2.3 (×1): **to the Inbox** (judge unsure) as 14P2.3 (heisenbug): Well-formed LifeWiki-style code with a variant suffix, but I can't verify it.
+- 14P2.4 (×1): **to the Inbox** (judge unsure) as 14P2.4 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 14c/65 reaction (×1): not an answer: Reactions are not Life pattern names, and this speed-style label matches no known pattern.
+- 15-bent-paperclip (×1): **to the Inbox** (judge unsure) as 15-bent-paperclip (heisenbug): I do not recognise this name as a LifeWiki pattern.
+- 15P2.1 (×1): **to the Inbox** (judge unsure) as 15P2.1 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 160P10H2V0 (×1): **to the Inbox** (judge unsure) as 160P10H2V0 (heisenbug): Catagolue-style oscillator code I cannot confirm as a LifeWiki page name.
+- 164P8 (×1): **to the Inbox** (judge unsure) as 164P8 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 168P22.1 (×1): **to the Inbox** (judge unsure) as 168P22.1 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 17c/45 reaction (×1): not an answer: Reactions are not Life pattern names, and this speed-style label matches no known pattern.
+- 186P24 (×1): **to the Inbox** (judge unsure) as 186P24 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 186P7H2V0 (×1): **to the Inbox** (judge unsure) as 186P7H2V0 (heisenbug): Catagolue-style oscillator code I cannot confirm as a LifeWiki page name.
+- 20-cell quadratic growth (×1): not an answer: This describes a growth-class family rather than a named pattern, which the prompt excludes.
+- 204P41 (×1): **to the Inbox** (judge unsure) as 204P41 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 209P8 (×1): **to the Inbox** (judge unsure) as 209P8 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 20P3 (×1): **to the Inbox** (judge unsure) as 20P3 (heisenbug): Period code I cannot confirm as a LifeWiki page name.
+- 20P4 (×1): **to the Inbox** (judge unsure) as 20P4 (heisenbug): Period code I cannot confirm as a LifeWiki page name.
+- 21-cell quadratic growth (×1): not an answer: This describes a growth-class family rather than a named pattern, which the prompt excludes.
+- 21P4.1 (×1): **to the Inbox** (judge unsure) as 21P4.1 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 22-cell quadratic growth (×1): not an answer: This describes a growth-class family rather than a named pattern, which the prompt excludes.
+- 22P36 (×1): **to the Inbox** (judge unsure) as 22P36 (heisenbug): Period code I cannot confirm as a LifeWiki page name.
+- 22P4.3 (×1): **to the Inbox** (judge unsure) as 22P4.3 (heisenbug): Period code I cannot confirm as a LifeWiki page name.
+- 232P7H3V0 (×1): **to the Inbox** (judge unsure) as 232P7H3V0 (heisenbug): Catagolue-style oscillator code I cannot confirm as a LifeWiki page name.
+- 23334M (×1): **to the Inbox** (judge unsure) as 23334M (heisenbug): I do not recognise this as a LifeWiki pattern name; it resembles a rule string.
+- 233P3H1V0 (×1): **to the Inbox** (judge unsure) as 233P3H1V0 (heisenbug): Catagolue-style oscillator code I cannot confirm as a LifeWiki page name.
+- 24-cell quadratic growth (×1): not an answer: This describes a growth-class family rather than a named pattern, which the prompt excludes.
+- 246P41 (×1): **to the Inbox** (judge unsure) as 246P41 (heisenbug): Catagolue-style period code I cannot confirm as a LifeWiki page name.
+- 24827M (×1): not an answer: Looks like an ID or census number, not a pattern name.
+- 24P10 (×1): **to the Inbox** (judge unsure) as 24P10 (heisenbug): Plausible period-code oscillator name, but I can't confirm it is in LifeWiki.
+- 24P4.1 (×1): **to the Inbox** (judge unsure) as 24P4.1 (heisenbug): Sub-numbered period code; I can't confirm it is a named LifeWiki pattern.
+- 25-cell quadratic growth (×1): **to the Inbox** (judge unsure) as 25-cell quadratic growth (race): Quadratic-growth pattern families are catalogued by cell count, but I can't confirm this entry.
+- 255P132 (×1): **to the Inbox** (judge unsure) as 255P132 (heisenbug): Very large period code; I can't confirm it is a named LifeWiki pattern.
+- 258P3 (×1): **to the Inbox** (judge unsure) as 258P3 (heisenbug): Period code I can't verify against LifeWiki.
+- 25P3H1V0.1 (×1): **to the Inbox** (judge unsure) as 25P3H1V0.1 (heisenbug): Catagolue-style code with a variant suffix; I can't verify it.
+- 25P3H1V0.2 (×1): **to the Inbox** (judge unsure) as 25P3H1V0.2 (heisenbug): Catagolue-style code with a variant suffix; I can't verify it.
+- 25P8 (×1): **to the Inbox** (judge unsure) as 25P8 (heisenbug): Period code I can't confirm as a LifeWiki name.
+- 26-cell quadratic growth (×1): **to the Inbox** (judge unsure) as 26-cell quadratic growth (race): Quadratic-growth pattern family by cell count; I can't confirm this entry.
+- 274P6H1V0 (×1): **to the Inbox** (judge unsure) as 274P6H1V0 (heisenbug): Long period code with displacement; I can't verify it.
+- 28P7.1 (×1): **to the Inbox** (judge unsure) as 28P7.1 (heisenbug): Sub-numbered period code; I can't confirm it is in LifeWiki.
+- 28P7.2 (×1): **to the Inbox** (judge unsure) as 28P7.2 (heisenbug): Sub-numbered period code; I can't confirm it is in LifeWiki.
+- 28P7.3 (×1): **to the Inbox** (judge unsure) as 28P7.3 (heisenbug): Sub-numbered period code; I can't confirm it is in LifeWiki.
+- 29-bit still life 1 (×1): **to the Inbox** (judge unsure) as 29-bit still life 1 (race): Still-life census entries are numbered by cell count; I can't confirm this one.
+- 295P5H1V1 (×1): **to the Inbox** (judge unsure) as 295P5H1V1 (heisenbug): Very large period code with displacement; I can't verify it.
+- 29P3H1V0 (×1): **to the Inbox** (judge unsure) as 29P3H1V0 (heisenbug): Catagolue-style spaceship code I can't confirm.
+- 29P9 (×1): **to the Inbox** (judge unsure) as 29P9 (heisenbug): Period code I can't confirm as a LifeWiki name.
+- 30P25 (×1): **to the Inbox** (judge unsure) as 30P25 (heisenbug): Period code I can't confirm as a LifeWiki name.
+- 30P3 (×1): **to the Inbox** (judge unsure) as 30P3 (heisenbug): Period code I can't confirm as a LifeWiki name.
+- 30P3H1V0 (×1): **to the Inbox** (judge unsure) as 30P3H1V0 (heisenbug): Catagolue-style spaceship code I can't confirm.
+- 30P4H2V0 (×1): **to the Inbox** (judge unsure) as 30P4H2V0 (heisenbug): Catagolue-style spaceship code I can't confirm.
+- 30P5H2V0 (×1): **to the Inbox** (judge unsure) as 30P5H2V0 (heisenbug): Catagolue-style spaceship code I can't confirm.
+- 30P6.1 (×1): **to the Inbox** (judge unsure) as 30P6.1 (heisenbug): Sub-numbered period code; I can't confirm it is in LifeWiki.
+- 31P8H4V0 (×1): **to the Inbox** (judge unsure) as 31P8H4V0 (heisenbug): Catagolue-style spaceship code I can't confirm.
+- 31c/240 Herschel-pair climber (×1): **to the Inbox** (judge unsure) as 31c/240 Herschel-pair climber (heisenbug): Not a name I recognise in LifeWiki; it reads like a speed-plus-description label that needs checking against the reference.
+- 32829M (×1): **to the Inbox** (judge unsure) as 32829M (heisenbug): Looks like a catalogue-style code rather than a LifeWiki pattern name, and I cannot confirm it.
+- 32P21 (×1): **to the Inbox** (judge unsure) as 32P21 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 32P4H2V0 (×1): **to the Inbox** (judge unsure) as 32P4H2V0 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 339P7H1V0 (×1): **to the Inbox** (judge unsure) as 339P7H1V0 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 33P3.1 (×1): **to the Inbox** (judge unsure) as 33P3.1 (heisenbug): A period-style code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 33P4H1V1 (×1): **to the Inbox** (judge unsure) as 33P4H1V1 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 34P20 (×1): **to the Inbox** (judge unsure) as 34P20 (heisenbug): A period-style code that I cannot confirm as a named LifeWiki pattern.
+- 34P5H2V0 (×1): **to the Inbox** (judge unsure) as 34P5H2V0 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 34P7 (×1): **to the Inbox** (judge unsure) as 34P7 (heisenbug): A period-style code that I cannot confirm as a named LifeWiki pattern.
+- 35201M (×1): **to the Inbox** (judge unsure) as 35201M (heisenbug): Looks like a catalogue-style code rather than a LifeWiki pattern name, and I cannot confirm it.
+- 35P12.1 (×1): **to the Inbox** (judge unsure) as 35P12.1 (heisenbug): A period-style code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 35P12H6V0 (×1): **to the Inbox** (judge unsure) as 35P12H6V0 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 35P3H1V0 (×1): **to the Inbox** (judge unsure) as 35P3H1V0 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 35P4H1V1 (×1): **to the Inbox** (judge unsure) as 35P4H1V1 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 36P25 (×1): **to the Inbox** (judge unsure) as 36P25 (heisenbug): A period-style code that I cannot confirm as a named LifeWiki pattern.
+- 36P3H1V0.1 (×1): **to the Inbox** (judge unsure) as 36P3H1V0.1 (heisenbug): A period-and-displacement code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 36P3H1V0.2 (×1): **to the Inbox** (judge unsure) as 36P3H1V0.2 (heisenbug): A period-and-displacement code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 36P3H1V0.3 (×1): **to the Inbox** (judge unsure) as 36P3H1V0.3 (heisenbug): A period-and-displacement code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 37P10.1 (×1): **to the Inbox** (judge unsure) as 37P10.1 (heisenbug): A period-style code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 37P3H1V0 (×1): **to the Inbox** (judge unsure) as 37P3H1V0 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 37P4H1V0 (×1): **to the Inbox** (judge unsure) as 37P4H1V0 (heisenbug): A period-and-displacement style code that I cannot confirm as a named LifeWiki pattern.
+- 37P4H1V1.1 (×1): **to the Inbox** (judge unsure) as 37P4H1V1.1 (heisenbug): A period-and-displacement code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 37P4H1V1.2 (×1): **to the Inbox** (judge unsure) as 37P4H1V1.2 (heisenbug): A period-and-displacement code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 37P7.1 (×1): **to the Inbox** (judge unsure) as 37P7.1 (heisenbug): A period-style code with a decimal suffix that I cannot confirm as a named LifeWiki pattern.
+- 38P11.1 (×1): **to the Inbox** (judge unsure) as 38P11.1 (heisenbug): Oscillator-style catalogue code I cannot confirm in LifeWiki.
+- 38P4H1V1.1 (×1): **to the Inbox** (judge unsure) as 38P4H1V1.1 (heisenbug): Phase-variant catalogue code I cannot confirm in LifeWiki.
+- 38P4H1V1.2 (×1): **to the Inbox** (judge unsure) as 38P4H1V1.2 (heisenbug): Phase-variant catalogue code I cannot confirm in LifeWiki.
+- 38P7.2 (×1): **to the Inbox** (judge unsure) as 38P7.2 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 39P4H1V1 (×1): **to the Inbox** (judge unsure) as 39P4H1V1 (heisenbug): Oscillator-style catalogue code I cannot confirm in LifeWiki.
+- 3c/10 pi wave (×1): not an answer: Describes a wave family by speed and type rather than naming a single LifeWiki pattern.
+- 3c/14 pi wave (×1): not an answer: Describes a wave family by speed and type rather than naming a single LifeWiki pattern.
+- 4-8-12 diamond (×1): **to the Inbox** as 4-8-12 diamond (race): A named period-3 oscillator listed on LifeWiki.
+- 40514M (×1): **to the Inbox** (judge unsure) as 40514M (heisenbug): M-style catalogue code I cannot confirm in LifeWiki.
+- 409P6H1V0 (×1): **to the Inbox** (judge unsure) as 409P6H1V0 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 409P7 (×1): **to the Inbox** (judge unsure) as 409P7 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 40P4H1V0.1 (×1): **to the Inbox** (judge unsure) as 40P4H1V0.1 (heisenbug): Phase-variant catalogue code I cannot confirm in LifeWiki.
+- 40P4H1V0.2 (×1): **to the Inbox** (judge unsure) as 40P4H1V0.2 (heisenbug): Phase-variant catalogue code I cannot confirm in LifeWiki.
+- 41P4H1V0 (×1): **to the Inbox** (judge unsure) as 41P4H1V0 (heisenbug): Oscillator-style catalogue code I cannot confirm in LifeWiki.
+- 41P7.2 (×1): **to the Inbox** (judge unsure) as 41P7.2 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 42100M (×1): **to the Inbox** (judge unsure) as 42100M (heisenbug): M-style catalogue code I cannot confirm in LifeWiki.
+- 42P10.3 (×1): **to the Inbox** (judge unsure) as 42P10.3 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 42P14 (×1): **to the Inbox** (judge unsure) as 42P14 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 42P38 (×1): **to the Inbox** (judge unsure) as 42P38 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 43P4H2V0 (×1): **to the Inbox** (judge unsure) as 43P4H2V0 (heisenbug): Oscillator-style catalogue code I cannot confirm in LifeWiki.
+- 43P54 (×1): **to the Inbox** (judge unsure) as 43P54 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 44P10 (×1): **to the Inbox** (judge unsure) as 44P10 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 44P14 (×1): **to the Inbox** (judge unsure) as 44P14 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 44P49 (×1): **to the Inbox** (judge unsure) as 44P49 (heisenbug): Catalogue code I cannot confirm in LifeWiki.
+- 44P5H2V0 (×1): **to the Inbox** (judge unsure) as 44P5H2V0 (heisenbug): Oscillator-style catalogue code I cannot confirm in LifeWiki.
+- 44P7 on Beluchenko's p13 (×1): **to the Inbox** (judge unsure) as 44P7 on Beluchenko's p13 (heisenbug): Possibly a LifeWiki catalogue code with a attribution, but I cannot verify it.
+- 44P7.2 (×1): **to the Inbox** (judge unsure) as 44P7.2 (heisenbug): Looks like a LifeWiki catalogue code variant, but I cannot verify it.
+- 46P10 (×1): **to the Inbox** (judge unsure) as 46P10 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 46P4H1V0 (×1): **to the Inbox** (judge unsure) as 46P4H1V0 (heisenbug): Looks like a LifeWiki spaceship code, but I cannot verify it.
+- 47575M (×1): **to the Inbox** (judge unsure) as 47575M (heisenbug): The M-suffix code format is unfamiliar to me, so I cannot verify it.
+- 487-tick reflector (×1): **to the Inbox** (judge unsure) as 487-tick reflector (heisenbug): Unfamiliar description; it may be a real reflector but I cannot verify it.
+- 48P22.1 (×1): **to the Inbox** (judge unsure) as 48P22.1 (heisenbug): Looks like a LifeWiki catalogue code variant, but I cannot verify it.
+- 48P9 (×1): **to the Inbox** (judge unsure) as 48P9 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 49768M (×1): **to the Inbox** (judge unsure) as 49768M (heisenbug): The M-suffix code format is unfamiliar to me, so I cannot verify it.
+- 49P88 (×1): **to the Inbox** (judge unsure) as 49P88 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 4g-to-5g reaction (×1): **to the Inbox** (judge unsure) as 4g-to-5g reaction (heisenbug): Unfamiliar reaction name; it may exist in LifeWiki but I cannot verify it.
+- 50093M (×1): **to the Inbox** (judge unsure) as 50093M (heisenbug): The M-suffix code format is unfamiliar to me, so I cannot verify it.
+- 50P116 (×1): **to the Inbox** (judge unsure) as 50P116 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 50P35 (×1): **to the Inbox** (judge unsure) as 50P35 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 50P9 (×1): **to the Inbox** (judge unsure) as 50P9 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 50P92.1 (×1): **to the Inbox** (judge unsure) as 50P92.1 (heisenbug): Looks like a LifeWiki catalogue code variant, but I cannot verify it.
+- 51P384 (×1): **to the Inbox** (judge unsure) as 51P384 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 51P5H2V0.1 (×1): **to the Inbox** (judge unsure) as 51P5H2V0.1 (heisenbug): Looks like a LifeWiki spaceship code variant, but I cannot verify it.
+- 51P5H2V0.2 (×1): **to the Inbox** (judge unsure) as 51P5H2V0.2 (heisenbug): Looks like a LifeWiki spaceship code variant, but I cannot verify it.
+- 52513M (×1): **to the Inbox** (judge unsure) as 52513M (heisenbug): The M-suffix code format is unfamiliar to me, so I cannot verify it.
+- 52P44 (×1): **to the Inbox** (judge unsure) as 52P44 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 52P84 (×1): **to the Inbox** (judge unsure) as 52P84 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 53P13 (×1): **to the Inbox** (judge unsure) as 53P13 (heisenbug): Looks like a LifeWiki period/population code, but I cannot verify it.
+- 54P12H6V0 (×1): **to the Inbox** (judge unsure) as 54P12H6V0 (heisenbug): Looks like a LifeWiki spaceship code, but I cannot verify it.
+- 54P17.1 (×1): **to the Inbox** (judge unsure) as 54P17.1 (heisenbug): Looks like a LifeWiki catalogue code variant, but I cannot verify it.
+- 54P23 (×1): **to the Inbox** (judge unsure) as 54P23 (heisenbug): Looks like a Catagolue-style period/displacement code for an oscillator, but I cannot confirm it as a LifeWiki entry.
+- 54P94 (×1): **to the Inbox** (judge unsure) as 54P94 (heisenbug): Looks like a Catagolue-style period/displacement code for an oscillator, but I cannot confirm it as a LifeWiki entry.
+- 55P10 (×1): **to the Inbox** (judge unsure) as 55P10 (heisenbug): Looks like a Catagolue-style period code for an oscillator, but I cannot confirm it as a LifeWiki entry.
+- 55P10 on Beluchenko's p13 (×1): **to the Inbox** (judge unsure) as 55P10 on Beluchenko's p13 (heisenbug): Refers to a period-55 code and an attributed phase, which I cannot verify against LifeWiki.
+- 55P9H3V0 (×1): **to the Inbox** (judge unsure) as 55P9H3V0 (heisenbug): Looks like a Catagolue-style period and displacement code, but I cannot confirm it as a LifeWiki entry.
+- 56P27 (×1): **to the Inbox** (judge unsure) as 56P27 (heisenbug): Looks like a Catagolue-style period code for an oscillator, but I cannot confirm it as a LifeWiki entry.
+- 56P6H1V0 (×1): **to the Inbox** (judge unsure) as 56P6H1V0 (heisenbug): Looks like a Catagolue-style period and displacement code, but I cannot confirm it as a LifeWiki entry.
+- 57P5H2V0 (×1): **to the Inbox** (judge unsure) as 57P5H2V0 (heisenbug): Looks like a Catagolue-style period and displacement code, but I cannot confirm it as a LifeWiki entry.
+- 58P37 (×1): **to the Inbox** (judge unsure) as 58P37 (heisenbug): Looks like a Catagolue-style period code for an oscillator, but I cannot confirm it as a LifeWiki entry.
+- 58P5H1V1 (×1): **to the Inbox** (judge unsure) as 58P5H1V1 (heisenbug): Looks like a Catagolue-style period and displacement code, but I cannot confirm it as a LifeWiki entry.
+- 58P8H4V0 (×1): **to the Inbox** (judge unsure) as 58P8H4V0 (heisenbug): Looks like a Catagolue-style period and displacement code, but I cannot confirm it as a LifeWiki entry.
+- 5blink (×1): not an answer: Not a recognised LifeWiki pattern name; it reads as a typed variant of a blinker-type name.
+- 600P6H1V0 (×1): **to the Inbox** (judge unsure) as 600P6H1V0 (heisenbug): Period 600 is unusually large for a code of this form, and I cannot verify it against LifeWiki.
+- 60P312 (×1): **to the Inbox** (judge unsure) as 60P312 (heisenbug): Looks like a Catagolue-style period code, but the numbering is unusual and I cannot verify it.
+- 60P3H1V0.3 (×1): **to the Inbox** (judge unsure) as 60P3H1V0.3 (heisenbug): The decimal suffix is not a standard Catagolue form, and I cannot verify it against LifeWiki.
+- 60P5H2V0 (×1): **to the Inbox** (judge unsure) as 60P5H2V0 (heisenbug): Looks like a Catagolue-style period and displacement code, but I cannot confirm it as a LifeWiki entry.
+- 61P4H1V0 (×1): **to the Inbox** (judge unsure) as 61P4H1V0 (heisenbug): Looks like a Catagolue-style period and displacement code, but I cannot confirm it as a LifeWiki entry.
+- 62P3.1 (×1): **to the Inbox** (judge unsure) as 62P3.1 (heisenbug): The decimal form is not a standard Catagolue code, and I cannot verify it against LifeWiki.
+- 62P7 (×1): **to the Inbox** (judge unsure) as 62P7 (heisenbug): Looks like a Catagolue-style period code for an oscillator, but I cannot confirm it as a LifeWiki entry.
+- Achim Flammenkamp (×1): not an answer: A person, a Life researcher and cataloguer, not a pattern.
+- Alan Hensel (×1): not an answer: A person, a Life researcher and pattern author, not a pattern.
+- Collisions (×1): not an answer: A generic term for pattern interactions, not a named pattern.
+- Conduits (×1): not an answer: A generic term for pattern components, not a named pattern.
+- Converters (×1): not an answer: A generic term for pattern components, not a named pattern.
+- Conway’s Game of Life (×1): not an answer: The game itself, not a pattern within it.
+- Crawlers (×1): not an answer: Plural of a spaceship-like class term, not a named pattern.
+- Creative Commons Attribution-ShareAlike 3.0 Unported (×1): not an answer: A licence text, not a pattern.
+- David Bell (×1): not an answer: A person's name, not a pattern.
+- Eater 1 (×1): **to the Inbox** as Eater 1 (race): A named still life in the eater family listed on LifeWiki that consumes gliders.
+- Golly (×1): not an answer: A Game of Life simulator program, not a pattern.
+- Heinrich Koenig (×1): **to the Inbox** (judge unsure) as Heinrich Koenig (heisenbug): A personal name I do not recognise as a Life pattern; needs reviewer check.
+- Herschel (×1): **to the Inbox** as Herschel (race): A named Life pattern listed on LifeWiki, tied to the Herschel conduit and related objects.
+- Life Lexicon (×1): not an answer: The reference work itself, not a pattern.
+- Life Lexicon Home Page (×1): not an answer: A website, not a pattern.
+- Life Lexicon Release 29 (×1): not an answer: A release of the reference work, not a pattern.
+- LifeWiki (×1): not an answer: The wiki itself, not a pattern.
+- Mark Niemiec (×1): not an answer: A person's name, not a pattern.
+- Methuselahs (×1): not an answer: A pattern class (long-lived patterns), which the prompt excludes.
+- Oscillators (×1): not an answer: A pattern class, which the prompt excludes.
+- Patterns (×1): not an answer: A generic term, not a named pattern.
+- Patterns constructible by (×1): not an answer: A sentence fragment, not a pattern name.
+- Paul Callahan (×1): not an answer: A person's name, not a pattern.
+- Reflectors (×1): not an answer: A class of objects, not a named pattern.
+- Robert Wainwright (×1): not an answer: A person's name, not a pattern.
+- Sawtooths (×1): not an answer: A plural class-style term, not a named pattern.
+- Spacefillers (×1): not an answer: A pattern class, which the prompt excludes.
+- Spaceships (×1): not an answer: A pattern class, which the prompt excludes.
+- Subcategories (×1): not an answer: A wiki page-structure term, not a pattern.
+- Superstrings (×1): not an answer: A plural class-style term, not a named pattern.
+- Tagalongs (×1): not an answer: A descriptive term for accompanying objects, not a named pattern.
+- Wickstretchers (×1): **to the Inbox** as Wickstretcher (heisenbug): A named pattern in LifeWiki's catalogue of Game of Life patterns.
+- bibliography (×1): not an answer: Page text from the site, not a pattern.
+- cells (×1): not an answer: Generic term for the grid's units, not a named pattern.
+- credit page (×1): not an answer: Page text from the site, not a pattern.
+- discussion forums (×1): not an answer: Site navigation text, not a pattern.
+- download location (×1): not an answer: Site page text, not a pattern.
+- edwin@playgameoflife.com (×1): not an answer: An email address, not a pattern.
+- his website (×1): not an answer: Page text, not a pattern.
+- http://www.conwaylife.com (×1): not an answer: A URL of the community site, not a pattern.
+- next page (×1): not an answer: Site navigation text, not a pattern.
+- pattern (×1): not an answer: Generic word, not a named pattern.
+- refresh (×1): not an answer: Browser action word, not a pattern.
+- stamp file (×1): not an answer: A file type in Golly-style tools, not a named pattern.

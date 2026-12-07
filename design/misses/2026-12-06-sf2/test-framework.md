@@ -1,0 +1,789 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## test-framework · Name a test framework
+- ABAP · ×1
+- ABAP Unit · ×1
+- AJAX applications are supported, · ×1
+- API · ×1
+- ASPUnit · ×1
+- ASTUce · ×1
+- ASTest · ×1
+- ASUnit · ×1
+- AUnit · ×1
+- AVA · ×1
+- About · ×1
+- Acceptance test-driven development · ×1
+- AceUnit · ×1
+- ActionScript · ×1
+- Actions · ×1
+- Activity · ×1
+- AcuTest · ×1
+- Ada · ×1
+- AdaTEST 95 · ×1
+- Aeryn · ×1
+- Agitar · ×1
+- Ahven · ×1
+- Aircrack-ng · ×1
+- Alcotest · ×1
+- All Features · ×1
+- Alsatian · ×1
+- AntUnit · ×1
+- Apache 2 · ×1
+- Apache 2.0 · ×1
+- Apache Ant · ×1
+- Apache Flex · ×1
+- Apache Groovy · ×1
+- Apache License · ×1
+- Apache-Test · ×1
+- ApacheBench · ×1
+- Appium · ×1
+- AppleScript · ×1
+- Arquillian · ×1
+- Artillery · ×1
+- Artos · ×1
+- AsUnit · ×1
+- AssertJ · ×1
+- Atata · ×1
+- Athena · ×1
+- Atoum · ×1
+- AutoLISP · ×1
+- Ava · ×1
+- Awesome CI · ×1
+- Awesome QA · ×1
+- BASIC · ×1
+- BDD · ×1
+- BDD-for-C · ×1
+- BPELUnit · ×1
+- BSD · ×1
+- Bacon · ×1
+- Balder · ×1
+- Bandit · ×1
+- Bash · ×1
+- BeanTest · ×1
+- Behavior Driven Development · ×1
+- Behavior-driven development · ×1
+- Behaviour-driven development · ×1
+- BlazeMatter · ×1
+- Blog · ×1
+- Boost · ×1
+- Branches · ×1
+- Breeze Test · ×1
+- BrowserStack · ×1
+- BugBug · ×1
+- BugEye · ×1
+- Burp Suite · ×1
+- Business Process Execution Language · ×1
+- Buster.JS · ×1
+- Buttercup · ×1
+- C · ×1
+- C++ · ×1
+- CBDD · ×1
+- CC Analyzer · ×1
+- CFUnit · ×1
+- CHANGELOG.md · ×1
+- CHEAT · ×1
+- CLUnit · ×1
+- CMake · ×1
+- COBOL · ×1
+- COBOLUnit · ×1
+- CONTRIBUTING.md · ×1
+- CPPOCL/test · ×1
+- CPUnit · ×1
+- CTest · ×1
+- CU · ×1
+- CUT · ×1
+- CUTE · ×1
+- CUnitWin32 · ×1
+- Cactus · ×1
+- Canoo WebTest · ×1
+- Cantata++ · ×1
+- Capybara · ×1
+- Caraya · ×1
+- Casmine · ×1
+- Catch or Catch2 · ×1
+- Catsrunner · ×1
+- Cedar · ×1
+- CentiTF · ×1
+- Certifications · ×1
+- Cg · ×1
+- Cgreen · ×1
+- Chai · ×1
+- Changelog · ×1
+- Checkbot · ×1
+- Client-side · ×1
+- Clojure · ×1
+- Cmockery · ×1
+- Cobertura · ×1
+- Code · ×1
+- Code Coverage · ×1
+- Code of conduct · ×1
+- CodeceptJS · ×1
+- Codeception · ×1
+- Codecov · ×1
+- ColdFusion · ×1
+- Common Lisp · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Concordion · ×1
+- Concutest · ×1
+- Contact · ×1
+- Contributing · ×1
+- Coveralls · ×1
+- CppTest · ×1
+- CppUnit · ×1
+- CppUnitLite · ×1
+- Cput · ×1
+- Crosscheck · ×1
+- Crotest · ×1
+- Crystal · ×1
+- Cucumber-JVM · ×1
+- Cuppa · ×1
+- Curl · ×1
+- CurlUnit · ×1
+- CuteX · ×1
+- Cutter · ×1
+- DBFit · ×1
+- DFUnit · ×1
+- DOH · ×1
+- DUnit · ×1
+- DUnit2 · ×1
+- DUnitX · ×1
+- DUnitm · ×1
+- Dapp.tools · ×1
+- Dart · ×1
+- DataFlex · ×1
+- Database · ×1
+- Datadog · ×1
+- DbFit · ×1
+- DbUnit · ×1
+- DbUnit.NET · ×1
+- Dell · ×1
+- Dell Software · ×1
+- Delphi · ×1
+- Docs · ×1
+- Documentation · ×1
+- Dogelog Tester · ×1
+- Dojo · ×1
+- Domain specific language · ×1
+- Domain-specific language · ×1
+- ECBLUnit · ×1
+- ECMAScript · ×1
+- EUnit · ×1
+- EasyMock · ×1
+- ElUnit · ×1
+- Elliott Management Corporation · ×1
+- Emacs Lisp · ×1
+- Embarcadero Technologies · ×1
+- EmbeddedUnit · ×1
+- Embunit · ×1
+- End-to-End · ×1
+- Enhance JS · ×1
+- Enhance PHP · ×1
+- Enterprises · ×1
+- Epic · ×1
+- Erlang · ×1
+- ErrorUnit · ×1
+- Espresso · ×1
+- EtlUnit · ×1
+- EvoSuite · ×1
+- ExcelVbaUnit · ×1
+- Exercisix · ×1
+- Expectations · ×1
+- Experitest · ×1
+- FCTX · ×1
+- FORT · ×1
+- FPCUnit · ×1
+- FPTest · ×1
+- FRUIT · ×1
+- FReT · ×1
+- FUTS · ×1
+- FUnit · ×1
+- FakeIt · ×1
+- FireUnit · ×1
+- Firebug · ×1
+- FitNesse · ×1
+- FiveAM · ×1
+- Fixie · ×1
+- Fixtures · ×1
+- FlexUni · ×1
+- FlexUnit 4 · ×1
+- Fluint · ×1
+- Foq · ×1
+- Foresight · ×1
+- Fortran · ×1
+- Foundry · ×1
+- FoxUnit · ×1
+- Free Pascal · ×1
+- Fructose · ×1
+- FsCheck · ×1
+- FsMocks · ×1
+- FsTest · ×1
+- FsUnit · ×1
+- Ftnunit · ×1
+- Fuzzing · ×1
+- GCBLUnit · ×1
+- GHUnit · ×1
+- GLib · ×1
+- GLib Testing · ×1
+- GNOME · ×1
+- GNU General Public License · ×1
+- GNU Octave · ×1
+- GUnit · ×1
+- Gallio · ×1
+- Ganache · ×1
+- Gatling · ×1
+- Gherkin · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Gmock · ×1
+- Go · ×1
+- GoConvey · ×1
+- Google · ×1
+- Google C++ Mocking Framework · ×1
+- Google Guice · ×1
+- Government · ×1
+- Grafana K6 · ×1
+- GrandTestAuto · ×1
+- Green · ×1
+- GroboUtils · ×1
+- HEUTE · ×1
+- HTTP request · ×1
+- HUnit-Plus · ×1
+- Hamcrest · ×1
+- Hammocking · ×1
+- Hardhat · ×1
+- Haskell · ×1
+- HavaRunner · ×1
+- Haxe · ×1
+- Healthcare · ×1
+- Hestia · ×1
+- High-Level Shader Language · ×1
+- Hippomocks · ×1
+- HtmlUnit · ×1
+- HttpUnit · ×1
+- IBM mainframe · ×1
+- IDL · ×1
+- IEUnit · ×1
+- IGOR Pro · ×1
+- IdMUnit · ×1
+- Igloo · ×1
+- Insights · ×1
+- InstaCoverage · ×1
+- Instancio · ×1
+- Instinct · ×1
+- Integrations · ×1
+- Issues · ×1
+- Istanbul/nyc · ×1
+- J3Unit · ×1
+- JBehave · ×1
+- JDave · ×1
+- JExample · ×1
+- JGiven · ×1
+- JMeter · ×1
+- JMock · ×1
+- JMockit · ×1
+- JRuby · ×1
+- JSNUnit · ×1
+- JSSpec · ×1
+- JSTest · ×1
+- JSTest.NET · ×1
+- JSUS · ×1
+- JSUnit · ×1
+- JSpec · ×1
+- JUnitEE · ×1
+- JWalk · ×1
+- JasUnit · ×1
+- Java · ×1
+- Java Server-Side Testing framework · ×1
+- JavaScript · ×1
+- Jmeter · ×1
+- Jnario · ×1
+- John-the-ripper · ×1
+- Js-test-driver · ×1
+- Js-test-runner · ×1
+- JsonSchema · ×1
+- Jtest · ×1
+- Jukito · ×1
+- Kahlan · ×1
+- Kali Linux · ×1
+- Kaputt · ×1
+- Karate · ×1
+- Karma · ×1
+- Katalon Studio · ×1
+- Kiwi · ×1
+- L-Unit · ×1
+- LGPL · ×1
+- LIFT · ×1
+- LaTeX · ×1
+- LabVIEW · ×1
+- LabVIEW Unit Test Framework · ×1
+- LambdaTest · ×1
+- Lasso · ×1
+- Legland's MUnit · ×1
+- Lens · ×1
+- LibU · ×1
+- License · ×1
+- LightBDD · ×1
+- Lighttest · ×1
+- Lime · ×1
+- Lisp · ×1
+- List of GUI testing tools · ×1
+- LoadUI · ×1
+- Locust · ×1
+- Logtalk · ×1
+- Lua · ×1
+- LuaUnit · ×1
+- Lucee · ×1
+- MATLAB · ×1
+- MATLAB xUnit Test Framework · ×1
+- MGunit · ×1
+- MIT · ×1
+- MOxUnit · ×1
+- MPL · ×1
+- MXUnit · ×1
+- Maestro · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- MbUnit · ×1
+- MetaSploit · ×1
+- Microsoft Unit Testing Framework for C++ · ×1
+- Midje · ×1
+- Mimicc · ×1
+- MinUnit · ×1
+- Mock object · ×1
+- MockBox · ×1
+- Mockator · ×1
+- Mockito · ×1
+- Mockrunner · ×1
+- Mocks · ×1
+- Moose · ×1
+- Moq · ×1
+- Mut · ×1
+- MySQL · ×1
+- MyTAP · ×1
+- NBi · ×1
+- NET · ×1
+- NFluent · ×1
+- NMate · ×1
+- NUTester · ×1
+- NUnitAsp · ×1
+- Nala · ×1
+- Name · ×1
+- NanoCppUnit · ×1
+- NaturalSpec · ×1
+- Needle · ×1
+- NetSparker · ×1
+- Nette Tester · ×1
+- Nikto · ×1
+- Nmap · ×1
+- Nodeunit · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- NovaProva · ×1
+- Nuclear.Test · ×1
+- NullUnit · ×1
+- OAKUT · ×1
+- OCUnit · ×1
+- OCaml · ×1
+- OEUnit · ×1
+- OOP · ×1
+- OUnit · ×1
+- ObjcUnit · ×1
+- Object Pascal · ×1
+- Objective-C · ×1
+- OnionTest · ×1
+- OpenEdge Advanced Business Language · ×1
+- OpenPojo · ×1
+- Opmock · ×1
+- Oscar · ×1
+- Other · ×1
+- Overeasy · ×1
+- PBUnit · ×1
+- PFUnit · ×1
+- PGUnit · ×1
+- PGtools · ×1
+- PHP · ×1
+- PHP Unit Testing Framework · ×1
+- PHPSpec · ×1
+- PL/SQL · ×1
+- PL/SQL Unit Testing for Oracle · ×1
+- PRUnit · ×1
+- Pa11y · ×1
+- Pact · ×1
+- ParrotOS · ×1
+- Partners · ×1
+- Perl · ×1
+- Pest · ×1
+- Pex · ×1
+- PhpInlineTest · ×1
+- Phpstan · ×1
+- PicoTest · ×1
+- Pitest · ×1
+- PlUnit · ×1
+- PostgreSQL · ×1
+- PowerBuilder · ×1
+- PowerMock · ×1
+- PowerShell · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Projects · ×1
+- Prolog · ×1
+- Psalm · ×1
+- Pull requests · ×1
+- Puppet · ×1
+- Puppeteer · ×1
+- Puppetry · ×1
+- Python · ×1
+- QtTest · ×1
+- Query language · ×1
+- Quest Software · ×1
+- Quick · ×1
+- QuickCheck++ · ×1
+- QuickTest · ×1
+- QuickUnit.net · ×1
+- R · ×1
+- RBUnit · ×1
+- RCUNIT · ×1
+- README.md · ×1
+- RITEway · ×1
+- RPGUnit · ×1
+- RT · ×1
+- RTRT · ×1
+- RUnit · ×1
+- Racket · ×1
+- Railo · ×1
+- Randoop · ×1
+- Randoop.NET · ×1
+- ReSharper · ×1
+- Readme · ×1
+- ReadyAPI · ×1
+- Rebol · ×1
+- Reflex Unit · ×1
+- Rehersal · ×1
+- Reload · ×1
+- Resource center · ×1
+- RestAssured · ×1
+- RestQA · ×1
+- Rexo · ×1
+- RhUnit · ×1
+- Rhino · ×1
+- Rhino Mocks · ×1
+- RhinoUnit · ×1
+- Roaster · ×1
+- Robolectric · ×1
+- Robotium · ×1
+- Roundup · ×1
+- Rspec-puppet · ×1
+- Ruby · ×1
+- Runit · ×1
+- SAS · ×1
+- SASUnit · ×1
+- SCLUnit · ×1
+- SOAtest · ×1
+- SQL · ×1
+- SQL Developer · ×1
+- SQLUnit · ×1
+- SRFI-64 · ×1
+- STK/Unit · ×1
+- STRIDE · ×1
+- SUnit · ×1
+- SVUnit · ×1
+- SafetyNet · ×1
+- Sahi · ×1
+- ScUnit · ×1
+- Scala · ×1
+- Scala.js · ×1
+- ScalaCheck · ×1
+- Scheme · ×1
+- SchemeUnit · ×1
+- Scilab · ×1
+- Scilab test_run · ×1
+- SeaTest · ×1
+- Security · ×1
+- Security policy · ×1
+- Selenium · ×1
+- Server-side · ×1
+- ShUnit · ×1
+- Shell · ×1
+- ShortCUT · ×1
+- Should DSL · ×1
+- Shoulda · ×1
+- SilkTest · ×1
+- SimpleTest · ×1
+- SimplyVBUnit · ×1
+- Simulink · ×1
+- Simulink Test · ×1
+- Sinon.js · ×1
+- Skip to content · ×1
+- Slacker · ×1
+- Sleipnir · ×1
+- Smalltalk · ×1
+- Smarttester · ×1
+- SnapTest · ×1
+- SoapUI · ×1
+- Specification by example · ×1
+- Speclj · ×1
+- Specta · ×1
+- Specter · ×1
+- Spock · ×1
+- SpryTest · ×1
+- Sput · ×1
+- Squish · ×1
+- Startups · ×1
+- Status · ×1
+- Suitest · ×1
+- Supertest · ×1
+- SureAssert · ×1
+- Swift · ×1
+- Symbian OS Unit · ×1
+- Symfony · ×1
+- SystemVerilog · ×1
+- T.S.T · ×1
+- TAP · ×1
+- TBrun · ×1
+- TDOG · ×1
+- TESSY · ×1
+- TEST · ×1
+- TEST.easy · ×1
+- TF unit test · ×1
+- TMF · ×1
+- TPT · ×1
+- TSQLUnit · ×1
+- TTEST · ×1
+- TUT · ×1
+- TUnit · ×1
+- Tacinga · ×1
+- Tags · ×1
+- Tap4Pascal · ×1
+- Tape · ×1
+- TargetLink · ×1
+- Tau · ×1
+- Tcl · ×1
+- Telerik · ×1
+- Tennison Tests · ×1
+- Terms · ×1
+- Test Automation · ×1
+- Test Dept · ×1
+- Test soon · ×1
+- Test.More · ×1
+- Test.Simple · ×1
+- Test::Able · ×1
+- Test::Builder · ×1
+- Test::Class · ×1
+- Test::DBUnit · ×1
+- Test::Harness · ×1
+- Test::More · ×1
+- Test::Unit · ×1
+- TestApe · ×1
+- TestBox · ×1
+- TestCafe · ×1
+- TestCafé · ×1
+- TestCase · ×1
+- TestComplete · ×1
+- TestDriven.NET · ×1
+- TestIt · ×1
+- TestSimple · ×1
+- Testcontainers · ×1
+- Testeez · ×1
+- Tester · ×1
+- Testify · ×1
+- Testilence · ×1
+- Testim · ×1
+- Testing Types · ×1
+- Testwell CTA++ · ×1
+- Testy.Ts · ×1
+- Theft · ×1
+- TickSpec · ×1
+- TinyOS · ×1
+- TinyUnit · ×1
+- Toad · ×1
+- Traffic Parrot · ×1
+- Training · ×1
+- Transact-SQL · ×1
+- Travis-ci · ×1
+- Trending repos · ×1
+- Trompeloeil · ×1
+- Truffle Suites · ×1
+- Trust Center · ×1
+- TwistedTrial · ×1
+- TypeScript · ×1
+- Tyrtle · ×1
+- UTF · ×1
+- UTF-X · ×1
+- Unit Testing · ×1
+- Unit testing · ×1
+- Unit++ · ×1
+- Unit-test.el · ×1
+- Unit.js · ×1
+- UnitTest++ · ×1
+- UnitTestCg · ×1
+- UnitTesting · ×1
+- Unitils · ×1
+- Unquote · ×1
+- UquoniTest · ×1
+- VBLiteUnit · ×1
+- VHDL · ×1
+- VI Tester · ×1
+- VM · ×1
+- VUnit · ×1
+- VbaUnit · ×1
+- VectorCAST/Ada · ×1
+- VectorCAST/C · ×1
+- VectorCAST/C++ · ×1
+- Vibz Automation · ×1
+- View all files · ×1
+- Visual Assert · ×1
+- Visual Basic · ×1
+- Visual Basic for Applications · ×1
+- Visual FoxPro · ×1
+- Visual Studio · ×1
+- Visual Studio Team Edition for Database Professionals · ×1
+- Visual Studio Unit Testing Framework · ×1
+- Visual T# · ×1
+- Vows · ×1
+- WOTest · ×1
+- WUnit · ×1
+- Wallaby.js · ×1
+- Watir · ×1
+- Why GitHub · ×1
+- WinUnit · ×1
+- WireMock · ×1
+- Wireshark · ×1
+- XCTest · ×1
+- XFunit · ×1
+- XLUnit · ×1
+- XML · ×1
+- XMLUnit · ×1
+- XSD · ×1
+- XSLT · ×1
+- XSLTs · ×1
+- XSLTunit · ×1
+- XSpec · ×1
+- Xojo · ×1
+- XojoUnit · ×1
+- YUI Test · ×1
+- Zofu · ×1
+- Zoran Pandovski · ×1
+- and Java programs that deal with XML data · ×1
+- assert.sh · ×1
+- assertion · ×1
+- awelist · ×1
+- awesome · ×1
+- awesome-list · ×1
+- awesome-lists · ×1
+- awesome-testing · ×1
+- axe-core · ×1
+- bach · ×1
+- bash_unit · ×1
+- bats-core · ×1
+- bdd · ×1
+- beanSpec · ×1
+- cfcUnit · ×1
+- cfix · ×1
+- chuchu · ×1
+- clojure.test · ×1
+- cobol-unit-test · ×1
+- cpptest-lite · ×1
+- crpcut · ×1
+- csUnit · ×1
+- cutee · ×1
+- dartunit · ×1
+- db2unit · ×1
+- dpUInt · ×1
+- easyb · ×1
+- editorconfig · ×1
+- elk-test · ×1
+- filterunit · ×1
+- gitattributes · ×1
+- github · ×1
+- go2xunit · ×1
+- grand-prix · ×1
+- hexUnit · ×1
+- indiscriminate · ×1
+- individual XSLT templates, · ×1
+- integration · ×1
+- intern · ×1
+- jQuery · ×1
+- jqwik · ×1
+- jsUnitTest · ×1
+- jsUnity · ×1
+- jshu · ×1
+- juxy · ×1
+- k6 · ×1
+- lcut · ×1
+- lest · ×1
+- lgtunit · ×1
+- libcester · ×1
+- liblittletest · ×1
+- libunittest · ×1
+- lime · ×1
+- lisp-unit · ×1
+- lua-TestMore · ×1
+- lunit · ×1
+- lychee.toml · ×1
+- matlab.unittest · ×1
+- mettle · ×1
+- mfunit · ×1
+- microtest · ×1
+- mlUnit · ×1
+- mlUnit 2008a · ×1
+- mock++/mockcpp · ×1
+- mockitopp · ×1
+- mockpp · ×1
+- mocks · ×1
+- mojotest · ×1
+- morefluent · ×1
+- munit · ×1
+- nesC · ×1
+- node.js · ×1
+- pFUnit · ×1
+- pgTAP · ×1
+- pl/unit · ×1
+- proUnit · ×1
+- prove · ×1
+- qc · ×1
+- qstest · ×1
+- rackunit · ×1
+- ruby-plsql-spec · ×1
+- sTest · ×1
+- savvytest · ×1
+- screw-unit · ×1
+- script.aculo.us · ×1
+- slUnit · ×1
+- snitch · ×1
+- specs2 · ×1
+- stefil · ×1
+- system · ×1
+- t-unit · ×1
+- tSQLt · ×1
+- tclUnit · ×1
+- teenytest · ×1
+- test · ×1
+- test-framework · ×1
+- test.check · ×1
+- testdouble.js · ×1
+- testing · ×1
+- tests are written in XML/XPath · ×1
+- tinytest · ×1
+- tpunit++ · ×1
+- tsUnit · ×1
+- unexpected · ×1
+- unit.hpp · ×1
+- unverified · ×1
+- upp11 · ×1
+- usfstl · ×1
+- utMySQL · ×1
+- utPLSQL · ×1
+- utTSQL · ×1
+- vREST NG · ×1
+- vbUnit · ×1
+- vbUnitFree · ×1
+- vl-unit · ×1
+- wru · ×1
+- xTests · ×1
+- xUnit++ · ×1
+- z/OS · ×1
+- zUnit · ×1
+- μTest · ×1
+- μt · ×1

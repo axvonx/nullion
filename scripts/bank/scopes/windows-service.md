@@ -11,6 +11,12 @@ A Windows service is a background program registered with the Service Control Ma
 - default-install client services: Xbox Live Auth Manager, Windows Search, Bluetooth Support Service, Windows Audio, Clipboard User Service
 - removed or legacy services: Messenger, Alerter, NetDDE, Indexing Service, Telephony (TapiSrv) in its older forms
 
+## Main sources
+- Windows components: lists Windows system components (471 names new to the bank)
+- Windows communication and services: networking and communication services (45 names new to the bank)
+- Windows services: direct service category (5 names new to the bank)
+- reactos/reactos/base/services: ReactOS reimplementation of NT services (5 names new to the bank)
+
 ## In
 - Any Microsoft service in services.msc on a default install of an NT-family Windows version in the pinned range, client or server.
 - Services a Windows edition ships in its default image but that are removed or renamed in later versions.

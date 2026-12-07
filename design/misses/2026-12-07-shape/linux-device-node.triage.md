@@ -1,0 +1,179 @@
+# Missed-guess triage: linux-device-node.md (2026-12-07)
+
+## linux-device-node · Name a Linux device node
+
+- /dev/X0R (×1): **to the Inbox** (judge unsure) as /dev/X0R (heisenbug): I don't recognise this as a kernel or driver node in devices.txt, so a reviewer should check it.
+- /dev/bttv0 (×1): **to the Inbox** as /dev/bttv0 (race): Node name historically used by the bttv (Bt8x8 TV capture) driver for its video device.
+- /dev/cdrom (×1): **to the Inbox** as /dev/cdrom (off-by-one): Conventional CD-ROM device name documented in the kernel's cdrom driver docs, though often a udev symlink.
+- /dev/core (×1): not an answer: Linux core dumps and kcore live elsewhere; no /dev/core device node exists.
+- /dev/fd (×1): not an answer: A symlink to /proc/self/fd, not a character or block device node.
+- /dev/ftape (×1): **to the Inbox** as /dev/ftape (race): Character device for the ftape QIC floppy-tape driver, listed in devices.txt.
+- /dev/gpmdata (×1): not an answer: A FIFO created by the gpm daemon, not by the kernel or a driver.
+- /dev/i2o* (×1): **to the Inbox** as /dev/i2o/ctl (race): The i2o driver creates /dev/i2o/ctl and i2o block nodes, documented in devices.txt.
+- /dev/log (×1): not an answer: A Unix domain socket created by syslog, not a device node.
+- /dev/modem (×1): **to the Inbox** (judge unsure) as /dev/modem (npe): Usually a distro symlink to a serial tty rather than a kernel-created node; borderline, so a reviewer should check.
+- /dev/mouse (×1): **to the Inbox** (judge unsure) as /dev/mouse (npe): Commonly a udev symlink to a mouse input node; borderline, so a reviewer should check.
+- /dev/nfsd (×1): not an answer: nfsd exposes its interface under /proc/fs/nfsd, not a /dev node.
+- /dev/printer (×1): not an answer: Printers use /dev/lp* nodes; /dev/printer is not a kernel-created node.
+- /dev/pts (×1): not an answer: A directory mount point for devpts, not a device node.
+- /dev/radio (×1): **to the Inbox** as /dev/radio (race): Radio device name used by the V4L radio drivers, documented in devices.txt.
+- /dev/ramdisk (×1): **to the Inbox** (judge unsure) as /dev/ramdisk (heisenbug): Old RAM disk naming is /dev/ram*; I can't confirm /dev/ramdisk as a kernel node, so a reviewer should check.
+- /dev/root (×1): **to the Inbox** as /dev/root (race): The kernel's do_mounts code creates a /dev/root block node for the root device at boot.
+- /dev/scanner (×1): **to the Inbox** (judge unsure) as /dev/scanner (leak): Scanner nodes are usually /dev/usb/scanner* or SANE-managed; I can't confirm this name, so a reviewer should check.
+- /dev/shm (×1): not an answer: A tmpfs mount point directory, not a device node.
+- /dev/stderr (×1): not an answer: A symlink to /proc/self/fd/2, not a device node.
+- /dev/stdin (×1): not an answer: A symlink to /proc/self/fd/0, not a device node.
+- /dev/stdout (×1): not an answer: A symlink to /proc/self/fd/1, not a device node.
+- /dev/swap (×1): not an answer: Swap is configured by path or UUID, and no kernel-created /dev/swap node exists.
+- /dev/tape (×1): **to the Inbox** (judge unsure) as /dev/tape (leak): Usually a udev alias for st0; borderline, so a reviewer should check.
+- 1077960495b9 (×1): not an answer: Not a path under /dev, just a random string.
+- Administration (×1): not an answer: A section heading in kernel documentation, not a /dev device node.
+- Adopters (×1): not an answer: A word from the Linux adoption or users context, not a device node under /dev.
+- Adoption (×1): not an answer: A topic heading about Linux adoption, not a device node under /dev.
+- Alabaster 0.7.16 (×1): not an answer: A Sphinx documentation theme version, not a device node under /dev.
+- All development-process docs (×1): not an answer: A documentation index phrase, not a device node under /dev.
+- Block-layer and filesystem administration (×1): not an answer: A documentation section title about kernel subsystems, not a device node.
+- Booting process (×1): not an answer: A general concept about system startup, not a device node.
+- Booting the kernel (×1): not an answer: A documentation heading about kernel startup, not a device node.
+- Build system (×1): not an answer: A general software concept for compiling the kernel, not a device node.
+- CPU architectures (×1): not an answer: A topic about processor families, not a device node under /dev.
+- Category (×1): not an answer: A generic label or wiki category, not a device node under /dev.
+- Code of conduct (×1): not an answer: A community policy document, not a device node under /dev.
+- CompTIA Linux+ (×1): not an answer: A professional certification, not a device node under /dev.
+- Controversies (×1): not an answer: A section heading about criticism, not a device node.
+- Core API (×1): not an answer: A kernel programming interface documentation heading, not a device node.
+- Core-kernel subsystems (×1): not an answer: A documentation topic about kernel internals, not a device node.
+- Criticism of Linux (×1): not an answer: An article topic about critiques of Linux, not a device node.
+- Desktop (×1): not an answer: A generic term for a user interface environment, not a device node.
+- Development process (×1): not an answer: A documentation topic about kernel development, not a device node.
+- Development tools (×1): not an answer: A general category of software tools, not a device node.
+- Device-specific guides (×1): not an answer: A documentation heading for hardware guides, not a device node itself.
+- Distributions (×1): not an answer: A general term for Linux distributions, not a device node.
+- Distributions list (×1): not an answer: A list of Linux distributions, not a device node under /dev.
+- Distributions that run from RAM (×1): not an answer: A category of live Linux systems, not a device node under /dev.
+- DistroWatch (×1): not an answer: A website tracking Linux distributions, not a device node under /dev.
+- Documentation (×1): not an answer: A documentation section or word, not a /dev node.
+- Documentation for /proc/sys (×1): not an answer: A documentation page about procfs, not a device node.
+- Documentation/process/submitting-patches.rst (×1): not an answer: A kernel documentation file, not a device node.
+- Driver APIs (×1): not an answer: A kernel documentation section, not a device node.
+- Embedded (×1): not an answer: A general topic, not a device node.
+- Everything else (×1): not an answer: Not a device node name.
+- Fault injection (×1): not an answer: A kernel debugging feature, not a /dev node.
+- Feature status on all architectures (×1): not an answer: A kernel documentation page title, not a device node.
+- Filesystem Hierarchy Standard (×1): not an answer: A standard describing directory layout, not a device node.
+- Firmware (×1): not an answer: A general category, not a /dev device node.
+- Firmware and Devicetree (×1): not an answer: A kernel documentation topic, not a device node.
+- Free Software Magazine (×1): not an answer: A publication, not a device node.
+- Free and open-source software portal (×1): not an answer: A website portal, not a device node.
+- Full Circle (×1): not an answer: Full Circle Magazine, a publication, not a device node.
+- GNU/Linux naming controversy (×1): not an answer: A Wikipedia-style article topic, not a device node.
+- Gaming (×1): not an answer: A general topic, not a device node.
+- General comparison (×1): not an answer: A generic phrase, not a device node.
+- General guides to kernel administration (×1): not an answer: A documentation category, not a device node.
+- Gitiles (×1): not an answer: Google's git web viewer, not a device node.
+- H. Peter Anvin (×1): not an answer: A kernel developer's name, not a device node.
+- Hacking guide (×1): not an answer: A documentation title, not a device node.
+- Hardware vulnerabilities (×1): not an answer: A topic about CPU security issues, not a /dev node.
+- How CPU topology info is exported via sysfs (×1): not an answer: A documentation page title about sysfs, not a device node.
+- IANA (×1): not an answer: An organisation that assigns numbers, not a device node.
+- Internet (×1): not an answer: A general network concept, not a device node.
+- Kernel oops (×1): not an answer: A kernel oops is an error report, not a device node under /dev.
+- LWN.net (×1): not an answer: LWN.net is a news website about Linux, not a device node.
+- Licensing rules (×1): not an answer: Licensing rules are a policy topic, not a device node.
+- Lightweight (×1): not an answer: Lightweight is an adjective, not a device node.
+- Linus's law (×1): not an answer: Linus's law is a software-development maxim, not a device node.
+- Linux (×1): not an answer: Linux is the kernel itself, not a device node under /dev.
+- Linux ABI description (×1): not an answer: This is a kernel documentation topic, not a device node.
+- Linux Counter (×1): not an answer: The Linux Counter is a user-registration project, not a device node.
+- Linux Device List (×1): not an answer: This names the devices.txt document, not a device node under /dev.
+- Linux Documentation Project (×1): not an answer: The Linux Documentation Project is a documentation group, not a device node.
+- Linux Format (×1): not an answer: Linux Format is a magazine, not a device node.
+- Linux Foundation (×1): not an answer: The Linux Foundation is an organisation, not a device node.
+- Linux Gazette (×1): not an answer: Linux Gazette is a publication, not a device node.
+- Linux Journal (×1): not an answer: Linux Journal is a magazine, not a device node.
+- Linux Magazine (×1): not an answer: Linux Magazine is a publication, not a device node.
+- Linux Mark Institute (×1): not an answer: The Linux Mark Institute administers the Linux trademark and is not a device node.
+- Linux Outlaws (×1): not an answer: Linux Outlaws is a podcast, not a device node.
+- Linux Security Module Usage (×1): not an answer: This is a kernel documentation topic, not a device node.
+- Linux Standard Base (×1): not an answer: The Linux Standard Base is a standard specification, not a device node.
+- Linux User Group (×1): not an answer: A Linux User Group is a community, not a device node.
+- Linux Voice (×1): not an answer: Linux Voice is a magazine, not a device node.
+- Linux allocated devices (×1): not an answer: This is the title of the devices.txt registry, not a device node under /dev.
+- Linux kernel (×1): not an answer: The Linux kernel is software, not a device node under /dev.
+- Linux kernel documentation (×1): not an answer: This is a documentation collection, not a device node.
+- Linux kernel release 6.x <http://kernel.org/> (×1): not an answer: This is a version string with a URL, which is page text and not a device node.
+- Linux malware (×1): not an answer: Refers to a class of software threats, not a device node under /dev.
+- Linux portal (×1): not an answer: A Wikipedia portal page, not a device node.
+- Linux portal Free and open-source software portal Category (×1): not an answer: Page text from a Wikipedia navigation box, not a device node.
+- Linux-libre (×1): not an answer: A kernel distribution fork, not a device node.
+- Linux.com (×1): not an answer: A website domain, not a device node.
+- LinuxChix (×1): not an answer: A community organisation, not a device node.
+- LinuxUser (×1): not an answer: A magazine, not a device node.
+- LinuxUser Ubuntu User (×1): not an answer: Magazine names, not a device node.
+- List of software package managers (×1): not an answer: A Wikipedia list article title, not a device node.
+- Livepatching (×1): not an answer: A kernel feature for patching running code, not a device node.
+- Locking (×1): not an answer: A kernel synchronisation concept, not a device node.
+- LugRadio (×1): not an answer: A podcast, not a device node.
+- Maintainer handbook (×1): not an answer: A kernel documentation title, not a device node.
+- Media (×1): **to the Inbox** (judge unsure) as Media (race): Possibly meant as /dev/media, the media controller nodes (/dev/mediaX) documented in kernel docs, but the bare word is not a specific node path.
+- Mobile (×1): not an answer: A general word with no device node meaning.
+- Netbook-specific comparison (×1): not an answer: Wikipedia page text, not a device node.
+- Organizations (×1): not an answer: A category heading, not a device node.
+- Package format (×1): not an answer: A software packaging concept, not a device node.
+- Package manager (×1): not an answer: A software tool category, not a device node.
+- Package manager Package format (×1): not an answer: Page text about software packaging, not a device node.
+- Page source (×1): not an answer: A web page concept, not a device node.
+- Perf events and tool security (×1): not an answer: A kernel documentation section title, not a device node.
+- Phoronix (×1): not an answer: A website, not a device node.
+- Portuguese (×1): not an answer: A language, not a device node.
+- Privacy (×1): not an answer: A general concept, not a device node.
+- Private Use Area (×1): not an answer: A Unicode code point range, not a device node under /dev.
+- Range of use (×1): not an answer: A generic phrase, not a device node.
+- Red Hat (×1): not an answer: A company, not a device node.
+- Reporting issues (×1): not an answer: Documentation page text, not a device node.
+- Revolution OS (×1): not an answer: A documentary about Linux, not a device node.
+- Rules on how to access information in sysfs (×1): not an answer: A description of sysfs access rules, not a device node.
+- Rust (×1): not an answer: A programming language, not a device node.
+- SCL discussion ... (×1): not an answer: Page text fragment, not a device node.
+- SCO and Linux (×1): not an answer: A legal dispute topic, not a device node.
+- Security certifications (×1): not an answer: A generic topic, not a device node.
+- Security-focused operating system (×1): not an answer: A category description, not a device node.
+- Several namespace registries for the Linux Standard Base (×1): not an answer: A descriptive phrase, not a device node.
+- Show Source (×1): not an answer: A documentation page UI label, not a device node.
+- Sphinx 5.3.0 (×1): not an answer: A documentation tool version, not a device node.
+- State/government-sponsored (×1): not an answer: A generic phrase, not a device node.
+- Submitting patches (×1): not an answer: A documentation topic, not a device node.
+- Subsystems (×1): not an answer: A generic term, not a device node.
+- Tanenbaum–Torvalds debate (×1): not an answer: A historical debate, not a device node.
+- Terms (×1): not an answer: A generic word, not a device node.
+- Testing guide (×1): not an answer: A documentation topic, not a device node.
+- The Code (×1): not an answer: A generic phrase, not a device node.
+- The Linux Assigned Names and Numbers Authority (×1): not an answer: LANANA maintains the device registry (devices.txt) but is an organisation, not a device node.
+- The Linux Kernel (×1): not an answer: The kernel itself, not a device node.
+- The Linux kernel user's and administrator's guide (×1): not an answer: A documentation title, not a device node.
+- The alternate device name (×1): not an answer: A descriptive phrase, not a named device node.
+- The symbolic link name (×1): not an answer: A generic description of a symlink, not a device node under /dev.
+- The “tty” name (×1): **to the Inbox** as tty (npe): /dev/tty is a standard character device node for the controlling terminal, documented in devices.txt.
+- Tracing (×1): not an answer: A kernel subsystem or activity, not a device node.
+- Tracking down and identifying problems (×1): not an answer: A description of debugging, not a device node.
+- Translations (×1): not an answer: Refers to localisation work, not a device node.
+- Tux (×1): not an answer: The Linux mascot, not a device node.
+- Ubuntu User (×1): not an answer: A user-account concept, not a device node.
+- Unicode (×1): not an answer: A character encoding standard, not a device node.
+- Unsorted documentation (×1): not an answer: A documentation heading in the kernel tree, not a device node.
+- Userspace API (×1): not an answer: A documentation section name, not a device node.
+- Userspace tools (×1): not an answer: A documentation section name, not a device node.
+- Workload analysis (×1): not an answer: A general performance-analysis topic, not a device node.
+- Writing documentation (×1): not an answer: A documentation section name, not a device node.
+- admin-guide (×1): not an answer: A Documentation subdirectory in the kernel tree, not a device node.
+- android (×1): not an answer: Android has device nodes such as binder and ashmem, but 'android' alone is not a node name.
+- common (×1): not an answer: A generic word with no matching device node under /dev.
+- completed LANANA proposal (×1): not an answer: A document status, not a device node.
+- device nodes (×1): not an answer: The general category asked about, not a specific node name.
+- file (×1): not an answer: A generic term, not a device node under /dev.
+- http://lanana.org (×1): not an answer: A URL, not a device node.
+- https://www.pathname.com/fhs/ (×1): not an answer: A URL to the Filesystem Hierarchy Standard, not a device node.
+- json (×1): not an answer: A data format, not a device node.
+- kernel (×1): not an answer: The kernel itself, not a device node.
+- more… (×1): not an answer: Page text, not a device node.
+- txt (×1): not an answer: A file extension, not a device node.

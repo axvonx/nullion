@@ -1,0 +1,424 @@
+# Missed-guess triage: x86-cpu-feature-flag.md (2026-12-06)
+
+## x86-cpu-feature-flag · Name an x86 CPU feature flag
+
+- /proc/cpuinfo (×1): not an answer: It is a file path, not a CPU feature flag.
+- 0=RIP (×1): not an answer: It is not a real CPU feature flag.
+- 0Ah (×1): not an answer: It is a hex number, not a named feature flag.
+- 0Bh (×1): not an answer: It is a hex number, not a named feature flag.
+- 0Ch (×1): not an answer: It is a hex number, not a named feature flag.
+- 0Dh (×1): not an answer: It is a hex number, not a named feature flag.
+- 0Eh (×1): not an answer: It is a hex number, not a named feature flag.
+- 0Fh (×1): not an answer: It is a hex number, not a named feature flag.
+- 0h (×1): not an answer: It is a bare hex number, not a named feature flag.
+- 0x (×1): not an answer: It is an incomplete hex prefix, not a feature flag.
+- 10h (×1): not an answer: It is an AMD family number, not a feature flag.
+- 11h (×1): not an answer: It is a hex number, not a named feature flag.
+- 12h (×1): not an answer: It is a hex number, not a named feature flag.
+- 13h (×1): not an answer: It is a hex number, not a named feature flag.
+- 14h (×1): not an answer: It is a hex number, not a named feature flag.
+- 15h (×1): not an answer: It is an AMD family number, not a feature flag.
+- 16h (×1): not an answer: It is an AMD family number, not a feature flag.
+- 17h (×1): not an answer: It is an AMD family number, not a feature flag.
+- 180nm Athlon (×1): not an answer: It refers to a process node and product, not a feature flag.
+- 18h (×1): not an answer: It is a hex number, not a named feature flag.
+- 19h (×1): not an answer: It is an AMD family number, not a feature flag.
+- 1=LIP (×1): not an answer: It is a joke string, not a real feature flag.
+- 1Ah (×1): not an answer: It is a hex number, not a named feature flag.
+- 1h (×1): not an answer: It is a bare hex number, not a named feature flag.
+- 1x (×1): not an answer: It is not a real feature flag.
+- 2h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 2x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 3h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 3x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 4h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 4x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 5h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 5x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 5x86 (×1): not an answer: Names a Cyrix CPU family, not a feature flag.
+- 6h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 6x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 7h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 7x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 8h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 8x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 9h (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- 9x (×1): not an answer: Not a CPU feature flag reported by CPUID or /proc/cpuinfo.
+- ACPI (×1): **to the Inbox** as ACPI (leak): The 'acpi' flag appears in Linux /proc/cpuinfo on x86 systems, though few players would think of it as a CPU flag.
+- AMD (×1): not an answer: Names a manufacturer, not a feature flag.
+- AMD Fam ≥17h (×1): not an answer: Names a CPU family range, not a feature flag.
+- AMD Geode GX (×1): not an answer: Names a CPU product line, not a feature flag.
+- AMD Jaguar (×1): not an answer: Names a CPU microarchitecture, not a feature flag.
+- AMD Jaguar [ 257 ] (×1): not an answer: Names a CPU microarchitecture, not a feature flag.
+- AMD-Vi / VT-d (×1): not an answer: These are IOMMU technologies, not flags reported by CPUID or /proc/cpuinfo.
+- AMD64 (×1): not an answer: Names the x86-64 architecture, not a feature flag; the related flag is 'lm'.
+- AMD64 Technology Indirect Branch Control Extension (×1): **to the Inbox** as AMD64 Technology Indirect Branch Control Extension (heisenbug): AMD's official name for the indirect branch control feature (IBRS/IBPB) reported via CPUID and in /proc/cpuinfo.
+- APIC (×1): **to the Inbox** as APIC (npe): The 'apic' flag appears in /proc/cpuinfo and reports Advanced Programmable Interrupt Controller support.
+- APX (×1): **to the Inbox** as APX (race): Intel's Advanced Performance Extensions, reported as the apx_f flag in CPUID and /proc/cpuinfo.
+- ARM (×1): not an answer: ARM is a processor architecture family, not an x86 feature flag.
+- ARM architectures (×1): not an answer: Refers to ARM processor architectures, not x86 CPU feature flags.
+- ASCII (×1): not an answer: ASCII is a character encoding, not a CPU feature flag.
+- ASF (×1): not an answer: Alert Standard Format is a management specification, not a CPUID or /proc/cpuinfo flag.
+- ASIC (×1): not an answer: ASIC is a generic chip category, not an x86 CPU feature flag.
+- AVX10 (×1): **to the Inbox** as AVX10 (race): Intel's AVX10 vector extension, reported via CPUID and in /proc/cpuinfo as avx10 flags.
+- Advanced Micro Devices (×1): not an answer: This is a company name, not a CPU feature flag.
+- Advanced Performance Extensions (×1): the model's name 'APX' is **in the Inbox only: still rejected in play**: Expansion of APX, Intel's extension reported as the apx_f flag.
+- Advanced Programmable Interrupt Controller (×1): the model's name 'APIC' is **in the Inbox only: still rejected in play**: Expansion of APIC, reported as the 'apic' flag in /proc/cpuinfo.
+- Advanced Vector Extensions 2 (×1): the model's name 'AVX2' is already in the bank: Expansion of AVX2, reported as the 'avx2' flag in CPUID and /proc/cpuinfo.
+- Advanced bit manipulation (×1): **to the Inbox** as ABM (leak): Expansion of ABM, reported as the 'abm' flag in /proc/cpuinfo.
+- Alder Lake (×1): not an answer: Alder Lake is an Intel processor codename, not a feature flag.
+- Alpha (×1): not an answer: Alpha is the DEC processor architecture, not an x86 feature flag.
+- Alpha MVI (×1): not an answer: MVI is a multimedia extension of the Alpha architecture, not x86.
+- Apple Rosetta 2 (×1): not an answer: Rosetta 2 is Apple's x86-to-ARM translation layer, not a CPU feature flag.
+- Archived (×1): not an answer: Not a CPU feature flag.
+- Athlon (×1): not an answer: Athlon is an AMD processor brand, not a feature flag.
+- Athlon 64 (×1): not an answer: Athlon 64 is an AMD processor line, not a feature flag.
+- Athlon MP (×1): not an answer: Athlon MP is an AMD processor line, not a feature flag.
+- Athlon XP (×1): not an answer: Athlon XP is an AMD processor line, not a feature flag.
+- Atom (×1): not an answer: Atom is an Intel processor line, not a feature flag.
+- AuthenticAMD (×1): not an answer: This is the vendor_id string in /proc/cpuinfo, not a feature flag.
+- Ax (×1): not an answer: Not a CPU feature flag; it is not a CPUID or /proc/cpuinfo flag name.
+- BIOS (×1): not an answer: Firmware, not a CPU feature flag.
+- Binary (×1): not an answer: A number system or file format, not a CPU feature flag.
+- Bit (×1): not an answer: A unit of data, not a CPU feature flag.
+- Bit Manipulation Instruction Set 1 (×1): the model's name 'BMI1' is already in the bank: BMI1 is reported as the bmi1 flag in /proc/cpuinfo on x86 CPUs.
+- Bit Manipulation Instruction Set 2 (×1): the model's name 'BMI2' is already in the bank: BMI2 is reported as the bmi2 flag in /proc/cpuinfo on x86 CPUs.
+- Bit manipulation (×1): not an answer: A generic concept, not a named CPU feature flag.
+- Bitdefender (×1): not an answer: An antivirus vendor, not a CPU feature flag.
+- Bitdefender Napoca (×1): not an answer: A Bitdefender product name, not a CPU feature flag.
+- Bits (×1): not an answer: A unit of data, not a CPU feature flag.
+- Bobcat (×1): not an answer: An AMD CPU microarchitecture, not a feature flag.
+- Bulldozer (×1): not an answer: An AMD CPU microarchitecture, not a feature flag.
+- Butterfly (×1): not an answer: Not a CPU feature flag.
+- Bx (×1): not an answer: Not a CPU feature flag.
+- C7 (×1): not an answer: A VIA processor family or C-state name, not a feature flag.
+- CLMUL (×1): the model's name 'PCLMULQDQ' is already in the bank: CLMUL is shorthand for the carry-less multiply feature, reported as the pclmulqdq flag.
+- CPU (×1): not an answer: The general hardware component, not a specific feature flag.
+- CPU-X (×1): not an answer: A system information tool, not a CPU feature flag.
+- CPU-Z (×1): not an answer: A system information tool, not a CPU feature flag.
+- CR3 (×1): not an answer: A control register, not a feature flag reported by CPUID or /proc/cpuinfo.
+- CR4 (×1): not an answer: A control register, not a feature flag reported by CPUID or /proc/cpuinfo.
+- CR4.MCE (×1): not an answer: A control register bit, not a CPUID or /proc/cpuinfo feature flag name.
+- CR4.PGE (×1): not an answer: A control register bit, not a CPUID or /proc/cpuinfo feature flag name.
+- CR8 (×1): not an answer: A control register, not a feature flag reported by CPUID or /proc/cpuinfo.
+- Celeron (×1): not an answer: An Intel processor product line, not a feature flag.
+- Centaur (×1): not an answer: A CPU vendor name, not a feature flag.
+- Centaur CNS (×1): not an answer: A processor family name, not a feature flag.
+- Compaq (×1): not an answer: A computer company, not a feature flag.
+- Compressed instructions (×1): not an answer: A generic concept, not a named CPUID or cpuinfo flag.
+- Core 2 Duo (×1): not an answer: A processor product line, not a feature flag.
+- Core 2 Duo 8000 series (×1): not an answer: A processor model series, not a feature flag.
+- Core Duo (×1): not an answer: A processor product line, not a feature flag.
+- Crystal (×1): not an answer: Not a CPU feature flag name.
+- Crystalwell (×1): not an answer: An Intel eDRAM cache package, not a CPUID or cpuinfo flag.
+- Cx (×1): not an answer: Not a recognised feature flag; a fragment of a Cyrix processor name.
+- Cyrix (×1): not an answer: A CPU vendor name, not a feature flag.
+- Cyrix 5x86 (×1): not an answer: A processor model, not a feature flag.
+- Cyrix 6x86 (×1): not an answer: A processor model, not a feature flag.
+- DEC Alpha (×1): not an answer: A non-x86 processor architecture.
+- DEI (×1): not an answer: Not a CPU feature flag name.
+- DM&P Vortex86 EX2 (×1): not an answer: A processor product, not a feature flag.
+- DSP (×1): not an answer: A generic concept, not a named x86 CPUID or cpuinfo flag.
+- Duty Cycling (×1): **to the Inbox** as Hardware Duty Cycling (heisenbug): The HDC feature bit reported in CPUID leaf 06H EAX, though few players would know it.
+- Dx (×1): not an answer: Not a feature flag; a fragment of Intel 486DX-style model naming.
+- E (×1): not an answer: Not a feature flag name.
+- EAX (×1): not an answer: A general-purpose register, not a feature flag.
+- EBX (×1): not an answer: A general-purpose register, not a feature flag.
+- ECX (×1): not an answer: A general-purpose register, not a feature flag.
+- EDX (×1): not an answer: A general-purpose register, not a feature flag.
+- EFLAGS register (×1): not an answer: A status register, not a feature flag.
+- EVEX prefix (×1): not an answer: EVEX is an instruction encoding prefix, not a CPU feature flag.
+- Earlier Intel 486 (×1): not an answer: A processor model, not a feature flag.
+- Easter egg (×1): not an answer: Not a CPU feature flag.
+- Efficeon (×1): not an answer: A Transmeta processor, not a feature flag.
+- Elbrus-MCST (×1): not an answer: A processor family or vendor, not a feature flag.
+- Ex (×1): not an answer: Not a recognizable CPU feature flag.
+- Excavator (×1): not an answer: An AMD microarchitecture, not a feature flag.
+- Extended 3DNow! (×1): **to the Inbox** as Extended 3DNow! (leak): Corresponds to the 3dnowext flag in /proc/cpuinfo.
+- FCMOV (×1): not an answer: The name of the instructions, which share the CMOV feature bit rather than a separate flag.
+- FEX-Emu (×1): not an answer: An emulator, not a CPU feature flag.
+- FFI (×1): not an answer: A foreign function interface, not a CPU feature flag.
+- FP16 (×1): not an answer: Ambiguous; no flag is named exactly FP16 (avx512_fp16 is the closest).
+- FX!32 (×1): not an answer: Digital's x86 emulator, not a CPU feature flag.
+- Family ID + Extended Family ID (×1): not an answer: CPUID identification fields, not feature flags.
+- Fused multiply-add (×1): the model's name 'FMA' is already in the bank: The fma flag, reported by CPUID and /proc/cpuinfo.
+- Fx (×1): not an answer: Not a recognizable CPU feature flag.
+- General-purpose registers (×1): not an answer: A register category, not a feature flag.
+- Genuine RDC (×1): not an answer: A CPUID vendor string, not a feature flag.
+- GenuineAO486 (×1): not an answer: A vendor string for a soft CPU, not a feature flag.
+- GenuineIntel (×1): not an answer: A CPUID vendor string, not a feature flag.
+- Geode (×1): not an answer: A processor family, not a feature flag.
+- Geode by NSC (×1): not an answer: A processor family, not a feature flag.
+- Gibibyte (×1): not an answer: A unit of memory, not a CPU feature flag.
+- Hygon (×1): not an answer: A processor vendor, not a feature flag.
+- Hygon Dhyana (×1): not an answer: A processor family, not a feature flag.
+- HygonGenuine (×1): not an answer: It is a CPUID vendor string, not a feature flag.
+- Hyper-V (×1): not an answer: It is Microsoft's hypervisor, not a CPU feature flag.
+- Hypervisors (×1): not an answer: It is a general concept, not a named flag; the flag is 'hypervisor'.
+- Hz (×1): not an answer: It is a unit of frequency, not a feature flag.
+- IA32_HWP_STATUS (×1): not an answer: It is an MSR, not a flag reported by CPUID or /proc/cpuinfo.
+- IA32_PM_CTL1 (×1): not an answer: It is an MSR, not a flag reported by CPUID or /proc/cpuinfo.
+- IA64 (×1): not an answer: It is the Itanium architecture, not x86.
+- IBM (×1): not an answer: It is a company, not a CPU feature flag.
+- IDT (×1): not an answer: It is a company name, not a CPU feature flag.
+- IDT WinChip (×1): not an answer: It is a processor line, not a feature flag.
+- IP core (×1): not an answer: It is a generic term for licensed hardware blocks, not a CPU flag.
+- Instruction Based Sampling (×1): **to the Inbox** as Instruction Based Sampling (IBS) (race): AMD's IBS is reported in /proc/cpuinfo as the 'ibs' flag.
+- Instruction set (×1): not an answer: It is a generic concept, not a named feature flag.
+- Intel (×1): not an answer: It is a company name, not a feature flag.
+- Intel 486 (×1): not an answer: It is a processor, not a feature flag.
+- Intel 64 and IA-32 Architectures Software Developer's Manual (×1): not an answer: It is a document, not a feature flag.
+- Intel Atom (×1): not an answer: It is a processor line, not a feature flag.
+- Intel Core (×1): not an answer: It is a processor line, not a feature flag.
+- Intel HAXM (×1): not an answer: It is a hypervisor accelerator software product, not a CPU flag.
+- Intel KGT (×1): not an answer: It is a security technology not reported as a CPUID or /proc/cpuinfo flag.
+- Intel Overdrive Processor (×1): not an answer: It is a product line, not a feature flag.
+- Intel Turbo Boost (×1): not an answer: It is a feature, but no flag with this name appears in /proc/cpuinfo.
+- Intel VT-x or AMD-v virtualization (×1): **to the Inbox** as Intel VT-x / AMD-V (npe): These are reported as the 'vmx' and 'svm' flags in /proc/cpuinfo.
+- Intel x86 Architecture Distribution of Trusty OS (×1): not an answer: It is a software distribution, not a feature flag.
+- Itanium (×1): not an answer: It is an IA-64 processor family, not x86.
+- Itanium 2 (×1): not an answer: Itanium 2 is an IA-64 processor, not an x86 CPU feature flag.
+- Ivy Bridge (×1): not an answer: Ivy Bridge is an Intel microarchitecture codename, not a feature flag.
+- Ivy Bridge -based processors (×1): not an answer: This describes processors built on a microarchitecture, not a feature flag.
+- Jaguar (×1): not an answer: Jaguar is an AMD microarchitecture, not a feature flag.
+- K10 (×1): not an answer: K10 is an AMD microarchitecture, not a feature flag.
+- K5 (×1): not an answer: K5 is an AMD processor family, not a feature flag.
+- K6 (×1): not an answer: K6 is an AMD processor family, not a feature flag.
+- K8 (×1): not an answer: K8 is an AMD microarchitecture, not a feature flag.
+- KVM (×1): not an answer: KVM is a Linux virtualization subsystem, not a CPU feature flag.
+- Katmai (×1): not an answer: Katmai is the codename for an early Pentium III, not a feature flag.
+- L (×1): not an answer: A single letter names no CPU feature flag.
+- LZCNT (×1): **to the Inbox** as LZCNT (leak): LZCNT is a real x86 CPUID feature bit (leading zero count), exposed via the abm flag in /proc/cpuinfo.
+- LaGrande (×1): not an answer: LaGrande is Intel's name for its TXT technology, not a CPUID flag name.
+- Later Intel 486 and Pentium (×1): not an answer: This names processor families, not a feature flag.
+- Learn how and when to remove this message (×1): not an answer: This is Wikipedia maintenance boilerplate, not a feature flag.
+- Linux KVM (×1): not an answer: Linux KVM is a virtualization subsystem, not a CPU feature flag.
+- Linux KVM Hv" [ 161 ] (×1): not an answer: This is a citation artifact, not a feature flag.
+- Linux Kernel (×1): not an answer: The Linux kernel is software, not a CPU feature flag.
+- Llano (×1): not an answer: Llano is an AMD APU codename, not a feature flag.
+- Lockheed Martin (×1): not an answer: Lockheed Martin is a company, not a CPU feature flag.
+- Lockheed Martin LMHS (×1): not an answer: This is a company-related term, not a CPU feature flag.
+- Long mode (×1): **to the Inbox** as Long mode (leak): Long mode is the x86-64 operating mode, reported by CPUID as the LM bit and shown as the lm flag in /proc/cpuinfo.
+- MAX (×1): not an answer: MAX names no real x86 CPU feature flag.
+- MBE8C-PC v.2 (×1): not an answer: This is a board or product model, not a CPU feature flag.
+- MCST (×1): not an answer: MCST is a Russian processor company, not a feature flag.
+- MCST Elbrus (×1): not an answer: Elbrus is a non-x86 processor family from MCST, not an x86 feature flag.
+- MDMX (×1): not an answer: MDMX is a MIPS multimedia extension, not an x86 feature.
+- MIPS (×1): not an answer: MIPS is a non-x86 architecture, not a feature flag.
+- MIPS-3D (×1): not an answer: MIPS-3D is a MIPS extension, not an x86 feature flag.
+- MIPS16e ASE (×1): not an answer: MIPS16e is a MIPS application-specific extension, not an x86 feature flag.
+- MIPS32/64 (×1): not an answer: MIPS32/64 are non-x86 architecture specifications.
+- MSRs (×1): not an answer: MSRs are model-specific registers, not a named feature flag.
+- MSVC (×1): not an answer: MSVC is Microsoft's C/C++ compiler, not a CPU feature.
+- MVI (×1): not an answer: MVI is an Alpha architecture extension, not an x86 feature flag.
+- MXCSR (×1): not an answer: MXCSR is an SSE control/status register, not a feature flag.
+- MXU (×1): not an answer: MXU is a MIPS extension unit, not an x86 feature flag.
+- Machine Check Exception (×1): **to the Inbox** as Machine Check Exception (leak): The x86 'mce' flag in CPUID and /proc/cpuinfo denotes Machine Check Exception support.
+- Machine check architecture (×1): **to the Inbox** as Machine Check Architecture (race): The x86 'mca' flag in CPUID and /proc/cpuinfo denotes Machine Check Architecture support.
+- Machine-check exceptions (×1): the model's name 'Machine Check Exception' is **in the Inbox only: still rejected in play**: The x86 'mce' flag in CPUID and /proc/cpuinfo denotes Machine Check Exception support.
+- MediaGX (×1): not an answer: MediaGX is a Cyrix/National Semiconductor processor line, not a feature flag.
+- MediaGXm (×1): not an answer: MediaGXm is a Cyrix processor line, not a feature flag.
+- Memory Type Range Registers (×1): **to the Inbox** as Memory Type Range Registers (leak): The x86 'mtrr' flag in CPUID and /proc/cpuinfo denotes MTRR support.
+- Meteor Lake (×1): not an answer: Meteor Lake is an Intel processor codename, not a feature flag.
+- Meteor Lake -based processors (×1): not an answer: This names a processor family, not an x86 feature flag.
+- MiSTer (×1): not an answer: MiSTer is an FPGA retro-computing project, not a feature flag.
+- MiSTer AO486 (×1): not an answer: MiSTer AO486 is an FPGA 486 core, not a CPU feature flag.
+- Microsoft Hyper-V (×1): not an answer: Hyper-V is a hypervisor product, not a CPU feature flag.
+- Model-specific registers (×1): not an answer: This names the registers themselves rather than a feature flag.
+- Montgomery Multiplier (×1): not an answer: Montgomery multiplication is an algorithm, not a named x86 feature flag.
+- Motorola 68000 series (×1): not an answer: The 68000 series is a non-x86 processor family, not a feature flag.
+- Motorola 68010 (×1): not an answer: It is a 68000-family CPU model, not an x86 feature flag.
+- NEON (×1): not an answer: It is an ARM SIMD extension, not an x86 feature flag.
+- NET (×1): not an answer: It is not a CPU feature flag.
+- NMI (×1): not an answer: It is an interrupt signal, not a CPUID or cpuinfo feature flag.
+- National Semiconductor (×1): not an answer: It is a company, not a feature flag.
+- Nehalem (×1): not an answer: It is an Intel microarchitecture, not a feature flag.
+- Nehalem -based processors (×1): not an answer: It describes processors, not a feature flag.
+- Nested Paging (×1): **to the Inbox** as Nested Paging (leak): AMD-V's nested page tables feature, reported as the npt flag in /proc/cpuinfo.
+- NetBSD NVMM (×1): not an answer: It is a hypervisor, not a CPU feature flag.
+- NetBurst (×1): not an answer: It is an Intel microarchitecture, not a feature flag.
+- NexGen (×1): not an answer: It is a former CPU company, not a feature flag.
+- NexGenDriven (×1): not an answer: It is not a real CPU feature flag.
+- Non-Maskable interrupt (×1): not an answer: It is an interrupt type, not a feature flag.
+- Northbridge (×1): not an answer: It is a chipset component, not a feature flag.
+- OEM (×1): not an answer: It is a business term, not a feature flag.
+- One such implementation (×1): not an answer: It is not a named CPU feature.
+- OpenBSD (×1): not an answer: It is an operating system, not a feature flag.
+- OpenBSD VMM (×1): not an answer: It is a hypervisor, not a CPU feature flag.
+- Original equipment manufacturer (×1): not an answer: It is a business term, not a feature flag.
+- P-state (×1): not an answer: It is a power-state concept, not a named CPUID or cpuinfo flag.
+- P5 Pentium (×1): not an answer: It is a CPU generation, not a feature flag.
+- PA-RISC (×1): not an answer: It is a non-x86 architecture, not a feature flag.
+- PC-98 (×1): not an answer: It is a NEC PC platform, not a feature flag.
+- PECI (×1): not an answer: It is a thermal management interface, not a CPUID or cpuinfo flag.
+- Parallels (×1): not an answer: It is a virtualization company, not a feature flag.
+- Pentium (×1): not an answer: A processor family name, not a CPU feature flag.
+- Pentium 4 (×1): not an answer: A processor model, not a CPU feature flag.
+- Pentium 4 with Hyper-Threading (×1): not an answer: A processor model description; the related flag is 'ht', but this guess names the processor.
+- Pentium D (×1): not an answer: A processor model, not a CPU feature flag.
+- Pentium II (×1): not an answer: A processor model, not a CPU feature flag.
+- Pentium III (×1): not an answer: A processor model, not a CPU feature flag.
+- Pentium III § Controversy about privacy issues (×1): not an answer: A section heading from the Pentium III article, not a CPU feature flag.
+- Pentium M (×1): not an answer: A processor model, not a CPU feature flag.
+- Pentium MMX (×1): not an answer: A processor model; the related flag is 'mmx', but this guess names the processor.
+- Pentium Pro (×1): not an answer: A processor model, not a CPU feature flag.
+- Performance States (×1): not an answer: An ACPI power-management concept (P-states), not a flag reported by CPUID or /proc/cpuinfo.
+- Phenom (×1): not an answer: An AMD processor family, not a CPU feature flag.
+- Piledriver (×1): not an answer: An AMD microarchitecture, not a CPU feature flag.
+- PlayStation 5 (×1): not an answer: A games console, not an x86 CPU feature flag.
+- Power ISA (×1): not an answer: An instruction set architecture for Power processors, not x86.
+- Power ISA VMX (×1): not an answer: A Power ISA vector extension, not x86.
+- PowerPC (×1): not an answer: A non-x86 processor architecture.
+- Process context identifiers (×1): the model's name 'PCID' is already in the bank: The x86 PCID feature, reported as the 'pcid' flag in /proc/cpuinfo and CPUID.1:ECX bit 17.
+- Processor (×1): not an answer: A generic term, not a named CPU feature flag.
+- Processor Identification and the CPUID Instruction (×1): not an answer: A section title from the Intel SDM about CPUID, not a feature flag.
+- Processor Serial Number (×1): **to the Inbox** as Processor Serial Number (leak): The Pentium III PSN feature, reported as the 'psn' flag in /proc/cpuinfo.
+- Processor Trace (×1): **to the Inbox** as Intel Processor Trace (leak): Intel PT, reported as the 'intel_pt' flag in /proc/cpuinfo and via CPUID leaf 7.
+- Processors (×1): not an answer: A generic term, not a named CPU feature flag.
+- Project ACRN (×1): not an answer: A hypervisor project, not a CPU feature flag.
+- Puma (×1): not an answer: An AMD platform codename, not a CPU feature flag.
+- QEMU (×1): not an answer: QEMU is an emulator, not a CPU feature flag.
+- QNX (×1): not an answer: QNX is an operating system, not a CPU feature flag.
+- QNX Hypervisor (×1): not an answer: QNX Hypervisor is a software product, not a CPU feature flag.
+- Quark X1000 (×1): not an answer: Quark X1000 is a processor model, not a feature flag.
+- REX prefix (×1): not an answer: The REX prefix is an instruction encoding element, not a CPUID or cpuinfo flag.
+- RISC (×1): not an answer: RISC is a general architecture style, not an x86 feature flag.
+- RISC-V (×1): not an answer: RISC-V is a different instruction set architecture, not an x86 feature.
+- RNG (×1): not an answer: RNG is a generic term; the x86 flags are named rdrand and rdseed.
+- RVC (×1): not an answer: RVC is the RISC-V compressed extension, not an x86 feature.
+- RealPC (×1): not an answer: RealPC is an emulation product, not a CPU feature flag.
+- Reliability (×1): not an answer: Reliability is a general property, not a named x86 feature flag.
+- Reserved (×1): not an answer: Reserved is a bit-field designation, not a named feature flag.
+- Reserved value (×1): not an answer: Reserved value is a general concept, not a named feature flag.
+- Rise (×1): not an answer: Rise is a former CPU vendor name, not a feature flag.
+- RiseRiseRise (×1): not an answer: RiseRiseRise is a CPUID vendor string, not a feature flag.
+- Rosetta 2 (×1): not an answer: Rosetta 2 is Apple's x86 translation layer, not a CPU feature flag.
+- Ryzen 7 6800HS (×1): not an answer: Ryzen 7 6800HS is a processor model, not a feature flag.
+- SHA (×1): **to the Inbox** as SHA (npe): SHA is the CPUID leaf 7 feature bit, shown in cpuinfo as sha_ni.
+- SHA-1 and SHA-256 extensions (×1): the model's name 'SHA-NI' is already in the bank: This describes the SHA-NI extensions, reported as the sha_ni flag.
+- SHA-512 extensions (×1): the model's name 'SHA-512' is already in the bank: This is the SHA-512 feature, reported as the sha512 flag on newer Intel CPUs.
+- SIMD (×1): not an answer: SIMD is a general concept, not a specific feature flag.
+- SM2 (×1): not an answer: SM2 is an elliptic-curve algorithm with no x86 CPUID or cpuinfo flag.
+- SM3 (×1): **to the Inbox** as SM3 (race): SM3 is a reported x86 flag in Linux cpuinfo for the Chinese hash instructions.
+- SM3 hash extensions (×1): the model's name 'SM3' is **in the Inbox only: still rejected in play**: This is the SM3 hash extension, reported as the sm3 flag in cpuinfo.
+- SM4 (×1): **to the Inbox** as SM4 (race): SM4 is a reported x86 flag in Linux cpuinfo for the Chinese block cipher instructions.
+- SM4 cipher extensions (×1): the model's name 'SM4' is **in the Inbox only: still rejected in play**: SM4 is an x86 instruction-set extension reported as the sm4 flag in CPUID and /proc/cpuinfo.
+- SPARC (×1): not an answer: SPARC is a non-x86 processor architecture, not an x86 feature flag.
+- SSE1 (×1): the model's name 'SSE' is already in the bank: SSE1 is another name for the SSE flag (sse in /proc/cpuinfo), the first Streaming SIMD Extensions set.
+- SSE5 (×1): not an answer: AMD's SSE5 was proposed but cancelled and never shipped as a reported CPUID flag.
+- SVE (×1): not an answer: SVE is an ARM vector extension, not an x86 feature.
+- Security and cryptography (×1): not an answer: This is a general category, not a named CPU feature flag.
+- Sempron (×1): not an answer: Sempron is an AMD processor brand, not a feature flag.
+- Shanghai (×1): not an answer: Shanghai is a Zhaoxin processor microarchitecture, not a feature flag.
+- Short (×1): not an answer: Short is a data type or word, not a CPU feature flag.
+- SiS (×1): not an answer: SiS is a chipset and graphics vendor, not a feature flag.
+- SiS SiS SiS (×1): not an answer: This is a joke repetition of the SiS vendor name, not a feature flag.
+- Siemens Jailhouse (×1): not an answer: Jailhouse is a hypervisor, not a CPU feature flag.
+- Skylake (×1): not an answer: Skylake is an Intel microarchitecture codename, not a feature flag.
+- SoftWindows (×1): not an answer: SoftWindows is a Windows emulator product, not a CPU feature flag.
+- Spectre (×1): not an answer: Spectre is a speculative-execution vulnerability class, not a feature flag.
+- Speculative Store Bypass (×1): the model's name 'Speculative Store Bypass Disable' is already in the bank: Speculative Store Bypass Disable is the SSBD CPUID feature, listed as the ssbd flag in /proc/cpuinfo.
+- SpeedStep (×1): **to the Inbox** as Enhanced SpeedStep (leak): Enhanced SpeedStep is an Intel feature reported in CPUID and listed as the est flag in /proc/cpuinfo.
+- Steamroller (×1): not an answer: Steamroller is an AMD microarchitecture codename, not a feature flag.
+- Supplemental SSE3 (×1): the model's name 'SSSE3' is already in the bank: Supplemental SSE3 is the expansion of SSSE3, reported as the ssse3 flag.
+- Suspended extensions' dates are struck through (×1): not an answer: This is a description of a document format, not a CPU feature flag.
+- System on chip (×1): not an answer: This is a generic hardware term, not a named CPU feature flag.
+- System-On-Chip (×1): not an answer: This is a generic hardware term, not a named CPU feature flag.
+- System-On-Chip Vendor Attribute Enumeration Main Leaf (×1): not an answer: This is a CPUID leaf (0x17) that enumerates attributes, not a single feature flag.
+- System/370 (×1): not an answer: System/370 is an IBM mainframe architecture, not an x86 feature flag.
+- TI (×1): not an answer: TI is Texas Instruments, a vendor name, not a CPU feature flag.
+- TLB (×1): not an answer: A translation lookaside buffer is a cache structure, not a CPUID or /proc/cpuinfo flag.
+- TSC (×1): **to the Inbox** as TSC (npe): The tsc flag in /proc/cpuinfo marks the constant time stamp counter.
+- TensorFloat-32 (×1): not an answer: TF32 is an NVIDIA GPU number format, not an x86 CPU feature.
+- Texas Instruments (×1): not an answer: A company name, not a CPU feature.
+- Thermal Monitor 2 (×1): **to the Inbox** as Thermal Monitor 2 (race): The tm2 flag in CPUID and /proc/cpuinfo indicates the TM2 thermal throttling feature.
+- Thumb (×1): not an answer: Thumb is an ARM instruction set, not an x86 feature.
+- Time Stamp Counter (×1): **to the Inbox** as Time Stamp Counter (npe): The full name of the TSC, reported by the tsc flag in /proc/cpuinfo.
+- Trace cache (×1): not an answer: A NetBurst microarchitecture cache, not a CPUID or /proc/cpuinfo flag.
+- Trailing Bit Manipulation (×1): **to the Inbox** as Trailing Bit Manipulation (race): AMD's TBM feature, reported by the tbm flag in /proc/cpuinfo.
+- Transactional memory (×1): not an answer: A generic concept; the actual flags are rtm and hle (TSX), not this phrase.
+- Translation lookaside buffers (×1): not an answer: A generic hardware concept, not a reported CPU feature flag.
+- Transmeta (×1): not an answer: A company name, not a CPU feature.
+- Transmeta Crusoe (×1): not an answer: A processor product line, not a feature flag.
+- Transmeta Efficeon (×1): not an answer: A processor product line, not a feature flag.
+- Turion X2 (×1): not an answer: An AMD processor product, not a feature flag.
+- Type (×1): not an answer: Too generic to name a specific CPU feature flag.
+- UMC (×1): not an answer: A semiconductor company, not a CPU feature.
+- UMC Green CPU (×1): not an answer: A product name, not a CPUID or /proc/cpuinfo flag.
+- UTF-8 (×1): not an answer: A text encoding, not a CPU feature.
+- Unisys (×1): not an answer: A company name, not a CPU feature.
+- Unisys s-Par (×1): not an answer: A partitioning system product, not a CPU feature flag.
+- VIA (×1): not an answer: A company name, not a CPU feature.
+- VIA Nano (×1): not an answer: A processor product line, not a feature flag.
+- VIA/Zhaoxin PadLock (×1): the model's name 'VIA PadLock' is already in the bank: A VIA x86 security-engine feature whose flags (rng, ace, phe) appear in /proc/cpuinfo.
+- VIS (×1): not an answer: The SPARC Visual Instruction Set, not an x86 feature.
+- VMware (×1): not an answer: VMware is a virtualization company and product, not an x86 CPU feature flag.
+- Virtual 8086 mode extensions (×1): **to the Inbox** as Virtual 8086 Mode Extensions (leak): The vme flag, reported by CPUID and listed in /proc/cpuinfo, is Virtual 8086 Mode Extensions.
+- Virtual PC (×1): not an answer: Virtual PC is a Microsoft virtualization product, not a CPU feature flag.
+- VirtualBox (×1): not an answer: VirtualBox is a hypervisor product, not a CPU feature flag.
+- Virtualization (×1): not an answer: Virtualization is a general concept; the actual flags are vmx and svm, not this word.
+- Vortex86 (×1): not an answer: Vortex86 is a DM&P x86 SoC family, not a CPU feature flag.
+- Vortex86 SoC (×1): not an answer: Vortex86 SoC names a chip family, not a CPU feature flag.
+- Vortex86DX3 (×1): not an answer: Vortex86DX3 is a specific SoC model, not a CPU feature flag.
+- Watchdog timer (×1): not an answer: A watchdog timer is a hardware component, and no CPU feature flag by this name appears in CPUID or /proc/cpuinfo.
+- Westmere (×1): not an answer: Westmere is an Intel microarchitecture codename, not a CPU feature flag.
+- Wildfire Games (×1): not an answer: Wildfire Games is a game development group, unrelated to CPU flags.
+- WinChip (×1): not an answer: WinChip was a Centaur processor line, not a CPU feature flag.
+- Windows NT 4.0 (×1): not an answer: Windows NT 4.0 is an operating system, not a CPU feature flag.
+- XSAVE feature flags (×1): **to the Inbox** as XSAVE (leak): The xsave flag is reported by CPUID and /proc/cpuinfo, and the guess loosely refers to the XSAVE-related flags.
+- Xen (×1): not an answer: Xen is a hypervisor, not a CPU feature flag.
+- Xen hypervisor (×1): not an answer: Xen hypervisor is software, not a CPU feature flag.
+- Xeon (×1): not an answer: Xeon is an Intel processor product line, not a CPU feature flag.
+- Xeon 3000 (×1): not an answer: Xeon 3000 names a processor series, not a CPU feature flag.
+- Xeon 5200 (×1): not an answer: Xeon 5200 names a processor series, not a CPU feature flag.
+- Xeon Phi (×1): not an answer: Xeon Phi is an Intel many-core product line, not a CPU feature flag.
+- Zen (×1): not an answer: Zen is an AMD microarchitecture name, not a CPU feature flag.
+- Zen 1 (×1): not an answer: Zen 1 is an AMD microarchitecture generation, not a CPU feature flag.
+- Zen 2 (×1): not an answer: Zen 2 is an AMD microarchitecture generation, not a CPU feature flag.
+- Zen 3 (×1): not an answer: Zen 3 is an AMD microarchitecture generation, not a CPU feature flag.
+- Zen 4 (×1): not an answer: Zen 4 is an AMD microarchitecture generation, not a CPU feature flag.
+- Zen 5 (×1): not an answer: A microarchitecture name, not a feature flag.
+- Zen 6 (×1): not an answer: A microarchitecture name, not a feature flag.
+- Zhaoxin (×1): not an answer: A CPU vendor, not a feature flag.
+- archive (×1): not an answer: Not a CPU feature flag.
+- bfloat16 (×1): not an answer: A numeric data format; the related flags are avx512_bf16 and amx_bf16, not this name.
+- bhyve (×1): not an answer: A hypervisor, not a feature flag.
+- big-endian (×1): not an answer: A byte-order concept; x86 is little-endian and no such flag exists.
+- cache hierarchy (×1): not an answer: A general hardware concept, not a feature flag.
+- citation needed (×1): not an answer: A joke, not a feature flag.
+- codename (×1): not an answer: Not a CPU feature flag.
+- cpuid (×1): not an answer: The CPUID instruction itself, not a feature flag it reports.
+- cpuid command-line program for Linux (×1): not an answer: A utility program, not a feature flag.
+- cpuprint.com (×1): not an answer: A website, not a feature flag.
+- cryptography (×1): not an answer: A broad field, not a named feature flag.
+- e2k (×1): not an answer: The Elbrus architecture, which is not x86.
+- endianness (×1): not an answer: A general concept, not a feature flag.
+- errata (×1): not an answer: Documented processor bugs, not feature flags.
+- exception level (×1): not an answer: An ARM concept, not an x86 feature flag.
+- extensions (×1): not an answer: Too generic; not a named flag.
+- float16 (×1): not an answer: A data format; the x86 flag is f16c, not this name.
+- half-precision (×1): not an answer: A general numeric concept, not a named flag.
+- help improve it (×1): not an answer: Not a feature flag.
+- hex (×1): not an answer: A number notation, not a feature flag.
+- instlatx64 (×1): not an answer: A benchmarking tool, not a feature flag.
+- late 486 (×1): not an answer: A processor generation, not a feature flag.
+- mP6 (×1): not an answer: Not a CPUID or /proc/cpuinfo feature flag; the closest real flag is 'mp', a different name.
+- machine code (×1): not an answer: A general term for executable instructions, not a named CPU feature flag.
+- motherboard (×1): not an answer: A hardware board, not a CPU feature flag.
+- null-terminated (×1): not an answer: A string encoding convention, not a CPU feature.
+- opcode (×1): not an answer: An instruction-encoding term, not a feature flag.
+- other (×1): not an answer: Not a named instance of anything relevant.
+- sandpile.org (×1): not an answer: A reference website about x86, not a feature flag.
+- set-associative (×1): not an answer: A cache organisation term, not a CPU feature flag.
+- shadow stack (×1): **to the Inbox** as shadow stack (race): Intel/AMD CET shadow stack is reported by CPUID (CET_SS) and in Linux /proc/cpuinfo as user_shstk.
+- snoop (×1): not an answer: A cache-coherence mechanism, not a CPU feature flag.
+- soft CPU cores (×1): not an answer: FPGA-implemented processors, not x86 feature flags.
+- stepping (×1): not an answer: A CPUID identification field, not a feature flag.
+- this page (×1): not an answer: Not a named CPU feature.
+- transputer (×1): not an answer: A non-x86 INMOS processor family, not an x86 feature flag.
+- variants (×1): not an answer: Not a named CPU feature.
+- x86 (×1): not an answer: The architecture family itself, not a feature flag.
+- x86-64 (×1): not an answer: An architecture name; the related feature flag is 'lm' (long mode), not 'x86-64'.
+- x86-cpuid.org (×1): not an answer: A website documenting CPUID, not a feature flag.
+- z/Architecture (×1): not an answer: IBM mainframe architecture, not x86.
+- Élan (×1): not an answer: AMD's Élan microcontroller line, not an x86 feature flag.

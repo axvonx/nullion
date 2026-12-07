@@ -181,3 +181,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/software-metric.md: 0.
 - Left for you in the Inbox: 2 (2 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:09 UTC (Sonnet; precision check 8/9; flagged (stayed in the Inbox): burnup chart (A burnup chart is a visualization/report, not a metric itself; no list source. Scope covers burndown as a measure but this is a chart, and the evidence is only a model's memory.))
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Comment density, Corrective Commit Probability, Cycle time, Cyclomatic complexity density, Defect removal rate, HIS Source Code Metrics, Software package metrics, Instruction path length.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/software-metric.md: 0.
+- Left for you in the Inbox: 3 (3 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:29 UTC (Sonnet; precision check 7/8; flagged (stayed in the Inbox): Cost per line of code (The SonarQube line 'Cost to develop one line of code' is a configuration constant used to compute the technical debt ratio, not a metric. The answer name is also not an established metric.))
+
+- Accepted into their suggested tiers as (auto), no source names them (7): burnup chart, Lines of code (LOC), Comment lines, Duplicated Lines, Executable Lines of Code (ELOC), Line coverage, Technical debt.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/software-metric.md: 4.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).

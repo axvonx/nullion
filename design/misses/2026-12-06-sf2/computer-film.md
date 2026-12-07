@@ -1,0 +1,304 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## computer-film · Name a film or TV series about computers or hackers
+- A-X-L · ×1
+- Airplane II · ×1
+- Alien · ×1
+- Alien Resurrection · ×1
+- Aliens · ×1
+- Alita · ×1
+- Alpha 5 · ×1
+- American Ultra · ×1
+- Android · ×1
+- Animator vs. Animation · ×1
+- Ann Droid · ×1
+- Annihilator · ×1
+- Arcade · ×1
+- Are You Human? · ×1
+- Artificial intelligence in fiction · ×1
+- Assassination Nation · ×1
+- Austin Powers · ×1
+- Avengers · ×1
+- BB-8 · ×1
+- Bade Miyan Chote Miyan · ×1
+- Battle droids · ×1
+- Big Hero 6 · ×1
+- Black Mirror · ×1
+- Blade Runner 2049 · ×1
+- Blade Runner 2099 · ×1
+- Blankman · ×1
+- Blood Machines · ×1
+- Bloodshot · ×1
+- Brainscan · ×1
+- Brian and Charles · ×1
+- Bujji & Bhairava · ×1
+- C-3PO · ×1
+- C.O.G · ×1
+- Captain America · ×1
+- Captain Marvel · ×1
+- Category:Works created using generative AI · ×1
+- Chitti · ×1
+- Clank · ×1
+- Class of '09 · ×1
+- Class of 1999 · ×1
+- Cloak & Dagger · ×1
+- Codebreaker · ×1
+- Coded Bias · ×1
+- Cosmoball · ×1
+- Criminal · ×1
+- Cupertino · ×1
+- Cyberbully · ×1
+- Cyberpunk films · ×1
+- Cypher · ×1
+- Dark Star · ×1
+- Darkdrive · ×1
+- Data · ×1
+- David · ×1
+- Death Spa · ×1
+- Delete · ×1
+- Der Herr der Welt · ×1
+- Digimon Universe · ×1
+- Disconnect · ×1
+- Do Not Fold · ×1
+- Documentary films about artificial intelligence · ×1
+- Documentary films about computing · ×1
+- Dog 51 · ×1
+- Dumb Money · ×1
+- Edge of the Axe · ×1
+- Elysium · ×1
+- Emergence · ×1
+- Eva · ×1
+- Extinction · ×1
+- F.R.I.D.A.Y · ×1
+- Fateful Findings · ×1
+- Fateh · ×1
+- Films about Steve Jobs · ×1
+- Films about artificial intelligence · ×1
+- Films about computer and internet entrepreneurs · ×1
+- Films about computer security · ×1
+- Films about cryptocurrencies · ×1
+- Films about the Internet · ×1
+- Films about video games · ×1
+- Flight of the Navigator · ×1
+- Genesis · ×1
+- Godzilla · ×1
+- Godzilla Against Mechagodzilla · ×1
+- Godzilla vs. King Ghidorah · ×1
+- Godzilla vs. Kong · ×1
+- Godzilla vs. Mechagodzilla · ×1
+- Godzilla vs. Mechagodzilla II · ×1
+- Godzilla vs. SpaceGodzilla · ×1
+- GoldenEye · ×1
+- Good Luck · ×1
+- Gort · ×1
+- Gunhed · ×1
+- HAL 9000 · ×1
+- Hacked · ×1
+- Halo · ×1
+- Hardwired · ×1
+- Heads of State · ×1
+- Heart of Stone · ×1
+- Hello Friend · ×1
+- Hi · ×1
+- Hide and Seek · ×1
+- Hoppers · ×1
+- Hot Millions · ×1
+- Huey · ×1
+- Hulkbuster · ×1
+- I · ×1
+- I Did It My Way · ×1
+- IMurders · ×1
+- Ignition · ×1
+- Inayathalam · ×1
+- Infinity Chamber · ×1
+- Interface · ×1
+- Interstellar · ×1
+- Invasion · ×1
+- Iron Man · ×1
+- Iron Man 2 · ×1
+- Iron Man 3 · ×1
+- Irumbu Thirai · ×1
+- Ism · ×1
+- J.A.R.V.I.S · ×1
+- Jaegers · ×1
+- Jawan · ×1
+- Je Suis Auto · ×1
+- Jimmy Neutron · ×1
+- Jumpin' Jack Flash · ×1
+- K-2SO · ×1
+- Kalki 2898 AD · ×1
+- Kamen Rider Drive · ×1
+- Kamen Rider Ex-Aid · ×1
+- Krrish · ×1
+- Laptop · ×1
+- Lawnmower Man 2 · ×1
+- LifeHack · ×1
+- List of films about computers · ×1
+- Logan's Run · ×1
+- Loss of Sensation · ×1
+- Lost in Space · ×1
+- Love Flops · ×1
+- Love Phobia · ×1
+- Lucy · ×1
+- Machine · ×1
+- Magic Kombat · ×1
+- Margaux · ×1
+- Marvin the Paranoid Android · ×1
+- Maschinenmensch · ×1
+- Master Control Program · ×1
+- Masterminds · ×1
+- Max Knight · ×1
+- Max Steel · ×1
+- Mecha-King Ghidorah · ×1
+- Mechagodzilla · ×1
+- Meet the Robinsons · ×1
+- Men · ×1
+- Menno's Mind · ×1
+- Meta Runner · ×1
+- Metropolis · ×1
+- Mighty Morphin Power Rangers · ×1
+- Minority Report · ×1
+- Mission · ×1
+- Monsters of Man · ×1
+- Moon · ×1
+- Moonfall · ×1
+- Murder Drones · ×1
+- Nerve · ×1
+- Next · ×1
+- Nightmares · ×1
+- O Horizon · ×1
+- Oblivion · ×1
+- Operation · ×1
+- Operation Fortune · ×1
+- Osmosis · ×1
+- Overdrawn at the Memory Bank · ×1
+- PSV Garuda Vega · ×1
+- Pacific Rim · ×1
+- Paper Man · ×1
+- Paradise Lost · ×1
+- Passengers · ×1
+- Perfect · ×1
+- Please Don't Date Him · ×1
+- Power Rangers · ×1
+- Predator · ×1
+- Prometheus · ×1
+- Pulsar · ×1
+- R2-D2 · ×1
+- RPG Metanoia · ×1
+- Rabbids Invasion · ×1
+- Ratchet & Clank · ×1
+- Real Steel · ×1
+- Rebel Moon · ×1
+- Red One · ×1
+- Red Rooms · ×1
+- Renner · ×1
+- Replicants · ×1
+- Replicas · ×1
+- Resident Evil · ×1
+- Rev-9 · ×1
+- Robby the Robot · ×1
+- RoboCop · ×1
+- RoboCop 2 · ×1
+- RoboCop 3 · ×1
+- Robocop · ×1
+- Rogue One · ×1
+- Sanxingdui · ×1
+- Sarap Mong Patayin · ×1
+- Saturn 3 · ×1
+- Scream 7 · ×1
+- Screamers · ×1
+- Screenlife films · ×1
+- Self/less · ×1
+- Sentinels · ×1
+- Serenity · ×1
+- Severance · ×1
+- Short Circuit 2 · ×1
+- Sibyl System · ×1
+- Sigaram Thodu · ×1
+- Silent Running · ×1
+- Singularity · ×1
+- Skyfall · ×1
+- Skynet · ×1
+- Small Soldiers · ×1
+- Spider-Man · ×1
+- Spyder · ×1
+- Star Trek · ×1
+- Star Trek Generations · ×1
+- Star Wars · ×1
+- Superman · ×1
+- Superman III · ×1
+- Sword Art Online The Movie · ×1
+- T-1000 · ×1
+- T-3000 · ×1
+- T-800 · ×1
+- T-X · ×1
+- Tamizhuku En Ondrai Azhuthavum · ×1
+- Team America · ×1
+- Television series · ×1
+- Teri Baaton Mein Aisa Uljha Jiya · ×1
+- Terminal Entry · ×1
+- Terminator · ×1
+- Terminator 2 · ×1
+- Terminator 3 · ×1
+- Terminator Genisys · ×1
+- Terminator Salvation · ×1
+- Terror of Mechagodzilla · ×1
+- The AI Doc · ×1
+- The Age of A.I · ×1
+- The Avengers · ×1
+- The Beast · ×1
+- The Black Hole · ×1
+- The Borg · ×1
+- The Bourne Ultimatum · ×1
+- The Day the Earth Stood Still · ×1
+- The Den · ×1
+- The Deserter's Wife · ×1
+- The Dungeonmaster · ×1
+- The Emoji Movie · ×1
+- The First $20 Million Is Always the Hardest · ×1
+- The Hitchhiker's Guide to the Galaxy · ×1
+- The Invisible Boy · ×1
+- The Iron Giant · ×1
+- The Last Screenwriter · ×1
+- The Last Starfighter · ×1
+- The Residence · ×1
+- The Signal · ×1
+- The Social Reckoning · ×1
+- The Stepford Wives · ×1
+- The Supreme Intelligence · ×1
+- The Taken · ×1
+- The Terminator · ×1
+- The Time Machine · ×1
+- The Wandering Earth · ×1
+- This list may not reflect recent changes · ×1
+- To Hare Is Human · ×1
+- Tokyo Override · ×1
+- Tomorrowland · ×1
+- Total Recall · ×1
+- Tower Prep · ×1
+- Toy Story 5 · ×1
+- Turbulence 3 · ×1
+- Turn-On · ×1
+- UK · ×1
+- USSR · ×1
+- Ultron · ×1
+- Uncanny · ×1
+- Universal Soldier · ×1
+- Unknown · ×1
+- Virtual Weapon · ×1
+- Vision · ×1
+- VisionQuest · ×1
+- WALL-E · ×1
+- Wallace & Gromit · ×1
+- We Need to Talk About A.I · ×1
+- Why Him? · ×1
+- Wreck-It Ralph · ×1
+- X-Men · ×1
+- Year · ×1
+- Yonder · ×1
+- Zardoz · ×1
+- Zeiram · ×1
+- Zeiram 2 · ×1
+- Zordon · ×1
+- Zords · ×1
+- iHuman · ×1

@@ -1,0 +1,592 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## markup-language · Name a markup language
+- **bold** · ×1
+- **italic** · ×1
+- *bold* · ×1
+- *italic* · ×1
+- ++code++ · ×1
+- ++underline++ · ×1
+- +code+ · ×1
+- +stricken+ · ×1
+- +underline+ · ×1
+- --stricken-- · ×1
+- -stricken- · ×1
+- //italic// · ×1
+- /italic/ · ×1
+- 3D computer graphics · ×1
+- =code= · ×1
+- @@code@@ · ×1
+- @code@ · ×1
+- ABBYY FineReader · ×1
+- ABC notation · ×1
+- AFP · ×1
+- AOLpress · ×1
+- ASP · ×1
+- AbiWord · ×1
+- Academic documents · ×1
+- Academic journal publishing reform · ×1
+- Ace · ×1
+- Adobe Acrobat · ×1
+- Adobe Contribute · ×1
+- Adobe Digital Editions · ×1
+- Adobe Dreamweaver · ×1
+- Adobe GoLive · ×1
+- Adobe InDesign · ×1
+- Adobe Muse · ×1
+- Adobe PageMill · ×1
+- Adobe RoboHelp · ×1
+- Adobe Systems · ×1
+- Aldiko · ×1
+- Amaya · ×1
+- Amazon Kindle · ×1
+- Amazon Kindle Store · ×1
+- Amiga · ×1
+- AmigaGuide · ×1
+- Amigaguide · ×1
+- Aozora Bunko · ×1
+- Apple Books · ×1
+- Apple Books Store · ×1
+- Aptana · ×1
+- Aquafadas · ×1
+- Arena · ×1
+- Atlantis Word Processor · ×1
+- Attributes · ×1
+- Australia · ×1
+- BBCode Import · ×1
+- BBEdit · ×1
+- Baen Free Library · ×1
+- Barnes & Noble · ×1
+- Barnes & Noble Nook · ×1
+- Blio · ×1
+- Block syntax · ×1
+- BlueGriffon · ×1
+- Bluefire Reader · ×1
+- BookWalker · ×1
+- Bookeen · ×1
+- Books · ×1
+- Booktrack · ×1
+- Booktype · ×1
+- Brackets · ×1
+- Braille e-book · ×1
+- Brian Reid's · ×1
+- BulletML · ×1
+- C# · ×1
+- C-HTML · ×1
+- CBR/CBZ · ×1
+- CDF Player · ×1
+- CFML · ×1
+- CHM · ×1
+- CKEditor · ×1
+- CSS HTML Validator · ×1
+- Calibre · ×1
+- Calligra Author · ×1
+- Canada · ×1
+- Carl Sassenrath · ×1
+- Carve · ×1
+- Carve 0.2 · ×1
+- Case Study · ×1
+- Category · ×1
+- Category Comparison List · ×1
+- Cheat Sheet · ×1
+- Coda · ×1
+- Code · ×1
+- Code inline · ×1
+- CodeMirror · ×1
+- CodeMirror -based · ×1
+- Codelobster · ×1
+- CoffeeCup HTML Editor · ×1
+- Collabora Online · ×1
+- Command Line · ×1
+- Comments · ×1
+- Commercial · ×1
+- Commercial software · ×1
+- Community · ×1
+- Compact HTML · ×1
+- Compact HyperText Markup Language · ×1
+- Compared to Other Formats · ×1
+- Comparison · ×1
+- Comparison of Android ebook reader software · ×1
+- Comparison of Office Open XML and OpenDocument · ×1
+- Comparison of data-serialization formats · ×1
+- Comparison of document markup languages · ×1
+- Comparison of document-markup languages · ×1
+- Comparison of documentation generators · ×1
+- Comparison of e-book formats · ×1
+- Comparison of ebook readers · ×1
+- Comparison of iOS ebook reader software · ×1
+- Compound Document Format · ×1
+- Computable Document Format · ×1
+- Con · ×1
+- Conformance · ×1
+- Cons · ×1
+- ContentTools · ×1
+- Core · ×1
+- Cross-platform · ×1
+- CrossMark · ×1
+- Curl · ×1
+- DOC · ×1
+- DVI · ×1
+- Dean Allen · ×1
+- Decision Trace · ×1
+- Definition and Footnote Bases · ×1
+- Development · ×1
+- Devhelp · ×1
+- Devices · ×1
+- Discontinued · ×1
+- Discord · ×1
+- Discuss · ×1
+- Document · ×1
+- Document Content Architecture · ×1
+- Document markup languages · ×1
+- Donald Knuth · ×1
+- DrawingML · ×1
+- E-book lending · ×1
+- E-mail client · ×1
+- EPUB · ×1
+- EZGenerator · ×1
+- Ebooks · ×1
+- Eclipse · ×1
+- Ecma International · ×1
+- Edge cases · ×1
+- Edit this page on GitHub · ×1
+- Editing · ×1
+- Electronic publishing · ×1
+- Elonex ebook · ×1
+- EmEditor · ×1
+- Emacs · ×1
+- Emotion Markup Language · ×1
+- Emphasis · ×1
+- Emphasis and inline marks · ×1
+- Engine APIs · ×1
+- Escapes · ×1
+- EtText · ×1
+- Examples · ×1
+- Extensions · ×1
+- External links [ edit ] Curl at Wikibooks · ×1
+- FBReader · ×1
+- FHTML · ×1
+- Faded Page · ×1
+- Feature · ×1
+- Feedbooks · ×1
+- Finding aids · ×1
+- FirstPage · ×1
+- Foliate · ×1
+- Footnotes · ×1
+- Formal Grammar · ×1
+- Formats · ×1
+- Frame Technology · ×1
+- Frame-IT! · ×1
+- FrameGang · ×1
+- FrameMaker · ×1
+- FreeMind · ×1
+- Freeware · ×1
+- Freeway · ×1
+- GNU Info · ×1
+- GNU TeXmacs · ×1
+- GNU troff · ×1
+- GPL · ×1
+- Geany · ×1
+- General-purpose · ×1
+- Generalized Markup Language · ×1
+- Geographic information · ×1
+- Gesture Markup Language · ×1
+- Get Started · ×1
+- GitHub READMEs · ×1
+- Github · ×1
+- GolfML · ×1
+- Google · ×1
+- Google Books · ×1
+- Google Earth · ×1
+- Google Google Play · ×1
+- Google Play · ×1
+- Google Play Books · ×1
+- Google Web Designer · ×1
+- Grutatext · ×1
+- Guide Markup Language · ×1
+- GuideML · ×1
+- HTML editor · ×1
+- HTML editors · ×1
+- HTML editors Web design · ×1
+- HTML import · ×1
+- HTML5 · ×1
+- Halibut · ×1
+- Han-Wen Nienhuys · ×1
+- Hanlin eReader · ×1
+- Haskell · ×1
+- HathiTrust · ×1
+- Heading · ×1
+- Headings · ×1
+- Help Markup Language · ×1
+- HelpNDoc · ×1
+- Helper tools · ×1
+- Highlight · ×1
+- HoTMetaL · ×1
+- Home Page · ×1
+- HomeSite · ×1
+- HotDog · ×1
+- HyperTeX · ×1
+- Hypermedia/Time-based Structuring Language · ×1
+- Hypertext · ×1
+- IBA · ×1
+- IBM · ×1
+- IEC · ×1
+- IPF · ×1
+- ISO · ×1
+- Implement Carve · ×1
+- Implementations & Tooling · ×1
+- Import HTML · ×1
+- Include Files · ×1
+- Includes · ×1
+- InkML · ×1
+- Inline syntax · ×1
+- International Digital Publishing Forum · ×1
+- Internet Archive · ×1
+- JSON · ×1
+- JSON Contract · ×1
+- Jan Nieuwenhuizen · ×1
+- Jarir.com · ×1
+- Java · ×1
+- JavaScript · ×1
+- Jira · ×1
+- Jira Formatting Notation · ×1
+- Joe Ossanna · ×1
+- John Gruber · ×1
+- Joris van der Hoeven · ×1
+- Kakoune · ×1
+- Kindle · ×1
+- Kindle File Format · ×1
+- Kindle single · ×1
+- Kitabu · ×1
+- Kobo · ×1
+- Kobo Bookstore · ×1
+- Kobo eReader · ×1
+- Komodo Edit · ×1
+- Komodo IDE · ×1
+- KompoZer · ×1
+- Kupu · ×1
+- La · ×1
+- Language · ×1
+- Learn how and when to remove this message · ×1
+- Lector · ×1
+- Lektz · ×1
+- Leslie Lamport · ×1
+- Lesser-known · ×1
+- LibreOffice · ×1
+- Light Table · ×1
+- Lightweight · ×1
+- Lightweight markup language · ×1
+- Lightweight programming language · ×1
+- LilyPond · ×1
+- Lilypond · ×1
+- Links · ×1
+- Lisp · ×1
+- List · ×1
+- List of XML markup languages · ×1
+- List of content syndication markup languages · ×1
+- List of document markup languages · ×1
+- List of general purpose markup languages · ×1
+- List of lightweight markup languages · ×1
+- List of markup languages · ×1
+- List of programming languages by type · ×1
+- List of user interface markup languages · ×1
+- List of vector graphics markup languages · ×1
+- Lua · ×1
+- Lucifox · ×1
+- MFC · ×1
+- MIF · ×1
+- MIT · ×1
+- MagicPoint · ×1
+- Maker Interchange Format · ×1
+- Maqetta · ×1
+- MarkEdit · ×1
+- Markup Language Comparison · ×1
+- Math Markup Language · ×1
+- Mathematica · ×1
+- Mathematical · ×1
+- Meta Content Framework · ×1
+- Metadata Blocks · ×1
+- Metadata and frontmatter · ×1
+- Michael Kohlhase · ×1
+- Microsoft Access · ×1
+- Microsoft Expression Web · ×1
+- Microsoft FrontPage · ×1
+- Microsoft Office 2003 XML formats · ×1
+- Microsoft SharePoint Designer · ×1
+- Microsoft WebMatrix · ×1
+- Microsoft_Word · ×1
+- Mobile Profile · ×1
+- Mobile browser · ×1
+- Mobipocket · ×1
+- MoinMoin · ×1
+- Mozilla Composer · ×1
+- Mozilla Composer -based · ×1
+- MuPDF · ×1
+- Multi-Edit · ×1
+- Music Extensible Markup Language · ×1
+- Music notation · ×1
+- MyST Markdown · ×1
+- Neovim · ×1
+- NetBeans · ×1
+- NetObjects Fusion · ×1
+- Netscape Composer · ×1
+- New projects wanting consistency · ×1
+- Next page Whitespace Across Formats · ×1
+- Nexus · ×1
+- Node Identity · ×1
+- Noncommercial · ×1
+- Notepad++ · ×1
+- Nvu · ×1
+- Nytril · ×1
+- OASIS · ×1
+- OBML · ×1
+- OCaml · ×1
+- OPDS · ×1
+- OS/2 · ×1
+- Office Open XML PresentationML · ×1
+- Office suite · ×1
+- Okular · ×1
+- Onyx Boox · ×1
+- Open Mathematical Document · ×1
+- Open format · ×1
+- Open-source · ×1
+- Optional Features & Extensions · ×1
+- Output Without JavaScript · ×1
+- Oxygen XML Editor · ×1
+- PDF · ×1
+- PHP · ×1
+- PHPEdit · ×1
+- PNG · ×1
+- PSPad · ×1
+- PUB · ×1
+- Page description · ×1
+- Page description language · ×1
+- PageMaker · ×1
+- PagePlus · ×1
+- PageSpinner · ×1
+- Pages · ×1
+- Pandoc · ×1
+- Paragraphs and continuation · ×1
+- Parameter Value Language · ×1
+- Performance · ×1
+- Perl · ×1
+- Pharo · ×1
+- PhpStorm · ×1
+- Plain text · ×1
+- Plastic Logic Reader · ×1
+- Playground · ×1
+- Playlist · ×1
+- PmWiki · ×1
+- PocketBook eReader · ×1
+- Portable Document Format · ×1
+- PostScript · ×1
+- PresentationML · ×1
+- Previous page Divergence from Djot · ×1
+- Project Gutenberg · ×1
+- Project Gutenberg Australia · ×1
+- Prolog · ×1
+- Pros · ×1
+- Provenance · ×1
+- Python · ×1
+- QuarkXPress · ×1
+- Quick notes · ×1
+- Quill Editor · ×1
+- Quotes · ×1
+- RD · ×1
+- RDF · ×1
+- RDF/N3 · ×1
+- RDF/XML · ×1
+- RFT · ×1
+- RJ TextEd · ×1
+- RTML · ×1
+- Racket · ×1
+- Raw HTML and render options · ×1
+- Reading · ×1
+- Reflowable document · ×1
+- Related · ×1
+- Remote Telescope Markup Language · ×1
+- ReportML · ×1
+- Retail Template Markup Language · ×1
+- Revisable-Form Text · ×1
+- Richard Stallman · ×1
+- Rocket eBook · ×1
+- Rokomari · ×1
+- Ruby · ×1
+- Rule Coverage · ×1
+- Rust · ×1
+- S1000D · ×1
+- S5 · ×1
+- SKiCal · ×1
+- SML · ×1
+- STDU Viewer · ×1
+- STEM · ×1
+- SVG Images · ×1
+- SciTE · ×1
+- Scintilla · ×1
+- Scintilla -based · ×1
+- Scorewriter · ×1
+- Scribble · ×1
+- Script GML · ×1
+- Scrivener · ×1
+- SeaMonkey Composer · ×1
+- Security · ×1
+- Self-publishing · ×1
+- Semantic publishing · ×1
+- Sigil · ×1
+- Simon Tatham · ×1
+- Skip to content · ×1
+- Skriv · ×1
+- Slack · ×1
+- Smart quotes · ×1
+- Smartphones · ×1
+- Smashwords · ×1
+- Smultron · ×1
+- Snapplify · ×1
+- Snippets · ×1
+- SoftBook · ×1
+- Software · ×1
+- Sony Reader Store · ×1
+- Source-preserving Patches · ×1
+- SpreadsheetML · ×1
+- Standard Ebooks · ×1
+- Streaming Parse · ×1
+- Strikethrough · ×1
+- Strong · ×1
+- Styling Recipes · ×1
+- Sublime Text · ×1
+- Subscript · ×1
+- Sumatra PDF · ×1
+- Superscript · ×1
+- TED Notepad · ×1
+- TXT · ×1
+- Tables · ×1
+- Tablets · ×1
+- Task lists · ×1
+- TaskJuggler · ×1
+- TeX LaTeX · ×1
+- TeXmacs editor · ×1
+- TeXmacs format · ×1
+- Technical books · ×1
+- Term:::: · ×1
+- Term;; · ×1
+- Terms Used Here · ×1
+- Text · ×1
+- Text editor · ×1
+- TextMate · ×1
+- TextPad · ×1
+- TextWrangler · ×1
+- The Music Encoding Initiative · ×1
+- Thematic breaks and typography · ×1
+- TiddlyWiki · ×1
+- Tim Berners-Lee · ×1
+- Time Management Markup Language · ×1
+- Timeline of ebooks · ×1
+- TinyMCE · ×1
+- Tooling · ×1
+- Typesetter roff · ×1
+- Typography for Editor Trees · ×1
+- UOF · ×1
+- UltraEdit · ×1
+- Unclassified · ×1
+- Underline · ×1
+- Uniform Office Format · ×1
+- Universal Document Output · ×1
+- Unix man pages · ×1
+- Use case · ×1
+- Validation · ×1
+- Vector graphics editor · ×1
+- Vendors · ×1
+- Viewer · ×1
+- Vim · ×1
+- Visual Studio · ×1
+- Visual Studio Code · ×1
+- Visual Studio Community · ×1
+- Visual Studio Express · ×1
+- VisualEditor · ×1
+- W3C · ×1
+- WAP Forum · ×1
+- WYMeditor · ×1
+- WapTV · ×1
+- Web Browser · ×1
+- Web browser · ×1
+- Web design · ×1
+- Web-based · ×1
+- Well-known · ×1
+- WhatsApp · ×1
+- Whitespace Across Formats · ×1
+- Wiki Markup Language · ×1
+- Wiki content · ×1
+- WikiWikiWeb · ×1
+- Wikipedia · ×1
+- Wikisource · ×1
+- Windows · ×1
+- Windows Help · ×1
+- Windows only · ×1
+- Wireless TV Markup Language · ×1
+- Withdrawn rows · ×1
+- Wolfram Language · ×1
+- Wolfram Research · ×1
+- Word Processor · ×1
+- Word processor · ×1
+- WordprocessingML · ×1
+- World Wide Web · ×1
+- Writer Escaping Strategy · ×1
+- Writer2epub · ×1
+- XBEL · ×1
+- XBL · ×1
+- XBRL · ×1
+- XHTML Basic · ×1
+- XML editor · ×1
+- XML schemas · ×1
+- XMPP · ×1
+- XOXO · ×1
+- Xara Web Designer · ×1
+- Xupl · ×1
+- YUI Rich Text Editor · ×1
+- ZIP · ×1
+- __bold__ · ×1
+- __italic__ · ×1
+- __underline__ · ×1
+- _italic_ · ×1
+- _underline_ · ×1
+- atx · ×1
+- blogs · ×1
+- bold · ×1
+- code · ×1
+- e-mail · ×1
+- ePub · ×1
+- eXeLearning · ×1
+- em · ×1
+- enTourage eDGe · ×1
+- fpGUI Toolkit · ×1
+- gPHPedit · ×1
+- iBooks Author · ×1
+- iBooks Author Conference · ×1
+- iCalendar · ×1
+- iPad · ×1
+- iRiver Story · ×1
+- iStudio Publisher · ×1
+- iWeb · ×1
+- italic · ×1
+- italics · ×1
+- javadoc · ×1
+- macOS · ×1
+- macOS only · ×1
+- man · ×1
+- plug-ins · ×1
+- s5 · ×1
+- split · ×1
+- strong · ×1
+- tkWWW · ×1
+- tree · ×1
+- tt · ×1
+- verifying · ×1
+- wikis · ×1
+- {{code}} · ×1
+- {{{code}}} · ×1
+- |code| · ×1
+- ~code~ · ×1
+- ~italic~ · ×1
+- ~stricken~ · ×1
+- ~verbatim~ · ×1
+- ~~stricken~~ · ×1

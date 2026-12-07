@@ -1,0 +1,571 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## instruction-set-architecture · Name an instruction set architecture
+- 1-bit · ×1
+- 12-bit · ×1
+- 128-bit · ×1
+- 15-bit · ×1
+- 16-bit · ×1
+- 2-bit · ×1
+- 24-bit · ×1
+- 256-bit · ×1
+- 32-bit · ×1
+- 3D · ×1
+- 3DNow! · ×1
+- 3DNow! Extensions · ×1
+- 4-bit · ×1
+- 48-bit · ×1
+- 512-bit · ×1
+- 64-bit · ×1
+- 65CE02 · ×1
+- 680x0 · ×1
+- 78K Family · ×1
+- 78K Family 78K/0 Series · ×1
+- 8-bit · ×1
+- ACOS · ×1
+- ACPI · ×1
+- AI accelerator · ×1
+- ALU · ×1
+- AMX · ×1
+- APM · ×1
+- ARM/A32 · ×1
+- ARMv8-A Extensions · ×1
+- ASIC · ×1
+- ASIP · ×1
+- AVR [ 24 ] · ×1
+- AVR32 [ 25 ] · ×1
+- Abstract machine · ×1
+- Adder · ×1
+- Address decoder · ×1
+- Address generation unit · ×1
+- Addressing mode · ×1
+- Addressing modes · ×1
+- AltiVec · ×1
+- Analog · ×1
+- Apollo PRISM · ×1
+- Architecture · ×1
+- Ardent · ×1
+- Arithmetic logic unit · ×1
+- Arm64/A64 · ×1
+- Array · ×1
+- Array processing · ×1
+- Associative processing · ×1
+- Automotive industry · ×1
+- BMI · ×1
+- Barrel · ×1
+- Barrel shifter · ×1
+- Baseband processor · ×1
+- Belt machine · ×1
+- Benchmark · ×1
+- Berkeley RISC · ×1
+- Binary decoder · ×1
+- Bit · ×1
+- Bit Bit-serial · ×1
+- Bit-serial · ×1
+- Blackfin [ 12 ] · ×1
+- Book E · ×1
+- Boolean · ×1
+- Bowen · ×1
+- Branch · ×1
+- Branch prediction · ×1
+- Branch predictor · ×1
+- Branch target predictor · ×1
+- Bus · ×1
+- By application · ×1
+- C166 [ 80 ] · ×1
+- C500 [ 81 ] · ×1
+- CADR Lisp Machine · ×1
+- CAP computer · ×1
+- CDC 3000 · ×1
+- CDC 6000 · ×1
+- CDC Upper 3000 series · ×1
+- CDP1802 [ 154 ] · ×1
+- CEVA · ×1
+- CISC · ×1
+- CISCy · ×1
+- CPLD · ×1
+- CPU · ×1
+- CPU cache · ×1
+- CPUs Xtensa · ×1
+- Cache · ×1
+- Cache CPU cache · ×1
+- Cache hierarchy · ×1
+- Cell · ×1
+- Cellular · ×1
+- Cellular automaton · ×1
+- Central Processor · ×1
+- Central processing unit · ×1
+- Chip carrier · ×1
+- Circuitry · ×1
+- Classic RISC pipeline · ×1
+- Clipper [ 32 ] · ×1
+- Clipper architecture · ×1
+- Clock gating · ×1
+- Clock rate · ×1
+- Clock signal · ×1
+- Cloud Chip · ×1
+- Cognitive · ×1
+- Combinational · ×1
+- Comparison · ×1
+- Components · ×1
+- Computer architectures · ×1
+- ConnX BBE16 [ 203 ] · ×1
+- ConnX D2 [ 203 ] · ×1
+- Control · ×1
+- Control unit · ×1
+- Cooperative · ×1
+- Coprocessor · ×1
+- Core · ×1
+- Core count · ×1
+- Counter · ×1
+- Cray-1 supercomputer · ×1
+- Crusoe · ×1
+- Cyber 70 and 170 series · ×1
+- Cycles per instruction · ×1
+- Cypress PSoC · ×1
+- DSP Group · ×1
+- DSP16 · ×1
+- DSP16A [ 21 ] · ×1
+- DSP:9 · ×1
+- Data · ×1
+- Data Vector · ×1
+- Data buffer · ×1
+- Data cache · ×1
+- Data dependency · ×1
+- Dataflow · ×1
+- Datapath · ×1
+- David May · ×1
+- David Patterson · ×1
+- Demultiplexer · ×1
+- Digital · ×1
+- Digital electronics · ×1
+- Distributed · ×1
+- Donald Knuth · ×1
+- Dynamic voltage scaling · ×1
+- EDGE · ×1
+- EDGE TRIPS · ×1
+- EDSAC · ×1
+- EMAf · ×1
+- ENIAC · ×1
+- EPIC · ×1
+- Elliott Automation · ×1
+- Embedded system · ×1
+- Endianness · ×1
+- Epiphany architecture · ×1
+- Execution · ×1
+- F16C · ×1
+- F2MC-8L/F2MC-8FX Family · ×1
+- FIFO · ×1
+- FMA4 · ×1
+- FPGA · ×1
+- FPGAs · ×1
+- FPOA · ×1
+- FR · ×1
+- Fabric · ×1
+- False sharing · ×1
+- Finite-state machine · ×1
+- Floating-point unit · ×1
+- Flynn's taxonomy · ×1
+- For 78K0R · ×1
+- For H8/500 Series · ×1
+- For other H8 Series · ×1
+- For other SH Series · ×1
+- Freescale HC16 · ×1
+- Fujitsu · ×1
+- Functional units · ×1
+- GCOS · ×1
+- GE-600 series · ×1
+- GPGPU · ×1
+- GPRs · ×1
+- General Instrument · ×1
+- Glue · ×1
+- H-800 · ×1
+- H8 Family · ×1
+- H8 Family H8/300 Series · ×1
+- H8 Family H8/500 · ×1
+- H8/300H Series · ×1
+- H8/300L Series · ×1
+- H8S Family · ×1
+- H8SX Family · ×1
+- HIS · ×1
+- HP 3000 "Classic" CISC · ×1
+- HUMA · ×1
+- Hardware accelerators · ×1
+- Hardwired control unit · ×1
+- Harvard · ×1
+- Harvard modified · ×1
+- Hazards · ×1
+- Heterogeneous · ×1
+- Hierarchical · ×1
+- Hitachi · ×1
+- Honeywell 6000 series · ×1
+- Honeywell Bull DPS-8000 · ×1
+- Honeywell Bull DPS-88 · ×1
+- Huffman coded · ×1
+- Hyperthreading · ×1
+- IBM · ×1
+- IBM 1130 · ×1
+- IBM 1400 series · ×1
+- IBM 1620 · ×1
+- IBM 1710 · ×1
+- IBM 1800 · ×1
+- IBM 7010 · ×1
+- IBM 7030 Stretch · ×1
+- IBM 7040 · ×1
+- IBM 7044 · ×1
+- IBM 7070 · ×1
+- IBM 7074 · ×1
+- IBM 7080 · ×1
+- IBM 7090 · ×1
+- IBM System i · ×1
+- IBM System/3 · ×1
+- IBM System/3 [ 64 ] · ×1
+- IBM System/32 · ×1
+- IBM System/32 [ 65 ] · ×1
+- IBM System/34 · ×1
+- IBM System/34 [ 66 ] · ×1
+- IBM System/36 · ×1
+- IBM System/36 [ 67 ] · ×1
+- IBM System/360 Model 30 · ×1
+- IBM System/38 · ×1
+- IBM System/4 Pi · ×1
+- IBM System/4 Pi AP-101 · ×1
+- IEEE 754 · ×1
+- IMA · ×1
+- IP Series · ×1
+- IPFlex · ×1
+- ISA · ×1
+- Image processor · ×1
+- Instruction · ×1
+- Instruction cache · ×1
+- Instruction decoder · ×1
+- Instruction pipelining · ×1
+- Instruction sets · ×1
+- Instruction unit · ×1
+- Instructions per cycle · ×1
+- Instructions per second · ×1
+- Integrated circuit · ×1
+- Integrated circuit 3D · ×1
+- Intel 64 · ×1
+- Java Card VM Bytecode · ×1
+- Java VM · ×1
+- Java bytecode · ×1
+- Java virtual machine · ×1
+- John L. Hennessy · ×1
+- Johnson · ×1
+- LMC · ×1
+- LatticeMico32 [ 109 ] · ×1
+- LatticeMico8 · ×1
+- LatticeMico8 [ 108 ] · ×1
+- Level · ×1
+- Level Bit Bit-serial · ×1
+- Load/store · ×1
+- Load–store · ×1
+- Load–store unit · ×1
+- Logic · ×1
+- Logic gate · ×1
+- Logic gate Quantum · ×1
+- Loongson 1 · ×1
+- Loongson 3 · ×1
+- Loongson Technology · ×1
+- M16C · ×1
+- M16C Family · ×1
+- M32C · ×1
+- MAC · ×1
+- MAJC · ×1
+- MAX · ×1
+- MAXQ [ 110 ] · ×1
+- MCU · ×1
+- MIMD · ×1
+- MIMD SPMD · ×1
+- MIPS IV [ 111 ] · ×1
+- MIPS-3D · ×1
+- MIPS16 · ×1
+- MISC · ×1
+- MISD · ×1
+- MMIX [ 31 ] · ×1
+- MOS/CSG 6502 · ×1
+- MSP430 [ 207 ] · ×1
+- Manycore · ×1
+- Memory · ×1
+- Memory access · ×1
+- Memory access NUMA · ×1
+- Memory address register · ×1
+- Memory buffer · ×1
+- Memory hierarchy · ×1
+- Memory management unit · ×1
+- Memory protection · ×1
+- Mico32 · ×1
+- MicroBlaze [ 212 ] · ×1
+- Microchip Technology · ×1
+- Microcode · ×1
+- Microcode ROM · ×1
+- Microcontroller · ×1
+- Microprocessor · ×1
+- Mill architecture · ×1
+- Minicomputer · ×1
+- Minicomputer MS-4100 · ×1
+- Mitsubishi D10V · ×1
+- Mitsubishi D10V [ 112 ] · ×1
+- Mitsubishi D30V · ×1
+- Mitsubishi D30V [ 113 ] · ×1
+- Mixed-signal · ×1
+- Mobile · ×1
+- Models · ×1
+- Motorola · ×1
+- Multi-chip module · ×1
+- Multi-core · ×1
+- Multics · ×1
+- Multiplexer · ×1
+- Multiplier · ×1
+- Multiplier CPU · ×1
+- Multiprocessing · ×1
+- Multiprocessor · ×1
+- Multithreading · ×1
+- NEC Corporation · ×1
+- NEC's semiconductor · ×1
+- NISC · ×1
+- NS32008 · ×1
+- NSC800 [ 127 ] · ×1
+- NUMA · ×1
+- NVLink · ×1
+- Network on a chip · ×1
+- Network processor · ×1
+- Neuromorphic · ×1
+- Notebook · ×1
+- Nvidia · ×1
+- OISC · ×1
+- OPF · ×1
+- Opcode · ×1
+- Open · ×1
+- Operand forwarding · ×1
+- Others · ×1
+- Out-of-order · ×1
+- PAE · ×1
+- PAL · ×1
+- PDP-12 · ×1
+- PDP-15 · ×1
+- PDP-4 · ×1
+- PDP-6 · ×1
+- PDP-7 · ×1
+- PDP-9 · ×1
+- PIC microcontroller · ×1
+- PIC17 [ 48 ] · ×1
+- PIC18 [ 48 ] · ×1
+- PMU · ×1
+- POWER1 · ×1
+- POWER2 · ×1
+- POWER3 · ×1
+- POWER4 · ×1
+- POWER5 · ×1
+- POWER5+ · ×1
+- POWER6 · ×1
+- POWER6+ · ×1
+- POWER7 · ×1
+- POWER8 · ×1
+- POWER9 · ×1
+- Package on a package · ×1
+- Parallelism · ×1
+- Performance per watt · ×1
+- Peripheral Processor · ×1
+- Physics processing unit · ×1
+- PicoBlaze · ×1
+- PicoBlaze [ 213 ] · ×1
+- Pin grid array · ×1
+- Pipeline stall · ×1
+- Pipelined processing · ×1
+- Pipelining · ×1
+- Pipelining Scalar · ×1
+- Pointer · ×1
+- Post–Turing · ×1
+- Power Architecture · ×1
+- Power ISA v2.04 · ×1
+- Power ISA v2.05 · ×1
+- Power ISA v2.06B · ×1
+- Power POWER · ×1
+- Power management · ×1
+- Power2 · ×1
+- PowerPC 604 · ×1
+- PowerPC ISA · ×1
+- PowerPC v2.01 · ×1
+- PowerPC v2.02 · ×1
+- PowerQUICC · ×1
+- Preemptive · ×1
+- Process · ×1
+- Processor design · ×1
+- Processor performance · ×1
+- Processor register · ×1
+- Processor technologies · ×1
+- Program counter · ×1
+- Programmable · ×1
+- Programming Textfiles · ×1
+- Propeller P8X32A · ×1
+- QUICC · ×1
+- Qualcomm · ×1
+- Quantum · ×1
+- Queue automaton · ×1
+- R8C · ×1
+- RH850 · ×1
+- RISC · ×1
+- RISC Single Chip · ×1
+- ROM · ×1
+- Race to sleep · ×1
+- Random-access · ×1
+- Raptor-16 · ×1
+- Re-order buffer · ×1
+- Register file · ×1
+- Register machines · ×1
+- Register renaming · ×1
+- Register/memory · ×1
+- Registers · ×1
+- Register–Memory · ×1
+- Related · ×1
+- Renesas · ×1
+- Renesas RZ Family · ×1
+- Reservation station · ×1
+- S/370 · ×1
+- SAM8 · ×1
+- SC140e · ×1
+- SC3400 · ×1
+- SC3850 · ×1
+- SHARC [ 11 ] · ×1
+- SIMD · ×1
+- SIMD Array processing · ×1
+- SIMD SWAR · ×1
+- SIMT · ×1
+- SISD · ×1
+- SPARC architecture · ×1
+- SPARC4 · ×1
+- SPE · ×1
+- SPMD · ×1
+- SSE · ×1
+- SSE2 · ×1
+- SSE3 · ×1
+- SSE4 · ×1
+- SSE5 · ×1
+- SSSE3 · ×1
+- SWAR · ×1
+- SX Series · ×1
+- SX architecture · ×1
+- SX-9 · ×1
+- SX-ACE [ 135 ] · ×1
+- Scalar · ×1
+- Scalar Processing · ×1
+- Scoreboarding · ×1
+- Scratchpad memory · ×1
+- Secondary storage · ×1
+- Secure cryptoprocessor · ×1
+- Sequential · ×1
+- Simultaneous · ×1
+- Single-core · ×1
+- Smart Cache · ×1
+- Soft microprocessor · ×1
+- Spectra 70 · ×1
+- Speculative · ×1
+- Stack machine · ×1
+- Stack register · ×1
+- Stanford MIPS · ×1
+- Status register · ×1
+- Stellar · ×1
+- Stored-program computer · ×1
+- Stream · ×1
+- Structural · ×1
+- Sum addressed decoder · ×1
+- Sum-addressed decoder · ×1
+- Supercomputer · ×1
+- Superscalar · ×1
+- Superscaler · ×1
+- Switch · ×1
+- System in a package · ×1
+- System in package · ×1
+- System on a chip · ×1
+- System/3x0 S/360 · ×1
+- Systems on chip · ×1
+- TAC · ×1
+- TMS320 C6000 series · ×1
+- TMS320 series · ×1
+- Task · ×1
+- Task Thread · ×1
+- TeakLite DSP Core · ×1
+- Temporal · ×1
+- Tensor Processing Unit · ×1
+- Tensor processing unit · ×1
+- Tera · ×1
+- Thread · ×1
+- Thumb · ×1
+- Thumb-2 · ×1
+- Thumb/T32 · ×1
+- Tick–tock model · ×1
+- Tile processor · ×1
+- Tilera ISA · ×1
+- Tomasulo algorithm · ×1
+- Tomasulo's algorithm · ×1
+- Toshiba · ×1
+- Toshiba TOSBAC-5600 · ×1
+- Transactions per second · ×1
+- Transistor count · ×1
+- Transputer [ 84 ] · ×1
+- TriCore [ 82 ] [ 83 ] · ×1
+- TrustZone · ×1
+- TrustZone [ 18 ] · ×1
+- Turing machine · ×1
+- Types · ×1
+- Types CISC · ×1
+- UNIVAC 1 · ×1
+- Ubicom · ×1
+- Universal · ×1
+- Unsigned · ×1
+- Upward compatible · ×1
+- V60/V70 · ×1
+- VFPv · ×1
+- VFPv 3 · ×1
+- VIS · ×1
+- VISC architecture · ×1
+- VLIW · ×1
+- VLIW EPIC · ×1
+- VSX · ×1
+- Vector · ×1
+- Vector Processing · ×1
+- Virtual memory · ×1
+- Vision DSPs · ×1
+- Vision processing unit · ×1
+- Von Neumann · ×1
+- Western Design Center · ×1
+- Wide-issue · ×1
+- Wikipedia · ×1
+- Word · ×1
+- Word size · ×1
+- Write buffer · ×1
+- XCore [ 85 ] · ×1
+- XOP · ×1
+- XScale · ×1
+- Z180 · ×1
+- Z280 · ×1
+- Z380 · ×1
+- Z8 · ×1
+- Z800 · ×1
+- Z8000 · ×1
+- Z80000 · ×1
+- ZISC · ×1
+- Zeno machine · ×1
+- binary · ×1
+- bit · ×1
+- bytes · ×1
+- data · ×1
+- decimal · ×1
+- doi · ×1
+- dsPIC30F [ 49 ] · ×1
+- eZ8 · ×1
+- eZ80 · ×1
+- float · ×1
+- i960 · ×1
+- iAPX 432 [ 21 ] · ×1
+- loop · ×1
+- m88k · ×1
+- others · ×1
+- picoJava · ×1
+- sined · ×1
+- ternary · ×1
+- vector · ×1
+- x87 · ×1
+- μCOM-87LC Series · ×1

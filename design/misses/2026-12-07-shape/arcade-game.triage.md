@@ -1,0 +1,327 @@
+# Missed-guess triage: arcade-game.md (2026-12-07)
+
+## arcade-game · Name an arcade video game
+
+- 0–C (×1): not an answer: Index range header rather than an arcade video game.
+- 19XX (×1): **to the Inbox** as 19XX: The War Against Destiny (heisenbug): 1995 Capcom vertical-scrolling arcade shoot 'em up.
+- 32X (×1): not an answer: Sega 32X is a home console add-on, not an arcade game.
+- 3D Classics (×1): not an answer: Nintendo 3DS remake series rather than an arcade game.
+- 3DO (×1): not an answer: Home video game console, not an arcade game.
+- 3DO Panasonic M2 (×1): not an answer: Cancelled hardware platform rather than an arcade game.
+- 3DS (×1): not an answer: Nintendo 3DS is a handheld console, not an arcade game.
+- 3DS A–M (×1): not an answer: Index range header for Nintendo 3DS titles, not an arcade game.
+- 3DS Virtual Console (×1): not an answer: Digital storefront service for the Nintendo 3DS, not an arcade game.
+- 64DD (×1): not an answer: Nintendo 64 disk drive add-on, not an arcade game.
+- 8-bit computer (×1): not an answer: Hardware category rather than an arcade video game.
+- A.D. 2083 (×1): **to the Inbox** as A.D. 2083 (heisenbug): 1983 Midcoin arcade shoot 'em up.
+- A.P.B (×1): **to the Inbox** as APB (race): 1987 Atari Games arcade driving and action game.
+- APB (×1): already added to the Inbox earlier in this run: 1987 Atari Games arcade driving and action game.
+- ATV Track:Quads on Amazon (×1): **to the Inbox** as ATV Track (heisenbug): 2002 Gaelco arcade off-road racing game.
+- AV Hanafuda Hana no Ageman (×1): **to the Inbox** as AV Hanafuda Hana no Ageman (heisenbug): 1991 adult hanafuda arcade video game.
+- AV Hanafuda Hana no Christmas Eve (×1): **to the Inbox** as AV Hanafuda Hana no Christmas Eve (heisenbug): 1990 adult hanafuda arcade video game.
+- AV2 Mahjong No.1 Bay Bridge no Seijo (×1): **to the Inbox** as AV2 Mahjong No.1 Bay Bridge no Seijo (heisenbug): 1991 adult mahjong arcade video game.
+- AV2 Mahjong No.2 Rouge no Kaori (×1): **to the Inbox** as AV2 Mahjong No.2 Rouge no Kaori (heisenbug): 1991 adult mahjong arcade video game.
+- Acorn Electron (×1): not an answer: Home computer, not an arcade video game.
+- Adam (×1): not an answer: Coleco Adam home computer, not an arcade video game.
+- After Burner Climax [ 1 ] (×1): **to the Inbox** as After Burner Climax (race): 2006 Sega arcade combat flight simulator.
+- Aggressors of Dark Kombat (×1): **to the Inbox** as Aggressors of Dark Kombat (heisenbug): 1994 ADK and SNK Neo Geo arcade fighting game.
+- Akatsuki Blitzkampf Ausf. Achse (×1): **to the Inbox** as Akatsuki Blitzkampf Ausf. Achse (heisenbug): 2008 arcade fighting game by Subtle Style.
+- Alien vs. Predator [ 3 ] (×1): **to the Inbox** as Alien vs. Predator (leak): 1994 Capcom arcade beat 'em up.
+- Amiga (×1): not an answer: A family of personal computers, not an arcade video game.
+- Amstrad (×1): not an answer: An electronics and computer company, not an arcade video game.
+- Amstrad CPC (×1): not an answer: An 8-bit home computer, not an arcade video game.
+- Amstrad PCW (×1): not an answer: A series of word-processing personal computers, not an arcade video game.
+- An–Az (×1): not an answer: An alphabetical index range, not an arcade video game.
+- Apple (×1): not an answer: A technology company, not an arcade video game.
+- Apple II (×1): not an answer: An 8-bit home computer, not an arcade video game.
+- Arcade (×1): not an answer: A general term for a gaming venue or genre, not a specific arcade video game.
+- Arcade Games (×1): not an answer: A plural category name, not a specific arcade video game.
+- Arcade video game emulators (×1): not an answer: A category of emulation software, not an arcade video game.
+- Arcade video game flyer images (×1): not an answer: A category of promotional media, not an arcade video game.
+- Arcade video game franchises (×1): not an answer: A category of game series, not a specific arcade video game.
+- Arcade video game players (×1): not an answer: A category of people, not an arcade video game.
+- Arcade video games by platform (×1): not an answer: A classification category, not an arcade video game.
+- Arcade video games with multi-monitor setups (×1): not an answer: A classification category, not a specific arcade video game.
+- Arcade-History.com (×1): not an answer: An online database of arcade games, not an arcade video game.
+- Atari (×1): not an answer: A video game company and brand, not a specific arcade video game.
+- Atari Lynx (×1): not an answer: A handheld game console, not an arcade video game.
+- Avengers in Galactic Storm (×1): **to the Inbox** as Avengers in Galactic Storm (heisenbug): A 1995 coin-operated arcade fighting game developed by Data East.
+- Azumanga Daioh Puzzle Bobble (×1): **to the Inbox** as Azumanga Daioh Puzzle Bobble (heisenbug): A 2002 coin-operated arcade puzzle game developed by Taito on Sega NAOMI hardware.
+- A–Am (×1): not an answer: An alphabetical index range, not an arcade video game.
+- A–C (×1): not an answer: An alphabetical index range, not an arcade video game.
+- A–D (×1): not an answer: An alphabetical index range, not an arcade video game.
+- A–K (×1): not an answer: An alphabetical index range, not an arcade video game.
+- A–L (×1): not an answer: An alphabetical index range, not an arcade video game.
+- A–M (×1): not an answer: Alphabetical index range rather than an arcade video game.
+- Backward compatible (×1): not an answer: Hardware/software compatibility concept rather than an arcade video game.
+- Bad Dudes Vs. DragonNinja (×1): **to the Inbox** as Bad Dudes Vs. DragonNinja (leak): 1988 Data East side-scrolling beat 'em up arcade game.
+- Bandai (×1): not an answer: Japanese toy and video game company, not an arcade video game.
+- Bandai LCD Solarpower (×1): not an answer: Solar-powered handheld LCD game series, not a coin-operated arcade game.
+- Baseball Stars Professional (×1): **to the Inbox** as Baseball Stars Professional (race): 1990 SNK Neo Geo MVS arcade baseball game.
+- Battle Arena Toshinden 2 (×1): **to the Inbox** as Battle Arena Toshinden 2 (race): 1995 3D fighting game released on Sony ZN-1 arcade hardware.
+- Beatmania IIDX 10th Style (×1): **to the Inbox** as Beatmania IIDX 10th Style (heisenbug): 2004 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX 18 Resort Anthem (×1): **to the Inbox** as Beatmania IIDX 18 Resort Anthem (heisenbug): 2010 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX 3rd Style (×1): **to the Inbox** as Beatmania IIDX 3rd Style (heisenbug): 2000 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX 5th Style (×1): **to the Inbox** as Beatmania IIDX 5th Style (heisenbug): 2001 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX 6th Style (×1): **to the Inbox** as Beatmania IIDX 6th Style (heisenbug): 2001 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX 7th Style (×1): **to the Inbox** as Beatmania IIDX 7th Style (heisenbug): 2002 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX 8th Style (×1): **to the Inbox** as Beatmania IIDX 8th Style (heisenbug): 2002 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX 9th Style (×1): **to the Inbox** as Beatmania IIDX 9th Style (heisenbug): 2003 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX Club Version (×1): **to the Inbox** as Beatmania IIDX Club Version (heisenbug): 1999 Konami arcade rhythm game in the Beatmania IIDX series.
+- Beatmania IIDX Substream (×1): **to the Inbox** as Beatmania IIDX Substream (heisenbug): 1999 Konami arcade rhythm game in the Beatmania IIDX series.
+- Bell-Fruit Manufacturing (×1): not an answer: Manufacturer of amusement and fruit machines, not an arcade video game.
+- Browser (×1): not an answer: Software application category rather than an arcade video game.
+- CD (×1): not an answer: Optical disc storage format rather than an arcade video game.
+- CD32 (×1): not an answer: Amiga CD32 home video game console, not an arcade video game.
+- CPS2 (×1): not an answer: Capcom Play System 2 arcade hardware board, not a game.
+- Cancelled arcade video games (×1): not an answer: Category or list title rather than an arcade video game.
+- Cancelled games (×1): not an answer: Category or list title rather than an arcade video game.
+- Classics HD (×1): not an answer: PlayStation remaster branding rather than an arcade video game.
+- Coleco (×1): not an answer: Coleco is a toy and video game company, not an arcade video game.
+- ColecoVision (×1): not an answer: ColecoVision is a home video game console, not an arcade video game.
+- Commodore (×1): not an answer: Commodore is a computer and electronics manufacturer, not an arcade video game.
+- Commodore 16 (×1): not an answer: Commodore 16 is a home computer, not an arcade video game.
+- Commodore 64 (×1): not an answer: Commodore 64 is a home computer, not an arcade video game.
+- Commodore 64 A–M (×1): not an answer: This is an alphabetical index/list heading for Commodore 64 titles, not an arcade video game.
+- Computer (×1): not an answer: Computer is a general hardware category, not an arcade video game.
+- Console (×1): not an answer: Console is a general hardware category, not an arcade video game.
+- Contacts (×1): not an answer: Contacts is a generic UI or address-book term, not an arcade video game.
+- Credits & info (×1): not an answer: Credits & info is a generic menu or navigation label, not an arcade video game.
+- C–G (×1): not an answer: C–G is an alphabetical index range, not an arcade video game.
+- DS (×1): not an answer: DS refers to the Nintendo DS handheld console, not an arcade video game.
+- DS 0–C (×1): not an answer: This is an alphabetical index/list heading for Nintendo DS games, not an arcade video game.
+- DSiWare (×1): not an answer: DSiWare is a digital distribution service for the Nintendo DSi, not an arcade video game.
+- Disk System (×1): not an answer: Disk System refers to the Famicom Disk System home console peripheral, not an arcade video game.
+- Download (×1): not an answer: Download is a generic computing term (and a home-console-only PC Engine game), not an arcade video game.
+- Dreamcast (×1): not an answer: Dreamcast is a Sega home video game console, not an arcade video game.
+- Dreamcast VMU (×1): not an answer: Dreamcast VMU is a memory card peripheral for the Dreamcast console, not an arcade video game.
+- D–I (×1): not an answer: D–I is an alphabetical index range, not an arcade video game.
+- EyeToy (×1): not an answer: EyeToy is a camera peripheral for the PlayStation 2, not an arcade video game.
+- E–H (×1): not an answer: E–H is an alphabetical index range, not an arcade video game.
+- FM Towns (×1): not an answer: FM Towns is a Japanese personal computer, not an arcade video game.
+- Family BASIC (×1): not an answer: Family BASIC is a programming cartridge and keyboard add-on for the Famicom, not an arcade video game.
+- Free-to-play (×1): not an answer: Free-to-play is a monetization model, not an arcade video game.
+- GP32 (×1): not an answer: GP32 is a handheld game console, not an arcade video game.
+- Game & Watch (×1): not an answer: Handheld electronic game series by Nintendo, not a coin-operated arcade video game.
+- Game & Watch Mini Classics (×1): not an answer: Keychain handheld LCD game series, not an arcade video game.
+- Game Boy (×1): not an answer: Handheld game console, not an arcade video game.
+- Game Boy Advance (×1): not an answer: Handheld game console, not an arcade video game.
+- Game Boy Advance Nintendo e-Reader (×1): not an answer: Handheld console and card-scanning peripheral, not an arcade video game.
+- Game Boy Color (×1): not an answer: Handheld game console, not an arcade video game.
+- Game Boy Game Boy Color (×1): not an answer: Handheld game consoles, not an arcade video game.
+- Game Gear (×1): not an answer: Handheld game console by Sega, not an arcade video game.
+- Game Informer (×1): not an answer: Video game magazine, not an arcade video game.
+- Game Over (×1): not an answer: Generic gaming phrase (and a 1987 home computer game), not a coin-operated arcade video game.
+- GameCube (×1): not an answer: Home video game console, not an arcade video game.
+- GamePro (×1): not an answer: Video game magazine, not an arcade video game.
+- GameRoom (×1): not an answer: Digital storefront and virtual arcade service for Xbox 360 and Windows, not an arcade video game.
+- Games (×1): not an answer: Generic plural noun, not a named arcade video game.
+- Games for Windows (×1): not an answer: Microsoft PC gaming brand, not an arcade video game.
+- Games for Windows Games on Demand (×1): not an answer: PC digital distribution service, not an arcade video game.
+- Games on Demand (×1): not an answer: Digital game distribution service, not an arcade video game.
+- Gamester's Guide to Arcade Video Games (×1): not an answer: A reference book about arcade games, not an arcade video game itself.
+- Genesis (×1): not an answer: Home video game console (Sega Genesis), not an arcade video game.
+- Genesis Sega CD (×1): not an answer: Home video game console and CD add-on, not an arcade video game.
+- Gizmondo (×1): not an answer: Handheld game console, not an arcade video game.
+- Golden age of arcade video games (×1): not an answer: A historical era, not a specific arcade video game.
+- HTC Vive (×1): not an answer: Virtual reality headset, not an arcade video game.
+- Handheld (×1): not an answer: Generic device category, not a named arcade video game.
+- Hyper Neo Geo 64 (×1): not an answer: SNK's arcade system board hardware, not an individual arcade video game.
+- H–P (×1): not an answer: Alphabetical index range, not an arcade video game.
+- IBM PC compatibles (×1): not an answer: Personal computer platform, not an arcade video game.
+- IBM PC compatibles self-booting (×1): not an answer: Personal computer platform category, not an arcade video game.
+- IIGS (×1): not an answer: Apple IIGS home computer, not an arcade video game.
+- Intellivision (×1): not an answer: Home video game console, not an arcade video game.
+- I–L (×1): not an answer: Alphabetical index range, not an arcade video game.
+- JSTOR (×1): not an answer: Academic digital library, not an arcade video game.
+- Jaguar (×1): not an answer: Atari Jaguar home console, not an arcade video game.
+- Jaguar CD (×1): not an answer: Console add-on for the Atari Jaguar, not an arcade video game.
+- J–P (×1): not an answer: Alphabetical index range, not an arcade video game.
+- Kaypro (×1): not an answer: Personal computer brand, not an arcade video game.
+- Killer List of Videogames (×1): not an answer: Online arcade game database, not an arcade video game.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not an arcade video game.
+- Link to this page (×1): not an answer: Website navigation text, not an arcade video game.
+- Linux (×1): not an answer: Operating system, not an arcade video game.
+- List of Amiga arcade conversions (×1): not an answer: Wikipedia list article, not an arcade video game.
+- List of arcade video games (×1): not an answer: Wikipedia list article, not an arcade video game.
+- List of highest-grossing arcade games (×1): not an answer: Wikipedia list article, not an arcade video game.
+- List of trackball arcade games (×1): not an answer: Wikipedia list article, not an arcade video game.
+- Lists of arcade video games (×1): not an answer: Wikipedia list article, not an arcade video game.
+- Live (×1): not an answer: Online gaming service or generic word, not an arcade video game.
+- Lynx (×1): not an answer: Atari Lynx handheld console, not an arcade video game.
+- L–Z (×1): not an answer: Alphabetical index range, not an arcade video game.
+- MAME (×1): not an answer: Arcade machine emulator software, not an arcade video game.
+- MS-DOS (×1): not an answer: Operating system, not an arcade video game.
+- MSX (×1): not an answer: A standardized home computer architecture, not an arcade video game.
+- Mac (×1): not an answer: A personal computer line by Apple, not an arcade video game.
+- Master System (×1): not an answer: A home video game console by Sega, not an arcade video game.
+- Meta Quest (×1): not an answer: A virtual reality headset line, not an arcade video game.
+- Microsoft (×1): not an answer: A technology company, not an arcade video game.
+- Microsoft Xbox (×1): not an answer: A home video game console, not an arcade video game.
+- Mini Classics (×1): not an answer: A series of keychain LCD handheld games, not an arcade video game.
+- Missing files (×1): not an answer: A generic phrase, not an arcade video game.
+- MotionPlus (×1): not an answer: A motion-sensing accessory for the Wii Remote, not an arcade video game.
+- Multi-directional shooter (×1): not an answer: A video game genre, not a specific arcade video game.
+- Multidirectional shooter (×1): not an answer: A video game genre, not a specific arcade video game.
+- M–O (×1): not an answer: An alphabetical index range, not an arcade video game.
+- M–Z (×1): not an answer: An alphabetical index range, not an arcade video game.
+- N-Gage (×1): not an answer: A handheld game console and mobile phone by Nokia, not an arcade video game.
+- NEC (×1): not an answer: An electronics company, not an arcade video game.
+- NES (×1): not an answer: A home video game console by Nintendo, not an arcade video game.
+- NES Disk System (×1): not an answer: A floppy disk peripheral for the Famicom home console, not an arcade video game.
+- Neo Geo (×1): not an answer: An arcade system board and home console family, not a specific arcade video game.
+- Neo Geo Pocket (×1): not an answer: A handheld game console by SNK, not an arcade video game.
+- Net Yaroze (×1): not an answer: A hobbyist development kit for the PlayStation, not an arcade video game.
+- Network (×1): not an answer: A generic computing term, not an arcade video game.
+- Nintendo (×1): not an answer: A video game company, not an arcade video game.
+- Nintendo 64 (×1): not an answer: A home video game console, not an arcade video game.
+- Nintendo 64 64DD (×1): not an answer: A magnetic disk drive peripheral for the Nintendo 64, not an arcade video game.
+- Nintendo NES (×1): not an answer: A home video game console, not an arcade video game.
+- Nintendo Network (×1): not an answer: Online gaming service for Nintendo consoles, not an arcade video game.
+- Nintendo Power (×1): not an answer: Video game magazine, not an arcade video game.
+- Nintendo e-Reader (×1): not an answer: Card-scanning peripheral for the Game Boy Advance, not an arcade video game.
+- N–Z (×1): not an answer: Alphabetical index range, not an arcade video game.
+- OS/2 (×1): not an answer: Computer operating system, not an arcade video game.
+- Oculus Rift (×1): not an answer: Virtual reality headset, not an arcade video game.
+- Odyssey 2 (×1): not an answer: Home video game console, not an arcade video game.
+- Online (×1): not an answer: Generic platform or category label, not an arcade video game.
+- Other computers (×1): not an answer: Generic category label, not an arcade video game.
+- Other consoles (×1): not an answer: Generic category label, not an arcade video game.
+- Other platforms (×1): not an answer: Generic category label, not an arcade video game.
+- Ouya (×1): not an answer: Home microconsole, not an arcade video game.
+- PC (×1): not an answer: Personal computer platform, not an arcade video game.
+- PC-88 (×1): not an answer: Home computer platform, not an arcade video game.
+- PC-98 (×1): not an answer: Home computer platform, not an arcade video game.
+- PC-FX (×1): not an answer: Home video game console, not an arcade video game.
+- PET (×1): not an answer: Commodore PET home computer, not an arcade video game.
+- PS1 Classics (×1): not an answer: Digital storefront line of emulated PlayStation games, not an arcade video game.
+- PS2 (×1): not an answer: PlayStation 2 home video game console, not an arcade video game.
+- PS2 A–K (×1): not an answer: Alphabetical list header for PlayStation 2 games, not an arcade video game.
+- PS2 Classics (×1): not an answer: Digital storefront line of emulated PlayStation 2 games, not an arcade video game.
+- PS3 (×1): not an answer: PlayStation 3 home video game console, not an arcade video game.
+- PS3 A–C (×1): not an answer: Alphabetical list header for PlayStation 3 games, not an arcade video game.
+- PS4 (×1): not an answer: PlayStation 4 home video game console, not an arcade video game.
+- PS4 A–L (×1): not an answer: Alphabetical list header for PlayStation 4 games, not an arcade video game.
+- PS5 (×1): not an answer: PlayStation 5 is a home video game console, not an arcade video game.
+- PSN (×1): not an answer: PlayStation Network is an online gaming service, not an arcade video game.
+- PSP (×1): not an answer: PlayStation Portable is a handheld game console, not an arcade video game.
+- PSP PlayStation minis (×1): not an answer: This is a digital game distribution label for PlayStation consoles, not an arcade video game.
+- PSVR (×1): not an answer: PlayStation VR is a virtual reality headset, not an arcade video game.
+- Panasonic M2 (×1): not an answer: The Panasonic M2 is a cancelled console and arcade hardware platform, not a specific arcade game.
+- Philips CD-i (×1): not an answer: The Philips CD-i is a home multimedia console, not an arcade video game.
+- Pico (×1): not an answer: The Sega Pico is an educational home console, not an arcade video game.
+- Pippin (×1): not an answer: The Apple Bandai Pippin is a home multimedia console, not an arcade video game.
+- PlayStation (×1): not an answer: PlayStation is a home video game console, not an arcade video game.
+- PlayStation A–L (×1): not an answer: This is an alphabetical index page for PlayStation games, not an arcade video game.
+- PlayStation minis (×1): not an answer: This is a digital game line for PlayStation systems, not an arcade video game.
+- PocketStation (×1): not an answer: The PocketStation is a memory card peripheral for the PlayStation, not an arcade video game.
+- Pole Position and Final Lap series (×1): not an answer: This refers to a series of games rather than a single named arcade video game.
+- P–R (×1): not an answer: This is an alphabetical index range, not an arcade video game.
+- Q–Z (×1): not an answer: This is an alphabetical index range, not an arcade video game.
+- Reality Labs (×1): not an answer: Reality Labs is a VR/AR hardware and research division, not an arcade video game.
+- SETA (×1): not an answer: SETA Corporation is a video game developer and publisher, not an arcade video game.
+- SG-1000 (×1): not an answer: The SG-1000 is a home video game console by Sega, not an arcade video game.
+- SNK (×1): not an answer: SNK is a video game company, not an arcade video game.
+- ST (×1): not an answer: The Atari ST is a home computer line, not an arcade video game.
+- Satellaview (×1): not an answer: The Satellaview is a satellite modem peripheral for the Super Famicom, not an arcade video game.
+- Saturn (×1): not an answer: The Sega Saturn is a home video game console, not an arcade video game.
+- Screenshots of arcade video games (×1): not an answer: This is a media category rather than a named arcade video game.
+- Sega (×1): not an answer: Sega is a video game company, not an arcade video game.
+- Sega CD (×1): not an answer: Sega CD is a CD-ROM add-on for the Sega Genesis home console, not an arcade video game.
+- Sega Master System (×1): not an answer: Sega Master System is a home video game console, not an arcade video game.
+- Show all supported systems (×1): not an answer: This is a UI label rather than an arcade video game.
+- Show import details (×1): not an answer: This is a UI label rather than an arcade video game.
+- Software (×1): not an answer: Software is a generic computing term, not an arcade video game.
+- Sony (×1): not an answer: Sony is a technology and entertainment company, not an arcade video game.
+- Sony PlayStation (×1): not an answer: Sony PlayStation is a home video game console, not an arcade video game.
+- Stadia (×1): not an answer: Stadia was a cloud gaming service, not an arcade video game.
+- Starcade (×1): not an answer: Starcade was a television game show featuring arcade games, not an arcade video game itself.
+- Steve L. Kent (×1): not an answer: Steve L. Kent is a video game journalist and author, not an arcade video game.
+- Super Game Boy (×1): not an answer: Super Game Boy is a peripheral for the Super NES home console, not an arcade video game.
+- Super NES (×1): not an answer: Super NES is a home video game console, not an arcade video game.
+- Super NES Nintendo Power (×1): not an answer: This refers to a magazine or flash-cartridge service, not an arcade video game.
+- Switch (×1): not an answer: Nintendo Switch is a hybrid home/handheld console, not an arcade video game.
+- Switch 0–9 (×1): not an answer: This is a hardware or UI switch label, not an arcade video game.
+- Switch 2 (×1): not an answer: Nintendo Switch 2 is a home/handheld console, not an arcade video game.
+- System Link (×1): not an answer: System Link is a console networking feature, not an arcade video game.
+- TCH (×1): not an answer: TCH is an arcade game manufacturer, not an arcade video game.
+- TI-99/4A (×1): not an answer: The TI-99/4A is a home computer, not an arcade video game.
+- TRS-80 (×1): not an answer: The TRS-80 is a home computer, not an arcade video game.
+- TRS-80 Color Computer (×1): not an answer: The TRS-80 Color Computer is a home computer, not an arcade video game.
+- The Adventure of Valkyrie (×1): not an answer: The Adventure of Valkyrie was released for the Famicom home console, not for arcade cabinets.
+- The Adventures of Robby Roto! (×1): **to the Inbox** as The Adventures of Robby Roto! (heisenbug): The Adventures of Robby Roto! is a 1981 coin-operated arcade video game released by Bally/Midway.
+- The Amazing Adventures of Mr. F. Lea (×1): **to the Inbox** as The Amazing Adventures of Mr. F. Lea (heisenbug): The Amazing Adventures of Mr. F. Lea is a 1982 coin-operated arcade video game released by Pacific Novelty.
+- The Encyclopedia of Arcade Video Games (×1): not an answer: This is a reference book about arcade games, not an arcade video game.
+- The Ultimate History of Video Games (×1): not an answer: A non-fiction book about video game history, not an arcade video game.
+- This list may not reflect recent changes (×1): not an answer: Wikipedia template text rather than a video game.
+- Timeline of arcade video game history (×1): not an answer: A Wikipedia article title, not an arcade video game.
+- Tsunami Visual Technologies (×1): not an answer: An arcade hardware and software company, not a game.
+- TurboGrafx-16 (×1): not an answer: A home video game console, not an arcade game.
+- T–V (×1): not an answer: An alphabetical index range, not a video game.
+- VCS (×1): not an answer: A home video game console (Atari VCS), not an arcade game.
+- VIC-20 (×1): not an answer: A home computer, not an arcade video game.
+- VMU (×1): not an answer: A Dreamcast memory card peripheral, not an arcade game.
+- Vector arcade video games (×1): not an answer: A category of games rather than a specific named game.
+- Vectrex (×1): not an answer: A home video game console, not an arcade game.
+- Video game lists by platform (×1): not an answer: A Wikipedia meta-list, not an arcade video game.
+- Virtual Boy (×1): not an answer: A home/tabletop video game console, not an arcade game.
+- Vita (×1): not an answer: A handheld video game console (PlayStation Vita), not an arcade game.
+- Vita A–D (×1): not an answer: A Wikipedia list section, not an arcade video game.
+- Wii (×1): not an answer: A home video game console, not an arcade game.
+- Wii U (×1): not an answer: A home video game console, not an arcade game.
+- Wii U MotionPlus (×1): not an answer: A console controller accessory, not an arcade game.
+- Wii U Virtual Console (×1): not an answer: A digital distribution service for home consoles, not an arcade game.
+- Wii Virtual Console (×1): not an answer: A digital distribution service for home consoles, not an arcade game.
+- Wii WiiWare (×1): not an answer: A digital distribution service for the Wii, not an arcade game.
+- Wii games for Wii U (×1): not an answer: A list/category of console games, not an arcade game.
+- WiiWare (×1): not an answer: A digital distribution service for the Wii, not an arcade game.
+- Wikipedia (×1): not an answer: An online encyclopedia, not an arcade video game.
+- Windows (×1): not an answer: An operating system, not an arcade video game.
+- Windows 3.x (×1): not an answer: Windows 3.x is an operating system, not an arcade video game.
+- Windows Mobile Professional (×1): not an answer: Windows Mobile Professional is a mobile operating system, not an arcade video game.
+- Windows Phone (×1): not an answer: Windows Phone is a mobile operating system, not an arcade video game.
+- WonderSwan (×1): not an answer: WonderSwan is a handheld game console, not an arcade video game.
+- WonderSwan Color (×1): not an answer: WonderSwan Color is a handheld game console, not an arcade video game.
+- W–Z (×1): not an answer: W–Z is an alphabetical index range, not an arcade video game.
+- X68000 (×1): not an answer: The Sharp X68000 is a home computer, not an arcade video game.
+- XEGS (×1): not an answer: The Atari XEGS is a home video game console, not an arcade video game.
+- Xbox (×1): not an answer: Xbox is a home video game console, not an arcade video game.
+- Xbox 360 (×1): not an answer: Xbox 360 is a home video game console, not an arcade video game.
+- Xbox 360 Backward compatible (×1): not an answer: This is a console compatibility label, not an arcade video game.
+- Xbox Live Xbox Live on Windows 8 (×1): not an answer: This is an online gaming service label, not an arcade video game.
+- Xbox Live on Windows 10 (×1): not an answer: This is an online gaming service label, not an arcade video game.
+- Xbox Live on Windows 8 (×1): not an answer: This is an online gaming service label, not an arcade video game.
+- Xbox Network (×1): not an answer: Xbox Network is an online gaming service, not an arcade video game.
+- Xbox One (×1): not an answer: Xbox One is a home video game console, not an arcade video game.
+- Xbox One Backward compatible (×1): not an answer: This is a console compatibility label, not an arcade video game.
+- Xbox One X enhanced (×1): not an answer: This is a console compatibility label, not an arcade video game.
+- Xbox Series X/S (×1): not an answer: Xbox Series X/S is a home video game console, not an arcade video game.
+- Xbox Series X/S Backward compatible (×1): not an answer: This is a console compatibility label, not an arcade video game.
+- ZX Spectrum (×1): not an answer: The ZX Spectrum is a home computer, not an arcade video game.
+- Zeebo (×1): not an answer: Zeebo is a home video game console, not an arcade video game.
+- adding citations to reliable sources (×1): not an answer: This is Wikipedia maintenance text, not an arcade video game.
+- arcade games (×1): not an answer: This is a generic category term rather than a specific named arcade video game.
+- arcade genre (×1): not an answer: This is a generic category term rather than a specific named arcade video game.
+- arcade video games (×1): not an answer: This is the plural category name rather than a specific arcade video game.
+- books (×1): not an answer: Books are not arcade video games.
+- category (×1): not an answer: This is a generic classification term or wiki navigation label, not a game.
+- console (×1): not an answer: A console is a home gaming hardware platform, not an arcade video game.
+- contacts page (×1): not an answer: This is a website navigation label, not an arcade video game.
+- download latest release (×1): not an answer: This is a software distribution UI link, not an arcade video game.
+- download previous releases (×1): not an answer: This is a software distribution UI link, not an arcade video game.
+- iOS (×1): not an answer: iOS is a mobile operating system, not an arcade video game.
+- iPod (×1): not an answer: The iPod is a portable media player, not an arcade video game.
+- iQue Player (×1): not an answer: The iQue Player is a home video game console, not an arcade video game.
+- improve this article (×1): not an answer: This is a Wikipedia editorial prompt, not an arcade video game.
+- list of lists (×1): not an answer: This is a meta-list page title, not an arcade video game.
+- lists of video games (×1): not an answer: This is a directory/list page title, not an arcade video game.
+- more citations (×1): not an answer: This is a Wikipedia maintenance tag, not an arcade video game.
+- news (×1): not an answer: This is a generic media or navigation term, not an arcade video game.
+- newspapers (×1): not an answer: Newspapers are print publications, not arcade video games.
+- next page (×1): not an answer: This is a pagination UI label, not an arcade video game.
+- removed (×1): not an answer: This is a status word, not an arcade video game.
+- scholar (×1): not an answer: This refers to an academic or search service, not an arcade video game.
+- self-booting (×1): not an answer: This is a technical term for bootable media, not an arcade video game.
+- source code (×1): not an answer: Source code is program text, not an arcade video game.
+- video arcade (×1): not an answer: A video arcade is a venue where arcade games are played, not a game itself.
+- video arcades (×1): not an answer: Video arcades are venues where arcade games are played, not a game itself.

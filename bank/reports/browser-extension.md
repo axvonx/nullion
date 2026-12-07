@@ -172,3 +172,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 14:57 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): NordPass (Evidence is the password managers category; it is a standalone app/service, and its browser extension is not distinguished as a separate notable extension in the evidence. Judged out as a service/app.))
+
+- Accepted into their suggested tiers as (auto), no source names them (34): Copyfish, BeeLine Reader, Mozilla Archive Format, uMatrix, Cookie AutoDelete, ClearURLs, FoxyProxy, Violentmonkey, Stylebot, Mercury Reader, Imagus, OneTab, SponsorBlock, Return YouTube Dislike, Enhancer for YouTube, Steam Inventory Helper, BetterTTV, Refined GitHub, React Developer Tools, Wappalyzer, Redux DevTools, Web Developer, Vue.js devtools, EditThisCookie, Octotree, KeePassXC-Browser, RoboForm, Tree Style Tab, Session Buddy, The Great Suspender, Auto Tab Discard, Tab Session Manager, Vimperator, Surfingkeys.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/browser-extension.md: 0.
+- Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).

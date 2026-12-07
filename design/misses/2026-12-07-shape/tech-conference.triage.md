@@ -1,0 +1,85 @@
+# Missed-guess triage: tech-conference.md (2026-12-07)
+
+## tech-conference · Name a tech conference or trade show
+
+- ACM SIGHPC (×1): not an answer: A special interest group of ACM, an organisation rather than a named conference or expo series.
+- Cop CON (×1): **to the Inbox** (judge unsure) as Cop CON (heisenbug): Not recognised as a computing conference; it may be a niche or local event.
+- Da Vinci Days (×1): **to the Inbox** (judge unsure) as Da Vinci Days (heisenbug): Not recognised as a computing event; it may be a festival named after Leonardo da Vinci.
+- Data jam (×1): not an answer: A generic phrase describing an event type, not a named series.
+- Engineering competitions (×1): not an answer: A generic category of events, not a named conference or trade show.
+- Exposición Nacional de Minería (×1): not an answer: A mining exhibition, not a computing conference or trade show.
+- Great Industrial Exhibition (×1): not an answer: A 19th-century industrial exhibition, not a computing event.
+- IEEE WIFS (×1): **to the Inbox** as IEEE WIFS (race): The IEEE International Workshop on Information Forensics and Security, a recurring named computing event.
+- International Electrical Exhibition of 1884 (×1): not an answer: A single one-off 1884 exhibition, not a recurring computing series.
+- Junction (×1): **to the Inbox** (judge unsure) as Junction (race): Junction is a known hackathon series in Helsinki, but it is unclear whether it counts as a conference or trade show.
+- Robotics events (×1): not an answer: A generic category of events, not a named series.
+- Sintt-Joris-Weert (×1): not an answer: A Belgian place name, not a computing event.
+- Technosearch (×1): **to the Inbox** (judge unsure) as Technosearch (race): Not recognised with confidence; it may be a trade show or search event outside computing.
+- This list may not reflect recent changes (×1): not an answer: This is page text, not a conference name.
+- WildWestHackinFest (×1): **to the Inbox** as Wild West Hackin' Fest (race): A recurring hacker conference held in Deadwood, South Dakota.
+- academic conferences (×1): not an answer: A generic category, not a named conference.
+- adding missing items (×1): not an answer: This is page text, not a conference name.
+- artificial intelligence (×1): not an answer: A field of study, not a conference.
+- automated reasoning (×1): not an answer: A field of study, not a conference.
+- canvas (×1): not an answer: A graphics or drawing term, not a conference.
+- capture the flag (×1): not an answer: A competition format, not a named conference series.
+- cluster computing (×1): not an answer: A computing topic, not a conference.
+- computational biology (×1): not an answer: A research field, not a conference.
+- computational complexity (×1): not an answer: A research topic, not a conference.
+- computational geometry (×1): not an answer: A research topic, not a conference.
+- computational linguistics (×1): not an answer: A research field, not a named recurring conference series.
+- computer architecture (×1): not an answer: A research field, not a named recurring conference series.
+- computer graphics (×1): not an answer: A research field; the named series would be SIGGRAPH, not this term.
+- computer networking (×1): not an answer: A field of study, not a named conference.
+- computer science (×1): not an answer: An academic discipline, not a named conference.
+- computer security (×1): not an answer: A field of study, not a named conference.
+- computer-aided design (×1): not an answer: A category of software, not a named conference.
+- computers (×1): not an answer: Generic term, not a named conference.
+- conferences (×1): not an answer: Generic plural, not a named series.
+- convention (×1): not an answer: Generic term, not a named series.
+- dead link (×1): not an answer: Page text, not a conference.
+- electronic design automation (×1): not an answer: An industry field; the named series would be DAC, not this term.
+- fault-tolerant systems (×1): not an answer: A category of systems, not a named conference.
+- formal languages (×1): not an answer: A theory topic, not a named conference.
+- formal verification (×1): not an answer: A technique or field, not a named conference.
+- fr (×1): not an answer: Not a recognisable conference name.
+- geometry processing (×1): not an answer: A field name; the named series would be SGP, not this term.
+- h-index (×1): not an answer: A bibliometric metric, not a conference.
+- hackathons (×1): not an answer: An event format, not a named series.
+- hacker (×1): not an answer: A person type, not a conference.
+- hacker conventions (×1): not an answer: Generic category, not a named series.
+- hacker definition controversy (×1): not an answer: A topic or joke, not a conference.
+- hackers (×1): not an answer: Generic term, not a named conference.
+- hackerspace (×1): not an answer: A community workspace, not a conference.
+- high-performance computing (×1): not an answer: A field of computing, not a named conference.
+- human–computer interaction (×1): not an answer: A research field, not a conference series, though ACM CHI is a conference in it.
+- image processing (×1): not an answer: A research field, not a named conference or trade show.
+- incomplete (×1): not an answer: Not a name at all; it reads like page or tag text.
+- information retrieval (×1): not an answer: A research field; SIGIR is the conference, not this phrase.
+- information security (×1): not an answer: A field of practice, not a conference series.
+- information systems (×1): not an answer: An academic discipline, not a conference series.
+- lockpicking (×1): not an answer: A physical skill, not a conference or trade show.
+- logic (×1): not an answer: A broad subject area, not a named conference.
+- machine learning (×1): not an answer: A field of study, not a conference series.
+- mobile computing (×1): not an answer: A field of study, not a conference series.
+- natural language processing (×1): not an answer: A research field, not a conference series.
+- network administrators (×1): not an answer: A job role, not a conference.
+- non-primary source needed (×1): not an answer: Citation-needed page text, not a conference.
+- operating systems (×1): not an answer: A subject area, not a conference series.
+- parallel computing (×1): not an answer: A subject area, not a conference series.
+- pattern recognition (×1): not an answer: A research field, not a conference series.
+- penetration testing (×1): not an answer: A security practice, not a conference.
+- pervasive computing (×1): not an answer: A research field; PerCom is the conference, not this phrase.
+- phreakers (×1): not an answer: A subculture of telephone hackers, not a conference.
+- privacy (×1): not an answer: A concept, not a conference series.
+- programming language theory (×1): not an answer: A research field, not a conference series.
+- programming languages (×1): not an answer: A subject area, not a conference series.
+- rights (×1): not an answer: A general concept, not a conference.
+- security (×1): not an answer: A broad concept, not a named conference.
+- social engineering (×1): not an answer: A security technique, not a conference.
+- software engineering (×1): not an answer: A academic field, not a named conference, expo or trade show.
+- system (×1): not an answer: A generic word, not a named conference, expo or trade show.
+- theoretical computer science (×1): not an answer: A research field, not a named conference, expo or trade show.
+- wardriving (×1): not an answer: A activity of scanning for wireless networks, not a conference or trade show.
+- wireless ad hoc networks (×1): not an answer: A type of network, not a named conference, expo or trade show.
+- wireless sensor networks (×1): not an answer: A type of network, not a named conference, expo or trade show.

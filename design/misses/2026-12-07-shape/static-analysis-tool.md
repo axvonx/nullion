@@ -1,0 +1,447 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## static-analysis-tool · Name a static analysis tool
+- + events[evnt].name + · ×1
+- + item.title + · ×1
+- + menu.title + · ×1
+- 1.5k forks · ×1
+- A Comparison of Bug Finding Tools for Java · ×1
+- ABOUT · ×1
+- AIP's security specific coverage is here · ×1
+- ANSI/ISO C Specification Language · ×1
+- ASL 2 · ×1
+- AWS CloudFormation Guard · ×1
+- Ability to run against binaries · ×1
+- Ability to understand the libraries/frameworks you need · ×1
+- About · ×1
+- About NIST About Us Leadership · ×1
+- Accept · ×1
+- Access control issues · ×1
+- Accuracy · ×1
+- Actions · ×1
+- Actions CI/CD and automation · ×1
+- Activity · ×1
+- All Features · ×1
+- All required code · ×1
+- Ansible · ×1
+- ApexSec Security Console · ×1
+- AppScan Source · ×1
+- Appendix A · ×1
+- Application Inspector · ×1
+- Application Security on Cloud · ×1
+- ApplicationInspector · ×1
+- Availability as a plugin into preferred developer IDEs · ×1
+- Awesome Lists · ×1
+- Awesome Static Analysis · ×1
+- BECOME A MEMBER · ×1
+- Become a corporate supporter · ×1
+- Benchmark · ×1
+- Blog · ×1
+- BlueClosure BC Detect · ×1
+- Branches · ×1
+- Build & Ship Actions CI/CD and automation · ×1
+- Build Build with Copilot · ×1
+- Build with Copilot · ×1
+- Buildings and construction · ×1
+- Business insights · ×1
+- Businesses By Stage Enterprises · ×1
+- By Industry Healthcare · ×1
+- C/C++ · ×1
+- CAST AIP · ×1
+- CAST Application Intelligence Platform · ×1
+- CC-BY-3.0 · ×1
+- CHAPTERS · ×1
+- CHECK · ×1
+- CHIPS for America Initiative · ×1
+- CNAME · ×1
+- CONTACT · ×1
+- CONTRIBUTING.md · ×1
+- CSS · ×1
+- CSS/SASS/SCSS · ×1
+- CSV · ×1
+- Can it be integrated into the developer's IDE? · ×1
+- Can it be run continuously and automatically? · ×1
+- Can it run against binaries instead of source? · ×1
+- Careers Student programs · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Code · ×1
+- Code Dx · ×1
+- Code Quality Checker Tools For PHP Projects · ×1
+- Code Quality Quality analysis · ×1
+- Code Security Vulnerability detection and remediation · ×1
+- CodeSonar from GrammaTech · ×1
+- Codesake Dawn · ×1
+- Codespaces Cloud development environments · ×1
+- CoffeeScript · ×1
+- Communications Technology Laboratory · ×1
+- Community · ×1
+- Community Forum · ×1
+- Company About · ×1
+- Compilation instructions · ×1
+- Computer Security Division · ×1
+- Computer Security Resource Center · ×1
+- Conditionally free for FOSS · ×1
+- Configuration Management · ×1
+- Congressionally Identified Project Program · ×1
+- Contact · ×1
+- Contrast Assess · ×1
+- Contributing · ×1
+- Contribution Guidelines · ×1
+- Contributors · ×1
+- Copilot for business Enterprise-grade AI features · ×1
+- Coverity Code Advisor · ×1
+- Crystal · ×1
+- Customer Stories · ×1
+- Customer support · ×1
+- Customize Copilot · ×1
+- Cybersecurity and Privacy · ×1
+- DAST Tools · ×1
+- Dart · ×1
+- DatabaseConsistency · ×1
+- Deep Dive · ×1
+- Developer articles · ×1
+- Developers Learn Documentation · ×1
+- Do not share my personal information · ×1
+- Dockerfile · ×1
+- Dockerfilelint · ×1
+- Dockerlint · ×1
+- Docs · ×1
+- Documentation · ×1
+- Does it require a fully buildable set of source? · ×1
+- Does it understand the libraries/frameworks you use? · ×1
+- Dynamic program analysis · ×1
+- EPUB · ×1
+- EPUBCheck · ×1
+- EVENTS · ×1
+- Ease of setup/use · ×1
+- EasyCodingStandard · ×1
+- Edit on GitHub · ×1
+- Elixir · ×1
+- Elm · ×1
+- Embedded C Coding Standard · ×1
+- English · ×1
+- Enterprises · ×1
+- Env · ×1
+- Erlang · ×1
+- Evaluate GitHub Why GitHub · ×1
+- Events & webinars · ×1
+- Explore Trending repos · ×1
+- Financial services · ×1
+- FindSecurityBugs · ×1
+- Flawfinder Flawfinder · ×1
+- Flawfinder site has links to other tools · ×1
+- Fork 118 · ×1
+- Fortify Static Code Analyzer · ×1
+- Free for Open Source Application Security Tools · ×1
+- GPL v3 · ×1
+- General Disclaimer · ×1
+- GitGuardian for Internal Repositories Monitoring · ×1
+- GitHub · ×1
+- GitHub Advanced Security Enterprise-grade code security · ×1
+- GitHub Repository hosting · ×1
+- GitHub Sponsors · ×1
+- GitHub Status · ×1
+- Go · ×1
+- Google CodeSearchDiggity · ×1
+- Google's Closure Compiler · ×1
+- Government · ×1
+- GraphQL · ×1
+- Groovy · ×1
+- HCL Security AppScan Source · ×1
+- HOME · ×1
+- HTML · ×1
+- HasMySecretLeaked · ×1
+- Haskell · ×1
+- Haskell Dockerfile Linter · ×1
+- Haxe · ×1
+- Hdiv Detection · ×1
+- Healthcare · ×1
+- High numbers of false positives · ×1
+- History NIST Digital Archives · ×1
+- How hard is it to setup/use? · ×1
+- IEC 61131-3 · ×1
+- ISO 26262 · ×1
+- Information Quality Standards · ×1
+- Information Technology Laboratory · ×1
+- Insecure use of cryptography · ×1
+- Insights · ×1
+- Integrated development environment · ×1
+- Integrations · ×1
+- Issues 5 · ×1
+- Java · ×1
+- JavaScript · ×1
+- Join · ×1
+- Kotlin · ×1
+- LICENSE.md · ×1
+- Laboratory Accreditation · ×1
+- Language Agnostic · ×1
+- LintHTML · ×1
+- Linters · ×1
+- Linters Language Agnostic · ×1
+- List of software development philosophies · ×1
+- List of tools for static code analysis · ×1
+- Lua · ×1
+- MAKE A DONATION · ×1
+- Major Programs CHIPS for America Initiative · ×1
+- Manage cookies · ×1
+- Manufacturing · ×1
+- Manufacturing Extension Partnership · ×1
+- Markdown · ×1
+- Material Measurement Laboratory · ×1
+- Mathematics and statistics · ×1
+- Measurements and Standards · ×1
+- MegaLinter · ×1
+- Meziantou.Analyzer · ×1
+- Mini-review of Java Bug Finders · ×1
+- Misspelled Words In Context · ×1
+- NET Security Guard · ×1
+- NIST Center for Neutron Research · ×1
+- NIST's list of Source Code Security Analysis Tools · ×1
+- NIST’s list of Source Code Security Analysis Tools · ×1
+- Name · ×1
+- National Institute of Standards and Technology · ×1
+- National Vulnerability Database · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Nu Html Checker · ×1
+- OSSTMM · ×1
+- OWASP Benchmark score · ×1
+- OWASP LAPSE Project · ×1
+- OWASP O2 Platform · ×1
+- OWASP Orizon Project · ×1
+- OWASP SonarQube Project · ×1
+- OWASP Source Code Analysis Tools · ×1
+- OWASP Top Ten · ×1
+- OWASP WAP-Web Application Protection · ×1
+- Objective-C · ×1
+- Office of Advanced Manufacturing · ×1
+- Office of Weights and Measures · ×1
+- OpenStack · ×1
+- OpenStaticAnalyzer · ×1
+- Other criteria such as · ×1
+- PHP · ×1
+- PHP Coding Standards Fixer · ×1
+- PHP Mess Detector · ×1
+- PHP Refactoring Browser ⚠️ · ×1
+- PHP Semantic Versioning Checker · ×1
+- PITSS.CON · ×1
+- PRIVACY · ×1
+- PROJECTS · ×1
+- PT Application Inspector · ×1
+- Parasoft Test · ×1
+- Partners · ×1
+- Perl · ×1
+- Perltidy · ×1
+- Physical Measurement Laboratory · ×1
+- Polymer · ×1
+- Polymer-analyzer · ×1
+- Premium Support Enterprise-grade 24/7 support · ×1
+- Prerequisite · ×1
+- Pricing · ×1
+- Privacy · ×1
+- Program Verification Systems · ×1
+- Project Wallace CSS Analyzer · ×1
+- Pug · ×1
+- Pull requests 25 · ×1
+- Puma Scan · ×1
+- Puma Scan Professional · ×1
+- Puppet · ×1
+- Python · ×1
+- Qualys Container Security · ×1
+- Quantum information science · ×1
+- README · ×1
+- README.md · ×1
+- RIPS Code Analysis · ×1
+- Readme · ×1
+- Red-Database-Security · ×1
+- Rego · ×1
+- Reload · ×1
+- Report repository · ×1
+- Requirement for buildable source code · ×1
+- Resource Standard Metrics · ×1
+- Resource center · ×1
+- Resources Learn & Connect Documentation · ×1
+- Ruby · ×1
+- Rust · ×1
+- RustSec Advisory Database · ×1
+- SAMATE-Source Code Security Analyzers · ×1
+- SARIF · ×1
+- SITEMAP · ×1
+- SQL · ×1
+- SQL injection flaws · ×1
+- SaltStack · ×1
+- Sass · ×1
+- Scala · ×1
+- Scanmycode CE · ×1
+- Secret Protection Secret scanning and leak prevention · ×1
+- Secure Code Security Vulnerability detection and remediation · ×1
+- Security · ×1
+- Security and quality · ×1
+- See all industries · ×1
+- Sentinel Source · ×1
+- Shell · ×1
+- Sign up · ×1
+- Sink Tank · ×1
+- Skip to content · ×1
+- Small and medium teams · ×1
+- SmartDec Scanner · ×1
+- SonarAnalyzer.CSharp · ×1
+- Source Code Security Analysis · ×1
+- Source Code documentation · ×1
+- Source Patrol · ×1
+- Source code analysis · ×1
+- Standard Reference Instruments · ×1
+- Standard Reference Materials · ×1
+- Star · ×1
+- Star 1.1k · ×1
+- Startups · ×1
+- Static Source Code Analysis Tools for C · ×1
+- Status · ×1
+- Store · ×1
+- Support Customer support · ×1
+- Swift · ×1
+- Tags · ×1
+- Technology Partnerships Office · ×1
+- Template-Languages · ×1
+- Terms · ×1
+- Thunderscan SAST · ×1
+- Training · ×1
+- Trending repos · ×1
+- Trust Center · ×1
+- Tsunami Security Scanner · ×1
+- Tuli ⚠️ · ×1
+- TypeScript · ×1
+- Unlicense · ×1
+- Unlicense license · ×1
+- User Facilities NIST Center for Neutron Research · ×1
+- User-specified assertions · ×1
+- Veracode Static Analysis · ×1
+- Verilog/SystemVerilog · ×1
+- View all files · ×1
+- Visual Studio Code extension · ×1
+- VisualCodeGrepper · ×1
+- Vulnerability Disclosure · ×1
+- Watch · ×1
+- WhiteHat Application Security Platform · ×1
+- Why GitHub · ×1
+- YAML · ×1
+- abstract interpretation · ×1
+- alex ⚠️ · ×1
+- analysis-tools-dev · ×1
+- analysis-tools.dev · ×1
+- awesome-dynamic-analysis · ×1
+- awesome-linters.hugomartins.io/ · ×1
+- beautification · ×1
+- brittany ⚠️ · ×1
+- cargo udeps · ×1
+- cargo-semver-checks · ×1
+- cargo-spellcheck · ×1
+- cfn_nag ⚠️ · ×1
+- code analysis · ×1
+- code comparing · ×1
+- code inspection · ×1
+- code smells · ×1
+- cohesion ⚠️ · ×1
+- comparison of integrated development environments · ×1
+- composer-dependency-analyser · ×1
+- constraint satisfaction · ×1
+- contribution criteria · ×1
+- conventional commit format · ×1
+- cpp-linter-action · ×1
+- cqmetrics ⚠️ · ×1
+- dataflow analyzer · ×1
+- deadcode ⚠️ · ×1
+- deductive verification · ×1
+- dephpend ⚠️ · ×1
+- description · ×1
+- directed graphs · ×1
+- ember-template-lint · ×1
+- es6-plato ⚠️ · ×1
+- exakat ⚠️ · ×1
+- examines source code to · ×1
+- fixes common static analysis issues · ×1
+- formal methods · ×1
+- gawk --lint · ×1
+- go tool vet --shadow · ×1
+- go vet · ×1
+- gochecknoglobals ⚠️ · ×1
+- gofmt -s · ×1
+- google-java-format · ×1
+- graphql-schema-linter · ×1
+- http://csvlint.io · ×1
+- https://protofire.io · ×1
+- https://vuln.go.dev · ×1
+- impact analysis · ×1
+- ineffassign ⚠️ · ×1
+- instructions how to enable JavaScript in your web browser · ×1
+- ionide-analyzers · ×1
+- keep it organized · ×1
+- laser ⚠️ · ×1
+- limited security/data flow analysis · ×1
+- lll ⚠️ · ×1
+- mdformat ⚠️ · ×1
+- metadata-json-lint · ×1
+- minification · ×1
+- misspell ⚠️ · ×1
+- mlint ©️ · ×1
+- model checking · ×1
+- more than 1 in 6 of the top 1000 most-downloaded crates · ×1
+- nakedret ⚠️ · ×1
+- nargs ⚠️ · ×1
+- nimfmt ⚠️ · ×1
+- npm-package-json-lint · ×1
+- permissive · ×1
+- php-static-analysis-tools · ×1
+- php7cc ⚠️ · ×1
+- phpca ⚠️ · ×1
+- phpcpd ⚠️ · ×1
+- phpcs-security-audit · ×1
+- phpdcd ⚠️ · ×1
+- phpsa ⚠️ · ×1
+- plato ⚠️ · ×1
+- post-conditions · ×1
+- postconditions · ×1
+- postcss-bem-linter · ×1
+- pre · ×1
+- pre-commit-config.yaml · ×1
+- program assertions · ×1
+- program slicer · ×1
+- race conditions · ×1
+- rails_best_practices · ×1
+- range checking · ×1
+- rco ⚠️ · ×1
+- reStructuredText · ×1
+- reStructuredText Lint · ×1
+- redundant code · ×1
+- regular algebra · ×1
+- ruby-lint ⚠️ · ×1
+- run time errors · ×1
+- runtime · ×1
+- runtime errors · ×1
+- runtime monitoring · ×1
+- rust-toolchain.toml · ×1
+- scsslint ⚠️ · ×1
+- software analyzers · ×1
+- sound · ×1
+- source code · ×1
+- static analysis tools · ×1
+- static program analysis · ×1
+- static-analysis Public Sponsor · ×1
+- static-analyzers · ×1
+- static-code-analysis · ×1
+- stc ⚠️ · ×1
+- syntax checker · ×1
+- terraform-compliance · ×1
+- test cases · ×1
+- theorem proving · ×1
+- this issue · ×1
+- trial version · ×1
+- twig-lint ⚠️ · ×1
+- vscode-verilog-hdl-support · ×1
+- wartRemover · ×1
+- wasm-language-tools · ×1
+- wemake-python-styleguide · ×1
+- xenon ⚠️ · ×1
+- yardstick ⚠️ · ×1
+

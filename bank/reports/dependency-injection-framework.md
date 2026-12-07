@@ -242,3 +242,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/dependency-injection-framework.md: 0.
 - Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (10): Seasar2, LinFu, ObjectBuilder, Puzzle.NFactory, S2Container.NET, Airframe, Fx, Hilt, Nette DI, Zenject.
+- Folded into an existing answer as an alias (2): Dagger Hilt -> Dagger, Symfony -> Symfony DI.
+- Rejected to design/inbox-rejected/dependency-injection-framework.md: 4.
+- Left for you in the Inbox: 10 (10 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:28 UTC (Sonnet; precision check 5/6; flagged (stayed in the Inbox): PicoContainer.NET (It is the .NET port of PicoContainer, which is already a kept entry in the spec. It is a variant of that name, so it is an alias and not a new answer.))
+
+- Accepted into their suggested tiers as (auto), no source names them (5): Angular, Managed Extensibility Framework (MEF), Dirk, League Container, feather.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/dependency-injection-framework.md: 8.
+- Left for you in the Inbox: 20 (20 unsure, 0 titles to name, 0 clash with a tiered name).

@@ -157,3 +157,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:03 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (29): Youdao Translate, LibreTranslate, Argos Translate, Sogou Translate, WorldLingo, Tencent TranSmart, Google Cloud Translation, Azure Translator, ModernMT, Lilt, Language Weaver, KantanMT, Lucy KWS, Ariane-78, Joshua, cdec, Phrasal, Pharaoh, M2M-100, Sockeye, Fairseq, Tensor2Tensor, Nematus, Neural Monkey, THUMT, SeamlessM4T, SayHi, Jibbigo, Pocketalk.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/machine-translation.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

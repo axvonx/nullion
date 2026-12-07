@@ -1,0 +1,717 @@
+# Missed-guess triage: apple-macintosh-model.md (2026-12-06)
+
+## apple-macintosh-model · Name an Apple Macintosh model
+
+- 20th Anniversary (×1): the model's name 'Twentieth Anniversary Macintosh' is already in the bank: Apple's 1997 Twentieth Anniversary Macintosh (TAM) is a named Mac model, though the shorthand is less common.
+- 20th Anniversary Macintosh (×1): the model's name 'Twentieth Anniversary Macintosh' is already in the bank: Apple's 1997 Twentieth Anniversary Macintosh (TAM) is a named Mac model, though it is fairly rare as an answer.
+- 3G (×1): not an answer: iPhone 3G is a phone, not a Macintosh.
+- 3GS (×1): not an answer: iPhone 3GS is a phone, not a Macintosh.
+- 4S (×1): not an answer: iPhone 4S is a phone, not a Macintosh.
+- 512Ke (×1): **to the Inbox** as 512Ke (race): The Macintosh 512Ke (1986) is a real named Mac model, but it is rarely recalled.
+- 5C (×1): not an answer: iPhone 5c is a phone, not a Macintosh.
+- 5S (×1): not an answer: iPhone 5s is a phone, not a Macintosh.
+- 660AV (×1): **to the Inbox** as 660AV (heisenbug): The Macintosh 660AV (1993) is a real named AV Mac model, but very obscure.
+- 68k Macs (×1): not an answer: This is a category of Macs, not a specific named model.
+- 6S / 6S Plus (×1): not an answer: iPhone 6s and 6s Plus are phones, not Macintoshes.
+- 750CXe (×1): not an answer: Unsure whether this is a real Macintosh model name.
+- 840AV (×1): **to the Inbox** as 840AV (heisenbug): The Macintosh 840AV (1993) is a real named AV Mac model, but very obscure.
+- A18 Pro (×1): not an answer: A18 Pro is an Apple chip, not a Macintosh model.
+- AMD Ryzen (×1): not an answer: Ryzen is an AMD CPU line, not an Apple Macintosh.
+- ASICs (×1): not an answer: ASICs are a class of chips, not a Macintosh model.
+- Address width (×1): not an answer: Address width is a computing concept, not a Macintosh model.
+- Air (×1): the model's name 'MacBook Air' is already in the bank: "Air" almost certainly refers to the MacBook Air, a named Apple laptop model.
+- AirPods (×1): not an answer: AirPods are wireless earbuds, not a Macintosh.
+- AirPods Pro (×1): not an answer: AirPods Pro are wireless earbuds, not a Macintosh.
+- AirPort (×1): not an answer: AirPort is a Wi-Fi base station line, not a Macintosh computer.
+- AirPort Express (×1): not an answer: AirPort Express is a Wi-Fi router, not a Macintosh computer.
+- AirTag (×1): not an answer: AirTag is a tracking tag, not a Macintosh.
+- All Mac Q&As (×1): not an answer: This is not a model name.
+- AltiVec (×1): not an answer: AltiVec is a SIMD instruction set, not a Macintosh model.
+- Answers (×1): not an answer: Not a computer model; it is a generic word.
+- Apple (×1): not an answer: A company name, not a computer model.
+- Apple A18 (×1): not an answer: A system-on-chip for iPhones, not a Macintosh model.
+- Apple Displays (×1): not an answer: A product category of displays, not a computer.
+- Apple History (×1): not an answer: Not a computer model; it is a topic.
+- Apple HomeView (×1): not an answer: Not a Macintosh computer; it is not a hardware model.
+- Apple I (×1): not an answer: A 1976 computer that predates the Macintosh line and is not a Macintosh.
+- Apple II (×1): not an answer: A 1977 computer in a separate line that is not a Macintosh.
+- Apple II II (×1): not an answer: Not a real model name; it is a garbled form of Apple II.
+- Apple II family (×1): not an answer: A product family, not a Macintosh model.
+- Apple II serial cards (×1): not an answer: Expansion cards for the Apple II, not a Macintosh.
+- Apple III (×1): not an answer: A business computer in a separate line that is not a Macintosh.
+- Apple Inc (×1): not an answer: The company, not a computer model.
+- Apple Lisa (×1): not an answer: A separate business computer from the Macintosh line, though a precursor.
+- Apple M1 (×1): not an answer: An Apple silicon chip, not a Macintosh model.
+- Apple M2 (×1): not an answer: An Apple silicon chip, not a Macintosh model.
+- Apple M3 (×1): not an answer: An Apple silicon chip, not a Macintosh model.
+- Apple M4 (×1): not an answer: An Apple silicon chip, not a Macintosh model.
+- Apple M5 (×1): not an answer: An Apple silicon chip, not a Macintosh model.
+- Apple M6 (×1): not an answer: No such chip or Macintosh model is known to exist.
+- Apple Network Server (×1): not an answer: A product line name rather than a specific model.
+- Apple Network Server 500 (×1): **to the Inbox** as Apple Network Server 500 (race): A Macintosh-based server model from the Apple Network Server series.
+- Apple Network Server 700/150 (×1): **to the Inbox** as Apple Network Server 700/150 (heisenbug): A specific Macintosh-based Apple Network Server model.
+- Apple Network Server 700/150 [ a ] (×1): the model's name 'Apple Network Server 700/150' is **in the Inbox only: still rejected in play**: Same model as 700/150; the bracketed text is a citation artifact.
+- Apple Network Server 700/200 (×1): **to the Inbox** as Apple Network Server 700/200 (heisenbug): A specific Macintosh-based Apple Network Server model.
+- Apple Silicon (×1): not an answer: Apple Silicon is a family of chips, not a Macintosh computer model.
+- Apple TV (×1): not an answer: Apple TV is a streaming set-top box, not a Macintosh.
+- Apple Vision (×1): not an answer: Apple Vision refers to the Vision Pro headset, not a Macintosh.
+- Apple Watch (×1): not an answer: Apple Watch is a wearable, not a Macintosh.
+- Apple Watch SE (×1): not an answer: Apple Watch SE is a wearable, not a Macintosh.
+- Apple Watch Ultra (×1): not an answer: Apple Watch Ultra is a wearable, not a Macintosh.
+- Apple silicon (×1): not an answer: Apple silicon is a family of chips, not a Macintosh computer model.
+- AppleCD (×1): not an answer: AppleCD is a CD-ROM drive product line, not a Macintosh computer model.
+- AppleColor Composite IIe (×1): not an answer: This is a colour display card for the Apple IIe, not a Macintosh.
+- AppleColor High-Resolution RGB (×1): not an answer: This is an Apple colour monitor, not a Macintosh computer.
+- April 10 (×1): not an answer: April 10 is a date, not a Macintosh model.
+- April 13 (×1): not an answer: April 13 is a date, not a Macintosh model.
+- April 14 (×1): not an answer: April 14 is a date, not a Macintosh model.
+- April 15 (×1): not an answer: April 15 is a date, not a Macintosh model.
+- April 19 (×1): not an answer: April 19 is a date, not a Macintosh model.
+- April 21 (×1): not an answer: April 21 is a date, not a Macintosh model.
+- April 22 (×1): not an answer: April 22 is a date, not a Macintosh model.
+- April 24 (×1): not an answer: April 24 is a date, not a Macintosh model.
+- April 26 (×1): not an answer: April 26 is a date, not a Macintosh model.
+- April 27 (×1): not an answer: April 27 is a date, not a Macintosh model.
+- April 28 (×1): not an answer: April 28 is a date, not a Macintosh model.
+- April 29 (×1): not an answer: April 29 is a date, not a Macintosh model.
+- April 7 (×1): not an answer: April 7 is a date, not a Macintosh model.
+- Audio (×1): not an answer: Audio is a generic term, not a Macintosh model.
+- AudioVision 14 (×1): not an answer: AudioVision 14 was an Apple display, not a Macintosh computer model.
+- August 1 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 13 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 15 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 16 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 27 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 28 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 3 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 31 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 4 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 7 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 8 (×1): not an answer: A calendar date, not a Macintosh model.
+- August 9 (×1): not an answer: A calendar date, not a Macintosh model.
+- Bandai (×1): not an answer: A Japanese toy company; its Apple tie-in was the Pippin console, not a Macintosh.
+- Beats (×1): not an answer: An audio brand, not a Macintosh model.
+- Beats Pill (×1): not an answer: A Beats speaker, not a Macintosh model.
+- Beddit (×1): not an answer: A sleep-tracking product Apple acquired, not a Macintosh model.
+- By Capability (×1): not an answer: A generic phrase, not a product name.
+- By Year (×1): not an answer: A generic phrase, not a product name.
+- CPU registers (×1): not an answer: A hardware concept, not a Macintosh model.
+- Cascade Lake (×1): not an answer: An Intel Xeon microarchitecture, not an Apple Macintosh model.
+- Case Type (×1): not an answer: A generic phrase, not a product name.
+- Centris (×1): **to the Inbox** as Macintosh Centris (race): A real 1993 Macintosh line (Centris 610, 650, 660AV), obscure to most players.
+- Cinema (×1): not an answer: Apple's Cinema Display was a monitor, not a Macintosh computer model.
+- Classic (×1): the model's name 'Macintosh Classic' is already in the bank: A well-known 1990 compact Macintosh that most players would think of.
+- Click wheel (×1): not an answer: An iPod input control, not a Macintosh model.
+- Clock speed (×1): not an answer: A hardware specification, not a Macintosh model.
+- Coffee Lake (×1): not an answer: An Intel processor codename, not a Macintosh model.
+- Color (×1): not an answer: Not a specific Macintosh model name.
+- Color LaserWriter (×1): not an answer: An Apple printer, not a Macintosh computer.
+- ColorSync 750 (×1): not an answer: A colour-management software version, not a computer.
+- Comet Lake (×1): not an answer: An Intel processor codename, not a Macintosh model.
+- Communication Slot (×1): not an answer: A expansion slot feature, not a Macintosh model.
+- Compact (×1): not an answer: Only a informal family nickname, not a specific model.
+- Compact 128K (×1): not an answer: Not an official model name; the product is the Macintosh 128K.
+- Compare (×1): not an answer: Not a Macintosh model.
+- Computer Profiles (×1): not an answer: Not a Macintosh model.
+- Contact (×1): not an answer: Not a Macintosh model.
+- Core (×1): not an answer: A generic word, not a Macintosh model.
+- Core 2 Duo (×1): not an answer: An Intel processor, not a Macintosh model.
+- Core 2 Duo CULV (×1): not an answer: An Intel processor variant, not a Macintosh model.
+- Core 2 Extreme (×1): not an answer: An Intel processor, not a Macintosh model.
+- Core Duo (×1): not an answer: An Intel processor, not a Macintosh model.
+- Core M (×1): not an answer: An Intel processor, not a Macintosh model.
+- Core Penryn (×1): not an answer: An Intel processor codename, not a Macintosh model.
+- Core Solo (×1): not an answer: An Intel processor, not a Macintosh model.
+- Core i3 (×1): not an answer: An Intel processor family, not a Macintosh model.
+- Core i5 (×1): not an answer: An Intel processor family, not a Macintosh model.
+- Core i5 CULV (×1): not an answer: An Intel processor variant, not a Macintosh model.
+- Core i5 ULT (×1): not an answer: An Intel processor variant, not a Macintosh model.
+- Core i7 (×1): not an answer: An Intel processor family, not a Macintosh model.
+- Core i7 CULV (×1): not an answer: An Intel processor line, not an Apple Macintosh model.
+- Core i7 ULT (×1): not an answer: An Intel processor line, not an Apple Macintosh model.
+- Core i9 (×1): not an answer: An Intel processor line, not an Apple Macintosh model.
+- Core m3 (×1): not an answer: An Intel processor line, not an Apple Macintosh model.
+- Crofton (×1): not an answer: Not a recognised Apple Macintosh model name.
+- Current (×1): not an answer: A generic word, not a named Mac model.
+- Current Devices (×1): not an answer: A generic phrase, not a named Mac model.
+- Current Macs (×1): not an answer: A generic phrase, not a specific named Mac model.
+- DOS/PC Compatibility Cards (×1): not an answer: Expansion cards for Macs, not a Mac computer model.
+- Data path width (×1): not an answer: A technical term, not a Mac model.
+- December 10 (×1): not an answer: A date, not a Mac model.
+- December 14 (×1): not an answer: A date, not a Mac model.
+- December 19 (×1): not an answer: A date, not a Mac model.
+- Desktop Bus (×1): not an answer: A peripheral interface (Apple Desktop Bus), not a Mac model.
+- Developer Transition Kit (×1): **to the Inbox** as Developer Transition Kit (race): Apple's 2020 Mac mini-based prototype for Apple silicon developers, a named Mac product.
+- Devices (×1): not an answer: A generic word, not a named Mac model.
+- Disk II (×1): not an answer: An Apple floppy drive for the Apple II, not a Macintosh computer.
+- Dot Matrix Printer (×1): not an answer: A printer type, not a Mac model.
+- Drives (×1): not an answer: A generic word, not a Mac model.
+- Duo (×1): **to the Inbox** as PowerBook Duo (leak): Shorthand for Apple's PowerBook Duo subnotebook line.
+- Duo 210 (×1): **to the Inbox** as PowerBook Duo 210 (race): A specific PowerBook Duo model from Apple's subnotebook line.
+- EarPods (×1): not an answer: Apple earphones, not a Mac model.
+- Express (×1): not an answer: Not a recognised Apple Macintosh model name.
+- Extreme (×1): not an answer: Not a recognised Apple Macintosh model name.
+- February 10 (×1): not an answer: A date, not a Mac model.
+- February 14 (×1): not an answer: A calendar date, not a Macintosh model.
+- February 22 (×1): not an answer: A calendar date, not a Macintosh model.
+- February 26 (×1): not an answer: A calendar date, not a Macintosh model.
+- February 28 (×1): not an answer: A calendar date, not a Macintosh model.
+- February 3 (×1): not an answer: A calendar date, not a Macintosh model.
+- February 4 (×1): not an answer: A calendar date, not a Macintosh model.
+- Full support for the SSE4 instruction set (×1): not an answer: A CPU feature description, not a Macintosh model.
+- G3 (×1): the model's name 'Power Macintosh G3' is already in the bank: A real Apple Power Macintosh model line, though usually named by its full product name.
+- G4 (×1): **to the Inbox** as Power Macintosh G4 (npe): A real Apple Power Macintosh model line that many players would recall.
+- G5 (×1): the model's name 'Power Macintosh G5' is already in the bank: A real Apple Power Macintosh model line that many players would recall.
+- GeoPort (×1): not an answer: A telephony port technology on some Macintosh models, not a model.
+- Glen Sanford (×1): not an answer: A person's name, not a Macintosh model.
+- Hard Disk 20 (×1): not an answer: An Apple hard drive peripheral, not a computer model.
+- Hard Disk 20SC (×1): not an answer: An Apple hard drive peripheral, not a computer model.
+- Hardware lists Macs (×1): not an answer: A phrase, not a Macintosh model.
+- Hardware lists Macs iPhones iPads List of Apple products (×1): not an answer: A phrase, not a Macintosh model.
+- Haswell (×1): not an answer: An Intel CPU microarchitecture, not a Macintosh model.
+- Haswell Broadwell (×1): not an answer: Intel CPU microarchitectures, not a Macintosh model.
+- Headphones EarPods (×1): not an answer: Apple accessories, not a Macintosh model.
+- Home (×1): not an answer: A generic word, not a Macintosh model.
+- HomePod (×1): not an answer: An Apple smart speaker, not a Macintosh model.
+- HomePod Mini (×1): not an answer: An Apple smart speaker, not a Macintosh model.
+- ID Help (×1): not an answer: Not a Macintosh model.
+- II (×1): not an answer: Refers to the Apple II, which is not a Macintosh.
+- II Plus (×1): not an answer: Refers to the Apple II Plus, which is not a Macintosh.
+- II family (×1): not an answer: A product family name, not a specific Macintosh model.
+- II family II (×1): not an answer: Not a specific Macintosh model.
+- IIGS (×1): not an answer: Apple IIGS is an Apple II, not a Macintosh.
+- IIc (×1): not an answer: Apple IIc is an Apple II, not a Macintosh.
+- IIc Plus (×1): not an answer: Apple IIc Plus is an Apple II, not a Macintosh.
+- IIcx (×1): **to the Inbox** as Macintosh IIcx (leak): The Macintosh IIcx was a real 1989 Apple Macintosh model.
+- IIe (×1): not an answer: Apple IIe is an Apple II, not a Macintosh.
+- IIe Card (×1): not an answer: The Apple IIe Card is an expansion card, not a Macintosh computer model.
+- IIvi (×1): **to the Inbox** as Macintosh IIvi (race): The Macintosh IIvi was a real 1990 Apple Macintosh model.
+- IIx (×1): **to the Inbox** as Macintosh IIx (leak): The Macintosh IIx was a real 1988 Apple Macintosh model.
+- Ian Page and contributors (×1): not an answer: A person and contributor credit, not a Macintosh model.
+- Ice Lake (×1): not an answer: An Intel processor microarchitecture codename, not a Macintosh model.
+- Input (×1): not an answer: A generic term, not a Macintosh model.
+- Intel (×1): not an answer: A chip company, not a Macintosh model.
+- Intel 64 (×1): not an answer: A chip architecture, not a Macintosh model.
+- Intel HD Graphics (×1): not an answer: A graphics chip line, not a Macintosh model.
+- Intel Macs (×1): not an answer: A general category of Macs, not a specific model.
+- Intel Quick Sync Video (×1): not an answer: An Intel video encoding feature, not a Macintosh model.
+- Intel Turbo Boost (×1): not an answer: An Intel CPU feature, not a Macintosh model.
+- Interactive Television Box (×1): not an answer: A set-top box concept, not a Macintosh model.
+- Ivy Bridge (×1): not an answer: An Intel processor codename, not a Macintosh model.
+- January 15 (×1): not an answer: A date, not a Macintosh model.
+- January 24 (×1): not an answer: A date, not a Macintosh model.
+- January 29 (×1): not an answer: A date, not a Macintosh model.
+- January 9 (×1): not an answer: A date, not a Macintosh model.
+- July 15 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 18 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 19 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 20 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 26 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 27 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 29 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 5 (×1): not an answer: A date, not an Apple Macintosh model.
+- July 9 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 10 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 13 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 15 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 18 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 19 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 21 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 22 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 23 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 24 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 27 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 28 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 5 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 6 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 7 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 8 (×1): not an answer: A date, not an Apple Macintosh model.
+- June 9 (×1): not an answer: A date, not an Apple Macintosh model.
+- Kaby Lake (×1): not an answer: An Intel CPU microarchitecture, not a Macintosh model.
+- Keyboards Extended (×1): not an answer: Not a Macintosh model; it is a keyboard type or description.
+- Kyle Media LLC (×1): not an answer: Not a computer model; it is a company name.
+- L1 cache (×1): not an answer: A CPU memory component, not a computer model.
+- L2 cache (×1): not an answer: A CPU memory component, not a computer model.
+- L3 cache (×1): not an answer: A CPU memory component, not a computer model.
+- L4 cache (×1): not an answer: A CPU memory component, not a computer model.
+- LC (×1): the model's name 'Macintosh LC' is already in the bank: The Macintosh LC was a named 1990 Apple Macintosh model.
+- LC 500 series (×1): **to the Inbox** as Macintosh LC 500 series (leak): A named line of Macintosh LC 500-series models (LC 520, LC 550, and others), though it is a series rather than a single model.
+- LC 630 (×1): **to the Inbox** as Macintosh LC 630 (leak): The Macintosh LC 630 (also sold as the Performa 630) was a named 1995 Apple Macintosh model.
+- LC family (×1): not an answer: A product family name rather than a specific named model.
+- LC family LC (×1): not an answer: Not a specific model; it repeats the family label and is not a valid model name.
+- Laptops (×1): not an answer: A generic category of computer, not a named model.
+- Letter Quality Printer (×1): not an answer: A printer type, not an Apple Macintosh model.
+- Lisa (×1): not an answer: The Apple Lisa was a separate computer line, not a Macintosh model.
+- Lisa 2 (×1): not an answer: The Apple Lisa 2 was a Lisa-line computer, not a Macintosh model.
+- Lisa 2 [ a ] [ 2 ] [ 3 ] (×1): not an answer: Contains citation markers and refers to the Lisa 2, which is not a Macintosh model.
+- Lisa Macintosh XL (×1): the model's name 'Macintosh XL' is already in the bank: The Macintosh XL was a Lisa 2 modified to run Macintosh software and sold as a named Macintosh model.
+- List of Apple products (×1): not an answer: A list article, not a single model.
+- List of Intel Core processors (×1): not an answer: A list of CPUs, not a Macintosh model.
+- List of Intel Xeon processors (×1): not an answer: A list of CPUs, not a Macintosh model.
+- List of Mac models (×1): not an answer: A list article, not a single named model.
+- List of Mac models grouped by CPU type (×1): not an answer: A list article, not a single named model.
+- Lookup (×1): not an answer: Not a Macintosh model; it is a generic term.
+- M1 Max (×1): not an answer: An Apple chip, not a Macintosh computer model.
+- M1 Pro (×1): not an answer: M1 Pro is an Apple chip, not a computer model name.
+- M1 Ultra (×1): not an answer: M1 Ultra is an Apple chip, not a computer model name.
+- M2 Max (×1): not an answer: M2 Max is an Apple chip, not a computer model name.
+- M2 Pro (×1): not an answer: M2 Pro is an Apple chip, not a computer model name.
+- M2 Ultra (×1): not an answer: M2 Ultra is an Apple chip, not a computer model name.
+- M3 Max (×1): not an answer: M3 Max is an Apple chip, not a computer model name.
+- M3 Pro (×1): not an answer: M3 Pro is an Apple chip, not a computer model name.
+- M3 Ultra (×1): not an answer: M3 Ultra is an Apple chip, not a computer model name.
+- M4 Max (×1): not an answer: M4 Max is an Apple chip, not a computer model name.
+- M4 Pro (×1): not an answer: M4 Pro is an Apple chip, not a computer model name.
+- M5 Max (×1): not an answer: M5 Max is an Apple chip, not a computer model name.
+- M5 Pro (×1): not an answer: M5 Pro is an Apple chip, not a computer model name.
+- M5 Ultra (×1): not an answer: M5 Ultra is an Apple chip, not a computer model name.
+- Mac (×1): not an answer: Mac is the generic product family name, not a specific model.
+- Mac Benchmarks (×1): not an answer: Benchmarks are performance tests, not a computer model.
+- Mac Centris (×1): the model's name 'Macintosh Centris' is **in the Inbox only: still rejected in play**: Centris was a named 1993-1995 Macintosh product line of desktop models (e.g. Centris 650).
+- Mac Clones (×1): not an answer: Clones are third-party Mac-compatible machines, not an Apple model.
+- Mac Mini Server (×1): **to the Inbox** as Mac mini Server (leak): Apple sold a named Mac mini Server model with server software from 2010 to 2014.
+- Mac NC (×1): **to the Inbox** as Macintosh NC (race): The Macintosh NC was a 1997 Apple network computer model.
+- Mac Performa (×1): **to the Inbox** as Macintosh Performa (leak): Performa was a named 1990s Macintosh consumer product line with many specific models.
+- Mac Pro Tower (×1): the model's name 'Mac Pro' is already in the bank: Mac Pro was Apple's named tower workstation model, sold from 2006 to 2012 and again from 2019.
+- Mac Quadra (×1): **to the Inbox** as Macintosh Quadra (leak): Quadra was a named 1991-1995 Macintosh high-end product line with specific models such as the Quadra 840AV.
+- Mac Server G3 (×1): **to the Inbox** as Macintosh Server G3 (race): The Macintosh Server G3 was a named 1998 Apple server model.
+- Mac Specs (×1): not an answer: Specs are technical details, not a computer model.
+- Mac Systems (×1): not an answer: Systems is a vague plural, not a specific named model.
+- Mac WGS (×1): not an answer: Shorthand for the Macintosh Workgroup Server family, not a specific named model.
+- Mac mini G4 (×1): **to the Inbox** as Mac mini G4 (leak): Apple's 2005–2009 G4-based Mac mini.
+- Mac mini Server (×1): already added to the Inbox earlier in this run: Apple's server-configured Mac mini sold from 2009 to 2011 and again in 2012.
+- Mac processor comparison (×1): not an answer: A comparison topic, not a Macintosh model.
+- MacBook (×1): **to the Inbox** as MacBook (npe): Apple's plain product name for its MacBook laptop line, including the 2006 and 2015–2019 models.
+- MacBook 12 (×1): **to the Inbox** as MacBook (12-inch) (leak): The 12-inch MacBook sold from 2015 to 2019.
+- MacBook 13 (×1): **to the Inbox** as MacBook (13-inch) (race): The 13-inch MacBook, a 2006–2010 aluminum-era model, though the size alone is ambiguous.
+- MacBook 2006–2012 (×1): not an answer: A date range spanning several models, not one named model.
+- MacBook Air 11 (×1): **to the Inbox** as MacBook Air 11-inch (leak): Apple's 11-inch MacBook Air, sold from 2008 to 2015.
+- MacBook Air 13 (×1): **to the Inbox** as MacBook Air 13-inch (npe): Apple's 13-inch MacBook Air, a long-running and well-known model.
+- MacBook Air 15 (×1): **to the Inbox** as MacBook Air 15-inch (leak): Apple's 15-inch MacBook Air, introduced in 2023.
+- MacBook Air Intel (×1): not an answer: Refers to a processor-generation descriptor, not a named model.
+- MacBook Air Tapered Unibody (×1): not an answer: An informal design descriptor, not an Apple model name.
+- MacBook Air Unibody (×1): not an answer: An informal design descriptor, not an Apple model name.
+- MacBook Aluminum Unibody (×1): not an answer: An informal design descriptor, not an Apple model name.
+- MacBook Neo (×1): not an answer: Not confidently an established Apple model name.
+- MacBook Polycarbonate (×1): not an answer: A material-based descriptor, not an Apple model name.
+- MacBook Polycarbonate Unibody (×1): not an answer: A mixed material and design descriptor, not an Apple model name.
+- MacBook Polycarbonate White (×1): not an answer: A descriptive nickname, not an Apple model name.
+- MacBook Pro 13 (×1): **to the Inbox** as MacBook Pro 13-inch (npe): Apple's 13-inch MacBook Pro line.
+- MacBook Pro 14 (×1): **to the Inbox** as MacBook Pro 14-inch (npe): Apple's 14-inch MacBook Pro, introduced in 2021.
+- MacBook Pro 15 (×1): **to the Inbox** as MacBook Pro 15-inch (npe): Apple's 15-inch MacBook Pro line.
+- MacBook Pro 16 (×1): **to the Inbox** as MacBook Pro 16-inch (npe): Apple's 16-inch MacBook Pro, introduced in 2019.
+- MacBook Pro 17 (×1): **to the Inbox** as MacBook Pro 17-inch (leak): Apple's 17-inch MacBook Pro sold from 2006 to 2012.
+- MacBook Pro Aluminum (×1): not an answer: A material descriptor, not a specific model name.
+- MacBook Pro Aluminum 15 (×1): **to the Inbox** as MacBook Pro (15-inch, Aluminum) (npe): Apple's 2008-2011 15-inch aluminum-enclosure MacBook Pro.
+- MacBook Pro Aluminum 17 (×1): **to the Inbox** as MacBook Pro (17-inch, Aluminum) (leak): Apple's 17-inch aluminum-enclosure MacBook Pro, sold 2006-2011.
+- MacBook Pro Intel (×1): not an answer: Names a generation or transition, not one specific model.
+- MacBook Pro Unibody (×1): not an answer: Refers to a design generation, not one specific named model.
+- MacBook Pro Unibody 15 (×1): **to the Inbox** as MacBook Pro (15-inch, Unibody) (leak): Apple's 15-inch unibody MacBook Pro, sold 2008-2012.
+- MacBook Pro with Touch Bar (×1): **to the Inbox** as MacBook Pro with Touch Bar (npe): Apple's 2016-2020 MacBook Pro line with the Touch Bar.
+- Macintosh 512K [ 5 ] (×1): the model's name 'Macintosh 512K' is already in the bank: Apple's 1984-era Macintosh 512K, a real model (bracketed text is a citation marker).
+- Macintosh 512Ke [ e ] (×1): the model's name 'Macintosh 512Ke' is already in the bank: Apple's 1986 enhanced Macintosh 512Ke (bracketed text is a citation marker).
+- Macintosh Centris 610 (×1): **to the Inbox** as Macintosh Centris 610 (leak): A real 1990s Apple Macintosh model.
+- Macintosh Centris 650 (×1): **to the Inbox** as Macintosh Centris 650 (leak): A real 1990s Apple Macintosh model.
+- Macintosh Centris 660AV Macintosh Quadra 660AV (×1): the model's name 'Macintosh Centris 660AV' is already in the bank: Real model, also sold as the Quadra 660AV (two names merged in the guess).
+- Macintosh Centris/Quadra 610 (×1): **to the Inbox** as Macintosh Centris/Quadra 610 (leak): The dual-named Centris/Quadra 610 is a real Apple model.
+- Macintosh Centris/Quadra 650 (×1): **to the Inbox** as Macintosh Centris/Quadra 650 (leak): The dual-named Centris/Quadra 650 is a real Apple model.
+- Macintosh Centris/Quadra 660AV (×1): **to the Inbox** as Macintosh Centris/Quadra 660AV (race): The dual-named Centris/Quadra 660AV is a real Apple model.
+- Macintosh Classic II [ 9 ] Performa 200 (×1): the model's name 'Macintosh Classic II' is already in the bank: Real model; the Performa 200 is also real (two names merged in the guess).
+- Macintosh Classic [ 6 ] [ 7 ] [ 8 ] (×1): the model's name 'Macintosh Classic' is already in the bank: Apple's 1990 Macintosh Classic, a real model (bracketed text is citation markers).
+- Macintosh Color Classic Performa 250 Performa 275 (×1): the model's name 'Macintosh Color Classic' is already in the bank: Real 1993 Color Classic; the Performa 250 and 275 are also real (names merged in the guess).
+- Macintosh IIcx (×1): already added to the Inbox earlier in this run: A real 1989 Apple Macintosh II-series model.
+- Macintosh IIvi (×1): already added to the Inbox earlier in this run: A real 1990 Apple Macintosh II-series model.
+- Macintosh IIx (×1): already added to the Inbox earlier in this run: A real 1988 Apple Macintosh II-series model.
+- Macintosh LC 500 series (×1): not an answer: A product family, not one specific named model.
+- Macintosh LC 520 (×1): **to the Inbox** as Macintosh LC 520 (race): A real 1993 Apple Macintosh LC-series model.
+- Macintosh LC 550 (×1): **to the Inbox** as Macintosh LC 550 (race): A real 1993 Apple Macintosh LC-series model.
+- Macintosh LC 550 Performa 550 Performa 560 (×1): the model's name 'Macintosh LC 550' is **in the Inbox only: still rejected in play**: Real LC 550 model; the Performa 550 and 560 are also real (names merged in the guess).
+- Macintosh LC 575 (×1): **to the Inbox** as Macintosh LC 575 (race): A real 1993 Apple Macintosh LC-series model.
+- Macintosh LC 580 (×1): **to the Inbox** as Macintosh LC 580 (leak): A real 1995 Apple LC-series desktop model, known mainly to Mac enthusiasts.
+- Macintosh LC 580 Performa 580CD Performa 588CD (×1): the model's name 'Macintosh LC 580' is **in the Inbox only: still rejected in play**: The LC 580 is a real model, and the Performa 580CD and 588CD are real bundled variants of it.
+- Macintosh LC 630 (×1): already added to the Inbox earlier in this run: A real 1996 Apple desktop model in the LC line with a DVD-capable variant.
+- Macintosh LC III Performa 450 (×1): the model's name 'Macintosh LC III' is already in the bank: The LC III is a real 1993 Apple model, and the Performa 450 is a real variant of it.
+- Macintosh LC III+ (×1): **to the Inbox** as Macintosh LC III+ (leak): A real 1993 Apple LC-series model, the revised LC III.
+- Macintosh LC III+ Performa 460 Performa 466 Performa 467 (×1): the model's name 'Macintosh LC III+' is **in the Inbox only: still rejected in play**: The LC III+ is a real model, and the Performa 460, 466 and 467 are real variants of it.
+- Macintosh Performa (×1): not an answer: Performa is a product line name, not a specific model.
+- Macintosh Plus [ d ] (×1): the model's name 'Macintosh Plus' is already in the bank: The Macintosh Plus is a real 1986 model; the bracketed [ d ] is a stray footnote marker.
+- Macintosh Quadra 610 (×1): **to the Inbox** as Macintosh Quadra 610 (leak): A real 1993 Apple Quadra-series desktop model.
+- Macintosh Quadra 650 (×1): **to the Inbox** as Macintosh Quadra 650 (leak): A real 1992 Apple Quadra-series desktop model.
+- Macintosh Quadra 660AV (×1): **to the Inbox** as Macintosh Quadra 660AV (leak): A real 1993 Apple Quadra model with built-in AV capabilities.
+- Macintosh Quadra 800 Workgroup Server 80 (×1): the model's name 'Macintosh Quadra 800' is already in the bank: The Quadra 800 is a real 1992 Apple model, and the Workgroup Server 80 is a real variant.
+- Macintosh Quadra 840AV (×1): **to the Inbox** as Macintosh Quadra 840AV (leak): A real 1993 Apple Quadra model with AV features.
+- Macintosh Quadra 900 (×1): **to the Inbox** as Macintosh Quadra 900 (leak): A real 1991 Apple Quadra-series desktop model.
+- Macintosh SE FDHD (×1): **to the Inbox** as Macintosh SE FDHD (leak): A real 1989 Apple model with a built-in high-density floppy drive.
+- Macintosh Server G3 (×1): already added to the Inbox earlier in this run: A real 1998 Apple server model based on the PowerPC G3.
+- Macintosh Server G3 Blue and White (×1): the model's name 'Macintosh Server G3' is **in the Inbox only: still rejected in play**: The Server G3 is a real model, and Blue and White refers to its case styling.
+- Macintosh XL [ c ] (×1): the model's name 'Macintosh XL' is already in the bank: A real 1984 Apple model, a Lisa rebadged as a Macintosh; the bracketed [ c ] is a stray footnote marker.
+- Macintosh [ b ] [ 4 ] (×1): not an answer: Only the product family name with footnote markers; no specific model is named.
+- Macs (×1): not an answer: A generic plural for Macintosh computers, not a specific model.
+- Magic (×1): not an answer: Not a Macintosh computer model.
+- Magic Trackpad (×1): not an answer: An Apple input peripheral, not a Macintosh computer model.
+- March 14 (×1): not an answer: A calendar date, not a Macintosh model.
+- March 2 (×1): not an answer: A calendar date, not a Macintosh model.
+- March 20 (×1): not an answer: A calendar date, not a Macintosh model.
+- March 22 (×1): not an answer: A date, not a Macintosh model.
+- March 3 (×1): not an answer: A date, not a Macintosh model.
+- March 5 (×1): not an answer: A date, not a Macintosh model.
+- March 7 (×1): not an answer: A date, not a Macintosh model.
+- Max (×1): not an answer: No Macintosh model is named Max.
+- May 1 (×1): not an answer: A date, not a Macintosh model.
+- May 10 (×1): not an answer: A date, not a Macintosh model.
+- May 14 (×1): not an answer: A date, not a Macintosh model.
+- May 16 (×1): not an answer: A date, not a Macintosh model.
+- May 18 (×1): not an answer: A date, not a Macintosh model.
+- May 19 (×1): not an answer: A date, not a Macintosh model.
+- May 20 (×1): not an answer: A date, not a Macintosh model.
+- May 21 (×1): not an answer: A date, not a Macintosh model.
+- May 27 (×1): not an answer: A date, not a Macintosh model.
+- May 3 (×1): not an answer: A date, not a Macintosh model.
+- May 4 (×1): not an answer: A date, not a Macintosh model.
+- May 6 (×1): not an answer: A date, not a Macintosh model.
+- May 8 (×1): not an answer: A date, not a Macintosh model.
+- Merom (×1): not an answer: Merom is an Intel processor codename, not a Macintosh model.
+- Merom XE (×1): not an answer: Merom XE is an Intel processor, not a Macintosh model.
+- Mice and trackpads (×1): not an answer: Peripherals, not a Macintosh model.
+- Mice and trackpads USB (×1): not an answer: Peripherals, not a Macintosh model.
+- Mighty (×1): not an answer: Mighty Mouse is a peripheral, not a Macintosh computer.
+- Mini (×1): the model's name 'Mac mini' is already in the bank: Mac mini is Apple's compact desktop Macintosh model.
+- Monitor II (×1): not an answer: A display, not a Macintosh computer model.
+- Monitor III (×1): not an answer: A display, not a Macintosh computer model.
+- Motorola 68000 (×1): not an answer: A CPU chip, not a computer model.
+- Motorola 68020 (×1): not an answer: A CPU chip, not a computer model.
+- Motorola 68030 (×1): not an answer: A CPU chip, not a computer model.
+- Motorola 68040 (×1): not an answer: A CPU chip, not a computer model.
+- Motorola 68851 (×1): not an answer: A memory management chip, not a computer model.
+- Multiple Scan 14 (×1): not an answer: An Apple display, not a Macintosh computer model.
+- Nano (×1): not an answer: Refers to the iPod nano, not a Macintosh model.
+- Nehalem (×1): not an answer: An Intel CPU microarchitecture, not a computer model.
+- Nehalem Westmere (×1): not an answer: Intel CPU microarchitectures, not a computer model.
+- Network Server (×1): not an answer: Too generic; not a specific named model.
+- Network Server 500 (×1): **to the Inbox** as Network Server 500 (race): Apple Network Server 500 was a Macintosh-derived server model from 1996.
+- Network Server 500 [ h ] (×1): the model's name 'Network Server 500' is **in the Inbox only: still rejected in play**: Apple Network Server 500 was a Macintosh-derived server model; the "[ h ]" is a stray annotation.
+- Network Server 700 (×1): **to the Inbox** as Network Server 700 (race): Apple Network Server 700 was a Macintosh-derived server model from 1996.
+- Network Server 700 [ h ] (×1): the model's name 'Network Server 700' is **in the Inbox only: still rejected in play**: Apple Network Server 700 was a Macintosh-derived server model; the "[ h ]" is a stray annotation.
+- Newton (×1): not an answer: An Apple PDA line, not a Macintosh computer model.
+- Newton MessagePad (×1): not an answer: An Apple PDA, not a Macintosh computer model.
+- November 1 (×1): not an answer: A date, not a computer model.
+- November 10 (×1): not an answer: A date, not a computer model.
+- November 12 (×1): not an answer: A date, not a computer model.
+- November 13 (×1): not an answer: A date, not a computer model.
+- November 15 (×1): not an answer: A date, not a computer model.
+- November 17 (×1): not an answer: A date, not a computer model.
+- November 18 (×1): not an answer: A date, not a computer model.
+- November 20 (×1): not an answer: A date, not a computer model.
+- November 30 (×1): not an answer: A calendar date, not a Macintosh model name.
+- November 6 (×1): not an answer: A calendar date, not a Macintosh model name.
+- November 7 (×1): not an answer: A calendar date, not a Macintosh model name.
+- November 8 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 10 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 12 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 13 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 14 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 15 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 16 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 18 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 19 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 20 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 21 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 22 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 23 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 24 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 26 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 27 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 30 (×1): not an answer: A calendar date, not a Macintosh model name.
+- October 5 (×1): not an answer: A calendar date, not a Macintosh model name.
+- Other (×1): not an answer: A generic word, not a Macintosh model name.
+- Paladin (×1): not an answer: No Apple Macintosh model has this name.
+- Pencil (×1): not an answer: Apple Pencil is a stylus accessory, not a Macintosh model.
+- Penryn (×1): not an answer: Penryn is an Intel processor microarchitecture, not a Macintosh model name.
+- Pentium M ULV (×1): not an answer: Pentium M ULV is an Intel low-voltage CPU, not a Macintosh model.
+- Performa 200 (×1): **to the Inbox** as Performa 200 (leak): A real Apple Performa desktop model from 1993.
+- Performa 250 (×1): **to the Inbox** as Performa 250 (race): A real Apple Performa model from the early 1990s.
+- Performa 275 (×1): **to the Inbox** as Performa 275 (race): A real Apple Performa model from the early 1990s.
+- Performa 400 (×1): **to the Inbox** as Performa 400 (leak): A real Apple Performa model from the early 1990s.
+- Performa 405 (×1): **to the Inbox** as Performa 405 (race): A real Apple Performa model from the early 1990s.
+- Performa 410 (×1): **to the Inbox** as Performa 410 (race): A real Apple Performa model from the early 1990s.
+- Performa 430 (×1): **to the Inbox** as Performa 430 (race): A real Apple Performa model from the early 1990s.
+- Performa 450 (×1): **to the Inbox** as Performa 450 (race): A real Apple Performa model from the early 1990s.
+- Performa 460 (×1): **to the Inbox** as Performa 460 (heisenbug): A real Apple Performa model from the mid-1990s.
+- Performa 466 (×1): **to the Inbox** as Performa 466 (heisenbug): A real Apple Performa model from the mid-1990s.
+- Performa 467 (×1): **to the Inbox** as Performa 467 (heisenbug): A real Apple Performa model from the mid-1990s.
+- Performa 476 (×1): **to the Inbox** as Performa 476 (heisenbug): A real Apple Performa model from the mid-1990s.
+- Performa 5200CD (×1): **to the Inbox** as Performa 5200CD (leak): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5210CD (×1): **to the Inbox** as Performa 5210CD (race): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5215CD (×1): **to the Inbox** as Performa 5215CD (heisenbug): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5220CD (×1): **to the Inbox** as Performa 5220CD (race): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5260CD (×1): **to the Inbox** as Performa 5260CD (race): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5270CD (×1): **to the Inbox** as Performa 5270CD (heisenbug): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5280CD (×1): **to the Inbox** as Performa 5280CD (heisenbug): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5300CD (×1): **to the Inbox** as Performa 5300CD (heisenbug): A real Apple Performa model with a CD-ROM drive, from 1995.
+- Performa 5320CD (×1): **to the Inbox** as Performa 5320CD (heisenbug): A real Apple Performa model with a CD-ROM drive, from 1996.
+- Performa 5400CD (×1): **to the Inbox** as Performa 5400CD (race): A real Apple Performa model with a CD-ROM drive, from 1996.
+- Performa 5410CD (×1): **to the Inbox** as Performa 5410CD (heisenbug): A real Apple Performa model with a CD-ROM drive, from 1996.
+- Performa 5420CD (×1): **to the Inbox** as Performa 5420CD (heisenbug): A real Apple Performa model with a CD-ROM drive, from 1996.
+- Performa 5430CD (×1): **to the Inbox** as Performa 5430CD (leak): Apple Performa 5430CD, a 1995 consumer Macintosh model in the Performa 5400 series.
+- Performa 5440CD (×1): **to the Inbox** as Performa 5440CD (race): Apple Performa 5440 (CD) from the Performa 5400 series, a real but obscure consumer model.
+- Performa 550 (×1): **to the Inbox** as Performa 550 (leak): Apple Performa 550, a 1995 low-end consumer Macintosh.
+- Performa 560 (×1): **to the Inbox** as Performa 560 (race): Apple Performa 560, a 1995 consumer Macintosh in the Performa 500 series.
+- Performa 575 (×1): **to the Inbox** as Performa 575 (race): Apple Performa 575, a 1995 consumer Macintosh in the Performa 500 series.
+- Performa 576 (×1): **to the Inbox** as Performa 576 (heisenbug): Apple Performa 576, a real but very obscure Performa 500-series model.
+- Performa 577 (×1): **to the Inbox** as Performa 577 (heisenbug): Apple Performa 577, a real but very obscure Performa 500-series model.
+- Performa 578 (×1): **to the Inbox** as Performa 578 (heisenbug): Apple Performa 578, a real but very obscure Performa 500-series model.
+- Performa 580CD (×1): **to the Inbox** as Performa 580CD (race): Apple Performa 580CD, a 1995 consumer Macintosh in the Performa 500 series.
+- Performa 588CD (×1): **to the Inbox** as Performa 588CD (heisenbug): Apple Performa 588CD, a real but very obscure Performa 500-series model.
+- Performa 600/600CD (×1): **to the Inbox** as Performa 600 (leak): Apple Performa 600 and 600CD are real models; the guess names both variants of the 600 line.
+- Performa 6110CD (×1): **to the Inbox** as Performa 6110CD (npe): Apple Performa 6110CD, a widely sold 1995 consumer Macintosh in the Performa 6100 series.
+- Performa 6112CD (×1): **to the Inbox** as Performa 6112CD (race): Apple Performa 6112CD, a real Performa 6100-series model.
+- Performa 6115CD (×1): **to the Inbox** as Performa 6115CD (race): Apple Performa 6115CD, a real Performa 6100-series model.
+- Performa 6116CD (×1): **to the Inbox** as Performa 6116CD (race): Apple Performa 6116CD, a real Performa 6100-series model.
+- Performa 6117CD (×1): **to the Inbox** as Performa 6117CD (heisenbug): Apple Performa 6117CD, a real but very obscure Performa 6100-series model.
+- Performa 6118CD (×1): **to the Inbox** as Performa 6118CD (race): Apple Performa 6118CD, a real Performa 6100-series model.
+- Performa 6200CD (×1): **to the Inbox** as Performa 6200CD (race): Apple Performa 6200CD, a real Performa 6200-series model.
+- Performa 6205CD (×1): **to the Inbox** as Performa 6205CD (heisenbug): Apple Performa 6205CD, a real but very obscure Performa 6200-series model.
+- Performa 6210CD (×1): **to the Inbox** as Performa 6210CD (race): Apple Performa 6210CD, a real Performa 6200-series model.
+- Performa 6214CD (×1): **to the Inbox** as Performa 6214CD (heisenbug): Apple Performa 6214CD, a real but very obscure Performa 6200-series model.
+- Performa 6216CD (×1): **to the Inbox** as Performa 6216CD (heisenbug): Apple Performa 6216CD, a real but very obscure Performa 6200-series model.
+- Performa 6218CD (×1): **to the Inbox** as Performa 6218CD (heisenbug): Apple Performa 6218CD, a real but very obscure Performa 6200-series model.
+- Performa 6220CD (×1): **to the Inbox** as Performa 6220CD (race): Apple Performa 6220CD, a real Performa 6200-series model.
+- Performa 6230CD (×1): **to the Inbox** as Performa 6230CD (race): Apple Performa 6230CD, a real Performa 6200-series model.
+- Performa 6260CD (×1): **to the Inbox** as Performa 6260CD (race): A real Performa desktop model sold by Apple in 1995-96.
+- Performa 6290CD (×1): **to the Inbox** as Performa 6290CD (race): A real Performa desktop model from Apple's 1995-96 line.
+- Performa 630 (×1): **to the Inbox** as Performa 630 (leak): A real Performa model in the 630 series.
+- Performa 6300CD (×1): **to the Inbox** as Performa 6300CD (race): A real Performa desktop model from the 630x series.
+- Performa 630CD (×1): **to the Inbox** as Performa 630CD (leak): A real Performa model with a CD-ROM drive in the 630 series.
+- Performa 6310CD (×1): **to the Inbox** as Performa 6310CD (heisenbug): A real but obscure Performa desktop model.
+- Performa 631CD (×1): not an answer: Unsure this exact model name exists.
+- Performa 6320 (×1): **to the Inbox** as Performa 6320 (race): A real Performa desktop model.
+- Performa 635CD (×1): **to the Inbox** as Performa 635CD (race): A real Performa model in the 635-636 series.
+- Performa 636 (×1): **to the Inbox** as Performa 636 (race): A real Performa desktop model.
+- Performa 6360 (×1): **to the Inbox** as Performa 6360 (race): A real Performa model; the bracketed suffix is ignored.
+- Performa 6360 [ g ] (×1): the model's name 'Performa 6360' is **in the Inbox only: still rejected in play**: A real Performa model; the bracketed suffix is ignored.
+- Performa 636CD (×1): **to the Inbox** as Performa 636CD (race): A real Performa model with a CD-ROM drive.
+- Performa 637CD (×1): **to the Inbox** as Performa 637CD (race): A real Performa model in the 637 series.
+- Performa 638CD (×1): not an answer: Unsure this exact model name exists.
+- Performa 640CD (×1): **to the Inbox** as Performa 640CD (race): A real Performa desktop model.
+- Performa 6410 (×1): **to the Inbox** as Performa 6410 (race): A real Performa desktop model.
+- Performa 6420 (×1): **to the Inbox** as Performa 6420 (race): A real Performa desktop model.
+- Pill (×1): not an answer: Not an Apple Macintosh model; it is a joke or nonsense.
+- Pippin (×1): not an answer: Apple's Pippin was a game console built on Mac technology, not a Macintosh computer.
+- Pippin Bandai (×1): not an answer: A Bandai-branded Pippin console, not a Macintosh computer.
+- Plus (×1): the model's name 'Macintosh Plus' is already in the bank: Short for the well-known Macintosh Plus model.
+- Power Mac (×1): not an answer: A product line name, not a specific model.
+- Power Mac G4 Graphite (×1): **to the Inbox** as Power Mac G4 Graphite (race): A real graphite-colored variant of the Power Mac G4.
+- Power Mac G4 Quicksilver (×1): **to the Inbox** as Power Mac G4 Quicksilver (npe): A real and well-known Power Mac G4 model.
+- Power Macintosh (×1): not an answer: This is the product line name, not a specific model.
+- Power Macintosh 4400 (×1): **to the Inbox** as Power Macintosh 4400 (leak): A real 1996 Power Macintosh desktop model.
+- Power Macintosh 4400 Power Macintosh 7220 (×1): not an answer: Names two models in one answer, so it is not a single specific model.
+- Power Macintosh 4400 and 7220 (×1): not an answer: Names two models joined by 'and', so it is not a single specific model.
+- Power Macintosh 5200 LC (×1): **to the Inbox** as Power Macintosh 5200 LC (race): A real Apple desktop model from the Power Macintosh LC line.
+- Power Macintosh 5260 (×1): **to the Inbox** as Power Macintosh 5260 (race): A real Apple all-in-one-style desktop model in the Power Macintosh 5xxx line.
+- Power Macintosh 5300 LC (×1): **to the Inbox** as Power Macintosh 5300 LC (race): A real Apple Power Macintosh LC-line desktop model.
+- Power Macintosh 5400 (×1): **to the Inbox** as Power Macintosh 5400 (race): A real Apple Power Macintosh desktop model.
+- Power Macintosh 5500 (×1): **to the Inbox** as Power Macintosh 5500 (race): A real Apple Power Macintosh desktop model.
+- Power Macintosh 6200 (×1): **to the Inbox** as Power Macintosh 6200 (leak): A real Apple Power Macintosh desktop model.
+- Power Macintosh 6300 (×1): **to the Inbox** as Power Macintosh 6300 (race): A real Apple Power Macintosh desktop model.
+- Power Macintosh 6300/120 (×1): **to the Inbox** as Power Macintosh 6300/120 (heisenbug): A named configuration of the Power Macintosh 6300 model.
+- Power Macintosh 6300/120 Performa 6320 (×1): not an answer: Names two different models (a Power Macintosh configuration and a Performa), so it is not a single specific model.
+- Power Macintosh 6400 (×1): **to the Inbox** as Power Macintosh 6400 (leak): A real Apple Power Macintosh desktop model.
+- Power Macintosh 6500 (×1): **to the Inbox** as Power Macintosh 6500 (leak): A real Apple Power Macintosh desktop model.
+- Power Macintosh 7200 (×1): **to the Inbox** as Power Macintosh 7200 (npe): A well-known real Apple Power Macintosh desktop model.
+- Power Macintosh 7220 (×1): **to the Inbox** as Power Macintosh 7220 (race): A real Apple Power Macintosh desktop model.
+- Power Macintosh 7300 (×1): **to the Inbox** as Power Macintosh 7300 (leak): A real Apple Power Macintosh desktop model.
+- Power Macintosh 7600 (×1): **to the Inbox** as Power Macintosh 7600 (leak): A real Apple Power Macintosh desktop model.
+- Power Macintosh 8200 (×1): **to the Inbox** as Power Macintosh 8200 (leak): A real Apple Power Macintosh desktop model.
+- Power Macintosh 8500 (×1): **to the Inbox** as Power Macintosh 8500 (npe): A well-known real Apple Power Macintosh desktop model.
+- Power Macintosh 8500 [ 10 ] (×1): the model's name 'Power Macintosh 8500' is **in the Inbox only: still rejected in play**: The stray '[ 10 ]' looks like a citation artifact; the named model is the real Power Macintosh 8500.
+- Power Macintosh 9600 (×1): **to the Inbox** as Power Macintosh 9600 (leak): A real Apple Power Macintosh tower model.
+- Power Macintosh G3 AIO (×1): **to the Inbox** as Power Macintosh G3 All-in-One (leak): A real Apple all-in-one desktop model, usually written as 'All-in-One'.
+- Power Macintosh G3 minitower (×1): **to the Inbox** as Power Macintosh G3 Minitower (leak): A real Apple Power Macintosh G3 desktop model.
+- Power Macintosh series (×1): not an answer: A product family name, not a specific named model.
+- PowerBook 100 [ 9 ] (×1): the model's name 'PowerBook 100' is already in the bank: A real 1991 PowerBook model; the bracketed citation is a wiki artifact.
+- PowerBook 100 series 100 (×1): the model's name 'PowerBook 100' is already in the bank: Garbled wording that clearly means the PowerBook 100, the first model in its series.
+- PowerBook 140 (×1): **to the Inbox** as PowerBook 140 (leak): A real 1991 PowerBook model in the 100-series line.
+- PowerBook 140 [ 9 ] (×1): the model's name 'PowerBook 140' is **in the Inbox only: still rejected in play**: A real PowerBook 140; the bracketed citation is a wiki artifact.
+- PowerBook 1400c/cs (×1): **to the Inbox** as PowerBook 1400c/cs (race): A real 1996 PowerBook 1400 variant (1400c and 1400cs).
+- PowerBook 145 (×1): **to the Inbox** as PowerBook 145 (leak): A real PowerBook 145 model from the 140-series line.
+- PowerBook 145B (×1): **to the Inbox** as PowerBook 145B (race): A real PowerBook 145B model variant.
+- PowerBook 150 (×1): **to the Inbox** as PowerBook 150 (leak): A real 1993 PowerBook model.
+- PowerBook 160 (×1): **to the Inbox** as PowerBook 160 (leak): A real PowerBook 160 model from the 160/180 line.
+- PowerBook 165 (×1): **to the Inbox** as PowerBook 165 (leak): A real PowerBook 165 model.
+- PowerBook 165c (×1): **to the Inbox** as PowerBook 165c (race): A real PowerBook 165c colour-screen model.
+- PowerBook 170 [ 9 ] (×1): the model's name 'PowerBook 170' is already in the bank: A real PowerBook 170 model; the bracketed citation is a wiki artifact.
+- PowerBook 180 (×1): **to the Inbox** as PowerBook 180 (leak): A real PowerBook 180 model.
+- PowerBook 180c (×1): **to the Inbox** as PowerBook 180c (race): A real PowerBook 180c colour-screen model.
+- PowerBook 190 (×1): **to the Inbox** as PowerBook 190 (race): A real 1995 PowerBook 190 model.
+- PowerBook 190cs (×1): **to the Inbox** as PowerBook 190cs (race): A real PowerBook 190cs model.
+- PowerBook 2400 (×1): the model's name 'PowerBook 2400c' is already in the bank: A real PowerBook 2400 family model, sold as the 2400c.
+- PowerBook 3400 (×1): **to the Inbox** as PowerBook 3400 (leak): A real 1997 PowerBook 3400 model.
+- PowerBook 3400c (×1): **to the Inbox** as PowerBook 3400c (leak): A real PowerBook 3400c model.
+- PowerBook 500 (×1): not an answer: The 500 name is a series label; no single PowerBook 500 model exists.
+- PowerBook 500 series (×1): not an answer: A product series, not a specific named model.
+- PowerBook 520 (×1): **to the Inbox** as PowerBook 520 (race): A real PowerBook 520 model in the 500 series.
+- PowerBook 520/c (×1): **to the Inbox** as PowerBook 520c (race): A real PowerBook 520c model, written with a slash.
+- PowerBook 520c (×1): already added to the Inbox earlier in this run: A real PowerBook 520c colour model.
+- PowerBook 5300c/ce/cs (×1): **to the Inbox** as PowerBook 5300c (leak): The PowerBook 5300c, 5300ce and 5300cs are real named models in the 5300 series, though the guess bundles three variants.
+- PowerBook 540 (×1): **to the Inbox** as PowerBook 540 (leak): The PowerBook 540 is a real named model from the 500 series.
+- PowerBook 540/c (×1): **to the Inbox** as PowerBook 540c (leak): The PowerBook 540c is a real named model; the guess pairs it with the base 540.
+- PowerBook 540c (×1): already added to the Inbox earlier in this run: The PowerBook 540c is a real named model from the 500 series.
+- PowerBook 550 (×1): **to the Inbox** as PowerBook 550 (leak): The PowerBook 550 is a real named model from the 500 series.
+- PowerBook 550c (×1): **to the Inbox** as PowerBook 550c (leak): The PowerBook 550c is a real named model from the 500 series.
+- PowerBook Duo (×1): already added to the Inbox earlier in this run: PowerBook Duo is a real Apple notebook product line, though a bare name is less specific than a model number.
+- PowerBook Duo 210 (×1): already added to the Inbox earlier in this run: The PowerBook Duo 210 is a real named model in the Duo line.
+- PowerBook Duo 2300c (×1): **to the Inbox** as PowerBook Duo 2300c (leak): The PowerBook Duo 2300c is a real named model in the Duo line.
+- PowerBook Duo 250 (×1): **to the Inbox** as PowerBook Duo 250 (leak): The PowerBook Duo 250 is a real named model in the Duo line.
+- PowerBook Duo 270c (×1): **to the Inbox** as PowerBook Duo 270c (leak): The PowerBook Duo 270c is a real named model in the Duo line.
+- PowerBook Duo 280 (×1): **to the Inbox** as PowerBook Duo 280 (leak): The PowerBook Duo 280 is a real named model in the Duo line.
+- PowerBook FireWire (×1): not an answer: FireWire describes a feature of PowerBook G3 models rather than a standalone named model.
+- PowerBook G3 (×1): **to the Inbox** as PowerBook G3 (npe): The PowerBook G3 is a real Apple notebook series that many players would recall.
+- PowerBook G3 [ 11 ] (×1): the model's name 'PowerBook G3' is **in the Inbox only: still rejected in play**: The bracketed footnote marker is an artifact; the guess still names the real PowerBook G3.
+- PowerBook G4 (×1): **to the Inbox** as PowerBook G4 (npe): The PowerBook G4 is a real, widely known Apple notebook series.
+- PowerBook G4 Aluminum 17 (×1): **to the Inbox** as PowerBook G4 Aluminum 17 (leak): The 17-inch Aluminum PowerBook G4 is a real named model variant.
+- PowerCD (×1): not an answer: PowerCD was an Apple CD-ROM product, not a Macintosh computer model.
+- PowerPC (×1): not an answer: PowerPC is a processor architecture, not a Macintosh computer model.
+- PowerPC 600 (×1): not an answer: The PowerPC 600 is a processor series, not a Macintosh computer model.
+- PowerPC 601 (×1): not an answer: The PowerPC 601 is a processor, not a Macintosh computer model.
+- PowerPC 604e (×1): not an answer: The PowerPC 604e is a processor, not a Macintosh computer model.
+- PowerPC 7xx (×1): not an answer: PowerPC 7xx is a processor family, not a Macintosh computer model.
+- PowerPC 970 (×1): not an answer: The PowerPC 970 is a processor, not a Macintosh computer model.
+- PowerPC G4 (×1): not an answer: PowerPC G4 is a processor family name, not a Macintosh computer model.
+- PowerPC Macs (×1): not an answer: Refers to a chip architecture family, not a named Mac model.
+- Pro (×1): not an answer: Too ambiguous; it is only a product-line suffix, not a named model on its own.
+- Pro Display XDR (×1): not an answer: A display, not a Mac computer model.
+- ProFile (×1): not an answer: An Apple hard-drive peripheral, not a Mac computer model.
+- Process (×1): not an answer: Not a Mac model.
+- Processor family (×1): not an answer: Not a Mac model.
+- Product Specifications (×1): not an answer: Not a Mac model.
+- Quadra (×1): the model's name 'Macintosh Quadra' is **in the Inbox only: still rejected in play**: Named Macintosh product line from 1991 to 1995, though it covers several models.
+- Quadra 610 (×1): the model's name 'Macintosh Quadra 610' is **in the Inbox only: still rejected in play**: A specific named Macintosh Quadra model from 1993.
+- Quick Sync (×1): not an answer: An Intel video feature, not a Mac model.
+- Remote (×1): not an answer: Refers to an Apple accessory, not a Mac model.
+- Remote Siri Remote (×1): not an answer: An Apple TV accessory, not a Mac model.
+- SE (×1): the model's name 'Macintosh SE' is already in the bank: A named Apple Macintosh model from 1987.
+- SE/30 (×1): the model's name 'Macintosh SE/30' is already in the bank: A named Apple Macintosh model from 1989.
+- Sandy Bridge (×1): not an answer: An Intel CPU microarchitecture, not a Mac model.
+- Sandy Bridge Ivy Bridge (×1): not an answer: Intel CPU microarchitectures, not a Mac model.
+- Scanner (×1): not an answer: Not a Mac model.
+- Scanner OneScanner (×1): not an answer: A scanner peripheral, not a Mac model.
+- Search (×1): not an answer: Not a Mac model.
+- September 10 (×1): not an answer: A date, not a Mac model.
+- September 13 (×1): not an answer: A date, not a Mac model.
+- September 16 (×1): not an answer: A date, not a Mac model.
+- September 20 (×1): not an answer: A date, not a Mac model.
+- September 22 (×1): not an answer: A date, not a Mac model.
+- September 24 (×1): not an answer: A date, not a Mac model.
+- September 27 (×1): not an answer: A date, not an Apple Macintosh model.
+- September 6 (×1): not an answer: A date, not an Apple Macintosh model.
+- September 8 (×1): not an answer: A date, not an Apple Macintosh model.
+- Servers (×1): not an answer: A product category, not a specific Macintosh model.
+- Shuffle (×1): not an answer: The iPod Shuffle is a portable music player, not a Macintosh.
+- Simultaneous multithreading (×1): not an answer: A CPU technique, not a computer model.
+- Siri Remote (×1): not an answer: An Apple TV accessory, not a Macintosh model.
+- Skylake (×1): not an answer: An Intel CPU microarchitecture, not a Macintosh model.
+- Socket AM4 (×1): not an answer: A CPU socket standard from AMD, not a Macintosh model.
+- Sort (×1): not an answer: A generic algorithm or command, not a Macintosh model.
+- Sources [ edit ] Specifications (×1): not an answer: Wikipedia page-section text, not a Macintosh model.
+- Speakers iPod Hi-Fi (×1): not an answer: The iPod Hi-Fi is a speaker dock for iPods, not a Macintosh.
+- Studio 1998–2004 (×1): not an answer: A date range, not a Macintosh model.
+- Sunny Cove (×1): not an answer: An Intel CPU microarchitecture, not a Macintosh model.
+- Support for Intel Turbo Boost (×1): not an answer: A CPU feature phrase, not a Macintosh model.
+- Tape Drive 40SC (×1): not an answer: A tape drive peripheral, not a Macintosh computer model.
+- Terms of Use (×1): not an answer: A legal document, not a Macintosh model.
+- Time Capsule (×1): not an answer: An AirPort network storage device, not a Macintosh computer.
+- Timeline of Apple Inc. products (×1): not an answer: A Wikipedia article title, not a Macintosh model.
+- Timeline of the Apple II series (×1): not an answer: A Wikipedia article title, and the Apple II is not a Macintosh.
+- Touch (×1): not an answer: The iPod Touch is a music player, not a Macintosh.
+- Touch 1st (×1): not an answer: The iPod Touch 1st generation is a music player, not a Macintosh.
+- USB (×1): not an answer: A port and bus standard, not a Macintosh model.
+- USB Modem (×1): not an answer: An Apple peripheral, not a Macintosh computer model.
+- Ultimate Mac Timeline at EveryMac.com (×1): not an answer: A website resource, not a Macintosh model.
+- Ultra (×1): not an answer: Ultra is a chip variant (e.g. M1 Ultra), not a Mac product name.
+- VT-x (×1): not an answer: VT-x is Intel's CPU virtualization extension, not a Mac.
+- Vision Pro (×1): not an answer: Apple Vision Pro is a headset, not a Mac.
+- W.A.L.T (×1): not an answer: Not an Apple Macintosh model.
+- WebMate (×1): not an answer: Not an Apple Macintosh model.
+- What's New? (×1): not an answer: Not a product name.
+- Which Mac processor? Apple processor comparison (×1): not an answer: A question or page title, not a model.
+- Workgroup Server (×1): not an answer: This is a product family name, not a specific model.
+- Workgroup Server 60 (×1): **to the Inbox** as Workgroup Server 60 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- Workgroup Server 6150 (×1): **to the Inbox** as Workgroup Server 6150 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- Workgroup Server 7250 (×1): **to the Inbox** as Workgroup Server 7250 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- Workgroup Server 7350 (×1): **to the Inbox** as Workgroup Server 7350 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- Workgroup Server 8150 (×1): **to the Inbox** as Workgroup Server 8150 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- Workgroup Server 8550 (×1): **to the Inbox** as Workgroup Server 8550 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- Workgroup Server 9150 (×1): **to the Inbox** as Workgroup Server 9150 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- Workgroup Server 95 [ f ] (×1): the model's name 'Workgroup Server 95' is already in the bank: A real 1990s Apple Macintosh Workgroup Server model; the bracketed footnote marker is stripped.
+- Workgroup Server 9650 (×1): **to the Inbox** as Workgroup Server 9650 (heisenbug): A real 1990s Apple Macintosh Workgroup Server model, very obscure to most players.
+- XD bit (×1): not an answer: The XD bit is a CPU memory-protection feature, not a Mac.
+- XR (×1): not an answer: XR is an iPhone model, not a Mac.
+- XS / XS Max (×1): not an answer: These are iPhone models, not Macs.
+- Xeon 3500 (×1): not an answer: Xeon is an Intel processor line, not a Mac model.
+- Xeon 3600 (×1): not an answer: Xeon is an Intel processor line, not a Mac model.
+- Xeon 5100 (×1): not an answer: Xeon is an Intel processor line, not a Mac model.
+- Xeon 5300 (×1): not an answer: Xeon is an Intel processor line, not a Mac model.
+- Xeon 5400 (×1): not an answer: Xeon is an Intel processor line, not a Mac model.
+- Xeon 5500 (×1): not an answer: Intel Xeon processor line, a chip rather than a Macintosh computer model.
+- Xeon 5600 (×1): not an answer: Intel Xeon processor line, a chip rather than a Macintosh computer model.
+- Xeon E5 v2 (×1): not an answer: Intel Xeon processor, a chip rather than a Macintosh computer model.
+- Xeon W (×1): not an answer: Intel Xeon processor line, a chip rather than a Macintosh computer model.
+- Xserve G4 (×1): **to the Inbox** as Xserve G4 (leak): Apple's rack-mount Xserve server computer with a G4 processor, sold as part of the Macintosh line.
+- Xserve G4 Cluster Node (×1): **to the Inbox** as Xserve G4 Cluster Node (heisenbug): A specific Xserve G4 cluster-node configuration from Apple.
+- Xserve G5 (×1): **to the Inbox** as Xserve G5 (leak): Apple's G5-based Xserve rack-mount server computer.
+- Xserve G5 Cluster Node (×1): **to the Inbox** as Xserve G5 Cluster Node (heisenbug): A specific Xserve G5 cluster-node configuration from Apple.
+- Xserve RAID (×1): not an answer: An Apple storage array, not a computer model.
+- Year (×1): not an answer: Not a product name or Macintosh model.
+- Yonah (×1): not an answer: Intel Core Duo processor codename, a chip rather than a Macintosh model.
+- eMac G4/1.0 (×1): **to the Inbox** as eMac G4 1.0 GHz (race): A specific eMac G4 configuration with a 1.0 GHz processor.
+- eMac G4/800 (×1): **to the Inbox** as eMac G4 800 MHz (race): A specific eMac G4 configuration with an 800 MHz processor.
+- eMate (×1): not an answer: Apple's Newton-based education laptop, not a Macintosh-branded model.
+- eMate 300 (×1): not an answer: Apple's Newton-based education laptop, not a Macintosh-branded model.
+- iBook (×1): **to the Inbox** as iBook (npe): Apple's consumer laptop line in the Macintosh family.
+- iBook G3 "Snow" 14 (×1): **to the Inbox** as iBook G3 Snow 14-inch (race): A specific 14-inch iBook G3 'Snow' model from Apple.
+- iBook G3 Dual USB (×1): **to the Inbox** as iBook G3 Dual USB (race): A specific iBook G3 model with two USB ports, from Apple.
+- iBook SE (×1): **to the Inbox** as iBook SE (heisenbug): Apple's education-focused iBook SE laptop from 1999.
+- iMac 17 (×1): **to the Inbox** as iMac 17-inch (race): A 17-inch iMac, a named screen-size model in Apple's iMac line.
+- iMac 20 (×1): **to the Inbox** as iMac 20-inch (race): A 20-inch iMac, a named screen-size model in Apple's iMac line.
+- iMac 21.5 (×1): **to the Inbox** as iMac 21.5-inch (race): A 21.5-inch iMac, a named screen-size model in Apple's iMac line.
+- iMac 24 (×1): **to the Inbox** as iMac 24-inch (race): A 24-inch iMac, a named screen-size model in Apple's iMac line.
+- iMac 27 (×1): **to the Inbox** as iMac 27-inch (leak): A 27-inch iMac, a named screen-size model in Apple's iMac line.
+- iMac Aluminum (×1): **to the Inbox** as iMac (Aluminum) (leak): Apple's aluminum-enclosure iMac, a named iMac design generation.
+- iMac G3 266 (×1): the model's name 'iMac G3' is already in the bank: The iMac G3 is a famous Apple Macintosh model; 266 is only a speed variant.
+- iMac G3 Slot Loading (×1): **to the Inbox** as iMac G3 (Slot Loading) (leak): The slot-loading iMac G3 (2000) is a real Apple Macintosh model variant.
+- iMac G4 1.0 17 (×1): the model's name 'iMac G4' is already in the bank: The iMac G4 17-inch 1.0 GHz is a real Apple Macintosh model.
+- iMac G4 17 (×1): the model's name 'iMac G4' is already in the bank: The 17-inch iMac G4 is a real Apple Macintosh model.
+- iMac G5 Ambient Light Sensor (×1): the model's name 'iMac G5' is already in the bank: The iMac G5, including its ambient-light-sensor revision, is a real Apple Macintosh model.
+- iPad (×1): not an answer: iPad is a tablet, not a Macintosh computer.
+- iPad Air (×1): not an answer: iPad Air is a tablet, not a Macintosh computer.
+- iPad Air 1st (×1): not an answer: iPad Air is a tablet, not a Macintosh computer.
+- iPad Mini (×1): not an answer: iPad mini is a tablet, not a Macintosh computer.
+- iPad Mini 1st (×1): not an answer: iPad mini is a tablet, not a Macintosh computer.
+- iPad Pro (×1): not an answer: iPad Pro is a tablet, not a Macintosh computer.
+- iPad Pro 9.7 / 12.9 (×1): not an answer: iPad Pro sizes are tablets, not Macintosh computers.
+- iPad accessories (×1): not an answer: Accessories are not a Macintosh computer model.
+- iPad accessories Pencil (×1): not an answer: Apple Pencil is an accessory, not a Macintosh computer model.
+- iPad mini (×1): not an answer: iPad mini is a tablet, not a Macintosh computer.
+- iPads (×1): not an answer: iPads are tablets, not a named Macintosh computer model.
+- iPhone (×1): not an answer: iPhone is a phone, not a Macintosh computer.
+- iPhone "e (×1): not an answer: Not a real Apple product name; a malformed guess.
+- iPhone Air (×1): not an answer: iPhone Air is a phone, not a Macintosh computer.
+- iPhone Duo (×1): not an answer: No such Apple product; and it is a phone, not a Macintosh.
+- iPhone Plus (×1): not an answer: iPhone Plus is a phone, not a Macintosh computer.
+- iPhone Pro (×1): not an answer: iPhone Pro is a phone, not a Macintosh computer.
+- iPhone Pro Max (×1): not an answer: iPhone Pro Max is a phone, not a Macintosh computer.
+- iPhone SE (×1): not an answer: iPhone SE is a phone, not a Macintosh computer.
+- iPhone SE 1st (×1): not an answer: iPhone SE is a phone, not a Macintosh computer.
+- iPhone mini (×1): not an answer: An iPhone, not a Macintosh computer.
+- iPhones (×1): not an answer: A phone line, not a Macintosh computer.
+- iPod (×1): not an answer: A music player, not a Macintosh computer.
+- iPod Hi-Fi (×1): not an answer: A speaker dock, not a Macintosh computer.
+- iPod classic (×1): not an answer: A music player, not a Macintosh computer.
+- iPod mini (×1): not an answer: A music player, not a Macintosh computer.
+- iPod nano (×1): not an answer: A music player, not a Macintosh computer.
+- iPod shuffle (×1): not an answer: A music player, not a Macintosh computer.
+- iPod touch (×1): not an answer: A handheld device, not a Macintosh computer.
+- iSight (×1): not an answer: A webcam accessory, not a Macintosh computer.
+- macOS (×1): not an answer: An operating system, not a Macintosh model.
+- macOS version history (×1): not an answer: An operating system history, not a Macintosh model.
+- original G3 (×1): not an answer: An informal descriptor, not a specific named product; unsure.

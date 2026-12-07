@@ -1,0 +1,190 @@
+# Missed-guess triage: git-hosting-service.md (2026-12-07)
+
+## git-hosting-service · Name a git hosting service
+
+- freedesktop.org (×1): already in the bank
+- mozdev.org (×1): **in the Inbox only: still rejected in play until promoted**
+- 1. Remote Services (×1): not an answer: Section heading from documentation, not a hosting service.
+- 1.1. Non-Exhaustive Overview of Hosting Services (×1): not an answer: Section heading from documentation, not a hosting service.
+- 2. Popular Remotes (×1): not an answer: Section heading from documentation, not a hosting service.
+- 2. Popular Remotes 2.1. Overview (×1): not an answer: Section heading from documentation, not a hosting service.
+- 2.4. I-MATH GitLab Server (×1): **to the Inbox** (judge unsure) as I-MATH GitLab Server (heisenbug): Possibly a university GitLab instance, but I cannot verify it.
+- 2.5. UZH GitLab Server (×1): **to the Inbox** as UZH GitLab Server (heisenbug): A named self-hosted GitLab instance of the University of Zurich.
+- 3. Remote Features (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3. Remote Features 3.1. Universal Features (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.1. Universal Features (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.2. Web Interface (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3. Collaboration Tools (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3. Collaboration Tools 3.3.1. Issues (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3.2. Merge/Pull Requests (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3.3. Milestones (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3.5. Activity Tracking (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3.5. Activity Tracking 3.3.5.1. News Feed ⚡ History (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3.5.1. News Feed ⚡ History (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.3.6. A Note on Collaboration (×1): not an answer: Page text, not a hosting service.
+- 3.4. Access Control (×1): not an answer: Section heading from documentation, not a hosting service.
+- 3.5. Continuous Integration & Continuous Deployment (×1): not an answer: Section heading from documentation, not a hosting service.
+- 4. Project Management (×1): not an answer: Section heading from documentation, not a hosting service.
+- 4. Project Management 4.1. + Remote Tools Interactions (×1): not an answer: Section heading from documentation, not a hosting service.
+- 4.1. + Remote Tools Interactions (×1): not an answer: Section heading from documentation, not a hosting service.
+- 4.2. Feature Branch Approach (×1): not an answer: Section heading from documentation, not a hosting service.
+- 5. Organizing Projects (×1): not an answer: Section heading from documentation, not a hosting service.
+- 5. Organizing Projects 5.1. Challenges in Research Groups (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.1. Challenges in Research Groups (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.2. GitHub ’s Organization Structure (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.2. GitHub ’s Organization Structure 5.2.1. Key Elements (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.2.1. Key Elements (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.2.2. Setting up a GitHub Organization (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.3. GitLab ’s Organization Structure (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.3. GitLab ’s Organization Structure 5.3.1. Key Elements (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.3.1. Key Elements (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.3.2. Setting up an Organization (×1): not an answer: Section heading from document text, not a hosting service.
+- 5.4. Differences Between GitHub and GitLab (×1): not an answer: Section heading from document text, not a hosting service.
+- 6. Contributing to 🔓 Open Source Repositories (×1): not an answer: Section heading from document text, not a hosting service.
+- 6.1. Step-by-Step (×1): not an answer: Section heading from document text, not a hosting service.
+- 7. Further Topics Not Covered (×1): not an answer: Section heading from document text, not a hosting service.
+- A comparison of free and paid Git hosting (×1): not an answer: Article title describing hosting services, not a named service.
+- AFL (×1): not an answer: Refers to a software license or fuzzer, not a git host.
+- APSL (×1): not an answer: Apple Public Source License, a software license, not a git host.
+- Alternative terms for free software (×1): not an answer: Phrase about software terminology, not a hosting service.
+- Awesome GitHub Alternatives (×1): not an answer: Name of a curated list, not a hosting service.
+- BSD (×1): not an answer: Operating system family and license, not a git host.
+- BZR (×1): not an answer: Bazaar version control tool, not a hosting service.
+- Bitbucket [ 2 ] (×1): the model's name 'Bitbucket' is already in the bank: Atlassian's hosted service for Git repositories.
+- CDDL (×1): not an answer: Common Development and Distribution License, not a git host.
+- CMVC (×1): not an answer: IBM configuration management tool, not a hosting service.
+- CVS (×1): not an answer: Version control system, not a git hosting platform.
+- CVSNT (×1): not an answer: CVSNT is a CVS-compatible version control server, not a git hosting service.
+- Collaborative development environment (×1): not an answer: A generic category, not a named service.
+- Comparison of open-source and closed-source software (×1): not an answer: A Wikipedia article title, not a service.
+- Comparison of source code hosting facilities (×1): not an answer: A Wikipedia article title, not a named service.
+- Comparison of source code hosting facilities at Wikipedia (×1): not an answer: Page text, not a named service.
+- Comparison of source-code-hosting facilities (×1): not an answer: A Wikipedia article title, not a named service.
+- Comparison of version-control software (×1): not an answer: A Wikipedia article title, not a named service.
+- Configuration management (×1): not an answer: A general discipline, not a named service.
+- Contributor License Agreement (×1): not an answer: A legal document type, not a service.
+- DCVS (×1): not an answer: An acronym for a model of version control, not a hosting service.
+- DSEE (×1): not an answer: HP's Digital Software Engineering Environment is a version control system, not a git hosting service.
+- Debian Free Software Guidelines (×1): not an answer: A Debian policy document, not a service.
+- Debian Weekly News #34 (×1): not an answer: A newsletter issue, not a service.
+- Dedicated Server hosting (×1): not an answer: A generic hosting type, not a named service.
+- Definition of Free Cultural Works (×1): not an answer: A licensing definition document, not a service.
+- Delta compression Interleaved (×1): not an answer: A technical term, not a service.
+- Digital rights management (×1): not an answer: A general concept, not a service.
+- Distributed version control (×1): not an answer: A general concept, not a named service.
+- Dr Nic (×1): not an answer: A person's name, not a service.
+- Drew Blas on Codebase and Github (×1): not an answer: Garbled page text rather than a single named service.
+- EPL (×1): not an answer: The Eclipse Public License, a software license, not a hosting service.
+- Free Software Foundation (×1): not an answer: An organisation; it runs Savannah, but is not itself a git hosting service.
+- Free Software Foundation GNU GPL (×1): not an answer: A software license reference, not a service.
+- Free Software Movement of India (×1): not an answer: An advocacy group, not a hosting service.
+- Free and open-source software (×1): not an answer: A general category of software, not a service.
+- Free and open-source software portal (×1): not an answer: Wikipedia portal page title, not a hosting service.
+- Free software project directories (×1): not an answer: Generic category of sites, not a named service.
+- Free/open-source (×1): not an answer: Generic description of software, not a service.
+- GNU AGPL (×1): not an answer: A software license, not a hosting service.
+- GNU GPL (×1): not an answer: A software license, not a hosting service.
+- GNU LGPL (×1): not an answer: A software license, not a hosting service.
+- Git and GitHub on RailsTips by John Nunemaker (×1): not an answer: Blog post title, not a service.
+- Git for Rubyforge accounts (×1): not an answer: Page text about account features, not a service name.
+- GitHub Discussion (×1): not an answer: A feature within GitHub, not a separate hosting service.
+- GitLab [ 2 ] (×1): the model's name 'GitLab' is already in the bank: Names GitLab, a git hosting platform; the bracketed citation marker is copied page text.
+- Gitorious engine (×1): the model's name 'Gitorious' is already in the bank: Gitorious was a historical git hosting platform, so it counts as a past instance.
+- ISC (×1): not an answer: A software license, not a hosting service.
+- Infrastructure/git (×1): not an answer: Page or path text, not a named service.
+- JIRA (×1): not an answer: An issue tracker, not a git hosting service.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance banner text.
+- List of free software project directories (×1): not an answer: Page title of a list, not a service.
+- List of government takedown requests (×1): not an answer: Page title of a list, not a service.
+- List of version-control software (×1): not an answer: Page title of a list, not a service.
+- MIT (×1): not an answer: A software license, not a hosting service.
+- MPL (×1): not an answer: A software license, not a hosting service.
+- Microsoft Open Specification Promise (×1): not an answer: A patent non-assertion promise, not a hosting service.
+- Mozilla software rebranding (×1): not an answer: A topic about software naming, not a service.
+- OSDN (×1): **to the Inbox** as OSDN (race): OSDN (Open Source Development Network) was a project-hosting platform that supported git repositories.
+- OW2 (×1): **to the Inbox** (judge unsure) as OW2 (heisenbug): OW2 is an open-source consortium with a project forge, but I cannot confirm it hosts git repositories.
+- Open-source software development (×1): not an answer: Generic activity description, not a named service.
+- Open-source-software movement (×1): not an answer: A social movement, not a hosting service.
+- PVCS (×1): not an answer: A version control product (Merant/Serena), not a git hosting service.
+- Paul Dowman » Blog Archive » Got Git (×1): not an answer: Page title text, not a hosting service.
+- Permissive software license (×1): not an answer: A license category, not a hosting service.
+- Proprietary device drivers (×1): not an answer: Software category, not a hosting service.
+- Python Software Foundation License (×1): not an answer: A software license, not a hosting service.
+- QVCS (×1): not an answer: A version control system (Qualix), not a git hosting service.
+- RCS (×1): not an answer: Revision Control System, a local version control tool, not a hosting service.
+- Rails on the Run (×1): not an answer: Not a known git hosting service; reads as a title or page text.
+- SCCS (×1): not an answer: Source Code Control System, a local version control tool, not a hosting service.
+- SEUL (×1): **to the Inbox** (judge unsure) as SEUL (heisenbug): I don't recognise this name as a git hosting service, so it needs review.
+- SVN (×1): not an answer: Subversion, a centralized version control system, not a git host.
+- Shared Source Initiative (×1): not an answer: A Microsoft licensing program, not a hosting service.
+- Skip to main content (×1): not an answer: Web page navigation text.
+- Source code escrow for closed-source software (×1): not an answer: A business arrangement, not a hosting service.
+- Source-available software (×1): not an answer: A software licensing category, not a hosting service.
+- SourceForge.net software development site (×1): the model's name 'SourceForge' is already in the bank: SourceForge is a well-known project hosting site that has supported git repositories.
+- SourceHut software development platform (×1): the model's name 'SourceHut' is already in the bank: SourceHut (sr.ht) is a hosting platform that provides git repositories.
+- TFVC (×1): not an answer: Team Foundation Version Control, a centralized VCS, not git.
+- The Cathedral and the Bazaar (×1): not an answer: An essay by Eric S. Raymond, not a hosting service.
+- The Free Software Definition (×1): not an answer: A GNU document, not a hosting service.
+- The Open Source Definition (×1): not an answer: An Open Source Initiative document, not a hosting service.
+- The Top 10 GitHub Alternatives (×1): not an answer: An article title, not a hosting service.
+- VPS (×1): not an answer: Virtual private server, a generic hosting type rather than a git host.
+- Version control software (×1): not an answer: A generic category, not a named service.
+- Visual Studio Team Services (×1): **to the Inbox** as Visual Studio Team Services (leak): Microsoft's hosted service (now Azure DevOps Services) that provides Git repositories.
+- WTFPL (×1): not an answer: A software license, not a hosting service.
+- Web applications E-commerce (×1): not an answer: A generic category, not a named git hosting service.
+- bug tracking system (×1): not an answer: A generic category of software, not a git hosting service.
+- cairo (×1): not an answer: A 2D graphics library, not a git hosting service.
+- cgit (×1): **to the Inbox** as cgit (race): A self-hosted web frontend for git repositories, used for example on git.kernel.org.
+- clean-up branch of Savane (×1): not an answer: A description of a code branch, not a named hosting platform.
+- client (×1): not an answer: A generic term, not a named service.
+- closed-source software (×1): not an answer: A generic software category, not a hosting service.
+- collaborative development environment (×1): not an answer: A generic category, not a named service.
+- diff (×1): not an answer: A file comparison tool, not a hosting service.
+- disroot (×1): **to the Inbox** as Disroot (race): A privacy-focused community platform that offers Git repository hosting.
+- document.write (×1): not an answer: A JavaScript method, not a hosting service.
+- edit source (×1): not an answer: A generic action, not a named service.
+- expanding it (×1): not an answer: Not a named service or platform.
+- export restrictions (×1): not an answer: A legal or policy concept, not a hosting service.
+- forge (×1): not an answer: A generic term for code hosting platforms, not a specific named instance.
+- free content (×1): not an answer: A generic concept, not a hosting service.
+- free culture (×1): not an answer: A movement or concept, not a hosting service.
+- free software (×1): not an answer: A generic category, not a hosting service.
+- git.debian.org Debian specific (×1): the model's name 'git.debian.org' is **in the Inbox only: still rejected in play**: Debian's historical git hosting server, since superseded by Salsa.
+- git.kernel.org Official Kernel git repository (×1): the model's name 'git.kernel.org' is **in the Inbox only: still rejected in play**: The official host for Linux kernel git repositories.
+- gitweb (×1): **to the Inbox** as gitweb (race): A web interface for git repositories bundled with git, usable as a self-hosted platform.
+- gitweb fork (×1): **to the Inbox** (judge unsure) as gitweb fork (heisenbug): Unclear whether this names a specific fork of gitweb or is just a generic description.
+- gitweb.freedesktop.org (×1): **to the Inbox** as gitweb.freedesktop.org (heisenbug): The freedesktop.org gitweb instance that hosted git repositories for X.Org and related projects.
+- http://code.google.com/archive/ (×1): the model's name 'Google Code' is already in the bank: Google Code hosted Subversion, Mercurial and Git repositories until it shut down in 2016, and this URL is its archive.
+- http://git.postgresql.org/ (×1): **to the Inbox** as git.postgresql.org (race): The PostgreSQL project's own self-hosted git server for its repositories.
+- improve it (×1): not an answer: Not a git hosting service.
+- inline citations (×1): not an answer: Not a git hosting service.
+- integrated tickets (×1): not an answer: Not a git hosting service.
+- java.net (×1): **to the Inbox** (judge unsure) as java.net (leak): Java.net was a Java project hosting site with CVS and Subversion, and I cannot confirm it offered git hosting.
+- mailing lists (×1): not an answer: Not a git hosting service.
+- md (×1): not an answer: Not a git hosting service.
+- middleware (×1): not an answer: Not a git hosting service.
+- next 2. Popular Remotes (×1): not an answer: Page navigation text, not a service.
+- open source (×1): not an answer: Not a git hosting service.
+- open-source software (×1): not an answer: Not a git hosting service.
+- original research (×1): not an answer: Not a git hosting service.
+- pdf (×1): not an answer: Not a git hosting service.
+- previous 1. Remote Services (×1): not an answer: Page navigation text, not a service.
+- public alpha (×1): not an answer: Not a git hosting service.
+- relate (×1): not an answer: Not a git hosting service.
+- release management (×1): not an answer: Not a git hosting service.
+- repositories (×1): not an answer: A generic term, not a named service.
+- repositoryhosting.com (×1): **to the Inbox** (judge unsure) as repositoryhosting.com (race): I believe this was a Subversion and Git hosting site, but I cannot confirm it from memory.
+- salsa.debian.org (×1): **to the Inbox** as Salsa (leak): Debian's self-hosted GitLab instance for its git repositories.
+- savannah.nongnu.org (×1): the model's name 'GNU Savannah' is already in the bank: The GNU project's forge, which hosts git repositories.
+- server (×1): not an answer: Not a git hosting service.
+- source code (×1): not an answer: Not a git hosting service.
+- synthesis (×1): not an answer: Not a git hosting service.
+- talk page (×1): not an answer: A wiki discussion page, not a git hosting service.
+- verifiably mention (×1): not an answer: Fragment of text, not a named git hosting service.
+- verifying (×1): not an answer: A generic verb, not a named git hosting service.
+- version control (×1): not an answer: A general concept, not a named instance of a git host.
+- web pages (×1): not an answer: A generic term, not a git hosting service.
+- wiki (×1): not an answer: A generic category of website, not a named git hosting service.
+- zlib (×1): not an answer: A compression library, not a git hosting service.
+- ↑ "The Top 10 GitHub Alternatives" . 2023 (×1): not an answer: Citation text from a reference, not a named git hosting service.
+- ↑ a b "Awesome GitHub Alternatives (×1): not an answer: Citation text from a reference, not a named git hosting service.

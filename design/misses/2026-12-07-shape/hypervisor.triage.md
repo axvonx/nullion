@@ -1,0 +1,131 @@
+# Missed-guess triage: hypervisor.md (2026-12-07)
+
+## hypervisor · Name a hypervisor
+
+- Cooperative Linux (×1): already in the bank
+- User-mode Linux (×1): **in the Inbox only: still rejected in play until promoted**
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A string of letters, not a hypervisor.
+- ALGOL 68C (×1): not an answer: A programming language compiler, not a hypervisor.
+- ARINC 653 (×1): not an answer: An avionics partitioning specification, not hypervisor software.
+- Apache CloudStack (×1): not an answer: A cloud orchestration platform that manages hypervisors but is not one.
+- Container Linux (×1): not an answer: A Linux distribution for running containers, not a hypervisor.
+- DRBD (×1): not an answer: A replicated block storage device, not a hypervisor.
+- DSP/BIOS (×1): not an answer: A real-time kernel for TI DSPs, not a hypervisor.
+- Fast Virtual Disk (×1): not an answer: A virtual disk image format, not a hypervisor.
+- GFS2 (×1): not an answer: A cluster filesystem, not a hypervisor.
+- GNOME Boxes (×1): not an answer: A desktop front end for VMs that uses QEMU/libvirt rather than being a hypervisor.
+- Ganeti Web Manager (×1): not an answer: A web interface for managing Ganeti clusters, not a hypervisor.
+- HP 3000 (×1): not an answer: A hardware computer line, not a hypervisor.
+- IBM AS/400 (×1): not an answer: A hardware platform line, not hypervisor software.
+- IBM CP-40 (×1): **to the Inbox** as IBM CP-40 (race): The first version of IBM's CP/CMS, an early virtual machine monitor from 1967.
+- IBM M44/44X (×1): **to the Inbox** as IBM M44/44X (heisenbug): An IBM Research project from the 1960s that implemented virtual machines on a 7044.
+- IBM i (×1): not an answer: An operating system, not a hypervisor.
+- INTEGRITY (×1): the model's name 'INTEGRITY Multivisor' is already in the bank: Green Hills' separation hypervisor, built on the INTEGRITY RTOS family.
+- Install Arch Linux on WSL (×1): not an answer: A setup guide, not a hypervisor.
+- LPAR2RRD (×1): not an answer: A performance monitoring tool for IBM Power LPARs, not a hypervisor.
+- LXC (×1): not an answer: An OS-level container system, not a hypervisor.
+- Linux containerization (×1): not an answer: A general technique, not a named hypervisor.
+- Linux namespaces (×1): not an answer: A kernel isolation feature, not a hypervisor.
+- MUSIC/SP (×1): not an answer: A multi-user interactive operating system, not a hypervisor.
+- Paravirtualization (×1): not an answer: A virtualization technique, not a named hypervisor.
+- Physical-to-Virtual (×1): not an answer: A migration process, not a hypervisor.
+- Plan 9 (×1): not an answer: Plan 9 is an operating system, not a hypervisor.
+- Progress Chef (×1): not an answer: Chef is configuration-management software, not a hypervisor.
+- Proxmox/Install Arch Linux as a guest (×1): not an answer: This is an ArchWiki page title, not a hypervisor name.
+- QEMU/Advanced networking (×1): not an answer: This is an ArchWiki section title, not a hypervisor name.
+- QEMU/Troubleshooting (×1): not an answer: This is an ArchWiki section title, not a hypervisor name.
+- QVD (×1): not an answer: QVD is a virtual desktop infrastructure broker, not a hypervisor.
+- Red Hat (×1): not an answer: Red Hat is a company, not a hypervisor.
+- Red Hat Cluster Suite (×1): not an answer: Cluster management software, not a hypervisor.
+- Red Hat Gluster Storage (×1): not an answer: Storage software, not a hypervisor.
+- Red Hat Virtualization (×1): **to the Inbox** as Red Hat Virtualization (leak): Red Hat's KVM-based virtualization platform, a named hypervisor product (RHV).
+- S/360-40 (×1): not an answer: An IBM System/360 hardware model, not a hypervisor.
+- SCOPE Alliance (×1): not an answer: An industry standards group, not a hypervisor.
+- SDS 940 (×1): not an answer: A Scientific Data Systems computer, not a hypervisor.
+- SPARC T3 (×1): not an answer: A Sun/Oracle processor, not a hypervisor.
+- SPARC T4 (×1): not an answer: A Sun/Oracle processor, not a hypervisor.
+- SVISTA 2004 (×1): **to the Inbox** (judge unsure) as SVISTA 2004 (heisenbug): I don't recognise this as a known hypervisor, so it needs review.
+- Sun xVM (×1): **to the Inbox** as Sun xVM (race): Sun's virtualization suite, whose xVM Server used the Xen hypervisor.
+- Unix v6 (×1): not an answer: Unix Sixth Edition is an operating system, not a hypervisor.
+- Unix v7 (×1): not an answer: Unix Seventh Edition is an operating system, not a hypervisor.
+- VMware/Install Arch Linux as a guest (×1): not an answer: This is an ArchWiki page title, not a hypervisor name.
+- VirtualBox/Install Arch Linux as a guest (×1): not an answer: This is an ArchWiki page title, not a hypervisor name.
+- adding citations to reliable sources (×1): not an answer: This is a Wikipedia editing phrase, not a hypervisor.
+- backward compatibility (×1): not an answer: This is a general concept, not a named hypervisor.
+- bare-metal (×1): not an answer: This is a generic term for type 1 hypervisors, not a named one.
+- batch processing (×1): not an answer: This is a general computing concept, not a hypervisor.
+- by whom? (×1): not an answer: Page text, not a hypervisor.
+- citation needed (×1): not an answer: Wikipedia page text, not a hypervisor.
+- compat layer (×1): not an answer: Generic concept, not a named hypervisor or VMM.
+- computer (×1): not an answer: Generic term, not a hypervisor.
+- computer system (×1): not an answer: Generic term, not a hypervisor.
+- containers (×1): not an answer: Generic category of isolation technology, not a VMM.
+- dynamic address translation (×1): not an answer: Memory-management technique, not a hypervisor.
+- dynamic recompilation (×1): not an answer: Technique, not a named hypervisor.
+- embedded systems (×1): not an answer: Category of computers, not a hypervisor.
+- emulate (×1): not an answer: Verb, not a hypervisor.
+- emulator (×1): not an answer: Generic term, not a named hypervisor.
+- emulators (×1): not an answer: Generic plural, not a named hypervisor.
+- firmware (×1): not an answer: Software category, not a hypervisor.
+- full virtualization (×1): not an answer: Concept, not a named hypervisor.
+- hardware (×1): not an answer: Generic term, not a hypervisor.
+- hyperjacking (×1): not an answer: Attack type, not a hypervisor.
+- hypervisors (×1): not an answer: Generic plural, not a named instance.
+- illumos distributions (×1): not an answer: Group of OS distributions, not a named hypervisor.
+- improve it (×1): not an answer: Wikipedia page text, not a hypervisor.
+- improve this section (×1): not an answer: Wikipedia page text, not a hypervisor.
+- inline citations (×1): not an answer: Wikipedia page text, not a hypervisor.
+- kernel modules (×1): not an answer: Generic category, not a named hypervisor.
+- kernel-space (×1): not an answer: Memory-privilege concept, not a hypervisor.
+- logical partitioning (×1): not an answer: Generic concept, not a named hypervisor.
+- logical partitions (×1): not an answer: Generic concept, not a named hypervisor.
+- mainframe (×1): not an answer: A class of computer, not a hypervisor or VMM.
+- memory management unit (×1): not an answer: A hardware component, not a hypervisor or VMM.
+- memory protection (×1): not an answer: A general concept, not a named hypervisor or VMM.
+- microcontrollers (×1): not an answer: A class of chips, not a hypervisor or VMM.
+- microkernel (×1): not an answer: An OS kernel design, not a hypervisor or VMM.
+- more citations (×1): not an answer: Page text, not a hypervisor.
+- multiprocessor (×1): not an answer: A hardware architecture, not a hypervisor or VMM.
+- namespaces (×1): not an answer: A kernel isolation feature, not a hypervisor or VMM.
+- newspapers (×1): not an answer: Not a computing term.
+- open source (×1): not an answer: A licensing model, not a hypervisor or VMM.
+- open-source (×1): not an answer: A licensing model, not a hypervisor or VMM.
+- operating system (×1): not an answer: A general category of software, not a hypervisor or VMM.
+- operating system-level virtualization (×1): not an answer: A virtualization method (containers), not a named hypervisor or VMM.
+- operating systems (×1): not an answer: A general category of software, not a hypervisor or VMM.
+- original research (×1): not an answer: Wikipedia policy text, not a hypervisor.
+- page-translation-table (×1): not an answer: A memory-management data structure, not a hypervisor or VMM.
+- paravirtualization (×1): not an answer: A virtualization technique, not a named hypervisor or VMM.
+- paravirtualized (×1): not an answer: A virtualization technique adjective, not a named hypervisor or VMM.
+- partition (×1): not an answer: A generic disk or resource division, not a named hypervisor or VMM.
+- platform virtualization (×1): not an answer: A general concept, not a named hypervisor or VMM.
+- privileged mode (×1): not an answer: A CPU execution mode, not a hypervisor or VMM.
+- real-time (×1): not an answer: A general adjective, not a hypervisor or VMM.
+- real-time operating system (×1): not an answer: A class of OS, not a named hypervisor or VMM.
+- render farms (×1): not an answer: A compute cluster type, not a hypervisor or VMM.
+- rootkits (×1): not an answer: A class of malware, not a hypervisor or VMM.
+- self-booting disks (×1): not an answer: A disk type, not a hypervisor or virtual machine monitor.
+- server farms (×1): not an answer: A generic term for groups of servers, not a hypervisor.
+- set category (×1): not an answer: Wiki page-structure text, not a hypervisor.
+- software (×1): not an answer: A generic category, not a named hypervisor.
+- software packages (×1): not an answer: A generic concept, not a hypervisor.
+- subcategories (×1): not an answer: Wiki page-structure text, not a hypervisor.
+- synthesis (×1): not an answer: A generic term, not a hypervisor.
+- system call (×1): not an answer: An OS interface mechanism, not a hypervisor.
+- talk page (×1): not an answer: Wiki page text, not a hypervisor.
+- time-sharing (×1): not an answer: A scheduling concept, not a hypervisor.
+- topic categories (×1): not an answer: Wiki page-structure text, not a hypervisor.
+- user mode (×1): not an answer: A CPU privilege level, not a hypervisor.
+- user space (×1): not an answer: An OS memory region, not a hypervisor.
+- user-space (×1): not an answer: An OS memory region, not a hypervisor.
+- verifiably mention (×1): not an answer: Page text, not a hypervisor.
+- verifying (×1): not an answer: A generic verb, not a hypervisor.
+- virtual (×1): not an answer: An adjective, not a named hypervisor.
+- virtual appliances (×1): not an answer: Pre-built VM images, not a hypervisor.
+- virtual machine (×1): not an answer: A guest environment run by a hypervisor, not the hypervisor itself.
+- virtual machines (×1): not an answer: Guest environments run by a hypervisor, not hypervisors themselves.
+- virtual memory (×1): not an answer: A memory-management concept, not a hypervisor.
+- virtual operating platform (×1): not an answer: A generic phrase, not a named hypervisor.
+- virtualization (×1): not an answer: A general technique, not a named hypervisor.
+- x86 virtualization (×1): not an answer: A CPU feature class, not a named hypervisor.
+- z LPARs (×1): not an answer: Logical partitions on IBM Z, not a named hypervisor; PR/SM is the hypervisor.

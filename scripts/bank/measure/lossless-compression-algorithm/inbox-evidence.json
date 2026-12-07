@@ -1,0 +1,514 @@
+{
+ "BriefLZ": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "brieflz 1.3.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CSC": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "csc 2016-10-13",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Crush": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "crush 1.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Density": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "density 0.16.6",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Freeman chain code": [
+  {
+   "source": "batch-00.txt line 38",
+   "text": "Chain code",
+   "under": "Wikipedia Category:Lossless compression algorithms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 277",
+   "text": "Chain code",
+   "under": "Wikipedia Category:Data compression (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GLZA": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "glza 0.12",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Gipfeli": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "gipfeli 2016-08-16",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JPEG 2000": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lossless_compression",
+   "text": "JPEG 2000",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JPEG XL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lossless_compression",
+   "text": "JPEG XL",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JPEG XR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lossless_compression",
+   "text": "JPEG XR",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Kanzi": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "kanzi 2.5.3 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZ77": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lossless_compression",
+   "text": "Lempel-Ziv compression",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LZ77/LZSS": [
+  {
+   "source": "https://go-compression.github.io/algorithms/overview",
+   "text": "LZ77/LZSS",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZAV": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzav 5.17 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZFSE/LZVN": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzfse/lzvn 1.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZG": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzg 1.0.10",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZMA": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzlib 1.16",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1 2.10 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1A": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1a 2.10 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1B": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1b 2.10 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1C": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1c 2.10 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1F": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1f 2.10 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1X": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1x 2.10 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1Y": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1y 2.10 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO1Z": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo1z 2.10 -999",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZO2A": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzo2a 2.10 -999",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZRW1": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzrw 15-Jul-1991",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZSS": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "LZSSE": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzsse 2019-04-18",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZSSE2": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzsse2 2019-04-18 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZSSE4": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzsse4 2019-04-18 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZSSE4-Fast": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzsse4fast 2019-04-18",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZSSE8": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzsse8 2019-04-18 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "LZVN": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzvn 2017-05-22",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MPEG-4 SLS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Lossless_compression",
+   "text": "MPEG-4 SLS",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MemLZ": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "memlz 0.5 beta",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NRV2B": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "ucl_nrv2b 1.03 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NRV2D": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "ucl_nrv2d 1.03 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "NRV2E": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "ucl_nrv2e 1.03 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "OpenZL": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "openzl 0.3.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Pack200": [
+  {
+   "source": "https://www.iana.org/assignments/http-parameters/http-parameters.xhtml",
+   "text": "pack200-gzip",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SLZ": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "slz 1.4.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SLZ gzip": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "slz_gzip 1.3.1 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tamp": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "tamp 2.3.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tornado": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "tornado 0.6a",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "UCL": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "ucl 1.03",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Zling": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "zling 2018-10-12",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "bsc": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "bsc 3.3.12 -m0 -e1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "bzip3": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "bzip3 1.5.4",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "fast-lzma2": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "fast-lzma2 1.0.1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "gpucompact 1.1": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "gpucompact 1.1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "lzmat 1.01 v1.0": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "lzmat 1.01 v1.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mbrotli": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "mbrotli 0.5.2 -0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "misa77": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "misa77 0.6.0 --1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "misa77 0.9.0": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "misa77 0.9.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "mzstd 0.2.15": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "mzstd 0.2.15",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "wflz 2015-09-16": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "wflz 2015-09-16",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "wlz4/wlz4hc 1.3.0": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "wlz4/wlz4hc 1.3.0",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "x-compress": [
+  {
+   "source": "https://www.iana.org/assignments/http-parameters/http-parameters.xhtml",
+   "text": "x-compress",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "yalz77": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "yalz77 2022-07-06",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "yappy 2014-03-22": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "yappy 2014-03-22",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "zlib": [
+  {
+   "source": "https://www.iana.org/assignments/http-parameters/http-parameters.xhtml",
+   "text": "RFC 1950",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "zxc": [
+  {
+   "source": "https://github.com/inikep/lzbench",
+   "text": "zxc 0.14.1 -1",
+   "via": "authority-finds.py (lossless-compression-algorithm.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

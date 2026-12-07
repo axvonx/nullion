@@ -3,7 +3,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 > Any named gradient, cellular, spectral or other coherent noise function used to generate procedural content.
 
 ## Off-by-one
-- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise (auto)
+- Perlin noise | perlin | classic Perlin | improved Perlin | Original Perlin | Permutation-table hash noise | Perlin permutation-table noise | TYPE_PERLIN (auto)
 
 ## Works on my machine
 - OpenSimplex | OpenSimplex noise
@@ -13,8 +13,8 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - cellular noise | cellular | Cell Noise (auto)
 - gradient noise (auto)
 - Worley noise | worley | Voronoi noise | voronoi | Steven Worley noise | Worley noise (F1) | Worley F1 noise | Worley noise (F2) | Worley F2 noise | Worley noise (F2-F1) | Worley F2-F1 noise | Cellular texture basis | Cellular texture basis (Worley noise) (auto)
-- value noise | value | lattice value noise (auto)
-- simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise | Simplex noise 4D (auto)
+- value noise | value | lattice value noise | TYPE_VALUE (auto)
+- simplex noise | simplex | Ken Perlin simplex | webgl-noise | Ashima simplex noise | Simplex noise 4D | TYPE_SIMPLEX (auto)
 - Perlin-Worley noise (auto)
 - Inigo Quilez gradient noise (auto)
 
@@ -23,7 +23,7 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - wavelet noise (auto)
 - turbulence | turbulence noise (auto)
 - OpenSimplex2 (auto)
-- ridged multifractal | ridged | ridged noise | RidgedMulti (auto)
+- ridged multifractal | ridged | ridged noise | RidgedMulti | Heterogeneous terrain multifractal (auto)
 - diamond-square algorithm | diamond-square (auto)
 - ping-pong noise | pingpong (auto)
 - billow noise | billow (auto)
@@ -56,7 +56,6 @@ id: procedural-noise-function · domain: data-graphics-algorithms · status: app
 - Simplex noise (Gustavson) | Gustavson simplex noise (suggested: race)
 - PCG hash noise (suggested: heisenbug)
 - Inigo Quilez derivative noise (suggested: heisenbug)
-- Heterogeneous terrain multifractal (suggested: leak)
 - Matérn random field (suggested: heisenbug)
 - Smooth Voronoi noise (suggested: race)
 - Wavelet turbulence (suggested: race)

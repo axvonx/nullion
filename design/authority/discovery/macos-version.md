@@ -1,0 +1,16 @@
+# Authority discovery: macos-version (Name a macOS or classic Mac OS version)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/Classic_Mac_OS: head 32/37, bank 58/78, 1015 list items. Wikipedia article on the classic Mac OS, listing the releases from System 1 through System 7 and Mac OS 8 to Mac OS 9.2.2, plus cancelled projects
+  - new to the bank (examples): PowerPC, System 7 Mac OS 7, Calculator, Chooser, Drive Setup, DVD Player, Finder, Graphing Calculator, Keychain Access, PictureViewer, PowerTalk, QuickTime Player, Network Browser, Scrapbook, Sherlock, Software Update, Stickies, System Information, SimpleText, HyperCard
+- ★ candidate https://en.wikipedia.org/wiki/Mac_operating_systems: head 27/37, bank 38/78, 881 list items. Wikipedia overview of all Mac operating systems, both classic and macOS, including unreleased and cancelled ones such as Copland
+  - new to the bank (examples): System Software 2, System 7 / Mac OS 7.6, Comparison of operating systems, History of the graphical user interface, Mac, List of Mac software, Apple II Apple DOS, ProDOS, GS/OS, Apple III SOS, Lisa Lisa OS, MacWorks, Systems 2, History NeXTSTEP, OpenStep, Core Darwin XNU, 10.2 Jaguar, 10.3 Panther, 10.4 Tiger, 10.5 Leopard
+- ★ candidate https://en.wikipedia.org/wiki/MacOS_version_history: head 25/37, bank 36/78, 802 list items. Wikipedia list of every Mac OS X, OS X and macOS release, from the Kodiak public beta and Cheetah (10.0) through Tahoe (26), with version numbers, code names an
+  - new to the bank (examples): Version history, Transition to Intel processors, Transition to Apple silicon, Darwin, Cocoa, XNU, Server 1.0, App Store, Automator, Books, Calculator, Calendar, Contacts, Dashboard, Dictionary, FaceTime, Finder, Game Center, Grapher, iTunes
+- ★ candidate https://www.macworld.com/article/672681/list-of-all-macos-versions-including-the-latest-macos.html: head 20/37, bank 26/78, 141 list items. Maintained list of every macOS and Mac OS X version in order, with version numbers, names and release dates
+  - new to the bank (examples): MACBOOK, IPHONE, IPAD, APPLE WATCH, AIRPODS, SMART ANSWERS, MAGAZINE, HOT TOPICS, iPhone 18, Apple smart glasses, iPhone Air 2, 2027 iPad, Best Mac Antivirus, Best Mac VPN, Newsletters, News, Opinion, Deals, Rumors, How To
+- ★ candidate https://en.wikipedia.org/wiki/Template:MacOS_versions: head 19/37, bank 25/78, 53 list items. Wikipedia navbox that lists every macOS, OS X and Mac OS X version by name and number in one compact table
+  - new to the bank (examples): Release, Version, Darwin, Hera, ARM, macOS version history
+- ★ candidate https://techterms.com/help/macos_version_list: head 19/37, bank 22/78, 52 list items. Full list of Mac OS X and macOS versions, matching each version number to its code name
+  - new to the bank (examples): Quizzes, Help Center, Random Term, Theme Light Dark High Contrast Font Size 20 Reset, OS X 10.9 " Mavericks ", OS X 10.10 " Yosemite ", OS X 10.11 " El Capitan ", Skip to main content, Terms, Home, Per C, operating system, Browse Terms, © 2026 Sharpened Productions, Terms of Use, Privacy and Cookie Settings, About, Contact

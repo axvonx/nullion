@@ -150,3 +150,21 @@ Bit Flip:
 | links | done | 18 |
 | precision | done | 25 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:21 UTC (Sonnet; precision check 6/7; flagged (stayed in the Inbox): Predictive parser (The Wikipedia page for the term is Recursive descent parser, so it is an alias of recursive descent or LL(1) rather than a separate algorithm.))
+
+- Accepted into their suggested tiers as (auto), no source names them (6): Bounded-context parser, Canonical LR(1) parser, Left-corner chart parser, GLL, LR, Simple precedence parser.
+- Folded into an existing answer as an alias (1): LL -> LL parser.
+- Rejected to design/inbox-rejected/parsing-algorithm.md: 25.
+- Left for you in the Inbox: 8 (7 unsure, 1 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:27 UTC (Sonnet; precision check 2/3; flagged (stayed in the Inbox): Backtracking parser (Backtracking is a generic technique, not a distinct named parsing algorithm. The scope lists backtracking only as a sub-kind label and the source line is just the bare word 'backtracking'. The alias is a generic word.))
+
+- Accepted into their suggested tiers as (auto), no source names them (2): Predictive parser, ALL(*).
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/parsing-algorithm.md: 22.
+- Left for you in the Inbox: 13 (12 unsure, 1 titles to name, 0 clash with a tiered name).

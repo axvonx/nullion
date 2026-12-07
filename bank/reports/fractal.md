@@ -96,3 +96,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (22): Lakes of Wada, Sakarya attractor, Gingerbreadman map, Lozi attractor, Arneodo attractor, Newton-Leipnik attractor, Pickover attractor, Sprott-Linz attractor, Genesio-Tesi chaotic attractor, Phoenix fractal, Lambda fractal, Magnet fractal, Cesàro curve, Terdragon, McWorter's pentigree, Sierpiński arrowhead curve, Gosper island, Lebesgue curve, Jerusalem cube, Koch surface, Chua's attractor, Brownian motion trail.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/fractal.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

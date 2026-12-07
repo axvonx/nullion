@@ -1,0 +1,144 @@
+# Missed-guess triage: operating-system.md (2026-12-07)
+
+## operating-system · Name an operating system
+
+- Seventh Edition Unix (×1): already in the bank
+- Sixth Edition Unix (×1): already in the bank
+- 386BSD-0.0 (×1): the model's name '386BSD' is already in the bank: 386BSD 0.0 was Bill Jolitz's 1992 free BSD port to the 80386, a documented early open-source OS release.
+- 4.1BSD with BBN's TCP/IP Code (×1): **to the Inbox** as 4.1BSD with BBN TCP/IP (heisenbug): A documented 4.1BSD variant that incorporated BBN's TCP/IP implementation, described in BSD history references.
+- 4.3BSD from UWisc (×1): **to the Inbox** (judge unsure) as 4.3BSD from UWisc (heisenbug): I can't confirm a University of Wisconsin distribution of 4.3BSD with this name, so it needs review.
+- ALGOL (×1): not an answer: ALGOL is a programming language family, not an operating system.
+- ALU-USA-statement.pdf (×1): not an answer: This is a document filename, not an operating system.
+- APL (×1): not an answer: APL is a programming language, not an operating system.
+- About (×1): not an answer: This is website navigation text.
+- Acknowledgements (×1): not an answer: This is page text.
+- Actions (×1): not an answer: This is a generic UI label.
+- Addenda to 7th Edition (×1): not an answer: This is a documentation title, not an operating system.
+- AmigaOS-like (×1): not an answer: This is a vague description, not a named operating system.
+- Apple (×1): not an answer: Apple is a company, and its operating systems have specific names.
+- Arnold D. Robbins (×1): not an answer: This is a person's name, not an operating system.
+- BBN V6 with TCP/IP (×1): **to the Inbox** as BBN V6 with TCP/IP (heisenbug): BBN distributed a Unix Version 6 variant with TCP/IP networking, documented in early Unix and ARPANET histories.
+- Blog (×1): not an answer: This is website navigation text.
+- Build with Copilot (×1): not an answer: This is marketing page text.
+- Business insights (×1): not an answer: This is marketing page text.
+- By Industry Healthcare (×1): not an answer: This is website navigation text.
+- C++ (×1): not an answer: C++ is a programming language, not an operating system.
+- Caldera-license.pdf (×1): not an answer: This is a document filename, not an operating system.
+- Code (×1): not an answer: This is a generic word, not an operating system.
+- Computer History Museum (×1): not an answer: This is an institution, not an operating system.
+- Contact (×1): not an answer: This is website navigation text.
+- Customer Stories (×1): not an answer: This is marketing page text.
+- Customer support (×1): not an answer: This is website navigation text.
+- Customize Copilot (×1): not an answer: A GitHub feature, not an operating system.
+- DOS-like (×1): not an answer: A description of a family, not a named operating system.
+- Developer articles (×1): not an answer: Page text, not an operating system.
+- Docs (×1): not an answer: Page text, not an operating system.
+- EXEC 8 /OS 1100/ OS 2200 (×1): the model's name 'EXEC 8' is already in the bank: Univac/Unisys mainframe operating systems, the EXEC 8 line later known as OS 1100 and OS 2200.
+- Eighth Edition Unix (×1): **to the Inbox** as Research Unix 8th Edition (race): Eighth Edition of Bell Labs' Research Unix.
+- Epoch (×1): **to the Inbox** (judge unsure) as Epoch (heisenbug): I do not recognise this as a named operating system.
+- Events & webinars (×1): not an answer: Page text, not an operating system.
+- Explore Trending repos (×1): not an answer: Page text, not an operating system.
+- FORTRAN (×1): not an answer: A programming language, not an operating system.
+- Fault-tolerant control systems (×1): not an answer: A description of a class of systems, not a named operating system.
+- Fifth Edition Unix (×1): **to the Inbox** as Research Unix 5th Edition (race): Fifth Edition of Bell Labs' Research Unix.
+- Financial services (×1): not an answer: Not an operating system.
+- First Edition Unix (×1): **to the Inbox** as Research Unix 1st Edition (race): First Edition of Bell Labs' Research Unix.
+- Fourth Edition Unix (×1): **to the Inbox** as Research Unix 4th Edition (race): Fourth Edition of Bell Labs' Research Unix.
+- FreeBSD Git repository (×1): not an answer: A repository location, not an operating system name.
+- GM OS & GM-NAA I/O (×1): the model's name 'GM-NAA I/O' is already in the bank: Historical operating system for IBM 704/709 machines, built by General Motors and North American Aviation.
+- General purpose timesharing (×1): not an answer: A description of a style of operating system, not a named one.
+- Git (×1): not an answer: A version control system, not an operating system.
+- GitHub account settings (×1): not an answer: Page text, not an operating system.
+- HTML (×1): not an answer: A markup language, not an operating system.
+- Interdata 7/32 Port (×1): **to the Inbox** as Interdata 7/32 Unix (heisenbug): A historical Unix port to the Interdata 7/32 minicomputer.
+- Large general purpose mainframe operating systems (×1): not an answer: A description of a category, not a named operating system.
+- License (×1): not an answer: Not an operating system.
+- List of Unix commands (×1): not an answer: Page text, not an operating system.
+- List of Unix daemons (×1): not an answer: A Wikipedia list page about daemons, not an operating system.
+- List of Unix systems (×1): not an answer: A Wikipedia list page, not an operating system.
+- Microsoft (×1): not an answer: A company, not an operating system.
+- Miscellaneous special purpose systems (×1): not an answer: A generic section heading, not a named system.
+- Name (×1): not an answer: A form label, not an operating system.
+- Net2 (×1): **to the Inbox** as Net/2 (leak): Net/2 was a 1991 BSD Unix release, the basis of 386BSD.
+- Ninth Edition Unix (×1): **to the Inbox** as Ninth Edition Unix (race): Bell Labs Research Unix 9th Edition, a real historical Unix release.
+- OEM DR-DOS 7.04-7.05 (×1): the model's name 'DR-DOS' is already in the bank: DR-DOS 7.04 and 7.05 are real historical versions of the DR-DOS operating system.
+- OSEK-compliant (×1): not an answer: A conformance description; OSEK/VDX is a specification, not a named operating system.
+- OpenSolaris build 135 (×1): the model's name 'OpenSolaris' is already in the bank: OpenSolaris was a real operating system, and build 135 was one of its releases.
+- Others (×1): not an answer: A generic catch-all label, not an operating system.
+- PDP-11 3+2 (×1): **to the Inbox** (judge unsure) as PDP-11 3+2 (heisenbug): PDP-11 is a computer, and I cannot identify what "3+2" refers to.
+- PWB/UNIX 1.0 (×1): the model's name 'PWB/UNIX' is already in the bank: Programmer's Workbench UNIX was a real Bell Labs Unix variant, version 1.0.
+- Perl (×1): not an answer: A programming language, not an operating system.
+- Personal operating systems (×1): not an answer: A generic category phrase, not a named system.
+- Please see here for the issue tracker (×1): not an answer: Page text, not an operating system.
+- Pricing (×1): not an answer: Page navigation text, not an operating system.
+- Privacy (×1): not an answer: Page navigation text, not an operating system.
+- RSX/VMS-like (×1): not an answer: A comparison description, not a named operating system.
+- Readme (×1): not an answer: A file name, not an operating system.
+- Reload (×1): not an answer: A browser or UI action, not an operating system.
+- Report repository (×1): not an answer: Page text, not an operating system.
+- Second Edition Unix (×1): **to the Inbox** as Second Edition Unix (race): Bell Labs Research Unix 2nd Edition, a real historical Unix release.
+- Security and quality (×1): not an answer: Page text, not an operating system.
+- See all industries (×1): not an answer: Page navigation text, not an operating system.
+- Sign up (×1): not an answer: A web page UI label, not an operating system.
+- Single-application control programs (×1): not an answer: A descriptive phrase from page text, not a named operating system.
+- Small and medium teams (×1): not an answer: Page text with no connection to an operating system.
+- Software Preservation Group (×1): not an answer: An organisation, not an operating system.
+- Status (×1): not an answer: A generic UI word, not an operating system.
+- Sudo (×1): not an answer: A privilege-escalation command, not an operating system.
+- Sun's Release of NFS v2 (×1): not an answer: NFS is a network file protocol, not an operating system.
+- Tags (×1): not an answer: A generic UI word, not an operating system.
+- Tenth Edition Unix (×1): **to the Inbox** as Tenth Edition Unix (race): Bell Labs Research Unix 10th Edition, a real historical Unix release.
+- Terms (×1): not an answer: A generic page link label, not an operating system.
+- The 'nsys' Kernel (×1): **to the Inbox** (judge unsure) as nsys kernel (heisenbug): I do not recognise a kernel by this name, so a reviewer should check it.
+- The Net/2 Distribution (×1): the model's name 'Net/2' is **in the Inbox only: still rejected in play**: Net/2 was a 1991 BSD Unix distribution released by Berkeley's CSRG.
+- Third Edition Unix (×1): **to the Inbox** as Third Edition Unix (race): Bell Labs Research Unix 3rd Edition, a real historical Unix release.
+- UNIX Program Generic Issue 3 (×1): **to the Inbox** (judge unsure) as UNIX Program Generic Issue 3 (heisenbug): I do not recognise this as an operating system, so a reviewer should check it.
+- Unix 32/V Report (×1): the model's name 'Unix 32/V' is already in the bank: Unix 32/V was Bell Labs' 1978 port of Unix to the VAX, and the report describes it.
+- Unix-like (×1): not an answer: A category of systems, not a named instance.
+- V7M 2.1 (×1): **to the Inbox** as V7M (heisenbug): V7M is a Version 7 Unix port for 16-bit microcomputers.
+- bell-labs (×1): not an answer: The name of an organisation, not an operating system.
+- berkeley (×1): not an answer: A place name, and too vague to identify a specific operating system.
+- capability-based (×1): not an answer: A design category, not a named operating system.
+- cd to the repo directory (×1): not an answer: A shell instruction, not an operating system.
+- citation needed (×1): not an answer: A wiki maintenance tag, not an operating system.
+- contribute here (×1): not an answer: A page link phrase, not an operating system.
+- ctcompare (×1): not an answer: A function name (constant-time compare), not an operating system.
+- doi:10.1145/3196398.3196476 (×1): not an answer: A DOI identifier for a paper, not an operating system.
+- dskres.s (×1): not an answer: A source file name from the Unix history repository, not an operating system.
+- dsksav.s (×1): not an answer: A source file name from the Unix history repository, not an operating system.
+- dspinellis (×1): not an answer: The GitHub handle of Diomidis Spinellis, a person rather than an operating system.
+- evolution (×1): not an answer: GNOME Evolution is an email and PIM client, not an operating system.
+- files that map file paths to authors (×1): not an answer: A description of a data file, not a named operating system.
+- here (×1): not an answer: A filler word, not an operating system.
+- http://dx.doi.org/10.1109/TSE.2019.2892149 (×1): not an answer: A DOI link to a research paper, not an operating system.
+- http://www.mcjones.org/dustydecks/ (×1): not an answer: A website about early computing history, not an operating system.
+- https://github.com/dspinellis/unix-history-make (×1): not an answer: A GitHub repository of build tooling for Unix history, not an operating system.
+- hybrid kernel (×1): not an answer: A kernel architecture category, not a named operating system or kernel.
+- in these files (×1): not an answer: A phrase, not an operating system.
+- iriver clix (×1): not an answer: A portable media player device, not an operating system.
+- macro assembler (×1): not an answer: A type of programming tool, not an operating system.
+- maksys.s (×1): not an answer: A source file name from the Unix history repository, not an operating system.
+- managed code (×1): not an answer: A programming concept, not an operating system.
+- memory safety (×1): not an answer: A programming property, not an operating system.
+- mini-supercomputers (×1): not an answer: A class of hardware, not an operating system.
+- multilevel security (×1): not an answer: A security model category, not a named operating system.
+- open source (×1): not an answer: A licensing and development model, not an operating system.
+- operating system (×1): not an answer: The generic category itself, not a named instance.
+- operating systems (×1): not an answer: The generic category in plural, not a named instance.
+- paul@mcjones.org (×1): not an answer: An email address, not an operating system.
+- real-time operating system (×1): not an answer: A category of operating system, not a named instance.
+- releases.md (×1): not an answer: A documentation file name, not an operating system.
+- scope.cas (×1): not an answer: A file name, not an operating system.
+- snapshot (×1): not an answer: A snapshot is a generic storage or backup concept, not an operating system or kernel.
+- the 386BSD patchkit, (×1): **to the Inbox** (judge unsure) as 386BSD patchkit (heisenbug): A patch collection for the 386BSD OS, so it may or may not count as a named OS instance.
+- the CSRG SCCS history, (×1): not an answer: It is a source-history archive of BSD code, not an operating system or kernel itself.
+- this link (×1): not an answer: This is page text, not an operating system.
+- this page (×1): not an answer: This is page text, not an operating system.
+- trysys.s (×1): not an answer: This is an assembly source file name, not an operating system.
+- two releases of 386BSD, (×1): not an answer: This describes multiple releases rather than naming a single operating system.
+- type safety (×1): not an answer: This is a programming language concept, not an operating system.
+- unix-history-make (×1): not an answer: This is a build tool for a Unix history repository, not an operating system.
+- unix-history-repo (×1): not an answer: This is a git repository of historical Unix source code, not an operating system itself.
+- virtual machine (×1): not an answer: This is a general concept for emulated computers, not a named operating system.
+- virtual memory (×1): not an answer: This is a memory management concept, not an operating system.
+- ← Sitemap (×1): not an answer: This is page navigation text, not an operating system.

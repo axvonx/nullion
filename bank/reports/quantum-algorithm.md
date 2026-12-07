@@ -199,3 +199,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/quantum-algorithm.md: 0.
 - Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:10 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (18): Hidden shift algorithm, Adiabatic quantum computation, Boson Sampling, DQC1, Element distinctness, HOMFLY polynomial estimation, Hadamard test, Hamiltonian simulation, Hidden linear function problem, Hidden matching, Hidden subgroup problem, Jones polynomial approximation, QGAN, Quantum walk, Solovay–Kitaev algorithm, Swap test, Triangle finding algorithm, Quantum Convolutional Neural Network.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/quantum-algorithm.md: 0.
+- Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 8/8)
+
+- Accepted into their suggested tiers as (auto), no source names them (8): Adiabatic quantum optimization, Hidden shift problem, Quantum Gradient Estimation, Linear Combination of Unitaries (LCU), Quantum Imaginary-Time Evolution, Quantum Semi-Definite Programming, Quantum Singular-Value Decomposition, Grochow-Qiao group isomorphism algorithm.
+- Folded into an existing answer as an alias (1): Trotterized Hamiltonian simulation -> Trotter-based simulation.
+- Rejected to design/inbox-rejected/quantum-algorithm.md: 26.
+- Left for you in the Inbox: 17 (17 unsure, 0 titles to name, 0 clash with a tiered name).

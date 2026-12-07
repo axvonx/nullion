@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://static.crates.io/db-dump.tar.gz",
+   "why": "The official crates.io database dump, rebuilt every 24 hours. Its crates.csv file lists every published crate name. versions.csv adds each crate's versions."
+  },
+  {
+   "url": "https://crates.io/data-access",
+   "why": "The official crates.io page on bulk data access. It describes the database dump and the sparse or git index, the supported ways to list every crate."
+  },
+  {
+   "url": "https://github.com/rust-lang/crates.io-index",
+   "why": "The official registry index. It holds one file per crate, named after the crate, so a directory walk lists every crate on crates.io."
+  },
+  {
+   "url": "https://crates.io/api/v1/crates?page=1&per_page=100&sort=alphabetical",
+   "why": "The paginated crates.io API. It returns crate names as JSON in alphabetical order, so a script can walk it to the end. The registry asks crawlers to limit request rates."
+  },
+  {
+   "url": "https://crates.io/crates?sort=alphabetical",
+   "why": "The paginated web list of all crates on crates.io, browsable in alphabetical order."
+  },
+  {
+   "url": "https://github.com/dtolnay/db-dump",
+   "why": "A library for parsing the crates.io dump, including the crates table of all crate names. Useful for a harvest script."
+  }
+ ]
+}

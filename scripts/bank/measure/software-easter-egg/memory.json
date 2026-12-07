@@ -1,0 +1,395 @@
+{
+ "subkinds": [
+  {
+   "name": "Game secrets",
+   "answers": [
+    {
+     "name": "Adventure's secret room",
+     "aliases": [
+      "Adventure Atari",
+      "Warren Robinett room",
+      "Adventure secret room"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Super Mario Bros. warp zone",
+     "aliases": [
+      "Mario warp zone",
+      "warp zones"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Doom II secret level Grosse",
+     "aliases": [
+      "Grosse",
+      "Doom 2 Grosse level"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Doom id Software developer room",
+     "aliases": [
+      "id Software room",
+      "Doom developer room"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Warcraft III hidden jokes",
+     "aliases": [
+      "Warcraft 3 hidden jokes",
+      "Warcraft III Easter eggs"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Easter egg (media)",
+     "path": "",
+     "why": "video game and media eggs"
+    },
+    {
+     "kind": "local",
+     "ref": "src/chocolate-doom",
+     "path": "",
+     "why": "Doom engine source tree"
+    },
+    {
+     "kind": "local",
+     "ref": "src/quake",
+     "path": "",
+     "why": "id Software game source tree"
+    }
+   ]
+  },
+  {
+   "subkind": "Office and desktop application eggs",
+   "name": "Office and desktop application eggs",
+   "answers": [
+    {
+     "name": "Excel 97 flight simulator",
+     "aliases": [
+      "Excel flight simulator",
+      "Excel 97 easter egg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Word 97 Pinball",
+     "aliases": [
+      "Word pinball",
+      "Word 97 pinball game"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Excel 95 Hall of Tortured Souls",
+     "aliases": [
+      "Hall of Tortured Souls",
+      "Excel Hall of Tortured Souls"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Photoshop hidden splash screens",
+     "aliases": [
+      "Photoshop splash screens",
+      "Photoshop easter egg"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Easter egg",
+     "path": "",
+     "why": "general software eggs"
+    },
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Easter_egg_(media)",
+     "path": "",
+     "why": "overview of software and media eggs"
+    }
+   ]
+  },
+  {
+   "subkind": "Operating system eggs",
+   "name": "Operating system eggs",
+   "answers": [
+    {
+     "name": "Android version Easter egg",
+     "aliases": [
+      "Android Easter egg",
+      "Android version easter egg"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Android Nougat Neko",
+     "aliases": [
+      "Nougat Neko",
+      "Android 7 Neko"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Android Lollipop Flappy Bird clone",
+     "aliases": [
+      "Android Lollipop Flappy Bird",
+      "Flappy Bird Android Lollipop"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Windows 3.1 developer credits",
+     "aliases": [
+      "Windows 3.1 credits",
+      "Windows 3.1 Easter egg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Windows 98 hidden developer credits",
+     "aliases": [
+      "Windows 98 developer credits",
+      "Windows 98 Easter egg"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Mac Finder Macintosh Classic Easter eggs",
+     "aliases": [
+      "Finder Easter eggs",
+      "Macintosh Classic Finder egg"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Android_version_history",
+     "path": "",
+     "why": "lists Android version eggs by release"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Easter egg",
+     "path": "",
+     "why": "general OS eggs"
+    }
+   ]
+  },
+  {
+   "subkind": "Command-line and developer tool eggs",
+   "name": "Command-line and developer tool eggs",
+   "answers": [
+    {
+     "name": "apt-get moo",
+     "aliases": [
+      "apt moo",
+      "apt-get easter egg"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Emacs M-x tetris",
+     "aliases": [
+      "M-x tetris",
+      "Emacs tetris"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Emacs M-x doctor",
+     "aliases": [
+      "M-x doctor",
+      "Emacs doctor"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Debian aptitude moo",
+     "aliases": [
+      "aptitude moo",
+      "aptitude cow"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Emacs M-x dunnet",
+     "aliases": [
+      "M-x dunnet",
+      "Emacs dunnet"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Emacs M-x snake",
+     "aliases": [
+      "M-x snake",
+      "Emacs snake"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Emacs M-x dissociated-press",
+     "aliases": [
+      "M-x dissociated-press",
+      "Emacs dissociated press"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Emacs M-x hanoi",
+     "aliases": [
+      "M-x hanoi",
+      "Emacs hanoi"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Emacs M-x yow",
+     "aliases": [
+      "M-x yow",
+      "Emacs yow"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "github",
+     "ref": "emacs-mirror/emacs",
+     "path": "lisp/play",
+     "why": "Emacs games and jokes"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Easter egg",
+     "path": "",
+     "why": "general tool eggs"
+    }
+   ]
+  },
+  {
+   "subkind": "Web and browser eggs",
+   "name": "Web and browser eggs",
+   "answers": [
+    {
+     "name": "Chrome Dino",
+     "aliases": [
+      "Chrome dinosaur game",
+      "T-Rex runner",
+      "Dino game"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "do a barrel roll",
+     "aliases": [
+      "Google barrel roll",
+      "barrel roll"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Google Zerg Rush",
+     "aliases": [
+      "Zerg Rush",
+      "Google Zerg"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Atari Breakout Google search",
+     "aliases": [
+      "Google Breakout",
+      "Atari Breakout Google"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Google askew",
+     "aliases": [
+      "askew search",
+      "Google search askew"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Firefox about:mozilla",
+     "aliases": [
+      "about:mozilla",
+      "Firefox mozilla page"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Netscape about:mozilla",
+     "aliases": [
+      "about:mozilla Netscape",
+      "Netscape mozilla"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Firefox about:robots",
+     "aliases": [
+      "about:robots",
+      "Firefox robots page"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Easter_egg_(media)",
+     "path": "",
+     "why": "web and browser egg overview"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Easter egg",
+     "path": "",
+     "why": "general web eggs"
+    }
+   ]
+  },
+  {
+   "subkind": "Konami Code eggs",
+   "name": "Konami Code eggs",
+   "answers": [
+    {
+     "name": "Konami Code",
+     "aliases": [
+      "Konami code",
+      "up up down down"
+     ],
+     "depth": "off-by-one"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "url",
+     "ref": "https://en.wikipedia.org/wiki/Konami_Code",
+     "path": "",
+     "why": "describes the Konami Code and its uses in apps and sites"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Easter egg (media)",
+     "path": "",
+     "why": "media eggs that use the code"
+    }
+   ]
+  }
+ ]
+}

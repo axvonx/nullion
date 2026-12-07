@@ -3,50 +3,92 @@
   {
    "name": "Sargon",
    "aliases": [
-    "Sargon II",
-    "Sargon V"
+    "Sargon II"
    ],
    "judge": "race",
    "evidence": "Sargon II (video game) (Wikipedia Category:Chess software (article titles))"
   },
   {
-   "name": "Chessmaster",
-   "aliases": [
-    "The Chessmaster",
-    "Chessmaster 2000",
-    "Chessmaster 3000",
-    "Chessmaster 4000 Turbo",
-    "Chessmaster 5000",
-    "Chessmaster 6000",
-    "Chessmaster 7000",
-    "Chessmaster 8000",
-    "Chessmaster 9000",
-    "The Fidelity Chessmaster 2100"
-   ],
+   "name": "Pocket Fritz",
+   "aliases": [],
    "judge": "race",
-   "evidence": "Chessmaster 10th Edition (Wikipedia Category:Chess software (article titles))"
+   "evidence": "Pocket Fritz (Wikipedia Category:Chess software (article titles))"
   },
   {
-   "name": "Fritz",
-   "aliases": [
-    "X3D Fritz"
-   ],
-   "judge": "off-by-one",
-   "evidence": "Fritz and Chesster (Wikipedia Category:Chess software (article titles))"
-  },
-  {
-   "name": "Chesmac",
+   "name": "Chess (Dietrich Prinz)",
    "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Chesmac (Wikipedia Category:Chess software (article titles))"
+   "evidence": "Chess (Dietrich Prinz) (Wikipedia Category:Chess software (article titles))"
   },
   {
-   "name": "Prinz's program",
+   "name": "Belle",
    "aliases": [
-    "Chess (Dietrich Prinz)"
+    "Belle (chess machine)"
    ],
+   "judge": "leak",
+   "evidence": "Belle (chess machine) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "ChipTest",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "ChipTest (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Cray Blitz",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Cray Blitz (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Deep Blue",
+   "aliases": [
+    "Deep Blue (chess computer)"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Deep Blue (chess computer) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Deep Thought",
+   "aliases": [
+    "Deep Thought (chess computer)"
+   ],
+   "judge": "race",
+   "evidence": "Deep Thought (chess computer) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Hydra",
+   "aliases": [
+    "Hydra (chess)"
+   ],
+   "judge": "race",
+   "evidence": "Hydra (chess) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Mephisto",
+   "aliases": [
+    "Mephisto (chess computer)"
+   ],
+   "judge": "race",
+   "evidence": "Mephisto (chess computer) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "ChessMachine",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Belle (chess machine) (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Brains in Bahrain",
+   "aliases": [],
    "judge": "heisenbug",
-   "evidence": "Chess (Dietrich Prinz) (Wikipedia Category:Chess software (article titles))"
+   "evidence": "Brains in Bahrain (Wikipedia Category:Computer chess (article titles))"
+  },
+  {
+   "name": "Nolot",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Nolot (Wikipedia Category:Computer chess (article titles))"
   }
  ]
 }

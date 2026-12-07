@@ -1,0 +1,407 @@
+# Missed-guess triage: display-technology.md (2026-12-06)
+
+## display-technology · Name a display technology
+
+- 0XhtwBpMtA8C (×1): not an answer: Random string, not a display technology.
+- 16K resolution (×1): not an answer: A resolution, which is excluded.
+- 32K resolution (×1): not an answer: A resolution, which is excluded.
+- 3D display (×1): not an answer: A generic product category rather than a specific image-making technology.
+- 3D lookup table (×1): not an answer: A color-processing data structure, not a display technology.
+- 3D television (×1): not an answer: A product category, not a specific image-making technology.
+- 4K resolution (×1): not an answer: A resolution, which is excluded.
+- 5K resolution (×1): not an answer: A resolution, which is excluded.
+- 960H (×1): not an answer: A CCTV video format, not a display technology.
+- ALiS (×1): **to the Inbox** as ALiS (heisenbug): Alternate Lighting of Surfaces, a Fujitsu plasma panel structure.
+- AMOLED display (×1): the model's name 'AMOLED' is already in the bank: Active-matrix OLED, a real OLED display technology.
+- Active matrix (×1): **to the Inbox** as Active matrix (leak): Active-matrix addressing, the TFT scheme used in LCD and OLED panels.
+- Active-Matrix Organic light-emitting diode (×1): the model's name 'AMOLED' is already in the bank: Full name of AMOLED, a real OLED display technology.
+- Addressing modes (×1): not an answer: A generic concept, not a specific display technology.
+- After Dark (×1): not an answer: A screen saver software product, not a display technology.
+- Alternate lighting of surfaces (×1): the model's name 'ALiS' is **in the Inbox only: still rejected in play**: Expansion of ALiS, a Fujitsu plasma panel structure.
+- Always-on display (×1): not an answer: A display mode feature, not an image-making technology.
+- Amate Trema micrantha (×1): not an answer: A plant name, not a display technology.
+- Analog display connectors (×1): not an answer: Connector standards are excluded.
+- Andotrope (×1): not an answer: Not a recognized display technology.
+- Animal skin Parchment (×1): not an answer: A writing medium, not a display technology.
+- Aperture grille (×1): **to the Inbox** as Aperture grille (leak): The shadow-mask alternative used in Trinitron CRT displays.
+- Archived (×1): not an answer: Not a display technology.
+- Aspect ratio (×1): not an answer: A panel dimension property, which is excluded.
+- Audification (×1): not an answer: A sonification technique, not a display technology.
+- Audio and video interfaces and connectors (×1): not an answer: These are connector and interface standards, not image-making display technologies.
+- Auditory displays (×1): not an answer: Auditory displays present sound, not images.
+- Autostereoscopy (×1): **to the Inbox** as Autostereoscopic display (leak): Glasses-free 3D display technique that produces images via parallax optics, though it is a broad class rather than a single product.
+- Bamboo and wooden slips (×1): not an answer: A historical writing medium, not a display technology.
+- Bas-relief (×1): not an answer: A sculptural technique, not a display technology.
+- Billboards (×1): not an answer: A display medium or sign format, not a named display technology.
+- Birch bark (×1): not an answer: A natural writing material, not a display technology.
+- Black Widow (×1): not an answer: A Marvel character and spider name, not a display technology.
+- Black level (×1): not an answer: A display calibration setting, not a technology.
+- Blue Phase (×1): the model's name 'Blue Phase mode LCD' is already in the bank: A real liquid-crystal display mode, though it is obscure.
+- Blue only mode (×1): not an answer: Not a recognised named display technology.
+- Book Codex (×1): not an answer: A writing and book format, not a display technology.
+- Borassus (×1): not an answer: A palm genus, not a display technology.
+- Broadcast reference monitor (×1): not an answer: A product class for calibrated monitors, not a named image-making technology.
+- Broussonetia papyrifera (×1): not an answer: The paper mulberry plant, used for paper, not a display technology.
+- Burst dimming (×1): not an answer: A backlight dimming technique, not a named display technology.
+- CEA-861 (×1): not an answer: A video signalling standard, which the prompt excludes.
+- CRT front projection (×1): **to the Inbox** as CRT projector (race): Projectors that form images with cathode-ray tubes are a real display technology, though uncommon.
+- Carbon nanotubes (×1): **to the Inbox** as Carbon nanotube field-emission display (race): Carbon nanotubes are used as electron emitters in real field-emission displays, though this is a niche answer.
+- Carrier objects (×1): not an answer: A steganography or data term, not a display technology.
+- CastAR (×1): not an answer: A named AR headset product, not a display technology as such.
+- Cathode-ray tube display (×1): the model's name 'Cathode-ray tube' is already in the bank: CRT is the classic display technology and the most obvious answer.
+- Cathode-ray tubes (×1): the model's name 'Cathode-ray tube' is already in the bank: CRT is the classic display technology and the most obvious answer.
+- China Girl (×1): not an answer: A test image and song reference, not a display technology.
+- Choosing an IT device (×1): not an answer: A procurement topic, not a display technology.
+- Chroma dots (×1): not an answer: Not a named display technology; it is a generic phrase about colour phosphor dots.
+- Clay tablet (×1): not an answer: A writing medium from antiquity, not a display.
+- Color Light Output (×1): not an answer: A luminance measurement metric, not a display technology.
+- Color emission and control (×1): not an answer: Not a named display technology.
+- Color television (×1): not an answer: A broadcast category of TV, not a specific image-making technology.
+- Comparison of CRT (×1): not an answer: Not a technology; it is a malformed reference to a comparison article.
+- Comparison of display technology (×1): not an answer: A Wikipedia comparison article title, not a technology.
+- Computer monitor (×1): not an answer: A product category, not an image-making technology.
+- Computer-generated holography (×1): **to the Inbox** as Computer-generated holography (race): A real technique for computing holograms that drives holographic displays.
+- Control display unit (×1): not an answer: An aircraft cockpit hardware unit, not a display technology.
+- Corypha umbraculifera (×1): not an answer: The talipot palm, a plant.
+- Cross-cockpit collimated display (×1): not an answer: An aircraft display arrangement, not a distinct image-making technology.
+- Current generation (×1): not an answer: Not a technology.
+- Curved screen (×1): not an answer: A form factor, not an image-making technology.
+- Cyperus papyrus (×1): not an answer: The papyrus plant.
+- Dark mode (×1): not an answer: A software UI theme, not a display technology.
+- Destination sign (×1): not an answer: A signage product type, not a display technology.
+- Dial (×1): not an answer: A control or indicator, not a display technology.
+- Digital Light Processing display (×1): the model's name 'DLP' is already in the bank: DLP is a real projection and display technology based on Texas Instruments DMD chips.
+- Digital display connectors (×1): not an answer: Connector standards are explicitly out of scope.
+- Digital imaging (×1): not an answer: A broad imaging field, not a display technology.
+- Digital microshutter display (×1): **to the Inbox** as Digital Microshutter Display (heisenbug): A real MEMS shutter-based display technology from Pixtronix (later Qualcomm).
+- Digital paper (×1): **to the Inbox** as Digital paper (race): A common alias for electronic paper (e-paper), a reflective display technology.
+- Direct view display (×1): not an answer: A broad category of display, not a specific technology.
+- Display Reparatur (×1): not an answer: German for display repair, not a technology.
+- Display Technologies (×1): not an answer: A generic plural category, not a named display technology.
+- Display addressing scheme (×1): not an answer: A generic description of how pixels are driven, not a named technology.
+- Display aspect ratio (×1): not an answer: A panel dimension property, which the prompt excludes.
+- Display capabilities (×1): not an answer: A generic term for a display's features, not a technology.
+- Display contrast (×1): not an answer: A performance metric, not a technology used to make an image.
+- Display devices (×1): not an answer: A generic category of hardware, not a named technology.
+- Display lag (×1): not an answer: A latency measure, not a display technology.
+- Display modes of observation (×1): not an answer: A vague phrase with no named technology behind it.
+- Display resolution (×1): not an answer: Resolutions are excluded by the prompt.
+- Display size (×1): not an answer: Panel sizes are excluded by the prompt.
+- Display tech ­ nology (×1): not an answer: A split spelling of the generic phrase, not a named technology.
+- Display technology (×1): not an answer: The generic category itself, not a named instance.
+- Display technology companies (×1): not an answer: Companies are not technologies.
+- DisplayID (×1): not an answer: A VESA data and connector standard, which the prompt excludes.
+- Dots per inch (×1): not an answer: A resolution measure, which the prompt excludes.
+- Driving modes (×1): not an answer: A vague term for addressing schemes, not a named technology.
+- Dual input (×1): not an answer: A connector or input configuration, not a display technology.
+- EBeam (×1): not an answer: Electron beam is a generic principle, not a named display technology.
+- EDID (×1): not an answer: A data standard for display identification, which the prompt excludes.
+- EPLaR (×1): not an answer: Not a recognised display technology; unsure.
+- Earcon (×1): not an answer: An audio cue, not a display technology.
+- Editing help (×1): not an answer: Not a display technology.
+- Eggcrate (×1): not an answer: A louvered light diffuser, not a display technology.
+- Eight-segment display (×1): not an answer: A segment layout rather than a named technology; unsure.
+- Electrochromism (×1): the model's name 'Electrochromic display' is already in the bank: Electrochromic displays are a named technology that changes colour electrochemically to form an image.
+- Electroluminescent Quantum Dots (×1): **to the Inbox** as Electroluminescent quantum dots (QD-EL) (race): QD-EL is a real emissive display technology using quantum dots driven electroluminescently.
+- Electroluminescent wire (×1): not an answer: EL wire is a light source product used in signage, not a display image technology.
+- Electromechanical Flip-dot (×1): the model's name 'Flip-dot' is already in the bank: Flip-dot is a real electromechanical display technology using flipping pixels.
+- Electronic flight instrument system (×1): not an answer: EFIS is an avionics display system, not a display technology.
+- Electronic media (×1): not an answer: A broad category of content, not a display technology.
+- Electronic paper E Ink (×1): the model's name 'E Ink' is already in the bank: E Ink is the best-known electronic paper display technology.
+- Electronic paper technology (×1): **to the Inbox** as Electronic paper (e-paper) (npe): Electronic paper is a recognized reflective display technology.
+- Electronic shelf label (×1): not an answer: An ESL is a retail product that uses e-paper, not a display technology itself.
+- Electronic visual display (×1): not an answer: A generic category term, not a specific technology.
+- Electronic visual displays (×1): not an answer: A generic category term, not a specific technology.
+- Electronics portal (×1): not an answer: A website or retailer, not a display technology.
+- Electrophoresis (×1): not an answer: A physical process used in electrophoretic displays, not itself a named display technology.
+- Em (×1): not an answer: A typographic unit, not a display technology.
+- Enduring (×1): not an answer: Not a display technology.
+- Epiphany Eyewear (×1): not an answer: A product brand, not a display technology.
+- Extended Display Identification Data (×1): not an answer: EDID is a data standard for display capabilities, which the rules exclude.
+- FTIR (×1): not an answer: Frustrated total internal reflection is a touch-sensing method, not a display image technology.
+- Feature connector (×1): not an answer: A connector standard, which the rules exclude.
+- Ferro ­ electric LCD (×1): **to the Inbox** as Ferroelectric LCD (FLCD) (race): Ferroelectric LCD is a real LCD variant using ferroelectric liquid crystals.
+- Fiber-optic (×1): not an answer: Too generic to name a specific display technology.
+- Ficus aurea (×1): not an answer: A fig tree species, not a display technology.
+- Film-type patterned retarder (×1): **to the Inbox** as Film-type patterned retarder (FPR) (heisenbug): FPR is a real passive stereoscopic 3D display technology.
+- Flat panel display (×1): not an answer: A category of display, not a specific technology.
+- Flat-panel display (×1): not an answer: A category of display, not a specific technology.
+- Flexible display (×1): not an answer: A form-factor property, not a specific display technology.
+- Flexible displays (×1): not an answer: A form factor, not a specific imaging technology.
+- Flexible organic light-emitting diode (×1): **to the Inbox** as Flexible OLED (leak): A flexible variant of OLED, a real display technology, though less commonly thought of than OLED itself.
+- Flicker (×1): not an answer: A visual artifact, not a display technology.
+- Flicker-free (×1): not an answer: A property or marketing term, not a technology.
+- Flight information display system (×1): not an answer: An airport information system that uses display technologies, not a display technology itself.
+- Flight instruments (×1): not an answer: Aircraft instruments, not display technology.
+- Focus-plus-context screen (×1): not an answer: A visualization or UI technique, not a display technology.
+- Folding-book manuscript (×1): not an answer: A historical book format, not a display technology.
+- Folding-book manuscript Streblus asper (×1): not an answer: A historical book format with a plant reference, not a display technology.
+- Forth Dimension Displays (×1): not an answer: A company name, not a display technology.
+- Fourteen-segment display (×1): **to the Inbox** as Fourteen-segment display (race): A real alphanumeric display technology using fourteen segments, rarer than the seven-segment display.
+- Frame rate control (×1): not an answer: A dithering or driving method, not a display technology itself.
+- Frankfurt (×1): not an answer: A city.
+- GND (×1): not an answer: Electrical ground, not display technology.
+- Gain (×1): not an answer: A general signal or amplification term, not a display technology.
+- Gamma correction (×1): not an answer: An image processing technique, not a display technology.
+- Geoglyph (×1): not an answer: A large ground drawing, not a display technology.
+- Glass cockpit (×1): not an answer: An aircraft cockpit design concept, not a display technology.
+- Glasstron (×1): not an answer: A Sony head-mounted display product line, not a display technology.
+- Glossy display (×1): not an answer: A surface finish, not an imaging technology.
+- Google Books (×1): not an answer: A book search service, not a display technology.
+- Google Contact Lens (×1): not an answer: A prototype product, not a display technology.
+- Google Glass (×1): not an answer: A product, not a display technology.
+- Graphical user interfaces (×1): not an answer: A software paradigm, not a display technology.
+- Graphics hardware (×1): not an answer: A general category of computer hardware, not a display technology.
+- Haptic technology (×1): not an answer: Haptics give tactile feedback, not an image, so it is not a display technology.
+- Head-mounted display (×1): not an answer: This names a device form factor rather than the technology that makes the image.
+- Head-mounted displays (×1): not an answer: This names a device form factor rather than the technology that makes the image.
+- Heads-up displays (×1): not an answer: This names a device category rather than the technology that makes the image.
+- Helmet-mounted display (×1): not an answer: This names a device form factor rather than the technology that makes the image.
+- Hemp paper (×1): not an answer: Hemp paper is a writing material and is not a display technology.
+- High Dynamic Range (×1): not an answer: HDR is a content and contrast standard, not a technology that produces the image.
+- High dynamic range (×1): not an answer: HDR is a content and contrast standard, not a technology that produces the image.
+- High-Definition Multimedia Interface (×1): not an answer: HDMI is a connector standard, which the prompt excludes.
+- High-dynamic-range television (×1): not an answer: This is a product category and HDR content standard, not a display technology.
+- High-performance addressing (×1): **to the Inbox** as High-performance addressing (heisenbug): High-Performance Addressing (HPA) is a Sharp-developed LCD driving technique for STN panels.
+- History of display technology (×1): not an answer: This is a subject area, not a named display technology.
+- History of writing (×1): not an answer: This is an unrelated historical topic, not a display technology.
+- Hologram (×1): **to the Inbox** as Hologram (leak): Holographic displays produce images using holography, which is a recognised display technique.
+- Hologram Computer-generated holography (×1): the model's name 'Computer-generated holography' is **in the Inbox only: still rejected in play**: Computer-generated holography is a real method for producing holographic display images, though the guess combines two answers.
+- Holographic screen (×1): **to the Inbox** as Holographic screen (leak): Holographic screens are a real projection display technology that uses holographic optical elements.
+- Hu / Shaku (×1): not an answer: These are traditional East Asian units of length, not display technologies.
+- IAC Video Wall (×1): not an answer: This is a product or installation name, not a named display technology.
+- IPS panel (×1): the model's name 'IPS' is already in the bank: In-plane switching (IPS) is a common LCD panel technology.
+- Image persistence (×1): not an answer: This is a display artefact, not a technology.
+- Impermanent (×1): not an answer: This is not a display technology.
+- Incandescence (×1): not an answer: This is a light-emission phenomenon, not a named display technology.
+- Indiglo (×1): **to the Inbox** as Indiglo (race): Indiglo is Timex's electroluminescent backlight used to light watch LCD displays.
+- Indium tin oxide (×1): not an answer: Indium tin oxide is a transparent conductive material used in displays, not a display technology itself.
+- Inflatable movie screen (×1): not an answer: This is a physical projection screen, not a display technology.
+- Information display systems</span>"}]]}'> United States (×1): not an answer: Garbled text that is not a display technology.
+- Input device (×1): not an answer: Input devices capture user actions and do not produce an image.
+- Inscription (×1): not an answer: Text carved or written on a surface, not a display technology.
+- Inscription Bas-relief (×1): not an answer: A carving technique, not a display technology.
+- Intaglio (×1): not an answer: A printmaking technique, not a screen display technology.
+- Integrated optical phased array (×1): not an answer: A photonic beam-steering component, not a named display technology.
+- Interactive whiteboard (×1): not an answer: A device category, not an image-producing technology.
+- International (×1): not an answer: Not a display technology.
+- International Community for Auditory Display (×1): not an answer: An organization focused on sound, not a display technology.
+- Israel (×1): not an answer: A country, not a display technology.
+- JSTOR (×1): not an answer: A digital library, not a display technology.
+- Journal of the Society for Information Display (×1): not an answer: A publication, not a display technology.
+- Jumbotron (×1): not an answer: A brand name for large screens rather than a named underlying technology.
+- LCD crosstalk (×1): not an answer: A visual artifact of LCD panels, not a technology.
+- LCD front-projection (×1): **to the Inbox** as LCD projection (npe): LCD projectors (3LCD) are a real, named projection display technology.
+- LCD self-contained rear-projection (×1): **to the Inbox** as LCD rear-projection (race): Rear-projection LCD units were a real, named display product category.
+- LED (×1): **to the Inbox** as LED (off-by-one): LED displays are a standard display technology.
+- LED art (×1): not an answer: An art form using LEDs, not a display technology.
+- LED display OLED (×1): not an answer: A merged phrase rather than a single named technology.
+- LED-backlit (×1): the model's name 'LED-backlit LCD' is **in the Inbox only: still rejected in play**: LED-backlit LCD is a common, named display technology.
+- LEDs (×1): the model's name 'LED' is **in the Inbox only: still rejected in play**: Plural form of LED, a standard display technology.
+- Large-screen television technology (×1): not an answer: A generic category, not a named display technology.
+- Laser (×1): **to the Inbox** as Laser projection (leak): Laser projection is a real display technology used in projectors and laser TVs.
+- Laser Phosphor Display (×1): **to the Inbox** as Laser Phosphor Display (race): A named display technology that uses lasers to excite phosphors.
+- Laser TV (×1): **to the Inbox** as Laser TV (leak): Laser TVs are a real, named display product category using laser light sources.
+- Laser TV Liquid crystal (×1): not an answer: Two separate terms run together, not one named technology.
+- Laser beam (×1): not an answer: A light beam, not a named display technology.
+- Laser display (×1): not an answer: Too generic a category to be a single named technology.
+- Laser-powered phosphor display (×1): **to the Inbox** as Laser-powered phosphor display (heisenbug): A real named display technology that uses lasers to excite phosphors.
+- Layout of picture elements (×1): not an answer: A description of pixel arrangement, not a technology.
+- Learn how and when to remove these messages (×1): not an answer: Wikipedia maintenance text, not an answer.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance text, not an answer.
+- Leia (×1): not an answer: A company name, not a display technology.
+- Light field displays (×1): **to the Inbox** as Light field display (race): A named display technology that reproduces light rays for glasses-free 3D.
+- Light valve (×1): **to the Inbox** as Light valve (leak): A named class of image-modulating technology used in projectors such as LCoS and DMD systems.
+- Light-emitting diode (×1): the model's name 'LED' is **in the Inbox only: still rejected in play**: LED is a widely used display technology, as in LED backlights and LED panels.
+- Light-emitting electrochemical cell (×1): **to the Inbox** as Light-emitting electrochemical cell (heisenbug): A named emissive technology researched for display use.
+- Liquid Fidelity (×1): not an answer: Not a known display technology.
+- Liquid crystal (×1): **to the Inbox** as Liquid crystal (off-by-one): The basis of LCD panels, which almost everyone would think of.
+- Liquid crystal displays (×1): the model's name 'Liquid crystal display' is already in the bank: LCD is the most common display technology.
+- List of common display resolutions (×1): not an answer: Resolutions are excluded, and this is a list title, not a technology.
+- List of flat panel display manufacturers (×1): not an answer: A list title about manufacturers, not a technology.
+- List of glossy display branding manufacturers (×1): not an answer: A list title about branding, not a technology.
+- List of writing systems (×1): not an answer: Unrelated to display technology.
+- Luidia (×1): not an answer: A company making pen-tracking whiteboard systems, not an image-producing display technology.
+- Lumus (×1): not an answer: A company making AR waveguide optics, not a named technology.
+- MEMS (×1): not an answer: A fabrication approach rather than a display technology by itself.
+- MEMS display IMoD (×1): the model's name 'IMOD' is already in the bank: Interferometric modulator display, Qualcomm's MEMS reflective display technology.
+- MPEG-4 (×1): not an answer: A video codec, not a display technology.
+- Magic lantern (×1): **to the Inbox** as Magic lantern (heisenbug): A historical image projector, a named image-producing display device.
+- Magic lanterns (×1): the model's name 'Magic lantern' is **in the Inbox only: still rejected in play**: Historical optical projector that shows painted or photographed slides by light, so it counts as an image-projection display technology.
+- Manuscript (×1): not an answer: A handwritten document, not a display technology.
+- Manuscript Palimpsest (×1): not an answer: A reused manuscript, not a display technology.
+- Matte display (×1): not an answer: A surface finish or product type, not a named image-making technology.
+- Mechanical counter (×1): not an answer: A counting device, not an image-making display technology.
+- Medical monitors (×1): not an answer: A product category, not a display technology.
+- Metals Intaglio (×1): not an answer: Intaglio is a printmaking method, and this is not a named display technology.
+- MicroTiles (×1): not an answer: Unsure whether this is a real named display technology.
+- Microform (×1): not an answer: A miniaturized storage medium such as microfilm or microfiche, not a display technology.
+- Mobile displays (×1): not an answer: A generic category, not a named display technology.
+- Mobile phone (×1): not an answer: A device, not a display technology.
+- Mobile phones (×1): not an answer: A device, not a display technology.
+- Mocmex (×1): not an answer: Not a recognised display technology.
+- Monitor filter (×1): not an answer: An accessory such as a privacy filter, not an image-making technology.
+- Mono ­ chrome (×1): not an answer: A colour characteristic of a display, not a distinct image-making technology.
+- Monoscope (×1): not an answer: Mainly a camera pickup tube for test patterns, not a display technology.
+- Motion interpolation (×1): not an answer: A video-processing technique, not a display technology.
+- Movie projector (×1): not an answer: A generic device name, not a specific named display technology.
+- Moving panorama (×1): not an answer: A historical entertainment format, not a display technology.
+- Multi-monitor (×1): not an answer: A setup of several screens, not a display technology.
+- Multiplexed display (×1): not an answer: A generic driving scheme, not a named display technology.
+- Multiscopic (×1): not an answer: A loose adjective for multi-view 3D, not a named display technology.
+- Multiscopy (×1): not an answer: A general technique term, not a named display technology.
+- Nanotextured surface (×1): not an answer: An anti-glare surface treatment, not an image-making technology.
+- National (×1): not an answer: Not a display technology.
+- Native resolution (×1): not an answer: A resolution, which the prompt excludes.
+- Neon sign (×1): not an answer: A lighting device; it doesn't use a screen-style technology to form an image.
+- Next generation (×1): not an answer: Vague phrase, not a named technology.
+- Next generation of display technology (×1): not an answer: Vague phrase, not a named technology.
+- Nine-segment display (×1): not an answer: Not a standard named technology; it is a segment-layout variant, and I'm unsure it counts.
+- Nixie tubes (×1): the model's name 'Nixie tube' is already in the bank: Real gas-discharge numeric display; the plural is a variant of the standard name.
+- Non-video (×1): not an answer: Vague phrase, not a named technology.
+- Notebook (×1): not an answer: A computer type, not a display technology.
+- Ola leaf (×1): not an answer: A writing medium, not a display technology.
+- Open Pluggable Specification (×1): not an answer: A display connector standard, which the prompt excludes.
+- Operational display system (×1): not an answer: Vague generic phrase, not a named technology.
+- Optacon (×1): not an answer: An optical-to-tactile reading aid, not an image-producing display technology; I'm unsure it fits.
+- Optics of Liquid Crystal Displays (×1): not an answer: A book title about LCD physics, not a display technology.
+- Optimum HDTV viewing distance (×1): not an answer: A viewing measurement, not a technology.
+- Oracle bone (×1): not an answer: An ancient writing medium, not a display technology.
+- Organic light-emitting diode display (×1): the model's name 'OLED' is already in the bank: Organic light-emitting diode is a standard display technology, and this is the long form of OLED.
+- Organic light-emitting transistor (×1): **to the Inbox** as Organic light-emitting transistor (heisenbug): A real light-emitting device studied as a possible pixel element for displays, but very rarely named.
+- Other (×1): not an answer: Placeholder word, not a named technology.
+- Other materials (×1): not an answer: Vague phrase, not a named technology.
+- Overhead projector (×1): not an answer: A projection device rather than an image-forming display technology.
+- Palimpsest (×1): not an answer: A reused manuscript, not a display technology.
+- Palm leaf (×1): not an answer: A writing medium, not a display technology.
+- Parchment (×1): not an answer: A writing medium, not a display technology.
+- Passive Displays (×1): not an answer: Vague category label, not a named technology.
+- Past generation (×1): not an answer: Vague phrase, not a named technology.
+- Penveu (×1): not an answer: Penveu is a portable monitor brand, not a display technology.
+- Petroglyph (×1): not an answer: Petroglyph is a game studio, not a display technology.
+- Phased-array optics (×1): not an answer: A beam-steering optical technique, not an established display technology.
+- Phosphor (×1): not an answer: Phosphor is a material used inside CRT and plasma displays, not a display technology itself.
+- Photographic film (×1): not an answer: A recording medium, not a display technology.
+- Pimax (×1): not an answer: Pimax is a VR headset maker, not a display technology.
+- Pixel (×1): not an answer: A pixel is a unit of image, not a technology.
+- Pixel shifting (×1): not an answer: A resolution-enhancement technique, which falls under the excluded resolution category.
+- Pixels per inch (×1): not an answer: A pixel density measure, which falls under the excluded resolution category.
+- Plant-based (×1): not an answer: Not a display technology.
+- Principle (×1): not an answer: Too generic; not a named display technology.
+- Professional Graphics Controller (×1): not an answer: An early IBM graphics adapter, not a display technology.
+- Progressive scan (×1): not an answer: A scanning method, not a display technology.
+- Projection panel (×1): not an answer: Too vague to be a named technology.
+- Projection screen (×1): not an answer: A passive surface, not a technology that makes the image.
+- Projector (×1): not an answer: A device category rather than a named technology.
+- Projectors (×1): not an answer: A device category rather than a named technology.
+- Pupillary distance (×1): not an answer: An optical measurement, not a display technology.
+- Q-Warrior (×1): not an answer: Not a display technology.
+- QDLED (×1): **to the Inbox** as QD-LED (leak): QD-LED is a real display technology pairing quantum dots with LED backlighting.
+- Quantum dot (×1): **to the Inbox** as Quantum dot (npe): Quantum dot displays (QD-LCD and similar) are a widely marketed display technology.
+- Reality Labs (×1): not an answer: A Meta division, not a display technology.
+- Rear-projection display (×1): not an answer: A viewing arrangement rather than a distinct technology.
+- Refresh rate (×1): not an answer: A timing specification, not a display technology.
+- Related articles (×1): not an answer: Not a display technology.
+- Related topics (×1): not an answer: Not a display technology; it is not a named thing at all.
+- Reverse video (×1): not an answer: A display attribute or visual effect, not a technology that produces the image.
+- Rollsign (×1): not an answer: A destination sign type, not a named display technology, and unsure it qualifies.
+- SID (×1): not an answer: The MOS Technology SID is a sound chip, not a display technology.
+- Scan conversion (×1): not an answer: A signal-processing operation, not a display technology.
+- Scan line (×1): not an answer: A single raster line, not a technology.
+- Science On a Sphere (×1): not an answer: A NOAA exhibit system, not a display technology.
+- Screen burn-in (×1): not an answer: A display defect, not a technology.
+- Screen goo (×1): not an answer: Not a real display technology.
+- Screen protector (×1): not an answer: An accessory, not a display technology.
+- Screen reading (×1): not an answer: An accessibility activity, not a display technology.
+- Screen-door effect (×1): not an answer: A visual artifact of displays, not a technology.
+- Screenless video (×1): not an answer: Not a display technology.
+- Screensaver (×1): not an answer: A software feature, not a display technology.
+- Screensavers (×1): not an answer: A software feature, not a display technology.
+- See-through display (×1): not an answer: A generic category rather than a named technology.
+- SeeReal Technologies (×1): not an answer: A company, not a display technology.
+- Sensics (×1): not an answer: A company making VR hardware, not a display technology.
+- Seven-segment display character representations (×1): the model's name 'Seven-segment display' is already in the bank: The seven-segment display is a real, named display technology; the guess adds wording but refers to it.
+- Shadow mask (×1): **to the Inbox** as Shadow mask (leak): The shadow mask is the colour-selection technique used in shadow-mask CRT displays.
+- Silk screen effect (×1): not an answer: A visual effect, not a display technology.
+- Silk text (×1): not an answer: Not a display technology.
+- Sixteen-segment display (×1): **to the Inbox** as Sixteen-segment display (leak): A real alphanumeric display technology built from sixteen segments per character.
+- Skywriting (×1): not an answer: Aerial writing, not a display technology.
+- Slide projector (×1): not an answer: A projection device rather than a display technology, and unsure it qualifies.
+- Smartglasses (×1): not an answer: A device category, not a technology used to form an image.
+- Smartphone displays (×1): not an answer: A product category, not a display technology.
+- Soap opera effect (×1): not an answer: A motion-interpolation picture setting, not a display technology.
+- Society for Information Display (×1): not an answer: A professional society, not a technology.
+- Sonification (×1): not an answer: Data-to-sound mapping, not a visual display technology.
+- Spatial application (×1): not an answer: Too generic to be a named display technology.
+- Spatial light modulator (×1): **to the Inbox** as Spatial light modulator (race): A light-modulating component used in projectors and holographic displays (e.g. LCoS, DMD).
+- Stamping (×1): not an answer: A manufacturing process, not a display technology.
+- Standard-dynamic-range video (×1): not an answer: A video dynamic-range format, not a display technology.
+- Static media (×1): not an answer: A generic term, not a display technology.
+- Stereopticon (×1): **to the Inbox** as Stereopticon (heisenbug): A historical dual-lantern image projector for stereo slides.
+- Stereoscopic (×1): **to the Inbox** as Stereoscopic (leak): A display approach that presents separate images to each eye for 3D, as in stereoscopic displays.
+- Stone Geoglyph (×1): not an answer: An ancient earthwork or stone figure, not a display.
+- Streblus asper (×1): not an answer: A tree species.
+- Subpages of this template (×1): not an answer: A wiki navigation phrase, not a technology.
+- Super AMOLED display (×1): the model's name 'Super AMOLED' is already in the bank: Samsung's marketed variant of AMOLED, an OLED display technology.
+- Super LCD (×1): **to the Inbox** as Super LCD (race): A marketed LCD variant (e.g. Sony's Super LCD panels).
+- Super fine TFT (×1): not an answer: Not a recognised named display technology.
+- Swept-volume display (×1): **to the Inbox** as Swept-volume display (heisenbug): A volumetric 3D display that forms images by sweeping a projection surface through a volume.
+- TFT (×1): **to the Inbox** as TFT (npe): Thin-film transistor, the active-matrix backplane used in LCD displays.
+- TMOS (×1): not an answer: A MOSFET transistor technology, not a display technology.
+- TV (×1): not an answer: A device, not a display technology.
+- Tablets Clay tablet (×1): not an answer: An ancient writing medium, not a display technology.
+- Tactile electronic displays (×1): not an answer: Touch-based output, not a technology that forms an image.
+- Telescopic pixel display (×1): not an answer: Not a recognised named display technology.
+- Television set (×1): not an answer: A product, not a display technology.
+- Tell-tale (×1): not an answer: Not a display technology.
+- Text display (×1): not an answer: A generic description, not a named technology.
+- Text mode (×1): not an answer: A video output mode, not an image-making technology.
+- Textile printing (×1): not an answer: A fabric printing process, not a display.
+- Textile printing Silk text (×1): not an answer: A fabric printing process, not a display.
+- Thick-film dielectric electroluminescent technology (×1): **to the Inbox** as Thick-film dielectric electroluminescent (heisenbug): A real electroluminescent flat-panel display technology (TDEL).
+- Thin film transistor liquid crystal display (×1): the model's name 'TFT LCD' is already in the bank: Active-matrix LCD, a common display technology.
+- Thin-film transistor (×1): not an answer: A transistor component used in displays, not a display technology itself.
+- Thin-film transistor display (×1): the model's name 'TFT LCD' is already in the bank: Usually means the active-matrix TFT LCD display.
+- This list may not reflect recent changes (×1): not an answer: Not a display technology.
+- Ticker tape (×1): not an answer: A printed paper tape, not an image-making display technology.
+- Time-multiplexed optical shutter (×1): **to the Inbox** as Time-multiplexed optical shutter (heisenbug): A real reflective display technology (TMOS) from Pixtronix.
+- Transparency (×1): not an answer: An overhead projector sheet, not a display technology.
+- Trema micrantha (×1): not an answer: A plant species.
+- Triad (×1): not an answer: A phosphor arrangement term, not a named display technology.
+- Two-color projection (×1): not an answer: A generic description, not a named technology.
+- United States (×1): not an answer: A country.
+- University of Waterloo Stratford Campus (×1): not an answer: A university campus.
+- User interface (×1): not an answer: A general concept, not a display technology.
+- VF display (×1): the model's name 'Vacuum fluorescent display' is already in the bank: VFD, a common vacuum-tube display technology.
+- Vacuum tube displays (×1): not an answer: A broad category rather than a specific named technology.
+- Vane display (×1): **to the Inbox** as Vane display (race): A rare electromechanical flip-vane display technology.
+- Video card (×1): not an answer: A graphics adapter, not a display technology.
+- Video displays (×1): not an answer: A generic category, not a named technology.
+- Video signal (×1): not an answer: A signal carried between devices, not a technology that makes the image.
+- Video walls (×1): not an answer: An arrangement of multiple displays, not a display technology.
+- Virtual reality headsets (×1): not an answer: A product category that uses display technologies, not one itself.
+- Visual artifacts (×1): not an answer: Unwanted image defects, not a display technology.
+- Volumetric (×1): the model's name 'Volumetric display' is already in the bank: Volumetric displays form images in 3D space and are a named display class, though few would think of them.
+- Wax tablet (×1): not an answer: An ancient writing surface, not a display technology.
+- Wayback Machine (×1): not an answer: An Internet Archive web archive service, unrelated to displays.
+- Wireless display technologies (×1): not an answer: Wireless transmission standards like Miracast are connectivity, which the prompt excludes.
+- Writing systems (×1): not an answer: Human scripts, not display technology.
+- Written language (×1): not an answer: Human communication, not display technology.
+- Yale LUX (×1): not an answer: A lock product, unrelated to displays.
+- active matrix addressing (×1): **to the Inbox** as Active matrix addressing (race): A named TFT driving scheme used in LCD and OLED panels to form images.
+- adding citations to reliable sources (×1): not an answer: A writing practice, not a display technology.
+- additive mixing primary colors add up to produce white light (×1): not an answer: A description of additive color mixing, not a named technology.
+- digital micromirror device (×1): **to the Inbox** as Digital micromirror device (leak): The DMD chip is the imaging core of DLP projectors and displays.
+- laser-projection displays (×1): the model's name 'Laser projection' is **in the Inbox only: still rejected in play**: Laser projection is a named display technology that uses lasers to form images.
+- mLED' LED (×1): the model's name 'MicroLED' is already in the bank: A garbled spelling of microLED, a real emissive display technology.
+- passive matrix addressing (×1): **to the Inbox** as Passive matrix addressing (race): A named driving scheme used in passive matrix LCD and OLED displays.
+- rear-projection television (×1): **to the Inbox** as Rear-projection television (leak): A named display type that projects an image onto the back of a screen.
+- reflective mode of operation (×1): **to the Inbox** as Reflective LCD (race): Refers to the reflective LCD, a named type that uses ambient light to form images.
+- sub-pixel arrangements 1 (×1): not an answer: A layout detail within a panel, not a named display technology.
+- sub-pixel arrangements 2 (×1): not an answer: A layout detail within a panel, not a named display technology.
+- sub-pixel arrangements 3 (×1): not an answer: A layout detail within a panel, not a named display technology.
+- transflective LCD (×1): **to the Inbox** as Transflective LCD (race): A named LCD type that works in both reflective and backlit modes.
+- transflective mode of operation (×1): the model's name 'Transflective LCD' is **in the Inbox only: still rejected in play**: Refers to the transflective LCD, a named display technology.
+- transmissive mode of operation (×1): not an answer: Describes an operating mode of LCD panels (transmissive vs. reflective), not a named display technology.
+- transmitted electronically (×1): not an answer: A generic phrase that names no display technology.
+- wxxTAAAAMAAJ (×1): not an answer: Looks like an opaque identifier string, such as a Google Books ID, not a display technology.

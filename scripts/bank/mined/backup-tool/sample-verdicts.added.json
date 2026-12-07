@@ -1,0 +1,52 @@
+{
+ "cpdup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Repology source line lists app-backup/cpdup, a directory-tree backup and mirroring tool."
+ },
+ "sarab": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Repology source line lists app-backup/sarab, a backup program. The disambiguation page is only a namesake check."
+ },
+ "Synology Cloud Station Backup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Repology source line lists app-backup/synology-cloud-station-backup, a named versioned backup product. The alias is a shortened form of the same product."
+ },
+ "GoodSync": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Backup software and Category:Backup list it, and it is a named backup product with versioned backup."
+ },
+ "Infinite Disk": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Backup software and the List of backup software page both list it as a backup product."
+ },
+ "Syncovery": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Wikipedia Category:Backup software and Category:Backup list it, and it is a named backup tool with versioned backup."
+ },
+ "grsync": {
+  "member": true,
+  "tier_ok": false,
+  "why": "Repology opensuse Productivity/Archiving/Backup lists grsync, a named rsync backup frontend. Heisenbug is too deep for a GUI that many Linux users know."
+ },
+ "cdbackup": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Repology source line lists app-backup/cdbackup, a named backup program."
+ },
+ "pax": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Repology rosa Archiving/Backup and Wikipedia Unix archivers list pax, a POSIX archiver used as a backup program. Obscure enough for the deepest tier."
+ },
+ "backuponcd": {
+  "member": true,
+  "tier_ok": true,
+  "why": "Repology rosa Archiving/Backup source line lists backuponcd, a named CD backup program."
+ }
+}

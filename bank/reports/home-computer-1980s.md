@@ -312,3 +312,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (1): Acorn Archimedes A3000 -> Acorn Archimedes.
 - Rejected to design/inbox-rejected/home-computer-1980s.md: 0.
 - Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:12 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (90): Apple IIc, Atari 130XE, Atari 600XL, Oric Atmos, CCE MC-1000, COMX 35, TRS-80 Color Computer 3, Colour Genie, DAI Personal Computer, Dick Smith VZ200, Dick Smith VZ300, Didaktik, EXL 100, Elektronika BK, Enterprise 64/128, Schneider Euro PC, Galaksija, Galeb, Genie I, Gradiente Expert, Grundy NewBrain, KC 85, KC 87, LC-80, LNW-80, Lobo MAX-80, Laser 200, Thomson MO5, Thomson MO6, Memotech MTX500, Matra Alice, Matsushita JR series, Mera-Elzab Meritum, Micro-Professor MPF-I, Micro-Professor MPF-II, MicroBee, Micro-Professor MPF-III, Mindset, Newbrain, Orao, Philips P2000, PC-6000 series, PC-8000 series, PC1512, PMD 85, Pecom 32, Pecom 64, Philips :YES, Philips VG5000, Poly-1, Powertran Cortex, Pravetz 8D, Prológica CP-400, Robotron KC 85/2, Robotron KC 87, Robotron Z1013, Samsung SPC-1000, Spectravideo SV-328, Spectravideo SVI-728, Spectravideo SVI-738, Salora Fellow, Salora Manager, Sanyo PHC-10, Sanyo PHC-20, Sanyo PHC-25, Sanyo PHC-28, Sega AI Computer, Sharp MZ series, Sinclair PC200, Sony SMC-70, TK82C, TK90X, Thomson TO7, Thomson TO8, Thomson TO9+, TRS-80 MC-10, Videoton TVC, Telmac TMC-600, Texet TX-8000, Tiki 100, Timex Computer 2048, Timex Computer 2068, Timex Computer 3256, Tomy Tutor, VTech Laser 200, Vector-06C, Video Genie, Videoton TV-Computer, IMKO-1, TIM-011.
+- Folded into an existing answer as an alias (8): BBC Micro Model B -> BBC Micro, PC-8800 series -> NEC PC-8801, Pravetz -> Pravetz 8, Sinclair ZX Spectrum 128 -> ZX Spectrum, ZX Spectrum +2 -> ZX Spectrum, ZX Spectrum +2/+3 -> ZX Spectrum, ZX Spectrum 128 -> ZX Spectrum, ZX Spectrum 16K/48K -> ZX Spectrum.
+- Rejected to design/inbox-rejected/home-computer-1980s.md: 3.
+- Left for you in the Inbox: 41 (41 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:13 UTC (Sonnet; precision check 9/10; flagged (stayed in the Inbox): CompuMate (CompuMate was a keyboard add-on for the Atari 2600 (Spectravideo), not a computer itself; not a home computer model.))
+
+- Accepted into their suggested tiers as (auto), no source names them (28): NEC PC-9801, Amiga 2000, BK-0010, Geneve 9640, Epson HX-20, Ivel Ultra, KC 85/3, KC 85/4, SAM Coupé, Matra Alice 32/90, Philips P2000T, Panasonic JR-100, Panasonic JR-200, Timex Sinclair TS2068, VTech Laser 310, Commodore SuperPET, Compucolor, Dick Smith Super-80, Electronika BK-0010/BK-0011, Elektor TV Games Computer, Explorer/85, Heath ET-100, NEC PC-100, NEC PC-6001mkII, Radio-86RK, Texas Instruments CC-40, Triumph-Adler Alphatronic PC, VideoBrain Family Computer.
+- Folded into an existing answer as an alias (5): Apple IIc Plus -> Apple II, Mattel Aquarius II -> Mattel Aquarius, Data Applications International -> DAI Personal Computer, Laser 200 Lisa Lynx -> Laser 200, TRS-80 Color Computer 1 -> TRS-80 Color Computer.
+- Rejected to design/inbox-rejected/home-computer-1980s.md: 5.
+- Left for you in the Inbox: 37 (37 unsure, 0 titles to name, 0 clash with a tiered name).

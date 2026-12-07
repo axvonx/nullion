@@ -1,0 +1,147 @@
+# Head-recall probe: isp (Name an internet service provider)
+
+Head (27 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 81% playable, bar 80%. All depths: 73 of 128 real probe answers are playable (57%); 0 only in the Inbox; 55 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- Business and enterprise ISPs: Zayo, Lightpath, Integra Telecom, XO Communications, tw telecom, Cbeyond
+- Historic and dial-up ISPs: MSN, Blueyonder, MindSpring, Concentric Network, Metricom, Madasafish
+- Mobile carriers that sell data: Google Fi, US Cellular, Cricket Wireless, O2, Three, Digicel, TracFone, NTT Docomo, Safaricom, Nextel, Visible, Telcel
+- National incumbents and regional ISPs worldwide: Tiscali, NTT, Telus, Optus, iiNet, Telefónica, KPN, China Telecom, Singtel, Shaw, Gigaclear, Community Fibre, Kabel Deutschland, Fastweb, Rostelecom, SK Broadband, StarHub, Ziggo, Proximus
+- New-entrant fiber and regional ISPs: Ziply Fiber, Metronet, Ting Internet, Hotwire Communications, GoNetspeed, Nextlink Internet, Rise Broadband, Bluepeak
+- Satellite ISPs: Skymesh, Xplornet
+- US cable and telco ISPs: Suddenlink, BellSouth, Breezeline
+
+## Inbox only (rejected in play until promoted)
+
+## Judged
+- Suddenlink (×1): **to the Inbox** as Suddenlink (leak): Suddenlink was a US cable ISP (now Optimum/Altice) selling consumer internet access.
+- BellSouth (×1): **to the Inbox** as BellSouth (race): BellSouth was a US telco that sold DSL internet access before merging into AT&T.
+- Breezeline (×1): **to the Inbox** as Breezeline (race): Breezeline (formerly Atlantic Broadband) is a US cable ISP.
+- Ziply Fiber (×1): **to the Inbox** as Ziply Fiber (leak): Ziply Fiber is a fiber ISP in the Pacific Northwest, listed in the spec.
+- Metronet (×1): **to the Inbox** as Metronet (race): Metronet is a US fiber-to-the-home ISP.
+- Ting Internet (×1): **to the Inbox** as Ting Internet (heisenbug): Ting Internet is a US fiber ISP selling consumer access.
+- Hotwire Communications (×1): **to the Inbox** as Hotwire Communications (heisenbug): Hotwire Communications is a US fiber ISP selling internet to residents and businesses.
+- GoNetspeed (×1): **to the Inbox** as GoNetspeed (heisenbug): GoNetspeed is a US regional fiber ISP.
+- Nextlink Internet (×1): **to the Inbox** as Nextlink Internet (heisenbug): Nextlink Internet is a US fixed-wireless and fiber ISP.
+- Rise Broadband (×1): **to the Inbox** as Rise Broadband (heisenbug): Rise Broadband was a US fixed-wireless ISP (now Nextlink Internet).
+- Bluepeak (×1): **to the Inbox** as Bluepeak (heisenbug): Bluepeak is a US fiber ISP serving residential and business customers.
+- MSN (×1): **to the Inbox** as MSN (race): MSN Internet Access was Microsoft's dial-up ISP service.
+- Blueyonder (×1): **to the Inbox** as Blueyonder (heisenbug): Blueyonder was a UK cable ISP, later absorbed into Virgin Media.
+- MindSpring (×1): **to the Inbox** as MindSpring (heisenbug): MindSpring was a US dial-up ISP that merged with EarthLink.
+- Concentric Network (×1): **to the Inbox** as Concentric Network (heisenbug): Concentric Network was a US ISP in the 1990s, later acquired by XO.
+- Metricom (×1): **to the Inbox** as Metricom (heisenbug): Metricom sold Ricochet wireless internet access to consumers and was defunct after 2001.
+- Madasafish (×1): **to the Inbox** as Madasafish (heisenbug): Madasafish was a UK ISP, later absorbed by Pipex/Tiscali.
+- Tiscali (×1): **to the Inbox** as Tiscali (leak): Tiscali is a European ISP, listed in the spec.
+- NTT (×1): **to the Inbox** as NTT (leak): NTT is Japan's incumbent telecom and a major ISP, listed in the spec.
+- Telus (×1): **to the Inbox** as Telus (race): Telus is a major Canadian telecom selling internet access.
+- Optus (×1): **to the Inbox** as Optus (race): Optus is a major Australian telecom selling broadband and mobile data.
+- iiNet (×1): **to the Inbox** as iiNet (heisenbug): iiNet is an Australian ISP.
+- Telefónica (×1): **to the Inbox** as Telefónica (race): Telefónica is Spain's incumbent telecom selling internet access.
+- KPN (×1): **to the Inbox** as KPN (race): KPN is the Dutch incumbent telecom and ISP.
+- China Telecom (×1): **to the Inbox** as China Telecom (race): China Telecom is a major Chinese ISP selling broadband to consumers.
+- Singtel (×1): **to the Inbox** as Singtel (race): Singapore's national telecom incumbent sells broadband and mobile internet access.
+- Shaw (×1): **to the Inbox** as Shaw Communications (race): Canadian cable ISP selling consumer internet (Shaw Internet).
+- Gigaclear (×1): **to the Inbox** as Gigaclear (heisenbug): UK rural full-fibre ISP selling broadband to consumers.
+- Community Fibre (×1): **to the Inbox** as Community Fibre (heisenbug): London full-fibre broadband provider selling to consumers.
+- Kabel Deutschland (×1): **to the Inbox** as Kabel Deutschland (heisenbug): German cable operator (now Vodafone) that sold internet access.
+- Fastweb (×1): **to the Inbox** as Fastweb (heisenbug): Italian broadband ISP selling internet access.
+- Rostelecom (×1): **to the Inbox** as Rostelecom (race): Russia's largest national ISP/telecom incumbent.
+- SK Broadband (×1): **to the Inbox** as SK Broadband (heisenbug): South Korean ISP selling broadband internet access.
+- StarHub (×1): **to the Inbox** as StarHub (heisenbug): Singapore telecom and cable ISP selling broadband.
+- Ziggo (×1): **to the Inbox** as Ziggo (heisenbug): Dutch cable ISP selling internet access.
+- Proximus (×1): **to the Inbox** as Proximus (heisenbug): Belgian incumbent telecom selling internet access.
+- Skymesh (×1): **to the Inbox** as Skymesh (heisenbug): Australian satellite ISP reselling NBN Sky Muster access.
+- Xplornet (×1): **to the Inbox** as Xplornet (heisenbug): Canadian rural ISP (fixed wireless and satellite).
+- Google Fi (×1): **to the Inbox** as Google Fi (leak): Google's mobile carrier service selling mobile data, like other MVNOs.
+- US Cellular (×1): **to the Inbox** as US Cellular (race): US mobile carrier selling mobile data and home internet.
+- Cricket Wireless (×1): **to the Inbox** as Cricket Wireless (race): AT&T-owned US mobile carrier selling mobile data.
+- O2 (×1): **to the Inbox** as O2 (leak): UK mobile carrier selling mobile data and broadband.
+- Three (×1): **to the Inbox** as Three (race): Mobile carrier selling mobile data and home broadband in UK and elsewhere.
+- Digicel (×1): **to the Inbox** as Digicel (heisenbug): Caribbean and Pacific mobile carrier selling mobile data.
+- TracFone (×1): **to the Inbox** as TracFone (heisenbug): US prepaid mobile carrier selling mobile data.
+- NTT Docomo (×1): **to the Inbox** as NTT Docomo (race): Japanese mobile carrier selling mobile data access.
+- Safaricom (×1): **to the Inbox** as Safaricom (race): Kenyan mobile carrier selling mobile and home internet.
+- Nextel (×1): **to the Inbox** as Nextel (heisenbug): Defunct US mobile carrier that sold mobile data, merged into Sprint.
+- Visible (×1): **to the Inbox** as Visible (heisenbug): Verizon-owned US mobile carrier selling mobile data.
+- Telcel (×1): **to the Inbox** as Telcel (heisenbug): Mexico's largest mobile carrier selling mobile data.
+- Zayo (×1): not an answer: Zayo is primarily a fiber infrastructure and wholesale/transit carrier, not a retail ISP for consumers.
+- Lightpath (×1): **to the Inbox** as Lightpath (heisenbug): Optimum/Altice's business fiber arm sells dedicated internet access to enterprises in the New York area.
+- Integra Telecom (×1): **to the Inbox** as Integra Telecom (heisenbug): A US business telecom provider selling internet access to enterprises in the western US.
+- XO Communications (×1): **to the Inbox** as XO Communications (heisenbug): A defunct US business ISP and telecom carrier selling internet access to enterprises, acquired by Verizon in 2017.
+- tw telecom (×1): **to the Inbox** as tw telecom (heisenbug): A US business-focused carrier selling internet access to enterprises, acquired by Level 3 in 2014.
+- Cbeyond (×1): **to the Inbox** as Cbeyond (heisenbug): A defunct US small-business telecom and internet provider, acquired by Birch Communications in 2014.
+
+## Covered
+- Comcast
+- AT&T
+- Verizon
+- Spectrum
+- CenturyLink
+- Cox
+- Frontier
+- Optimum
+- Time Warner Cable
+- Mediacom
+- Qwest
+- WideOpenWest
+- Cincinnati Bell
+- Consolidated Communications
+- Brightspeed
+- Sparklight
+- Midco
+- Astound Broadband
+- Google Fiber
+- Windstream
+- Sonic
+- Starry
+- EPB
+- AOL
+- EarthLink
+- NetZero
+- Prodigy
+- CompuServe
+- Juno
+- PSINet
+- Demon Internet
+- Freeserve
+- Netcom
+- Excite@Home
+- Verio
+- UUNET
+- Delphi
+- Erols
+- PeoplePC
+- Covad
+- Pipex
+- LineOne
+- Be Unlimited
+- BT
+- Telstra
+- Sky Broadband
+- Virgin Media
+- TalkTalk
+- Orange
+- Rogers
+- Bell Canada
+- Deutsche Telekom
+- Airtel
+- Plusnet
+- Zen Internet
+- Swisscom
+- BSNL
+- EE
+- Hyperoptic
+- Starlink
+- HughesNet
+- Viasat
+- Starband
+- Tooway
+- T-Mobile
+- Vodafone
+- Jio
+- Sprint
+- Boost Mobile
+- Vodafone Idea
+- Mint Mobile
+- Colt Technology Services
+- Speakeasy

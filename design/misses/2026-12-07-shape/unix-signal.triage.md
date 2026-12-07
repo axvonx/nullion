@@ -1,0 +1,3479 @@
+# Missed-guess triage: unix-signal.md (2026-12-07)
+
+## unix-signal · Name a Unix signal
+
+- <errno.h> (×1): not an answer: This is a header file, not a signal name.
+- <stropts.h> (×1): not an answer: This is a header file, not a signal name.
+- <sys/types.h> (×1): not an answer: This is a header file, not a signal name.
+- <time.h> (×1): not an answer: This is a header file, not a signal name.
+- <ucontext.h> (×1): not an answer: This is a header file, not a signal name.
+- > Name (×1): not an answer: This is man-page formatting text, not a signal name.
+- APPLICATION USAGE (×1): not an answer: This is a man-page section heading, not a signal name.
+- APR::Base64 (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Brigade (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Bucket (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::BucketAlloc (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::BucketType (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Const (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Date (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Error (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Finfo (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::IpSubnet (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::PerlIO (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Pool (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::SockAddr (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Socket (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Status (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::String (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::Table (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::ThreadMutex (×1): not an answer: This is an Apache Portable Runtime Perl module, not a signal name.
+- APR::ThreadRWLock (×1): not an answer: Perl binding class for Apache Portable Runtime, not a Unix signal.
+- APR::Util (×1): not an answer: Perl module namespace for Apache Portable Runtime utilities, not a Unix signal.
+- ATTRIBUTE TYPE (×1): not an answer: Directory or schema term, not a Unix signal.
+- About (×1): not an answer: Generic word, not a Unix signal.
+- Access to Oracle Support (×1): not an answer: Oracle support service name, not a Unix signal.
+- Alien::Base (×1): not an answer: Perl module for locating foreign libraries, not a Unix signal.
+- Alien::Base::Authoring (×1): not an answer: Alien::Base documentation page, not a Unix signal.
+- Alien::Base::FAQ (×1): not an answer: Alien::Base documentation page, not a Unix signal.
+- Alien::Base::PkgConfig (×1): not an answer: Perl module for pkg-config integration, not a Unix signal.
+- Alien::Base::Wrapper (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build (×1): not an answer: Perl build framework module, not a Unix signal.
+- Alien::Build::CommandSequence (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build::Interpolate (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build::Interpolate::Default (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build::Log (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build::Log::Abbreviate (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build::Log::Default (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build::MM (×1): not an answer: Perl ExtUtils::MakeMaker integration module, not a Unix signal.
+- Alien::Build::Manual::Alien (×1): not an answer: Alien::Build documentation page, not a Unix signal.
+- Alien::Build::Manual::AlienAuthor (×1): not an answer: Alien::Build documentation page, not a Unix signal.
+- Alien::Build::Manual::AlienUser (×1): not an answer: Alien::Build documentation page, not a Unix signal.
+- Alien::Build::Manual::Contributing (×1): not an answer: Alien::Build documentation page, not a Unix signal.
+- Alien::Build::Manual::FAQ (×1): not an answer: Alien::Build documentation page, not a Unix signal.
+- Alien::Build::Manual::PluginAuthor (×1): not an answer: Alien::Build documentation page, not a Unix signal.
+- Alien::Build::Plugin (×1): not an answer: Perl module name, not a Unix signal.
+- Alien::Build::Plugin::Build (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Build::Autoconf (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Build::CMake (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Build::MSYS (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Build::Make (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Build::SearchDep (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::CleanInstall (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::Download (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::FFI (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::Gather (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::Legacy (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::Override (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::Setup (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Core::Tail (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Decode (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Decode::DirListing (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Decode::DirListingFtpcopy (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Decode::HTML (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Decode::Mojo (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Download (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Download::Negotiate (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Extract (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Extract::ArchiveTar (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Extract::ArchiveZip (×1): not an answer: Perl module name from Alien::Build, not a Unix signal.
+- Alien::Build::Plugin::Extract::CommandLine (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Extract::Directory (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Extract::Negotiate (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch::CurlCommand (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch::HTTPTiny (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch::LWP (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch::Local (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch::LocalDir (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch::NetFTP (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Fetch::Wget (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Gather::IsolateDynamic (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::PkgConfig::CommandLine (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::PkgConfig::LibPkgConf (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::PkgConfig::MakeStatic (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::PkgConfig::Negotiate (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::PkgConfig::PP (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Prefer (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Prefer::BadVersion (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Prefer::GoodVersion (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Prefer::SortVersions (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Probe (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Probe::CBuilder (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Probe::CommandLine (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Plugin::Test::Mock (×1): not an answer: A Perl module name from the Alien::Build library, not a Unix signal.
+- Alien::Build::Temp (×1): not an answer: This is a Perl module name, not a Unix signal.
+- Alien::Build::Util (×1): not an answer: This is a Perl module name, not a Unix signal.
+- Alien::Build::Version::Basic (×1): not an answer: This is a Perl module name, not a Unix signal.
+- Alien::Build::rc (×1): not an answer: This is a Perl module-style name, not a Unix signal.
+- Alien::Libxml2 (×1): not an answer: This is a Perl module name, not a Unix signal.
+- Alien::Role (×1): not an answer: This is a Perl module name, not a Unix signal.
+- AnyDBM_File (×1): not an answer: This is a Perl module name, not a Unix signal.
+- Apache2::Access (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Build (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::CmdParms (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Command (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Connection (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::ConnectionUtil (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Const (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Directive (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Filter (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::FilterRec (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::HookRun (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Log (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::MPM (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Module (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::PerlSections (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Process (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::Reload (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::RequestIO (×1): not an answer: This is a mod_perl module name, not a Unix signal.
+- Apache2::RequestRec (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::RequestUtil (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::Resource (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::Response (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::ServerRec (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::ServerUtil (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::SizeLimit (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::Status (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::SubProcess (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::SubRequest (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::URI (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::Util (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::compat (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache2::porting (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache::Reload (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache::SizeLimit (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache::SizeLimit::Core (×1): not an answer: This is a Perl module name from mod_perl, not a Unix signal.
+- Apache::Test (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestConfig (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestHandler (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestMB (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestMM (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestReport (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestRequest (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestRun (×1): not an answer: This is a Perl module name from the Apache-Test framework, not a Unix signal.
+- Apache::TestRunPHP (×1): not an answer: A Perl module name from the Apache test framework, not a Unix signal.
+- Apache::TestRunPerl (×1): not an answer: A Perl module name from the Apache test framework, not a Unix signal.
+- Apache::TestServer (×1): not an answer: A Perl module name from the Apache test framework, not a Unix signal.
+- Apache::TestSmoke (×1): not an answer: A Perl module name from the Apache test framework, not a Unix signal.
+- Apache::TestTrace (×1): not an answer: A Perl module name from the Apache test framework, not a Unix signal.
+- Apache::TestUtil (×1): not an answer: A Perl module name from the Apache test framework, not a Unix signal.
+- App::ClusterSSH (×1): not an answer: A Perl distribution name for a cluster SSH tool, not a Unix signal.
+- App::ClusterSSH::Base (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::Cluster (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::Config (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::Getopt (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::Helper (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::Host (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::L10N (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::L10N::en (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::ClusterSSH::Range (×1): not an answer: A Perl module within the App::ClusterSSH distribution, not a Unix signal.
+- App::Cpan (×1): not an answer: A Perl module for the CPAN shell, not a Unix signal.
+- App::Prove (×1): not an answer: A Perl module for the prove test runner, not a Unix signal.
+- App::Prove::State (×1): not an answer: A Perl module within the App::Prove distribution, not a Unix signal.
+- App::Prove::State::Result (×1): not an answer: A Perl module within the App::Prove distribution, not a Unix signal.
+- App::Prove::State::Result::Test (×1): not an answer: A Perl module within the App::Prove distribution, not a Unix signal.
+- Archive::Tar (×1): not an answer: A Perl module for tar archives, not a Unix signal.
+- Archive::Tar::File (×1): not an answer: A Perl module within Archive::Tar, not a Unix signal.
+- Articles (×1): not an answer: A generic word for written pieces, not a Unix signal.
+- Attribute::Handlers (×1): not an answer: A Perl module for attribute handling, not a Unix signal.
+- Authen::PAM (×1): not an answer: A Perl CPAN module for PAM bindings, not a Unix signal.
+- Authen::PAM::FAQ (×1): not an answer: A Perl documentation page for the Authen::PAM module, not a signal.
+- AutoLoader (×1): not an answer: A Perl core module for on-demand subroutine loading, not a signal.
+- AutoSplit (×1): not an answer: A Perl core module for splitting code into autoloadable files, not a signal.
+- B::Concise (×1): not an answer: A Perl compiler backend module, not a signal.
+- B::Deparse (×1): not an answer: A Perl core module that turns compiled code back into source, not a signal.
+- B::Op_private (×1): not an answer: A Perl internals module documenting op flags, not a signal.
+- B::Showlex (×1): not an answer: A Perl compiler backend module, not a signal.
+- B::Terse (×1): not an answer: A Perl compiler backend module, not a signal.
+- B::Xref (×1): not an answer: A Perl compiler backend module, not a signal.
+- BUGS (×1): not an answer: A common man page section heading, not a signal.
+- Benchmark (×1): not an answer: A Perl core module for timing code, not a signal.
+- Books (×1): not an answer: A generic word for printed works, not a signal.
+- Bug Reports (×1): not an answer: A documentation or web section label, not a signal.
+- Bug Tracker (×1): not an answer: A software project tool category, not a signal.
+- Bundle::Apache2 (×1): not an answer: A CPAN bundle module for installing Apache 2 dependencies, not a signal.
+- Bundle::ApacheTest (×1): not an answer: A CPAN bundle module for Apache testing dependencies, not a signal.
+- Bundle::DBD::mysql (×1): not an answer: A CPAN bundle module for MySQL DBI drivers, not a signal.
+- Bundle::DBI (×1): not an answer: A CPAN bundle module for DBI dependencies, not a signal.
+- CGI::Carp (×1): not an answer: A Perl core module for CGI error logging, not a signal.
+- CGI::Cookie (×1): not an answer: A Perl core module for handling HTTP cookies, not a signal.
+- CGI::HTML::Functions (×1): not an answer: A Perl CGI documentation section name, not a signal.
+- CGI::Pretty (×1): not an answer: A Perl core module for formatted HTML output, not a signal.
+- CGI::Push (×1): not an answer: A Perl core module for server-push output, not a signal.
+- CGI::Util (×1): not an answer: A Perl CGI utility module, not a signal.
+- COLOPHON (×1): not an answer: A man-page section heading, not a signal defined in signal.h or signal(7).
+- COPYRIGHT (×1): not an answer: A man-page section heading, not a signal defined in signal.h or signal(7).
+- CPAN::API::HOWTO (×1): not an answer: A Perl CPAN documentation module, not a Unix signal.
+- CPAN::Debug (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Distroprefs (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::FirstTime (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::HandleConfig (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Kwalify (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::Converter (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::Feature (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::History (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::History::Meta_1_0 (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::History::Meta_1_1 (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::History::Meta_1_2 (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::History::Meta_1_3 (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::History::Meta_1_4 (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::Merge (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::Prereqs (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::Requirements (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::Spec (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::Validator (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Meta::YAML (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Mirrors (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Nox (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Plugin (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Plugin::Specfile (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Queue (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Tarzip (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CPAN::Version (×1): not an answer: A Perl CPAN module, not a Unix signal.
+- CURLINFO_ACTIVESOCKET (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_APPCONNECT_TIME (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_APPCONNECT_TIME_T (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CERTINFO (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONDITION_UNMET (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONNECT_TIME (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONNECT_TIME_T (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONTENT_LENGTH_DOWNLOAD (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONTENT_LENGTH_DOWNLOAD_T (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONTENT_LENGTH_UPLOAD (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONTENT_LENGTH_UPLOAD_T (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_CONTENT_TYPE (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_COOKIELIST (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_EFFECTIVE_METHOD (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_EFFECTIVE_URL (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_FILETIME (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_FILETIME_T (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_FTP_ENTRY_PATH (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_HEADER_SIZE (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_HTTPAUTH_AVAIL (×1): not an answer: A libcurl info constant, not a Unix signal.
+- CURLINFO_HTTP_CONNECTCODE (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_HTTP_VERSION (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_LASTSOCKET (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_LOCAL_IP (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_LOCAL_PORT (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_NAMELOOKUP_TIME (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_NAMELOOKUP_TIME_T (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_NUM_CONNECTS (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_OS_ERRNO (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PRETRANSFER_TIME (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PRETRANSFER_TIME_T (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PRIMARY_IP (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PRIMARY_PORT (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PRIVATE (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PROTOCOL (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PROXYAUTH_AVAIL (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PROXY_ERROR (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_PROXY_SSL_VERIFYRESULT (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_REDIRECT_COUNT (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_REDIRECT_TIME (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_REDIRECT_TIME_T (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_REDIRECT_URL (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_REFERER (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_REQUEST_SIZE (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_RESPONSE_CODE (×1): not an answer: A libcurl curl_easy_getinfo option, not a Unix signal.
+- CURLINFO_RETRY_AFTER (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_RTSP_CLIENT_CSEQ (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_RTSP_CSEQ_RECV (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_RTSP_SERVER_CSEQ (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_RTSP_SESSION_ID (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SIZE_DOWNLOAD (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SIZE_DOWNLOAD_T (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SIZE_UPLOAD (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SIZE_UPLOAD_T (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SPEED_DOWNLOAD (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SPEED_DOWNLOAD_T (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SPEED_UPLOAD (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SPEED_UPLOAD_T (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SSL_ENGINES (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_SSL_VERIFYRESULT (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_STARTTRANSFER_TIME (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_STARTTRANSFER_TIME_T (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_TLS_SESSION (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_TLS_SSL_PTR (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_TOTAL_TIME (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLINFO_TOTAL_TIME_T (×1): not an answer: A libcurl getinfo option, not a Unix signal in signal.h or signal(7).
+- CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE (×1): not an answer: A libcurl multi-handle option, not a Unix signal in signal.h or signal(7).
+- CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE (×1): not an answer: A libcurl multi-handle option, not a Unix signal in signal.h or signal(7).
+- CURLMOPT_MAXCONNECTS (×1): not an answer: A libcurl multi-handle option, not a Unix signal in signal.h or signal(7).
+- CURLMOPT_MAX_CONCURRENT_STREAMS (×1): not an answer: A libcurl multi-handle option, not a Unix signal in signal.h or signal(7).
+- CURLMOPT_MAX_HOST_CONNECTIONS (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_MAX_PIPELINE_LENGTH (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_MAX_TOTAL_CONNECTIONS (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_PIPELINING (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_PIPELINING_SERVER_BL (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_PIPELINING_SITE_BL (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_PUSHDATA (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_PUSHFUNCTION (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_SOCKETDATA (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_SOCKETFUNCTION (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_TIMERDATA (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLMOPT_TIMERFUNCTION (×1): not an answer: A libcurl multi-handle option, not a Unix signal.
+- CURLOPT_ABSTRACT_UNIX_SOCKET (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_ACCEPTTIMEOUT_MS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_ACCEPT_ENCODING (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_ADDRESS_SCOPE (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_ALTSVC_CTRL (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_AUTOREFERER (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_AWS_SIGV4 (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_BUFFERSIZE (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_CAINFO_BLOB (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_CERTINFO (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_CHUNK_BGN_FUNCTION (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_CHUNK_DATA (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_CHUNK_END_FUNCTION (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_CLOSESOCKETDATA (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CLOSESOCKETFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CONNECTTIMEOUT (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CONNECTTIMEOUT_MS (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CONNECT_ONLY (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CONNECT_TO (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CONV_FROM_NETWORK_FUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CONV_FROM_UTF8_FUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CONV_TO_NETWORK_FUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_COOKIEFILE (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_COOKIEJAR (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_COOKIELIST (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_COOKIESESSION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_COPYPOSTFIELDS (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_CUSTOMREQUEST (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DEBUGDATA (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DEBUGFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DEFAULT_PROTOCOL (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DIRLISTONLY (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DISALLOW_USERNAME_IN_URL (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DNS_CACHE_TIMEOUT (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DNS_INTERFACE (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DNS_LOCAL_IP4 (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DNS_LOCAL_IP6 (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DNS_SERVERS (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_DNS_SHUFFLE_ADDRESSES (×1): not an answer: A real libcurl easy-interface option, not a Unix signal.
+- CURLOPT_DNS_USE_GLOBAL_CACHE (×1): not an answer: A real libcurl option (now obsolete), not a Unix signal.
+- CURLOPT_DOH_SSL_VERIFYHOST (×1): not an answer: A real libcurl option for DNS-over-HTTPS, not a Unix signal.
+- CURLOPT_DOH_SSL_VERIFYPEER (×1): not an answer: A real libcurl option for DNS-over-HTTPS, not a Unix signal.
+- CURLOPT_DOH_SSL_VERIFYSTATUS (×1): not an answer: A real libcurl option for DNS-over-HTTPS, not a Unix signal.
+- CURLOPT_EGDSOCKET (×1): not an answer: A real libcurl option for the EGD entropy socket, not a Unix signal.
+- CURLOPT_ERRORBUFFER (×1): not an answer: A real libcurl option for error text, not a Unix signal.
+- CURLOPT_EXPECT_100_TIMEOUT_MS (×1): not an answer: A real libcurl option for the 100-continue timeout, not a Unix signal.
+- CURLOPT_FAILONERROR (×1): not an answer: A real libcurl option for HTTP error handling, not a Unix signal.
+- CURLOPT_FILETIME (×1): not an answer: A real libcurl option for retrieving remote file time, not a Unix signal.
+- CURLOPT_FNMATCH_DATA (×1): not an answer: A real libcurl option for wildcard callback data, not a Unix signal.
+- CURLOPT_FNMATCH_FUNCTION (×1): not an answer: A real libcurl option for a wildcard matching callback, not a Unix signal.
+- CURLOPT_FOLLOWLOCATION (×1): not an answer: A real libcurl option for following redirects, not a Unix signal.
+- CURLOPT_FORBID_REUSE (×1): not an answer: A real libcurl option for connection reuse, not a Unix signal.
+- CURLOPT_FRESH_CONNECT (×1): not an answer: A real libcurl option for forcing new connections, not a Unix signal.
+- CURLOPT_FTPSSLAUTH (×1): not an answer: A real libcurl FTP option for TLS auth method, not a Unix signal.
+- CURLOPT_FTP_ACCOUNT (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_ALTERNATIVE_TO_USER (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_CREATE_MISSING_DIRS (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_FILEMETHOD (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_RESPONSE_TIMEOUT (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_SKIP_PASV_IP (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_SSL_CCC (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_USE_EPRT (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_USE_EPSV (×1): not an answer: A real libcurl FTP option, not a Unix signal.
+- CURLOPT_FTP_USE_PRET (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_GSSAPI_DELEGATION (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HAPPY_EYEBALLS_TIMEOUT_MS (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HAPROXYPROTOCOL (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HEADERDATA (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HEADERFUNCTION (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HEADEROPT (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HSTSREADDATA (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HSTSREADFUNCTION (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HSTSWRITEDATA (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HSTSWRITEFUNCTION (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HSTS_CTRL (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTP09_ALLOWED (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTP200ALIASES (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTPAUTH (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTPHEADER (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTPPOST (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTPPROXYTUNNEL (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTP_CONTENT_DECODING (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTP_TRANSFER_DECODING (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_HTTP_VERSION (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_IGNORE_CONTENT_LENGTH (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_INFILESIZE (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_INFILESIZE_LARGE (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_INTERFACE (×1): not an answer: A libcurl easy-interface option, not a Unix signal.
+- CURLOPT_INTERLEAVEDATA (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_INTERLEAVEFUNCTION (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_IOCTLDATA (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_IOCTLFUNCTION (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_IPRESOLVE (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_ISSUERCERT (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_ISSUERCERT_BLOB (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_KEEP_SENDING_ON_ERROR (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_KEYPASSWD (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_KRBLEVEL (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_LOCALPORT (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_LOCALPORTRANGE (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_LOGIN_OPTIONS (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_LOW_SPEED_LIMIT (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_LOW_SPEED_TIME (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAIL_AUTH (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAIL_FROM (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAIL_RCPT (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAIL_RCPT_ALLLOWFAILS (×1): not an answer: This is a misspelling of the libcurl option CURLOPT_MAIL_RCPT_ALLOWFAILS, and it is not a Unix signal.
+- CURLOPT_MAXAGE_CONN (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAXCONNECTS (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAXFILESIZE (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAXFILESIZE_LARGE (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAXLIFETIME_CONN (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAXREDIRS (×1): not an answer: This is a libcurl easy-interface option, not a Unix signal.
+- CURLOPT_MAX_RECV_SPEED_LARGE (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_MAX_SEND_SPEED_LARGE (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_MIMEPOST (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_MIME_OPTIONS (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_NETRC_FILE (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_NEW_DIRECTORY_PERMS (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_NEW_FILE_PERMS (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_NOPROGRESS (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_NOSIGNAL (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_OPENSOCKETDATA (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_OPENSOCKETFUNCTION (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PASSWORD (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PATH_AS_IS (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PINNEDPUBLICKEY (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PIPEWAIT (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_POSTFIELDS (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_POSTFIELDSIZE (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_POSTFIELDSIZE_LARGE (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_POSTQUOTE (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_POSTREDIR (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PREQUOTE (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PREREQDATA (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PREREQFUNCTION (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PRE_PROXY (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROGRESSDATA (×1): not an answer: A libcurl easy-interface option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROGRESSFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROTOCOLS (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXYAUTH (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXYHEADER (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXYPASSWORD (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXYPORT (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXYTYPE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXYUSERNAME (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXYUSERPWD (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_CAINFO (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_CAINFO_BLOB (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_CAPATH (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_CRLFILE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_ISSUERCERT (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_ISSUERCERT_BLOB (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_KEYPASSWD (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_PINNEDPUBLICKEY (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SERVICE_NAME (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSLCERT (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSLCERTTYPE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSLCERT_BLOB (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSLKEY (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSLKEYTYPE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSLKEY_BLOB (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSLVERSION (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_PROXY_SSL_CIPHER_LIST (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_SSL_OPTIONS (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_SSL_VERIFYHOST (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_SSL_VERIFYPEER (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_TLS13_CIPHERS (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_TLSAUTH_PASSWORD (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_TLSAUTH_TYPE (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_TLSAUTH_USERNAME (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_PROXY_TRANSFER_MODE (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RANDOM_FILE (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_READDATA (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_READFUNCTION (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_REDIR_PROTOCOLS (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_REQUEST_TARGET (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RESOLVER_START_DATA (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RESOLVER_START_FUNCTION (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RESUME_FROM (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RESUME_FROM_LARGE (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RTSP_CLIENT_CSEQ (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RTSP_REQUEST (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RTSP_SERVER_CSEQ (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RTSP_SESSION_ID (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RTSP_STREAM_URI (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_RTSP_TRANSPORT (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_SASL_AUTHZID (×1): not an answer: A libcurl option constant, not a Unix signal.
+- CURLOPT_SEEKDATA (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SEEKFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SERVICE_NAME (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SOCKOPTDATA (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SOCKOPTFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SOCKS5_AUTH (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SOCKS5_GSSAPI_NEC (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SOCKS5_GSSAPI_SERVICE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_AUTH_TYPES (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_COMPRESSION (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_HOST_PUBLIC_KEY_MD5 (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_HOST_PUBLIC_KEY_SHA256 (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_KEYDATA (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_KEYFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_KNOWNHOSTS (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_PRIVATE_KEYFILE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSH_PUBLIC_KEYFILE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSLCERTTYPE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSLCERT_BLOB (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSLENGINE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSLENGINE_DEFAULT (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSLKEYTYPE (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSLKEY_BLOB (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSLVERSION (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSL_CIPHER_LIST (×1): not an answer: A libcurl option name, not a Unix signal in signal.h or signal(7).
+- CURLOPT_SSL_CTX_DATA (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_CTX_FUNCTION (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_EC_CURVES (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_ENABLE_ALPN (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_ENABLE_NPN (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_FALSESTART (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_OPTIONS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_SESSIONID_CACHE (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_VERIFYHOST (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_VERIFYPEER (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SSL_VERIFYSTATUS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_STREAM_DEPENDS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_STREAM_DEPENDS_E (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_STREAM_WEIGHT (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_SUPPRESS_CONNECT_HEADERS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TCP_FASTOPEN (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TCP_KEEPALIVE (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TCP_KEEPIDLE (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TCP_KEEPINTVL (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TCP_NODELAY (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TELNETOPTIONS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TFTP_BLKSIZE (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TFTP_NO_OPTIONS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TIMECONDITION (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TIMEOUT_MS (×1): not an answer: A libcurl easy-handle option, not a Unix signal.
+- CURLOPT_TIMEVALUE (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TIMEVALUE_LARGE (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TLS13_CIPHERS (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TLSAUTH_PASSWORD (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TLSAUTH_TYPE (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TLSAUTH_USERNAME (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TRAILERDATA (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TRAILERFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TRANSFERTEXT (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_TRANSFER_ENCODING (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_UNIX_SOCKET_PATH (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_UNRESTRICTED_AUTH (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_UPKEEP_INTERVAL_MS (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_UPLOAD_BUFFERSIZE (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_USERAGENT (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_USERNAME (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_WILDCARDMATCH (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_WRITEDATA (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_WRITEFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_XFERINFODATA (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_XFERINFOFUNCTION (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLOPT_XOAUTH2_BEARER (×1): not an answer: A libcurl option name, not a Unix signal.
+- CURLSHOPT_LOCKFUNC (×1): not an answer: A libcurl share-handle option name, not a Unix signal.
+- CURLSHOPT_UNLOCKFUNC (×1): not an answer: A libcurl share-handle option name, not a Unix signal.
+- CURLSHOPT_UNSHARE (×1): not an answer: A libcurl share-handle option name, not a Unix signal.
+- CURLSHOPT_USERDATA (×1): not an answer: A libcurl share-handle option constant, not a Unix signal.
+- Capture::Tiny (×1): not an answer: A Perl module, not a Unix signal.
+- Carp (×1): not an answer: A Perl module, not a Unix signal.
+- Class::Struct (×1): not an answer: A Perl module, not a Unix signal.
+- Code Review (×1): not an answer: A software development practice, not a Unix signal.
+- Code of Conduct (×1): not an answer: A project governance document, not a Unix signal.
+- Community (×1): not an answer: A general concept, not a Unix signal.
+- Community Community (×1): not an answer: Not a Unix signal; a repeated word.
+- Community forum (×1): not an answer: A website feature, not a Unix signal.
+- Compress::Raw::Bzip2 (×1): not an answer: A Perl module, not a Unix signal.
+- Compress::Raw::Zlib (×1): not an answer: A Perl module, not a Unix signal.
+- Compress::Zlib (×1): not an answer: A Perl module, not a Unix signal.
+- Config (×1): not an answer: A Perl module, not a Unix signal.
+- Config::Extensions (×1): not an answer: A Perl module, not a Unix signal.
+- Config::Perl::V (×1): not an answer: A Perl module, not a Unix signal.
+- Contact (×1): not an answer: A general word, not a Unix signal.
+- Continuous Integration Service (×1): not an answer: A development tool category, not a Unix signal.
+- Copyright © 1993 (×1): not an answer: Copyright notice text, not a Unix signal.
+- Cwd (×1): not an answer: A Perl module, not a Unix signal.
+- DBD::File (×1): not an answer: A Perl DBI driver module, not a Unix signal.
+- DBD::File::Developers (×1): not an answer: A Perl documentation page, not a Unix signal.
+- DBD::File::HowTo (×1): not an answer: A Perl documentation page, not a Unix signal.
+- DBD::File::Roadmap (×1): not an answer: A Perl documentation page, not a Unix signal.
+- DBD::Gofer (×1): not an answer: A Perl DBI driver module, not a Unix signal.
+- DBD::Gofer::Policy::Base (×1): not an answer: A Perl DBI class, not a Unix signal.
+- DBD::Gofer::Policy::classic (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Gofer::Policy::pedantic (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Gofer::Policy::rush (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Gofer::Transport::Base (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Gofer::Transport::corostream (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Gofer::Transport::null (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Gofer::Transport::pipeone (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Gofer::Transport::stream (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Mem (×1): not an answer: A Perl DBI driver name, not a Unix signal.
+- DBD::Proxy (×1): not an answer: A Perl DBI driver name, not a Unix signal.
+- DBD::SQLite (×1): not an answer: A Perl DBI driver name, not a Unix signal.
+- DBD::SQLite::Constants (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::SQLite::Cookbook (×1): not an answer: A Perl DBI documentation page name, not a Unix signal.
+- DBD::SQLite::Fulltext_search (×1): not an answer: A Perl DBI documentation page name, not a Unix signal.
+- DBD::SQLite::VirtualTable (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::SQLite::VirtualTable::FileContent (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::SQLite::VirtualTable::PerlData (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBD::Sponge (×1): not an answer: A Perl DBI driver name, not a Unix signal.
+- DBD::mysql (×1): not an answer: A Perl DBI driver name, not a Unix signal.
+- DBD::mysql::INSTALL (×1): not an answer: A Perl DBI documentation page name, not a Unix signal.
+- DBI::Const::GetInfo::ANSI (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::Const::GetInfo::ODBC (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::Const::GetInfoReturn (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::Const::GetInfoType (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::DBD::Metadata (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::DBD::SqlEngine (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::DBD::SqlEngine::Developers (×1): not an answer: A Perl DBI documentation page name, not a Unix signal.
+- DBI::DBD::SqlEngine::HowTo (×1): not an answer: A Perl DBI documentation page name, not a Unix signal.
+- DBI::Gofer::Execute (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Request (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Response (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Serializer::Base (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Serializer::DataDumper (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Serializer::Storable (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Transport::Base (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Transport::pipeone (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Gofer::Transport::stream (×1): not an answer: A Perl DBI::Gofer module name, not a Unix signal.
+- DBI::Profile (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::ProfileData (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::ProfileDumper (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::ProfileDumper::Apache (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::ProfileSubs (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::ProxyServer (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::PurePerl (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::SQL::Nano (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBI::Util::CacheMemory (×1): not an answer: A Perl DBI module name, not a Unix signal.
+- DBM_Filter (×1): not an answer: A Perl DBM_Filter module name, not a Unix signal.
+- DBM_Filter::compress (×1): not an answer: A Perl DBM_Filter module name, not a Unix signal.
+- DBM_Filter::encode (×1): not an answer: A Perl DBM_Filter module name, not a Unix signal.
+- DBM_Filter::int32 (×1): not an answer: A Perl DBM_Filter module name, not a Unix signal.
+- DBM_Filter::null (×1): not an answer: A Perl DBM filter name, not a Unix signal.
+- DBM_Filter::utf8 (×1): not an answer: A Perl DBM filter name, not a Unix signal.
+- DB_File (×1): not an answer: A Perl module for Berkeley DB, not a Unix signal.
+- DESCRIPTION (×1): not an answer: A man page section heading, not a Unix signal.
+- Data::Dumper (×1): not an answer: A Perl module, not a Unix signal.
+- Devel::Loaded (×1): not an answer: A Perl module, not a Unix signal.
+- Devel::PPPort (×1): not an answer: A Perl module, not a Unix signal.
+- Devel::Peek (×1): not an answer: A Perl module, not a Unix signal.
+- Devel::SelfStubber (×1): not an answer: A Perl module, not a Unix signal.
+- Developers (×1): not an answer: A generic word, not a Unix signal.
+- Developers Developers (×1): not an answer: Web page or marketing text, not a Unix signal.
+- Digest (×1): not an answer: A Perl namespace, not a Unix signal.
+- Digest::MD5 (×1): not an answer: A Perl module, not a Unix signal.
+- Digest::SHA (×1): not an answer: A Perl module, not a Unix signal.
+- Digest::base (×1): not an answer: A Perl module, not a Unix signal.
+- Digest::file (×1): not an answer: A Perl module, not a Unix signal.
+- DirHandle (×1): not an answer: A Perl module, not a Unix signal.
+- Document Information (×1): not an answer: Web page text, not a Unix signal.
+- Documentation (×1): not an answer: A generic word, not a Unix signal.
+- Documentation Accessibility (×1): not an answer: Web page text, not a Unix signal.
+- Documentation Documentation (×1): not an answer: Web page text, not a Unix signal.
+- Documentation Home (×1): not an answer: Web page navigation text, not a Unix signal.
+- Documentation Project Primer (×1): not an answer: Documentation title text, not a Unix signal.
+- Documentation portal (×1): not an answer: Web page text, not a Unix signal.
+- Donations (×1): not an answer: Web page text, not a Unix signal.
+- Dumpvalue (×1): not an answer: Dumpvalue is a Perl core module for dumping variables, not a Unix signal.
+- DynaLoader (×1): not an answer: DynaLoader is a Perl module for loading shared objects, not a Unix signal.
+- ERRORS (×1): not an answer: ERRORS is a section heading common in man pages, not a signal name.
+- Encode (×1): not an answer: Encode is a Perl module for character encodings, not a Unix signal.
+- Encode::Alias (×1): not an answer: Encode::Alias is a Perl module for encoding aliases, not a Unix signal.
+- Encode::Byte (×1): not an answer: Encode::Byte is a Perl module for single-byte encodings, not a Unix signal.
+- Encode::CJKConstants (×1): not an answer: Encode::CJKConstants is a Perl module for CJK constants, not a Unix signal.
+- Encode::CN (×1): not an answer: Encode::CN is a Perl module for Chinese encodings, not a Unix signal.
+- Encode::CN::HZ (×1): not an answer: Encode::CN::HZ is a Perl module for the HZ encoding, not a Unix signal.
+- Encode::Config (×1): not an answer: Encode::Config is a Perl module for encoding configuration, not a Unix signal.
+- Encode::EBCDIC (×1): not an answer: Encode::EBCDIC is a Perl module for EBCDIC encodings, not a Unix signal.
+- Encode::Encoder (×1): not an answer: Encode::Encoder is a Perl module for encoding data, not a Unix signal.
+- Encode::Encoding (×1): not an answer: Encode::Encoding is a Perl base class for encodings, not a Unix signal.
+- Encode::GSM0338 (×1): not an answer: Encode::GSM0338 is a Perl module for the GSM 03.38 encoding, not a Unix signal.
+- Encode::Guess (×1): not an answer: Encode::Guess is a Perl module for guessing encodings, not a Unix signal.
+- Encode::JP (×1): not an answer: Encode::JP is a Perl module for Japanese encodings, not a Unix signal.
+- Encode::JP::H2Z (×1): not an answer: Encode::JP::H2Z is a Perl module for half-width/full-width conversion, not a Unix signal.
+- Encode::JP::JIS7 (×1): not an answer: Encode::JP::JIS7 is a Perl module for the JIS 7-bit encoding, not a Unix signal.
+- Encode::KR (×1): not an answer: Encode::KR is a Perl module for Korean encodings, not a Unix signal.
+- Encode::KR::2022_KR (×1): not an answer: Encode::KR::2022_KR is a Perl module for the ISO-2022-KR encoding, not a Unix signal.
+- Encode::MIME::Header (×1): not an answer: Encode::MIME::Header is a Perl module for MIME headers, not a Unix signal.
+- Encode::MIME::Name (×1): not an answer: Encode::MIME::Name is a Perl module for MIME encoding names, not a Unix signal.
+- Encode::PerlIO (×1): not an answer: Encode::PerlIO is a Perl module for PerlIO encoding layers, not a Unix signal.
+- Encode::Supported (×1): not an answer: Encode::Supported is a Perl documentation module listing encodings, not a Unix signal.
+- Encode::Symbol (×1): not an answer: Encode::Symbol is a Perl module for symbol encodings, not a Unix signal.
+- Encode::TW (×1): not an answer: A Perl module namespace for Taiwanese encodings, not a Unix signal.
+- Encode::Unicode (×1): not an answer: A Perl module for Unicode encodings, not a Unix signal.
+- Encode::Unicode::UTF7 (×1): not an answer: A Perl module for UTF-7 encoding, not a Unix signal.
+- English (×1): not an answer: A Perl module that provides readable aliases for special variables, not a Unix signal.
+- Env (×1): not an answer: A Perl module for accessing environment variables as scalars, not a Unix signal.
+- Errno (×1): not an answer: A Perl module exposing errno values, not a Unix signal.
+- Events (×1): not an answer: A Perl event-loop module on CPAN, not a Unix signal.
+- Exit Print View (×1): not an answer: This is page text, not a Unix signal.
+- Exporter (×1): not an answer: A Perl core module for exporting symbols, not a Unix signal.
+- Exporter::Heavy (×1): not an answer: An internal Perl module used by Exporter, not a Unix signal.
+- ExtUtils::CBuilder (×1): not an answer: A Perl module for compiling C code, not a Unix signal.
+- ExtUtils::CBuilder::Platform::Windows (×1): not an answer: A Perl module for Windows build support, not a Unix signal.
+- ExtUtils::Command (×1): not an answer: A Perl module of file utilities for builds, not a Unix signal.
+- ExtUtils::Command::MM (×1): not an answer: A Perl module of build commands for Makefiles, not a Unix signal.
+- ExtUtils::Constant (×1): not an answer: A Perl module that generates constant XS code, not a Unix signal.
+- ExtUtils::Constant::Base (×1): not an answer: A Perl module base class for constant generation, not a Unix signal.
+- ExtUtils::Constant::Utils (×1): not an answer: A Perl helper module for constant generation, not a Unix signal.
+- ExtUtils::Constant::XS (×1): not an answer: A Perl module generating XS constant code, not a Unix signal.
+- ExtUtils::Embed (×1): not an answer: A Perl module giving flags for embedding Perl, not a Unix signal.
+- ExtUtils::Install (×1): not an answer: A Perl module for installing modules, not a Unix signal.
+- ExtUtils::Installed (×1): not an answer: A Perl module that lists installed packages, not a Unix signal.
+- ExtUtils::Liblist (×1): not an answer: A Perl module for resolving library lists, not a Unix signal.
+- ExtUtils::MM (×1): not an answer: A Perl module for MakeMaker support, not a Unix signal.
+- ExtUtils::MM_AIX (×1): not an answer: A Perl MakeMaker module for AIX, not a Unix signal.
+- ExtUtils::MM_Any (×1): not an answer: A Perl MakeMaker base module, not a Unix signal.
+- ExtUtils::MM_BeOS (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_Cygwin (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_DOS (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_Darwin (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_MacOS (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_NW5 (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_OS2 (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_QNX (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_UWIN (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_Unix (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_VMS (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_VOS (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_Win32 (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MM_Win95 (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MY (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MakeMaker (×1): not an answer: A Perl build-tooling module, not a Unix signal.
+- ExtUtils::MakeMaker::Config (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MakeMaker::FAQ (×1): not an answer: A Perl documentation page in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MakeMaker::Locale (×1): not an answer: A Perl module in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::MakeMaker::Tutorial (×1): not an answer: A Perl documentation page in the ExtUtils::MakeMaker namespace, not a Unix signal.
+- ExtUtils::Manifest (×1): not an answer: A Perl module for managing distribution manifests, not a Unix signal.
+- ExtUtils::Miniperl (×1): not an answer: A Perl module for building a minimal perl binary, not a Unix signal.
+- ExtUtils::Mkbootstrap (×1): not an answer: A Perl module for generating bootstrap files, not a Unix signal.
+- ExtUtils::Mksymlists (×1): not an answer: A Perl module for generating linker symbol lists, not a Unix signal.
+- ExtUtils::Packlist (×1): not an answer: A Perl module for tracking installed files, not a Unix signal.
+- ExtUtils::ParseXS (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::ParseXS::Constants (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::ParseXS::Eval (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::ParseXS::Utilities (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::Typemaps (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::Typemaps::Cmd (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::Typemaps::InputMap (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::Typemaps::OutputMap (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::Typemaps::Type (×1): not an answer: A Perl module name, not a Unix signal.
+- ExtUtils::testlib (×1): not an answer: A Perl module name, not a Unix signal.
+- FUTEX_WAIT (×1): not an answer: A Linux futex operation code, not a signal.
+- FUTEX_WAIT_BITSET (×1): not an answer: A Linux futex operation code, not a signal.
+- FUTURE DIRECTIONS (×1): not an answer: Section heading from page text, not a signal.
+- F_GETSIG (×1): not an answer: An fcntl command constant, not a signal name in signal.h or signal(7).
+- Fatal (×1): not an answer: A Perl module name, not a Unix signal.
+- FcAtomicCreate (×1): not an answer: A Fontconfig library function, not a signal.
+- FcAtomicDeleteNew (×1): not an answer: A Fontconfig library function, not a signal.
+- FcAtomicDestroy (×1): not an answer: A Fontconfig library function, not a signal.
+- FcAtomicLock (×1): not an answer: A Fontconfig library function, not a signal.
+- FcAtomicNewFile (×1): not an answer: A Fontconfig library function, not a signal.
+- FcAtomicOrigFile (×1): not an answer: A Fontconfig library function, not a signal.
+- FcAtomicReplaceOrig (×1): not an answer: A Fontconfig library function, not a signal.
+- FcAtomicUnlock (×1): not an answer: A Fontconfig library function, not a signal.
+- FcBlanksAdd (×1): not an answer: A Fontconfig library function, not a signal.
+- FcBlanksCreate (×1): not an answer: A Fontconfig library function, not a signal.
+- FcBlanksDestroy (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcBlanksIsMember (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCacheCopySet (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCacheCreateTagFile (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCacheDir (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCacheNumFont (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCacheNumSubdir (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCacheSubdir (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetAddChar (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetCopy (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetCount (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetCoverage (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetCreate (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetDelChar (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetDestroy (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetEqual (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetFirstPage (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetHasChar (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetIntersect (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetIntersectCount (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetIsSubset (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetMerge (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetNew (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetNextPage (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetSubtract (×1): not an answer: A fontconfig library function, not a Unix signal from signal.h or signal(7).
+- FcCharSetSubtractCount (×1): not an answer: A fontconfig library function name, not a Unix signal in signal.h or signal(7).
+- FcCharSetUnion (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigAppFontAddDir (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigAppFontAddFile (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigAppFontClear (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigBuildFonts (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigCreate (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigDestroy (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigEnableHome (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigFileInfoIterGet (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigFileInfoIterInit (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigFileInfoIterNext (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigFilename (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetBlanks (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetCache (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetCacheDirs (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetConfigDirs (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetConfigFiles (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetCurrent (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetFilename (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetFontDirs (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetFonts (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetRescanInterval (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigGetSysRoot (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigHome (×1): not an answer: A fontconfig library function name, not a Unix signal.
+- FcConfigParseAndLoad (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigParseAndLoadFromMemory (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigReference (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigSetCurrent (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigSetRescanInterval (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigSetSysRoot (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigSubstitute (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigSubstituteWithPat (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcConfigUptoDate (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDefaultSubstitute (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheClean (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheCreateUUID (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheDeleteUUID (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheLoad (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheLoadFile (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheRead (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheRescan (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheUnlink (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheUnload (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirCacheValid (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirSave (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcDirScan (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcFileIsDir (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcFileScan (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcFini (×1): not an answer: A Fontconfig library function, not a Unix signal.
+- FcFontList (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontMatch (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontRenderPrepare (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetAdd (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetCreate (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetDestroy (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetList (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetMatch (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetPrint (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetSort (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSetSortDestroy (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFontSort (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcFreeTypeCharIndex (×1): not an answer: Fontconfig FreeType helper function, not a Unix signal.
+- FcFreeTypeCharSet (×1): not an answer: Fontconfig FreeType helper function, not a Unix signal.
+- FcFreeTypeCharSetAndSpacing (×1): not an answer: Fontconfig FreeType helper function, not a Unix signal.
+- FcFreeTypeQuery (×1): not an answer: Fontconfig FreeType helper function, not a Unix signal.
+- FcFreeTypeQueryAll (×1): not an answer: Fontconfig FreeType helper function, not a Unix signal.
+- FcFreeTypeQueryFace (×1): not an answer: Fontconfig FreeType helper function, not a Unix signal.
+- FcGetDefaultLangs (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcGetLangs (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcGetVersion (×1): not an answer: Fontconfig library function, not a Unix signal.
+- FcInit (×1): not an answer: Fontconfig library initialisation function, not a Unix signal.
+- FcInitBringUptoDate (×1): not an answer: Fontconfig library initialisation function, not a Unix signal.
+- FcInitLoadConfig (×1): not an answer: Fontconfig library initialisation function, not a Unix signal.
+- FcInitLoadConfigAndFonts (×1): not an answer: Fontconfig library initialisation function, not a Unix signal.
+- FcInitReinitialize (×1): not an answer: It is a fontconfig library function, not a Unix signal.
+- FcIsLower (×1): not an answer: It is a fontconfig character-class function, not a Unix signal.
+- FcIsUpper (×1): not an answer: It is a fontconfig character-class function, not a Unix signal.
+- FcLangGetCharSet (×1): not an answer: It is a fontconfig language API function, not a Unix signal.
+- FcLangNormalize (×1): not an answer: It is a fontconfig language API function, not a Unix signal.
+- FcLangSetAdd (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetCompare (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetContains (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetCopy (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetCreate (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetDel (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetDestroy (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetEqual (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetGetLangs (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetHasLang (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetHash (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetSubtract (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcLangSetUnion (×1): not an answer: It is a fontconfig LangSet API function, not a Unix signal.
+- FcMatrixCopy (×1): not an answer: It is a fontconfig matrix API function, not a Unix signal.
+- FcMatrixEqual (×1): not an answer: It is a fontconfig matrix API function, not a Unix signal.
+- FcMatrixInit (×1): not an answer: It is a fontconfig matrix API function, not a Unix signal.
+- FcMatrixMultiply (×1): not an answer: It is a fontconfig matrix API function, not a Unix signal.
+- FcMatrixRotate (×1): not an answer: It is a fontconfig matrix API function, not a Unix signal.
+- FcMatrixScale (×1): not an answer: It is a fontconfig matrix API function, not a Unix signal.
+- FcMatrixShear (×1): not an answer: It is a fontconfig matrix API function, not a Unix signal.
+- FcNameConstant (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameGetConstant (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameGetObjectType (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameParse (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameRegisterConstants (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameRegisterObjectTypes (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameUnparse (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameUnregisterConstants (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcNameUnregisterObjectTypes (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcObjectSetAdd (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcObjectSetBuild (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcObjectSetCreate (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcObjectSetDestroy (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternAdd (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternAdd-Type (×1): not an answer: Not a Unix signal; a malformed fontconfig-style name.
+- FcPatternAddWeak (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternBuild (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternCreate (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternDel (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternDestroy (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternDuplicate (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternEqual (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternEqualSubset (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternFilter (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternFindIter (×1): not an answer: A fontconfig library function, not a Unix signal.
+- FcPatternFormat (×1): not an answer: A fontconfig pattern-formatting function, not a Unix signal.
+- FcPatternGet (×1): not an answer: A fontconfig pattern accessor function, not a Unix signal.
+- FcPatternGet-Type (×1): not an answer: Not a real fontconfig or signal identifier; the hyphen makes it invalid as a C name.
+- FcPatternGetWithBinding (×1): not an answer: A fontconfig pattern accessor function, not a Unix signal.
+- FcPatternHash (×1): not an answer: A fontconfig pattern hashing function, not a Unix signal.
+- FcPatternIterEqual (×1): not an answer: A fontconfig pattern iterator function, not a Unix signal.
+- FcPatternIterGetObject (×1): not an answer: A fontconfig pattern iterator function, not a Unix signal.
+- FcPatternIterGetValue (×1): not an answer: A fontconfig pattern iterator function, not a Unix signal.
+- FcPatternIterIsValid (×1): not an answer: A fontconfig pattern iterator function, not a Unix signal.
+- FcPatternIterNext (×1): not an answer: A fontconfig pattern iterator function, not a Unix signal.
+- FcPatternIterStart (×1): not an answer: A fontconfig pattern iterator function, not a Unix signal.
+- FcPatternIterValueCount (×1): not an answer: A fontconfig pattern iterator function, not a Unix signal.
+- FcPatternObjectCount (×1): not an answer: A fontconfig pattern function, not a Unix signal.
+- FcPatternPrint (×1): not an answer: A fontconfig pattern printing function, not a Unix signal.
+- FcPatternReference (×1): not an answer: A fontconfig pattern reference-counting function, not a Unix signal.
+- FcPatternRemove (×1): not an answer: A fontconfig pattern function, not a Unix signal.
+- FcRangeCopy (×1): not an answer: A fontconfig range function, not a Unix signal.
+- FcRangeCreateDouble (×1): not an answer: A fontconfig range constructor, not a Unix signal.
+- FcRangeCreateInteger (×1): not an answer: A fontconfig range constructor, not a Unix signal.
+- FcRangeDestroy (×1): not an answer: A fontconfig range destructor, not a Unix signal.
+- FcRangeGetDouble (×1): not an answer: A fontconfig range accessor function, not a Unix signal.
+- FcStrBasename (×1): not an answer: A fontconfig string utility function, not a Unix signal.
+- FcStrBuildFilename (×1): not an answer: A fontconfig string utility function, not a Unix signal.
+- FcStrCmp (×1): not an answer: A fontconfig string comparison function, not a Unix signal.
+- FcStrCmpIgnoreCase (×1): not an answer: A fontconfig string comparison function, not a Unix signal.
+- FcStrCopy (×1): not an answer: A fontconfig string-utility function, not a Unix signal name.
+- FcStrCopyFilename (×1): not an answer: A fontconfig filename-handling function, not a Unix signal name.
+- FcStrDirname (×1): not an answer: A fontconfig string function for directory names, not a Unix signal name.
+- FcStrDowncase (×1): not an answer: A fontconfig string function for lowercasing, not a Unix signal name.
+- FcStrFree (×1): not an answer: A fontconfig memory-release function, not a Unix signal name.
+- FcStrListCreate (×1): not an answer: A fontconfig string-list function, not a Unix signal name.
+- FcStrListDone (×1): not an answer: A fontconfig string-list function, not a Unix signal name.
+- FcStrListFirst (×1): not an answer: A fontconfig string-list iterator function, not a Unix signal name.
+- FcStrListNext (×1): not an answer: A fontconfig string-list iterator function, not a Unix signal name.
+- FcStrPlus (×1): not an answer: A fontconfig string-concatenation function, not a Unix signal name.
+- FcStrSetAdd (×1): not an answer: A fontconfig string-set function, not a Unix signal name.
+- FcStrSetAddFilename (×1): not an answer: A fontconfig string-set function, not a Unix signal name.
+- FcStrSetCreate (×1): not an answer: A fontconfig string-set function, not a Unix signal name.
+- FcStrSetDel (×1): not an answer: A fontconfig string-set function, not a Unix signal name.
+- FcStrSetDestroy (×1): not an answer: A fontconfig string-set function, not a Unix signal name.
+- FcStrSetEqual (×1): not an answer: A fontconfig string-set function, not a Unix signal name.
+- FcStrSetMember (×1): not an answer: A fontconfig string-set function, not a Unix signal name.
+- FcStrStr (×1): not an answer: A fontconfig substring-search function, not a Unix signal name.
+- FcStrStrIgnoreCase (×1): not an answer: A fontconfig case-insensitive substring-search function, not a Unix signal name.
+- FcToLower (×1): not an answer: A fontconfig character-lowercasing function, not a Unix signal name.
+- FcUcs4ToUtf8 (×1): not an answer: A fontconfig Unicode encoding conversion function, not a Unix signal name.
+- FcUtf16Len (×1): not an answer: A fontconfig UTF-16 length function, not a Unix signal name.
+- FcUtf16ToUcs4 (×1): not an answer: A fontconfig Unicode conversion function, not a Unix signal name.
+- FcUtf8Len (×1): not an answer: A fontconfig UTF-8 length function, not a Unix signal name.
+- FcUtf8ToUcs4 (×1): not an answer: A fontconfig Unicode conversion function, not a Unix signal name.
+- FcValueDestroy (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- FcValueEqual (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- FcValuePrint (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- FcValueSave (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- FcWeightFromOpenType (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- FcWeightFromOpenTypeDouble (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- FcWeightToOpenType (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- FcWeightToOpenTypeDouble (×1): not an answer: It is a fontconfig function, not a Unix signal.
+- Fcntl (×1): not an answer: It is a Perl module (and a C header, fcntl.h), not a signal.
+- Features (×1): not an answer: It is a generic word, not a Unix signal name.
+- Feedback (×1): not an answer: It is a generic word, not a Unix signal name.
+- File::Basename (×1): not an answer: It is a Perl module, not a signal.
+- File::Compare (×1): not an answer: It is a Perl module, not a signal.
+- File::Copy (×1): not an answer: It is a Perl module, not a signal.
+- File::DosGlob (×1): not an answer: It is a Perl module, not a signal.
+- File::Fetch (×1): not an answer: It is a Perl module, not a signal.
+- File::Find (×1): not an answer: It is a Perl module, not a signal.
+- File::Glob (×1): not an answer: It is a Perl module, not a signal.
+- File::GlobMapper (×1): not an answer: It is a Perl module, not a signal.
+- File::Path (×1): not an answer: It is a Perl module, not a signal.
+- File::Spec (×1): not an answer: It is a Perl module, not a signal.
+- File::Spec::AmigaOS (×1): not an answer: It is a Perl module, not a signal.
+- File::Spec::Cygwin (×1): not an answer: It is a Perl module, not a signal.
+- File::Spec::Epoc (×1): not an answer: It is a Perl module, not a signal.
+- File::Spec::Functions (×1): not an answer: It is a Perl module, not a signal.
+- File::Spec::Mac (×1): not an answer: This is a Perl module class, not a Unix signal.
+- File::Spec::OS2 (×1): not an answer: This is a Perl module class, not a Unix signal.
+- File::Spec::Unix (×1): not an answer: This is a Perl module class, not a Unix signal.
+- File::Spec::VMS (×1): not an answer: This is a Perl module class, not a Unix signal.
+- File::Spec::Win32 (×1): not an answer: This is a Perl module class, not a Unix signal.
+- File::Temp (×1): not an answer: This is a Perl module, not a Unix signal.
+- File::Which (×1): not an answer: This is a Perl module, not a Unix signal.
+- File::chdir (×1): not an answer: This is a Perl module, not a Unix signal.
+- File::stat (×1): not an answer: This is a Perl module, not a Unix signal.
+- FileCache (×1): not an answer: This is a Perl module, not a Unix signal.
+- FileHandle (×1): not an answer: This is a Perl module, not a Unix signal.
+- Filter::Simple (×1): not an answer: This is a Perl module, not a Unix signal.
+- Filter::Util::Call (×1): not an answer: This is a Perl module, not a Unix signal.
+- FindBin (×1): not an answer: This is a Perl module, not a Unix signal.
+- Forums (×1): not an answer: This is website navigation text, not a Unix signal.
+- FreeBSD (×1): not an answer: This is an operating system name, not a signal.
+- FreeBSD Foundation (×1): not an answer: This is an organisation name, not a Unix signal.
+- FreeBSD Journal (×1): not an answer: This is a publication name, not a Unix signal.
+- GDBM_File (×1): not an answer: This is a Perl module for GDBM databases, not a Unix signal.
+- Get FreeBSD (×1): not an answer: This is website call-to-action text, not a Unix signal.
+- Get FreeBSD Get FreeBSD (×1): not an answer: This is repeated website text, not a Unix signal.
+- Get involved (×1): not an answer: This is website navigation text, not a Unix signal.
+- Getopt::Long (×1): not an answer: This is a Perl module, not a Unix signal.
+- Getopt::Std (×1): not an answer: This is a Perl module, not a Unix signal.
+- Git Repository (×1): not an answer: This is website link text, not a Unix signal.
+- GitHub Mirror (×1): not an answer: Not a Unix signal; it names a web hosting or mirroring service.
+- Go to main content (×1): not an answer: Not a Unix signal; it is a web accessibility skip-link label.
+- HTML::Entities (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTML::Filter (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTML::HeadParser (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTML::LinkExtor (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTML::Parser (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTML::PullParser (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTML::Tagset (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTML::TokeParser (×1): not an answer: Not a Unix signal; it is a Perl module.
+- HTTP::Tiny (×1): not an answer: Not a Unix signal; it is a Perl module.
+- Handbook (×1): not an answer: Not a Unix signal; it is a generic document term.
+- Hash::Util (×1): not an answer: Not a Unix signal; it is a Perl module.
+- Hash::Util::FieldHash (×1): not an answer: Not a Unix signal; it is a Perl module.
+- I18N::Collate (×1): not an answer: Not a Unix signal; it is a Perl module.
+- I18N::LangTags (×1): not an answer: Not a Unix signal; it is a Perl module.
+- I18N::LangTags::Detect (×1): not an answer: Not a Unix signal; it is a Perl module.
+- I18N::LangTags::List (×1): not an answer: Not a Unix signal; it is a Perl module.
+- I18N::Langinfo (×1): not an answer: Not a Unix signal; it is a Perl module.
+- IO::Compress::Base (×1): not an answer: Not a Unix signal; it is a Perl module.
+- IO::Compress::Bzip2 (×1): not an answer: Not a Unix signal; it is a Perl module.
+- IO::Compress::Deflate (×1): not an answer: Not a Unix signal; it is a Perl module.
+- IO::Compress::FAQ (×1): not an answer: Not a Unix signal; it is a Perl module documentation page.
+- IO::Compress::Gzip (×1): not an answer: Not a Unix signal; it is a Perl module.
+- IO::Compress::RawDeflate (×1): not an answer: Not a Unix signal; it is a Perl module.
+- IO::Compress::Zip (×1): not an answer: A Perl module for creating ZIP archives, not a Unix signal.
+- IO::Dir (×1): not an answer: A Perl module for directory handle access, not a Unix signal.
+- IO::File (×1): not an answer: A Perl module for file handle objects, not a Unix signal.
+- IO::Handle (×1): not an answer: A Perl module for IO handle objects, not a Unix signal.
+- IO::Pipe (×1): not an answer: A Perl module for pipe objects, not a Unix signal.
+- IO::Poll (×1): not an answer: A Perl module wrapping poll(), not a Unix signal.
+- IO::Seekable (×1): not an answer: A Perl module for seekable handles, not a Unix signal.
+- IO::Select (×1): not an answer: A Perl module wrapping select(), not a Unix signal.
+- IO::Socket (×1): not an answer: A Perl module for socket objects, not a Unix signal.
+- IO::Socket::INET (×1): not an answer: A Perl module for INET sockets, not a Unix signal.
+- IO::Socket::IP (×1): not an answer: A Perl module for IPv4/IPv6 sockets, not a Unix signal.
+- IO::Socket::UNIX (×1): not an answer: A Perl module for UNIX domain sockets, not a Unix signal.
+- IO::Uncompress::AnyInflate (×1): not an answer: A Perl module for decompressing zlib data, not a Unix signal.
+- IO::Uncompress::AnyUncompress (×1): not an answer: A Perl module for auto-detecting compressed formats, not a Unix signal.
+- IO::Uncompress::Base (×1): not an answer: A Perl base class for decompression modules, not a Unix signal.
+- IO::Uncompress::Bunzip2 (×1): not an answer: A Perl module for bzip2 decompression, not a Unix signal.
+- IO::Uncompress::Gunzip (×1): not an answer: A Perl module for gzip decompression, not a Unix signal.
+- IO::Uncompress::Inflate (×1): not an answer: A Perl module for zlib decompression, not a Unix signal.
+- IO::Uncompress::RawInflate (×1): not an answer: A Perl module for raw deflate decompression, not a Unix signal.
+- IO::Uncompress::Unzip (×1): not an answer: A Perl module for ZIP extraction, not a Unix signal.
+- IO::Zlib (×1): not an answer: A Perl module giving gzip file handles, not a Unix signal.
+- IPC::Cmd (×1): not an answer: A Perl module for running external commands, not a Unix signal.
+- IPC::Msg (×1): not an answer: A Perl module wrapping System V message queues, not a Unix signal.
+- IPC::Open2 (×1): not an answer: A Perl module for two-way process pipes, not a Unix signal.
+- IPC::Open3 (×1): not an answer: A Perl module for three-way process pipes, not a Unix signal.
+- IPC::Semaphore (×1): not an answer: Perl module name, not a Unix signal.
+- IPC::SharedMem (×1): not an answer: Perl module name, not a Unix signal.
+- IPC::SysV (×1): not an answer: Perl module name, not a Unix signal.
+- IRC Channels (×1): not an answer: IRC concept, not a Unix signal.
+- Image::Magick (×1): not an answer: Perl module name, not a Unix signal.
+- Image::Magick::Q16 (×1): not an answer: Perl module name, not a Unix signal.
+- Interface Stability (×1): not an answer: Documentation concept, not a Unix signal.
+- Internals (×1): not an answer: Generic section heading, not a Unix signal.
+- Intro (×1): not an answer: Section heading, not a Unix signal.
+- Introduction (×1): not an answer: Section heading, not a Unix signal.
+- JSON::PP::Boolean (×1): not an answer: Perl class name, not a Unix signal.
+- LIBRARY (×1): not an answer: Generic word, not a Unix signal.
+- Library Interfaces and Headers (×1): not an answer: Documentation section title, not a Unix signal.
+- Licensing (×1): not an answer: Generic topic, not a Unix signal.
+- Linux/UNIX system programming training (×1): not an answer: Training course title, not a Unix signal.
+- List::Util (×1): not an answer: Perl module name, not a Unix signal.
+- List::Util::XS (×1): not an answer: Perl module name, not a Unix signal.
+- Locale::Maketext (×1): not an answer: Perl module name, not a Unix signal.
+- Locale::Maketext::Cookbook (×1): not an answer: Perl documentation name, not a Unix signal.
+- Locale::Maketext::Guts (×1): not an answer: Perl module-style name, not a Unix signal.
+- Locale::Maketext::GutsLoader (×1): not an answer: Perl module-style name, not a Unix signal.
+- Locale::Maketext::Simple (×1): not an answer: Perl module name, not a Unix signal.
+- Locale::Maketext::TPJ13 (×1): not an answer: Perl article or example name, not a Unix signal.
+- Locale::gettext (×1): not an answer: Perl module name, not a Unix signal.
+- MIME::Base64 (×1): not an answer: Perl module name, not a Unix signal.
+- MIME::QuotedPrint (×1): not an answer: A Perl module name, not a Unix signal.
+- Mailing lists (×1): not an answer: Describes a kind of resource, not a signal.
+- Main Index (×1): not an answer: Page text or a documentation heading, not a signal.
+- Manual pages (×1): not an answer: Refers to documentation, not a signal.
+- Math::BigFloat (×1): not an answer: A Perl module name, not a Unix signal.
+- Math::BigInt (×1): not an answer: A Perl module name, not a Unix signal.
+- Math::BigInt::Calc (×1): not an answer: A Perl module name, not a Unix signal.
+- Math::BigInt::FastCalc (×1): not an answer: A Perl module name, not a Unix signal.
+- Math::BigInt::Lib (×1): not an answer: A Perl module name, not a Unix signal.
+- Math::BigRat (×1): not an answer: A Perl module name, not a Unix signal.
+- Math::Complex (×1): not an answer: A Perl module name, not a Unix signal.
+- Math::Trig (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize::AnyDBM_File (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize::Expire (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize::ExpireFile (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize::ExpireTest (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize::NDBM_File (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize::SDBM_File (×1): not an answer: A Perl module name, not a Unix signal.
+- Memoize::Storable (×1): not an answer: A Perl module name, not a Unix signal.
+- Michael Kerrisk (×1): not an answer: A person's name (author of the man-pages), not a signal.
+- ModPerl::BuildMM (×1): not an answer: A Perl module name, not a Unix signal.
+- ModPerl::CScan (×1): not an answer: A Perl module name, not a Unix signal.
+- ModPerl::Code (×1): not an answer: A Perl module name, not a Unix signal.
+- ModPerl::Config (×1): not an answer: A Perl module name, not a Unix signal.
+- ModPerl::Const (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::Global (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::MM (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::MethodLookup (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::PerlRun (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::PerlRunPrefork (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::Registry (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::RegistryBB (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::RegistryCooker (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::RegistryLoader (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::RegistryPrefork (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- ModPerl::Util (×1): not an answer: A Perl mod_perl module name, not a Unix signal.
+- Module::CoreList (×1): not an answer: A Perl core module name, not a Unix signal.
+- Module::CoreList::Utils (×1): not an answer: A Perl core module name, not a Unix signal.
+- Module::Load (×1): not an answer: A Perl core module name, not a Unix signal.
+- Module::Load::Conditional (×1): not an answer: A Perl core module name, not a Unix signal.
+- Module::Loaded (×1): not an answer: A Perl core module name, not a Unix signal.
+- Module::Metadata (×1): not an answer: A Perl core module name, not a Unix signal.
+- NAME (×1): not an answer: A man page section heading, not a signal.
+- NDBM_File (×1): not an answer: A Perl DBM binding module, not a Unix signal.
+- NOTES (×1): not an answer: A man page section heading, not a signal.
+- Net::Cmd (×1): not an answer: A Perl networking module name, not a Unix signal.
+- Net::Config (×1): not an answer: A Perl networking module name, not a Unix signal.
+- Net::Domain (×1): not an answer: A Perl networking module name, not a Unix signal.
+- Net::FTP (×1): not an answer: A Perl FTP module name, not a Unix signal.
+- Net::NNTP (×1): not an answer: A Perl networking module, not a Unix signal.
+- Net::Netrc (×1): not an answer: A Perl module for .netrc files, not a Unix signal.
+- Net::POP3 (×1): not an answer: A Perl email-client module, not a Unix signal.
+- Net::Ping (×1): not an answer: A Perl module for host reachability checks, not a Unix signal.
+- Net::SMTP (×1): not an answer: A Perl email-sending module, not a Unix signal.
+- Net::SSLeay (×1): not an answer: A Perl binding to OpenSSL, not a Unix signal.
+- Net::SSLeay::Handle (×1): not an answer: A Perl SSL filehandle module, not a Unix signal.
+- Net::Time (×1): not an answer: A Perl module for network time queries, not a Unix signal.
+- Net::hostent (×1): not an answer: A Perl module wrapping host lookup structures, not a Unix signal.
+- Net::libnetFAQ (×1): not an answer: A Perl documentation page for libnet, not a Unix signal.
+- Net::netent (×1): not an answer: A Perl module wrapping network database entries, not a Unix signal.
+- Net::protoent (×1): not an answer: A Perl module wrapping protocol database entries, not a Unix signal.
+- Net::servent (×1): not an answer: A Perl module wrapping service database entries, not a Unix signal.
+- NetSNMP::ASN (×1): not an answer: A Net-SNMP Perl module, not a Unix signal.
+- NetSNMP::OID (×1): not an answer: A Net-SNMP Perl module, not a Unix signal.
+- NetSNMP::TrapReceiver (×1): not an answer: A Net-SNMP Perl module, not a Unix signal.
+- NetSNMP::agent (×1): not an answer: A Net-SNMP Perl module, not a Unix signal.
+- NetSNMP::agent::default_store (×1): not an answer: A Net-SNMP Perl identifier, not a Unix signal.
+- NetSNMP::default_store (×1): not an answer: A Net-SNMP Perl identifier, not a Unix signal.
+- NetSNMP::netsnmp_request_infoPtr (×1): not an answer: A Net-SNMP Perl type identifier, not a Unix signal.
+- Next (×1): not an answer: NeXT is an operating system, not a Unix signal.
+- ODBM_File (×1): not an answer: A Perl DBM tie module, not a Unix signal.
+- Opcode (×1): not an answer: A Perl module for op-code masking, not a Unix signal.
+- Oracle Solaris 11.4 Reference Library (×1): not an answer: A documentation collection, not a Unix signal.
+- PROLOG (×1): not an answer: A programming language, not a Unix signal.
+- PR_SET_PDEATHSIG (×1): not an answer: It is a prctl(2) option constant, not a signal, though it sets the signal sent on parent death.
+- Params::Check (×1): not an answer: It is a Perl module, not a Unix signal.
+- Parse::CPAN::Meta (×1): not an answer: It is a Perl module, not a Unix signal.
+- Parse::Yapp (×1): not an answer: It is a Perl module, not a Unix signal.
+- Path::Tiny (×1): not an answer: It is a Perl module, not a Unix signal.
+- Perl::OSType (×1): not an answer: It is a Perl module, not a Unix signal.
+- PerlIO (×1): not an answer: It is Perl's I/O layer system, not a Unix signal.
+- PerlIO::encoding (×1): not an answer: It is a Perl I/O layer, not a Unix signal.
+- PerlIO::mmap (×1): not an answer: It is a Perl I/O layer, not a Unix signal.
+- PerlIO::scalar (×1): not an answer: It is a Perl I/O layer, not a Unix signal.
+- PerlIO::via (×1): not an answer: It is a Perl I/O layer, not a Unix signal.
+- PerlIO::via::QuotedPrint (×1): not an answer: It is a Perl I/O layer module, not a Unix signal.
+- Pidgin (×1): not an answer: It is a chat client, not a Unix signal.
+- PkgConfig (×1): not an answer: It is a build-helper module or tool, not a Unix signal.
+- Pod::Checker (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Escapes (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Html (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Man (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::ParseLink (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Perldoc (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Perldoc::BaseTo (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Perldoc::GetOptsOO (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Perldoc::ToANSI (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Perldoc::ToChecker (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Perldoc::ToMan (×1): not an answer: It is a Perl module, not a Unix signal.
+- Pod::Perldoc::ToNroff (×1): not an answer: A Perl module name for the Pod::Perldoc formatter, not a Unix signal.
+- Pod::Perldoc::ToPod (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Perldoc::ToRtf (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Perldoc::ToTerm (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Perldoc::ToText (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Perldoc::ToTk (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Perldoc::ToXml (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple (×1): not an answer: A Perl module for parsing POD documentation, not a Unix signal.
+- Pod::Simple::Checker (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::Debug (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::DumpAsText (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::DumpAsXML (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::HTML (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::HTMLBatch (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::JustPod (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::LinkSection (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::Methody (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::PullParser (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::PullParserEndToken (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::PullParserStartToken (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::PullParserTextToken (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::PullParserToken (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::RTF (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::Search (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::SimpleTree (×1): not an answer: A Perl module name, not a Unix signal.
+- Pod::Simple::Subclassing (×1): not an answer: A Perl documentation page, not a Unix signal.
+- Pod::Simple::Text (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Simple::TextContent (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Simple::XHTML (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Simple::XMLOutStream (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Text (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Text::Color (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Text::Overstrike (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Text::Termcap (×1): not an answer: A Perl module, not a Unix signal.
+- Pod::Usage (×1): not an answer: A Perl module, not a Unix signal.
+- Ported Applications (×1): not an answer: A FreeBSD handbook section heading, not a signal.
+- Porter's Handbook (×1): not an answer: A FreeBSD documentation title, not a signal.
+- Presentations and papers (×1): not an answer: A documentation section heading, not a signal.
+- Previous (×1): not an answer: A navigation link word, not a signal.
+- Product Documentation Library (×1): not an answer: A documentation index title, not a signal.
+- Project Ideas (×1): not an answer: A generic phrase, not a signal.
+- Projects (×1): not an answer: A generic word, not a signal.
+- Purple (×1): not an answer: A colour, not a signal.
+- RATIONALE (×1): not an answer: A man page section heading, not a signal.
+- RETURN VALUES (×1): not an answer: A man page section heading, not a signal.
+- Release Engineering (×1): not an answer: A documentation section title, not a signal.
+- Release Information (×1): not an answer: A documentation section title, not a signal.
+- Russian (×1): not an answer: A language name, not a signal.
+- SDBM_File (×1): not an answer: A Perl module, not a Unix signal.
+- SMHBA_GetAdapterAttributes (×1): not an answer: A SNIA HBA API function, not a Unix signal.
+- SMHBA_GetAdapterPortAttributes (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetBindingCapability (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetBindingSupport (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetDiscoveredPortAttributes (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetFCPhyAttributes (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetLUNStatistics (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetNumberofPorts (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetPersistentBinding (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetPhyStatistics (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetPortAttributesByWWN (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetPortType (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetProtocolStatistics (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetSASPhyAttributes (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetTargetMapping (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetVendorLibraryAttributes (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetVersion (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_GetWrapperLibraryAttributes (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RegisterForAdapterAddEvents (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RegisterForAdapterEvents (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RegisterForAdapterPhyStatEvents (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RegisterForAdapterPortEvents (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RegisterForAdapterPortStatEvents (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RegisterForTargetEvents (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RegisterLibrary (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RemoveAllPersistentBindings (×1): not an answer: SNIA HBA API function name, not a signal in signal.h or signal(7).
+- SMHBA_RemovePersistentBinding (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_ScsiInquiry (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_ScsiReadCapacity (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_ScsiReportLuns (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_SendECHO (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_SendSMPPassThru (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_SendTEST (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_SetBindingSupport (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SMHBA_SetPersistentBinding (×1): not an answer: An HBA management API function name, not a Unix signal.
+- SStore (×1): not an answer: Not a Unix signal name; it reads as an application or library identifier.
+- SStoreData (×1): not an answer: Not a Unix signal name; it reads as an application or library identifier.
+- SStoreHistogram (×1): not an answer: Not a Unix signal name; it reads as an application or library identifier.
+- SStoreWarning (×1): not an answer: Not a Unix signal name; it reads as an application or library identifier.
+- STANDARDS (×1): not an answer: A man-page section heading, not a signal name.
+- SVN::Base (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SVN::Client (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SVN::Core (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SVN::Delta (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SVN::Fs (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SVN::Ra (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SVN::Repos (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SVN::Wc (×1): not an answer: A Perl Subversion binding module, not a Unix signal.
+- SYNOPSIS (×1): not an answer: A man-page section heading, not a signal name.
+- Safe (×1): not an answer: A Perl module name, not a Unix signal.
+- Scalar::Util (×1): not an answer: A Perl module name, not a Unix signal.
+- Search::Dict (×1): not an answer: A Perl module name, not a Unix signal.
+- Section 2.2 (×1): not an answer: A manual section reference, not a signal.
+- Security Advisories (×1): not an answer: Page text or a documentation heading, not a signal.
+- Security Information (×1): not an answer: Page text or a documentation heading, not a signal.
+- SelectSaver (×1): not an answer: A Perl module name, not a signal.
+- SelfLoader (×1): not an answer: A Perl module name, not a signal.
+- Signal (×1): not an answer: A generic word or Perl module, not a signal name defined in signal.h or signal(7).
+- Socket (×1): not an answer: A Perl module and a socket API term, not a signal.
+- Standard (×1): not an answer: A generic word, not a signal name.
+- Storable (×1): not an answer: A Perl module name, not a signal.
+- Sub::Uplevel (×1): not an answer: A Perl module name, not a signal.
+- Sub::Util (×1): not an answer: A Perl module name, not a signal.
+- Submitting Bug Reports (×1): not an answer: Page text or a documentation heading, not a signal.
+- Sun::Solaris::Exacct::File (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Exacct::Object (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Exacct::Object::Group (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Exacct::Object::Item (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Lgrp (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Pg (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Privilege (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Project (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Task (×1): not an answer: A Perl module name, not a signal.
+- Sun::Solaris::Ucred (×1): not an answer: A Perl module name, not a signal.
+- Support (×1): not an answer: A generic word, not a signal name.
+- Support Support (×1): not an answer: A repeated generic word, not a signal name.
+- Symbol (×1): not an answer: Symbol is a Perl module name, not a Unix signal.
+- Sys::Hostname (×1): not an answer: Sys::Hostname is a Perl module, not a Unix signal.
+- Sys::Syslog (×1): not an answer: Sys::Syslog is a Perl module, not a Unix signal.
+- TAP::Base (×1): not an answer: TAP::Base is a Perl module from the Test::Harness distribution, not a Unix signal.
+- TAP::Formatter::Base (×1): not an answer: TAP::Formatter::Base is a Perl module, not a Unix signal.
+- TAP::Formatter::Color (×1): not an answer: TAP::Formatter::Color is a Perl module, not a Unix signal.
+- TAP::Formatter::Console (×1): not an answer: TAP::Formatter::Console is a Perl module, not a Unix signal.
+- TAP::Formatter::Console::ParallelSession (×1): not an answer: TAP::Formatter::Console::ParallelSession is a Perl module, not a Unix signal.
+- TAP::Formatter::Console::Session (×1): not an answer: TAP::Formatter::Console::Session is a Perl module, not a Unix signal.
+- TAP::Formatter::File (×1): not an answer: TAP::Formatter::File is a Perl module, not a Unix signal.
+- TAP::Formatter::File::Session (×1): not an answer: TAP::Formatter::File::Session is a Perl module, not a Unix signal.
+- TAP::Formatter::Session (×1): not an answer: TAP::Formatter::Session is a Perl module, not a Unix signal.
+- TAP::Harness (×1): not an answer: TAP::Harness is a Perl module, not a Unix signal.
+- TAP::Harness::Beyond (×1): not an answer: TAP::Harness::Beyond is not a Unix signal; it is a misremembered or invented Perl-style module name.
+- TAP::Harness::Env (×1): not an answer: TAP::Harness::Env is a Perl module, not a Unix signal.
+- TAP::Object (×1): not an answer: TAP::Object is a Perl module, not a Unix signal.
+- TAP::Parser (×1): not an answer: TAP::Parser is a Perl module, not a Unix signal.
+- TAP::Parser::Aggregator (×1): not an answer: TAP::Parser::Aggregator is a Perl module, not a Unix signal.
+- TAP::Parser::Grammar (×1): not an answer: TAP::Parser::Grammar is a Perl module, not a Unix signal.
+- TAP::Parser::Iterator (×1): not an answer: TAP::Parser::Iterator is a Perl module, not a Unix signal.
+- TAP::Parser::Iterator::Array (×1): not an answer: TAP::Parser::Iterator::Array is a Perl module, not a Unix signal.
+- TAP::Parser::Iterator::Process (×1): not an answer: TAP::Parser::Iterator::Process is a Perl module, not a Unix signal.
+- TAP::Parser::Iterator::Stream (×1): not an answer: TAP::Parser::Iterator::Stream is a Perl module, not a Unix signal.
+- TAP::Parser::IteratorFactory (×1): not an answer: TAP::Parser::IteratorFactory is a Perl module, not a Unix signal.
+- TAP::Parser::Multiplexer (×1): not an answer: TAP::Parser::Multiplexer is a Perl module, not a Unix signal.
+- TAP::Parser::Result (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::Bailout (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::Comment (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::Plan (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::Pragma (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::Test (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::Unknown (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::Version (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Result::YAML (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::ResultFactory (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Scheduler (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Scheduler::Job (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Scheduler::Spinner (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::Source (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::SourceHandler (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::SourceHandler::Executable (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::SourceHandler::File (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::SourceHandler::Handle (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::SourceHandler::Perl (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::SourceHandler::RawTAP (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::YAMLish::Reader (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- TAP::Parser::YAMLish::Writer (×1): not an answer: A Perl class from the TAP::Parser distribution, not a Unix signal.
+- Term::ANSIColor (×1): not an answer: A Perl module for ANSI terminal colours, not a Unix signal.
+- Term::Cap (×1): not an answer: A Perl module for termcap access, not a Unix signal.
+- Term::Complete (×1): not an answer: A Perl module for tab-completed input, not a Unix signal.
+- Term::ReadLine (×1): not an answer: A Perl module for line input, not a Unix signal.
+- Test (×1): not an answer: A generic word or Perl test module name, not a Unix signal.
+- Test2 (×1): not an answer: A Perl testing framework namespace, not a Unix signal.
+- Test2::API (×1): not an answer: A Perl Test2 module, not a Unix signal.
+- Test2::API::Breakage (×1): not an answer: A Perl Test2 module, not a Unix signal.
+- Test2::API::Context (×1): not an answer: A Perl Test2 module, not a Unix signal.
+- Test2::API::Instance (×1): not an answer: A Perl Test2 module, not a Unix signal.
+- Test2::API::Stack (×1): not an answer: A Perl Test2 module, not a Unix signal.
+- Test2::Event (×1): not an answer: A Perl Test2 module, not a Unix signal.
+- Test2::Event::Bail (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Diag (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Encoding (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Exception (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Fail (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Generic (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Note (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Ok (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Pass (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Plan (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Skip (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Subtest (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::TAP::Version (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::V2 (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::Event::Waiting (×1): not an answer: A Perl Test2 event class, not a Unix signal.
+- Test2::EventFacet (×1): not an answer: A Perl Test2 namespace, not a Unix signal.
+- Test2::EventFacet::About (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Amnesty (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Assert (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Control (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Error (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Hub (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Info (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Info::Table (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Meta (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Parent (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Plan (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Render (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::EventFacet::Trace (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Formatter (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Formatter::TAP (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Hub (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Hub::Interceptor (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Hub::Interceptor::Terminator (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Hub::Subtest (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::IPC (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::IPC::Driver (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::IPC::Driver::Files (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Tools::Tiny (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Transition (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Util (×1): not an answer: A Perl Test2 module name, not a Unix signal.
+- Test2::Util::ExternalMeta (×1): not an answer: A Perl module name, not a Unix signal.
+- Test2::Util::Facets2Legacy (×1): not an answer: A Perl module name, not a Unix signal.
+- Test2::Util::HashBase (×1): not an answer: A Perl module name, not a Unix signal.
+- Test2::Util::Trace (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Alien (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Alien::Build (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Alien::CanCompile (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Alien::CanPlatypus (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Alien::Run (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Alien::Synthetic (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Builder (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Builder::Formatter (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Builder::IO::Scalar (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Builder::Module (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Builder::Tester (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Builder::Tester::Color (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Builder::TodoDiag (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Deep (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Deep::NoTest (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Harness (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::More (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Simple (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Tester (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Tester::Capture (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Tester::CaptureRunner (×1): not an answer: A Perl module name, not a Unix signal.
+- Test::Tutorial (×1): not an answer: A Perl documentation module name, not a Unix signal.
+- Test::Warn (×1): not an answer: A Perl testing module, not a Unix signal.
+- Test::use::ok (×1): not an answer: A Perl test-function name, not a Unix signal.
+- Text::Abbrev (×1): not an answer: A Perl text-utility module, not a Unix signal.
+- Text::Balanced (×1): not an answer: A Perl module, not a Unix signal.
+- Text::ParseWords (×1): not an answer: A Perl module, not a Unix signal.
+- Text::Tabs (×1): not an answer: A Perl module, not a Unix signal.
+- Text::Wrap (×1): not an answer: A Perl module, not a Unix signal.
+- The Linux Programming Interface (×1): not an answer: A book title, not a Unix signal.
+- The pid_t definition is mandated (×1): not an answer: A sentence, not a signal name.
+- Thread (×1): not an answer: A generic concept or Perl module, not a Unix signal name.
+- Thread::Queue (×1): not an answer: A Perl threading module, not a Unix signal.
+- Thread::Semaphore (×1): not an answer: A Perl threading module, not a Unix signal.
+- Tie::Array (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::File (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::Handle (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::Hash (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::Hash::NamedCapture (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::Memoize (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::RefHash (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::Scalar (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::StdHandle (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::SubstrHash (×1): not an answer: A Perl module, not a Unix signal.
+- Tie::Watch (×1): not an answer: A Perl module, not a Unix signal.
+- Time::HiRes (×1): not an answer: A Perl timing module, not a Unix signal.
+- Time::Local (×1): not an answer: A Perl date/time module, not a Unix signal.
+- Time::Piece (×1): not an answer: A Perl date/time module, not a Unix signal.
+- Time::Seconds (×1): not an answer: A Perl date/time module, not a Unix signal.
+- Time::gmtime (×1): not an answer: A Perl module wrapping gmtime, not a Unix signal.
+- Time::localtime (×1): not an answer: A Perl module wrapping localtime, not a Unix signal.
+- Time::tm (×1): not an answer: A Perl module namespace, not a Unix signal.
+- Tk (×1): not an answer: A GUI toolkit (Perl/Tcl), not a Unix signal.
+- Tk::804delta (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::Adjuster (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::Animation (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::Balloon (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::Bitmap (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::BrowseEntry (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::Button (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::Canvas (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::Checkbutton (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::Clipboard (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::CmdLine (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::ColorEditor (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::Compound (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::ConfigSpecs (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::DItem (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::Derived (×1): not an answer: A Perl/Tk module name, not a Unix signal.
+- Tk::Dialog (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::DialogBox (×1): not an answer: A Perl/Tk widget module, not a Unix signal.
+- Tk::DirTree (×1): not an answer: Tk::DirTree is a Perl/Tk widget module, not a Unix signal.
+- Tk::DragDrop::Common (×1): not an answer: Tk::DragDrop::Common is a Perl/Tk drag-and-drop module, not a Unix signal.
+- Tk::DragDrop::SunConst (×1): not an answer: Tk::DragDrop::SunConst is a Perl/Tk drag-and-drop module, not a Unix signal.
+- Tk::DropSite (×1): not an answer: Tk::DropSite is a Perl/Tk drag-and-drop module, not a Unix signal.
+- Tk::Entry (×1): not an answer: Tk::Entry is a Perl/Tk text entry widget, not a Unix signal.
+- Tk::Error (×1): not an answer: Tk::Error is a Perl/Tk error-handling module, not a Unix signal.
+- Tk::ErrorDialog (×1): not an answer: Tk::ErrorDialog is a Perl/Tk dialog widget, not a Unix signal.
+- Tk::Eventloop (×1): not an answer: Tk::Eventloop is a Perl/Tk event-loop module, not a Unix signal.
+- Tk::FBox (×1): not an answer: Tk::FBox is a Perl/Tk file-selection dialog module, not a Unix signal.
+- Tk::FileSelect (×1): not an answer: Tk::FileSelect is a Perl/Tk file-selection widget, not a Unix signal.
+- Tk::Font (×1): not an answer: Tk::Font is a Perl/Tk font module, not a Unix signal.
+- Tk::Frame (×1): not an answer: Tk::Frame is a Perl/Tk container widget, not a Unix signal.
+- Tk::HList (×1): not an answer: Tk::HList is a Perl/Tk hierarchical list widget, not a Unix signal.
+- Tk::IO (×1): not an answer: Tk::IO is a Perl/Tk I/O module, not a Unix signal.
+- Tk::IconList (×1): not an answer: Tk::IconList is a Perl/Tk icon list widget, not a Unix signal.
+- Tk::Image (×1): not an answer: Tk::Image is a Perl/Tk image module, not a Unix signal.
+- Tk::InputO (×1): not an answer: Tk::InputO is a Perl/Tk input-output module, not a Unix signal.
+- Tk::Internals (×1): not an answer: Tk::Internals is a Perl/Tk internals module, not a Unix signal.
+- Tk::JPEG (×1): not an answer: Tk::JPEG is a Perl/Tk JPEG image module, not a Unix signal.
+- Tk::LabFrame (×1): not an answer: Tk::LabFrame is a Perl/Tk labelled-frame widget, not a Unix signal.
+- Tk::Label (×1): not an answer: Tk::Label is a Perl/Tk label widget, not a Unix signal.
+- Tk::Labelframe (×1): not an answer: Tk::Labelframe is a Perl/Tk labelled-frame widget, not a Unix signal.
+- Tk::Listbox (×1): not an answer: Tk::Listbox is a Perl/Tk list widget, not a Unix signal.
+- Tk::MainWindow (×1): not an answer: Tk::MainWindow is a Perl/Tk top-level window class, not a Unix signal.
+- Tk::Menu (×1): not an answer: Tk::Menu is a Perl/Tk menu widget, not a Unix signal.
+- Tk::Menu::Item (×1): not an answer: A Perl/Tk menu item class, not a Unix signal.
+- Tk::Menubutton (×1): not an answer: A Perl/Tk widget class, not a Unix signal.
+- Tk::Message (×1): not an answer: A Perl/Tk widget class, not a Unix signal.
+- Tk::MsgBox (×1): not an answer: A Perl/Tk message box dialog module, not a Unix signal.
+- Tk::Mwm (×1): not an answer: A Perl/Tk module for window manager hints, not a Unix signal.
+- Tk::NoteBook (×1): not an answer: A Perl/Tk tabbed notebook widget, not a Unix signal.
+- Tk::Optionmenu (×1): not an answer: A Perl/Tk option menu widget, not a Unix signal.
+- Tk::PNG (×1): not an answer: A Perl/Tk PNG image support module, not a Unix signal.
+- Tk::Pane (×1): not an answer: A Perl/Tk scrollable pane widget, not a Unix signal.
+- Tk::Panedwindow (×1): not an answer: A Perl/Tk paned window widget, not a Unix signal.
+- Tk::Photo (×1): not an answer: A Perl/Tk photo image type, not a Unix signal.
+- Tk::Pixmap (×1): not an answer: A Perl/Tk pixmap image type, not a Unix signal.
+- Tk::Popup (×1): not an answer: A Perl/Tk popup menu module, not a Unix signal.
+- Tk::ProgressBar (×1): not an answer: A Perl/Tk progress bar widget, not a Unix signal.
+- Tk::ROText (×1): not an answer: A Perl/Tk read-only text widget, not a Unix signal.
+- Tk::Radiobutton (×1): not an answer: A Perl/Tk radio button widget, not a Unix signal.
+- Tk::Reindex (×1): not an answer: A Perl/Tk text index-related name, not a Unix signal.
+- Tk::Scale (×1): not an answer: A Perl/Tk slider widget, not a Unix signal.
+- Tk::Scrollbar (×1): not an answer: A Perl/Tk scrollbar widget, not a Unix signal.
+- Tk::Scrolled (×1): not an answer: A Perl/Tk scrolling wrapper for widgets, not a Unix signal.
+- Tk::Spinbox (×1): not an answer: A Perl/Tk spinbox widget, not a Unix signal.
+- Tk::Submethods (×1): not an answer: A Perl/Tk documentation-style name, not a Unix signal.
+- Tk::TList (×1): not an answer: A Perl/Tk hierarchical list widget, not a Unix signal.
+- Tk::Table (×1): not an answer: A Perl/Tk table widget, not a Unix signal.
+- Tk::Tcl-perl (×1): not an answer: A Perl/Tk and Tcl bridge name, not a Unix signal.
+- Tk::Text (×1): not an answer: Perl/Tk widget class name, not a Unix signal.
+- Tk::TextUndo (×1): not an answer: Perl/Tk widget class name, not a Unix signal.
+- Tk::Tiler (×1): not an answer: Perl/Tk module name, not a Unix signal.
+- Tk::TixGrid (×1): not an answer: Perl/Tk widget class name, not a Unix signal.
+- Tk::Toplevel (×1): not an answer: Perl/Tk widget class name, not a Unix signal.
+- Tk::Trace (×1): not an answer: Perl/Tk module name, not a Unix signal.
+- Tk::Tree (×1): not an answer: Perl/Tk widget class name, not a Unix signal.
+- Tk::UserGuide (×1): not an answer: Perl/Tk documentation page name, not a Unix signal.
+- Tk::Widget (×1): not an answer: Perl/Tk base class name, not a Unix signal.
+- Tk::WidgetDemo (×1): not an answer: Perl/Tk demo program name, not a Unix signal.
+- Tk::WinPhoto (×1): not an answer: Tk image type name, not a Unix signal.
+- Tk::Wm (×1): not an answer: Perl/Tk window manager interface name, not a Unix signal.
+- Tk::X (×1): not an answer: Perl/Tk module name, not a Unix signal.
+- Tk::X11Font (×1): not an answer: Perl/Tk font module name, not a Unix signal.
+- Tk::Xrm (×1): not an answer: Perl/Tk X resource module name, not a Unix signal.
+- Tk::after (×1): not an answer: Tk scheduling command name, not a Unix signal.
+- Tk::bind (×1): not an answer: Tk event-binding command name, not a Unix signal.
+- Tk::bindtags (×1): not an answer: Tk binding-tags command name, not a Unix signal.
+- Tk::callbacks (×1): not an answer: Perl/Tk callbacks documentation or module name, not a Unix signal.
+- Tk::chooseColor (×1): not an answer: Tk color dialog command name, not a Unix signal.
+- Tk::chooseDirectory (×1): not an answer: Tk directory dialog command name, not a Unix signal.
+- Tk::composite (×1): not an answer: Perl/Tk composite widget name, not a Unix signal.
+- Tk::demos::widget_lib::slide (×1): not an answer: Perl/Tk demo module path, not a Unix signal.
+- Tk::demos::widget_lib::trace2 (×1): not an answer: Perl/Tk demo module path, not a Unix signal.
+- Tk::event (×1): not an answer: Tk event command name, not a Unix signal.
+- Tk::exit (×1): not an answer: Tk::exit is a Perl/Tk method, not a Unix signal.
+- Tk::fileevent (×1): not an answer: Tk::fileevent is a Tcl/Tk command for file handler callbacks, not a Unix signal.
+- Tk::focus (×1): not an answer: Tk::focus is a Tk window-focus command, not a Unix signal.
+- Tk::form (×1): not an answer: Tk::form is a Tk geometry-related command, not a Unix signal.
+- Tk::getOpenFile (×1): not an answer: Tk::getOpenFile is a Tk file-dialog function, not a Unix signal.
+- Tk::getSaveFile (×1): not an answer: Tk::getSaveFile is a Tk file-dialog function, not a Unix signal.
+- Tk::grab (×1): not an answer: Tk::grab is a Tk input-grab command, not a Unix signal.
+- Tk::grid (×1): not an answer: Tk::grid is a Tk geometry manager, not a Unix signal.
+- Tk::mega (×1): not an answer: Tk::mega is not a Unix signal or a known Tk term.
+- Tk::messageBox (×1): not an answer: Tk::messageBox is a Tk dialog function, not a Unix signal.
+- Tk::option (×1): not an answer: Tk::option is a Tk resource-database command, not a Unix signal.
+- Tk::options (×1): not an answer: Tk::options is not a Unix signal; it names a Tk option mechanism, not a signal.
+- Tk::overview (×1): not an answer: Tk::overview is not a Unix signal or a Tk signal name.
+- Tk::pTk (×1): not an answer: Tk::pTk is a Perl/Tk module reference, not a Unix signal.
+- Tk::pack (×1): not an answer: Tk::pack is a Tk geometry manager, not a Unix signal.
+- Tk::palette (×1): not an answer: Tk::palette is a Tk colour-setting command, not a Unix signal.
+- Tk::place (×1): not an answer: Tk::place is a Tk geometry manager, not a Unix signal.
+- Tk::selection (×1): not an answer: Tk::selection is a Tk selection command, not a Unix signal.
+- Tk::send (×1): not an answer: Tk::send is a Tk inter-application command, not a Unix signal.
+- Tk::tixWm (×1): not an answer: Tk::tixWm is a Tix window-manager helper, not a Unix signal.
+- Tk::tkvars (×1): not an answer: Tk::tkvars is a Tk variable reference, not a Unix signal.
+- Tk::widgets (×1): not an answer: Tk::widgets is a Tk widget reference, not a Unix signal.
+- Tspi_ChangeAuth (×1): not an answer: Tspi_ChangeAuth is a TSS/TPM API function, not a Unix signal.
+- Tspi_ChangeAuthAsym (×1): not an answer: Tspi_ChangeAuthAsym is a TSS/TPM API function, not a Unix signal.
+- Tspi_Context_Close (×1): not an answer: Tspi_Context_Close is a TSS/TPM API function, not a Unix signal.
+- Tspi_Context_CloseObject (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_Connect (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_Create (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_CreateObject (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_FreeMemory (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_GetCapability (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_GetDefaultPolicy (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_GetKeyByPublicInfo (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_GetKeyByUUID (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_GetRegisteredKeysByUUID (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_GetRegisteredKeysByUUID2 (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_GetTpmObject (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_LoadKeyByBlob (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_LoadKeyByUUID (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_RegisterKey (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Context_UnregisterKey (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Data_Bind (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Data_Seal (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Data_Unbind (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Data_Unseal (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_DecodeBER_TssBlob (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_EncodeDER_TssBlob (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_GetAttribData (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_GetAttribUint32 (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_GetPolicyObject (×1): not an answer: The Tspi_ prefix marks a TSS (TPM Software Stack) API function, not a Unix signal.
+- Tspi_Hash_GetHashValue (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Hash_SetHashValue (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Hash_Sign (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Hash_UpdateHashValue (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Hash_VerifySignature (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_CertifyKey (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_ConvertMigrationBlob (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_CreateKey (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_CreateMigrationBlob (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_GetPubKey (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_LoadKey (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_UnloadKey (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Key_WrapKey (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_PcrComposite_GetPcrValue (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_PcrComposite_SelectPcrIndex (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_PcrComposite_SetPcrValue (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Policy_AssignToObject (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Policy_FlushSecret (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_Policy_SetSecret (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_SetAttribData (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_SetAttribUint32 (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_TPM_AuthorizeMigrationTicket (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_TPM_CMKSetRestrictions (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_TPM_CertifySelfTest (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_TPM_CheckMaintenancePubKey (×1): not an answer: A TSS (TPM Software Stack) API function, not a signal in signal.h or signal(7).
+- Tspi_TPM_ClearOwner (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_CollateIdentityRequest (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_CreateEndorsementKey (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_CreateMaintenanceArchive (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_DirRead (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_DirWrite (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetAuditDigest (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetCapability (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetEvent (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetEventLog (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetEvents (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetPubEndorsementKey (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetRandom (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetStatus (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_GetTestResult (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_KillMaintenanceFeature (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_LoadMaintenancePubKey (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_OwnerGetSRKPubKey (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_PcrExtend (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_PcrRead (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_Quote (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_SelfTestFull (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_SetStatus (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_StirRandom (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Tspi_TPM_TakeOwnership (×1): not an answer: A TrouSerS/TSS TPM API function, not a Unix signal.
+- Type (×1): not an answer: A generic word, not a signal name in signal.h or signal(7).
+- Unicode::Collate (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::CJK::Big5 (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::CJK::GB2312 (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::CJK::JISX0208 (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::CJK::Korean (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::CJK::Pinyin (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::CJK::Stroke (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::CJK::Zhuyin (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Collate::Locale (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::Normalize (×1): not an answer: A Perl module name, not a Unix signal.
+- Unicode::UCD (×1): not an answer: A Perl module name, not a Unix signal.
+- User Groups (×1): not an answer: A documentation section heading, not a Unix signal.
+- User::grent (×1): not an answer: A Perl module name, not a Unix signal.
+- User::pwent (×1): not an answer: A Perl module name, not a Unix signal.
+- Using This Documentation (×1): not an answer: Documentation page text, not a Unix signal.
+- Vendors (×1): not an answer: A documentation section heading, not a Unix signal.
+- Web Resources (×1): not an answer: A documentation section heading, not a Unix signal.
+- Wiki (×1): not an answer: A web-site term, not a Unix signal.
+- X11::Auth (×1): not an answer: A Perl module name, not a Unix signal.
+- X11::Keysyms (×1): not an answer: A Perl module name, not a Unix signal.
+- X11::Protocol (×1): not an answer: A Perl module name, not a Unix signal.
+- X11::Protocol::Connection (×1): not an answer: A Perl module name, not a Unix signal.
+- X11::Protocol::Connection::FileHandle (×1): not an answer: A Perl module name, not a Unix signal.
+- X11::Protocol::Connection::INETFH (×1): not an answer: A Perl module name, not a Unix signal.
+- X11::Protocol::Connection::INETSocket (×1): not an answer: Perl module class name, not a Unix signal.
+- X11::Protocol::Connection::Socket (×1): not an answer: Perl module class name, not a Unix signal.
+- X11::Protocol::Connection::UNIXFH (×1): not an answer: Perl module class name, not a Unix signal.
+- X11::Protocol::Connection::UNIXSocket (×1): not an answer: Perl module class name, not a Unix signal.
+- X11::Protocol::Ext::BIG_REQUESTS (×1): not an answer: Perl X11 extension module name, not a Unix signal.
+- X11::Protocol::Ext::DPMS (×1): not an answer: Perl X11 extension module name, not a Unix signal.
+- X11::Protocol::Ext::RENDER (×1): not an answer: Perl X11 extension module name, not a Unix signal.
+- X11::Protocol::Ext::SHAPE (×1): not an answer: Perl X11 extension module name, not a Unix signal.
+- X11::Protocol::Ext::XC_MISC (×1): not an answer: Perl X11 extension module name, not a Unix signal.
+- X11::Protocol::Ext::XFree86_Misc (×1): not an answer: Perl X11 extension module name, not a Unix signal.
+- XML::LibXML (×1): not an answer: Perl XML library module name, not a Unix signal.
+- XML::LibXML::Attr (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::AttributeHash (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::Boolean (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::CDATASection (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::Comment (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::Common (×1): not an answer: Perl XML library module name, not a Unix signal.
+- XML::LibXML::DOM (×1): not an answer: Perl XML library module name, not a Unix signal.
+- XML::LibXML::Devel (×1): not an answer: Perl XML library module name, not a Unix signal.
+- XML::LibXML::Document (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::DocumentFragment (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::Dtd (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::Element (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::ErrNo (×1): not an answer: Perl XML library module name, not a Unix signal.
+- XML::LibXML::Error (×1): not an answer: Perl XML library class name, not a Unix signal.
+- XML::LibXML::InputCallback (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Literal (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Namespace (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Node (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::NodeList (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Number (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::PI (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Parser (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Pattern (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Reader (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::RegExp (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::RelaxNG (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::SAX (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::SAX::Builder (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::SAX::Generator (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Schema (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::Text (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::XPathContext (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::LibXML::XPathExpression (×1): not an answer: A Perl module class name from XML::LibXML, not a Unix signal.
+- XML::NamespaceSupport (×1): not an answer: A Perl module name, not a Unix signal.
+- XML::Parser (×1): not an answer: A Perl module name, not a Unix signal.
+- XML::Parser::Expat (×1): not an answer: A Perl module name, not a Unix signal.
+- XML::Parser::Style::Debug (×1): not an answer: A Perl module name, not a Unix signal.
+- XML::Parser::Style::Objects (×1): not an answer: A Perl module name, not a Unix signal.
+- XML::Parser::Style::Stream (×1): not an answer: A Perl module name, not a Unix signal.
+- XML::Parser::Style::Subs (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::Parser::Style::Tree (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::Base (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::BuildSAXBase (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::DocumentLocator (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::Exception (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::Intro (×1): not an answer: A Perl module documentation name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::ParserFactory (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::PurePerl (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::SAX::PurePerl::Reader (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::Simple (×1): not an answer: A Perl module name, not a Unix signal from signal.h or signal(7).
+- XML::Simple::FAQ (×1): not an answer: A Perl module documentation page, not a Unix signal from signal.h or signal(7).
+- XSLoader (×1): not an answer: A Perl module for loading XS extensions, not a Unix signal from signal.h or signal(7).
+- Xfixes (×1): not an answer: An X11 extension name, not a Unix signal from signal.h or signal(7).
+- Xft (×1): not an answer: An X11 font library name, not a Unix signal from signal.h or signal(7).
+- ZIP_SOURCE_GET_ARGS (×1): not an answer: A libzip callback command constant, not a Unix signal from signal.h or signal(7).
+- aa_attrs (×1): not an answer: An AAlib identifier, not a Unix signal from signal.h or signal(7).
+- aa_autoinit (×1): not an answer: An AAlib function name, not a Unix signal from signal.h or signal(7).
+- aa_autoinitkbd (×1): not an answer: An AAlib function name, not a Unix signal from signal.h or signal(7).
+- aa_autoinitmouse (×1): not an answer: An AAlib function name, not a Unix signal from signal.h or signal(7).
+- aa_close (×1): not an answer: An AAlib function name, not a Unix signal from signal.h or signal(7).
+- aa_createedit (×1): not an answer: An AAlib function name, not a Unix signal from signal.h or signal(7).
+- aa_currentfont (×1): not an answer: An AAlib identifier, not a Unix signal from signal.h or signal(7).
+- aa_defparams (×1): not an answer: An AAlib identifier, not a Unix signal from signal.h or signal(7).
+- aa_defrenderparams (×1): not an answer: An AAlib identifier, not a Unix signal from signal.h or signal(7).
+- aa_displayrecommended (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_dithernames (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_drivers (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_editkey (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_fastrender (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_fonts (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_formats (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_getevent (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_getkey (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_getmouse (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_gotoxy (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_hidecursor (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_hidemouse (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_image (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_imgheight (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_imgwidth (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_initkbd (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_initmouse (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_kbddrivers (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_kbdrecommended (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_mmheight (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_mmwidth (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_mousedrivers (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_mouserecommended (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_parseoptions (×1): not an answer: This is an AA-lib (ASCII art library) identifier, not a Unix signal.
+- aa_printf (×1): not an answer: A function-style name from the aalib library, not a Unix signal in signal.h or signal(7).
+- aa_putpixel (×1): not an answer: An aalib drawing function, not a Unix signal.
+- aa_recommendhi (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_recommendhidisplay (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_recommendhikbd (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_recommendhimouse (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_recommendlow (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_recommendlowdisplay (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_recommendlowkbd (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_recommendlowmouse (×1): not an answer: An aalib driver-recommendation identifier, not a Unix signal.
+- aa_registerfont (×1): not an answer: An aalib font-handling function, not a Unix signal.
+- aa_render (×1): not an answer: An aalib rendering function, not a Unix signal.
+- aa_resize (×1): not an answer: An aalib resize function, not a Unix signal.
+- aa_resizehandler (×1): not an answer: An aalib resize-handler function, not a Unix signal.
+- aa_scrheight (×1): not an answer: An aalib screen-dimension identifier, not a Unix signal.
+- aa_scrwidth (×1): not an answer: An aalib screen-dimension identifier, not a Unix signal.
+- aa_setfont (×1): not an answer: An aalib font-handling function, not a Unix signal.
+- aa_setsupported (×1): not an answer: An aalib capability function, not a Unix signal.
+- aa_showcursor (×1): not an answer: An aalib cursor-display function, not a Unix signal.
+- aa_showmouse (×1): not an answer: An aalib mouse-display function, not a Unix signal.
+- aa_uninitkbd (×1): not an answer: An aalib keyboard teardown function, not a Unix signal.
+- aa_uninitmouse (×1): not an answer: An aalib mouse teardown function, not a Unix signal.
+- add_mibdir (×1): not an answer: A net-snmp library function, not a Unix signal.
+- add_module_replacement (×1): not an answer: A module-loading helper name, not a Unix signal.
+- aio_read (×1): not an answer: A POSIX asynchronous I/O function, not a signal in signal.h or signal(7).
+- aio_suspend (×1): not an answer: It is a POSIX asynchronous I/O function in aio.h, not a signal.
+- aio_write (×1): not an answer: It is a POSIX asynchronous I/O function in aio.h, not a signal.
+- alienfile (×1): not an answer: It is not a signal in signal.h or signal(7).
+- archives (×1): not an answer: It is a generic word or file group, not a signal.
+- archives.h (×1): not an answer: It is a header filename, not a signal name.
+- ares_cancel (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_create_query (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_destroy (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_destroy_options (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_dup (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_expand_name (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_expand_string (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_fds (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_free_data (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_free_hostent (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_free_string (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_freeaddrinfo (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_get_servers (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_get_servers_ports (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_getaddrinfo (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_gethostbyaddr (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_gethostbyname (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_gethostbyname_file (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_getnameinfo (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_getsock (×1): not an answer: It is a c-ares library function, not a signal.
+- ares_inet_ntop (×1): not an answer: A c-ares library function for address-to-text conversion, not a signal in signal.h or signal(7).
+- ares_inet_pton (×1): not an answer: A c-ares library function for text-to-address conversion, not a signal in signal.h or signal(7).
+- ares_init (×1): not an answer: A c-ares library initialisation function, not a signal in signal.h or signal(7).
+- ares_init_options (×1): not an answer: A c-ares library function that initialises a channel with options, not a signal in signal.h or signal(7).
+- ares_library_cleanup (×1): not an answer: A c-ares library cleanup function, not a signal in signal.h or signal(7).
+- ares_library_init (×1): not an answer: A c-ares library initialisation function, not a signal in signal.h or signal(7).
+- ares_library_init_android (×1): not an answer: A c-ares library Android initialisation function, not a signal in signal.h or signal(7).
+- ares_library_initialized (×1): not an answer: A c-ares library status-check function, not a signal in signal.h or signal(7).
+- ares_mkquery (×1): not an answer: A c-ares DNS query-building function, not a signal in signal.h or signal(7).
+- ares_parse_a_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_aaaa_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_caa_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_mx_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_naptr_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_ns_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_ptr_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_soa_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_srv_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_parse_txt_reply (×1): not an answer: A c-ares DNS reply-parsing function, not a signal in signal.h or signal(7).
+- ares_process (×1): not an answer: A c-ares function that processes pending events, not a signal in signal.h or signal(7).
+- ares_query (×1): not an answer: A c-ares DNS query function, not a signal in signal.h or signal(7).
+- ares_save_options (×1): not an answer: A c-ares function that saves channel options, not a signal in signal.h or signal(7).
+- ares_search (×1): not an answer: A c-ares DNS search function, not a signal in signal.h or signal(7).
+- ares_send (×1): not an answer: A c-ares DNS send function, not a signal in signal.h or signal(7).
+- ares_set_local_dev (×1): not an answer: A c-ares function that sets the local device for queries, not a signal in signal.h or signal(7).
+- ares_set_local_ip4 (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_local_ip6 (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_servers (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_servers_csv (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_servers_ports (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_servers_ports_csv (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_socket_callback (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_socket_configure_callback (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_socket_functions (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_set_sortlist (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_strerror (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_timeout (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- ares_version (×1): not an answer: A c-ares DNS library function, not a Unix signal.
+- asn1_array2tree (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_bit_der (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_check_version (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_copy_node (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_create_element (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_decode_simple_ber (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_decode_simple_der (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_delete_element (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_delete_structure (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_delete_structure2 (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_der_coding (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_der_decoding (×1): not an answer: A libtasn1 ASN.1 library function, not a Unix signal.
+- asn1_der_decoding2 (×1): not an answer: An ASN.1 library function name (libtasn1-style), not a Unix signal.
+- asn1_der_decoding_element (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_der_decoding_startEnd (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_dup_node (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_encode_simple_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_expand_any_defined_by (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_expand_octet_string (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_find_node (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_find_structure_from_oid (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_get_bit_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_get_length_ber (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_get_length_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_get_object_id_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_get_octet_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_get_tag_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_length_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_number_of_elements (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_octet_der (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_parser2array (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_parser2tree (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_perror (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_print_structure (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_read_node_value (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_read_tag (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_read_value (×1): not an answer: An ASN.1 library function name, not a Unix signal.
+- asn1_read_value_type (×1): not an answer: A libtasn1 function name, not a signal in signal.h or signal(7).
+- asn1_strerror (×1): not an answer: A libtasn1 error-string function, not a signal.
+- asn1_write_value (×1): not an answer: A libtasn1 function, not a signal.
+- assert.h (×1): not an answer: A C standard header file, not a signal name.
+- attr_get (×1): not an answer: An extended-attributes library function, not a signal.
+- attributes (×1): not an answer: A generic word, not a signal defined in signal.h or signal(7).
+- autodie::Scope::Guard (×1): not an answer: A Perl module class name, not a signal.
+- autodie::Scope::GuardStack (×1): not an answer: A Perl module class name, not a signal.
+- autodie::Util (×1): not an answer: A Perl module name, not a signal.
+- autodie::exception (×1): not an answer: A Perl module class name, not a signal.
+- autodie::exception::system (×1): not an answer: A Perl module class name, not a signal.
+- autodie::hints (×1): not an answer: A Perl module name, not a signal.
+- autodie::skip (×1): not an answer: A Perl module name, not a signal.
+- brlapi__acceptAllKeys (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__acceptKeyRanges (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__acceptKeys (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__closeConnection (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__defaultExceptionHandler (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__enterRawMode (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__enterTtyMode (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__enterTtyModeWithPath (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__exceptionHandler_t (×1): not an answer: A BrlAPI type name, not a signal.
+- brlapi__getClientData (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__getDisplaySize (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__getDriverName (×1): not an answer: A BrlAPI library function, not a signal.
+- brlapi__getModelIdentifier (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__ignoreAllKeys (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__ignoreKeyRanges (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__ignoreKeys (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__leaveRawMode (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__leaveTtyMode (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__openConnection (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__readKey (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__readKeyWithTimeout (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__recvRaw (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__resumeDriver (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__sendRaw (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__setClientData (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__setExceptionHandler (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__setFocus (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__strexception (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__suspendDriver (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__write (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__writeDots (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__writeText (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi__writeWText (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi_acceptAllKeys (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi_acceptKeyRanges (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi_acceptKeys (×1): not an answer: A BrlAPI (Braille display library) function, not a Unix signal in signal.h or signal(7).
+- brlapi_authClientPacket_t (×1): not an answer: A BrlAPI (Braille display library) type name, not a Unix signal in signal.h or signal(7).
+- brlapi_authServerPacket_t (×1): not an answer: A BrlAPI type name from the Braille library, not a signal in signal.h or signal(7).
+- brlapi_clientData (×1): not an answer: A BrlAPI identifier from the Braille library, not a signal.
+- brlapi_closeConnection (×1): not an answer: A BrlAPI function name, not a signal.
+- brlapi_connection (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_connectionSettings_t (×1): not an answer: A BrlAPI type name, not a signal.
+- brlapi_constants.h (×1): not an answer: A BrlAPI header filename, not a signal.
+- brlapi_defaultExceptionHandler (×1): not an answer: A BrlAPI function name, not a signal.
+- brlapi_deprecated (×1): not an answer: A BrlAPI macro or identifier, not a signal.
+- brlapi_describeKeyCode (×1): not an answer: A BrlAPI function name, not a signal.
+- brlapi_describedKeyCode_t (×1): not an answer: A BrlAPI type name, not a signal.
+- brlapi_driverspecific (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_enterRawMode (×1): not an answer: A BrlAPI function name, not a signal.
+- brlapi_enterTtyMode (×1): not an answer: A BrlAPI function name, not a signal.
+- brlapi_enterTtyModeWithPath (×1): not an answer: A BrlAPI function name, not a signal.
+- brlapi_errfun (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_errlist (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_errno (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_error (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_errorPacket_t (×1): not an answer: A BrlAPI type name, not a signal.
+- brlapi_error_location (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_error_t (×1): not an answer: A BrlAPI type name, not a signal.
+- brlapi_exceptionHandler_t (×1): not an answer: A BrlAPI type name, not a signal.
+- brlapi_expandKeyCode (×1): not an answer: A BrlAPI function name, not a signal.
+- brlapi_expandedKeyCode_t (×1): not an answer: A BrlAPI type name, not a signal.
+- brlapi_fd_mutex (×1): not an answer: A BrlAPI identifier, not a signal.
+- brlapi_fileDescriptor (×1): not an answer: A BrlAPI (BRLTTY) type name, not a Unix signal.
+- brlapi_gaierrno (×1): not an answer: A BrlAPI library identifier, not a Unix signal.
+- brlapi_getClientData (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getDisplaySize (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getDriverName (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getDriverSpecificModePacket_t (×1): not an answer: A BrlAPI library type, not a Unix signal.
+- brlapi_getHandleSize (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getLibraryVersion (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getModelIdentifier (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getPacketTypeName (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getRaw (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getTty (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_getTtyPath (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_handle_t (×1): not an answer: A BrlAPI library type, not a Unix signal.
+- brlapi_handles (×1): not an answer: A BrlAPI library identifier, not a Unix signal.
+- brlapi_header_t (×1): not an answer: A BrlAPI library type, not a Unix signal.
+- brlapi_ignoreAllKeys (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_ignoreKeyRanges (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_ignoreKeys (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_info (×1): not an answer: A BrlAPI library identifier, not a Unix signal.
+- brlapi_initializeConnection (×1): not an answer: A BrlAPI library function, not a Unix signal.
+- brlapi_keyCode_t (×1): not an answer: A BrlAPI library type, not a Unix signal.
+- brlapi_keycodes (×1): not an answer: A BrlAPI library identifier, not a Unix signal.
+- brlapi_keycodes.h (×1): not an answer: A BrlAPI header filename, not a Unix signal defined in signal.h or signal(7).
+- brlapi_keys (×1): not an answer: A BrlAPI library identifier, not a Unix signal.
+- brlapi_leaveRaw (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_leaveRawMode (×1): not an answer: A BrlAPI braille-library identifier, not a Unix signal.
+- brlapi_leaveTty (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_leaveTtyMode (×1): not an answer: A BrlAPI braille-library identifier, not a Unix signal.
+- brlapi_libcerrno (×1): not an answer: A BrlAPI error-related identifier, not a Unix signal.
+- brlapi_nerr (×1): not an answer: A BrlAPI braille-library identifier, not a Unix signal.
+- brlapi_openConnection (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_packetType_t (×1): not an answer: A BrlAPI braille-library type name, not a Unix signal.
+- brlapi_packet_t (×1): not an answer: A BrlAPI braille-library type name, not a Unix signal.
+- brlapi_perror (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_protocol (×1): not an answer: A BrlAPI braille-library identifier, not a Unix signal.
+- brlapi_protocol.h (×1): not an answer: A BrlAPI header filename, not a Unix signal.
+- brlapi_rangeType_all (×1): not an answer: A BrlAPI braille-library constant, not a Unix signal.
+- brlapi_rangeType_code (×1): not an answer: A BrlAPI braille-library constant, not a Unix signal.
+- brlapi_rangeType_command (×1): not an answer: A BrlAPI braille-library constant, not a Unix signal.
+- brlapi_rangeType_key (×1): not an answer: A BrlAPI braille-library constant, not a Unix signal.
+- brlapi_rangeType_t (×1): not an answer: A BrlAPI braille-library type name, not a Unix signal.
+- brlapi_rangeType_type (×1): not an answer: A BrlAPI braille-library constant, not a Unix signal.
+- brlapi_range_t (×1): not an answer: A BrlAPI braille-library type name, not a Unix signal.
+- brlapi_readKey (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_readKeyWithTimeout (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_readPacket (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_readPacketContent (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_readPacketHeader (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_recvRaw (×1): not an answer: A BrlAPI braille-library function name, not a Unix signal.
+- brlapi_resume (×1): not an answer: A BrlAPI (BRLTTY) library function for resuming a braille driver, not a Unix signal.
+- brlapi_resumeDriver (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_sendRaw (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_setClientData (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_setExceptionHandler (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_setFocus (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_settings_t (×1): not an answer: A BrlAPI (BRLTTY) type, not a Unix signal.
+- brlapi_strerror (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_strexception (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_suspend (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_suspendDriver (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_tty (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_unignoreKeyRange (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_unignoreKeySet (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_version (×1): not an answer: A BrlAPI (BRLTTY) library symbol, not a Unix signal.
+- brlapi_versionPacket_t (×1): not an answer: A BrlAPI (BRLTTY) packet type, not a Unix signal.
+- brlapi_write (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_writeArgumentsPacket_t (×1): not an answer: A BrlAPI (BRLTTY) packet type, not a Unix signal.
+- brlapi_writeArguments_t (×1): not an answer: A BrlAPI (BRLTTY) type, not a Unix signal.
+- brlapi_writeDots (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_writePacket (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_writeStruct (×1): not an answer: A BrlAPI (BRLTTY) type or function, not a Unix signal.
+- brlapi_writeText (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- brlapi_writeWText (×1): not an answer: A BrlAPI (BRLTTY) library function, not a Unix signal.
+- bsd_signal (×1): not an answer: A libc function for installing signal handlers with BSD semantics, not a signal name.
+- cfg_defvalue_t (×1): not an answer: This is a libConfuse configuration type, not a signal name.
+- cfg_opt_t (×1): not an answer: This is a libConfuse configuration type, not a signal name.
+- cfg_simple_t (×1): not an answer: This is a libConfuse configuration type, not a signal name.
+- cfg_value_t (×1): not an answer: This is a libConfuse configuration type, not a signal name.
+- charnames (×1): not an answer: This is a Python/Perl module for Unicode character names, not a signal.
+- clock_nanosleep (×1): not an answer: This is a POSIX sleep function, not a signal.
+- close_fb (×1): not an answer: This is not a signal name in signal.h or signal(7).
+- cmi_get_error (×1): not an answer: This is not a signal name in signal.h or signal(7).
+- cmirrord (×1): not an answer: This is a daemon-style program name, not a signal.
+- complex.h (×1): not an answer: This is a C header file, not a signal name.
+- config_perror (×1): not an answer: This is not a signal name in signal.h or signal(7).
+- config_pwarn (×1): not an answer: This is not a signal name in signal.h or signal(7).
+- confuse.h (×1): not an answer: This is a libConfuse header file, not a signal name.
+- constant (×1): not an answer: This is a generic programming term, not a signal name.
+- credentials (×1): not an answer: This is a generic term, not a signal name.
+- curl_easy_cleanup (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_duphandle (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_escape (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_getinfo (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_header (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_init (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_nextheader (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_option_by_id (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_option_by_name (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_option_next (×1): not an answer: This is a libcurl function, not a signal name.
+- curl_easy_pause (×1): not an answer: A libcurl function for pausing transfers, not a Unix signal.
+- curl_easy_perform (×1): not an answer: A libcurl function for running a transfer, not a Unix signal.
+- curl_easy_recv (×1): not an answer: A libcurl function for receiving data, not a Unix signal.
+- curl_easy_reset (×1): not an answer: A libcurl function for resetting a handle, not a Unix signal.
+- curl_easy_send (×1): not an answer: A libcurl function for sending data, not a Unix signal.
+- curl_easy_setopt (×1): not an answer: A libcurl function for setting handle options, not a Unix signal.
+- curl_easy_strerror (×1): not an answer: A libcurl function for error strings, not a Unix signal.
+- curl_easy_unescape (×1): not an answer: A libcurl function for URL-decoding, not a Unix signal.
+- curl_easy_upkeep (×1): not an answer: A libcurl function for connection upkeep, not a Unix signal.
+- curl_escape (×1): not an answer: A libcurl function for URL-encoding, not a Unix signal.
+- curl_formadd (×1): not an answer: A libcurl function for building forms, not a Unix signal.
+- curl_formfree (×1): not an answer: A libcurl function for freeing forms, not a Unix signal.
+- curl_formget (×1): not an answer: A libcurl function for serialising forms, not a Unix signal.
+- curl_free (×1): not an answer: A libcurl memory-freeing function, not a Unix signal.
+- curl_getdate (×1): not an answer: A libcurl date-parsing function, not a Unix signal.
+- curl_getenv (×1): not an answer: A libcurl environment-lookup function, not a Unix signal.
+- curl_global_cleanup (×1): not an answer: A libcurl global cleanup function, not a Unix signal.
+- curl_global_init (×1): not an answer: A libcurl global initialisation function, not a Unix signal.
+- curl_global_init_mem (×1): not an answer: A libcurl initialisation function with custom memory callbacks, not a Unix signal.
+- curl_global_sslset (×1): not an answer: A libcurl function for selecting the SSL backend, not a Unix signal.
+- curl_mime_addpart (×1): not an answer: A libcurl MIME function for adding a part, not a Unix signal.
+- curl_mime_data (×1): not an answer: A libcurl MIME function for setting part data, not a Unix signal.
+- curl_mime_data_cb (×1): not an answer: A libcurl MIME function using a data callback, not a Unix signal.
+- curl_mime_encoder (×1): not an answer: A libcurl MIME function for setting the encoding, not a Unix signal.
+- curl_mime_filedata (×1): not an answer: A libcurl MIME function for attaching a file, not a Unix signal.
+- curl_mime_filename (×1): not an answer: A libcurl API function for multipart MIME, not a Unix signal in signal.h or signal(7).
+- curl_mime_free (×1): not an answer: A libcurl API function for freeing MIME data, not a Unix signal.
+- curl_mime_headers (×1): not an answer: A libcurl API function for MIME part headers, not a Unix signal.
+- curl_mime_init (×1): not an answer: A libcurl API function that initialises a MIME handle, not a Unix signal.
+- curl_mime_name (×1): not an answer: A libcurl API function for naming a MIME part, not a Unix signal.
+- curl_mime_subparts (×1): not an answer: A libcurl API function for nested MIME parts, not a Unix signal.
+- curl_mime_type (×1): not an answer: A libcurl API function for setting a MIME type, not a Unix signal.
+- curl_mprintf (×1): not an answer: A libcurl printf-style formatting function, not a Unix signal.
+- curl_multi_add_handle (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_assign (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_cleanup (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_fdset (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_info_read (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_init (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_perform (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_poll (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_remove_handle (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_setopt (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_socket (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_socket_action (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_socket_all (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_strerror (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_timeout (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_wait (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_multi_wakeup (×1): not an answer: A libcurl multi-interface function, not a Unix signal.
+- curl_share_cleanup (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_share_init (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_share_setopt (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_share_strerror (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_slist_append (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_slist_free_all (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_strequal (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_strnequal (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_unescape (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_url (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_url_cleanup (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_url_dup (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_url_get (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_url_set (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_url_strerror (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_version (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- curl_version_info (×1): not an answer: This is a libcurl function, not a Unix signal in signal.h or signal(7).
+- default_store (×1): not an answer: This is not a signal name in signal.h or signal(7).
+- deprecate (×1): not an answer: This is not a signal name in signal.h or signal(7).
+- diagnostics (×1): not an answer: This is not a signal name in signal.h or signal(7).
+- dirent.h (×1): not an answer: This is a header file name, not a signal defined in signal.h or signal(7).
+- drmAvailable (×1): not an answer: This is a libdrm function, not a Unix signal in signal.h or signal(7).
+- drmHandleEvent (×1): not an answer: This is a libdrm function, not a Unix signal in signal.h or signal(7).
+- drmModeGetResources (×1): not an answer: This is a libdrm function, not a Unix signal in signal.h or signal(7).
+- editline (×1): not an answer: This is a line-editing library, not a Unix signal in signal.h or signal(7).
+- encoding (×1): not an answer: A generic word for character encoding, not a signal in signal.h or signal(7).
+- encoding::warnings (×1): not an answer: A Perl warnings category, not a Unix signal.
+- epoll_pwait (×1): not an answer: A Linux system call, not a signal.
+- epoll_wait (×1): not an answer: A Linux system call, not a signal.
+- experimental (×1): not an answer: A generic word or Perl pragma, not a signal.
+- fallocate (×1): not an answer: A Linux system call, not a signal.
+- fanotify (×1): not an answer: A Linux filesystem notification API, not a signal.
+- fcntl_locking (×1): not an answer: A file-locking technique using fcntl, not a signal.
+- ffi_call (×1): not an answer: A libffi function, not a signal.
+- ffi_prep_cif (×1): not an answer: A libffi function, not a signal.
+- ffi_prep_cif_var (×1): not an answer: A libffi function, not a signal.
+- filefuncs (×1): not an answer: A gawk extension library, not a signal.
+- filetest (×1): not an answer: A Perl pragma, not a signal.
+- floatingpoint (×1): not an answer: A floating-point control concept or header name, not a signal.
+- floatingpoint.h (×1): not an answer: A header for floating-point control, not a signal.
+- flush_fb (×1): not an answer: Not a signal; it lacks the SIG prefix and appears to be a framebuffer or driver function name.
+- fmtmsg.h (×1): not an answer: A header for formatted message output, not a signal.
+- fnmatch.h (×1): not an answer: A header for filename pattern matching, not a signal.
+- fprint_description (×1): not an answer: Not a signal; it lacks the SIG prefix and looks like a debugging or printing function name.
+- fprint_objid (×1): not an answer: Not a signal; it lacks the SIG prefix and looks like a printing function name.
+- fprint_value (×1): not an answer: Not a signal; it lacks the SIG prefix and looks like a printing function name.
+- fprint_variable (×1): not an answer: Not a signal; it lacks the SIG prefix and looks like a printing function name.
+- fpsetmask (×1): not an answer: A BSD floating-point control function, not a signal.
+- futex_waitv (×1): not an answer: A Linux system call for futexes, not a signal.
+- genders_attrlist_clear (×1): not an answer: A function from the Genders library, not a signal.
+- genders_attrlist_create (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_attrlist_destroy (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_errnum (×1): not an answer: A libgenders error-query function, not a Unix signal.
+- genders_errormsg (×1): not an answer: A libgenders error-message function, not a Unix signal.
+- genders_getattr (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getattr_all (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getmaxattrlen (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getmaxattrs (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getmaxnodelen (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getmaxvallen (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getnodename (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getnodes (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getnumattrs (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_getnumnodes (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_handle_create (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_handle_destroy (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_index_attrvals (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_isattr (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_isattrval (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_isnode (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_load_data (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_nodelist_clear (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_nodelist_create (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_nodelist_destroy (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_parse (×1): not an answer: A libgenders cluster-database API function, not a Unix signal.
+- genders_perror (×1): not an answer: A genders library function, not a signal.
+- genders_query (×1): not an answer: A genders library function, not a signal.
+- genders_strerror (×1): not an answer: A genders library function, not a signal.
+- genders_testattr (×1): not an answer: A genders library function, not a signal.
+- genders_testattrval (×1): not an answer: A genders library function, not a signal.
+- genders_testquery (×1): not an answer: A genders library function, not a signal.
+- genders_vallist_clear (×1): not an answer: A genders library function, not a signal.
+- genders_vallist_create (×1): not an answer: A genders library function, not a signal.
+- genders_vallist_destroy (×1): not an answer: A genders library function, not a signal.
+- get_module_node (×1): not an answer: Not a signal name in signal.h or signal(7).
+- getcontext (×1): not an answer: A ucontext function, not a signal.
+- getgrent (×1): not an answer: A group-database function, not a signal.
+- getgrnam (×1): not an answer: A group-database function, not a signal.
+- getitimer (×1): not an answer: A timer function, not a signal (setitimer delivers SIGALRM, but getitimer is not a signal).
+- getpwent (×1): not an answer: A password-database function, not a signal.
+- getpwnam (×1): not an answer: A password-database function, not a signal.
+- getrandom (×1): not an answer: A system call, not a signal.
+- getrlimit (×1): not an answer: A resource-limit function, not a signal.
+- gv-python (×1): not an answer: Not a signal name in signal.h or signal(7).
+- gv-sharp (×1): not an answer: Not a signal name in signal.h or signal(7).
+- hashkit_clone (×1): not an answer: A libhashkit function, not a signal.
+- hashkit_crc32 (×1): not an answer: A libhashkit function, not a signal.
+- hashkit_create (×1): not an answer: A libhashkit function, not a signal.
+- hashkit_fnv1_32 (×1): not an answer: A libhashkit function, not a signal.
+- hashkit_fnv1_64 (×1): not an answer: A libhashkit function, not a signal.
+- hashkit_fnv1a_32 (×1): not an answer: A libhashkit (libmemcached) hash function, not a Unix signal.
+- hashkit_fnv1a_64 (×1): not an answer: A libhashkit (libmemcached) hash function, not a Unix signal.
+- hashkit_free (×1): not an answer: A libhashkit (libmemcached) API function, not a Unix signal.
+- hashkit_functions (×1): not an answer: A libhashkit (libmemcached) identifier, not a Unix signal.
+- hashkit_hsieh (×1): not an answer: A libhashkit (libmemcached) hash function, not a Unix signal.
+- hashkit_is_allocated (×1): not an answer: A libhashkit (libmemcached) API function, not a Unix signal.
+- hashkit_jenkins (×1): not an answer: A libhashkit (libmemcached) hash function, not a Unix signal.
+- hashkit_md5 (×1): not an answer: A libhashkit (libmemcached) hash function, not a Unix signal.
+- hashkit_murmur (×1): not an answer: A libhashkit (libmemcached) hash function, not a Unix signal.
+- hashkit_value (×1): not an answer: A libhashkit (libmemcached) API function, not a Unix signal.
+- http://www.opengroup.org/unix/online.html (×1): not an answer: A web URL, not a signal name.
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ (×1): not an answer: A web URL, not a signal name.
+- https://www.kernel.org/doc/man-pages/ (×1): not an answer: A web URL, not a signal name.
+- https://www.kernel.org/doc/man-pages/reporting_bugs.html (×1): not an answer: A web URL, not a signal name.
+- ibv_alloc_pd (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_alloc_shpd (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_attach_mcast (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_ah (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_ah_from_wc (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_comp_channel (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_cq (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_qp (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_qp_ex (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_srq (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_srq_ex (×1): not an answer: A libibverbs (RDMA) API function, not a Unix signal.
+- ibv_create_xsrq (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_event_type_str (×1): not an answer: This is a libibverbs RDMA helper function, not a Unix signal.
+- ibv_fork_init (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_get_async_event (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_get_cq_event (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_get_device_guid (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_get_device_list (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_get_device_name (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_get_srq_num (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_gid_reachable (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_modify_qp (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_modify_srq (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_node_type_str (×1): not an answer: This is a libibverbs RDMA helper function, not a Unix signal.
+- ibv_open_device (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_open_xrcd (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_poll_cq (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_port_state_str (×1): not an answer: This is a libibverbs RDMA helper function, not a Unix signal.
+- ibv_post_recv (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_post_send (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_post_srq_recv (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_query_device (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_query_gid (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_query_pkey (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_query_port (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_query_qp (×1): not an answer: This is a libibverbs RDMA function, not a Unix signal.
+- ibv_query_srq (×1): not an answer: A libibverbs RDMA function, not a signal in signal.h or signal(7).
+- ibv_rate_to_mbps (×1): not an answer: A libibverbs rate-conversion function, not a signal.
+- ibv_rate_to_mult (×1): not an answer: A libibverbs rate-conversion function, not a signal.
+- ibv_reg_mr (×1): not an answer: A libibverbs memory-registration function, not a signal.
+- ibv_reg_mr_relaxed (×1): not an answer: A libibverbs memory-registration function, not a signal.
+- ibv_register_sm_events (×1): not an answer: A libibverbs event-registration function, not a signal.
+- ibv_req_notify_cq (×1): not an answer: A libibverbs completion-queue function, not a signal.
+- ibv_resize_cq (×1): not an answer: A libibverbs completion-queue function, not a signal.
+- ibv_share_pd (×1): not an answer: A libibverbs protection-domain function, not a signal.
+- idn2_check_version (×1): not an answer: A libidn2 API function, not a signal.
+- idn2_free (×1): not an answer: A libidn2 memory-free function, not a signal.
+- idn2_lookup_u8 (×1): not an answer: A libidn2 lookup function, not a signal.
+- idn2_lookup_ul (×1): not an answer: A libidn2 lookup function, not a signal.
+- idn2_register_u8 (×1): not an answer: A libidn2 registration function, not a signal.
+- idn2_register_ul (×1): not an answer: A libidn2 registration function, not a signal.
+- idn2_strerror (×1): not an answer: A libidn2 error-string function, not a signal.
+- idn2_strerror_name (×1): not an answer: A libidn2 error-name function, not a signal.
+- idn2_to_ascii_4i (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_ascii_4i2 (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_ascii_4z (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_ascii_8z (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_ascii_lz (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_unicode_44i (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_unicode_4z4z (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_unicode_8z4z (×1): not an answer: A libidn2 conversion function, not a signal.
+- idn2_to_unicode_8z8z (×1): not an answer: This is a libidn2 library function, not a signal name in signal.h or signal(7).
+- idn2_to_unicode_8zlz (×1): not an answer: This is a libidn2 library function, not a signal name in signal.h or signal(7).
+- idn2_to_unicode_lzlz (×1): not an answer: This is a libidn2 library function, not a signal name in signal.h or signal(7).
+- idn_free (×1): not an answer: This is a libidn library function, not a signal name in signal.h or signal(7).
+- idna_strerror (×1): not an answer: This is a libidn library function, not a signal name in signal.h or signal(7).
+- idna_to_ascii_4i (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_ascii_4z (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_ascii_8z (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_ascii_lz (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_unicode_44i (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_unicode_4z4z (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_unicode_8z4z (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_unicode_8z8z (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_unicode_8zlz (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- idna_to_unicode_lzlz (×1): not an answer: This is a libidn function variant, not a signal name in signal.h or signal(7).
+- inttypes (×1): not an answer: This is a C header name (inttypes.h), not a signal name.
+- inttypes.h (×1): not an answer: This is a C header file, not a signal name.
+- io_getevents (×1): not an answer: This is a Linux AIO system call, not a signal name.
+- io_uring_enter (×1): not an answer: This is a Linux io_uring system call, not a signal name.
+- io_uring_enter2 (×1): not an answer: This is a Linux io_uring system call, not a signal name.
+- iso646.h (×1): not an answer: This is a C header file, not a signal name.
+- jambit GmbH (×1): not an answer: This is a company name, not a signal name.
+- langinfo (×1): not an answer: This is a C header name (langinfo.h), not a signal name.
+- langinfo.h (×1): not an answer: This is a C header file, not a signal name.
+- libFLAC (×1): not an answer: This is an audio codec library, not a signal name.
+- libMPAPI (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libSMHBAAPI (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libXaw (×1): not an answer: An X Athena widget library, not a signal.
+- libXpm (×1): not an answer: An X PixMap image library, not a signal.
+- libadimalloc (×1): not an answer: A memory allocator library, not a signal.
+- libarchive (×1): not an answer: An archive library, not a signal.
+- libarchive_changes (×1): not an answer: A documentation or changelog name, not a signal.
+- libarchive_internals (×1): not an answer: A documentation topic name, not a signal.
+- libatk-1.0 (×1): not an answer: An accessibility toolkit library, not a signal.
+- libauto_ef (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libbsdmalloc (×1): not an answer: A memory allocator library, not a signal.
+- libcairo (×1): not an answer: A 2D graphics library, not a signal.
+- libcanberra (×1): not an answer: A sound event library, not a signal.
+- libcanberra-gtk (×1): not an answer: A GTK sound event binding library, not a signal.
+- libcfgadm (×1): not an answer: A Solaris configuration administration library, not a signal.
+- libcommputil (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libcontract (×1): not an answer: A Solaris process contract library, not a signal.
+- libcroco-0.6 (×1): not an answer: A CSS parsing library, not a signal.
+- libcrypt (×1): not an answer: A password hashing library, not a signal.
+- libcurl-easy (×1): not an answer: A libcurl API name, not a signal.
+- libcurl-env (×1): not an answer: A libcurl documentation name, not a signal.
+- libcurl-errors (×1): not an answer: A libcurl documentation name, not a signal.
+- libcurl-multi (×1): not an answer: A libcurl API name, not a signal.
+- libcurl-security (×1): not an answer: A libcurl documentation name, not a signal.
+- libcurl-share (×1): not an answer: A libcurl API name, not a signal.
+- libcurl-symbols (×1): not an answer: Names a libcurl documentation or symbols file, not a Unix signal.
+- libcurl-thread (×1): not an answer: Names a libcurl documentation page, not a Unix signal.
+- libcurl-tutorial (×1): not an answer: Names a libcurl documentation page, not a Unix signal.
+- libcurl-url (×1): not an answer: Names a libcurl documentation page, not a Unix signal.
+- libcurses (×1): not an answer: Names a curses library, not a Unix signal.
+- libdbus-1 (×1): not an answer: Names a D-Bus library, not a Unix signal.
+- libdbus-glib-1 (×1): not an answer: Names a D-Bus GLib library, not a Unix signal.
+- libdevid (×1): not an answer: Names a Solaris device-ID library, not a Unix signal.
+- libdevinfo (×1): not an answer: Names a Solaris device-information library, not a Unix signal.
+- libdns_sd (×1): not an answer: Names the Bonjour/DNS-SD library, not a Unix signal.
+- libdtrace (×1): not an answer: Names the DTrace library, not a Unix signal.
+- libenchant (×1): not an answer: Names the Enchant spellchecking library, not a Unix signal.
+- libespeak-ng (×1): not an answer: Names the eSpeak NG speech library, not a Unix signal.
+- libexacct (×1): not an answer: Names a Solaris extended accounting library, not a Unix signal.
+- libexpect (×1): not an answer: Names the Expect library, not a Unix signal.
+- libexslt (×1): not an answer: Names the libxslt EXSLT extension library, not a Unix signal.
+- libfjcmi (×1): not an answer: Names a Fujitsu-related library, not a Unix signal.
+- libfmevent (×1): not an answer: Names a Solaris Fault Management library, not a Unix signal.
+- libfmobserve (×1): not an answer: Names a Solaris Fault Management library, not a Unix signal.
+- libfontconfig (×1): not an answer: Names the Fontconfig library, not a Unix signal.
+- libfreetype (×1): not an answer: Names the FreeType library, not a Unix signal.
+- libfstyp (×1): not an answer: Names a filesystem-type library, not a Unix signal.
+- libgailutil (×1): not an answer: Names a GNOME accessibility utility library, not a Unix signal.
+- libgailutil-3 (×1): not an answer: Names a GNOME accessibility utility library, not a Unix signal.
+- libgamin-1 (×1): not an answer: Names the Gamin file-monitoring library, not a Unix signal.
+- libgdk-x11-2.0 (×1): not an answer: A GTK 2 X11 backend shared library, not a signal.
+- libgdk_pixbuf-2.0 (×1): not an answer: The gdk-pixbuf image library, not a signal.
+- libgdk_pixbuf_xlib-2.0 (×1): not an answer: A legacy gdk-pixbuf Xlib helper library, not a signal.
+- libgdkmm-2.4 (×1): not an answer: C++ bindings for GDK 2, not a signal.
+- libgen.h (×1): not an answer: A POSIX header for pathname functions, not a signal.
+- libgenders (×1): not an answer: A cluster configuration library, not a signal.
+- libgio-2.0 (×1): not an answer: The GLib I/O library, not a signal.
+- libgiomm-2.4 (×1): not an answer: C++ bindings for GIO, not a signal.
+- libglib-2.0 (×1): not an answer: The GLib core library, not a signal.
+- libglibmm-2.4 (×1): not an answer: C++ bindings for GLib, not a signal.
+- libgmime (×1): not an answer: A MIME handling library, not a signal.
+- libgmime-3 (×1): not an answer: The GMime 3 MIME library, not a signal.
+- libgmodule-2.0 (×1): not an answer: The GLib dynamic module loading library, not a signal.
+- libgnome-desktop-3 (×1): not an answer: A GNOME desktop utility library, not a signal.
+- libgobject-2.0 (×1): not an answer: The GLib object system library, not a signal.
+- libgsf-1 (×1): not an answer: The GNOME Structured File library, not a signal.
+- libgthread-2.0 (×1): not an answer: A deprecated GLib threads library, not a signal.
+- libgtk-3 (×1): not an answer: The GTK 3 toolkit library, not a signal.
+- libgtk-vnc-2.0 (×1): not an answer: A GTK VNC widget library, not a signal.
+- libgtk-x11-2.0 (×1): not an answer: The GTK 2 X11 toolkit library, not a signal.
+- libgtkmm-2.4 (×1): not an answer: C++ bindings for GTK 2, not a signal.
+- libgtkspell (×1): not an answer: A GTK spell-checking library, not a signal.
+- libgtop-2.0 (×1): not an answer: The libgtop system monitoring library, not a signal.
+- libhashkit (×1): not an answer: A hashing library from libmemcached, not a signal.
+- libhbaapi (×1): not an answer: A storage HBA management API library, not a signal.
+- libicalss (×1): not an answer: A library name (iCalendar), not a signal in signal.h or signal(7).
+- libicalvcal (×1): not an answer: A library name (iCalendar vCal), not a signal in signal.h or signal(7).
+- libicudata (×1): not an answer: An ICU library name, not a signal.
+- libicui18n (×1): not an answer: An ICU library name, not a signal.
+- libicuio (×1): not an answer: An ICU library name, not a signal.
+- libicutu (×1): not an answer: An ICU library name, not a signal.
+- libicuuc (×1): not an answer: An ICU library name, not a signal.
+- libintl.h (×1): not an answer: A header file for gettext, not a signal.
+- libiperf (×1): not an answer: A network-testing library, not a signal.
+- libiscsit (×1): not an answer: A library name, not a signal.
+- libjansson (×1): not an answer: A JSON library for C, not a signal.
+- libkstat (×1): not an answer: A Solaris kernel-statistics library, not a signal.
+- libkstat2 (×1): not an answer: A library name, not a signal.
+- liblayout (×1): not an answer: A library name, not a signal.
+- libmalloc (×1): not an answer: A memory-allocator library, not a signal.
+- libmapmalloc (×1): not an answer: A library name, not a signal.
+- libmemcached (×1): not an answer: A memcached client library, not a signal.
+- libmemcached_check_configuration (×1): not an answer: A libmemcached function name, not a signal.
+- libmemcached_configuration (×1): not an answer: A libmemcached identifier, not a signal.
+- libmemcached_examples (×1): not an answer: A libmemcached examples directory, not a signal.
+- libmemcachedutil (×1): not an answer: A libmemcached utility library, not a signal.
+- libmicrohttpd (×1): not an answer: An HTTP server library, not a signal.
+- libmpapi (×1): not an answer: A library name, not a signal.
+- libmtmalloc (×1): not an answer: A Solaris multithreaded malloc library, not a signal.
+- libnet-functions.h (×1): not an answer: A header file name, not a signal.
+- libnet-macros.h (×1): not an answer: A header filename, not a signal defined in signal.h or signal(7).
+- libnet.h (×1): not an answer: A header filename, not a signal defined in signal.h or signal(7).
+- libnvpair (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libodpic-312 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libopenusb (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpanel (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpango-1.0 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpangocairo-1.0 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpangoft2-1.0 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpangomm-1.4 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpangox-1.0 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpangoxft-1.0 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpicltree (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpkcs11 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpng14 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpng16 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpngpf14 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpngpf16 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libposix4 (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libproc.h (×1): not an answer: A header filename, not a signal defined in signal.h or signal(7).
+- libproject (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libproxy (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libpthread (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libreparse (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libresolv (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- librpcsvc (×1): not an answer: A shared-library name, not a signal defined in signal.h or signal(7).
+- librsvg-2 (×1): not an answer: A shared-library name, not a signal.
+- librtld_db (×1): not an answer: A shared-library name, not a signal.
+- libsandbox (×1): not an answer: A shared-library name, not a signal.
+- libsecdb (×1): not an answer: A shared-library name, not a signal.
+- libsendfile (×1): not an answer: A shared-library name, not a signal.
+- libsigc-2.0 (×1): not an answer: A shared-library name, not a signal.
+- libsmhbaapi (×1): not an answer: A shared-library name, not a signal.
+- libsocket (×1): not an answer: A shared-library name, not a signal.
+- libsoup-2.4 (×1): not an answer: A shared-library name, not a signal.
+- libspeex (×1): not an answer: A shared-library name, not a signal.
+- libspeexdsp (×1): not an answer: A shared-library name, not a signal.
+- libsstore (×1): not an answer: A shared-library name, not a signal.
+- libsstore-python (×1): not an answer: A package or library name, not a signal.
+- libstdcxx4 (×1): not an answer: A package name, not a signal.
+- libsunmath (×1): not an answer: A shared-library name, not a signal.
+- libsysevent (×1): not an answer: A shared-library name, not a signal.
+- libsysobj (×1): not an answer: A shared-library name, not a signal.
+- libtecla (×1): not an answer: A shared-library name, not a signal.
+- libtermcap (×1): not an answer: A shared-library name, not a signal.
+- libtermlib (×1): not an answer: A shared-library name, not a signal.
+- libtheora (×1): not an answer: A shared-library name, not a signal.
+- libtheoradec (×1): not an answer: A shared-library name, not a signal.
+- libtheoraenc (×1): not an answer: A shared-library name, not a signal.
+- libthread (×1): not an answer: A shared-library name, not a signal.
+- libtsalarm (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libtsnet (×1): not an answer: A library name, not a signal defined in signal.h or signal(7).
+- libusb-1 (×1): not an answer: A library name, not a signal.
+- libvolmgt (×1): not an answer: A Solaris library name, not a signal.
+- libvorbis (×1): not an answer: A audio codec library name, not a signal.
+- libvorbisenc (×1): not an answer: A Vorbis library component, not a signal.
+- libvorbisfile (×1): not an answer: A Vorbis library component, not a signal.
+- libxklavier (×1): not an answer: A keyboard configuration library, not a signal.
+- libzonestat (×1): not an answer: A Solaris library name, not a signal.
+- limits.h (×1): not an answer: A C header file, not a signal name.
+- lio_listio (×1): not an answer: A POSIX asynchronous I/O function, not a signal.
+- locale.h (×1): not an answer: A C header file, not a signal name.
+- man pages section 3 (×1): not an answer: A reference to a manual section, not a signal.
+- man-pages (×1): not an answer: A documentation project, not a signal.
+- man7.org (×1): not an answer: A website, not a signal.
+- man7.org > Linux > man-pages (×1): not an answer: A website path, not a signal.
+- mbps_to_ibv_rate (×1): not an answer: An InfiniBand verbs helper function, not a signal.
+- memcached (×1): not an answer: A caching daemon, not a signal.
+- memcached_add (×1): not an answer: A libmemcached function, not a signal.
+- memcached_add_by_key (×1): not an answer: A libmemcached function, not a signal.
+- memcached_analyze (×1): not an answer: A libmemcached function, not a signal.
+- memcached_append (×1): not an answer: A libmemcached function, not a signal.
+- memcached_append_by_key (×1): not an answer: A libmemcached function, not a signal.
+- memcached_behavior_get (×1): not an answer: A libmemcached function, not a signal.
+- memcached_behavior_set (×1): not an answer: A libmemcached function, not a signal.
+- memcached_callback_get (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_callback_set (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_cas (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_cas_by_key (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_clone (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_create (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_decrement (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_decrement_with_initial (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_delete (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_delete_by_key (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_destroy_sasl_auth_data (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_dump (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_exist (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_exist_by_key (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_fetch (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_fetch_execute (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_fetch_result (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_flush_buffers (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_free (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_generate_hash (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_generate_hash_value (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_get (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_get_by_key (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_get_memory_allocators (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_get_sasl_callbacks (×1): not an answer: A libmemcached client API function, not a Unix signal.
+- memcached_get_user_data (×1): not an answer: A libmemcached C API function for retrieving user data, not a Unix signal.
+- memcached_increment (×1): not an answer: A libmemcached C API function for incrementing a stored value, not a Unix signal.
+- memcached_increment_with_initial (×1): not an answer: A libmemcached C API function for incrementing with an initial value, not a Unix signal.
+- memcached_last_error_message (×1): not an answer: A libmemcached C API function for reading the last error message, not a Unix signal.
+- memcached_lib_version (×1): not an answer: A libmemcached C API function returning the library version, not a Unix signal.
+- memcached_mget (×1): not an answer: A libmemcached C API function for multi-get, not a Unix signal.
+- memcached_mget_by_key (×1): not an answer: A libmemcached C API function for keyed multi-get, not a Unix signal.
+- memcached_mget_execute (×1): not an answer: A libmemcached C API function for executing multi-get, not a Unix signal.
+- memcached_mget_execute_by_key (×1): not an answer: A libmemcached C API function for keyed multi-get execution, not a Unix signal.
+- memcached_pool (×1): not an answer: A libmemcached connection-pool object or API family, not a Unix signal.
+- memcached_pool_behavior_get (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_behavior_set (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_create (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_destroy (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_fetch (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_pop (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_push (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_release (×1): not an answer: A libmemcached connection-pool C API function, not a Unix signal.
+- memcached_pool_st (×1): not an answer: A libmemcached connection-pool struct type, not a Unix signal.
+- memcached_prepend (×1): not an answer: A libmemcached C API function for prepending data, not a Unix signal.
+- memcached_prepend_by_key (×1): not an answer: A libmemcached C API function for keyed prepend, not a Unix signal.
+- memcached_quit (×1): not an answer: A libmemcached C API function for closing a server connection, not a Unix signal.
+- memcached_replace (×1): not an answer: A libmemcached C API function for replacing a value, not a Unix signal.
+- memcached_replace_by_key (×1): not an answer: A libmemcached C API function for keyed replace, not a Unix signal.
+- memcached_sasl_set_auth_data (×1): not an answer: A libmemcached C API function for setting SASL credentials, not a Unix signal.
+- memcached_server_add (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_server_count (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_server_cursor (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_server_list (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_server_list_append (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_server_list_count (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_server_list_free (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_server_push (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_servers_parse (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_set (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_set_by_key (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_set_memory_allocators (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_set_sasl_callbacks (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_set_user_data (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_stat (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_stat_execute (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_stat_get_keys (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_stat_get_value (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_stat_servername (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_strerror (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_touch (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_touch_by_key (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_verbosity (×1): not an answer: A libmemcached API function, not a Unix signal.
+- memcached_version (×1): not an answer: A libmemcached API function, not a Unix signal.
+- mod_perl2 (×1): not an answer: An Apache web server module, not a Unix signal.
+- monetary (×1): not an answer: A word from the strfmon/monetary.h area, not a signal name.
+- monetary.h (×1): not an answer: A standard C header for monetary formatting, not a signal.
+- mq_receive (×1): not an answer: A POSIX message queue function, not a signal.
+- mq_timedreceive (×1): not an answer: A POSIX message queue function, not a signal.
+- mq_timedsend (×1): not an answer: A POSIX message queue function, not a signal.
+- mqueue.h (×1): not an answer: The POSIX message queue header, not a signal.
+- nanosleep (×1): not an answer: A sleep function in time.h, not a signal.
+- ne_add_request_header (×1): not an answer: A libneon HTTP client function, not a signal.
+- ne_addr_destroy (×1): not an answer: A libneon address-handling function, not a signal.
+- ne_addr_error (×1): not an answer: A libneon address-handling function, not a signal.
+- ne_addr_first (×1): not an answer: A libneon address-handling function, not a signal.
+- ne_addr_next (×1): not an answer: A libneon address-handling function, not a signal.
+- ne_addr_resolve (×1): not an answer: A libneon address-handling function, not a signal.
+- ne_addr_result (×1): not an answer: A libneon address-handling function, not a signal.
+- ne_buffer (×1): not an answer: A libneon string buffer type, not a signal.
+- ne_buffer_altered (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_append (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_clear (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_concat (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_create (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_destroy (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_finish (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_grow (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_ncreate (×1): not an answer: A libneon buffer function, not a signal.
+- ne_buffer_zappend (×1): not an answer: A libneon buffer function, not a signal.
+- ne_calloc (×1): not an answer: Allocation function from the neon HTTP library, not a signal.
+- ne_close_connection (×1): not an answer: Connection-handling function from the neon HTTP library, not a signal.
+- ne_forget_auth (×1): not an answer: Authentication function from the neon HTTP library, not a signal.
+- ne_get_error (×1): not an answer: Error-query function from the neon HTTP library, not a signal.
+- ne_get_request_flag (×1): not an answer: Request-flag accessor from the neon HTTP library, not a signal.
+- ne_get_response_header (×1): not an answer: Response-header accessor from the neon HTTP library, not a signal.
+- ne_get_scheme (×1): not an answer: URI-scheme accessor from the neon HTTP library, not a signal.
+- ne_get_server_hostport (×1): not an answer: Server host/port accessor from the neon HTTP library, not a signal.
+- ne_get_session_flag (×1): not an answer: Session-flag accessor from the neon HTTP library, not a signal.
+- ne_get_status (×1): not an answer: Status accessor from the neon HTTP library, not a signal.
+- ne_has_support (×1): not an answer: Feature-check function from the neon HTTP library, not a signal.
+- ne_i18n_init (×1): not an answer: Internationalisation initialiser from the neon HTTP library, not a signal.
+- ne_iaddr_cmp (×1): not an answer: Address comparison function from the neon HTTP library, not a signal.
+- ne_iaddr_free (×1): not an answer: Address-free function from the neon HTTP library, not a signal.
+- ne_iaddr_make (×1): not an answer: Address constructor from the neon HTTP library, not a signal.
+- ne_iaddr_parse (×1): not an answer: Address parser from the neon HTTP library, not a signal.
+- ne_iaddr_print (×1): not an answer: Address printer from the neon HTTP library, not a signal.
+- ne_iaddr_raw (×1): not an answer: Raw-address accessor from the neon HTTP library, not a signal.
+- ne_iaddr_reverse (×1): not an answer: Reverse-lookup function from the neon HTTP library, not a signal.
+- ne_iaddr_typeof (×1): not an answer: Address-type query from the neon HTTP library, not a signal.
+- ne_malloc (×1): not an answer: Allocation wrapper from the neon HTTP library, not a signal.
+- ne_oom_callback (×1): not an answer: Out-of-memory callback setter from the neon HTTP library, not a signal.
+- ne_print_request_header (×1): not an answer: Request-header printer from the neon HTTP library, not a signal.
+- ne_qtoken (×1): not an answer: Quoted-token helper from the neon HTTP library, not a signal.
+- ne_realloc (×1): not an answer: Reallocation wrapper from the neon HTTP library, not a signal.
+- ne_request_create (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_request_destroy (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_request_dispatch (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_response_header_iterate (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_session_create (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_session_destroy (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_session_proxy (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_session_socks_proxy (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_session_system_proxy (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_addrlist (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_connect_timeout (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_error (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_proxy_auth (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_read_timeout (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_request_body_buffer (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_request_body_fd (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_request_flag (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_server_auth (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_session_flag (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_set_useragent (×1): not an answer: A libneon (neon HTTP client) function, not a Unix signal.
+- ne_shave (×1): not an answer: A libneon (neon) string-utility function, not a Unix signal.
+- ne_sock_exit (×1): not an answer: A libneon (neon socket layer) function, not a Unix signal.
+- ne_sock_init (×1): not an answer: A libneon (neon socket layer) function, not a Unix signal.
+- ne_ssl_cert_cmp (×1): not an answer: A libneon (neon SSL layer) function, not a Unix signal.
+- ne_ssl_cert_export (×1): not an answer: A libneon (neon SSL layer) function, not a Unix signal.
+- ne_ssl_cert_free (×1): not an answer: A libneon (neon HTTP library) SSL function, not a Unix signal.
+- ne_ssl_cert_identity (×1): not an answer: A libneon SSL certificate function, not a Unix signal.
+- ne_ssl_cert_import (×1): not an answer: A libneon SSL certificate function, not a Unix signal.
+- ne_ssl_cert_issuer (×1): not an answer: A libneon SSL certificate function, not a Unix signal.
+- ne_ssl_cert_read (×1): not an answer: A libneon SSL certificate function, not a Unix signal.
+- ne_ssl_cert_signedby (×1): not an answer: A libneon SSL certificate function, not a Unix signal.
+- ne_ssl_cert_subject (×1): not an answer: A libneon SSL certificate function, not a Unix signal.
+- ne_ssl_cert_write (×1): not an answer: A libneon SSL certificate function, not a Unix signal.
+- ne_ssl_clicert_decrypt (×1): not an answer: A libneon client-certificate function, not a Unix signal.
+- ne_ssl_clicert_encrypted (×1): not an answer: A libneon client-certificate function, not a Unix signal.
+- ne_ssl_clicert_free (×1): not an answer: A libneon client-certificate function, not a Unix signal.
+- ne_ssl_clicert_name (×1): not an answer: A libneon client-certificate function, not a Unix signal.
+- ne_ssl_clicert_owner (×1): not an answer: A libneon client-certificate function, not a Unix signal.
+- ne_ssl_clicert_read (×1): not an answer: A libneon client-certificate function, not a Unix signal.
+- ne_ssl_dname_cmp (×1): not an answer: A libneon SSL distinguished-name function, not a Unix signal.
+- ne_ssl_readable_dname (×1): not an answer: A libneon SSL function, not a Unix signal.
+- ne_ssl_set_verify (×1): not an answer: A libneon SSL verification function, not a Unix signal.
+- ne_ssl_trust_cert (×1): not an answer: A libneon SSL trust function, not a Unix signal.
+- ne_ssl_trust_default_ca (×1): not an answer: A libneon SSL trust function, not a Unix signal.
+- ne_status (×1): not an answer: A libneon status type, not a Unix signal.
+- ne_strdup (×1): not an answer: A libneon string utility function, not a Unix signal.
+- ne_strndup (×1): not an answer: A libneon string utility function, not a Unix signal.
+- ne_token (×1): not an answer: A libneon token-parsing function, not a Unix signal.
+- ne_version_match (×1): not an answer: A libneon version-check function, not a Unix signal.
+- ne_version_string (×1): not an answer: A libneon version-string function, not a Unix signal.
+- ne_xml_create (×1): not an answer: A libneon XML parser function, not a Unix signal.
+- ne_xml_destroy (×1): not an answer: A libneon XML parser function, not a Unix signal.
+- net_kernel_bypass (×1): not an answer: Not a signal in signal.h or signal(7).
+- netsnmp_agent_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- netsnmp_config_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- netsnmp_init_mib (×1): not an answer: A Net-SNMP function, not a Unix signal.
+- netsnmp_mib_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- netsnmp_pdu_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- netsnmp_read_module (×1): not an answer: A Net-SNMP function, not a Unix signal.
+- netsnmp_sess_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- netsnmp_session_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- netsnmp_trap_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- netsnmp_varbind_api (×1): not an answer: A Net-SNMP API name, not a Unix signal.
+- nl_types (×1): not an answer: A POSIX catalog header name, not a signal.
+- nl_types.h (×1): not an answer: A header file, not a signal name.
+- ocspd.conf (×1): not an answer: A configuration filename, not a signal.
+- oracle home (×1): not an answer: An Oracle installation directory concept, not a signal.
+- overload (×1): not an answer: A programming concept, not a Unix signal.
+- overloading (×1): not an answer: A programming concept, not a Unix signal.
+- pathplan (×1): not an answer: A Graphviz path-planning library, not a signal.
+- pcre2_callout_enumerate (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_code_copy (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_code_copy_with_tables (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_code_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_compile (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_compile_context_copy (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_compile_context_create (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_compile_context_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_config (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_convert_context_copy (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_convert_context_create (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_convert_context_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_converted_pattern_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_dfa_match (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_general_context_copy (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_general_context_create (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_general_context_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_get_error_message (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_get_mark (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_get_match_data_size (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_get_ovector_count (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_get_ovector_pointer (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_get_startchar (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_jit_compile (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_jit_free_unused_memory (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_jit_match (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_jit_stack_assign (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_jit_stack_create (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_jit_stack_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_maketables (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_maketables_free (×1): not an answer: PCRE2 library function for freeing character tables, not a signal in signal.h or signal(7).
+- pcre2_match (×1): not an answer: PCRE2 library function for matching, not a signal.
+- pcre2_match_context_copy (×1): not an answer: PCRE2 library function for copying a match context, not a signal.
+- pcre2_match_context_create (×1): not an answer: PCRE2 library function for creating a match context, not a signal.
+- pcre2_match_context_free (×1): not an answer: PCRE2 library function for freeing a match context, not a signal.
+- pcre2_match_data_create (×1): not an answer: PCRE2 library function for creating match data, not a signal.
+- pcre2_match_data_create_from_pattern (×1): not an answer: PCRE2 library function for creating match data from a pattern, not a signal.
+- pcre2_match_data_free (×1): not an answer: PCRE2 library function for freeing match data, not a signal.
+- pcre2_pattern_convert (×1): not an answer: PCRE2 library function for converting patterns, not a signal.
+- pcre2_pattern_info (×1): not an answer: PCRE2 library function for querying pattern information, not a signal.
+- pcre2_serialize_decode (×1): not an answer: PCRE2 library function for decoding serialized patterns, not a signal.
+- pcre2_serialize_encode (×1): not an answer: PCRE2 library function for encoding serialized patterns, not a signal.
+- pcre2_serialize_free (×1): not an answer: PCRE2 library function for freeing serialized data, not a signal.
+- pcre2_serialize_get_number_of_codes (×1): not an answer: PCRE2 library function for counting serialized codes, not a signal.
+- pcre2_set_bsr (×1): not an answer: PCRE2 library function for setting the newline-sequence option, not a signal.
+- pcre2_set_callout (×1): not an answer: PCRE2 library function for setting a callout handler, not a signal.
+- pcre2_set_character_tables (×1): not an answer: PCRE2 library function for setting character tables, not a signal.
+- pcre2_set_compile_extra_options (×1): not an answer: PCRE2 library function for setting compile options, not a signal.
+- pcre2_set_compile_recursion_guard (×1): not an answer: PCRE2 library function for setting a compile recursion guard, not a signal.
+- pcre2_set_depth_limit (×1): not an answer: PCRE2 library function for setting a depth limit, not a signal.
+- pcre2_set_glob_escape (×1): not an answer: PCRE2 library function for setting glob escape characters, not a signal.
+- pcre2_set_glob_separator (×1): not an answer: PCRE2 library function for setting the glob separator, not a signal.
+- pcre2_set_heap_limit (×1): not an answer: PCRE2 library function for setting a heap limit, not a signal.
+- pcre2_set_match_limit (×1): not an answer: PCRE2 library function for setting a match limit, not a signal.
+- pcre2_set_max_pattern_length (×1): not an answer: PCRE2 library function for setting a maximum pattern length, not a signal.
+- pcre2_set_newline (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_set_offset_limit (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_set_parens_nest_limit (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_set_recursion_limit (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_set_recursion_memory_management (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_set_substitute_callout (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substitute (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_copy_byname (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_copy_bynumber (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_get_byname (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_get_bynumber (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_length_byname (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_length_bynumber (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_list_free (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_list_get (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_nametable_scan (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2_substring_number_from_name (×1): not an answer: A PCRE2 library function, not a Unix signal.
+- pcre2api (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2build (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2callout (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2compat (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2convert (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2demo (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2jit (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2limits (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2matching (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2partial (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2pattern (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2perform (×1): not an answer: A truncated, non-existent PCRE2 doc name, not a Unix signal.
+- pcre2posix (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2sample (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2serialize (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2syntax (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre2unicode (×1): not an answer: A PCRE2 documentation page name, not a Unix signal.
+- pcre_assign_jit_stack (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_compile (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_compile2 (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_config (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_copy_named_substring (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_copy_substring (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_dfa_exec (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_exec (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_free_study (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_free_substring (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_free_substring_list (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_fullinfo (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_get_named_substring (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_get_stringnumber (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_get_stringtable_entries (×1): not an answer: A PCRE library API function, not a Unix signal.
+- pcre_get_substring (×1): not an answer: It is a PCRE library function, not a Unix signal defined in signal.h or signal(7).
+- pcre_get_substring_list (×1): not an answer: It is a PCRE library function, not a Unix signal.
+- pcre_jit_exec (×1): not an answer: It is a PCRE JIT library function, not a Unix signal.
+- pcre_jit_stack_alloc (×1): not an answer: It is a PCRE JIT library function, not a Unix signal.
+- pcre_jit_stack_free (×1): not an answer: It is a PCRE JIT library function, not a Unix signal.
+- pcre_maketables (×1): not an answer: It is a PCRE library function for building character tables, not a Unix signal.
+- pcre_pattern_to_host_byte_order (×1): not an answer: It is a PCRE library function for byte-order conversion, not a Unix signal.
+- pcre_refcount (×1): not an answer: It is a PCRE library function for reference counting, not a Unix signal.
+- pcre_study (×1): not an answer: It is a PCRE library function for optimising patterns, not a Unix signal.
+- pcre_utf16_to_host_byte_order (×1): not an answer: It is a PCRE library function for byte-order conversion, not a Unix signal.
+- pcre_utf32_to_host_byte_order (×1): not an answer: It is a PCRE library function for byte-order conversion, not a Unix signal.
+- pcre_version (×1): not an answer: It is a PCRE library function that returns the version string, not a Unix signal.
+- pcrebuild (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcrecallout (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcrecompat (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcredemo (×1): not an answer: It is a PCRE demo program's man page, not a Unix signal.
+- pcrelimits (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcrematching (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcrepartial (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcrepattern (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcreperform (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcreposix (×1): not an answer: It is a PCRE man page for the POSIX wrapper, not a Unix signal.
+- pcreprecompile (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcresample (×1): not an answer: It is a PCRE sample program's man page, not a Unix signal.
+- pcrestack (×1): not an answer: It is a PCRE man page, not a Unix signal.
+- pcresyntax (×1): not an answer: A PCRE-related name, not a signal defined in signal.h or signal(7).
+- pcreunicode (×1): not an answer: A PCRE-related name, not a signal defined in signal.h or signal(7).
+- pidfd_send_signal (×1): not an answer: This is a Linux system call that sends a signal, not a signal name.
+- port_associate (×1): not an answer: A Solaris event-port function, not a signal.
+- posix_spawnattr_getsigdefault (×1): not an answer: A posix_spawn attribute accessor function, not a signal.
+- posix_spawnattr_getsigmask (×1): not an answer: A posix_spawn attribute accessor function, not a signal.
+- pr29_strerror (×1): not an answer: A function-style name that is not a signal in signal.h or signal(7).
+- print_description (×1): not an answer: A generic function-style name, not a signal.
+- print_mib (×1): not an answer: A function-style name from SNMP tooling, not a signal.
+- print_objid (×1): not an answer: A function-style name from SNMP tooling, not a signal.
+- print_value (×1): not an answer: A generic function-style name, not a signal.
+- print_variable (×1): not an answer: A generic function-style name, not a signal.
+- proc_pid_fdinfo (×1): not an answer: A /proc path pattern, not a signal.
+- proc_pid_status (×1): not an answer: A /proc path pattern, not a signal.
+- procps_misc (×1): not an answer: A procps-related name, not a signal.
+- procset.h (×1): not an answer: A header file name, not a signal name.
+- psiginfo (×1): not an answer: A libc function that prints signal information, not a signal name.
+- pthread.h (×1): not an answer: A header file name, not a signal name.
+- pthread_attr_setsigmask_np (×1): not an answer: A pthread-style function name, not a signal.
+- pthread_create (×1): not an answer: A pthread function, not a signal.
+- pthread_kill (×1): not an answer: A pthread function that sends a signal, not a signal name.
+- pthread_sigmask (×1): not an answer: A function for manipulating signal masks, not a signal name.
+- pthread_sigqueue (×1): not an answer: A function that queues a signal to a thread, not a signal name.
+- pthreads (×1): not an answer: A generic name for the POSIX threads API, not a signal.
+- punycode_decode (×1): not an answer: A function-style name from IDN code, not a signal.
+- punycode_encode (×1): not an answer: A libidn punycode encoding function, not a Unix signal.
+- punycode_strerror (×1): not an answer: A libidn punycode error-string function, not a Unix signal.
+- rdma_accept (×1): not an answer: A librdmacm connection function, not a Unix signal.
+- rdma_ack_cm_event (×1): not an answer: A librdmacm event-acknowledgment function, not a Unix signal.
+- rdma_bind_addr (×1): not an answer: A librdmacm address-binding function, not a Unix signal.
+- rdma_connect (×1): not an answer: A librdmacm connection function, not a Unix signal.
+- rdma_create_event_channel (×1): not an answer: A librdmacm function for creating event channels, not a Unix signal.
+- rdma_create_id (×1): not an answer: A librdmacm function for creating communication IDs, not a Unix signal.
+- rdma_create_qp (×1): not an answer: A librdmacm queue-pair creation function, not a Unix signal.
+- rdma_create_srq (×1): not an answer: A librdmacm shared-receive-queue function, not a Unix signal.
+- rdma_destroy_event_channel (×1): not an answer: A librdmacm function for destroying event channels, not a Unix signal.
+- rdma_destroy_id (×1): not an answer: A librdmacm function for destroying communication IDs, not a Unix signal.
+- rdma_destroy_qp (×1): not an answer: A librdmacm queue-pair destruction function, not a Unix signal.
+- rdma_destroy_srq (×1): not an answer: A librdmacm shared-receive-queue destruction function, not a Unix signal.
+- rdma_disconnect (×1): not an answer: A librdmacm disconnection function, not a Unix signal.
+- rdma_event_str (×1): not an answer: A librdmacm event-to-string function, not a Unix signal.
+- rdma_free_devices (×1): not an answer: A librdmacm device-list freeing function, not a Unix signal.
+- rdma_get_cm_event (×1): not an answer: A librdmacm event-retrieval function, not a Unix signal.
+- rdma_get_devices (×1): not an answer: A librdmacm device-listing function, not a Unix signal.
+- rdma_get_dst_port (×1): not an answer: A librdmacm port-query function, not a Unix signal.
+- rdma_get_local_addr (×1): not an answer: A librdmacm address-query function, not a Unix signal.
+- rdma_get_peer_addr (×1): not an answer: A librdmacm address-query function, not a Unix signal.
+- rdma_get_src_port (×1): not an answer: A librdmacm port-query function, not a Unix signal.
+- rdma_getaddrinfo (×1): not an answer: A librdmacm address-resolution function, not a Unix signal.
+- rdma_join_multicast (×1): not an answer: A librdmacm multicast-join function, not a Unix signal.
+- rdma_leave_multicast (×1): not an answer: It is a librdmacm API function, not a Unix signal.
+- rdma_listen (×1): not an answer: It is a librdmacm API function, not a Unix signal.
+- rdma_notify (×1): not an answer: It is a librdmacm API function, not a Unix signal.
+- rdma_reject (×1): not an answer: It is a librdmacm API function, not a Unix signal.
+- rdma_resolve_addr (×1): not an answer: It is a librdmacm API function, not a Unix signal.
+- rdma_resolve_route (×1): not an answer: It is a librdmacm API function, not a Unix signal.
+- rdma_set_option (×1): not an answer: It is a librdmacm API function, not a Unix signal.
+- read_all_mibs (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- read_config_print_usage (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- read_configs (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- read_mib (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- read_objid (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- read_premib_configs (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- readfile (×1): not an answer: It is not a Unix signal name in signal.h or signal(7).
+- readline (×1): not an answer: It is the GNU readline library function, not a Unix signal.
+- recvfrom (×1): not an answer: It is a socket system call, not a Unix signal.
+- recvmmsg (×1): not an answer: It is a socket system call, not a Unix signal.
+- register_app_config_handler (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- register_app_prenetsnmp_mib_handler (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- register_config_handler (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- register_const_config_handler (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- register_mib_handlers (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- register_prenetsnmp_mib_handler (×1): not an answer: It is a Net-SNMP library function, not a Unix signal.
+- request_key (×1): not an answer: It is a Linux keyring system call, not a Unix signal.
+- resource (×1): not an answer: It is not a Unix signal name; resource limits use RLIMIT_ constants, not signals.
+- resource.h (×1): not an answer: A header file name, not a signal.
+- restart_syscall (×1): not an answer: A Linux system call (restart_syscall(2)), not a signal.
+- revoutput (×1): **to the Inbox** (judge unsure) as revoutput (heisenbug): Not a signal I recognise in signal.h or signal(7); flagged for review.
+- revtwoway (×1): **to the Inbox** (judge unsure) as revtwoway (heisenbug): Not a signal I recognise in signal.h or signal(7); flagged for review.
+- rseg_del (×1): **to the Inbox** (judge unsure) as rseg_del (heisenbug): Not a signal I recognise in signal.h or signal(7); flagged for review.
+- rt_sigaction (×1): not an answer: A system call, not a signal name.
+- rt_sigpending (×1): not an answer: A system call, not a signal name.
+- rt_sigprocmask (×1): not an answer: A system call, not a signal name.
+- rt_sigqueueinfo (×1): not an answer: A system call, not a signal name.
+- rt_sigreturn (×1): not an answer: A system call, not a signal name.
+- rt_sigsuspend (×1): not an answer: A system call, not a signal name.
+- rt_sigtimedwait (×1): not an answer: A system call, not a signal name.
+- s390_runtime_instr (×1): not an answer: A system call (s390_runtime_instr(2)), not a signal.
+- sched_setattr (×1): not an answer: A system call for scheduling attributes, not a signal.
+- sd_event_add_child (×1): not an answer: A systemd library function, not a signal.
+- sd_event_add_signal (×1): not an answer: A systemd library function that handles signals; it is not itself a signal name.
+- sd_journal_print (×1): not an answer: A systemd library function, not a signal.
+- search.h (×1): not an answer: A header file name, not a signal.
+- seccomp_unotify (×1): not an answer: A seccomp feature/API, not a signal.
+- select.h (×1): not an answer: A header file name, not a signal.
+- sem_timedwait (×1): not an answer: A POSIX semaphore function, not a signal.
+- sem_wait (×1): not an answer: A POSIX semaphore function, not a signal.
+- semaphore (×1): not an answer: A synchronisation concept, not a signal.
+- semaphore.h (×1): not an answer: A header file name, not a signal.
+- semtimedop (×1): not an answer: A System V semaphore system call, not a signal.
+- send_easy_trap (×1): not an answer: A Net-SNMP trap-sending function, not a signal.
+- send_trap_vars (×1): not an answer: A Net-SNMP trap-sending function, not a signal.
+- send_v2trap (×1): not an answer: A Net-SNMP trap-sending function, not a signal.
+- setitimer (×1): not an answer: A system call for interval timers, not a signal.
+- setjmp.h (×1): not an answer: A header file, not a signal name.
+- setrlimit (×1): not an answer: A system call for resource limits, not a signal.
+- setsockopt (×1): not an answer: A socket API function, not a signal.
+- sgetmask (×1): not an answer: A legacy function for getting the signal mask, not a signal.
+- shutdown_mib (×1): not an answer: A Net-SNMP MIB shutdown routine, not a signal.
+- sigaction (×1): not an answer: A function for examining or changing signal actions, not a signal.
+- sigaddset (×1): not an answer: A function that adds a signal to a set, not a signal.
+- sigaltstack (×1): not an answer: A function for setting an alternate signal stack, not a signal.
+- sigdelset (×1): not an answer: A function that removes a signal from a set, not a signal.
+- sigemptyset (×1): not an answer: A function that initialises an empty signal set, not a signal.
+- sigevent (×1): not an answer: A struct type for signal event notification, not a signal.
+- sigfillset (×1): not an answer: A function that fills a set with all signals, not a signal.
+- siginfo.h (×1): not an answer: Not a signal; siginfo_t is declared in signal.h, not a separate header.
+- siginterrupt (×1): not an answer: A function controlling system-call interruption by signals, not a signal.
+- sigismember (×1): not an answer: A function that tests set membership, not a signal.
+- siglongjmp (×1): not an answer: A non-local jump function, not a signal.
+- signal-safety (×1): not an answer: The name of a man page (signal-safety(7)), not a signal.
+- signal.h (×1): not an answer: A header file, not a signal name.
+- signalfd (×1): not an answer: A Linux system call that receives signals via a file descriptor, not a signal.
+- sigpending (×1): not an answer: A function that examines pending signals, not a signal.
+- sigprocmask (×1): not an answer: A function for examining or changing the signal mask, not a signal.
+- sigqueue (×1): not an answer: It is a POSIX function for sending a signal with a value, not a signal name.
+- sigreturn (×1): not an answer: It is a system call, not a signal name.
+- sigsegv_deinstall_handler (×1): not an answer: It is a GNU libsigsegv library function, not a signal.
+- sigsegv_dispatch (×1): not an answer: It is a GNU libsigsegv library function, not a signal.
+- sigsegv_init (×1): not an answer: It is a GNU libsigsegv library function, not a signal.
+- sigsegv_install_handler (×1): not an answer: It is a GNU libsigsegv library function, not a signal.
+- sigsegv_register (×1): not an answer: It is a GNU libsigsegv library function, not a signal.
+- sigsegv_unregister (×1): not an answer: It is a GNU libsigsegv library function, not a signal.
+- sigsetjmp (×1): not an answer: It is a C library function for saving the signal mask with a jump buffer, not a signal.
+- sigsetops (×1): not an answer: It names a family of signal-set manipulation functions, not a signal.
+- sigsuspend (×1): not an answer: It is a function that waits for a signal, not a signal name.
+- sigtimedwait (×1): not an answer: It is a function for waiting on signals with a timeout, not a signal name.
+- sigwaitinfo (×1): not an answer: It is a function for waiting on signals, not a signal name.
+- snmp_add_null_var (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_alarm (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_alarm_register (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_alarm_register_hr (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_alarm_unregister (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_api_errstring (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_async_send (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_clone_pdu (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_clone_varbind (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_close (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_error (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_fix_pdu (×1): not an answer: It is a Net-SNMP library function, not a signal.
+- snmp_free_pdu (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_free_var (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_free_varbind (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_open (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_parse_oid (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_pdu_add_variable (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_pdu_create (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_perror (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_read (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_select_info (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_send (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_async_send (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_close (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_error (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_init (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_open (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_perror (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_read (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_select_info (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_send (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_session (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_synch_response (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_sess_timeout (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_set_mib_errors (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_set_mib_warnings (×1): not an answer: Net-SNMP library function, not a signal in signal.h or signal(7).
+- snmp_set_save_descriptions (×1): not an answer: A net-snmp library function, not a signal name.
+- snmp_set_var_objid (×1): not an answer: A net-snmp library function, not a signal name.
+- snmp_set_var_typed_integer (×1): not an answer: A net-snmp library function, not a signal name.
+- snmp_set_var_typed_value (×1): not an answer: A net-snmp library function, not a signal name.
+- snmp_set_var_value (×1): not an answer: A net-snmp library function, not a signal name.
+- snmp_synch_response (×1): not an answer: A net-snmp library function, not a signal name.
+- snmp_timeout (×1): not an answer: A net-snmp library function, not a signal name.
+- snmp_varlist_add_variable (×1): not an answer: A net-snmp library function, not a signal name.
+- snprint_description (×1): not an answer: A net-snmp printing function, not a signal name.
+- snprint_objid (×1): not an answer: A net-snmp printing function, not a signal name.
+- snprint_value (×1): not an answer: A net-snmp printing function, not a signal name.
+- snprint_variable (×1): not an answer: A net-snmp printing function, not a signal name.
+- sockaddr (×1): not an answer: A socket address struct type, not a signal.
+- socket.h (×1): not an answer: A header file, not a signal name.
+- stackoverflow_deinstall_handler (×1): not an answer: A handler-management function name, not a signal.
+- stackoverflow_install_handler (×1): not an answer: A handler-management function name, not a signal.
+- standards (×1): not an answer: A generic word, not a signal name.
+- statvfs.h (×1): not an answer: A header file, not a signal name.
+- stdalign (×1): not an answer: A C standard header name, not a signal.
+- stdalign.h (×1): not an answer: A header file, not a signal name.
+- stdbool.h (×1): not an answer: A header file, not a signal name.
+- stddef.h (×1): not an answer: A header file, not a signal name.
+- stdint.h (×1): not an answer: A header file, not a signal name.
+- stdlib.h (×1): not an answer: A header file, not a signal name.
+- streamio (×1): not an answer: A STREAMS ioctl header, not a signal name.
+- string.h (×1): not an answer: This is a C header file, not a signal name.
+- stringprep (×1): not an answer: This is a library name (GNU Libidn), not a signal.
+- stringprep_4i (×1): not an answer: This is a libidn stringprep function name, not a signal.
+- stringprep_4zi (×1): not an answer: This is a libidn stringprep function name, not a signal.
+- stringprep_check_version (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_convert (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_locale_charset (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_locale_to_utf8 (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_profile (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_strerror (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_ucs4_nfkc_normalize (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_ucs4_to_utf8 (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_unichar_to_utf8 (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_utf8_nfkc_normalize (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_utf8_to_locale (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_utf8_to_ucs4 (×1): not an answer: This is a libidn stringprep function, not a signal.
+- stringprep_utf8_to_unichar (×1): not an answer: This is a libidn stringprep function, not a signal.
+- strings.h (×1): not an answer: This is a C header file, not a signal name.
+- stropts.h (×1): not an answer: This is a C header file, not a signal name.
+- strsignal (×1): not an answer: This is a libc function that describes a signal, not a signal name.
+- swapcontext (×1): not an answer: This is a libc function for user-space context switching, not a signal.
+- sys_select.h (×1): not an answer: This is a header name (the real one is sys/select.h), not a signal.
+- sys_types.h (×1): not an answer: This is a header name (the real one is sys/types.h), not a signal.
+- sys_wait.h (×1): not an answer: This is a header name (the real one is sys/wait.h), not a signal.
+- syscalls (×1): not an answer: This is a general term for system calls, not a signal name.
+- syslog.h (×1): not an answer: A header for the syslog logging API, not a signal name.
+- system_data_types (×1): not an answer: A POSIX reference section on data types, not a signal.
+- systemd-journald.service (×1): not an answer: A systemd unit name, not a signal.
+- systemd-nspawn (×1): not an answer: A systemd container command, not a signal.
+- systemd.kill (×1): not an answer: A systemd man page (systemd.kill(5)) about process killing configuration, not a signal name.
+- systemd.nspawn (×1): not an answer: A systemd man page (systemd.nspawn(5)), not a signal.
+- systemd.service (×1): not an answer: A systemd man page (systemd.service(5)), not a signal.
+- sysv_signal (×1): not an answer: A libc function for establishing signal handlers, not a signal name.
+- termios.h (×1): not an answer: A header for terminal I/O control, not a signal.
+- tgmath.h (×1): not an answer: A C header for type-generic math, not a signal.
+- threads.h (×1): not an answer: A C11 header for threading, not a signal.
+- threads::shared (×1): not an answer: A Perl module for sharing data between threads, not a signal.
+- timer_create (×1): not an answer: A POSIX function for creating timers, not a signal.
+- timer_getoverrun (×1): not an answer: A POSIX function for timer overrun counts, not a signal.
+- tld_check_4 (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_check_4t (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_check_4tz (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_check_4z (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_check_8z (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_check_lz (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_default_table (×1): not an answer: A data table from the libidn TLD library, not a signal.
+- tld_get_4 (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_get_4z (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_get_table (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_get_z (×1): not an answer: A function from the libidn TLD library, not a signal.
+- tld_strerror (×1): not an answer: Not a signal; it reads like a library function name, not a signal(7) or signal.h entry.
+- truncate (×1): not an answer: truncate is a system call and libc function, not a signal.
+- tt_X_session (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_bcontext_join (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_bcontext_quit (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_close (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_context_join (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_context_quit (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_default_file (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_default_file_set (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_default_procid (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_default_procid_set (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_default_ptype (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_default_ptype_set (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_default_session (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_default_session_set (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_error (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_error_int (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_error_pointer (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_feature_enabled (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_feature_required (×1): not an answer: A ToolTalk API identifier, not a Unix signal.
+- tt_file_copy (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_file_destroy (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_file_join (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_file_move (×1): not an answer: A ToolTalk API function, not a Unix signal.
+- tt_file_netfile (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_file_objects_query (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_file_quit (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_host_file_netfile (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_host_netfile_file (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_icontext_join (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_icontext_quit (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_initial_session (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_int_error (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_is_err (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_malloc (×1): not an answer: A ToolTalk memory-allocation function, not a Unix signal.
+- tt_message_abstainer (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_abstainers_count (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_accept (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_accepter (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_accepters_count (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_address (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_address_set (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_bval (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_bval_set (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_ival (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_ival_set (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_mode (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_type (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_message_arg_val (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_arg_val_set (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_arg_xval (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_arg_xval_set (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_args_count (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_barg_add (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_bcontext_set (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_callback_add (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_class (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_class_set (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_context_bval (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_context_ival (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_context_set (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_context_slotname (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_context_val (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_context_xval (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_contexts_count (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_create (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_create_super (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_destroy (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_disposition (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_disposition_set (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_fail (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_file (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_file_set (×1): not an answer: This is a ToolTalk library API function, not a Unix signal.
+- tt_message_gid (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_handler (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_handler_ptype (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_handler_ptype_set (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_handler_set (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_iarg_add (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_icontext_set (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_id (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_object (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_object_set (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_op (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_op_set (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_opnum (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_otype (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_otype_set (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_pattern (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_print (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_receive (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_reject (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_rejecter (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_rejecters_count (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_reply (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_scope (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_scope_set (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_send (×1): not an answer: A ToolTalk API identifier, not a signal in signal.h or signal(7).
+- tt_message_send_on_exit (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_sender (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_sender_ptype (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_sender_ptype_set (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_session (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_session_set (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_state (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_status (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_status_set (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_status_string (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_status_string_set (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_uid (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_user (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_user_set (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_xarg_add (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_message_xcontext_set (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_netfile_file (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_objid_equal (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_objid_objkey (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_onotice_create (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_orequest_create (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_otype_base (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_otype_derived (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_otype_deriveds_count (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_otype_hsig_arg_mode (×1): not an answer: A ToolTalk API identifier (tt_ prefix), not a Unix signal.
+- tt_otype_hsig_arg_type (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_hsig_args_count (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_hsig_count (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_hsig_op (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_is_derived (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_opnum_callback_add (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_osig_arg_mode (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_osig_arg_type (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_osig_args_count (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_osig_count (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_otype_osig_op (×1): not an answer: A ToolTalk object-type API identifier, not a signal name in signal.h or signal(7).
+- tt_pattern_address_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_arg_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_barg_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_bcontext_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_callback_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_category (×1): not an answer: A ToolTalk pattern API identifier, not a signal name in signal.h or signal(7).
+- tt_pattern_category_set (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_class_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_context_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_create (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_destroy (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_disposition_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_file_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_iarg_add (×1): not an answer: A ToolTalk pattern API function, not a signal name in signal.h or signal(7).
+- tt_pattern_icontext_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_object_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_op_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_opnum_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_otype_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_print (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_register (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_scope_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_sender_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_sender_ptype_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_session_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_state_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_unregister (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_user (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_user_set (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_xarg_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pattern_xcontext_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pnotice_create (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_pointer_error (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_prequest_create (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_procid_session (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_ptr_error (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_ptype_declare (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_ptype_exists (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_ptype_opnum_callback_add (×1): not an answer: A ToolTalk API function name, not a Unix signal.
+- tt_ptype_undeclare (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_release (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_bprop (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_bprop_add (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_bprop_set (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_join (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_prop (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_prop_add (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_prop_count (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_prop_set (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_propname (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_propnames_count (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_quit (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_session_types_load (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_bprop (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_bprop_add (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_bprop_set (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_create (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_destroy (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_file (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_move (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_prop (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_prop_add (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_prop_count (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_prop_set (×1): not an answer: A ToolTalk (CDE) API function, not a Unix signal.
+- tt_spec_propname (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_spec_propnames_count (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_spec_type (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_spec_type_set (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_spec_write (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_status_message (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_thread_procid (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_thread_procid_set (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_thread_session (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_thread_session_set (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_trace_control (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_xcontext_join (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- tt_xcontext_quit (×1): not an answer: A ToolTalk (CDE) API function, not a signal.
+- ttdt_Get_Modified (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_Revert (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_Save (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_close (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_file_event (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_file_join (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_file_notice (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_file_quit (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_file_request (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_message_accept (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_open (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_sender_imprint_on (×1): not an answer: A CDE ToolTalk desktop API function, not a signal.
+- ttdt_session_join (×1): not an answer: It is a ToolTalk (CDE) API function, not a signal in signal.h or signal(7).
+- ttdt_session_quit (×1): not an answer: It is a ToolTalk (CDE) API function, not a signal in signal.h or signal(7).
+- ttdt_subcontract_manage (×1): not an answer: It is a ToolTalk (CDE) API function, not a signal in signal.h or signal(7).
+- ttmedia_Deposit (×1): not an answer: It is a ToolTalk media API function, not a signal in signal.h or signal(7).
+- ttmedia_load (×1): not an answer: It is a ToolTalk media API function, not a signal in signal.h or signal(7).
+- ttmedia_load_reply (×1): not an answer: It is a ToolTalk media API function, not a signal in signal.h or signal(7).
+- ttmedia_ptype_declare (×1): not an answer: It is a ToolTalk media API function, not a signal in signal.h or signal(7).
+- tttk_Xt_input_handler (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_block_while (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_message_abandon (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_message_create (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_message_destroy (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_message_fail (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_message_reject (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_op_string (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- tttk_string_op (×1): not an answer: It is a ToolTalk toolkit function, not a signal in signal.h or signal(7).
+- types32.h (×1): not an answer: It is a header file name, not a signal.
+- ucontext (×1): not an answer: It is a structure type from ucontext.h, not a signal.
+- ucontext.h (×1): not an answer: It is a header file name, not a signal.
+- ulimit.h (×1): not an answer: It is a header file name, not a signal.
+- union sigval (×1): not an answer: It is a union type defined in signal.h, not a signal name.
+- unistd.h (×1): not an answer: It is a header file name, not a signal.
+- unregister_all_config_handlers (×1): not an answer: It is not a signal name in signal.h or signal(7).
+- unregister_app_config_handler (×1): not an answer: It is not a signal name in signal.h or signal(7).
+- unregister_config_handler (×1): not an answer: It is not a signal name in signal.h or signal(7).
+- utsname.h (×1): not an answer: This is a header file (for uname structures), not a signal name.
+- values.h (×1): not an answer: This is a header file, not a signal name.
+- version::Internals (×1): not an answer: This is a Perl-style package name, not a signal.
+- void * (×1): not an answer: This is a C pointer type, not a signal.
+- warnings (×1): not an answer: This is a Perl pragma, not a signal.
+- warnings::register (×1): not an answer: This is a Perl module function, not a signal.
+- wctype.h (×1): not an answer: This is a header file for wide-character classification, not a signal.
+- wordexp.h (×1): not an answer: This is a header file for word expansion, not a signal.
+- zip_add_dir (×1): not an answer: This is a libzip API function, not a signal.
+- zip_close (×1): not an answer: This is a libzip API function, not a signal.
+- zip_compression_method_supported (×1): not an answer: This is a libzip API function, not a signal.
+- zip_delete (×1): not an answer: This is a libzip API function, not a signal.
+- zip_dir_add (×1): not an answer: This is a libzip API function, not a signal.
+- zip_discard (×1): not an answer: This is a libzip API function, not a signal.
+- zip_encryption_method_supported (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_clear (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_code_system (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_code_zip (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_fini (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_get (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_get_sys_type (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_init (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_init_with_code (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_set (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_strerror (×1): not an answer: This is a libzip API function, not a signal.
+- zip_error_system_type (×1): not an answer: A libzip API identifier, not a Unix signal.
+- zip_error_to_data (×1): not an answer: A libzip API function, not a Unix signal.
+- zip_error_to_str (×1): not an answer: A libzip API function, not a Unix signal.
+- zip_errors (×1): not an answer: Not a signal; libzip uses zip_error_* names for its error API.
+- zip_fclose (×1): not an answer: A libzip function for closing zip file handles, not a signal.
+- zip_fdopen (×1): not an answer: A libzip function for opening archives from file descriptors, not a signal.
+- zip_file_add (×1): not an answer: A libzip function for adding entries, not a signal.
+- zip_file_attributes_init (×1): not an answer: A libzip function initialising attribute structs, not a signal.
+- zip_file_error_clear (×1): not an answer: A libzip error-handling function, not a signal.
+- zip_file_error_get (×1): not an answer: A libzip error-handling function, not a signal.
+- zip_file_extra_field_delete (×1): not an answer: A libzip function for removing extra fields, not a signal.
+- zip_file_extra_field_delete_by_id (×1): not an answer: A libzip function for removing extra fields, not a signal.
+- zip_file_extra_field_get (×1): not an answer: A libzip function for reading extra fields, not a signal.
+- zip_file_extra_field_get_by_id (×1): not an answer: A libzip function for reading extra fields, not a signal.
+- zip_file_extra_field_set (×1): not an answer: A libzip function for setting extra fields, not a signal.
+- zip_file_extra_fields_count (×1): not an answer: A libzip function for counting extra fields, not a signal.
+- zip_file_extra_fields_count_by_id (×1): not an answer: A libzip function for counting extra fields, not a signal.
+- zip_file_get_comment (×1): not an answer: A libzip function for reading comments, not a signal.
+- zip_file_get_error (×1): not an answer: A libzip error-handling function, not a signal.
+- zip_file_get_external_attributes (×1): not an answer: A libzip function for reading file attributes, not a signal.
+- zip_file_rename (×1): not an answer: A libzip function for renaming entries, not a signal.
+- zip_file_replace (×1): not an answer: A libzip function for replacing entries, not a signal.
+- zip_file_set_comment (×1): not an answer: A libzip function for setting comments, not a signal.
+- zip_file_set_dostime (×1): not an answer: A libzip function for setting timestamps, not a signal.
+- zip_file_set_encryption (×1): not an answer: A libzip function for setting encryption, not a signal.
+- zip_file_set_external_attributes (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_file_set_mtime (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_file_strerror (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_fopen (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_fopen_encrypted (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_fopen_index (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_fopen_index_encrypted (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_fread (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_fseek (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_ftell (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_get_archive_comment (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_get_archive_flag (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_get_error (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_get_file_comment (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_get_name (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_get_num_entries (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_get_num_files (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_libzip_version (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_name_locate (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_open (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_open_from_source (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_register_progress_callback (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_register_progress_callback_with_state (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_rename (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_replace (×1): not an answer: This is a libzip library function, not a Unix signal.
+- zip_set_archive_comment (×1): not an answer: A libzip API function for setting a zip archive's comment, not a Unix signal.
+- zip_set_archive_flag (×1): not an answer: A libzip API function for setting archive flags, not a Unix signal.
+- zip_set_default_password (×1): not an answer: A libzip API function for setting a default password, not a Unix signal.
+- zip_set_file_comment (×1): not an answer: A libzip API function for setting a file comment, not a Unix signal.
+- zip_set_file_compression (×1): not an answer: A libzip API function for setting file compression, not a Unix signal.
+- zip_source (×1): not an answer: A libzip type/prefix for data sources, not a Unix signal.
+- zip_source_begin_write (×1): not an answer: A libzip API function for starting a write on a source, not a Unix signal.
+- zip_source_begin_write_cloning (×1): not an answer: A libzip API function for starting a cloned write on a source, not a Unix signal.
+- zip_source_buffer (×1): not an answer: A libzip API function for buffer-based sources, not a Unix signal.
+- zip_source_buffer_create (×1): not an answer: A libzip API function for creating buffer sources, not a Unix signal.
+- zip_source_buffer_fragment (×1): not an answer: A libzip API function for fragmented buffer sources, not a Unix signal.
+- zip_source_buffer_fragment_create (×1): not an answer: A libzip API function for creating fragmented buffer sources, not a Unix signal.
+- zip_source_close (×1): not an answer: A libzip API function for closing a source, not a Unix signal.
+- zip_source_commit_write (×1): not an answer: A libzip API function for committing a source write, not a Unix signal.
+- zip_source_error (×1): not an answer: A libzip API function for retrieving source errors, not a Unix signal.
+- zip_source_file (×1): not an answer: A libzip API function for file-based sources, not a Unix signal.
+- zip_source_file_create (×1): not an answer: A libzip API function for creating file sources, not a Unix signal.
+- zip_source_filep (×1): not an answer: A libzip API function for FILE*-based sources, not a Unix signal.
+- zip_source_filep_create (×1): not an answer: A libzip API function for creating FILE*-based sources, not a Unix signal.
+- zip_source_free (×1): not an answer: A libzip API function for freeing a source, not a Unix signal.
+- zip_source_function (×1): not an answer: A libzip API function for callback-based sources, not a Unix signal.
+- zip_source_function_create (×1): not an answer: A libzip API function for creating callback-based sources, not a Unix signal.
+- zip_source_is_deleted (×1): not an answer: A libzip API function that checks whether a source is deleted, not a Unix signal.
+- zip_source_keep (×1): not an answer: A libzip API function for keeping a source alive, not a Unix signal.
+- zip_source_make_command_bitmap (×1): not an answer: A libzip API function for building a source command bitmap, not a Unix signal.
+- zip_source_open (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_read (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_rollback_write (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_seek (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_seek_compute_offset (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_seek_write (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_stat (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_tell (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_tell_write (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_win32a (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_win32a_create (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_win32handle (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_win32handle_create (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_win32w (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_win32w_create (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_write (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_source_zip (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_stat (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_stat_index (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_stat_init (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_strerror (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_unchange (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_unchange_all (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- zip_unchange_archive (×1): not an answer: A libzip API function, not a signal in signal.h or signal(7).
+- ❤️ Donate (×1): not an answer: Page text, not a signal name.

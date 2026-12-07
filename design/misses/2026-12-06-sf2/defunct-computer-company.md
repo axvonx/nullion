@@ -1,0 +1,1060 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## defunct-computer-company · Name a computer hardware company that no longer exists
+- 1.3-inch HDDs · ×1
+- 1.8-inch HDDs · ×1
+- 2.5-inch HDDs · ×1
+- 2Wire · ×1
+- 2d3 · ×1
+- 3.5-inch HDDs · ×1
+- 3R Computers · ×1
+- 5.25-inch HDD · ×1
+- 5.25-inch HDDs · ×1
+- A4Tech · ×1
+- ACC Micro · ×1
+- ACFA · ×1
+- ACube Systems · ×1
+- ACube Systems Srl · ×1
+- ADAC Laboratories · ×1
+- ADATA · ×1
+- ADLINK · ×1
+- AG Neovo · ×1
+- AKG Acoustics · ×1
+- AM Jacquard Systems · ×1
+- AMD · ×1
+- AOC Monitors · ×1
+- AOpen · ×1
+- ARM Holdings · ×1
+- ARX · ×1
+- ASIX · ×1
+- ASRock · ×1
+- ASUS · ×1
+- AT&T Computer Systems · ×1
+- AT&T Corporation · ×1
+- AT&T Information Systems · ×1
+- ATP Electronics · ×1
+- ATTO Technology · ×1
+- AVM GmbH · ×1
+- AVerMedia · ×1
+- Accordent Technologies · ×1
+- Acemagic · ×1
+- Acer · ×1
+- Acer Inc · ×1
+- Action Computer Enterprise · ×1
+- Actix Systems · ×1
+- AdStar · ×1
+- Adage · ×1
+- Adaptec [ 3 ] · ×1
+- Adesto Technologies · ×1
+- Advanced Battlestations · ×1
+- Advanced Digital Corporation · ×1
+- Advanced Micro Devices · ×1
+- Advertising technology · ×1
+- Aeluros · ×1
+- Aerial lift · ×1
+- Aerohive Networks · ×1
+- Afara Websystems · ×1
+- Agile Software Corporation · ×1
+- Aigo · ×1
+- AirMagnet · ×1
+- Aircraft · ×1
+- Airespace · ×1
+- Airis Computer · ×1
+- Airlines · ×1
+- Airlines charter · ×1
+- Alaris · ×1
+- Albatron · ×1
+- Alcatel · ×1
+- Aldon Inc · ×1
+- Alienware · ×1
+- Allen-Babcock · ×1
+- Alliance Semiconductor · ×1
+- Allume Systems · ×1
+- Allwinner · ×1
+- AlphaSmart · ×1
+- Alphabet Inc · ×1
+- Alps · ×1
+- Alps Electric · ×1
+- Altec Lansing · ×1
+- Amazon · ×1
+- Amcodyne · ×1
+- American Computer and Peripheral · ×1
+- American Micro Technology · ×1
+- American Video Entertainment · ×1
+- Amicima · ×1
+- Amkette · ×1
+- Amlogic · ×1
+- Ampere · ×1
+- Ampex · ×1
+- Amstrad · ×1
+- Analog Devices · ×1
+- Animation · ×1
+- Animation anime · ×1
+- Answer Underground · ×1
+- Antec · ×1
+- AnyBus Technologies · ×1
+- Aopen · ×1
+- Aorus · ×1
+- Apacer · ×1
+- AppSense · ×1
+- Apparat · ×1
+- Apparel · ×1
+- Apple · ×1
+- Apple Computer · ×1
+- Apple Inc · ×1
+- Apteligent · ×1
+- Aquantia Corporation · ×1
+- ArcSight · ×1
+- Arcada Software · ×1
+- Arctic GmbH · ×1
+- Areca Technology · ×1
+- Areca Technology [ 3 ] · ×1
+- Arkeia Software · ×1
+- Arma Engineering Company · ×1
+- Arris Group · ×1
+- Artesian Builds · ×1
+- Artificial intelligence · ×1
+- Aruba Networks · ×1
+- Arçelik · ×1
+- Asanté Technologies · ×1
+- Asetek · ×1
+- Asrock · ×1
+- Asset management · ×1
+- Astronomical instruments · ×1
+- Asus · ×1
+- Atego · ×1
+- Athena Computer & Electronic Systems · ×1
+- Atos · ×1
+- Audience · ×1
+- Audio-Technica · ×1
+- Aura Associates · ×1
+- Automobile · ×1
+- Auzentech · ×1
+- Avatar Systems · ×1
+- Avenda Systems · ×1
+- Averatec · ×1
+- Avi Networks · ×1
+- Avid Audio · ×1
+- Award Software · ×1
+- Axwave · ×1
+- BEA Systems · ×1
+- BIOVIA · ×1
+- BSkyB · ×1
+- Badgeville · ×1
+- Banks · ×1
+- Banks international · ×1
+- Barrington International · ×1
+- Base CRM · ×1
+- Beagle Bros · ×1
+- Beatnik · ×1
+- Beats Electronics · ×1
+- Beer and breweries · ×1
+- Behavior Tech Computer · ×1
+- Behringer · ×1
+- Belkin · ×1
+- Belkin International · ×1
+- Bell & Howell · ×1
+- BenQ · ×1
+- Bendix Corporation · ×1
+- Berkeley Softworks · ×1
+- Beyerdynamic · ×1
+- BeyondTrust · ×1
+- Bicycles · ×1
+- Billings Computer · ×1
+- Biostar · ×1
+- Biotechnology · ×1
+- Blade Network Technologies · ×1
+- Blaxxun · ×1
+- Blue Chip Electronics · ×1
+- Blue Martini Software · ×1
+- BlueTalon · ×1
+- Bluebeam Software · ×1
+- Book clubs · ×1
+- Bookstores · ×1
+- Bookstores chains · ×1
+- Borland · ×1
+- Bose Corporation · ×1
+- Brand Technologies · ×1
+- Breakthrough Software · ×1
+- Bright Computing · ×1
+- Brightmail · ×1
+- Britton Lee · ×1
+- Broadcom · ×1
+- Broadcom Inc · ×1
+- Bromium · ×1
+- Brother · ×1
+- Brother Industries · ×1
+- Bryant Computer Products · ×1
+- Buffalo Technology · ×1
+- Bull Peripheral · ×1
+- Bunchball · ×1
+- Bus · ×1
+- Bush · ×1
+- Byte Shop · ×1
+- ByteDance · ×1
+- C Level Design · ×1
+- C-COR · ×1
+- C-Media · ×1
+- CADO Systems · ×1
+- CAIS Software · ×1
+- CIGS · ×1
+- CII · ×1
+- CMS Enhancements · ×1
+- CMX Systems · ×1
+- CNet · ×1
+- CPU · ×1
+- Cable television · ×1
+- Caelus Memories · ×1
+- California Pacific Computer Company · ×1
+- Calimetrics · ×1
+- Callan Data Systems · ×1
+- CallidusCloud · ×1
+- Calluna Technology · ×1
+- Calma · ×1
+- Canon · ×1
+- Canon Computer Systems · ×1
+- Canon Inc · ×1
+- Cape Clear Software · ×1
+- Cardiff Peripherals · ×1
+- CaseLabs · ×1
+- Casinos · ×1
+- Castlewood Systems · ×1
+- Casual dining · ×1
+- Causata · ×1
+- Cemex · ×1
+- Centaur Technology · ×1
+- Centurion Computer Corporation · ×1
+- Cerent Corporation · ×1
+- Ceridian · ×1
+- Cerwin-Vega · ×1
+- Chaintech · ×1
+- Champagne houses · ×1
+- Chapter 11 bankruptcy · ×1
+- Chassis Plans · ×1
+- Cheesemakers · ×1
+- Chelsio Communications · ×1
+- Chemical · ×1
+- Cherry · ×1
+- Chicony Electronics · ×1
+- Children's book publishers · ×1
+- Chip PC Technologies · ×1
+- Chocolate · ×1
+- Chomp · ×1
+- Cinemaware · ×1
+- Cisco · ×1
+- Cisco Systems · ×1
+- Citrix Online · ×1
+- Claria Corporation · ×1
+- ClearCube · ×1
+- ClearSlide · ×1
+- Clevo · ×1
+- Clickability · ×1
+- Clinkle · ×1
+- Clixtr · ×1
+- Clover Network · ×1
+- Coffee · ×1
+- Coffeehouses · ×1
+- Cofio Software · ×1
+- Cogito Systems · ×1
+- Colorful · ×1
+- Comp-Sultants · ×1
+- Compagnie Internationale d'Informatique · ×1
+- Compagnie Internationale pour l'Informatique · ×1
+- Compagnie internationale pour l'informatique · ×1
+- Compal Electronics · ×1
+- Companies by industry · ×1
+- Companies by industry Apparel Fitness wear · ×1
+- Comport · ×1
+- CompuPro · ×1
+- CompuSource · ×1
+- Computer & Communications Technology · ×1
+- Computer Devices · ×1
+- Computer Memories · ×1
+- Computer Memory Devices · ×1
+- Computer Research Corporation · ×1
+- Computer Sciences Corporation · ×1
+- Computer Transceiver Systems · ×1
+- Computer hardware · ×1
+- Computer systems · ×1
+- Computer systems company § Inactive · ×1
+- Computer systems laptops · ×1
+- ComputerLand · ×1
+- ComputerWare · ×1
+- Computing for All · ×1
+- Conexant · ×1
+- Connectix · ×1
+- Conrad · ×1
+- Consumer electronics · ×1
+- Continuous Computing · ×1
+- Convair · ×1
+- Convenience · ×1
+- Cooler Master · ×1
+- Cooliris · ×1
+- Coolpad · ×1
+- Cooperatives · ×1
+- Coradiant · ×1
+- Cornice · ×1
+- Corona Data Systems · ×1
+- Corona Labs Inc · ×1
+- Corsair · ×1
+- Corsair "H-Series · ×1
+- Corsair Gaming · ×1
+- Cosmi Corporation · ×1
+- Covad · ×1
+- Coverity · ×1
+- Creative Technology · ×1
+- Crescendo Networks · ×1
+- Crocus Technology · ×1
+- CrowdOptic · ×1
+- Crucial · ×1
+- Crucial Technology · ×1
+- Cruise lines · ×1
+- Cumulus Computer Corporation · ×1
+- Cumulus Corporation · ×1
+- Current · ×1
+- CyberPowerPC · ×1
+- Cycling · ×1
+- Cymbals · ×1
+- D-Link · ×1
+- DFI · ×1
+- DISCover · ×1
+- DMA Systems · ×1
+- DRAM · ×1
+- Daewoo · ×1
+- Daintree Networks · ×1
+- Danger · ×1
+- Das Keyboard · ×1
+- Data 100 · ×1
+- Data Disc · ×1
+- Data Recording Instrument · ×1
+- Data-Tech Memories · ×1
+- Datacopy · ×1
+- Dataindustrier AB · ×1
+- Datamost · ×1
+- Dataram · ×1
+- Datavue · ×1
+- Datera · ×1
+- Dauphin Technology · ×1
+- Dayna Communications · ×1
+- Decillionix · ×1
+- DeepMap · ×1
+- DeepScale · ×1
+- Deepcool · ×1
+- Deepcool "v series · ×1
+- Defunct · ×1
+- Defunct video game companies based in California · ×1
+- Dell · ×1
+- Deloitte Consulting · ×1
+- Delta Computer · ×1
+- Delta Electronics · ×1
+- Deltagold · ×1
+- Democrasoft · ×1
+- Department · ×1
+- DeskStation Technology · ×1
+- Diablo Systems · ×1
+- Digico · ×1
+- Digital Fuel · ×1
+- Digital Insight · ×1
+- Digital Pictures · ×1
+- Digital Research · ×1
+- Digital Storm · ×1
+- DigitalThink · ×1
+- Disc Tech One · ×1
+- Disc golf · ×1
+- Disctron · ×1
+- DisplayLink · ×1
+- Drop · ×1
+- Dump trucks · ×1
+- Durango Systems · ×1
+- Durango Systems Corporation · ×1
+- Dynabook Inc · ×1
+- Dynalogic · ×1
+- Dynasty Computer · ×1
+- Dynatech · ×1
+- Dynex · ×1
+- EASIC · ×1
+- ECD Corporation · ×1
+- ECS · ×1
+- EKWB · ×1
+- ELSA Technology · ×1
+- EMS Technologies · ×1
+- EMachines · ×1
+- EPoX · ×1
+- EPods · ×1
+- ESS Technology · ×1
+- EVGA Corporation · ×1
+- EVoice · ×1
+- Ebm-papst · ×1
+- Echelon Corporation · ×1
+- Edifier · ×1
+- Edu-Ware · ×1
+- EduQuest · ×1
+- Eizo · ×1
+- Electrada · ×1
+- Electric Cloud · ×1
+- Electric vehicle batteries · ×1
+- ElectroData Corporation · ×1
+- Electronic Arrays · ×1
+- Electronic Memories & Magnetics · ×1
+- Electronic design automation · ×1
+- Elitegroup Computer Systems · ×1
+- Elpida Memory · ×1
+- Emerson Electric · ×1
+- Energy · ×1
+- Engagio · ×1
+- English Electric LEO Company · ×1
+- Engrade · ×1
+- Envivio · ×1
+- Epiphany · ×1
+- Epson · ×1
+- Espert · ×1
+- Essential Products · ×1
+- Eurocom Corporation · ×1
+- Evans & Sutherland · ×1
+- Everysight · ×1
+- Evesham Technology · ×1
+- ExcelStor Technology · ×1
+- ExoPC · ×1
+- Exodus Communications · ×1
+- Exxon Enterprises · ×1
+- Exxon Office Systems · ×1
+- EyeTV · ×1
+- FSP Group · ×1
+- Fabless manufacturing · ×1
+- FaceVsion · ×1
+- Falcon Northwest · ×1
+- Fast food · ×1
+- Fellowes · ×1
+- Ferry · ×1
+- Film production · ×1
+- Finance · ×1
+- First Class Peripherals · ×1
+- First Class Systems · ×1
+- First International Computer · ×1
+- Fiserv · ×1
+- Fitness wear · ×1
+- Flash memory controllers · ×1
+- Flextronics · ×1
+- Focusrite · ×1
+- Food · ×1
+- Food and beverages · ×1
+- Ford Motor Company · ×1
+- Formosa Plastics Group · ×1
+- Fostex · ×1
+- Founder Technology · ×1
+- Foxconn · ×1
+- Fractal Design · ×1
+- Framework Computer · ×1
+- Franklin Computer Corporation · ×1
+- Franklin Electronic Publishers · ×1
+- Freecom · ×1
+- Friden · ×1
+- Fujhin Electronic Computer Co · ×1
+- Fuji Electric · ×1
+- Fujitsu · ×1
+- Fujitsu Technology Solutions · ×1
+- Fujitsu [ 1 ] · ×1
+- Fujitsu–Siemens · ×1
+- G-Technology · ×1
+- G.Skill · ×1
+- GELID Solutions · ×1
+- GO Corporation · ×1
+- GS Magicstor · ×1
+- Gainward · ×1
+- Galaxy Microsystems · ×1
+- Games · ×1
+- Gateway · ×1
+- GeIL · ×1
+- General Computer Corporation · ×1
+- General Dynamics · ×1
+- General Electric · ×1
+- Gericom · ×1
+- Getronics · ×1
+- Gigabyte Technology · ×1
+- Gimix · ×1
+- Gnat Computers · ×1
+- Golf · ×1
+- Google · ×1
+- Gould Electronics · ×1
+- Gradiente · ×1
+- Grado Labs · ×1
+- Graphics chips and cards · ×1
+- Gremlin Industries · ×1
+- Grid Defence Systems · ×1
+- Groupe Bull · ×1
+- Grundig · ×1
+- Grupo Positivo · ×1
+- Gumstix · ×1
+- HCLTech · ×1
+- HIS · ×1
+- HP Inc · ×1
+- HT Omega · ×1
+- HTC · ×1
+- Hama Photo · ×1
+- HannStar · ×1
+- Happy Hacking Keyboard · ×1
+- Hard disk drive · ×1
+- Hard disk drives · ×1
+- Harman Kardon · ×1
+- Harris Corporation · ×1
+- Hasbro · ×1
+- Hasee · ×1
+- Health club · ×1
+- Healthcare · ×1
+- Heathkit computers · ×1
+- Hedge funds · ×1
+- Hewlett Packard Enterprise · ×1
+- Hewlett-Packard · ×1
+- HiFiMan · ×1
+- HiFive Unleashed · ×1
+- HiSilicon · ×1
+- Hisense · ×1
+- History of hard disk drives · ×1
+- History of hard disk drives IBM magnetic disk drives · ×1
+- History of hard disk drives § Manufacturing history · ×1
+- Hitachi · ×1
+- Hitachi-LG Data Storage · ×1
+- Hokushin Electric Works · ×1
+- Home video · ×1
+- Honeywell · ×1
+- Honeywell computers · ×1
+- Horns · ×1
+- Hotels · ×1
+- Huawei · ×1
+- Hyosung · ×1
+- HyperX · ×1
+- Hypermarkets · ×1
+- Hyundai · ×1
+- Hyundai Group · ×1
+- Hyundai Technology · ×1
+- IBM · ×1
+- IBM AdStar · ×1
+- IBM Personal Computer Company · ×1
+- IBM Personal Systems Group · ×1
+- IBM magnetic disk drives · ×1
+- IBall · ×1
+- IGB Eletrônica · ×1
+- IGEL Technology · ×1
+- IHome · ×1
+- IMS Associates · ×1
+- IP core · ×1
+- Ice cream parlors · ×1
+- Iiyama · ×1
+- Imation · ×1
+- Imprimis · ×1
+- In Win Development · ×1
+- Inacom · ×1
+- Infineon · ×1
+- Infineon Technologies · ×1
+- Information Storage Systems · ×1
+- Ingenic Semiconductor · ×1
+- Innovation Computer · ×1
+- Inotera · ×1
+- Intel · ×1
+- Intel 1103 · ×1
+- Intel [ 3 ] · ×1
+- Intelligence Technology Corporation · ×1
+- Intelligent Systems · ×1
+- Intergraph · ×1
+- International Memories · ×1
+- Intex · ×1
+- Inventec · ×1
+- Inventors of the HDD · ×1
+- Iomec · ×1
+- IronKey · ×1
+- Iskra Delta · ×1
+- Itautec · ×1
+- Itaúsa · ×1
+- Itel Corporation · ×1
+- Ithaca InterSystems · ×1
+- JBL · ×1
+- JCG · ×1
+- JLab Audio · ×1
+- JT Storage · ×1
+- JVC · ×1
+- JVCKenwood · ×1
+- Jeotex · ×1
+- Jetta International · ×1
+- Jingjia Micro · ×1
+- Jonos · ×1
+- Josephine County Technology · ×1
+- Jostens · ×1
+- Joystick · ×1
+- KWorld · ×1
+- Kalok · ×1
+- Kenbak Corporation · ×1
+- Kennedy · ×1
+- Kennedy Company · ×1
+- Key Tronic · ×1
+- Kingston Technology · ×1
+- Kioxia · ×1
+- Klipsch · ×1
+- Kodak · ×1
+- Kohjinsha · ×1
+- Konami · ×1
+- Kontron · ×1
+- Korea Data Systems · ×1
+- Korg · ×1
+- Koss Corporation · ×1
+- Kyocera · ×1
+- LG · ×1
+- LG Corporation · ×1
+- LG Electronics · ×1
+- LGBT · ×1
+- LSI Corporation · ×1
+- LaCie · ×1
+- LaPine Technologies · ×1
+- Labtec · ×1
+- Lanix · ×1
+- Lanner Electronics · ×1
+- Lanner Inc · ×1
+- Lap Power · ×1
+- Law firms · ×1
+- Leading Technology · ×1
+- Leadtek · ×1
+- Lenovo · ×1
+- Lexar · ×1
+- Lexicon · ×1
+- Lexmark · ×1
+- Lian-Li · ×1
+- Librex Computer Systems · ×1
+- Life Tech Industries · ×1
+- Lingerie · ×1
+- Linksys · ×1
+- Linus Technologies · ×1
+- Lisp Machines · ×1
+- List of computer hardware manufacturers · ×1
+- List of laptop brands and manufacturers · ×1
+- List of manufacturers · ×1
+- List of solid-state drive manufacturers · ×1
+- List of touch-solution manufacturers · ×1
+- Lite-On · ×1
+- Litton Industries · ×1
+- Locomotive · ×1
+- Logic · ×1
+- Logical Machine Corporation · ×1
+- Logitech · ×1
+- Loongson · ×1
+- Loral Space & Communications · ×1
+- Léanord · ×1
+- M-Audio · ×1
+- M/A-COM · ×1
+- MCST · ×1
+- MIPS Technologies · ×1
+- MOTU · ×1
+- MSI · ×1
+- Mac OS X · ×1
+- Mad Catz · ×1
+- Mad Computers · ×1
+- Magic Leap · ×1
+- Magnavox · ×1
+- Magnetic Peripherals · ×1
+- Maingear · ×1
+- Management consulting · ×1
+- Manufacturing · ×1
+- Maplin · ×1
+- Market share of personal computer vendors · ×1
+- Marketing research · ×1
+- Marshall Laboratories · ×1
+- Martin Research · ×1
+- MartinLogan · ×1
+- Marvell · ×1
+- Matrox · ×1
+- Matsushita · ×1
+- Maxdata · ×1
+- Maxell · ×1
+- Maxsun · ×1
+- McDonnell Douglas · ×1
+- Media and entertainment · ×1
+- MediaTek · ×1
+- Medion · ×1
+- Meebox · ×1
+- Memorex · ×1
+- Mesh Computers · ×1
+- Meta Platforms · ×1
+- Meze Headphones · ×1
+- MiTAC · ×1
+- Micro Center · ×1
+- Micro Craft · ×1
+- Micro-Star International · ×1
+- MicroOffice · ×1
+- Microcom · ×1
+- Microcomputer Memories · ×1
+- Microlab · ×1
+- Micromation · ×1
+- Micron · ×1
+- Micron Technology · ×1
+- Micronics Computers · ×1
+- Microphone · ×1
+- Micros Systems · ×1
+- Microscience International · ×1
+- Microsoft · ×1
+- Microtek · ×1
+- Midwest Scientific · ×1
+- Midwest Scientific Instruments · ×1
+- Minebea · ×1
+- MiniStor Peripherals · ×1
+- Mitsubishi · ×1
+- Mitsubishi Electric · ×1
+- Mitsubishi Group · ×1
+- Mitsumi · ×1
+- Mitsumi Electric · ×1
+- Modern armament · ×1
+- Mohawk Data Sciences Corporation · ×1
+- Monorail Inc · ×1
+- Monster Cable · ×1
+- Moore Threads · ×1
+- Morgan Stanley · ×1
+- Mosel Vitelic Inc · ×1
+- Motorcycles · ×1
+- Motorola · ×1
+- Motorola Mobility · ×1
+- Mountaineering · ×1
+- Mouse Computer · ×1
+- Mycron · ×1
+- NAND flash devices · ×1
+- NCR Corporation · ×1
+- NComputing · ×1
+- NEC · ×1
+- NUC · ×1
+- NZXT · ×1
+- NZXT "Kraken Series · ×1
+- Name · ×1
+- Nanya Technology · ×1
+- NeoMagic · ×1
+- Netac · ×1
+- Netgear · ×1
+- Netlist · ×1
+- Netopia · ×1
+- New World Computing · ×1
+- Newbury Data · ×1
+- Newegg · ×1
+- Nidec · ×1
+- Nippon Electric Industry · ×1
+- Nippon Peripherals · ×1
+- Nippon Steel Corporation · ×1
+- Noctua · ×1
+- Nokia · ×1
+- Nomaï · ×1
+- Non-Linear Systems · ×1
+- Northrop Grumman · ×1
+- Northwest Microcomputer Systems · ×1
+- Noval · ×1
+- Nvidia · ×1
+- Oil and gas · ×1
+- Oil exploration and production · ×1
+- Oilfield service · ×1
+- Okidata · ×1
+- Olidata · ×1
+- Olivetti · ×1
+- Olivetti OPE · ×1
+- Omnidata · ×1
+- One Laptop per Child · ×1
+- Optiarc · ×1
+- Oracle Corporation · ×1
+- Orca Technology · ×1
+- Origin PC · ×1
+- Otari · ×1
+- Outbound Systems · ×1
+- PC Partner · ×1
+- PC Power and Cooling · ×1
+- PNY · ×1
+- PNY Technologies · ×1
+- Pacific Cyber/Metrix · ×1
+- Packard Bell · ×1
+- Packard Bell Computer Corporation · ×1
+- Packard Bell Corporation · ×1
+- Palit Microsystems · ×1
+- Palm · ×1
+- Panasonic · ×1
+- Panda Project · ×1
+- Pandigital · ×1
+- Parametric Technology Corporation · ×1
+- Parasitic Engineering · ×1
+- Pegatron · ×1
+- Peripheral Technology · ×1
+- Perkin-Elmer · ×1
+- Phanteks · ×1
+- Pharmaceutical · ×1
+- Pharmacies · ×1
+- Philco · ×1
+- Philips · ×1
+- Photovoltaics · ×1
+- Pimax · ×1
+- Pine64 · ×1
+- Pioneer · ×1
+- Pizza · ×1
+- Planar Systems · ×1
+- Plantronics · ×1
+- Plantronics Gamecom · ×1
+- Plextor · ×1
+- Plustek · ×1
+- Point of View · ×1
+- Poqet Computer Corporation · ×1
+- Pornography · ×1
+- Positivo Tecnologia · ×1
+- Potter Instrument · ×1
+- PowerColor · ×1
+- PowerVR · ×1
+- Powerchip Semiconductor · ×1
+- Powercolor · ×1
+- PreSonus · ×1
+- Prima International · ×1
+- Printers · ×1
+- Private equity · ×1
+- Pronto Computers · ×1
+- Proxim · ×1
+- Public utilities · ×1
+- Puget Systems · ×1
+- Q1 Corporation · ×1
+- Qualcomm · ×1
+- Quanta Computer · ×1
+- Quantum · ×1
+- Quantum Corporation · ×1
+- Quasar Data Products · ×1
+- RGS Electronics · ×1
+- RISC-V · ×1
+- ROLM · ×1
+- Radio Shack · ×1
+- Radio-controlled model aircraft kits · ×1
+- Railway · ×1
+- Rambus · ×1
+- Ramtron International · ×1
+- Raspberry Pi · ×1
+- Raspberry Pi Holdings · ×1
+- Raytheon Company · ×1
+- Raza Microelectronics · ×1
+- Razer · ×1
+- Razer Inc · ×1
+- Reality Labs · ×1
+- Realtek · ×1
+- Record labels · ×1
+- Redpine Signals · ×1
+- Renesas Technology · ×1
+- Reply Corporation · ×1
+- Research Machines · ×1
+- Restaurant chains · ×1
+- Retail · ×1
+- Revolving · ×1
+- Ricoh · ×1
+- Ritek · ×1
+- Roccat · ×1
+- Rockchip · ×1
+- Roland · ×1
+- Rolling stock · ×1
+- Rosewill · ×1
+- Rotating Memory Systems · ×1
+- Réalisation d'Études Électroniques · ×1
+- SIMIV · ×1
+- SK Group · ×1
+- SK Hynix · ×1
+- SK hynix · ×1
+- SMS Audio · ×1
+- SPARKLE · ×1
+- SRAM · ×1
+- STM Systems · ×1
+- Saint-Gobain · ×1
+- Saitek · ×1
+- Samsung · ×1
+- Samsung Electronics · ×1
+- Samsung Semiconductor · ×1
+- Sanders Associates · ×1
+- Sandisk · ×1
+- Sanyo · ×1
+- Sapphire Technology · ×1
+- Satellite television · ×1
+- Scientific Atlanta · ×1
+- Scooters · ×1
+- Sea Sonic · ×1
+- Seagate · ×1
+- Seagate Technology · ×1
+- Seasonic · ×1
+- Sega · ×1
+- Seiko Epson · ×1
+- Semiconductor · ×1
+- Semiconductor IP core · ×1
+- Sennheiser · ×1
+- Sequel · ×1
+- ServerWorks · ×1
+- Services · ×1
+- Seventeam · ×1
+- Sharp · ×1
+- Sharp Corporation · ×1
+- Ship · ×1
+- Ship automobile · ×1
+- Showa Denko · ×1
+- Shure · ×1
+- Shuttle · ×1
+- Shuttle Inc · ×1
+- SiFive · ×1
+- Siemens · ×1
+- Siemens Nixdorf Informationssysteme · ×1
+- Siemens Nixdorf Informationssysteme AG · ×1
+- Silicon · ×1
+- Silicon Graphics International · ×1
+- Silicon Power · ×1
+- Simmtronics · ×1
+- Singapore Technology · ×1
+- Singer Corporation · ×1
+- Skateboarding · ×1
+- Skiing · ×1
+- Skullcandy · ×1
+- Smoke Signal Broadcasting · ×1
+- Snap Inc · ×1
+- Société d'Electronique et d'Automatisme · ×1
+- Société européenne de mini-informatique et systèmes · ×1
+- Socks · ×1
+- Soft drinks · ×1
+- Solar thermal power · ×1
+- Solid-state drives · ×1
+- Sonodyne · ×1
+- Sony · ×1
+- Sony Corporation · ×1
+- Sord Computer Corporation · ×1
+- Southwest Technical Products Corporation · ×1
+- Soyo Group Inc · ×1
+- Sperry Univac · ×1
+- Sporting goods · ×1
+- Sports · ×1
+- StarTech.com · ×1
+- Stax Earspeakers · ×1
+- Steel · ×1
+- SteelSeries · ×1
+- Stellar Computer · ×1
+- Stock exchanges · ×1
+- Stratus Technologies · ×1
+- Streaming television · ×1
+- Strontium Technology · ×1
+- Stuffed toys · ×1
+- Super Flower · ×1
+- Supermarkets · ×1
+- Supermicro · ×1
+- Superstores · ×1
+- Swimming · ×1
+- Swimwear · ×1
+- Symbiotic Systems · ×1
+- System76 · ×1
+- Systemax · ×1
+- Síragon · ×1
+- T-Platforms · ×1
+- TEAC · ×1
+- TP-Link · ×1
+- TRW Inc · ×1
+- TV tuner card · ×1
+- TVS Electronics · ×1
+- TabletKiosk · ×1
+- Targus · ×1
+- Tata Group · ×1
+- Tatung Company · ×1
+- Tava Corporation · ×1
+- Tea · ×1
+- Technics · ×1
+- Technology · ×1
+- Telecommunications · ×1
+- Teleram · ×1
+- Television networks · ×1
+- Television production · ×1
+- Telxon Corporation · ×1
+- TerraTec · ×1
+- Teufel Audio · ×1
+- Texas Instruments · ×1
+- The Authorship Resource · ×1
+- The Dynamics of the HDD Industry Development in Singapore · ×1
+- The Tetris Company · ×1
+- Thermalright · ×1
+- Thermaltake · ×1
+- Thinksound · ×1
+- This list may not reflect recent changes · ×1
+- Thrustmaster · ×1
+- ThunderX3 · ×1
+- Time Group · ×1
+- Tiny Computers · ×1
+- Titan Systems · ×1
+- Tokico · ×1
+- Tomen Electronics · ×1
+- Toshiba · ×1
+- Touch input · ×1
+- Traction motors · ×1
+- Tractors · ×1
+- Tram · ×1
+- Transcend · ×1
+- Transcend Information · ×1
+- Transportation · ×1
+- TrekStor · ×1
+- Triumph-Adler · ×1
+- Trust · ×1
+- Tulin · ×1
+- Turtle Beach · ×1
+- Turtle Beach Systems · ×1
+- Tuxedo Computers · ×1
+- Tyan · ×1
+- Télémécanique · ×1
+- USB flash drive · ×1
+- Ultrasone · ×1
+- Umax · ×1
+- Umtech · ×1
+- Unicomp · ×1
+- Unisys · ×1
+- Universal Abit · ×1
+- V-Moda · ×1
+- V3 Gaming PC · ×1
+- VIA Technologies · ×1
+- VIP Group · ×1
+- VTech · ×1
+- Vaio · ×1
+- Valve Corporation · ×1
+- Velocity Micro · ×1
+- Venture capital · ×1
+- Verbatim · ×1
+- Verbatim Corporation · ×1
+- Vertex Peripherals · ×1
+- Vestel · ×1
+- Via · ×1
+- Viasyn · ×1
+- Video games · ×1
+- ViewSonic · ×1
+- Viglen · ×1
+- Vigor Gaming · ×1
+- Vineyards and wineries · ×1
+- Virtium · ×1
+- VisiOn · ×1
+- Visioneer · ×1
+- Vizio · ×1
+- VoIP · ×1
+- Vuzix · ×1
+- Walton Group · ×1
+- Wave Computing · ×1
+- Western Digital · ×1
+- Wilk Elektronik · ×1
+- Winbond · ×1
+- Wind turbines · ×1
+- Wipro · ×1
+- Wistron · ×1
+- Wooting · ×1
+- Wortmann · ×1
+- XEROX · ×1
+- XFX · ×1
+- XPG · ×1
+- Xebec · ×1
+- Xerox · ×1
+- Xerox computers · ×1
+- Xiaomi · ×1
+- Xilence · ×1
+- YE-Data · ×1
+- YMTC · ×1
+- Yamaha · ×1
+- ZOTAC · ×1
+- Zebra Technologies · ×1
+- Zenith Electronics · ×1
+- Zhaoxin · ×1
+- Zhone Technologies · ×1
+- Zoom · ×1
+- Zoom Telephonics · ×1
+- Zoostorm · ×1
+- Zotac · ×1
+- ZyXEL · ×1
+- eDRAM · ×1
+- eMachines · ×1
+- invented the HDD · ×1
+- zSpace · ×1
+- ИЗОТ [ ru ] · ×1

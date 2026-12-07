@@ -1,0 +1,454 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## emulator · Name an emulator
+- 8.0~repack · ×1
+- ALGOL 60 · ×1
+- AMD K8 · ×1
+- ARM 2 · ×1
+- AT&T UNIX PC · ×1
+- AY-3-8912/YM2149F · ×1
+- About Debian · ×1
+- Acorn Archimedes · ×1
+- Acorn Atom Emulator · ×1
+- Adobe Device Central · ×1
+- Adrian Bunk · ×1
+- Agat 7 · ×1
+- Agat 9 · ×1
+- Alexandre Detiste · ×1
+- Andrea Pappacoda · ×1
+- Andreas Tille · ×1
+- Apache HTTP Server · ×1
+- App Inventor for Android · ×1
+- Apple I · ×1
+- Application containers · ×1
+- Arcade video game emulators · ×1
+- Architecture · ×1
+- Arthur OS Emulator · ×1
+- Atari 2600 · ×1
+- Atari 8-bit computers · ×1
+- Atari emulators · ×1
+- Atari800Win PLus · ×1
+- BASin by Paul Dunn · ×1
+- BBC 6502 Emulator · ×1
+- BBC Environment Emulator · ×1
+- Bastian Germann · ×1
+- Berkeley Software Distribution · ×1
+- Bernie II The Rescue · ×1
+- Bernie Unleashed · ×1
+- Boyuan Yang · ×1
+- Bug Reports · ×1
+- C · ×1
+- C64 READY · ×1
+- CDC 6000 series and Cyber mainframe · ×1
+- CDC 6600 · ×1
+- CPU Sim · ×1
+- Carlos Donizete Froes · ×1
+- Cesare Falco · ×1
+- Charon-SSP/SS20 Freeware · ×1
+- Cisco Packet Tracer · ×1
+- Citrix Virtual Apps · ×1
+- Citrix Virtual Desktops · ×1
+- Comparison of OS emulation or virtualization apps on Android · ×1
+- Comparison of application virtual machines · ×1
+- Comparison of platform virtualization software · ×1
+- Computer architecture simulator · ×1
+- Cooperative Linux · ×1
+- Copyright File · ×1
+- DEC PDP-1 · ×1
+- DEC PDP-10 · ×1
+- DEC PDP-11 · ×1
+- DEC PDP-4/7/9/15 · ×1
+- DEC PDP-8 · ×1
+- DEC VAX · ×1
+- DECstation 5000/200 · ×1
+- Dartmouth Time-Sharing System · ×1
+- Dartmouth Time-Sharing System Emulator · ×1
+- Debian Changelog · ×1
+- Debian GNOME Maintainers · ×1
+- Debian Games Team · ×1
+- Debian Games mailing list · ×1
+- Debian Wine Party · ×1
+- Debtags of package desmume: · ×1
+- Debtags of package dosbox: · ×1
+- Debtags of package efp: · ×1
+- Debtags of package fceux: · ×1
+- Debtags of package gngb: · ×1
+- Debtags of package gnome-video-arcade: · ×1
+- Debtags of package hatari: · ×1
+- Debtags of package mame: · ×1
+- Debtags of package mupen64plus-ui-console: · ×1
+- Debtags of package nestopia: · ×1
+- Debtags of package pcsxr: · ×1
+- Debtags of package stella: · ×1
+- Debtags of package visualboyadvance: · ×1
+- Debtags of package wine: · ×1
+- Debtags of package yabause: · ×1
+- Debtags of package zsnes: · ×1
+- Deutsch · ×1
+- Developer Information · ×1
+- Developers' Corner · ×1
+- Distributed Overlay Virtual Ethernet · ×1
+- Edit Debtags · ×1
+- English Electric KDF9 · ×1
+- Enterprise 64/128 · ×1
+- Fairlight CMI IIx · ×1
+- Free video game console emulators · ×1
+- Fuse For Mac OS X · ×1
+- G3 Beige PowerMac · ×1
+- GNU compiler collection · ×1
+- Game Boy · ×1
+- Game Boy Color · ×1
+- Game Playing · ×1
+- GameCube / Wii · ×1
+- Generic Network Virtualization Encapsulation · ×1
+- Genymotion [ 7 ] · ×1
+- Getting Debian · ×1
+- Git · ×1
+- Go tagging · ×1
+- Google Native Client · ×1
+- Hewlett-Packard · ×1
+- Higan [ 1 ] · ×1
+- Home console · ×1
+- Homepage · ×1
+- Homepage [blends.debian.org] · ×1
+- Honeywell 6000 series · ×1
+- IBM 709 · ×1
+- IBM 7090 · ×1
+- IBM 7094 · ×1
+- IBM 7094 Emulator · ×1
+- IBM PC · ×1
+- IBM PC/XT · ×1
+- ICL 1900 · ×1
+- IMSAI 8080 · ×1
+- Index of all tasks · ×1
+- Integrated Development Environment · ×1
+- Italiano · ×1
+- JME C64 · ×1
+- James Cowgill · ×1
+- Java ME · ×1
+- Java PDP-1 emulator · ×1
+- JavaScript PDP-1 emulator · ×1
+- John Paul Adrian Glaubitz · ×1
+- Jonathan McDowell · ×1
+- Jordi Mallach · ×1
+- Joseph Nahmias · ×1
+- JtyOne Online ZX81 Emulator · ×1
+- Jupiter Ace [ 16 ] · ×1
+- LDoms / Oracle VM Server for SPARC · ×1
+- Learn more about this site · ×1
+- Linux distribution · ×1
+- List of compatibility layers · ×1
+- List of computer system emulators · ×1
+- List of emulators · ×1
+- List of free and open-source emulators for Android · ×1
+- List of terminal emulators · ×1
+- List of video game console emulators · ×1
+- Logical partition · ×1
+- Mac 68k emulator · ×1
+- Mac OS · ×1
+- Mac OS X 10.6 "Snow Leopard" or better · ×1
+- Macintosh Classic · ×1
+- Macintosh LC III · ×1
+- Macintosh Portable · ×1
+- Macintosh Quadra · ×1
+- Macintosh with 680x0 CPU · ×1
+- Macintosh with PowerPC CPU · ×1
+- Mail Archive · ×1
+- Markus Koschany · ×1
+- Mega ST · ×1
+- Metapackage · ×1
+- Microsoft Device Emulator · ×1
+- Microsoft Office · ×1
+- Microsoft Virtual PC · ×1
+- Microsoft Virtual PC for Mac · ×1
+- Microsoft Virtual Server · ×1
+- Microsoft Windows · ×1
+- Mobile application testing · ×1
+- Nederlands · ×1
+- Neo Geo CD · ×1
+- Neo Geo emulators · ×1
+- New BSD · ×1
+- Nintendo 3DS · ×1
+- Nintendo 64 · ×1
+- Nintendo Classics · ×1
+- Nintendo Switch · ×1
+- Nintendo emulators · ×1
+- Nox App Player [ 9 ] · ×1
+- OS X · ×1
+- Official Debian package · ×1
+- Official Debian packages with high relevance · ×1
+- Official Debian packages with lower relevance · ×1
+- Operating system · ×1
+- Oric 1 · ×1
+- Other screenshots of package mednaffe · ×1
+- Other screenshots of package osmose-emulator · ×1
+- Other screenshots of package pcsxr · ×1
+- Other screenshots of package wine · ×1
+- PC-based IBM mainframe-compatible systems · ×1
+- PDP-8/E Simulator · ×1
+- PSPCAP32 · ×1
+- Packages · ×1
+- Palm OS · ×1
+- Palm OS Emulator · ×1
+- Parallels Desktop for Mac · ×1
+- Parallels Server for Mac · ×1
+- Parallels Workstation · ×1
+- Parallels Workstation Extreme · ×1
+- Pico XT · ×1
+- PlayStation 2 · ×1
+- PlayStation 3 · ×1
+- PlayStation 4 · ×1
+- PlayStation 5 · ×1
+- Popcon · ×1
+- Português · ×1
+- Proprietary video game console emulators · ×1
+- QA Page · ×1
+- QPC II · ×1
+- RISC OS · ×1
+- Reiner Herrmann · ×1
+- Related kernel features · ×1
+- Release · ×1
+- Remote Desktop Services · ×1
+- Retro Classics · ×1
+- Retro Virtual Machine · ×1
+- Risc PC · ×1
+- Rittwage Apple 1 Emulator · ×1
+- SGI O2 · ×1
+- SPI Inc · ×1
+- Sega Master System · ×1
+- Sega emulators · ×1
+- Sharp MZ-800 Emulator · ×1
+- Silicon Graphics · ×1
+- Sinclair ZX Spectrum · ×1
+- Sinclair ZX Spectrum 48K · ×1
+- Solaris Containers · ×1
+- Sony emulators · ×1
+- SpectraVideo SVI318/328 · ×1
+- Stephen Kitt · ×1
+- Sun 2 · ×1
+- Sun 3 · ×1
+- Sun Enterprise 450 · ×1
+- Super NES · ×1
+- Support · ×1
+- Sven Eckelmann · ×1
+- Symantec Workspace Virtualization · ×1
+- System Center Virtual Machine Manager · ×1
+- Sébastien Noel · ×1
+- TI-99/4 and TI-99/4A · ×1
+- TI-99/4A · ×1
+- TI-nSpire Emulator · ×1
+- TRS-80 MC-10 · ×1
+- Tags · ×1
+- Tandy TRS-80 CoCo · ×1
+- Tandy TRS-80 CoCo 1 & 2 · ×1
+- Tandy TRS-80 CoCo 3 · ×1
+- Teemu Hukkanen · ×1
+- Terminal emulator · ×1
+- Texas Instruments · ×1
+- This list may not reflect recent changes · ×1
+- Tiếng Việt · ×1
+- TurboGrafx-16 emulators · ×1
+- Türkçe · ×1
+- UNIX PC · ×1
+- UnrealSpeccy Portable · ×1
+- Upload screenshot · ×1
+- VICE PSP · ×1
+- VMware ESXi VMware vSphere · ×1
+- VMware Infrastructure · ×1
+- VMware Workstation · ×1
+- VMware Workstation Player · ×1
+- Varian Data Machines · ×1
+- Version · ×1
+- Versions of package blastem · ×1
+- Versions of package cen64 · ×1
+- Versions of package desmume · ×1
+- Versions of package dolphin-emu · ×1
+- Versions of package dosbox · ×1
+- Versions of package efp · ×1
+- Versions of package fceux · ×1
+- Versions of package fs-uae-arcade · ×1
+- Versions of package gngb · ×1
+- Versions of package gnome-video-arcade · ×1
+- Versions of package hatari · ×1
+- Versions of package mame · ×1
+- Versions of package mednaffe · ×1
+- Versions of package mgba-sdl · ×1
+- Versions of package mupen64plus-ui-console · ×1
+- Versions of package nestopia · ×1
+- Versions of package osmose-emulator · ×1
+- Versions of package pcsxr · ×1
+- Versions of package retroarch · ×1
+- Versions of package stella · ×1
+- Versions of package virtualjaguar · ×1
+- Versions of package visualboyadvance · ×1
+- Versions of package wine · ×1
+- Versions of package yabause · ×1
+- Versions of package yuzu · ×1
+- Versions of package zsnes · ×1
+- Video game console emulator · ×1
+- Virtual Aquarius · ×1
+- Virtual Console · ×1
+- Virtual DOS machine · ×1
+- Virtual Extensible LAN · ×1
+- Virtual kernel architectures · ×1
+- Virtual security switch · ×1
+- Visual Pinball · ×1
+- Wii U · ×1
+- Windows Subsystem for Android · ×1
+- Windows Subsystem for Android [ 11 ] · ×1
+- Windows Virtual PC · ×1
+- Windows on Windows · ×1
+- Windows on Windows Virtual DOS machine · ×1
+- Workload Partitions · ×1
+- ZX Spectrum 128K · ×1
+- ZX Spin by Paul Dunn · ×1
+- adding citations to reliable sources · ×1
+- adventure · ×1
+- all options · ×1
+- arcade · ×1
+- arcade emulator · ×1
+- arcade machines · ×1
+- assembler · ×1
+- bhyve · ×1
+- binary files · ×1
+- bleemcast! · ×1
+- board · ×1
+- bookworm · ×1
+- box86 · ×1
+- bullseye · ×1
+- by making an edit request · ×1
+- caio emulator · ×1
+- calculators · ×1
+- card · ×1
+- cgroups · ×1
+- chess · ×1
+- chroot · ×1
+- compatible · ×1
+- console · ×1
+- contact page · ×1
+- containers · ×1
+- content development · ×1
+- dansk · ×1
+- dynamic list · ×1
+- editing the page · ×1
+- education · ×1
+- emulates · ×1
+- emulator · ×1
+- emulators · ×1
+- español · ×1
+- experimental · ×1
+- find · ×1
+- finest · ×1
+- firewalls · ×1
+- forky · ×1
+- fps · ×1
+- français · ×1
+- game · ×1
+- graphical user interface · ×1
+- grep · ×1
+- guest operating system · ×1
+- hardware · ×1
+- http://0ldsk00l.ca/nestopia/ · ×1
+- http://fs-uae.net · ×1
+- http://icculus.org/virtualjaguar/ · ×1
+- http://m.peponas.free.fr/gngb/ · ×1
+- http://pcsxr.codeplex.com/ · ×1
+- http://sourceforge.net/projects/vba · ×1
+- http://www.hatari-emu.org/ · ×1
+- http://www.zsnes.com · ×1
+- https://desmume.org/ · ×1
+- https://dolphin-emu.org/ · ×1
+- https://fceux.com/ · ×1
+- https://github.com/AmatCoder/mednaffe · ×1
+- https://gitlab.com/coringao/osmose-emulator/wikis · ×1
+- https://hcs64.com/efp.html · ×1
+- https://mamedev.org/ · ×1
+- https://mgba.io/ · ×1
+- https://mupen64plus.org/ · ×1
+- https://screenshots.debian.net/screenshot/mednaffe/16376 · ×1
+- https://screenshots.debian.net/screenshot/pcsxr/8172 · ×1
+- https://screenshots.debian.net/screenshot/wine/15484 · ×1
+- https://screenshots.debian.net/screenshot/wine/23217 · ×1
+- https://stella-emu.github.io · ×1
+- https://wiki.gnome.org/GnomeVideoArcade · ×1
+- https://www.cen64.com/ · ×1
+- https://www.dosbox.com/ · ×1
+- https://www.libretro.com/ · ×1
+- https://www.retrodev.com/blastem · ×1
+- https://www.winehq.org · ×1
+- https://yabause.org/ · ×1
+- https://yuzu-emu.org · ×1
+- hypervisors · ×1
+- improve this article · ×1
+- interface · ×1
+- java development · ×1
+- laserdisc video games · ×1
+- libraries · ×1
+- license terms · ×1
+- list of files · ×1
+- lmctfy · ×1
+- locate · ×1
+- magyar · ×1
+- mame-doc · ×1
+- mess-desktop-entries · ×1
+- minesweeper · ×1
+- more citations · ×1
+- mud · ×1
+- namespaces · ×1
+- newspapers · ×1
+- ns-2 · ×1
+- operating systems · ×1
+- package manager · ×1
+- perl development · ×1
+- platform · ×1
+- plus4emu · ×1
+- polski · ×1
+- portable application · ×1
+- productivity software · ×1
+- programming · ×1
+- puzzle · ×1
+- python3 development · ×1
+- racing · ×1
+- reliable sources · ×1
+- rkt · ×1
+- rogue · ×1
+- role · ×1
+- rpg · ×1
+- scope · ×1
+- seccomp · ×1
+- shoot 'em up · ×1
+- sibling · ×1
+- sid · ×1
+- simulation · ×1
+- skip the navigation · ×1
+- skip the navigation Packages About Debian · ×1
+- slovensky · ×1
+- source code · ×1
+- sport · ×1
+- strategy · ×1
+- suomi · ×1
+- svenska · ×1
+- sysjail · ×1
+- talk page · ×1
+- tetris · ×1
+- the default document language · ×1
+- toys · ×1
+- trixie · ×1
+- typing · ×1
+- uitoolkit · ×1
+- upstream · ×1
+- use · ×1
+- vic20emu · ×1
+- video game console emulators · ×1
+- video games · ×1
+- virtualizer · ×1
+- vkernel · ×1
+- word length · ×1
+- works-with · ×1
+- x11 · ×1
+- x86 PC · ×1
+- x86 architecture · ×1
+- x86 platforms · ×1
+- x86-64 platforms · ×1
+- česky · ×1
+

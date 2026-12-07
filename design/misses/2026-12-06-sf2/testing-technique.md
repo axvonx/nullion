@@ -1,0 +1,567 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## testing-technique · Name a software testing technique
+- 2D computer graphics · ×1
+- ACM Computing Classification System · ×1
+- API testing · ×1
+- ASD · ×1
+- Access control · ×1
+- Acid tests · ×1
+- Agent verification · ×1
+- Agile testing · ×1
+- Algebra Linear algebra · ×1
+- Algorithm design · ×1
+- Algorithmic efficiency · ×1
+- Americans with Disabilities Act of 1990 · ×1
+- Analysis of algorithms · ×1
+- Analytical Performance Modeling · ×1
+- Application performance engineering · ×1
+- Application security · ×1
+- Applied computing · ×1
+- Approximation algorithm · ×1
+- Armitage · ×1
+- Artificial General Intelligence · ×1
+- Artificial intelligence · ×1
+- Assertion · ×1
+- Attack patterns · ×1
+- Auticon · ×1
+- Automata theory · ×1
+- Automated planning and scheduling · ×1
+- Automated reasoning · ×1
+- Automated theorem proving · ×1
+- Backward compatibility · ×1
+- Benchmark · ×1
+- Benchmarks · ×1
+- Big data · ×1
+- Biologically-inspired computing · ×1
+- Black-box testing All-pairs testing · ×1
+- Boolean algebra · ×1
+- Bug Debugging · ×1
+- Bug and issue tracking software · ×1
+- Build automation · ×1
+- Burke–Fisher error repair · ×1
+- Business process validation · ×1
+- C# · ×1
+- C++ · ×1
+- CCO · ×1
+- CD · ×1
+- CI · ×1
+- CI/CD · ×1
+- CJK characters · ×1
+- CMMI · ×1
+- Category Commons · ×1
+- Category theory · ×1
+- Cause–effect graph · ×1
+- Cellular automata · ×1
+- Certifying algorithm · ×1
+- Check completeness of transclusions · ×1
+- Cloud computing · ×1
+- Cloud testing · ×1
+- Code coverage · ×1
+- Code coverage reports · ×1
+- Code integrity · ×1
+- Coding theory · ×1
+- Combinatorial optimization · ×1
+- Compatibility Backward compatibility · ×1
+- Compatibility layer · ×1
+- Compatibility mode · ×1
+- Compiler Compiler theory · ×1
+- Compiler theory · ×1
+- Component-based software engineering · ×1
+- Component-based usability testing · ×1
+- Computability theory · ×1
+- Computational biology · ×1
+- Computational biology Bioinformatics · ×1
+- Computational chemistry · ×1
+- Computational complexity · ×1
+- Computational complexity theory · ×1
+- Computational engineering · ×1
+- Computational finance · ×1
+- Computational geometry · ×1
+- Computational healthcare · ×1
+- Computational intelligence · ×1
+- Computational learning theory · ×1
+- Computational linguistics · ×1
+- Computational logic · ×1
+- Computational mathematics · ×1
+- Computational medicine · ×1
+- Computational neuroscience · ×1
+- Computational physics · ×1
+- Computational problem · ×1
+- Computational social science · ×1
+- Computer algebra · ×1
+- Computer architecture · ×1
+- Computer architecture Microarchitecture · ×1
+- Computer engineering · ×1
+- Computer memory · ×1
+- Computer programming · ×1
+- Computer science · ×1
+- Computer vision · ×1
+- Computing platform · ×1
+- Concurrent computing · ×1
+- Concurrent testing · ×1
+- Conference room pilot · ×1
+- Configuration management · ×1
+- Continued process verification · ×1
+- Continuous testing · ×1
+- Control flow · ×1
+- Control method · ×1
+- Core Security Technologies · ×1
+- Corner case · ×1
+- Cyber-physical system · ×1
+- DAD · ×1
+- DDD · ×1
+- DSDM · ×1
+- Daikon · ×1
+- Daily build · ×1
+- Data compression · ×1
+- Data mining · ×1
+- Data model · ×1
+- Data modeling · ×1
+- Data science · ×1
+- Data science Big data · ×1
+- Data structure · ×1
+- Database Database management · ×1
+- Database management · ×1
+- Database theory · ×1
+- Decision support · ×1
+- Decision-to-decision path · ×1
+- Deployment management · ×1
+- Design predicates · ×1
+- Destructive testing · ×1
+- Development testing · ×1
+- Diffblue · ×1
+- Differentiable computing · ×1
+- Digital art · ×1
+- Digital library · ×1
+- Digital marketing · ×1
+- Discrete mathematics · ×1
+- Discrete mathematics Graph theory · ×1
+- Distributed computing · ×1
+- Distributed database · ×1
+- Document management · ×1
+- Domain-specific language · ×1
+- Domain-to-range ratio · ×1
+- Dynamic program analysis · ×1
+- ER model · ×1
+- EUP · ×1
+- Edge case · ×1
+- Edge computing · ×1
+- Edit template data · ×1
+- Educational technology · ×1
+- Educational technology Gamification · ×1
+- Eggplant Software · ×1
+- Electrical and electronics engineering · ×1
+- Electronic design automation · ×1
+- Electronic publishing · ×1
+- Electronic voting · ×1
+- Embedded system · ×1
+- Empirical software engineering · ×1
+- Enterprise architecture · ×1
+- Enterprise information · ×1
+- Enterprise software · ×1
+- Essential analysis · ×1
+- Evaluation of machine translation · ×1
+- Evolutionary computation · ×1
+- Exception handling · ×1
+- Executable UML · ×1
+- Experimental software engineering · ×1
+- Extended reality · ×1
+- Extended reality augmented · ×1
+- FDD · ×1
+- Fagan inspection · ×1
+- Fault tolerance · ×1
+- Federated learning · ×1
+- Flaky test · ×1
+- Formal language · ×1
+- Formal methods · ×1
+- Formal semantics · ×1
+- Formal verification · ×1
+- Forward compatibility · ×1
+- Function model · ×1
+- Functional specification · ×1
+- GUI · ×1
+- GUI builder · ×1
+- Game testing · ×1
+- Game theory · ×1
+- Garak · ×1
+- Geographic information · ×1
+- Given-When-Then · ×1
+- Google Guice · ×1
+- Graph algorithm · ×1
+- Graph theory · ×1
+- Graphics processing unit · ×1
+- Green computing · ×1
+- HCL AppScan · ×1
+- Happy path · ×1
+- Hardware acceleration · ×1
+- Hardware security · ×1
+- Human- centered computing · ×1
+- Human–computer interaction · ×1
+- IDE · ×1
+- IDEF · ×1
+- IEEE standards · ×1
+- IID · ×1
+- IREB · ×1
+- ISO/IEC standards · ×1
+- ITIL · ×1
+- Image compression · ×1
+- Image processing · ×1
+- Incremental model · ×1
+- Information geometry · ×1
+- Information model · ×1
+- Information retrieval · ×1
+- Information science · ×1
+- Information security · ×1
+- Information storage · ×1
+- Information systems · ×1
+- Information technology · ×1
+- Information theory · ×1
+- Information visualization · ×1
+- Infrastructure as code · ×1
+- InspectIT · ×1
+- Instruction set simulator · ×1
+- Integrated Development Environment · ×1
+- Integrated circuit · ×1
+- Integrated development environment · ×1
+- InterWorking Labs · ×1
+- Interaction design · ×1
+- International Software Testing Qualifications Board · ×1
+- Intrusion detection system · ×1
+- Iterative model · ×1
+- Knowledge representation and reasoning · ×1
+- Large language model · ×1
+- Learnability · ×1
+- Lightweight software test automation · ×1
+- Linear algebra · ×1
+- List of software bugs · ×1
+- List of software reliability models · ×1
+- Logic gate · ×1
+- Logic in computer science · ×1
+- Logic in computer science Computational logic · ×1
+- Login VSI · ×1
+- MDE · ×1
+- MSF · ×1
+- Machine learning · ×1
+- Malware analysis · ×1
+- Mathematical analysis · ×1
+- Mathematical analysis Multivariate analysis · ×1
+- Mathematical logic · ×1
+- Mathematical software · ×1
+- Mathematics of computing · ×1
+- Mauve · ×1
+- Medical informatics · ×1
+- Metasploit · ×1
+- Microsoft reaction card method · ×1
+- Mixed reality · ×1
+- Mobile application testing · ×1
+- Mobile computing · ×1
+- Mobile-device testing · ×1
+- MockServer · ×1
+- Model of computation · ×1
+- Model of computation Stochastic · ×1
+- Model-driven engineering · ×1
+- Modeling language · ×1
+- Month of bugs · ×1
+- Multimedia information · ×1
+- Multivariate analysis · ×1
+- Mutation testing methods · ×1
+- National Software Testing Laboratories · ×1
+- Natural language processing · ×1
+- Network architecture · ×1
+- Network components · ×1
+- Network performance evaluation · ×1
+- Network protocol · ×1
+- Network scheduler · ×1
+- Network security · ×1
+- Network service · ×1
+- Neural networks · ×1
+- Neural networks Biologically-inspired computing · ×1
+- Neuromorphic computing · ×1
+- Number theory · ×1
+- Numerical analysis · ×1
+- OMG · ×1
+- Object model · ×1
+- Object orientation · ×1
+- Open source · ×1
+- Open source model · ×1
+- Operating system · ×1
+- Operations readiness and assurance · ×1
+- Operations research · ×1
+- Original Software · ×1
+- Oulu University Secure Programming Group · ×1
+- Outline Glossaries Unsolved problems Category · ×1
+- PMBOK · ×1
+- PP · ×1
+- PSP · ×1
+- Parallel computing · ×1
+- Parameter validation · ×1
+- Part of a series on · ×1
+- Partial concurrent thinking aloud · ×1
+- Partial differential equations · ×1
+- Pattern recognition · ×1
+- Penetration test · ×1
+- PerfektBlue · ×1
+- Performance analysis · ×1
+- Petri net · ×1
+- Philosophy of · ×1
+- Photograph manipulation · ×1
+- PlanetLab · ×1
+- Postman · ×1
+- Practices ATDD BDD CCO CD CI DDD PP SBE Stand-up TDD XP · ×1
+- Printed circuit board · ×1
+- Probability theory · ×1
+- Probe effect · ×1
+- Process control · ×1
+- Process validation · ×1
+- Program animation · ×1
+- Program mutation · ×1
+- Programming language · ×1
+- Programming language theory · ×1
+- Programming language theory Programming language · ×1
+- Programming languages · ×1
+- Programming languages C · ×1
+- Programming paradigm · ×1
+- Programming team · ×1
+- Project management · ×1
+- Protocol implementation conformance statement · ×1
+- Prototype model · ×1
+- Pylint · ×1
+- Quality assurance · ×1
+- Quantum computing · ×1
+- Quantum computing Quantum information science · ×1
+- Quantum information science · ×1
+- Quaternion algebra · ×1
+- RAD · ×1
+- RUP · ×1
+- RadView Software · ×1
+- Randomized algorithm · ×1
+- Rapid control prototyping · ×1
+- Real-time computing · ×1
+- Real-time software · ×1
+- Real-time testing · ×1
+- Related fields · ×1
+- Relational database · ×1
+- Release automation · ×1
+- Requirements analysis · ×1
+- Requirements engineering · ×1
+- Reverse engineering · ×1
+- Reverse semantic traceability · ×1
+- Risk management · ×1
+- Robot Framework · ×1
+- Roofline model · ×1
+- Round-trip engineering · ×1
+- Runtime error detection · ×1
+- Runtime predictive analysis · ×1
+- SDLC · ×1
+- SEMAT · ×1
+- SPICE · ×1
+- SQL · ×1
+- SWEBOK · ×1
+- Sanity check · ×1
+- Search methodology · ×1
+- Search-based software engineering · ×1
+- Section 508 Amendment to the Rehabilitation Act of 1973 · ×1
+- Security bug · ×1
+- Security hacker · ×1
+- Security services · ×1
+- Self-healing test automation · ×1
+- Self-improving artificial intelligence · ×1
+- Semantic decision table · ×1
+- Semantics Formal semantics · ×1
+- Serverless computing · ×1
+- Service orientation · ×1
+- Service virtualization · ×1
+- Shift Inc · ×1
+- Siege · ×1
+- Site reliability engineering · ×1
+- Social computing · ×1
+- Social information · ×1
+- Social software engineering · ×1
+- Soft computing · ×1
+- Software Testing · ×1
+- Software anomalies · ×1
+- Software archaeology · ×1
+- Software architecture · ×1
+- Software configuration management · ×1
+- Software construction · ×1
+- Software deployment · ×1
+- Software design · ×1
+- Software development · ×1
+- Software development process · ×1
+- Software development process/methodology · ×1
+- Software engineering · ×1
+- Software engineering Software verification · ×1
+- Software fault injection · ×1
+- Software framework · ×1
+- Software incompatibility · ×1
+- Software library · ×1
+- Software maintenance · ×1
+- Software map · ×1
+- Software notations · ×1
+- Software organization · ×1
+- Software quality · ×1
+- Software quality assurance · ×1
+- Software repository · ×1
+- Software review · ×1
+- Software system · ×1
+- Software test documentation · ×1
+- Software testability · ×1
+- Software testing · ×1
+- Software testing Test levels Acceptance testing · ×1
+- Software testing certification board · ×1
+- Software testing controversies · ×1
+- Software testing outsourcing · ×1
+- Software testing people · ×1
+- Software testing tactics · ×1
+- Software testing tools · ×1
+- Software verification · ×1
+- Software verification and validation · ×1
+- Software-defined networking · ×1
+- Solid modeling · ×1
+- Speech recognition · ×1
+- Speech synthesis · ×1
+- Spiral model · ×1
+- Sputnik · ×1
+- Squish · ×1
+- Sri Lanka Software Testing Board · ×1
+- Static program analysis · ×1
+- Static testing methods · ×1
+- Stepping · ×1
+- Stochastic differential equations · ×1
+- Stochastic process · ×1
+- Stochastic process Stochastic differential equations · ×1
+- Structured analysis · ×1
+- Structured analysis Essential analysis · ×1
+- Subpages of this template · ×1
+- Swarm intelligence · ×1
+- System on a chip · ×1
+- Systems analysis · ×1
+- Systems architecture · ×1
+- Systems engineering · ×1
+- Systems model · ×1
+- Systems organization · ×1
+- TSP · ×1
+- Template:Navbox documentation · ×1
+- Test Template Framework · ×1
+- Test assertion · ×1
+- Test automation · ×1
+- Test bench · ×1
+- Test case · ×1
+- Test data · ×1
+- Test data management · ×1
+- Test design · ×1
+- Test double · ×1
+- Test driver · ×1
+- Test effort · ×1
+- Test environment management · ×1
+- Test harness · ×1
+- Test levels · ×1
+- Test management · ×1
+- Test oracle · ×1
+- Test plan · ×1
+- Test script · ×1
+- Test strategy · ×1
+- Test stub · ×1
+- Test suite · ×1
+- Test types · ×1
+- Theoretical computer science · ×1
+- Theoretical computer science Computational problem · ×1
+- Theory of computing · ×1
+- This list may not reflect recent changes · ×1
+- Transclusion maintenance · ×1
+- Transfer learning · ×1
+- Type theory · ×1
+- UML · ×1
+- UML modeling · ×1
+- UP · ×1
+- USL · ×1
+- Ubiquitous computing · ×1
+- Unsolved problems · ×1
+- User experience · ×1
+- Very-large-scale integration · ×1
+- Video games · ×1
+- View model · ×1
+- Virtual machine · ×1
+- Waterfall model · ×1
+- Web Accessibility Initiative · ×1
+- Web testing · ×1
+- White-box testing API testing · ×1
+- Wireless sensor network · ×1
+- Word processing · ×1
+- World Wide Web · ×1
+- World Wide Web Consortium · ×1
+- XP · ×1
+- agile methods · ×1
+- application software · ×1
+- automated testing · ×1
+- automated tests · ×1
+- backward compatibility · ×1
+- beta versions · ×1
+- bi-directional text · ×1
+- bugs · ×1
+- build verification test · ×1
+- character encoding · ×1
+- citation needed · ×1
+- clarification needed · ×1
+- code coverage · ×1
+- configuration files · ×1
+- continuous integration · ×1
+- control flow · ×1
+- corner cases · ×1
+- customer acceptance · ×1
+- data-flow analysis · ×1
+- desktop · ×1
+- environment variables · ×1
+- exception handling · ×1
+- formats for date · ×1
+- function points · ×1
+- functional requirements · ×1
+- hackers · ×1
+- hard coded · ×1
+- hot spots · ×1
+- in-circuit testing · ×1
+- internationalized and localized · ×1
+- keyboard layout · ×1
+- keyboard shortcut · ×1
+- library · ×1
+- machine code · ×1
+- module · ×1
+- non-functional requirements · ×1
+- operating systems · ×1
+- operational readiness · ×1
+- perpetual beta · ×1
+- quality assurance · ×1
+- quality management system · ×1
+- real-time testing · ×1
+- reverse engineering · ×1
+- risk · ×1
+- run time · ×1
+- software development · ×1
+- software fault injection · ×1
+- software maintenance · ×1
+- software metric · ×1
+- software quality assurance · ×1
+- software regressions · ×1
+- software testing · ×1
+- software verification · ×1
+- state transition tables · ×1
+- static code analysis · ×1
+- strings · ×1
+- symbolic debugging · ×1
+- system · ×1
+- system configurations · ×1
+- system intrusion · ×1
+- test cases · ×1
+- test method · ×1
+- test suite · ×1
+- tools · ×1
+- unintended consequence · ×1
+- unit · ×1
+- unreliable source? · ×1
+- use case · ×1
+- users · ×1
+- version control · ×1
+- virtual · ×1
+- web application · ×1
+- web browser · ×1

@@ -1,0 +1,372 @@
+# Missed-guess triage: fuzzer.md (2026-12-07)
+
+## fuzzer · Name a fuzzer
+
+- A 15 minute introduction to fuzzing (×1): not an answer: A talk or article title, not a named fuzzing tool.
+- A Review of Machine Learning Applications in Fuzzing (×1): not an answer: A paper title, not a named fuzzing tool.
+- A year of Windows kernel font fuzzing Part-1 the results (×1): not an answer: A blog post title, not a named fuzzing tool.
+- A year of Windows kernel font fuzzing Part-2 the techniques (×1): not an answer: A blog post title, not a named fuzzing tool.
+- AFL / WinAFL Tips and Tricks (×1): not an answer: A talk or guide title; the tools it mentions are not named by it as a single fuzzer.
+- AFL-based Fuzzing for Java with Kelinci (×1): **to the Inbox** as Kelinci (race): Kelinci is a real AFL-based fuzzer for Java bytecode, cited in the academic and AFL ecosystem literature.
+- ARMored CoreSight (×1): not an answer: A talk title about ARM CoreSight, not a named fuzzing tool.
+- About (×1): not an answer: Generic web page text.
+- Actions (×1): not an answer: Generic web page text, such as a GitHub navigation label.
+- Actions CI/CD and automation (×1): not an answer: Page text about CI/CD, not a fuzzing tool.
+- Activity (×1): not an answer: Generic web page text.
+- Adventures in Fuzzing (×1): not an answer: A talk or article title, not a named fuzzing tool.
+- Alex Groce (×1): not an answer: A person, not a fuzzing tool.
+- All Features (×1): not an answer: Generic web page text.
+- Andrea Fioraldi (×1): not an answer: A person, not a fuzzing tool.
+- Attacking Antivirus Software's Kernel Driver (×1): not an answer: A talk title, not a named fuzzing tool.
+- Auto generation of Peach pit files/fuzzers (×1): not an answer: A description of a technique, not a named fuzzing tool.
+- Automated Whitebox Fuzz Testing (×1): not an answer: The title of the SAGE paper, not a tool name.
+- Awesome Directed Fuzzing (×1): not an answer: A curated list repository, not a fuzzing tool.
+- Basic usage of American Fuzzy Lop with real world examples (×1): not an answer: A tutorial title, not a named fuzzing tool.
+- Blog (×1): not an answer: Generic web page text.
+- Branches (×1): not an answer: Generic web page text, such as a GitHub navigation label.
+- Brendan Dolan-Gavitt aka moyix (×1): not an answer: A person, not a fuzzing tool.
+- Browser bug hunting (×1): not an answer: A topic or talk title, not a named fuzzing tool.
+- Bug Hunting with American Fuzzy Lop (×1): not an answer: A talk or tutorial title, not a named fuzzing tool.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Page navigation text for GitHub's CI/CD product, not a fuzzer.
+- Build Build with Copilot (×1): not an answer: Page text for a GitHub Copilot feature, not a fuzzer.
+- Build with Copilot (×1): not an answer: GitHub Copilot feature name, not a fuzzer.
+- Building A Feedback Fuzzer (×1): not an answer: A title or article heading about building a fuzzer, not a named tool.
+- Business insights (×1): not an answer: Generic page text, not a fuzzer.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a fuzzer.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a fuzzer.
+- CC0-1.0 license (×1): not an answer: A software license identifier, not a fuzzer.
+- CNAME (×1): not an answer: A DNS record type and GitHub Pages file, not a fuzzer.
+- CONTRIBUTING.md (×1): not an answer: A common repository file name, not a fuzzer.
+- COPYING.md (×1): not an answer: A common repository file name, not a fuzzer.
+- CSRC (×1): not an answer: NIST's Computer Security Resource Center, a website, not a fuzzer.
+- Caroline Lemieux of UC-Berkeley (×1): not an answer: A researcher's name and affiliation, not a fuzzer tool.
+- Certifications (×1): not an answer: Generic page text, not a fuzzer.
+- Changelog (×1): not an answer: Generic documentation term, not a fuzzer.
+- Christoffer Jerkeby (×1): not an answer: A person's name, not a fuzzer tool.
+- Cisco Talos Lab (×1): not an answer: A threat-intelligence research group, not a fuzzer tool.
+- Code (×1): not an answer: Generic word, not a fuzzer.
+- Code Quality Quality analysis (×1): not an answer: Page text for a GitHub code-quality feature, not a fuzzer.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Page text for a GitHub security feature, not a fuzzer.
+- Code of conduct (×1): not an answer: A repository document, not a fuzzer.
+- Codespaces Cloud development environments (×1): not an answer: Page text for GitHub Codespaces, not a fuzzer.
+- Community (×1): not an answer: Generic page text, not a fuzzer.
+- Community Forum (×1): not an answer: Generic page text, not a fuzzer.
+- Company About (×1): not an answer: Website navigation text, not a fuzzer.
+- Conference talks and tutorials (×1): not an answer: Page navigation text, not a fuzzer.
+- Constraint-guided Directed Greybox Fuzzing (×1): not an answer: A research paper title describing a technique, not a named tool.
+- Contact (×1): not an answer: Page text, not a fuzzer.
+- Contributing (×1): not an answer: Page text, not a fuzzer.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub marketing text, not a fuzzer.
+- Coverage-Guided Fuzzing for Deep Neural Networks (×1): not an answer: A paper title describing a technique, not a named tool.
+- Coverage-based Greybox Fuzzing as Markov Chain (×1): not an answer: A paper title describing a technique, not a named tool.
+- Creating custom peach fuzzer publishers (×1): not an answer: A documentation page title, not a fuzzer.
+- Custom properties (×1): not an answer: GitHub page text, not a fuzzer.
+- Customer Stories (×1): not an answer: Page navigation text, not a fuzzer.
+- Customer support (×1): not an answer: Page navigation text, not a fuzzer.
+- Customize Copilot (×1): not an answer: GitHub page text, not a fuzzer.
+- Cyber Security Research Center (×1): not an answer: An organisation, not a fuzzer.
+- Deep Reinforcement Fuzzing (×1): not an answer: A paper title describing a technique, not a named tool.
+- Developer articles (×1): not an answer: Page text, not a fuzzer.
+- Developers Learn Documentation (×1): not an answer: Page navigation text, not a fuzzer.
+- Directed Greybox Fuzzing (×1): not an answer: A technique name, not a specific named tool.
+- Directed-Fuzzing (×1): **to the Inbox** (judge unsure) as Directed-Fuzzing (race): Looks like a generic technique or repo name; not clearly a known named tool.
+- Discussions (×1): not an answer: GitHub page text, not a fuzzer.
+- Do not share my personal information (×1): not an answer: Page text, not a fuzzer.
+- Docs (×1): not an answer: Page text, not a fuzzer.
+- Documentation (×1): not an answer: Page text, not a fuzzer.
+- Double-Free RCE in VLC. A honggfuzz how-to (×1): not an answer: A blog post title, not a fuzzer.
+- Effective AFL Fuzzing 1 (×1): not an answer: A tutorial or article title, not a fuzzer.
+- Effective File Format Fuzzing (×1): not an answer: A tutorial or article title, not a fuzzer.
+- Enterprises (×1): not an answer: Website navigation text, not a fuzzer.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website navigation text, not a fuzzer.
+- Evaluating Fuzz Testing (×1): not an answer: A topic or article title, not a named tool.
+- Events & webinars (×1): not an answer: Website navigation text, not a fuzzer.
+- Exodus Intelligence (×1): not an answer: A security company, not a fuzzing tool.
+- Explore Trending repos (×1): not an answer: Website navigation text, not a fuzzer.
+- F-Secure Labs Fuzzing C Programs Pasi & Kugg (×1): not an answer: A talk or article title, not a named tool.
+- FUZZING FOR BEGINNERS (×1): not an answer: A title or heading, not a named tool.
+- Failure Observation Engine (×1): **to the Inbox** (judge unsure) as Failure Observation Engine (heisenbug): I cannot confirm whether this is a named fuzzing or fault-injection tool.
+- Feedback-directed random test generation (×1): not an answer: A paper title describing a technique, not a named tool.
+- File Format Fuzzers (×1): not an answer: A generic category, not a named tool.
+- Filesystem Fuzzing with American Fuzzy Lop (×1): not an answer: A talk or article title, not a named tool.
+- Filesystem Fuzzing with American Fuzzy lop (×1): not an answer: A talk or article title, not a named tool.
+- Financial services (×1): not an answer: Website navigation text, not a fuzzer.
+- Finding Specification Blind Spots via Fuzz Testing (×1): not an answer: A paper title, not a named tool.
+- Finding pearls (×1): not an answer: Not a fuzzer.
+- Fork 0 (×1): not an answer: Repository UI text, not a fuzzer.
+- Fork 100 (×1): not an answer: Repository UI text, not a fuzzer.
+- Fork 24 (×1): not an answer: Repository UI text, not a fuzzer.
+- Forming Faster Firmware Fuzzers (×1): not an answer: A paper or talk title, not a named tool.
+- From crash to exploit (×1): not an answer: A talk or article title, not a named tool.
+- From fuzzing to 0-day (×1): not an answer: A talk or article title, not a named tool.
+- Fuzz on the Beach (×1): not an answer: A conference or event name, not a tool.
+- Fuzzer Test Suite (×1): not an answer: A benchmark suite for evaluating fuzzers; it does not generate inputs itself.
+- Fuzzing 101 (×1): not an answer: A course or article title, not a named tool.
+- Fuzzing Blogs and Books (×1): not an answer: A resource list or reading title, not a fuzzing tool.
+- Fuzzing Closed Source PDF Viewers (×1): not an answer: A research or article title describing a fuzzing target, not a tool.
+- Fuzzing FastCGI With AFL-Fuzz (×1): not an answer: A blog or article title about a fuzzing task; it names no tool itself.
+- Fuzzing FastCGI With AFL-Fuzz by Omaid Faizyar (×1): not an answer: An article title with an author credit, not a tool.
+- Fuzzing For Worms (×1): not an answer: A title or phrase, not a named fuzzing tool.
+- Fuzzing Hardware Like Software (×1): not an answer: A talk or paper title, not a tool.
+- Fuzzing Image Parsing in Windows (×1): not an answer: A descriptive title of a fuzzing activity, not a tool.
+- Fuzzing JavaScript Engines with a Graph-based IR (×1): not an answer: A paper title, not a named tool.
+- Fuzzing Labs (×1): not an answer: A security research company or blog, not a fuzzer.
+- Fuzzing Perl/XS modules with AFL (×1): not an answer: A descriptive phrase about a fuzzing task, not a tool name.
+- Fuzzing Survey (×1): not an answer: A generic title for a literature survey, not a tool.
+- Fuzzing Survey AAA Show Stats (×1): not an answer: A joke or page text, not a tool.
+- Fuzzing arbitrary functions in ELF binaries (×1): not an answer: A descriptive title of a technique, not a tool.
+- Fuzzing capstone using AFL persistent mode (×1): not an answer: A descriptive phrase about a fuzzing setup, not a tool name.
+- Fuzzing for Software Security Testing and Quality Assurance (×1): not an answer: A book subtitle, not a tool.
+- Fuzzing projects with american fuzzy lop (×1): not an answer: A phrase about using AFL, not the tool name itself.
+- Fuzzing software (×1): not an answer: A generic description of the activity, not a named tool.
+- Fuzzing the Office Ecosystem (×1): not an answer: A descriptive title, not a tool.
+- Fuzzing the OpenSSH daemon using AFL (×1): not an answer: A descriptive phrase about a fuzzing target, not a tool name.
+- Fuzzing the PHP Interpreter via Dataflow Fusion (×1): not an answer: A paper title, not a tool.
+- Fuzzing the Windows Kernel (×1): not an answer: A descriptive phrase about a target, not a tool.
+- Fuzzing with AFL (×1): not an answer: A title describing a practice; the tool itself is AFL, which the player did not name directly.
+- Fuzzing with AFL is an Art (×1): not an answer: A blog or talk title, not a tool.
+- Fuzzing with Code Fragments (×1): not an answer: A descriptive phrase about a technique, not a tool.
+- Fuzzing with FOE (×1): **to the Inbox** (judge unsure) as FOE (heisenbug): I do not recognise a fuzzer called FOE, so it goes to review.
+- Fuzzing with Peach Part 1 (×1): not an answer: Tutorial page title, not a tool name.
+- Fuzzing with Peach Part 2 (×1): not an answer: Tutorial page title, not a tool name.
+- Fuzzing with Spike (×1): not an answer: Tutorial page title; the tool itself is Spike, but this is page text.
+- Fuzzing with Spike to find overflows (×1): not an answer: Article title, not a tool name.
+- Fuzzing workflows (×1): not an answer: Generic phrase about a process, not a tool.
+- Fuzzing-Survey (×1): not an answer: Survey paper or repository name, not a fuzzing tool.
+- FuzzingLabs Academy (×1): not an answer: Training organisation, not a fuzzer.
+- GPL-3.0 license (×1): not an answer: Software licence, not a fuzzer.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Product marketing text, not a fuzzer.
+- GitHub Repository hosting (×1): not an answer: Service description, not a fuzzer.
+- GitHub Sponsors (×1): not an answer: GitHub feature, not a fuzzer.
+- GitHub Status (×1): not an answer: GitHub status page, not a fuzzer.
+- Government (×1): not an answer: Sector, not a fuzzer.
+- Grammar-based whitebox fuzzing (×1): not an answer: Technique or paper title, not a named tool.
+- Gray Hat Python by Justin Seitz (×1): not an answer: Book, not a fuzzer.
+- Grey-box Concolic Testing on Binary Code (×1): not an answer: Paper title, not a fuzzer name.
+- Greybox Fuzzing of Distributed Systems (×1): not an answer: Paper title, not a named tool.
+- Guided Fuzzing with Driller (×1): not an answer: Paper or article title; the tool is Driller, but this is page text.
+- Healthcare (×1): not an answer: Industry sector, not a fuzzer.
+- Heng Yin (×1): not an answer: Researcher's name, not a tool.
+- How Heartbleed could've been found (×1): not an answer: Article title, not a tool name.
+- How to Use Fuzzing in Security Research (×1): not an answer: Article title, not a tool name.
+- How to fuzz a server with American Fuzzy Lop (×1): not an answer: Tutorial title; the tool is AFL, but this is page text.
+- Hunting For Bugs With AFL 101 (×1): not an answer: Talk or article title, not a tool name.
+- Hunting for bugs in VirtualBox (×1): not an answer: Article title, not a fuzzer.
+- INTRO TO AMERICAN FUZZY LOP (×1): not an answer: A documentation page title about AFL, not the tool's name.
+- Immunity Debugger (×1): not an answer: A debugger, not a fuzzer.
+- Insights (×1): not an answer: A generic word, not a fuzzer.
+- Integrations (×1): not an answer: A generic word, not a fuzzer.
+- Intent-aware Fuzzing for Android Hardened Application (×1): not an answer: A paper title describing a technique, not a named tool.
+- Interesting bugs and resources at fuzzing project (×1): not an answer: Page text from a resource list, not a tool.
+- Introduction to Anti-Fuzzing (×1): not an answer: A topic or paper title about defeating fuzzers, not a fuzzer.
+- Issues 1 (×1): not an answer: Page text, such as a GitHub tab label.
+- Issues 216 (×1): not an answer: Page text, such as a GitHub tab label.
+- Ivan Fratric (×1): not an answer: A researcher's name, not a tool.
+- Jesse Hertz and Tim Newsham of nccgroup (×1): not an answer: Names of people, not a fuzzer.
+- KAIST-Softsec Lab (×1): not an answer: A research lab, not a fuzzer.
+- Large Language Model guided Protocol Fuzzing (×1): not an answer: A paper title describing an approach, not a named tool.
+- MS Office file format documentation (×1): not an answer: Documentation, not a fuzzer.
+- MTF-Storm:a high performance fuzzer for Modbus/TCP (×1): **to the Inbox** (judge unsure) as MTF-Storm (heisenbug): Appears to be a named Modbus/TCP fuzzer, but I cannot verify it from memory.
+- Maksim Shudrak (×1): not an answer: A researcher's name, not a tool.
+- Manage cookies (×1): not an answer: Page text, such as a UI button label.
+- Manufacturing (×1): not an answer: A generic word, not a fuzzer.
+- Marcel Böhme (×1): not an answer: A researcher's name, not a tool.
+- Metasploit Framework (×1): not an answer: Primarily an exploitation framework; its fuzzing modules are secondary.
+- Michal Zalewski (×1): not an answer: A researcher's name, not a tool.
+- Microsvuln / Awesome-AFL (×1): not an answer: A curated list of AFL resources, not a fuzzer.
+- Modern Binary Exploitation (×1): not an answer: A course on exploitation, not a fuzzer.
+- NYU Poly Course videos (×1): not an answer: Course videos, not a fuzzer.
+- Name (×1): not an answer: A generic word, not a fuzzer.
+- Nautilus 2.0 (×1): the model's name 'Nautilus' is already in the bank: Nautilus is a grammar-based fuzzer from academic research; the '2.0' is a version suffix.
+- Nemanja Mijailovic (×1): not an answer: A person's name, not a fuzzing tool.
+- Network Protocol Fuzzers (×1): not an answer: A category of tools, not a named instance.
+- Newer version of Rehepapp (×1): not an answer: Descriptive phrase, not a tool name.
+- Nonprofits (×1): not an answer: Organisation type, not a fuzzer.
+- Not all bytes are equal (×1): not an answer: Paper title, not a tool name.
+- Notifications (×1): not an answer: Generic UI word, not a fuzzer.
+- Offensive Computer Security (×1): not an answer: Course title, not a fuzzer.
+- Omaid Faizyar (×1): not an answer: A person's name, not a fuzzing tool.
+- Open Source Fuzzing Tools (×1): not an answer: Article heading, not a named tool.
+- Open Source Fuzzing Tools by by Gadi Evron and Noam Rathaus (×1): not an answer: Article credit line, not a tool name.
+- Optimizing Seed Selection for Fuzzing (×1): not an answer: Paper title, not a tool name.
+- PDF Test Corpus from Mozilla (×1): not an answer: A test corpus, not a fuzzer.
+- Partners (×1): not an answer: Generic web page text, not a fuzzer.
+- Peach Fuzzer Introductionh (×1): not an answer: Page heading with a stray character, not a clean tool name.
+- Please refer the guidelines at contributing.md for details (×1): not an answer: Page text, not a fuzzer.
+- Predecessor-aware Directed Greybox Fuzzing (×1): not an answer: Technique and paper title, not a tool name.
+- Predictive Context-sensitive Fuzzing (×1): not an answer: Technique and paper title, not a tool name.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text, not a fuzzer.
+- Pricing (×1): not an answer: Web page text, not a fuzzer.
+- Privacy (×1): not an answer: Web page text, not a fuzzer.
+- Program Environment Fuzzing (×1): not an answer: Technique name, not a tool.
+- Program-Adaptive Mutational Fuzzing (×1): not an answer: Technique and paper title, not a tool name.
+- Projects (×1): not an answer: Web page text, not a fuzzer.
+- Prompt Fuzzing for Fuzz Driver Generation (×1): not an answer: Paper title, not a tool name.
+- Protocol State Fuzzing of TLS Implementations (×1): not an answer: This is a research paper title, not the name of a fuzzing tool.
+- Pull Request (×1): not an answer: This is GitHub page text, not a fuzzer.
+- Pull requests (×1): not an answer: This is GitHub page text, not a fuzzer.
+- Pull requests 13 (×1): not an answer: This is GitHub page text, not a fuzzer.
+- Pull requests 2 (×1): not an answer: This is GitHub page text, not a fuzzer.
+- Pull requests 91 (×1): not an answer: This is GitHub page text, not a fuzzer.
+- RAM disks and saving your SSD from AFL Fuzzing (×1): not an answer: This is an article title, not the name of a fuzzer.
+- README (×1): not an answer: This is a documentation filename, not a fuzzer.
+- README.md (×1): not an answer: This is a documentation filename, not a fuzzer.
+- Readme (×1): not an answer: This is a documentation filename, not a fuzzer.
+- Regression Greybox Fuzzing (×1): not an answer: This is a fuzzing technique from a paper, not a named tool.
+- Reload (×1): not an answer: This is a generic UI word, not a fuzzer.
+- Report repository (×1): not an answer: This is GitHub page text, not a fuzzer.
+- Resource center (×1): not an answer: This is website navigation text, not a fuzzer.
+- Resources Learn & Connect Documentation (×1): not an answer: This is website navigation text, not a fuzzer.
+- Rohan Padhye (×1): not an answer: This is a person's name, not a tool, though he created the JQF fuzzer.
+- Rohan Padhye of UC-Berkeley (×1): not an answer: This names a researcher and an institution, not a fuzzer.
+- Root Cause Analysis of the Crash during Fuzzing (×1): not an answer: This is a paper or article title, not a fuzzer.
+- Root cause analysis of integer flow (×1): not an answer: This is a description of an analysis topic, not a fuzzer.
+- SSLab of Georgia Tech University (×1): not an answer: This names a research lab, not a fuzzer.
+- Scheduling Black-box Mutational Fuzzing (×1): not an answer: This is a paper title describing a technique, not a named tool.
+- Sebastian Österlund (×1): not an answer: This is a person's name, not a fuzzer.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: This is GitHub marketing text, not a fuzzer.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: This is GitHub marketing text, not a fuzzer.
+- Security (×1): not an answer: This is a generic word, not a fuzzer.
+- Security and quality (×1): not an answer: Page text, not a fuzzing tool.
+- See all industries (×1): not an answer: Page navigation text, not a fuzzing tool.
+- Segfaulting Python with afl-fuzz (×1): not an answer: An article title, not the name of a tool.
+- Shellphish Fuzzer (×1): **to the Inbox** as Shellphish Fuzzer (race): The fuzzer built by the Shellphish team for DARPA's Cyber Grand Challenge and cited in related papers.
+- Shellphish team of University of Santa Barbara (×1): not an answer: A research team, not a fuzzing tool.
+- Show Stats (×1): not an answer: Page UI text, not a fuzzing tool.
+- Sign up (×1): not an answer: Page UI text, not a fuzzing tool.
+- Skip to content (×1): not an answer: Page UI text, not a fuzzing tool.
+- Slides-ISSTA-2020 (×1): not an answer: A slide deck or repository name, not a fuzzing tool.
+- Small and medium teams (×1): not an answer: Page text, not a fuzzing tool.
+- SoftSec Lab (×1): not an answer: A research lab, not a fuzzing tool.
+- SoftSec Lab. at KAIST (×1): not an answer: A research lab, not a fuzzing tool.
+- SoftSec-KAIST (×1): not an answer: A GitHub organisation, not a fuzzing tool.
+- Software Exploit Development (×1): not an answer: A subject area, not a fuzzing tool.
+- Star 0 (×1): not an answer: GitHub UI text, not a fuzzing tool.
+- Star 1k (×1): not an answer: GitHub UI text, not a fuzzing tool.
+- Star 231 (×1): not an answer: GitHub UI text, not a fuzzing tool.
+- Starting fuzz with AFL (×1): not an answer: An article or tutorial title, not a tool name.
+- Startups (×1): not an answer: Page text, not a fuzzing tool.
+- Stateful Greybox Fuzzing (×1): not an answer: A fuzzing technique from a paper, not the name of a tool.
+- Status (×1): not an answer: Page UI text, not a fuzzing tool.
+- Super Awesome Fuzzing (×1): not an answer: Reads as a descriptive phrase or page title, not a known tool name.
+- Support Customer support (×1): not an answer: Page UI text, not a fuzzing tool.
+- Symbolic Execution SAT and SMT Solvers (×1): not an answer: A topic heading, not a fuzzing tool.
+- Syssec lab of Ruhr university of germany (×1): not an answer: A research lab, not a fuzzing tool.
+- Systematic Fuzzing and Testing of TLS Libraries (×1): not an answer: This is a research paper title, not a named fuzzing tool.
+- Systems and Network Security Group at VU Amsterdam (×1): not an answer: This is a research group, not a fuzzer.
+- Tags (×1): not an answer: This is GitHub page navigation text.
+- Taint-based directed whitebox fuzzing (×1): not an answer: This is a technique or paper title, not a named tool.
+- Taming compiler fuzzers (×1): not an answer: This is a paper title, not a named tool.
+- Terms (×1): not an answer: This is GitHub footer navigation text.
+- The Art (×1): not an answer: This is a sentence fragment, not a tool.
+- The Fuzzing Book (×1): not an answer: This is an online textbook, not a fuzzer.
+- The Importance of Fuzzing...Emulators? (×1): not an answer: This is a talk or paper title, not a tool.
+- Thuan Pham (×1): not an answer: This is a person's name, not a tool.
+- Tim Blazytko (×1): not an answer: This is a person's name, not a tool.
+- Tools Cloud Fuzzers (×1): not an answer: This is page navigation text.
+- Towards Generic Database Management System Fuzzing (×1): not an answer: This is a paper title, not a named tool.
+- Towards Smart Contract Fuzzing on GPU (×1): not an answer: This is a paper title, not a named tool.
+- Training (×1): not an answer: This is GitHub page navigation text.
+- Trending repos (×1): not an answer: This is GitHub page navigation text.
+- Trust Center (×1): not an answer: This is GitHub footer text.
+- Tutorials and Blogs (×1): not an answer: This is page navigation text.
+- Valentin Manès aka Jilyac (×1): not an answer: This is a person's name, not a tool.
+- Vegard Nossum (×1): not an answer: This is a person's name, not a tool.
+- Videos NYU Poly Course videos (×1): not an answer: This is page text, not a tool.
+- View all files (×1): not an answer: This is GitHub page navigation text.
+- Vulnerable Applications (×1): not an answer: This is GitHub page navigation text.
+- Want to Contribute? (×1): not an answer: This is page text, not a tool.
+- Why GitHub (×1): not an answer: This is GitHub page text, not a tool.
+- WineAFLplusplusDEMO (×1): **to the Inbox** (judge unsure) as WineAFL++ (heisenbug): WineAFL-style Wine builds of AFL++ may exist, but I cannot confirm this exact name or its demo variant.
+- Youtube Playlist of various fuzzing talks and presentations (×1): not an answer: This is a video playlist, not a named fuzzing tool.
+- afl-compiler-fuzzer (×1): **to the Inbox** (judge unsure) as afl-compiler-fuzzer (heisenbug): I do not recognise this as a named tool and cannot confirm it exists.
+- afl-pin by van Hauser run AFL with pintool (×1): the model's name 'afl-pin' is already in the bank: AFL has a real Intel PIN instrumentation mode, shipped as afl-pin, that runs AFL with a pintool.
+- afl_random_favored (×1): **to the Inbox** (judge unsure) as afl_random_favored (heisenbug): This looks like a benchmark or configuration label, and I cannot tell whether it names a fuzzer.
+- aflplusplus_frida (×1): **to the Inbox** as AFLplusplus Frida mode (race): AFL++ includes a real Frida instrumentation mode for fuzzing binaries without source.
+- aflplusplus_qemu (×1): **to the Inbox** as AFLplusplus QEMU mode (race): AFL++ includes a real QEMU mode for fuzzing binaries without source.
+- aflplusplus_um_parallel (×1): **to the Inbox** (judge unsure) as aflplusplus_um_parallel (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflplusplus_um_prioritize (×1): **to the Inbox** (judge unsure) as aflplusplus_um_prioritize (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflplusplus_um_prioritize_75 (×1): **to the Inbox** (judge unsure) as aflplusplus_um_prioritize_75 (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflplusplus_um_random (×1): **to the Inbox** (judge unsure) as aflplusplus_um_random (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflplusplus_um_random_75 (×1): **to the Inbox** (judge unsure) as aflplusplus_um_random_75 (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflpp_random_default (×1): **to the Inbox** (judge unsure) as aflpp_random_default (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflpp_random_no_favs (×1): **to the Inbox** (judge unsure) as aflpp_random_no_favs (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflpp_random_wrs (×1): **to the Inbox** (judge unsure) as aflpp_random_wrs (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflpp_random_wrs_rf (×1): **to the Inbox** (judge unsure) as aflpp_random_wrs_rf (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflpp_random_wrs_rf_rp (×1): **to the Inbox** (judge unsure) as aflpp_random_wrs_rf_rp (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflpp_random_wrs_rp (×1): **to the Inbox** (judge unsure) as aflpp_random_wrs_rp (heisenbug): This looks like an experiment or configuration label, and I cannot tell whether it names a fuzzer.
+- aflsmart_plusplus (×1): the model's name 'AFLSmart' is already in the bank: AFLSmart is a real structure-aware fuzzer from the research literature, and this guess refers to its ++ variant.
+- and these awesome people (×1): not an answer: This is a phrase of thanks, not a named fuzzer.
+- autofz (×1): **to the Inbox** as autofz (race): autofz is a real tool that automates running and tuning AFL++ fuzzing campaigns.
+- awesome (×1): not an answer: This is a generic word, often seen in awesome-lists, not a fuzzer name.
+- centipede_function_filter (×1): not an answer: This is a configuration option of Google's Centipede fuzzer, not a fuzzer in its own right.
+- code-of-conduct.md (×1): not an answer: This is a repository file name, not a fuzzer.
+- contribution guideline (×1): not an answer: This is a document type, not a fuzzer.
+- contribution guidelines (×1): not an answer: Repository documentation topic, not a fuzzing tool.
+- cpuu (×1): not an answer: Not a fuzzer and not a misspelling of one.
+- css (×1): not an answer: Stylesheet language, not a fuzzer.
+- data (×1): not an answer: Generic word, not a named tool.
+- eclipser_aflplusplus (×1): **to the Inbox** as Eclipser (with AFL++) (heisenbug): Configuration naming a hybrid of the real fuzzer Eclipser and AFL++.
+- fonts (×1): not an answer: Typography resources, not a fuzzer.
+- force-directed graph layout algorithm (×1): not an answer: Graph drawing algorithm, not a fuzzer.
+- frida-js-afl-instr (×1): **to the Inbox** (judge unsure) as frida-js-afl-instr (heisenbug): Unrecognised instrumentation name; needs reviewer check.
+- frida-js-afl-instr by Andrea Fioraldi (×1): **to the Inbox** (judge unsure) as frida-js-afl-instr by Andrea Fioraldi (heisenbug): Unrecognised instrumentation name with attribution; needs reviewer check.
+- fuzzer (×1): not an answer: Generic term, not a named tool.
+- fuzzing (×1): not an answer: Technique name, not a named tool.
+- fuzzing-framework (×1): not an answer: Generic category, not a named tool.
+- fuzzing-survey.org/ (×1): not an answer: A website URL, not a fuzzer.
+- fuzzolic_aflplusplus_fuzzy (×1): **to the Inbox** as Fuzzolic (AFL++, fuzzy) (heisenbug): Configuration of the real concolic-hybrid fuzzer Fuzzolic.
+- fuzzolic_aflplusplus_z3 (×1): **to the Inbox** as Fuzzolic (AFL++, Z3) (heisenbug): Configuration of the real concolic-hybrid fuzzer Fuzzolic.
+- genealogy-database (×1): not an answer: Data resource, not a fuzzer.
+- gitattributes (×1): not an answer: Git configuration file, not a fuzzer.
+- github/ workflows (×1): not an answer: GitHub CI feature, not a fuzzer.
+- honggfuzz_um_parallel (×1): the model's name 'Honggfuzz' is already in the bank: Configuration naming the real coverage-guided fuzzer Honggfuzz.
+- honggfuzz_um_prioritize (×1): the model's name 'Honggfuzz' is already in the bank: Configuration naming the real coverage-guided fuzzer Honggfuzz.
+- honggfuzz_um_prioritize_75 (×1): the model's name 'Honggfuzz' is already in the bank: Configuration naming the real coverage-guided fuzzer Honggfuzz.
+- honggfuzz_um_random (×1): the model's name 'Honggfuzz' is already in the bank: Configuration naming the real coverage-guided fuzzer Honggfuzz.
+- honggfuzz_um_random_75 (×1): the model's name 'Honggfuzz' is already in the bank: Configuration naming the real coverage-guided fuzzer Honggfuzz.
+- http://synthesis.to/papers/NDSS19-Redqueen.pdf (×1): the model's name 'Redqueen' is already in the bank: Paper link for Redqueen, a named fuzzer from NDSS 2019.
+- http://www.carolemieux.com/fairfuzz-ase18.pdf (×1): the model's name 'FairFuzz' is already in the bank: Paper link for FairFuzz, a named fuzzer from ASE 2018.
+- http://www.carolemieux.com/perffuzz-issta2018.pdf (×1): not an answer: A bare URL to a paper, not the name of a fuzzer.
+- https://abiondo.me/2018/09/21/improving-afl-qemu-mode/ (×1): not an answer: A bare URL to a blog post, not a fuzzer name.
+- https://arxiv.org/abs/1803.01307 (×1): not an answer: A bare arXiv link, not a fuzzer name.
+- https://arxiv.org/abs/1807.05620 (×1): not an answer: A bare arXiv link, not a fuzzer name.
+- https://arxiv.org/pdf/1906.07327.pdf (×1): not an answer: A bare URL to a PDF, not a fuzzer name.
+- https://cs.berkeley.edu/~rohanpadhye/files/zest-issta19.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://dl.acm.org/doi/10.1145/3360600 (×1): not an answer: A bare DOI link, not a fuzzer name.
+- https://files.fuzzing-project.org/ (×1): not an answer: A bare URL to a file host, not a fuzzer name.
+- https://fuzzing-survey.org (×1): not an answer: A bare URL to a survey site, not a fuzzer name.
+- https://mboehme.github.io/paper/CCS16.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://mboehme.github.io/paper/CCS17.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://mijailovic.net/2019/01/03/sharpfuzz/ (×1): not an answer: A bare URL to a blog post, not a fuzzer name.
+- https://packetstormsecurity.com/files/tags/exploit/ (×1): not an answer: A bare URL to an exploit listing, not a fuzzer name.
+- https://thuanpv.github.io/publications/AFLNet_ICST20.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://thuanpv.github.io/publications/TSE19_aflsmart.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://www.cs.ucr.edu/~heng/pubs/afl-sensitive.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://www.cs.vu.nl/~giuffrida/papers/vuzzer-ndss-2017.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://www.ee.oulu.fi/research/ouspg/Fuzzers (×1): not an answer: A bare URL to a research page, not a fuzzer name.
+- https://www.exploit-db.com (×1): not an answer: A bare URL to an exploit database, not a fuzzer name.
+- https://www.jiliac.com/files/ankou-icse2020.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://www.usenix.org/system/files/sec19-blazytko.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- https://www.usenix.org/system/files/woot19-paper_maier.pdf (×1): not an answer: A bare URL to a paper, not a fuzzer name.
+- iOS Hacker's Handbook (×1): not an answer: A book title, not a fuzzer.
+- images (×1): not an answer: A generic word, not a fuzzer name.
+- index.html (×1): not an answer: A filename, not a fuzzer name.
+- js (×1): not an answer: Just the abbreviation for JavaScript, not a fuzzer.
+- kleefl by julieeen Seeding fuzzers with symbolic execution (×1): not an answer: This is a paper title with an author, not the name of a fuzzer tool.
+- libFuzzer Tutorial (×1): not an answer: This is a tutorial document about libFuzzer, not the fuzzer itself.
+- libFuzzer Workshop (×1): not an answer: This is a workshop event about libFuzzer, not the fuzzer itself.
+- libafl_libfuzzer (×1): **to the Inbox** as libafl_libfuzzer (heisenbug): A real LibAFL-based drop-in replacement for libFuzzer, shipped as a fuzzing runtime in the LibAFL project.
+- nvmrc (×1): not an answer: This is an nvm configuration file name, not a fuzzer.
+- parent directory (×1): not an answer: This is a filesystem concept, not a fuzzer.
+- pre-print of our survey (×1): not an answer: This is a generic description of a document, not a named fuzzer.
+- pythia_effect_bb (×1): **to the Inbox** (judge unsure) as pythia_effect_bb (heisenbug): Unrecognised name that looks like a benchmark or binary identifier, not a known fuzzer tool.
+- script.py (×1): not an answer: This is a generic Python filename, not a fuzzer.
+- scripts (×1): not an answer: This is a generic word for files, not a named fuzzer.
+- symcc_afl_single (×1): not an answer: This is a configuration or experiment label from SymCC's AFL setups, not a standalone named fuzzer.
+- symcc_aflplusplus (×1): not an answer: This is a SymCC-with-AFL++ build or configuration label, not a standalone named fuzzer.
+- symcc_aflplusplus_single (×1): not an answer: This is a configuration label from SymCC's AFL++ setups, not a standalone named fuzzer.
+- symqemu_aflplusplus (×1): not an answer: This is a configuration label combining SymQEMU and AFL++, not a standalone named fuzzer.
+- this (×1): not an answer: This is a pronoun, not a fuzzer.
+- van Hauser (×1): not an answer: This is a person's name (hexcoder/vanhauser), not a fuzzer.
+- visualization (×1): not an answer: This is a generic word, not a named fuzzer.

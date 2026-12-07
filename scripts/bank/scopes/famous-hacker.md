@@ -10,6 +10,13 @@ A real, individual person famous for hacking, phreaking or computer intrusion, o
 - exploit researchers: people known for finding or publicly demonstrating attacks, such as Dan Kaminsky, Charlie Miller, Barnaby Jack, Ken Thompson (the "Trusting Trust" compiler backdoor)
 - whistleblowers and leakers: people famous for leaking data or for hacking tied to leaks, such as Edward Snowden, Julian Assange, Chelsea Manning, Aaron Swartz
 
+## Main sources
+- Hackers: general hacker biographies (127 names new to the bank)
+- People convicted under the Espionage Act of 1917: Espionage Act leakers (64 names new to the bank)
+- People associated with WikiLeaks: leakers tied to WikiLeaks (51 names new to the bank)
+- American hackers: US intruders and phreakers (13 names new to the bank)
+- Ethical hackers: security researchers who publicize attacks (6 names new to the bank)
+
 ## In
 - Real individual people, living or dead, from any era or country.
 - Anyone in the sub-kinds above, whether or not they were convicted.

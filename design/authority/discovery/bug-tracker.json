@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_issue-tracking_systems",
+   "why": "Wikipedia's comparison tables of issue and bug tracking systems: hosted, self-hosted, distributed, current and discontinued. It also covers help desk and asset management tools, so some filtering is needed."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Bug_and_issue_tracking_software",
+   "why": "Wikipedia category listing articles about bug and issue tracking software. It has 3 subcategories to crawl as well."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Distributed_bug_tracking_systems",
+   "why": "Wikipedia subcategory listing distributed bug trackers, the ones that store issues inside a version-control repository."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Template:Bug_tracking_systems",
+   "why": "Wikipedia navigation box linking to the notable bug tracking systems, as one compact list."
+  },
+  {
+   "url": "https://wiki.python.org/moin/BugTracking",
+   "why": "Python wiki page listing many bug and issue trackers, including older and lesser-known ones."
+  },
+  {
+   "url": "https://awesome-selfhosted.net/tags/ticketing.html",
+   "why": "Maintained awesome-selfhosted list of self-hosted helpdesk, bug and issue tracking software, with licenses and languages."
+  }
+ ]
+}

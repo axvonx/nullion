@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Cryptographic_attacks",
+   "why": "Wikipedia category with about 117 pages on cryptographic attacks (e.g., birthday, meet-in-the-middle, padding oracle, length extension, POODLE), plus 5 subcategories to crawl"
+  },
+  {
+   "url": "https://www.rfc-editor.org/rfc/rfc7457.html",
+   "why": "IETF RFC 7457 that lists known attacks on TLS/DTLS: SSL stripping, BEAST, Lucky13, RC4 biases, CRIME, TIME, BREACH, Triple Handshake, renegotiation, Bleichenbacher, POODLE and more"
+  },
+  {
+   "url": "https://docs.rs/rustls/latest/src/rustls/manual/tlsvulns.rs.html",
+   "why": "Source page from the rustls TLS library's manual that lists historical TLS vulnerabilities by name (BEAST, CRIME, POODLE, Lucky13, FREAK, Logjam, DROWN, ROBOT, Sweet32, etc.)"
+  },
+  {
+   "url": "https://www.douglas.stebila.ca/files/research/presentations/tls-attacks/tls_attacks_table.pdf",
+   "why": "Table of named attacks on SSL/TLS with dates and the component each one targets"
+  },
+  {
+   "url": "https://github.com/IBM/tls-vuln-cheatsheet",
+   "why": "IBM X-Force Red cheatsheet that lists named TLS/SSL vulnerabilities with CVEs and how to test for them"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Side-channel_attack",
+   "why": "Lists the classes of side-channel attack (timing, cache, power analysis, electromagnetic, acoustic, differential fault, etc.) and links to named examples"
+  }
+ ]
+}

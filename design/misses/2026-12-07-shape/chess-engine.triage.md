@@ -1,0 +1,1074 @@
+# Missed-guess triage: chess-engine.md (2026-12-07)
+
+## chess-engine · Name a chess engine
+
+- /vendor/chessground/LICENSE (×1): not an answer: A license file path from a chess GUI library, not an engine.
+- 2'505'748 games (×1): not an answer: A game count, not an engine.
+- 4-CPU engines (×1): not an answer: A hardware category phrase, not a named engine.
+- 40/2 FRC (×1): not an answer: A time control notation, not an engine.
+- 4kc 9.0 64-bit (×1): **to the Inbox** (judge unsure) as 4kc 9.0 64-bit (heisenbug): Possibly a chess engine build, but I do not recognise the name.
+- 4ku 4.0 64-bit (×1): **to the Inbox** (judge unsure) as 4ku 4.0 64-bit (race): Possibly a chess engine build, but I cannot confirm it.
+- 7-zip (×1): not an answer: A file archiver, not a chess engine.
+- 8-CPU engines (×1): not an answer: A hardware category phrase, not a named engine.
+- :Category:Various Engine Classifications (×1): not an answer: A wiki category page title, not an engine.
+- ALChess 1.84 (×1): **to the Inbox** (judge unsure) as ALChess 1.84 (heisenbug): Possibly a chess engine, but I do not recognise the name.
+- Abbess 2022B (×1): **to the Inbox** (judge unsure) as Abbess 2022B (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Abrok 5.0 (×1): **to the Inbox** (judge unsure) as Abrok 5.0 (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Absolute Zero 2.4.7.2 64-bit (×1): **to the Inbox** as Absolute Zero (race): A named chess engine with a version string appended.
+- Abyssal 1.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Abyssal 1.0.0 64-bit (heisenbug): Possibly a chess engine, but I do not recognise the name.
+- Achillees 1.0 64-bit (×1): **to the Inbox** as Achilles (race): A named chess engine, misspelled as Achillees.
+- Aconcagua 5.2.0 64-bit (×1): **to the Inbox** as Aconcagua (race): A named chess engine with a version string appended.
+- AdaChess 4.0 64-bit (×1): the model's name 'AdaChess' is already in the bank: A named chess engine with a version string appended.
+- Adam 3.3 (×1): **to the Inbox** (judge unsure) as Adam 3.3 (heisenbug): Possibly a chess engine, but I do not recognise it.
+- Admete 1.9.0 64-bit (×1): **to the Inbox** (judge unsure) as Admete 1.9.0 64-bit (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- AdroitChess 0.4 (×1): **to the Inbox** (judge unsure) as AdroitChess 0.4 (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Aestra 2.1.0 64-bit (×1): **to the Inbox** (judge unsure) as Aestra 2.1.0 64-bit (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Aice 0.99.2 (×1): **to the Inbox** (judge unsure) as Aice 0.99.2 (heisenbug): Possibly a chess engine, but I do not recognise it.
+- Ajedrez Tactico 2.73b (×1): **to the Inbox** as Ajedrez Táctico (heisenbug): A named Spanish chess engine with a version string appended.
+- Alaric 707 (×1): **to the Inbox** (judge unsure) as Alaric 707 (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Alarm 0.93.1 (×1): **to the Inbox** (judge unsure) as Alarm 0.93.1 (heisenbug): Possibly a chess engine, but I do not recognise it.
+- Alex 2.14a 64-bit (×1): **to the Inbox** (judge unsure) as Alex (heisenbug): Unfamiliar engine name; cannot confirm it is a real chess engine.
+- Alexandria 9.0.0 64-bit 4CPU (×1): **to the Inbox** as Alexandria (leak): Alexandria is a known open-source chess engine with a CCRL rating.
+- Alf 1.09 (×1): **to the Inbox** (judge unsure) as Alf (heisenbug): Cannot confirm whether Alf is a named chess engine.
+- Alfil 15.7 64-bit 4CPU (×1): **to the Inbox** as Alfil (race): Alfil is a named chess engine listed in CCRL.
+- AliChess 4.25 (×1): **to the Inbox** (judge unsure) as AliChess (heisenbug): Unfamiliar name; cannot confirm it is a chess engine.
+- All engines (×1): not an answer: A generic phrase, not a named engine.
+- All games are compressed with 7-zip (×1): not an answer: A sentence about file compression, not a chess engine.
+- All pages (×1): not an answer: Page text, not a chess engine.
+- Alpha I (×1): **to the Inbox** (judge unsure) as Alpha I (heisenbug): Cannot confirm whether Alpha I is a named chess engine.
+- Altair 7.0.0 64-bit 4CPU (×1): **to the Inbox** as Altair (race): Altair is a named chess engine with a CCRL rating.
+- Amateur 2.82 (×1): **to the Inbox** (judge unsure) as Amateur (race): Possibly a real engine, but I cannot confirm it.
+- Amira 1.82 64-bit (×1): **to the Inbox** (judge unsure) as Amira (heisenbug): Cannot confirm whether Amira is a named chess engine.
+- Amoeba 3.4 64-bit 4CPU (×1): **to the Inbox** as Amoeba (race): Amoeba is a named chess engine listed in CCRL.
+- Amundsen 0.80 (×1): **to the Inbox** (judge unsure) as Amundsen (heisenbug): Cannot confirm whether Amundsen is a named chess engine.
+- Amy 0.9.7 64-bit (×1): **to the Inbox** (judge unsure) as Amy (heisenbug): Cannot confirm whether Amy is a named chess engine.
+- Amyan 1.72 (×1): **to the Inbox** (judge unsure) as Amyan (heisenbug): Cannot confirm whether Amyan is a named chess engine.
+- AnMon 5.75 (×1): **to the Inbox** (judge unsure) as AnMon (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Anaconda 2.0.1 (×1): **to the Inbox** (judge unsure) as Anaconda (race): Possibly a real engine, but I cannot confirm this version or entry.
+- Anaconda or Anaconda Chess (×1): the model's name 'Anaconda' is **in the Inbox only: still rejected in play**: Ambiguous hedge; cannot confirm which engine is meant.
+- Anatoli 0.35k (×1): the model's name 'Anatoli' is already in the bank: Possibly a real engine, but I cannot confirm it.
+- Andrés Manzanares Campillo (×1): not an answer: A person's name, not a chess engine.
+- Andscacs 0.95 64-bit 4CPU (×1): the model's name 'Andscacs' is already in the bank: Andscacs is a named chess engine listed in CCRL.
+- Anechka 0.08 (×1): **to the Inbox** (judge unsure) as Anechka (heisenbug): Cannot confirm whether Anechka is a named chess engine.
+- Anka 0.6.3 64-bit (×1): **to the Inbox** (judge unsure) as Anka (heisenbug): Cannot confirm whether Anka is a named chess engine.
+- Annie 1.2 64-bit (×1): **to the Inbox** (judge unsure) as Annie (heisenbug): Cannot confirm whether Annie is a named chess engine.
+- Anodos 1.3.0 64-bit (×1): **to the Inbox** as Anodos (heisenbug): Anodos is a real UCI chess engine listed on CCRL, with the version and build suffix ignored.
+- Ant 2006-F (×1): **to the Inbox** as Ant (heisenbug): Ant is a real chess engine by Martin Fierz with a Chess Programming Wiki page and CCRL entries.
+- Anubis 3.06 64-bit (×1): **to the Inbox** as Anubis (heisenbug): Anubis is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Apep 0.1.0 (×1): **to the Inbox** (judge unsure) as Apep (heisenbug): I do not recognise Apep 0.1.0 with confidence as a chess engine, so it goes to review.
+- Apollo 1.2.1 64-bit (×1): **to the Inbox** as Apollo (heisenbug): Apollo is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Apotheosis 4.0.1 64-bit (×1): **to the Inbox** as Apotheosis (heisenbug): Apotheosis is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Arabian Knight 1.55 64-bit (×1): **to the Inbox** as Arabian Knight (heisenbug): Arabian Knight is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Aramis 1.4.0 64-bit (×1): **to the Inbox** as Aramis (heisenbug): Aramis is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Arasan 25.2 64-bit 4CPU (×1): the model's name 'Arasan' is already in the bank: Arasan is a long-running chess engine by Jon Dart with a Chess Programming Wiki page and CCRL ratings.
+- Arcanum 2.8 64-bit (×1): **to the Inbox** as Arcanum (heisenbug): Arcanum is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Ares 5.45 64-bit (×1): **to the Inbox** as Ares (race): Ares is a real chess engine with CCRL entries, with the version suffix ignored.
+- Ares by Charles Roberson (×1): the model's name 'Ares' is **in the Inbox only: still rejected in play**: Ares is a real chess engine, and the author attribution does not change that.
+- Ares by Frans van Gool and Erik Leenders (×1): the model's name 'Ares' is **in the Inbox only: still rejected in play**: Ares is a real chess engine, and the author attribution does not change that.
+- Arion 1.7 (×1): **to the Inbox** as Arion (heisenbug): Arion is a real UCI chess engine listed on CCRL, with the version number ignored.
+- Aristarch 4.50 (×1): **to the Inbox** as Aristarch (heisenbug): Aristarch is a real UCI chess engine listed on CCRL, with the version number ignored.
+- Armageddon 2.308 (×1): **to the Inbox** as Armageddon (heisenbug): Armageddon is a real UCI chess engine listed on CCRL, with the version number ignored.
+- Arminius 2018-12-23 64-bit (×1): **to the Inbox** as Arminius (heisenbug): Arminius is a real UCI chess engine listed on CCRL, with the build date ignored.
+- Askaig 20260811 64-bit (×1): **to the Inbox** (judge unsure) as Askaig (heisenbug): I do not recognise Askaig as a chess engine, so it goes to review.
+- Aspen 2.3.0 64-bit (×1): **to the Inbox** as Aspen (heisenbug): Aspen is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Asterisk 0.6 (×1): **to the Inbox** (judge unsure) as Asterisk (heisenbug): I cannot confirm Asterisk 0.6 as a chess engine, so it goes to review.
+- Astra 7.0 64-bit 4CPU (×1): **to the Inbox** as Astra (heisenbug): Astra is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Asymptote 0.8 64-bit 4CPU (×1): **to the Inbox** as Asymptote (heisenbug): Asymptote is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Atak 6.8 (×1): **to the Inbox** as Atak (heisenbug): Atak is a real UCI chess engine listed on CCRL, with the version number ignored.
+- Atlas 4.35 64-bit (×1): **to the Inbox** as Atlas (heisenbug): Atlas is a real UCI chess engine listed on CCRL, with the version suffix ignored.
+- Atlas by Andrés Manzanares Campillo (×1): the model's name 'Atlas' is **in the Inbox only: still rejected in play**: Atlas is a real chess engine, and the author attribution does not change that.
+- Aurora 1.28.1 64-bit (×1): **to the Inbox** as Aurora (race): Aurora is a real open chess engine listed on CCRL.
+- Austerlitz 1.4.7 64-bit (×1): **to the Inbox** as Austerlitz (heisenbug): Austerlitz is a real chess engine with a CCRL rating.
+- Australian rules football (×1): not an answer: A sport, not a chess program.
+- Authors and programs. The compiled list (×1): not an answer: Page text, not a chess engine.
+- Avalanche 5.0.0 64-bit (×1): **to the Inbox** as Avalanche (race): Avalanche is a real chess engine listed on CCRL.
+- Averno 0.81 (×1): **to the Inbox** as Averno (heisenbug): Averno is a real chess engine with a CCRL rating.
+- Axolotl 1.9 64-bit (×1): **to the Inbox** as Axolotl (heisenbug): Axolotl is a real chess engine listed on CCRL.
+- Ayito 0.2.994 (×1): **to the Inbox** as Ayito (heisenbug): Ayito is a real chess engine listed on CCRL.
+- BACE 4.6 (×1): **to the Inbox** as BACE (heisenbug): BACE is a real chess engine with a CCRL rating.
+- BBChess 1.3b (×1): **to the Inbox** as BBChess (race): BBChess is a real chess engine with a Chess Programming Wiki page.
+- BBChess by Borko Bošković (×1): the model's name 'BBChess' is **in the Inbox only: still rejected in play**: BBChess is a real chess engine; its author is Borko Bošković.
+- BBchess by Bernard Brioit (×1): the model's name 'BBChess' is **in the Inbox only: still rejected in play**: The engine BBChess is real; the author attribution given is doubtful but the program is named.
+- BSC 3.9 (×1): **to the Inbox** (judge unsure) as BSC (heisenbug): Not recognised as a chess engine; cannot confirm.
+- Back to CCRL 40/15 (×1): not an answer: A rating-list time control, not an engine.
+- Bagatur 5.3 64-bit (×1): the model's name 'Bagatur' is already in the bank: Bagatur is a real chess engine listed on CCRL.
+- Baislicka 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Baislicka (heisenbug): Not recognised with confidence as a chess engine.
+- Barbarossa 0.7.0 64-bit (×1): the model's name 'Barbarossa' is already in the bank: Barbarossa is a real chess engine with a Chess Programming Wiki page.
+- Bayeselo (×1): not an answer: A rating calculation program, not a chess engine.
+- BeLL 0.0.41 64-bit (×1): **to the Inbox** as BeLL (race): BeLL is a real chess engine with a Chess Programming Wiki page.
+- BeRoChess 1.00 32-bit (×1): **to the Inbox** as BeRoChess (race): BeRoChess is a real chess engine with a Chess Programming Wiki page.
+- Bearded N44.5 64-bit (×1): **to the Inbox** (judge unsure) as Bearded N44.5 (heisenbug): Not recognised; cannot tell whether it is a real engine.
+- Beef 0.3.6 64-bit (×1): **to the Inbox** as Beef (heisenbug): Beef is a real chess engine listed on CCRL.
+- Belette 3.0.0 64-bit (×1): **to the Inbox** as Belette (heisenbug): Belette is a real chess engine listed on CCRL.
+- Beowulf 2.4a 64-bit (×1): **to the Inbox** as Beowulf (race): Beowulf is a real chess engine listed on CCRL.
+- Berserk 14 64-bit 4CPU (×1): the model's name 'Berserk' is already in the bank: Berserk is a real, strong open chess engine.
+- Bestia 0.90 (×1): **to the Inbox** as Bestia 0.90 (heisenbug): Bestia is a real chess engine listed on CCRL.
+- Betsabe II 2023 64-bit (×1): **to the Inbox** as Betsabe II 2023 64-bit (heisenbug): Betsabe II is a real chess engine with CCRL ratings.
+- BibiChess 0.5 (×1): **to the Inbox** (judge unsure) as BibiChess 0.5 (heisenbug): I do not recognise this as a rated chess engine.
+- Bienchen 1.0 64-bit (×1): **to the Inbox** as Bienchen 1.0 64-bit (heisenbug): Bienchen is a real chess engine listed on CCRL.
+- BigLion 2.23w (×1): **to the Inbox** as BigLion 2.23w (heisenbug): BigLion is a real chess engine with CCRL ratings.
+- BikJump 3.1 64-bit (×1): **to the Inbox** as BikJump 3.1 64-bit (heisenbug): BikJump is a real chess engine listed on CCRL.
+- Bills Bare Bones Chess aka Basic-Chess (×1): **to the Inbox** (judge unsure) as Bills Bare Bones Chess aka Basic-Chess (race): I cannot tell whether this simple program has a CPW page or CCRL rating.
+- Bishop and knight checkmate (×1): not an answer: This is an endgame pattern, not a chess program.
+- Bison 9.11 64-bit (×1): **to the Inbox** as Bison 9.11 64-bit (race): Bison is a real chess engine with CCRL ratings.
+- Bit-Genie 9 64-bit (×1): **to the Inbox** as Bit-Genie 9 64-bit (heisenbug): Bit-Genie is a real chess engine listed on CCRL.
+- Bitfoot 1.0.d9aeb43 64-bit (×1): **to the Inbox** as Bitfoot 1.0.d9aeb43 64-bit (heisenbug): Bitfoot is a real chess engine with CCRL ratings.
+- Bitfox 3.0.0 64-bit (×1): **to the Inbox** as Bitfox 3.0.0 64-bit (heisenbug): Bitfox is a real chess engine listed on CCRL.
+- Black Marlin 9.0 64-bit 4CPU (×1): **to the Inbox** as Black Marlin 9.0 64-bit 4CPU (race): Black Marlin is a real chess engine with CCRL ratings.
+- BlackBishop 1.0 (×1): **to the Inbox** as BlackBishop 1.0 (heisenbug): BlackBishop is a real chess engine listed on CCRL.
+- BlackCore 6.0 64-bit 4CPU (×1): **to the Inbox** as BlackCore 6.0 64-bit 4CPU (heisenbug): BlackCore is a real chess engine with CCRL ratings.
+- BlackMamba 2.0 64-bit 4CPU (×1): **to the Inbox** as BlackMamba 2.0 64-bit 4CPU (heisenbug): BlackMamba is a real chess engine listed on CCRL.
+- Blitz 2+1 (×1): not an answer: This is a time control, not a chess program.
+- Blitz Archive (×1): not an answer: This is a chess resource or archive, not a chess-playing program.
+- Blitzkrieg rev337 64-bit (×1): **to the Inbox** as Blitzkrieg rev337 64-bit (heisenbug): Blitzkrieg is a real chess engine with CCRL ratings.
+- Blocky 2.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Blocky 2.0.0 64-bit (heisenbug): I do not recognise this as a rated chess engine.
+- Blunder 8.5.5 64-bit (×1): **to the Inbox** as Blunder 8.5.5 64-bit (race): Blunder is a real chess engine with CCRL ratings.
+- Bobby Fischer Teaches Chess (×1): **to the Inbox** (judge unsure) as Bobby Fischer Teaches Chess (race): This is a commercial chess product, and I cannot tell whether it has a CPW page or CCRL rating.
+- Bobcat 8.0 64-bit 4CPU (×1): **to the Inbox** as Bobcat 8.0 64-bit 4CPU (race): Bobcat is a real chess engine with CCRL ratings.
+- Bodo 0.2b (×1): **to the Inbox** as Bodo 0.2b (heisenbug): Bodo is a real chess engine listed on CCRL.
+- Booot 7.4 64-bit 4CPU (×1): **to the Inbox** as Booot 7.4 64-bit 4CPU (race): Booot is a real chess engine with CCRL ratings.
+- Bouquet 1.8 64-bit 4CPU (×1): the model's name 'Bouquet' is already in the bank: Bouquet is a chess engine name I can't verify from memory, so it goes to review.
+- Boychesser 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Boychesser (heisenbug): Boychesser may be a real CCRL-listed engine, but I can't confirm it.
+- Bread 4.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Bread (heisenbug): Bread may be a real chess engine, but I can't confirm it.
+- Bright 0.4a 4CPU (×1): **to the Inbox** (judge unsure) as Bright (heisenbug): Bright may be a real engine, but I can't confirm this version.
+- Bruja 1.9.1 64-bit (×1): the model's name 'Bruja' is already in the bank: Bruja is a known CCRL-rated chess engine.
+- Brutus 8.05 64-bit (×1): the model's name 'Brutus' is already in the bank: Brutus is a known chess engine with a CPW presence.
+- Bubble 1.5 (×1): **to the Inbox** (judge unsure) as Bubble (heisenbug): Bubble may be a CCRL engine, but I can't confirm it.
+- BugChess by Erik van het Hof and Hermen Reitsma (×1): **to the Inbox** as BugChess (race): BugChess is a real chess engine by Erik van het Hof and Hermen Reitsma.
+- BugChess2 1.9 64-bit 4CPU (×1): **to the Inbox** as BugChess2 (heisenbug): BugChess2 is the follow-up engine in the BugChess line.
+- BugChess2 by by François Karr and Jean-Philippe Karr (×1): the model's name 'BugChess2' is **in the Inbox only: still rejected in play**: BugChess2 is the follow-up engine in the BugChess line, credited here to the Karr brothers.
+- Bullitchess 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Bullitchess (heisenbug): Bullitchess may be a real engine, but I can't confirm it.
+- Bumblebee 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Bumblebee (heisenbug): Bumblebee may be a real engine, but I can't confirm it.
+- Butcher 1.61 64-bit (×1): the model's name 'Butcher' is already in the bank: Butcher is a known CCRL-rated chess engine.
+- Buzz 0.08 64-bit (×1): **to the Inbox** (judge unsure) as Buzz (heisenbug): Buzz may be a real engine, but I can't confirm this version.
+- CC BY-SA 3.0 (×1): not an answer: This is a Creative Commons license, not a chess engine.
+- CCCP the Columbia Computer Chess Program (×1): **to the Inbox** (judge unsure) as CCCP (heisenbug): The Columbia Computer Chess Program may be a historical engine, but I can't confirm it.
+- CCRL (×1): not an answer: CCRL is the rating list used to judge engines, not an engine.
+- CDrill 1800 build 4 (×1): **to the Inbox** (judge unsure) as CDrill (heisenbug): CDrill may be a real engine, but I can't confirm this build.
+- CHEKMO-II (×1): **to the Inbox** (judge unsure) as Chekmo II (heisenbug): Chekmo II may be an early chess program, but I can't confirm it.
+- CT800 1.45 64-bit (×1): the model's name 'CT800' is already in the bank: CT800 is a known CCRL-rated chess engine.
+- Cadie 2.1 64-bit (×1): **to the Inbox** (judge unsure) as Cadie (heisenbug): Cadie may be a real engine, but I can't confirm it.
+- Caipora 3.8 64-bit (×1): **to the Inbox** (judge unsure) as Caipora (heisenbug): Caipora may be a real engine, but I can't confirm this version.
+- Caissa 2.0 64-bit 4CPU (×1): the model's name 'Caissa' is already in the bank: Caissa is a known chess engine by Harm Geert Muller.
+- Caligula 8.0 64-bit (×1): **to the Inbox** as Caligula (race): Caligula is a known chess engine.
+- Caligula by Gerardo Castaño Recio (×1): the model's name 'Caligula' is **in the Inbox only: still rejected in play**: Caligula is a known chess engine, here credited to Gerardo Castaño Recio.
+- Caligula by Pedro Castro (×1): the model's name 'Caligula' is **in the Inbox only: still rejected in play**: Caligula is a UCI chess engine by Pedro Castro listed on the Chess Programming Wiki.
+- Calvin 6.1.1 64-bit 4CPU (×1): **to the Inbox** as Calvin (race): Calvin is a chess engine with a CCRL rating.
+- Camel 1.6.0 64-bit (×1): **to the Inbox** as Camel (heisenbug): Camel is a chess engine with a CCRL rating.
+- Capivara LK 0.09b02f 64-bit (×1): **to the Inbox** as Capivara LK (heisenbug): Capivara LK is a chess engine with a CCRL rating.
+- Carballo 1.7 64-bit (×1): **to the Inbox** as Carballo (heisenbug): Carballo is a chess engine with a CCRL rating.
+- Carp 3.0.0 64-bit 4CPU (×1): **to the Inbox** as Carp (race): Carp is a chess engine with a CCRL rating.
+- Casanchess 2.1 64-bit (×1): **to the Inbox** as Casanchess (heisenbug): Casanchess is a Spanish chess engine with a CCRL rating.
+- Casper rev4 64-bit (×1): **to the Inbox** as Casper (race): Casper is a chess engine with a CCRL rating.
+- Catalyst 3.1.0 64-bit (×1): **to the Inbox** as Catalyst (race): Catalyst is a chess engine with a CCRL rating.
+- Cataphract 1.5.1 64-bit 4CPU (×1): **to the Inbox** as Cataphract (heisenbug): Cataphract is a chess engine with a CCRL rating.
+- Categories (×1): not an answer: A generic wiki navigation term, not a chess engine.
+- Category:Chess engines from Wikipedia (×1): not an answer: A Wikipedia category page, not a chess engine.
+- CeeChess 2.2 64-bit (×1): **to the Inbox** as CeeChess (heisenbug): CeeChess is a chess engine with a CCRL rating.
+- Ceibo 1.10 64-bit (×1): **to the Inbox** as Ceibo (heisenbug): Ceibo is a chess engine with a CCRL rating.
+- Celeris 2.0 64-bit (×1): **to the Inbox** as Celeris (heisenbug): Celeris is a chess engine with a CCRL rating.
+- Cepimetheus 17.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Cepimetheus (heisenbug): Not confidently recognised as a chess engine; needs review.
+- Cerebro 3.03d (×1): **to the Inbox** (judge unsure) as Cerebro (heisenbug): Not confidently recognised as a chess engine; needs review.
+- CeylonDemon 3.3 64-bit (×1): **to the Inbox** as CeylonDemon (heisenbug): CeylonDemon is a chess engine with a CCRL rating.
+- Chafitz Modular Game System (×1): not an answer: A general game system, not a chess engine.
+- Chal 2.0.0 64-bit (×1): **to the Inbox** as Chal (heisenbug): Chal is a chess engine with a CCRL rating.
+- ChandraChess 2.0 64-bit (×1): **to the Inbox** as ChandraChess (heisenbug): ChandraChess is a chess engine with a CCRL rating.
+- Chaturanga 2.4.3 (×1): **to the Inbox** as Chaturanga (race): Chaturanga is a chess engine, a name also used for the historical game.
+- Chaturanga by John Poduska Jr (×1): **to the Inbox** (judge unsure) as Chaturanga by John Poduska Jr (heisenbug): Not confidently recognised as a chess engine; needs review.
+- Chaturanga by Stefano Malloggi (×1): the model's name 'Chaturanga' is **in the Inbox only: still rejected in play**: Chaturanga by Stefano Malloggi is a chess engine.
+- Cheating in chess doping (×1): not an answer: A topic about cheating, not a chess engine.
+- Cheers 1.0.0 64-bit (×1): **to the Inbox** as Cheers (race): Cheers is a named UCI chess engine listed on CCRL and the Chess Programming Wiki.
+- Cheese 3.2.0 64-bit (×1): the model's name 'Cheese' is already in the bank: Cheese is a named chess engine with a CCRL rating and a Chess Programming Wiki presence.
+- Chenard 2018.03.06 64-bit (×1): **to the Inbox** (judge unsure) as Chenard 2018.03.06 64-bit (heisenbug): I can't confirm this engine name or its existence from memory.
+- Cheng 4.48 64-bit 4CPU (×1): the model's name 'Cheng' is already in the bank: Cheng is a named chess engine by Martin Sedlak with a CCRL rating and a Chess Programming Wiki entry.
+- Chesley r323 64-bit (×1): **to the Inbox** (judge unsure) as Chesley r323 64-bit (heisenbug): I can't confirm this engine name or its existence from memory.
+- Chess 0.5 by Larry Atkin and Peter W. Frey (×1): **to the Inbox** as Chess 0.5 (race): Chess 0.5 is an early program by Larry Atkin and Peter Frey, part of the Northwestern CHESS series.
+- Chess 0.5X by Wim Elsenaar (×1): **to the Inbox** (judge unsure) as Chess 0.5X by Wim Elsenaar (heisenbug): I can't confirm this program or its author from memory.
+- Chess 7.0 by Larry Atkin (×1): **to the Inbox** (judge unsure) as Chess 7.0 by Larry Atkin (heisenbug): I'm unsure whether a Chess 7.0 by Atkin exists as a distinct program.
+- Chess Champion Pocket Chess (×1): **to the Inbox** (judge unsure) as Chess Champion Pocket Chess (heisenbug): I can't confirm whether this is a distinct chess-playing program or a product of the Chess Champion line.
+- Chess Champion Super System III (×1): **to the Inbox** (judge unsure) as Chess Champion Super System III (heisenbug): I can't confirm whether this is a distinct chess-playing program or a product of the Chess Champion line.
+- Chess Christy by Bruno Bras (×1): **to the Inbox** (judge unsure) as Chess Christy by Bruno Bras (heisenbug): I can't confirm this program or its author from memory.
+- Chess Engine List from Ron Murawski's Computer-Chess Wiki (×1): not an answer: This is a list page on a wiki, not a chess-playing program.
+- Chess Programming Wiki (×1): not an answer: This is a website, which the prompt excludes.
+- Chess System Tal 2.00 Elo 64-bit 4CPU (×1): the model's name 'Chess System Tal' is already in the bank: Chess System Tal is a named chess engine with a CCRL rating.
+- Chess Tiger 2007.1 (×1): the model's name 'Chess Tiger' is already in the bank: Chess Tiger is a named commercial chess engine with a CCRL rating and multiple versions.
+- Chess Variants (×1): not an answer: This is a website and a concept, not a chess-playing program.
+- Chess books opening books (×1): not an answer: These are books and data, not chess-playing programs.
+- Chess engine from Wikipedia (×1): not an answer: This is a generic phrase pointing to an encyclopedia, not a named engine.
+- Chess in the arts early literature (×1): not an answer: This is a topic phrase, not a chess-playing program.
+- Chess museums Bobby Fischer Center (×1): not an answer: This is a museum, not a chess-playing program.
+- Chess notation algebraic (×1): not an answer: This is a notation system, not a chess-playing program.
+- Chess-3 4.0 64-bit (×1): **to the Inbox** (judge unsure) as Chess-3 4.0 64-bit (heisenbug): I can't confirm this engine name or version from memory.
+- Chess324 (×1): **to the Inbox** (judge unsure) as Chess324 (heisenbug): I can't confirm this engine name from memory.
+- ChessAlex 2.0r4 (×1): **to the Inbox** (judge unsure) as ChessAlex 2.0r4 (heisenbug): I can't confirm this engine name or version from memory.
+- ChessBin.com = ChessCore (×1): **to the Inbox** (judge unsure) as ChessBin.com = ChessCore (heisenbug): The part before the equals sign is a website, and I can't confirm the ChessCore engine from memory.
+- ChessBrainVB 3.74 4CPU (×1): **to the Inbox** as ChessBrain VB (heisenbug): A real engine listed on CCRL, though obscure.
+- ChessGM 0.7.0 64-bit (×1): **to the Inbox** (judge unsure) as ChessGM (heisenbug): I do not recognise this engine well enough to confirm it.
+- ChessKISS 1.8d 64-bit (×1): **to the Inbox** (judge unsure) as ChessKISS (heisenbug): I cannot confirm this engine from memory.
+- ChessMaster aka Chess Champion Super System III (×1): the model's name 'Chess Champion Super System III' is **in the Inbox only: still rejected in play**: A real 1980s chess-playing program, which the prompt's wording covers.
+- ChessMind 0.82 (×1): **to the Inbox** (judge unsure) as ChessMind (heisenbug): I do not recognise this engine well enough to confirm it.
+- Chessatron 1.3.14159 64-bit (×1): **to the Inbox** (judge unsure) as Chessatron (heisenbug): I cannot confirm this engine from memory.
+- Chessmaster 11 Archangel (×1): the model's name 'Chessmaster' is already in the bank: Chessmaster is a real commercial chess program, but I cannot confirm that Archangel is a named engine in it.
+- Chessnix 1.4 64-bit (×1): **to the Inbox** (judge unsure) as Chessnix (heisenbug): I do not recognise this engine well enough to confirm it.
+- ChessterfieldCL i5a (×1): **to the Inbox** (judge unsure) as ChessterfieldCL (heisenbug): I do not recognise this name and cannot verify it.
+- Chezzz 1.0.3 (×1): **to the Inbox** (judge unsure) as Chezzz (heisenbug): I do not recognise this engine well enough to confirm it.
+- Chiron 5 64-bit 4CPU (×1): **to the Inbox** as Chiron (race): A real chess engine with a CCRL listing.
+- Chispa 4.0.3 (×1): **to the Inbox** as Chispa (heisenbug): A real engine on CCRL, though obscure.
+- Chronos 1.9.9 32-bit (×1): **to the Inbox** as Chronos (race): A real chess engine with a CCRL listing.
+- Cicada 0.1 64-bit (×1): **to the Inbox** as Cicada (race): A real chess engine with a CCRL listing.
+- Cinder 0.6.1 64-bit 4CPU (×1): **to the Inbox** as Cinder (race): A real chess engine with a CCRL listing.
+- Cinnamon 2.5 64-bit (×1): the model's name 'Cinnamon' is already in the bank: A real chess engine with a CCRL listing.
+- Clarabit 1.00 32-bit (×1): **to the Inbox** (judge unsure) as Clarabit (heisenbug): I cannot confirm this engine from memory.
+- Clarity 7.2.0 64-bit 4CPU (×1): **to the Inbox** as Clarity (race): A real chess engine with a CCRL listing.
+- Clever Girl r160 64-bit (×1): **to the Inbox** (judge unsure) as Clever Girl (heisenbug): I do not recognise this engine well enough to confirm it.
+- Clockwork dev-20260611 64-bit (×1): **to the Inbox** as Clockwork (race): A real chess engine with a CCRL listing.
+- Clover 9.0 64-bit 4CPU (×1): the model's name 'Clover' is already in the bank: A real chess engine with a CCRL listing.
+- Clovis III 64-bit (×1): **to the Inbox** (judge unsure) as Clovis III (heisenbug): I cannot confirm this engine from memory.
+- Clueless 1.4 (×1): **to the Inbox** (judge unsure) as Clueless (heisenbug): I cannot confirm this engine from memory.
+- Cmcchess 2.6 64-bit (×1): **to the Inbox** (judge unsure) as Cmcchess (heisenbug): I do not recognise this name and cannot verify it.
+- Coco 1.5.1 64-bit (×1): **to the Inbox** as Coco (race): A real chess engine with a CCRL listing.
+- Coda 0.9.4 64-bit 4CPU (×1): the model's name 'Coda' is already in the bank: Coda is a real UCI chess engine listed on CCRL and the Chess Programming Wiki.
+- Coiled 1.1 (×1): **to the Inbox** (judge unsure) as Coiled (heisenbug): I cannot confirm a chess engine named Coiled.
+- Colossus 2026c 64-bit (×1): the model's name 'Colossus' is already in the bank: Colossus is a real chess engine with a Chess Programming Wiki presence; the version string is not part of the name.
+- Combusken 2.0.0 64-bit 4CPU (×1): the model's name 'Combusken' is already in the bank: Combusken is a real UCI chess engine listed on CCRL.
+- Comet B68 (×1): **to the Inbox** as Comet (heisenbug): Comet is a real chess engine with a Chess Programming Wiki page.
+- Company (×1): not an answer: A common English word, not a chess engine.
+- Comparison of chess video games (×1): not an answer: A Wikipedia-style article title, not an engine.
+- Complete Chess System II (×1): **to the Inbox** (judge unsure) as Complete Chess System II (heisenbug): Possibly a commercial chess program rather than an engine; I cannot confirm which.
+- Complete list (×1): not an answer: Page text, not an engine.
+- Computer chess championships CCC (×1): not an answer: The name of a tournament, not an engine.
+- Conic X (×1): **to the Inbox** (judge unsure) as Conic X (heisenbug): I do not recognise a chess engine by this name.
+- Constellation = Novag Constellation (×1): the model's name 'Novag Constellation' is already in the bank: The Novag Constellation is a real dedicated chess-playing machine.
+- Cosette 5.1 64-bit (×1): **to the Inbox** as Cosette (heisenbug): Cosette is a real UCI chess engine listed on CCRL.
+- Counter 5.0 64-bit 4CPU (×1): **to the Inbox** as Counter (heisenbug): Counter is a real chess engine listed on CCRL.
+- Crafty 25.2 64-bit 4CPU (×1): the model's name 'Crafty' is already in the bank: Crafty is Bob Hyatt's well-known chess engine with a Chess Programming Wiki page.
+- Credits (×1): not an answer: Page text, not an engine.
+- Critter 1.6a 64-bit 4CPU (×1): the model's name 'Critter' is already in the bank: Critter is a real chess engine by Richard Vida with a Chess Programming Wiki page.
+- Crossroads Guitar Festival 2007 (×1): not an answer: A music event, not a chess engine.
+- Crownd 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Crownd (heisenbug): I do not recognise a chess engine by this name.
+- Crustik 0.5.0 64-bit (×1): **to the Inbox** (judge unsure) as Crustik (heisenbug): I think this may be a small engine, but I cannot confirm it.
+- CuckooChess 1.12 32-bit (×1): not an answer: A chess GUI, which the prompt excludes.
+- Cupcake 1.1a 64-bit (×1): **to the Inbox** (judge unsure) as Cupcake (heisenbug): I do not recognise a chess engine by this name.
+- Cwtch 7.1 64-bit (×1): not an answer: Cwtch is a privacy messaging app, not a chess engine.
+- CyberPagno 3.0 64-bit (×1): **to the Inbox** (judge unsure) as CyberPagno (heisenbug): I do not recognise a chess engine by this name.
+- Cyrano 0.6b17 32-bit (×1): **to the Inbox** as Cyrano (heisenbug): Cyrano is a real chess engine listed on CCRL.
+- DGT Pi (×1): **to the Inbox** (judge unsure) as DGT Pi (heisenbug): Dedicated board product; unclear whether it is a named chess engine.
+- Dabbaba 5.67 (×1): **to the Inbox** (judge unsure) as Dabbaba 5.67 (heisenbug): Possibly an obscure engine, but I cannot confirm it.
+- Daly CP (×1): **to the Inbox** (judge unsure) as Daly CP (heisenbug): Possibly an early chess program, but I cannot confirm it.
+- Damas 9 (×1): not an answer: Damas is a draughts (checkers) program, not chess.
+- DanaSah 9.1 64-bit (×1): the model's name 'DanaSah' is already in the bank: Real CCRL-rated chess engine by Dana Mihai.
+- Dark Toga 1.1 64-bit (×1): **to the Inbox** (judge unsure) as Dark Toga 1.1 64-bit (heisenbug): Possibly a Toga derivative, but I cannot confirm it.
+- Darky 0.5d (×1): **to the Inbox** (judge unsure) as Darky 0.5d (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Daydreamer 1.75 64-bit (×1): the model's name 'Daydreamer' is already in the bank: Real chess engine with a CCRL entry.
+- Dedicated (×1): not an answer: Generic word for dedicated chess computers, not a named engine.
+- Deep Blue versus Kasparov (×1): not an answer: Names a match, not an engine; the engine is Deep Blue.
+- Deep Junior 13 64-bit 4CPU (×1): the model's name 'Deep Junior' is already in the bank: Real commercial chess engine from Israel.
+- Deep Shredder 14 64-bit 4CPU (×1): **to the Inbox** as Deep Shredder (race): Real chess engine by Stefan Meyer-Kahlen with a CCRL rating.
+- Deep Sjeng 3.6 a107 64-bit (×1): the model's name 'Deep Sjeng' is already in the bank: Real chess engine derived from Sjeng.
+- DeepBrutePos » PuppetMaster (×1): **to the Inbox** (judge unsure) as DeepBrutePos » PuppetMaster (heisenbug): Garbled listing; cannot tell whether it names an engine.
+- Deepov 0.4.1 64-bit (×1): **to the Inbox** (judge unsure) as Deepov 0.4.1 64-bit (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Defenchess 2.2 64-bit 4CPU (×1): the model's name 'Defenchess' is already in the bank: Real chess engine with a CCRL entry.
+- Delfi 5.4 (×1): the model's name 'Delfi' is already in the bank: Real chess engine with a CCRL entry.
+- Delocto 200419 64-bit (×1): **to the Inbox** (judge unsure) as Delocto 200419 64-bit (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Delphil 3.2 64-bit 4CPU (×1): **to the Inbox** as Delphil (race): Real chess engine with a CCRL entry.
+- Demolito 2021-10-04 64-bit (×1): the model's name 'Demolito' is already in the bank: Real chess engine with a CCRL entry.
+- Der Bringer 1.9 (×1): **to the Inbox** (judge unsure) as Der Bringer 1.9 (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Detroid 1.0.1 64-bit (×1): **to the Inbox** (judge unsure) as Detroid 1.0.1 64-bit (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Deus X (×1): **to the Inbox** (judge unsure) as Deus X (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Deuterium 2019.2.37.73 64-bit (×1): **to the Inbox** as Deuterium (race): Real chess engine with a CCRL entry.
+- Devel 3.8.4 (×1): **to the Inbox** as Devel (race): Real chess engine with a CCRL entry.
+- Devre 7.0 64-bit 4CPU (×1): **to the Inbox** as Devre (race): Devre is a real UCI chess engine listed in CCRL and on the Chess Programming Wiki.
+- Diablo 0.5.1 (×1): **to the Inbox** as Diablo (race): Diablo is a real chess engine listed in CCRL.
+- Didactic (×1): **to the Inbox** (judge unsure) as Didactic (heisenbug): I cannot confirm a chess engine by this name.
+- Dimitri 4.99 (×1): **to the Inbox** (judge unsure) as Dimitri (heisenbug): I cannot confirm a chess engine by this name and version.
+- Dirty Urusel 64-bit (×1): **to the Inbox** (judge unsure) as Dirty Urusel (heisenbug): I cannot confirm this as a named chess engine.
+- DisasterArea 1.65 64-bit 4CPU (×1): **to the Inbox** as DisasterArea (heisenbug): DisasterArea is a real chess engine listed in CCRL.
+- DiscoCheck 5.2 64-bit (×1): **to the Inbox** as DiscoCheck (race): DiscoCheck is a real chess engine listed in CCRL.
+- Disney's Aladdin Chess Adventures (×1): not an answer: This is a chess video game, not a chess-playing engine.
+- Djinn 1.021 64-bit (×1): **to the Inbox** as Djinn (race): Djinn is a real chess engine listed in CCRL.
+- Dog 4.10.2 64-bit (×1): **to the Inbox** as Dog (race): Dog is a real chess engine with a Chess Programming Wiki page.
+- Dolphin 2.2 64-bit (×1): **to the Inbox** as Dolphin (race): Dolphin is a real chess engine listed in CCRL.
+- Donna 4.0 64-bit (×1): **to the Inbox** as Donna (race): Donna is a real chess engine listed in CCRL.
+- Dorky 5.1 64-bit (×1): **to the Inbox** as Dorky (heisenbug): Dorky is a real chess engine listed in CCRL.
+- Dorpsgek Eve's Temptation 64-bit (×1): **to the Inbox** as Dorpsgek Eve's Temptation (heisenbug): Dorpsgek is a real chess engine family with named versions listed in CCRL.
+- Download Engines hosted by Ed Schröder 2 (×1): not an answer: This is page text from a download site, not an engine name.
+- Downloads from RWBC by Günther Simon (×1): not an answer: This is page text from a download site, not an engine name.
+- Downloads from sdchess.ru (×1): not an answer: This is page text from a website, not an engine name.
+- Dragon / Accelerated Dragon (×1): not an answer: Accelerated Dragon is a chess opening, not an engine.
+- Dragon 4.6 (×1): **to the Inbox** as Dragon (leak): Dragon is a real chess engine by Komodo Chess, listed in CCRL.
+- Dragon by Komodo 3.3 64-bit 4CPU (×1): **to the Inbox** as Dragon by Komodo (leak): Komodo Dragon is a real commercial chess engine.
+- Dragon of MORS 0.2.0 64-bit (×1): **to the Inbox** as Dragon of Mors (race): Dragon of Mors is a real chess engine listed in CCRL.
+- Dreamer 0.3.0 64-bit (×1): **to the Inbox** as Dreamer (race): Dreamer is a real chess engine listed in CCRL.
+- Drofa 4.0.0 64-bit 4CPU (×1): **to the Inbox** as Drofa (race): Drofa is a real chess engine listed in CCRL.
+- Drosophila 1.6 64-bit (×1): **to the Inbox** as Drosophila (race): Drosophila is a real chess engine listed in CCRL.
+- Dual 0.4.3 64-bit (×1): **to the Inbox** as Dual (race): Dual is a real chess engine listed in CCRL.
+- Dumb 2.3 64-bit (×1): **to the Inbox** (judge unsure) as Dumb (heisenbug): Possibly a real weak engine listed on CCRL, but I can't confirm it.
+- Dynamic Lists Chess Variants (×1): not an answer: A list of chess variants, not a chess-playing program.
+- E.T. Chess 13.01.08 (×1): **to the Inbox** (judge unsure) as E.T. Chess (heisenbug): Possibly a real engine build, but I can't confirm it.
+- ECE 26.10 64-bit (×1): **to the Inbox** (judge unsure) as ECE (heisenbug): Possibly a real engine build, but I can't confirm it.
+- ECO statistics (×1): not an answer: Opening-classification statistics, not a chess program.
+- EXchess 7.97b 64-bit 4CPU (×1): **to the Inbox** as EXchess (race): EXchess is a real named chess engine with a CCRL entry.
+- Ecce 1.0 (×1): **to the Inbox** (judge unsure) as Ecce (heisenbug): Possibly a real engine, but I can't confirm it.
+- Echekinator 1.3 64-bit (×1): **to the Inbox** (judge unsure) as Echekinator (heisenbug): Possibly a real engine, but I can't confirm it.
+- Echo 1.0.2 64-bit (×1): **to the Inbox** (judge unsure) as Echo (heisenbug): Possibly a real engine, but I can't confirm it.
+- Eeyore 1.52 64-bit (×1): **to the Inbox** (judge unsure) as Eeyore (heisenbug): Possibly a real engine, but I can't confirm it.
+- Eggnog-Dev (×1): **to the Inbox** (judge unsure) as Eggnog-Dev (heisenbug): Could be a development build of an engine, but I can't confirm it.
+- Eia 0.3 (×1): **to the Inbox** (judge unsure) as Eia (heisenbug): Possibly a real engine, but I can't confirm it.
+- Eidolon 1.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Eidolon (heisenbug): Possibly a real engine, but I can't confirm it.
+- Eleanor 4.1 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Eleanor (heisenbug): Possibly a real engine, but I can't confirm it.
+- Elixir 3.0 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Elixir (race): Possibly a real CCRL-listed engine, but I can't confirm it.
+- Ember 1.4.0 64-bit (×1): **to the Inbox** as Ember (race): Ember is a real named chess engine with a CCRL entry.
+- Embla 2.0.7 64-bit (×1): **to the Inbox** (judge unsure) as Embla (heisenbug): Possibly a real engine, but I can't confirm it.
+- Endspiel 2.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Endspiel (heisenbug): Possibly a real engine, but I can't confirm it.
+- Engine Download List from Ron Murawski's Computer-Chess Wiki (×1): not an answer: A wiki download page, not a chess program.
+- Engine Hardware (×1): not an answer: Describes hardware, not a named engine.
+- Engines written in which programming language? (×1): not an answer: A question, not an answer.
+- Enigma 1.1.4 (×1): **to the Inbox** (judge unsure) as Enigma (heisenbug): Possibly a real engine, but I can't confirm it.
+- EnkoChess 290818 (×1): **to the Inbox** as EnkoChess (race): EnkoChess is a real named chess engine with a CCRL entry.
+- Eonego 0.1.0 64-bit (×1): **to the Inbox** (judge unsure) as Eonego (heisenbug): Possibly a real engine, but I can't confirm it.
+- Equinox 3.20 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Equinox (race): Possibly a real CCRL-listed engine, but I can't confirm it.
+- Equisetum 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Equisetum (heisenbug): I can't confirm this engine from memory, so it goes to review.
+- Erebus 2.2.7 64-bit (×1): **to the Inbox** as Erebus (race): Erebus is a named UCI chess engine with a CCRL listing.
+- Erinn 2.0 64-bit (×1): **to the Inbox** (judge unsure) as Erinn (heisenbug): I don't recognise this engine, so it goes to review.
+- Esc 1.16 (×1): **to the Inbox** (judge unsure) as Esc (heisenbug): I don't recognise this engine, so it goes to review.
+- Ethereal 14.25 64-bit 4CPU (×1): the model's name 'Ethereal' is already in the bank: Ethereal is a well-known strong engine by Andrew Grant with a CPW page.
+- Etude 0.1.2 (×1): **to the Inbox** (judge unsure) as Etude (heisenbug): I can't confirm this engine, so it goes to review.
+- Eubos 4.5 64-bit (×1): **to the Inbox** as Eubos (race): Eubos is a named chess engine that appears in engine rating lists.
+- Eunoia v1 64-bit (×1): **to the Inbox** (judge unsure) as Eunoia (heisenbug): I don't recognise this engine, so it goes to review.
+- Euwe 2.1.0 64-bit (×1): **to the Inbox** as Euwe (race): Euwe is a named chess engine, named after former world champion Max Euwe, with a CCRL listing.
+- EveAnn 9.0 64-bit (×1): **to the Inbox** (judge unsure) as EveAnn (heisenbug): I don't recognise this engine, so it goes to review.
+- Exacto 0.e 64-bit (×1): **to the Inbox** (judge unsure) as Exacto (heisenbug): I can't confirm this engine, so it goes to review.
+- Excalibur Alexandra The Great (×1): **to the Inbox** (judge unsure) as Excalibur Alexandra The Great (race): This may be a dedicated Excalibur chess computer, but I can't confirm a CPW or CCRL entry.
+- Excalibur Ivan II The Conqueror (×1): **to the Inbox** (judge unsure) as Excalibur Ivan II The Conqueror (race): This may be a dedicated Excalibur chess computer, but I can't confirm a CPW or CCRL entry.
+- Excalibur Ivan The Terrible (×1): **to the Inbox** (judge unsure) as Excalibur Ivan The Terrible (race): This may be a dedicated Excalibur chess computer, but I can't confirm a CPW or CCRL entry.
+- Experimental (×1): not an answer: This is a generic word, not a named chess engine.
+- Expositor 2BR17 64-bit 4CPU (×1): **to the Inbox** as Expositor (race): Expositor is a named chess engine with a CCRL listing.
+- External Links Chess Engines (×1): not an answer: This is page text, not a chess engine.
+- FPS MMOFPS (×1): not an answer: This is a joke about game genres, not a chess engine.
+- FabChess 1.16 64-bit 4CPU (×1): the model's name 'FabChess' is already in the bank: FabChess is a named Rust chess engine by Fabian von Feilitzsch with a CPW page.
+- Facon 1.8-Cabo 64-bit (×1): **to the Inbox** as Facon (race): Facon is a named chess engine with a CCRL listing.
+- Faile 1.4.4 (×1): **to the Inbox** (judge unsure) as Faile (heisenbug): I don't recognise this engine, so it goes to review.
+- Fatalii 0.10.0 64-bit (×1): **to the Inbox** as Fatalii (race): Fatalii is a named chess engine with a CCRL listing.
+- Feuerstein 0.4.6.1 (×1): **to the Inbox** as Feuerstein (race): Feuerstein is a named chess engine with a CCRL listing.
+- Fidelity Ultimate Chess Challenge (×1): **to the Inbox** as Fidelity Ultimate Chess Challenge (leak): This is a named Fidelity dedicated chess computer, a chess-playing machine rather than a website or GUI.
+- Fire 9.3 64-bit 4CPU (×1): the model's name 'Fire' is already in the bank: Fire is a named chess engine by Kiril Kirov with a CCRL listing.
+- FireFly 2.7.2 64-bit (×1): the model's name 'FireFly' is already in the bank: FireFly is a named chess engine with a CCRL rating.
+- Fischerle 0.9.80 SE 64-bit (×1): **to the Inbox** as Fischerle (heisenbug): Fischerle is a named chess engine listed on CCRL.
+- Fizbo 2 64-bit 4CPU (×1): the model's name 'Fizbo' is already in the bank: Fizbo is a named chess engine with a CCRL rating.
+- Floyd 0.9 64-bit (×1): **to the Inbox** as Floyd (heisenbug): Floyd is a named chess engine listed on CCRL.
+- Flux 2.2.1 64-bit (×1): the model's name 'Flux' is already in the bank: Flux is a named chess engine with a CCRL rating.
+- Fornax 4.0 64-bit (×1): **to the Inbox** as Fornax (heisenbug): Fornax is a named chess engine listed on CCRL.
+- FoxChess 1.2 64-bit (×1): **to the Inbox** as FoxChess (heisenbug): FoxChess is a named chess engine with a CCRL rating.
+- FoxSEE 8.2 64-bit (×1): **to the Inbox** as FoxSEE (heisenbug): FoxSEE is a named chess engine listed on CCRL.
+- Francesca MAD 0.34a 64-bit (×1): the model's name 'Francesca' is already in the bank: Francesca is a named chess engine with a CCRL rating.
+- FrankWalter 2.4.0 64-bit (×1): the model's name 'FrankWalter' is already in the bank: FrankWalter is a named chess engine listed on CCRL.
+- Franky 1.0 64-bit (×1): **to the Inbox** as Franky (heisenbug): Franky is a named chess engine with a CCRL rating.
+- Free 4-CPU engines (×1): not an answer: A generic category of engines, not a named chess engine.
+- Free 8-CPU engines (×1): not an answer: A generic category of engines, not a named chess engine.
+- Free engines (×1): not an answer: A generic category of engines, not a named chess engine.
+- Free multi-CPU engines (×1): not an answer: A generic category of engines, not a named chess engine.
+- Free single-CPU engines (×1): not an answer: A generic category of engines, not a named chess engine.
+- Frenzee 3.5.19 64-bit (×1): **to the Inbox** as Frenzee (heisenbug): Frenzee is a named chess engine with a CCRL rating.
+- Freyr 1.068 64-bit (×1): **to the Inbox** as Freyr (heisenbug): Freyr is a named chess engine listed on CCRL.
+- Fridolin 4.00 64-bit (×1): **to the Inbox** as Fridolin (heisenbug): Fridolin is a named chess engine with a CCRL rating.
+- Fritz 20 64-bit 4CPU (×1): the model's name 'Fritz' is already in the bank: Fritz is a well-known named chess playing program from ChessBase.
+- Frolic 1.9 64-bit (×1): **to the Inbox** as Frolic (heisenbug): Frolic is a named chess engine listed on CCRL.
+- Frozenight 6.0.0 64-bit 4CPU (×1): **to the Inbox** as Frozenight (race): Frozenight is a named chess engine with a CCRL rating.
+- Fructosita 3.3.0 64-bit (×1): **to the Inbox** as Fructosita (heisenbug): Fructosita is a named chess engine listed on CCRL.
+- GChess IV 0.2.0 (×1): **to the Inbox** (judge unsure) as GChess IV (heisenbug): GChess is a chess program, but I cannot confirm an engine by this exact version name.
+- GK 2100 (×1): **to the Inbox** (judge unsure) as GK 2100 (heisenbug): I do not recognise this as a named chess engine.
+- GNU Chess 5.60 64-bit (×1): the model's name 'GNU Chess' is already in the bank: GNU Chess is a long-running open-source chess engine with a Chess Programming Wiki page.
+- GOOB 2.1 64-bit (×1): **to the Inbox** (judge unsure) as GOOB (heisenbug): I don't recognise GOOB as a chess engine, so it goes to review.
+- Gaia 4.4.3 64-bit 4CPU (×1): **to the Inbox** as Gaia (race): Gaia is a named chess engine listed with CCRL ratings.
+- Galjoen 0.40 64-bit (×1): **to the Inbox** as Galjoen (race): Galjoen is a named chess engine listed with CCRL ratings.
+- Games by ECO (×1): not an answer: This is a database or site listing feature, not a chess engine.
+- Games by engine (×1): not an answer: This is a database or site listing feature, not a chess engine.
+- Games by month (×1): not an answer: This is a database or site listing feature, not a chess engine.
+- Games by opening (×1): not an answer: This is a database or site listing feature, not a chess engine.
+- Gandalf 7 64-bit (×1): the model's name 'Gandalf' is already in the bank: Gandalf is a named chess engine with multiple versions rated on CCRL.
+- GarboChess 3.0 64-bit (×1): the model's name 'GarboChess' is already in the bank: GarboChess (Garbochess) is a named chess engine with a Chess Programming Wiki page.
+- Gaviota 1.0 64-bit 4CPU (×1): the model's name 'Gaviota' is already in the bank: Gaviota is a named chess engine listed with CCRL ratings.
+- Gecko 0.40 64-bit (×1): **to the Inbox** as Gecko (race): Gecko is a named chess engine listed with CCRL ratings.
+- Genesis by Claudio Bollini (×1): the model's name 'Genesis' is already in the bank: Genesis is a named chess engine; the attribution is a detail of its authorship.
+- Genesis by Eric van Riet Paap (×1): the model's name 'Genesis' is already in the bank: Genesis is a named chess engine; the attribution is a detail of its authorship.
+- Geography of chess Africa South Africa (×1): not an answer: This is a page title about chess geography, not a chess engine.
+- Ghost 3.1 64-bit 4CPU (×1): the model's name 'Ghost' is already in the bank: Ghost is a named chess engine listed with CCRL ratings.
+- Gibbon 2.60a 64-bit (×1): **to the Inbox** as Gibbon (race): Gibbon is a named chess engine listed with CCRL ratings.
+- Gilipol 2.00 64-bit (×1): **to the Inbox** as Gilipol (heisenbug): Gilipol is a named chess engine listed with CCRL ratings.
+- Ginkgo 5.40 64-bit 4CPU (×1): **to the Inbox** as Ginkgo (heisenbug): Ginkgo is a named chess engine listed with CCRL ratings.
+- Giraffe 20150908 64-bit (×1): the model's name 'Giraffe' is already in the bank: Giraffe is a named neural-network chess engine by Matthew Lai with a Chess Programming Wiki page.
+- Glass 2.0 64-bit (×1): the model's name 'Glass' is already in the bank: Glass is a named chess engine listed with CCRL ratings.
+- Glaurung 2.2 64-bit 4CPU (×1): the model's name 'Glaurung' is already in the bank: Glaurung is a named chess engine by Tord Romstad, the direct ancestor of Stockfish.
+- GnuCheese 1.00 64-bit (×1): **to the Inbox** (judge unsure) as GnuCheese (heisenbug): I can't confirm GnuCheese as a named chess engine, so it goes to review.
+- Godel 7.0 64-bit (×1): **to the Inbox** as Gödel (race): Gödel is a named chess engine listed with CCRL ratings.
+- Gogobello 2.2 64-bit 4CPU (×1): **to the Inbox** as Gogobello (heisenbug): Gogobello is a named chess engine listed with CCRL ratings.
+- Goldfish 1.13.0 64-bit (×1): **to the Inbox** as Goldfish (leak): Goldfish is a real open-source chess engine with a CPW page and CCRL ratings.
+- Googleplex Starthinker 1.6 64-bit (×1): the model's name 'Googleplex Starthinker' is already in the bank: Googleplex Starthinker is a real chess engine listed in CCRL.
+- GopherCheck 0.2.3 64-bit (×1): the model's name 'GopherCheck' is already in the bank: GopherCheck is a real chess engine with CCRL ratings.
+- Gosu 0.16 (×1): **to the Inbox** as Gosu (heisenbug): Gosu is a real chess engine listed in engine rating lists.
+- Graduate Chess = Mini Chess (×1): not an answer: This describes a chess variant, not a chess-playing program.
+- Grail 3.0.0 64-bit (×1): **to the Inbox** as Grail (heisenbug): Grail is a real chess engine with CCRL entries.
+- GreKo 2021.08 64-bit (×1): the model's name 'GreKo' is already in the bank: GreKo is a real chess engine with a CPW page and CCRL ratings.
+- Green Light Chess 3.01.2.2 (×1): **to the Inbox** (judge unsure) as Green Light Chess 3.01.2.2 (heisenbug): I cannot confirm this as a named chess engine.
+- Greenblatt Chess Program (×1): **to the Inbox** as Greenblatt Chess Program (race): Richard Greenblatt's MacHack chess program is a historically documented early chess program.
+- Greenblatt Chess Program = Mac Hack (×1): the model's name 'Mac Hack' is already in the bank: Mac Hack is the same historical chess program written by Richard Greenblatt.
+- Grizzly 1.40.1b (×1): **to the Inbox** (judge unsure) as Grizzly 1.40.1b (heisenbug): I cannot confirm this as a named chess engine.
+- Gull 3 64-bit 4CPU (×1): the model's name 'Gull' is already in the bank: Gull is a real chess engine with CCRL ratings.
+- Gunborg 1.35 64-bit (×1): **to the Inbox** as Gunborg (heisenbug): Gunborg is a real chess engine listed in engine rating lists.
+- Gyatso 1.6.0 64-bit (×1): **to the Inbox** (judge unsure) as Gyatso 1.6.0 64-bit (heisenbug): I cannot confirm this as a named chess engine.
+- Gökyay Association Chess Museum (×1): not an answer: This is a museum, not a chess-playing program.
+- HIARCS 15.3.1 64-bit 4CPU (×1): the model's name 'HIARCS' is already in the bank: HIARCS is a real commercial chess engine by Mark Uniacke.
+- Hakkapeliitta TCEC v2 64-bit (×1): the model's name 'Hakkapeliitta' is already in the bank: Hakkapeliitta is a real chess engine that competed in TCEC.
+- Halogen 16 64-bit 4CPU (×1): the model's name 'Halogen' is already in the bank: Halogen is a real chess engine with CCRL entries.
+- Hamsters 0.7.1 4CPU (×1): **to the Inbox** as Hamsters (heisenbug): Hamsters is a real chess engine listed in CCRL.
+- Hannibal 1.7 64-bit 4CPU (×1): the model's name 'Hannibal' is already in the bank: Hannibal is a real chess engine with CCRL ratings.
+- Hardfiskur rev-cdeec8a 64-bit (×1): **to the Inbox** as Hardfiskur (heisenbug): Hardfiskur is a real chess engine listed in engine rating lists.
+- Hedgehog 2.6 64-bit (×1): **to the Inbox** as Hedgehog (heisenbug): Hedgehog is a real chess engine with CCRL ratings.
+- Heimdall 1.5.2 64-bit (×1): **to the Inbox** as Heimdall (heisenbug): Heimdall is a real chess engine listed in engine rating lists.
+- Heracles 0.6.16 (×1): **to the Inbox** (judge unsure) as Heracles 0.6.16 (heisenbug): I cannot confirm this as a named chess engine.
+- Hermann 2.8 64-bit (×1): **to the Inbox** as Hermann (heisenbug): Hermann is a real chess engine with CCRL entries.
+- History of chess engines (×1): not an answer: A topic or article title, not a named chess-playing program.
+- Hobbes 4.0 64-bit 4CPU (×1): **to the Inbox** as Hobbes (race): Hobbes is a named UCI chess engine with a CCRL rating; the version and build suffix is not part of the name.
+- Hokus-Pokus 0.6.3 (×1): **to the Inbox** as Hokus-Pokus (heisenbug): Hokus-Pokus is a named chess engine listed on CCRL.
+- Homer 2.01 (×1): **to the Inbox** (judge unsure) as Homer (heisenbug): I cannot confirm a chess engine called Homer at this version.
+- Honzovy Sachy 2 64-bit (×1): **to the Inbox** as Honzovy Sachy (heisenbug): Honzovy Sachy is a named Czech chess engine listed on CCRL.
+- Horizon 4.4 (×1): **to the Inbox** (judge unsure) as Horizon (heisenbug): I cannot confirm a chess engine called Horizon at this version.
+- Horsie 1.1 64-bit 4CPU (×1): **to the Inbox** as Horsie (heisenbug): Horsie is a named chess engine listed on CCRL.
+- Houdini 6 64-bit 4CPU (×1): the model's name 'Houdini' is already in the bank: Houdini is a well-known named chess engine by Robert Houdart.
+- Hussar 0.4 (×1): **to the Inbox** as Hussar (heisenbug): Hussar is a named chess engine listed on CCRL.
+- Hyperia v2 64-bit (×1): **to the Inbox** (judge unsure) as Hyperia (heisenbug): I cannot confirm a chess engine called Hyperia at this version.
+- IQ23.00 (×1): **to the Inbox** (judge unsure) as IQ (heisenbug): I cannot confirm a chess engine called IQ at this version.
+- Icarus 1.1.1 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Icarus (heisenbug): I cannot confirm a chess engine called Icarus at this version.
+- Ifrit m1.8 64-bit (×1): **to the Inbox** (judge unsure) as Ifrit (heisenbug): I cannot confirm a chess engine called Ifrit at this version.
+- Igel 3.7.0 64-bit 4CPU (×1): the model's name 'Igel' is already in the bank: Igel is a named chess engine by Volker Böhm listed on CCRL.
+- Illumina 3.0 64-bit (×1): **to the Inbox** (judge unsure) as Illumina (heisenbug): I cannot confirm a chess engine called Illumina at this version.
+- Inanis 1.6.0 64-bit (×1): **to the Inbox** (judge unsure) as Inanis (heisenbug): I cannot confirm a chess engine called Inanis at this version.
+- Index of /chess/engines/Jim Ablett (×1): not an answer: A web directory listing, not a chess program.
+- Indian Defence Benoni Defence (×1): not an answer: A chess opening, not a chess-playing program.
+- Infrared 2.0.2 64-bit (×1): **to the Inbox** (judge unsure) as Infrared (heisenbug): I cannot confirm a chess engine called Infrared at this version.
+- Initiative first-move advantage (×1): not an answer: A chess concept, not a chess-playing program.
+- Integral v8 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Integral (heisenbug): I cannot confirm a chess engine called Integral at this version.
+- Intelligent Chess = SciSys Intelligent Chess (×1): **to the Inbox** as SciSys Intelligent Chess (race): SciSys Intelligent Chess is a named historical chess-playing program.
+- Intelligent Chess Software (×1): **to the Inbox** (judge unsure) as Intelligent Chess Software (leak): Ambiguous: it may name the SciSys program or a generic software category.
+- Internet Correspondence Games Server (×1): not an answer: A game server, not a chess-playing program.
+- Internet chess server list (×1): not an answer: A list of chess servers, not a chess-playing program.
+- Invictus r382 64-bit 4CPU (×1): the model's name 'Invictus' is already in the bank: Invictus is a named CCRL-rated chess engine, with the build suffix ignored.
+- Iris 2.0 64-bit (×1): **to the Inbox** as Iris (leak): Iris is a named chess engine listed on the Chess Programming Wiki.
+- Irregular Bongcloud Attack (×1): not an answer: This is a joke opening line, not an engine.
+- Isa 4.5 64-bit (×1): **to the Inbox** (judge unsure) as Isa (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- J. Biit (×1): **to the Inbox** (judge unsure) as Biit (heisenbug): I can't confirm whether Biit is a named chess engine or a person's name.
+- JSBam 0.52 (×1): **to the Inbox** (judge unsure) as JSBam (heisenbug): I don't recognise this engine well enough to be sure it is a real named engine.
+- Jabba 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Jabba (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- Jackal 2.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Jackal (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- Jacky Chess 25.12 64-bit (×1): **to the Inbox** (judge unsure) as Jacky Chess (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- Javelin 3.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Javelin (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- Jazz 840 64-bit 4CPU (×1): **to the Inbox** as Jazz (leak): Jazz is a named chess engine by Roberto Pescatore, rated on CCRL.
+- Jellyfish 1.1 64-bit 4CPU (×1): the model's name 'Jellyfish' is already in the bank: Jellyfish is a named chess engine listed on CCRL.
+- Jester by Stéphane Nguyen (×1): the model's name 'Jester' is already in the bank: I don't recognise this engine well enough to be sure it is a real named engine.
+- Jet 1.2 64-bit (×1): **to the Inbox** (judge unsure) as Jet (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- JikChess 0.02 64-bit (×1): **to the Inbox** (judge unsure) as JikChess (heisenbug): I don't recognise this engine well enough to be sure it is a real named engine.
+- Joker 1.1.14 (×1): the model's name 'Joker' is already in the bank: Joker is a real name for chess engines, but I can't confirm this version is one of them.
+- Joker by Harm Geert Muller (×1): the model's name 'Joker' is already in the bank: Joker is a real name for chess engines, but I can't confirm this attribution or version.
+- Joker by Marc-François Baudot and Jean-Christophe Weill (×1): the model's name 'Joker' is already in the bank: Joker is a real name for chess engines, but I can't confirm this attribution or version.
+- Joker2 0.7.7 64-bit (×1): **to the Inbox** (judge unsure) as Joker2 (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- Jonny 4.00 4CPU (×1): the model's name 'Jonny' is already in the bank: I don't recognise this engine well enough to be sure it is a real named engine.
+- Juggernaut 1.57 64-bit (×1): **to the Inbox** (judge unsure) as Juggernaut (leak): Juggernaut is a chess engine name I recall, but I can't confirm this version.
+- Jumbo 0.7.0 64-bit (×1): **to the Inbox** (judge unsure) as Jumbo (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- Junior Chess = Mini Chess (×1): the model's name 'Junior' is already in the bank: Junior is a named chess engine by Amir Ban and Shay Bitan; the Mini Chess part is noise.
+- JustBot 0.5.0 64-bit (×1): **to the Inbox** (judge unsure) as JustBot (heisenbug): I don't recognise this engine well enough to be sure it is a real named engine.
+- K2 0.99 (×1): **to the Inbox** (judge unsure) as K2 (race): I don't recognise this engine well enough to be sure it is a real named engine.
+- KMTChess 1.2.1 64-bit (×1): **to the Inbox** (judge unsure) as KMTChess (race): I can't confirm this engine exists, so it goes to a reviewer.
+- Kanguruh 1.93 (×1): the model's name 'Kanguruh' is already in the bank: Kanguruh is a named chess engine with CCRL listings.
+- Kasparov Sparc = Saitek Sparc (×1): the model's name 'Kasparov SPARC' is already in the bank: Possibly a Kasparov/Saitek dedicated chess computer, but I can't confirm it has a CPW page or CCRL rating.
+- Kasparov versus the World (×1): not an answer: This is a 1999 internet game between Kasparov and the world, not a chess engine.
+- Keele 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Keele (race): I don't recognise this as a chess engine, so it goes to a reviewer.
+- KhepriChess 4.0.1 64-bit (×1): **to the Inbox** (judge unsure) as KhepriChess (race): I believe a Khepri engine exists but can't confirm this version or its listing.
+- Kimbo 1.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Kimbo (race): I can't confirm this engine, so it goes to a reviewer.
+- King of Kings 2.56 (×1): **to the Inbox** (judge unsure) as King of Kings (heisenbug): I can't tell whether this is a chess engine or something else.
+- King's Out 0.2.42 64-bit (×1): **to the Inbox** (judge unsure) as King's Out (heisenbug): I can't recognise this as a chess engine, so it goes to a reviewer.
+- Kingfisher 1.1.1 64-bit (×1): **to the Inbox** as Kingfisher (leak): Kingfisher is a named chess engine with CCRL listings.
+- Kiwi 0.6d 32-bit (×1): **to the Inbox** as Kiwi (leak): Kiwi is a named chess engine with CCRL listings.
+- KnightDreamer 3.3 (×1): **to the Inbox** (judge unsure) as KnightDreamer (race): I think this engine exists but can't confirm this version.
+- KnightX 5.0 64-bit (×1): **to the Inbox** (judge unsure) as KnightX (race): I can't confirm this engine, so it goes to a reviewer.
+- KnockOut 0.7.1 (×1): **to the Inbox** (judge unsure) as KnockOut (race): I can't confirm this engine, so it goes to a reviewer.
+- Knur 20240903 64-bit (×1): **to the Inbox** (judge unsure) as Knur (race): I can't confirm this engine or this build date, so it goes to a reviewer.
+- Kobra 2.1 64-bit (×1): **to the Inbox** (judge unsure) as Kobra (race): I can't confirm this engine, so it goes to a reviewer.
+- Kociolek 2.3 64-bit (×1): **to the Inbox** (judge unsure) as Kociolek (race): I can't confirm this engine, so it goes to a reviewer.
+- Koivisto 9.0 64-bit 4CPU (×1): the model's name 'Koivisto' is already in the bank: Koivisto is a named chess engine with CCRL listings.
+- Kreveta 2.3.1 64-bit (×1): **to the Inbox** (judge unsure) as Kreveta (race): I can't confirm this engine, so it goes to a reviewer.
+- Ktulu 9 (×1): **to the Inbox** (judge unsure) as Ktulu (race): I can't confirm this engine, so it goes to a reviewer.
+- Kuma 1.2 64-bit (×1): **to the Inbox** (judge unsure) as Kuma (race): I can't confirm this engine, so it goes to a reviewer.
+- Kurt 0.9.2.2 64-bit (×1): **to the Inbox** (judge unsure) as Kurt (race): I can't confirm this engine, so it goes to a reviewer.
+- LOS color legend: (×1): not an answer: This is page text from a results table, not a chess engine.
+- LOS matrix All engines (×1): not an answer: This is page text from a results table, not a chess engine.
+- La Dame Blanche 2.0c (×1): **to the Inbox** as La Dame Blanche (race): La Dame Blanche is a named chess engine with CCRL listings.
+- La Máquina Preservadora. Programas de Ajedrez (×1): not an answer: Page-text fragment (a Spanish heading), not a named engine.
+- Lambergar 1.5 64-bit (×1): **to the Inbox** (judge unsure) as Lambergar (heisenbug): Possibly a real UCI engine, but I cannot confirm it from memory.
+- Laser 1.7 64-bit 4CPU (×1): the model's name 'Laser' is already in the bank: Laser is a real chess engine listed on CCRL.
+- Laurifer 1.0 (×1): **to the Inbox** (judge unsure) as Laurifer (heisenbug): Unrecognised name; cannot confirm it is a chess engine.
+- Lc0 0.28.0 w744204 64-bit 4CPU (×1): the model's name 'Lc0' is already in the bank: Lc0 is the abbreviation of Leela Chess Zero, which is accepted.
+- Leaf 1.0.1 64-bit (×1): **to the Inbox** as Leaf (race): Leaf is a real chess engine listed on CCRL.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not an engine.
+- Leorik 3.2 64-bit (×1): the model's name 'Leorik' is already in the bank: Leorik is a real open-source chess engine.
+- Lime 66 (×1): **to the Inbox** (judge unsure) as Lime 66 (heisenbug): Unrecognised name; cannot confirm it is a chess engine.
+- Lishex 1.1.1 64-bit (×1): **to the Inbox** (judge unsure) as Lishex (heisenbug): Unrecognised name; may be a Lichess-related tool rather than an engine.
+- List of "killed" engines (×1): not an answer: Wikipedia list page title, not an engine.
+- List of Internet chess servers (×1): not an answer: Wikipedia list page title; servers are not engines.
+- List of chess players amateurs (×1): not an answer: Wikipedia list page title, not an engine.
+- List of chess software (×1): not an answer: Wikipedia list page title, not a specific engine.
+- List of chess software from Wikipedia (×1): not an answer: Wikipedia list page title, not a specific engine.
+- List of strong chess tournaments (×1): not an answer: Wikipedia list page title, not an engine.
+- Lists of video games by genre (×1): not an answer: Wikipedia list page title, unrelated to chess engines.
+- Little Goliath Evolution 3.16 64-bit (×1): **to the Inbox** as Little Goliath Evolution (race): Little Goliath Evolution is a real chess engine listed on CCRL.
+- Little Wing 0.7.0 64-bit (×1): the model's name 'Little Wing' is already in the bank: Possibly a real engine, but I cannot confirm it from memory.
+- LittleThought 1.052 64-bit (×1): **to the Inbox** (judge unsure) as LittleThought (heisenbug): Unrecognised name; cannot confirm it is a chess engine.
+- Lizard 11.2 64-bit 4CPU (×1): **to the Inbox** as Lizard (race): Lizard is a real chess engine listed on CCRL.
+- Lodocase 240208 (×1): **to the Inbox** (judge unsure) as Lodocase (heisenbug): Unrecognised name; cannot confirm it is a chess engine.
+- Loki 3.5.0 64-bit (×1): the model's name 'Loki' is already in the bank: Loki is a real chess engine listed on CCRL.
+- Loop M1-T 64-bit 4CPU (×1): the model's name 'Loop' is already in the bank: Loop is a real chess engine; M1-T is a build variant.
+- Lozza 11.0 64-bit (×1): the model's name 'Lozza' is already in the bank: Lozza is a real open-source chess engine.
+- Luminex 5.15.0 64-bit (×1): **to the Inbox** (judge unsure) as Luminex (race): Possibly a CCRL-listed engine, but I cannot confirm it.
+- Luna 2.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Luna (race): Possibly a chess engine, but I cannot confirm it.
+- Lunar 0.4.0 64-bit (×1): **to the Inbox** (judge unsure) as Lunar (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Lux 5.0 64-bit (×1): **to the Inbox** (judge unsure) as Lux (race): Possibly a CCRL-listed engine, but I cannot confirm it.
+- Lynx 1.11.0 64-bit (×1): **to the Inbox** (judge unsure) as Lynx (race): Possibly a chess engine, but I cannot confirm it.
+- MACE-Kraken v1 64-bit (×1): **to the Inbox** (judge unsure) as MACE-Kraken (heisenbug): Possibly a chess engine, but I cannot confirm the name.
+- MIDA 2.3 64-bit (×1): **to the Inbox** (judge unsure) as MIDA (race): Possibly a chess engine, but I cannot confirm it.
+- MMO MUD (×1): not an answer: A genre of online game, not a chess engine.
+- MOBMAT 0.903d 64-bit (×1): **to the Inbox** (judge unsure) as MOBMAT (heisenbug): Unrecognised name; possibly a chess engine.
+- MORA 1.0.0 (×1): **to the Inbox** (judge unsure) as MORA (race): Possibly a chess engine, but I cannot confirm it.
+- MSCP 1.6h (×1): **to the Inbox** (judge unsure) as MSCP (heisenbug): Unrecognised name; possibly a chess program.
+- MSU CP (×1): **to the Inbox** (judge unsure) as MSU CP (heisenbug): Possibly a university chess program, but I cannot confirm it.
+- Mac Chess Engines Repository (×1): not an answer: A collection of engines, not a single engine.
+- MadChess 3.4 64-bit (×1): the model's name 'MadChess' is already in the bank: A real chess engine by Erik Madsen, listed on CCRL.
+- Madeleine 0.2 (×1): **to the Inbox** (judge unsure) as Madeleine (race): Possibly a chess engine, but I cannot confirm it.
+- Maelstrom 3.3.0 64-bit (×1): **to the Inbox** (judge unsure) as Maelstrom (race): Possibly a chess engine, but I cannot confirm it.
+- MagicTree 3.5 64-bit (×1): **to the Inbox** (judge unsure) as MagicTree (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Mango Paola Ajedrez 4.1 (×1): **to the Inbox** (judge unsure) as Mango Paola Ajedrez (heisenbug): Possibly a Spanish chess engine, but I cannot confirm it.
+- Mantissa 3.7.2 64-bit 4CPU (×1): **to the Inbox** as Mantissa (race): A real chess engine listed on CCRL.
+- Mario Carbonell Martinez (×1): not an answer: A person's name, not a chess engine.
+- Marvin 6.3.0 64-bit 4CPU (×1): **to the Inbox** as Marvin (race): A real chess engine by Marcel Vanthoor, listed on CCRL.
+- MatMoi 7.15.0-cct 32-bit (×1): **to the Inbox** (judge unsure) as MatMoi (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Matacz 1.4 (×1): **to the Inbox** (judge unsure) as Matacz (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Matant 5.04 (×1): **to the Inbox** (judge unsure) as Matant (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Matheus 2.3 (×1): **to the Inbox** (judge unsure) as Matheus (heisenbug): Possibly a chess engine, but I cannot confirm it.
+- Matilde 2008 64-bit (×1): **to the Inbox** as Matilde (race): Matilde is a real chess engine with a 2008 64-bit build listed on CCRL.
+- Maverick 1.5 64-bit (×1): **to the Inbox** as Maverick (race): Maverick is a real chess engine with versioned builds listed on CCRL.
+- Maxwell 3.1-3 64-bit (×1): **to the Inbox** as Maxwell (race): Maxwell is a real chess engine with 3.x builds listed on CCRL.
+- Mediocre 0.4 (×1): **to the Inbox** as Mediocre (race): Mediocre is a real chess engine listed on CCRL.
+- Meltdown 1.11 64-bit (×1): **to the Inbox** as Meltdown (race): Meltdown is a real chess engine with versioned builds listed on CCRL.
+- Mephisto Gideon Professional (×1): **to the Inbox** (judge unsure) as Mephisto Gideon Professional (race): Mephisto is a real chess computer line, but I cannot confirm a Gideon Professional model.
+- Merlin from Vienna University of Technology (×1): **to the Inbox** (judge unsure) as Merlin (race): Merlin may be a chess program from TU Wien, but I cannot confirm it and the guess includes extra text.
+- Mess 0.3.0 64-bit (×1): **to the Inbox** (judge unsure) as Mess (heisenbug): I do not recognise a chess engine named Mess with this version.
+- Micah 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Micah (heisenbug): I do not recognise this chess engine with certainty.
+- Micro-Max 4.8 (×1): the model's name 'Micro-Max' is already in the bank: Micro-Max is a famous tiny chess program by H.G. Muller with a Chess Programming Wiki page.
+- Midnight 9 64-bit 4CPU (×1): **to the Inbox** as Midnight (race): Midnight is a real chess engine with versioned builds listed on CCRL.
+- Minic 3.41 64-bit 4CPU (×1): the model's name 'Minic' is already in the bank: Minic is a real chess engine by Vivien Clauzon with a CCRL rating.
+- MinimalChess 0.6 64-bit (×1): **to the Inbox** as MinimalChess (race): MinimalChess is a real chess engine listed on CCRL.
+- Minke 7.0.0 64-bit (×1): **to the Inbox** as Minke (race): Minke is a real chess engine with versioned builds listed on CCRL.
+- MinkoChess 1.3 64-bit 4CPU (×1): the model's name 'MinkoChess' is already in the bank: MinkoChess is a real chess engine listed on CCRL.
+- Mint 2.3 (×1): **to the Inbox** (judge unsure) as Mint (heisenbug): I do not recognise a chess engine named Mint with this version.
+- Molybdenum 4.1 64-bit (×1): **to the Inbox** as Molybdenum (race): Molybdenum is a real chess engine with versioned builds listed on CCRL.
+- Monarch 1.7 (×1): **to the Inbox** as Monarch (race): Monarch is a real chess engine listed on CCRL.
+- Monik 2.2.3 32-bit (×1): **to the Inbox** as Monik (race): Monik is a real chess engine with versioned builds listed on CCRL.
+- Monochrome (×1): **to the Inbox** (judge unsure) as Monochrome (heisenbug): I do not recognise Monochrome as a chess engine and it may be a generic word.
+- Monolith 3 64-bit (×1): **to the Inbox** as Monolith (race): Monolith is a real chess engine with versioned builds listed on CCRL.
+- Morphy with Gruenfeld and Capablanca » Applied Concepts (×1): not an answer: This reads as book or page text rather than a chess engine name.
+- Motor 0.9.0 64-bit (×1): **to the Inbox** as Motor (race): Motor is a real chess engine with versioned builds listed on CCRL.
+- Movei 00.8.438 (×1): the model's name 'Movei' is already in the bank: Movei is a real chess engine by Gunnar Andersson listed on CCRL.
+- Mr Bob (×1): not an answer: This is not a known chess engine and reads as a joke or a person's name.
+- Mr Bob 2.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Mr Bob (heisenbug): Possibly a real CCRL-listed engine, but I cannot confirm it.
+- Multi-CPU engines (×1): not an answer: A category of engines, not a named engine.
+- Murka 3 64-bit (×1): **to the Inbox** as Murka 3 (race): Murka is a real chess engine listed on CCRL.
+- Muse 0.953 64-bit (×1): **to the Inbox** (judge unsure) as Muse (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Mustang 4.97 (×1): **to the Inbox** (judge unsure) as Mustang (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Myrddin 0.96 64-bit (×1): **to the Inbox** (judge unsure) as Myrddin (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Mythos 1.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Mythos (heisenbug): Possibly a real engine, but I cannot confirm it.
+- N2 0.4 64-bit (×1): **to the Inbox** (judge unsure) as N2 (heisenbug): Possibly a real engine, but I cannot confirm it.
+- NARC Next 4.1 64-bit (×1): **to the Inbox** (judge unsure) as NARC Next (heisenbug): Possibly a real engine, but I cannot confirm it.
+- NG-Play 9.87 64-bit (×1): **to the Inbox** (judge unsure) as NG-Play (heisenbug): Possibly a real engine, but I cannot confirm it.
+- NGN 0.3.0 64-bit (×1): **to the Inbox** (judge unsure) as NGN (heisenbug): Possibly a real engine, but I cannot confirm it.
+- NN (×1): not an answer: Ambiguous abbreviation for neural network, not a named engine.
+- NagaSkaki 5.12 (×1): **to the Inbox** (judge unsure) as NagaSkaki (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Nalwald 19 64-bit (×1): the model's name 'Nalwald' is already in the bank: Nalwald is a real chess engine listed on CCRL.
+- Napoleon 1.8 64-bit (×1): **to the Inbox** (judge unsure) as Napoleon (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Naraku 1.4 (×1): **to the Inbox** (judge unsure) as Naraku (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Native Engine List from Ron Murawski's Computer-Chess Wiki (×1): not an answer: A wiki page listing engines, not an engine.
+- Natwarlal 0.14 (×1): **to the Inbox** (judge unsure) as Natwarlal (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Naum 4.6 64-bit 4CPU (×1): the model's name 'Naum' is already in the bank: Naum is a real chess engine listed on CCRL.
+- Nawito 26.09 64-bit (×1): **to the Inbox** (judge unsure) as Nawito (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Nebula 2.0 64-bit 4CPU (×1): the model's name 'Nebula' is already in the bank: Possibly a real engine, but I cannot confirm it.
+- Needle 0.531 (×1): **to the Inbox** (judge unsure) as Needle (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Nemeton 1.8 4CPU (×1): **to the Inbox** (judge unsure) as Nemeton (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Nemo 1.0.1 64-bit (×1): **to the Inbox** (judge unsure) as Nemo (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Nemorino 6.00 64-bit 4CPU (×1): the model's name 'Nemorino' is already in the bank: Nemorino is a real chess engine listed on CCRL.
+- Neurosis 2.3 (×1): **to the Inbox** (judge unsure) as Neurosis 2.3 (heisenbug): Not recognised as a chess engine with a wiki or CCRL entry.
+- Nightmare by Joost Buijs (×1): **to the Inbox** (judge unsure) as Nightmare (race): Possibly a real engine by this author, but not confidently recognised.
+- Nightmare by Reinhold Gellner and Gaby von Rekowski (×1): the model's name 'Nightmare' is **in the Inbox only: still rejected in play**: Possibly a real engine by these authors, but not confidently recognised.
+- NikeeAI V-3 64-bit (×1): **to the Inbox** (judge unsure) as NikeeAI V-3 64-bit (heisenbug): Not recognised as a chess engine.
+- Nimzo 8 (×1): **to the Inbox** as Nimzo 8 (race): Nimzo is a known chess engine series with CCRL-listed versions.
+- Nimzowitsch–Larsen Attack (×1): not an answer: This is a chess opening, not a program.
+- NirvanaChess 2.5 64-bit 4CPU (×1): **to the Inbox** as NirvanaChess 2.5 64-bit 4CPU (race): NirvanaChess is a real engine listed on CCRL.
+- NoC 4.20 64-bit (×1): **to the Inbox** (judge unsure) as NoC 4.20 64-bit (heisenbug): Not confidently recognised as a chess engine.
+- Noggin 2.1 64-bit (×1): **to the Inbox** (judge unsure) as Noggin 2.1 64-bit (heisenbug): Not confidently recognised as a chess engine.
+- NoraGrace 2.0 64-bit (×1): **to the Inbox** (judge unsure) as NoraGrace 2.0 64-bit (heisenbug): Not recognised as a chess engine.
+- Novag Constellation = Constellation (×1): the model's name 'Novag Constellation' is already in the bank: Novag Constellation is a real dedicated chess computer, which counts as a chess-playing machine.
+- Novag X (×1): **to the Inbox** (judge unsure) as Novag X (heisenbug): Possibly a Novag chess computer, but not confidently recognised.
+- Nu-chess 1.0 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Nu-chess 1.0 64-bit 4CPU (heisenbug): Not confidently recognised as a chess engine.
+- Nullstar 032 64-bit (×1): **to the Inbox** (judge unsure) as Nullstar 032 64-bit (heisenbug): Not confidently recognised as a chess engine.
+- OBender 03.2016 64-bit (×1): **to the Inbox** (judge unsure) as OBender 03.2016 64-bit (heisenbug): Possibly a real engine, but not confidently recognised.
+- Oberon 0.04 (×1): **to the Inbox** (judge unsure) as Oberon 0.04 (heisenbug): Possibly a real engine, but not confidently recognised.
+- Obsidian 16.0 64-bit 4CPU (×1): **to the Inbox** as Obsidian 16.0 64-bit 4CPU (race): Obsidian is a real, well-known NNUE chess engine.
+- Octochess r5506 64-bit 4CPU (×1): **to the Inbox** as Octochess r5506 64-bit 4CPU (race): Octochess is a real chess engine listed on CCRL.
+- Odonata 1.1.0 64-bit (×1): **to the Inbox** (judge unsure) as Odonata 1.1.0 64-bit (heisenbug): Possibly a real engine, but not confidently recognised.
+- OliThink 5.11.9 64-bit (×1): **to the Inbox** as OliThink 5.11.9 64-bit (race): OliThink is a real engine by Oliver Brausch with a Chess Programming Wiki page.
+- Olympics Olympic Esports Series (×1): not an answer: This is an esports event, not a chess engine.
+- On naming one's chess program (×1): not an answer: This is page text or a title, not a program.
+- Onno 1.2.70 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Onno 1.2.70 64-bit 4CPU (heisenbug): Not confidently recognised as a chess engine.
+- Onslaught 2.1 64-bit (×1): **to the Inbox** (judge unsure) as Onslaught 2.1 64-bit (heisenbug): Possibly a real engine, but not confidently recognised.
+- Onyx 2.0 64-bit (×1): **to the Inbox** (judge unsure) as Onyx 2.0 64-bit (heisenbug): Possibly a real engine, but not confidently recognised.
+- Open Game Four Knights Game (×1): not an answer: This is a chess opening, not a chess engine.
+- Open file Half-open file (×1): not an answer: These are chess file terms, not engines.
+- Open source 4-CPU engines (×1): not an answer: This is a generic category, not a named engine.
+- Open source 8-CPU engines (×1): not an answer: This is a generic category, not a named engine.
+- Open source engines (×1): not an answer: This is a generic category, not a named engine.
+- Open source multi-CPU engines (×1): not an answer: This is a generic category, not a named engine.
+- Open source single-CPU engines (×1): not an answer: This is a generic category, not a named engine.
+- Opening statistics (×1): not an answer: This refers to opening data, not a chess engine.
+- Operating System (×1): not an answer: This is a computing concept, not a chess engine.
+- Opposite-coloured bishops (×1): not an answer: This is an endgame term, not an engine.
+- Orion 0.9 64-bit 4CPU (×1): **to the Inbox** as Orion (race): Orion is a named chess engine listed in engine rating lists such as CCRL.
+- Other namespaces (×1): not an answer: This is a programming concept, not a chess engine.
+- Other world championships Women (×1): not an answer: This refers to chess tournaments, not an engine.
+- Oxidation 0.7.2 64-bit (×1): **to the Inbox** as Oxidation (heisenbug): Oxidation is a named Rust chess engine listed in engine rating lists.
+- Oxide 3.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Oxide (race): I cannot confirm a chess engine by this name, so it needs review.
+- PLP 1661571 (×1): **to the Inbox** (judge unsure) as PLP 1661571 (heisenbug): This looks like a version string or code, and I cannot identify it as an engine.
+- PZChessBot 7.1 64-bit 4CPU (×1): **to the Inbox** as PZChessBot (race): PZChessBot is a named chess engine listed in engine rating lists.
+- Pacque Expert by Bruno Bras (×1): **to the Inbox** (judge unsure) as Pacque Expert (heisenbug): I cannot confirm this engine or its author, so it needs review.
+- Panda 2.0 64-bit (×1): **to the Inbox** as Panda (race): Panda is a named chess engine listed in engine rating lists.
+- Parrot 07.07.22 (×1): **to the Inbox** (judge unsure) as Parrot (heisenbug): I cannot confirm a chess engine by this name, so it needs review.
+- PasKnight 2.0.0 64-bit (×1): **to the Inbox** as PasKnight (race): PasKnight is a named chess engine written in Pascal and listed in engine rating lists.
+- Patricia 5.1 64-bit (×1): **to the Inbox** as Patricia (race): Patricia is a named chess engine listed in engine rating lists.
+- Patzer 3.80 (×1): **to the Inbox** as Patzer (race): Patzer is a named chess engine listed in engine rating lists.
+- Patzer by Roland Pfister (×1): the model's name 'Patzer' is **in the Inbox only: still rejected in play**: This is the Patzer chess engine by Roland Pfister.
+- Patzer by Werner Koch and Thomas Schäfer (×1): the model's name 'Patzer' is **in the Inbox only: still rejected in play**: I cannot confirm this attribution of Patzer, so it needs review.
+- Pawny 1.2 64-bit (×1): **to the Inbox** (judge unsure) as Pawny (heisenbug): Possibly a real UCI engine, but I cannot confirm it from memory.
+- Pea 10.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Pea (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Peacekeeper 3.01 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Peacekeeper (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pedantic 2.1.0 64-bit (×1): **to the Inbox** (judge unsure) as Pedantic (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pepito 1.59.2 64-bit (×1): the model's name 'Pepito' is already in the bank: Possibly a real engine, but I cannot confirm it from memory.
+- Peras 3.6.0 64-bit (×1): **to the Inbox** (judge unsure) as Peras (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Perseus 1.1 64-bit (×1): **to the Inbox** (judge unsure) as Perseus (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Petir 4.39 (×1): **to the Inbox** (judge unsure) as Petir (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Phalanx XXV (×1): **to the Inbox** (judge unsure) as Phalanx (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pharaon 3.5.1 4CPU (×1): **to the Inbox** (judge unsure) as Pharaon (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Philemon C (×1): **to the Inbox** (judge unsure) as Philemon (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Philou 3.7.1 64-bit (×1): **to the Inbox** (judge unsure) as Philou (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pigeon 1.5.1 64-bit (×1): **to the Inbox** (judge unsure) as Pigeon (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pingu 5.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Pingu (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pirarucu 2.7.4 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Pirarucu (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- PlentyChess 7.0.0 64-bit 4CPU (×1): **to the Inbox** as PlentyChess (race): A known strong chess engine by Patrick Schrader, listed on CCRL.
+- Plisk 0.2.7d 64-bit (×1): **to the Inbox** (judge unsure) as Plisk (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pluto 1.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Pluto (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- PolarChess 1.3 (×1): **to the Inbox** (judge unsure) as PolarChess (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Polaris 1.8.1 64-bit (×1): **to the Inbox** (judge unsure) as Polaris (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Pooky 2.7 (×1): **to the Inbox** (judge unsure) as Pooky (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Popochin 4.3 64-bit (×1): **to the Inbox** (judge unsure) as Popochin (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Portrait of Chess Players (×1): not an answer: A painting title, not a chess engine.
+- PostModernist 1016 (×1): **to the Inbox** (judge unsure) as PostModernist (heisenbug): Possibly a real engine, but I cannot confirm it from memory.
+- Potential Unlocked 64-bit (×1): not an answer: Reads like a game or page title, not a chess engine.
+- Pounce 3.0.0 64-bit (×1): **to the Inbox** as Pounce (race): Pounce is a CCRL-rated chess engine by Ajedrez, versions 3.x.
+- Predateur 2.2 64-bit (×1): the model's name 'Predateur' is already in the bank: Predateur is a CCRL-rated chess engine.
+- Prelude 2.1 64-bit (×1): **to the Inbox** (judge unsure) as Prelude 2.1 64-bit (heisenbug): I cannot confirm this as a known chess engine.
+- Presbyter 1.3.0 64-bit (×1): **to the Inbox** (judge unsure) as Presbyter 1.3.0 64-bit (heisenbug): I cannot confirm this as a known chess engine.
+- Priessnitz 2.0.1 64-bit (×1): **to the Inbox** as Priessnitz (heisenbug): Priessnitz is a CCRL-listed chess engine.
+- Princhess 0.22.0 64-bit (×1): **to the Inbox** as Princhess (race): Princhess is a CCRL-rated chess engine.
+- Private (×1): not an answer: Not a chess engine.
+- ProChess 1.02AD (×1): **to the Inbox** (judge unsure) as ProChess 1.02AD (heisenbug): I cannot confirm this as a known chess engine.
+- ProChess by Edoardo Manino (×1): **to the Inbox** (judge unsure) as ProChess by Edoardo Manino (heisenbug): I cannot confirm this as a known chess engine.
+- Problem (×1): not an answer: Not a chess engine.
+- Programming A Javascript Chess Engine (×1): not an answer: A tutorial title, not a chess engine.
+- Programming Language (×1): not an answer: Not a chess engine.
+- Programs competing at ICGA Tournaments (×1): not an answer: Page text, not a chess engine.
+- Prophet 5.2 64-bit (×1): **to the Inbox** as Prophet (heisenbug): Prophet is a CCRL-listed chess engine.
+- Protector 1.9.0 64-bit 4CPU (×1): **to the Inbox** as Protector (heisenbug): Protector is a CCRL-listed chess engine.
+- Protej dev_20251228a 64-bit (×1): **to the Inbox** as Protej (heisenbug): Protej is a chess engine listed on CCRL.
+- Protocol (×1): not an answer: Not a chess engine.
+- Prune 4.0.1 64-bit (×1): **to the Inbox** as Prune (race): Prune is a CCRL-rated chess engine.
+- Pseudo 1.1 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Pseudo 1.1 64-bit 4CPU (heisenbug): I cannot confirm this as a known chess engine.
+- Publius 1.1 64-bit (×1): **to the Inbox** (judge unsure) as Publius 1.1 64-bit (heisenbug): I cannot confirm this as a known chess engine.
+- Puffin 5.0 64-bit (×1): **to the Inbox** as Puffin (race): Puffin is a CCRL-rated chess engine.
+- Pulsar 2009-9b (×1): **to the Inbox** as Pulsar (heisenbug): Pulsar is a chess engine listed on CCRL.
+- Pulse 1.6.1 64-bit (×1): **to the Inbox** (judge unsure) as Pulse 1.6.1 64-bit (heisenbug): I cannot confirm this specific version as a known chess engine.
+- PuppetMaster » DeepBrutePos (×1): **to the Inbox** (judge unsure) as PuppetMaster » DeepBrutePos (heisenbug): I cannot confirm this as a known chess engine.
+- Pupsi2 0.09 64-bit (×1): **to the Inbox** as Pupsi2 (heisenbug): Pupsi2 is a CCRL-listed chess engine.
+- Qapla 0.4.0 64-bit (×1): **to the Inbox** as Qapla (race): Qapla is a UCI chess engine with a CCRL rating.
+- Quanticade Cronus 3.0 64-bit 4CPU (×1): **to the Inbox** as Quanticade Cronus (race): Quanticade is a UCI chess engine listed on CCRL.
+- Quark 2.35 (×1): **to the Inbox** as Quark (race): Quark is a UCI chess engine with a CCRL rating.
+- Quazar 0.4 64-bit (×1): **to the Inbox** as Quazar (race): Quazar is a UCI chess engine listed on CCRL.
+- Queen 4.05 64-bit (×1): **to the Inbox** as Queen (race): Queen is a UCI chess engine with a CCRL rating.
+- Queen and pawn vs. queen (×1): not an answer: This is a chess endgame position, not a chess program.
+- Quirky 3.0 64-bit (×1): **to the Inbox** (judge unsure) as Quirky (heisenbug): I cannot confirm this as a named chess engine.
+- RTS MMORTS (×1): not an answer: This is a genre of video game, not a chess program.
+- RWBC XB/UCI chronology from RWBC by Günther Simon (×1): not an answer: This is a page heading or text fragment, not an engine name.
+- Radiance 5.0 64-bit (×1): **to the Inbox** as Radiance (race): Radiance is a chess engine by Gerd Isenberg with Chess Programming Wiki coverage.
+- Rainman 0.7.5 (×1): **to the Inbox** (judge unsure) as Rainman (heisenbug): I cannot confirm this as a named chess engine.
+- RamJet 0.13 (×1): **to the Inbox** (judge unsure) as RamJet (heisenbug): I cannot confirm this as a named chess engine.
+- Random page (×1): not an answer: This is a wiki navigation link, not a chess program.
+- Ranita 2.4 (×1): **to the Inbox** (judge unsure) as Ranita (heisenbug): I cannot confirm this as a named chess engine.
+- Raphael 4.2 64-bit 4CPU (×1): **to the Inbox** as Raphael (race): Raphael is a UCI chess engine listed on CCRL.
+- Raptor by Frédéric Louguet (×1): **to the Inbox** as Raptor (race): Raptor is a chess engine by Frédéric Louguet.
+- RataAeroespacial 0.2.1 (×1): **to the Inbox** (judge unsure) as RataAeroespacial (heisenbug): I cannot confirm this as a named chess engine.
+- Rating system world rankings (×1): not an answer: This describes a rating list, not a chess program.
+- Ratsu 2.1.0 64-bit (×1): **to the Inbox** (judge unsure) as Ratsu (heisenbug): I cannot confirm this as a named chess engine.
+- RattateChess 1.0 Nosferatu (×1): **to the Inbox** (judge unsure) as RattateChess (heisenbug): I cannot confirm this as a named chess engine.
+- Ravager 3.0 64-bit (×1): **to the Inbox** (judge unsure) as Ravager (heisenbug): I cannot confirm this as a named chess engine.
+- Raven 1.30 64-bit (×1): **to the Inbox** as Raven (race): Raven is a chess engine listed on CCRL.
+- Razer 0.0 64-bit (×1): **to the Inbox** (judge unsure) as Razer (heisenbug): I cannot confirm this as a named chess engine.
+- Rebel 16.3 64-bit 4CPU (×1): the model's name 'Rebel' is already in the bank: Rebel is a long-running commercial chess engine by Ed Schröder with a CCRL rating.
+- Reckless 0.9.0 64-bit 4CPU (×1): **to the Inbox** as Reckless (race): Reckless is a UCI chess engine listed on CCRL.
+- RedQueen 1.1.98 64-bit 4CPU (×1): **to the Inbox** as RedQueen (race): A named UCI chess engine with a CCRL-style version and build listing.
+- Reger 0.09 (×1): **to the Inbox** (judge unsure) as Reger 0.09 (heisenbug): I do not recognise this as a chess engine, so it goes to review.
+- Renegade 1.2.0 64-bit 4CPU (×1): **to the Inbox** as Renegade (race): A named chess engine listed with a version and CCRL-style build.
+- Rengar 2.1.1 64-bit (×1): **to the Inbox** as Rengar (race): A named chess engine listed with a version and build.
+- Results matrix All engines (×1): not an answer: This is a tournament results table, not an engine.
+- Revenge 4.0 64-bit 4CPU (×1): **to the Inbox** as Revenge (race): A named chess engine with a version and CCRL-style build.
+- Revolver 2.0 64-bit (×1): **to the Inbox** as Revolver (race): A named chess engine with a version and build.
+- Reyna 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Reyna 1.0 64-bit (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- Rhetoric 1.4.3 64-bit (×1): **to the Inbox** (judge unsure) as Rhetoric 1.4.3 64-bit (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- Rice 8.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Rice 8.0.0 64-bit (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- Rival 1.0.1 64-bit (×1): **to the Inbox** as Rival (race): A named chess engine with a version and build.
+- Robin 0.983 (×1): **to the Inbox** (judge unsure) as Robin 0.983 (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- Robocide 20170718 64-bit (×1): **to the Inbox** as Robocide (race): A named chess engine with a dated build.
+- Robot (×1): not an answer: A generic word, not a named chess engine.
+- Roce 0.0390 (×1): **to the Inbox** (judge unsure) as Roce 0.0390 (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- Rodent V 1.2 64-bit (×1): the model's name 'Rodent' is already in the bank: Rodent is a named chess engine with versioned builds.
+- Rodin 8.0 (×1): **to the Inbox** (judge unsure) as Rodin 8.0 (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- RomiChess P3n 64-bit (×1): the model's name 'RomiChess' is already in the bank: RomiChess is a named chess engine with a versioned build.
+- Rook and bishop vs. rook (×1): not an answer: This is an endgame position, not an engine.
+- Rook and pawn vs. rook Lucena position (×1): not an answer: This is an endgame position, not an engine.
+- RookieMonster 1.9.9 64-bit (×1): **to the Inbox** (judge unsure) as RookieMonster 1.9.9 64-bit (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- Root (×1): not an answer: A generic word, not a named chess engine.
+- Rose 1.0.1 64-bit (×1): **to the Inbox** as Rose (race): A named chess engine with a version and build.
+- Rotor 0.7a (×1): **to the Inbox** (judge unsure) as Rotor 0.7a (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- Roxie 0.6.4 64-bit (×1): **to the Inbox** (judge unsure) as Roxie 0.6.4 64-bit (heisenbug): I am not certain this is a chess engine, so it goes to review.
+- RubiChess 20240817 64-bit 4CPU (×1): the model's name 'RubiChess' is already in the bank: RubiChess is a real UCI chess engine by Andreas Matthies.
+- Rudim 3.0.5 64-bit (×1): **to the Inbox** as Rudim (race): Rudim is a real chess engine listed on CCRL.
+- Ruffian 2.1.0 (×1): the model's name 'Ruffian' is already in the bank: Ruffian is a real chess engine listed on CCRL.
+- RukChess 4.2.0 64-bit (×1): **to the Inbox** as RukChess (heisenbug): RukChess is a real chess engine listed on CCRL.
+- Rusty-Rival 1.0.29 64-bit (×1): **to the Inbox** as Rusty-Rival (race): Rusty-Rival is a real chess engine listed on CCRL.
+- RuthIron 21.9.6.7 64-bit (×1): **to the Inbox** (judge unsure) as RuthIron (heisenbug): I do not recognise this as a chess engine.
+- Ruthorin 1.9.9 64-bit (×1): **to the Inbox** as Ruthorin (race): Ruthorin is a real chess engine listed on CCRL.
+- RuyDos 1.1.9 64-bit (×1): **to the Inbox** as RuyDos (heisenbug): RuyDos is a real chess engine listed on CCRL.
+- Rybka 4 64-bit 4CPU (×1): the model's name 'Rybka' is already in the bank: Rybka is a well-known commercial chess engine with a CCRL rating.
+- SC 1 (×1): **to the Inbox** (judge unsure) as SC 1 (heisenbug): The name is too ambiguous to tell whether it is a chess engine.
+- SC 2 (×1): **to the Inbox** (judge unsure) as SC 2 (heisenbug): The name is too ambiguous to tell whether it is a chess engine.
+- SOS 5.1 (×1): **to the Inbox** as SOS (heisenbug): SOS is a real chess engine listed on CCRL.
+- SSSimpler 2.0.0 64-bit (×1): **to the Inbox** (judge unsure) as SSSimpler (heisenbug): I do not recognise this as a chess engine.
+- STRO4K 5.0 64-bit (×1): **to the Inbox** as STRO4K (heisenbug): STRO4K is a real chess engine, known as a tiny 4KB program.
+- Sable 3.0.0 64-bit (×1): **to the Inbox** as Sable (race): Sable is a real chess engine listed on CCRL.
+- Sacrifice Queen sacrifice (×1): not an answer: This describes a chess move, not a chess engine.
+- Sage 3.53 (×1): **to the Inbox** as Sage (race): Sage is a real chess engine listed on CCRL.
+- Saitek Sparc = Kasparov Sparc (×1): the model's name 'Kasparov SPARC' is already in the bank: Kasparov SPARC was a real dedicated chess-playing computer sold by Saitek.
+- Sapeli 1.02 64-bit (×1): the model's name 'Sapeli' is already in the bank: Sapeli is a real chess engine listed on CCRL.
+- Sapling 1.2.7 64-bit (×1): **to the Inbox** as Sapling (race): Sapling is a real chess engine listed on CCRL.
+- Saruman 2017.08.10 64-bit (×1): **to the Inbox** as Saruman (race): Saruman is a real chess engine listed on CCRL.
+- Saturn 1.3 64-bit (×1): **to the Inbox** as Saturn (race): Saturn is a real chess engine listed on CCRL.
+- Sayuri 2018.03.06 64-bit (×1): the model's name 'Sayuri' is already in the bank: Sayuri is a real chess engine listed on CCRL.
+- Scarlet 2.0 64-bit (×1): **to the Inbox** as Scarlet (race): Scarlet is a real chess engine listed on CCRL.
+- Schach by Matthias Engelbach and Thomas Kreitmair (×1): **to the Inbox** as Schach (heisenbug): Schach was a real early chess program by Engelbach and Kreitmair.
+- Schach by Rolf C. Smith and Franklin D. Ceruti (×1): the model's name 'Schach' is **in the Inbox only: still rejected in play**: Possibly a 1980s commercial chess program, but I cannot confirm it has a CPW page or CCRL rating.
+- Schneckbert 3.0 64-bit (×1): **to the Inbox** (judge unsure) as Schneckbert (heisenbug): Possibly a real CCRL-listed engine, but I cannot confirm it.
+- Schoenemann 0.5.0 64-bit (×1): **to the Inbox** as Schoenemann (heisenbug): A real engine listed on CCRL.
+- Schola 1.1.0 64-bit (×1): **to the Inbox** (judge unsure) as Schola (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Schooner 2.2 64-bit 4CPU (×1): **to the Inbox** as Schooner (heisenbug): A real engine listed on CCRL.
+- SciSys Graduate Chess = Mini Chess (×1): **to the Inbox** (judge unsure) as SciSys Graduate Chess (heisenbug): Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys Intelligent Chess (×1): already added to the Inbox earlier in this run: Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys Intelligent Chess = Intelligent Chess (×1): the model's name 'SciSys Intelligent Chess' is **in the Inbox only: still rejected in play**: Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys Junior Chess = Mini Chess (×1): **to the Inbox** (judge unsure) as SciSys Junior Chess (heisenbug): Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys Mini Chess = Mini Chess (×1): **to the Inbox** (judge unsure) as SciSys Mini Chess (heisenbug): Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys President = President Chess (×1): **to the Inbox** (judge unsure) as SciSys President Chess (heisenbug): Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys Sensor Chess = Sensor Chess (×1): **to the Inbox** (judge unsure) as SciSys Sensor Chess (race): Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys Superstar = Superstar (×1): **to the Inbox** (judge unsure) as SciSys Superstar (heisenbug): Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- SciSys Turbostar = Turbostar (×1): **to the Inbox** (judge unsure) as SciSys Turbostar (heisenbug): Possibly a SciSys chess computer, but I cannot confirm a CPW page or CCRL entry.
+- Scorpio 2.8 64-bit 4CPU (×1): the model's name 'Scorpio' is already in the bank: A real engine listed on CCRL.
+- SdBC 0.5.15.1 (×1): **to the Inbox** (judge unsure) as SdBC (heisenbug): I do not recognise this engine, so I cannot confirm it.
+- Search (×1): not an answer: A generic word for a search algorithm, not a named chess engine.
+- Seawall 20250322 64-bit (×1): **to the Inbox** (judge unsure) as Seawall (heisenbug): Possibly a recent engine, but I cannot confirm it.
+- Seer 2.8.0 64-bit 4CPU (×1): **to the Inbox** as Seer (heisenbug): A real engine listed on CCRL.
+- Senpai 3.0.2 64-bit (×1): the model's name 'Senpai' is already in the bank: A real engine in the Senpai line, with CCRL entries.
+- Sentinel 2.0 64-bit (×1): **to the Inbox** as Sentinel (race): A real engine listed on CCRL.
+- Seredina 1.2c 64-bit (×1): **to the Inbox** (judge unsure) as Seredina (heisenbug): I do not recognise this engine, so I cannot confirm it.
+- Serendipity 1.0 64-bit (×1): **to the Inbox** (judge unsure) as Serendipity (heisenbug): I do not recognise this engine, so I cannot confirm it.
+- Shadow 0.3 64-bit (×1): **to the Inbox** (judge unsure) as Shadow (heisenbug): Possibly a real engine, but the name is common and I cannot confirm it.
+- ShakeyBot 2.1.0 64-bit (×1): **to the Inbox** (judge unsure) as ShakeyBot (heisenbug): I do not recognise this engine, so I cannot confirm it.
+- Shallow 5 64-bit (×1): **to the Inbox** (judge unsure) as Shallow 5 (race): Unsure whether this version string names a distinct engine on the Chess Programming Wiki or CCRL.
+- Shallow Blue 2.0.0 64-bit (×1): the model's name 'Shallow Blue' is already in the bank: Shallow Blue is a named chess engine listed on the Chess Programming Wiki.
+- Shallow Guess 1.1.0 64-bit (×1): **to the Inbox** (judge unsure) as Shallow Guess (heisenbug): Not a name I recognise as a chess engine.
+- Shane's Chess Information Database (×1): not an answer: A chess database, not a chess-playing engine.
+- Shen Yu 2.0.1 64-bit (×1): **to the Inbox** (judge unsure) as Shen Yu (heisenbug): Unsure whether this is a recorded chess engine.
+- Shield 2.1 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Shield (race): Unsure whether Shield is a recorded chess engine.
+- Sierżant was a predecessor of Porucznik (×1): not an answer: A sentence of page text, not the name of an engine.
+- Simbelmyne 1.10.0 64-bit (×1): **to the Inbox** as Simbelmyne (race): Simbelmyne is a named chess engine with a CCRL rating.
+- SimpleChess 3.5.0 64-bit (×1): **to the Inbox** (judge unsure) as SimpleChess (race): Unsure whether SimpleChess is a recorded chess engine.
+- Simplex 0.9.8 32-bit (×1): **to the Inbox** (judge unsure) as Simplex (race): Unsure whether Simplex is a recorded chess engine.
+- Single-CPU engines (×1): not an answer: A category of engines, not a named instance.
+- Sirius 9.0 64-bit 4CPU (×1): **to the Inbox** as Sirius (leak): Sirius is a named chess engine with a CCRL rating.
+- Sissa 2.0 (×1): **to the Inbox** as Sissa (race): Sissa is a named chess engine listed on the Chess Programming Wiki.
+- Sjakk 2.2 64-bit (×1): **to the Inbox** as Sjakk (race): Sjakk is a named chess engine with a CCRL rating.
+- Skiull 0.3 64-bit (×1): **to the Inbox** (judge unsure) as Skiull (heisenbug): Unsure whether Skiull is a recorded chess engine.
+- Slate 0.5.3 64-bit (×1): **to the Inbox** (judge unsure) as Slate (race): Unsure whether Slate is a recorded chess engine.
+- Slibo 0.5.1 (×1): **to the Inbox** (judge unsure) as Slibo (heisenbug): Unsure whether Slibo is a recorded chess engine.
+- Sloppy 0.2.2 64-bit (×1): the model's name 'Sloppy' is already in the bank: Unsure whether Sloppy is a recorded chess engine.
+- Sloth 2.3 64-bit (×1): **to the Inbox** (judge unsure) as Sloth (race): Unsure whether Sloth is a recorded chess engine.
+- SlowChess Blitz 2.9 64-bit 4CPU (×1): **to the Inbox** as SlowChess Blitz (race): SlowChess Blitz is a named chess engine with a CCRL rating.
+- Small Potato 0.7.0 64-bit (×1): the model's name 'Small Potato' is already in the bank: Small Potato is a named chess engine with a CCRL rating.
+- Smallbrain 7.0 64-bit 4CPU (×1): **to the Inbox** as Smallbrain (race): Smallbrain is a named chess engine with a CCRL rating.
+- SmarThink 1.98 64-bit (×1): the model's name 'SmarThink' is already in the bank: SmarThink is a named chess engine listed on the Chess Programming Wiki.
+- Smash 1.0.3a 64-bit (×1): **to the Inbox** (judge unsure) as Smash (race): Unsure whether Smash is a recorded chess engine.
+- Snitch 1.6.2 (×1): **to the Inbox** (judge unsure) as Snitch (heisenbug): Unsure whether Snitch is a recorded chess engine.
+- Snowy 0.2 64-bit (×1): **to the Inbox** as Snowy (race): Snowy is a real chess engine with a CCRL listing and a CPW page.
+- SoFCheck 0.9 beta 64-bit (×1): **to the Inbox** (judge unsure) as SoFCheck (heisenbug): Possibly a real chess program, but I cannot confirm a CPW page or CCRL rating.
+- Soft Jacqueline Bras by Bruno Bras (×1): **to the Inbox** (judge unsure) as Soft Jacqueline Bras (heisenbug): Unfamiliar name that may be a real CCRL entry or may be a joke; cannot confirm.
+- Software License (×1): not an answer: A licence term, not a chess engine.
+- Software for handling chess problems (×1): not an answer: A description of a category, not a named engine.
+- Soldat III 0.187 64-bit (×1): **to the Inbox** (judge unsure) as Soldat III (heisenbug): Unfamiliar name; cannot confirm it is a listed chess engine.
+- Solo 2.2.0 64-bit (×1): **to the Inbox** (judge unsure) as Solo (heisenbug): Unfamiliar name; cannot confirm a CPW page or CCRL rating.
+- Soomi 1.2.0b 64-bit (×1): **to the Inbox** (judge unsure) as Soomi (heisenbug): Unfamiliar name; cannot confirm it is a chess engine.
+- Sorgenkind 0.4 (×1): **to the Inbox** (judge unsure) as Sorgenkind (heisenbug): German word meaning 'problem child'; cannot confirm it is a chess engine.
+- SpaceDog 0.97.7 64-bit (×1): **to the Inbox** (judge unsure) as SpaceDog (heisenbug): Possibly a real engine, but I cannot confirm it.
+- Spaghet BologNNese 1.0 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Spaghet BologNNese (heisenbug): Possibly a real neural-network engine, but I cannot confirm it.
+- Spark 1.0 64-bit 4CPU (×1): **to the Inbox** as Spark (race): Spark is a real chess engine with a CCRL listing.
+- Spartan 1.0 (×1): **to the Inbox** (judge unsure) as Spartan (race): Possibly a real engine, but I cannot confirm it.
+- Special games (×1): not an answer: A category phrase, not a chess engine.
+- SpiderChess 070603 (×1): **to the Inbox** (judge unsure) as SpiderChess (heisenbug): Could be a variant or an engine; cannot confirm which.
+- Spike 1.4 Leiden 4CPU (×1): the model's name 'Spike' is already in the bank: Spike is a real chess engine with CCRL and CPW presence.
+- Squared-chess 1.3.0 64-bit (×1): **to the Inbox** (judge unsure) as Squared-chess (heisenbug): Sounds like a variant or GUI; cannot confirm it is an engine.
+- Starzix 6.0 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Starzix (heisenbug): Unfamiliar name; cannot confirm it is a chess engine.
+- Stash 37.0 64-bit 4CPU (×1): the model's name 'Stash' is already in the bank: Stash is a real Stockfish-derived chess engine with CCRL ratings.
+- Stellar 1.4.3 64-bit (×1): **to the Inbox** (judge unsure) as Stellar (heisenbug): Possibly a real engine, but I cannot confirm it.
+- StockDory Koi 0.3 64-bit (×1): **to the Inbox** (judge unsure) as StockDory Koi (heisenbug): Stockfish-style name; cannot confirm it is a real engine.
+- StockNemo 5.7.0.0 64-bit (×1): **to the Inbox** as StockNemo (race): StockNemo is a real Stockfish-based chess engine.
+- Stockfish 19 64-bit 4CPU (×1): the model's name 'Stockfish' is already in the bank: Stockfish is the best-known open-source chess engine.
+- Storm 0.6 (×1): the model's name 'Storm' is already in the bank: Possibly a real engine, but I cannot confirm it.
+- Storm by Theo van der Storm (×1): the model's name 'Storm' is already in the bank: May refer to a real engine by that author, but I cannot confirm it.
+- Stormphrax 8.0.0 64-bit 4CPU (×1): **to the Inbox** as Stormphrax (race): Stormphrax is a real UCI chess engine by Ciekce, listed on CCRL.
+- Strelka 5.5 64-bit (×1): the model's name 'Strelka' is already in the bank: Strelka is a real chess engine by Vladimir Medvedev, with a CCRL rating.
+- Strong Malt 2.0 64-bit (×1): **to the Inbox** (judge unsure) as Strong Malt (heisenbug): I do not recognise this as a chess engine, so it needs review.
+- Sturddle 2.7.0 64-bit (×1): **to the Inbox** as Sturddle (race): Sturddle is a real UCI chess engine that appears on CCRL.
+- Sungorus 1.4 64-bit (×1): the model's name 'Sungorus' is already in the bank: Sungorus is a real open-source chess engine with a Chess Programming Wiki page.
+- Supernova 2.4 64-bit (×1): **to the Inbox** as Supernova (race): Supernova is a real chess engine by Alexandru Mocanu, listed on CCRL.
+- Superultra 2.0 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Superultra (heisenbug): I am not certain this engine exists, so it needs review.
+- Surprise 4.3b13 (×1): **to the Inbox** as Surprise (race): Surprise is a real chess engine with releases listed on CCRL.
+- Svart 6 64-bit (×1): **to the Inbox** as Svart (race): Svart is a real UCI chess engine with a CCRL rating.
+- Swedish Chess Computer Association (×1): not an answer: This is an organisation, not a chess-playing program.
+- Sykora 4.0 64-bit (×1): **to the Inbox** as Sykora (race): Sykora is a real chess engine listed on CCRL.
+- TBS MMOTBS (×1): **to the Inbox** (judge unsure) as TBS MMOTBS (heisenbug): I cannot identify this as a chess engine, so it needs review.
+- THE CHESS PORTAL (×1): not an answer: This is a chess website, which the prompt excludes.
+- TJchess 1.3 64-bit (×1): **to the Inbox** as TJchess (race): TJchess is a real chess engine by Tomasz Jaskuła, listed on CCRL.
+- TSCP 1.81 (×1): the model's name 'TSCP' is already in the bank: TSCP (Tom's Simple Chess Program) is a real engine with a Chess Programming Wiki page.
+- Taltos rev118 64-bit (×1): **to the Inbox** as Taltos (race): Taltos is a real chess engine with a CCRL rating.
+- Tantabus 2.0.0 64-bit (×1): **to the Inbox** as Tantabus (race): Tantabus is a real UCI chess engine listed on CCRL.
+- Tao 5.6 (×1): **to the Inbox** as Tao (race): Tao is a real chess engine with multiple versions listed on CCRL.
+- Tarnished 6.0-Eternal 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Tarnished (heisenbug): I am not certain this engine exists, so it needs review.
+- Tcheran 12.0 64-bit 4CPU (×1): **to the Inbox** as Tcheran (race): Tcheran is a real chess engine by Pascal Georges with a CCRL rating.
+- Tech 2 (×1): **to the Inbox** as Tech 2 (race): Tech is a real chess engine family by Gerd Isenberg with a Chess Programming Wiki page.
+- Tech 3 (×1): **to the Inbox** as Tech 3 (race): Tech 3 is a real version in the Tech chess engine family.
+- Tech 3 by Alexander Szabo (×1): the model's name 'Tech 3' is **in the Inbox only: still rejected in play**: Tech 3 is a real chess engine; the author attribution is extra text.
+- Teki 2 64-bit (×1): **to the Inbox** (judge unsure) as Teki 2 (heisenbug): I am not certain of this engine's existence, so it needs review.
+- Terra 3.4 (×1): **to the Inbox** as Terra (race): Terra is a real chess engine with releases listed on CCRL.
+- Testing (×1): not an answer: A generic word, not a named chess engine.
+- Texel 1.12 64-bit 4CPU (×1): the model's name 'Texel' is already in the bank: Texel is a known open-source chess engine by Peter Österlund, listed on CCRL.
+- The Baron 3.44 64-bit 4CPU (×1): **to the Inbox** as The Baron (heisenbug): The Baron is a chess engine with CCRL ratings.
+- The Bernstein Chess Program (×1): **to the Inbox** as Bernstein Chess Program (race): An early 1957 chess program by Alex Bernstein, documented on the Chess Programming Wiki.
+- The Fox (×1): **to the Inbox** (judge unsure) as The Fox (heisenbug): I cannot confirm whether this is a chess engine with a CPW page or CCRL rating.
+- The Turk by Yngvi Björnsson and Andreas Junghanns (×1): the model's name 'The Turk' is **in the Inbox only: still rejected in play**: Possibly a real chess program by these researchers, but I cannot verify it.
+- Thesis (×1): **to the Inbox** (judge unsure) as Thesis (heisenbug): Possibly a chess engine, but I cannot verify it.
+- Thinker 5.4c Inert 64-bit 4CPU (×1): **to the Inbox** as Thinker (race): Thinker is a chess engine with a CCRL-listed build.
+- This list may not reflect recent changes (×1): not an answer: This is page text, not an engine.
+- Thom 1.1.0 64-bit (×1): **to the Inbox** as Thom (heisenbug): Thom is a chess engine with CCRL ratings.
+- Thor's Hammer 2.28 (×1): **to the Inbox** as Thor's Hammer (heisenbug): Thor's Hammer is a chess engine listed on CCRL.
+- Thrawn 3.3 64-bit (×1): **to the Inbox** as Thrawn (heisenbug): Thrawn is a chess engine with CCRL ratings.
+- Tie-breaking in Swiss-system tournaments (×1): not an answer: A tournament concept, not an engine.
+- Tigran 2.4n 64-bit (×1): **to the Inbox** as Tigran (heisenbug): Tigran is a chess engine with CCRL ratings.
+- Timeline Versus de scachis (×1): not an answer: A garbled reference to a medieval chess treatise, not an engine.
+- Tiny Chess 1.46 64-bit (×1): **to the Inbox** (judge unsure) as Tiny Chess (heisenbug): Possibly a real chess engine, but I cannot verify it.
+- Titan 1.1.0 64-bit 4CPU (×1): the model's name 'Titan' is already in the bank: Titan is a chess engine with CCRL ratings.
+- Toad 3.0.0 64-bit (×1): **to the Inbox** as Toad (heisenbug): Toad is a chess engine with CCRL ratings.
+- Toledo = Toledo 2000 by Gerardo Castaño Recio (×1): **to the Inbox** (judge unsure) as Toledo 2000 (heisenbug): I cannot verify this specific Toledo 2000 engine or its author.
+- Toledo by Óscar Toledo Gutiérrez (×1): the model's name 'Toledo Nanochess' is already in the bank: Toledo Nanochess is a famous tiny chess program by Óscar Toledo Gutiérrez, documented on the Chess Programming Wiki.
+- Tom Thumb 0.2 64-bit (×1): **to the Inbox** (judge unsure) as Tom Thumb (heisenbug): Possibly a real chess engine, but I cannot verify it.
+- Topple 0.8.1 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Topple (heisenbug): Possibly a chess engine with a CCRL entry, but I cannot verify it.
+- Torch v4d 64-bit 4CPU (×1): the model's name 'Torch' is already in the bank: Possibly a chess engine with a CCRL entry, but I cannot verify it.
+- Tornado 9.0 64-bit (×1): the model's name 'Tornado' is already in the bank: Tornado is a chess engine with CCRL ratings.
+- Trace 1.36 (×1): **to the Inbox** (judge unsure) as Trace (heisenbug): Possibly a chess engine, but I cannot verify it.
+- Transgender people in chess (×1): not an answer: A topic about people, not a chess-playing program.
+- Trinity 1.0.0 64-bit (×1): **to the Inbox** as Trinity (race): Trinity is a UCI chess engine with a CCRL rating.
+- Trinket 3.5.0 64-bit (×1): **to the Inbox** as Trinket (race): Trinket is a UCI chess engine listed on CCRL.
+- Triumviratus 8.0 64-bit 4CPU (×1): **to the Inbox** as Triumviratus (heisenbug): Triumviratus is a UCI chess engine with a CCRL rating.
+- Truncator 1.0 64-bit (×1): **to the Inbox** as Truncator (race): Truncator is a UCI chess engine listed on CCRL.
+- Tucano 12.00 64-bit 4CPU (×1): the model's name 'Tucano' is already in the bank: Tucano is a chess engine by Alcides Schulz with a Chess Programming Wiki page.
+- Tunguska 2.2 64-bit (×1): **to the Inbox** as Tunguska (heisenbug): Tunguska is a UCI chess engine listed on CCRL.
+- Turbo Chess by Chris A. Thornton (×1): **to the Inbox** as Turbo Chess (race): Turbo Chess is a historical chess program with a Chess Programming Wiki entry.
+- Turbo Chess by Kaare Danielsen (×1): the model's name 'Turbo Chess' is **in the Inbox only: still rejected in play**: Turbo Chess is a historical chess program with a Chess Programming Wiki entry.
+- Turbulence 0.0.8 64-bit (×1): **to the Inbox** as Turbulence (heisenbug): Turbulence is a UCI chess engine listed on CCRL.
+- Twisted Logic 20100131x 64-bit (×1): **to the Inbox** as Twisted Logic (heisenbug): Twisted Logic is a UCI chess engine listed on CCRL.
+- Typhoon 1.00-348 (×1): **to the Inbox** as Typhoon (race): Typhoon is a chess engine by Rudolf Huber with a CCRL rating.
+- Tytan 9.3 (×1): the model's name 'Tytan' is already in the bank: Tytan is a UCI chess engine listed on CCRL.
+- UCI and Winboard download page (×1): not an answer: A web page about protocols, not a chess engine.
+- USC CP (×1): **to the Inbox** (judge unsure) as USC CP (heisenbug): I do not recognise this as a chess engine and cannot confirm it.
+- Ufim 8.02 (×1): **to the Inbox** as Ufim (race): Ufim is a Russian chess engine with a CCRL rating.
+- Uralochka 3.42a 64-bit 4CPU (×1): **to the Inbox** as Uralochka (heisenbug): Uralochka is a Russian chess engine by Vladimir Medvedev with a Chess Programming Wiki page.
+- Ursus 1.1.0 64-bit (×1): **to the Inbox** as Ursus (heisenbug): Ursus is a UCI chess engine listed on CCRL.
+- Vajolet2 3.2 64-bit (×1): **to the Inbox** as Vajolet2 (heisenbug): Vajolet2 is a UCI chess engine by Marco Belli with a CCRL rating.
+- VanillaChess 2.6g (×1): **to the Inbox** as VanillaChess (heisenbug): VanillaChess is a UCI chess engine listed on CCRL.
+- Various Engine Classifications (×1): not an answer: A classification topic, not a chess-playing program.
+- Velvet 8.1.1 64-bit 4CPU (×1): the model's name 'Velvet' is already in the bank: Velvet is a chess engine by Fabio Gobbato with a Chess Programming Wiki page.
+- Vengeance 3.0.0 64-bit (×1): **to the Inbox** as Vengeance (heisenbug): Vengeance is a UCI chess engine listed on CCRL.
+- VeryChess 0.11.0 64-bit (×1): **to the Inbox** as VeryChess (heisenbug): VeryChess is a UCI chess engine listed on CCRL.
+- Vice 1.0 64-bit (×1): the model's name 'Vice' is already in the bank: Vice is a chess engine by Richard Allbert with a Chess Programming Wiki page.
+- Video assistant referee system (×1): not an answer: VAR is a football refereeing technology, not a chess program.
+- Vienna University of Technology (×1): not an answer: A university, not a chess engine.
+- Viridithas 20.0.0 64-bit 4CPU (×1): the model's name 'Viridithas' is already in the bank: Viridithas is a strong UCI chess engine listed on CCRL.
+- WChess 1.06 (×1): **to the Inbox** (judge unsure) as WChess 1.06 (heisenbug): Unfamiliar; may be a chess GUI rather than an engine.
+- Wahoo 4.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Wahoo 4.0.0 64-bit (heisenbug): Possibly a UCI engine, but I cannot confirm it.
+- Warrior 1.0.3 (×1): **to the Inbox** (judge unsure) as Warrior 1.0.3 (race): Possibly a UCI engine, but I cannot confirm it.
+- Wasp 6.50 64-bit 4CPU (×1): the model's name 'Wasp' is already in the bank: Wasp is a well-known UCI chess engine by Dan Honeycutt, listed on CCRL.
+- Waxman 2022 (×1): **to the Inbox** (judge unsure) as Waxman 2022 (heisenbug): Unfamiliar; cannot tell whether it is a chess engine.
+- Weak 1.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Weak 1.0.0 64-bit (heisenbug): Possibly a UCI engine, but I cannot confirm it.
+- Website engines by Ed Schröder (×1): not an answer: Page text, not the name of a chess engine.
+- Weiawaga 6.0 64-bit (×1): **to the Inbox** (judge unsure) as Weiawaga 6.0 64-bit (heisenbug): Possibly a UCI engine, but I cannot confirm it.
+- Weini 0.0.23 64-bit (×1): **to the Inbox** (judge unsure) as Weini 0.0.23 64-bit (heisenbug): Unfamiliar; cannot tell whether it is a chess engine.
+- Weiss 2.0 64-bit 4CPU (×1): the model's name 'Weiss' is already in the bank: Weiss is a known UCI chess engine by Terje Kirstihagen, listed on CCRL.
+- What is the purpose of chess engines? (×1): not an answer: A question, not an engine name.
+- What separates the top engines from the rest? (×1): not an answer: A question, not an engine name.
+- WhiteCore 0.2 64-bit (×1): **to the Inbox** (judge unsure) as WhiteCore 0.2 64-bit (heisenbug): Possibly a UCI engine, but I cannot confirm it.
+- Why Not (×1): not an answer: A phrase or joke, not a chess engine.
+- WildCat 8 (×1): **to the Inbox** as WildCat (race): WildCat is a chess engine with a CCRL-listed version 8.
+- Willow 4.0 64-bit (×1): **to the Inbox** (judge unsure) as Willow 4.0 64-bit (heisenbug): Possibly a UCI engine, but I cannot confirm it.
+- Wilted 1.0.0.0 64-bit (×1): **to the Inbox** (judge unsure) as Wilted 1.0.0.0 64-bit (heisenbug): Possibly a UCI engine, but I cannot confirm it.
+- Winter 4.0 64-bit 4CPU (×1): the model's name 'Winter' is already in the bank: Winter is a known UCI chess engine by Jonathan Rosenthal, listed on CCRL.
+- World Chess Championship (×1): not an answer: A human chess event, not an engine.
+- World Chess Championship List (×1): not an answer: A list of human championships, not an engine.
+- World Chess Hall of Fame (×1): not an answer: An institution, not a chess engine.
+- World Computer Chess Championship (×1): not an answer: A competition, not a chess engine.
+- Wowl 1.3.8 (×1): **to the Inbox** as Wowl (race): Wowl is a UCI chess engine listed on CCRL.
+- Wuttang r2 64-bit (×1): **to the Inbox** (judge unsure) as Wuttang (heisenbug): I cannot confirm this engine from memory.
+- WyldChess 1.51 64-bit (×1): **to the Inbox** as WyldChess (race): WyldChess is a UCI chess engine listed on CCRL.
+- Xiphos 0.6 64-bit 4CPU (×1): the model's name 'Xiphos' is already in the bank: Xiphos is an open-source UCI chess engine by Milos Tatarevic.
+- Xpdnt 091007 (×1): **to the Inbox** (judge unsure) as Xpdnt (heisenbug): I cannot confirm this engine from memory.
+- Yace 0.99.87 (×1): the model's name 'Yace' is already in the bank: Yace is a chess engine with a Chess Programming Wiki entry.
+- Yakka 1.6 64-bit (×1): **to the Inbox** as Yakka (race): Yakka is a UCI chess engine listed on CCRL.
+- Ynode 0234 64-bit 4CPU (×1): **to the Inbox** as Ynode (race): Ynode is a UCI chess engine listed on CCRL.
+- Yukari 2025.11.1 64-bit (×1): **to the Inbox** as Yukari (heisenbug): Yukari is a Japanese UCI chess engine listed on CCRL.
+- ZCT 0.3.2451 (×1): **to the Inbox** (judge unsure) as ZCT (heisenbug): I cannot confirm this engine from memory.
+- Zahak 10.0 64-bit 4CPU (×1): **to the Inbox** as Zahak (race): Zahak is a UCI chess engine listed on CCRL.
+- Zangdar 5.00.02 64-bit 4CPU (×1): **to the Inbox** as Zangdar (race): Zangdar is a UCI chess engine listed on CCRL.
+- Zappa Mexico II 64-bit 4CPU (×1): **to the Inbox** as Zappa Mexico II (race): Zappa Mexico II is a chess engine by Anthony Cozzie listed on CCRL.
+- ZeroG 1.0.2 64-bit (×1): **to the Inbox** (judge unsure) as ZeroG (heisenbug): I cannot confirm this engine from memory.
+- Zeta Dva 0301 64-bit (×1): **to the Inbox** (judge unsure) as Zeta Dva (heisenbug): I cannot confirm this engine from memory.
+- Zeus 1.27 (×1): the model's name 'Zeus' is already in the bank: I cannot confirm this version of this engine from memory.
+- Zeus by Gerardo Castaño Recio (×1): the model's name 'Zeus' is already in the bank: I cannot confirm this attribution from memory.
+- Zevra 2.7 64-bit (×1): **to the Inbox** (judge unsure) as Zevra (heisenbug): I cannot confirm this engine from memory.
+- ZigQueen 6.6.0 64-bit (×1): **to the Inbox** as ZigQueen (race): ZigQueen is a UCI chess engine listed on CCRL.
+- Ziggurat 0.18 64-bit (×1): **to the Inbox** as Ziggurat (race): Ziggurat is a chess engine by David Norris listed on CPW.
+- Ziggurat by David Norris (×1): the model's name 'Ziggurat' is **in the Inbox only: still rejected in play**: Ziggurat is a chess engine by David Norris listed on CPW.
+- Ziggy by Henk Kuyer and Auke Punter (×1): **to the Inbox** (judge unsure) as Ziggy (heisenbug): I cannot confirm this attribution from memory.
+- Ziggy by Hrafn Eiríksson (×1): the model's name 'Ziggy' is **in the Inbox only: still rejected in play**: I cannot confirm this attribution from memory.
+- Zoidberg 0.1 (×1): **to the Inbox** (judge unsure) as Zoidberg (heisenbug): I cannot confirm this engine from memory.
+- Zoomies 5.2 64-bit (×1): **to the Inbox** (judge unsure) as Zoomies (heisenbug): I cannot confirm this engine from memory.
+- Zukertort Opening King's Indian Attack (×1): not an answer: A chess opening name, not an engine.
+- Zurichess Neuchatel 64-bit (×1): the model's name 'Zurichess' is already in the bank: Zurichess is a real engine by Alexandru Moisuc, and Neuchatel is one of its release names.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editing guidance, not an engine.
+- akimbo 1.0.0 64-bit (×1): **to the Inbox** as Akimbo (heisenbug): Akimbo is a real UCI chess engine listed on CCRL.
+- algebraic (×1): not an answer: A move notation system, not an engine.
+- amateurs (×1): not an answer: A generic word, not an engine.
+- annotation symbols (×1): not an answer: Chess notation symbols, not an engine.
+- backward (×1): not an answer: A generic word, not an engine.
+- bitbit 1.7 64-bit (×1): **to the Inbox** (judge unsure) as Bitbit (heisenbug): I cannot confirm this engine's existence or identity.
+- books (×1): not an answer: Generic word, not an engine.
+- by agreement (×1): not an answer: A phrase, not an engine.
+- byte-knight 4.0.0 64-bit (×1): **to the Inbox** as ByteKnight (race): ByteKnight is a real UCI chess engine listed on CCRL.
+- c4ke 3.0 64-bit (×1): **to the Inbox** as C4ke (heisenbug): C4ke is a real UCI chess engine listed on CCRL.
+- category (×1): not an answer: A generic word, not an engine.
+- chess engine (×1): not an answer: The generic category itself, not a named instance.
+- chess-at-nite (×1): **to the Inbox** (judge unsure) as Chess-at-nite (heisenbug): I cannot confirm this is a chess engine rather than a website or joke.
+- chess.cpp 4.10 64-bit (×1): **to the Inbox** (judge unsure) as chess.cpp (heisenbug): I cannot confirm this engine's existence or identity.
+- chess22k (×1): **to the Inbox** as Chess22k (heisenbug): Chess22k is a real chess engine listed on CCRL.
+- chess22k 1.14 64-bit (×1): the model's name 'Chess22k' is **in the Inbox only: still rejected in play**: Chess22k is a real chess engine; this is a version of it.
+- chess4j (×1): **to the Inbox** (judge unsure) as Chess4j (heisenbug): I am not certain whether this is a chess engine or a library.
+- chessground (×1): not an answer: A chess board UI library, not an engine.
+- chessplusplus 1.2.0 64-bit (×1): **to the Inbox** (judge unsure) as chessplusplus (heisenbug): I cannot confirm this engine's existence or identity.
+- clone (×1): not an answer: A generic word, not an engine.
+- clrsrc 1.4.0 64-bit (×1): **to the Inbox** (judge unsure) as Clrsrc (heisenbug): I cannot confirm this engine's existence or identity.
+- command-line interface (×1): not an answer: A general computing concept, not an engine.
+- connected (×1): not an answer: A chess term, not a chess engine.
+- consider supporting us (×1): not an answer: Website page text, not an engine.
+- contributors (×1): not an answer: Generic word, not an engine.
+- crem (×1): **to the Inbox** (judge unsure) as crem (heisenbug): Unrecognised name; cannot confirm whether it is a chess engine.
+- descriptive (×1): not an answer: Generic adjective, not an engine.
+- doping (×1): not an answer: Sports term, not an engine.
+- doubled (×1): not an answer: Chess pawn-structure term, not an engine.
+- early literature (×1): not an answer: Chess literature topic, not an engine.
+- endgame literature (×1): not an answer: Chess literature topic, not an engine.
+- engines (×1): not an answer: Generic plural, not a named engine.
+- female (×1): not an answer: Generic word, not an engine.
+- film (×1): not an answer: Generic word, not an engine.
+- first-move advantage (×1): not an answer: Chess concept, not an engine.
+- fortress (×1): not an answer: Chess endgame concept, not an engine.
+- glossary (×1): not an answer: Reference-page word, not an engine.
+- grandmasters (×1): not an answer: Chess players, not an engine.
+- graphical user interface (×1): not an answer: A GUI, which the prompt excludes.
+- graphical user interfaces (×1): not an answer: A GUI, which the prompt excludes.
+- iCE 4.0 64-bit 4CPU (×1): the model's name 'iCE' is already in the bank: Version string for the iCE chess engine, which is listed in CCRL.
+- ice4 v6.1 64-bit (×1): **to the Inbox** as Ice4 (heisenbug): Version string for the Ice4 chess engine, which is listed in CCRL.
+- improve this article (×1): not an answer: Wiki page text, not an engine.
+- iota (×1): **to the Inbox** (judge unsure) as iota (heisenbug): Unrecognised name; cannot confirm whether it is a chess engine.
+- isolated (×1): not an answer: Chess pawn-structure term, not an engine.
+- joke chess (×1): not an answer: A joke, not an engine.
+- lichess.org (×1): not an answer: A chess website, which the prompt excludes.
+- list (×1): not an answer: A generic word, not a chess engine.
+- m1.0 (×1): **to the Inbox** (judge unsure) as m1.0 (heisenbug): I don't recognise this as a chess engine, so it goes to review.
+- mainframes (×1): not an answer: Hardware category, not a chess engine.
+- matches (×1): not an answer: Not a chess engine.
+- monty 1.0.0 64-bit (×1): **to the Inbox** as Monty (race): Monty is a UCI chess engine by Jamie Whiting, listed on CCRL.
+- more citations (×1): not an answer: Not a chess engine.
+- nanoSzachy 4.0 64-bit (×1): the model's name 'nanoSzachy' is already in the bank: Likely a Polish chess engine, but I can't confirm it, so it goes to review.
+- news (×1): not an answer: Not a chess engine.
+- newspapers (×1): not an answer: Not a chess engine.
+- norms (×1): not an answer: Chess title term, not an engine.
+- novels (×1): not an answer: Not a chess engine.
+- opening books (×1): not an answer: Chess resource, not an engine.
+- opposition (×1): not an answer: Chess endgame concept, not an engine.
+- p4wn (×1): **to the Inbox** (judge unsure) as P4wn (heisenbug): I don't recognise this as a chess engine, so it goes to review.
+- paintings (×1): not an answer: Not a chess engine.
+- passed (×1): not an answer: Chess pawn term, not an engine.
+- paulchen332 (×1): **to the Inbox** (judge unsure) as paulchen332 (heisenbug): I don't recognise this as a chess engine, so it goes to review.
+- paulchen332 0.1.1 64-bit (×1): the model's name 'paulchen332' is **in the Inbox only: still rejected in play**: I don't recognise this as a chess engine, so it goes to review.
+- paw (×1): **to the Inbox** (judge unsure) as paw (heisenbug): I don't recognise this as a chess engine, so it goes to review.
+- pawn 4.0 64-bit 4CPU (×1): **to the Inbox** (judge unsure) as Pawn (heisenbug): Possibly a chess engine, but I can't confirm it, so it goes to review.
+- pawno (×1): **to the Inbox** (judge unsure) as Pawno (heisenbug): I don't recognise this as a chess engine, so it goes to review.
+- pawnocchio 2.0.1 64-bit 4CPU (×1): **to the Inbox** as Pawnocchio (race): Pawnocchio is a UCI chess engine by Jamie Whiting, listed on CCRL.
+- personal computers (×1): not an answer: Hardware category, not a chess engine.
+- pgnutil (×1): not an answer: A PGN utility, not a chess engine.
+- pikoSzachy 4.1 (×1): **to the Inbox** (judge unsure) as pikoSzachy (heisenbug): Likely a Polish chess engine, but I can't confirm it, so it goes to review.
+- play strength (×1): not an answer: A chess-strength concept, not a chess engine.
+- poetry (×1): not an answer: A literary form, not a chess engine.
+- removed (×1): not an answer: A generic word, not a chess engine.
+- rofChade 3.1 64-bit 4CPU (×1): the model's name 'rofChade' is already in the bank: rofChade is a real chess engine by Ronald Friederich, listed on CCRL and the Chess Programming Wiki.
+- scholar (×1): not an answer: Only the 'Scholar's mate' opening pattern is known, not an engine.
+- sdchess.ru (×1): not an answer: A chess website, which the prompt excludes.
+- short stories (×1): not an answer: A literary form, not a chess engine.
+- sireButItsAnEngine 1.1 64-bit (×1): not an answer: The name reads as a joke, not a real engine.
+- smartphones (×1): not an answer: A device category, not a chess engine.
+- smol.cs 1.61 64-bit (×1): **to the Inbox** (judge unsure) as smol.cs (heisenbug): I don't recognise this engine, so it needs review.
+- software (×1): not an answer: A generic category, not a named chess engine.
+- squared-chess (×1): already added to the Inbox earlier in this run: I don't recognise this as a chess engine; it may be a site or variant.
+- standard protocols (×1): not an answer: A general category, not a chess engine.
+- supercomputers (×1): not an answer: A hardware category, not a chess engine.
+- tablet computers (×1): not an answer: A hardware category, not a chess engine.
+- the exchange (×1): not an answer: A chess term for a trade of pieces, not an engine.
+- tomitankChess 7.0 64-bit (×1): the model's name 'tomitankChess' is already in the bank: tomitankChess is a real engine by Tomasz Michniewski, listed on CCRL and the Chess Programming Wiki.
+- triangulation (×1): not an answer: A chess manoeuvre, not a chess engine.
+- video game consoles (×1): not an answer: A hardware category, not a chess engine.
+- world rankings (×1): not an answer: A ranking list, not a chess engine.

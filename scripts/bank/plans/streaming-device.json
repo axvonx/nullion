@@ -36,42 +36,42 @@
  ],
  "covers": {
   "streaming sticks and dongles": [
-   "Category:Streaming media systems",
    "Category:Digital media players",
    "Category:Google hardware",
+   "Category:Streaming media systems",
    "kernel",
    "src/linux"
   ],
   "streaming set-top boxes": [
-   "Category:Streaming media systems",
    "Category:Digital media players",
    "Category:Microconsoles",
-   "src/xnu",
-   "src/linux"
+   "Category:Streaming media systems",
+   "src/linux",
+   "src/xnu"
   ],
   "commercially sold Android TV and Google TV boxes": [
-   "Category:Streaming media systems",
    "Category:Digital media players",
    "Category:Google hardware",
-   "torvalds/linux/arch/arm64/boot/dts/amlogic",
-   "src/linux"
+   "Category:Streaming media systems",
+   "src/linux",
+   "torvalds/linux/arch/arm64/boot/dts/amlogic"
   ],
   "DVRs and recorder boxes": [
-   "Category:Streaming media systems",
    "Category:Digital media players",
+   "Category:Streaming media systems",
    "kernel",
    "src/linux"
   ],
   "place-shifting and home media-server appliances": [
-   "Category:Streaming media systems",
    "Category:Digital media players",
+   "Category:Streaming media systems",
    "kernel",
    "src/linux"
   ],
   "early and defunct network media players": [
    "Category:Digital media players",
-   "Category:Streaming media systems",
    "Category:Microconsoles",
+   "Category:Streaming media systems",
    "src/linux"
   ]
  }

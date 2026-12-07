@@ -1,0 +1,181 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## programming-language · Name a programming language
+- /pub/languages/setl2 at cs.nyu.edu · ×1
+- 99 Bottles of Beer · ×1
+- <bigwig> · ×1
+- A FAQ on Modula-2 · ×1
+- A First Guide to Postscript · ×1
+- A Gentle Introduction to ML · ×1
+- A Guide to the S Language · ×1
+- A Short Introduction to the ABC Language · ×1
+- AMPL Modeling language for Mathematical programming · ×1
+- APL FAQ at University of Waterloo · ×1
+- Ackermann function · ×1
+- Alloy resources at ftp.funet.fi · ×1
+- Amicable numbers · ×1
+- Amiga E on the Web · ×1
+- BLISS Language Reference Manual · ×1
+- Back to index · ×1
+- Bernoulli numbers · ×1
+- Bitwise operations · ×1
+- Book about D · ×1
+- Business Rules! · ×1
+- C Resources on the web · ×1
+- CHILL Homepage · ×1
+- CLiki for the TUNES project · ×1
+- CORN Programming language · ×1
+- Cholesky decomposition · ×1
+- Clean Homepage · ×1
+- Common Lisp the Language · ×1
+- Continued fractions · ×1
+- Cyclic redundancy check · ×1
+- D compiler · ×1
+- D frontend for GCC · ×1
+- D programming reference · ×1
+- Egyptian fractions · ×1
+- Egyptian hieroglyphs · ×1
+- Eight queens puzzle · ×1
+- Encyklopedic article · ×1
+- Erlang Systems · ×1
+- Example-centric programming · ×1
+- Fibonacci sequence · ×1
+- Flexus COBOL · ×1
+- Forth Information on Taygeta · ×1
+- Fortran related links · ×1
+- Front page of rosettacode.org · ×1
+- Fujitsu COBOL · ×1
+- Function definition · ×1
+- GNU E at ftp.cs.wisc.edu · ×1
+- GNU Free Documentation License · ×1
+- Gaussian elimination · ×1
+- Greatest common divisor · ×1
+- Gwydion Dylan · ×1
+- Hello world program · ×1
+- Hello world program Hello world/Text · ×1
+- Hofstadter Q sequence · ×1
+- Home of the REBOL Language · ×1
+- ICI at ftp.ntua.gr · ×1
+- Ian's Rexx title page · ×1
+- Introduction to Pliant Programming Language · ×1
+- J Software · ×1
+- JavaSoft Home Page · ×1
+- Kx Systems · ×1
+- LOGO computer programming language for learners · ×1
+- Learn to Program with Lingo! · ×1
+- Least common multiple · ×1
+- Leonardo numbers · ×1
+- Levenshtein distance · ×1
+- Links "The Fortress Language Spec v0.618 · ×1
+- Look-and-say sequence · ×1
+- Lucas–Lehmer primality test · ×1
+- MC# Home page · ×1
+- Macros for every purpose · ×1
+- Main page for the programming language JOY · ×1
+- Martin Richards's BCPL Reference Manual · ×1
+- Miller–Rabin primality test · ×1
+- Modula-3 Home Page · ×1
+- Modula-3 Resource Page · ×1
+- National Instruments LabVIEW page · ×1
+- Nemerle home page · ×1
+- NeoSoft Corporation · ×1
+- NetRexx at IBM · ×1
+- Non-English-based · ×1
+- Numerical integration · ×1
+- Obliq Quick Start · ×1
+- Octave Home Page · ×1
+- Official website · ×1
+- Open Directory's entry on Algol · ×1
+- OpenVMS Documentation · ×1
+- Optimizing Oberon-2 Compiler · ×1
+- PL/I resources · ×1
+- Pascal Programming · ×1
+- Pascal's triangle · ×1
+- Phantom Home Page · ×1
+- Primorial numbers · ×1
+- Programming with Sets · ×1
+- Prolog Resource Guide · ×1
+- Python Language Home Page · ×1
+- Rexx Language Association website · ×1
+- Rock-paper-scissors · ×1
+- Rot13 —a simple letter substitution cipher · ×1
+- Ruby Home Page · ×1
+- Runge–Kutta method · ×1
+- SNOBOL LANGUAGE WEB PAGE · ×1
+- Sather home page · ×1
+- Sierpinski triangle · ×1
+- Simula history · ×1
+- Sisal Lives · ×1
+- SmallEiffel The GNU Eiffel Compiler · ×1
+- Sorting algorithms · ×1
+- Square-free integers · ×1
+- Steinar Knutsen · ×1
+- Stem-and-leaf display · ×1
+- Tcl Developer Site · ×1
+- The <bigwig> Project · ×1
+- The ALF System · ×1
+- The Alan Home Pages · ×1
+- The BASIC Archives · ×1
+- The BETA Home Page · ×1
+- The Blue Page · ×1
+- The D Programming Language · ×1
+- The Elf Meta-Language · ×1
+- The ForthFreak wiki · ×1
+- The GNU Awk User's Guide · ×1
+- The G�del Programming Language · ×1
+- The Home of the Brave Ada Programmers · ×1
+- The Icon Programming Language · ×1
+- The Limbo Programming Language · ×1
+- The MathWorks · ×1
+- The Mercury home page · ×1
+- The Miranda Programming Language · ×1
+- The Mozart Programming System · ×1
+- The Occam Archive · ×1
+- The Official Euphoria Programming Page · ×1
+- The Perl Language Home Page · ×1
+- The Programming Language Lua · ×1
+- The R Project for Statistical Computing · ×1
+- The SNOBOL Programming Language · ×1
+- The SR Programming Language · ×1
+- The Self Project · ×1
+- The ZPL Parallell Programming Language · ×1
+- The cT Programming Language Archives · ×1
+- Thue–Morse sequence · ×1
+- Trigonometric functions · ×1
+- Turing and Object Oriented Turing Home Page · ×1
+- UW Cecil/Vortex Project · ×1
+- User's Reference to B · ×1
+- VYSOR Integration Inc · ×1
+- Visual Basic · ×1
+- Visual Basic Instinct · ×1
+- WWW C++ Information · ×1
+- Who Knew You Could Do That with RPG IV? · ×1
+- Works from desktop to Internet · ×1
+- Xiaolin Wu's line algorithm · ×1
+- Zebra Puzzle or Einstein riddle · ×1
+- Zeckendorf representation · ×1
+- algorithms · ×1
+- chrestomathy · ×1
+- comp.lang.objective-c Newsgroup FAQs · ×1
+- de Bruijn sequence · ×1
+- domain-specific languages · ×1
+- elastiC World · ×1
+- esoteric programming languages · ×1
+- executable · ×1
+- ferite.org · ×1
+- ftp://ftp.gmd.de/if-archive/programming/ · ×1
+- ftp://ftp.gmd.de/if-archive/programming/hugo/ · ×1
+- ftp://ftp.gmd.de/if-archive/programming/tads/ · ×1
+- imperative · ×1
+- index page · ×1
+- markup languages · ×1
+- programming · ×1
+- programming languages · ×1
+- programming paradigms · ×1
+- roots of a function · ×1
+- sister projects · ×1
+- their own page · ×1
+- wiki · ×1
+- www .rosettacode .org · ×1
+- www.smalltalk.org Main Page · ×1
+

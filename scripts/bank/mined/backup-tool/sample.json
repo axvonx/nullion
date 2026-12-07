@@ -1,0 +1,134 @@
+[
+ {
+  "name": "Dropsuite",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Macrium Reflect",
+  "aliases": [
+   "Macrium"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Redo Rescue",
+  "aliases": [
+   "Redo Backup and Recovery"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "BackupPC",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Jungle Disk",
+  "aliases": [],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Backup Exec",
+  "aliases": [
+   "Symantec Backup Exec",
+   "Veritas Backup Exec"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Bacula",
+  "aliases": [
+   "Bacula Enterprise",
+   "bacula backup"
+  ],
+  "tier": "Race condition"
+ },
+ {
+  "name": "Cohesity",
+  "aliases": [
+   "Cohesity DataProtect"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "grsync",
+  "aliases": [],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Novabackup",
+  "aliases": [
+   "NovaStor NovaBackup"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Proxmox Backup Server",
+  "aliases": [
+   "PBS"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Partimage",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Windows Home Server",
+  "aliases": [
+   "WHS"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Kup Backup System",
+  "aliases": [
+   "plasma5-kup",
+   "plasma6-kup",
+   "Kup"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Arcserve",
+  "aliases": [
+   "CA ARCserve",
+   "ARCserve Backup"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "Kopia",
+  "aliases": [
+   "kopia-ui-bin"
+  ],
+  "tier": "Memory leak"
+ },
+ {
+  "name": "Attix5 Online Backup",
+  "aliases": [
+   "Symantec Online Backup"
+  ],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "consul-backinator",
+  "aliases": [],
+  "tier": "Heisenbug"
+ },
+ {
+  "name": "Duplicity",
+  "aliases": [
+   "Duplicity (software)",
+   "duplicity backup"
+  ],
+  "tier": "Null pointer exception"
+ },
+ {
+  "name": "rdedup",
+  "aliases": [],
+  "tier": "Heisenbug"
+ }
+]

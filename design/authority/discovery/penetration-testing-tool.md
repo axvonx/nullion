@@ -1,0 +1,14 @@
+# Authority discovery: penetration-testing-tool (Name a penetration testing tool)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://raw.githubusercontent.com/BlackArch/blackarch-site/master/data/tools: head 45/55, bank 50/67, 0 list items. Plain-text data file behind blackarch.org/tools.html, listing BlackArch's roughly 2,800+ pentest tools with descriptions and groups. Easiest of these to parse.
+- ★ candidate https://blackarch.org/tools.html: head 45/55, bank 48/67, 2935 list items. BlackArch Linux's official full tool table (name, version, category, description)
+  - new to the bank (examples): 0d1n, 0trace, 3proxy, 3proxy-win32, 42zip, a2sv, abcd, above, abuse-ssl-bypass-waf, acccheck, ace, aclpwn, activedirectoryenum, ad-ldap-enum, ad-miner, adape-script, adaptix-c2, adassault, adenum, adexplorersnapshot
+- ★ candidate https://www.kali.org/tools/all-tools: head 44/55, bank 48/67, 4465 list items. Kali Linux's official index of every security and penetration testing tool it packages
+  - new to the bank (examples): 0trace $ 0trace.sh, $ sendprobe, $ usleep, 7zip 7zip $ 7z, $ 7za, $ 7zr, $ p7zip, 7zip-standalone $ 7zz, above $, $ adaptixserver, aesfix $, aeskeyfind $, $ affcompare, $ affconvert, $ affcopy, $ affcrypto, $ affdiskprint, $ affinfo, $ affix, $ affrecover
+- ★ candidate https://github.com/fabacab/awesome-pentest: head 41/55, bank 47/67, 735 list items. Widely cited community-maintained awesome-pentest list of tools, grouped by category (scanners, exploitation, cracking, OSINT, etc.)
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- ★ candidate https://github.com/Muhammd/Awesome-Pentest: head 33/55, bank 34/67, 368 list items. Another awesome-pentest list of tools, grouped by category (vulnerability scanners, network, wireless, web exploitation, crackers)
+  - new to the bank (examples): Training, Certifications, Customize Copilot, Integrations, Explore Trending repos, GitHub Sponsors, Developer articles, Small and medium teams, Startups, Nonprofits, By Industry Healthcare, Financial services, Manufacturing, Government, See all industries, Customer Stories, Business insights, Trust Center, Resource center, Blog
+- · https://www.kali.org/docs/tools/removed-tools/: head 4/55, bank 3/67, 137 list items. Kali's official list of tools that were removed from the distro; adds older and legacy pentest tools

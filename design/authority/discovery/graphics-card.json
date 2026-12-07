@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Lists_of_graphics_cards",
+   "why": "Wikipedia index of the per-vendor graphics card and GPU lists. Use it as the seed page to find the vendor lists below."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Nvidia_graphics_processing_units",
+   "why": "Spec tables for every Nvidia product, from NV1, RIVA and GeForce 256 to the GeForce RTX 40/50 series, plus Quadro/RTX, Tesla, data-centre parts and virtual GPU (GRID) lines."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units",
+   "why": "Spec tables for ATI and AMD products, including Wonder, Mach, Rage, Radeon, FirePro/Radeon Pro and Instinct. Some columns name microarchitectures, which the category excludes, so filter them out."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Intel_graphics_processing_units",
+   "why": "Intel graphics products: i740, Extreme Graphics, GMA, HD/Iris/UHD, Iris Xe, Arc and Data Center GPU lines."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_discrete_and_integrated_graphics_processing_units",
+   "why": "Cross-vendor list that also covers other makers such as Matrox, S3, 3dfx Voodoo and XGI Volari."
+  },
+  {
+   "url": "https://www.techpowerup.com/gpu-specs/",
+   "why": "TechPowerUp GPU spec database, a maintained registry of graphics products from many vendors and eras, filterable by brand and year. The free version may only include a curated subset, and it lists board-partner cards too, which the category excludes."
+  }
+ ]
+}

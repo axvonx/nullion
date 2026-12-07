@@ -1,0 +1,271 @@
+{
+ "BEAT": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BEAT0": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "BEAT0",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BEAT1": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "BEAT1",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BEAT2": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "BEAT2",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BEAT3": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "BEAT3",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BEAT4": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "BEAT4",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "BFT-SMaRt": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "Bessani et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Bessani et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ben-Or Randomized Consensus": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "Ben-Or et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Ben-Or et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ben-Or's Binary Consensus": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Ben-Or’s binary consensus",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ben-Or's Randomized Consensus": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Ben-Or’s Randomized Consensus",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "ByzCoin": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Kogias et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CheapBFT": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "DAG-Rider": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-haiku-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EZBFT": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Feldman-Micali": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+   "text": "Feldman-Micali [ 24 ]",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GBCAST": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+   "text": "gbcast",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "GHOST": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Sompolinsky and Zohar",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "HQ": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "HQ Replication": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "Kotla and Dahlin",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Kotla and Dahlin",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Interactive Consistency": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Interactive Consistency",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Katz-Koo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+   "text": "Katz-Koo [ 25 ]",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "King-Saia": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "King and Saia",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MinBFT": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Nakamoto consensus": [
+  {
+   "source": "model memory",
+   "under": "probe.json",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OmniLedger": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Kokoris-Kogias et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Oral Messages": [
+  {
+   "source": "https://arxiv.org/html/2204.03181v3",
+   "text": "Pease et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Paxos": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Paxos_(computer_science)",
+   "text": "Basic Paxos",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Q/U": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Quantum Byzantine agreement": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Consensus_(computer_science)",
+   "text": "Quantum Byzantine agreement",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "RBFT": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SecureRing": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Kihlstrom et al",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "TTP": [
+  {
+   "source": "https://arxiv.org/html/2407.19863v3",
+   "text": "Kopetz and Grunsteidl",
+   "via": "authority-finds.py (consensus-protocol.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ]
+}

@@ -1,0 +1,530 @@
+# Missed-guess triage: unix-command.md (2026-12-07)
+
+## unix-command · Name a Unix command
+
+- 0BSD (×1): not an answer: A license identifier, not an executable program.
+- 1. Introduction (×1): not an answer: A man page section heading, not a command.
+- 2. Shell Command Language (×1): not an answer: A POSIX specification section title, not a command.
+- 3. Utilities (×1): not an answer: A POSIX specification section title, not a command.
+- <ESC> (×1): not an answer: A keyboard key, not a command.
+- <control>-D (×1): not an answer: A keyboard shortcut, not a command.
+- <control>-H (×1): not an answer: A keyboard shortcut, not a command.
+- <control>-T (×1): not an answer: A keyboard shortcut, not a command.
+- <control>-U (×1): not an answer: A keyboard shortcut, not a command.
+- <control>-V (×1): not an answer: A keyboard shortcut, not a command.
+- <control>-W (×1): not an answer: A keyboard shortcut, not a command.
+- APPLICATION USAGE (×1): not an answer: A man page section heading, not a command.
+- ASYNCHRONOUS EVENTS (×1): not an answer: A POSIX specification section heading, not a command.
+- AUTHOR (×1): not an answer: A man page section heading, not a command.
+- Abbreviate (×1): not an answer: An ex editor internal command, not an executable program.
+- About Manpages (×1): not an answer: A documentation topic, not a command.
+- Actions in lex (×1): not an answer: A section of lex documentation, not a command.
+- Addresses in ed (×1): not an answer: A section of ed documentation, not a command.
+- Addresses in sed (×1): not an answer: A section of sed documentation, not a command.
+- Addressing (×1): not an answer: A documentation topic, not a command.
+- Addressing in ex (×1): not an answer: A section of ex documentation, not a command.
+- Adjust Window (×1): not an answer: A UI action, not an executable program.
+- Algorithms (×1): not an answer: A general topic, not a command.
+- An introduction to the GNU Core Utilities (×1): not an answer: A document title, not a command.
+- Append Command (×1): not an answer: An ed/sed editor command, not an executable program.
+- Append at End-of-Line (×1): not an answer: A vi editor command, not a Unix executable.
+- Arbitrary-precision arithmetic (×1): not an answer: A concept; the command is bc, but this is not its name.
+- Arguments (×1): not an answer: A generic concept, not a command.
+- Arithmetic Functions (×1): not an answer: A man-page section heading, not a command.
+- Asynchronous Events (×1): not an answer: A POSIX concept, not a command.
+- BSD (×1): not an answer: An operating-system family, not a command.
+- Batch job control (×1): not an answer: A concept or section heading; the related command is batch, but this is not its name.
+- Benjamin Mako Hill (×1): not an answer: A person's name.
+- Bradley M. Kühn (×1): not an answer: A person's name.
+- Brian Fox (×1): not an answer: A person's name (the author of bash).
+- Build system (×1): not an answer: A concept; make is a build tool, but this is not a command name.
+- C-language (×1): not an answer: A programming language, not a command.
+- CHANGE HISTORY (×1): not an answer: A man-page section heading.
+- COLOPHON (×1): not an answer: A man-page section heading.
+- CONSEQUENCES OF ERRORS (×1): not an answer: A POSIX page section heading.
+- COPYRIGHT (×1): not an answer: A man-page section heading.
+- Categories Standard Unix programs (×1): not an answer: Page text, not a command name.
+- Change Command (×1): not an answer: A vi or ed editor command, not a Unix executable.
+- Change Current Directory (×1): not an answer: A description of cd, not its name.
+- Change Directory (×1): not an answer: A description of cd, not its name.
+- Change Folder (×1): not an answer: A generic description, not a command name.
+- Change to End-of-Line (×1): not an answer: A vi editor command, not a Unix executable.
+- Clear and Redisplay (×1): not an answer: A description of a terminal or readline action, not a command name.
+- Code File (×1): not an answer: A generic file type, not a command.
+- Combination Modes (×1): not an answer: A description of a mode, not a command name.
+- Command Descriptions in ex (×1): not an answer: A section heading in the ex man page, not an executable program.
+- Command Descriptions in vi (×1): not an answer: A section heading in the vi man page, not an executable program.
+- Command Escapes in mailx (×1): not an answer: A section heading in the mailx man page, not a command name.
+- Command History List (×1): not an answer: A shell concept described in man pages, not an executable program.
+- Command Line Editing (×1): not an answer: A shell feature heading, not an executable program.
+- Command Line Parsing in ex (×1): not an answer: A section heading in the ex man page, not a command name.
+- Commands (×1): not an answer: A generic word with no specific program named.
+- Commands in ed (×1): not an answer: A section heading in the ed man page, not a command name.
+- Commands in mailx (×1): not an answer: A section heading in the mailx man page, not a command name.
+- Completing the Program (×1): not an answer: Phrase from documentation text, not an executable program.
+- Concatenates (×1): not an answer: A verb from the cat description, not a command name.
+- Conflicts (×1): not an answer: A generic word, not an executable program.
+- Conformance Project's list of task (×1): not an answer: Fragment of text, not a command name.
+- Contributors (×1): not an answer: A man page section heading, not an executable program.
+- Control Modes (×1): not an answer: A terminal-settings concept heading, not an executable program.
+- Copy Command (×1): not an answer: A generic description; the actual program is cp, which is not named here.
+- Copy Messages (×1): not an answer: A mailx section or feature description, not a command name.
+- Current and Line Above (×1): not an answer: Documentation text, not an executable program.
+- DESCRIPTION (×1): not an answer: A standard man page section heading, not a command.
+- Data Keywords (×1): not an answer: Not an executable program.
+- Debugging the Parser (×1): not an answer: A section heading from parser documentation, not a command.
+- Declarations Section (×1): not an answer: A yacc/lex man page section heading, not a command.
+- Declare Aliases (×1): not an answer: Not a program name; alias and declare are shell builtins described by phrase here.
+- Declare Alternatives (×1): not an answer: Not a program name; the Debian command is update-alternatives, which is not named here.
+- Default Rules (×1): not an answer: A make documentation section heading, not an executable program.
+- Defective by Design (×1): not an answer: FSF campaign slogan, not a command.
+- Definitions in lex (×1): not an answer: Describes a section of a lex source file, not a command.
+- Delete Aliases (×1): **to the Inbox** as unalias (leak): Describes the shell utility unalias, which removes aliases and is in the POSIX utilities list.
+- Delete Character Before Cursor (×1): not an answer: A readline editing function, not a command.
+- Delete Character at Cursor (×1): not an answer: An editing function (readline or vi x), not an executable.
+- Delete Command (×1): not an answer: Generic description of a subcommand, not a named program.
+- Delete Messages (×1): not an answer: Describes mail's internal d subcommand, not an executable.
+- Delete Messages and Display (×1): not an answer: Describes a mailx subcommand, not an executable.
+- Delete to End-of-Line (×1): not an answer: A readline editing function, not a command.
+- Description File (×1): not an answer: Make's term for a Makefile, not a command.
+- Developer (×1): not an answer: A job title, not a command.
+- Diff -c or -C Output Format (×1): not an answer: Names an output format of diff, not the command itself.
+- Diff -e Output Format (×1): not an answer: Names an output format of diff, not the command itself.
+- Diff -f Output Format (×1): not an answer: Names an output format of diff, not the command itself.
+- Diff -u or -U Output Format (×1): not an answer: Names an output format of diff, not the command itself.
+- Diff Binary Output Format (×1): not an answer: Names an output format of diff, not the command itself.
+- Diff Default Output Format (×1): not an answer: Names an output format of diff, not the command itself.
+- Diff Directory Comparison Format (×1): not an answer: Names a diff output mode, not the command itself.
+- Direct Messages to mbox (×1): not an answer: Describes a mail save action, not an executable.
+- Discard Header Fields (×1): not an answer: Describes a mailx subcommand, not an executable.
+- Discard and Refresh (×1): not an answer: Generic UI action, not a command.
+- Display Beginning of Messages (×1): not an answer: Describes a mail viewing action, not an executable.
+- Display Current Message Number (×1): not an answer: Describes mailx's = subcommand, not an executable.
+- Display Header Summaries (×1): not an answer: Describes a mailx subcommand, not an executable.
+- Display Header Summary for Specified Messages (×1): not an answer: Describes a mailx subcommand, not an executable.
+- Display Information (×1): not an answer: A description of a task, not the name of a Unix command.
+- Display List of Folders (×1): not an answer: A description of a task, not the name of a Unix command.
+- Display Message (×1): not an answer: A description of a task, not the name of a Unix command.
+- Display Message Size (×1): not an answer: A description of a task, not the name of a Unix command.
+- Display Message with Header (×1): not an answer: A description of a task, not the name of a Unix command.
+- Display Position (×1): not an answer: A description of a task, not the name of a Unix command.
+- Documentation (×1): not an answer: A generic word, not a Unix command name.
+- ENVIRONMENT VARIABLES (×1): not an answer: A man page section heading, not a command.
+- EXAMPLES (×1): not an answer: A man page section heading, not a command.
+- EXIT STATUS (×1): not an answer: A man page section heading, not a command.
+- EXTENDED DESCRIPTION (×1): not an answer: A man page section heading, not a command.
+- Echo a String (×1): not an answer: A description of what echo does, not a command name.
+- Edit Command (×1): not an answer: A generic description, not a Unix command name.
+- Edit Message with Full-Screen Editor (×1): not an answer: A description of a task, not a Unix command name.
+- Edit Messages (×1): not an answer: A description of a task, not a Unix command name.
+- Edit Options in ex (×1): not an answer: A description of a task, not a Unix command name.
+- Edit Without Checking Command (×1): not an answer: A description of a task, not a Unix command name.
+- Edit the Alternate File (×1): not an answer: A description of a task, not a Unix command name.
+- Editing Commands in sed (×1): not an answer: A description of a topic, not a command name.
+- Enter ex Mode (×1): not an answer: A description of a mode, not a command name.
+- Error Handling (×1): not an answer: A generic concept, not a Unix command name.
+- Examine New File (×1): not an answer: A description of a task, not a Unix command name.
+- Examine Next File (×1): not an answer: A description of a task, not a Unix command name.
+- Examine Previous File (×1): not an answer: A description of a task, not a Unix command name.
+- Examples (×1): not an answer: A generic word or man page heading, not a command name.
+- Execute Commands Conditionally (×1): not an answer: A section heading from a man page, not a command name.
+- Execute an ex Command (×1): not an answer: A section heading from the vi/ex documentation, not a command name.
+- Exit Status (×1): not an answer: A man-page section heading describing exit codes, not a program.
+- Expression Patterns (×1): not an answer: A section heading from the awk man page, not a program.
+- Expressions in awk (×1): not an answer: A section heading from the awk man page, not a program.
+- External Symbols (×1): not an answer: A concept from linker documentation, not a command.
+- FOSS (×1): not an answer: An acronym for free and open-source software, not a program.
+- FUTURE DIRECTIONS (×1): not an answer: A man-page section heading, not a program.
+- Factors numbers (×1): not an answer: A phrase describing what the factor command does, not a command name.
+- Federico Heinz (×1): not an answer: A person's name, not a command.
+- File system (×1): not an answer: A concept, not an executable program.
+- Filename Command (×1): not an answer: A generic phrase, not the name of a real command.
+- Filename Determination (×1): not an answer: A POSIX section heading about pathname resolution, not a program.
+- Find Character in Current Line (×1): not an answer: A description of an editor action, not a command name.
+- Find Regular Expression (×1): not an answer: A description of a search feature, not a command name.
+- Follow Up Specified Messages (×1): not an answer: Not a real command name; it is a phrase with no matching program.
+- Free Software Foundation (×1): not an answer: An organization, not a command.
+- Free Software Foundation Europe (×1): not an answer: An organization, not a command.
+- Free Software Foundation anti-Windows campaigns (×1): not an answer: A campaign, not a command.
+- Free and open-source software portal (×1): not an answer: A Wikipedia portal page, not a command.
+- Functions (×1): not an answer: A generic programming concept, not a command.
+- GCC (×1): **to the Inbox** as GCC (npe): The GNU Compiler Collection, with a gcc(1) man page, part of the standard GNU Unix development toolchain.
+- GDB (×1): **to the Inbox** as GDB (leak): The GNU Debugger, with a gdb(1) man page, part of the standard GNU Unix development toolchain.
+- GID (×1): not an answer: A group ID concept; the related command is id, but GID itself is not a program.
+- GIMP (×1): not an answer: The GNU Image Manipulation Program is a GUI application, not part of a standard Unix toolset.
+- GMP (×1): not an answer: GMP is the GNU Multiple Precision Arithmetic Library, a C library with no matching Unix command.
+- GNAT Modified General Public License (×1): not an answer: This is a software license, not a program.
+- GNOME Core Applications (×1): not an answer: This is a collection of desktop applications, not a single Unix command.
+- GNU (×1): not an answer: GNU is the project name, not a command.
+- GNU Affero General Public License (×1): not an answer: This is a software license, not a program.
+- GNU Archimedes (×1): **to the Inbox** (judge unsure) as GNU Archimedes (heisenbug): I am not sure this is a command in a standard Unix toolset.
+- GNU Binutils (×1): not an answer: Binutils is a package of several tools (ld, as, nm, objdump), not one named command.
+- GNU Chess (×1): not an answer: A chess game is not part of POSIX, coreutils, util-linux, BSD userland or a comparable standard toolset.
+- GNU Core Utilities (×1): not an answer: This is the package name for the coreutils suite, not a single command.
+- GNU Coreutils (×1): not an answer: This is the package name for the coreutils suite, not a single command.
+- GNU Electric (×1): **to the Inbox** (judge unsure) as GNU Electric (heisenbug): I am not sure this is a command in a standard Unix toolset.
+- GNU Emacs (×1): **to the Inbox** as GNU Emacs (npe): The emacs executable has a man page and is a GNU Unix program, though it is not in POSIX or coreutils.
+- GNU Free Documentation License (×1): not an answer: This is a license, not a program.
+- GNU General Public License (×1): not an answer: This is a license, not a program.
+- GNU General Public License linking exception (×1): not an answer: This is a license clause, not a program.
+- GNU Go (×1): not an answer: A Go game is not part of POSIX, coreutils, util-linux, BSD userland or a comparable standard toolset.
+- GNU Health (×1): not an answer: This is hospital management software, not a Unix command in a standard toolset.
+- GNU Lesser General Public License (×1): not an answer: This is a software license, not a program.
+- GNU LilyPond (×1): not an answer: A music engraving program is not part of a standard Unix toolset.
+- GNU Manifesto (×1): not an answer: This is an essay, not a program.
+- GNU Octave (×1): not an answer: A numerical computing language is not part of a standard Unix toolset.
+- GNU Privacy Guard (×1): **to the Inbox** as GnuPG (race): The project is GnuPG, whose gpg command has a man page and is widely installed on Unix systems.
+- GNU Project (×1): not an answer: The GNU Project is an organisation, not a command.
+- GNU R (×1): not an answer: R is a statistical language and environment, not a standard Unix command.
+- GNU Taler (×1): not an answer: This is a payment system, not a Unix command.
+- GNU TeXmacs (×1): not an answer: A GNU document editor, not a command in a standard Unix toolset.
+- GNU/Linux naming controversy (×1): not an answer: A topic about naming, not a program.
+- GPL 2.0 (×1): not an answer: A software license, not a program.
+- GPL 3.0 (×1): not an answer: A software license, not a program.
+- GPL-2.0-only (×1): not an answer: An SPDX license identifier, not a program.
+- GPL-2.0-or-later (×1): not an answer: An SPDX license identifier, not a program.
+- GPL-3.0-or-later (×1): not an answer: An SPDX license identifier, not a program.
+- GRUB (×1): not an answer: A bootloader project; it is not itself a command in a standard Unix toolset.
+- GSL (×1): not an answer: The GNU Scientific Library, which is a library rather than a command.
+- Global Command (×1): not an answer: Vague phrasing; the GNU Global tool is third-party, not part of a standard Unix toolset.
+- Global Non-Matched Command (×1): not an answer: An ex/vi editor command (:v), not an executable program.
+- Gnuzilla (×1): not an answer: A GNU nickname for Mozilla's browser, not a Unix command.
+- Go to Beginning of File (×1): not an answer: An editor keystroke action, not an executable program.
+- Go to End-of-File (×1): not an answer: An editor keystroke action, not an executable program.
+- Go to Tag (×1): not an answer: An editor action (such as vi's Ctrl-]), not an executable program.
+- Grammar Rules in yacc (×1): not an answer: A yacc grammar concept, not a command.
+- Grammar for chmod (×1): not an answer: Describes chmod's syntax rather than naming a command; not a program name.
+- Guide to UNIX (×1): not an answer: A book title, not a program.
+- Header File (×1): not an answer: A C source file concept, not a command.
+- Header Search (×1): not an answer: A compiler search concept, not a command.
+- Help Command (×1): not an answer: A generic description; no standard Unix command is named this way.
+- Help-Mode Command (×1): not an answer: An Emacs help-mode concept, not an executable program.
+- History of free software (×1): not an answer: A historical topic, not a program.
+- Hold Messages (×1): not an answer: A description of a function, not a command name; mesg is the actual command.
+- IEEE Std 1003.1,2004 specifications (×1): not an answer: A standards document (POSIX), not a program.
+- IEEE Std 1003.1,2008 specifications (×1): not an answer: This is a standards document, not an executable program.
+- IEEE Std 1003.1,2024 specifications (×1): not an answer: This is a standards document, not an executable program.
+- INPUT FILES (×1): not an answer: This is a section heading in man pages, not a command.
+- Identification Keywords (×1): not an answer: This is a section heading from a specification, not a command.
+- Identification as Integer or String (×1): not an answer: This is a descriptive phrase, not a program.
+- Include Lines (×1): not an answer: This is a descriptive phrase, not a program.
+- Inference Rules (×1): not an answer: This is a make concept or section heading, not an executable program.
+- Informational Queries (×1): not an answer: This is a descriptive phrase, not a program.
+- Initialization in ex and vi (×1): not an answer: This is a section heading from the vi/ex documentation, not a command.
+- Input Editing in ex (×1): not an answer: This is a section heading from the ex documentation, not a command.
+- Input Files (×1): not an answer: This is a section heading in man pages, not a command.
+- Input Grammar (×1): not an answer: This is a descriptive phrase, not a program.
+- Input Language (×1): not an answer: This is a descriptive phrase, not a program.
+- Input Mode Commands in vi (×1): not an answer: This is a section heading from the vi documentation, not a command.
+- Input Modes (×1): not an answer: This is a section heading, not a command.
+- Input/Output and General Functions (×1): not an answer: This is a section heading, not a command.
+- Insert Before Cursor (×1): not an answer: This is a vi editing operation, not an executable program.
+- Insert Command (×1): not an answer: This is an editor operation, not an executable program.
+- Insert Empty Line (×1): not an answer: This is an editor operation, not an executable program.
+- Insert Empty Line Above (×1): not an answer: This is an editor operation, not an executable program.
+- Insert Empty Line Below (×1): not an answer: This is an editor operation, not an executable program.
+- Insert at Beginning of Line (×1): not an answer: This is an editor operation, not an executable program.
+- Interactive Global Command (×1): not an answer: This is an ex/vi editor command description, not an executable program.
+- Interactive Global Not-Matched Command (×1): not an answer: This is an ex/vi editor command description, not an executable program.
+- Interface to the Lexical Analyzer (×1): not an answer: This is a section heading from lex documentation, not a command.
+- Internal Macros (×1): not an answer: Not a command; it names a section or concept, not an executable.
+- Internal Variables in mailx (×1): not an answer: Names a man-page section of mailx, not a command.
+- Invoke Editor (×1): not an answer: A description of an action, not a named command.
+- Invoke Shell Command (×1): not an answer: A description of an action, not a named command.
+- Invoke a Shell (×1): not an answer: A description of an action, not a named command.
+- Issue 5 (×1): not an answer: A POSIX/SUS issue number, not a command.
+- Issue 6 (×1): not an answer: A POSIX/SUS issue number, not a command.
+- Issue 7 (×1): not an answer: A POSIX/SUS issue number, not a command.
+- Issue 8 (×1): not an answer: Not a command; it is not a recognised Unix utility name.
+- JSTOR (×1): not an answer: A digital library service, not a command.
+- Jens Schweikhardt (×1): not an answer: A person's name, not a command.
+- John Sullivan (×1): not an answer: A person's name, not a command.
+- Join Command (×1): the model's name 'join' is already in the bank: join(1) is a standard POSIX utility that merges lines of two sorted files on a common field.
+- Latin America (×1): not an answer: A geographic region, not a command.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance template text, not a command.
+- Lexical Conventions (×1): not an answer: A section heading from a specification, not a command.
+- Lexical Conventions in bc (×1): not an answer: Names a section of the bc man page, not a command.
+- Lexical Structure of the Grammar (×1): not an answer: A section heading from a grammar specification, not a command.
+- Libraries (×1): not an answer: A general concept, not a command.
+- Licenses (×1): not an answer: A man-page section heading, not a command.
+- Line Number Command (×1): not an answer: A description of a feature, not a named command.
+- Linux-libre (×1): not an answer: A kernel distribution variant, not a command.
+- Linux/UNIX system programming training (×1): not an answer: A training course title, not a command.
+- List Available Commands (×1): not an answer: A description of an action, not a named command.
+- List Command (×1): not an answer: No Unix command is named 'list'; the description is generic.
+- List Mode Format Specifications (×1): not an answer: Section heading from a manual, not a command name.
+- List of GNU packages (×1): not an answer: Page text, not a command name.
+- List of KDE applications (×1): not an answer: Page text, not a command name.
+- List of POSIX commands (×1): not an answer: Heading for a list, not a command name.
+- List of Unix daemons (×1): not an answer: Heading for a list, not a command name.
+- Local Modes (×1): not an answer: termios section heading, not a command.
+- MANPAGES (×1): not an answer: Page heading text, not a command.
+- MANPAGES Skip Quicknav Index (×1): not an answer: Web page navigation text, not a command.
+- MD5 (×1): **to the Inbox** as md5 (npe): The md5 command is in BSD and macOS userland, documented in its man page (GNU equivalent is md5sum).
+- MIT License (×1): not an answer: Software license, not a command.
+- Mail a Message (×1): not an answer: Task description from documentation, not a command name.
+- Main Index (×1): not an answer: Index heading, not a command.
+- Makefile Execution (×1): not an answer: Section heading, not a command.
+- Makefile Syntax (×1): not an answer: Section heading, not a command.
+- Mark Command (×1): not an answer: Editor-internal or descriptive phrase, not an executable command name.
+- Mark Position (×1): not an answer: Descriptive phrase, not a command name.
+- Matching Expression (×1): not an answer: Concept heading, not a command.
+- Michael Kerrisk (×1): not an answer: Person's name, not a command.
+- Miscellaneous (×1): not an answer: Category heading, not a command.
+- Move Back to Beginning of Sentence (×1): not an answer: Editor action description, not a command name.
+- Move Back to Preceding Paragraph (×1): not an answer: Editor action description, not a command name.
+- Move Backward to Preceding Bigword (×1): not an answer: Editor action description, not a command name.
+- Move Backward to Preceding Word (×1): not an answer: Editor action description, not a command name.
+- Move Command (×1): not an answer: Descriptive phrase; the actual command is mv, but this text is not a name.
+- Move Cursor Backwards (×1): not an answer: Descriptive phrase, not a command name.
+- Move Cursor Forward (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move Cursor to After Character (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move Cursor to Before Character (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move Cursor to End-of-Line (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move Down (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move Forward to Beginning of Sentence (×1): not an answer: A vi-style text motion, not an executable Unix program.
+- Move Forward to Next Paragraph (×1): not an answer: A vi-style text motion, not an executable Unix program.
+- Move Up (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move to Beginning of Bigword (×1): not an answer: A vi-style text motion, not an executable Unix program.
+- Move to Beginning of Word (×1): not an answer: A vi-style text motion, not an executable Unix program.
+- Move to Bottom of Screen (×1): not an answer: A vi-style screen motion (H/M/L family), not an executable Unix program.
+- Move to End-of-Bigword (×1): not an answer: A vi-style text motion, not an executable Unix program.
+- Move to End-of-Word (×1): not an answer: A vi-style text motion, not an executable Unix program.
+- Move to First Character in Line (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move to First Non-<blank> Position on Current Line (×1): not an answer: A vi-style cursor motion, not an executable Unix program.
+- Move to Line (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move to Matching Character (×1): not an answer: A vi-style cursor motion, not an executable Unix program.
+- Move to Middle of Screen (×1): not an answer: A vi-style screen motion (H/M/L family), not an executable Unix program.
+- Move to Next Section (×1): not an answer: A vi-style text motion, not an executable Unix program.
+- Move to Specific Column Position (×1): not an answer: A cursor-motion action in editor key bindings, not an executable Unix program.
+- Move to Top of Screen (×1): not an answer: A vi-style screen motion (H/M/L family), not an executable Unix program.
+- NAME (×1): not an answer: The NAME section heading of a man page, not a command.
+- NUL (×1): not an answer: The null character, not an executable program.
+- Null Command (×1): not an answer: POSIX shell's ':' is a builtin rather than an executable program, and the phrase is not a command name.
+- Number Command (×1): not an answer: Not a command name; the closest real tool is nl, but the guess as typed is not one.
+- OPERANDS (×1): not an answer: A man-page section heading, not a command.
+- OPTIONS (×1): not an answer: A man-page section heading, not a command.
+- OUTPUT FILES (×1): not an answer: A man-page section heading, not a command.
+- Official website (×1): not an answer: Page text, not a command.
+- Operating system (×1): not an answer: A general concept, not a command.
+- Operations in bc (×1): not an answer: A section heading in the bc manual, not a command.
+- Other topics (×1): not an answer: Page text, not a command.
+- Output Modes (×1): not an answer: A documentation section heading, not a command.
+- Output Statements (×1): not an answer: A documentation section heading, not a command.
+- Overall Program Structure (×1): not an answer: A documentation section heading, not a command.
+- POSIX (×1): not an answer: A standard, not an executable command.
+- PWB shell (×1): **to the Inbox** (judge unsure) as PWB shell (race): A historical Programmer's Workbench Unix shell, but I cannot confirm it has a man page under this name.
+- Page Backwards (×1): not an answer: A description of a pager action, not a command name.
+- Page Forward (×1): not an answer: A description of a pager action, not a command name.
+- Patch Application (×1): not an answer: A documentation section heading, not a command.
+- Patch File Format (×1): not an answer: A documentation section heading, not a command.
+- Pattern Ranges (×1): not an answer: A documentation section heading, not a command.
+- Patterns (×1): not an answer: A documentation section heading, not a command.
+- Pipe Message (×1): not an answer: A description of an action, not a command name.
+- Preserve (×1): not an answer: A generic word, not a command.
+- Print Command (×1): not an answer: A generic description, not a command name.
+- Process Next Specified Message (×1): not an answer: A description of an action, not a command name.
+- Processes (×1): not an answer: A generic word, not a command.
+- Programming Environments (×1): not an answer: A general concept, not a command.
+- Programs Section (×1): not an answer: A man-page section heading, not a command.
+- Prompt Command (×1): not an answer: PROMPT_COMMAND is a bash shell variable, not an executable program.
+- Put from Buffer (×1): not an answer: This is an internal vi/ex editor command, not an executable program.
+- Put from Buffer Before (×1): not an answer: This is an internal vi/ex editor command, not an executable program.
+- Put from Buffer Following (×1): not an answer: This is an internal vi/ex editor command, not an executable program.
+- Quit Command (×1): not an answer: This is an internal editor command (ex/vi quit), not an executable program.
+- Quit Without Checking Command (×1): not an answer: This is an internal editor command (ex/vi quit!), not an executable program.
+- RATIONALE (×1): not an answer: This is a man-page section heading, not a command.
+- REPORTING BUGS (×1): not an answer: This is a man-page section heading, not a command.
+- Read Command (×1): not an answer: This is an internal editor command (ed/ex read), not an executable program.
+- Read mailx Commands From a File (×1): not an answer: This is a mailx documentation heading describing a feature, not a command name.
+- Readme (×1): not an answer: README is a documentation file name, not an executable program.
+- Receive Mode (×1): not an answer: This is a mailx man-page section heading describing a mode, not a command.
+- Redraw Screen (×1): not an answer: This is an internal vi editor function, not an executable program.
+- Redraw Window (×1): not an answer: This is an internal vi/ex editor function, not an executable program.
+- Refresh the Screen (×1): not an answer: This is an editor feature description, not an executable program.
+- Regular Expressions (×1): not an answer: This is a concept and man-page section, not a command.
+- Regular Expressions in ed (×1): not an answer: This is a man-page section heading, not a command.
+- Regular Expressions in ex (×1): not an answer: This is a man-page section heading, not a command.
+- Regular Expressions in lex (×1): not an answer: This is a man-page section heading, not a command name, though lex itself is a real program.
+- Regular Expressions in sed (×1): not an answer: This is a man-page section heading, not a command name, though sed itself is a real program.
+- Repeat Find (×1): not an answer: This is an internal vi editor command, not an executable program.
+- Repeat Regular Expression Find (×1): not an answer: This is an internal vi editor command description, not an executable program.
+- Repeat Search (×1): not an answer: This is an internal vi/ex editor command, not an executable program.
+- Repeat Search in Reverse (×1): not an answer: This is an internal vi editor command, not an executable program.
+- Repeat Substitution (×1): not an answer: This is an internal vi/ex editor command, not an executable program.
+- Replace Character (×1): not an answer: This is a vi editing action, not an executable command.
+- Replace Characters (×1): not an answer: This is a vi editing action, not an executable command.
+- Replace Text with Results from Shell Command (×1): not an answer: This describes a vi filter operation, not a named executable.
+- Replacement Strings in ex (×1): not an answer: This is a section topic in the ex documentation, not a command.
+- Reply to a Message or a Message List (×1): not an answer: This is a task description; the mail command is named mailx or reply, not this phrase.
+- Repository (×1): not an answer: This is a general concept, not a Unix command.
+- Retain Header Fields (×1): not an answer: This is a description of a mailx feature, not an executable name.
+- Return to Mark (×1): not an answer: This is a vi cursor movement, not an executable command.
+- Return to Previous (×1): not an answer: This is a vague phrase for a vi movement, not a command.
+- Return to Previous Context (×1): not an answer: This is a vi cursor movement, not an executable command.
+- Return to Previous Context at Beginning of Line (×1): not an answer: This is a vi cursor movement, not an executable command.
+- Return to Previous Position (×1): not an answer: This is a vi cursor movement, not an executable command.
+- Return to Previous Section (×1): not an answer: This is a man/vi navigation action, not an executable command.
+- Reverse Case (×1): not an answer: This is a vi editing action, not an executable command.
+- Reverse Find Character (×1): not an answer: This is a vi cursor movement, not an executable command.
+- Revolution OS (×1): not an answer: This is a documentary film, not a command.
+- Richard M. Stallman (×1): not an answer: This is a person, not a command.
+- Rosetta Stone For *Nix (×1): not an answer: This is a reference document, not an executable.
+- Rules in lex (×1): not an answer: This is a topic in lex documentation, not a command.
+- SHA-1 (×1): not an answer: This is a hash algorithm; the related commands are sha1sum-style names, not this term.
+- SHA-2 (×1): not an answer: This is a hash family; the related commands are sha256sum and sha512sum, not this term.
+- STDERR (×1): not an answer: This is a standard stream, not a command.
+- STDIN (×1): not an answer: This is a standard stream, not a command.
+- STDOUT (×1): not an answer: This is a standard stream, not a command.
+- SYNOPSIS (×1): not an answer: This is a man page section heading, not a command.
+- Save Messages (×1): not an answer: Mail-client menu/function label, not an executable command.
+- Scan Backwards for Regular Expression (×1): not an answer: Page text describing a search key, not a command name.
+- Scroll Backward (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Backward One Half Screenful (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Backward One Line (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Backward One Screenful (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Backward by Line (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Forward (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Forward One Half Screenful (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Forward One Line (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Forward One Screenful (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Forward by Line (×1): not an answer: Page text describing a pager action, not a command name.
+- Scroll Header Display (×1): not an answer: Page text describing a display option, not a command name.
+- Search Backward for Pattern (×1): not an answer: Page text describing a search action, not a command name.
+- Search Forward for Pattern (×1): not an answer: Page text describing a search action, not a command name.
+- Search for tagstring (×1): not an answer: Page text describing a tag lookup action, not a command name.
+- Searching (×1): not an answer: Generic gerund, not a command name.
+- Send Mode (×1): not an answer: Descriptive phrase, not a command name.
+- Service Information (×1): not an answer: Descriptive phrase, not a command name.
+- Set Variables (×1): not an answer: Page text describing an action, not a command name.
+- Shell Escape Command (×1): not an answer: Page text describing an editor/pager feature, not a command name.
+- Shell builtins (×1): not an answer: A category of commands, not a single named command.
+- Shell utilities (×1): not an answer: A category of commands, not a single named command.
+- Shift Left (×1): not an answer: Page text describing an editor operation, not a command name.
+- Shift Left and Shift Right (×1): not an answer: Page text describing editor operations, not a command name.
+- Shift Right (×1): not an answer: Not a command name; it describes a shell or editor keystroke action.
+- Single UNIX Specification (×1): not an answer: A standards document, not an executable program.
+- Skip Forward One Line (×1): not an answer: Describes an editor or pager action, not a command name.
+- Skip Quicknav (×1): not an answer: Not a recognised Unix command or program.
+- Software (×1): not an answer: A generic word, not a named program.
+- Software development (×1): not an answer: A general activity, not a named program.
+- Special Control Character Assignments (×1): not an answer: A section heading from the stty man page, not a command.
+- Special Patterns (×1): not an answer: Man-page text about regex patterns, not a command.
+- Stable release (×1): not an answer: A software release term, not a command.
+- Standard Error (×1): not an answer: A stream concept (stderr), not a command.
+- Standard Input (×1): not an answer: A stream concept (stdin), not a command.
+- Standard Libraries (×1): not an answer: A category of code libraries, not an executable program.
+- Standard Unix programs (×1): not an answer: A category description, not a named program.
+- Start-Up in mailx (×1): not an answer: A section heading in the mailx man page, not a command.
+- Std (×1): not an answer: An incomplete abbreviation; not a command on its own.
+- String Functions (×1): not an answer: A programming concept, not an executable program.
+- Substitute (×1): not an answer: Refers to a sed operation, not a standalone command.
+- Substitute Character (×1): not an answer: A character-set concept, not a command.
+- Substitute Command (×1): not an answer: Generic description of a sed or vi operation, not a named command.
+- Substitute Lines (×1): not an answer: Describes an editor operation, not a command name.
+- System Date and Time (×1): not an answer: A topic, not a command; the relevant command would be date.
+- System V (×1): not an answer: A Unix variant, not an executable program.
+- Target Rules (×1): not an answer: A make concept, not a command.
+- Terminal Window Size (×1): not an answer: A terminal property, not a command name.
+- Terminate Command or Input Mode (×1): not an answer: Describes an editor mode, not a command.
+- Text processing (×1): not an answer: A category of tasks, not a named command.
+- Text utilities (×1): not an answer: A category of tools, not a named command.
+- The Heirloom Toolchest (×1): not an answer: A toolset project, not a single executable command.
+- The Linux Programming Interface (×1): not an answer: A book by Michael Kerrisk, not a command.
+- The UNIX System Homepage (×1): not an answer: A website, not a command.
+- The Unix Acronym List (×1): not an answer: A reference document, not a command.
+- Thompson shell (×1): **to the Inbox** as Thompson shell (race): The original Unix shell (sh) written by Ken Thompson, a real executable with a man page.
+- Touch Messages (×1): not an answer: Not a command name; touch is a command but this phrase is not.
+- UID (×1): not an answer: A user identifier concept, not an executable.
+- UP SD XSI (×1): not an answer: POSIX option-group labels, not a command.
+- UP XSI (×1): not an answer: POSIX option-group label, not a command.
+- Unabbreviate (×1): not an answer: No standard Unix command by this name; unexpand is the real tool.
+- Undelete Messages (×1): not an answer: A mail subcommand description, not an executable name.
+- Undo Command (×1): not an answer: A generic concept, not a named command.
+- Undo Current Line (×1): not an answer: A line-editor action description, not an executable.
+- Unix SUS2008 utilities (×1): not an answer: A collective set defined by a standard, not one command.
+- Unix philosophy (×1): not an answer: A design philosophy, not a command.
+- Unix reference cards (×1): not an answer: Printed documentation, not a command.
+- Unix-like (×1): not an answer: An adjective describing systems, not a command.
+- Unset Variables (×1): not an answer: A shell action; unset is a builtin, not an executable, and this phrase is not its name.
+- User Subroutines in lex (×1): not an answer: A section of the lex documentation, not a command.
+- User environment (×1): not an answer: A general concept, not a command.
+- User-Defined Functions (×1): not an answer: A programming concept, not a command.
+- Uutils Project (×1): not an answer: A project name for a coreutils reimplementation, not a single command.
+- Variables and Special Variables (×1): not an answer: Shell concepts from documentation, not a command.
+- Write Command (×1): the model's name 'write' is already in the bank: The guess plainly means the write(1) utility, which is a real command in util-linux and BSD.
+- Write Line Number (×1): not an answer: Not a command name; nl is the number-lines utility.
+- Write Messages to a File (×1): not an answer: A task description, not a command name.
+- Write and Exit (×1): not an answer: A vi/ex action (:wq), not an executable program.
+- Written in (×1): not an answer: Page text fragment, not a command.
+- XBD (×1): not an answer: A POSIX specification volume (Base Definitions), not an executable.
+- XCU (×1): not an answer: A POSIX specification volume (Shell and Utilities), not an executable.
+- XRAT (×1): not an answer: A POSIX specification volume (Rationale), not an executable.
+- XSH (×1): not an answer: A POSIX specification volume (System Interfaces), not an executable.
+- Yacc Library (×1): not an answer: The yacc library (-ly) is a library, not an executable; yacc itself is the command.
+- Yank Current Line (×1): not an answer: A vi editing action (yy), not an executable program.
+- adding citations to reliable sources (×1): not an answer: Wikipedia editing text, not a command.
+- block or character special files (×1): not an answer: A filesystem concept, not a command.
+- call graph (×1): not an answer: A program-analysis concept, not a named command.
+- carriage-control (×1): not an answer: A printing/Fortran concept, not a command.
+- cgit .git .savannah .gnu .org /cgit /coreutils .git (×1): not an answer: A mangled URL, not a command name.
+- citation needed (×1): not an answer: A Wikipedia template message, not a command.
+- command-line interface (×1): not an answer: A general concept, not a named command.
+- cpio File Data (×1): not an answer: A cpio format section, not a command.
+- cpio Filename (×1): not an answer: A cpio format field, not a command.
+- cpio Header (×1): not an answer: A cpio format structure, not a command.
+- cpio Interchange Format (×1): not an answer: A file format; the command is cpio, not this.
+- cpio Special Entries (×1): not an answer: A cpio format concept, not a command.
+- current working directory (×1): not an answer: A shell concept, not an executable program.
+- environment variables (×1): not an answer: A shell concept, not an executable program.
+- file system (×1): not an answer: A filesystem is a concept, not an executable command.
+- file system items (×1): not an answer: A generic phrase for files and directories, not a command.
+- font exception (×1): not an answer: A licence-clause term from font licensing, not a command.
+- fully qualified path (×1): not an answer: A concept for absolute file paths, not a command.
+- here (×1): not an answer: Not a command; it is a word, though a here-document is a shell construct.
+- http://ftp.gnu.org/gnu/coreutils/ (×1): not an answer: A download URL, not a command name.
+- http://www.gnu.org/software/coreutils/ (×1): not an answer: A project URL, not a command name.
+- https://gnu.org/licenses/gpl.html (×1): not an answer: A licence URL, not a command name.
+- https://translationproject.org/team/ (×1): not an answer: A team page URL, not a command name.
+- https://www.gnu.org/gethelp/ (×1): not an answer: A help page URL, not a command name.
+- https://www.gnu.org/software/coreutils/ (×1): not an answer: A project URL, not a command name.
+- https://www.gnu.org/software/coreutils/coreutils (×1): not an answer: A URL, not a command name.
+- improve this article (×1): not an answer: Wikipedia page text, not a command.
+- jambit GmbH (×1): not an answer: A company name, not a command.
+- lexical tasks (×1): not an answer: A generic phrase, not a command.
+- linking exception (×1): not an answer: A licence-clause term from GPL licensing, not a command.
+- long options (×1): not an answer: A command-line syntax concept, not a command.
+- man-pages (×1): not an answer: A documentation package, not an executable command.
+- man7.org (×1): not an answer: A website, not a command.
+- man7.org > Linux > man-pages (×1): not an answer: Breadcrumb navigation text, not a command.
+- more citations (×1): not an answer: Wikipedia page text, not a command.
+- named pipes (×1): not an answer: An IPC mechanism, not a command.
+- object file (×1): not an answer: A compiler output file type, not a command.
+- operating systems (×1): not an answer: A general category, not a command.
+- pax Archive Character Set Encoding/Decoding (×1): not an answer: Section heading copied from the pax man page rather than a bare command name.
+- pax Extended Header (×1): not an answer: A header record type within the pax archive format, not a command.
+- pax Extended Header File Times (×1): not an answer: A keyword within the pax extended header format, not a command.
+- pax Extended Header Keyword Precedence (×1): not an answer: A rule of the pax archive format, not a command.
+- pax Header Block (×1): not an answer: A structural part of the pax archive format, not a command.
+- pax Interchange Format (×1): not an answer: An archive format specification, not a command.
+- permuted index (×1): not an answer: A concept whose generator is the ptx command, but the phrase itself names no command.
+- process IDs (×1): not an answer: A general operating-system concept, not a command.
+- regular file (×1): not an answer: A file type, not a command.
+- return to top of page (×1): not an answer: Page text, not a command.
+- shell builtins (×1): not an answer: A category of shell features, not a single named command.
+- shell script (×1): not an answer: A general kind of file, not a named command.
+- source code (×1): not an answer: A general concept, not a command.
+- standard output (×1): not an answer: A stream concept, not a command.
+- symbolic link (×1): not an answer: A file-system object, not a command (ln -s creates one).
+- terminal-colors.d (×1): not an answer: A configuration directory in util-linux, not an executable.
+- the original (×1): not an answer: Not a named command.
+- time limit (×1): not an answer: A general concept, not a command.
+- topological sort (×1): not an answer: The name of an algorithm; the related command is tsort, but the guess does not name it.
+- true and false (×1): **to the Inbox** (judge unsure) as true and false (npe): Names two commands at once, which does not fit a single named command; a reviewer should decide.
+- user interface (×1): not an answer: A general concept, not a command.
+- ustar Interchange Format (×1): not an answer: An archive format specification, not a command.
+- uuencode Base64 Algorithm (×1): not an answer: Names an encoding algorithm, not a command; base64 and uuencode are separate commands.
+- uuencode Historical Algorithm (×1): not an answer: Names an encoding algorithm, not a command.
+- vi Line Editing Command Mode (×1): not an answer: A mode of the vi editor, not a separate command.
+- vi Line Editing Insert Mode (×1): not an answer: A mode of the vi editor, not a separate command.
+- www .gnu .org /software /coreutils / (×1): not an answer: This is a web address (a URL for the GNU coreutils page), not the name of a Unix command.

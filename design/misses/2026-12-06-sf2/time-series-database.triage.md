@@ -1,0 +1,93 @@
+# Missed-guess triage: time-series-database.md (2026-12-06)
+
+## time-series-database · Name a time-series database
+
+- AGPLv3 (×1): not an answer: This is a software license, not a database.
+- About (×1): not an answer: This is a generic website page, not a database.
+- Actions (×1): not an answer: This is a GitHub CI feature, not a database.
+- Activity (×1): not an answer: This is a generic word, not a database.
+- Apache Kudu (×1): not an answer: Kudu is a columnar storage engine for general analytics, not primarily for timestamped measurements.
+- Apache Pinot (×1): not an answer: Pinot is a real-time OLAP datastore, not primarily designed for time-series data.
+- Argus (×1): **to the Inbox** as Argus (race): Argus is Salesforce's time-series monitoring system with its own time-series storage.
+- Atom (×1): not an answer: Atom is a text editor, not a database.
+- BigGraphite (×1): **to the Inbox** as BigGraphite (heisenbug): BigGraphite is Criteo's Graphite-compatible time-series storage backed by Cassandra.
+- Blog (×1): not an answer: This is a generic website section, not a database.
+- Branches (×1): not an answer: This is a version-control concept, not a database.
+- C# (×1): not an answer: This is a programming language, not a database.
+- C++ (×1): not an answer: This is a programming language, not a database.
+- Catena (×1): not an answer: Unsure of any time-series database by this name.
+- Certifications (×1): not an answer: This is not a database.
+- Changelog (×1): not an answer: This is a project document, not a database.
+- Citus (×1): not an answer: Citus is a distributed PostgreSQL extension, not primarily designed for time-series data.
+- Code (×1): not an answer: This is a generic word, not a database.
+- Community (×1): not an answer: This is a generic word, not a database.
+- Contact (×1): not an answer: This is a generic word, not a database.
+- Contributing (×1): not an answer: This is a project document, not a database.
+- CrateDB (×1): not an answer: CrateDB is a general-purpose distributed SQL database, though it is often used for time-series workloads.
+- Delta encoding (×1): not an answer: This is a compression technique, not a database.
+- Dockerfile (×1): not an answer: This is a build file format, not a database.
+- Docs (×1): not an answer: This is a generic word, not a database.
+- Documentation (×1): not an answer: Generic word, not a database.
+- E-Mail (×1): not an answer: Communication medium, not a database.
+- Enterprises (×1): not an answer: Generic word, not a database.
+- Erlang (×1): not an answer: Programming language, not a time-series database.
+- Flint (×1): not an answer: Not a time-series database.
+- Foundation (×1): not an answer: Generic word, not a database.
+- GPLv2 (×1): not an answer: Software license, not a database.
+- Go (×1): not an answer: Programming language, not a database.
+- Government (×1): not an answer: Generic word, not a database.
+- HawkularMertics (×1): the model's name 'Hawkular Metrics' is already in the bank: Misspelling of Hawkular Metrics, a real time-series datastore built on Cassandra.
+- Healthcare (×1): not an answer: Generic word, not a database.
+- Heroic (×1): **to the Inbox** as Heroic (race): Spotify's open-source time-series query and storage system, documented on its project site.
+- Home (×1): not an answer: Generic word, not a database.
+- Insights (×1): not an answer: Generic word, not a database.
+- Integrations (×1): not an answer: Generic word, not a database.
+- Java (×1): not an answer: Programming language, not a time-series database.
+- Jekyll (×1): not an answer: Static site generator, not a database.
+- Khronus (×1): **to the Inbox** as Khronus (heisenbug): Open-source time-series storage project, documented on GitHub.
+- LinDB (×1): **to the Inbox** as LinDB (heisenbug): Open-source distributed time-series database with public documentation.
+- MIT (×1): not an answer: Software license, not a database.
+- Makefile (×1): not an answer: Build file format, not a database.
+- Manufacturing (×1): not an answer: Generic word, not a database.
+- Metrictank (×1): **to the Inbox** as Metrictank (heisenbug): Grafana Labs' multi-tenant time-series store for Graphite data, documented on GitHub.
+- MongoDB (×1): not an answer: Real database, but a general-purpose document store, not designed primarily for timestamped measurements.
+- Name (×1): not an answer: Generic word, not a database.
+- Navigation (×1): not an answer: A common word, not a database.
+- Newts (×1): not an answer: Animals, not a database.
+- Nonprofits (×1): not an answer: Organisations, not a database.
+- Notifications (×1): not an answer: A common word, not a database.
+- Partners (×1): not an answer: A common word, not a database.
+- PinusDB (×1): not an answer: A game-oriented key-value storage engine, not primarily time-series.
+- PipelineDB (×1): not an answer: A streaming SQL database rather than one designed primarily for timestamped measurements.
+- Pricing (×1): not an answer: A common word, not a database.
+- Privacy (×1): not an answer: A concept, not a database.
+- Projects (×1): not an answer: A common word, not a database.
+- Python (×1): not an answer: A programming language, not a database.
+- README.md (×1): not an answer: A documentation file, not a database.
+- Readme (×1): not an answer: A documentation file, not a database.
+- Reload (×1): not an answer: A common word, not a database.
+- Riak (×1): the model's name 'Riak TS' is already in the bank: Riak TS is Basho's time-series database built on Riak, though Riak itself is a general key-value store.
+- Rust (×1): not an answer: A programming language, not a database.
+- SQL (×1): not an answer: A query language, not a database.
+- Search (×1): not an answer: A common word, not a database.
+- Security (×1): not an answer: A concept, not a database.
+- Seriously (×1): not an answer: A common word, not a database.
+- Sidewinder (×1): not an answer: Unsure whether this is a real, named time-series database.
+- Site (×1): not an answer: A common word, not a database.
+- Startups (×1): not an answer: Companies, not a database.
+- Status (×1): not an answer: A common word, not a database.
+- Subscribe (×1): not an answer: A verb, not a database.
+- Tags (×1): not an answer: A generic word for labels, not a named timestamped-measurement database.
+- Technologies (×1): not an answer: A generic word, not a named database.
+- Terms (×1): not an answer: A generic word, not a named database.
+- Tgres (×1): **to the Inbox** as Tgres (heisenbug): Tgres is an open-source Graphite-compatible time-series database built on PostgreSQL.
+- Thanos (×1): **to the Inbox** as Thanos (leak): Thanos is a Prometheus-compatible system for long-term, highly available storage of metrics time series.
+- Timebala (×1): not an answer: No known time-series database by this name.
+- TrailDB (×1): not an answer: A library for storing per-entity event sequences, not primarily timestamped measurements.
+- Training (×1): not an answer: A generic word, not a named database.
+- Twitter (×1): not an answer: A social network, not a time-series database.
+- Vaultaire (×1): **to the Inbox** as Vaultaire (heisenbug): Vaultaire is an open-source, Haskell-based time-series database from Anchor Systems.
+- Vulcan (×1): not an answer: No known time-series database by this name.
+- Website (×1): not an answer: A generic word, not a named database.
+- Xephon-K (×1): **to the Inbox** as Xephon-K (heisenbug): Xephon-K is a Korean in-memory time-series database.
+- eXtremeDB (×1): not an answer: A general-purpose in-memory database, not primarily a time-series database.

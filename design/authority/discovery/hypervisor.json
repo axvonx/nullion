@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Comparison_of_platform_virtualization_software",
+   "why": "Main comparison table of platform virtualization software and hypervisors, one row per product, with creator, host/guest CPU, host/guest OS and license. Has an original-research tag, and it also includes emulators."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Hypervisors",
+   "why": "Wikipedia category of articles about individual hypervisors. Not confirmed by search: a mirror shows it as a subcategory of Virtualization software, but the live page didn't come up."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Hypervisor",
+   "why": "Main hypervisor article. Gives Type 1 and Type 2 examples and links to many named hypervisors, but its list isn't complete."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Virtualization_software",
+   "why": "Parent category for virtualization software articles, with Hypervisors and Emulators subcategories. Broader than this trivia category, so it needs filtering."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Virtualization_software_for_Linux",
+   "why": "Category of virtualization software for Linux, such as KVM, Xen and QEMU. Partly overlaps the hypervisor list."
+  },
+  {
+   "url": "https://wiki.archlinux.org/title/Category:Hypervisors",
+   "why": "Arch Linux wiki category with 13 pages, including KVM, QEMU, VirtualBox, VMware, Xen and Hyper-V. Not confirmed by search: the results showed only its Spanish and French versions."
+  }
+ ]
+}

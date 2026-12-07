@@ -1,0 +1,398 @@
+# Missed-guess triage: spreadsheet-function.md (2026-12-06)
+
+## spreadsheet-function · Name a spreadsheet function
+
+- ABS (×1): **to the Inbox** as ABS (npe): Built-in absolute-value function in Excel, LibreOffice Calc and Google Sheets.
+- ACCRINT (×1): **to the Inbox** as ACCRINT (race): Built-in financial function returning accrued interest on periodic-coupon securities.
+- ACCRINTM (×1): **to the Inbox** as ACCRINTM (race): Built-in financial function returning accrued interest paid at maturity.
+- ACOS (×1): **to the Inbox** as ACOS (leak): Built-in inverse cosine trigonometry function.
+- ACOSH (×1): **to the Inbox** as ACOSH (race): Built-in inverse hyperbolic cosine function.
+- ACOT (×1): **to the Inbox** as ACOT (race): Built-in inverse cotangent function in Excel and LibreOffice.
+- ACOTH (×1): **to the Inbox** as ACOTH (heisenbug): Built-in inverse hyperbolic cotangent function in Excel and LibreOffice.
+- AGGREGATE (×1): **to the Inbox** as AGGREGATE (leak): Built-in Excel function that applies an aggregate operation while ignoring errors or hidden rows.
+- AI (×1): not an answer: Unsure whether a built-in AI function exists in these apps under this exact name, so not accepted.
+- AMORDEGRC (×1): **to the Inbox** as AMORDEGRC (heisenbug): Built-in depreciation function in Excel and LibreOffice.
+- AMORLINC (×1): **to the Inbox** as AMORLINC (heisenbug): Built-in linear depreciation function in Excel and LibreOffice.
+- ARABIC (×1): **to the Inbox** as ARABIC (heisenbug): Built-in LibreOffice Calc function converting a Roman numeral to an Arabic number.
+- ARRAYTOTEXT (×1): **to the Inbox** as ARRAYTOTEXT (race): Built-in Excel function converting an array to text.
+- ASC (×1): **to the Inbox** as ASC (leak): Built-in Excel function converting full-width characters to half-width.
+- ASIN (×1): **to the Inbox** as ASIN (leak): Built-in inverse sine trigonometry function.
+- ASINH (×1): **to the Inbox** as ASINH (race): Built-in inverse hyperbolic sine function.
+- ATAN (×1): **to the Inbox** as ATAN (leak): Built-in inverse tangent trigonometry function.
+- ATAN2 (×1): **to the Inbox** as ATAN2 (leak): Built-in two-argument inverse tangent function.
+- ATANH (×1): **to the Inbox** as ATANH (race): Built-in inverse hyperbolic tangent function.
+- AVEDEV (×1): **to the Inbox** as AVEDEV (race): Built-in function returning the average of absolute deviations from the mean.
+- AVERAGEA (×1): **to the Inbox** as AVERAGEA (leak): Built-in Excel function averaging values including text and logical values.
+- Array (×1): not an answer: Not a built-in function name in these apps; it is a generic term.
+- BAHTTEXT (×1): **to the Inbox** as BAHTTEXT (heisenbug): Built-in Excel and LibreOffice function converting a number to Thai baht text.
+- BASE (×1): **to the Inbox** as BASE (race): Built-in function converting a number to a text representation in a given base.
+- BESSELI (×1): **to the Inbox** as BESSELI (heisenbug): Built-in modified Bessel function in Excel and LibreOffice.
+- BESSELK (×1): **to the Inbox** as BESSELK (heisenbug): Built-in Excel Engineering function returning the modified Bessel function of the second kind.
+- BESSELY (×1): **to the Inbox** as BESSELY (heisenbug): Built-in Excel Engineering function returning the Bessel function of the second kind.
+- BETA.DIST (×1): **to the Inbox** as BETA.DIST (race): Built-in Excel statistical function (2010+) for the beta distribution.
+- BETA.INV (×1): **to the Inbox** as BETA.INV (race): Built-in Excel statistical function (2010+) returning the inverse of the beta distribution.
+- BETADIST (×1): already added to the Inbox earlier in this run: Legacy built-in Excel compatibility function for the beta distribution.
+- BETAINV (×1): already added to the Inbox earlier in this run: Legacy built-in Excel compatibility function for the inverse beta distribution.
+- BIN2HEX (×1): **to the Inbox** as BIN2HEX (race): Built-in Excel Engineering function converting binary to hexadecimal.
+- BIN2OCT (×1): **to the Inbox** as BIN2OCT (race): Built-in Excel Engineering function converting binary to octal.
+- BINOM.DIST (×1): **to the Inbox** as BINOM.DIST (race): Built-in Excel statistical function (2010+) for the binomial distribution.
+- BINOM.INV (×1): **to the Inbox** as BINOM.INV (race): Built-in Excel statistical function (2010+) returning the inverse cumulative binomial distribution.
+- BINOMDIST (×1): already added to the Inbox earlier in this run: Legacy built-in Excel compatibility function for the binomial distribution.
+- BITAND (×1): **to the Inbox** as BITAND (leak): Built-in Excel bitwise function (2013+) returning the bitwise AND of two numbers.
+- BITLSHIFT (×1): **to the Inbox** as BITLSHIFT (race): Built-in Excel bitwise function (2013+) performing a left bit shift.
+- BITOR (×1): **to the Inbox** as BITOR (race): Built-in Excel bitwise function (2013+) returning the bitwise OR of two numbers.
+- BITRSHIFT (×1): **to the Inbox** as BITRSHIFT (race): Built-in Excel bitwise function (2013+) performing a right bit shift.
+- BITXOR (×1): **to the Inbox** as BITXOR (race): Built-in Excel bitwise function (2013+) returning the bitwise XOR of two numbers.
+- BYCOL (×1): **to the Inbox** as BYCOL (race): Built-in Excel 365 LAMBDA helper function applying a function to each column.
+- BYROW (×1): **to the Inbox** as BYROW (race): Built-in Excel 365 LAMBDA helper function applying a function to each row.
+- CALL (×1): not an answer: Belongs to Excel's legacy DLL/add-in and automation category, which the rules exclude, so it is unclear whether it counts.
+- CEILING (×1): **to the Inbox** as CEILING (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that rounds numbers up to a multiple of significance.
+- CEILING.XCL (×1): not an answer: Internal LibreOffice name for Excel-compatibility import, not a user-facing built-in function.
+- CELL (×1): **to the Inbox** as CELL (leak): Built-in Excel and LibreOffice Calc information function returning cell formatting, location or contents details.
+- CHAR (×1): **to the Inbox** as CHAR (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets returning the character for a code number.
+- CHIDIST (×1): **to the Inbox** as CHIDIST (leak): Legacy built-in Excel compatibility function for the chi-squared distribution.
+- CHIINV (×1): **to the Inbox** as CHIINV (heisenbug): Legacy built-in Excel compatibility function for the inverse chi-squared distribution.
+- CHISQ.DIST (×1): **to the Inbox** as CHISQ.DIST (race): Built-in Excel statistical function returning the chi-squared distribution.
+- CHISQ.DIST.RT (×1): **to the Inbox** as CHISQ.DIST.RT (heisenbug): Built-in Excel function returning the right-tailed chi-squared distribution.
+- CHISQ.INV (×1): **to the Inbox** as CHISQ.INV (heisenbug): Built-in Excel function returning the inverse of the left-tailed chi-squared distribution.
+- CHISQ.INV.RT (×1): **to the Inbox** as CHISQ.INV.RT (heisenbug): Built-in Excel function returning the inverse of the right-tailed chi-squared distribution.
+- CHISQ.TEST (×1): **to the Inbox** as CHISQ.TEST (heisenbug): Built-in Excel function performing a chi-squared independence test.
+- CHISQDIST (×1): already added to the Inbox earlier in this run: Built-in LibreOffice Calc function (OpenFormula name) for the chi-squared distribution.
+- CHISQINV (×1): already added to the Inbox earlier in this run: Built-in LibreOffice Calc function (OpenFormula name) for the inverse chi-squared distribution.
+- CHITEST (×1): **to the Inbox** as CHITEST (heisenbug): Built-in LibreOffice Calc function (OpenFormula name) for the chi-squared test.
+- CHOOSEROWS (×1): **to the Inbox** as CHOOSEROWS (heisenbug): Built-in Google Sheets function returning specified rows from a range.
+- CLEAN (×1): **to the Inbox** as CLEAN (leak): Built-in function in Excel, Calc and Sheets that strips non-printable characters from text.
+- COLOR (×1): not an answer: No built-in COLOR function exists in Excel, LibreOffice Calc or Google Sheets.
+- COMBIN (×1): **to the Inbox** as COMBIN (race): Built-in function in Excel and Calc returning the number of combinations.
+- COMBINA (×1): **to the Inbox** as COMBINA (heisenbug): Built-in Excel and Calc function returning combinations with repetition.
+- CONFIDENCE (×1): **to the Inbox** as CONFIDENCE (heisenbug): Built-in Excel and Calc function returning a confidence interval (normal distribution).
+- CONFIDENCE.NORM (×1): **to the Inbox** as CONFIDENCE.NORM (heisenbug): Built-in Excel function returning a normal-distribution confidence interval.
+- CONFIDENCE.T (×1): **to the Inbox** as CONFIDENCE.T (heisenbug): Built-in Excel function returning a Student's t confidence interval.
+- CONVERT (×1): **to the Inbox** as CONVERT (leak): Built-in function in Excel, Calc and Sheets converting numbers between units.
+- CONVERT_ADD (×1): **to the Inbox** as CONVERT_ADD (heisenbug): Built-in LibreOffice Calc Analysis function, a compatibility name for CONVERT.
+- CONVERT_OOO (×1): **to the Inbox** as CONVERT_OOO (heisenbug): Built-in LibreOffice Calc Analysis function, the LibreOffice name for CONVERT.
+- COS (×1): **to the Inbox** as COS (off-by-one): Built-in trigonometric cosine function in Excel, Calc and Sheets.
+- COSH (×1): **to the Inbox** as COSH (race): Built-in hyperbolic cosine function in Excel, Calc and Sheets.
+- COT (×1): **to the Inbox** as COT (race): Built-in cotangent function in Excel, Calc and Sheets.
+- COTH (×1): **to the Inbox** as COTH (heisenbug): Built-in hyperbolic cotangent function in Excel, Calc and Sheets.
+- COUPDAYBS (×1): **to the Inbox** as COUPDAYBS (heisenbug): Built-in Excel and Calc bond function returning days from coupon period start to settlement.
+- COUPDAYS (×1): **to the Inbox** as COUPDAYS (heisenbug): Built-in Excel and Calc bond function returning days in the coupon period.
+- COUPDAYSNC (×1): **to the Inbox** as COUPDAYSNC (heisenbug): Built-in Excel, LibreOffice and Sheets bond-coupon function returning days from settlement to next coupon.
+- COUPNCD (×1): **to the Inbox** as COUPNCD (heisenbug): Built-in bond function returning the next coupon date after settlement in Excel and LibreOffice.
+- COUPNUM (×1): **to the Inbox** as COUPNUM (heisenbug): Built-in bond function returning the number of coupons payable between settlement and maturity.
+- COUPPCD (×1): **to the Inbox** as COUPPCD (heisenbug): Built-in bond function returning the previous coupon date before settlement.
+- COVARIANCE.S (×1): **to the Inbox** as COVARIANCE.S (leak): Built-in sample covariance function in Excel 2010+ and Google Sheets.
+- CRITBINOM (×1): **to the Inbox** as CRITBINOM (race): Built-in legacy Excel and LibreOffice function returning the smallest value for a cumulative binomial threshold.
+- CSC (×1): **to the Inbox** as CSC (race): Built-in cosecant function in Excel 2013+, LibreOffice and Google Sheets.
+- CSCH (×1): **to the Inbox** as CSCH (race): Built-in hyperbolic cosecant function in Excel 2013+, LibreOffice and Google Sheets.
+- CUBEKPIMEMBER (×1): **to the Inbox** as CUBEKPIMEMBER (heisenbug): Built-in OLAP cube function in Excel returning a KPI property from a cube.
+- CUBEMEMBER (×1): **to the Inbox** as CUBEMEMBER (heisenbug): Built-in OLAP cube function in Excel returning a member or tuple from a cube.
+- CUBESET (×1): **to the Inbox** as CUBESET (heisenbug): Built-in OLAP cube function in Excel that defines a calculated set of members.
+- CUBESETCOUNT (×1): **to the Inbox** as CUBESETCOUNT (heisenbug): Built-in OLAP cube function in Excel returning the item count of a set.
+- CUBEVALUE (×1): **to the Inbox** as CUBEVALUE (heisenbug): Built-in OLAP cube function in Excel returning an aggregated value from a cube.
+- CUMIPMT (×1): **to the Inbox** as CUMIPMT (race): Built-in Excel and LibreOffice function returning cumulative interest paid over a loan period.
+- CUMIPMT_ADD (×1): not an answer: Analysis add-in compatibility name in LibreOffice, not a built-in function, so it is out.
+- CUMPRINC (×1): **to the Inbox** as CUMPRINC (race): Built-in Excel and LibreOffice function returning cumulative principal paid over a loan period.
+- CUMPRINC_ADD (×1): not an answer: Analysis add-in compatibility name in LibreOffice, not a built-in function, so it is out.
+- CURRENT (×1): not an answer: No such function exists in Excel, LibreOffice Calc or Google Sheets.
+- DAY (×1): **to the Inbox** as DAY (off-by-one): Built-in date function returning the day of the month, present in all three apps.
+- DAYSINMONTH (×1): not an answer: No such built-in function exists in Excel, LibreOffice Calc or Google Sheets.
+- DAYSINYEAR (×1): not an answer: No such built-in function exists in Excel, LibreOffice Calc or Google Sheets.
+- DB (×1): **to the Inbox** as DB (race): Built-in Excel and LibreOffice depreciation function using fixed-declining balance.
+- DBCS (×1): **to the Inbox** as DBCS (heisenbug): Built-in Excel text function converting single-byte characters to double-byte, for double-byte locales.
+- DDB (×1): **to the Inbox** as DDB (race): Built-in Excel, LibreOffice and Sheets depreciation function using double-declining balance.
+- DDE (×1): **to the Inbox** as DDE (heisenbug): Built-in LibreOffice Calc function calling a DDE service; Excel uses DDE links rather than a function.
+- DEC2OCT (×1): **to the Inbox** as DEC2OCT (leak): Built-in Excel and LibreOffice Calc function that converts decimal numbers to octal.
+- DECIMAL (×1): **to the Inbox** as DECIMAL (leak): Built-in Excel and LibreOffice Calc function that converts text in a given base to decimal.
+- DEGREES (×1): **to the Inbox** as DEGREES (npe): Built-in trigonometry function in Excel, Calc and Google Sheets that converts radians to degrees.
+- DETECTLANGUAGE (×1): **to the Inbox** as DETECTLANGUAGE (heisenbug): Built-in Google Sheets function that detects the language of a text string.
+- DEVSQ (×1): **to the Inbox** as DEVSQ (race): Built-in statistical function in Excel, Calc and Google Sheets that returns the sum of squared deviations.
+- DISC (×1): **to the Inbox** as DISC (heisenbug): Built-in financial function in Excel, Calc and Google Sheets that returns a security's discount rate.
+- DOLLAR (×1): **to the Inbox** as DOLLAR (leak): Built-in text function in Excel and Calc that formats a number as currency text.
+- DROP (×1): **to the Inbox** as DROP (leak): Built-in array function in Excel 365 and Google Sheets that removes rows or columns from an array.
+- DURATION (×1): **to the Inbox** as DURATION (race): Built-in financial function in Excel, Calc and Google Sheets that returns a bond's Macaulay duration.
+- DURATION_ADD (×1): not an answer: Internal name of an Analysis ToolPak add-in function, which is excluded.
+- EASTERSUNDAY (×1): **to the Inbox** as EASTERSUNDAY (heisenbug): Built-in LibreOffice Calc function that returns the date of Easter Sunday for a given year.
+- EFFECT (×1): **to the Inbox** as EFFECT (race): Built-in financial function in Excel, Calc and Google Sheets that returns the effective annual interest rate.
+- EFFECTIVE (×1): not an answer: No such built-in function exists; the real name is EFFECT.
+- EFFECT_ADD (×1): not an answer: Internal name of an Analysis ToolPak add-in function, which is excluded.
+- ENTITY (×1): not an answer: Not a built-in spreadsheet function in Excel, Calc or Google Sheets.
+- ERF.PRECISE (×1): **to the Inbox** as ERF.PRECISE (heisenbug): Built-in Excel and Calc function that returns the error function integrated between 0 and a bound.
+- ERFC (×1): **to the Inbox** as ERFC (heisenbug): Built-in Excel, Calc and Google Sheets function that returns the complementary error function.
+- ERFC.PRECISE (×1): **to the Inbox** as ERFC.PRECISE (heisenbug): Built-in Excel and Calc function that returns the complementary error function integrated from a bound to infinity.
+- EUROCONVERT (×1): **to the Inbox** as EUROCONVERT (heisenbug): Built-in LibreOffice Calc function that converts amounts between euro and national currencies.
+- EVEN (×1): **to the Inbox** as EVEN (leak): Built-in math function in Excel, Calc and Google Sheets that rounds a number up to the nearest even integer.
+- EXP (×1): **to the Inbox** as EXP (npe): Built-in math function in Excel, Calc and Google Sheets that returns e raised to a power.
+- EXPAND (×1): **to the Inbox** as EXPAND (race): Built-in array function in Excel 365 and Google Sheets that pads an array to a given size.
+- EXPON.DIST (×1): **to the Inbox** as EXPON.DIST (heisenbug): Built-in statistical function in Excel and Calc that returns the exponential distribution.
+- EXPONDIST (×1): already added to the Inbox earlier in this run: Built-in compatibility statistical function in Excel and Calc for the exponential distribution.
+- F.DIST (×1): **to the Inbox** as F.DIST (heisenbug): Built-in statistical function in Excel and Calc that returns the F probability distribution.
+- F.DIST.RT (×1): **to the Inbox** as F.DIST.RT (race): Excel statistical function (right-tailed F distribution), rarely recalled.
+- F.INV (×1): **to the Inbox** as F.INV (race): Excel statistical function (inverse left-tailed F distribution), rarely recalled.
+- F.INV.RT (×1): **to the Inbox** as F.INV.RT (race): Excel statistical function (inverse right-tailed F distribution), rarely recalled.
+- F.TEST (×1): **to the Inbox** as F.TEST (race): Excel statistical function returning the F-test probability, rarely recalled.
+- FACT (×1): **to the Inbox** as FACT (npe): Built-in math function returning a factorial, fairly familiar to spreadsheet users.
+- FALSE (×1): **to the Inbox** as FALSE (npe): Built-in logical function returning the boolean FALSE, commonly used.
+- FDIST (×1): already added to the Inbox earlier in this run: Legacy Excel statistical function (F distribution), rarely recalled.
+- FIELDVALUE (×1): **to the Inbox** as FIELDVALUE (race): Excel built-in for extracting fields from linked data types, rarely recalled.
+- FILTERXML (×1): **to the Inbox** as FILTERXML (race): Excel web function for extracting data from XML, rarely recalled.
+- FIND (×1): **to the Inbox** as FIND (npe): Built-in text function locating a substring, fairly common.
+- FINDB (×1): **to the Inbox** as FINDB (heisenbug): Excel byte-based text search for double-byte languages, very rarely recalled.
+- FINV (×1): already added to the Inbox earlier in this run: Legacy Excel statistical function (inverse F distribution), rarely recalled.
+- FISHER (×1): **to the Inbox** as FISHER (race): Built-in statistical function returning the Fisher transformation, rarely recalled.
+- FISHERINV (×1): **to the Inbox** as FISHERINV (heisenbug): Built-in statistical function returning the inverse Fisher transformation, very rarely recalled.
+- FIXED (×1): **to the Inbox** as FIXED (race): Built-in text function formatting a number with fixed decimals, rarely recalled.
+- FLOOR (×1): **to the Inbox** as FLOOR (npe): Built-in math function rounding down to a multiple, commonly known.
+- FLOOR.XCL (×1): not an answer: Not a built-in function in Excel, LibreOffice Calc, or Google Sheets.
+- FORECAST.ETS (×1): **to the Inbox** as FORECAST.ETS (heisenbug): Excel built-in time-series forecasting function, very rarely recalled.
+- FORECAST.LINEAR (×1): **to the Inbox** as FORECAST.LINEAR (race): Excel built-in linear forecasting function, rarely recalled.
+- FORMATNUMBER (×1): not an answer: A VBA function, not a built-in worksheet function in these spreadsheets.
+- FORMULA (×1): not an answer: No such built-in worksheet function; the real one is FORMULATEXT.
+- FORMULATEXT (×1): **to the Inbox** as FORMULATEXT (race): Excel built-in returning a formula as text, rarely recalled.
+- FOURIER (×1): not an answer: Only an Analysis ToolPak add-in function, which is excluded.
+- FTEST (×1): already added to the Inbox earlier in this run: Legacy Excel statistical function for the F-test, rarely recalled.
+- FV (×1): **to the Inbox** as FV (npe): Built-in financial function for future value, commonly known.
+- FVSCHEDULE (×1): **to the Inbox** as FVSCHEDULE (race): Built-in Excel financial function returning the future value of a principal after a series of compound interest rates.
+- GAMMA (×1): **to the Inbox** as GAMMA (leak): Built-in function in Excel, LibreOffice Calc and Google Sheets returning the gamma function value.
+- GAMMA.DIST (×1): **to the Inbox** as GAMMA.DIST (race): Built-in Excel statistical function (Excel 2010+) returning the gamma distribution.
+- GAMMA.INV (×1): **to the Inbox** as GAMMA.INV (race): Built-in Excel statistical function (Excel 2010+) returning the inverse of the gamma cumulative distribution.
+- GAMMADIST (×1): already added to the Inbox earlier in this run: Built-in Excel compatibility function for the gamma distribution, superseded by GAMMA.DIST.
+- GAMMAINV (×1): already added to the Inbox earlier in this run: Built-in Excel compatibility function for the inverse gamma distribution, superseded by GAMMA.INV.
+- GAMMALN (×1): **to the Inbox** as GAMMALN (race): Built-in function in Excel, LibreOffice Calc and Google Sheets returning the natural log of the gamma function.
+- GAMMALN.PRECISE (×1): **to the Inbox** as GAMMALN.PRECISE (heisenbug): Built-in Excel function (Excel 2010+) returning the natural log of the gamma function, more precise variant of GAMMALN.
+- GAUSS (×1): **to the Inbox** as GAUSS (heisenbug): Built-in Excel and LibreOffice Calc statistical function returning the standard normal cumulative distribution minus 0.5.
+- GCD_ADD (×1): not an answer: Not a user-facing built-in; it is an internal Analysis ToolPak add-in name, which the rules exclude.
+- GCD_EXCEL2003 (×1): not an answer: Not a user-facing built-in; it is a LibreOffice compatibility name for an add-in function, which the rules exclude.
+- GEOMEAN (×1): **to the Inbox** as GEOMEAN (race): Built-in Excel and LibreOffice Calc statistical function returning the geometric mean.
+- GESTEP (×1): **to the Inbox** as GESTEP (heisenbug): Built-in Excel engineering function (formerly Analysis ToolPak) returning 1 if a number is at least a threshold, else 0.
+- GETPIVOTDATA (×1): **to the Inbox** as GETPIVOTDATA (race): Built-in Excel and LibreOffice Calc function that extracts summarized data from a pivot table.
+- GROWTH (×1): **to the Inbox** as GROWTH (race): Built-in Excel, LibreOffice Calc and Google Sheets function that predicts exponential growth values.
+- Google (×1): not an answer: A company name, not a spreadsheet function.
+- HARMEAN (×1): **to the Inbox** as HARMEAN (race): Built-in Excel and LibreOffice Calc statistical function returning the harmonic mean.
+- HEX2BIN (×1): **to the Inbox** as HEX2BIN (heisenbug): Built-in Excel and LibreOffice Calc engineering function converting hexadecimal to binary.
+- HEX2OCT (×1): **to the Inbox** as HEX2OCT (heisenbug): Built-in Excel and LibreOffice Calc engineering function converting hexadecimal to octal.
+- HOUR (×1): **to the Inbox** as HOUR (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets returning the hour of a time value.
+- HSTACK (×1): **to the Inbox** as HSTACK (race): Built-in Excel dynamic-array function that stacks arrays horizontally.
+- HYPGEOM.DIST (×1): **to the Inbox** as HYPGEOM.DIST (race): Built-in Excel statistical function (Excel 2010+) returning the hypergeometric distribution.
+- HYPGEOMDIST (×1): already added to the Inbox earlier in this run: Built-in Excel compatibility function for the hypergeometric distribution, superseded by HYPGEOM.DIST.
+- IFS (×1): **to the Inbox** as IFS (race): Built-in Excel (2019+), LibreOffice Calc and Google Sheets function that tests multiple conditions.
+- IMABS (×1): **to the Inbox** as IMABS (heisenbug): Built-in Excel and LibreOffice Calc engineering function returning the absolute value (modulus) of a complex number.
+- IMAGE (×1): **to the Inbox** as IMAGE (leak): Built-in in Google Sheets and Excel (365), which display an image from a URL.
+- IMARGUMENT (×1): **to the Inbox** as IMARGUMENT (heisenbug): Built-in complex-number function in Excel and LibreOffice Calc returning the argument (angle) of a complex number.
+- IMCONJUGATE (×1): **to the Inbox** as IMCONJUGATE (heisenbug): Built-in complex-number function in Excel and LibreOffice Calc returning the complex conjugate.
+- IMCOS (×1): **to the Inbox** as IMCOS (heisenbug): Built-in complex-number cosine function in Excel and LibreOffice Calc.
+- IMCOSH (×1): **to the Inbox** as IMCOSH (heisenbug): Built-in complex-number hyperbolic cosine function in Excel and LibreOffice Calc.
+- IMCOT (×1): **to the Inbox** as IMCOT (heisenbug): Built-in complex-number cotangent function in Excel and LibreOffice Calc.
+- IMCSC (×1): **to the Inbox** as IMCSC (heisenbug): Built-in complex-number cosecant function in Excel and LibreOffice Calc.
+- IMCSCH (×1): **to the Inbox** as IMCSCH (heisenbug): Built-in complex-number hyperbolic cosecant function in Excel and LibreOffice Calc.
+- IMDIV (×1): **to the Inbox** as IMDIV (race): Built-in complex-number division function in Excel and LibreOffice Calc.
+- IMEXP (×1): **to the Inbox** as IMEXP (race): Built-in complex-number exponential function in Excel and LibreOffice Calc.
+- IMLN (×1): **to the Inbox** as IMLN (race): Built-in complex-number natural logarithm function in Excel and LibreOffice Calc.
+- IMLOG10 (×1): **to the Inbox** as IMLOG10 (heisenbug): Built-in complex-number base-10 logarithm function in Excel and LibreOffice Calc.
+- IMLOG2 (×1): **to the Inbox** as IMLOG2 (heisenbug): Built-in complex-number base-2 logarithm function in Excel and LibreOffice Calc.
+- IMPOWER (×1): **to the Inbox** as IMPOWER (race): Built-in complex-number exponentiation function in Excel and LibreOffice Calc.
+- IMSEC (×1): **to the Inbox** as IMSEC (heisenbug): Built-in complex-number secant function in Excel and LibreOffice Calc.
+- IMSECH (×1): **to the Inbox** as IMSECH (heisenbug): Built-in complex-number hyperbolic secant function in Excel and LibreOffice Calc.
+- IMSIN (×1): **to the Inbox** as IMSIN (race): Built-in complex-number sine function in Excel and LibreOffice Calc.
+- IMSINH (×1): **to the Inbox** as IMSINH (heisenbug): Built-in complex-number hyperbolic sine function in Excel and LibreOffice Calc.
+- IMSQRT (×1): **to the Inbox** as IMSQRT (race): Built-in complex-number square root function in Excel and LibreOffice Calc.
+- IMSUB (×1): **to the Inbox** as IMSUB (race): Built-in complex-number subtraction function in Excel and LibreOffice Calc.
+- IMSUM (×1): **to the Inbox** as IMSUM (race): Built-in complex-number addition function in Excel and LibreOffice Calc.
+- IMTAN (×1): **to the Inbox** as IMTAN (heisenbug): Built-in complex-number tangent function in Excel and LibreOffice Calc.
+- INFO (×1): **to the Inbox** as INFO (leak): Built-in function in Excel and LibreOffice Calc that returns information about the operating environment.
+- INT (×1): **to the Inbox** as INT (off-by-one): Core built-in function in Excel, LibreOffice Calc and Google Sheets that rounds a number down to the nearest integer.
+- INTRATE (×1): **to the Inbox** as INTRATE (race): Built-in financial function in Excel, LibreOffice Calc and Google Sheets that computes the interest rate of a fully invested security.
+- ISERR (×1): **to the Inbox** as ISERR (race): Built-in Excel and LibreOffice logical function that tests for any error except #N/A.
+- ISERROR (×1): **to the Inbox** as ISERROR (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that tests for any error value.
+- ISEVEN (×1): **to the Inbox** as ISEVEN (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that tests whether a number is even.
+- ISEVEN_ADD (×1): not an answer: Not a user-facing function name; the _ADD suffix is an internal add-in naming artifact.
+- ISLEAPYEAR (×1): not an answer: No built-in leap-year test exists in Excel, Calc or Sheets; leap-year checks are done with formulas.
+- ISLOGICAL (×1): **to the Inbox** as ISLOGICAL (leak): Built-in Excel and LibreOffice function that tests whether a value is TRUE or FALSE.
+- ISNA (×1): **to the Inbox** as ISNA (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that tests specifically for #N/A.
+- ISNONTEXT (×1): **to the Inbox** as ISNONTEXT (leak): Built-in function in Excel, LibreOffice Calc and Google Sheets that tests whether a value is not text.
+- ISO.CEILING (×1): **to the Inbox** as ISO.CEILING (race): Built-in Excel function rounding up to the nearest multiple of significance, and it is also in LibreOffice Calc.
+- ISODD (×1): **to the Inbox** as ISODD (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that tests whether a number is odd.
+- ISODD_ADD (×1): not an answer: Not a user-facing function name; the _ADD suffix is an internal add-in naming artifact.
+- ISOMITTED (×1): **to the Inbox** as ISOMITTED (heisenbug): Built-in Excel function used inside LAMBDA to test whether an optional parameter was omitted.
+- ISPMT (×1): **to the Inbox** as ISPMT (race): Built-in financial function in Excel, LibreOffice Calc and Google Sheets that calculates interest paid in a period.
+- ISTEXT (×1): **to the Inbox** as ISTEXT (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that tests whether a value is text.
+- Info (×1): already added to the Inbox earlier in this run: Built-in Excel function returning information about the current operating environment.
+- JIS (×1): **to the Inbox** as JIS (race): Built-in Excel function converting half-width katakana and Latin characters to full-width (DBCS).
+- KURT (×1): **to the Inbox** as KURT (race): Built-in statistical function in Excel, LibreOffice Calc and Google Sheets that returns the kurtosis of a dataset.
+- LARGE (×1): **to the Inbox** as LARGE (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that returns the k-th largest value.
+- LCM_ADD (×1): not an answer: Not a user-facing function name; the _ADD suffix is an internal add-in naming artifact.
+- LCM_EXCEL2003 (×1): not an answer: Not a function name; it looks like an internal compatibility identifier from an old add-in.
+- LEFTB (×1): **to the Inbox** as LEFTB (heisenbug): Built-in Excel and LibreOffice Calc function that extracts text by byte count for double-byte languages.
+- LEN (×1): **to the Inbox** as LEN (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that returns the length of a text string.
+- LENB (×1): **to the Inbox** as LENB (heisenbug): Built-in Excel and LibreOffice Calc function that returns the length of text in bytes.
+- LN (×1): **to the Inbox** as LN (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that returns the natural logarithm.
+- LOG10 (×1): **to the Inbox** as LOG10 (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that returns the base-10 logarithm.
+- LOGEST (×1): **to the Inbox** as LOGEST (race): Excel statistical function that fits a logarithmic curve to data, but rarely used.
+- LOGINV (×1): **to the Inbox** as LOGINV (heisenbug): Legacy Excel function returning the inverse of the lognormal cumulative distribution.
+- LOGNORM.DIST (×1): **to the Inbox** as LOGNORM.DIST (race): Excel 2010+ function for the lognormal distribution, a niche statistical function.
+- LOGNORM.INV (×1): **to the Inbox** as LOGNORM.INV (heisenbug): Excel 2010+ function returning the inverse of the lognormal distribution.
+- LOGNORMDIST (×1): already added to the Inbox earlier in this run: Legacy Excel function for the cumulative lognormal distribution.
+- LOWER (×1): **to the Inbox** as LOWER (off-by-one): Core text function converting a string to lowercase, known by nearly every spreadsheet user.
+- Logical (×1): not an answer: Not a function name; no built-in function called Logical exists in these spreadsheets.
+- MAKEARRAY (×1): **to the Inbox** as MAKEARRAY (race): Built-in Excel 365 function used with LAMBDA to build arrays, which few players would recall.
+- MAXA (×1): **to the Inbox** as MAXA (leak): Built-in Excel and LibreOffice function returning the maximum including text and logical values.
+- MDURATION (×1): **to the Inbox** as MDURATION (heisenbug): Built-in Excel and LibreOffice financial function for modified Macaulay bond duration.
+- MID (×1): **to the Inbox** as MID (off-by-one): Core text function extracting characters from the middle of a string, known widely.
+- MIDB (×1): **to the Inbox** as MIDB (heisenbug): Byte-based double-byte variant of MID in Excel and LibreOffice, rarely used.
+- MIN (×1): **to the Inbox** as MIN (off-by-one): Basic aggregate function returning the smallest value, known by nearly everyone.
+- MINA (×1): **to the Inbox** as MINA (race): Built-in Excel and LibreOffice function like MIN that also counts text and logicals, fairly obscure.
+- MINUTE (×1): **to the Inbox** as MINUTE (npe): Built-in date and time function returning the minute of a time value, commonly known.
+- MINVERSE (×1): **to the Inbox** as MINVERSE (leak): Built-in matrix function returning the inverse of a matrix, known to spreadsheet users with some math background.
+- MOD (×1): **to the Inbox** as MOD (off-by-one): Basic arithmetic function returning the remainder of a division, widely known.
+- MODE.MULT (×1): **to the Inbox** as MODE.MULT (heisenbug): Excel 2010+ array function returning multiple modes, very rarely used.
+- MONTH (×1): **to the Inbox** as MONTH (npe): Built-in date function returning the month number from a date, commonly known.
+- MONTHS (×1): not an answer: No built-in MONTHS function exists in Excel, LibreOffice Calc or Google Sheets (DATEDIF covers that).
+- MROUND (×1): **to the Inbox** as MROUND (race): Built-in function rounding to the nearest multiple, present in Excel, LibreOffice and Google Sheets but not commonly recalled.
+- MULTINOMIAL (×1): **to the Inbox** as MULTINOMIAL (heisenbug): Built-in math function returning the multinomial coefficient, very rarely used.
+- MUNIT (×1): **to the Inbox** as MUNIT (heisenbug): Built-in Excel function returning the unit matrix of a given dimension, very obscure.
+- Math (×1): not an answer: Not a function; a generic word with no built-in spreadsheet function of that name.
+- NEGBINOM.DIST (×1): **to the Inbox** as NEGBINOM.DIST (heisenbug): Excel 2010+ statistical function for the negative binomial distribution, very rarely used.
+- NEGBINOMDIST (×1): already added to the Inbox earlier in this run: Built-in statistical function in Excel, LibreOffice Calc and Google Sheets.
+- NOMINAL (×1): **to the Inbox** as NOMINAL (race): Built-in financial function in Excel, LibreOffice Calc and Google Sheets that converts effective to nominal interest rate.
+- NOMINAL_ADD (×1): not an answer: Not a built-in function in any of the three spreadsheets; it looks invented.
+- NOT (×1): **to the Inbox** as NOT (npe): Built-in logical function in Excel, LibreOffice Calc and Google Sheets.
+- NPER (×1): **to the Inbox** as NPER (race): Built-in financial function in Excel, LibreOffice Calc and Google Sheets that returns the number of payment periods.
+- OCT2BIN (×1): **to the Inbox** as OCT2BIN (heisenbug): Built-in engineering conversion function in Excel, LibreOffice Calc and Google Sheets.
+- OCT2HEX (×1): **to the Inbox** as OCT2HEX (heisenbug): Built-in engineering conversion function in Excel, LibreOffice Calc and Google Sheets.
+- ODD (×1): **to the Inbox** as ODD (leak): Built-in math function in Excel, LibreOffice Calc and Google Sheets that rounds up to the nearest odd integer.
+- ODDFPRICE (×1): **to the Inbox** as ODDFPRICE (heisenbug): Built-in bond-pricing function in Excel and LibreOffice Calc, which are the spreadsheets that include it.
+- ODDFYIELD (×1): **to the Inbox** as ODDFYIELD (heisenbug): Built-in bond-yield function in Excel and LibreOffice Calc.
+- ODDLPRICE (×1): **to the Inbox** as ODDLPRICE (heisenbug): Built-in bond-pricing function in Excel and LibreOffice Calc.
+- ODDLYIELD (×1): **to the Inbox** as ODDLYIELD (heisenbug): Built-in bond-yield function in Excel and LibreOffice Calc.
+- OPT_BARRIER (×1): not an answer: Not a built-in spreadsheet function; it looks like a user-defined or add-in name.
+- OPT_PROB_HIT (×1): not an answer: Not a built-in spreadsheet function; it looks like a user-defined or add-in name.
+- OPT_TOUCH (×1): not an answer: Not a built-in spreadsheet function; it looks like a user-defined or add-in name.
+- PDURATION (×1): **to the Inbox** as PDURATION (heisenbug): Built-in financial function in Excel, LibreOffice Calc and Google Sheets.
+- PEARSON (×1): **to the Inbox** as PEARSON (race): Built-in statistical function in Excel, LibreOffice Calc and Google Sheets that returns the Pearson correlation coefficient.
+- PERCENTILE (×1): **to the Inbox** as PERCENTILE (leak): Built-in statistical function in Excel, LibreOffice Calc and Google Sheets.
+- PERCENTILE.EXC (×1): **to the Inbox** as PERCENTILE.EXC (heisenbug): Built-in statistical function in Excel, LibreOffice Calc and Google Sheets.
+- PERCENTOF (×1): not an answer: Not a built-in function in Excel, LibreOffice Calc or Google Sheets.
+- PERCENTRANK.EXC (×1): **to the Inbox** as PERCENTRANK.EXC (heisenbug): Built-in statistical function in Excel, LibreOffice Calc and Google Sheets.
+- PERMUT (×1): **to the Inbox** as PERMUT (heisenbug): Built-in combinatorial function in Excel, LibreOffice Calc and Google Sheets.
+- PERMUTATIONA (×1): **to the Inbox** as PERMUTATIONA (heisenbug): Built-in combinatorial function in Excel and LibreOffice Calc, which both include it.
+- PHI (×1): **to the Inbox** as PHI (heisenbug): Built-in statistical function in Excel and LibreOffice Calc that returns the standard normal density.
+- PHONETIC (×1): **to the Inbox** as PHONETIC (race): Built-in text function in Excel and LibreOffice Calc that extracts furigana from text.
+- PI (×1): **to the Inbox** as PI (off-by-one): PI() returns the constant pi and is built into Excel, LibreOffice Calc and Google Sheets.
+- PIVOTBY (×1): **to the Inbox** as PIVOTBY (race): Excel added PIVOTBY as a dynamic-array function in 2025, so few players would know it.
+- POWER (×1): **to the Inbox** as POWER (npe): POWER(number, power) is a built-in math function in all three spreadsheets.
+- PRICE (×1): **to the Inbox** as PRICE (leak): PRICE computes a security's price per $100 face value and is built into Excel and Calc.
+- PRICEDISC (×1): **to the Inbox** as PRICEDISC (heisenbug): PRICEDISC is a built-in bond-pricing function in Excel and LibreOffice Calc.
+- PRICEMAT (×1): **to the Inbox** as PRICEMAT (heisenbug): PRICEMAT is a built-in bond-pricing function in Excel and LibreOffice Calc.
+- PROB (×1): **to the Inbox** as PROB (heisenbug): PROB returns the probability that values fall within a range, and is built into Excel and LibreOffice Calc.
+- PRODUCT (×1): **to the Inbox** as PRODUCT (npe): PRODUCT multiplies its arguments and is a common built-in function in all three spreadsheets.
+- PV (×1): **to the Inbox** as PV (leak): PV returns the present value of an investment and is built into all three spreadsheets.
+- Parser (×1): not an answer: Parser is a programming term, not a spreadsheet function.
+- QA (×1): not an answer: QA is an abbreviation for quality assurance, not a spreadsheet function.
+- QUARTILE (×1): **to the Inbox** as QUARTILE (leak): QUARTILE is a legacy built-in statistical function in Excel and LibreOffice Calc, and Google Sheets has it too.
+- QUARTILE.EXC (×1): **to the Inbox** as QUARTILE.EXC (heisenbug): QUARTILE.EXC is a built-in statistical function in Excel and LibreOffice Calc.
+- QUARTILE.INC (×1): **to the Inbox** as QUARTILE.INC (heisenbug): QUARTILE.INC is a built-in statistical function in Excel and LibreOffice Calc.
+- RADIANS (×1): **to the Inbox** as RADIANS (leak): RADIANS converts degrees to radians and is built into all three spreadsheets.
+- RAND (×1): **to the Inbox** as RAND (off-by-one): RAND returns a random number between 0 and 1 and is one of the best-known spreadsheet functions.
+- RAND.NV (×1): not an answer: I am not aware of a built-in RAND.NV function in Excel, LibreOffice Calc or Google Sheets.
+- RANDARRA (×1): not an answer: RANDARRA is a truncated misspelling of RANDARRAY, not a function name.
+- RANDBETWEEN (×1): **to the Inbox** as RANDBETWEEN (npe): RANDBETWEEN returns a random integer in a given range and is built into all three spreadsheets.
+- RANDBETWEEN.NV (×1): not an answer: I am not aware of a built-in RANDBETWEEN.NV function in these spreadsheets.
+- RANK.AVG (×1): **to the Inbox** as RANK.AVG (heisenbug): RANK.AVG ranks a number in a list, averaging ties, and is built into Excel and LibreOffice Calc.
+- RAWSUBTRACT (×1): not an answer: RAWSUBTRACT is not a function in Excel, LibreOffice Calc or Google Sheets.
+- RECEIVED (×1): **to the Inbox** as RECEIVED (heisenbug): RECEIVED computes the amount received at maturity for a fully invested security and is built into Excel and LibreOffice Calc.
+- REGEX (×1): not an answer: The spreadsheets offer REGEXMATCH, REGEXEXTRACT and REGEXREPLACE, but no function named REGEX.
+- REGEXTEST (×1): not an answer: REGEXTEST is not a function in Excel, LibreOffice Calc or Google Sheets.
+- REGISTER.ID (×1): **to the Inbox** as REGISTER.ID (heisenbug): Legacy Excel macro-sheet function, built in but almost never used outside XLM macros.
+- REPLACEB (×1): **to the Inbox** as REPLACEB (race): Byte-based text function built into Excel and LibreOffice Calc.
+- RIGHT (×1): **to the Inbox** as RIGHT (off-by-one): Core text function in Excel, LibreOffice Calc and Google Sheets.
+- RIGHTB (×1): **to the Inbox** as RIGHTB (race): Byte-based variant of RIGHT in Excel and LibreOffice Calc.
+- ROT13 (×1): not an answer: Cipher name, not a built-in spreadsheet function.
+- ROUNDDOWN (×1): **to the Inbox** as ROUNDDOWN (npe): Standard rounding function in Excel, LibreOffice Calc and Google Sheets.
+- ROUNDSIG (×1): not an answer: Not a built-in function in Excel, LibreOffice Calc or Google Sheets.
+- ROUNDUP (×1): **to the Inbox** as ROUNDUP (npe): Standard rounding function in Excel, LibreOffice Calc and Google Sheets.
+- ROW (×1): **to the Inbox** as ROW (off-by-one): Basic reference function in all three spreadsheets.
+- RRI (×1): **to the Inbox** as RRI (leak): Financial function for the equivalent interest rate, built into Excel and LibreOffice Calc.
+- RSQ (×1): **to the Inbox** as RSQ (leak): Statistical function returning the R-squared value, built into all three spreadsheets.
+- RTD (×1): **to the Inbox** as RTD (race): Real-time data function built into Excel and LibreOffice Calc.
+- SEARCH (×1): **to the Inbox** as SEARCH (npe): Common text function in all three spreadsheets.
+- SEARCHB (×1): **to the Inbox** as SEARCHB (race): Byte-based variant of SEARCH in Excel and LibreOffice Calc.
+- SEC (×1): **to the Inbox** as SEC (leak): Trigonometric secant function built into Excel and LibreOffice Calc.
+- SECH (×1): **to the Inbox** as SECH (race): Hyperbolic secant function built into Excel and LibreOffice Calc.
+- SECOND (×1): **to the Inbox** as SECOND (npe): Date/time function returning seconds, built into all three spreadsheets.
+- SERIESSUM (×1): **to the Inbox** as SERIESSUM (race): Power-series summation function built into Excel and LibreOffice Calc.
+- SHEETS (×1): **to the Inbox** as SHEETS (race): Google Sheets function returning the number of sheets in a reference.
+- SIGN (×1): **to the Inbox** as SIGN (npe): Math function returning the sign of a number, built into all three spreadsheets.
+- SIN (×1): **to the Inbox** as SIN (off-by-one): Basic trigonometric function in all three spreadsheets.
+- SINH (×1): **to the Inbox** as SINH (leak): Hyperbolic sine function built into all three spreadsheets.
+- SKEW (×1): **to the Inbox** as SKEW (leak): Statistical function for distribution skewness, built into all three spreadsheets.
+- SKEW.P (×1): **to the Inbox** as SKEW.P (race): Population skewness function added in Excel 2013 and present in other spreadsheets.
+- SKEWP (×1): not an answer: Misspelling of SKEW.P, which is not a valid function name.
+- SLN (×1): **to the Inbox** as SLN (race): Excel built-in function for straight-line depreciation, which few players would recall.
+- SMALL (×1): **to the Inbox** as SMALL (npe): Built-in Excel, LibreOffice Calc and Google Sheets function returning the k-th smallest value.
+- SORTBY (×1): **to the Inbox** as SORTBY (leak): Built-in Excel dynamic-array function for sorting by a companion range.
+- SQRT (×1): **to the Inbox** as SQRT (off-by-one): Built-in square root function in all three spreadsheets.
+- STDEV (×1): **to the Inbox** as STDEV (npe): Built-in sample standard deviation function in all three spreadsheets.
+- STDEV.P (×1): **to the Inbox** as STDEV.P (leak): Built-in Excel and LibreOffice population standard deviation function.
+- STDEVA (×1): **to the Inbox** as STDEVA (race): Built-in Excel and LibreOffice sample standard deviation variant that counts text and logicals.
+- STDEVP (×1): already added to the Inbox earlier in this run: Built-in population standard deviation function in Excel and LibreOffice.
+- STDEVPA (×1): **to the Inbox** as STDEVPA (race): Built-in Excel and LibreOffice population standard deviation variant that counts text and logicals.
+- STEYX (×1): **to the Inbox** as STEYX (heisenbug): Built-in Excel and LibreOffice statistical function giving the standard error of regression predictions.
+- STOCKHISTORY (×1): **to the Inbox** as STOCKHISTORY (race): Built-in Excel 365 data-type function returning historical stock prices.
+- STYLE (×1): not an answer: Not a spreadsheet function; it is a CSS or formatting term.
+- SUMSQ (×1): **to the Inbox** as SUMSQ (leak): Built-in Excel and LibreOffice function returning the sum of squares.
+- SWITCH (×1): **to the Inbox** as SWITCH (leak): Built-in Excel and Google Sheets function evaluating an expression against a list of values.
+- SYD (×1): **to the Inbox** as SYD (heisenbug): Built-in Excel depreciation function using the sum-of-years'-digits method.
+- T.INV (×1): **to the Inbox** as T.INV (race): Built-in Excel and LibreOffice inverse of the left-tailed Student's t-distribution.
+- T.INV.2T (×1): **to the Inbox** as T.INV.2T (heisenbug): Built-in Excel function giving the two-tailed inverse Student's t-distribution.
+- T.TEST (×1): **to the Inbox** as T.TEST (leak): Built-in Excel and LibreOffice function returning the probability from a Student's t-test.
+- TAKE (×1): **to the Inbox** as TAKE (heisenbug): Built-in Excel 365 and Google Sheets array function returning rows or columns from the start or end of a range.
+- TAN (×1): **to the Inbox** as TAN (off-by-one): Built-in trigonometric tangent function in all three spreadsheets.
+- TANH (×1): **to the Inbox** as TANH (leak): Built-in hyperbolic tangent function in all three spreadsheets.
+- TBILLEQ (×1): **to the Inbox** as TBILLEQ (heisenbug): Built-in Excel function returning the bond-equivalent yield of a Treasury bill.
+- TBILLPRICE (×1): **to the Inbox** as TBILLPRICE (heisenbug): Built-in Excel function returning the price per $100 face value of a Treasury bill.
+- TBILLYIELD (×1): **to the Inbox** as TBILLYIELD (heisenbug): Built-in Excel function returning the yield of a Treasury bill.
+- TDF (×1): not an answer: No such spreadsheet function; the real Excel name is T.DIST or TDIST.
+- TEXT (×1): **to the Inbox** as TEXT (npe): Long-standing built-in in Excel, LibreOffice Calc and Google Sheets for formatting values as text.
+- TEXTAFTER (×1): **to the Inbox** as TEXTAFTER (race): Built-in Excel text function added in Excel 365 (2022), less widely known.
+- TEXTBEFORE (×1): **to the Inbox** as TEXTBEFORE (race): Built-in Excel text function added in Excel 365 (2022), less widely known.
+- TEXTSPLIT (×1): **to the Inbox** as TEXTSPLIT (race): Built-in Excel 365 function for splitting text into rows and columns.
+- TINV (×1): already added to the Inbox earlier in this run: Legacy built-in Excel statistical function for the inverse Student's t distribution.
+- TOCOL (×1): **to the Inbox** as TOCOL (heisenbug): Built-in Excel 365 function that reshapes a range into a single column.
+- TOROW (×1): **to the Inbox** as TOROW (heisenbug): Built-in Excel 365 function that reshapes a range into a single row.
+- TRANSLATE (×1): not an answer: Not a built-in in Excel, LibreOffice or Sheets (Sheets uses GOOGLETRANSLATE, and any Excel version is service-backed, not built-in).
+- TRANSPOSE (×1): **to the Inbox** as TRANSPOSE (npe): Common built-in for flipping rows and columns in all three programs.
+- TRIMMEAN (×1): **to the Inbox** as TRIMMEAN (race): Built-in statistical function computing a mean excluding outer data points.
+- TRIMRANGE (×1): **to the Inbox** as TRIMRANGE (heisenbug): Recent built-in Excel function that trims blank rows and columns from a range.
+- TRUE (×1): **to the Inbox** as TRUE (npe): Built-in logical function TRUE() in Excel, LibreOffice Calc and Google Sheets.
+- TRUNC (×1): **to the Inbox** as TRUNC (npe): Common built-in that truncates a number to a given number of digits.
+- TTEST (×1): already added to the Inbox earlier in this run: Built-in statistical function returning the probability from a t-test.
+- TYPE (×1): **to the Inbox** as TYPE (leak): Built-in information function returning the data type of a value.
+- Text (×1): already added to the Inbox earlier in this run: Spreadsheet function names are case-insensitive, so this is the built-in TEXT.
+- Type (×1): already added to the Inbox earlier in this run: Spreadsheet function names are case-insensitive, so this is the built-in TYPE.
+- UPPER (×1): **to the Inbox** as UPPER (npe): Common built-in text function converting text to uppercase.
+- VALUETOTEXT (×1): **to the Inbox** as VALUETOTEXT (race): Built-in Excel 365 function converting a value to text.
+- VAR (×1): **to the Inbox** as VAR (race): Legacy built-in statistical function for sample variance in all three programs.
+- VAR.P (×1): **to the Inbox** as VAR.P (race): Built-in Excel function for population variance.
+- VAR.S (×1): **to the Inbox** as VAR.S (race): Built-in Excel function for sample variance.
+- VARA (×1): **to the Inbox** as VARA (heisenbug): Built-in function for sample variance that also counts text and logical values.
+- VARP (×1): already added to the Inbox earlier in this run: Legacy built-in function for population variance.
+- VARPA (×1): **to the Inbox** as VARPA (heisenbug): Built-in function for population variance that also counts text and logical values.
+- VDB (×1): **to the Inbox** as VDB (race): Built-in variable declining balance depreciation function in Excel and LibreOffice Calc.
+- VSTACK (×1): **to the Inbox** as VSTACK (leak): Built-in dynamic-array function in Excel and Google Sheets, and in recent LibreOffice.
+- WEBSERVICE (×1): **to the Inbox** as WEBSERVICE (race): Built-in function in Excel and LibreOffice Calc that fetches data from a URL.
+- WEEKNUM_ADD (×1): **to the Inbox** as WEEKNUM_ADD (heisenbug): Built-in week-number function in LibreOffice Calc, from the OpenFormula standard; I'm not fully certain of this.
+- WEEKS (×1): not an answer: No built-in function of this name exists in Excel, Calc or Sheets.
+- WEEKSINYEAR (×1): not an answer: No built-in function of this name exists in Excel, Calc or Sheets.
+- WEIBULL (×1): **to the Inbox** as WEIBULL (leak): Built-in Weibull distribution function in Excel (compatibility) and LibreOffice Calc.
+- WEIBULL.DIST (×1): **to the Inbox** as WEIBULL.DIST (race): Built-in Weibull distribution function in Excel 2010+ and LibreOffice Calc.
+- WORKDAY (×1): **to the Inbox** as WORKDAY (npe): Built-in function in Excel, LibreOffice Calc and Google Sheets that adds working days to a date.
+- WRAPCOLS (×1): **to the Inbox** as WRAPCOLS (leak): Built-in dynamic-array function in Excel and Google Sheets.
+- WRAPROWS (×1): **to the Inbox** as WRAPROWS (leak): Built-in dynamic-array function in Excel and Google Sheets.
+- Web (×1): not an answer: Not a function in Excel, Calc or Sheets.
+- YEAR (×1): **to the Inbox** as YEAR (off-by-one): Core built-in date function in Excel, LibreOffice Calc and Google Sheets that returns the year of a date.
+- YEARS (×1): not an answer: No built-in function of this name exists in Excel, Calc or Sheets.
+- YIELD (×1): **to the Inbox** as YIELD (race): Built-in bond yield function in Excel and LibreOffice Calc.
+- YIELDDISC (×1): **to the Inbox** as YIELDDISC (heisenbug): Built-in discounted-security yield function in Excel and LibreOffice Calc.
+- YIELDMAT (×1): **to the Inbox** as YIELDMAT (heisenbug): Built-in yield-at-maturity function in Excel and LibreOffice Calc.
+- Z.TEST (×1): **to the Inbox** as Z.TEST (race): Built-in one-tailed z-test function in Excel 2010+ and LibreOffice Calc.
+- ZTEST (×1): already added to the Inbox earlier in this run: Built-in z-test function (compatibility name) in Excel and LibreOffice Calc.

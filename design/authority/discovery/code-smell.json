@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://refactoring.guru/refactoring/smells",
+   "why": "Index of Fowler/Beck code smells grouped into Bloaters, OO Abusers, Change Preventers, Dispensables and Couplers, with one link per smell"
+  },
+  {
+   "url": "https://luzkan.github.io/smells",
+   "why": "Jerzyk & Madeyski catalogue (also at codesmells.org) of 56 code smells, covering the Fowler/Beck smells plus later published ones"
+  },
+  {
+   "url": "https://github.com/Luzkan/smells",
+   "why": "Source repo for that catalogue: one file per smell, so names are easy for a script to pull out"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_software_anti-patterns",
+   "why": "Wikipedia list of named anti-patterns by category: design, object-oriented, programming, methodological, configuration management"
+  },
+  {
+   "url": "https://courses.cs.duke.edu/compsci308/spring23/resources/Code_Smells_Taxonomy.pdf",
+   "why": "Taxonomy PDF of Fowler's 22 smells, grouped the M\u00e4ntyl\u00e4 way (Bloaters, Couplers, etc.)"
+  },
+  {
+   "url": "https://www.oreilly.com/library/view/clean-code-a/9780136083238/chapter17.xhtml",
+   "why": "Clean Code chapter 17 'Smells and Heuristics': Robert C. Martin's numbered smell list (comments, environment, functions, general, names, tests)"
+  }
+ ]
+}

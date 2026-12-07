@@ -1,0 +1,158 @@
+# Head-recall probe: calculator (Name a calculator)
+
+Head (29 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 83% playable, bar 80%. All depths: 81 of 139 real probe answers are playable (58%); 58 only in the Inbox; 0 new ones added to the Inbox; 0 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- financial and business calculators: TI Business Analyst, TI BA-35, Casio FC-100V, Sharp EL-733A, HP-80, HP-38E, Casio FC-200V
+- graphing calculators: Casio fx-9750G, Sharp EL-9900
+- mechanical calculators: Schickard's calculating clock, Hamann Manus, Triumphator, Kummer calculator
+- pocket and desktop electronic calculators: Sinclair Cambridge, Busicom 141-PF, Texas Instruments SR-10, TI Datamath, Casio Mini, Bowmar 901B, Canon Pocketronic, Anita Mk VIII, Sharp QT-8D, Casio AL-1000, Wang LOCI-2, Mathatron
+- printing and adding machines: Sharp Compet, Casio HR-100TM, Sharp Elsi Mate, Burroughs Class 16, Dalton Adding Machine, Olivetti Tetractys, Olivetti Elettrosumma, TI-5040, Monroe Educator
+- programmable calculators: TI SR-52, Casio fx-3600P, TI Programmable 88
+- scientific calculators: Casio fx-115ES, Casio fx-991EX, Casio fx-570, Casio fx-300ES, Sharp EL-506, Sharp EL-531, TI SR-50, Casio fx-1, Casio fx-100
+- slide rules and analog calculating aids: Keuffel & Esser Log-Log Duplex Decitrig, Pickett N600, Faber-Castell 2/83N, Post Versalog, K&E Deci-Lon, Pickett N3, Pickett Microline 120, Hemmi 255, Aristo Studio 0968, Concise Model 300, Thacher calculating instrument, Nestler 23R
+
+## Inbox only (rejected in play until promoted)
+- Sinclair Cambridge
+- Busicom 141-PF
+- Texas Instruments SR-10
+- TI Datamath
+- Casio Mini
+- Bowmar 901B
+- Canon Pocketronic
+- Anita Mk VIII
+- Sharp QT-8D
+- Casio AL-1000
+- Wang LOCI-2
+- Mathatron
+- Casio fx-115ES
+- Casio fx-991EX
+- Casio fx-570
+- Casio fx-300ES
+- Sharp EL-506
+- Sharp EL-531
+- TI SR-50
+- Casio fx-1
+- Casio fx-100
+- Casio fx-9750G
+- Sharp EL-9900
+- TI SR-52
+- Casio fx-3600P
+- TI Programmable 88
+- TI Business Analyst
+- TI BA-35
+- Casio FC-100V
+- Sharp EL-733A
+- HP-80
+- HP-38E
+- Casio FC-200V
+- Sharp Compet
+- Casio HR-100TM
+- Sharp Elsi Mate
+- Burroughs Class 16
+- Dalton Adding Machine
+- Olivetti Tetractys
+- Olivetti Elettrosumma
+- TI-5040
+- Monroe Educator
+- Schickard's calculating clock
+- Hamann Manus
+- Triumphator
+- Kummer calculator
+- Keuffel & Esser Log-Log Duplex Decitrig
+- Pickett N600
+- Faber-Castell 2/83N
+- Post Versalog
+- K&E Deci-Lon
+- Pickett N3
+- Pickett Microline 120
+- Hemmi 255
+- Aristo Studio 0968
+- Concise Model 300
+- Thacher calculating instrument
+- Nestler 23R
+
+## Judged
+
+## Covered
+- HP-35
+- Sinclair Executive
+- HP-9100A
+- Casio 14-A
+- Casio fx-82
+- TI-30
+- Casio fx-991
+- TI-36X
+- TI-30X IIS
+- Sinclair Scientific
+- HP-15C
+- HP-11C
+- HP-35s
+- HP-33S
+- HP-32S
+- HP-34C
+- HP-21
+- TI-84
+- TI-83
+- TI-89
+- TI-Nspire
+- TI-82
+- TI-85
+- TI-84 Plus CE
+- TI-92
+- HP-48
+- HP Prime
+- Casio ClassPad
+- Casio fx-9860
+- HP-50g
+- HP-49g
+- Casio fx-CG50
+- TI-86
+- NumWorks
+- Voyage 200
+- TI-81
+- Casio fx-7000G
+- HP-38G
+- HP-28S
+- Casio Algebra FX 2.0
+- Casio fx-CP400
+- HP-65
+- HP-41C
+- TI-59
+- HP-67
+- HP-25
+- HP-42S
+- HP-16C
+- TI-58
+- Casio fx-702P
+- Sharp PC-1211
+- TI-57
+- HP-55
+- HP-29C
+- HP-97
+- HP-19C
+- HP-12C
+- TI BA II Plus
+- HP-10B
+- HP-17B
+- HP-19B
+- HP-18C
+- HP-22
+- Olivetti Divisumma
+- Monroe
+- Olivetti Programma 101
+- Curta
+- Pascaline
+- Comptometer
+- Arithmometer
+- Marchant
+- Friden
+- Brunsviga
+- Odhner Arithmometer
+- Millionaire
+- Stepped Reckoner
+- Facit
+- Addiator
+- Mercedes-Euklid
+- Otis King
+- Fuller calculator

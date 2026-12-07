@@ -1,0 +1,221 @@
+# Missed-guess triage: data-structure.md (2026-12-07)
+
+## data-structure · Name a data structure
+
+- Persistent data structure (×1): already in the bank
+- Robin Hood hashing (×1): already in the bank
+- Robin-hood hashing (×1): already in the bank
+- 10.18434/T4/1422485 (×1): not an answer: A DOI, which is a reference identifier, not a data structure.
+- A Glossary of Computer Oriented Abbreviations and Acronyms (×1): not an answer: A reference work, not a data structure.
+- Ackerman's function (×1): not an answer: A mathematical function, not a data structure.
+- Ackermann's function (×1): not an answer: A mathematical function, not a data structure.
+- Ackermann-Peter function (×1): not an answer: A mathematical function, not a data structure.
+- Algorithmic Techniques (×1): not an answer: A general topic, not a data structure.
+- Algorithms and Data Structures (×1): not an answer: A subject or book title, not a data structure.
+- Alpha Skip Search algorithm (×1): not an answer: A string search algorithm, not a data structure.
+- American flag sort (×1): not an answer: A sorting algorithm, not a data structure.
+- Amortized data structures (×1): not an answer: A category of analysis, not a named data structure.
+- Apostolico-Crochemore (×1): not an answer: A string matching algorithm, not a data structure.
+- Apostolico-Giancarlo algorithm (×1): not an answer: A string matching algorithm, not a data structure.
+- Baum Welch algorithm (×1): not an answer: A training algorithm for hidden Markov models, not a data structure.
+- Beginning (×1): not an answer: Not a data structure.
+- Bellman-Ford algorithm (×1): not an answer: A shortest-path algorithm, not a data structure.
+- Binomial (×1): the model's name 'Binomial heap' is already in the bank: Shorthand for the binomial heap, a named priority-queue data structure.
+- Bond Sequential Search (×1): **to the Inbox** (judge unsure) as Bond Sequential Search (heisenbug): I do not recognise this as a named data structure or search method.
+- Boruvka's algorithm (×1): not an answer: A minimum spanning tree algorithm, not a data structure.
+- Boyer-Moore-Horspool (×1): not an answer: A string search algorithm, not a data structure.
+- Bresenham's algorithm (×1): not an answer: A line-drawing algorithm, not a data structure.
+- British Museum algorithm (×1): not an answer: An exhaustive search method, not a data structure.
+- British Museum technique (×1): not an answer: An exhaustive search method, not a data structure.
+- Burrows-Wheeler transform (×1): not an answer: A reversible text transform, not a data structure.
+- Byzantine Agreement Problem (×1): not an answer: A distributed computing problem, not a data structure.
+- Byzantine generals (×1): not an answer: A distributed computing problem, not a data structure.
+- Byzantine generals problem (×1): not an answer: A distributed-consensus problem, not a data structure.
+- COrdinate Rotation DIgital Computer (×1): not an answer: CORDIC is an arithmetic algorithm, not a data structure.
+- Calculus of Communicating Systems (×1): not an answer: A process algebra, not a data structure.
+- Chinese postman problem (×1): not an answer: A graph optimisation problem, not a data structure.
+- Chinese remainder theorem (×1): not an answer: A number-theory result, not a data structure.
+- Christofides algorithm (×1): not an answer: A travelling-salesman approximation algorithm, not a data structure.
+- Christofides heuristic (×1): not an answer: Another name for the Christofides algorithm, not a data structure.
+- Classic Problems (×1): not an answer: Generic phrase, not a named data structure.
+- Communicating Sequential Processes (×1): not an answer: A concurrency model, not a data structure.
+- Comparison of data structures (×1): not an answer: A comparison article about data structures, not one itself.
+- Compressed data structure (×1): not an answer: A generic category, not a named instance.
+- Computer Science (×1): not an answer: The whole discipline, not a data structure.
+- Creative Mathematical Sciences Communication (×1): not an answer: Not a recognised term; appears to be a joke or garbled phrase.
+- Crochemore-Perrin string matching (×1): not an answer: A string-matching algorithm, not a data structure.
+- Cupif-Giannini tree traversal (×1): **to the Inbox** (judge unsure) as Cupif-Giannini tree traversal (heisenbug): Tree traversal is an algorithm, and I cannot identify this name.
+- Cupif-Giannini tree walk (×1): **to the Inbox** (judge unsure) as Cupif-Giannini tree walk (heisenbug): Tree walk is an algorithm, and I cannot identify this name.
+- DAG shortest paths (×1): not an answer: A shortest-path algorithm on directed acyclic graphs, not a data structure.
+- Data Structures and Algorithms (×1): not an answer: The subject area, not a single data structure.
+- Data structures by computing platform (×1): not an answer: A category of listings, not a data structure.
+- Data structures libraries and frameworks (×1): not an answer: A category of software, not a data structure.
+- Database index techniques (×1): not an answer: A category of techniques, not a named data structure.
+- Deutsch-Jozsa algorithm (×1): not an answer: A quantum algorithm, not a data structure.
+- Deutsch-Schorr-Waite algorithm (×1): not an answer: A pointer-reversal traversal algorithm, not a data structure.
+- Dictionary of Algorithms and Data Structures (×1): not an answer: A NIST reference work, not a data structure.
+- Dijkstra's algorithm (×1): not an answer: A shortest-path algorithm, not a data structure.
+- Distributed data structures (×1): not an answer: A broad category of structures, not one named data structure.
+- Dobosiewicz sort (×1): not an answer: A sorting algorithm, not a data structure.
+- Dutch national flag (×1): not an answer: A partitioning problem (Dijkstra's) solved by an algorithm, not a data structure.
+- Dynamization (×1): not an answer: A general technique for making static structures dynamic, not a named data structure.
+- EM data structure (×1): not an answer: A generic category (external-memory structures), not a named instance.
+- Entries with No Type (×1): not an answer: Not a data structure.
+- Error Correction Zoo (×1): not an answer: A catalogue of quantum error-correcting codes, not a data structure.
+- Euclid's algorithm (×1): not an answer: A GCD algorithm, not a data structure.
+- Euclidean Steiner tree (×1): not an answer: A geometric optimization problem, not a data structure.
+- Euclidean algorithm (×1): not an answer: A GCD algorithm, not a data structure.
+- Euclidean distance (×1): not an answer: A distance metric, not a data structure.
+- Euclidean traveling salesman problem (×1): not an answer: An optimization problem, not a data structure.
+- Ferguson-Forcade algorithm (×1): not an answer: An integer relation algorithm, not a data structure.
+- Fibonacci (×1): not an answer: Alone it names the number sequence, not a data structure (Fibonacci heap would be).
+- Fibonacci number (×1): not an answer: A number in the Fibonacci sequence, not a data structure.
+- Fibonacci search (×1): not an answer: A search technique on sorted arrays, not a data structure.
+- Fibonaccian search (×1): not an answer: A misspelling of Fibonacci search, which is an algorithm.
+- Fibonnaci numbers (×1): not an answer: The number sequence, not a data structure.
+- Fisher-Yates shuffle (×1): not an answer: A shuffling algorithm, not a data structure.
+- Floyd-Warshall algorithm (×1): not an answer: An all-pairs shortest path algorithm, not a data structure.
+- Ford-Fulkerson method (×1): not an answer: A max-flow method, not a data structure.
+- Fun With Algorithms (×1): not an answer: A book or conference title, not a data structure.
+- Functional data structures (×1): not an answer: A broad category, not a named instance.
+- Geometric data structures (×1): not an answer: A broad category, not a named instance.
+- Grover's algorithm (×1): not an answer: A quantum search algorithm, not a data structure.
+- Hamiltonian circuit (×1): not an answer: A graph-theory concept (a cycle visiting every vertex once), not a data structure.
+- Hamiltonian cycle (×1): not an answer: A graph-theory concept, not a data structure.
+- Hamiltonian path (×1): not an answer: A graph-theory concept, not a data structure.
+- Hamming distance (×1): not an answer: A distance metric between strings, not a data structure.
+- Hash-based data structures (×1): the model's name 'Hash table' is already in the bank: Refers to hash tables and related hashed structures, which are data structures.
+- Hausdorff distance (×1): not an answer: A metric between sets in topology, not a data structure.
+- Huffman encoding (×1): not an answer: A compression coding scheme; the tree it builds is the data structure, not the encoding itself.
+- Huffmann compression (×1): not an answer: A compression method (misspelled Huffman), not a data structure.
+- Hungarian algorithm (×1): not an answer: An assignment optimisation algorithm, not a data structure.
+- IEEE 754 (×1): not an answer: A floating-point arithmetic standard, not a data structure.
+- ISBN (×1): not an answer: A book identifier numbering format, not a data structure.
+- Information Technology Laboratory (×1): not an answer: A NIST organisational unit, not a data structure.
+- Interval union-split-find (×1): **to the Inbox** (judge unsure) as Interval union-split-find (race): Sounds like a union-find variant with split operations, but I cannot confirm it as a named data structure.
+- Introduction to Algorithms (×1): not an answer: A textbook, not a data structure.
+- J sort (×1): not an answer: Not a recognised data structure; not a named sorting algorithm either.
+- Johnson's algorithm (×1): not an answer: A shortest-path algorithm for sparse graphs, not a data structure.
+- K-dominant match (×1): **to the Inbox** (judge unsure) as K-dominant match (heisenbug): I do not recognise this as a named data structure or algorithm.
+- Knuth-Morris-Pratt algorithm (×1): not an answer: A string-matching algorithm, not a data structure.
+- Knuth-Pratt-Morris algorithm (×1): not an answer: A misspelling of the Knuth-Morris-Pratt string-matching algorithm, not a data structure.
+- Koenigsberg bridges problem (×1): not an answer: A historical graph-theory problem, not a data structure.
+- Kolmogorov complexity (×1): not an answer: A measure of algorithmic information content, not a data structure.
+- Kraft's inequality (×1): not an answer: An inequality in prefix-code theory, not a data structure.
+- Kripke structure (×1): not an answer: A formal model for modal logic, not a data structure.
+- Kruskal's algorithm (×1): not an answer: A minimum-spanning-tree algorithm, not a data structure.
+- Königsberg bridges problem (×1): not an answer: A historical graph-theory problem, not a data structure.
+- LCRS binary tree (×1): **to the Inbox** as LCRS binary tree (race): Left-child right-sibling binary tree is a named representation for general trees.
+- Las Vegas algorithm (×1): not an answer: A randomized algorithm class, not a data structure.
+- Last-Come First-Served (×1): not an answer: A queuing or scheduling discipline, not a named data structure.
+- Last-Come First-Served Hashing (×1): **to the Inbox** as Last-Come First-Served Hashing (race): A named open-addressing hash table collision-resolution scheme.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia page text, not a data structure.
+- Lempel-Ziv-Welch (×1): not an answer: A compression algorithm, not a data structure.
+- Lempel-Ziv-Welch data compression (×1): not an answer: A compression algorithm, not a data structure.
+- Levenshtein distance (×1): not an answer: A string metric, not a data structure.
+- Levenshtein string distance (×1): not an answer: A string metric, not a data structure.
+- MODIFIND (×1): **to the Inbox** (judge unsure) as MODIFIND (heisenbug): I do not recognise this name as a data structure, so it needs review.
+- Malhotra-Kumar-Maheshwari blocking flow (×1): not an answer: A maximum-flow algorithm, not a data structure.
+- Manhattan distance (×1): not an answer: A distance metric, not a data structure.
+- Miller-Rabin probabilistic primality test (×1): not an answer: A primality test algorithm, not a data structure.
+- Minkowski distance (×1): not an answer: A distance metric, not a data structure.
+- Monte Carlo algorithm (×1): not an answer: A randomized algorithm class, not a data structure.
+- Morris-Pratt algorithm (×1): not an answer: A string-matching algorithm, not a data structure.
+- Munkres' assignment algorithm (×1): not an answer: A combinatorial optimization algorithm, not a data structure.
+- NC many-one reducibility (×1): not an answer: A complexity-theory reduction concept, not a data structure.
+- NP-complete language (×1): not an answer: A complexity-theory class of problems, not a data structure.
+- Oblivious data structure (×1): **to the Inbox** as Oblivious data structure (race): A recognised cryptographic and security concept for structures that hide their access patterns.
+- Operation (×1): not an answer: A generic word, not a named data structure.
+- PRIVACY POLICY/SECURITY NOTICE/ACCESSIBILITY STATEMENT (×1): not an answer: Website page text, not a data structure.
+- Post's correspondence problem (×1): not an answer: An undecidable problem, not a data structure.
+- Prim's algorithm (×1): not an answer: A minimum spanning tree algorithm, not a data structure.
+- Prim-Jarnik algorithm (×1): not an answer: Another name for Prim's algorithm, not a data structure.
+- Probabilistic data structures (×1): not an answer: A broad category of structures, not a single named instance.
+- Quantum Algorithm Zoo (×1): not an answer: A website cataloguing quantum algorithms, not a data structure.
+- Randomized-Select (×1): not an answer: A selection algorithm (quickselect), not a data structure.
+- Rank-pairing (×1): the model's name 'Rank-pairing heap' is already in the bank: A real heap data structure from Haeupler, Sen and Tarjan (2011).
+- Ratcliff/Obershelp pattern recognition (×1): not an answer: A string similarity algorithm, not a data structure.
+- Retroactive data structure (×1): not an answer: A category of structures supporting retroactive operations, not a single named instance.
+- Schorr-Waite graph marking algorithm (×1): not an answer: A garbage collection marking algorithm, not a data structure.
+- Shannon-Fano coding (×1): not an answer: A compression coding scheme, not a data structure.
+- Shell-Metzner sort (×1): not an answer: No such sorting algorithm is known, and sorting algorithms are not data structures.
+- Shor's algorithm (×1): not an answer: A quantum factoring algorithm, not a data structure.
+- Simon's algorithm (×1): not an answer: A quantum algorithm, not a data structure.
+- Smith-Waterman algorithm (×1): not an answer: A sequence alignment algorithm, not a data structure.
+- Software and Systems Division (×1): not an answer: An organisational division name, not a data structure.
+- Sphere online judge (×1): not an answer: An online programming judge website, not a data structure.
+- Steiner minimum tree (×1): not an answer: A graph optimisation problem, not a data structure.
+- Steinhaus-Johnson-Trotter (×1): not an answer: A permutation generation algorithm, not a data structure.
+- Stirling's approximation (×1): not an answer: A mathematical approximation, not a data structure.
+- Stirling's formula (×1): not an answer: A mathematical formula, not a data structure.
+- Stony Brook Algorithm Repository (×1): not an answer: A collection of algorithm resources, not a data structure.
+- Strict Fibonacci [ 18 ] [ e ] (×1): not an answer: Copied page text with citation markers, not a clean name.
+- This list may not reflect recent changes (×1): not an answer: Page text, not a data structure.
+- Turbo Reverse Factor (×1): not an answer: A string matching algorithm, not a data structure.
+- Turing reduction (×1): not an answer: A computability concept, not a data structure.
+- Turing transducer (×1): not an answer: A computability model, not a data structure.
+- Two Way algorithm (×1): not an answer: A string matching algorithm, not a data structure.
+- U.S. Department of Commerce (×1): not an answer: A government agency, not a data structure.
+- Unbalanced binary search tree (×1): **to the Inbox** as Unbalanced binary search tree (npe): A binary search tree without rebalancing is a real data structure.
+- Viterbi algorithm (×1): not an answer: A dynamic programming algorithm, not a data structure.
+- Vitter's algorithm (×1): not an answer: An algorithm for adaptive Huffman coding, not a data structure.
+- Yule distribution (×1): not an answer: A probability distribution, not a data structure.
+- Zeller's algorithm (×1): not an answer: A day-of-week algorithm, not a data structure.
+- Zeller's congruence (×1): not an answer: A day-of-week formula, not a data structure.
+- Zipfian distribution (×1): not an answer: A statistical distribution, not a data structure.
+- adaptive Huffman coding (×1): not an answer: A compression method; the named item is a coding technique, not a data structure.
+- adaptive Hufman coding (×1): not an answer: Misspelled form of adaptive Huffman coding, which is a compression method, not a data structure.
+- alternating Turing machine (×1): not an answer: A computational model, not a data structure.
+- amortized (×1): not an answer: An analysis concept, not a data structure.
+- binary space partitioning (×1): the model's name 'Binary space partitioning tree' is already in the bank: BSP trees are a named spatial data structure; the guess names the technique behind them.
+- category (×1): not an answer: Too generic and not a data structure.
+- comparison of data structures (×1): not an answer: A topic or article title, not a data structure.
+- complexity (×1): not an answer: A concept about resource use, not a data structure.
+- depoissonization (×1): not an answer: An analysis technique, not a data structure.
+- directed acyclic graphs (×1): the model's name 'Directed acyclic graph' is already in the bank: A directed acyclic graph is a standard graph data structure.
+- double-precision (×1): not an answer: A floating-point number format, not a data structure.
+- dynamic Huffman coding (×1): not an answer: A compression method, not a data structure, though it uses a Huffman tree.
+- extended Euclid's algorithm (×1): not an answer: A number-theory algorithm, not a data structure.
+- finite Fourier transform (×1): not an answer: A mathematical transform, not a data structure.
+- hidden Markov model (×1): not an answer: A statistical model, not a data structure.
+- https://www.nist.gov/dads/ (×1): not an answer: A URL, not a data structure.
+- https://www.nist.gov/dads/termsType.html (×1): not an answer: A URL, not a data structure.
+- incomplete (×1): not an answer: Not a data structure; it is an ordinary English adjective.
+- integers (×1): not an answer: A number type or mathematical set, not a data structure.
+- inverse Ackerman's function (×1): not an answer: A mathematical function that bounds union-find complexity; it is not a data structure.
+- inverse Ackermann function (×1): not an answer: A mathematical function that bounds union-find complexity; it is not a data structure.
+- invertible Bloom lookup table (×1): **to the Inbox** as invertible Bloom lookup table (race): A probabilistic set-reconciliation data structure from Eppstein et al. (2011).
+- j sort (×1): not an answer: Not a data structure and not a recognised named sort.
+- k - (×1): not an answer: Incomplete input, not a data structure.
+- k-ary Huffman coding (×1): **to the Inbox** (judge unsure) as k-ary Huffman coding (race): Names an encoding method; the underlying k-ary Huffman tree is a data structure, so a reviewer should decide.
+- k-ary Hufman encoding (×1): **to the Inbox** (judge unsure) as k-ary Huffman encoding (race): Misspelling of k-ary Huffman coding, which names an encoding method; a reviewer should decide.
+- kth order Fibonacci numbers (×1): not an answer: A generalised integer sequence, not a data structure.
+- minimum Steiner tree (×1): not an answer: A graph optimisation problem, not a data structure.
+- multikey Quicksort (×1): not an answer: A sorting algorithm, not a data structure.
+- non-negative integers (×1): not an answer: A number set, not a data structure.
+- nondeterministic (×1): not an answer: An adjective, not a data structure.
+- nondeterministic Turing machine (×1): not an answer: A computational model, not a data structure.
+- oracle Turing machine (×1): not an answer: A computational model, not a data structure.
+- order preserving Huffman compression (×1): **to the Inbox** (judge unsure) as order-preserving Huffman compression (race): Names a compression method (alphabetic Huffman coding); a reviewer should decide whether it counts.
+- order-preserving Huffman coding (×1): **to the Inbox** (judge unsure) as order-preserving Huffman coding (race): Names a coding method (alphabetic Huffman coding); a reviewer should decide whether it counts.
+- probabilistic Turing machine (×1): not an answer: A computational model, not a data structure.
+- pth order Fibonacci numbers (×1): not an answer: A generalised integer sequence, not a data structure.
+- q sort (×1): not an answer: Not a data structure and not a recognised named sort.
+- qm sort (×1): not an answer: Not a data structure and not a recognised named sort.
+- rationals (×1): not an answer: A number set, not a data structure.
+- rectilinear Steiner tree (×1): not an answer: A geometric graph optimisation problem, not a data structure.
+- s-t cut (×1): not an answer: A graph partition concept, not a data structure.
+- sieve of Eratosthenes (×1): not an answer: This is a prime-finding algorithm, not a data structure.
+- sift up (×1): not an answer: This is a heap operation, not a data structure.
+- single-precision (×1): not an answer: This is a floating-point number format, not a data structure.
+- space partitioning (×1): not an answer: This is a general technique category, not a named data structure.
+- static Huffman coding (×1): not an answer: This is a compression method, not a data structure.
+- strongly NP-hard (×1): not an answer: This is a complexity classification, not a data structure.
+- symmetric binary B-tree (×1): **to the Inbox** as symmetric binary B-tree (heisenbug): Bayer's symmetric binary B-tree (SBB tree) is a real balanced tree data structure from 1972.
+- synthesis (×1): not an answer: This is a general process, not a data structure.
+- three-dimensional (×1): not an answer: This is a description, not a named data structure.
+- universal B-tree (×1): the model's name 'UB-tree' is already in the bank: The UB-tree (Universal B-tree) is a real multidimensional index structure by Rudolf Bayer that uses space-filling curves.
+- universal Turing machine (×1): not an answer: This is a theoretical computing model, not a data structure.
+- van Emde-Boas priority queue (×1): the model's name 'van Emde Boas tree' is already in the bank: The van Emde Boas tree is a real integer-keyed structure that implements a priority queue with fast operations.
+- verifying (×1): not an answer: This is an action, not a data structure.
+- von Neumann's coin flip algorithm (×1): not an answer: This is a randomness debiasing algorithm, not a data structure.

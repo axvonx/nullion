@@ -1,0 +1,377 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## x86-instruction · Name an x86 instruction
+- 386SLC · ×1
+- 3DNow! · ×1
+- 486SL · ×1
+- 486SLC · ×1
+- 6x86L · ×1
+- 6x86MX · ×1
+- A86/A386 · ×1
+- AAD imm8 · ×1
+- AAM imm8 · ×1
+- ABM · ×1
+- ADX · ×1
+- AMD64 · ×1
+- ANDN ra,rb,r/m · ×1
+- AVX-512 · ×1
+- Activity · ×1
+- Alder Lake · ×1
+- Assembly language · ×1
+- BEXTR ra,r/m,rb · ×1
+- BIOS · ×1
+- BLSI reg,r/m · ×1
+- BLSMSK reg,r/m · ×1
+- BLSR reg,r/m · ×1
+- BOUND reg,m16&16 · ×1
+- BSWAP r32 · ×1
+- Bit Test · ×1
+- Bit scan · ×1
+- Bobcat · ×1
+- Bonnell · ×1
+- Branches · ×1
+- C-50 · ×1
+- C3 "Nehemiah · ×1
+- C7 · ×1
+- C7 Esther · ×1
+- CET Subset · ×1
+- CF · ×1
+- CL1INVMB · ×1
+- CLMUL · ×1
+- CLRSSBSY m64 · ×1
+- CMPXCHG r/m8,r8 · ×1
+- CPL · ×1
+- CRC · ×1
+- CRC32 r64,r/m64 · ×1
+- Call procedure · ×1
+- Call stack · ×1
+- Calling conventions · ×1
+- Carry flag · ×1
+- Cascade Lake · ×1
+- Cedar Mill · ×1
+- Certifications · ×1
+- Changelog · ×1
+- Coffee Lake · ×1
+- Comet Lake · ×1
+- Community · ×1
+- Conroe · ×1
+- Crusoe · ×1
+- Cyrix 6x86 · ×1
+- DC D0+i [ c ] · ×1
+- DC D8+i [ c ] · ×1
+- DD C8+i [ c ] · ×1
+- DE D0+i [ c ] · ×1
+- DF C8+i [ c ] · ×1
+- DF D8+i [ c ] · ×1
+- Direction flag · ×1
+- Disable Interrupts · ×1
+- Documentation · ×1
+- EFLAGS · ×1
+- ENCLS[ELBUC] · ×1
+- ESC · ×1
+- Enterprises · ×1
+- FADD m64 · ×1
+- FADD st,st · ×1
+- FCMOV · ×1
+- FCMOVBE st · ×1
+- FCMOVE st · ×1
+- FCMOVNB st · ×1
+- FCMOVNE st · ×1
+- FCMOVNU st · ×1
+- FCMOVU st · ×1
+- FCOM m64 · ×1
+- FCOMP m64 · ×1
+- FCOMP st · ×1
+- FDIV m64 · ×1
+- FDIV st,st · ×1
+- FDIVR m64 · ×1
+- FDIVR st · ×1
+- FDIVR st,st · ×1
+- FIADD m32 · ×1
+- FICOM m32 · ×1
+- FICOMP m32 · ×1
+- FIDIV m32 · ×1
+- FIDIVR m32 · ×1
+- FILD m32 · ×1
+- FIMUL m32 · ×1
+- FIST m32 · ×1
+- FISTP m32 · ×1
+- FISTP m64 [ g ] · ×1
+- FISTTP m32 · ×1
+- FISTTP m64 · ×1
+- FISUB m32 · ×1
+- FISUBR m32 · ×1
+- FLAGS register · ×1
+- FMA4 · ×1
+- FMUL m64 · ×1
+- FMUL st,st · ×1
+- FPU · ×1
+- FS · ×1
+- FS: · ×1
+- FSTP m64 · ×1
+- FSTP m80 [ a ] · ×1
+- FSUB m64 · ×1
+- FSUB st,st · ×1
+- FSUBR m64 · ×1
+- FSUBR st · ×1
+- FSUBR st,st · ×1
+- Flags · ×1
+- Flags Carry flag · ×1
+- Flat Assembler · ×1
+- Free x87 FPU Register · ×1
+- Free x87 register · ×1
+- GNU Assembler · ×1
+- GS: · ×1
+- Geode GX2 · ×1
+- Geode LX · ×1
+- Geode NX · ×1
+- Global Descriptor Table · ×1
+- Goldmont Plus · ×1
+- Government · ×1
+- Granite Rapids · ×1
+- Green CPU · ×1
+- HCF · ×1
+- HJLebbink · ×1
+- HST · ×1
+- Haswell · ×1
+- Healthcare · ×1
+- High Level Assembly · ×1
+- I/O port · ×1
+- IBTS r/m,reg · ×1
+- ICE · ×1
+- IDT · ×1
+- INCSSPQ r64 · ×1
+- INVLPG m8 · ×1
+- Ice Lake · ×1
+- Ice Lake-SP · ×1
+- Ice Lake-U · ×1
+- In- struc- tion · ×1
+- In-circuit emulation · ×1
+- Insights · ×1
+- Instruction description · ×1
+- Instruction listings · ×1
+- Instruction mnemonic · ×1
+- Instruction mnemonics · ×1
+- Instruction set · ×1
+- Integrations · ×1
+- Intel CET · ×1
+- Intel SDM 325462-077 · ×1
+- Interrupt flag · ×1
+- Ivy Bridge · ×1
+- JMPAI · ×1
+- JRCXZ rel8 · ×1
+- Jaguar · ×1
+- Jcc rel16 Jcc rel32 · ×1
+- Jump if condition · ×1
+- K10 · ×1
+- K5 · ×1
+- K6 · ×1
+- K6-2 · ×1
+- K7 · ×1
+- K8 · ×1
+- Kaby Lake · ×1
+- Knights Landing · ×1
+- L1OM · ×1
+- LAR r,r/m16 · ×1
+- LICENSE · ×1
+- LKGS r/m16 · ×1
+- LLDT r/m16 · ×1
+- LMSW r/m16 · ×1
+- LOADALLD · ×1
+- LOOPx · ×1
+- LSL r,r/m16 · ×1
+- LTR r/m16 · ×1
+- LZCNT r64,r/m64 · ×1
+- Logical AND · ×1
+- Logical OR · ×1
+- Lunar Lake · ×1
+- MASM · ×1
+- MOV CRx,reg · ×1
+- MOV DRx,reg · ×1
+- MOV TRx,reg · ×1
+- MOV reg,CRx · ×1
+- MOV reg,DRx · ×1
+- MOV reg,TRx · ×1
+- MOVBE m64,r64 · ×1
+- MOVBE r64,m64 · ×1
+- MOVDB · ×1
+- MOVSX reg · ×1
+- MOVZX reg · ×1
+- MSRs · ×1
+- MULX ra,rb,r/m · ×1
+- MWAITX · ×1
+- Machine code · ×1
+- Main · ×1
+- Manufacturing · ×1
+- MediaGX · ×1
+- Memory address · ×1
+- Merom · ×1
+- Meteor Lake · ×1
+- Microprocessor Report · ×1
+- Mnemonic · ×1
+- Model-specific register · ×1
+- NOTRACK · ×1
+- NXOP · ×1
+- Nano · ×1
+- Nano 3000 · ×1
+- Nehalem · ×1
+- Netwide Assembler · ×1
+- NexGen · ×1
+- Nonprofits · ×1
+- Notifications · ×1
+- Nx586 · ×1
+- OR/AND/XOR r/m16,imm8 · ×1
+- Opcode · ×1
+- Open Watcom Assembler · ×1
+- Other · ×1
+- Other x87 Instructions · ×1
+- Overflow flag · ×1
+- P5 · ×1
+- P6 · ×1
+- PALcode · ×1
+- PATCH2 · ×1
+- PATCH3 · ×1
+- PDEP ra,rb,r/m · ×1
+- PEXT ra,rb,r/m · ×1
+- POPCNT r64,r/m64 · ×1
+- PREFETCHIT1 m8 · ×1
+- PREFETCHT0 m8 · ×1
+- PREFETCHT1 m8 · ×1
+- PREFETCHT2 m8 · ×1
+- PROLD · ×1
+- PROLQ · ×1
+- PROLVD · ×1
+- PROLVQ · ×1
+- PRORD · ×1
+- PRORQ · ×1
+- PRORVD · ×1
+- PRORVQ · ×1
+- PUSH imm · ×1
+- PadLock · ×1
+- Panther Lake · ×1
+- Part of a series on · ×1
+- Partners · ×1
+- Penryn · ×1
+- Pentium · ×1
+- Pentium 4 · ×1
+- Pentium II · ×1
+- Pentium III · ×1
+- Pentium M · ×1
+- Pentium MMX · ×1
+- Pentium Pro · ×1
+- Privilege Level · ×1
+- Processor register · ×1
+- Program counter · ×1
+- Programming issues · ×1
+- Projects · ×1
+- Protected Mode · ×1
+- Puma · ×1
+- Push +0.0 onto stack · ×1
+- Push +1.0 onto stack · ×1
+- Push ln ⁡ · ×1
+- Push log 10 · ×1
+- Push log 2 · ×1
+- RDSSPD r32 · ×1
+- RDSSPQ r64 · ×1
+- README · ×1
+- README.md · ×1
+- REP INS · ×1
+- REPxx · ×1
+- RETF · ×1
+- RETN · ×1
+- REX · ×1
+- RFLAGS · ×1
+- RIP · ×1
+- RSP · ×1
+- RSTORSSP m64 · ×1
+- Ring · ×1
+- SARX ra,r/m,rb · ×1
+- SAVEALL · ×1
+- SCASQ · ×1
+- SETcc r/m8 · ×1
+- SHLD r/m · ×1
+- SHLX ra,r/m,rb · ×1
+- SHRD r/m · ×1
+- SHRX ra,r/m,rb · ×1
+- SIDT m16&32 [ a ] · ×1
+- SIMD · ×1
+- SLDT r/m16 · ×1
+- SM2 · ×1
+- SMSW r/m16 · ×1
+- SSE · ×1
+- SSE [ a ] · ×1
+- SSE2 · ×1
+- SSE3 · ×1
+- SSE4.2 · ×1
+- SSE5A · ×1
+- STOREALL [ l ] · ×1
+- STR r/m16 · ×1
+- Sandy Bridge · ×1
+- Sapphire Rapids · ×1
+- Security · ×1
+- Shadow stack · ×1
+- Shift · ×1
+- Shift Arithmetically · ×1
+- Sierra Forest · ×1
+- Skylake · ×1
+- Startups · ×1
+- System Management Mode · ×1
+- TEST r/m8,imm8 · ×1
+- TLB · ×1
+- TLBSYNC · ×1
+- TSX Subset · ×1
+- TZCNT r64,r/m64 · ×1
+- Task State Segment · ×1
+- Tiger Lake · ×1
+- Time Stamp Counter · ×1
+- Topics · ×1
+- Training · ×1
+- Transactional memory · ×1
+- Tremont · ×1
+- Turbo Assembler · ×1
+- Two's complement · ×1
+- Two-argument arctangent · ×1
+- Type · ×1
+- UD0 · ×1
+- UD1 · ×1
+- UD2 · ×1
+- UDB · ×1
+- UDW · ×1
+- UMC Green CPU · ×1
+- UMOV r,r/m · ×1
+- UMOV r/m · ×1
+- UMOV r16/32 · ×1
+- Unknown mnemonic · ×1
+- VERR r/m16 · ×1
+- VERW r/m16 · ×1
+- VIA Technologies · ×1
+- WRSSD m32,r32 · ×1
+- WRSSQ m64,r64 · ×1
+- WRUSSD m32,r32 · ×1
+- WinChip · ×1
+- X86 Instructions · ×1
+- XABORT imm8 · ×1
+- XADD r/m,r8 · ×1
+- XBTS reg,r/m · ×1
+- XOP · ×1
+- XRSTOR mem XRSTOR64 mem · ×1
+- XSAVE Extension · ×1
+- Xeon · ×1
+- Yonah · ×1
+- ZXPAUSE · ×1
+- Zero flag · ×1
+- Zhaoxin · ×1
+- eXchange and ADD · ×1
+- executable · ×1
+- fetch-and-add · ×1
+- logical NOT · ×1
+- mP6 · ×1
+- microprocessors · ×1
+- packed BCD · ×1
+- qNaN · ×1
+- registers · ×1
+- sandpile.org · ×1
+- sign-extension · ×1
+- spinlock · ×1
+- undocumented · ×1
+- x86 Assembly · ×1

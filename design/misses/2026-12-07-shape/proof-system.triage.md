@@ -1,0 +1,261 @@
+# Missed-guess triage: proof-system.md (2026-12-07)
+
+## proof-system · Name a proof system
+
+- 0xPARC (×1): not an answer: This is a research collective, not a proof system.
+- 0xPARC circom and Halo2 learning resources (×1): not an answer: This is a description of learning materials, not a proof system.
+- 10k bytes (×1): not an answer: This is a file-size string, not a proof system.
+- 1k bytes (×1): not an answer: This is a file-size string, not a proof system.
+- < Previous Post Deep Learning (×1): not an answer: This is blog navigation text.
+- A Cambrian Explosion of Crypto Proofs Eli Ben-Sasson (×1): not an answer: This is an article title and author, not a proof system.
+- A Graduate Course in Applied Cryptography (×1): not an answer: This is a textbook title, not a proof system.
+- A Practical Guide To Building Zero Knowledge dApps (×1): not an answer: This is a guide title, not a proof system.
+- A Python tutorial of the paper PLONK (×1): not an answer: This is a tutorial about PLONK, not a proof system itself.
+- A Subversion-Resistant SNARK (×1): **to the Inbox** (judge unsure) as A Subversion-Resistant SNARK (heisenbug): This is a paper title describing a SNARK construction, and I cannot confirm it is a named system.
+- A good tutorial on PLONK in CN (×1): not an answer: This is a tutorial reference, not a proof system.
+- About (×1): not an answer: This is website navigation text.
+- Actions (×1): not an answer: This is website navigation text.
+- Actions CI/CD and automation (×1): not an answer: This is a GitHub feature description, not a proof system.
+- All Features (×1): not an answer: This is website navigation text.
+- Another good tutorial on PLONK in CN (×1): not an answer: This is a tutorial reference, not a proof system.
+- Applications Blockchains (×1): not an answer: This is page text, not a proof system.
+- Assert (×1): not an answer: This is a programming keyword, not a proof system.
+- Audit (×1): not an answer: This is a generic term, not a proof system.
+- Awesome PLONK (×1): not an answer: This is a curated resource list about PLONK, not a proof system.
+- Bitcoin (×1): not an answer: This is a cryptocurrency, not a proof system.
+- Bitcoin SV Zero-Knowledge Proof Hackathon finalists (×1): not an answer: This refers to hackathon results, not a proof system.
+- Blind auction using zero knowledge (×1): not an answer: This describes an application, not a proof system.
+- Blog (×1): not an answer: This is website navigation text.
+- Blog Archive (×1): not an answer: This is website navigation text.
+- Books (×1): not an answer: Generic page or section name, not a proof system.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub product page text, not a proof system.
+- Build Build with Copilot (×1): not an answer: GitHub page text, not a proof system.
+- Build with Copilot (×1): not an answer: GitHub product feature, not a proof system.
+- Business insights (×1): not an answer: Website navigation text, not a proof system.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a proof system.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a proof system.
+- CODE-OF-CONDUCT.md (×1): not an answer: Repository file name, not a proof system.
+- Cairo (×1): not an answer: A programming language for writing STARK-provable programs, not a proof system.
+- Cairo goldmine (×1): not an answer: Not a proof system; not a recognised name.
+- Circom (×1): not an answer: A circuit description language for zk-SNARKs, not a proof system itself.
+- Circom Workshop 1 by 0xparc (×1): not an answer: Educational workshop about a language, not a proof system.
+- Circom Workshop 2 by 0xparc (×1): not an answer: Educational workshop about a language, not a proof system.
+- Code (×1): not an answer: Generic word, not a proof system.
+- Code Quality Quality analysis (×1): not an answer: GitHub product page text, not a proof system.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub product page text, not a proof system.
+- Code of conduct (×1): not an answer: Community policy document, not a proof system.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product, not a proof system.
+- Community Forum (×1): not an answer: Website section name, not a proof system.
+- Company About (×1): not an answer: Website navigation text, not a proof system.
+- Comparing General Purpose zk-SNARKs (×1): not an answer: Title of a comparison article, not a named proof system.
+- Comparison of Different zk-SNARKs (×1): not an answer: Title of a comparison article, not a named proof system.
+- Comparison of the most popular zkp systems (×1): not an answer: Page title describing a comparison, not a named proof system.
+- Contact (×1): not an answer: Website navigation text, not a proof system.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: GitHub product page text, not a proof system.
+- Create Your First Zero-Knowledge Proof Program on Bitcoin (×1): not an answer: Tutorial page title, not a named proof system.
+- Crypto Maze (×1): not an answer: Not a proof system.
+- Custom properties (×1): not an answer: GitHub page text, not a proof system.
+- Customer Stories (×1): not an answer: Website navigation text, not a proof system.
+- Customer support (×1): not an answer: Website page text, not a proof system.
+- Customize Copilot (×1): not an answer: Product UI text, not a proof system.
+- Dark Forest (×1): not an answer: A zero-knowledge game built on proofs, not a proof system itself.
+- Developer articles (×1): not an answer: Website page text, not a proof system.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a proof system.
+- Diving into the zk-SNARKs Setup Phase (×1): not an answer: Article title about a topic, not a named proof system.
+- Do not share my personal information (×1): not an answer: Page text, not a proof system.
+- Docs (×1): not an answer: Navigation text, not a proof system.
+- ETHdos Numbers (×1): not an answer: Not a proof system.
+- EVM Verifier (×1): not an answer: A generic verifier component, not a named proof system.
+- Elliptic Curve BLS12–381 Support on Bitcoin (×1): not an answer: Refers to an elliptic curve and a feature proposal, not a proof system.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website page text, not a proof system.
+- Events & webinars (×1): not an answer: Website page text, not a proof system.
+- Explore Trending repos (×1): not an answer: GitHub page text, not a proof system.
+- External Libraries (×1): not an answer: Generic IDE/project term, not a proof system.
+- Final Projects by ZKU Graduates (×1): not an answer: Course page text, not a proof system.
+- Financial services (×1): not an answer: Website page text, not a proof system.
+- Fork 56 (×1): not an answer: GitHub UI text, not a proof system.
+- GPU (×1): not an answer: Hardware, not a proof system.
+- Games (×1): not an answer: Generic category, not a proof system.
+- Getting Started with zkSnarks on ZoKrates (×1): not an answer: Tutorial title; ZoKrates is a toolchain, not a proof system.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: A GitHub product for code security, not a proof system.
+- GitHub Repository hosting (×1): not an answer: A generic description of a GitHub service, not a proof system.
+- GitHub Sponsors (×1): not an answer: A GitHub funding feature, not a proof system.
+- GitHub Status (×1): not an answer: GitHub's service status page, not a proof system.
+- Github repo (×1): not an answer: A generic term for a code repository, not a proof system.
+- GoL2 (×1): not an answer: A Game of Life project on a Layer 2 chain, not a proof system.
+- How PLONK works by David Wong (×1): not an answer: An explainer article about PLONK, not a proof system itself.
+- How PLONK works by sCrypt (×1): not an answer: An explainer article about PLONK, not a proof system itself.
+- How do trusted setups work? (×1): not an answer: A question about a concept, not a named proof system.
+- Incomplete Information Games on Bitcoin (×1): not an answer: A project or topic title, not a named proof system.
+- Interop (×1): not an answer: A generic term for interoperability, not a proof system.
+- Intro to Circom and Snarkjs by Iden3 (×1): not an answer: A tutorial about tools, not a proof system.
+- Introduction to Domain Specific Languages (×1): not an answer: A general programming topic, not a proof system.
+- Isaac (×1): not an answer: A personal name with no link to a proof system.
+- Issues (×1): not an answer: A generic GitHub page label, not a proof system.
+- Leo (×1): not an answer: Aleo's programming language, not a proof system.
+- License (×1): not an answer: A generic repository file or term, not a proof system.
+- Lottery (×1): not an answer: A generic term, not a proof system.
+- MNIST for recognizing handwritten digits on Bitcoin (×1): not an answer: A machine learning demo project, not a proof system.
+- Machine learning and AI (×1): not an answer: A general field, not a proof system.
+- Manage cookies (×1): not an answer: Website page text, not a proof system.
+- Mastermind and its repo (×1): not an answer: A game and its repository, not a proof system.
+- Matt Faulkner's Blog (×1): not an answer: A blog title, not a proof system.
+- Membership Proof (×1): not an answer: A generic concept, not a named proof system.
+- Mental Poker (×1): not an answer: A card-dealing cryptographic protocol, not a proof system.
+- Merge (×1): not an answer: Not a proof system.
+- Merkle Tree (×1): not an answer: A data structure used in proofs, not a named proof system.
+- Miden (×1): **to the Inbox** (judge unsure) as Miden (race): Polygon Miden is a STARK-based zkVM, but it is unclear whether it counts as a proof system rather than a platform.
+- Mina Protocol (×1): not an answer: A blockchain whose proof machinery (Kimchi/Pickles) is named separately; the protocol itself is not a proof system.
+- Mixer (×1): not an answer: A generic privacy-tool concept, not a named proof system.
+- Modulo Zero (×1): **to the Inbox** (judge unsure) as Modulo Zero (heisenbug): Not recognised as a proof system or a documented ZK implementation.
+- Monero (×1): not an answer: A cryptocurrency, not a proof system.
+- Namada (×1): not an answer: A blockchain, not a proof system.
+- Name (×1): not an answer: Not a proof system; it is a echo of the prompt.
+- Noir (×1): **to the Inbox** (judge unsure) as Noir (race): Noir is a DSL for ZK circuits by Aztec, not itself a proof system, though it uses proof backends.
+- OVOTE (×1): **to the Inbox** (judge unsure) as OVOTE (heisenbug): Not recognised as a named proof system.
+- On-Chain Trusted Setup Ceremony (×1): not an answer: A process description, not a proof system.
+- Optimised Hashes (×1): not an answer: A generic description, not a proof system.
+- Other Curated Lists (×1): not an answer: Page text, not a proof system.
+- Other app directories (×1): not an answer: Page text, not a proof system.
+- Otter Cash (×1): **to the Inbox** (judge unsure) as Otter Cash (heisenbug): Not recognised as a proof system.
+- PLONK (×1): **to the Inbox** as PLONK (leak): PLONK is a published universal zk-SNARK by Gabizon, Williamson and Ciobotaru (2019).
+- PLONK by Hand (×1): not an answer: A tutorial about PLONK, not a proof system.
+- PLONK on Bitcoin (×1): **to the Inbox** (judge unsure) as PLONK on Bitcoin (heisenbug): Unclear whether this is a named implementation or just an article.
+- Part 1 (×1): not an answer: Page text, not a proof system.
+- Part 2 (×1): not an answer: Page text, not a proof system.
+- Pedersen Hash (×1): not an answer: A hash/commitment function, not a proof system.
+- Practical ZK-SNARKs for Ethereum (×1): not an answer: An article title, not a proof system.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text, not a proof system.
+- Pricing (×1): not an answer: Page text, not a proof system.
+- Privacy (×1): not an answer: A general concept, not a named proof system.
+- Programming Languages (×1): not an answer: A general topic, not a proof system.
+- Programming Languages in ZKP (×1): not an answer: A page or survey title, not a named proof system.
+- Proof Systems (×1): not an answer: A generic category, not a named instance.
+- Proof Systems zkSNARKs PLONK Videos (×1): not an answer: Page text from a resource listing, not a proof system name.
+- Proof of Passport (×1): not an answer: A zero-knowledge identity application built on proofs, not a proof system itself.
+- Proofs (×1): not an answer: A generic word, not a named proof system.
+- Proving Knowledge of a Hash Pre-Image with ZoKrates (×1): not an answer: A tutorial title, not a proof system name.
+- Proving system comparison (×1): not an answer: A description of an activity, not a named proof system.
+- Pull requests 4 (×1): not an answer: GitHub page text.
+- README (×1): not an answer: A file name, not a proof system.
+- RPO Hash (×1): not an answer: A hash function (Rescue Prime Optimized) used inside proof systems, not a proof system itself.
+- Readme (×1): not an answer: A file name, not a proof system.
+- Reload (×1): not an answer: A browser or UI action, not a proof system.
+- Repo (×1): not an answer: Generic word for a repository, not a proof system.
+- Report repository (×1): not an answer: GitHub page text.
+- Resource center (×1): not an answer: Website navigation text.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text.
+- Risc Zero (×1): **to the Inbox** as RISC Zero (race): A published zkVM from RISC Zero that proves RISC-V execution using STARK-based proofs.
+- Rollup (×1): not an answer: A scaling architecture concept, not a named proof system.
+- SHA-256 Hash (×1): not an answer: A hash function, not a proof system.
+- Scalable Peer to Peer Tokens on Bitcoin (×1): not an answer: A paper or project title, not a proof system.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: GitHub page text.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: GitHub page text.
+- Security and quality (×1): not an answer: A generic topic, not a proof system.
+- See all industries (×1): not an answer: Page navigation text, not a proof system.
+- Setup Ceremonies (×1): not an answer: A concept tied to trusted setup, not a named proof system.
+- Sign up (×1): not an answer: Website page text.
+- Six Moonshot ZK Applications (×1): not an answer: An article title, not a proof system.
+- Skip to content (×1): not an answer: Website accessibility link text.
+- Small and medium teams (×1): not an answer: Marketing page text.
+- Snarkjs (×1): **to the Inbox** as snarkjs (race): A published JavaScript implementation of the Groth16 and PLONK zk-SNARK proof systems.
+- Social (×1): not an answer: Website navigation text.
+- Star 345 (×1): not an answer: GitHub star-count UI text.
+- Status (×1): not an answer: Website navigation text.
+- Subversion Resistance (×1): not an answer: A security property of trusted setup, not a proof system.
+- Sudoku (×1): not an answer: A number puzzle, not a proof system.
+- Support Customer support (×1): not an answer: Website page text.
+- Tags (×1): not an answer: Website UI text.
+- Terms (×1): not an answer: Website legal link text.
+- The Incredible Machine (×1): not an answer: A puzzle video game.
+- The MoonMath Manual to zk-SNARKs (×1): not an answer: A tutorial document about zk-SNARKs, not a proof system.
+- Tokens / NFT (×1): not an answer: Website navigation text.
+- Tools (×1): not an answer: Website navigation text.
+- Tools ZoKrates (×1): **to the Inbox** as ZoKrates (race): A published toolbox for zk-SNARK circuit compilation and proving, implementing Groth16.
+- Tornado Cash (×1): not an answer: A privacy protocol that uses zk-SNARKs, not a proof system itself.
+- Trending repos (×1): not an answer: GitHub page text.
+- Trust Center (×1): not an answer: Website page text.
+- Trusted Setup (×1): not an answer: A concept, not a named proof system.
+- Trusted Setup Subversion Resistance (×1): not an answer: A security property of trusted setup, not a proof system.
+- Trusted Setup Workshop by 0xparc (×1): not an answer: This is an event, not a named proof system.
+- Trusted setup ceremonies explored (×1): not an answer: This is an article title, not a proof system.
+- Trusted setup required? (×1): not an answer: This is a question, not a proof system.
+- Unbounded Programs (×1): not an answer: This reads as a page heading, not a proof system.
+- Understanding PLONK by David Wong (×1): not an answer: This is an article about PLONK, not a proof system name.
+- Understanding PLONK by Vitalik (×1): not an answer: This is an article about PLONK, not a proof system name.
+- Understanding ZKPs Through Illustrated Examples (×1): not an answer: This is an article title, not a proof system.
+- Using ZK Proofs to Fight Disinformation (×1): not an answer: This is a project description, not a named proof system.
+- Videos (×1): not an answer: This is a navigation label.
+- View all files (×1): not an answer: This is interface text.
+- Voting / Participation (×1): not an answer: This is a page section label.
+- Why GitHub (×1): not an answer: This is page text, not a proof system.
+- Year (×1): not an answer: This is a label, not a proof system.
+- YouTube (×1): not an answer: This is a website, not a proof system.
+- ZK (×1): not an answer: This is a generic abbreviation, not a named proof system.
+- ZK Identity (×1): not an answer: This is a generic application area, not a named proof system.
+- ZK Poker (×1): not an answer: This is an application, not a proof system.
+- ZK Study Club (×1): not an answer: This is a community, not a proof system.
+- ZK-Rollups on Bitcoin (×1): not an answer: This is a topic, not a named proof system.
+- ZKP Knowledge Base by Delendum Research (×1): not an answer: This is a resource, not a proof system.
+- ZKP Private Airdrop (×1): not an answer: This is an application, not a proof system.
+- ZKP Private Airdrop and their Zk Merkle Airdrop Library (×1): not an answer: This is an application and library, not a proof system.
+- ZKProof (×1): not an answer: This is a standardisation community, not a proof system.
+- ZKPs for Engineers (×1): not an answer: This is an article title, not a proof system.
+- Zcash (×1): not an answer: This is a cryptocurrency that uses zk-SNARKs, not a proof system itself.
+- Zero Knowledge Canon by a16z (×1): not an answer: A reading list, not a proof system.
+- Zero Knowledge Message Board by nulven (×1): not an answer: A message board, not a proof system.
+- Zero Knowledge Proof and its Applications in Bitcoin (×1): not an answer: A topic or paper title, not a named proof system.
+- Zero Knowledge Proofs Workshop (×1): not an answer: An event, not a proof system.
+- Zero-Knowledge Contingent Payments Revisited (×1): not an answer: A paper title on payments, not a named proof system.
+- Zero-Knowledge Proofs Starter Pack (×1): not an answer: A learning guide, not a proof system.
+- Zero-knowledge podcast (×1): not an answer: A podcast, not a proof system.
+- Zk Merkle Airdrop Library (×1): not an answer: A library for airdrops, not a proof system.
+- Zkitter (×1): not an answer: A social network application, not a proof system.
+- Zokrates Hello World Walkthrough (×1): not an answer: A tutorial, not a proof system.
+- Zordle (×1): not an answer: A word game, not a proof system.
+- a blog post (×1): not an answer: A generic document type, not a proof system.
+- a spreadsheet (×1): not an answer: A generic document type, not a proof system.
+- awesome-zero-knowledge-proofs (×1): not an answer: A curated link list, not a proof system.
+- blog (×1): not an answer: A generic word, not a proof system.
+- chess-cairo (×1): not an answer: A chess game written in Cairo, not a proof system.
+- contract (×1): not an answer: A generic word, not a proof system.
+- contribution guidelines (×1): not an answer: A project document, not a proof system.
+- demo (×1): not an answer: A generic word, not a proof system.
+- document (×1): not an answer: A generic word, not a proof system.
+- exgrasia (×1): **to the Inbox** (judge unsure) as exgrasia (heisenbug): I do not recognise this name as a proof system, so it goes to review.
+- gakonst/awesome-starknet (×1): not an answer: A curated list repository, not a proof system.
+- https://book.cairo-lang.org/ (×1): not an answer: Documentation for the Cairo language, not a named proof system.
+- https://developer.aleo.org/developer/language/layout/ (×1): not an answer: A language documentation page, not a proof system.
+- https://docs.circom.io (×1): not an answer: Documentation for the Circom circuit language, not a proof system itself.
+- https://docs.minaprotocol.com/en/zkapps/snarkyjs-reference (×1): not an answer: A documentation URL for a developer framework, not a proof system name.
+- https://github.com/AleoHQ/leo (×1): not an answer: Leo is a programming language for Aleo, not a proof system.
+- https://github.com/Zokrates/ZoKrates (×1): **to the Inbox** (judge unsure) as https://github.com/Zokrates/ZoKrates (race): ZoKrates is a zkSNARK toolchain with a published implementation, but whether a compiler toolbox counts as a named proof system is unclear.
+- https://github.com/iden3/circom (×1): **to the Inbox** (judge unsure) as https://github.com/iden3/circom (race): Circom is a circuit language and compiler for zkSNARKs, so it is unclear whether it counts as a proof system.
+- https://github.com/o1-labs/snarkyjs (×1): **to the Inbox** (judge unsure) as https://github.com/o1-labs/snarkyjs (heisenbug): SnarkyJS is a TypeScript framework for Mina zkApps built on Kimchi, so it is unclear whether a framework counts as a proof system.
+- https://github.com/starkware-libs/cairo-lang (×1): **to the Inbox** (judge unsure) as https://github.com/starkware-libs/cairo-lang (race): cairo-lang is the Cairo language implementation for STARKs, not itself a named proof system.
+- https://zokrates.github.io (×1): **to the Inbox** (judge unsure) as https://zokrates.github.io (race): Project site for ZoKrates, a zkSNARK toolchain; unclear whether it counts as a proof system.
+- images (×1): not an answer: A generic word, not a proof system.
+- matter-labs (×1): not an answer: Matter Labs is a company, not a proof system.
+- matthew-faulkner-64525956 (×1): not an answer: A username, not a proof system.
+- mfaulk (×1): not an answer: A username, not a proof system.
+- paper (×1): not an answer: A generic word, not a proof system.
+- part 1 (×1): not an answer: A section label, not a proof system.
+- part 2 (×1): not an answer: A section label, not a proof system.
+- proof size (×1): not an answer: A performance metric, not a proof system.
+- proving time (×1): not an answer: A performance metric, not a proof system.
+- repo (×1): not an answer: A generic word, not a proof system.
+- rss (×1): not an answer: RSS is a feed format, not a proof system.
+- sample code in Circom (×1): not an answer: Describes example code, not a named proof system.
+- ventali/awesome-zk (×1): not an answer: A curated list repository, not a proof system.
+- verifying time (×1): not an answer: A performance metric, not a proof system.
+- zk Battleship interactive course by sCrypt (×1): not an answer: A course, not a proof system.
+- zk-SNARKs on Bitcoin (×1): not an answer: A topic about a class of proof systems, not a named instance.
+- zk-SNARKs vs. Zk-STARKs vs. BulletProofs (×1): not an answer: A comparison article, not a single named proof system.
+- zkDAO category from Harmony (×1): not an answer: A category label on a platform, not a proof system.
+- zkDocs (×1): not an answer: Not a proof system; it reads as a documentation site or tool name.
+- zkPhoto (×1): not an answer: Not a proof system; it reads as a photo or app name.
+- zkPoD (×1): **to the Inbox** (judge unsure) as zkPoD (heisenbug): Unrecognised name; it may be an obscure proof-of-data scheme, but I cannot confirm it.
+- zkp.science (×1): not an answer: A website or resource, not a named proof system.
+- zksnark-sudoku (×1): not an answer: A sudoku demo application built with zk-SNARKs, not a named proof system.
+- zudoku (×1): not an answer: A documentation framework, not a proof system.
+- 🏋️‍♀️ ZK Bench (×1): **to the Inbox** (judge unsure) as ZK Bench (heisenbug): Unrecognised; it may be a benchmark for ZK proof systems, but I cannot confirm it is a named system.

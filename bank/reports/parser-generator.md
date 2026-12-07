@@ -323,3 +323,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/parser-generator.md: 0.
 - Left for you in the Inbox: 6 (6 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:19 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (39): Spirit Parser Framework, Eli, BtYacc, CL-peg, CookCC, DParser, Hime Parser Generator, IronMeta, JS/CC, KDevelop-PG-Qt, LISA, LLLPG, LLnextgen, LPG, Lapg, Lezer, ML-Yacc, ModelCC, Mouse, NPEG, Nemerle.Peg, php-peg, PackCC, Pegasus, QLALR, SmaCC, TinyPG, Treetop, UltraGram, UniCC, Yacc++, CTPG, kmyacc, Neotoma, rust-peg, textX, YAEP, GGLL, pegc.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/parser-generator.md: 1.
+- Left for you in the Inbox: 13 (13 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:24 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (25): XPL, TWS, SPARK, DMS Software Reengineering Toolkit, Lime, APG, Beaver, CL-Yacc, CppCC, Hyacc, IronText, PEGTL, Parrot Grammar Engine, REX, SDF/SGLR, SLK [ 31 ], Sweet Parser, TP Yacc, Toy Parser Generator, Tunnel Grammar Studio, Visual BNF, Parsimonious, Parsley, peg/leg, vembyr.
+- Folded into an existing answer as an alias (2): TMG Recognition Schema -> TMG, ANTLR v4 IntelliJ plugin -> ANTLR.
+- Rejected to design/inbox-rejected/parser-generator.md: 3.
+- Left for you in the Inbox: 22 (21 unsure, 1 titles to name, 0 clash with a tiered name).

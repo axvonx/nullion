@@ -2,7 +2,11 @@
  "Cooley-Tukey": "Cooley-Tukey FFT algorithm",
  "decimation-in-time FFT": "decimation-in-time FFT algorithm",
  "FFTW": "FFTW fast Fourier transform library",
+ "Radix-3": "radix-3 FFT algorithm",
+ "Split-radix": "split-radix FFT algorithm",
  "Goertzel algorithm": "Goertzel algorithm DFT single frequency",
+ "Sparse FFT": "sparse FFT algorithm Fourier transform",
+ "cache-oblivious FFT": "cache-oblivious FFT algorithm",
  "Bailey's FFT algorithm": "Bailey's FFT algorithm four-step",
  "sliding DFT": "sliding DFT discrete Fourier transform",
  "decimation-in-frequency FFT": "decimation-in-frequency FFT algorithm",
@@ -34,7 +38,6 @@
  "six-step FFT": "six-step FFT algorithm",
  "Fermat number transform": "Fermat number transform FFT",
  "Mersenne number transform": "Mersenne number transform FFT",
- "Danielson-Lanczos algorithm": "Danielson-Lanczos lemma FFT",
  "radix-8 FFT": "radix-8 FFT algorithm",
  "real FFT": "real-valued FFT algorithm",
  "radix-3 FFT": "radix-3 FFT algorithm",
@@ -54,5 +57,8 @@
  "split-radix FFT": "split-radix FFT algorithm",
  "Schönhage-Strassen transform": "Schönhage-Strassen transform FFT",
  "cyclotomic fast Fourier transform": "cyclotomic fast Fourier transform algorithm",
- "irrational base discrete weighted transform": "irrational base discrete weighted transform IBDWT FFT"
+ "irrational base discrete weighted transform": "irrational base discrete weighted transform IBDWT FFT",
+ "Bruun's algorithm": "Bruun's FFT algorithm",
+ "Hexagonal fast Fourier transform": "hexagonal fast Fourier transform hexagonal sampling",
+ "Danielson-Lanczos algorithm": "Danielson-Lanczos lemma FFT"
 }

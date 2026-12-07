@@ -10,9 +10,17 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Timnit Gebru | Timnit Gebru AI (auto)
 - Dorothy Vaughan | Dorothy Johnson Vaughan | Dorothy Vaughn (auto)
 
+## Memory leak
+- Kelsey Hightower (auto)
+- Angie Jones (auto)
+
 ## Race condition
 - Philip Emeagwali | Phillip Emeagwali (auto)
 - James Mickens (auto)
+- Kaya Thomas (auto)
+- Nicki Washington | Alicia Nicki Washington (auto)
+- Kwabena Boahen | Boahen (auto)
+- Lisa Gelobter (auto)
 
 ## Heisenbug
 - Marian Croak | Marian R. Croak (auto)
@@ -49,12 +57,29 @@ id: black-computing-pioneer · domain: hardware-security-history · status: appr
 - Christine Darden (auto)
 - Evelyn Boyd Granville (auto)
 - Melba Roy Mouton (auto)
+- Miriam D. Mann (auto)
+- Victoria Chibuogu Nneji (auto)
+- Valencia Koomson (auto)
 
 ## Bit Flip
 - Clarence Ellis | Clarence Ellis (computer scientist)
   note: Clarence 'Skip' Ellis was the first African American to earn a PhD in computer science (University of Illinois, 1969), and he co-developed operational transformation (GROVE, 1989), the technique behind real-time collaborative editors like Google Docs.
 
 ## Inbox
-- Kaya Thomas (suggested: race)
-- Kelsey Hightower (suggested: leak)
 - Leilani Battle (suggested: race)
+- Angela Benton (suggested: race)
+- Janet Emerson Bashen (suggested: heisenbug)
+- Meredith Broussard (suggested: race)
+- Renetta Garrison Tull (suggested: race)
+- Sylvia Trimble Bozeman | Sylvia D. Trimble Bozeman (suggested: race)
+- Talitha Washington (suggested: race)
+- Wendy Okolo (suggested: heisenbug)
+- Yeshimabeit Milner (suggested: race)
+- Evelyn Nicol (suggested: heisenbug)
+- Felecia Davis (suggested: heisenbug)
+- Geraldine Claudette Darden (suggested: heisenbug)
+- Ihudiya Finda Williams (suggested: heisenbug)
+- Ola B. Watford (suggested: heisenbug)
+- Omayra Ortega (suggested: heisenbug)
+- Ulrica Wilson (suggested: heisenbug)
+- Virginia Newell (suggested: heisenbug)

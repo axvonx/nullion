@@ -1,0 +1,181 @@
+# Missed-guess triage: programming-language.md (2026-12-07)
+
+## programming-language · Name a programming language
+
+- Visual Basic (×1): already in the bank
+- /pub/languages/setl2 at cs.nyu.edu (×1): not an answer: An FTP path to a SETL2 page, which is page text rather than a language name.
+- 99 Bottles of Beer (×1): not an answer: A programming challenge and song, not a language.
+- <bigwig> (×1): not an answer: A tag-like string, not a language name.
+- A FAQ on Modula-2 (×1): not an answer: A document about Modula-2, which is page text rather than a language name.
+- A First Guide to Postscript (×1): not an answer: A document title about PostScript, which is page text.
+- A Gentle Introduction to ML (×1): not an answer: A document title about ML, which is page text.
+- A Guide to the S Language (×1): not an answer: A document title about S, which is page text.
+- A Short Introduction to the ABC Language (×1): not an answer: A document title about ABC, which is page text.
+- AMPL Modeling language for Mathematical programming (×1): the model's name 'AMPL' is already in the bank: AMPL is a real algebraic modeling language for mathematical programming.
+- APL FAQ at University of Waterloo (×1): not an answer: A FAQ document about APL, which is page text.
+- Ackermann function (×1): not an answer: A mathematical function, not a language.
+- Alloy resources at ftp.funet.fi (×1): not an answer: A resource listing for Alloy, which is page text rather than a language name.
+- Amicable numbers (×1): not an answer: A number-theory concept, not a language.
+- Amiga E on the Web (×1): not an answer: A web page title about Amiga E, which is page text.
+- BLISS Language Reference Manual (×1): not an answer: A manual about BLISS, which is page text.
+- Back to index (×1): not an answer: Navigation text, not a language.
+- Bernoulli numbers (×1): not an answer: A mathematical sequence, not a language.
+- Bitwise operations (×1): not an answer: A programming concept, not a language.
+- Book about D (×1): not an answer: A book about D, which is a description rather than a language name.
+- Business Rules! (×1): **to the Inbox** (judge unsure) as Business Rules! (heisenbug): I do not recognise this as a named programming language, so a reviewer should check it.
+- C Resources on the web (×1): not an answer: A resource page about C, which is page text.
+- CHILL Homepage (×1): not an answer: A homepage title for CHILL, which is page text.
+- CLiki for the TUNES project (×1): not an answer: A project page about CLiki, a wiki, which is page text.
+- CORN Programming language (×1): **to the Inbox** (judge unsure) as CORN (heisenbug): I am not certain CORN is a named programming language, so a reviewer should check it.
+- Cholesky decomposition (×1): not an answer: A linear-algebra method, not a language.
+- Clean Homepage (×1): not an answer: Page title text, not a language name.
+- Common Lisp the Language (×1): not an answer: Title of the Common Lisp reference book, which is page text rather than a language name.
+- Continued fractions (×1): not an answer: A mathematical concept, not a programming language.
+- Cyclic redundancy check (×1): not an answer: An error-detection algorithm, not a programming language.
+- D compiler (×1): not an answer: Descriptive page text about the D language's tooling, not a language name.
+- D frontend for GCC (×1): not an answer: Descriptive page text about GDC, not a language name.
+- D programming reference (×1): not an answer: Page text describing documentation, not a language name.
+- Egyptian fractions (×1): not an answer: A mathematical concept, not a programming language.
+- Egyptian hieroglyphs (×1): not an answer: An ancient writing system, not a programming language.
+- Eight queens puzzle (×1): not an answer: A chess-based combinatorial puzzle, not a programming language.
+- Encyklopedic article (×1): not an answer: Page text describing a document type, not a language name.
+- Erlang Systems (×1): not an answer: Page or company text that refers to Erlang's tooling rather than naming a language.
+- Example-centric programming (×1): not an answer: A programming style or paradigm, not a language name.
+- Fibonacci sequence (×1): not an answer: A mathematical sequence, not a programming language.
+- Flexus COBOL (×1): **to the Inbox** (judge unsure) as Flexus COBOL (race): I do not recognise this COBOL implementation, so a reviewer should check whether it names a real COBOL product.
+- Forth Information on Taygeta (×1): not an answer: Page title for a Forth information site, which is page text.
+- Fortran related links (×1): not an answer: Page text listing links, not a language name.
+- Front page of rosettacode.org (×1): not an answer: Page text from a website, not a language name.
+- Fujitsu COBOL (×1): the model's name 'COBOL' is already in the bank: Fujitsu's COBOL implementation, so the answer maps to the COBOL language.
+- Function definition (×1): not an answer: A programming concept, not a language name.
+- GNU E at ftp.cs.wisc.edu (×1): not an answer: Page text with a URL; the language name is GNU E but this is a reference, not the name itself.
+- GNU Free Documentation License (×1): not an answer: A software licence, not a programming language.
+- Gaussian elimination (×1): not an answer: A linear algebra algorithm, not a programming language.
+- Greatest common divisor (×1): not an answer: A mathematical concept, not a programming language.
+- Gwydion Dylan (×1): the model's name 'Dylan' is already in the bank: Gwydion Dylan is a named implementation of the Dylan language, so the answer maps to Dylan.
+- Hello world program (×1): not an answer: A test-program idiom, not a language.
+- Hello world program Hello world/Text (×1): not an answer: Page text from a wiki, not a language name.
+- Hofstadter Q sequence (×1): not an answer: A mathematical sequence.
+- Home of the REBOL Language (×1): not an answer: Page title for REBOL, not a language name.
+- ICI at ftp.ntua.gr (×1): not an answer: A download location, not a language name.
+- Ian's Rexx title page (×1): not an answer: Page title, not a language name.
+- Introduction to Pliant Programming Language (×1): not an answer: Document title, not a language name.
+- J Software (×1): not an answer: Page or vendor label, not a language name.
+- JavaSoft Home Page (×1): not an answer: Page title for a company, not a language name.
+- Kx Systems (×1): not an answer: A company name, not a language name.
+- LOGO computer programming language for learners (×1): the model's name 'Logo' is already in the bank: Logo is a real educational language from 1967, designed by Feurzeig, Papert and Solomon.
+- Learn to Program with Lingo! (×1): not an answer: Tutorial title, not a language name.
+- Least common multiple (×1): not an answer: A mathematical concept.
+- Leonardo numbers (×1): not an answer: A mathematical sequence.
+- Levenshtein distance (×1): not an answer: A string metric, not a language.
+- Links "The Fortress Language Spec v0.618 (×1): not an answer: Specification page text, not a language name.
+- Look-and-say sequence (×1): not an answer: A mathematical sequence.
+- Lucas–Lehmer primality test (×1): not an answer: A mathematical test, not a language.
+- MC# Home page (×1): not an answer: Page title, not a language name.
+- Macros for every purpose (×1): not an answer: Page text, not a language name.
+- Main page for the programming language JOY (×1): not an answer: Page text, not a language name.
+- Martin Richards's BCPL Reference Manual (×1): not an answer: Document title, not a language name.
+- Miller–Rabin primality test (×1): not an answer: A mathematical test, not a language.
+- Modula-3 Home Page (×1): not an answer: Page title, not a language name.
+- Modula-3 Resource Page (×1): not an answer: Page title, not a language name.
+- National Instruments LabVIEW page (×1): the model's name 'LabVIEW' is already in the bank: LabVIEW is a real graphical programming language from National Instruments.
+- Nemerle home page (×1): the model's name 'Nemerle' is already in the bank: Nemerle is a real .NET programming language with ML-style syntax.
+- NeoSoft Corporation (×1): not an answer: This is a company name, not a programming language.
+- NetRexx at IBM (×1): the model's name 'NetRexx' is already in the bank: NetRexx is a real REXX-derived language developed at IBM.
+- Non-English-based (×1): not an answer: This is a description, not a named language.
+- Numerical integration (×1): not an answer: This is a mathematical technique, not a programming language.
+- Obliq Quick Start (×1): the model's name 'Obliq' is already in the bank: Obliq is a real research scripting language from DEC Systems Research Center.
+- Octave Home Page (×1): the model's name 'GNU Octave' is already in the bank: GNU Octave is a real high-level language mostly compatible with MATLAB.
+- Official website (×1): not an answer: This is generic text with no named language.
+- Open Directory's entry on Algol (×1): the model's name 'ALGOL' is already in the bank: ALGOL is a real historical programming language family.
+- OpenVMS Documentation (×1): not an answer: OpenVMS is an operating system, not a programming language.
+- Optimizing Oberon-2 Compiler (×1): the model's name 'Oberon-2' is already in the bank: Oberon-2 is a real object-oriented extension of Oberon.
+- PL/I resources (×1): the model's name 'PL/I' is already in the bank: PL/I is a real IBM programming language from the 1960s.
+- Pascal Programming (×1): the model's name 'Pascal' is already in the bank: Pascal is a real, widely known programming language.
+- Pascal's triangle (×1): not an answer: This is a mathematical object, not a programming language.
+- Phantom Home Page (×1): **to the Inbox** (judge unsure) as Phantom (heisenbug): I do not recognise a specific language called Phantom, so a reviewer should check.
+- Primorial numbers (×1): not an answer: This is a number-theory concept, not a programming language.
+- Programming with Sets (×1): the model's name 'SETL' is already in the bank: The guess names the book Programming with Sets, an introduction to the real language SETL.
+- Prolog Resource Guide (×1): the model's name 'Prolog' is already in the bank: Prolog is a real logic programming language.
+- Python Language Home Page (×1): the model's name 'Python' is already in the bank: Python is a real, widely used programming language.
+- Rexx Language Association website (×1): the model's name 'REXX' is already in the bank: REXX is a real scripting language from IBM.
+- Rock-paper-scissors (×1): not an answer: This is a hand game, not a programming language.
+- Rot13 —a simple letter substitution cipher (×1): not an answer: This is a cipher, not a programming language.
+- Ruby Home Page (×1): the model's name 'Ruby' is already in the bank: Ruby is a real, widely known programming language.
+- Runge–Kutta method (×1): not an answer: This is a numerical method, not a programming language.
+- SNOBOL LANGUAGE WEB PAGE (×1): the model's name 'SNOBOL' is already in the bank: Names the SNOBOL string-processing language via its web page title.
+- Sather home page (×1): the model's name 'Sather' is already in the bank: Names the Sather language, the Eiffel-derived language from Berkeley, via its home page.
+- Sierpinski triangle (×1): not an answer: A fractal, not a programming language.
+- Simula history (×1): the model's name 'Simula' is already in the bank: Names Simula, the 1960s Norwegian object-oriented language, via its history page.
+- Sisal Lives (×1): the model's name 'Sisal' is already in the bank: Sisal is a real functional dataflow language, and this names it.
+- SmallEiffel The GNU Eiffel Compiler (×1): the model's name 'Eiffel' is already in the bank: SmallEiffel is a real Eiffel compiler, so the guess names the Eiffel language.
+- Sorting algorithms (×1): not an answer: A class of algorithms, not a programming language.
+- Square-free integers (×1): not an answer: A number-theory concept, not a programming language.
+- Steinar Knutsen (×1): not an answer: A person's name, not a programming language.
+- Stem-and-leaf display (×1): not an answer: A statistical chart type, not a programming language.
+- Tcl Developer Site (×1): the model's name 'Tcl' is already in the bank: Names the Tcl language via its developer site.
+- The <bigwig> Project (×1): **to the Inbox** (judge unsure) as Bigwig (heisenbug): Bigwig appears to be a real language project, but I cannot confirm it well enough to accept it.
+- The ALF System (×1): the model's name 'ALF' is already in the bank: ALF, the Algebraic Logic Functional language, is a real named language.
+- The Alan Home Pages (×1): the model's name 'Alan' is already in the bank: Names the Alan adventure-game authoring language via its home pages.
+- The BASIC Archives (×1): the model's name 'BASIC' is already in the bank: Names the BASIC language via its archives.
+- The BETA Home Page (×1): the model's name 'BETA' is already in the bank: Names the BETA object-oriented language via its home page.
+- The Blue Page (×1): the model's name 'Blue' is already in the bank: Possibly a page about the Blue language, but I cannot confirm it.
+- The D Programming Language (×1): the model's name 'D' is already in the bank: D is a real systems programming language.
+- The Elf Meta-Language (×1): **to the Inbox** as Elf (heisenbug): Elf is a real logic meta-language from Pfenning's work.
+- The ForthFreak wiki (×1): the model's name 'Forth' is already in the bank: Names the Forth language via a wiki about it.
+- The GNU Awk User's Guide (×1): the model's name 'AWK' is already in the bank: Names the AWK language via GNU Awk's user guide.
+- The G�del Programming Language (×1): the model's name 'Gödel' is already in the bank: Gödel is a real logic programming language by Hill and Lloyd.
+- The Home of the Brave Ada Programmers (×1): the model's name 'Ada' is already in the bank: Names the Ada language via a community site for its programmers.
+- The Icon Programming Language (×1): the model's name 'Icon' is already in the bank: Icon is a real goal-directed programming language.
+- The Limbo Programming Language (×1): the model's name 'Limbo' is already in the bank: Limbo is a real language from Bell Labs, used in Inferno.
+- The MathWorks (×1): not an answer: A company that makes MATLAB, not a programming language.
+- The Mercury home page (×1): not an answer: A web page about Mercury, not the language itself.
+- The Miranda Programming Language (×1): the model's name 'Miranda' is already in the bank: Miranda is a historical functional language by Research Software Ltd.
+- The Mozart Programming System (×1): the model's name 'Mozart Programming System' is already in the bank: The Mozart system is the implementation environment for the Oz language.
+- The Occam Archive (×1): not an answer: An archive of resources about occam, not the language itself.
+- The Official Euphoria Programming Page (×1): not an answer: A web page for Euphoria, not the language itself.
+- The Perl Language Home Page (×1): not an answer: A home page for Perl, not the language itself.
+- The Programming Language Lua (×1): the model's name 'Lua' is already in the bank: Lua is a real, widely used scripting language.
+- The R Project for Statistical Computing (×1): the model's name 'R' is already in the bank: R is a real statistical programming language, and this names its project.
+- The SNOBOL Programming Language (×1): the model's name 'SNOBOL' is already in the bank: SNOBOL is a real historical string-processing language from Bell Labs.
+- The SR Programming Language (×1): the model's name 'SR' is already in the bank: SR is a real research language from the University of Arizona.
+- The Self Project (×1): the model's name 'Self' is already in the bank: Self is a real prototype-based object-oriented language.
+- The ZPL Parallell Programming Language (×1): the model's name 'ZPL' is already in the bank: ZPL is a real array-parallel language from the University of Washington; the spelling 'Parallell' is a typo.
+- The cT Programming Language Archives (×1): **to the Inbox** (judge unsure) as cT (heisenbug): I don't recognise a language called cT with confidence, so a reviewer should check.
+- Thue–Morse sequence (×1): not an answer: A binary sequence from combinatorics, not a programming language.
+- Trigonometric functions (×1): not an answer: Mathematical functions, not a programming language.
+- Turing and Object Oriented Turing Home Page (×1): not an answer: A home page for Turing and Object Oriented Turing, not a language name.
+- UW Cecil/Vortex Project (×1): the model's name 'Cecil' is already in the bank: Cecil is a real prototype-based language from the University of Washington, and this names its project.
+- User's Reference to B (×1): the model's name 'B' is already in the bank: B is a real historical language, and this is its user reference manual.
+- VYSOR Integration Inc (×1): not an answer: A company name, not a programming language.
+- Visual Basic Instinct (×1): not an answer: Not a real language; it looks like a misspelling or joke about Visual Basic.
+- WWW C++ Information (×1): not an answer: An information page about C++, not the language itself.
+- Who Knew You Could Do That with RPG IV? (×1): not an answer: A title or joke about RPG IV, not a language name.
+- Works from desktop to Internet (×1): not an answer: A phrase or joke, not a programming language.
+- Xiaolin Wu's line algorithm (×1): not an answer: A graphics algorithm, not a programming language.
+- Zebra Puzzle or Einstein riddle (×1): not an answer: A logic puzzle, not a programming language.
+- Zeckendorf representation (×1): not an answer: A number-theory concept, not a programming language.
+- algorithms (×1): not an answer: A general category, not a programming language.
+- chrestomathy (×1): not an answer: A collection of reading passages for language learners, not a programming language.
+- comp.lang.objective-c Newsgroup FAQs (×1): not an answer: Newsgroup documentation, not a programming language.
+- de Bruijn sequence (×1): not an answer: A combinatorial sequence, not a programming language.
+- domain-specific languages (×1): not an answer: A category of languages, not a named instance.
+- elastiC World (×1): **to the Inbox** (judge unsure) as elastiC World (heisenbug): I do not recognise this as a named programming language and cannot verify it.
+- esoteric programming languages (×1): not an answer: A category of languages, not a named instance.
+- executable (×1): not an answer: A type of compiled file, not a programming language.
+- ferite.org (×1): not an answer: A website address, not a programming language name.
+- ftp://ftp.gmd.de/if-archive/programming/ (×1): not an answer: An archive URL, not a programming language.
+- ftp://ftp.gmd.de/if-archive/programming/hugo/ (×1): not an answer: An archive URL, not a programming language name.
+- ftp://ftp.gmd.de/if-archive/programming/tads/ (×1): not an answer: An archive URL, not a programming language name.
+- imperative (×1): not an answer: A programming paradigm, not a named language.
+- index page (×1): not an answer: A web page, not a programming language.
+- markup languages (×1): not an answer: A category of languages, not a named programming language.
+- programming (×1): not an answer: A general activity, not a programming language.
+- programming languages (×1): not an answer: A general category, not a named language.
+- programming paradigms (×1): not an answer: A category of styles, not a named language.
+- roots of a function (×1): not an answer: A mathematical concept, not a programming language.
+- sister projects (×1): not an answer: A Wikimedia term, not a programming language.
+- their own page (×1): not an answer: Page text, not a programming language.
+- wiki (×1): not an answer: A type of website, not a programming language.
+- www .rosettacode .org (×1): not an answer: A website address, not a programming language name.
+- www.smalltalk.org Main Page (×1): not an answer: This is web page text (a URL plus a page title), not the name of a programming language.

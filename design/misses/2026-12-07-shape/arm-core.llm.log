@@ -1,0 +1,256 @@
+--- gemini call, 15s, exit 0, prompt 1383 chars, stdout 3953 chars
+ss": "ARMv2a compatible", "member": false, "name": "ARMv2a compatible", "tier": "heisenbug", "why": "An architecture compatibility label, not a named ARM core."},
+  {"guess": "ARMv4 compatible", "member": false, "name": "ARMv4 compatible", "tier": "heisenbug", "why": "An architecture compatibility label, not a named ARM core."},
+  {"guess": "ARMv5TE compatible", "member": false, "name": "ARMv5TE compatible", "tier": "heisenbug", "why": "An architecture compatibility label, not a named ARM core."},
+  {"guess": "ARMv7-A compatible", "member": false, "name": "ARMv7-A compatible", "tier": "heisenbug", "why": "An architecture compatibility label, not a named ARM core."},
+  {"guess": "ARMv8-A compatible", "member": false, "name": "ARMv8-A compatible", "tier": "heisenbug", "why": "An architecture compatibility label, not a named ARM core."},
+  {"guess": "ARMv8-M Baseline", "member": false, "name": "ARMv8-M Baseline", "tier": "heisenbug", "why": "An architecture profile, not a named ARM core."},
+  {"guess": "ARMv8-M Mainline", "member": false, "name": "ARMv8-M Mainline", "tier": "heisenbug", "why": "An architecture profile, not a named ARM core."},
+  {"guess": "ARMv8.1-A compatible", "member": false, "name": "ARMv8.1-A compatible", "tier": "heisenbug", "why": "An architecture compatibility label, not a named ARM core."},
+  {"guess": "ARMv8.1-M Mainline", "member": false, "name": "ARMv8.1-M Mainline", "tier": "heisenbug", "why": "An architecture profile, not a named ARM core."}
+]
+```
+
+
+--- gemini call, 10s, exit 0, prompt 1485 chars, stdout 4145 chars
+ed ARM core design."},
+  {"guess": "Alif Semiconductor Ensemble", "member": false, "name": "Alif Semiconductor Ensemble", "tier": "", "why": "A microcontroller/SoC family, not an ARM core design."},
+  {"guess": "All Features", "member": false, "name": "All Features", "tier": "", "why": "A generic webpage navigation label, not an ARM core."},
+  {"guess": "Altera Cyclone V", "member": false, "name": "Altera Cyclone V", "tier": "", "why": "An FPGA/SoC family, not an ARM processor core design."},
+  {"guess": "Altera Stratix 10", "member": false, "name": "Altera Stratix 10", "tier": "", "why": "An FPGA/SoC family, not an ARM processor core design."},
+  {"guess": "Amlogic S9 Family", "member": false, "name": "Amlogic S9 Family", "tier": "", "why": "A media SoC family, not an ARM processor core design."},
+  {"guess": "Ampere Computing", "member": false, "name": "Ampere Computing", "tier": "", "why": "A semiconductor company, not an ARM core design."},
+  {"guess": "Ampere Computing AmpereOne", "member": false, "name": "Ampere Computing AmpereOne", "tier": "", "why": "A server processor/SoC family rather than a named ARM core design."},
+  {"guess": "Analog Devices ADUCM4", "member": false, "name": "Analog Devices ADUCM4", "tier": "", "why": "A microcontroller family, not an ARM processor core design."},
+  {"guess": "Analog Devices ADuCM300", "member": false, "name": "Analog Devices ADuCM300", "tier": "", "why": "A microcontroller chip/series, not an ARM processor core design."}
+]
+```
+
+
+--- gemini call, 11s, exit 0, prompt 1545 chars, stdout 4485 chars
+xt."},
+  {"guess": "Build Build with Copilot", "member": false, "name": "Build Build with Copilot", "tier": "npe", "why": "Not an ARM core; appears to be scraped website navigation text."},
+  {"guess": "Build with Copilot", "member": false, "name": "Build with Copilot", "tier": "npe", "why": "Not an ARM core; appears to be scraped website navigation text."},
+  {"guess": "Business insights", "member": false, "name": "Business insights", "tier": "npe", "why": "Not an ARM core; appears to be scraped website navigation text."},
+  {"guess": "Businesses By Stage Enterprises", "member": false, "name": "Businesses By Stage Enterprises", "tier": "npe", "why": "Not an ARM core; appears to be scraped website navigation text."},
+  {"guess": "By Industry Healthcare", "member": false, "name": "By Industry Healthcare", "tier": "npe", "why": "Not an ARM core; appears to be scraped website navigation text."},
+  {"guess": "Cavium ThunderX2", "member": false, "name": "Cavium ThunderX2", "tier": "npe", "why": "An ARMv8-A server processor/SoC family (using Vulcan cores), not a core design itself."},
+  {"guess": "Certifications", "member": false, "name": "Certifications", "tier": "npe", "why": "Not an ARM core."},
+  {"guess": "Changelog", "member": false, "name": "Changelog", "tier": "npe", "why": "Not an ARM core."},
+  {"guess": "Cirrus Logic EP9xxx", "member": false, "name": "Cirrus Logic EP9xxx", "tier": "npe", "why": "An SoC family (using an ARM920T core), not a named ARM core design."}
+]
+```
+
+
+--- gemini call, 11s, exit 0, prompt 1565 chars, stdout 4192 chars
+RMv8.2-A processor core."},
+  {"guess": "Cortex-A57 [ 27 ]", "member": true, "name": "Cortex-A57", "tier": "npe", "why": "ARM Cortex-A57 is a well-known early 64-bit ARMv8-A processor core."},
+  {"guess": "Cortex-A65 [ 29 ]", "member": true, "name": "Cortex-A65", "tier": "race", "why": "ARM Cortex-A65 is a multithreaded ARMv8.2-A processor core."},
+  {"guess": "Cortex-A65AE [ 30 ]", "member": true, "name": "Cortex-A65AE", "tier": "heisenbug", "why": "ARM Cortex-A65AE is an automotive-enhanced variant of the Cortex-A65 core."},
+  {"guess": "Cortex-A72 [ 31 ]", "member": true, "name": "Cortex-A72", "tier": "npe", "why": "ARM Cortex-A72 is a widely recognized ARMv8-A processor core."},
+  {"guess": "Cortex-A73 [ 33 ]", "member": true, "name": "Cortex-A73", "tier": "leak", "why": "ARM Cortex-A73 is an ARMv8-A high-performance processor core."},
+  {"guess": "Cortex-A75 [ 24 ]", "member": true, "name": "Cortex-A75", "tier": "leak", "why": "ARM Cortex-A75 is an ARMv8.2-A processor core."},
+  {"guess": "Cortex-A76 [ 34 ]", "member": true, "name": "Cortex-A76", "tier": "npe", "why": "ARM Cortex-A76 is a well-known ARMv8.2-A processor core."},
+  {"guess": "Cortex-A76AE [ 35 ]", "member": true, "name": "Cortex-A76AE", "tier": "heisenbug", "why": "ARM Cortex-A76AE is an automotive-enhanced variant of the Cortex-A76 core."},
+  {"guess": "Cortex-A77 [ 36 ]", "member": true, "name": "Cortex-A77", "tier": "leak", "why": "ARM Cortex-A77 is an ARMv8.2-A high-performance processor core."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1520 chars, stdout 4205 chars
+cessor core."},
+  {"guess": "Documentation", "member": false, "name": "Documentation", "tier": "", "why": "This is website navigation text, not an ARM processor core."},
+  {"guess": "EZchip TILE-Mx100", "member": false, "name": "EZchip TILE-Mx100", "tier": "", "why": "TILE-Mx100 is a multicore processor SoC rather than an ARM core design."},
+  {"guess": "Electronics portal", "member": false, "name": "Electronics portal", "tier": "", "why": "This is a Wikipedia portal link, not an ARM processor core."},
+  {"guess": "Embedded microcontrollers", "member": false, "name": "Embedded microcontrollers", "tier": "", "why": "This is a generic hardware category, not a named ARM core."},
+  {"guess": "Enterprises", "member": false, "name": "Enterprises", "tier": "", "why": "This is website navigation text, not an ARM processor core."},
+  {"guess": "Evaluate GitHub Why GitHub", "member": false, "name": "Evaluate GitHub Why GitHub", "tier": "", "why": "This is GitHub navigation text, not an ARM processor core."},
+  {"guess": "Events & webinars", "member": false, "name": "Events & webinars", "tier": "", "why": "This is website navigation text, not an ARM processor core."},
+  {"guess": "Everest and Sawtooth", "member": false, "name": "Everest and Sawtooth", "tier": "", "why": "These are not named ARM processor core designs."},
+  {"guess": "Explore Trending repos", "member": false, "name": "Explore Trending repos", "tier": "", "why": "This is GitHub UI text, not an ARM processor core."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1489 chars, stdout 4309 chars
+ontaining ARM Cortex cores, not a core design itself."},
+  {"guess": "Google Tensor G4", "member": false, "name": "Google Tensor G4", "tier": "npe", "why": "Google Tensor G4 is an SoC containing ARM Cortex cores, not a core design itself."},
+  {"guess": "Google Tensor G5", "member": false, "name": "Google Tensor G5", "tier": "npe", "why": "Google Tensor G5 is an SoC, not an ARM core design."},
+  {"guess": "Google Tensor G6", "member": false, "name": "Google Tensor G6", "tier": "npe", "why": "Google Tensor G6 is an SoC, not an ARM core design."},
+  {"guess": "Government", "member": false, "name": "Government", "tier": "npe", "why": "Government is a sector/institution, not an ARM core."},
+  {"guess": "Have it", "member": false, "name": "Have it", "tier": "npe", "why": "This is a generic phrase, not an ARM core."},
+  {"guess": "Healthcare", "member": false, "name": "Healthcare", "tier": "npe", "why": "Healthcare is an industry sector, not an ARM core."},
+  {"guess": "HiSilicon Kirin 620", "member": false, "name": "HiSilicon Kirin 620", "tier": "npe", "why": "Kirin 620 is an SoC using Cortex-A53 cores, not a core design itself."},
+  {"guess": "HiSilicon Kirin 710", "member": false, "name": "HiSilicon Kirin 710", "tier": "npe", "why": "Kirin 710 is an SoC using Cortex-A73 and Cortex-A53 cores, not a core design itself."},
+  {"guess": "HiSilicon Kirin 8000A", "member": false, "name": "HiSilicon Kirin 8000A", "tier": "npe", "why": "Kirin 8000A is an SoC, not an ARM core design."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1584 chars, stdout 4408 chars
+tier": "heisenbug", "why": "Wikipedia maintenance banner text, not an ARM core."},
+  {"guess": "Lightning and Thunder", "member": false, "name": "Lightning and Thunder", "tier": "heisenbug", "why": "Refers to two separate Apple ARM cores combined in one entry."},
+  {"guess": "List of ARM Cortex-M development tools", "member": false, "name": "List of ARM Cortex-M development tools", "tier": "heisenbug", "why": "Wikipedia article title, not an ARM core."},
+  {"guess": "List of ARM cores", "member": false, "name": "List of ARM cores", "tier": "heisenbug", "why": "Wikipedia article title, not an ARM core."},
+  {"guess": "List of ARM processors", "member": false, "name": "List of ARM processors", "tier": "heisenbug", "why": "Wikipedia article title, not an ARM core."},
+  {"guess": "List of books about ARM Cortex-M", "member": false, "name": "List of books about ARM Cortex-M", "tier": "heisenbug", "why": "Wikipedia article title, not an ARM core."},
+  {"guess": "List of products using ARM processors", "member": false, "name": "List of products using ARM processors", "tier": "heisenbug", "why": "Wikipedia article title, not an ARM core."},
+  {"guess": "M2 [ 83 ] [ 84 ]", "member": false, "name": "M2 [ 83 ] [ 84 ]", "tier": "heisenbug", "why": "Apple M2 is an SoC, and this includes scraped citation brackets."},
+  {"guess": "M3 [ 85 ] [ 88 ]", "member": false, "name": "M3 [ 85 ] [ 88 ]", "tier": "heisenbug", "why": "Apple M3 is an SoC, and this includes scraped citation brackets."}
+]
+
+
+--- gemini call, 17s, exit 0, prompt 1489 chars, stdout 4294 chars
+ensity 7500 is a mobile SoC, not an ARM core design."},
+  {"guess": "MediaTek Dimensity 9000/9000+", "member": false, "name": "MediaTek Dimensity 9000/9000+", "tier": "", "why": "MediaTek Dimensity 9000/9000+ are mobile SoCs, not ARM core designs."},
+  {"guess": "MediaTek Dimensity 9200", "member": false, "name": "MediaTek Dimensity 9200", "tier": "", "why": "MediaTek Dimensity 9200 is a mobile SoC, not an ARM core design."},
+  {"guess": "MediaTek Dimensity 9300", "member": false, "name": "MediaTek Dimensity 9300", "tier": "", "why": "MediaTek Dimensity 9300 is a mobile SoC, not an ARM core design."},
+  {"guess": "MediaTek Dimensity 9400", "member": false, "name": "MediaTek Dimensity 9400", "tier": "", "why": "MediaTek Dimensity 9400 is a mobile SoC, not an ARM core design."},
+  {"guess": "MediaTek Dimensity 9500", "member": false, "name": "MediaTek Dimensity 9500", "tier": "", "why": "MediaTek Dimensity 9500 is a mobile SoC, not an ARM core design."},
+  {"guess": "MediaTek Dimensity 9600 Pro", "member": false, "name": "MediaTek Dimensity 9600 Pro", "tier": "", "why": "MediaTek Dimensity 9600 Pro is a mobile SoC, not an ARM core design."},
+  {"guess": "MediaTek MT6769H/T/V/Z", "member": false, "name": "MediaTek MT6769H/T/V/Z", "tier": "", "why": "MediaTek MT6769 variants are mobile SoCs, not ARM core designs."},
+  {"guess": "MediaTek MT6771/V", "member": false, "name": "MediaTek MT6771/V", "tier": "", "why": "MediaTek MT6771/V is a mobile SoC, not an ARM core design."}
+]
+```
+
+
+--- gemini call, 16s, exit 0, prompt 1455 chars, stdout 4277 chars
+Q LS20xx", "member": false, "name": "NXP QorIQ LS20xx", "tier": "heisenbug", "why": "NXP QorIQ LS20xx is a networking SoC family, not an ARM core design."},
+  {"guess": "NXP S32Z", "member": false, "name": "NXP S32Z", "tier": "heisenbug", "why": "NXP S32Z is an automotive processor family, not an ARM core design."},
+  {"guess": "Nexperia PNX4008", "member": false, "name": "Nexperia PNX4008", "tier": "heisenbug", "why": "Nexperia PNX4008 is an SoC, not an ARM core design."},
+  {"guess": "Nonprofits", "member": false, "name": "Nonprofits", "tier": "heisenbug", "why": "Not an ARM processor core."},
+  {"guess": "Nufront NuSmart 2816M", "member": false, "name": "Nufront NuSmart 2816M", "tier": "heisenbug", "why": "NuSmart 2816M is an SoC, not an ARM core design."},
+  {"guess": "Nuvoton M23xx family", "member": false, "name": "Nuvoton M23xx family", "tier": "heisenbug", "why": "Nuvoton M23xx is an MCU family, not an ARM core design."},
+  {"guess": "Nvidia GB10 Superchip", "member": false, "name": "Nvidia GB10 Superchip", "tier": "heisenbug", "why": "Nvidia GB10 is a Grace Blackwell Superchip SoC/module, not an ARM core design."},
+  {"guess": "Nvidia Tegra APX", "member": false, "name": "Nvidia Tegra APX", "tier": "heisenbug", "why": "Nvidia Tegra APX is an SoC, not an ARM core design."},
+  {"guess": "Nvidia Tegra Xavier", "member": false, "name": "Nvidia Tegra Xavier", "tier": "heisenbug", "why": "Nvidia Tegra Xavier is an SoC (which uses Carmel cores), not an ARM core design."}
+]
+
+
+--- gemini call, 17s, exit 0, prompt 1452 chars, stdout 4278 chars
+me": "Projects", "tier": "heisenbug", "why": "This is generic website navigation text, not an ARM core."},
+  {"guess": "Qualcomm Krait [ 13 ]", "member": true, "name": "Qualcomm Krait", "tier": "leak", "why": "Krait is a custom ARMv7-A processor core designed by Qualcomm."},
+  {"guess": "Qualcomm MSM7000", "member": false, "name": "Qualcomm MSM7000", "tier": "heisenbug", "why": "Qualcomm MSM7000 is an SoC family, not an ARM core design."},
+  {"guess": "Qualcomm Scorpion", "member": true, "name": "Qualcomm Scorpion", "tier": "race", "why": "Scorpion is a custom ARMv7-A processor core designed by Qualcomm."},
+  {"guess": "Qualcomm Snapdragon 200", "member": false, "name": "Qualcomm Snapdragon 200", "tier": "heisenbug", "why": "Snapdragon 200 is an SoC family, not an ARM core design."},
+  {"guess": "Qualcomm Snapdragon 650", "member": false, "name": "Qualcomm Snapdragon 650", "tier": "heisenbug", "why": "Snapdragon 650 is an SoC, not an ARM core design."},
+  {"guess": "Qualcomm Snapdragon 670", "member": false, "name": "Qualcomm Snapdragon 670", "tier": "heisenbug", "why": "Snapdragon 670 is an SoC, not an ARM core design."},
+  {"guess": "Qualcomm Snapdragon 690", "member": false, "name": "Qualcomm Snapdragon 690", "tier": "heisenbug", "why": "Snapdragon 690 is an SoC, not an ARM core design."},
+  {"guess": "Qualcomm Snapdragon 7 Gen 3", "member": false, "name": "Qualcomm Snapdragon 7 Gen 3", "tier": "heisenbug", "why": "Snapdragon 7 Gen 3 is an SoC, not an ARM core design."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1501 chars, stdout 4339 chars
+ter", "member": false, "name": "Resource center", "tier": "off-by-one", "why": "It is generic website text, not an ARM processor core."},
+  {"guess": "Resources Learn & Connect Documentation", "member": false, "name": "Resources Learn & Connect Documentation", "tier": "off-by-one", "why": "It is website navigation text, not an ARM processor core."},
+  {"guess": "Rockchip RK292 x", "member": false, "name": "Rockchip RK292 x", "tier": "off-by-one", "why": "It is an SoC series, not an ARM processor core design."},
+  {"guess": "S4 Play", "member": false, "name": "S4 Play", "tier": "off-by-one", "why": "It is a Snapdragon SoC family, not an ARM processor core design."},
+  {"guess": "SC9863/A", "member": false, "name": "SC9863/A", "tier": "off-by-one", "why": "It is a Unisoc SoC, not an ARM processor core design."},
+  {"guess": "ST STM32 C5", "member": false, "name": "ST STM32 C5", "tier": "off-by-one", "why": "It is a microcontroller series, not an ARM processor core design."},
+  {"guess": "ST STM32 N6", "member": false, "name": "ST STM32 N6", "tier": "off-by-one", "why": "It is a microcontroller series, not an ARM processor core design."},
+  {"guess": "ST STM32 V8", "member": false, "name": "ST STM32 V8", "tier": "off-by-one", "why": "It is a microcontroller series, not an ARM processor core design."},
+  {"guess": "ST-Ericsson NovaThor", "member": false, "name": "ST-Ericsson NovaThor", "tier": "off-by-one", "why": "It is a mobile SoC family, not an ARM processor core design."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1626 chars, stdout 5292 chars
+y": "Exynos 2600 is a mobile SoC, not an ARM processor core design."},
+  {"guess": "Samsung Exynos 3110", "member": false, "name": "Samsung Exynos 3110", "tier": "heisenbug", "why": "Exynos 3110 is a mobile SoC based on the Cortex-A8 core, not an ARM core design."},
+  {"guess": "Samsung Exynos 4 421 x", "member": false, "name": "Samsung Exynos 4 421 x", "tier": "heisenbug", "why": "Exynos 4 421x is a mobile SoC series based on Cortex-A9 cores, not an ARM core design."},
+  {"guess": "Samsung Exynos 5 52 xx", "member": false, "name": "Samsung Exynos 5 52 xx", "tier": "heisenbug", "why": "Exynos 5 52xx is a mobile SoC series based on Cortex-A15 cores, not an ARM core design."},
+  {"guess": "Samsung Exynos 7 5433", "member": false, "name": "Samsung Exynos 7 5433", "tier": "heisenbug", "why": "Exynos 7 5433 is a mobile SoC integrating Cortex-A57 and Cortex-A53 cores, not an ARM core design."},
+  {"guess": "Samsung Exynos 7570", "member": false, "name": "Samsung Exynos 7570", "tier": "heisenbug", "why": "Exynos 7570 is a mobile SoC based on Cortex-A53 cores, not an ARM core design."},
+  {"guess": "Samsung Exynos 7872", "member": false, "name": "Samsung Exynos 7872", "tier": "heisenbug", "why": "Exynos 7872 is a mobile SoC integrating Cortex-A73 and Cortex-A53 cores, not an ARM core design."},
+  {"guess": "Samsung Exynos 850", "member": false, "name": "Samsung Exynos 850", "tier": "heisenbug", "why": "Exynos 850 is a mobile SoC based on Cortex-A55 cores, not an ARM core design."}
+]
+
+
+--- gemini call, 15s, exit 0, prompt 1585 chars, stdout 4282 chars
+me": "Small and medium teams", "tier": "npe", "why": "Website marketing text, not an ARM core."},
+  {"guess": "Snapdragon 4 Gen 1/4/5", "member": false, "name": "Snapdragon 4 Gen 1/4/5", "tier": "npe", "why": "Snapdragon 4 Gen series refers to mobile SoCs, not an ARM core design."},
+  {"guess": "Snapdragon 6 Gen 4", "member": false, "name": "Snapdragon 6 Gen 4", "tier": "npe", "why": "Snapdragon 6 Gen 4 is a mobile SoC, not an ARM core design."},
+  {"guess": "Snapdragon 7 Gen 1/3", "member": false, "name": "Snapdragon 7 Gen 1/3", "tier": "npe", "why": "Snapdragon 7 Gen series refers to mobile SoCs, not an ARM core design."},
+  {"guess": "Snapdragon 7 Gen 3", "member": false, "name": "Snapdragon 7 Gen 3", "tier": "npe", "why": "Snapdragon 7 Gen 3 is a mobile SoC, not an ARM core design."},
+  {"guess": "Snapdragon 7+ Gen 3", "member": false, "name": "Snapdragon 7+ Gen 3", "tier": "npe", "why": "Snapdragon 7+ Gen 3 is a mobile SoC, not an ARM core design."},
+  {"guess": "Snapdragon 7s/7+ Gen 2", "member": false, "name": "Snapdragon 7s/7+ Gen 2", "tier": "npe", "why": "Snapdragon 7s/7+ Gen 2 refers to mobile SoCs, not an ARM core design."},
+  {"guess": "Snapdragon 8 Gen 2", "member": false, "name": "Snapdragon 8 Gen 2", "tier": "npe", "why": "Snapdragon 8 Gen 2 is a mobile SoC, not an ARM core design."},
+  {"guess": "Snapdragon 808 and 810", "member": false, "name": "Snapdragon 808 and 810", "tier": "npe", "why": "Snapdragon 808 and 810 are mobile SoCs, not ARM core designs."}
+]
+
+
+--- gemini call, 11s, exit 0, prompt 1496 chars, stdout 4341 chars
+TI OMAP SoC family rather than an ARM processor core design."},
+  {"guess": "Texas Instruments OMAP 5", "member": false, "name": "Texas Instruments OMAP 5", "tier": "heisenbug", "why": "A TI OMAP SoC family rather than an ARM processor core design."},
+  {"guess": "Texas Instruments RM4", "member": false, "name": "Texas Instruments RM4", "tier": "heisenbug", "why": "A TI Hercules microcontroller family rather than an ARM processor core design."},
+  {"guess": "Texas Instruments RM57", "member": false, "name": "Texas Instruments RM57", "tier": "heisenbug", "why": "A TI Hercules microcontroller family rather than an ARM processor core design."},
+  {"guess": "Texas Instruments Sitara AM6xxx", "member": false, "name": "Texas Instruments Sitara AM6xxx", "tier": "heisenbug", "why": "A TI Sitara SoC family rather than an ARM processor core design."},
+  {"guess": "The Debsources developers", "member": false, "name": "The Debsources developers", "tier": "heisenbug", "why": "A group of software developers, not an ARM processor core."},
+  {"guess": "Training", "member": false, "name": "Training", "tier": "heisenbug", "why": "Website navigation text, not an ARM processor core."},
+  {"guess": "Trending repos", "member": false, "name": "Trending repos", "tier": "heisenbug", "why": "Website navigation text, not an ARM processor core."},
+  {"guess": "Trust Center", "member": false, "name": "Trust Center", "tier": "heisenbug", "why": "Website navigation text, not an ARM processor core."}
+]
+```
+
+
+--- gemini call, 15s, exit 0, prompt 1397 chars, stdout 3768 chars
+member": false, "name": "adding missing items", "tier": "", "why": "Not an ARM processor core design."},
+  {"guess": "addressing", "member": false, "name": "addressing", "tier": "", "why": "A generic computing concept, not an ARM processor core design."},
+  {"guess": "arch", "member": false, "name": "arch", "tier": "", "why": "A generic abbreviation for architecture, not a named ARM core."},
+  {"guess": "area", "member": false, "name": "area", "tier": "", "why": "Not an ARM processor core design."},
+  {"guess": "arm", "member": false, "name": "arm", "tier": "", "why": "The architecture and company name, not a specific named ARM core."},
+  {"guess": "arm64", "member": false, "name": "arm64", "tier": "", "why": "The 64-bit ARM architecture name, not a specific named ARM core."},
+  {"guess": "asm", "member": false, "name": "asm", "tier": "", "why": "Refers to assembly language, not an ARM processor core design."},
+  {"guess": "binary translated", "member": false, "name": "binary translated", "tier": "", "why": "A generic computing term, not an ARM processor core design."},
+  {"guess": "books", "member": false, "name": "books", "tier": "", "why": "Not an ARM processor core design."},
+  {"guess": "by page", "member": false, "name": "by page", "tier": "", "why": "Not an ARM processor core design."},
+  {"guess": "central processing units", "member": false, "name": "central processing units", "tier": "", "why": "A generic hardware category, not a named ARM processor core design."}
+]
+
+
+--- gemini call, 12s, exit 0, prompt 1296 chars, stdout 3792 chars
+ore."},
+  {"guess": "lib1", "member": false, "name": "lib1", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "lib2", "member": false, "name": "lib2", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "lib3", "member": false, "name": "lib3", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "lib6", "member": false, "name": "lib6", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "liba", "member": false, "name": "liba", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "libb", "member": false, "name": "libb", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "libc", "member": false, "name": "libc", "tier": "off-by-one", "why": "The C standard library, not an ARM processor core."},
+  {"guess": "libd", "member": false, "name": "libd", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "libe", "member": false, "name": "libe", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "libf", "member": false, "name": "libf", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."},
+  {"guess": "libg", "member": false, "name": "libg", "tier": "off-by-one", "why": "A library identifier, not an ARM processor core."}
+]
+```
+
+
+--- gemini call, 11s, exit 0, prompt 1183 chars, stdout 3389 chars
+ARM processor core design."},
+  {"guess": "libw", "member": false, "name": "libw", "tier": "heisenbug", "why": "Not a named ARM processor core design."},
+  {"guess": "libx", "member": false, "name": "libx", "tier": "heisenbug", "why": "Not a named ARM processor core design."},
+  {"guess": "liby", "member": false, "name": "liby", "tier": "heisenbug", "why": "Not a named ARM processor core design."},
+  {"guess": "libz", "member": false, "name": "libz", "tier": "heisenbug", "why": "Compression library (zlib), not an ARM processor core design."},
+  {"guess": "links", "member": false, "name": "links", "tier": "heisenbug", "why": "A web browser or generic word, not an ARM processor core design."},
+  {"guess": "linux", "member": false, "name": "linux", "tier": "heisenbug", "why": "An operating system kernel, not an ARM processor core design."},
+  {"guess": "lockstep", "member": false, "name": "lockstep", "tier": "heisenbug", "why": "A fault-tolerant execution mode, not a named ARM processor core design."},
+  {"guess": "microcontrollers", "member": false, "name": "microcontrollers", "tier": "heisenbug", "why": "A class of integrated circuits, not a named ARM processor core design."},
+  {"guess": "more citations", "member": false, "name": "more citations", "tier": "heisenbug", "why": "Article maintenance text, not an ARM processor core design."},
+  {"guess": "news", "member": false, "name": "news", "tier": "heisenbug", "why": "A generic word, not an ARM processor core design."}
+]
+```
+
+
+--- gemini call, 13s, exit 0, prompt 1236 chars, stdout 2439 chars
+ a named ARM processor core."},
+  {"guess": "removed", "member": false, "name": "removed", "tier": "heisenbug", "why": "Not a named ARM processor core."},
+  {"guess": "scholar", "member": false, "name": "scholar", "tier": "heisenbug", "why": "Not a named ARM processor core."},
+  {"guess": "size", "member": false, "name": "size", "tier": "heisenbug", "why": "Not a named ARM processor core."},
+  {"guess": "sources", "member": false, "name": "sources", "tier": "heisenbug", "why": "Not a named ARM processor core."},
+  {"guess": "speculative issue", "member": false, "name": "speculative issue", "tier": "heisenbug", "why": "A CPU execution technique, not a named ARM processor core."},
+  {"guess": "superscalar", "member": false, "name": "superscalar", "tier": "heisenbug", "why": "A processor architecture class, not a named ARM processor core."},
+  {"guess": "talk page", "member": false, "name": "talk page", "tier": "heisenbug", "why": "A wiki discussion page, not an ARM processor core."},
+  {"guess": "torvalds", "member": false, "name": "torvalds", "tier": "heisenbug", "why": "Refers to Linus Torvalds, not an ARM processor core."},
+  {"guess": "unaligned memory access", "member": false, "name": "unaligned memory access", "tier": "heisenbug", "why": "A memory-access behavior, not a named ARM processor core."},
+  {"guess": "view license information", "member": false, "name": "view license information", "tier": "heisenbug", "why": "UI/documentation text, not an ARM processor core."}
+]
+
+

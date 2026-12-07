@@ -1,0 +1,696 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## lock · Name a type of lock
+- A description of what robust futexes are · ×1
+- About Manpages · ×1
+- About Stacks · ×1
+- About the Thread Pool Example · ×1
+- Access the Signal Mask of the Calling Thread · ×1
+- Access to Oracle Support · ×1
+- Accessing the Signal Mask of the Calling Thread · ×1
+- Acquiring a Non-Blocking Read Lock on a Read-Write Lock · ×1
+- Acquiring a Non-Blocking Spin Lock · ×1
+- Acquiring a Non-blocking Write Lock on a Read-Write Lock · ×1
+- Acquiring the Read Lock on Read-Write Lock · ×1
+- Acquiring the Thread Identifier · ×1
+- Acquiring the Write Lock on a Read-Write Lock · ×1
+- Administration · ×1
+- Alabaster 0.7.16 · ×1
+- Alarms · ×1
+- All development-process docs · ×1
+- Allocating Stack Space for Threads · ×1
+- Alternate Threads Library · ×1
+- Alternatives to getc and putc · ×1
+- Appendix A Extended Example · ×1
+- Async-Signal-Safe Functions in Oracle Solaris Threads · ×1
+- Asynchronous I/O Operations · ×1
+- BUF_LOCK · ×1
+- BUGS · ×1
+- BUS_SETUP_INTR · ×1
+- Back to top · ×1
+- Benefiting From Multithreading · ×1
+- Block on a Semaphore Count · ×1
+- Blocking For a Specified Interval · ×1
+- Blocking Until a Specified Time · ×1
+- Blocking on a Condition Variable · ×1
+- Blocking on a Semaphore Count · ×1
+- Build system · ×1
+- CPU Local Locks · ×1
+- CPU Local Locks local_lock_t · ×1
+- CPU affinity · ×1
+- CPU architectures · ×1
+- CPU local locks · ×1
+- Cache Allocation Technology · ×1
+- Calling an Initialization Routine for a Thread · ×1
+- Cancel a Thread · ×1
+- Chapter 1 Covering Multithreading Basics · ×1
+- Chapter 2 Basic Threads Programming · ×1
+- Chapter 3 Thread Attributes · ×1
+- Chapter 4 Programming with Synchronization Objects · ×1
+- Chapter 5 Programming With the Oracle Solaris Software · ×1
+- Chapter 6 Programming With Oracle Solaris Threads · ×1
+- Chapter 7 Safe and Unsafe Interfaces · ×1
+- Chapter 8 Compiling and Debugging · ×1
+- Chapter 9 Programming Guidelines · ×1
+- Chinese · ×1
+- Choosing Oracle Solaris or POSIX Threads · ×1
+- Code Examples of Mutex Locking · ×1
+- Code Locking · ×1
+- Code of conduct · ×1
+- Combining Threads and RPC · ×1
+- Common Oversights in Multithreaded Programs · ×1
+- Comparing APIs for Oracle Solaris Threads and POSIX Threads · ×1
+- Compiling a Multithreaded Application · ×1
+- Compiling and Linking a Multithreaded Program · ×1
+- Compiling and Linking in a Mixed Threads Environment · ×1
+- Compiling and Linking in the POSIX Threads Environment · ×1
+- Conclusion · ×1
+- Concurrency and Parallelism · ×1
+- Condition Variable Attributes · ×1
+- Condition Variables With Interprocess Scope · ×1
+- Condition Variables With Intraprocess Scope · ×1
+- Configure CPUs for real-time processing · ×1
+- Context: · ×1
+- Continuing a Suspended Thread · ×1
+- Contribute to this page · ×1
+- Converted to HTML: · ×1
+- Core API · ×1
+- Counting Semaphores Overview · ×1
+- Create a Real-time Ubuntu Core image · ×1
+- Create a Real-time Ubuntu VM using KVM · ×1
+- Creating a Cancellation Point · ×1
+- Creating a Default Thread · ×1
+- Creating a Key for Thread-Specific Data · ×1
+- Creating a Thread With a Specified Priority · ×1
+- Creating a Thread-Specific Data Key · ×1
+- Creating and Using Threads · ×1
+- DESCRIPTION · ×1
+- Data Locking · ×1
+- Deadlocks Related to Scheduling · ×1
+- Debugging a Multithreaded Program · ×1
+- Decrement a Semaphore Count · ×1
+- Decrementing a Semaphore Count · ×1
+- Deleting the Thread-Specific Data Key · ×1
+- Destroy a Mutex · ×1
+- Destroy the Semaphore State · ×1
+- Destroying a Barrier Attributes Object · ×1
+- Destroying a Condition Variable · ×1
+- Destroying a Mutex Attribute Object · ×1
+- Destroying a Read-Write Lock · ×1
+- Destroying a Read-Write Lock Attribute · ×1
+- Destroying a Synchronization Barrier · ×1
+- Destroying the Condition Variable State · ×1
+- Destroying the Read-Write Lock State · ×1
+- Destroying the Semaphore State · ×1
+- Detecting Data Races and Deadlocks Using Thread Analyzer · ×1
+- Development process · ×1
+- Development tools · ×1
+- Download Real-time Ubuntu kernel source code · ×1
+- Driver APIs · ×1
+- Enable Real-time Ubuntu · ×1
+- Enabling or Disabling Cancellation · ×1
+- Example of Creating a Prioritized Thread · ×1
+- Example of Nested Locking With a Circularly-Linked List · ×1
+- Example of Producer and Consumer Problem · ×1
+- Examples of Threads Programs · ×1
+- Examples of Using Lock Hierarchies · ×1
+- Examples of Using Nested Locking With a Singly-Linked List · ×1
+- Exit Print View · ×1
+- Explanation · ×1
+- Explanation Linux kernel schedulers · ×1
+- Extending Traditional Signals · ×1
+- Fault injection · ×1
+- Feedback · ×1
+- Finishing Up · ×1
+- Firmware · ×1
+- Firmware and Devicetree · ×1
+- Fixed Priority Scheduling · ×1
+- Fork-All Model · ×1
+- Fork-One Model · ×1
+- Fork-One Safety Problem and Solution · ×1
+- Forking Issues in Process Creation · ×1
+- Forking Safely · ×1
+- FreeBSD · ×1
+- Function Comparison Table · ×1
+- Further Reading · ×1
+- Futex Requeue PI · ×1
+- Generic Mutex Subsystem · ×1
+- Getting Thread-Specific Data · ×1
+- Getting a Barrier Process-Shared Attribute · ×1
+- Getting a Read-Write Lock Attribute · ×1
+- Getting the Clock Selection Condition Variable · ×1
+- Getting the Detach State · ×1
+- Getting the Inherited Scheduling Policy · ×1
+- Getting the Minimal Stack Size · ×1
+- Getting the Mutex Attribute's Priority Ceiling · ×1
+- Getting the Mutex Attribute's Protocol · ×1
+- Getting the Mutex Type Attribute · ×1
+- Getting the Mutex's Priority Ceiling · ×1
+- Getting the Mutex's Robust Attribute · ×1
+- Getting the Scheduling Parameters · ×1
+- Getting the Scheduling Policy · ×1
+- Getting the Scope of a Condition Variable · ×1
+- Getting the Scope of a Mutex · ×1
+- Getting the Stack Address and Size · ×1
+- Getting the Stack Guard Size · ×1
+- Getting the Thread Concurrency Level · ×1
+- Getting the Thread Identifier · ×1
+- Getting the Thread Policy and Scheduling Parameters · ×1
+- Getting the Thread-Specific Data Value · ×1
+- Giant must be locked before other non-sleepable locks · ×1
+- Global and Private Thread-Specific Data Example · ×1
+- Hacking guide · ×1
+- Hardware Spinlock Framework · ×1
+- How-to guides · ×1
+- How-to guides Enable Real-time Ubuntu · ×1
+- I/O Issues · ×1
+- I/O as a Remote Procedure Call · ×1
+- INTERACTIONS · ×1
+- Improving Application Responsiveness · ×1
+- Improving Program Structure · ×1
+- Including <thread.h> or <pthread.h> · ×1
+- Incrementing a Semaphore · ×1
+- Index A · ×1
+- Index B · ×1
+- Index C · ×1
+- Index D · ×1
+- Index E · ×1
+- Index F · ×1
+- Index G · ×1
+- Index I · ×1
+- Index J · ×1
+- Index K · ×1
+- Index L · ×1
+- Index M · ×1
+- Index N · ×1
+- Index Numbers and Symbols · ×1
+- Index P · ×1
+- Index R · ×1
+- Index S · ×1
+- Index T · ×1
+- Index U · ×1
+- Index V · ×1
+- Index W · ×1
+- Index X · ×1
+- Initialize a Condition Variable · ×1
+- Initialize a Read-Write Lock · ×1
+- Initializing Read-Write Locks With Interprocess Scope · ×1
+- Initializing Read-Write Locks With Intraprocess Scope · ×1
+- Initializing Semaphores With Interprocess Scope · ×1
+- Initializing Semaphores With Intraprocess Scope · ×1
+- Initializing a Barrier Attributes Object · ×1
+- Initializing a Condition Variable · ×1
+- Initializing a Condition Variable Attribute · ×1
+- Initializing a Mutex Attribute Object · ×1
+- Initializing a Read-Write Lock · ×1
+- Initializing a Read-Write Lock Attribute · ×1
+- Initializing a Semaphore · ×1
+- Initializing a Spin Lock · ×1
+- Initializing a Synchronization Barrier · ×1
+- Install real-time kernel on Ubuntu Core · ×1
+- Interrupted Waits on Condition Variables · ×1
+- Isolate CPUs from general execution with cpusets · ×1
+- It is recursive · ×1
+- Italian · ×1
+- July 5 · ×1
+- Kernel Lock Torture Test Operation · ×1
+- Kernel boot parameters · ×1
+- Kernel command-line parameters · ×1
+- Kernel configuration options · ×1
+- LOCKING · ×1
+- LOCK_PROFILING · ×1
+- LWPs and Scheduling Classes · ×1
+- Legal Notices · ×1
+- Licensing rules · ×1
+- Lightweight PI-futexes · ×1
+- Linking With -lrt for POSIX Semaphores · ×1
+- Linux kernel locks · ×1
+- Linux kernel locks Spinlocks rwlock_t · ×1
+- Linux kernel schedulers · ×1
+- Livepatching · ×1
+- Lock Statistics · ×1
+- Lock types and their rules · ×1
+- Locking · ×1
+- Locking Lock types and their rules · ×1
+- Locking a Mutex · ×1
+- Locking a Mutex Before a Specified Absolute Time · ×1
+- Locking a Mutex Within a Specified Time Interval · ×1
+- Locking a Mutex Without Blocking · ×1
+- Locking lessons · ×1
+- Locks · ×1
+- MANPAGES · ×1
+- MANPAGES Skip Quicknav Index · ×1
+- MT Interface Safety Levels · ×1
+- MT Safety Levels for Libraries · ×1
+- Maintainer handbook · ×1
+- Making a Mutex Consistent · ×1
+- Manage your tracker settings · ×1
+- Measure maximum latency · ×1
+- Modify kernel boot parameters · ×1
+- More resources · ×1
+- Multithreaded Programming Guide · ×1
+- Multithreading Structure · ×1
+- Mutexes With Interprocess Scope · ×1
+- Mutexes With Interprocess Scope-Robust · ×1
+- Mutexes With Intraprocess Scope · ×1
+- Mutual Exclusion Lock Attributes · ×1
+- NAME · ×1
+- Named and Unnamed Semaphores · ×1
+- New System Calls For Reliable Multithreaded Programming · ×1
+- Next · ×1
+- Next Priority inversion and inheritance · ×1
+- Nonlocal Goto · ×1
+- Optimizing real-time performance on Intel CPUs · ×1
+- Optimizing real-time performance on Intel CPUs Preparation · ×1
+- Oracle Solaris 11.2 Information Library · ×1
+- Oracle Solaris Multithreading Libraries and Standards · ×1
+- Page source · ×1
+- Parallelizing a Loop on a Shared-Memory Parallel Computer · ×1
+- Percpu rw semaphores · ×1
+- Placing Cancellation Points · ×1
+- Preparation · ×1
+- Preparing for Compilation · ×1
+- Previous · ×1
+- Previous Linux kernel schedulers · ×1
+- Priority inversion and inheritance · ×1
+- Producer and Consumer Problem · ×1
+- Producer and Consumer Problem Example · ×1
+- Producer and Consumer Problem Using Semaphores · ×1
+- Product Documentation Library · ×1
+- Profiling a Multithreaded Program · ×1
+- Profiling with Performance Analyzer · ×1
+- Programming with Synchronization Objects · ×1
+- Providing for Static Local Variables · ×1
+- Pulling a Handler Off the Stack · ×1
+- Pushing a Handler Onto the Stack · ×1
+- RT-mutex implementation design · ×1
+- RT-mutex subsystem with PI support · ×1
+- Read-Write Lock Attributes · ×1
+- Read-mostly · ×1
+- Real-time Ubuntu · ×1
+- Real-time Ubuntu documentation · ×1
+- Real-time Ubuntu releases · ×1
+- Reduce latency on Real-time Ubuntu · ×1
+- Reentrant Functions for Unsafe Interfaces · ×1
+- Reference · ×1
+- Reference Tools for measuring real-time metrics · ×1
+- Removing a Condition Variable Attribute · ×1
+- Reporting issues · ×1
+- Resource Limits · ×1
+- Rethinking Global Variables · ×1
+- Runtime locking correctness validator · ×1
+- Rust · ×1
+- SMP systems · ×1
+- Scroll to navigation · ×1
+- Semaphores With Interprocess Scope · ×1
+- Semaphores With Intraprocess Scope · ×1
+- Send a Signal to a Thread · ×1
+- Sending a Signal to a Specific Thread · ×1
+- Sending a Signal to a Thread · ×1
+- Sequence counters and sequential locks · ×1
+- Service Information · ×1
+- Setting Cancellation Type · ×1
+- Setting Thread-Specific Data · ×1
+- Setting a Barrier Process-Shared Attribute · ×1
+- Setting a Read-Write Lock Attribute · ×1
+- Setting the Clock Selection Condition Variable · ×1
+- Setting the Inherited Scheduling Policy · ×1
+- Setting the Mutex Attribute's Priority Ceiling · ×1
+- Setting the Mutex Attribute's Protocol · ×1
+- Setting the Mutex Type Attribute · ×1
+- Setting the Mutex's Priority Ceiling · ×1
+- Setting the Mutex's Robust Attribute · ×1
+- Setting the Scheduling Parameters · ×1
+- Setting the Scheduling Policy · ×1
+- Setting the Scope of a Condition Variable · ×1
+- Setting the Scope of a Mutex · ×1
+- Setting the Stack Address and Size · ×1
+- Setting the Stack Guard Size · ×1
+- Setting the Thread Concurrency Level · ×1
+- Setting the Thread Policy and Scheduling Parameters · ×1
+- Setting the Thread Priority · ×1
+- Setting the Thread's Signal Mask · ×1
+- Setting the Thread-Specific Data Value · ×1
+- Shared I/O and New I/O System Calls · ×1
+- Shared-Memory Multiprocessors · ×1
+- Show Source · ×1
+- Signal Handlers and Async-Signal Safety · ×1
+- Similar Oracle Solaris Threads Functions · ×1
+- Similar Synchronization Functions · ×1
+- Single-Threaded Strategy · ×1
+- Skip Quicknav · ×1
+- Skip to content · ×1
+- Sleeping locks · ×1
+- Snap your real-time app · ×1
+- Solution · ×1
+- Some Basic Guidelines for Threaded Code · ×1
+- Source file: · ×1
+- Source last updated: · ×1
+- Special Issues for fork and Oracle Solaris Threads · ×1
+- Speed Shift for edge computing · ×1
+- Sphinx 5.3.0 · ×1
+- Spinlocks · ×1
+- Spinning locks · ×1
+- Submitting patches · ×1
+- Subsystems · ×1
+- Suspending Thread Execution · ×1
+- Switch from real-time to generic kernel · ×1
+- Synchronization Across Process Boundaries · ×1
+- Synchronization With Semaphores · ×1
+- Synchronizing Across Process Boundaries · ×1
+- Task schedulers · ×1
+- Testing guide · ×1
+- The Linux Kernel · ×1
+- The Linux Kernel Driver Interface · ×1
+- The robust futex ABI · ×1
+- The test application · ×1
+- Thread Pool Code Examples · ×1
+- Thread Safety · ×1
+- Time Coordinated Computing mode · ×1
+- Timers · ×1
+- Tools for measuring real-time metrics · ×1
+- Tracing · ×1
+- Tracing and Debugging With the TNF Utilities · ×1
+- Tracing and Debugging with DTrace · ×1
+- Translations · ×1
+- Trying to Acquire a Mutex · ×1
+- Trying to Acquire a Read Lock · ×1
+- Trying to Acquire a Write Lock · ×1
+- Tune IRQ affinity · ×1
+- Tutorials · ×1
+- Unique Oracle Solaris Threads Functions · ×1
+- Unlock a Read-Write Lock · ×1
+- Unlocking a Read-Write Lock · ×1
+- Unreliable Guide To Locking · ×1
+- Unsorted documentation · ×1
+- User-Level Threads State · ×1
+- Userspace API · ×1
+- Userspace tools · ×1
+- Using Barrier Synchronization · ×1
+- Using Condition Variables · ×1
+- Using Fewer System Resources · ×1
+- Using Multiprocessors Efficiently · ×1
+- Using Mutual Exclusion Locks · ×1
+- Using This Documentation · ×1
+- Using dbx · ×1
+- Using mdb · ×1
+- Using the 64-bit Architecture · ×1
+- Using truss · ×1
+- VFS · ×1
+- Wait for Thread Termination · ×1
+- Wait for an Absolute Time · ×1
+- Waiting for I/O Operation to Complete · ×1
+- Waiting for Specified Signal Within a Given Time · ×1
+- Waiting for Thread Termination · ×1
+- Waiting for Threads to Synchronize at a Barrier · ×1
+- Waiting for a Specified Signal · ×1
+- Waiting for a Time Interval · ×1
+- What the Thread Pool Example Shows · ×1
+- Working With Multiprocessors · ×1
+- Wound/Wait Deadlock-Proof Mutex Design · ×1
+- Writing documentation · ×1
+- Yielding Thread Execution · ×1
+- You have: · ×1
+- You want: · ×1
+- Your first Real-time Ubuntu application · ×1
+- bus_setup_intr · ×1
+- callout: · ×1
+- cond_broadcast Return Values · ×1
+- cond_destroy Return Values · ×1
+- cond_reltimedwait Return Values · ×1
+- cond_reltimedwait Syntax · ×1
+- cond_signal Return Values · ×1
+- cond_timedwait Return Values · ×1
+- context switching · ×1
+- direct callout: · ×1
+- freebsd-manpages · ×1
+- freebsd-manpages 12.2-2 · ×1
+- include/linux/local_lock_internal.h · ×1
+- include/linux/mutex_types.h · ×1
+- include/linux/percpu-rwsem.h · ×1
+- include/linux/rwlock_types.h · ×1
+- include/linux/semaphore.h · ×1
+- include/linux/spinlock.h · ×1
+- include/linux/spinlock_types.h · ×1
+- include/linux/spinlock_types_raw.h · ×1
+- include/linux/ww_mutex.h · ×1
+- interrupt filter: · ×1
+- interrupt thread: · ×1
+- kernel space · ×1
+- language-indep link · ×1
+- msleep_spin · ×1
+- mtx_pool · ×1
+- mtx_sleep · ×1
+- mutex/rw · ×1
+- mutex_destroy Return Values · ×1
+- mutex_init · ×1
+- mutex_init Return Values · ×1
+- mutex_lock Return Values · ×1
+- mutex_trylock Return Values · ×1
+- mutex_unlock Return Values · ×1
+- oracle home · ×1
+- package tracker · ×1
+- priority inversion · ×1
+- pthread_atfork Return Values · ×1
+- pthread_attr_destroy Return Values · ×1
+- pthread_attr_destroy Syntax · ×1
+- pthread_attr_getdetachstate Return Values · ×1
+- pthread_attr_getdetachstate Syntax · ×1
+- pthread_attr_getguardsize Return Values · ×1
+- pthread_attr_getguardsize Syntax · ×1
+- pthread_attr_getinheritsched Return Values · ×1
+- pthread_attr_getinheritsched Syntax · ×1
+- pthread_attr_getschedparam Return Values · ×1
+- pthread_attr_getschedparam Syntax · ×1
+- pthread_attr_getschedpolicy Return Values · ×1
+- pthread_attr_getschedpolicy Syntax · ×1
+- pthread_attr_getscope Return Values · ×1
+- pthread_attr_getscope Syntax · ×1
+- pthread_attr_getstack Return Values · ×1
+- pthread_attr_getstack Syntax · ×1
+- pthread_attr_getstacksize Return Values · ×1
+- pthread_attr_getstacksize Syntax · ×1
+- pthread_attr_init Return Values · ×1
+- pthread_attr_init Syntax · ×1
+- pthread_attr_setdetachstate · ×1
+- pthread_attr_setdetachstate Return Values · ×1
+- pthread_attr_setguardsize · ×1
+- pthread_attr_setguardsize Return Values · ×1
+- pthread_attr_setinheritsched Return Values · ×1
+- pthread_attr_setinheritsched Syntax · ×1
+- pthread_attr_setschedparam Return Values · ×1
+- pthread_attr_setschedparam Syntax · ×1
+- pthread_attr_setschedpolicy · ×1
+- pthread_attr_setschedpolicy Return Values · ×1
+- pthread_attr_setscope Return Values · ×1
+- pthread_attr_setscope Syntax · ×1
+- pthread_attr_setstack · ×1
+- pthread_attr_setstacksize Return Values · ×1
+- pthread_attr_setstacksize Syntax · ×1
+- pthread_barrier_destroy Return Values · ×1
+- pthread_barrier_destroy Syntax · ×1
+- pthread_barrier_init Return Values · ×1
+- pthread_barrier_init Syntax · ×1
+- pthread_barrier_wait Return Values · ×1
+- pthread_barrier_wait Syntax · ×1
+- pthread_barrierattr_destroy Return Values · ×1
+- pthread_barrierattr_destroy Syntax · ×1
+- pthread_barrierattr_getpshared Return Values · ×1
+- pthread_barrierattr_getpshared Syntax · ×1
+- pthread_barrierattr_init Return Values · ×1
+- pthread_barrierattr_init Syntax · ×1
+- pthread_barrierattr_setpshared Return Values · ×1
+- pthread_barrierattr_setpshared Syntax · ×1
+- pthread_cancel Return Values · ×1
+- pthread_cleanup_pop Return Values · ×1
+- pthread_cleanup_pop Syntax · ×1
+- pthread_cleanup_push Return Values · ×1
+- pthread_cleanup_push Syntax · ×1
+- pthread_cond_broadcast Return Values · ×1
+- pthread_cond_broadcast Syntax · ×1
+- pthread_cond_destroy Return Values · ×1
+- pthread_cond_destroy Syntax · ×1
+- pthread_cond_init Return Values · ×1
+- pthread_cond_init Syntax · ×1
+- pthread_cond_reltimedwait_np Return Values · ×1
+- pthread_cond_reltimedwait_np Syntax · ×1
+- pthread_cond_signal Return Values · ×1
+- pthread_cond_signal Syntax · ×1
+- pthread_cond_timedwait Return Values · ×1
+- pthread_cond_timedwait Syntax · ×1
+- pthread_cond_wait Return Values · ×1
+- pthread_cond_wait Syntax · ×1
+- pthread_condattr_destroy Return Values · ×1
+- pthread_condattr_destroy Syntax · ×1
+- pthread_condattr_getclock Returns · ×1
+- pthread_condattr_getclock Syntax · ×1
+- pthread_condattr_getpshared Return Values · ×1
+- pthread_condattr_getpshared Syntax · ×1
+- pthread_condattr_init Return Values · ×1
+- pthread_condattr_init Syntax · ×1
+- pthread_condattr_setclock Returns · ×1
+- pthread_condattr_setclock Syntax · ×1
+- pthread_condattr_setpshared Return Values · ×1
+- pthread_condattr_setpshared Syntax · ×1
+- pthread_create Return Values · ×1
+- pthread_detach Return Values · ×1
+- pthread_equal Return Values · ×1
+- pthread_exit Return Values · ×1
+- pthread_getconcurrency Return Values · ×1
+- pthread_getconcurrency Syntax · ×1
+- pthread_getschedparam Return Values · ×1
+- pthread_getschedparam Syntax · ×1
+- pthread_getspecific Return Values · ×1
+- pthread_getspecific Syntax · ×1
+- pthread_join Return Values · ×1
+- pthread_key_create Return Values · ×1
+- pthread_key_create Syntax · ×1
+- pthread_key_delete Return Values · ×1
+- pthread_key_delete Syntax · ×1
+- pthread_kill Return Values · ×1
+- pthread_mutex_consistent_np Return Values · ×1
+- pthread_mutex_consistent_np Syntax · ×1
+- pthread_mutex_destroy Return Values · ×1
+- pthread_mutex_destroy Syntax · ×1
+- pthread_mutex_getprioceiling Return Values · ×1
+- pthread_mutex_getprioceiling Syntax · ×1
+- pthread_mutex_init Return Values · ×1
+- pthread_mutex_init Syntax · ×1
+- pthread_mutex_lock Return Values · ×1
+- pthread_mutex_lock Syntax · ×1
+- pthread_mutex_reltimedlock_np Return Values · ×1
+- pthread_mutex_reltimedlock_np Syntax · ×1
+- pthread_mutex_setprioceiling Return Values · ×1
+- pthread_mutex_setprioceiling Syntax · ×1
+- pthread_mutex_timedlock Return Values · ×1
+- pthread_mutex_timedlock Syntax · ×1
+- pthread_mutex_trylock Return Values · ×1
+- pthread_mutex_trylock Syntax · ×1
+- pthread_mutex_unlock Return Values · ×1
+- pthread_mutex_unlock Syntax · ×1
+- pthread_mutexattr_destroy Return Values · ×1
+- pthread_mutexattr_destroy Syntax · ×1
+- pthread_mutexattr_getprioceiling Return Values · ×1
+- pthread_mutexattr_getprioceiling Syntax · ×1
+- pthread_mutexattr_getprotocol Return Values · ×1
+- pthread_mutexattr_getprotocol Syntax · ×1
+- pthread_mutexattr_getpshared Return Values · ×1
+- pthread_mutexattr_getpshared Syntax · ×1
+- pthread_mutexattr_getrobust_np Return Values · ×1
+- pthread_mutexattr_getrobust_np Syntax · ×1
+- pthread_mutexattr_gettype Return Values · ×1
+- pthread_mutexattr_gettype Syntax · ×1
+- pthread_mutexattr_init Return Values · ×1
+- pthread_mutexattr_init Syntax · ×1
+- pthread_mutexattr_setprioceiling Return Values · ×1
+- pthread_mutexattr_setprioceiling Syntax · ×1
+- pthread_mutexattr_setprotocol Return Values · ×1
+- pthread_mutexattr_setprotocol Syntax · ×1
+- pthread_mutexattr_setpshared Return Values · ×1
+- pthread_mutexattr_setpshared Syntax · ×1
+- pthread_mutexattr_setrobust_np Return Values · ×1
+- pthread_mutexattr_setrobust_np Syntax · ×1
+- pthread_mutexattr_settype Return Values · ×1
+- pthread_mutexattr_settype Syntax · ×1
+- pthread_once Return Values · ×1
+- pthread_rwlock_destroy Return Values · ×1
+- pthread_rwlock_destroy Syntax · ×1
+- pthread_rwlock_init Return Values · ×1
+- pthread_rwlock_init Syntax · ×1
+- pthread_rwlock_rdlock Return Values · ×1
+- pthread_rwlock_rdlock Syntax · ×1
+- pthread_rwlock_timedrdlock Return Values · ×1
+- pthread_rwlock_timedrdlock Syntax · ×1
+- pthread_rwlock_timedwrlock Returns · ×1
+- pthread_rwlock_timedwrlock Syntax · ×1
+- pthread_rwlock_tryrdlock Return Values · ×1
+- pthread_rwlock_tryrdlock Syntax · ×1
+- pthread_rwlock_trywrlock Return Values · ×1
+- pthread_rwlock_trywrlock Syntax · ×1
+- pthread_rwlock_unlock Return Values · ×1
+- pthread_rwlock_unlock Syntax · ×1
+- pthread_rwlock_wrlock Return Values · ×1
+- pthread_rwlock_wrlock Syntax · ×1
+- pthread_rwlockattr_destroy Return Values · ×1
+- pthread_rwlockattr_destroy Syntax · ×1
+- pthread_rwlockattr_getpshared Return Values · ×1
+- pthread_rwlockattr_getpshared Syntax · ×1
+- pthread_rwlockattr_init Return Values · ×1
+- pthread_rwlockattr_init Syntax · ×1
+- pthread_rwlockattr_setpshared Return Values · ×1
+- pthread_rwlockattr_setpshared Syntax · ×1
+- pthread_self Return Values · ×1
+- pthread_setcancelstate Return Values · ×1
+- pthread_setcancelstate Syntax · ×1
+- pthread_setcanceltype Return Values · ×1
+- pthread_setcanceltype Syntax · ×1
+- pthread_setconcurrency Return Values · ×1
+- pthread_setconcurrency Syntax · ×1
+- pthread_setschedparam Return Values · ×1
+- pthread_setschedparam Syntax · ×1
+- pthread_setschedprio Return Values · ×1
+- pthread_setschedprio Syntax · ×1
+- pthread_setspecific Return Values · ×1
+- pthread_setspecific Syntax · ×1
+- pthread_sigmask Return Values · ×1
+- pthread_spin_destroy Return Values · ×1
+- pthread_spin_destroy Syntax · ×1
+- pthread_spin_init Return Values · ×1
+- pthread_spin_init Syntax · ×1
+- pthread_spin_lock Return Values · ×1
+- pthread_spin_lock Syntax · ×1
+- pthread_spin_trylock Return Values · ×1
+- pthread_spin_trylock Syntax · ×1
+- pthread_spin_unlock Return Values · ×1
+- pthread_spin_unlock Syntax · ×1
+- pthread_testcancel Return Values · ×1
+- pthread_testcancel Syntax · ×1
+- race conditions · ×1
+- raw man page · ×1
+- reader/writer · ×1
+- rw_sleep · ×1
+- rw_tryrdlock Return Values · ×1
+- rw_trywrlock Return Values · ×1
+- rwlock_destroy Return Values · ×1
+- rwlock_init Return Values · ×1
+- sched_yield Return Values · ×1
+- sem_destroy Return Values · ×1
+- sem_init Syntax · ×1
+- sem_post Syntax · ×1
+- sem_trywait Return Values · ×1
+- sem_wait Syntax · ×1
+- sema_destroy · ×1
+- sema_timedwait · ×1
+- sema_trywait Return Values · ×1
+- sema_wait · ×1
+- sleep rm · ×1
+- spin mtx · ×1
+- sx_sleep · ×1
+- system call: · ×1
+- testing 12.2-2 · ×1
+- thr_continue Return Values · ×1
+- thr_create Return Values · ×1
+- thr_exit Syntax · ×1
+- thr_getprio Return Values · ×1
+- thr_getspecific Return Values · ×1
+- thr_join · ×1
+- thr_join Syntax · ×1
+- thr_keycreate Return Values · ×1
+- thr_kill Syntax · ×1
+- thr_min_stack Return Values · ×1
+- thr_pool.c File · ×1
+- thr_pool.h File · ×1
+- thr_pool_create · ×1
+- thr_pool_destroy · ×1
+- thr_pool_queue · ×1
+- thr_pool_wait · ×1
+- thr_self Syntax · ×1
+- thr_setprio Return Values · ×1
+- thr_setspecific Return Values · ×1
+- thr_sigsetmask Return Values · ×1
+- thr_suspend Return Values · ×1
+- trixie 12.2-2 · ×1
+- unstable · ×1
+- unstable 12.2-2 · ×1
+- wakeup_one · ×1
+

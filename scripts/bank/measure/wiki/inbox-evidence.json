@@ -1,0 +1,932 @@
+{
+ "ArchWiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Athens Research": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Azure DevOps Wiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Baidu Baike": [
+  {
+   "source": "https://meta.wikimedia.org/wiki/List_of_largest_wikis",
+   "text": "Baidu",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Ballotpedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "Ballotpedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "Ballotpedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Ballotpedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 14",
+   "text": "Ballotpedia",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bitbucket Wiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Bloodhound": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "Bloodhound",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "CLiki2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "CLiki2",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Chinese Wikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "on the Chinese Wikipedia",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Choral Public Domain Library": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Choral Public Domain Library",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Coda": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ConcourseConnect": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "ConcourseConnect",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Dendron": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Docmost": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Document360": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "EcuRed": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "EcuRed",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 34",
+   "text": "EcuRed",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Enciclopedia Libre Universal en Español": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Enciclopedia Libre Universal en Español",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Encyclopedia of Mathematics": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Encyclopedia of Mathematics",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Engineering and Technology History Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "Engineering and Technology History Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "Engineering and Technology History Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Engineering and Technology History Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Family History Research Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Family History Research Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FamilySearch Research Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "FamilySearch Research Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "FamilySearch Research Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "FamilySearch Research Wiki",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "FlexWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "FlexWiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "FlexWiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Foam": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Foodista": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Foodista.com",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 47",
+   "text": "Foodista.com",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GCpedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "GCpedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GCwiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "GCwiki",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gardenology.org": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Gardenology.org",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 51",
+   "text": "Gardenology.org",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Giant Bomb": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "Giant Bomb",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "Giant Bomb",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Giant Bomb",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 54",
+   "text": "Giant Bomb",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 231",
+   "text": "Giant Bomb",
+   "under": "Wikipedia Category:Wiki farms (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GitLab Wiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gitea Wiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Gitit": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Guru": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Infogalactic": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Intellipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "Intellipedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "Intellipedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Intellipedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "International Music Score Library Project": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "International Music Score Library Project",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Internet Movie Firearms Database": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Internet Movie Firearms Database",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "JSPWiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kwiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "La Frikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "La Frikipedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 77",
+   "text": "La Frikipedia",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MindTouch": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "MindTouch",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "MindTouch",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MojoMojo": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MyWikiBiz": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "MyWikiBiz",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Nuclino": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Oddmuse": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Open Protein Structure Annotation Network": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "Open protein structure annotation network",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "Open protein structure annotation network",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Open protein structure annotation network",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Orain": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Otter Wiki": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Outline": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PCGamingWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "PCGamingWiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 107",
+   "text": "PCGamingWiki",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Qiuwen Baike": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "Qiuwen Baike",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "Qiuwen Baike",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Qiuwen Baike",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "QuickCode": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Wiki_software",
+   "text": "QuickCode",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Referata": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rosetta Code": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SCP Foundation": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "SCP Foundation",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 124",
+   "text": "SCP Foundation",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SKYbrary": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "SKYbrary",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SNPedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "SNPedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 125",
+   "text": "SNPedia",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ScrewTurn Wiki": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ShoutWiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Slab": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Slite": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SnipSnap": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TV Tropes": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "TV Tropes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "TV Tropes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "TV Tropes",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 137",
+   "text": "TV Tropes",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TermWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "TermWiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 138",
+   "text": "TermWiki",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tettra": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "The Hidden Wiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "The Hidden Wiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "The Hidden Wiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "The Hidden Wiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 140",
+   "text": "The Hidden Wiki",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "TipiWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "TipiWiki",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Tomboy": [
+  {
+   "source": "batch-00.txt line 296",
+   "text": "Tomboy (software)",
+   "under": "Wikipedia Category:Wiki software (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Trilium Notes": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vikidia": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "VoodooPad": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WackoWiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wiki.gg": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WikiAnswers": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "WikiAnswers",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WikiApiary": [
+  {
+   "source": "https://meta.wikimedia.org/wiki/List_of_largest_wikis",
+   "text": "WikiApiary",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WikiFoundry": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WikiNi": [
+  {
+   "source": "unknown",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WikiProfessional": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wiki_software",
+   "text": "WikiProfessional",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "WikiProfessional",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "WikiProfessional",
+   "via": "authority-finds.py (wiki.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "WikiTide": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WikidPad": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wikifunctions": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wikimapia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "Wikimapia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 190",
+   "text": "Wikimapia",
+   "under": "Wikipedia Category:Wikis (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wikipedia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_wikis",
+   "text": "English Wikipedia",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wikispecies": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Wikiversity": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "WikkaWiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YesWiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "YukiWiki": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Comparison_of_wiki_software",
+   "text": "YukiWiki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Zwiki": [
+  {
+   "source": "model memory",
+   "under": "memory.json (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

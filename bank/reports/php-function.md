@@ -1068,3 +1068,14 @@ Bit Flip:
 | precision | done | 9 |
 | search | done | 3 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:08 UTC (Sonnet; precision check 9/9)
+
+- Accepted into their suggested tiers as (auto), no source names them (9): lcg_value, easter_date, jdtogregorian, simplexml_load_string, libxml_use_internal_errors, split, mysql_real_escape_string, set_magic_quotes_runtime, call_user_method.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/php-function.md: 0.
+- Left for you in the Inbox: 1 (1 unsure, 0 titles to name, 0 clash with a tiered name).

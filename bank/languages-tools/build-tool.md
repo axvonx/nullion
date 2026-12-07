@@ -3,12 +3,12 @@ id: build-tool · domain: languages-tools · status: approved
 > Any named program that drives compiling, linking, or other build steps from a dependency description, such as Ninja or Bazel.
 
 ## Off-by-one
-- make | GNU make | gmake (auto)
+- make | GNU make | gmake | MPW Make (auto)
 - Maven | Apache Maven | mvn (auto)
 
 ## Null pointer exception
 - Ant | Apache Ant (auto)
-- Autoconf (auto)
+- Autoconf | GNU Autotools (auto)
 - Bazel (auto)
 - Ninja | ninja-build (auto)
 - Rake | Ruby Rake (auto)
@@ -26,13 +26,14 @@ id: build-tool · domain: languages-tools · status: approved
 - Parcel (auto)
 - Turborepo (auto)
 - NMAKE (auto)
+- Autotools (auto)
 
 ## Memory leak
 - Automake (auto)
 - Kbuild (auto)
 - xcodebuild (auto)
 - Buck (auto)
-- Libtool (auto)
+- Libtool | slibtool (auto)
 - Meson (auto)
 - SCons (auto)
 - node-gyp (auto)
@@ -43,6 +44,7 @@ id: build-tool · domain: languages-tools · status: approved
 - qmake (auto)
 - Stack | Haskell Stack (auto)
 - Buildr (auto)
+- Phing (auto)
 
 ## Race condition
 - Premake | premake4 | premake5 (auto)
@@ -58,6 +60,10 @@ id: build-tool · domain: languages-tools · status: approved
 - dmake (auto)
 - xmake (auto)
 - Rolldown (auto)
+- BitBake (auto)
+- DUB (auto)
+- xbuild (auto)
+- B2 (auto)
 
 ## Heisenbug
 - remake (auto)
@@ -89,7 +95,23 @@ id: build-tool · domain: languages-tools · status: approved
 - Nx (auto)
 - Cons (auto)
 - icmake (auto)
+- zc.buildout | Buildout (auto)
+- FASTBuild (auto)
+- build2 (auto)
+- Maak (auto)
+- Altair FlowTracer (auto)
+- OpenMake Meister | OpenMake Software Meister (auto)
+- netsurf-buildsystem (auto)
 
 ## Bit Flip
 - redo | goredo
   note: Daniel J. Bernstein designed redo and published only its design notes on cr.yp.to, without ever releasing code; Avery Pennarun (apenwarr) and others later built working versions from those notes.
+
+## Inbox
+- Buildroot (suggested: leak)
+- OpenEmbedded (suggested: race)
+- Yocto Project (suggested: leak)
+- melange (suggested: race)
+- GNU Build System (suggested: leak)
+- Open Build Service (suggested: heisenbug)
+- OpenWrt Buildroot (suggested: heisenbug)

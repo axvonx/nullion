@@ -1,0 +1,760 @@
+{
+ "subkinds": [
+  {
+   "name": "maze and dot-eating games",
+   "answers": [
+    {
+     "name": "Pac-Man",
+     "aliases": [
+      "Pacman",
+      "Puck Man",
+      "Pac Man"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Ms. Pac-Man",
+     "aliases": [
+      "Ms Pac-Man",
+      "Ms Pacman",
+      "Miss Pac-Man"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Dig Dug",
+     "aliases": [
+      "DigDug"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Lady Bug",
+     "aliases": [
+      "Ladybug"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pengo",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Rally-X",
+     "aliases": [
+      "Rally X",
+      "RallyX"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Maze games",
+     "path": "",
+     "why": "maze and dot-eating games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Namco arcade games",
+     "path": "",
+     "why": "many Namco maze titles"
+    }
+   ]
+  },
+  {
+   "name": "fixed and scrolling shooters",
+   "answers": [
+    {
+     "name": "Space Invaders",
+     "aliases": [
+      "Space Invader"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Galaga",
+     "aliases": [
+      "Galaga '88",
+      "Galaga 88"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Asteroids",
+     "aliases": [
+      "Asteroid"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Defender",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Galaxian",
+     "aliases": [
+      "Galaxians"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Centipede",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Missile Command",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Xevious",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Gradius",
+     "aliases": [
+      "Nemesis"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "R-Type",
+     "aliases": [
+      "R Type",
+      "RType"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Robotron: 2084",
+     "aliases": [
+      "Robotron",
+      "Robotron 2084"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Tempest",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Sinistar",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Bosconian",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Warp Warp",
+     "aliases": [
+      "WarpWarp"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Radar Scope",
+     "aliases": [
+      "Radarscope"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Fixed shooters",
+     "path": "",
+     "why": "fixed shooters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Multidirectional shooters",
+     "path": "",
+     "why": "multidirectional shooters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Vertically scrolling shooters",
+     "path": "",
+     "why": "scrolling shooters"
+    }
+   ]
+  },
+  {
+   "name": "run-and-gun and beat 'em ups",
+   "answers": [
+    {
+     "name": "Metal Slug",
+     "aliases": [
+      "Metal Slug 2",
+      "Metal Slug X"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Contra",
+     "aliases": [
+      "Gryzor"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Gauntlet",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Double Dragon",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Teenage Mutant Ninja Turtles",
+     "aliases": [
+      "TMNT",
+      "Ninja Turtles"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Final Fight",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Golden Axe",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Ikari Warriors",
+     "aliases": [
+      "Ikari"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Captain Commando",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Run and gun games",
+     "path": "",
+     "why": "run-and-gun games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Beat 'em ups",
+     "path": "",
+     "why": "beat 'em ups"
+    }
+   ]
+  },
+  {
+   "name": "platformers and climbers",
+   "answers": [
+    {
+     "name": "Donkey Kong",
+     "aliases": [
+      "DK"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mario Bros.",
+     "aliases": [
+      "Mario Bros",
+      "Mario Brothers"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Bubble Bobble",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Frogger",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Rampage",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Donkey Kong Jr.",
+     "aliases": [
+      "Donkey Kong Junior",
+      "DK Jr"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Joust",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Burger Time",
+     "aliases": [
+      "BurgerTime",
+      "Hamburger"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Crazy Climber",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Arcade-only video games",
+     "path": "",
+     "why": "arcade-only titles incl. platformers"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Platform games",
+     "path": "",
+     "why": "platformers, filter for arcade"
+    }
+   ]
+  },
+  {
+   "name": "fighting games",
+   "answers": [
+    {
+     "name": "Street Fighter II",
+     "aliases": [
+      "Street Fighter 2",
+      "SF2",
+      "Street Fighter II Turbo"
+     ],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Mortal Kombat",
+     "aliases": [
+      "MK",
+      "Mortal Kombat II"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Tekken",
+     "aliases": [
+      "Tekken 3"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Virtua Fighter",
+     "aliases": [
+      "VF"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Killer Instinct",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Samurai Shodown",
+     "aliases": [
+      "Samurai Spirits"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Karate Champ",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Garou: Mark of the Wolves",
+     "aliases": [
+      "Garou",
+      "Mark of the Wolves"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Yie Ar Kung-Fu",
+     "aliases": [
+      "Yie Ar Kung Fu"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:2D fighting games",
+     "path": "",
+     "why": "2D fighters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:3D fighting games",
+     "path": "",
+     "why": "3D fighters"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Fighting games",
+     "path": "",
+     "why": "all fighting games"
+    }
+   ]
+  },
+  {
+   "name": "racing and driving cabinets",
+   "answers": [
+    {
+     "name": "OutRun",
+     "aliases": [
+      "Out Run"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Pole Position",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Ridge Racer",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Daytona USA",
+     "aliases": [
+      "Daytona"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Hard Drivin'",
+     "aliases": [
+      "Hard Drivin",
+      "Hard Driving"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Night Driver",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Gran Trak 10",
+     "aliases": [
+      "Trak 10"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Initial D Arcade Stage",
+     "aliases": [
+      "Initial D"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Racing video games",
+     "path": "",
+     "why": "racing games, filter for arcade"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sega arcade games",
+     "path": "",
+     "why": "Sega driving cabinets"
+    }
+   ]
+  },
+  {
+   "name": "light-gun games",
+   "answers": [
+    {
+     "name": "Time Crisis",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "House of the Dead",
+     "aliases": [
+      "HOTD",
+      "The House of the Dead"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Operation Wolf",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Virtua Cop",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Lethal Enforcers",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Light gun games",
+     "path": "",
+     "why": "light-gun games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Rail shooters",
+     "path": "",
+     "why": "rail shooters"
+    }
+   ]
+  },
+  {
+   "name": "rhythm and dance cabinets with a video display",
+   "answers": [
+    {
+     "name": "Dance Dance Revolution",
+     "aliases": [
+      "DDR"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Beatmania",
+     "aliases": [
+      "Beat Mania",
+      "beatmania IIDX"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Pop'n Music",
+     "aliases": [
+      "Popn Music",
+      "Pop n Music"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Guitar Freaks",
+     "aliases": [
+      "GuitarFreaks"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "DrumMania",
+     "aliases": [
+      "Drum Mania"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Sound Voltex",
+     "aliases": [
+      "SDVX"
+     ],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Bemani games",
+     "path": "",
+     "why": "Konami rhythm cabinets"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Dance Dance Revolution",
+     "path": "",
+     "why": "DDR releases"
+    }
+   ]
+  },
+  {
+   "name": "early coin-op video games",
+   "answers": [
+    {
+     "name": "Pong",
+     "aliases": [],
+     "depth": "off-by-one"
+    },
+    {
+     "name": "Breakout",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Space Wars",
+     "aliases": [
+      "Spacewar",
+      "Spacewar!"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Computer Space",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Gun Fight",
+     "aliases": [
+      "Gunfight"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Gotcha",
+     "aliases": [],
+     "depth": "deep"
+    },
+    {
+     "name": "Speed Race",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Paddle-and-ball video games",
+     "path": "",
+     "why": "Pong-era games"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Discrete video arcade games",
+     "path": "",
+     "why": "discrete-logic 1970s coin-ops"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Atari arcade games",
+     "path": "",
+     "why": "Atari coin-ops"
+    }
+   ]
+  },
+  {
+   "name": "sports, puzzle and other arcade-first games",
+   "answers": [
+    {
+     "name": "Q*bert",
+     "aliases": [
+      "Qbert",
+      "Q-bert"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "NBA Jam",
+     "aliases": [],
+     "depth": "npe"
+    },
+    {
+     "name": "Dragon's Lair",
+     "aliases": [
+      "Dragons Lair"
+     ],
+     "depth": "npe"
+    },
+    {
+     "name": "Punch-Out!!",
+     "aliases": [
+      "Punch Out",
+      "Punch-Out"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Puzzle Bobble",
+     "aliases": [
+      "Bust-a-Move",
+      "Bust a Move"
+     ],
+     "depth": "mid"
+    },
+    {
+     "name": "Marble Madness",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Paperboy",
+     "aliases": [],
+     "depth": "mid"
+    },
+    {
+     "name": "Puyo Puyo",
+     "aliases": [
+      "Puyo Puyo Tsu"
+     ],
+     "depth": "deep"
+    },
+    {
+     "name": "Space Ace",
+     "aliases": [],
+     "depth": "deep"
+    }
+   ],
+   "sources": [
+    {
+     "kind": "wiki",
+     "ref": "Category:Arcade-only video games",
+     "path": "",
+     "why": "arcade-only titles"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Puzzle video games",
+     "path": "",
+     "why": "puzzle games, filter for arcade"
+    },
+    {
+     "kind": "wiki",
+     "ref": "Category:Sports video games",
+     "path": "",
+     "why": "sports games, filter for arcade"
+    }
+   ]
+  }
+ ],
+ "writer": "claude-sonnet-5-5"
+}

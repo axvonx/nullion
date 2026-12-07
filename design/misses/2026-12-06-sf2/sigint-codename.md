@@ -1,0 +1,447 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## sigint-codename · Name a leaked NSA or GCHQ program codename
+- 2001-2007 NSA warrantless surveillance · ×1
+- A5/1 · ×1
+- ACLU v. Clapper · ×1
+- ACLU v. NSA · ×1
+- ADAPTERNOODLE · ×1
+- ANT catalog · ×1
+- AQUACADE · ×1
+- ARGON · ×1
+- ARM7 · ×1
+- ARM9 · ×1
+- ASA · ×1
+- ASD · ×1
+- About · ×1
+- About Us · ×1
+- About Us About · ×1
+- Alaska Mission Operations Center · ×1
+- All Things Digital · ×1
+- Android · ×1
+- Angry Birds · ×1
+- Apple · ×1
+- April · ×1
+- Archived · ×1
+- Atom · ×1
+- August · ×1
+- Austria · ×1
+- Authors of publication · ×1
+- BATON · ×1
+- BIGOT · ×1
+- BIOS · ×1
+- BLACKBOOK · ×1
+- BLE · ×1
+- BLINKERCOUGH · ×1
+- BND · ×1
+- BND-Selectors · ×1
+- BUCKSHOT YANKEE · ×1
+- BYEMAN · ×1
+- Bill Studeman · ×1
+- BlackBerry · ×1
+- Blogger · ×1
+- Bobby Ray Inman · ×1
+- Boeing · ×1
+- Books · ×1
+- Brazil · ×1
+- Britain · ×1
+- Bruce Schneier · ×1
+- Buddy List · ×1
+- CACTUSTUTU · ×1
+- CANYON · ×1
+- CATALYST · ×1
+- CDMA2000 · ×1
+- CHUKWAGON · ×1
+- CIA · ×1
+- CONGAFLOCK · ×1
+- CROSSHAIR · ×1
+- CSE · ×1
+- CSEC · ×1
+- CSS · ×1
+- CSSG · ×1
+- CYBERCOM · ×1
+- Cablegate · ×1
+- Canada · ×1
+- Central Security Service · ×1
+- Chaos Communication Congress · ×1
+- Christian Stöcker · ×1
+- Church Committee · ×1
+- Cisco · ×1
+- Cisco PIX · ×1
+- Citizenlab · ×1
+- Clapper v. Amnesty · ×1
+- Classification · ×1
+- Classified · ×1
+- Colorado Cryptologic Center · ×1
+- CompactFlash · ×1
+- Concepts SIGINT Metadata · ×1
+- Consolidated Intelligence Center · ×1
+- Contact · ×1
+- Continuous wave · ×1
+- Controversy · ×1
+- CryptoParty · ×1
+- Cryptography · ×1
+- Cyber · ×1
+- Cyberwarfare in the United States · ×1
+- DGSE · ×1
+- DHS · ×1
+- DOJ · ×1
+- DORIAN · ×1
+- DRIZZLECHAIR · ×1
+- DRSN · ×1
+- DRTBOX · ×1
+- DRYAD · ×1
+- DVI · ×1
+- Data · ×1
+- Databases · ×1
+- Date of catalog sheets · ×1
+- Date of publication · ×1
+- December · ×1
+- Dell · ×1
+- Denmark · ×1
+- Department of Defense · ×1
+- Der Spiegel · ×1
+- Description · ×1
+- Direction finding · ×1
+- Divisions · ×1
+- Dundee Society · ×1
+- Dunk · ×1
+- EASYCHAIR · ×1
+- ECHELON · ×1
+- ECPA · ×1
+- EIKANOL · ×1
+- EINSTEIN · ×1
+- EINSTEIN 2 · ×1
+- EINSTEIN 3 · ×1
+- ELINT · ×1
+- EQUATION · ×1
+- Edward Snowden · ×1
+- Email · ×1
+- Equation Group · ×1
+- European Cryptologic Center · ×1
+- European Technical Center · ×1
+- ExSp00k · ×1
+- Extradition · ×1
+- FASCINATOR · ×1
+- FBI · ×1
+- FIREFLY · ×1
+- FISA · ×1
+- FISA Amendments Act of 2008 · ×1
+- FISC · ×1
+- FISHBOWL · ×1
+- FPGA · ×1
+- FROSTBURG · ×1
+- FRS · ×1
+- Facebook · ×1
+- February · ×1
+- First Wap · ×1
+- Five Eyes · ×1
+- Follow us · ×1
+- Fort Meade · ×1
+- France · ×1
+- FreeBSD · ×1
+- Friendship Annex · ×1
+- GAMBIT · ×1
+- GCHQ · ×1
+- GCSB · ×1
+- GLOMAR · ×1
+- GRAB · ×1
+- GRIZZLY STEPPE · ×1
+- GSM · ×1
+- Genoa · ×1
+- Genoa II · ×1
+- Georgia Cryptologic Center · ×1
+- Germany · ×1
+- Get Involved · ×1
+- Gilgamesh · ×1
+- Glenn Greenwald · ×1
+- Gordon Blake · ×1
+- HARVEST · ×1
+- HAVE QUICK · ×1
+- HC12 · ×1
+- HEMISPHERE · ×1
+- HEXAGON · ×1
+- Hacking OPEC · ×1
+- Hamburg · ×1
+- Hawaii Cryptologic Center · ×1
+- Hepting v. AT&T · ×1
+- Holger Stark · ×1
+- Home · ×1
+- Homeland Security Act · ×1
+- Honey Traps · ×1
+- Hotline · ×1
+- Huawei · ×1
+- IAO · ×1
+- IEEE Spectrum · ×1
+- IGLOO WHITE · ×1
+- INDRA · ×1
+- INTRUDER · ×1
+- ISAF · ×1
+- IST · ×1
+- IVY BELLS · ×1
+- Insider Threat Program · ×1
+- Institute for Defense Analyses · ×1
+- Interagency Training Center · ×1
+- Israel · ×1
+- JOURNEYMAN · ×1
+- JTAG · ×1
+- JUMPSEAT · ×1
+- JUNOS · ×1
+- Jacob Appelbaum · ×1
+- James Bamford · ×1
+- January · ×1
+- Jeff Larson · ×1
+- Jewel v. NSA · ×1
+- Jobs · ×1
+- John A. Samford · ×1
+- John Michael McConnell · ×1
+- Judith Horchert · ×1
+- Julia Angwin · ×1
+- July · ×1
+- June · ×1
+- Juniper · ×1
+- Jörg Schindler · ×1
+- KEYSWEEPER · ×1
+- KODA · ×1
+- Keith B. Alexander · ×1
+- Kenneth Minihan · ×1
+- Kent Island · ×1
+- Klayman v. Obama · ×1
+- Kremlin · ×1
+- LACONIC · ×1
+- LANYARD · ×1
+- LEVITICUS · ×1
+- LOVEINT · ×1
+- Laura Poitras · ×1
+- Laurence Hugh Frost · ×1
+- Leaders · ×1
+- Leaked documents that were not attributed to Snowden · ×1
+- Lew Allen · ×1
+- Lincoln D. Faurer · ×1
+- LinkedIn Hack · ×1
+- Links · ×1
+- Linux · ×1
+- Locations · ×1
+- MAGIC LANTERN · ×1
+- MAGNUM · ×1
+- MAIN CORE · ×1
+- MALLARD · ×1
+- MERCURY · ×1
+- MINARET · ×1
+- MONKEYROCKET · ×1
+- MYSTIC STAR · ×1
+- Mail tracking · ×1
+- Main Core · ×1
+- Marcel Rosenbach · ×1
+- March · ×1
+- Marjorie-Wiki · ×1
+- Marshall Carter · ×1
+- Mass surveillance in the United Kingdom · ×1
+- Mass surveillance in the United States · ×1
+- Matt Suiche · ×1
+- Matthew Aid · ×1
+- Maxtor · ×1
+- May · ×1
+- Medium.com · ×1
+- Metadata · ×1
+- Michael Hayden · ×1
+- Michael S. Rogers · ×1
+- MiniPanzer and MegaPanzer · ×1
+- Misawa Security Operations Center · ×1
+- Motorola · ×1
+- MuckReads · ×1
+- Multi-chip module · ×1
+- Multiprogram Research Facility · ×1
+- NATO · ×1
+- NEPTUNE SPEAR · ×1
+- NETEZZA · ×1
+- NIAGARAFILES · ×1
+- NOCON · ×1
+- NSA · ×1
+- NSA Hall of Honor · ×1
+- NSA Playset · ×1
+- NSA Playset wiki · ×1
+- NSA warrantless surveillance · ×1
+- NYMROD · ×1
+- Name [ 24 ] · ×1
+- National Cryptologic Museum · ×1
+- National Cryptologic School · ×1
+- National Security Agency · ×1
+- National Security Council · ×1
+- National Security Operations Center · ×1
+- National Vigilance Park · ×1
+- Netherlands · ×1
+- Noel Gayler · ×1
+- Non-Snowden-leaks · ×1
+- November · ×1
+- Number of pages · ×1
+- OLYMPIA · ×1
+- ONYX · ×1
+- OUTBOARD · ×1
+- OXCART · ×1
+- Obama · ×1
+- October · ×1
+- Original author · ×1
+- Other · ×1
+- P/K · ×1
+- PATHFINDER · ×1
+- PATTERNTRACER · ×1
+- PCI · ×1
+- PDDGs · ×1
+- POPPY · ×1
+- PORCUPINEMASQUERADE · ×1
+- POTUS · ×1
+- PROMIS · ×1
+- PROPHET · ×1
+- PS/2 · ×1
+- PURPLE DRAGON · ×1
+- Part of a series on the · ×1
+- Patriot Act · ×1
+- Paul Nakasone · ×1
+- Phone Metadata · ×1
+- Pike Committee · ×1
+- Pine Gap · ×1
+- Posts · ×1
+- Power PC · ×1
+- PowerEdge · ×1
+- Privacy Act of 1974 · ×1
+- ProPublica · ×1
+- Programs · ×1
+- Protect America Act of 2007 · ×1
+- Publisher · ×1
+- QUASAR · ×1
+- QUILL · ×1
+- RAF Menwith Hill · ×1
+- RAINFALL · ×1
+- REGIN · ×1
+- RF · ×1
+- RHYOLITE · ×1
+- RJ45 · ×1
+- RSS-feed · ×1
+- Radio frequency · ×1
+- Ralph Canine · ×1
+- Roaring Creek · ×1
+- Rob · ×1
+- Room 641A · ×1
+- Runa Sandvik · ×1
+- Russ Tice · ×1
+- Russia · ×1
+- SAVILLE · ×1
+- SAVIORBURST · ×1
+- SENIOR SCOUT · ×1
+- SENIOR SPAN · ×1
+- SHAMROCK · ×1
+- SIGABA · ×1
+- SIGADs · ×1
+- SIGINT · ×1
+- SIGSALY · ×1
+- SKIPJACK · ×1
+- SLOTSCREAMER · ×1
+- SNICK · ×1
+- SPEARGUN · ×1
+- SPINALTAP · ×1
+- STE · ×1
+- STONEGHOST · ×1
+- STU-I · ×1
+- STU-II · ×1
+- STU-III · ×1
+- SYNAPSE · ×1
+- Safe Streets Act · ×1
+- Salt Creek · ×1
+- Samsung · ×1
+- Samuel C. Phillips · ×1
+- SatCom · ×1
+- Seagate · ×1
+- Seal of the NSA · ×1
+- Sectra · ×1
+- Secure Terminal Equipment · ×1
+- Senate Intelligence Committee · ×1
+- September · ×1
+- Shadow Brokers · ×1
+- Shotgiant · ×1
+- Snowchive · ×1
+- Snowden · ×1
+- Snowden disclosures · ×1
+- Solaris · ×1
+- Special Collection Service · ×1
+- Special Source Operations · ×1
+- Staff · ×1
+- Stuxnet · ×1
+- Subscribe · ×1
+- Sugar Grove · ×1
+- Surveillance · ×1
+- Surveillance of reporters · ×1
+- Switzerland · ×1
+- TEMPEST · ×1
+- THINTREAD · ×1
+- TICKETWINDOW · ×1
+- TINYALAMO · ×1
+- TORUS · ×1
+- TREASUREMAP · ×1
+- TROJAN SPIRIT · ×1
+- TRUMPET · ×1
+- TURNIPSCHOOL · ×1
+- TWILIGHTVEGETABLE · ×1
+- Tailored Access Operations · ×1
+- Technology · ×1
+- Texas Cryptologic Center · ×1
+- The NSA Playset a Year of toys and tools · ×1
+- The Tor Project · ×1
+- The Verge · ×1
+- The Wall Street Journal · ×1
+- Thomas Andrews Drake · ×1
+- Thomas Drake · ×1
+- Thomas Tamm · ×1
+- Total Information Awareness · ×1
+- Tripwire · ×1
+- Trojan horse · ×1
+- Trump · ×1
+- Twitter · ×1
+- UAVs · ×1
+- UMBRA · ×1
+- UMTS · ×1
+- UN diplomatic spying · ×1
+- US · ×1
+- US v. Moalin · ×1
+- USA · ×1
+- USB · ×1
+- USSR · ×1
+- Ukraine · ×1
+- United States intelligence agencies · ×1
+- Unknown · ×1
+- Upstream collection BLARNEY · ×1
+- Utah Data Center · ×1
+- VENONA · ×1
+- VGA · ×1
+- VORTEX · ×1
+- VPN · ×1
+- Vatican · ×1
+- VictoryDance · ×1
+- VoIP · ×1
+- Vulnerabilities Equities Process · ×1
+- WLAN · ×1
+- Wayback Machine · ×1
+- Wellspring · ×1
+- Western Digital · ×1
+- Wi-Fi · ×1
+- Wikimedia v. NSA · ×1
+- William Binney · ×1
+- William Eldridge Odom · ×1
+- WillowVixen · ×1
+- Windows · ×1
+- Windows CE · ×1
+- Windows Management Instrumentation · ×1
+- Windows XP · ×1
+- Wireless · ×1
+- XCONCORD · ×1
+- Year of intended declassification · ×1
+- Zendian Problem · ×1
+- boot image · ×1
+- ferrite choke · ×1
+- iPhone · ×1
+- intelligence on foreign targets of the United States · ×1
+- mini PCI · ×1
+- radio frequency · ×1
+- rainbow tables · ×1
+- spying software · ×1
+- web crawler · ×1

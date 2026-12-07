@@ -1,0 +1,541 @@
+{
+ "arcade-game": [
+  {
+   "name": "Pong",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Doctor Pong (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Asteroids",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Asteroids (video game) (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  {
+   "name": "Breakout",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Breakout (video game) (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Pac-Man",
+   "aliases": [
+    "Puck Man"
+   ],
+   "judge": "off-by-one",
+   "evidence": "Baby Pac-Man (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Galaga",
+   "aliases": [],
+   "judge": "off-by-one",
+   "evidence": "Galaga (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Ms. Pac-Man",
+   "aliases": [
+    "Ms Pac-Man",
+    "Ms. Pacman"
+   ],
+   "judge": "npe",
+   "evidence": "Ms. Pac-Man (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Galaxian",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Galaxian (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Frogger",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Frogger (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Dig Dug",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Dig Dug (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Xevious",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Xevious (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Centipede",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Centipede (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Missile Command",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Missile Command (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Tempest",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tempest (video game) (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  {
+   "name": "Zaxxon",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Zaxxon (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Pole Position",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Pole Position (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Daytona USA",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Daytona USA 2 (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Tekken",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Tekken (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Golden Axe",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Golden Axe: The Revenge of Death Adder (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Space Harrier",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Space Harrier (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Gauntlet",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gauntlet (1985 video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Marble Madness",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Marble Madness (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Paperboy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Paperboy (video game) (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Tapper",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tapper (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Hard Drivin'",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hard Drivin' (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Gravitar",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Gravitar (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  {
+   "name": "Battlezone",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Battlezone (1980 video game) (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  {
+   "name": "Lunar Lander",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Lunar Lander (1979 video game) (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  {
+   "name": "Star Castle",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Star Castle (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  {
+   "name": "Out Run",
+   "aliases": [
+    "OutRun"
+   ],
+   "judge": "leak",
+   "evidence": "Out Run (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "House of the Dead",
+   "aliases": [
+    "The House of the Dead"
+   ],
+   "judge": "leak",
+   "evidence": "House of the Dead: Scarlet Dawn (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Virtua Cop",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Virtua Cop 3 (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Virtua Fighter",
+   "aliases": [],
+   "judge": "npe",
+   "evidence": "Virtua Fighter (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Virtua Racing",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Virtua Racing (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Time Crisis",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Time Crisis (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Time Crisis II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Time Crisis II (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Ridge Racer",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Ridge Racer 2 (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Crazy Taxi",
+   "aliases": [],
+   "judge": "leak",
+   "evidence": "Crazy Taxi (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Tekken 3",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tekken 3 (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Dance Dance Revolution A",
+   "aliases": [
+    "DDR A"
+   ],
+   "judge": "race",
+   "evidence": "Dance Dance Revolution A (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Beatmania IIDX",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Beatmania IIDX (video game) (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Golden Axe: The Duel",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Golden Axe: The Duel (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Altered Beast",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Altered Beast (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Shinobi",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Shinobi (1987 video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "After Burner",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "After Burner (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Super Hang-On",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Hang-On (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Sega Rally 2",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Sega Rally 2 (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Final Lap",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Final Lap 2 (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Spy Hunter II",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Spy Hunter II (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Star Wars",
+   "aliases": [
+    "Star Wars (1983)"
+   ],
+   "judge": "leak",
+   "evidence": "Star Wars Battle Pod (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Super Sprint",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Sprint (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Rampart",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rampart (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Super Breakout",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Breakout (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Tank Battalion",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Tank Battalion (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Pac-Land",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pac-Land (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Mappy",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Hopping Mappy (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Bosconian",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Bosconian (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Warp & Warp",
+   "aliases": [
+    "Warp Warp"
+   ],
+   "judge": "heisenbug",
+   "evidence": "Warp & Warp (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Computer Space",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Computer Space (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Radar Scope",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Radar Scope (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Space Duel",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Duel (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Space Fury",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Space Fury (Wikipedia Category:Vector arcade video games (article titles))"
+  },
+  {
+   "name": "Speed Freak",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Speed Freak (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Dragon Spirit",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Dragon Spirit (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Thunder Blade",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Thunder Blade (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Tower of Druaga",
+   "aliases": [
+    "The Tower of Druaga"
+   ],
+   "judge": "heisenbug",
+   "evidence": "The Tower of Druaga (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Puyo Pop Fever",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Puyo Pop Fever (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Samurai Shodown 64",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Samurai Shodown 64 (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "The King of Fighters XI",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "The King of Fighters XI (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Vendetta",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Vendetta (1991 video game) (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Street Fighter II: Rainbow Edition",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Street Fighter II: Rainbow Edition (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Sonic the Fighters",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Sonic the Fighters (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Virtua Striker 2",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Virtua Striker 2 (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Gotcha",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Gotcha (video game) (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Pit-Fighter",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pit-Fighter (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Primal Rage",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Primal Rage (Wikipedia Category:Atari arcade games (article titles))"
+  },
+  {
+   "name": "Rolling Thunder",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Rolling Thunder (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Wrestle War",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Wrestle War (video game) (Wikipedia Category:Sega arcade games (article titles))"
+  },
+  {
+   "name": "Mr. Driller",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Mr. Driller (video game) (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Jr. Pac-Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Jr. Pac-Man (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Pac-Mania",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Pac-Mania (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Professor Pac-Man",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Professor Pac-Man (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Super Pac-Man",
+   "aliases": [],
+   "judge": "race",
+   "evidence": "Super Pac-Man (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Galaga '88",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Galaga '88 (Wikipedia Category:Namco arcade games (article titles))"
+  },
+  {
+   "name": "Pop'n Bounce",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Pop'n Bounce (Wikipedia Category:Arcade-only video games (article titles))"
+  },
+  {
+   "name": "Metal Slug 6",
+   "aliases": [],
+   "judge": "heisenbug",
+   "evidence": "Metal Slug 6 (Wikipedia Category:Sega arcade games (article titles))"
+  }
+ ],
+ "womm_candidates": [
+  "Computer Space",
+  "Tempest",
+  "Gravitar"
+ ],
+ "bitflip_candidates": [
+  "Warp & Warp",
+  "Bosconian",
+  "Radar Scope"
+ ]
+}

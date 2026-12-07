@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_build_automation_software",
+   "why": "Wikipedia's 'List of build automation software' page. It is the main list of notable build tools, grouped by type (Make-based, non-Make, meta-build tools, and so on), and includes Make, Ninja, Bazel, Gradle, Meson, SCons, Waf, BitBake, MSBuild and Leiningen."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Build_automation",
+   "why": "Wikipedia's build automation category. It has about 59 pages, mostly articles about individual build tools, plus a Continuous integration subcategory. Filter out the CI tools and the general concept pages."
+  },
+  {
+   "url": "https://wiki.gentoo.org/wiki/Build_systems",
+   "why": "Gentoo wiki page on build systems. It lists the build tools found in a Linux distribution."
+  },
+  {
+   "url": "https://packages.gentoo.org/categories/dev-build",
+   "why": "Gentoo's maintained dev-build package category. It lists packaged build tools such as make, ninja, meson, cmake, scons, bazel, autoconf and automake. Some entries are helpers rather than build tools."
+  },
+  {
+   "url": "https://wiki.python.org/moin/ConfigurationAndBuildTools",
+   "why": "Python wiki list of configuration and build tools (SCons, Waf, doit, and others). A raw text version is at ?action=raw."
+  },
+  {
+   "url": "https://linuxlinks.com/best-free-open-source-build-systems",
+   "why": "LinuxLinks roundup of free and open-source build systems. Use it as an extra source of names."
+  }
+ ]
+}

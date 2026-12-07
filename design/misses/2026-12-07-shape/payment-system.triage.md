@@ -1,0 +1,83 @@
+# Missed-guess triage: payment-system.md (2026-12-07)
+
+## payment-system · Name a payment system
+
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z (×1): not an answer: A run of letters, not a payment system.
+- Buy now (×1): not an answer: Generic button or page text, not a named system.
+- Cryptocurrencies (×1): not an answer: A category of currencies, which the prompt excludes.
+- Facebook Payments (×1): **to the Inbox** as Facebook Payments (leak): Facebook's payment platform for in-app and Facebook Credits transactions, documented by Meta.
+- Google Checkout API (×1): the model's name 'Google Checkout' is already in the bank: Google Checkout was a real online payment service (retired 2013); the trailing "API" is ignored.
+- Google Commerce APIs (×1): not an answer: A generic suite of APIs, not a single named payment system.
+- Google Wallet for digital goods (×1): the model's name 'Google Wallet' is already in the bank: Google Wallet is a named payment wallet; "for digital goods" is only a use-case qualifier.
+- IFEX (×1): not an answer: IFEX is an information-exchange standard for freedom of expression, not a payment system.
+- In kind (×1): not an answer: A generic payment method (barter), not a named system.
+- MM code (×1): not an answer: Not a recognised named payment system.
+- Mozilla WebPayment API (×1): **to the Inbox** as Mozilla WebPayment API (race): Mozilla's early web payments API, a payment standard that preceded the W3C Payment Request API.
+- NFC 2.0 (×1): not an answer: NFC is a short-range communication standard, and "2.0" is not a named payment system.
+- Payment Service Provider (×1): not an answer: A generic category of company, not a named system.
+- Paymium Paytunia (×1): **to the Inbox** (judge unsure) as Paymium Paytunia (heisenbug): Paymium is a crypto exchange, which is excluded, and I don't recognise Paytunia as a payment system.
+- XHTML-MP (×1): not an answer: A mobile markup language standard, not a payment standard.
+- address book (×1): not an answer: A generic contact-storage feature, not a payment system.
+- adoption (×1): not an answer: A generic word, not a named system.
+- advertising (×1): not an answer: A generic word, not a named system.
+- airplane mode (×1): not an answer: A device setting, not a payment system.
+- allocation (×1): not an answer: A generic word, not a named system.
+- allpay (×1): **to the Inbox** as AllPay (race): AllPay is a named South African payment processor that disburses and collects payments.
+- analysis (×1): not an answer: A generic word, not a named system.
+- bank card (×1): not an answer: A generic payment method, not a named system.
+- bank transfers (×1): not an answer: A generic payment method, not a named system.
+- campaigns (×1): not an answer: A generic word, not a named system.
+- category (×1): not an answer: A generic word, not a named payment system.
+- cheque clearing (×1): not an answer: A generic banking process, not a named system.
+- citation needed (×1): not an answer: Wikipedia page text, not a payment system.
+- clearing houses (×1): not an answer: A generic type of institution, not a named system.
+- cloud-based (×1): not an answer: An adjective, not a named system.
+- contactless (×1): not an answer: A generic payment method, not a named system.
+- contactless payment (×1): not an answer: A generic payment method, not a named system.
+- contactless smart cards (×1): not an answer: A generic card type, not a named system.
+- credit card (×1): not an answer: A generic payment method; named schemes like Visa or Mastercard would qualify instead.
+- credit card terminal (×1): not an answer: A generic hardware device, not a named system.
+- critical mass (×1): not an answer: An unrelated general term.
+- developing country (×1): not an answer: An economic term, not a payment system.
+- donating (×1): not an answer: A verb, not a payment system.
+- e-commerce (×1): not an answer: A generic category of commerce, not a named system.
+- economics (×1): not an answer: A field of study, not a payment system.
+- electronic funds transfer (×1): not an answer: A generic method; only named systems such as Fedwire or ACH qualify.
+- electronic payments (×1): not an answer: A generic method, not a named system.
+- end-to-end encryption (×1): not an answer: A security technique, not a payment system.
+- engineering (×1): not an answer: A discipline, not a payment system.
+- euro (×1): not an answer: A currency, which the criteria exclude.
+- financial inclusion (×1): not an answer: A policy concept, not a payment system.
+- financial institutions (×1): not an answer: Banks and similar bodies, which the criteria exclude.
+- financial regulations (×1): not an answer: Legal rules, not a payment system.
+- financial services (×1): not an answer: A generic industry term, not a named system.
+- financial transactions (×1): not an answer: A generic concept, not a named system.
+- forecast (×1): not an answer: A financial forecast, not a payment system.
+- law market (×1): not an answer: Not a payment system; a legal services market.
+- management (×1): not an answer: A generic business function, not a payment system.
+- micropayments (×1): not an answer: A generic concept of small payments, not a named system.
+- mobile communication (×1): not an answer: A generic telecom category, not a payment system.
+- mobile phone operators (×1): not an answer: A generic category of telecom companies, not a named payment system.
+- money (×1): not an answer: A currency-like concept, explicitly excluded.
+- multinationals (×1): not an answer: A generic category of companies, not a payment system.
+- next page (×1): not an answer: Page text, not a payment system.
+- non-bank financial institutions (×1): not an answer: A generic category of institutions, not a named payment system.
+- one-time password (×1): not an answer: An authentication method, not a payment system.
+- online payment (×1): not an answer: A generic method, not a named system.
+- participants (×1): not an answer: A generic term, not a payment system.
+- peer-to-peer (×1): not an answer: A generic network model, not a named payment system.
+- phone cloning (×1): not an answer: A fraud technique, not a payment system.
+- regulation (×1): not an answer: A generic concept, not a payment system.
+- relationship marketing (×1): not an answer: A marketing concept, not a payment system.
+- reservation systems (×1): not an answer: A generic category of booking systems, not a payment system.
+- services (×1): not an answer: A generic term, not a payment system.
+- sessions (×1): not an answer: A generic term, not a payment system.
+- silent mode (×1): not an answer: A device setting, not a payment system.
+- smartphone (×1): not an answer: A device, not a payment system.
+- software (×1): not an answer: A generic term, not a named payment system.
+- techcrunch article 4 Apr 2013 (×1): not an answer: A citation or page text, not a payment system.
+- unbanked (×1): not an answer: A description of people without bank accounts, not a payment system.
+- underbanked (×1): not an answer: A social condition describing people without full access to banking, not a payment system.
+- v t e (×1): not an answer: Wikipedia navbox template links (view, talk, edit), which is page text.
+- webinos payment API (×1): not an answer: It is an API specification from the Webinos project, and the prompt excludes API calls.
+- webinos research project (×1): not an answer: Webinos was an EU research project, not a payment system.

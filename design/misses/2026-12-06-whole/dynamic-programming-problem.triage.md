@@ -1,0 +1,271 @@
+# Missed-guess triage: dynamic-programming-problem.md (2026-12-06)
+
+## dynamic-programming-problem · Name a dynamic programming problem
+
+- 0/1 Knapsack Problem (×1): **to the Inbox** as 0/1 Knapsack Problem (npe): Classic optimization problem solved by the standard knapsack DP recurrence.
+- A Discipline of Dynamic Programming over Sequence Data (×1): not an answer: Title of a methodology paper, not a named problem.
+- A058527 (×1): not an answer: An OEIS sequence ID, not a problem name.
+- AST (×1): not an answer: Abstract syntax tree, a data structure, not a DP problem.
+- Abstraction 3 min read (×1): not an answer: Not a problem name; article boilerplate.
+- Active-set method (×1): not an answer: Optimization method for quadratic programming, not a DP solution.
+- Advertise with us (×1): not an answer: Website text, not a problem.
+- Algorithm Library 4 min read (×1): not an answer: Website text, not a problem name.
+- Algorithms (×1): not an answer: Too generic to be a named problem.
+- Algorithms and algorithmic paradigms (×1): not an answer: Generic topic, not a named problem.
+- All rights reserved (×1): not an answer: Copyright boilerplate.
+- Approximate string matching (×1): **to the Inbox** as Approximate string matching (leak): Named problem class solved with a DP edit-distance style recurrence (Sellers' algorithm).
+- Approximation algorithm (×1): not an answer: Generic class of algorithms, not a named problem.
+- Archived (×1): not an answer: Status text, not a problem.
+- Arrays 4 min read (×1): not an answer: Article boilerplate, not a problem.
+- Associative array (×1): not an answer: Data structure, not a DP problem.
+- Augmented Lagrangian methods (×1): not an answer: Continuous optimization methods, not DP.
+- Automatic basis function construction (×1): not an answer: Machine learning topic, not a DP problem.
+- Backtracking (×1): not an answer: A search technique, not a named problem.
+- Backward induction (×1): not an answer: A reasoning method used in DP, not a named problem.
+- Basic Input / Output 2 min read (×1): not an answer: Article boilerplate, not a problem.
+- Bellman equation (×1): not an answer: The recurrence underlying DP, not a problem.
+- Bellman's (×1): not an answer: Incomplete and ambiguous; not a named problem.
+- Bellman–Ford SPFA (×1): the model's name 'Bellman–Ford' is already in the bank: Shortest-path problem solved by a DP over edge counts; SPFA is only a queue-based variant.
+- Binary search tree (×1): not an answer: Data structure, not a DP problem.
+- Binomial Coefficient | DP-9 (×1): the model's name 'Binomial Coefficient' is **in the Inbox only: still rejected in play**: Counting problem with a standard Pascal's-triangle DP solution, widely taught as a DP example.
+- Bottom-up (×1): not an answer: A DP technique, not a named problem.
+- Bottom-up approach (×1): not an answer: A DP technique, not a named problem.
+- Box Stacking Problem | DP-22 (×1): the model's name 'Box Stacking Problem' is already in the bank: Named optimization problem with a standard DP solution, but fairly obscure.
+- Branch and bound (×1): not an answer: A search technique, not a DP problem.
+- Breadth-first search (×1): not an answer: A graph traversal algorithm, not a DP problem.
+- Broyden–Fletcher–Goldfarb–Shanno and L-BFGS (×1): not an answer: Quasi-Newton optimization methods, not DP.
+- Brute-force search (×1): not an answer: A general strategy, not a DP problem.
+- Bulletin of the American Mathematical Society (×1): not an answer: A journal, not an algorithmic problem.
+- CS Core Subjects (×1): not an answer: A curriculum category, not a problem.
+- Campus Training Program (×1): not an answer: Not a computing problem.
+- Canonical (×1): not an answer: An adjective, not a named problem.
+- Category (×1): not an answer: Too generic to be a named DP problem.
+- Chart Left corner (×1): not an answer: Not a recognised named DP problem.
+- Coin Change | DP-7 (×1): the model's name 'Coin Change' is already in the bank: Classic counting/optimization problem with a standard DP solution, and the most famous DP example.
+- Combinator (×1): not an answer: A concept from combinatory logic, not a DP problem.
+- Combinatorial (×1): not an answer: An adjective, not a named problem.
+- Comparison of parser generators (×1): not an answer: A comparison article, not a DP problem.
+- Conjugate gradient (×1): not an answer: An iterative linear-system method, not DP.
+- Constrained nonlinear (×1): not an answer: An incomplete, generic phrase, not a named problem.
+- Container Library 3 min read (×1): not an answer: Article title residue, not a problem.
+- Control Flow Statements 15+ min read (×1): not an answer: Article title residue, not a problem.
+- Control Techniques for Complex Networks (×1): not an answer: A book on network control theory, not a DP problem.
+- Convergence (×1): not an answer: A general concept, not a named DP problem.
+- Convex minimization (×1): not an answer: A problem class, not a named DP problem.
+- Convex optimization (×1): not an answer: A broad class of optimization problems, not a named problem with a standard DP solution.
+- Convexity in economics (×1): not an answer: An economic property of preferences and sets, not a DP problem.
+- Count Number of Ways to Cover a Distance (×1): **to the Inbox** as Count Number of Ways to Cover a Distance (heisenbug): A standard counting problem (steps of 1, 2, 3) solved by DP, widely used as a named GeeksforGeeks exercise.
+- Criss-cross algorithm (×1): not an answer: A pivoting method for linear programming, not a DP problem.
+- Curse of dimensionality (×1): not an answer: A general concept that affects DP, not a named DP problem.
+- Cutting a Rod | DP-13 (×1): the model's name 'Rod cutting' is already in the bank: The classic rod cutting problem, maximizing revenue by cutting a rod, solved by DP.
+- Cutting-plane method (×1): not an answer: An integer and convex optimization method, not a DP problem.
+- DSA and Placements (×1): not an answer: A course or article title, not a problem.
+- DSA and System Design Course 2 min read (×1): not an answer: A course or article title, not a problem.
+- Dantzig's (×1): not an answer: Ambiguous and incomplete; it may refer to simplex, which is not a DP problem.
+- Data Types 3 min read (×1): not an answer: A generic article title, not a problem.
+- Definite clause grammar (×1): not an answer: A grammar formalism for parsing, not a DP problem.
+- Depth-first search (×1): not an answer: A graph traversal algorithm, not a DP problem.
+- Deterministic parsing (×1): not an answer: A general parsing approach, not a DP problem.
+- Differentiable (×1): not an answer: A property of functions, not a problem.
+- Differential dynamic programming (×1): **to the Inbox** as Differential dynamic programming (heisenbug): A named trajectory optimization method built on Bellman's dynamic programming principle.
+- Dijkstra (×1): not an answer: A greedy shortest-path algorithm, not usually classed as a DP problem.
+- Dijkstra's algorithm (×1): not an answer: A greedy shortest-path algorithm, not usually classed as a DP problem.
+- Divide and conquer (×1): not an answer: A general paradigm, not a named problem.
+- Dynamic Economics (×1): not an answer: A field of economics, not a named problem.
+- Dynamic Programming Explained (×1): not an answer: An article title, not a problem.
+- Dynamic discrete choice (×1): **to the Inbox** as Dynamic discrete choice (heisenbug): A named economic model, such as Rust's bus engine problem, solved by dynamic programming.
+- Dynamic programming (×1): not an answer: The paradigm itself, not a named problem.
+- Dynamic programming language (×1): not an answer: A type of programming language, not a problem.
+- Dynamic programming languages (×1): not an answer: A type of programming language, not a problem.
+- Earley parser (×1): not an answer: A parsing algorithm, not an optimization or counting problem with a standard DP solution.
+- Edit Distance | DP-5 (×1): the model's name 'Edit Distance' is already in the bank: Levenshtein edit distance is a named minimization problem with a classic DP table solution.
+- Edmonds–Karp (×1): not an answer: A BFS-based max-flow algorithm, not a dynamic programming problem.
+- Egg Dropping Puzzle | DP-11 (×1): the model's name 'Egg Dropping Puzzle' is already in the bank: A named minimization problem (minimum worst-case trials) with a standard DP solution.
+- Ellipsoid algorithm of Khachiyan (×1): not an answer: A linear programming method, not a dynamic programming problem.
+- Encapsulation 3 min read (×1): not an answer: An object-oriented programming concept, not a DP problem.
+- Evolutionary algorithm (×1): not an answer: A general metaheuristic family, not a named DP problem.
+- Exception Handling (×1): not an answer: A programming language feature, not a DP problem.
+- Exception Handling 5 min read (×1): not an answer: A programming language feature, not a DP problem.
+- Fibonacci sequence (×1): **to the Inbox** as Fibonacci sequence (off-by-one): The classic introductory DP example, computing the nth term by memoization or tabulation.
+- File Handling 11 min read (×1): not an answer: A file I/O topic, not a DP problem.
+- Ford–Fulkerson (×1): not an answer: A max-flow method based on augmenting paths, not dynamic programming.
+- Friends Pairing Problem (×1): **to the Inbox** as Friends Pairing Problem (heisenbug): A named counting problem (ways to pair friends) with a standard DP recurrence.
+- Functions (×1): not an answer: A generic programming concept, not a DP problem.
+- Functions 5 min read (×1): not an answer: A generic programming concept, not a DP problem.
+- GFG Corporate Solution (×1): not an answer: Not a recognized problem name; it is a site-specific label, not a named DP problem.
+- GND (×1): not an answer: Not a recognized DP problem or computing term.
+- Gauss–Newton (×1): not an answer: An iterative nonlinear least-squares method, not a DP problem.
+- Generalized (×1): not an answer: An incomplete term with no named DP problem.
+- Gold Mine Problem (×1): **to the Inbox** as Gold Mine Problem (heisenbug): A named maximization problem over a grid, solved by a standard DP table.
+- Golden-section search (×1): not an answer: A 1D search method, not a dynamic programming problem.
+- Gradient (×1): not an answer: A calculus concept, not a DP problem.
+- Gradients (×1): not an answer: A calculus concept, not a DP problem.
+- Graph algorithms (×1): not an answer: Too broad a category to be a single named DP problem.
+- Graphical time warping (×1): not an answer: Not a recognized name; the DP-based problem is dynamic time warping, which this does not match.
+- Greedy algorithm (×1): not an answer: A algorithm design paradigm, not a named problem, and it is not solved by dynamic programming.
+- Hamilton–Jacobi–Bellman equation (×1): not an answer: A partial differential equation that characterizes optimal control value functions, not a named optimization problem with a standard DP solution.
+- Harold J. Kushner (×1): not an answer: A person, not a problem.
+- Hessians (×1): not an answer: Matrices of second partial derivatives, not a problem.
+- History of compiler construction (×1): not an answer: A historical topic, not a problem.
+- Hunt–Szymanski algorithm (×1): not an answer: A named algorithm for the longest common subsequence problem, not itself a named problem; the problem it solves is LCS.
+- IEEE (×1): not an answer: An professional organization, not a problem.
+- ISBN (×1): not an answer: A book identifier standard, not a problem.
+- Inada conditions (×1): not an answer: Economic growth-model assumptions, not a computing problem.
+- Inheritance 5 min read (×1): not an answer: An article title fragment, not a problem.
+- Integer programming (×1): not an answer: A broad class of optimization problems without a standard general dynamic programming solution.
+- Integer programming Branch and bound / cut (×1): not an answer: Solution methods for integer programming, not a named DP problem.
+- International (×1): not an answer: Not a problem name.
+- Interview Corner (×1): not an answer: A website section title, not a problem.
+- Interview Preparation (×1): not an answer: Not a problem name.
+- Interview Questions (×1): not an answer: Not a problem name.
+- Interview Questions 15+ min read (×1): not an answer: An article title fragment, not a problem.
+- Introduction 2 min read (×1): not an answer: An article title fragment, not a problem.
+- Introduction to Algorithms (×1): not an answer: A textbook, not a problem.
+- Introduction to Dynamic Programming (×1): not an answer: A general topic or tutorial, not a specific named problem.
+- Invariant imbedding (×1): not an answer: A solution technique for boundary value problems, not a named problem.
+- Iterators 10 min read (×1): not an answer: An article title fragment, not a problem.
+- L-BFGS (×1): not an answer: A quasi-Newton optimization algorithm, not a problem with a DP solution.
+- LALR (×1): not an answer: A parser type, not a problem.
+- LL (×1): not an answer: A parser class, not a problem.
+- LR (×1): not an answer: Not a named dynamic programming problem; it is an abbreviation with no clear referent here.
+- Learn how and when to remove this message (×1): not an answer: Wikipedia maintenance boilerplate, not a problem.
+- Leiserson (×1): not an answer: A person's surname (Charles Leiserson), not a problem.
+- Length of the Longest Substring without Repeating Characters (×1): not an answer: Standard solution is a sliding window with two pointers, not dynamic programming.
+- Linear and quadratic (×1): not an answer: Complexity classes, not a named problem.
+- List of algorithms (×1): not an answer: A Wikipedia index page, not a problem.
+- List of data structures (×1): not an answer: A Wikipedia index page, not a problem.
+- List of data structures List of algorithms (×1): not an answer: A merged pair of Wikipedia index page titles, not a problem.
+- Longest Palindromic Subsequence | DP-12 (×1): the model's name 'Longest Palindromic Subsequence' is already in the bank: A named optimization problem solved by a standard interval DP.
+- Longest alternating subsequence (×1): **to the Inbox** as Longest Alternating Subsequence (race): A named optimization problem with a standard DP solution.
+- Look-ahead (×1): not an answer: A general technique term, not a named problem.
+- Loops 4 min read (×1): not an answer: Article reading-time text, not a problem.
+- MATLAB code for the book (×1): not an answer: A phrase about companion code, not a problem.
+- ML and Data Science (×1): not an answer: A field name, not a problem.
+- MR (×1): not an answer: Unclear abbreviation with no named dynamic programming problem behind it.
+- Markov decision process (×1): **to the Inbox** as Markov Decision Process (race): A named optimization problem solved by value or policy iteration, which are dynamic programming methods.
+- Mathematics portal (×1): not an answer: A Wikipedia portal page, not a problem.
+- Matrix Chain Multiplication | DP-8 (×1): the model's name 'Matrix Chain Multiplication' is already in the bank: A classic named optimization problem with a standard interval DP solution.
+- Maximum Size Square Sub-matrix with All 1s (×1): **to the Inbox** as Maximum Size Square Sub-matrix with All 1s (race): A named optimization problem with a standard DP table solution.
+- Maximum Sum Increasing Subsequence | DP-14 (×1): the model's name 'Maximum Sum Increasing Subsequence' is already in the bank: A named optimization problem with a standard DP solution.
+- Maximum Sum Rectangle in a 2D Matrix | DP-27 (×1): **to the Inbox** as Maximum Sum Rectangle in a 2D Matrix (heisenbug): A named optimization problem whose standard solution builds on Kadane's DP idea across rows.
+- Memoization (×1): not an answer: A technique used in dynamic programming, not a named problem.
+- Metaheuristics (×1): not an answer: A family of search methods, not a named problem with a DP solution.
+- Min Cost Path | DP-6 (×1): **to the Inbox** as Minimum Cost Path (leak): A named optimization problem with a standard grid DP solution.
+- Minimum Insertions to Form a Palindrome | DP-28 (×1): **to the Inbox** as Minimum Insertions to Form a Palindrome (heisenbug): A named optimization problem solved by a standard interval DP.
+- Minimum Number of Jumps to Reach End (×1): **to the Inbox** as Minimum Number of Jumps to Reach End (leak): A named minimum-jumps optimization problem (Jump Game II) that has a standard DP solution.
+- Minimum spanning tree (×1): not an answer: Standard solutions are greedy (Kruskal, Prim), not dynamic programming.
+- Multithreading 5 min read (×1): not an answer: Not a DP problem; it is a article-title fragment.
+- Namespace 6 min read (×1): not an answer: Not a DP problem; it is a article-title fragment.
+- National (×1): not an answer: Not a computing problem at all.
+- Nelder–Mead method (×1): not an answer: A derivative-free simplex optimization method, not a dynamic programming problem.
+- No disk may be placed on top of a smaller disk (×1): not an answer: A rule of the Tower of Hanoi puzzle, not a named DP problem.
+- Non-convexity (×1): not an answer: A property of optimization landscapes, not a named DP problem.
+- OEIS (×1): not an answer: The Online Encyclopedia of Integer Sequences, a database, not a problem.
+- OOP Concepts 9 min read (×1): not an answer: Not a DP problem; it is an article-title fragment.
+- Only one disk may be moved at a time (×1): not an answer: A rule of the Tower of Hanoi puzzle, not a named DP problem.
+- Operator (×1): not an answer: A generic programming concept, not a DP problem.
+- Operator Shunting-yard (×1): not an answer: The shunting-yard algorithm parses expressions and is not a dynamic programming problem.
+- Operator-precedence grammar (×1): not an answer: A parsing grammar class, not a DP problem.
+- Operators 9 min read (×1): not an answer: Not a DP problem; it is an article-title fragment.
+- Optimal Binary Search Tree | DP-24 (×1): the model's name 'Optimal binary search tree' is already in the bank: A classic named optimization problem solved with interval dynamic programming.
+- Optimal stopping (×1): **to the Inbox** as Optimal stopping (race): A named class of optimization problems (e.g., the secretary problem) solved by backward-induction DP.
+- Optimal substructure (×1): not an answer: A property DP relies on, not a named problem.
+- Optimization (×1): not an answer: Too generic to be a named problem.
+- Overlapping subproblems (×1): not an answer: A property of problems that DP exploits, not a named problem.
+- PEG (×1): not an answer: Parsing expression grammar is a grammar formalism, not a DP problem.
+- Packrat parser (×1): not an answer: A memoizing parsing algorithm, not an optimization or counting problem.
+- Palindrome Partitioning | DP-17 (×1): the model's name 'Palindrome partitioning' is already in the bank: A named minimum-cut optimization problem with a standard DP solution.
+- Paradigms (×1): not an answer: A generic programming concept, not a DP problem.
+- Parallel metaheuristics (×1): not an answer: A family of parallel search methods, not a DP problem.
+- Parser generator (×1): not an answer: A category of tools, not a named optimization or counting problem.
+- Parser generator LALR (×1): not an answer: A parser-generator tool and parsing method, not a named optimization or counting problem.
+- Parsing algorithms (×1): not an answer: A broad category, not a specific named problem.
+- Partially observable Markov decision process (×1): **to the Inbox** as Partially observable Markov decision process (race): A named optimization model solved by dynamic programming over belief states (Bellman value iteration).
+- Placement 360 Course 2 min read (×1): not an answer: Not a recognized problem; looks like a website article title.
+- Pointers and References 3 min read (×1): not an answer: Not a recognized problem; looks like a website article title.
+- Polymorphism 3 min read (×1): not an answer: A programming concept, not a problem; looks like an article title.
+- Powell's dog leg method (×1): not an answer: A trust-region nonlinear optimization method, not a dynamic programming problem.
+- Precedence Simple (×1): not an answer: Not a recognized named problem.
+- Preparation Corner (×1): not an answer: Not a recognized named problem.
+- Prescott (×1): not an answer: A surname or place name, not a named problem.
+- Principal pivoting algorithm of Lemke (×1): not an answer: A linear complementarity method, not a dynamic programming problem.
+- Principle of Optimality (×1): not an answer: The underlying principle of dynamic programming, not a named problem.
+- Program for Fibonacci Numbers (×1): not an answer: Computing Fibonacci numbers is a sequence computation, not a named optimization or counting problem.
+- Programming Examples 4 min read (×1): not an answer: Not a recognized problem; looks like an article title.
+- Programming Languages (×1): not an answer: A broad category, not a problem.
+- Projective algorithm of Karmarkar (×1): not an answer: An interior-point linear programming method, not dynamic programming.
+- Push–relabel maximum flow (×1): not an answer: A network flow algorithm that does not use dynamic programming.
+- Quadratic knapsack problem (×1): not an answer: A named optimization problem, but it has no standard dynamic programming solution.
+- Quasi–Newton (×1): not an answer: A family of numerical optimization methods, not dynamic programming.
+- RAND (×1): not an answer: A random-number function or organization name, not a problem.
+- RNA structure prediction (×1): **to the Inbox** as RNA secondary structure prediction (race): A named optimization problem solved by dynamic programming (Nussinov and Zuker folding algorithms).
+- Ramsey–Cass–Koopmans model (×1): **to the Inbox** as Ramsey–Cass–Koopmans model (heisenbug): An optimal growth optimization problem standardly solved by dynamic programming via the Bellman equation.
+- Randomized (×1): not an answer: A generic adjective for algorithms, not a named problem.
+- Recursion (×1): not an answer: A programming technique, not a named problem.
+- Recursive ascent (×1): not an answer: Not a named optimization or counting problem with a DP solution.
+- Recursive descent (×1): not an answer: A parsing technique, not a DP problem.
+- Recursive descent Tail recursive (×1): not an answer: Not a named DP problem; it mixes parsing and recursion terms.
+- Recursive economics (×1): not an answer: Not a computing problem.
+- Reduced gradient (×1): not an answer: A continuous optimization method, not a DP problem.
+- Reinforcement learning (×1): not an answer: A broad learning paradigm, not a named DP problem.
+- Revised simplex algorithm (×1): not an answer: A linear programming method, not a DP solution.
+- Root-finding (×1): not an answer: A numerical analysis problem without a DP solution.
+- Ruzzo–Tompa algorithm (×1): not an answer: Unsure; it is a linear-time algorithm for maximal scoring subsequences, not a standard DP problem.
+- SPFA (×1): **to the Inbox** as SPFA (race): Queue-based variant of Bellman-Ford, which solves shortest paths with dynamic programming.
+- Scannerless parsing (×1): not an answer: A parsing technique, not a DP problem.
+- Sequential quadratic programming (×1): not an answer: A nonlinear optimization method, not a DP problem.
+- Shift-reduce (×1): not an answer: A parsing technique, not a DP problem.
+- Shunting-yard (×1): not an answer: An expression-parsing algorithm, not a DP problem.
+- Simplex algorithm of Dantzig (×1): not an answer: A linear programming method, not a DP solution.
+- Simulated annealing (×1): not an answer: A stochastic search metaheuristic, not a DP problem.
+- Software (×1): not an answer: Too generic; not a named problem.
+- Software and Tools (×1): not an answer: Not a named problem.
+- Spiral optimization algorithm (×1): not an answer: A metaheuristic, not a DP problem.
+- Statistical (×1): not an answer: Too generic; not a named problem.
+- Stochastic dynamic programming (×1): not an answer: A DP technique or framework rather than a named problem.
+- Stochastic programming (×1): not an answer: An optimization paradigm, not a DP problem.
+- Streaming (×1): not an answer: Too generic; not a named problem.
+- Struct Union Enum 3 min read (×1): not an answer: Not a problem; looks like pasted article text.
+- Subgradient method (×1): not an answer: A convex optimization method, not a DP problem.
+- Successive linear programming (×1): not an answer: A nonlinear optimization method, not a named problem with a standard DP solution.
+- Successive parabolic interpolation (×1): not an answer: A line-search or minimization method, not a dynamic programming problem.
+- Symmetric rank-one (×1): not an answer: A quasi-Newton update formula, not a DP problem.
+- Systems science portal (×1): not an answer: Not a computing problem.
+- Tabled logic programming (×1): not an answer: A memoization technique for Prolog-style evaluation, not a named optimization or counting problem.
+- Templates in C++ 6 min read (×1): not an answer: A C++ language feature with a reading-time suffix, not a problem.
+- This list may not reflect recent changes (×1): not an answer: A sentence, not a problem name.
+- Top-down (×1): not an answer: A general approach, not a named problem.
+- Top-down approach (×1): not an answer: A general approach, not a named problem.
+- Topological sorting (×1): not an answer: A named graph problem, but it is solved by DFS or Kahn's algorithm rather than a standard DP solution.
+- Trending Technologies (×1): not an answer: Not a computing problem.
+- Truncated Newton (×1): not an answer: A numerical optimization method, not a DP problem.
+- Unconstrained nonlinear (×1): not an answer: An incomplete category phrase, not a named problem.
+- Value function (×1): not an answer: A concept used in DP, not a named problem.
+- Variables 3 min read (×1): not an answer: A programming concept with a reading-time suffix, not a problem.
+- Viscosity solution (×1): not an answer: A PDE solution concept, not a DP problem.
+- Wolfe conditions (×1): not an answer: Line-search acceptance criteria, not a DP problem.
+- Wolfram Language (×1): not an answer: A programming language, not a problem.
+- Word Wrap Problem | DP-19 (×1): the model's name 'Word Wrap Problem' is already in the bank: A named text-layout optimization problem with a standard DP solution (minimum raggedness).
+- aerospace engineering (×1): not an answer: A field of study, not a problem.
+- algorithmic paradigm (×1): not an answer: A general category, not a named problem.
+- algorithmic paradigms (×1): not an answer: A general category, not a named problem.
+- backward induction (×1): not an answer: A DP solution technique, not a named optimization or counting problem.
+- computational biology (×1): not an answer: A field of study, not a problem.
+- cost-to-go function (×1): not an answer: A DP concept, not a named problem.
+- divide and conquer (×1): not an answer: It is a design paradigm, not a named optimization or counting problem.
+- functional equation (×1): not an answer: It is a general mathematical concept, not a named optimization or counting problem.
+- improve this section (×1): not an answer: This is not a computing problem name.
+- intertemporal choice (×1): not an answer: It is an economics concept, not a named optimization problem with a standard DP solution.
+- linear programming (×1): not an answer: It is a named optimization problem, but standard solvers use simplex or interior-point methods, not DP.
+- mathematical game (×1): not an answer: This is a general category, not a named optimization or counting problem.
+- new and delete Operators 7 min read (×1): not an answer: This is a C++ topic title with a reading-time suffix, not a DP problem.
+- numerical techniques (×1): not an answer: This is a broad field, not a named optimization or counting problem.
+- optimal substructure (×1): not an answer: It is a property that DP problems have, not a problem itself.
+- overlapping subproblems (×1): not an answer: It is a property that DP problems have, not a problem itself.
+- production function (×1): not an answer: It is an economics concept, not a named optimization problem with a standard DP solution.
+- programming languages (×1): not an answer: This is a broad topic, not a named optimization or counting problem.
+- protein–DNA binding (×1): not an answer: It is a biological process, not a computing optimization or counting problem.
+- shortest path problem (×1): **to the Inbox** as Shortest path problem (npe): A named optimization problem; Bellman-Ford and Floyd–Warshall solve it with dynamic programming.
+- social welfare function (×1): not an answer: It is an economics concept, not a named optimization problem with a standard DP solution.
+- systems analysis (×1): not an answer: This is a broad discipline, not a named optimization or counting problem.
+- transcription factor (×1): not an answer: It is a biological molecule, not a computing optimization or counting problem.

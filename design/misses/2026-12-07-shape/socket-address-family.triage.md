@@ -1,0 +1,146 @@
+# Missed-guess triage: socket-address-family.md (2026-12-07)
+
+## socket-address-family · Name a socket address family
+
+- / include (×1): not an answer: Looks like a URL path fragment from page navigation, not an AF_ constant.
+- / linux (×1): not an answer: Looks like a URL path fragment, not an AF_ constant.
+- / sys (×1): not an answer: Looks like a URL path fragment, not an AF_ constant.
+- ATM on Linux HOWTO (×1): not an answer: A document title, not a socket address family.
+- About (×1): not an answer: Website navigation text, not a socket address family.
+- About Manpages (×1): not an answer: Website navigation text, not a socket address family.
+- Actions (×1): not an answer: Website navigation text, not a socket address family.
+- Actions CI/CD and automation (×1): not an answer: Marketing page text, not a socket address family.
+- All Features (×1): not an answer: Website navigation text, not a socket address family.
+- An Introduction to Bluetooth Programming by Albert Huang (×1): not an answer: A tutorial title, not an AF_ constant.
+- Blame (×1): not an answer: Website navigation text, not a socket address family.
+- Blog (×1): not an answer: Website navigation text, not a socket address family.
+- Bluetooth Management API overview (×1): not an answer: A documentation page title, not an AF_ constant.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: Marketing page text, not a socket address family.
+- Build Build with Copilot (×1): not an answer: Marketing page text, not a socket address family.
+- Build with Copilot (×1): not an answer: Marketing page text, not a socket address family.
+- Business insights (×1): not an answer: Website navigation text, not a socket address family.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a socket address family.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a socket address family.
+- COLOPHON (×1): not an answer: A man page section heading, not a socket address family.
+- Certifications (×1): not an answer: Website navigation text, not a socket address family.
+- Changelog (×1): not an answer: Website navigation text, not a socket address family.
+- Code (×1): not an answer: Website navigation text, not a socket address family.
+- Code Quality Quality analysis (×1): not an answer: Marketing page text, not a socket address family.
+- Code Security Vulnerability detection and remediation (×1): not an answer: Marketing page text, not a socket address family.
+- Codespaces Cloud development environments (×1): not an answer: Page text, not a socket address family.
+- Community (×1): not an answer: Page text, not a socket address family.
+- Community Forum (×1): not an answer: Page text, not a socket address family.
+- Company About (×1): not an answer: Page text, not a socket address family.
+- Contact (×1): not an answer: Page text, not a socket address family.
+- Converted to HTML: (×1): not an answer: Page text, not a socket address family.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Page text, not a socket address family.
+- Customer Stories (×1): not an answer: Page text, not a socket address family.
+- Customer support (×1): not an answer: Page text, not a socket address family.
+- Customize Copilot (×1): not an answer: Page text, not a socket address family.
+- DESCRIPTION (×1): not an answer: A man page section heading, not a socket address family.
+- Developer articles (×1): not an answer: Page text, not a socket address family.
+- Developers Learn Documentation (×1): not an answer: Page text, not a socket address family.
+- Do not share my personal information (×1): not an answer: Page text, not a socket address family.
+- Docs (×1): not an answer: Page text, not a socket address family.
+- Documentation (×1): not an answer: Page text, not a socket address family.
+- Econet documentation (×1): not an answer: Page link text; the trailing word makes it not a clean name, though it resembles AF_ECONET.
+- English (×1): not an answer: Page text, not a socket address family.
+- Enterprises (×1): not an answer: Page text, not a socket address family.
+- Evaluate GitHub Why GitHub (×1): not an answer: Page text, not a socket address family.
+- Events & webinars (×1): not an answer: Page text, not a socket address family.
+- Explore Trending repos (×1): not an answer: Page text, not a socket address family.
+- Financial services (×1): not an answer: Page text, not a socket address family.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Page text, not a socket address family.
+- GitHub Repository hosting (×1): not an answer: Page text, not a socket address family.
+- GitHub Sponsors (×1): not an answer: A GitHub web page label, not an AF_ socket domain constant.
+- GitHub Status (×1): not an answer: A GitHub website page, not an AF_ socket domain constant.
+- Government (×1): not an answer: A generic word or website section, not an AF_ socket domain constant.
+- Healthcare (×1): not an answer: A generic word or website section, not an AF_ socket domain constant.
+- IUCV protocol overview (×1): not an answer: A documentation page title; AF_IUCV is the real constant, but this guess is not its name.
+- Insights (×1): not an answer: A generic website navigation label, not an AF_ socket domain constant.
+- Integrations (×1): not an answer: A generic website navigation label, not an AF_ socket domain constant.
+- Linux Amateur Radio AX.25 HOWTO (×1): not an answer: A documentation page title; AF_AX25 is the real constant, but this guess is not its name.
+- Linux/UNIX system programming training (×1): not an answer: A training course advertisement, not an AF_ socket domain constant.
+- MANPAGES Skip Quicknav Index (×1): not an answer: Website navigation text from a manpages site, not an AF_ socket domain constant.
+- Manage cookies (×1): not an answer: A cookie consent interface label, not an AF_ socket domain constant.
+- Manufacturing (×1): not an answer: A generic word or website section, not an AF_ socket domain constant.
+- Michael Kerrisk (×1): not an answer: A person's name (author of the man-pages), not an AF_ socket domain constant.
+- NAME (×1): not an answer: A manpage section heading, not an AF_ socket domain constant.
+- NAME | SYNOPSIS | DESCRIPTION | SEE ALSO | COLOPHON (×1): not an answer: A list of manpage section headings, not an AF_ socket domain constant.
+- Nonprofits (×1): not an answer: A generic word or website section, not an AF_ socket domain constant.
+- Partners (×1): not an answer: A generic word or website section, not an AF_ socket domain constant.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Marketing text from a support page, not an AF_ socket domain constant.
+- Pricing (×1): not an answer: A generic website navigation label, not an AF_ socket domain constant.
+- Privacy (×1): not an answer: A generic website link label, not an AF_ socket domain constant.
+- Projects (×1): not an answer: A generic website navigation label, not an AF_ socket domain constant.
+- Pull requests 269 (×1): not an answer: A GitHub navigation label with a count, not an AF_ socket domain constant.
+- RFC 2367 PF_KEY Key Management API (×1): not an answer: An RFC document title; PF_KEY is a real domain constant, but this guess names the document, not the constant.
+- Raw (×1): not an answer: SOCK_RAW is a socket type, not an AF_ socket domain constant.
+- Reload (×1): not an answer: A browser or page control label, not an AF_ socket domain constant.
+- Resource center (×1): not an answer: Website navigation text, not an AF_ socket family constant.
+- Resources Learn & Connect Documentation (×1): not an answer: Website navigation text, not an AF_ socket family constant.
+- SMC-D Reference Information (×1): not an answer: Documentation heading; AF_SMC is the socket family, not this text.
+- SYNOPSIS (×1): not an answer: Man page section heading, not an AF_ constant.
+- Scroll to navigation (×1): not an answer: Website UI text, not an AF_ constant.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Marketing page text, not an AF_ constant.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Marketing page text, not an AF_ constant.
+- Security (×1): not an answer: Generic word, not an AF_ socket family constant.
+- Security and quality (×1): not an answer: Website text, not an AF_ socket family constant.
+- See all industries (×1): not an answer: Website navigation text, not an AF_ constant.
+- Service Information (×1): not an answer: Generic phrase, not an AF_ socket family constant.
+- Sign up (×1): not an answer: Website UI text, not an AF_ constant.
+- Skip Quicknav (×1): not an answer: Website UI text, not an AF_ constant.
+- Skip to content (×1): not an answer: Website UI text, not an AF_ constant.
+- Small and medium teams (×1): not an answer: Website marketing text, not an AF_ constant.
+- Source file: (×1): not an answer: Page metadata label, not an AF_ constant.
+- Source last updated: (×1): not an answer: Page metadata label, not an AF_ constant.
+- Startups (×1): not an answer: Website text, not an AF_ constant.
+- Status (×1): not an answer: Generic word, not an AF_ socket family constant.
+- Support Customer support (×1): not an answer: Website text, not an AF_ constant.
+- TIPC Programmer's Guide (×1): not an answer: Document title; AF_TIPC is the socket family, not this guide.
+- Terms (×1): not an answer: Website link text, not an AF_ constant.
+- The Linux Programming Interface (×1): not an answer: Book title, not an AF_ socket family constant.
+- The Packet Radio Protocols and Linux (×1): not an answer: Document title, not an AF_ socket family constant.
+- Training (×1): not an answer: Website text, not an AF_ constant.
+- Trending repos (×1): not an answer: A GitHub page feature, not an AF_ socket domain constant.
+- Trust Center (×1): not an answer: A website section name, not a socket address family.
+- Why GitHub (×1): not an answer: A GitHub marketing page title, not a socket address family.
+- address_families (×1): not an answer: A generic phrase, not a defined AF_ constant.
+- freebsd (×1): not an answer: An operating system name, not a socket domain constant.
+- freebsd-src (×1): not an answer: A source repository name, not a socket address family.
+- http://tipc.io/programming.html (×1): not an answer: A URL to documentation, not a socket address family.
+- http://tipc.io/protocol.html (×1): not an answer: A URL to documentation, not a socket address family.
+- http://www.8bs.com/othrdnld/manuals/econet.shtml (×1): not an answer: A URL to a manual page, not a socket address family.
+- http://www.misdn.eu/wiki/Main_Page/ (×1): not an answer: A wiki URL, not a socket address family.
+- https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/ (×1): not an answer: A mirror URL, not a socket address family.
+- https://tools.ietf.org/html/rfc2367 (×1): not an answer: An RFC URL, not a socket address family.
+- https://tools.ietf.org/html/rfc7609 (×1): not an answer: An RFC URL, not a socket address family.
+- https://wiki.linuxfoundation.org/networking/llc (×1): not an answer: A wiki URL, not a socket address family.
+- https://www.kernel.org/doc/man-pages/ (×1): not an answer: A documentation URL, not a socket address family.
+- https://www.tldp.org/HOWTO/AX25-HOWTO/x2107.html (×1): not an answer: A HOWTO URL, not a socket address family.
+- https://www.tldp.org/HOWTO/AX25-HOWTO/x61.html (×1): not an answer: A HOWTO URL, not a socket address family.
+- https://www.tldp.org/HOWTO/text/ATM-Linux-HOWTO (×1): not an answer: A HOWTO URL, not a socket address family.
+- include (×1): not an answer: A C header directive keyword, not a socket address family.
+- jambit GmbH (×1): not an answer: A company name, not a socket address family.
+- language-indep link (×1): not an answer: A documentation link label, not a socket address family.
+- linux (×1): not an answer: An operating system name, not a socket domain constant.
+- mISDN wiki (×1): not an answer: A wiki reference, not a socket address family.
+- man-pages (×1): not an answer: A documentation project name, not a socket address family.
+- man7.org (×1): not an answer: A website domain, not a socket address family.
+- man7.org > Linux > man-pages (×1): not an answer: A documentation site path, not an AF_ constant.
+- manpages (×1): not an answer: A package or documentation name, not an AF_ constant.
+- manpages 6.9.1-1 (×1): not an answer: A package version string, not an AF_ constant.
+- openbsd (×1): not an answer: An operating system name, not an AF_ constant.
+- package tracker (×1): not an answer: A generic term for a software tool, not an AF_ constant.
+- protocol description (×1): not an answer: Descriptive text, not an AF_ constant.
+- raw man page (×1): not an answer: Documentation page text, not an AF_ constant.
+- rtnetlink (×1): not an answer: A netlink routing protocol that runs over AF_NETLINK, not itself an AF_ constant.
+- some historical notes (×1): not an answer: Free text, not an AF_ constant.
+- src (×1): not an answer: A directory name, not an AF_ constant.
+- sys (×1): not an answer: A directory name (for example /usr/include/sys), not an AF_ constant.
+- systemd.exec (×1): not an answer: A systemd man page name, not an AF_ constant.
+- testing 6.20-2 (×1): not an answer: A package version string, not an AF_ constant.
+- torvalds (×1): not an answer: A surname, not an AF_ constant.
+- trixie 6.9.1-1 (×1): not an answer: A distribution release and version string, not an AF_ constant.
+- unstable (×1): not an answer: A Debian suite name, not an AF_ constant.
+- unstable 6.20-2 (×1): not an answer: A package suite and version string, not an AF_ constant.

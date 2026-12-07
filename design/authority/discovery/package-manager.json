@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_software_package_management_systems",
+   "why": "Wikipedia's 'List of' page for package managers. It groups them by package format (binary, source, hybrid) and then by OS family, and also includes application-level and language package managers."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Package_management_systems",
+   "why": "Wikipedia category of package-manager articles, with 7 subcategories (for example, free package management systems and Linux package management systems). Good for catching entries the list page misses."
+  },
+  {
+   "url": "https://github.com/nilsding/awesome-package-management",
+   "why": "Curated awesome-list of package managers grouped by programming language and operating system. Last updated around late 2023."
+  },
+  {
+   "url": "https://github.com/damon-kwok/awesome-package-manager",
+   "why": "Larger awesome-list with a table of package managers by language. Last pushed May 2025."
+  },
+  {
+   "url": "https://github.com/librariesio/package-managers",
+   "why": "Archived Libraries.io repository with metadata on the package managers and registries it supported (npm, Maven, PyPI, RubyGems, Cargo and others). Machine-readable."
+  },
+  {
+   "url": "https://packages.ecosyste.ms/registries",
+   "why": "Maintained index of more than 80 package registries and ecosystems tracked by ecosyste.ms, covering language and system packages (Debian, Helm and others), with an API. This URL was inferred from the site's registry paths, not seen in search results."
+  }
+ ]
+}

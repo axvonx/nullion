@@ -1,0 +1,14 @@
+# Authority discovery: computer-port (Name a computer port or connector)
+
+Pages found by web search, fetched and parsed here. head = how many of the bank's head answers the page names (a list of this category names most of them); bank = all answers it names; new = its list items the bank lacks.
+
+- ★ candidate https://en.wikipedia.org/wiki/List_of_video_connectors: head 37/60, bank 41/113, 273 list items. Wikipedia 'List of' page for physical video and RF connectors (VGA/DE-15, DVI, HDMI types A/C/D, DisplayPort, SCART, BNC and others).
+  - new to the bank (examples): CoaXPress, Advent Vega, Dell Streak, Boeing Black, Binding post, Euroblock, DIN Mini-DIN, Speaker spring terminal, D-sub, S/PDIF, Component RGB, Component YPbPr, Composite video, OpenLDI, DVI Mini-DVI, UDI, VGA Mini-VGA, Belling-Lee, GPMI, HDBaseT
+- ★ candidate https://en.wikipedia.org/wiki/D-subminiature: head 36/60, bank 45/113, 328 list items. Lists the D-sub family by shell and pin count (DA-15, DB-25, DC-37, DD-50, DE-9, DE-15 and others) and their computer uses.
+  - new to the bank (examples): Binding post, Euroblock, DIN Mini-DIN, Speaker spring terminal, D-sub, S/PDIF, Component RGB, Component YPbPr, Composite video, OpenLDI, DVI Mini-DVI, UDI, VGA Mini-VGA, Belling-Lee, GPMI, HDBaseT, DisplayPort mDP, Minijack, P&D, PDMI
+- ★ candidate https://en.wikipedia.org/wiki/Computer_port_(hardware): head 35/60, bank 23/113, 172 list items. Main Wikipedia article on computer ports. It gives an overview of port and connector types and links to their articles.
+  - new to the bank (examples): Green, Blue or magenta, Amber, Pastel pink, Pastel green, DVI port, Cable, DisplayPort cable, Shown on a hard-drive dock, PS/2 connector, Color codes, VGA port, SCSI, SCSI ports, SCSI cables, USB Ports, USB Cables, Audio and video connector, Bus, TVicHW32
+- ★ candidate https://www.techspot.com/guides/2122-sockets-and-ports/: head 30/60, bank 20/113, 151 list items. Long guide to PC sockets and ports, covering modern and legacy connectors such as USB types, Thunderbolt, DisplayPort, eSATA and audio jacks.
+  - new to the bank (examples): Trending AI, Jensen Huang, Decompilation, Must Reads, Explainers, Legends of Tech, Hardware, Software, CPU, Graphics, Monitors, PC Buying Guide, Benchmarks, Popular Apps, DOTW, Minecraft, PS3 Firmware, Best GPUs, Best Monitors, Best Phones
+- · https://en.wikipedia.org/wiki/Category:Computer_connectors: head 27/60, bank 31/113, 63 list items. Wikipedia category with about 52 articles on computer connectors and ports (USB, DE-9, PS/2, AUI and others). This is the most complete list of members.
+- · https://www.cs.uaf.edu/~olawlor/ref/pc_ports/index.html: head 10/60, bank 8/113, 9 list items. University of Alaska Fairbanks page that catalogues PC ports, past and present, with a photo of each.

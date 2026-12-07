@@ -1,0 +1,468 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## mobile-operating-system · Name a smartphone or mobile operating system
+- #debian-arm · ×1
+- #debian-mobile · ×1
+- ? BenediktWildenhain · ×1
+- ? MatíasTeplitzky · ×1
+- ? kgoetz · ×1
+- Alternative routes in maps · ×1
+- Always visible scrollbar · ×1
+- Amazon released Fire OS 6 to supported Fire HD devices · ×1
+- Android 6.0 "Marshmallow · ×1
+- Android Builders Summit · ×1
+- Android-on-FreeRunner · ×1
+- Android_%28operating_system%29 · ×1
+- Apple Push Notification Service · ×1
+- Apple Watch Series 1 and 2 · ×1
+- August Google posts the Fuchsia source code on GitHub · ×1
+- August Google releases Android 8.0 "Oreo · ×1
+- August Google releases Android 9.0 "Pie · ×1
+- August Huawei officially announces HarmonyOS · ×1
+- Autoexpanding text replacements · ×1
+- B2G OS · ×1
+- BQ Aquaris E5 HD Ubuntu Edition · ×1
+- Being upstreamed · ×1
+- Binary Runtime Environment for Wireless · ×1
+- BlackBerry includes all versions · ×1
+- BlackBerry releases BlackBerry 10 version 10.3.3 · ×1
+- Browser can use its own engine · ×1
+- Browser force enable zoom · ×1
+- Browser keeps windows open on shutdown or crash · ×1
+- Browser keeps windows open when cleaning cookies · ×1
+- Browser open PDFs without storing · ×1
+- Browser private browsing mode · ×1
+- Browser save audio/video · ×1
+- Browser search engine options · ×1
+- Browser text reflow [ 135 ] · ×1
+- Browser–email save images · ×1
+- Built-in system-wide dictionary · ×1
+- Camera exposure metering from specified point · ×1
+- Camera focus at specified point · ×1
+- CategoryHardware · ×1
+- Check completeness of transclusions · ×1
+- Cherry Mobile release Cherry OS based on Android · ×1
+- Chromium for Debian · ×1
+- Chroot on Android · ×1
+- Common APIs for smartphones · ×1
+- Comparison of Android-based Operating Systems · ×1
+- Comparison of Firefox OS devices · ×1
+- Comparison of mobile operating systems · ×1
+- Comparison of open-source mobile phones · ×1
+- Comparison of satellite navigation software · ×1
+- Core apps missing search · ×1
+- Cosmo Communicator · ×1
+- Cost to develop for the mobile OS · ×1
+- Cost to publish app to official store · ×1
+- Creative Commons Attribution-ShareAlike 4.0 International · ×1
+- Current version release dates · ×1
+- Custom home and lock screen wallpaper · ×1
+- Custom vibrate alert patterns · ×1
+- DRI for the Freerunner · ×1
+- DebConf22 sprint · ×1
+- Debian Android tools team · ×1
+- Debian Free Software Guidelines · ×1
+- Debian Squeeze dual-booting with Maemo 5 · ×1
+- Debian on a smart phone · ×1
+- Debian on mobile devices · ×1
+- Debian privacy policy · ×1
+- DebianOnMobile team · ×1
+- Default web browser/engine · ×1
+- Desktop interactive widgets · ×1
+- Device independent system updates · ×1
+- Direct file transfer over Bluetooth · ×1
+- Direct file transfer over NFC · ×1
+- Direct file transfer over Wi-Fi Direct · ×1
+- Dismiss repeating alarm clock before trigger · ×1
+- Document-centric multitasking · ×1
+- DragonBox Pyra Mobile Edition · ×1
+- ECS G10IL · ×1
+- EMUI 9.0 · ×1
+- EO Personal Communicator · ×1
+- Electromagnetic hypersensitivity · ×1
+- Email sync protocols supported · ×1
+- Embedded Linux Conference Europe · ×1
+- End-to-end encrypted push notifications · ×1
+- External storage encryption · ×1
+- February Microsoft releases Windows Phone 8.1 · ×1
+- File manager write access to external storage · ×1
+- Fine grained storage usage · ×1
+- Firefox OS/Boot to Gecko · ×1
+- Fixed-priority preemptive · ×1
+- Free Software Foundation · ×1
+- Free and open-source software portal · ×1
+- Freeing my tablet · ×1
+- Further information · ×1
+- GNU General Public License · ×1
+- GNU on Smartphones · ×1
+- Galaxy Note 10.1 · ×1
+- General protection fault · ×1
+- Gentoo on Android · ×1
+- Golden Delicious Letux 2804 · ×1
+- Golden Delicious Pyra Phone · ×1
+- Google Chrome for Android · ×1
+- Google releases Android "9" as a developer preview · ×1
+- Google releases Android 10 · ×1
+- Google releases Android 6.0 "Marshmallow · ×1
+- Google releases Android 7.0 "Nougat" . [ 114 ] · ×1
+- Google releases Android KitKat 4.4 · ×1
+- HarmonyOS HarmonyOS NEXT · ×1
+- History of tablet computers · ×1
+- How to run Debian or Ubuntu GNU/Linux on your Android · ×1
+- Huawei releases EMUI 9.0 · ×1
+- Huawei/Honor Band Operating System · ×1
+- Hybris/libhybris · ×1
+- Inter-process communication · ×1
+- Interchangeable external memory cards · ×1
+- Is there hope for Linux on Smartphones? · ×1
+- Jonathan Michalon · ×1
+- KDE Plasma Mobile · ×1
+- Keyboard cursor controller · ×1
+- Keyboard next word prediction · ×1
+- Latest GTK3 work · ×1
+- Learn how and when to remove this message · ×1
+- Legality of recording by civilians · ×1
+- Linux Embedded Conference · ×1
+- Linux for mobile devices · ×1
+- Linux mainlining · ×1
+- List of custom Android distributions · ×1
+- List of open-source hardware projects · ×1
+- List of open-source mobile phones · ×1
+- List_of_open_source_Android_applications · ×1
+- MPL 2.0 · ×1
+- Maemo 5 · ×1
+- Maemo CSSU repositories · ×1
+- Mainline board file · ×1
+- Major web browsers available [ 110 ] · ×1
+- May Huawei release LiteOS version 2.1 · ×1
+- Media player audio scrubbing · ×1
+- Media player double speed playing · ×1
+- Media player fine scrubbing · ×1
+- Media player on-device playlist creation · ×1
+- Media player video scrubbing · ×1
+- MeeGo 1.2 Harmattan · ×1
+- Meizu MX4 Ubuntu Edition · ×1
+- Meizu PRO 5 Ubuntu Edition · ×1
+- Mental health from overuse · ×1
+- Metropolitan Area Network Darmstadt · ×1
+- MichaelDorrington · ×1
+- Mobile app distributions · ×1
+- Mobile operating systems · ×1
+- Mobile specific software · ×1
+- More links in the devices and installers sections · ×1
+- More on the ChrootOnAndroid page · ×1
+- Moto X · ×1
+- Motorola Droid 4 XT894 · ×1
+- Motorola Razr Ultra [ 22 ] · ×1
+- Move apps to external storage · ×1
+- Multilevel feedback queue · ×1
+- Multimedia Messaging Service · ×1
+- Multiple mobile phones per contact · ×1
+- Multitasking Cooperative · ×1
+- My phone runs Debian · ×1
+- N9 Kernel update project · ×1
+- Needs upstreaming · ×1
+- Network operating system · ×1
+- Nexus 4 · ×1
+- Nexus S · ×1
+- Nintendo 3DS system software · ×1
+- Nintendo DSi system software · ×1
+- Nintendo Switch system software · ×1
+- Nintendo system software · ×1
+- Nokia N800 / N810 · ×1
+- Non-English languages support · ×1
+- Non-English voice recognition · ×1
+- Non-carrier-based integrated messaging · ×1
+- Non-discriminatory stores · ×1
+- Non-intrusive incoming calls · ×1
+- Non-intrusive notifications · ×1
+- Notification view widgets · ×1
+- November Tizen releases Tizen 3.0 · ×1
+- OS X · ×1
+- Obsolete / Unclassed · ×1
+- Offline voice recognition · ×1
+- On device picture categorization · ×1
+- On device picture description and search · ×1
+- Open-source mobile phones · ×1
+- OpenPVRSGX Linux Driver Group · ×1
+- Openmoko FreeRunner · ×1
+- Openmoko Neo 1973 · ×1
+- Openmoko Neo FreeRunner · ×1
+- Optical character recognition · ×1
+- Optical character recognition input method · ×1
+- PEN/GEOS 3.0 · ×1
+- PRISM surveillance program · ×1
+- Per-app background execution · ×1
+- Per-app microphone access · ×1
+- Per-app network data usage auditing · ×1
+- Per-app shared files access · ×1
+- Per-app user data access · ×1
+- Phantom vibration syndrome · ×1
+- Phone number links to dialer · ×1
+- Photo/video import from memory cards · ×1
+- PlayStation Portable system software · ×1
+- PlayStation Vita system software · ×1
+- Preboot Execution Environment · ×1
+- Privacy of synchronization [ 385 ] · ×1
+- Project Sandcastle · ×1
+- Real-time operating system · ×1
+- Related ML thread · ×1
+- Remote device location tracking · ×1
+- Remote device locking and/or data wipe · ×1
+- Replicant guide to rooting Android devices · ×1
+- Roku Digital Video Player · ×1
+- Sailfish OS Hardware Adaptation Development Kit · ×1
+- Samsung Galaxy Note 10.1 · ×1
+- Samsung Galaxy S · ×1
+- Samsung Galaxy S3 / Note II · ×1
+- Samsung Galaxy S5 · ×1
+- Samsung Galaxy S8+ · ×1
+- Samsung eMMC unlock · ×1
+- Search all fields of internal objects · ×1
+- Search multiple internal apps at once · ×1
+- See also the devices section and the exploits · ×1
+- See the MobileApps page · ×1
+- Separate volume for ringtone and media · ×1
+- Shell Command-line interface · ×1
+- Shiftphone Shift 6mq · ×1
+- Show remembered Wi-Fi connections · ×1
+- Smartphone operating systems · ×1
+- Software Freedom Conservancy · ×1
+- Sony Ericsson Java Platform · ×1
+- Subpages of this template · ×1
+- Supported CPU architecture · ×1
+- Sync to cloud communication encryption · ×1
+- System wide base text size · ×1
+- TCL Wearable Real Time Operating System · ×1
+- Tablet operating systems · ×1
+- Telecommunication · ×1
+- Telecommunication portal · ×1
+- Telecommunication portal Telephones portal Category · ×1
+- Template:Navbox documentation · ×1
+- Template:Navbox/doc · ×1
+- The current state of Debian on smartphones · ×1
+- The people who work on various distributions · ×1
+- Third party input methods · ×1
+- This list may not reflect recent changes · ×1
+- Towards a bright future with Mobian? · ×1
+- Transclusion maintenance · ×1
+- USA use restrictions while driving · ×1
+- Ubuntu 16.04 LTS "Xenial Xerus · ×1
+- Underlining spell checker · ×1
+- Update Your Mobile Operating System · ×1
+- Usage share of operating systems · ×1
+- User features comparison · ×1
+- User space and kernel space · ×1
+- Version 1803 "April 2018 Update · ×1
+- Version 1809 "October 2018 Update · ×1
+- WPA PEAP · ×1
+- While-in-use permissions · ×1
+- Windows 10 Mobile version history · ×1
+- Windows XP Tablet PC Edition · ×1
+- Wired digital audio output · ×1
+- Wireless Application Protocol · ×1
+- Wireless anti-tracking [ 390 ] · ×1
+- Wireless video/audio streaming to set top boxes/TVs/speakers · ×1
+- XDA Developers forum · ×1
+- XHTML-MP · ×1
+- Xiaomi Mi Band Operating System · ×1
+- Zero knowledge encryption [ 374 ] · ×1
+- address book · ×1
+- adoption · ×1
+- advertising · ×1
+- agenda · ×1
+- airplane mode · ×1
+- alarm clock · ×1
+- android-rooting-tools · ×1
+- android-tools-devel · ×1
+- app store · ×1
+- application framework · ×1
+- applications · ×1
+- arm-sdk · ×1
+- autotools · ×1
+- baseband · ×1
+- baseband chip · ×1
+- baseband processor · ×1
+- being upstreamed · ×1
+- brute-force attacks · ×1
+- bugs · ×1
+- bzr · ×1
+- campaigns · ×1
+- categories · ×1
+- cedarus · ×1
+- changing this notice to be more specific · ×1
+- citation needed · ×1
+- clarification needed · ×1
+- clipboard · ×1
+- closed-source · ×1
+- cmake · ×1
+- compiled · ×1
+- config · ×1
+- contactless · ×1
+- copyleft · ×1
+- custom skins · ×1
+- debian-arm · ×1
+- debian-cd · ×1
+- debian-devel · ×1
+- debian-embedded · ×1
+- debian-kernel · ×1
+- debian-mobile mailing list · ×1
+- desktop computer · ×1
+- desktop computers · ×1
+- devices · ×1
+- dfu-util · ×1
+- disambiguation page · ×1
+- disclosures · ×1
+- distributions · ×1
+- documentation · ×1
+- donating · ×1
+- e-readers · ×1
+- embedded Linux events · ×1
+- embedded systems · ×1
+- encryption · ×1
+- existing FLOSS user experiences · ×1
+- exploits · ×1
+- fbkeyboard · ×1
+- feature phones · ×1
+- firmware · ×1
+- firmwares_nonfree · ×1
+- first generation · ×1
+- fork · ×1
+- forked · ×1
+- formatted · ×1
+- frameworks · ×1
+- free and open-source · ×1
+- free and open-source software · ×1
+- free software · ×1
+- freedreno · ×1
+- further explanation needed · ×1
+- gaming computer · ×1
+- general purpose computers · ×1
+- glshim · ×1
+- gpl-violations.org · ×1
+- graphical user interface · ×1
+- grate-driver · ×1
+- gta01/gta02 · ×1
+- handheld · ×1
+- hardware · ×1
+- heavy use of proprietary components · ×1
+- hezukame@gmail.com · ×1
+- http://forum.xda-developers.com/showthread.php?t=890460 · ×1
+- http://news.ycombinator.com/item?id=2348907 · ×1
+- http://rzr.online.fr/q/mobile · ×1
+- http://talk.maemo.org/showthread.php?p=961128#post961128 · ×1
+- http://wiki.debian.org/ · ×1
+- http://wiki.debian.org/DebianOnHandhelds · ×1
+- http://wiki.debian.org/Handheld · ×1
+- http://wiki.debian.org/Hardware · ×1
+- http://www.cyanogenmod.com/ · ×1
+- https://code.google.com/p/android/issues/detail?id=3732 · ×1
+- https://garage.maemo.org/projects/moebian · ×1
+- https://github.com/etnaviv · ×1
+- https://programm.froscon.org/2023/events/2950.html · ×1
+- https://wiki.ubuntu.com/MobileTeam · ×1
+- improve this article · ×1
+- imx_usb_loader · ×1
+- input methods · ×1
+- installers · ×1
+- ipwndfu · ×1
+- jailbreaking · ×1
+- kernel and core · ×1
+- kexecboot · ×1
+- kill switches · ×1
+- last modified 2026-11-21 21:22:37 · ×1
+- libraries · ×1
+- lk2nd · ×1
+- logic board · ×1
+- make · ×1
+- mesa · ×1
+- middleware · ×1
+- mobile and embedded devices · ×1
+- mobile devices · ×1
+- mobile effort · ×1
+- mobile phones · ×1
+- mobile web site · ×1
+- modem not isolated · ×1
+- more than one topic · ×1
+- named references · ×1
+- navigational template · ×1
+- netbooks · ×1
+- notes · ×1
+- old Debian packages · ×1
+- open architecture · ×1
+- open source · ×1
+- open-hardware · ×1
+- open-source · ×1
+- operating system · ×1
+- operating systems · ×1
+- original message · ×1
+- osk-sdl · ×1
+- others in Android/MeeGo/Maemo/Tizen/FirefoxOS · ×1
+- packaged · ×1
+- parameter · ×1
+- penguinphone · ×1
+- permissive · ×1
+- permissive license · ×1
+- personal · ×1
+- personal computer · ×1
+- personal computers · ×1
+- phone cloning · ×1
+- pkg-e · ×1
+- pkg-fso · ×1
+- ported to mainline linux · ×1
+- predictive text · ×1
+- printers · ×1
+- proprietary · ×1
+- proprietary drivers · ×1
+- proprietary software · ×1
+- proprietized · ×1
+- qi · ×1
+- real-time operating system · ×1
+- real-time operating systems · ×1
+- realme Wearable Operating System · ×1
+- removed from Debian · ×1
+- repo · ×1
+- rkflashtool · ×1
+- security concerns · ×1
+- semi-supported by OsmocomBB · ×1
+- services · ×1
+- sfdroid · ×1
+- shell script · ×1
+- silent mode · ×1
+- single-board computer · ×1
+- smartglasses · ×1
+- smartphones · ×1
+- smartwatch · ×1
+- software · ×1
+- source code · ×1
+- spell checker · ×1
+- splitting · ×1
+- standard article appendices · ×1
+- subnotebook · ×1
+- substituted · ×1
+- supported devices · ×1
+- svn · ×1
+- table with the collapsible attribute · ×1
+- talk page · ×1
+- targets · ×1
+- team · ×1
+- tegra-re · ×1
+- territories of the United States · ×1
+- touch screen · ×1
+- transcluded · ×1
+- u-boot · ×1
+- u-boot branch · ×1
+- u-boot upstream · ×1
+- unlock · ×1
+- unofficial ports · ×1
+- user-interface · ×1
+- utagboot · ×1
+- video · ×1
+- videocoreiv · ×1
+- wearables · ×1
+- web applications · ×1
+- wishlist · ×1
+- xmpp:debacle@debian.org · ×1
+- § Devices with third-party support · ×1
+- ✝ Excluding Android devices · ×1
+

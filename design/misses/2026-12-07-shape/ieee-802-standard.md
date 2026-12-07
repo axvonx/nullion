@@ -1,0 +1,373 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## ieee-802-standard · Name an IEEE 802 standard
+- 10.1109/IEEESTD.2008.4544755 · ×1
+- 10.1109/IEEESTD.2008.4573292 · ×1
+- 10.1109/IEEESTD.2008.4669928 · ×1
+- 10.1109/IEEESTD.2014.6847097 · ×1
+- 10.1109/IEEESTD.2016.7786995 · ×1
+- 10.1109/MC.2019.2930099 · ×1
+- 4. Transport layer TCP UDP SCTP DCCP QUIC SPX more · ×1
+- 40G POS · ×1
+- 4a · ×1
+- 4b · ×1
+- 4c · ×1
+- 4d · ×1
+- 4e · ×1
+- 4f · ×1
+- 4g · ×1
+- 4z · ×1
+- 5-GHz U-NII band · ×1
+- 6. Presentation layer MIME XDR ASN.1 ASCII TLS PGP more · ×1
+- 802.1AB-2005 · ×1
+- 802.1AB-2009 · ×1
+- 802.1AB-2016 · ×1
+- 802.1AC-2012 · ×1
+- 802.1AC-2016 · ×1
+- 802.1AE-2006 · ×1
+- 802.1AE-2018 · ×1
+- 802.1AR-2009 · ×1
+- 802.1AR-2018 · ×1
+- 802.1AS-2011 · ×1
+- 802.1AS-2020 · ×1
+- 802.1AX-2008 · ×1
+- 802.1AX-2014 · ×1
+- 802.1AX-2020 · ×1
+- 802.1B [ edit ] · ×1
+- 802.1B-1992 · ×1
+- 802.1BA-2011 · ×1
+- 802.1BA-2021 · ×1
+- 802.1BR-2012 · ×1
+- 802.1CB-2017 · ×1
+- 802.1CM-2018 · ×1
+- 802.1CS-2020 · ×1
+- 802.1D [ edit ] · ×1
+- 802.1D-1990 · ×1
+- 802.1D-1998 · ×1
+- 802.1D-2004 · ×1
+- 802.1DC-2024 · ×1
+- 802.1DG-2025 · ×1
+- 802.1DP-2025 / SAE AS 6675 · ×1
+- 802.1E [ edit ] · ×1
+- 802.1E-1990 · ×1
+- 802.1F [ edit ] · ×1
+- 802.1F-1993 · ×1
+- 802.1G [ edit ] · ×1
+- 802.1G-1996 · ×1
+- 802.1H [ edit ] · ×1
+- 802.1H-1995 · ×1
+- 802.1Q [ edit ] · ×1
+- 802.1Q-1998 · ×1
+- 802.1Q-2003 · ×1
+- 802.1Q-2005 · ×1
+- 802.1Q-2011 · ×1
+- 802.1Q-2014 · ×1
+- 802.1Q-2018 · ×1
+- 802.1Q-2022 · ×1
+- 802.1X [ edit ] · ×1
+- 802.1X-2001 · ×1
+- 802.1X-2004 · ×1
+- 802.1X-2010 · ×1
+- 802.1ad-2005 · ×1
+- 802.1ag-2007 · ×1
+- 802.1ah-2008 · ×1
+- 802.1aj-2009 · ×1
+- 802.1ak-2007 · ×1
+- 802.1ap-2008 · ×1
+- 802.1aq-2012 · ×1
+- 802.1i-1995 · ×1
+- 802.1j-1996 · ×1
+- 802.1k-1993 [ 2 ] · ×1
+- 802.1m-1993 · ×1
+- 802.1s-2002 · ×1
+- 802.1t-2001 · ×1
+- 802.1u-2001 · ×1
+- 802.1v-2001 · ×1
+- 802.1w-2001 · ×1
+- 802.3ad-2000 · ×1
+- @IEEE802 · ×1
+- About Standards Board · ×1
+- About Us · ×1
+- About Us IEEE SA · ×1
+- Access Standards · ×1
+- Accessibility · ×1
+- Application layer · ×1
+- Audit Committee · ×1
+- Awards Committee · ×1
+- Beyond Standards Blog · ×1
+- Blogs · ×1
+- Board Approvals · ×1
+- Body area network · ×1
+- Bridged Networks · ×1
+- Broadband Wireless Access · ×1
+- CDMA2000 · ×1
+- Chirp spread spectrum · ×1
+- Connectivity & Telecom · ×1
+- Contact & Support · ×1
+- Data center · ×1
+- Developing Standards · ×1
+- Digital communication · ×1
+- Energy · ×1
+- Engage · ×1
+- Ethernet frame · ×1
+- Events · ×1
+- Extended Service Set · ×1
+- Facebook · ×1
+- Featured · ×1
+- First mile · ×1
+- Flow control · ×1
+- Focus Areas · ×1
+- Focus Areas Overview · ×1
+- Get Involved · ×1
+- Global Practices · ×1
+- Government Engagement · ×1
+- Home · ×1
+- IEEE 1547-2018 · ×1
+- IEEE 802 · ×1
+- IEEE 802 Standards · ×1
+- IEEE 802 Standards available via IEEE Get Program · ×1
+- IEEE 802.1 TSN Webinar · ×1
+- IEEE 802.11-1997 · ×1
+- IEEE 802.11a-1999 · ×1
+- IEEE 802.11b-1999 · ×1
+- IEEE 802.11g-2003 · ×1
+- IEEE 802.11n-2009 · ×1
+- IEEE 802.15.3 · ×1
+- IEEE 802.15.6 · ×1
+- IEEE CertifAIEd™ · ×1
+- IEEE Computer Society · ×1
+- IEEE Ethics Reporting · ×1
+- IEEE GET Program™ · ×1
+- IEEE Privacy Policy · ×1
+- IEEE SA · ×1
+- IEEE SA Governance · ×1
+- IEEE SA Membership · ×1
+- IEEE SA Newsletter · ×1
+- IEEE Spectrum · ×1
+- IEEE Standards · ×1
+- IEEE Xplore ® · ×1
+- IEEE for a fee · ×1
+- IEEE standards · ×1
+- IEEE.org · ×1
+- Industry Connections · ×1
+- Innovation · ×1
+- Instagram · ×1
+- Institute of Electrical and Electronics Engineers · ×1
+- Internet Protocol · ×1
+- Internet reference model · ×1
+- Isochronous signal · ×1
+- LTE-WLAN Aggregation · ×1
+- Learn how and when to remove this message · ×1
+- LinkedIn · ×1
+- List of WLAN channels · ×1
+- Local Multipoint Distribution Service · ×1
+- Long Reach · ×1
+- MAC ADDRESS · ×1
+- MAC Bridges · ×1
+- MEF Forum · ×1
+- MIMO-OFDM · ×1
+- Major implementations · ×1
+- Managed objects · ×1
+- Membership · ×1
+- Membership Overview · ×1
+- Mobility · ×1
+- More Sites · ×1
+- Near–far problem · ×1
+- New Standards Committee · ×1
+- News · ×1
+- OSI model by layer · ×1
+- Open Systems Interconnection · ×1
+- Optical fiber · ×1
+- Overview · ×1
+- Patent Committee · ×1
+- Physical layer · ×1
+- Policies & Procedures · ×1
+- Policies and Procedures · ×1
+- Power spectral density · ×1
+- Practices & Focuses · ×1
+- Presentation layer · ×1
+- Press Releases · ×1
+- Procedures Committee · ×1
+- Products & Programs · ×1
+- Provide Feedback · ×1
+- RTS and CTS frames · ×1
+- Recent News · ×1
+- Registration Authority · ×1
+- Resources · ×1
+- SFP/SFP+/QSFP/QSFP+/OSFP · ×1
+- SONET/SDH · ×1
+- Search · ×1
+- Search Standards · ×1
+- Service Access Point · ×1
+- Service Access Points · ×1
+- Signalling rates · ×1
+- Sitemap · ×1
+- Spread spectrum methods · ×1
+- Standards · ×1
+- Standards in Action · ×1
+- TCP congestion control · ×1
+- TD-SCDMA · ×1
+- TV White Space Database · ×1
+- Terms & Disclosures · ×1
+- The Now · ×1
+- Training & Development · ×1
+- Twisted pair · ×1
+- View More Blog Posts · ×1
+- View More Events · ×1
+- View More News · ×1
+- Visible light communications · ×1
+- Wi-Fi Protected Access · ×1
+- Wi-Fi Protected Setup · ×1
+- WiMAX · d · e · ×1
+- YouTube · ×1
+- Yuanqiu Luo · ×1
+- aa · ×1
+- ab · ×1
+- ac · ×1
+- access networks · ×1
+- ad · ×1
+- adapter card · ×1
+- adding citations to reliable sources · ×1
+- ae · ×1
+- af · ×1
+- ag · ×1
+- ah · ×1
+- ai · ×1
+- aj · ×1
+- ak · ×1
+- allocates radio spectrum · ×1
+- amateur radio · ×1
+- an · ×1
+- aq · ×1
+- at · ×1
+- au · ×1
+- autonegotiation · ×1
+- av · ×1
+- ax · ×1
+- ay · ×1
+- az · ×1
+- ba · ×1
+- basic service set · ×1
+- bb · ×1
+- bc · ×1
+- bd · ×1
+- be · ×1
+- bf · ×1
+- bh · ×1
+- bi · ×1
+- bk · ×1
+- block acknowledgement · ×1
+- bn · ×1
+- books · ×1
+- bt · ×1
+- bu · ×1
+- by · ×1
+- bz · ×1
+- ca · ×1
+- carrier frequency · ×1
+- carrier-sense multiple access with collision avoidance · ×1
+- carrier-sense multiple access with collision detection · ×1
+- cb · ×1
+- cc · ×1
+- cd · ×1
+- ce · ×1
+- cell relay · ×1
+- cellular technology · ×1
+- cg · ×1
+- ch · ×1
+- citation needed · ×1
+- cite · ×1
+- ck · ×1
+- cm · ×1
+- cn · ×1
+- cognitive radio · ×1
+- copper cables · ×1
+- cordless telephones · ×1
+- cp · ×1
+- cq · ×1
+- cr · ×1
+- cs · ×1
+- ct · ×1
+- cu · ×1
+- cv · ×1
+- cw · ×1
+- cx · ×1
+- cy · ×1
+- cz · ×1
+- da · ×1
+- data · ×1
+- data link layer · ×1
+- data rate · ×1
+- db · ×1
+- dd · ×1
+- de · ×1
+- df · ×1
+- direct-sequence spread spectrum · ×1
+- doi · ×1
+- eTools · ×1
+- flow control · ×1
+- forward error correction · ×1
+- frame check sequence · ×1
+- frequency domain · ×1
+- frequency-hopping · ×1
+- geolocation database · ×1
+- ieee802.org · ×1
+- independent basic service set · ×1
+- information elements · ×1
+- layer · ×1
+- least common denominator · ×1
+- legacy mode · ×1
+- list of WLAN channels · ×1
+- local area network · ×1
+- local area networks · ×1
+- media access control · ×1
+- media-independent handover · ×1
+- medium access control · ×1
+- megabits per second · ×1
+- mesh network · ×1
+- metropolitan area networks · ×1
+- microwave ovens · ×1
+- multi-mode optical fiber · ×1
+- multiple-input multiple-output · ×1
+- n · ×1
+- near–far problem · ×1
+- net bit rates · ×1
+- network management · ×1
+- network stack · ×1
+- news · ×1
+- newspapers · ×1
+- not always authenticated · ×1
+- octets · ×1
+- optical fiber · ×1
+- organizationally unique identifier · ×1
+- orthogonal frequency-division multiplexing · ×1
+- physical layer · ×1
+- plastic optical fiber · ×1
+- printed circuit boards · ×1
+- radio frequencies · ×1
+- radio frequency · ×1
+- removed · ×1
+- retail footfall tracking · ×1
+- scholar · ×1
+- single-mode optical fiber · ×1
+- sources · ×1
+- space–time block code · ×1
+- spatial multiplexing · ×1
+- spectral mask · ×1
+- switches · ×1
+- task group "w · ×1
+- technical standards · ×1
+- the original · ×1
+- the original 1997 version · ×1
+- time unit · ×1
+- twinaxial cables · ×1
+- twisted pair · ×1
+- v t e 802.11 network standards · ×1
+- white space spectrum · ×1
+- wide area network · ×1
+- wide area networks · ×1
+- wireless local area network · ×1
+- wireless network interface controller · ×1
+- wireless networking · ×1
+- working group · ×1
+

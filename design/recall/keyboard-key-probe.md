@@ -1,0 +1,127 @@
+# Head-recall probe: keyboard-key (Name a keyboard key)
+
+Head (20 probe answers with >= 1000 monthly Wikipedia views; probe written by claude-sonnet-5-5): 100% playable, bar 80%. All depths: 105 of 110 real probe answers are playable (95%); 1 only in the Inbox; 4 new ones added to the Inbox; 1 probe answers judged not members (out of scope or not real).
+
+## Misses by sub-kind
+- editing and whitespace keys: Rubout
+- function keys: PF1
+- keypad keys: Keypad Clear
+- modifier keys: Symbol Shift, Caps Shift
+- punctuation and symbol keys: Section
+
+## Inbox only (rejected in play until promoted)
+- PF1
+
+## Judged
+- Rubout (×1): **to the Inbox** as Rubout (heisenbug): Rubout is the historical name for the key that deletes a character, used on ASCII terminals and Lisp machine and MIT keyboards for the DEL key.
+- Symbol Shift (×1): **to the Inbox** as Symbol Shift (race): Symbol Shift is a modifier key on the ZX Spectrum, named in the scope's In list.
+- Caps Shift (×1): **to the Inbox** as Caps Shift (heisenbug): Caps Shift is the ZX Spectrum's shift key, paired with Symbol Shift.
+- Keypad Clear (×1): **to the Inbox** as Keypad Clear (heisenbug): Keypad Clear is a keypad key listed in the scope, found on Mac keypads and in USB HID tables.
+- Section (×1): not an answer: Section is a character (§) typed by a key on some layouts, not a named key, so it falls under per-layout characters.
+
+## Covered
+- Enter
+- Space bar
+- Tab
+- Backspace
+- Delete
+- Return
+- Insert
+- Line Feed
+- Shift
+- Ctrl
+- Alt
+- Windows key
+- Command
+- Option
+- Fn
+- AltGr
+- Super
+- Meta
+- Hyper
+- Level3 Shift
+- Caps Lock
+- Num Lock
+- Scroll Lock
+- Shift Lock
+- Kana Lock
+- Fn Lock
+- Home
+- End
+- Page Up
+- Page Down
+- Up Arrow
+- Down Arrow
+- Left Arrow
+- Right Arrow
+- Prior
+- Next
+- Begin
+- Escape
+- Print Screen
+- Pause/Break
+- Menu
+- Compose
+- Help
+- Clear
+- Break
+- SysRq
+- Attn
+- PA1
+- Cancel
+- Select
+- Execute
+- Linefeed
+- F1
+- F5
+- F12
+- F13
+- Undo
+- F24
+- Again
+- Props
+- Front
+- Stop
+- Open
+- Find
+- Keypad Enter
+- Keypad Plus
+- Keypad Decimal
+- Keypad Asterisk
+- Keypad Equals
+- Keypad Comma
+- Volume Up
+- Volume Down
+- Mute
+- Play/Pause
+- Eject
+- Calculator
+- Browser Back
+- Sleep
+- Power
+- Brightness Up
+- Wake
+- Launch Mail
+- Browser Home
+- Media Next Track
+- Hangul
+- Henkan
+- Muhenkan
+- Hanja
+- Kana
+- Eisu
+- Zenkaku/Hankaku
+- Katakana/Hiragana
+- Romaji
+- Yen
+- Backtick
+- Backslash
+- Semicolon
+- Tilde
+- Slash
+- Apostrophe
+- Minus
+- Equals
+- Left Bracket
+- Comma
+- Period

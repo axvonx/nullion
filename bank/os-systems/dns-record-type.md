@@ -114,3 +114,6 @@ id: dns-record-type · domain: os-systems · status: approved
 
 ## Inbox
 - NXNAME (suggested: heisenbug)
+- CLA/cla-completed-template (suggested: heisenbug)
+- DELEG (suggested: heisenbug)
+- EXTERR (suggested: heisenbug)

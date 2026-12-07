@@ -34,6 +34,7 @@ id: office-program · domain: everyday-computing · status: draft
 - Viva Engage | Yammer (auto)
 - Clipchamp | Microsoft Clipchamp (auto)
 - Document Scanning | Office Document Scanning | Microsoft Office Document Scanning (auto)
+- Whiteboard | Microsoft Whiteboard (auto)
 
 ## Heisenbug
 - Clip Organizer | Microsoft Clip Organizer | Clip Gallery (auto)
@@ -53,10 +54,8 @@ id: office-program · domain: everyday-computing · status: draft
 - SharePoint Workspace | Microsoft SharePoint Workspace | Groove | Office Groove | Microsoft Groove | Microsoft Office Groove
 
 ## Inbox
-- Whiteboard | Microsoft Whiteboard (suggested: race)
 - Kaizala | Microsoft Kaizala (suggested: heisenbug)
 - Microsoft Query | MS Query (suggested: heisenbug)
-- Microsoft Graph (suggested: heisenbug)
 - Microsoft Organization Chart (suggested: heisenbug)
 - Office Shortcut Bar (suggested: heisenbug)
 - Spreadsheet Compare (suggested: heisenbug)

@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://en.wikipedia.org/wiki/Types_of_artificial_neural_networks",
+   "why": "Wikipedia's overview of ANN types, with sections for each architecture family (feedforward, RBF, recurrent, LSTM, Hopfield, Boltzmann machine, SOM, capsule, TDNN, probabilistic NN, etc.)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Neural_network_architectures",
+   "why": "Wikipedia category that holds only architecture subtypes (CNN, RNN, Transformer, LSTM, autoencoder, VAE, etc.); its scope note excludes trained models and software"
+  },
+  {
+   "url": "https://dbpedia.org/page/Category:Neural_network_architectures",
+   "why": "DBpedia version of the same category, listing its member articles in a machine-readable form that is easy to harvest"
+  },
+  {
+   "url": "https://www.asimovinstitute.org/neural-network-zoo/",
+   "why": "Asimov Institute's Neural Network Zoo: a cheat sheet that names and describes about 30 architectures (FF, RNN, LSTM, GRU, AE, VAE, Hopfield, Boltzmann machine, RBM, DBN, CNN, GAN, ESN, ResNet, Kohonen, attention networks, etc.)"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Category:Artificial_neural_networks",
+   "why": "Parent Wikipedia category; its subcategories and pages include more named network types that are missing from the architectures subcategory"
+  },
+  {
+   "url": "https://www.asimovinstitute.org/the-neural-network-zoo-2016/",
+   "why": "Earlier 2016 version of the Neural Network Zoo; its architecture list can be checked against the current page"
+  }
+ ]
+}

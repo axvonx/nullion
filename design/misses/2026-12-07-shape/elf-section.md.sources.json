@@ -1,0 +1,656 @@
+{
+ "elf-section": {
+  "Anubis": [
+   {
+    "source": "https://refspecs.linuxfoundation.org/elf/gabi4+/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Anubis"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.0.0/LSB-Core-generic/LSB-Core-generic/specialsections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Anubis"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.1.0/LSB-Core-AMD64/LSB-Core-AMD64/sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Anubis"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_1.1.0/gLSB/linuxspecial.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Anubis"
+   }
+  ],
+  "CELPHASE": [
+   {
+    "source": "https://refspecs.linuxfoundation.org/elf/gabi4+/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CELPHASE"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.0.0/LSB-Core-generic/LSB-Core-generic/specialsections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CELPHASE"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.1.0/LSB-Core-AMD64/LSB-Core-AMD64/sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CELPHASE"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_1.1.0/gLSB/linuxspecial.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "CELPHASE"
+   }
+  ],
+  "Don't click me": [
+   {
+    "source": "https://refspecs.linuxfoundation.org/elf/gabi4+/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Don't click me"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.0.0/LSB-Core-generic/LSB-Core-generic/specialsections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Don't click me"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.1.0/LSB-Core-AMD64/LSB-Core-AMD64/sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Don't click me"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_1.1.0/gLSB/linuxspecial.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Don't click me"
+   }
+  ],
+  "Dynamic Section": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Dynamic Section"
+   }
+  ],
+  "Hash Table": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "``Hash Table''"
+   }
+  ],
+  "Initialization and Termination Routines": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Initialization and Termination Routines"
+   }
+  ],
+  "Move Section": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Move Section"
+   }
+  ],
+  "Name": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Name"
+   }
+  ],
+  "Next": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Next"
+   }
+  ],
+  "Note Section": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Note Section"
+   }
+  ],
+  "Previous": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Previous"
+   }
+  ],
+  "Program Header": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Program Header"
+   }
+  ],
+  "Program Header Name Section": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Program Header Name Section"
+   }
+  ],
+  "Relocation": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "``Relocation''"
+   }
+  ],
+  "SHF_ALLOC": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHF_ALLOC"
+   }
+  ],
+  "SHF_EXECINSTR": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHF_EXECINSTR"
+   }
+  ],
+  "SHF_MASKOS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHF_MASKOS"
+   }
+  ],
+  "SHF_MASKPROC": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHF_MASKPROC"
+   }
+  ],
+  "SHF_WRITE": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHF_WRITE"
+   }
+  ],
+  "SHN_ABS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_ABS"
+   }
+  ],
+  "SHN_COMMON": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_COMMON"
+   }
+  ],
+  "SHN_HIOS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_HIOS"
+   }
+  ],
+  "SHN_HIPROC": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_HIPROC"
+   }
+  ],
+  "SHN_HIRESERVE": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_HIRESERVE"
+   }
+  ],
+  "SHN_LOOS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_LOOS"
+   }
+  ],
+  "SHN_LOPROC": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_LOPROC"
+   }
+  ],
+  "SHN_LORESERVE": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_LORESERVE"
+   }
+  ],
+  "SHN_UNDEF": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHN_UNDEF"
+   }
+  ],
+  "SHT_DYNAMIC": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_DYNAMIC"
+   }
+  ],
+  "SHT_DYNSYM": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_DYNSYM"
+   }
+  ],
+  "SHT_HASH": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_HASH"
+   }
+  ],
+  "SHT_HIOS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_HIOS"
+   }
+  ],
+  "SHT_HIPROC": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_HIPROC"
+   }
+  ],
+  "SHT_HIUSER": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_HIUSER"
+   }
+  ],
+  "SHT_LOOS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_LOOS"
+   }
+  ],
+  "SHT_LOPROC": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_LOPROC"
+   }
+  ],
+  "SHT_LOUSER": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_LOUSER"
+   }
+  ],
+  "SHT_NOBITS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_NOBITS"
+   }
+  ],
+  "SHT_NOTE": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_NOTE"
+   }
+  ],
+  "SHT_NULL": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_NULL"
+   }
+  ],
+  "SHT_PROGBITS": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_PROGBITS"
+   }
+  ],
+  "SHT_REL": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_REL"
+   }
+  ],
+  "SHT_REL SHT_RELA": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_REL SHT_RELA"
+   }
+  ],
+  "SHT_RELA": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_RELA"
+   }
+  ],
+  "SHT_SHLIB": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_SHLIB"
+   }
+  ],
+  "SHT_STRTAB": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_STRTAB"
+   }
+  ],
+  "SHT_SYMTAB": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_SYMTAB"
+   }
+  ],
+  "SHT_SYMTAB SHT_DYNSYM": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SHT_SYMTAB SHT_DYNSYM"
+   }
+  ],
+  "SUNW_ancillary": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_ancillary"
+   }
+  ],
+  "SUNW_ancillary_strtab": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_ancillary_strtab"
+   }
+  ],
+  "SUNW_bss": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_bss"
+   }
+  ],
+  "SUNW_cap": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_cap"
+   }
+  ],
+  "SUNW_capchain": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_capchain"
+   }
+  ],
+  "SUNW_capinfo": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_capinfo"
+   }
+  ],
+  "SUNW_ctf": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_ctf"
+   }
+  ],
+  "SUNW_dynsymnsort": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_dynsymnsort"
+   }
+  ],
+  "SUNW_dynsymsort": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_dynsymsort"
+   }
+  ],
+  "SUNW_dyntlssort": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_dyntlssort"
+   }
+  ],
+  "SUNW_heap": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_heap"
+   }
+  ],
+  "SUNW_ldynsym": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_ldynsym"
+   }
+  ],
+  "SUNW_move": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_move"
+   }
+  ],
+  "SUNW_phname": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_phname"
+   }
+  ],
+  "SUNW_reloc": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_reloc"
+   }
+  ],
+  "SUNW_syminfo": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_syminfo"
+   }
+  ],
+  "SUNW_symtabnsort": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_symtabnsort"
+   }
+  ],
+  "SUNW_symtabsort": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_symtabsort"
+   }
+  ],
+  "SUNW_symtlssort": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_symtlssort"
+   }
+  ],
+  "SUNW_version": [
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "SUNW_version"
+   }
+  ],
+  "Techaro": [
+   {
+    "source": "https://refspecs.linuxfoundation.org/elf/gabi4+/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Techaro"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.0.0/LSB-Core-generic/LSB-Core-generic/specialsections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Techaro"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_4.1.0/LSB-Core-AMD64/LSB-Core-AMD64/sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Techaro"
+   },
+   {
+    "source": "https://refspecs.linuxfoundation.org/LSB_1.1.0/gLSB/linuxspecial.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "Techaro"
+   }
+  ],
+  "rel name": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rel name"
+   },
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rel name"
+   }
+  ],
+  "rela name": [
+   {
+    "source": "https://www.sco.com/developers/gabi/1998-04-29/ch4.sheader.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rela name"
+   },
+   {
+    "source": "https://docs.oracle.com/en/operating-systems/solaris/oracle-solaris/11.4/linkers-libraries/special-sections.html",
+    "via": "authority-finds.py (elf-section.md; discover-authorities pages)",
+    "when": "2026-12-07",
+    "text": "rela name"
+   }
+  ]
+ }
+}

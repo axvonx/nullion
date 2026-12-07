@@ -199,3 +199,21 @@ Bit Flip:
 | links | done | 17 |
 | precision | done | 22 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:20 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (76): AMV, ASV1, AV2, AVC-Intra, AVC-Ultra, Alparysoft Lossless Video Codec, QuickTime Animation, Apple Pixlet, Apple Video, CamStudio, CineForm RAW, CoreAVC, CorePNG, Deep Render, Digital Video Interactive, Grass Valley HQ/HQA/HQX, Grass Valley Lossless, H.120, MPEG-2 Part 2 (H.262), H.265/HEVC, Enhanced Compression Model (ECM), Indeo Video, Internet Video Coding, MPEG-4 Web Video Coding, MSU Lossless Video Codec, MSU Screen Capture Lossless Codec, MSZH, Microsoft RLE, Microsoft Video 1, Mobiclip, Morgan Multimedia M-JPEG, Morgan Multimedia M-JPEG2000, Motion JPEG 2000, MotionPixels, Nero Digital, NotchLC, H.264/AVC, MPEG-4 Part 2 (ASP), H.266/VVC, MPEG-4 Part 33 IVC, Pegasus PICVideo M-JPEG, Pixlet, QPEG, RTVideo, RealVideo 1, RemoteFX, SVAC, SheerVideo, Smacker, Snow, Sofdec, Sony X-OCN, Sorenson AVC Pro, TSCC, Thor, TrueMotion, TrueMotion S, Ultimotion, VBLE, VC-2, VC-3, VC-5, VC-6, VESA Display Compression-M (VDC-M), VESA Display Stream Compression (DSC), VP3, VP5, VP6, VP7, XAVC, ZMBV, ZeroCodec, innoHeim/Rsupport Screen Capture Codec, ArithYuv, Intel RLE, PyroWave.
+- Folded into an existing answer as an alias (8): DIV3 -> DivX, MSS1 -> WMV, MSS2 -> WMV, ProRes 422 -> ProRes, WMV1 -> WMV, WMV2 -> WMV, WMV3 -> WMV, WVC1 -> VC-1.
+- Rejected to design/inbox-rejected/video-codec.md: 0.
+- Left for you in the Inbox: 25 (25 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 11:41 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (110): Apple Graphics, Autodesk Animator, Multiview Video Coding, Nintendo Mobiclip, RPZA, AIVC, A64 multi, A64 multi5, ASUS Video 1, ASUS Video 2, Aura 2, AVRn, AVRp, Bethsoft VID, Bitpacked, BMV Video, AVS (CAVS), CDToons, Cirrus Logic AccuPak (CLJR), Canopus Lossless Codec, EA CMV, DSICIN video, FFVHuff, Flash Screen Video 2, Sorenson Spark (FLV1), GDV, HQ/HQA, HYMT, IPU, JPEG XS, Bitmap Brothers JV, LEAD MCMP, LEAD Screen Capture, EA Madcow, Media 100, American Laser Games MM Video, MPEG-4, MS ATC Screen, Mandsoft Screen Capture Codec, Microsoft MPEG-4 v1, Microsoft MPEG-4 v2, Microsoft MPEG-4 v3, Microsoft Screen 1, Windows Media Video 9 Screen, LCL MSZH, SGI Motion Video Compressor 1, SGI Motion Video Compressor 2, MatchWare Screen Capture, MxPEG, NuppelVideo, Amazing Studio PAF Video, PDV, V.Flash PTX, QuickDraw, QuickTime RLE, R10K, RASC, RL2, RoQ, RSCC, RTV1, RealVideo 1.0, RealVideo 2.0, RealVideo 3.0, RealVideo 4.0, RealVideo 6.0, SCPR, Screenpresso, Simbiosis IMX, Apple Graphics (SMC), SMVJPEG, Sunplus SP5X, NewTek SpeedHQ, SRGC, Sorenson Video 1, Sorenson Video 3, Nintendo THP, Tiertex SEQ Video, 8088flex TMV, TrueMotion 1, TrueMotion 2, TrueMotion 2RT, TechSmith Screen Capture Codec 2, IBM UltiMotion, Beam Software VB, VBLE Lossless Codec, SMPTE VC-1, ATI VCR1, Miro VideoXL, Sierra VMD video, vMix, VMware Screen Codec, VP4, VQC, WinCAM Motion Video, Windows Media Video 7, Windows Media Video 8, Windows Media Video 9, Winnov Videum, Westwood VQA, Y41P, YLC, Psygnosis YOP, ASUS V1/V2, BBN NRV, CRI P256, MIL-STD-3005, MPAI-EVC, Origin Xan, STANAG-4591.
+- Folded into an existing answer as an alias (12): Indeo Video 3.1 -> Indeo 3, MainConcept M-JPEG -> Motion JPEG, MainConcept MPEG-1 -> MPEG-1, MainConcept MPEG-2 -> MPEG-2, Microsoft H.263 -> H.263, H.263I -> H.263, H.263+ -> H.263, Motion JPEG B -> Motion JPEG, VP6A -> VP6, VP6F -> VP6, H.264/MPEG-4 AVC -> H.264, HEVC-SCC -> HEVC.
+- Rejected to design/inbox-rejected/video-codec.md: 14.
+- Left for you in the Inbox: 53 (53 unsure, 0 titles to name, 0 clash with a tiered name).

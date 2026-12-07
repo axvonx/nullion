@@ -1,0 +1,235 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## software-metric · Name a software metric
+- 100% means that the file only contains comment lines · ×1
+- A = 0 or more info risks · ×1
+- A case clause of a switch statement · ×1
+- A conditional expression · ×1
+- A control statement such as · ×1
+- A lambda expression definition · ×1
+- A loop · ×1
+- A short-circuit · ×1
+- A switch case or switch expression arm · ×1
+- A switch statement keyword such as · ×1
+- A ternary conditional expression · ×1
+- A throw or a catch statement · ×1
+- A ≤ 5% to 0% · ×1
+- AC/DC · ×1
+- ALSO · ×1
+- ALTER · ×1
+- AND · ×1
+- Agile · ×1
+- Alerting on critical security findings with Security Alerts · ×1
+- An if or · ×1
+- AndAlso · ×1
+- B · ×1
+- B = at least one low risks · ×1
+- B = total number of conditions · ×1
+- B ≥ 5% to <10% · ×1
+- Bugs · ×1
+- C = at least one medium risk · ×1
+- C ≥ 10% to <20% · ×1
+- CATCH · ×1
+- COBOL · ×1
+- CREATE TRIGGER · ×1
+- Case · ×1
+- Changing the maintainability rating grid · ×1
+- Cleanroom · ×1
+- Code cyclomatic and cognitive complexities · ×1
+- Code metrics · ×1
+- Code size · ×1
+- Cognitive Complexity white paper · ×1
+- Cohesion · ×1
+- Comment lines · ×1
+- Compiler · ×1
+- Complexity · ×1
+- Connected mode · ×1
+- Construction · ×1
+- Cost to develop one line of code · ×1
+- Coupling · ×1
+- Coverage · ×1
+- Cppdepend · ×1
+- D = at least one high risk · ×1
+- DEPENDING · ×1
+- DO · ×1
+- Debugger · ×1
+- Debugging · ×1
+- Deployment · ×1
+- Design · ×1
+- DevOps · ×1
+- Discovering SonarQube Server · ×1
+- Do · ×1
+- Documentation · ×1
+- Duplicated lines and blocks · ×1
+- Duplications · ×1
+- E = at least one blocker risk · ×1
+- E ≥ 50% · ×1
+- EL · ×1
+- EL = total number of executable lines · ×1
+- ELSEIF · ×1
+- ELSIF · ×1
+- END_OF_PAGE · ×1
+- ENTRY · ×1
+- EOP · ×1
+- EXCEPTION · ×1
+- EXEC CICS HANDLE · ×1
+- EXEC CICS LINK · ×1
+- EXEC CICS RETURN · ×1
+- EXEC CICS XCTL · ×1
+- EXIT · ×1
+- End · ×1
+- Engineering · ×1
+- Error · ×1
+- Exit · ×1
+- Extension guide · ×1
+- FORALL · ×1
+- FORLOOP · ×1
+- For · ×1
+- ForEach · ×1
+- GO TO · ×1
+- GOBACK · ×1
+- GOTO · ×1
+- GQM+Strategies · ×1
+- Gcov · ×1
+- GoTo · ×1
+- Home · ×1
+- Homepage · ×1
+- IF · ×1
+- INVALID · ×1
+- ISO 9001 · ×1
+- If · ×1
+- Incremental · ×1
+- Introduction · ×1
+- Issues · ×1
+- JArchitect · ×1
+- Java · ×1
+- JavaScript · ×1
+- Kanban · ×1
+- LC · ×1
+- LC = covered lines = lines_to_cover · ×1
+- LOC definition · ×1
+- LOOP · ×1
+- LOOPAT · ×1
+- LeSS · ×1
+- Lean SD · ×1
+- Libraries.io · ×1
+- Loop · ×1
+- Maintainability · ×1
+- Maintenance · ×1
+- Managing Security Hotspots · ×1
+- Managing issues · ×1
+- Methodologies · ×1
+- Migrating security hotspots to vulnerabilities · ×1
+- Monitoring code metrics Introduction · ×1
+- NASA.gov · ×1
+- NDepend · ×1
+- OR · ×1
+- OVERFLOW · ×1
+- On Error · ×1
+- One of the following statements · ×1
+- One of these expressions · ×1
+- OrElse · ×1
+- Overview · ×1
+- PROC · ×1
+- PROCEDURE · ×1
+- PROVIDE · ×1
+- Perl · ×1
+- Processes · ×1
+- Profiler · ×1
+- Prototyping · ×1
+- Python · ×1
+- Quality gates · ×1
+- Quality standards administration · ×1
+- Quality standards and new code · ×1
+- RAISE · ×1
+- Related pages · ×1
+- Reliability · ×1
+- Requirements · ×1
+- Resume · ×1
+- Rust · ×1
+- SAFe · ×1
+- SELECT…ENDSELECT · ×1
+- SIZE · ×1
+- SQuORE · ×1
+- STOP · ×1
+- Scheduling · ×1
+- Scrum · ×1
+- Security · ×1
+- Security review · ×1
+- Server installation and setup · ×1
+- Server update and maintenance · ×1
+- Severity · ×1
+- Severity at the software quality level · ×1
+- Size · ×1
+- Skip to content · ×1
+- Sonar · ×1
+- Sonar Community · ×1
+- SonarQube Cloud · ×1
+- SonarQube Community Build · ×1
+- SonarQube Development Tools · ×1
+- Sourcetrail · ×1
+- Spiral · ×1
+- Stand-up · ×1
+- Start Free · ×1
+- Stop · ×1
+- TIMES · ×1
+- TRY · ×1
+- Tcov · ×1
+- Technical debt · ×1
+- Testing · ×1
+- The main PL/SQL anonymous block · ×1
+- Throw · ×1
+- Tools · ×1
+- Try · ×1
+- Try out SonarQube Server · ×1
+- UNTIL · ×1
+- USE · ×1
+- Understand · ×1
+- Understanding SonarQube key metrics · ×1
+- Understanding measures and metrics · ×1
+- Understanding quality gates · ×1
+- User guide · ×1
+- User guide Connected mode · ×1
+- V model · ×1
+- VARYING · ×1
+- VB.NET · ×1
+- Viewing reports · ×1
+- WHEN · ×1
+- WHILE · ×1
+- WHILELOOP · ×1
+- Waterfall · ×1
+- Web API · ×1
+- While · ×1
+- a method or constructor declaration · ×1
+- accessors · ×1
+- basic LOOP · ×1
+- case · ×1
+- category · ×1
+- computer science · ×1
+- conditional expressions · ×1
+- constructors · ×1
+- cursor FOR LOOP · ×1
+- debugging · ×1
+- deprecated · ×1
+- development · ×1
+- development estimation software · ×1
+- exception handler · ×1
+- for · ×1
+- if · ×1
+- if statement or collection · ×1
+- if-null assignments · ×1
+- llms.txt · ×1
+- loop · ×1
+- methods · ×1
+- null-aware operators · ×1
+- performance optimization · ×1
+- product starting in Enterprise · ×1
+- propagating cascades · ×1
+- quantitative measurements · ×1
+- software engineering · ×1
+- software system · ×1
+- technical debt · ×1
+- top-level function expressions · ×1
+- top-level functions · ×1
+- while · ×1
+

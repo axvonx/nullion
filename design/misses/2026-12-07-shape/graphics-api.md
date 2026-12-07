@@ -1,0 +1,124 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## graphics-api · Name a graphics API
+- 3D computer graphics software · ×1
+- 3D graphics APIs · ×1
+- 3D graphics libraries · ×1
+- 3D scenegraph APIs · ×1
+- 3DFX · ×1
+- A B C D E F G H I J K L M N O P Q R S T U V W X Y Z · ×1
+- AMD Software · ×1
+- ANGLE · ×1
+- Ab4d.SharpEngine · ×1
+- Adobe Font Development Kit for OpenType · ×1
+- Anti-Grain Geometry · ×1
+- Apache Batik · ×1
+- BGFX · ×1
+- BRender by argonaut software · ×1
+- Borland Graphics Interface · ×1
+- CAD · ×1
+- CAD software · ×1
+- CPU · ×1
+- Core Image · ×1
+- DISLIN · ×1
+- DX Studio · ×1
+- Direct Rendering Infrastructure · ×1
+- GD Graphics Library · ×1
+- GDK · ×1
+- GEGL · ×1
+- GNMX · ×1
+- GNMX for the PlayStation 4 · ×1
+- GPUs · ×1
+- GTK Scene Graph Kit · ×1
+- Game development · ×1
+- General Polygon Clipper · ×1
+- Glide API for the pioneering 3DFX accelerators · ×1
+- Graphics Device Interface · ×1
+- Graphics library · ×1
+- Graphics software · ×1
+- HOOPS 3D Graphics System · ×1
+- HTML5 · ×1
+- HTML5 Canvas element · ×1
+- IRIS GL · ×1
+- Implementation Status · ×1
+- JT Open · ×1
+- JT Open from Siemens Digital Industries Software · ×1
+- Java 2D · ×1
+- Java FX · ×1
+- Kamui for the Dreamcast [ 2 ] · ×1
+- Khronos Group · ×1
+- LWJGL · ×1
+- LibGNM for the PlayStation 4 · ×1
+- LibGXM for the PlayStation Vita · ×1
+- Linux kernel · ×1
+- Linux portal · ×1
+- List of .NET libraries and frameworks · ×1
+- List of 3D graphics libraries · ×1
+- List of WebGL frameworks · ×1
+- List of open-source code libraries · ×1
+- Little CMS · ×1
+- Mantle developed by AMD · ×1
+- Mesa · ×1
+- Metal developed by Apple · ×1
+- Nvidia GeForce driver · ×1
+- OGRE · ×1
+- Open Asset Import Library · ×1
+- Open Inventor · ×1
+- OpenGL ES 3D API for embedded devices · ×1
+- OpenGL Performer · ×1
+- OpenGL SC a version of openGL for safety critical systems · ×1
+- OpenGL Shading Language · ×1
+- OpenGL and the OpenGL Shading Language · ×1
+- OptiX developed by NVIDIA · ×1
+- PGPLOT · ×1
+- PHIGS · ×1
+- PSGL · ×1
+- PlayStation Vita · ×1
+- Python Imaging Library · ×1
+- Qt GUI · ×1
+- Quartz 2D · ×1
+- QuickDraw GX · ×1
+- RAMSES · ×1
+- RenderMan aimed at offline rendering for CG films · ×1
+- Rendering · ×1
+- Rendition Verite · ×1
+- Renesis Player · ×1
+- Siemens Digital Industries Software · ×1
+- Simple DirectMedia Layer · ×1
+- Simple and Fast Multimedia Library · ×1
+- Skia Graphics Engine · ×1
+- Text rendering libraries · ×1
+- This list may not reflect recent changes · ×1
+- Thor Vector Graphics · ×1
+- UNIGINE · ×1
+- Utah GLX · ×1
+- VTK · ×1
+- Video game engines · ×1
+- Visualization API · ×1
+- Vulkan developed by Khronos Group · ×1
+- WPF 3D · ×1
+- Widget toolkits · ×1
+- Windows Imaging Component · ×1
+- Windows Presentation Foundation · ×1
+- X Toolkit Intrinsics · ×1
+- X11 · ×1
+- argonaut software · ×1
+- bare metal · ×1
+- category · ×1
+- command buffers · ×1
+- compute shaders · ×1
+- game engines · ×1
+- graphics accelerator · ×1
+- graphics card · ×1
+- library · ×1
+- magnum · ×1
+- memory management · ×1
+- multicore processors · ×1
+- programmers · ×1
+- rendering primitives · ×1
+- scene graphs · ×1
+- scene-graph · ×1
+- software rasterisers · ×1
+- video games · ×1
+- web browser · ×1
+

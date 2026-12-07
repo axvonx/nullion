@@ -1,0 +1,893 @@
+{
+ "Agentforce": [
+  {
+   "source": "model memory",
+   "under": "calibration probe (claude-sonnet-5-5)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Alexaphone": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "Alexaphone",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "AliGenie": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "AliGenie",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "AliGenie",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "AliGenie",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Amazon Q Business": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "What is Amazon Q Business?",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Apertus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Apertus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Apertus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "AutoGPT": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "AutoGPT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BlackBerry Assistant": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "BlackBerry Assistant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Braina": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Braina",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Braina",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Braina",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 56",
+   "text": "Braina",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "BuddhaBot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "BuddhaBot",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 58",
+   "text": "BuddhaBot",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Butler in a Box": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Butler in a Box",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "Butler in a Box",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "CALO": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "CALO",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "CarynAI": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "CarynAI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Celia": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Celia",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Celia",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Celia",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 59",
+   "text": "Celia (virtual assistant)",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Chai": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Chai",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Charlix": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Charlix",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "ChatGLM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "ChatGLM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "ChatGPT": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "GPT-3",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "GPT",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Claude Code": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Claude Code",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Duer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Duer",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Einstein Bots": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Evi": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Evi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Evi",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "FreeHAL": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "FreeHAL",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 84",
+   "text": "FreeHAL",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Friend": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Friend",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 85",
+   "text": "Friend (product)",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GLM": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "GLM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "GLM",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 87",
+   "text": "GLM (AI)",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "GLM 5.2": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "GLM 5.2",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Genspark": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Genspark",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 100",
+   "text": "Genspark",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Google Now": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Google Now",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "Google Now",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Harvey": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "Harvey",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Humane AI Pin": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Ai Pin",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "IBM Watson": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "IBM Watson",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Infobot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Infobot",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Internxt AI": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Internxt AI",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "JARVIS": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "J.A.R.V.I.S",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jasper": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "https://github.com/jasperproject",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Jasper Chat": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Jasper Chat",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Jeeney AI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Jeeney AI",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Jeeney AI",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 109",
+   "text": "Jeeney AI",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Jibo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "JIBO",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Julia": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kagi Assistant": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "Kagi Assistant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kalliope": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "https://github.com/kalliope-project",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Knowledge Navigator": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Knowledge Navigator",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Kuki AI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Kuki",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Lenny": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Lenny",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Lenny",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Lenny",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 115",
+   "text": "Lenny (chatbot)",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Lumo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Lumo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Lumo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Lumo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 22",
+   "text": "Lumo",
+   "under": "Repology fdroid category AI Chat (package names)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 117",
+   "text": "Lumo (AI assistant)",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Lyra": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "Lyra",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "M": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "M",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Manus": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Manus",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Copilot": [
+  {
+   "source": "batch-00.txt line 147",
+   "text": "Sydney (Microsoft)",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Microsoft Voice Command": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Microsoft Voice Command",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mistral Vibe": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Mistral Vibe",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Mistral Vibe",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "Mistral Vibe",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 122",
+   "text": "Mistral Vibe",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Ms. Dewey": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Ms. Dewey",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Muse Glimmer": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Muse Glimmer",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "Muse Spark": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Muse Spark",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 123",
+   "text": "Muse Spark",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "unsure-recheck",
+   "when": "2026-12-06"
+  }
+ ],
+ "My Friend Cayla": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "My Friend Cayla",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Mya": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Mya",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "Mya",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Negobot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Negobot",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 125",
+   "text": "Negobot",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Neon": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "https://github.com/NeonGeckoCom",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Neuroflash": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Neuroflash",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Nina": [
+  {
+   "source": "model memory",
+   "under": "memory.json (?)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenAI Codex": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "OpenAI Codex",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 127",
+   "text": "OpenAI Codex",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenAssistant": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Open Assistant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenClaw": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "OpenClaw",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "OpenClaw",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "OpenVoiceOS": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "https://github.com/OpenVoiceOS",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Perplexity": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Perplexity",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Perplexity",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Qwen": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Qwen",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "Qwen",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Rhasspy": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "https://github.com/rhasspy",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SEPIA": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "https://github.com/SEPIA-Framework",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "SILVIA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Virtual_assistants",
+   "text": "SILVIA",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Sergeant STAR": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "SGT STAR",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Speaktoit Assistant": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Speaktoit Assistant",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Speaktoit",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Stephanie": [
+  {
+   "source": "https://www.mediawiki.org/wiki/Voice_assistants_and_Wikimedia",
+   "text": "https://github.com/slapbot/stephanie-va",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "Tencent Yuanbao": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Tencent Yuanbao",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Tencent Yuanbao",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "The Digital Village": [
+  {
+   "source": "https://de.wikipedia.org/wiki/Liste_von_Chatbots",
+   "text": "The Digital Village",
+   "via": "authority-finds.py (chatbot.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "True Knowledge": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "True Knowledge",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "True Knowledge",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Verbot": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Verbot",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Category:Chatbots",
+   "text": "Verbot",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 152",
+   "text": "Verbot",
+   "under": "Wikipedia Category:Chatbots (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vicuna": [
+  {
+   "source": "https://en.wikipedia.org/wiki/List_of_chatbots",
+   "text": "Vicuna",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "Vlingo": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Virtual_assistant",
+   "text": "Vlingo",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

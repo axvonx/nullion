@@ -1,0 +1,77 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06)
+
+## cryptographic-hash-function · Name a cryptographic hash function
+- AquaHash [ 18 ] · ×1
+- Argon2 · ×1
+- Authentication protocol · ×1
+- Avalanche effect · ×1
+- BSD checksum · ×1
+- Balloon · ×1
+- Brute-force attack · ×1
+- CAESAR Competition · ×1
+- CSWP · ×1
+- Catena · ×1
+- CityHash [ 4 ] · ×1
+- Classical cipher · ×1
+- Collision attack · ×1
+- Common functions · ×1
+- Cryptographic nonce · ×1
+- Cryptographic primitive · ×1
+- Cryptographic protocol · ×1
+- Cyclic redundancy check · ×1
+- Damm algorithm · ×1
+- Digital signature · ×1
+- End-to-end encryption · ×1
+- FIPS · ×1
+- FOIA · ×1
+- Falkhash [ 16 ] · ×1
+- FarmHash [ 5 ] · ×1
+- Fast-Hash [ 3 ] · ×1
+- Gilles Van Assche · ×1
+- GxHash [ 10 ] · ×1
+- HAIFA construction · ×1
+- Hash-based cryptography · ×1
+- HighwayHash [ 22 ] · ×1
+- History of cryptography · ×1
+- IR · ×1
+- Insecure channel · ×1
+- Internet Checksum · ×1
+- Intrinhash [ 17 ] · ×1
+- Jenkins hash function · ×1
+- Jennifer Seberry · ×1
+- Key derivation function · ×1
+- Key-based routing · ×1
+- Length extension attack · ×1
+- List of hash functions · ×1
+- Luhn algorithm · ×1
+- Lyra2 · ×1
+- Makwa · ×1
+- MeiHash [ 19 ] · ×1
+- Merkle tree · ×1
+- Message authentication · ×1
+- MetroHash [ 6 ] · ×1
+- OSDB hash [ 14 ] · ×1
+- One-key MAC · ×1
+- Outline of cryptography · ×1
+- PJW hash / ELF hash · ×1
+- Pearson hashing · ×1
+- Perceptual hashing · ×1
+- Pseudorandom noise · ×1
+- Public-key cryptography · ×1
+- Quantum cryptography · ×1
+- Rabin fingerprint · ×1
+- SYSV checksum · ×1
+- Side-channel attack · ×1
+- Subliminal channel · ×1
+- Symmetric-key algorithm · ×1
+- Trapdoor function · ×1
+- Trusted timestamping · ×1
+- Unique Block Iteration · ×1
+- Universal hashing · ×1
+- Verhoeff algorithm · ×1
+- X · ×1
+- Zobrist hashing · ×1
+- Zooko Wilcox-O'Hearn · ×1
+- pHash [ 11 ] · ×1
+- v t e Cryptography · ×1
+- xxHash [ 8 ] · ×1

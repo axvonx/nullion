@@ -190,3 +190,21 @@ Bit Flip:
 | links | done | 16 |
 | precision | done | 13 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 05:26 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (19): .SUNW_ancillary, .SUNW_cap, .note, .SUNW_symsort, .SUNW_syminfo, .conflict, .data1, .debug, .gptab, .lbss, .ldata, .line, .lit8, .lrodata, .preinit_array, .rodata1, .sbss, .sdata, .symtab_shndx.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/elf-section.md: 0.
+- Left for you in the Inbox: 0 (0 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 14:16 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (12): .SUNW_bss, .SUNW_capchain, .SUNW_capinfo, .SUNW_ctf, .SUNW_dynsymnsort, .SUNW_dynsymsort, .SUNW_dyntlssort, .SUNW_ldynsym, .SUNW_move, .SUNW_symtabnsort, .SUNW_symtabsort, .SUNW_symtlssort.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/elf-section.md: 1.
+- Left for you in the Inbox: 5 (5 unsure, 0 titles to name, 0 clash with a tiered name).

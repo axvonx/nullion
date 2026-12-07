@@ -1,0 +1,330 @@
+# Missed-guess triage: documentation-generator.md (2026-12-06)
+
+## documentation-generator · Name a documentation generator
+
+- AFFiNE (×1): not an answer: It is a knowledge-base and workspace app, not a documentation generator.
+- API Blueprint (×1): not an answer: It is a Markdown-based API description format written in separate files, not generated from source comments or annotations.
+- API Console (×1): not an answer: It renders existing OpenAPI specs in a browser and does not build documentation from source comments.
+- API Evangelist (×1): not an answer: It is a blog and API-industry commentary, not a tool.
+- API Flow (×1): not an answer: I am not aware of a documentation generator by this name.
+- API Guidelines (×1): not an answer: This is a generic term for design standards, not a named tool.
+- API Metrics (×1): not an answer: This is a generic term for monitoring measurements, not a documentation tool.
+- API Sprout (×1): not an answer: I am not aware of a documentation generator by this name.
+- API Stylebook (×1): not an answer: It is a style guide concept, not a documentation generator.
+- API-University (×1): not an answer: It is an educational resource, not a documentation generator.
+- APIGateway (×1): not an answer: It is an API management and routing service, not a documentation generator.
+- APITree (×1): not an answer: I am not aware of a documentation generator by this name.
+- APImetrics (×1): not an answer: It is an API monitoring service, not a documentation generator.
+- APSL (×1): not an answer: It is the Apple Public Source License, not a documentation tool.
+- About (×1): not an answer: It is a generic word, not a documentation generator.
+- Accessibility (×1): not an answer: It is a generic concept, not a documentation generator.
+- Actions (×1): not an answer: It is a generic word, not a documentation generator.
+- Activity (×1): not an answer: It is a generic word, not a documentation generator.
+- Advisories (×1): not an answer: It is a generic word, not a documentation generator.
+- All Features (×1): not an answer: It is a generic phrase, not a documentation generator.
+- All services (×1): not an answer: It is a generic phrase, not a documentation generator.
+- Animockup (×1): not an answer: It is a mockup and animation tool, not a documentation generator.
+- ApiDoc (×1): **to the Inbox** as apiDoc (leak): apiDoc generates REST API documentation from special comment blocks in source code.
+- Apiary (×1): not an answer: It is a hosted API design platform that writes specs separately and does not generate docs from source comments.
+- Apicurio Studio (×1): not an answer: It is an API design editor for OpenAPI specs, not a generator from source comments.
+- Apidog (×1): not an answer: It is an API design and testing platform, not a tool that builds reference docs from source comments or annotations.
+- Apigee (×1): not an answer: It is an API management platform, not a documentation generator.
+- Apple Inc (×1): not an answer: It is a company, not a tool.
+- Archives (×1): not an answer: It is a generic word, not a named tool.
+- Artistic (×1): not an answer: It is a software license, not a documentation tool.
+- AsciiDoc (×1): not an answer: It is a markup language, not a tool that extracts docs from source code.
+- Asciidoctor (×1): not an answer: It converts AsciiDoc text files but does not extract reference docs from source comments.
+- AsyncAPI (×1): not an answer: It is a specification for event-driven APIs, and its generator works from spec files rather than source comments.
+- Awesome (×1): not an answer: It refers to curated lists, not a documentation generator.
+- Awesome README (×1): not an answer: It is a guide for writing READMEs, not a generator.
+- Beautiful Docs (×1): not an answer: I am not aware of a real documentation generator by this name.
+- Biel.ai (×1): not an answer: I am unsure it builds reference docs from source code comments.
+- Blog (×1): not an answer: It is a generic word, not a named tool.
+- Books (×1): not an answer: It is a generic word, not a named tool.
+- Branches (×1): not an answer: It is a version-control concept, not a documentation tool.
+- C# Docfx (×1): the model's name 'DocFX' is already in the bank: DocFX is Microsoft's generator that builds API reference docs from C# XML doc comments.
+- C4 model (×1): not an answer: It is an architecture diagramming model, not a documentation generator.
+- C4-Builder (×1): not an answer: I am unsure it generates documentation from source code.
+- C4-PlantUML (×1): not an answer: It is a PlantUML library for drawing C4 diagrams, not a source-based doc generator.
+- C4Sharp (×1): not an answer: I am unsure it is a real documentation generator.
+- CC0-1.0 license (×1): not an answer: It is a license, not a tool.
+- CHM (×1): not an answer: It is a compiled help file format, not a tool that generates docs from source comments.
+- CONTRIBUTING.md (×1): not an answer: It is a project file, not a documentation generator.
+- CWEB (×1): **to the Inbox** as CWEB (race): CWEB is a literate programming system that extracts documentation from source comments and typesets it.
+- Call graph (×1): not an answer: It is a program analysis concept, not a documentation generator.
+- CasePolice (×1): not an answer: Not a documentation generator; no known tool by this name builds reference docs from source.
+- Certifications (×1): not an answer: A credential, not a software tool.
+- Cflow (×1): not an answer: A C call-graph analyser, not a tool that generates reference documentation from comments.
+- Chakram (×1): not an answer: An HTTP API testing framework, not a documentation generator.
+- Changelog (×1): not an answer: A type of document, not a named tool.
+- Code (×1): not an answer: Too generic to name a specific documentation generator.
+- Code Hike (×1): not an answer: A tool for annotated code in blogs and presentations, not generated API reference docs.
+- CodeAlmanac (×1): not an answer: Not a recognised documentation generator.
+- CodeDoc AI (×1): not an answer: Not a recognised, established documentation generator.
+- Commercial (×1): not an answer: An adjective, not a named tool.
+- Commits (×1): not an answer: Version-control records, not a documentation generator.
+- Communities (×1): not an answer: Not a software tool.
+- Community (×1): not an answer: Not a software tool.
+- Community Forum (×1): not an answer: A discussion site type, not a documentation generator.
+- Company About (×1): not an answer: A web page, not a documentation generator.
+- Confluence (×1): not an answer: A wiki, which is authored manually rather than generated from source comments.
+- Contact (×1): not an answer: A web page, not a software tool.
+- Contributing (×1): not an answer: A type of document, not a named tool.
+- Courses (×1): not an answer: Not a software tool.
+- DapperDox (×1): not an answer: Renders API docs from OpenAPI specification files rather than from source code comments or annotations.
+- Dashboards (×1): not an answer: A type of UI, not a documentation generator.
+- DeepDocs (×1): not an answer: Not a recognised reference documentation generator from source comments.
+- Dependabot (×1): not an answer: A dependency-update bot, not a documentation generator.
+- DevDocs (×1): not an answer: A documentation aggregator that hosts existing docs rather than generating them from source.
+- Diagramming (×1): not an answer: A general activity, not a named documentation generator.
+- Diff (×1): not an answer: A text-comparison concept and tool, not a documentation generator.
+- Digest (×1): not an answer: Not a documentation generator.
+- Discussions (×1): not an answer: A GitHub forum feature, not a documentation generator.
+- DocBook (×1): not an answer: An XML documentation schema, not a tool that generates docs from source comments.
+- DocOps (×1): not an answer: A general practice term, not a named documentation generator.
+- DocOps Lab (×1): not an answer: No known documentation generator by this name.
+- Docbox (×1): not an answer: No known documentation generator by this name.
+- Docker (×1): not an answer: A container platform, not a documentation generator.
+- Docmost (×1): not an answer: A wiki-style documentation platform, not a generator from source comments.
+- Docs (×1): not an answer: A generic term, not a named tool.
+- Docs as Code (×1): not an answer: A methodology, not a named tool.
+- Docs.rs (×1): **to the Inbox** as docs.rs (leak): Builds and hosts Rust API reference docs from source doc comments via rustdoc.
+- Docstring AI (×1): not an answer: Writes docstrings rather than building reference documentation.
+- Doctave (×1): not an answer: A docs hosting platform built on Markdown and OpenAPI, not source-comment extraction.
+- Documentation (×1): not an answer: A generic term, not a named tool.
+- Documize (×1): not an answer: A wiki and knowledge base, not a generator from source code.
+- Docus (×1): not an answer: A Markdown docs framework, not generation from source comments.
+- Docz (×1): not an answer: An MDX-based docs tool, not primarily generated from source comments.
+- DokuWiki (×1): not an answer: A wiki engine, not a documentation generator.
+- Dredd (×1): not an answer: An API testing tool that validates docs, not a generator.
+- Driver.js (×1): not an answer: A UI product-tour library, unrelated to documentation generation.
+- EPUB (×1): not an answer: An ebook file format, not a documentation generator.
+- ESDoc (×1): **to the Inbox** as ESDoc (race): A JavaScript documentation generator that builds docs from source comments.
+- EUPL (×1): not an answer: A software license, not a documentation generator.
+- Ecosyste.ms (×1): not an answer: A package and project metadata service, not a documentation generator.
+- Elements (×1): not an answer: A generic word, not a documentation generator.
+- Enterprises (×1): not an answer: A generic word, not a documentation generator.
+- Example (×1): not an answer: A generic word, not a documentation generator.
+- Examples (×1): not an answer: A generic word, not a documentation generator.
+- Excalidraw (×1): not an answer: A whiteboard drawing tool, not a documentation generator.
+- Explanation (×1): not an answer: A generic word, not a documentation generator.
+- Federated Wiki (×1): not an answer: A wiki system, not a tool that builds docs from source comments.
+- Fern (×1): not an answer: Builds API docs from OpenAPI or Fern definition files rather than from source code comments or annotations.
+- Flameshot (×1): not an answer: A screenshot tool, not a documentation generator.
+- Formats (×1): not an answer: A generic word, not a documentation generator.
+- Funds (×1): not an answer: A generic word, not a documentation generator.
+- Gatsby (×1): not an answer: A static site generator for web pages, not a source-comment documentation generator.
+- General Tools (×1): not an answer: A generic phrase, not a documentation generator.
+- Generator name (×1): not an answer: A placeholder phrase from the prompt, not a named tool.
+- GitBook (×1): not an answer: A hosted docs publishing platform that is not built from source code comments.
+- GitBook AI (×1): not an answer: An AI feature of a docs platform, not a source-comment documentation generator.
+- GitHub (×1): not an answer: A code hosting platform, not a documentation generator.
+- GitHub Pages (×1): not an answer: A static hosting service, not a documentation generator.
+- GitHub Sponsors (×1): not an answer: A funding program, not a documentation generator.
+- GitHub Status (×1): not an answer: A service status page, not a documentation generator.
+- GitHub Wiki (×1): not an answer: A wiki feature, not a tool that generates docs from source comments.
+- Glow (×1): not an answer: A terminal Markdown renderer, not a documentation generator.
+- Go Doc Comments (×1): not an answer: Names Go's doc comment syntax rather than a generator tool (godoc is the tool).
+- Goa Design (×1): not an answer: A design-first API framework that generates from its own DSL, not from source comments.
+- Gollum (×1): not an answer: A Git-backed wiki engine, not a documentation generator from source comments.
+- Government (×1): not an answer: A general word, not a documentation generator.
+- GraphDoc (×1): not an answer: Unsure whether it is a real documentation generator, so not counted.
+- GraphQL (×1): not an answer: A query language and specification, not a documentation generator.
+- GraphQLDocs (×1): not an answer: Unsure whether it is a real named documentation generator, so not counted.
+- Guidelines (×1): not an answer: A generic word, not a documentation generator.
+- HAL Examples (×1): not an answer: Not a named documentation generator.
+- HTML (×1): not an answer: A markup language, not a documentation generator.
+- HTTPie (×1): not an answer: An HTTP client, not a documentation generator.
+- Healthcare (×1): not an answer: Not a computing tool.
+- Heroku (×1): not an answer: A cloud platform, not a documentation generator.
+- Hexo (×1): not an answer: A blog static site generator that does not build reference docs from source comments.
+- Hoppscotch (×1): not an answer: An API client, not a documentation generator.
+- How-to guides (×1): not an answer: A documentation type from the Diátaxis framework, not a tool.
+- How-to template (×1): not an answer: A generic template term, not a named tool.
+- Hugo (×1): not an answer: A general static site generator that does not build reference docs from source comments.
+- Insights (×1): not an answer: A generic word, not a documentation generator.
+- Insomnia (×1): not an answer: An API client, not a documentation generator.
+- Integrations (×1): not an answer: A generic word, not a documentation generator.
+- Issues (×1): not an answer: A generic word, not a documentation generator.
+- JDiff (×1): **to the Inbox** as JDiff (heisenbug): A Javadoc doclet that generates HTML API change documentation from Java source.
+- JSON Schema (×1): not an answer: A specification for describing JSON data, not a documentation generator.
+- JSON Server (×1): not an answer: A mock REST server, not a documentation generator.
+- Jamdesk (×1): not an answer: A hosted docs platform that does not build reference docs from source comments.
+- JavaScript 9 (×1): not an answer: Not a real named tool or language version.
+- Jeff Atwood (×1): not an answer: A person, not a tool.
+- Jekyll (×1): not an answer: Jekyll is a static site generator for blogs and sites, not a tool that builds reference docs from source comments.
+- Kap (×1): not an answer: Kap is a macOS screen recorder, not a documentation tool.
+- Kapa.ai (×1): not an answer: Kapa.ai is an AI assistant for answering questions over existing docs, not a documentation generator.
+- Karate (×1): not an answer: Karate is an API testing framework, not a documentation generator.
+- KindPng (×1): not an answer: KindPng is an image compression website.
+- Knowledge Base (×1): not an answer: This is a generic term, not a named documentation generator.
+- Kong (×1): not an answer: Kong is an API gateway and management platform, not a documentation generator.
+- Kotlin Dokka (×1): the model's name 'Dokka' is already in the bank: Dokka is the official Kotlin documentation engine that generates API reference docs from KDoc comments.
+- LGPL (×1): not an answer: LGPL is a software license, not a documentation generator.
+- LaTeX (×1): not an answer: LaTeX is a typesetting system, not a tool that generates documentation from source comments.
+- LanguageTool (×1): not an answer: LanguageTool is a grammar and style checker.
+- Larry Wall (×1): not an answer: Larry Wall is the creator of Perl, a person rather than a documentation generator.
+- License Parser (×1): not an answer: This is a generic description, not a named documentation generator.
+- Localization (×1): not an answer: Localization is a general process, not a named documentation generator.
+- Log4brains (×1): not an answer: Log4brains builds sites from architecture decision record markdown files, not from source code comments or annotations.
+- Logseq (×1): not an answer: Logseq is a note-taking and knowledge management app.
+- LucidChart (×1): not an answer: Lucidchart is a diagramming tool.
+- Lucidchart (×1): not an answer: Lucidchart is a diagramming tool.
+- LucyBot (×1): not an answer: LucyBot is not a known documentation generator.
+- Lychee (×1): not an answer: Lychee is a link checker.
+- MIT (×1): not an answer: MIT is a software license, not a documentation generator.
+- Magidoc (×1): **to the Inbox** as Magidoc (heisenbug): Magidoc generates static API documentation sites from GraphQL schema descriptions.
+- Mammoth (×1): not an answer: Mammoth converts Word documents to HTML, not source code to reference docs.
+- Manage cookies (×1): not an answer: This is a browser action, not a documentation generator.
+- Manufacturing (×1): not an answer: Manufacturing is a general industry term, not a documentation generator.
+- MarkText (×1): not an answer: A Markdown editor, not a tool that generates reference docs from source code.
+- Markdoc (×1): not an answer: A Markdown-based authoring syntax for hand-written docs, not generated from source comments.
+- Markdown (×1): not an answer: A lightweight markup format, not a documentation generator.
+- Markdown 1 (×1): not an answer: Not a recognised tool; it refers to the Markdown format.
+- Markdown-it (×1): not an answer: A Markdown parser library, not a documentation generator.
+- MediaWiki (×1): not an answer: Wiki software for collaborative pages, not generated from source code.
+- Mermaid (×1): not an answer: A diagramming and charting tool, not a reference documentation generator.
+- Microsoft (×1): not an answer: A company name, not a tool.
+- Mock Servers 4 (×1): not an answer: Not a recognised tool; it refers to API mock servers generally.
+- MockServer (×1): not an answer: An API mocking and testing tool, not a documentation generator.
+- Mockoon (×1): not an answer: An API mocking desktop app, not a documentation generator.
+- Moesif (×1): not an answer: An API analytics platform, not a documentation generator.
+- More Topics (×1): not an answer: Not a tool; it is a generic phrase.
+- MrDoc (×1): not an answer: A Markdown-based online documentation system, not generated from source code comments.
+- Ms-PL (×1): not an answer: A software licence, not a tool.
+- MscGen (×1): not an answer: A message sequence chart generator, not a reference documentation generator.
+- Multimedia (×1): not an answer: A general term, not a tool.
+- Mustache 1 (×1): not an answer: A templating language, not a documentation generator.
+- NERD Commenter (×1): not an answer: A Vim plugin for toggling code comments, not a documentation generator.
+- NSwag (×1): **to the Inbox** as NSwag (race): Generates OpenAPI API documentation from .NET code, including XML doc comments and annotations.
+- Name (×1): not an answer: A generic word, not a tool.
+- Netlify (×1): not an answer: A web hosting and deployment platform, not a documentation generator.
+- Nonprofits (×1): not an answer: A category of organisations, not a tool.
+- Notifications (×1): not an answer: A general term, not a tool.
+- Notula (×1): not an answer: Not a recognised documentation tool.
+- OmniGraffle (×1): not an answer: A diagramming app from OmniGroup, not a tool that builds documentation from source comments.
+- Open Collective (×1): not an answer: A funding platform for open-source projects, not a documentation tool.
+- OpenAPI (×1): not an answer: An API description specification; it is not a tool that generates docs from code comments.
+- OpenAPI Map (×1): not an answer: No well-known documentation tool by this name that I can confirm.
+- OpenRPC (×1): not an answer: A specification for JSON-RPC APIs, not a documentation generator from source code.
+- Other Types (×1): not an answer: Not a named tool or product.
+- PDF (×1): not an answer: A file format, not a documentation generator.
+- Pa11y (×1): not an answer: An accessibility testing tool, not a documentation generator.
+- Packages (×1): not an answer: A generic term, not a named tool.
+- Pact (×1): not an answer: A consumer-driven contract testing tool, not a documentation generator.
+- Pandoc (×1): not an answer: A general document converter that transforms markup, not a tool that builds API docs from source comments.
+- Papers (×1): not an answer: A reference manager app, not a documentation generator.
+- Partners (×1): not an answer: A generic term, not a named tool.
+- Petstore Kafka (×1): not an answer: Not a documentation generator; it is not a recognised tool by this name.
+- PlantUML (×1): not an answer: A text-to-diagram tool, not one that builds documentation from source comments.
+- PostScript (×1): not an answer: A page description language, not a documentation generator.
+- Postman (×1): not an answer: An API client and testing tool, not a generator of docs from source code comments.
+- Pricing (×1): not an answer: A generic term, not a named tool.
+- Prism (×1): not an answer: A syntax highlighter or API mock server, not a documentation generator.
+- Privacy (×1): not an answer: A generic term, not a named tool.
+- Pull requests 3 (×1): not an answer: Not a tool; it reads as a GitHub pull request reference.
+- Python (×1): not an answer: A programming language, not a documentation generator, though pydoc is a separate tool.
+- QuickType (×1): not an answer: A code generator for types from JSON or schemas, not a documentation generator.
+- RAML to HTML (×1): not an answer: Renders RAML spec files, not source code comments or annotations, so it falls outside the accepted definition.
+- README template (×1): not an answer: A generic template concept, not a named tool.
+- README.md (×1): not an answer: A Markdown file, not a documentation generator.
+- README_zh.md (×1): not an answer: A Chinese-language README file, not a documentation generator.
+- REST-Assured (×1): not an answer: A Java library for testing REST APIs, not a documentation generator.
+- RTF (×1): not an answer: Rich Text Format, a document file format rather than a generator.
+- Raml2Html (×1): not an answer: Renders HTML docs from RAML API specs, not from source code comments or annotations.
+- RapiDoc (×1): not an answer: Renders API docs from OpenAPI specs, not from source code comments or annotations.
+- RapidAPI (×1): not an answer: An API marketplace platform, not a documentation generator.
+- Read the Docs (×1): not an answer: A hosting service that builds docs using other tools, not a generator itself.
+- ReadMe (×1): not an answer: A hosted API documentation platform, not a source-comment generator.
+- ReadTheDocs (×1): not an answer: A hosting service that builds docs using other tools, not a generator itself.
+- Readme (×1): not an answer: A hosted API documentation platform, not a source-comment generator.
+- Readme AI (×1): not an answer: An AI README writer, not a generator driven by source comments.
+- Redocly (×1): not an answer: A company and toolset for OpenAPI docs, not a source-comment generator.
+- Reload (×1): not an answer: Not a documentation generator.
+- Remarkable (×1): not an answer: A Markdown parser or e-ink tablet, not a documentation generator.
+- Repositories (×1): not an answer: A generic term, not a named tool.
+- Resource center (×1): not an answer: A generic term, not a named tool.
+- Resources 15 (×1): not an answer: Not a named documentation generator.
+- Ruby (×1): not an answer: A programming language, not a documentation generator.
+- Rust Rustdoc (×1): the model's name 'rustdoc' is already in the bank: Rust's built-in tool that builds reference docs from doc comments in source.
+- SBOM Parser (×1): not an answer: Parses software bills of materials, not a documentation generator.
+- SQL SchemaSpy (×1): not an answer: SchemaSpy documents databases from schema metadata, not source comments.
+- SYDI (×1): not an answer: Documents IT systems from scans and configs, not source code comments.
+- Sabledocs (×1): not an answer: Not a recognized documentation generator.
+- SchemaSpy (×1): not an answer: Documents databases from schema metadata, not source code comments.
+- ScreenToGif (×1): not an answer: It is a screen recorder for making GIFs, not a documentation generator.
+- Screenity (×1): not an answer: It is a browser screen recorder, not a documentation generator.
+- Seafile (×1): not an answer: It is a file sync and share server, not a documentation generator.
+- Security (×1): not an answer: This is a generic word, not a named documentation generator.
+- Series (×1): not an answer: This is a generic word, not a named documentation generator.
+- Shepherd (×1): not an answer: Shepherd.js is a user onboarding tour library, not a documentation generator.
+- Simon Marlow (×1): not an answer: This is a person, not a documentation tool.
+- Site Builder (×1): not an answer: This is a generic phrase, not a named documentation generator.
+- Skip to content (×1): not an answer: This is a web accessibility link label, not a documentation generator.
+- Slidev (×1): not an answer: It is a presentation slide tool, not a documentation generator.
+- SoapUI (×1): not an answer: It is an API testing tool, not a documentation generator.
+- Sourcey (×1): not an answer: I am unsure whether it builds reference docs from source comments or annotations.
+- Speccy (×1): not an answer: It is an OpenAPI linter and viewer, and I am unsure it builds docs from source code.
+- SpectaQL (×1): **to the Inbox** as SpectaQL (leak): It generates static API reference docs from GraphQL schema descriptions, which are annotations.
+- Spectaql (×1): already added to the Inbox earlier in this run: It generates static API reference docs from GraphQL schema descriptions, which are annotations.
+- Sponsors (×1): not an answer: This is a GitHub page or generic word, not a documentation generator.
+- Star 194 (×1): not an answer: This is not a recognized documentation generator.
+- Starlight (×1): not an answer: It is an Astro documentation site theme that does not build reference docs from source comments.
+- Startups (×1): not an answer: This is a generic word, not a documentation generator.
+- Status (×1): not an answer: This is a generic word, not a documentation generator.
+- Stoplight (×1): not an answer: It is an API design platform that renders specs, not a tool that generates docs from source code.
+- Storybook (×1): **to the Inbox** as Storybook (leak): It builds component documentation from code annotations and story files, using docgen from JSDoc comments.
+- Structurizr (×1): not an answer: It is an architecture-diagram-as-code tool, and I am unsure it builds reference docs from source comments.
+- Style Guides (×1): not an answer: This is a generic phrase, not a named documentation generator.
+- Summary (×1): not an answer: This is a generic word, not a documentation generator.
+- Support (×1): not an answer: A generic word, not a documentation generator.
+- Surge (×1): not an answer: Not a documentation generator.
+- Swag (×1): **to the Inbox** as Swag (leak): swaggo/swag generates Swagger API docs from Go source annotations.
+- Swagger Blog (×1): not an answer: A blog about Swagger, not a tool.
+- Swagger Codegen (×1): not an answer: Generates client and server code from OpenAPI specs, not from source comments or annotations.
+- Swiftdoc (×1): **to the Inbox** as SwiftDoc (leak): SwiftDoc is a documentation generator for Swift that builds docs from source doc comments.
+- Swimm document (×1): not an answer: Swimm is a platform for writing code-linked docs by hand, not a generator from source comments.
+- TSDoc (×1): not an answer: A comment syntax standard for TypeScript, not a generator itself.
+- Tags (×1): not an answer: A generic word, not a documentation generator.
+- TeXtidote (×1): not an answer: A LaTeX writing and proofreading tool, not a documentation generator.
+- Tenacity (×1): not an answer: A Python retry library, unrelated to documentation.
+- Terminalizer (×1): not an answer: Records terminal sessions as GIFs, not documentation.
+- Terms (×1): not an answer: A generic word, not a documentation generator.
+- Timeline (×1): not an answer: A generic word, not a documentation generator.
+- TomDoc for Ruby (×1): not an answer: TomDoc is a comment convention; the generator for it is YARD, and this guess names neither generator.
+- Training (×1): not an answer: A generic word, not a documentation generator.
+- Trending repos (×1): not an answer: A GitHub feature, not a documentation generator.
+- Trilium Notes (×1): not an answer: A note-taking app, not a documentation generator.
+- Trupeer (×1): not an answer: A product demo and video tool, not a documentation generator.
+- Trust Center (×1): not an answer: A generic term, not a documentation generator.
+- Tutorial (×1): not an answer: A generic word, not a documentation generator.
+- Tyk (×1): not an answer: An API gateway, not a documentation generator.
+- TypeScript 4 (×1): not an answer: A language version, not a documentation generator.
+- Understand (×1): not an answer: A code analysis tool; its documentation features are not a clear match for the prompt.
+- Unlicense (×1): not an answer: A software license, not a documentation generator.
+- Unsplash (×1): not an answer: A stock photo service, not a documentation tool.
+- Vercel (×1): not an answer: A hosting and deployment platform, not a documentation generator.
+- View all files (×1): not an answer: Not a named tool.
+- VimWiki (×1): not an answer: A Vim wiki plugin for writing notes, not a generator that reads source comments.
+- Visual Expert (×1): not an answer: Not a recognised documentation generator.
+- VuePress (×1): not an answer: A Markdown static site generator, not one that builds reference docs from source comments.
+- Web (×1): not an answer: Too generic to be a named tool.
+- WebAIM (×1): not an answer: An accessibility organisation and its tools, not a documentation generator.
+- What is DocOps (×1): not an answer: A question, not a tool name.
+- Why GitHub (×1): not an answer: Not a tool name.
+- Wiki Builder (×1): not an answer: Generic term, not a recognised documentation generator.
+- Wiki Pilot (×1): not an answer: Not a recognised documentation generator.
+- Wiki.js (×1): not an answer: A wiki application, not a generator built from source comments.
+- WireMock (×1): not an answer: An HTTP mocking tool for testing, not a documentation generator.
+- World Music API (×1): not an answer: Not a documentation tool.
+- Write the Docs (×1): not an answer: A community of documentation practitioners, not a tool.
+- XML (×1): not an answer: A markup format, not a documentation generator.
+- Zeal (×1): not an answer: An offline documentation browser, not a generator.
+- docToolchain (×1): not an answer: A docs-as-code toolchain for AsciiDoc, not one that extracts reference docs from source comments.
+- drf-yasg (×1): **to the Inbox** as drf-yasg (race): Generates Swagger/OpenAPI docs from Django REST Framework code and docstrings.
+- ecosyste.ms (×1): not an answer: A package and project metadata service, not a documentation generator.
+- fpdoc (×1): **to the Inbox** as fpdoc (heisenbug): The Free Pascal documentation generator that builds reference docs from source comments.
+- gRPC (×1): not an answer: An RPC framework, not a documentation generator.
+- iScribby (×1): not an answer: Not a recognised documentation generator.
+- mkd (×1): not an answer: Not a recognised documentation generator.
+- perldoc (×1): **to the Inbox** as perldoc (leak): Perl's POD tool that renders documentation embedded in source code, including HTML output, though it is primarily a viewer.

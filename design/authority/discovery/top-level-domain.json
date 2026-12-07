@@ -1,0 +1,28 @@
+{
+ "pages": [
+  {
+   "url": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+   "why": "IANA's official plain-text list of every TLD currently in the root zone, one per line. It is the easiest page to harvest for present-day TLDs."
+  },
+  {
+   "url": "https://www.iana.org/domains/root/db",
+   "why": "IANA Root Zone Database: the official table of all delegated TLDs, including .arpa, with their type (generic, country-code, sponsored, infrastructure, test) and manager."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/List_of_Internet_top-level_domains",
+   "why": "Wikipedia list of all TLDs, with tables for original gTLDs, ccTLDs, IDN ccTLDs, new gTLDs, brand TLDs, test TLDs and deleted or retired TLDs such as .yu, .zr, .tp, .cs, .dd and .an."
+  },
+  {
+   "url": "https://publicsuffix.org/list/public_suffix_list.dat",
+   "why": "Maintained Public Suffix List source file. It contains every ICANN TLD, but it also has second-level suffixes like .co.uk, so keep only rules without a dot."
+  },
+  {
+   "url": "https://domaindetails.com/kb/technical-guides/deprecated-retired-tlds",
+   "why": "List of deprecated and retired TLDs that are no longer in the root. Use it to add past TLDs, and check its dates against IANA and Wikipedia."
+  },
+  {
+   "url": "https://snapshot.internetx.com/en/these-tlds-do-not-exist-anymore/",
+   "why": "Second list of TLDs that no longer exist, to cross-check the past-TLD part of the category."
+  }
+ ]
+}

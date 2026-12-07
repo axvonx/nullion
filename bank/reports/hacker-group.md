@@ -321,3 +321,14 @@ Bit Flip:
 | precision | done | 8 |
 | search | done | 2 |
 | report | running |  |
+
+## Inbox triage
+
+scripts/bank/inbox-triage.py, newest last.
+
+### 2026-12-07 15:05 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (11): Celeb Jihad, Bureau 121, Electronic Disturbance Theater, CyberAv3ngers, Andariel, Cadet Blizzard, Magecart, Cobalt Group, FIN6, TA505, Black Basta.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/hacker-group.md: 0.
+- Left for you in the Inbox: 12 (12 unsure, 0 titles to name, 0 clash with a tiered name).

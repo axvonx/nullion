@@ -1,0 +1,724 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## simd-extension · Name a SIMD extension
+- /vsib · ×1
+- 1-bit · ×1
+- 12-bit · ×1
+- 128-bit · ×1
+- 15-bit · ×1
+- 16-bit · ×1
+- 16-bit → 32-bit · ×1
+- 16-bit → 64-bit · ×1
+- 24-bit · ×1
+- 256-bit · ×1
+- 2x fp64 · ×1
+- 2x int64 · ×1
+- 32-bit · ×1
+- 32-bit → 16-bit · ×1
+- 32-bit → 64-bit · ×1
+- 32-bit → 8-bit · ×1
+- 4-bit · ×1
+- 48-bit · ×1
+- 4x int32 · ×1
+- 512-bit · ×1
+- 64-bit · ×1
+- 64-bit → 16-bit · ×1
+- 64-bit → 32-bit · ×1
+- 64-bit → 8-bit · ×1
+- 68/69</code>*"}},"i":0}}," "]}'> 68/69 * · ×1
+- 78/79</code>*"}},"i":0}}," "]}'> 78/79 * · ×1
+- 8-bit · ×1
+- 8-bit → 32-bit · ×1
+- 8-bit → 64-bit · ×1
+- AI accelerator · ×1
+- AMD "Bobcat · ×1
+- AMD "Jaguar · ×1
+- AMD Excavator processors · ×1
+- AMD FX "Bulldozer · ×1
+- AMD FX "Excavator · ×1
+- AMD FX "Piledriver · ×1
+- AMD K10 · ×1
+- AMD K6 · ×1
+- AMD Software · ×1
+- AMD Wraith · ×1
+- AMD Zen · ×1
+- AMD Zen 4 · ×1
+- AMD Zen 5 · ×1
+- AMD Zen 6 · ×1
+- AMD Zen 6 processors and newer. [ 39 ] · ×1
+- AMD-Vi / VT-d · ×1
+- AMT versions · ×1
+- AMX subset · ×1
+- APX Advanced Performance Extensions · ×1
+- Abstract machine · ×1
+- Active Management Technology · ×1
+- Active Management Technology AMT versions · ×1
+- Add packed integers · ×1
+- Added with SSE · ×1
+- Added with SSE 4.2 · ×1
+- Added with SSE and MMX+ · ×1
+- Added with SSE2 · ×1
+- Added with SSE3 · ×1
+- Added with SSE4.1 · ×1
+- Added with SSE4a · ×1
+- Added with SSSE3 · ×1
+- Address decoder · ×1
+- Address generation unit · ×1
+- Addressing modes · ×1
+- Advanced Programmable Interrupt Controller · ×1
+- Alder Lake · ×1
+- Algorithms · ×1
+- All-pairs shortest path · ×1
+- Alpha MVI · ×1
+- Amdahl's law · ×1
+- Apple Computer · ×1
+- Application-specific · ×1
+- Architecture · ×1
+- Archived · ×1
+- Arithmetic logic unit · ×1
+- Array processing · ×1
+- Arrow Lake · ×1
+- Arrow Lake desktop processors · ×1
+- Arrow Lake-S · ×1
+- Associative processing · ×1
+- Ateji PX · ×1
+- Athlon 64 · ×1
+- Athlon 64 "Venice · ×1
+- Athlon XP · ×1
+- BMI ABM · ×1
+- Barrel shifter · ×1
+- Baseband processor · ×1
+- Basic operation · ×1
+- Belt machine · ×1
+- Beowulf cluster · ×1
+- Bfloat16 · ×1
+- Bill Dally · ×1
+- Binary decoder · ×1
+- Bit Bit-serial · ×1
+- Bit-serial · ×1
+- Branch prediction · ×1
+- Branch predictor · ×1
+- Branch target predictor · ×1
+- Breadth-first search · ×1
+- Bulldozer · ×1
+- By application · ×1
+- C++ AMP · ×1
+- CDC Star-100 · ×1
+- CPU cache · ×1
+- Cache CPU cache · ×1
+- Cache coherence · ×1
+- Cache hierarchy · ×1
+- Cache invalidation · ×1
+- Cache stampede · ×1
+- Cannon Lake · ×1
+- Cascade Lake · ×1
+- Cascade Lake-SP · ×1
+- Category · ×1
+- Cell processor · ×1
+- Cell processor's · ×1
+- Cellular · ×1
+- Cellular automaton · ×1
+- Central processing unit · ×1
+- Centrino · ×1
+- Centrino 2 · ×1
+- Chip carrier · ×1
+- Circuitry · ×1
+- Classic RISC pipeline · ×1
+- ClearSpeed · ×1
+- Clipper architecture · ×1
+- Clock gating · ×1
+- Clock rate · ×1
+- Clock signal · ×1
+- Cloud computing · ×1
+- Clustered multi-thread · ×1
+- Coarray Fortran · ×1
+- Cognitive · ×1
+- Combinational · ×1
+- Comparison · ×1
+- Components · ×1
+- Computer cluster · ×1
+- Computer network · ×1
+- Concurrency · ×1
+- Connection Machine · ×1
+- Control unit · ×1
+- Cool'n'Quiet · ×1
+- Cooper Lake · ×1
+- Cooperative · ×1
+- Coordination · ×1
+- Coprocessor · ×1
+- Core count · ×1
+- Cost efficiency · ×1
+- Cray 1 · ×1
+- Cryptographic · ×1
+- Cycles per instruction · ×1
+- Cypress PSoC · ×1
+- Cyrix 6x86 · ×1
+- DEC Alpha · ×1
+- DWORD- and QWORD-granularity · ×1
+- DWORD- and QWORD-granularity any-to-any permutes · ×1
+- Data Vector · ×1
+- Data buffer · ×1
+- Data cache · ×1
+- Data dependency · ×1
+- Dataflow · ×1
+- Dataflow architecture · ×1
+- Dataflow programming · ×1
+- Datapath · ×1
+- Deadlock · ×1
+- Demultiplexer · ×1
+- Description · ×1
+- Deterministic algorithm · ×1
+- Diamond Rapids · ×1
+- Diamond Rapids Xeon processors and newer · ×1
+- Digital electronics · ×1
+- Direct3D · ×1
+- Discontinued · ×1
+- Distributed · ×1
+- Distributed computing · ×1
+- DragonFly BSD · ×1
+- Duncan's Taxonomy · ×1
+- Duncan's taxonomy · ×1
+- Dynamic voltage scaling · ×1
+- ECMAScript · ×1
+- EDGE TRIPS · ×1
+- ETRAX CRIS · ×1
+- EVEX prefix · ×1
+- EVEX prefixes · ×1
+- EXTRQ xmm,xmm · ×1
+- Eden X4 · ×1
+- Einstein@Home · ×1
+- Elements · ×1
+- EmEditor · ×1
+- Embarrassingly parallel · ×1
+- Embedded system · ×1
+- Endianness · ×1
+- Epiphany architecture · ×1
+- Excavator · ×1
+- Execution · ×1
+- Explicit parallelism · ×1
+- F16C instruction set extension · ×1
+- F2 0F 6F /r · ×1
+- F2 0F 7F /r · ×1
+- FMA instruction set · ×1
+- FMA3 Fused Multiply-Add · ×1
+- FP32 → uint64 · ×1
+- FP64 → int64 · ×1
+- FP64 → uint32 · ×1
+- FP64 → uint64 · ×1
+- False sharing · ×1
+- Family 15h · ×1
+- Finite-state machine · ×1
+- Flat Assembler · ×1
+- Float32x4 · ×1
+- Floating-point Add · ×1
+- Floating-point Divide · ×1
+- Floating-point Multiply · ×1
+- Floating-point Subtract · ×1
+- Floating-point unit · ×1
+- Flynn's 1972 taxonomy · ×1
+- Flynn's Taxonomy · ×1
+- Flynn's taxonomy · ×1
+- Flynn's taxonomy SISD · ×1
+- Free Pascal · ×1
+- Freescale Semiconductor · ×1
+- Functional units · ×1
+- Fused Multiply-Add · ×1
+- GCC 4.9 and newer [ 35 ] · ×1
+- GNU Assembler · ×1
+- GNU C Compiler · ×1
+- GNU Compiler Collection · ×1
+- Galois field · ×1
+- General-purpose registers · ×1
+- Geode LX · ×1
+- Global Arrays · ×1
+- Grand Ridge special-purpose processors and newer · ×1
+- Granite Rapids · ×1
+- Grid computer · ×1
+- Gustafson's law · ×1
+- Half-Precision · ×1
+- Hardware · ×1
+- Hardware acceleration · ×1
+- Hardware accelerators · ×1
+- Hardware scout · ×1
+- Hardwired control unit · ×1
+- Harvard modified · ×1
+- Haswell microarchitecture · ×1
+- Heterogeneous · ×1
+- Hewlett-Packard · ×1
+- Hierarchical · ×1
+- High-bandwidth Digital Content Protection · ×1
+- Host Embedded Controller Interface · ×1
+- Hyper-threading · ×1
+- Hypercomputation · ×1
+- Hyperthreading · ×1
+- ICC 15.0.1 and newer [ 36 ] · ×1
+- ILLIAC IV · ×1
+- INSERTQ xmm,xmm · ×1
+- Ice Lake · ×1
+- Image processor · ×1
+- Implicit parallelism · ×1
+- Instruction · ×1
+- Instruction Description · ×1
+- Instruction cache · ×1
+- Instruction decoder · ×1
+- Instruction description · ×1
+- Instruction pipelining · ×1
+- Instruction set · ×1
+- Instruction sets · ×1
+- Instruction unit · ×1
+- Instruction window · ×1
+- Instructions · ×1
+- Instructions per cycle · ×1
+- Instructions per second · ×1
+- Integrated circuit · ×1
+- Integrated circuit 3D · ×1
+- Intel Alder Lake processors · ×1
+- Intel Atom "Bonnell · ×1
+- Intel Atom "Gracemont · ×1
+- Intel Atom "Silvermont · ×1
+- Intel C++ Compiler · ×1
+- Intel Communication Streaming Architecture · ×1
+- Intel Core "Yonah · ×1
+- Intel Core 2 "Penryn · ×1
+- Intel Core i7 "Haswell · ×1
+- Intel Core i7 "Nehalem · ×1
+- Intel Ice Lake · ×1
+- Intel Intrinsics Guide · ×1
+- Intel MPX · ×1
+- Intel Play · ×1
+- Intel Xeon Phi x200 · ×1
+- Intel i860 XP · ×1
+- Ivy Bridge · ×1
+- KMOVD r32,k · ×1
+- KMOVQ r64,k [ c ] · ×1
+- KSHIFTLD k,k,imm8 · ×1
+- KSHIFTLQ k,k,imm8 · ×1
+- KSHIFTRD k,k,imm8 · ×1
+- KSHIFTRQ k,k,imm8 · ×1
+- Karp–Flatt metric · ×1
+- Knights Landing · ×1
+- Knights Mill · ×1
+- Load–store · ×1
+- Load–store unit · ×1
+- Lockheed Martin · ×1
+- Logic gate · ×1
+- Logic gate Quantum · ×1
+- Lunar Lake · ×1
+- Lunar Lake mobile processors · ×1
+- MIMD SPMD · ×1
+- MIPS16e ASE · ×1
+- MMX and iwMMXt · ×1
+- MOVHPS x,m64 · ×1
+- MOVLPS x,m64 · ×1
+- MOVQ mm · ×1
+- Mandelbrot set · ×1
+- Manycore · ×1
+- Manycore processor · ×1
+- MapReduce · ×1
+- Martin Marietta · ×1
+- Massively parallel · ×1
+- Matrix multiplication · ×1
+- MediaGXm · ×1
+- Memory access · ×1
+- Memory access NUMA · ×1
+- Memory address register · ×1
+- Memory buffer · ×1
+- Memory coherence · ×1
+- Memory hierarchy · ×1
+- Memory management unit · ×1
+- Memory shared · ×1
+- Meteor Lake · ×1
+- Meteor Lake mobile processors · ×1
+- MicroBlaze · ×1
+- Microarchitecture · ×1
+- Microcode · ×1
+- Microcontroller · ×1
+- Microprocessor · ×1
+- Microsoft · ×1
+- Microsoft Macro Assembler · ×1
+- Microsoft Teams · ×1
+- Microsoft Visual Studio 2017 C++ Compiler [ 37 ] · ×1
+- Minimum spanning trees · ×1
+- Mixed-signal · ×1
+- Mobile Module Connector MMC-1 · ×1
+- Motorola · ×1
+- Motorola 68000 series · ×1
+- Multi-chip module · ×1
+- Multi-core · ×1
+- MultiProcessor Specification · ×1
+- Multiple data streams · ×1
+- Multiplexer · ×1
+- Multiplier · ×1
+- Multiplier CPU · ×1
+- Multiprocessing · ×1
+- Multiprocessor · ×1
+- Multithreading · ×1
+- Nano QuadCore C4000 · ×1
+- Netwide Assembler 2.11 and newer [ 14 ] · ×1
+- Network on a chip · ×1
+- Network processor · ×1
+- Neuromorphic · ×1
+- Non-blocking algorithm · ×1
+- Note 1 · ×1
+- Nova Lake · ×1
+- Obsolete · ×1
+- Omni-Path · ×1
+- OpenHMPP · ×1
+- OpenRISC · ×1
+- Operand forwarding · ×1
+- Out-of-order · ×1
+- PEM model · ×1
+- PRAM model · ×1
+- Package on a package · ×1
+- Packed blend · ×1
+- Packed integer compare · ×1
+- Packed integer test · ×1
+- Packed left-rotate · ×1
+- Packed multiply-add · ×1
+- Packed right-rotate · ×1
+- Parallel Extensions · ×1
+- Parallel algorithm · ×1
+- Parallel computing · ×1
+- Parallel slowdown · ×1
+- Parallelism · ×1
+- Part of a series on · ×1
+- PathScale · ×1
+- PathScale supports via the · ×1
+- Pentium 4 · ×1
+- Pentium II · ×1
+- Pentium III · ×1
+- Pentium M · ×1
+- Pentium MMX · ×1
+- Performance per watt · ×1
+- Physics processing unit · ×1
+- Piledriver · ×1
+- Pin grid array · ×1
+- Pipeline · ×1
+- Pipeline stall · ×1
+- Pipelined processing · ×1
+- Pipelined processor · ×1
+- Pipelining · ×1
+- Pipelining Scalar · ×1
+- Platform Environment Control Interface · ×1
+- Platforms · ×1
+- PlayStation 2 · ×1
+- Post–Turing · ×1
+- Power ISA · ×1
+- Power ISA VMX · ×1
+- Power POWER · ×1
+- Power management · ×1
+- PowerNow! · ×1
+- PowerPlay · ×1
+- PowerTune · ×1
+- Preemptive · ×1
+- Problems · ×1
+- Processor design · ×1
+- Processor performance · ×1
+- Processor register · ×1
+- Processor technologies · ×1
+- Program counter · ×1
+- Programming · ×1
+- Queue automaton · ×1
+- QuickTime · ×1
+- RAD studio · ×1
+- Race condition · ×1
+- Random-access · ×1
+- Rapid Storage Technology · ×1
+- Re-order buffer · ×1
+- Register file · ×1
+- Register machines · ×1
+- Register renaming · ×1
+- Register/memory · ×1
+- Registers · ×1
+- Reservation station · ×1
+- Rocket Lake · ×1
+- Ryzen AI · ×1
+- SAT solvers · ×1
+- SIMD Array processing · ×1
+- SIMD MIMD · ×1
+- SIMD architectures · ×1
+- SIMD within a register · ×1
+- SISD MISD · ×1
+- SPMD MPMD · ×1
+- SSE instruction · ×1
+- SSSE3 Supplemental SSE3 · ×1
+- STTILECFG m512 · ×1
+- Sandy Bridge · ×1
+- Sapphire Rapids · ×1
+- Scalability · ×1
+- Scalable Vector Extension for ARM · ×1
+- Scalar multiply-add · ×1
+- Scoreboarding · ×1
+- Scratchpad memory · ×1
+- Secondary storage · ×1
+- Secure cryptoprocessor · ×1
+- Security and cryptography · ×1
+- Sequential · ×1
+- Serial Digital Video Out · ×1
+- Sierra Forest · ×1
+- Silicon Optix · ×1
+- Simultaneous · ×1
+- Single data stream · ×1
+- Single instruction · ×1
+- Single program · ×1
+- Single-core · ×1
+- Skulltrail · ×1
+- Skylake-SP · ×1
+- Skylake-X · ×1
+- Slowdown · ×1
+- Snow Leopard · ×1
+- Soft microprocessor · ×1
+- Software · ×1
+- Software lockout · ×1
+- Speculative · ×1
+- SpeedStep · ×1
+- SpiderMonkey · ×1
+- Stack machine · ×1
+- Stack register · ×1
+- Stanford MIPS · ×1
+- Starvation · ×1
+- Status register · ×1
+- Store MXCSR to memory · ×1
+- Stored-program computer · ×1
+- Stream processing · ×1
+- Structural · ×1
+- Sum-addressed decoder · ×1
+- Superscalar · ×1
+- Superscalar processor · ×1
+- Suspended extensions' dates are struck through · ×1
+- Synchronization · ×1
+- System in a package · ×1
+- System on a chip · ×1
+- System/3x0 S/360 · ×1
+- Systems on chip · ×1
+- Systolic array · ×1
+- TILELOADD tmm · ×1
+- TILESTORED mem · ×1
+- TILEZERO tmm · ×1
+- Task Thread · ×1
+- Technology · ×1
+- Temporal · ×1
+- Tensor Processing Unit · ×1
+- TensorFlow · ×1
+- TeraScale · ×1
+- Tesseract OCR · ×1
+- Texas Instruments ASC · ×1
+- Thinking Machines · ×1
+- Thunderbolt · ×1
+- Tick–tock model · ×1
+- Tiger Lake · ×1
+- Tile processor · ×1
+- Tilera ISA · ×1
+- Tomasulo's algorithm · ×1
+- Transactions per second · ×1
+- Transistor count · ×1
+- Transmeta Crusoe · ×1
+- Transmeta Efficeon · ×1
+- Transport-triggered · ×1
+- Turbo Boost · ×1
+- Turbo Core · ×1
+- Turing machine · ×1
+- Ultra-low-voltage · ×1
+- UltraSPARC I · ×1
+- Ultrabook · ×1
+- Universal · ×1
+- Upcoming · ×1
+- VCVTBIASPH2[B,H]F8[,S] · ×1
+- VCVT[,2]PH2[B,H]F8[,S] · ×1
+- VEX prefix · ×1
+- VIA C3 · ×1
+- VIA C7 · ×1
+- VIA Nano · ×1
+- VISC architecture · ×1
+- VLIW EPIC · ×1
+- VMASKMOVPD m256,ymm,ymm · ×1
+- VMASKMOVPS m256,ymm,ymm · ×1
+- VMOVDQU32</code> · ×1
+- VMOVDQU8</code> · ×1
+- VPANDNQ</code>{{zwsp}} · ×1
+- VPANDQ</code>{{zwsp}} · ×1
+- VPDPB[SU,UU,SS]D[,S] · ×1
+- VPDPW[SU,US,UU]D[,S] · ×1
+- VPMASKMOVD m256,ymm,ymm · ×1
+- VPMASKMOVQ m256,ymm,ymm · ×1
+- VPMULLQ</code> · ×1
+- VPORQ</code> · ×1
+- VPSRAQ z,z/m512,imm8 · ×1
+- VPXORQ</code> · ×1
+- Vector Byte Shuffle · ×1
+- Vector Pascal · ×1
+- Vector bitwise AND · ×1
+- Vector bitwise AND-NOT · ×1
+- Vector bitwise OR · ×1
+- Vector bitwise XOR · ×1
+- Vector compress/expand · ×1
+- Vector processor · ×1
+- Vector scatter · ×1
+- Vector shuffle/permute · ×1
+- Vector supercomputers · ×1
+- Virtual memory · ×1
+- Virtualization · ×1
+- Vision processing unit · ×1
+- Von Neumann · ×1
+- Vortex86 · ×1
+- Wayback Machine · ×1
+- WebAssembly · ×1
+- Wide-issue · ×1
+- Windows 10 · ×1
+- Windows 7 · ×1
+- Windows XP · ×1
+- Word size · ×1
+- Write buffer · ×1
+- XDNA Ryzen AI · ×1
+- Xeon Phi ER · ×1
+- Xilinx ISE · ×1
+- Zen 4 · ×1
+- Zen 5 · ×1
+- Zen 6 · ×1
+- Zeno machine · ×1
+- ZhangJiang · ×1
+- ^Note 1 · ×1
+- addressing mode · ×1
+- alignment · ×1
+- assembly language · ×1
+- asymmetric · ×1
+- asymmetric encryption · ×1
+- auto-vectorize · ×1
+- bfloat16 · ×1
+- bit manipulation · ×1
+- bit slicing · ×1
+- bitwise AND · ×1
+- bitwise OR · ×1
+- bitwise XOR · ×1
+- central processing unit · ×1
+- coherence · ×1
+- complex numbers · ×1
+- concurrency · ×1
+- context switches · ×1
+- cryptography · ×1
+- data level parallelism · ×1
+- dav1d · ×1
+- deinterlacing · ×1
+- development tools · ×1
+- digital audio · ×1
+- digital image · ×1
+- digital media · ×1
+- digital signal processor · ×1
+- discuss · ×1
+- distributed · ×1
+- distributed shared · ×1
+- dubious · ×1
+- dynamic dispatch · ×1
+- extensions · ×1
+- factual accuracy · ×1
+- failed verification · ×1
+- floating-point · ×1
+- four 64-bit double-precision floating-point numbers · ×1
+- fp32 · ×1
+- fp32 scalar · ×1
+- fp64 · ×1
+- fp64 packed · ×1
+- fp64 scalar · ×1
+- fused multiply-accumulate · ×1
+- fused multiply-add · ×1
+- graphics cards · ×1
+- gravitational waves · ×1
+- half-precision · ×1
+- hardware threads · ×1
+- high half · ×1
+- high-definition television · ×1
+- i32→fp32 · ×1
+- i32→i32 · ×1
+- i64 · ×1
+- i64→fp64 · ×1
+- i64→i64 · ×1
+- instruction set · ×1
+- instruction set architecture · ×1
+- int64 → FP64 · ×1
+- integer · ×1
+- intrinsic functions · ×1
+- intrinsics · ×1
+- its own page · ×1
+- libm · ×1
+- libraries · ×1
+- local store · ×1
+- macOS Ventura · ×1
+- massively parallel processing · ×1
+- matrix · ×1
+- matrix multiplication · ×1
+- matrix multiplications · ×1
+- microprocessors · ×1
+- modified · ×1
+- module · ×1
+- multimedia · ×1
+- multiple instruction · ×1
+- multiple processing elements · ×1
+- noise reduction · ×1
+- non-uniform memory access · ×1
+- opcode · ×1
+- operating system · ×1
+- operator overloading · ×1
+- opmask registers · ×1
+- others · ×1
+- others variable · ×1
+- parallel computing · ×1
+- personal computer · ×1
+- predicated · ×1
+- programming library · ×1
+- pthreads · ×1
+- register file · ×1
+- registers · ×1
+- replacement policies · ×1
+- s16*u16 · ×1
+- s32→fp32 · ×1
+- s32→fp64 · ×1
+- s32→i64 · ×1
+- s64→fp32 · ×1
+- s64→fp64 · ×1
+- s64→i32 · ×1
+- s64→i64 · ×1
+- s8*s8 · ×1
+- s8*u8 · ×1
+- shaders · ×1
+- shared · ×1
+- signed saturation · ×1
+- simdjson · ×1
+- single instruction · ×1
+- single-precision · ×1
+- software threads · ×1
+- standard library · ×1
+- std::simd library · ×1
+- subroutine · ×1
+- supercomputers · ×1
+- supp · ×1
+- supported · ×1
+- symmetric · ×1
+- template parameters · ×1
+- truth table · ×1
+- u16*s16 · ×1
+- u16*u16 · ×1
+- u8*u8 · ×1
+- uint32 → FP64 · ×1
+- uint64 → FP32 · ×1
+- uint64 → FP64 · ×1
+- unreliable source? · ×1
+- variable · ×1
+- vector processing · ×1
+- vector processors · ×1
+- vector shifts · ×1
+- video compression · ×1
+- video game console · ×1
+- video games · ×1
+- video processing · ×1
+- voltage droop · ×1
+- web browsing · ×1
+- with datapath · ×1
+- x86 · ×1
+- x86 Assembly Language Reference Manual · ×1
+- x86 Ecosystem Advisory Group · ×1
+- x86 instruction listings · ×1
+- x86-64 · ×1
+- x86-simd-sort · ×1
+- x87 · ×1
+- z/Architecture · ×1
+

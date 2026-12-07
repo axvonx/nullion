@@ -667,3 +667,17 @@ scripts/bank/inbox-triage.py, newest last.
 - Folded into an existing answer as an alias (0): none.
 - Rejected to design/inbox-rejected/defunct-computer-company.md: 0.
 - Left for you in the Inbox: 4 (4 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 05:09 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (131): Phantom Entertainment, UltraCade Technologies, 2Wire, Adage, Adesto Technologies, Aerohive Networks, Afara Websystems, Airespace, AlphaSmart, Amstrad, ARRIS Group, Aruba Networks, Audience Inc., Bendix Computer Corporation, Blade Network Technologies, Britton Lee, Calma, Castlewood Systems, Cerent Corporation, Compagnie Internationale pour l'Informatique, CompuPro, Danger, Datacopy, Dayna Communications, DeskStation Technology, Diablo Systems, Disctron, EPoX, ElectroData, Electronic Memories & Magnetics, Elpida Memory, English Electric LEO Marconi, Evesham Technology, ExcelStor Technology, Exxon Enterprises, Franklin Computer Corporation, Friden, GO Corporation, Gericom, Gould Electronics, Honeywell Information Systems, IBM AdStar, Imprimis, Inotera, Intergraph, International Memories, Iskra Delta, Kenbak Corporation, LSI Corporation, Lisp Machines, Magnetic Peripherals, Maxdata, Memorex, Microcom, Micronics Computers, MICROS Systems, MiniStor Peripherals, Mitsumi, Netopia, Non-Linear Systems, Optiarc, Palm, Philco, Poqet Computer, ROLM, Ramtron International, Redpine Signals, Renesas Technology, Saitek, Sanyo, ServerWorks, Siemens Nixdorf Informationssysteme, Silicon Graphics International, Société d'Electronique et d'Automatisme, Société européenne de mini-informatique et systèmes, Sord Computer Corporation, Southwest Technical Products Corporation, Sperry Univac, Stellar Computer, Telxon, Wave Computing, Xebec Systems, Airis Computer, Bryant Computer Products, CMS Enhancements, CMX Systems, Crescendo Networks, Data 100, Data Disc, Durango Systems Corporation, Dynalogic, Dynasty Computer, EASIC, ECD Corporation, First Class Peripherals, GS Magicstor, General Computer Corporation, Getronics, Gimix, Gnat Computers, IGB Eletrônica, IMS Associates, Information Storage Systems, Innovation Computer, Léanord, Marshall Laboratories, Martin Research, Meebox, Mesh Computers, Micro Craft, Monorail Inc, Mycron, Newbury Data, Nippon Peripherals, Nomaï, Northwest Microcomputer Systems, Olidata, Omnidata, Orca Technology, Outbound Systems, Pacific Cyber/Metrix, Panda Project, Parasitic Engineering, Peripheral Technology, Potter Instrument, Prima International, Réalisation d'Études Électroniques, Tulin, Vertex Peripherals, Viasyn, Vigor Gaming.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/defunct-computer-company.md: 14.
+- Left for you in the Inbox: 64 (64 unsure, 0 titles to name, 0 clash with a tiered name).
+
+### 2026-12-07 13:18 UTC (Sonnet; precision check 10/10)
+
+- Accepted into their suggested tiers as (auto), no source names them (19): Averatec, CII, Canon Computer Systems, ELSA, Exxon Office Systems, Imation, Labtec, Siemens Nixdorf Informationssysteme AG, Soyo Group Inc, Abit, Allen-Babcock, Durango Systems, Fujitsu Technology Solutions, Itel Corporation, Mad Catz, 3ware, CII-Honeywell-Bull, HGST, Toshiba Samsung Storage Technology.
+- Folded into an existing answer as an alias (0): none.
+- Rejected to design/inbox-rejected/defunct-computer-company.md: 9.
+- Left for you in the Inbox: 42 (42 unsure, 0 titles to name, 0 clash with a tiered name).

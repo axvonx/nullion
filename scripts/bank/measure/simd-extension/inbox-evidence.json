@@ -1,0 +1,79 @@
+{
+ "Alpha MVI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "text": "Alpha MVI",
+   "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MIPS MDMX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "text": "MIPS MDMX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MMX and iwMMXt": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+   "text": "MMX and iwMMXt",
+   "via": "authority-finds.py (simd-extension.md; discover-authorities pages)",
+   "when": "2026-12-07"
+  }
+ ],
+ "MSA": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "text": "MIPS SIMD",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MVI": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "text": "MVI",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "MXU": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "text": "MXU",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "PA-RISC MAX": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "text": "PA-RISC MAX",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ],
+ "SSE4.2": [
+  {
+   "source": "https://en.wikipedia.org/wiki/Single_instruction,_multiple_data",
+   "text": "SSE4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "https://en.wikipedia.org/wiki/Advanced_Vector_Extensions",
+   "text": "SSE4",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  },
+  {
+   "source": "batch-00.txt line 1209",
+   "text": "SSE4",
+   "under": "Wikipedia Category:SIMD computing (article titles)",
+   "via": "inbox-evidence-backfill.py (reconstructed)",
+   "when": "2026-12-06"
+  }
+ ]
+}

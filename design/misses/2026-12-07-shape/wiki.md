@@ -1,0 +1,278 @@
+# nullion missed guesses (Opus source finding, every fetched page's items an old shape filter set apart)
+
+## wiki · Name a wiki
+- A List of Wiki Sites by Category · ×1
+- A service by CosmoCode · ×1
+- ACE · ×1
+- ACL · ×1
+- AGPL · ×1
+- AIX · ×1
+- API · ×1
+- ASP · ×1
+- ASP.NET · ×1
+- About · ×1
+- Advertising · ×1
+- American politics Donald Trump · ×1
+- Antisemitism on Wikipedia · ×1
+- Artificial intelligence Signs of AI writing · ×1
+- Asian News International v. Wikimedia Foundation · ×1
+- BSD · ×1
+- Baidu · ×1
+- C# · ×1
+- C++ · ×1
+- CPAL · ×1
+- CPAN · ×1
+- CPL · ×1
+- CSS · ×1
+- CSV · ×1
+- Carlos Bandeirense Mirandópolis hoax · ×1
+- Choice Wizard · ×1
+- Choral Public Domain Library · ×1
+- Cliki is written in Common Lisp · ×1
+- CompareWikis · ×1
+- Comparison List Category · ×1
+- Comparison of wiki software · ×1
+- Complete list of Wikimedia projects · ×1
+- ConcourseConnect · ×1
+- Conflict-of-interest editing · ×1
+- Conflict-of-interest editing political editing incidents · ×1
+- Consultant Marketplace · ×1
+- Consultants · ×1
+- Content management system · ×1
+- Customer relationship management · ×1
+- Deletion of articles deletionism and inclusionism · ×1
+- Dynamic tree views of the wiki · ×1
+- Enciclopedia Libre Universal en Español · ×1
+- Encyclopedia of Mathematics · ×1
+- Engineering and Technology History Wiki · ×1
+- Enterprise Social Software · ×1
+- Enterprise social software · ×1
+- Family History Research Wiki · ×1
+- FamilySearch Research Wiki · ×1
+- Federated Wiki CoffeeScript · ×1
+- FlexWiki · ×1
+- Free wiki software · ×1
+- GFDL 1.2 · ×1
+- GNU General Public License · ×1
+- GPL · ×1
+- GPL v2 · ×1
+- GPS · ×1
+- Guided Wizard · ×1
+- HTML · ×1
+- Hillsborough disaster Wikipedia posts · ×1
+- IBM · ×1
+- IBM Db2 · ×1
+- ICANN · ×1
+- IIS · ×1
+- IIS6 · ×1
+- Imprint · ×1
+- International Music Score Library Project · ×1
+- Internet Movie Firearms Database · ×1
+- Internet Watch Foundation · ×1
+- Israeli–Palestinian conflict · ×1
+- J.R.R. Tolkien's legendarium · ×1
+- J2EE · ×1
+- JSON · ×1
+- JSTOR · ×1
+- Java EE · ×1
+- Java SE · ×1
+- Joplin is an open-source note-taking app that uses markdown · ×1
+- LDAP · ×1
+- LGBT · ×1
+- LGBTQ people and Wikipedia · ×1
+- LGPL · ×1
+- Learn how and when to remove this message · ×1
+- List of Wikimedia projects by size · ×1
+- List of Wikipedia milestones · ×1
+- List of Wikipedias by country · ×1
+- List of Wikipedias by creation date · ×1
+- List of Wikipedias by edits per article · ×1
+- List of Wikipedias by featured · ×1
+- List of Wikipedias by language group · ×1
+- List of Wikipedias by sample of articles · ×1
+- List of Wikipedias by speakers per article · ×1
+- List of Wikipedias having local media files · ×1
+- List of Wikipedias in multiple writing systems · ×1
+- List of content forks of Wikipedia · ×1
+- List of largest Korean wiki sites · ×1
+- List of largest wikis on Wikimedia Meta · ×1
+- List of multilingual MediaWiki sites · ×1
+- List of multilingual MediaWiki sites on MediaWiki · ×1
+- List of online encyclopedias · ×1
+- List of wiki software · ×1
+- Login · ×1
+- MIT · ×1
+- MSSQL · ×1
+- Macros and macro scripting · ×1
+- Meatball:BiggestWiki · ×1
+- Micronationalism · ×1
+- MoinMoin is a wiki engine written in Python · ×1
+- NET · ×1
+- No · ×1
+- OLE · ×1
+- Open educational resources · ×1
+- Open protein structure annotation network · ×1
+- PHP · ×1
+- PeeringDB · ×1
+- People imprisoned for editing Wikipedia · ×1
+- People imprisoned for editing Wikipedia Belarus · ×1
+- PhpWiki is a WikiWikiWeb clone in PHP · ×1
+- Predictions of the project's end · ×1
+- Privacy Policy & Cookies · ×1
+- Project management software · ×1
+- Proprietary wiki software · ×1
+- QuickCode · ×1
+- RCS · ×1
+- RDF · ×1
+- RHEL · ×1
+- RSS · ×1
+- Redmine is a project management web application · ×1
+- Register · ×1
+- Reliability Fact-checking · ×1
+- Rosie Stephenson-Goodknight · ×1
+- SLES · ×1
+- SQL · ×1
+- Search · ×1
+- Search Wikis · ×1
+- Seigenthaler biography incident · ×1
+- Semantic wiki software · ×1
+- Star Trek Into Darkness debate · ×1
+- Started · ×1
+- TOC · ×1
+- Tell us about your Wikipedia · ×1
+- The Seven Rules of Trust · ×1
+- The Unofficial Elder Scrolls Pages · ×1
+- The Visual Novel Database · ×1
+- This list may not reflect recent changes · ×1
+- Timeline of Wikipedia–U.S. government conflicts · ×1
+- U.S. Department of State · ×1
+- United States congressional staff edits · ×1
+- Wiki Education Foundation · ×1
+- WikiConference North America · ×1
+- WikiMatrix Compare Them All · ×1
+- WikiProfessional · ×1
+- WikiProject Women in Red · ×1
+- Wikimedia Foundation actions on the Chinese Wikipedia · ×1
+- Wikipedia for World Heritage · ×1
+- Wikipedia philosophy phenomenon · ×1
+- Wikipedia-based education · ×1
+- Wikipedia-based education Wiki Education Foundation · ×1
+- Wikipedia:Milestones · ×1
+- Wikis Consultants · ×1
+- Windows Internal Database · ×1
+- XML · ×1
+- XSLT · ×1
+- adding citations to reliable sources · ×1
+- against MENA Wikipedians · ×1
+- assets management · ×1
+- authentication · ×1
+- back end · ×1
+- built-in wiki support · ×1
+- canon-only · ×1
+- category · ×1
+- citation needed · ×1
+- city wiki · ×1
+- collaboration platform · ×1
+- collaboratively edited · ×1
+- commercial · ×1
+- companies · ×1
+- compare · ×1
+- comparison · ×1
+- database · ×1
+- database driven · ×1
+- database engine · ×1
+- deletionism and inclusionism · ×1
+- depth · ×1
+- design patterns · ×1
+- desktops · ×1
+- dictionary · ×1
+- directed acyclic graphs · ×1
+- distributed revision control · ×1
+- document management · ×1
+- document management system · ×1
+- en:Wikipedia:Milestone statistics · ×1
+- expanded sample of articles · ×1
+- family · ×1
+- family tree · ×1
+- full text searches · ×1
+- gender · ×1
+- geographical · ×1
+- good articles · ×1
+- groupware · ×1
+- hitchhiking · ×1
+- horror · ×1
+- hypertext · ×1
+- ideological · ×1
+- improve it · ×1
+- improve this article · ×1
+- inline citations · ×1
+- internationalization · ×1
+- internet · ×1
+- its source · ×1
+- knowledge · ×1
+- knowledge base · ×1
+- knowledge based · ×1
+- language families as a tree · ×1
+- liberal · ×1
+- liberal bias of Wikipedia · ×1
+- lighttpd · ×1
+- lightweight markup languages · ×1
+- list · ×1
+- list of critics · ×1
+- mobile devices · ×1
+- more citations · ×1
+- musical scores · ×1
+- namespaces · ×1
+- newspapers · ×1
+- notability · ×1
+- notetaking software · ×1
+- on the Chinese Wikipedia · ×1
+- organizations · ×1
+- original research · ×1
+- outliners for desktops · ×1
+- peer review · ×1
+- personal information managers · ×1
+- political editing incidents · ×1
+- project management · ×1
+- racial · ×1
+- read access control · ×1
+- repository · ×1
+- result formats · ×1
+- science fiction · ×1
+- search engine · ×1
+- secular · ×1
+- semantic technology · ×1
+- single-nucleotide polymorphisms · ×1
+- skeptical · ×1
+- social software · ×1
+- source code · ×1
+- species · ×1
+- structured wiki · ×1
+- synthesis · ×1
+- talk page · ×1
+- text editors · ×1
+- textbooks · ×1
+- travel guide · ×1
+- tropes · ×1
+- typeset · ×1
+- urban fantasy · ×1
+- verifiably mention · ×1
+- verifying · ×1
+- version control · ×1
+- version control system · ×1
+- visual link tree · ×1
+- web API · ×1
+- web browser · ×1
+- web-based · ×1
+- wiki · ×1
+- wiki farms · ×1
+- wiki hosting services · ×1
+- wiki markup · ×1
+- wiki modes · ×1
+- wiki software · ×1
+- wikis · ×1
+- wikistats.wmcloud.org · ×1
+- window.GACODE = "UA-83791-4 · ×1
+- word processors · ×1
+- zero local media files · ×1
+

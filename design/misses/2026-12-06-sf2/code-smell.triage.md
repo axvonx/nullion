@@ -1,0 +1,181 @@
+# Missed-guess triage: code-smell.md (2026-12-06)
+
+## code-smell · Name a code smell
+
+- About us (×1): not an answer: A website page title, not a code smell.
+- Abstract Factory (×1): not an answer: A creational design pattern, not a smell.
+- Accidental complexity (×1): not an answer: A Brooks concept about software difficulty, not a named smell in Fowler/Beck or smell lists.
+- Add Parameter (×1): not an answer: A Fowler refactoring, not a smell.
+- Advent of Code 2026 (×1): not an answer: A programming puzzle event, not a smell.
+- Afraid To Fail (×1): not an answer: Not a recognised named smell or anti-pattern in the standard lists.
+- Ambiguous viewpoint (×1): **to the Inbox** as Ambiguous Viewpoint (heisenbug): A named documentation/design anti-pattern from Brown et al.'s AntiPatterns catalogue.
+- Anti-pattern (×1): not an answer: A generic term, not a specific named anti-pattern.
+- Anti-patterns (×1): not an answer: A generic term, not a specific named anti-pattern.
+- AntiPatterns (×1): not an answer: The title of a book, not a specific smell.
+- Behavioral Patterns (×1): not an answer: A GoF design pattern category, not a smell.
+- Behavioral Patterns Chain of Responsibility (×1): not an answer: A design pattern category plus a pattern name, not a smell.
+- Browse the Catalog (×1): not an answer: A UI phrase, not a smell.
+- Build with Copilot (×1): not an answer: A product phrase, not a smell.
+- Business insights (×1): not an answer: A business term, not a smell.
+- Busy waiting (×1): **to the Inbox** as Busy waiting (race): A named concurrency anti-pattern (spin-waiting in a loop instead of blocking).
+- By Industry Healthcare (×1): not an answer: A website navigation label, not a smell.
+- Caching failure (×1): not an answer: A generic failure mode, not a recognised named smell or anti-pattern.
+- Chain of Responsibility (×1): not an answer: A GoF behavioural design pattern, not a smell.
+- Change Bidirectional Association to Unidirectional (×1): not an answer: A Fowler refactoring, not a smell.
+- Change Preventers (×1): not an answer: A Fowler grouping of smells, not a single symptom.
+- Change Preventers Divergent Change (×1): not an answer: Combines a category with a smell name; not a single accepted smell name as typed.
+- Change Reference to Value (×1): not an answer: A Fowler refactoring, not a smell.
+- Change Unidirectional Association to Bidirectional (×1): not an answer: A Fowler refactoring, not a smell.
+- Change Value to Reference (×1): not an answer: A Fowler refactoring, not a smell.
+- Circle–ellipse problem (×1): not an answer: A Liskov-substitution design example, not a catalogued code smell.
+- Circular dependency (×1): not an answer: Usually treated as an architectural issue, not a named smell in Fowler and Beck's catalogue.
+- Classification of patterns (×1): not an answer: A topic in pattern literature, not a symptom of poor code.
+- Clean code (×1): not an answer: A book title and ideal, not a smell.
+- Clever Code (×1): not an answer: Not a named smell in any standard catalogue.
+- Code Examples (×1): not an answer: Not a smell.
+- Code Examples C# (×1): not an answer: Not a smell.
+- Code Smells (×1): not an answer: The general concept, not a named symptom.
+- Code Smells Bloaters Long Method (×1): the model's name 'Long Method' is already in the bank: Long Method is a named bloater in Fowler and Beck's catalogue.
+- Coding by exception (×1): **to the Inbox** as Coding by Exception (race): Listed as an anti-pattern in published anti-pattern lists.
+- Collapse Hierarchy (×1): not an answer: A Fowler refactoring, not a smell.
+- Composing Methods (×1): not an answer: A Fowler refactoring category, not a smell.
+- Consolidate Conditional Expression (×1): not an answer: A Fowler refactoring, not a smell.
+- Consolidate Duplicate Conditional Fragments (×1): not an answer: A Fowler refactoring, not a smell.
+- Content Usage Policy (×1): not an answer: Not a smell.
+- Couplers Feature Envy (×1): the model's name 'Feature Envy' is already in the bank: Feature Envy is a named coupler smell in Fowler and Beck's catalogue.
+- Creational Patterns (×1): not an answer: A design pattern category, not a smell.
+- Creational Patterns Factory Method (×1): not an answer: A design pattern, not a smell.
+- Criticism of patterns (×1): not an answer: A topic about patterns, not a smell.
+- Customer Stories (×1): not an answer: Not a smell.
+- Customer support (×1): not an answer: Not a smell.
+- Customize Copilot (×1): not an answer: Not a smell.
+- DLL hell (×1): not an answer: A dependency-management problem, not a code smell.
+- Dealing with Generalization (×1): not an answer: A Fowler refactoring category, not a smell.
+- Dealing with Generalization Pull Up Field (×1): not an answer: A Fowler refactoring, not a smell.
+- Decompose Conditional (×1): not an answer: A refactoring from Fowler's catalogue, not a code smell.
+- Dependency hell (×1): not an answer: A package-management problem, not a named code smell.
+- Design Patterns (×1): not an answer: A general category of reusable designs, not a code smell.
+- Design Patterns What is a Pattern What's a design pattern? (×1): not an answer: A question about design patterns, not a code smell.
+- Design Patterns eBook (×1): not an answer: A book title, not a code smell.
+- Developer articles (×1): not an answer: A website section, not a code smell.
+- Dispensables Comments (×1): **to the Inbox** as Comments (npe): Comments is a named smell in Fowler's Dispensables category, though the guess adds the category name.
+- Dmitry Zhart (×1): not an answer: A person's name, not a code smell.
+- Duplicate Observed Data (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Encapsulate Collection (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Encapsulate Field (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Events & webinars (×1): not an answer: A website section, not a code smell.
+- Explore Trending repos (×1): not an answer: A website feature, not a code smell.
+- Extension conflict (×1): not an answer: A browser or IDE problem, not a code smell.
+- Extract Class (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Extract Interface (×1): not an answer: A refactoring, not a code smell.
+- Extract Method (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Extract Subclass (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Extract Superclass (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Extract Variable (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Factory Method (×1): not an answer: A design pattern from the Gang of Four, not a code smell.
+- Financial services (×1): not an answer: An industry, not a code smell.
+- Form Template Method (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Hide Delegate (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Hide Method (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- History of patterns (×1): not an answer: Not a code smell; it is a book-style phrase, not a named symptom.
+- How to refactor (×1): not an answer: A generic phrase about refactoring, not a named smell.
+- Inconsistent Style (×1): not an answer: Not a named smell in Fowler and Beck's catalogue or a clearly established smell list.
+- Inline Class (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Inline Method (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Inline Temp (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Introduce Assertion (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Introduce Foreign Method (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Introduce Local Extension (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Introduce Null Object (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Introduce Parameter Object (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- JAR hell (×1): not an answer: A dependency-management problem, not a code-structure smell.
+- Loop-switch sequence (×1): not an answer: Not a recognised named smell.
+- Magic strings (×1): **to the Inbox** as Magic Strings (npe): Commonly named as a smell in lists such as SonarQube-style checks and the magic-number anti-pattern family.
+- Move Field (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Move Method (×1): not an answer: A refactoring from Fowler's catalogue, not a smell.
+- Moving Features between Objects (×1): not an answer: The title of a chapter in Fowler's book, not a smell.
+- Moving Features between Objects Move Method (×1): not an answer: Combines a chapter title with a refactoring; not a single smell.
+- Not invented here (×1): not an answer: An organisational anti-pattern about attitudes, not a symptom of code structure.
+- Not invented here or (×1): not an answer: Trailing text on an organisational anti-pattern; not a code smell.
+- Null Check (×1): not an answer: A generic coding practice, not a named smell in the catalogue or smell lists.
+- Object cesspool (×1): **to the Inbox** as Object Cesspool (leak): Named software anti-pattern in Brown et al.'s AntiPatterns (1998), describing poor object structure.
+- Object-Orientation Abusers (×1): not an answer: A category heading in Fowler's catalogue, not a single named smell.
+- Object-Orientation Abusers Switch Statements (×1): not an answer: Concatenates a category heading with a smell; not one named smell as typed.
+- On GitHub (×1): not an answer: Not a code smell; a platform reference.
+- Organizing Data (×1): not an answer: Fowler's catalogue groups refactorings under 'Organizing Data'; it is a refactoring category, not a smell.
+- Organizing Data Self Encapsulate Field (×1): not an answer: Self Encapsulate Field is a refactoring from Fowler's catalogue, not a smell.
+- Other Smells (×1): not an answer: 'Other Smells' is only a grouping heading in Fowler's catalogue, not a named smell.
+- Other Smells Incomplete Library Class (×1): the model's name 'Incomplete Library Class' is already in the bank: Fowler's catalogue lists Incomplete Library Class as a smell under its 'Other Smells' group.
+- Parameterize Method (×1): not an answer: Parameterize Method is a refactoring from Fowler's catalogue, not a smell.
+- Português Brasileiro (×1): not an answer: This is the name of a language, not a code smell.
+- Premature optimization (×1): **to the Inbox** as Premature Optimization (npe): Premature optimization is a named anti-pattern in published programming anti-pattern lists, though it describes a practice more than a structural symptom.
+- Premium Content (×1): not an answer: This is a marketing label for sold content, not a code smell.
+- Premium Content Design Patterns eBook (×1): not an answer: This is the title of an eBook, not a code smell.
+- Preserve Whole Object (×1): not an answer: Preserve Whole Object is a refactoring from Fowler's catalogue, not a smell.
+- Pull Up Constructor Body (×1): not an answer: Pull Up Constructor Body is a refactoring from Fowler's catalogue, not a smell.
+- Pull Up Field (×1): not an answer: Pull Up Field is a refactoring from Fowler's catalogue, not a smell.
+- Pull Up Method (×1): not an answer: Pull Up Method is a refactoring from Fowler's catalogue, not a smell.
+- Pull requests 20 (×1): not an answer: This refers to a GitHub pull request count, not a code smell.
+- Push Down Field (×1): not an answer: Push Down Field is a refactoring from Fowler's catalogue, not a smell.
+- Push Down Method (×1): not an answer: Push Down Method is a refactoring from Fowler's catalogue, not a smell.
+- Race hazard (×1): not an answer: A race hazard is a concurrency bug, not a named code smell in Fowler's catalogue or standard smell lists.
+- Refactoring Course (×1): not an answer: This is a course title, not a code smell.
+- Refactoring What is Refactoring Clean code (×1): not an answer: This is a string of book and topic titles, not a code smell.
+- Refactorings Composing Methods Extract Method (×1): not an answer: This names a refactoring category and the Extract Method refactoring, not a smell.
+- Remove Assignments to Parameters (×1): not an answer: This is a refactoring from Fowler's catalogue, not a smell.
+- Remove Control Flag (×1): not an answer: Remove Control Flag is a refactoring from Fowler's catalogue, not a smell.
+- Remove Middle Man (×1): not an answer: Remove Middle Man is the refactoring that fixes the Middle Man smell; the smell itself is 'Middle Man'.
+- Remove Parameter (×1): not an answer: Remove Parameter is a refactoring from Fowler's catalogue, not a smell.
+- Remove Setting Method (×1): not an answer: Remove Setting Method is a refactoring from Fowler's catalogue, not a smell.
+- Rename Method (×1): not an answer: This is a Fowler refactoring, the remedy for poor naming rather than a code smell.
+- Repeating yourself (×1): not an answer: This is a paraphrase of the named smell Duplicated Code, not a name from a catalogue.
+- Replace Array with Object (×1): not an answer: This is a Fowler refactoring, not a smell; the related smell is Data Clumps or Primitive Obsession.
+- Replace Conditional with Polymorphism (×1): not an answer: This is a Fowler refactoring that treats the Switch Statements smell, not a smell itself.
+- Replace Constructor with Factory Method (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Data Value with Object (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Delegation with Inheritance (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Error Code with Exception (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Exception with Test (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Inheritance with Delegation (×1): not an answer: This is a Fowler refactoring, not a code smell; the related smell is Refused Bequest.
+- Replace Magic Number with Symbolic Constant (×1): not an answer: This is a Fowler refactoring that treats the Magic Number smell, not the smell itself.
+- Replace Method with Method Object (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Nested Conditional with Guard Clauses (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Parameter with Explicit Methods (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Parameter with Method Call (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Subclass with Fields (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Temp with Query (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Type Code with Class (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Type Code with State/Strategy (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Replace Type Code with Subclasses (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Report repository (×1): not an answer: This is not a code smell or a named smell at all.
+- Security and quality (×1): not an answer: This is a vague phrase, not a named code smell.
+- See all industries (×1): not an answer: This is unrelated to code smells.
+- Self Encapsulate Field (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Separate Query from Modifier (×1): not an answer: This is a Fowler refactoring, not a code smell.
+- Shooting the messenger (×1): not an answer: It's a management/organisational anti-pattern idiom, not a named code smell in Fowler's or other smell lists.
+- Shop Now! (×1): not an answer: Not a software term; it's a marketing call-to-action phrase.
+- Side Effects (×1): not an answer: A general programming concept, not a named symptom in any smell catalogue.
+- Silver bullet (×1): not an answer: Brooks's 'No Silver Bullet' essay term, not a code smell.
+- Simplifying Conditional Expressions (×1): not an answer: A chapter title of refactorings in Fowler's book, not a smell.
+- Simplifying Conditional Expressions Decompose Conditional (×1): not an answer: Combines a chapter title with a refactoring name; neither is a smell.
+- Simplifying Method Calls (×1): not an answer: A chapter title of refactorings in Fowler's book, not a smell.
+- Simplifying Method Calls Rename Method (×1): not an answer: Combines a chapter title with a refactoring name; neither is a smell.
+- Small and medium teams (×1): not an answer: A team-size phrase, not a code smell.
+- Smell Hierarchies (×1): not an answer: Not a recognised smell; at most a loose phrase about organising smells.
+- Soft code (×1): not an answer: Uncertain whether it appears in a published smell or anti-pattern list, so it is marked false.
+- Software design pattern (×1): not an answer: A general concept (a reusable design solution), not a smell.
+- Special Case (×1): not an answer: Introduce Special Case is a refactoring (Null Object), not a smell.
+- Split Temporary Variable (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Springer Paper (×1): not an answer: A publisher name and document type, not a code smell.
+- Structural Patterns (×1): not an answer: A category of design patterns, not a smell.
+- Structural Patterns Adapter (×1): not an answer: Combines a pattern category with a design pattern; neither is a smell.
+- Substitute Algorithm (×1): not an answer: A refactoring in Fowler's catalogue, not a smell.
+- Technical debt (×1): not an answer: A metaphor for accumulated design compromises, not a named smell.
+- Template Method (×1): not an answer: A GoF design pattern, not a code smell.
+- Terms & Conditions (×1): not an answer: A legal document phrase, not a software term.
+- TypeScript throughout (×1): not an answer: A joke or project-style phrase, not a code smell.
+- What is Refactoring (×1): not an answer: A question about the practice, not a named smell.
+- What is a Pattern (×1): not an answer: A question about design patterns, not a named smell.
+- What's a design pattern? (×1): not an answer: A question about design patterns, not a named smell.
+- When to refactor (×1): not an answer: This is a question about timing, not a named symptom of poor code structure.
+- Why should I learn patterns? (×1): not an answer: This is a question about learning design patterns, not a named code smell.

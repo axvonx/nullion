@@ -3,10 +3,10 @@ id: archive-file-format · domain: everyday-computing · status: draft
 > A file archive or archive-and-compress container format (ZIP, RAR, 7z, tar, StuffIt, CAB, ARJ, LHA, cpio, shar), but not bare compression algorithms or disk image formats.
 
 ## Off-by-one
-- tar.gz | tgz | gzipped tar | tar.Z | tar.gzip (auto)
+- tar.gz | tgz | gzipped tar | tar.Z | tar.gzip | tar.zst (auto)
 - RAR | rar5 | WinRAR archive | WinRAR | Roshal Archive (auto)
 - ZIP | zipx | PKZIP | Info-ZIP | zip archive | zip file | WinZip (auto)
-- tar | tarball | tape archive | tar archive | GNU tar | bsdtar | gtar (auto)
+- tar | tarball | tape archive | tar archive | GNU tar | bsdtar | gtar | V7 tar (auto)
 - JAR | Java archive | fastjar (auto)
 
 ## Null pointer exception
@@ -21,7 +21,7 @@ id: archive-file-format · domain: everyday-computing · status: draft
 ## Memory leak
 - SFX | self-extracting archive | SEA | self-extracting (auto)
 - ar | ar archive | Unix ar | static library archive | Unix ar archive | .a archive (auto)
-- cpio | cpio archive | gcpio | initramfs archive | bsdcpio | copy in copy out (auto)
+- cpio | cpio archive | gcpio | initramfs archive | bsdcpio | copy in copy out | cpio odc | cpio newc (auto)
 - WARC | Web ARChive (auto)
 - PHAR | PHP archive (auto)
 - LZX | unlzx | Amiga LZX (auto)
@@ -75,21 +75,15 @@ id: archive-file-format · domain: everyday-computing · status: draft
 - FreeArc | arc freearc (auto)
 - KGB | KGB Archiver (auto)
 - MPQ | smpq | StormLib | Mo'PaQ (auto)
+- ZIM | openZIM (auto)
+- Quadruple D | QDA (auto)
+- EGG (auto)
+- Binary II (auto)
+- PMA (auto)
 
 ## Bit Flip
 - vimball | Vimball archive
 
 ## Inbox
-- ZIM | openZIM (suggested: heisenbug)
-- Quadruple D | QDA (suggested: heisenbug)
-- EGG (suggested: heisenbug)
-- tar.zst (suggested: race)
-- V7 tar (suggested: heisenbug)
-- afio (suggested: heisenbug)
-- cpio odc (suggested: heisenbug)
-- cpio newc (suggested: heisenbug)
 - IPK (suggested: heisenbug)
 - Solaris package datastream (suggested: heisenbug)
-- Binary II (suggested: heisenbug)
-- PMA (suggested: heisenbug)
-- SquashFS archive (suggested: race)

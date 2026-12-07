@@ -1,0 +1,445 @@
+# nullion missed guesses (Opus source finding, whole lists, 2026-12-06 batch 2+)
+
+## media-player · Name a media player
+- 2020–present · ×1
+- AAC · ×1
+- AC-3 · ×1
+- ALAC · ×1
+- AMF · ×1
+- APE · ×1
+- APEv2 tag · ×1
+- ARRIRAW · ×1
+- ASF · ×1
+- ATI Theater Cards · ×1
+- AV1 · ×1
+- AV2 · ×1
+- AVC-Intra · ×1
+- AVC-Ultra · ×1
+- AVI · ×1
+- Adobe Flash Player · ×1
+- Adobe Media Player · ×1
+- Amarok [ d ] [ 28 ] [ 29 ] · ×1
+- Amazon Fire TV · ×1
+- Amiga media players · ×1
+- Android · ×1
+- Android TV · ×1
+- Apache · ×1
+- Apple Inc · ×1
+- Apple ProRes · ×1
+- Apple TV · ×1
+- Apprentice Video · ×1
+- ArcSoft · ×1
+- ArcSoft TotalMedia Theatre · ×1
+- Assembly language · ×1
+- Audio · ×1
+- Audio equalizer · ×1
+- Audio player · ×1
+- Audio players · ×1
+- BSD · ×1
+- BSD Unix · ×1
+- BSD-2-Clause · ×1
+- BSD-3-Clause · ×1
+- BZR Player · ×1
+- Baudline · ×1
+- BeOS · ×1
+- Beyond TV · ×1
+- Bitmap · ×1
+- Blu-ray Disc · ×1
+- Boxee Box · ×1
+- C# · ×1
+- C++ · ×1
+- CD · ×1
+- CD Player · ×1
+- CD-Text · ×1
+- CODA Content Delivery Architecture · ×1
+- CUE · ×1
+- Category:Audio players · ×1
+- Category:Digital media players · ×1
+- Category:Video storage players · ×1
+- Chalmers University of Technology · ×1
+- Chrome · ×1
+- ChromeOS · ×1
+- Chromecast · ×1
+- CineForm · ×1
+- CinemaDNG · ×1
+- Cineon · ×1
+- Classic Mac OS media players · ×1
+- Client/server media players · ×1
+- Closed captioning · ×1
+- Cocoa · ×1
+- Commercial · ×1
+- Comparison of DVR software packages · ×1
+- Comparison of USB TV tuner sticks · ×1
+- Comparison of audio coding formats · ×1
+- Comparison of audio player software · ×1
+- Comparison of digital media players · ×1
+- Comparison of streaming media software · ×1
+- Comparison of video codecs · ×1
+- Comparison of video container formats · ×1
+- Comparison of video player software · ×1
+- Comparisons of media players · ×1
+- Connect Player · ×1
+- CoreAVC · ×1
+- CorePlayer · ×1
+- Cowon · ×1
+- Creative MediaSource · ×1
+- Creative Technology · ×1
+- Cross-platform · ×1
+- Cue sheet · ×1
+- CyberLink · ×1
+- DAAP · ×1
+- DASH · ×1
+- DBox2 · ×1
+- DLNA · ×1
+- DNxHD · ×1
+- DOS · ×1
+- DPX · ×1
+- DSPlayer · ×1
+- DVB · ×1
+- DVB Dream · ×1
+- DVBViewer · ×1
+- DVD · ×1
+- DVD Player · ×1
+- DVD-Audio · ×1
+- Dell MediaDirect · ×1
+- Delphi · ×1
+- Digital media player · ×1
+- Digital media players · ×1
+- Dirac · ×1
+- Dirac Pro · ×1
+- DirectShow · ×1
+- DivX · ×1
+- DivX Player · ×1
+- Dolby AC-3 · ×1
+- Dreambox · ×1
+- Electronic program guide · ×1
+- Emby · ×1
+- Essential Video Coding · ×1
+- EyeTV · ×1
+- FFmpeg · ×1
+- FFmpeg FFplay · ×1
+- FLAC · ×1
+- FLV · ×1
+- FTP · ×1
+- Firefox OS · ×1
+- Flash · ×1
+- Flash MP3 Player · ×1
+- Framework · ×1
+- Free and open-source software portal · ×1
+- Free media players · ×1
+- Free software · ×1
+- Free software audio players · ×1
+- Freeware · ×1
+- GPL · ×1
+- GPL-2.0-only · ×1
+- GPLv2 · ×1
+- GStreamer · ×1
+- Gabest · ×1
+- Gapless · ×1
+- GeeXboX · ×1
+- GoodReader · ×1
+- Google TV 2010–2014 · ×1
+- HDCD · ×1
+- HDHomeRun · ×1
+- HDR video playback · ×1
+- HDS · ×1
+- HEVC · ×1
+- HLS · ×1
+- HP MediaSmart Connect · ×1
+- HTML5 · ×1
+- HTTP · ×1
+- HTTPS · ×1
+- Haiku · ×1
+- HarmonyOS · ×1
+- Hauppauge Computer Works WinTV PVR Cards · ×1
+- Hauppauge MediaMVP · ×1
+- Helix · ×1
+- Help:Converting video · ×1
+- Home cinema · ×1
+- Hybrid Broadcast Broadband TV · ×1
+- ID3v · ×1
+- IPTVX · ×1
+- IRiver H10 series · ×1
+- InterActual Player · ×1
+- Internet radio software · ×1
+- JPEG · ×1
+- JSTOR · ×1
+- Java · ×1
+- JavaScript · ×1
+- Jellyfin · ×1
+- Jukebox-style media players · ×1
+- K-Multimedia Player · ×1
+- Kaleidescape · ×1
+- Learn how and when to remove these messages · ×1
+- Learn how and when to remove this message · ×1
+- LibreELEC · ×1
+- Linux · ×1
+- Linux DVD players · ×1
+- Linux media players · ×1
+- Linux portal · ×1
+- LinuxMCE · ×1
+- List of Zune applications · ×1
+- List of codecs · ×1
+- List of open-source codecs · ×1
+- List of podcast clients · ×1
+- List of software based on Kodi and XBMC · ×1
+- Lists · ×1
+- Lossless compression · ×1
+- Lossy compression · ×1
+- M3U · ×1
+- MIDI · ×1
+- MIT · ×1
+- MMS · ×1
+- MOV · ×1
+- MP3 · ×1
+- MP4 · ×1
+- MPEG-1 · ×1
+- MPEG-2 · ×1
+- MPEG-21 · ×1
+- MPEG-4 Part 10 · ×1
+- MPEG-4 Part 17 · ×1
+- MPEG-4 Part 2 · ×1
+- MPEG-4 SStP · ×1
+- MPXPLAY · ×1
+- MPlayer / mpv · ×1
+- Mac Blu-ray Player · ×1
+- Mac Mini · ×1
+- MacOS media players · ×1
+- Macgo · ×1
+- Macintosh media players · ×1
+- Matroska · ×1
+- Media Go · ×1
+- Media Jukebox · ×1
+- Media center applications · ×1
+- Media player software · ×1
+- Media resource locator · ×1
+- Media server · ×1
+- MediaMonkey Gold · ×1
+- MediaMonkey Lifetime · ×1
+- MediaMonkey Standard · ×1
+- MediaPortal · ×1
+- Mediaroom · ×1
+- MicroDVD · ×1
+- Microsoft · ×1
+- Microsoft Movies & TV · ×1
+- Microsoft Photos · ×1
+- Miles Sound System · ×1
+- Mixxx · ×1
+- Mobile · ×1
+- Mod4Win · ×1
+- Monsoon HAVA · ×1
+- Mpxplay · ×1
+- Musepack · ×1
+- Music · ×1
+- Music Player Daemon · ×1
+- Music visualization · ×1
+- Musicolet · ×1
+- Mythbuntu · ×1
+- NSF · ×1
+- NUT · ×1
+- Name · ×1
+- Napster · ×1
+- Netgear Digital Entertainer · ×1
+- New Media for a New Millennium · ×1
+- NextPVR · ×1
+- Noise · ×1
+- Nullsoft · ×1
+- OGM · ×1
+- OS/2 · ×1
+- Object Pascal · ×1
+- Objective-C · ×1
+- Ogg · ×1
+- Ogle · ×1
+- Open Source Media Framework · ×1
+- Open Source Toolset · ×1
+- Open source codecs and containers · ×1
+- OpenELEC · ×1
+- OpenEXR · ×1
+- Opus · ×1
+- Orb · ×1
+- Other Unix · ×1
+- PNG · ×1
+- PSF · ×1
+- PSI · ×1
+- PSIP · ×1
+- Peel · ×1
+- Personal video recorders · ×1
+- Phonon · ×1
+- Photos · ×1
+- Pitch shift · ×1
+- Pitch shifting · ×1
+- Plasma Bigscreen · ×1
+- Plex · ×1
+- Plex Media Player · ×1
+- Podcast · ×1
+- Podcasting · ×1
+- PowerDVD Pro · ×1
+- PowerDVD Standard · ×1
+- PowerDVD Ultra · ×1
+- Proprietary · ×1
+- Python · ×1
+- Qt · ×1
+- Queen Mary · ×1
+- QuickTime X · ×1
+- Quiet PC · ×1
+- RDT · ×1
+- RTMP · ×1
+- RTP · ×1
+- RTSP · ×1
+- Rdio · ×1
+- RealAudio · ×1
+- RealNetworks · ×1
+- RealText · ×1
+- RealVideo · ×1
+- Redbook · ×1
+- Redcode RAW · ×1
+- Related articles · ×1
+- Related hardware · ×1
+- ReplayGain · ×1
+- ReplayTV · ×1
+- Rhapsody · ×1
+- RioPort · ×1
+- Roku · ×1
+- SAMI · ×1
+- SDK · ×1
+- SFTP · ×1
+- SHN · ×1
+- SMIL · ×1
+- SPC · ×1
+- SVCD · ×1
+- SVG · ×1
+- SView · ×1
+- SageTV · ×1
+- Sayonara Player · ×1
+- Serviio · ×1
+- Set-top boxes · ×1
+- Set-top boxes / digital media players · ×1
+- Slingbox · ×1
+- Smart TV · ×1
+- Smooth · ×1
+- Software · ×1
+- Software Blu-ray players · ×1
+- Software DVD players · ×1
+- Software license · ×1
+- Solaris · ×1
+- Solaris media players · ×1
+- Sonic Visualiser · ×1
+- Spinner · ×1
+- Spotify · ×1
+- Spotify [ 30 ] · ×1
+- Spotify [ 31 ] · ×1
+- Streaming television · ×1
+- Style Jukebox · ×1
+- SubRip · ×1
+- SubStation Alpha · ×1
+- Subscription · ×1
+- Subtitles · ×1
+- Super Audio CD · ×1
+- Swfdec · ×1
+- TIFF · ×1
+- TTML · ×1
+- TV Guide Plus · ×1
+- TVCatchup · ×1
+- TVersity Media Server · ×1
+- Tag mass · ×1
+- Text · ×1
+- Text file · ×1
+- The GNOME Project · ×1
+- Theora · ×1
+- This list may not reflect recent changes · ×1
+- TiVo · ×1
+- Time stretch · ×1
+- Time stretching · ×1
+- Tizen · ×1
+- TotalMedia Theatre · ×1
+- Tvheadend · ×1
+- UPNP · ×1
+- UWP · ×1
+- Ubuntu TV · ×1
+- Unibox · ×1
+- Universal Media Server · ×1
+- Universal Subtitle Format · ×1
+- Unix · ×1
+- Unix-like · ×1
+- VBox Home TV Gateway · ×1
+- VLC Player · ×1
+- VP8 · ×1
+- VP9 · ×1
+- VQF · ×1
+- Versatile Video Coding · ×1
+- Video · ×1
+- Video CD · ×1
+- Video Disk Recorder · ×1
+- Video player · ×1
+- Video players · ×1
+- Video.js · ×1
+- VideoLAN · ×1
+- Videostream · ×1
+- Visual Basic .NET · ×1
+- Visualizer · ×1
+- Vizio OS · ×1
+- VobSub · ×1
+- Voddler · ×1
+- Vorbis · ×1
+- Vorbis comment · ×1
+- WAV · ×1
+- WMA · ×1
+- WMV · ×1
+- WP · ×1
+- WV · ×1
+- Wasabi · ×1
+- Wax · ×1
+- WebM · ×1
+- WebVTT · ×1
+- WildMIDI · ×1
+- WinDVD · ×1
+- WinDVD Pro · ×1
+- Winamp Lite · ×1
+- Winamp Pro · ×1
+- Windows · ×1
+- Windows Media Center Extender · ×1
+- Windows Media Player Legacy · ×1
+- Windows Phone · ×1
+- Windows media players · ×1
+- Wine · ×1
+- XAVC · ×1
+- XMLTV · ×1
+- XSUB · ×1
+- XULRunner · ×1
+- ZETA · ×1
+- Zona · ×1
+- active · ×1
+- assembly · ×1
+- audio CD · ×1
+- books · ×1
+- citations · ×1
+- doubleTwist · ×1
+- home theater PC · ×1
+- iOS · ×1
+- iOS [ a ] · ×1
+- inactive · ×1
+- jetVideo · ×1
+- m3u/m3u8 · ×1
+- macOS · ×1
+- metadata · ×1
+- neutral · ×1
+- news · ×1
+- newspapers · ×1
+- playlist · ×1
+- pls · ×1
+- proprietary · ×1
+- protocols · ×1
+- relate · ×1
+- reliable · ×1
+- removed · ×1
+- sView · ×1
+- scholar · ×1
+- smil/smi · ×1
+- synthesis · ×1
+- tvOS · ×1
+- verifiable · ×1
+- verifying · ×1
+- video · ×1
+- webOS · ×1
+- xine-lib · ×1
+- zlib · ×1

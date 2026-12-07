@@ -1,0 +1,596 @@
+# Missed-guess triage: tcp-congestion-control-algorithm.md (2026-12-07)
+
+## tcp-congestion-control-algorithm · Name a TCP congestion control algorithm
+
+- / net (×1): not an answer: Stray path fragment, not a TCP congestion control algorithm.
+- 1. Introduction (×1): not an answer: Section heading from RFC 2581's table of contents, which is page text.
+- 1.0e-02 (×1): not an answer: A number, not an algorithm name.
+- 1.0e-03 (×1): not an answer: A number, not an algorithm name.
+- 1.0e-04 (×1): not an answer: A number, not an algorithm name.
+- 1.0e-05 (×1): not an answer: A number, not an algorithm name.
+- 1.0e-06 (×1): not an answer: A number, not an algorithm name.
+- 1.0e-07 (×1): not an answer: A number, not an algorithm name.
+- 1.0e-08 (×1): not an answer: A number, not an algorithm name.
+- 10.1109/SURV.2010.042710.00114 (×1): not an answer: A DOI string, not an algorithm name.
+- 10.17487/RFC2581 (×1): not an answer: A DOI for RFC 2581, not an algorithm name.
+- 10.3390/s21134510 (×1): not an answer: A DOI string, not an algorithm name.
+- 2. Definitions (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 3. Congestion Control Algorithms (×1): not an answer: Section heading from RFC 2581, which is page text and not a named algorithm.
+- 3.1. Slow Start and Congestion Avoidance (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 3.2. Fast Retransmit/Fast Recovery (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 4. Additional Considerations (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 4.1. Restarting Idle Connections (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 4.2. Generating Acknowledgments (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 4.3. Loss Recovery Mechanisms (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 5. Security Considerations (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 6. Changes between RFC 2001 and RFC 2581 (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 7. Changes Relative to RFC 2581 (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 8. Acknowledgments (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 9. References (×1): not an answer: Section heading from RFC 2581, which is page text.
+- 9. References 9.1. Normative References (×1): not an answer: This is RFC section heading text, not an algorithm.
+- 9.1. Normative References (×1): not an answer: This is RFC section heading text, not an algorithm.
+- 9.2. Informative References (×1): not an answer: This is RFC section heading text, not an algorithm.
+- AIMD- friendliness (×1): not an answer: This is a fairness property of AIMD-style algorithms, not a named algorithm.
+- About (×1): not an answer: This is website navigation text.
+- About RFC Editor (×1): not an answer: This is website navigation text.
+- About Us About RFC Editor (×1): not an answer: This is website navigation text.
+- Abstract (×1): not an answer: This is RFC section heading text.
+- Acknowledgments (×1): not an answer: This is RFC section heading text.
+- Actions (×1): not an answer: This is website navigation text.
+- Actions CI/CD and automation (×1): not an answer: This is website navigation text.
+- Add to Set Added to 1 Set (×1): not an answer: This is website UI text.
+- Add to Set Added to 2 Sets (×1): not an answer: This is website UI text.
+- Add to search (×1): not an answer: This is website UI text.
+- All Features (×1): not an answer: This is website navigation text.
+- Appendix A (×1): not an answer: This is RFC section heading text.
+- Appendix A Evolution of CUBIC since the Original Paper (×1): not an answer: This is an RFC section title about CUBIC, not an algorithm name.
+- Appendix B (×1): not an answer: This is RFC section heading text.
+- Appendix B Proof of the Average CUBIC Window Size (×1): not an answer: This is an RFC section title, not an algorithm name.
+- August 2023 (×1): not an answer: This is a date.
+- Author Resources (×1): not an answer: This is website navigation text.
+- Authors' Addresses (×1): not an answer: This is RFC section heading text.
+- BBRv1 [ 44 ] (×1): **to the Inbox** as BBRv1 (leak): BBRv1 is Google's TCP congestion control algorithm, implemented as Linux tcp_bbr; the bracketed number is a citation marker.
+- BBRv2 [ 45 ] (×1): the model's name 'BBRv2' is already in the bank: BBRv2 is the successor to BBR, a TCP congestion control algorithm; the bracketed number is a citation marker.
+- BCP 14 (×1): not an answer: BCP 14 is the IETF keyword-convention document, not a congestion control algorithm.
+- BCP 78 (×1): not an answer: BCP 78 is an IETF policy document on contributor rights, not a congestion control algorithm.
+- BIC [ 34 ] (×1): the model's name 'BIC' is already in the bank: BIC (Binary Increase Congestion control) is a named TCP congestion control in Linux as tcp_bic; the bracketed citation is page text.
+- Behavior for Application- Limited Flows (×1): not an answer: This is a section heading about application-limited traffic, not a named congestion control algorithm.
+- BibTeX (×1): not an answer: BibTeX is a bibliography format, not a TCP congestion control.
+- Blog (×1): not an answer: Generic word and page text, not a congestion control algorithm.
+- Bob Briscoe ¶ (×1): not an answer: A person's name with a page anchor symbol, not an algorithm.
+- Browse all RFCs (×1): not an answer: Website navigation text, not a congestion control algorithm.
+- Build & Ship Actions CI/CD and automation (×1): not an answer: GitHub product navigation text, not a congestion control algorithm.
+- Build Build with Copilot (×1): not an answer: GitHub page text, not a congestion control algorithm.
+- Build with Copilot (×1): not an answer: GitHub page text, not a congestion control algorithm.
+- Business insights (×1): not an answer: Website navigation text, not a congestion control algorithm.
+- Businesses By Stage Enterprises (×1): not an answer: Website navigation text, not a congestion control algorithm.
+- By Industry Healthcare (×1): not an answer: Website navigation text, not a congestion control algorithm.
+- C2TCP [ 12 ] [ 13 ] (×1): **to the Inbox** as C2TCP (race): C2TCP is a named cellular ultra-low-latency TCP congestion control from the research literature; the bracketed citations are page text.
+- C2TCP [ 13 ] [ 12 ] (×1): the model's name 'C2TCP' is **in the Inbox only: still rejected in play**: C2TCP is a named cellular ultra-low-latency TCP congestion control from the research literature; the bracketed citations are page text.
+- CC Algorithm (×1): not an answer: A generic phrase for any congestion control algorithm, not a named instance.
+- CJ89 (×1): **to the Inbox** (judge unsure) as CJ89 (heisenbug): I do not recognise this as a named TCP congestion control, so it goes to review.
+- CUBIC Congestion Control (×1): the model's name 'CUBIC' is already in the bank: CUBIC is the default TCP congestion control in Linux (tcp_cubic) and widely known.
+- CUBIC [ 35 ] (×1): the model's name 'CUBIC' is already in the bank: CUBIC is the default TCP congestion control in Linux (tcp_cubic); the bracketed citation is page text.
+- Certifications (×1): not an answer: Website navigation text, not a congestion control algorithm.
+- Changelog (×1): not an answer: Generic documentation term, not a congestion control algorithm.
+- Christian Huitema ¶ (×1): not an answer: A person's name with a page anchor symbol, not an algorithm.
+- Code (×1): not an answer: Generic word and page text, not a congestion control algorithm.
+- Code Quality Quality analysis (×1): not an answer: GitHub product navigation text, not a congestion control algorithm.
+- Code Security Vulnerability detection and remediation (×1): not an answer: GitHub product navigation text, not a congestion control algorithm.
+- Codespaces Cloud development environments (×1): not an answer: GitHub product page text, not a TCP congestion control algorithm.
+- Community (×1): not an answer: Generic website navigation text, not a TCP congestion control algorithm.
+- Community Forum (×1): not an answer: Website navigation text, not a TCP congestion control algorithm.
+- Compact HTML (×1): not an answer: Web page text, not a TCP congestion control algorithm.
+- Compact HTML , (×1): not an answer: Web page text with stray punctuation, not a TCP congestion control algorithm.
+- Company About (×1): not an answer: Website navigation text, not a TCP congestion control algorithm.
+- Compound [ 42 ] (×1): not an answer: Citation-style page text, not a TCP congestion control algorithm.
+- Concave Region (×1): not an answer: A phase of CUBIC's window growth curve, not a named algorithm.
+- Constants of Interest (×1): not an answer: A section heading from the CUBIC RFC, not a named algorithm.
+- Contact (×1): not an answer: Generic website navigation text, not a TCP congestion control algorithm.
+- Conventions (×1): not an answer: Generic document section heading, not a TCP congestion control algorithm.
+- Convex Region (×1): not an answer: A phase of CUBIC's window growth curve, not a named algorithm.
+- Copilot for business Enterprise-grade AI features (×1): not an answer: Product marketing text, not a TCP congestion control algorithm.
+- Copyright Notice (×1): not an answer: Legal page text, not a TCP congestion control algorithm.
+- Copyright and License information (×1): not an answer: Legal page text, not a TCP congestion control algorithm.
+- Customer Stories (×1): not an answer: Website navigation text, not a TCP congestion control algorithm.
+- Customer support (×1): not an answer: Website navigation text, not a TCP congestion control algorithm.
+- Customize Copilot (×1): not an answer: Product UI text, not a TCP congestion control algorithm.
+- Datatracker (×1): not an answer: The IETF's document tracking tool, not a congestion control algorithm.
+- Definitions (×1): not an answer: Generic document section heading, not a TCP congestion control algorithm.
+- Design Principles of CUBIC (×1): not an answer: A section heading from the CUBIC RFC; it names a section, not an algorithm.
+- Developer articles (×1): not an answer: Website navigation text, not a TCP congestion control algorithm.
+- Developers Learn Documentation (×1): not an answer: Website navigation text, not a TCP congestion control algorithm.
+- Difficult Environments (×1): not an answer: Generic phrase, not a TCP congestion control algorithm.
+- Do not share my personal information (×1): not an answer: Privacy page text, not a TCP congestion control algorithm.
+- Docs (×1): not an answer: Generic page navigation text, not a congestion control algorithm.
+- Document Queue (×1): not an answer: Generic page navigation text, not a congestion control algorithm.
+- Documentation (×1): not an answer: Generic page navigation text, not a congestion control algorithm.
+- Download RFCs (×1): not an answer: Website link text, not a congestion control algorithm.
+- E. Blanton (×1): not an answer: An author's name (co-author of RFC 5681), not an algorithm.
+- Enterprises (×1): not an answer: Website navigation text, not a congestion control algorithm.
+- Errata in RFCs (×1): not an answer: Page text about RFC errata, not an algorithm.
+- Evaluate GitHub Why GitHub (×1): not an answer: Website marketing text, not an algorithm.
+- Events & webinars (×1): not an answer: Website navigation text, not an algorithm.
+- Evolution of CUBIC since the Original Paper (×1): not an answer: A section heading about CUBIC, not the name of an algorithm.
+- Expand sidebar (×1): not an answer: UI control text, not an algorithm.
+- Explore Trending repos (×1): not an answer: GitHub navigation text, not an algorithm.
+- FAST [ 41 ] (×1): the model's name 'FAST TCP' is already in the bank: FAST TCP is a real delay-based congestion control algorithm (Wei et al., 2006); the bracketed citation is page residue.
+- FF96 (×1): **to the Inbox** (judge unsure) as FF96 (heisenbug): Looks like a citation key (possibly Floyd & Fall 1996) and I cannot confirm it names a congestion control algorithm.
+- Fairness to Reno (×1): not an answer: A section heading about fairness, not an algorithm name.
+- Fairness within the Alternative Congestion Control Algorithm (×1): not an answer: A section heading from a paper, not an algorithm name.
+- Fast Convergence (×1): not an answer: A mechanism inside CUBIC and similar algorithms, not a standalone named algorithm.
+- Figure 1 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 10 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 11 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 12 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 2 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 3 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 4 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 5 (×1): not an answer: Figure caption from a paper, not an algorithm.
+- Figure 6 (×1): not an answer: Page text (a figure label), not a congestion control algorithm.
+- Figure 7 (×1): not an answer: Page text (a figure label), not a congestion control algorithm.
+- Figure 8 (×1): not an answer: Page text (a figure label), not a congestion control algorithm.
+- Figure 9 (×1): not an answer: Page text (a figure label), not a congestion control algorithm.
+- Financial services (×1): not an answer: Website navigation text, not an algorithm.
+- Find IPR Disclosures from the IETF (×1): not an answer: Website link text, not an algorithm.
+- For Authors How RFCs are created (×1): not an answer: Website link text, not an algorithm.
+- GitHub Advanced Security Enterprise-grade code security (×1): not an answer: Product marketing text, not an algorithm.
+- GitHub Repository hosting (×1): not an answer: Product description, not an algorithm.
+- GitHub Sponsors (×1): not an answer: GitHub feature name, not a congestion control algorithm.
+- GitHub Status (×1): not an answer: GitHub status page, not an algorithm.
+- Gorry Fairhurst ¶ (×1): not an answer: A person's name with page markup, not an algorithm.
+- Government (×1): not an answer: Website navigation text, not an algorithm.
+- HTH98 (×1): **to the Inbox** (judge unsure) as HTH98 (heisenbug): Looks like a citation key, and I do not recognise it as a named congestion control algorithm.
+- HTML (×1): not an answer: A markup language, not a congestion control algorithm.
+- HTML , (×1): not an answer: A markup language with stray punctuation, not an algorithm.
+- Healthcare (×1): not an answer: Website navigation text, not an algorithm.
+- HighSpeed [ 32 ] (×1): the model's name 'HighSpeed TCP' is already in the bank: HighSpeed TCP (HSTCP, RFC 3649) is a named loss-based congestion control that modifies the cwnd response; the bracket is a citation artifact.
+- Hoe96 (×1): not an answer: A bibliography citation key (Hoe 1996), not a named algorithm.
+- Home (×1): not an answer: Website navigation text, not an algorithm.
+- How RFCs are created (×1): not an answer: Website link text, not an algorithm.
+- How can I use RFCs? (×1): not an answer: Website FAQ text, not an algorithm.
+- I. Rhee (×1): not an answer: A person's name (author of CUBIC), not an algorithm itself.
+- I. Rhee , (×1): not an answer: A person's name with stray punctuation, not an algorithm.
+- IAB.org (×1): not an answer: A website domain for the Internet Architecture Board, not an algorithm.
+- IANA Considerations (×1): not an answer: An RFC section heading, not a congestion control algorithm.
+- IETF (×1): not an answer: The standards organisation, not an algorithm.
+- IETF.org (×1): not an answer: A website, not an algorithm.
+- IRTF.org (×1): not an answer: A website for a research group, not an algorithm.
+- Incremental Deployment (×1): not an answer: A section heading or general concept in RFCs, not a named algorithm.
+- Independent Submissions (×1): not an answer: An RFC publication stream, not an algorithm.
+- Informative References (×1): not an answer: An RFC section heading, not an algorithm.
+- Insights (×1): not an answer: Generic word, not an algorithm.
+- Integrations (×1): not an answer: Generic word, not an algorithm.
+- Internet Engineering Task Force (×1): not an answer: The standards body, not an algorithm.
+- Introduction (×1): not an answer: An RFC section heading, not an algorithm.
+- Investigating a Range of Environments (×1): not an answer: Page text or a section title, not an algorithm.
+- Jac88 (×1): not an answer: A citation key for Jacobson's 1988 paper, not an algorithm name.
+- Jac90 (×1): not an answer: A citation key for a Jacobson paper, not an algorithm name.
+- Jonathan Morton ¶ (×1): not an answer: An author name with a page-text pilcrow, not an algorithm.
+- Juhamatti Kuusisaari ¶ (×1): not an answer: An author name with a page-text pilcrow, not an algorithm.
+- Junho Choi ¶ (×1): not an answer: An author name with a page-text pilcrow, not an algorithm.
+- Kconfig (×1): not an answer: The Linux kernel configuration system, not a congestion control algorithm.
+- L. Eggert (×1): not an answer: An RFC author, not an algorithm.
+- L. Xu (×1): not an answer: An author name, not an algorithm.
+- L. Xu , (×1): not an answer: An author name with stray punctuation, not an algorithm.
+- Loss Rate P (×1): not an answer: A variable from the TCP throughput equation, not an algorithm.
+- M. Allman (×1): not an answer: An RFC author, not an algorithm.
+- M. Allman , (×1): not an answer: An author name with stray punctuation, not an algorithm.
+- MM96a (×1): not an answer: A citation key for a 1996 Mathis and Mahdavi paper, not an algorithm name.
+- MM96b (×1): **to the Inbox** (judge unsure) as MM96b (heisenbug): Looks like a citation key (possibly Mathis and Mahdavi 1996, the FACK paper) rather than a named algorithm.
+- Makefile (×1): not an answer: A build file, not a TCP congestion control algorithm.
+- Manage cookies (×1): not an answer: Browser UI text, not a TCP algorithm.
+- Manufacturing (×1): not an answer: An ordinary word, not a TCP algorithm.
+- Markku Kojo ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Martin Duke ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Martin Thomson ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Matt Mathis ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Matt Olson ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Meetings (×1): not an answer: An ordinary word, not a TCP algorithm.
+- Michael Welzl ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Mirja Kühlewind ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Mohit P. Tahiliani ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- Multiplicative Decrease (×1): not an answer: A general concept (the MD half of AIMD), not a named algorithm.
+- Name (×1): not an answer: An ordinary word, not a TCP algorithm.
+- Neal Cardwell ¶ (×1): not an answer: A person's name from RFC page text, not an algorithm.
+- New Vegas [ 38 ] (×1): not an answer: A game title with a footnote marker, not a TCP algorithm.
+- NewReno [ 29 ] (×1): the model's name 'TCP NewReno' is already in the bank: A named TCP congestion control variant of Reno (RFC 6582), with a footnote marker attached.
+- Nonprofits (×1): not an answer: An ordinary word, not a TCP algorithm.
+- Normative References (×1): not an answer: An RFC section heading, not a TCP algorithm.
+- PMC Copyright notice (×1): not an answer: Page text, not a TCP algorithm.
+- Partners (×1): not an answer: An ordinary word, not a TCP algorithm.
+- Pax97 (×1): not an answer: A citation key for Paxson 1997, a measurement study rather than a named algorithm.
+- Performance with Misbehaving Nodes and Outside Attackers (×1): not an answer: A section or paper title, not a TCP congestion control algorithm.
+- Plain Text (×1): not an answer: A document format label, not a TCP algorithm.
+- Plain Text , (×1): not an answer: Page text, not an algorithm name.
+- Praveen Balasubramanian ¶ (×1): not an answer: A person's name from page text, not an algorithm.
+- Premium Support Enterprise-grade 24/7 support (×1): not an answer: Page text from a vendor site, not an algorithm.
+- Pricing (×1): not an answer: Navigation text, not an algorithm.
+- Principle 1 for the CUBIC Increase Function (×1): not an answer: A section heading from the CUBIC paper or RFC, not a named algorithm.
+- Principle 2 for Reno- Friendliness (×1): not an answer: A section heading from the CUBIC paper or RFC, not a named algorithm.
+- Principle 3 for RTT-Fairness (×1): not an answer: A section heading from the CUBIC paper or RFC, not a named algorithm.
+- Principle 4 for the CUBIC Decrease Factor (×1): not an answer: A section heading from the CUBIC paper or RFC, not a named algorithm.
+- Privacy (×1): not an answer: Website navigation text, not an algorithm.
+- Privacy Statement (×1): not an answer: Website navigation text, not an algorithm.
+- Projects (×1): not an answer: Navigation text, not an algorithm.
+- Proof of the Average CUBIC Window Size (×1): not an answer: A section heading from the CUBIC paper or RFC, not a named algorithm.
+- Protection against Congestion Collapse (×1): not an answer: A section heading from an RFC, not a named algorithm.
+- RFC (×1): not an answer: The bare word for a document series, not an algorithm.
+- RFC 1122 (×1): not an answer: Host requirements document, not a congestion control algorithm.
+- RFC 1191 (×1): not an answer: Path MTU discovery document, not a congestion control algorithm.
+- RFC 2001 (×1): not an answer: A document number that describes slow start and congestion avoidance, not a named algorithm.
+- RFC 2018 (×1): not an answer: Selective acknowledgment document, not a congestion control algorithm.
+- RFC 2119 (×1): not an answer: Requirement-keyword document, not an algorithm.
+- RFC 2414 (×1): not an answer: A document number about initial window size, not a named algorithm.
+- RFC 2525 (×1): not an answer: A catalogue of TCP implementation problems, not an algorithm.
+- RFC 2581 (×1): not an answer: A document number defining Reno-era congestion control, not a named algorithm.
+- RFC 2883 (×1): not an answer: An extension to SACK, a document number rather than a congestion control algorithm.
+- RFC 2988 (×1): not an answer: Retransmission timer document, not a congestion control algorithm.
+- RFC 3042 (×1): not an answer: A document number for Limited Transmit, not a named congestion control algorithm.
+- RFC 3168 (×1): **to the Inbox** (judge unsure) as RFC 3168 (leak): Defines ECN, a congestion signalling mechanism whose cwnd reduction is borderline for a named congestion control algorithm.
+- RFC 3390 (×1): **to the Inbox** as RFC 3390 (race): Specifies a larger initial congestion window, which adjusts TCP's cwnd.
+- RFC 3465 (×1): **to the Inbox** as Appropriate Byte Counting (heisenbug): RFC 3465 defines ABC, a congestion window growth rule.
+- RFC 3517 (×1): **to the Inbox** as RFC 3517 (race): Defines SACK-based loss recovery that governs cwnd and pipe during recovery.
+- RFC 3782 (×1): the model's name 'NewReno' is already in the bank: RFC 3782 defines the NewReno fast recovery modification to TCP's congestion control.
+- RFC 4821 (×1): not an answer: Packetization Layer Path MTU Discovery, which is not a congestion window algorithm.
+- RFC 5681 (×1): the model's name 'TCP Reno' is already in the bank: RFC 5681 is the standard defining slow start and congestion avoidance (Reno-style) for TCP.
+- RFC 5681 Errata (×1): not an answer: An errata list for a spec, not a congestion control algorithm.
+- RFC 813 (×1): not an answer: Early window and acknowledgement strategy for flow control, not congestion control.
+- RFC 8312 (×1): the model's name 'CUBIC' is already in the bank: RFC 8312 defines CUBIC, the default Linux congestion control for many years.
+- RFC 9438 (×1): the model's name 'CUBIC' is already in the bank: RFC 9438 is the updated CUBIC specification that obsoletes RFC 8312.
+- RFC 9438 Errata (×1): not an answer: An errata list for a spec, not a congestion control algorithm.
+- RFC Editor (×1): not an answer: The organisation that publishes RFCs, not a congestion control algorithm.
+- RFC Publication Process (×1): not an answer: A document describing how RFCs are published, not a congestion control algorithm.
+- RFC1122 (×1): not an answer: Requirements for Internet hosts, which does not define a congestion window algorithm.
+- RFC1191 (×1): not an answer: Path MTU discovery, which is not a congestion window algorithm.
+- RFC2001 (×1): **to the Inbox** as Slow Start (race): RFC 2001 defines slow start, congestion avoidance, and fast retransmit/recovery, and is obsoleted by RFC 2581.
+- RFC2018 (×1): not an answer: Selective Acknowledgment options, a loss recovery feature rather than a congestion window algorithm.
+- RFC2119 (×1): not an answer: Defines requirement keywords such as MUST and SHOULD, not a congestion control algorithm.
+- RFC2414 (×1): **to the Inbox** as RFC 2414 (race): RFC 2414 specifies an increased initial congestion window, obsoleted by RFC 3390.
+- RFC2525 (×1): not an answer: A catalogue of TCP implementation problems, not a congestion control algorithm.
+- RFC2581 (×1): the model's name 'TCP Reno' is already in the bank: RFC 2581 defines Reno-style TCP congestion control and is obsoleted by RFC 5681.
+- RFC2883 (×1): not an answer: An extension to SACK for duplicate segment reporting, not a congestion window algorithm.
+- RFC2988 (×1): not an answer: Computes the retransmission timer, not the congestion window.
+- RFC3042 (×1): **to the Inbox** (judge unsure) as Limited Transmit (race): RFC 3042 defines Limited Transmit, a loss recovery tweak that sends new segments on duplicate ACKs, so its cwnd effect is unclear.
+- RFC3168 (×1): already added to the Inbox earlier in this run: RFC 3168 defines ECN, whose congestion signal makes TCP reduce its congestion window.
+- RFC3390 (×1): already added to the Inbox earlier in this run: RFC 3390 raises TCP's initial congestion window.
+- RFC3465 (×1): already added to the Inbox earlier in this run: RFC 3465 specifies Appropriate Byte Counting for growing the congestion window.
+- RFC3517 (×1): already added to the Inbox earlier in this run: RFC 3517 is a SACK-based loss recovery algorithm that governs congestion window use during recovery.
+- RFC3782 (×1): **to the Inbox** as RFC 3782 (NewReno) (npe): RFC 3782 defines the NewReno modification to TCP fast recovery, which adjusts the congestion window.
+- RFC4821 (×1): not an answer: RFC 4821 is Packetization Layer Path MTU Discovery, not a congestion window algorithm.
+- RFC793 (×1): not an answer: RFC 793 is the original TCP specification and has no congestion control algorithm.
+- RFC813 (×1): not an answer: RFC 813 covers TCP window and acknowledgement strategy, not congestion control.
+- RFCs by Subject (×1): not an answer: This is navigation page text, not an algorithm.
+- Randall Stewart ¶ (×1): not an answer: This is a person's name with page-text residue, not an algorithm.
+- Read aloud (×1): not an answer: This is interface text, not an algorithm.
+- Read work in progress (×1): not an answer: This is interface text, not an algorithm.
+- Reload (×1): not an answer: This is a browser command, not an algorithm.
+- Reno TCP (×1): the model's name 'TCP Reno' is already in the bank: TCP Reno is a classic loss-based congestion control algorithm.
+- Reno [ 27 ] (×1): the model's name 'TCP Reno' is already in the bank: The guess is TCP Reno with a citation marker attached.
+- Reno-Friendly Region (×1): not an answer: This is a region concept within CUBIC, not a standalone named algorithm.
+- Report a Bug (×1): not an answer: This is interface text, not an algorithm.
+- Reports (×1): not an answer: This is interface text, not an algorithm.
+- Resource center (×1): not an answer: This is page navigation text, not an algorithm.
+- Resources Learn & Connect Documentation (×1): not an answer: This is page navigation text, not an algorithm.
+- Responses to Sudden or Transient Events (×1): not an answer: This is a section heading, not a named algorithm.
+- Richard Scheffenegger ¶ (×1): not an answer: This is a person's name with page-text residue, not an algorithm.
+- Rod Grimes ¶ (×1): not an answer: This is a person's name with page-text residue, not an algorithm.
+- S. Ha (×1): not an answer: This is an author's initial and surname, not a named algorithm.
+- S. Ha , (×1): not an answer: This is an author's initial and surname with stray punctuation, not a named algorithm.
+- SACK [ 30 ] (×1): not an answer: SACK is a TCP loss-recovery acknowledgment option (RFC 2018), not a congestion control algorithm, and the bracketed number is a citation marker.
+- SCWA99 (×1): **to the Inbox** (judge unsure) as SCWA99 (heisenbug): Not a name I recognise as a TCP congestion control algorithm, so it goes to a reviewer.
+- Scalable TCP [ 33 ] (×1): the model's name 'Scalable TCP' is already in the bank: A named loss-based congestion control variant proposed by Kelly (2003); the bracketed number is a citation marker.
+- Search (×1): not an answer: Page navigation text, not a congestion control algorithm.
+- Search in PMC (×1): not an answer: Page UI text, not a congestion control algorithm.
+- Search in PubMed (×1): not an answer: Page UI text, not a congestion control algorithm.
+- Secret Protection Secret scanning and leak prevention (×1): not an answer: Product marketing text, not a congestion control algorithm.
+- Section (×1): not an answer: Document heading text, not a congestion control algorithm.
+- Section 2 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 3 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 3.1 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 3.4 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 4 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 4.2 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 4.3 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 4.6 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 5 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Section 5.8 (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Secure Code Security Vulnerability detection and remediation (×1): not an answer: Product marketing text, not a congestion control algorithm.
+- Security (×1): not an answer: Generic page heading, not a congestion control algorithm.
+- Security Considerations (×1): not an answer: Document section heading, not a congestion control algorithm.
+- Security and quality (×1): not an answer: Page text, not a congestion control algorithm.
+- See all industries (×1): not an answer: Page navigation text, not a congestion control algorithm.
+- September 2009 (×1): not an answer: A date, not a congestion control algorithm.
+- Sign up (×1): not an answer: Page UI text, not a congestion control algorithm.
+- Skip to TOC (×1): not an answer: Navigation link text from a web page, not a congestion control algorithm.
+- Skip to content (×1): not an answer: Navigation link text from a web page, not a congestion control algorithm.
+- Skip to main content (×1): not an answer: Navigation link text from a web page, not a congestion control algorithm.
+- Slow Start (×1): already added to the Inbox earlier in this run: Named congestion window growth phase of TCP congestion control defined in RFC 5681.
+- Small and medium teams (×1): not an answer: Phrase unrelated to TCP congestion control.
+- Spencer Dawkins ¶ (×1): not an answer: Author name with a page anchor symbol, not an algorithm.
+- Spurious Congestion Events (×1): not an answer: Describes a kind of event, not a named congestion control algorithm.
+- Spurious Fast Retransmits (×1): not an answer: Describes a kind of retransmission event, not a named algorithm.
+- Spurious Timeouts (×1): not an answer: Describes a kind of timeout event, not a named algorithm.
+- Startups (×1): not an answer: Ordinary word unrelated to TCP congestion control.
+- Status (×1): not an answer: Generic page or interface word, not an algorithm.
+- Status of This Memo (×1): not an answer: Section heading from an RFC document, not an algorithm.
+- Ste94 (×1): not an answer: Bibliography citation key (Stevens 1994), not an algorithm.
+- Style Guide (×1): not an answer: Page text unrelated to TCP congestion control.
+- Subscribe 4 subscribed (×1): not an answer: Web widget text, not an algorithm.
+- Subscribe 5 subscribed (×1): not an answer: Web widget text, not an algorithm.
+- Support Customer support (×1): not an answer: Web page navigation text, not an algorithm.
+- System Status (×1): not an answer: Generic page heading, not an algorithm.
+- TCP (×1): not an answer: The protocol itself, not a named congestion control algorithm.
+- TCP Maintenance and Minor Extensions (×1): not an answer: IETF working group name, not a congestion control algorithm.
+- TXT (×1): not an answer: File extension, not an algorithm.
+- TXT , (×1): not an answer: File extension with stray punctuation, not an algorithm.
+- Table 1 (×1): not an answer: Document table label, not an algorithm.
+- Table 2 (×1): not an answer: Document table label, not an algorithm.
+- Table 3 (×1): not an answer: Document table label, not an algorithm.
+- Tahoe [ 22 ] (×1): the model's name 'TCP Tahoe' is already in the bank: TCP Tahoe is a classic congestion control algorithm; the bracketed citation is page-text residue.
+- Terms (×1): not an answer: Website navigation text, not an algorithm.
+- The RFC Series What is an RFC? (×1): not an answer: Page text about RFCs, not an algorithm.
+- Throughput (×1): not an answer: A performance metric, not a congestion control algorithm.
+- Timeout (×1): not an answer: A TCP mechanism term, not a named algorithm.
+- Tom Henderson ¶ (×1): not an answer: A person's name from page text.
+- Tom Petch ¶ (×1): not an answer: A person's name from page text.
+- Training (×1): not an answer: Website navigation text, not an algorithm.
+- Trending repos (×1): not an answer: GitHub page text, not an algorithm.
+- Trust Center (×1): not an answer: Website navigation text, not an algorithm.
+- User menu Theme (×1): not an answer: UI text, not an algorithm.
+- Using Spare Capacity (×1): not an answer: A section heading describing a goal, not a named algorithm.
+- V. Goel (×1): not an answer: An author name from a reference list.
+- V. Goel , (×1): not an answer: An author name from a reference list.
+- V. Paxson (×1): not an answer: An author name from a reference list.
+- V. Paxson , (×1): not an answer: An author name from a reference list.
+- Variables of Interest (×1): not an answer: A section heading, not an algorithm.
+- Vegas [ 36 ] (×1): the model's name 'TCP Vegas' is already in the bank: TCP Vegas is a well-known delay-based congestion control algorithm; the bracketed citation is page-text residue.
+- Vegas+ [ 37 ] (×1): **to the Inbox** (judge unsure) as Vegas+ [ 37 ] (heisenbug): A Vegas variant I cannot confirm from memory; needs reviewer check.
+- Vegas-A [ 39 ] (×1): **to the Inbox** (judge unsure) as Vegas-A [ 39 ] (heisenbug): Possibly a Vegas variant from the literature, but I cannot confirm it.
+- Vegas-V [ 40 ] (×1): **to the Inbox** (judge unsure) as Vegas-V [ 40 ] (heisenbug): Possibly a Vegas variant from the literature, but I cannot confirm it.
+- View all files (×1): not an answer: UI text, not an algorithm.
+- View full-text article in PMC (×1): not an answer: Website link text, not an algorithm.
+- View history of RFC 5681 (×1): not an answer: UI link text about an RFC, not an algorithm name.
+- View history of RFC 9438 (×1): not an answer: UI link text about an RFC, not an algorithm name.
+- View in NLM Catalog (×1): not an answer: Page navigation text, not a congestion control algorithm.
+- WS95 (×1): not an answer: Refers to Windows 95, not a TCP congestion control algorithm.
+- Web and Internet Transport (×1): not an answer: Name of an IETF working area, not an algorithm.
+- Web and Internet Transport Area (×1): not an answer: Name of an IETF area, not an algorithm.
+- Wesley Rosenblum ¶ (×1): not an answer: Author name and page artifact, not an algorithm.
+- Westwood [ 31 ] (×1): the model's name 'TCP Westwood' is already in the bank: TCP Westwood is a named bandwidth-estimation congestion control algorithm, with a Linux tcp_westwood module.
+- What is an RFC? (×1): not an answer: A question, not an algorithm.
+- Why GitHub (×1): not an answer: Not an algorithm; likely page text or a question.
+- Window Increase Function (×1): not an answer: A generic term for the part of a algorithm that grows the window, not a named algorithm.
+- XML (×1): not an answer: A markup language, not a congestion control algorithm.
+- XML , (×1): not an answer: A markup language with stray punctuation, not an algorithm.
+- YeAH [ 43 ] (×1): the model's name 'YeAH-TCP' is already in the bank: YeAH-TCP is a named congestion control algorithm with a Linux tcp_yeah module.
+- Yoav Nir ¶ (×1): not an answer: Author name and page artifact, not an algorithm.
+- Yoshifumi Nishida ¶ (×1): not an answer: Author name and page artifact, not an algorithm.
+- Yuchung Cheng ¶ (×1): not an answer: Author name and page artifact, not an algorithm.
+- according to whom? (×1): not an answer: A phrase, not an algorithm.
+- acknowledgment (×1): not an answer: A general TCP concept (ACK), not a named algorithm.
+- add-on (×1): not an answer: A generic word, not an algorithm.
+- af_inet.c (×1): not an answer: A Linux kernel source file for the IPv4 socket family, not a congestion control algorithm.
+- ah4.c (×1): not an answer: A kernel source file for IPsec AH, not a congestion control algorithm.
+- algorithms (×1): not an answer: A generic plural, not a named algorithm.
+- arp.c (×1): not an answer: A kernel source file for ARP, not a congestion control algorithm.
+- bandwidth (×1): not an answer: A general concept, not a named algorithm.
+- bandwidth-delay product (×1): not an answer: A concept used in congestion control, not a named algorithm.
+- bpf_tcp_ca.c (×1): not an answer: A kernel file for BPF-based TCP congestion ops, not an algorithm itself.
+- bpf_tcp_ops.c (×1): not an answer: A file name that does not name a congestion control algorithm.
+- briefly explain the design principles of CUBIC (×1): not an answer: An instruction to the player, not the name of an algorithm.
+- cellular networks (×1): not an answer: A network type, not a congestion control algorithm.
+- cipso_ipv4.c (×1): not an answer: A kernel source file for CIPSO IP options, unrelated to congestion control.
+- citation needed (×1): not an answer: Wikipedia page text, not an algorithm.
+- cite (×1): not an answer: A verb, not an algorithm.
+- cloud computing (×1): not an answer: A computing paradigm, not a congestion control algorithm.
+- congestion control (×1): not an answer: The general concept, not a named algorithm.
+- congestion window (×1): not an answer: The variable that algorithms adjust, not an algorithm.
+- congestive collapse (×1): not an answer: A network failure phenomenon, not an algorithm.
+- cwnd (×1): not an answer: Shorthand for the congestion window variable, not an algorithm.
+- data link layer (×1): not an answer: An OSI layer, not a congestion control algorithm.
+- datagram.c (×1): not an answer: A generic source file name that does not name a congestion control algorithm.
+- devinet.c (×1): not an answer: A kernel source file for IPv4 device configuration, not congestion control.
+- doi (×1): not an answer: A digital object identifier abbreviation, not an algorithm.
+- end-to-end principle (×1): not an answer: A design principle, not a congestion control algorithm.
+- esp4.c (×1): not an answer: A kernel source file for IPsec ESP, unrelated to congestion control.
+- esp4_offload.c (×1): not an answer: A kernel source file for IPsec ESP offload, unrelated to congestion control.
+- failed verification (×1): not an answer: A phrase, not an algorithm.
+- fairness (×1): not an answer: A property congestion control aims for, not an algorithm.
+- fast retransmit (×1): not an answer: A loss detection mechanism from RFC 5681, not a named congestion control algorithm.
+- fib_frontend.c (×1): not an answer: A kernel source file for IPv4 routing, unrelated to congestion control.
+- fib_lookup.h (×1): not an answer: A kernel header for routing table lookups, unrelated to congestion control.
+- fib_notifier.c (×1): not an answer: A kernel source file for forwarding table notifications, unrelated to congestion control.
+- fib_rules.c (×1): not an answer: A kernel source file for routing policy rules, unrelated to congestion control.
+- fib_semantics.c (×1): not an answer: A kernel source file for FIB semantics, not a congestion control algorithm.
+- fib_trie.c (×1): not an answer: A kernel source file for the FIB trie, not a congestion control algorithm.
+- flow control (×1): not an answer: A general concept, not a named congestion control algorithm.
+- fou_bpf.c (×1): not an answer: A kernel source file for Foo-over-UDP, not a congestion control algorithm.
+- fou_core.c (×1): not an answer: A kernel source file for Foo-over-UDP, not a congestion control algorithm.
+- fou_nl.c (×1): not an answer: A kernel source file for Foo-over-UDP, not a congestion control algorithm.
+- fou_nl.h (×1): not an answer: A kernel header for Foo-over-UDP, not a congestion control algorithm.
+- ftp://ftp.ee.lbl.gov/papers/congavoid.ps.Z (×1): not an answer: A URL to a paper, not a named algorithm.
+- ftp://ftp.ee.lbl.gov/papers/sacks.ps.Z (×1): not an answer: A URL to a paper, not a named algorithm.
+- ftp://ftp.isi.edu/end2end/end2end-interest-1990.mail (×1): not an answer: A URL to a mailing-list message, not a named algorithm.
+- goodput (×1): not an answer: A performance metric, not a congestion control algorithm.
+- gre_demux.c (×1): not an answer: A kernel source file for GRE, not a congestion control algorithm.
+- gre_offload.c (×1): not an answer: A kernel source file for GRE, not a congestion control algorithm.
+- http://trustee.ietf.org/license-info (×1): not an answer: A URL to IETF license information, not a named algorithm.
+- http://www.cs.purdue.edu/homes/eblanton/ (×1): not an answer: A URL to a researcher's homepage, not a named algorithm.
+- http://www.icir.org/mallman/ (×1): not an answer: A URL to a researcher's homepage, not a named algorithm.
+- http://www.icir.org/vern/ (×1): not an answer: A URL to a researcher's homepage, not a named algorithm.
+- http://www.psc.edu/networking/papers/FACKnotes/current (×1): not an answer: A URL to FACK notes, not a named algorithm.
+- http://www.psc.edu/networking/papers/papers.html (×1): not an answer: A URL to a publications index, not a named algorithm.
+- https:// arxiv .org /abs /2305 .10581 (×1): **to the Inbox** (judge unsure) as https:// arxiv .org /abs /2305 .10581 (heisenbug): An arXiv link to a paper I cannot identify, so a reviewer should check whether it names an algorithm.
+- https:// cse .unl .edu /~xu/ (×1): not an answer: A URL to a researcher's homepage, not a named algorithm.
+- https:// doi .org /10 .1016/j .comnet .2006 .11 .005 (×1): **to the Inbox** (judge unsure) as https:// doi .org /10 .1016/j .comnet .2006 .11 .005 (heisenbug): A DOI for a Computer Networks paper I cannot identify, so a reviewer should check it.
+- https:// doi .org /10 .1016/j .comnet .2008 .10 .012 (×1): **to the Inbox** (judge unsure) as https:// doi .org /10 .1016/j .comnet .2008 .10 .012 (heisenbug): A DOI for a Computer Networks paper I cannot identify, so a reviewer should check it.
+- https:// doi .org /10 .1016/j .comnet .2011 .01 .014 (×1): **to the Inbox** (judge unsure) as https:// doi .org /10 .1016/j .comnet .2011 .01 .014 (heisenbug): A DOI for a Computer Networks paper I cannot identify, so a reviewer should check it.
+- https:// doi .org /10 .1109 /cloudnet .2013 .6710576 (×1): **to the Inbox** (judge unsure) as https:// doi .org /10 .1109 /cloudnet .2013 .6710576 (heisenbug): A DOI for a CloudNet 2013 paper I cannot identify, so a reviewer should check it.
+- https:// doi .org /10 .1109 /infcom .2004 .1354672 (×1): not an answer: A DOI link, not a named congestion control algorithm.
+- https:// doi .org /10 .1109 /lcn .2016 .121 (×1): not an answer: A DOI link, not a named congestion control algorithm.
+- https:// doi .org /10 .1109 /tmc .2015 .2500227 (×1): not an answer: A DOI link, not a named congestion control algorithm.
+- https:// doi .org /10 .1109 /tnet .2021 .3078161 (×1): not an answer: A DOI link, not a named congestion control algorithm.
+- https:// doi .org /10 .1145 /1400097 .1400105 (×1): not an answer: A DOI link, not a named congestion control algorithm.
+- https:// doi .org /10 .1145 /956981 .956989 (×1): not an answer: A DOI link, not a named congestion control algorithm.
+- https:// eggert .org/ (×1): not an answer: A website URL, not a named congestion control algorithm.
+- https:// netstech .org /sangtaeha/ (×1): not an answer: A website URL, not a named congestion control algorithm.
+- https:// trustee .ietf .org /license- info (×1): not an answer: An IETF licence page URL, not a congestion control algorithm.
+- https:// www .icir .org /tfrc /aimd .pdf (×1): not an answer: A PDF link, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc2119 (×1): not an answer: An RFC URL for requirement keywords, not a congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc2883 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc2914 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc3168 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc3522 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc3649 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc3708 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc3742 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc4015 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc5033 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc5348 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc5681 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc5682 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc6298 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc6582 (×1): not an answer: An RFC URL, not a named congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc6675 (×1): **to the Inbox** as RFC 6675 SACK-based loss recovery (race): RFC 6675 defines a conservative SACK-based recovery that governs cwnd during loss recovery.
+- https:// www .rfc- editor .org /info /rfc6937 (×1): the model's name 'Proportional Rate Reduction (PRR)' is **in the Inbox only: still rejected in play**: RFC 6937 specifies PRR, which adjusts the congestion window during fast recovery.
+- https:// www .rfc- editor .org /info /rfc7567 (×1): not an answer: RFC 7567 is IETF guidance on active queue management, not a TCP congestion window algorithm.
+- https:// www .rfc- editor .org /info /rfc7661 (×1): **to the Inbox** as Congestion Window Validation (RFC 7661) (heisenbug): RFC 7661 updates TCP congestion window validation for rate-limited traffic.
+- https:// www .rfc- editor .org /info /rfc8174 (×1): not an answer: RFC 8174 is the BCP 14 keyword-interpretation document, not a congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc8312 (×1): the model's name 'CUBIC' is already in the bank: RFC 8312 is the original specification of the CUBIC congestion control algorithm.
+- https:// www .rfc- editor .org /info /rfc8511 (×1): **to the Inbox** as TCP Alternative Backoff (ABE) (heisenbug): RFC 8511 describes alternative backoff, which changes how TCP reduces cwnd on loss.
+- https:// www .rfc- editor .org /info /rfc8985 (×1): not an answer: RFC 8985 is RACK-TLP loss detection, which triggers recovery but does not itself define a cwnd algorithm.
+- https:// www .rfc- editor .org /info /rfc9000 (×1): not an answer: RFC 9000 is the QUIC transport specification, not TCP.
+- https:// www .rfc- editor .org /info /rfc9002 (×1): not an answer: RFC 9002 covers QUIC loss detection and congestion control, not TCP.
+- https:// www .rfc- editor .org /info /rfc9260 (×1): not an answer: RFC 9260 is the SCTP specification, not TCP.
+- https:// www .rfc- editor .org /info /rfc9406 (×1): the model's name 'HyStart++' is already in the bank: RFC 9406 specifies HyStart++, a slow-start exit algorithm that adjusts TCP's congestion window.
+- https:// www .rfc- editor .org /info /rfc9438 (×1): the model's name 'CUBIC' is already in the bank: RFC 9438 is the current specification of the CUBIC congestion control algorithm.
+- https://creativecommons.org/licenses/by/4.0/ (×1): not an answer: This is a Creative Commons license URL, not a congestion control algorithm.
+- https://doi.org/10.17487/RFC5681 (×1): **to the Inbox** as TCP Congestion Control (RFC 5681) (npe): RFC 5681 is the standard defining TCP's core congestion control algorithms.
+- https://doi.org/10.17487/RFC9438 (×1): the model's name 'CUBIC' is already in the bank: This DOI resolves to RFC 9438, the CUBIC congestion control specification.
+- icmp.c (×1): not an answer: This is a Linux kernel ICMP source file, not a congestion control module.
+- igmp.c (×1): not an answer: This is a Linux kernel IGMP source file, not a congestion control module.
+- igmp_internal.h (×1): not an answer: This is a Linux kernel IGMP header file, not a congestion control module.
+- improve this section (×1): not an answer: This is page text, not a congestion control algorithm.
+- inet_connection_sock.c (×1): not an answer: This is a Linux kernel socket source file, not a congestion control module.
+- inet_diag.c (×1): not an answer: This is a Linux kernel socket diagnostics source file, not a congestion control module.
+- inet_fragment.c (×1): not an answer: This is a Linux kernel IP fragmentation source file, not a congestion control module.
+- inet_hashtables.c (×1): not an answer: This is a Linux kernel socket hash table source file, not a congestion control module.
+- inet_timewait_sock.c (×1): not an answer: This is a Linux kernel TIME-WAIT socket source file, not a congestion control module.
+- inetpeer.c (×1): not an answer: A Linux kernel source file for the inet peer cache, not a congestion control algorithm.
+- injongrhee @gmail .com (×1): not an answer: An email address, not a congestion control algorithm.
+- internet hosts (×1): not an answer: A generic term for networked machines, not a named congestion control algorithm.
+- ip_forward.c (×1): not an answer: A Linux kernel source file for IP forwarding, not a congestion control algorithm.
+- ip_fragment.c (×1): not an answer: A Linux kernel source file for IP fragmentation, not a congestion control algorithm.
+- ip_gre.c (×1): not an answer: A Linux kernel source file for GRE tunnelling, not a congestion control algorithm.
+- ip_input.c (×1): not an answer: A Linux kernel source file for IP input handling, not a congestion control algorithm.
+- ip_options.c (×1): not an answer: A Linux kernel source file for IP options, not a congestion control algorithm.
+- ip_output.c (×1): not an answer: A Linux kernel source file for IP output, not a congestion control algorithm.
+- ip_sockglue.c (×1): not an answer: A Linux kernel source file for IP socket options, not a congestion control algorithm.
+- ip_tunnel.c (×1): not an answer: A Linux kernel source file for IP tunnelling, not a congestion control algorithm.
+- ip_tunnel_core.c (×1): not an answer: A Linux kernel source file for IP tunnel core code, not a congestion control algorithm.
+- ip_vti.c (×1): not an answer: A Linux kernel source file for virtual tunnel interfaces, not a congestion control algorithm.
+- ipcomp.c (×1): not an answer: A Linux kernel source file for IP compression, not a congestion control algorithm.
+- ipconfig.c (×1): not an answer: A kernel source file for IP autoconfiguration, not a congestion control algorithm.
+- ipip.c (×1): not an answer: A Linux kernel source file for IP-in-IP tunnelling, not a congestion control algorithm.
+- ipmr.c (×1): not an answer: A Linux kernel source file for multicast routing, not a congestion control algorithm.
+- ipmr_base.c (×1): not an answer: A Linux kernel source file for shared multicast routing code, not a congestion control algorithm.
+- lars @eggert .org (×1): not an answer: An email address, not a congestion control algorithm.
+- latency (×1): not an answer: A generic performance measure, not a named congestion control algorithm.
+- linux (×1): not an answer: An operating system, not a congestion control algorithm.
+- long fat networks (×1): not an answer: A network class described in RFC 1323, not a congestion control algorithm.
+- max-min fairness (×1): not an answer: A bandwidth allocation concept, not a named TCP congestion control algorithm.
+- maximum segment size (×1): not an answer: A TCP parameter (MSS), not a congestion control algorithm.
+- metrics.c (×1): not an answer: Not a recognised kernel file; the real Linux file is tcp_metrics.c, which is not a congestion control algorithm.
+- net (×1): not an answer: Generic word for networking, not a named congestion control algorithm.
+- netfilter (×1): not an answer: Linux packet filtering framework, not a congestion control algorithm.
+- netfilter.c (×1): not an answer: Source file name, not an algorithm.
+- netlink.c (×1): not an answer: Source file name for the netlink socket interface, not an algorithm.
+- networks with a small bandwidth- delay product (×1): not an answer: A network condition, not an algorithm.
+- networks with short RTTs (×1): not an answer: A network condition, not an algorithm.
+- nexthop.c (×1): not an answer: Source file name for routing nexthop code, not an algorithm.
+- online gaming (×1): not an answer: A traffic use case, not an algorithm.
+- operating systems (×1): not an answer: A software category, not an algorithm.
+- packet loss (×1): not an answer: A congestion signal, not an algorithm.
+- parent directory (×1): not an answer: A filesystem concept, not an algorithm.
+- ping.c (×1): not an answer: Source file name for ICMP ping, not an algorithm.
+- proc.c (×1): not an answer: Source file name, not an algorithm.
+- proportional control (×1): not an answer: A generic control-theory concept, not a named TCP algorithm (Proportional Rate Reduction is named, this is not).
+- protocol stacks (×1): not an answer: A general networking concept, not an algorithm.
+- protocol.c (×1): not an answer: Source file name, not an algorithm.
+- provide the exact specification of CUBIC (×1): not an answer: An instruction, not an algorithm name.
+- raw.c (×1): not an answer: Source file name for raw sockets, not an algorithm.
+- raw_diag.c (×1): not an answer: Source file name for raw socket diagnostics, not an algorithm.
+- receive window (×1): not an answer: TCP flow control field, not a congestion control algorithm.
+- removed (×1): not an answer: Not an algorithm name.
+- reuse one connection (×1): not an answer: A connection practice like keep-alive, not an algorithm.
+- rfc-dist Info Page (×1): not an answer: Page text, not an algorithm.
+- rfc-interest Info Page (×1): not an answer: Page text, not an algorithm.
+- round-trip delay time (×1): not an answer: A network measurement, not an algorithm.
+- route.c (×1): not an answer: A Linux kernel source file for IP routing, not a congestion control algorithm.
+- sangtae .ha @colorado .edu (×1): not an answer: An email address, not an algorithm name.
+- section (×1): not an answer: A bare document heading, not an algorithm.
+- section 2 (×1): not an answer: A document section reference, not an algorithm.
+- section 4.1 (×1): not an answer: A document section reference, not an algorithm.
+- section 4.3 (×1): not an answer: A document section reference, not an algorithm.
+- section 5 (×1): not an answer: A document section reference, not an algorithm.
+- sharing features (×1): not an answer: A descriptive phrase, not a named algorithm.
+- sliding window (×1): not an answer: A flow control mechanism, not a named congestion control algorithm.
+- slow start (×1): already added to the Inbox earlier in this run: A named congestion control phase defined in RFC 5681 that grows cwnd.
+- sources (×1): not an answer: A generic word, not an algorithm.
+- speed of convergence (×1): not an answer: A property of algorithms, not a named algorithm.
+- ssthresh (×1): not an answer: A slow start threshold variable, not an algorithm.
+- syncookies.c (×1): not an answer: A Linux kernel file for SYN cookies, not congestion control.
+- sysctl_net_ipv4.c (×1): not an answer: A Linux kernel sysctl file, not a congestion control algorithm.
+- system administrator (×1): not an answer: A job role, not an algorithm.
+- t current (×1): not an answer: A fragment of text, not an algorithm.
+- tcp.c (×1): not an answer: A generic TCP kernel file, not a specific congestion control algorithm.
+- tcp_ao.c (×1): not an answer: A Linux file for TCP Authentication Option, not congestion control.
+- tcp_bbr.c (×1): the model's name 'BBR' is already in the bank: The Linux tcp_bbr congestion control module implementing Google's BBR algorithm.
+- tcp_bic.c (×1): the model's name 'BIC TCP' is already in the bank: The Linux tcp_bic congestion control module implementing the BIC TCP algorithm.
+- tcp_bpf.c (×1): not an answer: A Linux file for BPF socket integration, not congestion control.
+- tcp_cdg.c (×1): the model's name 'CDG' is already in the bank: The Linux tcp_cdg congestion control module implementing CAIA Delay-Gradient.
+- tcp_cong.c (×1): not an answer: The Linux congestion control framework core, not a specific algorithm.
+- tcp_cubic.c (×1): the model's name 'CUBIC' is already in the bank: The Linux tcp_cubic congestion control module, the default CUBIC algorithm.
+- tcp_dctcp.c (×1): the model's name 'DCTCP' is already in the bank: Linux tcp_dctcp.c implements DCTCP, an ECN-based algorithm that adjusts the congestion window.
+- tcp_dctcp.h (×1): the model's name 'DCTCP' is already in the bank: Header for the Linux DCTCP module, which names the DCTCP congestion control algorithm.
+- tcp_diag.c (×1): not an answer: Linux socket diagnostics for TCP, not a congestion control algorithm.
+- tcp_fastopen.c (×1): not an answer: TCP Fast Open handles connection setup, not congestion window adjustment.
+- tcp_highspeed.c (×1): the model's name 'HighSpeed TCP' is already in the bank: Linux HighSpeed TCP module implementing RFC 3649 window scaling for large windows.
+- tcp_htcp.c (×1): the model's name 'H-TCP' is already in the bank: Linux H-TCP module, a congestion control algorithm from Leith and Shorten's research.
+- tcp_hybla.c (×1): the model's name 'TCP Hybla' is already in the bank: Linux TCP Hybla module, a congestion control algorithm designed for high-latency links.
+- tcp_illinois.c (×1): the model's name 'TCP-Illinois' is already in the bank: Linux TCP-Illinois module, a delay-aware loss-based congestion control algorithm.
+- tcp_input.c (×1): not an answer: Core TCP receive processing, not a named congestion control algorithm.
+- tcp_ipv4.c (×1): not an answer: IPv4 TCP protocol glue, not a congestion control algorithm.
+- tcp_lp.c (×1): the model's name 'TCP-LP' is already in the bank: Linux TCP-LP module, a low-priority congestion control algorithm from Kuzmanovic and Knightly's research.
+- tcp_metrics.c (×1): not an answer: Caches per-destination TCP metrics, not a congestion control algorithm.
+- tcp_minisocks.c (×1): not an answer: Handles TCP minisockets for connection states, not congestion control.
+- tcp_nv.c (×1): the model's name 'TCP-NV' is already in the bank: Linux TCP-NV module, a congestion control algorithm that succeeded TCP Vegas.
+- tcp_offload.c (×1): not an answer: Handles GSO and GRO offload, not congestion control.
+- tcp_output.c (×1): not an answer: TCP transmit path, not a named congestion control algorithm.
+- tcp_plb.c (×1): **to the Inbox** (judge unsure) as tcp_plb.c (race): Linux PLB (Protective Load Balancing) module; unclear whether it adjusts the congestion window directly.
+- tcp_recovery.c (×1): not an answer: Implements RACK loss detection and recovery, not window-adjusting congestion control.
+- tcp_roccet.c (×1): **to the Inbox** (judge unsure) as tcp_roccet.c (heisenbug): I do not recognise a TCP congestion control module by this name.
+- tcp_scalable.c (×1): the model's name 'Scalable TCP' is already in the bank: Linux Scalable TCP module, a congestion control algorithm proposed by Kelly.
+- tcp_timer.c (×1): not an answer: Handles TCP timers, not congestion control.
+- tcp_ulp.c (×1): not an answer: Upper layer protocol framework for TCP, not a congestion control algorithm.
+- tcp_vegas.c (×1): the model's name 'TCP Vegas' is already in the bank: Linux TCP Vegas module, the delay-based congestion control algorithm from Brakmo and Peterson.
+- tcp_vegas.h (×1): the model's name 'TCP Vegas' is already in the bank: Header for the Linux TCP Vegas module, which names the Vegas congestion control algorithm.
+- tcp_veno.c (×1): the model's name 'TCP Veno' is already in the bank: Linux TCP Veno module, a congestion control algorithm combining Vegas and Reno ideas for wireless links.
+- tcp_westwood.c (×1): the model's name 'TCP Westwood' is already in the bank: Linux kernel congestion control module net/ipv4/tcp_westwood.c implementing TCP Westwood.
+- tcp_yeah.c (×1): the model's name 'TCP YeAH' is already in the bank: Linux kernel congestion control module tcp_yeah.c implementing TCP-YeAH (Yet Another Highspeed TCP).
+- torvalds (×1): not an answer: A person's surname, not a TCP congestion control algorithm.
+- tunnel4.c (×1): not an answer: Linux IPv4 tunnel handler, not a congestion control algorithm.
+- udp.c (×1): not an answer: Linux UDP protocol source file, which has no congestion window logic.
+- udp_bpf.c (×1): not an answer: Linux UDP BPF hook source file, not a congestion control algorithm.
+- udp_diag.c (×1): not an answer: Linux UDP socket diagnostics module, not a congestion control algorithm.
+- video conferencing (×1): not an answer: An application category, not a named TCP congestion control algorithm.
+- vidhi_ goel @apple .com (×1): not an answer: An email address, not a congestion control algorithm.
+- virtual reality (×1): not an answer: A technology category, not a TCP congestion control algorithm.
+- web advertising (×1): not an answer: A business practice, not a TCP congestion control algorithm.
+- web browsers (×1): not an answer: A software category, not a TCP congestion control algorithm.
+- web server (×1): not an answer: A software category, not a TCP congestion control algorithm.
+- wireless networks (×1): not an answer: A network type, not a TCP congestion control algorithm.
+- xu@unl .edu (×1): not an answer: An email address, not a congestion control algorithm.
+- · Report a Bug (×1): not an answer: Page UI text, not a congestion control algorithm.
+- · Version 1.187.0 (×1): not an answer: Page UI text, not a congestion control algorithm.
